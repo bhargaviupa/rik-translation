@@ -12,3 +12,5 @@
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en deva 26, en latin 49, kn kannada 42; every change is a row of review/refs_applied.tsv.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (140 entries, 53 sūktas, pp. 1–838); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (140 entries, 53 sūktas, pp. 1–838); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

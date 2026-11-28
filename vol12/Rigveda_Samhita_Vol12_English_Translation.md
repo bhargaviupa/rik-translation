@@ -18,8 +18,6 @@ Kharanāma Saṃvatsara, Śrāvaṇa Śuddha Pañcamī, Tuesday
 H. P. Venkata Rao,
 Editor
 
----
-
 ## Table of Contents
 
 ### The third chapter in the second aṣṭaka

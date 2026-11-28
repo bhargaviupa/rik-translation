@@ -21,3 +21,5 @@
 - 2026-11-28: structure repair in the English file, no word changed: a blank line inserted before the page mark `### Printed p. N` where it was glued to the line before (N = 143, 215, 262, 263, 335, 373, 423–427, 453–457, 576, 595). In a list (262, 373, 427, 457 …) the mark had been printed as literal text and the page anchor `#pN` was missing, so the contents link to p. 373 could not resolve; now every printed page 1–674 except 162, 604, 605 (not supplied) has an anchor.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (119 entries, 31 sūktas, pp. 1–672); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (119 entries, 31 sūktas, pp. 1–672); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

@@ -12,3 +12,5 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (274 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (271 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (271 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

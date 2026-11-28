@@ -597,3 +597,5 @@
 - 2026-11-28 front matter: the editor's Pīṭhike (source lines 2-221 of vol9/html/rig_9_1.md) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 9 sūktas, pp. 2–601); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 9 sūktas, pp. 2–601); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

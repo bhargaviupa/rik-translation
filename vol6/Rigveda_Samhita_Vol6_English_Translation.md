@@ -161,8 +161,6 @@ Translator
 H. P. Venkata Rao
 Āsthāna Mahāvidvān
 
----
-
 ## Table of Contents
 
 ### The fifth adhyāya in the first aṣṭaka

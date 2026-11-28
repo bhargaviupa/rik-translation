@@ -10,3 +10,5 @@
 - 2026-11-28 note (user): line 117 of vol4/html/rig_4_1.md, 'ಪಿ ೯ ಠ ಕೆ.', is the garbled title of the Pīṭhike (ಪೀಠಿಕೆ). The inserted text (source lines 118-236) starts right after it and ends at the signature (line 235), so nothing is missing; the source is not changed.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (79 entries, 14 sūktas, pp. 1–573); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (79 entries, 14 sūktas, pp. 1–573); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

@@ -24,3 +24,5 @@
 - 2026-11-28 (user's preface page scans pre-30.pdf checked): the page of the Pīṭhike on the scan is present in the text; only its page mark was wrong or missing. Kannada: roman mark set; English: '### Printed p. …' set at the same place (vol30: 16 = ix, 18 = viii (was 'vii' twice), 30 = v, the break falls mid-sentence). No text changed.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (281 entries, 97 sūktas, pp. 1–1286); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (281 entries, 97 sūktas, pp. 1–1286); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

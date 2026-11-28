@@ -18,3 +18,5 @@
 - 2026-11-28: the 'preface' entry removed from vol15/frontmatter_en.json (the Pīṭhike now stands in the English file); board, abbreviations and contents stay. volbook.py prints a preface from the JSON only if the entry exists.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (185 entries, 26 sūktas, pp. 1–790); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (185 entries, 26 sūktas, pp. 1–790); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

@@ -20,7 +20,9 @@ def build(n):
     cfg = json.loads((ROOT / f'vol{n}/pubcfg.json').read_text(encoding='utf8')); c = cfg['contents']
     en = {e['src']: e for e in json.loads((ROOT / cfg.get('contents_en', f'vol{n}/contents_en.json')).read_text(encoding='utf8'))}
     tr = ROOT / f'vol{n}/contents_src/contents_kn.md'          # the user's scan transcription, where there is one (end line: 'end of contents')
-    if tr.exists() and c.get('source') != f'vol{n}/contents_src/contents_kn.md': c = {**c, 'source': f'vol{n}/contents_src/contents_kn.md', 'end': 'end of contents', 'start': 'ವಿಷಯಾನುಕ್ರಮಣಿಕೆ', 'fixes': None}
+    if tr.exists():
+        if 'end of contents' in tr.read_text(encoding='utf8'): c = {**c, 'source': f'vol{n}/contents_src/contents_kn.md', 'end': 'end of contents', 'start': 'ವಿಷಯಾನುಕ್ರಮಣಿಕೆ', 'fixes': None}
+        else: c = {'source': f'vol{n}/contents_src/contents_kn.md', **c}          # an older transcription (Vols 28-30): the volume's own start/end words
     lines = (ROOT / c.get('source', cfg['supplied_md'])).read_text(encoding='utf-8').split('\n')
     fxp = ROOT / c['fixes'] if c.get('fixes') else None
     f = json.loads(fxp.read_text(encoding='utf8')) if fxp and fxp.exists() else {}
@@ -61,16 +63,29 @@ def drop_adhoc(lines):
             n += skip
         if not skip: out.append(l)
     return out, n
+def cut_own(lines):
+    """take out an earlier '## Table of Contents' section of this tool (to the next '#'/'##' heading or the '---' that closes it)"""
+    s = next((i for i, l in enumerate(lines) if l.strip() == '## Table of Contents'), None)
+    if s is None: return lines
+    e = next((i for i in range(s + 1, len(lines)) if re.match(r'#{1,2} ', lines[i]) or lines[i].strip() == '---'), len(lines))
+    if e < len(lines) and lines[e].strip() == '---': e += 1
+    while e < len(lines) and not lines[e].strip(): e += 1
+    return lines[:s] + lines[e:]
+def place(lines):
+    """the contents come AFTER the Preface (user, Nov 28 2026): before the first '#'/'##' heading after the preface heading, or before the first
+    arabic '### Printed p. N' (the roman pages i, ii … are the preface), whichever comes first.  No preface: before the first adhyāya/sūkta heading."""
+    pf = next((i for i, l in enumerate(lines) if re.match(r'(?i)## .*(preface|pīṭhike|pithike)', l)), None)
+    if pf is not None:
+        for i in range(pf + 1, len(lines)):
+            if re.match(r'#{1,2} ', lines[i]) or re.match(r'### Printed p\. \d+\b', lines[i]): return i
+        return len(lines)
+    i = next((i for i, l in enumerate(lines) if i and re.match(r'(?i)## .*(s[ūu]kta|adhy[āa]ya|॥)', l)), None)
+    if i is None: raise SystemExit('no place found')
+    return i
 def insert(md, sec):
     lines, nad = drop_adhoc(md.split('\n'))
     if nad: print(f'  ad-hoc contents sections replaced: {nad}')
-    s = next((i for i, l in enumerate(lines) if l.strip() == '## Table of Contents'), None)
-    if s is not None:                                  # replace an earlier section of this tool
-        e = next((i for i in range(s + 1, len(lines)) if re.match(r'#{1,2} ', lines[i]) or lines[i].strip() == '---'), len(lines))
-        return '\n'.join(lines[:s] + sec.split('\n') + lines[e:])
-    i = next((i for i, l in enumerate(lines) if i and re.match(r'(?i)## .*(s[ūu]kta|adhy[āa]ya|॥)', l)), None)
-    if i is None: raise SystemExit('no place found (first adhyāya/sūkta heading)')
-    j = i
+    lines = cut_own(lines); i = place(lines); j = i
     while j > 0 and lines[j - 1].strip() in ('', '---'): j -= 1
     return '\n'.join(lines[:j] + [''] + sec.split('\n') + ['---', ''] + lines[i:])
 def main(a):

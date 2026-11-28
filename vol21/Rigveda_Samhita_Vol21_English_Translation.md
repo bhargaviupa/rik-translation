@@ -28,24 +28,6 @@ Translator:
 H. P. Venkata Rao,
 Court Mahāvidvān.
 
-### Printed p. 1
-**Title page**
-Om. Śrī. Salutation to Śrī Gaṇādhipati.
-नागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*nāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) **GLOSS**
-यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) **GLOSS**
-वेदः शिवः शिवो वेदो वेदाध्याया सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyā sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*) **GLOSS**
-The Ṛgveda-saṃhitā with the Bhāṣya of Sāyaṇa (with a Kannada translation of the meaning and explanation). Volume 21.
-Fourth Aṣṭaka, Seventh Adhyāya.
-The Seventh Adhyāya in the Fourth Aṣṭaka; the Twenty-ninth Sūkta of the Sixth Maṇḍala.
-
-**Preface**
-This volume of the Ṛgveda-saṃhitā contains four adhyāyas in all: the 7th and 8th adhyāyas of the fourth aṣṭaka and the 1st and 2nd adhyāyas of the fifth aṣṭaka. That is, it takes in the sūktas 29-35 (47) of the sixth maṇḍala **NOTE**, and the sūktas 1-19 of the seventh maṇḍala (66 sūktas in all). Of these, the seventh adhyāya of the fourth aṣṭaka, which begins first (19 sūktas), is wholly devoted to the deity Indra. All the matter concerning Indra we have set out at length in pages 569-582 of the 5th volume and pages 631-683 of the 16th volume of the Ṛgveda-saṃhitā, and besides this we have explained, according to the occasion, the passages concerning Indra that come here and there in other volumes, 
-
-### Printed p. 2
-fully and at length. Therefore in this adhyāya the matters said before will be left out and only new matters will be described. That is, the Ṛks will be explained with the meaning of the words and the purport, and special topics will be added only in the places where they are needed.
-
-The twenty-ninth sūkta
-
 ## Table of Contents
 
 ### The Seventh Adhyāya in the Fourth Aṣṭaka.
@@ -275,6 +257,24 @@ The meaning and use of the word ⟦ಏನಾ⟧. — p. 779
 **19 — The nineteenth sūkta, beginning ⟦ಯಸ್ತಿಗ್ಮಶೃಂಗಃ⟧** — p. 828
 
 ---
+
+### Printed p. 1
+**Title page**
+Om. Śrī. Salutation to Śrī Gaṇādhipati.
+नागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*nāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) **GLOSS**
+यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) **GLOSS**
+वेदः शिवः शिवो वेदो वेदाध्याया सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyā sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*) **GLOSS**
+The Ṛgveda-saṃhitā with the Bhāṣya of Sāyaṇa (with a Kannada translation of the meaning and explanation). Volume 21.
+Fourth Aṣṭaka, Seventh Adhyāya.
+The Seventh Adhyāya in the Fourth Aṣṭaka; the Twenty-ninth Sūkta of the Sixth Maṇḍala.
+
+**Preface**
+This volume of the Ṛgveda-saṃhitā contains four adhyāyas in all: the 7th and 8th adhyāyas of the fourth aṣṭaka and the 1st and 2nd adhyāyas of the fifth aṣṭaka. That is, it takes in the sūktas 29-35 (47) of the sixth maṇḍala **NOTE**, and the sūktas 1-19 of the seventh maṇḍala (66 sūktas in all). Of these, the seventh adhyāya of the fourth aṣṭaka, which begins first (19 sūktas), is wholly devoted to the deity Indra. All the matter concerning Indra we have set out at length in pages 569-582 of the 5th volume and pages 631-683 of the 16th volume of the Ṛgveda-saṃhitā, and besides this we have explained, according to the occasion, the passages concerning Indra that come here and there in other volumes, 
+
+### Printed p. 2
+fully and at length. Therefore in this adhyāya the matters said before will be left out and only new matters will be described. That is, the Ṛks will be explained with the meaning of the words and the purport, and special topics will be added only in the places where they are needed.
+
+The twenty-ninth sūkta
 
 ## Sūkta 29 (Maṇḍala 6)
 

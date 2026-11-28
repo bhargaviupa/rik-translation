@@ -81,30 +81,6 @@ Translator,
 H. P. Venkata Rao,
 Court Mahāvidvān
 
-### Printed p. 1
-Om. Śrī 1. Homage to the great Lord of the Gaṇas.
-
-Four Sanskrit verses stand at the head of the volume: वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) यस्य निश्वसितं वेदा यो वेदेभ्योखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyokhilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) तृतीयाष्टकमध्यस्थः द्वितीयोध्याय आदरात् । व्याख्यातः सायकार्येण तृतीयो व्याकरिस्यते ॥ (*tṛtīyāṣṭakamadhyasthaḥ dvitīyodhyāya ādarāt | vyākhyātaḥ sāyakāryeṇa tṛtīyo vyākarisyate ‖*) वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*)
-
-Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 17.
-
-Chapters 3, 4, 5 of the Third Aṣṭaka. (Sūktas 40–62 of the Third Maṇḍala and Sūktas 1–18 of the Fourth Maṇḍala.)
-
-Third chapter of the Third Aṣṭaka.
-
-All the sūktas of this chapter belong to the Third Maṇḍala. Since a detailed account of Viśvāmitra, the seer of the Third Maṇḍala, was written at the beginning of the previous, that is the sixteenth, part, it is unnecessary to explain it again here; nevertheless we shall say a word or two briefly.
-
-This Viśvāmitra is one of the famous Seven Seers. In the Ṛgveda the Ṛks seen by this seer number 501 in all. About the seer Viśvāmitra, Yāska has told an ancient story in his Nirukta—
-
-### Printed p. 2
-विश्वामित्र ऋषिः सुदासः वैजवनस्य पुरोहितो बभूव । विश्वामित्रः सर्वमित्रः । सर्वं संस्कृतं । सुदाः कल्याणदानः । पैजवनः पिजवनस्य पुत्रः । पिजवनः पुनः स्पर्धनीयजवो वामिश्रीभावगतिर्वा । स वित्तं गृहीत्वा विपाट्टुतुद्रोभिः संभेदमाययौ । अनुययुरितरे । स विश्वामित्रो नदीस्तुष्टाव । गाधा भवत इति । अपि द्विवदपि बहुवत् तद्यद्विदुपरिष्कात्तद्व्याख्यास्यामः ॥ (*viśvāmitra ṛṣiḥ sudāsaḥ vaijavanasya purohito babhūva | viśvāmitraḥ sarvamitraḥ | sarvaṃ saṃskṛtaṃ | sudāḥ kalyāṇadānaḥ | paijavanaḥ pijavanasya putraḥ | pijavanaḥ punaḥ spardhanīyajavo vāmiśrībhāvagatirvā | sa vittaṃ gṛhītvā vipāṭṭutudrobhiḥ saṃbhedamāyayau | anuyayuritare | sa viśvāmitro nadīstuṣṭāva | gādhā bhavata iti | api dvivadapi bahuvat tadyadvidupariṣkāttadvyākhyāsyāmaḥ ‖*) (Ni. 7-24)
-
-Viśvāmitra means that this seer is a friend to all, or that all are his friends; this is the literal sense of the word Viśvāmitra. This seer was the family priest of the king named Sudās, son of Pijavana. Once, taking the wealth given by that king, he set out to go to his hermitage and came to the confluence of the rivers Vipāṭ and Śutudri (the present Beas and Sutlej in the Punjab). Some thieves, wishing to seize the wealth he carried, were following him. Learning this, Viśvāmitra tried by some means to cross these rivers lying across his way, but they were very deep with the water of the flood and he could not. Then the seer praised these rivers, asking them to lessen their water and make it easy for him to pass; this is said in Ṛ. Saṃ. sūkta 3-33 and in Ṛ. Saṃ. 3-53-9 to 11. In Ṛ. Saṃ. 3-33-5 this seer Viśvāmitra declares himself the son of Kuśika.
-
-The Rāmāyaṇa, the Bhārata and other Purāṇas say that there was enmity and jealousy between Viśvāmitra and the seer Vasiṣṭha. Support for this is found in some places in the Ṛgveda too; it will be set out on those occasions. In the story of Śunaśśepha the part of the seer Viśvāmitra is very important. This story, told at length in the Aitareya Brāhmaṇa, we have explained fully in the third part of the Ṛ. Saṃ. Besides, descriptions concerning Viśvāmitra occur in Vedic works such as the Aitareya Āraṇyaka, Aitareya Brāhmaṇa, Taittirīya Saṃhitā, Kāṭhaka Saṃhitā, Maitrāyaṇīya Saṃhitā, Kauṣītaki Brāhmaṇa, Pañcaviṃśa Brāhmaṇa and Jaiminīya Upaniṣad Brāhmaṇa.
-
-### Printed p. 3
-
 ## Table of Contents
 
 ### The Third Adhyāya of the Third Aṣṭaka.
@@ -706,6 +682,30 @@ How the seer Vāmadeva, in extreme poverty, for lack of food cooked dog’s fles
 ### Here ends the table of contents.
 
 ---
+
+### Printed p. 1
+Om. Śrī 1. Homage to the great Lord of the Gaṇas.
+
+Four Sanskrit verses stand at the head of the volume: वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) यस्य निश्वसितं वेदा यो वेदेभ्योखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyokhilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) तृतीयाष्टकमध्यस्थः द्वितीयोध्याय आदरात् । व्याख्यातः सायकार्येण तृतीयो व्याकरिस्यते ॥ (*tṛtīyāṣṭakamadhyasthaḥ dvitīyodhyāya ādarāt | vyākhyātaḥ sāyakāryeṇa tṛtīyo vyākarisyate ‖*) वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*)
+
+Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 17.
+
+Chapters 3, 4, 5 of the Third Aṣṭaka. (Sūktas 40–62 of the Third Maṇḍala and Sūktas 1–18 of the Fourth Maṇḍala.)
+
+Third chapter of the Third Aṣṭaka.
+
+All the sūktas of this chapter belong to the Third Maṇḍala. Since a detailed account of Viśvāmitra, the seer of the Third Maṇḍala, was written at the beginning of the previous, that is the sixteenth, part, it is unnecessary to explain it again here; nevertheless we shall say a word or two briefly.
+
+This Viśvāmitra is one of the famous Seven Seers. In the Ṛgveda the Ṛks seen by this seer number 501 in all. About the seer Viśvāmitra, Yāska has told an ancient story in his Nirukta—
+
+### Printed p. 2
+विश्वामित्र ऋषिः सुदासः वैजवनस्य पुरोहितो बभूव । विश्वामित्रः सर्वमित्रः । सर्वं संस्कृतं । सुदाः कल्याणदानः । पैजवनः पिजवनस्य पुत्रः । पिजवनः पुनः स्पर्धनीयजवो वामिश्रीभावगतिर्वा । स वित्तं गृहीत्वा विपाट्टुतुद्रोभिः संभेदमाययौ । अनुययुरितरे । स विश्वामित्रो नदीस्तुष्टाव । गाधा भवत इति । अपि द्विवदपि बहुवत् तद्यद्विदुपरिष्कात्तद्व्याख्यास्यामः ॥ (*viśvāmitra ṛṣiḥ sudāsaḥ vaijavanasya purohito babhūva | viśvāmitraḥ sarvamitraḥ | sarvaṃ saṃskṛtaṃ | sudāḥ kalyāṇadānaḥ | paijavanaḥ pijavanasya putraḥ | pijavanaḥ punaḥ spardhanīyajavo vāmiśrībhāvagatirvā | sa vittaṃ gṛhītvā vipāṭṭutudrobhiḥ saṃbhedamāyayau | anuyayuritare | sa viśvāmitro nadīstuṣṭāva | gādhā bhavata iti | api dvivadapi bahuvat tadyadvidupariṣkāttadvyākhyāsyāmaḥ ‖*) (Ni. 7-24)
+
+Viśvāmitra means that this seer is a friend to all, or that all are his friends; this is the literal sense of the word Viśvāmitra. This seer was the family priest of the king named Sudās, son of Pijavana. Once, taking the wealth given by that king, he set out to go to his hermitage and came to the confluence of the rivers Vipāṭ and Śutudri (the present Beas and Sutlej in the Punjab). Some thieves, wishing to seize the wealth he carried, were following him. Learning this, Viśvāmitra tried by some means to cross these rivers lying across his way, but they were very deep with the water of the flood and he could not. Then the seer praised these rivers, asking them to lessen their water and make it easy for him to pass; this is said in Ṛ. Saṃ. sūkta 3-33 and in Ṛ. Saṃ. 3-53-9 to 11. In Ṛ. Saṃ. 3-33-5 this seer Viśvāmitra declares himself the son of Kuśika.
+
+The Rāmāyaṇa, the Bhārata and other Purāṇas say that there was enmity and jealousy between Viśvāmitra and the seer Vasiṣṭha. Support for this is found in some places in the Ṛgveda too; it will be set out on those occasions. In the story of Śunaśśepha the part of the seer Viśvāmitra is very important. This story, told at length in the Aitareya Brāhmaṇa, we have explained fully in the third part of the Ṛ. Saṃ. Besides, descriptions concerning Viśvāmitra occur in Vedic works such as the Aitareya Āraṇyaka, Aitareya Brāhmaṇa, Taittirīya Saṃhitā, Kāṭhaka Saṃhitā, Maitrāyaṇīya Saṃhitā, Kauṣītaki Brāhmaṇa, Pañcaviṃśa Brāhmaṇa and Jaiminīya Upaniṣad Brāhmaṇa.
+
+### Printed p. 3
 
 ## Sūkta 40 (Maṇḍala 3)
 

@@ -21,3 +21,5 @@
 - 2026-11-28: removed `kn_gaps.md` and `kn_full_notes.md` (made by `tools/rv/kn_full.py` for a partial script file of 221 pages, Nov 26). `main` has the complete Kannada Text file of the translation (600 pages, no gaps); the notes described a file that no longer exists. `pubcfg.json` remade from `publish/kan_titles.tsv` (scope confirmed from the English `## Sūkta` headings: Maṇḍala 7, Sūktas 20–80).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (109 entries, 61 sūktas, pp. 1–596); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (109 entries, 61 sūktas, pp. 1–596); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

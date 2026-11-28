@@ -340,30 +340,6 @@ Ve. Sū.—Vedānta Sūtra
 Sā. Saṃ.—Sāmaveda Saṃhitā, etc.
 Bṛ. De.—Bṛhaddevatā
 
-### Printed p. 1
-
-श्रीः (*śrīḥ*)
-
-श्री गणाधिपतये नमः (*śrī gaṇādhipataye namaḥ*)
-
-वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) **GLOSS**
-
-यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) **GLOSS**
-
-वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*) **GLOSS**
-
-**Ṛgveda Saṃhitā with the Bhāṣya of Sāyaṇa (with the Kannada translation and explanation)**
-
-**Part 22**
-
-**Fifth Aṣṭaka, Third Adhyāya**
-
-**Sūktas 20–31 of the Seventh Maṇḍala**
-
-**Introduction**
-
-Of the seventh maṇḍala, the fourteen sūktas from the 18th to the 31st are all addressed to Indra. Of these, sūktas 18 and 19 are included in the preceding adhyāya, that is, in Ṛ. Saṃ. Part 21. Therefore the twelve sūktas from 20 to 31 in this part are in praise of Indra. Since we have described Indra at length in Ṛ. Saṃ. Part 5, pp. 569-582, and Part 16, pp. 631-683, and elsewhere, from here onwards particular matters will be described only where the need appears.
-
 ## Table of Contents
 
 ### The Third Adhyāya of the Fifth Aṣṭaka.
@@ -599,6 +575,30 @@ Discussion of the kinship between the seer Vasiṣṭha and the Aśvin deities. 
 ### Here ends the Fifth Adhyāya of the Fifth Aṣṭaka.
 
 ---
+
+### Printed p. 1
+
+श्रीः (*śrīḥ*)
+
+श्री गणाधिपतये नमः (*śrī gaṇādhipataye namaḥ*)
+
+वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) **GLOSS**
+
+यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) **GLOSS**
+
+वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*) **GLOSS**
+
+**Ṛgveda Saṃhitā with the Bhāṣya of Sāyaṇa (with the Kannada translation and explanation)**
+
+**Part 22**
+
+**Fifth Aṣṭaka, Third Adhyāya**
+
+**Sūktas 20–31 of the Seventh Maṇḍala**
+
+**Introduction**
+
+Of the seventh maṇḍala, the fourteen sūktas from the 18th to the 31st are all addressed to Indra. Of these, sūktas 18 and 19 are included in the preceding adhyāya, that is, in Ṛ. Saṃ. Part 21. Therefore the twelve sūktas from 20 to 31 in this part are in praise of Indra. Since we have described Indra at length in Ṛ. Saṃ. Part 5, pp. 569-582, and Part 16, pp. 631-683, and elsewhere, from here onwards particular matters will be described only where the need appears.
 
 ## Sūkta 20 (Maṇḍala 7)
 

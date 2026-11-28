@@ -25,26 +25,6 @@ Date: 7-5-1954
 Translator
 H. P. Venkata Rao
 
-### Printed p. 1
-
-Śrī. Salutation to Śrī Mahāgaṇādhipati.
-
-I praise Gajānana (Gaṇeśa). Vāgīśa (the lord of speech) and the other good-minded gods become fulfilled in all undertakings at the outset by bowing to him.
-
-I revere Vidyātīrtha Maheśvara, whose breath the Vedas are, and who made the whole world from the Vedas.
-
-The Veda is Śiva, and Śiva is the Veda; the study of the Veda is Sadāśiva. Therefore one should always recite the Veda alone, with every effort.
-
-With Sāyaṇa's Bhāṣya
-
-Ṛgveda Saṃhitā
-
-Now the fifth chapter in the seventh Aṣṭaka
-
-The fifth chapter in the seventh Aṣṭaka.
-
-Sūktas 101–114 of the ninth Maṇḍala
-
 ## Table of Contents
 
 ### The Fifth Adhyāya of the Seventh Aṣṭaka.
@@ -440,6 +420,26 @@ Explanation of the meaning of the word ⟦ವಾಜಿನೀವಸೂ⟧. — p.
 Derivation, formation and explanation of the meaning, etc. of the word ⟦ಮಿಥುನಾ⟧. — p. 989
 
 ---
+
+### Printed p. 1
+
+Śrī. Salutation to Śrī Mahāgaṇādhipati.
+
+I praise Gajānana (Gaṇeśa). Vāgīśa (the lord of speech) and the other good-minded gods become fulfilled in all undertakings at the outset by bowing to him.
+
+I revere Vidyātīrtha Maheśvara, whose breath the Vedas are, and who made the whole world from the Vedas.
+
+The Veda is Śiva, and Śiva is the Veda; the study of the Veda is Sadāśiva. Therefore one should always recite the Veda alone, with every effort.
+
+With Sāyaṇa's Bhāṣya
+
+Ṛgveda Saṃhitā
+
+Now the fifth chapter in the seventh Aṣṭaka
+
+The fifth chapter in the seventh Aṣṭaka.
+
+Sūktas 101–114 of the ninth Maṇḍala
 
 ## Sūkta 101 (Maṇḍala 9)
 

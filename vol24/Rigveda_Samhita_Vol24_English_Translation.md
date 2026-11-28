@@ -18,8 +18,6 @@ H. P. Venkata Rao,
 
 Court Mahāvidvān.
 
-### Printed p. 1
-
 ## Table of Contents
 
 ### The Second Adhyāya of the Sixth Aṣṭaka. The sūktas of the Eighth Maṇḍala.
@@ -175,6 +173,8 @@ Etymology and explanation of the meaning of the word ⟦ಬೇಕನಾಟಾನ
 Etymology and explanation of the meaning of the word ⟦ಅಭಿಧೇತನ⟧. — p. 781
 
 ---
+
+### Printed p. 1
 
 ## Sūkta 21 (Maṇḍala 8)
 

@@ -11,3 +11,5 @@
 - 2026-11-28 note (user): the garbled header 'ಪಿ ೧ ೦ ಕ್ಕೆ' at lines 152-153 of vol3/html/rig_3_1.md is the title of the Pīṭhike (ಪೀಠಿಕೆ misread). The inserted Pīṭhike (source lines 158-275) starts right after it, so nothing is missing before it; the source is not changed, the heading '## ಪೀಠಿಕೆ' / '## Preface (Pīṭhike)' stands in the .md files.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (88 entries, 12 sūktas, pp. 1–641); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (88 entries, 12 sūktas, pp. 1–641); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

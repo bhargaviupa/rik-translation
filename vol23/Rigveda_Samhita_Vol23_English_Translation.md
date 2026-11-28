@@ -27,28 +27,6 @@ Translator,
 H. P. Venkata Rao,
 Āsthāna Mahāvidvān
 
-### Printed p. 1
-
-Om. Śrī 9.
-
-Obeisance to the Great Lord of the Hosts (Gaṇādhipati).
-
-I bow to the elephant-faced one, whom the gods led by Vāgīśa (the Lord of Speech) bow to at the start of every undertaking, and so become successful.
-
-I revere Vidyātīrtha-Maheśvara, whose breath the Vedas are, and who made the whole world out of the Vedas.
-
-The Veda is Śiva and Śiva is the Veda; one who studies the Veda is Sadāśiva. Therefore one should always, with every effort, recite the Veda alone.
-
-Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 23.
-
-Fifth Aṣṭaka, Sixth Adhyāya.
-
-Chapters 6–8 of the fifth Aṣṭaka. Chapter 1 of the sixth Aṣṭaka. Sūktas 81–104 of the seventh Maṇḍala. Sūktas 1–20 of the eighth Maṇḍala.
-
-Of the sūktas seen by the seer Vasiṣṭha in the seventh Maṇḍala, the seven sūktas 75–81 have Uṣas as deity. Of these, the six sūktas 75–80 have already been explained in the previous part. This chapter begins with the last sūkta, 81. Since the description of the goddess Uṣas has been set out at length in Ṛ. Saṃ. Part 5, pp. 560–563, and elsewhere, no special explanation is needed here. Therefore only the word-meanings and the purport of the Ṛks, together with the explanation of difficult words, are given.
-
-### Printed p. 2
-
 ## Table of Contents
 
 ### The Sixth Adhyāya of the Fifth Aṣṭaka.
@@ -226,6 +204,28 @@ Derivation (nirvacana) of the passage ⟦ಸುವಾಸ್ತ್ವಾ ಅಧ�
 ### Here ends the First Adhyāya of the Sixth Aṣṭaka.
 
 ---
+
+### Printed p. 1
+
+Om. Śrī 9.
+
+Obeisance to the Great Lord of the Hosts (Gaṇādhipati).
+
+I bow to the elephant-faced one, whom the gods led by Vāgīśa (the Lord of Speech) bow to at the start of every undertaking, and so become successful.
+
+I revere Vidyātīrtha-Maheśvara, whose breath the Vedas are, and who made the whole world out of the Vedas.
+
+The Veda is Śiva and Śiva is the Veda; one who studies the Veda is Sadāśiva. Therefore one should always, with every effort, recite the Veda alone.
+
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 23.
+
+Fifth Aṣṭaka, Sixth Adhyāya.
+
+Chapters 6–8 of the fifth Aṣṭaka. Chapter 1 of the sixth Aṣṭaka. Sūktas 81–104 of the seventh Maṇḍala. Sūktas 1–20 of the eighth Maṇḍala.
+
+Of the sūktas seen by the seer Vasiṣṭha in the seventh Maṇḍala, the seven sūktas 75–81 have Uṣas as deity. Of these, the six sūktas 75–80 have already been explained in the previous part. This chapter begins with the last sūkta, 81. Since the description of the goddess Uṣas has been set out at length in Ṛ. Saṃ. Part 5, pp. 560–563, and elsewhere, no special explanation is needed here. Therefore only the word-meanings and the purport of the Ṛks, together with the explanation of difficult words, are given.
+
+### Printed p. 2
 
 ## Sūkta 81 (Maṇḍala 7)
 
