@@ -75,7 +75,8 @@
 ---
 
 ## Preface (Pīṭhike)
-### Printed p. iii
+
+### Printed p. i
 
 This part of the Ṛgveda Saṃhitā, which contains the fourth adhyāya of the first aṣṭaka, comprises Sūktas 47–61 of the first Maṇḍala. Of these, the seer of Sūktas 47–50 is the ṛṣi Praskaṇva Kāṇva; of Sūktas 51–57, the ṛṣi Savya Āṅgirasa; and of Sūktas 58–61, the ṛṣi Nodhā Gautama. As we have already explained, the seers of this Maṇḍala are called Śatarcins, that is, each of them is the seer of about a hundred Ṛks.
 
@@ -91,6 +92,8 @@ Concerning the ṛṣi Nodhā Gautama, Yāska in his Nirukta, explaining the exp
 —so he says, in explaining this reasoning.
 
 The ṛṣi Nodhā is a son of the ṛṣi Gotama, or a descendant of Gotama. This ṛṣi is famed as the seer of Sūktas 58–64 of the first Maṇḍala of the Ṛksaṃhitā (74 Ṛks), of the 88th Sūkta of the eighth Maṇḍala (6 Ṛks), and of the 93rd Sūkta of the ninth Maṇḍala (5 Ṛks), in all 85 Ṛks. He is spoken of in many places in the Ṛksaṃhitā itself—
+
+### Printed p. ii
 
 तंत्वा वयं पतिमग्ने रयीणां प्रशंसामो मतिभिर्गोतमासः । अशुं न वाजंभरं मर्जयंतः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*taṃtvā vayaṃ patimagne rayīṇāṃ praśaṃsāmo matibhirgotamāsaḥ | aśuṃ na vājaṃbharaṃ marjayaṃtaḥ prātarmakṣū dhiyāvasurjagamyāt ‖*)
 (Ṛ. Saṃ. 1-60-5)
