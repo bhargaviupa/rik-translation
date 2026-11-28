@@ -71,7 +71,7 @@ def main():
             total += c; out += d
         if [x['src'] for x in out] != [x['src'] for x in items]: sys.exit('the contents answer does not match the input (src order/count)')
         pathlib.Path(ROOT, f'vol{vol}', 'contents_en.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf8')
-        fe['contents'] = {'heading': ['॥ Śrīḥ ॥', f'Contents of the {cfg.d.get("vol_ordinal", str(vol) + "th")} Volume of the Ṛgveda-saṃhitā'], 'page_note': 'Page numbers are the pages of this book.'}
+        fe['contents'] = {'heading': ['॥ Śrīḥ ॥', f'Contents of the {cfg.d.get("vol_ordinal", f"{vol}{'th' if 10 <= vol % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(vol % 10, 'th')}")} Volume of the Ṛgveda-saṃhitā'], 'page_note': 'Page numbers are the pages of this book.'}
     fe['_doc'] = 'English front matter of the volume (api_frontmatter.py; a draft for the editor). Strings may contain {{fn: text}} = a footnote. Read by publish/volbook.py (English PDF).'
     p = pathlib.Path(ROOT, f'vol{vol}', 'frontmatter_en.json')
     old = json.loads(p.read_text(encoding='utf8')) if p.exists() else {}
