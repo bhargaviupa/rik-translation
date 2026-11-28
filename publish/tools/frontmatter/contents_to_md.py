@@ -18,7 +18,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import content
 KD = dict(zip('೦೧೨೩೪೫೬೭೮೯', '0123456789'))
 def build(n):
     cfg = json.loads((ROOT / f'vol{n}/pubcfg.json').read_text(encoding='utf8')); c = cfg['contents']
-    en = {e['src']: e for e in json.loads((ROOT / cfg['contents_en']).read_text(encoding='utf8'))}
+    en = {e['src']: e for e in json.loads((ROOT / cfg.get('contents_en', f'vol{n}/contents_en.json')).read_text(encoding='utf8'))}
+    tr = ROOT / f'vol{n}/contents_src/contents_kn.md'          # the user's scan transcription, where there is one (end line: 'end of contents')
+    if tr.exists() and 'source' not in c: c = {**c, 'source': f'vol{n}/contents_src/contents_kn.md', 'end': 'end of contents'}
     lines = (ROOT / c.get('source', cfg['supplied_md'])).read_text(encoding='utf-8').split('\n')
     fxp = ROOT / c['fixes'] if c.get('fixes') else None
     f = json.loads(fxp.read_text(encoding='utf8')) if fxp and fxp.exists() else {}

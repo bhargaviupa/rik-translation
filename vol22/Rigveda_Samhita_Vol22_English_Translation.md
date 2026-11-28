@@ -364,6 +364,242 @@ Bṛ. De.—Bṛhaddevatā
 
 Of the seventh maṇḍala, the fourteen sūktas from the 18th to the 31st are all addressed to Indra. Of these, sūktas 18 and 19 are included in the preceding adhyāya, that is, in Ṛ. Saṃ. Part 21. Therefore the twelve sūktas from 20 to 31 in this part are in praise of Indra. Since we have described Indra at length in Ṛ. Saṃ. Part 5, pp. 569-582, and Part 16, pp. 631-683, and elsewhere, from here onwards particular matters will be described only where the need appears.
 
+## Table of Contents
+
+### The Third Adhyāya of the Fifth Aṣṭaka.
+
+### The Seventh Maṇḍala.
+
+**20 — The twentieth sūkta, beginning ⟦ಉಗ್ರೋ ಜಜ್ಞೇ⟧** — p. 1
+
+Introduction to the sūkta. — p. 1
+
+The application (viniyoga), the seer, deity and metres, etc. — p. 2
+
+**21 — The twenty-first sūkta, beginning ⟦ಅಸಾವಿ ದೇವಂ⟧** — p. 14
+
+The Nirukta on the Ṛk beginning ⟦ನ ಯೋತವ ಇಂದ್ರ⟧. — p. 19
+
+**22 — The twenty-second sūkta, beginning ⟦ಪಿಬಾ ಸೋಮಮಿಂದ್ರ⟧** — p. 26
+
+**23 — The twenty-third sūkta, beginning ⟦ಉದು ಬ್ರಹ್ಮಾಣಿ⟧** — p. 35
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಯೋನಿಷ್ಟ ಇಂದ್ರ ಸವನೇ⟧** — p. 43
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಆ ತೇ ಮಹಃ⟧** — p. 50
+
+**26 — The twenty-sixth sūkta, beginning ⟦ನ ಸೋಮ ಇಂದ್ರ⟧** — p. 57
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಇಂದ್ರಂ ನರೋ ನೇಮಧಿತಾ⟧** — p. 63
+
+**28 — The twenty-eighth sūkta, beginning ⟦ಬ್ರಹ್ಮಾಣ ಇಂದ್ರ⟧** — p. 69
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಅಯಂ ಸೋಮ ಇಂದ್ರ⟧** — p. 74
+
+**30 — The thirtieth sūkta, beginning ⟦ಆ ನೋ ದೇವ⟧** — p. 80
+
+**31 — The thirty-first sūkta, beginning ⟦ಪ್ರ ವ ಇಂದ್ರಾಯ⟧** — p. 86
+
+**32 — The thirty-second sūkta, beginning ⟦ನೋ ಷು ತ್ವಾ⟧** — p. 97
+
+**33 — The thirty-third sūkta, beginning ⟦ಶ್ವಿತ್ಯಂಚೋ ಮಾ⟧** — p. 126
+
+The birth-story of the seer Vasiṣṭha. — p. 138
+
+The Nirukta on the Ṛk beginning ⟦ಉತಾಪಿ ಮೈತ್ರಾವರುಣ⟧. — p. 140
+
+Etymology and explanation of the meaning of the word ⟦ಉರ್ವಶೀ⟧. — p. 140
+
+Etymology of the word ⟦ಅಪ್ಸರಾ⟧. — p. 141
+
+The manner of Vasiṣṭha's origin as told in the Ṛgveda. — p. 142
+
+The manner of Vasiṣṭha's origin as told in the Bṛhaddevatā. — p. 143
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಪ್ರ ಶುಕ್ರೈತು⟧** — p. 148
+
+Etymology and explanation of the meaning of the word ⟦ಋಭ್ನ⟧. — p. 158
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಶಂ ನ ಇಂದ್ರಾಗ್ನೀ⟧** — p. 167
+
+### Here ends the Third Adhyāya of the Fifth Aṣṭaka.
+
+### The Fourth Adhyāya.
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಪ್ರ ಬ್ರಹ್ಮೈತು⟧** — p. 185
+
+The subject that the Āditya (the Sun) is the cause of rain. — p. 187
+
+Explanation of the meaning of the word ⟦ಪದವೀ⟧. — p. 189
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಆ ವೋ ವಾಹಿಷ್ಠಃ⟧** — p. 197
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಉದು ಷ್ಯ ದೇವಃ⟧** — p. 205
+
+Explanation of the meaning of the words ⟦ವಾಜಿನಃ⟧, ⟦ಮಿತ್ರದ್ರುವಃ⟧ and ⟦ಸ್ವರ್ಕಾಃ⟧. — p. 214
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಊರ್ಧ್ವೋ ಅಗ್ನಿಃ⟧** — p. 215
+
+Explanation of the meaning of the word ⟦ಬೀರಿಟೇ⟧. — p. 218
+
+The Nirukta on the Ṛk beginning ⟦ಪ್ರ ವಾವೃಜೇ⟧. — p. 219
+
+The formation of the word ⟦ವಸು⟧, etc. — p. 221
+
+The Nirukta on the Ṛk beginning ⟦ಜ್ಯಾಯೋ ಅತ್ರ⟧. — p. 221
+
+**40 — The fortieth sūkta, beginning ⟦ಓ ಶ್ರುಷ್ಟಿಃ⟧** — p. 226
+
+**41 — The forty-first sūkta, beginning ⟦ಪ್ರಾತರಗ್ನಿಂ⟧** — p. 234
+
+The subject of the deity Bhaga. — p. 235
+
+The Nirukta on the Ṛk beginning ⟦ಪ್ರಾತರ್ಜಿತಂ⟧. — p. 237
+
+**42 — The forty-second sūkta, beginning ⟦ಪ್ರ ಬ್ರಹ್ಮಾಣಃ⟧** — p. 242
+
+**43 — The forty-third sūkta, beginning ⟦ಪ್ರ ವೋ ಯಜ್ಞೇಷು⟧** — p. 249
+
+**44 — The forty-fourth sūkta, beginning ⟦ದಧಿಕ್ರಾಂ ವಃ⟧** — p. 255
+
+The subject of the deity called ⟦ದಧಿಕ್ರಾ⟧. — p. 256
+
+**45 — The forty-fifth sūkta, beginning ⟦ಆ ದೇವೋ ಯಾತು⟧** — p. 262
+
+**46 — The forty-sixth sūkta, beginning ⟦ಇಮಾ ರುದ್ರಾಯ⟧** — p. 267
+
+Introduction to the sūkta: the subject of the deity Rudra. — p. 267
+
+Etymology of the word ⟦ರುದ್ರ⟧. — p. 272
+
+The Nirukta on the Ṛk beginning ⟦ಯಾ ತೇ ದಿದ್ಯುತ್⟧. — p. 275
+
+**47 — The forty-seventh sūkta, beginning ⟦ಆಪೋ ಯಂ ವಃ⟧** — p. 277
+
+The subject of the deity ⟦ಅಪಾಂ ನಪಾತ್⟧. — p. 280
+
+Explanation of the meaning and etymology of the word ⟦ಪವಿತ್ರ⟧, etc. — p. 282
+
+**48 — The forty-eighth sūkta, beginning ⟦ಋಭುಕ್ಷಣೋ ವಾಜಾ⟧** — p. 284
+
+**49 — The forty-ninth sūkta, beginning ⟦ಸಮುದ್ರಜ್ಯೇಷ್ಠಾಃ⟧** — p. 920
+
+Explanation of the meaning of the word ⟦ಸಮುದ್ರಜ್ಯೇಷ್ಠಾಃ⟧. — p. 291
+
+The matter of Agni hiding in the waters. — p. 296
+
+**50 — The fiftieth sūkta, beginning ⟦ಆ ಮಾಂ ಮಿತ್ರಾವರುಣಾ⟧** — p. 298
+
+**51 — The fifty-first sūkta, beginning ⟦ಆದಿತ್ಯಾನಾಮವಸಾ⟧** — p. 303
+
+Introduction to the sūkta: the subject of the Ādityas. — p. 303
+
+Etymology and explanation of the meaning of the word ⟦ಆದಿತ್ಯ⟧. — p. 303
+
+Who are the Ādityas, and what is the limit of their number? — p. 305
+
+**52 — The fifty-second sūkta, beginning ⟦ಆದಿತ್ಯಾಸೋ ಅದಿತಯಃ⟧** — p. 311
+
+**53 — The fifty-third sūkta, beginning ⟦ಪ್ರ ದ್ಯಾವಾ ಯಜ್ಞೈಃ⟧** — p. 315
+
+**54 — The fifty-fourth sūkta, beginning ⟦ವಾಸ್ತೋಷ್ಪತೇ⟧** — p. 319
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಅಮೀವಹಾ⟧** — p. 323
+
+Etymology of the word ⟦ವಾಸ್ತೋಷ್ಪತಿ⟧ and the Nirukta on the Ṛk beginning ⟦ಅಮೀವಹಾ⟧. — p. 326
+
+The subject of the dog called Sārameya. — p. 327
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಕೇ ಈಂ ವ್ಯಕ್ತಾ ನರಃ⟧** — p. 333
+
+Introduction to the sūkta: the subject of the Marut deities. — p. 333
+
+The companionship between Indra and the Maruts. — p. 335
+
+Special explanation of the Marut deities. — p. 336
+
+Etymology of the word ⟦ಮರುತ್⟧. — p. 337
+
+Explanation of the Marut deities as they are found in the sūktas and in the Ṛks. — p. 337
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಮಧ್ವೋ ವಃ⟧** — p. 367
+
+**58 — The fifty-eighth sūkta, beginning ⟦ಪ್ರ ಸಾಕಮುಕ್ಷೇ⟧** — p. 375
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಯಂ ತ್ರಾಯಧ್ವೇ⟧** — p. 382
+
+The special meaning of the Ṛk beginning ⟦ತ್ರ್ಯಂಬಕಂ ಯಜಾಮಹೇ⟧, and its application (viniyoga), the manner of its recitation, etc. — p. 395
+
+### Here ends the Fourth Adhyāya of the Fifth Aṣṭaka.
+
+### The Fifth Adhyāya.
+
+**60 — The sixtieth sūkta, beginning ⟦ಯದದ್ಯ ಸೂರ್ಯ⟧** — p. 397
+
+Introduction to the sūkta: the subject of the Sun deity. — p. 397
+
+The account of the Sun in the Ṛks of the Ṛgveda, etc. — p. 400
+
+Discussion of Mitra and Varuṇa. — p. 402
+
+**61 — The sixty-first sūkta, beginning ⟦ಉದ್ವಾಂ ಚಕ್ಷುರ್ವರುಣ⟧** — p. 425
+
+**62 — The sixty-second sūkta, beginning ⟦ಉತ್ಸೂರ್ಯೋ ಬೃಹತ್⟧** — p. 434
+
+**63 — The sixty-third sūkta, beginning ⟦ಉದ್ವೇತಿ ಸುಭಗಃ⟧** — p. 441
+
+Etymology of the word ⟦ಪಾಥಃ⟧. — p. 447
+
+**64 — The sixty-fourth sūkta, beginning ⟦ದಿವಿ ಕ್ಷಯಂತಾ⟧** — p. 448
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಪ್ರತಿ ವಾಂ ಸೂರೇ⟧** — p. 455
+
+**66 — The sixty-sixth sūkta, beginning ⟦ಪ್ರ ಮಿತ್ರಯೋಃ⟧** — p. 461
+
+Explanation of the meaning of the word ⟦ತುವಿಜಾತೆ⟧, etc. — p. 463
+
+**67 — The sixty-seventh sūkta, beginning ⟦ಪ್ರತಿ ವಾಂ ರಥಂ⟧** — p. 482
+
+Introduction to the sūkta: the origin of the Aśvin deities. — p. 482
+
+Description of the chariot of the Aśvin deities, etc. — p. 484
+
+The helps given by the Aśvin deities. — p. 486
+
+Explanation of the helps given by the Aśvin deities to Cyavāna, Kali, Vimada, Kṛṣṇa, Bhujyu, Viśpalā, Ṛjrāśva, Pārāvṛja, Rebha, Vandana, Kakṣīvān, Atri, Vadhrimatī, Ghoṣā, Śayu, Pedu and others. — p. 486
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಆ ಶುಭ್ರಾ ಯಾತಂ⟧** — p. 502
+
+**69 — The sixty-ninth sūkta, beginning ⟦ಆ ವಾಂ ರಥಃ⟧** — p. 512
+
+**70 — The seventieth sūkta, beginning ⟦ಆ ವಿಶ್ವವಾರಾ⟧** — p. 522
+
+**71 — The seventy-first sūkta, beginning ⟦ಅಪ ಸ್ವಸುರುಷಸಃ⟧** — p. 530
+
+**72 — The seventy-second sūkta, beginning ⟦ಆ ಗೋಮತಾ⟧** — p. 536
+
+Discussion of the kinship between the seer Vasiṣṭha and the Aśvin deities. — p. 539
+
+**73 — The seventy-third sūkta, beginning ⟦ಅತಾರಿಷ್ಮ⟧** — p. 544
+
+**74 — The seventy-fourth sūkta, beginning ⟦ಇಮಾ ಉ ವಾಂ⟧** — p. 551
+
+**75 — The seventy-fifth sūkta, beginning ⟦ವ್ಯುಷಾ ಆವೋ ದಿವಿಜಾ⟧** — p. 558
+
+**76 — The seventy-sixth sūkta, beginning ⟦ಉದು ಜ್ಯೋತಿರಮೃತಂ⟧** — p. 567
+
+**77 — The seventy-seventh sūkta, beginning ⟦ಉಪೋ ರುರುಚೇ⟧** — p. 576
+
+**78 — The seventy-eighth sūkta, beginning ⟦ಪ್ರತಿ ಕೇತವಃ⟧** — p. 584
+
+**79 — The seventy-ninth sūkta, beginning ⟦ವ್ಯುಷಾ ಆವಃ ಪಥ್ಯಾ⟧** — p. 590
+
+**80 — The eightieth sūkta, beginning ⟦ಪ್ರತಿ ಸ್ತೋಮೇಭಿಃ⟧** — p. 596
+
+### Here ends the Fifth Adhyāya of the Fifth Aṣṭaka.
+
+---
+
 ## Sūkta 20 (Maṇḍala 7)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
