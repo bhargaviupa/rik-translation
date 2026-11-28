@@ -6,3 +6,5 @@
 - 2026-11-19: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en latin 2; every change is a row of review/refs_applied.tsv.
 
 - 2026-11-26: `tools/rv/kn_full.py 4` made `vol4/Rigveda_Samhita_Vol4_Kannada_Text.md` from vol4/html/rig_4_1.md + rig_4_2.md: pages 2–608, 602 with text, gaps: 5 (187, 227, 304, 326, 534: no running head of their own); picture blocks collapsed: none. Gates passed (page markers complete/in order; digit multiset per page equal to the supplied page; no Kannada letter lost apart from normalised label wording). Details: `vol4/review/kn_full_notes.md`. No English file touched; reference names not yet unified in this file (`refs_apply.py 4 --scripts kannada` preview only).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (79 entries, 14 sūktas, pp. 1–573); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
