@@ -355,6 +355,20 @@ def backlinks(doc):
         return f'{m.group(1)[:-1]} hl"{m.group(2)[:-1]} data-bm="{plain}">{m.group(3)}<a class="toplink" href="#{target}">↑ Contents</a>{m.group(4)}'
     return _BL_HEAD.sub(rep, doc), n[0]
 
+def generated_to_end(doc):
+    """A list that a builder generates from its own headings (index of sūktas/Ṛks, "Contents" made by us) never stands in the front matter (user,
+    Nov 28 2026, REQUIREMENTS A4 rule 19): the builders mark it <section class="toc gen">; it is moved to the end of the book as
+    <section class="toc endtoc"> headed "Contents of this book".  The original's own contents (translated, with the pages of this book) is the one
+    printed in front; it is another section and is not touched.  Returns (doc, number moved)."""
+    moved = []
+    def take(m):
+        moved.append(re.sub(r'<h2>[^<]*</h2>', '<h2>Contents of this book</h2>', m.group(0), count=1).replace('class="toc gen"', 'class="toc endtoc"', 1)); return ''
+    doc = re.sub(r'<section class="toc gen">.*?</section>', take, doc, flags=re.S)
+    if moved:
+        i = doc.rindex('</body>') if '</body>' in doc else len(doc)
+        doc = doc[:i] + '\n'.join(moved) + '\n' + doc[i:]
+    return doc, len(moved)
+
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
     Prints one line of counts, so that each build shows what was done."""
@@ -364,6 +378,7 @@ def fix(doc, quiet=False, stamp_it=True):
     b0 = doc.count('<strong>'); doc = plain_sentences(doc); c['bold sentences and words set plain'] = b0 - doc.count('<strong>')
     doc = label_paragraphs(doc); c['label paragraphs'] = doc.count('<p class="only-strong">')
     doc = join_page_turns(doc); c['paragraphs joined over a page turn'] = doc.count('<span class="pgmark"')
+    doc, c['generated lists moved to the end'] = generated_to_end(doc)
     doc = toc_tables(contents_sections(doc)); c['contents tables'] = doc.count('<table class="contents">')
     doc = lists(doc); c['lists continued'] = doc.count('<ol class="cont"')
     doc = headings(doc); c['two-line headings'] = doc.count('class="ht1"')
