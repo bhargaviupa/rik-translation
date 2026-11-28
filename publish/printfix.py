@@ -47,10 +47,11 @@ def contents_sections(doc):
     """Old builders: a section of the body headed '… Table of Contents' (the original's contents pages, translated) is set as the table.
     An entry is a paragraph ending in '— p. N'; '**Chapter 4 — Title** text' gives the number.  The page printed is the page of THIS book
     (link to the mark of the original's page N), as REQUIREMENTS C9 asks; where that page has no mark, the cell is empty."""
-    ids = set(re.findall(r'<div class="pgmark" id="(p[0-9ivxlc]+)"', doc))
+    ids = set(re.findall(r'<div class="pgmark" id="(p[0-9ivxlc]+)"', doc)) | set(re.findall(r'<h3 class="pg" id="(p[0-9ivxlc]+)"', doc))      # volbook: the page heading h3.pg is the mark
     def sec(m):
+        sect = m.group(2).replace('⟦', '').replace('⟧', '')          # the Sanskrit of an entry is already set in italics (⟦ ⟧ only marks it in the md)
         rows, pre, end, nlast = [], '', 0, 0        # the table ends with the last entry that has a page; what follows (a key to abbreviations …) stays as it is
-        for part in re.finditer(r'<div class="pgmark"[^>]*></div>|<p[^>]*>(.*?)</p>|<(h3|h4)[^>]*>(.*?)</\2>|<(ul|ol|blockquote|table)\b.*?</\4>', m.group(2), flags=re.S):
+        for part in re.finditer(r'<div class="pgmark"[^>]*></div>|<p[^>]*>(.*?)</p>|<(h3|h4)[^>]*>(.*?)</\2>|<(ul|ol|blockquote|table)\b.*?</\4>', sect, flags=re.S):
             t = part.group(0)
             if t.startswith('<div'): pre += t; continue
             if part.group(2): rows.append({'kind': 'head', 'html': '<strong>' + part.group(3) + '</strong>', 'pre': pre}); pre = ''; continue
@@ -58,6 +59,8 @@ def contents_sections(doc):
             inner = part.group(1); e = _ENTRY.match(inner); body = e.group(1) if e else inner; no = ''
             lead = _LEAD.match(body)
             if lead: no = lead.group(1); body = '<strong>' + lead.group(2) + '</strong> ' + body[lead.end():]
+            elif re.match(r'^\s*\d+ — [^<]*sūkta', body):          # the bold of a sūkta entry already set plain by an earlier step (volbook)
+                pl = re.match(r'^\s*(\d+) — (.*?)\s*$', body, re.S); no = pl.group(1); body = '<strong>' + pl.group(2) + '</strong>'
             elif e and not body.lstrip().startswith('<strong>'):
                 # an entry that opens with the name of a section which is a heading later in the book ("The counter-view (uttara-paksha): …"):
                 # the opening words up to the colon or dash are set in bold (user, Nov 26 2026)
@@ -68,7 +71,7 @@ def contents_sections(doc):
             rows.append(row)
             if e: end, nlast = part.end(), len(rows)
         if sum(1 for r in rows if r.get('href')) < 3: return m.group(0)          # not a contents list after all
-        return m.group(1) + contents_table(rows[:nlast]) + m.group(2)[end:]
+        return m.group(1) + contents_table(rows[:nlast]) + sect[end:]
     return _SEC.sub(sec, doc)
 _ORIGNAMES = r'(?:P[ūu]rva-?)?P[īi][ṭt]hik[eāa]|Munnu[ḍd]i|Upodgh[āa]ta|Bh[āa][ṣs]ya-?bh[ūu]mik[āa]|Anukrama[ṇn]ik[āa]|Pari[śs]i[ṣs][ṭt]a'
 _HEAD = re.compile(r'<(h1|h2) class="(part|book|chapter)([^"]*)"([^>]*)>(.*?)</\1>', re.S)

@@ -1048,3 +1048,5 @@
 | 696 | `(Śa. Brā. 4-[?]-[?]-[?], as read "೪-೩-೩-೧೦" [?]; the opening is doubtful [?].)` → `(Śa. Brā. 4-2-3-10.)` | SECOND-PASS Q1: Kannada p.696 ಶ. ಬ್ರಾ. 4-2-3-10 after ukthebhyo hy enaṃ gṛhṇāṇi; doubt clause removed (q236) |
 | 696 | `(Ai. Brā. 4-12, as read "೪-೧೩" [?].)` → `(Ai. Brā. 4-12.)` | SECOND-PASS Q1: Kannada p.696 ಐ. ಬ್ರಾ. 4-12 (q241) |
 - 2026-11-28 front matter: the editor's Pīṭhike (source lines 378-470 of vol10/html/rig_10_1.html) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 15 sūktas, pp. 1–697); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

@@ -227,35 +227,267 @@ To publish in simple Kannada, with criticism and translation, the Ṛgsaṃhitā
 
 Mysore, Vikṛti year, Āṣāḍha, *ba.* tenth, Sunday, **9-7-1950** — **H. P. Venkata Rao, Āsthāna Mahāvidvān**, translator. (as printed)
 
-## Table of contents (Viṣayānukramaṇike), printed pp. x–xv (PDF 16–20)
+## Table of Contents
 
-The table gives for each Sūkta its incipit, its topics and the printed page on which each topic begins (page numbers as printed): 
+**122 — The one hundred twenty-second sūkta, beginning ⟦ಪ್ರ ವಃ ಪಾಂತಂ⟧** — p. 1
 
-| Sūkta | Incipit | Printed page where it begins |
-|---|---|---|
-| 122 | *pra vaḥ pāntam* | 1 |
-| 123 | *pṛthū rathaḥ* | 71 |
-| 124 | *uṣā ucchantī* | 128 |
-| 125 | *prātā ratnaṃ* | 188 |
-| 126 | *amandān* | 219 |
-| 127 | *agniṃ hotāraṃ* | 249 |
-| 128 | *ayaṃ jāyata* | 321 |
-| 129 | *yaṃ tvaṃ rathaṃ* | 364 |
-| 130 | *endra yāhy upa* [?] | 417 |
-| 131 | *indrāya hi* | 466 |
-| 132 | *tvayā vayaṃ* | 501 |
-| 133 | *ubhe punāmi* | 534 |
-| 134 | *ā tvā juvaḥ* | 566 |
-| 135 | *stīrṇaṃ barhiḥ* | 606 |
-| 136 | *pra su jyeṣṭhaṃ* | 664 |
+An account of the seer of the sūkta, the seer ⟦ಕಕ್ಷೀವಾನ್⟧. — p. 1
 
-(The incipits are those printed in the table, in Kannada letters; the ordinals "ನೂರ ಇಪ್ಪತ್ತೆರಡನೆಯ … ನೂರ ಮೂವತ್ತಾರನೆಯ ಸೂಕ್ತವು" run from 122 to 136, so the volume covers Sūktas 122–136; the last topic in the table, on the *stomas* (hymns' nature and greatness), is on p. 697.)
+The application (viniyoga) of the sūkta. — p. 3
 
-The topics listed under **Sūkta 122** are: Kakṣīvān, the seer of the Sūkta, his life (p. 1); the application of the Sūkta (3); the seer, deity and metres (4); the various usages of the word *asura* (8); the formation of the word *parvate* and so on (18); the ancient story of the seer Kakṣīvān being the son of the woman Uśik (24); the story of Ghoṣā, daughter of Kakṣīvān (29); the explanation of the word *vrādhataḥ* and so on (46); the various meanings and usages of the word *śardha* (54); the matter of how the word *asme* is used in all seven cases, with examples (63).
+The seer, deity and metres. — p. 4
 
-Other topics in the table, with their printed pages, include: for Sūkta 123: the meaning of the names of the deity Uṣas, and so on (71); application, seer, deity, metres (73); the etymology and usage of *dakṣiṇā* (75); the meanings of *bhaga* and *jāmi* (92); *purandhi* (96); *kanyā* (114); *bhadra* (123). For Sūkta 124: application (128); seer, deity, metres (129); the various meanings and usages of *nu* (131); Bloomfield's criticism and view on the ṛk *aminatī daivyāni* (138); the various meanings of the word *ṛte* (143); the nature of *uṣo ādarśi* (148); the Gautama seer Nodhas (149); *jāmi* (156); *garta* (161); *asme* (170); *paṇi* (175); *brahma* (186). For Sūkta 125: application, seer, deity, metres (188); the formation of *kakṣīvān* (191); praise of the gift of Svanaya (192); *aṃśu* (201); *nāka* (209); *dakṣiṇā* (213); *sūri* (216). For Sūkta 126: application (219); seer, deity, metres (220); some special points about *stoma* (222); *abhipitve* (230); *prajāḥ* and the name of the Aṅgirases (239); the dialogue between Bhāvayavya and his wife Romaśā (242); *āgadhitā*, *parigadhitā* and so on (243). For Sūkta 127: the style of the seer Parucchepa (249); application (257); seer, deity, metres (258); the etymology of *agni* (260); *jātavedas* (263); Agni's being said to be "the best" among the Aṅgirases (269); *carṣaṇi* (271); *cit* (276); *āyuḥ* (288); *ketu* (293); *atithi* (304). For Sūkta 128: application (321); seer, deity, metres (322); *mātariśvā* (331); *vṛṣabha* (336); *adhvara* (341); *śravas* (353); *viśpati, iḷā, dhūḥ* (357). For Sūkta 129: application (364); seer, deity, metres (365); *indra* (367); *rudra* (379); *indu* (392); *adri* (410). For Sūkta 130: application (417); seer, deity, metres (418); *parāvataḥ* (420); *vāja* (439); the story of Indra's slaying of the Asura Kṛṣṇa (453). For Sūkta 131: application (466); seer, deity, metres (467); *dyumnaṃ sajoṣasaḥ* and other words (471); a discussion of women's right to the Veda (481). For Sūkta 132: application (501); seer, deity, metres (502); *āpya* (509); the Aṅgirasa seers (522); *indrāparvatā* (531). For Sūkta 133: application (534); seer, deity, metres (535); *vailasthāna* (538); *piśāci, rakṣas* (549); the Rākṣasas Śuṣṇa, Śambara, Pipru, Namuci, Dhuni, Cumuri (550); the Yātudhānas (553); *bhūta, piśāca* (554); the story of Dyāvāpṛthivī being frightened on seeing Agni (559); the special application of the ṛk *vanoti hi* (564). For Sūkta 134: application, seer, deity, metres (566); the matter of Vāyu's being the deity of the middle region (568); Max Müller's explanation of the word *sūnṛtā* (570); *iradhyai* (576); *purandhi* in particular, with examples (582); *śukrāsaḥ, śucayaḥ* (596); the principal place of Vāyu in drinking Soma at the sacrifice (603). For Sūkta 135: application (606); seer, deity, metres (607); the greatness of the *praüga-śastra* (609); *adri* and *grāvan* (614); *ṛtviyaḥ* (621); the ancient story, in the Aitareya Brāhmaṇa and others, on the question of who is to have the first place in the Soma-drinking performed at a sacrifice (624); the order of preparing the Soma-pressing in advance (631); the nature of Soma-juice and the method of preparing it at the sacrifice (637); the *upāṃśugraha, antaryāmagraha, aindravāyavagraha* and so on (650); *vrādhantaḥ* (663). For Sūkta 136: application (664); seer, deity, metres (665); *dhṛta*(?) (668); *ṛta* (673); the order of building the Uttaravedī at a sacrifice and its importance (678); *ānarvāṇam* and the criticism of English scholars (694); the nature of the *ukhā* (695); the nature and greatness of *stomas* (697). (Page numbers are as printed, in the table; the topic-lists are summarised here, and some individual words are in Kannada transliteration of Sanskrit terms as printed.)
+The various usages of the word ⟦ಅಸುರ⟧. — p. 8
 
-The abbreviations page (PDF 21, "ಸಂಕೇತಾಕ್ಷರಗಳ ವಿವರಣೆಯು") lists the same standard abbreviations as in earlier volumes (e.g. Ṛ. Saṃ. = Ṛgveda Saṃhitā; Ai. Brā. = Aitareya Brāhmaṇa; Tai. Saṃ. = Taittirīya Saṃhitā; Ni. = Nirukta; Pā. Sū. = Pāṇini's Sūtras), without any change that I could see.
+The derivation of the form of the word ⟦ಪರ್ವತೆ⟧, etc. — p. 18
+
+The earlier history concerning the seer ⟦ಕಕ್ಷೀವಾನ್⟧ being the son of the woman ⟦ಉಶಿಕ್⟧. — p. 24
+
+The matter of the woman ⟦ಘೋಷಾ⟧, the daughter of ⟦ಕಕ್ಷೀವಂತ⟧. — p. 29
+
+Explanation of the meaning of the word ⟦ವ್ರಾಧತಃ⟧, etc. — p. 46
+
+The various meanings and usages of the word ⟦ಶರ್ಧ⟧. — p. 54
+
+The matter of the word ⟦ಅಸ್ಮೇ⟧ being used in all seven case-endings, with examples. — p. 63
+
+**123 — The one hundred twenty-third sūkta, beginning ⟦ಪೃಥೂ ರಥಃ⟧** — p. 71
+
+Explanation of the meaning of the synonymous names of the deity Uṣas, etc. — p. 71
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 73
+
+The etymology and usage of the word ⟦ದಕ್ಷಿಣಾ⟧, etc. — p. 75
+
+Explanation of the meaning of the words ⟦ಭಗ⟧ and ⟦ಜಾಮಿ⟧. — p. 92
+
+Explanation of the meaning and etymology of the word ⟦ಪುರಂಧಿ⟧, etc. — p. 96
+
+The etymology of the word ⟦ಕನ್ಯಾ⟧. — p. 114
+
+Explanation of the meaning of the word ⟦ಭದ್ರ⟧. — p. 123
+
+**124 — The one hundred twenty-fourth sūkta, beginning ⟦ಉಷಾ ಉಚ್ಛಂತೀ⟧** — p. 128
+
+The application (viniyoga) of the sūkta. — p. 128
+
+The seer, deity and metres. — p. 129
+
+The various meanings and usage of the word ⟦ನು⟧. — p. 131
+
+The criticism and opinion of the scholar Bloomfield on the Ṛk ⟦ಅಮಿನತೀ ದೈವ್ಯಾನಿ⟧. — p. 138
+
+The various meanings of the word ⟦ಋತೆ⟧, etc. — p. 143
+
+The Nirukta and explanation of the meaning of the Ṛk ⟦ಉಪೋ ಅದರ್ಶಿ⟧, etc. — p. 148
+
+The subject of the seer ⟦ನೋಧಾ⟧ Gautama. — p. 149
+
+Explanation of the meaning of the word ⟦ಜಾಮಿ⟧, etc. — p. 156
+
+The various meanings of the word ⟦ಗರ್ತೇ⟧. — p. 161
+
+The usage of the word ⟦ಆಸ್ಮೇ⟧, etc. — p. 170
+
+Explanation of the word ⟦ಪಣಯಃ⟧, etc. — p. 175
+
+The various meanings of the word ⟦ಬ್ರಹ್ಮ⟧, etc. — p. 186
+
+**125 — The one hundred twenty-fifth sūkta, beginning ⟦ಪ್ರಾತಾ ರತ್ನಂ⟧** — p. 188
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 188
+
+The derivation of the form of the word ⟦ಕಕ್ಷೀವಾನ್⟧, etc. — p. 191
+
+The praise of the gift of Svanaya, etc. — p. 192
+
+The various meanings and usages of the word ⟦ಅಂಶು⟧. — p. 201
+
+The derivation of the form of the word ⟦ನಾಕ⟧, etc. — p. 209
+
+The etymology of the word ⟦ದಕ್ಷಿಣಾ⟧, etc. — p. 213
+
+The various meanings of the word ⟦ಸೂರಿ⟧. — p. 216
+
+**126 — The one hundred twenty-sixth sūkta, beginning ⟦ಅಮಂದಾನ್⟧** — p. 219
+
+The application (viniyoga) of the sūkta. — p. 219
+
+The seer, deity and metres. — p. 220
+
+Some special matters concerning the stoma. — p. 222
+
+Explanation and usage of the word ⟦ಅಭಿಪಿತ್ವೇ⟧. — p. 230
+
+The matter of the word ⟦ಪಜ್ರಾಃ⟧ being a name of the Aṅgirases. — p. 239
+
+The dialogue between Bhāvayavya and his wife Romaśā. — p. 242
+
+Explanation of the words ⟦ಆಗಧಿತಾ⟧, ⟦ಪರಿಗಧಿತಾ⟧, etc. — p. 243
+
+**127 — The one hundred twenty-seventh sūkta, beginning ⟦ಅಗ್ನಿಂ ಹೋತಾರಂ⟧** — p. 249
+
+The style of the seer Parucchepa, explanation, etc. — p. 249
+
+The application (viniyoga) of the sūkta. — p. 257
+
+The seer, deity and metres. — p. 258
+
+The etymology of the word ⟦ಅಗ್ನಿ⟧. — p. 260
+
+The etymology and meaning of the word ⟦ಜಾತವೇದಃ⟧. — p. 263
+
+The matter of Agni being the foremost among the Aṅgiras seers. — p. 269
+
+Explanation of the meaning of the word ⟦ಚರ್ಷಣೀ⟧, etc. — p. 271
+
+The many meanings of the word ⟦ಚಿತ್⟧. — p. 276
+
+Explanation of the meaning of the word ⟦ಆಯುಃ⟧, etc. — p. 288
+
+Explanation of the word ⟦ಕೇತು⟧. — p. 293
+
+The etymology of the word ⟦ಅತಿಥಿ⟧, etc. — p. 304
+
+**128 — The one hundred twenty-eighth sūkta, beginning ⟦ಅಯಂ ಜಾಯತ⟧** — p. 321
+
+The application (viniyoga) of the sūkta. — p. 321
+
+The seer, deity and metres. — p. 322
+
+Explanation of the word ⟦ಮಾತರಿಶ್ವಾ⟧, etc. — p. 331
+
+Explanation of the meaning of the word ⟦ವೃಷಭ⟧, etc. — p. 336
+
+Explanation of the meaning of the word ⟦ಅಧ್ವರ⟧. — p. 341
+
+Explanation of the meaning of the word ⟦ಶ್ರವಃ⟧, etc. — p. 353
+
+Explanation of the words ⟦ವಿಶ್ಪತಿ⟧, ⟦ಇಳಾ⟧, ⟦ಧೂರ್ತಿಃ⟧ and others. — p. 357
+
+**129 — The one hundred twenty-ninth sūkta, beginning ⟦ಯಂ ತ್ವಂ ರಥಂ⟧** — p. 364
+
+The application (viniyoga) of the sūkta. — p. 364
+
+The seer, deity and metres. — p. 365
+
+The etymology of the word ⟦ಇಂದ್ರ⟧, etc. — p. 367
+
+The etymology of the word ⟦ರುದ್ರ⟧, etc. — p. 379
+
+The etymology of the word ⟦ಇಂದು⟧, etc. — p. 392
+
+The etymology of the word ⟦ಅದ್ರಿ⟧. — p. 410
+
+**130 — The one hundred thirtieth sūkta, beginning ⟦ಏಂದ್ರ ಯಾಹ್ಯುಪ⟧** — p. 417
+
+The application (viniyoga) of the sūkta. — p. 417
+
+The seer, deity and metres. — p. 418
+
+Explanation of the meaning of the word ⟦ಪರಾವತಃ⟧, etc. — p. 420
+
+Explanation of the word ⟦ವಾಜಃ⟧, etc. — p. 439
+
+The matter of Indra destroying the Asura named Kṛṣṇa. — p. 453
+
+**131 — The one hundred thirty-first sūkta, beginning ⟦ಇಂದ್ರಾಯ ಹಿ⟧** — p. 466
+
+The application (viniyoga) of the sūkta. — p. 466
+
+The seer, deity and metres. — p. 467
+
+Explanation of the words ⟦ದ್ಯುಮ್ನಂ⟧, ⟦ಸಜೋಷಸಃ⟧, etc. — p. 471
+
+A discussion on the right of women to the Veda. — p. 481
+
+**132 — The one hundred thirty-second sūkta, beginning ⟦ತ್ವಯಾ ವಯಂ⟧** — p. 501
+
+The application (viniyoga) of the sūkta. — p. 501
+
+The seer, deity and metres. — p. 502
+
+Explanation of the word ⟦ಆಪ್ರ⟧. — p. 509
+
+The subject of the Aṅgiras seers. — p. 522
+
+Translation of the meaning of the word ⟦ಇಂದ್ರಾಪರ್ವತಾ⟧, etc. — p. 531
+
+**133 — The one hundred thirty-third sūkta, beginning ⟦ಉಭೇ ಪುನಾಮಿ⟧** — p. 534
+
+The application (viniyoga) of the sūkta. — p. 534
+
+The seer, deity and metres. — p. 535
+
+Explanation of the word ⟦ವೈಲಸ್ಥಾನ⟧, etc. — p. 538
+
+Explanation of the matters of ⟦ಪಿಶಾಚಿ⟧, ⟦ರಕ್ಷಃ⟧, etc. — p. 549
+
+The subject of the demons ⟦ಶುಷ್ಣ⟧, ⟦ಶಂಬರ⟧, ⟦ಪಿಪ್ರು⟧, ⟦ನಮುಚಿ⟧, ⟦ಧುನಿ⟧, ⟦ಚುಮುರಿ⟧, etc. — p. 550
+
+The subject of the ⟦ಯಾತುಧಾನ⟧s. — p. 553
+
+The matters of ⟦ಭೂತ⟧, ⟦ಪಿಶಾಚ⟧, etc. — p. 554
+
+The matter of Heaven and Earth being frightened on seeing Agni. — p. 559
+
+The special application (viniyoga) of the Ṛk ⟦ವನೋತಿ ಹಿ⟧. — p. 564
+
+**134 — The one hundred thirty-fourth sūkta, beginning ⟦ಆ ತ್ವಾ ಜುವಃ⟧** — p. 566
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 566
+
+The matter of Vāyu being a deity of the middle region. — p. 568
+
+The scholar Max Müller's explanation of the word ⟦ಸೂನೃತಾ⟧, etc. — p. 570
+
+Explanation of the meaning of the word ⟦ಇರಧ್ಯೈ⟧, etc. — p. 576
+
+Special explanation of the word ⟦ಪುರಂಧಿ⟧, with examples, etc. — p. 582
+
+Explanation of the words ⟦ಶುಕ್ರಾಸಃ⟧, ⟦ಶುಚಯಃ⟧, etc. — p. 596
+
+The first place of Vāyu in the matter of drinking Soma in the sacrifice. — p. 603
+
+**135 — The one hundred thirty-fifth sūkta, beginning ⟦ಸ್ತೀರ್ಣಂ ಬರ್ಹಿಃ⟧** — p. 606
+
+The application (viniyoga) of the sūkta. — p. 606
+
+The seer, deity and metres. — p. 607
+
+The greatness of the ⟦ಪ್ರಉಗಶಸ್ತ್ರ⟧, etc. — p. 609
+
+Explanation of the words ⟦ಅದ್ರಿ⟧ and ⟦ಗ್ರಾವ⟧, etc. — p. 614
+
+Explanation of the meaning of the word ⟦ಋತ್ವಿಯಃ⟧, etc. — p. 621
+
+The earlier history, found in the Aitareya Brāhmaṇa and others, on the question to whom the first place in the Soma-drinking performed in the sacrifice should belong, etc. — p. 624
+
+Explanation of the procedure of pressing and preparing the Soma juice, etc. — p. 631
+
+The nature of the Soma juice and the method of preparing it in the sacrifice, etc. — p. 637
+
+Explanation of the ⟦ಉಪಾಂಶುಗ್ರಹ⟧, ⟦ಅಂತರ್ಯಾಮಗ್ರಹ⟧, ⟦ಐಂದ್ರವಾಯವಗ್ರಹ⟧, etc. — p. 650
+
+Explanation of the word ⟦ವ್ರಾಧಂತಃ⟧, etc. — p. 663
+
+**136 — The one hundred thirty-sixth sūkta, beginning ⟦ಪ್ರ ಸು ಜ್ಯೇಷ್ಠಂ⟧** — p. 664
+
+The application (viniyoga) of the sūkta. — p. 664
+
+The seer, deity and metres. — p. 665
+
+The etymology and meaning of the word ⟦ಘೃತ⟧, etc. — p. 668
+
+The special meaning of the word ⟦ಋತ⟧. — p. 673
+
+The procedure of constructing the northern altar (uttaravedi) in the sacrifice and its importance, etc. — p. 678
+
+Explanation of the word ⟦ಅನರ್ವಾಣಂ⟧ and the criticism of English scholars, etc. — p. 694
+
+Description of the nature of the ⟦ಉಕ್ಥ⟧ and its greatness. — p. 695
+
+The nature and greatness of the stomas, etc. — p. 697
 
 ---
 

@@ -595,3 +595,5 @@
 | 595 | `6-1-185` → `6-1-155` | NUMBER the supplied text reads 6-1-155 (one digit differs; no other candidate on pages 594-596); 1 occurrence(s) on the page |
 | 602 | `6-1-168` → `6-1-18` | NUMBER the supplied text reads 6-1-18 (one digit differs; no other candidate on pages 601-603); 1 occurrence(s) on the page |
 - 2026-11-28 front matter: the editor's Pīṭhike (source lines 2-221 of vol9/html/rig_9_1.md) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 9 sūktas, pp. 2–601); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

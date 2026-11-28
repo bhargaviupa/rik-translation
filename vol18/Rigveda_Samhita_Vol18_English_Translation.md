@@ -262,6 +262,514 @@ Third Aṣṭaka, sixth Adhyāya.
 
 Fourth Maṇḍala. The nineteenth Sūkta in the fourth Maṇḍala.
 
+## Table of Contents
+
+**19 — The nineteenth sūkta, beginning ⟦ಅವಾಸ್ಯಜಂತ⟧** — p. 1
+
+Introduction to the sūkta: a brief account of the sage Vāmadeva — p. 1
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 2
+
+The various meanings and usage of the word ⟦ಚಿತ್⟧ — p. 4
+
+The account of Indra slaying the demon Vṛtra on the full-moon day, etc. — p. 7
+
+The discussion of how a difference of accent produces a difference of meaning — p. 8
+
+The account of the slaying of Vṛtra (as found in the Aitareya Brāhmaṇa and the Taittirīya Saṃhitā) — p. 9
+
+The account of Turvīti and Vayya — p. 19
+
+The account of Indra saving from an anthill Parāvṛkta, the son of the maiden Āgru — p. 24
+
+The various meanings of the word ⟦ನು⟧ — p. 27
+
+The usage and meanings of the word ⟦ನೆ⟧ — p. 28
+
+**20 — The twentieth sūkta, beginning ⟦ಆ ನ ಇಂದ್ರಃ⟧** — p. 29
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 29
+
+Explanation of the meaning of the word ⟦ಶ್ವಘ್ನಿ⟧, etc. — p. 34
+
+Explanation of the meaning of the word ⟦ಸೃಣಿ⟧ — p. 38
+
+Explanation of the Niṣkevalya-śastra mantras (as found in the Aitareya Brāhmaṇa)
+
+Indra's desire for the position and honours of Prajāpati; the reason Prajāpati came to be named ⟦ಕಃ⟧; Indra's share of the oblation in the sacrifice — p. 48
+
+The preliminary narrative concerning the yājyā offering in the Niṣkevalya-śastra — p. 50
+
+The story of the goddess Prāsahā, Indra's wife — p. 51
+
+The earlier history of the Dhāyyā mantra in the Niṣkevalya-śastra — p. 52
+
+How a king defeats the armies of his enemies — p. 53
+
+All the deities having a share of the oblation in the yājyā mantra of the Virāṭ metre — p. 53
+
+The importance of the Virāṭ metre in this context — p. 54
+
+The ṛk and sāma mantras in the Niṣkevalya-śastra mantras — p. 54
+
+The close relationship between the ṛks and the sāman — p. 55
+
+Why the ṛtvijs who sing the sāman recite three ṛks and then sing — p. 56
+
+The five kinds of varieties of ṛk and sāma mantras — p. 57
+
+Both of these kinds being present in the Virāṭ metre — p. 58
+
+The five divisions of the Niṣkevalya-śastra — p. 59
+
+The divisions of the Niṣkevalya-śastra and their special accents — p. 62
+
+The Stotriya, Anurūpa, Dhāyyā, Sāmapragātha and Nividdhānīya sūktas of the Niṣkevalya-śastra — p. 62
+
+**21 — The twenty-first sūkta, beginning ⟦ಆ ಯಾಶ್ವಿಂದ್ರಃ⟧** — p. 67
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 67
+
+The various meanings of the word ⟦ದ್ಯು⟧ — p. 69
+
+The relation of king and subjects between Indra and the Maruts, and their companionship — p. 73
+
+The various meanings of the word ⟦ವಿದಥ⟧ — p. 77
+
+The greatness of the uktha, etc. — p. 79
+
+Explanation of the meaning of the words ⟦ಗವಯಃ⟧ and ⟦ಗೌರಃ⟧, etc. — p. 87
+
+**22 — The twenty-second sūkta, beginning ⟦ಯನ್ನ ಇಂದ್ರೋ ಜುಜುಷೇ⟧** — p. 94
+
+The application (viniyoga) of the sūkta, etc. — p. 94
+
+**23 — The twenty-third sūkta, beginning ⟦ಕಥಾ ಮಹಾಮವೃಧತ್⟧** — p. 114
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 114
+
+The account of Indra slaying a demoness — p. 125
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಕಾ ಸುಷ್ಟುತಿಃ ಶವಸಃ⟧** — p. 134
+
+The application (viniyoga) of the sūkta, etc. — p. 134
+
+The simile concerning those who buy and sell — p. 148
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಕೋ ಅದ್ಯ ನರ್ಯಃ⟧** — p. 154
+
+The application (viniyoga) of the sūkta, etc. — p. 154
+
+**26 — The twenty-sixth sūkta, beginning ⟦ಅಹಂ ಮನುರಭವಂ⟧** — p. 166
+
+The application (viniyoga) of the sūkta, etc. — p. 166
+
+The account of the birth of the sage Kakṣīvān, etc. — p. 167
+
+The account of Śambara, etc. — p. 176
+
+The account of Manu — p. 178
+
+The account of the Gāyatrī metre, in the form of a falcon (śyena), bringing Soma from heaven to earth — p. 180
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಗರ್ಭೇ ನು ಸನ್⟧** — p. 185
+
+The application (viniyoga) of the sūkta, etc. — p. 185
+
+The narrative of the bringing of Soma (Somāharaṇa)—while the falcon was bringing Soma from heaven
+
+The account of Kṛśānu, one of the guardians of Soma, cutting off the bird's wing, etc. — p. 190
+
+The pre-eminence of the Gāyatrī metre, etc. — p. 197
+
+**28 — The twenty-eighth sūkta, beginning ⟦ತ್ವಾ ಯುಜಾ ತವ⟧** — p. 202
+
+The application (viniyoga) of the sūkta, etc. — p. 202
+
+The account of Indra stealing the wheel of Sūrya's chariot — p. 204
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಆ ನಃ ಸ್ತುತಃ⟧** — p. 209
+
+The application (viniyoga) of the sūkta, etc. — p. 209
+
+**30 — The thirtieth sūkta, beginning ⟦ನಕಿರಿಂದ್ರ ತ್ವತ್⟧** — p. 216
+
+The application (viniyoga) of the sūkta, etc. — p. 216
+
+The account of Indra protecting the sage Etaśa — p. 222
+
+The account of Indra shattering the chariot of the goddess Uṣas — p. 227
+
+The account of the demon Śuṣṇa — p. 230
+
+Concerning Śambara — p. 231
+
+The account of Indra protecting Parāvṛkta, son of the woman Agrū; concerning Parāvṛkta, etc. — p. 234
+
+Concerning Turvaśa, a king or a people, etc. — p. 241
+
+Concerning Dabhīti — p. 247
+
+**31 — The thirty-first sūkta, beginning ⟦ಕಯಾ ನಶ್ಚಿತ್ರಃ⟧** — p. 251
+
+The application (viniyoga) of the sūkta, etc. — p. 251
+
+**32 — The thirty-second sūkta, beginning ⟦ಆ ಶೂ ನ ಇಂದ್ರ⟧** — p. 266
+
+The application (viniyoga) of the sūkta, etc. — p. 266
+
+Praise and description of Indra's horses, etc. — p. 288
+
+Etymological explanation of the word ⟦ಕನೀನಿಕ⟧, etc. — p. 289
+
+### The sixth adhyāya is concluded
+
+*The seventh adhyāya in the third aṣṭaka*
+
+**33 — The thirty-third sūkta, beginning ⟦ಪ್ರ ಋಭುಭ್ಯೋ ದೂತಂ⟧** — p. 294
+
+Introduction—concerning the Ṛbhus — p. 294
+
+The application (viniyoga) of the sūkta, etc. — p. 300
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಋಭುರ್ವಿಭ್ವಾ⟧** — p. 315
+
+The application (viniyoga) of the sūkta, etc. — p. 315
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಇಹೋಪ ಯಾತ⟧** — p. 331
+
+The application (viniyoga) of the sūkta, etc. — p. 331
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಅನಶ್ಲೋ ಜಾತಃ⟧** — p. 342
+
+The application (viniyoga) of the sūkta; the ṛṣi, devatā and chandas — p. 342
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಉಪ ನೋ ವಾಜಾಃ⟧** — p. 354
+
+The application (viniyoga) of the sūkta, etc. — p. 354
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಉತೋ ಹಿ ನಾಂ⟧** — p. 364
+
+Introduction to the sūkta—concerning the deity called Dadhikrā — p. 364
+
+The application (viniyoga) of the sūkta, etc. — p. 366
+
+Concerning the king Trasadasyu, and also concerning Purukutsa — p. 368
+
+Special application of the ṛk ⟦ಆ ದಧಿಕ್ರಾಃ⟧ — p. 381
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಆಶುಂ ದಧಿಕ್ರಾಂ⟧** — p. 382
+
+The application (viniyoga) of the sūkta, etc. — p. 382
+
+**40 — The fortieth sūkta, beginning ⟦ದಧಿಕ್ರಾತ್ವ ಇದು⟧** — p. 389
+
+The application (viniyoga) of the sūkta; the ṛṣi, devatā and chandas — p. 389
+
+Special application of the ṛk ⟦ಹಂಸಃ ಶುಚಿಷತ್⟧ — p. 396
+
+Explanation of special meanings for every word of this ṛk—interpretation of this ṛk as referring to Agni and Āditya, etc. — p. 397
+
+Critical examination of the Aitareya Brāhmaṇa's calling this ṛk the Haṃsavatī ṛk and explaining its meaning — p. 400
+
+Yāska's etymological explanation of this ṛk — p. 402
+
+The opinion of the English scholar Wilson regarding this ṛk, etc. — p. 403
+
+**41 — The forty-first sūkta, beginning ⟦ಇಂದ್ರಾ ಕೋ ವಾಂ⟧** — p. 405
+
+The application (viniyoga) of the sūkta, etc. — p. 405
+
+**42 — The forty-second sūkta, beginning ⟦ಮಮ ದ್ವಿತಾ ರಾಷ್ಟ್ರಂ⟧** — p. 419
+
+The application (viniyoga) of the sūkta, etc. — p. 419
+
+Self-praise of King Trasadasyu, etc. — p. 421
+
+The account of Trasadasyu's birth — p. 430
+
+**43 — The forty-third sūkta, beginning ⟦ಕ ಉ ಶ್ರವತ್ಕತಮಃ⟧** — p. 433
+
+Introduction to the sūkta—concerning Purumīḷha and Ajamīḷha — p. 433
+
+Concerning Śvāvāśva, etc. — p. 436
+
+The application (viniyoga) of the sūkta, etc. — p. 438
+
+**44 — The forty-fourth sūkta, beginning ⟦ತಂ ವಾಂ ರಥಂ⟧** — p. 448
+
+The application (viniyoga) of the sūkta, etc. — p. 448
+
+**45 — The forty-fifth sūkta, beginning ⟦ಏಷ ಸ್ಯ ಭಾನುಃ⟧** — p. 457
+
+The application (viniyoga) of the sūkta, etc. — p. 457
+
+The three kinds of food — p. 459
+
+**46 — The forty-sixth sūkta, beginning ⟦ಅಗ್ರಂ ಪಿಬಾ ಮಧೂನಾಂ⟧** — p. 467
+
+The application (viniyoga) of the sūkta, etc. — p. 467
+
+The matter that Vāyu is, before all the gods, worthy of drinking soma — p. 469
+
+The ancient story found in the Aitareya Brāhmaṇa on this matter — p. 469
+
+**47 — The forty-seventh sūkta, beginning ⟦ವಾಯೋ ಶುಕ್ರೋ ಅಯಾಮಿ⟧** — p. 478
+
+The application (viniyoga) of the sūkta, etc. — p. 478
+
+**48 — The forty-eighth sūkta, beginning ⟦ವಿಹಿ ಹೋತ್ರಾ ಅವೀತಾ⟧** — p. 483
+
+The application (viniyoga) of the sūkta, etc. — p. 483
+
+**49 — The forty-ninth sūkta, beginning ⟦ಇದಂ ವಾಮಾಸ್ಯೆ⟧** — p. 489
+
+The application (viniyoga) of the sūkta; the ṛṣi, devatā and chandas — p. 489
+
+**50 — The fiftieth sūkta, beginning ⟦ಯಸ್ತಸ್ತಂಭ ಸಹಸಾ⟧** — p. 495
+
+Introduction to the sūkta—critical discussion of the deity Bṛhaspati — p. 495
+
+The application (viniyoga) of the sūkta, and the ṛṣi, devatā and chandas — p. 500
+
+Special application of the ṛk ⟦ಏವಾ ಪಿತ್ರೇ⟧ — p. 508
+
+Praise of the purohita—the position and honours of the purohita (as given in the Aitareya Brāhmaṇa) — p. 510
+
+Agni protects the king who performs sacrifices and the like with the help of a purohita — p. 514
+
+The purohita's qualifications, etc.—the three kinds of purohitas, the eligibility required for the office of purohita, the manner of appointing a purohita, etc. — p. 515
+
+### The seventh adhyāya is concluded.
+
+The eighth adhyāya in the third aṣṭaka
+
+**51 — The fifty-first sūkta, beginning ⟦ಇದಮು ತೃಪ್ತುರುತಮಂ⟧** — p. 525
+
+Introduction to the sūkta: on the deity Uṣas — p. 525
+
+Explanation of the meanings of 16 words describing the nature of the deity Uṣas, etc. — p. 526
+
+The application (viniyoga) of the sūkta, and its ṛṣi, devatā and chandas — p. 529
+
+Explanation of the meanings of the words ⟦ನವಗ್ಯ⟧ and ⟦ದಶಗ್ಯ⟧ — p. 534
+
+Description of the time of dawn — p. 537
+
+**52 — The fifty-second sūkta, beginning ⟦ಪ್ರತಿ ಷ್ಯಾ ಸೂನರೀ⟧** — p. 545
+
+The application (viniyoga) of the sūkta, etc. — p. 545
+
+**53 — The fifty-third sūkta, beginning ⟦ತದ್ದೇವಸ್ಯ ಸವಿತುಃ⟧** — p. 552
+
+The application (viniyoga) of the sūkta, etc. — p. 552
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಅಭೂದ್ದೇವಃ⟧** — p. 562
+
+Introduction to the sūkta: the nature of the deity Savitṛ and a detailed explanation, etc. — p. 562
+
+Śruti passages that give the etymology of the word Savitṛ — p. 565
+
+Śruti passages showing the identity of, and the difference between, Savitṛ and Sūrya — p. 568
+
+The application (viniyoga) of the sūkta, etc. — p. 570
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಕೋ ವಸ್ತ್ರಾತಾ⟧** — p. 579
+
+The application (viniyoga) of the sūkta, and its ṛṣi, devatā and chandas — p. 579
+
+On the deity called Aditi: the epithets describing the nature of Aditi — p. 588
+
+The opinions expressed by the scholars Roth and Max Müller on the original form of Aditi — p. 589
+
+Passages that describe Aditi as the mother of the Ādityas — p. 590
+
+Is there an identity between Aditi and the atmospheric region (antarikṣa)? — p. 591
+
+Evidence that Aditi is a deity distinct from Pṛthivī (the Earth) — p. 592
+
+Aditi and Diti — p. 594
+
+Aditi is the divine principle that reflects the nature of the universe — p. 595
+
+Aditi is the deity who forgives sin — p. 596
+
+Some passages that describe Aditi, though herself the regulator of the universe, as also controlled by other powers — p. 598
+
+The order of the creation of the universe as described in the 72nd sūkta of the tenth maṇḍala of the Ṛgveda: the origin and nature of Aditi, Dakṣa, the Ādityas and the other deities — p. 598
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಮಹೀ ದ್ಯಾವಾಪೃಥಿವೀ⟧** — p. 606
+
+Introduction to the sūkta: description of the nature of Dyāvāpṛthivī (Heaven and Earth) — p. 606
+
+Śruti passages that describe Heaven and Earth as the mother and father of the whole universe — p. 607
+
+Passages explaining the order of the origin of Heaven and Earth — p. 609
+
+Some conjectures concerning the origin of Heaven and Earth — p. 611
+
+The application (viniyoga) of the sūkta, and its ṛṣi, devatā and chandas — p. 612
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಕ್ಷೇತ್ರಸ್ಯ ಪತಿನಾ ವಯಂ⟧** — p. 621
+
+The application (viniyoga) of the sūkta, etc. — p. 621
+
+On the deity Kṣetrapati — p. 623
+
+Yāska's etymological explanation of the ṛk ⟦ಕ್ಷೇತ್ರಸ್ಯ ಪತಿನಾ⟧ — p. 624
+
+The view that Kṣetrapati is a special manifestation (vibhūti) of Indra or Agni — p. 627
+
+The deities Śuna and Śunāsīra — p. 631
+
+On the rite called ⟦ಶುನಾಸೀರೀಯ ಹವಿರ್ಧಾನ⟧ — p. 634
+
+On the deity called Sītā — p. 639
+
+**58 — The fifty-eighth sūkta, beginning ⟦ಸಮುದ್ರಾದೂರ್ಮಿಃ⟧** — p. 643
+
+The application (viniyoga) of the sūkta, etc. — p. 643
+
+Explanation of this ṛk in relation to the deities Pārthivāgni, Vaidyutāgni, Dhṛta, Āpaḥ and others — p. 645
+
+Yāska's etymological explanation of this ṛk — p. 646
+
+Yāska's etymological explanation of the ṛk ⟦ಚತ್ವಾರಿಶೃಂಗಾಃ⟧ — p. 651
+
+Explanation of the ṛk ⟦ಚತ್ವಾರಿಕೃಂಗಾಃ⟧ in relation to Agni — p. 651
+
+Explanation of this ṛk in relation to Sūrya — p. 653
+
+The etymological explanation given by Yāska for the ṛk ⟦ಅಭಿಪ್ರವಂತ⟧ — p. 661
+
+Special explanation of the meaning of the ṛk ⟦ಧಾಮಂತೇ ವಿಶ್ವಂ⟧, etc. — p. 665
+
+### Here the fourth maṇḍala ends
+
+### The fifth maṇḍala
+
+Introduction: an account of the ṛṣi Atri, the seer of the maṇḍala — p. 669
+
+The ṛṣis of the fifth maṇḍala and an account of the ṛks seen by them, etc. — p. 670
+
+An account of the ṛṣi Atri — p. 674
+
+An account of the ṛṣis Budha and Gaviṣṭhira, the seers of the first sūkta of this maṇḍala — p. 682
+
+The nature of the deity Agni and a special description — p. 683
+
+The deeds of Agni — p. 683
+
+When Agni was hiding in the water, the gods searched for him and
+
+went to him and held a conversation with him: the account (as in the Ṛgveda, Ṛ. Saṃ. 10-51, the 51st sūkta) — p. 687
+
+The description of the same matter, as found in the Taittirīya (Yajurveda) Saṃhitā — p. 688
+
+The origin of Agni and his three abodes — p. 690
+
+Explanation of Agni's epithets such as ⟦ದ್ವಿಜನ್ಮಾ⟧, ⟦ಭೂರಿಜನ್ಮಾ⟧, etc. — p. 696
+
+Epithets describing the natural qualities of Agni — p. 698
+
+The divine deeds of Agni — p. 701
+
+The direct relationship that Agni maintains with his devotees — p. 704
+
+The companionship between Agni and Indra, etc. — p. 708
+
+The first sūkta, ⟦ಆಧ್ಯಗ್ನಿಃ⟧: the application (viniyoga) of the sūkta, etc. — p. 709
+
+Yāska's explanation of the word ⟦ದಮೂನಾಃ⟧ — p. 723
+
+Explanation of the meaning of the word ⟦ಅತಿಥಿ⟧ — p. 725
+
+Explanation concerning Agni being called by the names ⟦ಯುವಕ⟧ and ⟦ಯವಿಷ್ಠ⟧ — p. 727
+
+The second sūkta, beginning ⟦ಕಾರಂ ಮಾತಾ ಯುವತಿಃ⟧—
+
+Introduction to the sūkta—an account of the ṛṣis who were the seers of this sūkta: Kumāra, Vṛśa and Jāna — p. 730
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 733
+
+In connection with the story referred to in the ṛk ⟦ಕುಮಾರಂ ಮಾತಾ ಯುವತಿಃ⟧, an account of the earlier legend as told in the Śāṭyāyana-brāhmaṇa of the Sāmaveda — p. 736
+
+Discussion of how Agni came to have the name Kumāra — p. 739
+
+The opinion of the scholar Wilson on this ṛk — p. 741
+
+The idea that Uṣas is the mother of Agni — p. 744
+
+Support for the view that Agni is denoted by the word Indra, etc. — p. 747
+
+Explanation of the meaning of the word ⟦ಸನುತಃ⟧, etc. — p. 750
+
+Examination of the meaning of the word ⟦ಅರಣಃ⟧ — p. 752
+
+The circumstances in which the ṛṣi Vṛka prayed to Agni — p. 755
+
+On the Śunaḥśepa legend (on the subject of the human sacrifice, naramedha-yajña): an examination showing that the opinion held by some English scholars is not correct — p. 757
+
+**3 — The third sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ವರುಣೋ ಜಾಯಸೇ⟧—** — p. 769
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 769
+
+The idea that Agni is the form of all the other deities — p. 770
+
+The special application (viniyoga) of the ṛk ⟦ತ್ವಮರ್ಯಮಾ ಭವಸಿ⟧ — p. 772
+
+Support for the praise of Agni in the relation of father and son — p. 784
+
+**4 — The fourth sūkta, beginning ⟦ತ್ವಾಮಗ್ನೇ ವಸುಪತಿಂ⟧—** — p. 789
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 789
+
+The special application (viniyoga) of the ṛk ⟦ಹವ್ಯನಾಳಗ್ನಿರಜರಃ⟧ — p. 792
+
+The various meanings of the word ⟦ಇಳಾ⟧ — p. 794
+
+The special application (viniyoga) of the ṛk ⟦ಜುಷ್ಟೋ ದಮೂನಾ⟧ — p. 796
+
+Explanation of the meaning of the word ⟦ತ್ರಿಷಧಸ್ಥ⟧, etc. — p. 799
+
+The special application (viniyoga) of the ṛk ⟦ಯಸ್ತ್ವಾ ಹೃದಾ⟧ — p. 803
+
+Explanation of the meaning of the word ⟦ಉ⟧, etc. — p. 804
+
+Explanation of the meaning of the word ⟦ಸ್ವಸ್ತಿ⟧ — p. 805
+
+**5 — The fifth sūkta, beginning ⟦ಸುಸಮಿದ್ಧಾಯ⟧—** — p. 805
+
+The application (viniyoga) of the sūkta, etc. — p. 805
+
+The special application (viniyoga) of the ṛk ⟦ಯತ್ರ ವೇತ್ತ ವನಸ್ಪತೇ⟧ — p. 815
+
+Publish (it)
+
+**6 — The sixth sūkta, beginning ⟦ಅಗ್ನಿಂ ತಂ ಮನ್ಯೇ⟧—** — p. 816
+
+The application (viniyoga) of the sūkta, etc. — p. 816
+
+The special application (viniyoga) of the ṛk ⟦ಆ ತೇ ಅಗ್ನ⟧ — p. 822
+
+The special application (viniyoga) of the ṛk ⟦ಉಭೇ ಸುಶ್ಚಂದ್ರ⟧ — p. 828
+
+**7 — The seventh sūkta, beginning ⟦ಸಖಾಯಃ ಸಂ ವಃ⟧—** — p. 830
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 830
+
+**8 — The eighth sūkta, beginning ⟦ಶ್ವಾಮಗ್ನ ಋತಾಯವಃ⟧—** — p. 841
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 841
+
+The special application (viniyoga) of the ṛk ⟦ಶ್ವಾಮಗ್ನೇ ಮಾನುಷೀಃ⟧ — p. 845
+
+The idea that the gods made Agni their messenger—on this subject, the three kinds of names of Agni: the Agni who carries the oblation to the gods is called ⟦ಹವ್ಯವಾಹನ⟧; the Agni who carries the funeral offering to the pitṛs is called ⟦ಕವ್ಯವಾಹನ⟧; and the Agni who protects sacrifices and other rites from harassment by the rākṣasas is called ⟦ಸಹರಕ್ಷ(ರಕ್ಷೋಹಾಗ್ನಿ)⟧ — p. 849
+
+### End of the table of contents.
+
+---
+
 ## Sūkta 19 (Maṇḍala 4)
 
 **Introduction**

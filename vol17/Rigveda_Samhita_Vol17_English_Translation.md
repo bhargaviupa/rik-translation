@@ -94,6 +94,609 @@ Viśvāmitra means that this seer is a friend to all, or that all are his friend
 The Rāmāyaṇa, the Bhārata and other Purāṇas say that there was enmity and jealousy between Viśvāmitra and the seer Vasiṣṭha. Support for this is found in some places in the Ṛgveda too; it will be set out on those occasions. In the story of Śunaśśepha the part of the seer Viśvāmitra is very important. This story, told at length in the Aitareya Brāhmaṇa, we have explained fully in the third part of the Ṛ. Saṃ. Besides, descriptions concerning Viśvāmitra occur in Vedic works such as the Aitareya Āraṇyaka, Aitareya Brāhmaṇa, Taittirīya Saṃhitā, Kāṭhaka Saṃhitā, Maitrāyaṇīya Saṃhitā, Kauṣītaki Brāhmaṇa, Pañcaviṃśa Brāhmaṇa and Jaiminīya Upaniṣad Brāhmaṇa.
 
 ### Printed p. 3
+
+## Table of Contents
+
+### The Third Adhyāya of the Third Aṣṭaka.
+
+### The sūktas 40–62 of the Third Maṇḍala.
+
+**40 — The fortieth sūkta, beginning ⟦ಇಂದ್ರ ತ್ವಾ ವೃಷಭಂ⟧** — p. 1
+
+Introduction: an account of the seer Viśvāmitra. — p. 1
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 3
+
+Derivation and etymology of the word ⟦ಇಂದ್ರ⟧, etc. — p. 5
+
+Explanation of the word ⟦ಅಂಧಃ⟧. — p. 8
+
+The relation of ruler and subjects between Indra and the Maruts. — p. 12
+
+The various meanings of the word ⟦ಮಧು⟧. — p. 17
+
+**41 — The forty-first sūkta, beginning ⟦ಆ ತೂ ನ ಇಂದ್ರ⟧** — p. 22
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 22
+
+Derivation and explanation of the meaning of the word ⟦ಅದ್ರಿ⟧, etc. — p. 23
+
+Explanation of the meaning of the word ⟦ಬರ್ಹಿಃ⟧. — p. 26
+
+**42 — The forty-second sūkta, beginning ⟦ಉಪ ನಃ ಸುತಂ⟧** — p. 37
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 37
+
+Discussion of the word ⟦ಕುಶಿಕಾಸಃ⟧. — p. 47
+
+**43 — The forty-third sūkta, beginning ⟦ಆ ಯಾಹ್ಯರ್ವಾಜ್⟧** — p. 48
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 48
+
+Discussion of the meaning of the word ⟦ಋಷಿ⟧. — p. 57
+
+Explanation of the word ⟦ಮೂರಾಃ⟧. — p. 59
+
+**44 — The forty-fourth sūkta, beginning ⟦ಅಯಂ ತೇ ಅಸ್ತು⟧** — p. 63
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 63
+
+Explanation of the words ⟦ಅರ್ಜುನ⟧, ⟦ವಜ್ರ⟧, etc. — p. 71
+
+**45 — The forty-fifth sūkta, beginning ⟦ಆ ಮಂದ್ರೈರಿಂದ್ರ⟧** — p. 72
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 72
+
+Explanation of the meaning of the words ⟦ಕ್ರತು⟧ and ⟦ದಕ್ಷ⟧. — p. 77
+
+Discussion of the meaning of the word ⟦ಸ್ವರಾಟ್⟧. — p. 81
+
+**46 — The forty-sixth sūkta, beginning ⟦ಯುಧ್ಮಸ್ಯ ತೇ ವೃಷಭಸ್ಯ⟧** — p. 82
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 82
+
+**47 — The forty-seventh sūkta, beginning ⟦ಮರುತ್ವಾಂ ಇಂದ್ರ ವೃಷಭಃ⟧** — p. 92
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 92
+
+Explanation of the word ⟦ಋತು⟧. — p. 97
+
+The subject of Śambara. — p. 100
+
+**48 — The forty-eighth sūkta, beginning ⟦ಸದ್ಯೋ ಹ ಜಾತಃ⟧** — p. 102
+
+The application (viniyoga), etc. — p. 102
+
+The origin and distinctive character of Indra. — p. 106
+
+Indra is able to assume any form he wishes. — p. 111
+
+How Indra drank Soma by force in the sacrificial house of Tvaṣṭṛ, etc. — p. 111
+
+**49 — The forty-ninth sūkta, beginning ⟦ಶಂಸಾ ಮಹಮಿಂದ್ರಂ⟧** — p. 114
+
+The application (viniyoga), etc. — p. 114
+
+**50 — The fiftieth sūkta, beginning ⟦ಇಂದ್ರಃ ಸ್ವಾಹಾ ಪಿಬತು⟧** — p. 124
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 124
+
+**51 — The fifty-first sūkta, beginning ⟦ಚರ್ಷಣೀಧೃತಂ⟧** — p. 133
+
+The application (viniyoga), etc. — p. 133
+
+Discussion of the meaning of the word ⟦ಶತಕ್ರತು⟧. — p. 138
+
+How Indra drank Soma at the sacrifice of Śaryāti, and the subject of the royal seer Śaryāti. — p. 147
+
+**52 — The fifty-second sūkta, beginning ⟦ಧಾನಾವಂತಂ,⟧** — p. 155
+
+The application (viniyoga), etc. — p. 155
+
+Explanation of the words ⟦ಧಾನಾವಂತಂ⟧, ⟦ಕರಂಭಿಣಂ⟧, etc. — p. 157
+
+The subject of the Ṛbhus. — p. 165
+
+The subject of the deity Pūṣan (the printed word reads ⟦ದೇದತೆಯ⟧). — p. 167
+
+Explanation of the three kinds of mantras: pratyakṣakṛta, parokṣakṛta and ādhyātmikī. — p. 169
+
+**53 — The fifty-third sūkta, beginning ⟦ಇಂದ್ರಾಪರ್ವತಾ⟧** — p. 171
+
+The application (viniyoga), etc. — p. 171
+
+The subject of the deities Indra and Parvata. — p. 173
+
+The subject of the king Sudāsa. — p. 186
+
+Discussion of the origin of the Marut deities. — p. 188
+
+How Viśvāmitra praised the rivers Vipāś and Śutudri to stop their flow so that he could cross them. — p. 194
+
+Summary of the 33rd sūkta of Ṛgveda Saṃhitā 3. — p. 195
+
+Discussion of the meaning of the word ⟦ಕುಶಿಕ⟧; the subject of the king named Kuśika, etc. — p. 199
+
+The relation between king Bharata and the seer Viśvāmitra. — p. 204
+
+The people called Kīkaṭa. — p. 208
+
+Explanation of the word ⟦ನೈಚಾಶಾಖಂ⟧, etc. — p. 209
+
+How Śakti, son of Vasiṣṭha, stopped the speech of Viśvāmitra, and the subject of the woman Sasarparī. — p. 212
+
+The subject of the five peoples (pañcajana). — p. 215
+
+The subject of the seer Jamadagni. — p. 218
+
+How Viśvāmitra cursed and abused the seer Vasiṣṭha. — p. 227
+
+How people bound Viśvāmitra with ropes and carried him off towards Vasiṣṭha. — p. 230
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಇಮಂ ಮಹೇ⟧** — p. 233
+
+The application (viniyoga) of the sūkta, etc. — p. 233
+
+How the god Savitṛ came to be called Hiraṇyapāṇi. — p. 253
+
+Explanation of the words ⟦ಅರ್ಯಮಾ⟧, ⟦ಅದಿತಿ⟧, etc. — p. 266
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಉಷಸಃ ಪೂರ್ವಾ⟧** — p. 274
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 274
+
+Explanation of the words ⟦ಅಕ್ಷರ⟧ and ⟦ವ್ರತ⟧, etc. — p. 276
+
+Discussion of the meaning of the word ⟦ಅಸುರ⟧. — p. 277
+
+The subject of the Pitṛs. — p. 280
+
+Explanation of the word ⟦ದ್ವಿಮಾತಾ⟧, etc. — p. 289
+
+Explanation of the words ⟦ರೇತಃ⟧, ⟦ಕ್ಷಪಾ⟧, etc. — p. 310
+
+Explanation of the meaning of the word ⟦ಷೋಳ್ಹಾ⟧. — p. 312
+
+The etymology given by Yāska for the Ṛk ⟦ದೇವಸ್ತ್ವಷ್ಟಾ⟧, and the explanation of its meaning. — p. 314
+
+### The Fourth Adhyāya of the Third Aṣṭaka.
+
+**56 — The fifty-sixth sūkta, beginning ⟦ನ ತಾ ಮಿನಂತಿ⟧** — p. 321
+
+Introduction to the sūkta, the application (viniyoga), etc. — p. 321
+
+Explanation of the word ⟦ಮಾಯಾ⟧, etc. — p. 324
+
+Description of the Sun as time, as the seasons, as the year, etc. — p. 330
+
+Description of the Earth, etc. — p. 337
+
+Explanation of the word ⟦ಪಾಜಃ⟧. — p. 341
+
+The seasons are the limbs of the Sun. — p. 344
+
+Which varṇas should perform sacrifice in which seasons. — p. 347
+
+Description of the nature of the year, etc. — p. 351
+
+The deities love what is hidden (parokṣa). — p. 357
+
+Etymology of the word ⟦ಕವಿ⟧, etc. — p. 358
+
+Description of the word ⟦ತ್ರಿಷಧಸ್ಥಾ⟧ (the printed word reads ⟦ಪರ್ಣನೆ⟧). — p. 359
+
+The meaning of the word ⟦ತ್ರಿಮಾತಾ⟧. — p. 360
+
+Explanation of the meaning of the word ⟦ಧಿಷಣೇ⟧. — p. 364
+
+The various meanings of the word ⟦ಆಪಃ⟧, etc. — p. 367
+
+The words ⟦ಉರ್ವೀ⟧ and ⟦ರೋದಸೀ⟧. — p. 369
+
+The subdivisions within the three worlds. — p. 374
+
+The various meanings of the word ⟦ಅಸುರ⟧. — p. 376
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಪ್ರ ಮೇ ವಿವಿಕ್ವಾನ್⟧** — p. 379
+
+The application (viniyoga) of the sūkta, etc. — p. 379
+
+Explanation of the word ⟦ಧಾಸೇಃ⟧. — p. 381
+
+Explanation of the meaning of the word ⟦ಮನೀಷಾಂ⟧. — p. 382
+
+The subject of the eight Vasus. — p. 386
+
+The distinctive character of the arms of the Aśvin deities. — p. 391
+
+Derivation, explanation of the meaning, etc. of the word ⟦ಜಾಮಯಃ⟧. — p. 394
+
+Derivation of the form of the word ⟦ಧೇನು⟧, etc. — p. 396
+
+Explanation of ⟦ಅಪಾಂ ಗರ್ಭ⟧, ⟦ಋತಸ್ಯ ಗರ್ಭ⟧, etc. — p. 398
+
+The various meanings and usages of the word ⟦ಗ್ರಾವ⟧. — p. 401
+
+Explanation of the meaning of the word ⟦ಮಧುಮತೀ⟧. — p. 405
+
+Etymology of the word ⟦ಪರ್ವತ⟧, etc. — p. 409
+
+**58 — The fifty-eighth sūkta, beginning ⟦ಧೇನುಃ ಪ್ರತ್ನಸ್ಯ⟧** — p. 413
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 413
+
+The relation between Uṣas and the sacrificial fire, etc. — p. 414
+
+Explanation of the words ⟦ಋತೇನ⟧, ⟦ಮೇಧಾಃ⟧ and others. — p. 417
+
+Explanation of the word ⟦ಶ್ಲೋಕ⟧, examples, etc. — p. 421
+
+Description of the paths called Devayāna and Pitṛyāṇa. — p. 427
+
+Explanation of the words ⟦ಓಕಃ⟧, ⟦ಜಹ್ನಾವ್ಯಾಂ⟧, etc. — p. 432
+
+The words ⟦ವರ್ಪಃ⟧ and ⟦ನಿಷ್ಕೃತಂ⟧. — p. 439
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಮಿತ್ರೋ ಜನಾನ್ ಯಾತಯತಿ⟧** — p. 440
+
+The application (viniyoga) of the sūkta, etc. — p. 440
+
+The etymology of the Ṛk ⟦ಮಿತ್ರೋಜನಾನ್⟧. — p. 442
+
+The subject of the eight oblations (havis) called Devasuva. — p. 446
+
+(As in the Śatapatha Brāhmaṇa.) — p. 446
+
+As in the Taittirīya Saṃhitā (the printed word reads ⟦ಸಂಹಿತೆಯತೆಯಲ್ಲಿರುವಂತೆ⟧). — p. 449
+
+Discussion of the nature of Iḷā. — p. 452
+
+The origin of Iḷā and her earthly nature. — p. 453
+
+The sacrificial nature of Iḷā. — p. 455
+
+The worldly forms of power of Iḷā. — p. 455
+
+The spiritual nature of Iḷā. — p. 457
+
+The milk of the cow Iḷā. — p. 457
+
+The forms of power, etc., of the god Mitra. — p. 463
+
+The special application (viniyoga) of the Ṛk ⟦ಮಹಾಂ ಆದಿತ್ಯಃ⟧. — p. 466
+
+Explanation of the meaning of the word ⟦ಸುಶೇವ⟧. — p. 467
+
+Special explanation of the Ṛk ⟦ಮಿತ್ರಸ್ಯ ಚರ್ಷಣೀಧೃತಃ⟧. — p. 469
+
+Explanation of the meaning of the word ⟦ಚರ್ಷಣೀಧೃತ⟧, etc. — p. 469
+
+The special application (viniyoga) of the Ṛk ⟦ಅಭಿ ಯೋ ಮಹಿನಾ⟧. — p. 470
+
+Special explanation of the words ⟦ಪಂಚ ಜನಾಃ⟧. — p. 472
+
+Explanation of the word ⟦ವೃಕ್ತಬರ್ಹಿಷೇ⟧. — p. 476
+
+**60 — The sixtieth sūkta, beginning ⟦ಇಹೇಹ ವೋ ಮನಸಾ⟧** — p. 477
+
+The subject of the Ṛbhus, and how they attained divinity. — p. 477
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 483
+
+Explanation of the Pṛṣṭha and Abhiplava ṣaḍahas, etc. — p. 485
+
+Explanation of the artistic skill of the Ṛbhus, etc. — p. 492
+
+How the Ṛbhus made one cup (camasa) into four; explanation of the hidden meaning of this, etc. — p. 493
+
+How the Ṛbhus gained the friendship of Indra. — p. 497
+
+The special application (viniyoga) of the Ṛk ⟦ಇಂದ್ರ ಋಭುಭಿಃ⟧. — p. 502
+
+The relation between the Ṛbhus and Indra. — p. 506
+
+**61 — The sixty-first sūkta, beginning ⟦ಉಷೋ ವಾಜೇನ⟧** — p. 508
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 508
+
+Explanation of the meaning of the word ⟦ಪುರಂಧಿ⟧, etc. — p. 510
+
+The word ⟦ಚಂದ್ರರಥಾಃ⟧. — p. 513
+
+The beginninglessness of Uṣas and her repeated appearance. — p. 515
+
+The various meanings of the word ⟦ಸ್ವಃ⟧. — p. 517
+
+**62 — The sixty-second sūkta, beginning ⟦ಇಮಾ ಉ ನಾಂ⟧** — p. 525
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 525
+
+Explanation of the word ⟦ಭೃಮಯಃ⟧. — p. 528
+
+The various meanings and usages of the word ⟦ಹೋತ್ರಾ⟧. — p. 532
+
+The close relation between Bṛhaspati and the Viśvedevas. — p. 538
+
+Explanation of the meaning of the word ⟦ಶುಚಿ⟧, etc. — p. 540
+
+The universal form that is the vehicle of Bṛhaspati. — p. 543
+
+Derivation of the form of the word ⟦ಪೂಷನ್⟧, etc. — p. 545
+
+The subject of the deity Pūṣan. — p. 547
+
+The journey of the Sun or Savitṛ through the universe. — p. 552
+
+### Explanation of the Gāyatrī mantra.
+
+Introduction to the great Gāyatrī mantra. — p. 553
+
+The special application (viniyoga) of the Gāyatrī mantra. — p. 556
+
+Sāyaṇa’s explanation of the purport of the Ṛk ⟦ತತ್ಸವಿತುಃ⟧. — p. 557
+
+Because the deity Savitṛ teaches the highest truth, Gāyatrī is what the word Sāvitrī denotes. — p. 557
+
+The nature of Savitṛ as teaching the one truth. — p. 558
+
+Description of the divine nature of Savitṛ, the ruler of the universe, with the derivation of the word ⟦ಸವಿತೃ⟧. — p. 560
+
+Varuṇa, the overseer of the Ṛta, is also no other than a special manifestation of Savitṛ. — p. 562
+
+The epithets that show the common nature of Savitṛ and Varuṇa. — p. 564
+
+The golden Puruṣa within the Sun, who is of the nature of Savitṛ. — p. 565
+
+The supreme light of the Supreme Puruṣa is the Bhargas of Savitṛ (objection and answer). — p. 567
+
+Meditation in the form of reciting the Gāyatrī is the chief means of knowing the Bhargas, which is the supreme light. — p. 568
+
+Three points showing the pre-eminence of Gāyatrī. — p. 569
+
+(1) The attempt of the Śyena bird in the episode of the fetching of Soma. — p. 569
+
+(2) Gāyatrī herself, in the form of a bird, is the Śyena. — p. 572
+
+(3) The incidental story of Kadrū and Suparṇī; the sons of Suparṇī are the metres. — p. 572
+
+(4) The attempt of the metres to fetch the Soma, and their defeat. — p. 574
+
+(5) The victory of Gāyatrī. — p. 575
+
+(6) The pre-eminence of Gāyatrī at the times of the pressings (savana). — p. 576
+
+(7) The section on the division of the metres by syllables. — p. 577
+
+(8) The identity of Agni, Gāyatrī and Śyena, and their places at the times of the pressings. — p. 578
+
+(9) Soma is the radiance of the Sun, and Gāyatrī is the chief means of knowing this. — p. 581
+
+(10) The Gandharva who guarded the Soma, the radiance of the Sun, is Hiraṇyagarbha. — p. 583
+
+How can Gāyatrī, the chief of the metres in respect of the distinctive rite, be a means to the knowledge of Brahman? Objection and answer. — p. 589
+
+Since the sacrifice, which consists of rites, is itself of the nature of Brahman, there is no room for the above objection. — p. 590
+
+Discussion of whether Gāyatrī is merely a means to the knowledge of Brahman or is itself the object, of the nature of knowledge. — p. 593
+
+The spiritual characteristic of the metre, and the pre-eminence of Gāyatrī in the search for knowledge. — p. 596
+
+How can a metre with a fixed group of syllables be of the nature of Brahman, which pervades the universe? — p. 599
+
+The two ways of worshipping Gāyatrī: identity with the outer world of forms. — p. 600
+
+Description of identity with the inner spiritual principle. — p. 601
+
+The three feet and the fourth (turīya) foot of Gāyatrī; the purport of the mantra ⟦ಪಾದೋಽಸ್ಯ ವಿಶ್ವಾಭೂತಾನಿ⟧. — p. 602
+
+The all-pervading nature of the Supreme Puruṣa and his transcending the universe. — p. 604
+
+The common nature of the outer space and the space of the heart. — p. 605
+
+Gāyatrī in the form of speech, and space as the source of the usage of names and forms. — p. 607
+
+The luminous nature of the Supreme Reality. — p. 608
+
+The embodied forms of Brahman, whose nature is the supreme light (the divisions of the vyāhṛtis beginning with ⟦ಭೂರಾದಿ⟧). — p. 610
+
+The vyāhṛtis, which are the forms of the world beginning with the earth, are the chief means of worshipping Brahman, their source. — p. 612
+
+The direct realisation of this light, known as the Bhargas of Savitṛ, is possible only through meditation. — p. 614
+
+The nature of the Praṇava, which is a means of meditation and consists of the vyāhṛtis. — p. 615
+
+Praṇava and Gāyatrī are both forms of Brahman; the fruit of worshipping Brahman in the form of the vyāhṛtis ⟦ಭೂಃ⟧, ⟦ಭುವಃ⟧, ⟦ಸುವಃ⟧. — p. 619
+
+Gāyatrī and Praṇava, which praise the divine song of Brahman in the form of the Sun, are themselves of the nature of song. — p. 622
+
+In praise of Gāyatrī. — p. 623
+
+The greatness of Gāyatrī. — p. 624
+
+Word-by-word description of the great Gāyatrī mantra: the word ⟦ತತ್⟧. — p. 627
+
+The word ⟦ಸವಿತುಃ⟧. — p. 628
+
+The words ⟦ವರೇಣ್ಯಂ⟧ and ⟦ಭರ್ಗಃ⟧. — p. 630
+
+The word ⟦ದೇವಸ್ಯ⟧. — p. 632
+
+⟦ಧೀಮಹಿ⟧, ⟦ಧಿಯಃ⟧. — p. 633
+
+⟦ಯಃ ನಃ⟧. — p. 634
+
+⟦ಪ್ರಚೋದಯಾತ್⟧. — p. 635
+
+The grammatical process of the words of the Gāyatrī mantra. — p. 636
+
+### Here ends the explanation of the Gāyatrī mantra.
+
+Explanation of the meaning of the word ⟦ಸುವೃಕ್ತಿ⟧. — p. 640
+
+The subject of the Havirdhāna. — p. 643
+
+The special application (viniyoga) of the Ṛk ⟦ಆ ನೋ ಮಿತ್ರಾವರುಣಾ⟧. — p. 650
+
+Explanation of the meaning of the word ⟦ಗವ್ಯುತಿ⟧. — p. 651
+
+The special application (viniyoga) of the Ṛk ⟦ಗೃಣಾನಾ ಜಮದಗ್ನಿನಾ⟧. — p. 655
+
+An account of the seer Jamadagni, etc. — p. 655
+
+### Here ends the Third Maṇḍala.
+
+### The Fourth Maṇḍala.
+
+### Sūktas 1–18.
+
+**1 — The first sūkta, beginning ⟦ತ್ವಾಂ ಹ್ಯಗ್ನೇ ಸದಮಿತ್⟧** — p. 659
+
+A brief account of Vāmadeva, the seer of the Maṇḍala. — p. 659
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 666
+
+The characteristics of the metre called ⟦ಅಷ್ಟಿ⟧, etc. — p. 669
+
+How Varuṇa is the brother of Agni. — p. 671
+
+The difference in meaning between the words ⟦ತೋಕ⟧ and ⟦ತುಕ್⟧. — p. 674
+
+Who are the priests called the seven Hotṛs? — p. 689
+
+Explanation of the twenty-one kinds of metres. — p. 695
+
+**2 — The second sūkta, beginning ⟦ಯೋ ಮರ್ತ್ಯೇಷ್ವಮೃತಃ⟧** — p. 701
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 701
+
+Explanation by the English scholar Wilson of the Ṛk ⟦ಆ ಯೂಥೇವ⟧. — p. 728
+
+**3 — The third sūkta, beginning ⟦ಆ ವೋ ರಾಜಾನಂ⟧** — p. 732
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 732
+
+The reason why Agni came to be called Aṅgiras, etc. — p. 752
+
+The legend called Prajāpatidughitṛdhyānopākhyāna (as in the Aitareya Brāhmaṇa). — p. 754
+
+**4 — The fourth sūkta, beginning ⟦ಕೃಣುಷ್ವ ಪಾಜಃ⟧** — p. 759
+
+The subject of the deity Rakṣohā Agni. — p. 759
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 762
+
+The etymology given by Yāska for this Ṛk. — p. 764
+
+The special application (viniyoga) of the Ṛk ⟦ಅರ್ಚಾಮಿ ತೇ⟧. — p. 775
+
+How Agni removed the blindness of the seer Dīrghatamas, son of the woman Mamatā. — p. 782
+
+The peculiarity of the words ⟦ಆಯಾ⟧ and ⟦ತ್ಮನಾ⟧. — p. 785
+
+### Here ends the Fourth Adhyāya of the Third Aṣṭaka.
+
+### The Fifth Adhyāya of the Third Aṣṭaka.
+
+**5 — The fifth sūkta, beginning ⟦ವೈಶ್ವಾನರಾಯ ಮೀಳ್ಹುಷೇ⟧** — p. 787
+
+Examination of the subject of Vaiśvānara Agni (according to Yāska’s Nirukta). — p. 787
+
+Who is Vaiśvānara Agni? Is he a deity of the middle region? — p. 788
+
+The view of the earlier ritualists that Vaiśvānara is the Sun (objections and answers on this). — p. 789
+
+The view of Śākapūṇi that Vaiśvānara is the earthly fire and not the Sun (objections and answers on this). — p. 791
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 805
+
+**6 — The sixth sūkta, beginning ⟦ಊರ್ಧ್ವ ಊ ಷು ಣಃ⟧** — p. 825
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 825
+
+**7 — The seventh sūkta, beginning ⟦ಅಯಮಿಹ ಪ್ರಥಮಃ⟧** — p. 840
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 840
+
+The account of the seer called Apnavāna (the printed page number 242 is probably a misprint). — p. 242
+
+The special application (viniyoga) of the Ṛk ⟦ಸಸಸ್ಯ ಯದ್ವಿಯುತಾ⟧. — p. 849
+
+**8 — The eighth sūkta, beginning ⟦ದೂತಂ ವೋ ವಿಶ್ವವೇದಸಂ⟧** — p. 855
+
+The application (viniyoga) of the sūkta, etc. — p. 855
+
+**9 — The ninth sūkta, beginning ⟦ಅಗ್ನೇ ಮೃಳ⟧** — p. 864
+
+The application (viniyoga) of the sūkta, etc. — p. 864
+
+**10 — The tenth sūkta, beginning ⟦ಅಗ್ನೇ ತಮದ್ಯ⟧** — p. 873
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 873
+
+The special application (viniyoga) of the sūkta ⟦ಅದಾ ಹ್ಯಗ್ನೇ⟧. — p. 876
+
+**11 — The eleventh sūkta, beginning ⟦ಭದ್ರಂ ತೇ ಅಗ್ನೇ⟧** — p. 882
+
+The application (viniyoga) of the sūkta, etc. — p. 882
+
+**12 — The twelfth sūkta, beginning ⟦ಯಸ್ತ್ವಾಮಗ್ನೇ⟧** — p. 892
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 892
+
+**13 — The thirteenth sūkta, beginning ⟦ಪ್ರತ್ಯಗ್ನಿರುಷಸಾ ತುಗ್ರಂ⟧** — p. 900
+
+The application (viniyoga), etc. — p. 900
+
+**14 — The fourteenth sūkta, beginning ⟦ಪ್ರತ್ಯಗ್ನಿರುಷಸೋ ಜಾತವೇದಾಃ⟧** — p. 907
+
+The application (viniyoga), explanation of the meaning, etc. — p. 907
+
+**15 — The fifteenth sūkta, beginning ⟦ಅಗ್ನಿರ್ಹೋತಾ ನೋ⟧** — p. 913
+
+Explanation of the rite called paryagnikaraṇa (as in the Aitareya Brāhmaṇa). — p. 913
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 917
+
+The account of the king Sṛñjaya. — p. 921
+
+The account of Somaka, son of the king Sahadeva. — p. 924
+
+**16 — The sixteenth sūkta, beginning ⟦ಆ ಸತ್ಯೋ ಯಾತು⟧** — p. 928
+
+The application (viniyoga) of the sūkta, etc. — p. 928
+
+Explanation of the meaning of the word ⟦ಋಜೀಷ⟧, etc. — p. 930
+
+The subject of Kutsa, and the friendship between Kutsa and Indra. — p. 942
+
+**17 — The seventeenth sūkta, beginning ⟦ತ್ವಂ ಮಹಾಂ ಇಂದ್ರ⟧** — p. 957
+
+The application (viniyoga) of the sūkta, etc. — p. 957
+
+The special application (viniyoga) of the Ṛk ⟦ಸತ್ರಾಹಣಂ⟧. — p. 967
+
+The help Indra gave to the seer Etaśa when he fought with the son of the king Svaśva, etc. — p. 975
+
+The special application (viniyoga) of the Ṛk ⟦ಏವಾ ನ ಇಂದ್ರಃ⟧. — p. 983
+
+The explanation of this Ṛk in the Aitareya Brāhmaṇa. — p. 983
+
+**18 — The eighteenth sūkta, beginning ⟦ಅಯಂ ಪಂಥಾ⟧** — p. 986
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 986
+
+The account of the birth of the seer Vāmadeva, etc. — p. 989
+
+The dialogue of Vāmadeva in the womb, Indra and Aditi on this matter. — p. 990
+
+How the seer Vāmadeva, in extreme poverty, for lack of food cooked dog’s flesh for food, and Indra’s help, etc. — p. 1006
+
+### Here ends the Fifth Adhyāya.
+
+### Here ends the table of contents.
+
+---
+
 ## Sūkta 40 (Maṇḍala 3)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
