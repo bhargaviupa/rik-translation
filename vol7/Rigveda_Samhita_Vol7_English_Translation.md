@@ -120,6 +120,35 @@ To publish in simple Kannada language, with explanation, this Ṛgveda Saṃhit�
 
 *(Printer's ornament.)* Colophon at the foot: "K. Venkatasubbaiah, Printer, Sri Vinayak Printing Works, Mysore."
 
+**Source:** `Rig_Vol7.pdf` (582 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 7**, "Prathamāṣṭakadalli āraneya adhyāyavu" — the **Sixth Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas 81–94** (fourteen sūktas; the contents block reads "೮೧–೯೪"). Series: *Śrī Jayacāmarājendra Vedaratna Mālā*; translator and editor H. P. Venkata Rao (Āsthāna Mahāvidvān); printed at Sree Sharada Press, Mysore. Title page (PDF 1) carries the heading *Viṣayānukramaṇike*; PDF 5 lists the Vedavimarśana Vidvanmaṇḍali; PDF 6 is a portrait of the President of the Vedavimarśana Vidvanmaṇḍali, Śrī Śrī Jagadguru Nāgalingasarvajñācārya … Śilpasiddhānti Śivayogi Śrī Siddhalingasvāmigaḷu.
+
+**Relation to earlier volumes:** a direct continuation of Volume 6 (Sūktas 62–80, the Fifth Adhyāya). All conventions of Volumes 1–6 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, [?] for doubtful readings and numerals, the source's own English reproduced with [sic], grammar pages noted briefly, accent marks not reproduced.
+
+**Page numbering:** the title page of the Sixth Adhyāya (Sanskrit verses, "Prathamāṣṭake ṣaṣṭho 'dhyāyaḥ", and the first lines of Sāyaṇa's introduction) is PDF 16 = printed page 1; PDF 17 = printed 2 (the Sūkta 81 heading); PDF 18 = printed 3. So **printed page = PDF page − 15** (checked on PDF 16–18 by their printed folios). The last printed page is about 567 (PDF 582). The preliminary matter (PDF 1–15) comprises the title page, the council page, the portrait, a Kannada *Pīṭhike* (preface, PDF 7–11; its first pages explain Vedic metres, with a table of the fourteen metres by syllable-count — *gāyatrī* 24, *uṣṇik* 28, *anuṣṭubh* 32, *bṛhatī* 36, *paṅkti* 40, *triṣṭubh* 44, *jagatī* 48, *atijagatī* 52, *śakvarī* 56, *atiśakvarī* 60, *aṣṭi* 64, *atyaṣṭi* 68, *dhṛti* 72, *atidhṛti* 76) and the contents. **The Pīṭhike is translated below, between this contents note and the Sixth Adhyāya** (added later at the user's request; its page iii is missing in the source).
+
+**Table of contents (as read from PDF pp. 12–15, at 130 dpi; page numbers are the printed Kannada numerals — treat as approximate):**
+
+| Sūkta | Opening words (as printed) | First printed page |
+|---|---|---|
+| 81 | *indro madāya* | 1 |
+| 82 | *upo ṣu* [?] | 33 |
+| 83 | *aśvāvatī* | 55 |
+| 84 | *asāvi somaḥ* | 81 |
+| 85 | *pra ye śumbhante* | 143 |
+| 86 | *maruto yasya* | 192 |
+| 87 | *pra tvakṣasaḥ* | 215 |
+| 88 | *ā vidyunmadbhiḥ* | 241 |
+| 89 | *ā no bhadrāḥ* | 264 |
+| 90 | *ṛjunītī* | 303 |
+| 91 | *tvaṃ soma* | 325 |
+| 92 | *etā u tyāḥ* | 402 |
+| 93 | *agnīṣomau* | 469 |
+| 94 | *imaṃ stomam* | 509 |
+
+*(Sūkta numbers and opening words were read from the Kannada-script contents at 130 dpi; the Sanskrit opening words are my reading and are to be confirmed against each Sūkta's own heading when it is reached. The contents also list the main "special topics" of each sūkta — e.g. the legend of Gotama, the *Dadhīci* legend (p. 115–118), the Maruts' legend (pp. 146 ff.), the *Parjanya* legend (p. 286), the *Agnīṣoma*/*paṇi* legends (pp. 481–491), the *Kutsa*–Mitrāvaruṇa legend (p. 551) — and end with "Ēḷaneya bhāgada viṣayānukramaṇike samāptavu", "the contents of the seventh part end".)*
+
+*(The abbreviations key of Volume 6 is taken over; it is to be checked against the key in this volume's preliminary pages when needed.)*
+
 ## Table of Contents
 
 ### The sixth adhyāya in the first aṣṭaka
@@ -343,36 +372,6 @@ Account of how the ṛṣi Kutsa pacified Mitra and Varuṇa — p. 551
 Discussion of the view that Agni is the friend of the gods — p. 554
 
 ---
-
-
-**Source:** `Rig_Vol7.pdf` (582 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 7**, "Prathamāṣṭakadalli āraneya adhyāyavu" — the **Sixth Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas 81–94** (fourteen sūktas; the contents block reads "೮೧–೯೪"). Series: *Śrī Jayacāmarājendra Vedaratna Mālā*; translator and editor H. P. Venkata Rao (Āsthāna Mahāvidvān); printed at Sree Sharada Press, Mysore. Title page (PDF 1) carries the heading *Viṣayānukramaṇike*; PDF 5 lists the Vedavimarśana Vidvanmaṇḍali; PDF 6 is a portrait of the President of the Vedavimarśana Vidvanmaṇḍali, Śrī Śrī Jagadguru Nāgalingasarvajñācārya … Śilpasiddhānti Śivayogi Śrī Siddhalingasvāmigaḷu.
-
-**Relation to earlier volumes:** a direct continuation of Volume 6 (Sūktas 62–80, the Fifth Adhyāya). All conventions of Volumes 1–6 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, [?] for doubtful readings and numerals, the source's own English reproduced with [sic], grammar pages noted briefly, accent marks not reproduced.
-
-**Page numbering:** the title page of the Sixth Adhyāya (Sanskrit verses, "Prathamāṣṭake ṣaṣṭho 'dhyāyaḥ", and the first lines of Sāyaṇa's introduction) is PDF 16 = printed page 1; PDF 17 = printed 2 (the Sūkta 81 heading); PDF 18 = printed 3. So **printed page = PDF page − 15** (checked on PDF 16–18 by their printed folios). The last printed page is about 567 (PDF 582). The preliminary matter (PDF 1–15) comprises the title page, the council page, the portrait, a Kannada *Pīṭhike* (preface, PDF 7–11; its first pages explain Vedic metres, with a table of the fourteen metres by syllable-count — *gāyatrī* 24, *uṣṇik* 28, *anuṣṭubh* 32, *bṛhatī* 36, *paṅkti* 40, *triṣṭubh* 44, *jagatī* 48, *atijagatī* 52, *śakvarī* 56, *atiśakvarī* 60, *aṣṭi* 64, *atyaṣṭi* 68, *dhṛti* 72, *atidhṛti* 76) and the contents. **The Pīṭhike is translated below, between this contents note and the Sixth Adhyāya** (added later at the user's request; its page iii is missing in the source).
-
-**Table of contents (as read from PDF pp. 12–15, at 130 dpi; page numbers are the printed Kannada numerals — treat as approximate):**
-
-| Sūkta | Opening words (as printed) | First printed page |
-|---|---|---|
-| 81 | *indro madāya* | 1 |
-| 82 | *upo ṣu* [?] | 33 |
-| 83 | *aśvāvatī* | 55 |
-| 84 | *asāvi somaḥ* | 81 |
-| 85 | *pra ye śumbhante* | 143 |
-| 86 | *maruto yasya* | 192 |
-| 87 | *pra tvakṣasaḥ* | 215 |
-| 88 | *ā vidyunmadbhiḥ* | 241 |
-| 89 | *ā no bhadrāḥ* | 264 |
-| 90 | *ṛjunītī* | 303 |
-| 91 | *tvaṃ soma* | 325 |
-| 92 | *etā u tyāḥ* | 402 |
-| 93 | *agnīṣomau* | 469 |
-| 94 | *imaṃ stomam* | 509 |
-
-*(Sūkta numbers and opening words were read from the Kannada-script contents at 130 dpi; the Sanskrit opening words are my reading and are to be confirmed against each Sūkta's own heading when it is reached. The contents also list the main "special topics" of each sūkta — e.g. the legend of Gotama, the *Dadhīci* legend (p. 115–118), the Maruts' legend (pp. 146 ff.), the *Parjanya* legend (p. 286), the *Agnīṣoma*/*paṇi* legends (pp. 481–491), the *Kutsa*–Mitrāvaruṇa legend (p. 551) — and end with "Ēḷaneya bhāgada viṣayānukramaṇike samāptavu", "the contents of the seventh part end".)*
-
-*(The abbreviations key of Volume 6 is taken over; it is to be checked against the key in this volume's preliminary pages when needed.)*
 
 ## ॥ षष्ठोऽध्यायः ॥ — THE SIXTH ADHYĀYA OF THE FIRST AṢṬAKA
 

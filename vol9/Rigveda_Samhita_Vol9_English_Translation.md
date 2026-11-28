@@ -152,45 +152,6 @@ It is not an easy task to publish the Ṛgveda Saṃhitā — most ancient, most
 **Conventions:** carried over unchanged from Volumes 1–8 (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, `[?]` for doubtful readings, glosses labelled "mine and tentative", the source's own English reproduced with [sic], grammar pages noted briefly. **Numerals:** read with the digit key confirmed in Volume 8 (flat-footed "2"-like glyph = 7, curled = 2; see `publish/tools/numeral_pass/METHOD.md`) in the first pass.
 **Status:** complete — Sūktas 113–121 translated (printed pp. 2–603), with the Pīṭhike and contents table (printed pp. i–xiii). Open items are listed in the closing progress note.
 
----
-
-# EIGHTH ADHYĀYA — text begins (printed p. 1, PDF 21)
-
----
-
-### Title page (printed p. 1, PDF 21)
-
-*(Ornament: Oṃ in a sun-disc.)*
-
-**॥ श्री गणाधिपतये नमः ॥** — *Śrī Gaṇādhipataye namaḥ* — "Salutation to Śrī Gaṇādhipati."
-
-> वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
-> यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥
-> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
-> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
-> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
-
-> *vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame |*
-> *yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanam ‖*
-> *yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat |*
-> *nirmame tamahaṃ vande vidyātīrthamaheśvaram ‖*
-> *vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ |*
-> *tasmātsarvaprayatnena vedameva sadā japet ‖*
-
-"I bow to Gajānana (Gaṇeśa), bowing to whom at the start of all undertakings the gods headed by Vāgīśa (Brahmā?) are fulfilled." / "I praise Vidyātīrtha-Maheśvara, whose breath is the Vedas and who from the Vedas made the whole world." / "The Veda is Śiva, Śiva is the Veda; the one who studies the Veda is Sadāśiva; therefore with all effort one should always recite the Veda alone." *(Sense mine; the third verse's first words read from the print.)*
-
-**सायणभाष्यसहिता ऋग्वेदसंहिता** — *Sāyaṇabhāṣyasahitā Ṛgvedasaṃhitā* — "The Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya." **भाग—९** (Part 9).
-**॥ प्रथमाष्टकेऽष्टमोऽध्यायः ॥** — *Prathamāṣṭake 'ṣṭamo 'dhyāyaḥ* — "In the first Aṣṭaka the eighth Adhyāya." Kannada: "The eighth Adhyāya in the first Aṣṭaka. In the first Maṇḍala, the hundred-and-thirteenth Sūkta."
-
-**॥ सायणभाष्यम् ॥ — Sāyaṇa-bhāṣya (introduction to Sūkta 113)**
-
-> इत्थं सप्तममध्यायं व्याख्यायाष्टमोऽध्यायो व्याख्यातुमारभ्यते । प्रथमे मण्डले षोडशेऽनुवाके सप्त सूक्तानि गतानि । इदमिति विंशत्यृचमष्टमं सूक्तमत्रानुक्रम्यते । इदं विंशतिरुषस्यं द्वितीयोऽर्धर्चो रात्रेरिति । ऋषिश्चास्यादिति परिभाषयानुवृत्तेरांगिरसः कुत्स ऋषिः । अनादेशपरिभाषया त्रिष्टुप् छन्दः । उषा देवता द्वितीयस्यार्धर्चस्य रात्रिरपि ॥ प्रातरनुवाक उषस्ये क्रतौ त्रैष्टुभे छन्दस्येतत्सूक्तम् । सूत्रितं च । इदं श्रेष्ठं पृथू रथ इति सूक्ते । आ. सू. ४-१४ । इति । आश्विनशस्त्रे चेदं सूक्तं प्रातरनुवाकातिदेशात् ॥
-
-> *itthaṃ saptamamadhyāyaṃ vyākhyāyāṣṭamo 'dhyāyo vyākhyātumārabhyate | prathame maṇḍale ṣoḍaśe 'nuvāke sapta sūktāni gatāni | idamiti viṃśatyṛcamaṣṭamaṃ sūktamatrānukramyate | idaṃ viṃśatiruṣasyaṃ dvitīyo 'rdharco rātreriti | ṛṣiścāsyāditi paribhāṣayānuvṛtterāṃgirasaḥ kutsa ṛṣiḥ | anādeśaparibhāṣayā triṣṭup chandaḥ | uṣā devatā dvitīyasyārdharcasya rātrirapi ‖ prātaranuvāka uṣasye kratau traiṣṭubhe chandasyetatsūktam | sūtritaṃ ca | idaṃ śreṣṭhaṃ pṛthū ratha iti sūkte | ā. sū. 4-14 | iti | āśvinaśastre cedaṃ sūktaṃ prātaranuvākātideśāt ‖*
-
-Sense: "Having thus explained the seventh Adhyāya, the explanation of the eighth Adhyāya is begun. In the sixteenth anuvāka of the first maṇḍala seven sūktas have been gone through. Here the eighth sūkta, *idam*, of twenty Ṛks, is listed (in the Anukramaṇī): '*idaṃ viṃśatir uṣasyaṃ dvitīyo 'rdharco rātreḥ*' (twenty Ṛks, addressed to Uṣas; the second half-Ṛk to Night). By the rule 'and the ṛṣi …' (read *ṛṣiś cāsyād* [?]) the ṛṣi is, by continuation, Kutsa Āṅgirasa. By the rule of 'no assignment' the metre is Triṣṭubh. The deity is Uṣas; of the second half-Ṛk, Night also. This sūkta is used in the Uṣasya [hymns] of the Prātaranuvāka in the Triṣṭubh metre; and it is prescribed in the Sūtra: '*idaṃ śreṣṭhaṃ pṛthū ratha iti sūkte*' (Ā. Sū. 4-14); and in the Aśvina-śastra this sūkta is used by extension from the Prātaranuvāka." *(Reading doubtful in places: *ṛṣiś cāsyād* and *uṣasye kratau* [?].)*
-
 ## Table of Contents
 
 ### The Eighth Adhyāya of the First Aṣṭaka.
@@ -458,6 +419,43 @@ Explanation of the meaning of the word ⟦ಏತಶ⟧. — p. 593
 Explanation of the words ⟦ನಾಜಪ್ರಮಹಃ⟧, ⟦ಸಧಮಾದಃ⟧ and others, etc. — p. 601
 
 ---
+
+# EIGHTH ADHYĀYA — text begins (printed p. 1, PDF 21)
+
+---
+
+### Title page (printed p. 1, PDF 21)
+
+*(Ornament: Oṃ in a sun-disc.)*
+
+**॥ श्री गणाधिपतये नमः ॥** — *Śrī Gaṇādhipataye namaḥ* — "Salutation to Śrī Gaṇādhipati."
+
+> वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
+> यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥
+> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
+> निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
+> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
+> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
+
+> *vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame |*
+> *yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanam ‖*
+> *yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat |*
+> *nirmame tamahaṃ vande vidyātīrthamaheśvaram ‖*
+> *vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ |*
+> *tasmātsarvaprayatnena vedameva sadā japet ‖*
+
+"I bow to Gajānana (Gaṇeśa), bowing to whom at the start of all undertakings the gods headed by Vāgīśa (Brahmā?) are fulfilled." / "I praise Vidyātīrtha-Maheśvara, whose breath is the Vedas and who from the Vedas made the whole world." / "The Veda is Śiva, Śiva is the Veda; the one who studies the Veda is Sadāśiva; therefore with all effort one should always recite the Veda alone." *(Sense mine; the third verse's first words read from the print.)*
+
+**सायणभाष्यसहिता ऋग्वेदसंहिता** — *Sāyaṇabhāṣyasahitā Ṛgvedasaṃhitā* — "The Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya." **भाग—९** (Part 9).
+**॥ प्रथमाष्टकेऽष्टमोऽध्यायः ॥** — *Prathamāṣṭake 'ṣṭamo 'dhyāyaḥ* — "In the first Aṣṭaka the eighth Adhyāya." Kannada: "The eighth Adhyāya in the first Aṣṭaka. In the first Maṇḍala, the hundred-and-thirteenth Sūkta."
+
+**॥ सायणभाष्यम् ॥ — Sāyaṇa-bhāṣya (introduction to Sūkta 113)**
+
+> इत्थं सप्तममध्यायं व्याख्यायाष्टमोऽध्यायो व्याख्यातुमारभ्यते । प्रथमे मण्डले षोडशेऽनुवाके सप्त सूक्तानि गतानि । इदमिति विंशत्यृचमष्टमं सूक्तमत्रानुक्रम्यते । इदं विंशतिरुषस्यं द्वितीयोऽर्धर्चो रात्रेरिति । ऋषिश्चास्यादिति परिभाषयानुवृत्तेरांगिरसः कुत्स ऋषिः । अनादेशपरिभाषया त्रिष्टुप् छन्दः । उषा देवता द्वितीयस्यार्धर्चस्य रात्रिरपि ॥ प्रातरनुवाक उषस्ये क्रतौ त्रैष्टुभे छन्दस्येतत्सूक्तम् । सूत्रितं च । इदं श्रेष्ठं पृथू रथ इति सूक्ते । आ. सू. ४-१४ । इति । आश्विनशस्त्रे चेदं सूक्तं प्रातरनुवाकातिदेशात् ॥
+
+> *itthaṃ saptamamadhyāyaṃ vyākhyāyāṣṭamo 'dhyāyo vyākhyātumārabhyate | prathame maṇḍale ṣoḍaśe 'nuvāke sapta sūktāni gatāni | idamiti viṃśatyṛcamaṣṭamaṃ sūktamatrānukramyate | idaṃ viṃśatiruṣasyaṃ dvitīyo 'rdharco rātreriti | ṛṣiścāsyāditi paribhāṣayānuvṛtterāṃgirasaḥ kutsa ṛṣiḥ | anādeśaparibhāṣayā triṣṭup chandaḥ | uṣā devatā dvitīyasyārdharcasya rātrirapi ‖ prātaranuvāka uṣasye kratau traiṣṭubhe chandasyetatsūktam | sūtritaṃ ca | idaṃ śreṣṭhaṃ pṛthū ratha iti sūkte | ā. sū. 4-14 | iti | āśvinaśastre cedaṃ sūktaṃ prātaranuvākātideśāt ‖*
+
+Sense: "Having thus explained the seventh Adhyāya, the explanation of the eighth Adhyāya is begun. In the sixteenth anuvāka of the first maṇḍala seven sūktas have been gone through. Here the eighth sūkta, *idam*, of twenty Ṛks, is listed (in the Anukramaṇī): '*idaṃ viṃśatir uṣasyaṃ dvitīyo 'rdharco rātreḥ*' (twenty Ṛks, addressed to Uṣas; the second half-Ṛk to Night). By the rule 'and the ṛṣi …' (read *ṛṣiś cāsyād* [?]) the ṛṣi is, by continuation, Kutsa Āṅgirasa. By the rule of 'no assignment' the metre is Triṣṭubh. The deity is Uṣas; of the second half-Ṛk, Night also. This sūkta is used in the Uṣasya [hymns] of the Prātaranuvāka in the Triṣṭubh metre; and it is prescribed in the Sūtra: '*idaṃ śreṣṭhaṃ pṛthū ratha iti sūkte*' (Ā. Sū. 4-14); and in the Aśvina-śastra this sūkta is used by extension from the Prātaranuvāka." *(Reading doubtful in places: *ṛṣiś cāsyād* and *uṣasye kratau* [?].)*
 
 ## Sūkta 113 — *idaṃ śreṣṭhaṃ jyotiṣām* (printed pp. 2–?)
 

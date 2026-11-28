@@ -257,24 +257,6 @@ Translator,
 H. P. Venkatarao,
 Āsthāna Mahāvidvān.
 
-### Printed p. 2
-
-पिजवनः पुनः स्पर्धनीयजवो वामिश्रीभावगतिर्वा ॥ स वित्तं गृहीत्वा विपाट् छुतुद्रोः संभेदमाययौ । अनुययुरितरे । स विश्वामित्रो नदीस्तुष्टाप-गाधा भवत-इति । आपि द्विवदपि बहुवत् तद्यद्द्वदुपरिष्टात्त- द्व्याख्यास्यामः ॥ (*pijavanaḥ punaḥ spardhanīyajavo vāmiśrībhāvagatirvā ‖ sa vittaṃ gṛhītvā vipāṭ chutudroḥ saṃbhedamāyayau | anuyayuritare | sa viśvāmitro nadīstuṣṭāpa-gādhā bhavata-iti | āpi dvivadapi bahuvat tadyaddvadupariṣṭātta- dvyākhyāsyāmaḥ ‖*)
-
-Gist: the passage gives the story of Viśvāmitra, who takes the wealth, comes to the confluence of the Vipāś and the Śutudrī, and praises the rivers so that they become fordable; the other (Bharatas) follow him.
-
-**Anuvāda (Kannada).** Thus an old story is told. "Viśvāmitra" means that this seer is a friend to all, or that all are his friends; this is the etymological sense of the word. This seer was the priest ([sic] the supplied text reads पुरोतनागिद्दनु (*purotanāgiddanu*), evidently for *purohita*) of the king named Sudāsa, the son of Pijavana. Once, taking the wealth given by that king and setting out to go to his hermitage, he came to the confluence of the rivers Vipāś and Śutudrī (the present Beas and Sutlej of the Punjab). Thieves who wished to seize the wealth he carried were following him. Knowing this, Viśvāmitra tried by some means to cross these rivers that lay across his path, but they were very deep with the water of the flood and he could not. Then the seer prayed to the rivers and praised them, that they should reduce their water and make it convenient for him to pass; this is said in the 33rd sūkta (Ṛ. Saṃ. 3-33) and in verses 9-11 of Ṛ. Saṃ. 3-53.
-
-This seer Viśvāmitra in the sūkta above, that is, in Ṛ. Saṃ. 3-33-5, calls himself the son of Kuśika. In the Rāmāyaṇa, the Bhārata and other Purāṇas it is said that there was enmity and ill-will between Viśvāmitra and the seer Vasiṣṭha. There is some support for this in a few places in the Ṛgveda ([sic] the supplied text reads आधांवू (*ādhāṃvū*), evidently for आधारवू (*ādhāravū*), "support"). That will be discussed in the Pīṭhike (introduction) of this part.
-
-The names of Viśvāmitra and of this seer's descendants are read in the mantras Ṛ. Saṃ. 3-1-21; 3-18-4; 3-53-13; 10-89-17; Atharvaveda 18-3-6; 18-4-54; Jaiminīya Upaniṣad Brāhmaṇa 3-15-1 and others. In the story of Śunaḥśepa the part of Viśvāmitra is very important; we have described it at length in Part 2 of the Ṛgveda Saṃhitā. That Viśvāmitra is a principal seer is described in Aitareya (printed ऐतरेय वर्णक (*aitareya varṇaka*), "Aitareya varṇaka") 2-2-1; Ai. Brā. 6-18-1; 6-20-3; Tai. Saṃ. 2-2-1-2; 3-1-7-3; 5-2-3-4; Kāṭhaka Saṃhitā 16-19; 20-9; Maitrāyaṇīya Saṃhitā 2-7-19; Kauṣītaki Brāhmaṇa 15-1; 26-14; 28-1,2; 29-3; Pañcaviṃśa Brāhmaṇa 14-3-12; Bṛ. U. 2-2-4; Jaiminīya Upaniṣad Brāhmaṇa 3-3-13; 3-15-1 and other places.
-
-In the Purāṇas and the like Viśvāmitra is said to have been a king who became a Brāhmaṇa by austerity. In the Ṛgveda there is no support at all for this. But in the Nirukta (Ni. 2-24) it is said that Viśvāmitra was the son of a king named Kauśika; and in the Pañcaviṃśa Brāhmaṇa also (Pa. Brā. 21-12-2) Viśvāmitra is said to have been a king. In the Ṛgveda alone there is no support for this.
-
-### Printed p. 3
-
-Heading as printed: "The fifth sūkta in the third maṇḍala" (ಮೂರನೆಯ ಮಂಡಲದಲ್ಲಿ ಐದನೆಯ ಸೂಕ್ತವು); the Anuvāda below and the head-lines say seventh (7). The printed word "fifth" is.
-
 ## Table of Contents
 
 ### The first adhyāya in the third aṣṭaka
@@ -542,6 +524,24 @@ The application (viniyoga) of the sūkta, the ṛṣi, deity and metre, etc. —
 The application (viniyoga) of the sūkta, etc. — p. 872
 
 ---
+
+### Printed p. 2
+
+पिजवनः पुनः स्पर्धनीयजवो वामिश्रीभावगतिर्वा ॥ स वित्तं गृहीत्वा विपाट् छुतुद्रोः संभेदमाययौ । अनुययुरितरे । स विश्वामित्रो नदीस्तुष्टाप-गाधा भवत-इति । आपि द्विवदपि बहुवत् तद्यद्द्वदुपरिष्टात्त- द्व्याख्यास्यामः ॥ (*pijavanaḥ punaḥ spardhanīyajavo vāmiśrībhāvagatirvā ‖ sa vittaṃ gṛhītvā vipāṭ chutudroḥ saṃbhedamāyayau | anuyayuritare | sa viśvāmitro nadīstuṣṭāpa-gādhā bhavata-iti | āpi dvivadapi bahuvat tadyaddvadupariṣṭātta- dvyākhyāsyāmaḥ ‖*)
+
+Gist: the passage gives the story of Viśvāmitra, who takes the wealth, comes to the confluence of the Vipāś and the Śutudrī, and praises the rivers so that they become fordable; the other (Bharatas) follow him.
+
+**Anuvāda (Kannada).** Thus an old story is told. "Viśvāmitra" means that this seer is a friend to all, or that all are his friends; this is the etymological sense of the word. This seer was the priest ([sic] the supplied text reads पुरोतनागिद्दनु (*purotanāgiddanu*), evidently for *purohita*) of the king named Sudāsa, the son of Pijavana. Once, taking the wealth given by that king and setting out to go to his hermitage, he came to the confluence of the rivers Vipāś and Śutudrī (the present Beas and Sutlej of the Punjab). Thieves who wished to seize the wealth he carried were following him. Knowing this, Viśvāmitra tried by some means to cross these rivers that lay across his path, but they were very deep with the water of the flood and he could not. Then the seer prayed to the rivers and praised them, that they should reduce their water and make it convenient for him to pass; this is said in the 33rd sūkta (Ṛ. Saṃ. 3-33) and in verses 9-11 of Ṛ. Saṃ. 3-53.
+
+This seer Viśvāmitra in the sūkta above, that is, in Ṛ. Saṃ. 3-33-5, calls himself the son of Kuśika. In the Rāmāyaṇa, the Bhārata and other Purāṇas it is said that there was enmity and ill-will between Viśvāmitra and the seer Vasiṣṭha. There is some support for this in a few places in the Ṛgveda ([sic] the supplied text reads आधांवू (*ādhāṃvū*), evidently for आधारवू (*ādhāravū*), "support"). That will be discussed in the Pīṭhike (introduction) of this part.
+
+The names of Viśvāmitra and of this seer's descendants are read in the mantras Ṛ. Saṃ. 3-1-21; 3-18-4; 3-53-13; 10-89-17; Atharvaveda 18-3-6; 18-4-54; Jaiminīya Upaniṣad Brāhmaṇa 3-15-1 and others. In the story of Śunaḥśepa the part of Viśvāmitra is very important; we have described it at length in Part 2 of the Ṛgveda Saṃhitā. That Viśvāmitra is a principal seer is described in Aitareya (printed ऐतरेय वर्णक (*aitareya varṇaka*), "Aitareya varṇaka") 2-2-1; Ai. Brā. 6-18-1; 6-20-3; Tai. Saṃ. 2-2-1-2; 3-1-7-3; 5-2-3-4; Kāṭhaka Saṃhitā 16-19; 20-9; Maitrāyaṇīya Saṃhitā 2-7-19; Kauṣītaki Brāhmaṇa 15-1; 26-14; 28-1,2; 29-3; Pañcaviṃśa Brāhmaṇa 14-3-12; Bṛ. U. 2-2-4; Jaiminīya Upaniṣad Brāhmaṇa 3-3-13; 3-15-1 and other places.
+
+In the Purāṇas and the like Viśvāmitra is said to have been a king who became a Brāhmaṇa by austerity. In the Ṛgveda there is no support at all for this. But in the Nirukta (Ni. 2-24) it is said that Viśvāmitra was the son of a king named Kauśika; and in the Pañcaviṃśa Brāhmaṇa also (Pa. Brā. 21-12-2) Viśvāmitra is said to have been a king. In the Ṛgveda alone there is no support for this.
+
+### Printed p. 3
+
+Heading as printed: "The fifth sūkta in the third maṇḍala" (ಮೂರನೆಯ ಮಂಡಲದಲ್ಲಿ ಐದನೆಯ ಸೂಕ್ತವು); the Anuvāda below and the head-lines say seventh (7). The printed word "fifth" is.
 
 ## Sūkta 7 (Maṇḍala 3)
 

@@ -86,28 +86,6 @@ Translator:
 H. P. Venkata Rao,
 Āsthāna Mahāvidvān.
 
-### Printed p. 1
-## Maṇḍala 1
-
-Om. Śrī. Homage to Śrī Gaṇādhipati.
-
-Adhyāya.
-
-Verses of invocation: to Gajānana, saluted at the beginning of all undertakings by Vāgīśa and the other gods, so that they may be successful; to Vidyātīrtha-Maheśvara, from whose breath the Vedas came and who made the whole world from the Vedas; and the verse "The Veda is Śiva, Śiva is the Veda; the one who studies the Veda is Sadāśiva; therefore with all effort one should ever recite the Veda alone."
-
-Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 13.
-
-॥ द्वितीयाष्टके चतुर्थो ऽ ध्यायः ॥ (*‖ dvitīyāṣṭake caturtho ' dhyāyaḥ ‖*) The fourth adhyāya in the second aṣṭaka.
-
-Sūktas 166–183 of the first Maṇḍala.
-
-The seer of sūktas 166–183 in this part of the Ṛksaṃhitā is Agastya, son of Mitra and Varuṇa (मैत्रावरुणिरगस्त्यः (*maitrāvaruṇiragastyaḥ*)). The sūktas seen by this seer in the Ṛgveda are: in the 165th sūkta of the first Maṇḍala, Ṛks 13–15 (3 Ṛks); sūktas 166, 167, 168, 169 (44 Ṛks); in 170, Ṛks 2 and 5 (2 Ṛks); sūktas 171, 172, 173, 174, 175, 176, 177, 178 (54 Ṛks); in 179, Ṛks 3 and 4 (2 Ṛks); sūktas 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190
-
-### Printed p. 2
-(115 Ṛks); in all he is the seer of 220 Ṛks. In Ṛ. Saṃ. 7-33-13 this seer is called Māna, that is, son of Māna. That Ṛk refers to the birth of this seer and of Vasiṣṭha.
-
-Once, when Agastya said that the oblation should be offered only to the Marut deities, leaving out Indra, Indra became angry; the pacifying of that anger is what is discussed in Ṛ. Saṃ. 1-165; 1-170; 1-171. This matter is described not only in the Ṛgveda but also at Tai. Saṃ. 7-5-5-2; Tai. Brā. 2-7-11-1; Maitrāyaṇīya Saṃhitā 2-1-8; Kāṭhaka Saṃhitā 10-11; Pañcaviṃśa Brāhmaṇa 21-14-5; Aitareya Brāhmaṇa 5-16; Kauṣītaki Brāhmaṇa 26-9. In Ṛ. Saṃ. 1-179 there is an entertaining conversation between this seer and his wife Lopāmudrā on conjugal matters. In Ṛ. Saṃ. 1-117-11 it is said that he was priest to a king named Khela, and there is mention of his praying to the Aśvin deities to set right the leg of a woman named Viśvalā, broken in battle. On the basis of Ṛ. Saṃ. 7-33-10, 13 it can be said that this Agastya was a son of Mitra and Varuṇa, and hence a brother of the seer Vasiṣṭha. This seer is mentioned not only in the Ṛks above but also at Ṛ. Saṃ. 7-5-26; 10-60-6; Atharvaveda 2-32-3; 4-37-1; 18-3-15; Maitrāyaṇīya Saṃhitā 4-2-9.
-
 ## Table of Contents
 
 ### The Fourth Chapter in the Second Aṣṭaka
@@ -457,6 +435,28 @@ The story of Gotama, the son of Rahūgaṇa — p. 647
 Description of the paths of the gods (devayāna) and of the fathers (pitṛyāṇa), etc. — p. 652
 
 ---
+
+### Printed p. 1
+## Maṇḍala 1
+
+Om. Śrī. Homage to Śrī Gaṇādhipati.
+
+Adhyāya.
+
+Verses of invocation: to Gajānana, saluted at the beginning of all undertakings by Vāgīśa and the other gods, so that they may be successful; to Vidyātīrtha-Maheśvara, from whose breath the Vedas came and who made the whole world from the Vedas; and the verse "The Veda is Śiva, Śiva is the Veda; the one who studies the Veda is Sadāśiva; therefore with all effort one should ever recite the Veda alone."
+
+Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 13.
+
+॥ द्वितीयाष्टके चतुर्थो ऽ ध्यायः ॥ (*‖ dvitīyāṣṭake caturtho ' dhyāyaḥ ‖*) The fourth adhyāya in the second aṣṭaka.
+
+Sūktas 166–183 of the first Maṇḍala.
+
+The seer of sūktas 166–183 in this part of the Ṛksaṃhitā is Agastya, son of Mitra and Varuṇa (मैत्रावरुणिरगस्त्यः (*maitrāvaruṇiragastyaḥ*)). The sūktas seen by this seer in the Ṛgveda are: in the 165th sūkta of the first Maṇḍala, Ṛks 13–15 (3 Ṛks); sūktas 166, 167, 168, 169 (44 Ṛks); in 170, Ṛks 2 and 5 (2 Ṛks); sūktas 171, 172, 173, 174, 175, 176, 177, 178 (54 Ṛks); in 179, Ṛks 3 and 4 (2 Ṛks); sūktas 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190
+
+### Printed p. 2
+(115 Ṛks); in all he is the seer of 220 Ṛks. In Ṛ. Saṃ. 7-33-13 this seer is called Māna, that is, son of Māna. That Ṛk refers to the birth of this seer and of Vasiṣṭha.
+
+Once, when Agastya said that the oblation should be offered only to the Marut deities, leaving out Indra, Indra became angry; the pacifying of that anger is what is discussed in Ṛ. Saṃ. 1-165; 1-170; 1-171. This matter is described not only in the Ṛgveda but also at Tai. Saṃ. 7-5-5-2; Tai. Brā. 2-7-11-1; Maitrāyaṇīya Saṃhitā 2-1-8; Kāṭhaka Saṃhitā 10-11; Pañcaviṃśa Brāhmaṇa 21-14-5; Aitareya Brāhmaṇa 5-16; Kauṣītaki Brāhmaṇa 26-9. In Ṛ. Saṃ. 1-179 there is an entertaining conversation between this seer and his wife Lopāmudrā on conjugal matters. In Ṛ. Saṃ. 1-117-11 it is said that he was priest to a king named Khela, and there is mention of his praying to the Aśvin deities to set right the leg of a woman named Viśvalā, broken in battle. On the basis of Ṛ. Saṃ. 7-33-10, 13 it can be said that this Agastya was a son of Mitra and Varuṇa, and hence a brother of the seer Vasiṣṭha. This seer is mentioned not only in the Ṛks above but also at Ṛ. Saṃ. 7-5-26; 10-60-6; Atharvaveda 2-32-3; 4-37-1; 18-3-15; Maitrāyaṇīya Saṃhitā 4-2-9.
 
 ## Sūkta 166 (Maṇḍala 1)
 

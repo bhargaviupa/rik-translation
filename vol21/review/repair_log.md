@@ -12,3 +12,5 @@
 - 2026-11-28 (user): contents_en.json entry for Sūkta 63: the stray numeral ೧ (a footnote mark) removed from the incipit (⟦ಕ್ವ ೧ ತ್ಯಾ ವಲ್ಲೂ⟧ → ⟦ಕ್ವ ತ್ಯಾ ವಲ್ಲೂ⟧) and its printed footnote note removed; the supplied md is not changed.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (103 entries, 66 sūktas, pp. 1–828); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (103 entries, 66 sūktas, pp. 1–828); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

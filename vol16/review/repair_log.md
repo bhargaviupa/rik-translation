@@ -51,3 +51,5 @@ kn.md: lines 62-67 (Sutra-22 introduction of Sayana, prose in the supplied text)
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (128 entries, 31 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (127 entries, 31 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (127 entries, 31 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

@@ -17,3 +17,5 @@
 - 2026-11-28 front matter: page ii of the Pīṭhike, missing from the supplied text, added from the user's scan (publish/assets/vol17/preface_scans/; two independent readings that agree; tools/rv/en_page.py): Kannada after the line starting 'ವೈ ಬ್ರಾಹ್ಮಣಃ । ಸ್ವಸ್ಯ ಛಂದಸಃ', English before '### Printed p. iii'.
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (287 entries, 41 sūktas, pp. 1–1006); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (287 entries, 41 sūktas, pp. 1–1006); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

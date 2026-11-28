@@ -23,8 +23,6 @@ Translator
 H. P. Venkata Rao,
 Chief Court Scholar
 
-### Printed p. 1
-
 ## Table of Contents
 
 ### The Fifth Adhyāya of the Sixth Aṣṭaka.
@@ -294,6 +292,8 @@ Explanation of the meaning of the word ⟦ವಮ್ರಾ⟧. — p. 556
 **43 — The forty-third sūkta, beginning ⟦ಯೋ ಅತ್ಯ ಇವ⟧** — p. 872
 
 ---
+
+### Printed p. 1
 
 ## Sūkta 68 (Maṇḍala 8)
 

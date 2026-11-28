@@ -16,6 +16,184 @@
 
 *Translator: H. P. Venkata Rao, Asthana Mahavidwan.*
 
+## Table of Contents
+
+### First Aṣṭaka, First Adhyāya
+
+### The sūktas of the First Maṇḍala, 3–19
+
+**3 — The third sūkta, beginning ⟦ಅಶ್ವಿನಾ ಯಜ್ವರೀಃ⟧—** — p. 2
+
+The number of the anuvāka in the First Maṇḍala, and its description — p. 2
+
+In the scheme of Vedic divisions, the three divisions: ṛṣi-krama, devatā-krama and chandaḥ-krama — p. 3
+
+The scheme of division of the maṇḍalas — p. 4
+
+Description of the Prātaḥ-savana, Mādhyandina-savana and Tṛtīya-savana — p. 6
+
+The application (viniyoga) of the sūkta — p. 7
+
+The ṛṣi, deities and metres of the sūkta — p. 9
+
+A brief introduction to the Aśvin deities — p. 11
+
+Etymology and explanation of the meaning of the word Indra — p. 33
+
+A brief introduction to the Viśvedevas — p. 49
+
+Account of the legend that Agni hid himself in the waters.
+
+The ancient narrative on this subject found in the Ṛgveda and the Yajurveda — p. 60
+
+A brief introduction to the goddess Sarasvatī, the etymology of the word Sarasvatī, the explanation of its meaning, etc. — p. 68
+
+Description of the Āprī sūktas — p. 73
+
+**4 — The fourth sūkta, beginning ⟦ಸುರೂಪಕೃತ್ನುಂ⟧—** — p. 86
+
+The application (viniyoga) of the sūkta — p. 86
+
+The ṛṣi, deities and metres of the sūkta — p. 87
+
+The story of the demon Vṛtra — p. 123
+
+**5 — The fifth sūkta, beginning ⟦ಆ ಶ್ವೇತಾ ನಿಷಿಧಿತ⟧—** — p. 136
+
+The application (viniyoga) of the sūkta — p. 136
+
+The seven varieties of the Soma sacrifice — p. 136
+
+Description of the combinations (yogas) called Abhiplava-ṣaḍaha and Pṛṣṭha-ṣaḍaha — p. 137
+
+Explanation of the meaning of tṛca, stoma, viṣṭuti and paryāya — p. 137
+
+The nine kinds of stomas — p. 138
+
+Description of the Trivṛt-stoma — p. 140
+
+Description of the Pañcadaśa-stoma — p. 142
+
+Description of the Saptadaśa-stoma — p. 144
+
+Description of the Ekaviṃśa-stoma — p. 146
+
+Description of the Triṇava-stoma — p. 146
+
+Description of the Trayastriṃśa-stoma — p. 147
+
+Description of the Caturviṃśa-stoma — p. 147
+
+Description of the Catuścatvāṃśa-stoma — p. 148
+
+Description of the Aṣṭācatvāṃśa-stoma — p. 148
+
+Stoma-vṛddhi and stomāvāpa — p. 149
+
+Description of the Mahāvrata — p. 150
+
+Description of the prakṛti and vikṛti sacrifices — p. 151
+
+Description of the āśira substances mixed with the Soma juice — p. 172
+
+The order of rhyme (prāsa) etc. found in some ṛks — p. 188
+
+**6 — The sixth sūkta, beginning ⟦ಯುಂಜಂತಿ ಬ್ರಥ್ಯಂ⟧—** — p. 202
+
+The order of application (viniyoga) of the sūkta — p. 202
+
+The ṛṣi, deities and metres of the sūkta — p. 203
+
+According to the meaning of the mantras, the varieties of mantras: daivata-mantra, stuti-mantra, āśī-
+
+-rmantra (āśīr-mantra), śapatha, abhiśāpa, kaścidbhāva, paridevanā, nindā, praśaṃsā, etc. — p. 205
+
+Description of the three varieties among the daivata-mantras: parokṣakṛta, pratyakṣakṛta and ādhyātmika — p. 205
+
+Skandasvāmin's commentary on the ṛk beginning ⟦ಯುಂಜಂತಿ ಬ್ರಧ್ನಮರುಷಂ⟧, with translation — p. 206
+
+The legend of the demon called Paṇi — p. 228
+
+**7 — The seventh sūkta, beginning ⟦ಇಂದ್ರಮಿದ್ದಾಧಿನೋ ಬೃಹತ್⟧—** — p. 257
+
+The application (viniyoga) of the sūkta — p. 257
+
+The ṛṣi, deities and metres of the sūkta — p. 258
+
+Explanation of the meaning of the ṛks, etc. — p. 259
+
+Description of pañcakṣiti and pañcajana — p. 296
+
+**8 — The eighth sūkta, beginning ⟦ಐಂದ್ರ ಸಾನಸಿಂ ರಯಿಂ⟧—** — p. 302
+
+The application (viniyoga) of the sūkta — p. 302
+
+The ṛṣi, deities and metres of the sūkta — p. 303
+
+Explanation of the meaning of the ṛks, etc. — p. 304
+
+**9 — The ninth sūkta, beginning ⟦ಇಂದ್ರೇಹಿ ಮತ್ಸ್ಯಂಧಸಃ⟧—** — p. 342
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deities and metres — p. 342
+
+Explanation of the meaning of the ṛks, etc. — p. 343
+
+**10 — The tenth sūkta, beginning ⟦ಗಾಯಂತಿ ತ್ವಾ ಗಾಯತ್ರಿಣಃ⟧—** — p. 382
+
+The application (viniyoga), the ṛṣi, deities and metres; explanation of the meaning of the ṛks, etc. — p. 382
+
+11. The eleventh sūkta, beginning ⟦ಇಂದ್ರಂ ವಿಶ್ವಾ ಅವೀವೃಧನ್⟧—the application (viniyoga), the ṛṣi, deities and metres, explanation of the meaning of the ṛks, etc. — p. 448
+
+The story of the demon called Vala — p. 465
+
+**12 — The twelfth sūkta, beginning ⟦ಅಗ್ನಿಂ ದೂತಂ ವೃಣೀಮಹೇ⟧—** — p. 484
+
+The application (viniyoga), the ṛṣi, deities and metre, explanation of the meaning of the ṛks, etc. — p. 484
+
+**13 — The thirteenth sūkta, beginning ⟦ಸುಸಮಿದ್ದೋ ನ ಆ ಗಹಿ⟧—** — p. 525
+
+The application (viniyoga) of the sūkta—an Āprī sūkta — p. 525
+
+The ṛṣi, deities and metres — p. 526
+
+Explanation of the meaning of the ṛks, etc. — p. 527
+
+Explanation of the word ⟦ನಕ್ಕೋಷಾಸಾ⟧ — p. 557
+
+Explanation of the words ⟦ದೈವ್ಯಾ ಹೋತಾರಾ⟧ — p. 561
+
+Explanation of the words ⟦ತಿಸ್ರೋ ದೇವೀಃ⟧ — p. 563
+
+A brief introduction to the deity called ⟦ತ್ವಷ್ಟಾ⟧ — p. 571
+
+Explanation of the word ⟦ಸ್ವಾಹಾಕೃತಿ⟧ — p. 580
+
+**14 — The fourteenth sūkta, beginning ⟦ಐಭಿರಗ್ನೇ⟧** — p. 584
+
+Application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc. — p. 584
+
+**15 — The fifteenth sūkta, beginning ⟦ಇಂದ್ರ ಸೋಮಂ ಪಿಬ⟧** — p. 626
+
+Application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc. — p. 626
+
+On the deity called ⟦ದ್ರವಿಣೋದಾಃ⟧ — p. 652
+
+**16 — The sixteenth sūkta, beginning ⟦ಆ ತ್ವಾ ವಹಂತು⟧—application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc** — p. 672
+
+**17 — The seventeenth sūkta, beginning ⟦ಇಂದ್ರಾವರುಣಯೋರಹಂ⟧—application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc** — p. 708
+
+The nature of the saṃstavika mantras and examples of them — p. 710
+
+**18 — The eighteenth sūkta, beginning ⟦ಸೋಮಾನಂ ಸ್ವರಣಂ⟧—application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc** — p. 746
+
+A brief introduction to Brahmaṇaspati — p. 749
+
+On the deity called ⟦ದಕ್ಷಿಣಾ⟧, and the etymology of the word ⟦ದಕ್ಷಿಣಾ⟧ — p. 768
+
+On the deity called ⟦ಸದಸಸ್ಪತಿ⟧ — p. 771
+
+**19 — The nineteenth sūkta, beginning ⟦ಪ್ರತಿ ತ್ಯಂ ಚಾರುಮಧ್ವರಂ⟧—application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc** — p. 783
+
 ---
 
 ## English Translation of Sayana's Bhashya and Kannada Commentary (H. P. Venkata Rao)
@@ -2055,186 +2233,6 @@ This mantra is used in the sacrifice called **Sautrāmaṇī**, for praising Sar
 **॥ Vyākaraṇa-prakriyā ॥** *(characterized, sūtras kept)* **"Maho arṇaḥ"**: the "t" of "mahat" becomes "s" by vyatyaya (Vedic licence); for the "s," **ससजुषो रुः** (*sasajuṣo ruḥ*, पा. सू. ८-२-६६) gives "ru"; for "ru," **रुग्तोरोरुप्लुतादप्लुते** (*ato ror aplutād aplute*, पा. सू. ६-१-११३) gives "u"; "mah + u"; then **अदुग्णे** [print; I read it as the guṇa rule **आद्गुणः** (*ād guṇaḥ*), पा. सू. ६-१-८७, but the print differs, and I do not alter it] gives guṇa → "maho." When it joins the word "arṇaḥ," **एङः पदान्तादति** (पा. सू. ६-१-१०९) would produce the preceding form, but **प्रकृत्यान्तःपादमव्यपरे** (पा. सू. ६-१-११५) keeps the natural form for "e/o" at the end of a word inside a pāda, when a short "a" follows, and not "v/y" (the print: when a "va" or "ya" follows after the short vowel, this does not apply); so, the natural form is retained, and we have "maho arṇaḥ." "Arṇaḥ" — from the root "ṛ gatau" ("ṛ, to go": "it flows, goes" — "arṇaḥ"); when the sense "water" is intended, the Uṇādi-sūtra **उदके नुट् च** (*udake nuṭ ca*, उ. सू. ४-१९६ [?]) — after "ṛ," "asun" with the augment "nuṭ"; with them, "ṛ + nas" → guṇa → "ar + nas"; by **रषाभ्यां नो णः समानपदे** (पा. सू. ८-४-१) the "n" becomes "ṇ"; "ru"-substitution and visarga: "arṇaḥ." "Ketunā" — from the stem-accent it is end-acute. "Viśvāḥ" — "viśva" is formed with the "kvan" affix and is first-syllable acute. ॥१२॥
 
 **इल्लिगे ३नेय सूक्तवु संपूर्णवु** — *illige 3neya sūktavu sampūrṇavu* — "Here the **third sūkta** is complete."
-
-## Table of Contents
-
-### First Aṣṭaka, First Adhyāya
-
-### The sūktas of the First Maṇḍala, 3–19
-
-**3 — The third sūkta, beginning ⟦ಅಶ್ವಿನಾ ಯಜ್ವರೀಃ⟧—** — p. 2
-
-The number of the anuvāka in the First Maṇḍala, and its description — p. 2
-
-In the scheme of Vedic divisions, the three divisions: ṛṣi-krama, devatā-krama and chandaḥ-krama — p. 3
-
-The scheme of division of the maṇḍalas — p. 4
-
-Description of the Prātaḥ-savana, Mādhyandina-savana and Tṛtīya-savana — p. 6
-
-The application (viniyoga) of the sūkta — p. 7
-
-The ṛṣi, deities and metres of the sūkta — p. 9
-
-A brief introduction to the Aśvin deities — p. 11
-
-Etymology and explanation of the meaning of the word Indra — p. 33
-
-A brief introduction to the Viśvedevas — p. 49
-
-Account of the legend that Agni hid himself in the waters.
-
-The ancient narrative on this subject found in the Ṛgveda and the Yajurveda — p. 60
-
-A brief introduction to the goddess Sarasvatī, the etymology of the word Sarasvatī, the explanation of its meaning, etc. — p. 68
-
-Description of the Āprī sūktas — p. 73
-
-**4 — The fourth sūkta, beginning ⟦ಸುರೂಪಕೃತ್ನುಂ⟧—** — p. 86
-
-The application (viniyoga) of the sūkta — p. 86
-
-The ṛṣi, deities and metres of the sūkta — p. 87
-
-The story of the demon Vṛtra — p. 123
-
-**5 — The fifth sūkta, beginning ⟦ಆ ಶ್ವೇತಾ ನಿಷಿಧಿತ⟧—** — p. 136
-
-The application (viniyoga) of the sūkta — p. 136
-
-The seven varieties of the Soma sacrifice — p. 136
-
-Description of the combinations (yogas) called Abhiplava-ṣaḍaha and Pṛṣṭha-ṣaḍaha — p. 137
-
-Explanation of the meaning of tṛca, stoma, viṣṭuti and paryāya — p. 137
-
-The nine kinds of stomas — p. 138
-
-Description of the Trivṛt-stoma — p. 140
-
-Description of the Pañcadaśa-stoma — p. 142
-
-Description of the Saptadaśa-stoma — p. 144
-
-Description of the Ekaviṃśa-stoma — p. 146
-
-Description of the Triṇava-stoma — p. 146
-
-Description of the Trayastriṃśa-stoma — p. 147
-
-Description of the Caturviṃśa-stoma — p. 147
-
-Description of the Catuścatvāṃśa-stoma — p. 148
-
-Description of the Aṣṭācatvāṃśa-stoma — p. 148
-
-Stoma-vṛddhi and stomāvāpa — p. 149
-
-Description of the Mahāvrata — p. 150
-
-Description of the prakṛti and vikṛti sacrifices — p. 151
-
-Description of the āśira substances mixed with the Soma juice — p. 172
-
-The order of rhyme (prāsa) etc. found in some ṛks — p. 188
-
-**6 — The sixth sūkta, beginning ⟦ಯುಂಜಂತಿ ಬ್ರಥ್ಯಂ⟧—** — p. 202
-
-The order of application (viniyoga) of the sūkta — p. 202
-
-The ṛṣi, deities and metres of the sūkta — p. 203
-
-According to the meaning of the mantras, the varieties of mantras: daivata-mantra, stuti-mantra, āśī-
-
--rmantra (āśīr-mantra), śapatha, abhiśāpa, kaścidbhāva, paridevanā, nindā, praśaṃsā, etc. — p. 205
-
-Description of the three varieties among the daivata-mantras: parokṣakṛta, pratyakṣakṛta and ādhyātmika — p. 205
-
-Skandasvāmin's commentary on the ṛk beginning ⟦ಯುಂಜಂತಿ ಬ್ರಧ್ನಮರುಷಂ⟧, with translation — p. 206
-
-The legend of the demon called Paṇi — p. 228
-
-**7 — The seventh sūkta, beginning ⟦ಇಂದ್ರಮಿದ್ದಾಧಿನೋ ಬೃಹತ್⟧—** — p. 257
-
-The application (viniyoga) of the sūkta — p. 257
-
-The ṛṣi, deities and metres of the sūkta — p. 258
-
-Explanation of the meaning of the ṛks, etc. — p. 259
-
-Description of pañcakṣiti and pañcajana — p. 296
-
-**8 — The eighth sūkta, beginning ⟦ಐಂದ್ರ ಸಾನಸಿಂ ರಯಿಂ⟧—** — p. 302
-
-The application (viniyoga) of the sūkta — p. 302
-
-The ṛṣi, deities and metres of the sūkta — p. 303
-
-Explanation of the meaning of the ṛks, etc. — p. 304
-
-**9 — The ninth sūkta, beginning ⟦ಇಂದ್ರೇಹಿ ಮತ್ಸ್ಯಂಧಸಃ⟧—** — p. 342
-
-The application (viniyoga) of the sūkta, and the ṛṣi, deities and metres — p. 342
-
-Explanation of the meaning of the ṛks, etc. — p. 343
-
-**10 — The tenth sūkta, beginning ⟦ಗಾಯಂತಿ ತ್ವಾ ಗಾಯತ್ರಿಣಃ⟧—** — p. 382
-
-The application (viniyoga), the ṛṣi, deities and metres; explanation of the meaning of the ṛks, etc. — p. 382
-
-11. The eleventh sūkta, beginning ⟦ಇಂದ್ರಂ ವಿಶ್ವಾ ಅವೀವೃಧನ್⟧—the application (viniyoga), the ṛṣi, deities and metres, explanation of the meaning of the ṛks, etc. — p. 448
-
-The story of the demon called Vala — p. 465
-
-**12 — The twelfth sūkta, beginning ⟦ಅಗ್ನಿಂ ದೂತಂ ವೃಣೀಮಹೇ⟧—** — p. 484
-
-The application (viniyoga), the ṛṣi, deities and metre, explanation of the meaning of the ṛks, etc. — p. 484
-
-**13 — The thirteenth sūkta, beginning ⟦ಸುಸಮಿದ್ದೋ ನ ಆ ಗಹಿ⟧—** — p. 525
-
-The application (viniyoga) of the sūkta—an Āprī sūkta — p. 525
-
-The ṛṣi, deities and metres — p. 526
-
-Explanation of the meaning of the ṛks, etc. — p. 527
-
-Explanation of the word ⟦ನಕ್ಕೋಷಾಸಾ⟧ — p. 557
-
-Explanation of the words ⟦ದೈವ್ಯಾ ಹೋತಾರಾ⟧ — p. 561
-
-Explanation of the words ⟦ತಿಸ್ರೋ ದೇವೀಃ⟧ — p. 563
-
-A brief introduction to the deity called ⟦ತ್ವಷ್ಟಾ⟧ — p. 571
-
-Explanation of the word ⟦ಸ್ವಾಹಾಕೃತಿ⟧ — p. 580
-
-**14 — The fourteenth sūkta, beginning ⟦ಐಭಿರಗ್ನೇ⟧** — p. 584
-
-Application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc. — p. 584
-
-**15 — The fifteenth sūkta, beginning ⟦ಇಂದ್ರ ಸೋಮಂ ಪಿಬ⟧** — p. 626
-
-Application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc. — p. 626
-
-On the deity called ⟦ದ್ರವಿಣೋದಾಃ⟧ — p. 652
-
-**16 — The sixteenth sūkta, beginning ⟦ಆ ತ್ವಾ ವಹಂತು⟧—application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc** — p. 672
-
-**17 — The seventeenth sūkta, beginning ⟦ಇಂದ್ರಾವರುಣಯೋರಹಂ⟧—application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc** — p. 708
-
-The nature of the saṃstavika mantras and examples of them — p. 710
-
-**18 — The eighteenth sūkta, beginning ⟦ಸೋಮಾನಂ ಸ್ವರಣಂ⟧—application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc** — p. 746
-
-A brief introduction to Brahmaṇaspati — p. 749
-
-On the deity called ⟦ದಕ್ಷಿಣಾ⟧, and the etymology of the word ⟦ದಕ್ಷಿಣಾ⟧ — p. 768
-
-On the deity called ⟦ಸದಸಸ್ಪತಿ⟧ — p. 771
-
-**19 — The nineteenth sūkta, beginning ⟦ಪ್ರತಿ ತ್ಯಂ ಚಾರುಮಧ್ವರಂ⟧—application (viniyoga), the ṛṣi, deity and metre, explanation of the meaning of the ṛks, etc** — p. 783
-
----
 
 ## Sūkta 4 — "surūpakṛtnum ūtaye"
 

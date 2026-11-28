@@ -88,8 +88,6 @@ Translator,
 H. P. Venkata Rao,
 Āsthāna Mahāvidvān
 
-### Printed p. 1
-
 ## Table of Contents
 
 ### The Second Adhyāya of the Second Aṣṭaka.
@@ -429,6 +427,8 @@ The account of how the Aśvin deities made the husband of Sukanyā a youth, etc.
 ### Here ends the Contents.
 
 ---
+
+### Printed p. 1
 
 ## Sūkta 137 (Maṇḍala 1)
 

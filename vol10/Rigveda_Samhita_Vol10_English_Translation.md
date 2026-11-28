@@ -226,8 +226,6 @@ Mysore, Vikṛti year, Āṣāḍha, *ba.* tenth, Sunday, **9-7-1950** — **H. 
 **Conventions:** carried over unchanged from Volumes 1–9 (see `CLAUDE.md`).
 **Status:** set up only — no sūkta translated yet.
 
----
-
 ## Table of Contents
 
 **122 — The one hundred twenty-second sūkta, beginning ⟦ಪ್ರ ವಃ ಪಾಂತಂ⟧** — p. 1
