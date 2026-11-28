@@ -46,6 +46,236 @@ fully and at length. Therefore in this adhyāya the matters said before will be 
 
 The twenty-ninth sūkta
 
+## Table of Contents
+
+### The Seventh Adhyāya in the Fourth Aṣṭaka.
+
+### Sūktas of the Sixth Maṇḍala.
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಇಂದ್ರಂ ವೋ ನರಃ⟧** — p. 1
+
+Introduction to the sūkta: the seer, deity and metres, the application (viniyoga), etc. — p. 2
+
+**30 — The thirtieth sūkta, beginning ⟦ಭೂಯ ಇದ್ವಾವೃಧೇ⟧** — p. 11
+
+Explanation of the particles ⟦ನೂ ಚಿತ್⟧, etc. — p. 15
+
+**31 — The thirty-first sūkta, beginning ⟦ಅಭೂರೇಕಃ⟧** — p. 19
+
+**32 — The thirty-second sūkta, beginning ⟦ಅಪೂರ್ವಾ ಪುರುತಮಾನಿ⟧** — p. 25
+
+**33 — The thirty-third sūkta, beginning ⟦ಯ ಓಜಿಷ್ಠ ಇಂದ್ರ⟧** — p. 31
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಸಂ ಚ ತ್ವೇ ಜಗ್ಮುಃ⟧** — p. 38
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಕದಾ ಭುವನ್⟧** — p. 45
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಸತ್ರಾ ಮದಾಸಃ⟧** — p. 51
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಅರ್ವಾಗ್ರಥಂ⟧** — p. 58
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಅಪಾದಿತ ಉದು⟧** — p. 65
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಮಂದ್ರಸ್ಯ ಕನೇಃ⟧** — p. 72
+
+**40 — The fortieth sūkta, beginning ⟦ಇಂದ್ರ ಪಿಬ ತುಭ್ಯಂ⟧** — p. 78
+
+**41 — The forty-first sūkta, beginning ⟦ಅಹೇಳಮಾನ ಉಪ ಯಾಹಿ⟧** — p. 86
+
+**42 — The forty-second sūkta, beginning ⟦ಪ್ರತ್ಯಸ್ಮೈ ಪಿಪೀಪತೇ⟧** — p. 92
+
+**43 — The forty-third sūkta, beginning ⟦ಯಸ್ಯ ತ್ಯಚ್ಛಂಬರಂ⟧** — p. 97
+
+**44 — The forty-fourth sūkta, beginning ⟦ಯೋ ರಯಿವಃ⟧** — p. 102
+
+**45 — The forty-fifth sūkta, beginning ⟦ಯ ಆನಯತ್⟧** — p. 132
+
+**46 — The forty-sixth sūkta, beginning ⟦ತ್ವಾಮಿದ್ದಿ ಹವಾಮಹೇ⟧** — p. 163
+
+**47 — The forty-seventh sūkta, beginning ⟦ಸ್ವಾದುಷ್ಕಿಲಾಯಂ⟧** — p. 180
+
+Discussion of whether the deities have hands and other limbs, form, etc., as human beings have; Yāska's explanation and opinions. — p. 191
+
+Yāska's explanation of the word ⟦ಚೋಷ್ಕೂ ಯತೇ⟧, etc. — p. 206
+
+Discussion of the statement that Indra can assume many forms; citation of Vedic passages, etc. — p. 209
+
+Yāska's Nirukta on the Ṛk ⟦ವನಸ್ಪತೇ ವೀಡ್ವಂಗಃ⟧. — p. 219
+
+Explanation of the meaning of the word ⟦ದುಂದುಭಿ⟧. — p. 223
+
+### Here ends the Seventh Adhyāya in the Fourth Aṣṭaka.
+
+### The Eighth Adhyāya.
+
+**48 — The forty-eighth sūkta, beginning ⟦ಯಜ್ಞಾಯಜ್ಞಾ ವಃ⟧** — p. 227
+
+The application (viniyoga) of the sūkta, etc. — p. 228
+
+The explanation given in the Aitareya Brāhmaṇa concerning the Ṛk ⟦ಯಜ್ಞಾಯಜ್ಞಾ ವಃ⟧. — p. 231
+
+**49 — The forty-ninth sūkta, beginning ⟦ಸ್ತುಷೇ ಜನಂ ಸುವ್ರತಂ⟧** — p. 255
+
+The special application (viniyoga) of the Ṛk ⟦ಪಾವೀರವೀ ಕನ್ಯಾ⟧. — p. 265
+
+**50 — The fiftieth sūkta, beginning ⟦ಹುವೇ ವೋ ದೇವೀಂ⟧** — p. 276
+
+Yāska's Nirukta on the Ṛk ⟦ಮಿಮ್ಯಕ್ಷ ಯೇಷು ರೋದಸೀ⟧. — p. 283
+
+**51 — The fifty-first sūkta, beginning ⟦ಉದು ತ್ಯಚ್ಚಕ್ಷುಃ⟧** — p. 295
+
+**52 — The fifty-second sūkta, beginning ⟦ನ ತದ್ದಿವಾ ನ ಪೃಥಿವ್ಯಾ⟧** — p. 315
+
+**53 — The fifty-third sūkta, beginning ⟦ವಯಮು ತ್ವಾ ಪಥಸ್ಪತೇ⟧** — p. 335
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಸಂ ಪೂಷನ್ನಿದುಷಾ⟧** — p. 344
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಏಹಿ ವಾಂ ವಿಮುಚಃ⟧** — p. 354
+
+Explanation of the word ⟦ಆಘೃಣೇ⟧. — p. 356
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಯ ಏನಮಾದಿದೇಶತಿ⟧** — p. 360
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಇಂದ್ರಾ ನು ಪೂಷಣಾ⟧** — p. 367
+
+**58 — The fifty-eighth sūkta, beginning ⟦ಶುಕ್ರಂ ತೇ ಅನ್ಯತ್⟧** — p. 372
+
+Explanation of the Ṛk ⟦ಶುಕ್ರಂ ತೇ⟧. — p. 375
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಪ್ರ ನು ವೋಚ⟧** — p. 379
+
+Explanation and exposition of the word ⟦ಜೋಷವಾಕಂ⟧, etc. — p. 383
+
+**60 — The sixtieth sūkta, beginning ⟦ಶ್ನಥದ್ವೃತ್ರಂ⟧** — p. 391
+
+**61 — The sixty-first sūkta, beginning ⟦ಇಯಮದದಾತ್⟧** — p. 498
+
+Explanation of the Ṛk ⟦ಇಯಂ ಶುಷ್ಮೇಭಿಃ⟧. — p. 411
+
+### Here ends the Eighth Adhyāya in the Fourth Aṣṭaka.
+
+### The First Adhyāya in the Fifth Aṣṭaka.
+
+**62 — The sixty-second sūkta, beginning ⟦ಸ್ತುಷೇ ನರಾ ದಿವಃ⟧** — p. 425
+
+**63 — The sixty-third sūkta, beginning ⟦ಕ್ವ ತ್ಯಾ ವಲ್ಲೂ⟧** — p. 440
+
+**64 — The sixty-fourth sūkta, beginning ⟦ಉದು ಶ್ರಿಯ ಉಷಸಃ⟧** — p. 453
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಏಷಾ ಸ್ಯಾ ನಃ⟧** — p. 460
+
+**66 — The sixty-sixth sūkta, beginning ⟦ವಪುರ್ನು ತಶ್ಚಿ ಕಿತುಷೇ⟧** — p. 468
+
+**67 — The sixty-seventh sūkta, beginning ⟦ವಿತ್ವೇಷಾಂ ವಃ ಸತಾಂ⟧** — p. 482
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಶ್ರುಷ್ಟೀ ವಾಂ ಯಜ್ಞಃ⟧** — p. 497
+
+**69 — The sixty-ninth sūkta, beginning ⟦ಸಂ ವಾಂ ಕರ್ಮಣಾ⟧** — p. 511
+
+**70 — The seventieth sūkta, beginning ⟦ಘೃತವತೀ ಭುವನಾನಾಂ⟧** — p. 521
+
+**71 — The seventy-first sūkta, beginning ⟦ಉದು ಷ್ಯ ದೇವಃ⟧** — p. 530
+
+**72 — The seventy-second sūkta, beginning ⟦ಇಂದ್ರಾಸೋಮಾ ಮಹಿ⟧** — p. 539
+
+**73 — The seventy-third sūkta, beginning ⟦ಯೋ ಅದ್ರಿಭಿತ್⟧** — p. 545
+
+**74 — The seventy-fourth sūkta, beginning ⟦ಸೋಮಾರುದ್ರಾ ಧಾರಯೇಥಾಂ⟧** — p. 549
+
+**75 — The seventy-fifth sūkta, beginning ⟦ಜೀಮೂತಸ್ಯೇವ ಭವತಿ⟧** — p. 555
+
+Explanation of the word for the bow, etc. — p. 560
+
+Description of the armour and the bowstring (⟦ಜ್ಯಾ⟧), etc. — p. 562
+
+Yāska's Nirukta on the Ṛk ⟦ವಕ್ಷ್ಯಂತೀವೇದಾ⟧. — p. 563
+
+Explanation of the Ṛk ⟦ತೇ ಆಚರಂತೀ⟧ (⟦ಆರ್ತ್ನೀ⟧). — p. 565
+
+Explanation of the meaning of the word ⟦ಇಷುಧಿ⟧; explanation of the Ṛk ⟦ಬಹ್ವೀನಾಂ ಪಿತಾ⟧. — p. 568
+
+Description of the charioteer and the reins; explanation of the Ṛk ⟦ರಥೇ ತಿಷ್ಠನ್⟧. — p. 571
+
+Description of the chariot's guard (as printed: ⟦ರಥಗೋಪರನಿವರಣೆ⟧); explanation of the Ṛk ⟦ಸ್ವಾದುಷಂಸದಃ⟧. — p. 576
+
+Praise of the arrow; explanation of the Ṛk ⟦ಸುಪರ್ಣಂ ವಸ್ತ್ರೇ⟧. — p. 580
+
+Description of the whip (⟦ಕಶಾ⟧, or ⟦ಅಶ್ವಾಜನಿ⟧); explanation of the Ṛk ⟦ಆ ಜಘಂತಿ⟧. — p. 583
+
+Description of the hand-guard (⟦ಹಸ್ತಘ್ನ⟧); explanation of the Ṛk ⟦ಅಹಿರಿವ ಭೋಗೈಃ⟧. — p. 586
+
+### Here ends the Sixth Maṇḍala.
+
+### The Seventh Maṇḍala.
+
+Introduction to the Seventh Maṇḍala. — p. 595
+
+A short account of the seer Vasiṣṭha. — p. 596
+
+The origin of the seer Vasiṣṭha and his greatness. — p. 596
+
+Vasiṣṭha and Sudās. — p. 606
+
+Vasiṣṭha and Viśvāmitra. — p. 609
+
+**1 — The first sūkta, beginning ⟦ಅಗ್ನಿಂ ನರೋ ದೀಧಿತಿಂ⟧** — p. 616
+
+The application (viniyoga) of the sūkta, the seer, deity and metres, etc. — p. 617
+
+Explanation and exposition of the meaning of the word ⟦ಅಥರ್ಯುಂ⟧. — p. 619
+
+### Here ends the First Adhyāya in the Fifth Aṣṭaka.
+
+### The Second Adhyāya.
+
+Introduction to the Āprī-sūktas. — p. 648
+
+**2 — The second sūkta, beginning ⟦ಜುಷಸ್ವ ನಃ⟧** — p. 653
+
+Explanation of the Ṛk ⟦ನರಾಶಂಸಸ್ಯ ಮಹಿಮಾನಂ⟧. — p. 656
+
+**3 — The third sūkta, beginning ⟦ಅಗ್ನಿಂವೋ ದೇವಂ⟧** — p. 667
+
+**4 — The fourth sūkta, beginning ⟦ಪ್ರ ವಃ ಶುಕ್ರಾಯ⟧** — p. 679
+
+Discussion of the meaning of the word ⟦ಅಪತ್ಯ⟧ and its explanation; explanation of the Ṛk ⟦ಪರಿಷದ್ಯಂ⟧, etc. — p. 688
+
+Yāska's Nirukta on the Ṛk ⟦ನಹಿ ಗ್ರಭಾಯ⟧. — p. 692
+
+**5 — The fifth sūkta, beginning ⟦ಪ್ರಾಗ್ನಯೇ ತವಸೇ⟧** — p. 695
+
+**6 — The sixth sūkta, beginning ⟦ಪ್ರ ಸಮ್ರಾಜಃ⟧** — p. 705
+
+**7 — The seventh sūkta, beginning ⟦ಪ್ರ ವೋ ದೇವಂ⟧** — p. 714
+
+**8 — The eighth sūkta, beginning ⟦ಇಂಧೇ ರಾಜಾ⟧** — p. 723
+
+**9 — The ninth sūkta, beginning ⟦ಅಬೋಧಿ ಜಾರಃ⟧** — p. 731
+
+**10 — The tenth sūkta, beginning ⟦ಉಷೋ ನ ಜಾರಃ⟧** — p. 739
+
+**11 — The eleventh sūkta, beginning ⟦ಮಹಾ ಅಸ್ಯಧ್ವರಸ್ಯ⟧** — p. 746
+
+**12 — The twelfth sūkta, beginning ⟦ಅಗನ್ಮ ಮಹಾ ನಮಸಾ⟧** — p. 752
+
+**13 — The thirteenth sūkta, beginning ⟦ಪ್ರಾಗ್ನಯೇ ವಿಶ್ವಶುಚೇ⟧** — p. 756
+
+**14 — The fourteenth sūkta, beginning ⟦ಸಮಿಧಾ ಜಾತವೇದಸೇ—⟧** — p. 759
+
+**15 — The fifteenth sūkta, beginning ⟦ಉಪಸದ್ಯಾಯ⟧** — p. 763
+
+**16 — The sixteenth sūkta, beginning ⟦ಏನಾ ವೋ ಅಗ್ನಿಂ⟧** — p. 777
+
+The meaning and use of the word ⟦ಏನಾ⟧. — p. 779
+
+**17 — The seventeenth sūkta, beginning ⟦ಅಗ್ನೇ ಭವ ಸುಷಮಿಧಾ⟧** — p. 791
+
+**18 — The eighteenth sūkta, beginning ⟦ತ್ವೇ ಹ ಯತ್ಪಿತರಃ⟧** — p. 797
+
+**19 — The nineteenth sūkta, beginning ⟦ಯಸ್ತಿಗ್ಮಶೃಂಗಃ⟧** — p. 828
+
+---
+
 ## Sūkta 29 (Maṇḍala 6)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
