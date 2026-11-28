@@ -18,6 +18,274 @@ In the Purāṇas and the like Viśvāmitra is said to have been a king who beca
 
 Heading as printed: "The fifth sūkta in the third maṇḍala" (ಮೂರನೆಯ ಮಂಡಲದಲ್ಲಿ ಐದನೆಯ ಸೂಕ್ತವು); the Anuvāda below and the head-lines say seventh (7). The printed word "fifth" is.
 
+## Table of Contents
+
+### The first adhyāya in the third aṣṭaka
+
+### The sūktas of the third maṇḍala, 7–29
+
+**7 — The seventh sūkta, beginning ⟦ಪ್ರ ಯ ಆರುಃ ಶಿತಿಪೃಷ್ಟಸ್ಯ⟧** — p. 1
+
+Introduction: an account of the seer Viśvāmitra — p. 1
+
+The application (viniyoga) of the sūkta, its seer, deity and metre, etc. — p. 3
+
+Discussion of how Dyāvāpṛthivī are the mother and father of Agni — p. 6
+
+The various meanings of the word ⟦ಗೋ⟧ — p. 11
+
+Explanation of the seven hotṛs, the five adhvaryus, etc. — p. 30
+
+Etymology and explanation of the meaning of the word ⟦ಅಗ್ನಿ⟧, etc. — p. 45
+
+Explanation of the meaning of the word ⟦ಇಳಾ⟧ — p. 49
+
+**8 — The eighth sūkta, beginning ⟦ಅಂಜಂತಿ ತ್ವಾಮಧ್ವರೇ⟧** — p. 51
+
+Introduction to the sūkta — p. 51
+
+Explanation of the vanaspati, that is, the yūpa (sacrificial post) — p. 51
+
+The earlier legend concerning the yūpa given in the Aitareya Brāhmaṇa — p. 52
+
+The rite of planting the yūpa, etc. — p. 53
+
+The various kinds of yūpa: khādira, bailva, pālāśa, etc. — p. 53
+
+The method of anointing the yūpa with ghee and consecrating it, etc. — p. 54
+
+Prayers addressed to the yūpa, etc. — p. 55
+
+Other rules and procedures of the yūpa-anointing rite — p. 57
+
+The mantras for cutting and for setting up the yūpa (as in the Taittirīya Saṃhitā) — p. 60
+
+The rite of setting up the yūpa — p. 62
+
+The rite of sprinkling (prokṣaṇa) the yūpa — p. 66
+
+The application of the sūkta and its seer, deity and metre, etc. — p. 73
+
+The explanation in the Aitareya Brāhmaṇa concerning the ṛk ⟦ಅಂಜಂತಿ ತ್ವಾ⟧ — p. 77
+
+Explanation of the meaning of the word ⟦ಸ್ವಧಿತಿ⟧ — p. 97
+
+Explanation of the question who the Ādityas are — p. 104
+
+The subject of the eleven Rudras, etc. — p. 106
+
+**9 — The ninth sūkta, beginning ⟦ಸಖಾಯಸ್ತ್ವಾ ವವೃಮಹೇ⟧** — p. 119
+
+Explanation of the word ⟦ಅಪಾಂನಪಾತ್⟧ — p. 120
+
+Discussion of the question of how many deities there are — p. 146
+
+**10 — The tenth sūkta, beginning ⟦ಶ್ವಾಮಗ್ನೇ ಮನೀಷಿಣಃ⟧** — p. 151
+
+Discussion of the meaning of the word ⟦ಯಜ್ಞ⟧, etc. — p. 155
+
+Explanation of the meaning of the word ⟦ಜಾತವೇದಾಃ⟧ — p. 158
+
+Usages of the word ⟦ಅಸ್ಮೇ⟧ in all seven cases — p. 171
+
+**11 — The eleventh sūkta, beginning ⟦ಅಗ್ನಿರ್ಹೋತಾ ಪುರೋಹಿತಃ⟧** — p. 177
+
+Explanation of the word ⟦ಪುರೋಹಿತ⟧ — p. 178
+
+Explanation of the meaning of the word ⟦ಮನ್ಸ್⟧, etc. — p. 194
+
+**12 — The twelfth sūkta, beginning ⟦ಇಂದ್ರಾಗ್ನೀ ಆ ಗತಂ⟧** — p. 198
+
+Discussion of the meaning of the word ⟦ಗೀಃ⟧ — p. 201
+
+The various meanings and the etymology of the word ⟦ಸೋಮ⟧, etc. — p. 208
+
+The various meanings of the word ⟦ವೃತ್ರ⟧ — p. 212
+
+Explanation of the word ⟦ದಾಸಪತ್ನೀಃ⟧ — p. 218
+
+Explanation of the meaning of the words ⟦ಧೀತಯಃ⟧ and ⟦ಅಪಸಃ⟧ — p. 221
+
+**13 — The thirteenth sūkta, beginning ⟦ಪ್ರವೋ ದೇವಾಯ⟧** — p. 227
+
+Explanation of the meaning of the word ⟦ರೋದಸೀ⟧ — p. 232
+
+Explanation of the word ⟦ಬ್ರಹ್ಮನ್⟧, etc. — p. 244
+
+**14 — The fourteenth sūkta, beginning ⟦ಆ ಹೋತಾ ಮಂದ್ರಃ⟧** — p. 249
+
+The relation between the Āśvina-śastra mantra and Agni, etc. — p. 251
+
+Explanation of the Prātaranuvāka mantras — p. 253
+
+The three kinds of Prātaranuvāka mantras: ⟦ಆಗ್ನೀಯಕ್ರತು⟧, ⟦ಉಷಸ್ಯಕ್ರತು⟧ and ⟦ಆಶ್ವಿನಕ್ರತು⟧ — p. 253
+
+The seven kinds of metres and the mantras to be recited in the Prātaranuvāka mantras, with examples — p. 253
+
+The order of reciting the Prātaranuvāka mantras (as given in the Aitareya Brāhmaṇa) — p. 254
+
+The various meanings of the word ⟦ವಿದಥ⟧, etc. — p. 261
+
+Explanation of the meaning of the word ⟦ಸೂರ್ಯ⟧, etc. — p. 277
+
+Etymology of the word ⟦ಮರುತ್⟧, — p. 278
+
+The opinion of Western scholars on the meaning of the word ⟦ಮರುತ್⟧, etc. — p. 278
+
+The various meanings of the words ⟦ಕವಿ⟧ and ⟦ಕ್ರತು⟧ — p. 288
+
+**15 — The fifteenth sūkta, beginning ⟦ವಿ ಪಾಜಸಾ ಪೃಥುನಾ⟧** — p. 295
+
+The relation between Uṣas and Agni, etc. — p. 300
+
+Explanation of the word ⟦ಸ್ತೋಮ⟧, how many kinds of stomas there are, etc. — p. 303
+
+Discussion of the meaning of the word ⟦ಅರುಷ⟧, and the opinion of Western scholars — p. 309
+
+The nature, position and rank of Jātavedas, etc. — p. 315
+
+**16 — The sixteenth sūkta, beginning ⟦ಆಯಮಗ್ನಿಃಸುವೀರ್ಯಸ್ಯ⟧** — p. 327
+
+**17 — The seventeenth sūkta, beginning ⟦ಸಮಿಧ್ಯಮಾನಃ⟧** — p. 343
+
+Discussion of the meaning of the word ⟦ತಂಯು⟧, etc. — p. 354
+
+Yāska's explanation of the ṛk ⟦ಯಸ್ತ್ವದ್ಯೋತಾ⟧ — p. 361
+
+**18 — The eighteenth sūkta, beginning ⟦ಭವಾನೋ ಅಗ್ನೇ⟧** — p. 363
+
+Explanation of the meaning of the word ⟦ಇಧ್ವ⟧, etc. — p. 371
+
+The meaning of the component parts of the word ⟦ವಿಶ್ವಾಮಿತ್ರ⟧ — p. 376
+
+Etymology, meaning, etc. of the word ⟦ಕರಸ್ನಾ⟧ — p. 380
+
+**19 — The nineteenth sūkta, beginning ⟦ಅಗ್ನಿಂ ಹೋತಾರಂ⟧ — 382** — p. 382
+
+20. The twentieth sūkta, beginning ⟦ಅಗ್ನಿಮುಷಸಮಶ್ವಿನಾ⟧ — — p. 399
+
+Discussion of the deity called ⟦ದಧಿಕ್ರಾ⟧ — p. 402
+
+The same topic, with illustrative examples — p. 415
+
+Yāska's etymological explanation of the words ⟦ಸವಿತಾ⟧ and ⟦ಅಶ್ವಿನ್⟧ — p. 416
+
+The topic of the Vasus, Rudras and Ādityas, etc. — p. 417
+
+**21 — The twenty-first sūkta, beginning ⟦ಇಮಂ ನೋ ಯಜ್ಞಂ⟧ — 419** — p. 419
+
+Explanation of the meaning of the word ⟦ಅಧ್ರಿಗು⟧ — p. 430
+
+**22 — The twenty-second sūkta, beginning ⟦ಆಯಂ ಸೋ ಅಗ್ನಿಃ⟧ — 434** — p. 434
+
+Explanation of the word ⟦ಧಿಷ್ಣಾ⟧, etc. — p. 443
+
+**23 — The twenty-third sūkta, beginning ⟦ನಿರ್ಮಥಿತಃ ಸುಧಿತ⟧ — 451** — p. 451
+
+Meaning and usage of the particle ⟦ಸೀಂ⟧ — p. 459
+
+The various meanings of the word ⟦ಇಳಾ⟧, etc. — p. 466
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಅಗ್ನೇ ಸಹಸ್ವ ಪೃತನಾ⟧ — 467** — p. 467
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಅಗ್ನೇ ದಿವಃ ಸೂನುರಸಿ⟧ — 480** — p. 480
+
+Explanation of the meaning of the word ⟦ಪ್ರಚೇತಾ⟧, etc. — p. 482
+
+**26 — The twenty-sixth sūkta, beginning ⟦ವೈಶ್ವಾನರಂ ಮನಸಾ⟧ — 492** — p. 492
+
+Discussion of the meaning of the word ⟦ವೈಶ್ವಾನರ⟧, etc. — p. 496
+
+The two kinds of meaning of the ṛk ⟦ಅಗ್ನಿರಸ್ಮಿ ಜನ್ಮನಾ⟧, discussion of the subject, etc. — p. 520
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಪ್ರ ವೋ ವಾಜಾ ಅಭಿದ್ಯವಃ⟧ — 531** — p. 531
+
+Explanation of the meaning of the word ⟦ಘೃತಾಚೀ⟧ — p. 535
+
+**28 — The twenty-eighth sūkta, beginning ⟦ಅಗ್ನೇ ಜುಷಸ್ವ⟧ — 568** — p. 568
+
+Meaning of the word ⟦ಧಿಯಾವಸು⟧ — p. 565
+
+The topic that Agni is ⟦ಸಹಸಸ್ಪತ್ರ⟧ — p. 574
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಅಸ್ತೀದಮಧಿಮಂಥನಂ⟧ — 577** — p. 577
+
+Discussion of the meaning of the words ⟦ಇಳಾಯಾಪದೇ⟧ and ⟦ಇಳಸ್ಪದೇ⟧ — p. 589
+
+Meaning of the word ⟦ಯೋನಿ⟧, etc. — p. 607
+
+Meaning of the word ⟦ತನೂನಪಾತ್⟧ — p. 610
+
+Meaning and formal derivation of the word ⟦ಮಾತರಿಶ್ವಾ⟧, etc. — p. 611
+
+### The first adhyāya of the third aṣṭaka is concluded.
+
+### The second adhyāya
+
+### Sūktas 30–39 of the third maṇḍala
+
+Introduction to the adhyāya — a detailed exposition concerning Indra — p. 631
+
+Indra's origin, his parents and his wife — p. 631
+
+Indra's physical and mental qualities — p. 638
+
+Indra's chariot and horses — p. 640
+
+Indra's vajra weapon and other instruments — p. 641
+
+Indra's fondness for the drinking of Soma — p. 644
+
+Description of Indra's greatness — p. 655
+
+Description of the point that Indra's existence is established by the afflictions that befall those without faith — p. 666
+
+30. The thirtieth sūkta, beginning ⟦ಂತಿ ತಾ⟧ — — p. 684
+
+**31 — The thirty-first sūkta, beginning ⟦ಶಾಸದ್ವಹ್ನಿರ್ದುಹಿತುಃ⟧ — 715** — p. 715
+
+The topic that for a man without a son, the daughter is the son — p. 718
+
+Yāska's etymological explanation of this ṛk, exposition, etc. — p. 719
+
+The opinions of the Dharmaśāstra on the share of inheritance due to a son and a daughter — p. 720
+
+**32 — The thirty-second sūkta, beginning ⟦ಇಂದ್ರ ಸೋಮಂ ಸೋಮಪತೇ⟧ — 750** — p. 750
+
+**33 — The thirty-third sūkta, beginning ⟦ಪ್ರ ಪರ್ವತಾನಾಂ⟧ — 773** — p. 773
+
+Introduction to the sūkta — the matter of Viśvāmitra's praise of the rivers — p. 773
+
+The relationship of royal priest between Viśvāmitra and Sudās, etc. (as in the Bṛhaddevatā) — p. 774
+
+The conversation between Viśvāmitra and the rivers Vipāṭ and Śutudrī — p. 775
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಇಂದ್ರ: ಪೂರ್ಭತ್⟧ — 798** — p. 798
+
+The application (viniyoga) of the sūkta, etc. — p. 798
+
+**35 — The thirty-fifth sūkta, beginning ⟦ತಿಷ್ಠಾ ಹರೀ⟧ — 814** — p. 814
+
+The application (viniyoga) of the sūkta, the ṛṣi, deity and metre, etc. — p. 815
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಇಮಾಮೂ ಶು ಪ್ರಕೃತಿಂ⟧ — 829** — p. 829
+
+The special application (viniyoga) of the ṛk ⟦ಇಂದ್ರಾಯ ಸೋಮಾಃ⟧ — p. 833
+
+The special application (viniyoga) of the ṛk ⟦ಪಿಬಾ ವರ್ಧಸ್ವ⟧ — p. 834
+
+**37 — The thirty-seventh sūkta, beginning ⟦ವಾರ್ತ್ರಹತ್ಯಾಯ ಶವಸೇ⟧ — 845** — p. 845
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಅಭಿ ತಷ್ಟೇವ ದೀಧಯಾ⟧ — 856** — p. 856
+
+The application (viniyoga) of the sūkta, the ṛṣi, deity and metre, etc. — p. 857
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಇಂದ್ರಂ ಮತಿರ್ಹೃದ ಆ⟧ — 871** — p. 871
+
+The application (viniyoga) of the sūkta, etc. — p. 872
+
+---
+
 ## Sūkta 7 (Maṇḍala 3)
 
 **Sāyaṇa's introduction to the sūkta** (Sanskrit, transcribed; see the Anuvāda below for the sense):

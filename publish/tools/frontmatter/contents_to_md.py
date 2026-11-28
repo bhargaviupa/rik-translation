@@ -35,6 +35,9 @@ def build(n):
     for b in blocks:
         t = en.get(b['src'], {}).get('en', '').strip()
         if not t: probs.append(f'line {b["src"]}: no English'); continue
+        if b['t'] == 'item' and not b.get('page'):
+            if re.fullmatch(r'(?i)publish|page number|.*\bartifacts\.?', t): probs.append(f'line {b["src"]}: dropped (not an entry of the print): {t}'); continue
+            if re.search(r'(?i)adhy[āa]ya|aṣṭaka|maṇḍala|appendix|pariśiṣṭa', t): out += [f'### {t}', '']; continue      # a heading the parser took for an item
         if b['t'] in ('mandala', 'center'): out += [f'### {t}', '']; continue
         if b['t'] == 'sukta':
             nsuk += 1; pg = first.get(b['src']); mp = re.search(r'\s(\d{1,4})\s*$', b['text'])

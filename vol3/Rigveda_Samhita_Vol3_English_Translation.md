@@ -26,6 +26,188 @@
 
 *(Sūktas 20–32 are thirteen sūktas; the title page's "20–32" was read from small Kannada numerals and agrees with this list. The very large later sūktas, 23 [pp. 141–233], 24, 30 and 31–32, are lengthy because of extended discussions of the Ṛbhus, Mitra-Varuṇa, Aśvins and Agni, etc. listed in the contents.)*
 
+## Table of Contents
+
+### Hymns 20–32 of the First Maṇḍala, First Aṣṭaka, Second Adhyāya.
+
+**20 — The twentieth sūkta, beginning ⟦ಆಯಂ ದೇವಾಯ ಜನ್ಮನೇ⟧** — p. 1
+
+Application (viniyoga) of the sūkta — p. 1
+
+The ṛṣi, deity and metre of the sūkta — p. 2
+
+The earlier history of the Ṛbhus — p. 4
+
+Etymology of the word ⟦ಋಭು⟧ — p. 16
+
+Etymology of the word ⟦ಆದಿತ್ಯ⟧ — p. 21
+
+The twenty-one kinds of sacrifice — p. 32
+
+**21 — The twenty-first sūkta, beginning ⟦ಇದೇಂದ್ರಾಗ್ನೀ⟧** — p. 43
+
+Application (viniyoga) of the sūkta — p. 43
+
+The ṛṣi, deity and metre of the sūkta — p. 44
+
+Explanation of the meaning of the ṛks, etc. — p. 45
+
+**22 — The twenty-second sūkta, beginning ⟦ಪ್ರಾತರ್ಯುಜಾ ವಿಬೋಧಯ⟧** — p. 63
+
+The order of application (viniyoga) — p. 63
+
+The ṛṣi, deity and metre — p. 64
+
+Explanation of the meaning of the ṛks, etc. — p. 65
+
+Explanation of the meaning, etymology, etc. of the word ⟦ಹಿರಣ್ಯಪಾಣಿ⟧ — p. 75
+
+On the divine wives such as ⟦ಇಂದ್ರಾಣೀ⟧, ⟦ವರುಣಾನೀ⟧ and ⟦ಅಗ್ನಾಯಾ⟧ — p. 100
+
+Explanation of ⟦ದ್ಯಾವಾಪೃಥಿವೀ⟧ — p. 104
+
+### vī
+
+Meaning, etymology, etc. of the word ⟦ಪೃಥಿವೀ⟧ — p. 113
+
+Application (viniyoga) of the mantra beginning ⟦ಅತೋ ದೇವಾ⟧ — p. 118
+
+Etymology of the word ⟦ವಿಷ್ಣು⟧ — p. 119
+
+Application, explanation of the meaning, etc. of the ṛk ⟦ಇದಂ ವಿಷ್ಣುರ್ವಿಚಕ್ರಮೇ⟧; Viṣṇu's Trivikrama incarnation — p. 124
+
+Application (viniyoga) and explanation of the meaning of the ṛk ⟦ಶ್ರೀಣಿ ಪದಾ⟧ — p. 129
+
+The account of the origin of the asura Vṛtra — p. 132
+
+**23 — The twenty-third sūkta, beginning ⟦ತೀವ್ರಾಃ ಸೋಮಾಸ⟧** — p. 141
+
+Application (viniyoga) of the sūkta — p. 141
+
+The ṛṣi, deity and metre — p. 142
+
+Explanation of the word ⟦ಸಹಸ್ರಾಕ್ಷ⟧ — p. 152
+
+Application of the ṛk ⟦ಮಿತ್ರಂ ವಯಂ ಹವಾಮಹೇ⟧; explanation of the words ⟦ಮಿತ್ರ⟧ and ⟦ವರುಣ⟧, etc. — p. 155
+
+Etymology, explanation of the meaning, etc. of the word ⟦ಪೃಶ್ನಿಮಾತರಃ⟧ — p. 179
+
+Explanation of the meaning, etc. of the word ⟦ಫೂಷನ್⟧ — p. 188
+
+Explanation of the meaning of the words ⟦ಗುಹಾ ಹಿತಂ⟧ — p. 192
+
+Explanation of the word ⟦ಆಪಃ⟧, etc. — p. 217
+
+Application, etc. of the ṛk ⟦ಅಪ್ಪು ಮೇ ಸೋಮಃ⟧ — p. 220
+
+Explanation of the sentence ⟦ಜ್ಯೋಕ್ಷ ಸೂರ್ಯಂ ದೃಶೇ⟧ — p. 224
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಕಸ್ಯ ನೂನಂ⟧** — p. 234
+
+Application (viniyoga) of the sūkta — p. 234
+
+The ṛṣi, deity and metre — p. 236
+
+The Śunaḥśepa episode — Sanskrit — p. 238
+
+Ditto — Kannada translation — p. 243
+
+Application, explanation of the meaning, etc. of the ṛk ⟦ಅಭಿ ತ್ವಾ ದೇವ ಸವಿತಃ⟧ — p. 254
+
+Explanation of the meaning of the word ⟦ನಿರ್ಋತಿ⟧ — p. 272
+
+Application and explanation of the meaning, etc. of the ṛk ⟦ತತ್ತ್ವಾ ಯಾಮಿ⟧ — p. 278
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಯಚ್ಚಿದ್ಧಿ ತೇ⟧** — p. 295
+
+The ṛṣi, deity and metre — p. 295
+
+Explanation of the nature of time; the manner of origin of the intercalary month, etc. — p. 313
+
+**26 — The twenty-sixth sūkta, beginning ⟦ವಸಿಷ್ಠಾ ಹಿ ಮಿಯೋಧ್ಯ⟧** — p. 345
+
+Application (viniyoga) of the sūkta — p. 345
+
+The ṛṣi, deity and metre — p. 346
+
+Discussion of the friendship of the gods — p. 359
+
+Explanation of the words ⟦ಸಹಸೋ ಯಹೋ⟧, ⟦ಸಹಸಸ್ಪುತ್ರ⟧, etc. — p. 372
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಅಶ್ವಂ ನ ತ್ವಾ⟧** — p. 374
+
+Application (viniyoga) of the sūkta and its ṛṣi, deity and metre — p. 374
+
+Application and explanation of the meaning, etc. of the ṛk ⟦ಜರಾಬೋಧ⟧ — p. 396
+
+Application and explanation of the meaning, etc. of the ṛk ⟦ನಮೋ ಮಹದ್ಭ್ಯಃ⟧ — p. 404
+
+**28 — The twenty-eighth sūkta, beginning ⟦ಯತ್ರ ಗ್ರಾವಾ⟧** — p. 408
+
+Application (viniyoga) of the sūkta — p. 408
+
+The ṛṣi, deity and metre — p. 409
+
+Discussion of the soma plant — p. 411
+
+Description of the various vessels used in drinking soma, etc. — p. 412
+
+Description of the ⟦ಉಲೂಖಲ⟧ and the ⟦ಗ್ರಾವಾ⟧: — p. 413
+
+Description of the ten sacrificial implements — p. 414
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಯಚ್ಚಿದ್ಧಿ ಸತ್ಯ⟧** — p. 438
+
+Application (viniyoga) of the sūkta — p. 438
+
+The ṛṣi, deity and metre — p. 439
+
+Application (viniyoga) of the sūkta and its ṛṣi, deity and metre — p. 458
+
+Application, explanation of the meaning, etc. of the ṛk ⟦ಆಶ್ವಿನಾವಶ್ವಾವತ್ಯಾ⟧ — p. 501
+
+Explanation of the meaning of the word ⟦ಸಮುದ್ರ⟧ — p. 504
+
+Application (viniyoga) and explanation of the meaning of the ṛk beginning ⟦ಕಸ್ತ ಉಷಃ⟧; the nature of the deity Uṣas — p. 509
+
+**31 — The thirty-first sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ಪ್ರಥಮಃ⟧** — p. 517
+
+The application (viniyoga) of the sūkta — p. 517
+
+The ṛṣi, deities and metres — p. 518
+
+The reason why Agni received the name Aṅgira — p. 520
+
+The account of Agni manifesting himself to Mātariśvan — p. 530
+
+The account of the sacrificial oblation being extremely heavy — p. 531
+
+Concerning Manu — p. 536
+
+Concerning Purūravas — p. 537
+
+Concerning the king named Nahuṣa — p. 561
+
+Concerning King Yayāti — p. 583
+
+Application, explanation of the meaning, etc., of the ṛk beginning ⟦ಏತೇನಾಗ್ನೇ ಬ್ರಹ್ಮಣಾ⟧ — p. 582
+
+**32 — The thirty-second sūkta, beginning ⟦ಇಂದ್ರಸ್ಯ ನು ವೀರ್ಯಾಣಿ⟧** — p. 587
+
+The application (viniyoga) of the sūkta — p. 587
+
+The ṛṣi, deities and metres — p. 588
+
+Explanation of the meaning, etc., of the word ⟦ತ್ರಿಕದ್ರುಕೇಷು⟧ — p. 597
+
+The etymological explanation (nirukta) of the ṛk beginning ⟦ಅತಿಷ್ಠಂತೀನಾಂ⟧ — p. 625
+
+The etymological explanation (nirukta) of the ṛk beginning ⟦ದಾಸಪತ್ನೀಃ⟧ — p. 629
+
+The account of the asuras called Paṇi — p. 630
+
+The special meaning of the ṛk beginning ⟦ಅಹೇರ್ಯಾತಾರಂ⟧ — p. 641
+
 ---
 
 ## ॥ ಇಪ್ಪತ್ತನೆಯ ಸೂಕ್ತವು ॥ — Sūkta 20 — *"ayaṃ devāya janmane"* ("The Twentieth Sūkta"; to the Ṛbhus)

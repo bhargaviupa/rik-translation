@@ -1391,3 +1391,7 @@
 | 567 | ` [as read, doubtful [?]]` → `` | SECOND-PASS Q2: Kannada p.567 ಯಾವ ಋಷಿಯ ಸೂಕ್ತದ ಕೊನೆಯ ಅರ್ಧವೂ ಬಹುದೇವತಾಕವಾಗಿಲ್ಲ agrees (q309) |
 | 567 | `*phiñ* [?])` → `*ghañ*)` | SECOND-PASS Q1: Kannada p.567 ಭಾವಾರ್ಥದಲ್ಲಿ ಘಞ್ ಪ್ರತ್ಯಯ; IAST by sp_sanskrit.py (q310) |
 - 2026-11-27: Rigveda_Samhita_Vol7_Kannada_Text.md: 20 Pratipadārtha words corrected by tools/rv/pratipada_apply.py (one letter, confirmed by the supplied Pada block and the Wikisource Pada); each is a row of data/source_fixes.tsv.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (109 entries, 14 sūktas, pp. 1–554); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (108 entries, 14 sūktas, pp. 1–554); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

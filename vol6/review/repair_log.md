@@ -1033,3 +1033,7 @@
 | page | old → new | why |
 |---|---|---|
 | 342 | `alloपaḥ` → `allopaḥ` | SECOND-PASS H21: letter of another script inside a Latin word; Kannada ಶ್ನಸೋರಲ್ಲೋಪಃ (śnasor allopaḥ, Pā. 6-4-111) |
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (141 entries, 16 sūktas, pp. 1–617); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (139 entries, 16 sūktas, pp. 1–617); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
