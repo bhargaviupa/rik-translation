@@ -1,7 +1,5 @@
 # Rigveda Samhita, Volume 14 — English Translation (from the supplied machine-read text)
 
-> **Status (Nov 9 2026):** this file is built from the user's machine-read text only. Printed pp. 2–498 were translated on branch `claude/vol14-p1-500` (standing Sonnet agent, 3-page windows); printed pp. 501–766 in the Vol 14 experiment (`claude/vol14-exp`, 89 windows) and pp. 767–954 on `claude/vol14-html`; the parts are joined here. **Printed p. 1 (title page) and the front matter are not translated; printed pp. 499–500 are not in the supplied text** (the Ṛk 5 Pada, bhāṣya, Pratipadārtha, Bhāvārtha and printed English of Sūkta 5 are missing; see the note before p. 501). The scan-based translation of the whole volume is kept as `Rigveda_Samhita_Vol14_scan_English_Translation.md`.
-
 ## Preface (Pīṭhike)
 ### Printed p. i
 Foreword.
@@ -22,6 +20,9 @@ Mysore
 Translator
 H. P. Venkata Rao,
 Āsthāna Mahāvidvān
+
+
+> **Status (Nov 9 2026):** this file is built from the user's machine-read text only. Printed pp. 2–498 were translated on branch `claude/vol14-p1-500` (standing Sonnet agent, 3-page windows); printed pp. 501–766 in the Vol 14 experiment (`claude/vol14-exp`, 89 windows) and pp. 767–954 on `claude/vol14-html`; the parts are joined here. **Printed p. 1 (title page) and the front matter are not translated; printed pp. 499–500 are not in the supplied text** (the Ṛk 5 Pada, bhāṣya, Pratipadārtha, Bhāvārtha and printed English of Sūkta 5 are missing; see the note before p. 501). The scan-based translation of the whole volume is kept as `Rigveda_Samhita_Vol14_scan_English_Translation.md`.
 
 ## Table of Contents
 

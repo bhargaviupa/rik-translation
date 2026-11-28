@@ -1,17 +1,4 @@
 # Rigveda Samhita — Volume 1 (Kannada → English Translation)
-*Source: 01_Rigveda_Samhitha_Volume_1.pdf (945 pages, scanned, Kannada script)*
-*Sanskrit quotations/mantras are given in Devanagari script alongside an IAST transliteration and English rendering.*
-
----
-
-## Front matter (pages 1–5)
-
-- **Page 1 (Title page):** *Rigveda Samhita*, Part 1 (*"with Introduction and Sayana's Commentary Preface"*) — ornate title page with images of deities.
-- **Page 2:** Publication notice — "Published by the gracious permission of His Highness Jayachamarajendra Wadiyar Bahadur, G.C.B., G.C.S.I., Maharaja of Mysore."
-- **Page 3:** Portrait plate of the young Maharaja Jayachamarajendra Wodeyar Bahadur in ceremonial dress, with a Kannada caption describing him as upholder of the Yadu dynasty's traditions and Dharmic customs of Mysore.
-- **Pages 4–5:** (decorative/blank or transitional pages — no running text)
-
----
 
 ## Preface (ಮುನ್ನುಡಿ) — Pages i–iii (PDF pages 6–8)
 
@@ -188,6 +175,20 @@ Having carried through this work of translation and publication for the all-roun
 *Translator and Editor, Court Scholar (Asthana Vidwan), Veda-pandita Venkatarao.*
 
 *(followed by the Mysore state emblem)*
+
+---
+
+*Source: 01_Rigveda_Samhitha_Volume_1.pdf (945 pages, scanned, Kannada script)*
+*Sanskrit quotations/mantras are given in Devanagari script alongside an IAST transliteration and English rendering.*
+
+---
+
+## Front matter (pages 1–5)
+
+- **Page 1 (Title page):** *Rigveda Samhita*, Part 1 (*"with Introduction and Sayana's Commentary Preface"*) — ornate title page with images of deities.
+- **Page 2:** Publication notice — "Published by the gracious permission of His Highness Jayachamarajendra Wadiyar Bahadur, G.C.B., G.C.S.I., Maharaja of Mysore."
+- **Page 3:** Portrait plate of the young Maharaja Jayachamarajendra Wodeyar Bahadur in ceremonial dress, with a Kannada caption describing him as upholder of the Yadu dynasty's traditions and Dharmic customs of Mysore.
+- **Pages 4–5:** (decorative/blank or transitional pages — no running text)
 
 ---
 
