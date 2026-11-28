@@ -11,3 +11,7 @@
 - 2026-11-19 Vol 19 front matter: the volume's preface (Pīṭhike, supplied text lines 119–176, signed 18-5-1953; translated by a Sonnet agent, draft in `parts/preface_en.md`) inserted before printed p. 1 in the English file (`## Preface (Pīṭhike)`) and its Kannada text (`## ಪೀಠಿಕೆ`) in the Kannada file, as in Vols 17 and 18; 1 NOTE row added at the top of `review/notes.tsv`. The printed roman page marker "ii" (a sentence runs across it) is not carried in either file. No other text changed.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en latin 5, kn kannada 5; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en deva 11, en latin 44, kn kannada 34; every change is a row of review/refs_applied.tsv.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (171 entries, 52 sūktas, pp. 1–848); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (170 entries, 52 sūktas, pp. 1–848); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

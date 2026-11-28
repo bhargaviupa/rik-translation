@@ -1542,3 +1542,7 @@
 - 2026-11-28 note (user): line 159 of vol5/html/rig_5_1.md, '## ಮುನ್ನುಡಿ {#ಮನನಡ .section-title}', is the title of the preface (the edition's word is ಮುನ್ನುಡಿ here, not ಪೀಠಿಕೆ). The inserted text (source lines 160-252) starts right after it and ends at the signature 'Translator & Editor' (26-6-50); the source is not changed. The files carry the heading as '## ಪೀಠಿಕೆ' / '## Preface (Pīṭhike)'.
 - 2026-11-28 correction: the page-header OCR junk line '-ac, 9x2, 20-' (source line 162) removed from the Kannada Pīṭhike block at its top; it was not text of the preface and is not in the English.
 - 2026-11-28 (user asked which page was missing in Vol 5's Pīṭhike): none is missing; the source prints page ii's number as '2' (rig_5_1.md line 208, the page break falls just before the Sanskrit quotation 'तंत्वा वयं पतिमग्ने…'), which the script did not read as a roman number. Now '<!-- roman ii -->' in the Kannada file and '### Printed p. ii' in the English file; the wrong start marker '### Printed p. iii' of the English preface corrected to 'p. i'. No text changed.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (164 entries, 15 sūktas, pp. 1–707); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (162 entries, 15 sūktas, pp. 1–707); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

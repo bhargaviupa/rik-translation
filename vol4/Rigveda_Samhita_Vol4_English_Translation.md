@@ -27,6 +27,168 @@
 
 *(The sūkta numbers were read from small Kannada numerals; 33–46 is fourteen sūktas and agrees with the title page's volume range as far as it can be read. Sūkta 46's opening words are as read from a low-resolution contents page: "ಏಷೋ ಉಷಾ" [?]; to be checked when its page is reached.)*
 
+## Table of Contents
+
+### The Third Adhyāya of the First Aṣṭaka.
+
+**33 — The thirty-third sūkta, beginning ⟦ಏತಾಯಾಮೋಪ⟧** — p. 1
+
+The application (viniyoga) of the sūkta. — p. 1
+
+The seer, deity and metres. — p. 2
+
+The followers of Vṛtra called Sanakas. — p. 19
+
+Explanation of the words ⟦ನವಗ್ವ⟧ and ⟦ದಶಗ್ವ⟧. — p. 29
+
+Explanation of the word ⟦ಸಧ್ರೀಚೀನ⟧. — p. 48
+
+Explanation of the word ⟦ಇಲೀಬಿಲಸ್ಯ⟧. — p. 53
+
+The subject of the seer Kutsa. — p. 62
+
+The subject of the seers Daśadyu and Śvaitreya. — p. 64
+
+**34 — The thirty-fourth sūkta, beginning ⟦ತ್ರಿಶ್ಚಿನ್ನೋ ಅದ್ಯ⟧** — p. 71
+
+The application (viniyoga) of the sūkta. — p. 71
+
+The seer, deity and metres. — p. 72
+
+Discussion of the Aśvin deities, etc. — p. 75
+
+Explanation of the meaning of the word ⟦ಸೋಮ⟧, and the subject of the woman called Venā. — p. 83
+
+Discussion of the daughter of the Sun. — p. 94
+
+The meaning of the word ⟦ತ್ರಿಧಾತು⟧, etc. — p. 99
+
+The meaning of the word ⟦ನಾಸತ್ಯ⟧. — p. 105
+
+Explanation of the meaning of the words ⟦ಸಪ್ತಮಾತೃ⟧, ⟦ದಿವಃ⟧ and other words, etc. — p. 110
+
+The form of the chariot of the Aśvin deities. — p. 114
+
+The thirty-three deities. — p. 123
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಹ್ವಯಾಮ್ಯಗ್ನಿಂ⟧** — p. 131
+
+The application (viniyoga) of the sūkta. — p. 131
+
+The seer, deity and metres. — p. 132
+
+Description of the Sun's chariot, etc. — p. 144
+
+Explanation of the word ⟦ಯಾತುಧಾನ⟧. — p. 170
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಪ್ರ ವೋ ಯಹ್ವಂ⟧** — p. 177
+
+The application (viniyoga) of the sūkta. — p. 177
+
+The seer, deity and metres. — p. 178
+
+The subject of the seer Medhyātithi. — p. 213
+
+The subject of the king Turvaśa. — p. 240
+
+The subject of Navavāstu, Bṛhadratha and Turvīti. — p. 243
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಕ್ರೀಳಂ ವಃ ಶರ್ಧ⟧** — p. 251
+
+The application (viniyoga) of the sūkta. — p. 251
+
+The seer, deity and metres. — p. 252
+
+The subject of the Marut deities. — p. 253
+
+Explanation of the word ⟦ಪೃಷತೀ⟧. — p. 258
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಕದ್ಧ ನೂನಂ⟧** — p. 292
+
+The application (viniyoga) of the sūkta. — p. 292
+
+The seer, deity and metres. — p. 293
+
+Explanation of the meaning of the Ṛks, etc. — p. 294
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಪ್ರಯದಿತ್ಥಾ⟧** — p. 339
+
+The translation (anuvāda) of the sūkta. — p. 339
+
+The seer, deity and metres. — p. 340
+
+Explanation of the meaning of the Ṛks, etc. — p. 341
+
+**40 — The fortieth sūkta, beginning ⟦ಉತ್ತಿಷ್ಠ ಬ್ರಹ್ಮಣಸ್ಪತೇ⟧** — p. 376
+
+The application (viniyoga) of the sūkta. — p. 376
+
+The seer, deity and metres. — p. 377
+
+The subject of Brahmaṇaspati. — p. 379
+
+The application (viniyoga) and explanation of the meaning of the Ṛk ⟦ಪ್ರೈತು ಬ್ರಹ್ಮಣಸ್ಪತಿಃ⟧. — p. 387
+
+The subject of Mitra and Varuṇa. — p. 395
+
+**41 — The forty-first sūkta, beginning ⟦ಯಂ ರಕ್ಷಂತಿ⟧** — p. 410
+
+The application (viniyoga) of the sūkta, and its seer, deity and metres. — p. 410
+
+Explanation of the meaning of the Ṛks, etc. — p. 411
+
+**42 — The forty-second sūkta, beginning ⟦ಸಂಪೂಷನ್⟧** — p. 433
+
+The application (viniyoga) of the sūkta, and its seer, deity and metres. — p. 433
+
+The subject of the deity Pūṣan. — p. 437
+
+Explanation of the meaning, etc. — p. 438
+
+**43 — The forty-third sūkta, beginning ⟦ಕದ್ರುದ್ರಾಯ⟧** — p. 465
+
+The application (viniyoga) of the sūkta, and its seer, deity and metres. — p. 465
+
+The derivation of the word ⟦ರುದ್ರ⟧, and explanation of its meaning. — p. 467
+
+The subject of Śaṃyu, the son of Bṛhaspati. — p. 477
+
+**44 — The forty-fourth sūkta, beginning ⟦ಅಗ್ನೇ ವಿವಸ್ವತ್⟧** — p. 493
+
+The application (viniyoga) of the sūkta. — p. 493
+
+The seer, deity and metres. — p. 494
+
+The derivation of the word ⟦ಜಾತವೇದಃ⟧. — p. 496
+
+The subject of the seer Praskaṇva. — p. 514
+
+Explanation of the word ⟦ಪುರೋಹಿತ⟧. — p. 526
+
+Explanation of the meaning of the word ⟦ಅಗ್ನಿಜಿಹ್ವ⟧. — p. 539
+
+**45 — The forty-fifth sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ವಸೂನ್⟧** — p. 541
+
+The application (viniyoga) of the sūkta, and its seer, deity and metres. — p. 541
+
+The subject of the Vasus, Rudras and Ādityas. — p. 543
+
+Discussion of Manu. — p. 545
+
+The subject of the seer Priyamedha. — p. 551
+
+The subject of the seers Atri, Virūpa and Aṅgirāḥ. — p. 552
+
+Explanation of the word ⟦ಸಹಸ್ಕೃತ⟧. — p. 566
+
+**46 — The forty-sixth sūkta, beginning ⟦ಏಷೋ ಉಷಾ⟧** — p. 571
+
+The application (viniyoga) of the sūkta. — p. 571
+
+The seer, deity and metres. — p. 572
+
+Explanation of the meaning of the Ṛks, etc. — p. 573
+
 ---
 
 ## Preface (Pīṭhike)

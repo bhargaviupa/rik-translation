@@ -1,0 +1,37 @@
+# Vol 27 contents source (2026-11-28)
+- `contents_scan.pdf`: 8 pages: the title page of the contents (Śrī, ವಿಷಯಾನುಕ್ರಮಣಿಕೆ, Sūktas 101–114 of Maṇḍala 9; no signature) and pp. iv–x (to the end, with the printer's colophon). The supplied text (`html/rig_27.md` lines 79–347, also `rig_27_1.md`) has the whole contents; every line was compared with the scan. Nothing is "not compared".
+- `contents_kn.md`: from the supplied text. Corrections read on the scan (old → new, page):
+  - ನಿಷಿದತ → ನಿಷೀದತ (title page, Sūkta 104)
+  - ಪಿಂಚತಾ → ಷಿಂಚತಾ (title page, 107)
+  - ಸೂಕ್ತದ್ರಷ್ಟವಾದ → ಸೂಕ್ತದ್ರಷ್ಟೃವಾದ (3 times: title page, ix, x-line of Ghoṣā)
+  - ತನೂತ್ಯಜೀವ → ತನೂತ್ಯಜೇವ (iv)
+  - ವೃಷ್ಟೇ → ವೃಷ್ಣೇ (vi, Sūkta 11)
+  - ಅನ್ಯಮೂ ಷ್ಟು → ಅನ್ಯಮೂ ಷು (vi)
+  - ಅಗ್ನದಗ್ಧಾಃ ಅನಗ್ನದಗ್ಧಾಃ → ಅಗ್ನಿದಗ್ಧಾಃ ಅನಗ್ನಿದಗ್ಧಾಃ (vi)
+  - ಪಿತೃಶಾದ್ದ → ಪಿತೃಶಾದ್ಧ (vi)
+  - ಸರಣ್ಯುದೇವಿ → ಸರಣ್ಯೂದೇವಿ (vii)
+  - ಆಶ್ವಿನೀದೇವತೆಗಳ (p. 534) → ಅಶ್ವಿನೀದೇವತೆಗಳ (vii)
+  - ದ್ರಪ್ಪಃ, ದ್ರಪ್ಪಶ್ಚಸ್ಕಂದ → ದ್ರಪ್ಸಃ, ದ್ರಪ್ಸಶ್ಚಸ್ಕಂದ (vii)
+  - ಭೃಗುಯಷಿ → ಭೃಗುಋಷಿ (vi)
+  - ಜನಪದ → ಜಪದ (vii, p. 578)
+  - ಕಠೋಷನಿಷತ್ತಿನ → ಕಠೋಪನಿಷತ್ತಿನ (viii)
+  - ಸ್ವವ್ಯಕ್ತಿಭಿಃ → ಸ್ವವೃಕ್ತಿಭಿಃ (viii, Sūkta 21)
+  - ಆಸತ್ತು → ಆಸತ್ಸು (viii, 27)
+  - ನೋ ಆಪಿ → ನೋ ಅಪಿ (viii, 25)
+  - ಅಪೋನಪ್ರೀಯ ಎಂಬ → ಅಪೋನಪ್ತ್ರೀಯ ವೆಂಬ; ಅಪೋನಪ್ರೀಯವೆಂಬ → ಅಪೋನಪ್ತ್ರೀಯವೆಂಬ (ix, pp. 786, 787)
+  - ವಿಶ್ವಲಾ → ವಿಶ್ಪಲಾ (x, p. 958)
+  - ತಯು → ಶಯು (x, p. 967; first letter is small and not fully clear, best reading ಶ)
+  - Sūkta 40: the number ೪೦ is printed in the scan (x) but the supplied text lost it; added: `೪೦ ರಥಂ ಯಾಂತಂ …` (so Sūktas 101–114 and 1–40 are in sequence).
+  - Dropped from the supplied text: the OCR description of the ornament, page signatures, ಪುಟಸಂಖ್ಯೆ heads. Full stops of headings kept as printed.
+- Misprints / doubts, kept as printed (the user decides):
+  - Sūkta 28 (`contents_kn.md` line 154): printed 754, but the entry above it (ಪಾದುಃ, line 153, Sūkta 27) is printed 758 and the next entry 760: 758 or 754 is a misprint (page x of the scan = viii).
+  - Line 72 (ಯಮನ ಸ್ವರೂಪವರ್ಣನೆ): the supplied text has 333; the scan's last digit is blurred, best reading 338 (after 338 for the parents of Yama, before 339); written 338.
+  - Line 69 (ಯಮನ ಮಾಹಾತ್ಮ): last letter(s) not clear, maybe ಮಾಹಾತ್ಮ್ಯ; kept ಮಾಹಾತ್ಮ.
+  - Line 89 (…ಹವಿರ್ಧಾನ ಶಕಟಗಳು): scan may read ಶಕಟೆಗಳು/ಶಕಟಿಗಳು; kept ಶಕಟಗಳು.
+  - Line 92 (ಪರೇಯಿಂವಾಂಸಂ, Sūkta 14): kept as supplied and printed; the incipit of the sūkta is ಪರೇಯಿವಾಂಸಂ in the Saṃhitā, so the print may carry an anusvāra misprint. Not changed.
+  - Line 134: ಮಳುಗುವುದೇ (printed so; ಮುಳುಗುವುದೇ intended); line 163 ಐತರೇಯ ಬ್ರಾಹ್ಮಣದಲಿರುವಂತೆ (ಲ್ಲಿ missing in print); line 101 ' ?' spacing as printed.
+  - Line 2/3: headings (Fifth Adhyāya of the Seventh Aṣṭaka; sūktas of the Ninth Maṇḍala) kept with their full stops.
+- Pages: 1 … 989, no step backwards except the Sūkta 28 case above (sūkta pages are not checked by the parser; 758 → 754).
+- Closing marker `<!-- end of contents -->` is not print.
+- Colophon (scan p. x): "Printed by K. Venkatasubbiah, at Sri Vinayak Printing Works, 550, IInd Ramachandra Agrahar, Mysore." (not in `contents_kn.md`).
+- `contents_en.tsv`: English, one row per parsed block; `../contents_en.json` by `python3 publish/tools/frontmatter/make_contents_en.py 27 --end 'end of contents'`.

@@ -7,6 +7,12 @@ Marks: `[ ]` open · `[~]` begun · `[x]` done · `—` does not apply · **(you
 
 **No volume can be published today.** Three things stop every volume whatever the state of its text: the rights (U2–U5 below), the open questions and remarks in the text, and the missing final build (front matter, printer's format, cover).
 
+## English contents into the md (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md) — begun Nov 28 2026
+- [x] Tool `publish/tools/frontmatter/contents_to_md.py N [--write]`; shared print step fixed (`printfix.contents_sections`, `volbook.cut_contents_section`, `build_vol45` via `publish/contents_md.py`). Format proved (HTML only) on Vol 4 and Vol 9 (`build_vol45`), Vols 15, 17, 18, 20, 28–30 (`volbook`). Not yet proved: Vols 1–2 builders (`build_vol1/2`), Vols 6–7 (`vol67_clean`).
+- [x] Section written (Nov 28 2026): Vols 4, 8, 9, 10, 11, 15, 17, 18, 20, 28, 29, 30 (from `contents_en.json`; ad-hoc sections of Vols 9, 10 replaced).
+- [ ] English to be made first: Vols 2, 3, 5, 6, 7, 12, 13, 14, 16, 19, 26 (**needs the user's go before any API spending**); Vol 1 reshape; Vols 21–25, 27 wait for scans.
+- [ ] Printed pages that go down (kept as printed): Vol 8 (592→569), Vol 15 (538→443), Vol 17 (840→242), Vol 29 (882→683, 986→937); Vol 18 has 3 entries without a page.
+
 ---
 
 ## 1. Where each volume stands (counted Nov 17 2026)

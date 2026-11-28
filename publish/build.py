@@ -209,6 +209,9 @@ def build(vol, mode):
         return f'<h3 id="{rid}">{inner}</h3>'
     body_html = re.sub(r'<(h2|h3)[^>]*>(.*?)</\1>', tag, body_html, flags=re.S)
     suktas = entries
+    import contents_md          # the English contents written into the md (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md): set aside above, its headings are not sūktas
+    csec = contents_md.section(vol)
+    if csec: body_html = resolve_refs(pandoc_html(transform(csec)[0])) + '\n' + body_html
     doc = f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>Ṛgveda-saṃhitā, Volume {vol}</title><link rel="stylesheet" href="style.css"></head><body>
 {front_matter(vol, "Maṇḍala 1 · Sūktas 20–32 · Second Adhyāya of the First Aṣṭaka", entries)}

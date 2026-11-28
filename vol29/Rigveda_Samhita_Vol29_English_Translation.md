@@ -40,6 +40,374 @@ In the eighth Aṣṭaka, the third Adhyāya.
 
 The seventy-second sūkta in the tenth Maṇḍala.
 
+## Table of Contents
+
+### The Third Adhyāya in the Eighth Aṣṭaka.
+
+### Sūktas of the Tenth Maṇḍala.
+
+**72 — The seventy-second sūkta, beginning ⟦ದೇವಾನಾಂ ನು ವಯಂ⟧** — p. 1
+
+Introduction to the sūkta. — p. 1
+
+The various meanings and uses of the word ⟦ಯುಗ⟧. — p. 6
+
+The natural (prākṛta) and the modified (vaikṛta) creations. — p. 7
+
+Divisions of time. — p. 13
+
+Yuga, manvantara, kalpa, etc. — p. 15
+
+The question of being (sat) arising from non-being (asat). — p. 20
+
+The origin of Aditi and Dakṣa. — p. 23
+
+The nature of Aditi, etc. — p. 25
+
+Discussion of the subject of Dakṣa. — p. 38
+
+The deities Mitra, Varuṇa and Aryamā. — p. 45
+
+**73 — The seventy-third sūkta, beginning ⟦ಜನಿಷ್ಠಾ ಉಗ್ರಃ ಸಹಸೇ⟧** — p. 57
+
+The killing of the asura Namuci by Indra. — p. 65
+
+The Nirukta of the Ṛk ⟦ವಯಃ ಸುಪರ್ಣಾಃ⟧. — p. 74
+
+**74 — The seventy-fourth sūkta, beginning ⟦ವಸೂನಾಂ ವಾ⟧** — p. 74
+
+**75 — The seventy-fifth sūkta, beginning ⟦ಪ್ರ ಸು ವ ಅಪಃ⟧** — p. 82
+
+Introduction to the sūkta. — p. 82
+
+The river Sarasvatī. — p. 84
+
+The conversation between the seer Viśvāmitra and the rivers. — p. 94
+
+The principal rivers beginning with Gaṅgā, and their description. — p. 107
+
+**76 — The seventy-sixth sūkta, beginning ⟦ಆ ವ ಋಂಜಸೆ⟧** — p. 115
+
+Introduction to the sūkta—the soma plant and the pressing stones, etc. — p. 115
+
+**77 — The seventy-seventh sūkta, beginning ⟦ಅಭ್ರಪುಷ್ಪಃ⟧** — p. 131
+
+**78 — The seventy-eighth sūkta, beginning ⟦ವಿಪ್ರಾಸೋ ನ⟧** — p. 140
+
+**79 — The seventy-ninth sūkta, beginning ⟦ಅಪಶ್ಯಮಸ್ಯ ಮಹತಃ⟧** — p. 151
+
+**80 — The eightieth sūkta, beginning ⟦ಅಗ್ನಿಃ ಸಪ್ತಿಂ⟧** — p. 161
+
+**81 — The eighty-first sūkta, beginning ⟦ಯ ಇಮಾ ವಿಶ್ವಾ⟧** — p. 169
+
+Introduction to the sūkta—discussion of Viśvakarman. — p. 169
+
+The dissolution and the order of creation brought about by Viśvakarman, etc. — p. 181
+
+Detailed explanation of the special meaning of the Ṛk ⟦ಯ ಇಮಾ⟧. — p. 193
+
+What means Viśvakarman had when he created the world. — p. 198
+
+Viśvakarman created without any means or materials. — p. 206
+
+Discussion of the creation of the world, etc. — p. 211
+
+The order of creation of the worlds Bhūr, etc. — p. 221
+
+Explanation of the Ṛk ⟦ವಿಶ್ವಕರ್ಮನ್ ಹವಿಷಾ⟧. — p. 225
+
+The nature of the sacrifice called ⟦ಸರ್ವಹತ್⟧ performed by Viśvakarman, etc. — p. 226
+
+Viśvakarman's self-sacrifice as the root cause of creation, etc. — p. 237
+
+**82 — The eighty-second sūkta, beginning ⟦ಚಕ್ಷುಷಃ ಪಿತಾ⟧** — p. 245
+
+The view that the whole creation came from the water that enveloped the world before creation, etc. — p. 247
+
+The meaning of the word ⟦ಪುರುಷ⟧; why the Supreme Self is called Puruṣa. — p. 249
+
+The greatness of the vital breath (prāṇa), etc. — p. 255
+
+The Nirukta of the Ṛk ⟦ವಿಶ್ವಕರ್ಮಾ ವಿಮನಾ⟧. — p. 262
+
+The nature and greatness of Viśvakarman, etc. — p. 263
+
+Although Viśvakarman is the cause of the origin of all the world, he is distinct from the world. — p. 274
+
+The conversation between the seer Yājñavalkya and Gārgya on the subject of the worlds. — p. 278
+
+Viśvakarman's special powers, strength and capacities, etc. — p. 290
+
+Neither the gods nor other beings can know Viśvakarman's nature and glory. — p. 302
+
+The sūkta relating to Viśvakarman stated in the Taittirīya Saṃhitā. — p. 308
+
+**83 — The eighty-third sūkta, beginning ⟦ಯಸ್ತೇ ಮನ್ಯೋ⟧** — p. 310
+
+Introduction to the sūkta. — p. 310
+
+The deities of mental states (bhāvanā)—Śraddhā, Medhā, Prajñā, Satya, Tapas, Dama, Śama, Dāna, Dharma, Yajña, Manas, Saṃvatsara or Time, Dakṣiṇā, Ānanda, Śānti, etc. — p. 311
+
+The nature of the deity Manyu. — p. 314
+
+The application (viniyoga), fruit (phalaśruti), etc., stated in the Ṛg-vidhāna for these sūktas. — p. 315
+
+**84 — The eighty-fourth sūkta, beginning ⟦ತ್ವಯಾ ಮನ್ಯೋ⟧** — p. 330
+
+Explanation of the Ṛk ⟦ತ್ವಯಾ ಮನ್ಯೋ⟧. — p. 331
+
+**85 — The eighty-fifth sūkta, beginning ⟦ಸತ್ಯೇನೋತ್ತಭಿತಾ ಭೂಮಿಃ⟧** — p. 339
+
+The earlier story of the marriage of Soma and the goddess Sūryā. — p. 339
+
+The contest among the gods at Sūryā's wedding. — p. 341
+
+How the Aśvin gods won the contest, etc. — p. 343
+
+Explanation of the spiritual principle in the matter of Sūryā's wedding. — p. 346
+
+Explanation of the word ⟦ಸೋಮ⟧, description of the soma plant, the method of pressing and preparing the soma juice, etc. — p. 351
+
+Derivation of the form of the word ⟦ನಕ್ಷತ್ರ⟧, etc. — p. 357
+
+Two kinds of explanation of the deity Soma. — p. 359
+
+Explanation of the Ṛk ⟦ಯತ್ತ್ವಾ ದೇವ⟧—the meaning with reference to the herb and to the moon. — p. 364
+
+Description of the goddess Sūryā's wedding, etc. — p. 366
+
+Explanation of the stomas. — p. 370
+
+The twenty-seven nakṣatras and their presiding deities. — p. 386
+
+Description of the chariot of the Aśvin gods. — p. 388
+
+The Nirukta of the Ṛk ⟦ನವೋನವೋ ಭವತಿ⟧. — p. 397
+
+The Nirukta of the Ṛk ⟦ಸುಕಿಂಶುಕಂ⟧. — p. 399
+
+The Gandharvas—Viśvāvasu and others. — p. 401
+
+Explanation of the words ⟦ಶೇಷಂ⟧ and ⟦ವೈತಸ⟧. — p. 425
+
+Explanation of the sentence ⟦ತೃತೀಯೋ ಅಗ್ನಿಷ್ಟೇ ಪತಿಃ⟧. — p. 429
+
+Explanation of the meaning of the word ⟦ರೂಪಸಮೃದ್ಧ⟧, etc. — p. 432
+
+Explanation of the meaning and derivation of the word ⟦ದೇವರ⟧, etc. — p. 439
+
+The deity ⟦ಮಾತರಿಶ್ವಾ⟧. — p. 441
+
+### Here ends the Third Adhyāya in the Eighth Aṣṭaka.
+
+### The Fourth Adhyāya.
+
+**86 — The eighty-sixth sūkta, beginning ⟦ವಿ ಹಿ ಸೋತೋರಸೃಕ್ಷತ⟧** — p. 447
+
+Introduction to the sūkta—the subject of Vṛṣākapi. — p. 448
+
+The dialogue among Indra, Indrāṇī and Indra's son Vṛṣākapi. — p. 451
+
+The application (viniyoga) stated in the Ṛg-vidhāna for this sūkta. — p. 454
+
+The Nirukta of the Ṛk ⟦ಇಂದ್ರಾಣೀಮಾಸು ನಾರಿಷು⟧. — p. 471
+
+The Nirukta of the Ṛk ⟦ನಾಹಮಿಂದ್ರಾಣಿ ರಾರಣ⟧. — p. 473
+
+The Nirukta of the Ṛk ⟦ವೃಷಾಕಪಾಯಿ ರೇವತಿ⟧. — p. 474
+
+The Nirukta of the Ṛk ⟦ಪುನರೇಹಿ ವೃಷಾಕಪೇ⟧. — p. 485
+
+The Nirukta of the Ṛk ⟦ಯದುದಂಚಃ⟧. — p. 487
+
+**87 — The eighty-seventh sūkta, beginning ⟦ರಕ್ಷೋಹಣಂ ವಾಜಿನಂ⟧** — p. 489
+
+Introduction—the deity ⟦ರಕ್ಷೋಹಾಗ್ನಿಃ⟧. — p. 489
+
+**88 — The eighty-eighth sūkta, beginning ⟦ಹವಿಷ್ಪಾಂತಮಜರಂ⟧** — p. 522
+
+Introduction to the sūkta. — p. 522
+
+The subject of Sūrya. — p. 522
+
+The subject of Vaiśvānara Agni (according to Yāska's Nirukta). — p. 525
+
+Explanation of the word ⟦ಮಿಥನ⟧. — p. 539
+
+The various meanings of the word ⟦ನ⟧. — p. 541
+
+Explanation of the devayāna and pitṛyāṇa paths. — p. 561
+
+Explanation of the deities ⟦ದೇವ್ಯೌ ಹೋತಾರ್⟧, etc. — p. 568
+
+The Nirukta of the Ṛk ⟦ಯಾವನ್ಮಾತ್ರಮುಷಸಃ⟧. — p. 573
+
+**89 — The eighty-ninth sūkta, beginning ⟦ಇಂದ್ರಂ ಸ್ತವಾ ನೃತಮಂ⟧** — p. 577
+
+Introduction to the sūkta—the subject of Indra, general description. — p. 577
+
+The mutual relation between Indra and Varuṇa. — p. 628
+
+Description of the slaying of the asura Vṛtra. — p. 633
+
+Why Prajāpati has the name ⟦ಕಃ⟧. — p. 639
+
+Why Indra has the name Marutvān. — p. 645
+
+The killing of the asura Namuci by Indra. — p. 647
+
+Why Indra is called Ṛjīṣī. — p. 649
+
+The killing of the asura Varaha by Indra. — p. 655
+
+The Nirukta of the Ṛk ⟦ಆಪಾಂತಮನ್ಯುಃ⟧. — p. 665
+
+**90 — The ninetieth sūkta, beginning ⟦ಸಹಸ್ರಶೀರ್ಷಾ ಪುರುಷಃ⟧** — p. 682
+
+Introduction to the sūkta. — p. 882
+
+Why this sūkta is called the Puruṣa-sūkta; explanation of the word ⟦ಪುರುಷ⟧, etc. — p. 683
+
+The seer of the sūkta, Nārāyaṇa. — p. 683
+
+Derivation of the word ⟦ನಾರಾಯಣ⟧, etc. — p. 689
+
+The various meanings of the word ⟦ಪುರುಷ⟧. — p. 692
+
+Explanation of the meaning of the word ⟦ಸಹಸ್ರ⟧. — p. 698
+
+Detailed explanation of what is said in the Ṛg-vidhāna and elsewhere of the application (viniyoga), fruit (phalaśruti), glory (māhātmya), etc., of this sūkta. — p. 699
+
+Explanation of the first Ṛk, ⟦ಸಹಸ್ರಶೀರ್ಷಾ ಪುರುಷಃ⟧. — p. 716
+
+Explanation of the words ⟦ದಶಾಂಗುಲಂ⟧, ⟦ಅತ್ಯತಿಷ್ಠತ್⟧, etc. — p. 720
+
+The main purport of the Ṛk. — p. 723
+
+The second Ṛk, ⟦ಪುರುಷ ಏವೇದಂ ಸರ್ವಂ⟧. — p. 731
+
+Explanation of the sentence ⟦ಯದ್ಯೂತಂ ಯಚ್ಚ ಭವ್ಯಂ⟧, etc. — p. 743
+
+Explanation of the sentence ⟦ಅಮೃತತ್ವಸ್ಯೇಶಾನಃ⟧, etc. — p. 747
+
+The main purport of the Ṛk. — p. 755
+
+The third Ṛk, ⟦ಏತಾವಾನಸ್ಯ ಮಹಿಮಾ⟧. — p. 757
+
+Explanation of the principles of the perishable (kṣara) and the imperishable (akṣara). — p. 759
+
+The main purport of the Ṛk. — p. 775
+
+The fourth Ṛk, ⟦ತ್ರಿಪಾದೂರ್ಧ್ವ ಉದ್ವೈತ್ಪುರುಷಃ⟧. — p. 778
+
+Explanation of the word ⟦ತ್ರಿಪಾಚ್ಛಬ್ದ⟧. — p. 779
+
+The nature of the worlds, etc. — p. 789
+
+Explanation of the space of the heart (hṛdayākāśa) and the small space (daharākāśa). — p. 797
+
+The special meaning of the word ⟦ಪಾದ⟧. — p. 805
+
+The main purport of the Ṛk. — p. 806
+
+The fifth Ṛk, ⟦ತಸ್ಮಾದ್ವಿರಾಳಜಾಯತ⟧. — p. 809
+
+The various orders of creation, etc. — p. 811
+
+The meaning of the word ⟦ವಿರಾಟ್⟧, etc. — p. 821
+
+What is the original principle of the world? — p. 823
+
+The main purport of the Ṛk. — p. 825
+
+The sixth Ṛk, ⟦ಯತ್ಪುರುಷೇಣ ಹವಿಷಾ⟧. — p. 831
+
+The view that Prajāpati is ten-fold in his offering (daśahotṛ). — p. 832
+
+The nature of the daśahotṛ, etc. — p. 834
+
+The manner in which Prajāpati created as the daśahotṛ. — p. 836
+
+The four-, five-, six- and seven-fold hotṛs. — p. 836
+
+Prajāpati himself is of the nature of the year (the Self of Time). — p. 847
+
+The main purport of the Ṛk. — p. 856
+
+The seventh Ṛk, ⟦ತಂ ಯಜ್ಞಂ ಬರ್ಹಿಷಿ⟧. — p. 859
+
+The deities called the Sādhyas. — p. 861
+
+The main purport of the Ṛk. — p. 868
+
+Special explanation of the Sādhyas. — p. 871
+
+The eighth Ṛk, ⟦ತಸ್ಮಾದ್ಯಜ್ಞಾತ್ಸರ್ವಹುತಃ⟧. — p. 877
+
+The nature of the sacrifice called Sarvahut or Sarvamedha, etc. — p. 878
+
+The greatness of ghee (ājya), etc. — p. 889
+
+The origin of animals; the relation between animals and the wind. — p. 892
+
+The main purport of the Ṛk. — p. 895
+
+The ninth Ṛk, ⟦ತಸ್ಮಾದ್ಯಜ್ಞಾತ್ಸರ್ವಹುತಃ⟧. — p. 897
+
+The origin of the Ṛg and the other Vedas. — p. 898
+
+The main purport of the Ṛk. — p. 901
+
+Explanation of the various metres, their names, the number of syllables, etc. — p. 901
+
+The tenth Ṛk, ⟦ತಸ್ಮಾದಶ್ವಾ ಅಜಾಯಂತ⟧. — p. 904
+
+The main purport of the Ṛk. — p. 906
+
+The eleventh Ṛk, ⟦ಯತ್ಪುರುಷಂ ವ್ಯದಧುಃ⟧. — p. 907
+
+The twelfth Ṛk, ⟦ಬ್ರಾಹ್ಮಣೋsಸ್ಯಮುಖಮಾಸೀತ್⟧. — p. 909
+
+The origin of the castes (varṇa), Brāhmaṇa and the rest, etc. — p. 911
+
+Who are the people called Ārya and Dāsa (Dasyu)? — p. 912
+
+The opinions of Western scholars on how the division of castes arose, etc. — p. 913
+
+The close relation between sacrifice and the Brāhmaṇa. — p. 921
+
+Scriptural statements to the effect that all castes were born of Brahman and that there is no difference in their excellence. — p. 922
+
+The thirteenth Ṛk, ⟦ಚಂದ್ರಮಾ ಮನಸೋ ಜಾತಃ⟧. — p. 929
+
+The fourteenth Ṛk, ⟦ನಾಭ್ಯಾ ಆಸೀದಂತರಿಕ್ಷಂ⟧. — p. 931
+
+The fifteenth Ṛk, ⟦ಸಪ್ತಾ ಸ್ಯಾಸನ್ಪರಿಧಯಃ⟧. — p. 933
+
+The sixteenth Ṛk, ⟦ಯಜ್ಞೇನ ಯಜ್ಞಮಯಜಂತ ದೇವಾಃ⟧. — p. 935
+
+Explanation of the meaning of the word ⟦ನಾಕ⟧. — p. 986
+
+Explanation of the sentence ⟦ಯೆಜ್ಞೇನ ಯಜ್ಞಮಯಜಂತ⟧, etc. — p. 937
+
+The deities called the Sādhyas. — p. 943
+
+**91 — The ninety-first sūkta, beginning ⟦ಸಂ ಜಾಗೃವದ್ಭಿಃ⟧** — p. 947
+
+**92 — The ninety-second sūkta, beginning ⟦ಯಜ್ಞಸ್ಯ ವೋ ರಥ್ಯಂ⟧** — p. 966
+
+**93 — The ninety-third sūkta, beginning ⟦ಮಹಿ ದ್ಯಾವಾಪೃಥಿವೀ⟧** — p. 986
+
+**94 — The ninety-fourth sūkta, beginning ⟦ಪ್ರೈತೇ ವದಂತು⟧** — p. 1003
+
+Introduction to the sūkta—the pressing stones (grāvan) that crush the soma plants, the soma juice, etc. — p. 1003
+
+Explanation of the Ṛk ⟦ಪ್ರೈತೇ ವದಂತು⟧. — p. 1007
+
+### Here ends the Fourth Adhyāya in the Eighth Aṣṭaka.
+
+---
+
 ## Sūkta 72 (Maṇḍala 10)
 **NOTE**
 

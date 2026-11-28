@@ -161,6 +161,294 @@ Translator
 H. P. Venkata Rao
 Āsthāna Mahāvidvān
 
+---
+
+## Table of Contents
+
+### The fifth adhyāya in the first aṣṭaka
+
+### Sūktas 62–80 of the first maṇḍala
+
+**62 — The sixty-second sūkta, beginning ⟦ಪ್ರಮನ್ಮಹೇ⟧** — p. 1
+
+The application (viniyoga) of the sūkta — p. 1
+
+The ṛṣi, deities and metres — p. 2
+
+How the asuras called Paṇis stole the cows of the gods and hid them
+
+How Saramā, the divine bitch, searched for them and reported; the conversation between Saramā and the Paṇis; matters concerning the Paṇis, etc. — p. 15
+
+The ṛks in which the word ⟦ಪಣಿ⟧ is read, etc. — p. 18
+
+Matters concerning the seven ṛṣis — p. 23
+
+Explanation of the words ⟦ನವಗ್ಯ⟧ and ⟦ದಶಗ್ಯ⟧, etc.; explanation of the meaning and rendering of the word ⟦ಅಯಾಸ್ಯ⟧, etc. — p. 37
+
+Matters concerning Nodhā Gotama — p. 59
+
+The sixty-third sūkta, beginning ⟦ತ್ವಂ ಮಹಾನ್⟧ — the application (viniyoga) of the sūkta — p. 61
+
+The ṛṣi, deities and metres — p. 62
+
+The vehicles and so on of the various deities — p. 68
+
+Matters concerning the asura called Śuṣṇa — p. 72
+
+Explanation of the meaning of the word ⟦ಸ್ವರ್ಮಾಳ್ಛೇ⟧, etc. — p. 82
+
+**64 — The sixty-fourth sūkta, beginning ⟦ವೃಷ್ಟೇ ಶರ್ಧಾಯ⟧** — p. 95
+
+The application (viniyoga) of the sūkta, etc. — p. 95
+
+The ṛṣi, deities and metres — p. 96
+
+Discussion of the Marut deities being sons of Rudra — p. 102
+
+The special application (viniyoga) of the ṛk ⟦ಪಿನ್ನಂತ್ಯಪೋ ಮರುತಃ⟧ — p. 116
+
+Explanation of the word ⟦ವಾಜಿ⟧, etc. — p. 117
+
+Explanation of the words ⟦ಪೃಷತೀ⟧ and ⟦ಅಹಿಮನ್ಯವಃ⟧, etc. — p. 125
+
+Explanation of the words ⟦ವಿರಪ್ಪಿನಃ⟧, ⟦ವೃಷಖಾದಯಃ⟧, ⟦ಗಭಸ್ತ್ಯೋ⟧, etc. — p. 132
+
+Explanation of the word ⟦ಹಿರಣ್ಯಯೇಭಿಃ⟧, etc. — p. 136
+
+Discussion of the word ⟦ಹಿಮ⟧ having the meaning 'year' — p. 148
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಪಶ್ವಾ ನ ತಾಯುಂ⟧** — p. 156
+
+The application (viniyoga) and the ṛṣi, deities and metres — p. 156
+
+How Agni entered the waters and remained hidden — p. 159
+
+Explanation of the meaning of the word ⟦ರಣ್ಣಾ⟧ — p. 168
+
+The idea that Soma is the king of plants — p. 177
+
+**66 — The sixty-sixth sūkta, beginning ⟦ರಯಿರ್ನ ಚಿತ್ರಾ⟧** — p. 180
+
+The application (viniyoga) and the ṛṣi, deities and metres — p. 180
+
+Explanation of the meaning of the words ⟦ಆಯುರ್ನ ಪ್ರಾಣಃ⟧ — p. 182
+
+Explanation of the meaning of the word ⟦ಪುತ್ರ⟧, etc. — p. 183
+
+Explanation of the meaning of the word ⟦ದುರೋಕಶೋಚಿಃ⟧, etc. — p. 191
+
+How Agni becomes the husband of the maiden at the time of marriage — p. 196
+
+Derivation of the form of the word ⟦ವಸತಿ⟧, etc. — p. 201
+
+**67 — The sixty-seventh sūkta, beginning ⟦ವನೇಷು ಜಾಯುಃ⟧** — p. 204
+
+The application (viniyoga), the ṛṣi, deities and metres, etc. — p. 204
+
+Explanation of the meaning of the word ⟦ಹವ್ಯವಾಟ್⟧ — p. 206
+
+Explanation of the word ⟦ಚಿತ್ತಿ⟧, etc. — p. 220
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಶ್ರೀಣನ್ನುಪ⟧** — p. 222
+
+The application (viniyoga), the ṛṣi, deities and metres, etc. — p. 222
+
+Explanation of the words ⟦ಭುರಣ್ಯುಃ⟧ and ⟦ಊರ್ಣೋತ್⟧ — p. 224
+
+Explanation of the word ⟦ವಿಶ್ವಾಯು⟧ — p. 230
+
+Explanation of the meaning of the word ⟦ಪುತ್ರ⟧, etc. — p. 238
+
+**69 — The sixty-ninth sūkta, beginning ⟦ಶುಕ್ರಃ ಶುಶುಕ್ವಾನ್⟧** — p. 240
+
+The ṛṣi, deities and metres of the sūkta, the application (viniyoga), etc. — p. 240
+
+Explanation of the words ⟦ಉಸ್ರಃ⟧, ⟦ಚಿಕೇತತ್⟧, etc. — p. 258
+
+**70 — The seventieth sūkta, beginning ⟦ವನೇಮ ಪೂರ್ವೀಃ⟧** — p. 260
+
+The ṛṣi, deities and metres of the sūkta, the application (viniyoga), etc. — p. 260
+
+Explanation of the words ⟦ಪೂರ್ವೀಃ⟧, ⟦ಮನೀಷಾ⟧, etc. — p. 262
+
+Discussion of the meaning of the word ⟦ಕ್ಷಪಾ⟧ — p. 269
+
+Explanation of the meaning of the words beginning with ⟦ಋತಪ್ರವೀತಂ⟧ — p. 273
+
+Discussion of the meaning of the word ⟦ವೇದಸ್⟧ — p. 277
+
+Explanation of the meaning of the word ⟦ಗೃಧ್ನು⟧, etc. — p. 280
+
+**71 — The seventy-first sūkta, beginning ⟦ಉಪ ಪ್ರ ಜಿನ್ವನ್⟧** — p. 282
+
+The application (viniyoga) of the sūkta — p. 282
+
+The ṛṣi, deities and metres — p. 283
+
+Explanation of the words ⟦ಸನೀಳಾಃ⟧, ⟦ಸ್ವಸಾರಃ⟧, ⟦ಜನಯಃ⟧, ⟦ಜಿನ್ವನ್⟧ and others — p. 286
+
+Explanation of the words ⟦ದೃಢಾ⟧, ⟦ವೀಳು⟧, ⟦ಕೇತು⟧, etc. — p. 290
+
+Explanation of the meaning of the word ⟦ಮಾತರಿಶ್ವಾ⟧ and how he saw Agni — p. 300
+
+Explanation of the meaning of the word ⟦ಜೇನ್ಯಃ⟧ — p. 300
+
+Discussion of the meaning of the word ⟦ದ್ವಿಬರ್ಹ⟧, etc. — p. 312
+
+Explanation of the meaning of the words ⟦ಪೃಕ್ಷಃ⟧, ⟦ಜಾಮಿಭಿಃ⟧, ⟦ಯಹ್ವೀಃ⟧, etc. — p. 316
+
+The idea that Mitra and Varuṇa are called by the word ⟦ರಾಜಾನಾ⟧ — p. 326
+
+Explanation of the meaning of the word ⟦ಪಿತ್ರಾಣಿ⟧, etc. — p. 330
+
+**72 — The seventy-second sūkta, beginning ⟦ನಿ ಕಾವ್ಯಾ⟧** — p. 333
+
+The application (viniyoga) of the sūkta and the ṛṣi, deities and metres — p. 333
+
+Differences of opinion between Skandasvāmin and Sāyaṇa — p. 335
+
+Explanation of the meanings of the words ⟦ಅಸ್ಮೇ⟧ and ⟦ವತ್ಸಂ⟧ — p. 340
+
+Explanation of the words ⟦ಕ್ರಮಯುವಃ⟧, ⟦ಪದವ್ಯಃ⟧ and ⟦ಚಾರೂಣಿ⟧, etc. — p. 341
+
+Discussion of the meaning of the word ⟦ಶರದಃ⟧ — p. 346
+
+Discussion of the meaning of the word ⟦ರುದ್ರ⟧, the derivation of its form, etc. — p. 350
+
+Explanation of the meaning of the word ⟦ಅಭಿಜ್ಜು⟧ — p. 355
+
+The twenty-one kinds of sacrifice — p. 359
+
+Discussion of the deficiency and excess of syllables in metres such as ⟦ನಿಚ್ಛದ್ಗಾಯತ್ರಿ⟧ — p. 360
+
+Explanation of the words ⟦ಯಹ್ವೀಃ⟧, ⟦ಋತಜ್ಞಾಃ⟧, etc. — p. 368
+
+The matter of the Aṅgirasa sages — p. 375
+
+The view that the ājya-bhāgas of the sacrifice are the eyes of the sacrifice — p. 379
+
+23. The seventy-third sūkta, beginning ⟦ರಯಿರ್ನ ಯಃ⟧ — the application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 382
+
+Discussion of the meanings of the words ⟦ವೃಜನ⟧ and ⟦ಅಮತಿಃ⟧ — p. 389
+
+Explanation of the words ⟦ಪುರಸ್ಸದಃ⟧, ⟦ವಿಶ್ವಧಾಯಾಃ⟧, etc. — p. 394
+
+Explanation of the meaning of the word ⟦ಶವ⟧ — p. 403
+
+Explanation of the meanings of the words ⟦ದ್ಯುಭಕ್ತಾಃ⟧ and ⟦ಅದ್ರಿಂ⟧, etc. — p. 408
+
+Discussion of the meanings of the words ⟦ಸುಮತಿ⟧ and ⟦ವಿರೂಪೇ⟧ — p. 412
+
+Explanation of the meaning of the word ⟦ಶತಹಿಮಾಃ⟧, etc. — p. 420
+
+24. The seventy-fourth sūkta, beginning ⟦ಉಪಪ್ರಯಂತಃ⟧ — the application (viniyoga) of the sūkta — p. 426
+
+The ṛṣi, deities and metres — p. 427
+
+The matter of Agni being called by the word ⟦ಅಂಗಿರಃ⟧ — p. 442
+
+The matter of addressing Agni by the names ⟦ಸಹಸಃ ಸೂನುಃ⟧ and ⟦ಸಹಸಸ್ಪುತ್ರ⟧ — p. 443
+
+**75 — The seventy-fifth sūkta, beginning ⟦ಜುಷಸ್ವ ಸಪ್ರಥಸ್ತಮಂ⟧** — p. 454
+
+The application (viniyoga) of the sūkta — p. 454
+
+The ṛṣi, deities and metres — p. 455
+
+Explanation of the meanings of words such as ⟦ದೇವಪ್ಸರಸ್ತಮಂ⟧ — p. 456
+
+Derivation of the form of the word ⟦ಜಾಮಿ⟧, etc. — p. 461
+
+**76 — The seventy-sixth sūkta, beginning ⟦ಕಾ ತ ಉಪೇತಿಃ⟧** — p. 467
+
+The application (viniyoga) of the sūkta — p. 467
+
+The ṛṣi, deities and metres — p. 468
+
+Discussion of the origin of Heaven and Earth (Dyāvāpṛthivī) — p. 474
+
+The hotra and the hotra rites — p. 482
+
+The special application of the sūkta beginning ⟦ಯಥಾ ವಿಪ್ರಸ್ಯ⟧ — p. 485
+
+**77 — The seventy-seventh sūkta, beginning ⟦ಕಥಾ ದಾಶೇಮ⟧** — p. 487
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 487
+
+Explanation of the words ⟦ಮರ್ತ್ಯ⟧ and ⟦ಅಮರ್ತ್ಯ⟧ — p. 489
+
+Explanation of the words ⟦ದ್ಯುಮ್ನಂ⟧ and ⟦ಜಾತವೇದಾಃ⟧, etc. — p. 505
+
+**78 — The seventy-eighth sūkta, beginning ⟦ಅಭಿ ತ್ವಾ ಗೋತಮಾ⟧** — p. 507
+
+The application (viniyoga) of the sūkta — p. 507
+
+The ṛṣi, deities and metres of the sūkta — p. 508
+
+The meaning of the word ⟦ಗೋತಮಾಃ⟧ — p. 509
+
+The meaning of the word ⟦ದುವಸ್ಯತಿ⟧ — p. 512
+
+Explanation of the word ⟦ಅಂಗಿರಸ್ವತ್⟧ — p. 514
+
+Explanation of the meaning of the word ⟦ದಸ್ಯು⟧, etc. — p. 517
+
+The matter of the word ⟦ವೃತ್ರಹಂತಮಂ⟧ being used as an epithet of Agni — p. 518
+
+**79 — The seventy-ninth sūkta, beginning ⟦ಹಿರಣ್ಯಕೇಶಃ⟧** — p. 521
+
+The application (viniyoga) of the sūkta — p. 521
+
+The ṛṣi, deities and metres — p. 522
+
+The etymology and meaning of the word ⟦ರಜಸಃ⟧ — p. 525
+
+Explanation of the meaning of the word ⟦ವೃಷಭ⟧, etc. — p. 530
+
+The special application of the ṛk beginning ⟦ಅಗ್ನೇ ವಾಜಸ್ಯ⟧ — p. 537
+
+The seven case-meanings of the word ⟦ಅಸ್ಮೇ⟧ — p. 538
+
+Explanation of the meaning of the word ⟦ಪೂರ್ವಣೀಕ⟧ — p. 542
+
+The special application of the ṛk beginning ⟦ಅವಾನೋ ಅಗ್ನೇ⟧ — p. 548
+
+Explanation of the meaning of the word ⟦ಸತ್ರಾಸಾಹಂ⟧, etc. — p. 550
+
+The special application of the ṛk beginning ⟦ಆ ನೋ ಅಗ್ನೇ⟧ — p. 553
+
+Explanation of words such as ⟦ಸಹಸ್ರಾಕ್ಷಃ⟧ and ⟦ವಿಚರ್ಷನ್ತಿ⟧ — p. 561
+
+**80 — The eightieth sūkta, beginning ⟦ಇತ್ಥಾ ಹಿ ಸೋಮೇ⟧** — p. 563
+
+The application (viniyoga) of the sūkta — p. 563
+
+The ṛṣi, deities and metres — p. 564
+
+Explanation of the word ⟦ಸ್ವರಾಜ್ಯ⟧ — p. 566
+
+The matter of the Śyena bird bringing Soma from heaven to earth — p. 569
+
+Explanation of the meaning of the word ⟦ಜೀವಧನ್ಯಾಃ⟧ — p. 577
+
+The meanings of words such as ⟦ಹೀಳಿತಃ⟧ and ⟦ದೋಧತಃ⟧ — p. 579
+
+Derivation of the word ⟦ವೃತ್ರ⟧, etc. — p. 580
+
+Explanation of the words ⟦ಮಾಯಿನಂ⟧ and ⟦ಮಾಯಾಭಿಃ⟧ — p. 586
+
+The matter of the ninety rivers — p. 590
+
+Explanation of the meanings of the words ⟦ಬದ್ಧದೇ⟧ and ⟦ಅಹಿಂ⟧, etc. — p. 605
+
+The matter that knowledge concerning Indra is, for the most part, not understood by human beings — p. 611
+
+The account of the sage Vadhīci — p. 615
+
+Discussion concerning those named Atharnā and Manu — p. 617
+
+---
+
 ## ॥ पञ्चमोऽध्यायः ॥ — THE FIFTH ADHYĀYA OF THE FIRST AṢṬAKA
 
 ---
