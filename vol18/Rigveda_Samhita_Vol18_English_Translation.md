@@ -112,7 +112,7 @@ Thus, although there is agreement in one respect, in another respect there is no
 
 Therefore the number thirty-three does not indicate a precise meaning everywhere. In some places it is known from separate mention that Agni, the Aśvins and the Maruts are not included in this number. In the passage of the Śatapatha Brāhmaṇa (11-6-3-6) quoted above, Indra is not included among the twelve Ādityas; it states that together with the Ādityas Indra is the thirty-second deity.
 
-### Printed p. vii
+### Printed p. viii
 
 In certain passages of the Ṛksaṃhitā, namely in the mantras Ṛ. Saṃ. 3-9-9 and 10-52-6, श्रीणि शता श्री सहस्राणि (*śrīṇi śatā śrī sahasrāṇi*): it is said that three hundred, three thousand and thirty-nine deities worshipped Agni. **NOTE**
 

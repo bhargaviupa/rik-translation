@@ -156,7 +156,7 @@ The four mantras beginning with the mantra इंद्रोतिभिः (*i
 
 In the third Maṇḍala the four mantras from 21 to 24 of the 52nd hymn are well known as directed against Vasiṣṭha. **NOTE** They were recited by Viśvāmitra. They are also called imprecations. These mantras are recited when hatred towards enemies is shown and also in abhicāra (hostile) rites. The descendants of Vasiṣṭha do not listen to these mantras. The belief that a great sin arises from reciting these mantras, or even from merely hearing them, is a common and universal rule among all those of the Vasiṣṭha tradition. By reciting or hearing them the head of such a person splits into a hundred pieces, and his progeny too is destroyed. Therefore it is stated that no one should recite these mantras.
 
-2] ix
+### Printed p. ix
 
 The same matter Durgācārya indicates thus in his commentary on the Nirukta:
 

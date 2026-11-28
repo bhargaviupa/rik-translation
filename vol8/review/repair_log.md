@@ -2744,3 +2744,4 @@
 | 831 | `(*pā.* 6-1-197 as read [?])` → `(*pā.* 6-1-197)` | SECOND-PASS Q1: Kannada p. 831 has 6-1-197 in the same context |
 - 2026-11-27: Rigveda_Samhita_Vol8_Kannada_Text.md: 21 Pratipadārtha words corrected by tools/rv/pratipada_apply.py (one letter, confirmed by the supplied Pada block and the Wikisource Pada); each is a row of data/source_fixes.tsv.
 - 2026-11-28 front matter: the editor's Pīṭhike (source lines 2-361 of vol8/html/rig_8_1.md) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
+- 2026-11-28 (user's scan pre-8.pdf): the file is a portrait of the guru (Siddhalinga Svāmi), not a text page; the Pīṭhike's page v of Vol 8 (page number missing at the source, text length consistent) is still to be checked against a scan of that page.
