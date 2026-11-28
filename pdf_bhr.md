@@ -22,7 +22,7 @@ Review PDFs of every volume from one shared, rule-driven print pipeline. **Every
 Vol 1 English and Kannada review books were built and iterated (English up to build 09) and merged to main twice; the Vol 1 gaps spreadsheet (`vol1/review/Vol1_gaps_to_complete.xlsx`) is with the user.
 
 ## 3. The page order (user, A2a)
-1 title · 2 imprint · 3 king · 4 guru · 5 present day · 6 thank-you · 7 our preface (placeholder) · 8 preface of the original (heading "Preface", "Pīṭhike" in the footer) · 9 contents · 10 list of abbreviations · 11 Introduction ("Pūrva-pīṭhikā" in the footer; Vols 1 and 5 only) · text from arabic 1 · closing remarks (off). Blank pages count in the roman numbering and carry no number. The board of scholars has **no page of its own**: it will be merged into the thank-you page later (Vols 15, 18, 21 have one; the embedder removes it now).
+1 title · 2 imprint · 3 king · 4 guru · 5 present day · 6 thank-you · 7 our preface (placeholder) · 8 preface of the original (heading "Preface", "Pīṭhike" in the footer) · 9 contents · 10 list of abbreviations · 11 Introduction ("Pūrva-pīṭhikā" in the footer; Vols 1 and 5 only) · text from arabic 1 · closing remarks (off). Blank pages count in the roman numbering and carry no number. The board of scholars: the volume's own board section is removed by the embedder; the original edition's board now stands on page 6 in front of the thank-you page (one fragment, same in every volume). Page 10 (abbreviations) is one generated page for all volumes; page 7 takes `volN/own_preface.json`.
 
 ## 4. State at the end of the session
 - Main holds the embedder, the page designs, `"embed": true`, the prompts (merged at `dabe0a6b`); the last commit (`64b5c257`, board of scholars rule) is on the branch `claude/trusting-bardeen-hl5ta8`, **not yet on main**.
@@ -54,3 +54,6 @@ Vol 1 English and Kannada review books were built and iterated (English up to bu
 
 ## 6. Where to look
 `docs/REQUIREMENTS.md` A2a, A4 (rules 1–17), B4.6, D22 · `docs/prompts/VOLN_PDF_PREP_PROMPT.md` · `docs/prompts/pdf/` · `publish/frontmatter/README.md` · `docs/LESSONS.md` ("PDF builds of all volumes") · `PUBLICATION_TODO.md`.
+
+## 7. Synchronised with the other sessions (Nov 28 2026, evening)
+Merged into the branch: `laughing-noether` (Pīṭhike English+Kannada for the volumes, `own_preface.json`, `our_preface` row in `embed.py`) and `gracious-lamport` (English contents written into the md as the standard `## Table of Contents` section, `publish/contents_md.py`, `printfix.contents_sections` fixes). The generic prompt and the 30 generated prompts were rewritten to match: preface is in every English file; contents comes from the md section (a missing one is reported, not made, not asked); abbreviations are one generated page; board on page 6; own preface from `own_preface.json`. Re-tested the embedder on saved Vol 21 HTML: pages 1–10 in order.
