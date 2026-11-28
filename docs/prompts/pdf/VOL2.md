@@ -13,7 +13,6 @@ Branch to work on: `claude/vol2-pdf` (create it from `main` if it does not exist
 ## Where this volume needs a decision or a question to the user (ask; never guess)
 - The English file's progress note (to p. 808) does not say final: read `vol2/STATUS.md`; if the volume is not complete, **stop and ask** before building.
 - No `vol2/own_preface.json`: page 7 (our preface) shows its placeholder; the editor writes it (`python3 tools/rv/own_preface.py 2` makes the skeleton). Say so in the hand-over, do not write it.
-- Prepared already: only re-build with the embedder, check, and look at pages 1–30.
 
 **Rule for the whole task: if something is amiss, missing or contradicts the order above, stop that step, write the question down with the page or file, and ask the user at the hand-over (or at once if the rest depends on it). Do not decide for the user, do not invent text.**
 
