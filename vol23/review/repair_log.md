@@ -32,3 +32,5 @@
 - 2026-11-24: Kannada text file: the three remaining lines with Telugu letters (K5703, K13648, K17512) transliterated Telugu→Kannada by script; no Telugu letter is left in either file.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en latin 1, kn kannada 1; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en deva 44, en latin 15, en latin-twin 2, kn kannada 37; every change is a row of review/refs_applied.tsv.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (76 entries, 44 sūktas, pp. 2–827); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

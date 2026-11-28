@@ -84,6 +84,590 @@ The Fifth Adhyāya of the Eighth Aṣṭaka
 
 The fifth adhyāya in the eighth aṣṭaka: the sūktas of the tenth maṇḍala.
 
+## Table of Contents
+
+### Sūktas of the Tenth Maṇḍala.
+
+### The Fifth Adhyāya in the Eighth Aṣṭaka
+
+**95 — The ninety-fifth sūkta, beginning ⟦ಹಯೇ ಜಾಯೇ⟧** — p. 1
+
+Introduction—concerning Urvaśī and Purūravas — p. 1
+
+The dialogue between Urvaśī and Purūravas — p. 10
+
+The opinion of Western scholars on the subject of this sūkta — p. 12
+
+Etymology of the word Urvaśī — p. 14
+
+Etymology of the word Apsarās — p. 15
+
+Etymology of the words ⟦ಶೇಷ⟧ and ⟦ವೈತಸ⟧ — p. 28
+
+The Nirukta of the ṛk ⟦ಸಮಸ್ಮಿಞ್ಚಯಮಾನೇ⟧ — p. 32
+
+The Nirukta of the ṛk ⟦ವಿದ್ಯುನ್ನ ಯಾ ಪತಂತೀ⟧ — p. 38
+
+**96 — The ninety-sixth sūkta, beginning ⟦ಪ್ರ ತೇ ಮಹೇ⟧** — p. 50
+
+**97 — The ninety-seventh sūkta, beginning ⟦ಯಾ ಓಷಧೀಃ ಪೂರ್ವಾ ಜಾತಾಃ⟧** — p. 69
+
+Introduction to the sūkta—etymology of the word oṣadhi, etc. — p. 69
+
+The Nirukta of the ṛk ⟦ಯಾ ಓಷಧೀಃ ಪೂರ್ವಾ ಜಾತಾಃ⟧ — p. 73
+
+The Nirukta of the sentence ⟦ಆತ್ಮಾ ಯಕ್ಷಸ್ಯ ನಶ್ಯತಿ⟧ — p. 85
+
+**98 — The ninety-eighth sūkta, beginning ⟦ಬೃಹಸ್ಪತೇ ಪ್ರತಿ ಮೇ⟧** — p. 97
+
+Introduction to the sūkta—concerning the kings Devāpi and Śantanu — p. 97
+
+The Nirukta of the ṛk ⟦ಆರ್ಷ್ಟಿಷೇಣೋ ಹೋತ್ರಂ⟧ — p. 108
+
+The Nirukta of the ṛk ⟦ಯದ್ದೇವಾಪಿಃ ಶಂತನವೇ⟧ — p. 112
+
+**99 — The ninety-ninth sūkta, beginning ⟦ಕಂ ನಶ್ಚಿತ್ರಂ⟧** — p. 119
+
+**100 — The hundredth sūkta, beginning ⟦ಇಂದ್ರ ದೃಹ್ಯ ಮಘವನ್⟧** — p. 134
+
+**101 — The one hundred and first sūkta, beginning ⟦ಉದ್ಬುಧ್ಯಧ್ವಂ⟧** — p. 149
+
+Etymology of the word ⟦ಸೃಣಿ⟧ — p. 154
+
+The Nirukta of the ṛk ⟦ಪ್ರೀಣೀತಾಶ್ವಾನ್ ಹಿತಂ⟧, etc. — p. 160
+
+The Nirukta of the first half of the ṛk ⟦ಆ ತೂ ಶಿಂಚ⟧ — p. 167
+
+**102 — The one hundred and second sūkta, beginning ⟦ಪ್ರ ತೇ ರಥಂ⟧** — p. 171
+
+Concerning the sage Mudgala and his Drughaṇa — p. 171
+
+The Nirukta of the ṛk ⟦ನ್ಯಕ್ರಂದಯನ್⟧ — p. 179
+
+The Nirukta of the ṛk ⟦ಇಮಂ ತಂ ಪಶ್ಯ⟧ — p. 186
+
+The various meanings of the word ⟦ಕಾಷ್ಠಾ⟧ — p. 188
+
+**103 — The one hundred and third sūkta, beginning ⟦ಆಶುಃ ಶಿಶಾನಃ⟧** — p. 193
+
+Introduction— — p. 193
+
+The Nirukta of the ṛk ⟦ಅಮಿಷಾಂ ಚಿತ್ತಂ⟧ — p. 210
+
+**104 — The one hundred and fourth sūkta, beginning ⟦ಅಸಾವಿ ಸೋಮಃ⟧** — p. 211
+
+**105 — The one hundred and fifth sūkta, beginning ⟦ಕದಾ ವಸೋ⟧** — p. 226
+
+The Nirukta of the ṛk ⟦ಕದಾ ವಸೋ⟧ — p. 228
+
+### End of the Fifth Adhyāya in the Eighth Aṣṭaka.
+
+### The Sixth Adhyāya
+
+**106 — The one hundred and sixth sūkta, beginning ⟦ಉಭಾ ಉ ನೂನಂ⟧** — p. 243
+
+Introduction to the sūkta — p. 243
+
+The Nirukta of the ṛk ⟦ಸೃಣ್ಯೇವ ಜರ್ಭರೀ⟧, etc. — p. 260
+
+**107 — The one hundred and seventh sūkta, beginning ⟦ಆವಿರಭೂತ್⟧** — p. 271
+
+Introduction to the sūkta — p. 271
+
+**108 — The one hundred and eighth sūkta, beginning ⟦ಕಿಮಿಚ್ಛಂತೀ⟧** — p. 287
+
+Introduction to the sūkta—the matter of the Paṇis who stole the cows of the gods and hid them, etc. — p. 287
+
+Concerning Saramā, the divine bitch — p. 288
+
+The conversation between the Paṇis and Saramā, the divine bitch — p. 289
+
+The Nirukta of the ṛk ⟦ಕಿಮಿಚ್ಛಂತೀ⟧, etc. — p. 296
+
+**109 — The one hundred and ninth sūkta, beginning ⟦ತೇಽವದನ್⟧** — p. 310
+
+Introduction to the sūkta—the story of the goddess Juhū, etc. — p. 310
+
+**110 — The one hundred and tenth sūkta, beginning ⟦ಸಮಿದ್ಭೋ ಅದ್ಯ⟧** — p. 322
+
+Introduction to the sūkta—discussion of the Āprī sūktas — p. 322
+
+The Nirukta of the ṛk ⟦ಸಮಿದ್ಭೋ ಅದ್ಯ⟧ (⟦ಸಮಿದ್ಧಃ⟧) — p. 335
+
+Concerning the deity ⟦ತನೂನಪಾತ್⟧ — p. 338
+
+The Nirukta of the ṛk ⟦ತನೂನಪಾತ್ಪಥ⟧ — p. 339
+
+Concerning the deity ⟦ನರಾಶಂಸಃ⟧ — p. 340
+
+Concerning the deity ⟦ಈಳಃ⟧ — p. 343
+
+The Nirukta of the ṛk ⟦ಆಜುಹ್ವಾನ ಈಡ್ಯಃ⟧ — p. 343
+
+Barhis — p. 346
+
+The Nirukta of the ṛk ⟦ಪ್ರಾಚೀನಂ ಬರ್ಹಿಃ⟧ — p. 346
+
+The divine Doors — p. 348
+
+The Nirukta of the ṛk ⟦ವ್ಯಚಸ್ವತೀರುರ್ವಿಯಾ⟧ — p. 349
+
+The deities ⟦ಉಷಾಸಾನಕ್ತಾ⟧ — p. 351
+
+The Nirukta of the ṛk ⟦ಆ ಸುಷ್ಟಯಂತೀ⟧ — p. 353
+
+The deities ⟦ದೈನ್ಯಾ ಹೋತಾರಾ⟧ — p. 357
+
+The Nirukta of the ṛk ⟦ದೈನ್ಯಾ ಹೋತಾರಾ ಪ್ರಥಮಾ⟧ — p. 357
+
+The three goddesses (Sarasvatī, Īḷā, Bhāratī) — p. 359
+
+The Nirukta of the ṛk ⟦ಆ ನೋ ಯಜ್ಞಂ ಭಾರತೀ⟧ — p. 359
+
+Concerning the deity Tvaṣṭṛ — p. 361
+
+The Nirukta of the ṛk ⟦ಯ ಇಮೇ ದ್ಯಾವಾಪೃಥಿವೀ⟧ — p. 363
+
+Concerning the deity ⟦ವನಸ್ಪತಿ⟧ — p. 365
+
+The Nirukta of the ṛk ⟦ಉಪಾವಸೃಜ ತ್ವನ್ಯಾ⟧ — p. 365
+
+Explanation of the word ⟦ಸ್ವಾಹಾಕೃತಿ⟧, etc. — p. 367
+
+The Nirukta of the ṛk ⟦ಸದ್ಯೋ ಜಾತೋ ವ್ಯಮಿಮಾತ⟧ — p. 368
+
+**111 — The one hundred and eleventh sūkta, beginning ⟦ಮನೀಷಿಣಃ ಪ್ರ ಭರಧ್ವಂ⟧** — p. 369
+
+Introduction to the sūkta—many matters relating to Indra — p. 369
+
+**112 — The one hundred and twelfth sūkta, beginning ⟦ಇಂದ್ರ ಪಿಬ ಪ್ರತಿ ಕಾಮಂ⟧** — p. 464
+
+**113 — The one hundred and thirteenth sūkta, beginning ⟦ತಮಸ್ಯ ದ್ಯಾವಾಪೃಥಿವೀ⟧** — p. 477
+
+**114 — The one hundred and fourteenth sūkta, beginning ⟦ಘರ್ಮಾ ಸಮಂತಾ⟧** — p. 490
+
+The Nirukta of the ṛk ⟦ಏಕಃ ಸುಪರ್ಣಃ⟧ — p. 497
+
+Description of the vessels (grahas) used for drinking Soma — p. 499
+
+The number of the vessels, etc. — p. 501
+
+**115 — The one hundred and fifteenth sūkta, beginning ⟦ಚಿತ್ರ ಇಚ್ಛಿಶೋಸ್ತುರುಣಸ್ಯ⟧** — p. 510
+
+**116 — The one hundred and sixteenth sūkta, beginning ⟦ಪಿಬಾ ಸೋಮಂ ಮಹತೇ⟧** — p. 525
+
+Discussion of the question whether the gods have bodily forms, hands and other limbs, eating of food, and the like, as human beings have — p. 535
+
+Etymology of the words ⟦ಚನಃ⟧ and ⟦ಪಚಿತ⟧ — p. 541
+
+**117 — The one hundred and seventeenth sūkta, beginning ⟦ನ ವಾ ಉ ದೇವಾಃ⟧** — p. 543
+
+Introduction to the sūkta—discussion of the subject of food — p. 543
+
+The three kinds of gifts … sattva, rajas and tamas — p. 548
+
+A friend's duty, the characteristics of a friend — p. 559
+
+Praise of the gift of food, etc. — p. 561
+
+Who is worthy to receive the gift of food? — p. 563
+
+The qualities of kinsfolk living in the same house are not all of one kind, etc. — p. 568
+
+**118 — The one hundred and eighteenth sūkta, beginning ⟦ಅಗ್ನೇ ಹಂಸಿ⟧** — p. 569
+
+Introduction to the sūkta—concerning Agni the destroyer of Rākṣasas — p. 569
+
+**119 — The one hundred and nineteenth sūkta, beginning ⟦ಇತಿ ವಾ ಇತಿ⟧** — p. 584
+
+The meaning and use of the word ⟦ನಾ⟧ — p. 593
+
+### End of the Sixth Adhyāya in the Eighth Aṣṭaka.
+
+### The Seventh Adhyāya
+
+**120 — The one hundred and twentieth sūkta, beginning ⟦ತದಿದಾಸ ಭುವನೇಷು ಜ್ಯೇಷ್ಠಂ⟧** — p. 599
+
+The nature of Brahman — p. 602
+
+Concerning the Asuras, the inhabitants of the island called Mandehāruṇa — p. 610
+
+The Nirukta of the ṛk ⟦ಸ್ತುಶೇಯ್ಯಂ ಪುರುಷರ್ವಸಂ⟧ — p. 619
+
+**121 — The one hundred and twenty-first sūkta, beginning ⟦ಹಿರಣ್ಯಗರ್ಭಃ ಸಮವರ್ತತ⟧** — p. 625
+
+Introduction to the sūkta—the reason why Prajāpati has the name Ka — p. 625
+
+Discussion of the meaning of the word Hiraṇyagarbha—the state before creation, etc. — p. 629
+
+The Nirukta of the ṛk ⟦ಹಿರಣ್ಯಗರ್ಭಃ ಸಮವರ್ತತ⟧ — p. 630
+
+Etymology of the word Prajāpati, etc. — p. 645
+
+**122 — The one hundred and twenty-second sūkta, beginning ⟦ವಸುಂ ನ ಚಿತ್ರಂ⟧** — p. 646
+
+**123 — The one hundred and twenty-third sūkta, beginning ⟦ಅಯಂ ವೇನಶ್ಚೋದಯತ್⟧** — p. 659
+
+Introduction to the sūkta—etymology of the word Vena, etc. — p. 659
+
+The Nirukta of the ṛk ⟦ಅಯಂ ವೇನಶ್ಚೋದಯತ್⟧, etc. — p. 663
+
+**124 — The one hundred and twenty-fourth sūkta, beginning ⟦ಇಮಂ ನೋ ಅಗ್ನೇ⟧** — p. 675
+
+Introduction to the sūkta — p. 675
+
+Explanation of the word ⟦ಪಂಚೆಯಾಮಂ⟧ — p. 677
+
+Explanation of the words ⟦ತ್ರಿವೃತಂ⟧ and ⟦ಸಪ್ತತಂತುಂ⟧ — p. 678
+
+**125 — The one hundred and twenty-fifth sūkta, beginning ⟦ಅಹಂ ರುದ್ರೇಭಿರ್ವಸುಭಿಃ⟧** — p. 689
+
+Introduction to the sūkta—special explanation of the ṛk ⟦ಅಹಂ ಸುವೇ ಪಿತರಮಸ್ಯ ಮೂರ್ಧನಿ⟧ — p. 700
+
+**126 — The one hundred and twenty-sixth sūkta, beginning ⟦ನ ತಮಂಹೋ ನ ದುರಿತಂ⟧** — p. 703
+
+**127 — The one hundred and twenty-seventh sūkta, beginning ⟦ರಾತ್ರಿ ವ್ಯಖ್ಯದಾಯತೀ⟧** — p. 713
+
+Introduction—the greatness of the Rātrī sūkta, the manner of reciting it, etc. — p. 713
+
+The supplementary mantras of the Rātrī sūkta — p. 726
+
+**128 — The one hundred and twenty-eighth sūkta, beginning ⟦ಮಮಾಗ್ನೇ ವರ್ಚಃ⟧** — p. 728
+
+Introduction to the sūkta — p. 728
+
+Supplementary mantras to be recited at the end of this sūkta — p. 744
+
+**129 — The one hundred and twenty-ninth sūkta, beginning ⟦ನಾಸದಾಸೀತ್⟧** — p. 749
+
+Introduction to the sūkta—description of the state before creation, etc. — p. 749
+
+Explanation of the words ⟦ಅಸತ್⟧ and ⟦ಸತ್⟧; the order of creation — p. 755
+
+That consciousness lies hidden in all things means that the Supreme Self has entered and pervades all things — p. 756
+
+What was there before creation? — p. 758
+
+Explanation of death, the divisions of time, etc. — p. 762
+
+There is nothing other than Brahman — p. 765
+
+How did the origin of the world come about? — p. 767
+
+How did the Supreme Self make creation? — p. 771
+
+The manner in which creation took form—among created things two kinds: the enjoyer and the enjoyed — p. 774
+
+Only Brahman can know the order of creation; no one else can know it, etc. — p. 780
+
+**130 — The one hundred and thirtieth sūkta, beginning ⟦ಯೋ ಯಜ್ಞಃ⟧** — p. 782
+
+An explanation that compares the order of creation to a sacrifice, and the sacrifice to the making of cloth — p. 785
+
+The narrative of how the sacrifice left the gods and went away, etc.—the essence of the metres — p. 793
+
+That the metre Virāṭ is dear to Mitra and Varuṇa, the Triṣṭubh metre to Indra, and the Jagatī metre to the Viśvedevas — p. 796
+
+**131 — The one hundred and thirty-first sūkta, beginning ⟦ಅಪ ಪ್ರಾಚಃ⟧** — p. 802
+
+**132 — The one hundred and thirty-second sūkta, beginning ⟦ಈಜಾನಮಿದ್ರ್ಯಃ⟧** — p. 813
+
+**133 — The one hundred and thirty-third sūkta, beginning ⟦ಪ್ರೋಷ್ವಸ್ಯೆ⟧** — p. 824
+
+Etymology of the word ⟦ಅಭೀಕೇ⟧ — p. 826
+
+**134 — The one hundred and thirty-fourth sūkta, beginning ⟦ಉಭೇ ಯದಿಂದ್ರ⟧** — p. 835
+
+**135 — The one hundred and thirty-fifth sūkta, beginning ⟦ಯಸ್ಮಿನ್ವೃಕ್ಷೇ⟧** — p. 845
+
+Introduction to the sūkta—the history of the Kaṭha Upaniṣad — p. 845
+
+The account in the Taittirīya Brāhmaṇa of the conversation between Naciketas and Yama — p. 847
+
+The harm that comes of neglecting and not honouring a guest, etc. — p. 848
+
+The meaning of the ṛk ⟦ಯಸ್ಮಿನ್ವೃಕ್ಷೇ⟧ with reference to Yama — p. 851
+
+The same ṛk: the meaning with reference to Āditya (the Sun) — p. 852
+
+Etymology of the word Yama — p. 853
+
+The etymology of the ṛk ⟦ಯಸ್ಮಿನ್ವೃಕ್ಷೇ⟧ — p. 853
+
+The meaning of the ṛk ⟦ಪುರಾಣಾನ್⟧ with reference to Yama — p. 854
+
+The same ṛk: the meaning with reference to Āditya — p. 855
+
+The meaning of the ṛk ⟦ಯಂ ಕುಮಾರ⟧ with reference to Yama — p. 857
+
+The same ṛk: the meaning with reference to Āditya — p. 857
+
+The meaning of the ṛk ⟦ಯಂ ಕುಮಾರ ಪ್ರ⟧ with reference to Yama — p. 859
+
+The same ṛk: the meaning with reference to Āditya — p. 860
+
+The meaning of the ṛk ⟦ಕಃ ಕುಮಾರಂ⟧ with reference to Yama — p. 862
+
+The same ṛk: the meaning with reference to Āditya — p. 862
+
+The meaning of the ṛk ⟦ಯಥಾಭವತ್⟧ with reference to Yama — p. 864
+
+The same ṛk: the meaning with reference to Āditya — p. 865
+
+The meaning of the ṛk ⟦ಇದಂ ಯಮಸ್ಯ⟧ with reference to Yama — p. 866
+
+The same ṛk: the meaning with reference to Āditya — p. 867
+
+**136 — The one hundred and thirty-sixth sūkta, beginning ⟦ಕೇಶ್ಯ ೧ ಗ್ನಿ೦⟧** — p. 867
+
+Introduction to the sūkta—explanation of the meaning of the word keśin, etc. — p. 867
+
+The Nirukta of the ṛk ⟦ಕೇಶ್ಯ ೧ ಗ್ನಿಂ⟧ — p. 872
+
+**137 — The one hundred and thirty-seventh sūkta, beginning ⟦ಉತ ದೇವಾಃ⟧** — p. 881
+
+Introduction to the sūkta — p. 881
+
+**138 — The one hundred and thirty-eighth sūkta, beginning ⟦ತವ ತ್ಯ ಇಂದ್ರ⟧** — p. 889
+
+Etymology of the word ⟦ದಂಸಯಃ⟧, etc. — p. 891
+
+The matter that the Vedas are the cause of the Sun's motion — p. 894
+
+**139 — The one hundred and thirty-ninth sūkta, beginning ⟦ಸೂರ್ಯರಶ್ಮಿಃ⟧** — p. 901
+
+The difference between Savitṛ, Sūrya and Āditya — p. 903
+
+The Nirukta of the ṛk ⟦ಸಸ್ನಿಮವಿಂದಚ್ಚರಣೇ ನದೀನಾಂ⟧ — p. 910
+
+**140 — The one hundred and fortieth sūkta, beginning ⟦ಅಗ್ನೇ ತವ ಶ್ರವಃ⟧** — p. 912
+
+**141 — The one hundred and forty-first sūkta, beginning ⟦ಅಗ್ನೇ ಅಚ್ಛಾ ವದ⟧** — p. 920
+
+**142 — The one hundred and forty-second sūkta, beginning ⟦ಆಯಮಗ್ನೇ ಜರಿತಾ⟧** — p. 927
+
+Description of the forest fire, etc. — p. 929
+
+Supplementary mantras to be recited at the end of this sūkta — p. 939
+
+### End of the Seventh Adhyāya in the Eighth Aṣṭaka—
+
+### The Eighth Adhyāya
+
+**143 — The one hundred and forty-third sūkta, beginning ⟦ತ್ಯಂ ಚಿದತ್ರಿಂ⟧** — p. 941
+
+Introduction to the sūkta—concerning the Aśvins — p. 941
+
+How the Aśvins saved the sage Atri — p. 947
+
+**144 — The one hundred and forty-fourth sūkta, beginning ⟦ಆಯಂ ಹಿ ತೇ⟧** — p. 954
+
+Introduction to the sūkta—derivation of the word Tārkṣya, explanation of the meaning of the word Suparṇa; explanation of the word Ariṣṭanemi — p. 954
+
+**145 — The one hundred and forty-fifth sūkta, beginning ⟦ಇಮಾಂ ಖನಾಮಿ⟧** — p. 963
+
+Introduction to the sūkta—the method of using a herb to remove the harm done by a co-wife, etc. — p. 964
+
+**146 — The one hundred and forty-sixth sūkta, beginning ⟦ಅರಣ್ಯಾನಿ⟧** — p. 972
+
+Introduction to the sūkta—etymology of the word ⟦ಅರಣ್ಯಾನೀ⟧ — p. 973
+
+The Nirukta of the ṛk ⟦ಅರಣ್ಯಾನಿ⟧ — p. 975
+
+**147 — The one hundred and forty-seventh sūkta, beginning ⟦ಶ್ರತ್ತೇ ದಧಾಮಿ⟧** — p. 981
+
+**148 — The one hundred and forty-eighth sūkta, beginning ⟦ಸುಷ್ವಾಣಾಸ ಇಂದ್ರ⟧** — p. 988
+
+**149 — The one hundred and forty-ninth sūkta, beginning ⟦ಸವಿತಾ ಯಂತ್ರೈಃ⟧** — p. 995
+
+Derivation of the form of the word Savitṛ — p. 997
+
+The Nirukta of the ṛk ⟦ಸವಿತಾ ಯಂತ್ರೈಃ⟧ — p. 997
+
+The Nirukta of the ṛk ⟦ಹಿರಣ್ಯಸ್ತೂಪಃ ಸವಿತಃ⟧ — p. 1005
+
+**150 — The one hundred and fiftieth sūkta, beginning ⟦ಸಮಿದ್ಧಶ್ಚಿತ್ಸಮಿಧ್ಯಸೇ⟧** — p. 1005
+
+**151 — The one hundred and fifty-first sūkta, beginning ⟦ಶ್ರದ್ಧಯಾಗ್ನಿಃ⟧** — p. 1012
+
+Introduction to the sūkta—concerning the deity Śraddhā — p. 1012
+
+Derivation of the form of the word Śraddhā — p. 1014
+
+The Nirukta of the ṛk ⟦ಶ್ರದ್ಧಯಾಗ್ನಿಃ⟧ — p. 1015
+
+Supplementary mantras to be recited at the end of this sūkta — p. 1019
+
+**152 — The one hundred and fifty-second sūkta, beginning ⟦ಶಾಸ ಇತ್ಥಾ⟧** — p. 1020
+
+Introduction to the sūkta — p. 1020
+
+**153 — The one hundred and fifty-third sūkta, beginning ⟦ಈಂಖಯಂತೀಃ⟧** — p. 1027
+
+**154 — The one hundred and fifty-fourth sūkta, beginning ⟦ಸೋಮ ಏಕೇಭ್ಯಃ ಪವತೇ⟧** — p. 1032
+
+Explanation of the five great sacrifices, etc. — p. 1034
+
+**155 — The one hundred and fifty-fifth sūkta, beginning ⟦ಅರಾಯಿ ಕಾಣೇ⟧** — p. 1040
+
+Introduction to the sūkta—concerning Alakṣmī, or the goddess of poverty — p. 1040
+
+Concerning the goddess of famine — p. 1043
+
+The Nirukta of the ṛk ⟦ಅರಾಯಿ ಕಾಣೇ⟧ — p. 1043
+
+Explanation of the words ⟦ಸದಾನ್ನೇ⟧, ⟦ಆರಾಯಿ⟧, ⟦ಕಾಣೇ⟧, ⟦ವಿಕಟೇ⟧ and ⟦ಶಿರಿಂಬಿಠಸ್ಯ⟧ — p. 1044
+
+The spiritual (adhyātma) meaning of the ṛk ⟦ಅದೋ ಯದ್ದಾರು ಪ್ಲವತೇ⟧ — p. 1047
+
+The same ṛk: the meaning with reference to the goddess of famine — p. 1047
+
+**156 — The one hundred and fifty-sixth sūkta, beginning ⟦ಅಗ್ನಿಂ ಹಿನ್ವಂತು⟧** — p. 1050
+
+**157 — The one hundred and fifty-seventh sūkta, beginning ⟦ಇಮಾ ನು ಕಂ⟧** — p. 1056
+
+**158 — The one hundred and fifty-eighth sūkta, beginning ⟦ಸೂರ್ಯೋ-ನೋ ದಿವಸ್ಸಾತು⟧** — p. 1061
+
+**159 — The one hundred and fifty-ninth sūkta, beginning ⟦ಉದಸೌ ಸೂರ್ಯಃ⟧** — p. 1067
+
+**160 — The one hundred and sixtieth sūkta, beginning ⟦ತೀವ್ರಸ್ಯಾಭಿವಯಸಃ⟧** — p. 1074
+
+**161 — The one hundred and sixty-first sūkta, beginning ⟦ಮುಂಚಾಮಿ ತ್ವಾ⟧** — p. 1082
+
+Introduction to the sūkta—the remedy for yakṣma, or heart disease — p. 1082
+
+The Nirukta of the ṛk ⟦ಶತಂ ಜೀವ ಶರದಃ⟧ — p. 1090
+
+**162 — The one hundred and sixty-second sūkta, beginning ⟦ಬ್ರಹ್ಮಣಾಗ್ನಿಃ⟧** — p. 1092
+
+Introduction to the sūkta—remedies to prevent abortion (miscarriage), etc. — p. 1092
+
+The Nirukta of the ṛk ⟦ಯಸ್ತೇ ಗರ್ಭಮಮೀನಾ⟧ — p. 1096
+
+Explanation of the words ⟦ಅಮೀನಾ⟧, ⟦ದುರ್ಣಾಮಾ⟧ and the like — p. 1096
+
+**163 — The one hundred and sixty-third sūkta, beginning ⟦ಅಕ್ಷೀಭ್ಯಾಂ ತೇ⟧** — p. 1101
+
+Introduction to the sūkta — p. 1101
+
+**164 — The one hundred and sixty-fourth sūkta, beginning ⟦ಅಪೇಹಿ ಮನಸಸ್ಪತೇ⟧** — p. 1108
+
+**165 — The one hundred and sixty-fifth sūkta, beginning ⟦ದೇವಾಃ ಕಪೋತಃ⟧** — p. 1114
+
+Introduction to the sūkta—concerning birds, concerning the sage Kapota Nairṛta, etc. — p. 1114
+
+**166 — The one hundred and sixty-sixth sūkta, beginning ⟦ಋಷಭಂ ಮಾ⟧** — p. 1123
+
+Supplementary mantras to be recited at the end of this sūkta — p. 1129
+
+**167 — The one hundred and sixty-seventh sūkta, beginning ⟦ಶುಭ್ಯೇದಮಿಂದ್ರ⟧** — p. 1131
+
+**168 — The one hundred and sixty-eighth sūkta, beginning ⟦ವಾತಸ್ಯ ನು ಮಹಿಮಾನಂ⟧** — p. 1137
+
+Introduction to the sūkta—concerning the deity Vāyu, etymology of the word vāta, etc. — p. 1137
+
+**169 — The one hundred and sixty-ninth sūkta, beginning ⟦ಮಯೋಭೂರ್ವಾತಃ⟧** — p. 1145
+
+Introduction to the sūkta—concerning cows — p. 1145
+
+**170 — The one hundred and seventieth sūkta, beginning ⟦ವಿಭ್ರಾಡ್ ಬೃಹತ್ವಿಬತು⟧** — p. 1152
+
+**171 — The one hundred and seventy-first sūkta, beginning ⟦ತ್ವಂ ತ್ಯಮಿಟತಃ⟧** — p. 1158
+
+The matter of Indra's cutting the bowstring of Rudra's bow — p. 1160
+
+Concerning Pṛthu and Astrabudhna — p. 1162
+
+**172 — The one hundred and seventy-second sūkta, beginning ⟦ಆ ಯಾಹಿ ಮನಸಾ⟧** — p. 1164
+
+**173 — The one hundred and seventy-third sūkta, beginning ⟦ಆ ತ್ವಾಹಾರ್ಷಂ⟧** — p. 1168
+
+Introduction to the sūkta—the king's coronation — p. 1168
+
+**174 — The one hundred and seventy-fourth sūkta, beginning ⟦ಅಭೀವರ್ತೆನ ಹವಿಷಾ⟧** — p. 1176
+
+**175 — The one hundred and seventy-fifth sūkta, beginning ⟦ಪ್ರ ವೋ ಗ್ರಾವಾಣಃ⟧** — p. 1181
+
+Introduction to the sūkta—the stones that crush the Soma plants called ⟦ಗ್ರಾವಾಣಃ⟧ — p. 1181
+
+**176 — The one hundred and seventy-sixth sūkta, beginning ⟦ಪ್ರ ಸೂನವ ಋಭೂಣಾಂ⟧** — p. 1187
+
+**177 — The one hundred and seventy-seventh sūkta, beginning ⟦ಪತಂಗಮತ್ತಮಸುರಸ್ಯ⟧** — p. 1193
+
+Introduction to the sūkta — p. 1193
+
+The meaning and explanation of the ṛk ⟦ಪತಂಗಮತ್ತಂ⟧ with reference to the deity — p. 1195
+
+The same ṛk: the spiritual (adhyātma) meaning and explanation — p. 1198
+
+The meaning and explanation of the ṛk ⟦ಪತಂಗೋ ವಾಚಂ⟧ with reference to the deity — p. 1201
+
+The same ṛk: the spiritual meaning and explanation — p. 1203
+
+The meaning and explanation of the ṛk ⟦ಅಪಶ್ಯಂ ಗೋಪಾಂ⟧ with reference to the deity — p. 1205
+
+The same ṛk: the spiritual meaning and explanation — p. 1207
+
+Explanation of the Nirukta supplement on this ṛk — p. 1209
+
+**178 — The one hundred and seventy-eighth sūkta, beginning ⟦ತ್ಯಮೂ ಶು ವಾಜಿನಂ⟧** — p. 1211
+
+Introduction to the sūkta — p. 1211
+
+The Nirukta of the ṛk ⟦ತ್ಯಮೂ ಶು ವಾಜಿನಂ⟧ — p. 1214
+
+The Nirukta of the ṛk ⟦ಸದ್ಯಶ್ಚಿದ್ಯಃ ಶವಸಾ⟧ — p. 1217
+
+**179 — The one hundred and seventy-ninth sūkta, beginning ⟦ಉತ್ತಿಷ್ಠಾವ ಪಶ್ಯತ⟧** — p. 1217
+
+**180 — The one hundred and eightieth sūkta, beginning ⟦ಪ್ರ ಸಸಾಹಿಷೇ ಪುರುಹೂತ⟧** — p. 1222
+
+The Nirukta of the ṛk ⟦ಮೃಗೋ ನ ಭೀಮಃ⟧ — p. 1226
+
+**181 — The one hundred and eighty-first sūkta, beginning ⟦ಪ್ರಫಶ್ಚ ಯಸ್ಯ⟧** — p. 1229
+
+**182 — The one hundred and eighty-second sūkta, beginning ⟦ಬೃಹಸ್ಪತಿರ್ನಯತು⟧** — p. 1233
+
+**183 — The one hundred and eighty-third sūkta, beginning ⟦ಅಪಶ್ಯಂ ತ್ವಾ ಮನಸಾ⟧** — p. 1238
+
+**184 — The one hundred and eighty-fourth sūkta, beginning ⟦ವಿಷ್ಣುರ್ಯೋನಿಂ ಕಲ್ಪಯತು⟧** — p. 1242
+
+Khila mantras to be recited at the end of this sūkta — p. 1246
+
+**185 — The one hundred and eighty-fifth sūkta, beginning ⟦ಮಹಿ ತ್ರೀಣಾಂ⟧** — p. 1246
+
+**186 — The one hundred and eighty-sixth sūkta, beginning ⟦ವಾತೆ ಆ ವಾತು⟧** — p. 1250
+
+The Nirukta of the ṛk ⟦ವಾತ ಆ ವಾತು⟧ — p. 1251
+
+**187 — The one hundred and eighty-seventh sūkta, beginning ⟦ಪ್ರಾಗ್ನಯೇ⟧** — p. 1253
+
+**188 — The one hundred and eighty-eighth sūkta, beginning ⟦ಪ್ರ ನೂನಂ⟧** — p. 1259
+
+The Nirukta of the ṛk ⟦ಜಾತವೇದಸೇ ಸುನವಾಮ⟧ — p. 1260
+
+The Nirukta of the ṛk ⟦ಪ್ರ ನೂನಂ⟧ — p. 1261
+
+**189 — The one hundred and eighty-ninth sūkta, beginning ⟦ಆಯಂ ಗೌಃ⟧** — p. 1264
+
+**190 — The one hundred and ninetieth sūkta, beginning ⟦ಋತಂ ಚ ಸತ್ಯಂ ಚ⟧** — p. 1269
+
+Introduction to the sūkta — p. 1269
+
+The subject of creation — p. 1273
+
+**191 — The one hundred and ninety-first sūkta, beginning ⟦ಸಂಸವಿದ್ಯುವಸೇ⟧** — p. 1275
+
+Introduction to the sūkta — p. 1275
+
+Explanation of the mantras ⟦ಪರೋಕ್ಷಕೃತ⟧, ⟦ಪ್ರತ್ಯಕ್ಷಕೃತ⟧ and the like — p. 1282
+
+Khila mantras to be recited at the end of the Tenth Maṇḍala — p. 1286
+
+### End of the Contents
+
+---
+
 ## Sūkta 95 (Maṇḍala 10)
 
 Introduction.

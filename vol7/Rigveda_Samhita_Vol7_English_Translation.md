@@ -120,6 +120,228 @@ To publish in simple Kannada language, with explanation, this Ṛgveda Saṃhit�
 
 *(Printer's ornament.)* Colophon at the foot: "K. Venkatasubbaiah, Printer, Sri Vinayak Printing Works, Mysore."
 
+## Table of Contents
+
+### The sixth adhyāya in the first aṣṭaka
+
+### Sūktas 81–94 of the first maṇḍala
+
+**81 — The eighty-first sūkta, beginning ⟦ಇಂದ್ರೋ ಮದಾಯ⟧—** — p. 1
+
+The application (viniyoga) of the sūkta — p. 1
+
+The ṛṣi, deity and metre of the sūkta — p. 2
+
+The earlier story of Gotama, son of Rahūgaṇa — p. 11
+
+Explanation of the meaning of the word ⟦ಮರ್ತಭೋಜನಂ⟧, etc. — p. 22
+
+**82 — The eighty-second sūkta, beginning ⟦ಉಪೋ ಷು⟧—** — p. 33
+
+The application (viniyoga) of the sūkta — p. 33
+
+The ṛṣi, deity and metre — p. 34
+
+Explanation of the word ⟦ಹಾರಿಯೋಜನ⟧, etc. — p. 47
+
+**83 — The eighty-third sūkta, beginning ⟦ಅಶ್ವಾವತಿ⟧—** — p. 55
+
+The application (viniyoga) of the sūkta — p. 55
+
+The ṛṣi, deity and metre — p. 56
+
+Explanation of the meaning of the word ⟦ಹವಿರ್ಧಾನ⟧, explanation of the meaning of the word ⟦ಛದಿ⟧, etc. — p. 68
+
+Explanation of the meaning of the word ⟦ಗ್ರಾವ⟧, etc. — p. 79
+
+**84 — The eighty-fourth sūkta, beginning ⟦ಅಸಾವಿ ಸೋಮ⟧—** — p. 81
+
+The application (viniyoga) of the sūkta — p. 81
+
+The ṛṣi, deity and metre — p. 82
+
+The special application (viniyoga) of the ṛk beginning ⟦ಯ ಏಕ ಇದ್ದಿದೆಯತೇ⟧ — p. 98
+
+The account of the sage Dadhīca — p. 115
+
+The earlier story of the sage Dadhīca — p. 118
+
+Discussion of the lake called ⟦ಶರ್ಯಣಾವತ್⟧ — p. 119
+
+Explanation of the meaning of the word ⟦ಅಪೀಚ್ಯಂ⟧ — p. 122
+
+The special application (viniyoga) of the ṛk beginning ⟦ಕೋ ಅದ್ಯ ಯುಂಕ್ತೇ⟧ — p. 127
+
+**85 — The eighty-fifth sūkta, beginning ⟦ಪ್ರ ಯೇ ಶುಂಭಂತೇ⟧—** — p. 143
+
+The application (viniyoga) of the sūkta — p. 143
+
+The ṛṣi, deity and metre — p. 144
+
+The account of the Marut deities — p. 146
+
+Explanation and rendering of the word ⟦ಪೃಶ್ನಿಮಾತರಃ⟧ — p. 152
+
+On the spotted deer called ⟦ಪೃಷತೀ⟧, the mounts of the Marut deities — p. 161
+
+The special application (viniyoga) of the ṛk beginning ⟦ಆ ವೋ ವಹಂತು⟧ — p. 168
+
+How the Marut deities came with Viṣṇu and helped Indra in battle — p. 172
+
+How the sage Gotama prayed to the Marut deities for water to drink, etc. — p. 183
+
+**86 — The eighty-sixth sūkta, beginning ⟦ಮರುತೋ ಯಸ್ಯ⟧—** — p. 192
+
+The application (viniyoga) of the sūkta — p. 192
+
+The ṛṣi, deity and metre — p. 193
+
+Discussion of taking the word ⟦ಶರಚ್ಛಬ್ದ⟧ in the sense of 'year' — p. 205
+
+**87 — The eighty-seventh sūkta, beginning ⟦ಪ್ರತ್ಯಕ್ಷಸಃ⟧—** — p. 215
+
+The application (viniyoga) of the sūkta — p. 215
+
+The ṛṣi, deity and metre — p. 216
+
+Explanation of the meaning of the word ⟦ಖಾದಿ⟧ — p. 239
+
+**88 — The eighty-eighth sūkta, beginning ⟦ಆ ವಿದ್ಯುದಿತ್⟧—** — p. 241
+
+The application (viniyoga) of the sūkta — p. 241
+
+The ṛṣi, deity and metre — p. 242
+
+Discussion of the derivation of the form ⟦ಮರುಚ್ಛಬ್ದ⟧, etc. — p. 245
+
+Explanation of the meaning of the word ⟦ವರಾಹೂನ್⟧ — p. 260
+
+**89 — The eighty-ninth sūkta, beginning ⟦ಆ ನೋ ಭದ್ರಾ⟧—** — p. 264
+
+The application (viniyoga) of the sūkta— — p. 264
+
+The ṛṣi, deity and metre — p. 265
+
+Matters concerning Mitrāvaruṇa — p. 275
+
+Discussion of Dakṣa, Aryaman, Soma, the Aśvin deities and Sarasvatī — p. 277
+
+The account of Tārkṣya — p. 286
+
+Explanation of the meaning of the word ⟦ಅಗ್ನಿಜಿಹ್ವ⟧, etc. — p. 290
+
+The special application (viniyoga) of the ṛk beginning ⟦ಭಂದ್ರಂ ಕರ್ಣೇಭಿಃ⟧ — p. 293
+
+Explanation and rendering of the word ⟦ಪಂಚಜನಾಃ⟧ — p. 300
+
+**90 — The ninetieth sūkta, beginning ⟦ಋಜುನೀತಿ⟧—** — p. 303
+
+The application (viniyoga) of the sūkta — p. 303
+
+The ṛṣi, deity and metre — p. 303
+
+The special application (viniyoga) of the ṛk beginning ⟦ಉತ ನೋ ಧಿಯಃ⟧ — p. 313
+
+Explanation of the meaning of the word ⟦ಗೋಅಗ್ರಾಃ⟧ — p. 314
+
+Explanation of the meaning of the word ⟦ನವಸ್ಪತಿ⟧ — p. 321
+
+Description of Viṣṇu's striding of the steps, etc. — p. 323
+
+**91 — The ninety-first sūkta, beginning ⟦ತ್ವಂ ಸೋಮ⟧—** — p. 325
+
+The application (viniyoga) of the sūkta — p. 325
+
+The ṛṣi, deity and metre — p. 326
+
+The order of division of the mantras addressed to Soma, etc. — p. 328
+
+The special application (viniyoga) of the ṛk beginning ⟦ತ್ವಂ ಸೋಮಕ್ರತುಭಿಃ⟧ — p. 332
+
+Explanation of the meaning of the word ⟦ನೃಚಕ್ಷಃ⟧ — p. 333
+
+The special application (viniyoga) of the ṛk beginning ⟦ಯಾತೇ ಧಾಮಾನಿ⟧ — p. 340
+
+Special application (viniyoga) of the ṛk beginning ⟦ತ್ವಂ ಸೋಮಾಸಿ⟧ — p. 345
+
+Special application of the ṛk beginning ⟦ತ್ವಂ ಚ ಸೋಮ⟧ — p. 348
+
+Special application of the ṛk beginning ⟦ತ್ವಂ ಸೋಮ ಮಹೇ⟧ — p. 351
+
+Special application of the ṛk beginning ⟦ತ್ವಂ ನಃ ಸೋಮ⟧ — p. 354
+
+Special application of the ṛk beginning ⟦ಸೋಮ ಯಾಜ್ಞೇ⟧ — p. 356
+
+Explanation of the word ⟦ಮಯೋಭುವಃ⟧ — p. 357
+
+Special application of the ṛk beginning ⟦ಸೋಮ ಗೀರ್ಭಿಃ⟧ — p. 361
+
+Special application of the ṛk beginning ⟦ಗಯಸ್ಥಾನಃ⟧ — p. 364
+
+Explanation of the word ⟦ಗಯಸ್ಥಾನ⟧ — p. 364
+
+Special application of the ṛk beginning ⟦ಆ ಪ್ಯಾಯಸ್ವ⟧ — p. 375
+
+Special application of the ṛk beginning ⟦ಸಂ ತೇ ಪಯಾಂಸಿ⟧ — p. 381
+
+Special application of the ṛk beginning ⟦ಯಾ ತೇ ಧಾಮಾನಿ⟧ — p. 384
+
+Explanation of the meaning of the word ⟦ಪರಿಭೂಃ⟧ — p. 384
+
+Special application of the ṛk beginning ⟦ಸೋಮೋ ಧೇನುಂ⟧ — p. 388
+
+Special application of the ṛk beginning ⟦ಅಷಾಳ್ಹಂ ಯುತ್ತು⟧ — p. 391
+
+Translation of the meaning of the word ⟦ಓಷಧೀಃ⟧ — p. 395
+
+**92 — The ninety-second sūkta, beginning ⟦ಏತಾ ಉ ತ್ಯಾ⟧** — p. 402
+
+Application of the sūkta — p. 402
+
+The ṛṣi, deity and metre — p. 403
+
+Special application of the ṛk beginning ⟦ಪ್ರತ್ಯರ್ಚಿ⟧ — p. 419
+
+Explanation of the meaning of the word ⟦ಸ್ವರು⟧ — p. 420
+
+Special explanation of the ṛk beginning ⟦ಪುನಃಪುನರ್ಜಾಯಮಾನಾ⟧, etc. — p. 440
+
+Special application of the ṛk beginning ⟦ಉಷಸ್ತಚ್ಚಿತ್ರಂ⟧ — p. 455
+
+Special application of the ṛk beginning ⟦ಅಶ್ವಿನಾವರ್ತಿ⟧, etc. — p. 462
+
+**93 — The ninety-third sūkta, beginning ⟦ಅಗ್ನೋಷೋಮೌ⟧** — p. 469
+
+Application of the sūkta — p. 469
+
+The ṛṣi, deity and metre — p. 470
+
+Special application of the ṛk beginning ⟦ಅಗ್ನೋಷೋಮಾ ಯೋ⟧ — p. 474
+
+Account of the Paṇis — p. 481
+
+Special application of the ṛk beginning ⟦ಯುವಮೇತಾನಿ⟧ — p. 486
+
+Special application of the ṛk beginning ⟦ಆನ್ಯಂ ದಿವೋ⟧ — p. 488
+
+Account of the Śyena bird bringing Soma from heaven, etc. — p. 491
+
+Special application of the ṛk beginning ⟦ಅಗ್ನೋಷೋಮಾ ಸವೇದಸಾ⟧ — p. 500
+
+**94 — The ninety-fourth sūkta, beginning ⟦ಇಮಂ ಸ್ತೋಮಂ⟧** — p. 509
+
+Application of the sūkta — p. 509
+
+The ṛṣi, deity and metre — p. 510
+
+Explanation of the meaning of the word ⟦ಜಾತವೇದಃ⟧, etc. — p. 512
+
+Derivation of the form and explanation of the meaning of the word ⟦ಆದಿತ್ಯ⟧, etc. — p. 520
+
+Account of how the ṛṣi Kutsa pacified Mitra and Varuṇa — p. 551
+
+Discussion of the view that Agni is the friend of the gods — p. 554
+
 ---
 
 

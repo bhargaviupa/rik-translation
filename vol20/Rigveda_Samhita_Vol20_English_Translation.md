@@ -480,6 +480,314 @@ Roth and Westergaard have set out the historical development of this idea, showi
 
 The introduction ends.
 
+## Table of Contents
+
+### The Fourth Adhyāya of the Fourth Aṣṭaka.
+
+### The sūktas of the Fifth Maṇḍala.
+
+### The Fifth Maṇḍala.
+
+**63 — The sixty-third sūkta, beginning ⟦ಋತಸ್ಯ ಗೋಪಾವಧಿ⟧** — p. 1
+
+Introduction: an acquaintance with the deities Mitra and Varuṇa. — p. 1
+
+The excellent qualities of Mitra and Varuṇa. — p. 3
+
+The individual special qualities and deeds of Varuṇa. — p. 5
+
+Description of the individual nature of Mitra. — p. 12
+
+The relation of the principle of water to Varuṇa. — p. 14
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 16
+
+**64 — The sixty-fourth sūkta, beginning ⟦ವರುಣಂ ವೋ ರಿಶಾದಸಂ⟧** — p. 26
+
+The application (viniyoga) of the sūkta, the seer, deity and metres, the word-for-word meaning, etc. — p. 26
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಯಶ್ಚಿಕೇತ⟧** — p. 35
+
+**66 — The sixty-sixth sūkta, beginning ⟦ಆ ಚಿಕಿತಾನ⟧** — p. 42
+
+**67 — The sixty-seventh sūkta, beginning ⟦ಬಳಿತ್ಥಾ ದೇವ⟧** — p. 49
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಪ್ರ ವೋ ಮಿತ್ರಾಯ⟧** — p. 55
+
+**69 — The sixty-ninth sūkta, beginning ⟦ತ್ರಿ ರೋಚನಾ⟧** — p. 61
+
+**70 — The seventieth sūkta, beginning ⟦ಪುರೂರುಣಾ⟧** — p. 67
+
+**71 — The seventy-first sūkta, beginning ⟦ಆ ನೋ ಗಂತಂ⟧** — p. 71
+
+**72 — The seventy-second sūkta, beginning ⟦ಆ ಮಿತ್ರೇ ವರುಣೇ⟧** — p. 74
+
+**73 — The seventy-third sūkta, beginning ⟦ಯದದ್ಯ ಸ್ಥಃ⟧** — p. 78
+
+Introduction: a brief account of the Aśvin deities. — p. 78
+
+The application (viniyoga) of the sūkta, etc. — p. 79
+
+**74 — The seventy-fourth sūkta, beginning ⟦ಕೊಷ್ಠೋ ದೇವೌ⟧** — p. 91
+
+**75 — The seventy-fifth sūkta, beginning ⟦ಪ್ರತಿ ಪ್ರಿಯತಮಂ⟧** — p. 103
+
+The distinctive features of the chariot of the Aśvin deities. — p. 104
+
+Explanation of the words ⟦ತ್ರಿಚಕ್ರ⟧, ⟦ತ್ರಿಬರ್ಹಿಃ⟧, ⟦ತ್ರಿಷಧಸ್ಥ⟧, ⟦ತ್ರಿವಂಧುರ⟧, ⟦ತ್ರಿವಿಕ್ರಮ⟧, ⟦ತ್ರಿಧಾತುನಾ⟧ and the like, used in relation to the Aśvin deities. — p. 107
+
+The ancient legend told by Skandasvāmin and by Sāyaṇa concerning the Madhu-vidyā. — p. 109
+
+The account of the seer Dadhīci, etc. — p. 110
+
+How the Aśvin deities made the aged seer Cyavana a youth, and the ancient legend told on this subject in the Śatapatha-brāhmaṇa. — p. 117
+
+**76 — The seventy-sixth sūkta, beginning ⟦ಆ ಭಾತ್ಯಗ್ನಿಃ⟧** — p. 124
+
+**77 — The seventy-seventh sūkta, beginning ⟦ಪ್ರಾತರ್ಯಾವಾಣಾ⟧** — p. 131
+
+**78 — The seventy-eighth sūkta, beginning ⟦ಅಶ್ವಿನಾವೇಹ ಗಚ್ಛತಂ⟧** — p. 137
+
+Explanation of the animal species ⟦ಗೌರ⟧ and ⟦ಗವಯ⟧. — p. 140
+
+How the Aśvin deities saw the seer Atri being burnt in the fire and saved him. — p. 143
+
+The account of Saptavadhri: how his kinsmen shut this seer up in a box, etc. — p. 145
+
+The Ṛks known as the Garbhasrāviṇī Upaniṣad: the order of mantras to be recited when an unborn child is not delivered in due time, etc. — p. 149
+
+**79 — The seventy-ninth sūkta, beginning ⟦ಮಹೇ ನೋ ಅದ್ಯ⟧** — p. 151
+
+Introduction: a brief account of the deity Uṣas. — p. 151
+
+Explanation of the words (epithets) praising the qualities of the deity Uṣas, etc. — p. 152
+
+Yāska's etymology of the Ṛk beginning ⟦ಇದಂ ಶ್ರೇಷ್ಠಂ⟧. — p. 153
+
+How the Aśvin deities protected Karkandhu and Vayya; that the seer of this sūkta, Satyaśravas, is the son of the seer Vayya. — p. 156
+
+**80 — The eightieth sūkta, beginning ⟦ದ್ಯುತದ್ಯಾಮಾನಂ⟧** — p. 168
+
+**81 — The eighty-first sūkta, beginning ⟦ಯುಂಜತೇ ಮನಃ⟧** — p. 175
+
+Introduction: a brief account of the deity Savitṛ. — p. 175
+
+The three intermediate divisions of the heavenly world, the atmosphere and the earthly worlds. — p. 187
+
+**82 — The eighty-second sūkta, beginning ⟦ತತ್ಸವಿತುರ್ವೃಣೀಮಹೇ⟧** — p. 188
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಆ ವಿಶ್ವದೇವಂ ಸತ್ಪತಿಂ⟧. — p. 196
+
+**83 — The eighty-third sūkta, beginning ⟦ಅಚ್ಛಾ ವದ ತವಸಂ⟧** — p. 199
+
+A brief account of the deity Parjanya. — p. 199
+
+Explanation of Yāska's etymology of the Ṛk beginning ⟦ಆ ವೃಕ್ಷಾನ್ ಹಂತಿ⟧. — p. 206
+
+**84 — The eighty-fourth sūkta, beginning ⟦ಬಳಿತ್ಥಾ ಪರ್ವತಾನಾಂ⟧** — p. 217
+
+The two kinds of form of the Earth. — p. 219
+
+Explanation of the meaning of the supplementary (pariśiṣṭa) mantra ⟦ವರ್ಷಂತು ತೇ ವಿಭಾವರಿ⟧, to be recited at the end of this sūkta. — p. 222
+
+**85 — The eighty-fifth sūkta, beginning ⟦ಪ್ರ ಸಮ್ರಾಜೇ⟧** — p. 222
+
+Introduction: a brief account of the deity Varuṇa. — p. 222
+
+**86 — The eighty-sixth sūkta, beginning ⟦ಇಂದ್ರಾಗ್ನೀ ಯಂ⟧** — p. 241
+
+**87 — The eighty-seventh sūkta, beginning ⟦ಪ್ರ ವೋ ಮಹೇ⟧** — p. 249
+
+The supplementary (pariśiṣṭa) mantras to be recited at the end of this maṇḍala, and the nature of the supplementary mantras, etc. — p. 263
+
+The ninth supplementary sūkta, beginning ⟦ಆ ತೇ ಗರ್ಭೋ ಯೋನಿಮೈತು⟧ (5 Ṛks), with explanation. — p. 264
+
+The tenth supplementary sūkta, beginning ⟦ಅಗ್ನಿರೈತು⟧ and ⟦ಪ್ರಥಮೋ ದೇವತಾನಾಂ⟧ (2 Ṛks), with explanation. — p. 265
+
+The supplementary sūkta beginning ⟦ಹಿರಣ್ಯವರ್ಣಾಂ⟧, the Śrī-sūkta (15 Ṛks with some verses): for each Ṛk of this sūkta the seer, deity and metres, the nyāsa of the limbs and of the hands, meditation and other methods of recitation, the accented mantra, the two commentaries of Vidyāraṇya and Pṛthvīdharācārya, word-for-word meanings and general meanings, the method of recitation of each mantra, and the special matters stated in other works on the praise of its fruit: a full explanation. — p. 267
+
+Some verses recited at the end of the maṇḍala. — p. 337
+
+### The Fifth Maṇḍala is ended.
+
+### The Sixth Maṇḍala.
+
+Introduction to the Sixth Maṇḍala: the seers who saw the sūktas of the Sixth Maṇḍala. — p. 339
+
+An account of the seer Bharadvāja, the seer of the maṇḍala. — p. 340
+
+**1 — The first sūkta, beginning ⟦ತ್ವಂ ಹ್ಯಗ್ನೇ ಪ್ರಥಮಃ⟧** — p. 361
+
+Explanation of the meaning of the word ⟦ಸೀಂ⟧, etc. — p. 362
+
+Account and explanation of the deities ⟦ಮನೋತಾ⟧, etc. — p. 362
+
+Etymology of the word ⟦ವ್ಯಂತಃ⟧. — p. 368
+
+### The Fourth Adhyāya of the Fourth Aṣṭaka is ended.
+
+### The Fifth Adhyāya.
+
+### The sūktas of the Sixth Maṇḍala.
+
+**2 — The second sūkta, beginning ⟦ತ್ವಂ ಹಿ ಕ್ಷೈತವತ್⟧** — p. 381
+
+**3 — The third sūkta, beginning ⟦ಅಗ್ನೇ ಸಕ್ಷೇಪತ್⟧** — p. 397
+
+**4 — The fourth sūkta, beginning ⟦ಯಥಾ ಹೋತರ್ಮನುಷಃ⟧** — p. 408
+
+**5 — The fifth sūkta, beginning ⟦ಹುವೇ ವಃ ಸೂನುಂ⟧** — p. 419
+
+Explanation of the words ⟦ಸಹಸಃ ಸೂನುಂ⟧. — p. 421
+
+The application of the words ⟦ಯುವಾನಂ ಯವಿಷ್ಠಂ⟧ to Agni. — p. 421
+
+**6 — The sixth sūkta, beginning ⟦ಪ್ರ ನವ್ಯಸಾ ಸಹಸಃ⟧** — p. 430
+
+**7 — The seventh sūkta, beginning ⟦ಮೂರ್ಧಾನಂ ದಿವಃ⟧** — p. 439
+
+Introduction to the sūkta: an acquaintance with Vaiśvānara Agni. — p. 440
+
+Who is Vaiśvānara Agni? Is he a deity of the middle region? — p. 440
+
+The view of the ancient sacrificial authorities that Vaiśvānara is the Sun (objections and answers on this subject). — p. 442
+
+The view of the teacher Śākapūṇi that Vaiśvānara is the earthly Agni and not the Sun: objections and answers on this subject. — p. 444
+
+**8 — The eighth sūkta, beginning ⟦ಪೃಕ್ಷಸ್ಯ ವೃಷ್ಣಃ⟧** — p. 466
+
+**9 — The ninth sūkta, beginning ⟦ಅಹಶ್ಚ ಕೃಷ್ಣಮಹಃ⟧** — p. 476
+
+The sacrificial explanation of the meaning of the Ṛk beginning ⟦ನಾಹಂ ತಂತು⟧. — p. 480
+
+The spiritual explanation of the meaning of the same Ṛk. — p. 481
+
+**10 — The tenth sūkta, beginning ⟦ಪುರೋ ವೋ ಮಂದ್ರಂ⟧** — p. 489
+
+**11 — The eleventh sūkta, beginning ⟦ಯಜಸ್ವ ಹೋತರಿಷಿತಃ⟧** — p. 498
+
+**12 — The twelfth sūkta, beginning ⟦ಮಧ್ಯೇ ಹೋತಾ ದುರೋಣೇ⟧** — p. 507
+
+**13 — The thirteenth sūkta, beginning ⟦ತದ್ವಿಶ್ವಾ ಸುಭಗ ಸೌಭಗಾನಿ⟧** — p. 515
+
+**14 — The fourteenth sūkta, beginning ⟦ಅಗ್ನಾ ಯೋ ಮರ್ತ್ಯಃ⟧** — p. 523
+
+**15 — The fifteenth sūkta, beginning ⟦ಇಮಾಮೂ ಷು ವೋ ಅತಿಥಿಂ⟧** — p. 530
+
+Explanation of the meaning of the word ⟦ಅತಿಥಿ⟧, etc. — p. 533
+
+Explanation of the meaning of the words ⟦ಭೃಗವಃ⟧ and ⟦ವೀತಹವ್ಯ⟧, etc. — p. 535
+
+The explanation of the Ṛk beginning ⟦ಅಗ್ನೇ ವಿಶ್ವೇಭಿಃ⟧ as given in the Aitareya-brāhmaṇa in the Agni-praṇayana rite, etc. — p. 557
+
+**16 — The sixteenth sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ಯಜ್ಞಾನಾಂ⟧** — p. 562
+
+Explanation of the seven Saṃsthās of the Soma sacrifice. — p. 564
+
+The subject of the king Bharata: description of his coronation, as in the Aitareya-brāhmaṇa. — p. 568
+
+The subject of Divodāsa. — p. 570
+
+The reason why Agni got the name Aṅgiras, etc. — p. 577
+
+How the seer Ātharvaṇa churned Agni out of the lotus (puṣkara), etc. — p. 580
+
+The account of the seer Dadhyañc or Dadhīci. — p. 597
+
+Explanation of the meaning of the word ⟦ಬ್ರಹ್ಮಣಸ್ಪತೇ⟧, etc. — p. 615
+
+How Rudra destroyed the Tripura (three cities), as in the Aitareya-brāhmaṇa and the Taittirīya-saṃhitā. — p. 625
+
+Explanation of the sacrificial rite called Agni-mathana (churning of fire), as told in the Aitareya-brāhmaṇa. — p. 628
+
+### The Fifth Adhyāya of the Fourth Aṣṭaka is ended.
+
+### The Sixth Adhyāya.
+
+### The sūktas of the Sixth Maṇḍala.
+
+Introduction to the Sixth Adhyāya. — p. 647
+
+Etymology of the word ⟦ಇಂದ್ರ⟧, according to the explanation of Yāska. — p. 648
+
+**17 — The seventeenth sūkta, beginning ⟦ಪಿಬಾ ಸೋಮಮಭಿ⟧** — p. 650
+
+Description of Indra's thunderbolt weapon. — p. 666
+
+How Indra ate the flesh of animals. — p. 667
+
+**18 — The eighteenth sūkta, beginning ⟦ತಮು ಷ್ಟುಹಿ ಯಃ⟧** — p. 673
+
+How the Asura Vala carried off the cows of the gods and hid them: the subject of the Paṇis, etc. — p. 680
+
+The subject of the Asura Śuṣṇa. — p. 686
+
+Śambara. — p. 687
+
+Pipru. — p. 687
+
+Dhuni and Cumuri. — p. 687
+
+The subject of Kutsa and Atithigva. — p. 694
+
+**19 — The nineteenth sūkta, beginning ⟦ಮಹಾ ಇಂದ್ರೋ ನೃವತ್⟧** — p. 699
+
+Etymology of the word ⟦ಅಮಿನಃ⟧. — p. 701
+
+Etymology, explanation of the meaning, etc., of the word ⟦ದ್ವಿಬರ್ಹಾಃ⟧. — p. 701
+
+The reason why Indra got the name Mahān Indra; on this subject the legend in the Aitareya-brāhmaṇa; the reason why Prajāpati got the name Ka, etc. — p. 702
+
+Etymology, explanation of the meaning, etc., of the word ⟦ಈಕ್ಷೇ⟧. — p. 714
+
+**20 — The twentieth sūkta, beginning ⟦ದ್ಯೌರ್ನ ಯ ಇಂದ್ರ⟧** — p. 718
+
+Explanation of the meaning of the word ⟦ಋಜೀಷಿನ್⟧. — p. 721
+
+How Indra slew the Asura Śuṣṇa to help Kutsa. — p. 724
+
+The subject of Ṛjiśvan. — p. 728
+
+How Indra defeated the Asuras Vetasu, Tugra, Daśoṇi, Tūtuji and Ibha, etc. — p. 730
+
+The subject of Turvaśa and Yadu. — p. 735
+
+The subject of Dabhīti. — p. 738
+
+**21 — The twenty-first sūkta, beginning ⟦ಇಮಾ ಉ ತ್ವಾ⟧** — p. 739
+
+Yāska's etymology of the word ⟦ವಯುನ⟧. — p. 743
+
+**22 — The twenty-second sūkta, beginning ⟦ಯ ಏಕ ಇತ್⟧** — p. 755
+
+Etymology of the word ⟦ನಕ್ಷದ್ದಾಭಂ⟧. — p. 758
+
+Etymology and explanation of the meaning of the word ⟦ಅಸ್ಕೃಧೋಯುಃ⟧. — p. 760
+
+**23 — The twenty-third sūkta, beginning ⟦ಸುತ ಇತ್ತ್ವಂ ನಿಮಿಶ್ಲಃ⟧** — p. 770
+
+**24 — The twenty-fourth sūkta, beginning ⟦ವೃಷಾ ಮದ ಇಂದ್ರೇ⟧** — p. 784
+
+Yāska's etymology and explanation of the meaning, etc., of the sentence ⟦ವೃಕ್ಷಸ್ಯ ನು ತೇ ಪುರುಹೂತ ವಯಾಃ⟧. — p. 788
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಯಾ ತ ಊತಿರವಮಾ⟧** — p. 797
+
+**26 — The twenty-sixth sūkta, beginning ⟦ಶ್ರುಧೀ ನ ಇಂದ್ರ⟧** — p. 810
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಕಿಮಸ್ಯ ಮದೇ⟧** — p. 821
+
+The subject of the king Sṛñjaya. — p. 831
+
+**28 — The twenty-eighth sūkta, beginning ⟦ಆ ಗಾವೋ ಅಗ್ಮನ್⟧** — p. 832
+
+Introduction to the sūkta. — p. 832
+
+The special application (viniyoga) of the Ṛks ⟦ನ ತಾ ನಶಂತಿ⟧ and ⟦ನ ತಾ ಅರ್ವಾ⟧. — p. 838
+
+### The index of subjects is ended.
+
+---
+
 ## Sūkta 63 (Maṇḍala 5)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)

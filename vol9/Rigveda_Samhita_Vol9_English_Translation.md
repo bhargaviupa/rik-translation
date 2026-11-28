@@ -154,172 +154,6 @@ It is not an easy task to publish the Ṛgveda Saṃhitā — most ancient, most
 
 ---
 
-## Viṣayānukramaṇike (Table of Contents) — printed pp. vii–?
-
-*Śrīḥ* — "Viṣayānukramaṇike. The Eighth Adhyāya of the First Aṣṭaka; Sūktas 113–121 of the First Maṇḍala." Column heading: *Puṭasaṃkhye* (page number). The page numbers below are those printed in the table.
-
-### Printed p. vii  (PDF 14; number not visible in the crop)
-
-**Sūkta 113** — *idaṃ śreṣṭhaṃ* — the 113th Sūkta
-- Application (viniyoga) of the Sūkta, and Ṛṣi, deity, metres — 2
-- Discussion of the origin of dawn-time, etc. — 3
-- Discussion of the sameness and likeness of Night and Uṣas — 13
-- The different kinds of Night and Uṣas — 20
-- Meaning of the word *visadṛśā* — 34
-- Meaning, with translation, of the words *parāyatīnām*, *āyatīnām* etc. — 42
-- The pervasion of Uṣas's time over past, future and present — 54
-- Explanation of the words *sumnāvarī sūnṛtā* etc. — 59
-- The mutual relation of the present and past dawns of Uṣas — 73
-- Meaning of the word *āsu* etc. — 77
-- The word *asme* — its use in all seven cases, with examples — 82
-- Meaning, with translation, of *adhītīr anīkam* [reading of the printed words as in the source; doubtful] — 92
-
-**Sūkta 114** — *imā rudrāya* — the 114th Sūkta
-- Application of the Sūkta — 97
-- Ṛṣi, deity, metres — 98
-- Explanation of the word *rudra*, etc. — 101
-- Meaning of the word *kṣayadvīra* — 101
-- The matter of Manu (*manuvisa* [?]) — 107
-- Discussion of the word *varāha* — 120
-- The name *varāha* for Aṅgirases — 121
-
-### Printed p. viii  (PDF 15)
-
-- Rudra as father of the Marut deities — 126
-- Meaning, with translation, of the word *āyuḥ* — 134
-- Discussion of the word *dvibarha* [?] — 143
-
-**Sūkta 115** — *citraṃ devānām* — the 115th Sūkta
-- Application — 149; Ṛṣi, deity, metres — 150
-- Sūrya as the self of the moving and unmoving world — 153
-- Meaning of the word *yuga* — 157
-- Greatness of Sūrya's horses — 161
-- Greatness of the rising and setting of Sūrya — 165
-
-**Sūkta 116** — *nāsatyābhyāṃ* — the 116th Sūkta
-- Application — 177; Ṛṣi, deity, metres — 178
-- Account of the birth of the ṛṣi *kakṣīvān* [as printed "kṣīvān"?] etc. — 180
-- The royal sage Vimada — 181
-- Meaning of the word *barhiḥ* etc. — 182
-- How the Aśvins' vehicle, the ass, won in the contest of the gods — 187
-- The various vehicles of Indra and the other gods — 188
-- The self-choice (*svayaṃvara*) of Sūryā, daughter of Sūrya — 189
-- The king Tugra — 194 is for Bhujyu: "Bhujyu, Tugra's son, rescued by the Aśvins in mid-ocean" — 194 (Tugra himself — 193)
-- Derivation of the word *samudra* etc. — 201
-- How the Aśvins gave the white horse to king Pedu — 209
-- *Pajra*, the name for Aṅgirases — 215
-- Derivation of the word *kakṣīvān* — 215
-- How the Aśvins made the fragrance of their horse (*gorasa*?) bring forth wine [?] — 216
-- Meaning, with translation, of the word *purandhi* — 216
-
-### Printed p. ix  (PDF 16)
-
-- How the Aśvins rescued the ṛṣi Atri, whom the asuras had thrown into a hot fire-chamber (*tuṣāgni*) to burn, by cooling that fire with cold water — 222
-- Meaning of the word *svasti* — 225
-- How the ṛṣi Gotama, tormented by thirst, prayed to the Aśvins for water and they brought a well from a distant place to him and quenched his thirst — 230
-- How the ṛṣi Cyavana, troubled by old age, was given youth by the Aśvins — 233
-- How the ṛṣi Vandana, who had fallen in a well in the middle of a lonely forest, was lifted out of the well and saved — 239
-- Story of the ṛṣi Dadhīca; how Dadhīca taught the Aśvins the Madhu-vidyā — 245
-- The legend told in this connection by Skandasvāmin — 247
-- How Dadhīca got a horse's head — 247
-- Prof. Wilson's opinion in this matter ("Wilson" in English) — 248
-- How a son named Hiraṇyahasta was granted to the woman Vadhrimatī — 252
-- How the Aśvins rescued a quail-like bird (*gubbacci*) from the wolf's mouth — 255
-- Meaning of the word *vṛka* — 257
-- How the Aśvins mended the leg of Viśpalā, woman of the royal house of Śela, priest Agastya (*agastyapurohita*) [as printed], which had been cut off in battle — 262
-- How the Aśvins' vehicle the ass, in the form of a wolf, ... the story of *ṛjrāśva*, whose father, angered because he had given a hundred sheep to a she-wolf (as food), made Ṛjrāśva blind, and the Aśvins restored his sight — 266
-- How the Aśvins' chariot won in the gods' contest — 271
-- The story of Divodāsa — 276
-
-### Printed p. x  (PDF 17; number not visible)
-
-- How the Aśvins favoured Jāhnavī, the wife of the great sage Jahnu — 280
-- The king Jāhuṣa [?] — 284
-- How the Aśvins protected the king Pṛthuśravas and Vaśa — 289
-- How the ṛṣi Śara, tormented by thirst, fallen in a deep well on the path, unable to drink the water in the well, praised the Aśvins, who made the water of the well rise up and quenched Śara's thirst — 293
-- How the ṛṣi Śayu made a barren cow give milk, as if she had calved — 294
-- How, when Viśvaka's son Viṣṇāpū was lost, the Aśvins sought him and brought him to his father — 298
-- How the Aśvins lifted out of a well and saved the ṛṣi Rebha, who for ten days had been thrown by the asuras into a well and suffered — 302
-
-**Sūkta 117** — *madhvaḥ somasya* — the 117th Sūkta [number as printed ೧೧೭: read as 117]
-- Application — 308; Ṛṣi, deity, metres — 309
-- Among the gods of the sky-region the Aśvins hold the first place — 315
-- Meaning of the word *vasātī* etc. — 316
-- Meaning of the word *pañcajana* — 321
-- How the Aśvins lifted the ṛṣi Rebha out of the water and saved him — 324
-- How the ṛṣi Vandana was lifted out of the well — 329
-- How, having made Viṣṇāpū a (hunter's) prey (*kareteṃdu* [?]), he was given back to his father Viśvaka; and how Ghoṣā was brought a husband — 337
-- How the ṛṣi Śyāvana (Śyāva) [as printed "ಶ್ಯಾವನ"] was cured of leprosy and saved; how the blind ṛṣi Kaṇva, son of Nṛṣada, was given eyes — 341
-
----
-
-### Printed p. xi  (PDF 18)  [Sūkta 117 continues]
-
-- How the best white horse was given to king Pedu — 346
-- How the Aśvins mended the leg of Viśpalā, the woman of king Śela (Agastya's household priest [as printed: "agastyapurohita Śela"]), cut off in battle; and the story of the birth of the ṛṣis Agastya and Vasiṣṭha — 355
-- How Rebha was lifted out of the well and saved — 360
-- How the aged ṛṣi Cyavana was made young again; the matter of Sūryā mounting the Aśvins' chariot — 365
-- How Bhujyu, son of Tugra, was saved from the sea (*kareteṃda* [?] "taken ashore") — 369
-- How the Aśvins freed the bird *vartikā* from the wolf's mouth — 377
-- How they slew the asura *viśvāñca* [?] — 378
-- How the blind ṛṣi Ṛjrāśva was given sight — 382
-- Meaning, with translation, of the word *sīm* etc. — 389
-- How the ṛṣi Śayu's barren cow was made to give milk — 393
-- How Vimada's wife, carried off by an asura, was rescued and brought back — 394
-- How the ṛṣi Dadhīca taught the Aśvins the Madhu-vidyā — 401
-- How the woman Vadhrimatī was favoured with a son named Hiraṇyahasta — 408
-
-**Sūkta 118** — *ā vāṃ rathaḥ* — the 118th Sūkta
-- Sūkta application, and Ṛṣi, deity, metres — 415
-- Description of the Aśvins' chariot, etc. — 417
-- How the Aśvins saved Nandana [as printed; cf. "Vandana"], Rebha, Bhujyu, Cyavana and others — 433
-- How the blind ṛṣi Kaṇva was given sight — 436
-- The many bold deeds of the Aśvins: making the ṛṣi Śayu's cow give milk, freeing the bird Vartikā from the wolf's mouth, and fitting another leg in place of that of Viśpalā, which had been cut off in battle — 440
-- How the white horse was given to king Pedu — 443
-
-### Printed p. xii  (PDF 19)
-
-**Sūkta 119** — *ā vāṃ rathaṃ purumāyaṃ* — the 119th Sūkta
-- Application, Ṛṣi, deity, metres — 452
-- Greatness of the Aśvins' chariot, etc. — 455
-- How Bhujyu and Divodāsa were saved — 467
-- How Sūryā, of her own accord, mounted the Aśvins' chariot — 471
-- How the ṛṣi Rebha was lifted out of the well and saved — 475
-- How the old body of the ṛṣi Nandana [as printed] was made to enjoy (*bhogālāḍisi*) and he was made youthful — how the ṛṣi Vāmadeva was made to be born from his mother's womb — 479
-- How Bhujyu, sinking in mid-ocean, was saved — 484
-- How the Aśvins made honey come to the bees — 488
-- How the ṛṣi Kakṣīvān became chief among thirty-three eminent (*śreṣṭha*) descendants of the Aṅgirases — 489
-- How a divine horse was given to king Pedu — 493
-
-**Sūkta 120** — *kā rādhad dhotrā* — the 120th Sūkta
-- Application, explanation of the metre, etc. — 496
-- Ṛṣi, deity, metres — 498
-- How Ṛjrāśva, when blind, praised the Aśvins for the gift of sight — 517
-- The various meanings of the word *vṛka* — 520
-- Meaning of the word *stanābhujaḥ* [?] etc. — 524
-- Meaning of the word *vājinīvatī* etc. — 530
-
-**Sūkta 121** — *kad itthā nṝḥ* [as printed "ಕದಿತ್ಥಾ ನ್ಯಃ"; reading doubtful] — the 121st Sūkta
-- Application, Ṛṣi, deity, metres — 537
-- Meaning of the word *go* — 544
-- How Indra made a cow be born in a mare — 546
-- Meaning, with translation, of the word *peyaḥ* etc. — 558
-- Meaning, with translation, of the word *snēduvahya* [?] etc. — 562
-
-### Printed p. xiii  (PDF 20)  [Sūkta 121 continues]
-
-- Meaning of the word *adrivaḥ* etc. — 580
-- Explanation of the words *phaliga*, *kuṣṇa* [?] etc. — 581
-- How Tvaṣṭṛ made the thunderbolt for Indra — 589
-- Meaning of the word *etaśa* — 593
-- Explanation of the words *nājapramahaḥ* [?], *sadhamādaḥ* etc. — 601
-
-*Viṣayānukramaṇike samāptavu* — "The table of contents is ended."
-
-**Result of the front matter:** the volume holds **Sūktas 113–121** (nine Sūktas: 113 Uṣas/Rātri, 114 Rudra, 115 Sūrya, 116–120 Aśvins, 121 Indra), text to about printed p. 603.
-
----
-
 # EIGHTH ADHYĀYA — text begins (printed p. 1, PDF 21)
 
 ---
@@ -356,6 +190,274 @@ It is not an easy task to publish the Ṛgveda Saṃhitā — most ancient, most
 > *itthaṃ saptamamadhyāyaṃ vyākhyāyāṣṭamo 'dhyāyo vyākhyātumārabhyate | prathame maṇḍale ṣoḍaśe 'nuvāke sapta sūktāni gatāni | idamiti viṃśatyṛcamaṣṭamaṃ sūktamatrānukramyate | idaṃ viṃśatiruṣasyaṃ dvitīyo 'rdharco rātreriti | ṛṣiścāsyāditi paribhāṣayānuvṛtterāṃgirasaḥ kutsa ṛṣiḥ | anādeśaparibhāṣayā triṣṭup chandaḥ | uṣā devatā dvitīyasyārdharcasya rātrirapi ‖ prātaranuvāka uṣasye kratau traiṣṭubhe chandasyetatsūktam | sūtritaṃ ca | idaṃ śreṣṭhaṃ pṛthū ratha iti sūkte | ā. sū. 4-14 | iti | āśvinaśastre cedaṃ sūktaṃ prātaranuvākātideśāt ‖*
 
 Sense: "Having thus explained the seventh Adhyāya, the explanation of the eighth Adhyāya is begun. In the sixteenth anuvāka of the first maṇḍala seven sūktas have been gone through. Here the eighth sūkta, *idam*, of twenty Ṛks, is listed (in the Anukramaṇī): '*idaṃ viṃśatir uṣasyaṃ dvitīyo 'rdharco rātreḥ*' (twenty Ṛks, addressed to Uṣas; the second half-Ṛk to Night). By the rule 'and the ṛṣi …' (read *ṛṣiś cāsyād* [?]) the ṛṣi is, by continuation, Kutsa Āṅgirasa. By the rule of 'no assignment' the metre is Triṣṭubh. The deity is Uṣas; of the second half-Ṛk, Night also. This sūkta is used in the Uṣasya [hymns] of the Prātaranuvāka in the Triṣṭubh metre; and it is prescribed in the Sūtra: '*idaṃ śreṣṭhaṃ pṛthū ratha iti sūkte*' (Ā. Sū. 4-14); and in the Aśvina-śastra this sūkta is used by extension from the Prātaranuvāka." *(Reading doubtful in places: *ṛṣiś cāsyād* and *uṣasye kratau* [?].)*
+
+## Table of Contents
+
+### The Eighth Adhyāya of the First Aṣṭaka.
+
+### The sūktas 113–121 of the First Maṇḍala.
+
+**113 — The one hundred thirteenth sūkta, beginning ⟦ಇದಂ ಶ್ರೇಷ್ಠಂ⟧** — p. 2
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 2
+
+The origin of the time of dawn (Uṣas), etc. — p. 3
+
+Discussion of the sameness and difference of Night and Dawn. — p. 13
+
+The differences and non-differences of Night and Dawn. — p. 20
+
+Explanation of the meaning of the word ⟦ವಿಸದೃಶಾ⟧, etc. — p. 34
+
+Explanation of the meaning of the words ⟦ಪರಾಯತೀನಾಂ⟧, ⟦ಆಯತೀನಾಂ⟧ and other words. — p. 42
+
+The pervasion of the time of dawn through the past, future and present. — p. 54
+
+Explanation of the words ⟦ಸುಮ್ನಾವರೀ⟧, ⟦ಸೂನೃತಾ⟧ and others. — p. 59
+
+The mutual relation of the present and past times of Dawn. — p. 73
+
+Explanation of the meaning of the word ⟦ಅಸು⟧, etc. — p. 77
+
+The use of the word ⟦ಅಸ್ಮೇ⟧ in all seven cases, with examples. — p. 82
+
+The meaning of the words ⟦ಅದಿತೇರನೀಕಂ⟧. — p. 92
+
+**114 — The one hundred fourteenth sūkta, beginning ⟦ಇಮಾ ರುದ್ರಾಯ⟧** — p. 97
+
+The application (viniyoga) of the sūkta. — p. 97
+
+The seer, deity and metres. — p. 98
+
+Explanation of the word ⟦ರುದ್ರ⟧, etc. — p. 101
+
+Explanation of the meaning of the word ⟦ಕ್ಷಯದ್ವೀರ⟧. — p. 101
+
+The subject of Manu. — p. 107
+
+Discussion of the meaning of the word ⟦ವರಾಹ⟧. — p. 120
+
+The Aṅgirases are also called Varāhas. — p. 121
+
+Rudra as the father of the Marut deities. — p. 126
+
+Explanation of the meaning of the word ⟦ಆಯುಃ⟧. — p. 134
+
+Discussion of the meaning of the word ⟦ದ್ವಿಬರ್ಹ⟧. — p. 143
+
+**115 — The one hundred fifteenth sūkta, beginning ⟦ಚಿತ್ರಂ ದೇವಾನಾಂ⟧** — p. 149
+
+The application (viniyoga) of the sūkta. — p. 149
+
+The seer, deity and metres. — p. 150
+
+The Sun as the Self of the whole moving and unmoving world. — p. 153
+
+Explanation of the meaning of the word ⟦ಯುಗ⟧. — p. 157
+
+The greatness of the Sun's horses. — p. 161
+
+The greatness of the rising and setting of the Sun. — p. 165
+
+**116 — The one hundred sixteenth sūkta, beginning ⟦ನಾಸತ್ಯಾಭ್ಯಾಂ⟧** — p. 177
+
+The application (viniyoga) of the sūkta. — p. 177
+
+The seer, deity and metres. — p. 178
+
+The birth-story of the seer called ⟦ಕಕ್ಷೀನಾನ್⟧, etc. — p. 180
+
+The subject of the royal seer Vimada. — p. 181
+
+Explanation of the meaning of the word for the sacred grass spread at the sacrifice, etc. — p. 182
+
+How the she-ass, the vehicle of the Aśvin deities, won in the contest of the gods. — p. 187
+
+The various vehicles of Indra and the other deities. — p. 188
+
+The svayaṃvara of Sūryā, the daughter of the Sun. — p. 189
+
+The subject of the king Tugra. — p. 193
+
+How the Aśvin deities saved Bhujyu, the son of Tugra, in the midst of the sea. — p. 194
+
+Explanation of the word ⟦ಸಮುದ್ರ⟧, etc. — p. 201
+
+How the Aśvin deities gave a white horse to the king Pedu. — p. 209
+
+The Aṅgirases are called Pajras. — p. 215
+
+The derivation of the word ⟦ಕಕ್ಷೀವಾನ್⟧. — p. 215
+
+How the Aśvin deities made honey flow with the hoof of their horse. — p. 216
+
+Explanation of the meaning of the word ⟦ಪುರಂಧಿ⟧. — p. 216
+
+How the Aśvin deities saved the seer Atri, whom the Asuras had thrown into a fire of husks to burn, by quenching that fire with cold water. — p. 222
+
+Explanation of the meaning of the word ⟦ಸ್ವಸ್ತಿ⟧. — p. 225
+
+How the seer Gotama, thirsty, prayed to the Aśvin deities for water, and they brought a well of water from a distant place to his side and quenched his thirst. — p. 230
+
+How the Aśvin deities, seeing the seer Cyavana suffering from old age, gave him youth. — p. 233
+
+How they lifted up and saved the seer Vandana, who had fallen into a well in a deserted forest. — p. 239
+
+The story of the seer Dadhīca, and how Dadhīca taught the Madhu-vidyā to the Aśvin deities. — p. 245
+
+The legend told on this subject by Skandasvāmin. — p. 247
+
+How the horse's head came to the seer Dadhīca. — p. 247
+
+The opinion of the scholar Wilson on this subject. — p. 248
+
+How they granted a son called Hiraṇyahasta to the woman Vadhrimatī. — p. 252
+
+How the Aśvin deities freed a bird like the quail (a sparrow) from the mouth of the wolf and saved it. — p. 255
+
+Explanation of the meaning of the word ⟦ವೃಕ⟧. — p. 257
+
+How the Aśvin deities repaired the cut-off leg of the woman Viśpalā, a relative of the king Khela, the priest of Agastya. — p. 262
+
+How the Aśvin deities restored sight, as before, to Ṛjrāśva, whom his father had made blind in anger because Ṛjrāśva had cut up a hundred sheep and given them as food to the she-ass, the vehicle of the Aśvin deities, when it was in the form of a wolf. — p. 266
+
+How the chariot of the Aśvin deities won in the contest of the gods. — p. 271
+
+The story of Divodāsa. — p. 276
+
+How the Aśvin deities showed favour to Jāhnavī, the daughter of the great seer Jahnu. — p. 280
+
+The subject of the king Jāhuṣa. — p. 284
+
+How the Aśvin deities saved the king Pṛthuśravas and a man called Vaśa. — p. 289
+
+How the seer Śara, tormented by thirst, was unable to drink the water of a deep well found on the way and praised the Aśvin deities, and they came and made the water of the well rise to the top and quenched Śara's thirst. — p. 293
+
+How they made the barren cow of the seer Śayu bear a calf and give milk. — p. 294
+
+How the Aśvin deities searched for Viṣṇāpva, the son of the king Viśvaka, who had run away, found him and gave him to his father. — p. 298
+
+How the Aśvin deities lifted up and saved the seer Rebha, who had been thrown into a well by the Asuras and had suffered for ten days. — p. 302
+
+**117 — The one hundred seventeenth sūkta, beginning ⟦ಮಧ್ವಃ ಸೋಮಸ್ಯ⟧** — p. 308
+
+The application (viniyoga) of the sūkta. — p. 308
+
+The seer, deity and metres. — p. 309
+
+The first place of the Aśvin deities among the deities of the heavenly region. — p. 315
+
+Explanation of the meaning of the word ⟦ವಸಾತಿ⟧, etc. — p. 316
+
+Explanation of the meaning of the word ⟦ಪಂಚಜನ⟧. — p. 321
+
+How the Aśvin deities lifted up and saved the seer Rebha from the water. — p. 324
+
+How they lifted up and saved the seer Vandana from the well. — p. 329
+
+How they brought Viṣṇāpva and gave him to his father Viśvaka, and how they provided a husband for the woman Ghoṣā. — p. 337
+
+How they cured the seer Śyāva, who was suffering from leprosy, and how they gave eyes to the seer Kaṇva, the son of Nṛṣad, who could not see. — p. 341
+
+How they gave an excellent white horse to the king Pedu. — p. 346
+
+How they set right the cut-off leg of the woman Viśpalā, a relative of the king Khela, the priest of Agastya; and the birth-story of the seers Agastya and Vasiṣṭha. — p. 355
+
+How they lifted up Rebha from the well and saved him. — p. 360
+
+How they made the aged seer Cyavana young again; and that the daughter of the Sun mounted the chariot of the Aśvin deities. — p. 365
+
+How they saved Bhujyu, the son of Tugra, from the sea and brought him back. — p. 369
+
+How the Aśvin deities freed the bird called Vartikā from the mouth of the wolf. — p. 377
+
+How they slew the Asura called Viśvāñca. — p. 378
+
+How they gave sight to the blind seer Ṛjrāśva. — p. 382
+
+Explanation of the meaning of the word ⟦ಸೀಂ⟧, etc. — p. 389
+
+How they made the barren cow of the seer Śayu give milk. — p. 393
+
+How they rescued the wife of Vimada, carried off by the Asuras, and brought her back. — p. 394
+
+How the seer Dadhīca taught the Madhu-vidyā to the Aśvin deities. — p. 401
+
+How they granted a son called Hiraṇyahasta to the woman Vadhrimatī. — p. 408
+
+**118 — The one hundred eighteenth sūkta, beginning ⟦ಆ ವಾಂ ರಥಃ⟧** — p. 415
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 415
+
+Description of the chariot of the Aśvin deities, etc. — p. 417
+
+How the Aśvin deities saved Nandana, Rebha, Bhujyu, Cyavana and others. — p. 433
+
+How they gave sight to the blind seer Kaṇva. — p. 436
+
+The many heroic deeds of the Aśvin deities: making the cow of the seer Śayu give milk, freeing the bird Vartikā from the mouth of the wolf, and joining another leg to the cut-off leg of the woman Viśpalā. — p. 440
+
+How they gave a white horse to the king Pedu. — p. 443
+
+**119 — The one hundred nineteenth sūkta, beginning ⟦ಆ ವಾಂ ರಥಂ ಪುರುಮಾಯಂ⟧** — p. 452
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 452
+
+The greatness of the chariot of the Aśvin deities, etc. — p. 455
+
+How they saved Bhujyu and Divodāsa. — p. 467
+
+How the daughter of the Sun mounted the chariot of the Aśvin deities of her own accord. — p. 471
+
+How they lifted up and saved the seer Rebha from the well. — p. 475
+
+How they drove away the worn-out body of the seer Nandana and made him full of youth; and how they caused the seer Vāmadeva to be born from his mother's womb. — p. 479
+
+How they saved Bhujyu, who was sinking in the middle of the sea. — p. 484
+
+How the Aśvin deities made honey available to the bees. — p. 488
+
+That the seer Kakṣīvān is the chief among the thirty-three eminent descendants of Aṅgiras. — p. 489
+
+How they gave a divine horse to the king Pedu. — p. 493
+
+**120 — The one hundred twentieth sūkta, beginning ⟦ಕಾ ರಾಧದ್ದೋತ್ರಾ⟧** — p. 496
+
+The application (viniyoga) of the sūkta, explanation of the metre, etc. — p. 496
+
+The seer, deity and metres. — p. 498
+
+How Ṛjrāśva, when blind, praised the Aśvin deities for the gift of sight. — p. 517
+
+The various meanings of the word ⟦ವೃಕ⟧. — p. 520
+
+Explanation of the meaning of the word ⟦ಸ್ತನಾಭುಜಃ⟧, etc. — p. 524
+
+Explanation of the meaning of the word ⟦ವಾಜಿನೀವತಿ⟧, etc. — p. 530
+
+**121 — The one hundred twenty-first sūkta, beginning ⟦ಕದಿತ್ಥಾ ನೃಃ⟧** — p. 537
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 537
+
+Explanation of the meaning of the word ⟦ಗೋ⟧. — p. 544
+
+How Indra caused a cow to be born from a mare. — p. 546
+
+Explanation of the meaning of the word ⟦ಪಯಃ⟧, etc. — p. 558
+
+Explanation of the meaning of the word ⟦ಸ್ವೇದುವಹ್ಯ⟧, etc. — p. 562
+
+Explanation of the meaning of the word ⟦ಅದ್ರಿವಃ⟧, etc. — p. 580
+
+Explanation of the words ⟦ಫಲಿಗ⟧, ⟦ಶುಷ್ಣ⟧ and others. — p. 581
+
+How Tvaṣṭṛ made the thunderbolt for Indra. — p. 589
+
+Explanation of the meaning of the word ⟦ಏತಶ⟧. — p. 593
+
+Explanation of the words ⟦ನಾಜಪ್ರಮಹಃ⟧, ⟦ಸಧಮಾದಃ⟧ and others, etc. — p. 601
+
+---
 
 ## Sūkta 113 — *idaṃ śreṣṭhaṃ jyotiṣām* (printed pp. 2–?)
 

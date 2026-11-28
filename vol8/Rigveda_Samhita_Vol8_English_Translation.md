@@ -309,6 +309,336 @@
 
 *(Signature block, as printed:)* "Mysore. Vikṛti year, Caitra Śuddha Pratipad [as read: 'prathamā'], Sunday [*bhānuvāra*]. 19–3–1950. — Translator: H. P. Venkatarao, Āsthāna Mahāvidvān." *(A printer's ornament follows. The Pīṭhike ends here; PDF 19–3 are the contents.)*
 
+## Table of Contents
+
+### The Seventh Adhyāya of the First Aṣṭaka.
+
+**95 — The ninety-fifth sūkta, beginning ⟦ದ್ವೇ ವಿರೂಪೇ⟧** — p. 1
+
+The application (viniyoga) of the sūkta. — p. 1
+
+The seer, deity and metres. — p. 3
+
+Description of the origin of Agni, etc. — p. 11
+
+The three kinds of birth of Agni. — p. 17
+
+The forms of Agni as lightning and the like. — p. 23
+
+Explanation of the meaning of the word ⟦ಭದ್ರ⟧ and explanation of the word ⟦ವಾಶ್ರಾಃ⟧, etc. — p. 35
+
+Explanation of the meaning of the word ⟦ಅದಬ್ಧೇಭಿಃ⟧, etc. — p. 51
+
+**96 — The ninety-sixth sūkta, beginning ⟦ಸ ಪ್ರತ್ನಥಾ⟧** — p. 61
+
+The application (viniyoga) of the sūkta. — p. 61
+
+The seer, deity and metres. — p. 62
+
+Explanation of the word ⟦ದ್ರವಿಣೋದಾಃ⟧. — p. 64
+
+The nature of the special mantra called ⟦ನಿವಿತ್⟧, etc. — p. 74
+
+Explanation of the word ⟦ಮಾತರಿಶ್ವಾ⟧. — p. 86
+
+Explanation of the word ⟦ಬುಧ್ನ⟧, etc. — p. 96
+
+The particles ⟦ನೂ ಚಿತ್⟧. — p. 100
+
+**97 — The ninety-seventh sūkta, beginning ⟦ಅಪ ನಃ ಶೋಶುಚತ್⟧** — p. 110
+
+The application (viniyoga) of the sūkta. — p. 110
+
+The seer, deity and metres. — p. 111
+
+The story of the demoness ⟦ದೀರ್ಘಜಿಹ್ವೀ⟧. — p. 113
+
+Explanation of the meaning of the word ⟦ಸೂರಯಃ⟧, etc. — p. 120
+
+Explanation of the word ⟦ಸಹಸ್ವಾನ್⟧, etc. — p. 125
+
+Explanation of the meaning of the word ⟦ಸ್ವಸ್ತಿ⟧. — p. 133
+
+**98 — The ninety-eighth sūkta, beginning ⟦ವೈಶ್ವಾನರಸ್ಯ ಸುಮತೌ⟧** — p. 134
+
+The application (viniyoga) of the sūkta. — p. 134
+
+The seer, deity and metres. — p. 135
+
+The greatness of Agni Vaiśvānara. — p. 137
+
+Account of the nature of Agni Vaiśvānara, according to the Śatapatha Brāhmaṇa. — p. 140
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಪೃಷ್ಟೋ ದಿವಿ⟧. — p. 149
+
+**99 — The ninety-ninth sūkta, beginning ⟦ಜಾತವೇದಸೇ⟧** — p. 157
+
+The application (viniyoga) of the sūkta. — p. 157
+
+The seer, deity and metres. — p. 158
+
+The nature of Agni called ⟦ಜಾತವೇದಾಃ⟧, etc. — p. 160
+
+**100 — The one hundredth sūkta, beginning ⟦ಸ ಯೋ ವೃಷಾ⟧** — p. 165
+
+The application (viniyoga) of the sūkta. — p. 165
+
+The seer, deity and metres. — p. 166
+
+Discussion of the meaning of the words ⟦ವೃಷಾ⟧, ⟦ವೃಷನ್⟧ and the like. — p. 168
+
+The friendship of Indra with the Maruts, etc. — p. 172
+
+Explanation of the meanings of the words ⟦ವೃತ್ರ⟧ and ⟦ವೃತ್ರಹನ್⟧. — p. 179
+
+The story of the seer Aṅgiras. — p. 187
+
+The Maruts as sons of Rudra. — p. 193
+
+Derivation of the word ⟦ಮನ್ಯು⟧. — p. 198
+
+Explanation of the meaning of the word ⟦ಪ್ರಾಧತ್⟧, etc. — p. 212
+
+Explanation of the word ⟦ಜಾಮಿ⟧. — p. 221
+
+The two kinds of powers of Indra. — p. 225
+
+Explanation of the meaning of the word ⟦ಪಂಚಜನಾ⟧, etc. — p. 227
+
+Explanation of Indra's thunderbolt (vajra). — p. 232
+
+The subject of ⟦ಋಜ್ರಾಶ್ವ⟧, ⟦ನಾಹುಷ⟧ and others. — p. 247
+
+The nature and explanation of the ⟦ಉಕ್ಥ⟧ mantra. — p. 252
+
+**101 — The one hundred first sūkta, beginning ⟦ಪ್ರ ಮಂದಿನೇ⟧** — p. 265
+
+The application (viniyoga) of the sūkta. — p. 265
+
+The seer, deity and metres. — p. 267
+
+The subject of the asura named Śambara. — p. 274
+
+The account of Pipru and Śuṣṇa. — p. 275
+
+Explanation of the words ⟦ಬ್ರಹ್ಮವಾಹ⟧, ⟦ನಿಯುತ್ವ⟧ and the like. — p. 305
+
+Explanation of the meaning of the word ⟦ಸುಶಿಪ್ರ⟧. — p. 308
+
+**102 — The one hundred second sūkta, beginning ⟦ಇಮಾಂ ತೇ ಧಿಯಂ⟧** — p. 313
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 313
+
+Discussion of the meaning of the word ⟦ಸಿಮ⟧. — p. 335
+
+Explanation of the meaning of the word ⟦ಪುರಂದರ⟧, etc. — p. 339
+
+Discussion of Indra's might. — p. 344
+
+**103 — The one hundred third sūkta, beginning ⟦ತತ್ತ ಇಂದ್ರಿಯಂ⟧** — p. 356
+
+The translation (anuvāda) of the sūkta, and the seer, deity and metres. — p. 356
+
+Discussion of the meaning of the word ⟦ಇಂದ್ರಿಯ⟧. — p. 358
+
+The meanings of the words ⟦ಅಹಿಂ⟧ and ⟦ಅಹನ್⟧, etc. — p. 364
+
+Explanation of the words ⟦ಜಾತೂಭರ್ಮಾ⟧ and ⟦ಶ್ರದ್ಧಧಾನಃ⟧. — p. 370
+
+Explanation of the meaning of the word ⟦ವನ⟧. — p. 380
+
+Account of the asura named ⟦ಕುಯವ⟧. — p. 392
+
+**104 — The one hundred fourth sūkta, beginning ⟦ಯೋನಿಷ್ಟ ಇಂದ್ರ⟧** — p. 394
+
+The application (viniyoga) of the sūkta. — p. 394
+
+The seer, deity and metres. — p. 395
+
+Discussion of the meaning of the word ⟦ಯೋನಿ⟧. — p. 397
+
+Discussion of the meaning of the word ⟦ಆಯುಶ್ಯ⟧. — p. 411
+
+Examination of the word ⟦ಜೀವಶಂಸೇ⟧. — p. 423
+
+Indra's drinking of the soma juice. — p. 436
+
+**105 — The one hundred fifth sūkta, beginning ⟦ಚಂದ್ರಮಾ ಅಪ್ಸ್ವ⟧** — p. 440
+
+The application (viniyoga) of the sūkta. — p. 440
+
+The seer, deity and metres. — p. 441
+
+Account of the seers ⟦ಏಕತ⟧, ⟦ದ್ವಿತ⟧ and ⟦ತ್ರಿತ⟧. — p. 443
+
+The opinion of the Western scholar Wilson on the subject of Trita. — p. 445
+
+Explanation of the translation of the word ⟦ಸ್ವಃ⟧. — p. 455
+
+The meaning of the word ⟦ಅವಮ⟧, etc. — p. 459
+
+The subject of the thirty-three deities. — p. 464
+
+The praise and greatness of Trita. — p. 473
+
+Account of the seven rays. — p. 482
+
+The five deities who give the fruit of performing the sacrifice. — p. 486
+
+Discussion of the meaning of the word ⟦ಸುಪರ್ಣ⟧. — p. 491
+
+Account of Agni as kinsman of the gods. — p. 500
+
+Examination of the meaning of the word ⟦ಗಾತುವಿತ್⟧. — p. 508
+
+Account of the Devayāna and the Pitṛyāṇa. — p. 512
+
+Examination of the meaning of the word ⟦ಅಂಹುರ⟧. — p. 518
+
+**106 — The one hundred sixth sūkta, beginning ⟦ಇಂದ್ರಂ ಮಿತ್ರಂ⟧** — p. 529
+
+The application (viniyoga) of the sūkta. — p. 529
+
+The seer, deity and metres. — p. 530
+
+Explanation of the meaning of the word ⟦ಸುದಾನು⟧, etc. — p. 533
+
+Explanation of the meaning of the word ⟦ಆದಿತ್ಯ⟧. — p. 536
+
+Description of the nature of the Pitṛs, etc. — p. 540
+
+Explanation of the meaning of the word ⟦ನರಾಶಂಸ⟧, etc. — p. 546
+
+The account of Śaṃyu, son of Bṛhaspati. — p. 553
+
+Discussion of the meaning of the word ⟦ಅದಿತಿ⟧. — p. 559
+
+**107 — The one hundred seventh sūkta, beginning ⟦ಯಜ್ಞೋ ದೇವಾನಾಂ⟧** — p. 561
+
+The application (viniyoga) of the sūkta. — p. 561
+
+The seer, deity and metres. — p. 562
+
+The nature of the word ⟦ಯಜ್ಞ⟧. — p. 564
+
+**108 — The one hundred eighth sūkta, beginning ⟦ಯ ಇಂದ್ರಾಗ್ನೀ⟧** — p. 573
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 573
+
+Discussion of the companionship of Indra and Agni. — p. 575
+
+Indra's drinking of soma in abundance. — p. 581
+
+The valour, strength and other qualities of Indra and Agni. — p. 592
+
+Examination of the meaning of the word ⟦ಅಸುರ⟧. — p. 569
+
+The account of Yadu, Turvaśa, Druhyu, Anu and Pūru. — p. 604
+
+**109 — The one hundred ninth sūkta, beginning ⟦ವಿ ಹ್ಯಖ್ಯಂ ಮನಸಾ⟧** — p. 620
+
+The application (viniyoga) of the sūkta. — p. 620
+
+The seer, deity and metres. — p. 621
+
+Explanation of the meaning of the word ⟦ವಸ್ಯೈ⟧, etc. — p. 623
+
+The differences between ⟦ಜ್ಞಾಸ⟧ and ⟦ಸಜಾತ⟧ relatives. — p. 624
+
+The meaning of the word ⟦ವಿಜಾಮಾತು⟧, etc. — p. 629
+
+Explanation of the meaning of the word ⟦ಅದ್ರಿ⟧. — p. 633
+
+Explanation of the meaning of the word ⟦ಅಶ್ವಿನಾ⟧, etc. — p. 639
+
+Explanation of the meanings of the words ⟦ಚರ್ಷಣಿ⟧ and ⟦ಸಿಂಧು⟧. — p. 647
+
+The various meanings of the word ⟦ಶಿಕ್ಷತಿ⟧. — p. 651
+
+**110 — The one hundred tenth sūkta, beginning ⟦ತತಂ ಮೇ ಅಪಃ⟧** — p. 657
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 657
+
+Derivation of the word ⟦ಸಮುದ್ರ⟧, etc. — p. 660
+
+How the Ṛbhus received the hospitality of Āditya and became worthy of drinking soma at the sacrifice. — p. 666
+
+How the Ṛbhus made the sacrificial vessels, the camasa and others. — p. 671
+
+Explanation of the meaning of the word ⟦ಋಭು⟧. — p. 685
+
+How the Ṛbhus protected the calf that had no mother. — p. 693
+
+The companionship of Indra with the Ṛbhus, etc. — p. 699
+
+**111 — The one hundred eleventh sūkta, beginning ⟦ತಕ್ಷನ್ರಥಂ⟧** — p. 701
+
+The application (viniyoga) of the sūkta. — p. 701
+
+The seer, deity and metres. — p. 702
+
+Account of the artistic skill of the Ṛbhus. — p. 704
+
+Explanation of the word ⟦ರಥ⟧. — p. 711
+
+Explanation of the meanings of the words ⟦ಅರ್ವನ್⟧ and ⟦ಸಕ್ಷಣಿ⟧, etc. — p. 712
+
+**112 — The one hundred twelfth sūkta, beginning ⟦ಈಳೇ ದ್ಯಾವಾಪೃಥಿವೀ⟧** — p. 722
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 722
+
+Explanation of the meaning of the word ⟦ಕಾರ⟧, etc. — p. 726
+
+The distinctive features of the chariot of the Aśvins, etc. — p. 732
+
+How the Aśvins made the barren cow of the seer ⟦ಶಯು⟧ bear a calf and give milk, etc. — p. 736
+
+Discussion of the meaning of the word ⟦ದ್ವಿಮಾತಾ⟧. — p. 741
+
+How the Aśvins protected Rebha, Vandana and Kaṇva. — p. 746
+
+How they protected Bhujyu, Karkandhu and Vayya. — p. 753
+
+How they protected the king Śucanti, the seer Atri, Purukutsa and Pṛśnigu. — p. 757
+
+Explanation of the word ⟦ಪರಾವೃಜ⟧. — p. 762
+
+The subject of Parāvṛja, Ṛjrāśva and Śroṇa. — p. 763
+
+How the Aśvins freed the bird called Vartikā from the mouth of the wolf. — p. 764
+
+How they protected Vasiṣṭha and Kutsa. — p. 768
+
+How the Aśvins restored the severed leg of Viśpalā. — p. 771
+
+How they protected the king Vaśa. — p. 772
+
+The relation of ⟦ಪಜ್ರ⟧ with the Aṅgirases. — p. 775
+
+How the waterless river called Rasā was made to carry water. — p. 780
+
+How they protected the king Triśoka. — p. 781
+
+How they protected the seers Māndhātā and Bharadvāja. — p. 784
+
+The subject of Trasadasyu. — p. 789
+
+How they protected Vamra, Kali, Pṛthi and Vyaśva. — p. 792
+
+The account of the king Śaryāta. — p. 800
+
+How the king ⟦ವಿಮುದ⟧ was brought his wife and given her. — p. 807
+
+The subject of the king Sudās. — p. 808
+
+How the Aśvins rescued the king Bhujyu who was sinking in the sea; the account of Adhrigu. — p. 812
+
+The subject of Kṛśānu. — p. 816
+
+How they protected Kutsa Ārjuneya, Turvīti, Dabhīti, Dhvasanti and Puruṣanti. — p. 821
+
+The nature of the Prātaranuvāka mantras and the manner of reciting them, etc. — p. 827
+
 ---
 
 

@@ -35,3 +35,7 @@
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en latin 3, kn kannada 15; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: kn kannada 1; every change is a row of review/refs_applied.tsv.
 - 2026-11-28 (user's preface page scans pre-18.pdf checked): the page of the Pīṭhike on the scan is present in the text; only its page mark was wrong or missing. Kannada: roman mark set; English: '### Printed p. …' set at the same place (vol18: 16 = ix, 18 = viii (was 'vii' twice), 30 = v, the break falls mid-sentence). No text changed.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (247 entries, 46 sūktas, pp. 1–849); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (242 entries, 48 sūktas, pp. 1–849); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

@@ -15343,6 +15343,566 @@ This Ṛk is the conclusion of the sūkta. The prayer is expressed that the sacr
 
 that we may perform the sacrifice; and, since we perform this sacrifice for the pleasure of Agni, Agni is prayed that he himself, addressing all the gods, should carry the sacrificial rites through completely in the form of each respective priest.
 
+## Table of Contents
+
+### _________ :0: ________
+
+### The fifth adhyāya in the second aṣṭaka
+
+### Sūktas 184–191 in the first maṇḍala
+
+**184 — The one hundred and eighty-fourth sūkta, beginning ⟦ತಾವಾಮದ್ಯ⟧** — p. 3
+
+Application (viniyoga) of the sūkta — p. 3
+
+The ṛṣi, deity and metres — p. 4
+
+The nature of the Prātaranuvāka mantras, etc. — p. 5
+
+Explanation of the meaning of the word ⟦ನಾಸತ್ಯಾ⟧ — p. 13
+
+The same, for the word ⟦ಅರ್ಯಃ⟧ — p. 13
+
+The same, for the word ⟦ಮಘವಾನಾ⟧ — p. 14
+
+The same, for the word ⟦ಊರ್ಮಾ⟧ — p. 19
+
+The usages of the word ⟦ಅಸ್ಮೇ⟧ in the seven case-meanings — p. 20
+
+The various meanings of the word ⟦ಪೂಷನ್⟧ — p. 24
+
+The subject of the marriage of the goddess Sūryā, etc. — p. 26
+
+Explanation of the words ⟦ಸುದಾನೂ⟧, ⟦ಚರ್ಷಣಯಃ⟧, ⟦ಮಾನ್ಯಸ್ಯ⟧, etc. — p. 36
+
+Explanation of the nature of the Devayāna and the Pitṛyāna — p. 45
+
+**185 — The one hundred and eighty-fifth sūkta, beginning ⟦ಕತರಾ ಪೂರ್ವಾ⟧** — p. 47
+
+Application of the sūkta, and the ṛṣi, deity and metres — p. 47
+
+The subject of the sacrifice called Abhiplava — p. 49
+
+Explanation of the meaning of the word ⟦ಕವಿ⟧ — p. 58
+
+Explanation of the meaning of the word ⟦ಅಭ್ವ⟧, etc. — p. 63
+
+Discussion of the meaning of the word ⟦ಅದಿತಿ⟧ — p. 67
+
+Explanation of the word ⟦ಸ್ವರ್ವತ್⟧ — p. 69
+
+Explanation of the words ⟦ಯುವತೀ⟧, ⟦ಸಮಂತೇ⟧, ⟦ಜಾಮಿಾ⟧, ⟦ಭುವನಸ್ಯ ನಾಭಿಂ⟧, etc. — p. 79
+
+Explanation of the word ⟦ಆಗಃ⟧ — p. 90
+
+**186 — The one hundred and eighty-sixth sūkta, beginning ⟦ಆ ನ ಇಳಾಭಿಃ⟧** — p. 99
+
+Application of the sūkta — p. 99
+
+The ṛṣi, deity and metres — p. 100
+
+The subject of the Viśvedevas — p. 102
+
+Discussion of the meaning of the word ⟦ವಿದಥೇ⟧ — p. 104
+
+The subject of Vaiśvānara Agni — p. 107
+
+The subject of the deities Mitra, Varuṇa and Āryamā — p. 119
+
+Explanation of the word ⟦ಉಷಾಸಾನಕ್ತಾ⟧, etc. — p. 136
+
+The Nirukta on the ṛk ⟦ಉಪ ವ ಏಷೇ⟧ and discussion of its meaning — p. 137
+
+The various meanings of the word ⟦ಅರ್ಕ⟧ — p. 139
+
+The subject of the deity ⟦ಅಹಿರ್ಬುಧ್ನ್ಯಃ⟧, etc. — p. 142
+
+Explanation of the word ⟦ನಪಾತ್⟧ — p. 144
+
+The subject of Tvaṣṭṛ — p. 149
+
+The subject of the particles (nipāta) ⟦ಕಂ⟧, ⟦ಈಂ⟧, ⟦ಇತ್⟧, ⟦ಉ⟧ — p. 154
+
+The various kinds of vehicles of the deities — p. 156
+
+Explanation of the word ⟦ನು⟧ — p. 159
+
+Explanation of the word ⟦ಇರಿಣಂ⟧ — p. 160
+
+The subject of the deities Pūṣan and Viṣṇu — p. 164
+
+The subject of Viṣṇu's Trivikrama incarnation — p. 166
+
+The subject of the Aśvin deities — p. 168
+
+The various deeds of the Aśvin deities — p. 170
+
+**187 — The one hundred and eighty-seventh sūkta, beginning ⟦ಪಿತುಂ ನು ಸ್ತೋಷಂ⟧** — p. 177
+
+Introduction to the sūkta—the greatness of food, etc. — p. 177
+
+Application of the sūkta — p. 185
+
+The ṛṣi, deity and metres — p. 186
+
+Explanation of the meaning of the word ⟦ಪಿತು⟧ — p. 187
+
+The meaning of the word ⟦ರಜಃ⟧, etc. — p. 195
+
+The subject of the soma juice, etc. — p. 206
+
+The admixture substances (āśira) mixed with the soma juice — p. 209
+
+Explanation of the words ⟦ಕರಂಭ⟧ and ⟦ಓಷಧಿ⟧ — p. 212
+
+188. The one hundred and eighty-eighth sūkta, beginning ⟦ಸಮಿದ್ಧೋ ಅದ್ಯ⟧—introduction to the sūkta, the subject of the Āprī sūktas, etc. — p. 216
+
+Application of the sūkta, and the ṛṣi, deity and metres — p. 225
+
+Explanation of the word ⟦ಸಮಿದ್ಧ⟧, etc. — p. 227
+
+Explanation of the word ⟦ತನೂನಪಾತ್⟧, etc. — p. 231
+
+Explanation of the word ⟦ಈಡ್ಯಃ⟧, etc. — p. 233
+
+Explanation of the word ⟦ಬರ್ಹಿಃ⟧, etc. — p. 237
+
+Explanation of the word ⟦ದೇವೀರ್ದ್ವಾರಃ⟧ (⟦ದುರಃ⟧), etc. — p. 239
+
+Explanation of the word ⟦ಉಷಸೌ⟧ (⟦ನಕ್ಷೋಷಾಸಾ⟧), etc. — p. 245
+
+Explanation of the words ⟦ದೈನ್ವ್ಯಾ ಹೋತಾರಾ⟧, etc. — p. 250
+
+Explanation of the words ⟦ಭಾರತೀಳೇ ಸರಸ್ವತಿ⟧ (⟦ತಿಸ್ರೋ ದೇವ್ಯಃ⟧), etc. — p. 254
+
+Explanation of the word ⟦ತ್ವಷ್ಟಾ⟧, etc. — p. 261
+
+Explanation of the word ⟦ವನಸ್ಪತೇ⟧, etc. — p. 266
+
+⟦ಸ್ವಾಹಾಕೃತೇಷು⟧ (⟦ಸ್ವಾಹಾಕೃತಯಃ⟧) — p. 271
+
+**189 — The one hundred and eighty-ninth sūkta, beginning ⟦ಅಗ್ನೇ ನಯ ಸುಪಥಾ⟧** — p. 275
+
+The application (viniyoga) of the sūkta — p. 275
+
+The ṛṣi, deity and metres — p. 276
+
+Explanation of the meanings of words such as ⟦ರಯಿ⟧, ⟦ದೇವ⟧, ⟦ವಯುನ⟧, etc. — p. 277
+
+Explanation of the meanings of words such as ⟦ಮಾನಸ್ಯ ಸೂನುಃ⟧, ⟦ಜೀರದಾನುಂ⟧, etc. — p. 295
+
+**190 — The one hundred and ninetieth sūkta, beginning ⟦ಅನರ್ವಾಣಂ⟧—** — p. 299
+
+Introduction to the sūkta — p. 299
+
+Etymology of the word ⟦ಬೃಹಸ್ಪತಿ⟧, etc. — p. 299
+
+Matters pertaining to the deity Bṛhaspati — p. 300
+
+Account of the kings Devāpi and Śantanu — p. 301
+
+A brief survey of Bṛhaspati's various deeds — p. 302
+
+The application (viniyoga) of the sūkta, etc. — p. 305
+
+The ṛṣi, deity and metres — p. 306
+
+The matter of Bṛhaspati's weapon — p. 318
+
+**191 — The one hundred and ninety-first sūkta, beginning ⟦ಕಂಕತೋ ನ⟧—** — p. 332
+
+The application (viniyoga) of the sūkta, etc. — p. 332
+
+The ṛṣi, deity and metres — p. 333
+
+Explanation of the meaning of the word ⟦ಕಂಕತಃ⟧, etc. — p. 335
+
+The various kinds among snakes, etc. — p. 335
+
+The nature of poison-destroying herbs, etc. — p. 338
+
+The matter of various kinds of darbha grass — p. 340
+
+The matter of the serpents dwelling on earth, in the atmosphere and in heaven — p. 347
+
+The matter of serpents of various species — p. 349
+
+Discussion of the meaning of the word ⟦ಯಾತುಧಾನ್ಯ⟧ — p. 352
+
+Description of the Sun's power to remove poison, etc. — p. 357
+
+The nature of the Madhu-vidyā — p. 359
+
+Small birds that remove poison 361, — p. 363
+
+The poison-removing power of the rivers, etc. — p. 367
+
+Explanation of words such as ⟦ಇಯತ್ತಕಃ⟧, ⟦ಕುಷುಂಭಕಃ⟧, etc. — p. 369
+
+The opinion of the scholar Wilson on the subject of this sūkta — p. 372
+
+The khila-mantras to be recited at the end of the first maṇḍala — p. 373
+
+### ⟦ಇತಿ ಪ್ರಥಮಂ ಮಂಡಲಂ ಸಮಾಪ್ತಂ⟧ (Thus the first maṇḍala is concluded)
+
+⟦ಅಥ ದ್ವಿತೀಯಂ ಮಂಡಲಂ⟧ (Now the second maṇḍala): Introduction to the second maṇḍala — p. 375
+
+Account of the sage Gṛtsamada, the seer of the maṇḍala — p. 376
+
+**1 — The first sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ದ್ಯುಭಿಃ⟧—** — p. 378
+
+The application (viniyoga) of the sūkta — p. 378
+
+The ṛṣi, deity and metres — p. 379
+
+Etymology of the word ⟦ಅಗ್ನಿ⟧, etc. — p. 381
+
+Explanation of the meaning of the word ⟦ಆಶುಶುಕ್ಷಣಿ⟧ — p. 382
+
+Discussion of the kindling of fire by friction (as stated in the Aitareya-brāhmaṇa) — p. 384
+
+The various ṛtvik priests who take part in the sacrifice, etc. — p. 394
+
+Etymology of the word ⟦ರುದ್ರ⟧ — p. 402
+
+The various meanings of the word ⟦ಅಸುರ⟧, etc. — p. 403
+
+The matter of the deity called ⟦ದ್ರವಿಣೋದಾಃ⟧ — p. 407
+
+**2 — The second sūkta, beginning ⟦ಯಜ್ಞೇನ ವರ್ಧತ⟧—** — p. 427
+
+The application (viniyoga) of the sūkta — p. 427
+
+The ṛṣi, deity and metres — p. 428
+
+Etymology, etc., of words such as ⟦ಯಜ್ಞ⟧, ⟦ಜಾತವೇದಾಃ⟧, ⟦ಅಗ್ನಿ⟧, etc. — p. 429
+
+Explanation of the meaning of the word ⟦ಪಂಚಕೃಷ್ಟಿ⟧ — p. 449
+
+**3 — The third sūkta, beginning ⟦ಸಮಿದ್ಧೋ ಅಗ್ನಿಃ⟧—** — p. 455
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metres — p. 455
+
+Word-by-word meaning of the sūkta, etc. — p. 456
+
+**4 — The fourth sūkta, beginning ⟦ಹುವೇ ವಃ⟧—** — p. 470
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metres — p. 470
+
+Discussion of the meaning of the word ⟦ಅತಿಥಿ⟧ — p. 472
+
+The nature of Agni in the form of a forest fire — p. 478
+
+Description of the forest fire burning the forest, etc. — p. 483
+
+**5 — The fifth sūkta, beginning ⟦ಹೋತಾಜನಿಷ್ಟ⟧—** — p. 490
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metres — p. 490
+
+Explanation of the meaning of the word ⟦ಪಿತೃ⟧ — p. 491
+
+Explanation of the meaning of the word ⟦ವ್ರತ⟧ — p. 498
+
+The various meanings of the word ⟦ಸ್ವಸಾರಃ⟧ — p. 499
+
+**6 — The sixth sūkta, beginning ⟦ಇಮಾಂ ಮೇ ಅಗ್ನೇ⟧—** — p. 506
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metres — p. 506
+
+Word-by-word meaning of the sūkta, etc. — p. 507
+
+**7 — The seventh sūkta, beginning ⟦ಶ್ರೇಷ್ಠಂ ಯವಿಷ್ಠ⟧—** — p. 517
+
+The application (viniyoga) of the sūkta — p. 517
+
+The ṛṣi, deity and metres — p. 518
+
+Explanation of the meaning of the word ⟦ಭಾರತ⟧ — p. 519
+
+Explanation of the word ⟦ಸರ್ಪಿಃ⟧ — p. 525
+
+**8 — The eighth sūkta, beginning ⟦ವಾಜಯನ್ನಿವ⟧—** — p. 526
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 526
+
+The various uses of the particle ⟦ನು⟧ — p. 528
+
+The various meanings of the word ⟦ಸ್ವಃ⟧ — p. 532
+
+### The sixth chapter in the second aṣṭaka
+
+### The sixth chapter in the second aṣṭaka
+
+**9 — The ninth sūkta, beginning ⟦ನಿ ಹೋತಾ ಹೋತೃಷದನೇ⟧** — p. 538
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 538
+
+Description of the rite called Agni-praṇayana (as in the Aitareya Brāhmaṇa) — p. 541
+
+Explanation of the words śoka and tanaya — p. 551
+
+Agni's presence in heaven, atmosphere and earth, etc. — p. 553
+
+**10 — The tenth sūkta, beginning ⟦ಜೋಹೂತ್ರೋ ಅಗ್ನಿಃ⟧** — p. 561
+
+The application (viniyoga) of the sūkta — p. 561
+
+The ṛṣi, deity and metre — p. 562
+
+Explanation of the words ⟦ಜೋಹೂತ್ರ:⟧ and ⟦ಇಳಸ್ಪದೇ⟧ — p. 563
+
+The various vehicles of Indra and the other deities — p. 566
+
+On Manu — p. 574
+
+**11 — The eleventh sūkta, beginning ⟦ಶ್ರುಧೀ ಹವಂ⟧** — p. 576
+
+The application (viniyoga) of the sūkta — p. 576
+
+The ṛṣi, deity and metre — p. 577
+
+Explanation of the words dāsa and dasyu — p. 580
+
+The nature of the ukta, etc. — p. 582
+
+Explanation of the somas — p. 586
+
+The nine kinds of stomas and their nature — p. 587
+
+Explanation of the word dānava — p. 603
+
+On Indra's drinking of soma — p. 606
+
+Explanation of the meaning of the word mitra — p. 614
+
+Explanation of the words ⟦ಮಾರುತಂ ಶರ್ಧಃ⟧, ⟦ಸಜೋಷಃ⟧ and similar words — p. 615
+
+Indra's drinking of soma together with the Marut deities — p. 617
+
+The desire of the barhirāsa-raṇa (as printed) — p. 620
+
+Explanation of the word ⟦ತ್ರಿಕದ್ರುಕೇಷು⟧ — p. 622
+
+On Trita — p. 625
+
+Indra's slaying of Viśvarūpa, the son of Tvaṣṭṛ — p. 626
+
+Explanation of the meaning of the word arbuda — p. 633
+
+The account of Vala and the Paṇis — p. 634
+
+On the Aṅgirases — p. 635
+
+The etymology and various meanings of the word dakṣiṇā — p. 639
+
+**12 — The twelfth sūkta, beginning ⟦ಯೋ ಜಾತ ಏವ⟧** — p. 642
+
+The application (viniyoga) of the sūkta — p. 642
+
+Indra's having taken the form of the ṛṣi Gṛtsamada, etc. — p. 643
+
+The ṛṣi, deity and metre — p. 644
+
+Description of Indra's many kinds of qualities — p. 646
+
+The etymology and various meanings of the word ⟦ಅಹಿಂ⟧ — p. 653
+
+On the dasyus, the dark-skinned people — p. 656
+
+Explanation of the words grāma, ratha and similar words — p. 664
+
+Examination of the meaning of the ṛk ⟦ಯಂ ಕ್ರಂದಸೀ⟧ — p. 667
+
+On the asura Śambara — p. 672
+
+The meaning of the word śarad — p. 673
+
+Description of the various meanings of the word ⟦ಸಪ್ತರಶ್ಮಿಃ⟧ — p. 675
+
+The various kinds of mantras according to meaning: invocatory (daivata) mantras, praise mantras, blessing mantras, etc. — p. 682
+
+**13 — The thirteenth sūkta, beginning ⟦ಋತುರ್ಜನಿಶ್ರೀ⟧** — p. 683
+
+The application (viniyoga) of the sūkta — p. 683
+
+The ṛṣi, deity and metre — p. 684
+
+Explanation of the words āhana, aṃśu and similar words — p. 686
+
+The duties of the officiating priests (ṛtvijs), the hotṛ and others, who take part in the sacrifice — p. 691
+
+Examination of the meaning of the word ⟦ಅಸಿನ್ವನ್⟧ — p. 695
+
+On the asuras Nṛmara and Sahavasu — p. 704
+
+On Dabhīti — p. 707
+
+On the Pañcajanas (five peoples) — p. 716
+
+On Jātūṣṭhira — p. 712
+
+On Turviti, Vayya and Parāvṛk — p. 714
+
+**14 — The fourteenth sūkta, beginning ⟦ಅಧ್ವರ್ಯವೋ ಭರತ⟧** — p. 719
+
+The application (viniyoga) of the sūkta — p. 719
+
+The ṛṣi, deity and metre — p. 720
+
+Examination of the meaning of the word adhvaryu, etc. — p. 721
+
+Explanation of the meaning of the words ⟦ಅಂಧಃ⟧ and ⟦ಆಮತ್ರ⟧ — p. 722
+
+The interpretation and explanation of the ṛk ⟦ಅಧ್ವರ್ಯವೋ ಭರತ⟧ by the commentators on the Nirukta — p. 724
+
+Explanation of the meaning of the word vṛtra — p. 727
+
+Indra's slaying of the asuras Uraṇa and Arbuda — p. 731
+
+Indra's slaying of the asuras Aśva, Śuṣṇa, Vipu, Namuci and Rudhikrā — p. 733
+
+Description of the slaying of the asura Namuci — p. 735
+
+An account of Indra destroying the hundred cities of the asura named Śambara — p. 739
+
+Matters concerning Kutsa, Āyu and Atithigva — p. 741
+
+The procedure for preparing the soma juice, etc. — p. 744
+
+Etymological explanation, etc., of the words ⟦ಊರ್ದರ⟧ and ⟦ಕೃದರ⟧ — p. 750
+
+**15 — The fifteenth sūkta, beginning ⟦ಪ್ರ ಘಾ ಸ್ವಸ್ಯ⟧** — p. 753
+
+The application (viniyoga) of the sūkta — p. 753
+
+The ṛṣi, deity and metre — p. 754
+
+A description of the many heroic deeds performed by Indra in the exhilaration produced by drinking soma, etc. — p. 755
+
+An account of Indra protecting Dabhīti — p. 761
+
+An account of Indra shattering the chariot of the goddess Uṣas — p. 766
+
+An account of Indra protecting the sage Parāvṛk, who was lame and blind, by giving him legs and eyes — p. 769
+
+**16 — The sixteenth sūkta, beginning ⟦ಪ್ರ ವಃ ಸತಾಂ⟧** — p. 774
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 774
+
+The point that Indra is the greatest among all the gods — p. 776
+
+Explanation of the meaning of the word ⟦ಕೋಣಿ⟧ — p. 780
+
+The unobstructed power of movement of Indra's chariot, etc. — p. 781
+
+Explanation of the word ⟦ವೃಷಭ⟧ — p. 783
+
+Etymology and explanation of the meaning of the word ⟦ಉತ್ಸ⟧ — p. 789
+
+Explanation of the word ⟦ಶತಕ್ರುತು⟧ — p. 792
+
+**17 — The seventeenth sūkta, beginning ⟦ತದಸ್ಮೈ ನವ್ಯಂ⟧** — p. 795
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 795
+
+Explanation of the meaning of the word ⟦ಅಂಗಿರಸ್ವತ್⟧ — p. 797
+
+Explanation of the word ⟦ಗೋತ್ರ⟧ — p. 798
+
+Explanation of the words ⟦ಮಜ್ಜನಾ⟧, ⟦ಪ್ರವಯಾಃ⟧, ⟦ಆತ್⟧, etc. — p. 804
+
+An account of Indra making the mountains stand firm on the earth, etc. — p. 807
+
+An account of Indra slaying the asura named Krivi, etc. — p. 810
+
+Explanation of the meaning of the word ⟦ಅಮಾಜೂಃ⟧ — p. 812
+
+**18 — The eighteenth sūkta, beginning ⟦ಪ್ರಾತಾ. ರಥಃ⟧** — p. 817
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 817
+
+The twofold explanation of the meaning of the ṛk ⟦ಪ್ರಾತಾ ರಥಃ⟧ — p. 819
+
+Explanation of the words ⟦ತ್ರಿಕಶಃ⟧, ⟦ಸಪ್ತರಶ್ಮಿ⟧ and ⟦ದಶಾರಿತ್ರಃ⟧ — p. 820
+
+The meaning of the word ⟦ಶುನಹೋತ್ರ⟧ — p. 830
+
+**19 — The nineteenth sūkta, beginning ⟦ಅಪಾಯ್ಯಸ್ಯ⟧** — p. 836
+
+The application (viniyoga) of the sūkta — p. 836
+
+The ṛṣi, deity and metre — p. 837
+
+Explanation of the meaning of the word ⟦ಅಂಧಃ⟧, etc. — p. 839
+
+An account of the ṛṣi named Etaśa — p. 845
+
+An account of Indra helping the sage Etaśa, who was fighting with Sūrya, etc. — p. 846
+
+An account of the asura named Pīyu — p. 851
+
+**20 — The twentieth sūkta, beginning ⟦ವಯಂ ತೇ ವಯಃ⟧** — p. 854
+
+The application (viniyoga) of the sūkta — p. 854
+
+The ṛṣi, deity and metre — p. 855
+
+The friendship between Indra and the Aṅgirases — p. 864
+
+An account of the gods giving strength to Indra for the slaying of Vṛtra — p. 871
+
+**21 — The twenty-first sūkta, beginning ⟦ವಿಶ್ವಜಿತೇ⟧** — p. 873
+
+The application (viniyoga) of the sūkta — p. 873
+
+The ṛṣi, deity and metre — p. 874
+
+Explanation of the meaning of the words ⟦ಜನಂಸಹಃ⟧, ⟦ವೃತಂಚಯಃ⟧, etc. — p. 881
+
+Explanation of the words ⟦ಅನಾನುದಃ⟧, ⟦ವೃಷಭಃ⟧, etc. — p. 883
+
+**22 — The twenty-second sūkta, beginning ⟦ತ್ರಿಕದ್ರುಕೇಷು⟧** — p. 890
+
+The application (viniyoga) of the sūkta — p. 890
+
+The ṛṣi, deity and metre — p. 891
+
+The companionship of Indra and Viṣṇu, etc. — p. 893
+
+An account of Indra slaying the asura named Krivi, etc. — p. 897
+
+**23 — The twenty-third sūkta, beginning ⟦ಗಣಾನಾಂ ತ್ವಾ⟧** — p. 902
+
+The application (viniyoga) of the sūkta — p. 902
+
+The ṛṣi, deity and metre — p. 903
+
+A detailed account of the deities Brahmaṇaspati and Bṛhaspati, etc. — p. 904
+
+The difference in the meaning of the word ⟦ಗಣಪತಿ⟧ in the Vedas and in the Purāṇas, etc. — p. 912
+
+Etymology and explanation of the meaning of the word ⟦ಕವಿ⟧ — p. 913
+
+The point that Bṛhaspati is the author of all the mantras — p. 917
+
+Explanation of the meaning of the words ⟦ಪರಿರಪಃ⟧, ⟦ಗೋತ್ರಭಿದಂ⟧, etc. — p. 919
+
+Discussion of the meaning of the word ⟦ಅಂಹಃ⟧ — p. 921
+
+The various meanings of the word ⟦ವ್ರತ⟧ — p. 925
+
+Etymology and explanation of the meaning of the words ⟦ಆರಾತಿ⟧, ⟦ವೃಕ⟧ and ⟦ಅನಾಗಸಃ⟧ — p. 927
+
+Explanation of the meaning of the ṛk ⟦ಬೃಹಸ್ಪತೇ ಅತಿ ಯದರ್ಯಃ⟧, with critical discussion, and the application (viniyoga) of this ṛk and discussion of its meaning as stated in the Aitareya Brāhmaṇa, etc. — p. 942
+
+Etymology and explanation of the meaning of the word ⟦ಸ್ತೇನ⟧, etc. — p. 947
+
+Etymology of the word ⟦ಸಾಮ⟧, etc. — p. 947
+
+### The sixth adhyāya of the second aṣṭaka is concluded
+
+---
+
 ## Sūkta 6 (Maṇḍala 2)
 
 *The sixth sūkta.*

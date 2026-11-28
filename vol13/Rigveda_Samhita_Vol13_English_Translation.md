@@ -108,6 +108,356 @@ The seer of sūktas 166–183 in this part of the Ṛksaṃhitā is Agastya, son
 
 Once, when Agastya said that the oblation should be offered only to the Marut deities, leaving out Indra, Indra became angry; the pacifying of that anger is what is discussed in Ṛ. Saṃ. 1-165; 1-170; 1-171. This matter is described not only in the Ṛgveda but also at Tai. Saṃ. 7-5-5-2; Tai. Brā. 2-7-11-1; Maitrāyaṇīya Saṃhitā 2-1-8; Kāṭhaka Saṃhitā 10-11; Pañcaviṃśa Brāhmaṇa 21-14-5; Aitareya Brāhmaṇa 5-16; Kauṣītaki Brāhmaṇa 26-9. In Ṛ. Saṃ. 1-179 there is an entertaining conversation between this seer and his wife Lopāmudrā on conjugal matters. In Ṛ. Saṃ. 1-117-11 it is said that he was priest to a king named Khela, and there is mention of his praying to the Aśvin deities to set right the leg of a woman named Viśvalā, broken in battle. On the basis of Ṛ. Saṃ. 7-33-10, 13 it can be said that this Agastya was a son of Mitra and Varuṇa, and hence a brother of the seer Vasiṣṭha. This seer is mentioned not only in the Ṛks above but also at Ṛ. Saṃ. 7-5-26; 10-60-6; Atharvaveda 2-32-3; 4-37-1; 18-3-15; Maitrāyaṇīya Saṃhitā 4-2-9.
 
+## Table of Contents
+
+### The Fourth Chapter in the Second Aṣṭaka
+
+### Sūktas 166–183 of the First Maṇḍala
+
+**166 — The one hundred and sixty-sixth sūkta, beginning ⟦ತನ್ನು ವೋಚಾಮ⟧** — p. 1
+
+A brief introduction to the sage Agastya — p. 1
+
+The ṛṣi, deities and metres of the sūkta — p. 3
+
+Derivation of the word ⟦ವಿದಥ⟧ and explanation of its meaning — p. 9
+
+The question of the Marut deities being sons of Rudra — p. 13
+
+Explanation of the meaning of the word ⟦ಹರ್ಮ್ಯ⟧, etc. — p. 21
+
+Explanation of the meanings of words such as ⟦ಸ್ಕಂಭದೇಷ್ಠ⟧, ⟦ಅನವಭ್ರರಾಧಸಃ⟧ and ⟦ಆಲಾತೃಣಾಸಃ⟧, etc. — p. 33
+
+The various meanings of the word ⟦ಅರ್ಕ⟧ — p. 35
+
+Derivation of the word ⟦ರಥ⟧ and explanation of its meaning — p. 42
+
+Opinions of English scholars on the meaning of words such as ⟦ವೃಷಖಾದಯಃ⟧ and ⟦ಖಾದಿ⟧ — p. 43
+
+The meaning of the word ⟦ಅಂಸ⟧, etc. — p. 45
+
+Explanation of words such as ⟦ರುಕ್ಷ್ಮ⟧, ⟦ರಭಸ⟧ and ⟦ಕ್ಷುರ⟧, etc. — p. 49
+
+Explanation of the meaning of the word ⟦ವ್ರತ⟧ — p. 57
+
+Explanation of the word ⟦ಜಾಮಿ⟧ — p. 64
+
+**167 — The one hundred and sixty-seventh sūkta, beginning ⟦ಸಹಸ್ರಂ ತೇ⟧** — p. 73
+
+The ṛṣi, deities and metres of the sūkta — p. 73
+
+Derivation of the word ⟦ಇಂದ್ರ⟧, etc. — p. 75
+
+Derivation of the word ⟦ಸಮುದ್ರ⟧ — p. 78
+
+The various meanings of the word ⟦ರೋದಸೀ⟧ — p. 86
+
+The various usages of the word ⟦ಚಿತ್⟧, etc. — p. 99
+
+**168 — The one hundred and sixty-eighth sūkta, beginning ⟦ಯಜ್ಞಾಯಜ್ಞಾ⟧** — p. 113
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 113
+
+Explanation of the meanings of words such as ⟦ತುರ್ವಣಿ⟧ and ⟦ಸುವೃಕ್ತಿ⟧, etc. — p. 115
+
+Explanation of the word ⟦ಋಷ್ಟಿ⟧, etc. — p. 128
+
+Explanation of the meaning of the word ⟦ರಜಸ್⟧ — p. 131
+
+Explanation of words such as ⟦ಪವಿಃ⟧ and ⟦ಸಿಂಧವಃ⟧, etc. — p. 139
+
+Explanation of the word ⟦ಪೃಶ್ನಿ⟧ — p. 142
+
+**169 — The one hundred and sixty-ninth sūkta, beginning ⟦ಮಹಶ್ಚಿತ್ತ್ವಂ⟧** — p. 146
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 146
+
+The question of the origin of the Marut deities, etc. — p. 148
+
+Discussion of the meaning of the word ⟦ಸನೇಮಿ⟧ — p. 156
+
+The meaning of the word ⟦ದಕ್ಷಿಣಾ⟧, etc. — p. 160
+
+The various meanings of the word ⟦ಪೃಥಿವೀ⟧ — p. 167
+
+Explanation of the meaning of the word ⟦ವಿಶ್ವಜನ್ಯಾ⟧, etc. — p. 174
+
+**170 — The one hundred and seventieth sūkta, beginning ⟦ನ ನೂನಮಸ್ತಿ⟧** — p. 176
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 176
+
+The various meanings of the word ⟦ನೂನಂ⟧ — p. 178
+
+Yāska's etymological explanation (nirvacana) of the ṛk ⟦ನ ನೂನಂ⟧ — p. 179
+
+The words of the sage Agastya in the dialogue between Indra and Agastya — p. 182
+
+The words of Indra — p. 184
+
+The various meanings of the word ⟦ಅಮೃತ⟧ — p. 187
+
+The many meanings of the word ⟦ವಸು⟧ — p. 190
+
+**171 — The one hundred and seventy-first sūkta, beginning ⟦ಪ್ರತಿ ವ ಏನಾ⟧** — p. 192
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 192
+
+The reason for the displeasure that arose between Indra and Agastya, etc. — p. 193
+
+Explanation of the meaning of the word ⟦ತುರ⟧ — p. 196
+
+Explanation of the meaning of the word ⟦ಸುಮತಿ⟧, etc. — p. 197
+
+The usage of the word ⟦ಮಘವತ್⟧ and explanation of its meaning — p. 205
+
+Explanation of the word ⟦ವನ⟧ — p. 207
+
+The companionship between Indra and the Maruts, the help the Maruts gave to Indra, etc. — p. 210
+
+The repentance of the sage Agastya — p. 213
+
+The various meanings and usages of the words ⟦ಮಾನಾಸಃ⟧ and ⟦ಮಾನ್ಯ⟧, etc. — p. 215
+
+Explanation of the meaning of the word ⟦ವೃಷಭ⟧, etc. — p. 219
+
+Rendering of the meaning of the word ⟦ನೈನ್⟧ — p. 222
+
+The various meanings and usages of the word ⟦ವೃಜನ⟧ — p. 223
+
+The use of ⟦ಉದರ್ಕ⟧ or repetitions (abhyāsa), etc. — p. 225
+
+**172 — The one hundred and seventy-second sūkta, beginning ⟦ಚಿತ್ರೋ ವೋಽಸ್ತು⟧** — p. 226
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 226
+
+The usage of words such as ⟦ಏವೈಃ⟧ and ⟦ಏವಾಸಃ⟧, etc. — p. 228
+
+Discussion of the meaning of the word ⟦ಸುದಾನು⟧ — p. 228
+
+Rendering of the meaning of the word ⟦ಅಹಿಭಾನವಃ⟧ — p. 230
+
+Discussion of the meaning of the word ⟦ತೃಣಸ್ಕಂದಸ್ಯ⟧ — p. 234
+
+**173 — The one hundred and seventy-third sūkta, beginning ⟦ಗಾಯತ್ಸಾಮ⟧** — p. 236
+
+The application (viniyoga) of the sūkta — p. 236
+
+The ṛṣi, deities and metres — p. 237
+
+The nature and explanation of the Marutvatīya-śastra — p. 238
+
+Derivation of the word ⟦ನಭನ್ಯಂ⟧, etc. — p. 240
+
+Etymological explanation, derivation and rendering of the meaning of the word ⟦ಸಾಮ⟧, etc. — p. 242
+
+Derivation of the form and explanation of the meaning of the word ⟦ಧೇನು⟧ — p. 245
+
+The various meanings and usages of the word ⟦ಸ್ವಃ⟧, with examples — p. 246
+
+The various meanings and usages of the words ⟦ವೃಷಾ⟧, ⟦ವೃಷಭಃ⟧ and ⟦ವೃಷಣ⟧, with examples — p. 252
+
+Explanation of the meaning of the words ⟦ಮೃಗಃ⟧, ⟦ಜುಗುರ್ಯಾತ್⟧, ⟦ಗೂರ್ತ⟧ and others — p. 255
+
+The meanings and usages of the word ⟦ಹೋತಾ⟧ — p. 258
+
+Explanation of the meaning of the words ⟦ನಕ್ಷತ್⟧, ⟦ಶರತ್⟧ and others — p. 260
+
+Explanation of the words ⟦ಚ್ಯಾತ್ಮ⟧, ⟦ದಸ್ಯ⟧ and others — p. 264
+
+Derivation of the form of the word ⟦ನಾಸತ್ಯಾ⟧, etc. — p. 265
+
+Explanation of the meaning of the word ⟦ತಕ್ಷ್ಯ⟧ — p. 272
+
+Meaning, derivation and usage of the word ⟦ಸ್ವಧಾ⟧, etc. — p. 273
+
+The various meanings and usages of the word ⟦ರೋದಸೀ⟧; and ⟦ರೋದಸೀ⟧
+
+the idea that it is the name of Rudra's consort, etc.; a critical discussion of these matters — p. 275
+
+Discussion of the meaning of the word ⟦ಸೂರಿ⟧, its etymology, usage, etc. — p. 281
+
+Discussion of the three savanas — p. 285
+
+The stotra and śastra mantras used in the three savanas, namely ⟦ಪ್ರಾತಃಸವನ⟧, ⟦ಮಾಧ್ಯಂದಿನಸವನ⟧ and ⟦ತೃತೀಯಸವನ⟧ — p. 290
+
+Detailed explanation of the word ⟦ಸಮುದ್ರ⟧, etc. — p. 291
+
+Explanation of the word ⟦ಅವಯಾಃ⟧, etc. — p. 305
+
+Derivation of the form and explanation of the word ⟦ಜೀರದಾನು⟧ — p. 309
+
+**174 — The one hundred and seventy-fourth sūkta, beginning ⟦ತ್ವಂ ರಾಜೇಂದ್ರ⟧—** — p. 313
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 313
+
+The various meanings and usages of the word ⟦ಅಸುರ⟧ — p. 315
+
+Explanation of the words ⟦ಸತ್ಪತಿ⟧, ⟦ಸತ್ಯ⟧ and others — p. 317
+
+Discussion of the king named Purukutsa — p. 323
+
+Explanation of the meaning of the word ⟦ಯೋನಿ⟧, with examples — p. 331
+
+Discussion of Kutsa — p. 335
+
+The various meanings of the word ⟦ಆಯುಃ⟧ — p. 343
+
+Explanation of the word ⟦ಸ್ವಸ್ತಿ⟧ — p. 356
+
+**175 — The one hundred and seventy-fifth sūkta, beginning ⟦ಮತ್ಸ್ಯಪಾಯಿ⟧—** — p. 361
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 361
+
+Discussion of the svara-sāman — p. 363
+
+Explanation of the word ⟦ದಸ್ಯು⟧, etc. — p. 374
+
+The various meanings of the word ⟦ಕೆವಿ⟧, etc. — p. 377
+
+The matter of Kutsa and the asura Śuṣṇa, etc. — p. 380
+
+Detailed explanation of the word ⟦ಕ್ರತು⟧ — p. 385
+
+The distinctive features and nature of the ⟦ನಿವಿದ್⟧ mantras — p. 390
+
+**176 — The one hundred and seventy-sixth sūkta, beginning ⟦ಮತ್ಸಿ ನೋ⟧—** — p. 397
+
+Discussion of Indra's drinking of Soma, etc. — p. 397
+
+Explanation of the words ⟦ಜರ್ಷಣಿ⟧ and ⟦ಸ್ವಧಾ⟧ — p. 402
+
+Discussion of who the five peoples (Pañcajanas) are — p. 407
+
+Explanation of the word ⟦ಸೂರಿ⟧, etc. — p. 412
+
+Detailed explanation of the words ⟦ದ್ವಿಬರ್ಹಸಃ⟧, ⟦ಅರ್ಕ⟧ and others — p. 416
+
+The nature of the ⟦ನಿವಿದ್⟧ and ⟦ಉಕ್ತ⟧ mantras, etc. — p. 421
+
+**177 — The one hundred and seventy-seventh sūkta, beginning ⟦ಆ ಚರ್ಷಣಿಪ್ರಾ⟧—** — p. 427
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 427
+
+Explanation of the words ⟦ಚರ್ಷಣಿ⟧, ⟦ಕೃಷ್ಣಿ⟧ and others — p. 429
+
+The distinctive features of the word ⟦ವೃಷನ್⟧, etc. — p. 436
+
+Explanation of the word ⟦ಹಾರಿಯೋಜನ⟧ — p. 440
+
+Explanation of the word ⟦ಕಾರೋಃ⟧ — p. 445
+
+**178 — The one hundred and seventy-eighth sūkta, beginning ⟦ಯದ್ಧ ಸ್ಯಾ ತೇ⟧—** — p. 446
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 446
+
+The various meanings of the words ⟦ಶ್ರುಷ್ಟಿ⟧ and ⟦ಆಯುಃ⟧ — p. 448
+
+The various usages of the word ⟦ಯೋನಿ⟧ — p. 455
+
+Discussion of the meaning of the word ⟦ಸಮರ್ಯ⟧ — p. 463
+
+**179 — The one hundred and seventy-ninth sūkta, beginning ⟦ಪೂರ್ವೀರಹಂ⟧—** — p. 468
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 468
+
+The conversation between Lopāmudrā and the sage Agastya, etc. — p. 470
+
+Lopāmudrā's entreaty to Agastya concerning conjugal union — p. 473
+
+Discussion of the meaning of the word ⟦ಋತಸಾಪ⟧ — p. 474
+
+Agastya's reply to Lopāmudrā, and related matters — p. 479
+
+The account of Agastya and Lopāmudrā according to the Bṛhaddevatā — p. 483
+
+Agastya's disciple overhears the secret conversation of his teacher and the teacher's wife and expresses remorse, etc. — p. 488
+
+The explanation of the authors of the Bṛhaddevatā concerning Agastya being the son of Mitra and Varuṇa, etc. — p. 492
+
+The nature of the ṛṣis, etc. — p. 494
+
+**180 — The one hundred and eightieth sūkta, beginning ⟦ಯುವೋ ರಜಾಂಸಿ⟧—** — p. 496
+
+The application (viniyoga) of the sūkta — p. 496
+
+The ṛṣi, deity and metre — p. 497
+
+The various meanings of the word ⟦ರಜಃ⟧, with examples — p. 499
+
+The nature of the chariot of the Aśvin deities — p. 503
+
+Explanation of the word ⟦ಹ್ಯಾರಃ⟧ — p. 507
+
+How the Aśvin deities made the cow of the royal sage Śayu yield milk, etc. — p. 509
+
+The account of the Aśvins helping the sage Atri — p. 512
+
+The nature of ⟦ಘರ್ಮ⟧ and ⟦ಪ್ರವರ್ಗ್ಯ⟧, etc. — p. 516
+
+The account of the Aśvins rescuing Bhujyu, the son of Tugra, from the midst of the sea — p. 523
+
+Explanation of the various meanings of the word ⟦ಪುರಂಧಿ⟧ — p. 528
+
+The account of the asuras called ⟦ಪಣಿ⟧ — p. 536
+
+Etymology of the word ⟦ರುದ್ರ⟧, etc. — p. 541
+
+Discussion of the role of the Aśvins in the conduct of the sacrifice — p. 545
+
+**181 — The one hundred and eighty-first sūkta, beginning ⟦ಕದು ಪ್ರೇಷ್ಠೌ⟧** — p. 551
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 551
+
+The account of the Aśvins completing the sacrifice of the gods, etc. — p. 553
+
+Discussion of the horse of Varuṇa — p. 557
+
+Discussion of the meaning of the word ⟦ಧಿಷ್ಟಾ⟧, and its usage — p. 559
+
+Inquiry into the question of who the Aśvins are and what their nature is, etc. — p. 566
+
+Discussion of the origin of the Aśvins, etc. — p. 568
+
+The manner of travel of the chariot of the Aśvins — p. 573
+
+The account of the Aśvins being described as creators — p. 581
+
+**182 — The one hundred and eighty-second sūkta, beginning ⟦ಅಭೂದಿದಂ⟧** — p. 591
+
+The application (viniyoga) of the sūkta — p. 591
+
+The ṛṣi, deities and metres — p. 592
+
+Etymology and explanation of the meaning of the word ⟦ಇಂದ್ರ⟧ — p. 598
+
+The story of the sage Dadhīci — p. 601
+
+The various meanings and usages of the word ⟦ಸಿಂಧು⟧ — p. 612
+
+The account of the Aśvins rescuing, by means of four boats, the king Bhujyu who was sinking in the midst of the sea — p. 616
+
+The account of how the sage Agastya came by the name Mānya — p. 621
+
+**183 — The one hundred and eighty-third sūkta, beginning ⟦ತಂ ಯುಂಜಾಥಾಂ⟧** — p. 624
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 624
+
+Description of the chariot of the Aśvins, etc. — p. 626
+
+Explanation of the meanings of words such as ⟦ತ್ರಿಚಕ್ರ⟧ and ⟦ತ್ರಿಧಾತು⟧ — p. 628
+
+Explanation of the word ⟦ವರ್ತಿ⟧ — p. 635
+
+The various meanings and examples of the word ⟦ವೃಕ⟧, etc. — p. 638
+
+The account of the Aśvins protecting Purumīḷha, Atri and Gotama; the story of Purumīḷha, etc. — p. 643
+
+The story of Gotama, the son of Rahūgaṇa — p. 647
+
+Description of the paths of the gods (devayāna) and of the fathers (pitṛyāṇa), etc. — p. 652
+
+---
+
 ## Sūkta 166 (Maṇḍala 1)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)

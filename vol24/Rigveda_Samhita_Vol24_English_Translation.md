@@ -20,6 +20,162 @@ Court Mahāvidvān.
 
 ### Printed p. 1
 
+## Table of Contents
+
+### The Second Adhyāya of the Sixth Aṣṭaka. The sūktas of the Eighth Maṇḍala.
+
+**21 — The twenty-first sūkta, beginning ⟦ವಯಮು ತ್ವಾ⟧** — p. 2
+
+**22 — The twenty-second sūkta, beginning ⟦ಓ ತ್ಯಮಹ್ವೇ⟧** — p. 23
+
+**23 — The twenty-third sūkta, beginning ⟦ಈಳಿಷ್ವಾ ಹಿ⟧** — p. 43
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಸಖಾಯ ಆ⟧** — p. 72
+
+**25 — The twenty-fifth sūkta, beginning ⟦ತಾ ವಾಂ ವಿಶ್ವಸ್ಯ⟧** — p. 106
+
+Etymological explanation of the word ⟦ಹರಯಾಣಃ⟧. — p. 128
+
+**26 — The twenty-sixth sūkta, beginning ⟦ಯುವೋರು⟧** — p. 131
+
+Explanation of the meaning of the word ⟦ವಾಹಿಷ್ಠಃ⟧, its etymology, etc. — p. 147
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಅಗ್ನಿರುಕ್ಥೆ⟧** — p. 158
+
+Etymological explanation of the word ⟦ರಿಶಾದಸಃ⟧, etc. — p. 169
+
+**28 — The twenty-eighth sūkta, beginning ⟦ಯೇ ತ್ರಿಂಶತಿ⟧** — p. 183
+
+The matter of the seven groups among the Marut deities. — p. 189
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಬಭ್ರುರೇಕಃ⟧** — p. 189
+
+**30 — The thirtieth sūkta, beginning ⟦ನಹಿ ವೋ ಅಸ್ತಿ⟧** — p. 198
+
+**31 — The thirty-first sūkta, beginning ⟦ಯೋ ಯಜಾತಿ⟧** — p. 203
+
+### Here ends the Second Adhyāya of the Sixth Aṣṭaka.
+
+### The Third Adhyāya.
+
+**32 — The thirty-second sūkta, beginning ⟦ಪ್ರ ಕೃತಾನಿ⟧** — p. 225
+
+Explanation of the word ⟦ಋಜೀಷ⟧. — p. 227
+
+Etymological explanation of the word ⟦ತೂರ್ಣಾಶ⟧, etc. — p. 230
+
+Etymology and explanation of the meaning of the words ⟦ಸೃಪ್ರಃ⟧ and ⟦ಬೃಬದುಕ್ಥಂ⟧. — p. 236
+
+Explanation of the word ⟦ಆಂತರಾಭರಃ⟧. — p. 238
+
+The matter of the debts and obligations a twice-born man must discharge, etc. — p. 242
+
+Discussion of the sale of Soma. — p. 246
+
+**33 — The thirty-third sūkta, beginning ⟦ವಯಂ ಘ ತ್ವಾ⟧** — p. 256
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಏಂದ್ರ ಯಾಹಿ ಹರಿಭಿಃ⟧** — p. 276
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಅಗ್ನಿನೇಂದ್ರೇಣ⟧** — p. 294
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಅವಿತಾಸಿ ಸುನ್ವತಃ⟧** — p. 319
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಪ್ರೇದಂ ಬ್ರಹ್ಮ⟧** — p. 329
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಯಜ್ಞಸ್ಯ ಹಿ⟧** — p. 337
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಅಗ್ನಿಮಸ್ತೋಷಿ⟧** — p. 346
+
+**40 — The fortieth sūkta, beginning ⟦ಇಂದ್ರಾಗ್ನೀ ಯುವಂ⟧** — p. 359
+
+**41 — The forty-first sūkta, beginning ⟦ಅಸ್ಮಾ ಊ ಷು⟧** — p. 374
+
+The Nirukta of the Ṛk beginning ⟦ಶಮೂ ಷು ಸಮನಾ⟧. — p. 377
+
+**42 — The forty-second sūkta, beginning ⟦ಅಸ್ತಭ್ನಾದ್ದ್ಯಾಂ⟧** — p. 389
+
+**43 — The forty-third sūkta, beginning ⟦ಇಮೇ ವಿಪ್ರಸ್ಯ⟧** — p. 395
+
+Etymological explanation of the words ⟦ಶೀರಂ⟧ and ⟦ಪಾವಕಶೋಚಿಷಂ⟧. — p. 422
+
+**44 — The forty-fourth sūkta, beginning ⟦ಸಮಿಧಾಗ್ನಿಂ ದುವಸ್ಯತ⟧** — p. 424
+
+**45 — The forty-fifth sūkta, beginning ⟦ಆ ಘಾ ಯೇ ಅಗ್ನಿಂ⟧** — p. 450
+
+Etymology and explanation of the meaning of the word ⟦ಆನುಷಕ್⟧. — p. 452
+
+Etymology and explanation of the meaning of the word ⟦ರಂಭ⟧. — p. 468
+
+Yāska's Nirukta on the Ṛk beginning ⟦ಕೋ ನು ಮರ್ಯಾ⟧. — p. 483
+
+### Here ends the Third Adhyāya of the Sixth Aṣṭaka.
+
+### The Fourth Adhyāya.
+
+**46 — The forty-sixth sūkta, beginning ⟦ತ್ವಾವತಃ ಪುರೂವಸೋ⟧** — p. 489
+
+The application (viniyoga) of the sūkta, the seer, deity and metres, etc. — p. 490
+
+**47 — The forty-seventh sūkta, beginning ⟦ಮಹಿ ವೋ ಮಹತಾಂ⟧** — p. 525
+
+**48 — The forty-eighth sūkta, beginning ⟦ಸ್ವಾದೋರಭಕ್ಷಿ⟧** — p. 547
+
+The Nirukta and explanation of the meaning of the Ṛk beginning ⟦ಇಷಿರೇಣ ತೇ⟧. — p. 555
+
+Etymological explanation of the word ⟦ವಾಸರಾಣಿ⟧, etc. — p. 556
+
+Etymological explanation of the word ⟦ಋದೂದರೇಣ⟧. — p. 560
+
+### The Vālakhilya Sūktas.
+
+Introduction to the Vālakhilya Sūktas. — p. 567
+
+**49 — The forty-ninth sūkta, beginning ⟦ಅಭಿ ಪ್ರ ವಃ⟧** — p. 569
+
+**50 — The fiftieth sūkta, beginning ⟦ಪ್ರ ಸು ಶ್ರುತಂ⟧** — p. 580
+
+**51 — The fifty-first sūkta, beginning ⟦ಯಥಾ ಮನೌ⟧** — p. 594
+
+**52 — The fifty-second sūkta, beginning ⟦ಯಥಾ ಮನೌ ವಿವಸ್ವತಿ⟧** — p. 603
+
+**53 — The fifty-third sūkta, beginning ⟦ಉಪಮಂ ತ್ವಾ⟧** — p. 615
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಏತತ್ತ ಇಂದ್ರ⟧** — p. 625
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಭೂರೀದಿಂದ್ರಸ್ಯ⟧** — p. 634
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಪ್ರತಿ ತೇ ದಸ್ಯವೇ⟧** — p. 639
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಯುವಂ ದೇವಾ⟧** — p. 645
+
+**58 — The fifty-eighth sūkta, beginning ⟦ಯುಮೃತ್ವಿಜೋ⟧** — p. 651
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಇಮಾನಿ ವಾಂ⟧** — p. 656
+
+**60 — The sixtieth sūkta, beginning ⟦ಅಗ್ನ ಆ ಯಾಹಿ⟧** — p. 665
+
+**61 — The sixty-first sūkta, beginning ⟦ಉಭಯಂ ಶೃಣವಚ್ಚ⟧** — p. 687
+
+Explanation of the meaning and etymology of the word ⟦ಜಲ್ಲವಃ⟧. — p. 700
+
+**62 — The sixty-second sūkta, beginning ⟦ಪ್ರೋ ಅಸ್ಮೈ⟧** — p. 709
+
+**63 — The sixty-third sūkta, beginning ⟦ಸ ಪೂರ್ವ್ಯೋ ಮಹಾನಾಂ⟧** — p. 722
+
+**64 — The sixty-fourth sūkta, beginning ⟦ಉತ್ತ್ವಾ ಮಂದಂತು⟧** — p. 735
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಯದಿಂದ್ರ ಪ್ರಾಕ್⟧** — p. 746
+
+**66 — The sixty-sixth sūkta, beginning ⟦ತರೋಭಿರ್ವೋ⟧** — p. 757
+
+Etymology and explanation of the meaning of the word ⟦ಬೇಕನಾಟಾನ್⟧, etc. — p. 771
+
+**67 — The sixty-seventh sūkta, beginning ⟦ತ್ಯಾನ್ನು ಕ್ಷತ್ರಿಯಾನ್⟧** — p. 776
+
+Etymology and explanation of the meaning of the word ⟦ಅಭಿಧೇತನ⟧. — p. 781
+
+---
+
 ## Sūkta 21 (Maṇḍala 8)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)

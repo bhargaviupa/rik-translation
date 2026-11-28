@@ -33,7 +33,11 @@ SYS = ("You translate the front matter of a Kannada edition of the Ṛgveda-sa�
        "Add no remarks of your own.")
 
 def main():
-    a = sys.argv[1:]; vol = int(a[0]); cfg = rvlib.Cfg(str(vol))
+    a = sys.argv[1:]; vol = int(a[0])
+    if pathlib.Path(ROOT, f'vol{vol}', 'volcfg.json').exists(): cfg = rvlib.Cfg(str(vol))
+    else:          # a legacy volume (Vols 1-10) has no volcfg.json: the supplied md is named in pubcfg.json
+        pc = json.loads(pathlib.Path(ROOT, f'vol{vol}', 'pubcfg.json').read_text(encoding='utf8'))
+        cfg = type('LegacyCfg', (), {'source': [pc['supplied_md']], 'd': {}})()
     opt = lambda k, n=1: a[a.index(k) + 1: a.index(k) + 1 + n] if k in a else None
     model = (opt('--model') or ['claude-sonnet-5-5'])[0]
     md = pathlib.Path(ROOT, cfg.source[0].split('@')[0]).read_text(encoding='utf8').split('\n')
@@ -67,12 +71,13 @@ def main():
             total += c; out += d
         if [x['src'] for x in out] != [x['src'] for x in items]: sys.exit('the contents answer does not match the input (src order/count)')
         pathlib.Path(ROOT, f'vol{vol}', 'contents_en.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf8')
-        fe['contents'] = {'heading': ['॥ Śrīḥ ॥', f'Contents of the {cfg.d.get("vol_ordinal", str(vol) + "th")} Volume of the Ṛgveda-saṃhitā'], 'page_note': 'Page numbers are the pages of this book.'}
+        fe['contents'] = {'heading': ['॥ Śrīḥ ॥', f'Contents of the {cfg.d.get("vol_ordinal", f"{vol}{'th' if 10 <= vol % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(vol % 10, 'th')}")} Volume of the Ṛgveda-saṃhitā'], 'page_note': 'Page numbers are the pages of this book.'}
     fe['_doc'] = 'English front matter of the volume (api_frontmatter.py; a draft for the editor). Strings may contain {{fn: text}} = a footnote. Read by publish/volbook.py (English PDF).'
     p = pathlib.Path(ROOT, f'vol{vol}', 'frontmatter_en.json')
     old = json.loads(p.read_text(encoding='utf8')) if p.exists() else {}
     old.update(fe); p.write_text(json.dumps(old, ensure_ascii=False, indent=1), encoding='utf8')
     cost = os.path.join(ROOT, f'vol{vol}', 'parts', 'batch_costs.md')
+    os.makedirs(os.path.dirname(cost), exist_ok=True)
     open(cost, 'a', encoding='utf8').write(f'| front matter (board, abbreviations, contents) | {model} direct | {sum(k in fe for k in ("board", "abbreviations", "contents"))} requests | | ${total:.3f} |\n')
     print(f'written vol{vol}/frontmatter_en.json (+ contents_en.json); cost ${total:.3f}')
 
