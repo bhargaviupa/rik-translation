@@ -25,6 +25,276 @@ Chief Court Scholar
 
 ### Printed p. 1
 
+## Table of Contents
+
+### The Fifth Adhyāya of the Sixth Aṣṭaka.
+
+### The Sūktas of the Eighth Maṇḍala.
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಆ ತ್ವಾ ರಥಂ⟧** — p. 1
+
+The application (viniyoga) of the sūkta, the seer, deity and metres, explanation of the meaning, etc. — p. 2
+
+**69 — The sixty-ninth sūkta, beginning ⟦ಪ್ರಪ್ರ ವಃ⟧** — p. 22
+
+The Nirukta explanation of the Ṛk ⟦ಸುದೇವೋ ಅಸಿ ವರುಣ⟧. — p. 37
+
+**70 — The seventieth sūkta, beginning ⟦ಯೋ ರಾಜಾ⟧** — p. 44
+
+**71 — The seventy-first sūkta, beginning ⟦ತ್ವಂ ನೋ ಅಗ್ನೇ⟧** — p. 62
+
+**72 — The seventy-second sūkta, beginning ⟦ಹವಿಷ್ಕೃಣುಧ್ವಂ⟧** — p. 79
+
+**73 — The seventy-third sūkta, beginning ⟦ಉದೀರಾಥಾಂ⟧** — p. 98
+
+**74 — The seventy-fourth sūkta, beginning ⟦ವಿಶೋವಿಶೋ ವಃ⟧** — p. 114
+
+**75 — The seventy-fifth sūkta, beginning ⟦ಯುಕ್ಷ್ವಾ ಹಿ ದೇವಹೂತಮಾನ್⟧** — p. 130
+
+Explanation of the meaning of the words ⟦ಸಮಂ⟧ and ⟦ಸಮಸ್ಯ⟧. — p. 139
+
+Explanation of the Ṛk ⟦ಮಾ ನಃ ಸಮಸ್ಯ⟧, etc. — p. 139
+
+**76 — The seventy-sixth sūkta, beginning ⟦ಇಮಂ ನು ಮಾಯಿನಂ⟧** — p. 146
+
+**77 — The seventy-seventh sūkta, beginning ⟦ಜಜ್ಞಾನೋ ನು⟧** — p. 158
+
+The Nirukta explanation of the Ṛk ⟦ಏಕಯಾ ಪ್ರತಿಧಾ⟧. — p. 162
+
+Explanation of the meaning of the word ⟦ಕಾಣುಕಾ⟧. — p. 162
+
+Explanation of the words ⟦ಸರಾಂಸಿ ತ್ರಿಂಶತಂ⟧. — p. 163
+
+Explanation of the Ṛk ⟦ನಿರಾವಿಧ್ಯತ್⟧. — p. 165
+
+Explanation of the word ⟦ಬುಂದ⟧. — p. 165
+
+Explanation of the meaning of the Ṛk ⟦ವಿಶ್ವೇತ್ತಾ ವಿಷ್ಣುಃ⟧ according to the Nairukta view. — p. 171
+
+The ancient story (pūrvetihāsa) in the Caraka Brāhmaṇa, given in explaining this same Ṛk according to the historical view. — p. 172
+
+The narrative (upākhyāna) told on this subject in the Taittirīya Saṃhitā of the Kṛṣṇa Yajurveda. — p. 174
+
+The various meanings of the word ⟦ವರಾಹ⟧, etc. — p. 175
+
+The Nirukta explanation of the Ṛk ⟦ತುವಿಕ್ಷಂ ತೇ⟧. — p. 177
+
+Explanation of the meaning of the word ⟦ಬುಂದ⟧, etc. — p. 177
+
+**78 — The seventy-eighth sūkta, beginning ⟦ಪುರೋಳಾಶಂ ನಃ⟧** — p. 178
+
+**79 — The seventy-ninth sūkta, beginning ⟦ಅಯಂ ಕೃತ್ನುಃ⟧** — p. 187
+
+**80 — The eightieth sūkta, beginning ⟦ನಹ್ಯನ್ಯಂ⟧** — p. 196
+
+**81 — The eighty-first sūkta, beginning ⟦ಆ ತೂ ನ ಇಂದ್ರ⟧** — p. 207
+
+### Here ends the Fifth Adhyāya of the Sixth Aṣṭaka.
+
+### The Sixth Adhyāya.
+
+**82 — The eighty-second sūkta, beginning ⟦ಆ ಪ್ರ ದ್ರವ⟧** — p. 217
+
+Explanation of the meaning of the word ⟦ಪ್ರಭರ್ಮಣಿ⟧. — p. 219
+
+Explanation of the meaning of the word ⟦ತೀವ್ರ⟧. — p. 221
+
+How the Śyena bird brought the Soma plants from heaven. — p. 229
+
+**83 — The eighty-third sūkta, beginning ⟦ದೇವಾನಾಮಿತ್⟧** — p. 232
+
+Discussion of the gods born of the goddess Aditi in two ways. — p. 240
+
+**84 — The eighty-fourth sūkta, beginning ⟦ಪ್ರೇಷ್ಠಂ ವಃ⟧** — p. 242
+
+The reason why Agni came to be called ⟦ಅಂಗಿರಃ⟧. — p. 247
+
+Explanation of the meaning of the word ⟦ಊರ್ಜೋನಪಾತ್⟧, etc. — p. 249
+
+**85 — The eighty-fifth sūkta, beginning ⟦ಆ ಮೇ ಹವಂ⟧** — p. 256
+
+**86 — The eighty-sixth sūkta, beginning ⟦ಉಭಾ ಹಿ ದಸ್ರಾ⟧** — p. 264
+
+Explanation of the word ⟦ಭಿಷಜಾ⟧. — p. 267
+
+Explanation of the word ⟦ತನೂಕೃಥೇ⟧. — p. 267
+
+Explanation of the meaning of the word ⟦ವಿಷ್ಣಾಪ್ವೇ⟧. — p. 270
+
+**87 — The eighty-seventh sūkta, beginning ⟦ದ್ಯುಮ್ನೀ ವಾಂ⟧** — p. 274
+
+**88 — The eighty-eighth sūkta, beginning ⟦ತಂ ವೋ ದಸ್ಮಂ⟧** — p. 282
+
+Explanation of the meaning of the word ⟦ಸ್ವಸರೇಷು⟧. — p. 285
+
+**89 — The eighty-ninth sūkta, beginning ⟦ಬೃಹದಿಂದ್ರಾಯ⟧** — p. 291
+
+Explanation of the Nirukta of the Ṛk ⟦ಆಮಾಸು ಪಕ್ವಂ⟧. — p. 301
+
+**90 — The ninetieth sūkta, beginning ⟦ಆ ನೋ ವಿಶ್ವಾಸು⟧** — p. 302
+
+Explanation of the meaning of the word ⟦ಪರಮಜ್ಯಾಃ⟧, etc. — p. 304
+
+**91 — The ninety-first sūkta, beginning ⟦ಕನ್ಯಾ ವಾಃ⟧** — p. 310
+
+The matter of Apālā, daughter of Atri, offering Soma to Indra, and the ancient story told on this subject in the Śāṭyāyana Brāhmaṇa. — p. 314
+
+**92 — The ninety-second sūkta, beginning ⟦ಪಾಂತಮಾ ವಃ⟧** — p. 322
+
+**93 — The ninety-third sūkta, beginning ⟦ಉದ್ಘೇದಭಿ⟧** — p. 356
+
+Yāska's explanation of the word ⟦ನಿಚುಂಪುಣಃ⟧. — p. 380
+
+Explanation of the skill of the Ṛbhus in their craft, etc. — p. 393
+
+**94 — The ninety-fourth sūkta, beginning ⟦ಗೌರ್ಧಯತಿ⟧** — p. 397
+
+**95 — The ninety-fifth sūkta, beginning ⟦ಆ ತ್ವಾ ಗಿರಃ⟧** — p. 410
+
+The ancient story told by the commentator on the three Ṛks beginning ⟦ಏತೋ ನ್ವಿಂದ್ರಂ⟧, for the purification of Indra. — p. 418
+
+**96 — The ninety-sixth sūkta, beginning ⟦ಅಸ್ಮಾ ಉಷಾಸಃ⟧** — p. 421
+
+The ancient story of Indra splitting the seven mountains. — p. 425
+
+The matter of the Marut deities helping Indra, and the ancient story on how friendship arose between the Maruts and Indra. — p. 433
+
+The matter of Indra slaying the Asura called Kṛṣṇa, and the ancient story on this subject. — p. 443
+
+**97 — The ninety-seventh sūkta, beginning ⟦ಯಾ ಇಂದ್ರ ಭುಜಃ⟧** — p. 455
+
+### Here ends the Sixth Adhyāya of the Sixth Aṣṭaka.
+
+### The Seventh Adhyāya.
+
+**98 — The ninety-eighth sūkta, beginning ⟦ಇಂದ್ರಾಯ ಸಾಮು⟧** — p. 475
+
+**99 — The ninety-ninth sūkta, beginning ⟦ತ್ವಾಮಿದಾ ಹ್ಯಃ⟧** — p. 488
+
+The Nirukta explanation of the Ṛk ⟦ಶ್ರಾಯಂತೇಇವ ಸೂರ್ಯಂ⟧. — p. 492
+
+The etymological explanation (nirvacana) of the word ⟦ಅನರ್ಶರಾತಿಂ⟧. — p. 494
+
+**100 — The one hundredth sūkta, beginning ⟦ಅಯಂ ತ ಏಮಿ⟧** — p. 499
+
+The etymological explanation of the Ṛk ⟦ಯದ್ವಾಗ್ವದಂತೀ⟧. — p. 511
+
+The Nirukta of the Ṛk ⟦ದೇವೀಂ ವಾಚಮಜನಯಂತ⟧. — p. 513
+
+The matter of Indra praying for Viṣṇu's help for the slaying of Vṛtra, etc. — p. 515
+
+**101 — The one hundred first sūkta, beginning ⟦ಋಧಗಿತ್ಥಾ⟧** — p. 516
+
+**102 — The one hundred second sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ಬೃಹದ್ವಯಃ⟧** — p. 535
+
+The etymological explanation of the words ⟦ಶೀರಂ⟧ and ⟦ಪಾವಕಶೋಚಿಷಂ⟧, etc. — p. 546
+
+The explanation in the Yajurveda concerning the seer called Prayoga offering firewood and the like in Agni. — p. 554
+
+The etymological explanation and explanation of the word ⟦ಉಪಜಿಹ್ವಿಕಾ⟧. — p. 555
+
+Explanation of the meaning of the word ⟦ವಮ್ರಾ⟧. — p. 556
+
+**103 — The one hundred third sūkta, beginning ⟦ಅದರ್ಶಿ ಗಾತುವಿತ್ತಮಃ⟧** — p. 557
+
+### Here ends the Eighth Maṇḍala.
+
+### The Ninth Maṇḍala.
+
+### (The Seventh Adhyāya of the Sixth Aṣṭaka.)
+
+**1 — The first sūkta, beginning ⟦ಸ್ವಾದಿಷ್ಠಯಾ⟧** — p. 575
+
+**2 — The second sūkta, beginning ⟦ಪವಸ್ವ ದೇವವೀಃ⟧** — p. 585
+
+**3 — The third sūkta, beginning ⟦ಏಷ ದೇವೋ ಅಮರ್ತ್ಯಃ⟧** — p. 595
+
+**4 — The fourth sūkta, beginning ⟦ಸನಾ ಚ ಸೋಮು⟧** — p. 603
+
+**5 — The fifth sūkta, beginning ⟦ಸಮಿದ್ಧೋ ವಿಶ್ವತಃ⟧** — p. 612
+
+**6 — The sixth sūkta, beginning ⟦ಮಂದ್ರಯಾ ಸೋಮು⟧** — p. 623
+
+**7 — The seventh sūkta, beginning ⟦ಅಸೃಗ್ರಮಿಂದವಃ⟧** — p. 631
+
+**8 — The eighth sūkta, beginning ⟦ಏತೇ ಸೋಮಾ ಅಭಿ⟧** — p. 639
+
+**9 — The ninth sūkta, beginning ⟦ಪರಿ ಪ್ರಿಯಾ ದಿವಃ⟧** — p. 647
+
+**10 — The tenth sūkta, beginning ⟦ಪ್ರ ಸ್ವಾನಾಸಃ⟧** — p. 555
+
+**11 — The eleventh sūkta, beginning ⟦ಉಪಾಸ್ಮೈ ಗಾಯತ⟧** — p. 664
+
+**12 — The twelfth sūkta, beginning ⟦ಸೋಮಾ ಅಸೃಗ್ರಂ⟧** — p. 672
+
+### Here ends the Seventh Adhyāya of the Sixth Aṣṭaka.
+
+### The Eighth Adhyāya.
+
+**13 — The thirteenth sūkta, beginning ⟦ಸೋಮಃ ಪುನಾನಃ⟧** — p. 681
+
+**14 — The fourteenth sūkta, beginning ⟦ಪರಿ ಪ್ರಾಸಿಷ್ಯದತ್⟧** — p. 691
+
+**15 — The fifteenth sūkta, beginning ⟦ಏಷ ಧಿಯಾ ಯಾತಿ⟧** — p. 699
+
+**16 — The sixteenth sūkta, beginning ⟦ಪ್ರ ತೇ ಸೋತಾರಃ⟧** — p. 707
+
+**17 — The seventeenth sūkta, beginning ⟦ಪ್ರ ನಿಮ್ನೇನೇವ⟧** — p. 715
+
+**18 — The eighteenth sūkta, beginning ⟦ಪರಿ ಸುವಾನಃ⟧** — p. 723
+
+**19 — The nineteenth sūkta, beginning ⟦ಯತ್ಸೋಮ ಚಿತ್ರಂ⟧** — p. 729
+
+**20 — The twentieth sūkta, beginning ⟦ಪ್ರ ಕವಿರ್ದೇವವೀತಯೇ⟧** — p. 736
+
+**21 — The twenty-first sūkta, beginning ⟦ಏತೇ ಧಾವಂತಿ⟧** — p. 743
+
+**22 — The twenty-second sūkta, beginning ⟦ಏತೇ ಸೋಮಾಸಃ⟧** — p. 749
+
+**23 — The twenty-third sūkta, beginning ⟦ಸೋಮಾ ಅಸೃಗ್ರಂ⟧** — p. 756
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಪ್ರ ಸೋಮಾಸಃ⟧** — p. 763
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಪವಸ್ವ ದಕ್ಷಸಾಧನಃ⟧** — p. 769
+
+**26 — The twenty-sixth sūkta, beginning ⟦ತಮುಮೃಕ್ಷಂತ⟧** — p. 775
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಏಷ ಕವಿರಭಿಷ್ಟುತಃ⟧** — p. 781
+
+**28 — The twenty-eighth sūkta, beginning ⟦ಏಷ ವಾಜೀ⟧** — p. 787
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಪ್ರಾಸ್ಯ ಧಾರಾಃ⟧** — p. 793
+
+**30 — The thirtieth sūkta, beginning ⟦ಪ್ರ ಧಾರಾ ಅಸ್ಯ⟧** — p. 799
+
+**31 — The thirty-first sūkta, beginning ⟦ಪ್ರ ಸೋಮಾಸಃ⟧** — p. 805
+
+**32 — The thirty-second sūkta, beginning ⟦ಪ್ರ ಸೋಮಾಸಃ⟧** — p. 811
+
+**33 — The thirty-third sūkta, beginning ⟦ಪ್ರ ಸೋಮಾಸಃ⟧** — p. 817
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಪ್ರ ಸುವಾನಃ⟧** — p. 822
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಆ ನಃ ಪವಸ್ವ⟧** — p. 828
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಅಸರ್ಜಿ ರಥ್ಯಃ⟧** — p. 834
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಸ ಸುತಃ ಪೀತಯೇ⟧** — p. 839
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಏಷ ಉ ಸ್ಯ⟧** — p. 845
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಆಶುರರ್ಷ⟧** — p. 850
+
+**40 — The fortieth sūkta, beginning ⟦ಪುನಾನೋ ಅಕ್ರಮೀದಭಿ⟧** — p. 556
+
+**41 — The forty-first sūkta, beginning ⟦ಪ್ರ ಯೇ ಗಾವೋ⟧** — p. 861
+
+**42 — The forty-second sūkta, beginning ⟦ಜನಯನ್ರೋಚನಾ⟧** — p. 867
+
+**43 — The forty-third sūkta, beginning ⟦ಯೋ ಅತ್ಯ ಇವ⟧** — p. 872
+
+---
+
 ## Sūkta 68 (Maṇḍala 8)
 
 श्री (*śrī*)
