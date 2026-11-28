@@ -73,3 +73,4 @@ pp. 408-410 | sonnet | tokens n/a | ~3 min
 | 944-946 | sonnet | n/a | see agent | ~2 min |
 | 947-949 | sonnet | n/a | see agent | ~2 min |
 | 950-952 | sonnet | n/a | see agent | ~2 min |
+| front matter (board, abbreviations, contents) | claude-sonnet-5-5 direct | 1 requests | | $0.292 |
