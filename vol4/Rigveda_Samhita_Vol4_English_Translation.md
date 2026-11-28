@@ -1,34 +1,5 @@
 # Rigveda Samhita — Volume 4 (English Translation)
 
-**Source:** `Rig_Vol4.pdf` (622 PDF pages, scanned) — *Ṛgveda-saṃhitā, Sāyaṇa-bhāṣya-sahitā* with Kannada rendering, **Bhāga (Part) 4** ("the Third Adhyāya of the First Aṣṭaka", as the title page reads): Maṇḍala 1, **Sūktas 33–46**, translated and edited by Asthāna Mahāvidvān H. P. Venkata Rao; published at Śrī Vināyaka Press, Mysore, by permission of H. H. Śrī Jayachamarajendra Wadiyar, Maharaja of Mysore (English title page, PDF p. 3).
-
-**Relation to earlier volumes:** a direct continuation of Volume 3 (`Rigveda_Samhita_Vol3_English_Translation.md`, Sūktas 20–32, Second Adhyāya). All conventions of Volumes 1–3 carry over unchanged (see `CLAUDE.md`): every Sanskrit citation in three layers (Devanagari + IAST + English); each page viewed before it is written; [?] for doubtful readings and numerals; the source's own English reproduced with [sic]; grammar pages noted briefly.
-
-**Page numbering:** printed page 1 = PDF page 15, i.e. **printed page = PDF page − 14** (checked on PDF 16 = printed 2, PDF 20 = printed 6, PDF 24 = printed 10). This differs from Volume 3 (offset 15). PDF pp. 1–14 are front matter: Kannada title page (1), English dedication to the Maharaja (3), the editorial board (*Vedavimarśana Vidvanmaṇḍali*) (5), a portrait of the board's president (6), the Kannada preface *Bīṭike* [sic: title as printed, read at low resolution] in Roman-numbered pages i–[?] (7–10), and the table of contents *Viṣayānukramaṇike* (11–14, pages v–viii). The **preface was not translated** (it is an essay on the ṛṣis of the Ṛgveda and the arrangement of the maṇḍalas; not part of Sāyaṇa's text); this is recorded here so that it is not mistaken for an omission by oversight.
-
-**Table of contents (as read from PDF pp. 11–14; page numbers are the printed Kannada numerals, read at 100 dpi — treat as approximate):**
-
-| Sūkta | Opening words (as printed) | First printed page |
-|---|---|---|
-| 33 | *etāyāmopa* | 1 |
-| 34 | *triś cin no adya* | 71 |
-| 35 | *hvayāmy agnim* | 131 |
-| 36 | *pra vo yahvam* | 177 |
-| 37 | *krīḍaṃ vaḥ śardhaḥ* | 251 |
-| 38 | *kad dha nūnam* | 292 |
-| 39 | *pra yad itthā* | 339 |
-| 40 | *utti­ṣṭha brahmaṇas pate* | 376 |
-| 41 | *yaṃ rakṣanti* | 410 |
-| 42 | *saṃ pūṣan* | 433 |
-| 43 | *kad rudrāya* | 465 |
-| 44 | *agne vivasvat* | 493 |
-| 45 | *tvam agne vasūn* | 541 |
-| 46 | *eṣo uṣā* [?] | 571 |
-
-*(The sūkta numbers were read from small Kannada numerals; 33–46 is fourteen sūktas and agrees with the title page's volume range as far as it can be read. Sūkta 46's opening words are as read from a low-resolution contents page: "ಏಷೋ ಉಷಾ" [?]; to be checked when its page is reached.)*
-
----
-
 ## Preface (Pīṭhike)
 
 Part 1 of the Ṛgveda Saṃhitā. Although we have already touched on the subject of the seers (ṛṣis) of the Ṛgveda in the introductory section, we wish to say a few things on that subject here. Kātyāyana, in his Sarvānukramaṇī, has given the etymology of the word ṛṣi as यस्य वाक्यं स ऋषिः (*yasya vākyaṃ sa ṛṣiḥ*). That is, the one whose utterance a sūkta-form sentence is, is the seer of it. But since an exact knowledge of these seers and their utterances was, by hereditary transmission, always possessed by all the people of the Vedic age, no sentence, according to the etymology above, indicates the name of its utterer at all. For that very reason the compilers of the Ṛgveda too had no need to state the list of these seers and their compositions in detail, as Kātyāyana's Sarvānukramaṇī does. But after many centuries the need was felt for an index of these seers, together with the deities, the application (viniyoga) and the metre of all these sūktas.
@@ -74,6 +45,36 @@ Virodhi year, Aśvayuja Śuddha Pūrṇimā, Thursday,
 Translator
 H. P. Venkata Rao,
 Court Mahāvidvān
+
+
+**Source:** `Rig_Vol4.pdf` (622 PDF pages, scanned) — *Ṛgveda-saṃhitā, Sāyaṇa-bhāṣya-sahitā* with Kannada rendering, **Bhāga (Part) 4** ("the Third Adhyāya of the First Aṣṭaka", as the title page reads): Maṇḍala 1, **Sūktas 33–46**, translated and edited by Asthāna Mahāvidvān H. P. Venkata Rao; published at Śrī Vināyaka Press, Mysore, by permission of H. H. Śrī Jayachamarajendra Wadiyar, Maharaja of Mysore (English title page, PDF p. 3).
+
+**Relation to earlier volumes:** a direct continuation of Volume 3 (`Rigveda_Samhita_Vol3_English_Translation.md`, Sūktas 20–32, Second Adhyāya). All conventions of Volumes 1–3 carry over unchanged (see `CLAUDE.md`): every Sanskrit citation in three layers (Devanagari + IAST + English); each page viewed before it is written; [?] for doubtful readings and numerals; the source's own English reproduced with [sic]; grammar pages noted briefly.
+
+**Page numbering:** printed page 1 = PDF page 15, i.e. **printed page = PDF page − 14** (checked on PDF 16 = printed 2, PDF 20 = printed 6, PDF 24 = printed 10). This differs from Volume 3 (offset 15). PDF pp. 1–14 are front matter: Kannada title page (1), English dedication to the Maharaja (3), the editorial board (*Vedavimarśana Vidvanmaṇḍali*) (5), a portrait of the board's president (6), the Kannada preface *Bīṭike* [sic: title as printed, read at low resolution] in Roman-numbered pages i–[?] (7–10), and the table of contents *Viṣayānukramaṇike* (11–14, pages v–viii). The **preface was not translated** (it is an essay on the ṛṣis of the Ṛgveda and the arrangement of the maṇḍalas; not part of Sāyaṇa's text); this is recorded here so that it is not mistaken for an omission by oversight.
+
+**Table of contents (as read from PDF pp. 11–14; page numbers are the printed Kannada numerals, read at 100 dpi — treat as approximate):**
+
+| Sūkta | Opening words (as printed) | First printed page |
+|---|---|---|
+| 33 | *etāyāmopa* | 1 |
+| 34 | *triś cin no adya* | 71 |
+| 35 | *hvayāmy agnim* | 131 |
+| 36 | *pra vo yahvam* | 177 |
+| 37 | *krīḍaṃ vaḥ śardhaḥ* | 251 |
+| 38 | *kad dha nūnam* | 292 |
+| 39 | *pra yad itthā* | 339 |
+| 40 | *utti­ṣṭha brahmaṇas pate* | 376 |
+| 41 | *yaṃ rakṣanti* | 410 |
+| 42 | *saṃ pūṣan* | 433 |
+| 43 | *kad rudrāya* | 465 |
+| 44 | *agne vivasvat* | 493 |
+| 45 | *tvam agne vasūn* | 541 |
+| 46 | *eṣo uṣā* [?] | 571 |
+
+*(The sūkta numbers were read from small Kannada numerals; 33–46 is fourteen sūktas and agrees with the title page's volume range as far as it can be read. Sūkta 46's opening words are as read from a low-resolution contents page: "ಏಷೋ ಉಷಾ" [?]; to be checked when its page is reached.)*
+
+---
 
 ## ॥ तृतीयोऽध्यायः ॥ — THE THIRD ADHYĀYA OF THE FIRST AṢṬAKA
 

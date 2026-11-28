@@ -1,11 +1,4 @@
 # Rigveda Samhita — Volume 2
-## English Translation of Sayana's Bhashya and Kannada Commentary (H. P. Venkata Rao)
-
-**Source:** Sri Jayachamarajendra Vedaratnamala series, Volume 2. First Ashtaka, First Adhyaya, First Mandala, Suktas 3–9. Translated with exhaustive critical notes by Asthana Mahavidwan H. P. Venkata Rao, Editor. Printed at Sri Chamundeswari Electric Press, Clock Tower Square, Mysore, 1949. Published by permission of His Highness Sri Jayachamarajendra Wadiyar Bahadur, Maharaja of Mysore.
-
-**Continuity note:** This is the direct continuation of Volume 1 (which covered the Purvapithika/Bhumika front matter in full, and Suktas 1–2 of Mandala 1). Volume 2 covers Suktas 3 through 9 of the same Adhyaya.
-
----
 
 ## Translator's Preface (ಪೀಠಿಕೆ)
 
@@ -22,6 +15,14 @@
 *Mysore. [Virodhi-nama Samvatsara, Jyeshtha Bahula Saptami, Friday] 17 June 1949.*
 
 *Translator: H. P. Venkata Rao, Asthana Mahavidwan.*
+
+---
+
+## English Translation of Sayana's Bhashya and Kannada Commentary (H. P. Venkata Rao)
+
+**Source:** Sri Jayachamarajendra Vedaratnamala series, Volume 2. First Ashtaka, First Adhyaya, First Mandala, Suktas 3–9. Translated with exhaustive critical notes by Asthana Mahavidwan H. P. Venkata Rao, Editor. Printed at Sri Chamundeswari Electric Press, Clock Tower Square, Mysore, 1949. Published by permission of His Highness Sri Jayachamarajendra Wadiyar Bahadur, Maharaja of Mysore.
+
+**Continuity note:** This is the direct continuation of Volume 1 (which covered the Purvapithika/Bhumika front matter in full, and Suktas 1–2 of Mandala 1). Volume 2 covers Suktas 3 through 9 of the same Adhyaya.
 
 ---
 

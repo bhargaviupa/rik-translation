@@ -1,33 +1,5 @@
 # Rigveda Samhita — Volume 3 (English Translation)
 
-**Source:** `Rig_Vol3.pdf` (663 PDF pages, scanned) — *Ṛgveda-saṃhitā, Sāyaṇa-bhāṣya-sahitā* with Kannada rendering, **Bhāga (Part) 3**: the Second Adhyāya of the First Aṣṭaka — Maṇḍala 1, **Sūktas 20–32** — by Asthana Mahavidwan H. P. Venkata Rao (Śrī Jayacāmarājendra Vedaratna-mālā; printed at Sree Sharada Press, Mysore, 1949).
-
-**Relation to earlier volumes:** a direct continuation of Volume 2 (`Rigveda_Samhita_Vol2_English_Translation.md`, Sūktas 3–19, First Adhyāya of the First Aṣṭaka). All conventions of Volumes 1–2 carry over unchanged (see `CLAUDE.md`): every Sanskrit citation in three layers (Devanagari + IAST + English); Kannada-script Sanskrit transcribed letter by letter; doubtful readings and numerals marked [?]; the source's own printed English reproduced as printed with [sic] for misprints; grammar pages (Vyākaraṇa-prakriyā) noted briefly; Saṃhitā-pāṭha accents given as printed where the numeral and accent pass (Oct 2026) has reached them, the Pada-pāṭha unaccented.
-
-**Page numbering:** PDF page 16 = printed page 1, i.e. printed page = PDF page − 15 (the same offset as Volume 2). PDF pages 1–15 are front matter (title page, portraits, preface in Roman numerals, list of abbreviations, table of contents *Viṣayānukramaṇike*). The table of contents ends at printed p. 641 for the last sūkta, and the volume runs to printed p. 647. *(The numeral pass, Oct 2026, reads from a better scan in seven parts, `vol3/scans/03 Rigveda Samhitha Volume 03 1.pdf` … `7.pdf`, 660 PDF pages: there printed = PDF − 14; printed pp. 487 and 646 are missing from it and are read from `Rig_Vol3.pdf`; see `vol3/vol3_state.md`.)*
-
-**Table of contents (Viṣayānukramaṇike), sūktas and their first printed pages, as read from the contents pages (the page numbers there are printed in Latin digits; checked against the better scan, Oct 2026):**
-
-| Sūkta | Opening words (as printed) | First printed page |
-|---|---|---|
-| 20 | *ayaṃ devāya janmane* | 1 |
-| 21 | *ihendrāgnī* | 43 |
-| 22 | *prātaryujā vibodhaya* | 63 |
-| 23 | *tīvrāḥ somāsa* | 141 |
-| 24 | *kasya nūnaṃ* | 234 |
-| 25 | *yac cid dhi te* | 295 |
-| 26 | *vasiṣvā hi miyedhya* | 345 |
-| 27 | *aśvaṃ na tvā* | 374 |
-| 28 | *yatra grāvā* | 408 |
-| 29 | *yac cid dhi satya* | 438 |
-| 30 | *ā va indraṃ* | 458 |
-| 31 | *tvam agne prathamaḥ* | 517 |
-| 32 | *indrasya nu vīryāṇi* | 587 |
-
-*(Sūktas 20–32 are thirteen sūktas; the title page's "20–32" was read from small Kannada numerals and agrees with this list. The very large later sūktas, 23 [pp. 141–233], 24, 30 and 31–32, are lengthy because of extended discussions of the Ṛbhus, Mitra-Varuṇa, Aśvins and Agni, etc. listed in the contents.)*
-
----
-
 ## Preface (Pīṭhike)
 ### Printed p. i
 In the preface to the second part of this Ṛgveda, with the Sāyaṇa-bhāṣya and the Kannada translation, we said that from the third part onward the printing would proceed quickly. It is a matter of joy that the printing of the third and fourth parts has now been completed in a very short time, about two months, and has reached the hands of the readers. Since the printing is now going on simultaneously and without interruption in two or three presses, we have the assurance that in future too it will be printed as at present, that is, at the rate of one part a month.
@@ -59,6 +31,35 @@ Virodhi year, Aśvayuja Śuddha Pūrṇimā, Thursday,
 Translator,
 H. P. Venkata Rao,
 Āsthāna Mahāvidvān
+
+
+**Source:** `Rig_Vol3.pdf` (663 PDF pages, scanned) — *Ṛgveda-saṃhitā, Sāyaṇa-bhāṣya-sahitā* with Kannada rendering, **Bhāga (Part) 3**: the Second Adhyāya of the First Aṣṭaka — Maṇḍala 1, **Sūktas 20–32** — by Asthana Mahavidwan H. P. Venkata Rao (Śrī Jayacāmarājendra Vedaratna-mālā; printed at Sree Sharada Press, Mysore, 1949).
+
+**Relation to earlier volumes:** a direct continuation of Volume 2 (`Rigveda_Samhita_Vol2_English_Translation.md`, Sūktas 3–19, First Adhyāya of the First Aṣṭaka). All conventions of Volumes 1–2 carry over unchanged (see `CLAUDE.md`): every Sanskrit citation in three layers (Devanagari + IAST + English); Kannada-script Sanskrit transcribed letter by letter; doubtful readings and numerals marked [?]; the source's own printed English reproduced as printed with [sic] for misprints; grammar pages (Vyākaraṇa-prakriyā) noted briefly; Saṃhitā-pāṭha accents given as printed where the numeral and accent pass (Oct 2026) has reached them, the Pada-pāṭha unaccented.
+
+**Page numbering:** PDF page 16 = printed page 1, i.e. printed page = PDF page − 15 (the same offset as Volume 2). PDF pages 1–15 are front matter (title page, portraits, preface in Roman numerals, list of abbreviations, table of contents *Viṣayānukramaṇike*). The table of contents ends at printed p. 641 for the last sūkta, and the volume runs to printed p. 647. *(The numeral pass, Oct 2026, reads from a better scan in seven parts, `vol3/scans/03 Rigveda Samhitha Volume 03 1.pdf` … `7.pdf`, 660 PDF pages: there printed = PDF − 14; printed pp. 487 and 646 are missing from it and are read from `Rig_Vol3.pdf`; see `vol3/vol3_state.md`.)*
+
+**Table of contents (Viṣayānukramaṇike), sūktas and their first printed pages, as read from the contents pages (the page numbers there are printed in Latin digits; checked against the better scan, Oct 2026):**
+
+| Sūkta | Opening words (as printed) | First printed page |
+|---|---|---|
+| 20 | *ayaṃ devāya janmane* | 1 |
+| 21 | *ihendrāgnī* | 43 |
+| 22 | *prātaryujā vibodhaya* | 63 |
+| 23 | *tīvrāḥ somāsa* | 141 |
+| 24 | *kasya nūnaṃ* | 234 |
+| 25 | *yac cid dhi te* | 295 |
+| 26 | *vasiṣvā hi miyedhya* | 345 |
+| 27 | *aśvaṃ na tvā* | 374 |
+| 28 | *yatra grāvā* | 408 |
+| 29 | *yac cid dhi satya* | 438 |
+| 30 | *ā va indraṃ* | 458 |
+| 31 | *tvam agne prathamaḥ* | 517 |
+| 32 | *indrasya nu vīryāṇi* | 587 |
+
+*(Sūktas 20–32 are thirteen sūktas; the title page's "20–32" was read from small Kannada numerals and agrees with this list. The very large later sūktas, 23 [pp. 141–233], 24, 30 and 31–32, are lengthy because of extended discussions of the Ṛbhus, Mitra-Varuṇa, Aśvins and Agni, etc. listed in the contents.)*
+
+---
 
 ## ॥ ಇಪ್ಪತ್ತನೆಯ ಸೂಕ್ತವು ॥ — Sūkta 20 — *"ayaṃ devāya janmane"* ("The Twentieth Sūkta"; to the Ṛbhus)
 
