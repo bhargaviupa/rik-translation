@@ -1,7 +1,7 @@
 vol	range_line	adhyaya_line	year	press	source
 2	Maṇḍala 1 · Sūktas 3–19	First Adhyāya of the First Aṣṭaka		Śrī Cāmuṇḍeśvarī Electric Press, Mysore	scope: REQUIREMENTS L, running heads; press: colophon (Y. R. Ranga Rao, Sri Chamundeswari Electric Press)
 3	Maṇḍala 1 · Sūktas 20–32	Second Adhyāya of the First Aṣṭaka		Śrī Śāradā Press, Mysore	scope: REQUIREMENTS L, running heads; press: colophon (R. Krishna Shetty, Sri Sharada Press)
-4	Maṇḍala 1 · Sūktas 33–46	Third Adhyāya of the First Aṣṭaka			scope: vol4/STATUS.md; no colophon in the Kannada file
+4	Maṇḍala 1 · Sūktas 33–46	Third Adhyāya of the First Aṣṭaka		Śrī Vināyak Printing Works, Mysore	scope: vol4/STATUS.md; press from the colophon on page viii of the supplied text (K. Venkatasubbaiah, Sree Vinayak Printing Works); year not printed there
 5	Maṇḍala 1 · Sūktas 47–61 and the Pariśiṣṭa	Fourth Adhyāya of the First Aṣṭaka	1950	Śrī Cāmuṇḍeśvarī Electric Press, Mysore	scope: REQUIREMENTS L, running heads; press and year: colophon ("Mysore, 1950")
 6	Maṇḍala 1 · Sūktas 62–80	Fifth Adhyāya of the First Aṣṭaka		Śrī Śāradā Press, Mysore	scope: REQUIREMENTS L, running heads; press: colophon
 7	Maṇḍala 1 · Sūktas 81–94	Sixth Adhyāya of the First Aṣṭaka			scope: REQUIREMENTS L, running heads; no colophon in the Kannada file
@@ -17,4 +17,4 @@ vol	range_line	adhyaya_line	year	press	source
 25	Maṇḍala 8 · Sūktas 68–103 and Maṇḍala 9 · Sūktas 1–43	Fifth to Eighth Adhyāyas of the Sixth Aṣṭaka			scope: vol25 STATUS; no colophon in the Kannada file
 26	Maṇḍala 9 · Sūktas 44–100	First to Fourth Adhyāyas of the Seventh Aṣṭaka			scope: PUBLICATION_TODO change log, English headings; no colophon in the Kannada file
 28	Maṇḍala 10 · Sūktas 41–71	Eighth Adhyāya of the Seventh Aṣṭaka (from Sūkta 41), and the First and Second Adhyāyas of the Eighth Aṣṭaka			scope: vol28/STATUS.md; no colophon in the Kannada file
-29	Maṇḍala 10 · Sūktas 72–94	Third and Fourth Adhyāyas of the Eighth Aṣṭaka			scope: vol29/STATUS.md; no colophon in the Kannada file
+29	Maṇḍala 10 · Sūktas 72–94	Third and Fourth Adhyāyas of the Eighth Aṣṭaka	1954	Śrī Vināyak Printing Works, Mysore	scope: vol29/STATUS.md; press from the colophon of the user's contents scan (p. x: K. Venkatasubbiah, Sree Vinayak Printing Works, 550 Old Agrahar, Mysore), year 1954 from the preface; not used while main's vol29/pubcfg.json exists
