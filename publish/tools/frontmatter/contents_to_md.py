@@ -56,8 +56,8 @@ def drop_adhoc(lines):
     """an ad-hoc contents section of the draft ('## Viṣayānukramaṇike (Table of Contents) …'; to the next '## ' heading) is replaced by the standard one"""
     out, skip, n = [], False, 0
     for l in lines:
-        if l.startswith('## '):
-            skip = bool(re.search(r'(?i)table of contents|viṣayānukramaṇike', l)) and l.strip() != '## Table of Contents'
+        if re.match(r'#{1,2} ', l):          # the section ends at the next '#' or '##' heading ('---' and '###' lines stay inside it)
+            skip = l.startswith('## ') and bool(re.search(r'(?i)table of contents|viṣayānukramaṇike', l)) and l.strip() != '## Table of Contents'
             n += skip
         if not skip: out.append(l)
     return out, n
