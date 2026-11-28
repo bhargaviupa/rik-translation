@@ -113,7 +113,7 @@ def build(vol, mode='full'):
     bad = [(s[3], len(s[4]), cfg['expected'].get(s[3])) for s in suk if len(s[4]) != cfg['expected'].get(s[3])]
     print('Rik-count check (sūkta, found, expected) mismatches:', bad)
 
-    toc = ['<section class="toc"><h2>Contents</h2><ul class="chap">']
+    toc = ['<section class="toc gen"><h2>Contents</h2><ul class="chap">']
     for pid, plabel, items in parts:
         toc.append(f'<li class="su"><a href="#{pid}">{html.escape(plabel)}</a></li>')
         for it in items:
