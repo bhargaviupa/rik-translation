@@ -3,7 +3,7 @@ CHK[form] = (guess, confidence, what the line shows).  Entries here override the
 'high' here means the line itself (the work named in words, the quoted words, the neighbouring references) agrees; the quoted-words identifications
 are mine from memory and the user is asked to verify them."""
 CHK = {
- 'Saṃ.': ('(capital Saṃ.: see REFERENCES_CAPITAL_SAM_PLACES.tsv; by place: Ṛk Saṃ. 6-71-3 = Ṛ. Saṃ.; Yajus Saṃ. = Yajurveda; Kāvya/Kāṭhaka/Śrī Saṃ. as named; Ya Saṃ. = Yajur; Saṃ. 19-1-56 = Atharva)', 'none', 'ten places, each named differently in its own line: no single reading'),
+ 'Saṃ.': ('(capital Saṃ.: see archive/references/REFERENCES_CAPITAL_SAM_PLACES.tsv; by place: Ṛk Saṃ. 6-71-3 = Ṛ. Saṃ.; Yajus Saṃ. = Yajurveda; Kāvya/Kāṭhaka/Śrī Saṃ. as named; Ya Saṃ. = Yajur; Saṃ. 19-1-56 = Atharva)', 'none', 'ten places, each named differently in its own line: no single reading'),
  'Brā.': ('by place: Tā. Brā. (Vol 5 p592, "Tāṇḍya Mahā Brā."); Tai. Brā. (Vol 11 p256 "Ḍvai Brā."); Śa. Brā. (Vol 12 p248 "Śa.. Brā."; Vol 17 "Ka Brā." done); Tā. Brā. (Vol 15 p667 "Tāṇḍya Brā.")', 'medium', 'four of the five lines name the Brāhmaṇa in words or in the neighbouring words'),
  'Ka. Prā.': ('Śa. Brā.', 'medium', 'numbers have 4 parts (5-2-1-64 …) as Śatapatha numbers do; Ka. = Śa. (as "Ka Brā. 4-3-1-15", confirmed); Prā. = Brā. misread'),
  'Śa. Prā.': ('Śa. Brā.', 'medium', 'Vol 11 p200 quotes "so \'gnereko bhāgo … yo vai varuṇaḥ so \'gniḥ" — Brāhmaṇa prose with a 4-part number; Prā. = Brā. misread'),
