@@ -27,6 +27,184 @@ Translator,
 H. P. Venkata Rao,
 Āsthāna Mahāvidvān
 
+## Table of Contents
+
+### The Sixth Adhyāya of the Fifth Aṣṭaka.
+
+### The sūktas of the Seventh Maṇḍala.
+
+**81 — The eighty-first sūkta, beginning ⟦ಪ್ರತ್ಯು ಅದರ್ಶಿ⟧** — p. 2
+
+**82 — The eighty-second sūkta, beginning ⟦ಇಂದ್ರಾವರುಣಾ⟧** — p. 9
+
+Derivation (nirvacana) of the word ⟦ವನುಷ್ಯತಿ⟧. — p. 11
+
+**83 — The eighty-third sūkta, beginning ⟦ಯುವಾಂ ನರಾ⟧** — p. 25
+
+**84 — The eighty-fourth sūkta, beginning ⟦ಆ ವಾಂ ರಾಜಾನೌ⟧** — p. 39
+
+**85 — The eighty-fifth sūkta, beginning ⟦ಪುನೀಷೇ ವಾಂ⟧** — p. 46
+
+**86 — The eighty-sixth sūkta, beginning ⟦ಧೀರಾ ತ್ವಸ್ಯ ಮಹಿನಾ⟧** — p. 53
+
+**87 — The eighty-seventh sūkta, beginning ⟦ರದತ್ಪಥೋ ವರುಣಃ⟧** — p. 64
+
+**88 — The eighty-eighth sūkta, beginning ⟦ಪ್ರ ಶುಂಧ್ಯುವಂ ವರುಣಾಯ⟧** — p. 74
+
+**89 — The eighty-ninth sūkta, beginning ⟦ಮೋ ಷು ವರುಣ⟧** — p. 84
+
+**90 — The ninetieth sūkta, beginning ⟦ಪ್ರ ವೀರಯಾ ಶುಚಯಃ⟧** — p. 90
+
+**91 — The ninety-first sūkta, beginning ⟦ಕುವಿದಂಗ ನಮಸಾ⟧** — p. 100
+
+**92 — The ninety-second sūkta, beginning ⟦ಆ ವಾಯೋ ಭೂಷ⟧** — p. 111
+
+**93 — The ninety-third sūkta, beginning ⟦ಶುಚಿಂ ನು ಸ್ತೋಮಂ⟧** — p. 120
+
+**94 — The ninety-fourth sūkta, beginning ⟦ಇಯಂ ವಾಮಸ್ಯ ಮನ್ಮನ⟧** — p. 130
+
+**95 — The ninety-fifth sūkta, beginning ⟦ಪ್ರ ಕ್ಷೋದಸಾ ಧಾಯಸಾ⟧** — p. 142
+
+**96 — The ninety-sixth sūkta, beginning ⟦ಬೃಹುದು ಗಾಯಿಷೇ⟧** — p. 152
+
+**97 — The ninety-seventh sūkta, beginning ⟦ಯಜ್ಞೇ ದಿವಃ⟧** — p. 159
+
+**98 — The ninety-eighth sūkta, beginning ⟦ಅಧ್ವರ್ಯವೋಽರುಣಂ⟧** — p. 172
+
+**99 — The ninety-ninth sūkta, beginning ⟦ಪರೋ ಮಾತ್ರಯಾ ತನ್ನಾ⟧** — p. 181
+
+**100 — The one hundredth sūkta, beginning ⟦ನೂ ಮರ್ತೋ ದಯತೇ⟧** — p. 191
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಪ್ರ ತತ್ತೇ ಅದ್ಯ⟧. — p. 198
+
+The reason why Viṣṇu received the name ⟦ಶಿಪಿವಿಷ್ಟ⟧, and the derivation (nirvacana) of the word ⟦ಶಿಪಿವಿಷ್ಟ⟧, etc. — p. 199
+
+How Viṣṇu helped the seer Vasiṣṭha; explanation of the meaning of the word ⟦ಶಿಪಿವಿಷ್ಟ⟧, etc. — p. 201
+
+The nature (svarūpa) and the explanation of the meaning of ⟦ವಷಟ್ಕಾರ⟧. — p. 203
+
+The detailed account in the Aitareya Brāhmaṇa of the nature and the use of ⟦ವಷಟ್ಕಾರ⟧. — p. 204
+
+What is ⟦ಅನುವಷಟ್ಕಾರ⟧? Its explanation. — p. 205
+
+The method of using ⟦ವಷಟ್ಕಾರ⟧. — p. 205
+
+The three varieties of ⟦ವಷಟ್ಕಾರ⟧, called ⟦ವಜ್ರ⟧, ⟦ಧಾಮಚ್ಛತ್⟧ and ⟦ರಿಕ್ತ⟧. — p. 206
+
+The different results obtained from the use of the three kinds of ⟦ವಷಟ್ಕಾರ⟧. — p. 207
+
+The rules to be observed when reciting ⟦ವಷಟ್ಕಾರ⟧. — p. 208
+
+Explanation of the meaning of the word ⟦ಸ್ವಸ್ತಿ⟧. — p. 210
+
+### Here ends the Sixth Adhyāya of the Fifth Aṣṭaka.
+
+### The Seventh Adhyāya.
+
+**101 — The one hundred first sūkta, beginning ⟦ತಿಸ್ರೋ ವಾಚಃ⟧** — p. 213
+
+**102 — The one hundred second sūkta, beginning ⟦ಪರ್ಜನ್ಯಾಯ ಪ್ರ ಗಾಯತ⟧** — p. 222
+
+**103 — The one hundred third sūkta, beginning ⟦ಸಂವತ್ಸರಂ ಶಶಯಾನಾ⟧** — p. 226
+
+Introduction to the sūkta; the formation of the word ⟦ಮಂಡೂಕ⟧, Yāska's derivation (nirvacana), etc. — p. 226
+
+Yāska's derivation (nirvacana) of the Ṛk beginning ⟦ಸಂವತ್ಸರಂ ಶಶಯಾನಾ⟧. — p. 228
+
+The supplementary (pariśiṣṭa) mantra ⟦ಉಪಪ್ಲವತ ಮಂಡೂಕಿ⟧ and the derivation (nirvacana) given for it by Yāska. — p. 240
+
+**104 — The one hundred fourth sūkta, beginning ⟦ಇಂದ್ರಾಸೋಮಾ ತಪತಂ⟧** — p. 241
+
+Explanation, with examples, of the various kinds of mantra, ⟦ಪರೋಕ್ಷಕೃತ⟧, ⟦ಪ್ರತ್ಯಕ್ಷಕೃತ⟧, etc., according to their meaning. — p. 262
+
+Yāska's Nirukta on the word ⟦ಪರಾಶರಃ⟧. — p. 271
+
+The supplementary (pariśiṣṭa) mantras beginning ⟦ಶಂವತೀಃ ಪಾರಯಂತಿ⟧, etc., to be recited at the end of the 35th sūkta of this maṇḍala. — p. 276
+
+The supplementary (pariśiṣṭa) mantras beginning ⟦ಸ್ವಪ್ನ ಸ್ವಪ್ನಾಧಿಕರಣೇ⟧, etc., to be recited at the end of the 55th sūkta. — p. 277
+
+The supplementary (pariśiṣṭa) mantra beginning ⟦ಯಸ್ಯ ವ್ರತಂ⟧, to be recited at the end of the 96th sūkta. — p. 278
+
+The supplementary (pariśiṣṭa) mantra beginning ⟦ಉಪಪ್ಲವತ⟧, to be recited at the end of the 103rd sūkta. — p. 278
+
+### Here ends the Seventh Maṇḍala.
+
+### The Eighth Maṇḍala.
+
+Introduction to the maṇḍala. — p. 279
+
+Introduction to the seer Kaṇva. — p. 280
+
+The seers of the Eighth Maṇḍala and an account of the sūktas seen by them, etc. — p. 284
+
+**1 — The first sūkta, beginning ⟦ಮಾ ಚಿದನ್ಯದ್ವಿ ಶಂಸತ⟧** — p. 290
+
+The Nirukta of the Ṛk beginning ⟦ಮಾತ್ವಾ ಸೋಮಸ್ಯ⟧, and the explanation of the derivation of the word ⟦ಗಲ್ದಯಾ⟧, etc. — p. 315
+
+The earlier history of the king Āsaṅga regarding his gaining manhood, and the congratulation of his wife, etc. — p. 332
+
+**2 — The second sūkta, beginning ⟦ಇದಂ ವಸೋ ಸುತಂ⟧** — p. 333
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಇಂದ್ರ ಇತ್ತೋಮಪಾಃ⟧. — p. 339
+
+**3 — The third sūkta, beginning ⟦ಪಿಬಾ ಸುತಸ್ಯ ರಸಿನಃ⟧** — p. 379
+
+**4 — The fourth sūkta, beginning ⟦ಯದಿಂದ್ರ ಪ್ರಾಗಪಾಕ್⟧** — p. 410
+
+Derivation (nirvacana) and explanation of the meaning of the words ⟦ಆಪಿತ್ವೇ⟧ and ⟦ಪ್ರಪಿತ್ವೇ⟧, etc. — p. 415
+
+The Nirukta of the Ṛk beginning ⟦ಸ್ಥೂರಂ ರಾಧಃ⟧. — p. 435
+
+### Here ends the Seventh Adhyāya of the Fifth Aṣṭaka.
+
+### The Eighth Adhyāya.
+
+**5 — The fifth sūkta, beginning ⟦ದೂರಾದಿಹೇವ⟧** — p. 439
+
+**6 — The sixth sūkta, beginning ⟦ಮಹಾ ಇಂದ್ರೋ ಯ ಓಜಸಾ⟧** — p. 480
+
+**7 — The seventh sūkta, beginning ⟦ಪ್ರ ಯದ್ವಸ್ತ್ರಿಷ್ಟುಭಂ⟧** — p. 528
+
+**8 — The eighth sūkta, beginning ⟦ಆ ನೋ ವಿಶ್ವಾಭಿಃ⟧** — p. 565
+
+**9 — The ninth sūkta, beginning ⟦ಆ ನೂನಮಶ್ವಿನಾ⟧** — p. 590
+
+**10 — The tenth sūkta, beginning ⟦ಯತ್ಸ್ಥೋ ದೀರ್ಘಪ್ರಸದ್ಮನಿ⟧** — p. 614
+
+**11 — The eleventh sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ವ್ರತಪಾ ಅಸಿ⟧** — p. 622
+
+### Here ends the Eighth Adhyāya of the Fifth Aṣṭaka.
+
+### The First Adhyāya of the Sixth Aṣṭaka.
+
+**12 — The twelfth sūkta, beginning ⟦ಯ ಇಂದ್ರ ಸೋಮಪಾತಮಃ⟧** — p. 635
+
+**13 — The thirteenth sūkta, beginning ⟦ಇಂದ್ರಃ ಸುತೇಷು ಸೋಮೇಷು⟧** — p. 671
+
+Explanation of the meaning of the passages beginning ⟦ತಮಿದ್ವರ್ಧಂತು ನೋ ಗಿರಃ⟧, etc. — p. 690
+
+Derivation (nirvacana) and explanation of the meaning of the word ⟦ಪ್ರತದ್ವಸೂ⟧. — p. 699
+
+**14 — The fourteenth sūkta, beginning ⟦ಯದಿಂದ್ರಾಹಂ⟧** — p. 705
+
+**15 — The fifteenth sūkta, beginning ⟦ತಮ್ಮಭಿ ಪ್ರ ಗಾಯತ⟧** — p. 720
+
+**16 — The sixteenth sūkta, beginning ⟦ಪ್ರ ಸಮ್ರಾಜಂ ಚರ್ಷಣೀನಾಂ⟧** — p. 734
+
+**17 — The seventeenth sūkta, beginning ⟦ಆ ಯಾಹಿ ಸುಷುಮಾ⟧** — p. 747
+
+**18 — The eighteenth sūkta, beginning ⟦ಇದಂ ಹ ನೂನಂ⟧** — p. 762
+
+**19 — The nineteenth sūkta, beginning ⟦ತಂ ಗೂರ್ಧಯಾ ಸ್ವರ್ಣರಂ⟧** — p. 784
+
+Derivation (nirvacana) of the passage ⟦ಸುವಾಸ್ತ್ವಾ ಅಧಿ ತುಗ್ವನಿ⟧. — p. 827
+
+**20 — The twentieth sūkta, beginning ⟦ಆ ಗಂತಾ ಮಾ ರಿಷಣ್ಯತ⟧** — p. 827
+
+### Here ends the First Adhyāya of the Sixth Aṣṭaka.
+
+---
+
 ### Printed p. 1
 
 Om. Śrī 9.
@@ -48,6 +226,7 @@ Chapters 6–8 of the fifth Aṣṭaka. Chapter 1 of the sixth Aṣṭaka. Sūkt
 Of the sūktas seen by the seer Vasiṣṭha in the seventh Maṇḍala, the seven sūktas 75–81 have Uṣas as deity. Of these, the six sūktas 75–80 have already been explained in the previous part. This chapter begins with the last sūkta, 81. Since the description of the goddess Uṣas has been set out at length in Ṛ. Saṃ. Part 5, pp. 560–563, and elsewhere, no special explanation is needed here. Therefore only the word-meanings and the purport of the Ṛks, together with the explanation of difficult words, are given.
 
 ### Printed p. 2
+
 ## Sūkta 81 (Maṇḍala 7)
 
 Sūkta 81 of the seventh Maṇḍala.

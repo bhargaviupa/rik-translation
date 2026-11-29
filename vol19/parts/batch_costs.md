@@ -49,3 +49,4 @@
 | through p. 822 (three windows in one agent: pp. 804–822) | sonnet | 18 | 176909 | 6.2 |
 | through p. 840 (three windows in one agent: pp. 823–840) | sonnet | 21 | 195054 | 6.7 |
 | through p. 852 (two windows in one agent: pp. 841–852; volume finished) | sonnet | 11 | 142078 | 4.0 |
+| front matter (board, abbreviations, contents) | claude-sonnet-5-5 direct | 1 requests | | $0.219 |

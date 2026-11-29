@@ -1,5 +1,389 @@
 # Rigveda Samhita — Volume 12 (Kannada → English translation)
 
+## Preface (Pīṭhike)
+### Printed p. i
+This part of the Ṛgveda Saṃhitā has a distinctive feature not found in the other parts. The praise of the horse in Sūktas 162 and 163 is the very foundation of the many kinds of rites performed in the Aśvamedha sacrifice. Apart from these sūktas, there are no other important mantras that must be recited in the Aśvamedha. There is therefore no need to say how important these sūktas are. In the same way, Sūkta 164 too is full of many exalted and profound principles. The principles and subjects in it form the basis of the various doctrines now current, such as dualism, non-dualism and qualified non-dualism, and of many of the principal Upaniṣads, and for the exposition of many profound subjects such as the creation of the world, the establishment of a single deity, and the nature of the individual self and the Supreme Self. For this reason we have explained these sūktas at somewhat greater length. Although there are still many more matters that ought to be explained, for fear that the work would become excessively long, and for other unavoidable reasons, that task had to be left at this point.
+
+In the matter of printing this work, the administration carried on until now with the liberal policy of the ruling authorities has changed, and the Government has taken up this great undertaking. As a result, the printing of the work stopped for a year and has only now begun again. Even so, because the financial help needed for the printing is not sufficient, the work has to proceed slowly. Nevertheless we are confident that the work will go forward if the officials concerned supply the necessary help and cooperate. Since this undertaking is being carried out under the weighty and gracious protection of His Highness the Maharaja, who from the beginning has taken special interest in the publication of this work and provided all assistance, and who regards the welfare of his subjects as his chief aim, we are also confident that this good work will be completed without obstacle.
+
+It is not an easy task to publish in simple Kannada, with critical translation, such a Ṛgveda Saṃhitā, which is most ancient, most profound, most extensive and the basis of all the śāstras. Yet with the weighty purpose that all people, learned and unlearned alike, may gain increase of knowledge through such a great work and become worthy of the grace of God, Śrī Jayachamarajendra Wodeyar Bahadur, G.C.B., G.C.S.I., Lord of the throne of Karnataka, patron of Vedic learning, himself a scholar, beloved of his subjects and devoted to God, is encouraging, through his generous patronage, the publication of this work, which requires great expenditure. This must be called the good fortune of the whole multitude of the people of Karnataka. For such a generous-minded lord of ours,
+
+### Printed p. ii
+and for his family, and for the princess (who bears the name of Gāyatrī, the mantra regarded as the foremost among the Vedic mantras), and for the whole multitude of subjects as well, I pray that the Lord of all, the Veda-Puruṣa, may grant in still greater measure both the worldly fruits, wealth such as long life, health and prosperity, and the spiritual knowledge that leads to the highest good.
+
+Mysore
+Kharanāma Saṃvatsara, Śrāvaṇa Śuddha Pañcamī, Tuesday
+7-8-1951
+Āsthāna Mahāvidvān
+H. P. Venkata Rao,
+Editor
+
+## Table of Contents
+
+### The third chapter in the second aṣṭaka
+
+### Sūktas 158–165 of the first maṇḍala
+
+**158 — The one hundred and fifty-eighth sūkta, beginning ⟦ವಸೂ ರುದ್ರಾ⟧** — p. 1
+
+The application (viniyoga) of the sūkta — p. 1
+
+The ṛṣi, deity and metre — p. 2
+
+An introduction to Dīrghatamas, the ṛṣi of this sūkta — p. 4
+
+Explanation of the meanings of words such as ⟦ಗೋಃ ಪುರಂಧಿ⟧ — p. 13
+
+The matter of Tugra's son, etc. — p. 18
+
+The special application of the ṛk ⟦ನಮಾ ಗರನ್⟧ — p. 27
+
+**159 — The one hundred and fifty-ninth sūkta, beginning ⟦ಪ್ರ ದ್ಯಾವಾ⟧** — p. 34
+
+The application (viniyoga) of the sūkta — p. 34
+
+The ṛṣi, deity and metre — p. 35
+
+Discussion of Heaven and Earth (Dyāvāpṛthivī) — p. 37
+
+Explanation of the word ⟦ಜಾಮಿ⟧, etc. — p. 52
+
+Etymology of the word ⟦ಸಮುದ್ರ⟧, etc. — p. 54
+
+**160 — The one hundred and sixtieth sūkta, beginning ⟦ತೇ ಹಿ ದ್ಯಾವಾಪೃಥಿವೀ⟧** — p. 60
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 60
+
+Discussion of the meaning of the word ⟦ಧೀ⟧ — p. 71
+
+Explanation of the meanings of words such as ⟦ರಜಸೀ⟧ and ⟦ಸ್ಕಂಭನೇಭಿಃ⟧ — p. 77
+
+Explanation of words such as ⟦ಶ್ರವಃ⟧ and ⟦ಕ್ಷತ್ರ⟧ — p. 81
+
+**161 — The one hundred and sixty-first sūkta, beginning ⟦ಕಿಮು ಶ್ರೇಷ್ಠಃ⟧** — p. 86
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 86
+
+How the Ṛbhus obtained the right to drink soma — p. 89
+
+How the Ṛbhus made one cup (camasa vessel) into four — p. 93
+
+The Ṛbhus' skill in building chariots, etc. — p. 108
+
+Explanation of the meaning of the word ⟦ಮಾದಯಧ್ವೈ⟧, etc. — p. 116
+
+How the Ṛbhus propounded the doctrine that water is the foremost, or the origin, of everything (⟦ಆಪೋ ಭೂಯಿಷ್ಠಾಃ⟧), etc. — p. 120
+
+The matter of Vāyu (the Wind) also helping the falling of rain, etc. — p. 138
+
+**162 — The one hundred and sixty-second sūkta, beginning ⟦ಮಾ ನೋ ಮಿತ್ರಃ⟧** — p. 144
+
+The application (viniyoga) of the sūkta — p. 144
+
+The ṛṣi, deity and metre — p. 145
+
+Description of the sacrificial horse, etc. — p. 147
+
+Explanation of the meaning of the word ⟦ಪ್ರೂಷ್ಣಃ⟧ — p. 163
+
+The duties of the officiating priests (ṛtvijs) such as ⟦ಹೋತಾ⟧, ⟦ಅಧ್ವರ್ಯು⟧, ⟦ಅಗ್ನಿಮಿಂಧಃ⟧, ⟦ಗ್ರಾವಗ್ರಾಭಃ⟧ and ⟦ಶಂಸ್ತಾ⟧, etc. — p. 166
+
+Cutting of the sacrificial post (yūpa), its consecration, etc. — p. 172
+
+Explanation of the word ⟦ಉಖಾ⟧ — p. 194
+
+Discussion of the meanings of words such as ⟦ಅಂಕಾ⟧ and ⟦ಸೂನಾಃ⟧, etc. — p. 195
+
+The Aprī-sūkta relating to the horse, used in the Aśvamedha sacrifice — p. 199
+
+The matter of cutting up the horse's body, etc. — p. 210
+
+The greatness of the sacrificial horse, etc. — p. 215
+
+Praise of the horse, etc. — p. 218
+
+**163 — The one hundred and sixty-third sūkta, beginning ⟦ಯದಕ್ರಂದಃ⟧** — p. 230
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 230
+
+Description of the horse of Varuṇa, etc. — p. 233
+
+The relation of the sacrificial horse to deities such as Agni and Indra, etc. — p. 237
+
+The nature of the binding of the horse, etc. — p. 242
+
+Explanation of the meanings of words such as ⟦ಈರ್ಮಾಂತಾಸಃ⟧ and ⟦ಸಿಲಿಕಮಧ್ಯಮಾಸಃ⟧, etc. — p. 270
+
+Description of the praise of the horse, etc. — p. 273
+
+The special application of the ṛk ⟦ಉಪ ಪ್ರಗಾತ್⟧ — p. 276
+
+Description of “va” (sic) — p. 282
+
+**164 — The one hundred and sixty-fourth sūkta, beginning ⟦ಅಸ್ಯ ವಾಮಸ್ಯ⟧** — p. 289
+
+The application (viniyoga) of the sūkta — p. 289
+
+The ṛṣi, deity and metres — p. 291
+
+Explanation of the meaning of the ṛk ⟦ಅಸ್ಯ ವಾಮಸ್ಯ⟧ as referring to Āditya (the Sun) — p. 294
+
+Explanation of the meaning of the ṛk ⟦ಅಸ್ಯ ವಾಮಸ್ಯ⟧ according to the spiritual (adhyātma) interpretation — p. 296
+
+Derivation of the forms of words such as ⟦ಚಕ್ರ⟧ and ⟦ರಥ⟧, etc. — p. 301
+
+Explanation of the word ⟦ತ್ರಿನಾಭಿ⟧ — p. 305
+
+The nature of the year (saṃvatsara), etc. — p. 308
+
+The relation between Prakṛti (Nature) and Īśvara (the Lord), etc. — p. 314
+
+The state that existed before creation — p. 315
+
+Discussion of the meaning of the word ⟦ಪಾಕ⟧, etc. — p. 319
+
+The matter of Bālāki and Śvetaketu — p. 327
+
+Description of the nature of the solar orb (Ādityamaṇḍala), etc. — p. 329
+
+The various functions of the rays of Āditya — p. 332
+
+The relation between the Earth and Āditya, etc. — p. 338
+
+The relation between Āditya and Time, etc. — p. 349
+
+Description of the three abodes of Agni — p. 356
+
+Description of the course of Āditya, etc. — p. 361
+
+Explanation of the word ⟦ಪುರೀಷ⟧, etc. — p. 362
+
+The seven rays of Āditya — p. 365
+
+Description of the nature of the wheel of time — p. 369
+
+Explanation of ⟦ಸಂವತ್ಸರ⟧, ⟦ಪರಿವತ್ಸರ⟧, ⟦ಇದುವತ್ಸರ⟧ and so on — p. 370
+
+The relation between time and the Great Principle (mahat-tattva), etc. — p. 373
+
+The identity of the wheel of time with the orb of the Sun (Āditya) — p. 377
+
+Explanation of the word ⟦ಪಂಚಜನಾಃ⟧ — p. 378
+
+The Sun is the eye of the world — p. 381
+
+The Sun's northward (uttarāyaṇa) and southward (dakṣiṇāyana) courses — p. 385
+
+The matter of Prajāpati pervading the world through male and female forms, etc. — p. 392
+
+The relation between the Sun's rays and the sacrificial offering, etc. — p. 398
+
+The relation between Agni and Āditya, etc. — p. 403
+
+Description of the individual self and the Supreme Self through the analogy of two birds — p. 413
+
+The nature of the Self, etc. — p. 427
+
+The manifest and unmanifest nature of the Supreme Brahman, etc. — p. 431
+
+The various kinds of states of the Self — p. 434
+
+The place and greatness of Gāyatrī, etc. — p. 440
+
+The relation among Agni, Gāyatrī and Arka, etc. — p. 446
+
+The relation between the Ṛk and the Sāman; the greatness of the Triṣṭubh metre, etc. — p. 450
+
+The greatness of the Jagatī metre, etc. — p. 459
+
+The relation between Āditya and the Rathantara-sāman, etc. — p. 461
+
+Among the metres, the matter of Gāyatrī bringing Soma from heaven, etc. — p. 464
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಉಪಹ್ವಯೇ⟧ — p. 468
+
+Explanation of the meaning of the word ⟦ಅಫ್ನ್ಯಾ⟧, etc. — p. 471
+
+Etymology of the word-form ⟦ಆಶ್ವಿನೀ⟧, etc. — p. 472
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಗೌರಮೀಮೇತ್⟧ — p. 476
+
+The nature of the cow (dhenu), etc. — p. 480
+
+The subject of deities of both genders (ubhaya-liṅga-devatā) — p. 482
+
+The nature and greatness of the Pravargya sacrifice — p. 485
+
+The matter in which it is propounded that the body is material (prākṛta) for the individual soul and that the soul is eternal — p. 492
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಅಪಶ್ಯಂ ಗೋಪಾ⟧ — p. 496
+
+Explanation of the words ⟦ಸಧ್ರೀಚೀಃ⟧ and ⟦ವಿಷೂಚೀಃ⟧ — p. 498
+
+The Person within the orb of the Sun (Āditya-maṇḍala) is the Supreme Self — p. 505
+
+The place of Āditya, and the relation of protected and protector between him and the universe, etc. — p. 509
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಪೃಚ್ಛಾಮಿ ತ್ವಾ⟧ — p. 515
+
+Examination of the principle called brahmodya at the time of sacrifice, etc. — p. 515
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಇಯಂ ವೇದಿಃ⟧ — p. 518
+
+Answers to the questions in the form of brahmodya — p. 519
+
+Sacrifice is the means of well-being for the whole world; sacrifice is Prajāpati; sacrifice is the Supreme Brahman, etc. — p. 523
+
+The oblation offered in Agni reaches Āditya and produces results such as rain — p. 531
+
+Prajāpati is the support or protector of Speech (vāk); the dialogue of Janaka and Yājñavalkya — p. 532
+
+The meaning of the word ⟦ರೇತಃ⟧ — p. 537
+
+The all-pervasiveness of Viṣṇu, etc. — p. 538
+
+The Sāṅkhya principles (tattvas) — p. 540
+
+The nature of the sentences of lamentation (⟦ಪರಿದೇವನಾ⟧) — p. 547
+
+The matter that everything is of the nature of Brahman — p. 548
+
+Explanation of the meaning of the word ⟦ನಿಣ್ಯ⟧, etc. — p. 551
+
+Description of the experience of the savour of knowledge of Brahman, etc. — p. 553
+
+Examination of the relation between the immortal Self and the mortal body and the like, etc. — p. 557
+
+Explanation of ⟦ಮೂರ್ತಾಮೂರ್ತ⟧, ⟦ಮರ್ತ್ಯಾಮರ್ತ್ಯ⟧, ⟦ಸ್ಥಾವರಜಂಗಮ⟧ and so on, etc. — p. 559
+
+The two paths to the other world, called Devayāna and Pitṛyāṇa — p. 563
+
+Examination of the matter that the body is perishable (⟦ನಶ್ಯ⟧) and the Self imperishable (⟦ಅವಿನಶ್ಯ⟧), etc. — p. 565
+
+The Self is that which is denoted by words such as ⟦ಅಶಬ್ದ⟧, ⟦ಅಸ್ಪರ್ಶ⟧, ⟦ಅರೂಪ⟧ — p. 566
+
+The meaning of the word ṛk (⟦ಋಕ್ಕಬ್ದಾರ್ಥ⟧), etc. — p. 570
+
+The dialogue of Śaunaka and Aṅgiras — p. 571
+
+The nature of vidyā and avidyā, etc. — p. 572
+
+Explanation of the meaning of the word ⟦ಅಕ್ಷರ⟧, etc. — p. 573
+
+Examination of the matter that all the deities are established in the Supreme Self — p. 577
+
+Study of the Veda without understanding its meaning is fruitless, etc. — p. 578
+
+The respect due to one who knows the meaning of the Veda, etc. — p. 579
+
+Examination of the origin of Praṇava (Oṃkāra) — p. 583
+
+Examination of the matter that Oṃkāra is itself the Supreme Brahman and is the essence of all the Vedas — p. 584
+
+Examination establishing the principle that without worship of Brahman there is no direct realisation of Brahman — p. 585
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಸೂಯವಸಾತ್⟧ — p. 589
+
+The nature of the goddess of Speech (Vāg-devatā), etc. — p. 593
+
+Speech (vāk) is the support of all the Vedas and of sacrifices and the like — p. 594
+
+The space of the heart is the abode of Speech, which is of the nature of Śabda-brahman — p. 595
+
+Examination of the etymological explanation of the meaning of the word ⟦ಸಮುದ್ರ⟧ — p. 599
+
+Explanation of the meaning of the words ⟦ಶಕಮಯಂ ಧೂಮಂ⟧, etc. — p. 602
+
+Explanation of the meaning of the words ⟦ತ್ರಯಃ ಕೇಶಿನಃ⟧ — p. 609
+
+Examination of the meaning of the word ⟦ಕೇಶಿ⟧ — p. 610
+
+Āditya is the support of everything; he alone is the Supreme Brahman, etc. — p. 612
+
+Special application (viniyoga) of the ṛk ⟦ಚತ್ವಾರಿ ವಾಕ್⟧ — p. 616
+
+The various meanings of the words ⟦ಚತ್ವಾರಿ ವಾಕ್⟧, "four kinds of utterances" — p. 617
+
+⟦ಚತ್ವಾರಿ ವಾಕ್⟧—the Oṃkāra and the three vyāhṛtis ⟦ಭೂ: ಭುವಃ ಸುವಃ⟧ — p. 617
+
+⟦ಚತ್ವಾರಿವಾಕ್⟧—the four classes of words: nāma (noun), ākhyāta (verb), upasarga (prefix) and nipāta (particle) — p. 620
+
+⟦ಚತ್ವಾರಿವಾಕ್⟧—mantra, kalpa, brāhmaṇa and the language of everyday usage — p. 623
+
+⟦ಚತ್ವಾರಿವಾಕ್⟧—Ṛgveda, Yajurveda, Sāmaveda and the language of everyday usage (ditto)
+
+⟦ಚತ್ವಾರಿವಾಕ್⟧—serpents, birds, worms and human beings: of these
+
+the four kinds of language (ditto)
+
+All words such as Indra, Mitra, Varuṇa and Agni are the various names of the one Supreme Brahman — p. 627
+
+The main purport of the ṛk is the teaching of a single deity — p. 629
+
+Special application (viniyoga) of the ṛk ⟦ಕೃಷ್ಣಂ ನಿಯಾನಂ⟧ — p. 633
+
+The two kinds of courses of Āditya — p. 633
+
+Explanation of the wheel of time, etc. — p. 638
+
+Special application (viniyoga) of the ṛk ⟦ಯಸ್ತೇ ಸ್ತನಃ⟧ — p. 641
+
+The nature of Sarasvatī, both as river and as deity, etc. — p. 642
+
+The four udders of the cow—svāhākāra, vaṣaṭkāra, hantakāra and svadhākāra; or Ṛgveda, Yajurveda, Sāmaveda and Atharvaveda, etc. — p. 645
+
+Special application (viniyoga) of the ṛk ⟦ಯಜ್ಞೇನ ಯಜ್ಞಂ⟧ — p. 649
+
+Derivation of the form of the word ⟦�నాಕ⟧, etc. — p. 650
+
+Agni is the one denoted by the word ⟦ಯಜ್ಞ⟧ — p. 652
+
+The similarity between Agni and the animal — p. 654
+
+The sacrifice of knowledge is superior to the external sacrifice — p. 656
+
+The account of the Sādhyas performing the sacrifice, etc. — p. 657
+
+The relation of Parjanya and Agni is like the relation of seed and sprout — p. 663
+
+Parjanya gives vitality to the earth and Agni to heaven — p. 665
+
+The Āhavanīya is the womb of the gods — p. 667
+
+Special application (viniyoga) of the ṛk ⟦ದಿವ್ಯಂ ಸುಪರ್ಣ೦⟧ — p. 670
+
+Concerning the deities Sarasvatī and Sarasvān — p. 670
+
+Explanation of the meaning of the word ⟦ಸುಪರ್ಣ⟧, etc. — p. 672
+
+**165 — The one hundred and sixty-fifth sūkta, beginning ⟦ಕಯಾ ಶುಭಾ⟧—** — p. 676
+
+Application (viniyoga) of the sūkta — p. 676
+
+Ṛṣi, deity and metre — p. 677
+
+The conversation between Indra and the Maruts, etc. — p. 679
+
+How the Maruts helped Indra at the time of the slaying of Vṛtra — p. 681
+
+Explanation of the word ⟦ಅದ್ರಿ⟧, etc. — p. 692
+
+Explanation of the word ⟦ಸ್ವಧಾ⟧ — p. 695
+
+Explanation of the meaning of the word ⟦ಅಹಿ⟧, etc. — p. 698
+
+Derivation of the form of the word ⟦ಇಂದ್ರ⟧, explanation of its meaning, etc. — p. 711
+
+Explanation of the meaning of the word ⟦ಚಂದ್ರ⟧ — p. 716
+
+Explanation of the word ⟦ಮನ್ಮಾನಿ⟧ — p. 719
+
+Explanation of the meaning of words such as ⟦ದುವಸ್ಯತಿ⟧ and ⟦ಕಾರು⟧ — p. 722
+
+Explanation of the meaning of words such as ⟦ಮಾಂದಾರ್ಯಸ್ಯ⟧ and ⟦ಮಾನ್ಯಸ್ಯ⟧ — p. 725
+
+---
+
 ## Sūkta 158 (Maṇḍala 1)
 
 *The hundred and fifty-eighth sūkta. The supplied text begins at printed p. 2, in the middle of the Anuvāda of the introduction to this sūkta; printed p. 1 (title page, invocation and the beginning of the introduction, including Sāyaṇa's Sanskrit introduction) is not in the supplied text and is not translated.*

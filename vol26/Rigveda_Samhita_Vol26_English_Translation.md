@@ -259,6 +259,294 @@ Translator
 H. P. Venkata Rao,
 Court Mahāvidvān
 
+## Table of Contents
+
+### The first chapter in the seventh aṣṭaka
+
+### The sūktas of the ninth maṇḍala
+
+Introduction to the maṇḍala: discussion of the soma plant — p. 1
+
+Etymology of the word ⟦ಸೋಮ⟧ — p. 5
+
+The legend of the bringing of soma — p. 6
+
+Explanation of some ṛks in the Ṛgveda and other texts relevant to the episode of the bringing of soma, etc. — p. 15
+
+The episode of the bringing of soma: the effort of the falcon — p. 15
+
+The Gāyatrī in the form of a bird is the falcon — p. 18
+
+The story of Kadrū and Suparṇī: the sons of Suparṇī are the metres — p. 18
+
+The metres' attempt to bring the soma, and their defeat — p. 20
+
+The victory of the Gāyatrī — p. 21
+
+The pre-eminence of the Gāyatrī at the times of the savanas — p. 22
+
+Section on the division of syllables among the metres — p. 23
+
+Preliminary introduction to the soma-pravāhaṇa rite — p. 24
+
+The soma-pravāhaṇa, an auxiliary rite of the sacrifice — p. 26
+
+Later introduction — p. 36
+
+The nature of the three savanas — p. 40
+
+The morning savana — p. 46
+
+The midday savana — p. 47
+
+The third savana — p. 48
+
+Explanation of the Unnīyamāna sūktas — p. 49
+
+The Unnīyamāna sūkta to be recited at the time of the morning savana — p. 50
+
+The Unnīyamāna sūkta to be recited at the time of the midday savana — p. 52
+
+The Unnīyamāna sūkta to be recited at the time of the third savana — p. 54
+
+Explanation of the mantras to be recited by the seven hotṛs at the time of the morning savana — p. 56
+
+Explanation of the midday savana — p. 59
+
+Explanation of the third savana — p. 62
+
+Critical examination of the question of the soma plant — p. 68
+
+The procedure for preparing the soma juice — p. 70
+
+The vessels in which the soma juice is placed — p. 71
+
+The āśira substances and examples — p. 72
+
+The method of purifying the soma juice — p. 74
+
+Explanation of the meaning of the word ⟦ಪವಿತ್ರ⟧ — p. 78
+
+Indra's fondness for drinking soma — p. 80
+
+The reason why Indra got the name ⟦ಋಜೀಷೀ⟧ — p. 86
+
+The question of Vāyu alone being entitled to drink soma first among all the gods — p. 89
+
+The account of how the Ṛbhus obtained eligibility to drink soma — p. 92
+
+The seven saṃsthās of the soma sacrifice — p. 93
+
+The fruit of the soma sacrifice — p. 93
+
+Removal of sins of many kinds for those who have studied the soma mantras — p. 95
+
+The ṛṣis of the ninth maṇḍala — p. 98
+
+### End of the introduction
+
+**44 — The forty-fourth sūkta, beginning ⟦ಪ್ರ ಣ ಇಂದೋ ಮಹೇ⟧** — p. 99
+
+**45 — The forty-fifth sūkta, beginning ⟦ಸ ಪವಸ್ವ ಮದಾಯ⟧** — p. 104
+
+**46 — The forty-sixth sūkta, beginning ⟦ಅಸ್ಯಗ್ರನ್ದೇವನೀತಯೇ⟧** — p. 110
+
+**47 — The forty-seventh sūkta, beginning ⟦ಆಯಾ ಸೋಮಃ⟧** — p. 116
+
+**48 — The forty-eighth sūkta, beginning ⟦ತಂ ತ್ವಾ ನೃಮ್ಮಾನಿ⟧** — p. 121
+
+**49 — The forty-ninth sūkta, beginning ⟦ಪವಸ್ವ ವೃಷ್ಟಿಮಾ⟧** — p. 126
+
+**50 — The fiftieth sūkta, beginning ⟦ಉತ್ತೇ ಶುಷ್ಕಾಸ⟧** — p. 131
+
+**51 — The fifty-first sūkta, beginning ⟦ಅಧ್ವರ್ಯೋ ಅದ್ರಿಭಿಃ⟧** — p. 136
+
+**52 — The fifty-second sūkta, beginning ⟦ಪರಿ ದ್ಯುಕ್ಷಃ⟧** — p. 140
+
+**53 — The fifty-third sūkta, beginning ⟦ಉತ್ತೇ ಶುಷ್ಮಾಸೋ ಅಸ್ಥುಃ⟧** — p. 145
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಅಸ್ಯ ಪ್ರತ್ನಾಂ⟧** — p. 149
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಯವಂಯವಂ ನಃ⟧** — p. 153
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಪರಿ ಸೋಮ⟧** — p. 157
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಪ್ರ ತೇ ಧಾರಾ⟧** — p. 161
+
+**58 — The fifty-eighth sūkta, beginning ⟦ತರತ್ಸ ಮಂದೀ ಧಾವತಿ⟧** — p. 165
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಪವಸ್ವ ಗೋಜಿತ್⟧** — p. 169
+
+**60 — The sixtieth sūkta, beginning ⟦ಪ್ರ ಗಾಯತ್ರೇಣ ಗಾಯತ⟧** — p. 173
+
+**61 — The sixty-first sūkta, beginning ⟦ಆಯಾ ನೀತೀ⟧** — p. 177
+
+**62 — The sixty-second sūkta, beginning ⟦ಏತೇ ಅಸೈಗ್ರಂ⟧** — p. 205
+
+**63 — The sixty-third sūkta, beginning ⟦ಆ ಪವಸ್ವ ಸಹಸ್ರಿಣಂ⟧** — p. 228
+
+**64 — The sixty-fourth sūkta, beginning ⟦ವೃಷಾ ಸೋಮ⟧** — p. 253
+
+### The first chapter in the seventh aṣṭaka is completed.
+
+### The second chapter
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಹಿನ್ನಂತಿ ಸೂರಂ⟧** — p. 280
+
+**66 — The sixty-sixth sūkta, beginning ⟦ಪವಸ್ವ ವಿಶ್ವಚರ್ಷಣೇ⟧** — p. 310
+
+**67 — The sixty-seventh sūkta, beginning ⟦ತ್ವಂ ಸೋಮಾಸಿ⟧** — p. 339
+
+The supplementary mantras to be recited at the end of the sixty-seventh sūkta, with explanation of their meaning — p. 370
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಪ್ರದೇವಮಚ್ಛ⟧** — p. 374
+
+**69 — The sixty-ninth sūkta, beginning ⟦ಇಷುರ್ನ ಧನ್ವನ್⟧** — p. 388
+
+**70 — The seventieth sūkta, beginning ⟦ತ್ರಿರಸ್ಮೈ ಸಪ್ತ⟧** — p. 402
+
+**71 — The seventy-first sūkta, beginning ⟦ಆ ದಕ್ಷಿಣಾ⟧** — p. 416
+
+**72 — The seventy-second sūkta, beginning ⟦ಹರಿಂ ಮೃಜಂತಿ⟧** — p. 430
+
+**73 — The seventy-third sūkta, beginning ⟦ಸ್ರಕ್ವೇ ದ್ರಪ್ಸಸ್ಯ⟧** — p. 442
+
+**74 — The seventy-fourth sūkta, beginning ⟦ಶಿಶುರ್ನ ಜಾತಃ⟧** — p. 456
+
+**75 — The seventy-fifth sūkta, beginning ⟦ಅಭಿ ಪ್ರಿಯಾಣಿ⟧** — p. 468
+
+### The second chapter in the seventh aṣṭaka is concluded.
+
+### The third chapter
+
+**76 — The seventy-sixth sūkta, beginning ⟦ಧರ್ತಾ ದಿವಃ⟧** — p. 477
+
+**77 — The seventy-seventh sūkta, beginning ⟦ಏಷ ಪ್ರ ಕೋಶೇ⟧** — p. 484
+
+**78 — The seventy-eighth sūkta, beginning ⟦ಪ್ರ ರಾಜಾ ವಾಚಂ⟧** — p. 491
+
+**79 — The seventy-ninth sūkta, beginning ⟦ಅಚೋದಸೋ ನಃ⟧** — p. 498
+
+**80 — The eightieth sūkta, beginning ⟦ಸೋಮಸ್ಯ ಧಾರಾ⟧** — p. 504
+
+**81 — The eighty-first sūkta, beginning ⟦ಪ್ರ ಸೋಮಸ್ಯ⟧** — p. 511
+
+**82 — The eighty-second sūkta, beginning ⟦ಅಸಾವಿ ಸೋಮಃ⟧** — p. 517
+
+**83 — The eighty-third sūkta, beginning ⟦ಪವಿತ್ರಂ ತೇ⟧** — p. 524
+
+**84 — The eighty-fourth sūkta, beginning ⟦ಪವಸ್ವ ದೇವಮಾದನಃ⟧** — p. 531
+
+**85 — The eighty-fifth sūkta, beginning ⟦ಇಂದ್ರಾಯ ಸೋಮ⟧** — p. 538
+
+**86 — The eighty-sixth sūkta, beginning ⟦ಪ್ರ ತ ಆಶವಃ⟧** — p. 553
+
+**87 — The eighty-seventh sūkta, beginning ⟦ಪ್ರ ತು ದ್ರವ⟧** — p. 611
+
+**88 — The eighty-eighth sūkta, beginning ⟦ಅಯಂ ಸೋಮ ಇಂದ್ರ⟧** — p. 622
+
+**89 — The eighty-ninth sūkta, beginning ⟦ಪ್ರೋಸ್ಯ ವಹ್ನಿಃ⟧** — p. 631
+
+**90 — The ninetieth sūkta, beginning ⟦ಪ್ರ ಹಿನ್ವಾನಃ⟧** — p. 640
+
+Explanation of the meaning of the word ⟦ಸ್ವಸ್ತಿ⟧, etc. — p. 647
+
+### The third chapter in the seventh aṣṭaka is concluded.
+
+### The fourth chapter
+
+**91 — The ninety-first sūkta, beginning ⟦ಅಸರ್ಜಿ ವಕ್ತ್ವಾ⟧** — p. 649
+
+**92 — The ninety-second sūkta, beginning ⟦ಪರಿ ಸುವಾನೋ ಹರಿಃ⟧** — p. 657
+
+The various meanings of the word ⟦ಹೋತೃ⟧ — p. 661
+
+Explanation of the word ⟦ಋಷಿ⟧, etc. — p. 663
+
+On the five peoples — p. 665
+
+On the thirty-three gods — p. 669
+
+On Manu — p. 675
+
+**93 — The ninety-third sūkta, beginning ⟦ಸಾಕಮುಕ್ಷಃ⟧** — p. 678
+
+Explanation of the meaning of the word ⟦ಸ್ವಸಾರಃ⟧ — p. 680
+
+The various kinds of soma juice — p. 682
+
+**94 — The ninety-fourth sūkta, beginning ⟦ಅಧಿ ಯದಸ್ಮಿನ್⟧** — p. 687
+
+**95 — The ninety-fifth sūkta, beginning ⟦ಕನಿಕ್ರಂತಿ ಹರಿಃ⟧** — p. 694
+
+**96 — The ninety-sixth sūkta, beginning ⟦ಪ್ರ ಸೇನಾನಿಃ⟧** — p. 701
+
+The duties of the priest called Brahman, etc. — p. 709
+
+The various meanings of the word ⟦ಅದ್ರಿ⟧ — p. 717
+
+The meaning and usage of the particle ⟦ಇತ್⟧, etc. — p. 726
+
+Description of the ten sacrificial implements — p. 728
+
+On the Marut hosts — p. 731
+
+Etymology and various meanings of the word ⟦ಸಮುದ್ರ⟧, etc. — p. 736
+
+**97 — The ninety-seventh sūkta, beginning ⟦ಅಸ್ಯ ಪ್ರೇಷಾ ಹೇಮನಾ⟧** — p. 747
+
+The usage of the word ⟦ಅಸ್ಮೇ⟧ — p. 753
+
+On the ṛṣi named ⟦ಉಶನಾಃ⟧ — p. 761
+
+Etymology and various meanings of the word ⟦ವರಾಹ⟧ — p. 762
+
+Indra's slaying of the asura Varāha, etc. — p. 763
+
+The dialogue between Indra and Viṣṇu when the sacrifice departed in the form of Viṣṇu, etc. — p. 765
+
+On beings such as ⟦ರಕ್ಷಃ⟧ and ⟦ಪಿಶಾಚ⟧ — p. 771
+
+The classification of ṛks into ⟦ಪರೋಕ್ಷಕೃತ⟧, ⟦ಪ್ರತ್ಯಕ್ಷಕೃತ⟧ and so on — p. 785
+
+Inquiry into how Vāyu obtained the right to drink soma first — p. 795
+
+Explanation of the meaning of the word ⟦ಸುಮತಿ⟧ — p. 798
+
+The various meanings and usages of the word ⟦ಆರ್ಕ⟧ — p. 805
+
+Explanation of the meaning of the ṛk ⟦ತಿಸ್ರೋ ವಾಚೆಃ⟧ according to the adhidaivata and adhyātma views — p. 812
+
+Likewise, explanation of the two meanings of the ṛk ⟦ಸೋಮಂ ಗಾವಃ⟧ — p. 814
+
+Explanation of the meaning and usage of the word ⟦ಪುರಂಧಿ⟧ — p. 816
+
+The relation between the year and Prajāpati — p. 821
+
+That Āditya is Brahman, etc. — p. 823
+
+Description of the divisions of time such as ⟦ಸಂವತ್ಸರ⟧ and ⟦ಪರಿವತ್ಸರ⟧ — p. 824
+
+The Supreme Person is himself the embodiment of time — p. 826
+
+The gods' effort to bring back their cows when the Paṇis had stolen them — p. 829
+
+Explanation of the two meanings of the ṛk ⟦ಅಕ್ರಾನ್ತಮುದ್ರಃ⟧ — p. 833
+
+Explanation of the sacrificial auxiliary rite ⟦ಅಪೋನಪ್ರೀಯ⟧ in connection with the waters called ⟦ವಸತೀವರೀ⟧ — p. 841
+
+Account of the ṛṣi Jamadagni — p. 854
+
+The ninety-eighth sūkta, beginning ⟦ಅಭಿ ನೋ ವಾಜಸಾತಮಂ⟧ — p. 865
+
+The ninety-ninth sūkta, beginning ⟦ಆ ಹರ್ಯತಾಯ⟧ — p. 877
+
+The hundredth sūkta, beginning ⟦ಅಭೀ ನವಂತೇ⟧ — p. 885
+
+### The fourth adhyāya in the seventh aṣṭaka is concluded
+
+---
+
 ### Printed p. 1
 
 ओं (*oṃ*)

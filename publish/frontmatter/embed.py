@@ -49,6 +49,18 @@ def _fill(html, tok):
         return tok.get(k, m.group(0))
     return re.sub(r'\{\{([\w.]+)\}\}', rep, html)
 
+def _own_preface(vol):
+    """The text of row `our_preface`: volN/own_preface.json (made by tools/rv/own_preface.py, written by the editor).  Paragraphs that still hold a
+    {{slot}} print as the dashed placeholder (class ph), so an unfinished slot is visible in a review copy.  None = no file: the fragment's own placeholder stays."""
+    import html as H
+    f = ROOT / f'vol{vol}' / 'own_preface.json'
+    if not f.exists(): return None
+    d = json.loads(f.read_text(encoding='utf8')); ph = lambda x: '{{' in x
+    paras = ''.join(f'<p class="ph">{H.escape(x)}</p>' if ph(x) else f'<p>{H.escape(x)}</p>' for x in d.get('paragraphs', []))
+    line = lambda k: '<br>'.join(H.escape(x) for x in d.get(k, []) if not ph(x))
+    sign = f'<div class="sign"><div class="dl">{line("dateline")}</div><div class="sg">{line("signature")}</div></div>' if line('dateline') or line('signature') else ''
+    return paras + sign
+
 def embed(doc, force=False):
     order = json.loads((HERE / 'order.json').read_text(encoding='utf8'))
     if not (force or order.get('embed')): return doc
@@ -84,6 +96,9 @@ def embed(doc, force=False):
             inner = slots.get(row['slot'])
             if not inner: rep['skipped'].append(row['id']); continue
             h = re.sub(r'(<div class="fm-slot"[^>]*>)\s*</div>', lambda m: m.group(1) + inner + '</div>', h, count=1)
+        if row['id'] == 'our_preface':             # the editor's own preface of this volume replaces the placeholder block
+            own = _own_preface(vol)
+            if own: h = re.sub(r'<div class="ph tall">.*?</div>', lambda m: own, h, count=1, flags=re.S)
         cls = {'recto': 'recto ', 'verso': 'verso '}.get(row.get('start'), '')
         h = h.replace('class="fm ', 'class="fm ' + cls, 1)
         (back if seen_body else front).append(_fill(h, tok))

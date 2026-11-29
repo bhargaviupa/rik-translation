@@ -1,41 +1,8 @@
 # Rigveda Samhita — Volume 8 (English Translation)
 
-**Source:** `Rig_Vol8.pdf` (852 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 8**, "Prathamāṣṭakadalli ēḷaneya adhyāyavu" — the **Seventh Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas 95–112** (eighteen sūktas, read from the contents). Series: *Śrī Jayacāmarājendra Vedaratna Mālā*; translator and editor H. P. Venkata Rao (Āsthāna Mahāvidvān); printed at Sree Sharada Press, Mysore. PDF 1 is the cover (carrying the heading *Viṣayānukramaṇike*); PDF 2 the title page; PDF 3 a portrait; PDF 4 the list of the Vedavimarśana Vidvanmaṇḍali; PDF 5 a portrait; PDF 6–14 the Kannada *Pīṭhike* (preface, Roman folios i–ix); PDF 15–20 the contents (*Viṣayānukramaṇike*, folios x–xv).
-
-**Relation to earlier volumes:** a direct continuation of Volume 7 (Sūktas 81–94, the Sixth Adhyāya). All conventions of Volumes 1–7 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, [?] for doubtful readings and numerals, the source's own English reproduced with [sic], grammar pages noted briefly, accent marks not reproduced.
-
-**Page numbering:** PDF 21 is the title page of the Seventh Adhyāya (Om emblem, invocation, "Prathamāṣṭake saptamo 'dhyāyaḥ", and the first lines of Sāyaṇa's introduction) = printed page 1 (unnumbered); PDF 22 carries the printed folio 2. So **printed page = PDF page − 20**. The last topic of the contents is on printed p. 827; the last printed page is therefore about 832 (PDF 852).
-
-**Table of contents.** This volume's contents (PDF 15–20) is a topic index; the opening words of each Sūkta are as printed in its contents heading, the page numbers are the printed Kannada numerals read at 100 dpi (treat as approximate):
-
-| Sūkta | Opening words (as printed in the contents) | First printed page |
-|---|---|---|
-| 95 | *dve virūpe* | 1 |
-| 96 | *sa pratnathā* | 61 |
-| 97 | *apa naḥ śośucad agham* | 110 |
-| 98 | *vaiśvānarasya sumatau* | 134 |
-| 99 | *jātavedase sunavāma* | 157 |
-| 100 | *sa yo vṛṣā* | 165 |
-| 101 | *pra mandine* | 265 |
-| 102 | *imāṃ te dhiyam* | 313 |
-| 103 | *tat ta indriyam* | 356 |
-| 104 | *yoniṣ ṭa indra* | 394 |
-| 105 | *candramā apsv antaḥ* | 440 |
-| 106 | *indraṃ mitraṃ varuṇam* | 529 |
-| 107 | *yajño devānām* | 561 |
-| 108 | *ya indrāgnī* | 573 |
-| 109 | *vi hy akhyam manasā* | 620 |
-| 110 | *tataṃ me apaḥ* | 657 |
-| 111 | *takṣan ratham* | 701 |
-| 112 | *īḷe dyāvāpṛthivī* | 722 |
-
-*(Sūkta numbers and opening words were read from the Kannada-script contents; the Sanskrit opening words are the reading of the contents headings and are to be confirmed against each Sūkta's own heading when it is reached. The subject-index entries under each Sūkta, e.g. "the three kinds of birth of Agni" (95), the *nivid* (96), the story of the demoness Dīrghajihvī (97), the Aṅgirā and Marut discussions (100), the Ṛbhus (110), and the long list of the Aśvins' rescues (112), are not reproduced here; they recur in the Special Topics.)*
-
----
-
 ## ಪೀಠಿಕೆ — PĪṬHIKE (PREFACE of the translator, H. P. Venkata Rao) — Roman folios i–ix (PDF 6–14)
 
-*(Translated, as in Volume 7, and placed here between the contents note and the Seventh Adhyāya, where it stands in the book. Kannada prose rendered in plain English; the Sanskrit citations are in three layers; the small Kannada reference numerals are given as read and are doubtful [?]. Folios: PDF 6 = i (unnumbered head-page), PDF 7 = ii, PDF 8 = iii, and so on, folio = PDF − 5.)*
+*(Translated, as in Volume 7, and placed here at the head of the file (in the book it stands between the contents note and the Seventh Adhyāya), where it stands in the book. Kannada prose rendered in plain English; the Sanskrit citations are in three layers; the small Kannada reference numerals are given as read and are doubtful [?]. Folios: PDF 6 = i (unnumbered head-page), PDF 7 = ii, PDF 8 = iii, and so on, folio = PDF − 5.)*
 
 ### Page i (PDF 6)
 
@@ -341,6 +308,367 @@
 "To publish with discussion, in simple Kannada, this Ṛgveda Saṃhitā, which is very ancient, very profound, very extensive and the root of all the śāstras, is not an easy task. But, with the lofty aim that by such a great work all people, from scholars to the common folk, may gain growth of knowledge and become worthy of the grace of God, Śrī Jayacāmarājendra Wodeyar Bahadur, G.C.B., G.C.S.I., the great Lord, lord of the Karnāṭaka throne, patron of Vedic learning, self-taught scholar, beloved of his subjects, devoted to God, is encouraging with his generous patronage the publication of this costly work: it must be said that this is the good fortune of the multitude of the people of Karnāṭaka. To such a generous-minded lord of ours, and to his family (to the royal princess [*rājakumāri*] marked with the name of the mantra Gāyatrī, which is reckoned among the Vedic mantras as the most important), and likewise to the whole multitude of the people, may the Lord of all, the Vedic Person, grant, more than before, all wealth such as long life, health and prosperity, the fruits of this world, and also the knowledge of the Self which is of ultimate value — thus I pray."
 
 *(Signature block, as printed:)* "Mysore. Vikṛti year, Caitra Śuddha Pratipad [as read: 'prathamā'], Sunday [*bhānuvāra*]. 19–3–1950. — Translator: H. P. Venkatarao, Āsthāna Mahāvidvān." *(A printer's ornament follows. The Pīṭhike ends here; PDF 19–3 are the contents.)*
+
+**Source:** `Rig_Vol8.pdf` (852 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 8**, "Prathamāṣṭakadalli ēḷaneya adhyāyavu" — the **Seventh Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas 95–112** (eighteen sūktas, read from the contents). Series: *Śrī Jayacāmarājendra Vedaratna Mālā*; translator and editor H. P. Venkata Rao (Āsthāna Mahāvidvān); printed at Sree Sharada Press, Mysore. PDF 1 is the cover (carrying the heading *Viṣayānukramaṇike*); PDF 2 the title page; PDF 3 a portrait; PDF 4 the list of the Vedavimarśana Vidvanmaṇḍali; PDF 5 a portrait; PDF 6–14 the Kannada *Pīṭhike* (preface, Roman folios i–ix); PDF 15–20 the contents (*Viṣayānukramaṇike*, folios x–xv).
+
+**Relation to earlier volumes:** a direct continuation of Volume 7 (Sūktas 81–94, the Sixth Adhyāya). All conventions of Volumes 1–7 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, [?] for doubtful readings and numerals, the source's own English reproduced with [sic], grammar pages noted briefly, accent marks not reproduced.
+
+**Page numbering:** PDF 21 is the title page of the Seventh Adhyāya (Om emblem, invocation, "Prathamāṣṭake saptamo 'dhyāyaḥ", and the first lines of Sāyaṇa's introduction) = printed page 1 (unnumbered); PDF 22 carries the printed folio 2. So **printed page = PDF page − 20**. The last topic of the contents is on printed p. 827; the last printed page is therefore about 832 (PDF 852).
+
+**Table of contents.** This volume's contents (PDF 15–20) is a topic index; the opening words of each Sūkta are as printed in its contents heading, the page numbers are the printed Kannada numerals read at 100 dpi (treat as approximate):
+
+| Sūkta | Opening words (as printed in the contents) | First printed page |
+|---|---|---|
+| 95 | *dve virūpe* | 1 |
+| 96 | *sa pratnathā* | 61 |
+| 97 | *apa naḥ śośucad agham* | 110 |
+| 98 | *vaiśvānarasya sumatau* | 134 |
+| 99 | *jātavedase sunavāma* | 157 |
+| 100 | *sa yo vṛṣā* | 165 |
+| 101 | *pra mandine* | 265 |
+| 102 | *imāṃ te dhiyam* | 313 |
+| 103 | *tat ta indriyam* | 356 |
+| 104 | *yoniṣ ṭa indra* | 394 |
+| 105 | *candramā apsv antaḥ* | 440 |
+| 106 | *indraṃ mitraṃ varuṇam* | 529 |
+| 107 | *yajño devānām* | 561 |
+| 108 | *ya indrāgnī* | 573 |
+| 109 | *vi hy akhyam manasā* | 620 |
+| 110 | *tataṃ me apaḥ* | 657 |
+| 111 | *takṣan ratham* | 701 |
+| 112 | *īḷe dyāvāpṛthivī* | 722 |
+
+*(Sūkta numbers and opening words were read from the Kannada-script contents; the Sanskrit opening words are the reading of the contents headings and are to be confirmed against each Sūkta's own heading when it is reached. The subject-index entries under each Sūkta, e.g. "the three kinds of birth of Agni" (95), the *nivid* (96), the story of the demoness Dīrghajihvī (97), the Aṅgirā and Marut discussions (100), the Ṛbhus (110), and the long list of the Aśvins' rescues (112), are not reproduced here; they recur in the Special Topics.)*
+
+## Table of Contents
+
+### The Seventh Adhyāya of the First Aṣṭaka.
+
+**95 — The ninety-fifth sūkta, beginning ⟦ದ್ವೇ ವಿರೂಪೇ⟧** — p. 1
+
+The application (viniyoga) of the sūkta. — p. 1
+
+The seer, deity and metres. — p. 3
+
+Description of the origin of Agni, etc. — p. 11
+
+The three kinds of birth of Agni. — p. 17
+
+The forms of Agni as lightning and the like. — p. 23
+
+Explanation of the meaning of the word ⟦ಭದ್ರ⟧ and explanation of the word ⟦ವಾಶ್ರಾಃ⟧, etc. — p. 35
+
+Explanation of the meaning of the word ⟦ಅದಬ್ಧೇಭಿಃ⟧, etc. — p. 51
+
+**96 — The ninety-sixth sūkta, beginning ⟦ಸ ಪ್ರತ್ನಥಾ⟧** — p. 61
+
+The application (viniyoga) of the sūkta. — p. 61
+
+The seer, deity and metres. — p. 62
+
+Explanation of the word ⟦ದ್ರವಿಣೋದಾಃ⟧. — p. 64
+
+The nature of the special mantra called ⟦ನಿವಿತ್⟧, etc. — p. 74
+
+Explanation of the word ⟦ಮಾತರಿಶ್ವಾ⟧. — p. 86
+
+Explanation of the word ⟦ಬುಧ್ನ⟧, etc. — p. 96
+
+The particles ⟦ನೂ ಚಿತ್⟧. — p. 100
+
+**97 — The ninety-seventh sūkta, beginning ⟦ಅಪ ನಃ ಶೋಶುಚತ್⟧** — p. 110
+
+The application (viniyoga) of the sūkta. — p. 110
+
+The seer, deity and metres. — p. 111
+
+The story of the demoness ⟦ದೀರ್ಘಜಿಹ್ವೀ⟧. — p. 113
+
+Explanation of the meaning of the word ⟦ಸೂರಯಃ⟧, etc. — p. 120
+
+Explanation of the word ⟦ಸಹಸ್ವಾನ್⟧, etc. — p. 125
+
+Explanation of the meaning of the word ⟦ಸ್ವಸ್ತಿ⟧. — p. 133
+
+**98 — The ninety-eighth sūkta, beginning ⟦ವೈಶ್ವಾನರಸ್ಯ ಸುಮತೌ⟧** — p. 134
+
+The application (viniyoga) of the sūkta. — p. 134
+
+The seer, deity and metres. — p. 135
+
+The greatness of Agni Vaiśvānara. — p. 137
+
+Account of the nature of Agni Vaiśvānara, according to the Śatapatha Brāhmaṇa. — p. 140
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಪೃಷ್ಟೋ ದಿವಿ⟧. — p. 149
+
+**99 — The ninety-ninth sūkta, beginning ⟦ಜಾತವೇದಸೇ⟧** — p. 157
+
+The application (viniyoga) of the sūkta. — p. 157
+
+The seer, deity and metres. — p. 158
+
+The nature of Agni called ⟦ಜಾತವೇದಾಃ⟧, etc. — p. 160
+
+**100 — The one hundredth sūkta, beginning ⟦ಸ ಯೋ ವೃಷಾ⟧** — p. 165
+
+The application (viniyoga) of the sūkta. — p. 165
+
+The seer, deity and metres. — p. 166
+
+Discussion of the meaning of the words ⟦ವೃಷಾ⟧, ⟦ವೃಷನ್⟧ and the like. — p. 168
+
+The friendship of Indra with the Maruts, etc. — p. 172
+
+Explanation of the meanings of the words ⟦ವೃತ್ರ⟧ and ⟦ವೃತ್ರಹನ್⟧. — p. 179
+
+The story of the seer Aṅgiras. — p. 187
+
+The Maruts as sons of Rudra. — p. 193
+
+Derivation of the word ⟦ಮನ್ಯು⟧. — p. 198
+
+Explanation of the meaning of the word ⟦ಪ್ರಾಧತ್⟧, etc. — p. 212
+
+Explanation of the word ⟦ಜಾಮಿ⟧. — p. 221
+
+The two kinds of powers of Indra. — p. 225
+
+Explanation of the meaning of the word ⟦ಪಂಚಜನಾ⟧, etc. — p. 227
+
+Explanation of Indra's thunderbolt (vajra). — p. 232
+
+The subject of ⟦ಋಜ್ರಾಶ್ವ⟧, ⟦ನಾಹುಷ⟧ and others. — p. 247
+
+The nature and explanation of the ⟦ಉಕ್ಥ⟧ mantra. — p. 252
+
+**101 — The one hundred first sūkta, beginning ⟦ಪ್ರ ಮಂದಿನೇ⟧** — p. 265
+
+The application (viniyoga) of the sūkta. — p. 265
+
+The seer, deity and metres. — p. 267
+
+The subject of the asura named Śambara. — p. 274
+
+The account of Pipru and Śuṣṇa. — p. 275
+
+Explanation of the words ⟦ಬ್ರಹ್ಮವಾಹ⟧, ⟦ನಿಯುತ್ವ⟧ and the like. — p. 305
+
+Explanation of the meaning of the word ⟦ಸುಶಿಪ್ರ⟧. — p. 308
+
+**102 — The one hundred second sūkta, beginning ⟦ಇಮಾಂ ತೇ ಧಿಯಂ⟧** — p. 313
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 313
+
+Discussion of the meaning of the word ⟦ಸಿಮ⟧. — p. 335
+
+Explanation of the meaning of the word ⟦ಪುರಂದರ⟧, etc. — p. 339
+
+Discussion of Indra's might. — p. 344
+
+**103 — The one hundred third sūkta, beginning ⟦ತತ್ತ ಇಂದ್ರಿಯಂ⟧** — p. 356
+
+The translation (anuvāda) of the sūkta, and the seer, deity and metres. — p. 356
+
+Discussion of the meaning of the word ⟦ಇಂದ್ರಿಯ⟧. — p. 358
+
+The meanings of the words ⟦ಅಹಿಂ⟧ and ⟦ಅಹನ್⟧, etc. — p. 364
+
+Explanation of the words ⟦ಜಾತೂಭರ್ಮಾ⟧ and ⟦ಶ್ರದ್ಧಧಾನಃ⟧. — p. 370
+
+Explanation of the meaning of the word ⟦ವನ⟧. — p. 380
+
+Account of the asura named ⟦ಕುಯವ⟧. — p. 392
+
+**104 — The one hundred fourth sūkta, beginning ⟦ಯೋನಿಷ್ಟ ಇಂದ್ರ⟧** — p. 394
+
+The application (viniyoga) of the sūkta. — p. 394
+
+The seer, deity and metres. — p. 395
+
+Discussion of the meaning of the word ⟦ಯೋನಿ⟧. — p. 397
+
+Discussion of the meaning of the word ⟦ಆಯುಶ್ಯ⟧. — p. 411
+
+Examination of the word ⟦ಜೀವಶಂಸೇ⟧. — p. 423
+
+Indra's drinking of the soma juice. — p. 436
+
+**105 — The one hundred fifth sūkta, beginning ⟦ಚಂದ್ರಮಾ ಅಪ್ಸ್ವ⟧** — p. 440
+
+The application (viniyoga) of the sūkta. — p. 440
+
+The seer, deity and metres. — p. 441
+
+Account of the seers ⟦ಏಕತ⟧, ⟦ದ್ವಿತ⟧ and ⟦ತ್ರಿತ⟧. — p. 443
+
+The opinion of the Western scholar Wilson on the subject of Trita. — p. 445
+
+Explanation of the translation of the word ⟦ಸ್ವಃ⟧. — p. 455
+
+The meaning of the word ⟦ಅವಮ⟧, etc. — p. 459
+
+The subject of the thirty-three deities. — p. 464
+
+The praise and greatness of Trita. — p. 473
+
+Account of the seven rays. — p. 482
+
+The five deities who give the fruit of performing the sacrifice. — p. 486
+
+Discussion of the meaning of the word ⟦ಸುಪರ್ಣ⟧. — p. 491
+
+Account of Agni as kinsman of the gods. — p. 500
+
+Examination of the meaning of the word ⟦ಗಾತುವಿತ್⟧. — p. 508
+
+Account of the Devayāna and the Pitṛyāṇa. — p. 512
+
+Examination of the meaning of the word ⟦ಅಂಹುರ⟧. — p. 518
+
+**106 — The one hundred sixth sūkta, beginning ⟦ಇಂದ್ರಂ ಮಿತ್ರಂ⟧** — p. 529
+
+The application (viniyoga) of the sūkta. — p. 529
+
+The seer, deity and metres. — p. 530
+
+Explanation of the meaning of the word ⟦ಸುದಾನು⟧, etc. — p. 533
+
+Explanation of the meaning of the word ⟦ಆದಿತ್ಯ⟧. — p. 536
+
+Description of the nature of the Pitṛs, etc. — p. 540
+
+Explanation of the meaning of the word ⟦ನರಾಶಂಸ⟧, etc. — p. 546
+
+The account of Śaṃyu, son of Bṛhaspati. — p. 553
+
+Discussion of the meaning of the word ⟦ಅದಿತಿ⟧. — p. 559
+
+**107 — The one hundred seventh sūkta, beginning ⟦ಯಜ್ಞೋ ದೇವಾನಾಂ⟧** — p. 561
+
+The application (viniyoga) of the sūkta. — p. 561
+
+The seer, deity and metres. — p. 562
+
+The nature of the word ⟦ಯಜ್ಞ⟧. — p. 564
+
+**108 — The one hundred eighth sūkta, beginning ⟦ಯ ಇಂದ್ರಾಗ್ನೀ⟧** — p. 573
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 573
+
+Discussion of the companionship of Indra and Agni. — p. 575
+
+Indra's drinking of soma in abundance. — p. 581
+
+The valour, strength and other qualities of Indra and Agni. — p. 592
+
+Examination of the meaning of the word ⟦ಅಸುರ⟧. — p. 569
+
+The account of Yadu, Turvaśa, Druhyu, Anu and Pūru. — p. 604
+
+**109 — The one hundred ninth sūkta, beginning ⟦ವಿ ಹ್ಯಖ್ಯಂ ಮನಸಾ⟧** — p. 620
+
+The application (viniyoga) of the sūkta. — p. 620
+
+The seer, deity and metres. — p. 621
+
+Explanation of the meaning of the word ⟦ವಸ್ಯೈ⟧, etc. — p. 623
+
+The differences between ⟦ಜ್ಞಾಸ⟧ and ⟦ಸಜಾತ⟧ relatives. — p. 624
+
+The meaning of the word ⟦ವಿಜಾಮಾತು⟧, etc. — p. 629
+
+Explanation of the meaning of the word ⟦ಅದ್ರಿ⟧. — p. 633
+
+Explanation of the meaning of the word ⟦ಅಶ್ವಿನಾ⟧, etc. — p. 639
+
+Explanation of the meanings of the words ⟦ಚರ್ಷಣಿ⟧ and ⟦ಸಿಂಧು⟧. — p. 647
+
+The various meanings of the word ⟦ಶಿಕ್ಷತಿ⟧. — p. 651
+
+**110 — The one hundred tenth sūkta, beginning ⟦ತತಂ ಮೇ ಅಪಃ⟧** — p. 657
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 657
+
+Derivation of the word ⟦ಸಮುದ್ರ⟧, etc. — p. 660
+
+How the Ṛbhus received the hospitality of Āditya and became worthy of drinking soma at the sacrifice. — p. 666
+
+How the Ṛbhus made the sacrificial vessels, the camasa and others. — p. 671
+
+Explanation of the meaning of the word ⟦ಋಭು⟧. — p. 685
+
+How the Ṛbhus protected the calf that had no mother. — p. 693
+
+The companionship of Indra with the Ṛbhus, etc. — p. 699
+
+**111 — The one hundred eleventh sūkta, beginning ⟦ತಕ್ಷನ್ರಥಂ⟧** — p. 701
+
+The application (viniyoga) of the sūkta. — p. 701
+
+The seer, deity and metres. — p. 702
+
+Account of the artistic skill of the Ṛbhus. — p. 704
+
+Explanation of the word ⟦ರಥ⟧. — p. 711
+
+Explanation of the meanings of the words ⟦ಅರ್ವನ್⟧ and ⟦ಸಕ್ಷಣಿ⟧, etc. — p. 712
+
+**112 — The one hundred twelfth sūkta, beginning ⟦ಈಳೇ ದ್ಯಾವಾಪೃಥಿವೀ⟧** — p. 722
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 722
+
+Explanation of the meaning of the word ⟦ಕಾರ⟧, etc. — p. 726
+
+The distinctive features of the chariot of the Aśvins, etc. — p. 732
+
+How the Aśvins made the barren cow of the seer ⟦ಶಯು⟧ bear a calf and give milk, etc. — p. 736
+
+Discussion of the meaning of the word ⟦ದ್ವಿಮಾತಾ⟧. — p. 741
+
+How the Aśvins protected Rebha, Vandana and Kaṇva. — p. 746
+
+How they protected Bhujyu, Karkandhu and Vayya. — p. 753
+
+How they protected the king Śucanti, the seer Atri, Purukutsa and Pṛśnigu. — p. 757
+
+Explanation of the word ⟦ಪರಾವೃಜ⟧. — p. 762
+
+The subject of Parāvṛja, Ṛjrāśva and Śroṇa. — p. 763
+
+How the Aśvins freed the bird called Vartikā from the mouth of the wolf. — p. 764
+
+How they protected Vasiṣṭha and Kutsa. — p. 768
+
+How the Aśvins restored the severed leg of Viśpalā. — p. 771
+
+How they protected the king Vaśa. — p. 772
+
+The relation of ⟦ಪಜ್ರ⟧ with the Aṅgirases. — p. 775
+
+How the waterless river called Rasā was made to carry water. — p. 780
+
+How they protected the king Triśoka. — p. 781
+
+How they protected the seers Māndhātā and Bharadvāja. — p. 784
+
+The subject of Trasadasyu. — p. 789
+
+How they protected Vamra, Kali, Pṛthi and Vyaśva. — p. 792
+
+The account of the king Śaryāta. — p. 800
+
+How the king ⟦ವಿಮುದ⟧ was brought his wife and given her. — p. 807
+
+The subject of the king Sudās. — p. 808
+
+How the Aśvins rescued the king Bhujyu who was sinking in the sea; the account of Adhrigu. — p. 812
+
+The subject of Kṛśānu. — p. 816
+
+How they protected Kutsa Ārjuneya, Turvīti, Dabhīti, Dhvasanti and Puruṣanti. — p. 821
+
+The nature of the Prātaranuvāka mantras and the manner of reciting them, etc. — p. 827
 
 ---
 

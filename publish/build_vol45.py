@@ -3,7 +3,7 @@
 import re, sys, html, pathlib
 from weasyprint import HTML
 import build as B
-import vol45_clean, vol67_clean, voice
+import vol45_clean, vol67_clean, voice, contents_md
 
 PUB = B.PUB
 PLAIN_NO = re.compile(r'^(#|<|>|\s*[-*] |\d+\. |\||:::)')
@@ -74,6 +74,7 @@ def build(vol, mode='full'):
     cfg = CFG[vol]
     (vol67_clean if vol >= 6 else vol45_clean).clean(vol)
     md = (PUB / 'work' / f'vol{vol}_clean.md').read_text(encoding='utf-8')
+    csec = contents_md.section(vol)          # the English contents written into the md (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md); set aside here, its headings are not chapters
     if mode == 'pilot': md = md[:50000]
     B.FN_STORE.clear()
     body_md, notes = transform(md)
@@ -106,12 +107,13 @@ def build(vol, mode='full'):
             got.add(r); items[-1][4].append((hid, f'Rik {r[1]}'))
         return f'<h3 id="{hid}">{inner}</h3>'
     body_html = re.sub(r'<(h1|h2|h3)[^>]*>(.*?)</\1>', tag, body_html, flags=re.S)
+    if csec: body_html = B.resolve_refs(B.pandoc_html(transform(csec)[0])) + '\n' + body_html
 
     suk = [it for p in parts for it in p[2] if it[0] == 's']
     bad = [(s[3], len(s[4]), cfg['expected'].get(s[3])) for s in suk if len(s[4]) != cfg['expected'].get(s[3])]
     print('Rik-count check (sūkta, found, expected) mismatches:', bad)
 
-    toc = ['<section class="toc"><h2>Contents</h2><ul class="chap">']
+    toc = ['<section class="toc gen"><h2>Contents</h2><ul class="chap">']
     for pid, plabel, items in parts:
         toc.append(f'<li class="su"><a href="#{pid}">{html.escape(plabel)}</a></li>')
         for it in items:

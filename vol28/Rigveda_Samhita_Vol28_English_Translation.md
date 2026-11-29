@@ -30,6 +30,262 @@ Translator:
 H. P. Venkata Rao,
 Court Mahāvidvān,
 
+## Table of Contents
+
+### The Eighth Adhyāya in the Seventh Aṣṭaka.
+
+### Sūktas of the Tenth Maṇḍala.
+
+**41 — The forty-first sūkta, beginning ⟦ಸಮಾನಮು ತ್ಯಂ⟧** — p. 1
+
+Introduction to the sūkta. — p. 1
+
+**42 — The forty-second sūkta, beginning ⟦ಅಸ್ತೇವ⟧** — p. 12
+
+**43 — The forty-third sūkta, beginning ⟦ಅಚ್ಛಾಮ ಇಂದ್ರಂ⟧** — p. 25
+
+Explanation of the meaning of the word ⟦ಶ್ವಘ್ನೀ⟧, etc. — p. 31
+
+**44 — The forty-fourth sūkta, beginning ⟦ಆ ಯಾತ್ವಿಂದ್ರಃ⟧** — p. 40
+
+**45 — The forty-fifth sūkta, beginning ⟦ದಿವಸ್ಪರಿ⟧** — p. 54
+
+The three kinds of Agni. — p. 56
+
+The origin of Agni in the heavenly world. — p. 57
+
+Praise of the lightning-Agni of the atmosphere. — p. 59
+
+The greatness of the earthly Agni. — p. 60
+
+The various Agnis: Jātavedas, Vaiśvānara, Draviṇodas, etc. — p. 64
+
+Description of the great qualities of Agni, etc. — p. 80
+
+Discussion of the deathlessness of Agni, etc. — p. 86
+
+### Here ends the Eighth Adhyāya in the Seventh Aṣṭaka.
+
+### The First Adhyāya in the Eighth Aṣṭaka.
+
+**46 — The forty-sixth sūkta, beginning ⟦ಪ್ರ ಹೋತಾ ಜಾತಃ⟧** — p. 93
+
+Introduction to the sūkta—the greatness of the sūktas seen by the seer Vatsapri. — p. 93
+
+How Bhṛgu and other seers found Agni. — p. 104
+
+How Mātariśvan brought Agni from the atmosphere. — p. 114
+
+How Bṛhaspati found Agni. — p. 115
+
+The relation between the Aṅgirasa seers and Agni. — p. 115
+
+Discussion of matters concerning Trita Āptya. — p. 122
+
+**47 — The forty-seventh sūkta, beginning ⟦ಜಗೃಭ್ಮಾ ತೇ⟧** — p. 132
+
+**48 — The forty-eighth sūkta, beginning ⟦ಅಹಂ ಭುವಂ⟧** — p. 142
+
+Introduction to the sūkta—why Indra is called Mahānindra. — p. 142
+
+The Nirukta of the Ṛk ⟦ಅಭೀ ೩ ದಂ⟧. — p. 153
+
+Explanation of the meaning of the word ⟦ಖಲ⟧. — p. 154
+
+The formation of the words ⟦ಏಕ⟧, ⟦ದ್ವಾ⟧, ⟦ತ್ರಯಃ⟧, ⟦ಚತುರ್ಥ⟧, etc. — p. 154
+
+**49 — The forty-ninth sūkta, beginning ⟦ಅಹಂ ದಾಂ⟧** — p. 161
+
+Introduction to the sūkta—the daring deeds of Indra—description of the slaying of the asura Vṛtra. — p. 161
+
+The story of the goddess Prāsahā. — p. 167
+
+Why Indra has the name Marutvān. — p. 170
+
+The killing of the rākṣasa Namuci by Indra. — p. 173
+
+Why Indra has the name Ṛjīṣī. — p. 175
+
+The killing of the asura Varāha by Indra. — p. 181
+
+The killing of Viśvarūpa by Indra. — p. 184
+
+How Indra incurred the guilt of killing a Brāhmaṇa, and the efforts he made to remove it. — p. 186
+
+The subject of Indra's Vaikuṇṭha. — p. 189
+
+The subject of Kavi Uśanā. — p. 195
+
+The subject of Kutsa. — p. 196
+
+The subject of the asura Śuṣṇa. — p. 199
+
+Explanation of the meaning of the word ⟦ದಸ್ಯು⟧. — p. 199
+
+Explanation of the word ⟦ವೇತಸೂನ್⟧. — p. 201
+
+The subject of Turvaśa and Yadu. — p. 207
+
+**50 — The fiftieth sūkta, beginning ⟦ಪ್ರ ವೋ ಮಹೇ⟧** — p. 212
+
+The subject of the oblations (or deities) called Devasuvas. — p. 219
+
+The subject of the Brahmodya discussed at the sacrifice. — p. 225
+
+**51 — The fifty-first sūkta, beginning ⟦ಮಹತ್ತದುಲ್ಪಂ⟧** — p. 245
+
+Introduction to the sūkta. — p. 245
+
+The deeds of Agni. — p. 246
+
+How Agni hid in the water. — p. 250
+
+The conversation between the gods and Agni on this matter. — p. 253
+
+The account of this matter in the Bṛhaddevatā. — p. 253
+
+Yāska's explanation of the oblations called Prayājas and Anuyājas. — p. 268
+
+**52 — The fifty-second sūkta, beginning ⟦ವಿಶ್ವೇ ದೇವಾಃ⟧** — p. 271
+
+Introduction to the sūkta. — p. 271
+
+Discussion of the Viśvedevas. — p. 272
+
+Names of the seers who saw sūktas addressed to the Viśvedevas, and the sūktas. — p. 280
+
+The deities who are occasionally praised in sūktas addressed to the Viśvedevas. — p. 289
+
+Discussion of the number of the gods. — p. 299
+
+**53 — The fifty-third sūkta, beginning ⟦ಯಮೈಚ್ಛಾಮ⟧** — p. 302
+
+Who the five peoples (pañcajanas) are. — p. 308
+
+The special application (viniyoga) of the Ṛk ⟦ತಂತುಂ ತನ್ವನ್⟧. — p. 315
+
+**54 — The fifty-fourth sūkta, beginning ⟦ತಾಂ ಸು ತೇ⟧** — p. 321
+
+**55 — The fifty-fifth sūkta, beginning ⟦ದೂರೇ ತನ್ನಾಮ⟧** — p. 329
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಇದಂ ತ ಏಕಂ⟧** — p. 340
+
+The subject of the threefold debt. — p. 349
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಮಾ ಪ್ರ ಗಾಮ⟧** — p. 350
+
+Introduction to the sūkta—the story of the seer Subandhu. — p. 350
+
+The ancient legend told in the Śāṭyāyana Brāhmaṇa about Subandhu. — p. 356
+
+**58 — The fifty-eighth sūkta, beginning ⟦ಯತ್ತೇ ಯಮಂ⟧** — p. 362
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಪ್ರ ತಾರ್ಯಾಯುಃ⟧** — p. 373
+
+The Nirukta of the Ṛk ⟦ಅಸುನೀತೇ ಪುನಃ⟧. — p. 379
+
+**60 — The sixtieth sūkta, beginning ⟦ಆ ಜನಂ⟧** — p. 385
+
+The explanation in the Śāṭyāyana Brāhmaṇa of the Ṛk ⟦ಅಯಂ ಮಾತಾಯಂ⟧. — p. 393
+
+**61 — The sixty-first sūkta, beginning ⟦ಇದಮಿತ್ಥಾ ರೌದ್ರಂ⟧** — p. 398
+
+Introduction to the sūkta. — p. 398
+
+The subject of the seer Nābhānediṣṭha—how Manu gave his sons their shares of the inheritance. — p. 399
+
+How Prajāpati became enamoured of his own daughter. — p. 414
+
+The origin of Āditya, Bhṛgu and the Aṅgirases. — p. 417
+
+### Here ends the First Adhyāya in the Eighth Aṣṭaka.
+
+### The Second Adhyāya.
+
+**62 — The sixty-second sūkta, beginning ⟦ಯೇ ಯಜ್ಞೇನ⟧** — p. 446
+
+Introduction to the sūkta. — p. 446
+
+The formation of the word ⟦ಅಂಗಿರಾಃ⟧. — p. 452
+
+**63 — The sixty-third sūkta, beginning ⟦ಪರಾವತಃ⟧** — p. 460
+
+The Nirukta of the Ṛk ⟦ಸ್ವಸ್ತಿರಿದ್ಧಿ⟧. — p. 481
+
+**64 — The sixty-fourth sūkta, beginning ⟦ಕಥಾ ದೇವಾನಾಂ⟧** — p. 483
+
+The subject of the deity Narāśaṃsa. — p. 487
+
+Explanation of the word ⟦ಅದಿತಿ⟧, and the Nirukta of the Ṛk ⟦ದಕ್ಷಸ್ಯ ವಾದಿತೇ⟧. — p. 491
+
+The names of the seven Soma-guardians, etc. — p. 496
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಅಗ್ನಿರಿಂದ್ರೋ ವರುಣಃ⟧** — p. 506
+
+Introduction to the sūkta. — p. 506
+
+The subject of the deities Mitra, Varuṇa and Aryamā. — p. 506
+
+**66 — The sixty-sixth sūkta, beginning ⟦ದೇವಾನ್ ಹುವೇ⟧** — p. 535
+
+**67 — The sixty-seventh sūkta, beginning ⟦ಇಮಾಂ ಧಿಯಂ⟧** — p. 553
+
+Introduction to the sūkta. — p. 553
+
+The subject of the deity Bṛhaspati. — p. 553
+
+How Bṛhaspati brought back the cows of the gods that Vala had carried off. — p. 561
+
+Why the Aṅgirases are called Varāhas. — p. 569
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಉದಪ್ರುತಃ⟧** — p. 575
+
+**69 — The sixty-ninth sūkta, beginning ⟦ಭದ್ರಾ ಅಗ್ನೇಃ⟧** — p. 583
+
+**70 — The seventieth sūkta, beginning ⟦ಇಮಾಂ ಮೇ ಅಗ್ನೇ⟧** — p. 602
+
+Introduction to the sūkta—the subject of the Āprī sūktas. — p. 602
+
+Samiddha (Agni). — p. 612
+
+Narāśaṃsa. — p. 614
+
+Iḷā. — p. 617
+
+Barhis. — p. 620
+
+The Divine Doors. — p. 622
+
+Night and Dawn. — p. 625
+
+The Two Divine Hotṛs. — p. 629
+
+The three goddesses (Sarasvatī, Iḷā and Bhāratī). — p. 633
+
+Tvaṣṭṛ. — p. 637
+
+Vanaspati. — p. 641
+
+Svāhākṛti. — p. 646
+
+**71 — The seventy-first sūkta, beginning ⟦ಬೃಹಸ್ಪತೇ ಪ್ರಥಮಂ⟧** — p. 649
+
+Introduction to the sūkta. — p. 649
+
+The Nirukta of the Ṛk ⟦ಸಕ್ತುಮಿವ ತಿತಉನಾ⟧. — p. 654
+
+The Nirukta of the Ṛk ⟦ಉತ ತ್ವಃ ಪಶ್ಯನ್⟧. — p. 658
+
+The Nirukta of the Ṛk ⟦ಉತ ತ್ವಂ ಸಖ್ಯೇ⟧. — p. 661
+
+The Nirukta of the Ṛk ⟦ಅಕ್ಷಣ್ವಂತಃ ಕರ್ಣವಂತಃ⟧. — p. 665
+
+The Nirukta of the Ṛk ⟦ಋಚಾಂ ತ್ವಃ ಪೋಷಮಾಸ್ತೇ⟧. — p. 672
+
+### Here ends the Second Adhyāya in the Eighth Aṣṭaka.
+
+---
+
 ### Printed p. 1
 
 Om.

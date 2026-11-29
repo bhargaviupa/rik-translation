@@ -25,6 +25,402 @@ Date: 7-5-1954
 Translator
 H. P. Venkata Rao
 
+## Table of Contents
+
+### The Fifth Adhyāya of the Seventh Aṣṭaka.
+
+### The sūktas of the Ninth Maṇḍala.
+
+**101 — The one hundred first sūkta, beginning ⟦ಪುರೋಜಿತೀ ವಃ⟧** — p. 1
+
+**102 — The one hundred second sūkta, beginning ⟦ಕ್ರಾಣಾ ಶಿಶುಃ⟧** — p. 18
+
+**103 — The one hundred third sūkta, beginning ⟦ಪ್ರ ಪುನಾನಾಯ⟧** — p. 27
+
+**104 — The one hundred fourth sūkta, beginning ⟦ಸಖಾಯ ಆ ನಿಷೀದತ⟧** — p. 33
+
+**105 — The one hundred fifth sūkta, beginning ⟦ತಂ ವಃ ಸಖಾಯಃ⟧** — p. 39
+
+**106 — The one hundred sixth sūkta, beginning ⟦ಇಂದ್ರಮಚ್ಛ ಸುತಾ⟧** — p. 46
+
+**107 — The one hundred seventh sūkta, beginning ⟦ಪರೀತೋ ಷಿಂಚತಾ⟧** — p. 59
+
+**108 — The one hundred eighth sūkta, beginning ⟦ಪವಸ್ವ ಮಧುಮತ್ತವಃ⟧** — p. 87
+
+**109 — The one hundred ninth sūkta, beginning ⟦ಪರಿ ಪ್ರ ಧನ್ವ⟧** — p. 105
+
+**110 — The one hundred tenth sūkta, beginning ⟦ಪರ್ಯೂ ಷು⟧** — p. 121
+
+Derivation and explanation of the meaning of the word ⟦ಶರ್ಯಾಃ⟧. — p. 127
+
+**111 — The one hundred eleventh sūkta, beginning ⟦ಆಯಾ ರುಚಾ⟧** — p. 135
+
+**112 — The one hundred twelfth sūkta, beginning ⟦ನಾನಾನಂ ವೈ⟧** — p. 140
+
+The seer Śiśu, the seer of the sūkta, describes his own and his household's actions for the removal of sin. — p. 144
+
+**113 — The one hundred thirteenth sūkta, beginning ⟦ಶರ್ಯಣಾವತಿ⟧** — p. 146
+
+The matter of the Gandharva's theft of the Soma plants, and the sale of Soma. — p. 153
+
+**114 — The one hundred fourteenth sūkta, beginning ⟦ಯ ಇಂದೋಃ ಪವಮಾನಸ್ಯ⟧** — p. 160
+
+The Ādityas, the limit of their number, etc. — p. 164
+
+The mantras to be recited by the Ṛtvijs at the morning pressing. — p. 168
+
+The mantras to be recited at the midday pressing. — p. 169
+
+The mantras to be recited at the third pressing. — p. 170
+
+The supplementary (pariśiṣṭa) mantras of the Ninth Maṇḍala. — p. 174
+
+### The Tenth Maṇḍala.
+
+**1 — The first sūkta, beginning ⟦ಅಗ್ರೇ ಬೃಹನ್⟧** — p. 177
+
+Introduction to the Maṇḍala. — p. 177
+
+The seers of the Tenth Maṇḍala and an account of the sūktas seen by them. — p. 178
+
+An introduction to the seer ⟦ತ್ರಿತ ಆಪ್ತ್ಯಃ⟧ (Trita Āptya). — p. 188
+
+Special explanation of the Ṛk ⟦ಅಗ್ರೇ ಬೃಹನ್⟧, etc. — p. 199
+
+The subject of the repeated (abhyasta) words. — p. 207
+
+The subject that the sacrificial altar is the navel of the world, etc. — p. 208
+
+**2 — The second sūkta, beginning ⟦ಪಿಪ್ರೀಹಿ ದೇವಾನ್⟧** — p. 216
+
+Discussion of the meaning of the word ⟦ಮುಹೂರ್ತ⟧. — p. 218
+
+The Ṛtvijs of the gods. — p. 219
+
+Derivation, explanation of the meaning, etc. of the word ⟦ದ್ರವಿಣೋದಾಃ⟧. — p. 221
+
+Examination of the Devayāna and Pitṛyāna. — p. 232
+
+**3 — The third sūkta, beginning ⟦ಇನೋ ರಾಜನ್ನರತಿಃ⟧** — p. 233
+
+The subject that the Sun is the lord of the day and Agni of the night. — p. 236
+
+Derivation, etc. of the words ⟦ಸುತುಕಃ⟧, ⟦ಸುಕೇತುಭಿಃ⟧. — p. 247
+
+**4 — The fourth sūkta, beginning ⟦ಪ್ರ ತೇ ಯಕ್ಷಿ⟧** — p. 248
+
+Derivation of the word ⟦ವಾಹಿಷ್ಠಃ⟧. — p. 251
+
+Derivation of the word ⟦ಅಮೂರ⟧. — p. 254
+
+The Nirukta of the Ṛk ⟦ತನೂತ್ಯಜೇವ⟧. — p. 258
+
+**5 — The fifth sūkta, beginning ⟦ಏಕಃ ಸಮುದ್ರಃ⟧** — p. 260
+
+Derivation of the word ⟦ಸಮುದ್ರ⟧. — p. 262
+
+Explanation of the seven kinds of sins called ⟦ಸಪ್ತಮರ್ಯಾದಾಃ⟧. — p. 273
+
+The sins that are removed for those who have studied the Pāvamānī sūktas. — p. 274
+
+The subject of the principles ⟦ಸತ್⟧ and ⟦ಅಸತ್⟧. — p. 279
+
+### Here ends the Fifth Adhyāya of the Seventh Aṣṭaka.
+
+### The Sixth Adhyāya.
+
+**6 — The sixth sūkta, beginning ⟦ಅಯಂ ಸ ಯಸ್ಯ⟧** — p. 281
+
+**7 — The seventh sūkta, beginning ⟦ಸ್ವಸ್ತಿ ನೋ ದಿವಃ⟧** — p. 290
+
+**8 — The eighth sūkta, beginning ⟦ಪ್ರಕೇತುನಾ⟧** — p. 299
+
+Introduction to the sūkta. — p. 299
+
+How Indra slew Triśiras (Viśvarūpa), etc. (as in the Ṛgveda). — p. 300
+
+The same matter as it stands in the Taittirīya Saṃhitā. — p. 303
+
+Explanation of the removal of the sin of Brahmin-slaying that befell Indra. — p. 304
+
+**9 — The ninth sūkta, beginning ⟦ಆಪೋ ಹಿ ಷ್ಠ⟧** — p. 319
+
+Introduction to the sūkta. — p. 319
+
+The method of reciting the sūkta, and how Indra's sin of Brahmin-slaying was removed by reciting it. — p. 320
+
+The Nirukta of the Ṛk ⟦ಆಪೋ ಹಿ⟧. — p. 323
+
+**10 — The tenth sūkta, beginning ⟦ಓಚಿತ್ಸಖಾಯಂ⟧** — p. 334
+
+Introduction to the sūkta. — p. 334
+
+The greatness of Yama. — p. 335
+
+The station and rank of Yama. — p. 336
+
+The parents of Yama. — p. 338
+
+Description of the form of Yama. — p. 338
+
+The messengers of Yama and their form. — p. 339
+
+Yama and Yamī. — p. 340
+
+Some explanations found in the Ṛks concerning Yama. — p. 349
+
+The conversation between Yama and his sister Yamī, held for the purpose of union. — p. 353
+
+The matter of Prajāpati's passion for his daughter. — p. 362
+
+The matter of the formation of the word ⟦ಮಾನುಷ⟧. — p. 364
+
+The order of origin, etc., of Āditya, the seer Bhṛgu and the seers Aṅgiras, from the semen of Prajāpati. — p. 365
+
+Derivation, etc. of the word ⟦ಆಹನಃ⟧. — p. 372
+
+Explanation of the meaning of the word ⟦ಜಾಮಿ⟧. — p. 375
+
+Derivation of the word ⟦ಬತಃ⟧ and the Nirukta of the Ṛk ⟦ಬತೋ ಬತಾಸಿ⟧. — p. 380
+
+The Nirukta of the Ṛk ⟦ಅನ್ಯಮೂ ಷು ತ್ವಂ⟧. — p. 382
+
+**11 — The eleventh sūkta, beginning ⟦ವೃಷಾ ವೃಷ್ಣೇ⟧** — p. 383
+
+**12 — The twelfth sūkta, beginning ⟦ದ್ಯಾವಾ ಹ ಕ್ಷಾಮಾ⟧** — p. 395
+
+**13 — The thirteenth sūkta, beginning ⟦ಯುಜೇ ವಾಂ ಬ್ರಹ್ಮ⟧** — p. 407
+
+Introduction to the sūkta: the Havirdhāna carts. — p. 407
+
+The praise of the Havirdhāna as in the Taittirīya Saṃhitā. — p. 414
+
+The nature of the Havirdhāna as described in the Aitareya Brāhmaṇa. — p. 416
+
+**14 — The fourteenth sūkta, beginning ⟦ಪರೇಯಿಂವಾಂಸಂ⟧** — p. 428
+
+Introduction to the sūkta. — p. 428
+
+The Pitṛs, the worlds of the Pitṛs, etc. — p. 429
+
+The two dogs of Yama, called Sārameyas. — p. 436
+
+The sinful and the virtuous, and the state they attain. — p. 437
+
+Rebirth and passage to another birth. — p. 440
+
+The funeral rites: explanation of the words ⟦ಅಗ್ನಿದಗ್ಧಾಃ⟧ and ⟦ಅನಗ್ನಿದಗ್ಧಾಃ⟧. — p. 441
+
+The Pitṛ-śrāddha: the Piṇḍapitṛyajña, the Mahāpitṛyajña, etc. — p. 446
+
+Some explanations in the Ṛks concerning the Pitṛs. — p. 451
+
+Who is Yama and what is his duty? — p. 455
+
+The relation between the world of the gods and the world of men. — p. 457
+
+The varieties among the Pitṛs: ⟦ಅಂಗಿರಸಃ⟧, ⟦ಅಥರ್ವಾಣಃ⟧, ⟦ಭೃಗವಃ⟧, etc. — p. 467
+
+The dogs of Yama called Sārameyas. — p. 474
+
+**15 — The fifteenth sūkta, beginning ⟦ಉದೀರತಾಂ⟧** — p. 484
+
+Introduction. — p. 484
+
+The funeral rites. — p. 485
+
+The Self (ātman). — p. 486
+
+Derivation of the Ṛk ⟦ಉದೀರತಾಂ⟧. — p. 490
+
+The three kinds among the Pitṛs: ⟦ಉತ್ತಮಾಃ⟧, ⟦ಮಧ್ಯಮಾಃ⟧ and ⟦ಅಧಮಾಃ⟧. — p. 490
+
+The various forms of the Pitṛs, etc. — p. 493
+
+Derivation of the word ⟦ಶಂಯೋಃ⟧. — p. 495
+
+**16 — The sixteenth sūkta, beginning ⟦ಮೈನಮಗ್ನೇ⟧** — p. 510
+
+Introduction to the sūkta. — p. 510
+
+Heaven and the dwellers in heaven. — p. 511
+
+Hell. — p. 512
+
+**17 — The seventeenth sūkta, beginning ⟦ತ್ವಷ್ಟಾ ದುಹಿತ್ರೇ⟧** — p. 531
+
+Introduction to the sūkta: Saraṇyū and Vivasvān. — p. 531
+
+Vivasvān's marriage with Saraṇyū. — p. 531
+
+The birth of the twin children Yama and Yamī from the goddess Saraṇyū. — p. 533
+
+The birth of Manu and of the Aśvins. — p. 534
+
+How Vivasvān was born of Aditi. — p. 535
+
+The Nirukta of the Ṛk ⟦ತ್ವಷ್ಟಾ ದುಹಿತ್ರೇ⟧. — p. 547
+
+The Nirukta of the Ṛk ⟦ಅಪಾಗೂಹನ್⟧. — p. 549
+
+The Nirukta of the Ṛk ⟦ಪೂಷಾ ಶ್ವೇತಶ್ಚಾವಯತು⟧. — p. 552
+
+The various meanings of the word ⟦ದ್ರಪ್ಸಃ⟧. — p. 555
+
+The meaning, referring to Āditya, of the Ṛk ⟦ದ್ರಪ್ಸಶ್ಚಸ್ಕಂದ⟧. — p. 565
+
+The nature of the ⟦ವಷಟ್ಕಾರ⟧. — p. 567
+
+**18 — The eighteenth sūkta, beginning ⟦ಪರಂ ಮೃತ್ಯೋ ಅನು⟧** — p. 577
+
+Introduction to the sūkta. — p. 577
+
+The account given in the Bṛhaddevatā concerning this sūkta. — p. 577
+
+The points stated in the Ṛgvidhāna concerning the recitation of this sūkta. — p. 578
+
+The history told in the Śatapatha Brāhmaṇa concerning this sūkta. — p. 580
+
+The Aitareya Brāhmaṇa's account of the matter that the Sun never sets and never rises. — p. 581
+
+A detailed account of the Kaṭhopaniṣad (the conversation between Yama and the seer Naciketas). — p. 582
+
+The Nirukta of the Ṛk ⟦ಪರಂ ಮೃತ್ಯೋ⟧. — p. 597
+
+The matter that the brother-in-law of a dead man's wife should prevent her from going to the pyre with him, etc. — p. 611
+
+### Here ends the Sixth Adhyāya of the Seventh Aṣṭaka.
+
+### The Seventh Adhyāya.
+
+**19 — The nineteenth sūkta, beginning ⟦ನಿ ವರ್ತಧ್ವಂ⟧** — p. 625
+
+**20 — The twentieth sūkta, beginning ⟦ಭದ್ರಂ ನಃ⟧** — p. 635
+
+**21 — The twenty-first sūkta, beginning ⟦ಅಗ್ನಿಂ ನ ಸ್ವವೃಕ್ತಿಭಿಃ⟧** — p. 646
+
+**22 — The twenty-second sūkta, beginning ⟦ಕುಹ ಶ್ರುತ⟧** — p. 656
+
+**23 — The twenty-third sūkta, beginning ⟦ಯಜಾಮಹ ಇಂದ್ರಂ⟧** — p. 673
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಇಂದ್ರ ಸೋಮಮಿಮಂ⟧** — p. 683
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಭದ್ರಂ ನೋ ಅಪಿ⟧** — p. 690
+
+**26 — The twenty-sixth sūkta, beginning ⟦ಪ್ರ ಹ್ಯಚ್ಛಾ ಮನೀಷಾಃ⟧** — p. 704
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಆಸತ್ಸು ಮೇ ಜರಿತಃ⟧** — p. 714
+
+The various meanings of the word ⟦ಗೌಃ⟧. — p. 745
+
+The Nirukta of the Ṛk ⟦ದೇವಾನಾಂ ಮಾನೇ⟧. — p. 751
+
+Derivation, etc. of the word ⟦ಪಾದುಃ⟧. — p. 758
+
+**28 — The twenty-eighth sūkta, beginning ⟦ವಿಶ್ವೋ ಹ್ಯನ್ಯಃ⟧** — p. 754
+
+Derivation and meaning of the word ⟦ಅಕ್ಷಾಃ⟧. — p. 760
+
+**29 — The twenty-ninth sūkta, beginning ⟦ವನೇ ನ ವಾ⟧** — p. 770
+
+The Nirukta of the Ṛk ⟦ವನೇ ನ ವಾ⟧. — p. 773
+
+**30 — The thirtieth sūkta, beginning ⟦ಪ್ರ ದೇವತ್ರಾ ಬ್ರಹ್ಮಣೇ⟧** — p. 783
+
+Introduction to the sūkta. — p. 783
+
+The subject of Kavaṣa Ailūṣa, the seer of the sūkta (as in the Aitareya Brāhmaṇa). — p. 784
+
+Explanation from the Kauṣītaki Brāhmaṇa. — p. 785
+
+The sacrificial auxiliary rite called ⟦ಅಪೋನಪ್ತ್ರೀಯ⟧. — p. 786
+
+Explanation of the rite ⟦ಅಪೋನಪ್ತ್ರೀಯ⟧ (as in the Aitareya Brāhmaṇa). — p. 787
+
+The ancient history concerning the Ṛks of this sūkta. — p. 789
+
+The Nirukta of the Ṛk ⟦ಯೋ ಅನಿಧ್ಮೋ⟧. — p. 799
+
+The Nirukta of the Ṛk ⟦ಹಿನೋತಾ ನೋ ಅಧ್ವರಂ⟧. — p. 808
+
+**31 — The thirty-first sūkta, beginning ⟦ಆ ನೋ ದೇವಾನಾಂ⟧** — p. 814
+
+**32 — The thirty-second sūkta, beginning ⟦ಪ್ರ ಸು ಗ್ಮಂತಾ⟧** — p. 829
+
+### Here ends the Seventh Adhyāya of the Seventh Aṣṭaka.
+
+### The Eighth Adhyāya.
+
+**33 — The thirty-third sūkta, beginning ⟦ಪ್ರ ಮಾ ಯುಯುಜ್ರೇ⟧** — p. 843
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಪ್ರಾವೇಷಾ ಮಾ⟧** — p. 853
+
+The Nirukta of the Ṛk ⟦ಪ್ರಾವೇಷಾ ಮಾ⟧. — p. 856
+
+Derivation, explanation of the meaning, etc. of the words ⟦ಇರಿಣಂ⟧, ⟦ಮುಂಜ⟧, ⟦ಇಷೀಕಾ⟧, ⟦ವಿಭೇದಕಾ⟧, etc. — p. 857
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಅಬುಧ್ರಮು ತ್ಯ⟧** — p. 873
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಉಷಾಸಾನಕ್ತಾ ಬೃಹತೀ⟧** — p. 891
+
+**37 — The thirty-seventh sūkta, beginning ⟦ನಮೋ ಮಿತ್ರಸ್ಯ ವರುಣಸ್ಯ⟧** — p. 907
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಅಸ್ಮಿನ್ನ ಇಂದ್ರ⟧** — p. 923
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಯೋ ವಾಂ ಪರಿಜ್ಮಾ⟧** — p. 930
+
+Introduction to the sūkta. — p. 930
+
+An introduction to the seer Ghoṣā, the seer of the sūkta. — p. 930
+
+The origin of the Aśvins. — p. 931
+
+Description of the chariot of the Aśvins, etc. — p. 934
+
+Account of the helps given by the Aśvins to various people. — p. 936
+
+How the Aśvins restored youth to the seer Cyavana. — p. 946
+
+How Bhujyu, the son of Tugra, was lifted out of the midst of the sea and saved. — p. 948
+
+How the wife of the seer Vimada was taken and left at his house, etc. — p. 953
+
+How the severed hand of the woman Vadhrimatī was mended, and the son called Hiraṇyahasta was granted to her. — p. 954
+
+How youth that had been lost was given back to the seer Kali. — p. 956
+
+How the seer Vandana, who had been thrown into a well by the Asuras, was saved. — p. 956
+
+How the seer Rebha was protected. — p. 957
+
+How the severed leg of the woman Viśpalā was mended again. — p. 958
+
+How the seers Rebha and Atri were saved. — p. 960
+
+How an excellent white horse was given to the king Pedu. — p. 962
+
+How the barren cow of the seer Śayu was made to give milk. — p. 967
+
+The various meanings of the word ⟦ವೃಕ⟧, with examples. — p. 967
+
+**40 — The fortieth sūkta, beginning ⟦ರಥಂ ಯಾಂತಂ⟧** — p. 970
+
+The Nirukta of the Ṛk ⟦ಕುಹ ಸ್ವಿದ್ದೋಷಾ⟧. — p. 973
+
+Derivation of the word ⟦ದೇವರ⟧. — p. 974
+
+Derivation of the words ⟦ವಿಧವಾ⟧, ⟦ಮರ್ಯಃ⟧, ⟦ಯೋಷಾ⟧. — p. 974
+
+How help was given to the king Vaśa. — p. 981
+
+Meaning and derivation of the word ⟦ಸುಮತಿಃ⟧. — p. 988
+
+Explanation of the meaning of the word ⟦ವಾಜಿನೀವಸೂ⟧. — p. 988
+
+Derivation, formation and explanation of the meaning, etc. of the word ⟦ಮಿಥುನಾ⟧. — p. 989
+
+---
+
 ### Printed p. 1
 
 Śrī. Salutation to Śrī Mahāgaṇādhipati.

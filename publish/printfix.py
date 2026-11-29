@@ -47,10 +47,11 @@ def contents_sections(doc):
     """Old builders: a section of the body headed '… Table of Contents' (the original's contents pages, translated) is set as the table.
     An entry is a paragraph ending in '— p. N'; '**Chapter 4 — Title** text' gives the number.  The page printed is the page of THIS book
     (link to the mark of the original's page N), as REQUIREMENTS C9 asks; where that page has no mark, the cell is empty."""
-    ids = set(re.findall(r'<div class="pgmark" id="(p[0-9ivxlc]+)"', doc))
+    ids = set(re.findall(r'<div class="pgmark" id="(p[0-9ivxlc]+)"', doc)) | set(re.findall(r'<h3 class="pg" id="(p[0-9ivxlc]+)"', doc))      # volbook: the page heading h3.pg is the mark
     def sec(m):
+        sect = m.group(2).replace('⟦', '').replace('⟧', '')          # the Sanskrit of an entry is already set in italics (⟦ ⟧ only marks it in the md)
         rows, pre, end, nlast = [], '', 0, 0        # the table ends with the last entry that has a page; what follows (a key to abbreviations …) stays as it is
-        for part in re.finditer(r'<div class="pgmark"[^>]*></div>|<p[^>]*>(.*?)</p>|<(h3|h4)[^>]*>(.*?)</\2>|<(ul|ol|blockquote|table)\b.*?</\4>', m.group(2), flags=re.S):
+        for part in re.finditer(r'<div class="pgmark"[^>]*></div>|<p[^>]*>(.*?)</p>|<(h3|h4)[^>]*>(.*?)</\2>|<(ul|ol|blockquote|table)\b.*?</\4>', sect, flags=re.S):
             t = part.group(0)
             if t.startswith('<div'): pre += t; continue
             if part.group(2): rows.append({'kind': 'head', 'html': '<strong>' + part.group(3) + '</strong>', 'pre': pre}); pre = ''; continue
@@ -58,6 +59,8 @@ def contents_sections(doc):
             inner = part.group(1); e = _ENTRY.match(inner); body = e.group(1) if e else inner; no = ''
             lead = _LEAD.match(body)
             if lead: no = lead.group(1); body = '<strong>' + lead.group(2) + '</strong> ' + body[lead.end():]
+            elif re.match(r'^\s*\d+ — [^<]*sūkta', body):          # the bold of a sūkta entry already set plain by an earlier step (volbook)
+                pl = re.match(r'^\s*(\d+) — (.*?)\s*$', body, re.S); no = pl.group(1); body = '<strong>' + pl.group(2) + '</strong>'
             elif e and not body.lstrip().startswith('<strong>'):
                 # an entry that opens with the name of a section which is a heading later in the book ("The counter-view (uttara-paksha): …"):
                 # the opening words up to the colon or dash are set in bold (user, Nov 26 2026)
@@ -68,7 +71,7 @@ def contents_sections(doc):
             rows.append(row)
             if e: end, nlast = part.end(), len(rows)
         if sum(1 for r in rows if r.get('href')) < 3: return m.group(0)          # not a contents list after all
-        return m.group(1) + contents_table(rows[:nlast]) + m.group(2)[end:]
+        return m.group(1) + contents_table(rows[:nlast]) + sect[end:]
     return _SEC.sub(sec, doc)
 _ORIGNAMES = r'(?:P[ūu]rva-?)?P[īi][ṭt]hik[eāa]|Munnu[ḍd]i|Upodgh[āa]ta|Bh[āa][ṣs]ya-?bh[ūu]mik[āa]|Anukrama[ṇn]ik[āa]|Pari[śs]i[ṣs][ṭt]a'
 _HEAD = re.compile(r'<(h1|h2) class="(part|book|chapter)([^"]*)"([^>]*)>(.*?)</\1>', re.S)
@@ -355,6 +358,20 @@ def backlinks(doc):
         return f'{m.group(1)[:-1]} hl"{m.group(2)[:-1]} data-bm="{plain}">{m.group(3)}<a class="toplink" href="#{target}">↑ Contents</a>{m.group(4)}'
     return _BL_HEAD.sub(rep, doc), n[0]
 
+def generated_to_end(doc):
+    """A list that a builder generates from its own headings (index of sūktas/Ṛks, "Contents" made by us) never stands in the front matter (user,
+    Nov 28 2026, REQUIREMENTS A4 rule 19): the builders mark it <section class="toc gen">; it is moved to the end of the book as
+    <section class="toc endtoc"> headed "Contents of this book".  The original's own contents (translated, with the pages of this book) is the one
+    printed in front; it is another section and is not touched.  Returns (doc, number moved)."""
+    moved = []
+    def take(m):
+        moved.append(re.sub(r'<h2>[^<]*</h2>', '<h2>Contents of this book</h2>', m.group(0), count=1).replace('class="toc gen"', 'class="toc endtoc"', 1)); return ''
+    doc = re.sub(r'<section class="toc gen">.*?</section>', take, doc, flags=re.S)
+    if moved:
+        i = doc.rindex('</body>') if '</body>' in doc else len(doc)
+        doc = doc[:i] + '\n'.join(moved) + '\n' + doc[i:]
+    return doc, len(moved)
+
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
     Prints one line of counts, so that each build shows what was done."""
@@ -364,6 +381,7 @@ def fix(doc, quiet=False, stamp_it=True):
     b0 = doc.count('<strong>'); doc = plain_sentences(doc); c['bold sentences and words set plain'] = b0 - doc.count('<strong>')
     doc = label_paragraphs(doc); c['label paragraphs'] = doc.count('<p class="only-strong">')
     doc = join_page_turns(doc); c['paragraphs joined over a page turn'] = doc.count('<span class="pgmark"')
+    doc, c['generated lists moved to the end'] = generated_to_end(doc)
     doc = toc_tables(contents_sections(doc)); c['contents tables'] = doc.count('<table class="contents">')
     doc = lists(doc); c['lists continued'] = doc.count('<ol class="cont"')
     doc = headings(doc); c['two-line headings'] = doc.count('class="ht1"')
