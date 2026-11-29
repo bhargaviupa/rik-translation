@@ -31,15 +31,24 @@ def one(n):
     note = err or ('no [embed] line: the embedder did not run' if not m else ('slots not filled: ' + ', '.join(missing) if missing else ''))
     return dict(n=n, builder=' '.join(pathlib.Path(c).name for c in cmd[1:]), ok=(r.returncode == 0 and bool(m) and not missing), note=note,
                 slots=','.join(sorted(filled)), counts=(pf.group(1)[:90] if pf else ''))
+def work_state():
+    r = subprocess.run(['git', 'status', '--porcelain', '--', 'publish/work'], cwd=ROOT, capture_output=True, text=True).stdout
+    return set(r.split('\n')) - {''}
 def main():
     a = sys.argv[1:]; jobs = 3
     if '--jobs' in a: i = a.index('--jobs'); jobs = int(a[i + 1]); del a[i:i + 2]
     vols = [int(x) for x in a if x.isdigit()] or list(range(1, 31))
     (ROOT / 'html').mkdir(exist_ok=True)
+    before = work_state()                                        # the old builders rewrite their clean-up work files (publish/work/volN_*.md): put them back
     with ThreadPoolExecutor(jobs) as ex: rows = list(ex.map(one, vols))
+    for line in sorted(work_state() - before):
+        f = line[3:]
+        if line.startswith('??'): (ROOT / f).unlink(missing_ok=True)
+        else: subprocess.run(['git', 'checkout', '--', f], cwd=ROOT)
     L = [f'# Smoke test of the English build, all volumes (no PDFs)\n', f'*{datetime.date.today()}. `python3 publish/smoke_all.py`; stand-in for WeasyPrint, so only the PDF rendering is skipped. OK = builder ran, embedder ran, preface/contents/abbreviations filled (introduction too for Vols 1 and 5).*\n',
          '| Vol | Result | Builder | Front-page slots filled | Note |', '|---|---|---|---|---|']
     for r in rows: L.append(f"| {r['n']} | {'OK' if r['ok'] else 'FAIL'} | {r['builder']} | {r['slots']} | {r['note']} |")
     L.append(f"\n{sum(r['ok'] for r in rows)} of {len(rows)} volumes pass.")
-    (PUB / 'SMOKE_STATUS.md').write_text('\n'.join(L) + '\n', encoding='utf8'); print('\n'.join(L))
+    if len(vols) == 30: (PUB / 'SMOKE_STATUS.md').write_text('\n'.join(L) + '\n', encoding='utf8')      # the record only for a run of all volumes
+    print('\n'.join(L))
 if __name__ == '__main__': main()
