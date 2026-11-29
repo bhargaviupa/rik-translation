@@ -26,9 +26,9 @@ pip install -q indic-transliteration rapidfuzz openpyxl
 git status --short        # must be empty before you start
 ```
 
-If the dispatcher gave you a references file that is not `rv/references.tsv`, look at its header. It must have the columns `english, kannada, work, status, note` (status `legend`/`extra` = a form to use, `mistake` with work `→ form` = a decided correction). Pass it with `--list FILE`. A file in another shape (for example `REFERENCES_MASTER.tsv` with its `approved` column, or a spreadsheet) is **not** converted by guesswork: stop and report what you got and which columns are missing.
+If the dispatcher gave you a references file that is not `rv/references.tsv`, look at its header. It must have the columns `english, kannada, work, status, note` (status `legend`/`extra` = a form to use, `mistake` with work `→ form` = a decided correction). Pass it with `--list FILE`. A file in another shape (for example `archive/references/REFERENCES_MASTER.tsv` with its `approved` column, or a spreadsheet) is **not** converted by guesswork: stop and report what you got and which columns are missing.
 
-Place-by-place decisions (one reference in one line, for example the rows of `REFERENCES_SU_DECIDED.tsv` or `REFERENCES_PA_OTHER.tsv` once the user has confirmed them) go into `rv/reference_places.tsv` with the columns `vol, file (en|kn), line, old, new, by`. `old` and `new` are copied from the text and from the decision, never retyped from memory; they must differ only in the name, not in a digit (the script refuses otherwise). Enter only decisions that state the new form outright; a row that says "to check" or gives a reason without a form is reported, not entered.
+Place-by-place decisions (one reference in one line, for example the rows of `archive/references/REFERENCES_SU_DECIDED.tsv` or `archive/references/REFERENCES_PA_OTHER.tsv` once the user has confirmed them) go into `rv/reference_places.tsv` with the columns `vol, file (en|kn), line, old, new, by`. `old` and `new` are copied from the text and from the decision, never retyped from memory; they must differ only in the name, not in a digit (the script refuses otherwise). Enter only decisions that state the new form outright; a row that says "to check" or gives a reason without a form is reported, not entered.
 
 ## Part A: names
 
@@ -46,13 +46,13 @@ Place-by-place decisions (one reference in one line, for example the rows of `RE
    - Every volume: `python3 tools/rv/refs_apply.py N` again must print `nothing to change` (apart from the forms you held).
    - `git diff --stat` shows only that volume's English and Kannada file, its `review/` and `data/` files.
 6. **Commit, audit, push.** Commit the volume (`Vol N: reference names made uniform by the one list (refs_apply: <counts from the script's line>)`), run the audit of step 5, and push only when every gate holds. If a gate fails, undo with `git revert --no-edit HEAD` (never a reset or a force-push), push, and report the failure with the command output; go on with the next volume.
-7. **After the last volume** rebuild the lists and commit them: `python3 tools/rv/crossrefs.py && python3 tools/rv/refs_master.py && python3 tools/rv/refs_three.py`. In `REFERENCES_MASTER.md` the count of `mistake` references should have fallen to the forms you held and the lower-case twins the script leaves as transliteration; report the number that remains and its three most frequent forms.
+7. **After the last volume** rebuild the lists and commit them: `python3 tools/rv/crossrefs.py && python3 tools/rv/refs_master.py && python3 tools/rv/refs_three.py`. In `archive/references/REFERENCES_MASTER.md` the count of `mistake` references should have fallen to the forms you held and the lower-case twins the script leaves as transliteration; report the number that remains and its three most frequent forms.
 
 PDFs are not rebuilt by you; say in the report that the print copies of the changed volumes are now older than their text.
 
 ## Part B: numbers marked doubtful
 
-1. `python3 tools/rv/refs_apply.py --questions` lists, per volume, the reference numbers still marked `[?]` or incomplete (`4-?`) and the numerals files present in `volN/numerals/`; the places are in `REFERENCES_OPEN_NUMBERS.tsv`.
+1. `python3 tools/rv/refs_apply.py --questions` lists, per volume, the reference numbers still marked `[?]` or incomplete (`4-?`) and the numerals files present in `volN/numerals/`; the places are in `archive/references/REFERENCES_OPEN_NUMBERS.tsv`.
 2. **A volume without a numerals file gets no number changed.** Report its count as "needs the numerals file from the user".
 3. For a volume with a numerals file, follow `publish/tools/ref_check/NUMERAL_FILE_LESSONS.md`, section "Recommended order", exactly. If several file versions lie in the folder, the folder's README says which is current; if it does not, stop and ask. In short:
    - `numeral_align_all.py --md … --num … --out volN/numerals/VolN_file_vs_md.xlsx` (report only);

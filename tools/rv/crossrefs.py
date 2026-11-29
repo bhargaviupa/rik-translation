@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""List every reference to another text in the English file of every volume: CROSS_REFERENCES.tsv and CROSS_REFERENCES.md at the root (user, Nov 17 2026).
+"""List every reference to another text in the English file of every volume: archive/references/CROSS_REFERENCES.tsv and archive/references/CROSS_REFERENCES.md (user, Nov 17 2026).
 
   python3 tools/rv/crossrefs.py            # all volumes that have an English file
   python3 tools/rv/crossrefs.py 2 7        # only these (the root files then hold only these)
@@ -87,12 +87,12 @@ def run(vols):
                 a = max(0, m.start() - 70); txt = re.sub(r'\s+', ' ', l[a:m.end() + 70]).replace('\t', ' ')
                 rows.append((v, sub or page, i + 1, kd, lab, num, g, txt)); c[kd] += 1; c['gloss'] += bool(g)
         summ[v] = c
-    with open(os.path.join(ROOT, 'CROSS_REFERENCES.tsv'), 'w', encoding='utf8') as f:
+    with open(os.path.join(ROOT, 'archive', 'references', 'CROSS_REFERENCES.tsv'), 'w', encoding='utf8') as f:
         f.write('vol\tpage\tline\tkind\twork\tnumber\tgloss\ttext\n')
         for r in rows: f.write('\t'.join(map(str, r)) + '\n')
-    with open(os.path.join(ROOT, 'CROSS_REFERENCES.md'), 'w', encoding='utf8') as f:
+    with open(os.path.join(ROOT, 'archive', 'references', 'CROSS_REFERENCES.md'), 'w', encoding='utf8') as f:
         f.write('# Cross-references in all volumes\n\n*Made by `python3 tools/rv/crossrefs.py` from the English file of each volume; run it again after any change. '
-                'The list itself is `CROSS_REFERENCES.tsv` (one row per reference: volume, page, line, kind, work, number, gloss, text). Nothing here is typed by hand.*\n\n'
+                'The list itself is `archive/references/CROSS_REFERENCES.tsv` (one row per reference: volume, page, line, kind, work, number, gloss, text). Nothing here is typed by hand.*\n\n'
                 '- **rik**: a verse of the Ṛgveda-saṃhitā quoted from elsewhere (its gloss is to come from our own edition, requirement B3.5).\n'
                 '- **grammar**: Pāṇini, Uṇādi and the other grammatical sūtras.\n- **other**: Nirukta, Brāhmaṇas, Upaniṣads, Sūtras and the rest.\n'
                 '- **with a gloss or marker**: references with a labelled gloss or a `**GLOSS**` marker on the same or the next two lines.\n\n'
