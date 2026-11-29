@@ -1,0 +1,58 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada ತೈ. ಬ್ರಾ. ೨-೭-೩-೨ = 2-7-3-2, same as English
+3	keep			0	Kannada p. ii has ತೈ. ಉ. ೪-೧೪ = 4-14 (not ಕೃ. ಉ.); English already reads Tai. U. 4-14
+4	keep			0	Kannada ೧೦೧ ಉದಕನಾಮಗಳಲ್ಲಿಯೂ (ನಿ ೨-೨೪), ಇಪ್ಪತ್ತೆಂಟು (ನಿ. ೩-೯) twice: same as English
+5	keep			0	Not a number question; the Kannada pada word is broken at the page end; English stays
+6	keep			1	Kannada prints ಋ. ಸಂ. ೬-೩-೬೯ = 6-3-69 (does not fit a Ṛg verse); English follows the print
+7	keep			1	Kannada Sāyaṇa block prints ಆ. ೫. ೧೬ and the anuvāda ಆ. ೫-೬; English follows the block as printed
+8	keep			0	Kannada ಇವತ್ತೆರಡನೆಯ is ಐವತ್ತೆರಡನೆಯ = fifty-second; English heading Sūkta 52 agrees
+9	keep			0	Kannada ಋಕ್ ೪ (ಇಂದ್ರ ಕ್ರತುರ್ಹಿ ತೇ ಬೃಹನ್ ॥ ೪ ॥) is printed in the saṃhitā block; the pada block break is a Sanskrit matter; English stays
+10	keep			0	Kannada ೩-೩೫ ೩ = 3-35 3, same as English
+11	keep			0	Kannada ತೇ ೩ ಚಂ is printed so; English has 3; Sanskrit word, not a reference; English stays
+12	fix	This is the …-fourth sūkta.	This is the fifty-fourth sūkta.	0	Kannada ಇವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು (ಐವತ್ತನಾಲ್ಕನೆಯ, fifty-fourth) stands directly before ಸೂಕ್ತ ೫೪ (54)
+13	keep			1	Sāyaṇa block prints ಮ. ಸ್ಮೃ. ೩-೭೬, the Kannada anuvāda ೩-೧೭; English follows the block as printed
+14	keep			1	Kannada anuvāda prints ಮ. ಸ್ಮೃ. ೩-೧೭ = 3-17 (block has ೩-೭೬); English follows the print here
+15	keep			1	Kannada prints ಋಕ್ ೧೫ in the heading but ೮೫ at the end of the block; English follows the print (impossible number)
+16	keep			0	Kannada ಆ. ೩-೮ = 3-8, same as English
+17	keep			0	Kannada ಋ. ಸಂ. ೩-೫೧-೫ = 3-51-5, same as English; abbreviation question only
+18	keep			0	Kannada ಶ. ಬ್ರಾ. ೧-೫-೩-೯ = 1-5-3-9, same as English; the second printed ಶ. ಬ್ರಿ. ೧೧೫೩-೬ is garbled and not carried
+19	keep			0	Kannada ತೈ. ಸಂ. ೨-೬-೧-೧,೨ and ೨-೬-೧-೨ = 2-6-1-1, 2 as in English
+20	keep			1	Kannada prints ಶ. ಬ್ರಾ. ೪-೩-೧೯೬ = 4-3-196 (series elsewhere ೪-೩-೧-೧೪); English follows the print
+21	keep			1	Kannada prints ಮ. ಸಂ. : ೦-೧೫೪-೫ = 0-154-5 (mandala 0 impossible); English follows the print
+22	keep			0	Kannada ಶ. ಬ್ರಾ. ೬-೫-೪-೫ = 6-5-4-5 printed twice, same as English
+23	keep			1	Kannada prints ಶ. ಬ್ರಾ. ೧C-೪-೩-೧-೩ with a Latin C; English follows the print
+24	keep			1	Kannada prints ಋ. ಸಂ. ೯-೧೬೩-೨ (text below ೧-೧೬೩-೨); printed number does not fit, English follows the print
+25	keep			1	Kannada prints (ಜ. ಸಂ. ೭-೧೬ = ೧೩, broken off; English follows the print
+26	keep			0	Kannada (ಪ. ಸಂ. ೧೦೨-೪) = 102-4, same as English; abbreviation question only
+27	keep			1	Sāyaṇa block prints ನಿ. ೧೨-೭, the Kannada anuvāda ನಿ. ೧೨-೨; English follows the block as printed
+28	keep			1	Sāyaṇa block prints ಆ. ೩-೧೧ and the anuvāda (ಆ. ೩-೨೧); English follows the block as printed
+29	keep			1	Kannada prints the numeral 1. at the fifth item (list numbered 6) onward; English follows the print
+30	keep			0	Kannada ಶ. ಬ್ರಾ. ೧-೮-೧೯ = 1-8-19, same as English
+31	keep			0	Kannada (ತೈ. ಸಂ. ೧-೭ ೨ ೩) = 1-7 2 3, same as English; abbreviation question only
+32	keep			1	Kannada (ಸಂ. ಸಂ. ೧,೧೧೦-೪) = 1,110-4, same as English; abbreviation garbled in print
+33	keep			0	Kannada ಋ. ಸಂ. ೧-೬೧-೧೧ = 1-61-11, same as English
+34	keep			0	Kannada ಋ. ಸಂ. ೧ ೧೬೧-೬ = 1 161-6, same as English
+35	keep			1	Kannada prints (ಇ-೮೮) = I-88 (garbled); English follows the print
+36	keep			0	Kannada ಛಾ. ಉ. ೧-೨-೧೦ = 1-2-10, same number as English
+37	keep			0	Not a number question; Kannada p. 515 has ತೈ. ಬ್ರಾ. ೨-೫-೬-೫; abbreviation only; English stays
+38	keep			1	Kannada block prints ಗೋ. ಬ್ರಾ. ೧-೩೨ = 1-32 while the commentary has ೧-೩-೨; English follows the block as printed
+39	fix	p. XIX to 30]	p. XIX to XXX]	0	Kannada prints [S. B. E. XLIV: p. XIX to XXX]; the Roman numeral is XXX, English had 30
+40	keep			1	Kannada prints (ಭಾ. ೮೧, ೩-೬-೧) = 81, 3-6-1; English follows the print
+41	keep			1	Kannada prints ಋ. ಸಂ. ೬-೧೬ ೩೫ and ಪಂಚವಿಂಶ ೧೨-೧-) broken off; English follows the print
+42	keep			0	Kannada ಛಾ. ಉ. ೫-೧೯-೬ = 5-19-6, same as English
+43	keep			1	Kannada prints (೯ಠ ೫-೯)) garbled; English follows the print
+44	keep			1	Kannada prints ಋ. ಸಂ. ೧೬೪-೪೪ without the maṇḍala; English follows the print
+45	keep			0	Kannada ಮೈತ್ರ್ಯುಪನಿಷತ್. ೪-೫ = 4-5, same as English
+46	keep			0	Kannada ಮೈತ್ರು, ಪಬ್ಲಿಕೇಶನ್. ೬-೨ = 6-2, same as English
+47	keep			0	Kannada ಛಾ. ಉ. ೪-೨-೨ = 4-2-2 is printed after the quotation; English has no number at this mark (only the garbled pratika); English stays
+48	keep			1	Sāyaṇa block prints ಆ. ೪-೧೮, the Special Topics ೪-೧೦; English follows the block as printed
+49	keep			0	Not a number question; Kannada prints no reference for this quotation; English has none
+50	keep			0	Kannada ಐ. ಬ್ರಾ. ೩-೩೪ = 3-34, same as English
+51	keep			1	Kannada prints ಋ. ಸಂ. ೧೮-೬೨-೫ = 18-62-5 (impossible mandala); English follows the print
+52	keep			0	Kannada ಐ. ಬ್ರಾ. ೧೩-೩೩ = 13-33, same as English
+53	keep			1	Kannada prints ಅಥ. ಸಂ. ೬-೧೧೧೩ and ೮-೬-೧೦), ೧೧, ೧೪ irregularly; English follows the print
+54	keep			1	Kannada prints (ನಿ. ೬ ೧:) = 6 1; English follows the print
+55	keep			1	Kannada prints ( ೨. ೭೨-೯ ) = 2. 72-9 without abbreviation; English follows the print
+56	fix	This is the … sūkta.	This is the fifth sūkta.	0	Kannada ಇದನೆಯ ಸೂಕ್ತವು stands before ಸೂಕ್ತ ೫ (5) and the section opens with ಐದನೆಯ ಸೂಕ್ತವು
+57	keep			1	Kannada prints ಆ. ೨-೧೦ in the anuvāda (block ೨-೮೦) and ಭಾಗ 15 ಪೇಜು 82-83; English follows the print
+58	keep			1	Kannada prints (ಸ ಭಾ. ೪-೧೬ ೧೦) = 4-16 10; English follows the print
