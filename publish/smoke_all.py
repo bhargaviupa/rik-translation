@@ -14,6 +14,25 @@ PUB = pathlib.Path(__file__).resolve().parent; ROOT = PUB.parent
 sys.path.insert(0, str(PUB)); sys.argv = [a for a in sys.argv if a != '--kan']
 import build_all
 NEED = {'original_preface', 'contents', 'abbreviations'}
+
+def _norm(t): return re.sub(r'[^0-9a-zāīūṛṝḷṅñṭḍṇśṣṃḥ]+', '', re.sub(r'<[^>]+>', ' ', t).lower())
+def content_check(n):
+    """Is the translator's preface text in the finished HTML (a run of words from the middle of its first long paragraph), and how many rows does
+    the contents table have?  Whether they sit in the frames is the [embed] slot line; this says whether the text exists at all."""
+    em = ROOT / f'vol{n}' / f'Rigveda_Samhita_Vol{n}_English_Translation.md'
+    hs = [f for f in (ROOT / 'html').glob(f'vol{n}_full*.html')]
+    if not em.exists() or not hs: return '?', '?'
+    doc = hs[0].read_text(encoding='utf8'); L = em.read_text(encoding='utf8').split('\n')
+    pre = 'no preface in the md'
+    for i, l in enumerate(L[:60]):
+        if l.startswith('## ') and re.search(r'prefa|pīṭhike|ಪೀಠಿಕೆ', l, re.I):
+            for q in L[i + 1:i + 40]:
+                if len(q) > 200 and not q.startswith('#'):
+                    w = q.split(); frag = _norm(' '.join(w[len(w) // 2:len(w) // 2 + 7]))
+                    pre = 'text present' if frag and frag in _norm(doc) else 'TEXT MISSING'; break
+            break
+    rows = max((len(re.findall(r'<tr', t)) for t in re.findall(r'<table[^>]*class="contents".*?</table>', doc, flags=re.S)), default=0)
+    return pre, f'{rows} rows' if rows else 'NO TABLE'
 def one(n):
     cmd, cwd = build_all.builder(n)
     if not cmd: return dict(n=n, builder='none', ok=False, note='no English builder in build_all.builder()', slots='', counts='')
@@ -48,8 +67,8 @@ def main():
         if line.startswith('??'): (ROOT / f).unlink(missing_ok=True)
         else: subprocess.run(['git', 'checkout', '--', f], cwd=ROOT)
     L = [f'# Smoke test of the English build, all volumes (no PDFs)\n', f'*{datetime.date.today()}. `python3 publish/smoke_all.py`; stand-in for WeasyPrint, so only the PDF rendering is skipped. OK = builder ran, embedder ran, preface/contents/abbreviations filled (introduction too for Vols 1 and 5).*\n',
-         '| Vol | Result | Builder | Front-page slots filled | Note |', '|---|---|---|---|---|']
-    for r in rows: L.append(f"| {r['n']} | {'OK' if r['ok'] else 'FAIL'} | {r['builder']} | {r['slots']} | {r['note']} |")
+         '| Vol | Result | Builder | Front-page slots filled | Preface text / contents table in the output | Note |', '|---|---|---|---|---|---|']
+    for r in rows: L.append(f"| {r['n']} | {'OK' if r['ok'] else 'FAIL'} | {r['builder']} | {r['slots']} | {' / '.join(content_check(r['n']))} | {r['note']} |")
     L.append(f"\n{sum(r['ok'] for r in rows)} of {len(rows)} volumes pass.")
     if len(vols) == 30: (PUB / 'SMOKE_STATUS.md').write_text('\n'.join(L) + '\n', encoding='utf8')      # the record only for a run of all volumes
     print('\n'.join(L))
