@@ -123,3 +123,17 @@ Checked now: 25 lines with `[?]`, 25 with `[sic]`, 0 GLOSS. `STATUS.md` still sa
 `vol9/STATUS.md`, `TODO.md`, `numerals/README.md`, `contents_src/NOTES.md`, `review/second_pass/` (`STATUS_REPORT.md`, `batches.tsv`, `findings.tsv`, `edits/`, `kn_misprints.tsv`, `decided_by_default.tsv`, `open.tsv`, `qmarks.tsv`, `sieve.tsv`, `sieve_segments.tsv`, `questions.tsv`), `tools/rv/SECOND_PASS_BRIEF.md`, `review/repair_log.md`; `docs/HISTORY.md` ("Volume 9 (set up Oct 2026)"), `LESSONS.md`, `REQUIREMENTS.md`; `publish/tools/numeral_pass/METHOD.md`, `NUMERAL_FILE_LESSONS.md`, `publish/BUILD_STATUS.md`; git log of `vol9` and old paths.
 
 *Caveats.* The translation phase has no cost record and no page counts for the October PDFs; nothing records when the user's OCR lists were made, only that the commits cite "the reader's OCR"; the second-pass commit bodies hold only attribution lines, so its figures come from the record files (`batches.tsv`, `findings.tsv`, `STATUS_REPORT.md`, TODO, LESSONS) plus counts made today; the earlier draft of this report wrongly said Vol 9 had no second pass and called its pass a `[?]` pass only: it is a second pass whose readers worked around the `[?]` marks. Figures that disagree: the batch ranges (marks, printed as pages), `batches.tsv` edits_ok 578 against 505 rows in the four edit files (checked now: 122 + 145 + 147 + 91), and the status report's "next page batch" against TODO "finished". No PDF was opened.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol9/`, `vol9/review/`, `archive/vol9/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol9/contents_en.json` | 2026-11-28 | Vols 8 and 9: contents from the user's scans (Kannada transcription, English contents, config); contents_kan.py --transcription |
+| `vol9/pubcfg.json` | 2026-11-28 | Kannada PDFs for all volumes: pubcfg_kan.py + kan_titles.tsv (19 kannada_only configs), build_all.py --kan, volbook: list of works from the Kannada te |
+| `vol9/review/kn_full_notes.md` | 2026-11-27 | Vol 9 second pass S0-S1: supplied text, figures, Kannada book (A5) |
+| `vol9/review/pratipada_check_source.tsv` | 2026-11-27 | Vol 9 second pass S2: sieve, qmarks, record files; shared tools from Vol 10 branch (qmark_strip, reader brief); recheck_numbers mkdir fix |
+| `vol9/review/preface_kn.md` | 2026-11-28 | Pīṭhike added: English+Kannada for Vols 12, 14, 15 (api_front.py); Kannada for Vols 2, 7, 8, 9, 25 (new tools/rv/kn_front.py) |
+| `vol9/review/qmark_strip_removed.tsv` | 2026-11-27 | Vol 9 S3: qmark_strip (BLOCK 765, BARE 2, NUMREAD/NUMOK 599): 1921 -> 555 [?]; qmark_strip accepts Latin as-read and 'as printed [?]' confirmed by the |
+| `vol9/review/refs_applied.tsv` | 2026-11-18 | Vol 9: reference names made uniform by the one list (refs_apply: en deva 44, en latin 1809, en latin-twin 44; held ಪಾ.) |
