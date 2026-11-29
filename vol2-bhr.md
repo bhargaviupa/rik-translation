@@ -32,7 +32,7 @@ The second volume of the 1949–52 Kannada edition of the Ṛgveda-saṃhitā (S
 | 10. All-volume clean-up run, stopped | Nov 26 | Vol 2 rebuilt and then put back exactly as before the run |
 | 11. Front matter, Kannada PDF, contents | Nov 28 | Kannada PDF, Pīṭhike (Kannada), English contents in the file |
 
-A full second pass (Sonnet readers, Kannada against English) has **not** been run for Vol 2: its prompt exists (`docs/prompts/second_pass/VOL2.md`), but `PUBLICATION_TODO.md` T15 says "Vols 2–4 not started" and `vol2/review/second_pass/` holds only `qmarks.tsv`.
+**Second pass of Vol 2: begun, not finished.** Its first steps were done on Nov 25 by the shared tools and are in `vol2/review/second_pass/`: the Kannada book from the supplied files (S1) and the file `qmarks.tsv` (413 remaining `[?]` marks, each with the evidence of the supplied pages; read-only, nothing in the text changed). The reader pass (Sonnet readers, Kannada against English, S2) has **not** been run: the prompt exists (`docs/prompts/second_pass/VOL2.md`), and `PUBLICATION_TODO.md` T15 still says "Vols 2–4 not started" (it does not mention the Nov 25 steps).
 
 ## 2. Chronology
 
@@ -64,7 +64,7 @@ A full second pass (Sonnet readers, Kannada against English) has **not** been ru
 - **Nov 17–18 — glosses and names:** 160 labelled glosses of quoted Ṛks replaced by `**GLOSS**` (gloss session, `gloss_marker.py`; the 93-place merge conflict with the clean-up branch was resolved by script, `repair_log.md`); `refs_apply.py` unified the reference names by the one list (en deva 1,852, en latin 2,990, twin 622 places; `refs_applied.tsv`, 6,437 lines checked now).
 - **Nov 18–19:** the user supplied the machine-read text: file 2 (pp. 386–808) on Nov 18, file 1 (pp. 2–385) on Nov 19 (a file uploaded earlier under the name `rig_2_1.md` was of Maṇḍala 6–7 and was not kept). Together the whole volume; pages without their own running head: 9, 98, 123, 178, 194, 222; 415, 420, 551, 628, 662, 679, 735.
 
-### 2.5 Nov 24–26 — second-pass preparation (not run) and the stopped all-volume run
+### 2.5 Nov 24–26 — second pass begun (S1 and the `[?]` list; no reader pass) and the stopped all-volume run
 
 - **Nov 24:** the prompt `docs/prompts/second_pass/VOL2.md` was made by `tools/rv/second_pass_prompt.py`. It records the user's judgement that the translation "is trusted, not re-translated", that numbers come from the supplied Kannada (whose numerals the user declared correct for Vols 1–6, Nov 24), and the stages S0–S6.
 - **Nov 25 (03:00–04:42):** under the heading "second pass" the shared tools made the **Kannada book** from the supplied files, removed the 93 end-mark `[accent ?]` tags and 23 remark lines that the reference verses had made obsolete (`tools/rv/qmark_cleanup.py`), and listed the remaining **413 `[?]`** with the evidence of the supplied pages (`tools/rv/qmark_resolve.py` → `review/second_pass/qmarks.tsv`, read-only, nothing in the text changed).
