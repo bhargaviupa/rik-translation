@@ -1,5 +1,51 @@
 # Rigveda Samhita — Volume 5 (English Translation)
 
+## Preface (Pīṭhike)
+
+### Printed p. i
+
+This part of the Ṛgveda Saṃhitā, which contains the fourth adhyāya of the first aṣṭaka, comprises Sūktas 47–61 of the first Maṇḍala. Of these, the seer of Sūktas 47–50 is the ṛṣi Praskaṇva Kāṇva; of Sūktas 51–57, the ṛṣi Savya Āṅgirasa; and of Sūktas 58–61, the ṛṣi Nodhā Gautama. As we have already explained, the seers of this Maṇḍala are called Śatarcins, that is, each of them is the seer of about a hundred Ṛks.
+
+Praskaṇva is the son of the famous ṛṣi Kaṇva. In the Nirukta Yāska says प्रस्कण्वः कण्वस्य पुत्रः कण्वप्रभवो यथा प्राग्रं (*praskaṇvaḥ kaṇvasya putraḥ kaṇvaprabhavo yathā prāgraṃ*) (Ni. 3-17): Praskaṇva is the son of the ṛṣi Kaṇva; he says that, like Kaṇva and the others, he too is gifted with inspiration. This ṛṣi is the seer of Sūktas 44–50 of the first Maṇḍala of the Ṛgveda (82 Ṛks), of the 49th Sūkta of the eighth Maṇḍala (10 Ṛks), and of the 95th Sūkta of the ninth Maṇḍala (5 Ṛks), in all 97 Ṛks. This ṛṣi's name is mentioned in such Ṛks of the Ṛgveda as 1-44-6; 1-45-3; 8-3-9; 8-51-2; 8-54-8, and in Nirukta 3-17.
+
+Little is clear about the ṛṣi Savya, born in the Aṅgiras gotra. The Sūktas seen by this ṛṣi are only Sūktas 51–57 of the first Maṇḍala of the Ṛgveda (72 Ṛks).
+
+Concerning the ṛṣi Nodhā Gautama, Yāska in his Nirukta, explaining the expression, says नोधा ऋषिर्भवति । नवनं दधाति । स यथा स्तुत्या कामानाविष्णुरुते (*nodhā ṛṣirbhavati | navanaṃ dadhāti | sa yathā stutyā kāmānāviṣṇurute*) (Ni. 4-16). The ṛṣi Nodhā, with his new praises of poetic form, reveals his hidden desires; likewise Uṣas too makes manifest her slumbering radiance—
+
+उपो आदर्शि शुंध्युवो न वक्षो नोधा इवाविरकृत प्रियाणि । अद्मसन्न ससतो बोधयंती शश्वत्तमागात्पुनरेयुषीणां ॥ (*upo ādarśi śuṃdhyuvo na vakṣo nodhā ivāvirakṛta priyāṇi | admasanna sasato bodhayaṃtī śaśvattamāgātpunareyuṣīṇāṃ ‖*)
+(Ṛ. Saṃ. 1-124-4)
+
+—so he says, in explaining this reasoning.
+
+The ṛṣi Nodhā is a son of the ṛṣi Gotama, or a descendant of Gotama. This ṛṣi is famed as the seer of Sūktas 58–64 of the first Maṇḍala of the Ṛksaṃhitā (74 Ṛks), of the 88th Sūkta of the eighth Maṇḍala (6 Ṛks), and of the 93rd Sūkta of the ninth Maṇḍala (5 Ṛks), in all 85 Ṛks. He is spoken of in many places in the Ṛksaṃhitā itself—
+
+### Printed p. ii
+
+तंत्वा वयं पतिमग्ने रयीणां प्रशंसामो मतिभिर्गोतमासः । अशुं न वाजंभरं मर्जयंतः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*taṃtvā vayaṃ patimagne rayīṇāṃ praśaṃsāmo matibhirgotamāsaḥ | aśuṃ na vājaṃbharaṃ marjayaṃtaḥ prātarmakṣū dhiyāvasurjagamyāt ‖*)
+(Ṛ. Saṃ. 1-60-5)
+
+In this and similar Ṛks it is said that they are sons of Gotama and that they praise Agni, the lord of wealth.
+
+एवा ते हारियोजना सुवृक्तींद्र ब्रह्माणि गोतमासो अक्रन् । ऐषु विश्वपेशसं धियं धाः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*evā te hāriyojanā suvṛktīṃdra brahmāṇi gotamāso akran | aiṣu viśvapeśasaṃ dhiyaṃ dhāḥ prātarmakṣū dhiyāvasurjagamyāt ‖*)
+(Ṛ. Saṃ. 1-61-16)
+
+Here it is recited that the Nodhases, sons of Gotama, composed praise addressed to Indra.
+
+The name of this ṛṣi is indicated in the Ṛgveda Saṃhitā at 1-61-14; 1-62-13; 1-64-1; 1-124-4; in Nirukta 4-16; in the Aitateya Brāhmaṇa 6-18 and other places. In the Pañcaviṃśa Brāhmaṇa (7-10-10; 21-9-12) he is called Kakṣīvata, a descendant of the ṛṣi Kakṣīvān. For this there is support also in the Aitareya Brāhmaṇa (Ai. Brā. 4-27; 8-12-17) and in the Atharvaveda (Atha. Saṃ. 15-2.4; 15-4-4).
+
+Of the Śatarcins, only the three ṛṣis connected with this part are mentioned here. The account of all the seers of this Maṇḍala will be given in detail at the end of this Maṇḍala, that is, in the 14th part of the Ṛ. Saṃ.
+
+To publish the Ṛgveda Saṃhitā—extremely ancient, extremely profound, extremely vast, and the foundation of all the śāstras—in simple Kannada together with a critical translation is no easy task. Yet with the weighty purpose that all people, scholars and laymen alike, may gain growth of knowledge through such a great undertaking and become recipients of divine grace, Śrī Jayachamarajendra Wodeyar Bahadur, G.C.B., G.C.S.I., the Mahāprabhu, lord of the throne of Karnataka, a patron of Vedic learning, himself a scholar, beloved of his subjects and devoted to God, is encouraging with his generous patronage the publication of this work, which requires great expense; this must be called the good fortune of the multitude of the people of Karnataka. To our generous-minded Lord, to his family, to the princess (who bears the name of Gāyatrī, the mantra regarded as the foremost of the Vedic mantras), and to the whole multitude of the people, may Sarveśvara, the Vedapuruṣa, grant in abundance the worldly fruits—life, health, prosperity and all wealth—and also spiritual knowledge of the highest good: so I pray. **NOTE**
+
+Mysore
+Vikṛti year, Saṃ. A. Āṣāḍha Śu. Ekādaśī (the eleventh day of the bright fortnight of Āṣāḍha)
+Monday, dated 26-6-50
+
+Āsthāna Mahāvidvān
+H. P. Venkata Rao
+Translator & Editor
+
+
 **Source:** `Rig_Vol5.pdf` (724 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 5** (the Kannada numeral on the title page, PDF p. 1 of the contents block, reads "೫"), "the Fourth Adhyāya of the First Aṣṭaka" (*prathamāṣṭake caturtho 'dhyāyaḥ*, as the title page at PDF 17 reads): Maṇḍala 1, **Sūktas 47–61**, translated and edited by Asthāna Mahāvidvān H. P. Venkata Rao, Mysore. The Kannada preface is dated Mysore, Monday 26-6-50 (read from PDF 9).
 
 **Relation to earlier volumes:** a direct continuation of Volume 4 (`Rigveda_Samhita_Vol4_English_Translation.md`, Sūktas 33–46, Third Adhyāya, complete). All conventions of Volumes 1–4 carry over unchanged (see `CLAUDE.md`): every Sanskrit citation in three layers (Devanagari + IAST + English); each page viewed before it is written; [?] for doubtful readings and numerals; the source's own English reproduced with [sic]; grammar pages noted briefly; untranslated Ṛgveda/Nirukta citations in the Special Topics given in three layers with a gloss "mine and tentative".
@@ -72,7 +118,380 @@
 
 **Changes in print noted at the start of Volume 5:** (a) the title page now reads "Bhāga 5, the Fourth Adhyāya of the First Aṣṭaka"; (b) the heading block of each sūkta (read on printed p. 2) has the same form as in Volume 4 — "Maṇḍala 1 · Anuvāka 9 · Sūkta 47 · Aṣṭaka 1 · Adhyāya 4 · Varga [..]", number of ṛks, ṛṣi, deity, metre; the running header of even pages reads "Sāyaṇabhāṣyasahitā … [Maṇḍala 1, Aṣṭaka 1, Sūkta N]" and that of odd pages "Aṣṭaka 1 · Adhyāya 4 · Varga N, Ṛgvedasaṃhitā"; (c) the Saṃhitā and Pada are again printed in Kannada script with accent marks, which are not reproduced; (d) the print is a clean scan at 150 dpi; (e) the Kannada text calls the Sūkta's Sāyaṇa introduction "*sūktada viniyoga*" in the contents.
 
+## Table of Contents
+
+**47 — The forty-seventh sūkta, beginning ⟦ಆಯಂ ವಾಂ ಮಧುಮತ್ತಮಃ⟧** — p. 1
+
+The application (viniyoga) of the sūkta — p. 1
+
+The ṛṣis, deities and metres — p. 2
+
+The form of the chariot of the Aśvin deities, etc. — p. 7
+
+**48 — The forty-eighth sūkta, beginning ⟦ಸಹ ವಾಮೇನ⟧** — p. 30
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 30
+
+The nature of the deity Uṣas; the meaning and derivation of the word Uṣas, etc. — p. 32
+
+Explanation of the meanings of words such as ⟦ಸೂನರೀ⟧, ⟦ಪ್ರಭುಂಜತೀ⟧ and ⟦ಜರಯಂತೀ⟧ — p. 46
+
+Explanation of the meaning of the word ⟦ಓದತೀ⟧, etc. — p. 51
+
+Explanation of the words ⟦ಭಾನು⟧ and ⟦ದಿವಿಷ್ಟಿಸು⟧ — p. 61
+
+Explanation of the word ⟦ವಿಶ್ವವಾರಂ⟧, etc. — p. 77
+
+**49 — The forty-ninth sūkta, beginning ⟦ಉಷೋ ಭದ್ರೇಭಿಃ⟧** — p. 91
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 91
+
+Explanation of the meaning of the word ⟦ಅರುಣಪ್ಸವಃ⟧ — p. 93
+
+**50 — The fiftieth sūkta, beginning ⟦ಉದುತ್ಯಂ⟧** — p. 106
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 106
+
+The derivation of the word ⟦ಸೂರ್ಯ⟧, etc. — p. 108
+
+Explanation of the word ⟦ನಕ್ಷತ್ರ⟧ — p. 111
+
+Explanation of words such as ⟦ತರಣಿಃ⟧ and ⟦ವಿಶ್ವದರ್ಶತಃ⟧ — p. 118
+
+Explanation of the word ⟦ಭುರಣ್ಯಂತಂ⟧ — p. 124
+
+The special application of the ṛk ⟦ಉದ್ವಯಂ ತಮಸಃ⟧, etc. — p. 136
+
+**51 — The fifty-first sūkta, beginning ⟦ಅಭಿತ್ಯಂ ಮೇಷಂ⟧** — p. 147
+
+The application of the sūkta — p. 147
+
+The ṛṣis, deities and metres — p. 148
+
+The derivation of the form, and the explanation of the meaning, of the word ⟦ಋಭು⟧ — p. 156
+
+Explanation of the word ⟦ಆದ್ರಿ⟧ — p. 161
+
+The account of Sipu — p. 168
+
+The matter of Ṛjiśvan — p. 169
+
+The matter of Kutsa and Atithigva — p. 173
+
+The discussion of Śambara — p. 174
+
+Explanation of the word ⟦ಆರ್ಯ⟧, etc. — p. 183
+
+The account of the ṛṣi named Uśanāḥ — p. 190
+
+The matter of Śāryāta, etc. — p. 197
+
+The account of the woman Vyacayā and of the king Vṛṣaṇaśva — p. 201
+
+The account of the ṛṣi Kakṣīvān — p. 202
+
+**52 — The fifty-second sūkta, beginning ⟦ತ್ಯಂ ಸುಮೇಷಂ⟧** — p. 212
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 212
+
+The account of Ekata, Dvita, Trita and Traita — p. 230
+
+The discussion of Vala — p. 232
+
+The discussion of how heaven and earth trembled in fear of Indra, etc. — p. 247
+
+The special application of the ṛk ⟦ತ್ವಂ ಭುವಃ⟧ — p. 257
+
+**53 — The fifty-third sūkta, beginning ⟦ನ್ಯೂ ೩ ಷು ವಾಚಂ⟧** — p. 264
+
+The application of the sūkta — p. 264
+
+The ṛṣis, deities and metres — p. 265
+
+Explanation of the meanings of the words ⟦ಪುರುಶ್ಚಂದ್ರ⟧ and ⟦ಗೋಅಗ್ರ⟧ — p. 281
+
+The account of Indra's slaying of the asura named Namuci — p. 287
+
+Explanation of words such as ⟦ಕರಂಜ⟧, ⟦ಪರ್ಣಯ⟧ and ⟦ಅನನುದ⟧ — p. 292
+
+The matter of the king Suśravas — p. 295
+
+The matter of the king Tūrvayāṇa — p. 299
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಮಾ ನೋ ಅಸ್ಮಿನ್⟧** — p. 303
+
+The application of the sūkta — p. 303
+
+The ṛṣis, deities and metres — p. 304
+
+The details of Indra's battle with the asura Śambara — p. 315
+
+The matter of Indra's battle with the asura Śuṣṭa — p. 319
+
+The discussion of Turvaśa, Yadu, Vayya and Turviti — p. 322
+
+**55 — The fifty-fifth sūkta, beginning ⟦ದಿವಶ್ಚಿತಸ್ಯ⟧** — p. 341
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 341
+
+The word-by-word meaning of the ṛks — p. 343
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಏಷ ಪ್ರ ಪೂರ್ವೀಃ⟧** — p. 371
+
+The application of the sūkta — p. 371
+
+The ṛṣis, deities and metres — p. 372
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಪ್ರ ಮಂಹಿಷ್ಠಾಯ⟧** — p. 392
+
+The application of the sūkta — p. 392
+
+The ṛṣis, deities and metres — p. 393
+
+Explanation of the time of dawn (Uṣas), etc. — p. 401
+
+**58 — The fifty-eighth sūkta, beginning ⟦ನೂಚಿತ್ಸಹೋಜಾಃ⟧** — p. 411
+
+The application of the sūkta — p. 411
+
+The ṛṣis, deities and metres — p. 412
+
+The word-by-word meaning, the general meaning, etc. — p. 413
+
+**59 — The fifty-ninth sūkta, beginning ⟦ವಯಾ ಇದಗ್ನೇ⟧** — p. 439
+
+Application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 439
+
+Special application (viniyoga) of the ṛk beginning ⟦ಮೂರ್ಧಾ ದಿವೋ⟧ — p. 443
+
+Derivation of the form of the word ⟦ವೈಶ್ವಾನರ⟧ — p. 455
+
+**60 — The sixtieth sūkta, beginning ⟦ವಹ್ನಿಂ ಯಶಸಂ⟧** — p. 461
+
+Application (viniyoga) of the sūkta — p. 461
+
+Ṛṣi, deities and metres — p. 462
+
+Word-by-word meanings, etc. — p. 463
+
+**61 — The sixty-first sūkta, beginning ⟦ಆಸ್ಮಾ ಇದು⟧** — p. 478
+
+Application (viniyoga) of the sūkta — p. 478
+
+Ṛṣi, deities and metres — p. 479
+
+Explanation of the word ⟦ಕಿಯೇಧಾಃ⟧, etc. — p. 497
+
+Derivation of the form, meaning, etc. of the word ⟦ವರಾಹ⟧ — p. 501
+
+Explanation of the meaning of the word ⟦ನೋಧಾ⟧ — p. 522
+
+About the king named Svatva — p. 525
+
+### Appendix (Pariśiṣṭa)
+
+1. Deities of the heavenly region — Dyaus — p. 531
+
+Varuṇa — p. 532
+
+Mitra — p. 539
+
+Sūrya — p. 540
+
+Savitṛ — p. 542
+
+6. Pūṣaṇi — p. 547
+
+Viṣṇu — p. 550
+
+Vivasvān — p. 555
+
+The Ādityas — p. 557
+
+Uṣas — p. 560
+
+The Aśvin deities — p. 563
+
+2. Deities of the atmospheric region — Indra — p. 569
+
+Trita Āptya — p. 582
+
+Apāṃ Napāt — p. 585
+
+Mātariśvan — p. 586
+
+Ahirbudhnya — p. 588
+
+Aja Ekapād — p. 588
+
+Rudra — p. 589
+
+The Marut deities — p. 593
+
+Vāyu–Vāta — p. 598
+
+Parjanya — p. 606
+
+3. Deities of the earth — the Rivers — p. 603
+
+Pṛthivī — p. 605
+
+Agni — p. 606
+
+Bṛhaspati — p. 622
+
+Soma — p. 626
+
+4. Deities of abstract (conceptual) form — Tvaṣṭṛ — p. 639
+
+Viśvakarman–Prajāpati — p. 642
+
+Manyu, Śraddhā, etc. — p. 644
+
+Aditi — p. 645
+
+Diti — p. 648
+
+5. Of the female deities — p. 649
+
+6. Pairs of deities — p. 651
+
+7. Groups of deities — p. 657
+
+8. Lower deities — the Ṛbhus — p. 658
+
+9. Apsaras women — p. 662
+
+10. The Gandharvas — p. 665
+
+11. Protective deities — p. 667
+
+12. Historical persons — Manu — p. 568
+
+The Bhṛgus — p. 669
+
+Atharvan — p. 671
+
+Dadhyañc — p. 671
+
+The Aṅgirases — p. 672
+
+The Virūpas — p. 674
+
+The Navagvas, the Daśagvas, the Saptarṣis — p. 675
+
+Atri — p. 676
+
+Kaṇva, Medhyātithi — p. 677
+
+Kutsa — p. 678
+
+Kāvya Uśanā — p. 679
+
+13. Animals and inanimate objects — — p. 679
+
+The horse Dadhikrā — p. 680
+
+Tārkṣya, Vaidya — p. 681
+
+Etaśa — p. 682
+
+The bull — p. 682
+
+The cow, the goat, the donkey, Saramā — p. 683
+
+Boar, tortoise, monkey, frog, birds, beasts of prey — p. 684
+
+Ahi (the serpent) — p. 685
+
+14. Physical objects — p. 685
+
+Herbs and trees — p. 686
+
+Implements — p. 686
+
+Weapons, emblems — p. 687
+
+15. Deities of sin and piśācīs— — p. 688
+
+Asuras — p. 688
+
+Paṇis, Dāsa or Dasyu — p. 689
+
+Vṛtra — p. 691
+
+8 Vala — p. 692
+
+Arbuda, Viśvarūpa, Svarbhānu, Uraṇa, Śuṣṇa — p. 693
+
+Śambara, Pipru — p. 694
+
+Namuci, Dhuni, Cumuri — p. 695
+
+⟦ವರ್ಚಿಃ ರಕ್ಷಸಃ⟧ (Varcin and the rakṣasas) — p. 696
+
+Piśāca, Arāti, Kimidī — p. 698
+
+16. Funeral rites— — p. 699
+
+Ātman (the soul) — p. 700
+
+Svarga (heaven) — p. 701
+
+Naraka (hell) — p. 704
+
+Pitṛs (the Fathers) — p. 705
+
+Yama — p. 706
+
+Mṛtyu, Vivasvat, etc. — p. 707
+
 ---
+
+## Preface (Pīṭhike)
+
+### Printed p. i
+
+This part of the Ṛgveda Saṃhitā, which contains the fourth adhyāya of the first aṣṭaka, comprises Sūktas 47–61 of the first Maṇḍala. Of these, the seer of Sūktas 47–50 is the ṛṣi Praskaṇva Kāṇva; of Sūktas 51–57, the ṛṣi Savya Āṅgirasa; and of Sūktas 58–61, the ṛṣi Nodhā Gautama. As we have already explained, the seers of this Maṇḍala are called Śatarcins, that is, each of them is the seer of about a hundred Ṛks.
+
+Praskaṇva is the son of the famous ṛṣi Kaṇva. In the Nirukta Yāska says प्रस्कण्वः कण्वस्य पुत्रः कण्वप्रभवो यथा प्राग्रं (*praskaṇvaḥ kaṇvasya putraḥ kaṇvaprabhavo yathā prāgraṃ*) (Ni. 3-17): Praskaṇva is the son of the ṛṣi Kaṇva; he says that, like Kaṇva and the others, he too is gifted with inspiration. This ṛṣi is the seer of Sūktas 44–50 of the first Maṇḍala of the Ṛgveda (82 Ṛks), of the 49th Sūkta of the eighth Maṇḍala (10 Ṛks), and of the 95th Sūkta of the ninth Maṇḍala (5 Ṛks), in all 97 Ṛks. This ṛṣi's name is mentioned in such Ṛks of the Ṛgveda as 1-44-6; 1-45-3; 8-3-9; 8-51-2; 8-54-8, and in Nirukta 3-17.
+
+Little is clear about the ṛṣi Savya, born in the Aṅgiras gotra. The Sūktas seen by this ṛṣi are only Sūktas 51–57 of the first Maṇḍala of the Ṛgveda (72 Ṛks).
+
+Concerning the ṛṣi Nodhā Gautama, Yāska in his Nirukta, explaining the expression, says नोधा ऋषिर्भवति । नवनं दधाति । स यथा स्तुत्या कामानाविष्णुरुते (*nodhā ṛṣirbhavati | navanaṃ dadhāti | sa yathā stutyā kāmānāviṣṇurute*) (Ni. 4-16). The ṛṣi Nodhā, with his new praises of poetic form, reveals his hidden desires; likewise Uṣas too makes manifest her slumbering radiance—
+
+उपो आदर्शि शुंध्युवो न वक्षो नोधा इवाविरकृत प्रियाणि । अद्मसन्न ससतो बोधयंती शश्वत्तमागात्पुनरेयुषीणां ॥ (*upo ādarśi śuṃdhyuvo na vakṣo nodhā ivāvirakṛta priyāṇi | admasanna sasato bodhayaṃtī śaśvattamāgātpunareyuṣīṇāṃ ‖*)
+(Ṛ. Saṃ. 1-124-4)
+
+—so he says, in explaining this reasoning.
+
+The ṛṣi Nodhā is a son of the ṛṣi Gotama, or a descendant of Gotama. This ṛṣi is famed as the seer of Sūktas 58–64 of the first Maṇḍala of the Ṛksaṃhitā (74 Ṛks), of the 88th Sūkta of the eighth Maṇḍala (6 Ṛks), and of the 93rd Sūkta of the ninth Maṇḍala (5 Ṛks), in all 85 Ṛks. He is spoken of in many places in the Ṛksaṃhitā itself—
+
+### Printed p. ii
+
+तंत्वा वयं पतिमग्ने रयीणां प्रशंसामो मतिभिर्गोतमासः । अशुं न वाजंभरं मर्जयंतः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*taṃtvā vayaṃ patimagne rayīṇāṃ praśaṃsāmo matibhirgotamāsaḥ | aśuṃ na vājaṃbharaṃ marjayaṃtaḥ prātarmakṣū dhiyāvasurjagamyāt ‖*)
+(Ṛ. Saṃ. 1-60-5)
+
+In this and similar Ṛks it is said that they are sons of Gotama and that they praise Agni, the lord of wealth.
+
+एवा ते हारियोजना सुवृक्तींद्र ब्रह्माणि गोतमासो अक्रन् । ऐषु विश्वपेशसं धियं धाः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*evā te hāriyojanā suvṛktīṃdra brahmāṇi gotamāso akran | aiṣu viśvapeśasaṃ dhiyaṃ dhāḥ prātarmakṣū dhiyāvasurjagamyāt ‖*)
+(Ṛ. Saṃ. 1-61-16)
+
+Here it is recited that the Nodhases, sons of Gotama, composed praise addressed to Indra.
+
+The name of this ṛṣi is indicated in the Ṛgveda Saṃhitā at 1-61-14; 1-62-13; 1-64-1; 1-124-4; in Nirukta 4-16; in the Aitateya Brāhmaṇa 6-18 and other places. In the Pañcaviṃśa Brāhmaṇa (7-10-10; 21-9-12) he is called Kakṣīvata, a descendant of the ṛṣi Kakṣīvān. For this there is support also in the Aitareya Brāhmaṇa (Ai. Brā. 4-27; 8-12-17) and in the Atharvaveda (Atha. Saṃ. 15-2.4; 15-4-4).
+
+Of the Śatarcins, only the three ṛṣis connected with this part are mentioned here. The account of all the seers of this Maṇḍala will be given in detail at the end of this Maṇḍala, that is, in the 14th part of the Ṛ. Saṃ.
+
+To publish the Ṛgveda Saṃhitā—extremely ancient, extremely profound, extremely vast, and the foundation of all the śāstras—in simple Kannada together with a critical translation is no easy task. Yet with the weighty purpose that all people, scholars and laymen alike, may gain growth of knowledge through such a great undertaking and become recipients of divine grace, Śrī Jayachamarajendra Wodeyar Bahadur, G.C.B., G.C.S.I., the Mahāprabhu, lord of the throne of Karnataka, a patron of Vedic learning, himself a scholar, beloved of his subjects and devoted to God, is encouraging with his generous patronage the publication of this work, which requires great expense; this must be called the good fortune of the multitude of the people of Karnataka. To our generous-minded Lord, to his family, to the princess (who bears the name of Gāyatrī, the mantra regarded as the foremost of the Vedic mantras), and to the whole multitude of the people, may Sarveśvara, the Vedapuruṣa, grant in abundance the worldly fruits—life, health, prosperity and all wealth—and also spiritual knowledge of the highest good: so I pray. **NOTE**
+
+Mysore
+Vikṛti year, Saṃ. A. Āṣāḍha Śu. Ekādaśī (the eleventh day of the bright fortnight of Āṣāḍha)
+Monday, dated 26-6-50
+
+Āsthāna Mahāvidvān
+H. P. Venkata Rao
+Translator & Editor
 
 ## ॥ चतुर्थोऽध्यायः ॥ — THE FOURTH ADHYĀYA OF THE FIRST AṢṬAKA
 
@@ -1777,7 +2196,7 @@
 
 *(Re-read at 360 dpi: M. 1-3-21-4, U. Sū. 3-60 and 3-59 are clear.)*
 
-**Translation:** "O Uṣas, goddess of the dawn, *bhadrebhiḥ*, by lovely, auspicious paths, *divaḥ*, from the middle region, *rocanāt*, from the shining, glowing one — *adhi* has the sense of 'above', being above; *cit* has the sense 'honoured' — from such a honoured middle region *ā gahi*, come. O Uṣas, *aruṇapsavaḥ*, the red-coloured cows, *sominaḥ gṛham*, the house of the sacrificer with Soma, that is, the sacrifice-house that serves as the place of divine worship, *upa vahantu*, let them bring you. *Gahi*: *loṭ* of *gam*, the *śap* dropped by *bahulaṃ chandasi*; since *hi* is *ṅit* by non-*pit*-ness, the nasal drops by *anudāttopadeśa…*; the *luk* of *hi* does not come (*āto heḥ*) because of *asiddhavat*. *Rocanāt*: root *ruca dīptau*; *yuc*; *ana* for *yu*; end-acute by *citaḥ*. *Aruṇapsavaḥ*: root *psā bhakṣaṇe*; *psavaḥ* are the calves that drink the udder; the Uṇādi *ku*-suffix; the *ā* drops; 'those whose calves are red'; by showing the redness of the calves, the redness of their mothers is also understood: 'horses take after the father, cows after the mother' (Mahābhāṣya, printed 'म. 1-3-21. 5'), so says Gonardīya. In the Nighaṇṭu it is said that the cows are the vehicles of Uṣas: '*aruṇyo gāva uṣasām*'. The word *aruṇa* ends with the suffix *una* after *ṛ* (U. Sū. 3-60); it is end-acute, *cit* being carried over from the rule on names of grass (*tṛṇākhyāyāṃ cit*, U. 3-59); this alone remains in the bahuvrīhi by the first member's natural accent."
+**Translation:** "O Uṣas, goddess of the dawn, *bhadrebhiḥ*, by lovely, auspicious paths, *divaḥ*, from the middle region, *rocanāt*, from the shining, glowing one — *adhi* has the sense of 'above', being above; *cit* has the sense 'honoured' — from such a honoured middle region *ā gahi*, come. O Uṣas, *aruṇapsavaḥ*, the red-coloured cows, *sominaḥ gṛham*, the house of the sacrificer with Soma, that is, the sacrifice-house that serves as the place of divine worship, *upa vahantu*, let them bring you. *Gahi*: *loṭ* of *gam*, the *śap* dropped by *bahulaṃ chandasi*; since *hi* is *ṅit* by non-*pit*-ness, the nasal drops by *anudāttopadeśa…*; the *luk* of *hi* does not come (*āto heḥ*) because of *asiddhavat*. *Rocanāt*: root *ruca dīptau*; *yuc*; *ana* for *yu*; end-acute by *citaḥ*. *Aruṇapsavaḥ*: root *psā bhakṣaṇe*; *psavaḥ* are the calves that drink the udder; the Uṇādi *ku*-suffix; the *ā* drops; 'those whose calves are red'; by showing the redness of the calves, the redness of their mothers is also understood: 'horses take after the father, cows after the mother' (Mahābhāṣya, printed 'म. 1-3-21. 5'), so says Gonardīya. In the Nighaṇṭu it is said that the cows are the vehicles of Uṣas: '*aruṇyo gāva uṣasām*'. The word *aruṇa* ends with the suffix *una* after *ṛ* (U. Sū. 3-60); it is end-acute, *cit* being carried over from the rule on names of grass (*tṛṇākhyāyāṃ cit*, U. Sū. 3-59); this alone remains in the bahuvrīhi by the first member's natural accent."
 
 **Pratipadārtha** *(p. 92)* — "**uṣaḥ** — O goddess Uṣas; **adhi cit** — in the place above, held in honour; **rocanāt** — from the shining; **divaḥ** — from the world of heaven; **bhadrebhiḥ** — by auspicious paths; **ā gahi** — be gracious and come; (O goddess,) **aruṇapsavaḥ** — red-coloured cows; **sominaḥ** — of the sacrificer who has prepared the Soma juice; **gṛham** — to the sacrificial house (made for the deities); **tvā** — you; **upa vahantu** — let them bring near."
 
@@ -8671,7 +9090,7 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 60 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ### Rik 60.4, grammar (end) *(p. 474, PDF 490 — Vyākaraṇa-prakriyā, noted briefly)*
 
-*Grammar page, noted briefly.* **adhāyi**: root *ḍudhāñ dhāraṇapoṣaṇayoḥ* (*dhā*); Vedic *luṅ* in the passive sense, *ta*; *ciṇ bhāvakarmaṇoḥ*: *ciṇ* replaces *ta*; *āto yuk ciṇkṛtoḥ* (Pā. Sū. 7-3-33): augment *yuk*; *ciṇo luk*: loss of what follows *ciṇ*; the augment *aṭ* on the base; the accent is *nighāta* because the word follows a non-verb (*atiṅanta*). **vikṣu**: *viś*, locative plural; *sāvekācas tṛtīyādiḥ*: acute on the ending. **damūnāḥ**: *dama upaśame*; *dameḥ ūnasiḥ* (Uṇ. 4-674; the tail on p. 472 prints 4-234): suffix *ūnasi*, giving *damūnas*. The print cites Yāska (Ni. 4-4) as in the Special Topics: "*damūnā damanā vā dānamanā vā dāntamanā vāpi vā dama iti gṛhanāma tanmanāḥ syāt*" — "one who becomes calm, whose mind is on giving, or whose mind is restrained; or *dama* is a name for 'house', so 'whose mind is on it'." **dama ā agniḥ**: *ā ṅo 'nunāsikaś chandasi* (Pā. Sū. 6-1-126): the *ā* is nasalized and keeps its own form (*prakṛtibhāva*). **bhuvat**: *bhū sattāyām*; *leṭ*, *tip*; *itaś ca lopaḥ parasmaipadeṣu*: loss of *i*; *leṭo 'ṭāṭau*: *aṭ*; *bahulaṃ chandasi*: loss of *śap*; *tiṅanta nighāta*. **rayipatiḥ**: genitive *tatpuruṣa*; *parādiś chandasi bahulam* (Pā. Sū. 6-2-199): initial-acute on the last member. **rayīṇām**: genitive plural; *hrasvanadyāpo nuṭ*: *nuṭ*; *nāmi*: lengthening; *nāmanyatarasyām* (Pā. Sū. 6-1-177): acute on *nām*.
+*Grammar page, noted briefly.* **adhāyi**: root *ḍudhāñ dhāraṇapoṣaṇayoḥ* (*dhā*); Vedic *luṅ* in the passive sense, *ta*; *ciṇ bhāvakarmaṇoḥ*: *ciṇ* replaces *ta*; *āto yuk ciṇkṛtoḥ* (Pā. Sū. 7-3-33): augment *yuk*; *ciṇo luk*: loss of what follows *ciṇ*; the augment *aṭ* on the base; the accent is *nighāta* because the word follows a non-verb (*atiṅanta*). **vikṣu**: *viś*, locative plural; *sāvekācas tṛtīyādiḥ*: acute on the ending. **damūnāḥ**: *dama upaśame*; *dameḥ ūnasiḥ* (U. Sū. 4-674; the tail on p. 472 prints 4-234): suffix *ūnasi*, giving *damūnas*. The print cites Yāska (Ni. 4-4) as in the Special Topics: "*damūnā damanā vā dānamanā vā dāntamanā vāpi vā dama iti gṛhanāma tanmanāḥ syāt*" — "one who becomes calm, whose mind is on giving, or whose mind is restrained; or *dama* is a name for 'house', so 'whose mind is on it'." **dama ā agniḥ**: *ā ṅo 'nunāsikaś chandasi* (Pā. Sū. 6-1-126): the *ā* is nasalized and keeps its own form (*prakṛtibhāva*). **bhuvat**: *bhū sattāyām*; *leṭ*, *tip*; *itaś ca lopaḥ parasmaipadeṣu*: loss of *i*; *leṭo 'ṭāṭau*: *aṭ*; *bahulaṃ chandasi*: loss of *śap*; *tiṅanta nighāta*. **rayipatiḥ**: genitive *tatpuruṣa*; *parādiś chandasi bahulam* (Pā. Sū. 6-2-199): initial-acute on the last member. **rayīṇām**: genitive plural; *hrasvanadyāpo nuṭ*: *nuṭ*; *nāmi*: lengthening; *nāmanyatarasyām* (Pā. Sū. 6-1-177): acute on *nām*.
 
 ### Rik 60.5 (pp. 474–478, PDF 490–494; the last Rik)
 
@@ -10381,7 +10800,7 @@ Kannada closing line: "ಇಲ್ಲಿಗೆ ಶ್ರೀ ಸಾಯಣಭಾಷ�
 
 "If one examines the various statements about Agni's birth, one has to take the places in various ways. His light is in heaven, earth, atmosphere, water and plants (2-22-2), or he is born in sky, water, stone, forest and plants (2-1-1). Still more such lists are found here and there (Ath. Saṃ. 3-2-1; 12-1-19; Āp. Śrau. Sū. 5-16-4). Agni is in the mountain (1-70-4; compare 6-48-5): this must be the lightning hidden in the cloud. 'Agni was born of the stone' (2-12-3) or 'Indra made Agni between two stones' (2-12-3) — the saying is for this purpose; or it may refer to the making of fire from flint stone. When it is said that Agni is in men (10-5-1), or in beings, horses, birds, two-footed and four-footed creatures (Ath. Saṃ. 3-21-2; 12-1-19; 12-2-33; Tai. Saṃ. 4-6-1-3), the fire of the stomach (*jāṭharāgni*) must be intended. It is no wonder that, as the support of life, the fire that pervades so much of Nature is called the root support of all things moving and unmoving (1-70-3; Ath. Saṃ. 5-25-7)."
 
-"This threefold nature of Agni has given room for the idea of three brothers (1-164-1), and the existence of Agni's elder brothers — many — rests on the countless *homa* fires (10-51-6). In the Taittirīya Saṃhitā they are said to be three (Tai. Saṃ. 2-6-6-1). For the gods there are four priests (*hotṛs*), of whom the first three died (Kaṭh. 25-7): this too confirms the same point. In one place Varuṇa is said to be Agni's brother (4-1-2). In another story, both Indra and Agni are called twins (6-59-2). More than any other deity it is Indra who joins Agni. Apart from twice, it is Indra who is the paired deity with Agni (1-21-1, 1-108-1, 7-93-6, 8-38-4 and from 7 onward, etc.)."
+"This threefold nature of Agni has given room for the idea of three brothers (1-164-1), and the existence of Agni's elder brothers — many — rests on the countless *homa* fires (10-51-6). In the Taittirīya Saṃhitā they are said to be three (Tai. Saṃ. 2-6-6-1). For the gods there are four priests (*hotṛs*), of whom the first three died (Ka. U. 25-7): this too confirms the same point. In one place Varuṇa is said to be Agni's brother (4-1-2). In another story, both Indra and Agni are called twins (6-59-2). More than any other deity it is Indra who joins Agni. Apart from twice, it is Indra who is the paired deity with Agni (1-21-1, 1-108-1, 7-93-6, 8-38-4 and from 7 onward, etc.)."
 
 ### Printed p. 615 (PDF 631)
 
@@ -11383,7 +11802,7 @@ Kannada closing line: "ಇಲ್ಲಿಗೆ ಶ್ರೀ ಸಾಯಣಭಾಷ�
 
 ### Printed p. 700 (PDF 716)
 
-"…weapons too are indicated as burnt along with the corpse (10-18-8, 9). A rope was tied round the corpse. The aim of this is that the soul of the dead should not know the way to come back (Ath. Saṃ. 5-19-12; compare Ṛ. Ve. 10-18-2 and 19-97-16)."
+"…weapons too are indicated as burnt along with the corpse (10-18-8, 9). A rope was tied round the corpse. The aim of this is that the soul of the dead should not know the way to come back (Ath. Saṃ. 5-19-12; compare Ṛ. Saṃ. 10-18-2 and 19-97-16)."
 
 **The soul (*Ātman*).** "Agni or graves consume only the body; they cannot destroy the personality of the dead. Even in the state of unconsciousness, the life can be separated from the body, and it is believed that life remains even after the body is destroyed. The whole of sūkta 10-58 calls back the life of one lying as if dead. In the Ṛgveda there seems to be no basis for the belief that the soul takes another body; but in the Brāhmaṇas it is said that one who has not performed sacrifices in the prescribed manner, dying, is born again and is subject to death again (Śa. Brā. 10-4-3-10). *Prāṇa*, *ātman*, *asu* (the power of the body, 1-113-16; 1-140-8), *manas* (the support for thought and feelings, located in the heart; 8-89-5) — all of these indicate the soul. Many sentences, especially in the Atharvaveda, say: if there is *asu* or *manas*, there is life; otherwise death. *Asunīti* or *asunīta* is the name of the path along which the souls of the dead are taken from this world to the upper world (10-15-4; 10-16-2). The words *asu* or *manas* are not used in the mantras of the funeral; they use the words father, mother and so on. For this reason the 'soul' is not like a shadow; it too has a personality. Only after men have given up the body is immortality attained (Śa. Brā. 10-4-3-9); as heaven and the other worlds are material, the body too has an important place. In the existence of other worlds the body too has a share (10-16-5; Ath. Saṃ. 18-2-26). A body free of any fault (Ath. Saṃ. 6-120-3) is not an ordinary earthly body; it is a body purified by the power of Agni (compare 10-16-6), what the present Vedāntins would call the 'subtle body'. If, after burning, the bones that remain to be collected are destroyed, it is said that this is a harsh punishment (Śa. Brā. 11-6-3-11; 14-6-9-28); from this it can be understood how important the place of the corpse is. In 10-16-3 it is said that the eyes of the dead go to Sūrya and the breath to the wind. But it is not clear that, after Agni takes the dead to the other world, each limb goes to a separate place. This may have been said following the description of the Virāṭ-Puruṣa. In the same sentence (10-16-3; also 10-58-7) it is said that the life of the dead enters the water or the crops; probably this is the beginning of the 'entering another body' idea."
 

@@ -99,7 +99,7 @@ def build(mode='full'):
     bad = [(s[2], len(s[3]), EXPECTED.get(s[2])) for s in suktas if len(s[3]) != EXPECTED.get(s[2])]
     print('Rik-count check (sūkta, found, expected) mismatches:', bad)
 
-    toc = ['<section class="toc"><h2>Contents</h2><ul class="chap">']
+    toc = ['<section class="toc gen"><h2>Contents</h2><ul class="chap">']
     for cid, lab, inbody in front:
         if not inbody: toc.append(f'<li class="ch rm"><a href="#{cid}">{html.escape(lab)}</a></li>')
     toc.append('<li class="su"><a href="#part1">The Ṛgveda Saṃhitā — Maṇḍala 1, Sūktas 3–19</a></li>')
@@ -120,8 +120,8 @@ def build(mode='full'):
 </body></html>'''
     out = PUB / 'out'; out.mkdir(exist_ok=True)
     (out / f'vol2_{mode}.html').write_text(doc, encoding='utf-8')
-    HTML(string=doc, base_url=str(PUB)).write_pdf(out / f'vol2_{mode}.pdf')
-    print(f'notes: {len(notes)}; sūktas: {len(suktas)}; wrote out/vol2_{mode}.pdf')
+    HTML(string=B.footer_marks(doc), base_url=str(PUB)).write_pdf(PUB.parent / 'vol2' / 'review' / f'vol2_{mode}.pdf')
+    print(f'notes: {len(notes)}; sūktas: {len(suktas)}; wrote vol2/review/vol2_{mode}.pdf')
 
 if __name__ == '__main__':
     build(sys.argv[1] if len(sys.argv) > 1 else 'full')

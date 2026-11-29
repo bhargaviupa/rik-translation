@@ -8,6 +8,16 @@ The deity celebrated in the Gāyatrī mantra is Savitṛ, and Savitṛ is the Su
 
 Although the Ṛgveda has many mantras addressed to the Sun deity (Savitṛ, Sūrya, Āditya and so on), why does this Gāyatrī mantra, addressed to Savitṛ, have such pre-eminence? Among metres, the Gāyatrī metre is the most excellent. By Gāyatrī metre is meant, as stated in the Śruti sentences अष्टाक्षरा गायत्रि (*aṣṭākṣarā gāyatri*) and त्रिपदा गायत्रि (*tripadā gāyatri*), a Ṛk with three pādas of eight syllables each. This Ṛk has two pādas of eight syllables each in the first half and one pāda in the second half, twenty-four syllables in all. As stated in the Śruti sentences अग्निर्वै देवानामवमो विष्णुः परमस्तदंतरेण सर्वा अन्या देवताः (*agnirvai devānāmavamo viṣṇuḥ paramastadaṃtareṇa sarvā anyā devatāḥ*) (Ai. Brā. 1-1) and अग्निरग्रे प्रथमो देवतानां । संयातानामुत्तमो विष्णुरासीत् (*agniragre prathamo devatānāṃ | saṃyātānāmuttamo viṣṇurāsīt*) (Tai. Brā. 2-4-3-3), in the list of deities Agni has the first place and Viṣṇu the last. In the same way, गायत्रिं छंदसां माता (*gāyatriṃ chaṃdasāṃ mātā*) (Tai. U. 4-34): the Gāyatrī metre too has the foremost place among metres. When sacrifice is performed in the three classes, Brāhmaṇa, Kṣatriya and Vaiśya: गायत्रिभिब्राह्मणस्यादध्यात्। गायत्रछंदा वै ब्राह्मणः । स्वस्य छंदसः प्रत्ययनस्त्वाय । त्रिष्टुघ्री राजन्यस्य । त्रिष्टुप्छंदा वै (*gāyatribhibrāhmaṇasyādadhyāt| gāyatrachaṃdā vai brāhmaṇaḥ | svasya chaṃdasaḥ pratyayanastvāya | triṣṭughrī rājanyasya | triṣṭupchaṃdā vai*)
 
+### Printed p. ii
+
+राजन्यः । स्वस्य छंदसः प्रत्ययनस्त्वायु । जगतीभिर्वैश्यस्य। जगतीछंदा वै वैश्यः। स्वस्य छंदसः प्रत्ययनस्त्वायु । (*rājanyaḥ | svasya chaṃdasaḥ pratyayanastvāyu | jagatībhirvaiśyasya| jagatīchaṃdā vai vaiśyaḥ| svasya chaṃdasaḥ pratyayanastvāyu |*) (Tai. Brā. 1-1-9-6, 7) It is said that a Brāhmaṇa should perform the sacrificial rites with the Ṛks (mantras) of the Gāyatrī metre, a king with the mantras of the Triṣṭup metre, and a Vaiśya with the mantras of the Jagatī metre. Besides this, as stated in the Śruti sentence अष्टाक्षरा गायत्री। गायत्री ब्रह्मवर्चसं । गायत्रियैव ब्रह्मवर्चसमुवरुंधे (*aṣṭākṣarā gāyatrī| gāyatrī brahmavarcasaṃ | gāyatriyaiva brahmavarcasamuvaruṃdhe*) (Tai. Brā. 2-7-3-2) **NOTE**, it is said that the Gāyatrī metre itself produces brahmavarcas, or knowledge of Brahman. For these reasons, the first place among all kinds of metres has fallen to the Gāyatrī. For this very reason, when the teaching of Brahman is given to a young student (vaṭu), they instruct him with the Gāyatrī itself, the mantra of the Gāyatrī metre.
+
+What is the reason for such excellence in the Gāyatrī? What extraordinary matter is there in it? It is necessary to examine this closely. According to the lexicon statement विज्ञानं शिल्पशास्त्रयोः (*vijñānaṃ śilpaśāstrayoḥ*), the sciences concerned with worldly affairs, and the knowledge born of them, are called vijñāna. Knowledge concerned with the reality of Brahman is what is called jñāna. In the Śruti sentence सत्यं ज्ञानमनंतं ब्रह्म (*satyaṃ jñānamanaṃtaṃ brahma*) (Tai. U. 2-1) there is a subtle description of the reality of Brahman. In it, jñāna itself is said to be Brahman. Jñāna does not mean knowledge of the external world; it is the knowledge that explains the true nature of the Supreme Reality. Such knowledge is indicated in the great Gāyatrī mantra. For that very reason, that is, because the great Gāyatrī mantra teaches the knowledge of Brahman, which is supreme among all subjects, it has supreme excellence.
+
+Now let us closely examine the subject set forth in the Gāyatrī. Even if we take up only the gross meaning made clear by the words of this mantra: "Let us meditate on the excellent radiance of that shining god Savitṛ (the Sun), who (dwelling within us as the inner Self) impels our intellect and the actions we perform." It cannot be that the meaning of this fails to reveal a matter containing the most excellent **NOTE** and most secret mystery of truth. Meditating on the divine radiance, or the glory, of the Supreme Person is not only full of importance among all the actions of man but is also his foremost duty. Therefore a man who desires progress in welfare, both in this world and the next, must meditate on the Supreme Person in the proper manner. It can be said without doubt that the mantra capable of such meditation is the Gāyatrī itself.
+
+Very well, let us accept that worship in the form of meditation on the Supreme Person is indeed man's foremost duty. But why should one meditate on the deity Savitṛ, who is the subject of the Gāyatrī mantra? Is this Savitṛ not one among many deities? Why should one meditate on this Savitṛ alone, leaving aside all the other deities? Would meditating on him be the same as meditating on the Supreme Person? To all these questions the answer can be given in a single sentence. It is thus: this god Savitṛ himself
+
 ### Printed p. iii
 
 … Brahman. Although he is spoken of by many names such as Savitṛ, Sūrya and Āditya, there is no doubt whatever that he is Brahman. On this matter there are as many Śruti testimonies as one could wish:
@@ -71,6 +81,608 @@ Translator,
 H. P. Venkata Rao,
 Court Mahāvidvān
 
+## Table of Contents
+
+### The Third Adhyāya of the Third Aṣṭaka.
+
+### The sūktas 40–62 of the Third Maṇḍala.
+
+**40 — The fortieth sūkta, beginning ⟦ಇಂದ್ರ ತ್ವಾ ವೃಷಭಂ⟧** — p. 1
+
+Introduction: an account of the seer Viśvāmitra. — p. 1
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 3
+
+Derivation and etymology of the word ⟦ಇಂದ್ರ⟧, etc. — p. 5
+
+Explanation of the word ⟦ಅಂಧಃ⟧. — p. 8
+
+The relation of ruler and subjects between Indra and the Maruts. — p. 12
+
+The various meanings of the word ⟦ಮಧು⟧. — p. 17
+
+**41 — The forty-first sūkta, beginning ⟦ಆ ತೂ ನ ಇಂದ್ರ⟧** — p. 22
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 22
+
+Derivation and explanation of the meaning of the word ⟦ಅದ್ರಿ⟧, etc. — p. 23
+
+Explanation of the meaning of the word ⟦ಬರ್ಹಿಃ⟧. — p. 26
+
+**42 — The forty-second sūkta, beginning ⟦ಉಪ ನಃ ಸುತಂ⟧** — p. 37
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 37
+
+Discussion of the word ⟦ಕುಶಿಕಾಸಃ⟧. — p. 47
+
+**43 — The forty-third sūkta, beginning ⟦ಆ ಯಾಹ್ಯರ್ವಾಜ್⟧** — p. 48
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 48
+
+Discussion of the meaning of the word ⟦ಋಷಿ⟧. — p. 57
+
+Explanation of the word ⟦ಮೂರಾಃ⟧. — p. 59
+
+**44 — The forty-fourth sūkta, beginning ⟦ಅಯಂ ತೇ ಅಸ್ತು⟧** — p. 63
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 63
+
+Explanation of the words ⟦ಅರ್ಜುನ⟧, ⟦ವಜ್ರ⟧, etc. — p. 71
+
+**45 — The forty-fifth sūkta, beginning ⟦ಆ ಮಂದ್ರೈರಿಂದ್ರ⟧** — p. 72
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 72
+
+Explanation of the meaning of the words ⟦ಕ್ರತು⟧ and ⟦ದಕ್ಷ⟧. — p. 77
+
+Discussion of the meaning of the word ⟦ಸ್ವರಾಟ್⟧. — p. 81
+
+**46 — The forty-sixth sūkta, beginning ⟦ಯುಧ್ಮಸ್ಯ ತೇ ವೃಷಭಸ್ಯ⟧** — p. 82
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 82
+
+**47 — The forty-seventh sūkta, beginning ⟦ಮರುತ್ವಾಂ ಇಂದ್ರ ವೃಷಭಃ⟧** — p. 92
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 92
+
+Explanation of the word ⟦ಋತು⟧. — p. 97
+
+The subject of Śambara. — p. 100
+
+**48 — The forty-eighth sūkta, beginning ⟦ಸದ್ಯೋ ಹ ಜಾತಃ⟧** — p. 102
+
+The application (viniyoga), etc. — p. 102
+
+The origin and distinctive character of Indra. — p. 106
+
+Indra is able to assume any form he wishes. — p. 111
+
+How Indra drank Soma by force in the sacrificial house of Tvaṣṭṛ, etc. — p. 111
+
+**49 — The forty-ninth sūkta, beginning ⟦ಶಂಸಾ ಮಹಮಿಂದ್ರಂ⟧** — p. 114
+
+The application (viniyoga), etc. — p. 114
+
+**50 — The fiftieth sūkta, beginning ⟦ಇಂದ್ರಃ ಸ್ವಾಹಾ ಪಿಬತು⟧** — p. 124
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 124
+
+**51 — The fifty-first sūkta, beginning ⟦ಚರ್ಷಣೀಧೃತಂ⟧** — p. 133
+
+The application (viniyoga), etc. — p. 133
+
+Discussion of the meaning of the word ⟦ಶತಕ್ರತು⟧. — p. 138
+
+How Indra drank Soma at the sacrifice of Śaryāti, and the subject of the royal seer Śaryāti. — p. 147
+
+**52 — The fifty-second sūkta, beginning ⟦ಧಾನಾವಂತಂ,⟧** — p. 155
+
+The application (viniyoga), etc. — p. 155
+
+Explanation of the words ⟦ಧಾನಾವಂತಂ⟧, ⟦ಕರಂಭಿಣಂ⟧, etc. — p. 157
+
+The subject of the Ṛbhus. — p. 165
+
+The subject of the deity Pūṣan (the printed word reads ⟦ದೇದತೆಯ⟧). — p. 167
+
+Explanation of the three kinds of mantras: pratyakṣakṛta, parokṣakṛta and ādhyātmikī. — p. 169
+
+**53 — The fifty-third sūkta, beginning ⟦ಇಂದ್ರಾಪರ್ವತಾ⟧** — p. 171
+
+The application (viniyoga), etc. — p. 171
+
+The subject of the deities Indra and Parvata. — p. 173
+
+The subject of the king Sudāsa. — p. 186
+
+Discussion of the origin of the Marut deities. — p. 188
+
+How Viśvāmitra praised the rivers Vipāś and Śutudri to stop their flow so that he could cross them. — p. 194
+
+Summary of the 33rd sūkta of Ṛgveda Saṃhitā 3. — p. 195
+
+Discussion of the meaning of the word ⟦ಕುಶಿಕ⟧; the subject of the king named Kuśika, etc. — p. 199
+
+The relation between king Bharata and the seer Viśvāmitra. — p. 204
+
+The people called Kīkaṭa. — p. 208
+
+Explanation of the word ⟦ನೈಚಾಶಾಖಂ⟧, etc. — p. 209
+
+How Śakti, son of Vasiṣṭha, stopped the speech of Viśvāmitra, and the subject of the woman Sasarparī. — p. 212
+
+The subject of the five peoples (pañcajana). — p. 215
+
+The subject of the seer Jamadagni. — p. 218
+
+How Viśvāmitra cursed and abused the seer Vasiṣṭha. — p. 227
+
+How people bound Viśvāmitra with ropes and carried him off towards Vasiṣṭha. — p. 230
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಇಮಂ ಮಹೇ⟧** — p. 233
+
+The application (viniyoga) of the sūkta, etc. — p. 233
+
+How the god Savitṛ came to be called Hiraṇyapāṇi. — p. 253
+
+Explanation of the words ⟦ಅರ್ಯಮಾ⟧, ⟦ಅದಿತಿ⟧, etc. — p. 266
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಉಷಸಃ ಪೂರ್ವಾ⟧** — p. 274
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 274
+
+Explanation of the words ⟦ಅಕ್ಷರ⟧ and ⟦ವ್ರತ⟧, etc. — p. 276
+
+Discussion of the meaning of the word ⟦ಅಸುರ⟧. — p. 277
+
+The subject of the Pitṛs. — p. 280
+
+Explanation of the word ⟦ದ್ವಿಮಾತಾ⟧, etc. — p. 289
+
+Explanation of the words ⟦ರೇತಃ⟧, ⟦ಕ್ಷಪಾ⟧, etc. — p. 310
+
+Explanation of the meaning of the word ⟦ಷೋಳ್ಹಾ⟧. — p. 312
+
+The etymology given by Yāska for the Ṛk ⟦ದೇವಸ್ತ್ವಷ್ಟಾ⟧, and the explanation of its meaning. — p. 314
+
+### The Fourth Adhyāya of the Third Aṣṭaka.
+
+**56 — The fifty-sixth sūkta, beginning ⟦ನ ತಾ ಮಿನಂತಿ⟧** — p. 321
+
+Introduction to the sūkta, the application (viniyoga), etc. — p. 321
+
+Explanation of the word ⟦ಮಾಯಾ⟧, etc. — p. 324
+
+Description of the Sun as time, as the seasons, as the year, etc. — p. 330
+
+Description of the Earth, etc. — p. 337
+
+Explanation of the word ⟦ಪಾಜಃ⟧. — p. 341
+
+The seasons are the limbs of the Sun. — p. 344
+
+Which varṇas should perform sacrifice in which seasons. — p. 347
+
+Description of the nature of the year, etc. — p. 351
+
+The deities love what is hidden (parokṣa). — p. 357
+
+Etymology of the word ⟦ಕವಿ⟧, etc. — p. 358
+
+Description of the word ⟦ತ್ರಿಷಧಸ್ಥಾ⟧ (the printed word reads ⟦ಪರ್ಣನೆ⟧). — p. 359
+
+The meaning of the word ⟦ತ್ರಿಮಾತಾ⟧. — p. 360
+
+Explanation of the meaning of the word ⟦ಧಿಷಣೇ⟧. — p. 364
+
+The various meanings of the word ⟦ಆಪಃ⟧, etc. — p. 367
+
+The words ⟦ಉರ್ವೀ⟧ and ⟦ರೋದಸೀ⟧. — p. 369
+
+The subdivisions within the three worlds. — p. 374
+
+The various meanings of the word ⟦ಅಸುರ⟧. — p. 376
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಪ್ರ ಮೇ ವಿವಿಕ್ವಾನ್⟧** — p. 379
+
+The application (viniyoga) of the sūkta, etc. — p. 379
+
+Explanation of the word ⟦ಧಾಸೇಃ⟧. — p. 381
+
+Explanation of the meaning of the word ⟦ಮನೀಷಾಂ⟧. — p. 382
+
+The subject of the eight Vasus. — p. 386
+
+The distinctive character of the arms of the Aśvin deities. — p. 391
+
+Derivation, explanation of the meaning, etc. of the word ⟦ಜಾಮಯಃ⟧. — p. 394
+
+Derivation of the form of the word ⟦ಧೇನು⟧, etc. — p. 396
+
+Explanation of ⟦ಅಪಾಂ ಗರ್ಭ⟧, ⟦ಋತಸ್ಯ ಗರ್ಭ⟧, etc. — p. 398
+
+The various meanings and usages of the word ⟦ಗ್ರಾವ⟧. — p. 401
+
+Explanation of the meaning of the word ⟦ಮಧುಮತೀ⟧. — p. 405
+
+Etymology of the word ⟦ಪರ್ವತ⟧, etc. — p. 409
+
+**58 — The fifty-eighth sūkta, beginning ⟦ಧೇನುಃ ಪ್ರತ್ನಸ್ಯ⟧** — p. 413
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 413
+
+The relation between Uṣas and the sacrificial fire, etc. — p. 414
+
+Explanation of the words ⟦ಋತೇನ⟧, ⟦ಮೇಧಾಃ⟧ and others. — p. 417
+
+Explanation of the word ⟦ಶ್ಲೋಕ⟧, examples, etc. — p. 421
+
+Description of the paths called Devayāna and Pitṛyāṇa. — p. 427
+
+Explanation of the words ⟦ಓಕಃ⟧, ⟦ಜಹ್ನಾವ್ಯಾಂ⟧, etc. — p. 432
+
+The words ⟦ವರ್ಪಃ⟧ and ⟦ನಿಷ್ಕೃತಂ⟧. — p. 439
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಮಿತ್ರೋ ಜನಾನ್ ಯಾತಯತಿ⟧** — p. 440
+
+The application (viniyoga) of the sūkta, etc. — p. 440
+
+The etymology of the Ṛk ⟦ಮಿತ್ರೋಜನಾನ್⟧. — p. 442
+
+The subject of the eight oblations (havis) called Devasuva. — p. 446
+
+(As in the Śatapatha Brāhmaṇa.) — p. 446
+
+As in the Taittirīya Saṃhitā (the printed word reads ⟦ಸಂಹಿತೆಯತೆಯಲ್ಲಿರುವಂತೆ⟧). — p. 449
+
+Discussion of the nature of Iḷā. — p. 452
+
+The origin of Iḷā and her earthly nature. — p. 453
+
+The sacrificial nature of Iḷā. — p. 455
+
+The worldly forms of power of Iḷā. — p. 455
+
+The spiritual nature of Iḷā. — p. 457
+
+The milk of the cow Iḷā. — p. 457
+
+The forms of power, etc., of the god Mitra. — p. 463
+
+The special application (viniyoga) of the Ṛk ⟦ಮಹಾಂ ಆದಿತ್ಯಃ⟧. — p. 466
+
+Explanation of the meaning of the word ⟦ಸುಶೇವ⟧. — p. 467
+
+Special explanation of the Ṛk ⟦ಮಿತ್ರಸ್ಯ ಚರ್ಷಣೀಧೃತಃ⟧. — p. 469
+
+Explanation of the meaning of the word ⟦ಚರ್ಷಣೀಧೃತ⟧, etc. — p. 469
+
+The special application (viniyoga) of the Ṛk ⟦ಅಭಿ ಯೋ ಮಹಿನಾ⟧. — p. 470
+
+Special explanation of the words ⟦ಪಂಚ ಜನಾಃ⟧. — p. 472
+
+Explanation of the word ⟦ವೃಕ್ತಬರ್ಹಿಷೇ⟧. — p. 476
+
+**60 — The sixtieth sūkta, beginning ⟦ಇಹೇಹ ವೋ ಮನಸಾ⟧** — p. 477
+
+The subject of the Ṛbhus, and how they attained divinity. — p. 477
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 483
+
+Explanation of the Pṛṣṭha and Abhiplava ṣaḍahas, etc. — p. 485
+
+Explanation of the artistic skill of the Ṛbhus, etc. — p. 492
+
+How the Ṛbhus made one cup (camasa) into four; explanation of the hidden meaning of this, etc. — p. 493
+
+How the Ṛbhus gained the friendship of Indra. — p. 497
+
+The special application (viniyoga) of the Ṛk ⟦ಇಂದ್ರ ಋಭುಭಿಃ⟧. — p. 502
+
+The relation between the Ṛbhus and Indra. — p. 506
+
+**61 — The sixty-first sūkta, beginning ⟦ಉಷೋ ವಾಜೇನ⟧** — p. 508
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 508
+
+Explanation of the meaning of the word ⟦ಪುರಂಧಿ⟧, etc. — p. 510
+
+The word ⟦ಚಂದ್ರರಥಾಃ⟧. — p. 513
+
+The beginninglessness of Uṣas and her repeated appearance. — p. 515
+
+The various meanings of the word ⟦ಸ್ವಃ⟧. — p. 517
+
+**62 — The sixty-second sūkta, beginning ⟦ಇಮಾ ಉ ನಾಂ⟧** — p. 525
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 525
+
+Explanation of the word ⟦ಭೃಮಯಃ⟧. — p. 528
+
+The various meanings and usages of the word ⟦ಹೋತ್ರಾ⟧. — p. 532
+
+The close relation between Bṛhaspati and the Viśvedevas. — p. 538
+
+Explanation of the meaning of the word ⟦ಶುಚಿ⟧, etc. — p. 540
+
+The universal form that is the vehicle of Bṛhaspati. — p. 543
+
+Derivation of the form of the word ⟦ಪೂಷನ್⟧, etc. — p. 545
+
+The subject of the deity Pūṣan. — p. 547
+
+The journey of the Sun or Savitṛ through the universe. — p. 552
+
+### Explanation of the Gāyatrī mantra.
+
+Introduction to the great Gāyatrī mantra. — p. 553
+
+The special application (viniyoga) of the Gāyatrī mantra. — p. 556
+
+Sāyaṇa’s explanation of the purport of the Ṛk ⟦ತತ್ಸವಿತುಃ⟧. — p. 557
+
+Because the deity Savitṛ teaches the highest truth, Gāyatrī is what the word Sāvitrī denotes. — p. 557
+
+The nature of Savitṛ as teaching the one truth. — p. 558
+
+Description of the divine nature of Savitṛ, the ruler of the universe, with the derivation of the word ⟦ಸವಿತೃ⟧. — p. 560
+
+Varuṇa, the overseer of the Ṛta, is also no other than a special manifestation of Savitṛ. — p. 562
+
+The epithets that show the common nature of Savitṛ and Varuṇa. — p. 564
+
+The golden Puruṣa within the Sun, who is of the nature of Savitṛ. — p. 565
+
+The supreme light of the Supreme Puruṣa is the Bhargas of Savitṛ (objection and answer). — p. 567
+
+Meditation in the form of reciting the Gāyatrī is the chief means of knowing the Bhargas, which is the supreme light. — p. 568
+
+Three points showing the pre-eminence of Gāyatrī. — p. 569
+
+(1) The attempt of the Śyena bird in the episode of the fetching of Soma. — p. 569
+
+(2) Gāyatrī herself, in the form of a bird, is the Śyena. — p. 572
+
+(3) The incidental story of Kadrū and Suparṇī; the sons of Suparṇī are the metres. — p. 572
+
+(4) The attempt of the metres to fetch the Soma, and their defeat. — p. 574
+
+(5) The victory of Gāyatrī. — p. 575
+
+(6) The pre-eminence of Gāyatrī at the times of the pressings (savana). — p. 576
+
+(7) The section on the division of the metres by syllables. — p. 577
+
+(8) The identity of Agni, Gāyatrī and Śyena, and their places at the times of the pressings. — p. 578
+
+(9) Soma is the radiance of the Sun, and Gāyatrī is the chief means of knowing this. — p. 581
+
+(10) The Gandharva who guarded the Soma, the radiance of the Sun, is Hiraṇyagarbha. — p. 583
+
+How can Gāyatrī, the chief of the metres in respect of the distinctive rite, be a means to the knowledge of Brahman? Objection and answer. — p. 589
+
+Since the sacrifice, which consists of rites, is itself of the nature of Brahman, there is no room for the above objection. — p. 590
+
+Discussion of whether Gāyatrī is merely a means to the knowledge of Brahman or is itself the object, of the nature of knowledge. — p. 593
+
+The spiritual characteristic of the metre, and the pre-eminence of Gāyatrī in the search for knowledge. — p. 596
+
+How can a metre with a fixed group of syllables be of the nature of Brahman, which pervades the universe? — p. 599
+
+The two ways of worshipping Gāyatrī: identity with the outer world of forms. — p. 600
+
+Description of identity with the inner spiritual principle. — p. 601
+
+The three feet and the fourth (turīya) foot of Gāyatrī; the purport of the mantra ⟦ಪಾದೋಽಸ್ಯ ವಿಶ್ವಾಭೂತಾನಿ⟧. — p. 602
+
+The all-pervading nature of the Supreme Puruṣa and his transcending the universe. — p. 604
+
+The common nature of the outer space and the space of the heart. — p. 605
+
+Gāyatrī in the form of speech, and space as the source of the usage of names and forms. — p. 607
+
+The luminous nature of the Supreme Reality. — p. 608
+
+The embodied forms of Brahman, whose nature is the supreme light (the divisions of the vyāhṛtis beginning with ⟦ಭೂರಾದಿ⟧). — p. 610
+
+The vyāhṛtis, which are the forms of the world beginning with the earth, are the chief means of worshipping Brahman, their source. — p. 612
+
+The direct realisation of this light, known as the Bhargas of Savitṛ, is possible only through meditation. — p. 614
+
+The nature of the Praṇava, which is a means of meditation and consists of the vyāhṛtis. — p. 615
+
+Praṇava and Gāyatrī are both forms of Brahman; the fruit of worshipping Brahman in the form of the vyāhṛtis ⟦ಭೂಃ⟧, ⟦ಭುವಃ⟧, ⟦ಸುವಃ⟧. — p. 619
+
+Gāyatrī and Praṇava, which praise the divine song of Brahman in the form of the Sun, are themselves of the nature of song. — p. 622
+
+In praise of Gāyatrī. — p. 623
+
+The greatness of Gāyatrī. — p. 624
+
+Word-by-word description of the great Gāyatrī mantra: the word ⟦ತತ್⟧. — p. 627
+
+The word ⟦ಸವಿತುಃ⟧. — p. 628
+
+The words ⟦ವರೇಣ್ಯಂ⟧ and ⟦ಭರ್ಗಃ⟧. — p. 630
+
+The word ⟦ದೇವಸ್ಯ⟧. — p. 632
+
+⟦ಧೀಮಹಿ⟧, ⟦ಧಿಯಃ⟧. — p. 633
+
+⟦ಯಃ ನಃ⟧. — p. 634
+
+⟦ಪ್ರಚೋದಯಾತ್⟧. — p. 635
+
+The grammatical process of the words of the Gāyatrī mantra. — p. 636
+
+### Here ends the explanation of the Gāyatrī mantra.
+
+Explanation of the meaning of the word ⟦ಸುವೃಕ್ತಿ⟧. — p. 640
+
+The subject of the Havirdhāna. — p. 643
+
+The special application (viniyoga) of the Ṛk ⟦ಆ ನೋ ಮಿತ್ರಾವರುಣಾ⟧. — p. 650
+
+Explanation of the meaning of the word ⟦ಗವ್ಯುತಿ⟧. — p. 651
+
+The special application (viniyoga) of the Ṛk ⟦ಗೃಣಾನಾ ಜಮದಗ್ನಿನಾ⟧. — p. 655
+
+An account of the seer Jamadagni, etc. — p. 655
+
+### Here ends the Third Maṇḍala.
+
+### The Fourth Maṇḍala.
+
+### Sūktas 1–18.
+
+**1 — The first sūkta, beginning ⟦ತ್ವಾಂ ಹ್ಯಗ್ನೇ ಸದಮಿತ್⟧** — p. 659
+
+A brief account of Vāmadeva, the seer of the Maṇḍala. — p. 659
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 666
+
+The characteristics of the metre called ⟦ಅಷ್ಟಿ⟧, etc. — p. 669
+
+How Varuṇa is the brother of Agni. — p. 671
+
+The difference in meaning between the words ⟦ತೋಕ⟧ and ⟦ತುಕ್⟧. — p. 674
+
+Who are the priests called the seven Hotṛs? — p. 689
+
+Explanation of the twenty-one kinds of metres. — p. 695
+
+**2 — The second sūkta, beginning ⟦ಯೋ ಮರ್ತ್ಯೇಷ್ವಮೃತಃ⟧** — p. 701
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 701
+
+Explanation by the English scholar Wilson of the Ṛk ⟦ಆ ಯೂಥೇವ⟧. — p. 728
+
+**3 — The third sūkta, beginning ⟦ಆ ವೋ ರಾಜಾನಂ⟧** — p. 732
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 732
+
+The reason why Agni came to be called Aṅgiras, etc. — p. 752
+
+The legend called Prajāpatidughitṛdhyānopākhyāna (as in the Aitareya Brāhmaṇa). — p. 754
+
+**4 — The fourth sūkta, beginning ⟦ಕೃಣುಷ್ವ ಪಾಜಃ⟧** — p. 759
+
+The subject of the deity Rakṣohā Agni. — p. 759
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 762
+
+The etymology given by Yāska for this Ṛk. — p. 764
+
+The special application (viniyoga) of the Ṛk ⟦ಅರ್ಚಾಮಿ ತೇ⟧. — p. 775
+
+How Agni removed the blindness of the seer Dīrghatamas, son of the woman Mamatā. — p. 782
+
+The peculiarity of the words ⟦ಆಯಾ⟧ and ⟦ತ್ಮನಾ⟧. — p. 785
+
+### Here ends the Fourth Adhyāya of the Third Aṣṭaka.
+
+### The Fifth Adhyāya of the Third Aṣṭaka.
+
+**5 — The fifth sūkta, beginning ⟦ವೈಶ್ವಾನರಾಯ ಮೀಳ್ಹುಷೇ⟧** — p. 787
+
+Examination of the subject of Vaiśvānara Agni (according to Yāska’s Nirukta). — p. 787
+
+Who is Vaiśvānara Agni? Is he a deity of the middle region? — p. 788
+
+The view of the earlier ritualists that Vaiśvānara is the Sun (objections and answers on this). — p. 789
+
+The view of Śākapūṇi that Vaiśvānara is the earthly fire and not the Sun (objections and answers on this). — p. 791
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 805
+
+**6 — The sixth sūkta, beginning ⟦ಊರ್ಧ್ವ ಊ ಷು ಣಃ⟧** — p. 825
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 825
+
+**7 — The seventh sūkta, beginning ⟦ಅಯಮಿಹ ಪ್ರಥಮಃ⟧** — p. 840
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 840
+
+The account of the seer called Apnavāna (the printed page number 242 is probably a misprint). — p. 242
+
+The special application (viniyoga) of the Ṛk ⟦ಸಸಸ್ಯ ಯದ್ವಿಯುತಾ⟧. — p. 849
+
+**8 — The eighth sūkta, beginning ⟦ದೂತಂ ವೋ ವಿಶ್ವವೇದಸಂ⟧** — p. 855
+
+The application (viniyoga) of the sūkta, etc. — p. 855
+
+**9 — The ninth sūkta, beginning ⟦ಅಗ್ನೇ ಮೃಳ⟧** — p. 864
+
+The application (viniyoga) of the sūkta, etc. — p. 864
+
+**10 — The tenth sūkta, beginning ⟦ಅಗ್ನೇ ತಮದ್ಯ⟧** — p. 873
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 873
+
+The special application (viniyoga) of the sūkta ⟦ಅದಾ ಹ್ಯಗ್ನೇ⟧. — p. 876
+
+**11 — The eleventh sūkta, beginning ⟦ಭದ್ರಂ ತೇ ಅಗ್ನೇ⟧** — p. 882
+
+The application (viniyoga) of the sūkta, etc. — p. 882
+
+**12 — The twelfth sūkta, beginning ⟦ಯಸ್ತ್ವಾಮಗ್ನೇ⟧** — p. 892
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 892
+
+**13 — The thirteenth sūkta, beginning ⟦ಪ್ರತ್ಯಗ್ನಿರುಷಸಾ ತುಗ್ರಂ⟧** — p. 900
+
+The application (viniyoga), etc. — p. 900
+
+**14 — The fourteenth sūkta, beginning ⟦ಪ್ರತ್ಯಗ್ನಿರುಷಸೋ ಜಾತವೇದಾಃ⟧** — p. 907
+
+The application (viniyoga), explanation of the meaning, etc. — p. 907
+
+**15 — The fifteenth sūkta, beginning ⟦ಅಗ್ನಿರ್ಹೋತಾ ನೋ⟧** — p. 913
+
+Explanation of the rite called paryagnikaraṇa (as in the Aitareya Brāhmaṇa). — p. 913
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 917
+
+The account of the king Sṛñjaya. — p. 921
+
+The account of Somaka, son of the king Sahadeva. — p. 924
+
+**16 — The sixteenth sūkta, beginning ⟦ಆ ಸತ್ಯೋ ಯಾತು⟧** — p. 928
+
+The application (viniyoga) of the sūkta, etc. — p. 928
+
+Explanation of the meaning of the word ⟦ಋಜೀಷ⟧, etc. — p. 930
+
+The subject of Kutsa, and the friendship between Kutsa and Indra. — p. 942
+
+**17 — The seventeenth sūkta, beginning ⟦ತ್ವಂ ಮಹಾಂ ಇಂದ್ರ⟧** — p. 957
+
+The application (viniyoga) of the sūkta, etc. — p. 957
+
+The special application (viniyoga) of the Ṛk ⟦ಸತ್ರಾಹಣಂ⟧. — p. 967
+
+The help Indra gave to the seer Etaśa when he fought with the son of the king Svaśva, etc. — p. 975
+
+The special application (viniyoga) of the Ṛk ⟦ಏವಾ ನ ಇಂದ್ರಃ⟧. — p. 983
+
+The explanation of this Ṛk in the Aitareya Brāhmaṇa. — p. 983
+
+**18 — The eighteenth sūkta, beginning ⟦ಅಯಂ ಪಂಥಾ⟧** — p. 986
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 986
+
+The account of the birth of the seer Vāmadeva, etc. — p. 989
+
+The dialogue of Vāmadeva in the womb, Indra and Aditi on this matter. — p. 990
+
+How the seer Vāmadeva, in extreme poverty, for lack of food cooked dog’s flesh for food, and Indra’s help, etc. — p. 1006
+
+### Here ends the Fifth Adhyāya.
+
+### Here ends the table of contents.
+
+---
+
 ### Printed p. 1
 Om. Śrī 1. Homage to the great Lord of the Gaṇas.
 
@@ -94,6 +706,7 @@ Viśvāmitra means that this seer is a friend to all, or that all are his friend
 The Rāmāyaṇa, the Bhārata and other Purāṇas say that there was enmity and jealousy between Viśvāmitra and the seer Vasiṣṭha. Support for this is found in some places in the Ṛgveda too; it will be set out on those occasions. In the story of Śunaśśepha the part of the seer Viśvāmitra is very important. This story, told at length in the Aitareya Brāhmaṇa, we have explained fully in the third part of the Ṛ. Saṃ. Besides, descriptions concerning Viśvāmitra occur in Vedic works such as the Aitareya Āraṇyaka, Aitareya Brāhmaṇa, Taittirīya Saṃhitā, Kāṭhaka Saṃhitā, Maitrāyaṇīya Saṃhitā, Kauṣītaki Brāhmaṇa, Pañcaviṃśa Brāhmaṇa and Jaiminīya Upaniṣad Brāhmaṇa.
 
 ### Printed p. 3
+
 ## Sūkta 40 (Maṇḍala 3)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
@@ -2293,7 +2906,7 @@ May your mighty horses, Indra, harnessed (in your car), and alike exhilarated (b
 
 ##### विशेषविषयगळु (Special Topics)
 
-Mūrāḥ: for the word mūra the meaning "foolish" (mūḍha), i.e. ignorant, is generally well known; mūra is popularly an ignorant person and amūra a knowing one. In the present Ṛk, however, Sāyaṇa explains the word as a destroying power. The scholar Monier Wiliam, explaining this word, cites this very Ṛk and in his dictionary gives the meaning "Rushing, impetuous"; he also records Sāyaṇa's opinion "destroyer" (māraka). Besides, it also means "firm, secure, well established". The word is also used in the sense of "root, base" (A. Ve. 1-28-3).**NOTE**
+Mūrāḥ: for the word mūra the meaning "foolish" (mūḍha), i.e. ignorant, is generally well known; mūra is popularly an ignorant person and amūra a knowing one. In the present Ṛk, however, Sāyaṇa explains the word as a destroying power. The scholar Monier Wiliam, explaining this word, cites this very Ṛk and in his dictionary gives the meaning "Rushing, impetuous"; he also records Sāyaṇa's opinion "destroyer" (māraka). Besides, it also means "firm, secure, well established". The word is also used in the sense of "root, base" (Ath. Saṃ. 1-28-3).**NOTE**
 
 Ātāḥ: since it is the means by which birds and others move here and there, ātā is a synonym for the side of a direction. In many places it also means the door of a shutter.
 
@@ -10556,11 +11169,11 @@ Let not the gods, Agni, now do us harm, nor the ancient progenitors, who have co
 ### Printed p. 281
 (10-14-2, 7, 15). He is connected with the third step of Viṣṇu (10-15-3; compare 1-154-5). Two sūktas have the Pitṛs as deity (10-15; 10-54).
 
-Among the Pitṛs there are the groups of the Navagvas, Virūpas, Aṅgirases, Atharvans, Bhṛgus and Vasiṣṭhas (10-14-4 to 6; 10-15-8). The last four of these are names. They are also the names of the seers of the Atharvaveda and of the second and seventh maṇḍalas of the Ṛgveda. Among them the Aṅgirases have a special relation to Yama (10-14-3, 5). The Pitṛs are also divided into avarāḥ (lower rank), parāḥ (higher rank) and madhyamāḥ (middle rank). Although they are not all known to their descendants, Agni knows all of them (10-15-1, 2, 13). The favour of the Pitṛs is prayed for together with the Dawns, rivers, mountains, heaven and earth, Pūṣan and the Ṛbhus (6-52-4; 6-75-10; 7-35-12; 1-06-3). There is a prayer that they grant wealth, offspring and long life to their descendants who seek their gracious glance (10-14-6) (10-15-7, 11; A. Ve. 18-3-14; 18-4-62) **NOTE**. The Vasiṣṭhas are prayed to help their descendants (7-33-1; compare 10-15-8); Turuṣva, Yadu and Ugradeva are also praised individually (1-36.18).
+Among the Pitṛs there are the groups of the Navagvas, Virūpas, Aṅgirases, Atharvans, Bhṛgus and Vasiṣṭhas (10-14-4 to 6; 10-15-8). The last four of these are names. They are also the names of the seers of the Atharvaveda and of the second and seventh maṇḍalas of the Ṛgveda. Among them the Aṅgirases have a special relation to Yama (10-14-3, 5). The Pitṛs are also divided into avarāḥ (lower rank), parāḥ (higher rank) and madhyamāḥ (middle rank). Although they are not all known to their descendants, Agni knows all of them (10-15-1, 2, 13). The favour of the Pitṛs is prayed for together with the Dawns, rivers, mountains, heaven and earth, Pūṣan and the Ṛbhus (6-52-4; 6-75-10; 7-35-12; 1-06-3). There is a prayer that they grant wealth, offspring and long life to their descendants who seek their gracious glance (10-14-6) (10-15-7, 11; Ath. Saṃ. 18-3-14; 18-4-62) **NOTE**. The Vasiṣṭhas are prayed to help their descendants (7-33-1; compare 10-15-8); Turuṣva, Yadu and Ugradeva are also praised individually (1-36.18).
 
-The Pitṛs are immortal (A. Ve. 6-41-3); they are also called gods (10-56-4). In the Aṅgirases and some groups, priesthood is joined to divinity. Some acts of creation are also ascribed to certain Pitṛs: it was they who made the sky adorned with stars; light by day and darkness by night came from them (18-68-11); they found the hidden light and brought about the dawn (7-26-4; compare 10-107-1); and together with Soma they spread out heaven and earth (8.48-13). Just as there is a difference between the Agni that carries the oblation to the gods (havyavāha) and the Agni that burns the corpse (kravyād) (10-16-9), so there is a difference between the path of the gods and the path of the ancestors (10-2-7; compare 10-18-1; 10-88-15). In the same way a distinction between the world of heaven and the world of the Pitṛs is stated; the door of the world of the gods is said to lie in the north-east (Śa. Brā. 6-6-2-9) and the door of the world of the Pitṛs in the south-east (Śa. Brā. 13-8-1-5). The Pitṛs and men are different classes, and their creation is also separate (Tai. Brā. 2-3-8-2). The Pitṛs dwell on earth, in the atmosphere and in heaven (A. Ve. 18-2-49; compare Ṛ. Saṃ. 10-15-2).
+The Pitṛs are immortal (Ath. Saṃ. 6-41-3); they are also called gods (10-56-4). In the Aṅgirases and some groups, priesthood is joined to divinity. Some acts of creation are also ascribed to certain Pitṛs: it was they who made the sky adorned with stars; light by day and darkness by night came from them (18-68-11); they found the hidden light and brought about the dawn (7-26-4; compare 10-107-1); and together with Soma they spread out heaven and earth (8.48-13). Just as there is a difference between the Agni that carries the oblation to the gods (havyavāha) and the Agni that burns the corpse (kravyād) (10-16-9), so there is a difference between the path of the gods and the path of the ancestors (10-2-7; compare 10-18-1; 10-88-15). In the same way a distinction between the world of heaven and the world of the Pitṛs is stated; the door of the world of the gods is said to lie in the north-east (Śa. Brā. 6-6-2-9) and the door of the world of the Pitṛs in the south-east (Śa. Brā. 13-8-1-5). The Pitṛs and men are different classes, and their creation is also separate (Tai. Brā. 2-3-8-2). The Pitṛs dwell on earth, in the atmosphere and in heaven (Ath. Saṃ. 18-2-49; compare Ṛ. Saṃ. 10-15-2).
 
-The ancient Pitṛs once offered a Soma oblation (10-15-8). They pass their time happily with Yama (10-14-1; compare 10-135-1 and A. Ve. 18-4-10) and feast with the gods (7-76-4). Living like the gods, they sometimes receive the worship proper to the gods, and Indra and
+The ancient Pitṛs once offered a Soma oblation (10-15-8). They pass their time happily with Yama (10-14-1; compare 10-135-1 and Ath. Saṃ. 18-4-10) and feast with the gods (7-76-4). Living like the gods, they sometimes receive the worship proper to the gods, and Indra and
 
 ### Printed p. 282
 the worship proper to the gods. They come in the chariot of Indra and the gods (10-15-10). They too have a longing for the Soma juice (10-15-5, 6); seated facing south on the darbha seat, they drink the pressed drink (10-15-5, 6). They are eager to drink the Soma juice prepared for them; they are invited to come with Yama, his father Vivasvat and Agni, and with them to accept what has been offered (10-15-8 to 11; 10-14-4, 5). They come in thousands and sit down in order on the darbha seat (10-15-10, 11). When the Pitṛs come to the sacrificial hall, certain piśācas also mingle with them in the guise of their friends (Ath. Saṃ. 18-2-28) **NOTE**.
@@ -16175,7 +16788,7 @@ O Ṛbhus, when you approached Savitṛ, who is easily visible to all and cannot
 From the above example the relation of the Āditya (the sun) to the creation of the world is shown, and the part of the Ṛbhus in it is indicated. There are many grounds for saying that what is described as असुरस्य भक्षणं । एकं संतं (*asurasya bhakṣaṇaṃ | ekaṃ saṃtaṃ*) (the vessel)
 
 ### Printed p. 494
-is nothing other than the orb of the sun. Before dividing as creation, these four principles, the sun, the moon, heaven (dyauḥ) and earth, were joined together as one original principle. As this unity is before creation, so it is also at the time of dissolution. In this context the description of two forms of truth should be seen. First, Savitṛ and his unconcealable camasa; or the camasa of the unconcealable Savitṛ. (चमस .... .... यस्मिन् यशो निहितं विश्वरूपं (*camasa .... .... yasmin yaśo nihitaṃ viśvarūpaṃ*) A. Ve. 10-8-9)**NOTE**. Second, the door of entry to truth, covered by the golden vessel (हिरण्ययेन पात्रेण सत्यस्यापिहितं मुखं (*hiraṇyayena pātreṇa satyasyāpihitaṃ mukhaṃ*) Īśa U. 15)**NOTE**. This golden vessel of the Āditya, known as the camasa, is itself the model for the sacrificial ladle, the camasa. Here one must understand what the original single principle is and what the nature of the four parts is.
+is nothing other than the orb of the sun. Before dividing as creation, these four principles, the sun, the moon, heaven (dyauḥ) and earth, were joined together as one original principle. As this unity is before creation, so it is also at the time of dissolution. In this context the description of two forms of truth should be seen. First, Savitṛ and his unconcealable camasa; or the camasa of the unconcealable Savitṛ. (चमस .... .... यस्मिन् यशो निहितं विश्वरूपं (*camasa .... .... yasmin yaśo nihitaṃ viśvarūpaṃ*) Ath. Saṃ. 10-8-9)**NOTE**. Second, the door of entry to truth, covered by the golden vessel (हिरण्ययेन पात्रेण सत्यस्यापिहितं मुखं (*hiraṇyayena pātreṇa satyasyāpihitaṃ mukhaṃ*) Īśa U. 15)**NOTE**. This golden vessel of the Āditya, known as the camasa, is itself the model for the sacrificial ladle, the camasa. Here one must understand what the original single principle is and what the nature of the four parts is.
 
 The single-natured camasa of Tvaṣṭṛ is the Āditya; through this Āditya he keeps watching over and creating all the worlds that rest on Tvaṣṭṛ. That the Ṛbhus divided this one solar principle into four parts means this: dividing day and night, as he goes from east to west, east and west are two stations of the Āditya; and in the two divisions of the year, south and north (dakṣiṇāyana, uttarāyaṇa) are two stations. Thus the four stations of the sun are east, west, south and north. This is what the Pañcaviṃśabrāhmaṇa describes as चतस्रो दिशः (*catasro diśaḥ*) (15-3-25). It was said that the thunderbolt that, according to त्वष्टा यद्वज्रं सुकृते हिरण्मयं (*tvaṣṭā yadvajraṃ sukṛte hiraṇmayaṃ*) (Ṛ. Saṃ. 1.85-9), Tvaṣṭṛ gave to Indra is itself this vessel-form. It can be said, because it is stated that this same thunderbolt became four parts:
 
@@ -16877,7 +17490,7 @@ Ushas, who spread over all the regions, you abide on high, the ensign of the imm
 ##### विशेषविषयगळु (Special Topics)
 
 The idea suggested by words such as *navyasi*, *cakram iva ā vavṛtsva* is explained in the Taittirīya Saṃhitā. There it is described that the thirty forms of Ushas revolve in a circle, that those thirty forms propound one and the same principle, and that there is an inseparable relation between the path of Ṛta and the revolving of Ushas. Although she appears anew again and again, her beginninglessness is described by sentences such as "ever and again being born, ancient". The Taittirīya Brāhmaṇa too says this:
-इमा एव ता उषसो याः प्रथमा व्यौच्छन् । ता देव्यः कुर्वते पंचरूपा । शश्वतीर्नावपृज्यंति । न गमंत्यंतं ॥ (*imā eva tā uṣaso yāḥ prathamā vyaucchan | tā devyaḥ kurvate paṃcarūpā | śaśvatīrnāvapṛjyaṃti | na gamaṃtyaṃtaṃ ‖*) (Tā. Brā. 2-5-6-5)
+इमा एव ता उषसो याः प्रथमा व्यौच्छन् । ता देव्यः कुर्वते पंचरूपा । शश्वतीर्नावपृज्यंति । न गमंत्यंतं ॥ (*imā eva tā uṣaso yāḥ prathamā vyaucchan | tā devyaḥ kurvate paṃcarūpā | śaśvatīrnāvapṛjyaṃti | na gamaṃtyaṃtaṃ ‖*) (Pa. Brā. 2-5-6-5)
 **NOTE**
 
 ### Printed p. 516
@@ -18135,7 +18748,7 @@ The root सू (*sū*), from which the word सवितृ (*savitṛ*) comes,
 
 In the Ṛk (Ṛ. Saṃ. 1-110-3) quoted above, the deed of the Ṛbhus, who by Savitṛ's favour made the single cup (camasa) into four, must be taken as relating to the first creation of the world. Turning a state that is immortal and endless into a mortal form, and so making it finite, is the work of creation. This work of making things limited (bounded) belongs to the deity Savitṛ (or Sūra), the controller of the order of the seasons.
 
-In all the passages यः पार्थिवानि विममे स एतशो रजांसि देवः सविता महित्वना । (*yaḥ pārthivāni vimame sa etaśo rajāṃsi devaḥ savitā mahitvanā |*) (Ṛ. Saṃ. 5-81-3) and मानेनेव तस्थिना अंतरिक्षे वि यो ममे पृथिवीं सूरेयण । (*māneneva tasthinā aṃtarikṣe vi yo mame pṛthivīṃ sūreyaṇa |*) (Ṛ. Saṃ. 5-85-5), the use of the root मा (*mā*) with the prefix वि (*vi*) indicates the controlling work of Savitṛ who is of the form of the sun, and of the sun who is of the form of Savitṛ. It was Savitṛ's work to bring the three worlds, which were formless, into a formed shape. As in the Ṛk 1-110-3 quoted above, so in the Atharva-saṃhitā too there is the description चमस यस्मिन् यशो निहितं विश्वरूपं (*camasa yasmin yaśo nihitaṃ viśvarūpaṃ*) (A. Ve. 10-8-9)**NOTE**. This description is the very one stated in the Īśāvāsyopaniṣad: हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखं (*hiraṇmayena pātreṇa satyasyāpihitaṃ mukhaṃ*) (Īśa. 15)**NOTE**. The word पूष (*pūṣa*) addressed in this mantra of the Īśāvāsya means Sūra (the sun). The prayer here is: "Be the one who opens the face of the true Brahman of the solar orb, hidden by the golden vessel." The Ṛk-saṃhitā describes that the Ṛbhus made the truth, which was covered, imperceptible and beyond the senses, and which in its oneness was formless, into a formed thing, and produced variety so that it might become perceptible to the world. [That in Ṛ. Saṃ. 1-161-11 the word ऋभु (*ṛbhu*) was explained as the sun's rays and the word अगोह्य (*agohya*) as the sun has been stated earlier, in the special topics of that Ṛk.] The Ṛbhus too, the pupils of Savitṛ who is of the form of the sun (Ai. Brā. 3-30), are the sun's rays. But then everything would be included in the sun alone.
+In all the passages यः पार्थिवानि विममे स एतशो रजांसि देवः सविता महित्वना । (*yaḥ pārthivāni vimame sa etaśo rajāṃsi devaḥ savitā mahitvanā |*) (Ṛ. Saṃ. 5-81-3) and मानेनेव तस्थिना अंतरिक्षे वि यो ममे पृथिवीं सूरेयण । (*māneneva tasthinā aṃtarikṣe vi yo mame pṛthivīṃ sūreyaṇa |*) (Ṛ. Saṃ. 5-85-5), the use of the root मा (*mā*) with the prefix वि (*vi*) indicates the controlling work of Savitṛ who is of the form of the sun, and of the sun who is of the form of Savitṛ. It was Savitṛ's work to bring the three worlds, which were formless, into a formed shape. As in the Ṛk 1-110-3 quoted above, so in the Atharva-saṃhitā too there is the description चमस यस्मिन् यशो निहितं विश्वरूपं (*camasa yasmin yaśo nihitaṃ viśvarūpaṃ*) (Ath. Saṃ. 10-8-9)**NOTE**. This description is the very one stated in the Īśāvāsyopaniṣad: हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखं (*hiraṇmayena pātreṇa satyasyāpihitaṃ mukhaṃ*) (Īśa. 15)**NOTE**. The word पूष (*pūṣa*) addressed in this mantra of the Īśāvāsya means Sūra (the sun). The prayer here is: "Be the one who opens the face of the true Brahman of the solar orb, hidden by the golden vessel." The Ṛk-saṃhitā describes that the Ṛbhus made the truth, which was covered, imperceptible and beyond the senses, and which in its oneness was formless, into a formed thing, and produced variety so that it might become perceptible to the world. [That in Ṛ. Saṃ. 1-161-11 the word ऋभु (*ṛbhu*) was explained as the sun's rays and the word अगोह्य (*agohya*) as the sun has been stated earlier, in the special topics of that Ṛk.] The Ṛbhus too, the pupils of Savitṛ who is of the form of the sun (Ai. Brā. 3-30), are the sun's rays. But then everything would be included in the sun alone.
 
 This is like Savitṛ's lordship described in sentences such as वनानि विभ्यो नकिरस्य तानि व्रता देवस्य सवितुर्मिनंति। (*vanāni vibhyo nakirasya tāni vratā devasya saviturminaṃti|*) (Ṛ. Saṃ. 2-38-7) and यस्येंद्रो वरुणो (*yasyeṃdro varuṇo*) (Ṛ. Saṃ. 2-38-9). The lordship of Indra and others is also described by sentences such as एको विश्वस्यभुवनस्य राजा (*eko viśvasyabhuvanasya rājā*) (Ṛ. Saṃ. 3-46-2). Since such descriptions occur for every deity,
 
@@ -18149,7 +18762,7 @@ In mantras of this kind Savitṛ's chief quality is described. Here activities s
 
 (5) Varuṇa too, the overseer of Ṛta, is nothing but a particular manifestation of Savitṛ's glory.
 
-In passages such as त्रिपंचाशः क्रीळति व्रात एषां देव इव सविता सत्यधर्मा (*tripaṃcāśaḥ krīḷati vrāta eṣāṃ deva iva savitā satyadharmā*) (Ṛ. Saṃ. 10-34-8), the protection of truth is shown to be Savitṛ's special quality. जगतः स्थातुरुभयस्य यो वशी (*jagataḥ sthāturubhayasya yo vaśī*) (4-53-6): Savitṛ is the master of the whole world, moving and unmoving. विश्वस्य हि श्रुष्टये .... .... .... रमते परिज्मन् (*viśvasya hi śruṣṭaye .... .... .... ramate parijman*) (2-38-2): whether subtle or gross, a thing moves only by his regulation. The Atharvaṇa describes the same in sentences such as देवस्य सवितुः सर्वे कर्म कृण्वंतु मानवाः । (*devasya savituḥ sarve karma kṛṇvaṃtu mānavāḥ |*) (A. Ve. 6-23-3). All this is like the description of the god Varuṇa, overseer of Ṛta. Therefore it must also be examined whether there is a difference between Savitṛ and Varuṇa; whether they are different deities, or two forms of one principle, or one thing described by different qualities.
+In passages such as त्रिपंचाशः क्रीळति व्रात एषां देव इव सविता सत्यधर्मा (*tripaṃcāśaḥ krīḷati vrāta eṣāṃ deva iva savitā satyadharmā*) (Ṛ. Saṃ. 10-34-8), the protection of truth is shown to be Savitṛ's special quality. जगतः स्थातुरुभयस्य यो वशी (*jagataḥ sthāturubhayasya yo vaśī*) (4-53-6): Savitṛ is the master of the whole world, moving and unmoving. विश्वस्य हि श्रुष्टये .... .... .... रमते परिज्मन् (*viśvasya hi śruṣṭaye .... .... .... ramate parijman*) (2-38-2): whether subtle or gross, a thing moves only by his regulation. The Atharvaṇa describes the same in sentences such as देवस्य सवितुः सर्वे कर्म कृण्वंतु मानवाः । (*devasya savituḥ sarve karma kṛṇvaṃtu mānavāḥ |*) (Ath. Saṃ. 6-23-3). All this is like the description of the god Varuṇa, overseer of Ṛta. Therefore it must also be examined whether there is a difference between Savitṛ and Varuṇa; whether they are different deities, or two forms of one principle, or one thing described by different qualities.
 
 If certain Saṃhitā sentences are examined, they appear to state the identity of Varuṇa and Savitṛ. For example, प्र त्वा मुंचामि वरुणस्य पाशाद्येन त्वाबध्नात् सविता सुशेवः । (*pra tvā muṃcāmi varuṇasya pāśādyena tvābadhnāt savitā suśevaḥ |*) (Ṛ. Saṃ. 10-85-24): here Varuṇa's noose and Savitṛ's noose are alike. In the commentary Sāyaṇa says that Varuṇa, impelled by Savitṛ, binds the born creatures with his noose. But releasing the person so bound is also Savitṛ's work, or must come about through his grace. That the protection of right conduct, the protection of truth and the regulation of the universe are a common property of Savitṛ and Varuṇa
 
@@ -23905,7 +24518,7 @@ There is a difference between the word rakṣaḥ and the word rākṣasa. Rāk�
 
 The piśācas or bhūtas on the earth are enemies of men. The word that denotes them as a class is rakṣaḥ. This word occurs more than fifty times in the singular and plural; ordinarily it comes together with some deity, in the form of a prayer, "destroy the rākṣasa", or in the form of praise, "you have slain the rākṣasa". In the sūktas 7-104 and 10-87 mention of them is the very subject. Here the words rakṣasaḥ, yātu, yātudhāna and the like indicate them. Since rakṣasaḥ is the name for evil deities, piśācas and all such, it may be understood as the class-name, and yātu as the sub-class name.
 
-These piśācas or bhūtas have the forms of dogs, vultures, owls and other birds (7-104-20 to 22). In bird form they fly about at night (7-104-18). Taking the form of a brother, a husband or a lover, they approach women and wish to destroy their children (10-162-5). In the form of a dog or a monkey they lie in wait to fall upon women (A. Ve. 4-37-11).**NOTE** Hence pregnant women and children are troubled by them. (A. Ve. 8-6). At the time of marriage they move about around the bride; to pierce their eyes (?) they shoot small arrows into the atmosphere (Mā. Gṛ. Sū. 1-10).**NOTE** The description of their form and so on is found in the Atharvaveda itself. They in particular take form like men. Mention is made of their limbs, such as head, eyes, heart; but some deformity is always there: three heads, two mouths, four eyes, five feet, no fingers, feet turned backward, or horns on the hands, and so on (A. Ve. 8-6; Hi. Gṛ. Sū. 2-3-7).**NOTE** Blue, yellow or green piśācas are also mentioned (A. Ve. 19-22-4, 5). Among them also there are males and females, families, and kings (A. Ve. 5-22-12; Hi. Gṛ. Sū. 2-3-7); they too are mortal (A. Ve. 6-32-2; and so on).
+These piśācas or bhūtas have the forms of dogs, vultures, owls and other birds (7-104-20 to 22). In bird form they fly about at night (7-104-18). Taking the form of a brother, a husband or a lover, they approach women and wish to destroy their children (10-162-5). In the form of a dog or a monkey they lie in wait to fall upon women (Ath. Saṃ. 4-37-11).**NOTE** Hence pregnant women and children are troubled by them. (Ath. Saṃ. 8-6). At the time of marriage they move about around the bride; to pierce their eyes (?) they shoot small arrows into the atmosphere (Mā. Gṛ. Sū. 1-10).**NOTE** The description of their form and so on is found in the Atharvaveda itself. They in particular take form like men. Mention is made of their limbs, such as head, eyes, heart; but some deformity is always there: three heads, two mouths, four eyes, five feet, no fingers, feet turned backward, or horns on the hands, and so on (Ath. Saṃ. 8-6; Hi. Gṛ. Sū. 2-3-7).**NOTE** Blue, yellow or green piśācas are also mentioned (Ath. Saṃ. 19-22-4, 5). Among them also there are males and females, families, and kings (Ath. Saṃ. 5-22-12; Hi. Gṛ. Sū. 2-3-7); they too are mortal (Ath. Saṃ. 6-32-2; and so on).
 
 ### Printed p. 761
 The Yātudhānas eat the flesh of men and of horses, and they drink cow's milk (10-86-16, 17). To satisfy their craving for blood and flesh the Rākṣasas attack men. This attack is generally made by entering them. Agni is prayed to keep the Rākṣasas from entering the worshippers (8-48-20). A disease-spirit, a Piśāca flitting hither and thither, enters men (Ath. Saṃ. 7-76-4). These ghosts and spirits generally enter us through our mouth when we eat or drink (Ath. Saṃ. 5-29-6 to 8); they also enter by other openings (Ath. Saṃ. 8-6-3). As soon as they are inside, they tear out and eat the man's flesh and cause disease (Ath. Saṃ. 5-29-5, 10). They cause madness and destroy the power of speech (Ath. Saṃ. 6-1113; Hi. Gṛ. Sū. 1-15-5). They invade men's dwellings (Kau. Sū. 135-9). Some spirits, in the evening, go about the houses dancing and braying like asses, or roam in the forests, or laugh loudly or drink from skulls (Ath. Saṃ. 8-6-10), 11, 14; Hi. Gṛ. Sū. 2-3-3).
