@@ -20638,7 +20638,7 @@ This Ṛk is addressed directly. "O Waters, the plants become पयस्वत
 
 ##### भावार्थ (Bhāvārtha)
 
-O Waters (the Kannada reads "O non-dual ones"), the plants become full of substance through the waters. My prayer for rain becomes full of substance. All the essences of the waters are rich in substance. With that essence of water make me pure. **NOTE**
+O Waters (the Kannada reads "O non-dual ones"), the plants become full of substance through the waters. My prayer for rain becomes full of substance. All the essences of the waters are rich in substance. With that essence of water make me pure.
 
 ##### English translation
 (Waters)! the plants flourish by means of water, my prayer is effectual through water; the essence of water is vigorous through water; purify me with it.
@@ -20811,7 +20811,7 @@ Here ends the concise exposition of the Kaṭha Upaniṣad.
 
 ##### Gist of the bhāṣya
 
-The sūkta "परं मृत्यो (*paraṃ mṛtyo*)" (a fourteen-Ṛk sūkta, the second) has as its seer Saṅkusuka, son of Yama. The eleventh verse is a prastāra-paṅkti; the first is a jagatī and then two are gāyatrī; the prastāra-paṅkti is said to come first (a reference is cited, printed पि ३-४० (*pi 3-40*)). The thirteenth is jagatī, the fourteenth anuṣṭubh, and the rest triṣṭubh. Of these, the first four have Mṛtyu as deity, the fifth Dhātṛ, the sixth Tvaṣṭṛ. The seventh and the rest are about the Pitṛmedha (funeral rite); hence they have the Fathers and the like as deities. The last is either Prājāpatya, because no deity is stated for it.
+The sūkta "परं मृत्यो (*paraṃ mṛtyo*)" (a fourteen-Ṛk sūkta, the second) has as its seer Saṅkusuka, son of Yama. The eleventh verse is a prastāra-paṅkti; the first two are jagatī and the next two (Ṛks 3-4) are gāyatrī. The thirteenth is jagatī, the fourteenth anuṣṭubh, and the rest triṣṭubh. Of these, the first four have Mṛtyu as deity, the fifth Dhātṛ, the sixth Tvaṣṭṛ. The seventh and the rest are about the Pitṛmedha (funeral rite); hence they have the Fathers and the like as deities. The last is either Prājāpatya, because no deity is stated for it.
 
 > त्प्राजापत्या वा । तथा चानुक्रांतं । परं मृत्यो संकुसुकश्चतस्रो मृत्युदेवताः
 > परा धात्रि परा त्वाष्ट्री पराः पितृमेधा एकादशी प्रस्तारपंक्तिर्जगत्युपांत्यांत्यानुष्टुप् प्राजापत्या वा सानिरुक्तेति ॥

@@ -11175,7 +11175,7 @@ Sāyaṇa's introduction: this is the ninth sūkta, of five Ṛks, beginning म
 
 Anuvāda: This sūkta beginning महः स (*mahaḥ sa*) is the ninth sūkta in the twenty-first anuvāka. It has five Ṛks. Its seer is Dīrghatamas Aucathya; the deity is Agni; the metre is Virāṭ. The Anukramaṇī says महः स वैराजं (*mahaḥ sa vairājaṃ*) and also states the characteristic of the Virāṭ metre as दशकास्त्रयो विराळेकादशका वा (*daśakāstrayo virāḷekādaśakā vā*). The application is laiṅgika.
 
-Sūkta 149; Maṇḍala 1; Anuvāka 21; Aṣṭaka 2; Adhyāya 2; Varga 18. Number of Ṛks in the sūkta: 5. Ṛṣi: Dīrghatamas Aucathya. Deity: Agni. Metre: Virāṭ. **NOTE**
+Sūkta 149; Maṇḍala 1; Anuvāka 21; Aṣṭaka 2; Adhyāya 2; Varga 18. Number of Ṛks in the sūkta: 5. Ṛṣi: Dīrghatamas Aucathya. Deity: Agni. Metre: Virāṭ.
 
 #### Ṛk 1
 
@@ -11249,7 +11249,7 @@ The word is used not only in the sense of pressing the juice or its instrument b
 In such Ṛks it means mountain;
 ब्रह्माणि मे मतयः शं सुतासः शुष्म इयर्ति प्रभृतो मे अद्रिः । आ शासते प्रति हर्यंत्युक्थेमा हरी वहतस्ता नो अच्छ । (*brahmāṇi me matayaḥ śaṃ sutāsaḥ śuṣma iyarti prabhṛto me adriḥ | ā śāsate prati haryaṃtyukthemā harī vahatastā no accha |*) (Ṛ. Saṃ. 1-165-4)
 in this Ṛk, शत्रूणां भक्षको वज्रः (*śatrūṇāṃ bhakṣako vajraḥ*): the thunderbolt weapon that destroys enemies;
-इंद्रस्यांगिरसां चेष्टौ विदत्सरमा तनयाय धासिं । बृहस्पतिर्भिनवद्रिं विदद्गाः समुस्रियाभिर्नवशंत नरः ॥ (*iṃdrasyāṃgirasāṃ ceṣṭau vidatsaramā tanayāya dhāsiṃ | bṛhaspatirbhinavadriṃ vidadgāḥ samusriyābhirnavaśaṃta naraḥ ‖*) (Ṛ. Saṃ. 1 6 2-3)
+इंद्रस्यांगिरसां चेष्टौ विदत्सरमा तनयाय धासिं । बृहस्पतिर्भिनवद्रिं विदद्गाः समुस्रियाभिर्नवशंत नरः ॥ (*iṃdrasyāṃgirasāṃ ceṣṭau vidatsaramā tanayāya dhāsiṃ | bṛhaspatirbhinavadriṃ vidadgāḥ samusriyābhirnavaśaṃta naraḥ ‖*) (Ṛ. Saṃ. 1 62-3)
 
 ### Printed p. 447
 in such Ṛks, an asura;
@@ -16699,7 +16699,7 @@ There is a story that while the Aśvin deities were going for pleasure with the 
 
 मधुवाहनः (*madhuvāhanaḥ*)—That the chariot of the Aśvins has this epithet is also a special matter. Not only their chariot; they themselves are famed as bearers of honey.
 
-इदं वै (*idaṃ vai*) … *avocat* **NOTE** (Bṛ. U. 9-5-16)
+इदं वै (*idaṃ vai*) … *avocat* (Bṛ. U. 9-5-16)
 The story is well known that Dadhīci, son of Atharvan, taught the Madhu-vidyā to the Aśvin deities. Because the Aśvins were themselves the teachers of this Madhu-vidyā, which is the foundation of spiritual knowledge, there is a figurative description that they come bringing this knowledge filled in their chariot.
 
 ##### Grammar
@@ -16799,7 +16799,7 @@ explains a second time कशया अश्वताडिन्या (*kaśa
 Because it makes fear manifest to the horse, the whip is called कशा (*kaśā*). And speech is called कशा (*kaśā*) either because it makes manifest the meaning in the mind, or because it abides in space (खशया (*khaśayā*)—in the space of the mouth), or because it makes sound.
 अव स्वयुक्ता दिव आ वृथा ययुरमर्त्याः कशया चोदत त्मना । अरेणवस्तुविजाता अचुच्युवुद्र्ह्णानि चिन्मरुतो भ्राजदृष्टयः ॥ (*ava svayuktā diva ā vṛthā yayuramartyāḥ kaśayā codata tmanā | areṇavastuvijātā acucyuvudrhṇāni cinmaruto bhrājadṛṣṭayaḥ ‖*) (Ṛ. Saṃ. 1-168-4)
 Here कशया स्तुतिरूपया वाचा (*kaśayā stutirūpayā vācā*), "with speech in the form of praise", is the sense; and
-रथीव कशयाश्वा (*rathīva kaśayāśvā*) … *kṛṇute nabhaḥ* (Ṛ. Saṃ. 5-83-3 **NOTE**)
+रथीव कशयाश्वा (*rathīva kaśayāśvā*) … *kṛṇute nabhaḥ* (Ṛ. Saṃ. 5-23-2 **NOTE**)
 Here the word is used so that it is understood as the whip, the instrument of horse-whipping. **NOTE**  In the present Ṛk the commentator has explained it in both ways.
 
 मिमिक्षतं (*mimikṣataṃ*)—सिंचतं । प्रीणयतं । (*siṃcataṃ | prīṇayataṃ |*) Formed from the root मिह् (*mih*) meaning "to sprinkle"; the prayer is: pour out the desired things and satisfy us.

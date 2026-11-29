@@ -3201,7 +3201,7 @@ Sāyaṇa's introduction: this is the fourth sūkta in the twenty-third anuvāka
 Anuvāda: the sūkta "यज्ञायज्ञा (*yajñāyajñā*)" is the fourth in the twenty-third anuvāka, with ten Ṛks. Agastya is the seer, the Maruts the deity. The last three Ṛks are in Jagatī metre. The Anukramaṇī says "Yajñāyajñā daśa tritriṣṭubantam". The special application is Laiṅgika.
 
 ### Printed p. 113
-Maṇḍala 1; Anuvāka 23; Sūkta 168; Aṣṭaka 2; Adhyāya 4; Vargas 6, 7. Number of Ṛks in the sūkta: 10. Seer: Agastya. Deity: Maruts. Metre: 1-7 Jagatī; 8-10 Triṣṭubh.
+Maṇḍala 1; Anuvāka 23; Sūkta 168; Aṣṭaka 2; Adhyāya 4; Vargas 6, 7. Number of Ṛks in the sūkta: 10. Seer: Agastya. Deity: Maruts. Metre: 1-7 Jagatī; 8-18 Triṣṭubh.
 #### Ṛk 1
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
