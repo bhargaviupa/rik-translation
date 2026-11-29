@@ -6,7 +6,7 @@
 
 | # | Source | Covers |
 |---|---|---|
-| A | `notes/Session_Report_Vol1-6.md` | Vol 1 gaps; review spreadsheet; Word files; Vol 2 second-scan cross-check; Vol 6 begun |
+| A | `archive/notes/Session_Report_Vol1-6.md` | Vol 1 gaps; review spreadsheet; Word files; Vol 2 second-scan cross-check; Vol 6 begun |
 | B | `Session_Report_Vol3_Sukta29-32.md` | Vol 3, Sūkta 29 (end) – 32 and close of the volume |
 | C | `docs/SESSION_REPORT_Vol11_verification.md` | Vol 11 checked against the better 600-dpi scan |
 | D | `docs/PASS_LOG_numerals_vol1.md`, `docs/PASS_LOG_qmarks_vol1.md`, `docs/NUMERAL_METHODS_REPORT.md`, git history | Vol 1 numeral and `[?]` passes; numeral-reading method comparison; Vols 6–10 progress |
