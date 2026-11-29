@@ -145,3 +145,5 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (86 entries, 16 sūktas, pp. 2–783); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (86 entries, 16 sūktas, pp. 2–783); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-29: tools/rv/cleanup_remarks.py 2 all --write (REQUIREMENTS B4.6, B2.6): session 0, paren 352, ownnote 246, twin 0, leaders 0 lines; every removal is a row of review/removed_remarks.tsv.
