@@ -7958,11 +7958,11 @@ Seven (are) the quarters of the world with different suns, seven (are) the minis
 
 Since they are present in those (directions), that is, since they are endowed with various qualities according to the seasons, the plural "various suns" is used here.
 
-देवा आदित्या ये सप्त (*devā ādityā ye sapta*): further, if the word sūrya is taken in the sense of Āditya (son of Aditi), then Aditi has six, seven or eight sons. Who they are can be cited from the Ṛk अष्टौ पुत्रासो आदितेः (*aṣṭau putrāso āditeḥ*) (Ṛ. Saṃ. 18-72.-8) **NOTE** and from other Vedic passages. On this question, how many sons of Aditi, or Ādityas, there are, some explanation is necessary.
+देवा आदित्या ये सप्त (*devā ādityā ye sapta*): further, if the word sūrya is taken in the sense of Āditya (son of Aditi), then Aditi has six, seven or eight sons. Who they are can be cited from the Ṛk अष्टौ पुत्रासो आदितेः (*aṣṭau putrāso āditeḥ*) (Ṛ. Saṃ. 18-72.-8) and from other Vedic passages. On this question, how many sons of Aditi, or Ādityas, there are, some explanation is necessary.
 
 It is necessary to discuss closely here what the numerical limit of the deities called Ādityas is. In the Ṛk इमा गिर आदित्येभ्यः (*imā gira ādityebhyaḥ*) (Ṛ. Saṃ. 2-26-1) which Yāska gives as an example, six deities are named: Mitra, Aryamā, Bhaga, Varuṇa, Dakṣa and Aṃśa; these are said to be the Ādityas. But for the word tuvijāta the Nirukta-author explains बहुजातश्च धाता (*bahujātaśca dhātā*) (Ni. 12.-26), "धाता (*dhātā*)". How? तुवीति बहुनाम । सर्वविधातृत्वाद्वहुजन्मा धाता यावदधिकारं जन्मेति । (*tuvīti bahunāma | sarvavidhātṛtvādvahujanmā dhātā yāvadadhikāraṃ janmeti |*), the Nirukta-author has explained. The word tuvi means "many". Janman means "office"; tuvijāta means Dhātā, the maker of all, with many kinds of offices. Since the word tuvijāta is thus explained, one must say that in this Ṛk there are seven Ādityas, counting Dhātā. And in the mantra सप्त दिशो नाना सूराः (*sapta diśo nānā sūrāḥ*) the number of Ādityas is given as seven (Ṛ. Saṃ. 9-114-3), but the names are not given; only देवा आदित्या ये सप्त (*devā ādityā ye sapta*) is stated. Earlier, when speaking of Aditi, the mantras 10.27-8, 9 were cited, and it was explained that Aditi had eight sons, that she offered seven of them to the gods, and that she kept the eighth, Mārtāṇḍa, for herself and nourished him. Here too, apart from Mārtāṇḍa, the others are not named. In the mantra (Ai. Ve. 8-9-21) **NOTE** it is said that Aditi has eight sons. In explaining the purport of the mantra 2-27-1, Sāyaṇa quoted a sentence of the Taittirīya Āraṇyaka to state their number: अष्टौ पुत्रासो आदिते (*aṣṭau putrāso ādite*) ... and ताननुक्रमि स्वामः मित्रश्च वरुणश्च ! धाता चारमा च । अग्‌ंशश्च भगश्च । इंद्रश्च विवस्वाग्ंक्षेते (*tānanukrami svāmaḥ mitraśca varuṇaśca ! dhātā cāramā ca | agṃśaśca bhagaśca | iṃdraśca vivasvāgṃkṣete*) (Tai. Ā. 1-13.3); as is there, the eight sons of Aditi are named.
 
-In places such as उदगादयमादित्यः (*udagādayamādityaḥ*) (Ṛ. Saṃ. 1-50-12) and उदपप्तदसौ सूर्यः (*udapaptadasau sūryaḥ*) (Ṛ. Saṃ. 1-191-1), the identity of Sūrya and Āditya is stated. It is also described that Agni, the son of Aditi, was established in the sky by the gods in the form of the sun: यदेदेनमदधुर्यज्ञि यासो दिवि देवाः सूर्यमादितेयं (*yadedenamadadhuryajñi yāso divi devāḥ sūryamāditeyaṃ*) (Ṛ. Saṃ. 11-88-11) **NOTE**. आनर्वाणो हैषां पंथा आदित्यानां (*ānarvāṇo haiṣāṃ paṃthā ādityānāṃ*) (Ṛ. Saṃ. 8-18-2): thus the nature of the path of the Ādityas is stated, and
+In places such as उदगादयमादित्यः (*udagādayamādityaḥ*) (Ṛ. Saṃ. 1-50-12) and उदपप्तदसौ सूर्यः (*udapaptadasau sūryaḥ*) (Ṛ. Saṃ. 1-191-1), the identity of Sūrya and Āditya is stated. It is also described that Agni, the son of Aditi, was established in the sky by the gods in the form of the sun: यदेदेनमदधुर्यज्ञि यासो दिवि देवाः सूर्यमादितेयं (*yadedenamadadhuryajñi yāso divi devāḥ sūryamāditeyaṃ*) (Ṛ. Saṃ. 11-88-11). आनर्वाणो हैषां पंथा आदित्यानां (*ānarvāṇo haiṣāṃ paṃthā ādityānāṃ*) (Ṛ. Saṃ. 8-18-2): thus the nature of the path of the Ādityas is stated, and
 
 ### Printed p. 166
 
@@ -8315,7 +8315,7 @@ Table (continued):
 66. Bhūtāṃśa Kāśyapa — 10.106 **NOTE** (11); 11.
 67. Divya Āṅgirasa (or Dakṣiṇā Prājāpatyā) — 10.107 **NOTE** (11); 11.
 68. The Paṇis, Asuras — 10.108 **NOTE** (5: Ṛks 1, 3, 5, 7, 9).
-69. Saramā Devaśunī (a woman seer) — 10.101 **NOTE** (6: Ṛks 2, 4, 6, 8, 10, 11).**NOTE**
+69. Saramā Devaśunī (a woman seer) — 10.101 **NOTE** (6: Ṛks 2, 4, 6, 8, 10, 11).
 70. Juhū Brahmajāyā (or Brāhma Ūrdhvanābhā) — 10.109 **NOTE** (7); 7.
 71. Jamadagni Bhārgava (or Jāmadagnya Rāma) — 8.101 **NOTE** (16); 9.102 **NOTE** (30); 9.105 **NOTE** (30); 9.107 **NOTE** (3: Ṛks 16–18).**NOTE**
 72. Aṣṭādaṃṣṭra Vairūpa — 10.111 **NOTE** (10); 10.
@@ -8352,7 +8352,6 @@ Table (continued):
 | 98 | Kumāro Yāmāyanaḥ | 10 | 135 | 3 | 3 |
 | 99 | Munayo Vātaraśanāḥ (1. Jūtiḥ; 2. Vātajūtiḥ; 3. Viprajūtiḥ; 4. Vṛṣāṇakaḥ; 5. Karikrataḥ; …) | 10 | 136 | 3 | 3 |
 
-**NOTE**
 
 ### Printed p. 185
 
@@ -8475,7 +8474,6 @@ The story of Trita, the third among the three ṛṣis Ekata, Dvita and Trita, i
 
 चतुर्धाविहितो ह वाग्रेऽग्निरास । स यमग्रेऽग्निं होत्राय प्रावृणत स प्राधन्वद्यं द्वितीयं प्रावृणत स प्रैवाधन्वद्यं तृतीयं प्रावृण तस प्रैधन्वदथ योऽयमेतर्ह्यग्निः सभीषा निलिल्ये सोऽपः प्रविवेश तं देवा अनुविद्य सहस्यॆनाद्भ्य आनिन्युः सोऽपोऽभितिष्ठेवानवष्टूता स्थ या अप्रपदनं स्थ याभ्यो वो मामकामं नयंतीति तत आप्त्याः संबभूवुस्त्रितो द्वित एकतः । (*caturdhāvihito ha vāgre 'gnirāsa | sa yamagre 'gniṃ hotrāya prāvṛṇata sa prādhanvadyaṃ dvitīyaṃ prāvṛṇata sa praivādhanvadyaṃ tṛtīyaṃ prāvṛṇa tasa praidhanvadatha yo 'yametarhyagniḥ sabhīṣā nililye so 'paḥ praviveśa taṃ devā anuvidya sahasyènādbhya āninyuḥ so 'po 'bhitiṣṭhevānavaṣṭūtā stha yā aprapadanaṃ stha yābhyo vo māmakāmaṃ nayaṃtīti tata āptyāḥ saṃbabhūvustrito dvita ekataḥ |*) (Śa. Brā. 1-2-3 1)
 
-**NOTE**
 
 Agni's three elder brothers became tired and emaciated in the work of carrying the oblation to the gods. Agni, fearing that the same state might come to him, ran away and hid in the water. Then the gods entered the water too and caught him and brought him; and Agni, in anger, spat on the water, saying that this water is an unfit substance for giving protection. Then three Āptya deities arose, called Ekata, Dvita and Trita. This is one reason for the epithet Āptya.
 
@@ -11086,19 +11084,19 @@ The Kannada commentary continues the quotations from the Parishiṣṭa (the tex
 
 From killing children, killing one's mother and father, fraudulently seizing land such as fields, union with women of all the low castes, accepting improper gifts, and doing other evil deeds: whatever sins arise from these, I remove all those sins and make him thoroughly pure.
 
-क्रयविक्रयाद्योनिदोषाद्भक्षाद्योज्यात्पतिग्रहात् । असंभोजनाच्चापि नृशंसं तत्पावमानीभिरहं पुनामि ॥ (*krayavikrayādyonidoṣādbhakṣādyojyātpatigrahāt | asaṃbhojanāccāpi nṛśaṃsaṃ tatpāvamānībhirahaṃ punāmi ‖*) (Pari. 18-2) **NOTE**
+क्रयविक्रयाद्योनिदोषाद्भक्षाद्योज्यात्पतिग्रहात् । असंभोजनाच्चापि नृशंसं तत्पावमानीभिरहं पुनामि ॥ (*krayavikrayādyonidoṣādbhakṣādyojyātpatigrahāt | asaṃbhojanāccāpi nṛśaṃsaṃ tatpāvamānībhirahaṃ punāmi ‖*) (Pari. 18-2)
 
 Buying and selling by unjust means, that is, by fraud; union with women one happens upon; eating forbidden foods; accepting things not fit to be accepted; eating one's meal leaving aside a guest who has come to the house: I remove the sins that arise from these.
 
-दुर्यष्टं दुरधीतं पापं यच्चाज्ञानतो कृतं । अयाजिताश्च संयाज्यास्तत्पानमानीभिरहं पुनामि ॥ (*duryaṣṭaṃ duradhītaṃ pāpaṃ yaccājñānato kṛtaṃ | ayājitāśca saṃyājyāstatpānamānībhirahaṃ punāmi ‖*) (Pari. 18-13) **NOTE**
+दुर्यष्टं दुरधीतं पापं यच्चाज्ञानतो कृतं । अयाजिताश्च संयाज्यास्तत्पानमानीभिरहं पुनामि ॥ (*duryaṣṭaṃ duradhītaṃ pāpaṃ yaccājñānato kṛtaṃ | ayājitāśca saṃyājyāstatpānamānībhirahaṃ punāmi ‖*) (Pari. 18-13)
 
 Performing a sacrifice in another way, leaving aside the manner prescribed by rule; studying the Veda without discipline, a sin done through ignorance; making a sacrifice for those not qualified to sacrifice, and not making it for those qualified: I remove the sins arising from such evil deeds and make him pure.
 
-आमंत्रमन्नं यत्किंचिद्दूयते च हुताशने । संवत्सरकृतं पापं तत्पावमानीभिरहं पुनामि ॥ (*āmaṃtramannaṃ yatkiṃciddūyate ca hutāśane | saṃvatsarakṛtaṃ pāpaṃ tatpāvamānībhirahaṃ punāmi ‖*) (Pari. 18-19) **NOTE**
+आमंत्रमन्नं यत्किंचिद्दूयते च हुताशने । संवत्सरकृतं पापं तत्पावमानीभिरहं पुनामि ॥ (*āmaṃtramannaṃ yatkiṃciddūyate ca hutāśane | saṃvatsarakṛtaṃ pāpaṃ tatpāvamānībhirahaṃ punāmi ‖*) (Pari. 18-19)
 
 The sin that arises from offering oblation into the fire without the prescribed recitation of mantras, or while reciting the mantra wrongly, and whatever sins have been committed during the year: I remove all of them and make him thoroughly pure.
 
-ऋतस्य योनयोऽमृतस्य धाम विश्वा देवेभ्यः पुण्यगंधाः । ता न आपः प्र वहंतु पापं शुद्धा गच्छामि सुकृतामु लोकु तत्पावमानीभिरहं पुनामि ॥ (*ṛtasya yonayo 'mṛtasya dhāma viśvā devebhyaḥ puṇyagaṃdhāḥ | tā na āpaḥ pra vahaṃtu pāpaṃ śuddhā gacchāmi sukṛtāmu loku tatpāvamānībhirahaṃ punāmi ‖*) (Pari. 18-15) **NOTE**
+ऋतस्य योनयोऽमृतस्य धाम विश्वा देवेभ्यः पुण्यगंधाः । ता न आपः प्र वहंतु पापं शुद्धा गच्छामि सुकृतामु लोकु तत्पावमानीभिरहं पुनामि ॥ (*ṛtasya yonayo 'mṛtasya dhāma viśvā devebhyaḥ puṇyagaṃdhāḥ | tā na āpaḥ pra vahaṃtu pāpaṃ śuddhā gacchāmi sukṛtāmu loku tatpāvamānībhirahaṃ punāmi ‖*) (Pari. 18-15)
 
 ### Printed p. 277
 May the heavenly waters, which are the chief support of truth or of the sacrifice, which abide in the eternal heaven, and which bring pleasure to the gods, wash away the sins mentioned above. I shall make that man pure and cause him to obtain the highest world.
@@ -12481,7 +12479,6 @@ In the offering made to Agni in the Darśa and Pūrṇamāsa sacrifices, this �
 > अस्य । त्रितः । क्रतुना । वव्रे । अंतः । इच्छन् । धीतिं । पितुः । एवैः । परस्य ।  
 > सचस्यमानः । पित्रोः । उपस्थे । जामि । ब्रुवाणः । आयुधानि । वेति ॥ ३ ॥
 
-**NOTE**
 ### Printed p. 316
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)

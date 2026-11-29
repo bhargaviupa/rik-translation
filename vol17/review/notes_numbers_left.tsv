@@ -1,0 +1,58 @@
+class	window	printed page	question	words before the mark
+competing	preface (p. ii, from scan)	ii	Reference '(ತೈ. ಬ್ರಾ. ೨-೭-೩-೨)': the two readings of the scan disagree on the last digit (೨ or ೩); ೨ was taken	(Tai. Brā. 2-7-3-2)
+no_kannada_number	preface		reference printed ಕೃ. ಉ. (Kṛ. U.), not in the abbreviation list; perhaps Tai. U.?	(Kṛ. U. 4-14) 
+no_kannada_number	w0014	18	ಪರಿತವಾಗಿದೆ (probably ಪಠಿತ "read"); the numbers 101 and "twenty-eight" for both food and wealth as printed	 word ⟦ಯಶಃ⟧ in the sense of food and explained accordingly. 
+differ	w0027	28	ಪ್ರತಿಪದಾರ್ಥ ಗಿರ್ವಣಃ… ವಿಷು— at the page end and "೧. ಪಲ್ಪಡುವ" at the top of the next page are garbled; probably ತ್ರಿಷು "in the three" … "performed"	- ⟦ವಿಷು⟧—(broken in print; continues on the next page) 
+no_kannada_number	w0076	81	reference as printed; does not look like a Ṛg reference	e meaning is: one with auspicious speech. In Ṛ. Saṃ. 6-3-69 
+differ	w0101	102	ಆ. ೫. ೧೬ printed here, but ೫-೬ in the Kannada anuvāda	d the sūtra says ⟦ಸದ್ಯೋ ಹ ಜಾತ ಏವಾ ತ್ವಾಮಿಂದ್ರ⟧ (Ā. Sū. 5.16).
+no_kannada_number	w0150	155	ಇವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು printed (garbled); sūkta number 52 read from it	
+no_kannada_number	w0156	160	ಪದಪಾಠ block ends at ನಃ; the remaining words of the Ṛk (ಇಂದ್ರ ಕ್ರತುಃ ಹಿ ತೇ ಬೃಹನ್) and the verse number are missing	
+competing	w0162	167	ಋಗ್ವೇ. ೩-೩೫ ೩ printed: abbreviation and reference as printed	s so too: ⟦ಗ್ರಸೇತಾಮಶ್ವಾ ವಿ~~ಸದೃಶೀರದ್ದಿ ಧಾನಾಃ⟧ (Ṛgve. 3-35 3 
+competing	w0174	177	ತೇ ೩ ಚಂ printed; garbled for ತೇ ಸಿಚಂ?	⟦ಶಚಿವಃ ಇಂದ್ರ ಪಿತುಃ~~ತೇ ೩ ಚಂ ಆ ರಭೇ⟧ 
+no_kannada_number	w0230	233	ಇವತ್ತನಾಲ್ಕನೆಯ printed; the numeral is unclear (a sūkta number is expected)	This is the …-fourth sūkta.
+differ	w0299	302	abbreviation ಮನು. printed (Manu.); Sāyaṇa's block gives ೩-೭೬, the Kannada commentary gives ೩-೧೭	. For the smṛti says ⟦ಆದಿತ್ಯಾಜ್ಜಾಯತೇ ವೃಷ್ಟಿಃ⟧ (Manu. 3-76). 
+no_kannada_number	w0299	303	reference Manu. 3-17 here vs 3-76 in the bhāṣya; the quoted verse form ಆದಿತ್ಯಾಜ್ಞಾಯತೇ also differs from the bhāṣya's ಆದಿತ್ಯಾಜ್ಜಾಯತೇ	ya comes rain, from rain food, and from food the creatures. 
+differ	w0299	305	verse number printed ೮೫; ೧೫ expected	
+competing	w0312	313	ದೇವಸ್ತ ತ್ವಷ್ಟೇ printed; the pratīka seems garbled (cf. ದೇವತ್ವಷ್ಟಾ in the verse); the sūtra quotation is also garbled, reference ಆ. ೩-೮ read as Ā. Sū. 3-8	್ವಷ್ಟೇತೇಷಾ⟧; and it is prescribed in the sūtra (Ā. Sū. 3-8).
+no_kannada_number	w0318	319	ಋಗ್ವೇ. printed as the abbreviation of the reference; read as Ṛgve.	l desirable wealth. That is the great lordship of the gods. 
+differ	w0343	346	a second reference ಶ. ಬ್ರಿ. ೧೧೫೩-೬ is printed after ಶ. ಬ್ರಾ. ೧-೫-೩-೯	⟦ಸ ವೈ ಸಮಿಧೋ ಯಜತಿ~~ವಸಂತಾತ್ಸಪತ್ನಾನಂತರೇತಿ⟧ (Śa. Brā. 1-5-3-9). 
+differ	w0343	347	printed "(ತ್ರೈ. ಸಂ. ೨-೬-೧-೧,೨)" followed by "(ತೈ. ಸಂ. ೨-೬-೧-೨)"; both given	ಜತಿ ಹೇಮಂತಮೇವಾವರುಂಧೇ~~ವಾಚಮೇವಾವರುಂದೇ⟧ (Tai. Saṃ. 2-6-1-1, 2). 
+competing	w0351	352	reference printed ೪-೩-೧೯೬; the series elsewhere is 4-3-1-14 to 4-3-1-19	⟦ಉಪಯಾಮಗೃಹೀತೋಽಸಿ ನಭಸೇ~~ನಭಶ್ಚ ನಭಸ್ಯಶ್ಚ⟧ (Śa. Brā. 4-3-196)
+competing	w0357	358	ಮ. ಸಂ. : ೦-೧೫೪-೫ printed; abbreviation ಮ. ಸಂ. not in list and the reference number looks misread	(Ma. Saṃ. 0-154-5) 
+no_kannada_number	w0363	365	ಸರ್ವಮಿದ್ದಂ ವಾಚ್ಯೈ ನಾಮೇತಭೀಂಧೇಽಥೈತಾನಿ ತ್ರೀಣಿ ಯಜೂಗ್ಂಷಿ repeated after the quotation with the same reference; the repetition is garbled	The passage beginning ⟦ಧಿಷಣಾಸ್ತಾ ದೇವೀಃ⟧ (Śa. Brā. 6-5-4-5) 
+competing	w0376	378	reference printed ೧C-೪-೩-೧-೩; "1C" garbled	⟦ಏಷ ವೈ~~ಬಿಭಿಯಾಂ ಚಕ್ರುಃ⟧ (Śa. Brā. 1C-4-3-1-3)
+differ	w0388	389	printed ೯-೧೬೩-೨; the text below says ೧-೧೬೩-೨	⟦ಯಮೇನ ದತ್ತಂ~~ವಸವೋ ನಿರತಷ್ಟ⟧ (Ṛ. Saṃ. 9-163-2) 
+competing	w0394	398	reference printed ಜ. ಸಂ. ೭-೧೬ = ೧೩, broken off; abbreviation and numbers doubtful	೩ರ್ಯೋನಿರಂತರತ್ರಾ ಪಿತಾ ದುಹಿತುರ್ಗರ್ಭಮಾಧತ್ ।⟧ (Ṛ. Saṃ. 7-16 = 13
+no_kannada_number	w0406	410	ಪ. ಸಂ. printed; abbreviation not in list, reference 102-4 doubtful	ಪಾಪಸಿಧಾನಾವೃಣೋರಪಾಧಾರಯಃ ಪರ್ವತೇ ದಾನುಮದ್ವಸು ।⟧ (Pa. Saṃ. 102-4) 
+differ	w0436	438	Ni. 12-7 in the bhāṣya, but the Kannada commentary on p. 440 gives ನಿ. ೧೨-೨ for the same quotation	, ⟦ಕರಿಕ್ರತ್⟧, ⟦ನಿಷ್ಕೃತಂ⟧: formation and accent) is grammar. 
+differ	w0436	440	Ā. 3-11 in the block, but the Kannada Anuvāda gives (ಆ. ೩-೨೧)	ūtra: ⟦ಮಿತ್ರೋ ಜನಾನ್ಯಾತಯತಿ ಬ್ರುವಾಣ ಇತಿ ಸಮಿದಾಧಾನಂ⟧ (Ā. 3-11). 
+no_kannada_number	w0442	448	numeral "1." printed here, in sequence the fifth item; ಹಾಯನಾನಾಂ/ದಾಯನಾನಾಂ both in the printed quotation	1. ⟦ಅಥೇಂದ್ರಾಯ ಜ್ಯೇಷ್ಠಾಯ~~ತಸ್ಮಾದ್ದಾಯನಾನಾಂ ಭವತಿ⟧
+no_kannada_number	w0450	452	reference printed 1-8-19; the passage is quoted later as 1-8-1-9	ಕಲ್ಪಯಿಷ್ಯಸಿ ಬಹುಃ ಪ್ರಜಯಾ ಪಶುಭಿರ್ಭವಿಷ್ಯಸಿ ।⟧ (Śa. Brā. 1-8-19)
+competing	w0456	460	abbreviation ಕೃ. ಸಂ. printed; ತೈ. ಸಂ.? Reference printed ೧-೭ ೨ ೩ without hyphens after 1-7	ಾ ಅಸ್ಯೈತದುಪಾಹ್ವಥಾ~~ತದುಪಾಹ್ವಥಾ ಇತಿ ಹೋವಾಚ⟧ (Kṛ. Saṃ. 1-7 2 3) 
+no_kannada_number	w0474	478	ಸಂ. ಸಂ. printed, reference abbreviation not in list; probably Ṛ. Saṃ.	⟦ವಿಷ್ಟ್ವೀ ಶಮೀ~~ಧೀತಿಭಿಃ ॥⟧ (Saṃ. Saṃ. 1,110-4) 
+no_kannada_number	w0474	478	reference as printed; the verse is elsewhere known as 4-33-7 context? printed 1-61-11	⟦ಉದ್ವತ್ಸಮಾ~~ನಾನು ಗಚ್ಛಥ ॥⟧ (Ṛ. Saṃ. 1-61-11) 
+competing	w0480	484	abbreviation ಋಗ್ವೇ. printed; reference printed as "೧ ೧೬೧-೬"	ವಾ ವಾಜೋ ದೇವಾ ಅಗಚ್ಛತ ಸ್ವಪಸೋ ಯಜ್ಞಿಯಂ ಭಾಗಮೈತನ⟧ (Ṛgve. 1 161-6).
+competing	w0492	493	reference printed ಇ-೮೮ (Bṛ. De.?); the preceding verses are numbered 3-83 to 3-87	⟦ಸರ್ವಾನ್ ದೇವಾನ್ ಸಮಾಮಂತ್ರ್ಯ ಅಮೃತತ್ತ್ವಂ ದುದುಶ್ಚ ತೇ ॥⟧ (I-88)
+no_kannada_number	w0492	498	abbreviation ಭಾ. ಉ. printed; reference 1-2-10 as printed	ಿರಾ ಉದ್ದೀಥಮುಪಾಸಾಂ~~ಮನ್ಯಂತೇಽಂಗಾನಾಂ ಯದ್ರಸಃ ॥⟧ (Bhā. U. 1-2-10)
+no_kannada_number	w0511	515	reference printed ಶೈ. ಬ್ರಾ. (Śai. Brā.?); Latin form of the list's Tā./Tai. Brā. uncertain; also "ತೈತ್ತಿರೀಯಬ್ರಾಹ್ಮದಲ್ಲೂ" in the text says Taittirīya	
+differ	w0555	556	abbreviation ಗೋ. ಬ್ರಾ. printed; Go. Brā.? reference ೧-೩೨ here but ೧-೩-೨ in the Kannada commentary	ಂಶ್ಚಂದಾಂಸಿ ಸವಿತುರ್ವರೇಣ್ಯಂ~~ಸವಿತಾ ಯಾಭಿರೇತೀತಿ⟧ (Go. Brā. 1-32)
+no_kannada_number	w0561	565	the Roman numeral printed after "XIX to" is given here as 30 because the check refuses the repeated letters	[S. B. E. XLIV: p. XIX to 30]
+competing	w0580	580	abbreviation ಭಾ. ೮೧ printed; reference unclear	ವಿಂಶತ್ಯಕ್ಷರಾ ಗಾಯತ್ರೀ~~ಇದಂ ಸರ್ವಂ ವಾಸಯಂತಿ ।⟧ (Bhā. 81, 3-6-1) 
+no_kannada_number	w0580	580	ಅಗ್ನ್ಯನ್ನನಾದ ಅಥವಾ ಅಗ್ನಿಕೂಸನನ್ನು ಹೊಂದಿರುವ unclear; ವಿದಿದ್ಯುದತೀ / ವಿರಿದ್ಯುತತೀ spelled variously; reference incomplete	 with the epithet ⟦ವಿದಿದ್ಯುದತೀ⟧ (Pañcaviṃśa Brāhmaṇa 12-1-) 
+no_kannada_number	w0598	598	ಭಾ. ಉ. printed (probably Bṛ. U.); the reference 5-19-6 is also printed as such	ಇಮಾಂಸ್ತ್ರೀನ್~~ಕುತ ಉ ಏತಾವತ್ಪತಿಗೃಹ್ಣೀಯಾತ್ ।⟧ (Bhā. U. 5-19-6) 
+competing	w0604	604	reference ೯ಠ ೫-೯)) printed garbled; the Upaniṣad cannot be identified	(⟦೯ಠ ೫-೯⟧)
+no_kannada_number	w0604	609	maṇḍala not printed in the reference	 Ṛks such as ⟦ತ್ರಯಃ ಕೇಶಿನಃ ಋತುಥಾ ವಿ ಚಕ್ಷತೇ⟧ (Ṛ. Saṃ. 164-44)
+competing	w0610	610	reference printed ಮೈತ್ರ್ಯುಪನಿಷತ್. ೪-೫; abbreviation not in list, expanded as Maitrī Upaniṣad	ಾಯುರಾದಿತ್ಯಃ ಕಾಲೋ~~ಏಕೇಽನ್ಯ ಮಭಿಧ್ಯಾಯಂತಿ⟧ (Maitrī Upaniṣad 4-5)
+competing	w0610	612	reference printed ಮೈತ್ರು, ಪಬ್ಲಿಕೇಶನ್. ೬-೨; read as Maitrī Upaniṣad	ುಕ್ತೇನೈತಾಃ~~ಬ್ರಹ್ಮಯದೋಮಿತ್ಯೇತದಕ್ಷರಮಿತಿ⟧ (Maitrī Upaniṣad 6-2)
+no_kannada_number	w0610	614	ಶಾಧಿ ಯಾಂ garbled; reference (Chā. U. 4-2-2) as printed	ಯಾ ಮನಸಾ ಧಾರಯಾಮಃ⟧. In places such as ⟦ಶಾಧಿ ಯಾಂ ದೇವತಾಮುಪಾಸ್ಯೇ⟧
+differ	w0640	641	ಸೂತ್ರ ಆ. ೪-೧೮ in the bhāṣya, but ಆ. ೪-೧೦ in the Special Topics	ngs to the gods, is prepared, and is to be occupied by all. 
+no_kannada_number	w0670	674	ಯಣವಾ, ಬ್ರಹ್ಮಚಾರಿವಾಸೀ printed; text seems garbled, no reference given	 ಪ್ರಜಯಾ ಪಿತೃಭ್ಯ ಏಷ ವಾ ಅನೃಣೋ ಯಃ ಪುತ್ರೀ ಯಜ್ವಾ ಬ್ರಹ್ಮಚಾರಿವಾಸೀ⟧ 
+differ	w0748	751	ಐ. ಬ್ರಾ. ೩-೩೪ ; the Special Topics cite ೩-೩೪ too, but later ೧೩-೨೩,೨೪ and ೧೩-೩೩	he Brāhmaṇa: ⟦ಯೇಽಂಗಾರಾ ಆಸಂಸ್ತೇಽಂಗಿರಸೋಽಭವನ್⟧ (Ai. Brā. 3-34) 
+differ	w0748	751	ಋಗ್ವೇ. ೧೮-೬೨-೫ ; the Special Topics give ೧೦-೬೨-೫	antra ⟦ಯೇ ಅಂಗಿರಸಃ ಸೂನವಸ್ತೇ ಅಗ್ನೇಃ~~ಜಜ್ಜಿರೇ⟧ (Ṛgve. 18-62-5) 
+differ	w0748	754	reference ೧೩-೩೩ after the heading ೧೩-೨೩,೨೪; text begins ಪ್ರಜಾಪ್ರತಿರ್ನೈ	⟦ಪ್ರಜಾಪ್ರತಿರ್ನೈ ಸ್ವಾಂ~~ನಾಮ ವೇದ⟧ (Ai. Brā. 13-33) 
+competing	w0761	761	ಅ. ವೇ. / ಆ. ವೇ. printed for Atharvaveda; rendered Atha. Saṃ.; abbreviation not in the list; the printed numbers ೬-೧೧೧೩ and ೮-೬-೧೦), ೧೧, ೧೪ are irregular	
+competing	w0761	764	ಅನುವಾನ್ heading printed, ṛk word is ಅಮವಾನ್; reference "ನಿ. ೬ ೧:" printed, Ni. 6-12 in the bhāṣya; Nirukta text differs slightly from the bhāṣya's quotation	ತಪ್ತತಮ್ಮಸ್ತಪ್ತತಮ್ಮೈಃ ಪ್ರಪಿಷ್ಟತಮ್ಮೈರಿತಿ ವಾ ।⟧ (⟦ನಿ⟧. ⟦೬ ೧⟧:) 
+competing	w0800	801	reference printed "೨. ೭೨-೯" without an abbreviation; Nirukta?	(2. 72-9) 
+no_kannada_number	w0800	804	ಇದನೆಯ printed, number missing; presumably "the fourth sūkta"	This is the … sūkta. 
+differ	w0887	891	ಆ. ೨-೮೦ in bhāṣya vs ಆ. ೨-೧೦ in Special Topics: references differ	rly when we expounded Ṛk 3-8-2 (Ṛ. Saṃ. Part 15, pp. 82-83).
+competing	w0942	942	reference ಸ ಭಾ. ೪-೧೬ ೧೦ printed; abbreviation not in list, meaning unclear	ಾಯಿಕಯಾ ಪ್ರತೀಯಮಾನೋಽರ್ಥೋಽತ್ರ ಪ್ರತಿಪಾದ್ಯತೇ ॥⟧ (Sa Bhā. 4-16 10)

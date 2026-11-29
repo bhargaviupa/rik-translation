@@ -242,7 +242,7 @@ Sūkta 81 of the seventh Maṇḍala.
 
 Sāyaṇa says that the sixth (chapter) is now explained; in the fifth anuvāka of the seventh Maṇḍala ten sūktas have been explained. The eleventh sūkta, of six Ṛks beginning प्रतु, आदर्शीति (*pratu, ādarśīti*), has Vasiṣṭha as seer and Uṣas as deity. The first and the other odd Ṛks are Bṛhatī, the second and the other even Ṛks are Satobṛhatī. He cites the Anukramaṇī: प्रत्यु षट् प्रागाधमिति (*pratyu ṣaṭ prāgādhamiti*). The sūkta is used in the Prātaranuvāka, in the Uṣasya (Uṣas) rite in the Bārhata metre, and in the Āśvina-śastra. The sūtra says: प्रत्यु अदर्शि सह वामेनेति बार्हतं (*pratyu adarśi saha vāmeneti bārhataṃ*) (Ā. 4-14).
 
-Anuvāda: Five chapters of the fifth Aṣṭaka are completed so far, so we now begin the explanation of the sixth chapter. Since the ten sūktas of the fifth anuvāka of the seventh Maṇḍala were explained in the previous chapter, we now begin the commentary on the eleventh sūkta. This sūkta, beginning "Praty u ādarśi", is the eleventh sūkta in the fifth anuvāka of the seventh Maṇḍala. It has six Ṛks. Vasiṣṭha is its seer; the goddess Uṣas is its deity. Its odd-numbered Ṛks, that is Ṛks 1, 3, 5, are in Bṛhatī metre. Its even-numbered Ṛks, that is Ṛks 2, 6, 6, are in Satobṛhatī metre. **NOTE** In the Anukramaṇī it is said "Praty u ṣaṭ prāgāthaṃ". It is explained by the sūtra of the Āśvalāyana Śrauta-sūtra, "Praty u ādarśi saha vāmeneti bārhataṃ" (Ā. 4-14), that this sūkta is used, at the time of reciting the Prātaranuvāka mantras, for the Bṛhatī-metre Ṛks connected with the Upasya rite and for the Āśvina-śastra mantras.
+Anuvāda: Five chapters of the fifth Aṣṭaka are completed so far, so we now begin the explanation of the sixth chapter. Since the ten sūktas of the fifth anuvāka of the seventh Maṇḍala were explained in the previous chapter, we now begin the commentary on the eleventh sūkta. This sūkta, beginning "Praty u ādarśi", is the eleventh sūkta in the fifth anuvāka of the seventh Maṇḍala. It has six Ṛks. Vasiṣṭha is its seer; the goddess Uṣas is its deity. Its odd-numbered Ṛks, that is Ṛks 1, 3, 5, are in Bṛhatī metre. Its even-numbered Ṛks, that is Ṛks 2, 6, 6, are in Satobṛhatī metre. In the Anukramaṇī it is said "Praty u ṣaṭ prāgāthaṃ". It is explained by the sūtra of the Āśvalāyana Śrauta-sūtra, "Praty u ādarśi saha vāmeneti bārhataṃ" (Ā. 4-14), that this sūkta is used, at the time of reciting the Prātaranuvāka mantras, for the Bṛhatī-metre Ṛks connected with the Upasya rite and for the Āśvina-śastra mantras.
 
 Sūkta 81. Maṇḍala 7; Anuvāka 5; Sūkta 81. Aṣṭaka 5; Adhyāya 6; Varga 1. Number of Ṛks in the sūkta: 6. Seer: Vasiṣṭha. Deity: Uṣas. Metre: 1, 3, 5 Bṛhatī; 2, 4, 6 Satobṛhatī.
 
@@ -4337,7 +4337,7 @@ Maṇḍala 7; Anuvāka 6; Sūkta 91.
 Aṣṭaka 5; Adhyāya 6; Varga 13.
 Number of Ṛks in the sūkta: 7.
 Ṛṣi: Vasiṣṭha.
-Devatā: 1-3 Vāyu; 2, 4-7 Indra and Vāyu. **NOTE**
+Devatā: 1-3 Vāyu; 2, 4-7 Indra and Vāyu.
 Chandas: Triṣṭubh.
 
 #### Ṛk 1
@@ -9330,7 +9330,7 @@ This sūkta beginning संवत्सरं (*saṃvatsaraṃ*) is the fourte
 
 ##### Particulars
 
-Sūkta 103 (printed 1034). **NOTE**
+Sūkta 103 (printed 1034).
 Maṇḍala 7; Anuvāka 6; Aṣṭaka 5; Adhyāya 7; Varga 3, 4.
 Number of Ṛks in the sūkta: 10.
 Seer: Vasiṣṭha. Deity: the Maṇḍūkas (frogs). Metre: Ṛk 1 Anuṣṭubh; Ṛks 2–10 Triṣṭubh.
@@ -23982,7 +23982,6 @@ The wise adorer invokes you hither with praises, Aswins, for protection: sinless
 > आ । यत् । वां । योषणा । रथं । अतिष्ठत् । वाजिनीवसू इति वाजिनीऽवसू ।  
 > विश्वानि । अश्विना । युवं । प्र । धीतासि । अगच्छतं ॥ १८ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -26451,7 +26450,6 @@ Desiring strength, we call upon Agni for protection in battles ; upon him who is
 > स्वां । च । अग्ने । तन्वं । पिप्रयस्व । अस्मभ्यं । च । सौभगं । आ ।  
 > यजस्व ॥ १८ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -30579,7 +30577,7 @@ You, the praised of many, reign: you, single, have slain many enemies, in order 
 
 ##### Gist of the bhāṣya
 
-In the Abhiplava Ukthya rites, at the third pressing, in the Brahmaśastra, the trca beginning तं ते मदं (*taṃ te madaṃ*) is an optional stotriya. For it is taught in the sūtra: तं ते मदं गृणीमसि तम्मभि प्र गायत (*taṃ te madaṃ gṛṇīmasi tammabhi pra gāyata*), A. 7-8.**NOTE**
+In the Abhiplava Ukthya rites, at the third pressing, in the Brahmaśastra, the trca beginning तं ते मदं (*taṃ te madaṃ*) is an optional stotriya. For it is taught in the sūtra: तं ते मदं गृणीमसि तम्मभि प्र गायत (*taṃ te madaṃ gṛṇīmasi tammabhi pra gāyata*), A. 7-8.
 
 ### Printed p. 725
 

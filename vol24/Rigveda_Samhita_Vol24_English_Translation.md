@@ -1175,7 +1175,7 @@ In the Kannada: this sūkta beginning "o tyam ahve" is the second sūkta in the 
 
 are its deity. Its first, third and fifth Ṛks are in the Bṛhatī metre; the second, fourth and sixth Ṛks in the Satobṛhatī metre; the seventh in the Bṛhatī metre; the eighth in the Anuṣṭubh metre; the remaining four Ṛks are in the metre called Prāgātha Kākubha. In the Anukramaṇikā it is said: ओ त्यमाश्विनं त्रिप्रगाथादि बृहत्यनुष्टुबेकादश्याद्ये ककुम्मध्येज्योतिषी (*o tyamāśvinaṃ tripragāthādi bṛhatyanuṣṭubekādaśyādye kakummadhyejyotiṣī*) **GLOSS**. The first seven Ṛks of this sūkta are used, at the time of reciting the Prātaranuvāka mantras, for the Ṛks of Bṛhatī metre connected with the Āśvina rite and for the mantras of the Āśvina-śastra, as is explained by the sūtra of the Āśvalāyana Śrauta Sūtra, "o tyam ahva ā ratham iti sapta" (Ā. 4-15).
 
-Sūkta 22. Maṇḍala 8. Anuvāka 4. Sūkta 22. Aṣṭaka 6. Adhyāya 2. Vargas 5, 6, 7, 8. Number of Ṛks in the sūkta: 18. Seer: Sobhari Kāṇva. Deity: the Aśvins. Metre: 1-6, Prāgātha (the odd verses Bṛhatī, the even verses Satobṛhatī); 3, Bṛhatī **NOTE**; 8, Anuṣṭubh; 9, 10, 13-18, Prāgātha Kākubha; 11, Kakubh; 12, Madhye Jyotiḥ.
+Sūkta 22. Maṇḍala 8. Anuvāka 4. Sūkta 22. Aṣṭaka 6. Adhyāya 2. Vargas 5, 6, 7, 8. Number of Ṛks in the sūkta: 18. Seer: Sobhari Kāṇva. Deity: the Aśvins. Metre: 1-6, Prāgātha (the odd verses Bṛhatī, the even verses Satobṛhatī); 3, Bṛhatī; 8, Anuṣṭubh; 9, 10, 13-18, Prāgātha Kākubha; 11, Kakubh; 12, Madhye Jyotiḥ.
 
 #### Ṛk 1
 
@@ -1622,7 +1622,6 @@ Aswins, who are rich in rain, ascend your golden chariot, a storehouse (of weapo
 > याभिः । पक्थं । अवथः । याभिः । अध्रिगुं । याभिः । बभ्रुं । विजोषसं ।  
 > ताभिः । नः । मक्षु । तूयं । अश्विना । आ । गतं । भिषज्यतं । यत् । आतुरं ॥ १८ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -2088,7 +2087,7 @@ The sūkta beginning ईळिष्ट्वेति (*īḷiṣṭveti*) with
 
 ### Printed p. 44
 
-In the Kannada: this sūkta beginning ईळिष्ट (*īḷiṣṭa*) is the third sūkta in the fourth anuvāka. It has thirty Ṛks. Its seer is Viśvamanas, the son of the sage Vyaśva; Agni is the deity; the metre is Uṣṇik. In the Anukramaṇikā it is said: ईळिष्ट त्रिंशद्विश्वमना वैयश्व आग्नेयमौष्ठिहं ह (*īḷiṣṭa triṃśadviśvamanā vaiyaśva āgneyamauṣṭhihaṃ ha*) **GLOSS**. The use of this sūkta, at the time of reciting the Prātaranuvāka mantras, is for the Ṛks of Uṣṇik metre connected with the Āgneya rite and for the mantras of the Āśvina-śastra, as is explained by the sūtra of the Āśvalāyana Śrauta Sūtra, ईळिष्टा हीत्यौष्ठिहं (*īḷiṣṭā hītyauṣṭhihaṃ*) (A. 4-13). **NOTE**
+In the Kannada: this sūkta beginning ईळिष्ट (*īḷiṣṭa*) is the third sūkta in the fourth anuvāka. It has thirty Ṛks. Its seer is Viśvamanas, the son of the sage Vyaśva; Agni is the deity; the metre is Uṣṇik. In the Anukramaṇikā it is said: ईळिष्ट त्रिंशद्विश्वमना वैयश्व आग्नेयमौष्ठिहं ह (*īḷiṣṭa triṃśadviśvamanā vaiyaśva āgneyamauṣṭhihaṃ ha*) **GLOSS**. The use of this sūkta, at the time of reciting the Prātaranuvāka mantras, is for the Ṛks of Uṣṇik metre connected with the Āgneya rite and for the mantras of the Āśvina-śastra, as is explained by the sūtra of the Āśvalāyana Śrauta Sūtra, ईळिष्टा हीत्यौष्ठिहं (*īḷiṣṭā hītyauṣṭhihaṃ*) (A. 4-13).
 
 Sūkta 23. Maṇḍala 8. Anuvāka 4. Sūkta 23. Aṣṭaka 6. Adhyāya 2. Vargas 9, 10, 11, 12, 13, 14. Number of Ṛks in the sūkta: 30. Seer: Viśvamanas Vaiyaśva. Deity: Agni. Metre: Uṣṭik.
 
@@ -6658,7 +6657,6 @@ Adorable showerers (of benefits), bestow daily upon me (some) of that (wealth) w
 > यः । वां । यज्ञेभिः । आवृतः । अधिवस्त्रा । वधूः इव ।  
 > सपर्यंता । शुभे । चक्राते इति । अश्विना ॥ १४ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -9475,7 +9473,7 @@ Anuvāda: In the fifth Anuvāka of the eighth Maṇḍala there are twelve hymns
 
 The seer of this hymn is Manu, the son of Vivasvān. In this hymn the ninth and the fourteenth Ṛks are in the Anuṣṭup metre; the four Ṛks after the fifteenth are in the Paṅkti metre; the tenth Ṛk is in the metre called Pādanicṛt. The mark of this metre is that where a Ṛk has three feet, each foot of seven syllables, that Ṛk is in the metre Pādanicṛt. The remaining eleven Ṛks are in the Gāyatrī metre. In the first four Ṛks of this hymn the praise of the sacrifice and of the sacrificer is stated, so those Ṛks have that as deity; in the four Ṛks (5-9) beginning with या दंपती (*yā daṃpatī*) the subject is the couple, so those Ṛks have the couple as deity; in the remaining nine Ṛks the subject is the blessing of the couple, so those Ṛks have the blessing of the couple as deity. **NOTE** The Anukramaṇī says as quoted above.
 
-Sūkta 31. Maṇḍala 8, Anuvāka 5, Sūkta 31. Aṣṭaka 6, Adhyāya 2, Varga 38, 39, 40. Number of Ṛks in the sūkta: 18. Seer: Manu Vaivasvata. Deity: 1-4, the praise of the sacrifice and of the sacrificer; 5-9, the couple; 10-18, the blessings of the couple. Metre: 1-8, 11-13, Gāyatrī; 9, 19, Anuṣṭup; 10, Pādanicṛt; 15-18, Paṅkti. **NOTE**
+Sūkta 31. Maṇḍala 8, Anuvāka 5, Sūkta 31. Aṣṭaka 6, Adhyāya 2, Varga 38, 39, 40. Number of Ṛks in the sūkta: 18. Seer: Manu Vaivasvata. Deity: 1-4, the praise of the sacrifice and of the sacrificer; 5-9, the couple; 10-18, the blessings of the couple. Metre: 1-8, 11-13, Gāyatrī; 9, 19, Anuṣṭup; 10, Pādanicṛt; 15-18, Paṅkti.
 
 #### Ṛk 1
 
@@ -15473,7 +15471,7 @@ This hymn beginning यज्ञस्य हि (*yajñasya hi*) is the eighth 
 ### Printed p. 338
 And in the Śastra mantras recited by the priest called Acchāvāka at the morning pressing on the day of the sacrifice called Cāturviṃśika, the eighth Ṛk of this hymn, श्यावाश्वस्य (*śyāvāśvasya*), should be recited as the Paryāsa triplet. In other places also, such as the Ahargaṇa, from the second day onward, this mantra should be recited as the Paryāsa triplet, as explained by the Āśvalāyana Śrauta Sūtra in the sūtra श्यावाश्वस्य सुन्वत इति तृचाः पर्यासाः (*śyāvāśvasya sunvata iti tṛcāḥ paryāsāḥ*) (Ā. 7-2).
 
-Maṇḍala 8; Anuvāka 5; Sūkta 38 **NOTE**.
+Maṇḍala 8; Anuvāka 5; Sūkta 38.
 Aṣṭaka 6; Adhyāya 3; Varga 20, 21.
 Number of Ṛks in the hymn: 10.
 Seer: Śyāvāśva.
@@ -15864,7 +15862,7 @@ I invoke you both, Indra and Agni, as the sages have invoked you, for your prote
 
 ##### Gist of the bhāṣya
 
-I choose the protection of those two, Indra and Agni, who are accompanied by praise, and in whose honour the Gāyatra Sāman is praised. **NOTE**
+I choose the protection of those two, Indra and Agni, who are accompanied by praise, and in whose honour the Gāyatra Sāman is praised.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -17145,7 +17143,7 @@ Thus has a new hymn been addressed to Indra and Agni, as was done by my father, 
 
 ##### Gist of the bhāṣya
 
-The sūkta beginning अस्मा ऊ (*asmā ū*) is the eleventh sūkta and has ten Ṛks. The Anukramaṇī says of it that the ten are addressed to Varuṇa. The seer is Nābhāka, by continuation from the preceding. As it has been said that the metre is Mahāpāṅkta, this one too is Mahāpāṅkta. This sūkta and the one after it have Varuṇa as deity. The application (viniyoga) is by inference (laiṅgika). On the Cāturviṃśika day, at the midday pressing, in the Maitrāvaruṇa's recitation, after the Ārambhaṇīyā verses, the Nābhāka tṛca is to be recited, and it is laid down in the sūtra स क्षपः परि षस्वज इति मैत्रावरुणः (*sa kṣapaḥ pari ṣasvaja iti maitrāvaruṇaḥ*) (A. 7-2) **NOTE**. Or else the Nābhāka tṛca is the one beginning यः ककुभ (*yaḥ kakubha*); and it is laid down in the sūtra यः ककुभो निधारय इति वा (*yaḥ kakubho nidhāraya iti vā*) (A. 7-2).
+The sūkta beginning अस्मा ऊ (*asmā ū*) is the eleventh sūkta and has ten Ṛks. The Anukramaṇī says of it that the ten are addressed to Varuṇa. The seer is Nābhāka, by continuation from the preceding. As it has been said that the metre is Mahāpāṅkta, this one too is Mahāpāṅkta. This sūkta and the one after it have Varuṇa as deity. The application (viniyoga) is by inference (laiṅgika). On the Cāturviṃśika day, at the midday pressing, in the Maitrāvaruṇa's recitation, after the Ārambhaṇīyā verses, the Nābhāka tṛca is to be recited, and it is laid down in the sūtra स क्षपः परि षस्वज इति मैत्रावरुणः (*sa kṣapaḥ pari ṣasvaja iti maitrāvaruṇaḥ*) (A. 7-2). Or else the Nābhāka tṛca is the one beginning यः ककुभ (*yaḥ kakubha*); and it is laid down in the sūtra यः ककुभो निधारय इति वा (*yaḥ kakubho nidhāraya iti vā*) (A. 7-2).
 
 ##### Anuvāda
 
@@ -19744,7 +19742,6 @@ I worship Agni, the exhilarating invoker (of the gods), the priest. him who shin
 > प्रत्नं । होतारं । ईद्यं । जुष्टं । अग्निं । कविक्रतुं ।  
 > अध्वराणां । अभिश्रियं ॥ ६ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -21631,7 +21628,7 @@ Lord of might, we lean on you as the aged on a staff; waiting for you in the sac
 
 ##### विशेषविषयगळु (Special Topics)
 
-Explaining the meaning of the word रंभ (*raṃbha*), Yāska has given this etymology: रंभः पिनाकमिति दंडस्य । रंभ आरभंत एनं । आ त्वा रंभं न जिव्रयो ररंभ इत्यपि निगमो भवति । आरभामहे त्वा जीर्णा इव दंडं ॥ (*raṃbhaḥ pinākamiti daṃḍasya | raṃbha ārabhaṃta enaṃ | ā tvā raṃbhaṃ na jivrayo raraṃbha ityapi nigamo bhavati | ārabhāmahe tvā jīrṇā iva daṃḍaṃ ‖*) (2. 3-5). **NOTE**
+Explaining the meaning of the word रंभ (*raṃbha*), Yāska has given this etymology: रंभः पिनाकमिति दंडस्य । रंभ आरभंत एनं । आ त्वा रंभं न जिव्रयो ररंभ इत्यपि निगमो भवति । आरभामहे त्वा जीर्णा इव दंडं ॥ (*raṃbhaḥ pinākamiti daṃḍasya | raṃbha ārabhaṃta enaṃ | ā tvā raṃbhaṃ na jivrayo raraṃbha ityapi nigamo bhavati | ārabhāmahe tvā jīrṇā iva daṃḍaṃ ‖*) (2. 3-5).
 
 ### Printed p. 469
 
@@ -22667,7 +22664,7 @@ is what is said. In the Mahāvrateṣṭi, for the mantras of the Niṣkevalya �
 
 ##### Particulars
 
-Sūkta 46. Maṇḍala 8; Anuvāka 6; Sūkta 46. Aṣṭaka 6; Adhyāya 4; Varga 1, 2, 3, 4, 5, 6. Number of Ṛks in the hymn: 33. Seer: Vaśo 'śvaḥ. Deity: 1 20, 29-31, 33. Indraḥ; 21-24. Pṛthuśravasaḥ Kānītasya dānastutiḥ; 25-28, 32. Vāyuḥ. Metre: 1. Pādanicchat; 2 4, 6, 10, 23, 29, 33. Gāyatri; 5. Kakup; 7, 11, 19, 25, 27. Bṛhatī; 8. Anuṣṭup; 9, 26, 28. Satobṛhatī; 12. Viṣarītā; 13. Dvipādā Bṛhatī; 14. Pipilīkamadhyā; 15. Kakumnyaṅkuśirā; 16. Virāṭ; 17. Jagatī; 18. Upariṣvādahatī; 20. Viṣamapadā; 21, 22, 24, 32. Saṃktiḥ; 30. Dvipadā Virāṭ; 31. Usṭik. **NOTE**
+Sūkta 46. Maṇḍala 8; Anuvāka 6; Sūkta 46. Aṣṭaka 6; Adhyāya 4; Varga 1, 2, 3, 4, 5, 6. Number of Ṛks in the hymn: 33. Seer: Vaśo 'śvaḥ. Deity: 1 20, 29-31, 33. Indraḥ; 21-24. Pṛthuśravasaḥ Kānītasya dānastutiḥ; 25-28, 32. Vāyuḥ. Metre: 1. Pādanicchat; 2 4, 6, 10, 23, 29, 33. Gāyatri; 5. Kakup; 7, 11, 19, 25, 27. Bṛhatī; 8. Anuṣṭup; 9, 26, 28. Satobṛhatī; 12. Viṣarītā; 13. Dvipādā Bṛhatī; 14. Pipilīkamadhyā; 15. Kakumnyaṅkuśirā; 16. Virāṭ; 17. Jagatī; 18. Upariṣvādahatī; 20. Viṣamapadā; 21, 22, 24, 32. Saṃktiḥ; 30. Dvipadā Virāṭ; 31. Usṭik.
 
 #### Ṛk 1
 
@@ -25253,7 +25250,7 @@ The sūkta beginning स्वादोरभक्षि (*svādorabhakṣi*), 
 
 This sūkta beginning "Svādor abhakṣi" is the sixth sūkta in the sixth anuvāka. It contains fifteen Ṛks. The seer of this sūkta is named Pragātha Kāṇva; Soma is the deity; the fifth Ṛk of this sūkta is in the Jagatī metre, and the remaining Ṛks are in the Triṣṭubh metre. In the Anukramaṇikā it is said: स्वादोः पंचोना प्रगाथः सौम्यं त्रैष्टुभं पंचमी जगती (*svādoḥ paṃconā pragāthaḥ saumyaṃ traiṣṭubhaṃ paṃcamī jagatī*). The application of the sūkta is Laiṅgika.
 
-Maṇḍala 8; Anuvāka 6; Sūkta 48 **NOTE**. Aṣṭaka 6; Adhyāya 4; Varga 11, 12, 13. Number of Ṛks in the sūkta: 15. Seer: Pragātha Kāṇva. Deity: Soma. Metre: Ṛks 1–4, 6–15 Triṣṭubh; Ṛk 5 Jagatī.
+Maṇḍala 8; Anuvāka 6; Sūkta 48. Aṣṭaka 6; Adhyāya 4; Varga 11, 12, 13. Number of Ṛks in the sūkta: 15. Seer: Pragātha Kāṇva. Deity: Soma. Metre: Ṛks 1–4, 6–15 Triṣṭubh; Ṛk 5 Jagatī.
 
 #### Ṛk 1
 
@@ -26095,7 +26092,7 @@ This Ṛk त्वं नः सोम विश्वतः (*tvaṃ naḥ som
 
 ### Printed p. 567
 ## Sūkta 49 (Maṇḍala 8)
-**Vālakhilya Sūkta 1** **NOTE**
+**Vālakhilya Sūkta 1**
 **Bhāṣya**
 श्रुतिकंजार्थलक्ष्मीं यो विकासयति हृद्गतं (तां) । स पायात्सच्चिदानंदः सूर्यमंडलगो हरिः ॥ (*śrutikaṃjārthalakṣmīṃ yo vikāsayati hṛdgataṃ (tāṃ) | sa pāyātsaccidānaṃdaḥ sūryamaṃḍalago hariḥ ‖*)
 'अभि प्र वः' इति दशर्चं प्रथमं सूक्तं प्रस्कण्वस्यार्षमैंद्रं । अनुक्रांतं च- 'अभि प्र दश प्रस्कण्वः प्रागाधं तत्' इति । आयुजां बृहती छंदः । युजां सतोबृहती छंदः ! विनियोगः सूत्रादवगंतव्यः ॥ (*'abhi pra vaḥ ' iti daśarcaṃ prathamaṃ sūktaṃ praskaṇvasyārṣamaiṃdraṃ | anukrāṃtaṃ ca- 'abhi pra daśa praskaṇvaḥ prāgādhaṃ tat ' iti | āyujāṃ bṛhatī chaṃdaḥ | yujāṃ satobṛhatī chaṃdaḥ ! viniyogaḥ sūtrādavagaṃtavyaḥ ‖*)
@@ -30816,7 +30813,6 @@ Subject us not to a strong mortal enemy, nor to the malevolent; O most youthful,
 > पा॒हि नो॑ अग्न॒ एक॑या पा॒ह्यु१॒॑ १ त द्वि॒तीय॑या ।  
 > पा॒हि गी॒र्भिस्ति॒ सृभि॑रूर्जा० पते पा॒हि च॑त॒सृभि॑र्वसो ॥ ९ ॥
 
-**NOTE**
 
 ##### ॥ पदपाठः ॥ (Pada-pāṭha)
 
@@ -31433,7 +31429,7 @@ This sūkta, beginning उभयं शृणवत् (*ubhayaṃ śṛṇavat*
 
 - Sūkta 61. Maṇḍala 8. Anuvāka 7.
 - Aṣṭaka 6. Adhyāya 4. Varga 36, 37, 38, 39.
-- Number of Ṛks in the sūkta: 12 **NOTE**
+- Number of Ṛks in the sūkta: 12
 - Seer: भर्गः प्रागाथः (*bhargaḥ prāgāthaḥ*)
 - Deity: इंद्रः (*iṃdraḥ*)
 - Metre: प्रागाथं (*prāgāthaṃ*) (आयुजः बृहत्स्य युजः सतोब्बृहत्यः (*āyujaḥ bṛhatsya yujaḥ satobbṛhatyaḥ*))

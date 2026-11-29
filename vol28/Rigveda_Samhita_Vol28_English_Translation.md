@@ -2582,7 +2582,7 @@ Ya. Saṃ. 1-69-1 **NOTE**
 
 Describing this manifold origin of Agni, the present Ṛk praises him in the words दिवस्परि प्रथमं जज्ञे (*divaspari prathamaṃ jajñe*) and so on. Explaining the purport of this very mantra, the Śatapatha Brāhmaṇa says as follows:
 
-दिवस्परि प्रथमं जज्ञे अग्निरिति । प्राणो वै द्यौः प्राणाद्वा एष प्रथममजायतास्मद्वितीयं परि जातवेदा यदेनमदो द्वितीयं पुरुषविधोऽजनयत्तृतीयमप्सिति यदेनमदस्तृतीयमद्भोऽजनयन्नृमणा अजस्रमिति प्रजापतिर्वै नृमणा अग्निरजस्रमिंधान एनं जरते स्वाधीरिति यो वा एनमिंधे स एनं जनयते स्वाधीः ॥ (*divaspari prathamaṃ jajñe agniriti | prāṇo vai dyauḥ prāṇādvā eṣa prathamamajāyatāsmadvitīyaṃ pari jātavedā yadenamado dvitīyaṃ puruṣavidho 'janayattṛtīyamapsiti yadenamadastṛtīyamadbho 'janayannṛmaṇā ajasramiti prajāpatirvai nṛmaṇā agnirajasramiṃdhāna enaṃ jarate svādhīriti yo vā enamiṃdhe sa enaṃ janayate svādhīḥ ‖*) (Śa. Brā. 6-7-405) **NOTE**
+दिवस्परि प्रथमं जज्ञे अग्निरिति । प्राणो वै द्यौः प्राणाद्वा एष प्रथममजायतास्मद्वितीयं परि जातवेदा यदेनमदो द्वितीयं पुरुषविधोऽजनयत्तृतीयमप्सिति यदेनमदस्तृतीयमद्भोऽजनयन्नृमणा अजस्रमिति प्रजापतिर्वै नृमणा अग्निरजस्रमिंधान एनं जरते स्वाधीरिति यो वा एनमिंधे स एनं जनयते स्वाधीः ॥ (*divaspari prathamaṃ jajñe agniriti | prāṇo vai dyauḥ prāṇādvā eṣa prathamamajāyatāsmadvitīyaṃ pari jātavedā yadenamado dvitīyaṃ puruṣavidho 'janayattṛtīyamapsiti yadenamadastṛtīyamadbho 'janayannṛmaṇā ajasramiti prajāpatirvai nṛmaṇā agnirajasramiṃdhāna enaṃ jarate svādhīriti yo vā enamiṃdhe sa enaṃ janayate svādhīḥ ‖*) (Śa. Brā. 6-7-405)
 
 Agni was first born in the heavenly world. Breath (prāṇa) is what is called the heavenly world; that is, Agni's first manifestation is from breath. Agni, in the form of Jātavedas, was born a second time from us; the third time he was born from the waters. This same Agni is beneficial to men. This deathless Agni is Prajāpati, the primal cause of the whole world. Making this immortal Agni blaze, the sacrificer worships him in the form of meditation.
 
@@ -3786,7 +3786,6 @@ Then he called his son Bhṛgu and ordered: "Child, go about in all directions. 
 Once a rivalry arose, in the task of bearing the sacrifice, between the waters named Vasatīvarī, collected the previous day, and the waters named Ekadhanā, collected that morning. When discord arose among them, the smooth conduct of the sacrificial work was hindered. Then Bhṛgu, perceiving the discord of these waters, recited the mantra आपो न देवीरुप यंति (*āpo na devīrupa yaṃti*) (Ṛ. Saṃ. 1-82-2) and brought harmony among them. So it is stated.
 
 In sum, Bhṛgu's greatness, as one arisen from a divine portion and as a divine knower, is praised in many Śruti passages. In the Ṛk Saṃhitā he is famed as the author of the sūktas 99-5 and 10-19.
-**NOTE**
 
 Moreover, in the excellent conduct of the sacrifice Bhṛgu is praised as the model man for all human beings. For example—
 
@@ -3805,7 +3804,7 @@ The ṛṣis born in the lineage of this Bhṛgu, who was foremost in ritual and
 1. इटभार्गवः (*iṭabhārgavaḥ*) — Ṛ. Saṃ. 10-171
 2. कविर्भार्गवः (*kavirbhārgavaḥ*) — Ṛ. Saṃ. 9-43-49; 9-75-79
 3. कृत्स्नुर्भार्गवः (*kṛtsnurbhārgavaḥ*) — Ṛ. Saṃ. 8-79
-4. गृत्समदो भार्गवः (*gṛtsamado bhārgavaḥ*) (शौनकः (*śaunakaḥ*)) — Ṛ. Saṃ. 2.1-3; 2-843; 9-86-46-47-48 **NOTE**
+4. गृत्समदो भार्गवः (*gṛtsamado bhārgavaḥ*) (शौनकः (*śaunakaḥ*)) — Ṛ. Saṃ. 2.1-3; 2-843; 9-86-46-47-48
 5. च्यवनोभार्गवः (*cyavanobhārgavaḥ*) — Ṛ. Saṃ. 10-19
 6. जमदग्निर्भार्गवः (*jamadagnirbhārgavaḥ*) — Ṛ. Saṃ. 3-62-16, 17, 18; 8-101; 9-92; 9-95; 9-67-16, 17-18; 10-110; 10.137-6; 10-167
 7. नेमो भार्गवः (*nemo bhārgavaḥ*) — Ṛ. Saṃ. 8-100-1, 2, 3; 6-12

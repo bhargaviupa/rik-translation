@@ -493,7 +493,7 @@ Because Agni holds the foremost place in the performance of the sacrifice, which
 युंजंति ब्रध्नमरुषं चरंतं परि तस्तुषः । रोचंते रोचना दिवि ॥ (*yuṃjaṃti bradhnamaruṣaṃ caraṃtaṃ pari tastuṣaḥ | rocaṃte rocanā divi ‖*)
 (Ṛ. Saṃ. 1-6-1)
 
-the one god who is in the forms of Vāyu, Sūrya, Indra and the rest is praised in manifold forms. The stars are the special powers of this Agni, or of Indra who has the form of the Lord; thus the one principle in the form of light is praised. In many mantras such as मित्रो अग्निर्भवति (*mitro agnirbhavati*) (3-5-4-;)**NOTE**; त्वमग्ने वरुणो जायसे (*tvamagne varuṇo jāyase*) (5-3-1); त्वं वरुण उत मित्रो अग्ने (*tvaṃ varuṇa uta mitro agne*) (7-12-3); त्वमग्न इंद्रो वृषभः (*tvamagna iṃdro vṛṣabhaḥ*); त्वमग्ने राजा वरुणः (*tvamagne rājā varuṇaḥ*); त्वमग्ने त्वष्टा (*tvamagne tvaṣṭā*); त्वमग्ने रुद्रो असुरः (*tvamagne rudro asuraḥ*) (2-1-3 to 6), it is stated with precision that all the gods are only other forms of Agni.
+the one god who is in the forms of Vāyu, Sūrya, Indra and the rest is praised in manifold forms. The stars are the special powers of this Agni, or of Indra who has the form of the Lord; thus the one principle in the form of light is praised. In many mantras such as मित्रो अग्निर्भवति (*mitro agnirbhavati*) (3-5-4-;); त्वमग्ने वरुणो जायसे (*tvamagne varuṇo jāyase*) (5-3-1); त्वं वरुण उत मित्रो अग्ने (*tvaṃ varuṇa uta mitro agne*) (7-12-3); त्वमग्न इंद्रो वृषभः (*tvamagna iṃdro vṛṣabhaḥ*); त्वमग्ने राजा वरुणः (*tvamagne rājā varuṇaḥ*); त्वमग्ने त्वष्टा (*tvamagne tvaṣṭā*); त्वमग्ने रुद्रो असुरः (*tvamagne rudro asuraḥ*) (2-1-3 to 6), it is stated with precision that all the gods are only other forms of Agni.
 
 ### Printed p. 9
 
@@ -3561,7 +3561,7 @@ Aṣṭaka 4; Adhyāya 1; Varga 10.
 Number of ṛks in the sūkta: 5.
 Seer: Dvita Mṛktavāhā Ātreya.
 Deity: Agni.
-Metre: 1-4, anuṣṭubh; 4, paṅkti. **NOTE**
+Metre: 1-4, anuṣṭubh; 4, paṅkti.
 
 #### Ṛk 1
 
@@ -3894,7 +3894,6 @@ Unprosperous circumstances affect Vavri: may the accepter (of oblations) become 
 > जुहुरे । वि । चितयंतः । अस्यमिषं । नृण्णं । पांति ।  
 > आ । द्वळां । पुरं । विविशुः ॥ ३ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -5536,7 +5535,7 @@ The sūkta beginning "Agne pāvaka" is the twelfth sūkta and has nine Ṛks. Th
 
 ### Printed p. 134
 
-This sūkta, "Agne pāvaka", is the twelfth sūkta in the second anuvāka. It has nine Ṛks. The seers of this sūkta are those named Vasūyu; the deity is Agni; the metre is Gāyatrī. In the Anukramaṇikā it is said: "Agne, gāyatram". That this sūkta is used for reciting the Gāyatrī Ṛks connected with the Āgneya kratu in the recitation of the Prātaranuvāka mantras, and for reciting the mantras of the Āśvina-śastra, is explained by the Āśvalāyana Śrauta Sūtra: अग्ने पावक दूतं व इति सूक्ते (*agne pāvaka dūtaṃ va iti sūkte*) (A. 4-13) **NOTE**. And that at the time of the Ādhāna, when the first oblation in the second iṣṭi is offered, the Ṛk "Agne pāvaka" is to be used as the yājyā mantra, is explained by the Āśvalāyana Śrauta Sūtra: स नः पावक दीदिवोऽग्ने पावक रोचिषा (*sa naḥ pāvaka dīdivo 'gne pāvaka rociṣā*) (Ā. 2-1).
+This sūkta, "Agne pāvaka", is the twelfth sūkta in the second anuvāka. It has nine Ṛks. The seers of this sūkta are those named Vasūyu; the deity is Agni; the metre is Gāyatrī. In the Anukramaṇikā it is said: "Agne, gāyatram". That this sūkta is used for reciting the Gāyatrī Ṛks connected with the Āgneya kratu in the recitation of the Prātaranuvāka mantras, and for reciting the mantras of the Āśvina-śastra, is explained by the Āśvalāyana Śrauta Sūtra: अग्ने पावक दूतं व इति सूक्ते (*agne pāvaka dūtaṃ va iti sūkte*) (A. 4-13). And that at the time of the Ādhāna, when the first oblation in the second iṣṭi is offered, the Ṛk "Agne pāvaka" is to be used as the yājyā mantra, is explained by the Āśvalāyana Śrauta Sūtra: स नः पावक दीदिवोऽग्ने पावक रोचिषा (*sa naḥ pāvaka dīdivo 'gne pāvaka rociṣā*) (Ā. 2-1).
 
 ##### Particulars of the sūkta
 
@@ -6277,7 +6276,7 @@ Seer: विश्ववारात्रेयि (*viśvavārātreyi*).
 
 Deity: Agni.
 
-Metre: 1–3 Triṣṭubh; 2 Jagatī; 4 Anuṣṭubh; 5–6 Gāyatrī. **NOTE**
+Metre: 1–3 Triṣṭubh; 2 Jagatī; 4 Anuṣṭubh; 5–6 Gāyatrī.
 
 ### Printed p. 151
 
@@ -7877,7 +7876,7 @@ These devoted Maruts eulogise you with pious praise, and pour out to you the sac
 
 शेव इति सुखनाम शिष्यतेर्वकारो नामकरणोऽन्तस्थांतरोपलिंगी । विभाषितगुणः शिवमित्यप्यस्य भवति ॥ (*śeva iti sukhanāma śiṣyatervakāro nāmakaraṇo 'ntasthāṃtaropaliṃgī | vibhāṣitaguṇaḥ śivamityapyasya bhavati ‖*)
 
-(Ni. 18-18). **NOTE**
+(Ni. 18-18).
 
 The word *śeva* means happiness. This word is formed from the root *śiṣ*. How: the letter ṣ in the middle of the root *śiṣ* (*śiṣyati*) is counted as a semivowel. The semivowels are the letters ya, ra, la, va; of these semivowels the letter va takes the place of the letter ṣ. This is what is called *nāmakaraṇa*. Therefore, when the ṣ of the root *śiṣ* is dropped, only the letter *śi* remains. When the semivowel va is added to it as an affix, *śiva* results. When the guṇa comes to the letter *śi* and it becomes *śe*, the word *śeva* results. The meaning intended is that the word *śiva* is also in use.
 
@@ -9041,7 +9040,6 @@ May your steeds bring you both, Indra and Kutsa, riding in one chariot, to the w
 > अवस्युः ।  
 > विश्वे । ते । अत्र । मरुतः । सखायः । इंद्र । ब्रह्माणि । तविषीं । अवर्धन् ॥ १८ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -10670,7 +10668,7 @@ Sāyaṇa says: The second sūkta, अजातशत्रुमिति (*aj�
 
 Translation of the Anuvāda: This sūkta, Ajātaśatrum, is the second sūkta in the third anuvāka. There are nine ṛks in it. The seer of this sūkta is Saṃvaraṇa, son of Prajāpati; Indra is the deity; the ninth ṛk of this sūkta is in the Triṣṭubh metre and the remaining ṛks are in the Jagatī metre. In the Anukramaṇikā it is said: "Ajātaśatruṃ nava triṣṭubantam". The use in ritual is laiṅgika.
 
-Sūkta 31.**NOTE**
+Sūkta 31.
 
 Maṇḍala 5, Anuvāka 3, Sūkta 34.
 
@@ -11742,7 +11740,6 @@ Hero, lord of horses, may the the Soma ascend to your destructive jaw, as if to 
 > रथात् । अधि । त्वा । जरिता । सदावृध । कुवित् । नु । स्तोषत् । मघवन् ।  
 > पुरुर्वसुः ॥ २ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -12177,7 +12174,7 @@ In this Ṛk there is a description of Indra's wife following Indra, sitting wit
 
 ##### Gist of the bhāṣya
 
-The block gives only a word-by-word line of the second half of the Ṛk, with the number 4, and no explanation by Sāyaṇa. **NOTE**
+The block gives only a word-by-word line of the second half of the Ṛk, with the number 4, and no explanation by Sāyaṇa.
 
 ### Printed p. 298
 
@@ -12906,7 +12903,7 @@ Anuvāda: This sūkta आ याह्यद्रिभिः (*ā yāhyadribhi
 - Number of Ṛks in the sūkta: 9
 - Glory (mahimā): आत्म (*ātma*)
 - Deity: Ṛks 1-4 इंद्रः (*iṃdraḥ*); 5 सूर्यः (*sūryaḥ*); 6-9 अत्रिः (*atriḥ*)
-- Metre: Ṛks 1-3 उष्णिक् (*uṣṇik*); 4, 6-8 त्रिष्टुप् (*triṣṭup*); 5-9 अनुष्टुप् (*anuṣṭup*) **NOTE**
+- Metre: Ṛks 1-3 उष्णिक् (*uṣṇik*); 4, 6-8 त्रिष्टुप् (*triṣṭup*); 5-9 अनुष्टुप् (*anuṣṭup*)
 
 #### Ṛk 1
 
@@ -14245,7 +14242,7 @@ In this verse the Kaṇvas are entreated to praise Agni joined with the Maruts. 
 
 Sāyaṇa has cited just this Brāhmaṇa sentence. Because he was born from the waters, he became Āpya. But how does the derivation of the form Āptya arise? Sāyaṇa has given the answer elsewhere, that it is Vedic usage. Sentences such as त्रितस्तद्वेदात् (*tritastadvedāt*) and so on are the illustrations (1-105-9 etc.). That Agni too has manifested from the waters is well known, with accounts in many places. O Agni, you are kindled in the firmament, the abode of the waters (अग्ने अपां समिध्यसे दुरोणे (*agne apāṃ samidhyase duroṇe*)). (Ṛ. Saṃ. 3-25-5) When Agni, held by the waters, occupies them, then the streams of water, in the dwelling-place of Āditya, their place of origin, are pervaded by his rays and receive a new refinement. Afterwards Agni, who is in the form of lightning, unites and joins with the waters. (अपामुपस्थे विभृतः (*apāmupasthe vibhṛtaḥ*) Ṛ. Saṃ. 1-144-2).
 
-The hotṛ who knows the sky is stationed in the lap of the waters in the form of lightning (10-46-1). The Bhṛgu seers realised Agni, who stands in the midst of the waters, and established him among men. (10-46-2; 2-4-2). निधीयमानपमगूळ्मप्पु प्र मे देवानां व्रतपा उवाच ॥ (*nidhīyamānapamagūḷmappu pra me devānāṃ vratapā uvāca ‖*) The great seer who knew the secret of the gods told me that Agni is within the waters. (18-32-6)**NOTE**
+The hotṛ who knows the sky is stationed in the lap of the waters in the form of lightning (10-46-1). The Bhṛgu seers realised Agni, who stands in the midst of the waters, and established him among men. (10-46-2; 2-4-2). निधीयमानपमगूळ्मप्पु प्र मे देवानां व्रतपा उवाच ॥ (*nidhīyamānapamagūḷmappu pra me devānāṃ vratapā uvāca ‖*) The great seer who knew the secret of the gods told me that Agni is within the waters. (18-32-6)
 
 Thus the account that Agni too is born of the waters, and the account that Trita, being born of the waters, is Āptya, both tell in the same way of an origin from the waters of the firmament; so there is no doubt that both accounts convey the very nature of the lightning-fire.
 
@@ -14260,7 +14257,7 @@ Clothed in a garment of lightning, the son of the waters stands within the shini
 
 O Agni and Soma, you two are of like action. These shining star-systems, visible to our eyes, you two together have lifted up in the heaven. In sentences such as these, the relation between Agni and Soma is stated in the same way as the relation between Trita and Soma was shown above.
 
-8) Lastly, just as Trita is described as hidden in a place beyond sight, so Agni too is praised. त्वामग्ने अंगिरसो गुहा हितमन्वदिंदञ्छायाणं वनेवने । (*tvāmagne aṃgiraso guhā hitamanvadiṃdañchāyāṇaṃ vanevane |*) (Ṛ. Saṃ. 5.10-6) (Ṛ. Saṃ. 51-6)**NOTE**
+8) Lastly, just as Trita is described as hidden in a place beyond sight, so Agni too is praised. त्वामग्ने अंगिरसो गुहा हितमन्वदिंदञ्छायाणं वनेवने । (*tvāmagne aṃgiraso guhā hitamanvadiṃdañchāyāṇaṃ vanevane |*) (Ṛ. Saṃ. 5.10-6) (Ṛ. Saṃ. 51-6)
 
 O Agni, the Aṅgirases found you hidden in a secret place.
 
@@ -15292,7 +15289,6 @@ May Ila, the mother of the herd, and Urvashi, with the rivers, be favourable to 
 
 > सिसक्तु । नः । ऊर्जव्यस्य । पुष्पेः ॥ २८ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -15962,7 +15958,6 @@ Render transitory the riches of those who partake of enjoyment without giving sa
 > यः । वः । शमीं । शशमानस्य । निंदात् । तुच्छ्यान् । कामान् । करते ।  
 > सिस्विदानः ॥ १८ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -17926,7 +17921,7 @@ Viśvarūpa: this word is an epithet of an Asura. It is likewise an epithet of T
 
 अस्मभ्यं तत्वाष्ट्रं विश्वरूपमरंधयः साख्यस्य त्रिताय (*asmabhyaṃ tatvāṣṭraṃ viśvarūpamaraṃdhayaḥ sākhyasya tritāya*) (Ṛ. Saṃ. 2-11-19)
 
-त्वाष्ट्रस्य चिद्विश्वरूपस्य गोनामाचक्राणस्त्रीणि शीर्षा परा वर्क् । (*tvāṣṭrasya cidviśvarūpasya gonāmācakrāṇastrīṇi śīrṣā parā vark |*) (Ṛ. Saṃ. 18-8-9) **NOTE**
+त्वाष्ट्रस्य चिद्विश्वरूपस्य गोनामाचक्राणस्त्रीणि शीर्षा परा वर्क् । (*tvāṣṭrasya cidviśvarūpasya gonāmācakrāṇastrīṇi śīrṣā parā vark |*) (Ṛ. Saṃ. 18-8-9)
 
 In all such contexts the slaying of the Asura Viśvarūpa is narrated. These descriptions of Viśvarūpa, such as that he had three heads, six eyes and seven rays, show both his demonic nature and his divinity. As soon as this Viśvarūpa, who is an Asura, is slain, Vṛtra comes into being. At once Agni and Soma both come under the demonic power called Vṛtra. Indra and Tvaṣṭṛ are alarmed at this. Then Tvaṣṭṛ makes the thunderbolt for Indra. As soon as Indra raises the thunderbolt, Agni and Soma, both of whom were contained in
 
@@ -18998,7 +18993,7 @@ In these Ṛks the matter of the two dogs called Sārameya, the two pups of the 
 
 नाहं वेद भ्रातृत्वं नो स्वसृत्वमिंद्रो विदुरंगिरसश्च घोराः । गोकामा मे अच्छदयन् यदायमपात इत पणयो वरीयः ॥ (*nāhaṃ veda bhrātṛtvaṃ no svasṛtvamiṃdro viduraṃgirasaśca ghorāḥ | gokāmā me acchadayan yadāyamapāta ita paṇayo varīyaḥ ‖*)
 
-दूरमित पणयो वरीय उद्गावो यंतु मिनतीर्युतेन । बृहस्पतिर्या अविंदन्निगूळ्हाः सोमो ग्रावाण ऋषयश्च विप्राः ॥ (*dūramita paṇayo varīya udgāvo yaṃtu minatīryutena | bṛhaspatiryā aviṃdannigūḷhāḥ somo grāvāṇa ṛṣayaśca viprāḥ ‖*) (Ṛ. Saṃ. 10-18-1 to 11) **NOTE**
+दूरमित पणयो वरीय उद्गावो यंतु मिनतीर्युतेन । बृहस्पतिर्या अविंदन्निगूळ्हाः सोमो ग्रावाण ऋषयश्च विप्राः ॥ (*dūramita paṇayo varīya udgāvo yaṃtu minatīryutena | bṛhaspatiryā aviṃdannigūḷhāḥ somo grāvāṇa ṛṣayaśca viprāḥ ‖*) (Ṛ. Saṃ. 10-18-1 to 11)
 
 Its translation is given below. It is in the form of a conversation between the Paṇis and Saramā. Formerly the cows of Bṛhaspati were carried off by the Paṇis, the followers of Vala, and hidden in a secret place. Then, at Bṛhaspati's request, Indra sent the divine bitch Saramā to search for those cows. Searching for the cows, Saramā travelled a very long way, crossed a great river called Rasā that lay across the path, and came near the Paṇis. Then the Paṇis, knowing the purpose for which Saramā had come, held this conversation with her, with the thought of making friends with her:
 
@@ -19147,7 +19142,6 @@ May Surya, lord of seven steeds, arrive, for he has a distant goal (to reach) by
 
 #### Ṛk 10
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -20581,7 +20575,7 @@ Anuvāda: This sūkta beginning देवं वः (*devaṃ vaḥ*) is the fif
 
 ##### Gist of the bhāṣya
 
-The god, the shining Savitā, the sanctioner of all, I approach for you; that is, you. Or else this is the speech of the Hotṛ: now, for you the sacrificers, I come near. And I come near to Bhaga, the adorable god, who divides the delightful oblation, the wealth, for the man, the sacrificer. That Bhaga divides is well known; and the Śruti says: रायो विभक्ता संभरश्च वस्वः (*rāyo vibhaktā saṃbharaśca vasvaḥ*) (Ṛgve. 4. 17. 11) **NOTE**, and: भगो विभक्ता शवसा (*bhago vibhaktā śavasā*) (Ṛgve. 5. 46. 6) **NOTE**. Or else the genitive stands for the dative: dividing for the sacrificer the delightful wealth. O leaders, O Aśvins who enjoy much: day by day I turn you toward us, wishing for your friendship. The particle that follows is a filler. **NOTE**
+The god, the shining Savitā, the sanctioner of all, I approach for you; that is, you. Or else this is the speech of the Hotṛ: now, for you the sacrificers, I come near. And I come near to Bhaga, the adorable god, who divides the delightful oblation, the wealth, for the man, the sacrificer. That Bhaga divides is well known; and the Śruti says: रायो विभक्ता संभरश्च वस्वः (*rāyo vibhaktā saṃbharaśca vasvaḥ*) (Ṛgve. 4. 17. 11) **NOTE**, and: भगो विभक्ता शवसा (*bhago vibhaktā śavasā*) (Ṛgve. 5. 46. 6) **NOTE**. Or else the genitive stands for the dative: dividing for the sacrificer the delightful wealth. O leaders, O Aśvins who enjoy much: day by day I turn you toward us, wishing for your friendship. The particle that follows is a filler.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -21757,7 +21751,7 @@ In many contexts, even where only Mitra alone is indicated in the mantra, he is 
 
 In this Ṛk only Mitra is praised, and he too is addressed as Āditya.
 
-अथापि वरुणस्यैकस्य । अथा वयमादित्य व्रते तव । व्रतमिति कर्मनाम वृणोतीति सतः ॥ (*athāpi varuṇasyaikasya | athā vayamāditya vrate tava | vratamiti karmanāma vṛṇotīti sataḥ ‖*) (3. 2-13) **NOTE**
+अथापि वरुणस्यैकस्य । अथा वयमादित्य व्रते तव । व्रतमिति कर्मनाम वृणोतीति सतः ॥ (*athāpi varuṇasyaikasya | athā vayamāditya vrate tava | vratamiti karmanāma vṛṇotīti sataḥ ‖*) (3. 2-13)
 
 Just as Mitra is indicated, so even when the single deity Varuṇa is praised in a mantra, in that context too Varuṇa is called Āditya. For example—
 
@@ -22151,7 +22145,7 @@ The royal seer called Rathavīti Dārbhya, intending to perform a sacrifice, wen
 
 ### Printed p. 594
 
-and Taranta, and the king Purumīḷha. Taranta and Purumīḷha were both sons of the king Vidadaśva and were themselves seers. Both of them saluted the visiting father and son, honoured them and worshipped them. Then the women of the inner apartments also honoured them with gifts such as cows and horses. Śyāvāśva alone, grieving that he had not obtained a beautiful wife, was wandering in the forest when he met the host of the Maruts. Then, understanding that they were the Maruts, sons of Rudra and of divine portion, he praised them. He became the seer of the sūkta के ष्ठा नरः (*ke ṣṭhā naraḥ*) (Ṛ. Saṃ. 5-6-1) **NOTE**. Learning of this, Rathavīti, the son of Darbha, brought his daughter and prayed that he be forgiven for having earlier refused to give his daughter, and that, since Śyāvāśva was now a seer and so fit to accept his daughter, he should accept her. When Śyāvāśva and his father agreed to this, he then gave the maiden in marriage, preceded by the offering of arghya, pādya and the like. Then Śyāvāśva, in gratitude to Purumīḷha and the others for the help they had given him, saluted them and composed six Ṛks praising them. Among them,
+and Taranta, and the king Purumīḷha. Taranta and Purumīḷha were both sons of the king Vidadaśva and were themselves seers. Both of them saluted the visiting father and son, honoured them and worshipped them. Then the women of the inner apartments also honoured them with gifts such as cows and horses. Śyāvāśva alone, grieving that he had not obtained a beautiful wife, was wandering in the forest when he met the host of the Maruts. Then, understanding that they were the Maruts, sons of Rudra and of divine portion, he praised them. He became the seer of the sūkta के ष्ठा नरः (*ke ṣṭhā naraḥ*) (Ṛ. Saṃ. 5-6-1). Learning of this, Rathavīti, the son of Darbha, brought his daughter and prayed that he be forgiven for having earlier refused to give his daughter, and that, since Śyāvāśva was now a seer and so fit to accept his daughter, he should accept her. When Śyāvāśva and his father agreed to this, he then gave the maiden in marriage, preceded by the offering of arghya, pādya and the like. Then Śyāvāśva, in gratitude to Purumīḷha and the others for the help they had given him, saluted them and composed six Ṛks praising them. Among them,
 
 उत मेऽरपद्युवतिर्ममंदुषी प्रति श्यावाय वर्तनिं । वि रोहिता पुरुमीळ्याय येमतुर्विप्राय दीर्घयशसे ॥ (*uta me 'rapadyuvatirmamaṃduṣī prati śyāvāya vartaniṃ | vi rohitā purumīḷyāya yematurviprāya dīrghayaśase ‖*)
 
@@ -22245,7 +22239,7 @@ By these and similar Ṛks Indra and the Maruts are invited together and oblatio
 
 मरुद्भिः सह यत्रेंद्रो मरुत्वांस्तत्र सोऽभवत् । (*marudbhiḥ saha yatreṃdro marutvāṃstatra so 'bhavat |*)
 
-(Bṛ Ve. 4.56) **NOTE**
+(Bṛ Ve. 4.56)
 
 Further account of the Marut deities
 
@@ -22267,21 +22261,21 @@ Thus Yāska has given the derivation of the word Marut. Now we shall speak of th
 
 ### Printed p. 599
 
-These Marut deities have a very important place among the other deities. Thirty-three sūktas entirely, seven together with Indra, and one each with Agni and Pūṣan, thus a total of forty-two sūktas, praise them. Together they are one गण (*gaṇa*) or शर्धरु (*śardharu*) (1-37-1 and so on), and they are used in the plural only. In number they are said to be "thirty of sixty" (8-85.8) **NOTE** or "three of seven" (1-133-6; Ath. Saṃ. 13-1-13) **NOTE**. It is said many times that they were born (5-57-5 and so on). They are the sons of Rudra, and their very name is Rudras (1-39-4 and 7 and so on); sometimes they are called Rudriyas (1-38-7; 2.34-10 and so on); they are the children of Pṛśni (2.34-2, 5-52-16, 5-60-5, 6.66-3), and they are called many times पृश्निमातरः (*pṛśnimātaraḥ*) (those who have Pṛśni as mother) (1-23-10 and so on; Ath. Saṃ. 5-21-11). The cow called Pṛśni (5-52-16), or a cow in general (8-83-1), is their mother, and they are also called गोमातरः (*gomātaraḥ*) (1-85-3; compare 8-20.8). This cow is probably the cloud of various colours of the storm. Where it is said that cows with great udders come burning (2-34-5), that can be nothing other than the cloud with lightning and thunderbolts at the time of a storm. When they are born of Pṛśni, the Maruts are compared with Agni (6-66-1 to 3). The Maruts were born from the laughter of the lightning (1-23-12; compare 1-38-8). Agni gave them form or obtained them (6.3-8; 1-71-8). Vāyu placed them in the womb of the atmosphere (1-134-4), and they are children of the sky (11-77-2) **NOTE**, and heroes of the sky (वीराः (*vīrāḥ*) 1-64-4; 1.122-1; 5-54-10) or males of the sky (3.54-13; 5-59-6). In one place it is said that the sea is their mother (समुद्र मातरः (*samudra mātaraḥ*)) (10-78-6). In some other places it is said that they are self-born (1-1782: 5-87-2) **NOTE**.
+These Marut deities have a very important place among the other deities. Thirty-three sūktas entirely, seven together with Indra, and one each with Agni and Pūṣan, thus a total of forty-two sūktas, praise them. Together they are one गण (*gaṇa*) or शर्धरु (*śardharu*) (1-37-1 and so on), and they are used in the plural only. In number they are said to be "thirty of sixty" (8-85.8) **NOTE** or "three of seven" (1-133-6; Ath. Saṃ. 13-1-13) **NOTE**. It is said many times that they were born (5-57-5 and so on). They are the sons of Rudra, and their very name is Rudras (1-39-4 and 7 and so on); sometimes they are called Rudriyas (1-38-7; 2.34-10 and so on); they are the children of Pṛśni (2.34-2, 5-52-16, 5-60-5, 6.66-3), and they are called many times पृश्निमातरः (*pṛśnimātaraḥ*) (those who have Pṛśni as mother) (1-23-10 and so on; Ath. Saṃ. 5-21-11). The cow called Pṛśni (5-52-16), or a cow in general (8-83-1), is their mother, and they are also called गोमातरः (*gomātaraḥ*) (1-85-3; compare 8-20.8). This cow is probably the cloud of various colours of the storm. Where it is said that cows with great udders come burning (2-34-5), that can be nothing other than the cloud with lightning and thunderbolts at the time of a storm. When they are born of Pṛśni, the Maruts are compared with Agni (6-66-1 to 3). The Maruts were born from the laughter of the lightning (1-23-12; compare 1-38-8). Agni gave them form or obtained them (6.3-8; 1-71-8). Vāyu placed them in the womb of the atmosphere (1-134-4), and they are children of the sky (11-77-2), and heroes of the sky (वीराः (*vīrāḥ*) 1-64-4; 1.122-1; 5-54-10) or males of the sky (3.54-13; 5-59-6). In one place it is said that the sea is their mother (समुद्र मातरः (*samudra mātaraḥ*)) (10-78-6). In some other places it is said that they are self-born (1-1782: 5-87-2).
 
 They are brothers, but there is no distinction of elder or younger (5-59-6; 5-60-5), because all of them are of the same age (1-165-1). All of them grew up together (5-56-5, 7-58-1) and are of one mind (8-20-1 and 21). All have one birthplace (5-53-3) and one dwelling place (1-165-1; 7-56-1). They grew up in the sky, on the earth, in heaven (5.55-6) or in the three heavens (5-60-6). In one place (8-83-1 and 2) they are also called dwellers of the mountains. Indrāṇī is a friend to them. They mingle with Indrāṇī (10-86-9) and with Sarasvatī (7-96-2). Their relation is closest with the goddess रोदसी (*rodasī*). She, providing them the means of comfort, stands with them in their chariot (5-56-8) or stands at their side (6-66-6). In all five places where her name occurs she is in the company of the Maruts (compare 1-167-4 and 5). Therefore, like Sūryā for the Aśvins, she is regarded as their bride. For this reason they have the epithet भद्रजानयः (*bhadrajānayaḥ*) (those who have a beautiful
 
 ### Printed p. 600
 
-wife) (5-61-4), and the epithet of being compared to bridegrooms (5-60-4). And their being compared to bridegrooms (5-60-4) or to young lovers (10-78-6). The splendour of the Marut deities is mentioned again and again. They are of golden colour, of a brilliance bright like the sun, slightly red like a blazing fire (6 66-2; 7 59-11; 8-7-7); they shine like the flames of a fire (10 78-3). They are of the form of Agni or of the splendour of Agni (10-84-1, 3-26-5); they are compared to Agni in splendour (11 78-2) **NOTE**. They are like Agni (2-34-1) or like a kindled Agni (6-66-2); their very name is Agni (3-26-4); they are of the brilliance of serpents (हिभानवः (*hibhānavaḥ*) 1-172-1). They shine on the mountains (8-7-1). They are स्वभानु (*svabhānu*) (self-luminous, 1-37-2 and so on); this epithet is not said of any other gods. That they are radiant and blazing is said again and again (1-165-12 and so on). They have a special relation to lightning (5-54-2, 3 and 11; 1-64-5). When the Maruts pour out ghee, the lightnings look at the earth and smile (compare 1-168-8, 5.52-6). When the Maruts call the rain, the thunderbolt roars like a cow following her calf (7-56-13). So closely is lightning related to them that of the five places where the word lightning is used in a compound, all except one are together with the word Marut. They hold the thunderbolt in their hands (8-7-25; 5-54 11); the thunderbolt gives them great delight (5-54-3). They have spears in their hands. Here the spear (ऋष्टि (*ṛṣṭi*)) too must be the thunderbolt, because they have the epithet ऋष्टिविद्युत् (*ṛṣṭividyut*) (those who use the thunderbolt as a spear) (1-168-5, 5 52-13). In some other places it is said that their weapon is also an axe made of gold (8-7-22) (1-37-2, 1-88-3; 5.33-4; 5-57-2; 8-20-4). In one place it is said that they bear the thunderbolt weapon. In some places they are called bearers of bow and arrow (5.53-4, 5 57-2; 8-20-4 and 12) and once archers who shoot arrows, but this characteristic is rare in them. They are adorned with ornaments such as garlands (5-53-4). They wear golden girdles (5-55-6); like a wealthy man seeking marriage, they adorn their bodies with golden ornaments (5-60-4). Armlets or anklets are their personal ornament. Adorned with these ornaments they glitter like the star-studded sky or like the drops of rain falling from a cloud. They have spears on their shoulders, anklets on their feet, golden ornaments on their breasts, thunderbolts spitting embers in their hands, and golden helmets on their heads (5 54-11).
+wife) (5-61-4), and the epithet of being compared to bridegrooms (5-60-4). And their being compared to bridegrooms (5-60-4) or to young lovers (10-78-6). The splendour of the Marut deities is mentioned again and again. They are of golden colour, of a brilliance bright like the sun, slightly red like a blazing fire (6 66-2; 7 59-11; 8-7-7); they shine like the flames of a fire (10 78-3). They are of the form of Agni or of the splendour of Agni (10-84-1, 3-26-5); they are compared to Agni in splendour (11 78-2). They are like Agni (2-34-1) or like a kindled Agni (6-66-2); their very name is Agni (3-26-4); they are of the brilliance of serpents (हिभानवः (*hibhānavaḥ*) 1-172-1). They shine on the mountains (8-7-1). They are स्वभानु (*svabhānu*) (self-luminous, 1-37-2 and so on); this epithet is not said of any other gods. That they are radiant and blazing is said again and again (1-165-12 and so on). They have a special relation to lightning (5-54-2, 3 and 11; 1-64-5). When the Maruts pour out ghee, the lightnings look at the earth and smile (compare 1-168-8, 5.52-6). When the Maruts call the rain, the thunderbolt roars like a cow following her calf (7-56-13). So closely is lightning related to them that of the five places where the word lightning is used in a compound, all except one are together with the word Marut. They hold the thunderbolt in their hands (8-7-25; 5-54 11); the thunderbolt gives them great delight (5-54-3). They have spears in their hands. Here the spear (ऋष्टि (*ṛṣṭi*)) too must be the thunderbolt, because they have the epithet ऋष्टिविद्युत् (*ṛṣṭividyut*) (those who use the thunderbolt as a spear) (1-168-5, 5 52-13). In some other places it is said that their weapon is also an axe made of gold (8-7-22) (1-37-2, 1-88-3; 5.33-4; 5-57-2; 8-20-4). In one place it is said that they bear the thunderbolt weapon. In some places they are called bearers of bow and arrow (5.53-4, 5 57-2; 8-20-4 and 12) and once archers who shoot arrows, but this characteristic is rare in them. They are adorned with ornaments such as garlands (5-53-4). They wear golden girdles (5-55-6); like a wealthy man seeking marriage, they adorn their bodies with golden ornaments (5-60-4). Armlets or anklets are their personal ornament. Adorned with these ornaments they glitter like the star-studded sky or like the drops of rain falling from a cloud. They have spears on their shoulders, anklets on their feet, golden ornaments on their breasts, thunderbolts spitting embers in their hands, and golden helmets on their heads (5 54-11).
 
-The chariots that the Marut deities use shine with lightning (1-88-1; -54-13) **NOTE**; they are made of gold (55-7-1) **NOTE**; the wheels or rims are of gold (1-64-11; 1-58-5). In them
+The chariots that the Marut deities use shine with lightning (1-88-1; -54-13); they are made of gold (55-7-1); the wheels or rims are of gold (1-64-11; 1-58-5). In them
 
 ### Printed p. 601
 
 there are weapons (5-57-6). There are water-jars (1-87-2). The horses that draw the chariot are brown (1-88 2; 5 57-4); they have golden hooves (8-7-27) and are swift as thought (1-85-4). These horses are spotted; their personal name is पृषदश्वरॆंदु (*pṛṣadaśvarèṃdu*) (those who have spotted horses). It is also said that mares are yoked to their chariot (1-39-6). It is said that they yoked the wind as a horse to their chariot (5-58-7).
 
-The Maruts are huge like the sky (5-57-4); they have measured heaven and earth (10-77-3). Their greatness is immeasurable (5-58-2); no one can know the limit of their power (1 167-9). They are young (1-64-2; 1-165-2; 5-42-15) and for them there is no old age (1-64-3). They are Asuras, full of energy, mighty, without impurity (1-64-2 and 12) and without dust (6-66-2). They are of terrible form (1 19-4) and of irritable nature (7-56-8); they are terrible (5-56-2 and 3, 7-58-2); they are fearsome like wild beasts (2-34-1 and so on); they are playful like children or calves (1-166-2; 7-56-16; 20-78-6) **NOTE**. They are like swans with dark backs (7-59.7). They are wild boars with tusks of iron (1-88-5); they are like lions (1-64-8).
+The Maruts are huge like the sky (5-57-4); they have measured heaven and earth (10-77-3). Their greatness is immeasurable (5-58-2); no one can know the limit of their power (1 167-9). They are young (1-64-2; 1-165-2; 5-42-15) and for them there is no old age (1-64-3). They are Asuras, full of energy, mighty, without impurity (1-64-2 and 12) and without dust (6-66-2). They are of terrible form (1 19-4) and of irritable nature (7-56-8); they are terrible (5-56-2 and 3, 7-58-2); they are fearsome like wild beasts (2-34-1 and so on); they are playful like children or calves (1-166-2; 7-56-16; 20-78-6). They are like swans with dark backs (7-59.7). They are wild boars with tusks of iron (1-88-5); they are like lions (1-64-8).
 
 They make a loud sound (1-169. 7 and so on). That sound is the thunder (1 23-11); it is also the sound of the blowing wind (7.56.3). When they come, it is as if the sky cries out in fear (8-7-26). They make the mountains tremble, and make the earth or the two worlds shake. They break into pieces the mountains or rocks that are the rims of the chariot (1-64 11; 5-52-9). It is when they come accompanied by the wind that they make the mountains tremble (8-7-4). They overturn trees and devour the forests like wild elephants (1-39-5, 1 64-7). The forests, afraid of them, bend down to the ground (5.60.2). Unobstructed like mountains, they throw down the creatures of heaven and earth (1-64-3). All creatures fear them (1-85.8). They move swiftly like a storm (10-78-3). They raise the dust upward in whirls (1-64-12]. They produce wind or the sound of the wind (7-56-3). They come together with the wind (8-7-3, 4 and 17); they make it their horse (5-58-7).
 
@@ -22824,7 +22818,6 @@ Whether they (abide) on the Parushni (river), or, purifying (all), they clothe t
 > आपथयः । विपथयः । अंतःसपथाः । अनुपथाः ।  
 > एतेभिः । मह्यं । नामभिः । यज्ञं । विस्तारः । ओहते ॥ १८ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -23174,15 +23167,15 @@ the opinion of some. And on the point that Pṛśni is the mother of the Maruts,
 
 पृश्निमातरः (*pṛśnimātaraḥ*): for this word the commentator has given the meaning "the sons of the earth, endowed with various colours". And as an example he has given the Ṛk
 
-पृश्नेः पुत्रा उपमासो रभिष्ठाः स्वय्या मत्या मरुतः सं मिमिक्षुः ॥ (*pṛśneḥ putrā upamāso rabhiṣṭhāḥ svayyā matyā marutaḥ saṃ mimikṣuḥ ‖*) (Ṛ. Saṃ. 53 59-53)**NOTE**
+पृश्नेः पुत्रा उपमासो रभिष्ठाः स्वय्या मत्या मरुतः सं मिमिक्षुः ॥ (*pṛśneḥ putrā upamāso rabhiṣṭhāḥ svayyā matyā marutaḥ saṃ mimikṣuḥ ‖*) (Ṛ. Saṃ. 53 59-53)
 
 and, in explaining that Ṛk, he has explained the words पृश्नेः पुत्राः (*pṛśneḥ putrāḥ*) as गोरूपाया अंतरिक्षस्य ना पुत्रस्थानीयाः (*gorūpāyā aṃtarikṣasya nā putrasthānīyāḥ*)**NOTE**, that is, the sons of the earth in the form of a cow, or of the deity of the atmosphere. Skandasvāmin has said: पृश्निरिति द्युनाम । द्यौर्माता येषां मरुतां ते पृश्निमातरः । दिवः पुत्रा इत्यर्थः ॥ (*pṛśniriti dyunāma | dyaurmātā yeṣāṃ marutāṃ te pṛśnimātaraḥ | divaḥ putrā ityarthaḥ ‖*). Pṛśni means heaven; the atmosphere ... sons, he has said.**NOTE** Since the movement of the Maruts is in the atmosphere itself, it is proper to say that they are born from it. Yāska has explained this word in the following way:
 
-स्वः । पृश्निः । नाकः । गौः : विष्टं । नभ इति षट् साधारणानि ॥ साधारणान्युत्तराणि दिवश्चादित्यस्य ॥ (*svaḥ | pṛśniḥ | nākaḥ | gauḥ : viṣṭaṃ | nabha iti ṣaṭ sādhāraṇāni ‖ sādhāraṇānyuttarāṇi divaścādityasya ‖*) (Ni. 3-15)**NOTE**
+स्वः । पृश्निः । नाकः । गौः : विष्टं । नभ इति षट् साधारणानि ॥ साधारणान्युत्तराणि दिवश्चादित्यस्य ॥ (*svaḥ | pṛśniḥ | nākaḥ | gauḥ : viṣṭaṃ | nabha iti ṣaṭ sādhāraṇāni ‖ sādhāraṇānyuttarāṇi divaścādityasya ‖*) (Ni. 3-15)
 
 That is, the six words स्वः (*svaḥ*), पृश्निः (*pṛśniḥ*), नाकः (*nākaḥ*), गौः (*gauḥ*), विष्टं (*viṣṭaṃ*) and नभः (*nabhaḥ*) are common words denoting heaven (दिवः (*divaḥ*)) and the Ādityas. And:
 
-पृश्निरादित्यो भवति । प्राश्नुत एनं वर्ण इति नैरुक्ताः । संस्पृष्टा रसान् ! संस्पृष्टा भासं ज्योतिषां ॥ संस्पृष्टो भासेति वा ॥ अथ द्यौः संसृष्टा ज्योतिभिः पुण्यकृद्भिस् ॥ (*pṛśnirādityo bhavati | prāśnuta enaṃ varṇa iti nairuktāḥ | saṃspṛṣṭā rasān ! saṃspṛṣṭā bhāsaṃ jyotiṣāṃ ‖ saṃspṛṣṭo bhāseti vā ‖ atha dyauḥ saṃsṛṣṭā jyotibhiḥ puṇyakṛdbhis ‖*) (Ni. 2-14)**NOTE**
+पृश्निरादित्यो भवति । प्राश्नुत एनं वर्ण इति नैरुक्ताः । संस्पृष्टा रसान् ! संस्पृष्टा भासं ज्योतिषां ॥ संस्पृष्टो भासेति वा ॥ अथ द्यौः संसृष्टा ज्योतिभिः पुण्यकृद्भिस् ॥ (*pṛśnirādityo bhavati | prāśnuta enaṃ varṇa iti nairuktāḥ | saṃspṛṣṭā rasān ! saṃspṛṣṭā bhāsaṃ jyotiṣāṃ ‖ saṃspṛṣṭo bhāseti vā ‖ atha dyauḥ saṃsṛṣṭā jyotibhiḥ puṇyakṛdbhis ‖*) (Ni. 2-14)
 
 Pṛśni means Āditya. Because excellent radiance pervades him all around, the Nairuktas (the authors of the Nirukta) say that Pṛśni means Āditya. संस्पष्टा रसान् (*saṃspaṣṭā rasān*)**NOTE** means स हि नित्यकालमेव रसानां संस्पष्टाभवति । अथास्यकर्म रसादानं । (*sa hi nityakālameva rasānāṃ saṃspaṣṭābhavati | athāsyakarma rasādānaṃ |*). Rasa means water; since he is the cause of
 
@@ -23489,7 +23482,7 @@ To me have they spoken ; they who came to me with radiant steeds to (drink) the 
 
 ##### Gist of the bhāṣya
 
-By this Ṛk he describes the form of the Maruts. O Maruts, those well-known self-radiances (स्वभानवः (*svabhānavaḥ*)) of yours are a support (श्रायाः (*śrāyāḥ*)) in your ornaments (अंजिषु (*aṃjiṣu*)); those that are in your weapons (वाशीषु (*vāśīṣu*)); those in your garlands (स्रक्षु (*srakṣu*)); those in your breast ornaments (रुक्मेषु (*rukmeṣu*)); and those in the bracelets (खादिषु (*khādiṣu*)) that stand on hands and feet. For two Vedic texts say: हस्तेषु खादिश्च कृतिश्च (*hasteṣu khādiśca kṛtiśca*) (Ṛ. Saṃ. 1.168.3)**NOTE** and पत्सु खादयः (*patsu khādayaḥ*) (Ṛ. Saṃ. 5.54.11). And those self-radiances that are a support in your chariots and bows. And there is the Vedic passage सुधन्वान इषुमंतः सुरथाः पृश्निमातरः (*sudhanvāna iṣumaṃtaḥ surathāḥ pṛśnimātaraḥ*) (Ṛ. Saṃ. 8.57.2)**NOTE**. "All these we praise" is to be supplied. Or else: the Maruts whose radiance is their own say, "We shall be a support on the occasion of ornaments; and those on the occasion of weapons"; so it is to be applied everywhere; the connection with the earlier part is "praise, seeing such as these". This is the saying of those same Maruts.
+By this Ṛk he describes the form of the Maruts. O Maruts, those well-known self-radiances (स्वभानवः (*svabhānavaḥ*)) of yours are a support (श्रायाः (*śrāyāḥ*)) in your ornaments (अंजिषु (*aṃjiṣu*)); those that are in your weapons (वाशीषु (*vāśīṣu*)); those in your garlands (स्रक्षु (*srakṣu*)); those in your breast ornaments (रुक्मेषु (*rukmeṣu*)); and those in the bracelets (खादिषु (*khādiṣu*)) that stand on hands and feet. For two Vedic texts say: हस्तेषु खादिश्च कृतिश्च (*hasteṣu khādiśca kṛtiśca*) (Ṛ. Saṃ. 1.168.3)**NOTE** and पत्सु खादयः (*patsu khādayaḥ*) (Ṛ. Saṃ. 5.54.11). And those self-radiances that are a support in your chariots and bows. And there is the Vedic passage सुधन्वान इषुमंतः सुरथाः पृश्निमातरः (*sudhanvāna iṣumaṃtaḥ surathāḥ pṛśnimātaraḥ*) (Ṛ. Saṃ. 8.57.2). "All these we praise" is to be supplied. Or else: the Maruts whose radiance is their own say, "We shall be a support on the occasion of ornaments; and those on the occasion of weapons"; so it is to be applied everywhere; the connection with the earlier part is "praise, seeing such as these". This is the saying of those same Maruts.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -24612,7 +24605,7 @@ Maruts, dispensers of rain, your strength is manifested when, haking the water-l
 
 वृक्षं (*vṛkṣaṃ*)—Here the word vṛkṣa is given the meaning of cloud: वृश्चते विदार्यत इति वृक्षो मेघः (*vṛścate vidāryata iti vṛkṣo meghaḥ*). For the sake of rain, that is, to pour down rain, Indra splits the clouds with his thunderbolt; and the Marut deities (the violently blowing winds) split, that is, scatter, the clouds gathered together in the atmosphere and make the rain fall. Therefore, because they are split for the sake of rain, the clouds are called trees, and the etymological sense of the word vṛkṣa is thus explained with reference to the cloud.
 इव (*iva*)—(कसनाइव (*kasanāiva*), चक्षुःइव (*cakṣuḥiva*)) **NOTE** The word has two or three meanings:
-अथ निपाताः । उच्चावचेष्वर्थेषु निपतंति । अप्युपमार्थेऽपि कर्मोपसंग्रहार्थेऽपि पदपूरणाः । तेषामेते चत्वार उपमार्थे भवंति । इवेति भाषायां च । अन्वध्यायञ्चाग्निरिवेंद्र इवेति ॥ (*atha nipātāḥ | uccāvaceṣvartheṣu nipataṃti | apyupamārthe 'pi karmopasaṃgrahārthe 'pi padapūraṇāḥ | teṣāmete catvāra upamārthe bhavaṃti | iveti bhāṣāyāṃ ca | anvadhyāyañcāgniriveṃdra iveti ‖*) (3 1-4) **NOTE**
+अथ निपाताः । उच्चावचेष्वर्थेषु निपतंति । अप्युपमार्थेऽपि कर्मोपसंग्रहार्थेऽपि पदपूरणाः । तेषामेते चत्वार उपमार्थे भवंति । इवेति भाषायां च । अन्वध्यायञ्चाग्निरिवेंद्र इवेति ॥ (*atha nipātāḥ | uccāvaceṣvartheṣu nipataṃti | apyupamārthe 'pi karmopasaṃgrahārthe 'pi padapūraṇāḥ | teṣāmete catvāra upamārthe bhavaṃti | iveti bhāṣāyāṃ ca | anvadhyāyañcāgniriveṃdra iveti ‖*) (3 1-4)
 Thus Yāska has given the explanation. Beginning with "now we shall explain the nature of the words called nipāta", and answering the question what nipātas are: certain words or letters, upasargas or indeclinables, that join with nouns and verbs, that is, with the subanta and tiṅanta words denoting agent and action, and produce many meanings, are called nipātas. Because they are used in many kinds of meanings (अनेकप्रकारेष्टर्थेषु निपतंतीति निपाताः (*anekaprakāreṣṭartheṣu nipataṃtīti nipātāḥ*)), they are called nipātas.
 ### Printed p. 665
 Of these nipātas, their use in meanings such as "and" and "comparison" is the more frequent. The four given below have the sense of comparison. Among them the word इव (*iva*) is used in the language, that is, in prose sentences not bound by metre or in modern Sanskrit, and also in chandas (the Ṛks). Thus, in अग्निरिव (*agniriva*) and इंद्र इव (*iṃdra iva*) the word is used in the sense of comparison. And it is also seen (इवोऽपि दृश्यते (*ivo 'pi dṛśyate*); sometimes it is without meaning, is the remainder of the sentence), as in सुविदुरिव (*suviduriva*), सुविज्ञायेतॆ इव (*suvijñāyetè iva*). In some contexts the word is used merely to fill out the sentence, without any specific meaning. In such contexts it has no meaning of any kind. In सुविदुरिव (*suviduriva*) the sense is only "is well known"; the word इव (*iva*) has no meaning.
@@ -25057,7 +25050,7 @@ Thus, for the fifth case-ending: here अस्मे (*asme*) means अस्�
 In this Ṛk the word अस्मे (*asme*) has the sense of the fifth case-ending, अस्मत् (*asmat*), "from our side".
 (6) ऊर्व इव पप्रथे कामो अस्मे ! अस्माकमित्यर्थः (*ūrva iva paprathe kāmo asme ! asmākamityarthaḥ*)
 Thus, for the sixth case-ending: here अस्मे (*asme*) means अस्माकं (*asmākaṃ*), "to us". To explain this meaning:
-आ नो भर भगमिंद्र द्युमंतं नि ते देष्णस्य धीमहि प्ररेके । ऊर्व इव पप्रथे कामो अस्मे तमा पृण वसुपते वसूनां ॥ (*ā no bhara bhagamiṃdra dyumaṃtaṃ ni te deṣṇasya dhīmahi prareke | ūrva iva paprathe kāmo asme tamā pṛṇa vasupate vasūnāṃ ‖*) (Ṛ. Saṃ. 3 31--19) **NOTE**
+आ नो भर भगमिंद्र द्युमंतं नि ते देष्णस्य धीमहि प्ररेके । ऊर्व इव पप्रथे कामो अस्मे तमा पृण वसुपते वसूनां ॥ (*ā no bhara bhagamiṃdra dyumaṃtaṃ ni te deṣṇasya dhīmahi prareke | ūrva iva paprathe kāmo asme tamā pṛṇa vasupate vasūnāṃ ‖*) (Ṛ. Saṃ. 3 31--19)
 In this Ṛk the word अस्मे (*asme*) has the sense of the sixth case-ending, अस्माकं (*asmākaṃ*), "our, to us".
 (7) अस्मे धत्त वसवो वसूनि । अस्मास्वित्यर्थः (*asme dhatta vasavo vasūni | asmāsvityarthaḥ*)
 Thus, for the seventh case-ending: here अस्मे (*asme*) means "in us". The example:
@@ -26933,7 +26926,6 @@ Its explanation can be given in this way.—
 > नृम्मा । शीर्षऽसु । आयुधा । रथेषु । वः । विश्वा । वः । श्रीः । अधि । तनूषु ।  
 > पिपिशे ॥ ३ ॥
 
-**NOTE**
 
 ### Printed p. 736
 
@@ -26983,7 +26975,7 @@ Lances rest, Maruts, upon your shoulders; strength (of) foe-destroy ing powor is
 
 In this Ṛk the ornaments worn by the Maruts and their special weapons are described. Likewise, in the Ṛk
 
-अंसेषु व ऋष्टयः पत्सु खादयो वक्षःसु रुक्मा मरुतो रथे शुभः । अग्निभ्राजसो विद्युतो गभस्योः शिप्राः शीर्षसु वितता हिरण्ययाः ॥ (*aṃseṣu va ṛṣṭayaḥ patsu khādayo vakṣaḥsu rukmā maruto rathe śubhaḥ | agnibhrājaso vidyuto gabhasyoḥ śiprāḥ śīrṣasu vitatā hiraṇyayāḥ ‖*) (Ṛ. Saṃ. 5-24-11)**NOTE**
+अंसेषु व ऋष्टयः पत्सु खादयो वक्षःसु रुक्मा मरुतो रथे शुभः । अग्निभ्राजसो विद्युतो गभस्योः शिप्राः शीर्षसु वितता हिरण्ययाः ॥ (*aṃseṣu va ṛṣṭayaḥ patsu khādayo vakṣaḥsu rukmā maruto rathe śubhaḥ | agnibhrājaso vidyuto gabhasyoḥ śiprāḥ śīrṣasu vitatā hiraṇyayāḥ ‖*) (Ṛ. Saṃ. 5-24-11)
 
 the description is, with a little more or less, the same as that of the present Ṛk.
 
@@ -27105,7 +27097,7 @@ Ho, Maruts, leaders (of rites), be propitious to us, you who are infinitely opul
 
 ### Printed p. 740
 
-हये नरो मरुतो मृळता नस्तु वीमघासो अमृता ऋतज्ञाः । (*haye naro maruto mṛḷatā nastu vīmaghāso amṛtā ṛtajñāḥ |*) (Ṛ. Saṃ. 5 57-8)**NOTE**
+हये नरो मरुतो मृळता नस्तु वीमघासो अमृता ऋतज्ञाः । (*haye naro maruto mṛḷatā nastu vīmaghāso amṛtā ṛtajñāḥ |*) (Ṛ. Saṃ. 5 57-8)
 
 हये जाये मनसा तिष्ठ घोरे वचांसि मिश्रा कृणवावहै नु । (*haye jāye manasā tiṣṭha ghore vacāṃsi miśrā kṛṇavāvahai nu |*) (Ṛ. Saṃ. 10-95-1)
 
@@ -27370,7 +27362,7 @@ Among the many kinds mentioned above, the Ṛks that are deity-mantras are of th
 
 कवयः:—क्रांतदर्शिनः मेधाविनो ना (*kavayaḥ:—krāṃtadarśinaḥ medhāvino nā*) Thus Sāyaṇa has given the meaning of this word. In some other places Sāyaṇa has explained the meaning of this word in two ways: first, following the Veda sentence ये वा अनूचानास्ते कवयः (*ye vā anūcānāste kavayaḥ*), as scholars who have studied the Veda together with its limbs; second, following the Nirukta sentence कविः, मनीषी (*kaviḥ, manīṣī*) (Ni. 3-15), as a wise man. The author of the Nirukta says:
 
-मेधावी कविः क्रांतदर्शनो भवति कवतेर्ना (*medhāvī kaviḥ krāṃtadarśano bhavati kavaternā*) (2 12-13)**NOTE**
+मेधावी कविः क्रांतदर्शनो भवति कवतेर्ना (*medhāvī kaviḥ krāṃtadarśano bhavati kavaternā*) (2 12-13)
 
 ### Printed p. 749
 
@@ -27378,7 +27370,7 @@ Thus the author of the Nirukta has stated the derivation of the word kavi. Deriv
 
 It may be said that the word kavi is useful for conveying the same distinctive nature that the words ऋषि, सुमेध, धीर, रेभ (*ṛṣi, sumedha, dhīra, rebha*) show. One who has the extraordinary and supernatural power of knowing all the doings of past, future and present times is the wise one; he is the seer, and he is the kavi. One who has this power is also fit for the creation of poetry in the form of hymns. Therefore the praiser also has names such as kavi and रेभ (*rebha*). In worldly literature and in treatises on poetics the words kavi and poem likewise stand for a name indicating an extraordinary power of this kind, but it is to be understood, according to the context, that the explanation there differs somewhat from this one. To make known the true nature of the kavi, the author of the Nirukta quotes the Ṛk
 
-विश्वा रूपाणि प्रति मुंचते कविः प्रासावीद्भद्रं द्विपदे चतुष्पदे । नि नाकमख्यत्सविता वरेण्योऽनु प्रयाणमुषसो वि राजति ॥ (*viśvā rūpāṇi prati muṃcate kaviḥ prāsāvīdbhadraṃ dvipade catuṣpade | ni nākamakhyatsavitā vareṇyo 'nu prayāṇamuṣaso vi rājati ‖*) (Ṛ. Saṃ. 5-8,2)**NOTE**
+विश्वा रूपाणि प्रति मुंचते कविः प्रासावीद्भद्रं द्विपदे चतुष्पदे । नि नाकमख्यत्सविता वरेण्योऽनु प्रयाणमुषसो वि राजति ॥ (*viśvā rūpāṇi prati muṃcate kaviḥ prāsāvīdbhadraṃ dvipade catuṣpade | ni nākamakhyatsavitā vareṇyo 'nu prayāṇamuṣaso vi rājati ‖*) (Ṛ. Saṃ. 5-8,2)
 
 and explains what nature of Savitṛ the word kavi, which is here an epithet of Savitṛ, shows. It is understood that this epithet belongs to Savitṛ because he brings to light all the forms of the world; that is, he has the power by his own might to light up those aspects that lie hidden and are not visible to the eye of the world, and to make them fall within the sight of the world. In this same sense the name kavi is well known also for the praiser, the one who praises. This idea is indicated in the Ṛk of the Ṛk-saṃhitā,
 
@@ -27730,7 +27722,7 @@ Ho, Maruts, leaders (of rites), be propitious to us, you who are infinitely opul
 
 हये देवा यूयमिदापयः स्थ ते मृळत नाधमानाय मह्यं (*haye devā yūyamidāpayaḥ stha te mṛḷata nādhamānāya mahyaṃ*) (Ṛ. Saṃ. 2-29-4)
 
-हये नरो मरुतो मृळता नस्तुवीमघासो अमृता ऋतज्ञाः (*haye naro maruto mṛḷatā nastuvīmaghāso amṛtā ṛtajñāḥ*) (Ṛ. Saṃ. 557-8)**NOTE**
+हये नरो मरुतो मृळता नस्तुवीमघासो अमृता ऋतज्ञाः (*haye naro maruto mṛḷatā nastuvīmaghāso amṛtā ṛtajñāḥ*) (Ṛ. Saṃ. 557-8)
 
 हये जाये मनसा शिष्ठ घोरे वचांसि मिश्रा कृणवावहै नु (*haye jāye manasā śiṣṭha ghore vacāṃsi miśrā kṛṇavāvahai nu*) (Ṛ. Saṃ. 10-95-1)
 
@@ -28257,7 +28249,7 @@ Like birds (that fly) in rows they pass along in their strength above the vast s
 so the Maruts, who have the same nature, also move in the highest regions of the atmosphere gathered together in rows: thus it is described.
 
 उभये यथा (*ubhaye yathā*) It is said here that both gods and men know that these Marut deities pour down rain. That men who are on the earth know the pouring of rain is natural. But as to how this becomes known to the gods, who dwell in heaven, it is said that they know it from the oblation that sacrificing sacrificers offer to the gods in the Āgrayaṇa and other Iṣṭis. On this subject the great sage Āśvalāyana has spoken thus:
-देवानां वृष्टिसंपूर्तिपरिज्ञानमाश्वलायनेनोक्तं—यदा वर्षस्य तृप्तः स्यादथाग्रयणेन यजेतेत्युपक्रम्यापि हि देवा आहुस्तृप्तो नूनं वर्षस्याग्रयणेन यजते । (*devānāṃ vṛṣṭisaṃpūrtiparijñānamāśvalāyanenoktaṃ—yadā varṣasya tṛptaḥ syādathāgrayaṇena yajetetyupakramyāpi hi devā āhustṛpto nūnaṃ varṣasyāgrayaṇena yajate |*) (A. 2.9)**NOTE**
+देवानां वृष्टिसंपूर्तिपरिज्ञानमाश्वलायनेनोक्तं—यदा वर्षस्य तृप्तः स्यादथाग्रयणेन यजेतेत्युपक्रम्यापि हि देवा आहुस्तृप्तो नूनं वर्षस्याग्रयणेन यजते । (*devānāṃ vṛṣṭisaṃpūrtiparijñānamāśvalāyanenoktaṃ—yadā varṣasya tṛptaḥ syādathāgrayaṇena yajetetyupakramyāpi hi devā āhustṛpto nūnaṃ varṣasyāgrayaṇena yajate |*) (A. 2.9)
 How the gods come to know of the rain is this: after the rain has fallen abundantly, it is the custom for the sacrificer who performs a sacrifice to perform the Iṣṭi called Āgrayaṇa and to offer in it oblations and the like for the gratification of the gods. By this the gods are gratified. Therefore it is explained here that the gods come to know of the pouring of rain that has taken place on the earth through the offering of oblations in the Āgrayaṇa Iṣṭi that the sacrificers perform.
 
 #### Ṛk 8
@@ -29882,7 +29874,7 @@ King Rathavīti, having given his daughter in marriage to the seer Śyāvāśva 
 
 **Introduction**
 
-In all the eleven sūktas from the 6th **NOTE** sūkta up to the 2nd, Mitra and Varuṇa are praised. A brief account of these deities is given here. The association of Mitra and Varuṇa is well known. Often both are praised together. Often there is a separate hymn addressed to Varuṇa alone. But it is rare for Mitra to be praised without Varuṇa. If it is true, as the commentator explains, that Mitra is the presiding deity of the day and Varuṇa the presiding deity of the night, then the association of the two is natural. In writing his commentary on the mantra 1-89-3, Sāyaṇa says अहरभिमानिनं देवं (*aharabhimāninaṃ devaṃ*)
+In all the eleven sūktas from the 6th sūkta up to the 2nd, Mitra and Varuṇa are praised. A brief account of these deities is given here. The association of Mitra and Varuṇa is well known. Often both are praised together. Often there is a separate hymn addressed to Varuṇa alone. But it is rare for Mitra to be praised without Varuṇa. If it is true, as the commentator explains, that Mitra is the presiding deity of the day and Varuṇa the presiding deity of the night, then the association of the two is natural. In writing his commentary on the mantra 1-89-3, Sāyaṇa says अहरभिमानिनं देवं (*aharabhimāninaṃ devaṃ*)
 
 ### Printed p. 828
 

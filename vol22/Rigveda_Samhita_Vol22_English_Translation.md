@@ -631,7 +631,6 @@ Sūkta 20. Maṇḍala 7; Anuvāka 2; Sūkta 20. Aṣṭaka 5; Adhyāya 3; Varga
 
 #### Ṛk 1
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -828,7 +827,6 @@ Opulent Indra, you have filled both heaven and earth with your magnitude, your e
 
 #### Ṛk 5
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -1037,7 +1035,6 @@ May the man who is dear to you, Indra, present (oblations) : may he be your frie
 
 #### Ṛk 9
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -1090,7 +1087,6 @@ For you, Maghavan, this showering soma ( libation ) cries aloud: to you the wors
 
 #### Ṛk 10
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -1209,7 +1205,6 @@ The bright sacrificial food mixed with curds and milk has been poured out : Indr
 
 #### Ṛk 2
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -1665,7 +1660,7 @@ Enable us, Indra, (to partake of) food granted by you, as well as those who, opu
 
 Sāyaṇa says: The sūkta of nine Ṛks beginning पिबा सोममिंद्र मंदतु त्वा (*pibā somamiṃdra maṃdatu tvā*) is the fifth sūkta. It is recorded in the Anukramaṇī: पिब नव वैराजमृतेऽस्तामिति (*piba nava vairājamṛte 'stāmiti*). Vasiṣṭha is the seer; the first eight Ṛks are in the Virāj metre and the ninth is Triṣṭubh; Indra is the deity. In the Daśarātra, on the fourth day, in the Niṣkevalya recitation, the six verses beginning पिबा सोममिंद्र (*pibā somamiṃdra*) are the Stotrīya-anurūpa verses; it is laid down in the sūtra वैराजं चेत्प्लुष्यं पिबा सोममिंद्र मंदतु त्वेति षट् स्तोत्रीयानुरूपाः (*vairājaṃ cetpluṣyaṃ pibā somamiṃdra maṃdatu tveti ṣaṭ stotrīyānurūpāḥ*) (Ā. 7 11). In the Mahāvrata too the first six Ṛks are used in the Niṣkevalya; it is laid down in the sūtra पिबा सोममिंद्र मंदतु त्वेति षट् (*pibā somamiṃdra maṃdatu tveti ṣaṭ*) (Ā. 5 3-10), and the first Ṛk is the yājyā of the Niṣkevalya recitation, as laid down in the sūtra पिबा सोममिंद्र मंदतु त्वेति याज्या (*pibā somamiṃdra maṃdatu tveti yājyā*) (Ā 5 15). On the fourth day, in the midday pressing, in the recitations of the Hotrakas, seven Virāj verses ending with a Triṣṭubh are made into triplets; there the four Ṛks beginning न ते गिरः (*na te giraḥ*) and the sūkta न ते गिरो (*na te giro*) are used, as laid down in the sūtra न ते गिरो अपि मृष्ये तुजस्य प्र वो महे महिवृधे भरध्वं (*na te giro api mṛṣye tujasya pra vo mahe mahivṛdhe bharadhvaṃ*) (Ā. 7 11). **NOTE**
 
-This sūkta beginning पिबा सोममिंद्र मंदतु त्वा (*pibā somamiṃdra maṃdatu tvā*) **NOTE**: Vasiṣṭha is the seer of this sūkta; Indra is the deity; the first eight Ṛks of this sūkta are in the Virāj metre; the ninth Ṛk is in the Triṣṭubh metre. In the Stotrīya-anurūpa of the Niṣkevalya recitation of the fourth day of the sacrifice called Daśarātra, the six Ṛks beginning पिबा सोममिंद्र (*pibā somamiṃdra*) are declared to be Stotrīya-anurūpa verses. Not only that: by the Stotra-sūtra वैराजं चेत्प्लुष्यं पिबा सोममिंद्र मंदतु त्वेति षट् स्तोत्रीयानुरूपाः (*vairājaṃ cetpluṣyaṃ pibā somamiṃdra maṃdatu tveti ṣaṭ stotrīyānurūpāḥ*) (Ā. 7. 11) the first six Ṛks of this sūkta are to be used as Stotrīya-anurūpa mantras, and in the Mahāvrata also मंदतु त्वेति षट् (*maṃdatu tveti ṣaṭ*) (Ā. 5. 3-10) the first Ṛk of this sūkta is to be used as a mantra of the Niṣkevalya recitation. By the sūtra of the Āśvalāyana Śrauta Sūtra पिबा सोममिंद्र मंदतु त्वेति याज्या (*pibā somamiṃdra maṃdatu tveti yājyā*) (Ā. 5. 15) it is extended. In the midday pressing of the fourth day, among the recitation mantras said in the recitations of the Hotrakas, seven Ṛks of the Virāj metre are made into three kṛtas and each priest must recite one kṛta (a kṛta means three Ṛks). Then the application of the four Ṛks of this sūkta beginning न ते गिरः (*na te giraḥ*) (7.6.8) **NOTE** is explained by the Āśvalāyana Śrauta
+This sūkta beginning पिबा सोममिंद्र मंदतु त्वा (*pibā somamiṃdra maṃdatu tvā*) **NOTE**: Vasiṣṭha is the seer of this sūkta; Indra is the deity; the first eight Ṛks of this sūkta are in the Virāj metre; the ninth Ṛk is in the Triṣṭubh metre. In the Stotrīya-anurūpa of the Niṣkevalya recitation of the fourth day of the sacrifice called Daśarātra, the six Ṛks beginning पिबा सोममिंद्र (*pibā somamiṃdra*) are declared to be Stotrīya-anurūpa verses. Not only that: by the Stotra-sūtra वैराजं चेत्प्लुष्यं पिबा सोममिंद्र मंदतु त्वेति षट् स्तोत्रीयानुरूपाः (*vairājaṃ cetpluṣyaṃ pibā somamiṃdra maṃdatu tveti ṣaṭ stotrīyānurūpāḥ*) (Ā. 7. 11) the first six Ṛks of this sūkta are to be used as Stotrīya-anurūpa mantras, and in the Mahāvrata also मंदतु त्वेति षट् (*maṃdatu tveti ṣaṭ*) (Ā. 5. 3-10) the first Ṛk of this sūkta is to be used as a mantra of the Niṣkevalya recitation. By the sūtra of the Āśvalāyana Śrauta Sūtra पिबा सोममिंद्र मंदतु त्वेति याज्या (*pibā somamiṃdra maṃdatu tveti yājyā*) (Ā. 5. 15) it is extended. In the midday pressing of the fourth day, among the recitation mantras said in the recitations of the Hotrakas, seven Ṛks of the Virāj metre are made into three kṛtas and each priest must recite one kṛta (a kṛta means three Ṛks). Then the application of the four Ṛks of this sūkta beginning न ते गिरः (*na te giraḥ*) (7.6.8) is explained by the Āśvalāyana Śrauta
 
 ### Printed p. 27
 
@@ -4935,7 +4930,7 @@ as is stated in the fifth Āraṇyaka of the Aitareya-āraṇyaka by the passage
 
 on the side of the Rathantara-sāman, the Pragātha mantra beginning अभि त्वा शूर (*abhi tvā śūra*) is to be recited as the Stotriya mantras, as is explained by the sūtra of the Āśvalāyana-śrauta-sūtra अभि त्वा शूर नोनुमोऽभि त्वा पूर्व पीतये इति प्रगाथौ स्तोत्रियानुरूपौ (*abhi tvā śūra nonumo 'bhi tvā pūrva pītaye iti pragāthau stotriyānurūpau*) (Ā. Sū. 7-15?). **NOTE** This Pragātha mantra is to be recited for the Āśvina-śastra mantras also, as is explained by the sūtra of the Āśvalāyana-śrauta-sūtra अभि त्वा शूर नोनुमो बहवः सूरचक्षसः इति प्रगाथाः (*abhi tvā śūra nonumo bahavaḥ sūracakṣasaḥ iti pragāthāḥ*) (Ā. Sū. 6-5). In the Mahāvrata rite, when the Niṣkevalya-śastra mantras are recited, this Pragātha mantra is to be recited on the southern side, as is stated by the passage of the fifth Āraṇyaka of the Aitareya-āraṇyaka अभि त्वा शूर नोनुमोऽभि त्वा पूर्वपीतये इति रथंतरस्य स्तोत्रियानुरूपौ प्रगाथौ (*abhi tvā śūra nonumo 'bhi tvā pūrvapītaye iti rathaṃtarasya stotriyānurūpau pragāthau*) (Ai. Ā. 5-2-2). **NOTE** Among the Āśvina-śastra mantras also the Pragātha mantra इंद्र क्रतुं नः (*iṃdra kratuṃ naḥ*) (Ṛks 26-27) is to be recited, as is explained by the sūtra of the Āśvalāyana-śrauta-sūtra इंद्र क्रतुं न आ भराभि त्वा शूर नोनुमः (*iṃdra kratuṃ na ā bharābhi tvā śūra nonumaḥ*) (Ā. Sū. 6-5). On the day of the sacrifice called Cāturviṃśika, at the midday pressing, among the śastra mantras recited by the priest called Brāhmaṇācchaṃsi, the Pragātha mantra mentioned above is to be recited as the alternative Stotriya Pragātha mantra, as is explained by the sūtra of the Āśvalāyana-śrauta-sūtra इंद्र क्रतुं न आ भरेंद्र ज्येष्ठं न आ भर (*iṃdra kratuṃ na ā bhareṃdra jyeṣṭhaṃ na ā bhara*) (Ā. Sū. 7-4).
 
-Sūkta 32. Maṇḍala 7; Anuvāka 2; Sūkta 32. Aṣṭaka 5; Adhyāya 3; Varga 17, 18, 19, 20, 21. Number of Ṛks in the sūkta: 26. **NOTE** Seer: Vasiṣṭha for Ṛks 1-25 and the latter half of 26 and 27; Vasiṣṭha or Śakti for the first half of 26. Deity: Indra. Metre: Ṛks 1, 2, 4-27, Pragātha (odd Ṛks Bṛhatī, even Ṛks Satobṛhatī); Ṛk 3, Dvipadā.
+Sūkta 32. Maṇḍala 7; Anuvāka 2; Sūkta 32. Aṣṭaka 5; Adhyāya 3; Varga 17, 18, 19, 20, 21. Number of Ṛks in the sūkta: 26. Seer: Vasiṣṭha for Ṛks 1-25 and the latter half of 26 and 27; Vasiṣṭha or Śakti for the first half of 26. Deity: Indra. Metre: Ṛks 1, 2, 4-27, Pragātha (odd Ṛks Bṛhatī, even Ṛks Satobṛhatī); Ṛk 3, Dvipadā.
 
 #### Ṛk 1
 
@@ -5847,7 +5842,6 @@ The prompt offerer (of praise), with solemn rites combined, acquires food : I be
 
 #### Ṛk 21
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -12940,7 +12934,6 @@ The name of the deity Apāṃnapāt is recited together with many deities. He is
 > शतपवित्राः । स्वधया । मदंतीः । देवीः । देवानां । अपि । यंति । पाथः ।  
 > ताः । इंद्रस्य । न । मिनंति । व्रतानि । सिंधुभ्यः । हव्यं । घृतवत् । जुहोत ॥ ४ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 

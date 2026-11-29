@@ -14,7 +14,7 @@ All the ṛks of the ninth maṇḍala, which praise Soma, who is self-purified 
 
 The Pāvamānī sūktas, acquired by the ṛṣis who had Madhucchandas as their origin, are the essence of all the Vedas. It is in praise of the greatness of all these sūktas that it is said that Sarasvatī provides the utmost happiness to those who recite and study these Pāvamānī sūktas, the essence of all the Vedas.
 
-"Austerity of the utmost power should be performed," Indra instructed the ṛṣis. Desiring an excellent world, they performed austerity. As a result they recited the Pāvamānī sūktas praising Soma. Those who recite these sūktas with a purified heart purify the elders and the younger ones of their lineage and become pure themselves. All sins are destroyed. "पावमान्यः परं ब्रह्म शुक्रं ज्योतिः सनातनं (*pāvamānyaḥ paraṃ brahma śukraṃ jyotiḥ sanātanaṃ*)" (Bṛ. De. 6-14-) **NOTE** The Pāvamānī sūktas are of the nature of the Supreme Brahman. They are the supreme light. It is eternal. For those who recite these Pāvamānī sūktas, of the form of divine light, with a heart given to meditation, the most excellent good destination is obtained — thus, and so on, the Bṛhaddevatā statements praise.
+"Austerity of the utmost power should be performed," Indra instructed the ṛṣis. Desiring an excellent world, they performed austerity. As a result they recited the Pāvamānī sūktas praising Soma. Those who recite these sūktas with a purified heart purify the elders and the younger ones of their lineage and become pure themselves. All sins are destroyed. "पावमान्यः परं ब्रह्म शुक्रं ज्योतिः सनातनं (*pāvamānyaḥ paraṃ brahma śukraṃ jyotiḥ sanātanaṃ*)" (Bṛ. De. 6-14-) The Pāvamānī sūktas are of the nature of the Supreme Brahman. They are the supreme light. It is eternal. For those who recite these Pāvamānī sūktas, of the form of divine light, with a heart given to meditation, the most excellent good destination is obtained — thus, and so on, the Bṛhaddevatā statements praise.
 
 This maṇḍala, which praises Soma, has one hundred and fourteen sūktas and consists of seven anuvākas. Divided according to the metres, it is as follows.
 
@@ -54,7 +54,7 @@ described, Soma is described in just the same way as the position, held by the M
 The Soma that is food for the gods is none other than the Moon. When the Moon is not seen in the atmosphere, either in the east or in the west, then the meaning is that he has come down to the earth. Having descended to the earth, he enters the waters and the herbs in the form of an embryo (garbha). The Moon, who in the form of the Moon is food for the gods, becomes, on the earth, the cause of the nourishment of the herbs and the like, and so is both food and the cause of food for the creatures of the earth. Because on the days when he is not seen in the atmosphere he dwells with us on earth (अमा (*amā*)—वस् (*vas*): dwelling together), those days are named Amāvāsyā; such a context describes the fortnightly movement of the Moon. This same movement is described in the Ṛksaṃhitā also in this way.
 
 सं दक्षेण मनसा जायते कविर्यतस्य गर्भो निहितो यमा परः । यूना ह संता प्रथमं विजज्ञतुर्गुहा हितं जनिम नेममुद्यतं ॥ (*saṃ dakṣeṇa manasā jāyate kaviryatasya garbho nihito yamā paraḥ | yūnā ha saṃtā prathamaṃ vijajñaturguhā hitaṃ janima nemamudyataṃ ‖*)
-(Ṛ. Saṃ. 9-68- **NOTE**
+(Ṛ. Saṃ. 9-68-
 
 In ṛks of this kind it is stated that Soma himself, in the forms of the Sun and the Moon, undergoes revolution through day and night. Sāyaṇa has explained it: दिवा सूर्यः प्रादुर्भवति रात्र्य चंद्रमाः (*divā sūryaḥ prādurbhavati rātrya caṃdramāḥ*). Here only गुहा हितं (*guhā hitaṃ*) is a secret matter.
 
@@ -236,7 +236,7 @@ Therefore the prayer is,
 
 O Indra and Agni, may this Soma please you, so as to suffice for your all-pervasiveness" — in this sentence, the words गभीरं मनसे युवभ्यां (*gabhīraṃ manase yuvabhyāṃ*) and the like have many kinds of purport. From creation onwards, until the whole world is dissolved in Brahman and the blissful state of Brahman is brought about, it is this Soma that is the giver of vigour to Brahman, who is of the form of Indra and Agni. Soma is the primal cause of the dealings of the three worlds; Soma is the giver of bliss, which is of the form of liberation (mokṣa). Therefore,
 
-यत्र ज्योतिरजस्रं............तस्मिन्मां धेहि......... ....|| (*yatra jyotirajasraṃ............tasminmāṃ dhehi......... ....‖*) (Ṛ. Saṃ. 9-1-3-7) **NOTE** **GLOSS**
+यत्र ज्योतिरजस्रं............तस्मिन्मां धेहि......... ....|| (*yatra jyotirajasraṃ............tasminmāṃ dhehi......... ....‖*) (Ṛ. Saṃ. 9-1-3-7) **GLOSS**
 
 यत्रानंदाश्च मोदाश्च मुदः प्रमुद आसते । कामस्य यत्राप्ताः कामास्तत्र माममृतं कृधींद्रायेंदोपरिस्रव ॥ (*yatrānaṃdāśca modāśca mudaḥ pramuda āsate | kāmasya yatrāptāḥ kāmāstatra māmamṛtaṃ kṛdhīṃdrāyeṃdoparisrava ‖*)
 (Ṛ. Saṃ. 9, 113. 6-11) **GLOSS**
@@ -621,7 +621,7 @@ They have explained the greatness of Soma: that the Gāyatrī metre, assuming th
 
 (Ṛ. Saṃ. 9-1-1) **GLOSS**
 
-(Ṛ. Saṃ. 9-1-1)**NOTE**
+(Ṛ. Saṃ. 9-1-1)
 
 सोमं मन्यते पपिवान् यत्संपिषंत्योषधिं । सोमं यं ब्रह्माणो विदुर्न तस्याश्नाति कश्चन ॥ (*somaṃ manyate papivān yatsaṃpiṣaṃtyoṣadhiṃ | somaṃ yaṃ brahmāṇo vidurna tasyāśnāti kaścana ‖*)
 
@@ -677,7 +677,7 @@ Then the metre Triṣṭubh said that it would bring Soma, and sprang into the a
 
 (Ai. Brā. 13-26)
 
-(Ai. Brā. 13-26)**NOTE**
+(Ai. Brā. 13-26)
 
 Seeing that the metres Jagatī and Triṣṭubh had returned without the capacity to bring Soma, the gods went to the metre Gāyatrī and prayed: O Gāyatrī, you must bring Soma for us from heaven. Gāyatrī agreed that it should be so, and said to the gods: O gods, as you say, I shall go to heaven to bring Soma. But during the time of my journey, and so that I may return safely, you must recite the blessing mantras of benediction (स्वस्त्ययन (*svastyayana*)) and pray, for those who come, that I may return safely. Having said this, it assumed the form of the falcon bird and flew off by the path of the atmosphere. The gods agreed that it should be so, and kept reciting the benediction mantras that Gāyatrī might return safely. And which is that mantra? It is प्रा च च (*prā ca ca*)**NOTE**. Here pra is one mantra; ā is the second mantra; there are two letters ca to indicate the sense of joining the two together. The meaning of these mantras is: go safely to the place where Soma is, take it, and come back again safely. There is no better benediction mantra than this. Therefore, in the world, friends, kinsmen and others recite this mantra when they have to make a journey. It is well known that through the power of reciting this mantra, those who have travelled come back safe and reach home.
 
@@ -751,7 +751,7 @@ Since the Gāyatrī metre had come to have eight syllables, it became complete, 
 
 ### Printed p. 14
 
-But in return for that help, I too must have a share in the midday pressing. If you agree to that, I shall help you. Hearing this, the metre Triṣṭubh agreed that it should be so, and said: O Gāyatrī, I now have only three syllables. If your eight syllables are joined with them, I shall have eleven syllables, and so I shall have the strength to carry out the work. Accordingly Gāyatrī joined her eight syllables with the three syllables of the metre Triṣṭubh. Because this was done, the metre Triṣṭubh too became capable of carrying out the work at the midday pressing. Triṣṭubh agreed, saying that it should be so, to Gāyatrī's asking that she too should have a share in the midday pressing; this is right. Now what is Gāyatrī's share in the midday pressing? In the last part of the Marutvatīya and third śastra mantras recited at the time of the midday pressing, in the tṛca (a tṛca is 3 ṛks) beginning आ त्वा रथं यथोतये (*ā tvā rathaṃ yathotaye*) (Ṛ. Saṃ. 6-68-1)**NOTE**, and in the tṛca after it, विश्वासानरस्य वस्पतिः (*viśvāsānarasya vaspatiḥ*) (Ṛ. Saṃ. 8-68-4), two ṛks each are in the Gāyatrī metre. That is, in the tṛca आ त्वा रथं यथोतये (*ā tvā rathaṃ yathotaye*) the two ṛks तुविशुष्क तुविक्रतो (*tuviśuṣka tuvikrato*) and यस्य शे महिना महः (*yasya śe mahinā mahaḥ*) (Ṛ. Saṃ. 6-68-2, the 3rd ṛks), and in the second tṛca विश्वासानरस्य वस्पतिः (*viśvāsānarasya vaspatiḥ*) the two ṛks अभिष्टये सदावृधं (*abhiṣṭaye sadāvṛdhaṃ*) and परोमात्रम्यचेषं (*paromātramyaceṣaṃ*) (Ṛ. Saṃ. 6-68-, the 6th ṛks)**NOTE**, together make four mantras in the Gāyatrī metre in the pratipat tṛcas. Pratipat tṛca means the ṛks recited at the beginning. Further, the first ṛk of the tṛca recited at the end, called anucara, the mantra इदं वसो सुतमंधः (*idaṃ vaso sutamaṃdhaḥ*), is also in the Gāyatrī metre. Therefore the 4 ṛks of the Gāyatrī metre in the pratipat tṛcas and the 1 ṛk of the Gāyatrī metre in the anucara tṛca, in all 5 ṛks in the Gāyatrī metre, are in the midday pressing. These 5 ṛks are assigned as the share that should go to Gāyatrī in the midday pressing.
+But in return for that help, I too must have a share in the midday pressing. If you agree to that, I shall help you. Hearing this, the metre Triṣṭubh agreed that it should be so, and said: O Gāyatrī, I now have only three syllables. If your eight syllables are joined with them, I shall have eleven syllables, and so I shall have the strength to carry out the work. Accordingly Gāyatrī joined her eight syllables with the three syllables of the metre Triṣṭubh. Because this was done, the metre Triṣṭubh too became capable of carrying out the work at the midday pressing. Triṣṭubh agreed, saying that it should be so, to Gāyatrī's asking that she too should have a share in the midday pressing; this is right. Now what is Gāyatrī's share in the midday pressing? In the last part of the Marutvatīya and third śastra mantras recited at the time of the midday pressing, in the tṛca (a tṛca is 3 ṛks) beginning आ त्वा रथं यथोतये (*ā tvā rathaṃ yathotaye*) (Ṛ. Saṃ. 6-68-1)**NOTE**, and in the tṛca after it, विश्वासानरस्य वस्पतिः (*viśvāsānarasya vaspatiḥ*) (Ṛ. Saṃ. 8-68-4), two ṛks each are in the Gāyatrī metre. That is, in the tṛca आ त्वा रथं यथोतये (*ā tvā rathaṃ yathotaye*) the two ṛks तुविशुष्क तुविक्रतो (*tuviśuṣka tuvikrato*) and यस्य शे महिना महः (*yasya śe mahinā mahaḥ*) (Ṛ. Saṃ. 6-68-2, the 3rd ṛks), and in the second tṛca विश्वासानरस्य वस्पतिः (*viśvāsānarasya vaspatiḥ*) the two ṛks अभिष्टये सदावृधं (*abhiṣṭaye sadāvṛdhaṃ*) and परोमात्रम्यचेषं (*paromātramyaceṣaṃ*) (Ṛ. Saṃ. 6-68-, the 6th ṛks), together make four mantras in the Gāyatrī metre in the pratipat tṛcas. Pratipat tṛca means the ṛks recited at the beginning. Further, the first ṛk of the tṛca recited at the end, called anucara, the mantra इदं वसो सुतमंधः (*idaṃ vaso sutamaṃdhaḥ*), is also in the Gāyatrī metre. Therefore the 4 ṛks of the Gāyatrī metre in the pratipat tṛcas and the 1 ṛk of the Gāyatrī metre in the anucara tṛca, in all 5 ṛks in the Gāyatrī metre, are in the midday pressing. These 5 ṛks are assigned as the share that should go to Gāyatrī in the midday pressing.
 
 नाशक्कोज्जगत्येकाक्षरा तृतीयसवनमुद्यंतुं तां गायत्र्यब्रवीदायान्यपि मेऽत्रास्त्विति सा तथेत्यब्रवीज्जगती तां वै मैतैरेकादशभिरक्षरैरुपसंधे हीति तथेति तामुपसमदधादेतद्वै तद्गायत्र्यै तृतीयसवने यद्वैश्वदेवस्योत्तरे प्रतिपदो यश्चानुचरः सा द्वादशाक्षरा भूत्वा तृतीयसवनमुदयच्छत् ॥ (*nāśakkojjagatyekākṣarā tṛtīyasavanamudyaṃtuṃ tāṃ gāyatryabravīdāyānyapi me 'trāstviti sā tathetyabravījjagatī tāṃ vai maitairekādaśabhirakṣarairupasaṃdhe hīti tatheti tāmupasamadadhādetadvai tadgāyatryai tṛtīyasavane yadvaiśvadevasyottare pratipado yaścānucaraḥ sā dvādaśākṣarā bhūtvā tṛtīyasavanamudayacchat ‖*)
 
@@ -803,7 +803,7 @@ This bird, flying straight through the atmosphere at the speed of thought, follo
 
 (Ṛ. Saṃ. 4-26-7)
 
-(Ṛ. Saṃ. 4-26-7)**NOTE**
+(Ṛ. Saṃ. 4-26-7)
 
 This falcon brought Soma from the world of heaven and helped in the performance of thousands of sacrifices. Satisfied by drinking this Soma, Indra's prowess increased and he beat down all his enemies.
 
@@ -813,7 +813,7 @@ This falcon brought Soma from the world of heaven and helped in the performance 
 
 (Ṛ. Saṃ. 4-27-3)
 
-(Ṛ. Saṃ. 4-27-3)**NOTE**
+(Ṛ. Saṃ. 4-27-3)
 
 Having fetched the Soma, as the falcon was coming down from the atmosphere, expressing joy, Kṛśānu, one of the Soma guardians and an archer, also came down with the speed of thought, pursued it and shot an arrow at it with his bow.
 
@@ -993,7 +993,7 @@ Then the Hotṛ recites the three Ṛks:
 
 सोम यास्ते मयोभुव ऊतयः संति दाशुषे । ताभिर्नोऽविता भव ॥ इमं यज्ञमिदं वचो जुजुषाण उपागहि । सोम त्वं नो वृधे भव ॥ सोम गीर्भिष्ट्वा वयं वर्धयानो वचोविदः । सुमृळीको न आ विश ॥ (*soma yāste mayobhuva ūtayaḥ saṃti dāśuṣe | tābhirno 'vitā bhava ‖ imaṃ yajñamidaṃ vaco jujuṣāṇa upāgahi | soma tvaṃ no vṛdhe bhava ‖ soma gīrbhiṣṭvā vayaṃ vardhayāno vacovidaḥ | sumṛḷīko na ā viśa ‖*)
 
-(Ṛ. Saṃ. 1-90-9, 20, 21) (Ṛ. Saṃ. 1-91-9, 10, 11) **NOTE**
+(Ṛ. Saṃ. 1-90-9, 20, 21) (Ṛ. Saṃ. 1-91-9, 10, 11)
 
 These three Ṛks have Soma as their deity and are in the Gāyatrī metre. They are to be recited at the time of bringing the Soma. By reciting Ṛks in the Gāyatrī metre that praise the deity Soma himself and are dear to the deity Soma, it is as if the deity Soma were praised with his own mantras and with his own Gāyatrī metre, and so the deity Soma becomes prosperous, that is, becomes glad at heart. Here the substance that is brought is Soma, and the mantras that praise are those of which Soma is the deity. Therefore the mantras are said to be Soma's own. Since it was the Gāyatrī that brought the Soma, which was in heaven, to the earth, the Gāyatrī metre is regarded as Soma's own. This matter is stated in the Taittirīya Saṃhitā in the anuvāka beginning कद्रूश्च वै (*kadrūśca vai*) (Tai. Saṃ. 6-1-6). Therefore it is explained here that the three Ṛks mentioned above, and the Gāyatrī metre as well, are Soma's own.
 
@@ -1257,7 +1257,7 @@ The Jagatī, which consists of forty-eight syllables, is the metre of the third 
 
 If sluggishness comes at this time, then, addressing the Ādityas: "May my sacrifice not be cut off in the middle. May my span of life be lived out in full", if one prays thus, the sacrifice of life is not cut off but is carried out completely.
 
-एतद्दस्मै वै तद्विद्वानाह महिदास ऐतरेयः स किं म एतदुपतपसि योऽहमनेन न प्रेष्यामीति स ह षोडशं वर्षशतमजीवत्प्र ह षोडशं वर्षशतं जीवति य एवं वेद । (*etaddasmai vai tadvidvānāha mahidāsa aitareyaḥ sa kiṃ ma etadupatapasi yo 'hamanena na preṣyāmīti sa ha ṣoḍaśaṃ varṣaśatamajīvatpra ha ṣoḍaśaṃ varṣaśataṃ jīvati ya evaṃ veda |*) (Chā. U. 2-16-2) **NOTE**
+एतद्दस्मै वै तद्विद्वानाह महिदास ऐतरेयः स किं म एतदुपतपसि योऽहमनेन न प्रेष्यामीति स ह षोडशं वर्षशतमजीवत्प्र ह षोडशं वर्षशतं जीवति य एवं वेद । (*etaddasmai vai tadvidvānāha mahidāsa aitareyaḥ sa kiṃ ma etadupatapasi yo 'hamanena na preṣyāmīti sa ha ṣoḍaśaṃ varṣaśatamajīvatpra ha ṣoḍaśaṃ varṣaśataṃ jīvati ya evaṃ veda |*) (Chā. U. 2-16-2)
 
 ### Printed p. 45
 
@@ -1297,7 +1297,7 @@ In this savana all seven Ṛtvijs must recite Ṛks of the Gāyatrī metre only.
 
 2. The mantra to be recited by the Ṛtvij called Brāhmaṇācchaṃsī:
 
-इंद्र त्वा वृषभं वयं सुते सोमे हवामहे । स पाहि मध्यो अंधसः ॥ (*iṃdra tvā vṛṣabhaṃ vayaṃ sute some havāmahe | sa pāhi madhyo aṃdhasaḥ ‖*) (Ṛ. Saṃ. 3-40 1) **NOTE** **GLOSS**
+इंद्र त्वा वृषभं वयं सुते सोमे हवामहे । स पाहि मध्यो अंधसः ॥ (*iṃdra tvā vṛṣabhaṃ vayaṃ sute some havāmahe | sa pāhi madhyo aṃdhasaḥ ‖*) (Ṛ. Saṃ. 3-40 1) **GLOSS**
 
 3. The mantra to be recited by the Ṛtvij called Mitrāvaruṇa:
 
@@ -1335,7 +1335,7 @@ In this savana only mantras of the Triṣṭup metre are to be recited. Among th
 
 3. Brāhmaṇācchaṃsī:
 
-एवा पाहि प्रत्नथा मंदतु त्वा श्रुधि ब्रह्म नावृधस्वोत गीर्भिः । अविः सूर्यं कृणुहि पीपिहीषो जहि शत्वरभि गा इंद्र शृंधि ॥ (*evā pāhi pratnathā maṃdatu tvā śrudhi brahma nāvṛdhasvota gīrbhiḥ | aviḥ sūryaṃ kṛṇuhi pīpihīṣo jahi śatvarabhi gā iṃdra śṛṃdhi ‖*) (Ṛ. Saṃ. 6-17-2) **NOTE** **GLOSS**
+एवा पाहि प्रत्नथा मंदतु त्वा श्रुधि ब्रह्म नावृधस्वोत गीर्भिः । अविः सूर्यं कृणुहि पीपिहीषो जहि शत्वरभि गा इंद्र शृंधि ॥ (*evā pāhi pratnathā maṃdatu tvā śrudhi brahma nāvṛdhasvota gīrbhiḥ | aviḥ sūryaṃ kṛṇuhi pīpihīṣo jahi śatvarabhi gā iṃdra śṛṃdhi ‖*) (Ṛ. Saṃ. 6-17-2) **GLOSS**
 
 ### Printed p. 48
 
@@ -1365,7 +1365,7 @@ All the mantras to be recited at the time of this savana are in the Jagatī metr
 
 2. Paitravaraṇi **NOTE**:
 
-इंद्रावरुणा सुतपाविमं सुतं सोमं पिबतं मद्यं धृतव्रता । युवो रथो अध्वरं देवनीतये प्रति स्वसरमुप याति पीतये ॥ (*iṃdrāvaruṇā sutapāvimaṃ sutaṃ somaṃ pibataṃ madyaṃ dhṛtavratā | yuvo ratho adhvaraṃ devanītaye prati svasaramupa yāti pītaye ‖*) (Ṛ. Saṃ. 6 68-10) **NOTE** **GLOSS**
+इंद्रावरुणा सुतपाविमं सुतं सोमं पिबतं मद्यं धृतव्रता । युवो रथो अध्वरं देवनीतये प्रति स्वसरमुप याति पीतये ॥ (*iṃdrāvaruṇā sutapāvimaṃ sutaṃ somaṃ pibataṃ madyaṃ dhṛtavratā | yuvo ratho adhvaraṃ devanītaye prati svasaramupa yāti pītaye ‖*) (Ṛ. Saṃ. 6 68-10) **GLOSS**
 
 3. Brāhmaṇaccasi **NOTE**:
 
@@ -1739,7 +1739,7 @@ We shall briefly describe here the procedure to be followed when preparing the S
 
 ### Printed p. 70
 
-The Soma plant (the creepers) is of a brown, reddish (russet) or yellowish-red colour. Since it is said that the plant grown very high on the mountains is the best and that more juice can be extracted from it, they brought the Soma plant from the mountains themselves wherever possible. Among such mountains the one called Mūjavata was famous. The shoot of this Soma plant has the name अंस (*aṃsa*) (Ṛ. Saṃ. 1-168-3; 3-48-2, etc.); a shoot with sprouts is called वक्षणा (*vakṣaṇā*) (Ṛ. Saṃ. 8-1-17) and वाण (*vāṇa*) (Ṛ. Saṃ. 4-28-9; 9-50-1); the Soma juice is called अंधः (*aṃdhaḥ*) (Ṛ. Saṃ. 1-28-7; 3-48-1; 4-16 1) **NOTE**; and the stalk (creeper) of the Soma plant is called पर्वन् (*parvan*) (Ṛ. Saṃ. 1-9-1); this is the usage.
+The Soma plant (the creepers) is of a brown, reddish (russet) or yellowish-red colour. Since it is said that the plant grown very high on the mountains is the best and that more juice can be extracted from it, they brought the Soma plant from the mountains themselves wherever possible. Among such mountains the one called Mūjavata was famous. The shoot of this Soma plant has the name अंस (*aṃsa*) (Ṛ. Saṃ. 1-168-3; 3-48-2, etc.); a shoot with sprouts is called वक्षणा (*vakṣaṇā*) (Ṛ. Saṃ. 8-1-17) and वाण (*vāṇa*) (Ṛ. Saṃ. 4-28-9; 9-50-1); the Soma juice is called अंधः (*aṃdhaḥ*) (Ṛ. Saṃ. 1-28-7; 3-48-1; 4-16 1); and the stalk (creeper) of the Soma plant is called पर्वन् (*parvan*) (Ṛ. Saṃ. 1-9-1); this is the usage.
 
 **The Procedure for Preparing the Soma Juice**
 
@@ -1917,7 +1917,7 @@ O Upāṃśugraha, you have been accepted by us. Make our food full of sweetness
 
 7. एष ते योनिः प्राणाय त्वा (*eṣa te yoniḥ prāṇāya tvā*)—this is your place of origin. [Reciting this mantra, the remainder is poured into the Āgrayaṇa vessel, and a plant is put into the emptied vessel.]**NOTE**
 
-The same procedure, with some variation, is stated in the Śatapatha Brāhmaṇa by the sentences beginning अथ राजानमुपावहरति (*atha rājānamupāvaharati*) इयं वै प्रतिष्ठा (*iyaṃ vai pratiṣṭhā*) (Śa. Brā. 3-9-3-2 to 33) and so on; they tell the duties of the Adhvaryu and how he prepares the Soma juice for the oblation and carries it away.**NOTE**
+The same procedure, with some variation, is stated in the Śatapatha Brāhmaṇa by the sentences beginning अथ राजानमुपावहरति (*atha rājānamupāvaharati*) इयं वै प्रतिष्ठा (*iyaṃ vai pratiṣṭhā*) (Śa. Brā. 3-9-3-2 to 33) and so on; they tell the duties of the Adhvaryu and how he prepares the Soma juice for the oblation and carries it away.
 
 शुक्राः (*śukrāḥ*)—शुभ्राः दीपाः (*śubhrāḥ dīpāḥ*). It is explained as bright, shining.
 
@@ -1983,7 +1983,7 @@ so the seer declares. In another passage, telling the power of Soma-drinking, he
 
 "We have drunk Soma, therefore we have become free from death. No man can now injure us. O Indra, immortal one, by your grace we also, together with you, without fear, shall climb to the atmosphere." (8-48-3)
 
-As birds fly to a tree full of leaves, and as rivers full of water go and join the ocean, so the stream of Soma juice goes and joins Indra. As, when rain falls, grain and the like grow abundant and strong, so by the offering of Soma juice the sacrificers cause Indra to grow strong. (19-43-4,7)**NOTE**
+As birds fly to a tree full of leaves, and as rivers full of water go and join the ocean, so the stream of Soma juice goes and joins Indra. As, when rain falls, grain and the like grow abundant and strong, so by the offering of Soma juice the sacrificers cause Indra to grow strong. (19-43-4,7)
 
 As a good husband loves his wife and desires her company, so Indra is prayed to drink the Soma offered by the sacrificers, to accept the praises offered by them, and to be satisfied by them. (3-52-3; 4-32-16).
 
@@ -1997,7 +1997,7 @@ has satisfied Indra, and from this it is known in what various ways Indra, so sa
 
 Like the Soma offered to Indra, the hymns offered by the sacrificer and other kinds of worship also increase his valour and vigour exceedingly. ब्रह्माणींद्र तवयानि वर्धना (*brahmāṇīṃdra tavayāni vardhanā*) (उक्थैर्वर्धमानाः (*ukthairvardhamānāḥ*))
 
-(1-52-7; 1-54-8; 1-80-1; 2-11-2: 2-12-14: 3-32-12; 3-34-1; 5-37-10; 6-21-2, 6-44-13, 8--6-1, 21, 31, 35; 8-13-6 : 8-14-5, 11 ; 8-82-27; 8-47-8 ; 10-50-4 ; 12-120-5).**NOTE**
+(1-52-7; 1-54-8; 1-80-1; 2-11-2: 2-12-14: 3-32-12; 3-34-1; 5-37-10; 6-21-2, 6-44-13, 8--6-1, 21, 31, 35; 8-13-6 : 8-14-5, 11 ; 8-82-27; 8-47-8 ; 10-50-4 ; 12-120-5).
 
 To give exceeding power to the valour stimulated by that Soma-drinking, the gods and men place the thunderbolt in Indra's hand (1-63-2; 2-20-8; 3-32-12).
 
@@ -2067,7 +2067,7 @@ But in this last part, the question whether "this Soma" and "that Soma" make two
 
 In the same way, in another context in the Śatapatha Brāhmaṇa it is stated that when Indra's power was diminished, the Aśvins, the physicians of the gods, and Sarasvatī caused his seat to be established again.
 
-(12-7-1980 : 2-8-31)**NOTE**
+(12-7-1980 : 2-8-31)
 
 Just as with the help of the Maruts Indra destroyed the power of the asuras, so also with the help of Bṛhaspati Indra destroyed the enemies of the gods who opposed him.
 
@@ -2075,7 +2075,7 @@ Just as with the help of the Maruts Indra destroyed the power of the asuras, so 
 
 Thus, **NOTE** and stimulated by Soma-drinking, Indra goes to fight against Vṛtra, sometimes accompanied by the Maruts and sometimes by Viṣṇu.
 
-(2-15 : 209.2 ; 6-47-1, 2 ; 10-32-1)**NOTE**
+(2-15 : 209.2 ; 6-47-1, 2 ; 10-32-1)
 
 **The reason Indra is called Ṛjīṣī**
 
@@ -2203,7 +2203,7 @@ Here the benefit of the boat in the form of the Soma sacrifice is said to be of 
 
 The Soma sacrifice, and the Bahiṣpavamāna stotra that is to be recited on the first day of the Soma sacrifice, are boats that lead one to heaven. The priests themselves are their oars. If any one of these priests follows a blameworthy way of life, he makes these boats sink. Therefore such a man must be kept away from the sacrificial act. So in the Śatapatha Brāhmaṇa; and likewise:
 
-यज्ञो वै सुशर्मा नः (*yajño vai suśarmā naḥ*) (Ai. Brā. 1-13)**NOTE**
+यज्ञो वै सुशर्मा नः (*yajño vai suśarmā naḥ*) (Ai. Brā. 1-13)
 
 ### Printed p. 95
 
@@ -5612,7 +5612,7 @@ The sūkta beginning प्र गायत्रेण (*pra gāyatreṇa*) has
 This sūkta beginning प्र गायत्रेण (*pra gāyatreṇa*) is the thirty-sixth sūkta in the second anuvāka. It has four ṛks. The seer of this sūkta is the one called काश्यपः अवत्सारः (*kāśyapaḥ avatsāraḥ*); the deity is Pavamāna Soma. The third ṛk of this sūkta is of the metre called Puraūṣṇih. If a ṛk has three pādas, with twelve syllables in the first pāda and eight syllables each in the other two pādas, it is called of Puraūṣṇih metre. The remaining ṛks are of Gāyatrī metre. In the Anukramaṇī it is said: प्र गायत्रेणोपांत्या पुर उष्णिक् (*pra gāyatreṇopāṃtyā pura uṣṇik*). The use in the rite has been stated before.
 
 ### Printed p. 174
-Maṇḍala 9, Anuvāka 2 **NOTE**, Sūkta 60. Aṣṭaka 7, Adhyāya 1, Varga 17. Number of ṛks in the sūkta: 4. Seer: अवत्सारः (*avatsāraḥ*). Deity: पवमान सोमः (*pavamāna somaḥ*). Metre: गायत्री (*gāyatrī*).
+Maṇḍala 9, Anuvāka 2, Sūkta 60. Aṣṭaka 7, Adhyāya 1, Varga 17. Number of ṛks in the sūkta: 4. Seer: अवत्सारः (*avatsāraḥ*). Deity: पवमान सोमः (*pavamāna somaḥ*). Metre: गायत्री (*gāyatrī*).
 
 #### Ṛk 1
 
@@ -5674,7 +5674,7 @@ O Soma, you who are thousand-eyed, of much sight, and also thousand-supporting, 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
 - सहस्रचक्षसं (*sahasracakṣasaṃ*)—(O divine Soma) who has a sight of a thousand faces
-- अथो ४ (*atho 4*)—and **NOTE**
+- अथो ४ (*atho 4*)—and
 - सहस्रभर्णसं (*sahasrabharṇasaṃ*)—who nourishes thousands of sacrificers
 - तं (*taṃ*)—renowned
 - त्वा (*tvā*)—you
@@ -5785,7 +5785,7 @@ In the third anuvāka there are seven sūktas. Among them the sūkta beginning �
 In the third anuvāka of the ninth maṇḍala of the Ṛgveda-saṃhitā there are seven sūktas. Among them this sūkta beginning अयावीती (*ayāvītī*) is the first. It has thirty ṛks. The seer of this sūkta is the one called अमहीयुः (*amahīyuḥ*), son of the seer Aṅgiras. The deity is called पवमानः सोम (*pavamānaḥ soma*); the metre is Gāyatrī. In the Anukramaṇī it is said: अया वीती त्रिंशदमहीयुः (*ayā vītī triṃśadamahīyuḥ*). The use in the rite has been stated before.
 
 ### Printed p. 178
-Maṇḍala 9, Anuvāka 3 **NOTE**, Sūkta 61. Aṣṭaka 7, Adhyāya 1, Vargas 18, 19, 20, 21, 22, 23. Number of ṛks in the sūkta: 30. Seer: अमहीयुः (*amahīyuḥ*). Deity: पवमानः सोमः (*pavamānaḥ somaḥ*). Metre: गायत्री (*gāyatrī*).
+Maṇḍala 9, Anuvāka 3, Sūkta 61. Aṣṭaka 7, Adhyāya 1, Vargas 18, 19, 20, 21, 22, 23. Number of ṛks in the sūkta: 30. Seer: अमहीयुः (*amahīyuḥ*). Deity: पवमानः सोमः (*pavamānaḥ somaḥ*). Metre: गायत्री (*gāyatrī*).
 
 #### Ṛk 1
 
@@ -12727,7 +12727,7 @@ Agni, you support our lives, send us nutriment and food. drive far off the Raksh
 
 ##### विशेषविषयगळु (Special Topics)
 
-In the Agnihotra offering, after the sacrificer has offered the first oblation, he is to attend upon Agni, every day or every year, with the three Ṛks beginning agna āyūṃṣi (19-21); this is explained by the sūtra of the Āśvalāyana Śrauta-sūtra, आग्नेयाभिश्चाग्न आयूंषि पवस इति तिसृभिः संवत्सरे संवत्सरे (*āgneyābhiścāgna āyūṃṣi pavasa iti tisṛbhiḥ saṃvatsare saṃvatsare*) (Ā. Sū. 2-3, 4)**NOTE**. In domestic rites such as the tonsure, four oblations of ghee are to be offered. Of these, three oblations are to be made with these three Ṛks beginning agna āyūṃṣi (19-21); this is explained by the sūtra of the Āśvalāyana Gṛhya-sūtra, तेषां पुरस्ताच्चतस्र आज्याहुतीर्जुहुयादग्न आयूंषि पवस इति तिसृभिः (*teṣāṃ purastāccatasra ājyāhutīrjuhuyādagna āyūṃṣi pavasa iti tisṛbhiḥ*) (Ā. Gṛ. Sū. 1-4-3-4**NOTE**). In the Ādhāneṣṭi, at the time of the Pavamāneṣṭi, when the offering is made to Pavamāna Agni, this Ṛk beginning agna āyūṃṣi is to be recited as the anuvākyā mantra, and the Ṛk agne pavasva (the 21st Ṛk) as the yājyā mantra; this is explained by the sūtra of the Āśvalāyana Śrauta-sūtra, प्रथमायामग्निरग्निः पवमानोऽग्न आयूंषि पवसेऽग्ने पवस्व स्वपाः (*prathamāyāmagniragniḥ pavamāno 'gna āyūṃṣi pavase 'gne pavasva svapāḥ*) (Ā. 2-1)**NOTE**. In the Punarādheya offering, when the second ājyabhāga is offered, this Ṛk beginning agna āyūṃṣi is to be recited, optionally, as the anuvākyā mantra; this is explained by the sūtra of the Āśvalāyana Śrauta-sūtra, नित्यं पूर्वमनुब्राह्मणिनोऽग्न आयूंषि पवस इत्युत्तरं (*nityaṃ pūrvamanubrāhmaṇino 'gna āyūṃṣi pavasa ityuttaraṃ*) (Ā. 2-8).
+In the Agnihotra offering, after the sacrificer has offered the first oblation, he is to attend upon Agni, every day or every year, with the three Ṛks beginning agna āyūṃṣi (19-21); this is explained by the sūtra of the Āśvalāyana Śrauta-sūtra, आग्नेयाभिश्चाग्न आयूंषि पवस इति तिसृभिः संवत्सरे संवत्सरे (*āgneyābhiścāgna āyūṃṣi pavasa iti tisṛbhiḥ saṃvatsare saṃvatsare*) (Ā. Sū. 2-3, 4)**NOTE**. In domestic rites such as the tonsure, four oblations of ghee are to be offered. Of these, three oblations are to be made with these three Ṛks beginning agna āyūṃṣi (19-21); this is explained by the sūtra of the Āśvalāyana Gṛhya-sūtra, तेषां पुरस्ताच्चतस्र आज्याहुतीर्जुहुयादग्न आयूंषि पवस इति तिसृभिः (*teṣāṃ purastāccatasra ājyāhutīrjuhuyādagna āyūṃṣi pavasa iti tisṛbhiḥ*) (Ā. Gṛ. Sū. 1-4-3-4**NOTE**). In the Ādhāneṣṭi, at the time of the Pavamāneṣṭi, when the offering is made to Pavamāna Agni, this Ṛk beginning agna āyūṃṣi is to be recited as the anuvākyā mantra, and the Ṛk agne pavasva (the 21st Ṛk) as the yājyā mantra; this is explained by the sūtra of the Āśvalāyana Śrauta-sūtra, प्रथमायामग्निरग्निः पवमानोऽग्न आयूंषि पवसेऽग्ने पवस्व स्वपाः (*prathamāyāmagniragniḥ pavamāno 'gna āyūṃṣi pavase 'gne pavasva svapāḥ*) (Ā. 2-1). In the Punarādheya offering, when the second ājyabhāga is offered, this Ṛk beginning agna āyūṃṣi is to be recited, optionally, as the anuvākyā mantra; this is explained by the sūtra of the Āśvalāyana Śrauta-sūtra, नित्यं पूर्वमनुब्राह्मणिनोऽग्न आयूंषि पवस इत्युत्तरं (*nityaṃ pūrvamanubrāhmaṇino 'gna āyūṃṣi pavasa ityuttaraṃ*) (Ā. 2-8).
 
 #### Ṛk 20
 
@@ -15673,7 +15673,7 @@ Sāyaṇa explains that thrice seven (त्रिः सप्त (*triḥ sapt
 
 ##### भावार्थ (Bhāvārtha)
 
-In the sacrifice performed earlier for this Soma, who is called Pavamāna, the cows, twenty-one in number, milked the materials such as milk, of true nature, used for mixing. When this Soma was nourished by the sacrifices, he then made the remaining four kinds of waters, such as the Vasatīvarī, auspicious for his purification. Thrice seven = 2 months + 5 seasons + 3 worlds + Āditya = 21 **NOTE**
+In the sacrifice performed earlier for this Soma, who is called Pavamāna, the cows, twenty-one in number, milked the materials such as milk, of true nature, used for mixing. When this Soma was nourished by the sacrifices, he then made the remaining four kinds of waters, such as the Vasatīvarī, auspicious for his purification. Thrice seven = 2 months + 5 seasons + 3 worlds + Āditya = 21
 
 ##### English translation
 For him in the ancient sacrifice thrice seven milch cows milk forth **NOTE** the right mixture; he makes four other beautiful waters for purification when he is nourished with the sacrifices.
@@ -16602,7 +16602,7 @@ The sūkta beginning हरिं मृजंति (*hariṃ mṛjaṃti*), of
 
 Translation.—This sūkta beginning हरिं मृजंति (*hariṃ mṛjaṃti*) is the fifth sūkta in the fourth anuvāka. It contains nine ṛks. The seer of this sūkta is Harimanta, a son of Aṅgiras; the deity is Pavamāna Soma; the metre is Jagatī. In the Anukramaṇikā it is said: हरिं मृजंति हरिमंतः (*hariṃ mṛjaṃti harimaṃtaḥ*). The ritual use has already been stated earlier.
 
-Maṇḍala 9; Anuvāka 4; Sūkta 72; Aṣṭaka 7; Adhyāya 2; Varga 2, 88. Number of ṛks in the sūkta: 9. Ṛṣi: Harimanta. Devatā: Pavamāna Soma. Chandas: Jagatī. **NOTE**
+Maṇḍala 9; Anuvāka 4; Sūkta 72; Aṣṭaka 7; Adhyāya 2; Varga 2, 88. Number of ṛks in the sūkta: 9. Ṛṣi: Harimanta. Devatā: Pavamāna Soma. Chandas: Jagatī.
 
 #### Ṛk 1
 
@@ -18571,7 +18571,7 @@ The sūkta एष प्र कॊशे (*eṣa pra kòśe*) is the tenth sūkt
 
 ##### Particulars
 
-Sūkta 77. **NOTE** Maṇḍala 9, Anuvāka 4, Sūkta 77. Aṣṭaka 7, Adhyāya 3, Varga 2. Number of ṛks in the sūkta: 5. Seer: Kavi **NOTE**. Deity: Pavamāna Soma. Metre: Jagatī.
+Sūkta 77. Maṇḍala 9, Anuvāka 4, Sūkta 77. Aṣṭaka 7, Adhyāya 3, Varga 2. Number of ṛks in the sūkta: 5. Seer: Kavi **NOTE**. Deity: Pavamāna Soma. Metre: Jagatī.
 
 ### Printed p. 485
 
@@ -19871,7 +19871,7 @@ May the generous (gods) met together come to us—Pushan, Pavamana, Mitra. Varun
 
 ##### Gist of the bhāṣya
 
-"Inva" means pervading. Both heaven and earth are all-pervading. Aryaman and the two others who follow him (three in all), Bhaga who is to be praised by men (nṛśaṃsa), the wide firmament, and all the gods serve the Soma that is being purified (pavamāna). **NOTE**
+"Inva" means pervading. Both heaven and earth are all-pervading. Aryaman and the two others who follow him (three in all), Bhaga who is to be praised by men (nṛśaṃsa), the wide firmament, and all the gods serve the Soma that is being purified (pavamāna).
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -25192,7 +25192,7 @@ Thus (glorified), you (Soma) like a king, performing your functions flow on dest
 
 The authors of the Nirukta have explained the meaning of the word svasti with an example from a Ṛk:
 
-स नः पितेव सूनवेऽग्ने सूपायनो भव । सचस्वा नः स्वस्तये । (*sa naḥ piteva sūnave 'gne sūpāyano bhava | sacasvā naḥ svastaye |*) (Ṛ. Saṃ. 1-1-F) **NOTE**
+स नः पितेव सूनवेऽग्ने सूपायनो भव । सचस्वा नः स्वस्तये । (*sa naḥ piteva sūnave 'gne sūpāyano bhava | sacasvā naḥ svastaye |*) (Ṛ. Saṃ. 1-1-F)
 
 Here the word svasti is explained as स्वस्तीति अविनाशिनाम अस्तियभिपूजितः सु अस्तीति । (*svastīti avināśināma astiyabhipūjitaḥ su astīti |*) The word asti is used in the sense of "worship". The prefix su joins and relates to it, and the form su asti results. "Avināśi: that which is without destruction" is the meaning he has explained; so Durgācārya has commented. And:
 
@@ -25780,7 +25780,7 @@ The derivation of the word ṛṣi is given in the Śatapatha Brāhmaṇa in thi
 
 Before creation there was only non-being. These seers were in that form. Who are the seers? They are the chief vital breaths. Before creation, desiring the creation of the world, they practised austerity for it and toiled. Therefore they are called seers: thus the derivation of the word ṛṣi is stated (तपसारिषंस्तस्मादृषयः (*tapasāriṣaṃstasmādṛṣayaḥ*)). And:
 
-............त्वयि तंतुमेतमिति योऽसावृषिभिस्तंतुस्तु तस्तमेतदाह (*............tvayi taṃtumetamiti yo 'sāvṛṣibhistaṃtustu tastametadāha*) (Śa. Brā. 8-6 3-22) **NOTE**
+............त्वयि तंतुमेतमिति योऽसावृषिभिस्तंतुस्तु तस्तमेतदाह (*............tvayi taṃtumetamiti yo 'sāvṛṣibhistaṃtustu tastametadāha*) (Śa. Brā. 8-6 3-22)
 
 They spun the sacrificial thread that is of the nature of the universe; they became the cause of the expansion of the world: thus the power of the seers is praised. For that very reason they are also said to be of the nature of Brahman, the root of creation:
 
@@ -25967,7 +25967,7 @@ O Soma Pavamana, your are the thrice eleven universal gods abiding in the secret
 
 According to the view of the Nirukta authors, these three deities, Agni, Vāyu or Indra, and Sūrya **NOTE**, are the presiding deities of the three worlds, the earth, the atmosphere and heaven. Having said that these deities have many kinds of names, in accordance with their respective greatness or because of the variety of their actions, it has stated, with अथातोऽनुक्रमिष्याम अग्निः पृथिवीस्थानः तं प्रथमं व्याख्यास्यामः। (*athāto 'nukramiṣyāma agniḥ pṛthivīsthānaḥ taṃ prathamaṃ vyākhyāsyāmaḥ|*), the nature of the deities of the earth from Ni. 7-14 to 9-43; with अथातो मध्यस्थाना देवताः । तासां वायुः प्रथमागामि भवति । (*athāto madhyasthānā devatāḥ | tāsāṃ vāyuḥ prathamāgāmi bhavati |*), the nature of the deities of the middle region, the atmosphere, from 10-1 to 11-50; and with अथातो द्युस्थाना देवताः (*athāto dyusthānā devatāḥ*), the nature of the deities of the heavenly world from 12-1 to the end of the chapter. Although there are differences of opinion on how many deities there are in this division, in many places of the Ṛksaṃhitā one and the same view is seen.
 
-आ नासत्या त्रिभिरेकादशैरिह देवेभिर्यातं मधुपेयमश्विना । प्रायुस्तारिष्टं नी रपांसि मृक्षतं सेधतं द्वेषो भवतं सचाभुवा ॥ (*ā nāsatyā tribhirekādaśairiha devebhiryātaṃ madhupeyamaśvinā | prāyustāriṣṭaṃ nī rapāṃsi mṛkṣataṃ sedhataṃ dveṣo bhavataṃ sacābhuvā ‖*) (Ṛ. Saṃ. 134-11) **NOTE**
+आ नासत्या त्रिभिरेकादशैरिह देवेभिर्यातं मधुपेयमश्विना । प्रायुस्तारिष्टं नी रपांसि मृक्षतं सेधतं द्वेषो भवतं सचाभुवा ॥ (*ā nāsatyā tribhirekādaśairiha devebhiryātaṃ madhupeyamaśvinā | prāyustāriṣṭaṃ nī rapāṃsi mṛkṣataṃ sedhataṃ dveṣo bhavataṃ sacābhuvā ‖*) (Ṛ. Saṃ. 134-11)
 
 (11-3) Thus the Aśvin deities are prayed to: come here with the thirty-three gods, desiring the drink of mead.
 
@@ -26009,7 +26009,7 @@ in this Ṛk, and likewise in the Ṛk Ṛ. Saṃ. 10-52-6, it is said that thre
 
 When salutation is said to all kinds of gods, those of exceeding qualities, those of lesser qualities, the young and the old, it is understood that there is variety of nature among the gods. This very mantra **NOTE** is recited in the Aitareya Brāhmaṇa too (7-16), in the Śunaḥśepa narrative, in the context of the prayer to the Viśvedevas. But,
 
-नहि वो अस्त्यर्भको देवासो न कुमारकः । विश्वे सतोमहांत इत् (*nahi vo astyarbhako devāso na kumārakaḥ | viśve satomahāṃta it*) (Ṛ. Saṃ. 8-20-1) (Ṛ. Saṃ. 8-30-1) **NOTE**
+नहि वो अस्त्यर्भको देवासो न कुमारकः । विश्वे सतोमहांत इत् (*nahi vo astyarbhako devāso na kumārakaḥ | viśve satomahāṃta it*) (Ṛ. Saṃ. 8-20-1) (Ṛ. Saṃ. 8-30-1)
 
 here there is no distinction at all of great and small among the gods; there is the praise that all the gods are great.
 
@@ -26126,7 +26126,7 @@ May that place of the truthful Pavamana be quickly ours, where all the worshippe
 
 his youngest son, named Nābhānediṣṭha, was studying in the guru's house in celibacy and so was not near his father. His father at that time divided his property among all the other children who were near him. Nābhānediṣṭha received no share of inheritance. He, having completed his studies, came to his father and asked about his share; then Manu told him everything that had happened, and said that he now had nothing, but taught him a device for obtaining wealth. "O son, do not think about wealth. The Āṅgirasa sages are now performing a sacrifice. If you go to that place and teach them some mantras, their sacrifice will proceed in perfect order and they will give you wealth as much as you wish," and sent him off. Nābhānediṣṭha, according to his father's word, went to the sacrificial ground of the Aṅgirasa sages, taught them the mantras and obtained wealth from them as much as he wished. This account is explained at length in the Aitareya Brāhmaṇa and in the Taittirīya Saṃhitā of the Yajurveda. Chiefly because the sacrifice performed by this Manu is famous, the matter of the sacrifice performed by Manu is mentioned here and there in the Ṛgveda. The matter of this Manu is told not only in the Ṛgveda but in places such as the Atharvaveda (14-2-41) and the Taittirīya Saṃhitā (Tai. Saṃ. 3-1-9-4, 5).
 
-मनुः (*manuḥ*)—Since the usage occurs also when men in general are intended, as "Manu" or "Manus", it is difficult to know when men are intended and when the person called Manu. In the second sense, the usage occurs about twenty times in the singular as "Manu" and about as many times in the plural; Manu is called "father" five times, and in two of these still more clearly "our father" (2-33-13: and the like). (विशः (*viśaḥ*) 4-37-1;) **NOTE** Agni dwells in the progeny of Manu (1-68-4). It is Manu who began the sacrifices. Having kindled Agni, together with the seven sages, he gave the first offering to the gods (10-63-7). The very sacrifice practised by Manu is what everyone practises now. The present sacrifice is compared to the sacrifice that the Manus performed with reference to the gods (1-76-5). By the adverb मनुस्वत् (*manusvat*) (like Manu) the sacrificial acts are compared again and again. Like the Manus, the worshippers complete the sacrifice with Agni (1-44-11). Like the Manus, they kindle Agni (5-21-1 and the like). They praise Agni, kindled by Manu, just like Manu (7-2-3). Like the Manus, they offer the Soma juice (4-37-3). Soma is prayed to flow for them now, as he flowed formerly for Manu (9-96-12). Manu established Agni so that he might be a light for all people (1-36-19). With the ancient sacrificers, the Aṅgirases and the Yayātis (1-31-17), Bhṛgu and Aṅgirasa
+मनुः (*manuḥ*)—Since the usage occurs also when men in general are intended, as "Manu" or "Manus", it is difficult to know when men are intended and when the person called Manu. In the second sense, the usage occurs about twenty times in the singular as "Manu" and about as many times in the plural; Manu is called "father" five times, and in two of these still more clearly "our father" (2-33-13: and the like). (विशः (*viśaḥ*) 4-37-1;) Agni dwells in the progeny of Manu (1-68-4). It is Manu who began the sacrifices. Having kindled Agni, together with the seven sages, he gave the first offering to the gods (10-63-7). The very sacrifice practised by Manu is what everyone practises now. The present sacrifice is compared to the sacrifice that the Manus performed with reference to the gods (1-76-5). By the adverb मनुस्वत् (*manusvat*) (like Manu) the sacrificial acts are compared again and again. Like the Manus, the worshippers complete the sacrifice with Agni (1-44-11). Like the Manus, they kindle Agni (5-21-1 and the like). They praise Agni, kindled by Manu, just like Manu (7-2-3). Like the Manus, they offer the Soma juice (4-37-3). Soma is prayed to flow for them now, as he flowed formerly for Manu (9-96-12). Manu established Agni so that he might be a light for all people (1-36-19). With the ancient sacrificers, the Aṅgirases and the Yayātis (1-31-17), Bhṛgu and Aṅgirasa
 
 ### Printed p. 677
 
@@ -26134,7 +26134,7 @@ Bhṛgus and Aṅgirases (8-43-13), with Atharvan and Dadhyañc (1-80-16), and w
 
 Indra drank Soma together with Manu, the son of Vivasvant (Vā. 4-1) **NOTE**, or with Manu Sāṃvaraṇi (Vā. 3-1). To obtain the strength needed for fighting with the Asura Vṛtra, Indra drank the soma juice belonging to the Manus, as much as three lakes (5-29-7). A bird brought the soma juice to Manu (4-26-4). In the Taittirīya Saṃhitā and the Śatapatha Brāhmaṇas Manu is described as the patron of religious rites.
 
-Manu is conceived as the son of Vivasvant; he has the name Vaivasvata Manu (4-1; compare 3-1). In the Atharvaveda (Ath. Saṃ. 8-10-24) **NOTE**, the Śatapatha Brāhmaṇa (Śa. Brā. 13-4-3-3) and the Purāṇas and the like, the name Vaivasvata has become customary for Manu. Among the children of Vivasvant Yama is one, and he is the first among men. That is, Manu and Yama may be called the two primal progenitors of men. But while Manu is the first among the living, Yama became the first among the dead and the lord of the world of the dead. In the Śatapatha Brāhmaṇa, Vaivasvata Manu is called the king of men and Yama the king of the dead (Śa. Brā. 13-4-3-3 5) **NOTE**. In the Nirukta (Ni. 12-10), Manu is explained as the son of the Āditya called Vivasvant and of the woman called Savarṇā (which may have been used in the place of Saraṇyu) (compare 10-17-2), and he is indicated as one of the deities of the heavenly world (Ni. 5-6) (Ni. 12-34).
+Manu is conceived as the son of Vivasvant; he has the name Vaivasvata Manu (4-1; compare 3-1). In the Atharvaveda (Ath. Saṃ. 8-10-24) **NOTE**, the Śatapatha Brāhmaṇa (Śa. Brā. 13-4-3-3) and the Purāṇas and the like, the name Vaivasvata has become customary for Manu. Among the children of Vivasvant Yama is one, and he is the first among men. That is, Manu and Yama may be called the two primal progenitors of men. But while Manu is the first among the living, Yama became the first among the dead and the lord of the world of the dead. In the Śatapatha Brāhmaṇa, Vaivasvata Manu is called the king of men and Yama the king of the dead (Śa. Brā. 13-4-3-3 5). In the Nirukta (Ni. 12-10), Manu is explained as the son of the Āditya called Vivasvant and of the woman called Savarṇā (which may have been used in the place of Saraṇyu) (compare 10-17-2), and he is indicated as one of the deities of the heavenly world (Ni. 5-6) (Ni. 12-34).
 
 There is a story in the Śatapatha Brāhmaṇa (Śa. Brā. 1-8-1-1 to 10) that at the time of the deluge, although all other creatures were drowned, Manu alone was saved in a ship by a fish (an incarnation of Viṣṇu). It was then that Manu became the cause of the human race through his daughter named Iḍā (Iḷā), born of oblations. This story of the deluge is found in the Atharvaveda too (Ath. Saṃ. 19-39-8).
 
@@ -27613,7 +27613,7 @@ Nirukta authorities have shown the derivations by which the word अद्रि
 
 The word अद्रि (*adri*) is formed either from the root धृ (*dhṛ*) **NOTE**, which gives the sense "split", or from the root अद् (*ad*), which gives the sense "eat". Because it splits mountains and the like, the vajra weapon has that name. In the same way the explanation of the word अद्रि (*adri*) is given in Ṛks such as 1-161-4 as भक्षकः वज्रः (*bhakṣakaḥ vajraḥ*), and it is also explained as अत्तारं, असुरं, भक्षकं पणिं (*attāraṃ, asuraṃ, bhakṣakaṃ paṇiṃ*). In giving this explanation, the Nirukta authorities have quoted the Ṛk
 
-यदिंद्र चित्र मेहनास्ति त्वादातमद्रिवः । राधस्तन्नो विदद्वस उभयाहस्त्या भर ॥ (*yadiṃdra citra mehanāsti tvādātamadrivaḥ | rādhastanno vidadvasa ubhayāhastyā bhara ‖*) (Ṛ. Saṃ. 5-39 1. **NOTE**) **GLOSS**
+यदिंद्र चित्र मेहनास्ति त्वादातमद्रिवः । राधस्तन्नो विदद्वस उभयाहस्त्या भर ॥ (*yadiṃdra citra mehanāsti tvādātamadrivaḥ | rādhastanno vidadvasa ubhayāhastyā bhara ‖*) (Ṛ. Saṃ. 5-39 1.) **GLOSS**
 
 and have shown how, in it, अद्रिवः (*adrivaḥ*) can have the meaning वज्रवन् इंद्र (*vajravan iṃdra*). Thus, since the root or roots of the word अद्रि (*adri*) give different meanings by derivations suited to the context, it must be understood according to the situation. In the present Ṛk it is explained as the stones that press out the Soma juice.
 
@@ -27934,7 +27934,7 @@ This Soma (is) purified with praises, like a strong horse he overthrows (his) fo
 मतिभिः पुनानः (*matibhiḥ punānaḥ*)—मननसाधनैः स्तोत्रैः पूयमानः (*mananasādhanaiḥ stotraiḥ pūyamānaḥ*). मति (*mati*) means a hymn of praise recited with meditation in the mind. That is, purified by being prepared with the recitation of mantras of a meditative kind; this is the meaning.
 अत्यो न वाजी तरति इत् अरातीः (*atyo na vājī tarati it arātīḥ*)—Just as a horse by nature swift in movement rushes upon the enemies in battle and the like and destroys them, so the Soma-juice fills those who drink it with zeal and delight and becomes the cause of the slaying of enemies.
 इत् (*it*) is एव (*eva*). This word indicates the sense of emphasis denoted by एव (*eva*), in the Ṛgveda and also in the other Vedas. In some contexts this word has no meaning at all and is used to fill up the fixed number of syllables that must be in a metre, that is, for the filling of a pada.
-अथ ये प्रवृत्तेऽर्थेऽमिताक्षरेषु ग्रंथेषु वाक्यपूरणा आगच्छंति पदपूरणास्ते मिताक्षरेष्वनर्थकाः कमीमिद्विति ॥ (*atha ye pravṛtte 'rthe 'mitākṣareṣu graṃtheṣu vākyapūraṇā āgacchaṃti padapūraṇāste mitākṣareṣvanarthakāḥ kamīmidviti ‖*) (2 1-9) **NOTE**
+अथ ये प्रवृत्तेऽर्थेऽमिताक्षरेषु ग्रंथेषु वाक्यपूरणा आगच्छंति पदपूरणास्ते मिताक्षरेष्वनर्थकाः कमीमिद्विति ॥ (*atha ye pravṛtte 'rthe 'mitākṣareṣu graṃtheṣu vākyapūraṇā āgacchaṃti padapūraṇāste mitākṣareṣvanarthakāḥ kamīmidviti ‖*) (2 1-9)
 Thus Yāska has given the explanation; that is, the particles कं, ईं, इत्, उ (*kaṃ, īṃ, it, u*) (indeclinables) are used in prose works not bound by metre for the filling out of the sentence, and in
 
 ### Printed p. 727
@@ -28563,7 +28563,7 @@ In the sixth anuvāka there are seven sūktas. Among them the first sūkta, begi
 
 ##### Anuvāda
 
-In the sixth anuvāka of the ninth maṇḍala of the Ṛgvedasaṃhitā there are seven sūktas. Among them this sūkta, अस्य प्रेषा (*asya preṣā*), is the first. In it there are fifty-eight Ṛks. In this sūkta, for the first three Ṛks (1-3) Vasiṣṭha, the son of Mitra-Varuṇa, is the seer; for the Ṛks four to six (4-6), one named Indrapramati is the seer; for the Ṛks seven to nine (7-9), one named Vṛṣagaṇa is the seer; for the Ṛks ten to twelve (10 ... 12) **NOTE**, one named Manyu is the seer; for the Ṛks thirteen to fifteen (13-15), one named Upamanyu is the seer; for the Ṛks sixteen to eighteen (16-18), one named Vyāghrapād
+In the sixth anuvāka of the ninth maṇḍala of the Ṛgvedasaṃhitā there are seven sūktas. Among them this sūkta, अस्य प्रेषा (*asya preṣā*), is the first. In it there are fifty-eight Ṛks. In this sūkta, for the first three Ṛks (1-3) Vasiṣṭha, the son of Mitra-Varuṇa, is the seer; for the Ṛks four to six (4-6), one named Indrapramati is the seer; for the Ṛks seven to nine (7-9), one named Vṛṣagaṇa is the seer; for the Ṛks ten to twelve (10 ... 12), one named Manyu is the seer; for the Ṛks thirteen to fifteen (13-15), one named Upamanyu is the seer; for the Ṛks sixteen to eighteen (16-18), one named Vyāghrapād
 
 ### Printed p. 748
 
@@ -29898,7 +29898,7 @@ Here seven examples are given for the seven cases. Only the verb is in the third
 
 (9) परिदेवना (*paridevanā*)—Lamenting. For example, सुदेवो अद्य प्रपतेदनावृत् ॥ (*sudevo adya prapatedanāvṛt ‖*) न विजानामि यदि वेदमस्मि ॥ (*na vijānāmi yadi vedamasmi ‖*) and so on.
 
-(10) निंदा (*niṃdā*)—A mantra containing censure or praise. For example, केवलाघो भवति केवलादी ॥ (*kevalāgho bhavati kevalādī ‖*) भोजस्येदं पुष्करणीव वेष्म (*bhojasyedaṃ puṣkaraṇīva veṣma*) (here there is censure of gambling and praise of agriculture) and so on. **NOTE**
+(10) निंदा (*niṃdā*)—A mantra containing censure or praise. For example, केवलाघो भवति केवलादी ॥ (*kevalāgho bhavati kevalādī ‖*) भोजस्येदं पुष्करणीव वेष्म (*bhojasyedaṃ puṣkaraṇīva veṣma*) (here there is censure of gambling and praise of agriculture) and so on.
 
 The mantras given above as examples are the opening words of the respective Ṛks. The complete Ṛks must be found in the alphabetical index of the Ṛks (Ṛ. Saṃ. Part 1, pp. 717-920). Among the ten kinds of mantras explained above, for an example of a Ṛk of the seventh, the matter of oath and curse, Yāska has recited the Ṛk अद्या मुरीय यदि यातुधानो अस्मि (*adyā murīya yadi yātudhāno asmi*) (Ṛ. Saṃ. 7-104-15, **NOTE**
 
@@ -30597,7 +30597,7 @@ The influence of अर्क (*arka*) is exceedingly great, and its glory is pr
 
 अथातः शिरः । यद्गायत्रीषु भवत्यग्रं वै छंदसां गायत्र्यग्रमंगानां शिरः । तदर्कवतीषु भवत्यग्निर्वा अर्कः । ता नव भवंति नव कपालं शिरः ॥ (*athātaḥ śiraḥ | yadgāyatrīṣu bhavatyagraṃ vai chaṃdasāṃ gāyatryagramaṃgānāṃ śiraḥ | tadarkavatīṣu bhavatyagnirvā arkaḥ | tā nava bhavaṃti nava kapālaṃ śiraḥ ‖*) (Ai. Ā. 1-4-1)
 
-quoting this sentence, it is stated that the following nine Ṛks, beginning with the Ṛk इंद्रमिद्दाथिनो बृहदिंद्रमर्कॆभिरर्किणः (*iṃdramiddāthino bṛhadiṃdramarkèbhirarkiṇaḥ*) (Ṛ. Saṃ. 1-7 1) **NOTE**, are the अर्क (*arka*) mantras, that they are the mantras whose nature is the head, and that, since Gāyatra is the principal principle and these mantras too are in that Gāyatra form, the अर्क (*arka*) mantras hold the principal place above all mantras. In the Bṛhadāraṇyaka Upaniṣad, explaining the etymology of the word अर्क (*arka*),
+quoting this sentence, it is stated that the following nine Ṛks, beginning with the Ṛk इंद्रमिद्दाथिनो बृहदिंद्रमर्कॆभिरर्किणः (*iṃdramiddāthino bṛhadiṃdramarkèbhirarkiṇaḥ*) (Ṛ. Saṃ. 1-7 1), are the अर्क (*arka*) mantras, that they are the mantras whose nature is the head, and that, since Gāyatra is the principal principle and these mantras too are in that Gāyatra form, the अर्क (*arka*) mantras hold the principal place above all mantras. In the Bṛhadāraṇyaka Upaniṣad, explaining the etymology of the word अर्क (*arka*),
 
 सोऽर्चन्नचरत्तस्यार्चच आपोऽजायंतार्चते वै मे कमभूदिति तदेवार्कस्यार्कत्वं कं ह वा अस्मै भवति य एवमेतदर्कस्यार्कत्वं वेद । (*so 'rcannacarattasyārcaca āpo 'jāyaṃtārcate vai me kamabhūditi tadevārkasyārkatvaṃ kaṃ ha vā asmai bhavati ya evametadarkasyārkatvaṃ veda |*) (Bṛ. U. 1-2-1)
 
@@ -30754,7 +30754,7 @@ For this Ṛk there are two kinds of explanation in the Nirukta Pariśiṣṭa: 
 
 In the adhidaivata view—
 
-वह्निरादित्यो भवति स तिस्रो वाचः प्रेरयत्यृचो यजूंषि सामान्यृतस्यादित्यस्य कर्माणि ब्रह्मणो मतान्येष एव्यैतत् सर्वमक्षरमित्यधिदैवतं ॥ (*vahnirādityo bhavati sa tisro vācaḥ prerayatyṛco yajūṃṣi sāmānyṛtasyādityasya karmāṇi brahmaṇo matānyeṣa evyaitat sarvamakṣaramityadhidaivataṃ ‖*) (Ni. Pariśiṣṭa. 14–19) **NOTE**
+वह्निरादित्यो भवति स तिस्रो वाचः प्रेरयत्यृचो यजूंषि सामान्यृतस्यादित्यस्य कर्माणि ब्रह्मणो मतान्येष एव्यैतत् सर्वमक्षरमित्यधिदैवतं ॥ (*vahnirādityo bhavati sa tisro vācaḥ prerayatyṛco yajūṃṣi sāmānyṛtasyādityasya karmāṇi brahmaṇo matānyeṣa evyaitat sarvamakṣaramityadhidaivataṃ ‖*) (Ni. Pariśiṣṭa. 14–19)
 
 Here वह्नि (*vahni*) means Āditya. That Āditya impels the sentences of the three Vedas, the Ṛgveda, Yajurveda and Sāmaveda, that is, the mantras, among the praisers.
 
@@ -30764,7 +30764,7 @@ The actions of this truth-natured Āditya are in accordance with the rule of Bra
 
 In the ādhyātmika view—
 
-वह्निरात्मा भवति स तिस्रो वाच ईरयति प्रेरयति विद्यामतिबुद्धिमतामृतस्यात्मनः कर्माणि ब्रह्मणो मतान्ययमेव्यैतत् सर्वमनुभवत्यात्मगतिमाचष्टे ॥ (*vahnirātmā bhavati sa tisro vāca īrayati prerayati vidyāmatibuddhimatāmṛtasyātmanaḥ karmāṇi brahmaṇo matānyayamevyaitat sarvamanubhavatyātmagatimācaṣṭe ‖*) (Ni. 14–14) **NOTE**
+वह्निरात्मा भवति स तिस्रो वाच ईरयति प्रेरयति विद्यामतिबुद्धिमतामृतस्यात्मनः कर्माणि ब्रह्मणो मतान्ययमेव्यैतत् सर्वमनुभवत्यात्मगतिमाचष्टे ॥ (*vahnirātmā bhavati sa tisro vāca īrayati prerayati vidyāmatibuddhimatāmṛtasyātmanaḥ karmāṇi brahmaṇo matānyayamevyaitat sarvamanubhavatyātmagatimācaṣṭe ‖*) (Ni. 14–14)
 
 Here वह्निः (*vahniḥ*) means the Self. That Self, dwelling in the body, is the impeller of the three kinds of activity called तिस्रः वाचः (*tisraḥ vācaḥ*), that is, vidyā, mati and buddhi, and he enjoys, according to the rule of Brahma, the fruits and so on of all the actions done by the various beings.
 
@@ -30823,13 +30823,13 @@ In the Nirukta Pariśiṣṭa two kinds of meaning, the adhidaivata and the ādh
 
 The adhidaivata view—
 
-एत एव सोमं गावो धेनवो रश्मयो वावश्यमानाः (*eta eva somaṃ gāvo dhenavo raśmayo vāvaśyamānāḥ*) … आदित्यं यंत्येवमेव सोमं विप्रा रश्मयो मतिभिः पृच्छमानाः कामयुमाना आदित्यं यंत्येवमेव सोमः सुतः पूयते अज्यमान एतमेवार्काश्च त्रिष्टुभश्च सन्नवंते तत एतस्मान्नादित्य एकं भवंतीत्यधिदैवतं ॥ (*ādityaṃ yaṃtyevameva somaṃ viprā raśmayo matibhiḥ pṛcchamānāḥ kāmayumānā ādityaṃ yaṃtyevameva somaḥ sutaḥ pūyate ajyamāna etamevārkāśca triṣṭubhaśca sannavaṃte tata etasmānnāditya ekaṃ bhavaṃtītyadhidaivataṃ ‖*) **NOTE** (Ni. 14–15) **NOTE**
+एत एव सोमं गावो धेनवो रश्मयो वावश्यमानाः (*eta eva somaṃ gāvo dhenavo raśmayo vāvaśyamānāḥ*) … आदित्यं यंत्येवमेव सोमं विप्रा रश्मयो मतिभिः पृच्छमानाः कामयुमाना आदित्यं यंत्येवमेव सोमः सुतः पूयते अज्यमान एतमेवार्काश्च त्रिष्टुभश्च सन्नवंते तत एतस्मान्नादित्य एकं भवंतीत्यधिदैवतं ॥ (*ādityaṃ yaṃtyevameva somaṃ viprā raśmayo matibhiḥ pṛcchamānāḥ kāmayumānā ādityaṃ yaṃtyevameva somaḥ sutaḥ pūyate ajyamāna etamevārkāśca triṣṭubhaśca sannavaṃte tata etasmānnāditya ekaṃ bhavaṃtītyadhidaivataṃ ‖*) **NOTE** (Ni. 14–15)
 
 Here धेनवः (*dhenavaḥ*) is explained as the rays of the sun. As cows, longing for the sun's rays (that is, the sunshine), leave their cowshed and go to graze in a meadow made pleasant by the sunshine, so the Ṛtvik priests approach Soma with praises and the like and purify him.
 
 The ādhyātma view—
 
-एत एव सोमं गावो धेनव इंद्रियाणि वावश्यमानानि कामयमानान्यात्मानं यंत्येवमेव सोमं विप्रा इंद्रियाणि मतिभिः पृच्छमानानि कामयमानान्यात्मानं यंत्येवमेव सोमः सुतः पूयते आज्यमान इममेवात्मा च सप्त ऋषयश्च सन्नवंते तानीमान्ये तस्मिन्नात्मन्येकं भवंतीत्यात्मगतिमाचष्टे ॥ ( (*eta eva somaṃ gāvo dhenava iṃdriyāṇi vāvaśyamānāni kāmayamānānyātmānaṃ yaṃtyevameva somaṃ viprā iṃdriyāṇi matibhiḥ pṛcchamānāni kāmayamānānyātmānaṃ yaṃtyevameva somaḥ sutaḥ pūyate ājyamāna imamevātmā ca sapta ṛṣayaśca sannavaṃte tānīmānye tasminnātmanyekaṃ bhavaṃtītyātmagatimācaṣṭe ‖ (*) (Ni. 14–15) **NOTE**
+एत एव सोमं गावो धेनव इंद्रियाणि वावश्यमानानि कामयमानान्यात्मानं यंत्येवमेव सोमं विप्रा इंद्रियाणि मतिभिः पृच्छमानानि कामयमानान्यात्मानं यंत्येवमेव सोमः सुतः पूयते आज्यमान इममेवात्मा च सप्त ऋषयश्च सन्नवंते तानीमान्ये तस्मिन्नात्मन्येकं भवंतीत्यात्मगतिमाचष्टे ॥ ( (*eta eva somaṃ gāvo dhenava iṃdriyāṇi vāvaśyamānāni kāmayamānānyātmānaṃ yaṃtyevameva somaṃ viprā iṃdriyāṇi matibhiḥ pṛcchamānāni kāmayamānānyātmānaṃ yaṃtyevameva somaḥ sutaḥ pūyate ājyamāna imamevātmā ca sapta ṛṣayaśca sannavaṃte tānīmānye tasminnātmanyekaṃ bhavaṃtītyātmagatimācaṣṭe ‖ (*) (Ni. 14–15)
 
 ### Printed p. 815
 
@@ -31217,7 +31217,7 @@ it is said. Saramā is the bitch of the gods, that is, of Indra. It is known tha
 
 यौ ते श्वानौ यमरक्षितारौ चतुरक्षौ पथिरक्षी नृचक्षसौ (*yau te śvānau yamarakṣitārau caturakṣau pathirakṣī nṛcakṣasau*) (Ṛ. Saṃ. 10-14-11) **NOTE**
 
-In these Ṛks the matter of the two dogs Sārameyau, the pups of the divine bitch Saramā, and the fact that they had four eyes are learned. The matter of the above-mentioned divine bitch Saramā going to the Paṇis and parleying with them is described in the 108th Sūkta **NOTE** of the 10th Maṇḍala of the Ṛgveda in this way—
+In these Ṛks the matter of the two dogs Sārameyau, the pups of the divine bitch Saramā, and the fact that they had four eyes are learned. The matter of the above-mentioned divine bitch Saramā going to the Paṇis and parleying with them is described in the 108th Sūkta of the 10th Maṇḍala of the Ṛgveda in this way—
 
 किमिच्छंती सरमा प्रेदमानड्दूरे ह्यध्वा जगुरिः पराचैः । कास्मेहितिः का परितक्म्यासीत्कथं रसाया अतरं पयांसि । इंद्रस्य दूतिरिषिता चरामि मह इच्छंती पणयो निधीन् वः ॥ (*kimicchaṃtī saramā predamānaḍdūre hyadhvā jaguriḥ parācaiḥ | kāsmehitiḥ kā paritakmyāsītkathaṃ rasāyā ataraṃ payāṃsi | iṃdrasya dūtiriṣitā carāmi maha icchaṃtī paṇayo nidhīn vaḥ ‖*)
 
@@ -31331,7 +31331,7 @@ Yāska has given an explanation of this Ṛk, saying that two kinds of meaning a
 
 Then, in the view concerning the Self—
 
-अत्यक्रमिात्समुद्र आत्मा परमो व्यवने ज्ञानकर्मणा जनयन् प्रजा भुवनस्य राजा सर्वस्य राजा वृषा पवित्रे अधि सानो अव्ये बृहत्सो-मो वावृधे सुवान इंदुरित्यात्मगतिमाचष्टे ॥ (*atyakramiātsamudra ātmā paramo vyavane jñānakarmaṇā janayan prajā bhuvanasya rājā sarvasya rājā vṛṣā pavitre adhi sāno avye bṛhatso-mo vāvṛdhe suvāna iṃdurityātmagatimācaṣṭe ‖*) (Ni. 14-13) **NOTE**
+अत्यक्रमिात्समुद्र आत्मा परमो व्यवने ज्ञानकर्मणा जनयन् प्रजा भुवनस्य राजा सर्वस्य राजा वृषा पवित्रे अधि सानो अव्ये बृहत्सो-मो वावृधे सुवान इंदुरित्यात्मगतिमाचष्टे ॥ (*atyakramiātsamudra ātmā paramo vyavane jñānakarmaṇā janayan prajā bhuvanasya rājā sarvasya rājā vṛṣā pavitre adhi sāno avye bṛhatso-mo vāvṛdhe suvāna iṃdurityātmagatimācaṣṭe ‖*) (Ni. 14-13)
 
 In the view concerning the deity it is said that the word for ocean means Āditya, and that he, producing creatures by the work of rain, is king of all the worlds. In the view concerning the Self the word for ocean is explained as the Self,
 
@@ -31607,21 +31607,21 @@ This rite-procedure called Āpo-naptrīya is stated separately in the Aitareya B
 
 After the recitation of the morning recitation, as soon as the Adhvaryu addresses the Hotṛ with the injunctive mantra, the Hotṛ recites the mantras relating to the Āpo-naptrīya. In reciting these mantras an order must be followed. It is stated here.
 
-तत्संततमनुब्रूयात् । संततॆवर्षीह प्रजाभ्यः पर्जन्या भवति यत्रैवं विद्वानेतत्संततमन्वाह यदवग्राहमनुब्रूयाज्जीवमूतॆवर्षी ह प्रजाभ्यः पर्जन्यः स्यात्तस्मात्संततमेवानूच्यं । तस्य त्रिः प्रथमां संततमन्वाह तेनैव तत्सर्वं संततमनूक्तं भवति ॥ (*tatsaṃtatamanubrūyāt | saṃtatèvarṣīha prajābhyaḥ parjanyā bhavati yatraivaṃ vidvānetatsaṃtatamanvāha yadavagrāhamanubrūyājjīvamūtèvarṣī ha prajābhyaḥ parjanyaḥ syāttasmātsaṃtatamevānūcyaṃ | tasya triḥ prathamāṃ saṃtatamanvāha tenaiva tatsarvaṃ saṃtatamanūktaṃ bhavati ‖*) (Ai. Brā. 8-19) **NOTE**
+तत्संततमनुब्रूयात् । संततॆवर्षीह प्रजाभ्यः पर्जन्या भवति यत्रैवं विद्वानेतत्संततमन्वाह यदवग्राहमनुब्रूयाज्जीवमूतॆवर्षी ह प्रजाभ्यः पर्जन्यः स्यात्तस्मात्संततमेवानूच्यं । तस्य त्रिः प्रथमां संततमन्वाह तेनैव तत्सर्वं संततमनूक्तं भवति ॥ (*tatsaṃtatamanubrūyāt | saṃtatèvarṣīha prajābhyaḥ parjanyā bhavati yatraivaṃ vidvānetatsaṃtatamanvāha yadavagrāhamanubrūyājjīvamūtèvarṣī ha prajābhyaḥ parjanyaḥ syāttasmātsaṃtatamevānūcyaṃ | tasya triḥ prathamāṃ saṃtatamanvāha tenaiva tatsarvaṃ saṃtatamanūktaṃ bhavati ‖*) (Ai. Brā. 8-19)
 
 In reciting the mantras of the hymn प्र देवत्रा ब्रह्मणे (*pra devatrā brahmaṇe*) that are to be recited in this rite called Āpo-naptrīya, one must not stop anywhere in the middle, but recite in one continuous stream. If it is recited thus, the god Parjanya will pour down rain continuously, beneficial to the creatures. If, otherwise, the Ṛks are recited with stops at the quarter-verses, or at the half-Ṛks, or at the ends of the Ṛks, Parjanya will pour down the rain on mountains and the like, so as to be of use to no one; he will not pour it on plants and the like. Therefore this hymn should be recited without stopping anywhere in the middle, in one continuous stream to the end. But if it is asked whether it is not impossible to recite all the Ṛks of this hymn so as to stop in the middle, then, instead of doing so, if the first Ṛk of this hymn is recited three times without the least stop, it will be as though the hymn itself had been recited without stopping. **NOTE**
 
-ता एता नवानंतरायमन्वाह । हिनोता नो अध्वरं देवयज्येति दशमीं । आवर्वृततीरध नु द्विधारा इत्यावृत्तास्वेकधनासु ॥ (*tā etā navānaṃtarāyamanvāha | hinotā no adhvaraṃ devayajyeti daśamīṃ | āvarvṛtatīradha nu dvidhārā ityāvṛttāsvekadhanāsu ‖*) (Ai. Brā. 8. 20) **NOTE**
+ता एता नवानंतरायमन्वाह । हिनोता नो अध्वरं देवयज्येति दशमीं । आवर्वृततीरध नु द्विधारा इत्यावृत्तास्वेकधनासु ॥ (*tā etā navānaṃtarāyamanvāha | hinotā no adhvaraṃ devayajyeti daśamīṃ | āvarvṛtatīradha nu dvidhārā ityāvṛttāsvekadhanāsu ‖*) (Ai. Brā. 8. 20)
 
-In reciting the mantras of the hymn प्रदेवत्रा (*pradevatrā*) there is a special order. Beginning with the first Ṛk of the hymn, the mantra प्र देवत्रा ब्रह्मणे (*pra devatrā brahmaṇe*), one recites up to the end of the ninth Ṛk, and then one must recite the Ṛk हिनोता नो अध्वरं (*hinotā no adhvaraṃ*) (10-30-11) **NOTE** Then one must recite the 10th **NOTE** Ṛk, आवर्वृततीरध (*āvarvṛtatīradha*).
+In reciting the mantras of the hymn प्रदेवत्रा (*pradevatrā*) there is a special order. Beginning with the first Ṛk of the hymn, the mantra प्र देवत्रा ब्रह्मणे (*pra devatrā brahmaṇe*), one recites up to the end of the ninth Ṛk, and then one must recite the Ṛk हिनोता नो अध्वरं (*hinotā no adhvaraṃ*) (10-30-11) Then one must recite the 10th Ṛk, आवर्वृततीरध (*āvarvṛtatīradha*).
 
 ### Printed p. 843
 
-Here it is necessary to describe the order of the performance in detail. On the pressing day, that is, on the day before the Soma juice is pressed, after the Agniṣṭoma rite, the waters called Vasatīvarī should be established on the sacrificial altar, to be used at the time of the Soma pressing. After midnight has passed, one rises, giving up sleep, touches the Āgnīdhra hearth and the other hearths with their respective mantras, and sets out the vessels needed for the Soma pressing. The Hotṛ must be directed with an injunctive mantra for the recitation of the morning recitation. After the recitation of the morning recitation, one offers the oblation with the mantra शृणोत्वग्निः (*śṛṇotvagniḥ*), and while men go to bring water in the Ekadhanā vessels, the Hotṛ must be directed with the injunctive mantra एकधना अप अनये (*ekadhanā apa anaye*) for the recitation of the Āpo-naptrīya hymn. All these procedures are described in the Adhvaryu's ritual manual. In this matter the sage Āpastamba has indicated the procedure by sūtra sentences such as यत्राभिजानात्यभूदुषा (*yatrābhijānātyabhūduṣā*). The sage Āśvalāyana also, regarding the recitation of the mantras and the like belonging to the Hotṛ, has indicated the procedure by sentences such as परिहितेऽप इष्य होतः (*parihite 'pa iṣya hotaḥ*). Then, after the recitation of the ten Ṛks of the hymn (9–11) **NOTE**, when the men who set out to bring water in the Ekadhanā vessels have filled their vessels with water and return from the river, the Hotṛ recites the tenth Ṛk of the hymn, आवर्वृततीरध (*āvarvṛtatīradha*) (10–30–10) **NOTE**, the tenth Ṛk.
+Here it is necessary to describe the order of the performance in detail. On the pressing day, that is, on the day before the Soma juice is pressed, after the Agniṣṭoma rite, the waters called Vasatīvarī should be established on the sacrificial altar, to be used at the time of the Soma pressing. After midnight has passed, one rises, giving up sleep, touches the Āgnīdhra hearth and the other hearths with their respective mantras, and sets out the vessels needed for the Soma pressing. The Hotṛ must be directed with an injunctive mantra for the recitation of the morning recitation. After the recitation of the morning recitation, one offers the oblation with the mantra शृणोत्वग्निः (*śṛṇotvagniḥ*), and while men go to bring water in the Ekadhanā vessels, the Hotṛ must be directed with the injunctive mantra एकधना अप अनये (*ekadhanā apa anaye*) for the recitation of the Āpo-naptrīya hymn. All these procedures are described in the Adhvaryu's ritual manual. In this matter the sage Āpastamba has indicated the procedure by sūtra sentences such as यत्राभिजानात्यभूदुषा (*yatrābhijānātyabhūduṣā*). The sage Āśvalāyana also, regarding the recitation of the mantras and the like belonging to the Hotṛ, has indicated the procedure by sentences such as परिहितेऽप इष्य होतः (*parihite 'pa iṣya hotaḥ*). Then, after the recitation of the ten Ṛks of the hymn (9–11), when the men who set out to bring water in the Ekadhanā vessels have filled their vessels with water and return from the river, the Hotṛ recites the tenth Ṛk of the hymn, आवर्वृततीरध (*āvarvṛtatīradha*) (10–30–10), the tenth Ṛk.
 
 प्रति यदापो अदृश्रमायतीरिति प्रतिदृश्यमानासु । आ धेनवः पयसा तूर्ण्यर्था इत्युपायतीषु । समन्या यंत्युप यंतॆन्या इति समाय-तीषु । (*prati yadāpo adṛśramāyatīriti pratidṛśyamānāsu | ā dhenavaḥ payasā tūrṇyarthā ityupāyatīṣu | samanyā yaṃtyupa yaṃtènyā iti samāya-tīṣu |*)
 
-When the Hotṛ sees the men coming back from the river-bank, bearing those Ekadhanā vessels filled with water, he recites the mantra प्रति यदापः (*prati yadāpaḥ*) (10–30–13) **NOTE**. When the waters in those Ekadhanā vessels reach the Cātvāla region (a hollow, a pit in the sacrificial altar), he recites the mantra आ धेनवः पयसा (*ā dhenavaḥ payasā*) (5–43–4) **NOTE**.
+When the Hotṛ sees the men coming back from the river-bank, bearing those Ekadhanā vessels filled with water, he recites the mantra प्रति यदापः (*prati yadāpaḥ*) (10–30–13). When the waters in those Ekadhanā vessels reach the Cātvāla region (a hollow, a pit in the sacrificial altar), he recites the mantra आ धेनवः पयसा (*ā dhenavaḥ payasā*) (5–43–4).
 
 Here explanation is necessary. As soon as the Adhvaryu directs with the injunctive mantra उन्नेतहोतृचमसेन वसतीवरीभिश्च चात्वालं प्रत्यास्स (*unnetahotṛcamasena vasatīvarībhiśca cātvālaṃ pratyāssa*), the officiant called the Unnetṛ carries the Hotṛ's cup, with the water placed the day before in the vessel called Vasatīvarī, to the neighbourhood of the Cātvāla. Then, according to the injunctive mantra मैत्रावरुणस्य चमसाध्वर्योपाद्रव (*maitrāvaruṇasya camasādhvaryopādrava*), the Camasādhvaryu, the attendant of the officiant called the Maitrāvaruṇa, also brings the Maitrāvaruṇa's cup to the neighbourhood of the Cātvāla. Here the Hotṛ's cup is to be understood as including the waters in the Vasatīvarī vessel, and the Maitrāvaruṇa's cup as the waters in the Ekadhanā vessels. Then the water of the Vasatīvarī **NOTE**
 
@@ -31669,19 +31669,19 @@ The meaning of this Ṛk is explained: the word amba is a word for mother, indic
 
 अमूर्यो उप सूर्ये (*amūryo upa sūrye*) **NOTE** सूर्यः सहेति तेजस्कामो ब्रह्मवर्चसकामः । (*sūryaḥ saheti tejaskāmo brahmavarcasakāmaḥ |*)
 
-The next Ṛk states other fruits: if the Ṛk अमूर्यॊ उप सूर्ये (*amūryò upa sūrye*) (1-23-17) **NOTE** is recited, one becomes brilliant through the wealth of study, and endowed with the lustre of sacred knowledge.
+The next Ṛk states other fruits: if the Ṛk अमूर्यॊ उप सूर्ये (*amūryò upa sūrye*) (1-23-17) is recited, one becomes brilliant through the wealth of study, and endowed with the lustre of sacred knowledge.
 
 अपो देवीरुपह्वये यत्र गावः पिबंति न इति पशुकामः ॥ (*apo devīrupahvaye yatra gāvaḥ pibaṃti na iti paśukāmaḥ ‖*)
 
-The man who desires wealth in cattle must recite the Ṛk अपो देवीरुप ह्वये (*apo devīrupa hvaye*) (11-23-18) **NOTE**.
+The man who desires wealth in cattle must recite the Ṛk अपो देवीरुप ह्वये (*apo devīrupa hvaye*) (11-23-18).
 
 ता एताः सर्वा एवानुब्रुवन्ननुप्रपद्येत्यैतेषां कामानामवरुद्ध्यै । एतान्कामानवरुंधे य एवं वेद ॥ (*tā etāḥ sarvā evānubruvannanuprapadyetyaiteṣāṃ kāmānāmavaruddhyai | etānkāmānavaruṃdhe ya evaṃ veda ‖*)
 
 The man who wishes to obtain all his desired aims must recite all three Ṛks mentioned above. The man who knows this obtains all his desired aims and is happy.
 
-एमा अग्मन्रेवतीर्जीवधन्या इति साद्यमानास्वन्वाह वसतीवरीष्वेकधनासु च । आग्मन्नाप उशतीर्बर्हिरेदमिति सन्नासु स एतया परिदधाति ॥ (*emā agmanrevatīrjīvadhanyā iti sādyamānāsvanvāha vasatīvarīṣvekadhanāsu ca | āgmannāpa uśatīrbarhiredamiti sannāsu sa etayā paridadhāti ‖*) (Ai. Brā. 8-20) **NOTE**
+एमा अग्मन्रेवतीर्जीवधन्या इति साद्यमानास्वन्वाह वसतीवरीष्वेकधनासु च । आग्मन्नाप उशतीर्बर्हिरेदमिति सन्नासु स एतया परिदधाति ॥ (*emā agmanrevatīrjīvadhanyā iti sādyamānāsvanvāha vasatīvarīṣvekadhanāsu ca | āgmannāpa uśatīrbarhiredamiti sannāsu sa etayā paridadhāti ‖*) (Ai. Brā. 8-20)
 
-When the two kinds of waters mentioned above, that is, the waters of the Vasatīvarī and Ekadhanā vessels, are carried to the neighbourhood of the northern altar, the Hotṛ must recite the Ṛk एमा अग्मन्रेवतीः (*emā agmanrevatīḥ*) (10-30-14) **NOTE**; and after these two kinds of waters have been established (placed) on the altar, the Hotṛ must recite the Ṛk आग्मन्नाप (*āgmannāpa*) (10-30-15) **NOTE** as the last Ṛk in this Āpo-naptrīya rite and so bring the rite to its end.
+When the two kinds of waters mentioned above, that is, the waters of the Vasatīvarī and Ekadhanā vessels, are carried to the neighbourhood of the northern altar, the Hotṛ must recite the Ṛk एमा अग्मन्रेवतीः (*emā agmanrevatīḥ*) (10-30-14); and after these two kinds of waters have been established (placed) on the altar, the Hotṛ must recite the Ṛk आग्मन्नाप (*āgmannāpa*) (10-30-15) as the last Ṛk in this Āpo-naptrīya rite and so bring the rite to its end.
 
 Here the description of the rite called Āpo-naptrīya is ended.
 
@@ -31971,38 +31971,38 @@ Bring us celestial treasures, bring us all earthly (treasures) when you are puri
 
 ##### विशेषविषयगळु (Special Topics)
 
-The great seer Jamadagni was an intimate friend of Viśvāmitra. In the Ṛk-saṃhitā, these mantras are well known as composed by Jamadagni: 3-62**NOTE**-17**NOTE** to 18 ; 8-101 ; 9-62 ; 9-65 ; 9-67**NOTE**-16**NOTE** to 17 ; 10-110 ; 10-132**NOTE**-6**NOTE** ; 10-167 **NOTE**. He is a son of Bhṛgu. Therefore he is well known as Jamadagni Bhārgava **NOTE**. In many places he has declared his own praise in express words, as गृणानो जमदग्निना (*gṛṇāno jamadagninā*) (Ṛ. Saṃ. 9-62, 34; 9-65**NOTE**-25**NOTE** etc.) **NOTE**.
+The great seer Jamadagni was an intimate friend of Viśvāmitra. In the Ṛk-saṃhitā, these mantras are well known as composed by Jamadagni: 3-62-17 to 18 ; 8-101 ; 9-62 ; 9-65 ; 9-67-16 to 17 ; 10-110 ; 10-132-6 ; 10-167 **NOTE**. He is a son of Bhṛgu. Therefore he is well known as Jamadagni Bhārgava **NOTE**. In many places he has declared his own praise in express words, as गृणानो जमदग्निना (*gṛṇāno jamadagninā*) (Ṛ. Saṃ. 9-62, 34; 9-65-25**NOTE** etc.) **NOTE**.
 प्रसूतो भक्षमकरं चरावपि स्तोमुं चेमुं प्रथमः सूरिरुन्मृजे । सुते सातेन यद्यागमुं वां प्रति विश्वामित्रजमदग्नी दमे ॥ (*prasūto bhakṣamakaraṃ carāvapi stomuṃ cemuṃ prathamaḥ sūrirunmṛje | sute sātena yadyāgamuṃ vāṃ prati viśvāmitrajamadagnī dame ‖*)
-(Ṛ. Saṃ. 10-162**NOTE**-4**NOTE** **NOTE**)
+(Ṛ. Saṃ. 10-162-4 **NOTE**)
 In this verse Indra addresses Viśvāmitra and Jamadagni together, and expresses his favour. This kind of companionship is described in many places. The fact that he (Jamadagni) was unable to fight with Vasiṣṭha is also well known in the Saṃhitā and other works.
 विश्वामित्रजमदग्नीवसिष्ठेनास्पर्धेताग्मुं (*viśvāmitrajamadagnīvasiṣṭhenāspardhetāgmuṃ*) स एतज्जमदग्निर्विहव्यमपश्यत्तेन वै स वसिष्ठस्येंद्रियमुं वीर्यमुवृंक्त ॥ (*sa etajjamadagnirvihavyamapaśyattena vai sa vasiṣṭhasyeṃdriyamuṃ vīryamuvṛṃkta ‖*)
-(Tai. Saṃ. 3**NOTE**-1-7**NOTE**-3**NOTE** **NOTE**)
+(Tai. Saṃ. 3-1-7**NOTE**-3 **NOTE**)
 ### Printed p. 855
-When Viśvāmitra and Jamadagni were both contending with Vasiṣṭha, Jamadagni received the vision of the Vihavya sūkta that begins with the mantra ममाग्ने वर्चो विहवेष्वस्तु वयं त्वेंधानास्तन्वं पुषेम (*mamāgne varco vihaveṣvastu vayaṃ tveṃdhānāstanvaṃ puṣema*) **GLOSS** (Ṛ. Saṃ. 10-128 **NOTE**). With its help he himself took all the power of Vasiṣṭha; so it is told in story form in the Taittirīya Saṃhitā. In the Bṛhaddevatā also another historical occasion of the same kind is stated in this way.
+When Viśvāmitra and Jamadagni were both contending with Vasiṣṭha, Jamadagni received the vision of the Vihavya sūkta that begins with the mantra ममाग्ने वर्चो विहवेष्वस्तु वयं त्वेंधानास्तन्वं पुषेम (*mamāgne varco vihaveṣvastu vayaṃ tveṃdhānāstanvaṃ puṣema*) **GLOSS** (Ṛ. Saṃ. 10-128). With its help he himself took all the power of Vasiṣṭha; so it is told in story form in the Taittirīya Saṃhitā. In the Bṛhaddevatā also another historical occasion of the same kind is stated in this way.
 सुदासश्च महायज्ञे शक्तिना गाधिसूनवे । निगृहीतं बलाच्छेतः सोऽवसीदद्विचेतनः । तस्मै ब्राह्मीं तु सौरीं वा नाम्ना वाचं ससर्परीं । (*sudāsaśca mahāyajñe śaktinā gādhisūnave | nigṛhītaṃ balācchetaḥ so 'vasīdadvicetanaḥ | tasmai brāhmīṃ tu saurīṃ vā nāmnā vācaṃ sasarparīṃ |*) सूर्यक्षयोदिहाहृत्य (*sūryakṣayodihāhṛtya*) ददुस्ते (*daduste*) जमदग्नयः । कुशिकानां ततः सा वागमतिं तामपाहनत् ॥ (*jamadagnayaḥ | kuśikānāṃ tataḥ sā vāgamatiṃ tāmapāhanat ‖*)
 (Bṛ. De. 4-113 to 114 **NOTE**)
 At the great sacrifice of Sudāsa, the son of Gādhi (Viśvāmitra), struck by Śakti, the son of Vasiṣṭha, fell into a swoon and, deprived of knowledge, dropped down. Then the Jamadagnis supplied the help of speech named Sasarparī, the daughter of the Sun (or the daughter of Brahmā). That goddess of speech removed the swoon of the sons of Kuśika and brought consciousness to them: so it is said. The same occasion is indicated in the Ṛk-saṃhitā in verses such as this—
 ससर्परीरमतिं बाधमाना बृहन्मिमाय जमदग्निदत्ता । आ सूर्यस्य दुहिता ततान श्रवो देवेष्वमृतमजुर्यं ॥ (*sasarparīramatiṃ bādhamānā bṛhanmimāya jamadagnidattā | ā sūryasya duhitā tatāna śravo deveṣvamṛtamajuryaṃ ‖*)
-(Ṛ. Saṃ. 3-53**NOTE**-15**NOTE** **NOTE**)
+(Ṛ. Saṃ. 3-53-15 **NOTE**)
 The special meaning of these persons has been stated earlier.
 Even when such narrative occasions are told, the word Jamadagni is sometimes explained also from the spiritual point of view. In such contexts it is stated that Jamadagni is a son of Prajāpati and that, viewing the truth of the world with his divine sight, he produced for the world a light in the form of knowledge. For example—
 प्रजापतिर्विराजमपश्यत्त्रयो (*prajāpatirvirājamapaśyattrayo*) भूतं च भव्यं चासृजत तामृषिभ्यस्तिरोदधात्तां जमदग्निस्तपसापश्यत्त्रया (*bhūtaṃ ca bhavyaṃ cāsṛjata tāmṛṣibhyastirodadhāttāṃ jamadagnistapasāpaśyattrayā*) वै स पृश्नीन्कामानसृजत (*vai sa pṛśnīnkāmānasṛjata*)
-(Tai. Saṃ. 3-3**NOTE**-5**NOTE**-2**NOTE** **NOTE**)
+(Tai. Saṃ. 3-3-5-2 **NOTE**)
 Prajāpati received the vision of the Virāj. With its help he created the past and the future. But **NOTE** he made both of them fall beyond the range of the seers. Then Jamadagni, by the greatness of his austerity
 
 ### Printed p. 856
 he obtained the vision of them, and from them created many kinds of objects of desire: thus his power of divine vision is described. In the same way the Upaniṣads state that Jamadagni is a part that reflects the spiritual principle.
 इमावेव गोतमभारद्वाजौ, अयमेव गोतमः, अयं भारद्वाजः । इमावेव विश्वामित्रजमदग्नी, अयमेव विश्वामित्रः, अयं जमदग्निः । (*imāveva gotamabhāradvājau, ayameva gotamaḥ, ayaṃ bhāradvājaḥ | imāveva viśvāmitrajamadagnī, ayameva viśvāmitraḥ, ayaṃ jamadagniḥ |*)
-(Bṛ. U. 2-2-4 **NOTE**)
+(Bṛ. U. 2-2-4)
 This is said in the Bṛhadāraṇyaka while explaining the principle of the body. Of these, Gotama and Bharadvāja are the exponents of the principle of hearing; Viśvāmitra and Jamadagni are the exponents of the principle of the eye. Viśvāmitra is said to be the right eye and Jamadagni the left eye. But here it must be understood not merely as the physical eye but also as the eye of knowledge. How?
 प्रजापतिर्वै जमुदग्निः, सोऽश्वमेधः । (*prajāpatirvai jamudagniḥ, so 'śvamedhaḥ |*)
-(Śa. Brā. 13**NOTE**-2-2-14**NOTE**)
+(Śa. Brā. 13-2-2-14)
 In this sentence Jamudagni is designated as Prajāpati himself; the special quality of such a Jamudagni is this:
 जमुदग्निर्ऋषिरिति । चक्षुर्वै जमुदग्निर्ऋषिर्यदेनेन जगत्पश्यत्यथो मनुते तस्माच्चक्षुर्जमुदग्निर्ऋषिः प्रजापतिर्गृहीतया (*jamudagnirṛṣiriti | cakṣurvai jamudagnirṛṣiryadenena jagatpaśyatyatho manute tasmāccakṣurjamudagnirṛṣiḥ prajāpatirgṛhītayā*) **NOTE** त्वयेति प्रजापतिसृष्टया त्वयेत्येतच्चक्षुर्गृह्णामि ॥ (*tvayeti prajāpatisṛṣṭayā tvayetyetaccakṣurgṛhṇāmi ‖*)
-(Śa. Brā. 8**NOTE**-1-2-3**NOTE**)
+(Śa. Brā. 8-1-2-3)
 The great seer Jamudagni is the eye. Jamudagni is that divine eye by whose help the whole world obtains the power of sight and the power of consciousness. O Jamudagni, created by Prajāpati, by your divine favour may the power of sight be obtained by all my progeny:  thus Jamudagni is prayed to for the divine knowledge that knows the spiritual principle. The same purport is stated in the Taittirīya Āraṇyaka also:
 यदक्षरं भूतकृतं । विश्वेदेवा उपासते । महर्षिमस्य गोप्तारं । जमुदग्निमकुर्वत । जमुदग्निराप्यायते । छंदोभिश्चतुरुत्तरैः । राज्ञस्सोमस्य तृप्तासः ॥ (*yadakṣaraṃ bhūtakṛtaṃ | viśvedevā upāsate | maharṣimasya goptāraṃ | jamudagnimakurvata | jamudagnirāpyāyate | chaṃdobhiścaturuttaraiḥ | rājñassomasya tṛptāsaḥ ‖*) **GLOSS**
-(Tai. Ā. 1-9**NOTE**-2**NOTE**)
+(Tai. Ā. 1-9-2)
 By these sentences it is stated that Jamudagni is of the nature of the Imperishable, the form of the Supreme Self.
 ### Printed p. 857
 #### Ṛk 52
@@ -33182,7 +33182,7 @@ The sūkta beginning अभी नवंते (*abhī navaṃte*) has nine Ṛk
 This sūkta, अभी नवंते (*abhī navaṃte*), is the fourth sūkta in the sixth anuvāka. It has nine Ṛks. The seer, deity and metre of this sūkta are all as in the preceding sūkta. All the Ṛks of the sūkta are in the anuṣṭubh metre**NOTE**. In the Anukramaṇī it is said अभी नवंते नव (*abhī navaṃte nava*). The use in the ritual has been stated earlier.
 
 ### Printed p. 886
-Sūkta 100. Maṇḍala 9. Anuvāka 6. Sūkta 100. Aṣṭaka 7**NOTE**. Adhyāya 4. Vargas 37**NOTE**, 38**NOTE**. Number of Ṛks in the sūkta: 9. Seers: Rebha and Sūnu, Kāśyapas. Deity: Pavamāna Soma. Metre: Anuṣṭubh.
+Sūkta 100. Maṇḍala 9. Anuvāka 6. Sūkta 100. Aṣṭaka 7. Adhyāya 4. Vargas 37, 38. Number of Ṛks in the sūkta: 9. Seers: Rebha and Sūnu, Kāśyapas. Deity: Pavamāna Soma. Metre: Anuṣṭubh.
 #### Ṛk 1
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)

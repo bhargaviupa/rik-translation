@@ -2045,7 +2045,7 @@ Seer: Puruhanmā.
 
 Deity: Indra.
 
-Metre: 1-5. Prāgātha (the odd ones बृहत्यः (*bṛhatyaḥ*), the even ones सतोबृहत्यः (*satobṛhatyaḥ*)). 7-12. बृहती (*bṛhatī*) **NOTE**. 13. उष्णिक् (*uṣṇik*). 14. अनुष्टुप् (*anuṣṭup*). 15. पुरउष्णिक् (*purauṣṇik*).
+Metre: 1-5. Prāgātha (the odd ones बृहत्यः (*bṛhatyaḥ*), the even ones सतोबृहत्यः (*satobṛhatyaḥ*)). 7-12. बृहती (*bṛhatī*). 13. उष्णिक् (*uṣṇik*). 14. अनुष्टुप् (*anuṣṭup*). 15. पुरउष्णिक् (*purauṣṇik*).
 
 #### Ṛk 1
 
@@ -8729,9 +8729,9 @@ In the ninth Anuvāka there are thirteen sūktas. Among them the first is the s�
 
 ##### Anuvāda
 
-In the ninth Anuvāka of the eighth Maṇḍala there are thirteen sūktas. Among them the sūkta आ तू न इंद्र (*ā tū na iṃdra*) is the first. It has nine Ṛks. The seer of this sūkta is Kusīdī, the son of Kaṇva; Indra is the deity; the metre is Gāyatrī. In the Anukramaṇikā it is said: आ तू नो नव कुसीदी काण्वः (*ā tū no nava kusīdī kāṇvaḥ*). In the Mahāvrateṣṭi, in the recitation of the Niṣkevalya śastra mantras, this sūkta and the following one are used for the Gāyatrī-metre Ṛks; this is indicated in the Fifth Āraṇyaka of the Aitareya Āraṇyaka by the sage Śaunaka in the sentence आ तू न इंद्र क्षुमंतमिति सूक्ते सूददोहाः (*ā tū na iṃdra kṣumaṃtamiti sūkte sūdadohāḥ*) (Ai. Ā. 5-2-3). In the second paryāya, the first three Ṛks of this sūkta are to be recited as the Stotriya tṛca in the śastra mantras recited by the priest called Maitrāvaruṇa; this is explained by the sūtra of the Āśvalāyana Śrauta Sūtra आ तू न इंद्र क्षुमंतमा प्र द्रव परावतः (*ā tū na iṃdra kṣumaṃtamā pra drava parāvataḥ*) (Ā. 6-44). **NOTE**
+In the ninth Anuvāka of the eighth Maṇḍala there are thirteen sūktas. Among them the sūkta आ तू न इंद्र (*ā tū na iṃdra*) is the first. It has nine Ṛks. The seer of this sūkta is Kusīdī, the son of Kaṇva; Indra is the deity; the metre is Gāyatrī. In the Anukramaṇikā it is said: आ तू नो नव कुसीदी काण्वः (*ā tū no nava kusīdī kāṇvaḥ*). In the Mahāvrateṣṭi, in the recitation of the Niṣkevalya śastra mantras, this sūkta and the following one are used for the Gāyatrī-metre Ṛks; this is indicated in the Fifth Āraṇyaka of the Aitareya Āraṇyaka by the sage Śaunaka in the sentence आ तू न इंद्र क्षुमंतमिति सूक्ते सूददोहाः (*ā tū na iṃdra kṣumaṃtamiti sūkte sūdadohāḥ*) (Ai. Ā. 5-2-3). In the second paryāya, the first three Ṛks of this sūkta are to be recited as the Stotriya tṛca in the śastra mantras recited by the priest called Maitrāvaruṇa; this is explained by the sūtra of the Āśvalāyana Śrauta Sūtra आ तू न इंद्र क्षुमंतमा प्र द्रव परावतः (*ā tū na iṃdra kṣumaṃtamā pra drava parāvataḥ*) (Ā. 6-44).
 Sūkta 81
-Maṇḍala 8, Anuvāka 8, Sūkta 81 **NOTE**
+Maṇḍala 8, Anuvāka 8, Sūkta 81
 Aṣṭaka 6, Adhyāya 5, Varga 37, 38
 Number of Ṛks in the sūkta: 9
 Seer: Kusīdī Kāṇvaḥ
@@ -21858,7 +21858,7 @@ Anuvāda: This sūkta beginning अदर्शि (*adarśi*) is the tenth sūk
 
 ### Printed p. 558
 
-rite; this is explained by the sūtra अदर्शि गातुवित्तम इति सप्तेति बार्हतं (*adarśi gātuvittama iti sapteti bārhataṃ*) of the Āśvalāyana Śrauta Sūtra (Ā. 4-13). In the Ukthya sacrifices connected with the Abhiplava, the priest called Maitrāvaruṇa is to recite the three Ṛks (Ṛks 8-10) beginning प्र मंहिष्ठाय (*pra maṃhiṣṭhāya*) as the optional stotriya triplet; this is explained by the sūtra प्र मंहिष्ठाय गायत प्र सो अग्ने तवोतिभिः (*pra maṃhiṣṭhāya gāyata pra so agne tavotibhiḥ*) of the Āśvalāyana Śrauta Sūtra (Ā. 7-8). And in the principal homa of the Adhyāyopākaraṇa and Utsarjana rites, for the Ṛks at the end of the maṇḍala, the last Ṛk of this sūkta (the 13th Ṛk) beginning आग्ने याहि (*āgne yāhi*) is to be recited and the homa performed; this is explained by the sūtra मा चिदाग्ने याहि मरुत्सखा यत्ते राजन्नग्ने (*mā cidāgne yāhi marutsakhā yatte rājannagne*) of the Āśvalāyana Gṛhya Sūtra (Ā. Gṛ. 3.5-7). **NOTE**
+rite; this is explained by the sūtra अदर्शि गातुवित्तम इति सप्तेति बार्हतं (*adarśi gātuvittama iti sapteti bārhataṃ*) of the Āśvalāyana Śrauta Sūtra (Ā. 4-13). In the Ukthya sacrifices connected with the Abhiplava, the priest called Maitrāvaruṇa is to recite the three Ṛks (Ṛks 8-10) beginning प्र मंहिष्ठाय (*pra maṃhiṣṭhāya*) as the optional stotriya triplet; this is explained by the sūtra प्र मंहिष्ठाय गायत प्र सो अग्ने तवोतिभिः (*pra maṃhiṣṭhāya gāyata pra so agne tavotibhiḥ*) of the Āśvalāyana Śrauta Sūtra (Ā. 7-8). And in the principal homa of the Adhyāyopākaraṇa and Utsarjana rites, for the Ṛks at the end of the maṇḍala, the last Ṛk of this sūkta (the 13th Ṛk) beginning आग्ने याहि (*āgne yāhi*) is to be recited and the homa performed; this is explained by the sūtra मा चिदाग्ने याहि मरुत्सखा यत्ते राजन्नग्ने (*mā cidāgne yāhi marutsakhā yatte rājannagne*) of the Āśvalāyana Gṛhya Sūtra (Ā. Gṛ. 3.5-7).
 
 ##### Particulars
 
@@ -26766,7 +26766,7 @@ This sūkta beginning उपास्मै (*upāsmai*) is the eleventh sūkta 
 
 Maṇḍala 9; Anuvāka 1; Sūkta 11.
 
-Aṣṭaka 6; Adhyāya 2 **NOTE**; Varga 33, 34 **NOTE**.
+Aṣṭaka 6; Adhyāya 2; Varga 33, 34.
 
 Number of Ṛks in the sūkta: 9.
 
@@ -31486,7 +31486,6 @@ Deity: Pavamānaḥ Somaḥ.
 
 Metre: Gāyatrī.
 
-**NOTE**
 
 #### Ṛk 1
 
