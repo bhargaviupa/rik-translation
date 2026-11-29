@@ -3,7 +3,7 @@
 Branch to work on: `claude/vol22-pdf` (create it from `main` if it does not exist; never push to `main`).
 
 ## Facts of this volume when the prompt was written (the script `publish/pdf_prep_report.py` is always right)
-- family C; builder: ? (English); volbook.py (Kannada); layout Printed p.; 61 Sūkta headings, 472 Ṛk headings; English file 25559 lines, progress: to p. 600
+- family C; builder: volbook.py N eng (English); volbook.py (Kannada); layout Printed p.; 61 Sūkta headings, 472 Ṛk headings; English file 25559 lines, progress: to p. 600
 - `[?]` 0, `[sic]` 0, `**NOTE**` 82, `**GLOSS**` 4, Kannada-script lines 85, lines ending in dots 5, clean-up dry run 0
 - preface of the original: yes; contents: yes (English file); introduction: no; pubcfg.json: yes
 
