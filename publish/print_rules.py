@@ -143,9 +143,24 @@ def no_bold(b):
         out.append(l2)
     return '\n'.join(out)
 
+def uniform_abbreviations(md):
+    """A4a rule 12 / B3.7: the abbreviations page is the one list of all volumes (rv/references.tsv, the rows of status 'legend'), not a table written into a volume's draft"""
+    import csv, pathlib
+    tsv = pathlib.Path(__file__).resolve().parent.parent / 'rv' / 'references.tsv'
+    rows = [r for r in csv.DictReader(open(tsv, encoding='utf8'), delimiter='\t') if r.get('status') == 'legend']
+    m = re.search(r'(?m)^### (?:Page [^\n]*— )?Key to Abbreviations[^\n]*\n', md)
+    if not m or not rows: return md
+    nxt = re.search(r'(?m)^(#{1,6} |<div)', md[m.end():])
+    end = m.end() + (nxt.start() if nxt else len(md) - m.end())
+    tab = ['### Bibliography {.bibliography}', '', 'The works cited in the text are abbreviated as follows (the same list in every volume):', '',
+           '| Abbreviation | Printed in the Kannada edition | Work |', '|---|---|---|'] + [f"| {r['english']} | {r['kannada']} | {r['work']} |" for r in rows]
+    STATS['abbreviation rows from the uniform list'] = len(rows)
+    return md[:m.start()] + '\n'.join(tab) + '\n\n' + md[end:]
+
 def apply(md, report=False):
     STATS.clear()
     md = md.replace('**Embedded English translation, as given in the source:**', '**Printed English translation:**')
+    md = uniform_abbreviations(md)
     md = contents_tails(md)
     blocks = _blocks(md)
     blocks = drop_remarks(blocks)
