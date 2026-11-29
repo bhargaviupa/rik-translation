@@ -1,4 +1,4 @@
-# The searchable dataset (pilot, Nov 29 2026)
+# The searchable dataset (pilot, Nov 29 2026: Vols 17 and 1)
 
 *Purpose (user, Nov 29 2026): one store from which the books, an online course, videos on special topics, a research repository and a donation to
 Wikisource can all be made. Pilot on Vol 17. Design: `docs/DESIGN.md` §2 ("the book is data"); this is its reading side.*
@@ -9,12 +9,22 @@ Vols 11, 17, 19, 20, 21). Writes `dataset/out/rigveda.sqlite` and `dataset/out/i
 volume is changed, and nothing is typed: the text comes from the units, the Sanskrit from the reference verse or the edition's block through the
 project's own transliteration (`publish/tools/translit`).
 
+## Two kinds of volume
+- **A volume cut into units** (`volN/data/units.jsonl`; Vol 17): one row per part of a Ṛk, as below.
+- **A volume without units** (Vol 1: the Introduction and Sāyaṇa's Bhāṣya-bhūmikā are chapters of prose) is read from its cleaned English file
+  `publish/work/volN_clean.md` by its headings: one row per paragraph (`prose`), quotation (`quote`: the Sanskrit in `sa`, its transliteration and
+  English in `en`) or table, grouped by the smallest heading above it (`grp`, `gtitle`); the page comes from the page marks; the contents rows are
+  the headings themselves (parts, chapters, first-level sections). Its Kannada stands by page in the table `pages`. Where a heading names the
+  sūkta ("(Ṛgveda 1.1)") and the Ṛk ("The Fourth Mantra") the rows carry the address; in Vol 1 only some Ṛks have a heading of their own
+  (1.1: Ṛks 1, 2, 4, 7; 1.2: all nine), so the text of the others stands under the Ṛk before them.
+
 ## What is in it
 | Table | One row is | Columns |
 |---|---|---|
-| `units` | one part of a Ṛk (verse, Pada, Sāyaṇa's bhāṣya, summary, word meanings, gist, the edition's English, a special-topic note, grammar), a sūkta introduction, the preface | `id` (17.3.062.10.bhavartha), `vol`, `mandala`, `sukta`, `rk`, `kind`, `seq` (order in the book), `page` (Kannada edition), `title` (the word a special-topic note opens with), `en`, `sa` (Devanagari), `sa_iast`, `kn`, `state`, `open_notes` (editor's questions still open on the unit) |
+| `units` | one part of a Ṛk (verse, Pada, Sāyaṇa's bhāṣya, summary, word meanings, gist, the edition's English, a special-topic note, grammar), a sūkta introduction, the preface | `id` (17.3.062.10.bhavartha), `vol`, `mandala`, `sukta`, `rk`, `kind`, `seq` (order in the book), `page` (Kannada edition), `title` (the word a special-topic note opens with), `en`, `sa` (Devanagari), `sa_iast`, `kn`, `state`, `open_notes` (editor's questions still open on the unit), `grp` / `gtitle` (what is read together: a Ṛk, or a section of prose), `label` |
 | `words` | one word of a Ṛk with its meaning | address, `word` (Devanagari), `iast`, `meaning` |
-| `contents` | one line of the original's contents (from the English file's "Table of Contents") | `sukta`, `kind` (heading / sukta / item), `title`, `page` |
+| `contents` | one line of the original's contents (from the English file's "Table of Contents"), or a heading of a prose volume | `sukta`, `kind` (heading / sukta / item), `title`, `page`, `unit` |
+| `pages` | the Kannada text of one page (prose volumes) | `vol`, `page`, `kn` |
 | `topics` | one tag on a special-topic note or an introduction | `unit_id`, `tag`, `category`, `hits` |
 | `search` | full-text index (FTS5, trigram) | `en`, `sa`, `kn`, `key` |
 
