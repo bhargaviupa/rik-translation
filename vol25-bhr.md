@@ -102,3 +102,23 @@ English complete (pp. 1–878 with preface), on `main`; 337 NOTE marks and a few
 `vol25/STATUS.md`, `parts/batch_costs.md`, `review/repair_log.md`, `review/CHECK_FOR_USER.md`, `review/*applied.tsv`, `docs/SCAN_PIPELINE.md`, `docs/LESSONS.md`, `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`, git log of `vol25/` (including the 81 "scan transcription backup" commits).
 
 *Caveats.* The scan PDF and the page images are not in the repository; the number of transcription agents and their tokens are not recorded for Nov 24 (only the "about 6 M" repair figure from LESSONS); the clock times of Nov 24 and Nov 26 commits come from different sessions; the time of the user's readings is known only from the commits applying them.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol25/`, `vol25/review/`, `archive/vol25/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol25/review/accent_report.tsv` | 2026-11-05 | Vol 14: printed pp. 767-769 |
+| `vol25/review/accent_report_cumulative.tsv` | 2026-11-26 | Vol 25: printed pp. 1-6 |
+| `vol25/review/accent_report_pages.tsv` | 2026-11-27 | Vol 25 finishing: accent report with pages, QA page list |
+| `vol25/review/crops_read/` | 2026-11-26 | Vol 25: words settled by two crop readings (630 of 796); ** markup removed; text rebuilt. 359 [?] left (232 words, 103 numbers, 24 heads) |
+| `vol25/review/doubts.tsv` | 2026-11-26 | Vol 25: printed pp. 19-24 |
+| `vol25/review/kn_full_notes.md` | 2026-11-26 | Kannada Text files for Vols 3, 4, 22 (partial), 25, 26 by tools/rv/kn_full.py |
+| `vol25/review/kn_gaps.md` | 2026-11-26 | Kannada Text files for Vols 3, 4, 22 (partial), 25, 26 by tools/rv/kn_full.py |
+| `vol25/review/preface_en.md` | 2026-11-26 | Vol 25: preface translated (vol25/review/preface_en.md; not yet installed into the English file) |
+| `vol25/review/preface_kn.md` | 2026-11-25 | Vol 25: front matter (PDF pp. 1-12: cover, title, portrait, preface, contents) transcribed and assembled; scan_assemble --body-from |
+| `vol25/review/votes_open_words.tsv` | 2026-11-26 | Vol 25: words settled by two crop readings (630 of 796); ** markup removed; text rebuilt. 359 [?] left (232 words, 103 numbers, 24 heads) |
+| `vol25/review/word_queue.json` | 2026-11-26 | Vol 25: 385 doubtful words cleared where the crop reader agreed (reread_applied.tsv); word second-pass queue; scan_vote --words, scan_crops --ids |
+| `vol25/review/ws_fill_log.tsv` | 2026-11-25 | Vol 25: tools/rv/ws_fill.py fills the Saṃhitā, Pada and bhāṣya blocks from the Wikisource index (78 of 79 sūktas; vol25/html/rig_25.filled.md, ws_fill |
+| `vol25/review/ws_fill_log_rig_25.tsv` | 2026-11-25 | Vol 25: tools/rv/ws_fill.py fills the Saṃhitā, Pada and bhāṣya blocks from the Wikisource index (78 of 79 sūktas; vol25/html/rig_25.filled.md, ws_fill |

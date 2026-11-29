@@ -104,3 +104,16 @@ Needs the user's front-matter scan for the title pages (STATUS item 4); press an
 `vol27/STATUS.md`, `review/repair_log.md`, `parts/batch_costs.md`, `data/source_fixes.tsv`, `review/qa_sample*.md`; `docs/LESSONS.md`, `docs/HANDBOOK.md` §6a, `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`; git log of `vol27/`.
 
 *Caveats.* Commit times are the repository's; the Batch API collect runs as many commits within minutes. The agents' token counts are the harness figures in `batch_costs.md`; the sum "about 1.9M" is STATUS's. The user's confirmation of the $8 budget and of the plan is recorded only in STATUS and LESSONS.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol27/`, `vol27/review/`, `archive/vol27/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol27/volcfg.json` | 2026-11-18 | Vol 20: prepare supplied text, volcfg, STATUS (audit at p. 0) |
+| `vol27/review/accent_flags.tsv` | 2026-11-25 | Vol 27: printed pp. 1-6 |
+| `vol27/review/accent_report.tsv` | 2026-11-25 | Vol 27: printed pp. 1-6 |
+| `vol27/review/accent_report_cumulative.tsv` | 2026-11-25 | Vol 27: printed pp. 1-6 |
+| `vol27/review/accent_report_pages.tsv` | 2026-11-26 | Vol 27 finishing checklist (part 1): accent report, inline check, page flags |
+| `vol27/review/inline_readings.tsv` | 2026-11-25 | Vol 27: printed pp. 1-6 |

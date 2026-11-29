@@ -166,3 +166,26 @@ The Kannada book exists (`vol1_full_Kan.pdf`, 801 pages), with a note that its f
 `vol1/README.md`, `STATUS.md`, `vol1_state.md`, `vol1_runbook.md`, `vol1_handoff.md`, `vol1_pass_log.md`, `vol1_qmarks_log.md`, `vol1_review_prompt.md`, `CONTINUE_PROMPT_HTML.md`, `parts/batch_costs.md`, `review/repair_log.md`, `review/second_pass/*`, `review/open_readings.tsv`, `review/junction_repairs.tsv`, `review/removed_remarks.tsv`, `data/*.tsv`; `archive/README.md`, `archive/vol1/tools/*`, `archive/vol1/review/*`; `docs/HISTORY.md`, `LEGACY_SCAN_WORKFLOW.md`, `LESSONS.md`, `REQUIREMENTS.md` (A4, L, M), `DESIGN.md` §14; the git log of `vol1/`, the old root paths, `publish/` and `tools/rv/` (commit hashes quoted in the text).
 
 *Caveats.* The first translation (before Oct 2) is described from the conventions files and the first commit; the number of sessions and the exact dates are not in the repository. Reader token counts are those the harness reported to the dispatcher. The build page counts are from the commit messages and `STATUS.md`; only the Nov 29 figure (980) was checked now.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol1/`, `vol1/review/`, `archive/vol1/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol1/pubcfg.json` | 2026-11-26 | Vol 1: Kannada book built (801 pages); build numbers in the footer; wide tables fit the page; both Vol 1 books rebuilt (English build 01, Kannada buil |
+| `vol1/review/Vol1_pictures.pdf` | 2026-11-25 | Vol 1 second pass: Bhūmikā ↔ Wikisource export M00 map, Wikisource coverage of Sūktas 1–2 (18 Ṛks, none missing), pictures sheet (10 pictures extracte |
+| `vol1/review/accent_report.tsv` | 2026-11-04 | Vol 1: add Vedic accent marks to Rik citations from the accented Mandala reference (accent_volume.py --cite); spelling unchanged |
+| `vol1/review/junctions/` | 2026-11-26 | Vol 1: 177 sentences cut at page turns mended against the Kannada (90 gaps listed); edition's own English of Part II not printed twice; contents with  |
+| `vol1/review/pilot_levels_Eng.pdf` | 2026-11-26 | Contents pages follow the original with this book's page numbers (both Vol 1 books); pilot of the title levels on chapters 1-2 (pilot PDFs, mapping, s |
+| `vol1/review/pilot_levels_Kan.pdf` | 2026-11-26 | Contents pages follow the original with this book's page numbers (both Vol 1 books); pilot of the title levels on chapters 1-2 (pilot PDFs, mapping, s |
+| `vol1/review/refs_applied.tsv` | 2026-11-18 | Vol 1: reference names made uniform by the one list (refs_apply: en deva 21, en latin 14, en latin-twin 7) |
+| `vol1/review/review_PDF101-150.json` | 2026-10-24 | Vol 1 numeral review pages PDF 101-150 and 151-200 (table pages 117-118, 138-139 left out) |
+| `vol1/review/review_PDF151-200.json` | 2026-10-24 | Vol 1 numeral review pages PDF 101-150 and 151-200 (table pages 117-118, 138-139 left out) |
+| `vol1/review/review_PDF201-300.json` | 2026-10-25 | Vol 1 numeral review pages PDF 201-300 and 301-400 (scan parts 3-4 registered; duplicate/missing pages mapped) |
+| `vol1/review/review_PDF301-400.json` | 2026-10-25 | Vol 1 numeral review pages PDF 201-300 and 301-400 (scan parts 3-4 registered; duplicate/missing pages mapped) |
+| `vol1/review/review_PDF401-500.json` | 2026-10-25 | Vol 1 numeral pass: scan parts 5-6 (PDF 401-600), page map with duplicate/missing pages, Latin-type filter, review pages PDF 401-500 and 501-600 |
+| `vol1/review/review_PDF501-600.json` | 2026-10-25 | Vol 1 numeral pass: scan parts 5-6 (PDF 401-600), page map with duplicate/missing pages, Latin-type filter, review pages PDF 401-500 and 501-600 |
+| `vol1/review/review_PDF6-100.json` | 2026-10-24 | Vol 1 numeral pass: page map, numeral locator and review-page builder for the better scan; review page PDF 6-100 |
+| `vol1/review/review_PDF601-700.json` | 2026-10-26 | Vol 1 numeral review: PDF 601-700 review page; scan parts 7-10 in cfg, offset 28 through PDF 700 |
+| `vol1/review/review_PDF701-743.json` | 2026-10-26 | Vol 1 numeral review pages PDF 601-700 (English lines filtered) and 701-743 (to printed p. 715, end of the English file) |

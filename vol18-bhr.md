@@ -112,3 +112,17 @@ Own-preface skeleton (`own_preface.json`), contents scan transcribed (commits `d
 `vol18/STATUS.md`, `parts/batch_costs.md`, `review/repair_log.md`, `review/qa_sample.md`, `review/notes.tsv`, `review/refs_applied.tsv`, `review/contents_check.md`, `volcfg.json`, `pubcfg.json`; `docs/LESSONS.md` 55–64, `docs/REQUIREMENTS.md`, `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`; git log of `vol18/`.
 
 *Caveats.* STATUS.md of the volume was last rewritten on Nov 12; later events are taken from commit messages. Page counts of the Nov 12 PDFs are not recorded in the files read. No token totals exist for the API route except dollars. The statement that the user would scan the Gists is a recorded decision; no record shows it was done.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol18/`, `vol18/review/`, `archive/vol18/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol18/CONTINUE_PROMPT_HTML.md` | 2026-11-11 | Vol 18: prompt for a new session (Batch API route, send-once approach) |
+| `vol18/contents_en.json` | 2026-11-12 | Vol 18 front matter for the print build (cover/title from the md pictures, board, abbreviations, contents translated), api_frontmatter.py, contents pa |
+| `vol18/contents_fixes.json` | 2026-11-12 | Vol 18: QA round 2 repairs (p. 734 story, p. 165-166 intro blocks, p. 580, p. 86, remarks removed, p. 30 Pada label); contents parser handles HTML tab |
+| `vol18/contents_src/` | 2026-11-28 | English contents section of Vol 18 rewritten from the scan transcription |
+| `vol18/review/accent_flags.tsv` | 2026-11-11 | Vol 18: printed pp. 25-30 |
+| `vol18/review/accent_report_cumulative.tsv` | 2026-11-11 | Vol 18: printed pp. 1-6 |
+| `vol18/review/inline_readings.tsv` | 2026-11-11 | Vol 18: printed pp. 1-6 |

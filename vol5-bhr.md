@@ -137,3 +137,18 @@ Counts checked now in the md: `[?]` 109, `[sic]` 40, `GLOSS` 91, `NOTE` 2, `[acc
 Header list; `vol5/review/second_pass/*`, `exp15/README.md`, `exp40/README.md`, `html_repair_log.tsv`, `html_errors_found.tsv`, `preface_cost.md`; `vol5/parts/*_state.md`; `docs/parallel_pass/*`; git log of `vol5`, `archive/vol5`, `docs/parallel_pass` (hashes in the text).
 
 *Caveats.* The first translation of Oct 4–5 is known from commit titles and times; the Pariśiṣṭa's start time is inferred from its first dated commit (04:02). The 1,031-page figure of Oct 5 is from HISTORY. The 318 vs 228 `[?]` figures (Oct 30 commit count vs the Nov 24 sieve) come from two different counters and the Nov 5 pilot repairs may account for part of the difference; not verified. The time of the user's readings of the review pages is known only from the commits that applied them. `vol5_state.md` still says "pass not started" in its status line; its first paragraph and the parts files are the current record.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol5/`, `vol5/review/`, `archive/vol5/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol5/contents_en.json` | 2026-11-28 | Contents scans for Vols 21–25, 27; contents data in progress (Vols 5–7 English drafts) |
+| `vol5/frontmatter_en.json` | 2026-11-28 | Contents data for Vols 2–26 (parsed Kannada contents, English drafts for Vols 2, 3); api_frontmatter works for legacy volumes |
+| `vol5/pubcfg.json` | 2026-11-28 | Kannada PDFs for all volumes: pubcfg_kan.py + kan_titles.tsv (19 kannada_only configs), build_all.py --kan, volbook: list of works from the Kannada te |
+| `vol5/vol5_pass_log.md` | 2026-10-28 | Add vol5/ folder (README, state, runbook, pass log, scans/, review/, tools/) |
+| `vol5/vol5_runbook.md` | 2026-10-28 | Add vol5/ folder (README, state, runbook, pass log, scans/, review/, tools/) |
+| `vol5/review/doubts_w5g.json` | 2026-10-30 | Vol 5 Pariśiṣṭa pp. 578-625: settle unsettled refs and 'and ?' items; doubts page |
+| `vol5/review/glosses_left.tsv` | 2026-11-17 | Cross-reference list of all volumes (CROSS_REFERENCES.tsv/.md, tools/rv/crossrefs.py); labelled glosses of Vols 2-8 replaced by the marker GLOSS (682; |
+| `vol5/review/preface_notes.tsv` | 2026-11-28 | Pīṭhike: English+Kannada for Vols 3-6 (new tools/rv/en_front.py), Kannada for Vol 10, Vol 1 heading; PUBLICATION_TODO |

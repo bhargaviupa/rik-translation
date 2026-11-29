@@ -96,3 +96,19 @@ Translation complete (pp. 1–856, preface installed); 173 NOTE marks (175 rows 
 `vol23/STATUS.md`, `review/repair_log.md`, `review/qa_sample*.md`, `data/source_fixes.tsv`; `docs/LESSONS.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; the git log of `vol23/`.
 
 *Caveats.* Batch and collection times are inferred from commit times; the batch id is not in the STATUS. Counts of pages without head differ between STATUS lines (86 and 84). QA agents' tokens are not recorded. English PDF: none.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol23/`, `vol23/review/`, `archive/vol23/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol23/volcfg.json` | 2026-11-18 | Vol 20: prepare supplied text, volcfg, STATUS (audit at p. 0) |
+| `vol23/review/accent_flags.tsv` | 2026-11-24 | Vol 23: printed pp. 16-23 |
+| `vol23/review/accent_report_cumulative.tsv` | 2026-11-24 | Vol 23: printed pp. 1-6 |
+| `vol23/review/accent_report_pages.tsv` | 2026-11-24 | Vol 23 finishing checklist (part 1): accent report (+ --api), page flags, inline check, lessons |
+| `vol23/review/inline_mismatch.tsv` | 2026-11-24 | Vol 23 finishing checklist (part 1): accent report (+ --api), page flags, inline check, lessons |
+| `vol23/review/inline_readings.tsv` | 2026-11-24 | Vol 23: printed pp. 1-6 |
+| `vol23/review/page_flags.md` | 2026-11-24 | Vol 23 finishing checklist (part 1): accent report (+ --api), page flags, inline check, lessons |
+| `vol23/review/pratipada_check_source.tsv` | 2026-11-24 | Vol 23: set-up (merged supplied text, 72 figures, volcfg, pubcfg, STATUS, word-meaning report); plan estimate $9.7-19.4, not submitted |
+| `vol23/review/refs_applied.tsv` | 2026-11-26 | References unified in all volumes: A. Ve.→Ath. Saṃ., Tā. Brā.→Pa. Brā., Īśa.→Īśa U. (rv/references.tsv updated; refs_apply.py with only these three de |

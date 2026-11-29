@@ -130,3 +130,30 @@ Only a **Kannada review PDF** is listed: `vol14/review/vol14_full_Kan.pdf`, 954 
 `vol14/STATUS.md`, `README.md`, `vol14_state.md`, `vol14_runbook.md`, `CONTINUE_PROMPT_HTML.md`, `parts/*`, `review/repair_log.md`, `review/html2-498/*`, `review/html501-766/README.md`, `review/todo_missing.md`, `numerals/README.md`; `archive/vol14/*`; `docs/LESSONS.md`, `docs/REQUIREMENTS.md` (L), `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`; `git log` of `vol14`, `archive/vol14` and `--grep '^Vol 98'` (counts above were run now).
 
 *Caveats.* The translation of pp. 2–313 (Oct 30–31) rests on commit messages and `session_state.md`; token costs of those batches are mostly not recorded. The API runner's log starts at p. 431. The 89 experiment windows of pp. 501–766 and part of the Vol 98 window records are on side branches or in "n/a" cost rows; their counts come from STATUS/README files, not from commits of `vol14/` on main. Commit timestamps of the Vol 98 slot (Nov 9) are the repository's; the real work time may have been longer. Only the line count and byte sizes of the two main files and the `api_costs.jsonl` sum were measured now.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol14/`, `vol14/review/`, `archive/vol14/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol14/API_PROMPT.md` | 2026-11-03 | Vol 14: API runner + test batch printed pp. 411–413 |
+| `vol14/START_PROMPT.md` | 2026-10-30 | vol13: standalone start prompt for an independent session |
+| `vol14/TRANSLATOR_PROMPT.md` | 2026-11-03 | Vol 14: shared translator instructions file |
+| `vol14/contents_en.json` | 2026-11-28 | English contents section of Vol 18 rewritten from the scan transcription |
+| `vol14/frontmatter_en.json` | 2026-11-28 | Contents data for Vols 2–26 (parsed Kannada contents, English drafts for Vols 2, 3); api_frontmatter works for legacy volumes |
+| `vol14/review/Vol14_open_questions.xlsx` | 2026-11-04 | Vol 14: Excel export of open [?] places and review lists |
+| `vol14/review/accent_ref_differences.tsv` | 2026-11-03 | Vol 14: accent marks on Maṇḍala 2 Saṃhitā lines (Sūktas 1-8) from the reference text; accents.py; runner applies it |
+| `vol14/review/accent_report.tsv` | 2026-11-05 | Vol 14: printed pp. 767-769 |
+| `vol14/review/api_doubts.tsv` | 2026-11-03 | Vol 14: API runner + test batch printed pp. 411–413 |
+| `vol14/review/colE_unplaced_worklist.tsv` | 2026-11-02 | Vol 14: worklist of unplaced column-E numerals (checkpoint, check in progress) |
+| `vol14/review/flags_archive_pp1-150.md` | 2026-10-31 | Vol 14: checkpoint (batch pp. 194–199 in progress) |
+| `vol14/review/flags_archive_pp151-205.md` | 2026-10-31 | Vol 14: checkpoint (batch pp. 224–229 in progress; archive file) |
+| `vol14/review/flags_archive_pp206-250.md` | 2026-10-31 | Vol 14: printed pp. 260–265 |
+| `vol14/review/flags_archive_pp252-285.md` | 2026-10-31 | Vol 14: printed pp. 290–295 |
+| `vol14/review/flags_archive_pp286-322.md` | 2026-11-03 | Vol 14: checkpoint (batch pp. 342-344 in progress) |
+| `vol14/review/flags_archive_pp323-347.md` | 2026-11-03 | Vol 14: printed pp. 348-350 (Sonnet pilot) |
+| `vol14/review/glosses_removed.tsv` | 2026-11-18 | Glosses, Vols 10, 14, 16: 14 labelled glosses replaced by the marker GLOSS (5 by script, 9 by hand list); logged per volume |
+| `vol14/review/numeral_file_unmatched_Nov2.tsv` | 2026-11-02 | Vol 14: apply numeral-file corrections (user confirmed file is correct); logs of applied and unmatched |
+| `vol14/review/numeral_proposals_from_columnE.xlsx` | 2026-11-02 | Vol 14: fix 1-117-1 / 1-117-20 on p.170 (checked on image); proposals list from numeral file column E |
+| `vol14/review/numerals_in_columnE_not_in_translation.xlsx` | 2026-11-02 | Vol 14: column-E numeral pass: 6 more corrections; list of file numerals not found in translation |

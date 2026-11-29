@@ -124,3 +124,41 @@ PUBLICATION_TODO (row 10) lists the volume with no ticks in the finishing checkl
 `vol10/STATUS.md`, `README.md`, `TODO.md`, `vol10_state.md`, `vol10_runbook.md`, `PHASE2_WORKER.md`, `parts/*`, `numerals/README.md` and logs, `review/repair_log.md`, `review/second_pass/STATUS_REPORT.md`, `archive/vol10/tools/`, `docs/LESSONS.md` (Vol 10 sections), `docs/REQUIREMENTS.md` M, `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`, the git log of the volume.
 
 *Caveats.* Nothing is recorded about the Oct 16 session count, agents or cost. The extent of the Nov 2 Phase 2 workers beyond PDF 313 and the tail is not stated in the records. Reader token counts are from `STATUS_REPORT.md`. The 1,299 name-change figure is the sum of the Nov 18 commit message counts (26 + 1,247 + 26).
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol10/`, `vol10/review/`, `archive/vol10/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol10/review/accent_report.tsv` | 2026-11-04 | Vols 8-11: add Vedic accent marks to the Samhita blocks from the accented Mandala 1 reference (accent_volume.py); spelling unchanged |
+| `vol10/review/doubts_v10_u01.json` | 2026-11-02 | Vol 10 pass2 u01: PDF 7-9 (p.9: niṣṭhamāno yamute -> niṣṇ[?]hamāṇo yamate; taddeveti [?] -> tadvadeveti; p.7 list kept [?]) |
+| `vol10/review/doubts_v10_u02.json` | 2026-11-02 | Vol 10 pass2 u02: PDF 28-30 (p.28 ref 2-3[?]-[?] -> 7-46-1; p.29 3 [?] removed; p.30 ref 2-2-4 -> 3-3-4) |
+| `vol10/review/doubts_v10_u03.json` | 2026-11-02 | partial (stopped) |
+| `vol10/review/doubts_v10_u04.json` | 2026-11-02 | Vol 10 pass2 u04: PDF 56 staumi [?] -> stuve, PDF 57 arundhānā [?] -> varundhānā |
+| `vol10/review/doubts_v10_u05.json` | 2026-11-02 | Vol 10 pass2 u05: PDF 69-82 (Ni./Ṛ refs from sheets; ājyamadhuprabhṛtīni->ājyamadhvādīni; tatheṣvaraśca->tatheṣ[?]raśmiśca) |
+| `vol10/review/doubts_v10_u06.json` | 2026-11-02 | Vol 10 pass2 u06: PDF 83-86 |
+| `vol10/review/doubts_v10_u07.json` | 2026-11-02 | Vol 10 pass2 u07: PDF 94-107 (refs 2-11-21, Ni 1-7, 9-75-5, 8-18, 7-78-1; nirvartyāṃdhakāraṃ) |
+| `vol10/review/doubts_v10_u08.json` | 2026-11-02 | Vol 10 pass2 u08: PDF 108-111 (ref 8-18; vāryāṇi; ma-hook readings; note on p.87 removed) |
+| `vol10/review/doubts_v10_u09.json` | 2026-11-02 | Vol 10 pass2 u09: PDF 119-132 (10-65-13; kvip ca 3-2-76; parābhiśca; Uṇ/Pā refs) |
+| `vol10/review/doubts_v10_u10.json` | 2026-11-02 | Vol 10 pass2 u10: PDF 133-134 (133 [?] after sutra names removed; 134 sa[?]īṣaddhasantī, vakṣasopalakṣitānavayavān, gopyāni, smitopama) |
+| `vol10/review/doubts_v10_u11.json` | 2026-11-02 | Vol 10 pass2 u11: PDF 147-151 (move 7-4-7 verse to p.127; kartṛprayogaḥ danda; araṇīyaṃ) |
+| `vol10/review/doubts_v10_u12.json` | 2026-11-02 | Vol 10 pass2 u12: PDF 156-169 (refs 7-1-39-2, 7-3-96, 5-52-4, Uṇ 4-452, 10-86-1, 8-2-12; kāyai[?] -> kāye; syā removed p164) |
+| `vol10/review/doubts_v10_u13.json` | 2026-11-02 | Vol 10 pass2 u13: PDF 170-180 part (1-61-16 [?] removed; 8-9-17; satyajāmiṃ; p.180 bhāṣya: pitr?neti, atraucityena...cādhiṣṭhitaṃ, yoṣiddhanānāṃ svakī |
+| `vol10/review/doubts_v10_u14.json` | 2026-11-02 | Vol 10 pass2 u14: PDF 184-186 (tad dhā->tad[?]ā; sūryasyāṅkte->sūryasyāñjyaṅkte; hetavo [?]->hetava) |
+| `vol10/review/doubts_v10_u15.json` | 2026-11-02 | Vol 10 pass2 u15: PDF 198-203 (198 three [?] removed; 202 padvadbhirvayo pata [?] -> padvadīyata; 203 yatsnasantaṃ -> yat[?]ṃ santaṃ) |
+| `vol10/review/doubts_v10_u16.json` | 2026-11-02 | Vol 10 pass2 u16: PDF 214,216 (praipadyata->pratyapadyata; putre->putra/atithe; tenāhveti->tatenāccheti) |
+| `vol10/review/doubts_v10_u17.json` | 2026-11-02 | Vol 10 pass2 u17: PDF 229-231 (nākamiti [?] -> nākamati [sic]; Bṛ.De. 3-86 -> 2-66) |
+| `vol10/review/doubts_v10_u18.json` | 2026-11-02 | Vol 10 pass2 u18: PDF 240 (bhāṣya intro re-read) |
+| `vol10/review/doubts_v10_u19.json` | 2026-11-02 | Vol 10 pass2 u19: PDF 255-256 (pajrā ghāsādyannavantaḥ; tābhistadvantaḥ; verse line 1; Ni 1-10 [?] -> 2-10) |
+| `vol10/review/doubts_v10_u20.json` | 2026-11-02 | Vol 10 pass2 u20: PDF 268 |
+| `vol10/review/doubts_v10_u21.json` | 2026-11-02 | Vol 10 pass2 u21: PDF 278-285 (refs 3-5-3-2, 7-39-3, 2-24, 7-20; devānpratyaktayā; Vā. Saṃ. verse re-read; stray [?] removed) |
+| `vol10/review/doubts_v10_u22.json` | 2026-11-02 | Vol 10 pass2 u22: PDF 286-298 (Ni 2-28, 2-24, 3-9, 2-15; Uṇ 4-660; Ṛ 1-148-2, 8-68-4, 1-170-1, 1-27-10, 1-54-5; ākṣīyam -> ātmīyam) |
+| `vol10/review/doubts_v10_u23.json` | 2026-11-02 | Vol 10 pass2 u23: PDF 300-304 (numerals from sheet 4; p.300 bhāṣya re-read) |
+| `vol10/review/doubts_v10_u70.json` | 2026-11-02 | Vol 10 pass2 u70: PDF 708-711 |
+| `vol10/review/doubts_v10_u72.json` | 2026-11-02 | Vol 10 pass2 u72: PDF 718-720 refs from sheet 7 (Bṛ.Up 5-13-1, Tai.Saṃ 7-1-2-1, 7-1-3-1,2,3, Kaṭha 2-11, Chānd 1-3-10); third->eighth part |
+| `vol10/review/kn_full_notes.md` | 2026-11-27 | Vol 10: supplied text part 1 (pp. 2-379) in vol10/html, Kannada Text file made by kn_full.py |
+| `vol10/review/numerals_aligned_v10.tsv` | 2026-11-02 | Vol 10: apply the user's numeral sheets 1-5 by location (ordered alignment per page) |
+| `vol10/review/preface_kn.md` | 2026-11-28 | Pīṭhike: English+Kannada for Vols 3-6 (new tools/rv/en_front.py), Kannada for Vol 10, Vol 1 heading; PUBLICATION_TODO |
+| `vol10/review/qmark_strip_removed.tsv` | 2026-11-27 | Vol 10: qmark_strip --write (753 [?] cleared: 597 Sanskrit-block, 141 as-read references settled from the Kannada page, 15 boilerplate remarks) |
+| `vol10/review/recheck/` | 2026-11-27 | Vol 10 second pass: empty record files |

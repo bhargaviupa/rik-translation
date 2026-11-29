@@ -119,3 +119,25 @@ Press and year of the title page are missing (PUBLICATION_TODO T23 lists Vol 26)
 `vol26/STATUS.md`, `repair_log.md`, `parts/batch_costs.md`, `html/_layout.json`, `scan_config.json`, `review/*.tsv`; `docs/SCAN_PIPELINE.md`, `docs/LESSONS.md` (Vol 26 lessons, lines 178, 214–219, 228), `PUBLICATION_TODO.md` (T23, T24, Nov 26 entry), `publish/BUILD_STATUS.md`; git log of `vol26/`.
 
 *Caveats.* Commit times are those of the repository and may differ from wall-clock work (the first agent batch and the scan reading overlap in time). Costs of the scan reading (readers' tokens) are not recorded in the volume. The user's decisions are quoted from the repair log and STATUS. Page counts of the PDF are from `BUILD_STATUS.md`, not re-measured.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol26/`, `vol26/review/`, `archive/vol26/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol26/CONTINUE_PROMPT_HTML.md` | 2026-11-26 | Vol 26: cost of batch 16; the agent prompt as vol26/CONTINUE_PROMPT_HTML.md |
+| `vol26/review/CHECK_FOR_USER.md` | 2026-11-26 | Vol 26 part 2: 6 references cleared (user: ok); review/CHECK_FOR_USER.md with images for the 12 marks left (p1012, p1033, p1035, p1045, p1071 word) |
+| `vol26/review/accent_flags.tsv` | 2026-11-26 | Vol 26: printed pp. 644-651 |
+| `vol26/review/accent_report.tsv` | 2026-11-05 | Vol 14: printed pp. 767-769 |
+| `vol26/review/accent_report_cumulative.tsv` | 2026-11-25 | Vol 26: printed pp. 1-6 |
+| `vol26/review/check_images/` | 2026-11-26 | Vol 26 part 2: 6 references cleared (user: ok); review/CHECK_FOR_USER.md with images for the 12 marks left (p1012, p1033, p1035, p1045, p1071 word) |
+| `vol26/review/crops_read/` | 2026-11-26 | Vol 26 part 2: numbers/heads/words settled by agreement of readers; 39 [?] left (20 words, 18 numbers, 1 head); text and filled file rebuilt |
+| `vol26/review/kn_full_notes.md` | 2026-11-26 | Kannada Text files for Vols 3, 4, 22 (partial), 25, 26 by tools/rv/kn_full.py |
+| `vol26/review/pratipada_check_source.tsv` | 2026-11-27 | Vol 26: NOTE questions settled (154 word-meaning corrections against the Pada, 30 printed-English words, the rest by the default rule); pratipada_appl |
+| `vol26/review/reread/` | 2026-11-26 | Vol 26 part 2: numbers/heads/words settled by agreement of readers; 39 [?] left (20 words, 18 numbers, 1 head); text and filled file rebuilt |
+| `vol26/review/reread_applied.tsv` | 2026-11-26 | Vol 26 part 2: OCR second reading; 20 numbers/heads confirmed; questions.tsv |
+| `vol26/review/user_decisions_applied.tsv` | 2026-11-26 | Vol 26 part 2: 20 marks settled by the user's decisions; 18 [?] left (17 references, 1 mark) |
+| `vol26/review/votes_open_words.tsv` | 2026-11-26 | Vol 26 part 2: votes applied (33 numbers/heads, 44 words); page-level jobs for the rest |
+| `vol26/review/ws_fill_log_rig_26.tsv` | 2026-11-25 | Vol 26 part 2: Saṃhitā, Pada and Sāyaṇa-bhāṣya blocks filled from the Wikisource index (vol26/html/rig_26_part2.filled.md); ws_fill.py: --start, parti |
+| `vol26/review/ws_fill_log_rig_26_part2_final.tsv` | 2026-11-25 | Vol 26 part 2: Saṃhitā, Pada and Sāyaṇa-bhāṣya blocks filled from the Wikisource index (vol26/html/rig_26_part2.filled.md); ws_fill.py: --start, parti |

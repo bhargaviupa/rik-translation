@@ -110,3 +110,16 @@ Press, publisher, ISBN, rights and year print as "[… to be supplied]" (Vol 30'
 `vol30/STATUS.md`, `review/repair_log.md`, `parts/batch_costs.md`, `review/qa_sample*.md`, `contents_src/NOTES.md`; `docs/LESSONS.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; git log of `vol30/`.
 
 *Caveats.* The batch's submit-to-collect times are read from commit times only. The statement "the largest volume in the records" rests on the page counts of the volumes' STATUS files, not a full count. The text of the user's yes and ceiling is quoted from STATUS ("waiting for the user's yes (ceiling $20, user, Nov 25)").
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol30/`, `vol30/review/`, `archive/vol30/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol30/volcfg.json` | 2026-11-18 | Vol 20: prepare supplied text, volcfg, STATUS (audit at p. 0) |
+| `vol30/review/accent_flags.tsv` | 2026-11-25 | Vol 30: printed pp. 25-31 |
+| `vol30/review/accent_report.tsv` | 2026-11-05 | Vol 14: printed pp. 767-769 |
+| `vol30/review/accent_report_cumulative.tsv` | 2026-11-25 | Vol 30: printed pp. 1-6 |
+| `vol30/review/accent_report_pages.tsv` | 2026-11-25 | Vol 30 finishing checklist (part 1): accent report (+ --api), page flags, inline check, lessons |
+| `vol30/review/inline_readings.tsv` | 2026-11-25 | Vol 30: printed pp. 1-6 |

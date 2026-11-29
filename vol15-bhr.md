@@ -102,3 +102,14 @@ Items 1–24 of `docs/LESSONS.md` come from Vol 15, among them: a misspelled run
 `vol15/STATUS.md`, `README.md`, `CONTINUE_PROMPT.md`, `volcfg.json`, `pubcfg.json`, `parts/batch_costs.md`, `review/repair_log.md`, `qa_sample.md`, `page_flags.md`, `contents_check.md`; `docs/LESSONS.md`, `ERROR_KINDS.md`, `REQUIREMENTS.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; `git log -- vol15` (258 window commits and the dates above counted now).
 
 *Caveats.* Token costs are recorded for the first window only. The records disagree about fresh agent per window or one standing agent. Hours of the window commits are the repository's timestamps. The page counts of the PDFs are from BUILD_STATUS, not rebuilt; line and byte counts of the two main files and the line counts of the review lists were measured now.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol15/`, `vol15/review/`, `archive/vol15/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol15/review/accent_report.tsv` | 2026-10-28 | Vol 4: set up numeral-pass folder (README, state, runbook, log, tools, review/scans placeholders) |
+| `vol15/review/accent_report_pages.tsv` | 2026-11-09 | Vol 15: multi-line Sanskrit quotations converted, Sūkta 39/40 headings, Kannada headings (kn_headings.py), accent report regenerated with pages, conve |
+| `vol15/review/contents_kn_blocks.json` | 2026-11-09 | Vol 15 review round 1: translated front matter (board, preface, contents with this book's page numbers, abbreviations), remarks as footnotes, Introduc |
+| `vol15/review/refs_applied.tsv` | 2026-11-18 | Vol 15: reference names made uniform by the one list (refs_apply: en deva 23, en kannada 6, en latin 74, en latin-twin 20, kn kannada 34) |

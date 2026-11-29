@@ -125,3 +125,28 @@ The Nov 28 BUILD_STATUS counts show footer marks absent (0 of 962 "Kannada editi
 `vol11/STATUS.md`, `CONTINUE_PROMPT_API.md`, `CONTINUE_PROMPT_HTML.md`, `parts/batch_costs.md`, `parts/bhashya_costs.md`, `review/*` (repair_log, qa_sample, import_report, legacy_compare, wikisource_compare), `docs/SESSION_REPORT_Vol11_verification.md`, `docs/LESSONS.md`, `docs/ERROR_KINDS.md`, `docs/REQUIREMENTS.md`, `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`, git log.
 
 *Caveats.* The first translation's sessions and costs are not recorded. The two `[?]` counts of the old text differ. The old Oct 24 PDF page counts are not in the commit messages. The bhāṣya token figures are the agents' own, as logged; 1.139 appears twice in the cost file. The Oct 24 verification report's "main" branch statement was not re-checked.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol11/`, `vol11/review/`, `archive/vol11/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol11/Rigveda_Samhita_Vol11_scan_Kannada_Text.md` | 2026-10-17 | Vol 11: set up English and Kannada files, Devanagari-to-Kannada converter |
+| `vol11/review/Rigveda_Bhashya_Reader_Vol11_all.md` | 2026-11-19 | Bhāṣya reader: Vol 11 reading copy (PDF, 166 pages); the volume's Grammar lists are left out where the English of the bhāṣya exists; lists rebuilt |
+| `vol11/review/Rigveda_Bhashya_Reader_Vol11_all.pdf` | 2026-11-19 | Bhāṣya reader: Vol 11 reading copy (PDF, 166 pages); the volume's Grammar lists are left out where the English of the bhāṣya exists; lists rebuilt |
+| `vol11/review/accent_flags.tsv` | 2026-11-12 | Vol 11: printed pp. 337-342 |
+| `vol11/review/accent_report.tsv` | 2026-11-04 | Vols 8-11: add Vedic accent marks to the Samhita blocks from the accented Mandala 1 reference (accent_volume.py); spelling unchanged |
+| `vol11/review/accent_report_cumulative.tsv` | 2026-11-12 | Vol 11: printed pp. 1-7 |
+| `vol11/review/accent_report_pages.tsv` | 2026-11-12 | Vol 11 finishing: accent report (119 lines, 88 unmatched) with pages |
+| `vol11/review/bhashya_notes.tsv` | 2026-11-18 | Bhāṣya run: Vol 11 complete; questions and readings lists; publication list T13 updated |
+| `vol11/review/bhashya_readings.tsv` | 2026-11-18 | Bhāṣya run: Vol 11 complete; questions and readings lists; publication list T13 updated |
+| `vol11/review/doubled_danda.tsv` | 2026-11-12 | Vol 11: translation complete (pp. 1-696), end-of-volume scripts, legacy_refs.py, STATUS, lesson 66 |
+| `vol11/review/inline_readings.tsv` | 2026-11-12 | Vol 11: printed pp. 1-7 |
+| `vol11/review/kannada_verse_corrections.tsv` | 2026-11-17 | Vol 11: structure and import steps of the new tool run as a check (new files only; the volume's text is unchanged) |
+| `vol11/review/legacy_compare_pages.tsv` | 2026-11-12 | Vol 11: translation complete (pp. 1-696), end-of-volume scripts, legacy_refs.py, STATUS, lesson 66 |
+| `vol11/review/refs_applied.tsv` | 2026-11-18 | Vol 11: reference names made uniform by the one list (refs_apply: en deva 55, en latin 51, en latin-twin 2, kn kannada 89, places 1; held ಸೂ. (ಪಾ.।ಸೂ. |
+| `vol11/review/source_faults.tsv` | 2026-11-13 | rv: Phase A of the design built and run on Vol 17 (structure by script, import of the existing English, print from the units) |
+| `vol11/review/stray_lines_removed.tsv` | 2026-11-17 | Vol 11: structure and import steps of the new tool run as a check (new files only; the volume's text is unchanged) |
+| `vol11/review/structure_report.md` | 2026-11-17 | Vol 11: structure and import steps of the new tool run as a check (new files only; the volume's text is unchanged) |
+| `vol11/review/verse_misreadings_settled.tsv` | 2026-11-17 | Vol 11: structure and import steps of the new tool run as a check (new files only; the volume's text is unchanged) |

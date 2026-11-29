@@ -113,3 +113,18 @@ Press, publisher, ISBN, rights and year print as "[… to be supplied]"; the pre
 `vol29/STATUS.md`, `review/repair_log.md`, `parts/batch_costs.md`, `review/qa_sample*.md`, `review/contents_check.md`, `contents_src/NOTES.md`; `docs/LESSONS.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; git log of `vol29/`.
 
 *Caveats.* The record gives batch tokens for 50 of 52 batches; the sum is STATUS's. The text of the user's confirmations ("All are correct", "Unify where you can", "Accents: do it") is quoted from the repair log. The English PDF page counts differ by build (1,528 / 1,530); the later is from `BUILD_STATUS.md`.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol29/`, `vol29/review/`, `archive/vol29/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol29/review/accent_flags.tsv` | 2026-11-25 | Vol 29: accent report files left by the stopped w0317 done (window not yet committed) |
+| `vol29/review/accent_report.tsv` | 2026-11-25 | Vol 29: printed pp. 1-6 |
+| `vol29/review/accent_report_cumulative.tsv` | 2026-11-25 | Vol 29: printed pp. 1-6 |
+| `vol29/review/accent_report_pages.tsv` | 2026-11-25 | Vol 29: finishing checklist — contents check, accent report, kn headings (kn_headings.py handles NOTE headings/displaced verse), logs |
+| `vol29/review/inline_mismatch.tsv` | 2026-11-24 | Vol 23 finishing checklist (part 1): accent report (+ --api), page flags, inline check, lessons |
+| `vol29/review/qa_sample_2.md` | 2026-11-26 | Vol 29: QA round 2 repairs, STATUS metrics, publication list, lessons |
+| `vol29/review/qa_sample_3.md` | 2026-11-26 | Vol 29: QA round 3 report (in progress, written by the Opus agent) |
+| `vol29/review/reference_guesses_full.md` | 2026-11-26 | Vol 29: reference guesses with complete names and Kannada as printed |

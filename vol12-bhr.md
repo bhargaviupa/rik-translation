@@ -104,3 +104,13 @@ PUBLICATION_TODO row 12: supplied text, 246,000 words (as listed), 2,301 remarks
 Files named above; `git log --reverse` of `vol12/`; `docs/LESSONS.md` 32–51; `docs/ERROR_KINDS.md` (H9, H14, H16, H17, H25, H27, H29, H31–H35 cite Vol 12).
 
 *Caveats.* Tokens for the first 60 windows (pp. 2–196) were not recorded; the standing agent's total is unknown. The Nov 13 reader-test numbers differ slightly between interim and final notes. The Kannada text file's early state ("empty") in STATUS is out of date. The record does not say whether the 63 early windows used a single agent throughout beyond "sonnet (standing)".
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol12/`, `vol12/review/`, `archive/vol12/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol12/review/accent_flags.tsv` | 2026-11-10 | Vol 12: printed pp. 657-662 |
+| `vol12/review/accent_report_cumulative.tsv` | 2026-11-10 | Vol 16 lessons as script features and gates; 6-page windows for Vol 12; status and lessons |
+| `vol12/review/refs_applied.tsv` | 2026-11-18 | Vol 12: reference names made uniform by the one list (refs_apply: en deva 28, en kannada 7, en latin 108, en latin-twin 11, kn kannada 136, places 6;  |

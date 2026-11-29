@@ -107,3 +107,17 @@ Volume 21 (Jayachamarajendra Vedaratnamala no. 21; editor-translator H. P. Venka
 `vol21/STATUS.md`, `parts/batch_costs.md`, `review/repair_log.md`, `review/contents_check.md`, `review/import_report.md`, `data/source_fixes.tsv`; `docs/LESSONS.md`, `PUBLICATION_TODO.md`, `root_tasks_bhr.md`, `publish/BUILD_STATUS.md`; git log of `vol21/`.
 
 *Caveats.* STATUS.md was written only in part; later events come from commit messages and the repair log. The page count of the Nov 26 rebuild is not in the files read. Counts of NOTE and GLOSS are from the English file by grep (`**NOTE**` 375 includes the 3 preface rows).
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol21/`, `vol21/review/`, `archive/vol21/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol21/contents_src/` | 2026-11-28 | English contents section written into the md for Vol 23 |
+| `vol21/review/accent_flags.tsv` | 2026-11-18 | Vol 21: printed pp. 39-44 |
+| `vol21/review/accent_report_cumulative.tsv` | 2026-11-18 | Vol 21: printed pp. 1-6 |
+| `vol21/review/kannada_verse_corrections.tsv` | 2026-11-18 | Vol 21: stage check 1 (pp. 1-194): reports; batch cost log |
+| `vol21/review/stray_lines_removed.tsv` | 2026-11-18 | Vol 21: stage check 1 (pp. 1-194): reports; batch cost log |
+| `vol21/review/structure_report.md` | 2026-11-18 | Vol 21: stage check 1 (pp. 1-194): reports; batch cost log |
+| `vol21/review/verse_misreadings_settled.tsv` | 2026-11-18 | Vol 21: stage check 1 (pp. 1-194): reports; batch cost log |

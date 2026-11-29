@@ -107,3 +107,33 @@ LESSONS 46–54, 62: pilot cost $0.011/page but retries multiplied it (from abou
 `vol17/STATUS.md`, `volcfg.json`, `parts/*`, `review/repair_log.md`, `structure_report.md`, `import_report.md`, `notes.tsv`, `data/*`; `docs/LESSONS.md`, `ERROR_KINDS.md`, `REQUIREMENTS.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; `git log -- vol17`, commits 6e585f968, e7ae9eae7, c2a60e42f, f63d97e89, cc7cf02bd, 236c45ca9, f47144c14, 82e13bed9.
 
 *Caveats.* Cost figures are STATUS's and the batch cost log's, not re-added; note counts differ between STATUS (472), `notes.tsv` (473 data rows checked now) and BUILD_STATUS (447 printed). The Nov 11 timestamps compress the whole run (163 windows) into about four hours of repository time. Page counts of the PDFs are from BUILD_STATUS and STATUS, not rebuilt.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol17/`, `vol17/review/`, `archive/vol17/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol17/contents_src/` | 2026-11-28 | Vol 17: contents from the user's scan (Kannada transcription 299 blocks, English contents, config) |
+| `vol17/own_preface.json` | 2026-11-28 | Own preface per volume: own_preface.py skeleton, own_preface.json per volume, set after the contents of the English PDF; U6/F15 updated |
+| `vol17/pubcfg.json` | 2026-11-11 | Vol 17: Kannada headings, print settings; builder works without front-matter scans |
+| `vol17/review/Rigveda_Bhashya_Reader_Vol17_S40.md` | 2026-11-18 | Add bhāṣya-reader builder (publish/bhashya_book.py) and Vol 17 Sūkta 40 sample |
+| `vol17/review/Rigveda_Bhashya_Reader_Vol17_S40.pdf` | 2026-11-18 | Bhāṣya reader: PDF reading copy (--pdf); Sūkta 3.40 sample with the English of the bhāṣya; questions list |
+| `vol17/review/Vol17_pictures.pdf` | 2026-11-17 | Cross-reference list of all volumes (CROSS_REFERENCES.tsv/.md, tools/rv/crossrefs.py); labelled glosses of Vols 2-8 replaced by the marker GLOSS (682; |
+| `vol17/review/Vol17_review_copy_Kannada.pdf` | 2026-11-13 | rv: step A gaps closed on Vol 17 (Kannada book, front matter in the A2 order, footer particulars, one list of abbreviations, stray lines set aside) |
+| `vol17/review/Vol17_working_copy_English.md` | 2026-11-11 | Vol 17 scaffold (waiting for the supplied text); tools/rv/api_batch.py: windows through the Message Batches API (plan is free, submit spends); batch.p |
+| `vol17/review/abbreviations_to_decide.tsv` | 2026-11-14 | Vol 17: list of abbreviations that need the editor's decision (58 forms, 120 places) |
+| `vol17/review/accent_flags.tsv` | 2026-11-11 | Vol 17: printed pp. 33-38 |
+| `vol17/review/accent_report.tsv` | 2026-11-05 | Vol 14: printed pp. 767-769 |
+| `vol17/review/accent_report_cumulative.tsv` | 2026-11-11 | NOTE convention for Vol 17 on (no translator remarks in the English text; **NOTE** marks with questions in review/notes.tsv): batch.py gates and log,  |
+| `vol17/review/bhashya_notes.tsv` | 2026-11-18 | Bhāṣya reader: PDF reading copy (--pdf); Sūkta 3.40 sample with the English of the bhāṣya; questions list |
+| `vol17/review/bhashya_readings.tsv` | 2026-11-18 | Bhāṣya run: final brief (readings log, web for readings, copied references), run-status script, dispatcher runbook |
+| `vol17/review/page_ii/` | 2026-11-28 | Preface pages from the user's scans: Vol 17 p. ii and Vol 7 p. iii added in Kannada and English (two agreeing readings; tools/rv/en_page.py) |
+| `vol17/review/preface_cost.md` | 2026-11-28 | Preface pages from the user's scans: Vol 17 p. ii and Vol 7 p. iii added in Kannada and English (two agreeing readings; tools/rv/en_page.py) |
+| `vol17/review/reference_decisions_pending.tsv` | 2026-11-18 | Reference corrector for all volumes: tools/rv/refs_apply.py and the agent reference-corrector |
+| `vol17/review/reference_proposals.tsv` | 2026-11-18 | Reference corrector for all volumes: tools/rv/refs_apply.py and the agent reference-corrector |
+| `vol17/review/references_report.md` | 2026-11-13 | rv: step A gaps closed on Vol 17 (Kannada book, front matter in the A2 order, footer particulars, one list of abbreviations, stray lines set aside) |
+| `vol17/review/refs_applied.tsv` | 2026-11-18 | Vol 17: reference names made uniform by the one list (refs_apply: en deva 59, en latin 89, kn kannada 120) |
+| `vol17/review/source_faults.tsv` | 2026-11-13 | rv: Phase A of the design built and run on Vol 17 (structure by script, import of the existing English, print from the units) |
+| `vol17/review/stray_lines_removed.tsv` | 2026-11-13 | Stray lines are removed and kept only as a record, not in the editor's list (user, Nov 13) |
+| `vol17/review/verse_misreadings_settled.tsv` | 2026-11-13 | source_faults.tsv holds only the open verse differences; the 136 settled by script are kept as a record apart (user, Nov 13 2026) |

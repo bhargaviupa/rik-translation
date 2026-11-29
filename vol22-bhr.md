@@ -110,3 +110,13 @@ Only a **Kannada review book** exists: `vol22/review/vol22_full_Kan.pdf`, **825 
 `vol22/STATUS.md`, `MISSING_PAGES.md`, `parts/batch_costs.md`, `review/repair_log.md`, `review/qa_sample.md`, `qa_sample_2.md`, `review/qmarks/qmarks_to_verify.md`, `contents_src/NOTES.md`, `html/pages_map.tsv`; `docs/LESSONS.md`, `docs/SCAN_PIPELINE.md`, `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`; commit messages of `vol22/`.
 
 *Caveats.* No record says who ran the first OCR (the user's 20 uploads, tool unnamed besides "Gemini"); the number of re-transcription agents and their tokens are not recorded; batches 7 (pp. 109–120) lacks a cost line; the batch ID is quoted from STATUS and the submission itself is not a commit; STATUS's "87 NOTE" and the count of 82 NOTE lines now in the English file differ (the second was counted now with grep). Times in the git log are as committed and the session clocks differ.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol22/`, `vol22/review/`, `archive/vol22/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol22/review/accent_flags.tsv` | 2026-11-26 | Vol 22: printed pp. 13-18 |
+| `vol22/review/accent_report_cumulative.tsv` | 2026-11-26 | Vol 22: printed pp. 1-6 |
+| `vol22/review/inline_readings.tsv` | 2026-11-27 | Vol 22: printed pp. 121-126 |

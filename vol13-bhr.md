@@ -116,3 +116,24 @@ Not done: a second-reader pass over the 609 pages outside the samples; the user'
 Files named above; `git log --reverse` of `vol13/` and old root paths; `docs/LESSONS.md`, `docs/ERROR_KINDS.md` (S1, S9, S10), `docs/REQUIREMENTS.md` M8, L row 13; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`.
 
 *Caveats.* The first translation's sessions, agents and cost are not recorded. The duration of the Nov 27 batch (submission to collection) is not stated beyond the commit times (submitted 11:31, first window commit 11:35). The "about 200 commits" for the old translation is a count of the Oct 30 commits that precede the review pages (341 commits that day including tools, later steps and doubts), not a separate command. The Nov 28 contents commit is listed three times in the repair log with 171 or 172 entries.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol13/`, `vol13/review/`, `archive/vol13/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol13/contents_en.json` | 2026-11-28 | English contents section written into the md for Vol 25 |
+| `vol13/frontmatter_en.json` | 2026-11-28 | Contents data for Vols 2–26 (parsed Kannada contents, English drafts for Vols 2, 3); api_frontmatter works for legacy volumes |
+| `vol13/review/accent_flags.tsv` | 2026-11-27 | Vol 13: printed pp. 49-54 |
+| `vol13/review/accent_not_applied.xlsx` | 2026-11-03 | Vol13: list of Saṃhitā verses not accented (text differs from the user's source) |
+| `vol13/review/accent_report.tsv` | 2026-11-27 | Vol 13: printed pp. 1-6 |
+| `vol13/review/accent_report_cumulative.tsv` | 2026-11-27 | Vol 13: printed pp. 1-6 |
+| `vol13/review/accent_report_pages.tsv` | 2026-11-27 | Vol 13: legacy comparison, user readings comparison, accent report pages (shared tool legacy_compare.py) |
+| `vol13/review/accent_text_differences.md` | 2026-11-03 | Vol13: accents for 30 more Saṃhitā Ṛks whose text differs slightly from the user's source (applied on the user's instruction); differences listed |
+| `vol13/review/inline_readings.tsv` | 2026-11-27 | Vol 13: printed pp. 1-6 |
+| `vol13/review/numeral_report.xlsx` | 2026-11-01 | Vol13: page-wise numeral report (lists, mapped, unmapped, still [?]) |
+| `vol13/review/open_queries.xlsx` | 2026-11-03 | Vol13: list of every open [?] with page, kind and context |
+| `vol13/review/open_words_readings.xlsx` | 2026-11-03 | Vol13: list of the open [?] on words and readings (not numerals) |
+| `vol13/review/page_map_v13.json` | 2026-10-30 | vol13: page map json |
+| `vol13/review/zoomfix_a.json` | 2026-10-31 | Vol13 zoomfix A: entry 1 (p.279) |

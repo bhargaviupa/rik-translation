@@ -97,3 +97,14 @@ Press, publisher, ISBN, rights and year print as "[… to be supplied]" (PUBLICA
 `vol28/STATUS.md`, `review/repair_log.md`, `review/page_flags.md`, `review/qa_sample*.md`, `parts/batch_costs.md`, `contents_src/NOTES.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; `docs/LESSONS.md`; git log of `vol28/`.
 
 *Caveats.* The commit times of the collect (13:29–13:43) are the repository's, not the batch's duration. The distinction between 1,162/1,168 (English) and 790/796 (Kannada) pages is between builds; only the latest numbers of STATUS are quoted as final. The branch name `claude/vol28` is from PUBLICATION_TODO.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol28/`, `vol28/review/`, `archive/vol28/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol28/review/accent_flags.tsv` | 2026-11-26 | Vol 28: printed pp. 19-24 |
+| `vol28/review/accent_report_cumulative.tsv` | 2026-11-26 | Vol 28: printed pp. 1-6 |
+| `vol28/review/inline_readings.tsv` | 2026-11-26 | Vol 28: printed pp. 1-6 |
+| `vol28/review/pratipada_check_source.tsv` | 2026-11-26 | Vol 28 set-up: merged supplied text (pp. 1-674), page markers, figures, volcfg, STATUS, word-meaning corrections (36); html_pages head variants |

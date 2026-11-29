@@ -94,3 +94,15 @@ English complete (pp. 1–797); on `main` as far as the translation files go (ST
 `vol24/STATUS.md`, `parts/batch_costs.md`, `review/repair_log.md`, `qa_sample*.md`, `contents_check.md`; `docs/LESSONS.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; git log of `vol24/`.
 
 *Caveats.* Token counts are those logged by the dispatcher (batch 21 counts only the resumed part); GLOSS and NOTE counts differ between STATUS lines and counts made now; no per-window cost record exists beyond the batch lines.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol24/`, `vol24/review/`, `archive/vol24/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol24/review/accent_flags.tsv` | 2026-11-24 | Vol 24: printed pp. 7-12 |
+| `vol24/review/accent_report.tsv` | 2026-11-24 | Vol 24: printed pp. 1-6 |
+| `vol24/review/accent_report_cumulative.tsv` | 2026-11-24 | Vol 24: printed pp. 1-6 |
+| `vol24/review/accent_report_pages.tsv` | 2026-11-24 | Vol 24: accent report, contents check, metrics, lessons |
+| `vol24/review/inline_mismatch.tsv` | 2026-11-24 | Vol 24: preface installed; Ṛk 1 of Sūkta 21 split into Saṃhitā/Pada (logged); Kannada headings; inline_mismatch.tsv |

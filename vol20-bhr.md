@@ -103,3 +103,15 @@ No final copy; imprint and year are placeholders.
 `vol20/STATUS.md`, `parts/batch_costs.md`, `review/repair_log.md`, `review/*.tsv`, `pubcfg.json`; `docs/LESSONS.md`, `docs/GLOSS_PROMPT.md`, `PUBLICATION_TODO.md`, `root_tasks_bhr.md`, `publish/BUILD_STATUS.md`; git log of `vol20/`.
 
 *Caveats.* `vol20/STATUS.md` was last written Nov 19. The Nov 19 PDF page count (1,450 / 937) is from PUBLICATION_TODO; the Kannada count differs from Nov 28 (847) because of later print rules and contents. Token totals are agent tokens as reported to the dispatcher.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol20/`, `vol20/review/`, `archive/vol20/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol20/review/accent_flags.tsv` | 2026-11-18 | Vol 20: printed pp. 32-38 |
+| `vol20/review/accent_report.tsv` | 2026-11-05 | Vol 14: printed pp. 767-769 |
+| `vol20/review/accent_report_cumulative.tsv` | 2026-11-18 | Vol 20: printed pp. 1-6 |
+| `vol20/review/kannada_verse_corrections.tsv` | 2026-11-18 | Vol 20: stage check at p. 172, STATUS, cost log |
+| `vol20/review/verse_misreadings_settled.tsv` | 2026-11-18 | Vol 20: stage check at p. 172, STATUS, cost log |

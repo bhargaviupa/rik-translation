@@ -118,3 +118,12 @@ Counts checked now in the md: `[?]` 140, `[sic]` 68, `GLOSS` 82, `NOTE` 0, `[acc
 Header list plus `vol4/parts/*`, `vol4/review/reread_33_ledger.tsv`, `preface_cost.md`, `kn_gaps.md`, `repair_log.md`, `contents_src/NOTES.md`; the git log of `vol4`, `archive/vol4`, `docs/parallel_pass` (hashes in the text).
 
 *Caveats.* The first translation of Oct 4 is known from commit titles and times only. The "872 pp." Oct 5 figure is from HISTORY, not a measured build. `vol4_pass_log.md` begins with a note that the pass closed and then holds log lines from Vol 11's pass (copied template), so it was not used. The numbers of the Oct 28 ledger are from the TSV as it stands.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol4/`, `vol4/review/`, `archive/vol4/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol4/pubcfg.json` | 2026-11-28 | Kannada PDFs for all volumes: pubcfg_kan.py + kan_titles.tsv (19 kannada_only configs), build_all.py --kan, volbook: list of works from the Kannada te |
+| `vol4/review/kn_full_notes.md` | 2026-11-26 | Kannada Text files for Vols 3, 4, 22 (partial), 25, 26 by tools/rv/kn_full.py |

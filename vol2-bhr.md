@@ -132,3 +132,21 @@ The English review PDF has not been rebuilt through the full print rules (REQUIR
 `vol2/STATUS.md`, `README.md`, `vol2_state.md`, `vol2_runbook.md`, `vol2_pass_log.md`, `CLEANUP_PROMPT.md`, `review/repair_log.md`, `review/second_pass/qmarks.tsv`; `archive/vol2/tools/`, `archive/vol2/review/`; `docs/HISTORY.md`, `LEGACY_SCAN_WORKFLOW.md`, `REQUIREMENTS.md`, `LESSONS.md`, `docs/prompts/second_pass/VOL2.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; git log of `vol2`, `archive/vol2`, root `Rigveda_Samhita_Vol2_*` (commit hashes in the text). Checked now: line counts of the md files, `grep` counts of marks, `pdfinfo` page counts.
 
 *Caveats.* The first translation sessions (before Oct 2 for pp. 1–257) are not in git; number of sessions, scans used and exact dates are unknown. "Scan B" of Oct 6 is not identified in the records. The Oct 27 pass is described from the state file, pass log and commit titles; the per-numeral reading lists in `archive/vol2/review/` were not re-checked. The model that did each stage is recorded only where a commit carries a co-author line; I did not rely on those.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol2/`, `vol2/review/`, `archive/vol2/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol2/contents_en.json` | 2026-11-28 | Contents data for Vols 2–26 (parsed Kannada contents, English drafts for Vols 2, 3); api_frontmatter works for legacy volumes |
+| `vol2/frontmatter_en.json` | 2026-11-28 | Contents data for Vols 2–26 (parsed Kannada contents, English drafts for Vols 2, 3); api_frontmatter works for legacy volumes |
+| `vol2/pubcfg.json` | 2026-11-28 | Kannada PDFs for all volumes: pubcfg_kan.py + kan_titles.tsv (19 kannada_only configs), build_all.py --kan, volbook: list of works from the Kannada te |
+| `vol2/review/accent_report.tsv` | 2026-11-17 | Vol 2 accents: compare tool for the old layout, report of 176 Rks (no text change) |
+| `vol2/review/cleanup_proposal.md` | 2026-11-17 | Vol 2 clean-up: Step A1 proposal (counts, no text change) |
+| `vol2/review/glosses_left.tsv` | 2026-11-17 | Cross-reference list of all volumes (CROSS_REFERENCES.tsv/.md, tools/rv/crossrefs.py); labelled glosses of Vols 2-8 replaced by the marker GLOSS (682; |
+| `vol2/review/glosses_removed.tsv` | 2026-11-17 | Cross-reference list of all volumes (CROSS_REFERENCES.tsv/.md, tools/rv/crossrefs.py); labelled glosses of Vols 2-8 replaced by the marker GLOSS (682; |
+| `vol2/review/preface_kn.md` | 2026-11-28 | Pīṭhike added: English+Kannada for Vols 12, 14, 15 (api_front.py); Kannada for Vols 2, 7, 8, 9, 25 (new tools/rv/kn_front.py) |
+| `vol2/review/review_PDF1-100.json` | 2026-10-27 | Vol 2 pass: tools, review page PDF 1-100, first fixes pp. 1-21; runbook: Saṃhitā accents |
+| `vol2/review/review_PDF101-200.json` | 2026-10-27 | Vol 2 numeral pass: PDF 142-170 references, varga headers, p. 155 grammar re-read |
+| `vol2/review/review_PDF201-300.json` | 2026-10-27 | Vol 2 pass: review page PDF 201-300 |

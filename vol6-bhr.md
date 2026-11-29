@@ -126,3 +126,44 @@ The `BUILD_STATUS.md` row for the English PDF reports `[?]` 472, `[sic]` 77, GLO
 `vol6/STATUS.md`, `README.md`, `vol6_state.md`, `vol6_runbook.md`, `vol6_pass_log.md`, `parts/*.md`, `review/second_pass/STATUS_REPORT.md`, `sieve.md`, `review/repair_log.md`, `archive/vol6/*`; `docs/HISTORY.md`, `LESSONS.md`, `REQUIREMENTS.md` (L, M5a), `ERROR_KINDS.md`, `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`; the git log of `vol6`, `archive/vol6`, `publish` (hashes quoted).
 
 *Caveats.* Nothing exists for the time before Oct 6 10:31; token costs of the translation phase are not recorded; the first designed PDF page count (990) comes from HISTORY, not from a commit message. The Nov 28 BUILD_STATUS counts are quoted as recorded; I did not rebuild or open any PDF.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol6/`, `vol6/review/`, `archive/vol6/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol6/contents_en.json` | 2026-11-28 | Contents scans for Vols 21–25, 27; contents data in progress (Vols 5–7 English drafts) |
+| `vol6/review/doubts_p240-261.json` | 2026-10-30 | w6a: Sūkta 69 and Ṛk 70.1 (pp. 240–261): Saṃhitā accents, numerals from the print, doubts page |
+| `vol6/review/doubts_p262-281.json` | 2026-10-30 | w6a: Sūkta 70 (pp. 262–281): Saṃhitā accents, numerals from the print, doubts page |
+| `vol6/review/doubts_w6a_p1-12.json` | 2026-10-30 | w6a: Sūkta 62 pp. 1–12 (Ṛks 62.1–62.2, 62.3 Saṃhitā) from the print |
+| `vol6/review/doubts_w6a_p122-153.json` | 2026-10-30 | w6a: Sūkta 64 Ṛks 8–15 (pp. 122–153) from the print |
+| `vol6/review/doubts_w6a_p13-20.json` | 2026-10-30 | w6a: Sūkta 62 pp. 13–20 (Ṛk 62.3) from the print |
+| `vol6/review/doubts_w6a_p154-179.json` | 2026-10-30 | w6a: Sūkta 65 Ṛks 65.1–65.5 (pp. 154–179) from the print |
+| `vol6/review/doubts_w6a_p179-203.json` | 2026-10-30 | w6a: Sūkta 66 Ṛks 66.1–66.5 (pp. 179–203) from the print |
+| `vol6/review/doubts_w6a_p203-221.json` | 2026-10-30 | w6a: Sūkta 67 Ṛks 1–5 (pp. 203–221) from the print |
+| `vol6/review/doubts_w6a_p21-30.json` | 2026-10-30 | w6a: Sūkta 62 pp. 21–30 (Ṛks 62.4–62.5) from the print |
+| `vol6/review/doubts_w6a_p222-239.json` | 2026-10-30 | w6a: Sūkta 68 Ṛks 1–5 (pp. 222–239) from the print |
+| `vol6/review/doubts_w6a_p31-60.json` | 2026-10-30 | w6a: Sūkta 62 Ṛks 62.6–62.13 (pp. 31–60) from the print |
+| `vol6/review/doubts_w6a_p61-90.json` | 2026-10-30 | w6a: Sūkta 63 Ṛks 63.1–63.8 (pp. 61–90) from the print |
+| `vol6/review/doubts_w6a_p91-122.json` | 2026-10-30 | w6a: Sūkta 63 Ṛk 9 and Sūkta 64 Ṛks 1–7 (pp. 91–122) from the print |
+| `vol6/review/doubts_w6b_p282-297.json` | 2026-10-30 | w6b: Sūkta 71 pp. 282–297 from the print; check page and doubts page |
+| `vol6/review/doubts_w6b_p297-308.json` | 2026-10-30 | w6b: Sūkta 71 pp. 297–308 from the print (Ṛks 71.4–71.5); check page and doubts page |
+| `vol6/review/doubts_w6b_p309-313.json` | 2026-10-30 | w6b: Sūkta 71 pp. 309–313 from the print (Rik 71.6); check page and doubts page |
+| `vol6/review/doubts_w6b_p314-332.json` | 2026-10-30 | w6b: Sūkta 71 Ṛks 71.7–71.10 (pp. 314–332) from the print; check page and doubts page |
+| `vol6/review/doubts_w6b_p333-351.json` | 2026-10-30 | w6b: Sūkta 72 Ṛks 72.1–72.4 (pp. 333–351) from the print; check page and doubts page |
+| `vol6/review/doubts_w6b_p352-381.json` | 2026-10-30 | w6b: Sūkta 72 Ṛks 72.5–72.10 (pp. 352–381) from the print; check and doubts pages |
+| `vol6/review/doubts_w6b_p382-395.json` | 2026-10-30 | w6b: Sūkta 73 Ṛks 1–3 (pp. 382–395) from the print; doubts page p382-395 |
+| `vol6/review/doubts_w6b_p396-425.json` | 2026-10-30 | w6b: Sūkta 73 Ṛks 9–10 (pp. 418–425) from the print; doubts page p396-425 |
+| `vol6/review/doubts_w6b_p426-454.json` | 2026-10-30 | w6b: Sūkta 74 (pp. 426–454) from the print; doubts page p426-454 |
+| `vol6/review/doubts_w6b_p454-486.json` | 2026-10-30 | w6b: Sūkta 76 (pp. 467–486) from the print; doubts page p454-486 |
+| `vol6/review/doubts_w6b_p487-507.json` | 2026-10-30 | w6b: Sūkta 77 (pp. 487–507) from the print; doubts page p487-507 |
+| `vol6/review/doubts_w6b_p507-521.json` | 2026-10-30 | w6b: Sūkta 78 (pp. 507–521): accents, references, heads from the print; doubts page |
+| `vol6/review/doubts_w6b_p522-570.json` | 2026-10-30 | Vol6 w6b: p.555 Un. number, doubts json, state |
+| `vol6/review/doubts_w6b_p571-620.json` | 2026-10-30 | Vol6 w6b: 80.1 accent re-check, doubts json p571-620 |
+| `vol6/review/extra_verify_w6b_p352-381.json` | 2026-10-30 | w6b: supplementary check page for the 19 unplaced edits of pp. 352–381 |
+| `vol6/review/numerals_w6d_p277-510.json` | 2026-10-30 | Vol 6 w6d: bands for all 186 numeral marks (user reads the digits) |
+| `vol6/review/numerals_w6d_p5-277.json` | 2026-10-30 | Vol 6 w6d: bands for all 186 numeral marks (user reads the digits) |
+| `vol6/review/numerals_w6d_p510-537.json` | 2026-10-30 | Vol 6 w6d: bands for all 186 numeral marks (user reads the digits) |
+| `vol6/review/numerals_w6d_p537-618.json` | 2026-10-30 | Vol 6 w6d: bands for all 186 numeral marks (user reads the digits) |
+| `vol6/review/preface_cost.md` | 2026-11-28 | Pīṭhike: English+Kannada for Vols 3-6 (new tools/rv/en_front.py), Kannada for Vol 10, Vol 1 heading; PUBLICATION_TODO |

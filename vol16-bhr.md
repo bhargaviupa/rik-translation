@@ -107,3 +107,17 @@ Lessons 33–43 under "V16" (see 2.3). The most costly: pictures missed for 55 w
 `vol16/STATUS.md`, `AGENT_BRIEF.md`, `CONTINUE_PROMPT.md`, `parts/*`, `review/repair_log.md`, `qa_sample.md`, `trial/report.md`; `docs/LESSONS.md`, `REQUIREMENTS.md`; `PUBLICATION_TODO.md`; `publish/BUILD_STATUS.md`; `git log --all -- vol16` and the merge commit 97fe18737.
 
 *Caveats.* The dates of nearly all 273 windows are not in the readable git history (see 2.2); the cost log has dates only through its own order. Token numbers per window are agents' own counters, not harness records. Sums of the bhāṣya cost rows are mine from `bhashya_costs.md` (rows with a recorded count). The PDF figure is from BUILD_STATUS, not rebuilt.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol16/`, `vol16/review/`, `archive/vol16/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol16/contents_en.json` | 2026-11-28 | English contents section of Vol 18 rewritten from the scan transcription |
+| `vol16/frontmatter_en.json` | 2026-11-28 | Contents data for Vols 2–26 (parsed Kannada contents, English drafts for Vols 2, 3); api_frontmatter works for legacy volumes |
+| `vol16/numerals/` | 2026-11-05 | vol16: kickoff prompt for the dispatcher session; keep empty dirs (numerals, review, parts) |
+| `vol16/review/accent_report_pages.tsv` | 2026-11-11 | Merge Vol 16 translation into main: Maṇḍala 3 Sūktas 7-39, printed pp. 2-884 (final) |
+| `vol16/review/glosses_left.tsv` | 2026-11-18 | Glosses, Vols 10, 14, 16: 14 labelled glosses replaced by the marker GLOSS (5 by script, 9 by hand list); logged per volume |
+| `vol16/review/glosses_removed.tsv` | 2026-11-18 | Glosses, Vols 10, 14, 16: 14 labelled glosses replaced by the marker GLOSS (5 by script, 9 by hand list); logged per volume |
+| `vol16/review/refs_applied.tsv` | 2026-11-18 | Vol 16: reference names made uniform by the one list (refs_apply: en deva 117, en latin 415, en latin-twin 25, kn kannada 262, places 4; held ಸಂ., ಪು. |

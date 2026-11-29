@@ -126,3 +126,19 @@ Counts checked now in the md: `[?]` 109, `[sic]` 37, `GLOSS` 35, `NOTE` 0, `[acc
 Files listed in the header, plus `docs/parallel_pass/*`, `vol3/parts/*`, `vol3/review/*` (preface_cost.md, kn_full_notes.md, repair_log.md) and the git log of `vol3`, `archive/vol3`, `docs/parallel_pass` (hashes in the text).
 
 *Caveats.* The first translation sessions of Oct 3–4 are known only from commit titles and times. The first-pass commit times of Sūktas 29–32 (about 45 minutes for 100 pp.) fit the audit's finding but are not themselves evidence of what was read. Model names appear only in some co-author lines and are not used here. Page counts of Oct 30 and Nov 26 PDFs are not in the commit messages.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol3/`, `vol3/review/`, `archive/vol3/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol3/contents_en.json` | 2026-11-28 | Contents data for Vols 2–26 (parsed Kannada contents, English drafts for Vols 2, 3); api_frontmatter works for legacy volumes |
+| `vol3/frontmatter_en.json` | 2026-11-28 | Contents data for Vols 2–26 (parsed Kannada contents, English drafts for Vols 2, 3); api_frontmatter works for legacy volumes |
+| `vol3/pubcfg.json` | 2026-11-28 | Kannada PDFs for all volumes: pubcfg_kan.py + kan_titles.tsv (19 kannada_only configs), build_all.py --kan, volbook: list of works from the Kannada te |
+| `vol3/review/glosses_removed.tsv` | 2026-11-17 | Cross-reference list of all volumes (CROSS_REFERENCES.tsv/.md, tools/rv/crossrefs.py); labelled glosses of Vols 2-8 replaced by the marker GLOSS (682; |
+| `vol3/review/open_qmarks_up_to_p288.md` | 2026-10-28 | Vol 3: list of the 120 [?] still open up to printed p. 288 |
+| `vol3/review/review_PDF1-100.json` | 2026-10-27 | Vol 3 pass: review pages PDF 1-100 |
+| `vol3/review/review_PDF101-200.json` | 2026-10-27 | Vol 3 pass: review pages for PDF 101–200 |
+| `vol3/review/review_PDF201-300.json` | 2026-10-28 | Vol 3 pass: review pages for PDF 201–300 |
+| `vol3/review/review_PDF301-400.json` | 2026-10-28 | Vol 3 batch PDF 201–300 closed: notes, pass log; review pages for PDF 301–400 |

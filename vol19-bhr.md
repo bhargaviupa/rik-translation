@@ -106,3 +106,14 @@ No full English review PDF is on record.
 `vol19/STATUS.md`, `parts/batch_costs.md`, `review/repair_log.md`, `review/import_report.md`, `review/structure_report.md`, `review/*.tsv`, `pubcfg.json`; `docs/LESSONS.md`, `docs/GLOSS_PROMPT.md`, `PUBLICATION_TODO.md`, `publish/BUILD_STATUS.md`; git log of `vol19/`.
 
 *Caveats.* `vol19/STATUS.md` was last written on Nov 19 and its Open items list only the preface (since done). Token totals are agent tokens as reported to the dispatcher; batch 40 is missing from them. Whether an English PDF was built after Nov 19 is not in the files read.
+
+## 9. Other files in the volume's folders not described above
+
+*Added Nov 29 2026 by listing the folders (`vol19/`, `vol19/review/`, `archive/vol19/`) and quoting the commit that first added each file; the file itself was not read for this list.*
+
+| File | First added | Commit subject |
+|---|---|---|
+| `vol19/contents_en.json` | 2026-11-28 | contents_to_md: use the scan transcription whenever present; Vol 18 section rewritten from it |
+| `vol19/review/accent_flags.tsv` | 2026-11-17 | Vol 19: printed pp. 15-20 |
+| `vol19/review/accent_report.tsv` | 2026-11-05 | Vol 14: printed pp. 767-769 |
+| `vol19/review/accent_report_cumulative.tsv` | 2026-11-17 | Vol 19: printed pp. 1-7 |
