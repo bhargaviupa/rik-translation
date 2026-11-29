@@ -1,0 +1,70 @@
+id	action	old	new	odd	reason
+2	keep			1	Kannada p.12 prints the verse number 1 as the English does; English follows the print
+3	keep			0	Kannada (ಸಿ, 10-46, 47) read as Si.; digits 10-46, 47 equal English
+4	keep			0	Kannada has the word ಎಂಟು (eight) with no digits; English matches the Kannada words
+5	keep			0	Kannada ಶತ. 11-5-19 (split over two lines) equals English 11-5-19
+6	keep			0	Kannada page has no numeral at this place; the Sanskrit rule-reference is garbled; English stays
+7	keep			0	Kannada (ವಿ. 2-12) digits 2-12 equal English; garbled abbreviation read as Ni.
+8	keep			0	Kannada bhashya prints ನಿರುಕ್ತಂ 2-15, equal English Ni. 2-15
+9	keep			0	Sanskrit block and Anuvada word count; Kannada page has no digits here; English stays
+10	keep			1	Kannada prints ಸೂಕ್ತ—186 as English does (while 106 elsewhere); English follows the print
+11	keep			0	No number in the Kannada at this place, only words; text and gloss disagreement is not a numeral; English stays
+12	keep			0	Kannada prints 10-85-41 in the introduction and (ಋ. ಸಂ. 10-85-4) after the verse, both as English
+13	keep			1	Kannada prints 1. for the translation next to verse number 24 as English does; English follows the print
+14	keep			1	Kannada prints ಋಕ್ 11 as English does; English follows the print
+15	keep			0	Kannada (4-8-12) equals English (4-8-12)
+16	keep			0	Kannada prints (CO-C30-5) as English does; garbled, English stays
+17	keep			0	Kannada 1-61-1 0 (stray space) reads 1-61-10, equal English
+18	keep			0	Kannada (9-15 9) reads 9-15-9, equal English
+19	keep			0	Kannada prints (6 ac.a) as English does; garbled, English stays
+20	keep			0	Kannada (8 9.20) reads 8-9-20, equal English
+21	keep			0	Kannada (5-22-9, 51) equals English
+22	keep			0	Kannada has the same garbled Gurmukhi-like digits as a stray line; cannot be read, English stays
+23	keep			0	Kannada letters and digits garbled; unreadable, English stays
+24	keep			0	Kannada (10 54-3) reads 10-54-3, equal English
+25	keep			1	Kannada prints (10-2-11) as English does; English follows the print
+26	keep			0	Kannada (ತ-74-13) begins with a letter as English does; garbled, English stays
+27	keep			0	Kannada (ಟ-7-5) begins with a letter as English does; garbled, English stays
+28	keep			0	Kannada (2-10-8) equals English (2-10-8)
+29	keep			0	Kannada (6-68 10) reads 6-68-10, equal English
+30	keep			1	Kannada prints (7-1552-0) as English does; impossible number followed as printed
+31	keep			1	Kannada prints (C-2538-2 : C.77-5) as English does; garbled, followed as printed
+32	keep			0	Kannada (ತ್ರೈ. ಸಂ. 2-53-2-1) equals English 2-53-2-1
+33	keep			0	No number involved; the unclear word is not a numeral; English stays
+34	keep			0	Kannada (ಸಿ. 1-5) read as Ni., digits 1-5 equal English
+35	keep			0	Kannada (ಋ. ಸಂ. 10 131 4) reads 10-131-4, equal English
+36	keep			0	Kannada ಪಾ. 3-3- / 74 reads 3-3-74, equal English
+37	keep			1	Kannada particulars print ಸೂಕ್ತ-114 as English does; the word-form hundred-thirteenth is not a digit
+38	keep			0	Kannada (ತ್ವೈ. ಆ. 8-6) digits 8-6 equal English Tai. A. 8-6
+39	keep			0	Kannada prints ಐ. ಆ. 1-3-8 and ಇ. ಆ. 1-3-8; digits 1-3-8 equal English
+40	keep			0	Kannada (ತೈ. ಉ. 2-2) has Tai. U.; abbreviation question only, English stays
+41	keep			0	Kannada ಪಾ. 4-1- / 30 reads 4-1-30, equal English
+42	keep			0	Kannada (ಅ, ವೇ. 6-101 3) reads 6-101-3, equal English
+43	keep			0	Kannada (7-104, 21) reads 7-104-21, equal English
+44	keep			1	Kannada prints ಸೂಕ್ತ—109 as English does (119 in the particulars); English follows the print
+45	keep			0	Kannada prints (ಸಿ-4), garbled abbreviation; reading Ni. 1-4 kept, English stays
+46	keep			0	Kannada (ಆ. ಗೃ.1-4-8) equals English Ā. Gṛ. 1-4-8
+47	keep			0	Kannada ವೇದಾ. 1 4-23 reads 1-4-23, equal English
+48	keep			0	Kannada ಋ. 10-90 6 reads 10-90-6, equal English
+49	keep			0	Kannada Anuvada prints (ಆ. 7-8), equal English
+50	keep			0	Stray digit 3 is in the Kannada Sanskrit block; English has no number there, which is correct
+51	keep			0	Kannada prints (ನಿ.2-27) as English does
+52	keep			1	Kannada prints 18ನೇ ಮಂಡಲದ 178ನೇ as English does; impossible maṇḍala followed as printed
+53	keep			0	Kannada bhashya prints ಐ. ಆ. 4-1-1, equal English
+54	keep			0	Kannada (ಆ ಗೃ. 3-7-7) equals English Ā. Gṛ. 3-7-7
+55	keep			0	Kannada (1-135.-4) reads 1-135-4, equal English
+56	keep			0	Kannada (ನಿ. 1-17) equals English Ni. 1-17
+57	keep			0	Kannada ಆ. 9-9 equals English Ā. 9-9
+58	keep			1	Kannada prints ಸೂಕ್ತ-122 as English does; English follows the print
+59	keep			0	Kannada (ಕೃ. ಆ. 2-2) digits equal English
+60	keep			0	Kannada (ಕೃ. ಉ. 4-14) digits equal English
+61	keep			0	Kannada (ಶ್ರೀ. ಆ. 2-2) digits equal English
+62	keep			0	Kannada (ಕೃ. ಉ. 2-6) digits equal English
+63	keep			0	Kannada Anuvada (ಆ. 4-13) equals English Ā. 4-13
+64	keep			0	Kannada (ಸಿ. 1-20) digits equal English Ni. 1-20
+65	keep			0	Kannada ಅ. 4-6 and (ಆ. 4-6) digits equal English
+66	keep			1	Kannada prints 7. ಘರ್ಮಃ ಸೌರ್ಯಃ as English does; English follows the print
+67	keep			1	Kannada prints ॥ 2 ॥ twice in the Sanskrit block; English follows the print
+68	keep			1	Kannada prints ಮಂಡಲ-8 in the particulars as English does; English follows the print
+69	keep			0	Kannada bhashya prints ಆ. 8-13 equal English Ā. 8-13
+70	keep			0	Kannada ತೈ. ಬ್ರಾ. 3-12- / 9-1 reads 3-12-9-1, equal English

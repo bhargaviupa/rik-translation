@@ -1,0 +1,39 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada ಋ. ಸಂ. ೫-೬೪--೨ (double hyphen) = 5-64-2, same as English
+3	keep			0	Kannada reference printed garbled (Telugu-like letters, ೨೪-೨); not readable as a number; English stays
+4	keep			0	Same garbled Kannada reference (೨೪-೨ with foreign letters); not clear; English stays
+5	keep			0	Not a number question; Kannada verse reference ಋ. ಸಂ. ೩-೩೬-೪ = English 3-36-4; the garbled verse words are Sanskrit; English stays
+6	keep			1	Kannada prints ೮-೧೮ ತ್ರಿಷ್ಟುಪ್ but the sukta has ೧೦ ṛks, so 18 is impossible; English 8-10 stays (odd)
+7	keep			0	Kannada ನಿ ೩ ೨೨ (hyphens lost) = 3-22, same as English
+8	keep			1	Kannada prints ನಿ. ೩-F. with a letter instead of a numeral; English follows the print
+9	keep			0	Kannada ದೇವತಾ-೧೨ ಮರುತಃ (hyphen lost) = 1-2 Maruts, same as English
+10	keep			0	Kannada ಋ. ಸಂ. ೧೦-೮೬ ೧೨ = 10-86-12, same as English
+11	keep			0	Kannada ಋ. ಸಂ. ೪-೫೮ ೬ = 4-58-6, same as English
+12	keep			0	Kannada prints both ಋ. ಸಂ. ೧-೧೦೬-೧ and ೧-೧೧೩-೧ one after the other; English has the same two references
+13	keep			0	Kannada ಋ. ಸಂ. ೬-೬೬ ೧೧ = 6-66-11, same as English
+14	keep			0	Kannada ಋ. ಸಂ. ಭಃಸ್ಕೃ. ೧-೧೪೯-೩: stray letters, number ೧-೧೪೯-೩ = 1-149-3, same as English
+15	keep			0	Kannada ಉ. ಪೂ. ೪-೫೪೪ = 4-544; the English Sanskrit sutra reference has the same number; English stays
+16	keep			0	Kannada ಭಾ. ೩-೧೬-೩ (abbreviation without ಉ.) = 3-16-3; English has Bhā. 3-16-3 as printed
+17	keep			0	Kannada ಭಾ. ಉ. ೩-೧೬-೫ = 3-16-5, same as English
+18	keep			0	Kannada ಪಾ. ಸೂ. ೬-೧-೧೬೩ = 6-1-163, same as English; sutra name garbled only
+19	keep			0	Kannada ಋ. ಸಂ. ೧-೧೬೪ ೩೨ = 1-164-32, same as English
+20	keep			0	Kannada ಉ. ಸೂ. ೫-೬೮೮ and ಪಾ. ಸೂ. ೧-೩-೭ as printed; English sutra block carries the same numbers
+21	keep			0	Kannada ಋ. ಸಂ. ೧೦-೬೩--೧೬ = 10-63-16, same as English
+22	keep			0	Kannada ಪಾ. ಸೂ. ೭ ೧-೩೯ = 7-1-39, same as English
+23	keep			0	Kannada ಋ. ಸಂ. ೧ ೨೪-೩ = 1-24-3, same as English
+24	keep			0	Kannada ೧-೧೭೬ ೬ = 1-176-6, same as English
+25	keep			0	Kannada ಋ. ಸಂ. ೧- ೬೨೧ = 1-62-1 with a hyphen lost; English 1-62-1
+26	keep			0	Kannada ಋ. ಸಂ. ೧-೫೩--೧೦ = 1-53-10, same as English
+27	keep			1	Kannada prints ೧-೧೬೯-೬ (and ೧-೧೭೯-೫ before); English follows the print
+28	keep			0	Kannada ಋ. ಸಂ. ೨೩೪-೩ is 2-34-3 with the first hyphen lost; English 2-34-3
+29	keep			0	Kannada ಕೃ. ಆ. ೫-೧-೪-೫-೬ = 5-1-4-5-6, same as English; abbreviation as printed
+30	keep			0	Kannada (೨ ೭-೫) = 2 7-5, same as English; abbreviation missing in print
+31	keep			0	Kannada (೩. ೬-೪) = 3. 6-4, same as English; abbreviation missing in print
+32	keep			0	Kannada ಪಾ. ಸೂ. ೮-೨-೪೨ = 8-2-42, same as English sutra block; abridged sutra text is not a number question
+33	keep			0	Kannada (೨. ೩-೧೩) = 2. 3-13, same as English
+34	keep			0	Kannada ಋ. ಸಂ. ೯-೬೬-೧೧ is printed (end of the preceding page block) = 9-66-11, same as English
+35	keep			0	Kannada prints (ಛಾ. ಉ. ೨-೨೨-೫) and (ಭಾ. ಉ. ೨-೨೨-೫); numbers = 2-22-5, same as English
+36	keep			0	Kannada prints ಋ. ಸಂ. ೩-೫೮ and ೩-೫೬-೬; English 3-56-6 is the second as printed
+37	keep			0	Kannada gives no sutra number here (entry runs across the page break); English has none either
+38	keep			0	Kannada ಋ. ಸಂ. ೧-೬೩-೮ = 1-63-8, same as English
+39	keep			0	Kannada (೨. ೫-೨೦) = 2. 5-20, same as English; abbreviation missing in print
