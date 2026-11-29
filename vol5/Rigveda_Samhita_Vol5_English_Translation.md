@@ -1,5 +1,51 @@
 # Rigveda Samhita — Volume 5 (English Translation)
 
+## Preface (Pīṭhike)
+
+### Printed p. i
+
+This part of the Ṛgveda Saṃhitā, which contains the fourth adhyāya of the first aṣṭaka, comprises Sūktas 47–61 of the first Maṇḍala. Of these, the seer of Sūktas 47–50 is the ṛṣi Praskaṇva Kāṇva; of Sūktas 51–57, the ṛṣi Savya Āṅgirasa; and of Sūktas 58–61, the ṛṣi Nodhā Gautama. As we have already explained, the seers of this Maṇḍala are called Śatarcins, that is, each of them is the seer of about a hundred Ṛks.
+
+Praskaṇva is the son of the famous ṛṣi Kaṇva. In the Nirukta Yāska says प्रस्कण्वः कण्वस्य पुत्रः कण्वप्रभवो यथा प्राग्रं (*praskaṇvaḥ kaṇvasya putraḥ kaṇvaprabhavo yathā prāgraṃ*) (Ni. 3-17): Praskaṇva is the son of the ṛṣi Kaṇva; he says that, like Kaṇva and the others, he too is gifted with inspiration. This ṛṣi is the seer of Sūktas 44–50 of the first Maṇḍala of the Ṛgveda (82 Ṛks), of the 49th Sūkta of the eighth Maṇḍala (10 Ṛks), and of the 95th Sūkta of the ninth Maṇḍala (5 Ṛks), in all 97 Ṛks. This ṛṣi's name is mentioned in such Ṛks of the Ṛgveda as 1-44-6; 1-45-3; 8-3-9; 8-51-2; 8-54-8, and in Nirukta 3-17.
+
+Little is clear about the ṛṣi Savya, born in the Aṅgiras gotra. The Sūktas seen by this ṛṣi are only Sūktas 51–57 of the first Maṇḍala of the Ṛgveda (72 Ṛks).
+
+Concerning the ṛṣi Nodhā Gautama, Yāska in his Nirukta, explaining the expression, says नोधा ऋषिर्भवति । नवनं दधाति । स यथा स्तुत्या कामानाविष्णुरुते (*nodhā ṛṣirbhavati | navanaṃ dadhāti | sa yathā stutyā kāmānāviṣṇurute*) (Ni. 4-16). The ṛṣi Nodhā, with his new praises of poetic form, reveals his hidden desires; likewise Uṣas too makes manifest her slumbering radiance—
+
+उपो आदर्शि शुंध्युवो न वक्षो नोधा इवाविरकृत प्रियाणि । अद्मसन्न ससतो बोधयंती शश्वत्तमागात्पुनरेयुषीणां ॥ (*upo ādarśi śuṃdhyuvo na vakṣo nodhā ivāvirakṛta priyāṇi | admasanna sasato bodhayaṃtī śaśvattamāgātpunareyuṣīṇāṃ ‖*)
+(Ṛ. Saṃ. 1-124-4)
+
+—so he says, in explaining this reasoning.
+
+The ṛṣi Nodhā is a son of the ṛṣi Gotama, or a descendant of Gotama. This ṛṣi is famed as the seer of Sūktas 58–64 of the first Maṇḍala of the Ṛksaṃhitā (74 Ṛks), of the 88th Sūkta of the eighth Maṇḍala (6 Ṛks), and of the 93rd Sūkta of the ninth Maṇḍala (5 Ṛks), in all 85 Ṛks. He is spoken of in many places in the Ṛksaṃhitā itself—
+
+### Printed p. ii
+
+तंत्वा वयं पतिमग्ने रयीणां प्रशंसामो मतिभिर्गोतमासः । अशुं न वाजंभरं मर्जयंतः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*taṃtvā vayaṃ patimagne rayīṇāṃ praśaṃsāmo matibhirgotamāsaḥ | aśuṃ na vājaṃbharaṃ marjayaṃtaḥ prātarmakṣū dhiyāvasurjagamyāt ‖*)
+(Ṛ. Saṃ. 1-60-5)
+
+In this and similar Ṛks it is said that they are sons of Gotama and that they praise Agni, the lord of wealth.
+
+एवा ते हारियोजना सुवृक्तींद्र ब्रह्माणि गोतमासो अक्रन् । ऐषु विश्वपेशसं धियं धाः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*evā te hāriyojanā suvṛktīṃdra brahmāṇi gotamāso akran | aiṣu viśvapeśasaṃ dhiyaṃ dhāḥ prātarmakṣū dhiyāvasurjagamyāt ‖*)
+(Ṛ. Saṃ. 1-61-16)
+
+Here it is recited that the Nodhases, sons of Gotama, composed praise addressed to Indra.
+
+The name of this ṛṣi is indicated in the Ṛgveda Saṃhitā at 1-61-14; 1-62-13; 1-64-1; 1-124-4; in Nirukta 4-16; in the Aitateya Brāhmaṇa 6-18 and other places. In the Pañcaviṃśa Brāhmaṇa (7-10-10; 21-9-12) he is called Kakṣīvata, a descendant of the ṛṣi Kakṣīvān. For this there is support also in the Aitareya Brāhmaṇa (Ai. Brā. 4-27; 8-12-17) and in the Atharvaveda (Atha. Saṃ. 15-2.4; 15-4-4).
+
+Of the Śatarcins, only the three ṛṣis connected with this part are mentioned here. The account of all the seers of this Maṇḍala will be given in detail at the end of this Maṇḍala, that is, in the 14th part of the Ṛ. Saṃ.
+
+To publish the Ṛgveda Saṃhitā—extremely ancient, extremely profound, extremely vast, and the foundation of all the śāstras—in simple Kannada together with a critical translation is no easy task. Yet with the weighty purpose that all people, scholars and laymen alike, may gain growth of knowledge through such a great undertaking and become recipients of divine grace, Śrī Jayachamarajendra Wodeyar Bahadur, G.C.B., G.C.S.I., the Mahāprabhu, lord of the throne of Karnataka, a patron of Vedic learning, himself a scholar, beloved of his subjects and devoted to God, is encouraging with his generous patronage the publication of this work, which requires great expense; this must be called the good fortune of the multitude of the people of Karnataka. To our generous-minded Lord, to his family, to the princess (who bears the name of Gāyatrī, the mantra regarded as the foremost of the Vedic mantras), and to the whole multitude of the people, may Sarveśvara, the Vedapuruṣa, grant in abundance the worldly fruits—life, health, prosperity and all wealth—and also spiritual knowledge of the highest good: so I pray. **NOTE**
+
+Mysore
+Vikṛti year, Saṃ. A. Āṣāḍha Śu. Ekādaśī (the eleventh day of the bright fortnight of Āṣāḍha)
+Monday, dated 26-6-50
+
+Āsthāna Mahāvidvān
+H. P. Venkata Rao
+Translator & Editor
+
+
 **Source:** `Rig_Vol5.pdf` (724 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 5** (the Kannada numeral on the title page, PDF p. 1 of the contents block, reads "೫"), "the Fourth Adhyāya of the First Aṣṭaka" (*prathamāṣṭake caturtho 'dhyāyaḥ*, as the title page at PDF 17 reads): Maṇḍala 1, **Sūktas 47–61**, translated and edited by Asthāna Mahāvidvān H. P. Venkata Rao, Mysore. The Kannada preface is dated Mysore, Monday 26-6-50 (read from PDF 9).
 
 **Relation to earlier volumes:** a direct continuation of Volume 4 (`Rigveda_Samhita_Vol4_English_Translation.md`, Sūktas 33–46, Third Adhyāya, complete). All conventions of Volumes 1–4 carry over unchanged (see `CLAUDE.md`): every Sanskrit citation in three layers (Devanagari + IAST + English); each page viewed before it is written; [?] for doubtful readings and numerals; the source's own English reproduced with [sic]; grammar pages noted briefly; untranslated Ṛgveda/Nirukta citations in the Special Topics given in three layers with a gloss "mine and tentative".
@@ -72,10 +118,339 @@
 
 **Changes in print noted at the start of Volume 5:** (a) the title page now reads "Bhāga 5, the Fourth Adhyāya of the First Aṣṭaka"; (b) the heading block of each sūkta (read on printed p. 2) has the same form as in Volume 4 — "Maṇḍala 1 · Anuvāka 9 · Sūkta 47 · Aṣṭaka 1 · Adhyāya 4 · Varga [..]", number of ṛks, ṛṣi, deity, metre; the running header of even pages reads "Sāyaṇabhāṣyasahitā … [Maṇḍala 1, Aṣṭaka 1, Sūkta N]" and that of odd pages "Aṣṭaka 1 · Adhyāya 4 · Varga N, Ṛgvedasaṃhitā"; (c) the Saṃhitā and Pada are again printed in Kannada script with accent marks, which are not reproduced; (d) the print is a clean scan at 150 dpi; (e) the Kannada text calls the Sūkta's Sāyaṇa introduction "*sūktada viniyoga*" in the contents.
 
+## Table of Contents
+
+**47 — The forty-seventh sūkta, beginning ⟦ಆಯಂ ವಾಂ ಮಧುಮತ್ತಮಃ⟧** — p. 1
+
+The application (viniyoga) of the sūkta — p. 1
+
+The ṛṣis, deities and metres — p. 2
+
+The form of the chariot of the Aśvin deities, etc. — p. 7
+
+**48 — The forty-eighth sūkta, beginning ⟦ಸಹ ವಾಮೇನ⟧** — p. 30
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 30
+
+The nature of the deity Uṣas; the meaning and derivation of the word Uṣas, etc. — p. 32
+
+Explanation of the meanings of words such as ⟦ಸೂನರೀ⟧, ⟦ಪ್ರಭುಂಜತೀ⟧ and ⟦ಜರಯಂತೀ⟧ — p. 46
+
+Explanation of the meaning of the word ⟦ಓದತೀ⟧, etc. — p. 51
+
+Explanation of the words ⟦ಭಾನು⟧ and ⟦ದಿವಿಷ್ಟಿಸು⟧ — p. 61
+
+Explanation of the word ⟦ವಿಶ್ವವಾರಂ⟧, etc. — p. 77
+
+**49 — The forty-ninth sūkta, beginning ⟦ಉಷೋ ಭದ್ರೇಭಿಃ⟧** — p. 91
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 91
+
+Explanation of the meaning of the word ⟦ಅರುಣಪ್ಸವಃ⟧ — p. 93
+
+**50 — The fiftieth sūkta, beginning ⟦ಉದುತ್ಯಂ⟧** — p. 106
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 106
+
+The derivation of the word ⟦ಸೂರ್ಯ⟧, etc. — p. 108
+
+Explanation of the word ⟦ನಕ್ಷತ್ರ⟧ — p. 111
+
+Explanation of words such as ⟦ತರಣಿಃ⟧ and ⟦ವಿಶ್ವದರ್ಶತಃ⟧ — p. 118
+
+Explanation of the word ⟦ಭುರಣ್ಯಂತಂ⟧ — p. 124
+
+The special application of the ṛk ⟦ಉದ್ವಯಂ ತಮಸಃ⟧, etc. — p. 136
+
+**51 — The fifty-first sūkta, beginning ⟦ಅಭಿತ್ಯಂ ಮೇಷಂ⟧** — p. 147
+
+The application of the sūkta — p. 147
+
+The ṛṣis, deities and metres — p. 148
+
+The derivation of the form, and the explanation of the meaning, of the word ⟦ಋಭು⟧ — p. 156
+
+Explanation of the word ⟦ಆದ್ರಿ⟧ — p. 161
+
+The account of Sipu — p. 168
+
+The matter of Ṛjiśvan — p. 169
+
+The matter of Kutsa and Atithigva — p. 173
+
+The discussion of Śambara — p. 174
+
+Explanation of the word ⟦ಆರ್ಯ⟧, etc. — p. 183
+
+The account of the ṛṣi named Uśanāḥ — p. 190
+
+The matter of Śāryāta, etc. — p. 197
+
+The account of the woman Vyacayā and of the king Vṛṣaṇaśva — p. 201
+
+The account of the ṛṣi Kakṣīvān — p. 202
+
+**52 — The fifty-second sūkta, beginning ⟦ತ್ಯಂ ಸುಮೇಷಂ⟧** — p. 212
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 212
+
+The account of Ekata, Dvita, Trita and Traita — p. 230
+
+The discussion of Vala — p. 232
+
+The discussion of how heaven and earth trembled in fear of Indra, etc. — p. 247
+
+The special application of the ṛk ⟦ತ್ವಂ ಭುವಃ⟧ — p. 257
+
+**53 — The fifty-third sūkta, beginning ⟦ನ್ಯೂ ೩ ಷು ವಾಚಂ⟧** — p. 264
+
+The application of the sūkta — p. 264
+
+The ṛṣis, deities and metres — p. 265
+
+Explanation of the meanings of the words ⟦ಪುರುಶ್ಚಂದ್ರ⟧ and ⟦ಗೋಅಗ್ರ⟧ — p. 281
+
+The account of Indra's slaying of the asura named Namuci — p. 287
+
+Explanation of words such as ⟦ಕರಂಜ⟧, ⟦ಪರ್ಣಯ⟧ and ⟦ಅನನುದ⟧ — p. 292
+
+The matter of the king Suśravas — p. 295
+
+The matter of the king Tūrvayāṇa — p. 299
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಮಾ ನೋ ಅಸ್ಮಿನ್⟧** — p. 303
+
+The application of the sūkta — p. 303
+
+The ṛṣis, deities and metres — p. 304
+
+The details of Indra's battle with the asura Śambara — p. 315
+
+The matter of Indra's battle with the asura Śuṣṭa — p. 319
+
+The discussion of Turvaśa, Yadu, Vayya and Turviti — p. 322
+
+**55 — The fifty-fifth sūkta, beginning ⟦ದಿವಶ್ಚಿತಸ್ಯ⟧** — p. 341
+
+The application of the sūkta, and the ṛṣis, deities and metres — p. 341
+
+The word-by-word meaning of the ṛks — p. 343
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಏಷ ಪ್ರ ಪೂರ್ವೀಃ⟧** — p. 371
+
+The application of the sūkta — p. 371
+
+The ṛṣis, deities and metres — p. 372
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಪ್ರ ಮಂಹಿಷ್ಠಾಯ⟧** — p. 392
+
+The application of the sūkta — p. 392
+
+The ṛṣis, deities and metres — p. 393
+
+Explanation of the time of dawn (Uṣas), etc. — p. 401
+
+**58 — The fifty-eighth sūkta, beginning ⟦ನೂಚಿತ್ಸಹೋಜಾಃ⟧** — p. 411
+
+The application of the sūkta — p. 411
+
+The ṛṣis, deities and metres — p. 412
+
+The word-by-word meaning, the general meaning, etc. — p. 413
+
+**59 — The fifty-ninth sūkta, beginning ⟦ವಯಾ ಇದಗ್ನೇ⟧** — p. 439
+
+Application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 439
+
+Special application (viniyoga) of the ṛk beginning ⟦ಮೂರ್ಧಾ ದಿವೋ⟧ — p. 443
+
+Derivation of the form of the word ⟦ವೈಶ್ವಾನರ⟧ — p. 455
+
+**60 — The sixtieth sūkta, beginning ⟦ವಹ್ನಿಂ ಯಶಸಂ⟧** — p. 461
+
+Application (viniyoga) of the sūkta — p. 461
+
+Ṛṣi, deities and metres — p. 462
+
+Word-by-word meanings, etc. — p. 463
+
+**61 — The sixty-first sūkta, beginning ⟦ಆಸ್ಮಾ ಇದು⟧** — p. 478
+
+Application (viniyoga) of the sūkta — p. 478
+
+Ṛṣi, deities and metres — p. 479
+
+Explanation of the word ⟦ಕಿಯೇಧಾಃ⟧, etc. — p. 497
+
+Derivation of the form, meaning, etc. of the word ⟦ವರಾಹ⟧ — p. 501
+
+Explanation of the meaning of the word ⟦ನೋಧಾ⟧ — p. 522
+
+About the king named Svatva — p. 525
+
+### Appendix (Pariśiṣṭa)
+
+1. Deities of the heavenly region — Dyaus — p. 531
+
+Varuṇa — p. 532
+
+Mitra — p. 539
+
+Sūrya — p. 540
+
+Savitṛ — p. 542
+
+6. Pūṣaṇi — p. 547
+
+Viṣṇu — p. 550
+
+Vivasvān — p. 555
+
+The Ādityas — p. 557
+
+Uṣas — p. 560
+
+The Aśvin deities — p. 563
+
+2. Deities of the atmospheric region — Indra — p. 569
+
+Trita Āptya — p. 582
+
+Apāṃ Napāt — p. 585
+
+Mātariśvan — p. 586
+
+Ahirbudhnya — p. 588
+
+Aja Ekapād — p. 588
+
+Rudra — p. 589
+
+The Marut deities — p. 593
+
+Vāyu–Vāta — p. 598
+
+Parjanya — p. 606
+
+3. Deities of the earth — the Rivers — p. 603
+
+Pṛthivī — p. 605
+
+Agni — p. 606
+
+Bṛhaspati — p. 622
+
+Soma — p. 626
+
+4. Deities of abstract (conceptual) form — Tvaṣṭṛ — p. 639
+
+Viśvakarman–Prajāpati — p. 642
+
+Manyu, Śraddhā, etc. — p. 644
+
+Aditi — p. 645
+
+Diti — p. 648
+
+5. Of the female deities — p. 649
+
+6. Pairs of deities — p. 651
+
+7. Groups of deities — p. 657
+
+8. Lower deities — the Ṛbhus — p. 658
+
+9. Apsaras women — p. 662
+
+10. The Gandharvas — p. 665
+
+11. Protective deities — p. 667
+
+12. Historical persons — Manu — p. 568
+
+The Bhṛgus — p. 669
+
+Atharvan — p. 671
+
+Dadhyañc — p. 671
+
+The Aṅgirases — p. 672
+
+The Virūpas — p. 674
+
+The Navagvas, the Daśagvas, the Saptarṣis — p. 675
+
+Atri — p. 676
+
+Kaṇva, Medhyātithi — p. 677
+
+Kutsa — p. 678
+
+Kāvya Uśanā — p. 679
+
+13. Animals and inanimate objects — — p. 679
+
+The horse Dadhikrā — p. 680
+
+Tārkṣya, Vaidya — p. 681
+
+Etaśa — p. 682
+
+The bull — p. 682
+
+The cow, the goat, the donkey, Saramā — p. 683
+
+Boar, tortoise, monkey, frog, birds, beasts of prey — p. 684
+
+Ahi (the serpent) — p. 685
+
+14. Physical objects — p. 685
+
+Herbs and trees — p. 686
+
+Implements — p. 686
+
+Weapons, emblems — p. 687
+
+15. Deities of sin and piśācīs— — p. 688
+
+Asuras — p. 688
+
+Paṇis, Dāsa or Dasyu — p. 689
+
+Vṛtra — p. 691
+
+8 Vala — p. 692
+
+Arbuda, Viśvarūpa, Svarbhānu, Uraṇa, Śuṣṇa — p. 693
+
+Śambara, Pipru — p. 694
+
+Namuci, Dhuni, Cumuri — p. 695
+
+⟦ವರ್ಚಿಃ ರಕ್ಷಸಃ⟧ (Varcin and the rakṣasas) — p. 696
+
+Piśāca, Arāti, Kimidī — p. 698
+
+16. Funeral rites— — p. 699
+
+Ātman (the soul) — p. 700
+
+Svarga (heaven) — p. 701
+
+Naraka (hell) — p. 704
+
+Pitṛs (the Fathers) — p. 705
+
+Yama — p. 706
+
+Mṛtyu, Vivasvat, etc. — p. 707
+
 ---
 
 ## Preface (Pīṭhike)
-### Printed p. iii
+
+### Printed p. i
 
 This part of the Ṛgveda Saṃhitā, which contains the fourth adhyāya of the first aṣṭaka, comprises Sūktas 47–61 of the first Maṇḍala. Of these, the seer of Sūktas 47–50 is the ṛṣi Praskaṇva Kāṇva; of Sūktas 51–57, the ṛṣi Savya Āṅgirasa; and of Sūktas 58–61, the ṛṣi Nodhā Gautama. As we have already explained, the seers of this Maṇḍala are called Śatarcins, that is, each of them is the seer of about a hundred Ṛks.
 
@@ -91,6 +466,8 @@ Concerning the ṛṣi Nodhā Gautama, Yāska in his Nirukta, explaining the exp
 —so he says, in explaining this reasoning.
 
 The ṛṣi Nodhā is a son of the ṛṣi Gotama, or a descendant of Gotama. This ṛṣi is famed as the seer of Sūktas 58–64 of the first Maṇḍala of the Ṛksaṃhitā (74 Ṛks), of the 88th Sūkta of the eighth Maṇḍala (6 Ṛks), and of the 93rd Sūkta of the ninth Maṇḍala (5 Ṛks), in all 85 Ṛks. He is spoken of in many places in the Ṛksaṃhitā itself—
+
+### Printed p. ii
 
 तंत्वा वयं पतिमग्ने रयीणां प्रशंसामो मतिभिर्गोतमासः । अशुं न वाजंभरं मर्जयंतः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*taṃtvā vayaṃ patimagne rayīṇāṃ praśaṃsāmo matibhirgotamāsaḥ | aśuṃ na vājaṃbharaṃ marjayaṃtaḥ prātarmakṣū dhiyāvasurjagamyāt ‖*)
 (Ṛ. Saṃ. 1-60-5)

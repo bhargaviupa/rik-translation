@@ -30,7 +30,11 @@ Thereafter, for each sūkta, the seer, deity and metre, the viniyoga and other m
 
 not available in full. Only a few portions are found here and there. Moreover, although the Skandasvāmi-bhāṣya, like Sāyaṇa's commentary, is accompanied for each Ṛk by explanation of the meaning, and by necessary stories, history, grammar and other matters as the context requires, the work is not available in full; therefore the useful matters in the one or two aṣṭakas that are available have been collected and added under the heading "Special Topics" (Viśeṣaviṣaya). Although the Veṅkaṭamādhava-bhāṣya has been printed in full, it has neither the detailed explanation nor the meaning following the syntactic connection that Sāyaṇa's commentary has. There is only the meaning of some difficult words and brief notes. Even so, since this commentary and the Skandasvāmi-bhāṣya are older than Sāyaṇa's, the views and opinions of these commentators cannot be disregarded. Therefore we have added them here and there. The Udgītha, Mudgala and other commentaries are likewise available only in a few portions here and there, so their full benefit cannot be obtained. Since only Sāyaṇa's commentary is available in full (for all four Vedas), and since it contains for each Ṛk the translation of the meaning, explanation, Nirukta, earlier history and other useful matters, we have followed Sāyaṇa's commentary. Others have done likewise. It is no exaggeration to say that, apart from Sāyaṇa's commentary, there is in the present day no other means of understanding the Vedas properly. Prof. Maxmuller collected this Sāyaṇa-bhāṣya, which existed in palm-leaf and handwritten copies, with great effort, examined it well with the help of scholars, and printed it in the Devanagari script. Of this work the second edition (Second edition) is freer from faults and more attractive than the first printing. Following this, we have incorporated Sāyaṇa's commentary in this work.
 
-Then for each Ṛk we have added the Pratipadārtha (word-by-word meaning), the Bhāvārtha (gist of the meaning) and the English translation. All these follow Sāyaṇa's commentary. Then in the division called "Special Topics" the special matters relating to that Ṛk—that is, matters concerning the deities, the Nirukta, the derivation of the form of words and their various meanings, stories, earlier history, matters concerning the seers, the opinions of Eastern and Western scholars, relevant matters stated in other Vedas and works (with authority), criticism of the subject, and so on—are explained so that all may understand easily. Lastly, the grammatical derivation is written for each word of each Ṛk. Because words that have occurred once recur again and again, the grammatical derivation has been written only up to the end of the first Maṇḍala (12 parts). Since the occasion arose that the work had to be finished in thirty parts, it has been left off there. Besides these matters, many matters considered indispensable for explaining the meaning of the Ṛgveda have been collected and added here and there. A detailed account of the various deities found in the Ṛgveda and the other Vedas has been added at the end of the 5th part. Likewise the very important work called the Bṛhaddevatā, spoken by the sage Śaunaka, has been added with translation of the meaning and translation at the end of the 28th part. Various portions of the Nirukta, the ancient work spoken by the sage Yāska, which is the first attempt at explaining the meaning of the Ṛgveda and one of the six Aṅgas, have been added with explanation here and there on the relevant occasions. This work is older than three thousand years and is a most important authority (Authority). Without its help the meaning of the Veda cannot be understood. Besides this, the explanations and opinions of Western scholars on various subjects have been added on the relevant occasions.
+Then for each Ṛk we have added the Pratipadārtha (word-by-word meaning), the Bhāvārtha (gist of the meaning) and the English translation. All these follow Sāyaṇa's commentary. Then in the division called "Special Topics" the special matters relating to that Ṛk—that is, matters concerning the deities, the Nirukta, the derivation of the form of words and their various meanings, stories, earlier history, matters concerning the seers, the opinions of Eastern and Western scholars, relevant matters stated in other Vedas and works (with authority), criticism of the subject, and so on—are explained so that all may understand easily. Lastly, the grammatical derivation is written for each word of each Ṛk. Because words that have occurred once recur again and again, the grammatical derivation has been written only up to the end of the first Maṇḍala (12 parts). Since the occasion arose that the work had to be finished in thirty parts, it has been left off there. Besides these matters, many matters considered indispensable for explaining the meaning of the Ṛgveda have been collected and added here and there. A detailed account of the various deities found in the Ṛgveda and the other Vedas has been added at the end of the 5th part. Likewise the very important work called the Bṛhaddevatā, spoken by the sage Śaunaka, has been added
+
+### Printed p. v
+
+with translation of the meaning and translation at the end of the 28th part. Various portions of the Nirukta, the ancient work spoken by the sage Yāska, which is the first attempt at explaining the meaning of the Ṛgveda and one of the six Aṅgas, have been added with explanation here and there on the relevant occasions. This work is older than three thousand years and is a most important authority (Authority). Without its help the meaning of the Veda cannot be understood. Besides this, the explanations and opinions of Western scholars on various subjects have been added on the relevant occasions.
 
 A Ṛgveda Saṃhitā accompanied by such extensive criticism of subjects has not so far been published in any language of India. One may say confidently that the existence of such a work in the Karnataka language is of great help to the advancement of literature. Although the Ṛgveda Saṃhitā ends here, the work of printing six or seven further parts remains, containing the Aitareya Brāhmaṇa, the Aitareya Āraṇyaka and Upaniṣad, the Nirukta, an alphabetical index (Index) of various subjects, and so on, which belong with it. This work will be undertaken after the sanction of the Government is obtained.
 
@@ -61,24 +65,6 @@ Court Mahāvidvān H. P. Venkata Rao,
 Editor & Translator
 and
 Member of the Vedavimarśana Vidvanmaṇḍali.
-
-### Printed p. 1
-Śrī 9. Salutation to Śrī Mahāgaṇādhipati.
-
-> नागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
-> यं नत्वा कृतकृत्या स्युस्तं समामि गजाननं ॥
-> यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥
-> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
-> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
-> अथाष्टमाष्टकेऽध्यायश्चतुर्थः संप्रदर्शितः ।
-> धीमता सायणार्येण पंचमोऽथ प्रदर्शते ॥
-
-Sāyaṇa's Bhāṣya together with the Ṛgveda Saṃhitā, Part 30.
-
-The Fifth Adhyāya of the Eighth Aṣṭaka
-
-The fifth adhyāya in the eighth aṣṭaka: the sūktas of the tenth maṇḍala.
 
 ## Table of Contents
 
@@ -663,6 +649,24 @@ Khila mantras to be recited at the end of the Tenth Maṇḍala — p. 1286
 ### End of the Contents
 
 ---
+
+### Printed p. 1
+Śrī 9. Salutation to Śrī Mahāgaṇādhipati.
+
+> नागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
+> यं नत्वा कृतकृत्या स्युस्तं समामि गजाननं ॥
+> यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
+> निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥
+> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
+> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
+> अथाष्टमाष्टकेऽध्यायश्चतुर्थः संप्रदर्शितः ।
+> धीमता सायणार्येण पंचमोऽथ प्रदर्शते ॥
+
+Sāyaṇa's Bhāṣya together with the Ṛgveda Saṃhitā, Part 30.
+
+The Fifth Adhyāya of the Eighth Aṣṭaka
+
+The fifth adhyāya in the eighth aṣṭaka: the sūktas of the tenth maṇḍala.
 
 ## Sūkta 95 (Maṇḍala 10)
 

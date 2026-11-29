@@ -1,76 +1,5 @@
 # Rigveda Samhita — Volume 6 (English Translation)
 
-**Source:** `Rig_Vol6.pdf` (638 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 6**, "Prathamāṣṭakadalli aidaneya adhyāyavu" — the **Fifth Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas 62–80** (the title page reads "೬೨–೮೦"). Series: *Śrī Jayacāmarājendra Vedaratna Mālā*, Saṃkhye 6; translator and editor H. P. Venkata Rao; printed at Sree Sharada Press, Mysore, 1949.
-
-**Relation to earlier volumes:** a direct continuation of Volume 5 (Sūktas 47–61, the Fourth Adhyāya). All conventions of Volumes 1–5 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, [?] for doubtful readings and numerals, the source's own English reproduced with [sic], grammar pages noted briefly.
-
-**Page numbering:** printed page 1 = PDF page 19 (the title page of the Fifth Adhyāya, "Prathamāṣṭake pañcamo 'dhyāyaḥ", with the heading of Sūkta 62); PDF 20 = printed 2, PDF 21 = printed 3. So **printed page = PDF page − 18** (checked on PDF 20–26 by their printed folios). The last printed page is about 620 (PDF 638). The preliminary matter (PDF 1–18) comprises the title page, a portrait of the Maharaja Jayachamarajendra Wodeyar, the list of members of the Vedavimarśana Vidvanmaṇḍali (the scholars' committee), a portrait of Śrī Siddhalingasvāmi (president of the Vidvanmaṇḍali), the Kannada Preface (*Munnuḍi*, pp. i–vi, dated 30-12-1949), the table of contents (pp. vii–xii) and the key to abbreviations (PDF 18).
-
-**Table of contents (as read from PDF pp. 12–17, at 130 dpi; page numbers are the printed Kannada numerals — treat as approximate):**
-
-| Sūkta | Opening words (as printed) | First printed page |
-|---|---|---|
-| 62 | *pra manmahe* [?] | 1 |
-| 63 | *tvaṃ mahān asi* | 61 |
-| 64 | *vṛṣṇe śardhāya* | 95 |
-| 65 | *paśvā na tāyum* | 156 |
-| 66 | *rayir na citrā* | 180 |
-| 67 | *vaneṣu jāyuḥ* | 204 |
-| 68 | *śrīṇann upa* | 222 |
-| 69 | *śukraḥ śuśukvān* | 240 |
-| 70 | *vanema pūrvīḥ* | 260 |
-| 71 | *upa pra jinvan* | 282 |
-| 72 | *ni kāvyā* | 333 |
-| 73 | *rayir na yaḥ* | 382 |
-| 74 | *upaprayantaḥ* | 426 |
-| 75 | *juṣasva saprathastamam* | 454 |
-| 76 | *kā ta upetiḥ* | 467 |
-| 77 | *kathā dāśema* | 487 |
-| 78 | *abhi tvā gotamāḥ* | 507 |
-| 79 | *hiraṇyakeśaḥ* | 521 |
-| 80 | *itthā hi somaḥ* | 563 |
-
-*(Sūkta numbers and opening words were read from the contents block in Kannada script at 130 dpi, and checked against the Vol. 5 sequence — Vol. 5 ended with Sūkta 61. The Sanskrit opening words are my reading of the Kannada-script contents and are to be confirmed against each Sūkta's own heading when it is reached. The contents of the last Sūkta (80) end on p. 617; the volume's text runs to about p. 620.)*
-
-**Key to abbreviations (PDF 16, as read; the Kannada-script abbreviations are given in IAST with the work's name):**
-
-| Abbreviation | Work (Sanskrit as printed; Devanagari / IAST / English) |
-|---|---|
-| Atha. Saṃ. / Atha. Ve. | अथर्ववेदसंहिता / *atharvavedasaṃhitā* — the Atharvaveda Saṃhitā |
-| Āpa. Sū. | आपस्तम्बश्रौतसूत्र / *āpastambaśrautasūtra* — Āpastamba's Śrauta-sūtra |
-| Āpa. Dha. Sū. | आपस्तम्बधर्मसूत्र / *āpastambadharmasūtra* — Āpastamba's Dharma-sūtra |
-| Āpa. Pa. Sū. | आपस्तम्बपरिभाषासूत्र / *āpastambaparibhāṣāsūtra* — Āpastamba's Paribhāṣā-sūtra |
-| Āśva. Sū. | आश्वलायनश्रौतसूत्र / *āśvalāyanaśrautasūtra* — Āśvalāyana's Śrauta-sūtra |
-| Uṇ. Sū. | उणादिसूत्र / *uṇādisūtra* — the Uṇādi-sūtras |
-| Ṛ. Saṃ. | ऋग्वेदसंहिता / *ṛgvedasaṃhitā* — the Ṛgveda Saṃhitā |
-| Ai. Ā. | ऐतरेयारण्यक / *aitareyāraṇyaka* — the Aitareya Āraṇyaka |
-| Ai. U. | ऐतरेयोपनिषत् / *aitareyopaniṣat* — the Aitareya Upaniṣad |
-| Ai. Brā. | ऐतरेयब्राह्मण / *aitareyabrāhmaṇa* — the Aitareya Brāhmaṇa |
-| Chā. U. | छान्दोग्योपनिषत् / *chāndogyopaniṣat* — the Chāndogya Upaniṣad |
-| Jai. Sū. | जैमिनीय पूर्वमीमांसासूत्र / *jaiminīya pūrvamīmāṃsāsūtra* — Jaimini's Pūrva-mīmāṃsā-sūtra |
-| Jai. Nyā. Vi. | जैमिनीय न्यायमालाविस्तर / *jaiminīya nyāyamālāvistara* — the Jaiminīya-nyāya-mālā-vistara [as read, [?]] |
-| Tā. Brā. | ताण्ड्यमहाब्राह्मण / *tāṇḍyamahābrāhmaṇa* — the Tāṇḍya Mahā-brāhmaṇa |
-| Tai. Ā. | तैत्तिरीय आरण्यक / *taittirīya āraṇyaka* — the Taittirīya Āraṇyaka |
-| Tai. Brā. | तैत्तिरीयब्राह्मण / *taittirīyabrāhmaṇa* — the Taittirīya Brāhmaṇa |
-| Tai. Saṃ. | तैत्तिरीय संहिता / *taittirīya saṃhitā* — the Taittirīya Saṃhitā |
-| Ni. | निरुक्त, निघण्टु / *nirukta, nighaṇṭu* — Yāska's Nirukta and Nighaṇṭu |
-| Pā. Sū. | पाणिनीय सूत्र / *pāṇinīya sūtra* — Pāṇini's sūtras |
-| Pā. Śi. | पाणिनीय शिक्षा / *pāṇinīya śikṣā* — the Pāṇinīya Śikṣā |
-| Phi. Sū. | फिट्सूत्र / *phiṭsūtra* — the Phiṭ-sūtras |
-| Bra. Sū. | ब्रह्मसूत्र / *brahmasūtra* — the Brahma-sūtras |
-| Ma. Bhā. | महाभारत / *mahābhārata* — the Mahābhārata |
-| Ma. Smṛ. | मनुस्मृति / *manusmṛti* — the Manu-smṛti |
-| Mai. Saṃ. | मैत्रायणीसंहिता / *maitrāyaṇīsaṃhitā* — the Maitrāyaṇī Saṃhitā |
-| Yāj. Smṛ. | याज्ञवल्क्यस्मृति / *yājñavalkyasmṛti* — the Yājñavalkya-smṛti |
-| Vā. Saṃ. | वाजसनेयसंहिता / *vājasaneyasaṃhitā* — the Vājasaneyi Saṃhitā |
-| Vā. Pu. | वायुपुराण / *vāyupurāṇa* — the Vāyu Purāṇa |
-| Vi. Pu. | विष्णुपुराण / *viṣṇupurāṇa* — the Viṣṇu Purāṇa |
-| Vē. Sū. | वेदान्तसूत्र / *vedāntasūtra* — the Vedānta-sūtras |
-| Śa. Brā. | शतपथब्राह्मण / *śatapathabrāhmaṇa* — the Śatapatha Brāhmaṇa |
-| Sā. Saṃ. | सामवेदसंहिता, इत्यादि / *sāmavedasaṃhitā, ityādi* — the Sāmaveda Saṃhitā, and so on |
-
-*(The abbreviations are taken over from Volume 5 and are to be checked against the key on PDF 18 of this volume when the first citation needing it is met.)*
-
 ## Preface (Pīṭhike)
 
 When the sūktas or ṛks of the Ṛgveda are recited in the performance of sacrificial and other rites, and in the rites such as marriage prescribed in the Gṛhya-sūtras, it is the practice handed down from the time of the seers to state first the ṛṣi, deity and metre of the mantras and their application (viniyoga), and only then to recite the mantras concerned. The ṛṣis of a sūkta, the Vedic scholars say, are the seers (draṣṭṛ) of that sūkta. Western scholars say that the respective ṛṣis themselves are the authors who composed the respective sūktas. Ordinarily a sūkta made up of many ṛks has one ṛṣi. In some cases different ṛks within a single sūkta have different ṛṣis. Likewise there are many sūktas standing under the name of a single ṛṣi.
@@ -160,6 +89,366 @@ Virodhi year, Puṣya Śuddha Ekādaśī, Friday
 Translator
 H. P. Venkata Rao
 Āsthāna Mahāvidvān
+
+---
+
+
+**Source:** `Rig_Vol6.pdf` (638 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 6**, "Prathamāṣṭakadalli aidaneya adhyāyavu" — the **Fifth Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas 62–80** (the title page reads "೬೨–೮೦"). Series: *Śrī Jayacāmarājendra Vedaratna Mālā*, Saṃkhye 6; translator and editor H. P. Venkata Rao; printed at Sree Sharada Press, Mysore, 1949.
+
+**Relation to earlier volumes:** a direct continuation of Volume 5 (Sūktas 47–61, the Fourth Adhyāya). All conventions of Volumes 1–5 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, [?] for doubtful readings and numerals, the source's own English reproduced with [sic], grammar pages noted briefly.
+
+**Page numbering:** printed page 1 = PDF page 19 (the title page of the Fifth Adhyāya, "Prathamāṣṭake pañcamo 'dhyāyaḥ", with the heading of Sūkta 62); PDF 20 = printed 2, PDF 21 = printed 3. So **printed page = PDF page − 18** (checked on PDF 20–26 by their printed folios). The last printed page is about 620 (PDF 638). The preliminary matter (PDF 1–18) comprises the title page, a portrait of the Maharaja Jayachamarajendra Wodeyar, the list of members of the Vedavimarśana Vidvanmaṇḍali (the scholars' committee), a portrait of Śrī Siddhalingasvāmi (president of the Vidvanmaṇḍali), the Kannada Preface (*Munnuḍi*, pp. i–vi, dated 30-12-1949), the table of contents (pp. vii–xii) and the key to abbreviations (PDF 18).
+
+**Table of contents (as read from PDF pp. 12–17, at 130 dpi; page numbers are the printed Kannada numerals — treat as approximate):**
+
+| Sūkta | Opening words (as printed) | First printed page |
+|---|---|---|
+| 62 | *pra manmahe* [?] | 1 |
+| 63 | *tvaṃ mahān asi* | 61 |
+| 64 | *vṛṣṇe śardhāya* | 95 |
+| 65 | *paśvā na tāyum* | 156 |
+| 66 | *rayir na citrā* | 180 |
+| 67 | *vaneṣu jāyuḥ* | 204 |
+| 68 | *śrīṇann upa* | 222 |
+| 69 | *śukraḥ śuśukvān* | 240 |
+| 70 | *vanema pūrvīḥ* | 260 |
+| 71 | *upa pra jinvan* | 282 |
+| 72 | *ni kāvyā* | 333 |
+| 73 | *rayir na yaḥ* | 382 |
+| 74 | *upaprayantaḥ* | 426 |
+| 75 | *juṣasva saprathastamam* | 454 |
+| 76 | *kā ta upetiḥ* | 467 |
+| 77 | *kathā dāśema* | 487 |
+| 78 | *abhi tvā gotamāḥ* | 507 |
+| 79 | *hiraṇyakeśaḥ* | 521 |
+| 80 | *itthā hi somaḥ* | 563 |
+
+*(Sūkta numbers and opening words were read from the contents block in Kannada script at 130 dpi, and checked against the Vol. 5 sequence — Vol. 5 ended with Sūkta 61. The Sanskrit opening words are my reading of the Kannada-script contents and are to be confirmed against each Sūkta's own heading when it is reached. The contents of the last Sūkta (80) end on p. 617; the volume's text runs to about p. 620.)*
+
+**Key to abbreviations (PDF 16, as read; the Kannada-script abbreviations are given in IAST with the work's name):**
+
+| Abbreviation | Work (Sanskrit as printed; Devanagari / IAST / English) |
+|---|---|
+| Atha. Saṃ. / Atha. Ve. | अथर्ववेदसंहिता / *atharvavedasaṃhitā* — the Atharvaveda Saṃhitā |
+| Āpa. Sū. | आपस्तम्बश्रौतसूत्र / *āpastambaśrautasūtra* — Āpastamba's Śrauta-sūtra |
+| Āpa. Dha. Sū. | आपस्तम्बधर्मसूत्र / *āpastambadharmasūtra* — Āpastamba's Dharma-sūtra |
+| Āpa. Pa. Sū. | आपस्तम्बपरिभाषासूत्र / *āpastambaparibhāṣāsūtra* — Āpastamba's Paribhāṣā-sūtra |
+| Āśva. Sū. | आश्वलायनश्रौतसूत्र / *āśvalāyanaśrautasūtra* — Āśvalāyana's Śrauta-sūtra |
+| Uṇ. Sū. | उणादिसूत्र / *uṇādisūtra* — the Uṇādi-sūtras |
+| Ṛ. Saṃ. | ऋग्वेदसंहिता / *ṛgvedasaṃhitā* — the Ṛgveda Saṃhitā |
+| Ai. Ā. | ऐतरेयारण्यक / *aitareyāraṇyaka* — the Aitareya Āraṇyaka |
+| Ai. U. | ऐतरेयोपनिषत् / *aitareyopaniṣat* — the Aitareya Upaniṣad |
+| Ai. Brā. | ऐतरेयब्राह्मण / *aitareyabrāhmaṇa* — the Aitareya Brāhmaṇa |
+| Chā. U. | छान्दोग्योपनिषत् / *chāndogyopaniṣat* — the Chāndogya Upaniṣad |
+| Jai. Sū. | जैमिनीय पूर्वमीमांसासूत्र / *jaiminīya pūrvamīmāṃsāsūtra* — Jaimini's Pūrva-mīmāṃsā-sūtra |
+| Jai. Nyā. Vi. | जैमिनीय न्यायमालाविस्तर / *jaiminīya nyāyamālāvistara* — the Jaiminīya-nyāya-mālā-vistara [as read, [?]] |
+| Tā. Brā. | ताण्ड्यमहाब्राह्मण / *tāṇḍyamahābrāhmaṇa* — the Tāṇḍya Mahā-brāhmaṇa |
+| Tai. Ā. | तैत्तिरीय आरण्यक / *taittirīya āraṇyaka* — the Taittirīya Āraṇyaka |
+| Tai. Brā. | तैत्तिरीयब्राह्मण / *taittirīyabrāhmaṇa* — the Taittirīya Brāhmaṇa |
+| Tai. Saṃ. | तैत्तिरीय संहिता / *taittirīya saṃhitā* — the Taittirīya Saṃhitā |
+| Ni. | निरुक्त, निघण्टु / *nirukta, nighaṇṭu* — Yāska's Nirukta and Nighaṇṭu |
+| Pā. Sū. | पाणिनीय सूत्र / *pāṇinīya sūtra* — Pāṇini's sūtras |
+| Pā. Śi. | पाणिनीय शिक्षा / *pāṇinīya śikṣā* — the Pāṇinīya Śikṣā |
+| Phi. Sū. | फिट्सूत्र / *phiṭsūtra* — the Phiṭ-sūtras |
+| Bra. Sū. | ब्रह्मसूत्र / *brahmasūtra* — the Brahma-sūtras |
+| Ma. Bhā. | महाभारत / *mahābhārata* — the Mahābhārata |
+| Ma. Smṛ. | मनुस्मृति / *manusmṛti* — the Manu-smṛti |
+| Mai. Saṃ. | मैत्रायणीसंहिता / *maitrāyaṇīsaṃhitā* — the Maitrāyaṇī Saṃhitā |
+| Yāj. Smṛ. | याज्ञवल्क्यस्मृति / *yājñavalkyasmṛti* — the Yājñavalkya-smṛti |
+| Vā. Saṃ. | वाजसनेयसंहिता / *vājasaneyasaṃhitā* — the Vājasaneyi Saṃhitā |
+| Vā. Pu. | वायुपुराण / *vāyupurāṇa* — the Vāyu Purāṇa |
+| Vi. Pu. | विष्णुपुराण / *viṣṇupurāṇa* — the Viṣṇu Purāṇa |
+| Vē. Sū. | वेदान्तसूत्र / *vedāntasūtra* — the Vedānta-sūtras |
+| Śa. Brā. | शतपथब्राह्मण / *śatapathabrāhmaṇa* — the Śatapatha Brāhmaṇa |
+| Sā. Saṃ. | सामवेदसंहिता, इत्यादि / *sāmavedasaṃhitā, ityādi* — the Sāmaveda Saṃhitā, and so on |
+
+*(The abbreviations are taken over from Volume 5 and are to be checked against the key on PDF 18 of this volume when the first citation needing it is met.)*
+
+## Table of Contents
+
+### The fifth adhyāya in the first aṣṭaka
+
+### Sūktas 62–80 of the first maṇḍala
+
+**62 — The sixty-second sūkta, beginning ⟦ಪ್ರಮನ್ಮಹೇ⟧** — p. 1
+
+The application (viniyoga) of the sūkta — p. 1
+
+The ṛṣi, deities and metres — p. 2
+
+How the asuras called Paṇis stole the cows of the gods and hid them
+
+How Saramā, the divine bitch, searched for them and reported; the conversation between Saramā and the Paṇis; matters concerning the Paṇis, etc. — p. 15
+
+The ṛks in which the word ⟦ಪಣಿ⟧ is read, etc. — p. 18
+
+Matters concerning the seven ṛṣis — p. 23
+
+Explanation of the words ⟦ನವಗ್ಯ⟧ and ⟦ದಶಗ್ಯ⟧, etc.; explanation of the meaning and rendering of the word ⟦ಅಯಾಸ್ಯ⟧, etc. — p. 37
+
+Matters concerning Nodhā Gotama — p. 59
+
+The sixty-third sūkta, beginning ⟦ತ್ವಂ ಮಹಾನ್⟧ — the application (viniyoga) of the sūkta — p. 61
+
+The ṛṣi, deities and metres — p. 62
+
+The vehicles and so on of the various deities — p. 68
+
+Matters concerning the asura called Śuṣṇa — p. 72
+
+Explanation of the meaning of the word ⟦ಸ್ವರ್ಮಾಳ್ಛೇ⟧, etc. — p. 82
+
+**64 — The sixty-fourth sūkta, beginning ⟦ವೃಷ್ಟೇ ಶರ್ಧಾಯ⟧** — p. 95
+
+The application (viniyoga) of the sūkta, etc. — p. 95
+
+The ṛṣi, deities and metres — p. 96
+
+Discussion of the Marut deities being sons of Rudra — p. 102
+
+The special application (viniyoga) of the ṛk ⟦ಪಿನ್ನಂತ್ಯಪೋ ಮರುತಃ⟧ — p. 116
+
+Explanation of the word ⟦ವಾಜಿ⟧, etc. — p. 117
+
+Explanation of the words ⟦ಪೃಷತೀ⟧ and ⟦ಅಹಿಮನ್ಯವಃ⟧, etc. — p. 125
+
+Explanation of the words ⟦ವಿರಪ್ಪಿನಃ⟧, ⟦ವೃಷಖಾದಯಃ⟧, ⟦ಗಭಸ್ತ್ಯೋ⟧, etc. — p. 132
+
+Explanation of the word ⟦ಹಿರಣ್ಯಯೇಭಿಃ⟧, etc. — p. 136
+
+Discussion of the word ⟦ಹಿಮ⟧ having the meaning 'year' — p. 148
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಪಶ್ವಾ ನ ತಾಯುಂ⟧** — p. 156
+
+The application (viniyoga) and the ṛṣi, deities and metres — p. 156
+
+How Agni entered the waters and remained hidden — p. 159
+
+Explanation of the meaning of the word ⟦ರಣ್ಣಾ⟧ — p. 168
+
+The idea that Soma is the king of plants — p. 177
+
+**66 — The sixty-sixth sūkta, beginning ⟦ರಯಿರ್ನ ಚಿತ್ರಾ⟧** — p. 180
+
+The application (viniyoga) and the ṛṣi, deities and metres — p. 180
+
+Explanation of the meaning of the words ⟦ಆಯುರ್ನ ಪ್ರಾಣಃ⟧ — p. 182
+
+Explanation of the meaning of the word ⟦ಪುತ್ರ⟧, etc. — p. 183
+
+Explanation of the meaning of the word ⟦ದುರೋಕಶೋಚಿಃ⟧, etc. — p. 191
+
+How Agni becomes the husband of the maiden at the time of marriage — p. 196
+
+Derivation of the form of the word ⟦ವಸತಿ⟧, etc. — p. 201
+
+**67 — The sixty-seventh sūkta, beginning ⟦ವನೇಷು ಜಾಯುಃ⟧** — p. 204
+
+The application (viniyoga), the ṛṣi, deities and metres, etc. — p. 204
+
+Explanation of the meaning of the word ⟦ಹವ್ಯವಾಟ್⟧ — p. 206
+
+Explanation of the word ⟦ಚಿತ್ತಿ⟧, etc. — p. 220
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಶ್ರೀಣನ್ನುಪ⟧** — p. 222
+
+The application (viniyoga), the ṛṣi, deities and metres, etc. — p. 222
+
+Explanation of the words ⟦ಭುರಣ್ಯುಃ⟧ and ⟦ಊರ್ಣೋತ್⟧ — p. 224
+
+Explanation of the word ⟦ವಿಶ್ವಾಯು⟧ — p. 230
+
+Explanation of the meaning of the word ⟦ಪುತ್ರ⟧, etc. — p. 238
+
+**69 — The sixty-ninth sūkta, beginning ⟦ಶುಕ್ರಃ ಶುಶುಕ್ವಾನ್⟧** — p. 240
+
+The ṛṣi, deities and metres of the sūkta, the application (viniyoga), etc. — p. 240
+
+Explanation of the words ⟦ಉಸ್ರಃ⟧, ⟦ಚಿಕೇತತ್⟧, etc. — p. 258
+
+**70 — The seventieth sūkta, beginning ⟦ವನೇಮ ಪೂರ್ವೀಃ⟧** — p. 260
+
+The ṛṣi, deities and metres of the sūkta, the application (viniyoga), etc. — p. 260
+
+Explanation of the words ⟦ಪೂರ್ವೀಃ⟧, ⟦ಮನೀಷಾ⟧, etc. — p. 262
+
+Discussion of the meaning of the word ⟦ಕ್ಷಪಾ⟧ — p. 269
+
+Explanation of the meaning of the words beginning with ⟦ಋತಪ್ರವೀತಂ⟧ — p. 273
+
+Discussion of the meaning of the word ⟦ವೇದಸ್⟧ — p. 277
+
+Explanation of the meaning of the word ⟦ಗೃಧ್ನು⟧, etc. — p. 280
+
+**71 — The seventy-first sūkta, beginning ⟦ಉಪ ಪ್ರ ಜಿನ್ವನ್⟧** — p. 282
+
+The application (viniyoga) of the sūkta — p. 282
+
+The ṛṣi, deities and metres — p. 283
+
+Explanation of the words ⟦ಸನೀಳಾಃ⟧, ⟦ಸ್ವಸಾರಃ⟧, ⟦ಜನಯಃ⟧, ⟦ಜಿನ್ವನ್⟧ and others — p. 286
+
+Explanation of the words ⟦ದೃಢಾ⟧, ⟦ವೀಳು⟧, ⟦ಕೇತು⟧, etc. — p. 290
+
+Explanation of the meaning of the word ⟦ಮಾತರಿಶ್ವಾ⟧ and how he saw Agni — p. 300
+
+Explanation of the meaning of the word ⟦ಜೇನ್ಯಃ⟧ — p. 300
+
+Discussion of the meaning of the word ⟦ದ್ವಿಬರ್ಹ⟧, etc. — p. 312
+
+Explanation of the meaning of the words ⟦ಪೃಕ್ಷಃ⟧, ⟦ಜಾಮಿಭಿಃ⟧, ⟦ಯಹ್ವೀಃ⟧, etc. — p. 316
+
+The idea that Mitra and Varuṇa are called by the word ⟦ರಾಜಾನಾ⟧ — p. 326
+
+Explanation of the meaning of the word ⟦ಪಿತ್ರಾಣಿ⟧, etc. — p. 330
+
+**72 — The seventy-second sūkta, beginning ⟦ನಿ ಕಾವ್ಯಾ⟧** — p. 333
+
+The application (viniyoga) of the sūkta and the ṛṣi, deities and metres — p. 333
+
+Differences of opinion between Skandasvāmin and Sāyaṇa — p. 335
+
+Explanation of the meanings of the words ⟦ಅಸ್ಮೇ⟧ and ⟦ವತ್ಸಂ⟧ — p. 340
+
+Explanation of the words ⟦ಕ್ರಮಯುವಃ⟧, ⟦ಪದವ್ಯಃ⟧ and ⟦ಚಾರೂಣಿ⟧, etc. — p. 341
+
+Discussion of the meaning of the word ⟦ಶರದಃ⟧ — p. 346
+
+Discussion of the meaning of the word ⟦ರುದ್ರ⟧, the derivation of its form, etc. — p. 350
+
+Explanation of the meaning of the word ⟦ಅಭಿಜ್ಜು⟧ — p. 355
+
+The twenty-one kinds of sacrifice — p. 359
+
+Discussion of the deficiency and excess of syllables in metres such as ⟦ನಿಚ್ಛದ್ಗಾಯತ್ರಿ⟧ — p. 360
+
+Explanation of the words ⟦ಯಹ್ವೀಃ⟧, ⟦ಋತಜ್ಞಾಃ⟧, etc. — p. 368
+
+The matter of the Aṅgirasa sages — p. 375
+
+The view that the ājya-bhāgas of the sacrifice are the eyes of the sacrifice — p. 379
+
+23. The seventy-third sūkta, beginning ⟦ರಯಿರ್ನ ಯಃ⟧ — the application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 382
+
+Discussion of the meanings of the words ⟦ವೃಜನ⟧ and ⟦ಅಮತಿಃ⟧ — p. 389
+
+Explanation of the words ⟦ಪುರಸ್ಸದಃ⟧, ⟦ವಿಶ್ವಧಾಯಾಃ⟧, etc. — p. 394
+
+Explanation of the meaning of the word ⟦ಶವ⟧ — p. 403
+
+Explanation of the meanings of the words ⟦ದ್ಯುಭಕ್ತಾಃ⟧ and ⟦ಅದ್ರಿಂ⟧, etc. — p. 408
+
+Discussion of the meanings of the words ⟦ಸುಮತಿ⟧ and ⟦ವಿರೂಪೇ⟧ — p. 412
+
+Explanation of the meaning of the word ⟦ಶತಹಿಮಾಃ⟧, etc. — p. 420
+
+24. The seventy-fourth sūkta, beginning ⟦ಉಪಪ್ರಯಂತಃ⟧ — the application (viniyoga) of the sūkta — p. 426
+
+The ṛṣi, deities and metres — p. 427
+
+The matter of Agni being called by the word ⟦ಅಂಗಿರಃ⟧ — p. 442
+
+The matter of addressing Agni by the names ⟦ಸಹಸಃ ಸೂನುಃ⟧ and ⟦ಸಹಸಸ್ಪುತ್ರ⟧ — p. 443
+
+**75 — The seventy-fifth sūkta, beginning ⟦ಜುಷಸ್ವ ಸಪ್ರಥಸ್ತಮಂ⟧** — p. 454
+
+The application (viniyoga) of the sūkta — p. 454
+
+The ṛṣi, deities and metres — p. 455
+
+Explanation of the meanings of words such as ⟦ದೇವಪ್ಸರಸ್ತಮಂ⟧ — p. 456
+
+Derivation of the form of the word ⟦ಜಾಮಿ⟧, etc. — p. 461
+
+**76 — The seventy-sixth sūkta, beginning ⟦ಕಾ ತ ಉಪೇತಿಃ⟧** — p. 467
+
+The application (viniyoga) of the sūkta — p. 467
+
+The ṛṣi, deities and metres — p. 468
+
+Discussion of the origin of Heaven and Earth (Dyāvāpṛthivī) — p. 474
+
+The hotra and the hotra rites — p. 482
+
+The special application of the sūkta beginning ⟦ಯಥಾ ವಿಪ್ರಸ್ಯ⟧ — p. 485
+
+**77 — The seventy-seventh sūkta, beginning ⟦ಕಥಾ ದಾಶೇಮ⟧** — p. 487
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 487
+
+Explanation of the words ⟦ಮರ್ತ್ಯ⟧ and ⟦ಅಮರ್ತ್ಯ⟧ — p. 489
+
+Explanation of the words ⟦ದ್ಯುಮ್ನಂ⟧ and ⟦ಜಾತವೇದಾಃ⟧, etc. — p. 505
+
+**78 — The seventy-eighth sūkta, beginning ⟦ಅಭಿ ತ್ವಾ ಗೋತಮಾ⟧** — p. 507
+
+The application (viniyoga) of the sūkta — p. 507
+
+The ṛṣi, deities and metres of the sūkta — p. 508
+
+The meaning of the word ⟦ಗೋತಮಾಃ⟧ — p. 509
+
+The meaning of the word ⟦ದುವಸ್ಯತಿ⟧ — p. 512
+
+Explanation of the word ⟦ಅಂಗಿರಸ್ವತ್⟧ — p. 514
+
+Explanation of the meaning of the word ⟦ದಸ್ಯು⟧, etc. — p. 517
+
+The matter of the word ⟦ವೃತ್ರಹಂತಮಂ⟧ being used as an epithet of Agni — p. 518
+
+**79 — The seventy-ninth sūkta, beginning ⟦ಹಿರಣ್ಯಕೇಶಃ⟧** — p. 521
+
+The application (viniyoga) of the sūkta — p. 521
+
+The ṛṣi, deities and metres — p. 522
+
+The etymology and meaning of the word ⟦ರಜಸಃ⟧ — p. 525
+
+Explanation of the meaning of the word ⟦ವೃಷಭ⟧, etc. — p. 530
+
+The special application of the ṛk beginning ⟦ಅಗ್ನೇ ವಾಜಸ್ಯ⟧ — p. 537
+
+The seven case-meanings of the word ⟦ಅಸ್ಮೇ⟧ — p. 538
+
+Explanation of the meaning of the word ⟦ಪೂರ್ವಣೀಕ⟧ — p. 542
+
+The special application of the ṛk beginning ⟦ಅವಾನೋ ಅಗ್ನೇ⟧ — p. 548
+
+Explanation of the meaning of the word ⟦ಸತ್ರಾಸಾಹಂ⟧, etc. — p. 550
+
+The special application of the ṛk beginning ⟦ಆ ನೋ ಅಗ್ನೇ⟧ — p. 553
+
+Explanation of words such as ⟦ಸಹಸ್ರಾಕ್ಷಃ⟧ and ⟦ವಿಚರ್ಷನ್ತಿ⟧ — p. 561
+
+**80 — The eightieth sūkta, beginning ⟦ಇತ್ಥಾ ಹಿ ಸೋಮೇ⟧** — p. 563
+
+The application (viniyoga) of the sūkta — p. 563
+
+The ṛṣi, deities and metres — p. 564
+
+Explanation of the word ⟦ಸ್ವರಾಜ್ಯ⟧ — p. 566
+
+The matter of the Śyena bird bringing Soma from heaven to earth — p. 569
+
+Explanation of the meaning of the word ⟦ಜೀವಧನ್ಯಾಃ⟧ — p. 577
+
+The meanings of words such as ⟦ಹೀಳಿತಃ⟧ and ⟦ದೋಧತಃ⟧ — p. 579
+
+Derivation of the word ⟦ವೃತ್ರ⟧, etc. — p. 580
+
+Explanation of the words ⟦ಮಾಯಿನಂ⟧ and ⟦ಮಾಯಾಭಿಃ⟧ — p. 586
+
+The matter of the ninety rivers — p. 590
+
+Explanation of the meanings of the words ⟦ಬದ್ಧದೇ⟧ and ⟦ಅಹಿಂ⟧, etc. — p. 605
+
+The matter that knowledge concerning Indra is, for the most part, not understood by human beings — p. 611
+
+The account of the sage Vadhīci — p. 615
+
+Discussion concerning those named Atharnā and Manu — p. 617
+
+---
 
 ## ॥ पञ्चमोऽध्यायः ॥ — THE FIFTH ADHYĀYA OF THE FIRST AṢṬAKA
 

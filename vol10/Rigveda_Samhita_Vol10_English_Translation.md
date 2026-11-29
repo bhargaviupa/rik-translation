@@ -1,14 +1,5 @@
 # Rigveda Samhita, Volume 10 — English Translation
 
-**Source:** `Rig_Vol10.pdf` (728 PDF pages; Kannada commentary of 1950 — Sāyaṇa's Sanskrit bhāṣya with the Kannada explanation of H. P. Venkata Rao; "Bhāga 10", ಭಾಗ ೧೦).
-**Covers:** Maṇḍala 1, **Sūktas 122–136**, beginning with the First Adhyāya of the Second Aṣṭaka ("ಎರಡನೆಯ ಅಷ್ಟಕದಲ್ಲಿ ಮೊದಲನೆಯ ಅಧ್ಯಾಯವು"), per the Pīṭhike ("ಪ್ರಥಮಮಂಡಲದ ೧೨೨-೧೩೬ ಸೂಕ್ತಗಳಿವೆ"); the first sūkta is 122 (*pra vaḥ pāntam*), on printed p. 2 (PDF 23). The end of the volume (last sūkta, adhyāya boundaries) is to be confirmed from the contents table.
-**Page offset:** title page = PDF 22 (= printed p. 1); first text page PDF 23 = printed p. 2; so **printed page = PDF − 21** (to be re-checked).
-**Reference aids:** the reader's Google-Docs OCR of printed pp. 4–60 (numerals only; words are not used) and the digit-glyph prototype `publish/tools/numeral_pass/glyphs.py`.
-**Conventions:** carried over unchanged from Volumes 1–9 (see `CLAUDE.md`).
-**Status:** set up only — no sūkta translated yet.
-
----
-
 ## Pīṭhike (Preface) — Kannada, printed pp. i–ix
 
 *(PDF 7–15; printed page = PDF − 6 here, since the Pīṭhike has its own roman numbering. Small-type Sanskrit and numerals in this preface are very small; doubtful letters and numbers are marked `[?]`. The reader's Google-Docs OCR was used only as a cross-check on numerals, never for words.)*
@@ -226,6 +217,14 @@ Also in the Marutvatīya-śastra mantras that begin with the ṛk *sa pūrvyo ma
 To publish in simple Kannada, with criticism and translation, the Ṛgsaṃhitā — extremely ancient, extremely deep, extremely extensive, the basis of all śāstras, the root of everything — is not an easy task. But with the great aim that all people, great and small, such as scholars, shall have an increase of knowledge and be worthy of God's grace, the Karnāṭaka throne-holder, protector of Vedic learning, self-taught scholar, lover of his subjects and devoted to God, Śrī Jayacāmarājendra Oḍeyar Bahādur, G.C.B., G.C.S.I., the great Prabhu, graciously encourages the publication of this very costly work under his own patronage; this must be called the good fortune of the people of Karnāṭaka. I pray that God, the Lord of all — the Veda-puruṣa — may bestow on such a generous-minded Lord, on his family, and on the princess (named Gāyatrī, the mantra regarded as most important among the Vedic mantras) and on all the people, all the fruits that are the result of long life, health and prosperity, and all riches, and spiritual and supreme knowledge as well.
 
 Mysore, Vikṛti year, Āṣāḍha, *ba.* tenth, Sunday, **9-7-1950** — **H. P. Venkata Rao, Āsthāna Mahāvidvān**, translator. (as printed)
+
+
+**Source:** `Rig_Vol10.pdf` (728 PDF pages; Kannada commentary of 1950 — Sāyaṇa's Sanskrit bhāṣya with the Kannada explanation of H. P. Venkata Rao; "Bhāga 10", ಭಾಗ ೧೦).
+**Covers:** Maṇḍala 1, **Sūktas 122–136**, beginning with the First Adhyāya of the Second Aṣṭaka ("ಎರಡನೆಯ ಅಷ್ಟಕದಲ್ಲಿ ಮೊದಲನೆಯ ಅಧ್ಯಾಯವು"), per the Pīṭhike ("ಪ್ರಥಮಮಂಡಲದ ೧೨೨-೧೩೬ ಸೂಕ್ತಗಳಿವೆ"); the first sūkta is 122 (*pra vaḥ pāntam*), on printed p. 2 (PDF 23). The end of the volume (last sūkta, adhyāya boundaries) is to be confirmed from the contents table.
+**Page offset:** title page = PDF 22 (= printed p. 1); first text page PDF 23 = printed p. 2; so **printed page = PDF − 21** (to be re-checked).
+**Reference aids:** the reader's Google-Docs OCR of printed pp. 4–60 (numerals only; words are not used) and the digit-glyph prototype `publish/tools/numeral_pass/glyphs.py`.
+**Conventions:** carried over unchanged from Volumes 1–9 (see `CLAUDE.md`).
+**Status:** set up only — no sūkta translated yet.
 
 ## Table of Contents
 

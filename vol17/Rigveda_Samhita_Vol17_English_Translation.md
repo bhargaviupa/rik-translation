@@ -8,6 +8,16 @@ The deity celebrated in the Gāyatrī mantra is Savitṛ, and Savitṛ is the Su
 
 Although the Ṛgveda has many mantras addressed to the Sun deity (Savitṛ, Sūrya, Āditya and so on), why does this Gāyatrī mantra, addressed to Savitṛ, have such pre-eminence? Among metres, the Gāyatrī metre is the most excellent. By Gāyatrī metre is meant, as stated in the Śruti sentences अष्टाक्षरा गायत्रि (*aṣṭākṣarā gāyatri*) and त्रिपदा गायत्रि (*tripadā gāyatri*), a Ṛk with three pādas of eight syllables each. This Ṛk has two pādas of eight syllables each in the first half and one pāda in the second half, twenty-four syllables in all. As stated in the Śruti sentences अग्निर्वै देवानामवमो विष्णुः परमस्तदंतरेण सर्वा अन्या देवताः (*agnirvai devānāmavamo viṣṇuḥ paramastadaṃtareṇa sarvā anyā devatāḥ*) (Ai. Brā. 1-1) and अग्निरग्रे प्रथमो देवतानां । संयातानामुत्तमो विष्णुरासीत् (*agniragre prathamo devatānāṃ | saṃyātānāmuttamo viṣṇurāsīt*) (Tai. Brā. 2-4-3-3), in the list of deities Agni has the first place and Viṣṇu the last. In the same way, गायत्रिं छंदसां माता (*gāyatriṃ chaṃdasāṃ mātā*) (Tai. U. 4-34): the Gāyatrī metre too has the foremost place among metres. When sacrifice is performed in the three classes, Brāhmaṇa, Kṣatriya and Vaiśya: गायत्रिभिब्राह्मणस्यादध्यात्। गायत्रछंदा वै ब्राह्मणः । स्वस्य छंदसः प्रत्ययनस्त्वाय । त्रिष्टुघ्री राजन्यस्य । त्रिष्टुप्छंदा वै (*gāyatribhibrāhmaṇasyādadhyāt| gāyatrachaṃdā vai brāhmaṇaḥ | svasya chaṃdasaḥ pratyayanastvāya | triṣṭughrī rājanyasya | triṣṭupchaṃdā vai*)
 
+### Printed p. ii
+
+राजन्यः । स्वस्य छंदसः प्रत्ययनस्त्वायु । जगतीभिर्वैश्यस्य। जगतीछंदा वै वैश्यः। स्वस्य छंदसः प्रत्ययनस्त्वायु । (*rājanyaḥ | svasya chaṃdasaḥ pratyayanastvāyu | jagatībhirvaiśyasya| jagatīchaṃdā vai vaiśyaḥ| svasya chaṃdasaḥ pratyayanastvāyu |*) (Tai. Brā. 1-1-9-6, 7) It is said that a Brāhmaṇa should perform the sacrificial rites with the Ṛks (mantras) of the Gāyatrī metre, a king with the mantras of the Triṣṭup metre, and a Vaiśya with the mantras of the Jagatī metre. Besides this, as stated in the Śruti sentence अष्टाक्षरा गायत्री। गायत्री ब्रह्मवर्चसं । गायत्रियैव ब्रह्मवर्चसमुवरुंधे (*aṣṭākṣarā gāyatrī| gāyatrī brahmavarcasaṃ | gāyatriyaiva brahmavarcasamuvaruṃdhe*) (Tai. Brā. 2-7-3-2) **NOTE**, it is said that the Gāyatrī metre itself produces brahmavarcas, or knowledge of Brahman. For these reasons, the first place among all kinds of metres has fallen to the Gāyatrī. For this very reason, when the teaching of Brahman is given to a young student (vaṭu), they instruct him with the Gāyatrī itself, the mantra of the Gāyatrī metre.
+
+What is the reason for such excellence in the Gāyatrī? What extraordinary matter is there in it? It is necessary to examine this closely. According to the lexicon statement विज्ञानं शिल्पशास्त्रयोः (*vijñānaṃ śilpaśāstrayoḥ*), the sciences concerned with worldly affairs, and the knowledge born of them, are called vijñāna. Knowledge concerned with the reality of Brahman is what is called jñāna. In the Śruti sentence सत्यं ज्ञानमनंतं ब्रह्म (*satyaṃ jñānamanaṃtaṃ brahma*) (Tai. U. 2-1) there is a subtle description of the reality of Brahman. In it, jñāna itself is said to be Brahman. Jñāna does not mean knowledge of the external world; it is the knowledge that explains the true nature of the Supreme Reality. Such knowledge is indicated in the great Gāyatrī mantra. For that very reason, that is, because the great Gāyatrī mantra teaches the knowledge of Brahman, which is supreme among all subjects, it has supreme excellence.
+
+Now let us closely examine the subject set forth in the Gāyatrī. Even if we take up only the gross meaning made clear by the words of this mantra: "Let us meditate on the excellent radiance of that shining god Savitṛ (the Sun), who (dwelling within us as the inner Self) impels our intellect and the actions we perform." It cannot be that the meaning of this fails to reveal a matter containing the most excellent **NOTE** and most secret mystery of truth. Meditating on the divine radiance, or the glory, of the Supreme Person is not only full of importance among all the actions of man but is also his foremost duty. Therefore a man who desires progress in welfare, both in this world and the next, must meditate on the Supreme Person in the proper manner. It can be said without doubt that the mantra capable of such meditation is the Gāyatrī itself.
+
+Very well, let us accept that worship in the form of meditation on the Supreme Person is indeed man's foremost duty. But why should one meditate on the deity Savitṛ, who is the subject of the Gāyatrī mantra? Is this Savitṛ not one among many deities? Why should one meditate on this Savitṛ alone, leaving aside all the other deities? Would meditating on him be the same as meditating on the Supreme Person? To all these questions the answer can be given in a single sentence. It is thus: this god Savitṛ himself
+
 ### Printed p. iii
 
 … Brahman. Although he is spoken of by many names such as Savitṛ, Sūrya and Āditya, there is no doubt whatever that he is Brahman. On this matter there are as many Śruti testimonies as one could wish:
@@ -70,30 +80,6 @@ dated 6-11-1952.
 Translator,
 H. P. Venkata Rao,
 Court Mahāvidvān
-
-### Printed p. 1
-Om. Śrī 1. Homage to the great Lord of the Gaṇas.
-
-Four Sanskrit verses stand at the head of the volume: वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) यस्य निश्वसितं वेदा यो वेदेभ्योखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyokhilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) तृतीयाष्टकमध्यस्थः द्वितीयोध्याय आदरात् । व्याख्यातः सायकार्येण तृतीयो व्याकरिस्यते ॥ (*tṛtīyāṣṭakamadhyasthaḥ dvitīyodhyāya ādarāt | vyākhyātaḥ sāyakāryeṇa tṛtīyo vyākarisyate ‖*) वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*)
-
-Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 17.
-
-Chapters 3, 4, 5 of the Third Aṣṭaka. (Sūktas 40–62 of the Third Maṇḍala and Sūktas 1–18 of the Fourth Maṇḍala.)
-
-Third chapter of the Third Aṣṭaka.
-
-All the sūktas of this chapter belong to the Third Maṇḍala. Since a detailed account of Viśvāmitra, the seer of the Third Maṇḍala, was written at the beginning of the previous, that is the sixteenth, part, it is unnecessary to explain it again here; nevertheless we shall say a word or two briefly.
-
-This Viśvāmitra is one of the famous Seven Seers. In the Ṛgveda the Ṛks seen by this seer number 501 in all. About the seer Viśvāmitra, Yāska has told an ancient story in his Nirukta—
-
-### Printed p. 2
-विश्वामित्र ऋषिः सुदासः वैजवनस्य पुरोहितो बभूव । विश्वामित्रः सर्वमित्रः । सर्वं संस्कृतं । सुदाः कल्याणदानः । पैजवनः पिजवनस्य पुत्रः । पिजवनः पुनः स्पर्धनीयजवो वामिश्रीभावगतिर्वा । स वित्तं गृहीत्वा विपाट्टुतुद्रोभिः संभेदमाययौ । अनुययुरितरे । स विश्वामित्रो नदीस्तुष्टाव । गाधा भवत इति । अपि द्विवदपि बहुवत् तद्यद्विदुपरिष्कात्तद्व्याख्यास्यामः ॥ (*viśvāmitra ṛṣiḥ sudāsaḥ vaijavanasya purohito babhūva | viśvāmitraḥ sarvamitraḥ | sarvaṃ saṃskṛtaṃ | sudāḥ kalyāṇadānaḥ | paijavanaḥ pijavanasya putraḥ | pijavanaḥ punaḥ spardhanīyajavo vāmiśrībhāvagatirvā | sa vittaṃ gṛhītvā vipāṭṭutudrobhiḥ saṃbhedamāyayau | anuyayuritare | sa viśvāmitro nadīstuṣṭāva | gādhā bhavata iti | api dvivadapi bahuvat tadyadvidupariṣkāttadvyākhyāsyāmaḥ ‖*) (Ni. 7-24)
-
-Viśvāmitra means that this seer is a friend to all, or that all are his friends; this is the literal sense of the word Viśvāmitra. This seer was the family priest of the king named Sudās, son of Pijavana. Once, taking the wealth given by that king, he set out to go to his hermitage and came to the confluence of the rivers Vipāṭ and Śutudri (the present Beas and Sutlej in the Punjab). Some thieves, wishing to seize the wealth he carried, were following him. Learning this, Viśvāmitra tried by some means to cross these rivers lying across his way, but they were very deep with the water of the flood and he could not. Then the seer praised these rivers, asking them to lessen their water and make it easy for him to pass; this is said in Ṛ. Saṃ. sūkta 3-33 and in Ṛ. Saṃ. 3-53-9 to 11. In Ṛ. Saṃ. 3-33-5 this seer Viśvāmitra declares himself the son of Kuśika.
-
-The Rāmāyaṇa, the Bhārata and other Purāṇas say that there was enmity and jealousy between Viśvāmitra and the seer Vasiṣṭha. Support for this is found in some places in the Ṛgveda too; it will be set out on those occasions. In the story of Śunaśśepha the part of the seer Viśvāmitra is very important. This story, told at length in the Aitareya Brāhmaṇa, we have explained fully in the third part of the Ṛ. Saṃ. Besides, descriptions concerning Viśvāmitra occur in Vedic works such as the Aitareya Āraṇyaka, Aitareya Brāhmaṇa, Taittirīya Saṃhitā, Kāṭhaka Saṃhitā, Maitrāyaṇīya Saṃhitā, Kauṣītaki Brāhmaṇa, Pañcaviṃśa Brāhmaṇa and Jaiminīya Upaniṣad Brāhmaṇa.
-
-### Printed p. 3
 
 ## Table of Contents
 
@@ -696,6 +682,30 @@ How the seer Vāmadeva, in extreme poverty, for lack of food cooked dog’s fles
 ### Here ends the table of contents.
 
 ---
+
+### Printed p. 1
+Om. Śrī 1. Homage to the great Lord of the Gaṇas.
+
+Four Sanskrit verses stand at the head of the volume: वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) यस्य निश्वसितं वेदा यो वेदेभ्योखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyokhilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) तृतीयाष्टकमध्यस्थः द्वितीयोध्याय आदरात् । व्याख्यातः सायकार्येण तृतीयो व्याकरिस्यते ॥ (*tṛtīyāṣṭakamadhyasthaḥ dvitīyodhyāya ādarāt | vyākhyātaḥ sāyakāryeṇa tṛtīyo vyākarisyate ‖*) वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*)
+
+Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 17.
+
+Chapters 3, 4, 5 of the Third Aṣṭaka. (Sūktas 40–62 of the Third Maṇḍala and Sūktas 1–18 of the Fourth Maṇḍala.)
+
+Third chapter of the Third Aṣṭaka.
+
+All the sūktas of this chapter belong to the Third Maṇḍala. Since a detailed account of Viśvāmitra, the seer of the Third Maṇḍala, was written at the beginning of the previous, that is the sixteenth, part, it is unnecessary to explain it again here; nevertheless we shall say a word or two briefly.
+
+This Viśvāmitra is one of the famous Seven Seers. In the Ṛgveda the Ṛks seen by this seer number 501 in all. About the seer Viśvāmitra, Yāska has told an ancient story in his Nirukta—
+
+### Printed p. 2
+विश्वामित्र ऋषिः सुदासः वैजवनस्य पुरोहितो बभूव । विश्वामित्रः सर्वमित्रः । सर्वं संस्कृतं । सुदाः कल्याणदानः । पैजवनः पिजवनस्य पुत्रः । पिजवनः पुनः स्पर्धनीयजवो वामिश्रीभावगतिर्वा । स वित्तं गृहीत्वा विपाट्टुतुद्रोभिः संभेदमाययौ । अनुययुरितरे । स विश्वामित्रो नदीस्तुष्टाव । गाधा भवत इति । अपि द्विवदपि बहुवत् तद्यद्विदुपरिष्कात्तद्व्याख्यास्यामः ॥ (*viśvāmitra ṛṣiḥ sudāsaḥ vaijavanasya purohito babhūva | viśvāmitraḥ sarvamitraḥ | sarvaṃ saṃskṛtaṃ | sudāḥ kalyāṇadānaḥ | paijavanaḥ pijavanasya putraḥ | pijavanaḥ punaḥ spardhanīyajavo vāmiśrībhāvagatirvā | sa vittaṃ gṛhītvā vipāṭṭutudrobhiḥ saṃbhedamāyayau | anuyayuritare | sa viśvāmitro nadīstuṣṭāva | gādhā bhavata iti | api dvivadapi bahuvat tadyadvidupariṣkāttadvyākhyāsyāmaḥ ‖*) (Ni. 7-24)
+
+Viśvāmitra means that this seer is a friend to all, or that all are his friends; this is the literal sense of the word Viśvāmitra. This seer was the family priest of the king named Sudās, son of Pijavana. Once, taking the wealth given by that king, he set out to go to his hermitage and came to the confluence of the rivers Vipāṭ and Śutudri (the present Beas and Sutlej in the Punjab). Some thieves, wishing to seize the wealth he carried, were following him. Learning this, Viśvāmitra tried by some means to cross these rivers lying across his way, but they were very deep with the water of the flood and he could not. Then the seer praised these rivers, asking them to lessen their water and make it easy for him to pass; this is said in Ṛ. Saṃ. sūkta 3-33 and in Ṛ. Saṃ. 3-53-9 to 11. In Ṛ. Saṃ. 3-33-5 this seer Viśvāmitra declares himself the son of Kuśika.
+
+The Rāmāyaṇa, the Bhārata and other Purāṇas say that there was enmity and jealousy between Viśvāmitra and the seer Vasiṣṭha. Support for this is found in some places in the Ṛgveda too; it will be set out on those occasions. In the story of Śunaśśepha the part of the seer Viśvāmitra is very important. This story, told at length in the Aitareya Brāhmaṇa, we have explained fully in the third part of the Ṛ. Saṃ. Besides, descriptions concerning Viśvāmitra occur in Vedic works such as the Aitareya Āraṇyaka, Aitareya Brāhmaṇa, Taittirīya Saṃhitā, Kāṭhaka Saṃhitā, Maitrāyaṇīya Saṃhitā, Kauṣītaki Brāhmaṇa, Pañcaviṃśa Brāhmaṇa and Jaiminīya Upaniṣad Brāhmaṇa.
+
+### Printed p. 3
 
 ## Sūkta 40 (Maṇḍala 3)
 

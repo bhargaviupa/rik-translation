@@ -10,3 +10,11 @@
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (79 entries, 14 sūktas, pp. 1–573); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 - 2026-11-28 note (user): line 117 of vol4/html/rig_4_1.md, 'ಪಿ ೯ ಠ ಕೆ.', is the garbled title of the Pīṭhike (ಪೀಠಿಕೆ). The inserted text (source lines 118-236) starts right after it and ends at the signature (line 235), so nothing is missing; the source is not changed.
+- 2026-11-28 note (user): line 117 of vol4/html/rig_4_1.md, 'ಪಿ ೯ ಠ ಕೆ.', is the garbled title of the Pīṭhike (ಪೀಠಿಕೆ). The inserted text (source lines 118-236) starts right after it and ends at the signature (line 235), so nothing is missing; the source is not changed.
+- 2026-11-28 (user: the preface must stand at the very top of the English file, as in the Kannada file): the English Preface section moved, unchanged, to directly under the title line (no line added, lost or changed; checked by script). It had been below the source/page-numbering notes (Vols 1–10) or the status note (Vol 14). Vols 7 and 8: the translator's note said 'placed here between the contents…'; reworded to say it is at the head of the file and where it stands in the book.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (79 entries, 14 sūktas, pp. 1–573); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (79 entries, 14 sūktas, pp. 1–573); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (79 entries, 14 sūktas, pp. 1–573); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).

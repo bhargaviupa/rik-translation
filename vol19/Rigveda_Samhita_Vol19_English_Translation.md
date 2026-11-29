@@ -18,6 +18,362 @@ Translator:
 H. P. Venkata Rao,
 Court Mahāvidvān
 
+## Table of Contents
+
+### First Adhyāya in the Fourth Aṣṭaka
+
+### The sūktas of the Fifth Maṇḍala
+
+### (*)2
+
+**9 — The ninth sūkta, beginning ⟦ತ್ವಾಮಗ್ನೇ ಹವಿಷ್ಮಂತಃ⟧** — p. 1
+
+Introduction to the sūkta: praise of Agni — p. 1
+
+Agni as the carrier of oblations — p. 2
+
+The dialogue between Agni and the gods — p. 2
+
+The account of Agni hiding in the water (as found in the Taittirīya Saṃhitā) — p. 4
+
+The relationship between Agni and Aṅgiras — p. 5
+
+Agni's power of spreading — p. 7
+
+Agni as the support of all and his all-powerfulness — p. 8
+
+The ṛṣi, deities and metres of the sūkta, and its ritual application (viniyoga) — p. 9
+
+Explanation of the word ⟦ಜಾತವೇದ⟧, etc. — p. 12
+
+**10 — The tenth sūkta, beginning ⟦ಅಗ್ನ ಓಜಿಷ್ಠಂ⟧** — p. 20
+
+The ṛṣi, deities and metres of the sūkta, its ritual application, etc. — p. 21
+
+**11 — The eleventh sūkta, beginning ⟦ಜನಸ್ಯ ಗೋಪಾ ಅಜನಿಷ್ಟ⟧** — p. 31
+
+The matter of producing Agni in the araṇis (fire-sticks) — p. 37
+
+**12 — The twelfth sūkta, beginning ⟦ಪ್ರಾಗ್ನಯೇ ಬೃಹತೇ⟧** — p. 41
+
+**13 — The thirteenth sūkta, beginning ⟦ಅರ್ಚಂತಸ್ತ್ವಾ⟧** — p. 52
+
+**14 — The fourteenth sūkta, beginning ⟦ಅಗ್ನಿಂ ಸ್ತೋಮೇನ ಬೋಧಯ⟧** — p. 60
+
+**15 — The fifteenth sūkta, beginning ⟦ಪ್ರ ವೇಧಸೇ ಕವಯೇ⟧** — p. 67
+
+**16 — The sixteenth sūkta, beginning ⟦ಬೃಹದ್ವಯೋ ಹಿ ಭಾನವೇ⟧** — p. 74
+
+**17 — The seventeenth sūkta, beginning ⟦ಆ ಯಜ್ಞೈರ್ದೇವ⟧** — p. 81
+
+**18 — The eighteenth sūkta, beginning ⟦ಪ್ರಾತರಗ್ನಿಃ ಪುರುಪ್ರಿಯಃ⟧** — p. 87
+
+**19 — The nineteenth sūkta, beginning ⟦ಅಭ್ಯವಸ್ಥಾಃ⟧** — p. 94
+
+**20 — The twentieth sūkta, beginning ⟦ಯಮಗ್ನೇ ವಾಜಸಾತನು⟧** — p. 100
+
+**21 — The twenty-first sūkta, beginning ⟦ಮನುಷ್ವತ್ವಾ ನಿ ಧೀಮಹಿ⟧** — p. 105
+
+**22 — The twenty-second sūkta, beginning ⟦ಪ್ರ ವಿಶ್ವಸಾಮನ್⟧** — p. 110
+
+**23 — The twenty-third sūkta, beginning ⟦ಅಗ್ನೇ ಸಹಂತಮಾ ಭರ⟧** — p. 115
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಅಗ್ನೇ ತ್ವಂ ನಃ⟧** — p. 120
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಅಚ್ಛಾ ವೋ ಅಗ್ನಿಂ⟧** — p. 123
+
+**26 — The twenty-sixth sūkta, beginning ⟦ಅಗ್ನೇ ಪಾವಕ ರೋಚಿಷಾ⟧** — p. 134
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಅನಸ್ವಂತಾ ಸತ್ಪತಿಃ⟧** — p. 142
+
+**28 — The twenty-eighth sūkta, beginning ⟦ಸಮಿದ್ದೋ ಅಗ್ನಿರ್ದಿವಿ⟧** — p. 150
+
+Special ritual application (viniyoga) of the ṛk beginning ⟦ಅಗ್ನೇ ಶರ್ಧ⟧ — p. 154
+
+**29 — The twenty-ninth sūkta, beginning ⟦ತ್ರರ್ಯಮಾ⟧** — p. 158
+
+**30 — The thirtieth sūkta, beginning ⟦ಕ್ವಂ ಸ್ಯ ವೀರಃ⟧** — p. 178
+
+Explanation of the meaning of the word ⟦ಸುಖರಥಂ⟧, etc. — p. 180
+
+The vehicles of various deities — p. 180
+
+Explanation of the meaning of the word ⟦ದಾಸಪತ್ನಿಃ⟧ — p. 186
+
+The use of the particles ⟦ಕಂ⟧, ⟦ಈಂ⟧, ⟦ಇತ್⟧ and ⟦ಉ⟧, etc. — p. 189
+
+The various meanings of the word ⟦ಅರ್ಕ⟧ — p. 190
+
+Indra's slaying of the asura Namuci, as stated in the Ṛgveda and the Yajurveda — p. 193
+
+Explanation of the words ⟦ದಾಸ⟧ and ⟦ದಸ್ಯು⟧; the question of who the Dasyu people were — p. 199
+
+The story of the asura Śuṣṇa (⟦ಶುಷ್ಣ⟧) — p. 201
+
+The matter of Śambara — p. 201
+
+The matter of Pipru — p. 201
+
+**32 — The thirty-second sūkta, beginning ⟦ಅದರ್ದರುತ್ಸಮಸೃಜಃ⟧** — p. 226
+
+The question of who the Pañcajanas (five peoples) are — p. 240
+
+### Second Adhyāya
+
+**33 — The thirty-third sūkta, beginning ⟦ಮಹಿ ಮಹೇ ತವಸೇ⟧** — p. 245
+
+Introduction to the sūkta: on the Viśvedevas — p. 245
+
+The deities who are to be praised occasionally (naimittika) in the Vaiśvadeva sūktas — p. 247
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಅಜಾತಶತ್ರುಮಜರಾ⟧** — p. 262
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಯಸ್ತೇ ಸಾಧಿಷ್ಠಃ⟧** — p. 275
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಸ ಆ ಗಮದಿಂದ್ರಃ⟧** — p. 283
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಸಂ ಭಾನುನಾ ಯತತೇ⟧** — p. 291
+
+Explanation of words such as ⟦ಧೃತಪೃಷ್ಠಃ⟧ and ⟦ಸ್ವಂಚಾಃ⟧ — p. 293
+
+The āśira substances (materials mixed with soma) — p. 298
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಉರೋಷ್ಟ ಇಂದ್ರ⟧** — p. 301
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಯದಿಂದ್ರ ಚಿತ್ರ⟧** — p. 307
+
+Yāska's etymology of the word ⟦ಮೇಹನಾ⟧, etc. — p. 309
+
+Yāska's etymology of the words ⟦ದಾವನೇ⟧ and ⟦ಅಕೂಪಾರಸ್ಯ⟧ — p. 311
+
+Yāska's explanation of the component parts of the word ⟦ಕಚ್ಛಪ⟧ — p. 312
+
+**40 — The fortieth sūkta, beginning ⟦ಆ ಯಾಹ್ಯದ್ರಿಭಿಃ⟧** — p. 316
+
+Why Indra gets the name ⟦ಋಜೀಷೀ⟧; explanation of the word ⟦ಋಷೀಷ⟧; the account of the falcon bringing soma from heaven, etc. — p. 322
+
+The matter of the asura Svarbhānu (Rāhu) — p. 326
+
+**41 — The forty-first sūkta, beginning ⟦ಕೋ ನು ವಾಂ ಮಿತ್ರಾವರುಣ್⟧** — p. 336
+
+Introduction to the sūkta: introducing the Viśvedevas; discussion of who the Viśvedevas are, etc. — p. 336
+
+On this subject, the dialogue between the ṛṣi Vidagdha Śākalya and the ṛṣi Yājñavalkya, etc. — p. 346
+
+Kaṇva, the hotṛ; Trita — p. 358
+
+On the deity named Ahirbudhnya — p. 385
+
+On Nirṛti — p. 393
+
+**42 — The forty-second sūkta, beginning ⟦ಪ್ರ ಶಂತಮಾ ವರುಣಂ⟧** — p. 400
+
+Explanation of the meaning of the word ⟦ಪೃಷದ್ಯೋನಿ⟧, etc. — p. 402
+
+Explanation of the meaning of the word ⟦ಪಂಚಹೋತಾ⟧, etc. — p. 404
+
+**43 — The forty-third sūkta, beginning ⟦ಆ ಧೇನವಃ ಪಯಸಾ⟧** — p. 429
+
+On the deity named Rākā, etc. — p. 431
+
+**44 — The forty-fourth sūkta, beginning ⟦ತಂ ಪ್ರತ್ಯಥಾ ಪೂರ್ವಥಾ⟧** — p. 455
+
+Yāska's etymological explanation (nirvacana) of this ṛk — p. 458
+
+Examination of the sentence ⟦ಯಾದೃಗೇವ ದದೃಶೇ ತಾದೃಗುಚ್ಯತೇ⟧, etc. — p. 467
+
+The various meanings of the word ⟦ಛಾಯಾ⟧, explanation, etc. — p. 469
+
+**45 — The forty-fifth sūkta, beginning ⟦ವಿದಾ ದಿವೋ ವಿಷ್ಣನ್⟧** — p. 490
+
+Explanation of the meaning of the words ⟦ನವಗ್ವ⟧ and ⟦ದಶಗ್ವ⟧, etc. — p. 501
+
+On Saramā, the divine bitch — p. 502
+
+The conversation between Saramā, the divine bitch, and the asuras called Paṇis, concerning the cows they had stolen — p. 503
+
+**46 — The forty-sixth sūkta, beginning ⟦ಹಯೋ ನ ವಿದ್ವಾನ್⟧** — p. 511
+
+Yāska's etymological explanation (nirvacana) of the ṛk ⟦ದೇವಾನಾಂ ಪತ್ನಿಃ⟧ — p. 522
+
+Yāska's etymological explanation (nirvacana) of the ṛk ⟦ಉತ ಗ್ನಾ ವ್ಯಂತು⟧ — p. 523
+
+### The second adhyāya in the fourth aṣṭaka is concluded.
+
+### The third adhyāya
+
+**47 — The forty-seventh sūkta, beginning ⟦ಪ್ರಯುಂಜತೀ ದಿವ ಏತಿ⟧** — p. 525
+
+Introduction to the sūkta — p. 525
+
+Discussion of matters such as the mother–daughter relationship between the deity Uṣas and Pṛthivī, etc. — p. 528
+
+**48 — The forty-eighth sūkta, beginning ⟦ಕದು ಪ್ರಿಯಾಯ ಧಾಮ್ನೇ⟧** — p. 536
+
+**49 — The forty-ninth sūkta, beginning ⟦ದೇವಂ ವೋ ಅದ್ಯ⟧** — p. 544
+
+On the deity named Bhaga — p. 546
+
+**50 — The fiftieth sūkta, beginning ⟦ವಿಶ್ವೋ ದೇವಸ್ಯ ನೇತುಃ⟧** — p. 554
+
+**51 — The fifty-first sūkta, beginning ⟦ಅಗ್ನೇ ಸುತಸ್ಯ ಪೀತಯೇ⟧** — p. 562
+
+Explanation of the meaning of the words ⟦ಋತಧೀತಯಃ ಸತ್ಯಧರ್ಮಾಣಃ⟧ — p. 564
+
+Explanation of the meaning of the word ⟦ಚಮೂಃ⟧ — p. 567
+
+The ancient story told in the Aitareya Brāhmaṇa about how Vāyu obtained the first place when the gods drank soma — p. 568
+
+The eight Vasus — p. 577
+
+The Ādityas: how many they are, etc. — p. 578
+
+Explanation of the meaning of the word ⟦ಆದಿತ್ಯ⟧, its etymology (nirvacana), etc. — p. 583
+
+**52 — The fifty-second sūkta, beginning ⟦ಪ್ರ ಶ್ಯಾವಾಶ್ವ⟧** — p. 591
+
+Introduction to the sūkta; introduction to the ṛṣi Śyāvāśva — p. 591
+
+Introduction to the Marut deities — p. 594
+
+The question of Rudra being the father of the Marut deities — p. 595
+
+The association between Indra and the Maruts — p. 596
+
+Detailed description of the Marut deities — p. 597
+
+Etymology (nirvacana) of the word ⟦ಮರುತಃ⟧ — p. 598
+
+The distinctive features of the Marut deities, description of their qualities, etc. — p. 599
+
+The various meanings of the particle (nipāta) ⟦ಅ⟧ — p. 607
+
+Explanation of the meaning of the word ⟦ಅಸಾಮಿಶವಸಃ⟧ — p. 612
+
+Explanation of the meaning of the word ⟦ಪೃಶ್ಮಿಮಾತರಃ⟧; how this name came to the Marut deities, etc. — p. 626
+
+**53 — The fifty-third sūkta, beginning ⟦ಕೋ ವೇದ ಜಾನಂ⟧** — p. 629
+
+Explanation of the ornaments of the Marut deities, etc. — p. 635
+
+Explanation of the meaning of the word ⟦ಕೋಶ⟧, Yāska's etymology (nirvacana), etc. — p. 638
+
+On the river Sarayu — p. 643
+
+The rivers Anitabhā and Kubhā — p. 643
+
+On the river Rasā — p. 643
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಪ್ರ ಶರ್ಧಾಯ ಮಾರುತಾಯ⟧** — p. 652
+
+The meaning and usages of the word ⟦ಚಿತ್⟧ — p. 658
+
+The reason why the name ⟦ರುದ್ರಾಃ⟧ came to the Marut deities — p. 660
+
+Discussion of the meaning of the word ⟦ರಜಃ⟧: its various meanings and usages — p. 660
+
+The meaning of the component parts of the word ⟦ವೃಕ್ಷ⟧ — p. 664
+
+The meaning and usage of the word ⟦ಇವ⟧ — p. 664
+
+On the deity named Aryaman — p. 668
+
+Discussion of the meaning of the word ⟦ನಾಕ⟧: Yāska's explanation of this word and its various meanings, with examples — p. 674
+
+Usages of the word ⟦ಅಸ್ಮೇ⟧ in all seven cases, with examples — p. 677
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಪ್ರಯಜ್ಯವೋ ಮರುತಃ⟧** — p. 683
+
+Explanation of the meaning of the word ⟦ಸಮುದ್ರ⟧ — p. 691
+
+The meaning of the word ⟦ಪರ್ವತ⟧, with examples — p. 696
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಅಗ್ನೇ ಶರ್ಧಂತಂ⟧** — p. 702
+
+What is an upasarga; explanation of the meaning of the upasarga ⟦ಅವ⟧ — p. 704
+
+The meaning of the words ⟦ಸ್ಯಃ ತ್ಯಂ ಸ್ಮ⟧, etc. — p. 715
+
+Explanation of the meaning of the word ⟦ರಥ⟧ — p. 717
+
+The various meanings of the word ⟦ರೋದಸೀ⟧, with examples — p. 718
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಆ ರುದ್ರಾಸ ಇಂದ್ರವಂತಃ⟧** — p. 722
+
+The friendship between Indra and the Maruts — p. 725
+
+The account of how the Marut deities brought a well full of water to relieve the thirst of the sage Gotama, etc. — p. 727
+
+Yāska's etymology of the word ⟦ವಾಶೀಮಂತಃ⟧ — p. 729
+
+Explanation of the meaning of the word ⟦ಯಮ⟧ (⟦ಯುಗಲ⟧), etc. — p. 733
+
+Explanation of the meaning of the word ⟦ಅನವಭ್ರರಾಧಸಃ⟧ — p. 734
+
+Explanation of the meaning of the word ⟦ಹಯೇ⟧, with its usage and examples — p. 739
+
+**58 — The fifty-eighth sūkta, beginning ⟦ತಮು ನೂನಂ ತವಿಷೀಂ⟧ — 740** — p. 740
+
+Explanation of the particle ⟦ಉ⟧ and its usage — p. 742
+
+Explanation of the meaning of the words ⟦ಮಾರುತಂ ಗಣಂ⟧ — p. 744
+
+Explanation of the meaning of the word ⟦ನ್ಮನ್⟧, etc. — p. 745
+
+The three kinds of ṛks: ⟦ಪರೋಕ್ಷಕೃತ⟧, ⟦ಪ್ರತ್ಯಕ್ಷಕೃತ⟧ and ⟦ಆಧ್ಯಾತ್ಮಿಕ⟧ — p. 747
+
+Explanation of the meaning of the word ⟦ಕವಿ⟧, with examples — p. 749
+
+The view that all the Marut deities are of one and the same kind and are equals — p. 754
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಪ್ರ ವಃ ಸ್ಥಳಕ್ರನ್⟧ — 760** — p. 760
+
+The meaning and usage of the word ⟦ನ⟧ — p. 770
+
+The point that among the Marut deities there is no distinction of elder and younger, and all are equals — p. 775
+
+The point of how the deities come to know of rain falling on the earth — p. 777
+
+**60 — The sixtieth sūkta, beginning ⟦ಈಳೇ ಅಗ್ನಿಂ ಸ್ವವಸಂ⟧ — 779** — p. 779
+
+Description of the ornaments of the Marut deities — p. 786
+
+**61 — The sixty-first sūkta, beginning ⟦ಕೇ ಸ್ಥಾ ನರಃ⟧ — 793** — p. 793
+
+Introduction to the sūkta: the marriage of the sage Śyāvāśva, etc. — p. 794
+
+The praise of the gift made by Śaśīyasī, the queen of King Tarantara — p. 803
+
+Explanation of the word ⟦ನೇಮಃ⟧ and Yāska's etymology, etc. — p. 808
+
+Praise of the gift of King Purumāḷva, etc. — p. 811
+
+Explanation of the meaning of the word ⟦ಅಪ್ರತಿಷ್ಟುತಃ⟧ — p. 816
+
+Description of the marriage of the sage Śyāvāśva, as told by the great sage Śaunaka — p. 822
+
+The sage Śyāvāśva sends the goddess of Night to King Rathavīti concerning his marriage — p. 824
+
+Description of King Rathavīti's going to the penance-grove — p. 826
+
+62. The sixty-second sūkta, beginning ⟦ಋತೇನ ಋತಮಪಿಹಿತಂ⟧ — — p. 827
+
+Introduction to the sūkta: a brief account of Mitra and Varuṇa — p. 827
+
+The surpassing qualities of Mitra and Varuṇa — p. 829
+
+The nature of the companionship of Mitra and Varuṇa, and their actions — p. 831
+
+The opinion of the German scholar Roth concerning Mitra and Varuṇa — p. 833
+
+The account of the Asuras who dwell on an island, called Mandehāruṇa — p. 838
+
+Explanation of the meaning of the words ⟦ಬರ್ಹಿಃ⟧ and ⟦ಗರ್ತ೦⟧, etc. — p. 815
+
+Explanation of the meaning of the word ⟦ತಿಲ್ವಿಲೇ⟧ — p. 848
+
+---
+
 ### Printed p. 1
 
 Om. Obeisance to Śrī Mahāgaṇapati.
