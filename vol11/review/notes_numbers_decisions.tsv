@@ -1,0 +1,95 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada (ಬೃ. ದೇ. ೪-೧೬) = 4-16, equal to English
+3	keep			1	Kannada particulars print ಸೂಕ್ತ—೧೩೬ (136) while heading is ೧೩೭; English follows the print
+4	keep			0	Kannada ತೈ. ಸಂ. ೬-೧-೫ = 6-1-5, equal
+5	keep			0	Kannada ಪಾ. ಸೂ. ೮-೧-೧೭ = 8-1-17, equal to English
+6	keep			0	Kannada ಪಾ. ಸೂ. ೬-೧-೧೪೪ = 6-1-144, equal; garbled words are not numbers
+7	keep			0	Kannada ಋ. ಸಂ. ೫:-೬೨-೩ = 5-62-3 (abbreviation garbled, stray colon), equal
+8	keep			0	Kannada ಕ. ೩೦. ೨-೧೧ = 2-11, equal; abbreviation as printed
+9	keep			0	Kannada ಭಾ. ೩೦ ೧-೩-೧೮ = 1-3-18, equal; abbreviation as printed
+10	keep			1	Sanskrit grammar block; Kannada ೩-೧೮೪ (3-184) lacks a segment, English 3-1-84 differs; derived Sanskrit text not edited here
+11	keep			0	Kannada ಕಾವ್ಯ ಸಂ. ೨೧-೨ = 21-2, equal
+12	keep			0	Kannada ಋ. ಸಂ. ೧೦-೧೯-೧ = 10-19-1 here, equal; the later ೧೦-೧೧೯ is another reference
+13	keep			0	Kannada ತೈ. ಸಂ. ೭-೧-೮ = 7-1-8, equal
+14	keep			0	Kannada (ಮ. ೮-೨-೧೮) = 8-2-18, equal
+15	keep			0	Kannada first line garbled and prints no reference; English has none, stays
+16	keep			0	Kannada ಸಾ. ಸೂ. ೩-೧-೨೫ = 3-1-25, equal to English
+17	keep			0	Kannada ಪಾ. ಸೂ. ೧-೧೭೯-೧ = 1-179-1, equal; abbreviation as printed
+18	keep			0	Kannada ೫-೪೪-೬ = 5-44-6, equal; abbreviation garbled
+19	keep			0	Kannada ಪಾ. ಸೂ. ೬-೧-೧೮೬ = 6-1-186 at this place, equal
+20	keep			0	Kannada ಬೃ. ದೇ. ೧-೬೧ ; ೧-೬೪ = 1-61; 1-64, equal
+21	keep			0	Kannada ಪಾ ಸೂ ೬-೨-೧೯ = 6-2-19, equal
+22	keep			0	Kannada ಋ. ಸಂ. ೯-೨೦ and ೯-೯೧-೧ = 9-20 and 9-91-1, equal
+23	keep			1	Kannada ಋ. ಸಂ. ೧೮-೧೪೮-೫ = 18-148-5, equal; impossible maṇḍala, as printed
+24	keep			0	Kannada marker printed 212 and its running head reads 212, equal to the English heading
+25	keep			0	Kannada ಉ. ಸೂ. ೪-೬೭೮ = 4-678, equal to English
+26	keep			0	Kannada ಸಿ. ೫-೪ = 5-4 (abbreviation garbled), numbers equal
+27	keep			0	Kannada ನಿ ೮ ೨೧ = 8-21, equal
+28	keep			0	Kannada ಋ. ಸಂ. ೧೦ ೭೦ = 10-70, equal
+29	keep			0	Kannada ಋ. ಸಂ. ೧೦-೧೧೦-೩ = 10-110-3, equal
+30	keep			0	Kannada ಇ ಪ್ರಾ. ೨-೪ = 2-4, equal; abbreviation as printed
+31	keep			0	Kannada ಪಾ. ಸೂ. ೭-೩೯ = 7-39 at this place, equal
+32	keep			0	Kannada reference ೫ ಸಂ. ೨-೪,೧-೨ garbled; English prints none here, stays
+33	keep			0	Kannada ಋ. ಸಂ. ೯-೫ ೯ = 9-5 9, equal to English as printed
+34	keep			0	Kannada 1-13-12, 1-146-12, 3-4-11, 7-2-11, 10-60-11, 2-3-11, 10-110-11 all equal to English
+35	keep			0	Kannada ೭-೨೧ = 7-21 (abbreviation garbled), equal
+36	keep			1	Kannada ಋ. ಸಂ. ೧೦-೧೧೦-೨೨ = 10-110-22, equal; number does not fit, as printed
+37	keep			0	Kannada ೧-೧೩-೮ ; ೧-೧೪೮ ೭ = 1-13-8; 1-148-7, equal
+38	keep			0	Kannada ಆ. ೧೦-೧೦ = 10-10, equal
+39	fix	Ṛ. Saṃ. 4-23-8	Ṛ. Saṃ. 4-25-7	0	Kannada ( ೬. స. ೪-೨೫-೭ ) = 4-25-7 for this Ṛk (abbreviation garbled, digits clear); English had 4-23-8
+40	keep			0	Same place as row 39, corrected there to the printed 4-25-7 (Kannada ೪-೨೫-೭)
+41	keep			0	Kannada ತ್ರಿ, ಸಂ. ೧-೩-೧೪-೨ = 1-3-14-2, equal; abbreviation garbled
+42	fix	puraṃdhyā |*) (Ṛ. Saṃ. 10-65-8	puraṃdhyā |*) (Ṛ. Saṃ. 10-65-83	1	Kannada ಋ. ಸಂ. ೧೦-೬೫-೮೩ = 10-65-83 printed after this Ṛk; verse number does not fit but is applied as printed
+43	keep			1	Same place as row 42 (fixed there); the second printed ೧೦-೬೫-೧೩ (10-65-13) follows a later sentence and is not added
+44	keep			0	Kannada ಋ. ಸಂ. ೧-೮೫-೨೬ = 1-85-26, equal
+45	keep			0	Kannada ಇ. ಭಾ. ೪೭ ಗಿಂದಾಲ್ is garbled/unclear; English prints no reference here, stays
+46	keep			0	Kannada ಸಿ-೨೪ prints only 24 with garbled abbreviation; English Ni. 1-24 stays
+47	keep			0	Kannada ಋ. ಸಂ. ೧.-೨೫-೩ = 1-25-3, equal
+48	keep			0	Kannada prints ೧-೧೬೯-೨ then ೧೦-೧೬೯-೨; English follows the first, 1-169-2
+49	keep			0	Kannada ಪಾ. ಸೂ. ೬-೪-೧೬ = 6-4-16, equal
+50	keep			0	Kannada ಅ. ೪-೧೩ = 4-13, equal
+51	keep			0	Kannada (ಪಂಡಿತ, -೨-೪) = -2-4 as printed, equal
+52	keep			0	Kannada ಪು. ೬-೪೭-೮ = 6-47-8, equal
+53	keep			0	Kannada ನಿ. ೩--೯ = 3-9, equal
+54	keep			1	Kannada ಪಾ ಸೂ. ೧-೨೧-೦ = 1-21-0, equal; impossible sūtra number as printed
+55	keep			1	Kannada ಪಾ. ಸೂ. ೯-೧-೧೫ = 9-1-15, equal; adhyāya 9 impossible, as printed; letter question is not a number
+56	keep			1	Kannada ಬೃ. ದೇ. ೨೮-೨೨ = 28-22, equal; as printed
+57	keep			0	Kannada prints no Uṇādi sūtra number after ಉ.ಸೂ.; English has none
+58	fix	Ṛ. Saṃ. 1 6 2-3	Ṛ. Saṃ. 1 62-3	0	Kannada ಋ. ಸಂ. ೧ ೬೨-೩ = 1 62-3 as printed; English had 1 6 2-3
+59	keep			0	Same place as row 58, corrected there to the printed 1 62-3 (Kannada ೧ ೬೨-೩)
+60	keep			0	Kannada (సి-೯-೪) prints only 9-4 with a garbled abbreviation; English Ni. 3-9-4 stays
+61	keep			0	Kannada (సి-೯-೪) garbled abbreviation, digits 9-4; English Ni. 3-9-4 stays
+62	keep			1	Kannada ಋ. ಸಂ. ೧.-೨೫೬-೧ = 1.-256-1, equal; as printed
+63	keep			1	Kannada ಋ. ಸಂ. ೧-೧೨೨- = 1-122- (incomplete in print), equal
+64	keep			1	Kannada ಪಾ. ಸೂ. ೯-೧-೧೮೯ = 9-1-189, equal; as printed
+65	keep			0	Kannada ಋ. ಸಂ. ೧ ೫೪-೩ = 1 54-3, equal digits
+66	keep			1	Kannada particulars print ಸೂಕ್ತ—೧೫೦ (150) while the heading is ೧೫೨; English follows the print
+67	keep			0	Kannada ಪಾ. ಸೂ. ೬-೧-೧೫೯ = 6-1-159 at this place, equal; garbled words not numbers
+68	keep			0	Kannada ಪಾ. ಸೂ. ೬-೧-೧೮೬ = 6-1-186, equal
+69	keep			1	Kannada ಪಾ ಸೂ. ೯-೪-೫೧ = 9-4-51, equal; as printed
+70	keep			0	Kannada ಋ. ಸಂ. ೧೦-೪೦ and ೧೦-೪೦-೨ both printed; English has both, equal
+71	keep			0	Kannada ಪುಂ ಸಂ. ೧-೨೨-೧೭ has a garbled abbreviation; English prints no reference here, stays
+72	keep			0	Kannada ನಿ. ೧-೨೦ = 1-20 on the preceding page, equal
+73	keep			1	Kannada ಋ. ಸಂ. ೩೫-೨೯-೨ = 35-29-2, equal; maṇḍala does not fit, as printed
+74	keep			0	Kannada ಪಾ. ಸೂ. ೩-೨- continued ೧೭೦) = 3-2-170, equal
+75	keep			1	Kannada ೧೨೫ (125th) is a stray line; English has no number there and the heading gives the sūkta
+76	keep			0	Kannada ಅ. ೬-೭ = 6-7, equal
+77	keep			1	Kannada ಋ. ಸಂ. ೧೧-೧೧೦-೯ = 11-110-9, equal; as printed
+78	keep			0	Kannada ತೈ. ಸಂ. ೫-೬-೧೪ = 5-6-14, equal
+79	keep			0	Kannada ೧೨-೨೨ = 12-22, equal; abbreviation garbled
+80	keep			0	Kannada ಋ. ಸಂ. ೪-೧೮-೧೧ = 4-18-11, equal
+81	keep			0	Kannada ಪಾ. ಸೂ. ೭-೧-೭೨ = 7-1-72, equal; wording question is not a number
+82	keep			0	Kannada ಪಾ. ಸೂ. ೩-೩-೭೩ = 3-3-73, equal; ಗ.೧. unclear and not in English
+83	keep			0	Kannada ಉ. ಸೂ. ೪.೬೦-೩ = 4.60-3, equal
+84	keep			0	Kannada ತೈತ್ತಿರೀಯ ಬ್ರಾಹ್ಮಣ ೩-೪-೩-೯ = 3-4-3-9 at this place, equal
+85	keep			0	Kannada ತೈ ೪. ೧-೫-೨ = 1-5-2, equal
+86	keep			0	Kannada ೭ ೮೨ -೧ = 7 82-1, equal digits
+87	keep			0	All Ṛk numbers in the Kannada list of this page compared with English: 7-16-1, 1-29-4, 5-11-1, 5-6-1, 4-52-1, 1-99-1, 1-113-1, 7-82-1, 1-92-13, 1-92-1, 5-79-1, 1-46-1, 5-73-1, 5-76-1, 7-74-1, 1-92-16, 1-57-1, 5-75-1, 7-67-2 equal
+88	keep			1	Kannada ಪುಂ ಸಂ ೧೧-೧೪೯ ಗ. = 11-149 ga., equal; as printed
+89	keep			0	Kannada ಬೃ. ೫೮. ೫-೧೪-೩ = 58. 5-14-3, equal
+90	fix	(Ṛ. Saṃ. 5-83-3	(Ṛ. Saṃ. 5-23-2	0	Kannada ಋ. ಸಂ. ೫-೨೩-೨ = 5-23-2 printed after this verse; English had 5-83-3
+91	keep			0	Same place as row 90, corrected there to the printed 5-23-2 (Kannada ೫-೨೩-೨)
+92	keep			1	Kannada ಪಾ. ಸೂ ೬-೧ / ೧೮೭ = 6-1187 as printed (line break), and ೪-೭೫ = 4-75; equal to English
+93	keep			0	Kannada (5 ಬ್ರಾ, ೧೨-೭-೨-೩) = 12-7-2-3, equal; abbreviation unidentified
+94	keep			1	Kannada ಋ. ಸಂ. ೪-೪-೪೪ = 4-4-44, equal; verse number does not fit, as printed
+95	keep			1	Kannada ಋ. ಸಂ. ೮-೮ಗೆ-೭ = 8-8 ge-7 as printed, equal (garbled letter); as printed

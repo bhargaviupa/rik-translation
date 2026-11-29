@@ -30,12 +30,12 @@ Here there is a story in the form of a tradition. Viśvāmitra was the priest of
 "O Indra, these Bhojas, having the Aṅgirasa sages as their priests — that is, the kṣatriyas born of Sudāsa — and the Maruts, have provided abundant wealth to me, Viśvāmitra, at the Aśvamedha performed here."
 
 महा ऋषिर्देवजा देवजूतोऽस्तभ्नात्सिंधुमर्णवं नृचक्षाः । विश्वामित्रो यदवहत्सुदासमप्रियायत कुशिकेभिरिंद्रः ॥ (*mahā ṛṣirdevajā devajūto 'stabhnātsiṃdhumarṇavaṃ nṛcakṣāḥ | viśvāmitro yadavahatsudāsamapriyāyata kuśikebhiriṃdraḥ ‖*)
-(Ṛ. Saṃ. 4-53-9) **NOTE**
+(Ṛ. Saṃ. 4-53-9)
 
 The great sage named Viśvāmitra, of exceeding ability, a seer of what lies beyond the senses, a producer of shining lights, a guide to the performers of rites, held back the force of the stream formed by the confluence of the Vipāṭ and the Śutudrī. When this same Viśvāmitra performed the sacrifice for the king named Sudāsa, Indra rejoiced together with the sages born in the Kuśika line.
 
 य इमे रोदसी उभे अहमिंद्रमतुष्टवं । विश्वामित्रस्य रक्षति ब्रह्मदं भारतं जनं ॥ (*ya ime rodasī ubhe ahamiṃdramatuṣṭavaṃ | viśvāmitrasya rakṣati brahmadaṃ bhārataṃ janaṃ ‖*)
-(Ṛ. Saṃ. 3-5-2) **NOTE**
+(Ṛ. Saṃ. 3-5-2)
 
 ### Printed p. iii
 
@@ -132,7 +132,7 @@ Concerning what is described by the mantra ससर्परीः (*sasarparī
 
 The substance of these sentences is the same as stated in the sentences above. In this very context it is said that Viśvāmitra recited four mantras as imprecations, called वसिष्ठद्वेषिणी (*vasiṣṭhadveṣiṇī*). The purport of these mantras is as follows:
 
-"O Indra, protect us today with your best protections from our enemies. May the wicked one who hates us fall burning before us. May all those whom we hate meet destruction. (22) **NOTE**
+"O Indra, protect us today with your best protections from our enemies. May the wicked one who hates us fall burning before us. May all those whom we hate meet destruction. (22)
 
 O Indra, as a tree cut by the stroke of an axe falls down, as the śālmali flower falls down without effort, so may our enemy too, by the power of my mantra, fall down burning. (22)
 
@@ -154,7 +154,7 @@ The four mantras beginning with the mantra इंद्रोतिभिः (*i
 पराश्चतस्रो यास्त्वत्र वसिष्ठद्वेषिण्यः स्मृताः । विश्वामित्रेण ताः प्रोक्ता अभिशापा इति स्मृताः ॥ द्विषद्वेषास्तु ताः प्रोक्ता विद्याश्चैवाभिचारिकाः । वसिष्ठास्ता न शृण्वंति तदाचार्यकसंमतं ॥ कीर्तनाच्छ्रवणाद्वापि महादोषश्च जायते । शतधा भिद्यते मूर्धा कीर्तितेन श्रुतेन वा ॥ शेषां बालाः प्रमियंते तस्मात्तास्तु न कीर्तयेत् ॥ (*parāścatasro yāstvatra vasiṣṭhadveṣiṇyaḥ smṛtāḥ | viśvāmitreṇa tāḥ proktā abhiśāpā iti smṛtāḥ ‖ dviṣadveṣāstu tāḥ proktā vidyāścaivābhicārikāḥ | vasiṣṭhāstā na śṛṇvaṃti tadācāryakasaṃmataṃ ‖ kīrtanācchravaṇādvāpi mahādoṣaśca jāyate | śatadhā bhidyate mūrdhā kīrtitena śrutena vā ‖ śeṣāṃ bālāḥ pramiyaṃte tasmāttāstu na kīrtayet ‖*)
 (Bṛ. De. 4-117 to 120)
 
-In the third Maṇḍala the four mantras from 21 to 24 of the 52nd hymn are well known as directed against Vasiṣṭha. **NOTE** They were recited by Viśvāmitra. They are also called imprecations. These mantras are recited when hatred towards enemies is shown and also in abhicāra (hostile) rites. The descendants of Vasiṣṭha do not listen to these mantras. The belief that a great sin arises from reciting these mantras, or even from merely hearing them, is a common and universal rule among all those of the Vasiṣṭha tradition. By reciting or hearing them the head of such a person splits into a hundred pieces, and his progeny too is destroyed. Therefore it is stated that no one should recite these mantras.
+In the third Maṇḍala the four mantras from 21 to 24 of the 52nd hymn are well known as directed against Vasiṣṭha. They were recited by Viśvāmitra. They are also called imprecations. These mantras are recited when hatred towards enemies is shown and also in abhicāra (hostile) rites. The descendants of Vasiṣṭha do not listen to these mantras. The belief that a great sin arises from reciting these mantras, or even from merely hearing them, is a common and universal rule among all those of the Vasiṣṭha tradition. By reciting or hearing them the head of such a person splits into a hundred pieces, and his progeny too is destroyed. Therefore it is stated that no one should recite these mantras.
 
 ### Printed p. ix
 
