@@ -1,0 +1,41 @@
+id	action	old	new	odd	reason
+2	keep			0	English Ni. 5-27 equals Kannada ನಿ. ೫-೨೭ here; bhāṣya ನಿರು. ೫. ೨೩ is another place
+3	keep			1	Kannada prints ಎಪ್ಪತ್ತರನೆಯ (seventieth) under sukta ೭೬; does not fit; English follows print
+4	keep			0	English A. 7-2 equals Kannada ಅ. ೭-೨ (abbreviation misprint for ಆ.); digits equal, English stays
+5	keep			0	English Ai. Ā. 5. 2. 3 equals Kannada ಐ. ಆ. ೫. ೨. ೩ in the bhāṣya; ೫-೨-೭ is the Anuvāda
+6	keep			0	Quotation breaks off in Kannada with no reference; no number in English
+7	keep			0	English Ni. 6-34 equals Kannada ನಿ. ೬-೩೪ here
+8	keep			0	English Ai. Ā. 5-3-6 equals Kannada ಐ. ಆ. ೫-೩-೬ in the Anuvāda; ೫. ೨. ೩ in the bhāṣya is another place
+9	keep			0	English Ā. 5-4 equals Kannada ಆ. ೫–೪ in the Anuvāda; bhāṣya ೬. ೪ is another place
+10	keep			0	English Āśv. 6-4 equals Kannada ಆ. ೬-೪ in the Anuvāda
+11	keep			0	Kannada prints ಸಂ. ೧-೬೨-೯ without ಋ.; digits 1-62-9 equal English, English stays
+12	keep			0	English Ai. Ā. 5-23 equals Kannada ಐ. ಆ. ೫-೨೩ here; bhāṣya ೫. ೨. ೩ is another place
+13	keep			0	Kannada Special Topics quotation variants and ೯-೧೦ as printed; English stays, no number differs
+14	keep			0	Kannada bhāṣya prints ಆಶ್ವ. ಶ್ರೌ. ೮. ೮; digits 8. 8 equal English; abbreviation question
+15	keep			0	English Ā. 8-5 equals Kannada ಆ. ೮-೫ in the Anuvāda
+16	keep			0	Kannada bhāṣya prints ಆಶ್ವ. ಶ್ರೌ. ೬. ೭; digits 6. 7 equal English; abbreviation question
+17	keep			0	English Ā. 6-2 equals Kannada ಆ. ೬-೨ in the Anuvāda
+18	keep			0	English Ni. 6-8 equals Kannada ನಿ. ೬-೮ here
+19	keep			0	No head line number in Kannada; ತೊಂಭತ್ತಾರನೆಯ gives 96; English 96
+20	keep			0	English Ai. Brā. 12-20 equals Kannada ಐ. ಬ್ರಾ. ೧೨-೨೦ here; ೩. ೨೦ in the bhāṣya is another place
+21	keep			0	English Ṛ. Saṃ. 10-12-11 equals Kannada ಋ. ಸಂ. ೧೦-೧೨-೧೧ here
+22	keep			0	English Ni. 6. 23 equals Kannada ನಿರು. ೬. ೨೩ in the bhāṣya; ನಿ ೬-೩೩ is another place
+23	keep			0	English Ā. Gṛ. 3-8 equals Kannada ಆ. ಗೃ. ೩–೮ in the Anuvāda
+24	keep			0	Kannada ನಿರು. abbreviation not in list; no number in the question, English stays
+25	keep			0	Kannada ನಿರು. abbreviation not in list; no number in the question, English stays
+26	keep			0	English Bṛ. Dev. 6-131 to 134 equals Kannada ಬೃ. ದೇ. ೬-೧೩೧ ರಿಂದ ೧೩೪ here; bhāṣya ೧೨೧-೧೨೪ is another place
+27	keep			0	Kannada Anuvāda quotation damaged; references ಆ. ೬-೧೨, ೬-೫, ೬-೭, ೬-೪ as printed; English stays
+28	keep			0	Kannada prints ಅ. ೨ ೮ (abbreviation misprint, separator lost); digits 2 8 equal English; bhāṣya ೭. ೮ is another place
+29	keep			0	Kannada bhāṣya of this Rk closes with ೧೧ as printed; English follows print
+30	keep			1	Kannada deity list prints ೮ twice and no ೭; English follows print
+31	keep			0	Kannada particulars print ವರ್ಗ—೩೬, ೩೭; English Vargas 36, 37 equals the print; running heads differ
+32	keep			0	Kannada particulars print ವರ್ಗ—೩೮, ೩೯; English Vargas 38, 39 equals the print; running heads differ
+33	keep			0	Kannada block repeats the preceding bhāṣya ending ॥ ೪ ॥; no number in English
+34	keep			0	English Ā. 5-13 equals Kannada ಆ. ೫-೧೩ here; bhāṣya ೫. ೧೨ is another place
+35	keep			1	Kannada bhāṣya ends ॥ ೬ ॥ while the Rk is numbered ೮; English follows print
+36	keep			1	Kannada bhāṣya ends ॥ ೭ ॥ while the Rk is numbered ೮; English follows print
+37	keep			1	Kannada bhāṣya ends ॥ ೮ ॥ while the Rk is numbered ೭; English follows print
+38	keep			1	Kannada bhāṣya ends ॥ ೯ ॥ while the Rk is numbered ೭; English follows print
+39	keep			1	Kannada bhāṣya ends ॥ ೧೦ ॥ while the Rk is numbered ೭; English follows print
+40	keep			0	Kannada particulars print ವರ್ಗ—೩೫; English Varga 35 equals the print; running head ೨೫ differs
+41	keep			0	Kannada particulars print ವರ್ಗ—೩೭; English Varga 37 equals the print; running head ೨೭ differs

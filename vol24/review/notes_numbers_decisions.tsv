@@ -1,0 +1,52 @@
+id	action	old	new	odd	reason
+2	keep			1	Kannada preface prints ೧೧ ಸೂಕ್ತಗಳು for ೪೯-೬೦ (twelve numbers); English follows print
+3	keep			0	Kannada preface prints ಒಟ್ಟು ೮೦ ಋಕ್ಕುಗಳು; English 80 equals it
+4	keep			0	Kannada Pada block prints ೧೧ and the sequence gives 11; English Rk 11 kept
+5	keep			0	English Ai. Ā. 5-6-5 equals Kannada ಐ. ಆ. ೫-೬-೫ on this page; bhāṣya ೫-೨-೫ is another place
+6	keep			0	Abbreviation ಅನು. with ೪-೩ printed; English keeps it; damaged quotation, no number differs
+7	keep			0	English keeps Ā. 4-25 in the bhāṣya as printed ಆ. ೪-೨೫ and Ā. 4-15 in the Anuvāda as printed ಆ. ೪-೧೫
+8	keep			0	English Ā. 7-10 equals Kannada ಆ. ೭-೧೦ on this page
+9	keep			0	Kannada prints (೩. ೬-೧೪ without abbreviation; digits 6-14 equal English; abbreviation question, English stays
+10	keep			0	English Tai. Saṃ. 2-2-11-2 equals Kannada ತೈ. ಸಂ. ೨-೨-೧೧-೨ on this page
+11	keep			1	Kannada prints ಯಾ ದಂಪತೀ ... (೫-೯) ನಾಲ್ಕು ಋಕ್ಕುಗಳು (four) though ೫-೯ are five; English follows print
+12	keep			0	Garbled ಶ್ರೀ ೯ಃ printed after ಓಂ; English stays, no number settled
+13	keep			0	Kannada head line ಸೂಕ್ತ-೨೨ is a misprint; ಸೂಕ್ತ—೩೨ and ಮೂವತ್ತೆರಡನೆಯ give 32; English keeps 32
+14	keep			0	Kannada head line ಸೂಕ್ತ-೨೨ misprint; ಸೂಕ್ತ—೩೩ and ಮೂವತ್ತಮೂರನೆಯ give 33; English keeps 33
+15	keep			0	Kannada ವರಃ with running-head fragment; Pada has ನರಃ; no number differs, English stays
+16	keep			0	No Rk number printed in Kannada; English places it between Rk 8 and Rk 10 without a printed number
+17	keep			0	Kannada head line ಸೂಕ್ತ—೨೪ misprint; ಮೂವತ್ತನಾಲ್ಕನೆಯ and ಸೂಕ್ತ-೩೪ give 34; English keeps 34
+18	keep			0	English Sūkta 35 equals Kannada ಸೂಕ್ತ-೩೫ and ಸೂಕ್ತ ೩೫ heading; head line ೨೫ is a misprint
+19	keep			0	Kannada Pada prints ೧೧ while Saṃhitā ೧೦; English Rk 11 follows the sequence and Pada
+20	keep			0	Kannada prints ೪ and ೧೫ for this Rk; English 14 follows the sequence
+21	keep			0	English A. 7-12 equals Kannada ಆ. ೭-೧೨ in the Anuvāda; ಅ. ೭-೧೨ in bhāṣya same digits; abbreviation question
+22	keep			0	Kannada head line ಸೂಕ್ತ—೨೬ misprint; heading ಸೂಕ್ತ ೩೬ and ಸೂಕ್ತ—೩೬ give 36; English 36
+23	keep			0	Kannada head line ಸೂಕ್ತ-೨೯ misprint; ಮೂವತ್ತೊಂಭತ್ತನೆಯ and ಸೂಕ್ತ-೩೯ give 39; English 39
+24	keep			0	Kannada Saṃhitā ends ॥ ೨ ॥ and Pada ॥ ೧ ॥ for Rk 1; English follows the print as noted
+25	keep			0	Kannada announcement damaged; ಸೂಕ್ತ—೪೦ in the particulars gives 40; English 40
+26	keep			0	English Ā. 3-2 equals Kannada ಆ. ೩-೨ in the Anuvāda; ಆ. ೩-೭ in the bhāṣya is another place
+27	keep			0	Passage damaged; English Ā. 3-13 equals Kannada ಆ. ೩-೧೩; English stays
+28	keep			0	Kannada ೬ ಮೇ misprint for ಇಮೇ; sentence breaks off; no number differs, English stays
+29	keep			0	Kannada Saṃhitā ends ॥ ೮ ॥ but Pada and sequence give 18; English keeps 18
+30	keep			0	Kannada Pada ends ॥ ೩೦ ॥ but sequence and Saṃhitā give 31; English keeps 31
+31	keep			0	English Ā. 6-4 equals Kannada ಆ. ೬-೪ in the Anuvāda; bhāṣya ಆ. ೬-೯ is another place
+32	keep			0	English Ā. 6-2 equals Kannada ಆ. ೬-೨ in the Anuvāda; bhāṣya ೭-೨ another place
+33	keep			0	Kannada gloss damaged; Pada closing number ೨೦ against Saṃhitā ೨೧; English follows sequence 21
+34	keep			0	Kannada Pratipadārtha first word misprinted as ೩: read as ತಂ; no number involved
+35	keep			1	Kannada prints ಬೃ. ೬-೮೮೭; English 6-887 equals the print; number does not fit, abbreviation not in list
+36	keep			0	Kannada prints ಆ. ೬ ೧೨ (separator lost); digits 6 12 equal English; bhāṣya ೭-೧೨ another place
+37	keep			1	Kannada prints (೭೦-೨೦=೧೪೦); English 70-20=140 equals the print; does not fit thrice seven seventies
+38	keep			1	Kannada Bhāvārtha prints ೧೪೨೦; English 1420 equals the print; Pratipadārtha ೧೪೦ differs
+39	keep			0	Kannada Saṃhitā prints ೨೬ and Pada ೨೭; English follows the sequence as noted
+40	keep			0	Stray line ॥ ೮ ॥ ೨ ॥ not part of the Pada, removed; no number in English
+41	keep			0	Kannada prints ಆ. ಗೃ. ಸೂ. ೩-೬ ೬ (hyphen lost); digits 3-6 6 equal English; abbreviation question
+42	keep			0	Verse number missing in Kannada; Rk 2 by sequence, next is ೩; English keeps none printed
+43	keep			0	Verse number missing in Kannada; Rk 5 by sequence, next is ೬; English keeps none printed
+44	keep			0	Name spellings garbled in Kannada; ವಾಲವಿಲ್ಯಸೂಕ್ತ-೩ digit 3 equals English; English stays
+45	keep			0	Kannada ವಾಲಿಬೆಲ್ಯಸೂಕ್ತ and head ವಾಲವಿಲ್ಯಸೂಕ್ತ-೬ give sixth; English sixth equals ೬
+46	keep			0	Kannada ನಿರು. ೬-೨೨ equals English Ni. 6-22; ೭ಮತ್ garbled word, English stays
+47	keep			0	English Ṛ. Saṃ. 1-13-17 equals Kannada ಋ. ಸಂ. ೧-೧೩-೧೭ on this page
+48	keep			0	Kannada prints no Rk number; 12 follows from ೧೧ and ೧೩; English stays
+49	keep			0	Kannada word variants only; reference digits ಐ. ಆ. ೫-೨-೨ and ೫-೧೫ equal English; English stays
+50	keep			0	Kannada prints ೧೦ at this and the preceding Rk; garbled words; English stays
+51	keep			0	Chandas numbers ೧, ೨ ... ೮-೧೧ ... ೧೨ as printed; bhāṣya statement differs; English follows print
+52	keep			0	Kannada parenthesis garbled; Chandas 1-14 and 15 as printed ೧-೧೪; English stays

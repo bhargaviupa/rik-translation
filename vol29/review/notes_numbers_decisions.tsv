@@ -1,0 +1,125 @@
+id	action	old	new	odd	reason
+2	keep			0	English 72 = Kannada announcement ಎಪ್ಪತ್ತೆರಡನೆಯ ಸೂಕ್ತವು and page heads ಸೂ. ೭೨; head line ೨೨ is a print slip
+3	keep			0	English 3-10-10 = Kannada ಶ್ರೀ.ಭಾ. ೩-೧೦-೧೦
+4	keep			0	English 14-4-2-15 = Kannada bhāṣya ಶ. ಬ್ರಾ. ೧೪-೪-೨-೧೫
+5	keep			0	English 10-22-8 = Kannada ಋ. ಸಂ. ೧೦-೨೨-೮ as printed
+6	keep			0	English 8-9-21 = Kannada ಅ. ವೇ. ೮-೯-೨೧
+7	keep			0	Kannada bhāṣya end garbled (ತಮಾಂಸಿ .... ॥೩॥, ಗ್ಲಾ ಪಯಿತ್ರಿಃ); English stays; no number to change
+8	keep			0	English 331 = Kannada ಸಾ.೩೩೧
+9	keep			0	English 9-24 = Kannada (ನಿ. ೯-೨೪) at this place; ೨-೨೪ belongs to the list below
+10	keep			0	English digits 6-49. 7 etc. = Kannada ೬-೪೯. ೭ ; ೫-೫೦-೧೨ ; ೧೦-೧೭-೭ as printed
+11	keep			0	English 6-97-32 = Kannada ೬-೯೭-೩೨
+12	keep			1	Kannada prints ॥ ೭ ॥ after the Ṛk 9 commentary, which does not fit the order; English follows the print and has no extra number
+13	keep			0	Kannada ಛಂದಃ line ೧-೪, ೬ printed with damaged end; English 1-4 and 6 stays; seer spelling is not a number
+14	keep			0	Kannada ನ ವರ್ಧಂ ೯ damaged word; English has no number; stays
+15	keep			0	English 10-82-6 = Kannada ಶು. ಸಂ. ೧೦-೮೨-೬
+16	keep			1	Kannada prints ಋ. ಸಂ. ೮೯-೨ which does not fit; English 89-2 follows the print
+17	keep			0	Kannada ಭ. ಗೀ printed attached to the quotation without a number; English has none; stays
+18	keep			1	English 32. 6 1 = Kannada ಕಠ. ೩೨. ೬ ೧ as printed; impossible form kept as printed
+19	keep			0	English 4-17-3 = Kannada ಭಾ. ಉ. ೪-೧೭-೩ (ಛಾ. ಉ. ೪-೧೭-೩)
+20	keep			0	English 2-50 and 2-51 = Kannada ಬೃ. ದೇ. ೨-೫೧ and ೨-೫೦ as printed
+21	keep			1	English 18-121-7 = Kannada ಋ. ಸಂ. ೧೮-೧೨೧-೭ as printed (no Maṇḍala 18); other digits agree with Kannada ೨೭,-೨೫,-೩೨-೭ ; ೨-೨-೧೮-೧ ; ೧-೨೩-೮
+22	keep			0	English 3-9-25 = Kannada (೩-೯-೨೫)
+23	keep			0	English 2-2 6 = Kannada ಮು. ಉ. ೨-೨ ೬
+24	keep			0	English 3-38 = Kannada ಭ. ಗೀ. ೩-೩೮; earlier ೩-೨ is a separate line
+25	keep			0	Kannada prints ॥ ೦ ॥ for the first verse (print slip); English stays
+26	keep			1	English ॥ 98 ॥ = Kannada ॥ ೯೮ ॥ as printed; out of sequence kept as printed
+27	keep			1	English (189) = Kannada ॥ ೧೮೯ ॥ as printed; out of sequence kept
+28	keep			0	Kannada prose damaged, no reference printed; English stays
+29	keep			0	English 10 34-1 = Kannada ಋ. ಸಂ. ೧೦ ೩೪-೧; 3-61-1 = ೩-೬೧-೧; 9-8 = ೯-೮
+30	keep			0	English has no number at this place; Kannada ಋ. ಸಂ. ೧-೯೧-೧೬ and ೧-೯೧-೧೮ belong to the bhāṣya; stays
+31	keep			1	English 10-55.41 = Kannada ಋ. ಸಂ. ೧೦-೫೫.೪೧ as printed; does not fit sūkta 85
+32	keep			0	English 3-28 = Kannada ಸಿ. : ೩-೨೮
+33	keep			0	English 8-4 = Kannada ಅ. ೮-೪ for the Brāhmaṇācchaṃsī passage; ೮-೩ is the earlier reference
+34	keep			1	Kannada Pada ends ॥ ೧೮ ॥ for Ṛk 10 as printed; English follows the print
+35	keep			0	Kannada Pada ends ॥ with no number; English has none
+36	keep			0	English 1-25-7 = Kannada ಋ. ಸಂ. ೧-೨೫-೭
+37	keep			0	Kannada heading ಋಕ್ ೧೪ = English Ṛk 14; no printed number to compare
+38	keep			0	Kannada heading ಋಕ್ ೨೪ = English Ṛk 24; Saṃhitā ೨೩ / Pada ೨೫ are print slips
+39	keep			0	English Sūkta 88 = Kannada ಎಂಭತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು (88); damaged line carries no number
+40	keep			1	English 1-185-1 = Kannada ಋ. ಸಂ. ೧-೧೮೫-೧ as printed (later cited ೧-೧೧೫-೧)
+41	keep			0	English 88 = Kannada announcement ಸೂಕ್ತ—೮೮ and page head ಸೂ. ೮೯ context; head line ೮೪ is a print slip
+42	keep			0	Kannada heading ಋಕ್ ೧೦ = English Ṛk 10
+43	keep			0	Kannada heading ಋಕ್ ೧೫ = English Ṛk 15
+44	keep			0	English 1-18-11 = Kannada (೧-೧೮-೧೧)
+45	keep			0	English 2. 2. 10 2. 2 = Kannada ೨. ೨. ೧೦ ೨. ೨; quotation damaged, stays
+46	keep			0	Page 588 repeats text of 586; English has no number at this place; stays
+47	keep			0	Reference printed in other-script digits; English has no number here; stays
+48	keep			1	English 1.89-7 and 1.0-103-6 = Kannada ೧.೮೯-೭ ; ೧.೦-೧೦೩-೬ as printed (last damaged)
+49	keep			0	English (C.O-99-6) = Kannada (C.O-೯೯-೬) damaged as printed; stays
+50	keep			0	Kannada (C-953-12) damaged as printed; English same; stays
+51	keep			0	Kannada (x-3.5-7) damaged as printed; English same; stays
+52	keep			0	English (ka-36-3) = Kannada (ಕ-೩೬-೩) damaged; stays
+53	keep			0	English (ṭa.ṭa.ṭa.2) = Kannada (ಟ.ಟ.ಟ.೨) damaged; stays
+54	keep			0	English (ṭa-9-3) = Kannada (ಟ-೯-೩) damaged; stays
+55	keep			0	English (la.15-2) = Kannada (ಲ.೧೫-೨) damaged; stays
+56	keep			0	English (a-77-4, 5) = Kannada (ಅ-೭೭-೪, ೫) damaged; stays
+57	keep			0	English (la-78-2) = Kannada (ಲ-೭೮-೨) damaged; stays
+58	keep			0	Kannada (0.0.0.0-೩) damaged as printed; English same; stays
+59	keep			1	English 10-8-193 = Kannada (೧೦-೮-೧೯೩) as printed; number looks impossible, kept
+60	keep			0	Kannada ( 0-1, 1-2 ) damaged as printed; English same; stays
+61	keep			0	Kannada (C.-9191-97) damaged as printed; English same; stays
+62	keep			0	Kannada (9.-293-9) damaged as printed; English same; stays
+63	keep			0	English a.ṭa1-17; a.ṭa8.6 = Kannada ಅ.ಟ೧-೧೭; ಅ.ಟ೮.೬ damaged; stays
+64	keep			0	English 4-32-50 = Kannada (೪-೩೨-೫೦); previous 4-32.20 = ೪-೩೨.೨೦; text damaged elsewhere, not a number
+65	keep			0	English (ka-43-32) = Kannada (ಕ-೪೩-೩೨) damaged; stays
+66	keep			0	Kannada (C-C.02-3) garbled as printed; English same; stays
+67	keep			0	Kannada (ಅ-ಇ-ಉ) as printed; English (a-i-u) same; stays
+68	keep			0	Kannada (2-85:a) garbled as printed; English same; stays
+69	keep			0	Kannada (C-103-3) garbled first letter; English same; stays
+70	keep			0	English 1-5-9- = Kannada (ತೈ. ಸಂ. ೧-೫-೯-)
+71	keep			0	English 3-4-2-1 = Kannada (ಚ. ಬ್ರಾ. ೩-೪-೨-೧)
+72	keep			0	English 8-14-3 = Kannada (ಋ. ಸಂ. ೮-೧೪-೩)
+73	keep			0	English 13-25 = Kannada (೫. ಟಿ. - ೧೩-೨೫)
+74	keep			0	Kannada heading ಋಕ್ ೩ = English Ṛk 3
+75	keep			0	Kannada heading ಋಕ್ ೫ = English Ṛk 5
+76	keep			0	Kannada heading ಋಕ್ ೭ = English Ṛk 7
+77	keep			0	Kannada heading ಋಕ್ ೧೩ = English Ṛk 13
+78	keep			0	Kannada heading ಋಕ್ ೧೪ = English Ṛk 14
+79	keep			0	English 5-3 and 5-2-3 = Kannada (ಬೃ. ಉ. ೫-೩) (ಬೃ. ತಾ. ೫-೨-೩)
+80	keep			0	English 12-31 = Kannada (ಬ್ರ. ಸೂ. ಶಂ. ಭಾ. ೧೨-೩೧)
+81	keep			0	English 53-2,3 = Kannada (ಪ್ರೈ. ಉ. ೫೩-೨,೩)
+82	keep			0	English 3-13_2 = Kannada (ಛಾ. ಉ. ೩-೧೩_೨)
+83	keep			0	English 3-1-9 = Kannada (ಮು. ಉ. ೩-೧-೯); stray ಮು. ೨ not in English
+84	keep			0	English ka-7-25 = Kannada (ಛ. ಉ. ಕ-೭-೨೫)
+85	keep			1	English 80 3-19 = Kannada (ಕೃ. ೮೦ ೩-೧೯) as printed
+86	keep			0	English 4-10 = Kannada (ಕೃ. ೪-೧೦)
+87	keep			0	English 8. 1-4-7 = Kannada (ಬೃ. ೮. ೧-೪-೭)
+88	keep			0	English 3 = Kannada (ಈಶ. ೩)
+89	keep			0	English 1-6 = Kannada (ತೈ. ಉ. ೧-೬); numbers agree, abbreviation is not a number
+90	keep			0	English 10-23 = Kannada (ಮ. ಉ ೧೦-೨೩)
+91	keep			0	English (Pā 5). C-3) = Kannada (ಪಾ ೫). C-೩) damaged; stays
+92	keep			0	Stray ೫ before the passage in Kannada; English has none; stays
+93	keep			1	English 4-80 and 4-11 = Kannada (ಶ್ರೀ. ಉ- ೪-೮೦) (ಶ್ರೀ. ಉ. ೪-೧೧) as printed
+94	keep			0	English 1-32 = Kannada (ಪುಸು. ೧-೩೨)
+95	keep			0	English 7 7 = Kannada (ಭ. ಗೀ. ೭ ೭)
+96	keep			0	English 7.192 = Kannada (ಶ ಬ್ರಾ. ಆ.೭.೧೯೨)
+97	keep			0	English 10-90.16 = Kannada (ಋ. ಸಂ. ೧೦-೯೦.೧೬)
+98	keep			0	English 3-6-1 = Kannada (ಛಾ. ಉ. ೩-೬-೧)
+99	keep			0	English 3-9-1 = Kannada (ಛ. ಆ. ೩-೯-೧)
+100	keep			0	English 3-10-1 = Kannada (ಛ. ಉ. ೩-೧೦-೧)
+101	keep			0	English 1-116 = Kannada (ಬೃ. ದೇ. ೧-೧೧೬)
+102	keep			0	English 7-13 = Kannada (ಬೃ- ಹೆ. ೭-೧೩)
+103	keep			0	English 1-16 = Kannada (ಐ. ಬ್ರಾ. ೧-೧೬)
+104	keep			0	English 10-2-2-3 = Kannada (ಪ. ಬ್ರ. ೧೦-೨-೨-೩)
+105	keep			0	English 6-1-1 = Kannada (ಕ: ಬಾ. ೬-೧-೧)
+106	keep			0	English 6-1-13 = Kannada (ಕೆ. ಬಾ. ೬-೧-೧೩)
+107	keep			0	English 6-2-1-7 = Kannada (ತೈ. ಸ. ೬-೨-೧-೭)
+108	keep			0	English 3-10-4 = Kannada (ಛಾ. ಉ. ೩-೧೦-೪), printed twice
+109	keep			0	English 10-2-2-1 = Kannada (ಶ. ಪ್ರಾ. ೧೦-೨-೨-೧)
+110	keep			0	English 10-2-2-2 = Kannada (ಪ. ಪತ್ರ, ೧೦-೨-೨-೨)
+111	keep			0	English 10-2-2-3 = Kannada (ಟ. ಪ್ರಾ. ೧೦-೨-೨-೩)
+112	keep			0	English 6-1-1-1 = Kannada (ಶ. ಪ್ರಾ. ೬-೧-೧-೧)
+113	keep			0	English 13-7-1-1 = Kannada (ಶ. ಚಾ. ೧೩-೭-೧-೧)
+114	keep			0	English 13-7-1-2 = Kannada (ಪ. ಬ್ರ. ೧೩-೭-೧-೨)
+115	keep			0	English 32-3 = Kannada (ಪಾ. ಸೂ. ೩೨-೩); ೩೨-೮ belongs to the next verse
+116	keep			1	English 31, 6-7-14 = Kannada (ಬೃ. ೩೧, ೬-೭-೧೪) as printed; does not fit Bṛ. U. 6-2-12 (Kannada ೬-೨-೧೨)
+117	keep			1	English 12-12-1- = Kannada (ಋ. ಸಂ. ೧೨-೧೨-೧- broken off in print; no Maṇḍala 12
+118	keep			0	English 7-5-1-2 = Kannada (ಶ. ಬಾ. ೭-೫-೧-೨) (ಶ. ಬ್ರಾ. ೭-೫-೧-೨)
+119	keep			1	English 4-40-16 = Kannada (ಶ. ಬ್ರಾ. ೪-೪೦-೧೬) as printed; earlier ೪-೪-೧-೧೫
+120	keep			0	Kannada heading ಋಕ್ ೧೧ = English Ṛk 11
+121	keep			0	Kannada heading ಋಕ್ ೧೨ = English Ṛk 12
+122	keep			0	Answer line has no number; Sanskrit text garbled in print, English stays
+123	keep			0	Kannada heading ಋಕ್ ೧೩ = English Ṛk 13
+124	keep			0	Kannada heading ಋಕ್ ೧೫ = English Ṛk 15
+125	keep			0	Kannada heading ಋಕ್ ೩ = English Ṛk 3
