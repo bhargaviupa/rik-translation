@@ -259,3 +259,12 @@ The branch numbered these 33-43; main already uses those numbers for other lesso
 
 
 - 2026-11-29 (Vol 2 English PDF): old builders mark no front-page slots by themselves. `printfix.mark_slots` now finds the preface under the heading "Translator's Preface" and the contents under a heading "Table of Contents"; the preface slot must be marked before the contents (marking adds the class `slot-head`, which the end-of-preface search does not recognise). `printfix.page_headings` handles "Page N (upper|lower) — Sūkta N, Rik N".
+
+## English PDFs of Vols 28–30 and the all-volume smoke test (Nov 28–29 2026)
+- **A decision that stays in a chat is lost.** The print scripts and the generated prompts were behind REQUIREMENTS and the user's decisions: the printed labels of N3 (e.g. "Word-to-word meaning" for प्रतिपदार्थ) are in REQUIREMENTS but no print script applies them (Vol 28 still prints "प्रतिपदार्थ (Pratipadārtha)"); the per-volume prompts said "prepared already" for volumes whose preface and contents do not reach the front-page frames. A rule is done only when REQUIREMENTS, the shared script and the prompt agree, and the smoke test shows it.
+- **Check that a section reaches the print, not only that the file has it.** `pdf_prep_report.py` counts sections in the English file; the embedder fills frames only where `printfix.mark_slots` recognises them. Vols 1–10 have both sections in the file; the frames stay empty, and Vol 4's preface text is not in the output at all (`publish/smoke_all.py`).
+- **A build is comparable only with the same fonts.** Missing Devanagari/Kannada fonts changed Vol 26 from 1598 to 1654 pages (`publish/setup_env.sh`).
+- **A by-product is not a deliverable:** `build_all.py` used to build the Kannada book as well; two sessions then produced the same files. English-only is the default now.
+- **Old builders write tracked files** (`publish/work/volN_audit.md`, `volN_clean.md`) when they run; `smoke_all.py` restores them. Do not commit those after a smoke run.
+- **Two sessions touching `publish/volbook.py`, `printfix.py`, `build_all.py` conflict:** keep both sides when they add independent functions; take the highest build number per key.
+
