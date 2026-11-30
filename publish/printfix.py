@@ -182,7 +182,7 @@ def stamp(doc):
     print(f'[build] {key} build {nums[key]:02d}')
     return doc.replace('</head>', css + '</head>', 1)
 
-_PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)\]?\s*(?:(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
+_PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)\]?\s*(?:(\s*\((?:upper|lower)(?: half)?\))?\s*(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
 def page_headings(doc):
     """Safety net for every builder: a heading of the working file that is only a page of the original ("Page 221 (continued)",
     "Pages 46–47 — The Bashkala Samhita…") never prints.  It becomes the invisible page mark that feeds the footer; a title after the dash
@@ -190,7 +190,8 @@ def page_headings(doc):
     have = set(re.findall(r'<(?:div class="pgmark"|h3 class="pg") id="(p[0-9ivxlc]+)"', doc)); n = 0
     def rep(m):
         nonlocal n
-        tag, attrs, pg, rng, title = m.groups()
+        tag, attrs, pg, rng, half, title = m.groups()
+        if half and title and re.match(r'(Sūkta \d+|Rik \d+)\b', re.sub(r'<[^>]+>', '', title)): title = ''     # 'Page 412 (lower) — Sūkta 10, Rik 7': a locator of the working file, not a title
         if 'class="pg"' in attrs: return m.group(0)                      # volbook's own page mark
         n += 1; pid = 'p' + pg; idattr = '' if pid in have else f' id="{pid}"'; have.add(pid)
         out = f'<div class="pgmark"{idattr} data-p="Kannada edition p{"p" if rng else ""}. {pg}{rng}"></div>'
@@ -329,7 +330,7 @@ def mark_slots(doc):
     doc = tag_section(doc, 'abbreviations', ('abbr refl', 'abbr'))
     doc = tag_section(doc, 'original_preface', ('preface',))                    # volbook: the translated preface of frontmatter_en.json
     if 'original_preface' not in found:                                         # a heading "Preface …"/"Pīṭhike" of the text, up to the next heading of the text
-        m = re.search(r'<(h1|h2)\b[^>]*class="(?:part|book|chapter)[^"]*"[^>]*(?:data-orig="P[īi][ṭt]hike"[^>]*>|>\s*(?:<[^>]+>\s*)*Preface\b[^<]*)', doc)
+        m = re.search(r'<(h1|h2)\b[^>]*class="(?:part|book|chapter)[^"]*"[^>]*(?:data-orig="P[īi][ṭt]hike"[^>]*>|>\s*(?:<[^>]+>\s*)*(?:Translator\W{1,6}s\s+)?Preface\b[^<]*)', doc)
         if m:
             hend = doc.index('>', m.start()) + 1
             ends = [x.start() for x in (re.compile(r'<h1\b[^>]*class="(?:part|book)[^"]*"').search(doc, hend), re.compile(r'<h2\b[^>]*class="(?:sukta|chapter|part)[^"]*"').search(doc, hend),
@@ -338,6 +339,11 @@ def mark_slots(doc):
                 e = min(ends); chunk = doc[m.start():e]
                 doc = doc[:m.start()] + '<section class="slot" data-slot="original_preface">' + _tag_heads(chunk) + '</section>' + doc[e:]
                 found['original_preface'] = True
+    if 'contents' not in found:                                                 # old builders: the translated contents is a heading "Table of Contents" of the text with the table under it
+        m = re.search(r'<h2\b[^>]*class="chapter[^"]*"[^>]*>\s*(?:<[^>]+>\s*)*Table of Contents\b[^<]*(?:<[^>]+>[^<]*)*?</h2>', doc)
+        if m and re.search(r'<table\b[^>]*class="contents"', doc[m.end():m.end() + 400000].split('<h2', 1)[0]):
+            nxt = re.compile(r'<h[12]\b').search(doc, m.end()); e = nxt.start() if nxt else None
+            if e: doc = doc[:m.start()] + '<section class="slot" data-slot="contents">' + _tag_heads(doc[m.start():e]) + '</section>' + doc[e:]; found['contents'] = True
     return doc, found
 
 _BL_HEAD = re.compile(r'(<h[12] class="(?:[^"]*\s)?(?:sukta|part|book|chapter)(?:\s[^"]*)?")([^>]*>)(.*?)(</h[12]>)', re.S)

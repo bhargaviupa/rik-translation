@@ -257,3 +257,5 @@ The branch numbered these 33-43; main already uses those numbers for other lesso
 - **Do not wait on a process with `pgrep -f "<text of my own command>"`**: a waiting shell matches itself and waits forever (it cost two stuck chains and a timed-out watcher). Use a pattern that cannot match its own command line (`pgrep -f "[v]olbook.py"`), or run the builds in one shell one after the other.
 - **A transcription that follows the printed word and not the glyph (a damaged numeral read from its ordinal) is a decision**: list it in `NOTES.md` (done by the agents) and in the report to the user.
 
+
+- 2026-11-29 (Vol 2 English PDF): old builders mark no front-page slots by themselves. `printfix.mark_slots` now finds the preface under the heading "Translator's Preface" and the contents under a heading "Table of Contents"; the preface slot must be marked before the contents (marking adds the class `slot-head`, which the end-of-preface search does not recognise). `printfix.page_headings` handles "Page N (upper|lower) — Sūkta N, Rik N".
