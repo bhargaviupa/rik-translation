@@ -38,8 +38,8 @@ Units: 1253 (bhashya 155, bhavartha 152, english 155, grammar 155, intro 19, pad
 - Saṃhitā units: 157
 - differing places: by rule: the reference is taken as correct: 94
 - differing places: the Pada-pāṭha or the word meanings have the reference form: 67
-- does not look like the reference verse of its number: 2
-- equal to the reference (letters; spelling habits apart): 52
+- does not look like the reference verse of its number: 1
+- equal to the reference (letters; spelling habits apart): 53
 - places that differ in spelling habit only (not listed): 25
 - same verse, letters differ: 103
 
