@@ -14,3 +14,5 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (103 entries, 66 sūktas, pp. 1–828); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (103 entries, 66 sūktas, pp. 1–828); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 32 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 2 also in second_pass/open.tsv; 34 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 34 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:

@@ -19,3 +19,8 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (287 entries, 41 sūktas, pp. 1–1006); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (287 entries, 41 sūktas, pp. 1–1006); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 33 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 6 also in second_pass/open.tsv; 57 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 57 number NOTE rows decided by reading the supplied Kannada; 3 English numbers corrected to the Kannada:
+  - This is the …-fourth sūkta. → This is the fifty-fourth sūkta. (Kannada ಇವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು (ಐವತ್ತನಾಲ್ಕನೆಯ, fifty-fourth) stands directly before ಸೂಕ್ತ ೫೪ (54))
+  - p. XIX to 30] → p. XIX to XXX] (Kannada prints [S. B. E. XLIV: p. XIX to XXX]; the Roman numeral is XXX, English had 30)
+  - This is the … sūkta. → This is the fifth sūkta. (Kannada ಇದನೆಯ ಸೂಕ್ತವು stands before ಸೂಕ್ತ ೫ (5) and the section opens with ಐದನೆಯ ಸೂಕ್ತವು)
