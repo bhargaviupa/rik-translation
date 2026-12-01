@@ -1,10 +1,11 @@
 # Vol 21: structure report (rv structure)
 
-Units: 3962 (bhashya 641, bhavartha 619, english 641, intro 66, pada 638, pratipada 641, preface 1, samhita 641, vishesha 74)
+Units: 3963 (bhashya 641, bhavartha 619, english 641, intro 66, mandala 1, pada 638, pratipada 641, preface 1, samhita 641, vishesha 74)
 
 ## Read from the Kannada file
 - Sanskrit blocks: 2076
 - bracketed lines of the Kannada file (not original text): 786
+- introductions to a Maṇḍala inside the volume (one unit each): 1
 - label bhashya: 706
 - label bhavartha: 619
 - label english: 641

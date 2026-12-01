@@ -1,6 +1,6 @@
 # Vol 21: import report (rv import)
 
-English file cut into 4635 pieces; units now 4636 (641 summary units added beside their bhāṣya).
+English file cut into 4636 pieces; units now 4637 (641 summary units added beside their bhāṣya).
 
 ## Proof 1: every English paragraph placed once
 - paragraphs of English text in the file: 12224
@@ -28,5 +28,6 @@ English file cut into 4635 pieces; units now 4636 (641 summary units added besid
 ## Left behind on purpose
 - NOTE marks numbered in file order: 375
 - Sanskrit blocks in the English file: 2075
+- introductions to a Maṇḍala (one piece each): 1
 - page headings (not taken over: pages come from the Kannada side): 833
 - Ṛk headings of the English file with a number the volume has not, placed by their position: 0

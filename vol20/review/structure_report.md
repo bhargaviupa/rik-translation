@@ -1,11 +1,12 @@
 # Vol 20: structure report (rv structure)
 
-Units: 2946 (appendix 1, bhashya 469, bhavartha 447, english 469, intro 53, pada 464, pratipada 467, preface 1, samhita 469, vishesha 106)
+Units: 2947 (appendix 1, bhashya 469, bhavartha 447, english 469, intro 53, mandala 1, pada 464, pratipada 467, preface 1, samhita 469, vishesha 106)
 
 ## Read from the Kannada file
 - Pariśiṣṭa sections (one unit each, after their sūkta): 1
 - Sanskrit blocks: 1520
 - bracketed lines of the Kannada file (not original text): 614
+- introductions to a Maṇḍala inside the volume (one unit each): 1
 - label bhashya: 522
 - label bhavartha: 461
 - label english: 469
