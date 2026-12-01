@@ -16,6 +16,9 @@ WORD = re.compile(r'^-\s*(.+?)\s*\(\*(.+?)\*\)\s*[—–-]+\s*(.+)$')        # a
 
 RUNIN = re.compile(r'([ऀ-ॿ][ऀ-ॿ\s]*?)\s*\(\*([^*]+)\*\)\s*[—–]+\s*(.*?)(?=\s*[ऀ-ॿ][ऀ-ॿ\s]*\(\*[^*]+\*\)\s*[—–]|$)')      # word meanings run on in one paragraph (older volumes): देव (*deva*)—meaning. अग्ने (*agne*)—…
 
+BOLDW = re.compile(r'\*\*\s*\(?([ऀ-ॿ][ऀ-ॿ\s।()]*?)\)?\s*(?:\(+\*?([^)*]+?)\*?\)+)?\s*\*\*\s*[—–:-]+\s*(.*?)(?=\s*[|;,.]?\s*(?:-\s*)?\*\*\s*\(?[ऀ-ॿ]|$)')      # the old volumes: **देव (deva)** — meaning | **अग्ने** — …
+LATW = re.compile(r'\(?\*{1,2}([^*]{1,60}?)\*{1,2}\)?\s*[—–]\s*(.*?)(?=[;.]\s*\(?\*{1,2}[^*]{1,60}\*{1,2}\)?\s*[—–]|$)')      # *indraḥ* — Indra; *gavām* — of cows; … (headwords in Latin letters only)
+
 def fold(s):
     """the search key: Latin letters without diacritics, lower case (Savitṛ, savitr and सवितृ meet in 'savitr')"""
     s = unicodedata.normalize('NFD', s)
@@ -106,6 +109,17 @@ def volume_rows(vol, english=True):
                 for line in flat(en_items, 'text'):
                     for w in RUNIN.finditer(NOTE.sub('', line).strip()):
                         if w.group(3).strip(): n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word=w.group(1).strip(), iast=w.group(2), meaning=w.group(3).strip(' .।')))
+            if not n:                                                            # headwords in bold Devanagari (Vols 2-8); the transliteration is made here where the file gives none
+                for line in flat(en_items, 'text'):
+                    for w in BOLDW.finditer(NOTE.sub('', line).strip()):
+                        mg = w.group(3).strip(' |;"“”')
+                        if mg: n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word=w.group(1).strip(' ()'), iast=(w.group(2) or to_iast(w.group(1).strip(' ()'))).strip(' ()'), meaning=mg))
+            if not n:                                                            # headwords in Latin letters only (Vols 4, 5, 7-10): the column `word` stays empty, nothing is typed
+                for line in flat(en_items, 'text'):
+                    if DEVA.search(line) or len(LATW.findall(line)) < 3: continue
+                    for w in LATW.finditer(NOTE.sub('', line).strip()):
+                        mg = w.group(2).strip(' |;"“”')
+                        if mg: n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word='', iast=w.group(1).strip(), meaning=mg))
     return units, words
 
 ORDW = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth Eleventh Twelfth Thirteenth Fourteenth Fifteenth Sixteenth Seventeenth Eighteenth Nineteenth Twentieth'.split())}
@@ -350,7 +364,7 @@ def check(vols):
         notes = q('select sum(open_notes) from units where vol=?', v)[0][0] or 0
         print(f'units {n_units}; units that should have English {should[0]}, with English {should[1] or 0}; words {nw}; contents rows {nc}; open notes {notes}')
         # the search: a word of the volume typed in Latin, Devanagari and Kannada must find a unit of the volume
-        w = q("select iast, word from words where vol=? and length(iast)>=6 order by n desc, unit_id limit 1", v)
+        w = q("select iast, word from words where vol=? and length(iast)>=6 and word<>'' order by n desc, unit_id limit 1", v)
         if not w:
             sa = q("select sa from units where vol=? and sa<>'' limit 1", v); dv = max(re.findall('[ऀ-ॿ]{5,}', ACCENTS.sub('', sa[0][0])), key=len, default='') if sa else ''
             w = [(to_iast(dv), dv)] if dv else []
