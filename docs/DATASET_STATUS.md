@@ -5,7 +5,7 @@
 reference text (`refs/mandala`) for the range of `volN/pubcfg.json`. "With English" = units that should have English (all kinds except verse,
 Pada, bhāṣya block and the edition's own English) and have it. Order of work: 17 → 19, 20, 21, 11 → 18, 22–30 → 12–16 → 2–10 → 1.*
 
-**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 26 27 28 29 30 12 13 14 1`
+**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 26 27 28 29 30 12 13 14 15 1`
 
 | Vol | reader | Ṛks expected / found | units | with English | words | contents rows | open notes | state | what is missing and why |
 |---|---|---|---|---|---|---|---|---|---|
@@ -27,10 +27,11 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 | 12 | units | 132 / 132 | 1231 | 632 of 703 | 2073 | 182 | 0 | finished | Older style (remarks in the text, no NOTE marks; part labels in bold). 71 grammar units have Kannada and no English under a Grammar label (from 1.162.18 on the English has the grammar only partly). No gist for 1.163.11, 1.164.15. |
 | 13 | units | 142 / 142 | 1294 | 725 of 729 | 2346 | 175 | 222 | finished | No Pada label for 1.171.6, 1.173.6, 1.181.2. Kannada without English: word meanings, gist, Special Topics and grammar of 1.180.4 (the English has them under another heading or not at all). |
 | 14 | units | 316 / 316 | 2690 | 1327 of 1432 | 2578 | 279 | 0 | finished | Older style, file without headings in the Kannada and with sūkta headings only from 2.6 on in the English (the others entered by "Sūkta—N" lines or at Ṛk 1). 81 grammar units, 9 sūkta introductions, 8 word meanings and 6 gists have Kannada and no English under their label. No Pada label for 2.19.6; no bhāṣya for 2.9.1, 2.18.1. Words table thin (2,578): many word meanings are not in the list form. |
+| 15 | units | 277 / 276 | 2241 | 1138 of 1138 | 1287 | 193 | 0 | finished | **2.34.5: its Saṃhitā is missing in the supplied text** (p. 236 opens with its Pada), so neither file heads it; its Pada, bhāṣya and the rest stand under 2.34.4. No Pada label for 2.30.6. Older style (no NOTE marks). Words table thin (1,287): most word meanings are not in the list form. The introduction to Maṇḍala 3 is a unit of its own. |
 | 1 | prose | 18 / 13 | 4795 | 4733 of 4733 | 0 | 233 | 0 | prose only | Its nature: chapters. 1.1.3, 5, 6, 8, 9 have no heading of their own in the English file (their text stands under the Ṛk before). To be revisited last. |
 
 ## Next volume
-15
+16
 
 ## Log of tool changes
 - **Dec 1 2026 — why half of the units of Vols 19, 20, 21 had no address.** The Kannada files of Vols 14, 19, 20, 21 and 26 have no
