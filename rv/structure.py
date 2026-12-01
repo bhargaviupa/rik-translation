@@ -43,6 +43,7 @@ def add_headings(L, ref, st):
             if lab == 'samhita': blocks.append((i, j, labline)); lab = None      # only the first block after the label is the verse
             i = j; continue
         i += 1
+    noverse = {}                                                              # Saṃhitā labels with a block under them that is no verse
     pos = -1; spans = {}; opens = {}                                                      # line number -> key of the Ṛk that opens there
     located = []                                                              # (key index, label line, block end)
     for (i, j, ll) in blocks:
@@ -51,7 +52,12 @@ def add_headings(L, ref, st):
             st['Saṃhitā blocks that continue the verse before them (label repeated)'] += 1; located[-1] = (pos, located[-1][1], j); continue
         span = 1
         for k in range(pos + 1, min(pos + 6, len(rc))) if pos >= 0 else []:
-            if score(b, rc[k]) >= 75: hit = k; break
+            if score(b, rc[k]) >= 75:
+                hit = k                                                       # the next verse that it reads as; a later one only if it reads clearly better as that
+                for k2 in range(k + 1, min(pos + 6, len(rc))):                # (1.108.9 and 10 open with the same words: the verse of 10 was taken for 9)
+                    if score(b, rc[k2]) >= 92 and score(b, rc[k2]) >= score(b, rc[hit]) + 3: hit = k2
+                if hit != k: st['verses that read as a later verse clearly better than as the next one (taken as the later one)'] += 1
+                break
             for n in (2, 3):                                                  # two or three short verses printed as one (a dvipadā pair: "॥ ೧ ॥ ॥ ೨ ॥")
                 if k + n <= len(rc) and len({keys[x][:2] for x in range(k, k + n)}) == 1 and len(b) > 1.3 * len(rc[k]) and fuzz.ratio(b, ''.join(rc[k:k + n])) >= 80: hit, span = k, n; break
             if hit is not None: break
@@ -61,7 +67,7 @@ def add_headings(L, ref, st):
             elif pos < 0:
                 best = process.extractOne(b, rc, scorer=fuzz.partial_ratio)
                 if best and best[1] >= 85: hit = best[2]
-        if hit is None: st['Saṃhitā blocks that are no verse of the reference in order (left in the Ṛk before them)'] += 1; continue
+        if hit is None: st['Saṃhitā blocks that are no verse of the reference in order (left in the Ṛk before them)'] += 1; noverse[ll] = b; continue
         if located and hit == pos + 1 and keys[hit][:2] == keys[pos][:2] and not any(_label(L[x].strip()) not in (None, 'samhita') for x in range(located[-1][2], ll)):
             # the next verse under a repeated Saṃhitā label, with no other part between: the edition prints the two as one (the pair broken by a page)
             pl = located[-1][1]; spans[pl] = keys[hit + span - 1][2]; pos = hit + span - 1; located[-1] = (pos, pl, j)
@@ -70,9 +76,14 @@ def add_headings(L, ref, st):
         opens[ll] = keys[hit]; pos = hit + span - 1; located.append((pos, ll, j))
     # reference verses between two located ones that have no label: look for their lines
     xspan = {}; extra = {}                                                                # line -> (key, n lines): a label and a heading are put before it
-    for a in range(len(located) - 1):
-        (k0, l0, e0), (k1, l1, e1) = located[a], located[a + 1]
-        kprev, lprev = k0, l0
+    figopen = {}                                                              # line of a figure that stands for a verse -> key
+    used = {ll for (_, ll, _) in located}; seq = list(located)
+    if located:                                                               # the verses of the first sūkta that stand before the first verse located (its label garbled: 1.95.1)
+        f0 = located[0][0]; g0 = next(x for x in range(f0, -1, -1) if x == 0 or keys[x - 1][:2] != keys[f0][:2])
+        if g0 < f0: seq.insert(0, (g0 - 1, -1, 0))
+    for a in range(len(seq) - 1):
+        (k0, l0, e0), (k1, l1, e1) = seq[a], seq[a + 1]
+        kprev, lprev = k0, l0; gap0 = e0; lost = []
         for k in range(k0 + 1, k1):
             best = (0, None, None)
             for x in range(e0, l1):
@@ -90,8 +101,30 @@ def add_headings(L, ref, st):
                 extra[best[1]] = (keys[k], best[2]); e0 = best[1] + best[2]; st['verses without a Saṃhitā label, found by their letters (label restored)'] += 1
                 if k + 1 == k1 and keys[k][:2] == keys[k1][:2] and l1 in opens and l1 not in spans and not any(_label(L[x].strip()) not in (None, 'samhita') for x in range(e0, l1)):
                     xspan[best[1]] = keys[k1][2]; del opens[l1]; st['verses printed together under one number pair (one Ṛk unit for them)'] += 1      # its second verse follows under a repeated label
-            else: st['reference verses not found between their neighbours'] += 1
-    out = []; cur_s = None; marks = sorted(list(opens.items()) + [(x, k) for x, (k, n) in extra.items()])
+            else: lost.append(k)
+        if lost:
+            # the verse is not in the supplied text as letters.  Places where a Ṛk opens all the same: a Saṃhitā label with a figure (the verse is a picture
+            # in the supplied text) or with a block that is no verse under it; a figure after which the parts start over (no label at all).  If there
+            # are exactly as many such places between the two neighbours as verses lost, each place is its verse, in order: the count makes it certain.
+            pts = []; lastk = None
+            for x in range(gap0, l1):
+                t = L[x].strip(); kd_ = _label(t)
+                if kd_ == 'samhita' and x not in used and x not in opens:
+                    nx = next((y for y in range(x + 1, l1) if L[y].strip()), None)
+                    far = x in noverse and max(fuzz.partial_ratio(rc[k], noverse[x]) for k in lost + [k0, k1] if 0 <= k < len(rc)) < 60      # the block under it has nothing of a verse here (it is the bhāṣya: verse and Pada lost)
+                    if nx is not None and (L[nx].strip().startswith('[figure') or far): pts.append(('label', x))
+                    elif x in noverse: pts.append(('doubt', x))                # a block that may be part of a verse (verses printed in pairs): nothing is decided by counting here
+                elif t.startswith('[figure') and not (pts and pts[-1][0] == 'label' and not any(_label(L[y].strip()) for y in range(pts[-1][1] + 1, x))):
+                    nk = next((_label(L[y].strip()) for y in range(x + 1, l1) if _label(L[y].strip())), None)
+                    if lastk in ORDER and nk in ('pada', 'bhashya', 'pratipada') and ORDER.index(nk) < ORDER.index(lastk): pts.append(('figure', x))
+                if kd_: lastk = kd_
+            if len(pts) == len(lost) and not any(h == 'doubt' for h, x in pts) and not any(x in extra for x in range(gap0, l1)):
+                for (how, x), k in zip(pts, lost):
+                    if how == 'label': opens[x] = keys[k]
+                    else: figopen[x] = keys[k]
+                    st['Ṛks whose verse is a picture or is missing in the supplied text, opened at their Saṃhitā label or figure (the verse stands in the reference)'] += 1
+            else: st['reference verses not found between their neighbours'] += len(lost)
+    out = []; cur_s = None; marks = sorted(list(opens.items()) + [(x, k) for x, (k, n) in extra.items()] + list(figopen.items()))
     # where a new sūkta begins: at its title line if there is one after the Ṛk before it
     sukta_at = {}; prev_line = 0
     for x, key in marks:
@@ -107,6 +140,7 @@ def add_headings(L, ref, st):
     for x, l in enumerate(L):
         if x in sukta_at: out += [f'## ಸೂಕ್ತ {kd(sukta_at[x][1])} (ಮಂಡಲ {kd(sukta_at[x][0])})', '']
         if x in opens: out += [f'#### ಋಕ್ {kd(opens[x][2])}' + (f'-{kd(spans[x])}' if x in spans else ''), '']; st['Ṛk headings made from the verses'] += 1
+        if x in figopen: out += [f'#### ಋಕ್ {kd(figopen[x][2])}', '', '*ಸಂಹಿತಾಪಾಠಃ*', '']; st['Ṛk headings made from the verses'] += 1
         if x in extra: out += [f'#### ಋಕ್ {kd(extra[x][0][2])}' + (f'-{kd(xspan[x])}' if x in xspan else ''), '', '*ಸಂಹಿತಾಪಾಠಃ*', '']; st['Ṛk headings made from the verses'] += 1
         out.append(l)
         if any(x == y + n - 1 for y, (k, n) in extra.items()) and x + 1 < len(L) and L[x + 1].startswith('> ') and l.startswith('> '): out.append('')      # the verse ends here: what follows in the block is not verse
@@ -245,6 +279,12 @@ def compare_verses(vol, units, ref):
         ed = ' '.join(kn2deva(x) for it in u['kn'] if it[0] == 'block' for x in it[1])
         if key not in ref: st['no reference verse with this number'] += 1; rows.append((key, 'no reference verse', '', ed[:60], '')); u['ref'] = None; continue
         u['ref'] = [x for r_ in range(key[2], (u.get('rk_to') or key[2]) + 1) for x in ref.get((key[0], key[1], r_), [])]; rv = ' '.join(u['ref'])
+        if not canon(ed).strip():                                             # a verse whose label was restored stands in plain lines, not in a block
+            tx = [kn2deva(it[1]) for it in u['kn'] if it[0] == 'text'][:6]; cands = [' '.join(tx[:n]) for n in range(1, len(tx) + 1)]
+            ed = max(cands, key=lambda e: difflib.SequenceMatcher(None, canon(rv), canon(e), autojunk=False).ratio(), default='')
+            if difflib.SequenceMatcher(None, canon(rv), canon(ed), autojunk=False).ratio() < 0.6: ed = ''
+        if not canon(ed).strip():                                             # a picture or a gap in the supplied text: the reference verse stands for it (listed for the editor)
+            st['verse not in the supplied text as letters (a picture or a gap): the reference verse stands for it'] += 1; rows.append((key, 'verse missing in the supplied text', rv[:60], '', 'a picture or a gap; the reference verse is shown')); u['diffs'] = None; continue
         a, b = canon(rv), canon(ed); ratio = difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
         u['match'] = round(ratio, 3)
         if a == b or habit(rv) == habit(ed): st['equal to the reference (letters; spelling habits apart)'] += 1; u['diffs'] = []; continue
