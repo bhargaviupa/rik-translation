@@ -5,7 +5,7 @@
 reference text (`refs/mandala`) for the range of `volN/pubcfg.json`. "With English" = units that should have English (all kinds except verse,
 Pada, bhāṣya block and the edition's own English) and have it. Order of work: 17 → 19, 20, 21, 11 → 18, 22–30 → 12–16 → 2–10 → 1.*
 
-**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 1`
+**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 1`
 
 | Vol | reader | Ṛks expected / found | units | with English | words | contents rows | open notes | state | what is missing and why |
 |---|---|---|---|---|---|---|---|---|---|
@@ -17,10 +17,11 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 | 18 | units | 455 / 455 | 3390 | 1569 of 1570 | 6364 | 258 | 332 | finished | 5.4.11 carries the number 10 a second time in both files (renumbered from the verse). Special Topics of 4.23.2 has Kannada and no English (not translated). The introduction to Maṇḍala 5 is a unit of its own. 19 parts have English but no Kannada label. |
 | 22 | units | 471 / 471 | 3420 | 1536 of 1536 | 6894 | 129 | 82 | finished | No gist for 7.48.3 in either file. Both files head 7.38 as "Sūkta 38 (Maṇḍala 2)" (a misread running head): repaired by the tool. Two Ṛk headings renumbered from the verse. |
 | 23 | units | 699 / 699 | 5023 | 2226 of 2231 | 8138 | 99 | 175 | finished | 7.104.20 has only its verse and the edition's English in the supplied text (no Pada, bhāṣya, word meanings, gist); no Pada label for 8.19.18, no bhāṣya for 8.19.37, no word meanings and gist for 8.4.9. Kannada without English (not translated): gist of 8.3.24, 8.5.10; word meanings and gist of 8.19.20. One verse does not look like the reference verse of its number (`vol23/review/source_faults.tsv`). |
+| 24 | units | 730 / 730 | 5211 | 2295 of 2295 | 8412 | 78 | 521 | finished | No Pada label in the supplied text for 8.21.8, 8.35.16; no bhāṣya label for 8.21.4, 8.21.8. 23 parts have English but no Kannada label. One verse does not look like the reference verse of its number. |
 | 1 | prose | 18 / 13 | 4795 | 4733 of 4733 | 0 | 233 | 0 | prose only | Its nature: chapters. 1.1.3, 5, 6, 8, 9 have no heading of their own in the English file (their text stands under the Ṛk before). To be revisited last. |
 
 ## Next volume
-24
+25
 
 ## Log of tool changes
 - **Dec 1 2026 — why half of the units of Vols 19, 20, 21 had no address.** The Kannada files of Vols 14, 19, 20, 21 and 26 have no
