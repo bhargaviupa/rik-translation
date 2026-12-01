@@ -84,6 +84,18 @@ def run(vol):
     by = {}
     for u in units: by.setdefault((u['m'], u['s'], u['rk'], u['kind']), u); u['en'] = []; u['notes'] = []
     orphans = []; made = 0; nolabel = []
+    # a Ṛk heading of the English file whose number the volume has not (a misprinted verse number kept as printed: "Ṛk 84" between 13 and 15):
+    # its pieces go to the Ṛk that stands at that place, if that Ṛk is in the units and the English has no heading for it
+    have = {(u['m'], u['s'], u['rk']) for u in units if u['rk']}; inen = {(p['m'], p['s'], p['rk']) for p in pieces if p['rk']}; prev = {}; remap = {}
+    for p in pieces:
+        if not p['rk']: continue
+        k3 = (p['m'], p['s'], p['rk'])
+        if k3 not in have and k3 not in remap:
+            want = (p['m'], p['s'], prev.get((p['m'], p['s']), 0) + 1)
+            if want in have and want not in inen: remap[k3] = want
+        if k3 in remap: p['rk'] = remap[k3][2]
+        prev[(p['m'], p['s'])] = p['rk']
+    st['Ṛk headings of the English file with a number the volume has not, placed by their position'] = len(remap)
     for p in pieces:
         key = (p['m'], p['s'], p['rk'], p['kind']); u = by.get(key)
         if u is None and p['kind'] == 'summary':                               # the summary of the bhāṣya has no Kannada of its own: a unit beside the bhāṣya unit
@@ -97,6 +109,9 @@ def run(vol):
         if u is None: orphans.append(p); continue
         u['en'] += p['en']
         if p.get('loose'): u.setdefault('loose', []).extend(p['loose'])
+    span = {(u['m'], u['s'], u['rk']): u['rk_to'] for u in units if u.get('rk_to')}      # verses printed together: the units made here stand for the same Ṛks
+    for u in units:
+        if u.get('rk') and (u['m'], u['s'], u['rk']) in span: u['rk_to'] = span[(u['m'], u['s'], u['rk'])]
     # repairs kept as data (data/import_fixes.json): applied at every run
     import json
     fp = os.path.join(P['data'], 'import_fixes.json'); fx = json.load(open(fp, encoding='utf8')) if os.path.exists(fp) else {}; fixed = []

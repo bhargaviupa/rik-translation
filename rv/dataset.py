@@ -37,7 +37,7 @@ def volume_rows(vol):
     """-> (units, words) as lists of dicts, in the order of the book"""
     path = os.path.join(vol_paths(vol)['data'], 'units.jsonl')
     U = [json.loads(l) for l in open(path, encoding='utf8')]
-    units, words, page, seq = [], [], None, 0
+    units, words, page, seq = [], [], None, 0; seen = collections.Counter()
     for u in U:
         start_page = page
         for it in u.get('kn') or []:
@@ -54,20 +54,22 @@ def volume_rows(vol):
             sa = to_deva(blk) if blk else flat(en_items, 'block')            # an introduction keeps Sāyaṇa's lines among its English items, already in Devanagari
         sa = '\n'.join(sa).strip()
         if not (en or kn or sa): continue
-        seq += 1
+        seq += 1; seen[u['id']] += 1; to = u.get('rk_to') if rk else None
+        uid = u['id'] if seen[u['id']] == 1 else f"{u['id']}~{seen[u['id']]}"          # an id the units give twice (a part printed twice in the supplied text) stays apart
+        rks = f'{rk}–{to}' if to else rk
         title = ''
         if kind == 'vishesha' and en:                                            # a special-topic note opens with the word it discusses: "Indra—The commentator …"
             t = re.match(r'^\s*(.{2,60}?)\s*[—–]\s*\S', en)
             if t and '.' not in t.group(1): title = re.sub(r'\s*\(\*[^)]*\*\)', '', t.group(1)).strip()
-        units.append(dict(id=u['id'], vol=vol, mandala=m, sukta=s, rk=rk, kind=kind, seq=seq, page=start_page, title=title, en=en, sa=sa,
+        units.append(dict(id=uid, rk_to=to, vol=vol, mandala=m, sukta=s, rk=rk, kind=kind, seq=seq, page=start_page, title=title, en=en, sa=sa,
                           sa_iast=to_iast(sa) if sa else '', kn=kn, state=u.get('state') or '', open_notes=len(u.get('notes') or []),
-                          grp=f'{vol}:{m}.{s}.{rk or 0}', label=(f'RV {m}.{s}' + (f'.{rk}' if rk else '')) if m else f'Vol {vol} front matter',
-                          gtitle=(f'Maṇḍala {m} · Sūkta {s}' + (f' · Ṛk {rk}' if rk else ' · introduction')) if m else 'Front matter'))
+                          grp=f'{vol}:{m}.{s}.{rk or 0}', label=(f'RV {m}.{s}' + (f'.{rks}' if rk else '')) if m else f'Vol {vol} front matter',
+                          gtitle=(f'Maṇḍala {m} · Sūkta {s}' + (f' · Ṛk {rks}' if rk else ' · introduction')) if m else 'Front matter'))
         if kind == 'pratipada':
             n = 0
             for line in flat(en_items, 'text'):
                 w = WORD.match(NOTE.sub('', line).strip())
-                if w: n += 1; words.append(dict(unit_id=u['id'], vol=vol, mandala=m, sukta=s, rk=rk, n=n, word=w.group(1), iast=w.group(2), meaning=w.group(3).strip()))
+                if w: n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word=w.group(1), iast=w.group(2), meaning=w.group(3).strip()))
     return units, words
 
 ORDW = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth Eleventh Twelfth'.split())}
@@ -83,7 +85,7 @@ def prose_rows(vol):
         en = NOTE.sub('', en).strip(); sa = sa.strip()
         if not (en or sa): return
         n += 1
-        units.append(dict(id=f'{vol}.g{g:04d}.{n:05d}', vol=vol, mandala=m, sukta=s, rk=rk, kind=kind, seq=n, page=page, title='', en=en, sa=sa, sa_iast=to_iast(sa) if sa else '',
+        units.append(dict(id=f'{vol}.g{g:04d}.{n:05d}', rk_to=None, vol=vol, mandala=m, sukta=s, rk=rk, kind=kind, seq=n, page=page, title='', en=en, sa=sa, sa_iast=to_iast(sa) if sa else '',
                           kn='', state='', open_notes=0, grp=f'{vol}:g{g}', gtitle=gtitle,
                           label=(f'RV {m}.{s}' + (f'.{rk}' if rk else '') + f' · Vol {vol}') if m else f'Vol {vol}' + (f' · {chapter.split(" — ")[0].split(". ")[0]}' if chapter else '')))
     i = 0
@@ -185,24 +187,24 @@ def build(vols):
     if os.path.exists(db): os.remove(db)
     con = sqlite3.connect(db); c = con.cursor()
     c.executescript('''
-      create table units(id text primary key, vol int, mandala int, sukta int, rk int, kind text, seq int, page text, title text, en text, sa text, sa_iast text, kn text, state text, open_notes int, grp text, label text, gtitle text);
+      create table units(id text primary key, vol int, mandala int, sukta int, rk int, rk_to int, kind text, seq int, page text, title text, en text, sa text, sa_iast text, kn text, state text, open_notes int, grp text, label text, gtitle text);
       create table words(unit_id text, vol int, mandala int, sukta int, rk int, n int, word text, iast text, meaning text);
       create table contents(vol int, sukta int, kind text, title text, page text, unit text);
       create table pages(vol int, page text, kn text);
       create table topics(unit_id text, tag text, category text, hits int);
       create virtual table search using fts5(id unindexed, kind unindexed, en, sa, kn, key, tokenize='trigram');
       create index units_addr on units(mandala, sukta, rk); create index words_iast on words(iast); create index topics_tag on topics(tag);''')
-    c.executemany('insert into units values(:id,:vol,:mandala,:sukta,:rk,:kind,:seq,:page,:title,:en,:sa,:sa_iast,:kn,:state,:open_notes,:grp,:label,:gtitle)', units)
+    c.executemany('insert into units values(:id,:vol,:mandala,:sukta,:rk,:rk_to,:kind,:seq,:page,:title,:en,:sa,:sa_iast,:kn,:state,:open_notes,:grp,:label,:gtitle)', units)
     c.executemany('insert into words values(:unit_id,:vol,:mandala,:sukta,:rk,:n,:word,:iast,:meaning)', words)
     c.executemany('insert into contents values(:vol,:sukta,:kind,:title,:page,:unit)', contents)
     c.executemany('insert into pages values(:vol,:page,:kn)', pages)
     c.executemany('insert into topics values(:unit_id,:tag,:category,:hits)', topics)
     c.executemany('insert into search values(?,?,?,?,?,?)', [(u['id'], u['kind'], u['en'], ACCENTS.sub('', u['sa']), u['kn'], fold(u['en'] + ' ' + u['sa_iast'])) for u in units])
     con.commit(); con.close()
-    site(out, units, words, contents, topics, vols)
+    pages_made = site(out, units, words, contents, topics, vols)
     k = collections.Counter(u['kind'] for u in units)
     print(f"dataset: volumes {vols}; units {len(units)} ({', '.join(f'{a} {b}' for a, b in k.most_common())}); words {len(words)}; contents rows {len(contents)}; Kannada pages {len(pages)}; topic tags {len(topics)} on {len({t['unit_id'] for t in topics})} units")
-    print(f'wrote dataset/out/rigveda.sqlite ({os.path.getsize(db) // 1024} KB), dataset/out/index.html ({os.path.getsize(os.path.join(out, "index.html")) // 1024} KB)')
+    print(f'wrote dataset/out/rigveda.sqlite ({os.path.getsize(db) // 1024} KB), dataset/out/index.html ({os.path.getsize(os.path.join(out, "index.html")) // 1024} KB) and ' + ', '.join(f'vol{r[0]}.html ({r[6]} KB)' for r in pages_made))
 
 def query(text, limit=10):
     """search from Python or the shell: any script, with or without diacritics.  -> rows (id, kind, snippet)"""
@@ -214,14 +216,88 @@ def query(text, limit=10):
     return con.execute("select id, kind, snippet(search, 5, '[', ']', ' … ', 12) from search where key match ? order by rank limit ?", (key, limit)).fetchall()
 
 def site(out, units, words, contents, topics, vols):
-    """the page: the data as compact arrays inside one HTML file (no server, no network)"""
+    """the pages: one self-contained page per volume (dataset/out/volN.html: its data as compact arrays, the reader and the search inside the
+    volume; no server, no network) and index.html, a light list of the volumes with their counts"""
     tags = collections.defaultdict(list)
     for t in topics: tags[t['unit_id']].append(t['tag'])
-    data = dict(vols=vols,
-                units=[[u['id'], u['mandala'], u['sukta'], u['rk'], u['kind'], u['page'], u['title'], u['en'], u['sa'], tags.get(u['id'], []), u['grp'], u['label'], u['gtitle']] for u in units],
-                words=[[w['unit_id'], w['word'], w['iast'], w['meaning']] for w in words],
-                contents=[[r['vol'], r['sukta'], r['kind'], r['title'], r['page'], r.get('unit')] for r in contents],
-                cats={t['tag']: t['category'] for t in topics})
-    tpl = open(os.path.join(os.path.dirname(__file__), 'dataset_site.html'), encoding='utf8').read()
-    page = tpl.replace('/*DATA*/null', json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
-    open(os.path.join(out, 'index.html'), 'w', encoding='utf8').write(page)
+    tpl = open(os.path.join(os.path.dirname(__file__), 'dataset_site.html'), encoding='utf8').read(); rows = []
+    for old in os.listdir(out):
+        if re.fullmatch(r'vol\d+\.html', old): os.remove(os.path.join(out, old))
+    for v in vols:
+        U = [u for u in units if u['vol'] == v]; ids = {u['id'] for u in U}; W = [w for w in words if w['vol'] == v]; C = [r for r in contents if r['vol'] == v]
+        data = dict(vols=[v], all=vols,
+                    units=[[u['id'], u['mandala'], u['sukta'], u['rk'], u['kind'], u['page'], u['title'], u['en'], u['sa'], tags.get(u['id'], []), u['grp'], u['label'], u['gtitle']] for u in U],
+                    words=[[w['unit_id'], w['word'], w['iast'], w['meaning']] for w in W],
+                    contents=[[r['vol'], r['sukta'], r['kind'], r['title'], r['page'], r.get('unit')] for r in C],
+                    cats={t['tag']: t['category'] for t in topics if t['unit_id'] in ids})
+        page = tpl.replace('/*DATA*/null', json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+        open(os.path.join(out, f'vol{v}.html'), 'w', encoding='utf8').write(page)
+        rks = set()
+        for u in U:
+            if u['rk']: rks.update((u['mandala'], u['sukta'], r) for r in range(u['rk'], (u.get('rk_to') or u['rk']) + 1))
+        sk = sorted({(u['mandala'], u['sukta']) for u in U if u['sukta']})
+        rng = ''
+        if sk:
+            by = collections.OrderedDict()
+            for m_, s_ in sk: by.setdefault(m_, []).append(s_)
+            rng = ' · '.join(f'Maṇḍala {m_}, Sūkta' + (f's {x[0]}–{x[-1]}' if len(x) > 1 else f' {x[0]}') for m_, x in by.items())
+        rows.append((v, rng or 'Introduction and chapters of prose', len(sk), len(rks), len(U), len(W), os.path.getsize(os.path.join(out, f'vol{v}.html')) // 1024))
+    tr = ''.join(f'<tr><td><a href="vol{v}.html">Volume {v}</a></td><td>{html.escape(r)}</td><td class="n">{a or ""}</td><td class="n">{b or ""}</td><td class="n">{c}</td><td class="n">{d or ""}</td></tr>' for v, r, a, b, c, d, kb in rows)
+    tot = f'<tr class="tot"><td>All</td><td>{len(rows)} volumes</td><td class="n">{sum(r[2] for r in rows)}</td><td class="n">{sum(r[3] for r in rows)}</td><td class="n">{sum(r[4] for r in rows)}</td><td class="n">{sum(r[5] for r in rows)}</td></tr>'
+    ix = open(os.path.join(os.path.dirname(__file__), 'dataset_index.html'), encoding='utf8').read().replace('<!--ROWS-->', tr + tot)
+    open(os.path.join(out, 'index.html'), 'w', encoding='utf8').write(ix)
+    return rows
+
+def volume_range(vol):
+    """the sūktas a volume covers, from the range line of its pubcfg.json ("Maṇḍala 5 · Sūktas 9–62", "Maṇḍala 1 · Sūkta 184 – Maṇḍala 2 · Sūkta 23")
+    -> [(maṇḍala, first, last)]; last None = to the end of the Maṇḍala"""
+    try: line = json.load(open(os.path.join(vol_paths(vol)['dir'], 'pubcfg.json'), encoding='utf8')).get('range_line') or ''
+    except OSError: return []
+    out = []
+    for m in re.finditer(r'Maṇḍala (\d+) · Sūktas? (\d+)(?:–(\d+))?(\s*–\s*Maṇḍala)?', line):
+        a = int(m.group(2)); out.append([int(m.group(1)), a, int(m.group(3)) if m.group(3) else (None if m.group(4) else a)])
+    if len(out) == 2 and out[0][2] is None: out[1] = [out[1][0], 1, out[1][1]]      # "… Sūkta 184 – Maṇḍala 2 · Sūkta 23": from the one to the other
+    return [tuple(x) for x in out]
+
+PARTS = ['samhita', 'pada', 'bhashya', 'pratipada', 'bhavartha']
+def check(vols):
+    """`rv dataset-check N …` (after `rv dataset`): each volume in the database against the reference text and its own units; prints the row of
+    docs/DATASET_STATUS.md and the lists behind it"""
+    con = sqlite3.connect(os.path.join(ROOT, 'dataset', 'out', 'rigveda.sqlite')); q = lambda sql, *a: con.execute(sql, a).fetchall()
+    for v in vols:
+        n_units = q('select count(*) from units where vol=?', v)[0][0]
+        if not n_units: print(f'Vol {v}: not in the database'); continue
+        rng = volume_range(v); ref = read_reference(sorted({m for m, a, b in rng})) if rng else {}
+        exp = sorted(k for k in ref if any(k[0] == m and k[1] >= a and (b is None or k[1] <= b) for m, a, b in rng))
+        have = collections.defaultdict(set)                                    # Ṛk -> kinds that have text
+        for m, s, rk, to, kind, en, sa, kn in q('select mandala,sukta,rk,rk_to,kind,en,sa,kn from units where vol=? and rk is not null and rk>0', v):
+            for r in range(rk, (to or rk) + 1): have[(m, s, r)].add(kind); have[(m, s, r)].update({kind + ':en'} if en else ())
+        found = sorted(have); missing = [k for k in exp if k not in have]; extra = [k for k in found if k not in set(exp)]
+        f = lambda ks: ', '.join(f'{m}.{s}.{r}' for m, s, r in ks[:60]) + (f' … ({len(ks)})' if len(ks) > 60 else '')
+        prose = not q("select 1 from units where vol=? and kind in ('samhita','pratipada') limit 1", v)
+        print(f'\n== Vol {v}: {"prose reader (cleaned English file by headings)" if prose else "units"}; range {rng}')
+        print(f'Ṛks: expected {len(exp)} (reference), found {len(found)}; missing {len(missing)}' + (': ' + f(missing) if missing else '') + f'; extra {len(extra)}' + (': ' + f(extra) if extra else ''))
+        lack = {}
+        if not prose:
+            for kind in PARTS: lack[kind] = [k for k in found if kind not in have[k]]
+            for kind in ('pratipada', 'bhavartha'): lack[kind + ' in English'] = [k for k in found if kind in have[k] and kind + ':en' not in have[k]]
+            lack['summary of the bhāṣya'] = [k for k in found if 'summary' not in have[k]]
+            for kind, ks in lack.items(): print(f'  Ṛks without {kind}: {len(ks)}' + (f' ({100 - 100 * len(ks) / max(1, len(found)):.1f}% have it)' if ks else '') + (': ' + f(ks) if ks else ''))
+        should = q("select count(*), sum(en<>'') from units where vol=? and kind not in ('samhita','pada','bhashya','english') and (kn<>'' or en<>'')", v)[0]
+        nw = q('select count(*) from words where vol=?', v)[0][0]; nc = q('select count(*) from contents where vol=?', v)[0][0]
+        notes = q('select sum(open_notes) from units where vol=?', v)[0][0] or 0
+        print(f'units {n_units}; units that should have English {should[0]}, with English {should[1] or 0}; words {nw}; contents rows {nc}; open notes {notes}')
+        # the search: a word of the volume typed in Latin, Devanagari and Kannada must find a unit of the volume
+        w = q("select iast, word from words where vol=? and length(iast)>=6 order by n desc, unit_id limit 1", v)
+        if not w:
+            sa = q("select sa from units where vol=? and sa<>'' limit 1", v); dv = max(re.findall('[ऀ-ॿ]{5,}', ACCENTS.sub('', sa[0][0])), key=len, default='') if sa else ''
+            w = [(to_iast(dv), dv)] if dv else []
+        ok = []
+        if w:
+            lat, dv = fold(w[0][0]), ACCENTS.sub('', w[0][1])
+            for name, text in (('Latin', lat), ('Devanagari', dv), ('Kannada', deva2kn(dv))):
+                hits = [r for r in query(text, 2000) if r[0].startswith(f'{v}.')]; ok.append(f'{name} "{text}" {len(hits)}')
+        print('search: ' + ('; '.join(ok) if ok else 'no word to try'))
+        pct = min([100 - 100 * len(lack[k]) / max(1, len(found)) for k in PARTS if k in lack] or [0])
+        state = 'prose only' if prose else ('finished' if not missing and not extra and pct >= 95 else 'partial')
+        print(f'ROW | {v} | {"prose" if prose else "units"} | {len(exp)} / {len(found)} | {n_units} | {should[1] or 0} of {should[0]} | {nw} | {nc} | {notes} | {state} |')

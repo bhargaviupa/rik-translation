@@ -1,11 +1,12 @@
-# The searchable dataset (pilot, Nov 29 2026: Vols 17 and 1)
+# The searchable dataset (pilot Nov 29 2026: Vols 17 and 1; all volumes from Dec 1 2026: state in `docs/DATASET_STATUS.md`)
 
 *Purpose (user, Nov 29 2026): one store from which the books, an online course, videos on special topics, a research repository and a donation to
 Wikisource can all be made. Pilot on Vol 17. Design: `docs/DESIGN.md` §2 ("the book is data"); this is its reading side.*
 
 ## Make it
-`python3 -m rv dataset 17 [more volumes]` (needs the volume's `volN/data/units.jsonl`, made by `python3 -m rv structure N` and `import N`; today:
-Vols 11, 17, 19, 20, 21). Writes `dataset/out/rigveda.sqlite` and `dataset/out/index.html`. Both are **generated and not committed**; nothing in a
+`python3 -m rv dataset 17 [more volumes]` (needs the volume's `volN/data/units.jsonl`, made by `python3 -m rv structure N --mandalas …` and
+`import N`, always the two together; which volumes have them: `docs/DATASET_STATUS.md`). Writes `dataset/out/rigveda.sqlite`, one page per volume
+`dataset/out/volN.html` and the list `dataset/out/index.html`. All are **generated and not committed**; nothing in a
 volume is changed, and nothing is typed: the text comes from the units, the Sanskrit from the reference verse or the edition's block through the
 project's own transliteration (`publish/tools/translit`).
 
@@ -18,10 +19,16 @@ project's own transliteration (`publish/tools/translit`).
   sūkta ("(Ṛgveda 1.1)") and the Ṛk ("The Fourth Mantra") the rows carry the address; in Vol 1 only some Ṛks have a heading of their own
   (1.1: Ṛks 1, 2, 4, 7; 1.2: all nine), so the text of the others stands under the Ṛk before them.
 
+## Check it
+`python3 -m rv dataset-check N …` (after `rv dataset`) compares each volume in the database with the reference text: the Ṛks expected for the
+volume's range (`volN/pubcfg.json` `range_line`) against the Ṛks found, each missing or extra one listed; the Ṛks lacking a verse, Pada, bhāṣya,
+word meanings or gist; units with English; words; contents rows; and a word of the volume searched in Latin, Devanagari and Kannada letters.
+Its last line is the volume's row of `docs/DATASET_STATUS.md`.
+
 ## What is in it
 | Table | One row is | Columns |
 |---|---|---|
-| `units` | one part of a Ṛk (verse, Pada, Sāyaṇa's bhāṣya, summary, word meanings, gist, the edition's English, a special-topic note, grammar), a sūkta introduction, the preface | `id` (17.3.062.10.bhavartha), `vol`, `mandala`, `sukta`, `rk`, `kind`, `seq` (order in the book), `page` (Kannada edition), `title` (the word a special-topic note opens with), `en`, `sa` (Devanagari), `sa_iast`, `kn`, `state`, `open_notes` (editor's questions still open on the unit), `grp` / `gtitle` (what is read together: a Ṛk, or a section of prose), `label` |
+| `units` | one part of a Ṛk (verse, Pada, Sāyaṇa's bhāṣya, summary, word meanings, gist, the edition's English, a special-topic note, grammar), a sūkta introduction, the preface | `id` (17.3.062.10.bhavartha; a part the units give twice gets `~2`), `vol`, `mandala`, `sukta`, `rk`, `rk_to` (set where the edition prints two verses as one, a dvipadā pair: the row stands for Ṛks `rk`…`rk_to`), `kind`, `seq` (order in the book), `page` (Kannada edition), `title` (the word a special-topic note opens with), `en`, `sa` (Devanagari), `sa_iast`, `kn`, `state`, `open_notes` (editor's questions still open on the unit), `grp` / `gtitle` (what is read together: a Ṛk, or a section of prose), `label` |
 | `words` | one word of a Ṛk with its meaning | address, `word` (Devanagari), `iast`, `meaning` |
 | `contents` | one line of the original's contents (from the English file's "Table of Contents"), or a heading of a prose volume | `sukta`, `kind` (heading / sukta / item), `title`, `page`, `unit` |
 | `pages` | the Kannada text of one page (prose volumes) | `vol`, `page`, `kn` |
@@ -37,10 +44,18 @@ project's own transliteration (`publish/tools/translit`).
   subject is mentioned, not what a note is about. A proper tagging (by a reader, per note) is a later step; the list is the place to extend.
 - The mark of an open question (`⟨NOTE:n⟩`) never enters the dataset's text.
 
-## The page
-`dataset/out/index.html` is one file without a server or network: Search (all / verse / translation / commentary / special topics), Topics,
-the original's Contents (a line opens the text at that page), Words. A result opens the whole Ṛk with all its parts in the order of the book.
+## The pages
+`dataset/out/volN.html` is one file per volume without a server or network (3–4 MB each; one file for all volumes would be over 100 MB): Search
+inside the volume (all / verse / translation / commentary / special topics), Topics, the original's Contents (a line opens the text at that page),
+Words. A result opens the whole Ṛk with all its parts in the order of the book. `dataset/out/index.html` is the light list of the volumes with
+their counts. A search across all volumes is done in the database (`dataset.query`, the table `search`).
+
+## Volumes whose Kannada file has no sūkta and Ṛk headings (14, 19, 20, 21, 26)
+`rv structure` finds the headings from the verses (`structure.add_headings`): every block under a Saṃhitā label is compared with the reference
+verses in their order; the next verse opens its Ṛk, the rest of a verse after a page break opens nothing, a verse without a label is looked for
+by its letters between its neighbours, two verses printed as one make one Ṛk unit (`rk_to`), and the sūkta begins at its title line. What was
+done is counted in `volN/review/structure_report.md`.
 
 ## Not done in the pilot
-Sūkta particulars as fields (seer, deity, metre); tags by a reader; the other volumes (their units first); links between quoted Ṛks and their own
+Sūkta particulars as fields (seer, deity, metre); tags by a reader; a search page across all volumes; links between quoted Ṛks and their own
 place (the cross-reference list); a public release (rights; a separate public repository; TEI export; a citable version).

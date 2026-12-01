@@ -30,7 +30,7 @@ main { display:grid; grid-template-columns:minmax(0,1fr); gap:14px; padding:12px
 .snip.sa, .sa { font-family:"Noto Serif Devanagari", "Lohit Devanagari", "Nirmala UI", serif; }
 mark { background:var(--mark); color:inherit; padding:0 1px; border-radius:2px; }
 .note { color:var(--soft); font-size:13.5px; padding:10px 14px; }
-#reader { padding:16px 18px; }
+#reader { padding:16px 18px; overflow-wrap:anywhere; min-width:0; } .snip { overflow-wrap:anywhere; }
 #reader h2 { margin:0 0 2px; font-size:19px; font-weight:400; }
 #reader h3 { margin:18px 0 4px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); font-family:system-ui, sans-serif; font-weight:600; }
 #reader p { margin:.35em 0; }
@@ -41,6 +41,8 @@ mark { background:var(--mark); color:inherit; padding:0 1px; border-radius:2px; 
 .chips { display:flex; flex-wrap:wrap; gap:6px; padding:0 14px 10px; }
 table { border-collapse:collapse; width:100%; font-size:15px; }
 td { padding:6px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+#list td { overflow-wrap:anywhere; } #list { overflow-x:auto; }
+@media (max-width: 560px) { td { padding:6px 8px; } tr.it td:first-child { padding-left:18px; } }
 td.pg { text-align:right; color:var(--soft); white-space:nowrap; font-family:system-ui, sans-serif; font-size:13px; }
 tr.hd td { text-align:center; font-weight:700; }
 tr.sk td { font-weight:700; }
@@ -54,7 +56,7 @@ table.tb { font-size:14px; margin:.6em 0; } table.tb td { padding:4px 8px; borde
 </head>
 <body>
 <header>
-  <h1>Ṛgveda-saṃhitā <span style="color:var(--soft)">· pilot dataset</span></h1>
+  <h1>Ṛgveda-saṃhitā <span style="color:var(--soft)">· dataset · <span id="volname"></span></span> <a href="index.html" style="font-size:14px;color:var(--accent);margin-left:8px">all volumes</a></h1>
   <div class="sub" id="stats"></div>
   <div class="bar">
     <input id="q" type="search" placeholder="Search in any script: gayatri · गायत्री · ಗಾಯತ್ರೀ · savitr · etymology of Indra" autocomplete="off">
@@ -174,6 +176,7 @@ document.addEventListener('click', e => {
 let timer; document.getElementById('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { if (tab !== 'Search' && tab !== 'Words') { tab = 'Search'; press(); } show(); }, 160); });
 const riks = new Set(U.filter(u => u.rk).map(u => u.m + '.' + u.s + '.' + u.rk)).size, suktas = new Set(U.filter(u => u.s).map(u => u.m + '.' + u.s)).size;
 document.getElementById('stats').textContent = 'Volume' + (D.vols.length > 1 ? 's ' : ' ') + D.vols.join(', ') + ' · ' + suktas + ' sūktas · ' + riks + ' Ṛks · ' + U.length + ' units · ' + D.words.length + ' word meanings · made from the volume data by script';
+document.getElementById('volname').textContent = 'Volume ' + D.vols.join(', '); document.title = 'Ṛgveda dataset · Volume ' + D.vols.join(', ');
 press(); show();
 </script>
 </body>
