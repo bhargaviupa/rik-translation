@@ -5,7 +5,7 @@
 reference text (`refs/mandala`) for the range of `volN/pubcfg.json`. "With English" = units that should have English (all kinds except verse,
 Pada, bhāṣya block and the edition's own English) and have it. Order of work: 17 → 19, 20, 21, 11 → 18, 22–30 → 12–16 → 2–10 → 1.*
 
-**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 1`
+**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 1`
 
 | Vol | reader | Ṛks expected / found | units | with English | words | contents rows | open notes | state | what is missing and why |
 |---|---|---|---|---|---|---|---|---|---|
@@ -18,10 +18,11 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 | 22 | units | 471 / 471 | 3420 | 1536 of 1536 | 6894 | 129 | 82 | finished | No gist for 7.48.3 in either file. Both files head 7.38 as "Sūkta 38 (Maṇḍala 2)" (a misread running head): repaired by the tool. Two Ṛk headings renumbered from the verse. |
 | 23 | units | 699 / 699 | 5023 | 2226 of 2231 | 8138 | 99 | 175 | finished | 7.104.20 has only its verse and the edition's English in the supplied text (no Pada, bhāṣya, word meanings, gist); no Pada label for 8.19.18, no bhāṣya for 8.19.37, no word meanings and gist for 8.4.9. Kannada without English (not translated): gist of 8.3.24, 8.5.10; word meanings and gist of 8.19.20. One verse does not look like the reference verse of its number (`vol23/review/source_faults.tsv`). |
 | 24 | units | 730 / 730 | 5211 | 2295 of 2295 | 8412 | 78 | 521 | finished | No Pada label in the supplied text for 8.21.8, 8.35.16; no bhāṣya label for 8.21.4, 8.21.8. 23 parts have English but no Kannada label. One verse does not look like the reference verse of its number. |
+| 25 | units | 794 / 794 | 5734 | 2556 of 2558 | 7741 | 135 | 352 | finished | Word meanings and gist of 8.84.5 have Kannada and no English (not translated). The introduction to Maṇḍala 9 is a unit of its own. |
 | 1 | prose | 18 / 13 | 4795 | 4733 of 4733 | 0 | 233 | 0 | prose only | Its nature: chapters. 1.1.3, 5, 6, 8, 9 have no heading of their own in the English file (their text stands under the Ṛk before). To be revisited last. |
 
 ## Next volume
-25
+26
 
 ## Log of tool changes
 - **Dec 1 2026 — why half of the units of Vols 19, 20, 21 had no address.** The Kannada files of Vols 14, 19, 20, 21 and 26 have no
@@ -41,3 +42,4 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 - **Dec 1 2026 — headings repaired from the reference (`structure.fix_headings`, volumes that have headings):** a Ṛk heading whose number is already used in the sūkta, or whose verse is not the verse of that number, takes the next number when the verse under it is that reference verse (5.4.11 printed as 10 in Vol 18); a sūkta or Maṇḍala heading with a Maṇḍala the volume has not takes the Maṇḍala before it. `rv import`: the same Ṛk number a second time with a verse of its own is the next Ṛk.
 - **Dec 1 2026 — `rv/importer.py`:** a sūkta heading of the English file with a Maṇḍala the volume has not takes the Maṇḍala before it; a `## Maṇḍala N` heading for the Maṇḍala already running opens nothing (Vol 22: 8 "extra" Ṛks 2.38.1–8 gone).
 - **Dec 1 2026 — `rv/structure.py`:** a line "…ನೆಯ ಮಂಡಲವು" opens the Maṇḍala introduction only when no Ṛk heading follows it before the next sūkta heading (in Vol 23 the line also stands inside 7.104, and 7.104.21–25 had lost their sūkta).
+- **Dec 1 2026 — `rv/importer.py`, report only:** "not placed" counted every paragraph that a list form of an abbreviation had changed (71 in Vol 25); it now counts before those changes. The units are the same.

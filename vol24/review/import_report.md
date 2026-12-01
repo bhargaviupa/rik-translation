@@ -4,9 +4,9 @@ English file cut into 5214 pieces; units now 5214 (730 summary units added besid
 
 ## Proof 1: every English paragraph placed once
 - paragraphs of English text in the file: 11284
-- placed in a unit: 11282
-- not placed (their piece has no unit): 2
-- placed more than once: 2
+- placed in a unit: 11284
+- not placed (their piece has no unit): 0
+- placed more than once: 0
 - parts that the English has and the Kannada file has no label for (units without Kannada; a fault of the supplied text or of its labels): 23: 24.8.021.03.bhavartha, 24.8.023.05.bhavartha, 24.8.023.10.pratipada, 24.8.023.10.bhavartha, 24.8.023.23.bhavartha, 24.8.027.03.bhavartha, 24.8.030.04.bhavartha, 24.8.033.09.loose, 24.8.035.05.pratipada, 24.8.035.05.bhavartha, 24.8.035.09.bhavartha, 24.8.035.12.pratipada, 24.8.035.13.bhavartha, 24.8.035.17.bhavartha, 24.8.036.03.bhavartha, 24.8.037.02.bhavartha, 24.8.042.04.bhavartha, 24.8.044.29.bhavartha, 24.8.046.27.loose, 24.8.050.07.bhavartha, 24.8.050.09.bhavartha, 24.8.060.12.loose, 24.8.066.15.bhavartha
 - units that should have English and have none: 0
 
