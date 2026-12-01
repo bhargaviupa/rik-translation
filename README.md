@@ -1,5 +1,5 @@
 # rik-translation
 Rigveda Translation
 
-## Website (private review copy: `--review --out site/review`, published as a private artifact)
-`python3 tools/site/build_site.py` builds the site **shell only** (no translation text; safe to host). `--with-content` builds a static site of all English volumes into `site/dist/` (not committed; open `site/dist/index.html` through any web server, e.g. `python3 -m http.server -d site/dist`). One page per `##` section of each volume, volume contents pages, title search. Not published anywhere: rights are still open (`PUBLICATION_TODO.md`).
+## Website (private review copy)
+`python3 tools/site/build_site.py` builds the site into `site/review/` (not committed): home with browse by maṇḍala/sūkta, one reading page per volume (one sūkta shown at a time, `#sNN` routing), reading options, full-text search (`vN/text.json`). It writes only into the output folder and never into the volumes. `--shell` builds a frame without any translation text. Published as a private artifact only; rights are still open (`PUBLICATION_TODO.md`).
