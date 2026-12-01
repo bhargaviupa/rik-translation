@@ -14,6 +14,8 @@ KIND_ORDER = ['preface', 'intro', 'samhita', 'pada', 'bhashya', 'summary', 'prat
 NOTE = re.compile(r'\s*(?:⟨NOTE(?::\d+)?⟩|\*\*NOTE\*\*(?:\{[^}]*\})?)')      # the mark of an open question: it never goes into the dataset's text
 WORD = re.compile(r'^-\s*(.+?)\s*\(\*(.+?)\*\)\s*[—–-]+\s*(.+)$')        # a line of the word meanings: - देव (*deva*)—meaning
 
+RUNIN = re.compile(r'([ऀ-ॿ][ऀ-ॿ\s]*?)\s*\(\*([^*]+)\*\)\s*[—–]+\s*(.*?)(?=\s*[ऀ-ॿ][ऀ-ॿ\s]*\(\*[^*]+\*\)\s*[—–]|$)')      # word meanings run on in one paragraph (older volumes): देव (*deva*)—meaning. अग्ने (*agne*)—…
+
 def fold(s):
     """the search key: Latin letters without diacritics, lower case (Savitṛ, savitr and सवितृ meet in 'savitr')"""
     s = unicodedata.normalize('NFD', s)
@@ -92,6 +94,10 @@ def volume_rows(vol):
             for line in flat(en_items, 'text'):
                 w = WORD.match(NOTE.sub('', line).strip())
                 if w: n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word=w.group(1), iast=w.group(2), meaning=w.group(3).strip()))
+            if not n:
+                for line in flat(en_items, 'text'):
+                    for w in RUNIN.finditer(NOTE.sub('', line).strip()):
+                        if w.group(3).strip(): n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word=w.group(1).strip(), iast=w.group(2), meaning=w.group(3).strip(' .।')))
     return units, words
 
 ORDW = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth Eleventh Twelfth'.split())}

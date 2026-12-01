@@ -1,10 +1,10 @@
 # Vol 28: import report (rv import)
 
-English file cut into 2488 pieces; units now 2500 (342 summary units added beside their bhāṣya).
+English file cut into 2496 pieces; units now 2500 (342 summary units added beside their bhāṣya).
 
 ## Proof 1: every English paragraph placed once
-- paragraphs of English text in the file: 8826
-- placed in a unit: 8825
+- paragraphs of English text in the file: 8818
+- placed in a unit: 8817
 - not placed (their piece has no unit): 1 in 1 pieces: (None, None, None, 'vishesha')
 - placed more than once: 0
 - parts that the English has and the Kannada file has no label for (units without Kannada; a fault of the supplied text or of its labels): 18: 28.10.042.10.bhavartha, 28.10.042.11.bhavartha, 28.10.043.01.bhavartha, 28.10.043.03.bhavartha, 28.10.043.08.bhavartha, 28.10.044.01.bhavartha, 28.10.044.02.bhavartha, 28.10.044.07.bhavartha, 28.10.044.08.bhavartha, 28.10.044.09.bhavartha, 28.10.044.10.bhavartha, 28.10.044.11.bhavartha, 28.10.045.01.pratipada, 28.10.045.01.bhavartha, 28.10.045.02.bhavartha, 28.10.053.10.bhavartha, 28.10.061.07.loose, 28.10.061.09.loose
@@ -29,4 +29,5 @@ English file cut into 2488 pieces; units now 2500 (342 summary units added besid
 - NOTE marks numbered in file order: 173
 - Sanskrit blocks in the English file: 1185
 - page headings (not taken over: pages come from the Kannada side): 672
+- part labels set in bold (older volumes): 8
 - Ṛk headings of the English file with a number the volume has not, placed by their position: 0

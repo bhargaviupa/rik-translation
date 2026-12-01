@@ -3,8 +3,8 @@
 English file cut into 3387 pieces; units now 3391 (455 summary units added beside their bhāṣya).
 
 ## Proof 1: every English paragraph placed once
-- paragraphs of English text in the file: 10715
-- placed in a unit: 10715
+- paragraphs of English text in the file: 10714
+- placed in a unit: 10714
 - not placed (their piece has no unit): 0
 - placed more than once: 0
 - parts that the English has and the Kannada file has no label for (units without Kannada; a fault of the supplied text or of its labels): 19: 18.4.032.07.bhavartha, 18.4.032.08.pratipada, 18.4.036.04.loose, 18.4.038.01.vishesha, 18.4.038.07.bhavartha, 18.4.039.05.bhavartha, 18.4.040.01.bhavartha, 18.4.051.08.bhavartha, 18.4.052.07.bhavartha, 18.4.055.02.bhavartha, 18.4.057.04.vishesha, 18.5.003.01.vishesha, 18.5.004.01.vishesha, 18.5.004.04.vishesha, 18.5.004.08.bhavartha, 18.5.005.02.pratipada, 18.5.006.05.bhavartha, 18.5.006.07.bhavartha, 18.5.007.08.bhavartha
@@ -31,6 +31,7 @@ English file cut into 3387 pieces; units now 3391 (455 summary units added besid
 - Sanskrit blocks in the English file: 1465
 - introductions to a Maṇḍala (one piece each): 1
 - page headings (not taken over: pages come from the Kannada side): 858
+- part labels set in bold (older volumes): 1
 - transliteration lines left behind (made again at print time): 2158
 - Ṛk headings of the English file with a number the volume has not, placed by their position: 0
 - Ṛk headings with the number of the Ṛk before them and a verse of their own, taken as the next Ṛk: 1

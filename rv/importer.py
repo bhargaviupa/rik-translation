@@ -6,7 +6,7 @@ Sanskrit blocks of the English file are NOT taken over (the printer makes them f
 import re, os, csv, collections
 from .common import *
 
-HEAD = [('संहितापाठः', 'samhita'), ('पदपाठः', 'pada'), ('सायणभाष्यम्', 'bhashya'), ('Gist of the bh', 'summary'), ('Pratipad', 'pratipada'), ('Bhāvārtha', 'bhavartha'),
+HEAD = [('संहितापाठः', 'samhita'), ('पदपाठः', 'pada'), ('सायणभाष्यम्', 'bhashya'), ('Gist of', 'summary'), ('Sāyaṇa-bhāṣya', 'bhashya'), ('English Translation', 'english'), ('प्रतिपदार्थ', 'pratipada'), ('भावार्थ', 'bhavartha'), ('विशेषविषय', 'vishesha'), ('Pratipad', 'pratipada'), ('Bhāvārtha', 'bhavartha'),
         ('English translation', 'english'), ('Printed English', 'english'), ('Special Topics', 'vishesha'), ('Viśeṣa', 'vishesha'), ('Grammar', 'grammar'), ('Vyākaraṇa', 'grammar')]
 NOTE = '⟨NOTE⟩'
 ORD = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth'.split())}
@@ -82,6 +82,10 @@ def parse_en(vol, mandalas=(), have=None):
             if 'contin' in mm.group(2): st['"(continued)" headings dropped'] += 1
             continue
         mm = re.match(r'#{5,6} (.*)$', t) or re.fullmatch(r'\*\*(Bhāvārtha|Special Topics|Pratipad[aā]rtha|Grammar)\*\*(\s*\*\(contin[^)]*\)\*)?', t)
+        if not mm and rk:                                                       # the older volumes (12, 14, 15) set the part labels in bold: **॥ संहितापाठः ॥**, **भावार्थ (Bhāvārtha)**, **Printed English translation**
+            mm = re.fullmatch(r'\*\*([^*]{3,60}?)[.:]?\*\*[.:]?', t)
+            if mm and (kind_of(mm.group(1)) is None or not re.fullmatch(r'[॥\s]*(संहितापाठः|पदपाठः|सायणभाष्यम्|Sāyaṇa-bhāṣya|प्रतिपदार्थ|Pratipad[aā]rtha|भावार्थ|Bhāvārtha|Printed English|English Translation|विशेषविषयगळु|Special Topics|Viśeṣa-?viṣaya\w*|Grammar|Vyākaraṇa-prakriyā)[॥\s]*(translation)?(\s*\([^)]*\))*', mm.group(1), re.I)): mm = None
+            elif mm: st['part labels set in bold (older volumes)'] += 1
         if mm:
             kind = kind_of(mm.group(1))
             if rk is None and (s is not None or (cur is not None and cur['kind'] == 'mandala')):      # inside a sūkta's introduction: Sāyaṇa's block, Anuvāda, Particulars
