@@ -5,7 +5,7 @@
 reference text (`refs/mandala`) for the range of `volN/pubcfg.json`. "With English" = units that should have English (all kinds except verse,
 Pada, bhāṣya block and the edition's own English) and have it. Order of work: 17 → 19, 20, 21, 11 → 18, 22–30 → 12–16 → 2–10 → 1.*
 
-**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 26 27 28 1`
+**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 26 27 28 29 1`
 
 | Vol | reader | Ṛks expected / found | units | with English | words | contents rows | open notes | state | what is missing and why |
 |---|---|---|---|---|---|---|---|---|---|
@@ -22,10 +22,11 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 | 26 | units | 636 / 635 | 4562 | 2020 of 2026 | 7705 | 1010 | 962 | finished | **9.90.5 is not in the supplied text** (printed p. 645 is missing: `vol26/STATUS.md`, the known gap); for the same reason the English of 9.90.6 stands under Ṛk 4 of the English file (its headings stop at 4) and the units of 9.90.6 and the gist of 9.90.4 have no English. Verse, Pada and bhāṣya of 9.97.32 not found in the supplied text (English has its word meanings and gist). No word meanings and gist for 9.78.4, 9.93.3, 9.97.12; word meanings of 9.49.3 and 9.98.4 not in the English. In 9.78 the English has "Ṛk 5" twice (both placed in Ṛk 5). Headings made from the verses (file without headings). |
 | 27 | units | 579 / 578 | 4250 | 1940 of 1941 | 8143 | 207 | 481 | finished | **10.10.4: its Saṃhitā and Pada are missing in the supplied text** (`vol27/STATUS.md`), so it has no heading; what the text has of it stands under 10.10.3. No Pada label for 9.109.1; no bhāṣya for 9.103.4, 9.110.7. 34 parts have English but no Kannada label. The introduction to Maṇḍala 10 is a unit of its own. |
 | 28 | units | 342 / 342 | 2498 | 1131 of 1134 | 5149 | 189 | 171 | finished | No Pada label for 10.44.5, 10.71.9; no bhāṣya and word meanings for 10.45.10; no gist for 10.42.6, 10.45.10. Kannada without English (not translated): word meanings and gist of 10.60.12, Special Topics of 10.69.12. One English paragraph under a "Special Topics" heading before the first sūkta is not placed. The bhāṣya blocks of the English file differ from the source in 27 Ṛks (the blocks are not taken over; the source is used). |
+| 29 | units | 308 / 308 | 2288 | 1057 of 1057 | 4386 | 196 | 481 | finished | No Pada label in the supplied text for 10.91.4. |
 | 1 | prose | 18 / 13 | 4795 | 4733 of 4733 | 0 | 233 | 0 | prose only | Its nature: chapters. 1.1.3, 5, 6, 8, 9 have no heading of their own in the English file (their text stands under the Ṛk before). To be revisited last. |
 
 ## Next volume
-29
+30
 
 ## Log of tool changes
 - **Dec 1 2026 — why half of the units of Vols 19, 20, 21 had no address.** The Kannada files of Vols 14, 19, 20, 21 and 26 have no
