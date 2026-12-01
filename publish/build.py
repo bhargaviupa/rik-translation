@@ -168,7 +168,7 @@ def front_matter(vol, vtitle, entries, cover='cover_vol3.jpg', toc_html=None):
   Śrī Jayacāmarājendra Vedaratna-mālā · Mysore, 1949</span></div>
 </section>
 <section class="copyright"><p><b>© 2026 Bhargavi Upadhya.</b> The English translation, together with its notes, footnotes, collected notes and apparatus, is the copyright of Bhargavi Upadhya. All rights reserved.</p>
-<p>This translation is based on the Kannada edition of the <i>Ṛgveda-saṃhitā with the Sāyaṇa-bhāṣya</i>, edited and translated by Asthāna Mahāvidvān H. P. Venkata Rao and printed at Śrī Śāradā Press, Mysore, 1949, published by the gracious permission of His Highness Śrī Jayacāmarājendra Wadiyar Bahadur, G.C.B., G.C.S.I., Maharaja of Mysore. The ornate cover reproduced on the first page is from that edition.</p>
+<p>This translation is based on the Kannada edition of the <i>Ṛgveda-saṃhitā with the Sāyaṇa-bhāṣya</i>, edited and translated by Asthāna Mahāvidvān H. P. Venkata Rao and printed at [printer to be supplied], 1949, published by the gracious permission of His Highness Śrī Jayacāmarājendra Wadiyar Bahadur, G.C.B., G.C.S.I., Maharaja of Mysore. The ornate cover reproduced on the first page is from that edition.</p>
 <p>The English translation was prepared with the assistance of Claude, an artificial-intelligence model made by Anthropic, working from scanned pages of the original. Readings that remain uncertain are marked [?] in the text.</p>
 <p><i>[Publisher, ISBN, edition and printing details — to be supplied. Permissions status of the 1949 original and of the portraits — to be confirmed before publication.]</i></p></section>
 <section class="portrait"><h2>Patron of the First Edition</h2>

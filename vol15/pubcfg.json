@@ -2,7 +2,7 @@
  "vol": 15,
  "range_line": "Maṇḍala 2 · Sūktas 24–43 and Maṇḍala 3 · Sūktas 1–6",
  "adhyaya_line": "Seventh and Eighth Adhyāyas of the Second Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā · Kannada Sāhitya Pariṣat<br>Śrī Śāradā Press, Mysore, 1952",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied], 1952",
  "year": "1952",
  "assets": "publish/assets/vol15",
  "front": {
@@ -44,5 +44,7 @@
  "contents_en": "vol15/contents_en.json",
  "contents_target_overrides": {
   "318": 543
- }
+ },
+ "press_original": "Śrī Śāradā Press, Mysore, 1952",
+ "press": ""
 }
