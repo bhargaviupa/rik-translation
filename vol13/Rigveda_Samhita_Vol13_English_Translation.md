@@ -680,7 +680,7 @@ Thus far, it may not be doubted, the word appears in the language of ordinary li
 ### Printed p. 13
 prominently in connection with the sacrifice. The substance of this note is that it is not correct when some say that the word विदथ (*vidatha*) means "assembly" (सभा (*sabhā*)); the word means a private house of one's own. One can observe the word used in this sense in many places. For example:
 
-पूषा त्वेतो नयतु हस्तगृह्याश्विना त्वा प्रवहतां रथेन । गृहान् गच्छ गृहपत्नि यथासो वशिनी त्वं विदथवा वदासि ॥ (*pūṣā tveto nayatu hastagṛhyāśvinā tvā pravahatāṃ rathena | gṛhān gaccha gṛhapatni yathāso vaśinī tvaṃ vidathavā vadāsi ‖*) (Ṛ. Saṃ. 10-85-26) **NOTE**
+पूषा त्वेतो नयतु हस्तगृह्याश्विना त्वा प्रवहतां रथेन । गृहान् गच्छ गृहपत्नि यथासो वशिनी त्वं विदथवा वदासि ॥ (*pūṣā tveto nayatu hastagṛhyāśvinā tvā pravahatāṃ rathena | gṛhān gaccha gṛhapatni yathāso vaśinī tvaṃ vidathavā vadāsi ‖*) (Ṛ. Saṃ. 10-85-26)
 
 In this Ṛk the meaning is plainly that Pūṣan and the Aśvin deities should lead you safely to your husband's house. Further:
 
@@ -1105,7 +1105,7 @@ In
 here too it is used of Heaven and Earth.
 
 शा बाहवा सुचेतुना प्रयंतमस्मा अर्चते । (*śā bāhavā sucetunā prayaṃtamasmā arcate |*)
-(Ṛ. Saṃ. 5-64-2 **NOTE**) **NOTE**
+(Ṛ. Saṃ. 5-64-2)
 
 ### Printed p. 31
 In the Ṛk beginning "O Mitra and Varuṇa, give your gracious arms (hands) to us who worship you", these words are used with reference to Mitra and Varuṇa.
@@ -1209,7 +1209,7 @@ a variant form of the word रात्र (*rātra*). Since r and l are not dis
 अर्को मंत्रो भवति यदनेनार्चंति (*arko maṃtro bhavati yadanenārcaṃti*) ।
 अर्कमन्नं भवत्यर्चति भूतानि (*arkamannaṃ bhavatyarcati bhūtāni*) ।
 अर्को वृक्षो भवति संवृत्तः कटुकिम्ना (*arko vṛkṣo bhavati saṃvṛttaḥ kaṭukimnā*) ॥
-(Ni. 3-4-2 **NOTE**) **NOTE**
+(Ni. 3-4-2)
 Thus he gives four kinds of meaning. Their explanation can be made as follows.
 Deity: तावत्सर्व एवार्क इत्युच्यते यद्यस्मादेनं देवं अर्चंति स्तोतारः (*tāvatsarva evārka ityucyate yadyasmādenaṃ devaṃ arcaṃti stotāraḥ*)—अर्क (*arka*) means a deity, because the devotees worship by means of him the person or god whom they worship; the object (deity) the devotees worship is called अर्क (*arka*).
 अर्को मंत्रो भवति। यद्यस्मादनेन मंत्रेणार्चंति स्तोतारस्तस्मादर्कः— (*arko maṃtro bhavati| yadyasmādanena maṃtreṇārcaṃti stotārastasmādarkaḥ—*) अर्क (*arka*) also means mantra, because those who praise worship the deity by this (by अर्क (*arka*) or the mantra); hence the word अर्क (*arka*) is also a name of the mantra.
@@ -2196,7 +2196,7 @@ This sūkta beginning सहस्रं ते (*sahasraṃ te*) is the third s
 
 ### Printed p. 73
 
-Anuvāka 23, Sūkta 167. Aṣṭaka 2, Adhyāya 4, Vargas 4, 5. Number of ṛks in the sūkta: 11. Ṛṣi: Āgastya. Deity: 1, Indra; 2–11, the Maruts. Metre: 1–13 Jagatī; 14–25 Triṣṭup. **NOTE**
+Anuvāka 23, Sūkta 167. Aṣṭaka 2, Adhyāya 4, Vargas 4, 5. Number of ṛks in the sūkta: 11. Ṛṣi: Āgastya. Deity: 1, Indra; 2–11, the Maruts. Metre: 1–13 Jagatī; 14–25 Triṣṭup.
 
 #### Ṛk 1
 
@@ -2365,7 +2365,7 @@ is read by Yāska among the groups of gods belonging to the middle region. Havin
 - बृहद्दिवैः — बहुप्रीहौ प्रकृत्यापूर्वपदं इति पूर्वपदप्रकृतिस्वरो भवति ।
 - सुमायाः — शोभना मया येषां ते सुमायाः । नञ्सुभ्यां (पा. सू. ६-२-१७२) इत्युत्तरपदांतोदात्तस्वरो भवति ।
 - अध — अथ इत्यत्र छांदसो वर्णविकारो भवति ।
-- नियुतः — यु मिश्रणामिश्रणयोः धातुः । क्विप् च इति क्विप् प्रत्ययः । प्रस्वस्यपिति कृतितुक् (पा. सू. ६-ऎ-७१) इति तुक् आगमः । कृदुत्तरपदप्रकृतिस्वरो भवति । प्रथमाबहुवचनांतरूपम् । **NOTE**
+- नियुतः — यु मिश्रणामिश्रणयोः धातुः । क्विप् च इति क्विप् प्रत्ययः । प्रस्वस्यपिति कृतितुक् (पा. सू. ६-ऎ-७१) इति तुक् आगमः । कृदुत्तरपदप्रकृतिस्वरो भवति । प्रथमाबहुवचनांतरूपम् ।
 - धनयंत — धन शब्दात् तत्करोति तदाचष्टे इति वचनात् णिच् । छंदसि लुज् लज् लिटः इति वर्तमानार्थे लज् । प्रथमपुरुषबहुवचने झस्य अंतादेशः । शप् विकरणः । तं निमित्तीकृत्य णिचो गुणः । अयादेशः । णिचं निमित्तीकृत्य धन इत्यत्र टिलोपः । बहुलं छंदस्यमाज्‌योगेऽपि (पा. सू. ६-४-७५) इत्यडागमो न भवति ॥ २ ॥
 
 #### Ṛk 3
@@ -3187,7 +3187,7 @@ By "एषः स्तोमः वः (*eṣaḥ stomaḥ vaḥ*)" the Maruts 
 ### Printed p. 112
 The word इष (*iṣa*) is stated among the names of food (Ni. 3-9). The word वृजन (*vṛjana*) is read among the names of strength (Ni. 3-9); here the meaning "strength" is given. The Nirukta-writers cite its use in another sense too:
 . महां आमत्तो वृजने विरप्यु १ ग्रं शवः पत्यते धृष्ट्वाजः । नाह विव्याच पृथिवी चनैनं यत्सोमासो हर्यश्वममंदन् ॥ (*. mahāṃ āmatto vṛjane virapyu 1 graṃ śavaḥ patyate dhṛṣṭvājaḥ | nāha vivyāca pṛthivī canainaṃ yatsomāso haryaśvamamaṃdan ‖*) (Ṛ. Saṃ. 3-36-4).
-Here व्यजने संग्रामे (*vyajane saṃgrāme*): the meaning is given as "in battle". **NOTE**
+Here व्यजने संग्रामे (*vyajane saṃgrāme*): the meaning is given as "in battle".
 
 ##### Grammar
 
@@ -3201,7 +3201,7 @@ Sāyaṇa's introduction: this is the fourth sūkta in the twenty-third anuvāka
 Anuvāda: the sūkta "यज्ञायज्ञा (*yajñāyajñā*)" is the fourth in the twenty-third anuvāka, with ten Ṛks. Agastya is the seer, the Maruts the deity. The last three Ṛks are in Jagatī metre. The Anukramaṇī says "Yajñāyajñā daśa tritriṣṭubantam". The special application is Laiṅgika.
 
 ### Printed p. 113
-Maṇḍala 1; Anuvāka 23; Sūkta 168; Aṣṭaka 2; Adhyāya 4; Vargas 6, 7. Number of Ṛks in the sūkta: 10. Seer: Agastya. Deity: Maruts. Metre: 1-7 Jagatī; 8-10 **NOTE** Triṣṭubh.
+Maṇḍala 1; Anuvāka 23; Sūkta 168; Aṣṭaka 2; Adhyāya 4; Vargas 6, 7. Number of Ṛks in the sūkta: 10. Seer: Agastya. Deity: Maruts. Metre: 1-7 Jagatī; 8-18 Triṣṭubh.
 #### Ṛk 1
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
@@ -3381,7 +3381,7 @@ the word वव्रि (*vavri*) is explained, with वव्रिरित�
 
 - वप्रासः — वप्रिः येषामस्ति वप्रासः । आर्त आदिभ्योऽच् (पा. सू. ५-२-१२७) इति मत्त्वर्थे अच् प्रत्ययः । यस्येति च इति सूत्रेण इकारलोपः । प्रत्ययस्वरेण अंतोदात्तो भवति । जसि परे आज्जसेरसुक् (पा. सू ७-१-५०) इति तस्यासुकागमः ।
 - स्वजाः — स्वयमेव जायंते इति स्वजाः । अन्येष्वपि दृश्यते (पा. सू. ३-२-१०१) इति । जनी प्रादुर्भावे इति धातोः ड प्रत्ययः । डित्वसामर्थ्याद्धातोः टिलोपः । प्रत्ययस्वरेण अंतोदात्तो भवति ।
-- स्वतवसः — स्वं तवः येषां ते । बहुव्रीहौ प्रकृत्या पूर्वपदं (पा. सू. ६-२१) इति पूर्वपदप्रकृतिस्वरो भवति । **NOTE**
+- स्वतवसः — स्वं तवः येषां ते । बहुव्रीहौ प्रकृत्या पूर्वपदं (पा. सू. ६-२१) इति पूर्वपदप्रकृतिस्वरो भवति ।
 
 ### Printed p. 120
 
@@ -3884,7 +3884,7 @@ The rivers are arrested by the thunderbolts when they utter the voice of the clo
 Durgācārya describes the meaning thus: देवा वै वृत्रस्य मर्म नाविदन् तं मरुतः क्षुरपविना व्ययुः (*devā vai vṛtrasya marma nāvidan taṃ marutaḥ kṣurapavinā vyayuḥ*)—when the gods did not know the vital spot of the demon Vṛtra, the Maruts split it with the wheel-rims, which are like thunderbolts with sharp razor-like edges; that is, the Maruts split the cloud with the keen edges (पवि (*pavi*)) of their chariots. Sāyaṇa accepts this meaning in his commentary, and in the sentence पविभ्यः सिंधवः प्रति ष्टोभंति (*pavibhyaḥ siṃdhavaḥ prati ṣṭobhaṃti*) explains मरुत्संबंधि वज्रेभ्यः (*marutsaṃbaṃdhi vajrebhyaḥ*) as the wheel-rims belonging to the Maruts (that is, the streams of rain).
 सिंधवः (*siṃdhavaḥ*)—"those whose nature is to flow": waters. अपः सिंधवः (*apaḥ siṃdhavaḥ*) is stated among the names of rivers (Ni. 2-24). And in the Ṛk सुदेवो असि वरुण यस्य ते सप्त सिंधवः । अनुक्षरंति काकुदं सूम्यं सुषिरामिव ॥ (*sudevo asi varuṇa yasya te sapta siṃdhavaḥ | anukṣaraṃti kākudaṃ sūmyaṃ suṣirāmiva ‖*) (Ṛ. Saṃ. 8-69-12) the meaning is explained: सिंधुः स्रवणात् (*siṃdhuḥ sravaṇāt*)—water is well known by the name सिंधु (*siṃdhu*) because it flows.
 पृथिव्यां (*pṛthivyāṃ*)—"in the intermediate space, on the earth". The word पृथिवी (*pṛthivī*) is stated both among the names of the earth (Ni. 2-5) and among the names of the intermediate space (Ni. 2-10). Here two meanings (intermediate space, earth) are explained.
-धृतं (*dhṛtaṃ*)—"flowing water". The word धृत (*dhṛta*) is read among the names of water (Ni. 224)**NOTE**. And in the Ṛk कृष्णं नियानं हरयः सुपर्णा अपो वसाना दिवमुत्पतंति । त आववृत्रन्तदनादृतस्यादिद्घृतेन पृथिवी व्युद्यते । (*kṛṣṇaṃ niyānaṃ harayaḥ suparṇā apo vasānā divamutpataṃti | ta āvavṛtrantadanādṛtasyādidghṛtena pṛthivī vyudyate |*) (Ṛ. Saṃ. 1-164-47)
+धृतं (*dhṛtaṃ*)—"flowing water". The word धृत (*dhṛta*) is read among the names of water (Ni. 224). And in the Ṛk कृष्णं नियानं हरयः सुपर्णा अपो वसाना दिवमुत्पतंति । त आववृत्रन्तदनादृतस्यादिद्घृतेन पृथिवी व्युद्यते । (*kṛṣṇaṃ niyānaṃ harayaḥ suparṇā apo vasānā divamutpataṃti | ta āvavṛtrantadanādṛtasyādidghṛtena pṛthivī vyudyate |*) (Ṛ. Saṃ. 1-164-47)
 
 ### Printed p. 140
 the word घृतेन (*ghṛtena*) is interpreted as उदकेन (*udakena*). Yāska explains the word घृत (*ghṛta*), derived from the root फ्रा (*phrā*)**NOTE** meaning "to sprinkle", as "water": घृतमित्युदकनाम जिघर्तेः सिंचतिकर्मणः (*ghṛtamityudakanāma jigharteḥ siṃcatikarmaṇaḥ*).
@@ -3961,7 +3961,7 @@ Prishni bore the brilliant troop of the quick-moving Maruts for the great combat
 आदित् इषिरां स्वधां पर्यपश्यन् (*ādit iṣirāṃ svadhāṃ paryapaśyan*)—अनंतरमेव सर्वैरेष्टव्यां अन्नं सस्यादि समृद्धि लक्षणं परिपश्यंति सर्वे जनाः । (*anaṃtarameva sarvaireṣṭavyāṃ annaṃ sasyādi samṛddhi lakṣaṇaṃ paripaśyaṃti sarve janāḥ |*) It is explained that only after the Marut deities have produced the cloud do all the people of the world understand that the food they desire arises from the prosperity of crops and the like.
 
 ### Printed p. 143
-The word स्वधा (*svadhā*) is read among the names of water (Ni. 2-24) and among the names of food (Ni. 2-9). As *svadhe* it is stated among the names of heaven and earth (Ni. 3-22 **NOTE**)**NOTE**. Here it is used in the sense of food arising from crops and the like.
+The word स्वधा (*svadhā*) is read among the names of water (Ni. 2-24) and among the names of food (Ni. 2-9). As *svadhe* it is stated among the names of heaven and earth (Ni. 3-22). Here it is used in the sense of food arising from crops and the like.
 
 ##### Grammar
 
@@ -4398,7 +4398,7 @@ Indra, quickly grantjus that wealth (which you possess, for we gratify) the dono
 
 ##### विशेषविषयगळु (Special Topics)
 
-तं रयिं दाः (*taṃ rayiṃ dāḥ*)—त्वद्दानयोग्यं गवादिधनं देहि (*tvaddānayogyaṃ gavādidhanaṃ dehi*). The word रयि (*rayi*) is read among the names of water (Ni. 2-24) and among the names of wealth (Ni. -39)**NOTE**, and is explained as रयिरिति धननाम रातेर्दानकर्मणः (*rayiriti dhananāma rāterdānakarmaṇaḥ*) (Ni. 4-17). With the sentence यस्मादितरेभ्योपि त्वमेव बहुप्रदः अतो अति महद्धनंदेहि (*yasmāditarebhyopi tvameva bahupradaḥ ato ati mahaddhanaṃdehi*) he states that Indra is the one who gives abundant wealth beyond others, and prays that he grant us wealth.
+तं रयिं दाः (*taṃ rayiṃ dāḥ*)—त्वद्दानयोग्यं गवादिधनं देहि (*tvaddānayogyaṃ gavādidhanaṃ dehi*). The word रयि (*rayi*) is read among the names of water (Ni. 2-24) and among the names of wealth (Ni. -39), and is explained as रयिरिति धननाम रातेर्दानकर्मणः (*rayiriti dhananāma rāterdānakarmaṇaḥ*) (Ni. 4-17). With the sentence यस्मादितरेभ्योपि त्वमेव बहुप्रदः अतो अति महद्धनंदेहि (*yasmāditarebhyopi tvameva bahupradaḥ ato ati mahaddhanaṃdehi*) he states that Indra is the one who gives abundant wealth beyond others, and prays that he grant us wealth.
 
 ओजिष्ठया दक्षिणया इव रातिं (*ojiṣṭhayā dakṣiṇayā iva rātiṃ*)—two kinds of meaning are given for this phrase. The word ओजिष्ठया (*ojiṣṭhayā*) is used as an adjective of the word दक्षिणा (*dakṣiṇā*). The word दक्षिणा (*dakṣiṇā*) is explained as wealth in the form of cows, endowed with strength (with the action of moving), mobile, and a means of prosperity. One meaning: as priests are pleased with such a gift, so we, the sacrificers, please Indra, the giver of goods. The Nirukta authors explain: दक्षिणा दक्षतेः समर्द्धयति कर्मणः व्यृद्धं समर्धयतीति (*dakṣiṇā dakṣateḥ samarddhayati karmaṇaḥ vyṛddhaṃ samardhayatīti*)—the gift is the means of giving that produces prosperity; or दक्षिणो हस्तो दक्षतेरुत्साहकर्मणः (*dakṣiṇo hasto dakṣaterutsāhakarmaṇaḥ*)—the right hand, which increases enthusiasm. And the word राति (*rāti*) is read among the words for acts of giving (Ni. 3-19).
 शुक्रं ते अन्यद्यजतं ते अन्यद्विषुरूपे अहनी द्यौरिवासि । विश्वा हि माया आवसि स्वधावो भद्रा ते पूषन्निह रातिरस्तु ॥ (*śukraṃ te anyadyajataṃ te anyadviṣurūpe ahanī dyaurivāsi | viśvā hi māyā āvasi svadhāvo bhadrā te pūṣanniha rātirastu ‖*)
@@ -4659,7 +4659,7 @@ The noise of the formidable, dark-coloured, swift-moving, and advancing Maruts, 
 ### Printed p. 171
 मर्त्यं (*martyaṃ*)—this word is read among the names of man (Ni. 3-8). Here the meaning "one possessed of the nature of dying" is given, and it is used as a qualifier of पृतनायंतं (*pṛtanāyaṃtaṃ*).
 
-ऊमैः पृतनायंतं (*ūmaiḥ pṛtanāyaṃtaṃ*)—the word पृतना (*pṛtanā*) is read among the names of battle (Ni. 3-F.) **NOTE**. Two kinds of meaning are given. First: the cloud itself, by the means of moving as water, is desirous of waging battle. Second: the enemy is desirous of fighting with the means of his own protection. The Maruts fell, like an enemy, the clouds that wish to fight, with the blows they themselves have created (सर्गैः (*sargaiḥ*)); and it is explained that the sound of the Maruts striking the clouds is heard (तेषामेव ध्वनिः श्रूयते (*teṣāmeva dhvaniḥ śrūyate*)).
+ऊमैः पृतनायंतं (*ūmaiḥ pṛtanāyaṃtaṃ*)—the word पृतना (*pṛtanā*) is read among the names of battle (Ni. 3-F.). Two kinds of meaning are given. First: the cloud itself, by the means of moving as water, is desirous of waging battle. Second: the enemy is desirous of fighting with the means of his own protection. The Maruts fell, like an enemy, the clouds that wish to fight, with the blows they themselves have created (सर्गैः (*sargaiḥ*)); and it is explained that the sound of the Maruts striking the clouds is heard (तेषामेव ध्वनिः श्रूयते (*teṣāmeva dhvaniḥ śrūyate*)).
 
 सर्गैः ऋणवानं न (*sargaiḥ ṛṇavānaṃ na*)—ऋणवंतं अधमवैरिणमिव (*ṛṇavaṃtaṃ adhamavairiṇamiva*): as in the world a base enemy who does not repay a debt is felled by blows, so the Maruts fell the clouds by their blows; thus the simile in the matter of the Maruts' felling of the clouds is explained. एवं महानुभावा मरुतस्त्वदनुगा इति इंद्रस्य स्तुतिः (*evaṃ mahānubhāvā marutastvadanugā iti iṃdrasya stutiḥ*): the Marut deities, endowed with such abundant greatness, are Indra's helpers, and therefore Indra's glory is described as surpassing.
 
@@ -4674,7 +4674,7 @@ The noise of the formidable, dark-coloured, swift-moving, and advancing Maruts, 
 
 ##### Grammar
 
-- आयतां — आज् उपसर्गः । इण् गत् धातुः । शतृ प्रत्ययः । इषो यण् (पा. सू. ६-४-८१) इति यणादेशः । नुम्रहितस्य शतृप्रत्ययस्य परे षष्ठीविभक्तौ आगतायां शतुरनुमो (पा. सू. ९-१-१७३) इति विभक्तेरुदात्तस्वरो भवति । **NOTE**
+- आयतां — आज् उपसर्गः । इण् गत् धातुः । शतृ प्रत्ययः । इषो यण् (पा. सू. ६-४-८१) इति यणादेशः । नुम्रहितस्य शतृप्रत्ययस्य परे षष्ठीविभक्तौ आगतायां शतुरनुमो (पा. सू. ९-१-१७३) इति विभक्तेरुदात्तस्वरो भवति ।
 - पृतनायंतं — पृतनामात्मन इच्छति पृतनायति । सुव आत्मनः क्यच् (पा. सू. ३-१-८) इति क्यच् प्रत्ययः । क्यजंतात्परं लडर्थे शतृ प्रत्ययः । द्वितीयैकवचनांतरूपम् । क्यच् स्वरः शिष्यते ।
 - ऊमैः — अव रक्षणादौ धातुः । अविसिविसि (उ. सू. १४१) इति मन् प्रत्ययः । स किद्भवति । ज्वरत्वरस्त्रि (पा. सू. ६-४-२०) इत्यूर् । सवर्णदीर्घः । प्रत्ययस्य नित्त्वादाद्युदात्तस्वरो भवति ।
 - ऋणावानं — ऋणमस्य अस्ति इति ऋणावान् । छंदसीवनिपौ इति मत्वर्थे वनिप् प्रत्ययः । अन्येषामपि दृश्यते (पा. सू ६-३-१३७) इति पूर्वस्य दीर्घः । व्यत्ययेन प्रत्ययस्याद्युदात्तस्वरो भवति ।
@@ -5072,7 +5072,7 @@ If the verse is spoken by the sage Agastya to Indra, ते (*te*) is explained 
 - कृण्वंतु — कृवि हिंसाकरणयोश्च धातुः । लोट् प्रथमपुरुषबहुवचनस्य अंतादेशः, उत्त्वम् । धिन्विकृण्वोरच (पा. सू. ३-१-८०) इत्यनेन अकारांतादेशः उ विकरणम् । इदित्त्वात् नुमागमः । तिजंतनिघातस्वरः भवति ।
 - वेदिं — विद ज्ञाने धातुः । हृपिषिरुहिवृति— (उ. सू. ५५८) इत्यनेन इन् प्रत्ययः । पुगंतलघूपधस्यच इत्यनेन लघूपधगुणः । इत्यादिर्नित्यम् इत्यनेन आद्युदात्तस्वरः भवति । द्वितीयाएकवचनांतरूपम् ।
 - इंधतां — ञइंधी दीप्तौ धातुः । लोट् प्रथमपुरुषबहुवचनांतरूपम् । तिजंतनिघातस्वरः भवति ।
-- चेतनं — चिती संज्ञाने धातुः । ल्युट् प्रत्ययः । युवोरनाकौ (पा. सू -१-१) इत्यनेन अनादेशः । धातुलघूपधस्य गुणः । लिति (पा. सू ६-१-१९३) इत्यनेन प्रत्ययस्य पूर्वस्य उदात्तस्वरः भवति । **NOTE**
+- चेतनं — चिती संज्ञाने धातुः । ल्युट् प्रत्ययः । युवोरनाकौ (पा. सू -१-१) इत्यनेन अनादेशः । धातुलघूपधस्य गुणः । लिति (पा. सू ६-१-१९३) इत्यनेन प्रत्ययस्य पूर्वस्य उदात्तस्वरः भवति ।
 
 ### Printed p. 189
 - तनवावहै — तनु विस्तारे धातुः । लोट् उत्तमपुरुषद्विवचने वहिज् प्रत्ययः । टेः एत्वे प्राप्ते एतऐ (पा. सू. ३-४-९३) इत्यनेन तस्य ऐकारादेशः । आडुत्तमस्यपिच्च (पा. सू. ३-४-९२) इत्यनेन आटागमः । तनादिकृञ्भ्यउः (पा. सू. ३-१-७९) इत्यनेन उ विकरणम् । पित् परत्वात् तस्य गुणः, आवादेशः । तिजंतनिघातस्वरः भवति ।
@@ -5189,7 +5189,7 @@ This sūkta beginning प्रति व एना (*prati va enā*) is the sev
 
 ##### Particulars
 
-Sūkta 171. Maṇḍala 1; Anuvāka 23; Sūkta 171. Aṣṭaka 2; Adhyāya 4; Varga 11. Number of ṛks in the sūkta: 6. Seer: Agastya. Deity: 1-2 **NOTE** the Maruts; 3-6 Marutvān Indra. Metre: Triṣṭubh.
+Sūkta 171. Maṇḍala 1; Anuvāka 23; Sūkta 171. Aṣṭaka 2; Adhyāya 4; Varga 11. Number of ṛks in the sūkta: 6. Seer: Agastya. Deity: 1-2 the Maruts; 3-6 Marutvān Indra. Metre: Triṣṭubh.
 
 ### Printed p. 193
 In the Bṛhaddevatā the last 27 sūktas of the first Maṇḍala are divided into two groups. From sūkta 165 to 170 it tells, in the form of a story, of the conversation between Indra and the Maruts. It also tells how the seer Agastya stepped in between them, praised the Maruts and Indra, and pacified them. Sūktas 171 to 191 were composed in the setting of the relation and the love between Agastya and Lopāmudrā. The nature of the conversation between Indra and the Maruts, and how it is described in the Bṛhaddevatā, has been explained earlier (Ṛgveda Saṃhitā, Part 12, p. 679).
@@ -5335,7 +5335,7 @@ Addressing the Maruts with हे मरुतः (*he marutaḥ*), the explanat
 
 रराणता (*rarāṇatā*): this word is formed from the root रण शब्दे (*raṇa śabde*). Ordinarily it means a sound in the form of praise. But in some contexts the word is used also in the sense of delight. Quoting the Ṛk in which this word is used,
 
-नाहमिंद्राणि रारण सख्युर्वृषाकपेर्यते । यस्येदमप्यं हविः प्रियं देवेषु गच्छति विश्वस्मादिंद्र उत्तरः ॥ (*nāhamiṃdrāṇi rāraṇa sakhyurvṛṣākaperyate | yasyedamapyaṃ haviḥ priyaṃ deveṣu gacchati viśvasmādiṃdra uttaraḥ ‖*) (Ṛ. Saṃ. 10-86-12 **NOTE**)
+नाहमिंद्राणि रारण सख्युर्वृषाकपेर्यते । यस्येदमप्यं हविः प्रियं देवेषु गच्छति विश्वस्मादिंद्र उत्तरः ॥ (*nāhamiṃdrāṇi rāraṇa sakhyurvṛṣākaperyate | yasyedamapyaṃ haviḥ priyaṃ deveṣu gacchati viśvasmādiṃdra uttaraḥ ‖*) (Ṛ. Saṃ. 10-86-12)
 
 the author of the Nirukta gives रारण (*rāraṇa*) the sense रमे (*rame*). In some places Sāyaṇa gives only the sense of sound. For example:
 
@@ -5573,7 +5573,7 @@ In the second interpretation: विश्वा अहानि सर्वा
 - कोम्या — कमु कांतौ धातुः । ऋहलोर्ण्यत् (पा. सू. ३-१-१२४) इति सूत्रेण ण्यत् प्रत्ययः । आदिवृद्धौ आगतायां छांदसत्वेन ओत्वम् । व्यत्ययेन अंतोदात्तस्वरः भवति ।
 
 ### Printed p. 209
-- जिगीषा — गा स्तुत् धातुः । अत्र गत्यर्थे प्रयुक्तः । इच्छार्थे धातोः कर्मणः (पा. सू. ३-१-७) इत्यनेन सन् । व्यत्ययेन ईत्वम् । अथवा जि जये धातुः सन् परे अज्जनगमां सनि (पा. सू. ६-४-१४) इत्यनेन दीर्घः । सन्नंतस्य उपरि अच् प्रत्ययः । नपुंसके पूर्ववत् शि आदेशः आगत्य रूपे सिद्धे तस्य लोपः । **NOTE**
+- जिगीषा — गा स्तुत् धातुः । अत्र गत्यर्थे प्रयुक्तः । इच्छार्थे धातोः कर्मणः (पा. सू. ३-१-७) इत्यनेन सन् । व्यत्ययेन ईत्वम् । अथवा जि जये धातुः सन् परे अज्जनगमां सनि (पा. सू. ६-४-१४) इत्यनेन दीर्घः । सन्नंतस्य उपरि अच् प्रत्ययः । नपुंसके पूर्ववत् शि आदेशः आगत्य रूपे सिद्धे तस्य लोपः ।
 
 #### Ṛk 4
 
@@ -5672,7 +5672,7 @@ O Indra, your friendship with the Maruts is well known. The prayer is: give them
 
 **ईषमाणि (*īṣamāṇi*)** (īṣamāṇa): Although the root ईष (*īṣa*) is customarily used in the senses of going, injuring and not-seeing, in the Ṛgveda Saṃhitā this word is used only in the sense of going. For example:
 
-सम्यक्स्रवंति सरितो न धेना अंतर्हृदा मनसा पूयमानाः । एते अर्षन्त्युर्मयो घृतस्य मृगा इव क्षिपणोरीषमाणाः ॥ (*samyaksravaṃti sarito na dhenā aṃtarhṛdā manasā pūyamānāḥ | ete arṣantyurmayo ghṛtasya mṛgā iva kṣipaṇorīṣamāṇāḥ ‖*) (Ṛ. Saṃ. 4-58-6 **NOTE**)
+सम्यक्स्रवंति सरितो न धेना अंतर्हृदा मनसा पूयमानाः । एते अर्षन्त्युर्मयो घृतस्य मृगा इव क्षिपणोरीषमाणाः ॥ (*samyaksravaṃti sarito na dhenā aṃtarhṛdā manasā pūyamānāḥ | ete arṣantyurmayo ghṛtasya mṛgā iva kṣipaṇorīṣamāṇāḥ ‖*) (Ṛ. Saṃ. 4-58-6)
 
 In this Ṛk the meaning of the word is clear. By the simile "as deer, frightened by the hunter, run far away and hide", going and not-being-seen are indicated together. Likewise in
 
@@ -5923,7 +5923,7 @@ In these and many other Ṛks the word नरः (*naraḥ*) shows the nature of
 सुप्रकेतेभिः सासहिः (*supraketebhiḥ sāsahiḥ*)—Let Indra, with the Maruts of excellent knowledge, overcome our enemies. And let him be the one who bears and fulfils the wishes of us, the sacrificers. This is the prayer. The Nirukta writers explain the word प्रकेत (*praketa*) in the Ṛk
 इदं श्रेष्ठं ज्योतिषां ज्योतिरागाच्चित्रः प्रकेतो अजनिष्ट विभ्वा । यथा प्रसूता सवितुः सवाय एवा रात्र्युषसे योनिमारैक् ॥ (*idaṃ śreṣṭhaṃ jyotiṣāṃ jyotirāgāccitraḥ praketo ajaniṣṭa vibhvā | yathā prasūtā savituḥ savāya evā rātryuṣase yonimāraik ‖*)
 (Ṛ. Saṃ. 1-106-1) (Ṛ. Saṃ. 1-113-1)
-as प्रकेतः प्रकृष्टतमः (*praketaḥ prakṛṣṭatamaḥ*). Durgācārya explains the meaning as प्रज्ञाततमः (*prajñātatamaḥ*).**NOTE**
+as प्रकेतः प्रकृष्टतमः (*praketaḥ prakṛṣṭatamaḥ*). Durgācārya explains the meaning as प्रज्ञाततमः (*prajñātatamaḥ*).
 
 By the sentence विद्यामेषुं वृजनं जीरदानुं (*vidyāmeṣuṃ vṛjanaṃ jīradānuṃ*) it is wished that we, the sacrificers, by Indra's favour may obtain food, strength and the power of giving gifts. The seer Agastya recites this sentence at the end of the sūktas he composed. As was stated in many places before, the word इष (*iṣa*) is read by Yāska among the names of food, and the word वृजन (*vṛjana*) among the names of strength. But the word वृजन (*vṛjana*) is not used only in the sense of strength: in the Ṛksaṃhitā it is used so as to suggest other meanings too. Violence, battle, a powerful enemy, a powerful deity and the like are suggested by this word. For example:
 अषाळ्छं युत्सु पृतनासु पप्रिं स्वर्षामप्पां वृजनस्य गोपां (*aṣāḷchaṃ yutsu pṛtanāsu papriṃ svarṣāmappāṃ vṛjanasya gopāṃ*)
@@ -5974,7 +5974,7 @@ In such Ṛks उदर्क (*udarka*) means the concluding recitation. In the
 - अवयातहेळाः — अवयातः हेळः यस्मात् सः इति बहुव्रीहौ पूर्वपदप्रकृतिस्वरो भवति ।
 - सुप्रकेतेभिः — कित ज्ञाने धातुः । अच् प्रत्ययः । शोभनः प्रकेतः येषां ते तैः । नञ्सुभ्याम् (पा. सू. ६-२-१७२) इत्युत्तरपदांतोदात्तस्वरो भवति । भिस् ऐस्‌भावस्य विकल्पत्वात् एत्वम् ।
 - सासहिः — षह अभिभवे । उत्सर्गश्छंदसि इति वचनात् आदृगमहन (पा. सू. ३-२-१७१) इति कि प्रत्ययः । लिड्वद्भावत्वात् धातोर्द्वित्वम् । छांदसत्वादभ्यासस्य दीर्घः । प्रत्ययस्वरेणांतोदात्तो भवति ।
-- दधानः — डुधाञ् धारणपोषणयोः धातुः । लटः शानचादेशः । श्लु विकरणम् । धातोः तन्निमित्तीकृत्य द्वित्वादि । अभ्यस्तानामादिः (पा. सू. ६-१-१७९) इत्याद्युदात्तस्वरो भवति ।**NOTE**
+- दधानः — डुधाञ् धारणपोषणयोः धातुः । लटः शानचादेशः । श्लु विकरणम् । धातोः तन्निमित्तीकृत्य द्वित्वादि । अभ्यस्तानामादिः (पा. सू. ६-१-१७९) इत्याद्युदात्तस्वरो भवति ।
 
 Here the hundred and seventy-first sūkta ends.
 
@@ -6044,7 +6044,7 @@ It is very well known that the vehicle of the Maruts and their manner of going a
 त्विषीमंतो अध्वरस्येव दिद्युत्रुषुच्यवसो जुहोऽनाग्नेः । अर्चत्रयो धुनयो न वीरा भ्राजज्जन्मानो मरुतो अधृष्टाः (*tviṣīmaṃto adhvarasyeva didyutruṣucyavaso juho 'nāgneḥ | arcatrayo dhunayo na vīrā bhrājajjanmāno maruto adhṛṣṭāḥ*)
 (Ṛ. Saṃ. 6-66-10)
 तं वृधंतं मारुतं भ्राजदृष्टिं रुद्रस्य सूनुं हवसा निवासे । दिवः शर्धाय शुचयो मनीषा गिरयो नाप उग्रा आस्पृधन् ॥ (*taṃ vṛdhaṃtaṃ mārutaṃ bhrājadṛṣṭiṃ rudrasya sūnuṃ havasā nivāse | divaḥ śardhāya śucayo manīṣā girayo nāpa ugrā āspṛdhan ‖*)
-(Ṛ. Saṃ. 6-66-11 **NOTE**)
+(Ṛ. Saṃ. 6-66-11)
 In these and similar Ṛks the Maruts' manner of going is compared to the radiance of the attractive and pure flames of the sacrificial fires. In the same way there are such examples on many other occasions.
 
 By the words सुदानवः अहिभानवः (*sudānavaḥ ahibhānavaḥ*), which denote qualities as epithets, the Marut deities are described as शोभनदानाः (*śobhanadānāḥ*), those who bestow abundant blessings, and as अहीयमानप्रकाशाः (*ahīyamānaprakāśāḥ*), those whose splendour grows abundantly; and they are addressed by these very words.
@@ -6342,7 +6342,7 @@ Sāyaṇa says in the introduction to the sūkta: तृतीये छंद�
 
 नभन्यं (*nabhanyaṃ*)—नभसि भवं नभन्यं नभोव्यापिनं । हिंसकं वा राक्षसादिकस्य । (*nabhasi bhavaṃ nabhanyaṃ nabhovyāpinaṃ | hiṃsakaṃ vā rākṣasādikasya |*) This word, नभते अर्पयति (*nabhate arpayati*), Yāska has read among the names of verbs of killing (Ni. 3-10). Sāyaṇa accepts for the word नभन्यं (*nabhanyaṃ*) the reading नभस्यं (*nabhasyaṃ*) and states it as a qualifier of the word साम (*sāma*). He explains two meanings: that this sāma (by being recited loudly) pervades the intermediate space, and that it injures rākṣasas and others who cause harm.
 
-नभन्यं साम यथा वेः (*nabhanyaṃ sāma yathā veḥ*) can be interpreted in another way too. This same sentence is quoted in the Aitareya Brāhmaṇa, and in translating it the English scholar Keith (Keith) translated it as follows, giving a meaning different from the one Sāyaṇa explains here (Ai. Brā. 5-20). **NOTE**
+नभन्यं साम यथा वेः (*nabhanyaṃ sāma yathā veḥ*) can be interpreted in another way too. This same sentence is quoted in the Aitareya Brāhmaṇa, and in translating it the English scholar Keith (Keith) translated it as follows, giving a meaning different from the one Sāyaṇa explains here (Ai. Brā. 5-20).
 "Let him say the Saman, springing forth as of a bird."
 [Harward Oriental Series Vol. 25 p. 245].
 Here वेः यथा (*veḥ yathā*) is taken to mean "in the manner of a bird", and नभन्यं (*nabhanyaṃ*) to mean "springing up of itself and becoming manifest". This meaning cannot be called so improper; it fits the context. There is also authority for stating the purport in this way: the likeness to a bird, namely that the devotee approaches Indra as swiftly as a bird, is stated in the Ṛk-Saṃhitā itself. For example:
@@ -6355,11 +6355,11 @@ In this the author of the Nirukta, showing the derivation of the word वयः 
 
 वयो वेर्बहुवचनं । सुपर्णः सुपतनाः (*vayo verbahuvacanaṃ | suparṇaḥ supatanāḥ*) (Ni. 4-3).
 
-The plural of the word वि (*vi*) is वयः (*vayaḥ*). The word वि (*vi*) has been explained to mean that the sages come swiftly and join Indra, as birds with fine plumage come flying. Sāyaṇa himself has in many places explained that the epithet वयः (*vayaḥ*) belongs to the Maruts, because of their attractive manner of moving and because of their likeness to birds: गंतैत्वात्, पक्षिसादृश्याद्वा मरुतोऽत्र वय उच्यंते (*gaṃtaitvāt, pakṣisādṛśyādvā maruto 'tra vaya ucyaṃte*) (Ṛ. Saṃ. 1-155-5). In the same way here too, वेः यथा (*veḥ yathā*) can be explained as "like a bird". Then we must find out what नभन्यं (*nabhanyaṃ*) means. Earlier Sāyaṇa explained the word नभन्यः (*nabhanyaḥ*) thus: सभसि आकाशे भवो सभस्वान् वायुरिव । (*sabhasi ākāśe bhavo sabhasvān vāyuriva |*) (Ṛ. Saṃ. 1-149-3). **NOTE**
+The plural of the word वि (*vi*) is वयः (*vayaḥ*). The word वि (*vi*) has been explained to mean that the sages come swiftly and join Indra, as birds with fine plumage come flying. Sāyaṇa himself has in many places explained that the epithet वयः (*vayaḥ*) belongs to the Maruts, because of their attractive manner of moving and because of their likeness to birds: गंतैत्वात्, पक्षिसादृश्याद्वा मरुतोऽत्र वय उच्यंते (*gaṃtaitvāt, pakṣisādṛśyādvā maruto 'tra vaya ucyaṃte*) (Ṛ. Saṃ. 1-155-5). In the same way here too, वेः यथा (*veḥ yathā*) can be explained as "like a bird". Then we must find out what नभन्यं (*nabhanyaṃ*) means. Earlier Sāyaṇa explained the word नभन्यः (*nabhanyaḥ*) thus: सभसि आकाशे भवो सभस्वान् वायुरिव । (*sabhasi ākāśe bhavo sabhasvān vāyuriva |*) (Ṛ. Saṃ. 1-149-3).
 
 The word is used there as an epithet of the wind, which stands in the sky. Since the author of the Nirukta included the word नभति (*nabhati*) among the names of killing, in नभति, आर्दति (*nabhati, ārdati*) (Ni. 2-19), Sāyaṇa, relying on this, gave another meaning in the Ṛk at hand: नभोप्यापिनं हिंसकं ना राक्षसादिकस्य (*nabhopyāpinaṃ hiṃsakaṃ nā rākṣasādikasya*); he has shown that the sense is also "of a harming demon". But in
 
-प्र ब्रह्माणो अंगिरसो नक्षंत प्र क्रंदनुर्नभन्यस्य वेतु । प्र धेनव उदपुतो नवंत युज्यातामद्री अध्वरस्य पेशः ॥ (*pra brahmāṇo aṃgiraso nakṣaṃta pra kraṃdanurnabhanyasya vetu | pra dhenava udaputo navaṃta yujyātāmadrī adhvarasya peśaḥ ‖*) (Ṛ. Saṃ. 7-421) **NOTE**
+प्र ब्रह्माणो अंगिरसो नक्षंत प्र क्रंदनुर्नभन्यस्य वेतु । प्र धेनव उदपुतो नवंत युज्यातामद्री अध्वरस्य पेशः ॥ (*pra brahmāṇo aṃgiraso nakṣaṃta pra kraṃdanurnabhanyasya vetu | pra dhenava udaputo navaṃta yujyātāmadrī adhvarasya peśaḥ ‖*) (Ṛ. Saṃ. 7-421)
 
 he has explained the word as "praise", नभन्यस्य स्तोत्रस्य (*nabhanyasya stotrasya*). In this context, as Keith says, "Springing forth", the inner feeling shines out in the form of a poetic praise and approaches Indra as a hymn; then the likeness to a bird is fitting. The scholar Monier-Williams too, in his Sanskrit-English Dictionary, has explained this word as "Springing forth (as a hymn, horse etc)". **NOTE**
 
@@ -6898,7 +6898,7 @@ he explains that they are worthy of being reached with ease and travel by chario
 
 - ता — तानि इति रूपे शेत्छंदसि बहुलं (पा. सू. ६-१-७०) इति शेर्लोपः ।
 - कर्म — डुकृञ् करणे इति धातुः । छंदसिलुज् लज्लिटः (पा. सू ३-४-६) इत्यनेन वर्तमानार्थे लुज् भवति । उत्तमपुरुषबहुवचने मस् प्रत्ययः । नित्यं जातः इति सकारलोपः । मंत्रेघसह्यर—(पा. सू. २-४-८०) इति च्लेर्लुक् । छंदस्युभयथा (पा. सू. ३-४-११७) इति प्रत्ययस्यार्धधातुकसंज्ञायां जित्त्वं न भवति । सार्वधातुकार्धधातुकयोः इति धातोरिको गुणः । रपरत्वं भवति । अतिजंतस्य परत्वान्निघातस्वरो भवति ।
-- चौत्नानि — च्युज् च्युतौ इति धातुः । जनिदाच्यु—(उ. पू. ४-५४४) इति त्क्षण् प्रत्ययः । णित्त्वादचोञ्णति इत्युकारस्य वृद्धिः । प्रत्ययस्वरेणांतोदात्तो भवति । **NOTE**
+- चौत्नानि — च्युज् च्युतौ इति धातुः । जनिदाच्यु—(उ. पू. ४-५४४) इति त्क्षण् प्रत्ययः । णित्त्वादचोञ्णति इत्युकारस्य वृद्धिः । प्रत्ययस्वरेणांतोदात्तो भवति ।
 - देवयंतः — देवान् आत्मन इच्छंति इति सुप आत्मनः क्यच् (पा. सू. ३-१-८) इति क्यच् । अस्मात् लटि शत्रादेशः । प्रथमाबहुवचनांतरूपम् ।
 - भरंते — भृञ् भरणे इति धातुः । लट् प्रथमपुरुषबहुवचनांतरूपम् । तिजंतनिघातस्वरो भवति ।
 - जुषोशत् — जुषी प्रीतिसेवनयोः इति धातुः । लोटि व्यत्ययेन शप् । छांदसत्वेन धातोर्द्वित्वम् । अथवा बहुलं छंदसि इति शपः श्ल्वादेशः । ततो व्यत्ययेन शप् । बहुलं छंदसीति वक्तव्यम् इति वचनान्नाभ्यस्तस्याजिपिति सार्वधातुके (पा. सू. ७-३-८७) इत्यनेन प्राप्तो गुणनिषेधो नात्र भवति । पादादित्वान्निघातस्वरो न भवति । अभ्यस्तानामादिः (पा. सू. ६-१-१८९) इत्याद्युदात्तस्वरो भवति ।
@@ -7463,14 +7463,13 @@ If in the course of these twenty-four years the body suffers any weakness, then,
 अथ यानि चतुर्विंशद्वर्षाणि तन्नाध्यंदिनं सवनं चतुश्चत्वांशदक्षरा त्रिष्टुप् त्रैष्टुभं माध्यंदिनं सवनं तदस्य रुद्रा अन्वायत्ताः प्राणा नाव रुद्रा एते हीदं सर्वं रोदयंति । (*atha yāni caturviṃśadvarṣāṇi tannādhyaṃdinaṃ savanaṃ catuścatvāṃśadakṣarā triṣṭup traiṣṭubhaṃ mādhyaṃdinaṃ savanaṃ tadasya rudrā anvāyattāḥ prāṇā nāva rudrā ete hīdaṃ sarvaṃ rodayaṃti |*) (Bhā. 3-16-3)
 
 The Triṣṭup metre has forty-four syllables; Triṣṭup is the metre of the midday savana. Therefore the next forty-four years, the second stage of man, form the midday savana in the sacrifice of life. The Rudras preside over it. Since, when the breath departs, they make everyone weep, these breaths are the Rudras.
-**NOTE**
 
 ### Printed p. 289
 If anything afflicts him at this age, let him say: "O Prāṇas, O Rudras, may this my midday pressing carry me on to the third pressing; let me, the sacrifice, not be cut off in the midst of the Prāṇas, the Rudras." He then recovers from it and becomes free of illness. तं चेहेतस्मिन्वयसि किंचिदुपतपेत्स ब्रूयात् प्राणा रुद्रा इदं मे माध्यंदिनं सवनं तृतीयसवनमनुसंतनुतेति माहं प्राणानां रुद्राणां मध्यॆ यज्ञो विलोप्सीयेत्युद्धैव तत एत्यगदो ह भवति । (*taṃ cehetasminvayasi kiṃcidupatapetsa brūyāt prāṇā rudrā idaṃ me mādhyaṃdinaṃ savanaṃ tṛtīyasavanamanusaṃtanuteti māhaṃ prāṇānāṃ rudrāṇāṃ madhyè yajño vilopsīyetyuddhaiva tata etyagado ha bhavati |*) (Chā. U. 3-16-4)
 
 If, during these forty-four years that make up the midday pressing, any bodily weariness comes upon a man, he should then address the Rudras: "O Rudras, who are of the nature of the vital breaths, may this my midday pressing carry me on until the third pressing. May my life-sacrifice not be broken off in the middle." If he prays thus, the man is freed from the weariness.
 
-Then the forty-eight years are the third pressing. The jagatī has forty-eight syllables, and the third pressing belongs to the jagatī. The Ādityas depend upon it. The Prāṇas are the Ādityas, for they take up all this to themselves. अथ यान्यष्टाचत्वारिंशद्वर्षाणि तत्तृतीय सवनमष्टाचत्वारिंशदक्षरा जगती बागतं तृतीयसवनं तदस्यादित्या अन्वायत्ताः प्राणा नावादित्या एते हीदं सर्ववाददते । (*atha yānyaṣṭācatvāriṃśadvarṣāṇi tattṛtīya savanamaṣṭācatvāriṃśadakṣarā jagatī bāgataṃ tṛtīyasavanaṃ tadasyādityā anvāyattāḥ prāṇā nāvādityā ete hīdaṃ sarvavādadate |*) (Bhā. U. 3-16-5)**NOTE**
+Then the forty-eight years are the third pressing. The jagatī has forty-eight syllables, and the third pressing belongs to the jagatī. The Ādityas depend upon it. The Prāṇas are the Ādityas, for they take up all this to themselves. अथ यान्यष्टाचत्वारिंशद्वर्षाणि तत्तृतीय सवनमष्टाचत्वारिंशदक्षरा जगती बागतं तृतीयसवनं तदस्यादित्या अन्वायत्ताः प्राणा नावादित्या एते हीदं सर्ववाददते । (*atha yānyaṣṭācatvāriṃśadvarṣāṇi tattṛtīya savanamaṣṭācatvāriṃśadakṣarā jagatī bāgataṃ tṛtīyasavanaṃ tadasyādityā anvāyattāḥ prāṇā nāvādityā ete hīdaṃ sarvavādadate |*) (Bhā. U. 3-16-5)
 
 The jagatī of forty-eight syllables is the metre of the third pressing; therefore the last forty-eight years of a man's life are of the nature of the evening pressing. Since at the time of the release of the vital breaths they draw everything into themselves, the Prāṇas are of the form of the Ādityas. And the Prāṇas, of the nature of the Ādityas, are the presiding deities of this third pressing.
 
@@ -7787,7 +7786,7 @@ As a house that has prepared drink along a well-known road (a water-shed) quickl
 - परियन्—इण् गतौ धातुः । लटि शत्रादेशः । इषोयण् (पा. सू. ६-४-८१) इति यणादेशः । गतिकारकोपपदात् कृत् (पा. सू. ६-२-१३९) इति कृदुत्तरपदप्रकृतिस्वरो भवति ।
 - तीर्थे—त्य प्लवनतरणयोः धातुः । पात्यतुदि—(उ. सू. २-१६४) इति थक् प्रत्ययः । यूत इद्दातोः (पा. सू. ७-१-१००) इति इत्वे जाते हलिच इति दीर्घः । प्रत्ययस्वरेण अंतोदात्तो भवति ।
 - अच्छ—निपातस्य च (पा. सू. ६-३-१३६) इति संहितायां दीर्घो भवति ।
-- तातृषाणम्—इा तृषा पिपासायाम् धातुः । अस्मात् लिटि जाते लिटः कानज्ञा (पा. सू. ३-२-१०६) इति कानचादेशः । तं निमित्तीकृत्य धातोर्द्वित्वम् । अट् कुप्वा५-सूत्रेण प्रत्ययनकारस्य णत्वम् । संहितायां छांदसत्वेन अभ्यासस्य दीर्घो भवति । चितः (पा. सू. ६-१-१६३) इति अंतोदात्तस्वरो भवति । **NOTE**
+- तातृषाणम्—इा तृषा पिपासायाम् धातुः । अस्मात् लिटि जाते लिटः कानज्ञा (पा. सू. ३-२-१०६) इति कानचादेशः । तं निमित्तीकृत्य धातोर्द्वित्वम् । अट् कुप्वा५-सूत्रेण प्रत्ययनकारस्य णत्वम् । संहितायां छांदसत्वेन अभ्यासस्य दीर्घो भवति । चितः (पा. सू. ६-१-१६३) इति अंतोदात्तस्वरो भवति ।
 - सिध्रम्—षिध गत्याम् धातुः । स्थायितंचि वंचि—(उ. सू. १-१७०) इति रक् प्रत्ययः । कित्त्वात् लघोपधगुणो न भवति । प्रत्ययस्वरेण अंतोदात्तो भवति ।
 - कृणोति—कृवि हिंसाकरणयोश्च धातुः । लट् प्रथमपुरुष एकवचनांतरूपम् । तिजंतनिघातस्वरो भवति ॥ ११ ॥
 
@@ -8282,7 +8281,7 @@ gentle in speech and also inclined in mind to the practice of giving.
 It is known from the Śatapatha Brāhmaṇa that the king Purukutsa belonged to the Aikṣvāku line.
 
 पुरुकुत्सो दौगृहेणेज ऐक्ष्वाको राजा (*purukutso daugṛheṇeja aikṣvāko rājā*)
-(Śa. Brā. 13-5-405)**NOTE**
+(Śa. Brā. 13-5-405)
 
 This sentence says that the king Purukutsa, born in the Aikṣvāku line, performed the aśvamedha of the Daurgāha kind. This same matter is indicated in the Ṛk
 
@@ -8472,7 +8471,7 @@ Let (your foes, Indra,) humbled by the might of your thunderbolt, rest in their 
 
 ### Printed p. 331
 In this Ṛk the word योनि (*yoni*) is described as used in the sense of "place". And further—
-य ईं चकार न सो अस्य वेद य ईं ददर्श हिरुगिन्नु तस्मात् । स मातुर्योना परिवीतो अंतर्बहुप्रजा निर्ऋतिमा विवेश ॥ (*ya īṃ cakāra na so asya veda ya īṃ dadarśa hiruginnu tasmāt | sa māturyonā parivīto aṃtarbahuprajā nirṛtimā viveśa ‖*) (Ṛ. Saṃ. 1-164-32 **NOTE**)
+य ईं चकार न सो अस्य वेद य ईं ददर्श हिरुगिन्नु तस्मात् । स मातुर्योना परिवीतो अंतर्बहुप्रजा निर्ऋतिमा विवेश ॥ (*ya īṃ cakāra na so asya veda ya īṃ dadarśa hiruginnu tasmāt | sa māturyonā parivīto aṃtarbahuprajā nirṛtimā viveśa ‖*) (Ṛ. Saṃ. 1-164-32)
 Here the explanation is योनिरंतरिक्षं महानवयवः परिवीतो वायुना आयमपीतरो योनिरेतस्मादेव परियुतो भवति । (*yoniraṃtarikṣaṃ mahānavayavaḥ parivīto vāyunā āyamapītaro yoniretasmādeva pariyuto bhavati |*) (Ni. 2-8). As the embryo comes into being in the womb through the wind, so the firmament, pervaded by the wind and joined with the water-bearing cloud, is here referred to by the word योनि (*yoni*). This is how the meaning is explained.
 
 Besides being used in the senses of cause, place of origin and dwelling-place, the word योनि (*yoni*) is also read by the Nirukta-author among the names of water, अणः (*aṇaḥ*), क्षोदः (*kṣodaḥ*) and so on (Ni. 2-24).
@@ -8899,7 +8898,7 @@ In the sentence दुर्योणे कुयवाचं मृधि न�
 
 - रपत्—रप शब्दे धातुः । लज् प्रथमपुरुष एकवचनांतरूपं । बहुलं छंदस्य (पा. सू. ६-४-७५) इति अडागमो न भवति । पादादित्वात् निघातस्वरो न भवति । धातुस्वरः शिष्यते ।
 - अर्कसात्—अर्कस्य सातिः यस्मिन् तस्मिन् । बहुव्रीहौ पूर्वपदप्रकृतिस्वरो भवति ।
-- दासाय—दसि सेवने धातुः । दंसे ष्टटन्ौ नअच (उ. सू. ५-६८८) इति ट, टन्, प्रत्ययः । धातुनकारस्य आकारादेशः । चुटो (पा. सू. १-३-७) इति टकारस्य लोपः । प्रत्ययस्वरेण अंतोदात्तो भवति । **NOTE**
+- दासाय—दसि सेवने धातुः । दंसे ष्टटन्ौ नअच (उ. सू. ५-६८८) इति ट, टन्, प्रत्ययः । धातुनकारस्य आकारादेशः । चुटो (पा. सू. १-३-७) इति टकारस्य लोपः । प्रत्ययस्वरेण अंतोदात्तो भवति ।
 - कः—डुकृञ् करणे धातुः । लुज् मध्यमपुरुष एकवचने सिप् । इकारलोपः । मंत्रेघसह्व (पा. सू. २-४-८०) इति ब्लेः लुक् । प्रत्ययनिमित्तं धातोः इकः गुणः । र परो भवति ।
 
 ### Printed p. 351
@@ -9063,7 +9062,7 @@ Indra is addressed by the word शूर (*śūra*): यत् समुद्�
 The Nirukta author explains the meaning of the word स्वस्ति (*svasti*) with an example: स नः पितेव सूनवेऽग्ने सूपायनो भव । सचस्वा नः स्वस्तये । (*sa naḥ piteva sūnave 'gne sūpāyano bhava | sacasvā naḥ svastaye |*) (Ṛ. Saṃ. 1-1-9). Here the word स्वस्ति (*svasti*) is explained as स्वस्तीति अविनाशिनाम आस्तिरभिपूजितः सु अस्तीति (*svastīti avināśināma āstirabhipūjitaḥ su astīti*). The word अस्ति (*asti*) is used in the sense "worshipped". The prefix सु (*su*) joins it, giving the form स्वस्ति (*svasti*). Durgācārya comments that its meaning is अविनाशि (*avināśi*), "free from destruction".
 
 ### Printed p. 357
-Further: स्वस्तिरिद्दि प्रपथे श्रेष्ठा रेक्णस्वत्यभि या वाममेशि । सा नो अमा सो अरणे नि पातु स्वावेशा भवरु देवगोपा (*svastiriddi prapathe śreṣṭhā rekṇasvatyabhi yā vāmameśi | sā no amā so araṇe ni pātu svāveśā bhavaru devagopā*) (Ṛ. Saṃ. 10-63-16 **NOTE**). A goddess known as Svasti lives in the atmosphere, so she is a deity of the middle region, and her greatness is described in this Ṛk in this way. The Nirukta explains: स्वस्तिरेव हि प्रपथे श्रेष्ठा रेक्ष्णस्वती धनवत्यभ्येति या वसूनि वननीयानि सा नोऽमा गृहे सा निरमणे सा निर्गमने पातु स्वावेशा भवतु देवी गोप््री देवान् गोपायत्विति देवा एनां गोपायंत्वि वा । (*svastireva hi prapathe śreṣṭhā rekṣṇasvatī dhanavatyabhyeti yā vasūni vananīyāni sā no 'mā gṛhe sā niramaṇe sā nirgamane pātu svāveśā bhavatu devī goprī devān gopāyatviti devā enāṃ gopāyaṃtvi vā |*) (Ni. 11-48). On this Durgācārya explains as follows. The goddess Svasti is more praiseworthy than all the gods in the atmosphere. She always moves about, endowed with the water that is indispensable to all, like one who has filled herself with wealth. May that goddess protect us, whether we dwell in the forest or in the house. May she protect us so that we travel in comfort. May she protect the oblations offered with the gods in view, and the gods, and us. And may the middle-region gods in the sky, or the rays, protect this goddess.
+Further: स्वस्तिरिद्दि प्रपथे श्रेष्ठा रेक्णस्वत्यभि या वाममेशि । सा नो अमा सो अरणे नि पातु स्वावेशा भवरु देवगोपा (*svastiriddi prapathe śreṣṭhā rekṇasvatyabhi yā vāmameśi | sā no amā so araṇe ni pātu svāveśā bhavaru devagopā*) (Ṛ. Saṃ. 10-63-16). A goddess known as Svasti lives in the atmosphere, so she is a deity of the middle region, and her greatness is described in this Ṛk in this way. The Nirukta explains: स्वस्तिरेव हि प्रपथे श्रेष्ठा रेक्ष्णस्वती धनवत्यभ्येति या वसूनि वननीयानि सा नोऽमा गृहे सा निरमणे सा निर्गमने पातु स्वावेशा भवतु देवी गोप््री देवान् गोपायत्विति देवा एनां गोपायंत्वि वा । (*svastireva hi prapathe śreṣṭhā rekṣṇasvatī dhanavatyabhyeti yā vasūni vananīyāni sā no 'mā gṛhe sā niramaṇe sā nirgamane pātu svāveśā bhavatu devī goprī devān gopāyatviti devā enāṃ gopāyaṃtvi vā |*) (Ni. 11-48). On this Durgācārya explains as follows. The goddess Svasti is more praiseworthy than all the gods in the atmosphere. She always moves about, endowed with the water that is indispensable to all, like one who has filled herself with wealth. May that goddess protect us, whether we dwell in the forest or in the house. May she protect us so that we travel in comfort. May she protect the oblations offered with the gods in view, and the gods, and us. And may the middle-region gods in the sky, or the rays, protect this goddess.
 
 ##### Grammar
 
@@ -9284,7 +9283,7 @@ The Soma juice is मत्सरः (*matsaraḥ*)—an instrument in producing
 - मत्सरः — मदी हर्षे । धातुः । कृधूमदिभ्यः कित् (उ. सू. ३-३५३) इति सरप्रत्ययः । खरि च सूत्रेण धातुदकारस्य तकारादेशः । चित् इति पूर्वसूत्रात् अनुवृत्तत्वात् अंतोदात्तस्वरो भवति ।
 - मदः — पूर्वोक्ताय धातवे बहुलग्रहणेन कर्तरि मदोनुपसर्गे (पा. सू. ३-३-६७) इति अप् प्रत्ययः । अयं पित्त्वात् अनुदात्तो भवति ।
 - इंदुः — उंदी क्लेदने । धातुः । उंदेरिच्चादेः (उ. सू. १-२) उन् प्रत्ययः । धातोरादेः इकारादेशः । प्रत्ययस्य नित्त्वात् आद्युदात्तस्वरो भवति ।
-- सहस्रसातमः — सहस्रं सनुते ददाति इति सहस्रसाः । षणु दाने । धातुः । जनसनखनक्रमगमो विट् (पा. सू. ३-२-६७) इति विट् प्रत्ययः । निड्वनोरनुनासिकस्यात् (पा. सू. ९-४-४१) इति धातोर्नकारस्य आत्वम् । कृदुत्तरपदप्रकृतिस्वरो भवति । तदुपरि अतिशयार्थे तमस् प्रत्ययः । अयं पित्त्वात् अनुदात्तो भवति । **NOTE**
+- सहस्रसातमः — सहस्रं सनुते ददाति इति सहस्रसाः । षणु दाने । धातुः । जनसनखनक्रमगमो विट् (पा. सू. ३-२-६७) इति विट् प्रत्ययः । निड्वनोरनुनासिकस्यात् (पा. सू. ९-४-४१) इति धातोर्नकारस्य आत्वम् । कृदुत्तरपदप्रकृतिस्वरो भवति । तदुपरि अतिशयार्थे तमस् प्रत्ययः । अयं पित्त्वात् अनुदात्तो भवति ।
 
 ### Printed p. 369
 #### Ṛk 2
@@ -9763,7 +9762,7 @@ explains द्युम्नं द्योततेर्यशो वा �
 
 - शुष्मिंतमः— शुष्म बलमस्य अस्ति इति शुष्मी । अतिशयेन शुष्मी शुष्मिंतमः । आत इनिठना इति मत्त्वर्थे इनिप्रत्यये सति तदुपरि अतिशयार्थे तमप् प्रत्ययः । आयस्मयादीनि छंदसि (पा. सू. १-४-२०) इति तमपः पूर्वस्य भ संज्ञा भवति । तस्मात् पदसंज्ञानिमित्तो न लोपो न भवति । तमप् पित्त्वादनुदात्तो भवति । इनिप्रत्ययस्वरः शिष्यते । द्युम्निंतमः इत्यत्रापि एवमेव कार्याणि भवंति ।
 - मदः—मद तृप्तियोगे इति धातुः । मदोऽनुपसर्गे (पा. सू. ३-३-६७) इति अप् प्रत्ययः । पित्त्वादनुदात्तत्वात् धातुस्वरः शिष्यते ।
-- वृत्रघ्ना—हन हिंसागत्योः इति धातुः । क्विप् प्रत्ययः । छांदसत्वात् भ संज्ञात्वात् अल्लोपः भवति । सुपां सुलुक् - (पा. सू. ७-१-३९) इति द्विवचनस्य आकारादेशः । कृदुत्तरपदप्रकृतिस्वरो भवति । **NOTE**
+- वृत्रघ्ना—हन हिंसागत्योः इति धातुः । क्विप् प्रत्ययः । छांदसत्वात् भ संज्ञात्वात् अल्लोपः भवति । सुपां सुलुक् - (पा. सू. ७-१-३९) इति द्विवचनस्य आकारादेशः । कृदुत्तरपदप्रकृतिस्वरो भवति ।
 
 ### Printed p. 389
 - वरिवोविदा — विद ज्ञाने इति धातुः । क्विप् प्रत्ययः पूर्ववत् । विभक्तेः आकारादेशः । कृदुत्तरपदप्रकृतिस्वरो भवति ।
@@ -9837,7 +9836,7 @@ The Brāhmaṇa-type passage and Bṛhaddevatā verse on the Nivid mantras conti
 
 By the words दोग्नि (*dogni*) the milch cow is meant; by आशु (*āśu*) (swift-going), and by वोळ्हा (*voḷhā*) (the bearer of a load), the ox is meant. Just as the particular character of each is understood from its particular epithet, so through the Nivid mantras the personal qualities of each deity can be understood from the description of that deity's actions. For example:
 
-अभि त्वा देव सनितरीशानं वार्याणां । सदावन्भागमीमहे । (*abhi tvā deva sanitarīśānaṃ vāryāṇāṃ | sadāvanbhāgamīmahe |*) (Ṛ. Saṃ. 1-24-3 **NOTE**)
+अभि त्वा देव सनितरीशानं वार्याणां । सदावन्भागमीमहे । (*abhi tvā deva sanitarīśānaṃ vāryāṇāṃ | sadāvanbhāgamīmahe |*) (Ṛ. Saṃ. 1-24-3)
 
 In this Ṛk, the Nivid mantra addressed to the deity Savitṛ makes known Savitṛ's distinctive character through the description of his extraordinary action. The greatness of the Nivid mantras, and their relation of cause and effect to the creation of the world, is recorded in the Aitareya Brāhmaṇa as follows:
 
@@ -9882,7 +9881,7 @@ For this reason the Hotṛ, by reciting the Nivid mantra at the beginning of the
 In these and similar contexts the greatness of the Nivid mantras is praised.
 
 ### Printed p. 395
-In the present Ṛk (1-176-6 **NOTE**) the Nivid mantra addressed to Indra is indicated by the sentence तामनु त्वा निविदं जोहवीमि (*tāmanu tvā nividaṃ johavīmi*). There is some difference of opinion in determining which sūkta is furnished with Nivids addressed to the deity Indra. For example:
+In the present Ṛk (1-176-6) the Nivid mantra addressed to Indra is indicated by the sentence तामनु त्वा निविदं जोहवीमि (*tāmanu tvā nividaṃ johavīmi*). There is some difference of opinion in determining which sūkta is furnished with Nivids addressed to the deity Indra. For example:
 
 जनिष्ठा उग्रः सहसे तुरायेति निविद्धानमैकाहिकं । (*janiṣṭhā ugraḥ sahase turāyeti nividdhānamaikāhikaṃ |*) (Ai. Ā. 1-2-2)
 
@@ -11197,7 +11196,7 @@ Here it is explained in two ways. First: श्रुष्टीवानिव
 आयोः (*āyoḥ*)—The word आयु (*āyu*) is here explained as "man". For this word too the meaning must be made according to context. The word indicates either an individual or a community that has acquired the capacity to move about. The Nirukta authors also support this view. In the Nirukta, in the Ṛk
 
 मा नो मित्रो वरुणो अर्यमायुरिंद्र ऋभुक्षा मरुतः परि ख्यन् । यद्वाजॆनो देवजातस्य सप्तेः प्रवक्ष्यामो विदथे वीर्याणि । (*mā no mitro varuṇo aryamāyuriṃdra ṛbhukṣā marutaḥ pari khyan | yadvājèno devajātasya sapteḥ pravakṣyāmo vidathe vīryāṇi |*)
-(Ṛ. Saṃ. 1-62-1) **NOTE**
+(Ṛ. Saṃ. 1-62-1)
 
 the word आयु (*āyu*) is explained: here आयु (*āyu*) means Vāyu. आयुश्च वायुरयनः (*āyuśca vāyurayanaḥ*): since he has movement, आयु (*āyu*) means the wind. एतिह्यसौ विश्वं (*etihyasau viśvaṃ*): because he goes through the whole world, Vāyu is known by the name आयु (*āyu*) (with loss of va), as Durgācārya explains (Ni. 9-3). Besides, the word आयु (*āyu*) is used in the senses "life-span", "man" and so on, and in many places as a proper name denoting different persons. For example:
 
@@ -11207,7 +11206,7 @@ the word आयु (*āyu*) is explained: here आयु (*āyu*) means Vāyu. �
 Here और्वशेयाय आयवे, मनवे च (*aurvaśeyāya āyave, manave ca*) shows Āyu and Manu as different persons; Āyu is used as a proper name. Some English commentators (Vedic Subjects and Proper Names by Macdonell & Keith, Vol. I)
 
 त्वमस्मै कुत्समतिथिग्नमायुं महे राज्ञे यूने आरंधनायः । (*tvamasmai kutsamatithignamāyuṃ mahe rājñe yūne āraṃdhanāyaḥ |*)
-(Ṛ. Saṃ. 1-53-10 **NOTE**)
+(Ṛ. Saṃ. 1-53-10)
 
 ### Printed p. 450
 यॆ आयुं कुत्समतिथिग्वमर्दयो वावृधानो दिवेदिवे । (*yè āyuṃ kutsamatithigvamardayo vāvṛdhāno divedive |*)
@@ -11475,7 +11474,7 @@ Indra, the hero, the victor in battles, along with the leaders (of his hosts, th
 *Kāroḥ*—this word is explained as the sacrificer who recites the praise. The Nirukta-writers have read the word *kāru* among the names of the praiser (Ni. 3-9); explaining that *rebha*, *jaritā* and the like are to be understood as synonyms, they explain, in the Ṛk of the Ṛgveda
 
 ### Printed p. 461
-दैव्या होतारा प्रथमा सुवाचा मिमाना यज्ञं मनुषो यजध्यै । प्रचोदयंता विदथेषु कारू प्राचीनं ज्योतिः प्रदिशा दिशंता ॥ (*daivyā hotārā prathamā suvācā mimānā yajñaṃ manuṣo yajadhyai | pracodayaṃtā vidatheṣu kārū prācīnaṃ jyotiḥ pradiśā diśaṃtā ‖*) (Ṛ. Saṃ. 10-100-7) (Ṛ. Saṃ. 10-110-7) **NOTE**
+दैव्या होतारा प्रथमा सुवाचा मिमाना यज्ञं मनुषो यजध्यै । प्रचोदयंता विदथेषु कारू प्राचीनं ज्योतिः प्रदिशा दिशंता ॥ (*daivyā hotārā prathamā suvācā mimānā yajñaṃ manuṣo yajadhyai | pracodayaṃtā vidatheṣu kārū prācīnaṃ jyotiḥ pradiśā diśaṃtā ‖*) (Ṛ. Saṃ. 10-100-7) (Ṛ. Saṃ. 10-110-7)
 
 the words कर्तारौ ऋत्विजौ (*kartārau ṛtvijau*) — two priests who are the doers of the sacrificial act. The authors of the Bṛhaddevatā use this word in the sense of poets, the seers who see the hymn, showing the meaning "makers of praise":
 
@@ -11730,7 +11729,7 @@ Lopāmudrā says: O Agastya, for many years now, by day, by night and at the daw
 
 In Ṛ. Saṃ. 1-179 a conversation between Lopāmudrā and Agastya is described. The author of the Bṛhaddevatā presents the episode thus:
 ऋत् स्नातामृषिर्भार्यां लोपामुद्रां यशस्सिनीं । उपजल्पितुमारेभे रहःसंयोगकाम्यया ॥ द्वाभ्यां सा त्वब्रवीदृग्भ्यां पूर्विीरिति चिकीर्षितं । रिरंसुस्तामथागस्त्य उत्तराभ्यामतोषयत् ॥ विविश्वा तपसा सर्वं तयोर्भावं रिरंसतोः । श्रुत्त्वैनः कृतवानस्मि ब्रह्मचार्युत्तमे जगौ ॥ (*ṛt snātāmṛṣirbhāryāṃ lopāmudrāṃ yaśassinīṃ | upajalpitumārebhe rahaḥsaṃyogakāmyayā ‖ dvābhyāṃ sā tvabravīdṛgbhyāṃ pūrviīriti cikīrṣitaṃ | riraṃsustāmathāgastya uttarābhyāmatoṣayat ‖ viviśvā tapasā sarvaṃ tayorbhāvaṃ riraṃsatoḥ | śruttvainaḥ kṛtavānasmi brahmacāryuttame jagau ‖*) (Bṛ. De. 4-57 to 59)
-After her ritual bath the sage Agastya, desiring union with his wife Lopāmudrā, began to converse with her. She, too, made known her wish with the two Ṛks पूर्विरहं शरदः (*pūrvirahaṃ śaradaḥ*) (Ṛ. Saṃ. 1-179-1) and ये जिद्दि पूर्वे (*ye jiddi pūrve*) (1-179-2). Then Agastya made his own desire known to her with the two Ṛks न मृषा श्रांतं (*na mṛṣā śrāṃtaṃ*) (1-179-3) and नहस्य मा रुधतः (*nahasya mā rudhataḥ*) (1-179-4), and satisfied her. On this occasion Agastya's pupil came to know by his ascetic power the conversation revealing their desire for union. Realising that it was a sin to have heard and understood it, he too recited the two Ṛks इमं नु सोमं (*imaṃ nu somaṃ*) (1-179-5) and अगस्त्यः खनमानः (*agastyaḥ khanamānaḥ*) (1-169-6): so the Bṛhaddevatā relates. **NOTE**
+After her ritual bath the sage Agastya, desiring union with his wife Lopāmudrā, began to converse with her. She, too, made known her wish with the two Ṛks पूर्विरहं शरदः (*pūrvirahaṃ śaradaḥ*) (Ṛ. Saṃ. 1-179-1) and ये जिद्दि पूर्वे (*ye jiddi pūrve*) (1-179-2). Then Agastya made his own desire known to her with the two Ṛks न मृषा श्रांतं (*na mṛṣā śrāṃtaṃ*) (1-179-3) and नहस्य मा रुधतः (*nahasya mā rudhataḥ*) (1-179-4), and satisfied her. On this occasion Agastya's pupil came to know by his ascetic power the conversation revealing their desire for union. Realising that it was a sin to have heard and understood it, he too recited the two Ṛks इमं नु सोमं (*imaṃ nu somaṃ*) (1-179-5) and अगस्त्यः खनमानः (*agastyaḥ khanamānaḥ*) (1-169-6): so the Bṛhaddevatā relates.
 Of the two words दोषाः (*doṣāḥ*) and वस्तोः (*vastoḥ*), दोषाः (*doṣāḥ*) is read among the names of night (Ni. 3-9) and वस्तोः (*vastoḥ*) among the names of day. In explaining these two words the Nirukta author quotes the Ṛk of the Saṃhitā
 कुहस्विद्दोषा कुह वस्तोरश्विना कुहाभिपित्वं करतः कुहोषतुः । को वां शयुत्रा विधवेव देवरं मर्यं न योषा कृणुते सधस्थ आ ॥ (*kuhasviddoṣā kuha vastoraśvinā kuhābhipitvaṃ karataḥ kuhoṣatuḥ | ko vāṃ śayutrā vidhaveva devaraṃ maryaṃ na yoṣā kṛṇute sadhastha ā ‖*) (Ṛ. Saṃ. 10-40-2)
 
@@ -11854,7 +11853,7 @@ In this Ṛk it can be explained in two ways. First, there are two words, ऋत
 ### Printed p. 477
 ऋत (*ṛta*) is a word that shows the identity of sacrifice and truth. For example—
 
-ऋतमृतेन सपंतेषिरं दक्षमाशाते । अद्रुहा देवौ वर्धेते ॥ (*ṛtamṛtena sapaṃteṣiraṃ dakṣamāśāte | adruhā devau vardhete ‖*) (Ṛ. Saṃ. 56-4) **NOTE**
+ऋतमृतेन सपंतेषिरं दक्षमाशाते । अद्रुहा देवौ वर्धेते ॥ (*ṛtamṛtena sapaṃteṣiraṃ dakṣamāśāte | adruhā devau vardhete ‖*) (Ṛ. Saṃ. 56-4)
 
 Here Mitra and Varuṇa are praised as those who foster ऋत (*ṛta*) by ऋत (*ṛta*). This sentence describes the sacrifice whose nature is truth and the truth whose nature is sacrifice. The idea in the sentence यज्ञेन यज्ञमयजंत देवाः (*yajñena yajñamayajaṃta devāḥ*) is the same as in this sentence. Since the sacrifice whose nature is truth maintains the universal order, it may be said that ऋत (*ṛta*) is a word reflecting both these principles. (The relation between ऋत (*ṛta*) and the deities such as Mitra and Varuṇa who protect ऋत (*ṛta*), and the point which deities are ऋतावृधरु (*ṛtāvṛdharu*), will be stated later.)
 
@@ -11949,7 +11948,7 @@ have given the above derivation for the word आजेः (*ājeḥ*) occurring 
 
 - श्रांतम् — श्रमु तपसि खेदे च इति धातुः । क्त प्रत्ययः । प्रत्ययस्वरेण अंतोदात्तः भवति ।
 - अवंति — अव रक्षणे इति धातुः । लट् प्रथमपुरुष बहुवचनांतरूपम् । यद्योगत्वात् निघातस्वरः न आगच्छति । शास्यदानुत्तेत्-(पा. सू. ६-१-१८६) इति लसार्वधातुकस्य अनुदात्तत्वात् धातुस्वरः अवशिष्यते ।
-- अक्षवाव — अशू व्याप्तौ इति धातुः । स्वादिः । व्यत्ययो बहुलं (पा. सू. ३-४१-८५) इति परस्मैपदी भवति । लोट् उत्तमपुरुषः । द्विवचनांतरूपम् । तिजंतनिघातस्वरः आगच्छति । **NOTE**
+- अक्षवाव — अशू व्याप्तौ इति धातुः । स्वादिः । व्यत्ययो बहुलं (पा. सू. ३-४१-८५) इति परस्मैपदी भवति । लोट् उत्तमपुरुषः । द्विवचनांतरूपम् । तिजंतनिघातस्वरः आगच्छति ।
 - जयाव — जि जये इति धातुः । लोट् उत्तम पुरुष द्विवचनांतरूपम् । पादादित्वात् निघातस्वरः न आगच्छति । लसार्वधातुकस्य अनुदात्तत्वात् धातुस्वरः अवशिष्यते ।
 - शतनीथम् — णीञ् प्रापणे इति धातुः । हनिकुषिनीरमिकाशिभ्यः क्धन् (उ. सू. २-१५९) इति क्धन् प्रत्ययः । बहुव्रीहि समासे बहुव्रीहौ प्रकृत्यापूर्वपदम् इति पूर्वपदप्रकृति स्वरः आगच्छति । द्वितीया एकवचनांतरूपम् ।
 - सम्यंचा — सुपां सुलुक्-(पा. सू. ३-१-३९) इति द्विवचन ओकार विभक्तेः आकारादेशः ।
@@ -12044,7 +12043,7 @@ In the Ṛksaṃhitā, however, it is described that Lopāmudrā, having rested 
 Here there are two words, नदस्य (*nadasya*) and नादे (*nāde*); the former is explained as "of the praiser" (स्तोतुः (*stotuḥ*)) and the latter as a sound in the form of praise. But there is no rule that the meaning "praiser" must hold wherever the word occurs. For example:
 उक्षंते आश्वा अत्या इवाजिषु नदस्य कर्णैस्तरयंत आतुभिः । (*ukṣaṃte āśvā atyā ivājiṣu nadasya karṇaistarayaṃta ātubhiḥ |*)
 (Ṛ. Saṃ. 2-34-3)
-Here it is explained as शब्दवतः मेघस्य (*śabdavataḥ meghasya*), "of the cloud that makes sound". **NOTE**
+Here it is explained as शब्दवतः मेघस्य (*śabdavataḥ meghasya*), "of the cloud that makes sound".
 निः रिणाति (*niḥ riṇāti*)—The word रिणाति (*riṇāti*) is read among the roots of motion; here it is explained as "approaches". But the meaning of the word depends on the construction of the whole Ṛk. If, as Sāyaṇa says, the statement is by Agastya, it means "approaches"; if, according to the Nirukta author, it is Lopāmudrā's statement, it means "burns". In general the word is used mostly in the senses "dry up, burn". For example:
 पुरूणि दस्मो नि रिणाति जंभैराद्रोचते वन आ विभावा । (*purūṇi dasmo ni riṇāti jaṃbhairādrocate vana ā vibhāvā |*)
 (Ṛ. Saṃ. 1-148-4)
@@ -12139,7 +12138,7 @@ Thus in many places the moon is called Saumya. Therefore in the present Ṛk, �
 - हृत्सु — ऊडिदंपदादि-(पा. सू. ६-१-१७१) इति विभक्तेरुदात्तस्वरो भवति ।
 - पीतम् — पा पाने इति धातुः । कर्मणि क्त प्रत्ययः । घुमास्थागापाजहातिसां हलि (पा. सू. ६-४-६६) इति आकारस्य ईत्वम् । प्रत्ययस्वरेण अंतोदात्तो भवति ।
 - ब्रुवे — ब्रूञ् व्यक्तायां वाचि इति धातुः । लट् उत्तमपुरुष एकवचनांतरूपम् । अतिजंतस्य परत्वात् निघातस्वरो भवति ।
-- आगः — इणौ गतौ इति धातुः । इण आगोपराधे च (उ. सू ४-६५१) इति असुन् प्रत्ययः । धातोः आगादेशः । प्रत्ययस्य नित्त्वात् आद्युदात्तस्वरो भवति । **NOTE**
+- आगः — इणौ गतौ इति धातुः । इण आगोपराधे च (उ. सू ४-६५१) इति असुन् प्रत्ययः । धातोः आगादेशः । प्रत्ययस्य नित्त्वात् आद्युदात्तस्वरो भवति ।
 - चकृम — डुकृञ् करणे इति धातुः । लिट् उत्तमपुरुष बहुवचनांतरूपम् । यद्योगत्वात् निघातस्वरो न भवति । प्रत्ययस्वरेण अंतोदात्तो भवति ।
 - मृळतु — मृड सुखने इति धातुः । लोट् मध्यमपुरुष एकवचनांतरूपम् । तिजंत निघातस्वरो भवति ।
 - पुलुकामः — बहुप्रीहौ परादिश्चंदसि बहुलं (पा. सू. ६-२-१९९) इति उत्तरपदाद्युदात्तस्वरो भवति ।
@@ -12749,7 +12748,7 @@ Thus the worshipper, by performing the rite called Pravargya, which even the god
 स धनुः प्रतिष्कभ्यातिष्ठत् । ता उषदीका अब्रुवन्वरं वृणामहै । अथ व इमग्ं रंथयाम। यत्र क्व च खनाम । तदपोभितृणदामेति। तस्मादुपडीका यत्र क्व च खनंति । तदपोऽभित्यंदंति। वारे वृतग्ग ह्यासां । (*sa dhanuḥ pratiṣkabhyātiṣṭhat | tā uṣadīkā abruvanvaraṃ vṛṇāmahai | atha va imagṃ raṃthayāma| yatra kva ca khanāma | tadapobhitṛṇadāmeti| tasmādupaḍīkā yatra kva ca khanaṃti | tadapo 'bhityaṃdaṃti| vāre vṛtagga hyāsāṃ |*) तस्य (*tasya*)
 
 ### Printed p. 517
-…ज्यामप्यादन् । तस्य धनुर्विप्रवमाणग्ं शिर उदवर्तयत् । तष्टावापृथिवी अनुस्रावर्तत । यत्प्रावर्तत । तत्प्रवर्ग्यस्य प्रवर्ग्यत्वं । यद्भ्रा ४ इत्यपतत् । तद्धर्मस्य घर्मत्वं । (*jyāmapyādan | tasya dhanurvipravamāṇagṃ śira udavartayat | taṣṭāvāpṛthivī anusrāvartata | yatprāvartata | tatpravargyasya pravargyatvaṃ | yadbhrā 4 ityapatat | taddharmasya gharmatvaṃ |*) (Kṛ. Ā. 5-1-4-5-6) **NOTE**
+…ज्यामप्यादन् । तस्य धनुर्विप्रवमाणग्ं शिर उदवर्तयत् । तष्टावापृथिवी अनुस्रावर्तत । यत्प्रावर्तत । तत्प्रवर्ग्यस्य प्रवर्ग्यत्वं । यद्भ्रा ४ इत्यपतत् । तद्धर्मस्य घर्मत्वं । (*jyāmapyādan | tasya dhanurvipravamāṇagṃ śira udavartayat | taṣṭāvāpṛthivī anusrāvartata | yatprāvartata | tatpravargyasya pravargyatvaṃ | yadbhrā 4 ityapatat | taddharmasya gharmatvaṃ |*) (Kṛ. Ā. 5-1-4-5-6)
 
 This explanation hints at a story, and then states how the names Gharma and so on became well known. As told in the Śatapatha Brāhmaṇa, the story runs as follows. Indra and the other gods performed a sacrificial session (sattra) at the sacrificial ground called Kurukṣetra. When the question arose of deciding who among them was the greatest, it was resolved that whoever first reached the end of the sacrifice through austerity, faith and sacrificial performance should be reckoned the greatest; Viṣṇu won that contest and was reckoned the greatest. The pride that naturally comes of such a victory also seized Viṣṇu. Full of self-conceit, Viṣṇu took up his bow, strung it, held three arrows in his hand and rested his head on the tip of his bow. None of the gods could face him, and all sat down around him. Then, to drive out his pride, the gods approached the worm-like creatures called vamrī (ants) and asked them to cut the bowstring; they cut the string of Viṣṇu's bow. (There is also a variant reading that Indra himself, in the form of a vamrī, cut it: तस्येंद्रो वम्रिरूपेण ! धनुर्ज्यामभिनत्स्वयं (*tasyeṃdro vamrirūpeṇa ! dhanurjyāmabhinatsvayaṃ*).) Then the tip of the bow sprang up and Viṣṇu's head was cut off.
 
@@ -12879,7 +12878,7 @@ Of the words गोः ओहेन (*goḥ ohena*), two meanings are given for 
 
 The author of the Nirukta, having included the word गो (*go*) among the names of the earth (Ni. 2-5), then gives the derivation of this word as follows:
 
-गौरिति पृथिव्या नामधेयं । यद्दूरंगता भवति । यच्चास्यां भूतानि गच्छंति। गातेर्नौकाशो नामकरणः । (*gauriti pṛthivyā nāmadheyaṃ | yaddūraṃgatā bhavati | yaccāsyāṃ bhūtāni gacchaṃti| gāternaukāśo nāmakaraṇaḥ |*) (Ni. 2 7-5) **NOTE**
+गौरिति पृथिव्या नामधेयं । यद्दूरंगता भवति । यच्चास्यां भूतानि गच्छंति। गातेर्नौकाशो नामकरणः । (*gauriti pṛthivyā nāmadheyaṃ | yaddūraṃgatā bhavati | yaccāsyāṃ bhūtāni gacchaṃti| gāternaukāśo nāmakaraṇaḥ |*) (Ni. 2 7-5)
 
 Because it is spread out very far (दूरंगता भवति (*dūraṃgatā bhavati*)), or because beings move on it (भूतानि गच्छंति (*bhūtāni gacchaṃti*)), the word गौः (*gauḥ*) is a synonym of the earth. The author of the Nirukta explains the word, saying that it can be derived also by adding an affix ऽ (*'*) **NOTE** to the root गा (*gā*), and then goes on:
 
@@ -12904,7 +12903,7 @@ and the like, Yāska has explained it everywhere as "aged, old". But here the wo
 
 Jūrṇaḥ—जरया जीर्णांगः (*jarayā jīrṇāṃgaḥ*): the meaning is, one whose body has been worn out by old age. In other places Sāyaṇa has given another meaning to the word जूर्ण (*jūrṇa*). The author of the Nirukta reads the word जूर्ति (*jūrti*) among the names of anger (Ni. 3-9) and among the names of the swift (Ni. 3-9), and gives this derivation:
 
-जीर्णर्जवतेर्वा द्रवरेवा दूनोशेर्वा । (*jīrṇarjavatervā dravarevā dūnośervā |*) (3. 6-4) **NOTE**
+जीर्णर्जवतेर्वा द्रवरेवा दूनोशेर्वा । (*jīrṇarjavatervā dravarevā dūnośervā |*) (3. 6-4)
 
 ### Printed p. 523
 
@@ -12935,7 +12934,7 @@ It is stated that three constructions are possible for the second half of this m
 ### Printed p. 525
 - दस्रा — सुपां सुलुक् (पा. सू ७-१-३९) इति द्विवचनस्य आकारादेशः । आमंत्रितनिघातस्वरः भवति ।
 - जिव्रिः — जृष् वयोहानौ इति धातुः । जीर्यतेः क्रिन् रश्च वः (उ. सू. ५-७२) इति क्रिन् प्रत्ययः । धातोः रेफस्य वकारादेशः । प्रत्ययस्य नित्त्वात् आद्युदात्तस्वरः भवति ।
-- जूर्णः — ज्वर संतापे इति धातुः । क्त प्रत्ययः । ज्वरत्वर स्रिव्यवि (पा. सू. ६-४-२०) इति धातोः वकारोपधयोः ऊठादेशः । रदाभ्यां निष्ठातो नः पूर्वस्य च दः (पा. सू. ८-२-४२) इति निष्ठातकारस्य नत्वम् । रषाभ्यां नो णः समानपदे इति णत्वम् । प्रत्ययस्वरेण अंतोदात्तः भवति । **NOTE**
+- जूर्णः — ज्वर संतापे इति धातुः । क्त प्रत्ययः । ज्वरत्वर स्रिव्यवि (पा. सू. ६-४-२०) इति धातोः वकारोपधयोः ऊठादेशः । रदाभ्यां निष्ठातो नः पूर्वस्य च दः (पा. सू. ८-२-४२) इति निष्ठातकारस्य नत्वम् । रषाभ्यां नो णः समानपदे इति णत्वम् । प्रत्ययस्वरेण अंतोदात्तः भवति ।
 - यजत्रा — यज देवपूजासंगतिकरणदानेषु इति धातुः । अमिनक्षि यजि बंधि (उ. सू. ३-३८५) इति अत्रन् प्रत्ययः । सुपां सुलुक् इति संबोधनाद्विवचनस्य आकारादेशः । आमंत्रितनिघातस्वरः भवति ।
 - क्षोणी — द्वितीयार्थे सप्तमी एकवचनांतरूपम् । सुपां सुलुक् इति सूत्रेण पूर्वसवर्णदीर्घः । ईदूतौ च सप्तम्यर्थे (पा. सू. १-१-१९) इति प्रगृह्यसंज्ञा भवति ।
 
@@ -13154,7 +13153,7 @@ A ṛṣi named Jaritṛ is the author of this Ṛk and of the Ṛk that follows
 
 ### Printed p. 534
 सत्यं कस्मात् सत्तु कायते सत्पभवं भवतीति वा । (*satyaṃ kasmāt sattu kāyate satpabhavaṃ bhavatīti vā |*)
-(2. 3-13) **NOTE**
+(2. 3-13)
 It spreads among good people, or it is produced among good people; therefore it is called satya: this is the Nirukta author's explanation. According to this etymology, since even a fruit of the nature of truth must come only to good people, the idea that the fruit corresponds in goodness to the true action of the virtuous is indicated by the description in this Ṛk. It shows the difference between the devotee of God who follows the path of truth and the reviler of God who follows the path of untruth: however great the reviler's strength is at the beginning, in the end it dwindles of itself, while the devotee's capacities grow, and that growth is the fruit of his life of truth. Since the word satya is thus used here also of action, it has to be explained what universal principle this idea reflects in both these contexts.
 
 ते देवा उत्सृज्यानृतं । सत्यमन्वालेभिरे । (*te devā utsṛjyānṛtaṃ | satyamanvālebhire |*)
@@ -13880,7 +13879,7 @@ In such places it means "ever flowing", that is, having uninterrupted giving. Bu
 
 ##### Gist of the bhāṣya
 
-O Aśvins, you are praised together, well, or again and again (समनावशीतां (*samanāvaśītāṃ*)), or you both desire the sacrifice; the verb is in a shifted person (पुरुषव्यत्ययः (*puruṣavyatyayaḥ*)). What are you like? इहेह जाता (*iheha jātā*): the two words इह (*iha*) denote the middle and the highest place; you are born in those two, that is, as the moon and the sun. The Nirukta says: सूर्याचंद्रमसावित्येके । नि १२.१. (*sūryācaṃdramasāvityeke | ni 12.1.*) अरेपसा (*arepasā*) means sinless: free from the stain of sin, as in cutting off the head of the teacher Ātharvaṇa, according to the mantra text आथर्वणायाश्विना दधीचेऽश्वं शिरः प्रत्यैरयतं । ऋ. १.१७-२२ । (*ātharvaṇāyāśvinā dadhīce 'śvaṃ śiraḥ pratyairayataṃ | ṛ. 1.17-22 |*) **NOTE**
+O Aśvins, you are praised together, well, or again and again (समनावशीतां (*samanāvaśītāṃ*)), or you both desire the sacrifice; the verb is in a shifted person (पुरुषव्यत्ययः (*puruṣavyatyayaḥ*)). What are you like? इहेह जाता (*iheha jātā*): the two words इह (*iha*) denote the middle and the highest place; you are born in those two, that is, as the moon and the sun. The Nirukta says: सूर्याचंद्रमसावित्येके । नि १२.१. (*sūryācaṃdramasāvityeke | ni 12.1.*) अरेपसा (*arepasā*) means sinless: free from the stain of sin, as in cutting off the head of the teacher Ātharvaṇa, according to the mantra text आथर्वणायाश्विना दधीचेऽश्वं शिरः प्रत्यैरयतं । ऋ. १.१७-२२ । (*ātharvaṇāyāśvinā dadhīce 'śvaṃ śiraḥ pratyairayataṃ | ṛ. 1.17-22 |*)
 By what cause? तन्ना (*tannā*), by the body, by the beauty of the body as the cause, and by their own names (स्वैनामभिः (*svaināmabhiḥ*)), distinguished by greatness, such as *aśvin nāsatyāvityādibhiḥ*. They are praised because they have lovely bodies and names endowed with majesty. Alternatively, अरेपसा । तन्वा (*arepasā | tanvā*) is to be construed together: by a head that, as described, was not sinful even in the cutting of the teacher's head, that is, by proclaiming such greatness.
 Further, one of you, the son-like Soma of the middle region, the atmosphere, is victorious (जिष्णुः (*jiṣṇuḥ*)), the impeller (सूरिः (*sūriḥ*)) of the good sacrifice (सुमखस्य (*sumakhasya*)), and is borne along (ऊहे (*ūhe*)): he sustains the whole world; when he, whose self is the moon, rises, plants, trees and the like grow. The other, of the highest place, the son-like Āditya of heaven, the world of light, is सुभगः (*subhagaḥ*), possessed of the wealth of beautiful rays, and bears the world. Thus you two, great-natured, carriers of the sky, each separately, are praised together. On this the Nirukta says: इहेह जातौ संस्तूयेथे पापेनालिप्यमानया तन्ना नामभिश्च स्वैर्जिष्णु र्वामन्यः सुमहतो बलस्येरयिता मध्यमो दिवोऽन्यः सुभगः पुत्र उह्यत आदित्यः । नि. १२-३ । (*iheha jātau saṃstūyethe pāpenālipyamānayā tannā nāmabhiśca svairjiṣṇu rvāmanyaḥ sumahato balasyerayitā madhyamo divo 'nyaḥ subhagaḥ putra uhyata ādityaḥ | ni. 12-3 |*)
 
@@ -14010,7 +14009,7 @@ it is said that the fingers desired again, and,
 
 ### Printed p. 571
 Sāyaṇa has taken the sense "you become desirous of the sacrifice again and again". In both of these senses the use of this word can be seen elsewhere. For example, in
-*acchā kośaṃ madhuśca tamasṛgraṃ vāre avyaye | avāvaśaṃta dhītayaḥ ‖* (Ṛ. Saṃ. 9-66-11 **NOTE**)
+*acchā kośaṃ madhuśca tamasṛgraṃ vāre avyaye | avāvaśaṃta dhītayaḥ ‖* (Ṛ. Saṃ. 9-66-11)
 the meaning is that the fingers desired again; and in
 
 अभि त्रिपृष्टं वृषणं वयोधामांगूषाणामवावशंत वाणीः । वना वसानो वरुणो न सिंधून्वि रत्नधा दयते वार्याणि ॥ (*abhi tripṛṣṭaṃ vṛṣaṇaṃ vayodhāmāṃgūṣāṇāmavāvaśaṃta vāṇīḥ | vanā vasāno varuṇo na siṃdhūnvi ratnadhā dayate vāryāṇi ‖*) (Ṛ. Saṃ. 9-90-2)
@@ -14138,7 +14137,7 @@ Ghoṣaiḥ—the word ghoṣa is read among the names of speech (Ni. 1-11). Alt
 
 येनेदमन्नं पच्यते यदिदमद्यते तस्येष घोषो भवति । (*yenedamannaṃ pacyate yadidamadyate tasyeṣa ghoṣo bhavati |*) (Śa. Brā. 14-8-10-1)
 
-सर्वे स्वरा घोषवंतो बलवंतो वक्तव्याः । (*sarve svarā ghoṣavaṃto balavaṃto vaktavyāḥ |*) (Chā. U. 2-22-5) **NOTE**
+सर्वे स्वरा घोषवंतो बलवंतो वक्तव्याः । (*sarve svarā ghoṣavaṃto balavaṃto vaktavyāḥ |*) (Chā. U. 2-22-5)
 
 in these and other places it is used in the sense of supernatural and powerful sound. In the present Ṛk it means sound in the form of praise.
 
@@ -14345,7 +14344,7 @@ Sāyaṇa takes यामन् (*yāman*) as battle, Skandasvāmin as sacrifice
 - वेधसा — सुपां सुलुक् इति सूत्रेण द्विवचनस्य आकारादेशः । आमंत्रितनिघातस्वरो भवति ।
 - त्रेधा — विधाच्च (पा. सू. ५-३-४६) इति प्रकारार्थे त्रिशब्दात् विधाच् प्रत्ययः । यस्येति च सूत्रेण इकारलोपः । चितः (पा. सू. ६-१-१६३) इति अंतोदात्तस्वरो भवति ।
 - क्षरंती — क्षर संचलने धातुः । लटः शत्रादेशः । उगितश्च (पा. सू. ४-१-६) इति स्त्रीत्वे जीप् । लसार्वधातुकस्य अनुदात्तत्वात् धातुस्वरः शिष्यते ।
-- उपस्तुतौ — ष्टुञ् स्तुतौ धातुः । स्त्रियांक्तिन् इति क्तिन् प्रत्ययः । तादौ च निति (पा. सू. ६-२-५०) इति गतेः (उप) प्रकृतिस्वरो भवति । **NOTE**
+- उपस्तुतौ — ष्टुञ् स्तुतौ धातुः । स्त्रियांक्तिन् इति क्तिन् प्रत्ययः । तादौ च निति (पा. सू. ६-२-५०) इति गतेः (उप) प्रकृतिस्वरो भवति ।
 - नाधमानम् — नाध्य याज्ञायां धातुः । लटः शानचादेशः । शप् विकरणम् । आनेमुक् इति मुकागमः । तास्यनुदात्तेत् इति लसार्वधातुकस्य अनुदात्तत्वात् धातुस्वरः शिष्यते ।
 - यामन् — या प्रापणे धातुः । मनिन् प्रत्ययः । सुपां सुलुक् (पा. सू. ७-१-३९) इति सप्तम्याः लुक् । अयामन् इत्यत्रापि एवमेव लुक् आगतः । नञ् प्रकृतिस्वरविशेषः ।
 - शृणुतम् — श्रु श्रवणे धातुः । लोट् मध्यमपुरुषद्विवचनांतरूपम् । तिजंतनिघातस्वरो भवति ॥ ७ ॥
@@ -14653,7 +14652,7 @@ he explains दीप्यमानस्य स्वर्गस्य प्
 
 ### Printed p. 597
 - सुकृते — शोभनं करोति इति सुकृत्, तस्मै । कृञ् धातोः क्विपि आगते धातोः तुकागमः । कृदुत्तरपदप्रकृतिस्वरो भवति । चतुर्थी एकवचनांतरूपम् ।
-- शुचिव्रता — शुचि व्रतं ययोः तौ । बहुव्रीहौ प्रकृत्या (पा. सू. ६-२१) इति पूर्वपदप्रकृतिस्वरो भवति । द्वितीया द्विवचनस्य आकारादेशः ॥ १ ॥ **NOTE**
+- शुचिव्रता — शुचि व्रतं ययोः तौ । बहुव्रीहौ प्रकृत्या (पा. सू. ६-२१) इति पूर्वपदप्रकृतिस्वरो भवति । द्वितीया द्विवचनस्य आकारादेशः ॥ १ ॥
 
 #### Ṛk 2
 
@@ -15455,7 +15454,7 @@ here it is explained as the three qualities in the form of sattva, rajas and tam
 
 here there is a description of the flame of Agni. For the word त्रिधातुशृंगः (*tridhātuśṛṃgaḥ*) the explanation is given as त्रिप्रकारशृंगवदुन्नतलोहितशुक्ल कृष्णवर्णज्वालः (*triprakāraśṛṃgavadunnatalohitaśukla kṛṣṇavarṇajvālaḥ*): one who has flames raised high like horns, of three kinds, white, black and red.
 
-त्रिरा दिवः सवितर्वार्याणि दिवेदिव आ सुव त्रिर्नो अह्नः । त्रिधातु राय आ सुवा वसूनि भग त्रातर्थिषणे सातये धाः ॥ (*trirā divaḥ savitarvāryāṇi divediva ā suva trirno ahnaḥ | tridhātu rāya ā suvā vasūni bhaga trātarthiṣaṇe sātaye dhāḥ ‖*) (Ṛ. Saṃ. 3-56-6) **NOTE**
+त्रिरा दिवः सवितर्वार्याणि दिवेदिव आ सुव त्रिर्नो अह्नः । त्रिधातु राय आ सुवा वसूनि भग त्रातर्थिषणे सातये धाः ॥ (*trirā divaḥ savitarvāryāṇi divediva ā suva trirno ahnaḥ | tridhātu rāya ā suvā vasūni bhaga trātarthiṣaṇe sātaye dhāḥ ‖*) (Ṛ. Saṃ. 3-56-6)
 
 Here, as an epithet of वसूनि धनानि (*vasūni dhanāni*), it is explained as त्रिधातूनि पशुकनकरत्नभेदेन त्रिप्रकाराणि (*tridhātūni paśukanakaratnabhedena triprakārāṇi*): wealth of three kinds, cattle, gold and jewels.
 
@@ -15491,7 +15490,7 @@ Continuing: the commentary explains that the word त्रिधातु (*tri
 
 ### Printed p. 632
 
-सूत्रेण प्रत्ययनकारस्य णत्वम् । प्रत्ययस्वरेण अंतोदात्तो भवति । तृतीया बहुवचनांतरूपम् । **NOTE**
+सूत्रेण प्रत्ययनकारस्य णत्वम् । प्रत्ययस्वरेण अंतोदात्तो भवति । तृतीया बहुवचनांतरूपम् ।
 
 #### Ṛk 2
 
@@ -15645,14 +15644,14 @@ Only in this Ṛk, a mantra addressed to Agni, is this word used; here it is exp
 Here वर्तिः (*vartiḥ*) is explained as मार्गं (*mārgaṃ*) (road). This too is a mantra of prayer addressed to the Aśvin deities. In the present Ṛk the meaning is house, that is, the sacrificial house.
 त्मने च (*tmane ca*)—The word त्मन् (*tman*) is a contracted form of the word आत्मन् (*ātman*). Only in one context has Sāyaṇa explained it as life.
 त्वं त्यां न इंद्र देव चित्रामिषमापो न पीपयः परिज्मन् । यया शूर प्रत्यस्मभ्यं यंसि त्मनमूर्जं न विश्वध क्षरध्यै (*tvaṃ tyāṃ na iṃdra deva citrāmiṣamāpo na pīpayaḥ parijman | yayā śūra pratyasmabhyaṃ yaṃsi tmanamūrjaṃ na viśvadha kṣaradhyai*)
-(Ṛ. Saṃ. 1-63-8) **NOTE**
+(Ṛ. Saṃ. 1-63-8)
 Here the word त्मनं (*tmanaṃ*) is explained as आत्मानं जीवं (*ātmānaṃ jīvaṃ*) (the self, life).
 
 ##### Grammar
 
 - तिष्ठतम् — ष्ठा गतिनिवृत्तौ इति धातुः । लोट् मध्यमपुरुष द्विवचनांतरूपम् । तिजंत निघातस्वरो भवति ।
 - वर्तते — वृतु वर्तने इति धातुः । यद्योगात् निघातस्वरो न भवति । लसार्वधातुकस्य अनुदात्तत्वात् धातुस्वरः अवशिष्यते ।
-- नरा — सुपां सुलुक्—(पा. सू. ७-१-३) इति द्विवचनस्य आकारादेशः । आमंत्रित निघातस्वरो भवति । **NOTE**
+- नरा — सुपां सुलुक्—(पा. सू. ७-१-३) इति द्विवचनस्य आकारादेशः । आमंत्रित निघातस्वरो भवति ।
 - इषयध्यै — इष गत् इति धातुः । तुमर्थे तुमर्थे सेसेनसे—(पा. सू. ३-४-९) इति अध्यै प्रत्ययः । कृन्मेजंतः इति अव्ययसंज्ञा भवति । प्रत्ययस्य आद्युदात्तस्वरो भवति ।
 
 ### Printed p. 637
@@ -15743,7 +15742,7 @@ If, according to Yāska's view, the word अपः (*apaḥ*) means the atmosphe
 
 Here there is the description: "Once, as I was going along the road, a red wolf saw me; then, wishing to eat me, that wolf stretched its body upward and came chasing after me." And the Nirukta-author, explaining the word वृक (*vṛka*) in this quoted Ṛk, says:
 
-वृकश्चंद्रमा भवति । निवृतज्योतिष्कोवा विकृतण्योतिष्को वा विक्रांतजोतिष्टो वा । (*vṛkaścaṃdramā bhavati | nivṛtajyotiṣkovā vikṛtaṇyotiṣko vā vikrāṃtajotiṣṭo vā |*) (2. 5-20) **NOTE**
+वृकश्चंद्रमा भवति । निवृतज्योतिष्कोवा विकृतण्योतिष्को वा विक्रांतजोतिष्टो वा । (*vṛkaścaṃdramā bhavati | nivṛtajyotiṣkovā vikṛtaṇyotiṣko vā vikrāṃtajotiṣṭo vā |*) (2. 5-20)
 
 वृक (*vṛka*) means the moon. The moon gets this name either because it makes light shine, or because it has diminished light, or because, compared with the stars, it has greater brilliance.
 

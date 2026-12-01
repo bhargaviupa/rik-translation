@@ -1,0 +1,39 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada ಇಂ-೨-೧-೪ is stray text; English has no number there, none added
+3	keep			0	Kannada (೧-೨೪-೧೫; ೧ ೨೫-೨೧; ೬-೭೪-೪; ೧೦-೮೫-೨೪; ಅಥ. ಸಂ. ೪-೧೬-೬) has the same numbers as the English
+4	keep			0	Kannada gives no reference after this verse; ಋ. ಸಂ. ೮-೮-೨೩ belongs to the next verse, where the English has it; no number here
+5	keep			1	Kannada ೯ X ೨=೧೮ as printed, English equal; the printed arithmetic does not fit (9 x 3 = 27) but English follows print
+6	keep			0	Kannada ತ್ರೈ. ಸಂ ೪-೨-೦-೩ gives the same numbers as the English 4-2-0-3
+7	keep			0	Kannada has no reference after ರಲ್ಲಿಯೂ; English has none either
+8	keep			0	Kannada ಆತೆ ೫. is garbled; English has no number
+9	keep			0	Kannada (ಆ. ೪-೬) equals English Ā. 4-6; the bhāṣya block citing ೪-೩ is a different place
+10	keep			1	Kannada prints 1. for this verse (third of Muir); the number does not fit the sequence but English follows the print
+11	keep			0	Kannada has ೪ before ಶ್ರೀಮಿತ್ಯಾದಿ in a Sanskrit line, not clearly a number of this text; English stays
+12	keep			0	Kannada (ಬೃ. ವೇ. ೫-೧೩) equals English 5-13; abbreviation question only
+13	keep			0	Kannada (ಬೃ. ದೆ. ೫-೯೮) equals English 5-98
+14	keep			1	Kannada (ಶಾ. ಪ. ೧೮-೫ ರಿಂದ ೧೨) equals English 18-5 to 12; does not fit chapters 180-190 named in the text, English follows the print
+15	keep			0	Kannada (ಆ. ೧೨-೨) equals English Ā. 12-2
+16	keep			0	Kannada ಕೈ. ಸಂ. ೧-೫-೧ ೧ equals English 1-5-1 1
+17	keep			0	Kannada (ಅ. ೪-೬) equals English 4-6
+18	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+19	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+20	keep			0	Kannada (ಋ. ಸಂ. ೧-೧೬೪ ೫೧) and (ಸ. ೭-೨೩) equal the English
+21	keep			0	Kannada (ಸಿದುಕ್ತವ್ಯಾಖ್ಯೆ. ೭-೨೪) equals English 7-24
+22	keep			1	Kannada (ಋ. ಸಂ. ೧೦-೮೫-೧) equals English 10-85-1; does not fit the Haviṣvantīya sūkta 10-88 but English follows the print
+23	keep			0	Kannada (ಸ. ೭-೩೧) equals English 7-31
+24	keep			0	Kannada particulars read ಸೂಕ್ತ—೭ and the Anuvāda says seventh sūkta; English 7 equals it, the head ಸೂಕ್ತ-೨ is a misprint
+25	keep			0	Kannada ವರ್ಗ— ೦ is not legible; English gives no number
+26	keep			0	Kannada ಶ್ವೇ. ಉ. ೬-೧೪ stands in the Sanskrit bhāṣya block; the English has no reference at this place, stays
+27	keep			0	Kannada ೧-೬೧-೧೫ equals English Ṛ. Saṃ. 1-61-15; abbreviation question only
+28	keep			0	Kannada (ಐ. ಬ್ರಾ. ೫-೨) equals English 5-2
+29	keep			0	Kannada (ಋ. ಸಂ. ೬-೧೬-೧೪) equals English 6-16-14
+30	keep			0	Kannada (ಛಾ. ಉ. ೩-೧೨ ೩) equals English 3-12 3
+31	keep			1	Kannada Saṃhitā ends ॥ ೨೧ ॥, Pada ॥ ೨೦ ॥; English Ṛk 21 follows the Saṃhitā as printed
+32	keep			0	No number question in the Kannada here; missing label only, English stays
+33	keep			0	Kannada ೧೦ ೧೦೮-೧೦; ೧೦-೧ ೮-೧೧; ೮_೪೫-೧೪; ೧೦-೯೨-೯೩ as printed equal the English lists
+34	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+35	keep			0	Kannada (೩ ೪೭-೪), (೨-೧೪ ೬), (೧-೧೩೦-೭, ೨-೨೬-೩) equal the English as printed
+36	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+37	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+38	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+39	keep			0	Kannada (ಆ. ೨-೫) equals English Ā. 2-5; the bhāṣya block differs but is a separate place

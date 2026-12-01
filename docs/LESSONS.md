@@ -257,3 +257,6 @@ The branch numbered these 33-43; main already uses those numbers for other lesso
 - **Do not wait on a process with `pgrep -f "<text of my own command>"`**: a waiting shell matches itself and waits forever (it cost two stuck chains and a timed-out watcher). Use a pattern that cannot match its own command line (`pgrep -f "[v]olbook.py"`), or run the builds in one shell one after the other.
 - **A transcription that follows the printed word and not the glyph (a damaged numeral read from its ordinal) is a decision**: list it in `NOTES.md` (done by the agents) and in the report to the user.
 
+
+## Nov 29 2026 — number NOTE rows: ten readers, 16 corrections
+1,525 NOTE rows were about numbers. The script closed 484 (English already equal to the supplied Kannada); ten Sonnet readers (about 1.7M tokens) read the other ~1,040 and changed 16 English numbers. The rest were doubts of the translator about its own reading, which the corrected Kannada files had already settled. Lesson: before dispatching readers for a list of flagged doubts, measure the yield on a small sample by script (does the English equal the supplied text?) and settle the class by rule; the flag is not evidence of an error. A comparison of all references of a page, Kannada against English, by script finds real differences without the flags.

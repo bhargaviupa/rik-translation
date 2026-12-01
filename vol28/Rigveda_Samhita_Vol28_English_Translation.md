@@ -1500,7 +1500,7 @@ In passages that show valour or cruelty, the comparison with the श्वघ्
 
 ### Printed p. 32
 This verse describes Ushas. Just as the श्वघ्नि (*śvaghni*) is cruel, so Ushas too, pitiless, brings all creatures under the sway of old age and harms them; this is the sense of the sentence. Sāyaṇa explains: शुना मृगान् हतवान् (*śunā mṛgān hatavān*), he who has killed game with a dog is श्वहा (*śvahā*), and his wife is श्वघ्नी (*śvaghnī*), the wife of a hunter who kills game by means of dogs. Likewise in शृघ्नद यो जिगिनास् (*śṛghnada yo jiginās*) (Ṛ. Saṃ. 2-12-4), where the subject is Indra defeating and harming his enemies, Indra is compared to a cruel hunter. There too this same meaning is given. In other contexts, however, the same word is given another meaning. For example:
-एवारे वृषभा सुशेऽसिन्वन्भूरादयः । श्श्विनेद विवता चरस् ॥ (*evāre vṛṣabhā suśe 'sinvanbhūrādayaḥ | śśvineda vivatā caras ‖*) (Ṛ. Saṃ. 4-43-44 **NOTE** 45-46 **NOTE**) **NOTE**
+एवारे वृषभा सुशेऽसिन्वन्भूरादयः । श्श्विनेद विवता चरस् ॥ (*evāre vṛṣabhā suśe 'sinvanbhūrādayaḥ | śśvineda vivatā caras ‖*) (Ṛ. Saṃ. 4-43-44 45-46)
 Here too Indra is praised. In this context Sāyaṇa, quoting श्वघ्नी कितवो भवति स्वं हंति (*śvaghnī kitavo bhavati svaṃ haṃti*) (Ni. 5.22), gives the word the meaning of one who cheats: one who seizes the property of others. Many English scholars too have expressed the opinion that the meaning of this word has been wrongly taken. Since a gambler is commonly one who loses his own property and takes the property of others, the word श्वघ्नी (*śvaghnī*) may be said to mean a gambler. But the original sense of the words श्वन् (*śvan*) (dog) and हन् (*han*) (kill) does not here give the general sense; this derivation is possible only if the meaning "hunter" is taken. Yet the meaning "hunter" is not possible in the places where this word occurs ... **NOTE**. The question naturally arises whether a gambler can have the epithet श्वघ्न (*śvaghna*). It is possible that Sāyaṇa gives this meaning on the strength of a Gṛhya-sūtra. There is a section called "श्वग्रहप्रायश्चित्त (*śvagrahaprāyaścitta*)" for destroying diseases such as epilepsy. As the name itself shows, young children suffer epilepsy and similar diseases through the affliction of an evil seizer (श्व ग्रह (*śva graha*)). In the Hiraṇyakeśi and Pāraskara Gṛhya-sūtras the expiation of this fault is prescribed as follows.
 The father of the afflicted child performs the rite according to rule, takes the child to the gambling-place of the gamblers and performs certain prescribed acts there. Then he lays the child upon the dice-board and recites mantras meaning "O dog, go far away". In this rite the gambler is an assistant. Since the gambler helps in it, he is as it were the destroyer of the dog-seizer; hence he too became कृष्ण (*kṛṣṇa*) **NOTE**. On this basis it may be said that Sāyaṇa (also showing the authority of Yāska's sentence) explains the word त्वघ्निप् (*tvaghnip*) **NOTE** as gambler. (15-2-37)
 
@@ -1831,7 +1831,7 @@ May Brihaspati defend us from a malignant (foe) coming from behind, from above, 
 
 ##### Gist of the bhāṣya
 
-This is the second sūkta, of eleven Ṛks, with आ यातु (*ā yātu*) as its first words. The seer is Kṛṣṇa of the Āṅgirasa line; the deity is Indra. The first three verses are Triṣṭubh, then six are Jagatī, then the two that follow are Triṣṭubh. So the Anukramaṇī: आ यातु त्रित्रिष्टुबादीति (*ā yātu tritriṣṭubādīti*). In the Abhiplava Ukthya rites it is to be used by the Brāhmaṇācchaṃsin for the increase of the stoma, to supply (the missing verses); the Āśvalāyana sūtra beginning with the words of Ṛk 1 and ending with the Brāhmaṇācchaṃsin is cited (Ā. Sū. 3-9). **NOTE**
+This is the second sūkta, of eleven Ṛks, with आ यातु (*ā yātu*) as its first words. The seer is Kṛṣṇa of the Āṅgirasa line; the deity is Indra. The first three verses are Triṣṭubh, then six are Jagatī, then the two that follow are Triṣṭubh. So the Anukramaṇī: आ यातु त्रित्रिष्टुबादीति (*ā yātu tritriṣṭubādīti*). In the Abhiplava Ukthya rites it is to be used by the Brāhmaṇācchaṃsin for the increase of the stoma, to supply (the missing verses); the Āśvalāyana sūtra beginning with the words of Ṛk 1 and ending with the Brāhmaṇācchaṃsin is cited (Ā. Sū. 3-9).
 
 ##### Anuvāda
 
@@ -1839,7 +1839,7 @@ This sūkta beginning "आ यातु (*ā yātu*)" is the second sūkta in th
 
 ##### Particulars
 
-Maṇḍala 10; Anuvāka 4; Sūkta 44; Aṣṭaka 7; Adhyāya 8; Varga 26, 27. Number of Ṛks in the sūkta: 11. Seer: Kṛṣṇa. Deity: Indra. Metre: 1–4, 10, 11 (name garbled in the print); 4–9 Jagatī. **NOTE**
+Maṇḍala 10; Anuvāka 4; Sūkta 44; Aṣṭaka 7; Adhyāya 8; Varga 26, 27. Number of Ṛks in the sūkta: 11. Seer: Kṛṣṇa. Deity: Indra. Metre: 1–4, 10, 11 (name garbled in the print); 4–9 Jagatī.
 
 ### Printed p. 41
 #### Ṛk 1
@@ -2441,7 +2441,7 @@ May Brihaspati defend us from a malignant (foe) coming from behind, from above, 
 
 ##### Gist of the bhāṣya
 
-The sūkta beginning दिवस्परि (*divaspari*) has twelve Ṛks and is the third sūkta. Its seer is Vatsapri, son of Bhalandana (the printed Sanskrit reads वत्सप्रेरार्षं (*vatsaprerārṣaṃ*)) **NOTE**; its deity is Agni; its metre is Triṣṭubh. The Anukramaṇī is quoted accordingly. In the Prātaranuvāka and the Āśvina-śastra, the two sūktas beginning with this one, the first and the following, are used, leaving out the last Ṛk of this sūkta. The sūtra is cited: दिवस्परीति सूक्तयोः पूर्वस्कोत्तमामुद्धरेत् (*divasparīti sūktayoḥ pūrvaskottamāmuddharet*) (Ā. 4-13). The fourth Ṛk, beginning अक्रंददग्निः (*akraṃdadagniḥ*), is the yājyā in the oblation to Agni Kṣāmavat. The sūtra is cited: अग्ने त्वमस्मद्युयोध्यमीवा (*agne tvamasmadyuyodhyamīvā*) and the rest (Ā. 3-13). **NOTE**
+The sūkta beginning दिवस्परि (*divaspari*) has twelve Ṛks and is the third sūkta. Its seer is Vatsapri, son of Bhalandana (the printed Sanskrit reads वत्सप्रेरार्षं (*vatsaprerārṣaṃ*)) **NOTE**; its deity is Agni; its metre is Triṣṭubh. The Anukramaṇī is quoted accordingly. In the Prātaranuvāka and the Āśvina-śastra, the two sūktas beginning with this one, the first and the following, are used, leaving out the last Ṛk of this sūkta. The sūtra is cited: दिवस्परीति सूक्तयोः पूर्वस्कोत्तमामुद्धरेत् (*divasparīti sūktayoḥ pūrvaskottamāmuddharet*) (Ā. 4-13). The fourth Ṛk, beginning अक्रंददग्निः (*akraṃdadagniḥ*), is the yājyā in the oblation to Agni Kṣāmavat. The sūtra is cited: अग्ने त्वमस्मद्युयोध्यमीवा (*agne tvamasmadyuyodhyamīvā*) and the rest (Ā. 3-13).
 
 ##### Anuvāda
 
@@ -2480,7 +2480,7 @@ Sūkta 45. Maṇḍala 10. Anuvāka 4. Sūkta 85. Aṣṭaka 7. Adhyāya 8. Varg
 ##### Gist of the bhāṣya
 
 Agni was born first, above (परि (*pari*)) the heavenly world, in the form of the Sun. Jātavedas, meaning either "one whose wisdom is born" or "one whose wealth is born", was born second, above us, in the form of the earthly fire. Nṛmaṇāḥ, "one whose mind is attached to men by way of favour towards them", was born third in the waters, that is, in the atmosphere, in the form of lightning. The Svādhīḥ, the one of good wisdom, praises this Agni, kindling him without cease.
-Or else the meaning of this mantra should be seen according to the manner stated by the Vājasaneyins. Sāyaṇa quotes the Brāhmaṇa (Śata. 6-7-4.3): breath is heaven, and from breath he was first born; "second" means that when the man-shaped one begot him, and "third in the waters" means that when the waters begot him the third time; Prajāpati is Nṛmaṇāḥ; "whoever kindles him begets him"; and so on to Svādhīḥ. **NOTE**
+Or else the meaning of this mantra should be seen according to the manner stated by the Vājasaneyins. Sāyaṇa quotes the Brāhmaṇa (Śata. 6-7-4.3): breath is heaven, and from breath he was first born; "second" means that when the man-shaped one begot him, and "third in the waters" means that when the waters begot him the third time; Prajāpati is Nṛmaṇāḥ; "whoever kindles him begets him"; and so on to Svādhīḥ.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -2558,7 +2558,7 @@ Where it is said that the god Varuṇa placed Agni in the water just as he place
 **The glory of terrestrial Agni**
 **The many kinds of birth of Agni on the earth**
 This matter has been touched upon briefly in some places earlier; yet, since it is the main subject here, only some points not stated before are indicated. Agni, produced for the sacrifice by the act of churning in the aranis (fire-sticks), and so on: thus the praise of terrestrial Agni occurs. In many contexts this description is in excellent poetic form. For example:
-उत स्म यं शिशुं यथा नवं जनिष्टारणे । धर्तारं मानुषीणां विशामग्निं स्वध्वरं ॥ (*uta sma yaṃ śiśuṃ yathā navaṃ janiṣṭāraṇe | dhartāraṃ mānuṣīṇāṃ viśāmagniṃ svadhvaraṃ ‖*) (Ka. Ka. Ka. Ka.) **NOTE**
+उत स्म यं शिशुं यथा नवं जनिष्टारणे । धर्तारं मानुषीणां विशामग्निं स्वध्वरं ॥ (*uta sma yaṃ śiśuṃ yathā navaṃ janiṣṭāraṇe | dhartāraṃ mānuṣīṇāṃ viśāmagniṃ svadhvaraṃ ‖*) (Ka. Ka. Ka. Ka.)
 The aranis have produced Agni, the sustainer of all men and the one with an excellent sacrifice, as one gives birth to a new child; thus the relation of mother and son between the aranis and Agni is shown. **NOTE**
 Just as the water that dwells in the atmosphere is the source of the birth of Agni, so too the water of the earth is a source of his birth. The plants and the trees bear him like a womb.
 अपां गर्भं दर्शतमोषधीनां वना जजान सुभगा विरूपं । देवासश्चिन्मनसा सं हि जग्मुः पनिष्कं जातं तवसं दुवस्मन् ॥ (*apāṃ garbhaṃ darśatamoṣadhīnāṃ vanā jajāna subhagā virūpaṃ | devāsaścinmanasā saṃ hi jagmuḥ paniṣkaṃ jātaṃ tavasaṃ duvasman ‖*) (Ṛ. Saṃ. 3-1-15)
@@ -2582,7 +2582,7 @@ Ya. Saṃ. 1-69-1 **NOTE**
 
 Describing this manifold origin of Agni, the present Ṛk praises him in the words दिवस्परि प्रथमं जज्ञे (*divaspari prathamaṃ jajñe*) and so on. Explaining the purport of this very mantra, the Śatapatha Brāhmaṇa says as follows:
 
-दिवस्परि प्रथमं जज्ञे अग्निरिति । प्राणो वै द्यौः प्राणाद्वा एष प्रथममजायतास्मद्वितीयं परि जातवेदा यदेनमदो द्वितीयं पुरुषविधोऽजनयत्तृतीयमप्सिति यदेनमदस्तृतीयमद्भोऽजनयन्नृमणा अजस्रमिति प्रजापतिर्वै नृमणा अग्निरजस्रमिंधान एनं जरते स्वाधीरिति यो वा एनमिंधे स एनं जनयते स्वाधीः ॥ (*divaspari prathamaṃ jajñe agniriti | prāṇo vai dyauḥ prāṇādvā eṣa prathamamajāyatāsmadvitīyaṃ pari jātavedā yadenamado dvitīyaṃ puruṣavidho 'janayattṛtīyamapsiti yadenamadastṛtīyamadbho 'janayannṛmaṇā ajasramiti prajāpatirvai nṛmaṇā agnirajasramiṃdhāna enaṃ jarate svādhīriti yo vā enamiṃdhe sa enaṃ janayate svādhīḥ ‖*) (Śa. Brā. 6-7-405) **NOTE**
+दिवस्परि प्रथमं जज्ञे अग्निरिति । प्राणो वै द्यौः प्राणाद्वा एष प्रथममजायतास्मद्वितीयं परि जातवेदा यदेनमदो द्वितीयं पुरुषविधोऽजनयत्तृतीयमप्सिति यदेनमदस्तृतीयमद्भोऽजनयन्नृमणा अजस्रमिति प्रजापतिर्वै नृमणा अग्निरजस्रमिंधान एनं जरते स्वाधीरिति यो वा एनमिंधे स एनं जनयते स्वाधीः ॥ (*divaspari prathamaṃ jajñe agniriti | prāṇo vai dyauḥ prāṇādvā eṣa prathamamajāyatāsmadvitīyaṃ pari jātavedā yadenamado dvitīyaṃ puruṣavidho 'janayattṛtīyamapsiti yadenamadastṛtīyamadbho 'janayannṛmaṇā ajasramiti prajāpatirvai nṛmaṇā agnirajasramiṃdhāna enaṃ jarate svādhīriti yo vā enamiṃdhe sa enaṃ janayate svādhīḥ ‖*) (Śa. Brā. 6-7-405)
 
 Agni was first born in the heavenly world. Breath (prāṇa) is what is called the heavenly world; that is, Agni's first manifestation is from breath. Agni, in the form of Jātavedas, was born a second time from us; the third time he was born from the waters. This same Agni is beneficial to men. This deathless Agni is Prajāpati, the primal cause of the whole world. Making this immortal Agni blaze, the sacrificer worships him in the form of meditation.
 
@@ -2718,7 +2718,7 @@ In the manner stated before, the striding of Viṣṇu is also explained. Of the
 The same matter that the Bṛhaddevatā passages quoted above have praised and explained, namely that Agni, who is of the nature of Prajāpati, shines forth in these forms (Agni, Vāyu and Āditya), is set out still more fully in the Śatapatha-brāhmaṇa.
 
 सोऽकामयत प्रजापतिः । भूय एव स्यात्पजायेतेति सोऽग्निना पृथिवीं मिथुनग्ं समभवत्तत आंडग्ं समवर्तत तदभ्यमृशत्पुष्यत्विति पुष्यतु भूयोऽस्त्वितेव तदब्रवीत् ॥ (*so 'kāmayata prajāpatiḥ | bhūya eva syātpajāyeteti so 'gninā pṛthivīṃ mithunagṃ samabhavattata āṃḍagṃ samavartata tadabhyamṛśatpuṣyatviti puṣyatu bhūyo 'stviteva tadabravīt ‖*)
-(Ga. Bā. 12-1)**NOTE** (Śa. Brā. 6-1-201)
+(Ga. Bā. 12-1) (Śa. Brā. 6-1-201)
 
 Prajāpati wished that this subtle principle, the root of the world, should grow. Only then did he unite with the earth in the form of Agni and come into contact with her; and an egg came into being. He wished again that it should grow.
 
@@ -2731,7 +2731,7 @@ Then that embryo, which lay within, came forth in the form of Vāyu. The tears t
 Again he wished that this too should grow and increase as offspring. Then, in the form of Vāyu, he came into contact with the atmosphere, and again an egg appeared. Blessing it with "Be glorious", he touched it. From that, Āditya came into being.
 
 सोऽकामयत। भूय एव स्यात्प्रजायेतेति स आदित्येन दिवं मिथुनग्ं समभवत्तत आंडग्ं समुवर्तत . . , . ॥ (*so 'kāmayata| bhūya eva syātprajāyeteti sa ādityena divaṃ mithunagṃ samabhavattata āṃḍagṃ samuvartata . . , . ‖*)
-(…-1-2-4) **NOTE**
+(…-1-2-4)
 
 He wished to grow still further. Then, in the form of Āditya, he came into contact with the heaven-world, and from that too an egg arose.
 
@@ -2803,7 +2803,7 @@ The Gārhapatya and the other fires are principles that reflect these worlds, Bh
 Prajāpati created creatures. Then, when his virility had somewhat diminished, he performed austerity. Then that virility became the forms of Agni. Then gods and asuras all began to seize it in rivalry. Then Prajāpati said: "This Agni called Virāṭ and the original forms of Agni belong to me; the forms of Agni changed from this original form belong to you." Therefore the original forms of Agni became a part of Prajāpati. These are of three kinds. What their nature is, or the reason why they take three forms, is told in the form of a legend as follows.
 
 देवासुरास्संयुक्ता आसन् । ते देवा विजयमुपयंतः । अग्नौ वामं वसु संस्यदधत । इदमु नो भविष्यति । यदि नो जेष्यंतीति । तदग्निर्नोथ्यहमशक्कोत् । तत्रेधा विन्यदधात् । पशुषु तृतीयं । अपुनी तृतीयं । आदित्ये तृतीयं । (*devāsurāssaṃyuktā āsan | te devā vijayamupayaṃtaḥ | agnau vāmaṃ vasu saṃsyadadhata | idamu no bhaviṣyati | yadi no jeṣyaṃtīti | tadagnirnothyahamaśakkot | tatredhā vinyadadhāt | paśuṣu tṛtīyaṃ | apunī tṛtīyaṃ | āditye tṛtīyaṃ |*)
-(Kai. Brā. 1-1-6.1)**NOTE**
+(Kai. Brā. 1-1-6.1)
 
 Gods and asuras began to fight. Then the gods won. They deposited in Agni the wealth won from the asuras. Then Agni could not carry all of it. Then he divided it in three and placed it in three places: one part in cattle and the like, another part in the waters, and the remaining third part in Āditya.
 
@@ -2928,7 +2928,7 @@ The revered gods established this Agni in the heavenly world in the form of the 
 
 "O Agni, you who are born in the sea, the great ocean, and who stand in the midst of the waters in the form of the submarine fire: Varuṇa, whose mind is attached to men as their benefactor, kindled you." Also, the Āditya, the beholder of men, who sees them directly, kindled you in the sun's orb in the heavenly world, which stands in the place of the udder (ऊधन् (*ūdhan*), said to be *ūdhasthānīya*) of the heavenly world. Also, the great gods of the middle region, the Maruts and others, the praisers, magnified you with praises as you stood in the third region, the atmosphere, in the form of lightning; that region fills the three, and is the place (the lap) of the waters, that is, the rain-waters.
 
-Alternatively, the meaning is to be seen in the manner stated by the Vājasaneyins. It is this: समुद्रे त्वा नृमणा अप्स्यंतरिति (*samudre tvā nṛmaṇā apsyaṃtariti*): Prajāpati is nṛmaṇāḥ; "you in the waters", that is, Prajāpati. नृचक्षा ईधे दिवो अग्न ऊढन् (*nṛcakṣā īdhe divo agna ūḍhan*): Prajāpati is nṛcakṣāḥ; the waters are the udder of heaven. तृतीये त्वा रजसि तस्थिवांसं (*tṛtīye tvā rajasi tasthivāṃsaṃ*): heaven is the third region. *apāmupasthe mahiṣā avardhan*: the vital breaths are the mahiṣāḥ; "in heaven the breaths magnified you." The reference is given as Śata 7-7-4.5. **NOTE**
+Alternatively, the meaning is to be seen in the manner stated by the Vājasaneyins. It is this: समुद्रे त्वा नृमणा अप्स्यंतरिति (*samudre tvā nṛmaṇā apsyaṃtariti*): Prajāpati is nṛmaṇāḥ; "you in the waters", that is, Prajāpati. नृचक्षा ईधे दिवो अग्न ऊढन् (*nṛcakṣā īdhe divo agna ūḍhan*): Prajāpati is nṛcakṣāḥ; the waters are the udder of heaven. तृतीये त्वा रजसि तस्थिवांसं (*tṛtīye tvā rajasi tasthivāṃsaṃ*): heaven is the third region. *apāmupasthe mahiṣā avardhan*: the vital breaths are the mahiṣāḥ; "in heaven the breaths magnified you." The reference is given as Śata 7-7-4.5.
 
 ### Printed p. 78
 
@@ -3530,7 +3530,7 @@ After following and crossing the Viṣṇu-strides, the sacrificer, standing nea
 ### Printed p. 97
 The Viṣṇukramas are themselves day-and-night forms, and the Vatsapra too has the form of day and night. The Viṣṇukrama is a matter of travelling, whereas the Vatsapra gives rest. Therefore the sacrificer who has followed the Viṣṇukrama travels during one day-and-night and rests during another day-and-night. Even in worldly affairs, if people travel for a whole day (night included), that body of people rests on another day (night included).
 
-स वा अर्धमेव संवत्सरस्य विष्णुक्रमान् क्रमते । अर्धं वात्सप्रेणोपतिष्ठते मध्यॆ ह संवत्सरस्य स्वर्गो लोकः स यत्कनीयोऽर्धात्ममेत न हैतग्ं स्वर्गं लोकमभिप्राप्नुयादथ यद्भूयोऽर्धात्पराज हैतग्ं स्वर्गं लोकमति प्रणश्येदथ यदर्थं क्रमतेऽर्धमुपतिष्ठते तत्संप्रति स्वर्गं लोकमाप्ता विमुंचते ॥ (*sa vā ardhameva saṃvatsarasya viṣṇukramān kramate | ardhaṃ vātsapreṇopatiṣṭhate madhyè ha saṃvatsarasya svargo lokaḥ sa yatkanīyo 'rdhātmameta na haitagṃ svargaṃ lokamabhiprāpnuyādatha yadbhūyo 'rdhātparāja haitagṃ svargaṃ lokamati praṇaśyedatha yadarthaṃ kramate 'rdhamupatiṣṭhate tatsaṃprati svargaṃ lokamāptā vimuṃcate ‖*) (Śa. Brā. 6-7-4-11 **NOTE**) **NOTE**
+स वा अर्धमेव संवत्सरस्य विष्णुक्रमान् क्रमते । अर्धं वात्सप्रेणोपतिष्ठते मध्यॆ ह संवत्सरस्य स्वर्गो लोकः स यत्कनीयोऽर्धात्ममेत न हैतग्ं स्वर्गं लोकमभिप्राप्नुयादथ यद्भूयोऽर्धात्पराज हैतग्ं स्वर्गं लोकमति प्रणश्येदथ यदर्थं क्रमतेऽर्धमुपतिष्ठते तत्संप्रति स्वर्गं लोकमाप्ता विमुंचते ॥ (*sa vā ardhameva saṃvatsarasya viṣṇukramān kramate | ardhaṃ vātsapreṇopatiṣṭhate madhyè ha saṃvatsarasya svargo lokaḥ sa yatkanīyo 'rdhātmameta na haitagṃ svargaṃ lokamabhiprāpnuyādatha yadbhūyo 'rdhātparāja haitagṃ svargaṃ lokamati praṇaśyedatha yadarthaṃ kramate 'rdhamupatiṣṭhate tatsaṃprati svargaṃ lokamāptā vimuṃcate ‖*) (Śa. Brā. 6-7-4-11)
 
 Following the Viṣṇukrama he travels only for half a year, and in the remaining half year he worships Agni with the Vatsapra rite. The heavenly world lies in the middle of the year. Therefore, if he travels for less than half a year he does not reach heaven at all. If he travels for more than half a year, heaven is passed over and slips from his hand. Therefore, if he travels for just half a year and worships Agni with the Vatsapra rite for the other half year, he reaches heaven as well and obtains release from bondage.
 
@@ -3708,7 +3708,6 @@ Sāyaṇa takes *imamagniṃ* (this Agni) as hidden in the midst of the waters, 
 ##### Gist of the bhāṣya
 
 अनुग्मन् (*anugman*) is अनुजग्मुः (*anujagmuḥ*). Among those waters, गुहा (*guhā*) in a cave, चतंतं (*cataṃtaṃ*): चति (*cati*) is a root meaning motion; the sense is "dissolved, hidden in the waters". The उशिजः (*uśijaḥ*), desiring (him), नमोभिः (*namobhiḥ*) with homages, with hymns of praise, wishing him for themselves, the wise Bhṛgus अविंदन् (*aviṃdan*), found him. That Agni, unable to carry the oblation, fled and entered the waters, and that the gods searched for him, is plainly handed down in the passage जाग्रेस्रयो ज्यायांस (*jāgresrayo jyāyāṃsa*) (Tai. Saṃ. 2-6-6). That among those searching the Bhṛgus obtained Agni is stated in इमं विधंतो अपां सधस्थे द्वितादधुर्भृगव (*imaṃ vidhaṃto apāṃ sadhasthe dvitādadhurbhṛgava*) (Ṛ. 2-4-2).
-**NOTE**
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -3782,17 +3781,15 @@ Bhṛgu, son of Varuṇa, thought himself more learned than his father Varuṇa.
 Then he called his son Bhṛgu and ordered: "Child, go about in all directions. First go to the eastern direction and, whatever you see there, learn it and tell me. After that go to the south, then to the west and the north, and finally to the north-east, see with your own eyes the doings in each place and report them to me." Then Bhṛgu travelled in all directions and saw that the creatures in all directions were full of hatred and envy, injuring one another, slaying one another. Astonished at it, he came back and told his father all this. Then the father said that all these were marks of saṃsāra, and that if one gains knowledge through rites such as the agnihotra one can escape this terrible saṃsāra. Thus Bhṛgu received Varuṇa's instruction. The teaching of truth set out in the Taittirīya Upaniṣad differs in many respects from the teaching here. In still other places Bhṛgu is praised as a seer who knew the truth of the sacrifice.
 
 आपो ना अस्पर्धंत वयं पूर्वं यज्ञं वक्ष्यामो वयमिति याश्चेमाः पूरैद्युर्वसतीवरो गृह्यंते याश्च प्रातरेकधनास्ता भृगुरपश्यदापो वै स्पर्धंत इति ता एतयर्चासमज्ञपयत्समन्यायंती . . . . (*āpo nā aspardhaṃta vayaṃ pūrvaṃ yajñaṃ vakṣyāmo vayamiti yāścemāḥ pūraidyurvasatīvaro gṛhyaṃte yāśca prātarekadhanāstā bhṛgurapaśyadāpo vai spardhaṃta iti tā etayarcāsamajñapayatsamanyāyaṃtī . . . .*) (Ai. Brā. 2-20)
-**NOTE**
 Once a rivalry arose, in the task of bearing the sacrifice, between the waters named Vasatīvarī, collected the previous day, and the waters named Ekadhanā, collected that morning. When discord arose among them, the smooth conduct of the sacrificial work was hindered. Then Bhṛgu, perceiving the discord of these waters, recited the mantra आपो न देवीरुप यंति (*āpo na devīrupa yaṃti*) (Ṛ. Saṃ. 1-82-2) and brought harmony among them. So it is stated.
 
 In sum, Bhṛgu's greatness, as one arisen from a divine portion and as a divine knower, is praised in many Śruti passages. In the Ṛk Saṃhitā he is famed as the author of the sūktas 99-5 and 10-19.
-**NOTE**
 
 Moreover, in the excellent conduct of the sacrifice Bhṛgu is praised as the model man for all human beings. For example—
 
 ### Printed p. 109
 
-In short, in many Śruti passages the greatness of Bhṛgu is praised: he is described as of divine origin and as possessing divine knowledge. In the Ṛksaṃhitā he is famed as the author of the sūktas 9-99 **NOTE** and 10-19.
+In short, in many Śruti passages the greatness of Bhṛgu is praised: he is described as of divine origin and as possessing divine knowledge. In the Ṛksaṃhitā he is famed as the author of the sūktas 99-5 and 10-19.
 
 Moreover, in the proper conduct of sacrifice Bhṛgu is praised as the ideal man for all mankind. For example:
 
@@ -3805,7 +3802,7 @@ The ṛṣis born in the lineage of this Bhṛgu, who was foremost in ritual and
 1. इटभार्गवः (*iṭabhārgavaḥ*) — Ṛ. Saṃ. 10-171
 2. कविर्भार्गवः (*kavirbhārgavaḥ*) — Ṛ. Saṃ. 9-43-49; 9-75-79
 3. कृत्स्नुर्भार्गवः (*kṛtsnurbhārgavaḥ*) — Ṛ. Saṃ. 8-79
-4. गृत्समदो भार्गवः (*gṛtsamado bhārgavaḥ*) (शौनकः (*śaunakaḥ*)) — Ṛ. Saṃ. 2.1-3; 2-843; 9-86-46-47-48 **NOTE**
+4. गृत्समदो भार्गवः (*gṛtsamado bhārgavaḥ*) (शौनकः (*śaunakaḥ*)) — Ṛ. Saṃ. 2.1-3; 2-843; 9-86-46-47-48
 5. च्यवनोभार्गवः (*cyavanobhārgavaḥ*) — Ṛ. Saṃ. 10-19
 6. जमदग्निर्भार्गवः (*jamadagnirbhārgavaḥ*) — Ṛ. Saṃ. 3-62-16, 17, 18; 8-101; 9-92; 9-95; 9-67-16, 17-18; 10-110; 10.137-6; 10-167
 7. नेमो भार्गवः (*nemo bhārgavaḥ*) — Ṛ. Saṃ. 8-100-1, 2, 3; 6-12
@@ -3850,7 +3847,7 @@ In these and many other passages it is praised that the ṛṣis born in the Bh�
 
 Sāyaṇa explains that, since the word means either those who offer oblations or those who destroy sins, and since these ṛṣis had these two kinds of power, this name is theirs. The Nirukta-writers also (say):
 
-अर्चिषि भृगुः संबभूव भृगुर्भृज्यमानो न देहे । (*arciṣi bhṛguḥ saṃbabhūva bhṛgurbhṛjyamāno na dehe |*) (Sukta-3-17) **NOTE**
+अर्चिषि भृगुः संबभूव भृगुर्भृज्यमानो न देहे । (*arciṣi bhṛguḥ saṃbabhūva bhṛgurbhṛjyamāno na dehe |*) (Sukta-3-17)
 
 Born of the flame, Bhṛgu arose from Agni's flame; that is, though boiling within Agni's flame he was not burnt. They state the intent of showing this to all people, namely that this is why he has this name. This wonderful power helps the great sacrificial rite, and likewise helps in the destruction of sin. This greatness is praised in passages such as तेजो यद्भृगुरंगिरसां (*tejo yadbhṛguraṃgirasāṃ*) (Śa. Brā. 1-2-1-13).
 
@@ -3920,7 +3917,7 @@ Here the account of Mātariśvan's bringing Agni to the Bhṛgus is evident. But
 
 ### Printed p. 115
 
-(Ṛ. Saṃ. Bhā. 3-5-9) **NOTE** This explanation supports the etymology that the author of the Nirukta gave for this word (Ni. 7-26).
+(Ṛ. Saṃ. Bhā. 3-5-9) This explanation supports the etymology that the author of the Nirukta gave for this word (Ni. 7-26).
 
 2) In the same way Bṛhaspati also is well known as the one who first discovered Agni and brought him to the earth.
 
@@ -5678,7 +5675,7 @@ Then the deities Agni and Soma, although they had thus obtained the boon they de
 
 प्राणापानौ वा एनं तदजहितां प्राणो वै दक्षोऽपानः क्रतुस्तस्माज्जंजभ्यमानो ब्रूयान्मयि दक्षक्ररू इति प्राणापानावेवात्मन्धत्ते सर्वमायुरेति॥ (*prāṇāpānau vā enaṃ tadajahitāṃ prāṇo vai dakṣo 'pānaḥ kratustasmājjaṃjabhyamāno brūyānmayi dakṣakrarū iti prāṇāpānāvevātmandhatte sarvamāyureti‖*)
 
-Thereafter the winds called prāṇa and apāna abandoned that Vṛtra; that is, they left his body. The word prāṇa has the meaning *dakṣa*, and the word apāna the meaning "kratu". Dakṣa is skill in work and activities, intelligence; kratu is bodily power for work, capacity. Both of these left that Vṛtra, who had his mouth open. Therefore, while performing a sacrificial rite, if one makes a bodily movement or yawns and opens the mouth, the mantra मयि द्रक्षकतू (*mayi drakṣakatū*)**NOTE**should be uttered. If one does so, prāṇa and apāna do not leave the sacrificer but stay firm, and long life also results.
+Thereafter the winds called prāṇa and apāna abandoned that Vṛtra; that is, they left his body. The word prāṇa has the meaning *dakṣa*, and the word apāna the meaning "kratu". Dakṣa is skill in work and activities, intelligence; kratu is bodily power for work, capacity. Both of these left that Vṛtra, who had his mouth open. Therefore, while performing a sacrificial rite, if one makes a bodily movement or yawns and opens the mouth, the mantra मयि द्रक्षकतू (*mayi drakṣakatū*)should be uttered. If one does so, prāṇa and apāna do not leave the sacrificer but stay firm, and long life also results.
 
 ### Printed p. 164
 
@@ -5964,7 +5961,7 @@ Here the prayer is addressed to the Maruts, so that the force of that anger may 
 
 After giving a brief account of this Namuci, we shall explain how Indra killed him.
 
-The name Namuci occurs nine times in the Ṛgveda, and also in the Vājasaneyi-saṃhitā, the Taittirīya-brāhmaṇa (Tai. Brā. 1-7-1-6, 7), the Śatapatha-brāhmaṇa (Śa. Brā. 12-7-1-10) and other places. He is spoken of as being of asura nature, and in the Ṛgveda as a dāsa (Ṛ. Saṃ. 5-30-7, 8). In one place (Ṛ. Saṃ. 1-57-7) he is described as māyin. The Ṛgveda says that when Indra defeated Namuci he had the friendship or support of Namī and Sāyka (Ṛ. Saṃ. 1-53-7; 6-20-6). **NOTE** Like other asuras Namuci was slain by Indra (Ṛ. Saṃ. 2-14-5; 7-19-5), or was struck down and destroyed (1-53-7). Indra killed the asura Vṛtra-Namuci and destroyed a hundred fortresses of the asuras (Ṛ. Saṃ. 7-19-5). He does not cut off Namuci's head as he cut off Vṛtra's head; he kills him by crushing (Ṛ. Saṃ. 5-30-8; 6-20-6), or by twisting his head (Ṛ. Saṃ. 5-30-7), or he twists (wrings) his head off with the foam of water (the sea) (Ṛ. Saṃ. 8-14-3). In some places it is also said that he cut off the head (Tai. Brā. 1-7-1-6, 7). In one place (Ṛ. Saṃ. 10-131-4, 5) Indra sat at Namuci's side and drank liquor; then Sarasvatī healed him with the help of the Aśvin deities. All these are the accounts given in the Ṛgveda.
+The name Namuci occurs nine times in the Ṛgveda, and also in the Vājasaneyi-saṃhitā, the Taittirīya-brāhmaṇa (Tai. Brā. 1-7-1-6, 7), the Śatapatha-brāhmaṇa (Śa. Brā. 12-7-1-10) and other places. He is spoken of as being of asura nature, and in the Ṛgveda as a dāsa (Ṛ. Saṃ. 5-30-7, 8). In one place (Ṛ. Saṃ. 1-57-7) he is described as māyin. The Ṛgveda says that when Indra defeated Namuci he had the friendship or support of Namī and Sāyka (Ṛ. Saṃ. 1-53-7; 6-20-6). Like other asuras Namuci was slain by Indra (Ṛ. Saṃ. 2-14-5; 7-19-5), or was struck down and destroyed (1-53-7). Indra killed the asura Vṛtra-Namuci and destroyed a hundred fortresses of the asuras (Ṛ. Saṃ. 7-19-5). He does not cut off Namuci's head as he cut off Vṛtra's head; he kills him by crushing (Ṛ. Saṃ. 5-30-8; 6-20-6), or by twisting his head (Ṛ. Saṃ. 5-30-7), or he twists (wrings) his head off with the foam of water (the sea) (Ṛ. Saṃ. 8-14-3). In some places it is also said that he cut off the head (Tai. Brā. 1-7-1-6, 7). In one place (Ṛ. Saṃ. 10-131-4, 5) Indra sat at Namuci's side and drank liquor; then Sarasvatī healed him with the help of the Aśvin deities. All these are the accounts given in the Ṛgveda.
 
 Now we shall explain how, in the Taittirīya-brāhmaṇa of the Yajurveda, Indra destroyed Namuci. नमुचिः । इंद्रेण सह युद्धं न मुंचतीति नमुचिः (*namuciḥ | iṃdreṇa saha yuddhaṃ na muṃcatīti namuciḥ*): some commentators have derived the form of the word Namuci thus: since he does not give up fighting with Indra, he is called Namuci. As this asura was of great strength, it was very hard for Indra to fight and conquer him. Therefore Indra had to kill him by a stratagem. In the Taittirīya-brāhmaṇa there is an upākhyāna on this matter.
 
@@ -6076,7 +6073,7 @@ The main sense of this is as follows. Viṣṇu is the sacrifice. That Viṣṇu
 He has a great deal of the Asuras' wealth. So kill those Asuras," he said. Hearing this, Indra destroyed those cities of the Asuras, pierced the heart of the Asura named Varāha, and killed him. Then Viṣṇu brought away all the wealth that had been in the Asura. This is the main point of the story. The commentator says that this matter is stated in the Ṛk quoted above, and also in the Ṛk
 
 अस्येदु मातुः सवनेषु सद्यो महः पितुं पपिनाञ्चार्वन्ना । मुषायद्विष्णुः पचतं सहीयान्विध्यद्वराहं तिरो अद्रिमस्ता ॥ (*asyedu mātuḥ savaneṣu sadyo mahaḥ pituṃ papināñcārvannā | muṣāyadviṣṇuḥ pacataṃ sahīyānvidhyadvarāhaṃ tiro adrimastā ‖*)
-(Ṛ. Saṃ. 16-17) **NOTE**
+(Ṛ. Saṃ. 16-17)
 
 and he then explains the sentences of the present Ṛk and of the example cited, by fitting them to the story told above.
 
@@ -6363,7 +6360,7 @@ I, Indra, struck अत्कं (*atkaṃ*), an enemy's son, a "covering" one, 
 
 ##### Gist of the bhāṣya
 
-The protection of Kutsa and the slaying of Śuṣṇa are elaborated in many ways in Ṛ. 1-33-14 **NOTE** and 1-103-8 and the like; hence it is not written here, for fear of prolixity.
+The protection of Kutsa and the slaying of Śuṣṇa are elaborated in many ways in Ṛ. 1-33-14 and 1-103-8 and the like; hence it is not written here, for fear of prolixity.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -7304,7 +7301,7 @@ Its meaning too is the same as the explanation given above. Sāyaṇa and Bhaṭ
 
 ##### Gist of the bhāṣya
 
-"O Indra, you who are more praiseworthy (ज्यायान् (*jyāyān*)), protect quickly (नु कं (*nu kaṃ*)) the singers who are devoted to sacrifices (यज्ञवनसः (*yajñavanasaḥ*))." Reciters of the text make नु कं (*nu kaṃ*) two words; still Yāska the teacher has said that nine words beginning with हिकं (*hikaṃ*) and नुकं (*nukaṃ*) are further words (Nai. 3-12) **NOTE**. Hence the meaning that such single words as हिकं (*hikaṃ*) have is the same in the combined forms too. The Taittirīyas make it one word. अव (*ava*) is the verb 'protect'. He shows Indra's well-known protectiveness: "O Indra, men (कृष्टयः (*kṛṣṭayaḥ*)) know your ओमात्रां (*omātrāṃ*), your protection, to be great (महीं (*mahīṃ*))." Further: "You be ageless (अजरः (*ajaraḥ*)), without old age; quickly grow (वर्धाः च (*vardhāḥ ca*)) with oblations, ghee and the like. And you make all these pressings (सवना (*savanā*)) swift (तूतुमा (*tūtumā*))."
+"O Indra, you who are more praiseworthy (ज्यायान् (*jyāyān*)), protect quickly (नु कं (*nu kaṃ*)) the singers who are devoted to sacrifices (यज्ञवनसः (*yajñavanasaḥ*))." Reciters of the text make नु कं (*nu kaṃ*) two words; still Yāska the teacher has said that nine words beginning with हिकं (*hikaṃ*) and नुकं (*nukaṃ*) are further words (Nai. 3-12). Hence the meaning that such single words as हिकं (*hikaṃ*) have is the same in the combined forms too. The Taittirīyas make it one word. अव (*ava*) is the verb 'protect'. He shows Indra's well-known protectiveness: "O Indra, men (कृष्टयः (*kṛṣṭayaḥ*)) know your ओमात्रां (*omātrāṃ*), your protection, to be great (महीं (*mahīṃ*))." Further: "You be ageless (अजरः (*ajaraḥ*)), without old age; quickly grow (वर्धाः च (*vardhāḥ ca*)) with oblations, ghee and the like. And you make all these pressings (सवना (*savanā*)) swift (तूतुमा (*tūtumā*))."
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -7604,7 +7601,7 @@ Some more mantras help to understand this point clearly. They indicate that the 
 The one without a second, the Supreme Brahman, created from his seed all the moist things in the universe. That seed is Soma. This Soma, offered in the fire, becomes with it mutually food and eater. This is described in the Maitrī Upaniṣad:
 
 रविमध्ये स्थितः सोमः सोममध्यॆ हुताशनः (*ravimadhye sthitaḥ somaḥ somamadhyè hutāśanaḥ*)
-(Mai. U. 6-38)**NOTE**
+(Mai. U. 6-38)
 
 That is, Soma is said to stand in the middle of the solar orb, and Agni in the middle of Soma. The relation between the Āditya and Soma is commonly described in many places in the Ṛksaṃhitā.
 
@@ -7779,7 +7776,7 @@ Agni, immortal and gracious to humans, becomes the everlasting ṛtvij in the sa
 
 Prayed to and regulated by gods and humans alike, he absorbs all sacrificial works into himself. Being himself the true performer, he is able alone to carry out all the sacrificial works that are assigned to the different ṛtvijs, the sacrificers, adhvaryu, hotṛ, potṛ and others. (1-94-6; 2-1-2; 2-5-2; 4-9-3, 4; 10-2-1) Because he has this power of accomplishment, he is prayed to thus by the sacrificers: "O Agni, you are the best of hotṛs. You are ever young. Joining the other ṛtvijs, who are of divine nature, and performing the works suited to the seasons, worship and satisfy the gods who desire sacrifice." Some more sentences describing the great qualities of Agni are explained and cited below.
 
-"Agni is a wise poet, the divine one among all poets. (असुरो विपश्चितां (*asuro vipaścitāṃ*))" (the reference is printed as इ-इ-४ (*i-i-4*))**NOTE**
+"Agni is a wise poet, the divine one among all poets. (असुरो विपश्चितां (*asuro vipaścitāṃ*))" (the reference is printed as इ-इ-४ (*i-i-4*))
 
 ### Printed p. 247
 "Such a Agni, the wise one, knows all kinds of acts of worship. He is the best leader, who brings success easily, the protector of all works. He helps devotees in works that are not easy for them and brings the work to completion with all its parts."
@@ -7788,7 +7785,7 @@ Prayed to and regulated by gods and humans alike, he absorbs all sacrificial wor
 
 "O Agni, you are the first (the chief) of the Aṅgirasa seers, a friend who does good to all the gods." (1-31-1)
 
-"O Agni, you alone are the principal means of carrying out all sacrificial work." (reference printed as इ-इ-इ (*i-i-i*))**NOTE**
+"O Agni, you alone are the principal means of carrying out all sacrificial work." (reference printed as इ-इ-इ (*i-i-i*))
 
 "O most excellent seer, you are kindled. Protect the sacrifice." (3-21-3)
 
@@ -7800,7 +7797,7 @@ Prayed to and regulated by gods and humans alike, he absorbs all sacrificial wor
 
 "Many matters useful for carrying out the sacrifice never come within the understanding of us dull-witted people. Yet Agni, being omniscient and a venerable ṛtvij, knows all these secrets, worships the gods at the proper time, offers to each the oblations and the like that are suitable to him, and satisfies all." (10-2-5)
 
-"As the eyes of the human sacrificers turn towards the sun, so they turn towards Agni." (10-91-3 **NOTE**)
+"As the eyes of the human sacrificers turn towards the sun, so they turn towards Agni." (10-91-3)
 
 ### Printed p. 248
 …"The Lord (Agni) is the father of all sacrificers, and he is their master. He is the banner of the sacrifice, manifest to the outward eye, and the overseer of all Vedic rites." (केतुं याज्ञानां (*ketuṃ yājñānāṃ*), पिता याज्ञानां (*pitā yājñānāṃ*), सम्राजं (*samrājaṃ*)): 3-3-3, 4; 3-10-4; 3-11-2; 4-3-1; 6-2-3; 8-43-24; 10-1-5; 10-6-3.
@@ -7817,7 +7814,7 @@ Agni was the messenger of the gods, and Kāvya Uśanas was the messenger of the 
 
 O Agni, you stretch out the thread, the bond that exists between gods and men. You yourself are the thread for us. You are the chief bridge for going to heaven, the chief road to the world of the gods. By your grace may we, your worshippers, also reach heaven and enjoy together with the gods there the very happiness that they enjoy.
 
-In the same way, there are very many passages in the Ṛgveda Saṃhitā in which his being the messenger of the gods, and through this messengership his helping to increase the bond between gods and men, are praised. Sentences such as "We choose Agni as messenger" (अग्निं दूतं वृणी महे (*agniṃ dūtaṃ vṛṇī mahe*)) praise Agni's help. (1-12-1; 2-4-8; 1-36-3, 4, 5; 1-44, 2, 3, 5, 9, 12; 2-10-6; 3-11-2; 4-2-3; 5-21-3; 7-17-6; 8-39-1, 9; 10-91-11; 1-27-4; 1-188-1; 3-5-2; 3-17-4; 4-7-8; 6-15-8 to 10; 8-19-21; 8-44-3; 10-122-7 **NOTE**; 1-58-1; 2-6-6, 7; 3-6-5; 3-21-1, 5; 4-8-2, 4;
+In the same way, there are very many passages in the Ṛgveda Saṃhitā in which his being the messenger of the gods, and through this messengership his helping to increase the bond between gods and men, are praised. Sentences such as "We choose Agni as messenger" (अग्निं दूतं वृणी महे (*agniṃ dūtaṃ vṛṇī mahe*)) praise Agni's help. (1-12-1; 2-4-8; 1-36-3, 4, 5; 1-44, 2, 3, 5, 9, 12; 2-10-6; 3-11-2; 4-2-3; 5-21-3; 7-17-6; 8-39-1, 9; 10-91-11; 1-27-4; 1-188-1; 3-5-2; 3-17-4; 4-7-8; 6-15-8 to 10; 8-19-21; 8-44-3; 10-122-7; 1-58-1; 2-6-6, 7; 3-6-5; 3-21-1, 5; 4-8-2, 4;
 
 ### Printed p. 249
 7-11-4; 8-23-18, 19; 10-4-2; 1-34-4, 7; 2-9-2; 3-9-8; 4-1-8; 5-8-6; 7-16-4; 10-46-10, etc.)
@@ -7850,7 +7847,7 @@ The gods, who rely on the oblation as their food, become agitated if Agni, who d
 An earlier story, explaining why Agni hid in the waters, is told both in the present sūkta of the Ṛgveda and in the Yajurveda.
 
 अग्नेः पूर्वे भ्रातरो अर्थमेतं रथीनाध्वानमन्वावरीवुः । तस्माद्भिया वरुण दूरमायं गौरो न क्षेप्नोरविजे ज्यायाः । कुर्मस्त आयुरजरं यदग्ने यथा युक्तो जातवेदो न रिष्याः । अथा वहानि सुमनस्यमानो भागं देवेभ्यो हविषः सुजाश ॥ प्रयाजान्मे अनुयाजांश्च केवलानूर्जस्वंतं हविषो दत्त भागं । घृतं चापां पुरुषं चौषधीनामग्नेश्च दीर्घमायुरस्तु देवाः ॥ तव प्रयाजा अनुयाजाश्च केवल उर्जस्वंतो हविषः संतु भागाः । तवाग्ने यज्ञो ३ यमस्तु सर्वस्तुभ्यं नमंतां प्रदिशश्च तस्रः ॥ (*agneḥ pūrve bhrātaro arthametaṃ rathīnādhvānamanvāvarīvuḥ | tasmādbhiyā varuṇa dūramāyaṃ gauro na kṣepnoravije jyāyāḥ | kurmasta āyurajaraṃ yadagne yathā yukto jātavedo na riṣyāḥ | athā vahāni sumanasyamāno bhāgaṃ devebhyo haviṣaḥ sujāśa ‖ prayājānme anuyājāṃśca kevalānūrjasvaṃtaṃ haviṣo datta bhāgaṃ | ghṛtaṃ cāpāṃ puruṣaṃ cauṣadhīnāmagneśca dīrghamāyurastu devāḥ ‖ tava prayājā anuyājāśca kevala urjasvaṃto haviṣaḥ saṃtu bhāgāḥ | tavāgne yajño 3 yamastu sarvastubhyaṃ namaṃtāṃ pradiśaśca tasraḥ ‖*)
-(Ṛ. 90. 10-51-6 to 9) **NOTE**
+(Ṛ. 90. 10-51-6 to 9)
 
 In this sūkta the conversation between the gods and Agni is given. The main point is this: Agni had three elder brothers named Bhūpati, Bhuvanapati and Bhūtānāṃ Pati. Like Agni, they used to carry to the gods the oblation offered by the sacrificers in the sacrifice. While this was so, in the course of the offerings made in the sacrifice, these three brothers died through the offerings made with the vaṣaṭ-call, which is like a thunderbolt. Seeing this, Agni, the youngest, feared that the same fate might befall him, and
 
@@ -8593,7 +8590,7 @@ Viśvedevas means all the gods; therefore, the Śatapatha states clearly, Satyak
 Prajāpati, engaged in the work of creation, had not yet attained the fullness of creation. Then he created the creatures and the gods who are designated in the form of groups (gaṇa). They are the Vasus, Rudras, Ādityas and Viśvedevas; and then the Maruts are also mentioned. Śaṅkarācārya, in his commentary, explains that among these groups the Vasus show a group of eight, the Rudras a group of eleven (11), the Ādityas a group of twelve (12), and the Maruts a group of seven; and he gives the meaning of the word विश्वेदेव (*viśvedeva*) as follows:
 
 विश्वेदेवास्त्रयोदश विश्वाया अपत्यानि । सर्वे वा देवाः । (*viśvedevāstrayodaśa viśvāyā apatyāni | sarve vā devāḥ |*)
-(Bṛ. U. Śaṃ. Bhā. 1-4-12) **NOTE**
+(Bṛ. U. Śaṃ. Bhā. 1-4-12)
 
 He says that there are alternative meanings: one, a company of thirteen gods who are the sons of Viśvā; the other, all the gods. Who this Viśvā is, and how the status of her sons came to the gods, is not easy to say. In the Saṃhitās and the like she is not a very famous person. Only in the Bṛhaddevatā is her name given, in one place:
 
@@ -8954,7 +8951,7 @@ Chandas: Triṣṭubh.
 
 ##### Gist of the bhāṣya
 
-The whole sūkta is addressed to Agni. "O Viśvedevas, you, मा (*mā*), to me, शास्त्रन (*śāstrana*), give permission. Since here, in the sacrifice, I have been chosen as hotṛ, the caller of the gods, I praise (मनवै (*manavai*), glossed in the text as सौमि भवतः (*saumi bhavataḥ*)) **NOTE** sitting, therefore instruct me. Declare my share (भागधेयं (*bhāgadheyaṃ*)), declare it as you have fixed the share, and the path by which I may carry the oblation to you; I perform the carrying."
+The whole sūkta is addressed to Agni. "O Viśvedevas, you, मा (*mā*), to me, शास्त्रन (*śāstrana*), give permission. Since here, in the sacrifice, I have been chosen as hotṛ, the caller of the gods, I praise (मनवै (*manavai*), glossed in the text as सौमि भवतः (*saumi bhavataḥ*)) sitting, therefore instruct me. Declare my share (भागधेयं (*bhāgadheyaṃ*)), declare it as you have fixed the share, and the path by which I may carry the oblation to you; I perform the carrying."
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -9630,7 +9627,7 @@ Formerly all the gods asked Agni to receive the oblation offered in the sacrific
 प्रत्युवाचाथ तानग्निर्विश्वेदेवा यदूच मां । तत्करिष्ये जुषंतां तु होत्रं पंचजना मया ॥ (*pratyuvācātha tānagnirviśvedevā yadūca māṃ | tatkariṣye juṣaṃtāṃ tu hotraṃ paṃcajanā mayā ‖*) (Bṛ. De. 7-66).
 In this verse the answer Agni gave to the gods is stated, and afterwards the word pañcajana is explained.
 
-शालामुख्यः प्रणीतश्च पुत्रो गृहपतेश्च यः । उत्तरो दक्षिणश्चाग्निरेते पंचजनाः स्मृताः ॥ (*śālāmukhyaḥ praṇītaśca putro gṛhapateśca yaḥ | uttaro dakṣiṇaścāgnirete paṃcajanāḥ smṛtāḥ ‖*) (Jṛ. De. 7-67).**NOTE**
+शालामुख्यः प्रणीतश्च पुत्रो गृहपतेश्च यः । उत्तरो दक्षिणश्चाग्निरेते पंचजनाः स्मृताः ॥ (*śālāmukhyaḥ praṇītaśca putro gṛhapateśca yaḥ | uttaro dakṣiṇaścāgnirete paṃcajanāḥ smṛtāḥ ‖*) (Jṛ. De. 7-67).
 That is: the fire at the entrance part of the sacrificial hall, the Āhavanīya fire that has been led forward, the Gārhapatya fire that is the son of the sacrificer, and the southern and northern fires; these five fires are traditionally called the five peoples. Besides this view:
 
 मनुष्याः पितरो देवा गंधर्वोरगराक्षसाः । गंधर्वा पितरो देवा असुरा यक्षराक्षसाः ॥ (*manuṣyāḥ pitaro devā gaṃdharvoragarākṣasāḥ | gaṃdharvā pitaro devā asurā yakṣarākṣasāḥ ‖*) (Bṛ. De. 7-68).
@@ -11397,7 +11394,7 @@ Verses 98–101 follow in Sanskrit (Bṛ. De. Adhyāya 7). The Kannada explains 
 
 The sūkta मा प्र गाम (*mā pra gāma*) has six Ṛks, is in the Gāyatra metre, and is addressed to the Viśvedevas. There was a king of the Ikṣvāku line named Asamāti. He had four priests, Bandhu, Subandhu, Śrutabandhu and Viprabandhu, Gopāyanas. The king set them aside and chose as priests two skilled in magic. Then Bandhu and the others, angered, performed abhicāra (hostile rites) against the king. Learning this, the two magician priests deprived Subandhu, one of them, of his life. His brothers Bandhu, Śrutabandhu and Viprabandhu, seeing him dead, recited this sūkta. **NOTE** Therefore they are the seers of this sūkta, and the deity is the "returning mind" (*āvartamānaṃ manaḥ*), because it is what is spoken of. So says the Anukramaṇī, whose passage he quotes, ending with the three brothers reciting the six-Ṛk Gāyatra auspicious hymn मा प्र गाम (*mā pra gāma*).
 
-Ritual use: this sūkta is to be recited when one goes from the vicinity of the fire to another place; he cites the sūtra प्रव्रजेदनपेक्षमाणो (*pravrajedanapekṣamāṇo*) and following words, Ā. Sū. 2-5. **NOTE** At the Mahāpitṛyajña too the officiating priests recite it; he cites the sūtra ending जपंतः (*japaṃtaḥ*), 2-19. When the place of the nivid is overstepped, this sūkta is to be inserted in another sūkta of the śastra, as the sūtra स्थानं चेन्निविदोऽतिहरेन्मा (*sthānaṃ cennivido 'tiharenmā*) and following states, 6-6.
+Ritual use: this sūkta is to be recited when one goes from the vicinity of the fire to another place; he cites the sūtra प्रव्रजेदनपेक्षमाणो (*pravrajedanapekṣamāṇo*) and following words, Ā. Sū. 2-5. At the Mahāpitṛyajña too the officiating priests recite it; he cites the sūtra ending जपंतः (*japaṃtaḥ*), 2-19. When the place of the nivid is overstepped, this sūkta is to be inserted in another sūkta of the śastra, as the sūtra स्थानं चेन्निविदोऽतिहरेन्मा (*sthānaṃ cennivido 'tiharenmā*) and following states, 6-6.
 
 ##### Anuvāda
 
@@ -13453,7 +13450,7 @@ Nābhānediṣṭa, the son of Manu, as soon as he had undergone the upanayana, 
 
 Here the words निष्ठावः (*niṣṭhāvaḥ*) and अववदिता (*avavaditā*) are used. It is necessary to explain them.
 
-धनविभागादेर्धर्मरहस्यं निःशेषेण स्थितिनिर्णयो निष्ठा । सा यस्मिन्नस्ति स निष्ठावः । तादृशं धर्मरहस्यनिर्णेतारमित्यर्थः ॥ (*dhanavibhāgāderdharmarahasyaṃ niḥśeṣeṇa sthitinirṇayo niṣṭhā | sā yasminnasti sa niṣṭhāvaḥ | tādṛśaṃ dharmarahasyanirṇetāramityarthaḥ ‖*) (Sā. Bhā.) **NOTE**
+धनविभागादेर्धर्मरहस्यं निःशेषेण स्थितिनिर्णयो निष्ठा । सा यस्मिन्नस्ति स निष्ठावः । तादृशं धर्मरहस्यनिर्णेतारमित्यर्थः ॥ (*dhanavibhāgāderdharmarahasyaṃ niḥśeṣeṇa sthitinirṇayo niṣṭhā | sā yasminnasti sa niṣṭhāvaḥ | tādṛśaṃ dharmarahasyanirṇetāramityarthaḥ ‖*) (Sā. Bhā.)
 
 The making of a decision, in the division of wealth, by knowing the secret of dharma and acting according to it, is called niṣṭhā. A man in whom such niṣṭhā exists is called niṣṭhāvat. That is, the meaning is a man able to know the secret of dharma and accordingly to divide the wealth among sons and others.
 
@@ -13886,7 +13883,7 @@ Then, when the embers had gone out and become aṅgāra (charcoal), they became 
 
 ##### Gist of the bhāṣya
 
-कामं (*kāmaṃ*) means "at will": while the father, Prajāpati, acts at will with his young daughter, Uṣas or Heaven. He notes that the Brāhmaṇa has shown "the other (reading) is Heaven". मध्या (*madhyā*): in the middle of those two, in mid-air, in the neighbourhood, the act that took place, namely the union, then the two let go मनानक् (*manānak*), which he glosses "not little" (*analpaṃ*), semen. What were they doing? He says: वियंतौ (*viyaṃtau*), going toward each other. The semen was poured by Prajāpati on a सानौ (*sānau*), a raised place, in the womb (योन्नि (*yonni*)) of the sacrifice (सुकृतस्य (*sukṛtasya*)). Thence Rudra arose. **NOTE**
+कामं (*kāmaṃ*) means "at will": while the father, Prajāpati, acts at will with his young daughter, Uṣas or Heaven. He notes that the Brāhmaṇa has shown "the other (reading) is Heaven". मध्या (*madhyā*): in the middle of those two, in mid-air, in the neighbourhood, the act that took place, namely the union, then the two let go मनानक् (*manānak*), which he glosses "not little" (*analpaṃ*), semen. What were they doing? He says: वियंतौ (*viyaṃtau*), going toward each other. The semen was poured by Prajāpati on a सानौ (*sānau*), a raised place, in the womb (योन्नि (*yonni*)) of the sacrifice (सुकृतस्य (*sukṛtasya*)). Thence Rudra arose.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -13999,7 +13996,7 @@ When the father united with the daughter, then associating with the earth, he sp
 
 ##### Gist of the bhāṣya
 
-In the sattra of the Aṅgirases, Nābhānediṣṭha, seeing in front of him वास्तोष्णतिं (*vāstoṣṇatiṃ*) who was holding back the cows, speaks. स ईं (*sa īṃ*): this one, वृषा न (*vṛṣā na*), like the showerer, Indra: as he, for the slaying of Namuci, cast foam (फेनं (*phenaṃ*)) in battle (आजौ (*ājau*)), so Vāstoṣpati, with the intention of casting it, after saying truthfully, "Now the share of the site is rightly yours alone", goes away from us (स्मत् (*smat*) = स्मत् (*smat*); आप परैत् (*āpa parait*)). दभ्रचेताः (*dabhracetāḥ*): anyone of small mind, being one who turns away (परावृक् (*parāvṛk*)) the cows meant for the dakṣiṇā, does not step (पदानि न सरत् (*padāni na sarat*)), does not come toward us. Those cows of mine, given by the Aṅgirases, पृशन्यः (*pṛśanyaḥ*), Rudra, skilled in touching travellers, does not seize (न जगृभ्रे (*na jagṛbhre*)); so he says in the *āśāstre*. **NOTE**
+In the sattra of the Aṅgirases, Nābhānediṣṭha, seeing in front of him वास्तोष्णतिं (*vāstoṣṇatiṃ*) who was holding back the cows, speaks. स ईं (*sa īṃ*): this one, वृषा न (*vṛṣā na*), like the showerer, Indra: as he, for the slaying of Namuci, cast foam (फेनं (*phenaṃ*)) in battle (आजौ (*ājau*)), so Vāstoṣpati, with the intention of casting it, after saying truthfully, "Now the share of the site is rightly yours alone", goes away from us (स्मत् (*smat*) = स्मत् (*smat*); आप परैत् (*āpa parait*)). दभ्रचेताः (*dabhracetāḥ*): anyone of small mind, being one who turns away (परावृक् (*parāvṛk*)) the cows meant for the dakṣiṇā, does not step (पदानि न सरत् (*padāni na sarat*)), does not come toward us. Those cows of mine, given by the Aṅgirases, पृशन्यः (*pṛśanyaḥ*), Rudra, skilled in touching travellers, does not seize (न जगृभ्रे (*na jagṛbhre*)); so he says in the *āśāstre*.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -15697,7 +15694,7 @@ Yadu and Indra speaking auspiciously, and possessed of numerous cattle, gave the
 
 ##### Gist of the bhāṣya
 
-"Giver of a thousand" (सहस्रदा (*sahasradā*)) is the giver of a thousand cows and the like; "leader of villages" (ग्रामणीः (*grāmaṇīḥ*)) is the leader or maker of the districts. May this Manu not be harmed (मा रिषत् (*mā riṣat*)) by anyone. Or else: the text here is damaged, but the sense seems to be that he should not harm us but honour us by giving wealth and the like **NOTE**. May his dakṣiṇā, going forth and striving, go together with the sun, that is, become famous in the three worlds. May the gods, Indra and the others, prolong (प्र तिरंतु (*pra tiraṃtu*)), that is, increase, the life of Sāvarṇi, the Manu who is the son of Savarṇa. We, unwearied in rites and doing all work, in whom (that is, through whose favour) we may enjoy (असनाम (*asanāma*)) food (वाजं (*vājaṃ*)) of the nature of cows: so he expresses the hope, adding नाभानेदिष्टोऽहमलभ (*nābhānediṣṭo 'hamalabha*).
+"Giver of a thousand" (सहस्रदा (*sahasradā*)) is the giver of a thousand cows and the like; "leader of villages" (ग्रामणीः (*grāmaṇīḥ*)) is the leader or maker of the districts. May this Manu not be harmed (मा रिषत् (*mā riṣat*)) by anyone. Or else: the text here is damaged, but the sense seems to be that he should not harm us but honour us by giving wealth and the like. May his dakṣiṇā, going forth and striving, go together with the sun, that is, become famous in the three worlds. May the gods, Indra and the others, prolong (प्र तिरंतु (*pra tiraṃtu*)), that is, increase, the life of Sāvarṇi, the Manu who is the son of Savarṇa. We, unwearied in rites and doing all work, in whom (that is, through whose favour) we may enjoy (असनाम (*asanāma*)) food (वाजं (*vājaṃ*)) of the nature of cows: so he expresses the hope, adding नाभानेदिष्टोऽहमलभ (*nābhānediṣṭo 'hamalabha*).
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -15751,7 +15748,7 @@ This sūkta beginning "परावतो ये (*parāvato ye*)" is the third 
 ### Printed p. 461
 On the third day of the sacrifices called Pṛṣṭhya and Abhiplava-ṣaḍaha, in the Vaiśvadeva śastra mantras, this sūkta is to be recited as the Vaiśvadeva nivid-dhāna sūkta; this is explained by the Āśvalāyana Śrauta Sūtra (Ā. 7-7).
 
-Maṇḍala 10; Anuvāka 5; Sūkta 63. Aṣṭaka 8; Adhyāya 2; Vargas 3, 4, 5. Number of Ṛks in the sūkta: 17. Ṛṣi: Gaya Plāta. Deity: 1–14, 17, Viśvedevas; 15, 16, Pathyāsvasti. Metre: 1–14, Jagatī; 15, Jagatī or Triṣṭubh; 16–17, Triṣṭubh. **NOTE**
+Maṇḍala 10; Anuvāka 5; Sūkta 63. Aṣṭaka 8; Adhyāya 2; Vargas 3, 4, 5. Number of Ṛks in the sūkta: 17. Ṛṣi: Gaya Plāta. Deity: 1–14, 17, Viśvedevas; 15, 16, Pathyāsvasti. Metre: 1–14, Jagatī; 15, Jagatī or Triṣṭubh; 16–17, Triṣṭubh.
 
 #### Ṛk 1
 
@@ -17717,7 +17714,7 @@ In these Ṛks it is said that Aditi had in all eight sons: first seven, and aft
 अष्टा पुत्रासो अदितेः । ये जातास्तन्वः परि । देवा उपप्रैत्सप्तभिः । परामार्तांडमास्यत् । सप्तभिः पुत्रैरदितिः । उपप्रैत्सूर्व्यं युगं । प्रजायै मृत्युवे तत् । परा मार्तांडमाभरदिति । ताननुक्रमिष्यामः । मित्रश्च वरुणश्च । धाता चार्यमा च । अगंशश्च भगश्च । इंद्रश्च विवस्वाग्श्चेत्येते ॥ (*aṣṭā putrāso aditeḥ | ye jātāstanvaḥ pari | devā upapraitsaptabhiḥ | parāmārtāṃḍamāsyat | saptabhiḥ putrairaditiḥ | upapraitsūrvyaṃ yugaṃ | prajāyai mṛtyuve tat | parā mārtāṃḍamābharaditi | tānanukramiṣyāmaḥ | mitraśca varuṇaśca | dhātā cāryamā ca | agaṃśaśca bhagaśca | iṃdraśca vivasvāgścetyete ‖*) (Tai. Ā. 1-13-3)
 The names of the eight sons of Aditi are given: Mitra, Varuṇa, Dhātṛ, Aryaman, Aṃśa, Bhaga, Indra and Vivasvān are those eight. The same matter is stated in the Taittirīya Brāhmaṇa:
 अदितिः पुत्रकामा । साध्येभ्यो देवेभ्यो ब्रह्मौदनमपचत् । तस्या उच्छेषणमददुः । तत्राश्नात् । सा रेतोऽधत्त । तस्यै धाता चार्यमा चाजायेतां । सा द्वितीयमपचत् । तस्या उच्छेषणमददुः । तत्पाश्नात् । सा रेतोऽधत्त । तस्यै मित्रश्च वरुणश्चाजायेतां । सा तृतीयमपचत् । तस्या उच्छेषणमददुः । तत्पाश्नात् । सा रेतोऽधत्त । तस्या अगंंशश्च भगश्चाजायेतां । सा चतुर्थमपचत् । तस्या उच्छेषणमददुः । तत्राश्नात् । सा रेतोऽधत्त । तस्या इंद्रश्च विवस्वाग्ंश्चाजायेतां ॥ (*aditiḥ putrakāmā | sādhyebhyo devebhyo brahmaudanamapacat | tasyā uccheṣaṇamadaduḥ | tatrāśnāt | sā reto 'dhatta | tasyai dhātā cāryamā cājāyetāṃ | sā dvitīyamapacat | tasyā uccheṣaṇamadaduḥ | tatpāśnāt | sā reto 'dhatta | tasyai mitraśca varuṇaścājāyetāṃ | sā tṛtīyamapacat | tasyā uccheṣaṇamadaduḥ | tatpāśnāt | sā reto 'dhatta | tasyā agaṃṃśaśca bhagaścājāyetāṃ | sā caturthamapacat | tasyā uccheṣaṇamadaduḥ | tatrāśnāt | sā reto 'dhatta | tasyā iṃdraśca vivasvāgṃścājāyetāṃ ‖*) (Tai. Brā. 1-1-9-1,2,3)
-Here the matter of Aditi's obtaining eight sons is clearly described. Of these eight, only the three, Mitra, Varuṇa and Aryaman, are specially famous in the Ṛgveda. In Ṛ. Saṃ. sūkta 2-7 there is an extensive description of the beneficent heroic deeds of Mitra, Varuṇa and Aryaman. **NOTE**
+Here the matter of Aditi's obtaining eight sons is clearly described. Of these eight, only the three, Mitra, Varuṇa and Aryaman, are specially famous in the Ṛgveda. In Ṛ. Saṃ. sūkta 2-7 there is an extensive description of the beneficent heroic deeds of Mitra, Varuṇa and Aryaman.
 
 Mitra: Yāska has given the etymology of the word Mitra in his Nirukta as follows:
 मित्रः प्रमीतेस्त्रायते । संमिन्वानो द्रवतीति वा । मेदयतेर्वा । (*mitraḥ pramītestrāyate | saṃminvāno dravatīti vā | medayatervā |*) (Ni. 10-21)
@@ -17731,10 +17728,10 @@ In this Ṛk Mitra, helping the works of agriculture and the like, pours rain an
 महा आदित्यो नमसोपसद्यो यातयज्जनो गृणते सुशेवः (*mahā ādityo namasopasadyo yātayajjano gṛṇate suśevaḥ*) (Ṛ. Saṃ. 3-59-5)
 this Mitra is called the great Āditya who unites all men together. The word यातयज्जन (*yātayajjana*), which gives this meaning, is used in the Ṛk
 व्रतेन स्थो ध्रुवक्षेमा धर्मणा यातॆयज्जना (*vratena stho dhruvakṣemā dharmaṇā yātèyajjanā*)
-(printed reference: Ṛ. Saṃ. 5-72-2) **NOTE**
+(printed reference: Ṛ. Saṃ. 5-72-2)
 with reference to Mitra and Varuṇa, and in the Ṛk
 मित्रस्तयोर्वरुणो यातयज्जनोऽर्यमा यातयज्जनः (*mitrastayorvaruṇo yātayajjano 'ryamā yātayajjanaḥ*) (Ṛ. Saṃ. 1-136-3)
-with reference to the three, Mitra, Varuṇa and Aryaman. According to the sūkta Ṛ. Saṃ. 3-59 mentioned above, Mitra is the support of heaven and earth. The five tribes of men (पंचजनाः (*paṃcajanāḥ*) ) are obedient to him; he is the sustainer of life for all other deities: so his qualities are described. In Ṛ. Saṃ. 5-81-4 Savitṛ and Mitra are said to be one; in the Vājasaneyi Saṃhitā (Vā. Saṃ. 4-3) Viṣṇu is said to have taken his three steps in accordance with Mitra's ordinances; in Ṛ. Saṃ. 10-8.4 Agni, established before dawn, himself brings forth Mitra for himself **NOTE**; and in Ṛ. Saṃ. 3-5-4, when the blazing Agni is born, he is Mitra, that is,
+with reference to the three, Mitra, Varuṇa and Aryaman. According to the sūkta Ṛ. Saṃ. 3-59 mentioned above, Mitra is the support of heaven and earth. The five tribes of men (पंचजनाः (*paṃcajanāḥ*) ) are obedient to him; he is the sustainer of life for all other deities: so his qualities are described. In Ṛ. Saṃ. 5-81-4 Savitṛ and Mitra are said to be one; in the Vājasaneyi Saṃhitā (Vā. Saṃ. 4-3) Viṣṇu is said to have taken his three steps in accordance with Mitra's ordinances; in Ṛ. Saṃ. 10-8.4 Agni, established before dawn, himself brings forth Mitra for himself; and in Ṛ. Saṃ. 3-5-4, when the blazing Agni is born, he is Mitra, that is,
 
 ### Printed p. 510
 मित्रो अग्निर्भवति यत्समिद्दो मित्रो होता वरुणो चातवेदाः । मित्रो अध्वर्युरिषिरो दमूना मित्रः सिंधूनामुत पर्वतानां ॥ (*mitro agnirbhavati yatsamiddo mitro hotā varuṇo cātavedāḥ | mitro adhvaryuriṣiro damūnā mitraḥ siṃdhūnāmuta parvatānāṃ ‖*) (Ṛ. Saṃ. 3-5-4)
@@ -17787,7 +17784,7 @@ In such Ṛks it is said that the gods themselves obey the commands of Mitra, Va
 
 Varuṇa's power is immeasurable. Neither flying birds nor flowing rivers can reach the boundary of his realm, nor surpass his power, nor stop his anger. Neither the sky nor the rivers have reached the limit of the boundary of Mitra and Varuṇa. Everything is contained in Varuṇa. The dwellings of all creatures, the three heavenly worlds and the three earthly worlds, are placed in him. Varuṇa is all-knowing. The flight of birds in the sky, the passage of ships on the sea, the course of the far-travelling wind, all this he knows. He sees all things, past and future. He is witness of the true and false deeds of men. The deeds, thoughts and devices of every man are all known to Varuṇa. He can grasp all that is in heaven and earth and beyond them. However far one runs beyond the sky, no one can leave the range of Varuṇa's sight.
 
-Being the regulator of morality, Varuṇa is much angered by sin, and angered also by the transgression of his ordinances; for both he imposes very cruel punishment. Varuṇa's noose that binds sinners is mentioned in Ṛks such as Ṛ. Saṃ. 1-24-15; 1-25-11; 6-74-4 **NOTE**; 10-85-24. That noose binds the speaker of untruth and releases the speaker of truth.
+Being the regulator of morality, Varuṇa is much angered by sin, and angered also by the transgression of his ordinances; for both he imposes very cruel punishment. Varuṇa's noose that binds sinners is mentioned in Ṛks such as Ṛ. Saṃ. 1-24-15; 1-25-11; 6-74-4; 10-85-24. That noose binds the speaker of untruth and releases the speaker of truth.
 
 ### Printed p. 515
 युवो राष्ट्रं बृहदिन्वति द्यौर्यौ सेतृभिररज्जुभिः सिनीथः । परि नो हेळो वरुणस्य वृज्या उरुं न इंद्रः कृणवदु लोकं ॥ (*yuvo rāṣṭraṃ bṛhadinvati dyauryau setṛbhirarajjubhiḥ sinīthaḥ | pari no heḷo varuṇasya vṛjyā uruṃ na iṃdraḥ kṛṇavadu lokaṃ ‖*) (Ṛ. Saṃ. 7-84-2)
@@ -19390,7 +19387,7 @@ In the sacrifice called Aptoryāma, when the officiant called Acchāvāka recite
 
 ##### Gist of the bhāṣya
 
-The Vasiṣṭhas, the ṛṣis born in Vasiṣṭha's family, praising the gods like the ṛṣis of old and like their father Vasiṣṭha, have made a hymn (वाचं (*vācaṃ*)) for their welfare, for freedom from destruction. "O gods, come to our desire and bestow wealth, of the kind of cattle and the like, upon us." The illustration is प्रीता इव (*prītā iva*): as delighted kinsmen send wealth to their own people, so, he says, you are to send wealth to us who offer oblations and praise, as to kin.**NOTE**
+The Vasiṣṭhas, the ṛṣis born in Vasiṣṭha's family, praising the gods like the ṛṣis of old and like their father Vasiṣṭha, have made a hymn (वाचं (*vācaṃ*)) for their welfare, for freedom from destruction. "O gods, come to our desire and bestow wealth, of the kind of cattle and the like, upon us." The illustration is प्रीता इव (*prītā iva*): as delighted kinsmen send wealth to their own people, so, he says, you are to send wealth to us who offer oblations and praise, as to kin.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -20253,7 +20250,7 @@ Maṇḍala 10. Anuvāka 5. Sūkta 68. Aṣṭaka 8. Adhyāya 2. Varga 17, 18. N
 - उदप्रुतः (*udaprutaḥ*)—sprinkling water
 - वयः (*vayaḥ*)—driving away birds
 - रक्षमाणाः न (*rakṣamāṇāḥ na*)—as farmers who protect the crops from birds make a noise when driving the birds away
-- वावदतः (*vāvadataḥ*)—repeatedly thundering **NOTE**
+- वावदतः (*vāvadataḥ*)—repeatedly thundering
 
 ### Printed p. 576
 - अभ्रियस्य (*abhriyasya*)—of the cloud
@@ -20543,7 +20540,6 @@ When Brihaspati demolished with rays burning like fire the weapon of the maligna
 
 > आंडेव भित्वा शकुनस्य गर्भमुदुस्रियाः पर्वतस्य त्मनाजत् ॥
 
-**NOTE**
 
 ##### ॥ पदपाठः ॥ (Pada-pāṭha)
 
@@ -21607,7 +21603,7 @@ Gathering the main points of the Āprī-sūktas, a systematic … the order of t
 
 The mantras indicated by the names Āprī and Āpra: Kātyāyana in the Sarvānukramaṇikā says: एतदाप्रीसूक्तं एतेनान्युक्तदैवतानि एकादशकानि तु नाराशंसानि आप्रशब्दोक्तानि आतनूनपात्वंति । (*etadāprīsūktaṃ etenānyuktadaivatāni ekādaśakāni tu nārāśaṃsāni āpraśabdoktāni ātanūnapātvaṃti |*). He has said that the mantras recited addressed to the deity Narāśaṃsa are known by the name Āpra, and the mantras recited addressed to the deity Tanūnapāt are known by the name Āprī. But in the Nirukta and the like there are no sentences showing this distinction. The question also naturally arises whether the name Āprī belongs to the deity or to the sūkta. On close examination one may say that they were first sūkta-wise, and afterwards became mantras pointing out the deity.
 
-Nature of the rite: it may be said that the sacrificial rite prescribed by the Āprī-sūkta did not hold a subordinate position, as the Brāhmaṇas and the like indicate, but held the position of a principal sacrifice. The difference between the Prayāja oblations and the oblations prescribed in this rite is evident in many places: 1-13-8, 1-148-7 **NOTE**, 1-142-8, 3-4-8, 5-5-7, 9-5-8. In these Ṛks the mantra-words इमं यज्ञं (*imaṃ yajñaṃ*); in Ṛks 5-5-2 and 3-4-5 the words नः यज्ञं (*naḥ yajñaṃ*); and in Ṛks 1-13-2, 7-2-7 and 10-110-8 the words अस्मिन् यज्ञे (*asmin yajñe*) show a principal position in the sacrificial rite or in the offering of oblations, and not a subordinate position like the Prayāja oblations.
+Nature of the rite: it may be said that the sacrificial rite prescribed by the Āprī-sūkta did not hold a subordinate position, as the Brāhmaṇas and the like indicate, but held the position of a principal sacrifice. The difference between the Prayāja oblations and the oblations prescribed in this rite is evident in many places: 1-13-8, 1-148-7, 1-142-8, 3-4-8, 5-5-7, 9-5-8. In these Ṛks the mantra-words इमं यज्ञं (*imaṃ yajñaṃ*); in Ṛks 5-5-2 and 3-4-5 the words नः यज्ञं (*naḥ yajñaṃ*); and in Ṛks 1-13-2, 7-2-7 and 10-110-8 the words अस्मिन् यज्ञे (*asmin yajñe*) show a principal position in the sacrificial rite or in the offering of oblations, and not a subordinate position like the Prayāja oblations.
 
 From the mantras त्रिरादिवोमिमिक्षति (*trirādivomimikṣati*) (1-142-3) and त्रिरहन्नायजंते (*trirahannāyajaṃte*) (3-4-2) it is learned that this rite is to be performed at three times in the day; and from समिद्धो अद्य मनुषो दुरोणे (*samiddho adya manuṣo duroṇe*) (10-110-1) it is learned that there is no separate sacrificial house for it, and that the fire may be established in an ordinary house.
 
@@ -22046,7 +22042,7 @@ In the Aitareya Brāhmaṇa:
 Here, instead of the meaning "door", the meaning "rain" is given. How this meaning arises is not explained.
 
 The Nirukta-author: द्वारो जवतेर्वा द्रवतेर्वा वारयतेर्वा । (*dvāro javatervā dravatervā vārayatervā |*) It is formed either from the root जु (*ju*) (meaning "press forward"), or from the root द्रु (*dru*) (meaning "advance"), or from the root वृ (*vṛ*) (meaning "separate"). Quoting the Ṛk
-व्यचस्वतीरुर्विया वि श्रयंतां पतिभ्यो न जनयः शुंभमानाः । देवीर्द्वारो बृहतीर्विश्वमिन्वा देवेभ्यो भवत सुप्रायणाः ॥ (*vyacasvatīrurviyā vi śrayaṃtāṃ patibhyo na janayaḥ śuṃbhamānāḥ | devīrdvāro bṛhatīrviśvaminvā devebhyo bhavata suprāyaṇāḥ ‖*) (Ṛ. Saṃ. 10-110-5 **NOTE**)
+व्यचस्वतीरुर्विया वि श्रयंतां पतिभ्यो न जनयः शुंभमानाः । देवीर्द्वारो बृहतीर्विश्वमिन्वा देवेभ्यो भवत सुप्रायणाः ॥ (*vyacasvatīrurviyā vi śrayaṃtāṃ patibhyo na janayaḥ śuṃbhamānāḥ | devīrdvāro bṛhatīrviśvaminvā devebhyo bhavata suprāyaṇāḥ ‖*) (Ṛ. Saṃ. 10-110-5)
 and explaining the word द्वार (*dvāra*), he states the difference of opinion: गृहद्वार इति कात्थक्यः । (*gṛhadvāra iti kātthakyaḥ |*) — according to Kātthakya, the house-door; अग्निरिति शाकपूणिः । (*agniriti śākapūṇiḥ |*) — according to Śākapūṇi, Agni (Ni. 8-10). In the Bṛhaddevatā:
 द्वारस्तु देव्यो याः प्रोक्ता विश्वेषां तास्तु पत्नयः । अग्नायीमनुवर्तंते तथाग्नाय्यग्निमेव च ॥ अग्नौ ध्रुवं स्थितास्तास्तु संस्तूयंतेऽग्निना सह । प्राधान्यं तासु चैवाग्ने स्तुतिष्टेव हविष्णु च ॥ (*dvārastu devyo yāḥ proktā viśveṣāṃ tāstu patnayaḥ | agnāyīmanuvartaṃte tathāgnāyyagnimeva ca ‖ agnau dhruvaṃ sthitāstāstu saṃstūyaṃte 'gninā saha | prādhānyaṃ tāsu caivāgne stutiṣṭeva haviṣṇu ca ‖*) (Bṛ. De. 3-6 to 7)
 It is said that these doors are wives of the gods; that they follow Agnāyī (Agni's wife), who follows Agni; and that, being firmly established in Agni, they are praised together with Agni. This is consistent.
@@ -22753,7 +22749,7 @@ On the use (viniyoga) of this hymn Śaunaka says in the work Ṛgvidhāna:
 बृहस्पते प्रथममिति नित्यं ज्ञानस्तुतिं जपेत् । (*bṛhaspate prathamamiti nityaṃ jñānastutiṃ japet |*)
 ज्ञानवान् भवति श्रीमाननंतां विंदते श्रियं । (*jñānavān bhavati śrīmānanaṃtāṃ viṃdate śriyaṃ |*)
 अलक्ष्मीनाशनार्थं तु पयोभक्षो भवेद्विजः ॥ (*alakṣmīnāśanārthaṃ tu payobhakṣo bhavedvijaḥ ‖*)
-(Ṛgvidhāna, adhyāya 3, śloka 9, 72-7) **NOTE**
+(Ṛgvidhāna, adhyāya 3, śloka 9, 72-7)
 If one recites daily this hymn beginning बृहस्पते (*bṛhaspate*), excellent knowledge and incomparable prosperity are obtained. A Brahmin should recite this hymn daily, living on milk alone, to destroy poverty. If he does so, poverty is destroyed and abundance of wealth results.
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)

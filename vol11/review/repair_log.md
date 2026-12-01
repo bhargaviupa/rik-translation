@@ -31,3 +31,9 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (166 entries, 21 sūktas, pp. 2–692); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (166 entries, 21 sūktas, pp. 2–692); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 33 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 5 also in second_pass/open.tsv; 94 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 92 number NOTE rows decided by reading the supplied Kannada; 2 English numbers corrected to the Kannada:
+  - Ṛ. Saṃ. 4-23-8 → Ṛ. Saṃ. 4-25-7 (Kannada ( ೬. స. ೪-೨೫-೭ ) = 4-25-7 for this Ṛk (abbreviation garbled, digits clear); English had 4-23-8)
+  - puraṃdhyā |*) (Ṛ. Saṃ. 10-65-8 → puraṃdhyā |*) (Ṛ. Saṃ. 10-65-83 (Kannada ಋ. ಸಂ. ೧೦-೬೫-೮೩ = 10-65-83 printed after this Ṛk; verse number does not fit but is applied as printed)
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 2 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+- 2026-11-29: Vol 11 "Ṛ. Saṃ. 1 6 2-3" → "1 62-3" (Kannada ೧ ೬೨-೩); "(Ṛ. Saṃ. 5-83-3" → "5-23-2" (Kannada ೫-೨೩-೨), by hand after notes_numbers_apply refused (pair rows).

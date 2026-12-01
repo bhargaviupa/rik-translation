@@ -1,0 +1,35 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada (ತೈ. ಸಂ. ೭-೪-೭-೧) equals English 7-4-7-1
+3	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+4	keep			1	Kannada (ಆ. ೬೦) equals English Ā. 60; does not fit the Anuvāda ಆ. ೮-೧ but English follows the print
+5	keep			1	Both blocks print ॥೨॥, a repeat of the previous Ṛk and a misprint between ೨ and ೪; heading 3 from the sequence stays
+6	keep			0	Kannada ೧:-೨೪. is garbled; English gives no number here
+7	keep			0	Kannada Pada ends with a garbled ೧ and the Saṃhitā has no number; heading 11 from the sequence stays
+8	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+9	keep			0	Kannada ಮ ೧೦-೧೦೭ equals English Ma 10-107
+10	keep			0	Kannada (ನಿ. ೯-೧೩) equals English Ni. 9-13
+11	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+12	keep			0	Kannada (ಅ. ೫-೨೦) equals English A. 5-20
+13	keep			0	Saṃhitā has no number and the Pada prints a doubtful ೧೦; heading 11 from the sequence stays
+14	keep			0	Kannada (ಆ ೨-೭) equals English Ā. 2-7
+15	keep			0	Kannada (ಆ. ೩-೨) equals English Ā. 3-2
+16	keep			0	Kannada (ಅ. ೩-೭) equals English A. 3-7
+17	keep			0	English (Ṛgvi. 2-23) equals the bhāṣya-block Kannada ಋಗ್ವಿ. ೨-೨೩; the Anuvāda ೨-೨೯೫ is cited elsewhere in the English
+18	keep			1	Kannada Saṃhitā prints ೧೬ and Pada ೧೩ for this Ṛk; the misprint is not followed, heading 13 stays
+19	keep			1	Kannada Pada closes ॥ ೫೨ ॥ for ೧, a misprint; heading 1 stays
+20	keep			0	Kannada (ಅ. ೪-೧೪) equals English A. 4-14
+21	keep			0	Kannada ಮ. ೧.೧-೧ equals English Ma. 1.1-1
+22	keep			0	Kannada ಋಗ್ವೇ. ೧-೧೫೨-೨ equals English Ṛgve. 1-152-2
+23	keep			1	Kannada particulars print ಸೂಕ್ತ—೮೮ equal to English Sūkta 88; does not fit the sequence (heading ೬೮) but English follows the print
+24	keep			0	Kannada particulars ಸೂಕ್ತ—೭೦ equal English Sūkta 70; the head ೨೦ is a misprint
+25	keep			0	Kannada particulars ಸೂಕ್ತ—೭೧ equal English Sūkta 71
+26	keep			0	Kannada particulars ಸೂಕ್ತ—೭೨ equal English Sūkta 72
+27	keep			0	Kannada (ನಿ. ೧-೧೯) equals English Ni. 1-19
+28	keep			0	Kannada (ನಿ. ೯-೧೯, ೨೨) equals English Ni. 9-19, 22
+29	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+30	keep			1	Saṃhitā prints ॥೧॥ and the Pada none, a misprint; heading 3 from the sequence stays
+31	keep			0	Kannada particulars ಸೂಕ್ತ- ೭ equal English Sūkta 7; the head ೨ is garbled
+32	keep			1	Kannada ವರ್ಗ—೮, ೧೯, ೨೦ as printed equal English Varga 8, 19, 20; 8 doubtful but English follows the print
+33	keep			1	Kannada particulars ಸೂಕ್ತ—೧೮ equal English Sūkta 18; the heading has ೧೭, English follows the print
+34	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept
+35	keep			0	Ṛk heading number is structural, from the sequence; not printed in the Kannada, heading kept

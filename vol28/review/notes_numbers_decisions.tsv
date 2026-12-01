@@ -1,0 +1,50 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada prints (ਪ. ਸੂ. ੪੩- ੪੪ ੪੫-੪੬) in garbled script and non-Kannada digits; English stays
+3	keep			0	same garbled print (ਪ. ਸੂ. ੪੩- ੪੪ ੪੫-੪੬); Kannada not readable as numerals; English stays
+4	keep			0	same garbled print (ਪ. ਸੂ. ੪੩- ੪੪ ੪੫-੪੬); abbreviation and numerals not readable; English stays
+5	keep			1	English 3-9 is the bhāṣya gist and equals the Sanskrit line ಆ-೩-೯; the anuvāda prints ಆ. ೭-೯ elsewhere; no change here
+6	keep			1	metre line printed ಭರದ್ವಾಜ-೧-೪, ೧೦, ೧೧ ಕ್ರಿಶ್ಚನ್ । ೪-೯ ಜಗತೀ; English follows print, garbled name
+7	keep			0	English 3-13 is the bhāṣya gist and equals the Sanskrit line ಆ-೩-೧೩; the anuvāda gives ಆ-೪-೧೩ and ಆ-೪-೧೫ elsewhere
+8	keep			0	English 6-7-4.3 = Kannada ಶತ ೬-೭-೪.೩; abbreviation question only
+9	keep			0	Kannada prints (ಕ. ಕ. ಕ. ಕ.), unreadable; English follows print
+10	keep			0	English 12-1 = Kannada ಗ. ಬಾ. ೧೨-೧
+11	keep			0	Kannada prints (ఓ-೧-೨-೪), garbled; English says printed garbled; stays
+12	keep			0	English 1-1-6.1 = Kannada ಕೈ. ಬ್ರಾ. ೧-೧-೬.೧
+13	keep			0	English 7-7-4.5 = Kannada ಶತ ೭-೭-೪.೫; word misprints are not numbers
+14	keep			0	Kannada prints ಶ. ಬ್ರಾ. ಟ-೭-೪-೧೧ (first digit garbled); English reading 6-7-4-11 stays
+15	keep			0	Kannada prints ಟ-೭-೪-೧೧ (first digit garbled), the next reference reads ೬-೭-೪-೧೨; English stays
+16	keep			0	English Ṛ. 2-4-2 = Kannada ಋ-೨-೪-೨; passage as printed
+17	keep			0	English Ai. Brā. 2-20 = Kannada (ಇ. ಬಪ್ರ. ೨-೨೦); number agrees
+18	fix	sūktas 9-99	sūktas 99-5	1	Kannada p.108 prints ಋಕ್ಸಂಹಿತೆಯಲ್ಲಿ ೯೯-೫ ಮತ್ತು ೧೦-೧೯ = 99-5 (no such sūkta, printed as is); English p.108 already says 99-5
+19	keep			0	English 3-17 = Kannada ಸುಕ್ತ-೩-೧೭
+20	keep			0	English 3-5-9 = Kannada ಋ. ಸಂ. ಭಾ. ೩-೫-೯
+21	keep			1	English 10-74-6 and 10-24.6 = Kannada ೧೦-೭೪-೬ and ೧೦-೨೪.೬ both as printed
+22	keep			1	English 16-17 = Kannada ಋ. ಸಂ. ೧೬-೧೭ as printed; incomplete reference
+23	keep			0	English 1-33-14 = Kannada ಋ-೧-೩೩ ೧೪ (space for hyphen)
+24	keep			1	English 4-85-5 = Kannada ಋ. ಸಂ. ೪-೮೫-೫ as printed; no such sūkta in Maṇḍala 4
+25	keep			0	English Ka. Brā. 10 5-4-4 = Kannada (ಕ. ಬ್ರಾ. ೧೦ ೫-೪-೪) as printed
+26	keep			0	Kannada prints (ಇ-ಇ-೪), garbled digits; English states this; stays
+27	keep			0	Kannada prints (ಇ-ಇ-ಇ), garbled; English states this; stays
+28	keep			0	English 10-91-3 = Kannada (೧೦-೯೧.-೩)
+29	keep			0	English 10-122-7 = Kannada ೧೦ ೧೨೨-೭ (space for hyphen)
+30	keep			0	English 10-51-6 to 9 = Kannada (ಋ ೯೦. ೧೦-೫೧-೬ ರಿಂದ ೯); abbreviation Ṛ. 90. as printed
+31	keep			1	Kannada prints ೭೦ twice (previous verse ೭೦, this ೭೦, next ೭೨); English (70) follows print
+32	keep			0	English 3-45 = Kannada ಬೃ. ವೇ. ೩-೪೫
+33	keep			0	Pada word question (ನಾಂ/ವಾಂ), no number; English stays
+34	keep			0	English 5-8 = Kannada (ಸ. ೫-೮)
+35	keep			0	English Ā. 2-7 = Kannada ಆ.೨-೭; ತಿಸೃಭಿಃ and ೩-೬ belong to another passage; no change
+36	keep			1	English 10 61 and 11-62 = Kannada ೧೦ ೬೧ and ೧೧-೬೨ as printed (11 is impossible)
+37	keep			0	Kannada verse has no number of its own; the heading ಋಕ್ ೭ is as supplied; English stays
+38	keep			0	Kannada verse has no number of its own; the heading ಋಕ್ ೯ is as supplied; English stays
+39	keep			0	English Sūkta 63 = Kannada ಸೂಕ್ತ ೬೩ in heading and particulars; head line ೬೦ is a misprint
+40	keep			1	English 2-7 = Kannada ಋ. ಸಂ. ೨-೭ as printed
+41	keep			1	English 5-72-2 = Kannada ಮ. ಸಂ, ೫-೭೨-೨ as printed
+42	keep			0	English 10-8.4 = Kannada ಋ. ಸಂ. ೧೦-೮.೪
+43	keep			0	English 6-74-4 = Kannada ೬-೭೪ ೪ (space for hyphen)
+44	keep			0	English 9-114-3 = Kannada ೯-೧೧೪ ೩ (space for hyphen)
+45	keep			0	Kannada prints ಋ. ಸಂ. with the number blank; English likewise has none
+46	keep			0	no Ṛk number printed in the Kannada for this verse; English has none
+47	keep			0	English 10-12 = Kannada ( సి. ೧೦-೧೨ ); number agrees, abbreviation in another script
+48	keep			0	Kannada prints ಋ. ಸಂ. ೧೦-೧೧,೦.೫ garbled; English reading 10-110-5 stays
+49	keep			1	English 72-7 = Kannada ೭೨-೭ as printed; reference cut off
+50	keep			1	English 7-1084 = Kannada ಬೃ. ೭-೧೦೮೪ as printed
