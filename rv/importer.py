@@ -129,7 +129,9 @@ def old_label(t):
     """a part label of an old English file: a line that opens in bold with the name of a part ("**॥ Pada-pāṭhaḥ ॥**", "**॥ भावार्थः ॥ — Bhāvārtha of
     Rik 84.7** *(Kannada)*", "**English Translation (the source's own, p. 12)**") -> (kind, what stands after the label on its line, text of the label) or None.
     A label of something inside the bhāṣya ("Grammar within the bhāṣya", "Grammatical tail") is no part label: it stays text of the bhāṣya."""
-    mm = re.match(r'\*\*(.{2,110}?)\*\*(.*)$', t) or re.match(r'#{4,6}\s+(.{2,110}?)()$', t)
+    pre = re.match(r'\*\([^*]*\)\*\s*(?=\*\*)', t)                              # a remark on the running head before the label: *(Header: "Maṃ. 1 A. 18 Sū. 122".)* **Special topics …**
+    pre = pre.group(0) if pre else ''; t = t[len(pre):]
+    mm = re.match(r'\*\*(.{2,240}?)\*\*(.*)$', t) or re.match(r'#{4,6}\s+(.{2,240}?)()$', t)
     if not mm: return None
     b = mm.group(1).strip(); core = re.sub(r'^[॥\s]*[ऀ-ॿ]+[ऀ-ॿ\s]*[॥\s]*[—–-]\s*', '', b)      # "॥ भावार्थः ॥ — Bhāvārtha …": the name is given twice
     core = re.sub(r'^[॥\s]+', '', core)
@@ -139,7 +141,7 @@ def old_label(t):
         if m2:
             tail = core[m2.end():]
             if re.match(r"\s*(?:['’]s\b|says|explains|cites|quotes|reads|gives|takes|has\b|here\b|and\b|[—–-]\s*\w+\s+\w+\s+\w+\s+\w+\s+\w+)", tail) and '॥' not in b: return None      # a sentence that opens with the name, not a label
-            return kind, mm.group(2).strip(), b
+            return kind, mm.group(2).strip(), b, pre.strip()
     return None
 
 def parse_old(vol, units, ref):
@@ -169,7 +171,7 @@ def parse_old(vol, units, ref):
         x = old_label(t)
         if not x and re.match(r'#{2,5}\s', t) and not PAGEHEAD.match(t) and RIKNO.search(t) and re.search(r'\s[—–]\s', t):      # "### Rik 33.5 — Vyākaraṇa-prakriyā, continued (pp. 28–30)": a heading that names one part
             tail = re.split(r'\s[—–]\s', t, 1)[1]; ks = {PARTWORD[w.lower()[:5]] for w in re.findall(r'Pada\b|Pada-p|[Bb]hāṣya|Pratipad|Bhāvārtha|English|Special Topics|[Gg]rammar|Vyākaraṇa', tail)}
-            if len(ks) == 1 and not re.search(r'Saṃhitā', tail): x = (ks.pop(), '', tail)
+            if len(ks) == 1 and not re.search(r'Saṃhitā', tail): x = (ks.pop(), '', tail, '')
         if x: lab[i] = x
         i += 1
     labs = sorted(lab)
@@ -266,7 +268,8 @@ def parse_old(vol, units, ref):
                 ensure()['en'].append(['text', '**' + ht + '**']); st['other headings kept as text'] += 1; continue
         x = lab.get(i)
         if x and rk and not unplaced:
-            kind, rest, btxt = x; o = OLD_ORDER.index(kind); inblock = None
+            kind, rest, btxt, pre = x; o = OLD_ORDER.index(kind); inblock = None
+            if pre: ensure()['en'].append(['text', pre]); st['remarks standing before a label on its line, left in the part before it'] += 1
             if kind in ('samhita', 'pada') and maxo >= OLD_ORDER.index('pratipada') and gap_after(i):      # the parts start over and a Ṛk is missing here: from here on the Ṛk is not certain
                 miss = gap_after(i); unplaced = True; head = 'Ṛk not certain (the verse of ' + ', '.join(f'{a}.{b}.{c}' for a, b, c in miss) + ' was not found in the English file)'
                 rk0 = rk; rk = None; start('unplaced', head=head, after=rk0); st['stretches not placed: the parts start over where a verse was not found'] += 1
