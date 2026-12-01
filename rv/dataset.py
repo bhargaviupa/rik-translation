@@ -19,7 +19,8 @@ RUNIN = re.compile(r'([ऀ-ॿ][ऀ-ॿ\s]*?)\s*\(\*([^*]+)\*\)\s*[—–]+\s*(.
 def fold(s):
     """the search key: Latin letters without diacritics, lower case (Savitṛ, savitr and सवितृ meet in 'savitr')"""
     s = unicodedata.normalize('NFD', s)
-    return ''.join(c for c in s if not unicodedata.combining(c)).lower()
+    s = ''.join(c for c in s if not unicodedata.combining(c)).lower()
+    return re.sub(r'[mn](?=[kgcjtdpb])', 'n', s)                 # anusvāra and the class nasal meet too: iṃdra (the edition) = indra (the reference), saṃgha = saṅgha
 
 def to_deva(kn_lines):
     return [kn2deva(l) for l in kn_lines]                    # the project's own transliteration (publish/tools/translit), as in the books
@@ -44,8 +45,9 @@ def ref_count(m, s):
         _REF[m] = c
     return _REF[m][s]
 
-def volume_rows(vol):
-    """-> (units, words) as lists of dicts, in the order of the book"""
+def volume_rows(vol, english=True):
+    """-> (units, words) as lists of dicts, in the order of the book.  english=False: the volume's English is not laid into its units (an old
+    volume, whose English file goes by pages): the units give the Sanskrit and the Kannada of each Ṛk only"""
     path = os.path.join(vol_paths(vol)['data'], 'units.jsonl')
     U = [json.loads(l) for l in open(path, encoding='utf8')]
     units, words, page, seq = [], [], None, 0; seen = collections.Counter()
@@ -56,7 +58,7 @@ def volume_rows(vol):
                 if start_page is None or not any(x[0] in ('text', 'block') for x in (u.get('kn') or [])[:(u.get('kn') or []).index(it)]): start_page = it[1]
                 page = it[1]
         kind = u['kind']; m, s, rk = u.get('m'), u.get('s'), u.get('rk')
-        en_items = u.get('en') or []
+        en_items = (u.get('en') or []) if english else []
         en = NOTE.sub('', '\n'.join(flat(en_items, 'text'))).strip()
         kn = '\n'.join(flat(u.get('kn'), 'text')).strip()
         if kind == 'samhita' and u.get('ref'): sa = list(u['ref'])
@@ -100,13 +102,17 @@ def volume_rows(vol):
                         if w.group(3).strip(): n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word=w.group(1).strip(), iast=w.group(2), meaning=w.group(3).strip(' .।')))
     return units, words
 
-ORDW = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth Eleventh Twelfth'.split())}
-def prose_rows(vol):
+ORDW = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth Eleventh Twelfth Thirteenth Fourteenth Fifteenth Sixteenth Seventeenth Eighteenth Nineteenth Twentieth'.split())}
+def prose_rows(vol, sticky=False):
     """A volume that is not cut into units (Vol 1: the Introduction and Sāyaṇa's Bhāṣya-bhūmikā are chapters of prose) is read from its cleaned
     English file publish/work/volN_clean.md, by its headings: one unit per paragraph, quotation or table, grouped by the smallest heading above it.
     The page of the Kannada edition comes from the page marks; a sūkta's Maṇḍala.Sūkta(.Ṛk) from the heading where it says so.
     -> (units, contents rows made from the headings)"""
-    L = open(os.path.join(ROOT, 'publish', 'work', f'vol{vol}_clean.md'), encoding='utf8').read().split('\n')
+    path = os.path.join(ROOT, 'publish', 'work', f'vol{vol}_clean.md')
+    if not os.path.exists(path): path = vol_paths(vol)['en']                    # no cleaned file: the English file itself, by its own headings
+    L = open(path, encoding='utf8').read().split('\n')
+    rng = volume_range(vol); M1 = rng[0][0] if len({x[0] for x in rng}) == 1 else None      # sticky (an old volume read beside its units): a heading that names
+    # the sūkta or the Ṛk ("Sūkta 21, Rik 2", "Rik 52.3", "The Third Mantra", "Ṛk 12") sets the address, and it holds until another is named
     units, contents = [], []; page = None; part = chapter = ''; stack = {}; m = s = rk = None; g = 0; n = 0; skip = False; gtitle = 'Front matter'
     def add(kind, en, sa=''):
         nonlocal n
@@ -125,7 +131,18 @@ def prose_rows(vol):
         h = re.match(r'^(#{1,6})\s+(.*?)\s*(?:\{[^}]*\})?\s*$', l)
         if h:
             lvl, t = len(h.group(1)), re.sub(r'[*_`]', '', h.group(2)).strip(); g += 1
-            if lvl == 1: part, chapter, stack = t, '', {}; m = s = rk = None
+            pg = re.match(r'(?:Printed p\.|Page)\s*(\d+)', t)
+            if pg and page != int(pg.group(1)): page = int(pg.group(1))
+            if sticky:
+                if lvl == 1: part, chapter, stack = t, '', {}
+                elif lvl == 2: chapter, stack = t, {}; skip = 'Table of Contents' in t
+                else: stack = {k: v for k, v in stack.items() if k < lvl}; stack[lvl] = t
+                a = re.search(r'S[ūŪ]KTA\s+(\d+)', t, re.I); r_ = re.search(r'\b(?:Rik|Ṛk)\s+(?:(\d+)\.)?(\d+)', t); o = re.search(r'\b(' + '|'.join(ORDW) + r')\s+Mantra\b', t)
+                if r_ and r_.group(1): a = None; s_new = int(r_.group(1))
+                else: s_new = int(a.group(1)) if a else None
+                if s_new and M1 and s_new != s and any(m_ == M1 and lo <= s_new <= (hi or 10 ** 6) for m_, lo, hi in rng): m, s, rk = M1, s_new, None
+                if s and (r_ or o): rk = int(r_.group(2)) if r_ else ORDW[o.group(1)]
+            elif lvl == 1: part, chapter, stack = t, '', {}; m = s = rk = None
             elif lvl == 2:
                 chapter, stack = t, {}; rk = None; skip = 'Table of Contents' in t
                 a = re.search(r'\(Ṛgveda (\d+)\.(\d+)\)', t); m, s = (int(a.group(1)), int(a.group(2))) if a else (None, None)
@@ -176,7 +193,7 @@ def contents_rows(vol):
     conv = lambda t: re.sub(r'⟦([^⟧]*)⟧', lambda m: to_iast(kn2deva(m.group(1))), t)
     rows, sukta = [], None
     for l in L[i + 1:]:
-        if re.match(r'^##\s', l) or re.match(r'^### Printed p\. |^#### ', l): break      # the next section (in an older file the text begins without a heading of the second level)
+        if re.match(r'^##\s', l) or re.match(r'^### (Printed p\.|Page) \d|^#### Ṛk ', l): break      # the next section (in an older file the text begins without a heading of the second level)
         l = l.strip()
         if not l: continue
         if l.startswith('#'): rows.append(dict(vol=vol, sukta=None, kind='heading', title=conv(l.lstrip('# ').strip()), page=None, unit=None)); sukta = None; continue
@@ -207,7 +224,13 @@ def build(vols):
     out = os.path.join(ROOT, 'dataset', 'out'); os.makedirs(out, exist_ok=True)
     units, words, contents, pages = [], [], [], []
     for v in vols:
-        if os.path.exists(os.path.join(vol_paths(v)['data'], 'units.jsonl')): u, w = volume_rows(v); c = contents_rows(v)
+        if os.path.exists(os.path.join(vol_paths(v)['data'], 'units.jsonl')):
+            u, w = volume_rows(v); c = contents_rows(v)
+            should = [x for x in u if x['rk'] and x['kind'] in ('pratipada', 'bhavartha')]
+            if should and sum(1 for x in should if x['en']) < 0.5 * len(should):      # an old volume: its English file goes by pages and is not laid into the units.
+                u, w = volume_rows(v, english=False); pu, pc = prose_rows(v, sticky=True)      # The units give verse, Pada, bhāṣya and the Kannada by Ṛk; the English stands beside them by its own headings
+                for x in pu: x['seq'] += len(u)
+                u += pu; c = c or pc
         else: u, c = prose_rows(v); w = []; pages += kannada_pages(v)            # no units yet: the cleaned English file by its headings; the Kannada by page
         units += u; words += w; contents += c
     topics = topic_rows(units)
@@ -298,11 +321,12 @@ def check(vols):
         rng = volume_range(v); ref = read_reference(sorted({m for m, a, b in rng})) if rng else {}
         exp = sorted(k for k in ref if any(k[0] == m and k[1] >= a and (b is None or k[1] <= b) for m, a, b in rng))
         have = collections.defaultdict(set)                                    # Ṛk -> kinds that have text
+        prose = not q("select 1 from units where vol=? and kind in ('samhita','pratipada') limit 1", v); at_prose = set()
         for m, s, rk, to, kind, en, sa, kn in q('select mandala,sukta,rk,rk_to,kind,en,sa,kn from units where vol=? and rk is not null and rk>0 and mandala is not null and sukta is not null', v):
+            if not prose and kind in ('prose', 'quote', 'table'): at_prose.add((m, s, rk)); continue      # English beside the units, by its own headings
             for r in range(rk, (to or rk) + 1): have[(m, s, r)].add(kind); have[(m, s, r)].update({kind + ':en'} if en else ())
         found = sorted(have); missing = [k for k in exp if k not in have]; extra = [k for k in found if k not in set(exp)]
         f = lambda ks: ', '.join(f'{m}.{s}.{r}' for m, s, r in ks[:60]) + (f' … ({len(ks)})' if len(ks) > 60 else '')
-        prose = not q("select 1 from units where vol=? and kind in ('samhita','pratipada') limit 1", v)
         print(f'\n== Vol {v}: {"prose reader (cleaned English file by headings)" if prose else "units"}; range {rng}')
         print(f'Ṛks: expected {len(exp)} (reference), found {len(found)}; missing {len(missing)}' + (': ' + f(missing) if missing else '') + f'; extra {len(extra)}' + (': ' + f(extra) if extra else ''))
         lack = {}
@@ -311,7 +335,9 @@ def check(vols):
             for kind in ('pratipada', 'bhavartha'): lack[kind + ' in English'] = [k for k in found if kind in have[k] and kind + ':en' not in have[k]]
             lack['summary of the bhāṣya'] = [k for k in found if 'summary' not in have[k]]
             for kind, ks in lack.items(): print(f'  Ṛks without {kind}: {len(ks)}' + (f' ({100 - 100 * len(ks) / max(1, len(found)):.1f}% have it)' if ks else '') + (': ' + f(ks) if ks else ''))
-        should = q("select count(*), sum(en<>'') from units where vol=? and kind not in ('samhita','pada','bhashya','english') and (kn<>'' or en<>'')", v)[0]
+        should = q("select count(*), sum(en<>'') from units where vol=? and kind not in ('samhita','pada','bhashya','english','prose','quote','table') and (kn<>'' or en<>'')", v)[0] if not prose else q("select count(*), sum(en<>'') from units where vol=? and (kn<>'' or en<>'')", v)[0]
+        hybrid = not prose and bool(q("select 1 from units where vol=? and kind='prose' and id like '%.g%' limit 1", v))
+        if hybrid: print(f'English not laid into the units (the English file goes by pages): it is in beside them at prose level, {q("select count(*) from units where vol=? and kind in (chr(112)||chr(114)||chr(111)||chr(115)||chr(101),chr(113)||chr(117)||chr(111)||chr(116)||chr(101),chr(116)||chr(97)||chr(98)||chr(108)||chr(101))".replace("chr(112)||chr(114)||chr(111)||chr(115)||chr(101)", "\'prose\'").replace("chr(113)||chr(117)||chr(111)||chr(116)||chr(101)", "\'quote\'").replace("chr(116)||chr(97)||chr(98)||chr(108)||chr(101)", "\'table\'"), v)[0][0]} rows; a heading names the Ṛk for {len(at_prose & set(found))} of the {len(found)} Ṛks found')
         nw = q('select count(*) from words where vol=?', v)[0][0]; nc = q('select count(*) from contents where vol=?', v)[0][0]
         notes = q('select sum(open_notes) from units where vol=?', v)[0][0] or 0
         print(f'units {n_units}; units that should have English {should[0]}, with English {should[1] or 0}; words {nw}; contents rows {nc}; open notes {notes}')
@@ -326,6 +352,6 @@ def check(vols):
             for name, text in (('Latin', lat), ('Devanagari', dv), ('Kannada', deva2kn(dv))):
                 hits = [r for r in query(text, 2000) if r[0].startswith(f'{v}.')]; ok.append(f'{name} "{text}" {len(hits)}')
         print('search: ' + ('; '.join(ok) if ok else 'no word to try'))
-        pct = min([100 - 100 * len(lack[k]) / max(1, len(found)) for k in PARTS if k in lack] or [0])
+        pct = min([100 - 100 * len(lack[k]) / max(1, len(found)) for k in PARTS + ['pratipada in English', 'bhavartha in English'] if k in lack] or [0])
         state = 'prose only' if prose else ('finished' if not missing and not extra and pct >= 95 else 'partial')
-        print(f'ROW | {v} | {"prose" if prose else "units"} | {len(exp)} / {len(found)} | {n_units} | {should[1] or 0} of {should[0]} | {nw} | {nc} | {notes} | {state} |')
+        print(f'ROW | {v} | {"prose" if prose else "units + prose" if hybrid else "units"} | {len(exp)} / {len(found)} | {n_units} | {should[1] or 0} of {should[0]} | {nw} | {nc} | {notes} | {state} |')

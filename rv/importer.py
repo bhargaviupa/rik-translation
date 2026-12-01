@@ -118,6 +118,8 @@ def letters(lines): return canon(' '.join(lines))
 
 def run(vol):
     P = vol_paths(vol); units = load_units(vol); pieces, st = parse_en(vol, {u['m'] for u in units if u.get('m') and u.get('s')}, {(u['m'], u['s'], u['rk']) for u in units if u.get('rk')}, list(dict.fromkeys((u['m'], u['s']) for u in units if u.get('s') and u.get('m'))))
+    if not any(p['rk'] for p in pieces):                                       # an old English file that goes by pages, without Ṛk headings: nothing can be laid into the units
+        st['paragraphs of an English file without Ṛk headings, not laid into the units (the dataset reads that file by its own headings)'] = sum(1 for p in pieces for it in p['en'] if it[0] == 'text'); pieces = []
     by = {}
     for u in units: by.setdefault((u['m'], u['s'], u['rk'], u['kind']), u); u['en'] = []; u['notes'] = []
     orphans = []; made = 0; nolabel = []

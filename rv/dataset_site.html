@@ -92,7 +92,7 @@ function devaKey(s) {
   return o;
 }
 const kn2dv = s => s.replace(/[ಀ-೿]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x380));
-const fold = s => devaKey(kn2dv(s)).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const fold = s => devaKey(kn2dv(s)).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[mn](?=[kgcjtdpb])/g, 'n');
 const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 // ---- data: [id, mandala, sukta, rk, kind, page, title, en, sa, tags]
 const U = D.units.map((u, i) => ({i, id:u[0], vol:+u[0].split('.')[0], m:u[1], s:u[2], rk:u[3], kind:u[4], page:u[5], title:u[6], en:u[7], sa:u[8], tags:u[9], grp:u[10], label:u[11], gtitle:u[12], key:null}));

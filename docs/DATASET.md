@@ -10,7 +10,7 @@ Wikisource can all be made. Pilot on Vol 17. Design: `docs/DESIGN.md` §2 ("the 
 volume is changed, and nothing is typed: the text comes from the units, the Sanskrit from the reference verse or the edition's block through the
 project's own transliteration (`publish/tools/translit`).
 
-## Two kinds of volume
+## Three kinds of volume
 - **A volume cut into units** (`volN/data/units.jsonl`; Vol 17): one row per part of a Ṛk, as below.
 - **A volume without units** (Vol 1: the Introduction and Sāyaṇa's Bhāṣya-bhūmikā are chapters of prose) is read from its cleaned English file
   `publish/work/volN_clean.md` by its headings: one row per paragraph (`prose`), quotation (`quote`: the Sanskrit in `sa`, its transliteration and
@@ -18,6 +18,16 @@ project's own transliteration (`publish/tools/translit`).
   the headings themselves (parts, chapters, first-level sections). Its Kannada stands by page in the table `pages`. Where a heading names the
   sūkta ("(Ṛgveda 1.1)") and the Ṛk ("The Fourth Mantra") the rows carry the address; in Vol 1 only some Ṛks have a heading of their own
   (1.1: Ṛks 1, 2, 4, 7; 1.2: all nine), so the text of the others stands under the Ṛk before them.
+
+- **An old volume (2–10): units and prose side by side.** Its Kannada file is cut into units like any other (the headings found from the
+  verses), so every Ṛk has its verse, Pada, bhāṣya and the Kannada of the word meanings, gist, notes and grammar under its address. Its English
+  file goes by pages and is not laid into the units (`rv import` lays nothing when the file has no Ṛk headings); the dataset reads it by its own
+  headings, as for a prose volume, from `publish/work/volN_clean.md` or, where that is missing, from the English file itself. A heading that
+  names the sūkta or the Ṛk ("Sūkta 21, Rik 2", "Rik 52.3", "The Third Mantra", "Ṛk 12") gives the rows under it that address until another is
+  named. `rv dataset` chooses this by itself when fewer than half of a volume's word meanings and gists have English in the units.
+- **Other kinds of unit:** `mandala` (the introduction to a Maṇḍala that begins inside a volume; id `18.5.000.00.mandala`), and the Pariśiṣṭa
+  after a sūkta (kind `appendix` in the units; in the database prose rows of the group "Pariśiṣṭa after Maṇḍala 5 · Sūkta 87"). Verses the
+  edition prints after a sūkta under a further number (10.142 "9") carry no Ṛk address ("RV 10.142 · Pariśiṣṭa").
 
 ## Check it
 `python3 -m rv dataset-check N …` (after `rv dataset`) compares each volume in the database with the reference text: the Ṛks expected for the
@@ -39,7 +49,7 @@ Its last line is the volume's row of `docs/DATASET_STATUS.md`.
 - **Layers stay apart** (`sa` Sanskrit, `kn` the edition's Kannada, `en` our English): their sources and licences differ. Before anything is
   published, the rights of each layer must be settled (`publish/release.json`); a release would leave out units with `open_notes` > 0 or mark them.
 - **Search in any script:** `key` holds the text in Latin letters without diacritics; a query typed in Devanagari, Kannada or Latin is brought to
-  the same form (`dataset.query('ಗಾಯತ್ರೀ')` = `query('gayatri')` = `query('गायत्री')`). Parts of words match (a word inside a sandhi).
+  the same form (`dataset.query('ಗಾಯತ್ರೀ')` = `query('gayatri')` = `query('गायत्री')`). Parts of words match (a word inside a sandhi). Anusvāra and the class nasal before a consonant are one letter for the search (the edition writes iṃdra, the reference verse indra).
 - **Topics** are set by the word list `rv/topics.tsv` (tag, category, pattern on the diacritic-free English): mechanical, they show where a
   subject is mentioned, not what a note is about. A proper tagging (by a reader, per note) is a later step; the list is the place to extend.
 - The mark of an open question (`⟨NOTE:n⟩`) never enters the dataset's text.
