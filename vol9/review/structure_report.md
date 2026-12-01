@@ -31,13 +31,14 @@ Units: 1074 (bhashya 131, bhavartha 134, english 135, grammar 133, intro 9, pada
 - sūktas in the volume: 9; with every reference verse present once, in order: 9
 - Kannada verse words replaced: 94
 - Kannada verse: a correction that would cross a line, left: 8
+- Kannada verse: words could not be counted off against the comparison, left as supplied: 10
 - Kannada verses corrected from the reference: 73
 - Saṃhitā units: 135
-- differing places: by rule: the reference is taken as correct: 42
-- differing places: the Pada-pāṭha or the word meanings have the reference form: 62
-- does not look like the reference verse of its number: 14
-- equal to the reference (letters; spelling habits apart): 43
-- places that differ in spelling habit only (not listed): 35
-- same verse, letters differ: 78
+- differing places: by rule: the reference is taken as correct: 51
+- differing places: the Pada-pāṭha or the word meanings have the reference form: 67
+- does not look like the reference verse of its number: 1
+- equal to the reference (letters; spelling habits apart): 46
+- places that differ in spelling habit only (not listed): 39
+- same verse, letters differ: 88
 
 Every differing place is a row of `review/source_faults.tsv` (column "decision" for the editor).
