@@ -176,7 +176,7 @@ def contents_rows(vol):
     conv = lambda t: re.sub(r'⟦([^⟧]*)⟧', lambda m: to_iast(kn2deva(m.group(1))), t)
     rows, sukta = [], None
     for l in L[i + 1:]:
-        if re.match(r'^##\s', l): break
+        if re.match(r'^##\s', l) or re.match(r'^### Printed p\. |^#### ', l): break      # the next section (in an older file the text begins without a heading of the second level)
         l = l.strip()
         if not l: continue
         if l.startswith('#'): rows.append(dict(vol=vol, sukta=None, kind='heading', title=conv(l.lstrip('# ').strip()), page=None, unit=None)); sukta = None; continue
@@ -282,7 +282,7 @@ def volume_range(vol):
     try: line = json.load(open(os.path.join(vol_paths(vol)['dir'], 'pubcfg.json'), encoding='utf8')).get('range_line') or ''
     except OSError: return []
     out = []
-    for m in re.finditer(r'Maṇḍala (\d+) · Sūktas? (\d+)(?:–(\d+))?(\s*–\s*Maṇḍala)?', line):
+    for m in re.finditer(r'Maṇḍala (\d+) · Sūktas? (\d+)(?:–(\d+))?(?=(\s*–\s*Maṇḍala)?)', line):
         a = int(m.group(2)); out.append([int(m.group(1)), a, int(m.group(3)) if m.group(3) else (None if m.group(4) else a)])
     if len(out) == 2 and out[0][2] is None: out[1] = [out[1][0], 1, out[1][1]]      # "… Sūkta 184 – Maṇḍala 2 · Sūkta 23": from the one to the other
     return [tuple(x) for x in out]
@@ -298,7 +298,7 @@ def check(vols):
         rng = volume_range(v); ref = read_reference(sorted({m for m, a, b in rng})) if rng else {}
         exp = sorted(k for k in ref if any(k[0] == m and k[1] >= a and (b is None or k[1] <= b) for m, a, b in rng))
         have = collections.defaultdict(set)                                    # Ṛk -> kinds that have text
-        for m, s, rk, to, kind, en, sa, kn in q('select mandala,sukta,rk,rk_to,kind,en,sa,kn from units where vol=? and rk is not null and rk>0', v):
+        for m, s, rk, to, kind, en, sa, kn in q('select mandala,sukta,rk,rk_to,kind,en,sa,kn from units where vol=? and rk is not null and rk>0 and mandala is not null and sukta is not null', v):
             for r in range(rk, (to or rk) + 1): have[(m, s, r)].add(kind); have[(m, s, r)].update({kind + ':en'} if en else ())
         found = sorted(have); missing = [k for k in exp if k not in have]; extra = [k for k in found if k not in set(exp)]
         f = lambda ks: ', '.join(f'{m}.{s}.{r}' for m, s, r in ks[:60]) + (f' … ({len(ks)})' if len(ks) > 60 else '')

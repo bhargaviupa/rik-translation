@@ -11,7 +11,7 @@ HEAD = [('संहितापाठः', 'samhita'), ('पदपाठः', 'p
 NOTE = '⟨NOTE⟩'
 ORD = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth'.split())}
 
-def parse_en(vol, mandalas=(), have=None):
+def parse_en(vol, mandalas=(), have=None, order=()):
     """-> ordered list of pieces {m, s, rk, kind, en: [items]}; item = ['text', line] | ['block', [Devanagari lines]] | ['label', name]."""
     L = open(vol_paths(vol)['en'], encoding='utf8').read().split('\n'); pieces = []; cur = None; m = s = rk = None; last = {}; st = collections.Counter()
     def start(kind):
@@ -26,6 +26,11 @@ def parse_en(vol, mandalas=(), have=None):
         for k, v in HEAD:
             if k in text: return v
     inblock = None; nn = [0]; loose_notes = []; appendix = False
+    si = [-1]; last_rk = {}                                                   # the volume's sūktas in order (from the units): for an English file whose sūktas are not all headed
+    for (m_, s_, r_) in have or (): last_rk[(m_, s_)] = max(last_rk.get((m_, s_), 0), r_)
+    def enter(m_, s_):
+        if (m_, s_) in order: si[0] = order.index((m_, s_))
+    def nxt_sukta(): return order[si[0] + 1] if si[0] + 1 < len(order) else None
     def piece_of(kind):                                                       # the piece of this Ṛk and kind (made if it is not there yet)
         nonlocal cur
         prev = next((p for p in reversed(pieces) if (p['m'], p['s'], p['rk'], p['kind']) == (m, s, rk, kind)), None) if rk else None
@@ -71,10 +76,18 @@ def parse_en(vol, mandalas=(), have=None):
             s, m_, rk = int(mm.group(1)), int(mm.group(2)), None
             if mandalas and m_ not in mandalas and m in mandalas: st['sūkta headings with a Maṇḍala the volume has not, given the Maṇḍala before them'] += 1
             else: m = m_
-            start('intro'); continue
+            enter(m, s); start('intro'); continue
+        mm = re.match(r'## Sūkta (\d+)\s*$', t) or re.fullmatch(r'\*\*Sūkta\s*[—–-]?\s*(\d+)\*\*.*', t)
+        if mm and nxt_sukta() and nxt_sukta()[1] == int(mm.group(1)):          # a sūkta headed without its Maṇḍala, or only by the bold line "Sūkta—184" (older volumes): the next sūkta of the volume
+            m, s = nxt_sukta(); rk = None; appendix = False; enter(m, s); start('intro'); st['sūktas of the English file entered by a heading without Maṇḍala or a bold "Sūkta—N" line'] += 1; continue
         mm = re.match(r'#### Ṛk (\d+)(.*)$', t)
         if mm:
             n_ = int(mm.group(1))
+            if n_ == 1 and 'contin' not in mm.group(2) and rk and rk > 1 and nxt_sukta() and rk >= last_rk.get((m, s), 10 ** 6) - 1 and any((pp['m'], pp['s'], pp['rk']) == (m, s, 1) for pp in pieces):
+                m, s = nxt_sukta(); rk = None; appendix = False; enter(m, s); start('intro')      # Ṛk 1 again after the last Ṛk of a sūkta and no sūkta heading: the next sūkta of the volume begins
+                st['sūktas of the English file entered at "Ṛk 1" (no sūkta heading)'] += 1
+            elif s is None and m is not None and si[0] >= 0 and nxt_sukta() and nxt_sukta()[0] == m:      # a Ṛk right after the introduction to a new Maṇḍala, its first sūkta not headed
+                m, s = nxt_sukta(); rk = None; appendix = False; enter(m, s); start('intro'); st['sūktas of the English file entered at "Ṛk 1" (no sūkta heading)'] += 1
             if n_ == rk and 'contin' not in mm.group(2) and (have is None or (m, s, n_ + 1) in have) and any(pp['kind'] == 'samhita' and (pp['m'], pp['s'], pp['rk']) == (m, s, n_) for pp in pieces):
                 nxt = next((x.strip() for x in L[i + 1:i + 8] if x.strip()), '')      # the same number a second time, and a verse under it again: the next Ṛk (a misprinted verse number kept by the translator)
                 if re.match(r'#{5,6} ', nxt) and kind_of(nxt) == 'samhita': n_ += 1; st['Ṛk headings with the number of the Ṛk before them and a verse of their own, taken as the next Ṛk'] += 1
@@ -104,7 +117,7 @@ def parse_en(vol, mandalas=(), have=None):
 def letters(lines): return canon(' '.join(lines))
 
 def run(vol):
-    P = vol_paths(vol); units = load_units(vol); pieces, st = parse_en(vol, {u['m'] for u in units if u.get('m') and u.get('s')}, {(u['m'], u['s'], u['rk']) for u in units if u.get('rk')})
+    P = vol_paths(vol); units = load_units(vol); pieces, st = parse_en(vol, {u['m'] for u in units if u.get('m') and u.get('s')}, {(u['m'], u['s'], u['rk']) for u in units if u.get('rk')}, list(dict.fromkeys((u['m'], u['s']) for u in units if u.get('s') and u.get('m'))))
     by = {}
     for u in units: by.setdefault((u['m'], u['s'], u['rk'], u['kind']), u); u['en'] = []; u['notes'] = []
     orphans = []; made = 0; nolabel = []
