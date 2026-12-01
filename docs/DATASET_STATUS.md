@@ -5,7 +5,7 @@
 reference text (`refs/mandala`) for the range of `volN/pubcfg.json`. "With English" = units that should have English (all kinds except verse,
 Pada, bhāṣya block and the edition's own English) and have it. Order of work: 17 → 19, 20, 21, 11 → 18, 22–30 → 12–16 → 2–10 → 1.*
 
-**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 26 27 28 29 1`
+**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 26 27 28 29 30 1`
 
 | Vol | reader | Ṛks expected / found | units | with English | words | contents rows | open notes | state | what is missing and why |
 |---|---|---|---|---|---|---|---|---|---|
@@ -23,10 +23,11 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 | 27 | units | 579 / 578 | 4250 | 1940 of 1941 | 8143 | 207 | 481 | finished | **10.10.4: its Saṃhitā and Pada are missing in the supplied text** (`vol27/STATUS.md`), so it has no heading; what the text has of it stands under 10.10.3. No Pada label for 9.109.1; no bhāṣya for 9.103.4, 9.110.7. 34 parts have English but no Kannada label. The introduction to Maṇḍala 10 is a unit of its own. |
 | 28 | units | 342 / 342 | 2498 | 1131 of 1134 | 5149 | 189 | 171 | finished | No Pada label for 10.44.5, 10.71.9; no bhāṣya and word meanings for 10.45.10; no gist for 10.42.6, 10.45.10. Kannada without English (not translated): word meanings and gist of 10.60.12, Special Topics of 10.69.12. One English paragraph under a "Special Topics" heading before the first sūkta is not placed. The bhāṣya blocks of the English file differ from the source in 27 Ṛks (the blocks are not taken over; the source is used). |
 | 29 | units | 308 / 308 | 2288 | 1057 of 1057 | 4386 | 196 | 481 | finished | No Pada label in the supplied text for 10.91.4. |
+| 30 | units | 679 / 679 | 5045 | 2324 of 2329 | 9288 | 304 | 320 | finished | The supplementary verses printed after 10.142 under the number 9 are in without a Ṛk address ("RV 10.142 · Pariśiṣṭa"). No Pada label for 10.95.17; no word meanings for 10.135.3–5, 10.135.7, 10.177.3. Kannada without English (not translated): gist of 10.96.8 and 10.162.4; word meanings, gist and Special Topics of 10.110.10. One Ṛk heading renumbered from the verse. |
 | 1 | prose | 18 / 13 | 4795 | 4733 of 4733 | 0 | 233 | 0 | prose only | Its nature: chapters. 1.1.3, 5, 6, 8, 9 have no heading of their own in the English file (their text stands under the Ṛk before). To be revisited last. |
 
 ## Next volume
-30
+12
 
 ## Log of tool changes
 - **Dec 1 2026 — why half of the units of Vols 19, 20, 21 had no address.** The Kannada files of Vols 14, 19, 20, 21 and 26 have no
@@ -48,3 +49,4 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 - **Dec 1 2026 — `rv/structure.py`:** a line "…ನೆಯ ಮಂಡಲವು" opens the Maṇḍala introduction only when no Ṛk heading follows it before the next sūkta heading (in Vol 23 the line also stands inside 7.104, and 7.104.21–25 had lost their sūkta).
 - **Dec 1 2026 — `rv/importer.py`, report only:** "not placed" counted every paragraph that a list form of an abbreviation had changed (71 in Vol 25); it now counts before those changes. The units are the same.
 - **Dec 1 2026 — `rv/importer.py`:** the rule for a repeated Ṛk number applies only when the next Ṛk is in the units (9.78 has five verses; the second "Ṛk 5" of the English stays in 5).
+- **Dec 1 2026 — `rv/dataset.py`:** units under a Ṛk number beyond the reference's last verse of the sūkta (the Pariśiṣṭa verses printed after 10.142 as "Ṛk 9") get no Ṛk address; they are shown as "RV 10.142 · Pariśiṣṭa".

@@ -33,6 +33,15 @@ def flat(items, want):
         elif it[0] == 'block' and want == 'block': out += it[1]
     return out
 
+_REF = {}
+def ref_count(m, s):
+    """number of verses of sūkta m.s in the reference text (0: the reference has no such sūkta)"""
+    if m not in _REF:
+        c = collections.Counter()
+        for (m_, s_, r_) in read_reference([m]): c[s_] = max(c[s_], r_)
+        _REF[m] = c
+    return _REF[m][s]
+
 def volume_rows(vol):
     """-> (units, words) as lists of dicts, in the order of the book"""
     path = os.path.join(vol_paths(vol)['data'], 'units.jsonl')
@@ -69,7 +78,9 @@ def volume_rows(vol):
         if kind == 'vishesha' and en:                                            # a special-topic note opens with the word it discusses: "Indra—The commentator …"
             t = re.match(r'^\s*(.{2,60}?)\s*[—–]\s*\S', en)
             if t and '.' not in t.group(1): title = re.sub(r'\s*\(\*[^)]*\*\)', '', t.group(1)).strip()
-        if kind == 'mandala': g_ = dict(grp=f'{vol}:{m}.intro', label=f'Maṇḍala {m} · Vol {vol}', gtitle=f'Maṇḍala {m} · introduction')
+        if rk and m and s and 0 < ref_count(m, s) < rk:                           # verses the edition prints after a sūkta under a further number (Pariśiṣṭa): not a Ṛk of the Saṃhitā, so no Ṛk address
+            g_ = dict(rk=None, rk_to=None, grp=f'{vol}:{m}.{s}.x{rk}', label=f'RV {m}.{s} · Pariśiṣṭa', gtitle=f'Maṇḍala {m} · Sūkta {s} · supplementary verses (Pariśiṣṭa), printed as Ṛk {rk}')
+        elif kind == 'mandala': g_ = dict(grp=f'{vol}:{m}.intro', label=f'Maṇḍala {m} · Vol {vol}', gtitle=f'Maṇḍala {m} · introduction')
         else: g_ = None
         units.append(dict(id=uid, rk_to=to, vol=vol, mandala=m, sukta=s, rk=rk, kind=kind, seq=seq, page=start_page, title=title, en=en, sa=sa,
                           sa_iast=to_iast(sa) if sa else '', kn=kn, state=u.get('state') or '', open_notes=len(u.get('notes') or []),
@@ -77,7 +88,7 @@ def volume_rows(vol):
                           gtitle=(f'Maṇḍala {m} · Sūkta {s}' + (f' · Ṛk {rks}' if rk else ' · introduction')) if m else 'Front matter'))
         if g_: units[-1].update(g_)
         if kind == 'pratipada':
-            n = 0
+            n = 0; rk = units[-1]['rk']
             for line in flat(en_items, 'text'):
                 w = WORD.match(NOTE.sub('', line).strip())
                 if w: n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word=w.group(1), iast=w.group(2), meaning=w.group(3).strip()))
