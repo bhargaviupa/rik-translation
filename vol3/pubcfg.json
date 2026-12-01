@@ -2,9 +2,9 @@
  "vol": 3,
  "range_line": "Maṇḍala 1 · Sūktas 20–32",
  "adhyaya_line": "Second Adhyāya of the First Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>Śrī Śāradā Press, Mysore",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied]",
  "year": "",
- "press": "Śrī Śāradā Press, Mysore",
+ "press": "",
  "kannada_md": "vol3/Rigveda_Samhita_Vol3_Kannada_Text.md",
  "out": "vol3_full",
  "kannada_only": true,
@@ -18,5 +18,6 @@
    "",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "press_original": "Śrī Śāradā Press, Mysore"
 }
