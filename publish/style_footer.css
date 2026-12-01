@@ -79,3 +79,10 @@ h1, h2, h3, h4, h5, table.contents, blockquote .dv, blockquote em.iast, .titlepa
 
 /* the four bodies the front pages take from the volume (printfix.mark_slots): no box, nothing changes in the book while the embedder is off */
 .slot { display: contents; }
+
+/* A4 rule 23 (user, Dec 1 2026): no empty page anywhere; a part, sūkta or front page starts on the next page, not the next right-hand page */
+.fm.recto, .fm.verso, .fm-bodystart, .fm-first, h1.part, h2.part, h2.sukta, h1.appendix { break-before: page !important; page-break-before: always !important; }
+/* A4 rules 26-27: the titles of the sections of a Ṛk; Word Meaning one entry per line */
+p.rik-title { text-align: center; font-weight: 700; margin: 1em 0 .4em; }
+ul.wm { list-style: none; margin: 0 0 .8em; padding: 0; }
+ul.wm li { margin: 0 0 .25em 1.2em; text-indent: -1.2em; text-align: left; }
