@@ -5,16 +5,17 @@
 reference text (`refs/mandala`) for the range of `volN/pubcfg.json`. "With English" = units that should have English (all kinds except verse,
 Pada, bhāṣya block and the edition's own English) and have it. Order of work: 17 → 19, 20, 21, 11 → 18, 22–30 → 12–16 → 2–10 → 1.*
 
-**Build all finished volumes:** `python3 -m rv dataset 17 19` (add each volume of the table).
+**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 1`
 
 | Vol | reader | Ṛks expected / found | units | with English | words | contents rows | open notes | state | what is missing and why |
 |---|---|---|---|---|---|---|---|---|---|
 | 17 | units | 441 / 441 | 3390 | 1626 of 1626 | 6304 | 313 | 471 | finished | Gist of 4.16.20 not in the supplied text (1 Ṛk). Units are those committed on Nov 29 (not rebuilt: the English file has changed since, 473 marks now; a rebuild gives the same counts but would drop 47 carried-out decisions of `data/import_fixes.json`, so it waits for whoever keeps that file). |
 | 19 | units | 478 / 478 | 3592 | 1688 of 1688 | 6619 | 242 | 598 | finished | 5.24.1–2 and 5.24.3–4 are printed as one verse each (two units with `rk_to`). English heading "Ṛk 84" in 5.54 (misprinted verse number kept) placed as Ṛk 14 by position. |
+| 20 | units | 469 / 469 | 4515 | 2644 of 2644 | 6598 | 338 | 408 | finished | No Pada label in the supplied text for 6.5.7, 6.10.5, 6.18.13, 6.19.1, 6.23.10; no gist for 6.6.7, 6.10.3, 6.12.1, 6.16.10, 6.23.10, 6.26.1. The Pariśiṣṭa after 5.87 (pp. 263 ff.) is in as prose (1,035 rows, not Ṛks). 29 parts have English but no Kannada label (list: `vol20/review/import_report.md`). |
 | 1 | prose | 18 / 13 | 4795 | 4733 of 4733 | 0 | 233 | 0 | prose only | Its nature: chapters. 1.1.3, 5, 6, 8, 9 have no heading of their own in the English file (their text stands under the Ṛk before). To be revisited last. |
 
 ## Next volume
-20
+21
 
 ## Log of tool changes
 - **Dec 1 2026 — why half of the units of Vols 19, 20, 21 had no address.** The Kannada files of Vols 14, 19, 20, 21 and 26 have no
@@ -28,3 +29,4 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 - **Dec 1 2026 — `rv/dataset.py`:** unit ids made unique (`~2`); column `rk_to`; one page per volume (`volN.html`) and a light `index.html`
   (`rv/dataset_index.html`); new verb `python3 -m rv dataset-check N …`. Pages checked in Chromium (Playwright) at 390 px and 1280 px: no console
   error, no sideways scroll (two were found and repaired in `rv/dataset_site.html`: the Words table and long transliterated words in the reader).
+- **Dec 1 2026 — the Pariśiṣṭa (Vol 20, after 5.87).** Its mantras carried Ṛk numbers 1–16 in the English and no heading in the Kannada, so they fell into the units of 5.87 (7 "extra" Ṛks 5.87.10–16, and the Kannada of the whole section inside 5.87.9). `rv structure` and `rv import` now open one unit of kind `appendix` at the heading "ಪರಿಶಿಷ್ಟಮಂತ್ರಗಳು" / "**Pariśiṣṭa Mantras**" that runs to the next sūkta; the dataset shows it as prose rows (group "Pariśiṣṭa after Maṇḍala 5 · Sūkta 87"). Vol 17 unchanged by the tool, Vol 19 identical.

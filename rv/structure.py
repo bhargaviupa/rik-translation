@@ -11,6 +11,7 @@ LABELS = {'ಸಂಹಿತಾಪಾಠಃ': 'samhita', 'ಪದಪಾಠಃ': 'pa
 STRAY = re.compile(r'[-–—_.:;,|\s0-9೦-೯]*[0-9೦-೯_][-–—_.:;,|\s0-9೦-೯]*')      # a loose figure or an ornament line: no letter in it
 STRAY_LATIN = re.compile(r'[A-Za-z0-9\-]{1,8}')                                  # a short Latin scrap in Kannada text (page signature misread)
 ORDER = ['intro', 'samhita', 'pada', 'bhashya', 'summary', 'pratipada', 'bhavartha', 'english', 'vishesha', 'grammar']
+APPENDIX = re.compile(r'ಪರಿಶಿಷ್ಟಮಂತ್ರಗಳು\s*[.।]?')                       # the heading of the Pariśiṣṭa mantras printed after a Maṇḍala: no Ṛks of the Saṃhitā follow until the next sūkta
 TITLE = re.compile(r'\s*\S+(\s+\S+)?\s+ಸೂಕ್ತವು\s*[.।]?\s*')            # the sūkta's title line: an ordinal and 'sūktavu', nothing else
 
 ORDINAL_TITLE = re.compile(r'(\S+\s+){0,3}\S*ನೆಯ\s+ಸೂಕ್ತ(ವು)?\s*[.।]?')      # "ಐದನೆಯ ಮಂಡಲದ ಒಂಭತ್ತನೆಯ ಸೂಕ್ತವು.": a title line, also with the Maṇḍala before it
@@ -118,7 +119,7 @@ def parse_kn(vol, ref=None):
     if os.path.exists(sp):
         for r in list(csv.reader(open(sp, encoding='utf8'), delimiter='\t'))[1:]:
             if len(r) >= 3: sfix[(r[0].strip(), r[1].strip())] = r[2].strip()
-    units = []; cur = None; m = s = rk = rk_to = None; expect_head = False; lastpage = None; pending = None      # pending: the introduction of the next sūkta, begun at its title line
+    units = []; cur = None; m = s = rk = rk_to = None; appendix = False; expect_head = False; lastpage = None; pending = None      # pending: the introduction of the next sūkta, begun at its title line
     def start(kind):
         nonlocal cur
         cur = dict(kind=kind, m=m, s=s, rk=rk, kn=[]); units.append(cur)
@@ -143,19 +144,20 @@ def parse_kn(vol, ref=None):
         if mm: m = int(mm.group(1).translate(KD)); continue
         mm = re.match(r'## ಸೂಕ್ತ ([೦-೯]+) \(ಮಂಡಲ ([೦-೯]+)\)', t)
         if mm:
-            s = int(mm.group(1).translate(KD)); m = int(mm.group(2).translate(KD)); rk = None; st['sūktas'] += 1
+            s = int(mm.group(1).translate(KD)); m = int(mm.group(2).translate(KD)); rk = None; appendix = False; st['sūktas'] += 1
             if pending is not None: pending['m'], pending['s'] = m, s; cur = pending; pending = None; st['sūkta introductions begun at their title line'] += 1
             else: start('intro')
             continue
         if t == '## ಪೀಠಿಕೆ': start('front'); cur['kind'] = 'preface'; continue
         mm = re.match(r'#### ಋಕ್ ([೦-೯]+)(?:\s*[-–]\s*([೦-೯]+))?', t)
+        if mm and appendix: ensure()['kn'].append(['text', l.rstrip()]); continue      # a mantra number inside the Pariśiṣṭa is text of the Pariśiṣṭa
         if mm: rk = int(mm.group(1).translate(KD)); rk_to = int(mm.group(2).translate(KD)) if mm.group(2) else None; cur = None; st['Ṛk headings'] += 1; continue
         fx = sfix.get((f'{m}.{s}.{rk}', t))
         mm = re.fullmatch(r'\*([^*\[\]]+?)[.:]?\*', t)
         if (mm and mm.group(1).strip() in LABELS) or (fx and fx.startswith('label:')):
             kind = fx[6:] if fx else LABELS[mm.group(1).strip()]; st['label ' + kind] += 1
             if fx: st['labels restored from the corrections list (data/source_fixes.tsv)'] += 1
-            if pending is not None or (cur is not None and cur['kind'] == 'intro' and rk is None): ensure()['kn'].append(['label', kind]); continue      # a label inside a sūkta's introduction (Sāyaṇa's introductory block)
+            if appendix or pending is not None or (cur is not None and cur['kind'] == 'intro' and rk is None): ensure()['kn'].append(['label', kind]); continue      # a label inside a sūkta's introduction (Sāyaṇa's introductory block)
             prev = next((u for u in reversed(units) if u['s'] == s and u['rk'] == rk and u['m'] == m and u['kind'] == kind), None) if rk else None
             if prev is not None: cur = prev; cur['kn'].append(['break'])          # the label repeated after a page break: the same part goes on
             else: start(kind)
@@ -163,7 +165,10 @@ def parse_kn(vol, ref=None):
         if not t:
             if cur is not None and cur['kn'] and cur['kn'][-1][0] != 'break': cur['kn'].append(['break'])
             continue
+        if APPENDIX.fullmatch(t) and s is not None and not appendix:                 # the Pariśiṣṭa: one unit of its own after the sūkta, to the next sūkta
+            rk = rk_to = None; appendix = True; start('appendix'); st['Pariśiṣṭa sections (one unit each, after their sūkta)'] += 1
         if TITLE.fullmatch(t) and pending is None and s is not None:                 # the title line of the next sūkta: its introduction begins here
+            appendix = False
             pending = dict(kind='intro', m=m, s=None, rk=None, kn=[]); units.append(pending); cur = pending
         u = ensure()
         if l.startswith('> '):

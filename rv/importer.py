@@ -24,7 +24,7 @@ def parse_en(vol):
     def kind_of(text):
         for k, v in HEAD:
             if k in text: return v
-    inblock = None; nn = [0]; loose_notes = []
+    inblock = None; nn = [0]; loose_notes = []; appendix = False
     def piece_of(kind):                                                       # the piece of this Ṛk and kind (made if it is not there yet)
         nonlocal cur
         prev = next((p for p in reversed(pieces) if (p['m'], p['s'], p['rk'], p['kind']) == (m, s, rk, kind)), None) if rk else None
@@ -52,6 +52,10 @@ def parse_en(vol):
         inblock = None
         if re.match(r'### Printed p\. ', t): st['page headings (not taken over: pages come from the Kannada side)'] += 1; continue
         if t == '## Preface (Pīṭhike)': m = s = rk = None; start('preface'); continue
+        if re.match(r'## ', t): appendix = False
+        if re.fullmatch(r'\*\*Pariśiṣṭa Mantras\*\*', t) and s is not None and not appendix:      # the Pariśiṣṭa after a Maṇḍala: one piece, to the next sūkta
+            rk = None; appendix = True; start('appendix'); st['Pariśiṣṭa sections (one piece each)'] += 1
+        if appendix and re.match(r'#{4,6} ', t): ensure()['en'].append(['text', '**' + re.sub(r'^#+\s*', '', t) + '**']); continue      # its headings are text of the Pariśiṣṭa
         mm = re.match(r'## Maṇḍala (\d+)\s*$', t)
         if mm: m = int(mm.group(1)); continue
         mm = re.match(r'## Sūkta (\d+) \(Maṇḍala (\d+)\)', t)
@@ -102,8 +106,8 @@ def run(vol):
             b = by.get((p['m'], p['s'], p['rk'], 'bhashya'))
             u = dict(kind='summary', m=p['m'], s=p['s'], rk=p['rk'], kn=[], en=[], notes=[]); u['id'] = unit_id(vol, u); by[key] = u; made += 1
             units.insert(units.index(b) + 1 if b is not None else len(units), u)
-        if u is None and p['rk'] and any(it[0] == 'text' for it in p['en']):       # the English has a part whose label the Kannada file lacks: a unit without Kannada, listed
-            after = [x for x in units if (x['m'], x['s'], x['rk']) == (p['m'], p['s'], p['rk'])]
+        if u is None and (p['rk'] or p['kind'] == 'appendix') and any(it[0] == 'text' for it in p['en']):       # the English has a part whose label the Kannada file lacks: a unit without Kannada, listed
+            after = [x for x in units if (x['m'], x['s'], x['rk']) == (p['m'], p['s'], p['rk'])] if p['rk'] else [x for x in units if (x['m'], x['s']) == (p['m'], p['s'])]
             u = dict(kind=p['kind'], m=p['m'], s=p['s'], rk=p['rk'], kn=[], en=[], notes=[], no_kn_label=True); u['id'] = unit_id(vol, u); by[key] = u; nolabel.append(u['id'])
             units.insert(units.index(after[-1]) + 1 if after else len(units), u)
         if u is None: orphans.append(p); continue

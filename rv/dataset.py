@@ -54,6 +54,14 @@ def volume_rows(vol):
             sa = to_deva(blk) if blk else flat(en_items, 'block')            # an introduction keeps Sāyaṇa's lines among its English items, already in Devanagari
         sa = '\n'.join(sa).strip()
         if not (en or kn or sa): continue
+        if kind == 'appendix':                                                   # the Pariśiṣṭa after a sūkta: prose, one row per English paragraph; its Kannada on the first row
+            paras = [x for x in (NOTE.sub('', y).strip() for y in flat(en_items, 'text')) if x] or ['']
+            for k, para in enumerate(paras):
+                seq += 1
+                units.append(dict(id=f"{u['id']}.{k + 1:04d}", rk_to=None, vol=vol, mandala=m, sukta=s, rk=None, kind='prose', seq=seq, page=start_page if k == 0 else None, title='', en=para,
+                                  sa='', sa_iast='', kn=kn if k == 0 else '', state=u.get('state') or '', open_notes=len(u.get('notes') or []) if k == 0 else 0,
+                                  grp=f'{vol}:{m}.{s}.appendix', label=f'RV {m}.{s} · Pariśiṣṭa', gtitle=f'Pariśiṣṭa after Maṇḍala {m} · Sūkta {s}'))
+            continue
         seq += 1; seen[u['id']] += 1; to = u.get('rk_to') if rk else None
         uid = u['id'] if seen[u['id']] == 1 else f"{u['id']}~{seen[u['id']]}"          # an id the units give twice (a part printed twice in the supplied text) stays apart
         rks = f'{rk}–{to}' if to else rk
