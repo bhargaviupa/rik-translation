@@ -1,10 +1,10 @@
 # Vol 5: import report (rv import)
 
-English file cut into 1407 pieces; units now 1406 (152 summary units added beside their bhāṣya).
+English file cut into 1407 pieces; units now 1404 (152 summary units added beside their bhāṣya).
 
 ## Proof 1: every English paragraph placed once
-- paragraphs of English text in the file: 4703
-- of these under a Ṛk: 3552; in sūkta introductions: 143; in the front matter: 278
+- paragraphs of English text in the file: 3904
+- of these under a Ṛk: 2771; in sūkta introductions: 125; in the front matter: 278
 - **not placed at Ṛk level (they stay at prose level, units of kind `unplaced`): 730 paragraphs in 22 stretches**
   - 5.1.054.00.unplaced1 (1 paragraphs, p. 337): END OF THE USER'S REQUESTED RANGE (Sūktas 51–54)
   - 5.1.057.00.unplaced2 (1 paragraphs, p. 408): END OF THE USER'S REQUESTED RANGE (Sūktas 55–57)
@@ -28,14 +28,14 @@ English file cut into 1407 pieces; units now 1406 (152 summary units added besid
   - 5.1.061.00.unplaced20 (18 paragraphs, p. 699): Eschatology (Antimagati śāstra) — The Doctrine of the Last Journey
   - 5.1.061.00.unplaced21 (3 paragraphs, p. 703): Hell (Naraka)
   - 5.1.061.00.unplaced22 (25 paragraphs, p. 704): The Fathers (Pitṛgaḷu)
-- placed in a unit: 4703
-- not placed (their piece has no unit): 0
+- placed in a unit: 3904
+- not placed (their piece has no unit): 0 in 2 pieces: (1, 52, 6, 'pada'), (1, 56, 6, 'pada')
 - placed more than once: 0
-- parts that the English has and the Kannada file has no label for (units without Kannada; a fault of the supplied text or of its labels): 9: 5.1.048.03.pratipada, 5.1.052.05.grammar, 5.1.052.06.pada, 5.1.053.01.pratipada, 5.1.054.03.vishesha, 5.1.056.06.pada, 5.1.060.05.bhavartha, 5.1.061.09.bhavartha, 5.1.061.13.pratipada
+- parts that the English has and the Kannada file has no label for (units without Kannada; a fault of the supplied text or of its labels): 7: 5.1.048.03.pratipada, 5.1.052.05.grammar, 5.1.053.01.pratipada, 5.1.054.03.vishesha, 5.1.060.05.bhavartha, 5.1.061.09.bhavartha, 5.1.061.13.pratipada
 - units that should have English and have none: 2: 5.1.052.02.grammar, 5.1.052.06.grammar
 
 ## Proof 2: the Sanskrit of the English file equals the source (verse, Pada, bhāṣya)
-- different from the source: 450
+- different from the source: 448
 - equal to the source, letter for letter: 6
 - units that differ: 5.1.047.01.samhita, 5.1.047.01.pada, 5.1.047.01.bhashya, 5.1.047.02.samhita, 5.1.047.02.pada, 5.1.047.02.bhashya, 5.1.047.03.samhita, 5.1.047.03.pada, 5.1.047.03.bhashya, 5.1.047.04.samhita, 5.1.047.04.pada, 5.1.047.04.bhashya, 5.1.047.05.samhita, 5.1.047.05.pada, 5.1.047.05.bhashya, 5.1.047.06.samhita, 5.1.047.06.pada, 5.1.047.06.bhashya, 5.1.047.07.samhita, 5.1.047.07.pada
 
@@ -45,7 +45,7 @@ English file cut into 1407 pieces; units now 1406 (152 summary units added besid
 ## Questions for the editor
 - NOTE marks in the English file: 0; rows in review/notes.tsv: 0; attached to units: 0
 - decided (data/decisions.tsv): 0; still open: 0
-- abbreviations replaced by the form of the one list: 199 (pā. sū. 64, ni. 32, ā. 28, u. sū. 18, tai. saṃ. 6, Pā. 6, tai. brā. 5, ṛ. saṃ. 5, ai. brā. 5, ma. 4, Phi. sū. 4, Pā. sū. 4, vā. 3, Atha. Saṃ. 2, tai. ā. 2, dhā. 2, Uṇ. sū. 2, phi. 1, pā. 1, Uṇ. 1, śa. brā. 1, ka. u. 1, Ma. 1, Pā. Ma. 1)
+- abbreviations replaced by the form of the one list: 30 (Pā. 6, ā. 5, Phi. sū. 4, Pā. sū. 4, vā. 3, Atha. Saṃ. 2, Uṇ. sū. 2, pā. 1, Uṇ. 1, Ma. 1, Pā. Ma. 1)
 - paragraphs changed to carry out a decision (data/import_fixes.json, replace_en): 0; reference repairs by substring (replace_sub): 0
 
 ## Left behind on purpose
@@ -59,5 +59,6 @@ English file cut into 1407 pieces; units now 1406 (152 summary units added besid
 - sūktas entered at their heading or title line: 15
 - text standing on a label line, kept: 551
 - the English file goes by pages: cut by the verses and the file's own labels (parse_old): 1
+- transliteration lines left behind (made again at print time): 799
 - Ṛk headings of the English file with a number the volume has not, placed by their position: 0
 - Ṛks found by their verse: 152

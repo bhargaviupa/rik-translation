@@ -153,7 +153,10 @@ def parse_old(vol, units, ref):
     from rapidfuzz import fuzz
     L = open(vol_paths(vol)['en'], encoding='utf8').read().split('\n'); st = collections.Counter()
     order = list(dict.fromkeys((u['m'], u['s']) for u in units if u.get('s') and u.get('m')))
-    keys = [k for k in sorted(ref) if (k[0], k[1]) in order]; rc = [re.sub('[०-९ ]', '', canon(' '.join(ref[k]))) for k in keys]
+    span = {(u['m'], u['s'], u['rk']): u['rk_to'] for u in units if u.get('rk') and u.get('rk_to')}      # verses the edition prints as one (a dvipadā pair): one Ṛk of the print
+    inside = {(m_, s_, r_) for (m_, s_, r0), to in span.items() for r_ in range(r0 + 1, to + 1)}
+    keys = [k for k in sorted(ref) if (k[0], k[1]) in order and k not in inside]
+    rc = [re.sub('[०-९ ]', '', canon(' '.join(x for r_ in range(k[2], span.get(k, k[2]) + 1) for x in ref.get((k[0], k[1], r_), [])))) for k in keys]
     cz = lambda lines: re.sub('[०-९0-9 ]', '', canon(' '.join(re.sub(r'^>\s?', '', x) for x in lines if DEVA.search(x))))
     def score(b, v):
         if not b or not v: return 0
@@ -234,7 +237,9 @@ def parse_old(vol, units, ref):
         if n is None or n + 1 >= len(anchors): return None
         k0, k1 = anchors[n][1], anchors[n + 1][1]
         return [keys[k] for k in range(k0 + 1, k1)] if k1 > k0 + 1 else None
-    inblock = None
+    inblock = None; tb = ''                                                    # tb: the letters of the Sanskrit block just read, in Latin script
+    from .dataset import fold, to_iast
+    lat = lambda x: re.sub('[^a-z]', '', fold(x))
     for i, l in enumerate(L):
         t = l.strip()
         if i in A:
@@ -278,17 +283,17 @@ def parse_old(vol, units, ref):
             maxo = max(maxo, o); piece_of(kind); last[(m, s, rk)] = kind; st['part labels'] += 1
             if rest and not re.fullmatch(r'[.:]?\s*(?:\*\s*\([^*]*\)[.:;]?\s*\*|\([^()]*\))?[.:]?', rest): cur['en'].append(['text', rest]); st['text standing on a label line, kept'] += 1
             continue
-        if isq(l):
-            body = re.sub(r'^>\s?', '', l).rstrip()
-            if not body: continue
-            if DEVA.search(body) and not re.fullmatch(r'\*[^*]*\*', body):
-                u = ensure()
-                if u['kind'] == 'summary' and inblock is None and not unplaced: u = piece_of('bhashya')
-                if inblock is None: inblock = ['block', []]; u['en'].append(inblock); st['Sanskrit blocks in the English file'] += 1
-                inblock[1].append(body); continue
-            if body.startswith('*') and body.endswith('*') and inblock is not None: st['transliteration lines left behind (made again at print time)'] += 1; continue
-        elif not t: continue
-        else: inblock = None
+        body = re.sub(r'^>\s?', '', l).rstrip() if isq(l) else t
+        if not body.strip(): continue
+        if isq(l) and len(DEVA.findall(body)) > len(re.findall(r'[A-Za-zāīūṛṃḥṇṭḍśṣñ]', body)):      # a line of Sanskrit in Devanagari (not an English line that cites a word)
+            u = ensure()
+            if u['kind'] == 'summary' and inblock is None and not unplaced: u = piece_of('bhashya')
+            if inblock is None: inblock = ['block', []]; u['en'].append(inblock); st['Sanskrit blocks in the English file'] += 1; tb = ''
+            inblock[1].append(body); tb += lat(to_iast(strip_ac(body))); continue
+        if tb and not DEVA.search(body):                                         # the transliteration of the block just read (in the quotation or under it): left behind, it is made again from the source
+            w = lat(body)
+            if len(w) >= 8 and fuzz.partial_ratio(w, tb) >= 85: st['transliteration lines left behind (made again at print time)'] += 1; inblock = None; continue
+        inblock = None; tb = ''
         u = ensure()
         if u['kind'] == 'bhashya' and rk: u = piece_of('summary')                # English under the bhāṣya goes beside it
         u['en'].append(['text', l.rstrip()])
