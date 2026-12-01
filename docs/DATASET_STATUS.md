@@ -5,7 +5,7 @@
 reference text (`refs/mandala`) for the range of `volN/pubcfg.json`. "With English" = units that should have English (all kinds except verse,
 Pada, bhāṣya block and the edition's own English) and have it. Order of work: 17 → 19, 20, 21, 11 → 18, 22–30 → 12–16 → 2–10 → 1.*
 
-**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 26 27 28 29 30 12 1`
+**Build all volumes of the table:** `python3 -m rv dataset 17 19 20 21 11 18 22 23 24 25 26 27 28 29 30 12 13 1`
 
 | Vol | reader | Ṛks expected / found | units | with English | words | contents rows | open notes | state | what is missing and why |
 |---|---|---|---|---|---|---|---|---|---|
@@ -25,10 +25,11 @@ Pada, bhāṣya block and the edition's own English) and have it. Order of work:
 | 29 | units | 308 / 308 | 2288 | 1057 of 1057 | 4386 | 196 | 481 | finished | No Pada label in the supplied text for 10.91.4. |
 | 30 | units | 679 / 679 | 5045 | 2324 of 2329 | 9288 | 304 | 320 | finished | The supplementary verses printed after 10.142 under the number 9 are in without a Ṛk address ("RV 10.142 · Pariśiṣṭa"). No Pada label for 10.95.17; no word meanings for 10.135.3–5, 10.135.7, 10.177.3. Kannada without English (not translated): gist of 10.96.8 and 10.162.4; word meanings, gist and Special Topics of 10.110.10. One Ṛk heading renumbered from the verse. |
 | 12 | units | 132 / 132 | 1231 | 632 of 703 | 2073 | 182 | 0 | finished | Older style (remarks in the text, no NOTE marks; part labels in bold). 71 grammar units have Kannada and no English under a Grammar label (from 1.162.18 on the English has the grammar only partly). No gist for 1.163.11, 1.164.15. |
+| 13 | units | 142 / 142 | 1294 | 725 of 729 | 2346 | 175 | 222 | finished | No Pada label for 1.171.6, 1.173.6, 1.181.2. Kannada without English: word meanings, gist, Special Topics and grammar of 1.180.4 (the English has them under another heading or not at all). |
 | 1 | prose | 18 / 13 | 4795 | 4733 of 4733 | 0 | 233 | 0 | prose only | Its nature: chapters. 1.1.3, 5, 6, 8, 9 have no heading of their own in the English file (their text stands under the Ṛk before). To be revisited last. |
 
 ## Next volume
-13
+14
 
 ## Log of tool changes
 - **Dec 1 2026 — why half of the units of Vols 19, 20, 21 had no address.** The Kannada files of Vols 14, 19, 20, 21 and 26 have no
