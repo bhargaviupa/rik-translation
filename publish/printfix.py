@@ -378,18 +378,23 @@ def generated_to_end(doc):
         doc = doc[:i] + '\n'.join(moved) + '\n' + doc[i:]
     return doc, len(moved)
 
-_WM_LABEL = re.compile(r'<p[^>]*>\s*(?:<strong>)?\s*॥\s*(?:Prati-?padārthaḥ|प्रतिपदार्थः)\s*॥[^<]*(?:</strong>)?(.*?)</p>', re.S)      # "॥ Prati-padārthaḥ ॥", "॥ प्रतिपदार्थः ॥ — Pratipadārtha of Rik 81.1"
-_WM_INLINE = re.compile(r'<p(?: [^>]*)?>\s*<strong>Pratipadārtha[^<]*</strong>((?:\s*<span class="fn">.*?</span>|\s*<em>[^<]*</em>)*)\s*[—:]\s*(?:…\s*)?(.*?)</p>', re.S)        # Vols 4–6: label and words in one paragraph
+_WM_LABEL = re.compile(r'<p[^>]*>\s*(?:<strong>)?\s*॥\s*(?:Prati-?padārthaḥ|प्रतिपदार्थः)[^॥<]*॥[^<]*(?:</strong>)?(.*?)</p>', re.S)      # "॥ Prati-padārthaḥ ॥", "॥ Prati-padārthaḥ (Rik 2-6) ॥", "॥ प्रतिपदार्थः ॥ — Pratipadārtha of Rik 81.1"
+_WM_INLINE = re.compile(r'<p(?: [^>]*)?>\s*(?:<strong>)?Pratipadārtha([^<:—]{0,80}?)[:.]?(?:</strong>)?((?:\s*<span class="fn">.*?</span>|\s*<em>[^<]*</em>)*)\s*(\([^()<]{0,100}\))?\s*[—:\-.]?\s*(?:…\s*)?(.*?)</p>', re.S)   # label and words in one paragraph (Vols 3–7, 23, 28, 30)
 _WM_HEAD = re.compile(r'(<h[1-6][^>]*>)\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*(</h[1-6]>)')
 _TAILFN = re.compile(r'((?:\s*<span class="fn">.*?</span>)+)\s*$', re.S)
 _ENTRY_SPLIT = re.compile(r';\s+(?=(?:\([^()]{1,40}\)\s*)?(?:<[^>]+>)*[^;—<>]{1,70}?(?:</[^>]+>)*\s+—\s)')              # a "; " that opens the next "word — meaning"
+_DASH_SPLIT = re.compile(r'\s+-\s+(?=[(ऀ-ॿ<])')                                                          # " - " before the next Devanagari word (list items run together on a continued page)
+_DEVA_SPLIT = re.compile(r';\s+(?=[(ऀ-ॿ])')                                                              # "; " before the next Devanagari word (Vol 3: "word meaning; word meaning")
 _WM_LABEL_TEXT = '<p class="only-strong"><strong>Word-to-word meaning</strong>%s</p>'
 def _wm_items(html):
-    """the entries of a word-meaning paragraph, in order: separated by ' | ' (Vols 1–3) or by '; ' before the next 'word — meaning'; text unchanged."""
+    """the entries of a word-meaning paragraph, in order, text unchanged: separated by ' | ' (Vols 1–3), by ' - ' before a Devanagari word (continued pages),
+    by '; ' before the next 'word — meaning', or by '; ' before the next Devanagari word."""
     html = html.strip()
     if html.startswith('"') or html.startswith('“'): html = html[1:]
     if html.endswith('"') or html.endswith('”'): html = html[:-1]
-    parts = html.split(' | ') if ' | ' in html else _ENTRY_SPLIT.split(html)
+    for sp in (None, _DASH_SPLIT, _ENTRY_SPLIT, _DEVA_SPLIT):
+        parts = html.split(' | ') if sp is None else sp.split(html)
+        if len(parts) >= 2: break
     return [x.strip().rstrip(';').strip() for x in parts if x.strip()]
 def word_meanings(doc):
     """The word-to-word meanings (REQUIREMENTS N3 part 5, N4 rule 4, A4 rule 20): the printed label is "Word-to-word meaning", not the working label
@@ -409,9 +414,10 @@ def word_meanings(doc):
     for m in sorted(list(_WM_LABEL.finditer(doc)) + list(_WM_INLINE.finditer(doc)), key=lambda m: m.start()):
         if m.start() < pos: continue
         if m.re is _WM_INLINE:
-            lst = listing(m.group(2))
+            lst = listing(m.group(4))
             if not lst: continue
-            out.append(doc[pos:m.start()]); out.append(_WM_LABEL_TEXT % (m.group(1) or '') + lst); pos = m.end(); continue
+            suffix = ' ' + m.group(1).strip() if m.group(1).strip().startswith('(') else (' ' + m.group(3) if m.group(3) else '')
+            out.append(doc[pos:m.start()]); out.append(_WM_LABEL_TEXT % (suffix + (m.group(2) or '')) + lst); pos = m.end(); continue
         rest = m.group(1); label = _WM_LABEL_TEXT % (rest if rest.strip() else '')
         nx = re.compile(r'(?:\s*<div class="pgmark"[^>]*></div>)*\s*(<ul\b|<p(?: [^>]*)?>(.*?)</p>)', re.S).match(doc, m.end())
         if ' | ' in rest or ('—' in rest and len(rest) > 200):                                            # entries inside the label paragraph itself
