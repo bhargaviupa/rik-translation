@@ -11,7 +11,7 @@ HEAD = [('संहितापाठः', 'samhita'), ('पदपाठः', 'p
 NOTE = '⟨NOTE⟩'
 ORD = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth'.split())}
 
-def parse_en(vol):
+def parse_en(vol, mandalas=()):
     """-> ordered list of pieces {m, s, rk, kind, en: [items]}; item = ['text', line] | ['block', [Devanagari lines]] | ['label', name]."""
     L = open(vol_paths(vol)['en'], encoding='utf8').read().split('\n'); pieces = []; cur = None; m = s = rk = None; last = {}; st = collections.Counter()
     def start(kind):
@@ -59,11 +59,19 @@ def parse_en(vol):
         if appendix and re.match(r'#{4,6} ', t): ensure()['en'].append(['text', '**' + re.sub(r'^#+\s*', '', t) + '**']); continue      # its headings are text of the Pariśiṣṭa
         mm = re.match(r'## Maṇḍala (\d+)\s*$', t) or (re.fullmatch(r'\*{0,2}The (' + '|'.join(ORD) + r') Maṇḍala\.?\*{0,2}', t, re.I) if s is not None and (rk or appendix) else None)
         if mm:                                                                  # the introduction to the next Maṇḍala inside a volume: a piece of its own
-            was = cur is not None and cur['kind'] == 'mandala'; m = int(mm.group(1)) if mm.group(1).isdigit() else ORD[mm.group(1).capitalize()]
-            if s is not None and not was: s = rk = None; appendix = False; start('mandala'); st['introductions to a Maṇḍala (one piece each)'] += 1
+            was = cur is not None and cur['kind'] == 'mandala'; m_ = int(mm.group(1)) if mm.group(1).isdigit() else ORD[mm.group(1).capitalize()]
+            if (mandalas and m_ not in mandalas) or (m_ == m and s is not None):      # a Maṇḍala the volume has not (a misread running head), or the Maṇḍala we are in: not a new Maṇḍala
+                if t.startswith('## '): st['Maṇḍala headings that open no new Maṇḍala, passed over'] += 1; continue
+                m_ = None
+            if m_ is not None: m = m_
+            if m_ is not None and s is not None and not was: s = rk = None; appendix = False; start('mandala'); st['introductions to a Maṇḍala (one piece each)'] += 1
             if t.startswith('## '): continue
         mm = re.match(r'## Sūkta (\d+) \(Maṇḍala (\d+)\)', t)
-        if mm: s, m, rk = int(mm.group(1)), int(mm.group(2)), None; start('intro'); continue
+        if mm:
+            s, m_, rk = int(mm.group(1)), int(mm.group(2)), None
+            if mandalas and m_ not in mandalas and m in mandalas: st['sūkta headings with a Maṇḍala the volume has not, given the Maṇḍala before them'] += 1
+            else: m = m_
+            start('intro'); continue
         mm = re.match(r'#### Ṛk (\d+)(.*)$', t)
         if mm:
             n_ = int(mm.group(1))
@@ -92,7 +100,7 @@ def parse_en(vol):
 def letters(lines): return canon(' '.join(lines))
 
 def run(vol):
-    P = vol_paths(vol); units = load_units(vol); pieces, st = parse_en(vol)
+    P = vol_paths(vol); units = load_units(vol); pieces, st = parse_en(vol, {u['m'] for u in units if u.get('m') and u.get('s')})
     by = {}
     for u in units: by.setdefault((u['m'], u['s'], u['rk'], u['kind']), u); u['en'] = []; u['notes'] = []
     orphans = []; made = 0; nolabel = []
