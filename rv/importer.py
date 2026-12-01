@@ -114,14 +114,198 @@ def parse_en(vol, mandalas=(), have=None, order=()):
     st['NOTE marks numbered in file order'] = nn[0]
     return pieces, st
 
+# ---- the old volumes (2-10): English files that go by pages (DESIGN §7 "Laying old English into the units") ----
+OLD_NAME = [('bhashya', r"सायणभाष्य|S[āa]ya[ṇn]a(?:'s)?[- ]?bh[āa][ṣs]ya(?:m)?|Bh[āa][ṣs]ya\b"), ('samhita', r'संहिता(?:पाठः?|खण्डः?)?|Sa[ṃm]hit[āa](?:[- ]?p[āa][ṭt]ha[ḥh]?| text)?'),
+            ('pada', r'पदपाठः?|Pada[- ]?p[āa][ṭt]ha[ḥh]?|Pada text'), ('pratipada', r'प्रतिपदार्थः?|Prati-?pad[āa]rtha[ḥh]?'), ('bhavartha', r'भावार्थः?|Bh[āa]v[āa]rtha[ḥh]?'),
+            ('english', r'English Translation|Printed English|English translation'), ('vishesha', r'विशेषविषय\S*|Vi[śs]e[ṣs]a-?vi[ṣs]aya\w*|Special [Tt]opics'),
+            ('grammar', r'व्याकरणप्रक्रिया|Vy[āa]kara[ṇn]a-?\s?prakriy[āa]|Grammar page|Grammar\b')]
+OLD_RX = [(k, re.compile(r'(?:' + v + r')')) for k, v in OLD_NAME]
+OLD_ORDER = ['samhita', 'pada', 'bhashya', 'pratipada', 'bhavartha', 'english', 'vishesha', 'grammar']
+RIKNO = re.compile(r'\b(?:Rik|Ṛk|Ṛc|Mantra)\s+(?:(\d+)\.)?(\d+)\b')
+PARTWORD = {'pada': 'pada', 'pada-': 'pada', 'bhāṣy': 'bhashya', 'prati': 'pratipada', 'bhāvā': 'bhavartha', 'engli': 'english', 'speci': 'vishesha', 'gramm': 'grammar', 'vyāka': 'grammar'}
+PAGEHEAD = re.compile(r'#{2,4}\s+(?:Pages?|Printed pp?\.)\s*(\d+)')
+
+def old_label(t):
+    """a part label of an old English file: a line that opens in bold with the name of a part ("**॥ Pada-pāṭhaḥ ॥**", "**॥ भावार्थः ॥ — Bhāvārtha of
+    Rik 84.7** *(Kannada)*", "**English Translation (the source's own, p. 12)**") -> (kind, what stands after the label on its line, text of the label) or None.
+    A label of something inside the bhāṣya ("Grammar within the bhāṣya", "Grammatical tail") is no part label: it stays text of the bhāṣya."""
+    mm = re.match(r'\*\*(.{2,110}?)\*\*(.*)$', t) or re.match(r'#{4,6}\s+(.{2,110}?)()$', t)
+    if not mm: return None
+    b = mm.group(1).strip(); core = re.sub(r'^[॥\s]*[ऀ-ॿ]+[ऀ-ॿ\s]*[॥\s]*[—–-]\s*', '', b)      # "॥ भावार्थः ॥ — Bhāvārtha …": the name is given twice
+    core = re.sub(r'^[॥\s]+', '', core)
+    if re.match(r'(Grammar|Vy[āa]kara[ṇn]a)[^*]*\b(within|inside|in) the [Bb]h|Grammatical', core): return None
+    for kind, rx in OLD_RX:
+        m2 = rx.match(core)
+        if m2:
+            tail = core[m2.end():]
+            if re.match(r"\s*(?:['’]s\b|says|explains|cites|quotes|reads|gives|takes|has\b|here\b|and\b|[—–-]\s*\w+\s+\w+\s+\w+\s+\w+\s+\w+)", tail) and '॥' not in b: return None      # a sentence that opens with the name, not a label
+            return kind, mm.group(2).strip(), b
+    return None
+
+def parse_old(vol, units, ref):
+    """An English file that goes by pages (Vols 2-10).  The Ṛk is known from the verse itself: the Devanagari block under a Saṃhitā label is compared with
+    the reference verses in their order (so no page heading has to name the Ṛk); the part from the file's own bold labels; a sūkta from its heading.
+    What lies between two verses found goes to that Ṛk, part by part, in the order of the file.  Where a Ṛk's verse is not found, the text from the
+    first label that starts over (a Saṃhitā or Pada label after the word meanings) to the next verse found is not placed: it stays a piece of kind
+    'unplaced' (prose level, counted).  -> (pieces, counters)"""
+    from rapidfuzz import fuzz
+    L = open(vol_paths(vol)['en'], encoding='utf8').read().split('\n'); st = collections.Counter()
+    order = list(dict.fromkeys((u['m'], u['s']) for u in units if u.get('s') and u.get('m')))
+    keys = [k for k in sorted(ref) if (k[0], k[1]) in order]; rc = [re.sub('[०-९ ]', '', canon(' '.join(ref[k]))) for k in keys]
+    cz = lambda lines: re.sub('[०-९0-9 ]', '', canon(' '.join(re.sub(r'^>\s?', '', x) for x in lines if DEVA.search(x))))
+    def score(b, v):
+        if not b or not v: return 0
+        return fuzz.ratio(b, v) if len(b) >= 0.75 * len(v) else (fuzz.partial_ratio(b, v) if len(b) >= 12 else 0)
+    isq = lambda x: x.startswith('>')
+    # pass 1: the labels and the blocks of the file
+    lab = {}; blocks = []; i = 0
+    while i < len(L):
+        t = L[i].strip()
+        if isq(L[i]):
+            j = i
+            while j < len(L) and (isq(L[j]) or (not L[j].strip() and j + 1 < len(L) and isq(L[j + 1]) and not DEVA.search(L[j + 1]))): j += 1
+            if any(DEVA.search(x) for x in L[i:j]): blocks.append((i, j))
+            i = j; continue
+        x = old_label(t)
+        if not x and re.match(r'#{2,5}\s', t) and not PAGEHEAD.match(t) and RIKNO.search(t) and re.search(r'\s[—–]\s', t):      # "### Rik 33.5 — Vyākaraṇa-prakriyā, continued (pp. 28–30)": a heading that names one part
+            tail = re.split(r'\s[—–]\s', t, 1)[1]; ks = {PARTWORD[w.lower()[:5]] for w in re.findall(r'Pada\b|Pada-p|[Bb]hāṣya|Pratipad|Bhāvārtha|English|Special Topics|[Gg]rammar|Vyākaraṇa', tail)}
+            if len(ks) == 1 and not re.search(r'Saṃhitā', tail): x = (ks.pop(), '', tail)
+        if x: lab[i] = x
+        i += 1
+    labs = sorted(lab)
+    def last_label(i):                                                          # the label a block stands under, if nothing but empty lines, remarks in italics and transliteration lie between
+        for j in range(i - 1, max(i - 12, -1), -1):
+            if j in lab: return j
+            t = L[j].strip()
+            if t and not (t.startswith('*') and t.endswith('*')) and t != '---' and not PAGEHEAD.match(t): return None
+        return None
+    def next_label(j):
+        import bisect
+        k = bisect.bisect_left(labs, j); return lab[labs[k]][0] if k < len(labs) and labs[k] - j < 60 else None
+    # pass 2: the verses found, in the order of the reference
+    anchors = []; pos = -1                                                      # (first line of the Ṛk, index of its key)
+    for (i, j) in blocks:
+        b = cz(L[i:j]); ll = last_label(i); under = ll is not None and lab[ll][0] == 'samhita'
+        if not b: continue
+        if pos >= 0 and score(b, rc[pos]) >= 80 and not (pos + 1 < len(rc) and len(b) >= 0.75 * len(rc[pos + 1]) and fuzz.ratio(b, rc[pos + 1]) > score(b, rc[pos])):
+            if under: st['Saṃhitā blocks that give the verse of the running Ṛk again (label repeated after a page break)'] += 1
+            continue
+        hit = None
+        if under:
+            for k in range(pos + 1, min(pos + 8, len(rc))):
+                if score(b, rc[k]) >= 75: hit = k; break
+            if hit is None and len(b) >= 0.75 * min(len(x) for x in rc):
+                best = max(range(pos + 1, len(rc)), key=lambda k: fuzz.ratio(b, rc[k]), default=None)
+                if best is not None and fuzz.ratio(b, rc[best]) >= 85: hit = best
+            if hit is None: st['blocks under a Saṃhitā label that are not a verse of the reference in order'] += 1; continue
+        else:                                                                   # a verse without a label of its own: only the next verses, the whole verse, and a Pada label after it
+            for k in range(pos + 1, min(pos + 3, len(rc))):
+                if len(b) >= 0.75 * len(rc[k]) and fuzz.ratio(b, rc[k]) >= 85 and next_label(j) == 'pada': hit = k; break
+            if hit is None: continue
+            st['verses without a Saṃhitā label, found by their letters (a Pada label follows)'] += 1
+        a = ll if under else i
+        while a > 0 and (not L[a - 1].strip() or L[a - 1].strip() == '---' or (re.match(r'#{2,5}\s', L[a - 1]) and not PAGEHEAD.match(L[a - 1].strip()) and RIKNO.search(L[a - 1]) and int(RIKNO.search(L[a - 1]).group(2)) == keys[hit][2])): a -= 1
+        while a < i and not L[a].strip(): a += 1
+        if hit > pos + 1 and pos >= 0: st['Ṛks whose verse was not found in the English file'] += hit - pos - 1
+        anchors.append((a, hit)); pos = hit
+    st['Ṛks found by their verse'] = len(anchors)
+    # pass 3: cut
+    pieces = []; cur = None; m = s = rk = None; page = None; last = {}; A = dict(anchors); ai = {a: n for n, (a, k) in enumerate(anchors)}
+    toc = next((k for k, x in enumerate(L) if re.match(r'##\s+Table of Contents', x)), 0)
+    first = anchors[0][0] if anchors else len(L); maxo = -1; unplaced = False; head = ''
+    def start(kind, **kw):
+        nonlocal cur
+        cur = dict(kind=kind, m=m, s=s, rk=rk, en=[], page=page, **kw); pieces.append(cur)
+        if rk: last[(m, s, rk)] = kind
+        return cur
+    def ensure():
+        if cur is None: start('preface' if s is None else ('intro' if rk is None else last.get((m, s, rk), 'loose')))
+        return cur
+    def piece_of(kind):
+        nonlocal cur
+        prev = next((p for p in reversed(pieces) if (p['m'], p['s'], p['rk'], p['kind']) == (m, s, rk, kind)), None) if rk else None
+        if prev is not None: cur = prev
+        else: start(kind)
+        return cur
+    def gap_after(i):                                                           # is a Ṛk missing between the verse found before line i and the next one found?
+        n = max((n for a, n in ai.items() if a <= i), default=None)
+        if n is None or n + 1 >= len(anchors): return None
+        k0, k1 = anchors[n][1], anchors[n + 1][1]
+        return [keys[k] for k in range(k0 + 1, k1)] if k1 > k0 + 1 else None
+    inblock = None
+    for i, l in enumerate(L):
+        t = l.strip()
+        if i in A:
+            k = keys[A[i]]
+            if (k[0], k[1]) != (m, s): st['sūktas entered at their first verse (no sūkta heading found before it)'] += 1
+            m, s, rk = k; cur = None; maxo = -1; unplaced = False; inblock = None
+        if i < 3 and l.startswith('# '): continue
+        if t == '---' or t.startswith('**Progress note:**'): continue
+        pg = PAGEHEAD.match(t); hd = re.match(r'(#{1,6})\s+(.*)$', t); bd = re.match(r'\*\*(.{2,160}?)\*\*', t) if not hd else None
+        if (hd or bd) and i > toc:                                                 # the next sūkta begins: its heading, the page heading that names it, or its title line in bold
+            nxt = order[order.index((m, s)) + 1] if (m, s) in order and order.index((m, s)) + 1 < len(order) else (order[0] if s is None and order else None)
+            nums = [int(x) for x in re.findall(r'S[ūŪ]KTA\s*[—–-]?\s*(\d+)', re.sub(r'[*_`]', '', hd.group(2)) if hd else bd.group(1), re.I)]
+            if bd and nums and not re.match(r'[॥\s—–\-(ಀ-೿ऀ-ॿ]*S[ūŪ]KTA', bd.group(1), re.I): nums = []
+            if nxt and nxt[1] in nums and s not in nums and i not in lab and not (hd and len(hd.group(1)) > 3) and not (i in A):
+                if pg: page = int(pg.group(1))
+                m, s = nxt; rk = None; unplaced = False; inblock = None; start('intro'); st['sūktas entered at their heading or title line'] += 1
+                if bd: cur['en'].append(['text', l.rstrip()])
+                continue
+        if pg: page = int(pg.group(1)); st['page headings (not taken over: pages come from the Kannada side)'] += 1; inblock = None; continue
+        if hd:
+            inblock = None; lvl = len(hd.group(1)); ht = re.sub(r'[*_`]', '', hd.group(2)).strip()
+            mp = re.search(r'\bpp?\.\s*(\d+)', ht)
+            if mp: page = int(mp.group(1))                                         # "### Rik 48.7 (pp. 54–56, PDF 70–72)"
+            sk = re.search(r'S[ūŪ]KTA\s*[—–-]?\s*(\d+)', ht, re.I)
+            if sk and lvl <= 3 and s is not None and int(sk.group(1)) == s and rk is not None: st['headings that name the running sūkta (not taken over)'] += 1; continue
+            if i not in lab or not rk or unplaced:
+                if RIKNO.search(ht) and s is not None: st['headings that name a Ṛk (not taken over; the Ṛk is known from its verse)'] += 1; continue
+                if lvl <= 2 and i > first and not sk:                               # a chapter of its own after the sūktas began (an appendix, an index): prose level
+                    rk = None; unplaced = True; head = ht; start('unplaced', head=ht); st['chapters outside the sūktas (prose level)'] += 1; continue
+                if lvl <= 2 and s is None: m_ = None; start('preface'); cur['en'].append(['text', l.rstrip()]); continue
+                ensure()['en'].append(['text', '**' + ht + '**']); st['other headings kept as text'] += 1; continue
+        x = lab.get(i)
+        if x and rk and not unplaced:
+            kind, rest, btxt = x; o = OLD_ORDER.index(kind); inblock = None
+            if kind in ('samhita', 'pada') and maxo >= OLD_ORDER.index('pratipada') and gap_after(i):      # the parts start over and a Ṛk is missing here: from here on the Ṛk is not certain
+                miss = gap_after(i); unplaced = True; head = 'Ṛk not certain (the verse of ' + ', '.join(f'{a}.{b}.{c}' for a, b, c in miss) + ' was not found in the English file)'
+                rk0 = rk; rk = None; start('unplaced', head=head, after=rk0); st['stretches not placed: the parts start over where a verse was not found'] += 1
+                cur['en'].append(['text', l.rstrip()]); continue
+            if kind in ('samhita', 'pada') and maxo >= OLD_ORDER.index('pratipada'): st['Saṃhitā or Pada labels that come again after the word meanings inside one Ṛk (kept in that Ṛk)'] += 1
+            maxo = max(maxo, o); piece_of(kind); last[(m, s, rk)] = kind; st['part labels'] += 1
+            if rest and not re.fullmatch(r'[.:]?\s*(?:\*\s*\([^*]*\)[.:;]?\s*\*|\([^()]*\))?[.:]?', rest): cur['en'].append(['text', rest]); st['text standing on a label line, kept'] += 1
+            continue
+        if isq(l):
+            body = re.sub(r'^>\s?', '', l).rstrip()
+            if not body: continue
+            if DEVA.search(body) and not re.fullmatch(r'\*[^*]*\*', body):
+                u = ensure()
+                if u['kind'] == 'summary' and inblock is None and not unplaced: u = piece_of('bhashya')
+                if inblock is None: inblock = ['block', []]; u['en'].append(inblock); st['Sanskrit blocks in the English file'] += 1
+                inblock[1].append(body); continue
+            if body.startswith('*') and body.endswith('*') and inblock is not None: st['transliteration lines left behind (made again at print time)'] += 1; continue
+        elif not t: continue
+        else: inblock = None
+        u = ensure()
+        if u['kind'] == 'bhashya' and rk: u = piece_of('summary')                # English under the bhāṣya goes beside it
+        u['en'].append(['text', l.rstrip()])
+    return pieces, st
+
 def letters(lines): return canon(' '.join(lines))
 
 def run(vol):
-    P = vol_paths(vol); units = load_units(vol); pieces, st = parse_en(vol, {u['m'] for u in units if u.get('m') and u.get('s')}, {(u['m'], u['s'], u['rk']) for u in units if u.get('rk')}, list(dict.fromkeys((u['m'], u['s']) for u in units if u.get('s') and u.get('m'))))
+    P = vol_paths(vol); units = [u for u in load_units(vol) if u['kind'] != 'unplaced']; pieces, st = parse_en(vol, {u['m'] for u in units if u.get('m') and u.get('s')}, {(u['m'], u['s'], u['rk']) for u in units if u.get('rk')}, list(dict.fromkeys((u['m'], u['s']) for u in units if u.get('s') and u.get('m'))))
     if not any(p['rk'] for p in pieces):                                       # an old English file that goes by pages, without Ṛk headings: nothing can be laid into the units
         st['paragraphs of an English file without Ṛk headings, not laid into the units (the dataset reads that file by its own headings)'] = sum(1 for p in pieces for it in p['en'] if it[0] == 'text'); pieces = []
+    want = {(u['m'], u['s'], u['rk'], u['kind']) for u in units if u.get('rk') and u['kind'] in ('pratipada', 'bhavartha')}
+    laid = {(p['m'], p['s'], p['rk'], p['kind']) for p in pieces if any(it[0] == 'text' for it in p['en'])}
+    old = bool(want) and len(want & laid) < 0.5 * len(want)                    # an English file that goes by pages (Vols 2-10): fewer than half of the word meanings and gists found by the headings
+    if old:
+        pieces, st = parse_old(vol, units, read_reference(sorted({u['m'] for u in units if u.get('m')})))
+        st['the English file goes by pages: cut by the verses and the file\'s own labels (parse_old)'] = 1
     by = {}
     for u in units: by.setdefault((u['m'], u['s'], u['rk'], u['kind']), u); u['en'] = []; u['notes'] = []
+    nun = 0
     orphans = []; made = 0; nolabel = []
     # a Ṛk heading of the English file whose number the volume has not (a misprinted verse number kept as printed: "Ṛk 84" between 13 and 15):
     # its pieces go to the Ṛk that stands at that place, if that Ṛk is in the units and the English has no heading for it
@@ -137,6 +321,11 @@ def run(vol):
     st['Ṛk headings of the English file with a number the volume has not, placed by their position'] = len(remap)
     for p in pieces:
         key = (p['m'], p['s'], p['rk'], p['kind']); u = by.get(key)
+        if p['kind'] == 'unplaced':                                            # a stretch whose Ṛk is not certain, or a chapter outside the sūktas: a unit of its own, shown at prose level
+            if not any(it[0] == 'text' for it in p['en']): continue
+            nun += 1; u = dict(kind='unplaced', m=p['m'], s=p['s'], rk=None, kn=[], en=list(p['en']), notes=[], head=p.get('head') or '', page=p.get('page')); u['id'] = unit_id(vol, u) + str(nun)
+            after = [x for x in units if (x['m'], x['s']) == (p['m'], p['s']) and (not p.get('after') or (x['rk'] or 0) <= p['after'])]
+            units.insert(units.index(after[-1]) + 1 if after else len(units), u); continue
         if u is None and p['kind'] == 'summary':                               # the summary of the bhāṣya has no Kannada of its own: a unit beside the bhāṣya unit
             b = by.get((p['m'], p['s'], p['rk'], 'bhashya'))
             u = dict(kind='summary', m=p['m'], s=p['s'], rk=p['rk'], kn=[], en=[], notes=[]); u['id'] = unit_id(vol, u); by[key] = u; made += 1
@@ -239,7 +428,8 @@ def run(vol):
     empty = [u['id'] for u in need if not any(it[0] == 'text' for it in u.get('en', []))]
     kinds = collections.Counter(u['kind'] for u in units)
     rep = [f'# Vol {vol}: import report (rv import)', '', f'English file cut into {len(pieces)} pieces; units now {len(units)} ({made} summary units added beside their bhāṣya).', '',
-           '## Proof 1: every English paragraph placed once', f'- paragraphs of English text in the file: {ntext}', f'- placed in a unit: {ntext - lost}', f'- not placed (their piece has no unit): {lost}' + (f' in {len(orphans)} pieces: ' + ', '.join(sorted({str((p["m"], p["s"], p["rk"], p["kind"])) for p in orphans})[:12]) if orphans else ''),
+           '## Proof 1: every English paragraph placed once', f'- paragraphs of English text in the file: {ntext}'] + ([f'- of these under a Ṛk: {sum(1 for u in units if u.get("rk") for it in u.get("en", []) if it[0] == "text")}; in sūkta introductions: {sum(1 for u in units if u["kind"] == "intro" for it in u.get("en", []) if it[0] == "text")}; in the front matter: {sum(1 for u in units if u["kind"] == "preface" for it in u.get("en", []) if it[0] == "text")}',
+           f'- **not placed at Ṛk level (they stay at prose level, units of kind `unplaced`): {sum(1 for u in units if u["kind"] == "unplaced" for it in u["en"] if it[0] == "text")} paragraphs in {nun} stretches**'] + [f'  - {u["id"]} ({sum(1 for it in u["en"] if it[0] == "text")} paragraphs, p. {u.get("page")}): {u["head"]}' for u in units if u['kind'] == 'unplaced'] if old else []) + [ f'- placed in a unit: {ntext - lost}', f'- not placed (their piece has no unit): {lost}' + (f' in {len(orphans)} pieces: ' + ', '.join(sorted({str((p["m"], p["s"], p["rk"], p["kind"])) for p in orphans})[:12]) if orphans else ''),
            f'- placed more than once: {twice}', f'- parts that the English has and the Kannada file has no label for (units without Kannada; a fault of the supplied text or of its labels): {len(nolabel)}' + (': ' + ', '.join(nolabel) if nolabel else ''), f'- units that should have English and have none: {len(empty)}' + (': ' + ', '.join(empty[:15]) if empty else ''), '',
            '## Proof 2: the Sanskrit of the English file equals the source (verse, Pada, bhāṣya)'] + [f'- {k}: {v}' for k, v in sorted(cmp_.items())] + ([f'- units that differ: ' + ', '.join(bad[:20])] if bad else []) + ['',
            '## Repairs applied from data/import_fixes.json'] + ([f'- {x}' for x in fixed] or ['- none']) + ['',

@@ -75,6 +75,12 @@ def volume_rows(vol, english=True):
                                   sa='', sa_iast='', kn=kn if k == 0 else '', state=u.get('state') or '', open_notes=len(u.get('notes') or []) if k == 0 else 0,
                                   grp=f'{vol}:{m}.{s}.appendix', label=f'RV {m}.{s} · Pariśiṣṭa', gtitle=f'Pariśiṣṭa after Maṇḍala {m} · Sūkta {s}'))
             continue
+        if kind == 'unplaced':                                                   # English of an old volume that could not be placed at Ṛk level (rv import, parse_old): prose rows, as before
+            for k, para in enumerate(x for x in (NOTE.sub('', y).strip() for y in flat(en_items, 'text')) if x):
+                seq += 1
+                units.append(dict(id=f"{u['id']}.{k + 1:04d}", rk_to=None, vol=vol, mandala=m, sukta=s, rk=None, kind='prose', seq=seq, page=u.get('page'), title='', en=para, sa='', sa_iast='', kn='',
+                                  state=u.get('state') or '', open_notes=0, grp=f"{vol}:{u['id']}", label=(f'RV {m}.{s} · ' if m and s else '') + f'Vol {vol}', gtitle=((f'Maṇḍala {m} · Sūkta {s} · ' if m and s else '') + (u.get('head') or 'not placed at Ṛk level'))))
+            continue
         seq += 1; seen[u['id']] += 1; to = u.get('rk_to') if rk else None
         uid = u['id'] if seen[u['id']] == 1 else f"{u['id']}~{seen[u['id']]}"          # an id the units give twice (a part printed twice in the supplied text) stays apart
         rks = f'{rk}–{to}' if to else rk
@@ -338,6 +344,8 @@ def check(vols):
         should = q("select count(*), sum(en<>'') from units where vol=? and kind not in ('samhita','pada','bhashya','english','prose','quote','table') and (kn<>'' or en<>'')", v)[0] if not prose else q("select count(*), sum(en<>'') from units where vol=? and (kn<>'' or en<>'')", v)[0]
         hybrid = not prose and bool(q("select 1 from units where vol=? and kind='prose' and id like '%.g%' limit 1", v))
         if hybrid: print(f'English not laid into the units (the English file goes by pages): it is in beside them at prose level, {q("select count(*) from units where vol=? and kind in (chr(112)||chr(114)||chr(111)||chr(115)||chr(101),chr(113)||chr(117)||chr(111)||chr(116)||chr(101),chr(116)||chr(97)||chr(98)||chr(108)||chr(101))".replace("chr(112)||chr(114)||chr(111)||chr(115)||chr(101)", "\'prose\'").replace("chr(113)||chr(117)||chr(111)||chr(116)||chr(101)", "\'quote\'").replace("chr(116)||chr(97)||chr(98)||chr(108)||chr(101)", "\'table\'"), v)[0][0]} rows; a heading names the Ṛk for {len(at_prose & set(found))} of the {len(found)} Ṛks found')
+        npl = q("select count(*), count(distinct grp) from units where vol=? and kind='prose' and id like '%.unplaced%'", v)[0]
+        if npl[0]: print(f'English not placed at Ṛk level (prose level, units of kind unplaced): {npl[0]} paragraphs in {npl[1]} stretches')
         nw = q('select count(*) from words where vol=?', v)[0][0]; nc = q('select count(*) from contents where vol=?', v)[0][0]
         notes = q('select sum(open_notes) from units where vol=?', v)[0][0] or 0
         print(f'units {n_units}; units that should have English {should[0]}, with English {should[1] or 0}; words {nw}; contents rows {nc}; open notes {notes}')
