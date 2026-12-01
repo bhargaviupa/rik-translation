@@ -11,7 +11,7 @@ HEAD = [('संहितापाठः', 'samhita'), ('पदपाठः', 'p
 NOTE = '⟨NOTE⟩'
 ORD = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth'.split())}
 
-def parse_en(vol, mandalas=()):
+def parse_en(vol, mandalas=(), have=None):
     """-> ordered list of pieces {m, s, rk, kind, en: [items]}; item = ['text', line] | ['block', [Devanagari lines]] | ['label', name]."""
     L = open(vol_paths(vol)['en'], encoding='utf8').read().split('\n'); pieces = []; cur = None; m = s = rk = None; last = {}; st = collections.Counter()
     def start(kind):
@@ -75,7 +75,7 @@ def parse_en(vol, mandalas=()):
         mm = re.match(r'#### Ṛk (\d+)(.*)$', t)
         if mm:
             n_ = int(mm.group(1))
-            if n_ == rk and 'contin' not in mm.group(2) and any(pp['kind'] == 'samhita' and (pp['m'], pp['s'], pp['rk']) == (m, s, n_) for pp in pieces):
+            if n_ == rk and 'contin' not in mm.group(2) and (have is None or (m, s, n_ + 1) in have) and any(pp['kind'] == 'samhita' and (pp['m'], pp['s'], pp['rk']) == (m, s, n_) for pp in pieces):
                 nxt = next((x.strip() for x in L[i + 1:i + 8] if x.strip()), '')      # the same number a second time, and a verse under it again: the next Ṛk (a misprinted verse number kept by the translator)
                 if re.match(r'#{5,6} ', nxt) and kind_of(nxt) == 'samhita': n_ += 1; st['Ṛk headings with the number of the Ṛk before them and a verse of their own, taken as the next Ṛk'] += 1
             rk = n_; cur = None
@@ -100,7 +100,7 @@ def parse_en(vol, mandalas=()):
 def letters(lines): return canon(' '.join(lines))
 
 def run(vol):
-    P = vol_paths(vol); units = load_units(vol); pieces, st = parse_en(vol, {u['m'] for u in units if u.get('m') and u.get('s')})
+    P = vol_paths(vol); units = load_units(vol); pieces, st = parse_en(vol, {u['m'] for u in units if u.get('m') and u.get('s')}, {(u['m'], u['s'], u['rk']) for u in units if u.get('rk')})
     by = {}
     for u in units: by.setdefault((u['m'], u['s'], u['rk'], u['kind']), u); u['en'] = []; u['notes'] = []
     orphans = []; made = 0; nolabel = []
