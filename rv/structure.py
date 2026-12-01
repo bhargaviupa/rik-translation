@@ -166,6 +166,10 @@ def parse_kn(vol, ref=None, mandalas=()):
     def ensure():
         if cur is None: start('front' if s is None else ('intro' if rk is None else 'loose'))
         return cur
+    mtitle = set(); nexth = None                                              # a Maṇḍala title line counts only when no Ṛk heading follows it before the next sūkta heading
+    for i in range(len(L) - 1, -1, -1):
+        if L[i].startswith('#### ಋಕ್ ') or L[i].startswith('## ಸೂಕ್ತ '): nexth = L[i][:3]
+        elif MANDALA_TITLE.fullmatch(L[i].strip()) and nexth == '## ': mtitle.add(i)
     for i, l in enumerate(L):
         t = l.strip()
         if i < 6 and (l.startswith('# ') or (t.startswith('*The Kannada text') and t.endswith('*'))): continue
@@ -205,7 +209,7 @@ def parse_kn(vol, ref=None, mandalas=()):
             if cur is not None and cur['kn'] and cur['kn'][-1][0] != 'break': cur['kn'].append(['break'])
             continue
  
-        if MANDALA_TITLE.fullmatch(t) and s is not None and (rk is not None or appendix) and pending is None:      # the introduction to the next Maṇḍala: a unit of its own (its Maṇḍala is set at the next sūkta heading)
+        if i in mtitle and s is not None and (rk is not None or appendix) and pending is None:      # the introduction to the next Maṇḍala: a unit of its own (its Maṇḍala is set at the next sūkta heading)
             s = rk = rk_to = None; appendix = False; mand = start('mandala'); st['introductions to a Maṇḍala inside the volume (one unit each)'] += 1
         if APPENDIX.fullmatch(t) and s is not None and not appendix:                 # the Pariśiṣṭa: one unit of its own after the sūkta, to the next sūkta
             rk = rk_to = None; appendix = True; start('appendix'); st['Pariśiṣṭa sections (one unit each, after their sūkta)'] += 1
