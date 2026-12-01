@@ -2,14 +2,14 @@
  "vol": 19,
  "range_line": "Maṇḍala 5 · Sūktas 9–62",
  "adhyaya_line": "First, Second and Third Adhyāyas of the Fourth Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>Mysore, 1953",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied], 1953",
  "year": "1953",
  "note_style": "NOTE",
  "english_md": "vol19/Rigveda_Samhita_Vol19_English_Translation.md",
  "kannada_md": "vol19/Rigveda_Samhita_Vol19_Kannada_Text.md",
  "supplied_md": "vol19/html/rig_19.md",
  "out": "vol19_full",
- "press": "Mysore",
+ "press": "",
  "contents": {
   "start": "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ",
   "end": "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ ಸಮಾಪ್ತವು",
@@ -18,5 +18,6 @@
    "",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "press_original": "Mysore"
 }

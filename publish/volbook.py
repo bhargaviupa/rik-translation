@@ -328,9 +328,12 @@ def intro_headings(body):
     return re.sub(r'<p><strong>Pīṭhike \(Introduction\)([^<]*)</strong></p>', rep, body)
 
 def printed_at(cfg):
-    """' at PRESS, YEAR' from what the volume's pubcfg has (press and year only where they are known: an empty one is left out, never guessed)"""
-    parts = [x for x in (cfg.get('press', 'Śrī Śāradā Press, Mysore'), cfg.get('year', '')) if x and x.strip()]
-    return (' at ' + ', '.join(parts)) if parts else ''
+    """' at PRINTER, YEAR': the printer of the original is NOT named (user, Dec 1 2026: old press details are not printed); the name comes from
+    publish/release.json "printer" when the user fills it, else the placeholder.  The year of the original's printing, where pubcfg has it, stays."""
+    try: pr = json.loads((PUB / 'release.json').read_text(encoding='utf8')).get('printer', '').strip()
+    except Exception: pr = ''
+    parts = [pr or '[printer to be supplied]'] + ([cfg['year'].strip()] if cfg.get('year', '').strip() else [])
+    return ' at ' + ', '.join(parts)
 
 def front(cfg, lang, fmi, toc_blocks):
     eng = lang == 'eng'

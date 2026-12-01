@@ -2,9 +2,9 @@
  "vol": 13,
  "range_line": "Maṇḍala 1 · Sūktas 166–183",
  "adhyaya_line": "Fourth Adhyāya of the Second Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>Śrī Śāradā Press, Mysore",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied]",
  "year": "",
- "press": "Śrī Śāradā Press, Mysore",
+ "press": "",
  "kannada_md": "vol13/Rigveda_Samhita_Vol13_Kannada_Text.md",
  "out": "vol13_full",
  "kannada_only": true,
@@ -19,5 +19,6 @@
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
  },
- "english_md": "vol13/Rigveda_Samhita_Vol13_English_Translation.md"
+ "english_md": "vol13/Rigveda_Samhita_Vol13_English_Translation.md",
+ "press_original": "Śrī Śāradā Press, Mysore"
 }
