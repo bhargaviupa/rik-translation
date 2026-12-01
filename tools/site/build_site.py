@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Static website for the English translation of all volumes.
 
-    python3 tools/site/build_site.py [--out site/dist] [N ...]
+    python3 tools/site/build_site.py [--out site/dist] [--with-content] [N ...]
+
+Default = shell only (home + about, volumes "coming soon", NO translation text).
+--with-content builds the full reading site.
 
 Reads volN/Rigveda_Samhita_VolN_English_Translation.md, splits it at every
 '## ' heading (preface, contents, sūkta ...), writes one HTML page per
@@ -30,6 +33,7 @@ h1{font-size:1.7rem}
 .crumbs,.mut{color:var(--mut);font-size:.9rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:12px;padding:0;list-style:none}
 .grid li a{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem;text-decoration:none;color:var(--fg);height:100%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem;height:100%}
 .grid li a:hover{border-color:var(--acc)}
 .grid b{display:block;color:var(--acc)}
 ul.toc{padding-left:1.1rem}
@@ -127,12 +131,48 @@ def build_vol(n, out):
              '<p class="crumbs"><a href="../index.html">Home</a></p>'), encoding="utf-8")
     return {"n": n, "span": span, "prog": prog, "sections": len(secs), "idx": index}
 
+def build_shell(out):
+    """Site frame only: no translation text, no section titles, no search."""
+    cards = []
+    for n in range(1, 31):
+        f = ROOT / f"vol{n}" / f"Rigveda_Samhita_Vol{n}_English_Translation.md"
+        if not f.exists():
+            continue
+        with f.open(encoding="utf-8") as fh:
+            head = "".join(l for l in fh if l.startswith("## "))
+        sk = re.findall(r"S[ūu]kta (\d+)(?: \(Ma[ṇn][ḍd]ala (\d+)\))?", head, re.I)
+        span = f"Sūktas {sk[0][0]}–{sk[-1][0]}" if sk else ""
+        cards.append(f'<li><div class="card"><b>Volume {n}</b><span class="mut">{html.escape(span)}'
+                     f'{"<br>" if span else ""}Coming soon</span></div></li>')
+    home = ("<h1>Ṛgveda Saṃhitā — English translation</h1>"
+            "<p>An English translation of the Ṛgveda-saṃhitā, made from the 1949–52 Kannada edition "
+            "(Sāyaṇa’s bhāṣya with H. P. Venkata Rao’s Kannada commentary), in 30 volumes.</p>"
+            "<p>The translation is not yet published. This site will carry it volume by volume.</p>"
+            f'<ul class="grid">{"".join(cards)}</ul>'
+            '<p><a href="about.html">About the project</a></p>')
+    about = ("<h1>About the project</h1>"
+             "<p>The work translates the Ṛgveda-saṃhitā together with Sāyaṇa’s commentary and the Kannada "
+             "commentary of H. P. Venkata Rao. Every Sanskrit citation is given in Devanagari, transliteration "
+             "and English.</p><p>Publication details, rights and the release schedule will be added here.</p>")
+    (out / "index.html").write_text(page("Ṛgveda Saṃhitā — English translation", home, "").replace(
+        '<input id="q" type="search" placeholder="Search titles, press Enter" aria-label="Search">', ""), encoding="utf-8")
+    (out / "about.html").write_text(page("About", about, "").replace(
+        '<input id="q" type="search" placeholder="Search titles, press Enter" aria-label="Search">', ""), encoding="utf-8")
+    print("shell built (no translation text):", out)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("vols", nargs="*", type=int)
+    ap.add_argument("--with-content", action="store_true", help="include the translation text (default: shell only)")
     ap.add_argument("--out", default=str(ROOT / "site" / "dist"))
     a = ap.parse_args()
     out = Path(a.out)
+    if not a.with_content:
+        if out.exists():
+            shutil.rmtree(out)
+        out.mkdir(parents=True)
+        build_shell(out)
+        return
     vols = a.vols or list(range(1, 31))
     if not a.vols and out.exists():
         shutil.rmtree(out)
