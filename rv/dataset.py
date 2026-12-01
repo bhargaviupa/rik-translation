@@ -48,7 +48,13 @@ def ref_count(m, s):
         _REF[m] = c
     return _REF[m][s]
 
-def volume_rows(vol, english=True):
+def prose_volume(vol):
+    """a volume of chapters with a few sūktas at its end (Vol 1): more than half of its pages stand in units without a Ṛk"""
+    path = os.path.join(vol_paths(vol)['data'], 'units.jsonl'); n = collections.Counter()
+    for l in open(path, encoding='utf8'): n[bool(json.loads(l).get('rk'))] += l.count('["page",')
+    return n[False] > n[True]
+
+def volume_rows(vol, english=True, rks_only=False):
     """-> (units, words) as lists of dicts, in the order of the book.  english=False: the volume's English is not laid into its units (an old
     volume, whose English file goes by pages): the units give the Sanskrit and the Kannada of each Ṛk only"""
     path = os.path.join(vol_paths(vol)['data'], 'units.jsonl')
@@ -61,6 +67,7 @@ def volume_rows(vol, english=True):
                 if start_page is None or not any(x[0] in ('text', 'block') for x in (u.get('kn') or [])[:(u.get('kn') or []).index(it)]): start_page = it[1]
                 page = it[1]
         kind = u['kind']; m, s, rk = u.get('m'), u.get('s'), u.get('rk')
+        if rks_only and not rk: continue
         en_items = (u.get('en') or []) if english else []
         en = NOTE.sub('', '\n'.join(flat(en_items, 'text'))).strip()
         kn = '\n'.join(flat(u.get('kn'), 'text')).strip()
@@ -244,7 +251,13 @@ def build(vols):
     out = os.path.join(ROOT, 'dataset', 'out'); os.makedirs(out, exist_ok=True)
     units, words, contents, pages = [], [], [], []
     for v in vols:
-        if os.path.exists(os.path.join(vol_paths(v)['data'], 'units.jsonl')):
+        if os.path.exists(os.path.join(vol_paths(v)['data'], 'units.jsonl')) and prose_volume(v):
+            # chapters of prose with a few sūktas (Vol 1): the prose reader as before, and beside it the Ṛks from the units (verse, Pada, bhāṣya and
+            # the Kannada of every part); the English stays in the prose rows, under its headings, so that nothing stands twice
+            u, w = volume_rows(v, english=False, rks_only=True); pu, c = prose_rows(v); pages += kannada_pages(v)
+            for x in pu: x['seq'] += len(u)
+            u += pu
+        elif os.path.exists(os.path.join(vol_paths(v)['data'], 'units.jsonl')):
             u, w = volume_rows(v); c = contents_rows(v)
             should = [x for x in u if x['rk'] and x['kind'] in ('pratipada', 'bhavartha')]
             if should and sum(1 for x in should if x['en']) < 0.5 * len(should):      # an old volume: its English file goes by pages and is not laid into the units.

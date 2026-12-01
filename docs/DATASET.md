@@ -19,12 +19,19 @@ project's own transliteration (`publish/tools/translit`).
   sūkta ("(Ṛgveda 1.1)") and the Ṛk ("The Fourth Mantra") the rows carry the address; in Vol 1 only some Ṛks have a heading of their own
   (1.1: Ṛks 1, 2, 4, 7; 1.2: all nine), so the text of the others stands under the Ṛk before them.
 
-- **An old volume (2–10): units and prose side by side.** Its Kannada file is cut into units like any other (the headings found from the
-  verses), so every Ṛk has its verse, Pada, bhāṣya and the Kannada of the word meanings, gist, notes and grammar under its address. Its English
-  file goes by pages and is not laid into the units (`rv import` lays nothing when the file has no Ṛk headings); the dataset reads it by its own
-  headings, as for a prose volume, from `publish/work/volN_clean.md` or, where that is missing, from the English file itself. A heading that
-  names the sūkta or the Ṛk ("Sūkta 21, Rik 2", "Rik 52.3", "The Third Mantra", "Ṛk 12") gives the rows under it that address until another is
-  named. `rv dataset` chooses this by itself when fewer than half of a volume's word meanings and gists have English in the units.
+- **An old volume (2–10): its English file goes by pages** ("### Page 44 — Sūkta 21, Rik 1"). Its Kannada file is cut into units like any other
+  (the headings found from the verses). `rv import` lays the English into the units with the cutter `parse_old` (it is used by itself when the
+  file's headings lay fewer than half of the word meanings and gists): the Ṛk of a stretch is known from its verse (the Devanagari block under a
+  Saṃhitā label, matched to the reference verses in their order), the part from the file's own labels in bold, the sūkta from its heading or
+  title line. Text is taken over as it stands; label lines, page headings and the transliteration of Sanskrit blocks are left behind; the
+  translation of the bhāṣya is the unit `summary`. A chapter outside the sūktas (the Pariśiṣṭa of Vol 5) or a stretch whose Ṛk is not certain
+  becomes a unit of kind `unplaced`, which the dataset shows as prose rows under its heading; `volN/review/import_report.md` counts them.
+  (Where even that fails — fewer than half of the word meanings and gists in the units — `rv dataset` still reads the English file by its own
+  headings beside the units, `prose_rows(sticky=True)`; no volume needs this today.)
+- **A volume of chapters with a few sūktas (Vol 1):** read by the prose reader as described above; beside it the Ṛks of its sūktas stand as unit
+  rows (verse from the reference, Pada, bhāṣya, the Kannada of every part) from `vol1/data/units.jsonl` (`rv structure 1 --mandalas 1`). The
+  English stays in the prose rows under its headings, so nothing stands twice. `rv dataset` chooses this when more than half of a volume's pages
+  stand in units without a Ṛk.
 - **Other kinds of unit:** `mandala` (the introduction to a Maṇḍala that begins inside a volume; id `18.5.000.00.mandala`), and the Pariśiṣṭa
   after a sūkta (kind `appendix` in the units; in the database prose rows of the group "Pariśiṣṭa after Maṇḍala 5 · Sūkta 87"). Verses the
   edition prints after a sūkta under a further number (10.142 "9") carry no Ṛk address ("RV 10.142 · Pariśiṣṭa").
@@ -39,7 +46,7 @@ Its last line is the volume's row of `docs/DATASET_STATUS.md`.
 | Table | One row is | Columns |
 |---|---|---|
 | `units` | one part of a Ṛk (verse, Pada, Sāyaṇa's bhāṣya, summary, word meanings, gist, the edition's English, a special-topic note, grammar), a sūkta introduction, the preface | `id` (17.3.062.10.bhavartha; a part the units give twice gets `~2`), `vol`, `mandala`, `sukta`, `rk`, `rk_to` (set where the edition prints two verses as one, a dvipadā pair: the row stands for Ṛks `rk`…`rk_to`), `kind`, `seq` (order in the book), `page` (Kannada edition), `title` (the word a special-topic note opens with), `en`, `sa` (Devanagari), `sa_iast`, `kn`, `state`, `open_notes` (editor's questions still open on the unit), `grp` / `gtitle` (what is read together: a Ṛk, or a section of prose), `label` |
-| `words` | one word of a Ṛk with its meaning | address, `word` (Devanagari), `iast`, `meaning` |
+| `words` | one word of a Ṛk with its meaning | address, `word` (Devanagari; empty in Vols 4, 5, 7–10 where the English file gives the headword in Latin letters only), `iast`, `meaning` |
 | `contents` | one line of the original's contents (from the English file's "Table of Contents"), or a heading of a prose volume | `sukta`, `kind` (heading / sukta / item), `title`, `page`, `unit` |
 | `pages` | the Kannada text of one page (prose volumes) | `vol`, `page`, `kn` |
 | `topics` | one tag on a special-topic note or an introduction | `unit_id`, `tag`, `category`, `hits` |
