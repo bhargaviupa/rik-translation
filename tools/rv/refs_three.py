@@ -3,8 +3,8 @@
 
   python3 tools/rv/crossrefs.py && python3 tools/rv/refs_master.py && python3 tools/rv/refs_three.py
 
-Writes REFERENCES_THREE_SCRIPTS.tsv (one row per work: English form, Kannada form, Devanagari form, and how often each script is found, summed over the
-volumes) and REFERENCES_KANNADA_FORMS.tsv (every Kannada form found before a number in the Kannada text of every volume, with its counts and, where the list
+Writes archive/references/REFERENCES_THREE_SCRIPTS.tsv (one row per work: English form, Kannada form, Devanagari form, and how often each script is found, summed over the
+volumes) and archive/references/REFERENCES_KANNADA_FORMS.tsv (every Kannada form found before a number in the Kannada text of every volume, with its counts and, where the list
 knows it, the work it stands for).  Reads only; changes no volume.
 The Devanagari form of a work is made from its English (IAST) form by the transliteration script, never typed; where the Sanskrit lines of the volumes
 show another form for the same work ("seen") both are listed.  A Kannada form the list does not know is marked "?" for the user."""
@@ -13,7 +13,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 sys.path.insert(0, os.path.join(ROOT, 'publish', 'tools', 'translit'))
 from indic_transliteration import sanscript
 lst = list(csv.DictReader(open(os.path.join(ROOT, 'rv', 'references.tsv'), encoding='utf8'), delimiter='\t'))
-master = list(csv.DictReader(open(os.path.join(ROOT, 'REFERENCES_MASTER.tsv'), encoding='utf8'), delimiter='\t'))
+master = list(csv.DictReader(open(os.path.join(ROOT, 'archive', 'references', 'REFERENCES_MASTER.tsv'), encoding='utf8'), delimiter='\t'))
 def dev(en):
     d = sanscript.transliterate(en, sanscript.IAST, sanscript.DEVANAGARI)
     return re.sub(r'(\S)्\.', r'\1.', d)             # a bare consonant before the dot ("म्.") is written "म."
@@ -66,7 +66,7 @@ for r in master:
 def by_decision(k):
     iast = sanscript.transliterate(k, sanscript.KANNADA, sanscript.IAST)
     return decided.get(nrm(iast), '')
-with open(os.path.join(ROOT, 'REFERENCES_KANNADA_FORMS.tsv'), 'w', encoding='utf8') as o:
+with open(os.path.join(ROOT, 'archive', 'references', 'REFERENCES_KANNADA_FORMS.tsv'), 'w', encoding='utf8') as o:
     o.write('Kannada form\ttotal\tstands for (English form of the work)\tstatus\t' + '\t'.join(f'vol{v}' for v in range(1, 19)) + '\n')
     for k, c in sorted(kcount.items(), key=lambda kv: -sum(kv[1].values())):
         tgt = klist.get(k, ''); st = 'in the list' if tgt else '?'
@@ -78,7 +78,7 @@ kuse = collections.Counter()
 for k, c in kcount.items():
     t = klist.get(k)
     if t: kuse[t] += sum(c.values())
-with open(os.path.join(ROOT, 'REFERENCES_THREE_SCRIPTS.tsv'), 'w', encoding='utf8') as o:
+with open(os.path.join(ROOT, 'archive', 'references', 'REFERENCES_THREE_SCRIPTS.tsv'), 'w', encoding='utf8') as o:
     o.write('work\tstatus\tEnglish form\tKannada form\tDevanagari form (made by script)\tDevanagari forms seen in the text\tuses: English\tuses: Devanagari\tuses: Kannada\tto settle\n')
     for r in canon:
         en = r['english']; k = (r['kannada'] or '').strip(); d = dev(en.split(' or ')[0].strip())

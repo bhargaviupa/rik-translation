@@ -2,7 +2,7 @@
 
 Task: make every volume use ONE set of reference abbreviations, in its printed legend and in its text. Change the volume files, by script, and prove nothing else changed.
 
-Read first: CLAUDE.md (rules 2, 3, 5, 7 and "References, uniform in all volumes"), rv/legends_by_volume_README.md, rv/legends_by_volume.tsv, docs/REFERENCES.md, .claude/agents/reference-corrector.md, tools/rv/refs_apply.py (docstring), REFERENCES_THREE_SCRIPTS.tsv.
+Read first: CLAUDE.md (rules 2, 3, 5, 7 and "References, uniform in all volumes"), rv/legends_by_volume_README.md, rv/legends_by_volume.tsv, docs/REFERENCES.md, .claude/agents/reference-corrector.md, tools/rv/refs_apply.py (docstring), archive/references/REFERENCES_THREE_SCRIPTS.tsv.
 
 ## Situation
 - The one list is `rv/references.tsv`: `legend` rows (the edition's 32 entries), `extra` rows (works the volumes cite that no legend explains, about 30), `mistake` rows (decided misreadings → the form to use). The reference-corrector already makes the NAMES before reference numbers uniform in the English, Devanagari and Kannada text of Vols 1–18 (numbers are never touched).
@@ -24,7 +24,7 @@ Read first: CLAUDE.md (rules 2, 3, 5, 7 and "References, uniform in all volumes"
 ## Goal
 1. Define the single set: the `legend` and `extra` rows of rv/references.tsv after the decisions above, one entry per work, with English, Devanagari and Kannada forms (Devanagari made by script from the English, never typed).
 2. Replace the legend of every volume that has one (Kannada text, English file, and what the print build uses: rv/printer.py `abbreviations_html`, publish/volbook.py) by that one legend, generated from the list, in the same order everywhere; ADD it to the five volumes that have none, where the others have it (front matter, before the first maṇḍala).
-3. Make the abbreviations in the text agree with it: run the reference-corrector (tools/rv/refs_apply.py), English, Devanagari and Kannada, after the list is final (the Jai. Pū. Sū. and Ath. Saṃ. changes above make it a bigger run: preview first). At the end, for every work, a count of how many different forms are still found in all volumes and scripts must be ONE (REFERENCES_MASTER.tsv shows it); any work with more than one form is listed for the user.
+3. Make the abbreviations in the text agree with it: run the reference-corrector (tools/rv/refs_apply.py), English, Devanagari and Kannada, after the list is final (the Jai. Pū. Sū. and Ath. Saṃ. changes above make it a bigger run: preview first). At the end, for every work, a count of how many different forms are still found in all volumes and scripts must be ONE (archive/references/REFERENCES_MASTER.tsv shows it); any work with more than one form is listed for the user.
 
 ## Stop and ask the user BEFORE writing, with the exact numbers
 - The Kannada form of each `extra` row: several are guesses of mine from the English or Devanagari (for example ಕಾ., ಅನು., ಧಾ., ಪಿಂ., ಬೃ. ದೇ.). List them for confirmation.

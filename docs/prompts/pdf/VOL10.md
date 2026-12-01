@@ -3,15 +3,14 @@
 Branch to work on: `claude/vol10-pdf` (create it from `main` if it does not exist; never push to `main`).
 
 ## Facts of this volume when the prompt was written (the script `publish/pdf_prep_report.py` is always right)
-- family A; builder: build_vol45.py; layout Printed p.; 15 Sūkta headings, 137 Ṛk headings; English file 17134 lines, progress: closed file
-- `[?]` 32, `[sic]` 50, `**NOTE**` 0, `**GLOSS**` 2, Kannada-script lines 351, lines ending in dots 68, clean-up dry run 400
-- preface of the original: yes; contents: yes (English file); introduction: no; pubcfg.json: no
+- family A; builder: build_vol45.py (English); volbook.py (Kannada); layout Printed p.; 15 Sūkta headings, 137 Ṛk headings; English file 17365 lines, progress: closed file
+- `[?]` 31, `[sic]` 50, `**NOTE**` 0, `**GLOSS**` 2, Kannada-script lines 435, lines ending in dots 68, clean-up dry run 397
+- preface of the original: yes; contents: yes (English file); introduction: no; pubcfg.json: yes
 
 ## Page order (user, Nov 28 2026; the embedder is ON and builds pages 1–7 itself)
 1 title · 2 imprint · 3 king · 4 guru · 5 present day · 6 thank-you · 7 our preface (placeholder) · 8 preface of the original ("Preface", Pīṭhike in footer) · 9 contents · 10 list of abbreviations · 11 Introduction (Vols 1, 5 only) · text, arabic 1 · closing remarks (off).
 
 ## Where this volume needs a decision or a question to the user (ask; never guess)
-- No `vol10/pubcfg.json`: write the minimal one (Step 1) from `STATUS.md`/`volcfg.json`; any of range, Aṣṭaka/Adhyāya line, imprint, press, year you cannot find there prints as "[… to be supplied]": list them as questions, do not invent.
 - `clean9` (`publish/vol67_clean.py`) discards everything before the first Sūkta, preface and contents with it: repair in the shared cleaner (Step 3b.2) and ask if unsure what belongs to the preface.
 - Old builder: it prints its own generated contents list and no list of abbreviations; Step 3b.3 (iii) and 3b.4 apply.
 
@@ -74,6 +73,14 @@ The prompt is the same for every volume. **What differs between volumes is read 
 
 ## How the user's comments are handled (the user's standing instruction)
 A comment on a page is almost always meant **for all pages and all volumes**. So: (1) write it as a rule in `docs/REQUIREMENTS.md` A4; (2) build it into the shared step `publish/printfix.py` / `publish/style_footer.css` (or the shared text tool), never into the volume's builder unless the thing exists only there; (3) rebuild, run the check, look at the page as an image; (4) answer with the build number. Ask the user to quote "build NN, p. N" (the build number is in the footer). Several comments together are fixed in one rebuild.
+
+## Lessons of the first three volumes (Vols 28–30, Nov 28–29 2026; apply them, they are not optional)
+- **Build the English book only.** `python3 publish/build_all.py 10` builds English only (`--kan` is the Kannada session's). Never build, commit or compare Kannada PDFs in this task; if a build leaves one, delete it before committing.
+- **Preface and contents are in the English file** (user, Nov 29 2026: both exist for every volume; `vol10/pubcfg.json` exists for every volume). Check the `[embed]` line: `original_preface`, `contents` and `abbreviations` must be filled; if the contents slot is empty, find out why (pubcfg keys `contents`, `contents_en`, `no_index`) instead of leaving the volume without. A contents the user supplies as a scan of the printed pages goes through `docs/prompts/CONTENTS_TRANSCRIBE_PROMPT.md` (transcription, English, notes in `vol10/contents_src/`); never from memory, never invent entries for a missing scan page.
+- **Contents design** (borderless table, every entry a link, "↑ Contents" back-link on every heading) is built by `printfix`; look at the contents pages and three link targets as images. Printed pages that lost their anchor in the built HTML are the usual cause of a link one page off: list them, do not fix by hand.
+- **Check the English file after clean-up**: it must still end with exactly one `**Progress note:**` line (rule 3; `cleanup_remarks.py` must not remove it: if it does, restore it and report). A `## Sūkta N` heading or a page mark glued to the line before it is lost by pandoc: a blank line before it, logged in `repair_log.md`, changes no word.
+- **Shared files after a build**: `publish/BUILD_STATUS.md` and `publish/build_numbers.json` are rewritten; when merging with `main` keep the highest number per key and the newer row per PDF.
+- **Print the placeholders, never invent**: press, publisher, ISBN, rights and year print as "[… to be supplied]" unless the volume's own files give them; list them in the hand-over. NOTE and GLOSS markers print in a review copy; count them.
 
 ## Do not
 - Do not build or touch any other volume. The user reviews one volume at a time and stopped an all-volume run on Nov 26 2026.
