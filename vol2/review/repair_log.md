@@ -145,3 +145,9 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (86 entries, 16 sūktas, pp. 2–783); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (86 entries, 16 sūktas, pp. 2–783); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-29: tools/rv/cleanup_remarks.py 2 all --write (REQUIREMENTS B4.6, B2.6): session 0, paren 352, ownnote 246, twin 0, leaders 0 lines; every removal is a row of review/removed_remarks.tsv.
+
+- 2026-11-29 (English review PDF): line 3655, one long italic note of ours reworded so that it no longer opens with a page heading of the working file and no longer speaks in the first person ("Page headers: …", "as I read them", "the page is crowded"); the statement about what pp. 159–161 contain is kept. Shared fix: printfix.page_headings now also removes "Page N (upper|lower) — Sūkta N, Rik N" locators (94 in Vol 2).
+
+- 2026-11-29 English review PDF (docs/prompts/pdf/VOL2.md): tools/rv/cleanup_remarks.py 2 all --write: paren 352, ownnote 246 (session 0, twin 0, leaders 0), every removal a row of review/removed_remarks.tsv; open_readings.tsv rewritten (537 marks). Samples of whole-line removals read before writing: only process remarks ("as printed in the source", "Page headers …", "numerals as printed"). Shared print step: page headings with (upper|lower) locators no longer print; front-page slots now also found in old builders (preface headed "Translator's Preface", contents as the heading "Table of Contents").

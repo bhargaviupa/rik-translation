@@ -15,7 +15,9 @@ sys.path.insert(0, str(PUB))
 def builder(n):
     cfgp = ROOT / f'vol{n}' / 'pubcfg.json'
     if '--kan' in sys.argv and cfgp.exists(): return ['python3', str(PUB / 'volbook.py'), str(n), 'kan'], ROOT          # the Kannada book only (every volume with a pubcfg.json)
-    if cfgp.exists() and json.loads(cfgp.read_text(encoding='utf8')).get('kannada_only') and n > 10: return None, None    # Kannada book only and no English builder: built with --kan
+    if cfgp.exists() and json.loads(cfgp.read_text(encoding='utf8')).get('kannada_only') and n > 10:
+        c = json.loads(cfgp.read_text(encoding='utf8'))                    # Vols 11+ with a Kannada-only config: the English book is volbook.py N eng when the config names the English file (Nov 29 2026)
+        return (['python3', str(PUB / 'volbook.py'), str(n), 'eng'], ROOT) if c.get('english_md') and (ROOT / c['english_md']).exists() else (None, None)
     if cfgp.exists() and not json.loads(cfgp.read_text(encoding='utf8')).get('kannada_only'): return ['python3', str(PUB / 'volbook.py'), str(n), 'eng'], ROOT   # English book only by default: the Kannada book is built by its own session (--kan)
     if n == 1: return ['python3', 'build_vol1.py', 'full'], PUB
     if n == 2: return ['python3', 'build_vol2.py', 'full'], PUB

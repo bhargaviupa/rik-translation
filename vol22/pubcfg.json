@@ -2,13 +2,13 @@
  "vol": 22,
  "range_line": "Maṇḍala 7 · Sūktas 20–80",
  "adhyaya_line": "Fifth Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied]",
  "year": "",
  "press": "",
  "kannada_md": "vol22/Rigveda_Samhita_Vol22_Kannada_Text.md",
  "out": "vol22_full",
  "kannada_only": true,
- "_note": "Kannada book only (publish/pubcfg_kan.py from publish/kan_titles.tsv: scope: vol22 STATUS (expected) and running heads (7 . 20 to 7 . 80; the preface says 50, taken for an OCR slip); Kannada Text file complete (600 pages); English headings Sūkta 20–80 of Maṇḍala 7 confirm the range). The English book of this volume has no print build yet.",
+ "_note": "Kannada book only (publish/pubcfg_kan.py from publish/kan_titles.tsv: scope: vol22 STATUS (expected) and running heads (7 . 20 to 7 . 80; the preface says 50, taken for an OCR slip); Kannada Text file complete (600 pages); English headings Sūkta 20–80 of Maṇḍala 7 confirm the range). English book: build_all.py / volbook.py N eng (english_md added Nov 29 2026).",
  "supplied_md": "vol22/html/rig_22.md",
  "contents": {
   "start": "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ",
@@ -18,5 +18,6 @@
    "",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "english_md": "vol22/Rigveda_Samhita_Vol22_English_Translation.md"
 }

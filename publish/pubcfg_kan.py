@@ -20,8 +20,8 @@ def main(a):
         if p.exists(): print(f'vol{v}: pubcfg.json exists (kept)'); continue
         press, year = r['press'].strip(), r['year'].strip()
         cfg = {'vol': v, 'range_line': r['range_line'], 'adhyaya_line': r['adhyaya_line'].strip(),
-               'imprint': SERIES + ('<br>' + press + (', ' + year if year else '') if press else ''),
-               'year': year, 'press': press, 'kannada_md': f'vol{v}/Rigveda_Samhita_Vol{v}_Kannada_Text.md', 'out': f'vol{v}_full', 'kannada_only': True,
+               'imprint': SERIES + '<br>[printer to be supplied]' + (', ' + year if year else ''),          # the original's press is not printed (user, Dec 1 2026)
+               'year': year, 'press': '', 'press_original': press, 'kannada_md': f'vol{v}/Rigveda_Samhita_Vol{v}_Kannada_Text.md', 'out': f'vol{v}_full', 'kannada_only': True,
                '_note': 'Kannada book only (publish/pubcfg_kan.py from publish/kan_titles.tsv: ' + r['source'] + '). The English book of this volume has no print build yet.'}
         if not press: todo.append(v)
         p.write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + '\n', encoding='utf8'); print(f'vol{v}: pubcfg.json written')

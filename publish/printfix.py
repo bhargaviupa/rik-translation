@@ -182,7 +182,7 @@ def stamp(doc):
     print(f'[build] {key} build {nums[key]:02d}')
     return doc.replace('</head>', css + '</head>', 1)
 
-_PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)\]?\s*(?:(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
+_PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)\]?\s*(?:(\s*\((?:upper|lower)(?: half)?\))?\s*(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
 def page_headings(doc):
     """Safety net for every builder: a heading of the working file that is only a page of the original ("Page 221 (continued)",
     "Pages 46–47 — The Bashkala Samhita…") never prints.  It becomes the invisible page mark that feeds the footer; a title after the dash
@@ -190,7 +190,8 @@ def page_headings(doc):
     have = set(re.findall(r'<(?:div class="pgmark"|h3 class="pg") id="(p[0-9ivxlc]+)"', doc)); n = 0
     def rep(m):
         nonlocal n
-        tag, attrs, pg, rng, title = m.groups()
+        tag, attrs, pg, rng, half, title = m.groups()
+        if half and title and re.match(r'(Sūkta \d+|Rik \d+)\b', re.sub(r'<[^>]+>', '', title)): title = ''     # 'Page 412 (lower) — Sūkta 10, Rik 7': a locator of the working file, not a title
         if 'class="pg"' in attrs: return m.group(0)                      # volbook's own page mark
         n += 1; pid = 'p' + pg; idattr = '' if pid in have else f' id="{pid}"'; have.add(pid)
         out = f'<div class="pgmark"{idattr} data-p="Kannada edition p{"p" if rng else ""}. {pg}{rng}"></div>'
@@ -329,7 +330,7 @@ def mark_slots(doc):
     doc = tag_section(doc, 'abbreviations', ('abbr refl', 'abbr'))
     doc = tag_section(doc, 'original_preface', ('preface',))                    # volbook: the translated preface of frontmatter_en.json
     if 'original_preface' not in found:                                         # a heading "Preface …"/"Pīṭhike" of the text, up to the next heading of the text
-        m = re.search(r'<(h1|h2)\b[^>]*class="(?:part|book|chapter)[^"]*"[^>]*(?:data-orig="P[īi][ṭt]hike"[^>]*>|>\s*(?:<[^>]+>\s*)*Preface\b[^<]*)', doc)
+        m = re.search(r'<(h1|h2)\b[^>]*class="(?:part|book|chapter)[^"]*"[^>]*(?:data-orig="P[īi][ṭt]hike"[^>]*>|>\s*(?:<[^>]+>\s*)*(?:Translator\W{1,6}s\s+)?Preface\b[^<]*)', doc)
         if m:
             hend = doc.index('>', m.start()) + 1
             ends = [x.start() for x in (re.compile(r'<h1\b[^>]*class="(?:part|book)[^"]*"').search(doc, hend), re.compile(r'<h2\b[^>]*class="(?:sukta|chapter|part)[^"]*"').search(doc, hend),
@@ -338,6 +339,11 @@ def mark_slots(doc):
                 e = min(ends); chunk = doc[m.start():e]
                 doc = doc[:m.start()] + '<section class="slot" data-slot="original_preface">' + _tag_heads(chunk) + '</section>' + doc[e:]
                 found['original_preface'] = True
+    if 'contents' not in found:                                                 # old builders: the translated contents is a heading "Table of Contents" of the text with the table under it
+        m = re.search(r'<h2\b[^>]*class="chapter[^"]*"[^>]*>\s*(?:<[^>]+>\s*)*Table of Contents\b[^<]*(?:<[^>]+>[^<]*)*?</h2>', doc)
+        if m and re.search(r'<table\b[^>]*class="contents"', doc[m.end():m.end() + 400000].split('<h2', 1)[0]):
+            nxt = re.compile(r'<h[12]\b').search(doc, m.end()); e = nxt.start() if nxt else None
+            if e: doc = doc[:m.start()] + '<section class="slot" data-slot="contents">' + _tag_heads(doc[m.start():e]) + '</section>' + doc[e:]; found['contents'] = True
     return doc, found
 
 _BL_HEAD = re.compile(r'(<h[12] class="(?:[^"]*\s)?(?:sukta|part|book|chapter)(?:\s[^"]*)?")([^>]*>)(.*?)(</h[12]>)', re.S)
@@ -372,6 +378,56 @@ def generated_to_end(doc):
         doc = doc[:i] + '\n'.join(moved) + '\n' + doc[i:]
     return doc, len(moved)
 
+_WM_LABEL = re.compile(r'<p[^>]*>\s*(?:<strong>)?\s*॥\s*(?:Prati-?padārthaḥ|प्रतिपदार्थः)[^॥<]*॥[^<]*(?:</strong>)?(.*?)</p>', re.S)      # "॥ Prati-padārthaḥ ॥", "॥ Prati-padārthaḥ (Rik 2-6) ॥", "॥ प्रतिपदार्थः ॥ — Pratipadārtha of Rik 81.1"
+_WM_INLINE = re.compile(r'<p(?: [^>]*)?>\s*(?:<strong>)?Pratipadārtha([^<:—]{0,80}?)[:.]?(?:</strong>)?((?:\s*<span class="fn">.*?</span>|\s*<em>[^<]*</em>)*)\s*(\([^()<]{0,100}\))?\s*[—:\-.]?\s*(?:…\s*)?(.*?)</p>', re.S)   # label and words in one paragraph (Vols 3–7, 23, 28, 30)
+_WM_HEAD = re.compile(r'(<h[1-6][^>]*>)\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*(</h[1-6]>)')
+_TAILFN = re.compile(r'((?:\s*<span class="fn">.*?</span>)+)\s*$', re.S)
+_ENTRY_SPLIT = re.compile(r';\s+(?=(?:\([^()]{1,40}\)\s*)?(?:<[^>]+>)*[^;—<>]{1,70}?(?:</[^>]+>)*\s+—\s)')              # a "; " that opens the next "word — meaning"
+_DASH_SPLIT = re.compile(r'\s+-\s+(?=[(ऀ-ॿ<])')                                                          # " - " before the next Devanagari word (list items run together on a continued page)
+_DEVA_SPLIT = re.compile(r';\s+(?=[(ऀ-ॿ])')                                                              # "; " before the next Devanagari word (Vol 3: "word meaning; word meaning")
+_WM_LABEL_TEXT = '<p class="only-strong"><strong>Word-to-word meaning</strong>%s</p>'
+def _wm_items(html):
+    """the entries of a word-meaning paragraph, in order, text unchanged: separated by ' | ' (Vols 1–3), by ' - ' before a Devanagari word (continued pages),
+    by '; ' before the next 'word — meaning', or by '; ' before the next Devanagari word."""
+    html = html.strip()
+    if html.startswith('"') or html.startswith('“'): html = html[1:]
+    if html.endswith('"') or html.endswith('”'): html = html[:-1]
+    for sp in (None, _DASH_SPLIT, _ENTRY_SPLIT, _DEVA_SPLIT):
+        parts = html.split(' | ') if sp is None else sp.split(html)
+        if len(parts) >= 2: break
+    return [x.strip().rstrip(';').strip() for x in parts if x.strip()]
+def word_meanings(doc):
+    """The word-to-word meanings (REQUIREMENTS N3 part 5, N4 rule 4, A4 rule 20): the printed label is "Word-to-word meaning", not the working label
+    (प्रतिपदार्थ (Pratipadārtha), "॥ Prati-padārthaḥ ॥", "Pratipadārtha"), and the words stand one per line, as a list, in the order of the original,
+    the text unchanged.  A heading of the new layout is only relabelled (a list follows it); a list that follows an old-layout label is only relabelled;
+    a paragraph of entries (separated by " | " or "; ") becomes the list; notes at its end stay after the list.  Returns (doc, number of lists made)."""
+    n = [0]
+    doc = _WM_HEAD.sub(lambda m: m.group(1) + 'Word-to-word meaning' + m.group(2), doc)
+    def listing(entries_html):
+        t = _TAILFN.search(entries_html); tail = t.group(1).strip() if t else ''
+        if t: entries_html = entries_html[:t.start()]
+        items = _wm_items(entries_html)
+        if len(items) < 2: return None
+        n[0] += 1
+        return '<ul class="wm">' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>' + (f'<p>{tail}</p>' if tail else '')
+    out, pos = [], 0
+    for m in sorted(list(_WM_LABEL.finditer(doc)) + list(_WM_INLINE.finditer(doc)), key=lambda m: m.start()):
+        if m.start() < pos: continue
+        if m.re is _WM_INLINE:
+            lst = listing(m.group(4))
+            if not lst: continue
+            suffix = ' ' + m.group(1).strip() if m.group(1).strip().startswith('(') else (' ' + m.group(3) if m.group(3) else '')
+            out.append(doc[pos:m.start()]); out.append(_WM_LABEL_TEXT % (suffix + (m.group(2) or '')) + lst); pos = m.end(); continue
+        rest = m.group(1); label = _WM_LABEL_TEXT % (rest if rest.strip() else '')
+        nx = re.compile(r'(?:\s*<div class="pgmark"[^>]*></div>)*\s*(<ul\b|<p(?: [^>]*)?>(.*?)</p>)', re.S).match(doc, m.end())
+        if ' | ' in rest or ('—' in rest and len(rest) > 200):                                            # entries inside the label paragraph itself
+            lst = listing(rest); out.append(doc[pos:m.start()]); out.append(_WM_LABEL_TEXT % '' + (lst or rest)); pos = m.end(); continue
+        if nx and nx.group(1).startswith('<ul'): out.append(doc[pos:m.start()]); out.append(label); pos = m.end(); continue
+        lst = listing(nx.group(2)) if nx and nx.group(2) else None
+        if lst: out.append(doc[pos:m.start()]); out.append(label + lst); pos = nx.end()
+    out.append(doc[pos:])
+    return ''.join(out), n[0]
+
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
     Prints one line of counts, so that each build shows what was done."""
@@ -380,6 +436,7 @@ def fix(doc, quiet=False, stamp_it=True):
     doc, c['page headings out of the body'] = page_headings(doc)
     b0 = doc.count('<strong>'); doc = plain_sentences(doc); c['bold sentences and words set plain'] = b0 - doc.count('<strong>')
     doc = label_paragraphs(doc); c['label paragraphs'] = doc.count('<p class="only-strong">')
+    doc, c['word-meaning lists made'] = word_meanings(doc)
     doc = join_page_turns(doc); c['paragraphs joined over a page turn'] = doc.count('<span class="pgmark"')
     doc, c['generated lists moved to the end'] = generated_to_end(doc)
     doc = toc_tables(contents_sections(doc)); c['contents tables'] = doc.count('<table class="contents">')

@@ -19,7 +19,7 @@ def builder(n):
     cfg = ROOT / f'vol{n}' / 'pubcfg.json'
     old = 'build_vol1.py' if n == 1 else 'build_vol2.py' if n == 2 else 'build.py' if n == 3 else 'build_vol45.py' if 4 <= n <= 10 else None
     if cfg.exists():
-        if json.loads(cfg.read_text(encoding='utf8')).get('kannada_only'): return (old or '?') + ' (English); volbook.py (Kannada)'
+        if json.loads(cfg.read_text(encoding='utf8')).get('kannada_only'): return (old or 'volbook.py N eng') + ' (English); volbook.py (Kannada)'
         return 'volbook.py'
     return old or 'none: no pubcfg.json yet'
 
