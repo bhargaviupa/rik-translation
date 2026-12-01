@@ -69,10 +69,13 @@ def volume_rows(vol):
         if kind == 'vishesha' and en:                                            # a special-topic note opens with the word it discusses: "Indra—The commentator …"
             t = re.match(r'^\s*(.{2,60}?)\s*[—–]\s*\S', en)
             if t and '.' not in t.group(1): title = re.sub(r'\s*\(\*[^)]*\*\)', '', t.group(1)).strip()
+        if kind == 'mandala': g_ = dict(grp=f'{vol}:{m}.intro', label=f'Maṇḍala {m} · Vol {vol}', gtitle=f'Maṇḍala {m} · introduction')
+        else: g_ = None
         units.append(dict(id=uid, rk_to=to, vol=vol, mandala=m, sukta=s, rk=rk, kind=kind, seq=seq, page=start_page, title=title, en=en, sa=sa,
                           sa_iast=to_iast(sa) if sa else '', kn=kn, state=u.get('state') or '', open_notes=len(u.get('notes') or []),
                           grp=f'{vol}:{m}.{s}.{rk or 0}', label=(f'RV {m}.{s}' + (f'.{rks}' if rk else '')) if m else f'Vol {vol} front matter',
                           gtitle=(f'Maṇḍala {m} · Sūkta {s}' + (f' · Ṛk {rks}' if rk else ' · introduction')) if m else 'Front matter'))
+        if g_: units[-1].update(g_)
         if kind == 'pratipada':
             n = 0
             for line in flat(en_items, 'text'):
@@ -174,7 +177,7 @@ def topic_rows(units):
     out = []; sect = collections.OrderedDict()
     for u in units:
         if u['kind'] in ('prose', 'quote', 'table'): sect.setdefault(u['grp'], [u['id'], []])[1].append(u['en']); continue      # a prose section is tagged as a whole, on its first unit
-        if u['kind'] not in ('vishesha', 'intro', 'preface'): continue
+        if u['kind'] not in ('vishesha', 'intro', 'preface', 'mandala'): continue
         sect[u['id']] = [u['id'], [u['en']]]
     for uid, texts in sect.values():
         f = fold(' '.join(texts))

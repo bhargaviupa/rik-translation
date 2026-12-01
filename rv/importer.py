@@ -9,6 +9,7 @@ from .common import *
 HEAD = [('संहितापाठः', 'samhita'), ('पदपाठः', 'pada'), ('सायणभाष्यम्', 'bhashya'), ('Gist of the bh', 'summary'), ('Pratipad', 'pratipada'), ('Bhāvārtha', 'bhavartha'),
         ('English translation', 'english'), ('Printed English', 'english'), ('Special Topics', 'vishesha'), ('Viśeṣa', 'vishesha'), ('Grammar', 'grammar'), ('Vyākaraṇa', 'grammar')]
 NOTE = '⟨NOTE⟩'
+ORD = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth'.split())}
 
 def parse_en(vol):
     """-> ordered list of pieces {m, s, rk, kind, en: [items]}; item = ['text', line] | ['block', [Devanagari lines]] | ['label', name]."""
@@ -56,19 +57,26 @@ def parse_en(vol):
         if re.fullmatch(r'\*\*Pariśiṣṭa Mantras\*\*', t) and s is not None and not appendix:      # the Pariśiṣṭa after a Maṇḍala: one piece, to the next sūkta
             rk = None; appendix = True; start('appendix'); st['Pariśiṣṭa sections (one piece each)'] += 1
         if appendix and re.match(r'#{4,6} ', t): ensure()['en'].append(['text', '**' + re.sub(r'^#+\s*', '', t) + '**']); continue      # its headings are text of the Pariśiṣṭa
-        mm = re.match(r'## Maṇḍala (\d+)\s*$', t)
-        if mm: m = int(mm.group(1)); continue
+        mm = re.match(r'## Maṇḍala (\d+)\s*$', t) or (re.fullmatch(r'\*{0,2}The (' + '|'.join(ORD) + r') Maṇḍala\.?\*{0,2}', t, re.I) if s is not None and (rk or appendix) else None)
+        if mm:                                                                  # the introduction to the next Maṇḍala inside a volume: a piece of its own
+            was = cur is not None and cur['kind'] == 'mandala'; m = int(mm.group(1)) if mm.group(1).isdigit() else ORD[mm.group(1).capitalize()]
+            if s is not None and not was: s = rk = None; appendix = False; start('mandala'); st['introductions to a Maṇḍala (one piece each)'] += 1
+            if t.startswith('## '): continue
         mm = re.match(r'## Sūkta (\d+) \(Maṇḍala (\d+)\)', t)
         if mm: s, m, rk = int(mm.group(1)), int(mm.group(2)), None; start('intro'); continue
         mm = re.match(r'#### Ṛk (\d+)(.*)$', t)
         if mm:
-            rk = int(mm.group(1)); cur = None
+            n_ = int(mm.group(1))
+            if n_ == rk and 'contin' not in mm.group(2) and any(pp['kind'] == 'samhita' and (pp['m'], pp['s'], pp['rk']) == (m, s, n_) for pp in pieces):
+                nxt = next((x.strip() for x in L[i + 1:i + 8] if x.strip()), '')      # the same number a second time, and a verse under it again: the next Ṛk (a misprinted verse number kept by the translator)
+                if re.match(r'#{5,6} ', nxt) and kind_of(nxt) == 'samhita': n_ += 1; st['Ṛk headings with the number of the Ṛk before them and a verse of their own, taken as the next Ṛk'] += 1
+            rk = n_; cur = None
             if 'contin' in mm.group(2): st['"(continued)" headings dropped'] += 1
             continue
         mm = re.match(r'#{5,6} (.*)$', t) or re.fullmatch(r'\*\*(Bhāvārtha|Special Topics|Pratipad[aā]rtha|Grammar)\*\*(\s*\*\(contin[^)]*\)\*)?', t)
         if mm:
             kind = kind_of(mm.group(1))
-            if rk is None and s is not None:                                    # inside a sūkta's introduction: Sāyaṇa's block, Anuvāda, Particulars
+            if rk is None and (s is not None or (cur is not None and cur['kind'] == 'mandala')):      # inside a sūkta's introduction: Sāyaṇa's block, Anuvāda, Particulars
                 ensure()['en'].append(['label', mm.group(1).strip()]); continue
             if kind is None: ensure()['en'].append(['text', '**' + mm.group(1).strip() + '**']); st['other sub-headings kept as text'] += 1; continue
             prev = next((p for p in reversed(pieces) if (p['m'], p['s'], p['rk'], p['kind']) == (m, s, rk, kind)), None) if rk else None
@@ -106,10 +114,11 @@ def run(vol):
             b = by.get((p['m'], p['s'], p['rk'], 'bhashya'))
             u = dict(kind='summary', m=p['m'], s=p['s'], rk=p['rk'], kn=[], en=[], notes=[]); u['id'] = unit_id(vol, u); by[key] = u; made += 1
             units.insert(units.index(b) + 1 if b is not None else len(units), u)
-        if u is None and (p['rk'] or p['kind'] == 'appendix') and any(it[0] == 'text' for it in p['en']):       # the English has a part whose label the Kannada file lacks: a unit without Kannada, listed
+        if u is None and (p['rk'] or p['kind'] in ('appendix', 'mandala')) and any(it[0] == 'text' for it in p['en']):       # the English has a part whose label the Kannada file lacks: a unit without Kannada, listed
             after = [x for x in units if (x['m'], x['s'], x['rk']) == (p['m'], p['s'], p['rk'])] if p['rk'] else [x for x in units if (x['m'], x['s']) == (p['m'], p['s'])]
             u = dict(kind=p['kind'], m=p['m'], s=p['s'], rk=p['rk'], kn=[], en=[], notes=[], no_kn_label=True); u['id'] = unit_id(vol, u); by[key] = u; nolabel.append(u['id'])
-            units.insert(units.index(after[-1]) + 1 if after else len(units), u)
+            if p['kind'] == 'mandala': nxt = next((x for x in units if x['m'] == p['m'] and x['s']), None); units.insert(units.index(nxt) if nxt else len(units), u)
+            else: units.insert(units.index(after[-1]) + 1 if after else len(units), u)
         if u is None: orphans.append(p); continue
         u['en'] += p['en']
         if p.get('loose'): u.setdefault('loose', []).extend(p['loose'])

@@ -41,6 +41,7 @@ def read_reference(mandalas):
     return out
 
 def unit_id(vol, u):
+    if u.get('s') is None and u['kind'] == 'mandala' and u.get('m'): return f"{vol}.{u['m']}.000.00.mandala"      # the introduction to a Maṇḍala inside a volume
     if u.get('s') is None: return f"{vol}.front.{u['kind']}"
     return f"{vol}.{u['m']}.{u['s']:03d}." + (f"{u['rk']:02d}." if u.get('rk') else '00.') + u['kind']
 

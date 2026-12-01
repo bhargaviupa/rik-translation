@@ -12,6 +12,7 @@ STRAY = re.compile(r'[-–—_.:;,|\s0-9೦-೯]*[0-9೦-೯_][-–—_.:;,|\s0-
 STRAY_LATIN = re.compile(r'[A-Za-z0-9\-]{1,8}')                                  # a short Latin scrap in Kannada text (page signature misread)
 ORDER = ['intro', 'samhita', 'pada', 'bhashya', 'summary', 'pratipada', 'bhavartha', 'english', 'vishesha', 'grammar']
 APPENDIX = re.compile(r'ಪರಿಶಿಷ್ಟಮಂತ್ರಗಳು\s*[.।]?')                       # the heading of the Pariśiṣṭa mantras printed after a Maṇḍala: no Ṛks of the Saṃhitā follow until the next sūkta
+MANDALA_TITLE = re.compile(r'\S*ನೆಯ\s+ಮಂಡಲವು\s*[.।]?')                    # "ಐದನೆಯ ಮಂಡಲವು.": the introduction to the next Maṇḍala begins (inside a volume)
 TITLE = re.compile(r'\s*\S+(\s+\S+)?\s+ಸೂಕ್ತವು\s*[.।]?\s*')            # the sūkta's title line: an ordinal and 'sūktavu', nothing else
 
 ORDINAL_TITLE = re.compile(r'(\S+\s+){0,3}\S*ನೆಯ\s+ಸೂಕ್ತ(ವು)?\s*[.।]?')      # "ಐದನೆಯ ಮಂಡಲದ ಒಂಭತ್ತನೆಯ ಸೂಕ್ತವು.": a title line, also with the Maṇḍala before it
@@ -111,15 +112,52 @@ def add_headings(L, ref, st):
         if any(x == y + n - 1 for y, (k, n) in extra.items()) and x + 1 < len(L) and L[x + 1].startswith('> ') and l.startswith('> '): out.append('')      # the verse ends here: what follows in the block is not verse
     return out
 
-def parse_kn(vol, ref=None):
+def fix_headings(L, ref, mandalas, st):
+    """A Kannada file that has its headings: two faults of the headings are repaired from the reference before the file is read.
+    (1) a sūkta heading with a Maṇḍala the volume has not (a misread running head) takes the Maṇḍala of the sūkta before it;
+    (2) a Ṛk heading whose number is already used in its sūkta, or whose verse is not the reference verse of that number, takes the next number
+        if the verse under it is that reference verse (a misprinted or misread verse number: "೧೦" twice in 5.4)."""
+    from rapidfuzz import fuzz
+    cz = lambda lines: re.sub('[०-९ ]', '', canon(' '.join(kn2deva(x[2:]) for x in lines)))
+    kd = lambda n: str(n).translate(str.maketrans('0123456789', '೦೧೨೩೪೫೬೭೮೯'))
+    out = list(L); m = s = None; seen = set(); last = 0
+    for i, l in enumerate(L):
+        t = l.strip()
+        mm = re.match(r'## ಮಂಡಲ ([೦-೯]+)\s*$', t)
+        if mm and int(mm.group(1).translate(KD)) not in mandalas: out[i] = ''; st['Maṇḍala headings with a Maṇḍala the volume has not, dropped'] += 1; continue
+        mm = re.match(r'## ಸೂಕ್ತ ([೦-೯]+) \(ಮಂಡಲ ([೦-೯]+)\)', t)
+        if mm:
+            s_, m_ = int(mm.group(1).translate(KD)), int(mm.group(2).translate(KD))
+            if m_ not in mandalas and m in mandalas: m_ = m; out[i] = f'## ಸೂಕ್ತ {kd(s_)} (ಮಂಡಲ {kd(m_)})'; st['sūkta headings with a Maṇḍala the volume has not, given the Maṇḍala before them'] += 1
+            m, s, seen, last = m_, s_, set(), 0; continue
+        mm = re.match(r'#### ಋಕ್ ([೦-೯]+)\s*$', t)
+        if not mm or s is None: continue
+        n = int(mm.group(1).translate(KD)); blk = []; lab = False
+        for j in range(i + 1, min(i + 60, len(L))):
+            if L[j].startswith('#'): break
+            if _label(L[j].strip()): 
+                if lab: break
+                lab = _label(L[j].strip()) == 'samhita'
+                if not lab: break
+            elif lab and L[j].startswith('> '): blk.append(L[j])
+            elif blk: break
+        b = cz(blk) if blk else ''
+        sc = lambda r: fuzz.ratio(b, re.sub('[०-९ ]', '', canon(' '.join(ref[(m, s, r)])))) if b and (m, s, r) in ref else 0
+        if (n in seen or (b and sc(n) < 60)) and (last + 1) not in seen and last + 1 != n and sc(last + 1) >= 75:
+            out[i] = f'#### ಋಕ್ {kd(last + 1)}'; st['Ṛk headings renumbered from the verse under them'] += 1; n = last + 1
+        seen.add(n); last = n
+    return out
+
+def parse_kn(vol, ref=None, mandalas=()):
     """-> (units in order, counters).  A unit: {kind, m, s, rk, kn: [items]}; an item is ['text', line] | ['block', [lines]] | ['page', n, head] | ['figure', path] | ['break']."""
     L = open(vol_paths(vol)['kn'], encoding='utf8').read().split('\n'); st = collections.Counter()
     if ref and not any(l.startswith('#### ಋಕ್ ') for l in L): L = add_headings(L, ref, st)
+    elif ref: L = fix_headings(L, ref, mandalas, st)
     sfix = {}; sp = os.path.join(vol_paths(vol)['data'], 'source_fixes.tsv')          # corrections of the supplied text (DESIGN §3.3): the file is never edited
     if os.path.exists(sp):
         for r in list(csv.reader(open(sp, encoding='utf8'), delimiter='\t'))[1:]:
             if len(r) >= 3: sfix[(r[0].strip(), r[1].strip())] = r[2].strip()
-    units = []; cur = None; m = s = rk = rk_to = None; appendix = False; expect_head = False; lastpage = None; pending = None      # pending: the introduction of the next sūkta, begun at its title line
+    units = []; cur = None; m = s = rk = rk_to = None; appendix = False; mand = None; expect_head = False; lastpage = None; pending = None      # pending: the introduction of the next sūkta, begun at its title line
     def start(kind):
         nonlocal cur
         cur = dict(kind=kind, m=m, s=s, rk=rk, kn=[]); units.append(cur)
@@ -145,6 +183,7 @@ def parse_kn(vol, ref=None):
         mm = re.match(r'## ಸೂಕ್ತ ([೦-೯]+) \(ಮಂಡಲ ([೦-೯]+)\)', t)
         if mm:
             s = int(mm.group(1).translate(KD)); m = int(mm.group(2).translate(KD)); rk = None; appendix = False; st['sūktas'] += 1
+            if mand is not None: mand['m'] = m; mand = None
             if pending is not None: pending['m'], pending['s'] = m, s; cur = pending; pending = None; st['sūkta introductions begun at their title line'] += 1
             else: start('intro')
             continue
@@ -157,7 +196,7 @@ def parse_kn(vol, ref=None):
         if (mm and mm.group(1).strip() in LABELS) or (fx and fx.startswith('label:')):
             kind = fx[6:] if fx else LABELS[mm.group(1).strip()]; st['label ' + kind] += 1
             if fx: st['labels restored from the corrections list (data/source_fixes.tsv)'] += 1
-            if appendix or pending is not None or (cur is not None and cur['kind'] == 'intro' and rk is None): ensure()['kn'].append(['label', kind]); continue      # a label inside a sūkta's introduction (Sāyaṇa's introductory block)
+            if appendix or pending is not None or (cur is not None and cur['kind'] in ('intro', 'mandala') and rk is None): ensure()['kn'].append(['label', kind]); continue      # a label inside a sūkta's introduction (Sāyaṇa's introductory block)
             prev = next((u for u in reversed(units) if u['s'] == s and u['rk'] == rk and u['m'] == m and u['kind'] == kind), None) if rk else None
             if prev is not None: cur = prev; cur['kn'].append(['break'])          # the label repeated after a page break: the same part goes on
             else: start(kind)
@@ -165,9 +204,12 @@ def parse_kn(vol, ref=None):
         if not t:
             if cur is not None and cur['kn'] and cur['kn'][-1][0] != 'break': cur['kn'].append(['break'])
             continue
+ 
+        if MANDALA_TITLE.fullmatch(t) and s is not None and (rk is not None or appendix) and pending is None:      # the introduction to the next Maṇḍala: a unit of its own (its Maṇḍala is set at the next sūkta heading)
+            s = rk = rk_to = None; appendix = False; mand = start('mandala'); st['introductions to a Maṇḍala inside the volume (one unit each)'] += 1
         if APPENDIX.fullmatch(t) and s is not None and not appendix:                 # the Pariśiṣṭa: one unit of its own after the sūkta, to the next sūkta
             rk = rk_to = None; appendix = True; start('appendix'); st['Pariśiṣṭa sections (one unit each, after their sūkta)'] += 1
-        if TITLE.fullmatch(t) and pending is None and s is not None and not (cur is not None and cur['kind'] == 'intro' and rk is None and not any(it[0] in ('text', 'block') for it in cur['kn'])):
+        if TITLE.fullmatch(t) and pending is None and (s is not None or mand is not None) and not (cur is not None and cur['kind'] == 'intro' and rk is None and not any(it[0] in ('text', 'block') for it in cur['kn'])):
             appendix = False                                                         # the title line of the next sūkta: its introduction begins here (not the title of the sūkta whose heading stands just above it)
             pending = dict(kind='intro', m=m, s=None, rk=None, kn=[]); units.append(pending); cur = pending
         u = ensure()
@@ -271,10 +313,10 @@ def compare_verses(vol, units, ref):
     return rows, st, kfix
 
 def build(vol, mandalas):
-    ref = read_reference(mandalas); units, st = parse_kn(vol, ref)
+    ref = read_reference(mandalas); units, st = parse_kn(vol, ref, mandalas)
     # merge parts that the Kannada file gives twice under one key (should not happen after the label rule above)
     first = next((u for u in units if u['kind'] == 'intro'), None)               # what stands after the preface and before the first sūkta heading is that sūkta's introduction
-    loose = [u for u in units if u['s'] is None and u['kind'] != 'preface']
+    loose = [u for u in units if u['s'] is None and u['kind'] not in ('preface', 'mandala')]
     if first is not None and loose:
         pre = []
         for u in loose: pre += ([['label', u['kind']]] if u['kind'] in ('bhashya',) else []) + u['kn']; units.remove(u)
@@ -282,7 +324,7 @@ def build(vol, mandalas):
     for u in units: u['id'] = unit_id(vol, u)
     ids = collections.Counter(u['id'] for u in units); st['unit ids used twice'] = sum(1 for v in ids.values() if v > 1)
     # the skeleton from the reference: which sūktas, how many verses
-    suktas = sorted({(u['m'], u['s']) for u in units if u['s'] is not None}); sk = []
+    suktas = sorted({(u['m'], u['s']) for u in units if u['s'] is not None and u['m'] is not None}); sk = []
     for (m, s) in suktas:
         nref = len({r for (mm, ss, r) in ref if mm == m and ss == s}); have = sorted({r for u in units if u['m'] == m and u['s'] == s and u['kind'] == 'samhita' for r in range(u['rk'], (u.get('rk_to') or u['rk']) + 1)})
         sk.append((m, s, nref, len(have), 'ok' if have == list(range(1, nref + 1)) else f'Ṛks present: {have}'))

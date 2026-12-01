@@ -70,9 +70,9 @@ table.tb { font-size:14px; margin:.6em 0; } table.tb td { padding:4px 8px; borde
 </main>
 <script>
 const D = /*DATA*/null;
-const KIND = {prose:'Text', quote:'Quotation', table:'Table', preface:'Preface', intro:'Introduction to the sūkta', samhita:'Saṃhitā-pāṭha', pada:'Pada-pāṭha', bhashya:'Sāyaṇa-bhāṣya', summary:'Summary of the bhāṣya',
+const KIND = {prose:'Text', quote:'Quotation', table:'Table', preface:'Preface', intro:'Introduction to the sūkta', mandala:'Introduction to the Maṇḍala', samhita:'Saṃhitā-pāṭha', pada:'Pada-pāṭha', bhashya:'Sāyaṇa-bhāṣya', summary:'Summary of the bhāṣya',
   pratipada:'Word-to-word meaning', bhavartha:'Gist', english:'English of the edition', vishesha:'Special Topics', grammar:'Grammar', loose:'Text'};
-const SCOPE = {All:null, Verse:['samhita','pada'], Translation:['bhavartha','english','summary','pratipada'], Commentary:['bhashya','intro','summary'], 'Special topics':['vishesha','grammar','preface']};
+const SCOPE = {All:null, Verse:['samhita','pada'], Translation:['bhavartha','english','summary','pratipada'], Commentary:['bhashya','intro','summary'], 'Special topics':['vishesha','grammar','preface','mandala']};
 // ---- search key: Latin without diacritics; Devanagari and Kannada are brought to it letter by letter
 const C = {क:'k',ख:'kh',ग:'g',घ:'gh',ङ:'n',च:'c',छ:'ch',ज:'j',झ:'jh',ञ:'n',ट:'t',ठ:'th',ड:'d',ढ:'dh',ण:'n',त:'t',थ:'th',द:'d',ध:'dh',न:'n',प:'p',फ:'ph',ब:'b',भ:'bh',म:'m',य:'y',र:'r',ल:'l',ळ:'l',व:'v',श:'s',ष:'s',स:'s',ह:'h'};
 const V = {अ:'a',आ:'a',इ:'i',ई:'i',उ:'u',ऊ:'u',ऋ:'r',ॠ:'r',ऌ:'l',ए:'e',ऐ:'ai',ओ:'o',औ:'au'};
