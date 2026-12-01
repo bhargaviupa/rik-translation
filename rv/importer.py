@@ -138,6 +138,7 @@ def old_label(t):
     if re.match(r'(Grammar|Vy[āa]kara[ṇn]a)[^*]*\b(within|inside|in) the [Bb]h|Grammatical', core): return None
     for kind, rx in OLD_RX:
         m2 = rx.match(core)
+        if not m2 and rx.match(b.lstrip('॥ ')) and re.match(r'[॥\s]*[ऀ-ॿ]', b): return kind, mm.group(2).strip(), b, pre.strip()      # "॥ सायणभाष्यम् ॥ — Sāyaṇa's application note …": the name in Devanagari decides
         if m2:
             tail = core[m2.end():]
             if re.match(r"\s*(?:['’]s\b|says|explains|cites|quotes|reads|gives|takes|has\b|here\b|and\b|[—–-]\s*\w+\s+\w+\s+\w+\s+\w+\s+\w+)", tail) and '॥' not in b: return None      # a sentence that opens with the name, not a label
@@ -157,7 +158,7 @@ def parse_old(vol, units, ref):
     inside = {(m_, s_, r_) for (m_, s_, r0), to in span.items() for r_ in range(r0 + 1, to + 1)}
     keys = [k for k in sorted(ref) if (k[0], k[1]) in order and k not in inside]
     rc = [re.sub('[०-९ ]', '', canon(' '.join(x for r_ in range(k[2], span.get(k, k[2]) + 1) for x in ref.get((k[0], k[1], r_), [])))) for k in keys]
-    cz = lambda lines: re.sub('[०-९0-9 ]', '', canon(' '.join(re.sub(r'^>\s?', '', x) for x in lines if DEVA.search(x))))
+    cz = lambda lines: re.sub('[०-९]|[^ऀ-ॿ]', '', canon(' '.join(re.sub(r'^>\s?', '', x) for x in lines if DEVA.search(x))))      # the Devanagari letters only (a remark of the translator may stand on the line)
     def score(b, v):
         if not b or not v: return 0
         return fuzz.ratio(b, v) if len(b) >= 0.75 * len(v) else (fuzz.partial_ratio(b, v) if len(b) >= 12 else 0)
