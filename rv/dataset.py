@@ -17,6 +17,7 @@ WORD = re.compile(r'^-\s*(.+?)\s*\(\*(.+?)\*\)\s*[—–-]+\s*(.+)$')        # a
 RUNIN = re.compile(r'([ऀ-ॿ][ऀ-ॿ\s]*?)\s*\(\*([^*]+)\*\)\s*[—–]+\s*(.*?)(?=\s*[ऀ-ॿ][ऀ-ॿ\s]*\(\*[^*]+\*\)\s*[—–]|$)')      # word meanings run on in one paragraph (older volumes): देव (*deva*)—meaning. अग्ने (*agne*)—…
 
 BOLDW = re.compile(r'\*\*\s*\(?([ऀ-ॿ][ऀ-ॿ\s।()]*?)\)?\s*(?:\(+\*?([^)*]+?)\*?\)+)?\s*\*\*\s*[—–:-]+\s*(.*?)(?=\s*[|;,.]?\s*(?:-\s*)?\*\*\s*\(?[ऀ-ॿ]|$)')      # the old volumes: **देव (deva)** — meaning | **अग्ने** — …
+PGMARK = re.compile(r'^\*?\(pp?\.\s*[\divxlc–-]+\)\*?\s*[—–]?\s*["“]?')      # a page mark the older files put before a part's text: *(p. 107)* — "…  (it is not a headword)
 LATW = re.compile(r'\(?\*{1,2}([^*]{1,60}?)\*{1,2}\)?\s*[—–]\s*(.*?)(?=[;.]\s*\(?\*{1,2}[^*]{1,60}\*{1,2}\)?\s*[—–]|$)')      # *indraḥ* — Indra; *gavām* — of cows; … (headwords in Latin letters only)
 
 def fold(s):
@@ -124,7 +125,7 @@ def volume_rows(vol, english=True, rks_only=False):
             if not n:                                                            # headwords in Latin letters only (Vols 4, 5, 7-10): the column `word` stays empty, nothing is typed
                 for line in flat(en_items, 'text'):
                     if DEVA.search(line) or len(LATW.findall(line)) < 3: continue
-                    for w in LATW.finditer(NOTE.sub('', line).strip()):
+                    for w in LATW.finditer(PGMARK.sub('', NOTE.sub('', line).strip())):
                         mg = w.group(2).strip(' |;"“”')
                         if mg: n += 1; words.append(dict(unit_id=uid, vol=vol, mandala=m, sukta=s, rk=rk, n=n, word='', iast=w.group(1).strip(), meaning=mg))
     return units, words

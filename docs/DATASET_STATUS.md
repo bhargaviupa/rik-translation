@@ -103,3 +103,4 @@ supplied text (`data/source_fixes.tsv`, `label:` rows), not on this tool; (2) Vo
   nothing stands twice). Only Vol 1 is such a volume (checked for all 30). After this change all 30 volumes were built together and every row
   of the table compared with `dataset-check`: Ṛks, units, units with English, words, contents rows and open notes are the same for Vols 11–30
   (Vol 15: 151 more words).
+- Dec 1 2026 (dispatcher's check of Vols 2, 5, 8): `rv/dataset.py`: a page mark before a part's text (`*(p. 107)* — "…`) is no longer taken as the first headword of the word meanings (Vol 5: 151 rows were mis-split, now 0). Found and not changed: the English of the older volumes still carries our remarks (`[?]`, "as printed", "[accent ?]", "Re-read from the print") in about a quarter of the units with English (Vol 2: 286 of 1,089; Vol 5: 322 of 1,811; Vol 8: 308 of 1,215); they go when those volumes' clean-up or second pass has run and `rv import N` is run again.
