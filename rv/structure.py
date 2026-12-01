@@ -167,8 +167,8 @@ def parse_kn(vol, ref=None):
             continue
         if APPENDIX.fullmatch(t) and s is not None and not appendix:                 # the Pariśiṣṭa: one unit of its own after the sūkta, to the next sūkta
             rk = rk_to = None; appendix = True; start('appendix'); st['Pariśiṣṭa sections (one unit each, after their sūkta)'] += 1
-        if TITLE.fullmatch(t) and pending is None and s is not None:                 # the title line of the next sūkta: its introduction begins here
-            appendix = False
+        if TITLE.fullmatch(t) and pending is None and s is not None and not (cur is not None and cur['kind'] == 'intro' and rk is None and not any(it[0] in ('text', 'block') for it in cur['kn'])):
+            appendix = False                                                         # the title line of the next sūkta: its introduction begins here (not the title of the sūkta whose heading stands just above it)
             pending = dict(kind='intro', m=m, s=None, rk=None, kn=[]); units.append(pending); cur = pending
         u = ensure()
         if l.startswith('> '):
