@@ -170,7 +170,12 @@ _RIKTITLES = [(re.compile(r'Sa[ṃm]hit[āa]-?\s?p[āa][ṭt]ha[ḥh]?'), 'Saṃ
               (re.compile(r'S[āa]ya[ṇn]a-?\s?bh[āa][ṣs]yam?(?:\s*[—(].*)?'), 'Sāyaṇa Bhāṣya'), (re.compile(r'Prati-?\s?pad[āa]rtha[ḥh]?'), 'Word Meaning'),
               (re.compile(r'Bh[āa]v[āa]rtha[ḥh]?'), 'Gist'), (re.compile(r'Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu\s*\(Special Topics\)'), 'Special Topics')]
 _LABELP = re.compile(r'<p>\s*<strong>\s*॥\s*([^<]{3,90}?)\s*॥\s*</strong>\s*</p>')
-_LABELP2 = re.compile(r'<p(?: class="only-strong")?>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>\s*</p>')       # volbook volumes and Vols 12/14: Devanagari working labels
+_LABELP2 = re.compile(r'<p(?: class="only-strong")?>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>((?:\s*<span class="fn">.*?</span>)*)\s*</p>')       # volbook volumes and Vols 12/14: Devanagari working labels
+_LABELP3 = re.compile(r'<p>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>[ \t]*(?!<span class="fn">)((?:(?!</p>).)+?)</p>', re.S)      # label and text in one paragraph (Vol 12: the "> " of a block quotation did not start a line)
+def _split_label(m):
+    rest = m.group(2).strip()
+    body = ('<blockquote><p>' + re.sub(r'\s*&gt;\s*', '<br>\n', rest[4:].strip()) + '</p></blockquote>') if rest.startswith('&gt;') else '<p>' + rest + '</p>'
+    return f'<p class="rik-title"><strong>{_DEVTITLE[m.group(1)]}</strong></p>' + body
 _LABELH = re.compile(r'(<h[4-6][^>]*>)\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*(</h[4-6]>)')
 _DEVTITLE = {'संहितापाठः': 'Saṃhitā Pāṭha', 'पदपाठः': 'Pada Pāṭha', 'सायणभाष्यम्': 'Sāyaṇa Bhāṣya', 'भावार्थ': 'Gist', 'विशेषविषयगळु': 'Special Topics'}
 _NEXTP = re.compile(r'(<p class="rik-title"><strong>Word Meaning</strong></p>\s*)<p>((?:<strong>|<em>).*?)</p>', re.S)
@@ -185,7 +190,8 @@ def rik_titles(doc):
             if rx.fullmatch(t): n[0] += 1; return f'<p class="rik-title"><strong>{new}</strong></p>'
         return m.group(0)
     doc = _LABELP.sub(lab, doc)
-    def lab2(m): n[0] += 1; return f'<p class="rik-title"><strong>{_DEVTITLE[m.group(1)]}</strong></p>'
+    doc, n3 = _LABELP3.subn(_split_label, doc); n[0] += n3
+    def lab2(m): n[0] += 1; return f'<p class="rik-title"><strong>{_DEVTITLE[m.group(1)]}</strong>{m.group(2)}</p>'
     doc = _LABELP2.sub(lab2, doc)
     def labh(m): n[0] += 1; return m.group(1) + _DEVTITLE[m.group(2)] + m.group(3)
     doc = _LABELH.sub(labh, doc)
@@ -482,6 +488,7 @@ def generated_to_end(doc):
 _WM_LABEL = re.compile(r'<p[^>]*>\s*(?:<strong>)?\s*॥\s*(?:Prati-?padārthaḥ|प्रतिपदार्थः)[^॥<]*॥[^<]*(?:</strong>)?(.*?)</p>', re.S)      # "॥ Prati-padārthaḥ ॥", "॥ Prati-padārthaḥ (Rik 2-6) ॥", "॥ प्रतिपदार्थः ॥ — Pratipadārtha of Rik 81.1"
 _WM_INLINE = re.compile(r'<p(?: [^>]*)?>\s*(?:<strong>)?Pratipadārtha([^<:—]{0,80}?)[:.]?(?:</strong>)?((?:\s*<span class="fn">.*?</span>|\s*<em>[^<]*</em>)*)\s*(\([^()<]{0,100}\))?\s*[—:\-.]?\s*(?:…\s*)?(.*?)</p>', re.S)   # label and words in one paragraph (Vols 3–7, 23, 28, 30)
 _WM_LABEL2 = re.compile(r'<p[^>]*>\s*<strong>\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*</strong>((?:\s*<span class="fn">.*?</span>)*)\s*</p>')      # Vols 12, 14: bold label paragraph, the entries in the next paragraph
+_WM_INLINE2 = re.compile(r'<p>\s*<strong>\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*</strong>[ \t]*(?!<span class="fn">)(?=[^<\s(]|\()((?:(?!</p>).)+?)</p>', re.S)
 _WM_HEAD = re.compile(r'(<h[1-6][^>]*>)\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*(</h[1-6]>)')
 _TAILFN = re.compile(r'((?:\s*<span class="fn">.*?</span>)+)\s*$', re.S)
 _ENTRY_SPLIT = re.compile(r';\s+(?=(?:\([^()]{1,40}\)\s*)?(?:<[^>]+>)*[^;—<>]{1,70}?(?:</[^>]+>)*\s+—\s)')              # a "; " that opens the next "word — meaning"
@@ -506,6 +513,7 @@ def word_meanings(doc):
     the text unchanged.  A heading of the new layout is only relabelled (a list follows it); a list that follows an old-layout label is only relabelled;
     a paragraph of entries (separated by " | " or "; ") becomes the list; notes at its end stay after the list.  Returns (doc, number of lists made)."""
     n = [0]
+    doc = _WM_INLINE2.sub(lambda m: '<p class="only-strong"><strong>प्रतिपदार्थ (Pratipadārtha)</strong></p><p>' + m.group(1).lstrip() + '</p>', doc)      # Vol 12: label and entries in one paragraph
     doc = _WM_HEAD.sub(lambda m: m.group(1) + 'Word Meaning' + m.group(2), doc)
     def listing(entries_html):
         t = _TAILFN.search(entries_html); tail = t.group(1).strip() if t else ''
