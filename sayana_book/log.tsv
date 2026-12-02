@@ -21,3 +21,4 @@ VERIFY vs Vol 1: 0.1	sonnet	43 rows covering all 82 units: 32 consistent, 9 diff
 1.6	sonnet	VERIFIED (form)	1	yes (agent: about 20 content fixes in its own pass + 24 citation fixes)	180232
 REVIEW 1.7	sonnet (independent reader)	VERIFIED (form)	45 units read; 9 changes: 2 dropped, 2 wrong sense, 1 wrong attachment, 1 addition removed, 3 wording (drafter had done a separate pass)		130983
 REVIEW 1.6	sonnet (independent reader)	VERIFIED (form)	54 units read; 9 changes: 3 wrong sense, 2 wrong attachment, 2 dropped, 1 addition removed, 1 wording (drafter had done its own pass with about 20 fixes)		151333
+1.8 (first attempt)	sonnet	FAILED at step 1: index build collided with a concurrent rebuild (readonly database); nothing written			73392
