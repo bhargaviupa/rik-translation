@@ -170,6 +170,9 @@ _RIKTITLES = [(re.compile(r'Sa[ṃm]hit[āa]-?\s?p[āa][ṭt]ha[ḥh]?'), 'Saṃ
               (re.compile(r'S[āa]ya[ṇn]a-?\s?bh[āa][ṣs]yam?(?:\s*[—(].*)?'), 'Sāyaṇa Bhāṣya'), (re.compile(r'Prati-?\s?pad[āa]rtha[ḥh]?'), 'Word Meaning'),
               (re.compile(r'Bh[āa]v[āa]rtha[ḥh]?'), 'Gist'), (re.compile(r'Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu\s*\(Special Topics\)'), 'Special Topics')]
 _LABELP = re.compile(r'<p>\s*<strong>\s*॥\s*([^<]{3,90}?)\s*॥\s*</strong>\s*</p>')
+_LABELP2 = re.compile(r'<p(?: class="only-strong")?>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>\s*</p>')       # volbook volumes and Vols 12/14: Devanagari working labels
+_LABELH = re.compile(r'(<h[4-6][^>]*>)\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*(</h[4-6]>)')
+_DEVTITLE = {'संहितापाठः': 'Saṃhitā Pāṭha', 'पदपाठः': 'Pada Pāṭha', 'सायणभाष्यम्': 'Sāyaṇa Bhāṣya', 'भावार्थ': 'Gist', 'विशेषविषयगळु': 'Special Topics'}
 _NEXTP = re.compile(r'(<p class="rik-title"><strong>Word Meaning</strong></p>\s*)<p>((?:<strong>|<em>).*?)</p>', re.S)
 def rik_titles(doc):
     """A4 rules 26 and 27: the sections of a Ṛk carry one set of printed titles in every volume (Saṃhitā Pāṭha, Pada Pāṭha, Sāyaṇa Bhāṣya, Word Meaning,
@@ -182,6 +185,10 @@ def rik_titles(doc):
             if rx.fullmatch(t): n[0] += 1; return f'<p class="rik-title"><strong>{new}</strong></p>'
         return m.group(0)
     doc = _LABELP.sub(lab, doc)
+    def lab2(m): n[0] += 1; return f'<p class="rik-title"><strong>{_DEVTITLE[m.group(1)]}</strong></p>'
+    doc = _LABELP2.sub(lab2, doc)
+    def labh(m): n[0] += 1; return m.group(1) + _DEVTITLE[m.group(2)] + m.group(3)
+    doc = _LABELH.sub(labh, doc)
     def wm(m):
         body = m.group(2)
         if ' | ' not in body: return m.group(0)
@@ -192,12 +199,38 @@ def rik_titles(doc):
 
 _PRINTED_EN = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</strong>\s*</p>|<h[3-6][^>]*>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</h[3-6]>)\s*(?:<blockquote\b.*?</blockquote>\s*)+', re.S)
 _PRINTED_EN2 = re.compile(r'<p>\s*<strong>\s*English [Tt]ranslation\s*</strong>\s*<em>\s*\(printed in English[^<]*</em>\s*</p>\s*(?:<p>(?!\s*<strong>)(?:(?!</p>).)*</p>\s*)+', re.S)
+_PE_LABEL = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?(?:\s*<span class="fn">.*?</span>)*\s*</strong>(?:\s*<em>\s*\(as printed\)\s*</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
+                       r'|<p(?: class="[^"]*")?>\s*(?:<em>)?\s*(?:Printed )?English [Tt]ranslation\.?(?:</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
+                       r'|<h[3-6][^>]*>\s*(?:॥\s*)?(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?\s*(?:॥\s*)?</h[3-6]>)', re.S)
+_PE_BLOCK = re.compile(r'\s*(?:<h3 class="pg"[^>]*>.*?</h3>|<div class="pgmark"[^>]*></div>|<p>(?!\s*<strong>)(?!\s*<em>\s*Gist)(?:(?!</p>).)*</p>)', re.S)
+def printed_english_label_form(doc):
+    """Widened Dec 2 2026 (Vols 12-14 and the volbook volumes): the label is a bold paragraph ("Printed English translation", "English Translation (as printed)"),
+    a plain/italic paragraph or a heading of level 3-6 ("English translation (H. H. Wilson)"), and the edition's English follows as ordinary paragraphs
+    (page marks inside them stay) up to the next label, heading, quotation, list or table; at most 8 paragraphs.  Returns (doc, number of blocks not printed)."""
+    out, pos, n = [], 0, 0
+    for m in _PE_LABEL.finditer(doc):
+        if m.start() < pos: continue
+        j = m.end(); marks = []; paras = 0
+        while paras < 8:
+            b = _PE_BLOCK.match(doc, j)
+            if not b: break
+            t = b.group(0)
+            if t.lstrip().startswith('<p>'):
+                if re.search(r'[ऀ-ॿ]', t) or 'class="rik-title"' in t: break
+                paras += 1
+            else: marks.append(t)
+            j = b.end()
+        if paras == 0: continue
+        out.append(doc[pos:m.start()]); out.extend(marks); pos = j; n += 1
+    out.append(doc[pos:])
+    return ''.join(out), n
 def printed_english(doc):
     """A4 rule 28 (user, Dec 1 2026): the edition's own printed English under a Ṛk (heading "English Translation" and the quoted block that follows)
     is not printed in any book; the working file keeps it."""
     doc, n1 = _PRINTED_EN.subn('', doc)
     doc, n2 = _PRINTED_EN2.subn('', doc)
-    return doc, n1 + n2
+    doc, n3 = printed_english_label_form(doc)
+    return doc, n1 + n2 + n3
 _SUKTA_H = re.compile(r'<h2 class="([^"]*\bsukta\b[^"]*)"([^>]*)>(.*?)</h2>', re.S)
 _ABAN = re.compile(r'([\wāīūṛṝḷṃḥśṣṇṭḍñṅ\'’\- ]+)')
 def sukta_titles(doc):
@@ -448,6 +481,7 @@ def generated_to_end(doc):
 
 _WM_LABEL = re.compile(r'<p[^>]*>\s*(?:<strong>)?\s*॥\s*(?:Prati-?padārthaḥ|प्रतिपदार्थः)[^॥<]*॥[^<]*(?:</strong>)?(.*?)</p>', re.S)      # "॥ Prati-padārthaḥ ॥", "॥ Prati-padārthaḥ (Rik 2-6) ॥", "॥ प्रतिपदार्थः ॥ — Pratipadārtha of Rik 81.1"
 _WM_INLINE = re.compile(r'<p(?: [^>]*)?>\s*(?:<strong>)?Pratipadārtha([^<:—]{0,80}?)[:.]?(?:</strong>)?((?:\s*<span class="fn">.*?</span>|\s*<em>[^<]*</em>)*)\s*(\([^()<]{0,100}\))?\s*[—:\-.]?\s*(?:…\s*)?(.*?)</p>', re.S)   # label and words in one paragraph (Vols 3–7, 23, 28, 30)
+_WM_LABEL2 = re.compile(r'<p[^>]*>\s*<strong>\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*</strong>()</p>')      # Vols 12, 14: bold label paragraph, the entries in the next paragraph
 _WM_HEAD = re.compile(r'(<h[1-6][^>]*>)\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*(</h[1-6]>)')
 _TAILFN = re.compile(r'((?:\s*<span class="fn">.*?</span>)+)\s*$', re.S)
 _ENTRY_SPLIT = re.compile(r';\s+(?=(?:\([^()]{1,40}\)\s*)?(?:<[^>]+>)*[^;—<>]{1,70}?(?:</[^>]+>)*\s+—\s)')              # a "; " that opens the next "word — meaning"
@@ -479,7 +513,7 @@ def word_meanings(doc):
         n[0] += 1
         return '<ul class="wm">' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>' + (f'<p>{tail}</p>' if tail else '')
     out, pos = [], 0
-    for m in sorted(list(_WM_LABEL.finditer(doc)) + list(_WM_INLINE.finditer(doc)), key=lambda m: m.start()):
+    for m in sorted(list(_WM_LABEL.finditer(doc)) + list(_WM_LABEL2.finditer(doc)) + list(_WM_INLINE.finditer(doc)), key=lambda m: m.start()):
         if m.start() < pos: continue
         if m.re is _WM_INLINE:
             lst = listing(m.group(4))

@@ -26,7 +26,7 @@ def check(pdf):
         import pypdf; rd = pypdf.PdfReader(str(pdf)); nl = sum(1 for pg in rd.pages for x in (pg.get('/Annots') or []) if x.get_object().get('/Subtype') == '/Link')
         if 'Contents' in text and nl < 10 and n > 100 and 'Kannada' not in str(pdf): fails.append(f'links in the PDF: {nl} (the contents entries and the back-links of rule 2 are missing)')
     except ImportError: pass
-    heads = re.findall(r'(?m)^\s*(?:Printed )?[Pp]ages? [0-9ivxlc]+(?:[–-][0-9ivxlc]+)?\s*(?:$|[—(].*$)', text)       # a page heading of the working file left in the body
+    heads = re.findall(r'(?m)(?:\A|^[ \t]*\n)[ \t]*((?:Printed )?[Pp]ages? [0-9ivxlc]+(?:[–-][0-9ivxlc]+)?[ \t]*(?:$|[—(].*$))', text)       # a page heading of the working file left in the body: on a line of its own, after a blank line (a line of a wrapped sentence that begins "page 231 — so printed" is no heading; Dec 2 2026, Vol 12)
     if heads: fails.append(f"page heading of the original in the body: {len(heads)}, e.g. {heads[0].strip()[:60]!r}")
     if orig: fails.append(f"'original p. N' in the body: {orig}")
     if foot < 0.9 * n: fails.append(f"footer 'Kannada edition p.' on {foot} of {n} pages")
