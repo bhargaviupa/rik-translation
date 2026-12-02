@@ -4123,7 +4123,6 @@ In the second Chandoma day, in the Prauga-śastra, of the Vāyavya tṛca, this 
 
 ### Printed p. 96
 
-*(The Pratipadārtha of Ṛk 4 continues:)*
 - the Aṅgirases
 - दीध्यानाः (*dīdhyānāḥ*)—shining
 - उरु (*uru*)—vast

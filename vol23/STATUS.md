@@ -47,3 +47,5 @@ Printed pp. 372–373 (Maṇḍala 8 Sūkta 2, Ṛks 36–38) had running heads 
 | windows | pages | hand-fixes by kind | gate failures | `[?]` | inline mismatches | accent lines unmatched | QA sample (pages, errors, minors) | cost |
 |---|---|---|---|---|---|---|---|---|
 | 129 batch windows + 1 pp. 372-373 inserted + 1 re-sent (w0569) | 856 printed (770 pages in the source, 84 numbers without a head) | 17 windows stopped at a gate: Latin-letter quotations 6 (now scripted), window-break remarks 5 (now scripted), second Saṃhitā line with its own heading 2, blocks counted one off 4, page mark missing 1 (w0841) | 17 | 0 | 0 | 131 (171 − 40 by `--api`) | 48 pages (two samples), 8 errors, 21 minors | $7.17 batch + $0.04 preface + $0.12 direct + $0.27 accent API = $7.60; QA agents not counted |
+
+- 2026-12-02: English review PDF built (vol23/review/vol23_full_Eng.pdf, 1397 pages). Completeness: STATUS.md says the whole volume is done through p. 856, but the progress note is not marked final in the prep report (completeness unclear: read vol23/STATUS.md). Clean-up: 1 ownnote line removed ('The Pratipadārtha of Ṛk 4 continues:'); headings equal. NOTE 143 print.
