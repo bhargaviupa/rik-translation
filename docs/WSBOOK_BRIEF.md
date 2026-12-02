@@ -16,3 +16,8 @@ Read `tools/rv/BHASHYA_BRIEF.md` rules 1, 2, 4, 5, 6 and 8 (everything in Sāya�
 3. Read each unit of your English once more against its Sanskrit, asking two questions only. (a) Does the unit say this? Anything it does not say (an accent, a rule, a reason, a gloss, an epithet) is deleted. (b) Is every word and clause of the unit rendered, `अपि`, `एव`, `यद्वा` and the alternatives included? What is missing is added.
 4. `python3 tools/rv/wsbook.py check M S` until its last line is `VERIFIED`.
 5. The English files go to `sayana_book/en/` (the task file names the exact path). Report: for each sūkta, the check's last line, the number of NOTEs, and anything the editor should know. **Do not commit or push; change no file but your English files; read no other file of the repository** except the two briefs, your task files and the earlier drafts named above.
+
+## Rules found by the second readers (Nov–Dec 2026)
+- **Do not explain a cited rule beyond what the unit says.** The commonest fault of drafts (9 of 12 changes in 1.18) is a parenthesis or label that explains a sūtra, vārttika or Uṇādi rule in the translator's words: "vārttika", "before the suffixes listed", "for the roots listed in that rule", a root list or parsing of your own. If Sāyaṇa quotes only the first words of a rule, translate only those words. Do not add a translator's remark of any kind ("continues in the next unit", "the rule continuing", "Here the text has the number").
+- **A `च`, `अपि` or `एव` left out** is the next commonest fault. Check them in every unit.
+- **Names and glosses are Sāyaṇa's:** give a proper name as the unit gives it (not a patronymic of your own), and a root's sense only as the unit gives it.
