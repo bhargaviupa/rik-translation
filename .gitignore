@@ -12,12 +12,12 @@
 __pycache__/
 publish/out/*.html
 refs/wikisource/index/ws.sqlite
-site/dist/
+/site/dist/
 vol*/review/**/*.html
 vol*/review/refs_preview.tsv
 vol*/scans/*
 vol*/work/
-site/
+/site/
 
 # the searchable dataset is generated (python3 -m rv dataset N …), not kept
 dataset/out/
