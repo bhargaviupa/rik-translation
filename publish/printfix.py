@@ -481,11 +481,13 @@ def generated_to_end(doc):
 
 _WM_LABEL = re.compile(r'<p[^>]*>\s*(?:<strong>)?\s*॥\s*(?:Prati-?padārthaḥ|प्रतिपदार्थः)[^॥<]*॥[^<]*(?:</strong>)?(.*?)</p>', re.S)      # "॥ Prati-padārthaḥ ॥", "॥ Prati-padārthaḥ (Rik 2-6) ॥", "॥ प्रतिपदार्थः ॥ — Pratipadārtha of Rik 81.1"
 _WM_INLINE = re.compile(r'<p(?: [^>]*)?>\s*(?:<strong>)?Pratipadārtha([^<:—]{0,80}?)[:.]?(?:</strong>)?((?:\s*<span class="fn">.*?</span>|\s*<em>[^<]*</em>)*)\s*(\([^()<]{0,100}\))?\s*[—:\-.]?\s*(?:…\s*)?(.*?)</p>', re.S)   # label and words in one paragraph (Vols 3–7, 23, 28, 30)
-_WM_LABEL2 = re.compile(r'<p[^>]*>\s*<strong>\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*</strong>()</p>')      # Vols 12, 14: bold label paragraph, the entries in the next paragraph
+_WM_LABEL2 = re.compile(r'<p[^>]*>\s*<strong>\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*</strong>((?:\s*<span class="fn">.*?</span>)*)\s*</p>')      # Vols 12, 14: bold label paragraph, the entries in the next paragraph
 _WM_HEAD = re.compile(r'(<h[1-6][^>]*>)\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*(</h[1-6]>)')
 _TAILFN = re.compile(r'((?:\s*<span class="fn">.*?</span>)+)\s*$', re.S)
 _ENTRY_SPLIT = re.compile(r';\s+(?=(?:\([^()]{1,40}\)\s*)?(?:<[^>]+>)*[^;—<>]{1,70}?(?:</[^>]+>)*\s+—\s)')              # a "; " that opens the next "word — meaning"
 _DASH_SPLIT = re.compile(r'\s+-\s+(?=[(ऀ-ॿ<])')                                                          # " - " before the next Devanagari word (list items run together on a continued page)
+_DOT_SPLIT = re.compile(r'(?<=[.!?)])\s+(?=(?:<[^>]+>)*[ऀ-ॿ][^<—]{0,60}?(?:\(<em>[^<]*</em>\)\s*)?[—-])')                # Vols 12, 14: ". " before the next 'Devanagari (iast) — meaning'
+_COLON_SPLIT = re.compile(r'(?<=[.!?])\s+(?=[A-ZĀĪŪṚṜḶŚṢṆṬḌÑ][^.:<;]{0,40}:\s)')                                 # Vol 14 (later part): "Word: meaning. Word: meaning."
 _DEVA_SPLIT = re.compile(r';\s+(?=[(ऀ-ॿ])')                                                              # "; " before the next Devanagari word (Vol 3: "word meaning; word meaning")
 _WM_LABEL_TEXT = '<p class="rik-title"><strong>Word Meaning</strong>%s</p>'
 def _wm_items(html):
@@ -494,7 +496,7 @@ def _wm_items(html):
     html = html.strip()
     if html.startswith('"') or html.startswith('“'): html = html[1:]
     if html.endswith('"') or html.endswith('”'): html = html[:-1]
-    for sp in (None, _DASH_SPLIT, _ENTRY_SPLIT, _DEVA_SPLIT):
+    for sp in (None, _DASH_SPLIT, _ENTRY_SPLIT, _DEVA_SPLIT, _DOT_SPLIT, _COLON_SPLIT):
         parts = html.split(' | ') if sp is None else sp.split(html)
         if len(parts) >= 2: break
     return [x.strip().rstrip(';').strip() for x in parts if x.strip()]
@@ -522,13 +524,13 @@ def word_meanings(doc):
             out.append(doc[pos:m.start()]); out.append(_WM_LABEL_TEXT % (suffix + (m.group(2) or '')) + lst); pos = m.end(); continue
         rest = m.group(1); label = _WM_LABEL_TEXT % (rest if rest.strip() else '')
         nx = re.compile(r'(?:\s*<div class="pgmark"[^>]*></div>)*\s*(<ul\b|<p(?: [^>]*)?>(.*?)</p>)', re.S).match(doc, m.end())
-        if ' | ' in rest or ('—' in rest and len(rest) > 200):                                            # entries inside the label paragraph itself
+        if m.re is not _WM_LABEL2 and (' | ' in rest or ('—' in rest and len(rest) > 200)):                                            # entries inside the label paragraph itself
             lst = listing(rest); out.append(doc[pos:m.start()]); out.append(_WM_LABEL_TEXT % '' + (lst or rest)); pos = m.end(); continue
         if nx and nx.group(1).startswith('<ul'): out.append(doc[pos:m.start()]); out.append(label); pos = m.end(); continue
         lst = listing(nx.group(2)) if nx and nx.group(2) else None
         if lst: out.append(doc[pos:m.start()]); out.append(label + lst); pos = nx.end()
     out.append(doc[pos:])
-    return ''.join(out), n[0]
+    return _WM_LABEL2.sub(lambda m: _WM_LABEL_TEXT % m.group(1), ''.join(out)), n[0]       # a Vol 12/14 label whose entries could not be set as a list is still printed as "Word Meaning"
 
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
