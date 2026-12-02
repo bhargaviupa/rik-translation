@@ -27,3 +27,5 @@
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 38 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 0 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
 - 2026-11-29: Vol 13 p. 113 metre "8-10" → "8-18" (Kannada ೮-೧೮ as printed, impossible; open.tsv).
+
+- 2026-12-02: English review PDF vol13_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 872 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Completeness unclear: read vol13/STATUS.md (progress note: to p. 657, not marked final). Clean-up dry run: nothing to remove (family C). NOTE 154 print. Sūkta headings without incipit.
