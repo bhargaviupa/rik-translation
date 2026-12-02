@@ -209,7 +209,7 @@ async function run(){const q=input.value.trim(),my=++token;out.innerHTML='';if(!
   let d;try{d=await load(n)}catch(e){continue}
   const frag=document.createDocumentFragment();
   d.x.forEach((t,i)=>{if(secsN>=MAX)return;if(!res.every(r=>r.test(t)))return;secsN++;
-   const li=document.createElement('li');li.innerHTML='<a href="v'+n+'/index.html#s'+i+'" data-q="1">'+esc(d.t[i])+'</a> <span class="mut">· Volume '+n+'</span><p class="sn">'+snippet(t,res)+'</p>';frag.append(li)});
+   const li=document.createElement('li');li.innerHTML='<a href="v'+n+'/index.html#'+(d.u?d.u[i]:'s'+i)+'" data-q="1">'+esc(d.t[i])+'</a> <span class="mut">· Volume '+n+'</span><p class="sn">'+snippet(t,res)+'</p>';frag.append(li)});
   out.append(frag);await new Promise(r=>setTimeout(r));if(secsN>=MAX)break}
  if(my===token)stat.textContent=secsN?secsN+(secsN>=MAX?'+':'')+' sections match':'No section matches. Searching covers the English text and the transliteration; try fewer words, or put a phrase in quotes.'}
 $('#sform').onsubmit=e=>{e.preventDefault();run()};
