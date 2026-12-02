@@ -23,4 +23,4 @@ REVIEW 1.7	sonnet (independent reader)	VERIFIED (form)	45 units read; 9 changes:
 REVIEW 1.6	sonnet (independent reader)	VERIFIED (form)	54 units read; 9 changes: 3 wrong sense, 2 wrong attachment, 2 dropped, 1 addition removed, 1 wording (drafter had done its own pass with about 20 fixes)		151333
 1.8 (first attempt)	sonnet	FAILED at step 1: index build collided with a concurrent rebuild (readonly database); nothing written			73392
 1.9	sonnet	VERIFIED (form)	2	yes (agent: separate pass, 10 corrections)	139847
-1.8	sonnet	VERIFIED (form)	2	yes (agent: separate pass, 5 corrections)	
+1.8	sonnet	VERIFIED (form)	2	yes (agent: separate pass, 5 corrections)	149947
