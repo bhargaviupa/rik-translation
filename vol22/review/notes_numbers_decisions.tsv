@@ -1,0 +1,24 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada (ಐ. ಆ. ೫-೨-೨) equals English Ai. Ā. 5-2-2; the other ಅ-೫-೧೩ and ಆ-೭-೪ are cited in the bhāṣya block, a separate place
+3	keep			0	Kannada ವಿ. ೧-೧೬ equals English Vi. 1-16
+4	keep			1	Kannada particulars print ಅನುವಾಕ—೩ equal to English Anuvāka 3; the Anuvāda calls it the second anuvāka, which does not fit, English follows the print
+5	keep			1	Kannada particulars print ಅನುವಾಕ—೩ equal to English Anuvāka 3; the Anuvāda calls it the second anuvāka, which does not fit, English follows the print
+6	keep			0	Kannada (ಆ. ೭-೧೧) equals English Ā. Sū. 7-11
+7	keep			1	Kannada particulars print ಅನುವಾಕ—೩ equal to English Anuvāka 3; the Anuvāda calls it the second anuvāka, which does not fit, English follows the print
+8	keep			0	Kannada (ಆ. ೭-೧೮) equals English Ā. Sū. 7-18
+9	keep			0	Kannada (ಆ. ೭-೧೫?) with the question mark equals English Ā. Sū. 7-15?
+10	keep			0	Kannada (ಐ. ಆ. ೫-೨-೨) equals English Ai. Ā. 5-2-2
+11	keep			0	Ṛk heading number is structural, from the sequence (previous and next Ṛk numbers printed); not printed in the Kannada, heading kept
+12	keep			0	Ṛk heading number is structural, from the sequence (previous and next Ṛk numbers printed); not printed in the Kannada, heading kept
+13	keep			0	Kannada ಬೃ. ೫-೨೮೩ ರಿಂದ ೨೮೯ equals English Bṛ. 5-283 to 289
+14	keep			0	Kannada (ಐ. ೫-೨-೩) in the Anuvāda equals English Ai. 5-2-3; the bhāṣya block ಐ. ಆ. ೫-೧ is a separate place
+15	keep			0	Kannada (ಅನು. ಭಾ. ೨-೫೫) equals English Anu. Bhā. 2-55
+16	fix	the above Ṛk 2-33-2	the above Ṛk 2-34-2	0	Kannada ಮೇಲಿನ ಋ. ಸಂ. ೨-೩೪-೨ ನೇ ಋಕ್ಕಿನಲ್ಲಿ (2-34-2), also in the page head ಭಾಷ್ಯ. ಋ. ಸಂ. ೨-೩೪-೨
+17	keep			0	Kannada ಋಗ್ವಿ. ೨-೧೨ equals English Ṛgvi. 2-12; the wording differing in the Special Topics is a separate place
+18	keep			0	Kannada ತೈ. ಸಂ. ೧-೮-೬-೨ equals English Tai. Saṃ. 1-8-6-2; no number follows the quoted Sanskrit in the English or the print
+19	keep			0	Kannada table row ೪—೪೦ (em-dash) equals English 4-40
+20	keep			0	Kannada table row ೫—೪೦ (em-dash) equals English 5-40
+21	keep			0	Kannada table row ೭—೬೬ (em-dash) equals English 7-66
+22	keep			0	Kannada table row ೮—೧೦೧ (em-dash) equals English 8-101
+23	keep			0	Kannada (೫—೪೦—೫) equals English 5-40-5
+24	keep			1	Kannada Pada closes ॥ ೭ ॥ after a previous Ṛk of ೫; English heading Ṛk 7 follows the print

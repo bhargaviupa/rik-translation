@@ -48,3 +48,7 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (132 entries, 54 sūktas, pp. 1–885); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (132 entries, 54 sūktas, pp. 1–885); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 85 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 1 also in second_pass/open.tsv; 75 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 75 number NOTE rows decided by reading the supplied Kannada; 2 English numbers corrected to the Kannada:
+  - (*samanyā yaṃtyupa*) → (*samanyā yaṃtyupa*) (2-35-3) (Kannada has (೨-೩೫-೩) after ಸಮನ್ಯಾ ಯಂತ್ಯುಪ = 2-35-3; English left it out)
+  - (*samanyā yaṃti*) → (*samanyā yaṃti*) (2-35-3) (Kannada has ಸಮನ್ಯಾ ಯಂತಿ (೨-೩೫-೩) = 2-35-3; English left it out)

@@ -1,0 +1,22 @@
+id	action	old	new	odd	reason
+2	keep			0	English 2-41-6 equals Kannada p. 13 ಋ. ಸಂ. ೨-೪೧-೬; p. 14 prints ೨-೪೨-೬ for the verse quoted there and English follows each print
+3	keep			0	English 2-28 equals Kannada ಋಗ್ವಿ. ೨-೨೮; the Kannada Anuvada number ೨-೩೧೯ is a different citation; abbreviation not in list
+4	keep			0	English Sukta 93 equals the Kannada sukta heading ಸೂಕ್ತ ೯೩ and the ordinal text ತೊಂಭತ್ತ ಮೂರನೆಯ; only the running head prints ೯೨
+5	keep			1	Kannada particulars print ಸೂಕ್ತ—೯೩ under sukta ೯೭ heading (impossible/misfit); English follows print; Ā. 6-9 equals Kannada ಆ. ೬-೯ on this page
+6	keep			1	Kannada prints both ಋ. ಸಂ. ೧೦-೬೩-೭೬ and ೧೦-೬೩-೭೯ for the same verse; English follows print
+7	keep			0	English 2-30 equals Kannada ಋಗ್ವಿ. ೨-೩೦ in the Sanskrit; Anuvada ೨-೩೨೬, ೩೨೭ is a separate citation
+8	keep			0	Kannada prints no ordinal before ನೇ ಸೂಕ್ತದ; English stays without a number
+9	keep			1	Kannada table cells printed shifted (e.g. ೮ ೧ ೩-೨೯ = ೨೭, total ೨೫೨ twice); English follows the printed table
+10	keep			1	Kannada table prints Rk counts shifted and ೩೫ in the Virupa row (between ೪೪ and ೪೫); English follows print
+11	keep			0	English Ā. 5-12 equals Kannada ಆ. ೫-೧೨ on this page
+12	keep			1	Kannada prints ೧೮ after the tenth Rk Pada-patha (impossible); English follows print
+13	keep			0	Kannada prints a non-Kannada letter before ೩-೨೦ (abbreviation garbled); number ೩-೨೦ equals English 3-20, English stays
+14	keep			1	Kannada prints Pada verse number ೮೦ against Samhita ೧೦ (impossible); English follows print
+15	keep			1	Kannada prints ೪೬ in the Samhita and ೩೬ in the Pada (heading ೩೬); English follows print
+16	keep			1	Kannada prints ೩೮ after the Pada text where ೩೦ is expected; English follows print
+17	keep			0	English Ā. 7-11 equals Kannada ಆ. ೭-೧೧ at this place; the ಅ. ೯-೧೧ letter variant is another place, abbreviation question
+18	keep			0	Kannada prints ಪಾ. ೭ ೧-೪೩ (separator garbled); digits 7-1-43 equal English, kept
+19	keep			0	English Ā. 6.4 equals Kannada ಆ. ೬.೪ in the Sanskrit; the Anuvada ೬-೨ is elsewhere
+20	keep			1	Kannada heading ಸೂಕ್ತ ೧೭ and running head ೧೭; the particulars print ೧೮ (misprint); English keeps 17
+21	keep			0	Kannada prints ಆ. ೬ ೮. at this place; digits 6 8 equal English; Special Topics ೬-೪ is another place
+22	keep			0	Kannada prints ಆ. ಗೃ. ಸೂ. ೧-೧-೪; English 1-1-4 equals it

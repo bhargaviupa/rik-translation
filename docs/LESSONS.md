@@ -258,6 +258,8 @@ The branch numbered these 33-43; main already uses those numbers for other lesso
 - **A transcription that follows the printed word and not the glyph (a damaged numeral read from its ordinal) is a decision**: list it in `NOTES.md` (done by the agents) and in the report to the user.
 
 
+## Nov 29 2026 — number NOTE rows: ten readers, 16 corrections
+1,525 NOTE rows were about numbers. The script closed 484 (English already equal to the supplied Kannada); ten Sonnet readers (about 1.7M tokens) read the other ~1,040 and changed 16 English numbers. The rest were doubts of the translator about its own reading, which the corrected Kannada files had already settled. Lesson: before dispatching readers for a list of flagged doubts, measure the yield on a small sample by script (does the English equal the supplied text?) and settle the class by rule; the flag is not evidence of an error. A comparison of all references of a page, Kannada against English, by script finds real differences without the flags.
 - 2026-11-29 (Vol 2 English PDF): old builders mark no front-page slots by themselves. `printfix.mark_slots` now finds the preface under the heading "Translator's Preface" and the contents under a heading "Table of Contents"; the preface slot must be marked before the contents (marking adds the class `slot-head`, which the end-of-preface search does not recognise). `printfix.page_headings` handles "Page N (upper|lower) — Sūkta N, Rik N".
 
 ## English PDFs of Vols 28–30 and the all-volume smoke test (Nov 28–29 2026)

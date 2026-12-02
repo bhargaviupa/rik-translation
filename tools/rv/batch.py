@@ -164,7 +164,12 @@ def split_notes(en):
             notes.append((page[0],re.sub(r'\s+',' ',mm.group(1)).strip(),re.sub(r'\s+',' ',NOTE_RE.sub('',l[:mm.start()]))[-60:])); return '**NOTE**'
         out.append(NOTE_RE.sub(r,l))
     return '\n'.join(out),notes
-PLACEHOLDER=re.compile(r'(?<![IVXLCDM])XXX(?![IVXLCDM])')   # the placeholder, not a printed roman numeral such as 'Vol. XXXII' (Vol 12 p. 536: a translator rewrote the numeral to pass)
+class _Placeholder:
+    """XXX as a placeholder; not a printed roman numeral: 'Vol. XXXII' (neighbouring letters) or the end of a roman range such as 'p. XIX to XXX' (Vol 17: the Kannada prints XXX)."""
+    _p = re.compile(r'(?<![IVXLCDM])XXX(?![IVXLCDM])')
+    _range = re.compile(r'\b[IVXLCDM]+\s*(?:to|-|–|—)\s*XXX(?![IVXLCDM])')
+    def search(self, text): return self._p.search(self._range.sub('', text))
+PLACEHOLDER=_Placeholder()   # the placeholder, not a printed roman numeral such as 'Vol. XXXII' (Vol 12 p. 536: a translator rewrote the numeral to pass)
 def numbered(kn):
     """kn.md with «bN» before the first line of every Sanskrit block (the numbers [[bN]] refers to)"""
     out=[];n=0;inb=False

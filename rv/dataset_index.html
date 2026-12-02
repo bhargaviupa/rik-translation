@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ṛgveda dataset</title>
+<style>
+:root { --bg:#faf8f3; --panel:#fff; --ink:#22201c; --soft:#6b665d; --line:#ddd7ca; --accent:#8a3b12; }
+@media (prefers-color-scheme: dark) { :root { --bg:#17161a; --panel:#201f24; --ink:#ece8df; --soft:#a39d91; --line:#37343c; --accent:#e2a06f; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 Georgia, "Noto Serif", serif; }
+header { padding:18px 16px 10px; border-bottom:1px solid var(--line); }
+h1 { margin:0; font-size:21px; font-weight:400; letter-spacing:.02em; }
+.sub { color:var(--soft); font-size:13.5px; margin-top:2px; }
+main { padding:12px 16px 40px; max-width:900px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:15px; }
+th, td { padding:7px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+th { font:600 12px system-ui, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--soft); }
+td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+td:first-child { white-space:nowrap; }
+a { color:var(--accent); }
+tr.tot td { font-weight:700; border-bottom:0; }
+@media (max-width: 560px) { th, td { padding:6px 7px; font-size:13.5px; } .w { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ṛgveda-saṃhitā <span style="color:var(--soft)">· dataset</span></h1>
+  <div class="sub">One page per volume: search in any script, read a Ṛk with all its parts, topics, the original's contents, words. Made from the volume data by script.</div>
+</header>
+<main>
+  <div class="card"><table>
+    <tr><th>Volume</th><th>Holds</th><th class="n">Sūktas</th><th class="n">Ṛks</th><th class="n">Units</th><th class="n">Words</th></tr>
+    <!--ROWS-->
+  </table></div>
+</main>
+</body>
+</html>

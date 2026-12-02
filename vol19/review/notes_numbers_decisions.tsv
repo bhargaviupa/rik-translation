@@ -1,0 +1,47 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada ಆ. ೪-೧೩ = 4-13; the particulars block is Sanskrit, not touched
+3	keep			1	No number in the English place; Kannada ಸೂಕ್ತ-೧೪ vs ೧೩ both printed; English stays
+4	keep			0	Kannada ಅ. ೪-೧೩ = 4-13 (abbreviation only)
+5	keep			1	Kannada ಸೂಕ್ತ—೨೨ printed (22) while head line says ೨೯; English follows print
+6	keep			0	Ṛk number not printed; heading is structural, English stays
+7	keep			0	No number in English; damaged Kannada words; English stays
+8	keep			0	Kannada ಋ. ಸಂ. ೮-೧೪-೧೩ = 8-14-13 as printed here
+9	keep			1	Kannada ಬೃ. ದೇ. ೭೬-೬೯ = 76-69 as printed; print followed
+10	keep			0	Kannada ಬೃ. ದೇ. ೭-೨೦ = 7-20 as printed
+11	keep			0	Kannada ಅನು- ೨-೨೨ = 2-22 (abbreviation only)
+12	keep			0	Pada/Sanskrit block numbers (೮ vs ೪), not touched; no number in English place
+13	keep			0	Kannada ಸೂಕ್ತ—ಖಿಲ has no number; English stays
+14	keep			0	Damaged Sanskrit passage; no number in the English place; English stays
+15	keep			1	Kannada ಬೃ. ದೇ ೨೫-೧೪೫ = 25-145 as printed; print followed
+16	keep			0	Kannada ಸ. ೮೩, ೩-೪-೨-೧ = 83, 3-4-2-1 as printed
+17	keep			0	Damaged Sanskrit quotation; no number in English; English stays
+18	keep			0	Ṛk number not printed; heading is structural, English stays
+19	keep			0	Ṛk number not printed; heading is structural, English stays
+20	keep			0	Ṛk number not printed; heading is structural, English stays
+21	keep			0	Kannada ಕೃ. ೭೦. ೨-೫. = 70. 2-5.
+22	keep			0	Kannada ಛ. ೩೨, ೩-೫-೪ = 32, 3-5-4
+23	keep			0	Kannada ಛಾ. ಉ. ೩-೧೩-೨ = 3-13-2
+24	keep			0	Kannada ೧೦. ೭೫. ೫ = 10. 75. 5 (abbreviation ಋಗ್ವೇ only)
+25	keep			0	Kannada ತೈ. ಐ. ೫.೧.೫. = 5.1.5 (abbreviation only)
+26	keep			1	Kannada ಭ. ೯೬. ೩-೧೧ = 96. 3-11 as printed; print followed
+27	keep			0	Kannada ಋಗ್ವೇ ೧. ೧೧೨. ೧೧. = 1. 112. 11
+28	keep			0	Kannada ಋಗ್ವೇ ೫. ೨೯ ೧೨ = 5. 29 12
+29	keep			1	Kannada ನಿ. ೨೨-೪೫ = 22-45 as printed; print followed
+30	keep			0	English numbers 10-22-4 match Kannada ೧೦-೨೨-೪; damaged Sanskrit words not numbers; English stays
+31	keep			0	Stray ೮ is in the Sanskrit quotation; no number in English place
+32	keep			0	Kannada ಇ. ಚಾ. ೯-೨೫ = 9-25 as printed
+33	keep			0	Kannada ಆ. ೭-೧೮ = 7-18
+34	keep			0	Kannada ಆ. ಆ. ೧ = 1 as printed
+35	keep			0	Kannada ಮು. ಸಂ. ೨.೩೪-೨ = 2-34-2
+36	keep			0	Kannada ಸಿ, ಪಿ.-೧೩ = 13 as printed
+37	keep			0	Kannada ಋಗ್ವೇ-೧-೮೫.೧೧ = 1-85.11
+38	keep			0	Kannada Sanskrit block ಋಗ್ವೇ-೧.೧೬೮.೩ = 1.168.3 as in English
+39	keep			0	Kannada ಅ-೨-೧೩ = 2-13
+40	keep			0	Kannada ಆ. ೨-೧೨ = 2-12 as printed here
+41	keep			1	Sanskrit block number ೮೪; no number in English place; English stays
+42	keep			0	Ṛk number not printed; heading is structural, English stays
+43	keep			0	Kannada (೨. ೧-೯) = 2. 1-9 as printed
+44	keep			0	Kannada ಋಗ್ವೇ-೧-೩೯-೬ = 1-39-6
+45	keep			1	Kannada ಮು. ಸಂ. ೧..೧೬೫-೬ = 1..165-6 as printed
+46	keep			0	Kannada సి. ೧-೪ = 1-4 as printed
+47	keep			1	Kannada ನಿ.೩೨೦ = 320 as printed; print followed

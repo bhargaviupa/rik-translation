@@ -1,0 +1,76 @@
+id	action	old	new	odd	reason
+2	keep			0	English 9-83-2 = Kannada ೯-೮೩-೨ (both lines print it); abbreviation question only
+3	keep			0	English 7-25 = Kannada ಪ. ಪ್ರ. ೭-೨೫; abbreviation is the print as is
+4	keep			0	English 6-68-1 = Kannada ಋ. ಸಂ. ೬-೬೮-೧
+5	keep			0	English 2-5 = Kannada ಐ. ಅ. ೨-೫ (earlier ಐ. ಆ. ೨-೫); number agrees, abbreviation question only
+6	keep			0	English 3-16-4 = Kannada ಭಾ. ೩-೧೬-೪
+7	keep			0	English now reads Chā. U. 3-16-6 = Kannada ಛಾ. ಉ. ೩-೧೬-೬
+8	keep			0	Kannada verse number printed as ೦ is garbled (misread ೧); English numbers the verse 1 as first of ೦ ... ೯ series; English stays
+9	keep			0	Kannada prints ೫ then ೭ with no ೬; English has no 6 either (no number where the print has none)
+10	keep			0	English 10-25.2 = Kannada ೧೦-೨೫.೨ and A. Se. 2-5-1; 6-2-1 = ಅ. ಸೇ. ೨-೫-೧ ; ೬-೨-೧; bracket and stop are as printed
+11	keep			1	English Sari. 12-8 = Kannada ಸರಿ. ೧೨-೮ as printed; does not fit the 18-x series
+12	keep			0	English Pari. 18-10 = Kannada ಪರಿ ೧೮-೧೦
+13	keep			0	English 2-3, 4 = Kannada ಆ. ೨-೩, ೪
+14	keep			1	Kannada prints (೬-೦) and English follows (6-0); garbled form of ೬೧೦ which stands elsewhere in the passage; English follows the print
+15	keep			0	English Hari. 18-9 = Kannada ಹರಿ. ೧೮-೯
+16	keep			0	English Sari. 18-10 = Kannada ಸರಿ. ೧೮-೧೦
+17	keep			1	English Pari. 18-11 = Kannada ಪರಿ. ೧೮-೧೧; the verse numbers ೧೨ twice are print as is
+18	keep			0	English Sūkta 72 = Kannada announcement ಎಪ್ಪತ್ತೆರಡನೆಯ and particulars line ಸೂಕ್ತ-೭೨; head line ೨೨ is a misprint
+19	keep			0	Sanskrit block ending ॥ with no verse number, half-line of Ṛk 5; English has no number; stays
+20	keep			1	Sanskrit bhāṣya block ends ॥ ॥ ೭ ॥ as printed although this is Ṛk 5 (head ೫); English follows print, nothing typed
+21	keep			0	English Varga 18-11 = Kannada ವರ್ಗ--೧೮-೧೧
+22	keep			1	Sanskrit bhāṣya block closes ೧೧ as printed; Ṛk is ೧೨ (Kannada ॥ ೧೨ ॥); English follows print, not a number the translator typed
+23	keep			1	English (40-45) = Kannada (೪೦-೪೫) as printed (impossible start, Ṛks are 41-45); spelling variants are not numbers
+24	keep			0	word-spelling question (ಸಚೇತೇ/ಸಚತೇ), no number; English stays
+25	keep			1	Sanskrit bhāṣya block ends ೧೪ as printed, Ṛk is ೧೫ (Kannada ॥ ೧೫ ॥); English follows print
+26	keep			0	Kannada has no reference and no rendering after the bhāṣya danda; English has none; stays
+27	keep			1	English ninetieth = Kannada word ತೊಂಭತ್ತನೆಯ; head line ಸೂಕ್ತ-೯೬ gives 96; print as is
+28	keep			0	English 4-4 = Kannada (సి. ೪-೪); number agrees, abbreviation is Telugu script in print
+29	keep			0	word question (ಯತಿ/ಯದಿ), no number; English stays
+30	keep			0	English 2. 5-4 = Kannada (೨. ೫-೪)
+31	keep			0	English equals Kannada ಋ. ಸಂ. ೭-೬೯-೪
+32	keep			0	English 9-13 = Kannada ನಿ. ೯-೧೩
+33	keep			0	English already reads Ṛ. Saṃ. 5-85-6 = Kannada ಋ. ಸಂ. ೫–೮೫–೬
+34	keep			0	English equals Kannada ಋ. ಸಂ. ೪-೨೬-೬
+35	keep			0	English 11-2 = Kannada ನಿ. ೧೧-೨
+36	keep			0	English equals Kannada ಋ. ಸಂ. ೯-೨೨-೪
+37	keep			0	English equals Kannada ಋ. ಸಂ. ೧೦-೬೫-೧೩
+38	keep			0	English 12-30 = Kannada ನಿ. ೧೨-೩೦
+39	keep			0	English reads Ni. 12-20 = Kannada ನಿ. ೧೨-೨೦
+40	keep			0	English equals Kannada ಋ. ಸಂ. ೫-೩೫-೨
+41	keep			0	English equals Kannada ಋ. ಸಂ. ೫-೪೨-೫
+42	keep			0	English equals Kannada ಋ. ಸಂ. ೩-೬೧-೧
+43	keep			0	English equals Kannada ಋ. ಸಂ. ೧೦-೮೦-೧
+44	keep			0	English 1-166-12; 1-117-19 = Kannada ೧-೧೬೬-೧೨ ; ೧-೧೧೭-೧೯
+45	keep			0	English equals Kannada ಋ. ಸಂ. ೧-೧೩೪-೩
+46	keep			0	English already reads Tai. Brā. 1-6-2-1 = Kannada ತೈ. ಬ್ರಾ. ೧-೬-೨-೧
+47	keep			0	English equals Kannada ಶ. ಬ್ರಾ. ೧೦-೨-೪-೩
+48	keep			0	English already reads Śa. Brā. 14-1-3-38 = Kannada ಶ. ಬ್ರಾ. ೧೪-೧-೩-೩೮
+49	keep			0	English equals Kannada ಶ. ಬ್ರಾ. ೨-೨-೩-೯
+50	keep			0	English equals Kannada ಶ. ಬ್ರಾ. ೪-೨-೫-೯
+51	keep			0	English equals Kannada ಶ. ಬ್ರಾ. ೧-೬-೧-೧೯
+52	keep			0	English equals Kannada ೬-೧೫
+53	keep			0	English 6-14 to 16 = Kannada ೬-೧೪ ರಿಂದ ೧೬
+54	keep			0	English equals Kannada ತೈ. ಸಂ. ೫-೭-೨-೪
+55	keep			0	English 1-1 = Kannada ಶ್ವೇ. ಉ. ೧-೧
+56	keep			0	English equals Kannada ಬೃ. ಉ. ೨-೫-೧೫
+57	keep			0	English 3-2-3-7 to 9 = Kannada ಐ. ಆ. ೩-೨-೩-೭ ರಿಂದ ೯
+58	keep			0	English equals Kannada ಋ. ಸಂ. ೧೦-೧೦೨-೧೦
+59	keep			0	English equals Kannada ಋ. ಸಂ. ೧೦-೧೪-೧೧
+60	keep			1	Sanskrit bhāṣya block closes ೧೧ as printed; Ṛk is ೪೧; English follows print
+61	fix	(*samanyā yaṃtyupa*)	(*samanyā yaṃtyupa*) (2-35-3)	0	Kannada has (೨-೩೫-೩) after ಸಮನ್ಯಾ ಯಂತ್ಯುಪ = 2-35-3; English left it out
+62	fix	(*samanyā yaṃti*)	(*samanyā yaṃti*) (2-35-3)	0	Kannada has ಸಮನ್ಯಾ ಯಂತಿ (೨-೩೫-೩) = 2-35-3; English left it out
+63	keep			0	English already has (10-83-2) = Kannada (೧೦-೮೩-೨)
+64	keep			0	English already reads (1-23-16) = Kannada (೧-೨೩-೧೬)
+65	keep			1	Sanskrit bhāṣya block ends ೧೭ as printed; Ṛk is ೪೭ (Kannada ೪೭॥); English follows print
+66	keep			1	Sanskrit bhāṣya block ends ೧೮ as printed; Ṛk is ೪೮ (Kannada ॥ ೪೮ ॥); English follows print
+67	keep			0	English equals Kannada page 854/855 numbers: ೩-೬೨-೧೭ ರಿಂದ ೧೮ ; ೮-೧೦೧ ; ೯-೬೨ ; ೯-೬೫ ; ೯-೬೭-೧೬ ರಿಂದ ೧೭ ; ೧೦-೧೧೦ ; ೧೦-೧೩೨-೬ ; ೧೦-೧೬೭ ; ೯-೬೨ ೩೪ ; ೯-೬೫-೨೫ ; ೧೦-೧೬೨-೪ ; ೪-೧೧೩ ರಿಂದ ೧೧೪ ; ೩-೫೩-೧೫ ; ೩-೩-೫-೨ (this row concerns one of them)
+68	keep			0	English equals Kannada page 854/855 numbers: ೩-೬೨-೧೭ ರಿಂದ ೧೮ ; ೮-೧೦೧ ; ೯-೬೨ ; ೯-೬೫ ; ೯-೬೭-೧೬ ರಿಂದ ೧೭ ; ೧೦-೧೧೦ ; ೧೦-೧೩೨-೬ ; ೧೦-೧೬೭ ; ೯-೬೨ ೩೪ ; ೯-೬೫-೨೫ ; ೧೦-೧೬೨-೪ ; ೪-೧೧೩ ರಿಂದ ೧೧೪ ; ೩-೫೩-೧೫ ; ೩-೩-೫-೨ (this row concerns one of them)
+69	keep			0	English equals Kannada page 854/855 numbers: ೩-೬೨-೧೭ ರಿಂದ ೧೮ ; ೮-೧೦೧ ; ೯-೬೨ ; ೯-೬೫ ; ೯-೬೭-೧೬ ರಿಂದ ೧೭ ; ೧೦-೧೧೦ ; ೧೦-೧೩೨-೬ ; ೧೦-೧೬೭ ; ೯-೬೨ ೩೪ ; ೯-೬೫-೨೫ ; ೧೦-೧೬೨-೪ ; ೪-೧೧೩ ರಿಂದ ೧೧೪ ; ೩-೫೩-೧೫ ; ೩-೩-೫-೨ (this row concerns one of them)
+70	keep			0	English equals Kannada page 854/855 numbers: ೩-೬೨-೧೭ ರಿಂದ ೧೮ ; ೮-೧೦೧ ; ೯-೬೨ ; ೯-೬೫ ; ೯-೬೭-೧೬ ರಿಂದ ೧೭ ; ೧೦-೧೧೦ ; ೧೦-೧೩೨-೬ ; ೧೦-೧೬೭ ; ೯-೬೨ ೩೪ ; ೯-೬೫-೨೫ ; ೧೦-೧೬೨-೪ ; ೪-೧೧೩ ರಿಂದ ೧೧೪ ; ೩-೫೩-೧೫ ; ೩-೩-೫-೨ (this row concerns one of them)
+71	keep			0	English 3-1-7 (-3) = Kannada ತೈ. ಸಂ. ೩-೧-೭-೩; the number is split by a mark in the English, structure only
+72	keep			0	English 3-1-7-3 = Kannada ತೈ. ಸಂ. ೩-೧-೭-೩
+73	keep			0	English equals Kannada page 854/855 numbers: ೩-೬೨-೧೭ ರಿಂದ ೧೮ ; ೮-೧೦೧ ; ೯-೬೨ ; ೯-೬೫ ; ೯-೬೭-೧೬ ರಿಂದ ೧೭ ; ೧೦-೧೧೦ ; ೧೦-೧೩೨-೬ ; ೧೦-೧೬೭ ; ೯-೬೨ ೩೪ ; ೯-೬೫-೨೫ ; ೧೦-೧೬೨-೪ ; ೪-೧೧೩ ರಿಂದ ೧೧೪ ; ೩-೫೩-೧೫ ; ೩-೩-೫-೨ (this row concerns one of them)
+74	keep			0	English equals Kannada page 854/855 numbers: ೩-೬೨-೧೭ ರಿಂದ ೧೮ ; ೮-೧೦೧ ; ೯-೬೨ ; ೯-೬೫ ; ೯-೬೭-೧೬ ರಿಂದ ೧೭ ; ೧೦-೧೧೦ ; ೧೦-೧೩೨-೬ ; ೧೦-೧೬೭ ; ೯-೬೨ ೩೪ ; ೯-೬೫-೨೫ ; ೧೦-೧೬೨-೪ ; ೪-೧೧೩ ರಿಂದ ೧೧೪ ; ೩-೫೩-೧೫ ; ೩-೩-೫-೨ (this row concerns one of them)
+75	keep			0	English equals Kannada page 854/855 numbers: ೩-೬೨-೧೭ ರಿಂದ ೧೮ ; ೮-೧೦೧ ; ೯-೬೨ ; ೯-೬೫ ; ೯-೬೭-೧೬ ರಿಂದ ೧೭ ; ೧೦-೧೧೦ ; ೧೦-೧೩೨-೬ ; ೧೦-೧೬೭ ; ೯-೬೨ ೩೪ ; ೯-೬೫-೨೫ ; ೧೦-೧೬೨-೪ ; ೪-೧೧೩ ರಿಂದ ೧೧೪ ; ೩-೫೩-೧೫ ; ೩-೩-೫-೨ (this row concerns one of them)
+76	keep			1	English Aṣṭaka 6 = Kannada ಅಷ್ಟಕ-೬ as printed; sūkta 98 belongs to Aṣṭaka 7 by the running heads
