@@ -311,11 +311,11 @@ def landing_body(infos, smap, stats, sample, tot):
         '<li><b>Sāyaṇa’s commentary</b><span>The Sanskrit of the bhāṣya, collapsed until you open it, followed by an English gist.</span></li>'
         '<li><b>Word by word</b><span>The meaning of each word in the verse.</span></li>'
         '<li><b>The sense of the verse</b><span>The meaning in plain English, then the edition’s English translation and the special notes on the Ṛk.</span></li></ul></div></section>'
-        '<section class="sect"><h2>The world the verses came from</h2><p class="sub">Three short pages on the rites these hymns were made for.</p>'
+        '<section class="sect"><h2>Topics in the volumes</h2><p class="sub">The volumes discuss far more than the verses. Three ways in:</p>'
         '<ul class="cards3">'
-        '<li><a href="vedic-world.html#yajna"><div class="pic">' + P.plate_yajna("c1") + '</div><div class="tx"><b>Yajña</b><span>The fire, the four priests and the offering.</span></div></a></li>'
-        '<li><a href="vedic-world.html#soma"><div class="pic">' + P.plate_soma("c2") + '</div><div class="tx"><b>Soma</b><span>Pressing the stalks, straining the juice.</span></div></a></li>'
-        '<li><a href="vedic-world.html#usas"><div class="pic">' + P.plate_usas("c3") + '</div><div class="tx"><b>Uṣas</b><span>The dawn that begins the sacrificial day.</span></div></a></li>'
+        '<li><a href="introductions.html"><div class="tx"><b>The general introduction</b><span>Volume 1: the Veda, its divisions, the Vedāṅgas, śākhās, ṛṣis, deities, metres and commentators, and the prefaces of the later volumes.</span></div></a></li>'
+        '<li><a href="special-topics.html"><div class="tx"><b>Special topics after the Ṛks</b><span>The long notes that follow a Ṛk, listed in order with the Ṛk each belongs to.</span></div></a></li>'
+        '<li><a href="topics.html"><div class="tx"><b>By deity, theme or method</b><span>Every passage that speaks of Indra, Agni, Soma, metre, ritual, etymology and more.</span></div></a></li>'
         '</ul></section>'
         '<section class="sect" id="browse"><h2>Ten maṇḍalas</h2><p class="sub">Open a maṇḍala to see every sūkta number; each opens at its first Ṛk.</p>'
         f'<ul class="tiles">{tiles}</ul><div style="margin-top:1rem">{man}</div></section>'
@@ -364,7 +364,7 @@ def main():
            "words": db.execute("select count(*) from words").fetchone()[0]}
     (out / "index.html").write_text(B.to_fragment(landing_page(infos, smap, stats, sample_verse(db), tot)), encoding="utf-8")
     (out / "search.html").write_text(B.search_page(), encoding="utf-8")
-    for fn, title, fnp in (("vedic-world.html", "The Vedic world", lambda: P.vedic_world(smap)), ("guide.html", "How to read", P.guide),
+    for fn, title, fnp in (("guide.html", "How to read", P.guide),
                            ("about.html", "About the translation", P.about), ("gurukula.html", "The Gurukula", P.gurukula)):
         body = B.topbar("") + fnp() + '<footer class="wrap">Ṛgveda Saṃhitā in English · working draft for review</footer>'
         (out / fn).write_text(B.doc(f"{title} · Ṛgveda Saṃhitā", body, "", ""), encoding="utf-8")

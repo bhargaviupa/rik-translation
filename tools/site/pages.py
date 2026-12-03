@@ -32,7 +32,7 @@ GURUKULA = {
 }
 
 NAV = [("Home", "index.html"), ("Read the volumes", "index.html#volumes"), ("Browse sūktas", "index.html#browse"),
-       ("Topics", "topics.html"), ("Introductions", "introductions.html"), ("The Vedic world", "vedic-world.html"), ("How to read", "guide.html"),
+       ("Topics", "topics.html"), ("Introductions", "introductions.html"), ("Special topics", "special-topics.html"), ("How to read", "guide.html"),
        ("About the translation", "about.html"), ("The Gurukula", "gurukula.html")]
 
 ART_CSS = """
@@ -232,58 +232,6 @@ def nav_html(base, here=""):
 
 
 # ───────────────────────── static pages ─────────────────────────
-def _hymn(smap, m, s, rk=None):
-    h = smap.get(m, {}).get(s)
-    if not h:
-        return None
-    return f'v{h[0]}/index.html#s{h[1]}' + (f"r{rk}" if rk else "")
-
-
-def _links(smap, items):
-    out = ""
-    for label, m, s, rk in items:
-        u = _hymn(smap, m, s, rk)
-        if u:
-            out += f'<a href="{u}">{html.escape(label)}</a>'
-    return f'<div class="read">{out}</div>' if out else ""
-
-
-def vedic_world(smap):
-    return (
-        '<div class="banner" style="height:clamp(220px,30vw,360px)">' + plate_yajna("vw") + '</div>'
-        '<div class="wrap"><main class="prose" style="max-width:46rem;margin:0;padding-top:1.6rem">'
-        '<h1 style="font:400 clamp(1.8rem,5vw,2.6rem) var(--f-disp);margin:.2rem 0">The Vedic world behind the verses</h1>'
-        '<p class="mut" style="font-size:1.1rem">The hymns of the Ṛgveda were made to be recited at the sacrifice. Three scenes help to read them: the fire, the pressing of Soma, and the dawn that begins the day.</p>'
-        '<section class="chap" id="yajna"><h2>Yajña: the offering made together</h2>'
-        '<div class="plate">' + plate_yajna("a") + '</div>'
-        '<p>A <i>yajña</i> is an offering made as a shared act. In the Ṛgveda the offering goes through <b>Agni</b>, the fire, who carries it to the gods and brings the gods to the place of sacrifice. '
-        'The ground is prepared as a <i>vedi</i>, strewn with <i>barhis</i> grass where the gods are invited to sit, with the fire at its centre. Butter (<i>ghṛta</i>) is poured into the flames from a ladle (<i>sruc</i>).</p>'
-        '<p>Several priests share the work. The <i>hotṛ</i> invokes the gods with the verses of this Saṃhitā. The <i>adhvaryu</i> performs the actions and handles the vessels. The <i>udgātṛ</i> sings. The <i>brahman</i> watches over the whole rite. '
-        'A verse in Maṇḍala 10 names these four.</p>'
-        '<p>The very first verse of the Saṃhitā praises Agni as the <i>purohita</i>, the priest placed in front of the sacrifice, and as its <i>hotṛ</i>. '
-        'In this edition, Sāyaṇa’s commentary states for each sūkta how it was applied in the ritual, which is called its <i>viniyoga</i>.</p>'
-        + _links(smap, [("Agni, the first sūkta (RV 1.1)", 1, 1, 1), ("The four priests (RV 10.71)", 10, 71, 11), ("The sacrifice as the origin of the world (RV 10.90)", 10, 90, None)]) + '</section>'
-        '<section class="chap" id="soma"><h2>Soma: pressing, straining, offering</h2>'
-        '<div class="plate">' + plate_soma("b") + '</div>'
-        '<p>Soma is both a plant and a god. The stalks were pressed with stones (<i>grāvan</i>, <i>adri</i>) on a board or hide. The juice was passed through a filter of sheep’s wool (<i>pavitra</i>) into wooden vats (<i>droṇa</i>), mixed with water and milk, '
-        'and offered in cups (<i>camasa</i>) to Indra and other gods. Which plant it was is still debated; scholars have not agreed on an identification.</p>'
-        '<p>Maṇḍala 9 is made up entirely of hymns to <b>Soma Pavamāna</b>, “Soma who is being purified”. They follow the juice from the stones, through the strainer, to the vat, and turn each step into praise.</p>'
-        + _links(smap, [("Soma Pavamāna, the first sūkta of Maṇḍala 9 (RV 9.1)", 9, 1, None), ("Indra and Soma (RV 6.44)", 6, 44, None)]) + '</section>'
-        '<section class="chap" id="usas"><h2>Uṣas and the sacrificial day</h2>'
-        '<div class="plate">' + plate_usas("c") + '</div>'
-        '<p>The sacrificial day begins before sunrise. <b>Uṣas</b>, the dawn, is among the most praised goddesses of the Ṛgveda. Her hymns greet her coming with light, with bright ruddy cows as a picture of her rays, '
-        'and with the waking of the people and of the priests who must kindle the fire.</p>'
-        '<p>Soma was pressed three times in the day: at dawn (<i>prātaḥsavana</i>), at midday (<i>mādhyandina savana</i>) and in the evening (<i>tṛtīya savana</i>). Different gods and metres belong to each pressing, '
-        'and the commentary often says at which of them a sūkta was used.</p>'
-        + _links(smap, [("Uṣas, the dawn (RV 1.113)", 1, 113, None), ("The Sāvitrī verse (RV 3.62.10)", 3, 62, 10)]) + '</section>'
-        '<section class="chap"><h2>Words to know</h2><ul class="gl">'
-        '<li><b>yajña</b><br>an offering made as a shared rite</li><li><b>vedi</b><br>the prepared altar ground</li><li><b>barhis</b><br>sacred grass strewn for the gods</li>'
-        '<li><b>sruc</b><br>the ladle that pours butter into the fire</li><li><b>hotṛ, adhvaryu, udgātṛ, brahman</b><br>the four chief priests</li><li><b>grāvan, adri</b><br>the pressing stones</li>'
-        '<li><b>pavitra</b><br>the woollen filter for the juice</li><li><b>camasa</b><br>the cup from which Soma is offered</li><li><b>viniyoga</b><br>the application of a hymn in the ritual</li></ul></section>'
-        '<p class="mut" style="font-size:.9rem;margin-top:2rem">The pictures on these pages are drawn for this site as simple scenes. They are not copies of any ancient image.</p>'
-        '</main></div>')
-
-
 def guide():
     return ('<div class="wrap"><main class="prose" style="margin:0;padding-top:1.6rem">'
             '<h1 style="font:400 clamp(1.8rem,5vw,2.4rem) var(--f-disp);margin:.2rem 0">How to read this edition</h1>'
