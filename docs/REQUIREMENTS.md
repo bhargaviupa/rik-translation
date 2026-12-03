@@ -852,3 +852,6 @@ Working-file levels: `##` for a Maṇḍala, a sūkta and the Preface only; `###
 | H | added Nov 12 2026 at the user's request; facts marked *(to verify)* from a web search of that day |
 | I (second reading) | user, Nov 21 2026 (Sanskrit errors are the glaring ones); `docs/ERROR_KINDS.md`; `docs/DESIGN.md` §5.4; F13 |
 | J (human reading) | Parts B, D, F, H, I as cited; J3.4 and J3.5 proposed Nov 21 2026 |
+
+### A4 rule 32 — process remarks never print (user, Dec 3 2026)
+Built in `publish/printfix.py` (`process_remarks`, `process_notes`), print/HTML only: the md files and the tsv lists (`notes.tsv`, `removed_remarks.tsv`, …) keep every remark. Out of the PDF: every bracket or parenthesis that only says how the text was read or made ("as printed / read / supplied", "mine", "my own short summary", "read from the image; small type"; in a mixed parenthesis only the clause), the markers `[?]`, `[sic]`, `GLOSS`, `NOTE`, and footnotes or italic note paragraphs about reading or making (running heads, garbled labels, stray lines, window ends, "continues on the next page"). The grammar "characterized" notes are not touched here: another session works on the grammar page. Vol 2 check: 1303 pages; "as printed" 69 left, all inside running sentences (to be found by pattern, not wholesale).

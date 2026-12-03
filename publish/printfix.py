@@ -353,6 +353,51 @@ def stamp(doc):
     print(f'[build] {key} build {nums[key]:02d}')
     return doc.replace('</head>', css + '</head>', 1)
 
+
+# ---- process remarks in brackets and parentheses (user, Dec 3 2026: "remove what is in brackets or parenthesis")
+_PR1 = (r'as (?:printed|read|supplied|given|seen)(?: in (?:the )?(?:source|print|text|scan))?|(?:read from|from) the image(?:[^;,)\]]*)?|small type'
+        r'|mine(?: and tentative)?|my own(?: short)?(?: summary| reading| rendering)?|tentative|best[- ]effort')
+_PRP = re.compile(r'\s*[(\[]\s*(?:' + _PR1 + r')(?:\s*[;,]\s*(?:' + _PR1 + r'))*\s*\.?\s*[)\]]', re.I)
+_PRMARK = re.compile(r'[ \t]*(?:\[\?\]|\[sic\])')
+_PRTAIL = re.compile(r'\s*,\s*(?:' + _PR1 + r')(?=\s*[)\]])', re.I)
+_PRLEAD = re.compile(r'(?<=[(\[])\s*(?:' + _PR1 + r')\s*[;,]\s*', re.I)
+_PRTAIL2 = re.compile(r'\s+(?:' + _PR1 + r')(?=\s*[)\]])', re.I)
+_PRTAG = re.compile(r'<(em|i)>\s*[(\[]\s*(?:' + _PR1 + r')\s*[)\]]\s*</\1>', re.I)
+def process_remarks(doc):
+    """Every bracket or parenthesis that only says how the text was read ("as printed", "as read", "as supplied", "mine", "my own short summary",
+    "read from the image; small type") goes, with its brackets; a parenthesis that also carries content ("Jai. Sū. 2-1-8, as printed") loses only the clause."""
+    n = 0
+    def tagfree(m):
+        nonlocal n; n += 1; return ''
+    doc = _PRTAG.sub(tagfree, doc)
+    # editor markers: out of the print (HTML/PDF only; the md and the tsv lists keep them)
+    doc = re.sub(r'\s*<strong>\s*(?:GLOSS|NOTE)\s*</strong>(?:\s*\{[^}<]*\})?', tagfree, doc)
+    doc = re.sub(r'\s*\*\*(?:GLOSS|NOTE)\*\*', tagfree, doc)
+    parts = re.split(r'(<[^>]*>)', doc)
+    for i in range(0, len(parts), 2):
+        t = parts[i]
+        if '(' not in t and '[' not in t: continue
+        t2, k = _PRP.subn('', t); t2, k2 = _PRTAIL.subn('', t2); t2, k3 = _PRMARK.subn('', t2); t2, k4 = _PRLEAD.subn('', t2); t2, k5 = _PRTAIL2.subn('', t2)
+        n += k + k2 + k3 + k4 + k5; parts[i] = t2
+    return ''.join(parts), n
+
+_PRNOTE = re.compile(r'as (?:printed|read|supplied)|garbled|unreadable|not readable|stray line|software-generated|running head|printer.s ornament|window ends|continues (?:on|in) the next|this page continues|better scan|\bdpi\b|the source.s (?:own )?(?:printed|remark)|my own|\bmine\b|tentative', re.I)
+def process_notes(doc):
+    """Footnotes and whole note paragraphs (A1-A5, A7) that only speak of the reading or making of the text go (print/HTML only)."""
+    n = 0
+    def fn(m):
+        nonlocal n
+        if _PRNOTE.search(re.sub(r'<[^>]+>', '', m.group(0))): n += 1; return ''
+        return m.group(0)
+    doc = re.sub(r'\s*<span class="fn">.*?</span>', fn, doc, flags=re.S)
+    def para(m):
+        nonlocal n
+        t = re.sub(r'<[^>]+>', '', m.group(0))
+        if re.search(r'[ऀ-ॿ]', t) or not _PRNOTE.search(t): return m.group(0)
+        n += 1; return ''
+    doc = re.sub(r'<p>\s*<em>\s*[(\[].*?[)\]]\s*</em>\s*</p>\s*', para, doc, flags=re.S)
+    return doc, n
+
 _PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)\]?\s*(?:(\s*\((?:upper|lower)(?: half)?\))?\s*(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
 def page_headings(doc):
     """Safety net for every builder: a heading of the working file that is only a page of the original ("Page 221 (continued)",
@@ -611,6 +656,8 @@ def fix(doc, quiet=False, stamp_it=True):
     if stamp_it: doc = stamp(doc)
     doc, c['page headings out of the body'] = page_headings(doc)
     doc, c['printed English of the edition not printed'] = printed_english(doc)
+    doc, c['process remarks in brackets removed'] = process_remarks(doc)
+    doc, c['making-notes removed'] = process_notes(doc)
     doc, c['Sūkta headings in one form'] = sukta_titles(doc)
     doc, c['Ṛk section titles'], c['word-meaning lists'] = rik_titles(doc)
     b0 = doc.count('<strong>'); doc = plain_sentences(doc); c['bold sentences and words set plain'] = b0 - doc.count('<strong>')
