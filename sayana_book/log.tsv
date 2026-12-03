@@ -56,3 +56,4 @@ REVIEW 1.22	sonnet (independent reader)	VERIFIED (form)	61 units read; 12 rows: 
 REVIEW 1.23	sonnet (independent reader)	VERIFIED (form)	68 units read; 26 changes: 1 dropped, 3 wrong sense, 1 wrong attachment, 13 additions removed (mostly words added in parentheses to rules), 8 wording (drafter had done a separate pass: about 11 corrections)		174708
 1.24	sonnet	VERIFIED (form)	1	yes (agent: separate pass, 9 corrections)	178537
 1.25 (first attempt)	sonnet	stopped: weekly usage limit (HTTP 429); partial file only, not checked			
+1.25	sonnet (resumed after the usage limit)	VERIFIED (form)	3	yes (agent: whole file rewritten and re-read, 2 content corrections)	
