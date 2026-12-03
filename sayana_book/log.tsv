@@ -288,3 +288,4 @@ REVIEW 1.138	sonnet (independent reader)	VERIFIED (form)	17 rows (dropped 6, wro
 1.139	sonnet	VERIFIED (form)	50	6 NOTEs (replaces the older draft committed in 7084da6d)	208921
 1.140	sonnet	VERIFIED (form)	36	1 NOTE (replaces the older draft committed in 7084da6d)	247832
 REVIEW 1.140	sonnet (independent reader)	VERIFIED (form)	39 rows (dropped 24, wording 7, citation 6, wrong sense 1, wrong attachment 1); NOTEs 1→0; reader typed Roman "udātta" in 3 places, reverted to "the accent on the first" (sense for editor)		205194
+REVIEW 1.139	sonnet (independent reader)	VERIFIED (form)	81 rows (dropped 34, citation 13, wrong attachment 12, wording 11, wrong sense 7, addition 4); NOTEs 6→3; units 4.4–11.4 not re-read after the last edit		254338
