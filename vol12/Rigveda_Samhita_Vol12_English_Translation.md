@@ -334,7 +334,7 @@ The four udders of the cow—svāhākāra, vaṣaṭkāra, hantakāra and svadh�
 
 Special application (viniyoga) of the ṛk ⟦ಯಜ್ಞೇನ ಯಜ್ಞಂ⟧ — p. 649
 
-Derivation of the form of the word ⟦�నాಕ⟧, etc. — p. 650
+Derivation of the form of the word ⟦ನಾಕ⟧, etc. — p. 650
 
 Agni is the one denoted by the word ⟦ಯಜ್ಞ⟧ — p. 652
 

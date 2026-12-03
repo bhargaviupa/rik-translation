@@ -26,3 +26,5 @@
 - 2026-11-29: tools/rv/notes_numbers.py: 9 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 1 also in second_pass/open.tsv; 23 number rows left in review/notes_numbers_left.tsv.
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 23 number NOTE rows decided by reading the supplied Kannada; 1 English numbers corrected to the Kannada:
   - the above Ṛk 2-33-2 → the above Ṛk 2-34-2 (Kannada ಮೇಲಿನ ಋ. ಸಂ. ೨-೩೪-೨ ನೇ ಋಕ್ಕಿನಲ್ಲಿ (2-34-2), also in the page head ಭಾಷ್ಯ. ಋ. ಸಂ. ೨-೩೪-೨)
+
+- 2026-12-03: U+FFFD repaired, user-authorised: Ṛk 7-63-3, anumadyamānaḥ: English file Saṃhitā block `मा॑न[U+FFFD]ः` → `मा॑नः`; Kannada_Text.md and html/rig_22.md (also the working copies rig_22_marked.md, rig_22_review.md, retranscribed/pdf470.md) `ಮಾನ[U+FFFD]ಃ` → `ಮಾನಃ`. Basis: review/kannada_verse_corrections.tsv row 7.63.3 and the reference Saṃhitā (refs/mandala), which read अनुम॒द्यमा॑नः. The rows of verse_misreadings_settled.tsv and kannada_verse_corrections.tsv keep the as-supplied form on purpose (they record it).

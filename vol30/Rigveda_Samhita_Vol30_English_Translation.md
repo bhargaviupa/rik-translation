@@ -31026,7 +31026,7 @@ O ऊर्जः । नपात् (*ūrjaḥ | napāt*), son of earthly food
 - हितः (*hitaḥ*)—be satisfied (and)
 - भूरिवर्पसः (*bhūrivarpasaḥ*)—those that shine with many kinds of forms
 - चित्रोतयः (*citrotayaḥ*)—those that bring satisfaction in diverse (many) ways
-- *�vāmajātāḥ*—those that are excellently prepared
+- वामजाताः (*vāmajātāḥ*)—those that are excellently prepared
 - इषः (*iṣaḥ*)—the foods that have the character of oblations
 - त्वे (*tve*)—in you alone
 - सं दधुः (*saṃ dadhuḥ*)—the sacrificers offer them by performing the homa

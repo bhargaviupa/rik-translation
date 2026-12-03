@@ -122,3 +122,5 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (179 entries, 8 sūktas, pp. 1–725); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (179 entries, 8 sūktas, pp. 1–725); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-12-03: U+FFFD (lost letter) repaired, user-authorised: Table of Contents entry p. 650 (Rigveda_Samhita_Vol12_English_Translation.md line 337 and contents_en.json) `⟦[U+FFFD]నాಕ⟧` → `⟦ನಾಕ⟧`. Basis: the supplied Kannada contents entry (contents.json) reads ನಾಕ ಶಬ್ದದ ರೂಪನಿಷ್ಪತ್ತಿ ಇತ್ಯಾದಿ.

@@ -26,3 +26,5 @@
 - 2026-11-29: tools/rv/notes_numbers.py: 3 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 0 also in second_pass/open.tsv; 49 number rows left in review/notes_numbers_left.tsv.
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 49 number NOTE rows decided by reading the supplied Kannada; 1 English numbers corrected to the Kannada:
   - sūktas 9-99 → sūktas 99-5 (Kannada p.108 prints ಋಕ್ಸಂಹಿತೆಯಲ್ಲಿ ೯೯-೫ ಮತ್ತು ೧೦-೧೯ = 99-5 (no such sūkta, printed as is); English p.108 already says 99-5)
+
+- 2026-12-03: U+FFFD repaired, user-authorised: Ṛk 10-70-3 Pratipadārtha (Printed p. 617): `*[U+FFFD]vahiṣṭhaiḥ*—fit to draw the chariot` → `वहिष्ठैः (*vahiṣṭhaiḥ*)—fit to draw the chariot` (Devanagari and IAST copied in the form of the Saṃhitā line वहिष्ठैः and the Kannada ವಹಿಷ್ಠೈಃ of the same Ṛk).

@@ -24,3 +24,5 @@
   - This is the …-fourth sūkta. → This is the fifty-fourth sūkta. (Kannada ಇವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು (ಐವತ್ತನಾಲ್ಕನೆಯ, fifty-fourth) stands directly before ಸೂಕ್ತ ೫೪ (54))
   - p. XIX to 30] → p. XIX to XXX] (Kannada prints [S. B. E. XLIV: p. XIX to XXX]; the Roman numeral is XXX, English had 30)
   - This is the … sūkta. → This is the fifth sūkta. (Kannada ಇದನೆಯ ಸೂಕ್ತವು stands before ಸೂಕ್ತ ೫ (5) and the section opens with ಐದನೆಯ ಸೂಕ್ತವು)
+
+- 2026-12-03: U+FFFD repaired, user-authorised: Rigveda_Samhita_Vol17_English_Translation.md (line 18688, and review/Vol17_working_copy_English.md) `*sava[U+FFFD]tṛ*` → `*savitṛ*`. Basis: the passage discusses the word savitṛ (सवितृ), written so everywhere else in the same paragraph; the Kannada reads ಸವಿತೃ. The corruption was already in the supplied html/vol17_full_Eng.html, which is left untouched.
