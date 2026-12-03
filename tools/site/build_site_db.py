@@ -12,7 +12,8 @@ import argparse, html, json, re, sqlite3, sys, time, unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import build_site as B  # CSS, JS, page chrome, markdown rendering
+import build_site as B
+import pages as P  # CSS, JS, page chrome, markdown rendering
 
 ROOT = B.ROOT
 LABELS = {  # kind -> (label, dev/iast block?)
@@ -278,7 +279,8 @@ def landing_body(infos, smap, stats, sample, tot):
     mselect = "".join(f'<option value="{m}">Maṇḍala {m}</option>' for m in range(1, 11))
     first = smap.get(1, {}).get(1, [1, 0])
     gay = smap.get(3, {}).get(62, [17, 0])
-    return (B.topbar("") + '<div class="wrap land"><section class="hero"><div class="herogrid"><div>'
+    return (B.topbar("") + '<div class="banner" aria-hidden="true">' + P.plate_yajna("hb") + '</div>'
+        '<div class="wrap land"><section class="hero"><div class="herogrid"><div>'
         '<p class="dv" lang="sa">ऋग्वेदसंहिता</p><h1>The Ṛgveda, read verse by verse in English</h1>'
         '<p class="lede">All ten maṇḍalas of the Ṛgveda-saṃhitā with Sāyaṇa’s commentary. Every verse is set in Devanagari and transliteration, '
         'with the word meanings, the gist of the commentary and the English translation beside it.</p>'
@@ -301,15 +303,21 @@ def landing_body(infos, smap, stats, sample, tot):
         '<li><b>Sāyaṇa’s commentary</b><span>The Sanskrit of the bhāṣya, collapsed until you open it, followed by an English gist.</span></li>'
         '<li><b>Word by word</b><span>The meaning of each word in the verse.</span></li>'
         '<li><b>The sense of the verse</b><span>The meaning in plain English, then the edition’s English translation and the special notes on the Ṛk.</span></li></ul></div></section>'
+        '<section class="sect"><h2>The world the verses came from</h2><p class="sub">Three short pages on the rites these hymns were made for.</p>'
+        '<ul class="cards3">'
+        '<li><a href="vedic-world.html#yajna"><div class="pic">' + P.plate_yajna("c1") + '</div><div class="tx"><b>Yajña</b><span>The fire, the four priests and the offering.</span></div></a></li>'
+        '<li><a href="vedic-world.html#soma"><div class="pic">' + P.plate_soma("c2") + '</div><div class="tx"><b>Soma</b><span>Pressing the stalks, straining the juice.</span></div></a></li>'
+        '<li><a href="vedic-world.html#usas"><div class="pic">' + P.plate_usas("c3") + '</div><div class="tx"><b>Uṣas</b><span>The dawn that begins the sacrificial day.</span></div></a></li>'
+        '</ul></section>'
         '<section class="sect" id="browse"><h2>Ten maṇḍalas</h2><p class="sub">Open a maṇḍala to see every sūkta number; each opens at its first Ṛk.</p>'
         f'<ul class="tiles">{tiles}</ul><div style="margin-top:1rem">{man}</div></section>'
-        '<section class="sect"><h2>The thirty volumes</h2><p class="sub">The print edition is in thirty volumes. Each volume is one long page you move through one sūkta at a time.</p>'
+        '<section class="sect" id="volumes"><h2>The thirty volumes</h2><p class="sub">The print edition is in thirty volumes. Each volume is one long page you move through one sūkta at a time.</p>'
         f'<ul class="vols">{cards}</ul></section>'
         '<section class="sect" style="max-width:44rem"><h2>About this edition</h2>'
         '<p>The translation is made from the 1949–52 Kannada edition of the Ṛgveda-saṃhitā, which gives Sāyaṇa’s Sanskrit commentary together with H. P. Venkata Rao’s Kannada commentary. '
         'The Sanskrit is taken from the source texts by script; the English is the translation.</p>'
         '<p>This site is a working draft. Places that still need a decision from the editor are marked <mark class="note">NOTE</mark>, and some older volumes carry the translator’s remarks; both can be hidden under Reading options.</p></section>'
-        '<footer>Ṛgveda Saṃhitā in English · working draft for review · not yet published.</footer></div>')
+        '<footer>Ṛgveda Saṃhitā in English · working draft for review · not yet published · <a href="gurukula.html">The Gurukula</a></footer></div>')
 
 
 def landing_page(infos, smap, stats, sample, tot):
@@ -348,6 +356,10 @@ def main():
            "words": db.execute("select count(*) from words").fetchone()[0]}
     (out / "index.html").write_text(B.to_fragment(landing_page(infos, smap, stats, sample_verse(db), tot)), encoding="utf-8")
     (out / "search.html").write_text(B.search_page(), encoding="utf-8")
+    for fn, title, fnp in (("vedic-world.html", "The Vedic world", lambda: P.vedic_world(smap)), ("guide.html", "How to read", P.guide),
+                           ("about.html", "About the translation", P.about), ("gurukula.html", "The Gurukula", P.gurukula)):
+        body = B.topbar("") + fnp() + '<footer class="wrap">Ṛgveda Saṃhitā in English · working draft for review</footer>'
+        (out / fn).write_text(B.doc(f"{title} · Ṛgveda Saṃhitā", body, "", ""), encoding="utf-8")
     print("sūktas mapped per maṇḍala:", {m: len(smap.get(m, {})) for m in range(1, 11)})
 
 

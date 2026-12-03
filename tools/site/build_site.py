@@ -138,6 +138,8 @@ ul,ol{padding-left:1.3rem}
 
 # ───────────────────────── scripts ─────────────────────────
 COMMON_JS = r"""
+document.addEventListener('click',e=>{const m=document.querySelector('.menu[open]');if(m&&!m.contains(e.target))m.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=document.querySelector('.menu[open]');if(m)m.open=false}});
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},
  set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -336,10 +338,19 @@ def render_section(lines, sid):
 
 
 # ───────────────────────── page chrome ─────────────────────────
+def _pages():
+    import pages  # menu, plates and static pages (same folder)
+    return pages
+
+
+def menu_html(base):
+    return (f'<details class="menu"><summary>Menu</summary><nav aria-label="Site menu">{_pages().nav_html(base)}</nav></details>')
+
+
 def head(title, extra=""):
     return (f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             f'<title>{html.escape(title)}</title>{extra}<link rel="preconnect" href="https://fonts.googleapis.com">'
-            f'<link rel="stylesheet" href="{FONTS}"><style>{CSS}</style>')
+            f'<link rel="stylesheet" href="{FONTS}"><style>{CSS}{_pages().ART_CSS}</style>')
 
 
 def opts_panel():
@@ -358,7 +369,7 @@ def opts_panel():
 def topbar(base, with_opts=True):
     return (f'<header class="bar wrap"><a class="brand" href="{base}index.html">Ṛgveda Saṃhitā<small>ENGLISH TRANSLATION</small></a>'
             f'<form id="sf" role="search"><input id="q" type="search" placeholder="Search the text" aria-label="Search the text">'
-            f'<button type="submit">Search</button></form>{opts_panel() if with_opts else ""}</header>')
+            f'<button type="submit">Search</button></form>{menu_html(base)}{opts_panel() if with_opts else ""}</header>')
 
 
 def doc(title, body, js, base, extra_head=""):
