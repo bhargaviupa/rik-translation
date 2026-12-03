@@ -1,12 +1,12 @@
 # Vol 17: import report (rv import)
 
-English file cut into 3390 pieces; units now 3390 (0 summary units added beside their bhāṣya).
+English file cut into 3391 pieces; units now 3391 (441 summary units added beside their bhāṣya).
 
 ## Proof 1: every English paragraph placed once
-- paragraphs of English text in the file: 10967
-- placed in a unit: 10779
-- not placed (their piece has no unit): 188
-- placed more than once: 188
+- paragraphs of English text in the file: 11265
+- placed in a unit: 11265
+- not placed (their piece has no unit): 0
+- placed more than once: 0
 - parts that the English has and the Kannada file has no label for (units without Kannada; a fault of the supplied text or of its labels): 0
 - units that should have English and have none: 0
 
@@ -25,14 +25,16 @@ English file cut into 3390 pieces; units now 3390 (0 summary units added beside 
 - English supplied for 17.4.017.07.pratipada (16 entries): the old file had no word meanings for this Ṛk; supplied Nov 13 2026 from the Kannada, to be read a second time with the rest
 
 ## Questions for the editor
-- NOTE marks in the English file: 471; rows in review/notes.tsv: 471; attached to units: 471
-- decided (data/decisions.tsv): 96; still open: 375
-- abbreviations replaced by the form of the one list: 89 (Bhā. U. 12, Ṛgve. 11, Atha. Saṃ. 10, Ṛg. 7, I. Ā. 6, Kṛ. Saṃ. 5, ā. 4, Trai. U. 3, Śai. Saṃ. 3, ṛ. saṃ. 2, Manu. 2, ni. 2, Praśna. 2, Ma. Saṃ. 2, Śai. Brā. 2, Mu. Saṃ. 2, Kṛ. U. 2, Trai. Ā. 2, I. Brā. 2, Ā. Gṛ. 2, I. U. 2, Ā. Ve. 1, śa. brā. 1, Kṛ. Ā. 1, tai. saṃ. 1)
-- paragraphs changed to carry out a decision (data/import_fixes.json, replace_en): 47; reference repairs by substring (replace_sub): 20
+- NOTE marks in the English file: 383; rows in review/notes.tsv: 383; attached to units: 383
+- decided (data/decisions.tsv): 90; still open: 293
+- abbreviations replaced by the form of the one list: 14 (Īśa. 4, ā. 4, ṛ. saṃ. 2, ni. 2, śa. brā. 1, tai. saṃ. 1)
+- paragraphs changed to carry out a decision (data/import_fixes.json, replace_en): 46; reference repairs by substring (replace_sub): 20
 
 ## Left behind on purpose
 - "(continued)" headings dropped: 20
-- NOTE marks numbered in file order: 471
+- NOTE marks numbered in file order: 383
 - Sanskrit blocks in the English file: 1533
-- page headings (not taken over: pages come from the Kannada side): 1007
+- introductions to a Maṇḍala (one piece each): 1
+- page headings (not taken over: pages come from the Kannada side): 1008
 - transliteration lines left behind (made again at print time): 2157
+- Ṛk headings of the English file with a number the volume has not, placed by their position: 0

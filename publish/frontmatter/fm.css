@@ -88,3 +88,15 @@
 .ab-table thead { display: table-header-group; }
 .ab-table .ab-en { width: 1.2in; white-space: nowrap; font-weight: 700; }
 .ab-table .ab-dv { width: 1.1in; font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; }
+
+/* The opening of the text (pages/13_text_opening.html, made by make_opening.py): Om, Śrī, the three invocatory verses, "Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā".
+   The same in every volume; not a page of its own: it heads the first page of the text, above the first sūkta (about a third of the page). */
+.fm-opening { text-align: center; font-family: "Noto Serif", "Lohit Devanagari", serif; color: #222; margin: 0 0 .18in; break-inside: avoid; }
+.fm-opening .op-om { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 46pt; line-height: 1.0; margin: 0 0 .08in; }
+.fm-opening .op-rule { color: #777; font-size: 9pt; line-height: 1; margin: .02in 0 .07in; }
+.fm-opening .op-rule.thin { border-top: .5pt solid #888; width: 1.5in; margin: .16in auto .1in; }
+.fm-opening .op-sri { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 12.5pt; line-height: 1.3; margin-bottom: .1in; }
+.fm-opening .op-v { margin: .09in 0 0; line-height: 1.2; }
+.fm-opening .op-d { display: block; font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 11.5pt; line-height: 1.4; }
+.fm-opening .op-t1 { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 13pt; line-height: 1.25; }
+.fm-opening .op-t2 { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 21pt; line-height: 1.2; letter-spacing: .04em; }
