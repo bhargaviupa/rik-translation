@@ -25,6 +25,6 @@ Done through printed p. 657 (final). Audit PASS; Kannada headings written (18 s�
 4. `review/legacy_compare.tsv` and `review/user_readings_compare.tsv` are lists for the user; 9 of the user's 39 readings have references not found on that page of the new text.
 
 ## Pointers
-`vol13/CONTINUE_PROMPT_HTML.md`, `vol17/STATUS.md`, `vol18/STATUS.md`, `tools/rv/api_batch.py`, `docs/LESSONS.md` 41–54. Old workflow: `vol13/vol13_state.md`, `vol13/vol13_runbook.md`.
+`vol13/CONTINUE_PROMPT_HTML.md`, `vol17/STATUS.md`, `vol18/STATUS.md`, `tools/rv/api_batch.py`, `docs/LESSONS.md` 41–54. Old workflow: `archive/vol13/vol13_state.md`, `archive/vol13/vol13_runbook.md`.
 
 - 2026-12-02: English review PDF built (vol13/review/vol13_full_Eng.pdf, 872 pages). Completeness unclear: read vol13/STATUS.md (progress note: to p. 657, not marked final). Clean-up dry run: nothing to remove (family C). NOTE 154 print. Sūkta headings without incipit.
