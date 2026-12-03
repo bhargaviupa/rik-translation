@@ -8,6 +8,7 @@ Every row carries the standard address Maṇḍala.Sūkta.Ṛk and the page of t
 Layers stay apart (sa = Sanskrit, kn = the edition's Kannada, en = our English), because their sources and licences differ."""
 import re, os, csv, json, sqlite3, unicodedata, collections, html
 from .common import *
+from . import grammar
 
 ACCENTS = re.compile('[॒॑᳐-᳿꣠-ꣿ]')          # Vedic accent marks: taken out before a search key is made
 KIND_ORDER = ['preface', 'intro', 'samhita', 'pada', 'bhashya', 'summary', 'pratipada', 'bhavartha', 'english', 'vishesha', 'grammar', 'loose']
@@ -98,7 +99,7 @@ def volume_rows(vol, english=True, rks_only=False):
         title = ''
         if kind == 'vishesha' and en:                                            # a special-topic note opens with the word it discusses: "Indra—The commentator …"
             t = re.match(r'^\s*(.{2,60}?)\s*[—–]\s*\S', en)
-            if t and '.' not in t.group(1): title = re.sub(r'\s*\(\*[^)]*\*\)', '', t.group(1)).strip()
+            if t and '.' not in t.group(1): title = re.sub(r'^[-\s*]+|\*+', '', re.sub(r'\s*\(\*[^)]*\*\)', '', t.group(1))).strip()      # "- **uvāsoṣāḥ**" -> uvāsoṣāḥ
         if rk and m and s and 0 < ref_count(m, s) < rk:                           # verses the edition prints after a sūkta under a further number (Pariśiṣṭa): not a Ṛk of the Saṃhitā, so no Ṛk address
             g_ = dict(rk=None, rk_to=None, grp=f'{vol}:{m}.{s}.x{rk}', label=f'RV {m}.{s} · Pariśiṣṭa', gtitle=f'Maṇḍala {m} · Sūkta {s} · supplementary verses (Pariśiṣṭa), printed as Ṛk {rk}')
         elif kind == 'mandala': g_ = dict(grp=f'{vol}:{m}.intro', label=f'Maṇḍala {m} · Vol {vol}', gtitle=f'Maṇḍala {m} · introduction')
@@ -250,7 +251,7 @@ def topic_rows(units):
 
 def build(vols):
     out = os.path.join(ROOT, 'dataset', 'out'); os.makedirs(out, exist_ok=True)
-    units, words, contents, pages = [], [], [], []
+    units, words, contents, pages, gitems, grefs = [], [], [], [], [], []
     for v in vols:
         if os.path.exists(os.path.join(vol_paths(v)['data'], 'units.jsonl')) and prose_volume(v):
             # chapters of prose with a few sūktas (Vol 1): the prose reader as before, and beside it the Ṛks from the units (verse, Pada, bhāṣya and
@@ -267,6 +268,8 @@ def build(vols):
                 u += pu; c = c or pc
         else: u, c = prose_rows(v); w = []; pages += kannada_pages(v)            # no units yet: the cleaned English file by its headings; the Kannada by page
         units += u; words += w; contents += c
+        if os.path.exists(os.path.join(vol_paths(v)['data'], 'units.jsonl')):
+            gi, gr = grammar.rows(v); gitems += gi; grefs += gr
     topics = topic_rows(units)
     db = os.path.join(out, 'rigveda.sqlite')
     if os.path.exists(db): os.remove(db)
@@ -276,6 +279,9 @@ def build(vols):
       create table words(unit_id text, vol int, mandala int, sukta int, rk int, n int, word text, iast text, meaning text);
       create table contents(vol int, sukta int, kind text, title text, page text, unit text);
       create table pages(vol int, page text, kn text);
+      create table grammar(unit_id text, vol int, mandala int, sukta int, rk int, n int, head text, word text, iast text, kn text, en text);
+      create table grammar_refs(unit_id text, vol int, mandala int, sukta int, rk int, n int, work text, ref text);
+      create index grammar_ref on grammar_refs(work, ref);
       create table topics(unit_id text, tag text, category text, hits int);
       create virtual table search using fts5(id unindexed, kind unindexed, en, sa, kn, key, tokenize='trigram');
       create index units_addr on units(mandala, sukta, rk); create index words_iast on words(iast); create index topics_tag on topics(tag);''')
@@ -283,10 +289,12 @@ def build(vols):
     c.executemany('insert into words values(:unit_id,:vol,:mandala,:sukta,:rk,:n,:word,:iast,:meaning)', words)
     c.executemany('insert into contents values(:vol,:sukta,:kind,:title,:page,:unit)', contents)
     c.executemany('insert into pages values(:vol,:page,:kn)', pages)
+    c.executemany('insert into grammar values(:unit_id,:vol,:mandala,:sukta,:rk,:n,:head,:word,:iast,:kn,:en)', gitems)
+    c.executemany('insert into grammar_refs values(:unit_id,:vol,:mandala,:sukta,:rk,:n,:work,:ref)', grefs)
     c.executemany('insert into topics values(:unit_id,:tag,:category,:hits)', topics)
     c.executemany('insert into search values(?,?,?,?,?,?)', [(u['id'], u['kind'], u['en'], ACCENTS.sub('', u['sa']), u['kn'], fold(u['en'] + ' ' + u['sa_iast'])) for u in units])
     con.commit(); con.close()
-    pages_made = site(out, units, words, contents, topics, vols)
+    pages_made = site(out, units, words, contents, topics, vols, gitems, grefs)
     k = collections.Counter(u['kind'] for u in units)
     print(f"dataset: volumes {vols}; units {len(units)} ({', '.join(f'{a} {b}' for a, b in k.most_common())}); words {len(words)}; contents rows {len(contents)}; Kannada pages {len(pages)}; topic tags {len(topics)} on {len({t['unit_id'] for t in topics})} units")
     print(f'wrote dataset/out/rigveda.sqlite ({os.path.getsize(db) // 1024} KB), dataset/out/index.html ({os.path.getsize(os.path.join(out, "index.html")) // 1024} KB) and ' + ', '.join(f'vol{r[0]}.html ({r[6]} KB)' for r in pages_made))
@@ -300,12 +308,14 @@ def query(text, limit=10):
     con = sqlite3.connect(os.path.join(ROOT, 'dataset', 'out', 'rigveda.sqlite'))
     return con.execute("select id, kind, snippet(search, 5, '[', ']', ' … ', 12) from search where key match ? order by rank limit ?", (key, limit)).fetchall()
 
-def site(out, units, words, contents, topics, vols):
+def site(out, units, words, contents, topics, vols, gitems=(), grefs=()):
     """the pages: one self-contained page per volume (dataset/out/volN.html: its data as compact arrays, the reader and the search inside the
     volume; no server, no network) and index.html, a light list of the volumes with their counts"""
     tags = collections.defaultdict(list)
     for t in topics: tags[t['unit_id']].append(t['tag'])
     tpl = open(os.path.join(os.path.dirname(__file__), 'dataset_site.html'), encoding='utf8').read(); rows = []
+    rbyk = collections.defaultdict(list)
+    for r in grefs: rbyk[(r['unit_id'], r['n'])].append(r)
     for old in os.listdir(out):
         if re.fullmatch(r'vol\d+\.html', old): os.remove(os.path.join(out, old))
     for v in vols:
@@ -313,6 +323,7 @@ def site(out, units, words, contents, topics, vols):
         data = dict(vols=[v], all=vols,
                     units=[[u['id'], u['mandala'], u['sukta'], u['rk'], u['kind'], u['page'], u['title'], u['en'], u['sa'], tags.get(u['id'], []), u['grp'], u['label'], u['gtitle']] for u in U],
                     words=[[w['unit_id'], w['word'], w['iast'], w['meaning']] for w in W],
+                    grammar=[[g['unit_id'], g['n'], g['word'], g['iast'], g['kn'], g['en'], [r['work'] + ' ' + r['ref'] for r in rbyk.get((g['unit_id'], g['n']), [])]] for g in gitems if g['vol'] == v],
                     contents=[[r['vol'], r['sukta'], r['kind'], r['title'], r['page'], r.get('unit')] for r in C],
                     cats={t['tag']: t['category'] for t in topics if t['unit_id'] in ids})
         page = tpl.replace('/*DATA*/null', json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
@@ -377,6 +388,9 @@ def check(vols):
         nw = q('select count(*) from words where vol=?', v)[0][0]; nc = q('select count(*) from contents where vol=?', v)[0][0]
         notes = q('select sum(open_notes) from units where vol=?', v)[0][0] or 0
         print(f'units {n_units}; units that should have English {should[0]}, with English {should[1] or 0}; words {nw}; contents rows {nc}; open notes {notes}')
+        gu = q("select count(*) from units where vol=? and kind='grammar' and rk is not null and kn<>''", v)[0][0]
+        gi = q('select count(*), sum(en<>\'\'), sum(head<>\'\') from grammar where vol=?', v)[0]; gru = q('select count(distinct unit_id) from grammar where vol=?', v)[0][0]; gr = q('select count(*) from grammar_refs where vol=?', v)[0][0]
+        if gu or gi[0]: print(f'grammar: units with Kannada {gu}, units with items {gru}; items {gi[0]} (with a verse headword {gi[2] or 0}, with English {gi[1] or 0}); references to the grammarians {gr}')
         # the search: a word of the volume typed in Latin, Devanagari and Kannada must find a unit of the volume
         w = q("select iast, word from words where vol=? and length(iast)>=6 and word<>'' order by n desc, unit_id limit 1", v)
         if not w:

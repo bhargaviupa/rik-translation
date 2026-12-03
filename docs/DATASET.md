@@ -76,3 +76,16 @@ done is counted in `volN/review/structure_report.md`.
 ## Not done in the pilot
 Sūkta particulars as fields (seer, deity, metre); tags by a reader; a search page across all volumes; links between quoted Ṛks and their own
 place (the cross-reference list); a public release (rights; a separate public repository; TEI export; a citable version).
+
+## Grammar (the grammatical tail of a Ṛk), Dec 3 2026
+The edition's "Vyākaraṇa-prakriyā" is printed in Vols 1–17 (the supplied Kannada of Vols 18–30 has no such section) as paragraphs that each open with a word
+and a dash. The English files carry it in four different shapes, so the dataset does not follow them: `rv/grammar.py` makes **one row per word, like the word
+meanings**, from the Kannada, which is the same everywhere.
+| Table | One row is | Columns |
+|---|---|---|
+| `grammar` | one word of a Ṛk with what the edition says of it | `unit_id`, address, `n`, `head` (Kannada), `word` (Devanagari), `iast`, `kn` (the printed analysis), `en` (English of that word where the English file has it as a line of its own) |
+| `grammar_refs` | one reference to a grammarian's text in an item | `unit_id`, address, `n`, `work` (the abbreviation of `rv/references.tsv`: Pā. Sū., U. Sū., Ni., Śa. Brā. …), `ref` (Latin digits, `6-1-163`) |
+- A paragraph opens an item only if its headword is a word of the verse (checked against the Pada of the same Ṛk); an opening such as a sūtra's first words before a dash is a continuation of the item before.
+- English: attached to the item with the same headword where the English unit is a list of items (Vols 5, 17, 30 and parts of 2, 12, 16); an English unit that does not split (a paragraph of prose) stays whole in `units.en` and is offered in the reader under "English of the section as the file has it". Nothing is rewritten.
+- Query: `select vol, mandala, sukta, rk from grammar_refs where work='Pā. Sū.' and ref='6-1-163'` = every place that cites Pā. 6-1-163. On the page: tab **Grammar** (search a word, or a reference such as *pa su 6-1-163*), and the Ṛk reader lists the items, each reference a link to that search.
+- `python3 -m rv dataset-check N` prints the grammar counts.
