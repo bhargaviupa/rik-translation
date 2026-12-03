@@ -42,3 +42,5 @@ Not built.
 
 ## Pointers
 `docs/prompts/VOL24_AGENT_PROMPT.md`, `vol24/html/_layout.json`.
+
+- 2026-12-02: English review PDF built (vol24/review/vol24_full_Eng.pdf, 1349 pages). Family C: clean-up dry run found nothing to remove. NOTE 447, GLOSS 52 print.

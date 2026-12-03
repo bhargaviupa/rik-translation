@@ -107,7 +107,10 @@ def build(vol, mode='full'):
             got.add(r); items[-1][4].append((hid, f'Rik {r[1]}'))
         return f'<h3 id="{hid}">{inner}</h3>'
     body_html = re.sub(r'<(h1|h2|h3)[^>]*>(.*?)</\1>', tag, body_html, flags=re.S)
-    if csec: body_html = B.resolve_refs(B.pandoc_html(transform(csec)[0])) + '\n' + body_html
+    if csec:          # the contents stands after the preface of the original (if the text has one) and before the first part of the volume; section.econtents is what printfix.mark_slots takes for the front pages
+        ch = '<section class="econtents">' + B.resolve_refs(B.pandoc_html(transform(csec)[0])) + '</section>\n'
+        h1s = [m.start() for m in re.finditer(r'<h1\b', body_html)]
+        body_html = (body_html[:h1s[1]] + ch + body_html[h1s[1]:]) if len(h1s) > 1 and re.match(r'\s*<h1[^>]*>[^<]*P[īi][ṭt]hike', body_html) else ch + body_html
 
     suk = [it for p in parts for it in p[2] if it[0] == 's']
     bad = [(s[3], len(s[4]), cfg['expected'].get(s[3])) for s in suk if len(s[4]) != cfg['expected'].get(s[3])]

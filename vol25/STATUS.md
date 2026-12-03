@@ -26,3 +26,5 @@ Not done yet from HANDBOOK §11: steps 2–9 (refs_fix, accent report, `kn_headi
 
 ## Publication (print PDF)
 Not built.
+
+- 2026-12-02: English review PDF built (vol25/review/vol25_full_Eng.pdf, 1474 pages). Family C: clean-up dry run found nothing to remove. NOTE 294, GLOSS 31 print.

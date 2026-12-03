@@ -17,3 +17,8 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (271 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (271 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-12-02: tools/rv/cleanup_remarks.py 14 all --write (REQUIREMENTS B4.6, B2.6): session 0, paren 244, ownnote 231, twin 0, leaders 0 lines; every removal is a row of review/removed_remarks.tsv.
+
+- 2026-12-02: English review PDF vol14_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1417 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Clean-up run (paren 244, ownnote 231; read: ownnote rows are page/scan/continuation notes, paren rows only ', as printed' clauses, numbers kept; headings equal before/after). [?] 56 and [sic] 81 stay. Word Meaning: 282 lists made (shared WM splits widened for Vols 12/14).
+- 2026-12-02 rebuild: 1421 pages, build 14 (final shared step; Ṛk titles 1466, Word Meaning lists 282 of about 309).

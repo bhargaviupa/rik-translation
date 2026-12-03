@@ -17,3 +17,5 @@ Front matter (lines 1–485, no window covers it): title pages and board of scho
 
 ## Open items
 1. Preface translation (one agent, into `vol19/work/preface/en.md`): after the first batch, with the user's yes.
+
+- 2026-12-02: English review PDF built (vol19/review/vol19_full_Eng.pdf, 1314 pages). Family C: clean-up dry run found nothing to remove. NOTE 455 print. Sūkta headings carry no incipit.

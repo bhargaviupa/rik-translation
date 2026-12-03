@@ -1,0 +1,33 @@
+tag	category	pattern
+Indra	deity	\bindra\b
+Agni	deity	\bagni\b
+Savitṛ	deity	\bsavitr\b
+Sūrya / Āditya	deity	\b(surya|aditya)\b
+Soma	deity	\bsoma\b
+Aśvins	deity	\basvin
+Maruts	deity	\bmarut
+Varuṇa	deity	\bvaruna\b
+Mitra	deity	\bmitra\b
+Uṣas	deity	\b(usas|dawn)\b
+Viṣṇu	deity	\bvisnu\b
+Rudra	deity	\brudra\b
+Bṛhaspati	deity	\bbrhaspati\b
+Pūṣan	deity	\bpusan?\b
+Viśvedevas	deity	\bvisve ?devas?\b
+Ṛbhus	deity	\brbhu
+Sarasvatī	deity	\bsarasvati\b
+Vāyu	deity	\bvayu\b
+Viśvāmitra	seer	\bvisvamitra\b
+Vāmadeva	seer	\bvamadeva\b
+Vasiṣṭha	seer	\bvasistha\b
+Gāyatrī mantra	theme	\bgayatri\b
+Etymology (Nirukta, Yāska)	method	\b(nirukta|yaska|etymolog)
+Grammar (Pāṇini)	method	\b(panini|pa\. su\.|grammar|suffix|accent)
+Ritual and its application	theme	\b(viniyoga|agnistoma|savana|sacrifice|yajna|oblation|ritual)
+Legend or story	theme	\b(story|legend|akhyana|itihasa|purana)
+Metre	theme	\b(metre|tristubh|jagati|anustubh)\b
+Brahman and the self	theme	\b(brahman|atman|paramatman|upanisad)
+Sun, time and seasons	theme	\b(year|season|solstice|month|uttarayana|daksinayana)\b
+Aitareya Brāhmaṇa	work	\bai(tareya)?\.? ?bra
+Taittirīya texts	work	\btai(ttiriya)?\.? ?(sam|bra|a)\b
+Western scholars	scholarship	\b(max ?muller|wilson|griffith|macdonell|roth|grassmann|western scholar)

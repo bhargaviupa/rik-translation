@@ -100,3 +100,5 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (122 entries, 79 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 - 2026-11-29: tools/rv/notes_numbers.py: 7 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 0 also in second_pass/open.tsv; 40 number rows left in review/notes_numbers_left.tsv.
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 40 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+
+- 2026-12-02: English review PDF vol25_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1474 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Family C: clean-up dry run found nothing to remove. NOTE 294, GLOSS 31 print.

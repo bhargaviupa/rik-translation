@@ -70,7 +70,7 @@ def facts(n, detail=False):
     elif f['family'] != 'A' and f['progress'].startswith('to p.') and 'final' not in f['progress']: why.append('completeness unclear: the progress note does not say final; read STATUS.md')
     if f['builder'].startswith('none'): why.append('no pubcfg.json (the session writes a minimal one)')
     if f['layout'] == '?': why.append('page-heading layout not recognised')
-    f['done'] = f['removed_remarks'] and bool(f['builds'])
+    f['done'] = f['removed_remarks'] and any(not k.endswith('_kan') for k in f['builds'])      # an English build number (a Kannada-only build does not count)
     f['verdict'] = 'NOT READY: ' + '; '.join(why) if 'UNFINISHED' in f['progress'] else ('prepared already' if f['done'] else 'ready for the procedure' + (' (' + '; '.join(why) + ')' if why else ''))
     return f
 def main():

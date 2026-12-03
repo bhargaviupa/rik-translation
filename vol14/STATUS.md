@@ -28,3 +28,5 @@ Not built yet. Use `publish/volbook.py` after normalising the file format (see `
 `vol14/README.md`, `vol14/vol14_runbook.md`, `vol14/parts/session_state.md`.
 
 - **Nov 18 2026, glosses (T12):** 3 more labelled glosses replaced by the marker `**GLOSS**` (3 markers in the volume now; removed text in `review/glosses_removed.tsv`, 2 labelled lines left in `review/glosses_left.tsv`); see `review/repair_log.md`. Unlabelled glosses not yet looked for. No final copy while a marker remains (D9).
+
+- 2026-12-02: English review PDF built (vol14/review/vol14_full_Eng.pdf, 1417 pages). Clean-up run (paren 244, ownnote 231; read: ownnote rows are page/scan/continuation notes, paren rows only ', as printed' clauses, numbers kept; headings equal before/after). [?] 56 and [sic] 81 stay. Word Meaning: 282 lists made (shared WM splits widened for Vols 12/14).

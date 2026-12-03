@@ -52,3 +52,5 @@
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 75 number NOTE rows decided by reading the supplied Kannada; 2 English numbers corrected to the Kannada:
   - (*samanyā yaṃtyupa*) → (*samanyā yaṃtyupa*) (2-35-3) (Kannada has (೨-೩೫-೩) after ಸಮನ್ಯಾ ಯಂತ್ಯುಪ = 2-35-3; English left it out)
   - (*samanyā yaṃti*) → (*samanyā yaṃti*) (2-35-3) (Kannada has ಸಮನ್ಯಾ ಯಂತಿ (೨-೩೫-೩) = 2-35-3; English left it out)
+
+- 2026-12-02: English review PDF vol26_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1456 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Family C: clean-up dry run found nothing to remove. NOTE 656, GLOSS 156 print.

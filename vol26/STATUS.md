@@ -52,3 +52,5 @@ Not built.
 
 ## Pointers
 `docs/prompts/VOL26_AGENT_PROMPT.md`, `vol26/html/_layout.json`, `vol26/review/repair_log.md`.
+
+- 2026-12-02: English review PDF built (vol26/review/vol26_full_Eng.pdf, 1456 pages). Family C: clean-up dry run found nothing to remove. NOTE 656, GLOSS 156 print.

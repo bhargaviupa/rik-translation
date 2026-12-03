@@ -43,6 +43,7 @@ def contents_table(rows, note='', head=('No.', 'Contents', 'Page')):
 _SEC = re.compile(r'(<h[23][^>]*>(?:(?!</h[23]>).)*Table of Contents(?:(?!</h[23]>).)*</h[23]>)(.*?)(?=<h[12][ >])', re.S)
 _ENTRY = re.compile(r'^(.*?)(?:\s*—\s*|\s+)pp?\.\s*([0-9ivxlc]+)(?:[–-][0-9ivxlc]+)?\.?\s*(\[[^\]]*\])?\s*$', re.S)
 _LEAD = re.compile(r'^\s*<strong>\s*(?:Chapter\s+)?(\d+|[A-Z][a-z]+(?:-[a-z]+)?)\s*—\s*(.*?)</strong>\s*', re.S)
+_SUKTA_LEAD = re.compile(r'((?:<strong>)?)\s*(?:The\s+)?[\w\-ā]+(?:-[\w]+)?\s+s[ūu]kta,?\s+beginning\s*', re.I)
 def contents_sections(doc):
     """Old builders: a section of the body headed '… Table of Contents' (the original's contents pages, translated) is set as the table.
     An entry is a paragraph ending in '— p. N'; '**Chapter 4 — Title** text' gives the number.  The page printed is the page of THIS book
@@ -66,6 +67,7 @@ def contents_sections(doc):
                 # the opening words up to the colon or dash are set in bold (user, Nov 26 2026)
                 hd = re.match(r'^(\s*[^<:—]{3,70}?(?::|\s—))(\s)', body)
                 if hd: body = '<strong>' + hd.group(1).rstrip(' —') + ('' if hd.group(1).rstrip().endswith(':') else ' —') + '</strong>' + hd.group(2) + body[hd.end():]
+            body = _SUKTA_LEAD.sub(r'\1', body)                 # A4 rule 21: the No. column holds the number; the row does not repeat "The Nth sūkta, beginning"
             row = {'no': no, 'html': body + ((' ' + e.group(3)) if e and e.group(3) else ''), 'pre': pre}; pre = ''
             if e and ('p' + e.group(2)) in ids: row['href'] = '#p' + e.group(2)
             rows.append(row)
@@ -96,6 +98,22 @@ def headings(doc):
         return f'<{tag} class="{cls}{more}"{attrs}{d}>{body}</{tag}>'
     return _HEAD.sub(rep, doc)
 _TURN = re.compile(r'<p>((?:(?!</p>).)*?)\s*</p>\s*<(?:div class="pgmark"|h3 class="pg")([^>]*)>(?:<span>[^<]*</span>)?</(?:div|h3)>\s*<p>((?:(?!</p>).)*?)</p>', re.S)
+_TURN_H = re.compile(r'<p>((?:(?!</p>).)*?)\s*</p>\s*(<h[1-3]\b[^>]*>(?:(?!</h[1-3]>).)*</h[1-3]>)\s*((?:<(?:div class="pgmark"|h3 class="pg")[^>]*>(?:<span>[^<]*</span>)?</(?:div|h3)>\s*)?)<p>((?:(?!</p>).)*?)</p>', re.S)
+def join_over_headings(doc):
+    """A4 rule 24: a sentence cut by a page turn AND by a heading that the builder put between the halves (Vol 2: "…each Anuvaka..." / heading of
+    Sūkta 3 / "...[Mandalas] are divided"): the halves become one paragraph, the heading follows it."""
+    n = 0
+    def rep(m):
+        nonlocal n
+        a, h, mk, b = m.groups()
+        ta, tb = re.sub(r'<[^>]+>', '', a).rstrip(), re.sub(r'<[^>]+>', '', b).lstrip()
+        if not (ta and tb and re.search(r'(\.\.\.|…)$', ta) and re.match(r'(\.\.\.|…)', tb)): return m.group(0)
+        n += 1
+        a2 = re.sub(r'\s*(\.\.\.|…)\s*((?:</[a-z]+>)*)\s*$', r'\2', a); b2 = re.sub(r'^((?:<[a-z]+[^>]*>)*)\s*(\.\.\.|…)\s*', r'\1', b)
+        mark = mk.replace('<div', '<span').replace('</div>', '</span>') if mk.strip() else ''
+        return f'<p>{a2} {mark}{b2}</p>\n{h}'
+    return _TURN_H.sub(rep, doc), n
+
 def join_page_turns(doc):
     """A sentence that runs over a page turn of the original was two paragraphs with the page heading between them ("…in this manner..." /
     "...the greatness of these texts").  With the page mark out of the body they are one paragraph again (user, Nov 26 2026): joined where the
@@ -147,6 +165,95 @@ def sanskrit(doc):
     return _BQ.sub(bq, doc)
 
 _STRONG = re.compile(r'<strong>((?:(?!</?strong>).)*)</strong>', re.S)
+
+_RIKTITLES = [(re.compile(r'Sa[ṃm]hit[āa]-?\s?p[āa][ṭt]ha[ḥh]?'), 'Saṃhitā Pāṭha'), (re.compile(r'Pada-?\s?p[āa][ṭt]ha[ḥh]?'), 'Pada Pāṭha'),
+              (re.compile(r'S[āa]ya[ṇn]a-?\s?bh[āa][ṣs]yam?(?:\s*[—(].*)?'), 'Sāyaṇa Bhāṣya'), (re.compile(r'Prati-?\s?pad[āa]rtha[ḥh]?'), 'Word Meaning'),
+              (re.compile(r'Bh[āa]v[āa]rtha[ḥh]?'), 'Gist'), (re.compile(r'Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu\s*\(Special Topics\)'), 'Special Topics')]
+_LABELP = re.compile(r'<p>\s*<strong>\s*॥\s*([^<]{3,90}?)\s*॥\s*</strong>\s*</p>')
+_LABELP2 = re.compile(r'<p(?: class="only-strong")?>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>((?:\s*<span class="fn">.*?</span>)*)\s*</p>')       # volbook volumes and Vols 12/14: Devanagari working labels
+_LABELP3 = re.compile(r'<p>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>[ \t]*(?!<span class="fn">)((?:(?!</p>).)+?)</p>', re.S)      # label and text in one paragraph (Vol 12: the "> " of a block quotation did not start a line)
+def _split_label(m):
+    rest = m.group(2).strip()
+    body = ('<blockquote><p>' + re.sub(r'\s*&gt;\s*', '<br>\n', rest[4:].strip()) + '</p></blockquote>') if rest.startswith('&gt;') else '<p>' + rest + '</p>'
+    return f'<p class="rik-title"><strong>{_DEVTITLE[m.group(1)]}</strong></p>' + body
+_LABELH = re.compile(r'(<h[4-6][^>]*>)\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*(</h[4-6]>)')
+_DEVTITLE = {'संहितापाठः': 'Saṃhitā Pāṭha', 'पदपाठः': 'Pada Pāṭha', 'सायणभाष्यम्': 'Sāyaṇa Bhāṣya', 'भावार्थ': 'Gist', 'विशेषविषयगळु': 'Special Topics'}
+_NEXTP = re.compile(r'(<p class="rik-title"><strong>Word Meaning</strong></p>\s*)<p>((?:<strong>|<em>).*?)</p>', re.S)
+def rik_titles(doc):
+    """A4 rules 26 and 27: the sections of a Ṛk carry one set of printed titles in every volume (Saṃhitā Pāṭha, Pada Pāṭha, Sāyaṇa Bhāṣya, Word Meaning,
+    Gist, Special Topics), and a Word Meaning paragraph whose entries are separated by " | " is set one entry per line (the text is not changed;
+    a block whose line count is not separators + 1 is left as it is)."""
+    n = [0, 0]
+    def lab(m):
+        t = m.group(1).strip()
+        for rx, new in _RIKTITLES:
+            if rx.fullmatch(t): n[0] += 1; return f'<p class="rik-title"><strong>{new}</strong></p>'
+        return m.group(0)
+    doc = _LABELP.sub(lab, doc)
+    doc, n3 = _LABELP3.subn(_split_label, doc); n[0] += n3
+    def lab2(m): n[0] += 1; return f'<p class="rik-title"><strong>{_DEVTITLE[m.group(1)]}</strong>{m.group(2)}</p>'
+    doc = _LABELP2.sub(lab2, doc)
+    def labh(m): n[0] += 1; return m.group(1) + _DEVTITLE[m.group(2)] + m.group(3)
+    doc = _LABELH.sub(labh, doc)
+    def wm(m):
+        body = m.group(2)
+        if ' | ' not in body: return m.group(0)
+        items = body.split(' | ')
+        n[1] += 1
+        return m.group(1) + '<ul class="wm">' + ''.join(f'<li>{x.strip()}</li>' for x in items) + '</ul>'
+    return _NEXTP.sub(wm, doc), n[0], n[1]
+
+_PRINTED_EN = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</strong>\s*</p>|<h[3-6][^>]*>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</h[3-6]>)\s*(?:<blockquote\b.*?</blockquote>\s*)+', re.S)
+_PRINTED_EN2 = re.compile(r'<p>\s*<strong>\s*English [Tt]ranslation\s*</strong>\s*<em>\s*\(printed in English[^<]*</em>\s*</p>\s*(?:<p>(?!\s*<strong>)(?:(?!</p>).)*</p>\s*)+', re.S)
+_PE_LABEL = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?(?:\s*<span class="fn">.*?</span>)*\s*</strong>(?:\s*<em>\s*\(as printed\)\s*</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
+                       r'|<p(?: class="[^"]*")?>\s*(?:<em>)?\s*(?:Printed )?English [Tt]ranslation\.?(?:</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
+                       r'|<h[3-6][^>]*>\s*(?:॥\s*)?(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?\s*(?:॥\s*)?</h[3-6]>)', re.S)
+_PE_BLOCK = re.compile(r'\s*(?:<h3 class="pg"[^>]*>.*?</h3>|<div class="pgmark"[^>]*></div>|<p>(?!\s*<strong>)(?!\s*<em>\s*Gist)(?:(?!</p>).)*</p>)', re.S)
+def printed_english_label_form(doc):
+    """Widened Dec 2 2026 (Vols 12-14 and the volbook volumes): the label is a bold paragraph ("Printed English translation", "English Translation (as printed)"),
+    a plain/italic paragraph or a heading of level 3-6 ("English translation (H. H. Wilson)"), and the edition's English follows as ordinary paragraphs
+    (page marks inside them stay) up to the next label, heading, quotation, list or table; at most 8 paragraphs.  Returns (doc, number of blocks not printed)."""
+    out, pos, n = [], 0, 0
+    for m in _PE_LABEL.finditer(doc):
+        if m.start() < pos: continue
+        j = m.end(); marks = []; paras = 0
+        while paras < 8:
+            b = _PE_BLOCK.match(doc, j)
+            if not b: break
+            t = b.group(0)
+            if t.lstrip().startswith('<p>'):
+                if re.search(r'[ऀ-ॿ]', t) or 'class="rik-title"' in t: break
+                paras += 1
+            else: marks.append(t)
+            j = b.end()
+        if paras == 0: continue
+        out.append(doc[pos:m.start()]); out.extend(marks); pos = j; n += 1
+    out.append(doc[pos:])
+    return ''.join(out), n
+def printed_english(doc):
+    """A4 rule 28 (user, Dec 1 2026): the edition's own printed English under a Ṛk (heading "English Translation" and the quoted block that follows)
+    is not printed in any book; the working file keeps it."""
+    doc, n1 = _PRINTED_EN.subn('', doc)
+    doc, n2 = _PRINTED_EN2.subn('', doc)
+    doc, n3 = printed_english_label_form(doc)
+    return doc, n1 + n2 + n3
+_SUKTA_H = re.compile(r'<h2 class="([^"]*\bsukta\b[^"]*)"([^>]*)>(.*?)</h2>', re.S)
+_ABAN = re.compile(r'([\wāīūṛṝḷṃḥśṣṇṭḍñṅ\'’\- ]+)')
+def sukta_titles(doc):
+    """A4 rule 22: one form, "Sūkta N: Incipit". The Kannada ordinal line (॥ ಮೂರನೆಯ ಸೂಕ್ತವು ॥), the English ordinal ("The Third Sūkta") and remarks
+    in parentheses are not printed; the incipit is the quoted words of the heading. A heading without number or incipit is left as it is."""
+    n = 0
+    def rep(m):
+        nonlocal n
+        cls, attrs, inner = m.groups()
+        t = re.sub(r'<[^>]+>', '', inner); t = re.sub(r'॥[^॥]*॥\s*[—-]?', '', t).strip()
+        mm = re.match(r'(?:.*?—\s*)?S[ūu]kta\s+(\d+)\s*(?:[—:-]\s*)?[“"‘]([^”"’]+)[”"’]', t)
+        if not mm: return m.group(0)
+        inc = mm.group(2).strip().rstrip('.,;'); inc = inc[:1].upper() + inc[1:]
+        n += 1
+        return f'<h2 class="{cls}"{attrs}>Sūkta {mm.group(1)}: {inc}</h2>'
+    return _SUKTA_H.sub(rep, doc), n
+
 def plain_sentences(doc):
     """Bold is for headings and labels only (user, Nov 26 2026).  The scan-period sessions also set whole sentences, and single words and
     names inside sentences, in bold as emphasis of their own; in print these are plain text.  Kept: a short bold run (fewer than 8 words,
@@ -334,7 +441,7 @@ def mark_slots(doc):
         if m:
             hend = doc.index('>', m.start()) + 1
             ends = [x.start() for x in (re.compile(r'<h1\b[^>]*class="(?:part|book)[^"]*"').search(doc, hend), re.compile(r'<h2\b[^>]*class="(?:sukta|chapter|part)[^"]*"').search(doc, hend),
-                                          re.compile(r'<(?:h3|div)\b[^>]*class="(?:pg|pgmark)"[^>]*\bid="p\d+"').search(doc, hend)) if x]
+                                          re.compile(r'<(?:h3|div)\b[^>]*class="(?:pg|pgmark)"[^>]*\bid="p\d+"').search(doc, hend), re.compile(r'<section\b[^>]*class="slot ').search(doc, hend)) if x]       # a slot already marked (the contents) ends the preface
             if ends:
                 e = min(ends); chunk = doc[m.start():e]
                 doc = doc[:m.start()] + '<section class="slot" data-slot="original_preface">' + _tag_heads(chunk) + '</section>' + doc[e:]
@@ -380,29 +487,34 @@ def generated_to_end(doc):
 
 _WM_LABEL = re.compile(r'<p[^>]*>\s*(?:<strong>)?\s*॥\s*(?:Prati-?padārthaḥ|प्रतिपदार्थः)[^॥<]*॥[^<]*(?:</strong>)?(.*?)</p>', re.S)      # "॥ Prati-padārthaḥ ॥", "॥ Prati-padārthaḥ (Rik 2-6) ॥", "॥ प्रतिपदार्थः ॥ — Pratipadārtha of Rik 81.1"
 _WM_INLINE = re.compile(r'<p(?: [^>]*)?>\s*(?:<strong>)?Pratipadārtha([^<:—]{0,80}?)[:.]?(?:</strong>)?((?:\s*<span class="fn">.*?</span>|\s*<em>[^<]*</em>)*)\s*(\([^()<]{0,100}\))?\s*[—:\-.]?\s*(?:…\s*)?(.*?)</p>', re.S)   # label and words in one paragraph (Vols 3–7, 23, 28, 30)
+_WM_LABEL2 = re.compile(r'<p[^>]*>\s*<strong>\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*</strong>((?:\s*<span class="fn">.*?</span>)*)\s*</p>')      # Vols 12, 14: bold label paragraph, the entries in the next paragraph
+_WM_INLINE2 = re.compile(r'<p>\s*<strong>\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*</strong>[ \t]*(?!<span class="fn">)(?=[^<\s(]|\()((?:(?!</p>).)+?)</p>', re.S)
 _WM_HEAD = re.compile(r'(<h[1-6][^>]*>)\s*प्रतिपदार्थ\s*\(Prati-?padārtha\)\s*(</h[1-6]>)')
 _TAILFN = re.compile(r'((?:\s*<span class="fn">.*?</span>)+)\s*$', re.S)
 _ENTRY_SPLIT = re.compile(r';\s+(?=(?:\([^()]{1,40}\)\s*)?(?:<[^>]+>)*[^;—<>]{1,70}?(?:</[^>]+>)*\s+—\s)')              # a "; " that opens the next "word — meaning"
 _DASH_SPLIT = re.compile(r'\s+-\s+(?=[(ऀ-ॿ<])')                                                          # " - " before the next Devanagari word (list items run together on a continued page)
+_DOT_SPLIT = re.compile(r'(?<=[.!?)])\s+(?=(?:<[^>]+>)*[ऀ-ॿ][^<—]{0,60}?(?:\(<em>[^<]*</em>\)\s*)?[—-])')                # Vols 12, 14: ". " before the next 'Devanagari (iast) — meaning'
+_COLON_SPLIT = re.compile(r'(?<=[.!?])\s+(?=[A-ZĀĪŪṚṜḶŚṢṆṬḌÑ][^.:<;]{0,40}:\s)')                                 # Vol 14 (later part): "Word: meaning. Word: meaning."
 _DEVA_SPLIT = re.compile(r';\s+(?=[(ऀ-ॿ])')                                                              # "; " before the next Devanagari word (Vol 3: "word meaning; word meaning")
-_WM_LABEL_TEXT = '<p class="only-strong"><strong>Word-to-word meaning</strong>%s</p>'
+_WM_LABEL_TEXT = '<p class="rik-title"><strong>Word Meaning</strong>%s</p>'
 def _wm_items(html):
     """the entries of a word-meaning paragraph, in order, text unchanged: separated by ' | ' (Vols 1–3), by ' - ' before a Devanagari word (continued pages),
     by '; ' before the next 'word — meaning', or by '; ' before the next Devanagari word."""
     html = html.strip()
     if html.startswith('"') or html.startswith('“'): html = html[1:]
     if html.endswith('"') or html.endswith('”'): html = html[:-1]
-    for sp in (None, _DASH_SPLIT, _ENTRY_SPLIT, _DEVA_SPLIT):
+    for sp in (None, _DASH_SPLIT, _ENTRY_SPLIT, _DEVA_SPLIT, _DOT_SPLIT, _COLON_SPLIT):
         parts = html.split(' | ') if sp is None else sp.split(html)
         if len(parts) >= 2: break
     return [x.strip().rstrip(';').strip() for x in parts if x.strip()]
 def word_meanings(doc):
-    """The word-to-word meanings (REQUIREMENTS N3 part 5, N4 rule 4, A4 rule 20): the printed label is "Word-to-word meaning", not the working label
+    """The word-to-word meanings (REQUIREMENTS N3 part 5, N4 rule 4, A4 rule 20): the printed label is "Word Meaning" (user, Dec 1 2026, rule 26; it was "Word-to-word meaning" on Nov 30), not the working label
     (प्रतिपदार्थ (Pratipadārtha), "॥ Prati-padārthaḥ ॥", "Pratipadārtha"), and the words stand one per line, as a list, in the order of the original,
     the text unchanged.  A heading of the new layout is only relabelled (a list follows it); a list that follows an old-layout label is only relabelled;
     a paragraph of entries (separated by " | " or "; ") becomes the list; notes at its end stay after the list.  Returns (doc, number of lists made)."""
     n = [0]
-    doc = _WM_HEAD.sub(lambda m: m.group(1) + 'Word-to-word meaning' + m.group(2), doc)
+    doc = _WM_INLINE2.sub(lambda m: '<p class="only-strong"><strong>प्रतिपदार्थ (Pratipadārtha)</strong></p><p>' + m.group(1).lstrip() + '</p>', doc)      # Vol 12: label and entries in one paragraph
+    doc = _WM_HEAD.sub(lambda m: m.group(1) + 'Word Meaning' + m.group(2), doc)
     def listing(entries_html):
         t = _TAILFN.search(entries_html); tail = t.group(1).strip() if t else ''
         if t: entries_html = entries_html[:t.start()]
@@ -411,7 +523,7 @@ def word_meanings(doc):
         n[0] += 1
         return '<ul class="wm">' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>' + (f'<p>{tail}</p>' if tail else '')
     out, pos = [], 0
-    for m in sorted(list(_WM_LABEL.finditer(doc)) + list(_WM_INLINE.finditer(doc)), key=lambda m: m.start()):
+    for m in sorted(list(_WM_LABEL.finditer(doc)) + list(_WM_LABEL2.finditer(doc)) + list(_WM_INLINE.finditer(doc)), key=lambda m: m.start()):
         if m.start() < pos: continue
         if m.re is _WM_INLINE:
             lst = listing(m.group(4))
@@ -420,13 +532,13 @@ def word_meanings(doc):
             out.append(doc[pos:m.start()]); out.append(_WM_LABEL_TEXT % (suffix + (m.group(2) or '')) + lst); pos = m.end(); continue
         rest = m.group(1); label = _WM_LABEL_TEXT % (rest if rest.strip() else '')
         nx = re.compile(r'(?:\s*<div class="pgmark"[^>]*></div>)*\s*(<ul\b|<p(?: [^>]*)?>(.*?)</p>)', re.S).match(doc, m.end())
-        if ' | ' in rest or ('—' in rest and len(rest) > 200):                                            # entries inside the label paragraph itself
+        if m.re is not _WM_LABEL2 and (' | ' in rest or ('—' in rest and len(rest) > 200)):                                            # entries inside the label paragraph itself
             lst = listing(rest); out.append(doc[pos:m.start()]); out.append(_WM_LABEL_TEXT % '' + (lst or rest)); pos = m.end(); continue
         if nx and nx.group(1).startswith('<ul'): out.append(doc[pos:m.start()]); out.append(label); pos = m.end(); continue
         lst = listing(nx.group(2)) if nx and nx.group(2) else None
         if lst: out.append(doc[pos:m.start()]); out.append(label + lst); pos = nx.end()
     out.append(doc[pos:])
-    return ''.join(out), n[0]
+    return _WM_LABEL2.sub(lambda m: _WM_LABEL_TEXT % m.group(1), ''.join(out)), n[0]       # a Vol 12/14 label whose entries could not be set as a list is still printed as "Word Meaning"
 
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
@@ -434,10 +546,14 @@ def fix(doc, quiet=False, stamp_it=True):
     c = {}
     if stamp_it: doc = stamp(doc)
     doc, c['page headings out of the body'] = page_headings(doc)
+    doc, c['printed English of the edition not printed'] = printed_english(doc)
+    doc, c['Sūkta headings in one form'] = sukta_titles(doc)
+    doc, c['Ṛk section titles'], c['word-meaning lists'] = rik_titles(doc)
     b0 = doc.count('<strong>'); doc = plain_sentences(doc); c['bold sentences and words set plain'] = b0 - doc.count('<strong>')
     doc = label_paragraphs(doc); c['label paragraphs'] = doc.count('<p class="only-strong">')
     doc, c['word-meaning lists made'] = word_meanings(doc)
-    doc = join_page_turns(doc); c['paragraphs joined over a page turn'] = doc.count('<span class="pgmark"')
+    doc, jh = join_over_headings(doc)
+    doc = join_page_turns(doc); c['paragraphs joined over a page turn'] = doc.count('<span class="pgmark"'); c['joined over a heading'] = jh
     doc, c['generated lists moved to the end'] = generated_to_end(doc)
     doc = toc_tables(contents_sections(doc)); c['contents tables'] = doc.count('<table class="contents">')
     doc = lists(doc); c['lists continued'] = doc.count('<ol class="cont"')
