@@ -13,7 +13,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_site as B
-import pages as P  # CSS, JS, page chrome, markdown rendering
+import pages as P
+import topics as T  # CSS, JS, page chrome, markdown rendering
 
 ROOT = B.ROOT
 LABELS = {  # kind -> (label, dev/iast block?)
@@ -360,6 +361,7 @@ def main():
                            ("about.html", "About the translation", P.about), ("gurukula.html", "The Gurukula", P.gurukula)):
         body = B.topbar("") + fnp() + '<footer class="wrap">Ṛgveda Saṃhitā in English · working draft for review</footer>'
         (out / fn).write_text(B.doc(f"{title} · Ṛgveda Saṃhitā", body, "", ""), encoding="utf-8")
+    T.write_all(out, smap, P, B)
     print("sūktas mapped per maṇḍala:", {m: len(smap.get(m, {})) for m in range(1, 11)})
 
 

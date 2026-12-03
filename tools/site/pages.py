@@ -32,7 +32,7 @@ GURUKULA = {
 }
 
 NAV = [("Home", "index.html"), ("Read the volumes", "index.html#volumes"), ("Browse sūktas", "index.html#browse"),
-       ("The Vedic world", "vedic-world.html"), ("How to read", "guide.html"),
+       ("Topics", "topics.html"), ("The Vedic world", "vedic-world.html"), ("How to read", "guide.html"),
        ("About the translation", "about.html"), ("The Gurukula", "gurukula.html")]
 
 ART_CSS = """
