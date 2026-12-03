@@ -441,7 +441,7 @@ def mark_slots(doc):
         if m:
             hend = doc.index('>', m.start()) + 1
             ends = [x.start() for x in (re.compile(r'<h1\b[^>]*class="(?:part|book)[^"]*"').search(doc, hend), re.compile(r'<h2\b[^>]*class="(?:sukta|chapter|part)[^"]*"').search(doc, hend),
-                                          re.compile(r'<(?:h3|div)\b[^>]*class="(?:pg|pgmark)"[^>]*\bid="p\d+"').search(doc, hend)) if x]
+                                          re.compile(r'<(?:h3|div)\b[^>]*class="(?:pg|pgmark)"[^>]*\bid="p\d+"').search(doc, hend), re.compile(r'<section\b[^>]*class="slot ').search(doc, hend)) if x]       # a slot already marked (the contents) ends the preface
             if ends:
                 e = min(ends); chunk = doc[m.start():e]
                 doc = doc[:m.start()] + '<section class="slot" data-slot="original_preface">' + _tag_heads(chunk) + '</section>' + doc[e:]
