@@ -198,6 +198,70 @@ def printed_english(doc):
     doc, n1 = _PRINTED_EN.subn('', doc)
     doc, n2 = _PRINTED_EN2.subn('', doc)
     return doc, n1 + n2
+
+_LAYERS = ('sanskrit', 'iast', 'gist')
+def _layers_wanted(doc):
+    """Which of the three layers (A6 / A4 rule 31) the PDF prints: the command line `--layers sanskrit,iast,gist`, else `"layers"` in volN/pubcfg.json
+    (volume read from the <title>), else all three.  Nothing is left out unless it is named; at least one must stay."""
+    import sys, json, pathlib
+    want = None
+    for i, a in enumerate(sys.argv):
+        if a == '--layers' and i + 1 < len(sys.argv): want = [x.strip() for x in sys.argv[i + 1].split(',') if x.strip()]
+    if want is None:
+        t = re.search(r'<title>([^<]*)</title>', doc); v = re.search(r'Volume (\d+)', t.group(1)) if t else None
+        f = pathlib.Path(__file__).resolve().parent.parent / f'vol{v.group(1)}' / 'pubcfg.json' if v else None
+        if f and f.exists(): want = json.loads(f.read_text(encoding='utf8')).get('layers')
+    if not want: return set(_LAYERS)
+    bad = [x for x in want if x not in _LAYERS]
+    if bad or not want: raise SystemExit(f'layers: unknown {bad}; the layers are {list(_LAYERS)}')
+    return set(want)
+
+def _keep_marks(removed):
+    """page marks inside a removed passage stay (they feed the footer), as empty invisible divs"""
+    return ''.join(re.sub(r'<(?:span|div)( class="pgmark"[^>]*)>.*?</(?:span|div)>', r'<div\1></div>', m, flags=re.S)
+                   for m in re.findall(r'<(?:span|div) class="pgmark"[^>]*>.*?</(?:span|div)>', removed, flags=re.S))
+
+_GISTSEC = re.compile(r'<p class="rik-title"><strong>Gist</strong></p>\s*(?:<p(?: class="(?!rik-title|only-)[^"]*")?>(?:(?!</p>).)*</p>\s*)+', re.S)
+_TRANSP = re.compile(r'<p>\s*<strong>\s*(?:Translation|Gist)\s*:?\s*</strong>(?:(?!</p>).)*</p>\s*', re.S)
+_EMIAST = re.compile(r'(?:\s*<br ?/?>)?\s*<em class="iast">.*?</em>', re.S)
+_DVSPAN = re.compile(r'<span class="dv">.*?</span>', re.S)
+_WMSTRONG = re.compile(r'(<ul class="wm">.*?</ul>)', re.S)
+def layers(doc):
+    """A4 rule 31 (user, Dec 3 2026): the volume chooses which of the three layers of the Sanskrit passages are printed: Sanskrit (Devanagari), IAST,
+    Gist (the English that stands with them: the Gist of a Ṛk and the English after a Sāyaṇa block).  The .md files are not changed.  Returns (doc, report)."""
+    want = _layers_wanted(doc)
+    if want == set(_LAYERS): return doc, 'all three'
+    n = {}
+    if 'gist' not in want:
+        def g(m): n['gist'] = n.get('gist', 0) + 1; return _keep_marks(m.group(0))
+        doc = _GISTSEC.sub(g, doc); doc = _TRANSP.sub(g, doc)
+    if 'iast' not in want:
+        def i(m): n['iast'] = n.get('iast', 0) + 1; return _keep_marks(m.group(0))
+        doc = _EMIAST.sub(i, doc)
+    if 'sanskrit' not in want:
+        def d(m): n['sanskrit'] = n.get('sanskrit', 0) + 1; return _keep_marks(m.group(0))
+        doc = _DVSPAN.sub(d, doc)
+    def wm(m):                                            # word meanings: "देवनागरी (iast) — meaning"; entries come bold or plain
+        def one(li):
+            t = li.group(1)
+            k = t.find(' — ')
+            if k < 0: return '<li>' + t + '</li>'
+            head, rest = t[:k], t[k:]; bold = '<strong>' in head
+            plain = re.sub(r'</?strong>', '', head).strip()
+            mm = re.match(r'^(.*?)\s*\(((?:[^()]|\([^()]*\))*)\)\s*$', plain, re.S)
+            if not mm or not re.search('[ऀ-ॿ]', mm.group(1)) or re.search('[ऀ-ॿ]', mm.group(2)): return '<li>' + t + '</li>'
+            dev, ia = mm.group(1).strip(), mm.group(2).strip()
+            lead = re.match(r'^(\((?:[^()ऀ-ॿ]*)\)\s*)(.*)$', dev, re.S)
+            if 'sanskrit' in want and 'iast' in want: return '<li>' + t + '</li>'
+            if 'sanskrit' in want: new = dev
+            else: new = (lead.group(1) if lead else '') + ia
+            return '<li>' + (f'<strong>{new}</strong>' if bold else new) + rest + '</li>'
+        return re.sub(r'<li>(.*?)</li>', one, m.group(1), flags=re.S)
+    doc = _WMSTRONG.sub(wm, doc)
+    doc = re.sub(r'<p>\s*(?:<br ?/?>\s*)?</p>\s*', '', doc)
+    doc = re.sub(r'<blockquote>\s*</blockquote>\s*', '', doc)
+    return doc, ', '.join(f'{k}: {v} removed' for k, v in sorted(n.items())) + f'; printed: {",".join(sorted(want))}'
+
 _SUKTA_H = re.compile(r'<h2 class="([^"]*\bsukta\b[^"]*)"([^>]*)>(.*?)</h2>', re.S)
 _ABAN = re.compile(r'([\wāīūṛṝḷṃḥśṣṇṭḍñṅ\'’\- ]+)')
 def sukta_titles(doc):
@@ -517,6 +581,8 @@ def fix(doc, quiet=False, stamp_it=True):
     doc, c['back-links to the contents'] = backlinks(doc)
     doc = sanskrit(doc); c['transliterations on their own line'] = doc.count('<em class="iast">')
     doc, c['English of quotations not printed'] = quotations(doc)
+    doc, lr = layers(doc)
+    if lr != 'all three': c['layers'] = lr
     doc, c['Kannada-script places'] = no_kannada(doc)
     doc, c['wide tables fitted'] = wide_tables(doc)
     doc, sl = mark_slots(doc); c['front-page slots marked'] = ','.join(sorted(sl)) or 'none'
