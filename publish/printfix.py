@@ -540,6 +540,49 @@ def word_meanings(doc):
     out.append(doc[pos:])
     return _WM_LABEL2.sub(lambda m: _WM_LABEL_TEXT % m.group(1), ''.join(out)), n[0]       # a Vol 12/14 label whose entries could not be set as a list is still printed as "Word Meaning"
 
+_GR_LABEL = re.compile(r'<p(?: class="[^"]*")?>\s*(?:<strong>|<em>)?\s*(?:॥\s*)?(?:व्याकरणप्रक्रिया|Vyākaraṇa-prakriyā|Grammar\b)[^<]{0,80}(?:</strong>|</em>)?[^<]{0,80}(?:<span class="fn">.*?</span>)?[^<]{0,40}</p>'
+                       r'|<h[3-6][^>]*>\s*(?:॥\s*)?(?:व्याकरणप्रक्रिया|Vyākaraṇa-prakriyā|Grammar\b)[^<]{0,80}</h[3-6]>|<p class="rik-title"><strong>Grammar[^<]*</strong></p>', re.S)
+_GR_END = re.compile(r'<p class="rik-title">|<h[1-6](?![^>]*class="pg")|<blockquote|<section|<p class="only-strong">', re.S)
+_GR_HEAD = (r'(?:<strong>)?\s*(?:[ऀ-ॿ][ऀ-ॿ\s]*?(?:\s*\((?:<em>)?[^<()]{1,40}(?:</em>)?\))?|<em>[^<]{2,40}</em>(?:\s*\([^<()]{1,40}\))?)\s*(?:</strong>)?\s*[—–]\s')
+_GR_RUNIN = re.compile(r'(?<=\)),\s+(?=[ऀ-ॿ][ऀ-ॿ\s]*\s*\(<em>)|(?<=</span>),\s+(?=[ऀ-ॿ][ऀ-ॿ\s]*\s*\(<em>)')
+_GR_LATIN = re.compile(r'(?:(?<=^)|(?<=[.;] ))<em>[^<]{2,30}</em>\s*\((?:root|the root|a |an |from|vocative|[a-z])')
+_GR_FIRST = re.compile(r'(?<=: )[ऀ-ॿ][ऀ-ॿ\s]*\s*\(<em>')
+_GR_START = re.compile(r'^' + _GR_HEAD); _GR_INNER = re.compile(r'(?<=[.;?!)”"] )' + _GR_HEAD)
+def grammar_lists(doc):
+    """A4 rule 28 (user, Dec 3 2026): the grammatical tail of a Ṛk is printed like the word meanings, one word per line.  The label is one title,
+    "Grammar (Vyākaraṇa-prakriyā)" (REQUIREMENTS N3); the paragraphs and bullets after it that open with a headword and a dash (Devanagari, with or without its
+    transliteration, or an italic Latin word) become the items of a list `ul.gr`, an entry run into the paragraph before it is split off, the text is not changed
+    (the headword is only set plain).  A paragraph that opens with no headword (a summary "Words treated: …", a note) stays where it is, after the list.
+    A section with no such entry is only relabelled.  Returns (doc, number of lists made)."""
+    out, pos, n = [], 0, [0]
+    for m in _GR_LABEL.finditer(doc):
+        if m.start() < pos: continue
+        e = _GR_END.search(doc, m.end()); end = e.start() if e else len(doc)
+        body = doc[m.end():end]; items, rest, pre = [], [], []
+        for b in re.finditer(r'<ul\b[^>]*>(.*?)</ul>|<p(?: [^>]*)?>(.*?)</p>|<div class="pgmark"[^>]*></div>|<h3 class="pg".*?</h3>', body, re.S):
+            t = b.group(0)
+            if b.group(1) is not None:
+                items += [re.sub(r'^(<strong>)?(.*?)(</strong>)?(\s*[—–])', r'\2\4', x.strip(), count=1, flags=re.S) for x in re.findall(r'<li>(.*?)</li>', b.group(1), re.S)]
+            elif b.group(2) is not None:
+                txt = b.group(2).strip(); cuts = [0] if _GR_START.match(txt) else []
+                cuts += [x.start() for x in _GR_INNER.finditer(txt)]
+                run = [x.end() for x in _GR_RUNIN.finditer(txt)]               # "word (iast) (analysis), word (iast) (analysis), …": the entries of a summary paragraph
+                if not cuts and len(run) >= 2: cuts = [_GR_FIRST.search(txt).start()] + run if _GR_FIRST.search(txt) else run
+                lat = [x.start() for x in _GR_LATIN.finditer(txt)]                 # "<em>Ihi</em> (root …). <em>Somakāmam</em> (…); …": italic Latin heads, "word (analysis)"
+                if not cuts and len(lat) >= 2: cuts = lat
+                if not cuts: rest.append(t); continue
+                if cuts[0] != 0: pre.append('<p>' + txt[:cuts[0]].strip() + '</p>')
+                cuts.append(len(txt))
+                for a, z in zip(cuts, cuts[1:]):
+                    items.append(re.sub(r'^<strong>(.*?)</strong>', r'\1', re.sub(r',\s*$', '', txt[a:z].strip()), count=1, flags=re.S))
+            else: rest.append(t)
+        title = '<p class="rik-title"><strong>Grammar (Vyākaraṇa-prakriyā)</strong></p>'
+        if not items: out.append(doc[pos:m.start()]); out.append(title); pos = m.end(); continue
+        n[0] += 1
+        out.append(doc[pos:m.start()]); out.append(title + ''.join(pre) + '<ul class="gr">' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>' + ''.join(rest)); pos = end
+    out.append(doc[pos:])
+    return ''.join(out), n[0]
+
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
     Prints one line of counts, so that each build shows what was done."""
@@ -552,6 +595,7 @@ def fix(doc, quiet=False, stamp_it=True):
     b0 = doc.count('<strong>'); doc = plain_sentences(doc); c['bold sentences and words set plain'] = b0 - doc.count('<strong>')
     doc = label_paragraphs(doc); c['label paragraphs'] = doc.count('<p class="only-strong">')
     doc, c['word-meaning lists made'] = word_meanings(doc)
+    doc, c['grammar lists made'] = grammar_lists(doc)
     doc, jh = join_over_headings(doc)
     doc = join_page_turns(doc); c['paragraphs joined over a page turn'] = doc.count('<span class="pgmark"'); c['joined over a heading'] = jh
     doc, c['generated lists moved to the end'] = generated_to_end(doc)
