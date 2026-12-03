@@ -110,6 +110,9 @@ def unit_html(u, words_by_unit):
     return out, txt
 
 
+ULOC, UTITLE, SECS = {}, {}, {}  # unit id → (vol, anchor); (vol, section id) → title; vol → [(sid, title, gtitle)]
+
+
 def build_vol(n, db, out, smap, contents):
     cols = ["id", "vol", "mandala", "sukta", "rk", "rk_to", "kind", "seq", "page", "title", "en", "sa", "sa_iast", "state", "open_notes", "grp", "label", "gtitle"]
     cur = db.execute(f"select {','.join(cols)} from units where vol=? order by seq", (n,))
@@ -126,6 +129,8 @@ def build_vol(n, db, out, smap, contents):
         title = sec_title(rows, contents)
         titles.append(title)
         r0 = rows[0]
+        UTITLE[(n, sid)] = title
+        SECS.setdefault(n, []).append((sid, title, r0['gtitle']))
         if r0["sukta"] is not None and r0["mandala"] is not None and "unplaced" not in r0["id"] and r0["kind"] not in ("mandala", "preface"):
             smap.setdefault(r0["mandala"], {}).setdefault(r0["sukta"], [n, i])
             if not first:
@@ -148,6 +153,8 @@ def build_vol(n, db, out, smap, contents):
                 if t:
                     txts.append(t)
             rk, rk_to = b["key"] if b["key"][0] != "x" else (None, None)
+            for u in b["units"]:
+                ULOC[u["id"]] = (n, f"{sid}r{rk}" if rk is not None else sid)
             if rk is not None:
                 lab = f"Ṛk {rk}" + (f"–{rk_to}" if rk_to and rk_to != rk else "")
                 rid = f"{sid}r{rk}"
@@ -361,7 +368,7 @@ def main():
                            ("about.html", "About the translation", P.about), ("gurukula.html", "The Gurukula", P.gurukula)):
         body = B.topbar("") + fnp() + '<footer class="wrap">Ṛgveda Saṃhitā in English · working draft for review</footer>'
         (out / fn).write_text(B.doc(f"{title} · Ṛgveda Saṃhitā", body, "", ""), encoding="utf-8")
-    T.write_all(out, smap, P, B)
+    T.write_all(out, db, ULOC, UTITLE, SECS, B)
     print("sūktas mapped per maṇḍala:", {m: len(smap.get(m, {})) for m in range(1, 11)})
 
 
