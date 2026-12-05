@@ -1,0 +1,3 @@
+- p0072.md: 2 Devanagari avagraha (U+093D) written as Kannada avagraha (U+0CBD) (the transcription rule; no other change)
+- p0073.md: 1 Devanagari avagraha (U+093D) written as Kannada avagraha (U+0CBD) (the transcription rule; no other change)
+- p0201.md: 1 Devanagari avagraha (U+093D) written as Kannada avagraha (U+0CBD) (the transcription rule; no other change)
