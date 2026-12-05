@@ -288,19 +288,7 @@ Court Mahāvidvān
 
 ### Page 1 (PDF 15) — opening of the Third Adhyāya
 
-**Printed on the page:** the *Om* emblem; the invocations *śrīḥ* and *śrī mahāgaṇādhipataye namaḥ*; six verses of homage (the same as in the earlier volumes); the series title *Sāyaṇabhāṣyasahitā Ṛgveda-saṃhitā, Bhāga 4*; and the heading *prathamāṣṭake tṛtīyo 'dhyāyaḥ* "In the First Aṣṭaka, the Third Adhyāya".
-
-> **॥ श्रीः ॥ श्री महागणाधिपतये नमः ॥**
-> **वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥**
-> **यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥**
-> **वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥**
-
 *śrīḥ | śrī mahāgaṇādhipataye namaḥ ||*
-*vāgīśādyāḥ sumanasaḥ sarvārthānām upakrame | yaṃ natvā kṛtakṛtyāḥ syus taṃ namāmi gajānanam ||*
-*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tam ahaṃ vande vidyātīrthamaheśvaram ||*
-*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmāt sarvaprayatnena vedam eva sadā japet ||*
-
-"Śrī. Homage to the Lord of the Gaṇas. — I bow to Gajānana (Gaṇeśa), by bowing to whom the Lord of Speech and the other gods are fulfilled at the beginning of every undertaking. I praise Vidyātīrtha-Maheśvara, whose breath the Vedas are, and who made the whole world out of the Vedas. The Veda is Śiva, and Śiva is the Veda; the student of the Veda is Sadāśiva; therefore, with every effort, one should always recite the Veda alone." *(Read letter by letter from the Kannada-script print; the verses are the standard ones that open each part, and the reading here is consistent with the same opening in the earlier volumes.)*
 
 **Sāyaṇa's introduction to the Third Adhyāya** *(printed in Kannada script; read from the 150-dpi image)*:
 

@@ -26,3 +26,5 @@
 - 2026-11-29: tools/rv/notes_numbers.py: 3 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 0 also in second_pass/open.tsv; 49 number rows left in review/notes_numbers_left.tsv.
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 49 number NOTE rows decided by reading the supplied Kannada; 1 English numbers corrected to the Kannada:
   - sūktas 9-99 → sūktas 99-5 (Kannada p.108 prints ಋಕ್ಸಂಹಿತೆಯಲ್ಲಿ ೯೯-೫ ಮತ್ತು ೧೦-೧೯ = 99-5 (no such sūkta, printed as is); English p.108 already says 99-5)
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 6 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

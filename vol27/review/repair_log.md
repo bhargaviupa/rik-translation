@@ -26,3 +26,5 @@
 - 2026-11-29: Vol 27 p. 595 sentence on the jagatī/gāyatrī Ṛks and the reference "pi 3-40" replaced by the Kannada reading (first two jagatī, next two Ṛks 3-4 gāyatrī); the Kannada has no such reference.
 
 - 2026-12-02: English review PDF vol27_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1578 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Completeness: STATUS.md says whole volume done through p. 992. Family C: clean-up dry run found nothing to remove. NOTE 238, GLOSS 9 print. The preface slot 'Preface to the English Translation' prints three bracketed editor placeholders from the md ({{...}}).
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 1 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

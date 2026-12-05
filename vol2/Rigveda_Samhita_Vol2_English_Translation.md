@@ -210,9 +210,6 @@ On the deity called ⟦ಸದಸಸ್ಪತಿ⟧ — p. 771
 
 **॥ Śrī Mahāgaṇādhipataye Namaḥ ॥**
 
-> वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥
-> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
-> वेदः शिवः शिवो वेदो वेदाध्याया सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
 >
 > *(The same three invocatory verses that open Volume 1 — to Gaṇapati, Sarasvatī, and the Veda itself as the breath of the Supreme Lord.)*
 

@@ -460,18 +460,6 @@ Discussion concerning those named Atharnā and Manu — p. 617
 
 ### Page 1 (PDF 19) — title of the Fifth Adhyāya, Sāyaṇa's introduction
 
-**Printed on the page:** the *Om* emblem; *śrīḥ*; *śrī mahāgaṇādhipataye namaḥ*; the same six verses of homage as in the earlier volumes; the series title *Sāyaṇabhāṣyasahitā Ṛgveda-saṃhitā, Bhāga 6* (the Kannada numeral reads "೬"); the heading *prathamāṣṭake pañcamo 'dhyāyaḥ* with its Kannada rendering "*modalaneya aṣṭakadalli aidaneya adhyāyavu*" ("the fifth adhyāya in the first aṣṭaka"); and the line "*Aravatteraḍaneya sūktavu*" ("the sixty-second sūkta").
-
-> **वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥**
-> **यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥**
-> **वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥**
-
-*vāgīśādyāḥ sumanasaḥ sarvārthānām upakrame | yaṃ natvā kṛtakṛtyāḥ syus taṃ namāmi gajānanam ||*
-*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tam ahaṃ vande vidyātīrthamaheśvaram ||*
-*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmāt sarvaprayatnena vedam eva sadā japet ||*
-
-**Translation** *(the same verses as in the earlier volumes, editorial and tentative)*: "May the gods headed by Vāgīśa (Brahmā), by bowing to whom, at the start of all undertakings, men have their aims accomplished — to that elephant-faced one I bow. I salute Vidyātīrtha-Maheśvara, whose breath is the Vedas and who created the whole world from the Vedas. The Veda is Śiva and Śiva is the Veda; the reciter of the Veda is Sadāśiva; therefore with every effort one should always recite the Veda itself."
-
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image; it continues on p. 2)*
 
 > अथ पञ्चमाध्याय आरभ्यते । प्रथमे मण्डल एकादशेऽनुवाके चत्वारि सूक्तानि गतानि । प्र मन्महे इत्येतत्त्रयोदशर्चं सूक्तम् । अत्रानुक्रम्यते । प्र सप्तोनेति । अनिरुक्ता संख्या विंशतिः । अनु. ११-४ । इत्युक्तत्वात्र प्र सप्तोनेत्युक्ते त्रयोदशेत्युक्तं भवति । ऋषिश्चान्यस्माद्दिति परिभाषया नोधा ऋषिः । अनादेशपरिभाषया त्रिष्टुप् छन्दः । इन्द्रो देवता । गतिः सामान्यविनियोगः । विशेषविनियोगस्तु लिङ्गादेवगन्तव्यः ॥

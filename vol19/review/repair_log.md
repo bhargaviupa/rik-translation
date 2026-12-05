@@ -21,3 +21,5 @@
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 46 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
 
 - 2026-12-02: English review PDF vol19_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1314 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Family C: clean-up dry run found nothing to remove. NOTE 455 print. Sūkta headings carry no incipit.
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 1 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

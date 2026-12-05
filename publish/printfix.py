@@ -355,7 +355,7 @@ def stamp(doc):
 
 
 # ---- process remarks in brackets and parentheses (user, Dec 3 2026: "remove what is in brackets or parenthesis")
-_PR1 = (r'as (?:printed|read|supplied|given|seen)(?: in (?:the )?(?:source|print|text|scan))?|(?:read from|from) the image(?:[^;,)\]]*)?|small type'
+_PR1 = (r'as (?:printed|read|supplied|given|seen)(?: twice)?(?: in (?:the )?(?:source|print|text|scan))?(?: "[^"<]{0,60}")?|(?:read from|from) the image(?:[^;,)\]]*)?|small type'
         r'|mine(?: and tentative)?|my own(?: short)?(?: summary| reading| rendering)?|tentative|best[- ]effort')
 _PRP = re.compile(r'\s*[(\[]\s*(?:' + _PR1 + r')(?:\s*[;,]\s*(?:' + _PR1 + r'))*\s*\.?\s*[)\]]', re.I)
 _PRMARK = re.compile(r'[ \t]*(?:\[\?\]|\[sic\])')
@@ -381,7 +381,7 @@ def process_remarks(doc):
         n += k + k2 + k3 + k4 + k5; parts[i] = t2
     return ''.join(parts), n
 
-_PRNOTE = re.compile(r'as (?:printed|read|supplied)|garbled|unreadable|not readable|stray line|software-generated|running head|printer.s ornament|window ends|continues (?:on|in) the next|this page continues|better scan|\bdpi\b|the source.s (?:own )?(?:printed|remark)|my own|\bmine\b|tentative', re.I)
+_PRNOTE = re.compile(r'abbreviations key of Volume|^\s*the sentence (?:runs on|continues)|^\s*Printed: |^\s*Anuvādaka\s*$|Resuming mid-sentence|^\s*Colophon|as (?:printed|read|supplied)|garbled|unreadable|not readable|stray line|software-generated|running head|printer.s ornament|window ends|continues (?:on|in) the next|this page continues|better scan|\bdpi\b|the source.s (?:own )?(?:printed|remark)|my own|\bmine\b|tentative', re.I)
 def process_notes(doc):
     """Footnotes and whole note paragraphs (A1-A5, A7) that only speak of the reading or making of the text go (print/HTML only)."""
     n = 0
@@ -397,6 +397,45 @@ def process_notes(doc):
         n += 1; return ''
     doc = re.sub(r'<p>\s*<em>\s*[(\[].*?[)\]]\s*</em>\s*</p>\s*', para, doc, flags=re.S)
     return doc, n
+
+_WORKNOTE = re.compile(r'<p>\s*(?:Colophon at the foot[^<]*|<strong>\s*(?:Source|Relation to earlier volumes|Page numbering|Table of contents \(as read|Closing line of the print|Progress note|Continuity note|Editorial note)\b.*?)</p>\s*', re.S)
+def work_notes(doc):
+    """The translator's working notes that stand after the preface of the old volumes (Source / Relation to earlier volumes / Page numbering / "Table of contents (as read …)" with
+    its table and the italic notes after it) and the closing "Progress note" never print (user, Dec 5 2026: "vol7 preface end has too much own remarks"; md files keep them)."""
+    n = 0
+    def rm(m):
+        nonlocal n; n += 1
+        t = m.group(0); rest = ''
+        return ''
+    out = []; pos = 0
+    for m in _WORKNOTE.finditer(doc):
+        out.append(doc[pos:m.start()]); pos = m.end(); n += 1
+        if re.match(r'<p>\s*<strong>\s*Table of contents \(as read', m.group(0)):          # its table and the italic notes after it go too
+            t = re.compile(r'\s*<table\b.*?</table>\s*', re.S).match(doc, pos)
+            if t: pos = t.end()
+            while True:
+                i = re.compile(r'\s*<p>\s*<em>\s*\(.*?\)\s*</em>\s*</p>\s*', re.S).match(doc, pos)
+                if not i: break
+                pos = i.end()
+    out.append(doc[pos:])
+    return ''.join(out), n
+
+def notes_appendix_out(doc):
+    """The "Collected Notes" appendix of the old builders ("Every translator's note and editorial remark of this volume") is a list of the translator's own remarks: it does not print
+    (user, Dec 5 2026), nor its entry in the contents."""
+    n = 0
+    h = re.search(r'<h1 class="appendix" id="notes">', doc)
+    if h:
+        d0 = doc.find('<div class="notes-app">', h.start())
+        if d0 > 0 and d0 - h.start() < 1200:
+            depth, end = 0, None
+            for m in re.finditer(r'<(/?)div\b[^>]*>', doc[d0:]):
+                depth += -1 if m.group(1) else 1
+                if depth == 0: end = d0 + m.end(); break
+            if end and '</body>' in doc[end:]: doc = doc[:h.start()] + doc[end:]; n = 1
+    doc, k = re.subn(r'<li class="su"><a href="#notes">Collected Notes</a></li>', '', doc)
+    doc, k2 = re.subn(r'<a href="#notes"><strong>Collected Notes</strong></a>', '', doc)
+    return doc, n + k + k2
 
 _PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)(?:\s*\(PDF [^)<]*\))?\]?\s*(?:(\s*\((?:upper|lower)(?: half)?\))?\s*(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
 def page_headings(doc):
@@ -667,9 +706,9 @@ def grammar_lists(doc):
     for m in _GR_LABEL.finditer(doc):
         if m.start() < pos: continue
         e = _GR_END.search(doc, m.end()); end = e.start() if e else len(doc)
-        body = doc[m.end():end]; items, rest, pre = [], [], []
+        body = doc[m.end():end]; items, rest, pre = [], [], []; last_end = 0
         for b in re.finditer(r'<ul\b[^>]*>(.*?)</ul>|<p(?: [^>]*)?>(.*?)</p>|<div class="pgmark"[^>]*></div>|<h3 class="pg".*?</h3>', body, re.S):
-            t = b.group(0)
+            t = b.group(0); last_end = b.end()
             if b.group(1) is not None:
                 items += [re.sub(r'^(<strong>)?(.*?)(</strong>)?(\s*[—–])', r'\2\4', x.strip(), count=1, flags=re.S) for x in re.findall(r'<li>(.*?)</li>', b.group(1), re.S)]
             elif b.group(2) is not None:
@@ -685,6 +724,7 @@ def grammar_lists(doc):
                 for a, z in zip(cuts, cuts[1:]):
                     items.append(re.sub(r'^<strong>(.*?)</strong>', r'\1', re.sub(r',\s*$', '', txt[a:z].strip()), count=1, flags=re.S))
             else: rest.append(t)
+        if not e: end = m.end() + last_end          # the last section of the book: what stands after its last element (closing tags) stays
         title = '<p class="rik-title"><strong>Grammar (Vyākaraṇa-prakriyā)</strong></p>'
         if not items: out.append(doc[pos:m.start()]); out.append(title); pos = m.end(); continue
         n[0] += 1
@@ -701,6 +741,8 @@ def fix(doc, quiet=False, stamp_it=True):
     doc, c['printed English of the edition not printed'] = printed_english(doc)
     doc, c['process remarks in brackets removed'] = process_remarks(doc)
     doc, c['making-notes removed'] = process_notes(doc)
+    doc, c['working notes removed'] = work_notes(doc)
+    doc, c['collected-notes appendix removed'] = notes_appendix_out(doc)
     doc, c['Sūkta headings in one form'] = sukta_titles(doc)
     doc, c['Ṛk section titles'], c['word-meaning lists'] = rik_titles(doc)
     b0 = doc.count('<strong>'); doc = plain_sentences(doc); c['bold sentences and words set plain'] = b0 - doc.count('<strong>')

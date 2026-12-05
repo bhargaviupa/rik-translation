@@ -651,18 +651,8 @@ Khila mantras to be recited at the end of the Tenth Maṇḍala — p. 1286
 ---
 
 ### Printed p. 1
-Śrī 9. Salutation to Śrī Mahāgaṇādhipati.
 
-> नागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
-> यं नत्वा कृतकृत्या स्युस्तं समामि गजाननं ॥
-> यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥
-> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
-> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
-> अथाष्टमाष्टकेऽध्यायश्चतुर्थः संप्रदर्शितः ।
-> धीमता सायणार्येण पंचमोऽथ प्रदर्शते ॥
-
-Sāyaṇa's Bhāṣya together with the Ṛgveda Saṃhitā, Part 30.
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 30.
 
 The Fifth Adhyāya of the Eighth Aṣṭaka
 

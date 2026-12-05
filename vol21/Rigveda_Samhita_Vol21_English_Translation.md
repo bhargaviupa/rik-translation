@@ -259,12 +259,7 @@ The meaning and use of the word ⟦ಏನಾ⟧. — p. 779
 ---
 
 ### Printed p. 1
-**Title page**
-Om. Śrī. Salutation to Śrī Gaṇādhipati.
-नागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*nāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) **GLOSS**
-यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) **GLOSS**
-वेदः शिवः शिवो वेदो वेदाध्याया सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyā sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*) **GLOSS**
-The Ṛgveda-saṃhitā with the Bhāṣya of Sāyaṇa (with a Kannada translation of the meaning and explanation). Volume 21.
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 21.
 Fourth Aṣṭaka, Seventh Adhyāya.
 The Seventh Adhyāya in the Fourth Aṣṭaka; the Twenty-ninth Sūkta of the Sixth Maṇḍala.
 

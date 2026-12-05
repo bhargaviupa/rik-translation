@@ -377,30 +377,6 @@ Discussion of the view that Agni is the friend of the gods — p. 554
 
 ### Page 1 (PDF 16)
 
-*(Title page of the Sixth Adhyāya; no running head.)*
-
-॥ ॐ ॥ ॥ श्रीः ॥ ॥ श्री महागणाधिपतये नमः ॥ — *Oṃ. Śrīḥ. Śrī mahāgaṇādhipataye namaḥ.* — "Oṃ. Prosperity. Salutation to the glorious Lord of the Gaṇas." *(An Oṃ-emblem stands above.)*
-
-Invocation verses (six lines, printed in a small face and not legible enough at 150 dpi to transcribe letter by letter; they are the same invocation as at the head of the earlier adhyāyas: the verse beginning "*yasya niḥśvasitaṃ vedāḥ…*" is quoted again below). Title block:
-
-> सायणभाष्यसहिता — *sāyaṇabhāṣyasahitā* — "With Sāyaṇa's commentary"
-> ऋग्वेद संहिता — *ṛgveda saṃhitā* — "Ṛgveda Saṃhitā"
-> भाग—७ — *bhāga 7* — "Part 7"
-> ॥ प्रथमाष्टके षष्ठोऽध्यायः ॥ — *prathamāṣṭake ṣaṣṭho 'dhyāyaḥ* — "In the first aṣṭaka, the sixth adhyāya"
-> ॥ ಮೊದಲನೆಯ ಅಷ್ಟಕದಲ್ಲಿ ಆರನೆಯ ಅಧ್ಯಾಯವು ॥ — *modalaneya aṣṭakadalli āraneya adhyāyavu* — "In the first aṣṭaka, the sixth adhyāya."
-
-> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
-> दशतय्यः पञ्चमोऽयमध्यायो व्याकृतः पुरा ।
-> धीमता सायणार्येण षष्ठोऽध्यायोऽथ वर्ण्यते ॥
-
-*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat |
-nirmame tam ahaṃ vande vidyātīrthamaheśvaram ||
-daśatayyaḥ pañcamo 'yam adhyāyo vyākṛtaḥ purā |
-dhīmatā sāyaṇāryeṇa ṣaṣṭho 'dhyāyo 'tha varṇyate ||*
-
-*Translation:* "Him whose breath the Vedas are, who out of the Vedas fashioned the whole world — to him, Maheśvara, the holy ford of learning, I bow. (Of the *daśatayī*, the ten-fold division) the fifth adhyāya has been explained before; now the sixth adhyāya is described by the wise Sāyaṇa-ārya." *(Reading of the third line, *daśatayyaḥ*, is doubtful [?]; the verse is read as printed.)*
-
 **Sāyaṇa's introduction to Sūkta 81 (Sanskrit in Kannada script; the first lines on this page; doubtful places [?]):**
 
 > प्रथमे मण्डले त्रयोदशानुवाके सप्त सूक्तानि व्याकृतानि । इन्द्रो मदायेति नवर्चमष्टमं सूक्तम् । अत्रानुक्रम्यते । इन्द्रो नवेति । ऋषिश्चास्य (अनु. १२-२) इति परिभाषया रहूगणपुत्रस्य गोतमस्यानुवृत्तेरस्य सूक्तस्य स ऋषिः । पूर्वसूक्ते पाङ्क्तं हीत्युक्तत्वात्तुह्यादिपरिभाषयेदमुत्तरं च सूक्तं
