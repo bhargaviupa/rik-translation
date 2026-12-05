@@ -49,6 +49,8 @@ tr.sk td { font-weight:700; }
 tr.it td:first-child { padding-left:28px; }
 tr.row { cursor:pointer; } tr.row:hover { background:var(--chip); }
 .nav2 { display:flex; gap:8px; margin-top:16px; }
+ol.gr { margin:.3em 0 .3em 0; padding-left:1.4em; } ol.gr li { margin:.45em 0; } ol.gr p { margin:.15em 0; } p.kn { color:var(--ink); } p.kn.sm { color:var(--soft); font-size:14px; }
+details { margin:.6em 0; } summary { cursor:pointer; color:var(--soft); font-size:13.5px; }
 .quote { border-left:3px solid var(--line); padding:2px 0 2px 14px; margin:.7em 0; } .quote p { color:var(--soft); }
 .here { background:var(--chip); border-radius:6px; box-shadow:0 0 0 6px var(--chip); }
 table.tb { font-size:14px; margin:.6em 0; } table.tb td { padding:4px 8px; border:1px solid var(--line); }
@@ -132,7 +134,7 @@ function open(i) {
   document.getElementById('reader').innerHTML = '<h2>' + esc(u.gtitle) + '</h2>' +
     '<div class="sub">Volume ' + u.vol + (parts[0].page ? ' · Kannada edition p. ' + parts[0].page : '') + (PROSE(u.kind) ? '' : ' · ' + parts.length + ' parts') + '</div>' +
     parts.map(p => (PROSE(p.kind) ? '<div id="u' + p.i + '" class="' + (p.kind === 'quote' ? 'quote' : '') + (p.i === i && parts[0].i !== i ? ' here' : '') + '">' : '<h3 id="u' + p.i + '">' + KIND[p.kind] + (p.title ? ' — ' + esc(p.title) : '') + '</h3><div>') +
-      (p.sa ? '<div class="sa">' + esc(p.sa) + '</div>' : '') + (p.en ? (p.kind === 'table' ? table(p.en) : para(p.en)) : '') + '</div>' +
+      (p.sa ? '<div class="sa">' + esc(p.sa) + '</div>' : '') + (p.kind === 'grammar' && GR.has(p.id) ? grammarItems(p.id, p.en) : (p.en ? (p.kind === 'table' ? table(p.en) : para(p.en)) : '')) + '</div>' +
       (p.tags.length ? '<div class="tags">' + p.tags.map(t => '<button class="tag" data-tag="' + esc(t) + '">' + esc(t) + '</button>').join('') + '</div>' : '')).join('') +
     '<div class="nav2">' + (n > 0 ? '<button data-rk="' + (n - 1) + '">← previous</button>' : '') + (n < rkKeys.length - 1 ? '<button data-rk="' + (n + 1) + '">next →</button>' : '') + '</div>';
   const el = document.getElementById('u' + i), rd = document.getElementById('reader');
@@ -153,27 +155,45 @@ function contents() {
     D.contents.map((r, k) => (k === 0 || D.contents[k - 1][0] !== r[0] ? '<tr class="hd"><td colspan="2">Volume ' + r[0] + '</td></tr>' : '') + (r[2] === 'heading' ? '<tr class="hd"><td colspan="2">' + esc(r[3]) + '</td></tr>' :
       '<tr class="row ' + (r[2] === 'sukta' ? 'sk' : 'it') + '" data-vol="' + r[0] + '" data-page="' + (r[4] || '') + '" data-unit="' + (r[5] || '') + '"><td>' + (r[2] === 'sukta' && r[1] ? r[1] + '. ' : '') + esc(r[3]) + '</td><td class="pg">' + (r[4] ? 'p. ' + r[4] : '') + '</td></tr>')).join('') + '</table>';
 }
+const GR = new Map(); (D.grammar || []).forEach(g => { if (!GR.has(g[0])) GR.set(g[0], []); GR.get(g[0]).push(g); });
+const refChip = r => '<button class="tag" data-gref="' + esc(r) + '">' + esc(r) + '</button>';
+function grammarItems(id, unitEn) {
+  const L = GR.get(id); if (!L) return null;
+  const withEn = L.filter(g => g[5]).length;
+  return '<ol class="gr">' + L.map(g => '<li>' + (g[2] ? '<span class="sa">' + esc(g[2]) + '</span> (<i>' + esc(g[3]) + '</i>)' : (g[3] ? '<i>' + esc(g[3]) + '</i>' : '')) +
+      (g[5] ? '<p>' + esc(g[5]).replace(/\*([^*]+)\*/g, '<i>$1</i>') + '</p>' : '') + (g[4] ? '<p class="kn' + (g[5] ? ' sm' : '') + '">' + esc(g[4]) + '</p>' : '') +
+      (g[6].length ? '<div class="tags">' + g[6].map(refChip).join('') + '</div>' : '') + '</li>').join('') + '</ol>' +
+    (unitEn && withEn < L.length / 2 ? '<details><summary>English of the section as the file has it</summary>' + para(unitEn) + '</details>' : '');
+}
+function grammar() {
+  const nf = s => fold(s).replace(/\./g, '').replace(/\s+/g, ' ').trim();                 // "Pā. Sū. 6-1-163" is found by "pa su 6-1-163"
+  const q = nf(document.getElementById('q').value), list = document.getElementById('list'), G = D.grammar || [];
+  if (!q) { list.innerHTML = '<p class="note">' + G.length + ' grammar items of the edition (the grammatical tail of each Ṛk, one row per word). Type a word, or a reference such as <i>pa su 6-1-163</i>, <i>u su</i> or <i>ni 2</i>.</p>'; return; }
+  const ix = new Map(U.map(u => [u.id, u])), rows = G.filter(g => nf(g[3] + ' ' + g[5] + ' ' + g[6].join(' ')).includes(q)).slice(0, 300);
+  list.innerHTML = '<p class="note">' + rows.length + (rows.length === 300 ? '+' : '') + ' items</p>' + rows.map(g => { const u = ix.get(g[0]); return '<button class="hit" data-i="' + u.i + '"><span class="addr">' + esc(addr(u)) + '</span><span class="snip">' + (g[2] ? '<span class="sa">' + esc(g[2]) + '</span> ' : '') + '<i>' + esc(g[3]) + '</i>' + (g[6].length ? ' · ' + esc(g[6].slice(0, 4).join('; ')) : '') + (g[5] ? ' — ' + esc(g[5].replace(/\*/g, '').slice(0, 140)) : '') + '</span></button>'; }).join('');
+}
 function words() {
   const q = fold(document.getElementById('q').value.trim()), list = document.getElementById('list');
   if (!q) { list.innerHTML = '<p class="note">' + D.words.length + ' words with their meanings (from the word-to-word meaning of each Ṛk). Type a word above, for example <i>savitr</i> or <i>soma</i>.</p>'; return; }
   const rows = D.words.filter(w => fold(w[2] + ' ' + w[3]).includes(q)).slice(0, 300), ix = new Map(U.map(u => [u.id, u]));
   list.innerHTML = '<p class="note">' + rows.length + (rows.length === 300 ? '+' : '') + ' words</p><table>' + rows.map(w => { const u = ix.get(w[0]); return '<tr class="row" data-i="' + u.i + '"><td><span class="sa">' + esc(w[1]) + '</span> (<i>' + esc(w[2]) + '</i>)</td><td>' + esc(w[3]) + '</td><td class="pg">' + esc(addr(u).replace(/^RV /, '')) + '</td></tr>'; }).join('') + '</table>';
 }
-function show() { ({Search:search, Topics:() => topics(), Contents:contents, Words:words})[tab](); document.getElementById('scopes').style.display = tab === 'Search' ? '' : 'none'; }
-document.getElementById('tabs').innerHTML = ['Search', 'Topics', 'Contents', 'Words'].map(t => '<button data-tab="' + t + '">' + t + '</button>').join('');
+function show() { ({Search:search, Topics:() => topics(), Contents:contents, Words:words, Grammar:grammar})[tab](); document.getElementById('scopes').style.display = tab === 'Search' ? '' : 'none'; }
+document.getElementById('tabs').innerHTML = ['Search', 'Topics', 'Contents', 'Words'].concat((D.grammar || []).length ? ['Grammar'] : []).map(t => '<button data-tab="' + t + '">' + t + '</button>').join('');
 document.getElementById('scopes').innerHTML = Object.keys(SCOPE).map(s => '<button data-scope="' + s + '">' + s + '</button>').join(' ');
 function press() { document.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === tab)); document.querySelectorAll('[data-scope]').forEach(b => b.setAttribute('aria-pressed', b.dataset.scope === scope)); }
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-tab],[data-scope],[data-i],[data-tag],[data-page],[data-rk]'); if (!b) return;
+  const b = e.target.closest('[data-tab],[data-scope],[data-i],[data-tag],[data-gref],[data-page],[data-rk]'); if (!b) return;
   if (b.dataset.tab) { tab = b.dataset.tab; press(); show(); }
   else if (b.dataset.scope) { scope = b.dataset.scope; press(); search(); }
+  else if (b.dataset.gref) { tab = 'Grammar'; document.getElementById('q').value = b.dataset.gref; press(); show(); }
   else if (b.dataset.tag) { tab = 'Topics'; press(); topics(b.dataset.tag); }
   else if (b.dataset.rk) open(byRk.get(rkKeys[+b.dataset.rk])[0].i);
   else if (b.dataset.unit) { const u = U.find(x => x.id === b.dataset.unit); if (u) open(u.i); }
   else if (b.dataset.page !== undefined && b.dataset.page !== '') { const p = +b.dataset.page, v = +b.dataset.vol, u = U.find(x => x.vol === v && typeof x.page === 'number' && x.page >= p && x.m); if (u) open(u.i); }
   else if (b.dataset.i) open(+b.dataset.i);
 });
-let timer; document.getElementById('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { if (tab !== 'Search' && tab !== 'Words') { tab = 'Search'; press(); } show(); }, 160); });
+let timer; document.getElementById('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { if (tab !== 'Search' && tab !== 'Words' && tab !== 'Grammar') { tab = 'Search'; press(); } show(); }, 160); });
 const riks = new Set(U.filter(u => u.rk).map(u => u.m + '.' + u.s + '.' + u.rk)).size, suktas = new Set(U.filter(u => u.s).map(u => u.m + '.' + u.s)).size;
 document.getElementById('stats').textContent = 'Volume' + (D.vols.length > 1 ? 's ' : ' ') + D.vols.join(', ') + ' · ' + suktas + ' sūktas · ' + riks + ' Ṛks · ' + U.length + ' units · ' + D.words.length + ' word meanings · made from the volume data by script';
 document.getElementById('volname').textContent = 'Volume ' + D.vols.join(', '); document.title = 'Ṛgveda dataset · Volume ' + D.vols.join(', ');

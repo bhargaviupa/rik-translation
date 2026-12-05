@@ -87,3 +87,5 @@ p.rik-title { text-align: center; font-weight: 700; margin: 1em 0 .4em; }
 p.rik-title { break-after: avoid; page-break-after: avoid; }   /* a title is never left alone at the foot of a page (Dec 2 2026) */
 ul.wm { list-style: none; margin: 0 0 .8em; padding: 0; }
 ul.wm li { margin: 0 0 .25em 1.2em; text-indent: -1.2em; text-align: left; }
+ul.gr { list-style: none; margin: 0 0 .8em; padding: 0; }
+ul.gr li { margin: 0 0 .35em 1.2em; text-indent: -1.2em; text-align: left; }
