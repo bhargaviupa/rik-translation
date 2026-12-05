@@ -91,6 +91,7 @@ def embed(doc, force=False):
     for row in order['pages']:
         if not row.get('enabled'): continue
         if row['kind'] == 'volume': seen_body = True; continue
+        if row['kind'] == 'opening': continue          # placed above the text's first element below, not a front page
         h = (HERE / row['file']).read_text(encoding='utf8')
         if row['kind'] == 'slot':
             inner = slots.get(row['slot'])
@@ -118,6 +119,18 @@ def embed(doc, force=False):
             tag = m2.group(0); c = re.search(r'class="([^"]*)"', tag)
             new = tag.replace(c.group(0), 'class="' + c.group(1) + ' fm-first"') if c else tag[:-1] + ' class="fm-first">'
             body = new + body[len(tag):]; mark = ''
+    # the opening of the text (row "text_opening", kind "opening"): not a page; it stands directly above the text's first element, on the same page
+    for row in order['pages']:
+        if row.get('kind') != 'opening' or not row.get('enabled'): continue
+        frag = re.sub(r'<!--.*?-->', '', (HERE / row['file']).read_text(encoding='utf8'), flags=re.S).strip()
+        frag = _fill(frag, tok).replace('<section class="fm-opening"', '<section class="fm-opening fm-first"', 1)
+        body = re.sub(r'<div class="om">ॐ</div>\s*', '', body, count=1)          # the builders' own Om line goes: the opening has the Om
+        m3 = re.match(r'(?:\s*<div class="pgmark"[^>]*></div>)*\s*', body); k = m3.end()
+        m4 = re.match(r'<(\w+)\b[^>]*>', body[k:])
+        if m4 and 'fm-first' in m4.group(0):            # the element that opened the page no longer does: the opening does
+            tag = m4.group(0); new_tag = tag.replace(' fm-first', ' after-opening', 1)
+            body = body[:k] + new_tag + body[k + len(tag):]
+        body = body[:k] + frag + '\n' + body[k:]; mark = ''; rep['opening'] = 'placed'
     head = head.replace('</head>', f'<link rel="stylesheet" href="{(HERE / "fm.css").as_uri()}"></head>', 1)     # the styles of the pages: named pages front/roman/fmbody, recto/verso, placeholders
     doc = head + '\n'.join(front) + '\n' + mark + '\n' + body.strip() + '\n' + '\n'.join(back) + tail
     global last_report; last_report = rep
