@@ -503,18 +503,6 @@ Translator & Editor
 
 ### Page 1 (PDF 17) — title of the Fourth Adhyāya, Sāyaṇa's introduction, and the beginning of the Kannada anuvāda
 
-**Printed on the page:** the *Om* emblem; *śrī mahāgaṇādhipataye namaḥ*; the series title *Sāyaṇabhāṣyasahitā Ṛgveda-saṃhitā, Bhāga 5* (the Kannada numeral reads "೫"); the heading *prathamāṣṭake caturtho 'dhyāyaḥ* with its Kannada rendering "*modalaneya aṣṭakadalli nālkaneya adhyāyavu*" ("the fourth adhyāya in the first aṣṭaka"); and the same six verses of homage as in the earlier volumes.
-
-> **वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥**
-> **यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥**
-> **वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥**
-
-*vāgīśādyāḥ sumanasaḥ sarvārthānām upakrame | yaṃ natvā kṛtakṛtyāḥ syus taṃ namāmi gajānanam ||*
-*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tam ahaṃ vande vidyātīrthamaheśvaram ||*
-*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmāt sarvaprayatnena vedam eva sadā japet ||*
-
-**Translation** *(the same verses as in Volume 4, mine and tentative)*: "May the gods headed by Vāgīśa (Brahmā), by bowing to whom, at the start of all undertakings, men have their aims accomplished — to that elephant-faced one I bow. I salute Vidyātīrtha-Maheśvara, whose breath is the Vedas and who created the whole world from the Vedas. The Veda is Śiva and Śiva is the Veda; the reciter of the Veda is Sadāśiva. Therefore with every effort one should always repeat the Veda alone."
-
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image; the doubtful words were repaired from the HTML text)*
 
 > अथ प्रथमाष्टके चतुर्थोऽध्याय आरभ्यते । अयं वामिति नवमानुवाकस्य चतुर्थं सूक्तं दशर्चम् । अत्रानुक्रान्तं । अयं दश प्रागाथं त्विति । ऋषिश्चान्यस्मादृषेरिति परिभाषितत्वात्कण्वपुत्रः प्रस्कण्व ऋषिः । तथा पूर्वत्राश्विनं त्रित्यृक्तत्वात्तुह्यादिपरिभाषयेदमपि सूक्तमश्विदेवताकं । अनयैव परिभाषयेदमुत्तरं च प्रागाथं । अतः प्रथमातृतीयाद्या अयुजो बृहत्यः । द्वितीयाचतुर्थाद्या युजः सतोबृहत्यः ॥ प्रातरनुवाक आश्विने क्रतौ बार्हते छन्दस्येतत्सूक्तं । अथाश्विन इति खण्डे सूत्रितं । इमा उ वामयं वां । आ. ४-१५ । इति ॥ आश्विनशस्त्रेऽस्यैतत्सूक्तं प्रातरनुवाकन्यायेन । आ. ६-५ । इत्यतिदिष्टत्वात् ॥
@@ -526,8 +514,6 @@ Translator & Editor
 **Translation** *(mine, tentative)*: "Now the Fourth Adhyāya of the First Aṣṭaka begins. '*Ayaṃ vām*' is the fourth sūkta of the ninth anuvāka, of ten ṛks. The Anukramaṇikā here: '*ayaṃ daśa prāgāthaṃ tv iti*'. The ṛṣi is Praskaṇva, son of Kaṇva, as fixed by the convention '*ṛṣiś cānyasmād ṛṣeḥ*' ('and the ṛṣi [continues] until another ṛṣi'). And since the preceding was said to be Āśvina, by the convention this sūkta too has the Aśvins as deity. By the same convention this and the next are Prāgātha; hence the first, third, and following odd ṛks are Bṛhatī, the second, fourth and following even ṛks Satobṛhatī. In the Prātaranuvāka, at the Āśvina rite, this sūkta is used in the Bārhata metre; it is prescribed in the section '*athāśvina*': '*imā u vām*, *ayaṃ vām*' (Ā. Sū. 4-15). In the Āśvina-śastra it is used by the rule of the Prātaranuvāka, since this is extended there (Ā. Sū. 6-5)."
 
 **Anuvāda (Kannada), pp. 1–2** — "*Ayaṃ vām* is the fourth sūkta in the ninth anuvāka. It has ten ṛks. In the Anukramaṇikā it is stated that the ten ṛks of this sūkta are in the Prāgātha metre. The ṛṣi of this sūkta is Praskaṇva, the son of Kaṇva. The Aśvin gods are the deities of this sūkta. '*Prāgātham bārhatam*' as a metre means, according to the *paribhāṣā* sūtra, [that] the first, third, fifth, seventh and ninth ṛks are in the Bṛhatī metre; the second, fourth, sixth, eighth and tenth ṛks are in the Satobṛhatī metre. When the mantras of the Bṛhatī-metre in the mantras that have the Aśvin gods as deity in the Āśvina-kratu are recited at the time of reciting the mantras of the Prātaranuvāka, this sūkta is recited. This matter is stated in the Āśvalāyana Śrauta-sūtra in the section '*athāśvina*' by the sūtra '*imā u vām ayaṃ vām*' (Ā. 4-15); and in the same Śrauta-sūtra it is said that at the time of reciting the Śastra mantras of the Aśvin gods this sūkta is to be used as Prātaranuvāka mantras (Ā. 6-5)."
-
-**॥ ॐ ॥**
 
 > **सूक्त — ४७**
 > ॥ मण्डल — १ ॥ अनुवाक — ९ ॥ सूक्त — ४७ ॥

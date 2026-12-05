@@ -412,25 +412,8 @@ On the thirty-three deities — p. 790
 
 *Title page of the volume: invocation, title, and the start of the Pīṭhike. (The supplied text has the Om sign above the invocation; it is left out of the Kannada file, which is Kannada script only, and of the Sanskrit block here.)*
 
-> ॥ श्रीः ॥
-> ॥ श्री गणाधिपतये नमः ॥
-
 > *‖ śrīḥ ‖*
 > *‖ śrī gaṇādhipataye namaḥ ‖*
-
-> वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
-> यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥
-> यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥
-> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
-> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
-
-> *vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame |*
-> *yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*
-> *yasya niśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat |*
-> *nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*
-> *vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ |*
-> *tasmātsarvaprayatnena vedameva sadā japet ‖*
 
 Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā, Part 15. In the Second Aṣṭaka, the Seventh Adhyāya. The twenty-fourth sūkta in the Second Maṇḍala.
 

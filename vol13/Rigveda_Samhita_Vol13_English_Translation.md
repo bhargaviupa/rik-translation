@@ -439,15 +439,9 @@ Description of the paths of the gods (devayāna) and of the fathers (pitṛyā�
 ### Printed p. 1
 ## Maṇḍala 1
 
-Om. Śrī. Homage to Śrī Gaṇādhipati.
-
 Adhyāya.
 
-Verses of invocation: to Gajānana, saluted at the beginning of all undertakings by Vāgīśa and the other gods, so that they may be successful; to Vidyātīrtha-Maheśvara, from whose breath the Vedas came and who made the whole world from the Vedas; and the verse "The Veda is Śiva, Śiva is the Veda; the one who studies the Veda is Sadāśiva; therefore with all effort one should ever recite the Veda alone."
-
-Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 13.
-
-॥ द्वितीयाष्टके चतुर्थो ऽ ध्यायः ॥ (*‖ dvitīyāṣṭake caturtho ' dhyāyaḥ ‖*) The fourth adhyāya in the second aṣṭaka.
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 13.
 
 Sūktas 166–183 of the first Maṇḍala.
 

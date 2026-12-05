@@ -423,8 +423,6 @@ Derivation, formation and explanation of the meaning, etc. of the word ⟦ಮಿ
 
 ### Printed p. 1
 
-Śrī. Salutation to Śrī Mahāgaṇādhipati.
-
 I praise Gajānana (Gaṇeśa). Vāgīśa (the lord of speech) and the other good-minded gods become fulfilled in all undertakings at the outset by bowing to him.
 
 I revere Vidyātīrtha Maheśvara, whose breath the Vedas are, and who made the whole world from the Vedas.

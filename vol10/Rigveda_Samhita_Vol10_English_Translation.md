@@ -496,31 +496,6 @@ The nature and greatness of the stomas, etc. — p. 697
 
 *(Ornament: Oṃ in a sun-disc.)*
 
-**॥ श्रीः ॥ ॥ श्री गणाधिपतये नमः ॥** — *Śrīḥ. Śrī Gaṇādhipataye namaḥ* — "Prosperity. Salutation to Śrī Gaṇādhipati."
-
-> वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
-> यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥
-> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
-> प्रक्रिया प्रथमे काण्डे साकल्येनोपवर्णिता ।
-> अत ऊर्ध्वं तनी ज्ञेया स्मर्यते च क्वचित्क्वचित् ॥
-> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
-> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
-
-> *vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame |*
-> *yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanam ‖*
-> *yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat |*
-> *nirmame tamahaṃ vande vidyātīrthamaheśvaram ‖*
-> *prakriyā prathame kāṇḍe sākalyenopavarṇitā |*
-> *ata ūrdhvaṃ tanī jñeyā smaryate ca kvacitkvacit ‖*
-> *vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ |*
-> *tasmātsarvaprayatnena vedameva sadā japet ‖*
-
-"I bow to Gajānana, bowing to whom, at the beginning of all undertakings, the gods headed by Vāgīśa (Brahmā) are fulfilled." / "I praise Vidyātīrtha-Maheśvara, whose breath is the Vedas and who made the whole world out of the Vedas." / "The grammatical process (*prakriyā*) was described completely in the first Kāṇḍa (the First Aṣṭaka); henceforth it is to be known [the printed word after *ūrdhvaṃ* reads *ta?nī*, not *tu*; the sense of this pāda is therefore uncertain, `[?]`] and is recalled here and there." / "The Veda is Śiva, Śiva is the Veda, one who studies the Veda is Sadāśiva; therefore with all effort one should always recite the Veda alone." *(Sense mine and tentative; the third verse is the author's own note that the grammar notes of the First Aṣṭaka, which came at the end of each Ṛk, will now be given where they arise — compare the Kannada on p. 4 below.)*
-
-**सायणभाष्यसहिता ऋग्वेदसंहिता** — *Sāyaṇabhāṣyasahitā Ṛgvedasaṃhitā*. **भाग—१०** (Part 10).
-**॥ द्वितीयाष्टके प्रथमोऽध्यायः ॥** — *Dvitīyāṣṭake prathamo 'dhyāyaḥ*. Kannada: "The first Adhyāya in the Second Aṣṭaka. In the first Maṇḍala, the hundred-and-twenty-second Sūkta."
-
 **Kannada introduction (begins).** The Sūkta *pra vaḥ pāntam*, which begins in the first Adhyāya of the Second Aṣṭaka, and the four Sūktas after it (Sūktas 122–126) were seen by the seer Kakṣīvān, born to the seer Dīrghatamas in the woman named Uśik. The woman Uśik was a maidservant of the queen of the king of Kaliṅga; the king of Kaliṅga, desiring that a son should be born to him, sent his wife to the seer Dīrghatamas for union; and then the king's wife, not liking it, …
 
 ### Printed p. 2  (PDF 23)
