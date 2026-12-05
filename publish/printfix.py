@@ -398,7 +398,7 @@ def process_notes(doc):
     doc = re.sub(r'<p>\s*<em>\s*[(\[].*?[)\]]\s*</em>\s*</p>\s*', para, doc, flags=re.S)
     return doc, n
 
-_PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)\]?\s*(?:(\s*\((?:upper|lower)(?: half)?\))?\s*(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
+_PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)(?:\s*\(PDF [^)<]*\))?\]?\s*(?:(\s*\((?:upper|lower)(?: half)?\))?\s*(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
 def page_headings(doc):
     """Safety net for every builder: a heading of the working file that is only a page of the original ("Page 221 (continued)",
     "Pages 46–47 — The Bashkala Samhita…") never prints.  It becomes the invisible page mark that feeds the footer; a title after the dash
