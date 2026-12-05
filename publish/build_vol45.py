@@ -75,6 +75,7 @@ def build(vol, mode='full'):
     (vol67_clean if vol >= 6 else vol45_clean).clean(vol)
     md = (PUB / 'work' / f'vol{vol}_clean.md').read_text(encoding='utf-8')
     csec = contents_md.section(vol)          # the English contents written into the md (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md); set aside here, its headings are not chapters
+    if csec: md = contents_md.strip(md)          # the contents are printed once (front pages), not again as a chapter of the text
     if mode == 'pilot': md = md[:50000]
     B.FN_STORE.clear()
     body_md, notes = transform(md)
