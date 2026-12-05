@@ -1,0 +1,45 @@
+unit	kind	before	after
+1.125.0.1	wording	NOTE: are they to be rendered?	NOTE: cited untranslated / unglossed
+1.125.1.1	wording	awakened with a start	awakened with haste
+1.125.1.1	dropped	NOTE without ⟦दैर्घतमसः⟧	⟦दैर्घतमसः⟧ named in NOTE
+1.125.1.2	wording	⟦मधुपर्कमारचय्य⟧ cited whole	having prepared a ⟦मधुपर्क⟧
+1.125.1.2	dropped	⟦वस्त्रमाल्यादिभिः⟧ cited, no English	clothes, garlands and the like
+1.125.1.2	dropped	⟦शतनिष्कानश्वशतं⟧ whole token	a hundred ⟦निष्कान⟧ and a hundred horses
+1.125.1.2	dropped	⟦पुंगवानां⟧ ⟦गवां⟧ cited, no English	bulls; cows
+1.125.1.3	citation	because of his ⟦राजन्यत्वात्⟧ ... Brahmin ... Kshatriya	for him, ⟦राजन्यत्वात्⟧ ... ⟦ब्राह्मणस्य⟧ ... ⟦क्षत्रियस्य⟧
+1.125.1.4	wrong attachment	she was sent as her own substitute (queen as sent one)	the woman named ⟦उशिग्⟧ was sent; queen sent for production of offspring
+1.125.1.4	dropped	⟦अपत्योत्पादनाय⟧ cited, no English	for the production of offspring
+1.125.1.4	citation	connection with a Kshatriya; being a Brahmin	connection with ⟦क्षत्रिय⟧; ⟦ब्राह्मणत्वात्⟧
+1.125.1.6	dropped	⟦प्रजां⟧ ⟦पुत्रभृत्यादिरूपां⟧ whole token	of the form of ⟦पुत्रभृत्यादि⟧
+1.125.1.6	dropped	⟦शोभनैर्वीरैः⟧ ⟦पुत्रभृत्यादिभिरुपेतः⟧ whole tokens	being endowed with good ⟦वीरैः⟧, with ⟦पुत्रभृत्यादि⟧
+1.125.1.6	wrong attachment	near his father; the blessing of you	near the father; ⟦तव दातुराशिषं⟧ with a blessing, construction in NOTE
+1.125.2.1	dropped	⟦शोभनैर्बहुभिर्गोभिस्तद्वान्⟧ whole token	possessed of good, many cows
+1.125.2.1	wrong attachment	⟦सुहिरण्यः⟧: well, let him be possessed of wealth	possessed of riches that are well beneficial and delightful
+1.125.2.1	dropped	⟦गोहिरण्याश्वान्नानि⟧ whole token	cows, riches, horses and food
+1.125.2.1	wrong attachment	the supreme lord, ⟦धर्मदेवता⟧ ... NOTE listed three tokens	NOTE reduced to ⟦धर्मदेवता⟧
+1.125.2.2	dropped	⟦गमनतः उत्कृष्टं⟧ whole	binds ⟦उत्कृष्टं⟧ from going
+1.125.2.2	dropped	⟦गवादिधनेन⟧ whole	wealth, ⟦गवादि⟧
+1.125.2.2	dropped	⟦मृगपक्ष्यादिबन्धनी⟧ whole	a rope that binds ⟦मृगपक्ष्यादि⟧
+1.125.2.2	citation	⟦पदिरिति⟧ ⟦पदं⟧; NOTE: construction unclear	explaining the word ⟦पदिरिति⟧; unclear-NOTE removed
+1.125.3.1	dropped	⟦इत्युक्तत्वादर्थात्पूर्वेद्युः⟧ one token, no English	because ⟦अद्य आयम्⟧ has been so said, ⟦पूर्वेद्युः⟧ ⟦प्रातः⟧ is understood by implication
+1.125.3.2	addition	NOTE lacked ⟦पुत्रभृत्यादयो⟧	named in NOTE
+1.125.3.2	dropped	⟦पुत्रभृत्यादिवीरैः⟧ whole token	greatly grown with ⟦वीरैः⟧, ⟦पुत्रभृत्यादि⟧
+1.125.4.1	wrong sense	⟦गावः⟧ cited unglossed	cows (plain prose gloss)
+1.125.4.2	dropped	⟦अग्निष्टोमात्मकज्योतिष्टोमस्य⟧ whole	of the ⟦ज्योतिष्टोमस्य⟧ of the nature of ⟦अग्निष्टोम⟧
+1.125.4.2	dropped	⟦गवादिकामनयापि⟧ whole	also with the desire for ⟦गवादि⟧
+1.125.5.2	dropped	NOTE lacked ⟦देवादीन्⟧ ⟦हविरादिदानेन⟧	named in NOTE
+1.125.5.2	dropped	⟦अधिकमाकल्पान्तं⟧ whole	more, until the end of the ⟦कल्प⟧
+1.125.5.3	dropped	⟦सस्यादिफलसंपादनदक्षा⟧ whole	being skilled in producing the fruit, ⟦सस्यादि⟧
+1.125.5.3	wording	sustaining the life	means of living
+1.125.6.1	dropped	⟦बहुविधगोहिरण्यादिरूपदक्षिणाप्रदातॄणाम्⟧ whole	of the givers of ⟦दक्षिणा⟧ consisting of many kinds of ⟦गोहिरण्यादि⟧
+1.125.6.1	dropped	⟦स्रक्चन्दनमणिमुक्तादिरूपाणि⟧ whole	of the form of ⟦स्रक्चन्दनमणिमुक्तादि⟧
+1.125.6.1	dropped	⟦अमृतमविनाशं⟧ liberation	⟦अमृतं⟧, the imperishable, liberation
+1.125.6.1	dropped	⟦प्रपूर्वस्तिरतिर्वर्धनार्थः⟧ whole	⟦तिरति⟧ preceded by ⟦प्र⟧ has the sense of increasing
+1.125.6.1	wording	thus is the remainder	this is the remainder
+1.125.7.1	dropped	⟦अन्वयव्यतिरेकाभ्यां⟧ whole	by ⟦अन्वय⟧ and ⟦व्यतिरेक⟧
+1.125.7.1	dropped	⟦शोभनकृच्छ्रचान्द्रायणादिनियमवन्तोऽपि⟧ whole	those who have good ⟦नियम⟧, ⟦कृच्छ्रचान्द्रायणादि⟧, too
+1.125.7.1	wording	the wise; decayed	the learned; worn out
+1.125.7.2	dropped	⟦रक्षःप्रभृतिभिर्बाध्यमानः⟧ whole	itself harassed by ⟦रक्षःप्रभृति⟧
+1.125.7.2	dropped	⟦स्वान्तर्हितमग्निं⟧ whole	protects the fire, ⟦स्वान्तर्हितमग्निं⟧
+1.125.7.2	dropped	⟦कवचस्थानीयोऽस्तु⟧ whole	let it be one standing in the place of ⟦कवच⟧
+1.125.7.2	wording	fully obtain	thoroughly obtain
