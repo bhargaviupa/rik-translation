@@ -658,7 +658,7 @@ _GR_LATIN = re.compile(r'(?:(?<=^)|(?<=[.;] ))<em>[^<]{2,30}</em>\s*\((?:root|th
 _GR_FIRST = re.compile(r'(?<=: )[ऀ-ॿ][ऀ-ॿ\s]*\s*\(<em>')
 _GR_START = re.compile(r'^' + _GR_HEAD); _GR_INNER = re.compile(r'(?<=[.;?!)”"] )' + _GR_HEAD)
 def grammar_lists(doc):
-    """A4 rule 28 (user, Dec 3 2026): the grammatical tail of a Ṛk is printed like the word meanings, one word per line.  The label is one title,
+    """A4 rule 32 (user, Dec 3 2026): the grammatical tail of a Ṛk is printed like the word meanings, one word per line.  The label is one title,
     "Grammar (Vyākaraṇa-prakriyā)" (REQUIREMENTS N3); the paragraphs and bullets after it that open with a headword and a dash (Devanagari, with or without its
     transliteration, or an italic Latin word) become the items of a list `ul.gr`, an entry run into the paragraph before it is split off, the text is not changed
     (the headword is only set plain).  A paragraph that opens with no headword (a summary "Words treated: …", a note) stays where it is, after the list.
