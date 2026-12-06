@@ -12,12 +12,13 @@ from rapidfuzz import fuzz
 from indic_transliteration.sanscript import transliterate
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "translit"))
-from add_iast import deva_to_iast
+from add_iast import deva_to_iast, nasal_class
 DEV = re.compile(r"[ऀ-ॿ]")
 D2A = str.maketrans("०१२३४५६७८९", "0123456789")
 K2A = str.maketrans("೦೧೨೩೪೫೬೭೮೯", "0123456789")
 
 def fold(t):
+    t = nasal_class(t)          # A4 rule 36: IAST ṃ before a stop is the nasal of its class on both sides
     out = []
     for ch in unicodedata.normalize("NFD", t):
         if unicodedata.combining(ch): continue

@@ -732,6 +732,25 @@ def grammar_lists(doc):
     out.append(doc[pos:])
     return ''.join(out), n[0]
 
+def iast_nasals(doc):
+    """A4 rule 36 (user, Dec 6 2026): in every IAST the anusvāra before a stop is the nasal of its class (iṃdra -> indra; saṃhitā, saṃskṛta, yaṃ natvā stay).
+    The same function that makes the IAST (tools/translit/add_iast.py nasal_class) is applied to the text nodes of the finished HTML, so the transliterations that
+    stand in the English files (italic IAST, word meanings, quotations, words taken from ⟦⟧) are changed too; tags, attributes, style and script are not touched.
+    Returns (doc, number of words changed)."""
+    import sys, pathlib
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / 'tools' / 'translit'))
+    from add_iast import nasal_class
+    n = 0; skip = False; parts = re.split(r'(<[^>]*>)', doc)
+    for k, t in enumerate(parts):
+        if k % 2:
+            m = re.match(r'<(/?)(style|script)\b', t, re.I)
+            if m: skip = not m.group(1)
+            continue
+        if skip or 'ṃ' not in t: continue
+        t2 = nasal_class(t)
+        if t2 != t: n += len(re.findall('ṃ(?=[kgcjṭḍtdpb])', t)); parts[k] = t2
+    return ''.join(parts), n
+
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
     Prints one line of counts, so that each build shows what was done."""
@@ -762,6 +781,7 @@ def fix(doc, quiet=False, stamp_it=True):
     if lr != 'all three': c['layers'] = lr
     doc, c['Kannada-script places'] = no_kannada(doc)
     doc, c['wide tables fitted'] = wide_tables(doc)
+    doc, c['IAST nasals before a stop set to the class nasal (rule 36)'] = iast_nasals(doc)
     doc, sl = mark_slots(doc); c['front-page slots marked'] = ','.join(sorted(sl)) or 'none'
     if not quiet: print('[printfix] ' + '; '.join(f'{k} {v}' for k, v in c.items()))
     return _embed(doc)

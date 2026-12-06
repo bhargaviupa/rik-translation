@@ -24,6 +24,14 @@ DEV = re.compile('[ऀ-ॿ]')
 
 ACCENTS = re.compile('[\u0951\u0952\u1CD0-\u1CFF\uA8E0-\uA8FF]')   # Vedic accent signs: the IAST layer is plain (as in Vol 17); the Devanagari keeps them
 
+_NASAL = {'k': 'ṅ', 'g': 'ṅ', 'c': 'ñ', 'j': 'ñ', 'ṭ': 'ṇ', 'ḍ': 'ṇ', 't': 'n', 'd': 'n', 'p': 'm', 'b': 'm'}
+_NASAL_RX = re.compile('ṃ(?=[kgcjṭḍtdpb])')
+def nasal_class(t):
+    """REQUIREMENTS A4 rule 36 (user, Dec 6 2026): in IAST the anusvāra before a stop is the nasal of its class (indra, saṅgha, kiñcit, pañca, aṇḍa,
+    anta, kampa): ṃ before k kh g gh -> ṅ; c ch j jh -> ñ; ṭ ṭh ḍ ḍh -> ṇ; t th d dh -> n; p ph b bh -> m.  Not before a semivowel, sibilant, h, at the end
+    of a word or before a space (saṃhitā, saṃskṛta, yaṃ natvā).  Used by deva_to_iast and by the print step (printfix.iast_nasals) for IAST already in a text."""
+    return _NASAL_RX.sub(lambda m: _NASAL[m.string[m.end()]], t)
+
 def deva_to_iast(s):
     s = ACCENTS.sub('', s)
     s = s.replace('‌', '').replace('‍', '')
@@ -32,10 +40,10 @@ def deva_to_iast(s):
     t = t.replace('ḻ', 'ḷ').replace('||', '‖').replace('|', '|').replace('~', 'm̐')   # candrabindu ँ (from Kannada ಁ): IAST m̐
     t = re.sub(r"(?<=\S)'", " '", t)           # kūpe 'vahitam
     t = t.translate(str.maketrans('०१२३४५६७८९', '0123456789'))
-    return t
+    return nasal_class(t)
 
 def norm(s):
-    s = unicodedata.normalize('NFC', s.lower()).replace('ṁ', 'ṃ').replace('ḻ', 'ḷ')
+    s = nasal_class(unicodedata.normalize('NFC', s.lower()).replace('ṁ', 'ṃ').replace('ḻ', 'ḷ'))
     return re.sub(r"[\s|‖।॥\-*_.,;:!?\d\[\]()'’\"“”]", '', s)
 
 def process(lines, labels=None, blocks=True, inline=None):
