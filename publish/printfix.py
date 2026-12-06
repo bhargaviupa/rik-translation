@@ -168,7 +168,7 @@ _STRONG = re.compile(r'<strong>((?:(?!</?strong>).)*)</strong>', re.S)
 
 _RIKTITLES = [(re.compile(r'Sa[ṃm]hit[āa]-?\s?p[āa][ṭt]ha[ḥh]?'), 'Saṃhitā Pāṭha'), (re.compile(r'Pada-?\s?p[āa][ṭt]ha[ḥh]?'), 'Pada Pāṭha'),
               (re.compile(r'S[āa]ya[ṇn]a-?\s?bh[āa][ṣs]yam?(?:\s*[—(].*)?'), 'Sāyaṇa Bhāṣya'), (re.compile(r'Prati-?\s?pad[āa]rtha[ḥh]?'), 'Word Meaning'),
-              (re.compile(r'Bh[āa]v[āa]rtha[ḥh]?'), 'Gist'), (re.compile(r'Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu\s*\(Special Topics\)'), 'Special Topics')]
+              (re.compile(r'Bh[āa]v[āa]rtha[ḥh]?'), 'Purport'), (re.compile(r'Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu\s*\(Special Topics\)'), 'Special Topics')]
 _LABELP = re.compile(r'<p>\s*<strong>\s*॥\s*([^<]{3,90}?)\s*॥\s*</strong>\s*</p>')
 _LABELP2 = re.compile(r'<p(?: class="only-strong")?>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>((?:\s*<span class="fn">.*?</span>)*)\s*</p>')       # volbook volumes and Vols 12/14: Devanagari working labels
 _LABELP3 = re.compile(r'<p>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>[ \t]*(?!<span class="fn">)((?:(?!</p>).)+?)</p>', re.S)      # label and text in one paragraph (Vol 12: the "> " of a block quotation did not start a line)
@@ -177,7 +177,7 @@ def _split_label(m):
     body = ('<blockquote><p>' + re.sub(r'\s*&gt;\s*', '<br>\n', rest[4:].strip()) + '</p></blockquote>') if rest.startswith('&gt;') else '<p>' + rest + '</p>'
     return f'<p class="rik-title"><strong>{_DEVTITLE[m.group(1)]}</strong></p>' + body
 _LABELH = re.compile(r'(<h[4-6][^>]*>)\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*(</h[4-6]>)')
-_DEVTITLE = {'संहितापाठः': 'Saṃhitā Pāṭha', 'पदपाठः': 'Pada Pāṭha', 'सायणभाष्यम्': 'Sāyaṇa Bhāṣya', 'भावार्थ': 'Gist', 'विशेषविषयगळु': 'Special Topics'}
+_DEVTITLE = {'संहितापाठः': 'Saṃhitā Pāṭha', 'पदपाठः': 'Pada Pāṭha', 'सायणभाष्यम्': 'Sāyaṇa Bhāṣya', 'भावार्थ': 'Purport', 'विशेषविषयगळु': 'Special Topics'}
 _NEXTP = re.compile(r'(<p class="rik-title"><strong>Word Meaning</strong></p>\s*)<p>((?:<strong>|<em>).*?)</p>', re.S)
 def rik_titles(doc):
     """A4 rules 26 and 27: the sections of a Ṛk carry one set of printed titles in every volume (Saṃhitā Pāṭha, Pada Pāṭha, Sāyaṇa Bhāṣya, Word Meaning,
@@ -260,7 +260,9 @@ def _keep_marks(removed):
     return ''.join(re.sub(r'<(?:span|div)( class="pgmark"[^>]*)>.*?</(?:span|div)>', r'<div\1></div>', m, flags=re.S)
                    for m in re.findall(r'<(?:span|div) class="pgmark"[^>]*>.*?</(?:span|div)>', removed, flags=re.S))
 
-_GISTSEC = re.compile(r'<p class="rik-title"><strong>Gist</strong></p>\s*(?:<p(?: class="(?!rik-title|only-)[^"]*")?>(?:(?!</p>).)*</p>\s*)+', re.S)
+_GISTSEC = re.compile(r'<p class="rk-sub">[^<]*</p>\s*(?:<p class="pr">(?:(?!</p>).)*</p>\s*|<div class="pgmark"[^>]*></div>\s*|<h3 class="pg".*?</h3>\s*)*', re.S)      # the two English texts under the Sāyaṇa block (A4 rule 34); the Purport is not one of them
+_DIVTR = re.compile(r'<div class="tr">.*?</div>', re.S)
+_DIVDEV = re.compile(r'<div class="dev [a-z]+">.*?</div>', re.S)
 _TRANSP = re.compile(r'<p>\s*<strong>\s*(?:Translation|Gist)\s*:?\s*</strong>(?:(?!</p>).)*</p>\s*', re.S)
 _EMIAST = re.compile(r'(?:\s*<br ?/?>)?\s*<em class="iast">.*?</em>', re.S)
 _DVSPAN = re.compile(r'<span class="dv">.*?</span>', re.S)
@@ -273,13 +275,13 @@ def layers(doc):
     n = {}
     if 'gist' not in want:
         def g(m): n['gist'] = n.get('gist', 0) + 1; return _keep_marks(m.group(0))
-        doc = _GISTSEC.sub(g, doc); doc = _TRANSP.sub(g, doc)
+        doc = _GISTSEC.sub(g, doc); doc = _TRANSP.sub(g, doc)      # _TRANSP: a 'Translation:' paragraph the Ṛk structure did not take (a Sāyaṇa block outside a Ṛk)
     if 'iast' not in want:
         def i(m): n['iast'] = n.get('iast', 0) + 1; return _keep_marks(m.group(0))
-        doc = _EMIAST.sub(i, doc)
+        doc = _EMIAST.sub(i, doc); doc = _DIVTR.sub(i, doc)
     if 'sanskrit' not in want:
         def d(m): n['sanskrit'] = n.get('sanskrit', 0) + 1; return _keep_marks(m.group(0))
-        doc = _DVSPAN.sub(d, doc)
+        doc = _DVSPAN.sub(d, doc); doc = _DIVDEV.sub(d, doc)
     def wm(m):                                            # word meanings: "देवनागरी (iast) — meaning"; entries come bold or plain
         def one(li):
             t = li.group(1)
@@ -751,6 +753,15 @@ def iast_nasals(doc):
         if t2 != t: n += len(re.findall('ṃ(?=[kgcjṭḍtdpb])', t)); parts[k] = t2
     return ''.join(parts), n
 
+def rik_design(doc):
+    """A4 rules 34-35 (docs/design/RIK_DESIGN.md): the uniform Ṛk (header Ṛk M.S.R, titled sections, Sanskrit blocks in the template of Vol 2, the two English texts under
+    the Sāyaṇa block, no working label) and the details block of every sūkta; publish/rikprint.py.  Returns (doc, a one-line report)."""
+    import importlib, sys, pathlib
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    rp = importlib.import_module('rikprint')
+    doc, st = rp.restructure(doc)
+    return doc, ', '.join(f'{k} {v}' for k, v in st.items()) or 'nothing found'
+
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
     Prints one line of counts, so that each build shows what was done."""
@@ -777,6 +788,7 @@ def fix(doc, quiet=False, stamp_it=True):
     doc, c['back-links to the contents'] = backlinks(doc)
     doc = sanskrit(doc); c['transliterations on their own line'] = doc.count('<em class="iast">')
     doc, c['English of quotations not printed'] = quotations(doc)
+    doc, c['rik design'] = rik_design(doc)
     doc, lr = layers(doc)
     if lr != 'all three': c['layers'] = lr
     doc, c['Kannada-script places'] = no_kannada(doc)
