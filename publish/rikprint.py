@@ -31,7 +31,7 @@ _ALIAS = [('sam', r'संहिता(?:पाठः|खण्डः)|Sa[ṃm]h
           ('pr', r'भावार्थ[ः]?(?:\s*\(Bhāvārtha\))?|Bh[āa]v[āa]rtha[ḥh]?|Purport'), ('sp', r'विशेषविषयगळु(?:\s*\(Special Topics\))?|Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu|Special Topics'),
           ('gr', r'व्याकरणप्रक्रिया|Grammar\b(?:\s*\(Vyākaraṇa-prakriyā\))?|Vyākaraṇa-prakriyā')]
 _ALIAS = [(k, re.compile('(?:' + rx + ')', re.I)) for k, rx in _ALIAS]
-_SUBL = [('gistbh', re.compile(r'Gist of the b[hḥ]āṣya', re.I)), ('kc', re.compile(r'(?:Anuv[āa]da(?:\s*\((?:Kannada)\))?|Translation(?:\s*\(Anuv[āa]da\))?)\s*:?', re.I))]
+_SUBL = [('gistbh', re.compile(r'Gist of the b[hḥ]āṣya', re.I)), ('kc', re.compile(r'(?:Anuv[āa]da(?:\s*\([^)]*\))?|Translation(?:\s*\(Anuv[āa]da\))?)\s*:?', re.I))]
 def _label_key(text, allow_gist=False):
     t = re.sub(r'^\s*॥\s*|\s*॥\s*$', '', plain(_FN.sub('', text))).strip()
     t = re.sub(r'\s*॥\s*', ' ', t).strip()
@@ -101,7 +101,7 @@ _L1 = re.compile(r'^[॥।\s]*' + _KF + r'([೦-೯]+)\s*[॥।]\s*' + _KF + r
 _L2 = re.compile(r'^[॥।\s]*' + _KF + r'([೦-೯]+)\s*[॥।]\s*' + _KF + r'([೦-೯]+)\s*[॥।]\s*' + _KF + r'([೦-೯][೦-೯\s,\-–]*)')
 def _val(s):
     s = s.strip()
-    m = re.match(r'^[॥।\s]*([^\s—–_:\-೦-೯]{1,14})\s*[—–_:\-]\s*', s)           # the key (also where the print misspells it) up to the dash
+    m = re.match(r'^[॥।\s]*([^\s—–_:\-೦-೯]{1,14})\s*[—–_:\-]+\s*', s)           # the key (also where the print misspells it) up to the dash
     if m: s = s[m.end():]
     return re.sub(r'\s*\n\s*', '\n', re.sub(r'[\s॥।]+$', '', s)).strip()
 def particulars(vol):
@@ -275,8 +275,9 @@ def restructure(doc, vol=None):
                 else: key, _ = _label_key(t.inner)
                 if key:
                     close(); cur = dict(key=key, items=[], sub=None, devcls={'sam': 'sam', 'pad': 'pad', 'bh': 'bh'}.get(key)); inc('section titles set'); continue
-                sk = _sub_key(t.inner) if (cur and cur['key'] == 'bh' and (t.tag != 'p' or 'only-' in t.at or re.fullmatch(r'\s*<(?:strong|em)>.*</(?:strong|em)>\s*', t.inner, re.S))) else None
-                if sk:
+                sk = _sub_key(t.inner) if ((t.tag != 'p' or 'only-' in t.at or re.fullmatch(r'\s*<(?:strong|em)>.*</(?:strong|em)>\s*', t.inner, re.S))) else None
+                if sk and cur is None and region_kind == 'intro': cur = dict(key='bh', items=[], sub=None, devcls='bh', notitle=True)          # an introduction whose Sāyaṇa title the text does not carry
+                if sk and cur is not None:
                     cur['sub'] = sk; cur['items'].append(f'<p class="rk-sub">{"Gist of the Bhāṣya" if sk == "gistbh" else "Kannada Commentary"}</p>'); inc('Sāyaṇa English labels set'); continue
             if cur is None: lead.append(t.raw); continue
             k = cur['key']
@@ -301,7 +302,7 @@ def restructure(doc, vol=None):
         close()
         return ''.join(lead), secs
     def sec_html(s):
-        return f'<div class="rk-sec s-{s["key"]}"><p class="rk-title">{TITLES[s["key"]]}</p>' + ''.join(s['items']) + '</div>'
+        return f'<div class="rk-sec s-{s["key"]}">' + ('' if s.get('notitle') else f'<p class="rk-title">{TITLES[s["key"]]}</p>') + ''.join(s['items']) + '</div>'
     pend = dict(block=None)
     def flush():
         r = S['region']
@@ -383,3 +384,17 @@ def restructure(doc, vol=None):
         S['region']['toks'].append(t)
     flush()
     return head + ''.join(out), st
+
+# ---- the check that can be made without a picture: no working label left in a label position
+_FORBID = re.compile(r'(?:॥\s*)?(?:Prati-?\s?pad[āa]rtha[ḥh]?|Bh[āa]v[āa]rtha[ḥh]?|Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu|Sa[ṃm]hit[āa]-?p[āa][ṭt]ha[ḥh]?|Pada-?p[āa][ṭt]ha[ḥh]?|S[āa]ya[ṇn]a-?bh[āa][ṣs]yam?|Vy[āa]karaṇa-prakriy[āa]|Anuv[āa]da(?:\s*\([^)]*\))?|Translation(?:\s*\([^)]*\))?|Gist|Gist of the b[hḥ][āa][ṣs]ya|Sense|संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|प्रतिपदार्थ[ः]?|विशेषविषयगळु|व्याकरणप्रक्रिया)(?:\s*॥)?\s*[:.]?(?:\s*\((?:[^()]|\([^()]*\))*\))?', re.I)
+def leftover_labels(doc):
+    """number of block elements whose whole text is a working label (A4 rules 26, 34, 35); the label inside a sentence is not counted"""
+    n = 0
+    for m in re.finditer(r'<(h[1-6]|p)\b([^>]*)>(.*?)</\1>', doc, re.S):
+        if 'rk-title' in m.group(2) or 'rk-sub' in m.group(2): continue
+        tx = plain(_FN.sub('', m.group(3)))
+        if len(tx) <= 90 and _FORBID.fullmatch(re.sub(r'\s*[—–-]\s.*$', '', tx).strip()): n += 1
+    return n
+def rik_headers_wrong(doc):
+    """Ṛk headers that do not read 'Ṛk M.S.R' / 'Ṛk M.S.R–R'"""
+    return sum(1 for h in re.findall(r'<h4 class="rk-no">([^<]*)</h4>', doc) if not re.fullmatch(r'Ṛk \d+\.\d+\.\d+(?:–\d+)?', h))

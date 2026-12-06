@@ -794,6 +794,9 @@ def fix(doc, quiet=False, stamp_it=True):
     doc, c['Kannada-script places'] = no_kannada(doc)
     doc, c['wide tables fitted'] = wide_tables(doc)
     doc, c['IAST nasals before a stop set to the class nasal (rule 36)'] = iast_nasals(doc)
+    import rikprint as _rp
+    c['working labels left in a label position (0 wanted)'] = _rp.leftover_labels(doc); c['Ṛk headers not of the form Ṛk M.S.R (0 wanted)'] = _rp.rik_headers_wrong(doc)
+    c['IAST ṃ before a stop left in the text (0 wanted)'] = len(re.findall('ṃ(?=[kgcjṭḍtdpb])', ''.join(re.split(r'<[^>]*>', re.sub(r'<(style|script)\b.*?</\1>', '', doc, flags=re.S)))))
     doc, sl = mark_slots(doc); c['front-page slots marked'] = ','.join(sorted(sl)) or 'none'
     if not quiet: print('[printfix] ' + '; '.join(f'{k} {v}' for k, v in c.items()))
     return _embed(doc)
