@@ -1,0 +1,24 @@
+/* PROPOSED uniform design of a sūkta opening and a Ṛk (mock with real text of Vol 17, 3.42) */
+@page { size: 6.5in 9.5in; margin: .8in .7in .9in; @bottom-center { content: counter(page); font: 9pt "Noto Serif"; } }
+html { font-family: "Noto Serif", "Lohit Devanagari", serif; font-size: 10pt; color: #222; }
+.sk-open { text-align: center; margin: 0 0 .35in; }
+.sk-open .om { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 40pt; line-height: 1; margin: .1in 0 .08in; }
+.sk-open .sk-title { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 24pt; line-height: 1.15; }
+.sk-open .sk-sub { font-size: 9pt; letter-spacing: .3em; text-transform: uppercase; color: #666; margin: .02in 0 .16in; }
+.sk-open .sk-part { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 10.5pt; line-height: 1.5; }
+.sk-open .sk-part.en { font-family: "Noto Serif", serif; font-size: 8pt; font-style: italic; color: #555; margin: .02in 0 .12in; line-height: 1.4; }
+.sk-open .sk-three { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 11pt; margin-top: .08in; }
+.sk-open .sk-three span { display: inline-block; margin: 0 .16in; }
+.sk-open::after { content: "❖"; display: block; color: #888; margin-top: .14in; font-size: 11pt; }
+.rk-no { text-align: center; font-size: 12pt; font-weight: 400; letter-spacing: .2em; margin: .3in 0 .12in; }
+.rk-no::before { content: ""; display: block; width: .9in; border-top: .6pt solid #888; margin: 0 auto .1in; }
+.rk-sec { margin: 0 0 .1in; }
+.rk-title { font-size: 7.8pt; letter-spacing: .16em; text-transform: uppercase; color: #666; margin: .16in 0 .05in; font-weight: 400; page-break-after: avoid; }
+.rk-title.first { margin-top: 0; }
+.rk-sub { font-size: 8.4pt; font-style: italic; color: #555; margin: .1in 0 .03in; page-break-after: avoid; }
+.dev, .tr { border-left: 1.4pt solid #c9b25a; padding-left: .14in; margin: 0; text-align: left; hyphens: none; }
+.dev { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; }
+.dev.sam { font-size: 12.5pt; line-height: 1.75; } .dev.pad { font-size: 10.8pt; line-height: 1.7; } .dev.bh { font-size: 10pt; line-height: 1.65; }
+.tr { font-style: italic; font-size: 8.4pt; line-height: 1.5; color: #444; border-left-color: #e3d9b0; margin-bottom: .07in; }
+.pr { text-align: justify; hyphens: auto; line-height: 1.5; margin: 0 0 .08in; }
+ul.wm, ul.gr { list-style: none; margin: 0; padding: 0; } ul.wm li, ul.gr li { margin: 0 0 .22em 1.2em; text-indent: -1.2em; text-align: left; }
