@@ -7,8 +7,9 @@ html { font-family: "Noto Serif", "Lohit Devanagari", serif; font-size: 10pt; co
 .sk-open .sk-sub { font-size: 9pt; letter-spacing: .3em; text-transform: uppercase; color: #666; margin: .02in 0 .16in; }
 .sk-open .sk-part { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 10.5pt; line-height: 1.5; }
 .sk-open .sk-part.en { font-family: "Noto Serif", serif; font-size: 8pt; font-style: italic; color: #555; margin: .02in 0 .12in; line-height: 1.4; }
-.sk-open .sk-three { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 11pt; margin-top: .08in; }
-.sk-open .sk-three span { display: inline-block; margin: 0 .16in; }
+.sk-open .sk-box { display: table; margin: .06in auto .08in; text-align: left; font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 10.5pt; line-height: 1.55; }
+.sk-open .sk-box .l2 { padding-left: .38in; }
+.sk-open .sk-box .en3 { font-family: "Noto Serif", serif; font-size: 9pt; }
 .sk-open::after { content: "❖"; display: block; color: #888; margin-top: .14in; font-size: 11pt; }
 .rk-no { text-align: center; font-size: 12pt; font-weight: 400; letter-spacing: .2em; margin: .3in 0 .12in; }
 .rk-no::before { content: ""; display: block; width: .9in; border-top: .6pt solid #888; margin: 0 auto .1in; }
