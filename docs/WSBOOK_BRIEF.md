@@ -1,3 +1,7 @@
+# CHANGE OF DIRECTION (user, Dec 7 2026): no new English of the bhāṣya
+
+No new English is made of Sāyaṇa's Sanskrit; no drafter or second reader is started. What exists in `sayana_book/en/` (Maṇḍala 1, Sūktas 1–191 as far as written, Maṇḍala 2, Sūktas 1–18; second readings through 2.17) is kept as a second layer. The book now takes **the volume's own Gist of the bhāṣya** (`python3 tools/rv/wsbook.py gists VOL` → `sayana_book/gist/volVOL.jsonl`, selected lines, never rewritten) and prints it under the units of its Ṛk. `python3 tools/rv/wsbook.py build VOL [--gist on|off] [--english on|off]` switches either layer on or off (both on by default); the Sanskrit, the transliteration and the index are always printed. The rest of this brief applies to the existing English only.
+
 # Brief: English of Sāyaṇa's bhāṣya from the Wikisource text (Vol 11 experiment, Nov 21 2026)
 
 Read `tools/rv/BHASHYA_BRIEF.md` rules 1, 2, 4, 5, 6 and 8 (everything in Sāyaṇa's order and nothing added or shifted; Sanskrit copied in `⟦ ⟧`, never typed; references copied; no Roman-letter Sanskrit in brackets; plain exact English). They apply unchanged. Only what differs is here.

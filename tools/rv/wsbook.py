@@ -5,7 +5,9 @@
     python3 tools/rv/wsbook.py task M S           # writes sayana_book/task/M<m>_S<sss>.md, prints its path
     python3 tools/rv/wsbook.py check M S          # checks sayana_book/en/M<m>_S<sss>.md against the units
     python3 tools/rv/wsbook.py queue [GROUPS [WORDS]]   # the next sūktas still without verified English, grouped for translators
-    python3 tools/rv/wsbook.py build VOL          # writes vol<VOL>/Rigveda_Samhita_Vol<VOL>_Sayana_Bhashya.md (a volume's own sūktas)
+    python3 tools/rv/wsbook.py gists VOL          # the volume's own Gist of the bhāṣya, per Ṛk → sayana_book/gist/vol<VOL>.jsonl
+    python3 tools/rv/wsbook.py build VOL [--english on|off] [--gist on|off] [--out FILE]
+                                                  # writes vol<VOL>/Rigveda_Samhita_Vol<VOL>_Sayana_Bhashya.md (a volume's own sūktas)
 
 Source: refs/wikisource/index/ws.sqlite (tools/rv/ws_index.py; rebuild it first on a new checkout). M = 0 is Sāyaṇa's Ṛgveda-bhāṣya-bhūmikā
 (his general introduction) in four parts S = 1–4; its "Ṛks" are the printed pages 89–137 of the compilation edition. Nothing is corrected.
@@ -19,6 +21,11 @@ piece under 12 words joins the one before; a piece over 90 words is cut at a ।
 the first one of a Ṛk that announces the ritual use of the NEXT Ṛk (it has सूत्रितं, इत्येषा, सवने, शस्त्रे,
 याज्या, पशौ, प्रस्थित…) is moved to the front of that Ṛk (Sāyaṇa states the use before the Ṛk); the moves are
 listed in vol<N>/review/ws_structure.tsv so that they can be looked at.
+
+GIST AND ENGLISH (user, Dec 7 2026). No new English is made of Sāyaṇa's Sanskrit any more. The book takes the volume's own Gist of the
+bhāṣya (selected lines of the volume's English file, never rewritten; `gists VOL`) and prints it under the units of its Ṛk. The English
+already written in sayana_book/en/ is kept as a second layer. `build` has two switches: --gist on|off (default on) and --english on|off
+(default on); the Sanskrit, the transliteration and the index are always printed.
 
 THE ENGLISH FILE has one section per unit, `## SBh M.S.R.U`, nothing else. Sanskrit is cited as ⟦…⟧ copied from
 the unit (checked letter for letter, as in tools/rv/BHASHYA_BRIEF.md rule 4); the script adds the transliteration.
@@ -252,41 +259,93 @@ def check(m, s, quiet=False):
 
 
 def volume_pages(vol):
-    """{(sūkta, ṛk): printed page where the volume's heading 'Ṛk n' stands}, and {sūkta: first page}."""
+    """{(m, sūkta, ṛk): printed page where the volume's heading 'Ṛk n' stands}, and {(m, sūkta): first page}."""
     c = json.loads((ROOT / f'vol{vol}' / 'volcfg.json').read_text(encoding='utf-8'))
-    page, s, pg, spg = None, None, {}, {}
+    m0 = (c.get('mandalas') or [None])[0]
+    page, m, s, pg, spg = None, m0, None, {}, {}
     for l in (ROOT / c['out']['en']).read_text(encoding='utf-8').split('\n'):
         mm = re.match(r'### Printed p\. (\S+)', l)
         if mm: page = mm.group(1); continue
-        mm = re.match(r'## Sūkta (\d+) ', l)
-        if mm: s = int(mm.group(1)); spg[s] = page; continue
+        mm = re.match(r'## Maṇḍala (\d+)\s*$', l)
+        if mm: m = int(mm.group(1)); continue
+        mm = re.match(r'## Sūkta (\d+)(?: \(Maṇḍala (\d+)\))?', l)
+        if mm:
+            s = int(mm.group(1)); m = int(mm.group(2)) if mm.group(2) else m
+            spg[(m, s)] = page; continue
         mm = re.match(r'#### Ṛk (\d+)\s*$', l)
-        if mm and s: pg[(s, int(mm.group(1)))] = page
+        if mm and s: pg[(m, s, int(mm.group(1)))] = page
     return pg, spg
 
 
-def cmd_build(vol):
+GIST_DIR = SB / 'gist'
+GIST_HEAD = '##### Gist of the bhāṣya'
+GIST_LINE = re.compile(r'^\*\[?Gist')
+
+
+def cmd_gists(vol):
+    """The volume's own Gist of the bhāṣya, selected (never rewritten), one record per paragraph: {vol, m, s, r (0 = the sūkta's introduction), text}.
+    Two layouts: a `##### Gist of the bhāṣya` heading (Vols 11, 16–21), and a paragraph beginning `*Gist` / `*[Gist` (Vols 12, 14, 15)."""
     c = json.loads((ROOT / f'vol{vol}' / 'volcfg.json').read_text(encoding='utf-8'))
-    m = c['mandalas'][0]
+    m0 = (c.get('mandalas') or [None])[0]
+    lines = (ROOT / c['out']['en']).read_text(encoding='utf-8').split('\n')
+    m, s, r, recs, i = m0, None, 0, [], 0
+    while i < len(lines):
+        l = lines[i]
+        mm = re.match(r'## Maṇḍala (\d+)\s*$', l)
+        if mm: m = int(mm.group(1))
+        mm = re.match(r'## Sūkta (\d+)(?: \(Maṇḍala (\d+)\))?', l)
+        if mm: s = int(mm.group(1)); m = int(mm.group(2)) if mm.group(2) else m; r = 0
+        mm = re.match(r'#### Ṛk (\d+)', l)
+        if mm: r = int(mm.group(1))
+        if s and (l.startswith(GIST_HEAD) or GIST_LINE.match(l)):
+            j = i + 1 if l.startswith(GIST_HEAD) else i
+            body = []
+            while j < len(lines) and (l.startswith(GIST_HEAD) and not lines[j].startswith('#') or not l.startswith(GIST_HEAD) and lines[j].strip()):
+                body.append(lines[j]); j += 1
+            text = '\n'.join(body).strip()
+            if text: recs.append({'vol': vol, 'm': m, 's': s, 'r': r, 'text': text})
+            i = j; continue
+        i += 1
+    GIST_DIR.mkdir(exist_ok=True)
+    out = GIST_DIR / f'vol{vol}.jsonl'
+    out.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in recs), encoding='utf-8')
+    rks = {(x['m'], x['s'], x['r']) for x in recs}
+    print(f'{out.relative_to(ROOT)}: {len(recs)} gist paragraphs for {len(rks)} Ṛks/introductions in {len({(x["m"], x["s"]) for x in recs})} sūktas')
+    return 0
+
+
+def load_gists(vol):
+    f = GIST_DIR / f'vol{vol}.jsonl'
+    if not f.exists(): cmd_gists(vol)
+    g = {}
+    for l in f.read_text(encoding='utf-8').splitlines():
+        x = json.loads(l); g.setdefault((x['m'], x['s'], x['r']), []).append(x['text'])
+    return g
+
+
+def cmd_build(vol, english=True, gist=True, out_path=None):
+    c = json.loads((ROOT / f'vol{vol}' / 'volcfg.json').read_text(encoding='utf-8'))
     pg, spg = volume_pages(vol)
-    ss = sorted(spg)
-    out, notes, moved_all, cover = [], [], [], []
-    body = []
-    for s in ss:
+    gists = load_gists(vol) if gist else {}
+    keys = sorted(spg)
+    mands = sorted({m for m, _ in keys})
+    notes, moved_all, cover, body = [], [], [], []
+    for m, s in keys:
         us, moved, d = units(m, s)
         moved_all += moved
         _, ep = paths(m, s)
         en = dict(read_en(ep)[1]) if ep.exists() else {}
         have = sum(1 for r in us if f'SBh {r[0]}' in en and en[f'SBh {r[0]}'].strip())
-        cover.append((s, len(d['rks']), len(us), have, d['revision']))
-        body += [f'', f'## Sūkta {m}.{s}', '',
-                 f'*Volume {vol}: Sūkta {s} begins at printed p. {spg.get(s, "?")}. Text of sa.wikisource.org, revision {d["revision"]}.*', '']
         byn = {}
         for r in us: byn.setdefault(r[1], []).append(r)
+        gh = sum(1 for n in byn if gists.get((m, s, n)))
+        cover.append((m, s, len(d['rks']), len(us), have, gh, len(byn), d['revision']))
+        body += [f'', f'## Sūkta {m}.{s}', '',
+                 f'*Volume {vol}: Sūkta {s} begins at printed p. {spg.get((m, s), "?")}. Text of sa.wikisource.org, revision {d["revision"]}.*', '']
         rks = {r['n']: r for r in d['rks']}
         for n in sorted(byn):
             title = 'Sāyaṇa\'s introduction' if n == 0 else f'Ṛk {n}'
-            where = '' if n == 0 else f' — Volume {vol}, printed p. {pg.get((s, n), "?")}'
+            where = '' if n == 0 else f' — Volume {vol}, printed p. {pg.get((m, s, n), "?")}'
             body += [f'<a id="SBh-{m}.{s}.{n}"></a>', f'### SBh {m}.{s}.{n} · {title}{where}', '']
             if n:
                 r = rks[n]
@@ -298,32 +357,43 @@ def cmd_build(vol):
                 h = f'SBh {ref}'
                 e = en.get(h, '').strip()
                 body += [f'<a id="SBh-{ref}"></a>', f'**{h}**', '', '> ' + u, '', f'*{deva_to_iast(u)}*', '']
-                body += [render(e, notes, ref), ''] if e else ['**[English not yet written]**', '']
-    tot_units = sum(x[2] for x in cover); tot_have = sum(x[3] for x in cover)
-    head = [f'# Sāyaṇa\'s Ṛgveda-bhāṣya, Volume {vol} (Maṇḍala {m}, Sūktas {ss[0]}–{ss[-1]}): Sanskrit, transliteration and English',
-            '', '*Experiment: the Sanskrit is the text of sa.wikisource.org (revision numbers below), not the volume\'s machine-read text. '
-            'Nothing in it has been compared with the printed edition. The English is a direct translation of Sāyaṇa\'s Sanskrit, made unit by unit; '
-            'it has not yet had a second reading by a person.*', '',
+                if english:
+                    body += [render(e, notes, ref), ''] if e else ['**[English not yet written]**', '']
+            if gist and gists.get((m, s, n)):
+                body += [f'**Gist of the bhāṣya (Volume {vol})**', ''] + [x + '\n' for x in gists[(m, s, n)]]
+    tot_units = sum(x[3] for x in cover); tot_have = sum(x[4] for x in cover)
+    tot_g = sum(x[5] for x in cover); tot_gn = sum(x[6] for x in cover)
+    msel = ', '.join(str(m) for m in mands)
+    parts = ['Sanskrit', 'transliteration'] + (['the volume\'s Gist'] if gist else []) + (['English'] if english else [])
+    head = [f'# Sāyaṇa\'s Ṛgveda-bhāṣya, Volume {vol} (Maṇḍala {msel}, Sūktas {keys[0][1]}–{keys[-1][1]}): ' +
+            ' and '.join(', '.join(parts[:-1]) and [', '.join(parts[:-1]), parts[-1]] or parts),
+            '', '*The Sanskrit is the text of sa.wikisource.org (revision numbers below), not the volume\'s machine-read text. '
+            'Nothing in it has been compared with the printed edition.' +
+            (' The Gist of each Ṛk is the volume\'s own Gist of the bhāṣya, as printed in the volume.' if gist else '') +
+            (' The English of the Sanskrit units is a direct translation made unit by unit; it has not yet had a second reading by a person.' if english else '') + '*', '',
             '## How to cite', '',
             'Every unit has a number **SBh M.S.R.U**: Sāyaṇa-bhāṣya, maṇḍala M, sūkta S, Ṛk R (**0** = Sāyaṇa\'s introduction to the sūkta), '
             'unit U in Sāyaṇa\'s order. A Ṛk is **SBh M.S.R**; the volume\'s Ṛk headings can say "Sāyaṇa: SBh 1.137.2". Each unit is shown in Devanagari, '
-            'in transliteration (made by script, accents not shown) and in English. The index gives, for every Ṛk, its units and the printed page of the volume where the Ṛk begins.', '',
-            f'Coverage: {len(ss)} sūktas, {sum(x[1] for x in cover)} Ṛks, {tot_units} units; English written for {tot_have} of them.', '',
+            'in transliteration (made by script, accents not shown)' + (' and in English' if english else '') + '. The index gives, for every Ṛk, its units and the printed page of the volume where the Ṛk begins.', '',
+            f'Coverage: {len(keys)} sūktas, {sum(x[2] for x in cover)} Ṛks, {tot_units} units' +
+            (f'; the volume\'s Gist for {tot_g} of {tot_gn} Ṛks and introductions' if gist else '') +
+            (f'; English written for {tot_have} units' if english else '') + '.', '',
             '## Index', '', '| Sūkta | Ṛk | Units | Volume p. |', '|---|---|---|---|']
-    for s in ss:
+    for m, s in keys:
         us, _, d = units(m, s)
         byn = {}
         for r in us: byn.setdefault(r[1], []).append(r[0])
         for n in sorted(byn):
             a, b = byn[n][0], byn[n][-1]
-            head.append(f'| {m}.{s} | {"intro" if n == 0 else n} | [{a}](#SBh-{m}.{s}.{n}) – {b.rsplit(".", 1)[1]} | {"—" if n == 0 else pg.get((s, n), "?")} |')
-    doc = ROOT / f'vol{vol}' / f'Rigveda_Samhita_Vol{vol}_Sayana_Bhashya.md'
+            head.append(f'| {m}.{s} | {"intro" if n == 0 else n} | [{a}](#SBh-{m}.{s}.{n}) – {b.rsplit(".", 1)[1]} | {"—" if n == 0 else pg.get((m, s, n), "?")} |')
+    doc = pathlib.Path(out_path) if out_path else ROOT / f'vol{vol}' / f'Rigveda_Samhita_Vol{vol}_Sayana_Bhashya.md'
     doc.write_text('\n'.join(head + body) + '\n', encoding='utf-8')
     rv = ROOT / f'vol{vol}' / 'review'; rv.mkdir(exist_ok=True)
     (rv / 'ws_structure.tsv').write_text('sūkta\tparagraph at end of Ṛk\tmoved to the front of Ṛk\tbeginning of the paragraph\n' +
                                          ''.join('\t'.join(map(str, x)) + '\n' for x in moved_all), encoding='utf-8')
-    (rv / 'ws_notes.tsv').write_text('unit\tquestion\tbefore\n' + ''.join('\t'.join(x) + '\n' for x in notes), encoding='utf-8')
-    print(f'{doc.relative_to(ROOT)}: {len(ss)} sūktas, {tot_units} units, English for {tot_have}; {len(notes)} NOTEs; {len(moved_all)} paragraphs moved to the next Ṛk')
+    if english: (rv / 'ws_notes.tsv').write_text('unit\tquestion\tbefore\n' + ''.join('\t'.join(x) + '\n' for x in notes), encoding='utf-8')
+    print(f'{doc.relative_to(ROOT) if doc.is_relative_to(ROOT) else doc}: {len(keys)} sūktas, {tot_units} units; '
+          f'gist {"on" if gist else "off"} ({tot_g}/{tot_gn} Ṛks), English {f"on ({tot_have} of {tot_units} units written)" if english else "off"}; {len(notes)} NOTEs; {len(moved_all)} paragraphs moved to the next Ṛk')
     return 0
 
 
@@ -362,7 +432,16 @@ def main(a):
     if not a: sys.exit(__doc__)
     if a[0] == 'queue': return cmd_queue(*(int(x) for x in a[1:3]))
     if len(a) < 2: sys.exit(__doc__)
-    if a[0] == 'build': return cmd_build(int(a[1]))
+    if a[0] == 'gists': return cmd_gists(int(a[1]))
+    if a[0] == 'build':
+        opt = {'english': True, 'gist': True, 'out': None}
+        rest = a[2:]
+        while rest:
+            k = rest.pop(0)
+            if k in ('--english', '--gist') and rest and rest[0] in ('on', 'off'): opt[k[2:]] = rest.pop(0) == 'on'
+            elif k == '--out' and rest: opt['out'] = rest.pop(0)
+            else: sys.exit(f'build: unknown option {k}')
+        return cmd_build(int(a[1]), opt['english'], opt['gist'], opt['out'])
     if a[0] == 'queue': return cmd_queue(*(int(x) for x in a[1:3]))
     m, s = int(a[1]), int(a[2])
     if a[0] == 'units':
