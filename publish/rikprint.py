@@ -273,11 +273,14 @@ def restructure(doc, vol=None):
         def close():
             nonlocal cur
             if cur is not None: secs.append(cur); cur = None
-        _RUNGR = re.compile(r'\s*(?:<strong>)?\s*(?:॥\s*)?Vyākaraṇa-prakriyā\s*(?:॥)?\s*(?:</strong>)?\s*(?:<em>\([^<]*\)</em>\s*)?(?:[—–-]+\s*)?(?=\S)')
+        _NOTE = r'(?:\s*(?:<em>\s*)?(?:\([^<]*\)|<span class="fn">.*?</span>)(?:\s*</em>)?)*'
+        _RUNGR = re.compile(r'\s*(?:<strong>)?\s*(?:॥\s*)?(Vyākaraṇa-prakriyā|Bhāvārtha[ḥh]?|Prati-?padārtha[ḥh]?|Viśeṣa-viṣayagaḷu)\s*(?:॥)?\s*(?:</strong>)?' + _NOTE + r'\s*(?:[—–-]+\s*)?(?=\S)', re.S)
         for t in toks:
-            if t.kind == 'blk' and t.tag == 'p' and (mg := _RUNGR.match(t.inner)) and t.inner[mg.end():].strip():      # a grammar label run into its first entry (Vol 3): title set, the label and its page note taken off
-                close(); cur = dict(key='gr', items=[], sub=None, devcls=None); inc('section titles set'); inc('run-in grammar labels split off')
-                t = T('blk', f'<p{t.at}>{t.inner[mg.end():]}</p>', 'p', t.at, t.inner[mg.end():])
+            if t.kind == 'blk' and t.tag == 'p' and (mg := _RUNGR.match(t.inner)) and t.inner[mg.end():].strip() and re.match(r'\s*(?:[—–:]|$)|\s*<', t.inner[mg.end(1):mg.end(1) + 40].replace('</strong>', '', 1)) is not None:
+                kk, _ = _label_key(mg.group(1))
+                if kk:                                              # a label run into its first entry (Vols 3, 4): the title is set, the label and its page note are taken off
+                    close(); cur = dict(key=kk, items=[], sub=None, devcls=None); inc('section titles set'); inc('run-in labels split off')
+                    t = T('blk', f'<p{t.at}>{t.inner[mg.end():]}</p>', 'p', t.at, t.inner[mg.end():])
             if t.kind == 'blk' and t.tag in ('p', 'h4', 'h5', 'h6'):
                 key = None
                 if t.tag == 'p':

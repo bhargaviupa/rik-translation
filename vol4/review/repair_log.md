@@ -20,3 +20,7 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (79 entries, 14 sūktas, pp. 1–573); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-12-05 — tools/rv/normalize_opening.py: 9 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- legacy_to_rk.py: 497 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
+
+- 2026-12-07: second copy of the preface taken out (every paragraph also in the first copy; text in review/preface_duplicate_removed.md); Sanskrit part of the adhyāya heading, the IAST invocation line and the Om line taken out (opening_removed.tsv).

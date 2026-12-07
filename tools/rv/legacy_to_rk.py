@@ -6,21 +6,25 @@ listed in volN/review/legacy_headings.tsv and repair_log.md.  A check proves tha
 that no non-heading word was lost.  Preview without --write."""
 import re, sys, pathlib, collections
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
-PAGE = re.compile(r'^###\s+Pages?\s+(\d+)(?:\s*[–-]\s*\d+)?(?:\s*\((?:upper|lower)\))?\s*(?:[—–-]\s*(.*))?$')
+PAGE = re.compile(r'^###\s+Pages?\s+(\d+)\b(.*)$')                    # "Page 5 (lower) — …", "Pages 534–540 — …", "Page 1 (PDF 15) — …", "Page 40 [Special Topics, continued]"
 SK_RK = re.compile(r'S[ūu]kta\s+(\d+)\s*,\s*R[iṛ]k\s+(\d+(?:\s*[–-]\s*\d+)?)')
 SK_RK_ONLY = re.compile(r'^###\s+S[ūu]kta\s+(\d+)\s*,\s*R[iṛ]k\s+(\d+(?:\s*[–-]\s*\d+)?)\s*(.*)$')
-CONT = re.compile(r'continued', re.I)
-
-SUK = re.compile(r'^##\s+(?!Sūkta \d+ \(Maṇḍala).*?S[ūu]kta\s+(\d+)\b')
+RIK_SR = re.compile(r'^###\s+R[iṛ]k\s+(\d+)\.(\d+(?:\s*[–-]\s*\d+)?)\b(.*)$')         # "### Rik 33.1 (pp. 3–5, PDF 17–19)" (Vol 4)
+PP = re.compile(r'\(\s*pp?\.\s*(\d+)')
+CONT = re.compile(r'continued|Vyākaraṇa|grammar', re.I)
+SUK = re.compile(r'^##\s+(?!Sūkta \d+ \(Maṇḍala).*?S[ŪUūu]KTA\s+(\d+)\b', re.I)
+CLOSE = re.compile(r'^###\s+Close of S[ūu]kta\s+\d+', re.I)
 def convert(lines, mandala=None):
-    out, log = [], []; last_page = None
+    out, log = [], []; last_page = None; last_rk = None
     for i, ln in enumerate(lines):
         m = SUK.match(ln) if mandala else None
         if m:
             out.append(f'## Sūkta {m.group(1)} (Maṇḍala {mandala})'); log.append((i + 1, ln, out[-1])); continue
+        if CLOSE.match(ln):                                   # a working heading before the sūkta's closing lines
+            out.append(None); log.append((i + 1, ln, '')); continue
         m = PAGE.match(ln)
         if m:
-            p, rest = m.group(1), (m.group(2) or '')
+            p, rest = m.group(1), m.group(2)
             keep = []
             if p != last_page: keep.append(f'### Printed p. {p}'); last_page = p
             s = SK_RK.search(rest)
@@ -29,6 +33,15 @@ def convert(lines, mandala=None):
             out.append('\n'.join(keep) if keep else None)
             log.append((i + 1, ln, '\n'.join(keep)))
             continue
+        m = RIK_SR.match(ln)
+        if m:
+            rest = m.group(3); keep = []
+            pp = PP.search(rest)
+            if pp and pp.group(1) != last_page: keep.append(f'### Printed p. {pp.group(1)}'); last_page = pp.group(1)
+            key = (m.group(1), re.sub(r'\s', '', m.group(2)))
+            if not CONT.search(rest) and key != last_rk: keep.append(f'#### Ṛk {key[1]}')
+            last_rk = key
+            out.append('\n'.join(keep) if keep else None); log.append((i + 1, ln, '\n'.join(keep))); continue
         m = SK_RK_ONLY.match(ln)
         if m and not CONT.search(m.group(3)):
             out.append(f'#### Ṛk {re.sub(r"\s", "", m.group(2))}'); log.append((i + 1, ln, out[-1])); continue

@@ -236,59 +236,10 @@ The seer, deity and metres. — p. 572
 
 Explanation of the meaning of the Ṛks, etc. — p. 573
 
----
+## The Third Adhyāya of the First Aṣṭaka
 
-## Preface (Pīṭhike)
+### Printed p. 1
 
-Part 1 of the Ṛgveda Saṃhitā. Although we have already touched on the subject of the seers (ṛṣis) of the Ṛgveda in the introductory section, we wish to say a few things on that subject here. Kātyāyana, in his Sarvānukramaṇī, has given the etymology of the word ṛṣi as यस्य वाक्यं स ऋषिः (*yasya vākyaṃ sa ṛṣiḥ*). That is, the one whose utterance a sūkta-form sentence is, is the seer of it. But since an exact knowledge of these seers and their utterances was, by hereditary transmission, always possessed by all the people of the Vedic age, no sentence, according to the etymology above, indicates the name of its utterer at all. For that very reason the compilers of the Ṛgveda too had no need to state the list of these seers and their compositions in detail, as Kātyāyana's Sarvānukramaṇī does. But after many centuries the need was felt for an index of these seers, together with the deities, the application (viniyoga) and the metre of all these sūktas.
-
-Āśvalāyana, in the Tarpaṇa chapter of his Gṛhyasūtra (3-4), gives briefly a list of the principal seers of the Ṛgveda. In it:
-
-"Now the seers: (1) the Śatarcins, (2) the Mādhyamas, (3) Gṛtsamada, (4) Viśvāmitra, (5) Nāmadeva, (6) Atri, (7) Bharadvāja, (8) Vasiṣṭha, (9) the Pragāthas, (10) the Pāvamānyas, (11) the Kṣudrasūktas, (12) the Mahāsūktas"
-
-— these are the divisions. Taking up this very list, Ṣaḍguruśiṣya, the commentator on Kātyāyana, discusses it. According to his discussion, all the seers of the first maṇḍala must be called Śatarcins; the seers of maṇḍalas 2 to 9, Mādhyamas; and the seers of the tenth maṇḍala, Kṣudrasūktas and Mahāsūktas. Śatarcin means one who is the seer of somewhat more or less than a hundred ṛks. The seers from the second maṇḍala up to the seventh are Gṛtsamada, Viśvāmitra, Vāmadeva, Atri, Bharadvāja and Vasiṣṭha, or members of their families. These are called Mādhyamas.
-
-It is the opinion of Western scholars that the whole of the eighth maṇḍala is not the work of a single family. In Āśvalāyana's view this whole maṇḍala is to be understood as belonging to the Kāṇva line. There is some proper reason for both opinions. Āśvalāyana calls the authors of this maṇḍala Pragāthas. Of the total of 103 sūktas of this maṇḍala, the 11 Vālakhilya sūktas and the other 50 sūktas are also Kāṇva sūktas. Therefore on the whole this maṇḍala may be called the Kāṇva maṇḍala. Since the Pragāthas themselves belong to the Kāṇva family and are the authors of the first sūkta, it is natural that Āśvalāyana called them all together Pragāthas.
-
-### Printed p. ii
-
-Since all the seers of the ninth maṇḍala are the authors of the Pavamāna sūktas, they are all together known as Pāvamānis. All of these are seers of the other maṇḍalas themselves; there are no other, new ones. The sūktas of these seers, addressed to the deity Soma, have been gathered in one place and called the ninth maṇḍala. The sūktas of the tenth maṇḍala all contain different subjects, some very important and others ordinary. Āśvalāyana calls the seers of these sūktas Mahāsūktas and Kṣudrasūktas. The commentator Ṣaḍguruśiṣya divides them thus: all the sūktas up to the sūkta नासदासीत् (*nāsadāsīt*), Ṛ. Saṃ. 10-129, are Mahāsūktas, and all the rest Kṣudrasūktas. Considering the length of this 129th sūkta and the importance of its subject, it and other large sūktas like it may also be called Mahāsūktas. This division by the commentator is very reasonable.
-
-A division made in this way can be regarded only from a rough point of view; there is no such exact rule in assigning every maṇḍala to its own family. For example, the sūktas of Madhucchandas Vaiśvāmitra, which could belong to the third maṇḍala, and the sūktas of Medhātithi Kāṇva, which could belong to the eighth maṇḍala, are both contained in the first maṇḍala itself. The sūktas of Parāśara, the grandson of Vasiṣṭha, which should belong to the seventh maṇḍala, are also included in the first maṇḍala (Ṛ. Saṃ. 1, 65-76). Therefore that rule is not so exact. Probably the compilers began to divide according to the quantity of ṛks belonging to the various seers, and at first placed together those who were seers of 100 ṛks. Later it may have seemed to them that this method was not feasible. Therefore, from the second maṇḍala onward, they gathered together the sūktas of one principal seer and of those born in his family and set them apart as one maṇḍala each. After all this, the remaining ordinary sūktas and the small sūktas may have been gathered together to form the tenth maṇḍala.
-
-In the group of seers of the tenth maṇḍala there are many royal seers (rājarṣis), beginning with Kavaṣa Ailūṣa; there are Vaiśyas named Vatsarpi and Bhalandana; a woman named Apālā, the daughter of Atri; and a seer named Ūrdhvagrāva who does not belong to the group of the Āryas.
-
-For some sūktas the names of the authors have probably been forgotten. In such cases some imagined authors can also be seen. For example, Nārāyaṇa as author of the Puruṣasūkta, Vena as author of the sūkta Ṛ. Saṃ. 10-103; and similarly for some other sūktas, the principal names occurring in those very sūktas are indicated. If the rule यस्य वाक्यं स ऋषिः (*yasya vākyaṃ sa ṛṣiḥ*)
-
-### Printed p. iii
-
-is to be followed, then even the sūkta containing the dialogue of Urvaśī and Purūravas would have to be called their work. But to say that they are the authors of that sūkta is not correct from the Western point of view.
-
-In many cases, from the names of seers found in the respective sūktas, one must say that those sūktas are works of those seers' descendants. According to some books, only four gotras, (1) Bhṛgu, (2) Aṅgirasa, (3) Vasiṣṭha and (4) Kāśyapa, are the most ancient; some are of the opinion that probably these four alone were the first and original Aryan lineages of Bhāratavarṣa, and that all the other seers were born in these gotras.
-
-The commentator Ṣaḍguruśiṣya, citing from the Purāṇas and from the Bṛhaddevatā the life stories of some seers, describes their charm. As described in the Ṛgveda itself, it is known that the seers Vasiṣṭha and Agastya were born of Mitra and Varuṇa, and that the manner of their birth has certain special features. Likewise, how Śyāvāśva, the grandson of the seer Atri, became a seer for that very reason after being rejected by his beloved, and in the same way the story of other seers such as Gṛtsamada, is charmingly described.
-
-In sūkta 9-67 of the Ṛgveda Saṃhitā there is a peculiarity. It has 32 ṛks. It is understood that the first three are the work of Bharadvāja, then three of Kāśyapa, and likewise each following three ṛks are the work of Gautama, Atri, Viśvāmitra, Jamadagni and Vasiṣṭha. These are the seers who later became famous as the Saptarṣis. The last eleven are indicated as of Pavitra Vasiṣṭha. The last two ṛks of this sūkta are also like a phalaśruti. Western scholars are of the opinion that the compilers may have gathered together the ṛks of these seers and made them into one separate sūkta.
-
-To publish such a Ṛgveda Saṃhitā, extremely ancient, extremely profound, extremely vast, and the basis of all the śāstras, in simple Kannada together with a critical translation is not an easy task. Even so, with the lofty aim that through such a great work all people, from the learned to the unlearned, may gain growth of knowledge and become worthy of the grace of God, His Highness Śrī Jayacāmarājendra Oḍeyar Bahadur, G.C.B., G.C.S.I., Lord of the throne of Karnāṭaka, a lover of Vedic learning, himself a scholar, beloved of his subjects and devoted to God, is encouraging, by his generous patronage, this publication, which requires much expense; this must be called the merit of the whole multitude of the people of Karnāṭaka. To such a generous-minded
-
-### Printed p. iv
-
-lord of ours, to his family, to the princess (who bears the name of Gāyatrī, the mantra regarded as the foremost among the Vedic mantras), and to the whole multitude of subjects, I pray that Sarveśvara, the Veda-Puruṣa, may graciously bestow, in abundance, all prosperity, the fruits of this world such as long life, health and wealth, and the spiritual knowledge that leads to the highest good.
-
-Mysore,
-Virodhi year, Aśvayuja Śuddha Pūrṇimā, Thursday,
-6-10-1949
-
-Translator
-H. P. Venkata Rao,
-Court Mahāvidvān
-
-## ॥ तृतीयोऽध्यायः ॥ — THE THIRD ADHYĀYA OF THE FIRST AṢṬAKA
-
-### Page 1 (PDF 15) — opening of the Third Adhyāya
-
-*śrīḥ | śrī mahāgaṇādhipataye namaḥ ||*
 
 **Sāyaṇa's introduction to the Third Adhyāya** *(printed in Kannada script; read from the 150-dpi image)*:
 
@@ -302,13 +253,12 @@ Court Mahāvidvān
 
 **Anuvāda (Kannada explanation, as it begins on this page):** "Having finished the Second Adhyāya in the previous part, we now begin the translation of the meaning of the Third Adhyāya. In the Seventh Anuvāka, which begins 'tvam agne prathamo aṅgirā ṛṣiḥ', the sūkta *etāyāma* is the third sūkta. In it there are fifteen ṛks [the sentence is continued on the next page]…"
 
-### Page 2 (PDF 16) — heading of Sūkta 33
+### Printed p. 2
 
 **Anuvāda (continued):** "…In the five sūktas of this anuvāka, 31 to 35, since 'Hiraṇyastūpa Āṅgirasa' is stated as the ṛṣi, the ṛṣi of this sūkta is Hiraṇyastūpa Āṅgirasa. Indra is the deity. The Anukramaṇikā states that the metre is Triṣṭup. This sūkta has its application, in the Gosava and Vīvadha sacrifices, when the Niṣkevalya śastra [hymn] is recited. This matter is stated in the Āśvalāyana Śrauta-sūtra, in the section beginning 'atimūrtinā yakṣyamāṇa', by the sūtra 'gosavavīvadhau paśukāma indrasomam etāyām iti madhyandinaḥ' (Ā. Sū. 6-8)."
 
-**॥ ॐ ॥** — *oṃ*
 
-## SŪKTA 33
+## Sūkta 33 (Maṇḍala 1)
 
 > ॥ मण्डल — १ ॥ अनुवाक — ७ ॥ सूक्त — ३३ ॥
 > ॥ अष्टक — १ ॥ अध्याय — ३ ॥ वर्ग, १—३ ॥
@@ -323,7 +273,7 @@ Court Mahāvidvān
 
 **Saṃhitā-pāṭha** *(printed with accent marks, in Kannada script; reproduced here)*:
 
-### Rik 33.1
+#### Ṛk 1
 
 > एताया॒मोप॑ ग॒व्यन्त॒ इन्द्र॑म॒स्माकं॒ सुप्रम॑तिं वावृधाति ।
 > अ॒ना॒मृ॒णः कु॒विदा द॒स्य रा॒यो गवां॒ केतं॒ पर॑मा॒वर्ज॑ते नः ॥ १ ॥ [accent ?]
@@ -337,7 +287,7 @@ Court Mahāvidvān
 
 **Translation:** *(my own provisional rendering, to be replaced by the Pada, the bhāṣya and the source's own English, which follow on the next pages)* "Come, [we] desiring cattle, to Indra, who greatly strengthens our good intelligence; he, the unharmed, indeed [bestows] this wealth; [he] turns toward us the highest signal-mark of cattle."
 
-### Rik 33.1 (continued) — Pada-pāṭha, bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics (pp. 3–5, PDF 17–19)
+### Printed p. 3
 
 **Correction to the note under the Saṃhitā text on p. 2 above (made after reading the Pada on p. 3):** the Pada-pāṭha divides the first words as *ā | ita | ayāma | upa | gavyantaḥ …*, so the Saṃhitā's *etāyāmopa* is simply *ā-ita-ayāma-upa* run together by sandhi (*ā + ita → eta; eta + ayāma → etāyāma; + upa → etāyāmopa*). My remark there about the word being "divided with underline marks" was wrong, and the "provisional rendering" under Rik 1 is **superseded by the bhāṣya and by the source's own English given below**; read those instead.
 
@@ -373,7 +323,7 @@ Court Mahāvidvān
 
 ---
 
-### Rik 33.1 — Vyākaraṇa-prakriyā, continued (pp. 6–7, PDF 20–21; grammar pages, noted briefly)
+### Printed p. 6
 
 The grammar of Rik 1 runs on from p. 5 through p. 7 in Kannada prose, with the sūtras quoted in Kannada script. Noted briefly, not transcribed line by line; sūtras whose numbers I could read are given in three layers.
 
@@ -384,7 +334,8 @@ The grammar of Rik 1 runs on from p. 5 through p. 7 in Kannada prose, with the s
 - **anāmṛṇaḥ**: root *mṛṇa hiṃsāyām*; *ṛ* belongs to the *ik* group, so *mṛṇ* ends in a vowel-penultimate root, whence the suffix *ka* (*igupadhajñāprīkiraḥ kaḥ* — इगुपधज्ञाप्रीकिरः कः — Pā. Sū. 3-1-135); *na santi āmṛṇā asya* (bahuvrīhi); *nalopo nañaḥ* — नलोपो नञः — Pā. Sū. 6-3-73 (the *n* of *nañ* is dropped before a following member) and *tasmān nuḍ aci* — तस्मान्नुडचि — Pā. Sū. 6-3-74 (the augment *nuṭ* if a vowel follows); the final member is accented on its last syllable by the rule *nañsubhyām* (number not read).
 - **ketam**: root *kit jñāne*, ending in the suffix *ghañ*. (Rik 1's grammar ends here, p. 7.)
 
-### Rik 33.2 (pp. 7–10, PDF 21–24)
+### Printed p. 7
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 7; Saṃhitā accents as printed; Pada unaccented. In "vasatiṃ" the anudātta underline lies between *sa* and *ti*; I took it as *sa* [accent ?].)*
 
@@ -420,11 +371,11 @@ The grammar of Rik 1 runs on from p. 5 through p. 7 in Kannada prose, with the s
 
 **Vyākaraṇa-prakriyā** *(p. 10, grammar page — noted briefly)*: **dhanadām** (*dhanaṃ dadāti* → *dhanadāḥ*; the suffix *vic* by *āto maninkvanibvanipaś ca* — आतो मनिन्क्वनिब्वनिपश्च — Pā. Sū. 3-2-74 (zoom-checked), with all the letters of *vic* dropped; the *su* of the compound's member elided by *luk*; accusative singular). **juṣṭām** (*juṣī prītisevanayoḥ*; the root is *īdit*, so the *iṭ* augment is barred before the participial suffix by *śvīdito niṣṭhāyām* — श्वीदितो निष्ठायाम् — Pā. Sū. 7-2-14; the first syllable is accented by *nityaṃ mantre* — नित्यं मन्त्रे — Pā. Sū. 6-1-210 with the preceding *juṣṭārpite ca chandasi* — जुष्टार्पिते च छन्दसि — Pā. Sū. 6-1-209, which the Kaumudī's author says need not be made a separate sūtra). **patāmi** (*liṅarthe leṭ* — लिङर्थे लेट् — Pā. Sū. 3-4-7; first-person singular *mip*; the augment *āṭ* by *leṭo 'ḍāṭau* — Pā. Sū. 3-4-94; *śap*; lengthening). **namasyan** (*namovarivaścitraṅaḥ kyac* — नमोवरिवश्चित्रङः क्यच् — Pā. Sū. 3-2-19 as printed [sic: the middle digit is a clear curled 2; the usual number is 3-1-19], with the word *karaṇe* carried on from the preceding sūtra on *śabdavaira-…*, and the vārtikas *karaṇaṃ kriyā*, *namasaḥ pūjāyām*, *varivasaḥ paricaryāyām*, *citraṅa āścarye* — "*namas* in the sense of worship, *varivas* in service, *citra* in the sense of wonder"; *kyac* is *udātta* by its suffix-accent; then *laṭ*, *śatṛ*, *anudātta* by *tāsyanudāttenṅid…* Pā. Sū. 6-1-186 (zoom-checked), *śap* *pit*; the page breaks off in the discussion of the single substitute of *a* and the *kyac*'s *ac*).
 
-### Rik 33.2 — Vyākaraṇa-prakriyā, continued (p. 11, PDF 25; grammar page, noted briefly)
+### Printed p. 11
 
 **upamebhiḥ** (*upamīyante ebhir ity upamāḥ*; root *māṅ māne*; the suffix *ka* in the sense of *ghañ* — *ghañarthe kavidhānam* — "the suffix *ka* is prescribed in the sense of *ghañ*", cited with a vārtika under Pā. Sū. 3-3-58; Sāyaṇa's view is that it applies beyond the cases listed in the vārtika; loss of *ā* by *ātolopa iṭi ca* — आतो लोप इटि च — Pā. Sū. 6-4-64; instrumental plural *bhis* and the Vedic *bahulaṃ chandasi* which prevents the usual *ais*; accent of the first member by *gatikārakopapadāt kṛt* — गतिकारकोपपदात्कृत् — Pā. Sū. 6-2-139, the final syllable being acute by the suffix). **havyaḥ** (root *hve̐ śabde*; the semivowel *v* gives *u* as the "former form" by *bahulaṃ chandasi* — Pā. Sū. 6-1-34 (zoom-checked); the suffix *yat* after a root ending in a vowel, *ac̄o yat* — अचो यत् — Pā. Sū. 3-1-91 as printed [sic: the last two digits are a clear 9 and ∩ = 1; the usual number is 3-1-97]; *guṇa* by *sārvadhātukārdhadhātukayoḥ* — सार्वधातुकार्धधातुकयोः — Pā. Sū. 7-3-84; *av* in place of *o* by *dhātos tannimittasyaiva* — धातोस्तन्निमित्तस्यैव — Pā. Sū. 6-1-80, with the companion rule *vānto yi pratyaye* — Pā. Sū. 6-1-79; the initial accent, because *yato nāvaḥ* — यतो नावः — Pā. Sū. 6-1-213 would apply only to *nau + yat*, not here). Rik 2 ends at the close of this page (*|| 2 ||*).
 
-### Rik 33.3 (pp. 11–14, PDF 25–28)
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 11; Saṃhitā accents as printed; Pada unaccented. Svarita marks stand over *va* of "sarva" and over *ra* of "-rasakta" as read from the strokes; where a conjunct carries a repha the stroke was placed on the vowel-bearing consonant.)*
 
@@ -462,7 +413,7 @@ The grammar of Rik 1 runs on from p. 5 through p. 7 in Kannada prose, with the s
 
 **Vyākaraṇa-prakriyā** *(p. 14, grammar page — noted briefly)*: **sarvasenaḥ** — *sarva* belongs to the *uñchādi* group, so it is final-acute by *uñchādīnāṃ ca* — उञ्छादीनां च — Pā. Sū. 6-1-160; *ina* = master; *inena saha vartate iti senā*, a *bahuvrīhi*, with *sa* for *saha* by *vopasarjanasya* — वोपसर्जनस्य — Pā. Sū. 6-3-82; then *sarvā senā yasya saḥ*, the case-ending of the first member elided by *supo dhātuprātipadikayoḥ* — सुपो धातुप्रातिपदिकयोः — Pā. Sū. 2-4-71. Because *sarvasya supi* — सर्वस्य सुपि — Pā. Sū. 6-1-191 gives *sarva* the first-syllable accent before a *sup* ending, the page asks how this applies once the ending is elided; it cites the Kāśikā-author that the accent comes by *pratyayalakṣaṇa* — *pratyayalope pratyayalakṣaṇam* — प्रत्ययलोपे प्रत्ययलक्षणम् — Pā. Sū. 1-1-62 — and explains that the prohibition *na lumatāṅgasya* — न लुमताङ्गस्य — Pā. Sū. 1-1-63 does not obstruct, and that the "seventh case" in accent-rules means "ending in …", i.e. applies to words in a *subanta*. After the *bahuvrīhi* the first-member accent supervenes and the same accent remains.
 
-### Rik 33.3 — Vyākaraṇa-prakriyā, continued (pp. 15–16, PDF 29–30; grammar pages, noted briefly)
+### Printed p. 15
 
 Kannada prose with sūtras quoted; the numerals are small; those given were re-read on the better scan, and a bracketed question mark marks any that stay unsettled.
 
@@ -473,7 +424,8 @@ Kannada prose with sūtras quoted; the numerals are small; those given were re-r
 - **coṣkūyamāṇaḥ** (p. 16): root *skui āpravaṇe*; *yaṅ* in the sense of repetition or intensity after a root with one vowel and an initial consonant (*dhātor ekāco halādeḥ kriyāsamabhihāre yaṅ* — Pā. Sū. 3-1-22), lengthening (*akṛtsārvadhātukayor dīrghaḥ* — Pā. Sū. 7-4-25), doubling (*sanyaṅoḥ* — Pā. Sū. 6-1-9), shortening of the reduplicate (*hrasvaḥ* — Pā. Sū. 7-4-59), the first *s* of the doubled *skū* lost (*śarpūrvāḥ khayaḥ* — Pā. Sū. 7-4-61), *k* of the reduplicate → *c* (*kuhoś cuḥ* — Pā. Sū. 7-4-62), *guṇa* of the reduplicate (*guṇo yaṅluktoḥ* — Pā. Sū. 7-4-82), *s* → *ṣ* by the list *suṣāmādiṣu ca* (Pā. Sū. 8-3-98), *śānac* for *laṭ* (*laṭaḥ śatṛśānacau* — Pā. Sū. 3-2-124), *a + o* → single *o* (*ato guṇe* — Pā. Sū. 6-1-97), the augment *muk* (*āne muk* — Pā. Sū. 7-2-82), *n*-substitution (*aṭkupvāṅnumvyavāye 'pi* — Pā. Sū. 8-4-2) giving *coṣkūyamāṇa*; the *śānac* ending is unaccented (*tāsyanudāttenṅidadupadeśāt…*, Pā. Sū. 6-1-186), so the root accent stays.
 - **bhūḥ**: root *bhū sattāyām*, *luṅ*, *sic*; the augment *aṭ* is barred when *mā* is connected (*na māṅyoge*); the *luk* of *sic* by *gātisthāghupābhūbhyaḥ sicaḥ parasmaipadeṣu* — गातिस्थाघुपाभूभ्यः सिचः परस्मैपदेषु — Pā. Sū. 2-4-77; *itaś ca* — इतश्च — Pā. Sū. 3-4-100 drops the *i* of the ending; *ru* and *visarga*. Rik 3 ends at this point (*|| 3 ||*).
 
-### Rik 33.4 (p. 16 onwards, PDF 30–)
+### Printed p. 16
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 16; Saṃhitā accents as printed; Pada unaccented; the last word is divided across two lines in the print: *prēti-mīyuḥ*)*
 
@@ -485,7 +437,7 @@ Kannada prose with sūtras quoted; the numerals are small; those given were re-r
 
 *(Reading note: the Saṃhitā text of the second line is read as printed — *viṣuṇak te* — the second word being a single printed unit "ವಿಷುಣಕ್ತೇ"; the Pada on the next page will show how the print divides it. The Saṃhitā is **not** completed with the Pada here; Rik 4's Pada, bhāṣya and the rest follow from p. 17 and are not yet written.)*
 
-### Rik 33.4 (continued) — Pada-pāṭha, bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics (pp. 17–20, PDF 31–34)
+### Printed p. 17
 
 **Pada-pāṭha** *(p. 17)* — this settles the reading noted under the Saṃhitā: *viṣuṇak te* is *viṣuṇak | te*.
 
@@ -535,7 +487,7 @@ Kannada prose with sūtras quoted; the numerals are small; those given were re-r
 
 **Vyākaraṇa-prakriyā** *(p. 20, grammar page — noted briefly)*: **vadhīḥ** — root *han hiṃsāgatyoḥ*, *luṅ*, *tip*; the *i* of the *parasmaipada* ending is lost by *itaś ca* — इतश्च — Pā. Sū. 3-4-100; *cli* in place of *śap* by *cli luṅi* — च्लि लुङि — Pā. Sū. 3-1-43; *sic* for *cli* by *cleḥ sic* — च्लेः सिच् — Pā. Sū. 3-1-44; *vadha* for *han* in *luṅ* by *luṅi ca* — लुङि च — Pā. Sū. 2-4-43; the *a* of *vadha* dropped by *ato lopaḥ* — अतो लोपः — Pā. Sū. 6-4-48 (the print, in the Veda-bhāṣya, cites this as "*ātolopaḥ*", which the author says is a slip — *pramādikavāgi*); the optional *vṛddhi* by *ato halādeḥ laghoḥ* — अतो हलादेर्लघोः — Pā. Sū. 7-2-7, and its non-occurrence because of the *sthānivadbhāva* rule *acaḥ parasmin pūrvavidhau* — अचः परस्मिन्पूर्वविधौ — Pā. Sū. 1-1-57; the augment *iṭ* by *asti-sico 'pṛkte* — अस्तिसिचोऽपृक्ते — Pā. Sū. 7-3-96, the *īṭ*; the *s* lost by *iṭa īṭi* — इट ईटि — Pā. Sū. 8-2-28; the *pūrvatrāsiddham* — पूर्वत्रासिद्धम् — Pā. Sū. 8-2-1 does not make the loss of *s* "unseen"; the augment *aṭ* is Vedic and does not appear; the augments *iṭ* and *īṭ* are unaccented (*āgamā anudāttāḥ*), so the root's accent remains.
 
-### Rik 33.4 — Vyākaraṇa-prakriyā, continued (pp. 21–22, PDF 35–36; grammar pages, noted briefly)
+### Printed p. 21
 
 - **ghanena ekaḥ** (p. 21): the Saṃhitā keeps the vowels unchanged — *īṣākṣādiṣu chandasi prakṛtibhāvamātram* — ईषाक्षादिषु छन्दसि प्रकृतिभावमात्रम् — "in the Veda the compounds *īṣā-akṣa* and the like keep their natural form only" (Pā. Sū. 6-1-127, vārtika 2, as printed here and on p. 17); *mātram* excludes shortening as well as *guṇa*. The nasalisation in *ghanena* [the print marks the *e* with the nasal sign] is Vedic and is not produced by a sūtra of Pāṇini but belongs to the Prātiśākhya process.
 - **upaśākebhiḥ**: *upaśaktaṃ kurvanti*, root *śakḷ śaktau*, causative *ṇic* by *hetumati ca* — हेतुमति च — Pā. Sū. 3-1-26; *vṛddhi* of the penultimate by *ata upadhāyāḥ* — अत उपधायाः — Pā. Sū. 7-2-116; suffix *ac* of the *pacādi* class (*nandigrahipacādibhyo lyuṇinyacaḥ* — Pā. Sū. 3-1-134); loss of *ṇi* by *ṇer aniṭi* — णेरनिटि — Pā. Sū. 6-4-51; final acute by *thāthaghañktājabitrakāṇām* — थाथघञ्क्ताजबित्रकाणाम् — Pā. Sū. 6-2-144.
@@ -544,7 +496,8 @@ Kannada prose with sūtras quoted; the numerals are small; those given were re-r
 - **pretim**: *pra* + root *iṇ* + *ktin*, *guṇa*; the preverb keeps its accent by *tādau ca niti kṛtyatau* — Pā. Sū. 6-2-50.
 - **īyuḥ** (p. 22): root *iṇ gatau*, *liṭ*, *jhi* replaced by *us* (*parasmaipadānāṃ ṇalatusustha-lathusaṇalvamāḥ* — Pā. Sū. 3-4-82); doubling by *liṭi dhātor anabhyāsasya* — Pā. Sū. 6-1-8; *iṇo yaṇ* — Pā. Sū. 6-4-81 gives *y* for the second *i*, but a doubling-condition sūtra *dvirvacane 'ci* — Pā. Sū. 1-1-59 makes the replaced *i* count as present for doubling; lengthening of the reduplicate by *dīrgha iṇaḥ kiti* — दीर्घ इणः किति — Pā. Sū. 7-4-69; *ī + y + us*, *ru*, *visarga*: *īyuḥ*. Rik 4 ends here (*|| 4 ||*).
 
-### Rik 33.5 (pp. 22–24, PDF 36–38)
+### Printed p. 22
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 22; Saṃhitā accents as printed; Pada unaccented. The word *yajvabhiḥ*: at 658 dpi its subscript is the same *-va* form as in *ayajvānaḥ* in the same line, so *jva* is settled; the old Devanagari had an extra *va* in *vavṛjus*, corrected to the print's *vavṛjus ta*.)*
 
@@ -580,7 +533,7 @@ Kannada prose with sūtras quoted; the numerals are small; those given were re-r
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 24** — **parācit śīrṣā** = *parāṅmukhā*: "turning (bending) their heads, and looking backwards, they fled — such is the sense." — **āyajvānaḥ yajvabhiḥ spardhamānāḥ** — "those who do not sacrifice (that is, the *dasyus*, *rākṣasas*, and the like), contending with those who sacrifice (those who please the gods, Indra and the others, by invoking them at the sacrifice)." — **adhamaḥ** = *dhmā śabdāgnisaṃyogayoḥ*: "the root *dhmā* means blowing for kindling a fire, or blowing forcibly so that a sound results (as with a conch and the like). Therefore *adhamaḥ* means: you drove them off, making them flee, by roaring and other sounds, with the breath of your mouth." — **harivaḥ** = *harī asya staḥ iti harivān*: "Indra, who has two horses named Hari." — **avratān** = "those who have not performed vows such as the performance of sacrifice — the dasyus and the like." — **rodasyoḥ** = *dyāvāpṛthivyoḥ* "from the earth and the mid-region" *(the entry continues on p. 25)*.
 
-### Rik 33.5 — Vyākaraṇa-prakriyā (pp. 25–26, PDF 39–40; grammar pages, noted briefly)
+### Printed p. 25
 
 Kannada prose with sūtras quoted; the numerals are small; those given were re-read on the better scan (zoomed) and "no number printed" means the page gives the sūtra name without a number.
 
@@ -592,7 +545,8 @@ Kannada prose with sūtras quoted; the numerals are small; those given were re-r
 - **avratān**: *na vidyate vrataṃ yeṣāṃ te*; final-acute of the second member after *nañ* by *nañsubhyām* — नञ्सुभ्याम् — Pā. Sū. 6-2-172; *n* → *ru* after the long *ā* before a vowel in the Saṃhitā (*dīrghād aṭi samānapāde* — no number printed on p. 26) with a nasalised *ā* by *ato 'ṭi nityam* — अतोऽटि नित्यम् — Pā. Sū. 8-3-3 (zoom-checked).
 - **adhamaḥ**: root *dhmā śabdāgnisaṃyogayoḥ*, *laṅ*, *sip*, *śap*; *dhama* for *dhmā* by *pāghrādhmāsthāmnādāṇdṛśyartisartiśadasadāṃ pibajighradhamatiṣṭhamanayacchapaśyarcchadhauśīyasīdāḥ* — Pā. Sū. 7-3-78 (zoom-checked); *ru*, *visarga*. Rik 5 ends here (*|| 5 ||*).
 
-### Rik 33.6 (pp. 26–30, PDF 40–44)
+### Printed p. 26
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 26; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -654,7 +608,7 @@ Kannada prose with sūtras quoted; the numerals are small; those given were re-r
 
 **Vyākaraṇa-prakriyā** *(p. 30, grammar page — noted briefly)*: **ayuyutsan** — root *yudha saṃprahāre*; the form is explained as *yoddhum icchan*, "wishing to fight"; the wishers are the followers of Vṛtra, who are the agents of both *iṣ* and *yudh*; the *san* suffix in the sense of "wishing" comes after a root whose agent is the same as that of the wishing (*dhātoḥ karmaṇaḥ samānakartṛkād icchāyāṃ vā* — धातोः कर्मणः समानकर्तृकादिच्छायां वा — Pā. Sū. 3-1-7, as printed); then *yudh + sa*, with *sanyaṅoḥ* — सन्यङोः — Pā. Sū. 6-1-9 [?] for the doubling; the page breaks off in the discussion of the doubling.
 
-### Rik 33.6 — Vyākaraṇa-prakriyā, continued (pp. 31–33, PDF 45–47; grammar pages, noted briefly)
+### Printed p. 31
 
 Kannada prose with sūtras quoted; numerals re-read on the better scan (zoomed on pp. 31–33).
 
@@ -668,7 +622,8 @@ Kannada prose with sūtras quoted; numerals re-read on the better scan (zoomed o
 - **pravadbhiḥ** (p. 33): root *vana paṇa sambhaktau* after *pra*; *kvip*; the nasal lost by *gamaḥ kvau* — Pā. Sū. 6-4-40 (with the vārtika "*gamādīnām iti vaktavyam*"); *n* lost; the augment *tuk* by *hrasvasya piti kṛti tuk* — ह्रस्वस्य पिति कृति तुक् — Pā. Sū. 6-1-71: *pravat*; *bhis*; first-member accent by *gatikārakopapadāt kṛt*.
 - **citayantaḥ**: root *citī saṃjñāne*; causative *ṇic* by *hetumati ca* — Pā. Sū. 3-1-26; *guṇa* of the penultimate would be expected by *pugantalaghūpadhasya ca* — पुगन्तलघूपधस्य च — Pā. Sū. 7-3-86, but "all rules are optional in the Veda" (*sarve vidhayaś chandasi vikalpyante*); the augment's non-universality (*anityam āgamaśāsanam*) is also cited; then *laṭ*, *śatṛ*, *śap*, *guṇa* → *ay*; the augment *num* by *ugidacāṃ sarvanāmasthāne 'dhātoḥ* — उगिदचां सर्वनामस्थानेऽधातोः — Pā. Sū. 7-1-80 as printed [sic? zoom-checked: the tens digit is the 8-shape, as in 7-3-86 two lines above; the usual number is 7-1-70]; *ru* and *visarga*. Rik 6 ends here (*|| 6 ||*).
 
-### Rik 33.7 (pp. 33–36, PDF 47–50)
+### Printed p. 33
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 33; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -678,7 +633,7 @@ Kannada prose with sūtras quoted; numerals re-read on the better scan (zoomed o
 > *tvam etā́n rudató jákṣataś cā́yodhayo rájasa indra pāré |*
 > *ávādaho divá ā dásyum uccā́ prá sunvatáḥ stuvatáḥ śáṃsam āvaḥ || 7 ||*
 
-### Page 34
+### Printed p. 34
 
 **Pada-pāṭha** *(p. 34)*
 
@@ -698,7 +653,7 @@ Kannada prose with sūtras quoted; numerals re-read on the better scan (zoomed o
 
 **Pratipadārtha** *(pp. 34–35)* — "**he indra** — O Indra; **tvam** — you; **rudataḥ** — weeping (those who are weeping); **jakṣataś ca** — or laughing (those who are laughing); **etān** — these rākṣasas, followers of Vṛtra; **rajasaḥ pāre** — at the edge of the mid-region; **ayodhayaḥ** — you have fought; **dasyum** — (and) the thief Vṛtra; **divaḥ ā** — dragging him from the mid-region; **uccā** — completely; **avādahaḥ** — you have burned to ashes. (Thereafter)
 
-### Page 35
+### Printed p. 35
 
 **sunvataḥ** — of the one pressing the soma-juice; **stuvataḥ** — of the one reciting praises (the sacrificer); **śaṃsam** — the praise; **pra āvaḥ** — you have protected well (made it true to its meaning)."
 
@@ -710,11 +665,11 @@ Kannada prose with sūtras quoted; numerals re-read on the better scan (zoomed o
 
 **Vyākaraṇa-prakriyā** *(pp. 35–36, grammar pages — noted briefly; numerals zoom-checked)*: **rudataḥ** — root *rudir aśruvimocane*; *laṭ* replaced by *śatṛ*; *śap* elided by *adiprabhṛtibhyaḥ śapaḥ* — अदिप्रभृतिभ्यः शपः (*adiprabhṛtibhyaḥ śapaḥ*) — Pā. Sū. 2-4-72; *tāsyanudāttenṅid…* does not make the *lasārvadhātuka* *śatṛ* unaccented, so the suffix accent stays and *rudat* is final-acute; then the accusative plural *śas*, acute by *śatur anumo nadyajādī* — शतुरनुमो नद्यजादी (*śatur anumo nadyajādī*) — Pā. Sū. 6-1-173 (a final-acute stem in *śatṛ* without the augment *num* makes a following *nadī* ending or vowel-initial case-ending acute)
 
-### Page 36
+### Printed p. 36
 
 (the explanation continues: "… the *śas* is acute"). — **jakṣataḥ** — root *jakṣa bhakṣahasanayoḥ*, *laṭ*, *śatṛ*, *śap* elided as before; *jakṣityādayaḥ ṣaṭ* — जक्षित्यादयः षट् (*jakṣityādayaḥ ṣaṭ*) — Pā. Sū. 6-1-6: *jakṣ* and the six roots beginning with *jāgṛ* (the *bahuvrīhi* "*ādir yeṣāṃ te*" read as *tadguṇasaṃvijñāna*, so that *jakṣ* itself is included) are called *abhyasta*; then *abhyastānām ādiḥ* — अभ्यस्तानामादिः (*abhyastānām ādiḥ*) — Pā. Sū. 6-1-189 makes the first syllable acute before a vowel-initial *lasārvadhātuka* without *iṭ*. — **sunvataḥ** — root *ṣuñ abhiṣave*; *dhātvādeḥ ṣaḥ saḥ* — धात्वादेः षः सः (*dhātvādeḥ ṣaḥ saḥ*) — Pā. Sū. 6-1-64; *laṭ*–*śatṛ*; *svādibhyaḥ śnuḥ* — स्वादिभ्यः श्नुः (*svādibhyaḥ śnuḥ*) — Pā. Sū. 3-1-73; *huśnuvoḥ sārvadhātuke* — हुश्नुवोः सार्वधातुके (*huśnuvoḥ sārvadhātuke*) — Pā. Sū. 6-4-87 gives *yaṇ* (*u* → *v*); genitive singular *ṅas*; ending acute by *śatur anumaḥ*. — **stuvataḥ** — root *ṣṭuñ stutau*; *ṣ* → *s*, and the *ṭ* goes by *nimittāpāye naimittikasyāpy apāyaḥ*; *śap* elided (*adādi*); *aci śnudhātubhruvāṃ yvor iyaṅuvaṅau* — अचि श्नुधातुभ्रुवां य्वोरियङुवङौ (*aci śnudhātubhruvāṃ yvor iyaṅuvaṅau*) — Pā. Sū. 6-4-77 gives *uvaṅ*: *stuvat*; *ṅas* acute as before. Rik 7 ends here (*|| 7 ||*).
 
-### Rik 33.8 (pp. 36–39, PDF 50–53)
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(first line at the foot of p. 36, second line on p. 37; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -724,7 +679,7 @@ Kannada prose with sūtras quoted; numerals re-read on the better scan (zoomed o
 > *cakrāṇā́saḥ parīṇáhaṃ pṛthivyā́ híraṇyena maṇínā śúmbhamānāḥ |*
 > *ná hinvānā́sas titirus tá indram pári spáśo adadhāt sū́ryeṇa || 8 ||*
 
-### Page 37
+### Printed p. 37
 
 **Pada-pāṭha** *(p. 37)*
 
@@ -746,7 +701,7 @@ Kannada prose with sūtras quoted; numerals re-read on the better scan (zoomed o
 
 **Pratipadārtha** *(pp. 37–38)* — "(**ye** — those followers of Vṛtra who) **pṛthivyāḥ** — for the earth; **parīṇaham** — a covering all round; **cakrāṇāsaḥ** — making; **hiraṇyena** — with ornaments of gold; **maṇinā** — with gem-set
 
-### Page 38
+### Printed p. 38
 
 ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they were growing; **te** — those rākṣasas; **indram** — Indra; **na titiruḥ** — could not conquer; **spaśaḥ** — those harassing rākṣasas; **sūryeṇa** — by means of the sun; **pari adadhāt** — (Indra) scattered and destroyed."
 
@@ -758,11 +713,11 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 
 **Vyākaraṇa-prakriyā** *(pp. 38–39, grammar pages — noted briefly; numerals zoom-checked)*: **cakrāṇāsaḥ** — root *(ḍu)kṛñ karaṇe*; *liṭ* in the present sense by *chandasi luṅlaṅliṭaḥ* — छन्दसि लुङ्लङ्लिटः (*chandasi luṅlaṅliṭaḥ*) — Pā. Sū. 3-4-6; *kānac* for *liṭ* by *liṭaḥ kānaj vā* — लिटः कानज्वा (*liṭaḥ kānaj vā*) — Pā. Sū. 3-2-106; doubling by *liṭi dhātor anabhyāsasya* — लिटि धातोरनभ्यासस्य (*liṭi dhātor anabhyāsasya*) — Pā. Sū. 6-1-8; *a* (with *r*) for the reduplicate's vowel by *ur at* — उरत् (*ur at*) — Pā. Sū. 7-4-55 as printed [sic: both digits are the 5-glyph, as in 7-1-50 below; the usual number is 7-4-66]; *halādiḥ śeṣaḥ*, *ścutva*, *yaṇ*: *cakrāna*, *n* → *ṇ*; *jas* takes *asuk* by *ājjaser asuk* — आज्जसेरसुक् (*ājjaser asuk*) — Pā. Sū. 7-1-50; *ru* and *visarga*; *kānac* is *cit*, so by *citaḥ* — चितः (*citaḥ*) — Pā. Sū. 6-1-163 the word is final-acute.
 
-### Page 39
+### Printed p. 39
 
 **parīṇaham** — *pari* + root *ṇaha bandhane* + *kvip*; *nahivṛtivṛṣivyadhirucisahitaniṣu kvau* — नहिवृतिवृषिव्यधिरुचिसहितनिषु क्वौ (*nahivṛtivṛṣivyadhirucisahitaniṣu kvau*) — Pā. Sū. 6-3-116 lengthens the first member before these roots ending in *kvip*; *aṭkupvāṅ…* — Pā. Sū. 8-4-2 gives *ṇ*; accusative singular *am*. — **pṛthivyāḥ** — *pratheḥ ṣivan saṃprasāraṇaṃ ca* — प्रथेः षिवन् संप्रसारणं च (*pratheḥ ṣivan saṃprasāraṇaṃ ca*) — Uṇ. Sū. 5-2-148 (as printed): root *pratha prakhyāne* + *ṣivan* with *saṃprasāraṇa* of the *r*: *pṛthiva*; being *ṣit*, *ṣidgaurādibhyaś ca* — षिद्गौरादिभ्यश्च (*ṣidgaurādibhyaś ca*) — Pā. Sū. 4-1-41 gives *ṅīṣ*; *yasyeti ca* (Pā. Sū., no number printed) drops the *a*; the *ī* of *ṅīṣ* is acute by the suffix accent; *ṅas*; *āṇ nadyāḥ* — आण्नद्याः (*āṇ nadyāḥ*) — Pā. Sū. 7-3-112 gives the augment *āṭ*; *āṭaś ca* (Pā. Sū., no number printed) gives *vṛddhi*; *yaṇ* comes in place of the acute *ī*; *udāttayaṇo halpūrvāt* — उदात्तयणो हल्पूर्वात् (*udāttayaṇo halpūrvāt*) — Pā. Sū. 6-1-174 makes the ending acute. — **hinvānāsaḥ** — root *hi gatau vṛddhau ca*; *tācchīlyavayovacanaśaktiṣu cānaś* — ताच्छील्यवयोवचनशक्तिषु चानश् (*tācchīlyavayovacanaśaktiṣu cānaś*) — Pā. Sū. 3-2-129 (*cānaś* in the agent sense for habit, age or ability: "those whose nature is to grow"); *svādibhyaḥ śnuḥ* — Pā. Sū. 3-1-73; *yaṇ* by *huśnuvoḥ…*; *jas* with *asuk*; *ru* and *visarga*. Rik 8 ends here (*|| 8 ||*).
 
-### Rik 33.9 (pp. 39–42, PDF 53–56)
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 39; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -774,7 +729,7 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 
 *(The print ends the first half with ॥.)*
 
-### Page 40
+### Printed p. 40
 
 **Pada-pāṭha** *(p. 40)*
 
@@ -794,7 +749,7 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 
 **Pratipadārtha** *(p. 40)* — "**indra** — O Indra; **yat** — when (**tvam** — you); **ubhe rodasī** — both earth and the mid-region; **mahinā** — by your power; **viśvataḥ sīm** — pervading all round; **pari abubhojīḥ** — you enjoyed everything (then); **amanyamānān** — the sacrificers who merely recite the mantras without knowing (their meaning); **abhimanyamānaiḥ** — with mantras that hold the conviction 'the performer of the sacrifice who belongs to me must be protected'; **dasyum** — the thief in the form of Vṛtra; **niḥ adhamaḥ** — you drove away."
 
-### Page 41
+### Printed p. 41
 
 **Bhāvārtha** *(p. 41)* — "O Indra, you are all-powerful and the protector of those who depend on you. By your greatness you pervade both the earth and the mid-region, and you enjoy the lordship of both worlds. Pleased with the mantras that praise you, saying of those performers of sacrifice who merely recite the mantras without knowing their meaning 'these are ours; they must be protected', you drove away the robber Vṛtra."
 
@@ -804,11 +759,11 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 
 **Vyākaraṇa-prakriyā** *(pp. 41–42, grammar pages — noted briefly; numerals zoom-checked)*: **abubhojīḥ** — root *bhuja pālanābhyavahārayoḥ* (protecting, eating); *laṅ*, *sip*; *bahulaṃ chandasi* — बहुलं छन्दसि (*bahulaṃ chandasi*) — Pā. Sū. 2-4-76 gives *ślu* (elision) of the *vikaraṇa* in the Veda, and by the word *bahulam* even after roots outside the *juhotyādi* class, so the *śnam* is elided here; doubling and the reduplicate operations by *ślau*; *guṇa* of the light penultimate: *bubhoj + s*; *bahulaṃ chandasi* — Pā. Sū. 7-3-97 gives the augment *īṭ*; *aṭ*, *ru*, *visarga*; the word is connected with *yat*, so the verb does not lose its accent. — **mahinā** — = *mahimnā*; *pṛthvādibhya imanij vā* — पृथ्वादिभ्य इमनिज्वा (*pṛthvādibhya imanij vā*) — Pā. Sū. 5-1-122 gives *imanic* optionally in the state- and action-senses after words of the *pṛthvādi* class: after *mahat*, *imanic*; *ṭeḥ* — टेः (*ṭeḥ*) — Pā. Sū. 6-4-155: before *iṣṭhan*, *imanic*, *īyasun* the *ṭi* of a *bha*-stem is dropped, so *at* goes:
 
-### Page 42
+### Printed p. 42
 
 *mah + iman = mahiman*; the ending *ṭā*; *allopo 'naḥ* — अल्लोपोऽनः (*allopo 'naḥ*) — Pā. Sū. 6-4-134 drops the *a* of *an* before *y*-initial or vowel-initial suffixes up to the one that prescribes *ka* (*prāg ivāt kaḥ* — प्रागिवात्कः (*prāg ivāt kaḥ*) — Pā. Sū. 5-3-70): *mahimnā*; the *a* of *imanic*, acute by the suffix accent, was dropped, so *anudāttasya ca yatrodāttalopaḥ* — अनुदात्तस्य च यत्रोदात्तलोपः (*anudāttasya ca yatrodāttalopaḥ*) — Pā. Sū. 6-1-161 makes the ending *ṭā* acute; the *m* is lost as a Vedic usage. — **amanyamānān** — *manyante jānanti iti manyamānāḥ*, "those who know"; root *mana jñāne*, *laṭ*, *śānac* by *laṭaḥ śatṛśānacau*; *divādibhyaḥ śyan* — दिवादिभ्यः श्यन् (*divādibhyaḥ śyan*) — Pā. Sū. 3-1-69; *man + ya + āna*, the augment *muk* by *āne muk*: *manyamāna*; accusative plural *manyamānān*; in the Saṃhitā *dīrghād aṭi samānapāde* gives *ru* for the *n*, and *atrānunāsikaḥ…* the nasalisation of the preceding vowel (neither sūtra is numbered in the print). Rik 9 ends here (*|| 9 ||*).
 
-### Rik 33.10 (pp. 42–46, PDF 56–60)
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 42; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -824,7 +779,7 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 
 > न । ये । दिवः । पृथिव्याः । अन्तम् । आपुः । न । मायाभिः । धनऽदाम् । परिऽअभूवन् ॥
 
-### Page 43
+### Printed p. 43
 
 > युजम् । वज्रम् । वृषभः । चक्रे । इन्द्रः । निः । ज्योतिषा । तमसः । गाः । अधुक्षत् ॥ १० ॥
 
@@ -845,7 +800,7 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 
 **Pratipadārtha** *(p. 43)* — "**ye** — (when Vṛtra, in the form of a cloud, had shut up the mid-region) which streams of water; **divaḥ** — from the mid-region; **pṛthivyāḥ** — of the earth; **antam** — the place; **na āpuḥ** — did not reach (and); **dhanadām** — the earth that gives wealth; **māyābhiḥ** — by works that make the crops grow; **na paryabhūvan** — did not spread and pervade (then); **vṛṣabhaḥ** — the one who makes the rain fall; **indraḥ** — Indra; **vajram** — the thunderbolt-weapon; **yujaṃ cakre** — took up in his hand; (afterwards) **jyotiṣā** — with the shining thunderbolt; **tamasaḥ** — from the dark cloud; **gāḥ** — those streams of water; **niḥ adhukṣat** — milked out completely (drove them out)."
 
-### Page 44
+### Printed p. 44
 
 **Bhāvārtha** *(p. 44)* — "(O Indra, you are the remover of the people's troubles.) Formerly the asura Vṛtra, in the form of a cloud, shut up the whole mid-region. He stopped all the streams of water that would come to the earth from the mid-region. All the crops that give wealth to people perished. There was no water even to drink. Then you took your thunderbolt in your hand. With its radiance you made the stream of water fall from the cloud, dark enough to pervade even the mid-region."
 
@@ -855,15 +810,15 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 
 **Vyākaraṇa-prakriyā** *(pp. 44–46, grammar pages — noted briefly; numerals zoom-checked)*: **divaḥ** — after *div*, the "genitive singular *jas*" [sic: as printed, for *ṅas*]; *ūḍidampadādyappumraidyubhyaḥ* — ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः (*ūḍidampadādyappumraidyubhyaḥ*) — Pā. Sū. 6-1-171: after *ūṭ*, *idam*, the substitutes *pad* etc. prescribed by *paddannomās…*, *ap*, *pum*, *rai*, *div* — one-syllabled and final-acute — a non-*sarvanāmasthāna* ending is acute.
 
-### Page 45
+### Printed p. 45
 
 **āpuḥ** — root *āplṛ vyāptau*, *liṭ*, *jhi*; *parasmaipadānāṃ ṇalatusus…* — Pā. Sū. 3-4-82 gives *us*; doubling; *halādiḥ śeṣaḥ*, applied by resort to the *jāti* view or by splitting the sūtra (*yogavibhāga*), drops the *p* of the reduplicate; *savarṇadīrgha*; *ru*, *visarga*; no total *anudātta* because of the connection with *yat*. — **paryabhūvan** — *bhū sattāyām*, the preverb *pari*, *luṅ* (as printed), third person plural; *ye* in the first foot is connected with *paryabhūvan* of the second: "for the reason stated in the first foot, *ye na dhanadāṃ māyābhiḥ paryabhūvan*" is the construction; so here too, owing to the connection with *yat*, there is no total *anudātta*. — **yujam** — root *yujir yoge*; *ṛtvigdadhṛksragdiguṣṇigañcuyujikruñcāṃ ca* — ऋत्विग्दधृक्स्रग्दिगुष्णिगञ्चुयुजिक्रुञ्चां च (*ṛtvigdadhṛksragdiguṣṇigañcuyujikruñcāṃ ca*) — Pā. Sū. 3-2-59: *kvin* after these roots, some operations coming by *nipātana*: *kvin* after *yaj* with *ṛtu* as upapada; doubling and final acute for *dhṛṣ*; *kvin* in the object-sense and *am* for *sṛj*; *kvin* in the object-sense for *diś*; *kvin* after *snih* with *ut*, the preverb's last letter dropped and *s* → *ṣ*; *kvin* after *añc* with a *sup*-ending upapada; and *kvin* after *yuj* without upapada — all established by *nipātana*. Accusative singular *am*: *yuj + am*; *yujer asamāse* — युजेरसमासे (*yujer asamāse*) — Pā. Sū. 7-1-71 would give *num* to *yuj* outside a compound before a *sarvanāmasthāna* ending, but by the paribhāṣā *anityam āgamaśāsanam* the *num* does not come. — **adhukṣat** — root *duha prapūraṇe*, *luṅ*–*tip*; *cli luṅi* — च्लि लुङि (*cli luṅi*) — Pā. Sū. 3-1-43; *śala igupadhād aniṭaḥ ksaḥ* — शल इगुपधादनिटः क्सः (*śala igupadhād aniṭaḥ ksaḥ*) — Pā. Sū. 3-1-45: after a root ending in a *śal* sound (*ś ṣ s h*), with *i*/*u*/*ṛ* penultimate and without *iṭ*, *cli* is replaced by *ksa*; the *aṭ* augment: *aduh + sa + t*; *dāder dhātor ghaḥ* — दादेर्धातोर्घः (*dāder dhātor ghaḥ*) — Pā. Sū. 8-2-32, read as *dādeḥ dhātoḥ ghaḥ*, with *hoḍhaḥ* bringing down *haḥ*, and *jhali*, *padasya*, *ante* continued; *dādeḥ* is repeated (*āvṛtti*, "saying twice what was said once", as *kamalāni kamalāni* means "fine lotuses"), so "*dādeḥ*" means "a root beginning with *d* at the time of instruction"; some repeat *dhātoḥ* instead; thus, before a *jhal* and at the end of a word, the *h* of a root beginning with *d* at the time of instruction is replaced by *gh*
 
-### Page 46
+### Printed p. 46
 
 — so *gh*: *adugh + s + t*; *ekāco baśo bhaṣ jhaṣantasya sadhvoḥ* — एकाचो बशो भष् झषन्तस्य स्ध्वोः (*ekāco baśo bhaṣ jhaṣantasya sadhvoḥ*) — Pā. Sū. 8-2-37 (here printed 8-2-37): before *s* or *dhv*, and at the end of a word, the *baś* (*b g ḍ d*) of a one-vowelled root-part ending in a *jhaṣ* is replaced by the *bhaṣ* (*bh gh ḍh dh*); here *s* follows, *dugh* is treated as one-vowelled by *vyapadeśivadbhāva*, and it ends in a *jhaṣ*, so its *baś* *d* becomes *dh*: *adhugh-s-t*; *k* for *gh* by *cartva*; *ādeśapratyayayoḥ* — आदेशप्रत्यययोः (*ādeśapratyayayoḥ*) — Pā. Sū. 8-3-59 gives *ṣ* for *s*: *adhukṣat*. In the Saṃhitā the *bhaṣ* change does not come, by Vedic usage, i.e. there is no *dh*. Rik 10 ends here (*|| 10 ||*).
 
-### Rik 33.11 (pp. 46–51, PDF 60–65)
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 46; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -883,7 +838,7 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 *anu | svadhām | akṣaran | āpaḥ | asya | avardhata | madhye | ā | nāvyānām |*
 *sadhrīcīnena | manasā | tam | indraḥ | ojiṣṭhena | hanmanā | ahan | abhi | dyūn || 11 ||*
 
-### Page 47
+### Printed p. 47
 
 **Sāyaṇa-bhāṣya** *(p. 47, in full; numerals zoom-checked)*
 
@@ -897,7 +852,7 @@ ornaments; **śumbhamānāḥ** — shining; **hinvānāsaḥ** — though they 
 
 **Bhāvārtha** *(pp. 47–48)* — "In the sacrifice, even while the currents of the rivers flowed so abundantly — for the increase of rice and other grains that please Indra — that one could move about on them only by boat, Vṛtra grew in the midst of those currents.
 
-### Page 48
+### Printed p. 48
 
 Then Indra, noting the mind of that one which followed himself, killed that Vṛtra with his strong and destructive thunderbolt."
 
@@ -910,7 +865,7 @@ Then Indra, noting the mind of that one which followed himself, killed that Vṛ
 > चक्राथे हि सध्र्य१ङ्नाम भद्रं सध्रीचीना वृत्रहणा उत स्थः ॥ (ऋ. सं. १-१०८-३)
 > सध्रीचीना पथ्या३ सा विषूची महद्देवानामसुरत्वमेकम् ॥ (ऋ. सं. ३-५५-१५)
 
-### Page 49
+### Printed p. 49
 
 > सध्रीचीना यातवे प्रेमजीगः सुदिनेव पृक्ष आतंसयेथे ॥ (ऋ. सं. १०-१०६-१)
 
@@ -926,17 +881,17 @@ Then Indra, noting the mind of that one which followed himself, killed that Vṛ
 
 **Vyākaraṇa-prakriyā** *(pp. 49–51, grammar pages — noted briefly; numerals zoom-checked)*: **nāvyānām** — *nāvā tāryāḥ nāvyāḥ, teṣām*, "fit to be crossed by a boat"; *nauvayodharmaviṣamūlamūlasītātulābhyas tāryatulyaprāpyavadhyānāmyasamasamitasaṃmiteṣu* — नौवयोधर्मविषमूलमूलसीतातुलाभ्यस्तार्यतुल्यप्राप्यवध्यानाम्यसमसमितसंमितेषु (*nauvayodharmaviṣamūlamūlasītātulābhyas tāryatulyaprāpyavadhyānāmyasamasamitasaṃmiteṣu*) — Pā. Sū. 4-4-91: after *nau* in the instrumental, *yat* in the sense "which can be crossed"; after *vayas* in the instrumental, *yat* in the sense "equal" (the word is used only of a friend, not of an enemy); likewise after *dharma*, *viṣa*, *mūla*, *mūlya*, *sītā*, *tulā* in the senses *prāpya*, *vadhya*, *ānāmya*, *sama*, *samita*, *saṃmita*: *mūla* is the capital a merchant invests, *ānāmya* the share he keeps for himself, i.e. profit; whatever money one gives, so much is "*mūlya*" in common usage; *sītā* is the tip of the plough, and "agreeing with it" means levelled, without pits and mounds; *saṃmita* means well weighed. With *yat* after *nau*: *nau + ya*; *vānto yi pratyaye* — वान्तो यि प्रत्यये (*vānto yi pratyaye*) — Pā. Sū. 6-1-72 as printed [sic: a flat-footed 7 and a curled 2, zoom-checked; the bhāṣya on p. 47 prints 6-1-79, the usual number] gives *av*/*āv* for *o*/*au* before a *y*-initial suffix: *āv*; *yato 'nāvaḥ* — यतोऽनावः (*yato 'nāvaḥ*) — Pā. Sū. 6-1-213: a two-vowelled word ending in the suffix *yat*, not after *nau*, has initial acute; when the *nañ* goes with the verb it is a *prasajya-pratiṣedha*, when with the second member a *paryudāsa*; since "other than the word *nau*" is a *paryudāsa*, no initial acute comes here, and by *titsvaritam* a *svarita* comes. — **sadhrīcīnena** — *saha añcati iti sadhryañc*; by *ṛtvigdadhṛk…* *kvin* after the root *añc* with a *sup*-ending upapada; *sahasya sadhriḥ* — सहस्य सध्रिः (*sahasya sadhriḥ*) — Pā. Sū. 6-3-95: *sadhri* for *saha* before *añc* ending in *v*-suffix or a suffix that is not heard; *sadhri + añc*, *yaṇ*: *sadhryañc* (the printed p. 50 begins inside this gloss on Pā. Sū. 6-3-95);
 
-### Page 50
+### Printed p. 50
 
 (*sadhrīcīnena*, continued) *aniditāṃ hala upadhāyāḥ kṅiti* — अनिदितां हल उपधायाः क्ङिति (*aniditāṃ hala upadhāyāḥ kṅiti*) — Pā. Sū. 6-4-24 drops the *n*; *vibhāṣāñcer adikstriyām* — विभाषाञ्चेरदिक्स्त्रियाम् (*vibhāṣāñcer adikstriyām*) — Pā. Sū. 5-4-8: *kha* optionally in the self-sense after a stem ending in *añc*, when not denoting a direction and not feminine; *āyaneyīnīyiyaḥ…* — Pā. Sū. 7-1-2 gives *īn* for it: *sadhryac + īna*; *acaḥ* — अचः (*acaḥ*) — Pā. Sū. 6-4-138 drops the *a* of *añc* (already without its *n*), a part of the *bha*-stem; *cau* — चौ (*cau*) — Pā. Sū. 6-3-138 lengthens the preceding *aṇ* before *añc* thus reduced: *sadhrīcīna*; by the vārtika *āyannādiṣūpadeśivadbhāvo vaktavyaḥ* — आयन्नादिषूपदेशिवद्भावो वक्तव्यः (*āyannādiṣūpadeśivadbhāvo vaktavyaḥ*) — Pā. Sū. 7-1-2-1, the *īn* substitute counts as present at the time of instruction, so the *ī* is acute by the suffix accent; without this, after the initial acute had come with the naming of the suffix, the substitute coming in the place of an accentless consonant such as *kh* would be accentless, and a syllable without accent cannot be pronounced; so the undesired accent of *anudāttaṃ padam ekavarjam* would have to come.
 
 **ojiṣṭhena** (p. 50) — *ojas* is an *as*-final word: *tejaḥ asya asti*; *asmāyāmedhāsrajo viniḥ* — अस्मायामेधास्रजो विनिः (*asmāyāmedhāsrajo viniḥ*) — Pā. Sū. 5-2-121: by *as* an *as*-final stem is meant; after it and after *māyā*, *medhā*, *sraj*, *vin* in the sense "who has it": *ojasvin*; *atiśāyane tamabiṣṭhanau* — अतिशायने तमबिष्ठनौ (*atiśāyane tamabiṣṭhanau*) — Pā. Sū. 5-3-55 gives *iṣṭhan* in the sense of excess: *ojasvin + iṣṭha*; *vinmator luk* — विन्मतोर्लुक् (*vinmator luk*) — Pā. Sū. 5-3-65: before *iṣṭhan*, *īyasun*, *vin* and *matup* are elided; *ojas + iṣṭha*; *ṭeḥ* — टेः (*ṭeḥ*) — Pā. Sū. 6-4-155 drops the *ṭi* (*as*): *ojiṣṭha*; *iṣṭhan* is *nit*, so *ñnity ādir nityam* — ञ्नित्यादिर्नित्यम् (*ñnity ādir nityam*) — Pā. Sū. 6-1-197 gives initial acute. — **hanmanā** — *hana hiṃsāgatyoḥ*; *hanyate 'nena iti hanma*; *anyebhyo 'pi dṛśyante* — अन्येभ्योऽपि दृश्यन्ते (*anyebhyo 'pi dṛśyante*) — Pā. Sū. 3-2-75: the suffixes *manin*, *kvanip*, *vanip*, *vic* come after other roots too; *manin* after *han* is *nit*, so the beginning is acute; here *manin* in the instrument sense; instrumental *ṭā*: *hanman + ā*; in *hanm-* the conjunct *nm* ends in *m*, and *an* follows; *na saṃyogād vamantāt* — न संयोगाद्वमन्तात् (*na saṃyogād vamantāt*) — Pā. Sū. 6-4-137: the *a* of *an* after a conjunct ending in *v*
 
-### Page 51
+### Printed p. 51
 
 or *m* is not elided; so the loss of *a* by *allopo 'naḥ* — अल्लोपोऽनः (*allopo 'naḥ*) — Pā. Sū. 6-4-134 does not come. Rik 11 ends here (*|| 11 ||*).
 
-### Rik 33.12 (pp. 51–55, PDF 65–69)
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 51; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -966,13 +921,13 @@ or *m* is not elided; so the loss of *a* by *allopo 'naḥ* — अल्लो�
 
 **Translation:** "*Ilībiśasya* — belonging to Vṛtra, who lies in a hole (*bila*) of the earth (*ilā*) — '*ilābilaśayasya*', says Yāska (Ni. 6-19). *Dṛḷhā* — the abundant waters, made firm, held back by the asura — Indra *ni avidhyat*, pierced thoroughly. Or: he thoroughly pierced the strong (*dṛḷhāni*) armies. After that, he *vi abhinat* — struck in various ways — Vṛtra, *śṛṅgiṇam* — furnished with weapons like the horns of cows, buffaloes and the like — *śuṣṇam*, the drier-up of the world. O Maghavan, Indra endowed with wealth, with all of your *yāvat taraḥ*, whatever speed there is, and *yāvad ojaḥ*, whatever strength there is — endowed with all of that you *avadhīḥ*, killed, with the vajra the enemy Vṛtra, *pṛtanyum*, wishing for *pṛtanā*, battle." (The grammatical tail: *avidhyat* — root *vyadh*, *saṃprasāraṇa* before *śyan* by *grahijyā…*; when the verb loses its accent by *tiṅ atiṅaḥ*, the augment *a* becomes *svarita* in the Saṃhitā by *udāttasvaritayor yaṇaḥ…*; *ilībiśasya* — the intended form and accent by the *pṛṣodarādi* class; *dṛḷhā* — *dṛḍha* from *dṛṃh* in the *niṣṭhā* by *dṛḍhaḥ sthūlabalayoḥ*, Pā. Sū. 7-2-20, irregular; *śi* dropped by *śeś chandasi bahulam*; *abhinat* — root *bhidir*, *śnam*, loss of *i* by *itaś ca* and of *t* by *halṅyābbhyaḥ*; *śuṣṇam* — "it dries", suffix *na* by *tṛṣiśuṣirasibhyaḥ kit*, U. Sū. 3-12, initial acute by the continued *nit*; *avadhīḥ* — *vadha* for *han* by *luṅi ca*; *pṛtanyum* — *kyac* after *pṛtanā*, loss of the final by *kavyadhvarapṛtanasya…*, the suffix *u* by *kyāc chandasi*.)
 
-### Page 52
+### Printed p. 52
 
 *(The bhāṣya from "तत ऊर्ध्वं" and its grammatical tail stand on p. 52.)*
 
 **Pratipadārtha** *(p. 52)* — "**ilībiśasya** — of Vṛtra, who lay in the burrows of the earth (which are like caves); **dṛḷhā** — the strong armies (or the streams of water that had been held back); **indraḥ** — Indra; **ni avidhyat** — destroyed (made them flow freely); **śṛṅgiṇam** — furnished with weapons like the horns of animals; **śuṣṇam** — Vṛtra, who makes the earth dry; **vi abhinat** — struck well; **maghavan** — O Indra, possessed of riches; **yāvat taraḥ** — as much
 
-### Page 53
+### Printed p. 53
 
 speed; **yāvad ojaḥ** — as much strength (as there is, endowed with that speed and strength); **pṛtanyum** — wishing for battle and standing opposed; **śatrum** — Vṛtra; **vajreṇa** — with the thunderbolt-weapon; **avadhīḥ** — you killed."
 
@@ -994,7 +949,7 @@ speed; **yāvad ojaḥ** — as much strength (as there is, endowed with that sp
 - **taraḥ, ojaḥ** — "having speed, and having strength."
 - **maghavan** — *maghamiti dhananāmadheyaṃ maṃhater dānakarmaṇaḥ |* (Ni. 1-7, zoom-checked): "*magha* means wealth. Because he has wealth, Indra is called *maghavan*. In the Ṛgveda the word is generally used of Indra."
 
-### Page 54
+### Printed p. 54
 
 - **pṛtanyum** — "Since the word *pṛtanāḥ* is read among the forty-six words naming battle, beginning with *raṇaḥ*, *vivāk* (Ni. 3-9 as printed, zoom-checked), *pṛtanāḥ* means battle; *pṛtanyum* means one who wishes to fight, ready for battle and standing opposed."
 
@@ -1002,17 +957,17 @@ speed; **yāvad ojaḥ** — as much strength (as there is, endowed with that sp
 
 **dṛḷhā** — *dṛha dṛhi vṛddhau*, first class; an *idit* root, so *idito num dhātoḥ* — इदितो नुम् धातोः (*idito num dhātoḥ*) — Pā. Sū. 7-1-58 gives the augment *num*; *naś cāpadāntasya jhali* — नश्चापदान्तस्य झलि (*naś cāpadāntasya jhali*) — Pā. Sū. 8-3-24 makes the *n* an anusvāra; then the suffix *kta*; *dṛḍhaḥ sthūlabalayoḥ* — दृढः स्थूलबलयोः (*dṛḍhaḥ sthūlabalayoḥ*) — Pā. Sū. 7-2-20: *dṛḍha* is irregularly formed in the senses "stout" or "strong" — absence of *iṭ* before *kta*, *ḍh* for the *t*, loss of *h*, and loss of the *n* in this *idit* root are all *nipātana*; *śas*, for which *jaśśasoḥ śiḥ* gives *śi*, which is *sarvanāmasthāna*; *napuṃsakasya jhalacaḥ* — नपुंसकस्य झलचः (*napuṃsakasya jhalacaḥ*) — Pā. Sū. 7-1-72 gives *num*: *dṛḍhan + śi*; *sarvanāmasthāne cāsambuddhau* — सर्वनामस्थाने चासम्बुद्धौ (*sarvanāmasthāne cāsambuddhau*) — Pā. Sū. 6-4-8 lengthens the penultimate; *śeś chandasi bahulam* — शेश्छन्दसि बहुलम् (*śeś chandasi bahulam*) — Pā. Sū. 6-1-70: in the Veda *śi* is often dropped —
 
-### Page 55
+### Printed p. 55
 
 (*dṛḷhā*, continued) so *śi* is dropped; *nalopaḥ prātipadikāntasya* — नलोपः प्रातिपदिकान्तस्य (*nalopaḥ prātipadikāntasya*) — Pā. Sū. 8-2-7 drops the *n*: *dṛḍhā*. By "अज्मध्यस्थडकारस्य ळकारं बह्वृचा जगुः । अज्मध्यस्थढकारस्य ळ्हकारं वै यथाक्रमम्" (*ajmadhyasthaḍakārasya ḷakāraṃ bahvṛcā jaguḥ | ajmadhyasthaḍhakārasya ḷhakāraṃ vai yathākramam*) — "the Bahvṛcas sing *ḷa* for a *ḍa* between vowels, and *ḷha* for a *ḍha* between vowels, respectively" — the *ḍh* becomes *ḷh*. — **abhinat** — *bhidir vidāraṇe*, *laṅ*, *tip*; *rudhādibhyaḥ śnam* — रुधादिभ्यः श्नम् (*rudhādibhyaḥ śnam*) — Pā. Sū. 3-1-78; *śnam* is *mit*, so it comes after the last vowel; *itaś ca* — इतश्च (*itaś ca*) — Pā. Sū. 3-4-100 drops the *i* of a *parasmaipada* ending in place of a *ṅit* lakāra; the augment *aṭ*: *abhinad + t*; *halṅyābbhyo…* — Pā. Sū. 6-1-68 drops the single-consonant ending *t*; *vāvasāne* — वावसाने (*vāvasāne*) — Pā. Sū. 8-4-56 gives *t* for *d*. — **śuṣṇam** — *śuṣa śoṣaṇe*, a *divādi* root; *tṛṣiśuṣirasibhyaḥ kit* — तृषिशुषिरसिभ्यः कित् (*tṛṣiśuṣirasibhyaḥ kit*) — Uṇ. Sū. 3--292 as printed (zoom-checked: "३--२९२" with a double dash; the bhāṣya on p. 52 cites the same sūtra as "उ. ३-१२"): by the Uṇādi sūtra *kṛvṛjṝ…* *nit* is carried on; after *ñitṛṣā pipāsāyām*, *śuṣa śoṣaṇe*, *rasa śabde* the suffix *na* comes, and it is *kit* and *nit*: *śuṣ + na*; being *kit*, no *laghūpadha-guṇa*; *raṣābhyāṃ no ṇaḥ samānapade* — रषाभ्यां नो णः समानपदे (*raṣābhyāṃ no ṇaḥ samānapade*) — Pā. Sū. 8-4-1 gives *ṇ*; the *nit* accent gives initial acute. — **avadhīḥ** — *hana hiṃsāgatyoḥ*, an *adādi* root, *laṅ* [as printed], *sip*, *aṭ*, loss of *i* by *itaś ca*; *cli*, *sic*: *ahan + s + s*; *luṅi ca* — लुङि च (*luṅi ca*) — Pā. Sū. 2-4-43: before *luṅ*, *han* is replaced by the *a*-final *vadha*: *avadha + s + s*, loss of *a*, *iṭ*, *īṭ*, loss of *sic* (*sijlopaḥ…*), *savarṇadīrgha*; *halṅyābbhyaḥ…* drops the *s*; *ru* and *visarga*. — **pṛtanyum** — *pṛtanām ātmana icchati iti pṛtanyuḥ, tam*; *supa ātmanaḥ kyac* — सुप आत्मनः क्यच् (*supa ātmanaḥ kyac*) — Pā. Sū. 3-1-8 gives *kyac*; *kavyadhvarapṛtanasyarci lopaḥ* — कव्यध्वरपृतनस्यर्चि लोपः (*kavyadhvarapṛtanasyarci lopaḥ*) — Pā. Sū. 7-4-39: in the domain of a ṛk, the final of *kavi*, *adhvara*, *pṛtanā* is dropped before *kyac*: *pṛtanya*; *kyāc chandasi* — क्याच्छन्दसि (*kyāc chandasi*) — Pā. Sū. 3-2-170: after a stem in *kya*, in the senses of habit etc., the suffix *u* comes in the Veda; *ato lopaḥ* drops the *a*. Rik 12 ends here (*|| 12 ||*).
 
-### Rik 33.13 (pp. 55–60, PDF 69–74)
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(pp. 55–56; Saṃhitā accents as printed; Pada unaccented; the last word is divided across the page in the print)*
 
 > अ॒भि सि॒ध्मो अ॑जिगाद॒स्य शत्रू॒न्वि ति॒ग्मेन॑ वृष॒भेणा॒ पुरो॑ऽभेत् ।
 
-### Page 56
+### Printed p. 56
 
 > सं वज्रे॑णासृजद्वृ॒त्रमिन्द्रः॒ प्र स्वां म॒तिम॑तिर॒च्छाश॑दानः ॥ १३ ॥
 >
@@ -1039,7 +994,7 @@ speed; **yāvad ojaḥ** — as much strength (as there is, endowed with that sp
 
 **Translation:** "This Indra's *sidhmaḥ* — the accomplishing thunderbolt — *ajigāt*, went, *śatrūn abhi*, aiming at Indra's enemies. *Jigāti* is a verb of motion, because '*gāti*, *jigāti*' are read among the verbs of motion. And that Indra, with the *tigmena*, sharp, *vṛṣabheṇa*, excellent weapon, that thunderbolt, *puraḥ vi abhet* — broke up variously the cities of Vṛtra. Then that Indra, with his own vajra, *sam asṛjat* — joined — Vṛtra; and having joined [him], *śāśadānaḥ* — injuring Vṛtra — *pra atirat*, greatly increased, *svāṃ matim*, his own understanding, now full of joy." (The grammatical tail: *sidhmaḥ* — root *ṣidh*, the Uṇādi suffix *mak*; no *guṇa* as it is *kit*; suffix accent; *ajigāt* — root *gā* "to praise", here in the sense of motion; *ślu* as a *juhotyādi* root; in the doubling, *i* for the reduplicate by *bahulaṃ chandasi*; *tigmena* — *mak* by the Uṇādi *yujirucitijāṃ kuś ca*, with *kutva*; *vṛṣabheṇa* — *abhac* by *ṛṣivṛṣibhyāṃ kit*; *abhet* — root *bhid*; *śnam* would be due, but *śap* by *vyatyaya*, dropped by *bahulaṃ chandasi*; *laghūpadha-guṇa*, then the loss by *halṅyābbhyaḥ*; or, the *cli* of *luṅ* dropped; *ātirat* — *tir* with *pra* in the sense of increasing; or *tṛ* with *śa* by *vyatyaya* and *i* by *ṛta id dhātoḥ*; *śāśadānaḥ* — root *śadḷ*, *cānaś* after its *yaṅ* form; *ārdhadhātuka* by *chandasy ubhayathā*, so loss of *a* and of *y*; *sārvadhātuka* too, so initial acute by *abhyastānām ādiḥ*.)
 
-### Page 57
+### Printed p. 57
 
 **Pratipadārtha** *(p. 57)* — "**asya** — Indra's; **sidhmaḥ** — the thunderbolt-weapon that accomplishes the work; **śatrūn abhi** — aiming at the enemies; **ajigāt** — went and pierced; **sa indraḥ** — that Indra; **tigmena** — sharp (and); **vṛṣabheṇa** — with the excellent thunderbolt-weapon; **puraḥ** — the cities of the asura Vṛtra; **vi abhet** — smashed to pieces; **vajreṇa** — with the thunderbolt-weapon; **vṛtram** — Vṛtra; **sam asṛjat** — joined (struck); **śāśadānaḥ** — in this way destroying (injuring) the asura Vṛtra; **svāṃ matim** — his own understanding, full of joy; **pra atirat** — made it grow (that is, he was pleased)."
 
@@ -1052,7 +1007,7 @@ speed; **yāvad ojaḥ** — as much strength (as there is, endowed with that sp
 - **ajigāt** — *gatavān | jigātir gatikarmā | gāti jigātīti gatikarmasu pāṭhāt |*: "Here *ajigāt* means 'went', 'pierced' and so on. There is a statement that the root *jigāti* may be given the sense of motion."
 - **tigmena** — *tīkṣṇena | tigmaṃ tejater utsāhakarmaṇaḥ* (Ni. 10-2, zoom-checked): "sharp. Yāska has given the word *tigma* the sense 'shining' or 'full of zeal'. And since the word *tigmam* is read among the eighteen names of the thunderbolt
 
-### Page 58
+### Printed p. 58
 
 beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word *tigma* means the thunderbolt-weapon."
 
@@ -1075,15 +1030,15 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **Vyākaraṇa-prakriyā** *(pp. 58–60, grammar pages — noted briefly; numerals zoom-checked)*: **sidhmaḥ** — *ṣidhu saṃrāddhau*, a *divādi* root; after it the Uṇādi suffix *mak*; *s* for *ṣ*; as the suffix is *kit*, no *laghūpadha-guṇa*; suffix accent. — **ajigāt** — root *gā stutau*; it is read in the *juhotyādi* group in the sense of praise, but since roots have many senses it here conveys "going"; *laṅ*, *tip*, loss of *i*, *śap*; *juhotyādibhyaḥ śluḥ* — जुहोत्यादिभ्यः श्लुः (*juhotyādibhyaḥ śluḥ*) — Pā. Sū. 2-4-75 gives *ślu*; *ślau* — श्लौ (*ślau*) — Pā. Sū. 6-1-10 gives doubling: *gā-gā + t*; *hrasvaḥ* shortens the reduplicate; *kuhoś cuḥ* gives *j* for *g*; *bhṛñām it* — भृञामित् (*bhṛñām it*) — Pā. Sū. 7-4-76; after it *bahulaṃ chandasi* — बहुलं छन्दसि (*bahulaṃ chandasi*) — Pā. Sū. 7-4-78 is read, and by this sūtra the reduplicate gets *i*; the augment *aṭ*: *ajigāt*.
 
-### Page 59
+### Printed p. 59
 
 **tigmena** — *yujirucitijāṃ kuś ca* — युजिरुचितिजां कुश्च (*yujirucitijāṃ kuś ca*) — Uṇ. Sū. 1-143: after the roots *yujir yoge*, *ruca dīptau*, *tija niśāne* the suffix *mak* comes, and a *k*-class letter akin to the final of these roots comes as substitute: after *tij*, *mak*, and *g*, the third of the class, for *j*; being *kit*, no *guṇa*: *tigma*; instrumental singular. — **vṛṣabheṇa** — *ṛṣivṛṣibhyāṃ kit* — ऋषिवृषिभ्यां कित् (*ṛṣivṛṣibhyāṃ kit*) — Uṇ. Sū. 3-403 as printed [sic: the middle glyph is the ಳ-like 4, as in 1-143 above; the bhāṣya prints 3-123]: after *ṛṣī gatau* and *vṛṣa secane*, *abhac* comes and it is *kit*; so after *vṛṣ*, *abhac*, and as it is *kit*, no *laghūpadha-guṇa*. — **abhet** — *bhidir vidāraṇe*, a *rudhādi* root, so *śnam* would properly come; but here *śap* comes by *vyatyaya*; *laṅ*, *tip*, loss of *i*; *luk* of *śap*; *aṭ*: *abhid + t*; *laghūpadha-guṇa*; *halṅyābbhyo dīrghāt sutisyapṛktaṃ hal* — हल्ङ्याब्भ्यो दीर्घात्सुतिस्यपृक्तं हल् (*halṅyābbhyo dīrghāt sutisyapṛktaṃ hal*) — Pā. Sū. 6-1-68: after a consonant-final word, or one ending in the long *ṅī* or *āp*, the single-consonant (*apṛkta*) *s*, *ti*, *si* are dropped; though the *i* has been dropped, the *ti*-status is accounted for by *bhūtapūrvagati*; a suffix of a single letter is called *apṛkta*; so the *t* is dropped, *cartva*: *abhet*. This is correct only in the Veda; in the world it is *abhinat*. That is one way. Another: after the same root, *luṅ*, *tip*, loss of *i*, *aṭ*; *cli luṅi* gives *cli*, which is dropped by Vedic usage; *laghūpadha-guṇa*: *abhet*. In the first account one must state both *śap* by *vyatyaya* and its Vedic *luk*; in the second it is enough to state only the *luk*, a gain in brevity; for this reason the Veda-bhāṣya gives another explanation with "*yadvā*". — **ātirat** [the print's heading reads *atirat*] — *tira vṛddhau*: this root is not in the present Dhātupāṭha; but it should be included there, since the *bhvādi* — and so too the *tudādi* — is an *ākṛtigaṇa*; then *laṅ*, *tip*, the *vikaraṇa* *śa*, *aṭ*, no *guṇa*. That the *bhvādi* is an *ākṛtigaṇa* is agreed by all; that the *tudādi* is one is not agreed by all; considering it more proper to assume a change of *vikaraṇa* after an established root than to imagine a new root by taking the *tudādi* as an *ākṛtigaṇa*, the Veda-bhāṣya shows the derivation another way: *tṝ plavanataraṇayoḥ*, *bhvādi*; then *laṅ*, *tip*, loss of *i*, *aṭ*, *śa* instead of *śap* by *vyatyaya*: *a-tṝ + a + t*; *ṛta id dhātoḥ* — ऋत इद्धातोः (*ṛta id dhātoḥ*) — Pā. Sū. 7-1-100: the *ṝ* of a root that is an *aṅga* ending in *ṝ* is replaced by *i*, which comes with *r* (*raparatva*): *atirat*.
 
-### Page 60
+### Printed p. 60
 
 **śāśadānaḥ** — *śadḷ śātane*, a *tudādi* root; *dhātor ekāco…* gives *yaṅ*; *sanyaṅoḥ* — सन्यङोः (*sanyaṅoḥ*) — Pā. Sū. 6-1-9 doubling; *halādiḥ śeṣaḥ* removes the reduplicate's extra consonant: *śaśad + ya*; *dīrgho 'kitaḥ* — दीर्घोऽकितः (*dīrgho 'kitaḥ*) — Pā. Sū. 7-4-83: before *yaṅ* a reduplicate that is not *kit* is lengthened: *śāśad + ya*; then *laṭ*, and *laṭaḥ śatṛśānacau* gives *śānac*; *chandasy ubhayathā* — छन्दस्युभयथा (*chandasy ubhayathā*) — Pā. Sū. 6-4-117 [as printed]: a suffix prescribed in the section on roots has, in the Veda, both the *sārvadhātuka* and the *ārdhadhātuka* designation; so it is *ārdhadhātuka*; *yasya halaḥ* — यस्य हलः (*yasya halaḥ*) — Pā. Sū. 6-4-49 takes *yasya* as a sequence: before an *ārdhadhātuka*, *ya* after a consonant is dropped; by the paribhāṣā *ādeḥ parasya* — आदेः परस्य (*ādeḥ parasya*) — Pā. Sū. 1-1-54, an operation prescribed for what follows applies to its first letter, so it comes to *y*; then *ato lopaḥ* — अतो लोपः (*ato lopaḥ*) — Pā. Sū. 6-4-48 drops the *a*; as it is *ārdhadhātuka*, *śap* does not come. It also has the *sārvadhātuka* designation, so by *abhyastānām ādiḥ* — अभ्यस्तानामादिः (*abhyastānām ādiḥ*) — Pā. Sū. 6-1-189, before a vowel-initial *lasārvadhātuka* without *iṭ*, the beginning of the *abhyasta* is acute, and the acute comes on the first syllable of *śāśad*. Rik 13 ends here (*|| 13 ||*).
 
-### Rik 33.14 (pp. 60–66, PDF 74–80)
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 60; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -1099,7 +1054,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 > आवः । कुत्सम् । इन्द्र । यस्मिन् । चाकन् । प्र । आवः । युध्यन्तम् । वृषभम् । दशऽद्युम् ।
 
-### Page 61
+### Printed p. 61
 
 > शफऽच्युतः । रेणुः । नक्षत । द्याम् । उत् । श्वैत्रेयः । नृऽसह्याय । तस्थौ ॥ १४ ॥
 
@@ -1118,7 +1073,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **Pratipadārtha** *(pp. 61–62)* — "**indra** — O Indra; **yasmin** — in which ṛṣi named Kutsa (from the ṛṣi); **cākan** — (to hear the hymns) you who were pleased; **kutsam** — Kutsa; **āvaḥ** — you protected; **yudhyantam** — fighting with enemies; **vṛṣabham** — endowed with the best qualities;
 
-### Page 62
+### Printed p. 62
 
 **daśadyum** — the ṛṣi named Daśadyu; **prāvaḥ** — you protected well; **śaphacyutaḥ** — (your horse's) risen up from the hoofs; **reṇuḥ** — dust; **dyum** [as printed] — the mid-region; **nakṣata** — touches; (sunk in the water from fear of enemies) **śvaitreyaḥ** — the son of the woman called Śvitrī (by your favour); **nṛsahyāya** — in order to be lifted by men with respect; **ut tasthau** — rose up from the water."
 
@@ -1138,7 +1093,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 > अहं कुत्समार्जुनेयं न्यृञ्जेऽहं कविरुशना पश्य मा ॥ (ऋ. सं. ४-२६-१)
 
-### Page 63
+### Printed p. 63
 
 > त्वं ह त्यदिन्द्र कुत्समावः शुश्रूषमाणस्तन्वा समर्ये ।
 > दासं यच्छुष्णं कुयवं न्यस्मा अरन्धय आर्जुनेयाय शिक्षन् ॥ (ऋ. सं. ७-१९-२)
@@ -1178,7 +1133,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **cākan** — *caka tṛptau | stutiṃ kāmayamānaḥ |*: "one who longs to hear hymns."
 
-### Page 64
+### Printed p. 64
 
 **daśadyum** — *daśasu dikṣu dīpyamānam etannāmakam ṛṣim |*: "The bhāṣyakāra explains this word as 'the ṛṣi named Daśadyu, who shines with brilliance in all ten directions'. This word occurs in the Ṛgveda, apart from this ṛk, only in —"
 
@@ -1206,15 +1161,15 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **nṛṣāhyāya** — *nṛbhiḥ puruṣaiḥ soḍhavyāya |*: "to be lifted by men — that is, the men who came to help lifted him, who had sunk in the water, up out of the water: such is the sense."
 
-### Page 65
+### Printed p. 65
 
 **Vyākaraṇa-prakriyā** *(pp. 65–66, grammar pages — noted briefly; numerals zoom-checked)*: **cākan** — *caka tṛptau*, 1st class; it is restated in the *ghaṭādi* list to make it *mit*; then *ṇic*, *upadhā-vṛddhi*, *laṭ*, *śatṛ*; *chandasy ubhayathā* — छन्दस्युभयथा (*chandasy ubhayathā*) — Pā. Sū. 6-4-117 [as printed] gives the *śatṛ* the *ārdhadhātuka* designation; *ṇer aniṭi* — णेरनिटि (*ṇer aniṭi*) — Pā. Sū. 6-4-51 drops *ṇi* before an *ārdhadhātuka* without *iṭ*; since it is *ārdhadhātuka* and not followed by a *sārvadhātuka*, *kartari śap* gives no *śap*; *ādyudāttaś ca* makes *śatṛ* acute by the suffix accent. After *cākat*, *su*; *ugidacām* gives *num*; *halṅyābbhyaḥ* drops *su*; *saṃyogāntasya lopaḥ* drops the *t*; this is *asiddha* by *pūrvatrāsiddham*, so *nalopaḥ prātipadikāntasya* does not drop the *n*. If the form is derived as a *kṛdanta*, the verb *vartase* must be supplied: in this view the sense is "*yasmin*, in the matter of which Kutsa, *cākan vartase*, you are satisfied"; the intended sense "desiring praise" is not obtained; therefore they give the derivation as a *tiṅanta*: *kamu kāntau* — *kānti* means desire; *yaṅ*, and *yaṅo 'ci ca* gives its *luk*; *sanyaṅoḥ* gives doubling: *kam-kam*; *nugato 'nunāsikāntasya* — नुगतोऽनुनासिकान्तस्य (*nugato 'nunāsikāntasya*) — Pā. Sū. 7-4-85: the reduplicate of a nasal-final *aṅga*, ending in short *a*, takes the augment *nuk*; that *num*-augment, by Vedic usage, does not come here; *dīrgho 'kitaḥ* — दीर्घोऽकितः (*dīrgho 'kitaḥ*) — Pā. Sū. 7-4-83: in *yaṅ* and *yaṅ-luk* a non-*kit* reduplicate is lengthened; *kuhoś cuḥ* — कुहोश्चुः (*kuhoś cuḥ*) — Pā. Sū. 7-4-62: the guttural and *h* of the reduplicate become palatal, so *c* for *k*; the *s* of *sic* [as printed] dropped; *mo no dhātoḥ* — मो नो धातोः (*mo no dhātoḥ*) — Pā. Sū. 8-2-64 —
 
-### Page 66
+### Printed p. 66
 
 (*cākan*, continued) gives *n* for the root's *m*, so the form is *cākan*. — **yudhyantam** — *yudha saṃprahāre*, read in the fourth class; the *vikaraṇa* *śyan* comes, of which the *n* and *ś* are *it* and vanish; the suffix *śatṛ* comes; because of *anudātteta lakṣaṇam ātmanepadam anityam* ("the *ātmanepada* marked by an *anudātta* marker is not obligatory") the *ātmanepada* does not come and the *parasmaipada* comes; the root's natural accent comes. — **daśadyum** — the root *div*, of many senses, is taken here in the sense of light; after *div* in the sense of light the suffix *kvip* in the *sampadādi* sense; *cchvoḥ śūṭ* — च्छ्वोः शूठ् (*cchvoḥ śūṭh*) — Pā. Sū. 6-4-19 gives the augment *ūṭh*, and the form is *dyuḥ*; in the Veda shortening, giving *dyuḥ*; the word *dyu*, denoting day, is read in the Nirukta (printed "Pā. Sū. 1-9-2" [sic: for the Nirukta]); so *dyu* conveys light; since the *bahuvrīhi* *daśasu dikṣu dyuḥ yasya* is stated, the first-member accent is established. — **śaphacyutaḥ** — since a third-case compound *śaphena cyutaḥ* is made, *tṛtīyā karmaṇi* — तृतीया कर्मणि (*tṛtīyā karmaṇi*) — Pā. Sū. 6-2-48 gives the first-member accent. — **nakṣata** — the root *nakṣa gatau* is used here in the *ātmanepada*. — **śvaitreyaḥ** — *śvitrāyāḥ apatyam*: in the offspring-sense *strībhyo ḍhak* — स्त्रीभ्यो ढक् (*strībhyo ḍhak*) — Pā. Sū. 4-1-120 gives *ḍhak*; hence *ādi-vṛddhi* and the substitution *eya*. — **nṛsahyāya** — *ṣaha marṣaṇe*; *śakisahoś ca* — शकिसहोश्च (*śakisahoś ca*) — Pā. Sū. 3-1-99 gives *yat* in the object sense; *yato 'nāvaḥ* — यतोऽनावः (*yato 'nāvaḥ*) — Pā. Sū. 6-1-213 makes the word initial-acute; here, as it is in a compound and the *kṛt* suffix is in the last member, the natural accent comes; *pūrvapadāt* — पूर्वपदात् (*pūrvapadāt*) — Pā. Sū. 8-3-106 gives *ṣ*; the lengthening in the Saṃhitā is for the sake of the Veda (Vedic). Rik 14 ends here (*|| 14 ||*).
 
-### Rik 33.15 (pp. 66–70, PDF 80–84)
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 66; Saṃhitā accents as printed; Pada unaccented. The print heads this block "॥ ಸಾಯಣಭಾಷ್ಯಂ ॥" [sic: for the Saṃhitā-pāṭha heading])*
 
@@ -1226,7 +1181,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 ([accent ?]: in the second line the svarita stroke stands between ಮ and ಧ of *tām adharā*, nearer ಧ; it is given on ध. The underline under ತ್ರ್ಯಂ of *śvitryaṃ* is at the start of the print's second line.)
 
-### Page 67
+### Printed p. 67
 
 **Pada-pāṭha** *(p. 67)*
 
@@ -1250,7 +1205,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **Translation:** "O Maghavan, wealthy Indra, you *āvaḥ* — protected — *śvitryam*, the son of Śvitrā, the man mentioned before. For what purpose? *Kṣetrajeṣe* — at the time of battle with enemies, for the gaining of land. What sort of man? *Śamam* — calm, having given up the agitation of mind through your [?] …; *vṛṣabham* — pre-eminent in qualities; *tugryāsu gām* — gone into the waters, i.e. sunk (*tugryā* being read among the names of water, with *burbura*). Here, in battle with us, *jyok cit* — even for a long time — *tasthivāṃsaḥ*, standing, they *akran*: those foes who made enmity, *śatrūyatām*, who wish us to be their enemies — on them you *akaḥ*, cause (*kuru*), *adharā vedanā*, low [grievous] pains." (The grammatical tail: *tugra* means the mid-region; *tugriya* "being there", *ghan* by *tugrād ghan*, Pā. Sū. 4-4-115, *iya* for it, the loss of *i* Vedic, initial acute as *nit*; *kṣetrajeṣe* — root *jeṣṛ* "to go", *kvip*, *kṣetrajeṭ*, compound-final acute, the ending acute by *antodāttād uttarapadāt…*, Pā. Sū. 6-1-169; *śvitryam* — *yat* by *bhave chandasi*, initial acute by *yato 'nāvaḥ*; *tasthivāṃsaḥ* — *kvasu*, *iṭ* by *vasvekājādghasām*; *akran* — *luṅ*, *cli* dropped by *mantre ghasa…*; *śatrūyatām* — *kyac*, *śatṛ*, acute by the single-substitute accent, which is not treated as *asiddha* (Pā. Sū. 8-2-6-1 as printed), so the ending is acute by *śatur anumo nadyajādī*; *adharā*, *vedanā* — *śi* dropped by *śeś chandasi bahulam*; *akaḥ* — *luṅ*, *cli* dropped, *guṇa*.)
 
-### Page 68
+### Printed p. 68
 
 **Pratipadārtha** *(p. 68)* — "**maghavan** — O Indra; **tugryāsu gām** — [the one] sunk in the water; **śamam** — having got rid of agitation through protection, who had obtained peace of mind; **vṛṣabham** — endowed with excellent qualities; **śvitryam** — the son of the woman called Śvitrī; **kṣetrajeṣe** — in order to obtain (his) kingdom; **āvaḥ** — you protected; **atra** — (with us) in battle; **jyok cit** — even for a long time; **tasthivāṃsaḥ** — standing; **akran** — those who fostered (enmity) (such); **śatrūyatām** — to those who regarded us as enemies; **tvam** — you; **adharā vedanā** — lowly pains (unbearable pain); **akaḥ** — cause."
 
@@ -1262,7 +1217,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 - **śvitryam** — *śvitrāyāḥ putram |*: "Śvitrī's son. The two words *śvaitreya* and *śvitrya* both indicate only the sense 'the son of Śvitrī'."
 - **tugryāsu** — *jaleṣu |*: "Since the word *tugryā* is read among the hundred and one names of water beginning *arṇaḥ*, *kṣodaḥ* (Ni. 2-24 as printed, zoom-checked; cf. "Ni. 2 24" for *svadhā* = water in Ṛk 11), *tugryā* means water. Like words such as *āpaḥ*, which denote water in general, the word *tugryā* is used here in the plural." *(The print: ಸೂರೊಂದು, "a hundred and one".)*
 
-### Page 69
+### Printed p. 69
 
 - **kṣetrajeṣe** — *jeṣṛ ṇeṣṛ eṣṛ preṣṛ gatau | kṣetrārthaṃ yad yuddhaṃ tasmin |*: "*kṣetra* — in the battle made for land; the sense is: in the battle made with enemies to win land or a kingdom."
 - **gām** — *tugryāsu gām apsu kṛtāśrayam |*: "who had hidden in the water for protection."
@@ -1274,13 +1229,12 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **Vyākaraṇa-prakriyā** *(pp. 69–70, grammar pages — noted briefly; numerals zoom-checked)*: **tugryāsu** — the word *tugra* is used in the sense of the mid-region; after it, in the sense *tatra bhavaḥ*, *tugrād ghan* — तुग्राद्घन् (*tugrād ghan*) — Pā. Sū. 4-4-115 gives *ghan*; the *n* of *ghan* is dropped and *āyaneyīnīyiyaḥ phaḍhakhachaghāṃ pratyayādīnām* — आयनेयीनीयियः फढखछघां प्रत्ययादीनाम् (*āyaneyīnīyiyaḥ phaḍhakhachaghāṃ pratyayādīnām*) — Pā. Sū. 7-1-2 gives *iya* for the *gh*: *tugriya* would result; but by Vedic loss of *i* the form is *tugrya*; *ṭāp* gives *tugryā*; the *n* of *ghan* is *it*, so the word is *nit* and initial-acute. — **kṣetrajeṣe** — in the Dhātupāṭha the root *jeṣṛ* is read in the sense of motion; after it *kvip* in the *sampadādi* sense gives *jeṭ*; *kṣetrasya jeṭ* is the analysis; *kṣetrajeṭ* is the nominative; its dative is *kṣetrajeṣe*; by *antodāttād uttarapadād anyatarasyām anityasamāse* — अन्तोदात्तादुत्तरपदादन्यतरस्यामनित्यसमासे (*antodāttād uttarapadād anyatarasyām anityasamāse*) — Pā. Sū. 6-1-169, the case-ending after a one-syllabled end-acute final member of a compound is acute [the print says "in the third case"]; so *kṣetrajeṣe* is final-acute.
 
-### Page 70
+### Printed p. 70
 
 **śvitryam** — after *śvitrā*, in the sense *śvitrāyāṃ bhavam*, *bhave chandasi* — भवे छन्दसि (*bhave chandasi*) — Pā. Sū. 4-4-110 gives *yat*; *yato 'nāvaḥ* — यतोऽनावः (*yato 'nāvaḥ*) — Pā. Sū. 6-1-213 makes this two-vowelled *yat*-final word initial-acute. — **tasthivāṃsaḥ** — *ṣṭhā gatinivṛttau*; *pāghrādhmāsthāmnādāṇdṛśyartisartiśadasadāṃ pibajighradhamatiṣṭhamanayacchapaśyarcchadhauśīyasīdāḥ* — पाघ्राध्मास्थाम्नादाण्दृश्यर्तिसर्तिशदसदां पिबजिघ्रधमतिष्ठमनयच्छपश्यर्छधौशीयसीदाः (*pāghrādhmāsthāmnādāṇdṛśyartisartiśadasadāṃ pibajighradhamatiṣṭhamanayacchapaśyarcchadhauśīyasīdāḥ*) — Pā. Sū. 7-3-78 gives *tiṣṭha* for *sthā*; in the sense of *tiṣṭhati*, the suffix *kvasu*; *vasvekājādghasām* — वस्वेकाजाद्घसाम् (*vasvekājādghasām*) — Pā. Sū. 7-2-67 gives *iṭ*: *tasthi*; then *sup*, *tasthivas*, plural *tasthivāṃsaḥ*. — **akran** — in *ḍukṛñ karaṇe* the *ḍ* is *it* and dropped; after *kṛñ*, *luṅ* to denote past time; hence the augment *aṭ*; *mantre ghasahvaraṇaśavṛdahādvṛckṛgamijanibhyo leḥ* — मन्त्रे घसह्वरणशवृदहाद्वृच्कृगमिजनिभ्यो लेः (*mantre ghasahvaraṇaśavṛdahādvṛckṛgamijanibhyo leḥ*) — Pā. Sū. 2-4-80 drops the suffix *cli*: *akran*. — **śatrūyatām** — after *śatru*, in the sense *ātmana icchati*, *supa ātmanaḥ kyac* — सुप आत्मनः क्यच् (*supa ātmanaḥ kyac*) — Pā. Sū. 3-1-8 gives *kyac*; after the *kyac*-final form, *śatṛ*; the word becomes *śatrūya*; with the case-endings *śatrūyatām*. This word should be *anudātta*; but because the single-substitute accent applies it is acute; since this rule of acute accent is said not to fall under the *asiddha* section taught by *pūrvatrāsiddham* — पूर्वत्रासिद्धम् (*pūrvatrāsiddham*) — Pā. Sū. 8-2-1, the *śatṛ*-final form is end-acute; *śatur anumo nadyajādī* — शतुरनुमो नद्यजादी (*śatur anumo nadyajādī*) — Pā. Sū. 6-1-173 teaches this sense. — **adharā-vedanā** — in both words *śeś chandasi bahulam* — शेश्छन्दसि बहुलम् (*śeś chandasi bahulam*) — Pā. Sū. 6-1-70 drops the *śi*. — **akaḥ** — *luṅ* after *kṛñ* in the past sense; *mantre ghasahvaraṇa…* — Pā. Sū. 2-4-80 drops *cli*, and then the *ṛ* takes *guṇa*. Rik 15 ends here (*|| 15 ||*); a small ornament closes p. 70.
 
 ---
 
-### Close of Sūkta 33
 
 **The sūkta has 15 Riks** (printed pp. 2–70; PDF 16–84), as the heading on p. 2 states ("ṛks 1–15"). **No closing note** ("illige … sūktavu samāptavu") is printed at the end of p. 70, only a small ornament; **Sūkta 34 begins on printed p. 71 (PDF 85)**, with *oṃ* and the heading "the thirty-fourth sūkta" (*mūvatta-nālkaneya sūktavu*), in agreement with the table of contents above. The varga numerals in the small page headers (read as "Varga 1" on the opening pages of the sūkta, and "Varga 2"/"Varga 3" on later pages) were not recorded page by page, and no varga-end note was seen in these pages; this is flagged for later reconciliation in the manner of Volumes 1–3.
 
@@ -1288,11 +1242,11 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 ---
 
-## SŪKTA 34 *(printed p. 71 = PDF 85)*
+## Sūkta 34 (Maṇḍala 1)
 
 **॥ ॐ ॥** — **Thirty-fourth Sūkta** *(Kannada title line: "mūvattanālkaneya sūktavu")*
 
-### Page 71 (PDF 85) — Sāyaṇa's introduction and the Kannada anuvāda
+### Printed p. 71
 
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image)*
 
@@ -1304,7 +1258,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **Anuvāda (Kannada):** "*Triś cin no adya* is the fourth sūkta in the seventh anuvāka. It has twelve ṛks. The ṛṣi of this sūkta is Hiraṇyastūpa; the deities are the Aśvins. The ninth ṛk, *kva trī cakrā*, and the twelfth, *ā no aśvinā*, are in the Triṣṭup metre; the remaining ṛks in Jagatī. The Anukramaṇikā says: '*triś cid dvādaśāśvinaṃ navamy ante triṣṭubhau*' — 'a sūkta with the twelve [ṛks] *triś cit*, addressed to the Aśvins; the ninth and the last are Triṣṭup'. When the Jagatī ṛks connected with the Aśvina-kratu are recited at the time of the recitation of the *prātaranuvāka* mantras, this sūkta is to be recited: such is its application — this is explained in the Āśvalāyana Śrauta-sūtra, in the section beginning '*athāśvina*', by the sūtra '*triś cin no adyeḷī dyāvāpṛthivī iti jāgatam*' (Ā. 4-15, zoom-checked). It is also prescribed that this sūkta be recited for the Aśvina-śastra mantras among the *prātaranuvāka* mantras (Ā. 6-5, zoom-checked)."
 
-### Page 72 (PDF 86) — heading of Sūkta 34 and Rik 34.1
+### Printed p. 72
 
 **॥ ॐ ॥**
 
@@ -1320,7 +1274,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **Translation of the heading:** "Sūkta 34; Maṇḍala 1, Anuvāka 7; Aṣṭaka 1, Adhyāya 3, Varga 4, 5 (zoom-checked); ṛks in the sūkta: 1–12; Ṛṣi: Hiraṇyastūpa Āṅgirasa; Deity: the Aśvins; Metre: Jagatī for 1–8, 10, 11; Triṣṭup for '9–12' as printed — which the introduction on p. 71 corrects to the ninth and the twelfth alone."
 
-### Rik 34.1 (pp. 72–80, PDF 86–94)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 72; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -1340,7 +1294,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 (As printed: *himyā-iva* (ಹಿಮ್ಯಾಽಇವ) and *vāsasaḥ* (ವಾಸಸಃ).)
 
-### Page 73
+### Printed p. 73
 
 **Sāyaṇa-bhāṣya** *(p. 73, in full; numerals zoom-checked)*
 
@@ -1356,7 +1310,7 @@ beginning with *didyut*, *nemiḥ* (Ni. 3-11 as printed, zoom-checked), the word
 
 **Pratipadārtha** *(pp. 73–74)* — "**navedasā** — O wise (knowing) [ones]; **aśvinā** — Aśvin deities (you); **adya** — in our sacrificial rite today; **naḥ** — for us; **triś cit** — in all three times (the three
 
-### Page 74
+### Printed p. 74
 
 pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram hi** — a mutual bond; **vāsasaḥ** — of the day covered by the sun's sharp rays; **himyā iva** — as with the dewy night; **vām** — your; **yāmaḥ** — chariot; **vibhuḥ** — all-pervading (vast); **uta** — and; **rātiḥ** — generosity (is vast); **manīṣibhiḥ** — by the wise priests; **abhyāyaṃsenyā** — to be controlled (subject to their wishes); **bhavatam** — (both of you) be."
 
@@ -1368,7 +1322,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 *Triḥ and the number three:* "This sūkta begins with the word *triḥ*. In every pāda of every ṛk a number-word — *tri* or *trayaḥ* — is generally present. This arrangement is not only to make the alliteration (*prāsa*) of the metre rich; it is also to make clear, by repetition, that matters connected with these Aśvin deities come in threes. For the Aśvins' chariot has three wheels, and the chariot has three pillars. These deities are invoked in the three pressings — the morning pressing, the midday pressing, and the third pressing. Their pervasion is in the three worlds: earth, mid-region and heaven. And so on."
 
-### Page 75
+### Printed p. 75
 
 *Yāska's account of the Aśvins (Ni. 12-1, faint print), summarized in the source:* "Yāska has said in his Nirukta (Ni. 12-1 — the numerals are faint; read as ೧೨-೧) about the Aśvin deities; we explain it here briefly:"
 
@@ -1387,7 +1341,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 ---
 
-### Page 76
+### Printed p. 76
 
 **Special Topics, continued from p. 75** *(the Kannada commentary on Yāska's items, ending item (8))*: "…Working with both in view, therefore, the mantras that praise the two in this manner are called *saṃstava-mantras*. In ṛks that are not *saṃstava* mantras, it is to be understood that each of the two is praised in a half-ṛk."
 
@@ -1421,7 +1375,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 "(1) 'Wake the Aśvins, yoked at dawn; let them come here, to drink this soma.' (2) 'Sacrifice at dawn to the Aśvins; speed [them on]; the evening is not for the gods, it is not welcome; another than we sacrifices and gains (?); each earlier sacrificer is the more winning.'" *(Glosses mine, tentative; the second is doubtful.)* The source adds that "for fear of lengthening the book" the explanation of these ṛks is out of place here and will be given on the proper occasions.
 
-### Page 77
+### Printed p. 77
 
 **Special Topics, word by word (p. 77)**
 - **navedasā** — "the vocative (*sambuddhi*) nominative dual of the *s*-stem word *navedas*; *navedasā* is the Vedic variant form. The word *navedāḥ* is read among the twenty-four names for the wise, *navedāḥ*, *vipraḥ*, *vigraḥ*, etc. (Ni. 3-19, zoom-checked), so *navedasā* means wise, intelligent."
@@ -1435,7 +1389,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **abhyāyaṃsenyā** = *abhito niyantavyau anugrahavaśāt tadadhīnau*: "[to be] held on all sides — those who, by favour, are dependent: that is, dependent on the sacrificers, and so on."
 - **manīṣibhiḥ** = *medhāvibhiḥ ṛtvigbhiḥ*: "by intelligent people, or by priests and others."
 
-### Page 78
+### Printed p. 78
 
 **Vyākaraṇa-prakriyā** *(pp. 78–80, grammar pages — noted briefly; numerals zoom-checked)*
 - **adya**: *asmin ahani* — "on this day"; the sūtra *sadyaḥ parut parāry aiṣamaḥ paredyavy adya…* — सद्यः परुत्परार्यैषमः परेद्यव्यद्य… — Pā. Sū. 5-3-22 lists the word as an irregular formation; the bhāṣyakāra explains its working by *idamo 'śdyaś ca*: after *idam* ending in the seventh case, *dyu* comes and *idam* is replaced by *aś*, giving *adya*; the long final in the Saṃhitā by *nipātasya ca* — निपातस्य च — Pā. Sū. 6-3-136.
@@ -1443,23 +1397,23 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **yāmaḥ**: the Uṇādi sūtra *arti-stu-su-hu-sṛ-dhṛ-kṣi-kṣu-bhā-yā-vā-pad-yakṣi-nībhyo man* — अर्तिस्तुसुहुसृधृक्षिक्षुभायावापदियक्षिनीभ्यो मन् — Uṇ. Sū. 1-137 (as printed) gives *man* after these fourteen roots, so *man* after *yā* (to go); the Medinī-kośa has "*yāmas tu puṃsi prahare saṃyame 'pi prakīrtitaḥ*"; here the sense is derived from the parts: *yāyate gamyate* "[that] by which one goes", hence "chariot", with initial acute. The other derivation: root *yama uparame* (1st class), *yamyate uparamyate idam iti yāmaḥ* — that which, once its work is done, stops in one place: the sense of "ceasing" applies to the chariot; *ghañ* in the object sense, *upadhā-vṛddhi*, *karṣātvato ghañ anta udāttaḥ* — कर्षात्वतो घञोऽन्त उदात्तः — Pā. Sū. 6-1-159 would make the final syllable acute — the exception *vṛṣādīnāṃ ca* — वृषादीनां च — Pā. Sū. 6-1-203 gives the first syllable the acute.
 - **rātiḥ**: root *rā ādāne* [as printed]; *striyāṃ ktin* — स्त्रियां क्तिन् — Pā. Sū. 3-3-94 (the suffix after all roots in the feminine, in the verbal-noun sense and in senses other than the agent); by *titutratathasisusarakaseṣu ca* —
 
-### Page 79
+### Printed p. 79
 
 (*rātiḥ*, continued) — Pā. Sū. 7-2-9 — the augment *iṭ* is barred; the suffix *ktin* after *rā* is acute by *mantre vṛṣeṣapacamanavidabhūvīrā udāttaḥ* — मन्त्रे वृषेषपचमनविदभूवीरा उदात्तः — Pā. Sū. 3-3-96.
 - **yuvoḥ**: the Uṇādi suffix *madik* after the root *yuṣ* (*yuṣyasibhyāṃ madik* — युष्यसिभ्यां मदिक् — Uṇ. Sū. 1-136), giving *yuṣmad*, final-acute by the suffix; the genitive-locative dual *os*; *yuṣmad + os*; the elision/replacement by *supāṃ sulug…* — सुपां सुलुक्… — Pā. Sū. 7-1-39, on which the Mahābhāṣya adds "*supāṃ ca supo bhavanti*" — "the *sup*-endings replace *sup*-endings" — so that the substitution may be made to extend to all the endings; the print refers also to the general rule *vyatyayo bahulam* — व्यत्ययो बहुलम् — Pā. Sū. 3-1-85. The substitute ending *os* is then an *ādeśa*-ending, and, as a vowel-initial ending that is not a substitute-ending, *yoci* — योऽचि — Pā. Sū. 7-2-89 would give *ya* for the end of *yuṣmad*, *asmad*; therefore *da* is not replaced by *yā*. By *śeṣe lopaḥ* — शेषे लोपः — Pā. Sū. 7-2-90 — the seventh case taken in the sense of the locus — "in what remains": either the *ad* that remains after *ma* is lost before an ending (the *ṭi*-loss alternative), or [as a second sense] the *d* is lost by *alo 'ntyasya* — अलोऽन्त्यस्य — Pā. Sū. 1-1-52 (the final-letter-loss alternative). In the first alternative the *tva*/*ma*-substitutions are exceptions to the loss, so there is no loss where they occur; in *yuvad + os*, if the loss of *ad* as taught takes place, the *o* is acute by the *anudāttasya ca yatrodāttalopaḥ* — अनुदात्तस्य च यत्रोदात्तलोपः — Pā. Sū. 6-1-161 principle; in the final-letter-loss alternative, *yuva + os*: by the Vedic *pararūpa* the single substitute comes; otherwise the *o* is taught by *osi ca* — ओसि च — Pā. Sū. 7-3-1-4 as printed [sic: for 7-3-104]; and by *ekādeśa udāttena* — एकादेश उदात्तेन — Pā. Sū. 8-2-5 the *o* is acute. The print notes that the two alternatives (*ṭilopa* and *antyalopa*) differ in their results.
-### Page 80
+### Printed p. 80
 
 - **himyā iva**: *ūdhaḥ payaḥ himā* (Ni. 1-7-22 as printed, zoom-checked: the middle glyph is the flat-footed 7) — the Nirukta's list of words for night contains the word *himyā*, hence it means "night". *hanter hi ca* — हन्तेर्हि च — Uṇ. Sū. 1-144 (the bhāṣya on p. 73 prints 1-146): after *han hiṃsāgatyoḥ* the suffix *mak* and the substitution *hi* for *han*: *hima*, *kit*, so no *guṇa*; *hanti padmāni iti himam* ("that which kills the lotuses") — frost; or *himam asyā asti* ("she has frost") by *arśa ādibhyo 'c* — अर्श आदिभ्योऽच् — Pā. Sū. 5-2-127, then *ṭāp*: *himā*, "the night with dew". Here the word *hima* is final-acute by the suffix, *ṭāp* is unaccented because the word is *pit*, and the *savarṇadīrgha* is acute by the single-substitute accent; the third singular *ṭā* after it; then, by *supāṃ sulukpūrvasavarṇācchepāyāḍāḍyāyājālaḥ* — सुपां सुलुक्पूर्वसवर्णाच्छेयाडाड्यायाजालः — Pā. Sū. 7-1-39, *ḍyā* replaces *ṭā*; loss of *ṭi* by the *ḍ*-marker; *himyā*; the *yā* is acute by the *udāttanivṛtti* accent. The compound with *iva* comes by the vārtika "*iveneva samāso vibhakty-alopaḥ pūrvapadaprakṛtisvaratvaṃ ca*" — "the compound with *iva* [is formed] without elision of the case-ending, and with the accent of the first member" (printed Pā. Sū. 2-1-4-2).
 - **vāsasaḥ**: root *vasa ācchādane*, "to cover, to clothe"; *vāsaḥ* denotes the day (*ahaḥ*) because it covers with light; with the causative *ṇic*, the Uṇādi suffix *asun*, *upadhā-vṛddhi*, loss of *ṇi*, *jas*, *ru* and *visarga*.
 - **abhyāyaṃsenyā**: the two preverbs *abhi*, *ā* before *yama uparame*, the Uṇādi suffix *senya*: *abhi + ā + yam + senya*; *yaṇ*-substitution; *abhyāyam + senya*; *m* → anusvāra by *naś cāpadāntasya jhali* — Pā. Sū. 8-3-24; the dual ending replaced by *ā* by *supāṃ sulug…*. Rik 1 ends here (*|| 1 ||*).
 
-### Rik 34.2 (pp. 80–85, PDF 94–99)
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(pp. 80–81; Saṃhitā accents as printed; Pada unaccented)*
 
 > त्रयः॑ प॒वयो॑ मधु॒वाह॑ने॒ रथे॒ सोम॑स्य वे॒नामनु॒ विश्व॒ इद्वि॑दुः ।
 
-### Page 81
+### Printed p. 81
 
 > त्रयः॑ स्क॒म्भासः॑ स्कभि॒तास॑ आ॒रभे॒ त्रिर्नक्तं॑ या॒थस्त्रिर्व॑श्विना॒ दिवा॑ ॥ २ ॥ [accent ?]
 >
@@ -1486,7 +1440,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 (The grammatical tail, transcribed above: *madhuvāhane* — "that by which honey is carried", *lyuṭ* in the instrument sense; *viduḥ* — *us* for *jhi* by *vido laṭo vā*; *skambhāsaḥ* — root *skabh* "to check", *ac* of the *pacādi* class; *skabhitāsaḥ* — the *sautra* root *skambh*; in the *niṣṭhā* the *iṭ* barred by *yasya vibhāṣā* is supplied by the irregular list *grasita-skabhita…*; *ārabhe* — *kvip* in the state-sense after *rabh* with *ā*; the *kṛt*-final last member keeps its accent.)
 
-### Page 82
+### Printed p. 82
 
 **Pratipadārtha** *(p. 82)* — "**aśvinā** — O Aśvin deities (you two); **madhuvāhane** — [laden] with delicious foods; **rathe** — [in your] chariot; **trayaḥ pavayaḥ** — three wheels firm as the vajra; **it** — in this manner; **somasya** — of the moon; **venām anu** — in the wedding procession with Vena, his wife; **viśve** — all the gods; **viduḥ** — know; **ārabhe** — for the sake of holding on; **skabhitāsaḥ** — [that are] supports; **trayaḥ** — three; **skambhāsaḥ** — pillars [in that chariot]; **naktam** — at night; **triḥ yāthaḥ** — you go three times; **divā** — by day; **triḥ** — three times [you go]."
 
@@ -1494,7 +1448,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **English Translation (the source's own, p. 82)** — "There are three wheels to your honey-bearig [sic] (foods!& c) chariot as all the gods have known it to be when attending the marriage of Vena, the beloved of Soma ; O Aswins, there are three posts fixed in the chariot for support, and in it thrice you drive by night and thrice by day."
 
-### Page 83
+### Printed p. 83
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 83–84**
 
@@ -1523,7 +1477,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 "'Prajāpati gave his daughter Sūryā Sāvitrī to King Soma; to her all the gods came as suitors.'" *(Translation mine from the Sanskrit; the source gives it in a Kannada paraphrase as above.)*
 
-### Page 84
+### Printed p. 84
 
 - **madhuvāhane** = *madhu vāhyate 'neneti madhuvāhanaḥ*: "*madhu* means honey, or delicious food; a chariot that bears these, i.e. a chariot filled [with them], is meant."
 - **somasya venām anu id viduḥ**: "*All the gods knew of the wedding that took place with Venā*: that is, as stated above (Ai. Brā. 4-7), when Soma had wished to marry Sūryā-devī the Aśvins and all the other gods, too, came to that wedding rite desiring that the woman should become [their] bride; as the Aśvins also themselves wished to marry her (Ṛ. Saṃ. 10-85-8 and 9). For this reason — that is, in order to win the bride — the Aśvins filled their chariot with sweet foods and went to Soma's wedding; and since all the gods had come there, all of them knew of this matter: such is the main idea of the description in this ṛk."
@@ -1535,12 +1489,12 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **skambhāsaḥ**: root *skabhi*/*stabhi* "to hold back, to stop" (*gatipratibandhe*); *skambhate* "is checked"; the suffix *ac* of the *pacādi* class by *nandigrahipacādibhyo lyuṇinyacaḥ* — नन्दिग्रहिपचादिभ्यो ल्युणिन्यचः — Pā. Sū. 3-1-134.
 - **skabhitāsaḥ**: the root *skabhu* of the *sautra* list, marked *udit*; *udito vā* — उदितो वा — Pā. Sū. 7-2-56: before *ktvā* the *iṭ* augment is optional for an *udit* root; hence the augment, here.
 
-### Page 85
+### Printed p. 85
 
 - **skabhitāsaḥ** (concluded): *yasya vibhāṣā* — यस्य विभाषा — Pā. Sū. 7-2-15 bars the *iṭ* of *ktvā*/*kta* after a root whose *iṭ* is optional somewhere; so with *skabh + ta* the *iṭ* would be barred; but the sūtra *grasitaskabhitastabhita…* — ग्रसितस्कभितस्तभित… — Pā. Sū. 7-2-34 lists *skabhita* as an irregular form, so *iṭ* comes; *jas* takes *asuk*.
 - **ārabhe**: root *rabha rābhasye* with the preverb *ā*; *sampadādibhyaḥ kvip* — a vārtika — gives *kvip* in the verbal-noun sense; *gatikārakopapadāt kṛt* (no number printed) — the later member keeps its natural accent; the case-ending is replaced by *śe*. Rik 2 ends here (*|| 2 ||*).
 
-### Rik 34.3 (pp. 85–88, PDF 99–103; PDF 102 is a duplicate of PDF 101)
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 85; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -1560,7 +1514,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 *samāne | ahan | triḥ | avadya-gohanā | triḥ | adya | yajñam | madhunā | mimikṣatam ||*
 *triḥ | vāja-vatīḥ | iṣaḥ | aśvinā | yuvam | doṣāḥ | asmabhyam | uṣasaḥ | ca | pinvatam || 3 ||*
 
-### Page 86
+### Printed p. 86
 
 **Sāyaṇa-bhāṣya** *(p. 86, in full; numerals zoom-checked)*
 
@@ -1578,7 +1532,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **English Translation (the source's own, p. 86)** — "Thrice on the same day you forgive the faults of the worshippers ; thrice this day you sprinkle our sacrifice with honey ; O Aswins, thrice give us nourishing foods every night and every day."
 
-### Page 87
+### Printed p. 87
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 87**
 - **samāne ahan** — "*whole day* [the print's English]; in one whole day on which we perform the sacrifice."
@@ -1593,13 +1547,13 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **avadyagohanā**: root *guhū saṃvaraṇe* ("to cover"); *avadya* = fault; *avadyasya gūhayitārau*; the suffix *lyu* by *nandigrahi…* (no number printed here), with *ana* for *yu*; *avadya + guh + ana*; the lengthening of the root's penultimate *u* — *ūd upadhāyā gohaḥ* — ऊदुपधाया गोहः — Pā. Sū. 6-4-89 — occurs before a vowel-initial *guṇa*-causing ending and is not applied here (Vedic); the dual ending replaced by *ā*.
 - **mimikṣatam** (p. 87 end – p. 88): root *miha secane*; the suffix *san*; *ekāca upadeśe 'nudāttāt* — एकाच उपदेशेऽनुदात्तात् — Pā. Sū. 7-2-10: no *iṭ* for a *val*-initial *ārdhadhātuka* after a one-vowelled *anudātta* root, hence none for *san*; *halantāc ca* — हलन्ताच्च — Pā. —
 
-### Page 88
+### Printed p. 88
 
 (*mimikṣatam*, continued) 1-2-10: *san* after a consonant-final root is *kit* (the print explains *anta* as "near", and *hal* as with the ablative ending dropped), so *kṅiti ca* (no number printed) bars *guṇa*; doubling by *sanyaṅoḥ* — Pā. Sū. 7-4-89 as printed [sic: for 6-1-9], *halādiḥ śeṣaḥ* dropping the first *h*; *h* → *ḍh* by *ho ḍhaḥ* — हो ढः — Pā. Sū. 8-2-31; *ḍh* → *k* by *ṣaḍhoḥ kassi* — षढोः कः सि — Pā. Sū. 8-2-41; *s* → *ṣ* by *ādeśapratyayayoḥ* — आदेशप्रत्यययोः — Pā. Sū. 8-3-59: *mimikṣa*; then the *loṭ* second-person dual, replaced by *tam*.
 - **vājavatīḥ**: *vāja* = strength [the print's gloss]; *matup* by *tadasyāsty asminn iti matup* — तदस्यास्त्यस्मिन्निति मतुप् (no number printed); the *m* of *matup* becomes *v* after a stem ending in *a* [or *ā*] by *māduparadhāyāś ca matorvo 'yavādibhyaḥ* — मादुपधायाश्च मतोर्वोऽयवादिभ्यः — Pā. Sū. 8-2-9; *matup* is *ugit*, so *ṅīp* in the feminine by *ugitaś ca* — उगितश्च — Pā. Sū. 4-1-6.
 - **pinvatam**: root *pivi secane*, *idit*, so the augment *num* by *idito num dhātoḥ* — इदितो नुम् धातोः — Pā. Sū. 7-1-58; *loṭ*, *thas*, *lasya* … replaced by *tam*; *śap* by *kartari śap* (no number printed). A tailpiece ornament closes p. 88. Rik 3 ends here (*|| 3 ||*).
 
-### Rik 34.4 (pp. 88–92, PDF 103–107)
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 88; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -1611,7 +1565,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 (As printed: in *akṣareva* the svarita stroke stands over ರೇ; *vahatam aśvinā* carries no marks.)
 
-### Page 89
+### Printed p. 89
 
 **Pada-pāṭha** *(p. 89)*
 
@@ -1637,7 +1591,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **Pratipadārtha** *(pp. 89–90)* — "**aśvinā** — O Aśvin deities; **yuvam** — you; **triḥ** — three times; **vartiḥ** — to our house; **yātam** — graciously come; **anuvrate** — [him] who does what is good for us; **jane** — [to] the people (to their house also); **triḥ yātam** — come thrice; **triḥ** — three times; **suprāvye** — to us, who are fit to be protected; **tredhā iva** — in three ways; **śikṣatam** — [teach] (knowledge); **nāndyam** — a delight-giving fruit; **triḥ vahatam** — bring thrice; **akṣarā iva** — as streams of water (Parjanya); **asme** — to us; **pṛkṣaḥ** — food; **triḥ** — three times; **pinvatam** — give abundantly."
 
-### Page 90
+### Printed p. 90
 
 **Bhāvārtha** *(p. 90)* — "O Aśvin deities, three times each day, favour with your kindness the house of those who do us good, and ours. We are worthy of protection. Teach us threefold knowledge. Give us food, too, three times a day."
 
@@ -1650,7 +1604,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **nāndyam** = *nandanīyam, harṣapradam*: "joy-giving; what is pleasing to us, a thing that we need."
 - **vahatam** = *prāpayetam*: "cause us to obtain."
 - **pṛkṣaḥ** = "food; since *pṛkṣaḥ* is read among the twenty-eight words for food beginning *andhaḥ*, *vājaḥ* (no Nirukta number printed), *pṛkṣa* means food, nourishment."
-### Page 91
+### Printed p. 91
 
 - **akṣareva pinvatam** = *udakam iva siñcatam*: "sprinkle [us] as with water. Since *akṣara* is read among the hundred names for water beginning *aṇaḥ*, *kṣodaḥ* (Ni. 2-24 as printed, zoom-checked), *akṣareva* means 'like a stream, like rain'. On this the ṛk:"
 
@@ -1665,7 +1619,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 **Vyākaraṇa-prakriyā** *(pp. 91–92, grammar pages — noted briefly; numerals zoom-checked)*
 - **vartiḥ**: root *vṛtu vartane*; *vartate asmin* ("in which one dwells"); the Uṇādi sūtra *hṛpiṣiruhivṛtividicidi kīrtibhyaś ca* — हृपिषिरुहिवृतिविदिछिदिकीर्तिभ्यश्च (*hṛpiṣiruhivṛtividichidikīrtibhyaś ca*) — Uṇ. Sū. 4-558 as printed (the bhāṣya cites 4-118) — gives the suffix *in* after the seven roots *hṛ* (*haraṇe*), *pisṛ* [read *piṣḷ saṃcūrṇane*], *ruha* (*bījajanmani prādurbhāve ca*), *vṛtu vartane*, *vida sattāyām*, *bhidir dvaidhīkaraṇe* and *kṛta saṃveṣṭane*; the preceding sūtra *sarvadhātubhya in* — सर्वधातुभ्य इन् (*sarvadhātubhya in*) — Uṇ. Sū. 4-552 as printed makes *in* run on, so there is no room to say that *i* is the suffix; *in* is *nit*, hence the first syllable would be acute; yet in the mantra *vartiḥ* is final-acute; so the suffix may be taken as *i* by the sūtra [read *iḥ*], where the accent is as seen; the print remarks, with the proverb *seyam ubhayataḥ pāśā rajjuḥ* (as I read it: "a rope with a noose at both ends"), that the matter is caught either way. The print then observes that one who rejects the suffix *in* may enter the word *vartiḥ* in the *ākṛtigaṇa* of *uñchādi* and, by *uñchādīnāṃ ca* — उञ्छादीनां च — Pā. Sū. 6-1-160, teach the final accent; and that in the *Veda-bhāṣya*, in explaining *yasya saṃsthe vṛṇvate harī* (Ṛ. Saṃ. 1-5[?]-4 as printed: a single middle glyph read as 5), the suffix *in* is taught by the same Uṇādi sūtra *hṛpiṣiruhi…*. Hence it is not right to teach the suffix *i* here by this sūtra. Then *supāṃ sulug…* gives *su* in place of *am* of the accusative singular…
 
-### Page 92
+### Printed p. 92
 
 - **suprāvye**: *su* and *pra*, two preverbs, before the root *av rakṣaṇe*; *ṇyat* in the sense of *bhāva* or *karman* after a root ending in *ṛ*-vowel or a consonant, by *ṛhaloṇ­yat* — ऋहलोर्ण्यत् — Pā. Sū. 3-1-124, in the object sense here: *su + pra + av + ya*. *Ata upadhāyāḥ* — अत उपधायाः — Pā. Sū. 7-2-116: before an *ñit* or *ṇit* suffix the penultimate short *a* takes *vṛddhi*; but *vṛddhi* here is blocked since *vṛddhir ād aic* — वृद्धिरादैच् — Pā. Sū. 1-1-1 is a rule with a technical term as its antecedent, and "*saṃjñāpūrvako vidhir anityaḥ*" (Paribhāṣā 95 as printed) applies; when the word is analysed it must be *avye*, not *āvye*. Lengthening of the vowel (*savarṇadīrgha*); the seventh-case singular; *titsvaritam* — तित्स्वरितम् — Pā. Sū. 6-1-185: the *ya* of *suprāvya* is *svarita*.
 - **śikṣatam**: root *śikṣa vidyopādāne*, *loṭ*, second-person dual *thas*, replaced by *tam* (*laṅvadbhāva*).
@@ -1674,7 +1628,8 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **asme**: *asmad* + seventh-case plural *sup*; *supāṃ sulug…* — Pā. Sū. 7-1-39 — gives *śe* in place of *sup*; *asmad + e*; by *śeṣe lopaḥ* — Pā. Sū. 7-2-90 the *ṭi* is lost; the *e* is acute by the acute-restoring accent; in the alternative of final-letter loss, *asma + e*, Vedic *pararūpa* and the single-substitute accent.
 - **akṣarā iva**: root *aśū vyāptau*; *aśnuvanti* = "they pervade [all]"; *akṣarāṇi* means water; the Uṇādi suffix *kṣara* after *aś*; *aś + śara*; *ś* → *ṣ* by *vraścabhrasja…ṣaḥ* — Pā. Sū. 8-2-66 as printed [sic: for 8-2-36; both glyphs have the top-left hook of 6]; *ṣ* → *k* by *ṣaḍhoḥ kassi*; *ṣatva*: *akṣara*; *jas*, replaced by *śi* by *jaśśasoḥ śiḥ* — Pā. Sū. 7-1-20; loss of *śi* by *śeś chandasi bahulam* — Pā. Sū. 6-1-70; the augment *num* by *napuṃsakasya jhalacaḥ* — Pā. Sū. 7-1-72; lengthening by *sarvanāmasthāne cāsambuddhau* — Pā. Sū. 6-4-8; loss of the *n*; compounded with *iva* as a nitya-samāsa. Rik 4 ends here (*|| 4 ||*).
 
-### Rik 34.5 (pp. 93–97, PDF 108–112)
+### Printed p. 93
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 93; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -1702,7 +1657,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **Translation:** "O Aśvins, *triḥ vahatam* — bring three times — *rayim*, wealth, to us. *Devatātā* — at the rite that is joined with gods — come thrice (so the sentence is to be completed). *Uta* — and — *dhiyaḥ*, our thoughts, *avatam* — protect, thrice. *Saubhagatvam* — good fortune — [bring] thrice, as is to be supplied. And *śravāṃsi*, food [for us], bring thrice. *Vām* — your *triṣṭham* — [the chariot] standing on three wheels — *ratham*, the chariot, *sūre duhitā* — the Sun's daughter, his *duhitā*: '*duhitā* is *durhitā* (ill-placed [= placed far away]), or *dūre hitā* (placed far), or from *dogdhi* (milks)' (Ni. 3-3 as printed), so says Yāska — *ā ruhat* — has mounted."
 
-### Page 94
+### Printed p. 94
 
 (The grammatical tail, transcribed above, runs onto p. 94: *devatātā* — the self-sense suffix *tātil* by *sarvadevāt tātil*, Pā. Sū. 4-4-142, so the sacrifice connected with the gods is indicated, since *devatātā* is read among its names (with *makha*); the syllable before a *lit* suffix is acute; *ḍā* for the locative by *supāṃ suluk…*; *triṣṭham* — "standing on three wheels", *ka* by *supi sthaḥ*, Pā. Sū. 3-2-4, *ṣ* by *ambāmba…*, Pā. Sū. 8-3-97; *sūre* — root *sū* "to impel", *kran* by *susūdhāgṛdhibhyaḥ kran*, initial acute as *nit*, case-ending by *vyatyaya*; *ā ruhat* — *aṅ* for *cli* by *kṛmṛdṛruhibhyaś chandasi*, Pā. Sū. 3-1-59.)
 
@@ -1712,7 +1667,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **English Translation (the source's own, p. 94)** — "O Aswins, thrice bestow upon us riches; thrice approach our divine rite ; thrice protect our intellects; thrice grant us prosperity and thrice food ; the daughter of the Sun has ascended your three-wheeled car."
 
-### Page 95 [Special Topics, continued]
+### Printed p. 95
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 94–95** (they begin on p. 94 with *triṣṭham* and *sūre duhitā*)
 - **triṣṭham** = *triṣu cakreṣu tiṣṭhatīti triṣṭhaḥ*: "a chariot with three wheels."
@@ -1739,17 +1694,17 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 - **devatātā** (p. 95): *sarvadevāt tātil* — सर्वदेवात्तातिल् (*sarvadevāt tātil*) — Pā. Sū. 4-4-142: after *sarva* and *deva* the suffix *tātil* comes in the self-sense: *deva + tāti*; *devatāti* means simply "deity"; here the sacrifice connected with the deity is conveyed by *lakṣaṇā*. Yāska reads the word among the names of sacrifice, *devatātā makhaḥ* (Ni. 3-17-10 as printed, zoom-checked: the middle glyph is the flat-footed 7). *Liti* — लिति (*liti*) — Pā. Sū. 6-1-193: before a suffix with the marker *l* the preceding syllable is acute, so *va* is acute.
 
-### Page 96
+### Printed p. 96
 
 (*devatātā*, continued) After *devatāti* the ending *ṅi*; by *supāṃ suluk…* *ḍā* replaces *ṅi*, and by the force of its *ḍ*-marker the *ṭi* is dropped.
 - **triṣṭham**: *triṣu tiṣṭhatīti triṣṭhaḥ* — the chariot standing on three wheels; root *ṣṭhā gatinivṛttau*, *s* for *ṣ*; by *nimittāpāye…* the cerebralisation goes: *sthā*; *supi sthaḥ* — सुपि स्थः (*supi sthaḥ*) — Pā. Sū. 3-2-4, a sūtra the print says is split into *supi* and *sthaḥ*. The paribhāṣā *kṛtrimākṛtrimayoḥ kṛtrimasyaiva grahaṇam* — कृत्रिमाकृत्रिमयोः कृत्रिमस्यैव ग्रहणम् — "where both the technical and the ordinary sense are possible, the technical is taken": *sup* as a word is the locative plural, but taken with the *p* of *sup* by *ādir antyena sahetā* — आदिरन्त्येन सहेता (*ādir antyena sahetā*) — Pā. Sū. 1-1-71 it is the *pratyāhāra* of all twenty-one case-endings, Pāṇini's convention, so all twenty-one are meant. *Dhātoḥ* — धातोः (*dhātoḥ*) — Pā. Sū. 3-1-91 is the heading; by *kartari kṛt* — कर्तरि कृत् (*kartari kṛt*) — Pā. Sū. 3-4-67 the suffix is in the agent sense. So: with a *sup*-ending word as upapada, *ka* after roots in the agent sense (the first part, *supi*); and by the second part, with a *sup*-ending upapada, *ka* after *sthā* in the state-sense; here, by the first part, *ka* after *sthā* in the agent sense; as a *kṛdanta* it is a *prātipadika* and its *sup* is dropped: *tri + sthā + a*; *āto lopa iṭi ca* — आतो लोप इटि च (*āto lopa iṭi ca*) — Pā. Sū. 6-4-64 drops the *ā*: *tri + stha*; *ambāmbagobhūmisavyāpadvitrikuśekuśaṅkvaṅgumañjipuñjiparamebarhirdivyagnibhyaḥ sthaḥ* — अम्बाम्बगोभूमिसव्यापद्वित्रिकुशेकुशङ्क्वङ्गुमञ्जिपुञ्जिपरमेबर्हिर्दिव्यग्निभ्यः स्थः — Pā. Sū. 8-3-97: after these eighteen words (*amba*, *āmba*, *go*, *bhūmi*, *savya*, *apa*, *dvi*, *tri*, *kuśe*, *ku*, *śaṅku*, *aṅgu*, *mañji*, *puñji*, *parame*, *barhis*, *divi*, *agni*) the *s* of *sthā* ending in the *ka*-suffix becomes *ṣ*; *ṣṭunā ṣṭuḥ* — ष्टुना ष्टुः (*ṣṭunā ṣṭuḥ*) — Pā. Sū. 8-4-4 as printed [sic: for 8-4-41] gives *ṭh* for *th*; accusative singular.
 - **sūre**: root *ṣū preraṇe*; *s* for *ṣ* by *dhātvādeḥ ṣaḥ saḥ*; *susūdhāgṛdhibhyaḥ kran* — सुसूधागृधिभ्यः क्रन् (*susūdhāgṛdhibhyaḥ kran*) — Uṇ. Sū. 2-182: after *ṣuñ abhiṣave*, *ṣū preraṇe*, *ḍudhāñ dhāraṇapoṣaṇayoḥ*, *gṛdhu abhikāṅkṣāyām* the suffix *kran*: *sū + ra*; as the suffix is *kit* there is no *guṇa*, and by the *nit* accent the first syllable is acute. The locative stands for the nominative by Vedic usage.
 
-### Page 97
+### Printed p. 97
 
 - **ā ruhat**: root *ruha bījajanmani prādurbhāve ca*; *luṅ*, the augment *aṭ*; *cli luṅi* — च्लि लुङि (*cli luṅi*) — Pā. Sū. 3-1-43 gives *cli*: *aruh + cli*; *luṅ*, *tip*, loss of *i*; *kṛmṛdṛruhibhyaś chandasi* — कृमृदृरुहिभ्यश्छन्दसि (*kṛmṛdṛruhibhyaś chandasi*) — Pā. Sū. 3-1-59: after *ḍukṛñ karaṇe*, *mṛṅ prāṇatyāge*, *dṛ vidāraṇe*, *ruha bījajanmādau*, *cli* optionally becomes *aṅ* in the Veda; with the preverb *āṅ*, *savarṇadīrgha*: *āruhat*; in the classical language *ārukṣat*. Rik 5 ends here (*|| 5 ||*); a tailpiece ornament follows.
 
-### Rik 34.6 (pp. 97–103, PDF 112–118)
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 97; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -1773,7 +1728,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 *omānam | śam-yoḥ | mamakāya | sūnave | tri-dhātu |*
 *śarma | vahatam | śubhaḥ | patī iti || 6 ||*
 
-### Page 98
+### Printed p. 98
 
 **Sāyaṇa-bhāṣya** *(p. 98, in full; numerals zoom-checked)*
 
@@ -1791,7 +1746,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **Bhāvārtha** *(pp. 98–99; p. 99 begins at "…Śaṃyu's happiness")* — "O Aśvin deities, doers of good, protectors of herbs, grant us thrice the herbs born in the world of the gods, on earth and in the mid-region. Be gracious to my son with the very happiness of Śaṃyu, the son of Bṛhaspati. Keep our three bodily constituents — wind, bile and phlegm — in order, and grant us the bodily well-being that comes of that."
 
-### Page 99
+### Printed p. 99
 
 **English Translation (the source's own, p. 99)** — "Aswins, thrice grant us the medicaments of heaven and those of earth and those of sky; give my son the prosperity of Samyu ; lords of bliss, preserve the well-being of the three humours of the body."
 
@@ -1819,7 +1774,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **divyāni**: *daṇḍādibhyo yaḥ* — दण्डादिभ्यो यः — Pā. Sū. 5-1-66: after a word in the second-case form that belongs to the *daṇḍādi* group, the suffix *ya* comes in the sense "who is worthy of [this]"; so, when "worthy of heaven" (*divam arhati*) is intended, *ya*.
 - **bheṣajā**: the root *bhiṣaj cikitsāyām* is not found in the Dhātupāṭha now available; by *puṃsi saṃjñāyāṃ ghaḥ prāyeṇa* — पुंसि संज्ञायां घः प्रायेण — Pā. Sū. 3-3-118 the suffix *gha* comes, mostly, after roots in the instrument or locus sense when a masculine name results — so *gha*; the *gh* is given the name *it* by *lasakvataddhite* — लशक्वतद्धिते — Pā. Sū. 1-3-8 and dropped: *bhiṣaj + a*; the suffix is *ghit*; *cajoḥ kughiṇyatoḥ* — चजोः कुघिण्ण्यतोः — Pā. Sū. 7-3-52: before a *ghit* suffix or *ṇyat*, *c* and *j* change to the *k*-class: *j* → *g*, and the *i* of *bhi* becomes *e* [the print remarks that this is laborious]; hence if *gha* is accepted, the word must be masculine, whereas here the word … *(the page breaks off mid-sentence; it continues on p. 101)*.
 
-### Page 101
+### Printed p. 101
 
 - **bheṣajā** (concluded from p. 100): the word is neuter here, so it is not *gha* (which would make it masculine) but *bheṣaṃ jayati iti bheṣajam* — "that which conquers disease" (*bheṣaḥ* = disease), by *anyeṣv api dṛśyate* — अन्येष्वपि दृश्यते — Pā. Sū. 3-2-10 as printed [sic: for 3-2-101], on which the Kaumudī says "the word *api* is for the sake of including every condition: so other roots and other case-relations are also met, occasionally"; thus, with an object-word as *upapada*, the suffix *ḍa* after the root *ji/jī*; the *ḍ* makes the *i* drop (*ṭi*-loss); accusative plural *śas*, replaced by *śi* by *jaśśasoḥ śiḥ* — Pā. Sū. 7-1-20; *bheṣaja + śi*, the augment *num* [by *napuṃsakasya jhalacaḥ*], lengthening of the penultimate; the Vedic *śeś chandasi bahulam* (no number printed here) drops *śi*, and the *n* is lost: *bheṣajā*.
 - **śaṃyoḥ** (p. 101): *Śaṃyu* is a person's name, an unanalysable base (*akhaṇḍa prātipadika*); no derivation is needed. The print nevertheless gives one, following the opinion of Śākāṭayana, with the verse:
@@ -1831,12 +1786,13 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 "'A noun is born of a root,' it says in the Nirukta, and [so] in the grammar of Śakaṭa's son [Śākaṭāyana]; what does not arise from the particular sense of a word is to be inferred from the suffix and from the base." *(Translation mine, tentative: the verse is read from the print and its middle words are not fully secure.)* So *śam* (root *śamu upaśame*) + *yu* (root *yu miśraṇe*): *śaṃ yauti iti śaṃyuḥ*, "he who joins peace"; if *kvip* is taken after *śam*, the lengthening by *anunāsikasya kvijhaloḥ kṅiti* — अनुनासिकस्य क्विझलोः क्ङिति — Pā. Sū. 6-4-15 would be expected; with *kvip* after *yu*, the augment *tuk* by *hrasvasya piti kṛti tuk* — ह्रस्वस्य पिति कृति तुक् — Pā. Sū. 6-1-71 would come, hence *vic* is taken in both; the member accent of a *kṛt*-compound; the single-substitute accent if a case-ending is added.
 - **tridhātu** (p. 101): the Uṇādi sūtra *sitanigamimasisacyavidhāñkruśibhyas tun* — सितनिगमिमसिसच्यविधाञ्क्रुशिभ्यस्तुन् — Uṇ. Sū. 1-69 (zoom-checked): the suffix *tun* after the roots *ṣiñ bandhane*, *tanu vistāre*, *gamḷ gatau*, *masī parimāṇe*, *saca samavāye*, *ava rakṣaṇe*, *ḍudhāñ dhāraṇapoṣaṇayoḥ*, *kruśa ākrośe*; so after *dhā*; *titutratatha…* — तितुत्र… — Pā. Sū. 7-2-9 bars the *iṭ*; the suffix is *nit*, so the root is first-syllable acute; *tredhā dhīyate* — "it is placed in three ways" — *tridhātu*, wind, bile and phlegm; after the compound the accent of the later member of a *kṛt* compound survives; the second-case singular *am* is dropped by *svamornapuṃsakāt* — स्वमोर्नपुंसकात् — Pā. Sū. 7-1-23.
 - **adbhyaḥ** (p. 101 end – p. 102): *ūḍidaṃ padādy appuṃrai­dyubhyaḥ* — ऊडिदंपदाद्यप्पुम्रैद्युभ्यः — Pā. Sū. 6-1-171: after the substitutes *ūṭ*, *idam*, *pad*, etc., *ap*, *pum*, *rai*, *div*, which are one-vowelled and final-acute, the *asarvanāmasthāna* ending is acute; so the fifth-case plural *bhyas* after *ap* is acute. *Apo bhi* — अपो भि — Pā. Sū. 7-4-48: before a *bh*-initial suffix the *p* of *ap* becomes *t*; *jhalāṃ jaśo 'nte* — झलां जशोऽन्ते — Pā. Sū. 8-2-39: that *t* becomes *d*.
-### Page 102
+### Printed p. 102
 
 - **omānam** (p. 102): root *ava rakṣaṇe*; *anyebhyo 'pi dṛśyante* — अन्येभ्योऽपि दृश्यन्ते — Pā. Sū. 3-2-75: *manin*, *kvanip*, *vanip*, *vic* come also after other roots; so *manin*: *av + man*; by *jvaratvarasrivyaviyamy… upadhāyāś ca* — ज्वरत्वरस्रिव्यविमवामुपधायाश्च — Pā. Sū. 6-4-20 [as printed] — and the sūtra before it, *cchvoḥ śūḍ anunāsike ca* — च्छ्वोः शूडनुनासिके च — Pā. Sū. 6-4-19 — *ūṭh* replaces the *v* [and the penultimate]; the continuing words *anunāsike* and *kvijhaloḥ* are discussed (the print explains that *kṅiti* does not run on, but *kvijhaloḥ* does, so that the rule applies when *kvip*, a *jhal*-initial or nasal-initial suffix follows: for the *jvarādi* roots both the *v* and the penultimate become *ū*); *av + man* → *ū + man*; *guṇa* by *sārvadhātukārdhadhātukayoḥ* (no number printed): *o + man*. If *ū* were taken from the sūtra *jvaratvara…* without the continuing *anunāsike*, then with *a + ū + man* the *vṛddhi* of *eti-edhaty-ūṭhsu* — एत्येधत्यूठ्सु — Pā. Sū. 6-1-89 would apply and the word would be *aumānam*, not *omānam*; for this reason the Kaumudī says: "*anunāsikagrahaṇaṃ cānuvartate; avater manpratyaye tasya ṭilope om iti darśanāt*" — "the word *anunāsike* continues; for from *av* with the suffix *man*, with the loss of its *ṭi*, *om* is seen". In the Veda-bhāṣya the passage *yad ijjyaratvara…* is also used. The print notes two views: that *ūṭh* replaces the two letters (*v* and the penultimate) one after the other, and that the one substitute, owing to the *sthāne* [“in the place of”] language, replaces both at once; both views are set out in the bhāṣya.
 - **śubhaspatī** (p. 102 end – p. 103): root *śubha dīptau*; *kvip* by the *sampadādi* group; *ṣaṣṭhyāḥ patiputrapṛṣṭhapārapadapayaspoṣeṣu* — षष्ठ्याः पतिपुत्रपृष्ठपारपदपयस्पोषेषु — Pā. Sū. 8-3-53: in the Saṃhitā the *visarga* of a genitive ending becomes *s* before these words; *patī* is a vocative dual, *āmantrita* by *sāmantritam* — सामन्त्रितम् — Pā. Sū. 2-3-48; for the accent, the *sup*-word *śubhaḥ* is treated as part of the *pada* beside *patī* by *subāmantrite parāṅgavat svare* — सुबामन्त्रिते पराङ्गवत्स्वरे — Pā. Sū. 2-1-2, so the two make one word; *āmantritasya ca* — आमन्त्रितस्य च — Pā. Sū. 8-1-19: both words are wholly unaccented. Rik 6 ends here (*|| 6 ||*).
 
-### Rik 34.7 (pp. 103–107, PDF 118–122)
+### Printed p. 103
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 103; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -1866,7 +1822,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **Translation:** "O Aśvins, *dive-dive* — day by day (*dive-dive* being read among the names of 'day' as '*dyavi-dyavi*'). *Yajatā* — [you who are] to be worshipped — having reached all round (*pari*) our earth, the ground that is the sacrificial altar, *tridhātu* — on the spread *barhis* furnished with three layers (*kakṣyā*) — *aśāyatam* — lie down, three times. O *rathyā*, you two lords of the chariot, go to *tisraḥ* — three — altars, the altars of the *iṣṭi*, the animal and the soma rites. The illustration: *ātmeva vātaḥ svasarāṇi* — as the vital breath, the self of beings, goes to its bodies, so [you go to the sacrificers' altars]."
 
-### Page 104
+### Printed p. 104
 
 (The grammatical tail, transcribed above, on p. 104: *yajatā* — *atac* by *bhṛmṛdṛśi…*, U. Sū. 3-110, final acute by *citaḥ*; *tridhātu* — "placed in three ways", *tun* after *dhā* by *sitanigami…*, initial acute as *nit*, and in the compound it remains by the *kṛt*-last-member accent; locative dropped by *supāṃ suluk…*; *aśāyatam* — *śap* dropped (*adādi*), short and long interchanged from *aśayātām*; *nāsatyā* — "good among the good" *satyau*, *asatyau*, *nāsatyau*: "true indeed, *nāsatyau*", says Aurṇavābha (so Yāska, Ni. 6-13); *nañ* kept by *nabhrāṇnapāt…*; *rathyā* — "lords worthy of a chariot", *ya* by *chandasi ca*, Pā. Sū. 5-1-67; *svasarāṇi* — *sarāḥ*, the senses, "that go"; "[bodies] whose senses are their own", first-member accent in the *bahuvrīhi*.)
 
@@ -1874,7 +1830,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **Bhāvārtha** *(pp. 104–105)* — "O Aśvin deities, you are always fit to move about in a chariot as sacrificers [charioteers]. You are worthy of worship every day in our sacrifice. Pervading our sacrificial ground, the altar, all round, rest on the *darbha* seats we have spread. As the vital breath, which is like the soul, enters the bodies of beings, so do you also enter our sacrificial altars, which are in the forms of the *iṣṭi*, the animal and the soma sacrifices, as our very soul, and sit down on the seats."
 
-### Page 105
+### Printed p. 105
 
 **English Translation (the source's own, p. 105)** — "O Aswins, you who deserve to be sacrificed to by us surround the earth from all sides; O good charioteers, pervade the three distant worlds as the vital breath enters its habitations ( bodies )"
 
@@ -1891,7 +1847,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 "That is: those who speak truth only, who are never speakers of untruth, are called *nāsatyā* — the opinion of the teacher Aurṇavābha; 'leaders [or: inspirers] of *satya*, of water or of sacrifice' — the opinion of Āgrāyaṇa; and, according to the historians (*aitihāsikas*), since they were born from the nose, they are called *nāsatyā*. They explain: in former times the goddess Chāyā, the wife of Sūrya, becoming angry with Sūrya for some reason, took the form of a mare and lived in the forest; and Sūrya, knowing this, took the form of a stallion and went to the place where she was; and while they were together the Aśvins were born from the nose of the goddess Chāyā, who was in the form of a mare: this account is found in the Brahma-purāṇa and other texts." *(Translation of the Nirukta passage mine and tentative; the Kannada paraphrase is rendered as printed. The reference numeral is [?].)*
 - **rathyā** = *rathārhau svāminau*: "worthy to move about in a chariot; charioteers."
-### Page 106
+### Printed p. 106
 
 - **parāvataḥ** = *dūrasthitān trīn lokān*: "three distant worlds: the three worlds, earth, mid-region [and heaven], that are far off. This word occurs in many ṛks, such as:"
 
@@ -1911,16 +1867,16 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **yajatā**: root *yaja devapūjādau*; *bhṛmṛdṛśiyajiparvipacy-amitamin amidayi…* [as printed: *bhṛmṛdṛśiyajiparvipacyamitamina­midayibhyo 'tac*] — the Uṇādi sūtra (Uṇ. Sū. 3-390 as printed; the bhāṣya prints 3-110) gives the suffix *atac* after the roots *bhṛñ bharaṇe*, *mṛṅ prāṇatyāge*, *dṛśir prekṣaṇe*, *yaja devapūjādau*, *parva pūraṇe*, *ḍupacaṣ pāke*, *amu gatyādiṣu*, *tamu kāṅkṣāyām*, *ṇamu prahvatve śabde*, *paryu gatikānte*; the *c* of *atac* is a marker — *citaḥ* (Pā. Sū. 6-1-163) — hence the final syllable of *yajata* is acute, since "the letter *c* in a suffix is for the sake of the accent on the last letter of the base-and-suffix group" (the print's explanation of *citaḥ saprakṛter bahvakajartham*, read as printed); the nominative dual, with *ā* by *supāṃ sulug…*.
 - **tridhātu**: "its derivation is in the preceding mantra [Rik 6]; the two words differ in meaning; here the locative singular is dropped by *supāṃ sulug…* and the *n* is lost."
 
-### Page 107
+### Printed p. 107
 
 - **aśāyatam**: root *śīṅ svapne*, *ad*-class; *laṅ*, third person dual *ātām* of the *ātmanepada*; *śī + ātām*; *śap* elided by *ādiprabhṛtibhyaḥ śapaḥ* — आदिप्रभृतिभ्यः शपः — Pā. Sū. 2-4-72; *guṇa* of *śī* before a *sārvadhātuka* ending by *śīṅaḥ sārvadhātuke guṇaḥ* — शीङः सार्वधातुके गुणः — Pā. Sū. 7-4-21, an exception to the ban *kṅiti ca*; *aśe + ātām*, *ay*-substitution, *aśayātām*; the long *ā* before the *t* and the short vowel are interchanged by Vedic usage: *aśāyatam*.
 - **nāsatyā**: *satsu sādhū satyau* — "good among the good": *tatra sādhuḥ* — तत्र साधुः — Pā. Sū. 4-4-98 gives *yat*; *na satyau asatyau*, a *nañ*-compound; the *n* of *nañ* lost by *nalopo nañaḥ* — नलोपो नञः — Pā. Sū. 6-3-73; again *na asatyau*, a *nañ*-compound; the *n* would again be lost, but *prakṛtibhāva* — the retention of the natural form — is taught by *nabhrāṇnapānnavedānāsatyānamucinakulanakhanapuṃsakanakṣatranakranāsikāsu prakṛtyā* — नभ्राण्नपान्नवेदानासत्यानमुचि… — Pā. Sū. 6-3-75 (the print cuts the sūtra short), "[the word] *nāsatyā* being enumerated there"; the sense is "among the good ones, not those who are not good — that is, the good", for "*dvau nañau prakṛtam artham draḍhayetaḥ*" — "two negatives confirm the original sense"; Yāska, in the passage *satyāv eva nāsatyāv ity aurṇavābhaḥ* (Ni. 6-13), says that what was said before is acceptable to Aurṇavābha.
 - **rathyā**: root *ramu krīḍāyām*; the Uṇādi suffix *kthan* by *hanikuṣinīramikāśibhyaḥ kthan* — हनिकुषिनीरमिकाशिभ्यः क्थन् (*hanikuṣinīramikāśibhyaḥ kthan*) — Uṇ. Sū. 2-149; the suffix is *kit*, so *anudāttopadeśavanatitanotyādīnām anunāsikalopo jhali kṅiti* — अनुदात्तोपदेशवनतितनोत्यादीनामनुनासिकलोपो झलि क्ङिति — Pā. Sū. 6-4-37 drops the *m*: *ratha*. *Ratham arhataḥ rathyau* — "who deserve a chariot" — by *chandasi ca* — छन्दसि च — Pā. Sū. 5-1-67: *yat* in the Veda after a base in the second case, in the sense *arhati*; *ratha + ya*; *yasyeti ca* — Pā. Sū. 6-4-148: loss of *a*; *rathya*; the vocative dual in *ā*.
 - **svasarāṇi**: root *sṛ gatau*; *saranti gacchanti iti sarāḥ*, "that which goes toward its objects" — the senses; *sve sarāḥ yeṣāṃ tāni* — "those whose senses are their own": a *bahuvrīhi*, the first member's accent holds; *sva* is acute as a base by the accent of the nominal stem. Rik 7 ends here (*|| 7 ||*).
 
-### Rik 34.8 (pp. 108–111, PDF 123–126)
+### Printed p. 108
+#### Ṛk 8
 
-### Page 108
 
 **Saṃhitā-pāṭha** *(p. 108; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -1954,7 +1910,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **Translation:** "O Aśvins, *saptamātṛbhiḥ* — by the seven mothers: the seven rivers beginning with the Gaṅgā named in the mantra '*imaṃ me gaṅge*' (Ṛ. Saṃ. 10-75-5), the mothers, the producers of those particular waters. *Sindhubhiḥ* — with the flowing waters, named *vasatīvarī*, the soma pressing has been done *triḥ*, three times (the sentence is to be completed so). And so in another Brāhmaṇa it is handed down: 'Eight times he presses; the second, eleven times; the third, twelve times' (Tai. Saṃ. 6-4-5-1). *Āhāvāḥ* — [the vessels] that hold the soma with the water so described, like wells, three in number, called *droṇakalaśa*, *ādhavanīya*, *pūtabhṛt*, are ready. In these three particular vessels, *tredhā* — in three ways, belonging to the three pressings — the oblation (*havis*) called soma has been made. *Tisraḥ pṛthivīḥ upari* — above the three worlds, earth and the others — *pravā* — you two, who go forward — *divo nākam* — the sun belonging to the heavenly world — *rakṣethe* protect. What sort of sun? *Dyubhiḥ* — by days — *aktubhiḥ* — by nights — *hitam*, established: the sun rises in the day, goes down at night; so the sun is regulated by day and night."
 
-### Page 109
+### Printed p. 109
 
 (The grammatical tail, transcribed above: *saptamātṛbhiḥ* — *bahuvrīhi* accent; *āhāvāḥ* — *ap* after *hve* with *ā*, *saṃprasāraṇa* and *vṛddhi* by *nipātana* in *nipānam āhāvaḥ*, Pā. Sū. 3-3-74; final acute of the later member by *thātha…*; *pravā* — root *pru* "to go", "the two who go", *ac* of the *pacādi* class, *ā* by *supāṃ suluk…*; *nākam* — "in which there is no *aka* (pain)", the *nañ* kept by *nabhrāṇnapāt…*; *dyubhiḥ* — the ending's acute, due by *ūḍidam…*, barred by *divo jhal*.)
 
@@ -1964,7 +1920,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **English Translation (the source's own, p. 109)** — "Aswins, thrice the three jars are filled with the seven mothered streams for you and in three ways the oblations is prepared ; rising above the three worlds you keep **the** [printed as a raised word] sun steady in the sky, who is established for both night and day." *(Printed so, with "oblations is prepared" [sic].)*
 
-### Page 110
+### Printed p. 110
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 110–111**
 - **saptamātṛbhiḥ** — "in the mantra '*imaṃ me gaṅge*' stated in the Ṛgveda (Ṛ. Saṃ. 10-75-5) the seven rivers named Gaṅgā, Yamunā, Sarasvatī, Śutudri, Paruṣṇī, Asikni, Marudvṛdhā are addressed here as the seven mothers."
@@ -1988,7 +1944,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **dyubhiḥ aktubhiḥ** — "by days and by nights; this sense [is shown in]:"
 
 > द्युभिरक्तुभिः परि पातमस्मानरिष्टेभिरश्विना सौभगेभिः ॥ (ऋ. सं. १-११२-२५)
-### Page 111
+### Printed p. 111
 
 > वि द्यामेषि रजस्पृथ्वहा मिमानो अक्तुभिः ॥ (ऋ. सं. १-५०-७)
 
@@ -2005,7 +1961,8 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 ---
 
-### Rik 34.9 (pp. 112–116, PDF 127–131)
+### Printed p. 112
+#### Ṛk 9
 
 *(This is the first of the two Triṣṭup ṛks of the sūkta, per the introduction on p. 71.)*
 
@@ -2037,7 +1994,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **Translation:** "O Nāsatyas, Aśvins: of your chariot, which is *trivṛt* — furnished with three corners (*aśri*): the two shafts (*īṣā*) are joined at the front, and that [junction] is one corner; at the back they are separated, and there two corners are formed — of such a chariot, *trī cakrā* — the three wheels — where are they? Where they stand we cannot see. Those particular timbers *sanīḷāḥ* — [the *nīḷa* is the seat on the chariot, like a house, for sitting in] — those timbers which go with the *nīḷa*, *vandhuraḥ*, the supports for the fastening of the seat, three in number [two shafts with the axle, as I read]: where are they? We do not know where they stand. *Vājinaḥ rāsabhasya* — of your strong ass, standing in the place of a horse — *yogaḥ*, the yoking to the chariot: when? At what time it has been done we do not see. By that chariot — furnished with three wheels, three timbers for the seat, and the yoking of the ass — *yajñam*, our sacrifice, *upayāthaḥ* — you two reach our place of yoking [= arrival]: of such a chariot — the connection with what went before."
 
-### Page 113
+### Printed p. 113
 
 (The grammatical tail: *trī cakrā* — in both words the *śi* is dropped by *śeś chandasi bahulam*; *vandhuraḥ* — the Uṇādi suffix *ura* after *bandh*, the *v* Vedic; *sanīḷāḥ* — *sa* for *saha* by *vopasarjanasya*.)
 
@@ -2047,7 +2004,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 **English Translation (the source's own, p. 113)** — "Where are the wheels of the triangular car ? Where are the three beams with seats on them? when will you harness your powerful donkey (ass) to that car that you may come to this sacrifice.?" *(The better scan reads "sacrifice" — the earlier "sicrifice" [sic] was a misreading of the old scan; the stray full stop before the question mark is printed.)*
 
-### Page 114
+### Printed p. 114
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 114–115**
 
@@ -2067,7 +2024,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 *trivandhureṇa trivṛtā supeśasā rathenā yātamaśvinā ‖ (ṛ. saṃ. 1-147-3)*
 *trivandhureṇa trivṛtā rathena tricakreṇa suvṛtā yātamarvāk ‖ (ṛ. saṃ. 1-118-2)*
 
-### Page 115
+### Printed p. 115
 
 > त्रिवन्धुरो मघवा विश्वसौभगः शं न आ वक्षद्द्विपदे चतुष्पदे ॥ (ऋ. सं. १-१५७-३)
 > स पप्रथानो अभि पञ्च भूमा त्रिवन्धुरो मनसा यातु युक्तः ॥ (ऋ. सं. ७-६९-२)
@@ -2090,7 +2047,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 *harī te yuñjā pṛṣatī abhūtāmupāsthādvājī dhuri rāsabhasya | (ṛ. saṃ. 1-162-21)*
 *yatrā rathasya bṛhato nidhānaṃ vimocanaṃ vājino rāsabhasya ‖ (ṛ. saṃ. 3-53-5)*
 
-### Page 116 [Special Topics, continued]
+### Printed p. 116
 
 > युञ्जाथां रासभं रथे वीड्वङ्गे वृषण्वसू ॥ (ऋ. सं. ८-८५-७)
 
@@ -2104,7 +2061,8 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **vandhuraḥ** — *bandha bandhane*, a *kryādi* root; after it the Uṇādi suffix *ura*; *v* for *b* by Vedic usage.
 - **sanīḷāḥ** — *nīḷena saha vartante*; *tena saheti tulyayoge* — तेन सहेति तुल्ययोगे (*tena saheti tulyayoge*) — Pā. Sū. 2-2-28: a *bahuvrīhi*; *nīḷa* is the seat on the chariot; *vopasarjanasya* — वोपसर्जनस्य (*vopasarjanasya*) — Pā. Sū. 6-3-82: in a *bahuvrīhi* *sa* replaces *saha*. Rik 9 ends here (*|| 9 ||*); a tailpiece ornament closes p. 116.
 
-### Rik 34.10 (p. 117 onward, PDF 132–)
+### Printed p. 117
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 117; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2132,7 +2090,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 ---
 
-### Rik 34.10 (continued) — end of the bhāṣya grammar, Pratipadārtha, Bhāvārtha, English, Special Topics, grammar (pp. 118–120, PDF 132–134)
+### Printed p. 118
 
 **End of the grammar within the bhāṣya** *(p. 118; characterized)*: *yuvoḥ* — "explained already under *yuvor hi yantram*" (Rik 1); *iṣyati* — root *iṣa gatau*; *śyan* is *nit*, so the root's first syllable is acute, and *hi ca* (no sūtra number printed in the bhāṣya) bars the lowering of the verb after *hi*.
 
@@ -2157,7 +2115,8 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 - **yuvoḥ**: "explained under *yuvor hi yantram* (Ṛ. Saṃ. 1-34-1)".
 - **iṣyati**: root *iṣa gatau*, *divādi*; *laṭ*, *tip*; *divādibhyaḥ śyan*; *śyan* is *nit*, so *hi ca* — हि च (*hi ca*) — (Pā. Sū. 8-1-34) prevents the loss of accent and *ñnityādir nityam* — ञ्नित्यादिर्नित्यम् — (Pā. Sū. 6-1-197) makes the first syllable acute. Rik 10 ends here (*|| 10 ||*).
 
-### Rik 34.11 (pp. 120–124, PDF 135–139)
+### Printed p. 120
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(pp. 120–121; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2232,7 +2191,7 @@ pressings); **bhavatam** — (coming) be; **yuvoḥ** — of you two; **yantram 
 
 ---
 
-### Rik 34.11 — Vyākaraṇa-prakriyā, continued and concluded (pp. 125–127, PDF 140–142; grammar pages, noted briefly)
+### Printed p. 125
 
 Kannada prose with sūtras quoted; numerals zoom-checked against the better scan.
 
@@ -2243,7 +2202,8 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 - **bhavatam** (p. 127): root *bhū*, *loṭ*, second-person dual: "there are two sentences: '*sedhataṃ dveṣaḥ*' (ward off those who hate) and '*sacābhuvā bhavatam*' (be with us). For the lowering [*nighāta*] to come, the cause and the thing caused must lie in one sentence, as the rule *samānavākye nighāte yuṣmadasmadādeśā vaktavyāḥ* — समानवाक्ये निघाते युष्मदस्मदादेशा वक्तव्याः — (Pā. Sū. 8-1-18-5 as printed, a vārtika) teaches. Here, for *bhavatam* to be lowered, the word *dveṣaḥ* before it would have to be its cause; but that word lies in another sentence; so there is no *sarvānudātta*, and the root's accent stands."
 - **sacābhuvā**: Yāska in the Nirukta (Ni. 5-5): *sacā sahety arthaḥ*; *sacā bhavataḥ iti sacābhuvau*, suffix *kvip*; after *sacā bhū* the nominative dual *au*; *oḥ supi* — ओः सुपि — (Pā. Sū. 6-4-83): before a vowel-initial *sup*, a base whose last [*dhātu*] syllable is *u/ū* — with a preceding non-conjunct — takes *yaṇ*; here the ban *na bhūsudhiyoḥ* — न भूसुधियोः — (Pā. Sū. 6-4-84 as printed; for 6-4-85) stops the *yaṇ* for *bhū*, *sudhī*; then *aci śnudhātubhruvāṃ yvor iyaṅuvaṅau* — अचि श्नुधातुभ्रुवां य्वोरियङुवङौ — (Pā. Sū. 6-4-77): before a vowel-initial suffix a base ending in *śnu*, a *dhātu* ending in *i/u*, and *bhrū* takes *iyaṅ*/*uvaṅ*; so *sacābhuv + au*, and *supāṃ sulug…* gives *ā* for *au*. Rik 11 ends here (*|| 11 ||*).
 
-### Rik 34.12 (pp. 127–131, PDF 142–146)
+### Printed p. 127
+#### Ṛk 12
 
 *(The twelfth ṛk is the second Triṣṭup of the sūkta, per the introduction on p. 71.)*
 
@@ -2297,7 +2257,6 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 
 ---
 
-### Close of Sūkta 34
 
 **The sūkta has 12 Riks** (printed pp. 71–131; PDF 85–146), as the heading on p. 72 states ("ṛks 1–12"). On the metre, the introduction (p. 71) says the ninth and twelfth ṛks are Triṣṭup and the rest Jagatī, whereas the heading's metre line (p. 72) prints Jagatī for 1–8, 10, 11 and Triṣṭup for what I read as "9–12"; the two are recorded as printed, and the twelve ṛks as actually read are consistent with the introduction (Riks 9 and 12 as Triṣṭup). **No closing note** ("illige … sūktavu samāptavu") is printed at the end of the last grammar paragraph on p. 131, only a small ornament. **Sūkta 35** (*hvayāmy agnim*) **begins on the same leaf, printed p. 131 = PDF 146**, under the large heading *mūvattaidaneya sūktavu* ("the thirty-fifth sūkta"); its Sanskrit introduction on that page reads "*ekādaśarcam*" (eleven ṛks) where the Kannada anuvāda reads "ten" [?]; both and the rest of that page are **not translated here** and belong to the next session. The contents table's page for the start of Sūkta 35 (p. 131) is thus confirmed.
 
@@ -2305,11 +2264,11 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 
 ---
 
-## SŪKTA 35 *(printed p. 131 = PDF 146)*
+## Sūkta 35 (Maṇḍala 1)
 
 **॥ ॐ ॥** — **Thirty-fifth Sūkta** *(Kannada title line: "mūvattaidaneya sūktavu")*
 
-### Page 131 (PDF 146) — Sāyaṇa's introduction and the Kannada anuvāda
+### Printed p. 131
 
 *(The upper third of this leaf is the end of the grammar of Sūkta 34 Rik 12, already written above; the sūkta begins below the ornament.)*
 
@@ -2323,7 +2282,7 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 
 **Anuvāda (Kannada):** "*Hvayāmy agnim* is the fifth sūkta in the seventh anuvāka. In it there are **ten** [as printed; the Sanskrit above and the heading on p. 132 say eleven] ṛks. The ṛṣi of this sūkta is Hiraṇyastūpa. Of the ṛks of this sūkta the first and the ninth are in the Jagatī metre; the remaining ṛks are in Triṣṭup. Savitṛ is the deity of the whole sūkta; in the first ṛk, those named in the ṛk — Agni, Mitrāvaruṇa, Rātri, and Savitṛ — are the deities. The Anukramaṇikā says '*hvayāmy ekādaśa sāvitraṃ navamī jagaty ādyā ca liṅgoktadaivatapādāśraya*'. For the Vaiśvadeva-śastra mantras on the fourth day of the Ābhiplava-ṣaḍaha rite it is prescribed that this sūkta be recited; this is explained in the Āśvalāyana Śrauta-sūtra, in the section beginning '*tṛtīyasya tryaryamā*', in the sūtra '*hvayāmy agnim asya me dyāvāpṛthivī* (Ṛ. Saṃ. 2-32-1) *iti tisraḥ*' (Ā. Sū. 7-7)."
 
-### Page 132 (PDF 147) — heading of Sūkta 35 and Rik 35.1
+### Printed p. 132
 
 **॥ ॐ ॥**
 
@@ -2339,7 +2298,7 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 
 **Translation of the heading:** "Sūkta 35; Maṇḍala 1, Anuvāka 7; Aṣṭaka 1, Adhyāya 3, Varga 6, 7; ṛks in the sūkta: 1–11; Ṛṣi: Hiraṇyastūpa Āṅgirasa; Deity: for Rik 1 Agni, Mitra-Varuṇa, Night and Savitṛ, for Riks 2–11 Savitṛ; Metre: Jagatī for what is printed as '1–9' (an enlarged slice shows a dash or comma between the two numerals — the introduction on p. 131 says Riks **1 and 9**), Triṣṭup for 2–8, 10, 11." *(The heading is thus consistent with the introduction if the first group is read "1, 9".)*
 
-### Rik 35.1
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 132; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2386,13 +2345,13 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 
 ---
 
-### Rik 35.1 — Vyākaraṇa-prakriyā, continued and concluded (p. 135, PDF 150; grammar page, noted briefly)
+### Printed p. 135
 
 - **rātrīm** (concluded): in the Veda *ṅīp* comes after the word *rātri* even where the case is not *jas* [or *as*] — that *ṅīp* is itself *anudātta*; *rātri + ī*, the *i* of *rātri* is lost by *yasyeti ca* — यस्येति च — (no number printed), so *rātrī* is first-syllable acute; then *am*, with *ami pūrvaḥ* — अमि पूर्वः — (no number printed) giving *pūrvarūpa*; the single substitute standing in place of an unaccented vowel and an acute one takes the accent of the nearer, and by *udāttād anudāttasya svaritaḥ* — उदात्ताद् अनुदात्तस्य स्वरितः — (no number printed) the *ī* is *svarita*.
 - **niveśanīm**: *niviśante 'syām* — "in which they settle"; *karaṇādhikaraṇayoś ca* — करणाधिकरणयोश्च — (Pā. Sū. 3-3-117): *lyuṭ* after a root in the sense of instrument or locus — here locus (*adhikaraṇa* = support); root *viśa praveśane* with *ni*; *viś + yu*; *yuvor anākau* — युवोरनाकौ — (Pā. Sū. 7-1-1) gives *ana* for *yu*; *laghūpadha-guṇa*; *ni* + *veśana*; *lyuṭ* is *ṭit*, so *ṅīp* by *ṭiḍḍhāṇañdvayasajdaghnañmātrac…* — टिड्ढाणञ्द्वयसज्दघ्नञ्मात्रच्तयप्ठक्ठञ्कञ्क्वरपः — (Pā. Sū. 4-1-15): after a base ending in *a* that has at its end any of the *ṭit*-suffixes etc. which is not subordinate, *ṅīp* appears when the feminine is meant; *niveśan + ī*, loss of *a*.
 - **ūtaye**: root *ava rakṣaṇe*, *ktin*; *jvaratvarasrivyavimavāmupadhāyāś ca* — ज्वरत्वरस्रिव्यविमवामुपधायाश्च — (Pā. Sū. 6-4-20) gives *ūṭh* for the *v* and the penultimate; *ūtiyūtijūti…* — ऊतियूतिजूति… — (Pā. Sū. 3-3-97) makes *ktin* acute. The print then discusses *ekaḥ pūrvaparayoḥ* — एकः पूर्वपरयोः — (Pā. Sū. 6-1-84) with the vārtika "*vyākaraṇe 'pi hy anyatra dvayoḥ sthāninor eka ādeśaḥ*" and the Mahābhāṣya on *jvaratvara…* ("here, in the *jvaratvara* sūtra, one substitute stands in place of two substituends"), and the other view in the Bhāṣya ("इह तावत् ज्वरत्वरस्रिव्यविमवामुपधायाश्चेति । स्यान्द्वावूठौ नास्ति दोषः । सवर्णदीर्घत्वेन सिद्धम्" — *iha tāvat jvaratvarasrivyavimavām upadhāyāś ceti | syān dvāv ūṭhau nāsti doṣaḥ | savarṇadīrghatvena siddham* — "here, in *jvaratvara…*, there may be two *ūṭh* substitutes: no fault, it is achieved by the lengthening of like vowels") that there are two substitutes for the two substituends, made good by *savarṇadīrgha*. Rik 1 ends here (*|| 1 ||*).
 
-### Rik 35.2 (pp. 135–139, PDF 150–154)
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 135; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2436,7 +2395,7 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 
 ---
 
-### Rik 35.2 — Special Topics concluded and grammar (pp. 138–139, PDF 153–154; grammar page, noted briefly)
+### Printed p. 138
 
 **Special Topics, continued from p. 137**
 - **hiraṇyayena** = *suvarṇanirmitena*: "made of gold. It is a convention to describe the chariot of the Sun, or of Savitṛ, as golden: since at sunrise and at sunset the Sun is covered with shining reddish rays (like the colour of gold), the ṛṣis describe the Sun's chariot as golden."
@@ -2447,7 +2406,8 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 - **hiraṇyayena**: *ṛtvyavāstvyavāstvamādhvīhiraṇyayāni chandasi* — ऋत्व्यवास्त्व्यवास्त्वमाध्वीहिरण्ययानि छन्दसि — (Pā. Sū. 6-4-175): after the word *ṛtu* in the sense of "born in it" the suffix *yat* and *yaṇ*-substitution are given by *nipātana*; after *vāsu*, *yat* and *añ* together, *yaṇ*; after *madhu* in the feminine, *añ* and *yaṇ*; and *hiraṇyasya vikāraḥ*, "the product of gold", takes *mayaṭ* — here the *m* of *mayaṭ* is lost by *nipātana*: *hiraṇya + aya*; the *a* of *hiraṇya* is lost by *yasyeti ca* (Pā. Sū. 6-4-148); *aya* is first-syllable acute by the suffix-accent (*ādyudāttaś ca*). The print adds that the Kaumudī-author states a loss of the word *mas*, i.e. the group *m* + *a*, in this view, so that *hiraṇya + ya* would arise and *yasyeti ca* would be expected; since the loss of *m* is *asiddha*, it must be handled by the maxim *aṅgavṛtte punarvṛttāv avidhiḥ*; the lengthening that would arise by *akṛtsārvadhātukayor dīrghaḥ* must also be handled; the Veda-bhāṣya, on the ṛk Ṛ. Saṃ. 1-7-2 (middle digit the flat-footed 7), follows the same method; *ekādeśa udāttena…* (no number printed) is cited to say that the single substitute is acute.
 - **bhuvanāni**: root *bhū sattāyām*; the Uṇādi sūtra *bhūsūdhūbhrasjibhyaś chandasi* — भूसूधूभ्रस्जिभ्यश्छन्दसि — (U. Sū. 2-239 as printed here; the bhāṣya cites 2-80) gives *kyun* after *bhū sattāyām*, *ṣūṅ prāṇiprasave*, *dhūñ kampane*, *bhrasja pāke*; the *yu* of the suffix stays and *ana* replaces it; *aci śnudhātubhruvāṃ…* — Pā. Sū. 6-4-77 — *uvaṅ*; the suffix is *nit*, so the first syllable is acute. Rik 2 ends here (*|| 2 ||*).
 
-### Rik 35.3 (pp. 139–142, PDF 154–157)
+### Printed p. 139
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 139; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2496,14 +2456,14 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 
 ---
 
-### Rik 35.3 — Vyākaraṇa-prakriyā, concluded (p. 142, PDF 157; grammar page, noted briefly)
+### Printed p. 142
 
 - **pravatā** (concluded): after the *tuk* the form is *pravat*; the preverb *pra* + the third-case singular *ṭā*; in *pravat* the *va* is acute by the root's accent; once the compound with the preverb is made, *gatikārakopapadāt kṛt* — गतिकारकोपपदात्कृत् — (Pā. Sū. 6-2-139) lets the accent of the later member, the *kṛdanta*, stand.
 - **udvatā**: "here the preverb *ut* stands in place of *pra*; the rest of the process is as before."
 - **yajataḥ**: root *yaja devapūjāyām*; *bhṛmṛdṛśiyajiparvipacyamitamināmidayibhyo 'tac* — भृमृदृशियजिपर्विपच्यमितमिनमिदयिभ्योऽतच् — (U. Sū. 3-390 as printed here; the bhāṣya cites 3-110): *atac* after *yaj*: *yajata*.
 - **viśvā duritā**: *viśvāni duritāni*, second-case plural; the *śi* from *jaśśasoḥ śiḥ* is dropped by *śeś chandasi bahulam* — (Pā. Sū. 6-1-70); by the *sarvanāmasthāna* status the augment *num* had come and the lengthening of the penultimate; after the *luk* the *n* is lost. Rik 3 ends here (*|| 3 ||*).
 
-### Rik 35.4 (pp. 142–146, PDF 157–161)
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 142; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2549,7 +2509,7 @@ Kannada prose with sūtras quoted; numerals zoom-checked against the better scan
 
 ---
 
-### Rik 35.4 — Vyākaraṇa-prakriyā (pp. 145–146, PDF 160–161; grammar pages, noted briefly)
+### Printed p. 145
 
 Numerals zoom-checked against the better scan.
 
@@ -2561,7 +2521,8 @@ Numerals zoom-checked against the better scan.
 - **taviṣīm**: the root *tava* is established by usage, not in the sūtra-list; *tavater ṇid vā* — तवतेर्णिद्वा — (U. Sū. 1-48 as printed here; the bhāṣya cites 1-49): after *tav* the suffix *ṭiṣac*; *tav + iṣa*; the suffix is *ṭit*, so *ṅīp* by *ṭiḍḍhāṇañdvayasaj…* (Pā. Sū. 4-1-15); as a *cit* suffix it should be final-acute by *citaḥ saprakṛter bahvakajartham* — चितः सप्रकृतेर्बह्वकजर्थम् — (Pā. Sū. 6-1-163), "properly"; but placing the word in the *vṛṣādi* group, *vṛṣādīnāṃ ca* — वृषादीनां च — (Pā. Sū. 6-1-203), it is first-syllable acute.
 - **dadhānaḥ** (p. 146): root *ḍudhāñ dhāraṇapoṣaṇayoḥ*, *laṭ*; *laṭaḥ śatṛśānacau*, *śānac*; *juhotyādibhyaḥ śluḥ* — जुहोत्यादिभ्यः श्लुः — (Pā. Sū. 2-4-75) *ślu* for *śap*; *ślau* — श्लौ — (Pā. Sū. 6-1-10) doubling: *dhā-dhā-āna*; *hrasvaḥ* — ह्रस्वः — (Pā. Sū. 7-4-59) shortens the reduplicate; *abhyāse carca* — अभ्यासे चर्च — (Pā. Sū. 8-4-54): in the reduplicate *jhal* → *car* and *jaś*, so *dh* → *d* by similarity of place; *ubhe abhyastam* — उभे अभ्यस्तम् — (Pā. Sū. 6-1-5): both [the repeated parts] are called *abhyasta*; *abhyastānām ādiḥ* — (Pā. Sū. 6-1-189) — first-syllable acute. Rik 4 ends here (*|| 4 ||*).
 
-### Rik 35.5 (pp. 146–150, PDF 161–165)
+### Printed p. 146
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 146; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2599,7 +2560,7 @@ Numerals zoom-checked against the better scan.
 
 ---
 
-### Rik 35.5 (continued) — English, Special Topics and grammar (pp. 148–150, PDF 163–165)
+### Printed p. 148
 
 **English Translation (the source's own, p. 148)** — "Savitri' s horses with white legs harnessed to his chariot with a golden yoke have manifested light to mankind for all people and all the worlds are ever in the presence of the divine Savitri." *(Printed so, with "Savitri' s" and "harnessed .to" [sic] spacing.)*
 
@@ -2616,7 +2577,8 @@ Numerals zoom-checked against the better scan.
 - **daivyasya** (p. 149): after the root *div*, the *pacādi*-suffix *ac*, giving *deva*; *devād yañañau* — देवाद्यञञौ — (Pā. Sū. 4-1-85-3, as printed; a vārtika): after *deva* in the sixth case, in the *prāgdīvyatīya* senses, the suffixes *yañ* and *añ*; in the *Aṣṭādhyāyī* the meanings from *prāgdīvyatoṇ* — प्राग्दीव्यतोऽण् — (Pā. Sū. 4-1-83) up to *tena dīvyati khanati jayati jitam* — तेन दीव्यति खनति जयति जितम् — (Pā. Sū. 4-4-2) are called *prāgdīvyatīya*. *Tasyedam* — तस्येदम् — (Pā. Sū. 4-3-120) is one of those; here *yañ* is added; *deva + jas*, *yañ*, being a *taddhitānta* it has the name *prātipadika* and the *sup* is lost by *luk*; *devasyedam*; *taddhiteṣv acām ādeḥ* — तद्धितेष्वचामादेः — (Pā. Sū. 7-2-117): *vṛddhi* of the first vowel before a *ñit*/*ṇit taddhita*, so *e* → *ai*; *yasyeti ca* drops the *a* of *deva* [as the print says]: *daivya*; the sixth case *daivyasya*; *ñnityādir nityam* gives the first-syllable acute.
 - **upasthe** (p. 150): *ātaś copasarge kaḥ* — आतश्चोपसर्गे कः — (Pā. Sū. 3-1-136): after a root ending in *ā*, with a preverb as *upapada*, the suffix *ka*; "in the sūtra *supi sthaḥ* the *Śekhara* says: *idaṃ kevalopasargeṇa ātaś copasarga ity eva siddhe karmaṇy upapade 'pi na, āto 'nupa— ity ārambhāt* — this [rule] is not for the case with a preverb alone, since that is already achieved by *ātaś copasarge*, nor for an object as *upapada*, because *āto 'nupasarge…* is begun" ("so it is said"; hence *supi sthaḥ* does not apply where only a preverb is present); *upa + sthā + a*; *ato lopa iṭi ca* — (Pā. Sū. 6-4-64): the *ā* is lost before a *kit*/*ñit* *ārdhadhātuka* suffix beginning with a vowel and before *iṭ*. Rik 5 ends here (*|| 5 ||*).
 
-### Rik 35.6 (pp. 150–154, PDF 165–169)
+### Printed p. 150
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 150; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2662,7 +2624,7 @@ Numerals zoom-checked against the better scan.
 
 ---
 
-### Rik 35.6 — Vyākaraṇa-prakriyā (pp. 153–154, PDF 168–169; grammar pages, noted briefly)
+### Printed p. 153
 
 Kannada prose with sūtras quoted; the numerals are small and I give a number only where I could read it, otherwise the rule is named and left unnumbered.
 
@@ -2673,7 +2635,8 @@ Kannada prose with sūtras quoted; the numerals are small and I give a number on
 - **rathyam** (p. 154): *rathasyedam*; *rathād yat* — रथाद्यत् — *yat* after the sixth-case form of *ratha* in the sense "this belongs to"; *yasyeti ca* drops the *a*; *yato 'nāvaḥ* — यतोऽनावः — first-syllable acute (two vowels).
 - **cikētat**: root *kita jñāne*; *leṭ*, *tip*, *śap*; *kit + a + ti*; *itaś ca lopaḥ parasmaipadeṣu* — loss of the *i* of the ending; *leṭo 'ḍāṭau* — the augment *aṭ*; *juhotyādibhyaḥ śluḥ* — *śap* → *ślu*; *ślau* — doubling; the final *t* of the reduplicate dropped; *laghūpadha-guṇa*; *kuhoś cuḥ* — *k* → *c*: *cikētat*. "In the Dhātupāṭha now at hand the reading is *ki jñāne*; then the augment *t* must be called Vedic." *Anudātte ca* (Pā. Sū. 6-1-190): the first syllable of the *abhyasta* is acute before an unaccented *lasārvadhātuka*; because the word *yaḥ* is connected, the verb is not lowered (*yadvṛttayogād anighātaḥ*). Rik 6 ends here (*|| 6 ||*).
 
-### Rik 35.7 (pp. 155–158, PDF 170–173)
+### Printed p. 155
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 155; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2723,7 +2686,7 @@ Kannada prose with sūtras quoted; the numerals are small and I give a number on
 
 ---
 
-### Rik 35.7 — Vyākaraṇa-prakriyā, concluded (p. 158, PDF 173; grammar page, noted briefly)
+### Printed p. 158
 
 Numerals zoom-checked; rules whose printed number was not re-read are left unnumbered.
 
@@ -2734,7 +2697,8 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **ciketa**: root *kita jñāne*, *juhotyādi*; *liṭ*; *liṭi dhātor anabhyāsasya* — doubling: *kit + kit*; the final *t* of the reduplicate lost; *k* → *c*; *ci + kit*; *laghūpadha-guṇa*; *liṭ* → *ta*; the print remarks that the form with *e* instead of what *liṭas tajhayor eśirec* (Pā. Sū. 3-4-81) teaches is Vedic.
 - **katamām**: *vā bahūnāṃ jātiparipraśne ḍatamac* — वा बहूनां जातिपरिप्रश्ने डतमच् — the Mahābhāṣya rejects the words *jātiparipraśne* as unnecessary; when one is to be chosen among many, *ḍatamac* after *kim*, *yat*, *tat*; *ḍit*, so the *ṭi* (*im*) is lost, leaving *atama*; *ka + tama*; the suffix is *cit*, so the word is final-acute. Rik 7 ends here (*|| 7 ||*).
 
-### Rik 35.8 (pp. 159–160, PDF 174–175)
+### Printed p. 159
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 159; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2770,7 +2734,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 ---
 
-### Rik 35.8 — Special Topics and grammar (pp. 161–163, PDF 176–178; grammar pages, noted briefly)
+### Printed p. 161
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 161**
 - **aṣṭau kakubhaḥ pṛthivyāḥ** — "the eight directions: the four, east, west, south, north, and the four intermediate directions, south-east, south-west, north-west, north-east — together eight directions. *Eight points of the Horizon* [the print's English]."
@@ -2796,7 +2760,8 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **dāśuṣe** (p. 163): *dāśvān sāhvān mīḍhvāṃś ca* — दाश्वान्साह्वान्मीढ्वांश्च — the forms are irregular: *dāś dāne* with *kvasu*, with the absence of doubling and of *iṭ* by *nipātana* (against *liṭi dhātoḥ…*); in *sāhvān* the root *ṣaha marṣaṇe*, *parasmaipada*, with *kvasu*, no doubling, no *iṭ*, and lengthened penultimate; in *mīḍhvān* the root *miha secane*, with *kvasu*, lack of doubling and of *iṭ*; after *dāśvas* the fourth singular *ṅe*: *dāśvas + e*; *vasoḥ saṃprasāraṇam* — the *v* of a base ending in *vas* [with the name *bha*] becomes *u*, with *pūrvarūpa*; *dāśus + e*; *ādeśapratyayayoḥ* — *s* that is part of a suffix → *ṣ*; the print adds that in *śāsivasighasīnāṃ ca* the roots [*śās*, *vas*, *ghas*, *sī*…] are meant by association, not the suffix, so the *ṣatva* of that rule cannot arise here — "the sense is clear in the Śekhara and similar works".
 - **vāryāṇi**: *vṛñ sambhaktau*; *ṛhaloṇyat* — ऋहलोर्ण्यत् — *ṇyat* after a root ending in *ṛ* or in a consonant; *vṛ + ya*; *aco ñṇiti* — *vṛddhi*: *vārya*; *īḍavandavṛśaṃsaduhāṃ ṇyataḥ* — ईडवन्दवृशंसदुहां ण्यतः — the first syllable of a word in *ṇyat* from these roots is acute; the sūtra names *vṛ*, not *vṛñ*, so — since *vṛñ* would otherwise take *kyap* by *ētisstuśāsvṛdṛjuṣaḥ kyap* — the vārtika *vṛñaḥ grahaṇaṃ kartavyam* ("*vṛñ* must be taken in") is cited; and in *īḍavanda…* the word *vṛ* is held to mean the root *vṛñ*; otherwise *ṇyat* would not apply. Rik 8 ends here (*|| 8 ||*).
 
-### Rik 35.9 (pp. 163–165, PDF 178–180)
+### Printed p. 163
+#### Ṛk 9
 
 *(The ninth ṛk is the second Jagatī of the sūkta, per the introduction on p. 131.)*
 
@@ -2842,7 +2807,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 ---
 
-### Rik 35.9 — Special Topics concluded and grammar (pp. 166–168, PDF 181–183; grammar pages, noted briefly)
+### Printed p. 166
 
 **Special Topics, continued from p. 165 (p. 166)**
 - **ubhe dyāvāpṛthivī antar īyate** — "below the earth, above heaven: [he] moves between these worlds, by the path of the mid-region; such is the meaning."
@@ -2864,7 +2829,8 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **veti**: root *vī gatiprajanakāntyasanakhādaneṣu*; *laṭ*, *tip*, *śap*; *ādiprabhṛtibhyaḥ śapaḥ*: *luk* of *śap*; *guṇa*; *tip* is *pit* and so unaccented; the root's own accent stays; this is the second *tiṅanta* of the sentence, so *cādilope* is not applicable; but since it stands after the *tiṅanta* *bādhate*, the lowering by *tiṅ ṅatiṅaḥ* does not arise (it requires a non-*tiṅ* before).
 - **ṛṇoti** (pp. 167–168): root *ṛṇu gatau*, *tanādi*; *laṭ*, *tip*; *tanādikṛñbhya uḥ* — तनादिकृञ्भ्य उः — the suffix *u*; with this *u* as the cause *laghūpadha-guṇa* would arise; the teachers Ātreya, Āpiśali and others, by *saṃjñāpūrvako vidhir anityaḥ* (Paribhā. 95), hold that *guṇa* does not arise in the *tanādi*; by their opinion no *guṇa* here. Or, following *bahulam etannidarśanam*, the root *ṛ* is read in the *svādi* class, and *svādibhyaḥ śnuḥ* gives the *śnu* of the *vikaraṇa*, an *apit sārvadhātuka* and so *ṅit*; *kṅiti ca* prevents *guṇa*; the result is *ṛṇoti*. Rik 9 ends here (*|| 9 ||*).
 
-### Rik 35.10 (pp. 168–170, PDF 183–185)
+### Printed p. 168
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 168; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2922,7 +2888,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 ---
 
-### Rik 35.10 — Special Topics concluded and grammar (pp. 171–173, PDF 186–188; grammar pages, noted briefly)
+### Printed p. 171
 
 **Special Topics, continued from p. 170 (p. 171)** — the list of examples for *yātudhānān*, two more ṛks:
 
@@ -2945,7 +2911,8 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **pratidoṣam** (pp. 172–173): *doṣā* = night; the phrase *doṣāṃ prati*; *prati* compounded with *doṣā*: *avyayaṃ vibhaktisamīpasamṛddhivṛddhyarthābhāvātyayāsampratiśabdaprādurbhāvapaścādyathānupūrvyayaugapadyasādṛśyasampattisākalyāntavacaneṣu* — an indeclinable in any of these senses (case-sense, proximity, prosperity…) compounds with a *subanta*, and it is *avyayībhāva*; here *yathā*-sense; the four senses of *yathā* are *yogyatā* (fitness), *vīpsā* (repetition), *padārthānativṛtti* (not exceeding) and *sādṛśya* (likeness); here *vīpsā*: "*vīpsā* means *vyāpti*, relating fully; when *vīpsā* is shown in a sentence, doubling comes by *nityavīpsayoḥ*; but in a compound the *vīpsā* is already expressed and so no doubling — so Kaiyaṭa says on a rule [the word printed *hayavarāṭ*]"; *avyayībhāvaś ca* — neuter; *hrasvo napuṃsake prātipadikasya* — shortening; *nāvyayībhāvād ato 'm tv apañcamyāḥ* — after an *avyayībhāva* ending in *a* the *sup* is replaced by *am* (not *luk*), except the fifth case; *amipūrvaḥ*: *pūrvarūpa*: *pratidoṣam*.
 - **gṛṇānaḥ** (p. 173): root *gṝ śabde*, *kryādi*; *laṭ* in the passive, *śānac*; *kryādibhyaḥ śnā* — *śnā* as the *vikaraṇa*: *gṛ + nā + āna*; the root's vowel is shortened [the print: *pvādīnāṃ hrasvaḥ*]; *ṛvarṇān nasya ṇatvaṃ vācyam* (vārtika): *n* → *ṇ*; *cita*: final-acute. Rik 10 ends here (*|| 10 ||*).
 
-### Rik 35.11 (pp. 173–176, PDF 188–191)
+### Printed p. 173
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 173; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -2998,7 +2965,6 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 ---
 
-### Close of Sūkta 35
 
 **The sūkta has 11 Riks** (printed pp. 131–176; PDF 146–191), as the heading on p. 132 states ("ṛks 1–11") and the Sanskrit introduction ("*ekādaśarcam*") says; the Kannada anuvāda's "ten" (p. 131) is thus a slip. The metre line of the heading, read together with the introduction, makes Riks 1 and 9 Jagatī and the rest Triṣṭup. **Closing note** (p. 176, in Kannada, printed in ordinary type under the last grammar paragraph): *illige mūraneya sūktavu mugidudu* — "Here the third sūkta [of this Adhyāya] is finished" (Sūkta 35 is the third of the Third Adhyāya, after Sūktas 33 and 34; the sūkta's number is not given, and this is not the "*samāptavu*" formula of earlier volumes); no varga-end statement is printed (the bhāṣya of Ṛk 11 ends *|| 7 ||*, p. 174, closing Varga 7). An ornament follows.
 
@@ -3008,13 +2974,13 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 ---
 
-## SŪKTA 36 *(printed p. 176 foot = PDF 190)*
+## Sūkta 36 (Maṇḍala 1)
 
 **॥ ॐ ॥** — **Thirty-sixth Sūkta** *(Kannada title line: "mūvattāraneya sūktavu")*
 
 *(The Eighth Anuvāka of Maṇḍala 1 begins here; the sūkta begins on the lower third of printed p. 176, after the closing note of Sūkta 35.)*
 
-### Pages 176–177 (PDF 190–191) — Sāyaṇa's introduction and the Kannada anuvāda
+### Printed p. 176
 
 **Sāyaṇa's introduction** *(printed in Kannada script; the opening lines are at the foot of p. 176, the rest on p. 177; re-read from the better scan, PDF 191–192)*
 
@@ -3026,7 +2992,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 **Anuvāda (Kannada), p. 177** — "The eighth anuvāka of the first maṇḍala begins with the sūkta *pra vo yahvam*. In this anuvāka there are eight sūktas. In the first of these, *pra vo yahvam*, there are twenty ṛks. For all eight sūktas of this anuvāka the ṛṣi is Kaṇva, the son of Ghora. Of the ṛks of this sūkta, the odd ṛks, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, are of the Bṛhatī metre, since the third pāda has twelve syllables; the even ṛks, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, are of the Satobṛhatī metre, since the first and third pādas have twelve syllables. Agni is the deity of this sūkta, and the *yūpa* is the deity of the 13th and 14th ṛks, *ūrdhva ū ṣu* and *ūrdhvo naḥ*. The Anukramaṇikā says: '*pra vo viṃśatiḥ kaṇvo ghaura āgneyaṃ prāgāthamūrdhva ū ṣu yaupyāv iti*' — that is, for the sūkta of twenty ṛks beginning *pra vo*, Kaṇva Ghaura is the ṛṣi, Agni the deity, and the metre *prāgātha*; the two ṛks *ūrdhva ū ṣu* are addressed to the *yūpa*. Since the two ṛks *ūrdhva ū ṣu* are addressed to the *yūpa*, it is natural to think that they are not addressed to Agni; and it is the custom not to recite them in the recital of the Agni *kratu* mantras. This matter is explained in the Āśvalāyana Śrauta-sūtra, in the sūtra '*enā vo agniṃ* (Ṛ. Saṃ. 7-16-1) *pra vo yahvam* (Ṛ. Saṃ. 1-36-1)' (Ā. Sū. 4-13); so the whole sūkta is said to be addressed to Agni. In the view that the ṛks 13–14, though connected, are of a deity other than Agni, one may cite as an example the last ṛks of the sūktas '*vasiṣṭhā hi*' (Ā. Sū. 4-13); that [view] cannot be maintained; so how can these ṛks 13–14 be addressed to the *yūpa*? There is no fault in that: since these ṛks praise Agni, who stands as the support of the *yūpa*, they are counted as addressed to Agni, but they are not recited in the *kratu* of Agni; if the *adhiṣṭhāna* (support) is taken as the main thing, then that they are addressed to the *yūpa* is not contradicted either."
 
-### Page 178 (PDF 192) — close of the anuvāda and heading of Sūkta 36
+### Printed p. 178
 
 **Anuvāda, continued (p. 178):** "…When the mantras of the Bṛhatī metre connected with the Āgneya *kratu* are recited at the time of the *prātaranuvāka* recital, this sūkta *pra vo yahvam* is to be recited; this is laid down in the Āśvalāyana Śrauta-sūtra, in the section '*athaitasyā rātrer vivāsakāle*', where the ṛks *enā vo agniṃ* (Ṛ. Saṃ. 7-16-1) and *pra vo yahvam* (Ṛ. Saṃ. 1-36-1) are prescribed."
 
@@ -3046,7 +3012,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 **Translation of the heading:** "Sūkta 36; Maṇḍala 1, Anuvāka 8; Aṣṭaka 1, Adhyāya 3, Varga 8, 9, 10, 11; ṛks in the sūkta: 1–20; Ṛṣi: Kaṇva Ghaura; Deity: Agni for 1–12 and 15–20, Agni or the *yūpa* for 13–14; Metre: Prāgātha-Bārhata; the odd ṛks Bṛhatī, the even Satobṛhatī [as listed]; and the thirteenth is an *Upariṣṭādbṛhatī* according to the Aitareya Brāhmaṇa (2-2), by the division of the pādas." *(Translation of the metre note mine and tentative.)*
 
-### Rik 36.1 (pp. 178–182, PDF 192–196)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 178)*
 
@@ -3060,7 +3026,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 *(Reading note, written after viewing the Pada: the Saṃhitā's last word-run "idanya" is the Pada's* it | anye*; the Saṃhitā joins them without sandhi change.)*
 
-### Page 179
+### Printed p. 179
 
 **Pada-pāṭha** *(p. 179)*
 
@@ -3092,7 +3058,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 **Bhāvārtha** *(p. 180)* — "O priests who perform the sacrifice, and sacrificers, you, the many people, delight the deities by worship and the like and look for their favour. For all of you, at the sacrifice, the favour of Agni, the representative and the best, must come first. All the ṛṣis everywhere praise that Agni. We too, with excellent words of praise in the form of *sūktas*, pray that he, who gives you what you desire, should favour you."
 
-### Page 180
+### Printed p. 180
 
 **English Translation (the source's own, p. 180)** — "(O, priests and sacrificers) let us **priase** [sic] the mighty Agni with sacred hymns, the same Agni whom others also praise and for the **benifit** [sic] of you who are many and who desire to worship the gods." *(Printed so, with the "(O, priests and sacrificers)" in brackets.)*
 
@@ -3102,7 +3068,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **devayatīnām** = *devān kāmayamānānām*: "of those who wish for the deities, who seek to praise the deities."
 - **īmahe** — "*īmahe* is read among the seventeen words of the sense of begging beginning *yāmi* (Ni. 3-19); so *īmahe* means 'we beg, we pray'."
 
-### Page 181
+### Printed p. 181
 
 - **sīm** — "'*sīm iti parigrahārthīyo vā padapūraṇo vā*' (Ni. 1-7), says Yāska — '*sīm* is [a word] of the sense of "all round", or a mere filler of the pāda'; so here this word has no special principal meaning; it is used to fill out the pāda." *(Translation of the Nirukta quotation mine and tentative.)*
 
@@ -3111,7 +3077,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **viśām**: root *viśa praveśane*, *kvip*, then *āṇ viṭ* [as read] — in the seventh/genitive plural *sup* follows and the base is of one vowel; *sāvekācas tṛtīyādir vibhaktiḥ* — सावेकाचस्तृतीयादिर्विभक्तिः — (Pā. Sū. 6-1-168) an ending from the third case on after a one-vowelled base [when it is not … the *sāva*] is acute: *ām* is acute.
 - **devayatīnām** (pp. 181–182): *devān ātmana icchantyaḥ devayantyaḥ*; *supa ātmanaḥ kyac* — सुप आत्मनः क्यच् — (Pā. Sū. 3-1-8) *kyac* optionally after a *sup*-word in the object of the sense *icchati*; *deva + śas + ya*; since it ends in *kyac* it is called a *dhātu*; the *sup* [*śas*], which belongs to the base, is lost by *supo dhātuprātipadikayoḥ*; *deva + ya*; now *kyaci ca* — क्यचि च — (Pā. Sū. 7-4-33) would give *ī*, and *akṛtsārvadhātukayor dīrghaḥ* (Pā. Sū. 7-4-25) the lengthening before a *yādi* suffix; the print says both are blocked by *na chandasy aputrasya* — न छन्दस्यपुत्रस्य — (Pā. Sū. 7-4-35) in the Veda no *ī* or lengthening for an *a*-ending base other than *putra* before *kyac*; "though in the Aṣṭādhyāyī only the *ītva* was taught earlier, this blocking is to be understood for it only; but *aśvāghasyāt* — अश्वाघस्यात् — (Pā. Sū. 7-4-77 [as printed; for 7-4-37]) in the Veda *ā* for *aśva* and *agha* before *kyac*, as in *aśvāyantaḥ*, *aghāyavaḥ* — would be pointless if *na chandasi* blocked it; so *na chandasi* must block both [the *ītva* and the lengthening] and this is established by that *jñāpaka*";
 
-### Page 182
+### Printed p. 182
 
 (continued, p. 182) *laṭ*, *śatṛ*, *kartari śap*; *śap* is *pit*, so *anudātta* by *anudāttau suppitau*; since *śatṛ* is *lasārvadhātuka*, the accent *tāsyanudāttenṅidadupadeśāt…* applies; the *kyac* is acute by the *cit* accent; the *a* of *kyac* with the *a* of *śap* becomes the later form by *ato guṇe* (Pā. Sū. 6-1-97), acute by *ekādeśa udāttena*, and again the later form [with *śatṛ*], likewise acute, so in *devayat* the *śatṛ* stands acute; then *ugitaś ca* (Pā. Sū. 6-3-45 [as printed; for 4-1-6]) — *ṅīp* in the feminine; the print notes that *ekādeśa udāttenodāttaḥ* (Pā. Sū. 8-2-5) is in the second *pāda* of the eighth *adhyāya*, so that when the work of the seven *adhyāyas* is done by *śaturanumo nadyajādī* (Pā. Sū. 6-1-173), *pūrvatrāsiddham* (Pā. Sū. 8-2-1): when the work of the sixth *adhyāya* is done, the later [eighth-*adhyāya*] rules are *asiddha*, so one would expect the single-substitute accent to be *asiddha*; but the Mahābhāṣya on *svarito vānudātte padādau* (Pā. Sū. 8-2-6) — "*ekādeśasvaro 'ntaraṅgaḥ ayavāyāvekādeśa śatṛsvaraikānudāttasarvānudāttārtham*" [as printed] — says that the single-substitute accent is established when the accent of the *śatṛ* is made the cause; and since the word ends in *śatṛ* it is final-acute; so *śaturanumo nadyajādī* gives the acute to the ending.
 - **sūktebhiḥ** (p. 182): root *vaca paribhāṣaṇe*; *ktic ktau ca saṃjñāyām* — क्तिच्क्तौ च संज्ञायाम् — *ktic*; *vacisvapiyajādīnāṃ kiti* — *saṃprasāraṇa*; *su* as preverb; *su + ukta*; *savarṇadīrgha*; *coḥ kuḥ* — *c* → *k*: *sūkta*; *bhis* does not take *ais*, by the Vedic *bahulam*; *thāthaghañktājabitrakāṇām*: final-acute of the later member.
@@ -3119,7 +3085,8 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 ---
 
-### Rik 36.2 (pp. 183–186, PDF 197–200)
+### Printed p. 183
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 183)*
 
@@ -3155,7 +3122,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 *(Sense, as before:)* *sahovṛdham* (root *vṛdhu vṛddhau* with the sense of the causative understood [*antarbhāvitaṇyartha*], *kvip*; the later member of a *kṛt*-compound keeps its natural accent); *haviṣmantaḥ* (*haviḥ eṣāṃ santi*; *matup*; here the word has no *pada*-name before *matup*, so the *ru*-rules do not apply); *vidhema* (*vidha vidhāne*, *tudādi*; *liṅ*, the augment *yāsuṭ*, loss of *s*; *śa*; *iya*-substitution; no *guṇa*); *sumanāḥ* (*śobhanaṃ mano yasya*; *somanasī alomoṣasī*: the later member after *su*, ending in *manas*, is first-syllable acute); *bhava* (the accent of the verb not lowered because it stands at the beginning of the third pāda: *pādādityāt tiṅ atiṅaḥ*…; in the Saṃhitā lengthened by *dvyacotastiṅaḥ*); *santya* (*ṣaṇu dāne*; *ktic*; "*santiḥ* is a giver", *santyaḥ* — *tatra bhavaḥ*; *bhave chandasi yat*; vocative).
 
-### Page 184
+### Printed p. 184
 
 **Pratipadārtha** *(p. 184)* — "**janāsaḥ** — the people who perform the sacrifice; **sahovṛdham** — [him] who increases strength; **agnim** — the deity Agni; **dadhire** — take refuge in (O Agni!); **haviṣmantaḥ** — we, too, holding the oblation (ready); **te** — you; **vidhema** — we worship; **vājeṣu** — in matters of food; **santya** — O Agni, you who are generous in giving; **saḥ tvam** — such a you; **adya** — today; **iha** — in this sacrifice of ours; **naḥ** — to us; **sumanāḥ** — of favourable mind; **avitā** — a protector; **bhava** — be."
 
@@ -3170,7 +3137,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **haviṣmantaḥ** = *havir yuktā vayam*: "we, who have made oblations ready to offer to you."
 - **sumanāḥ** = *śobhanamanaskaḥ*: "one of good, or generous, mind towards us."
 
-### Page 185
+### Printed p. 185
 
 - **avitā** = *rakṣitā*: "a protector; one who guards us."
 - **vājeṣu santya** — "one generous, giving in matters of food and other foods."
@@ -3183,11 +3150,11 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **bhava**: *loṭ*, second-person singular; "it stands at the beginning of the fourth pāda; *anudāttaṃ sarvam apādādau* is prohibited for what is at the beginning of a pāda; so the wholly-unaccented accent of *tiṅ ṅatiṅaḥ* does not come; in the Saṃhitā *dvyacotastiṅaḥ* (Pā. Sū. 6-3-135) lengthens the *a* of a *tiṅ*-form with two vowels: *bhavā*".
 - **santya** (pp. 185–186): root *ṣaṇu dāne*; *dhātvādeḥ ṣaḥ saḥ*; *ktic ktau ca saṃjñāyām* (Pā. Sū. 3-3-174) — in the sense of a name or a blessing, *ktic*/*kta* after roots; "*sanutāt* — *santiḥ*: *san + ti*";
 
-### Page 186
+### Printed p. 186
 
 (continued, p. 186) *na ktici dīrghaś ca* — न क्तिचि दीर्घश्च — (Pā. Sū. 6-4-39) before *ktic* the lengthening and the loss of the nasal that other rules teach for roots like *vana*, *tana* do not apply; *anunāsikasya kvijhaloḥ kṅiti* (Pā. Sū. 6-4-15) — but this lengthening is also blocked; *anudāttopadeśavanatitanotyādīnām anunāsikalopo jhali kṅiti* (Pā. Sū. 6-4-37) — the loss of the nasal is likewise prohibited; the nasals are the *ñ*, *m*, *ṅ*, *ṇ*, *n* of the fifth letters; *titutra…* (Pā. Sū. 7-2-9) — no *iṭ*; *santiḥ* means "a giver" — *santyaṃ bhavaḥ*, *santyaḥ*; *bhave chandasi* (Pā. Sū. 4-4-110) — *yat* in the Veda in the sense "born, existing in"; *santi + ya*; *yasyeti ca* — loss of the *i*; the vocative singular. Rik 2 ends here (*|| 2 ||*).
 
-### Rik 36.3 (pp. 186–189, PDF 200–203)
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 186)*
 
@@ -3207,7 +3174,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 *pra | tvā | dūtam | vṛṇīmahe | hotāram | viśva-vedasam ||*
 *mahaḥ | te | sataḥ | vi | caranti | arcayaḥ | divi | spṛśanti | bhānavaḥ || 3 ||*
 
-### Page 187
+### Printed p. 187
 
 **Sāyaṇa-bhāṣya** *(p. 187, in full)*
 
@@ -3231,7 +3198,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 **English Translation (the source's own, p. 187)** — "We select ( invoke ) you, O Agni, the messenger and invoker of gods ; **yon** [sic] are **ɔndowed** [sic] with all knowledge ; you are mighty and your flames spread in all directions touching even heaven·" *(the print ends with a raised dot where a full stop is expected)*.
 
-### Page 188
+### Printed p. 188
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 188**
 - **dūtam** — "since there is a Vedic statement '*agnir devānāṃ dūta āsīt*', Agni is the messenger who goes to men and calls the gods to them."
@@ -3244,12 +3211,12 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **viśvavedasam**: *viśvaṃ vetti iti viśvavedāḥ* — "one who knows the universe"; root *vida jñāne*; *sarvadhātubhyo 'sun* — the Uṇādi suffix *asun* (U. Sū. 4-628 [?] as read: ೪-೬೨೮, the 6 and 2 not certain); since it belongs to the *marudvṛdhādi* group, the first member is final-acute (*pūrvapadāntodāttatva*); or, as the Nirukta says (Ni. 2-1-4, as printed), *veda* is a word for wealth: *viśvaṃ vedo dhanaṃ yasya saḥ* — "he whose wealth is the whole [world]"; a *bahuvrīhi*, by which *bahuvrīhau prakṛtyā pūrvapadam* would give the natural accent of the first member, but this is overridden by *bahuvrīhau viśvaṃ saṃjñāyām* (Pā. Sū. 6-2-106) — in a *bahuvrīhi* where a name is shown the first member *viśva* is final-acute; hence final-acute.
 - **mahaḥ**: root *maha pūjāyām*; *kvip ca* (Pā. Sū. 3-2-76) — *kvip*; the genitive singular, printed *jas* [sic; for *ṅas*]; when the *sup* follows, *maṭ* [as printed] is one-vowelled, so *sāvekācas tṛtīyādir vibhaktiḥ* (Pā. Sū. 6-1-168) — the ending from the third case onward after a one-vowelled base is acute, hence *as* is acute; or *mahat* from *vartamāne pṛṣanmahadbṛhajjagacchatṛvac ca*… (U. Sū. 2-242, as printed) — *mahat* formed with the suffix *ati*, whose *āt* is lost in the Veda; the ending has its natural accent; since the *śatṛ*-like substitution applies, *śaturanumo nadyajādī* (Pā. Sū. 6-1-173) may be cited as well for the ending's accent.
 
-### Page 189
+### Printed p. 189
 
 - **sataḥ** (p. 189): root *as bhuvi*, *laṭ*, *śatṛ*, *śap*; *ādiprabhṛtibhyaḥ śapaḥ* — *luk* of *śap*; *as + at*; *śnasor allopaḥ* — श्नसोरल्लोपः — (Pā. Sū. 6-4-111) the *a* of *as* and of *śnā* is lost before a *kit*/*ñit* *sārvadhātuka*: *s + at*; *sat*, genitive singular (printed *jas* [sic]), *śaturanumo nadyajādī* — the ending after a word ending in *śatṛ* that is final-acute and does not take *num* is acute: *sataḥ*.
 - **divi**: *ūḍidaṃ padādyāpumrai­dyubhyaḥ* (Pā. Sū. 6-1-171) — the *asarvanāmasthāna* ending after *div* is acute: *divi*. Rik 3 ends here (*|| 3 ||*).
 
-### Rik 36.4 (p. 189 onward, PDF 203–)
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 189)*
 
@@ -3271,9 +3238,8 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 ---
 
-### Rik 36.4 (continued) — bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics, grammar (pp. 190–191, PDF 205–206)
+### Printed p. 190
 
-### Page 190
 
 **Sāyaṇa-bhāṣya** *(p. 190, in full)*
 
@@ -3301,7 +3267,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **pratnam** = *purātanam*: "Agni is long famed as the messenger of the gods."
 - **sam indhate** = *samyag dīpayanti*: "they cause [him] to shine well; they put wood and the like into Agni and make him blaze well."
 
-### Page 191
+### Printed p. 191
 
 - **tvayā** — "by you, or by your help."
 - **yas te dadāśa martyaḥ** — "that man who offers oblations to you."
@@ -3312,7 +3278,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **indhate**: root *ñi-indhī dīptau*, *laṭ*, *jha*; *ātmanepadeṣv anataḥ* — आत्मनेपदेष्वनतः — (Pā. Sū. 7-1-5) in the *ātmanepada*, a *jh* [of the ending] after a base not ending in *a* is replaced by *at*: so *jha* → *at*; *rudhādibhyaḥ śnam* (Pā. Sū. 3-1-78) — *śnam*, which is *mit*, placed after the last vowel by *midaco 'ntyāt paraḥ*; *ind + na + dh + at*, *śnān nalopaḥ* (Pā. Sū. 6-4-23) — loss of the *n* [of *śnam*] before the *jh* [of the ending]: the *n* in front; and *śnasor allopaḥ* — loss of the *a* of *śnam*, as the earlier mantra [Rik 3] explains.
 - **dadāśa**: root *dāśṛ dāne*, *liṭ*, *tip*; *parasmaipadānāṃ ṇalatusustha…* — *ṇal*; doubling (*dvitva*), shortening (*hrasva*), the *ś* in the reduplicate: by *abhyāse carca* — the *jaś* [or *car*] for its own class: "*prakṛtijaś*"; the letter before the *ṇal* suffix is acute by *liti* (Pā. Sū. 6-1-193); because the relative word *yaḥ* [in *yas te dadāśa*] is connected, *yadvṛttayogād anighātaḥ*; the print recalls that "*pūjanāt pūjitam anudāttaṃ kāṣṭhādibhyaḥ*", in the sūtra with the repeated *pūjita*, the separation notwithstanding, the prohibition of *yadvṛtta* stands, as shown before: so *tiṅ ṅatiṅaḥ*'s wholly-unaccented does not arise. Rik 4 ends here (*|| 4 ||*).
 
-### Rik 36.5 (pp. 191–195, PDF 205–209)
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 191)*
 
@@ -3324,7 +3290,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 *(Saṃhitā accents as printed; Pada unaccented. In* viśvā *the underline stands under* śvā*.)*
 
-### Page 192
+### Printed p. 192
 
 **Pada-pāṭha** *(p. 192)*
 
@@ -3352,7 +3318,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 
 **Pratipadārtha** *(p. 192)* — "**agne** — O Agni; **mandraḥ** — the giver of delight; **hotā** — the caller [of the gods to the sacrifice]; **viśām** — of the people who are sacrificers; **gṛhapatiḥ** — the protector of the house; **dūtaḥ** — the messenger of the gods; **asi** — you are; **devāḥ** — the gods, earth and the rest; **yāni** — which; **dhruvā** — steady; **vratā** — works; **akṛṇvata** — have done (the support of the earth, Parjanya's raining, the Sun's shining, and in the same way the works suited to the nature of the other gods); **viśvā** — [for the welfare of the world] all those; **tve** — in you; **saṃgatāni** — joined together, are bound up."
 
-### Page 193
+### Printed p. 193
 
 **Bhāvārtha** *(p. 193)* — "O Agni, you are a kinsman to men and to the gods alike. You are the giver of delight to all. You call the gods to their sacrifices on men's behalf. You are the protector of the sacrificers' homes. You are the messenger of the gods to men, and the support of all their works. The works the earth does in supporting, the work Parjanya does in raining, the work the Sun does in shining, and likewise all the works that the other gods firmly carry on for the welfare of the world, all those join and are bound up in you — that is, they proceed through you."
 
@@ -3368,7 +3334,7 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 **Vyākaraṇa-prakriyā** *(pp. 193–195, PDF 207–209 — grammar pages, noted briefly)*
 - **gṛhapatiḥ** (pp. 193–194): *gṛhasya patiḥ* — "the lord of the house"; the word *pati* ends in the Uṇādi suffix *ḍati* [*pāteḥ ḍatiḥ*]; *patyāv aiśvarye* — पत्यावैश्वर्ये — (Pā. Sū. 6-2-18): when *pati* in the sense of lordship follows, the first member of a *tatpuruṣa* keeps its natural accent; so *gṛha*, the first member, keeps its own accent. 
 
-### Page 194
+### Printed p. 194
 
 (continued, p. 194) *Gṛha* is formed with *gehe kaḥ* (Pā. Sū. 3-1-144): the suffix *ka* after *graha upādāne* when *geha* (a house) is the agent; *grahijyāvayivyadhivaṣṭi…* — *saṃprasāraṇa* of *gṛ*: *gṛha*; the suffix-accent makes it final-acute.
 - **tve** (p. 194): after *yuṣmad*, the seventh-case singular *ṅi*, replaced by *śe* by *supāṃ sulug…*; *tvamāv ekavacane* — त्वमावेकवचने — (Pā. Sū. 7-2-92 [as printed; for 7-2-97]) *tva*, *ma* replace the end-portion of *yuṣmad*, *asmad* in the singular, so *tva*; because the ending is a substitute, *yo 'ci* does not apply; *śeṣe lopaḥ* (Pā. Sū. 7-2-90) — loss of the remaining *d* [or *ad*] before an ending: "the first view is the *ṭi*-loss alternative (loss of the *ad* that is left beyond the *ma*), the second is the final-letter-loss alternative. *Tva*, *ma* are said to be *ajanta* or *halanta*, two views"; on the *ajanta* view, *ato guṇe* gives *pararūpa*; *tvad + e*: the loss of the *ṭi*; and by *anudāttasya ca yatrodāttalopaḥ* the *e* is acute; the root *yuṣ* has the Uṇādi *madik* — *yuṣyasibhyāṃ madik* — so the suffix-accent gives the *ad* acute, and it becomes the cause of its loss; in the final-letter-loss view, *tva + e*: *ato guṇe* gives *pararūpa*, and *ekādeśa udāttenodāttaḥ* makes the *e* acute.
@@ -3376,11 +3342,11 @@ Numerals zoom-checked; rules whose printed number was not re-read are left unnum
 - **vratā, dhruvā**: these forms stand for *vratāni*, *dhruvāṇi*; in both the *śi* is lost by *śeś chandasi bahulam*.
 - **akṛṇvata** (pp. 194–195): root *kṛvi hiṃsākaraṇayoḥ ca*, *idit*, so *idito num dhātoḥ*; "this root is in the first class and also read in the *svādi* class; in the sense of motion too it has
 
-### Page 195
+### Printed p. 195
 
 usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanepada* comes; *laṅ*, *jha*; *dhinvikṛṇvor a ca* — धिन्विकृण्व्योर च — (Pā. Sū. 3-1-80): after *dhinv* and *kṛṇv* the final letter becomes *a*, and *u* comes in place of *śap* when a *kartṛ*-sense *sārvadhātuka* follows; so *kṛn + u + jha*; *ātmanepadeṣv nataḥ* — *jha* → *at*; the augment *aṭ*; *akṛn + u + at*; *ato lopaḥ* (Pā. Sū. 6-4-48) — the *a* of what ends in *a* at the time of teaching is lost before an *ārdhadhātuka*; no *guṇa*; *yaṇ*-substitution; *ṛvarṇān nasya ṇatvaṃ vācyam* — *n* → *ṇ*: *akṛṇvata*. Rik 5 ends here (*|| 5 ||*).
 
-### Rik 36.6 (p. 195 onward, PDF 209–)
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 195)*
 
@@ -3402,7 +3368,6 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Rik 36.6 (continued) — bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics, grammar (pp. 195–197, PDF 209–211)
 
 **Sāyaṇa-bhāṣya** *(foot of p. 195 – p. 196, in full)*
 
@@ -3412,7 +3377,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Translation:** "O *yaviṣṭhya* — the very youngest — Agni, *subhage*, endowed with good fortune: *tve it*, in you alone, *viśvaṃ haviḥ* — every oblation — *ā hūyate*, is cast on all sides. That [you], being *sumanāḥ*, well-minded towards us, today, on this day, *uta* — and — *aparam*, in the later time, tomorrow, the day after, and so on — in all times, continuously, *yakṣi* — sacrifice to, i.e. perform the worship of — the *devān suvīryā* (printed so, glossed *śobhanavīryopetān*), the gods endowed with good heroic strength. (*Yakṣi* = *yaja*.)"
 
-### Page 196
+### Printed p. 196
 
 **Grammatical tail of the bhāṣya** *(p. 196)*
 
@@ -3428,7 +3393,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **English Translation (the source's own, p. 196)** — "Youthfull and good natured Agni, all the oblations intended for the gods are offered through you ; be well disposed towards us now or at any other time and convey the oblations to the powerful gods." *("Youthfull" and "disposed" [printed "dispcsed"] as in the print.)*
 
-### Page 197
+### Printed p. 197
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 197**
 - **adya uta aparam** — "now, and at other times: that is, on this day, on which we are performing the sacrifice, and on other days, in future, on which we may perform sacrifices — *now and in future* [the print's English]."
@@ -3440,7 +3405,8 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **yakṣi**: root *yaja devapūjādau*, *loṭ*, *sip*; *bahulaṃ chandasi* (Pā. Sū. 2-4-73): *luk* of *śap*; *vraścabhrasjasṛjamṛjayajarājabhrājacchaśāṃ ṣaḥ* (Pā. Sū. 8-2-36): *j* → *ṣ*; *ṣaḍhoḥ kaḥ si* — *ṣ* → *k*; *ādeśapratyayayoḥ* — *s* → *ṣ*.
 - **suvīryā**: *śobhanaṃ vīryaṃ yeṣāṃ te*, a *bahuvrīhi*; *vīravīryau ca* — वीरवीर्यौ च — (Pā. Sū. 6-2-120; the print sets "(Pā. Sū." twice): in a *bahuvrīhi* the words *vīra*, *vīrya* after *su* are first-syllable acute in the Veda; *vīra vikrāntau* with *ac* gives *vīra*, and *aco yat* or *tatra sādhuḥ* gives *vīrya*; the print then argues that the sūtra *yato 'nāvaḥ* would already give the first-syllable acute for *vīrya*, so the mention of *vīrya* in this sūtra shows that *yato 'nāvaḥ* does not apply to *vīrya*; the accusative plural *śas* is replaced by *ā* by *supāṃ sulug…*. Rik 6 ends here (*|| 6 ||*).
 
-### Rik 36.7 (pp. 198–202, PDF 212–216)
+### Printed p. 198
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 198)*
 
@@ -3476,7 +3442,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 *(Sense:)* *namasvinaḥ* (*asmāyāmedhāsrajo viniḥ*: *vin* after *namas*, with the lengthening of the vowel and the accent by suffix); *svarājam* (*sva* + *rāj*, *kvip* in a compound with a *sup* word; *satsūdviṣadruhaduhayujavidabhidacchidajinīrājām upasargepi*; the later member's natural accent); *āsate* (*āsa upaveśane*; *śap* lost, *ādādi*; *ātmanepadeṣv nataḥ*); *titirvāṃsaḥ* (*tṝ plavanataraṇayoḥ*; *chandasi liṭ*: *kvasu* in the sense of the past by *chandasi luṅlaṅliṭaḥ*; *vasv ekājāḍghasām* — *iṭ* for *kvasu* only after a one-vowelled base, an *ā*-ending base or *ghas*, hence none after *tṝ*; and the Mahābhāṣya's *anantarasya vidhir vā bhavati pratiṣedho vā*); *sridhaḥ* (*sridhu śoṣaṇe*, *kvip*).
 
-### Page 199
+### Printed p. 199
 
 **Pratipadārtha** *(p. 199)* — "**agne** — O Agni; **namasvinaḥ** — [those] possessed of food or of homage, the sacrificers; **svarājam** — one who shines by his own radiance; **tam gha īm** — that you, endowed with all the qualities named before; **itthā** — in this manner, by offering oblations; **upāsate** — worship; **sridhaḥ** — enemies; **ati titirvāṃsaḥ** — [those who have] well conquered with force; **manuṣaḥ** — the human sacrificers; **hotrābhiḥ** — through the seven priests, makers of the *vaṣaṭ*, beginning with the *hotṛ* (offering oblations); **agnim** — you, the deity Agni; **sam indhate** — cause to blaze well."
 
@@ -3488,7 +3454,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - *Viniyoga:* "At the time of reciting the *abhiplava* hymns, the ṛk *taṃ ghem itthā* is to be recited in the evening, so says the Āśvalāyana Śrauta-sūtra in the sūtra '*prāgāthīṃ pūrvāhṇe kāṇvīm aparāhṇe*' in the section *athottaram* (Ā. Sū. 4-7)."
 - **gha īm** — "these words are used for filling out the pāda; though they have no definite meaning, the sense of *eva* may be given to them: *tam* = him; *tam gha īm* or *tam ghem* = 'that very one'."
 
-### Page 200
+### Printed p. 200
 
 - **namasvinaḥ** = *namasvino 'nnayuktā namaskārayuktā vā*: "those who have prepared food in the form of oblations for offering to the deity, or those who do obeisance."
 - **svarājam** = *svabhāsā rājata iti svarāṭ taṃ*: "one who shines by his own radiance. Agni and Sūrya need no other help for their light: they light up everything by their own light."
@@ -3503,16 +3469,16 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **āsate**: *āsa upaveśane*, *adādi*; *ādiprabhṛtibhyaḥ śapaḥ*: *luk* of *śap*; *ātmanepadeṣv nataḥ*: *jha* → *at*.
 - **titirvāṃsaḥ** (pp. 200–202): root *tṝ plavanataraṇayoḥ*; *chandasi liṭ* — छन्दसि लिट् — (Pā. Sū. 3-2-105): in the Veda *liṭ* is added after roots in the sense of the past in general, "so by this sūtra *liṭ* cannot be had in the present sense"; *chandasi luṅlaṅliṭaḥ* (Pā. Sū. 3-4-6): when a relation of sense with a root is shown, in the Veda *luṅ*, *laṅ* and *liṭ* come in all times, past, present, future; hence *liṭ* in the present sense; 
 
-### Page 201
+### Printed p. 201
 
 (continued, p. 201) *kvasuś ca* — क्वसुश्च — (Pā. Sū. 3-2-107): in the Veda *kvasu* replaces *liṭ* in the sense of the past [completed] participle. The print then takes up the Mahābhāṣya's "*ājñ ājñivān*; *chandasau kānac-kvasū*", and argues from the paribhāṣā *anantarasya vidhir vā bhavati pratiṣedho vā* (Paribhā. 63) that, by the Veda-sūtra *chandasi liṭ*, the suffixes *kānac* and *kvasu* may be added to the *liṭ* so enjoined; the sūtra *vibhāṣā pūrvāhṇāparāhṇābhyām* (Pā. Sū. 4-3-24) in the Mahābhāṣya, on *papuṣa āgataṃ papivān ṛjīṣyam*, with *pā* and *kvasu*, shows that this paribhāṣā does not operate here; therefore *kvasu* comes in the Veda and in the world alike in place of all *liṭs*; the *vṛtti*-authors say, by the repeated *liṭ* in *liṭaḥ kānaj vā*, that all *liṭs* are meant; thus even a *liṭ* arising by *chandasi luṅ…* may take *kvasu*; though *chandasi* belongs to the sūtra, the *kvasu* occurs even for a *liṭ* in the present sense; the Bhāṣya's *chandasau kānac-kvasū* applies to *kvasu* of the root *ājñ*-type [*añj*], which is not used in the world; but for the rest there is use in the world too, and so the quoted Bhāṣya examples are reconciled. When *kvasu* comes after *tṝ*: *tṝ + vas*; *ārdhadhātukasyeḍ valādeḥ* (Pā. Sū. 7-2-35) gives *iṭ*; *neḍ vaśi kṛti* (Pā. Sū. 7-2-8) bars *iṭ* before *kṛt* beginning with *vaś* for the roots of *vaśādi*; *kṛsṛbhṛvṛstudrusruśruvo liṭi* — कृसृभृवृस्तुद्रुस्रुश्रुवो लिटि (Pā. Sū. 7-2-13): no *iṭ* of *liṭ* after these roots [*kṛ*, *sṛ*, *bhṛ*, *vṛ*, *stu*, *dru*, *sru*, *śru*]; whether the *liṭ* ban belongs to the suffix or to the root, *iṭ* arises after *kṛ* and the rest in the *liṭ* only when the ban holds; for the other roots there is no ban; "so the roots *kṛ* etc. are the restrictors (*niyāmaka*), the others the enjoiners"; by this restriction the *tṝ* root, not in the *kṛ*-group, would take *iṭ* for its *liṭ*, that is, for the *vas* that replaced the *liṭ*; but another restrictor stops it: *vasv ekājāḍghasām* — वस्वेकाजाद्घसाम् (Pā. Sū. 7-2-67): *iṭ* is added to *vas* only after one-vowelled bases after doubling, *ā*-ending bases and *ghas*; so no *iṭ* after *tṝ*. *Ṛta id dhātoḥ* (Pā. Sū. 7-1-100): *ṛ*-ending base gets *i*: *tir*; *alo 'ntyasya* (Pā. Sū. 1-1-52) and *uraṇ raparaḥ* (Pā. Sū. 1-1-51) give *r*; *tir + vas*; *ṛcchatyṛtām* — ऋच्छत्यृताम् — (Pā. Sū. 7-4-11): the *guṇa* of the *tudādi* root *ṛcch* and of *ṝ*-ending roots before *liṭ*, and
 
-### Page 202
+### Printed p. 202
 
 (continued, p. 202) *hali ca* — हलि च — (Pā. Sū. 8-2-77): the lengthening of *i*, *u*, *ṛ* before a consonant for bases ending in *r* or *v*; "these would apply, but since they are non-constant by *saṃjñāpūrvako vidhir anityaḥ* (Paribhā. 9[?]: printed ೯ then a ೫- or ೩-like digit, not settled), they do not arise here; for the *tṝ* root, *guṇa* is first possible before the *itva*, lengthening after *itva*"; doubling, *halādiḥ śeṣaḥ*: *tir + vas*, *jas*; *ugidacāṃ…*: *num*: *titirvans + as*; *sāntamahataḥ saṃyogasya* — सान्तमहतः संयोगस्य (Pā. Sū. 6-4-10): the lengthening of the vowel before the *n* in a conjunct ending in *s* [and in *mahat*]: *titirvāns*; *naś cāpadāntasya jhali* (Pā. Sū. 8-3-24): *n* → anusvāra; *ru*, *visarga*: *titirvāṃsaḥ*. Or, by the *gaṇa*-sūtra *bahulam etannidarśanam*, a new root *tir* is imagined and the process *liṭ*, *vas* follows as before; in this view *ṛcchatyṛtām* never arises; *halica* is possible but not applied, since if the root is taken as ending in *a*, the *sthānivadbhāva* of the loss by *ato lopaḥ* prevents the base's ending in *r*, so *halica* has no application either.
 - **sridhaḥ**: *sridhu śoṣaṇe*, *kvip ca* (Pā. Sū. 3-2-76). Rik 7 ends here (*|| 7 ||*).
 
-### Rik 36.8 (p. 202 foot, PDF 216–)
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 202)*
 
@@ -3526,7 +3492,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Rik 36.8 (pp. 203–207, PDF 217–221)
+### Printed p. 203
 
 **Pada-pāṭha** *(p. 203)*
 
@@ -3552,7 +3518,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 *(Sense:)* *ghnantaḥ* (*han* + *śatṛ*, *gamahanajanakhanaghasāṃ lopaḥ kṅity anaṅi*: the penultimate lost; *ho hanter ñṇinneṣu*: *h* → *gh*); *āpaḥ* (*ūḍidam…*: the ending acute); *kṣayāya* (*kṣi nivāsagatyoḥ*, *gha* by *puṃsi saṃjñāyāṃ ghaḥ prāyeṇa*; *kṣayo nivāse*: first-syllable acute); *bhuvat* (*leṭ*, the augment *aṭ*, *itaś ca lopaḥ*, the loss of *śap* by *bahulaṃ chandasi*; no *guṇa* by *bhūsuvos tiṅi*; *uvaṅ*); *āhutaḥ* (*hu dānādanayoḥ*, *kta* in the object sense; the preverb keeps its accent); *krandat* (*kradi*, *śatṛ*, the augment *num* is absent); *gaviṣṭiṣu* (*iṣu icchāyām*, *ktin*; "*gavām iṣṭayaḥ yeṣu saṃgrāmeṣu*"; a bahuvrīhi with first-member accent).
 
-### Page 204
+### Printed p. 204
 
 **Pratipadārtha** *(p. 204)* — "(O Agni, by your help) **ghnantaḥ** — the other gods who destroy the enemies; **vṛtram** — Vṛtra, the asura; **ataran** — conquered; (and crossed over in fear); thereafter, **rodasī** — heaven and earth; **apaḥ** — the mid-region too; **kṣayāya** — for the dwelling of the creatures; **uru** — as wide; **cakrire** — made; **gaviṣṭiṣu** — in the time of the battles fought in the desire of getting cattle; **aśvaḥ** — a horse; **krandat** — neighing (as it does to the cause of the sacrificer's wished-for aim); **āhutaḥ** — one who has the share of the oblation in the sacrifice; **dyumnī** — you, the possessor of wealth; **kaṇve** — to the ṛṣi Kaṇva; **vṛṣā** — the giver of the wished-for aim (a benefactor); **bhuvat** — be."
 
@@ -3564,7 +3530,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **ghnantaḥ** — "killing, destroying. Here the bhāṣyakāra says the sense 'the gods who destroy their enemies'."
 - **ataran** = *tīrṇavantaḥ*: "overcame, destroyed, and so on."
 
-### Page 205
+### Printed p. 205
 
 - **rodasī** — "since *rodasī* is read among the twenty-four names of heaven and earth beginning *svadhe*, *purandhī* (Ni. 3-22, as printed), *rodasī* means heaven and earth."
 - **apaḥ** — "since the word *āpaḥ* is read among the sixteen names of the mid-region beginning *ambaram*, *viyat*, *apaḥ* (the accusative plural of *āp*) means the mid-region."
@@ -3577,7 +3543,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 **Vyākaraṇa-prakriyā** *(pp. 205–207, PDF 219–221 — grammar pages, noted briefly)*
 - **ghnantaḥ**: root *han hiṃsāgatyoḥ*, *adādi*; *laṭ*, *laṭaḥ śatṛśānacau*, *śatṛ*; *ādiprabhṛtibhyaḥ śapaḥ*: *luk* of *śap*; *han + at*; *gamahanajanakhanaghasāṃ lopaḥ kṅity anaṅi* — गमहनजनखनघसां लोपः क्ङित्यनङि (Pā. Sū. 6-4-98): the penultimate vowel of these roots is lost before a vowel-initial *kit* or *ñit* suffix other than *aṅ*: so the *a* of *han* is lost; *sārvadhātukam apit* (Pā. Sū. 1-2-4) makes *śatṛ* *ṅit*; *hn + at*; *ho hanter ñṇinneṣu* — हो हन्तेर्ञ्णिन्नेषु (Pā. Sū. 7-3-54): the *h* of *han* becomes *gh* [*kutva*] before a suffix with *ñ* or *ṇ* as a marker or before *n*; "the sūtra is read with *it*-marking [*ñṇinnā*]: the *ñ*, *ṇ* and *n* in the sūtra are called *ñit*, *ṇit*, *nit*; and by the sense of the *dvandva*-end rule (*dvandvānte śrūyamāṇaṃ padaṃ pratyekam abhisambadhyate*) the word *it* is joined to each of the three; *ñṇinnau ca nas ca*: 'the suffixes with *ñ*, *ṇ* or the letter *n*'; so when any one of these follows, *kutva* [= the *k*-class] is the substitute of *h* of *han*;
 
-### Page 206
+### Printed p. 206
 
 (continued, p. 206) *kutva* means the *k*-varga, that is, the corresponding *gh* in the place of the *h*, which is *ghoṣa*, *nāda*, *saṃvāra*, *mahāprāṇa*"; by the force of the rule's mention of *n*, *acaḥ parasmin pūrvavidhau* does not make the loss of *a* a *sthānivat* element; *ghn + at = ghnat*; *jas*; *ugitaś ca* — *num*; *ru*, *visarga*.
 - **apaḥ**: after *ap*, the accusative plural *śas*; *ūḍidaṃ padādyāpumrai­dyubhyaḥ* (Pā. Sū. 6-1-171): the *asarvanāmasthāna* ending after these is acute: *śas* is acute.
@@ -3586,11 +3552,11 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **āhutaḥ**: *ā hūyate* — *āhutaḥ*; root *hu dānādanayoḥ*; *niṣṭhā* — *kta* in the object sense; *gatir anantaraḥ* (Pā. Sū. 6-2-49): the preverb keeps its natural accent before a *kta*-ending later member.
 - **krandat**: root *kadi kradi kladi āhvāne*, one of the same class; *laṭ*, *śatṛ*; *śap*; *pararūpa*; *su*; *ugidacām…* would give *num*, but in the Veda it does not arise here; loss of *su*; *tāsyanudāttenṅidadupadeśāt…*: *śatṛ* after *śap* unaccented; the root's accent stands.
 
-### Page 207
+### Printed p. 207
 
 - **gaviṣṭiṣu** (p. 207): root *iṣu icchāyām*; *striyāṃ ktin*; *gavām iṣṭayaḥ yeṣu saṃgrāmeṣu te* — "battles in which cows are sought"; a bahuvrīhi, so the first-member natural accent. Rik 8 ends here (*|| 8 ||*).
 
-### Rik 36.9 (pp. 207–210, PDF 221–224)
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 207)*
 
@@ -3618,7 +3584,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Translation:** "[This ṛk] '*saṃ sīdasva mahām̐ asi*' is applied when the *mahāvīra*, the *khara* [altar-mound], is being put in place in the *pravargya*. It is laid down in the section beginning '*spṛṣṭodakam*': 'when it is being put in place, "*saṃ sīdasva mahām̐ asi*"' (Ā. Sū. 4-6). — O Agni, *saṃ sīdasva* — sit down together, seat yourself on the *barhis*; *mahān asi* — you are great, superior in qualities; *devavītamaḥ* — yearning exceedingly for the gods — *śocasva*, blaze. O *miyedhya* — worthy of the sacrifice, *praśasta*, excellent — Agni, *aruṣam* — going [upward], *darśatam* — beautiful — *dhūmam* — smoke — *vi sṛja*, send forth specially."
 
-### Page 208
+### Printed p. 208
 
 **Grammatical tail of the bhāṣya** *(pp. 207–208)*
 
@@ -3637,7 +3603,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 208–209**
 - **devavītamaḥ** = *atiśayena devān kāmayamānaḥ*: "one who has great regard for the gods."
 
-### Page 209
+### Printed p. 209
 
 - **miyedhya** = *medhārha*: "one fit to be worshipped, or honoured."
 - **darśatam** = *darśanīyam*: "delightful to look at, very beautiful."
@@ -3650,14 +3616,14 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **devavītamam** (p. 209): root *vī gatiprajanakāntyasanakhādaneṣu*; *devān vetīti devavīḥ* — "who goes toward the gods"; *kvip ca*; *dhātoḥ* (Pā. Sū. 6-1-162): the root *vī* is acute; with *atiśaya* intended, *atiśāyane tamabiṣṭhanau* (Pā. Sū. 5-3-55): *tamap*, *pit*, so unaccented; the *kṛdanta* later member keeps its natural accent, so *vī* stays acute even after the compound.
 - **aruṣam**: *ruśa riṣa hiṃsāyām*; *ghañarthe kavidhānaṃ sthāsnāpāvyadhihanī yudhyarthām* (Pā. Sū. 3-3-58-5, vārtika): *ka* is taught in the sense of *ghañ*; *bhāva* and *kartṛ*-different *kāraka* are the senses of *ghañ*; though the root is read in the sense of injuring, roots have many senses and here it means going; *nāsti ruṣaḥ — gamanam asyāsau*, a bahuvrīhi; 
 
-### Page 210
+### Printed p. 210
 
 (continued, p. 210) *nañsubhyām* (Pā. Sū. 6-2-172): the later member after *nañ* or *su* is final-acute.
 - **miyedhya**: root *medhṛ medhāhiṃsanayoḥ*; *kvip*; *chandasi ca* — छन्दसि च (Pā. Sū. 5-1-67): *yat* in the Veda after a word in the second case, in the sense *arhati*; *medha marhati* = "he is worthy of the sacrifice" — *yat* [*yam*]; the Vedic augment *iy*; vocative, so wholly unaccented.
 - **sṛja**: *sṛja visarge*, *loṭ*, *sip*; *tudādibhyaḥ śaḥ* (Pā. Sū. 3-1-77): *śa* as the *vikaraṇa*; since it stands at the beginning of a pāda, it is not wholly unaccented.
 - **darśatam**: *bhṛmṛdṛśiyaji…* (U. Sū. 3-340): the suffix *atac* after *dṛśir prekṣaṇe*. Rik 9 ends here (*|| 9 ||*).
 
-### Rik 36.10 (p. 210 onward, PDF 224–)
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 210)*
 
@@ -3677,9 +3643,8 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Rik 36.10 (continued) — Pada, bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics, grammar (pp. 211–214, PDF 225–228)
+### Printed p. 211
 
-### Page 211
 
 **Pada-pāṭha, concluded** *(p. 211; the first line was given at the foot of p. 210)*
 
@@ -3705,7 +3670,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Pratipadārtha** *(p. 211)* — "**havyavāhana** — [O Agni] who carries the oblations to the gods; **manave** — for the sake of Manu (to favour him); **devāsaḥ** — all the gods; **yajiṣṭham** — [you who are] most worthy of worship, or most excellent among sacrificers; **yam tvā** — whom you; **iha** — in this sacrificial ground; **dadhuḥ** — established, with earnestness; **medhyātithiḥ** — he who has worthy guests; **kaṇvaḥ** — the ṛṣi named Kaṇva (or Medhyātithi, a ṛṣi of the Kaṇva line); **yam** — whom you; **dhanaspṛtam** — as the one who gratifies with the gift of wealth; **dadhe** — established; **vṛṣā** — Indra; **yam** — whom you; **dadhe** — established; **upastutaḥ** — another worshipper; **yam** — whom you [being established, such a you]; **sīdasva** — be seated."
 
-### Page 212
+### Printed p. 212
 
 **Bhāvārtha** *(p. 212)* — "O Agni, you carry the oblations to all the gods and so are a benefit to all. For that very reason all the gods established you at the sacrificial ground, for the favour of Manu. The sage Kaṇva, to treat his guests with hospitality, begged and established you, who are exceedingly worthy of worship. You give satisfaction by the gift of wealth to him and to others too. Indra, and the other devotees as well, established you, seeking your favour. Be seated at the sacrificial ground to favour us too."
 
@@ -3717,7 +3682,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **yajiṣṭham** = *atiśayena pūjyam*, *yaṣṭṛtamam*: "most worthy of worship, or the foremost among sacrificers — among those who carry the gods' share of the sacrifice."
 - **havyavāhana** = *havyaṃ vahatīti havyavāhanaḥ*: "he who carries to the gods the oblations offered by the sacrificers."
 
-### Page 213
+### Printed p. 213
 
 - **kaṇvo medhyātithiḥ** = *medhyā atithayo yasya sa medhyātithiḥ*: "Kaṇva the ṛṣi, joined with guests worthy of worship. Here *medhyātithi* is the name of a ṛṣi of Kaṇva's line, and the Kaṇva, son of Ghora, may be spoken of by that name. Rather than give an etymological sense to this word, it is right to say that *medhyātithi* is a ṛṣi of the Kaṇva line. This Medhyātithi is the ṛṣi of the ṛks 3–29 of the first sūkta of the 8th maṇḍala, of the 24 ṛks of the 3rd sūkta of the same maṇḍala, and of the 19 ṛks of the 33rd sūkta of the same maṇḍala — in all 70 ṛks; he is a famous ṛṣi in the Kaṇva line. The word *medhyātithi* is used in this ṛk and the next with him in view."
 - **dhanaspṛtam** = *dhanair asmān spṛṇoti prīṇayatīti dhanaspṛt*: "one who pleases us by giving wealth."
@@ -3739,7 +3704,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 **Vyākaraṇa-prakriyā** *(pp. 213–214, PDF 227–228 — grammar pages, noted briefly)*
 - **dadhuḥ** (pp. 213–214): root *ḍudhāñ dhāraṇapoṣaṇayoḥ*; *liṭ*, *jhi*; *parasmaipadānāṃ ṇalatusus…*: *jhi* → *us*; doubling, shortening, *jaś* [*dh* → *d*]: *dadhā + us*; *asaṃyogāl liṭ kit* — असंयोगाल्लिट्कित् (Pā. Sū. 1-2-5): *us* is *kit*; *ātolopa iṭi ca* (Pā. Sū. 6-4-64): the *ā* is lost before a *kit* or *ñit* vowel-initial *ārdhadhātuka* and before *iṭ*; the suffix-accent.
 
-### Page 214
+### Printed p. 214
 
 - **yajiṣṭham**: root *yaja devapūjāyām*, *tṛc*; "the word *yaṣṭṛ* is not an adjective of quality (*guṇavacana*)"; *ajādī guṇavacanād eva* (Pā. Sū. 5-3-58): *iṣṭhan* and *īyasun* come only after a quality-word; yet *tuśchandasi* — तुश्छन्दसि (Pā. Sū. 5-3-59): in the Veda *iṣṭhan* and *īyasun* come after bases ending in *tṛn* or *tṛc*, even when not quality-words, so *iṣṭhan* after *yaṣṭṛ* in the sense of excess; *turiṣṭhemeyaḥsu* — तुरिष्ठेमेयस्सु (Pā. Sū. 6-4-154): before *iṣṭhan*, *imanic*, *īyasun* the *tṛ* is lost: *yajiṣṭha*; first-syllable acute by the *nit* accent.
 - **havyavāhana**: *havyaṃ vahatīti havyavāhanaḥ*; *havye 'nantaḥpādam* — हव्येऽनन्तःपादम् (Pā. Sū. 3-2-66): the suffix *ṇyuṭ* after *vah* when *havya* is the *upapada* and is not inside the pāda [i.e. is at the end of a pāda]; *ana* for *yu*; *upadhā-vṛddhi*; the vocative, wholly unaccented.
@@ -3747,7 +3712,8 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **dhanaspṛtam**: *dhanair asmān spṛṇoti iti*; the root *spṛ prītibalayoḥ*, *svādi* [one reads *spṛ prītichalanayoḥ*, as the print notes]; *kvip ca*; *hrasvasya piti kṛti tuk* (Pā. Sū. 6-1-71): *tuk*; the later member keeps its natural accent.
 - **upastutaḥ**: *ṣṭuñ stutau*; *ktic ktau ca saṃjñāyām* (Pā. Sū. 3-3-174; the middle digit of the last group 6 or 7 not settled): *kta* in the sense of agent; *thāthaghañktājabitrakāṇām* (Pā. Sū. 6-2-144): final-acute. Rik 10 ends here (*|| 10 ||*).
 
-### Rik 36.11 (pp. 215–217, PDF 229–231)
+### Printed p. 215
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 215)*
 
@@ -3787,7 +3753,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Pratipadārtha** *(pp. 215–216)* — "**medhyātithiḥ** — he who has guests who are fit for the sacrifice, in the form of priests; **kaṇvaḥ** — the ṛṣi Kaṇva; **ṛtād adhi** — more than the Sun; **yam agnim** — which Agni; **īdhe** — kindled; **tasya** — of that Agni; **iṣaḥ** — the rays that have the nature of moving; **pra dīdiyuḥ** — have shone greatly; **tam** — that Agni; **imāḥ** — these; **ṛcaḥ** — ṛks [recited by us]; 
 
-### Page 216
+### Printed p. 216
 
 (continued, p. 216) (**vardhayanti** — make [him] spread); **vayam api** — we also; **tam agnim** — that Agni; **vardhayāmasi** — cause to prosper."
 
@@ -3804,13 +3770,13 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 **Vyākaraṇa-prakriyā** *(pp. 216–217, PDF 230–231 — grammar pages, noted briefly)*
 - **īdhe** (pp. 216–217): root *ñi-indhī dīptau*; *liṭ*, *ta*; *liṭas tajhayor eśirec* (no number printed): *eś* [*e*] for *ta*, and *irec* for *jha*; *indhibhavatibhyāṃ ca* — इन्धिभवतिभ्यां च — (Pā. Sū. 1-2-6): after *indh* and *bhū*, *liṭ* is *kit* even when not [otherwise] *kit*; "*indh* and *bhū*, because they are *guru*-vowelled; since the *liṭ* of a root with a heavy penultimate would not take *kit*, *kit*-ness is here taught; and *ijādeś ca gurumato 'nṛcchaḥ* (Pā. Sū. 3-1-36): *ām* for *liṭ* after a root beginning with *ij*-letters that has a heavy vowel — hence *ām* would arise for *indh*, but *amantre* (no number printed) prohibits [*ām*] in the Veda; *chandasy ubhayathā* (Pā. Sū. 3-4-117) makes the *sārvadhātuka* also *ārdhadhātuka*, and *sārvadhātukam apit* (Pā. Sū. 1-2-4) gives *ṅit*; so, since the *kit*-ness is there, the *kit*-based changes arise even without the *ṅit*-ness"; "the *vuk* augment is always there for the *liṭ* after *bhū*, so that *vṛddhi* has no occasion; and so *indhibhavatibhyāṃ ca* is explained as a prohibition [*pratyākhyāna*]"; *anidītāṃ hala upadhāyāḥ kṅiti* (Pā. Sū. 6-4-24): the *n* of *indh* is lost: *idh + e*; doubling, loss of the reduplicate's consonant, *savarṇadīrgha*; *yam agnim* — because the relative *yam* is connected, the wholly-unaccented is forbidden; the suffix-accent comes.
 
-### Page 217
+### Printed p. 217
 
 - **iṣaḥ**: root *iṣa gatau*, *divādi*; *iṣyanti* = "[they] go"; *iṣaḥ* = "the rays [which], leaving the support, go far away".
 - **dīdiyuḥ**: root *dīdī dīptau*, Vedic only; after it *liṭ*, *jhi*, *us*; *dīdī + us*; *ācchinnaḥ…*: *iyaṅ* [as read: *ajñ… iy*] by the rule *ac chnu…*; "*vero 'nekāco 'saṃyogapūrvasya* (Pā. Sū. 6-4-82): the *yaṇ* for the final *i*/*ī*/*u*/*ū* of a base of several vowels, not preceded by a conjunct, is replaced here by *iy* since the rule *sarve vidhayaś chandasi vikalpyante* (Paribhā. 3[?]: the second digit is a ೫/೮-like glyph, not settled) makes the *yaṇ* optional; so no *yaṇ*, and no doubling here."
 - **vardhayāmasi**: *idanto masi* — इदन्तो मसि (Pā. Sū. 7-1-46): the *masi*-ending takes *i* at the end [by the indicatory phrase]; "*mas* of the first-person plural, after a *ṇic*-ending base *vṛdh*, takes *i*": *vardhayāmasi*. Rik 11 ends here (*|| 11 ||*).
 
-### Rik 36.12 (pp. 217–220, PDF 231–234)
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 217)*
 
@@ -3822,7 +3788,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 *(Saṃhitā accents as printed; Pada unaccented. The underline in "rājasi" stands under* si*, as printed.)*
 
-### Page 218
+### Printed p. 218
 
 **Pada-pāṭha** *(p. 218)*
 
@@ -3850,7 +3816,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Pratipadārtha** *(p. 218)* — "**svadhāvaḥ** — O Agni [you who are] endowed with food (the giver); **asmākam** — to us; **rāyaḥ** — riches; **pūrdhi** — fill; **agne** — O Agni; **te** — your; **deveṣu** — among the gods; **āpyam** — friendship [that can be had, i.e. our friendship with the gods can be had through you]; **asti hi** — it truly exists; **tvam** — you; **śrutyasya** — [of the food that is] famous to the ears; **vājasya** — of food; **rājasi** — are the lord; **saḥ tvam** — such a you; **naḥ** — us; **mṛḷa** — make happy; **mahān asi** — you are great, of eminent qualities."
 
-### Page 219
+### Printed p. 219
 
 **Bhāvārtha** *(p. 219)* — "O Agni, you are endowed with excellent qualities and have eminence. You are always the giver of food, rich in abundance of food, to all of us. You are lord of all famous gain of food. Give us food and make us happy. As you are the friend of the gods, make us too stand with those gods; for the sake of pleasing them, fill us with the riches that are needed to perform the sacrifice."
 
@@ -3867,7 +3833,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **rāyaḥ**: *ūḍidaṃ padādyāpumrai­dyubhyaḥ*: the *śas* ending is acute.
 - **pūrdhi**: root *pṝ pālanapūraṇayoḥ*; *loṭ*, *sip*; *sip* → *hi* [*serhy apic ca*]; *bahulaṃ chandasi*: *luk* of *śap*; *śruśṛṇupṝkṛvṛbhyaś chandasi* — श्रुशृणुपृकृवृभ्यश्छन्दसि — (Pā. Sū. 6-4-102): *dhi* for *hi* after *śru*, *śṛṇu*, *pṝ*, *kṛ*, *vṛ* in the Veda;
 
-### Page 220
+### Printed p. 220
 
 (continued, p. 220) *hi* is *apit* by *serhy apic ca*, so *sārvadhātukam apit* (Pā. Sū. 1-2-4) makes it *ṅit*; *kṅiti ca* (Pā. Sū. 1-1-5) bars *guṇa*; *udoṣṭhyapūrvasya* — उदोष्ठ्यपूर्वस्य (Pā. Sū. 7-1-102): the *ṛ* at the end of a base preceded by a labial becomes *u*: the labials are *u*, the *p*-series, *upadhmānīya*; *pur + dhi*; *hali ca* (Pā. Sū. 8-2-77) — हलि च — [Pā. Sū. 8-2-77]: the lengthening of *i*, *u*, *ṛ* as penultimates of bases ending in *r* or *v* before a consonant: *pūrdhi*.
 - **svadhāvaḥ**: *svadhā asyāsti iti svadhāvān*; *tadasyāstyasminn iti matup*; *matuvasoru sambuddhau chandasi* — मतुवसोरु सम्बुद्धौ छन्दसि (Pā. Sū. 8-3-1): *ru* for the last letter of a word ending in *matup* or *vasu*; *māduparadhāyāś ca matorvo 'yavādibhyaḥ*: *m* → *v*.
@@ -3875,7 +3841,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **śrutyasya**: *śru śravaṇe*; the *oṇādika* *kyap*, with *hrasvasya piti kṛti tuk*: *tuk*; or *śrutau bhavaḥ* — *bhave chandasi* (Pā. Sū. 4-4-110): *yat*; *yasyeti ca*: loss of *i*.
 - **mṛḷa**: root *mṛḍa sukhane*, *loṭ*, *sip*, *hi*; *tudādibhyaḥ śaḥ*: *śa*, which is *ṅit*, so no *laghūpadha-guṇa*; *ato heḥ* — अतो हेः — (no number printed): *luk* of *hi* after a base ending in *a*; *ḍ* → *ḷ* in the Bahvṛca tradition. Rik 12 ends here (*|| 12 ||*).
 
-### Rik 36.13 (p. 220 foot, PDF 234–)
+#### Ṛk 13
 
 *(The thirteenth and fourteenth ṛks are the two addressed to the *yūpa* (or Agni as its support), per the introduction on p. 177.)*
 
@@ -3891,7 +3857,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Rik 36.13 (continued) — Pada, bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics, grammar (pp. 221–225, PDF 235–239)
+### Printed p. 221
 
 **Pada-pāṭha** *(p. 221)*
 
@@ -3901,7 +3867,6 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 *ūrdhvaḥ | ūṃ iti | su | naḥ | ūtaye | tiṣṭha | devaḥ | na | savitā ||*
 *ūrdhvaḥ | vājasya | sanitā | yat | añji-bhiḥ | vāghat-bhiḥ | vi-hvayāmahe || 13 ||*
 
-### Page 221
 
 **Sāyaṇa-bhāṣya** *(p. 221, in full)*
 
@@ -3921,7 +3886,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 *(Sense:)* *ū ṣu ṇaḥ* (*ikaḥ suñi* — the lengthening of the *u* before *suñ* in a ṛk; *suñaḥ* — *s* → *ṣ* after *ik*-letters; *ṇatva* of *naḥ* by *naś ca dhātusthoruṣubhyaḥ*); *ūtaye* (*avater ktin*, with *ūṭh* by *jvaratvara…*; *ūtiyūtijūti…*: *ktin* acute); *tiṣṭha* (*śap*, with *tiṣṭha* in place of *sthā* by *pāghrādhmā…*; *dvyacotastiṅaḥ*: lengthening in the Saṃhitā); *vājasya* ("*kriyāgrahaṇaṃ kartavyam*" — the vārtika on *karmaṇā yam abhipraiti sa sampradānam*: the dative sense given by the sixth case); *sanitā* (*ṣaṇu dāne*, *luṭ*, *tāsi*, *ṭi* → *ḍā*; *valādilakṣaṇa iṭ*; *tāsyanudāttet…*); *añjibhiḥ* (*añjū vyaktimrakṣaṇagatiṣu*; the Uṇādi *i* [*khanikaṣyañji…*, U. Sū. 4-139]); *vihvayāmahe* (*ni-sam-upa-vibhyo hvaḥ*: *ātmanepada*; *śap* is *pit*; *tiṅ* and the accent *tiṅ ṅatiṅaḥ*; *jity ṅa* …).
 
-### Page 222
+### Printed p. 222
 
 **Pratipadārtha** *(p. 222)* — "(O Agni, fixed to the sacrificial post) **savitā devaḥ na** — as the divine Savitṛ (the Sun); **ūrdhvaḥ** — standing high above; **tiṣṭha** — stand; **naḥ** — for our; **ūtaye** — for protection; **ūrdhvaḥ** — as you stand erect; **yat** — for which reason; **añjibhiḥ** — with the priests who smear the post (with ghee); **vāghadbhiḥ** — with the priests who carry out the sacrifice; **vihvayāmahe** — we call you specially (for this purpose); **vājasya** — of food; **sanitā** — be the giver."
 
@@ -3932,7 +3897,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 222–224**
 - "For this ṛk and the next, *ūrdhvo naḥ*, the deity is the *yūpa* — that is, the post to which an animal is tied in the animal sacrifice, a pillar, or [wooden] beam — [or] Agni of that form, it is held [that Agni is] the deity. Therefore in animal sacrifices, at the time of raising the *yūpa*, these two ṛks beginning *ūrdhva ū ṣu* are recited. This matter is explained in the Āśvalāyana Śrauta-sūtra, in the section *paśāviṣṭi*, by the sūtra '*ūrdhva ū ṣu ṇa ūtaye iti dve*' (Ā. Sū. 3-1); and also in the *abhiplava* [it is explained] in the section *athottaram* by the sūtra '*sakhe sakhāyam abhyāvavṛtsva* (Ṛ. Saṃ. 4-1-3) *ūrdhva ū ṣu ṇa ūtaye* (Ṛ. Saṃ. 1-36-13 and 14) *iti dve*' (Ā. Sū. 4-2)."
 
-### Page 223
+### Printed p. 223
 
 - **ūtaye** — "for protection: how the *yūpa*-post protects us is that the post is a help to the sacrifice; by performing the sacrifice the gods will give us protection: such is the sense."
 - **devo na savitā** — "like the shining Sun; that is, as the Sun, when he shines well, stands very high (above the head): so you too, O *yūpa*-post, stand high. In the sacrifice, praying to the *yūpa*-post to 'stand straight' or 'stand erect' is the established usage. On this matter:"
@@ -3957,7 +3922,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 "— this ṛk clearly explains this ghee-anointing." **GLOSS**
 
-### Page 224
+### Printed p. 224
 
 - **vāghadbhiḥ** = *yajñaṃ vahadbhiḥ ṛtvigbhiḥ*: "by the priests who carry out the sacrificial work in the sacrifice; on this matter:"
 
@@ -3975,12 +3940,12 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **vājasya** (p. 224): "*vājasya sanitā* means the giver of food. In the sūtra *karmaṇā yam abhipraiti sa sampradānam* — कर्मणा यमभिप्रैति स सम्प्रदानम् — (Pā. Sū. 1-4-32) [the print notes the vārtika] *kriyāgrahaṇaṃ kartavyam* — 'the word *kriyā* is to be added': the one at whom an action is aimed is also *sampradāna* through the action implied by the *san*-root; so *vāja*, aimed at by the action of [the root] *sanoti*, takes the name *sampradāna*; but if it is regarded as a remainder (*śeṣa*), the sixth case arises."
 - **sanitā**: root *ṣaṇu dāne*, *luṭ*, *syatāsī lṛluṭoḥ* — स्यतासी लृलुटोः — (no number printed): *tāsi*; *tip*; *luṭaḥ prathamasya ḍārauras* — लुटः प्रथमस्य डारौरसः — (Pā. Sū. 2-4-85): *ḍā* for *tip*; by the force of the *ḍ* the *ṭi* of *tāsi* is lost; the augment *iṭ* for the *ārdhadhātuka tāsi*; *tāsyanudāttenṅid…*: the *ḍā* after *tāsi* is unaccented; *nalut* — नलुट् — (Pā. Sū. 8-1-29): a word ending in *luṭ* is not unaccented, hence the prohibition of the wholly-unaccented; the root's accent stands.
 
-### Page 225
+### Printed p. 225
 
 - **añjibhiḥ** (p. 225): root *añjū vyaktimrakṣaṇagatiṣu*; *khanikaṣyañjivasivanisanidhvanigranthicalibhyaś ca* (U. Sū. 4-139 as in the bhāṣya tail; on p. 225 it is printed ೪-೫೭೯, U. Sū. 4-579): *i* after these roots; so *i* after *añj*.
 - **vihvayāmahe**: *ni-sam-upa-vibhyo hvaḥ* — नि-सम्-उप-विभ्यो ह्वः — (Pā. Sū. 1-3-30): the root *hve̐* after the preverbs *ni*, *sam*, *upa*, *vi* takes the *ātmanepada* even where the fruit goes to another; *ātmanepada*, *mahiṅ*, *e*; *śap*; *tāsyanudāttet…*: since it is after an *anupadeśa* [*anudātta*-marked] root, the *lasārvadhātuka* is unaccented and the root's accent stays; *tiṅi codāttavati* (Pā. Sū. 8-1-71): when a *tiṅ*-ending word with an acute follows, the *gati* is unaccented — so *vi* is unaccented. Rik 13 ends here (*|| 13 ||*).
 
-### Rik 36.14 (pp. 225–228, PDF 239–242)
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 225)*
 
@@ -4002,7 +3967,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 *ūrdhvaḥ | naḥ | pāhi | aṃhasaḥ | ni | ketunā | viśvam | sam | atriṇam | daha ||*
 *kṛdhi | naḥ | ūrdhvān | carathāya | jīvase | vidāḥ | deveṣu | naḥ | duvaḥ || 14 ||*
 
-### Page 226
+### Printed p. 226
 
 **Sāyaṇa-bhāṣya** *(p. 226, in full)*
 
@@ -4024,7 +3989,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Bhāvārtha** *(pp. 226–227)* — "O Agni abiding in the sacrificial post, or O post itself, stand high, so as to be seen by us. Protect us well by giving [us] knowledge and by saving us from sin. Burn up utterly our enemies the devouring rākṣasas. Make us prosperous, both for carrying on our dealings in the world and for living. Make known to the gods our wealth in the form of oblations."
 
-### Page 227
+### Printed p. 227
 
 **English Translation (the source's own, p. 227)** — "Be erect and protect us from sin by knowledge ; burn down all the evil spirits ; raise us aloft that we may pass through the world and we may live ; convey our wealth ( of oblations ) to the gods·" *(the print ends with a raised dot)*.
 
@@ -4039,7 +4004,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 **Vyākaraṇa-prakriyā** *(pp. 227–228, PDF 241–242 — grammar pages, noted briefly)*
 - **atriṇam**: root *ada bhakṣaṇe*; *adeḥ striṇi ca* (printed "Uṇ. Sū. 4-508"; the bhāṣya tail gives U. Sū. 4-68): after *ad* both *triṣ* … and (by *ca*) *triṇ*; so *triṇi*; or *a-tataḥ trāyante*, "they protect from…"; *trāṇ pālane*; *ādeca upadeśe 'śiti* (Pā. Sū. 6-1-45): *ā* for *ai*; *āto 'nupasarge kaḥ* (Pā. Sū. 3-2-3): *ka* when a non-preverb *sup*-word is *upapada*; after *atra* [a word], 
 
-### Page 228
+### Printed p. 228
 
 (continued, p. 228) *ata iniṭhanau* (no number printed): *ini*; *yasyeti ca*: loss of *a*: *atrin*.
 - **kṛdhi**: root *ḍukṛñ karaṇe*; *śruśṛṇupṝkṛvṛbhyaś chandasi*: *dhi* for *hi*, as explained in the 12th mantra of this sūkta; *luk* of the *vikaraṇa*; *hi* is *apit*, hence *ṅit*, so no *guṇa*; *anyeṣām api dṛśyate* (Pā. Sū. 6-3-137): lengthening.
@@ -4048,7 +4013,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **jīvase**: root *jīva prāṇadhāraṇe*; *tumarthe seseñasenasenaiasen…* — तुमर्थे सेसेनसेऽसेन्… — (Pā. Sū. 3-4-9): *ase* [for *tumun*]; "since *tumun* is mentioned in the sense of *tumarthe*, without specifying *bhāva* or *karman*, the *bhāva* in the sense *sādhyāvasthāpanna* [the action as to be done] is meant".
 - **vidāḥ**: root *vidḷ lābhe*, containing the sense of the causative *ṇic*; *leṭ*, *sip*; *leṭo 'ḍāṭau*: *aṭ*; *śa*; "since *āgamaśāstram anityam*, the *num* [taught by *śe mucādīnām*, Pā. Sū. 7-1-59] for the *muc* group before *śa* does not arise"; *itaś ca lopaḥ parasmaipadeṣu*: the *i* of *sip* is lost; *savarṇadīrgha*; *vidās*, *ru*, *visarga*; the augment is unaccented, the *vikaraṇa* acute, the single substitute acute. Rik 14 ends here (*|| 14 ||*).
 
-### Rik 36.15 (p. 228 foot, PDF 242–)
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 228)*
 
@@ -4062,9 +4027,8 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Rik 36.15 (continued) — Pada, bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics, grammar (pp. 229–231, PDF 243–245)
+### Printed p. 229
 
-### Page 229
 
 **Pada-pāṭha** *(p. 229)*
 
@@ -4092,7 +4056,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Pratipadārtha** *(pp. 229–230)* — "**bṛhadbhāno** — O Agni, having radiant rays; **yaviṣṭhya** — extremely youthful; **agne** — O Agni; **naḥ** — us; **rakṣasaḥ** — from the rākṣasa who does us harm; **pāhi** — protect; **arāvṇaḥ** — from one who gives us no wealth or the like [and is hostile]; **dhūrteḥ** — from the deceitful and injurious one; **pāhi** — protect; **riṣataḥ** — from [animals that] cause us harm; 
 
-### Page 230
+### Printed p. 230
 
 (continued, p. 230) **pāhi** — protect; **uta vā** — or; **jighāṃsataḥ** — from the enemy who wishes to kill us; [**pāhi**] — protect."
 
@@ -4107,7 +4071,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **jighāṃsataḥ** = *hantum icchataḥ śatroḥ sakāśāt*: "from enemies who desire to kill us."
 - **yaviṣṭhya** = *yuvattama*: "the best of the young, the foremost: that is, a young man, a youth. Since Agni burns for a very long time even when fuel and the like are put in, it is the established usage to compare him to a young man who lives a long time without ageing. Therefore, in describing Agni's qualities it is the established usage to use such words as *yuvā*, *yaviṣṭhya* and the like."
 
-### Page 231
+### Printed p. 231
 
 - **bṛhadbhāno** = *bṛhanto bhānavo yasya*: "one who has large or many rays; that is, exceedingly brilliant."
 
@@ -4119,7 +4083,8 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **bṛhadbhāno**: at the beginning of a pāda, so the wholly-unaccented accent of the eighth *adhyāya*'s *āmantritasya ca* (no number printed) does not occur; by the sixth *adhyāya*'s *āmantritasya ca* (no number printed) the first syllable is acute.
 - **yaviṣṭhya**: "explained in the sixth mantra of this sūkta." Rik 15 ends here (*|| 15 ||*).
 
-### Rik 36.16 (pp. 232–236, PDF 246–250)
+### Printed p. 232
+#### Ṛk 16
 
 **Saṃhitā-pāṭha** *(p. 232)*
 
@@ -4157,7 +4122,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 *(Sense:)* *ghaneva* (*supāṃ sulug…*: *ṭā* → *ḍā*; loss of *ṭi*; the compound with *iva* by *iveneva…*); *jahi* (*hano vadha…*; *hantes jaḥ*: *ja* for *han* before *hi*; *ato heḥ* [read: *hi* lost]; *asiddhavad atrābhāt*; the lengthening is not made); *tapurjambha* (*tapa santāpe*, the Uṇādi *usin* in the instrument sense; *tapus* is first-syllable acute; *jabhī nāśane*, *ghañ* in the instrument sense; *jambhāni* "weapons that destroy enemies"; *tapūṃṣy eva jambhāni yasya*, a bahuvrīhi; vocative: *āmantritādyudāttatvam*); *asmadhruk* (*asmabhyaṃ drogdhi*; *druha jighāṃsāyām*; *satsūdviṣa…*: *kvip*; *halṅyābbhyo…*: loss of *su*; *vā druhamuhaṣṇuhaṣṇihām*: *h* → *gh* optional; *ekāco baśo bhaṣ*: *g* → *gh* [read: *dh*]; *carva*); *śiśīte* (*śo tanūkaraṇe*, *divādi*; *vyatyayo bahulam*: *ātmanepada*; *śyan* → *ślu* by *bahulam*; *ādeca upadeśe*: *ā* for *o*; *ślau*: doubling; *śā + śā + te*; the reduplicate shortened; *bahulaṃ chandasi*: *i* for the reduplicate vowel; *ī* for *ā* by *hali ghoḥ*; the first syllable acute by *vyatyaya*; because the relative *yaḥ* is connected, no lowering: *yadvṛttānnityam*); *īśata* (*īśa aiśvarye*, *adādi*, *ātmanepada*, *laṅ*, no *aṭ* by *na māṅyoge*; *śap* would be lost for an *adādi* root, but by *bahulaṃ chandasi* it is not).
 
-### Page 233
+### Printed p. 233
 
 **Pratipadārtha** *(p. 233)* — "**tapurjambha** — O Agni, whose weapons are the burning rays; **arāvṇaḥ** — the enemies who do not give us the wealth [that is due]; **ghaneva** — as pots are broken by hard stones; **viṣvak** — on all sides; **vi jahi** — destroy completely; **yaḥ** — whichever other enemy; **asmadhruk** — wishing to injure us [by terrifying us]; **yaḥ** — which enemy in the form of a man; **aktubhiḥ** — by dark weapons; **ati śiśīte** — whets and strikes at us; **saḥ ripuḥ** — that enemy (or those enemies); **naḥ** — over us; **mā īśata** — may he not be able to prevail."
 
@@ -4165,7 +4130,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **English Translation (the source's own, p. 233)** — "Agni, with the burning rays destroy entirely our enemies who give no gifts ( as a man smashes earthen pots ) with a hammer ; let not the person who hates us, nor the man who attacks us with sharp weapons prevail against us·" *(the print ends with a raised dot)*.
 
-### Page 234
+### Printed p. 234
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 234**
 - **ghaneva** = *kaṭhinena daṇḍapāṣāṇādinā*: "with a hard or thick stick, a stone, and similar weapons: as pots and such things that break easily are broken, so destroy our enemies."
@@ -4185,19 +4150,19 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **ghaneva** (p. 234): after *ghana*, the third-case singular *ṭā*, replaced by *ḍā* by *supāṃ sulug…*; loss of *ṭi*; *iveneva samāso vibhaktyalopaḥ…* — compound with *iva*, nitya.
 - **jahi**: root *han*; *loṭ*, *sip*, *hi*; *hanter jaḥ* — हन्तेर्जः — (Pā. Sū. 6-4-36): *ja* for *han* before *hi*; *ato heḥ* (Pā. Sū. 6-4-105) would give *luk* of *hi* after a short *a*; but, since the substitution *ja* is *asiddha* by *asiddhavad atrābhāt* — असिद्धवदत्राभात् — (Pā. Sū. 6-4-22), and the rule operates in the same domain, *ja* is *asiddha* [for the purpose of *ato heḥ*]; 
 
-### Page 235
+### Printed p. 235
 
 (continued, p. 235) so *hi* remains after *han*, and *luk* is not made, since it does not stand after a short *a*.
 - **tapurjambha**: root *tapa santāpe*; the Uṇādi suffix *usin* in the instrument sense (no reference printed); *tapus* is first-syllable acute by *nit*; *jabhī nāśane*, a root of the 10th class (as printed); *jambhyante śatravaḥ ebhiḥ* — "by which enemies are destroyed": *ghañ* in the instrument sense; *tapūṃṣy eva jambhāni yasya*, a bahuvrīhi — Agni whose weapons are the burning rays; the vocative takes the first-syllable acute by *āmantritasya ca* of the sixth *adhyāya* (no number printed) and is not wholly unaccented, being at the beginning of a pāda.
 - **asmadhruk**: *asmabhyaṃ drogdhi* — *druha jighāṃsāyām*, a *divādi* root; *satsūdviṣadruha…* (Pā. Sū. 3-2-61): *kvip*; loss of the case-ending of the compound by *luk*; *halṅyābbhyaḥ…*: loss of *su*; *vā druhamuhaṣṇuhaṣṇihām* — वा द्रुहमुहष्णुहष्णिहाम् — (Pā. Sū. 8-2-33): for the final *h* of these four roots *gh* optionally replaces [*ghatva*], even at the end of a word before a *jhal*; *ekāco baśo bhaṣ jhaṣantasya sdhvoḥ* (Pā. Sū. 8-2-37): for the *baś* of a one-vowelled root ending in *jhaṣ*: *d* → *dh*; hence *asmadhruġh*, and *carva* [*khari ca*] gives *asmadhruk*.
 - **śiśīte**: root *śo tanūkaraṇe*, *divādi*, *parasmaipada*; *vyatyayo bahulam* — व्यत्ययो बहुलम् — (Pā. Sū. 3-1-85): the *vikaraṇa* (*śap* etc.) and the voice appear interchanged in the Veda; the print explains the word *bahulam* here with the verse "*supāṃ… kālahalacsvarakartṛyaṅāṃ ca | vyatyayam icchati śāstrakṛd eṣāṃ so 'pi ca siddhyati bāhulakena*" — [the verse as printed, *suptiṅupagrahaliṅganarāṇāṃ kālahalacsvarakartṛyaṅāṃ ca | vyatyayam icchati śāstrakṛd eṣāṃ so 'pi ca siddhyati bāhulakena*; "the authors of the *śāstra* allow interchange (*vyatyaya*) of the case-endings, tenses, consonants, vowels, agents, and *yaṅ* — and that too is established by *bāhulaka*"]; "*upagraha*" means the *parasmaipada* and *ātmanepada*; so *ātmanepada* in place of *parasmaipada*; *ślu* for the *vikaraṇa* *śyan* by *bahulaṃ chandasi*; *ādeca upadeśe 'śiti* (Pā. Sū. 6-1-45): *o* → *ā* before a non-*śit* suffix; *ślau* (Pā. Sū. 6-1-10): doubling; *śā + śā + te*; *hrasva*; *bahulaṃ chandasi* (Pā. Sū. 7-4-78): *i* for the reduplicate; 
 
-### Page 236
+### Printed p. 236
 
 (continued, p. 236) *ī halyaghoḥ* — ई हल्यघोः — (Pā. Sū. 6-4-113): *ī* for the *ā* of *śā*/*śa* before a *kit* or *ñit* consonant-initial *sārvadhātuka*: *śiśīte*; first-syllable acute by *vyatyaya*; the relative *yaḥ* is connected, so no *sarvānudātta* [*yadvṛttānnityam*].
 - **īśata**: root *īśa aiśvarye*, *adādi*, *ātmanepada*, *laṅ*; *na māṅyoge* (Pā. Sū. 6-4-74): no *aṭ*; *śap* should be lost for an *adādi* root; but by *bahulaṃ chandasi* (no number printed) the *luk* is not made. Rik 16 ends here (*|| 16 ||*).
 
-### Rik 36.17 (p. 236 foot, PDF 250–)
+#### Ṛk 17
 
 **Saṃhitā-pāṭha** *(p. 236)*
 
@@ -4219,7 +4184,6 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Rik 36.17 (continued) — bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics, grammar (pp. 236–239, PDF 250–253)
 
 **Sāyaṇa-bhāṣya** *(foot of p. 236 – p. 237, in full)*
 
@@ -4229,7 +4193,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Translation:** "The god Agni, *vavne* — was begged — for *suvīryam*, wealth furnished with good heroic strength. That Agni gave to the great ṛṣi Kaṇva *saubhagam* — good fortune, a share in the form of beautiful wealth and so on — [so] it is to be supplied. Likewise Agni *pra āvat* — protected excellently — our friends (*mitrā*, = *mitrāṇi*). And [he protected] *medhyātithim*, the ṛṣi who has guests fit for the sacrifice. Likewise [he protected] *upastutam*, another praiser, a sacrificer, *sātau*, with a view to giving wealth and the like — so it is to be supplied."
 
-### Page 237
+### Printed p. 237
 
 **Grammatical tail of the bhāṣya** *(p. 237)*
 
@@ -4245,7 +4209,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **English Translation (the source's own, p. 237)** — "Agni is praised for power and wealth ; he has granted prosperity to Kanwa, he has protected our friends, he has protected Medhyatithi and Upastuta ( or sacrificer ) who prayed for him to get riches·" *(the print ends with a raised dot)*.
 
-### Page 238
+### Printed p. 238
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 238**
 - **suvīryam** = *śobhanavīryopetaṃ dhanam uddiśya*: "that is, 'with a view to wealth endowed with good fortune (or valour)'; *vīrya* means strength, power, valour. The sense 'wealth' has to be supplied."
@@ -4257,11 +4221,11 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **saubhagam**: *subhaga* is read in the *udgātrādi* group; *prāṇabhṛjjātivayovacanodgātrādibhyo 'ñ* — प्राणभृज्जातिवयोवचनोद्गात्रादिभ्योऽञ् — (Pā. Sū. 5-1-129): *añ* after words denoting a living being, a species or an age, and after the *udgātrādi* words, in the sense *bhāva* or *karman*; *subhaga + a*; *vṛddhi*; *ñnityādir nityam* — first-syllable acute.
 - **mitrā**: *mitra*, neuter; *śas* → *śi*; *śeś chandasi bahulam* — *luk* of *śi*.
 
-### Page 239
+### Printed p. 239
 
 - **upastutam** (p. 239): *ṣṭuñ stutau*; *ktic ktau ca saṃjñāyām* — *kta* in the sense of agent; *thāthaghañktā…*: the later member is final-acute. Rik 17 ends here (*|| 17 ||*).
 
-### Rik 36.18 (pp. 239–244, PDF 253–258)
+#### Ṛk 18
 
 **Saṃhitā-pāṭha** *(p. 239)*
 
@@ -4297,7 +4261,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Translation:** "Staying together with Agni, the royal sages named *Turvaśa*, *Yadu* and *Ugradeva* we invoke *parāvataḥ* — from a far-off place. And may that Agni lead here the royal sages named *Navavāstu*, *Bṛhadratha* and *Turvīti*. What sort of Agni? *Dasyave sahaḥ* — the overcomer of the thief who is the cause of the carrying off of our [possessions]."
 
-### Page 240
+### Printed p. 240
 
 *(Sense of the tail:)* *nayat* (*ṇīñ prāpaṇe*, class 1; *leṭ*, *tip*; the augment *aṭ* by *leṭo 'ḍāṭau*; loss of *i* by *itaś ca lopaḥ parasmaipadeṣu*; *śap*; the two *a*'s by *ato guṇe*: *pararūpa*; *guṇa*; *ay*); *navavāstvam* (*navaṃ vāstu yasya*, "he who has a new house"; *amipūrvaḥ* does not make *pūrvarūpa* because *vā chandasi* continues, so *yaṇ*); *bṛhadratham* (first-member accent of a bahuvrīhi).
 
@@ -4313,7 +4277,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **turvaśam** — "*Turvaśa* is the name of a man or of a tribe (*janāṅga*). This word is read in many contexts in the Ṛgveda together with the word *yadu*, another masculine word. Since these two words are used each with its own case-ending and number, the two are different persons. Some examples on this matter *(the ṛks are untranslated in the source; my glosses are **mine and tentative**)*:"
 
-### Page 241
+### Printed p. 241
 
 > १. त्वमाविथ नर्यं तुर्वशं यदुं त्वं तुर्वीतिं वय्यं शतक्रतो । (ऋ. सं. १-५-६, as printed)
 > २. प्र यत्समुद्रमति शूर पर्षि पारया तुर्वशं यदुं स्वस्ति । (ऋ. सं. १-१७-९ [as printed]; ६-२०-१२)
@@ -4341,7 +4305,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 "Turvaśa's chief act was a war with a king named Sudāsa. He could not be conquered by them [Sudāsa's men?]; and he fled out of fear. For this reason the scholar **Hopkins** [the print's Latin letters] thinks that the name *Turvaśa* [= 'he who escapes from the field'] came to him. In some ṛks it is said that Indra helped him to come back safe from the battle:"
 
-### Page 242
+### Printed p. 242
 
 > प्र यत्समुद्रमति शूर पर्षि पारया तुर्वशं यदुं स्वस्ति ॥ (ऋ. सं. १-१७४-९)
 > उत त्या तुर्वशायदू अस्नातारा शचीपतिः । इन्द्रो विद्वाँ अपारयत् ॥ (ऋ. सं. ४-३०-१७)
@@ -4365,7 +4329,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **ugradevam** — "For this word the bhāṣyakāra says only '*etannāmakaṃ rājarṣim*' — 'the royal sage of this name'. Who this Ugradeva was, and what is known of him, is not clear. This word occurs in the Ṛgveda only in this ṛk. It is also found in the Pañcaviṃśa Brāhmaṇa of the Sāmaveda (Pañ. Brā. 14-3-12 and 23-16-11) and in the Taittirīya Āraṇyaka (Tai. Ā. 5-4-12). No further account is found."
 
-### Page 243
+### Printed p. 243
 
 **navavāstvam, bṛhadratham** — "The word *navavāstva* is read in the Ṛgveda in the ṛk now at hand and in these ṛks only:"
 
@@ -4381,14 +4345,14 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 - **dasyave sahaḥ** — "as the bhāṣyakāra says, [Agni] who overcomes the thief."
 
-### Page 244
+### Printed p. 244
 
 **Vyākaraṇa-prakriyā** *(p. 244, PDF 258 — grammar page, noted briefly)*
 - **nayat**: root *ṇīñ prāpaṇe*, of the first class; *leṭ*, *tip*; *leṭo 'ḍāṭau* — लेटोऽडाटौ — (Pā. Sū. 3-4-94): *aṭ* for the *leṭ*-ending; *itaś ca lopaḥ parasmaipadeṣu* — इतश्च लोपः परस्मैपदेषु — (Pā. Sū. 3-4-97): the *i* of the ending is lost; *śap*; *ato guṇe* — the two *a*'s [of *aṭ* and *śap*] take *pararūpa*; *guṇa*; *ay*-substitution.
 - **navavāstvam**: *navaṃ vāstu yasya saḥ* — "he who has a new dwelling": the sense of the parts; here it applies only to the name; the second case singular *am*: *navavāstu + am*; *amipūrvaḥ* — अमि पूर्वः — (Pā. Sū. 6-1-107): before *am* the *pūrvarūpa* comes for *ak*-final bases, but "*vā chandasi*" (no number printed) is carried on, so in the Veda it is optional: hence it does not arise, and the *yaṇ*-substitution comes.
 - **bṛhadratham**: by the nature of a bahuvrīhi the first member keeps its natural accent. Rik 18 ends here (*|| 18 ||*).
 
-### Rik 36.19 (pp. 244–247, PDF 258–261)
+#### Ṛk 19
 
 **Saṃhitā-pāṭha** *(p. 244)*
 
@@ -4408,7 +4372,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 *ni | tvām | agne | manuḥ | dadhe | jyotiḥ | janāya | śaśvate ||*
 *dīdetha | kaṇve | ṛta-jātaḥ | ukṣitaḥ | yam | namasyanti | kṛṣṭayaḥ || 19 ||*
 
-### Page 245
+### Printed p. 245
 
 **Sāyaṇa-bhāṣya** *(p. 245, in full)*
 
@@ -4430,7 +4394,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Bhāvārtha** *(p. 245)* — "O Agni, giving light and strength to the many kinds of people of the world, Manu Prajāpati established you at the sacrificial ground in order to help them. Remembering your help, all men do obeisance to you and worship you. You are born of the sacrifice, and are the cause of it. The sage Kaṇva, offering oblations in the sacrifice, has satisfied you. Satisfied, you have shone upon him with your grace."
 
-### Page 246
+### Printed p. 246
 
 **English Translation (the source's own, p. 246)** — "O Agni, Manu established you as a light for all people ; born of sacrifice, Agni, whom men adore shone brighly in the house of Kanva." *("brighly" [sic]; "the house of Kanva" for *kaṇve*; the print has no raised dot here.)*
 
@@ -4446,13 +4410,13 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **dīdetha** (p. 246): root *dīdī dīptau*, used only in the Veda; *liṭ*, *sip*; *parasmaipadānāṃ ṇalatusus…*: *thal*; "in the sūtra *liṭi dhātor anabhyāsasya* (Pā. Sū. 6-1-8) the Kāśikā-authors say that, in the section on doubling, one must say *chandasi vā*, 'optionally in the Veda'; so there is no doubling"; "since *āgamaśāstram anityam*, no *iṭ*"; *dīdī + tha*; *sārvadhātukārdhadhātukayoḥ*: *guṇa*; by *liti* (no number printed) the syllable before the suffix is acute.
 - **ṛtajātaḥ**: *ṛta* is sacrifice; root *janī prādurbhāve*, *īdit*; *ṛtena jāyate ayam*; *niṣṭhā*, *kta* in the passive; *śvīdito niṣṭhāyām* — श्वीदितो निष्ठायाम् — (Pā. Sū. 7-2-14): *kta* and *ktavatu* take no *iṭ* after *śvi* and *īdit* roots; 
 
-### Page 247
+### Printed p. 247
 
 (continued, p. 247) *janasanakhanāṃ sañjhaloḥ* (Pā. Sū. 6-4-42): *ā* for the final of *jan*, *san*, *khan* before *jhal*-initial *san* or *kit*/*ñit* suffix: *jā + ta*; *tṛtīyā karmaṇi* (no number printed): the first member in the third case keeps its natural accent.
 - **namasyanti**: *namovarivaścitraṅaḥ kyac* — नमोवरिवश्चित्रङः क्यच् — (Pā. Sū. 3-1-19): *kyac* after *namas* in the sense of worship, after *varivas* in the sense of service, after *citra* in the sense of wonder; so *kyac* after *namas*: *namasya*, ending in *kyac*; *sanādyantā dhātavaḥ* (no number printed): so it is a root; *laṭ*, *jhi* → *ant*; *śap*; the *jha* [i.e. *ant*] is unaccented because it stands after an *anudātta*-marked [*anupadeśa*] *śap*; the *kyac*-ending root is acute by the root accent.
 - **kṛṣṭayaḥ**: *kṛṣa vilekhane* ["to draw a line"]; *ktic ktau ca saṃjñāyām* — *ktic*; *kṛṣ + ti*; *ṣṭutva*. Rik 19 ends here (*|| 19 ||*).
 
-### Rik 36.20 (p. 247 foot, PDF 261–)
+#### Ṛk 20
 
 **Saṃhitā-pāṭha** *(p. 247)*
 
@@ -4472,9 +4436,8 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Rik 36.20 (continued) — Pada, bhāṣya, Pratipadārtha, Bhāvārtha, English, Special Topics, grammar (pp. 248–250, PDF 262–264)
+### Printed p. 248
 
-### Page 248
 
 **Pada-pāṭha, concluded** *(p. 248; the first line was given at the foot of p. 247)*
 
@@ -4502,7 +4465,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Bhāvārtha** *(pp. 248–249)* — "O Agni deity, the lustre of your flames spreads through all the worlds that are beyond the sight of men. Their power is of a majesty that cannot be imagined by man. They are very terrible to those who do harm, by showing great cruelty in the destruction of enemies. Therefore, knowing only that their nature is thus, it is not possible for us to take refuge in their strength and powers: [for] they surpass our own trust. By those powers burn up utterly the rākṣasas who do us harm and our devouring enemies."
 
-### Page 249
+### Printed p. 249
 
 **English Translation (the source's own, p. 249)** — "The flames of Agni are glaring, powerful ( and ) awe-inspiring and are not to be opposed ; therefore Agni, burn down entirely the mighty spirits of evils and all our other enemies·" *(the print ends with a raised dot)*.
 
@@ -4515,7 +4478,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 - **rakṣasvinaḥ** = *rakṣantyanenety rakṣo balam, tadeṣām astīti rakṣasvinaḥ*: "since it has the power to protect, *rakṣaḥ* means strength; *rakṣasvinaḥ* means those who are strong, powerful."
 - **yātumāvataḥ** = *yātavo yātanāḥ | tānimīmate nirmimate iti rākṣasavyāpārā yātumāḥ | tadeṣām astīti yātumāvataḥ*: "*yātu* means torment. Because they bring about torments, *yātumāḥ* means the doings of the rākṣasas; those who have the doings of rākṣasas are named *yātumāvataḥ*, the wicked, and so on."
 
-### Page 250
+### Printed p. 250
 
 **Vyākaraṇa-prakriyā** *(p. 250, PDF 265 — grammar page, noted briefly)*
 - **tveṣāsaḥ**: root *tviṣa dīptau*; *nandigrahipacādibhyo lyuṇinyacaḥ* — the *pacādi* suffix *ac*; *laghūpadha-guṇa*; *citaḥ* (no number printed): a word ending in a *cit* suffix is final-acute; *ājjaser asuk* (no number printed): the augment *asuk*.
@@ -4527,7 +4490,6 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Close of Sūkta 36
 
 **The sūkta has 20 Riks** (printed pp. 176–250; better-scan PDF 191–265), as the heading on p. 178 states ("ṛks 1–20"). **Closing note** (p. 250, in ordinary type, beneath the last grammar paragraph): *illige 36 neya sūkta mugidudu* — "Here the thirty-sixth sūkta is finished" (the sūkta number printed ೩೬, checked on the better scan, p. 250 = PDF 265); no varga-end statement is printed on this page. The varga numerals of the heading (p. 178: "Varga 8, 9, 10, 11") are as read; the bhāṣya tails close vargas ८ (p. 192), ९ (p. 211), १० (p. 229) and ११ (p. 248); the running headers read "Va. 11" on pp. 237–249. An ornament follows.
 
@@ -4537,11 +4499,11 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-## SŪKTA 37 *(printed p. 251 = PDF 265)*
+## Sūkta 37 (Maṇḍala 1)
 
 **Thirty-seventh Sūkta** *(large Kannada title line: "mūvattēḷaneya sūktavu")*
 
-### Page 251 (PDF 266) — Sāyaṇa's introduction and the Kannada anuvāda
+### Printed p. 251
 
 **Sāyaṇa's introduction** *(printed in Kannada script; re-read from the better scan, PDF 266)*
 
@@ -4555,7 +4517,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 ---
 
-### Page 252 (PDF 267) — heading of Sūkta 37 and Rik 37.1
+### Printed p. 252
 
 **॥ ॐ ॥**
 
@@ -4571,7 +4533,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Translation of the heading:** "Sūkta 37; Maṇḍala 1, Anuvāka 8; Aṣṭaka 1, Adhyāya 3, Varga 12, 13, 14; number of ṛks in the sūkta: 15; Ṛṣi: Kaṇva Ghaura; Deity: the Maruts; Metre: Gāyatrī."
 
-### Rik 37.1 (pp. 252–257, PDF 267–272)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 252)*
 
@@ -4601,7 +4563,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 **Translation:** "O *kaṇvāḥ* — great ṛṣis born in the family (*gotra*) of Kaṇva, or, otherwise, wise priests — *abhi pra gāyata* — sing out, praise greatly, on all sides, for yourselves, *mārutam śardhaḥ* — the strength (*śardhas*) of the Maruts, in the form of the host of Maruts. What sort of *śardhas*? *Krīḷam* — given to sport (*viharaṇaśīlam*); *anarvāṇam* — without a rival (*bhrātṛvya*). For this very reason another mantra has been explained by another Vedic Brāhmaṇa: '*anarvā, go forward*, he says: the *arvan* [is] a rival — for the removal of the rival.' *Rathe-śubham* — shining, standing in their own chariot."
 
-### Page 253
+### Printed p. 253
 
 **Grammatical tail of the bhāṣya** *(p. 253)*
 
@@ -4627,7 +4589,7 @@ usage" (p. 195); this is *parasmaipada*, but by *vyatyayo bahulam* the *ātmanep
 
 "*Mita* means 'well joined': because they sound well-joined — that is, 'resounding, blowing' — or because they shine well, or because they sound abundantly: from this they are called *marutaḥ*. 
 
-### Page 254
+### Printed p. 254
 
 Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *mitarāviṇaḥ* [*amitarāviṇaḥ*, as read], and explain *amita* as 'very many', and *rāviṇaḥ* as 'sounding'; and in the same way, dividing *amitarocinaḥ*, they take the sense 'shining much'." *(Translation of the Nirukta sentence mine and tentative.)*
 
@@ -4637,7 +4599,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 "These Marut deities are youths, handsome, young; cruel like wild beasts, and yet they are engaged in sport like children. The sound of their travelling is terrible like thunder. They bring rain with them. The famous river Marutvṛdhā
 
-### Page 255
+### Printed p. 255
 
 (continued, p. 255) is a witness to their exploits. The rain they bring is called by various names, honey-ghee (*jenu-tuppa*), milk, ghee (*tuppa*), and the like. It is also said that, besides bringing rain, they make the mountains shake. Their song gives strength to Indra at the time of Vṛtra's slaughter. In various places they are described as drinking soma, as singing, and as taking part in sacrifices. The chief act of the Marut deities is the help given to Indra when he slew Vṛtra. In some places, though they are addressed as sons or brothers of Indra, there are one or two sūktas (Ṛ. Saṃ. 1-165; 1-170) which say that on certain principal occasions they left Indra without help and that Indra, for that reason, took up revenge upon them and was ready to slay them, and that the sage Agastya had to pacify Indra with much effort."
 
@@ -4649,7 +4611,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **krīḷam** = *viharaṇaśīlam*: "fond of play; engaged in games and wandering about."
 
-### Page 256
+### Printed p. 256
 
 **śardhaḥ** — "since *śardhaḥ* is read among the twenty-eight names for strength beginning *ojaḥ*, *pājaḥ* (Ni. 3-9), *śardhaḥ* means strength or valour."
 
@@ -4668,14 +4630,14 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **śardhaḥ**: root *śṛdhu prasahane* (printed "prahasane" [sic]), class 10 (as printed); *śardhayaty anena śatrūn* — "by this one overcomes enemies" — *balam*; the Uṇādi *asun*; *laghūpadha-guṇa*, *raparatva*; *ñnityādir nityam* — first-syllable acute.
 - **mārutam**: *marutām idam*; *tasyedam* — तस्येदम् — (Pā. Sū. 4-3-120): after a sixth-case form, in the sense "this belongs to him", *aṇ* and the other general suffixes, and, by the enjoined rule *rāṣṭrāvāra…*, the suffixes *gha* etc.; so *aṇ*; first-syllable acute by *vyatyaya* in place of
 
-### Page 257
+### Printed p. 257
 
 (continued, p. 257) the suffix-accent; or, in the sense of collection, *anudāttādeḥ añ* — अनुदात्तादेरञ् — (Pā. Sū. 4-2-44): *añ* after a word that begins with an unaccented syllable and ends in the sixth case: *marutāṃ samūhaḥ*; *marut* is from the Uṇādi *mṛgror uti* — मृग्रोरुतिः — (U. Sū. 1-94): *uti* after *mṛṅ prāṇatyāge* and *gṝ nigaraṇe*; *mṛ + uti*, *guṇa*, *raparatva*; the *u* is acute by the suffix-accent, the rest unaccented: this *marut* is *anudāttādi*.
 - **anarvāṇam**: "this is an adjective of *śardhaḥ*; the masculine appears in place of the neuter; *nañsubhyām* (Pā. Sū. 6-2-172): the later member is final-acute."
 - **rathe-śubham**: root *śubha dīptau*; *rathe śobhate* — *rathe-śubh*; *kvip ca*; *tatpuruṣe kṛti bahulam* — तत्पुरुषे कृति बहुलम् — (Pā. Sū. 6-3-14): in a *tatpuruṣa*, before a *kṛdanta* second member, the seventh case is not elided, in many cases; so *aluk*; the *kṛdanta* second member keeps its natural accent.
 - **gāyata**: root *kai gai rai śabde*; *tiṅ ṅatiṅaḥ* — wholly unaccented. Rik 1 ends here (*|| 1 ||*).
 
-### Rik 37.2 (pp. 257–259, PDF 272–274)
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 257)*
 
@@ -4695,7 +4657,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 *ye | pṛṣatībhiḥ | ṛṣṭi-bhiḥ | sākam | vāśībhiḥ | añji-bhiḥ ||*
 *ajāyanta | sva-bhānavaḥ || 2 ||*
 
-### Page 258
+### Printed p. 258
 
 **Sāyaṇa-bhāṣya** *(p. 258, in full, with its grammatical tail)*
 
@@ -4716,7 +4678,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 258–259**
 - **pṛṣatībhiḥ** — "Yāska, in regard to the vehicles and so on of some deities, says:"
 
-### Page 259 *(the quotation begins at the foot of p. 258, "harī indrasya … rāsabhāv aśvinoḥ"; the rest is on p. 259)*
+### Printed p. 259
 
 > हरी इन्द्रस्य । रोहिताग्नेः । हरित आदित्यस्य । रासभावश्विनोः । अजाः पूष्णः । पृषत्यो मरुताम् । अरुण्यो गाव उषसः । श्यावाः सवितुः । विश्वरूपा बृहस्पतेः । नियुतो वायोः ॥ (नि. २-२-८)
 
@@ -4732,7 +4694,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **ajāyanta**: root *janī prādurbhāve*, *divādi*, *ātmanepada*; *laṅ*, *jha*, *ant* [by *jho 'ntaḥ*]; *divādibhyaḥ śyan*; the augment *aṭ*; *ajan + ya + anta*; *jñājanor jā* — ज्ञाजनोर्जा — (Pā. Sū. 7-3-79): *jā* in place of *jñā* and *jan* before a *śit* suffix: *ajāya + anta*; *pararūpa*; the augment *aṭ* is acute.
 - **svabhānavaḥ**: *svakīyāḥ bhānavaḥ yeṣāṃ te*, a bahuvrīhi: "whose light is their own"; the first member keeps its natural accent. Rik 2 ends here (*|| 2 ||*).
 
-### Rik 37.3 (pp. 260–262, PDF 275–277)
+### Printed p. 260
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 260)*
 
@@ -4766,7 +4729,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Pratipadārtha** *(pp. 260–261)* — "**eṣām** — of these Maruts; **hasteṣu** — in the hands (which are); **kaśāḥ** — whips [that strike the horses]; **yat vadān** — which make the sound; **iha iva** — standing here, as it were; **śṛṇve** — I hear [that special sound]; 
 
-### Page 261
+### Printed p. 261
 
 (continued, p. 261) **yāman** — in battle; **citram** — manifold and wonderful valour; **ni ṛñjate** — adorns completely (gives incitement to valour)."
 
@@ -4784,13 +4747,13 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 **Vyākaraṇa-prakriyā** *(pp. 261–262, PDF 275–276 — grammar pages, noted briefly)*
 - **śṛṇve** (p. 261): root *śru śravaṇe*, class 1; *parasmaipada* gives way to *ātmanepada* by *vyatyaya*; *laṭ*, *iṭ* → *e* [*ṭita ātmanepadānāṃ ṭere*]; *śruvaḥ śṛ ca* — श्रुवः शृ च — (Pā. Sū. 3-1-74): *śnu* in place of *śap* and *śṛ* in place of *śru*: *śṛ + nu + e*; *huśnuvoḥ sārvadhātuke* — हुश्नुवोः सार्वधातुके — (Pā. Sū. 6-4-82 [as printed; for 6-4-87]): *yaṇ* for the *u* of a *śnu*-ending base of several vowels before a vowel-initial *sārvadhātuka*: *v*.
 
-### Page 262
+### Printed p. 262
 
 - **vadān** (p. 262): root *vada vyaktāyāṃ vāci*; *leṭ*, the third-person plural *jhi*; *jho 'ntaḥ*: *anti* for *jhi*; *śap*; *vad + a + anti*; *leṭo 'ḍāṭau*: the augment *aṭ*; *savarṇadīrgha* for the repeated *a*'s; *itaś ca lopaḥ*: the *i* of *anti* lost; *saṃyogāntasya lopaḥ*: the *t* lost; *śap* is *pit*, so unaccented; *tāsyanudāttet…*: the *lasārvadhātuka* *anti* is unaccented as it stands after an *adupadeśa* [an *a*-final base]; the root's accent stays; *yadvṛttānnityam*: no wholly-unaccented, since *yat* is connected.
 - **yāman**: after *yāman* the seventh-case singular *ṅi*, dropped by *supāṃ sulug…*; *na ṅisambuddhyoḥ* — न ङिसम्बुद्ध्योः — (Pā. Sū. 8-2-8): the *n* is not lost when *ṅi* or a vocative follows, so *nalopaḥ prātipadikāntasya* is blocked.
 - **ṛñjate**: root *ṛji bhṛjī bharjane*; "here the sense *prasādhana* means *alaṃkāra*; this sense follows from the Nirukta passage *ṛñjatiḥ prasādhanakarmā* (Ni. 6-21)." Rik 3 ends here (*|| 3 ||*).
 
-### Rik 37.4 (pp. 262–265, PDF 277–280)
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 262)*
 
@@ -4810,7 +4773,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 *pra | vaḥ | śardhāya | ghṛṣvaye | tveṣa-dyumnāya | śuṣmiṇe ||*
 *deva-ttam | brahma | gāyata || 4 ||*
 
-### Page 263
+### Printed p. 263
 
 **Sāyaṇa-bhāṣya** *(p. 263, in full, with its grammatical tail)*
 
@@ -4830,9 +4793,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 37.4 (continued) — Special Topics and grammar (pp. 264–265, PDF 279–280)
+### Printed p. 264
 
-### Page 264
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 264**
 - **śardhāya** = *prasahanaśīlāya*: "since *śardhaḥ* is read among the twenty-eight names for strength beginning *ojaḥ*, *pājaḥ* (Ni. 3-9), *śardhāya* means 'powerful, endowed with strength'."
@@ -4847,12 +4809,12 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **śardhāya**: root *śṛdhu prasahane*, *curādi*; *śardhayatīti śardhaḥ* — "strength that mocks enemies"; the *pacādi* suffix *ac*; *vṛṣādīnāṃ ca* — वृषादीनां च — (printed Pā. Sū. 6-1-103 [as printed; for 6-1-203]): first-syllable acute.
 - **ghṛṣvaye**: root *ghṛṣu saṃgharṣe*, class 1; *kṛvighṛṣvichavisthavikikīdivi* (printed "Uṇ. Sū. 4-496" [?] — the bhāṣya tail on p. 263 has U. Sū. 4-56): the form *ghṛṣvi*, ending in *kvin*, is given by *nipātana*.
 
-### Page 265
+### Printed p. 265
 
 - **tveṣadyumnāya** (p. 265): root *tviṣa dīptau*, the *pacādi* suffix *ac*, *laghūpadha-guṇa*; *tveṣam* = shining, *dyumnam* = fame, *yasya saḥ*: a bahuvrīhi; the first member keeps its natural accent.
 - **devattam**: *daivaiḥ dattam*, a tatpuruṣa compound; *tṛtīyā karmaṇi* — तृतीया कर्मणि — (Pā. Sū. 6-2-48): the first member keeps its natural accent; the Kāśikā-authors, on *pṛṣodarādīni yathopadiṣṭam* — पृषोदरादीनि यथोपदिष्टम् — (Pā. Sū. 6-3-109), say *dvau cāparau varṇavikāranāśau* — "two further operations: change of one letter [into another], and loss of a letter"; of these two, here the *d* is lost. Rik 4 ends here (*|| 4 ||*).
 
-### Rik 37.5 (pp. 265–267, PDF 280–282)
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 265)*
 
@@ -4882,7 +4844,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Translation:** "*Goṣu* — in the cows, [that is] in the milch cows such as Pṛśni, the mothers of the Maruts ('from Pṛśni's milk the Maruts were born', Tai. Saṃ. 2-2-11-4, from another Vedic text): *aghnyam* — indestructible, *krīḷam* — endowed with sport, *mārutam* — belonging to the Maruts, *śardhaḥ* — that energy whose nature is overpowering — *yat* — which exists: praise (*śaṃsa* = *stuhi*) that, O company of priests. *Rasasya* — that energy relating to the [*rasa*, the] milk of the cow, *jambhe*, in the mouth or belly, *vavṛdhe* — grew."
 
-### Page 266
+### Printed p. 266
 
 **Pratipadārtha** *(p. 266)* — "**goṣu** — (O priests) in the milch cows, beginning with Pṛśni, who are the mothers of the Maruts, [that is, in them]; **aghnyam** — indestructible; **krīḷam** — endowed with sport; **mārutam** — belonging to the Maruts; **śardhaḥ** — the energy that has the strength to restrain enemies; **yat (asti)** — whatever it is (with regard to that); **pra śaṃsa** — praise [with hymns]; **rasasya** — [that energy] which is nourished by the milk of the cows; **jambhe** — in the mouth; **vavṛdhe** — grew."
 
@@ -4893,7 +4855,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 266–267**
 - **goṣu** = *marunmātṛbhūtapṛśniprabhṛtiṣu*: "in the cows called Pṛśni, said to be the mothers of the Maruts. According to the Taittirīya Śruti statement '*pṛśnyai vai payaso marutaḥ jātāḥ*' (Tai. Saṃ. 2-2-11-4) it is famed that the Marut deities were born from the milk of Pṛśni, the cow of the heavenly world."
 
-### Page 267
+### Printed p. 267
 
 - **śaṃsa** — "for the convenience of the metre the *a* is long [*śaṃsā*] in the Saṃhitā text."
 - **aghnyam** = *ahantavyam*: "that which cannot be killed; not to be harmed, and the like."
@@ -4908,7 +4870,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **jambhe**: root *jabhi nāśane*, *curādi*; *jabhyate = nāśyate 'nena iti jambham*, "that by which things eaten are destroyed", that is, the instrument of eating — *jambha* = mouth; *karaṇe ghañ*.
 - **vāvṛdhe** [the Saṃhitā form of *vavṛdhe*]: root *vṛdhu vṛddhau*; *liṭ*, doubling; *liṭas tajhayor eśirec*: *e*; *ur at* — उरत् — (no number printed): *a* for the *ṛ* of the reduplicate, with *raparatva*; *halādiḥ śeṣaḥ*: loss of the *r* and *dh*; *vavṛdh + e*; *kṅiti ca*: no *guṇa*; the lengthening of the reduplicate in the Saṃhitā is Vedic. Rik 5 ends here (*|| 5 ||*).
 
-### Rik 37.6 (pp. 268–270, PDF 283–285)
+### Printed p. 268
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 268)*
 
@@ -4940,7 +4903,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Pratipadārtha** *(pp. 268–269)* — "**divaḥ ca** — of the heaven-world also; **gmaḥ ca** — of the earth-world also; **dhūtayaḥ** — [you who are] the shakers, who make both worlds tremble; **naraḥ** — O heroic Maruts; **yat** — for which reason; **sīm** — all round [on both worlds]; **antam na** — as the tip [of a tree is easily made to shake]; **dhūnutha** — you shake (for that reason, by that powerful host); **vaḥ** — among you; **ā** — such; **varṣiṣṭhaḥ** — the eldest, the most powerful; **kaḥ** — who?"
 
-### Page 269
+### Printed p. 269
 
 **Bhāvārtha** *(p. 269)* — "O Maruts, your prowess is beyond that of man. As easily as one can shake the top of a tree, with that same ease, without any effort, you make heaven and earth tremble. Though all of you are endowed with extraordinary strength, the strength of your leader must be greater than that of all. Who is that leader among you, of great prowess, who gives you encouragement?"
 
@@ -4954,13 +4917,13 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 **Vyākaraṇa-prakriyā** *(pp. 269–270, PDF 283–284 — grammar pages, noted briefly)*
 - **varṣiṣṭha** (p. 269): "in the sense of excess, after *vṛddha*, *atiśāyane tamabiṣṭhanau* gives *iṣṭhan* [printed *iṣṭhan* (ಇಷ್ಠನ್)]; *priyasthirasphirorubahulaguruvṛddha…* — प्रियस्थिरस्फिरोरुबहुलगुरुवृद्ध… — (printed Pā. Sū. 6-4-57 [as printed; for 6-4-157]): *varṣi* replaces *vṛddha* before *iṣṭhan* etc.; the suffix *iṣṭhan* is *nit*, hence the word is first-syllable acute."
 
-### Page 270
+### Printed p. 270
 
 - **gmaḥ** (p. 270): after *gmā*, the sixth-case singular, printed *jas* [sic]; *gmā + as*; *āto dhātoḥ* — आतो धातोः — (Pā. Sū. 6-4-140): "here *āt* is divided off as a separate rule; its sense is that the *ā* which forms the end of a *bha*-named base is lost"; thereby the *ā* of *gmā* is lost; *anudāttasya ca yatrodāttalopaḥ* — the ending is acute through the *udāttanivṛtti* accent.
 - **dhūtayaḥ**: root *dhūñ kampane*, *svādi*; *ktic ktau ca saṃjñāyām*: *ktic*; *titutra…*: no *iṭ* for *ti*; *āmantritasya ca* — the eighth *adhyāya*'s (no number printed): wholly unaccented.
 - **dhūnutha**: root *dhūñ*, *laṭ*, second-person plural *tha*; *svādibhyaḥ śnuḥ* — स्वादिभ्यः श्नुः — (Pā. Sū. 3-1-73): *śnu* as the *vikaraṇa*; *dhū + nu + tha*; since the *śnu* comes at the end the accent that comes to it is *satiśiṣṭa*; the dictum *satiśiṣṭasvarabalīyastvam anyatra vikaraṇebhyaḥ* — "the *satiśiṣṭa* accent is stronger, except against the *vikaraṇas*" — means the accent from the *vikaraṇa* is not stronger; the accent of the *tiṅ* alone remains. *Yat sīmantam*: the relative *yat* is connected, so *yadvṛttānnityam* forbids the wholly-unaccented. Rik 6 ends here (*|| 6 ||*).
 
-### Rik 37.7 (pp. 270–273, PDF 285–288)
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 270)*
 
@@ -4982,7 +4945,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 *(The Saṃhitā's "dadhra ugrāya" is the Pada's* dadhre | ugrāya*, with* e *changed to* a *before the vowel, by Vedic sandhi.)*
 
-### Page 271
+### Printed p. 271
 
 **Sāyaṇa-bhāṣya** *(p. 271, in full, with its grammatical tail)*
 
@@ -5002,9 +4965,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 37.7 (continued) — Special Topics and grammar (pp. 272–273, PDF 287–288)
+### Printed p. 272
 
-### Page 272
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 272**
 - **Main idea** — "The Maruts blow with great speed and terror, so that even the mountain-tops, unable to withstand their force, shake. When that is so, how can the houses in which men live stand firm? For that very reason men set up strong posts in their houses, so that the houses may not be shaken by the wind that blows with great violence, to keep their houses firm."
@@ -5022,12 +4984,12 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **dadhre**: root *dhṛñ avasthāne*; *liṭ*, *ta*, *e* (*liṭas tajhayor eśirec*); doubling: *dhṛ + dhṛ + e*; *ur at* — उरत् — (no number given): *a* for the *ṛ* of the reduplicate, with *raparatva*; the loss of the reduplicate's final and *jaś*-substitution: *dadhṛ + e*; *kṅiti ca* — क्ङिति च — bars *guṇa*; *yaṇ*; because the word stands at the beginning of a pāda, *tiṅ ṅatiṅaḥ* does not make it wholly unaccented; the suffix-accent alone holds.
 - **jihīta**: root *ohāṅ gatau*; *liṅ*, *ta*; *liṅaḥ sīyuṭ* — the augment *sīyuṭ*; *yalopa* [loss of *y*] and loss of *s*: *hā + īta*; *juhotyādibhyaḥ śluḥ* — जुहोत्यादिभ्यः श्लुः — (Pā. Sū. 2-4-75): *ślu* for *śap*; *ślau* — श्लौ — (Pā. Sū. 6-1-10): doubling: *hā + hā + īta*; *bhṛñām it* — भृञामित् — (Pā. Sū. 7-4-76): *i* for the reduplicate of *bhṛ*, *māṅ*, *ohāṅ* when *ślu* has come: *hi + hā + īta*; *kuhoś cuḥ*: *h* → *j*; *śnābhyastayor ātaḥ* — श्नाभ्यस्तयोरातः — (Pā. Sū. 6-4-112): the *ā* of *śnā* and of an *abhyasta* base is lost before a *kit* or *ñit* *sārvadhātuka*; "the *ī* which *ī hali aghoḥ* — ई हल्यघोः — (Pā. Sū. 6-4-113) enjoins for a consonant-initial *sārvadhātuka*
 
-### Page 273
+### Printed p. 273
 
 (continued, p. 273) does not come here; since this latter is a special rule, it is an exception to the former, and so when a vowel-initial suffix follows, the former rule operates."
 - **parvataḥ**: after *parva*, the suffix *ta* in the sense of *matup*. Rik 7 ends here (*|| 7 ||*).
 
-### Rik 37.8 (pp. 273–276, PDF 288–291)
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 273)*
 
@@ -5059,7 +5021,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Grammar within the bhāṣya** *(pp. 273–274, characterized)*: *ajmeṣu* (the Uṇādi suffix *man*, by the word *bahulam*; the substitution of *vī* for *aj* does not occur; it is optional before a *valādi* *ārdhadhātuka*; *nit*, so first-syllable acute); *jujurvān* (the root *jyā*, *vayohānau*; *liṭ* → *kvasu*; the Vedic *u*; the reduplicate cut down; no *iṭ* by *vasvekājāḍghasām*; the *guṇa* and the lengthening that *ṛcchatyṛtām* and *halica* would give do not arise, since a rule that depends on a technical term is not constant); *viśpatiḥ* (*viśāṃ patiḥ*; the first-member accent that *patyāv aiśvarye* would give is set aside by *parādiś chandasi bahulam*: first-syllable acute for the second member); *bhiyā* (the ending acute by *sāvekācaḥ…*); *yāmeṣu* (*yamu uparame*, *bhāve ghañ*; first-syllable acute by the *vṛṣādi* listing, in place of the final-acute of *karṣātvato ghañaḥ*); *rejate* (*rejṛ kampane*; the root accent; no lowering because the relative is connected).
 
-### Page 274
+### Printed p. 274
 
 **Pratipadārtha** *(p. 274)* — "**yeṣām** — (O Maruts) which your; **yāmeṣu** — goings; **ajmeṣu** — [that throw all down] with violence; **jujurvān iva** — like [a king] with a body decayed by age and disease; **viśpatiḥ** — the king, protector of the people; **bhiyā** — through fear (as he trembles); **pṛthivī** — the earth; **rejate** — trembles."
 
@@ -5071,7 +5033,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **ajmeṣu** = *aja gatikṣepaṇayoḥ*: "in your goings, or by your goings: that is, when you come near, blowing terribly."
 - **jujurvān iva** = *jyā vayohānau*: "like a king decayed by age, old, grown old with age: who, unable to fight powerful enemies, trembles for fear of them."
 
-### Page 275
+### Printed p. 275
 
 - **viśpatiḥ** = *viśāṃ prajānāṃ patiḥ*: "the protector of the people, the king."
 - **yāmeṣu** = *yamu uparame*: "from the goings that come near; that is, when [they] have come near."
@@ -5083,12 +5045,12 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **bhiyā**: *sāvekācas tṛtīyādir vibhaktiḥ* — the ending is acute.
 - **yāmeṣu** (pp. 275–276): *yamu uparame*; *bhāve ghañ*, *upadhā-vṛddhi*: a *ghañ*-ending word; *karṣātvato ghañor 'nta udāttaḥ* — कर्षात्वतो घञोऽन्त उदात्तः — (Pā. Sū. 6-1-159) would make it final-acute;
 
-### Page 276
+### Printed p. 276
 
 (continued, p. 276) but since *yāma* is read in the *vṛṣādi* group, *vṛṣādīnāṃ ca* gives first-syllable acute.
 - **rejate** (p. 276): root *rejṛ kampane*; *śap* being an *adupadeśa* [an *a*-final element], the *te* after it is unaccented by *tāsyanudāttet…*, so the root's accent stays; the relative being connected, there is no wholly-unaccented accent. Rik 8 ends here (*|| 8 ||*).
 
-### Rik 37.9 (pp. 276–278, PDF 291–293)
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 276)*
 
@@ -5118,7 +5080,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Grammar within the bhāṣya** *(p. 276, characterized)*: *jānam* (*janyate 'smin*, *adhikaraṇe ghañ*); *eṣām* (the *eś* substitute for *idam* in the *anvādeśa* is unaccented; the ending is unaccented as a *sup*; the acute of the ending that *ūḍidam…* would give does not arise, since the rule applies only to an *idam* that is final-acute); *niretave* (*iṇ gatau*; *tumarthe sasenasen…*: the suffix *tavenḥ*; *tādau ca niti kṛtyatau*: *nir* keeps its natural accent).
 
-### Page 277
+### Printed p. 277
 
 **Pratipadārtha** *(p. 277)* — "**eṣām** — of these (Maruts); **jānam** — the sky, [their] birth-place; **sthiram hi** — [is] firm, devoid of movement; **mātuḥ** — from the sky [which is your mother, the place of birth]; **vayaḥ** — birds; **niretave** — to come out and move about [are enabled]; **yat** — for which reason; **śavaḥ** — your strength; **anukrameṇa** — in succession; **sīm** — all round; **dvitā** — in both worlds, heaven and earth, in two parts; [pervades]."
 
@@ -5133,14 +5095,15 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **dvitā** — "dividing into two: that is, since the sky stands between the earth and the heavenly world, it makes the earth and heaven separate, that is, it makes two [of them]: such is the sense."
 - **śavaḥ** — "strength, power."
 
-### Page 278
+### Printed p. 278
 
 **Vyākaraṇa-prakriyā** *(p. 278, PDF 293 — grammar page, noted briefly)*
 - **jānam**: *janyate 'smin iti jānam* — "in it, origin takes place; the sky, the support of origin, is indicated by this word"; *halaś ca* — हलश्च — (Pā. Sū. 3-3-121): *ghañ* in the locus sense.
 - **eṣām**: after *idam*, the genitive plural *ām*; *tyadādīnām aḥ* — त्यदादीनामः — (Pā. Sū. 7-2-102): before a *vibhakti* the final of the words from *tyad* to *dvi* is replaced by *a*: *ida + ām*; *idamo 'nvādeśe 'śanudāttas tṛtīyādau* (Pā. Sū. 2-4-32): when a vibhakti from the third on follows, in the *anvādeśa* [*idam*] takes *aś*, which is unaccented; the *ś* is a marker: *a + ām*. "*Anvādeśa* means the repeated mention, for a further operation, of a term already used for one operation: for example *anena vyākaraṇam adhītam, enaṃ chando 'dhyāpaya*." *Āmi sarvanāmnaḥ suṭ* — आमि सर्वनाम्नः सुट् — (Pā. Sū. 7-1-52): the augment *suṭ* for *ām*; *bahuvacane jhaly et* — बहुवचने झल्येत् — (Pā. Sū. 7-3-103): *a* → *e*; *ādeśapratyayayoḥ*: *ṣatva*: *eṣām*; the *a* that comes by *aś* is unaccented; *ām* is a *sup* and so unaccented by *anudāttau suppitau*: thus *eṣām* is wholly unaccented. "One might say that the ending after *idam* should be acute by *ūḍidaṃ padādy…* (Pā. Sū. 6-1-171); but from *sāvekācaḥ* (Pā. Sū. 6-1-168) the word *ekācaḥ* and from *antodāttāt* (Pā. Sū. 6-1-169) the word *antodāttāt* — the two words — are carried forward: so the sense is that the ending after the words *ūṭ* etc., which are one-vowelled and final-acute, is acute; here, since the *aś* that has come for *idam* is unaccented, there is no final-acute *idam*-word, and the *ām* ending does not get the acute."
 - **niretave**: *nir* the preverb; *iṇ gatau*; *tumarthe sasenase…* — the suffix *tavenḥ*; *guṇa*; *tādau ca niti kṛtyatau*: *nir* keeps its natural accent. Rik 9 ends here (*|| 9 ||*).
 
-### Rik 37.10 (pp. 279–281, PDF 294–296)
+### Printed p. 279
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 279)*
 
@@ -5172,7 +5135,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Pratipadārtha** *(p. 279)* — "**tye** — those aforementioned; **giraḥ sūnavaḥ** — the Maruts, producers of words; **ajmeṣu** — at the times of their goings; **kāṣṭhāḥ** — the waters; **ud u** — well; **atnata** — made to spread; **vāśrāḥ** — the cows that [were] crying out [for water]; **abhijñu** — up to the knees; **yātave** — [urge them] to go [into the water]."
 
-### Page 280
+### Printed p. 280
 
 **Bhāvārtha** *(p. 280)* — "The Maruts are the support of speech, of all beings. For human beings, and for other beings too, it is possible to make known their experiences, such as hunger and thirst, only with the help of the Maruts. And not only this: when beings make known their experiences by words, the Maruts, by their goings, spread the waters well and make them flow, and urge the cows that are lowing for water to enter the water up to their knees and drink."
 
@@ -5186,7 +5149,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **vāśrāḥ** — "cows that are lowing."
 - **abhijñu** = *abhigate jānunī yasya | jānvabhimukhyaṃ yathā bhavati tathā*: "when cows go to water-places to drink water, they naturally go into the water as far as their knees and drink. Here it is not made clear how the Maruts urge the cows to drink water."
 
-### Page 281
+### Printed p. 281
 
 **Vyākaraṇa-prakriyā** *(p. 281, PDF 296 — grammar page, noted briefly)*
 - **sūnavaḥ**: root *ṣū preraṇe*; *dhātvādeḥ ṣaḥ saḥ*: *s*; *suvaḥ kit* — सुवः कित् — (U. Sū. 3-35): the suffix *nu* after *sū*, which is *kit*; *kṅiti ca*: no *guṇa*.
@@ -5194,7 +5157,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **abhijñu**: *abhigate jānunī yasya tat*, "that of which the knees are bent": an adverb; *prasambhyāṃ jānunor jñuḥ* — प्रसम्भ्यां जानुनोर्ज्ञुः — (Pā. Sū. 5-4-129): in a bahuvrīhi the word *jānu* after the preverbs *pra* and *sam* takes the substitute *jñu*; "by Vedic usage this also happens when *abhi* is the prefix."
 - **yātave**: root *yā prāpaṇe*; *tumarthe sasenase…*: the suffix *tavenḥ*; being *nit*, first-syllable acute. Rik 10 ends here (*|| 10 ||*).
 
-### Rik 37.11 (p. 281 foot, PDF 295–)
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 281 = PDF 296 of the better scan; Saṃhitā accents as printed; Pada unaccented; the word *avṛdhram* was checked on an enlarged slice at 300 dpi — the print reads *avṛdhram*, with *vṛ*, in both the Saṃhitā and the Pada)*
 
@@ -5250,7 +5213,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 37.12 (pp. 284–286, PDF 298–300)
+### Printed p. 284
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 284 = PDF 299 of the better scan; Saṃhitā accents as printed; Pada unaccented; the nasal sign of* janām̐ *and* girīm̐r *was checked on an enlarged slice)*
 
@@ -5300,7 +5264,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 37.13 (pp. 286–288, PDF 300–302)
+### Printed p. 286
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 286 = PDF 301 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5349,7 +5314,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 37.14 (pp. 288–290, PDF 302–304)
+### Printed p. 288
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 288 = PDF 303 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5393,7 +5359,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 37.15 (pp. 290–292, PDF 304–306)
+### Printed p. 290
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 290 = PDF 305 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5441,11 +5408,11 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-## SŪKTA 38 *(printed p. 292 foot = PDF 307 of the better scan)*
+## Sūkta 38 (Maṇḍala 1)
 
 **Thirty-eighth Sūkta** *(large Kannada title line: "mūvattentaneya sūktavu")*
 
-### Page 292 (PDF 307) — Sāyaṇa's introduction and the Kannada anuvāda
+### Printed p. 292
 
 **Sāyaṇa's introduction** *(printed in Kannada script; checked against the better scan)*
 
@@ -5459,7 +5426,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Page 293 (PDF 308) — heading of Sūkta 38 and Rik 38.1
+### Printed p. 293
 
 **॥ ॐ ॥**
 
@@ -5475,7 +5442,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Translation of the heading:** "Sūkta 38; Maṇḍala 1, Anuvāka 8; Aṣṭaka 1, Adhyāya 3, Varga 15, 16, 17; number of ṛks in the sūkta: 15; Ṛṣi: Kaṇva Ghaura; Deity: the Maruts; Metre: Gāyatrī."
 
-### Rik 38.1 (pp. 293–295, PDF 308–310)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 293 = PDF 308 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5529,7 +5496,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.2 (pp. 296–298, PDF 311–313)
+### Printed p. 296
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 296 = PDF 311 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5583,7 +5551,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.3 (pp. 298–300, PDF 313–315)
+### Printed p. 298
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 298 = PDF 313 of the better scan; Saṃhitā accents as printed; Pada unaccented. The word* kvo *is followed in the print by the numeral ३ (the pluti sign), which carries both an underline and a stroke, see note below)*
 
@@ -5631,7 +5600,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.4 (pp. 301–303, PDF 316–318)
+### Printed p. 301
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 301 = PDF 316 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5677,7 +5647,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.5 (pp. 303–305, PDF 318–320)
+### Printed p. 303
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 303 = PDF 318 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5738,7 +5709,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.6 (pp. 306–310, PDF 321–325)
+### Printed p. 306
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 306 = PDF 321 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5796,7 +5768,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.7 (pp. 310–313, PDF 325–328)
+### Printed p. 310
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 310 = PDF 325 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5856,7 +5829,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.8 (pp. 313–316, PDF 328–331)
+### Printed p. 313
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 313 foot = PDF 328 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5910,7 +5884,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.9 (pp. 316–319, PDF 331–334)
+### Printed p. 316
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 316 = PDF 331 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -5957,7 +5932,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.10 (pp. 319–321, PDF 334–336)
+### Printed p. 319
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 319 = PDF 334 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -6001,7 +5977,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.11 (pp. 321–324, PDF 336–339)
+### Printed p. 321
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 321 = PDF 336 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -6055,7 +6032,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.12 (pp. 324–327, PDF 339–342)
+### Printed p. 324
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 324 foot = PDF 339 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -6110,7 +6088,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.13 (pp. 327–332, PDF 342–347)
+### Printed p. 327
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 327 foot = PDF 342 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -6165,7 +6144,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.14 (pp. 332–335, PDF 347–350)
+### Printed p. 332
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 332 = PDF 347 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -6211,7 +6191,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 38.15 (pp. 336–339, PDF 351–354)
+### Printed p. 336
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 336 = PDF 351 of the better scan; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -6263,11 +6244,11 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-## SŪKTA 39 *(printed p. 339 foot = PDF 353)*
+## Sūkta 39 (Maṇḍala 1)
 
 **Thirty-ninth Sūkta** *(large Kannada title line: "mūvattombhattaneya sūktavu")*
 
-### Page 339 (PDF 353) — Sāyaṇa's introduction and the Kannada anuvāda
+### Printed p. 339
 
 **Sāyaṇa's introduction** *(printed in Kannada script; re-read from the better scan, PDF 354, zoomed at 400 dpi)*
 
@@ -6281,7 +6262,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Page 340 (PDF 354) — heading of Sūkta 39 and Rik 39.1
+### Printed p. 340
 
 **॥ ॐ ॥**
 
@@ -6297,7 +6278,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Translation of the heading:** "Sūkta 39; Maṇḍala 1, Anuvāka 8; Aṣṭaka 1, Adhyāya 3, Varga 18, 19; number of ṛks in the sūkta: 10; Ṛṣi: Kaṇva Ghaura; Deity: the Maruts; Metre: Prāgātha of the Bārhata kind: Riks 1, 3, 5, 7, 9 Bṛhatī; Riks 2, 4, 6, 8, 10 Satobṛhatī." *(Varga numbers ೧೮, ೧೯ and the metre line's numerals zoom-checked on the better scan, PDF 355; the metre names were given a quick plausibility check only: Prāgātha = Bṛhatī + Satobṛhatī alternately.)*
 
-### Rik 39.1 (pp. 340–343, PDF 354–357)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 340; Saṃhitā accents as printed; Pada unaccented. The print sets* dhūtayaḥ *on a third line.)*
 
@@ -6331,7 +6312,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Bhāvārtha** *(p. 341)* — "O Maruts, who have the strength to make fixed things tremble: as the rays of the sun fall from the atmosphere and spread out to all the world, your worshipful power spreads from the atmosphere to all the worlds. Now to the sacrifice of which sacrificer will you go? By whose praise will you be satisfied? Aiming at which sacrificer do you go to the place of sacrifice? Whom will you favour?"
 
-### Page 342 (better scan PDF 357)
+### Printed p. 342
 
 **English Translation (the source's own, p. 342)** — "O Maruts, you make all things tremble ; you direct your awful power downwards from afar, as light descends from the heaven ; by whose worship, by whose praise are you attracted ? To what place of sacrifice or to whom indeed do you repair ?"
 
@@ -6347,7 +6328,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Page 343 (better scan PDF 358)
+### Printed p. 343
 
 **Vyākaraṇa-prakriyā of Rik 39.1, continued** *(p. 343, old-scan PDF 357 — grammar page, noted briefly)*
 - **itthā**: *thā hetau ca chandasi* — था हेतौ च छन्दसि — (Pā. Sū. 5-3-26): the suffix *thā* in the senses of cause and manner after *idam* and *kim*, in the Veda; the print explains that *idam* comes by carry-over (*anuvṛtti*) from the sūtra *idamas thamuḥ* — इदमस्थमुः — and *kim* from *kimaś ca* — किमश्च —; "the *idam* is carried over, since in the Veda the words *kim* and *idam* are in question"; *idam + thā*; *idam iś* — इदम इश् — would give *iś* in its place, but it is barred by *etetau rathoḥ* — एतेतौ रथोः — (Pā. Sū. 5-3-4): before a *prāgdīvyatīya* suffix beginning with *r* or *th*, *idam* gets the substitutes *eta* and *it*: *it*; *it + thā = itthā*. The print adds that if one does not accept this carry-over, one takes, by *idamas thamuḥ* (Pā. Sū. 5-3-24; the number is printed at this second mention), *idam* + *thamu* ("*itthamu*") and gives the ending following it the substitute *ḍā* by *supāṃ sulug…*, with loss of the *ṭi*: *itthā*. In the first alternative the word is final-acute by the suffix accent; in the second the ending is acute by *anudāttasya ca yatrodāttalopaḥ* — अनुदात्तस्य च यत्रोदात्तलोपः — (no number printed), so again final-acute.
@@ -6357,7 +6338,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.2 (pp. 344–346, PDF 358–360)
+### Printed p. 344
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 344; Saṃhitā accents as printed; Pada unaccented. The print sets* māyinaḥ *on a third line. [accent ?]: a stray underline/curve stands below the gap between* mā *and* martyasya *(658-dpi crop); neither syllable was marked.)*
 
@@ -6403,7 +6385,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **panīyasī** = *panatiḥ stutyarthaḥ | atiśayena stotavyā bhavatu* — "let it be worthy of much praise."
 - **māyinaḥ** = *chadmacāriṇo manuṣyasya* — "of a wicked man who deceives": the source adds "treacherous or vily [sic] person."
 
-### Page 346 (better scan PDF 361)
+### Printed p. 346
 
 **Vyākaraṇa-prakriyā** *(p. 346 — grammar page, noted briefly)*
 - **sthirā**, **āyudhā**: in both words the loss of *śi* by *śeś chandasi bahulam*.
@@ -6415,7 +6397,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.3 (pp. 347–349, PDF 361–363)
+### Printed p. 347
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 347; Saṃhitā accents as printed; Pada unaccented)*
 
@@ -6445,7 +6428,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Pratipadārtha** *(p. 347)* — "**naraḥ** — O leaders of men (Maruts); **yat** — when; **sthiram** — fixed, immovable (trees and the like); **parā hatha** — you roll down (and); **guru** — heavy objects (such as rocks); **vartayatha** — you cause to move (when); **pṛthivyāḥ** — belonging to the earth; **vaninaḥ** — forest trees; **viyāthana** — you go through, separating (just so); **parvatānām** — of mountains; **āśāḥ** — the directions [print: *dikkugaḷannu*] (of the narrow passes); **vi (yāthana)** — you go, separating."
 
-### Page 348 (better scan PDF 363)
+### Printed p. 348
 
 **Bhāvārtha** *(p. 348)* — "O leaders, Marut-deities, you roll down firm trees and the like. You set heavy things such as rocks in motion. Breaking even the forest trees with your force, and parting the narrow mountain passes, you go about easily and freely."
 
@@ -6459,7 +6442,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **vi yāthana** = *viyujya madhye gacchatha* — "...in a forest, among densely grown trees, since one tree or another has been broken, the other trees being separated from one another, a broad path comes to be: so the intention."
 - **āśāḥ parvatānām** — "the slopes of mountains, or the narrow-pass regions between the mountains."
 
-### Page 349 (better scan PDF 364)
+### Printed p. 349
 
 **Vyākaraṇa-prakriyā** *(p. 349 — grammar page, noted briefly; no sūtra numbers printed)*
 - **hatha**: *han hiṃsāgatyoḥ*; *laṭ*, *tha*; the *śap* elided; by *anudāttopadeśa…* the loss of the *n*; because of the connection with *yat* the verb is not wholly unaccented.
@@ -6471,7 +6454,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.4 (p. 349 foot, PDF 363–)
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 349; Saṃhitā accents as printed; Pada unaccented. The print sets* cidādhṛṣe *on a third line.)*
 
@@ -6487,7 +6470,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Rik 39.4, continued** *(from p. 349 foot; the Saṃhitā is above)*
 
-### Page 350 (better scan PDF 365)
+### Printed p. 350
 
 **Pada-pāṭha** *(p. 350)*
 
@@ -6511,7 +6494,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Pratipadārtha** *(p. 350)* — "**riśādasaḥ** — O destroyers of enemies, Maruts; **adhi dyavi** — in the heaven-world above; **vaḥ** — for you; **śatruḥ** — an enemy; **na hi vivide** — there is not [such] a one; **bhūmyām** — on the earth also; **na babhūva** — there has not been at all; **rudrāsaḥ** — O Maruts, sons of Rudra; **yuṣmākam** — of you (of forty-nine in number); **yujā** — by union; **ādhṛṣe** — for the overpowering of enemies on all sides; **taviṣī** — [your] strength; **nū cit** — quickly indeed; **tanā astu** — let it be extended."
 
-### Page 351 (better scan PDF 366)
+### Printed p. 351
 
 **Bhāvārtha** *(p. 351)* — "O destroyers of enemies, Maruts, for you there is no room for an enemy, whether in heaven or on earth. O Maruts, sons of Rudra, may your joined strength, of you who are forty-nine in number, quickly increase for the destruction of enemies."
 
@@ -6538,7 +6521,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.5 (pp. 353–356, PDF 367–370)
+### Printed p. 353
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 353; Saṃhitā accents as printed; Pada unaccented. The print sets* yā viśā *on a third line.)*
 
@@ -6577,7 +6561,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **durmadā iva** — "like men intoxicated by drinking an intoxicating substance, who, having no control of the mind, wherever they are, wander about there; or like those who, proud from arrogance and cunning, go about as their mind wishes, with regard to no one."
 - **sarvayā viśā** — "with all the people; here 'all the people' means the attendants of the Marut-deities, or the host of the Maruts, forty-nine in number, united."
 
-### Page 355 (better scan PDF 370)
+### Printed p. 355
 
 **Vyākaraṇa-prakriyā** *(pp. 355–356 — grammar pages, noted briefly)*
 - **pra**: *upasargāś cābhivarjam* [Phiṭ.]: first-syllable acute.
@@ -6591,7 +6575,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.6 (pp. 357–, PDF 371–)
+### Printed p. 357
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 357; Saṃhitā accents as printed; Pada unaccented. The print sets* nuṣāḥ *on a third line.)*
 
@@ -6633,7 +6618,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Translation of the end of the bhāṣya:** "…[the *ātmane-*]*padam*. By *bibheter hetubhaye ṣuk* (Pā. Sū. 7-3-40) the augment *ṣuk* would be obtained; it is not made, because the teaching of augments is not constant. [Then] the shortening of the penultimate in the *ṇic* before *caṅ*, and so on, by Pā. Sū. 7-4-1."
 
-### Page 358 (better scan PDF 373)
+### Printed p. 358
 
 **Pratipadārtha** *(p. 358)* — "(**marutaḥ** — O Maruts) **ratheṣu** — in your chariots; **pṛṣatīḥ** — female deer with spots in the form of dots; **upo** — joining them closely; **ayugdhvam** — you have yoked [to the yoke]; **rohitaḥ** — one of a red colour; **praṣṭiḥ** — the deer named *praṣṭi* (yoked in the middle of the three [draught-animals]); **vahati** — helps to draw [the chariot]; **vaḥ** — your; **yāmāya** — for [your] going; **pṛthivī cit** — the atmosphere also; **ā aśrot** — gives leave (room); **mānuṣāḥ** — men (at your going); **abībhayanta** — are afraid; and they cause fear to others as well."
 
@@ -6660,7 +6645,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.7 (pp. 362–, PDF 376–)
+### Printed p. 362
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 362; Saṃhitā accents as printed; Pada unaccented. The scan's copy has a handwritten ಮ above the printed* vṛṇīvahe*, correcting it to* vṛṇīmahe*; the print sets* bibhyuṣe *on a third line.)*
 
@@ -6694,7 +6680,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Page 363 (better scan PDF 378)
+### Printed p. 363
 
 **Rik 39.7, continued** *(from p. 363)*
 
@@ -6710,7 +6696,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **rudrāḥ** = *rudraputrāḥ* — "the Maruts who are the sons of Rudra. Here, in place of the word *rudriyāsaḥ*, which speaks of sons of Rudra, the word *rudrāḥ* itself is used."
 - **bibhyuṣe** = *bhītiyuktāya* — "to one who is afraid; one who is afraid from another cause, the ṛṣi Kaṇva: [the Maruts] must protect him: this is the sense."
 
-### Page 364 (better scan PDF 379)
+### Printed p. 364
 
 **Vyākaraṇa-prakriyā** *(p. 364 — grammar page, noted briefly)*
 - **makṣū**: *ṛci tunughamakṣutaṅkutroruṣyāṇām* (Pā. Sū. 6-3-133): the long vowel for the word *makṣu*.
@@ -6722,7 +6708,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.8 (pp. 365–369, PDF 379–383)
+### Printed p. 365
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 365; Saṃhitā accents as printed; Pada unaccented. The vowel sign in* yuṣmeṣito *and* martyeṣita *is read as* e*, in agreement with the grammar on p. 368. The print sets* īṣate *and* tibhiḥ *on lines of their own.)*
 
@@ -6752,7 +6739,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Translation:** "O Maruts, whoever it may be, *abhvaḥ*, an enemy, *yuṣmeṣitaḥ*, sent by you, or *martyeṣitaḥ*, sent by deadly others [men], who, being so sent, *naḥ*, towards us, *ā īṣate*, comes forward: *taṃ*, that enemy, *śavasā*, with food [the strength that is food], *vi yuyota*, separate, make parted [from it]; likewise *ojasā*, with strength, *vi yuyota*; *yuṣmākābhiḥ ūtibhiḥ*, with your protections, those that belong to you, *vi yuyota*. *Yuṣmeṣitaḥ*: '*yuṣmābhir iṣitaḥ*'; when the case-ending is elided, the *ā* for the *d* of *yuṣmad*, *asmad* by *pratyayalakṣaṇa* … (the clause read in full: *subluki pratyayalakṣaṇena yuṣmadasmador anādeśa ity ātvam*); the prohibition *na lumatāṅgasya* does not apply, as is said to be optional from the word *aci* in *iko 'ci vibhaktau* [Pā. Sū. 7-1-73]; the accent of the first member by *tṛtīyā karmaṇi*. *Martyeṣitaḥ*: as before. *Abhvaḥ*: '*ābhavati*', one who overpowers; by belonging to the *pṛṣodarādi* group the desired form and accent are established. *Īṣate*: root *īṣa gatihiṃsādarśaneṣu*; the root accent. *Yuyota*: root *yu miśraṇāmiśraṇayoḥ*; *ślu* for *śap*; *tap* for the ending; *guṇa* because *tap* is *pit*. *Yuṣmākābhiḥ*: 'belonging to you': the substitute *yuṣmāka* by *tasminn aṇi ca yuṣmākāsmākau* [Pā. Sū. 4-3-2]; *ṅīp* and *vṛddhi* are not made, being Vedic (*ṅībvṛddhī chāndasatvān na kriyete*). *Ūtibhiḥ*: root *ava*, *ktin*, *ūṭh* by *jvaratvara…* (so abbreviated in the bhāṣya); the suffix accent by *ūtiyūti…*."
 
-### Page 366 (better scan PDF 381)
+### Printed p. 366
 
 **Pratipadārtha** *(p. 366)* — "**marutaḥ** — O Maruts; **yaḥ** — whichever; **abhvaḥ** — enemy; **yuṣmeṣitaḥ** — sent by you (whether); **martyeṣitaḥ** — (or) sent by some other enemy in human form; **naḥ** — towards us (against us); **ā īṣate** — rises up and goes against [us]; **tam** — that enemy; **śavasā** — [separate him] from food; **vi yuyota** — make [him] devoid [of it] (that is, do not give him food); **ojasā** — from strength; **vi (yuyota)** — separate [him] (do not give him strength); **yuṣmākābhir ūtibhiḥ** — from the protection that comes from you; **vi yuyota** — separate and part [him] (do not protect [him])."
 
@@ -6779,7 +6766,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.9 (pp. 369–, PDF 383–)
+### Printed p. 369
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 369; Saṃhitā accents as printed; Pada unaccented. No Ṛk number is printed after the second line [the Pada closes with ॥ ೯ ॥].)*
 
@@ -6801,7 +6789,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 *(The Saṃhitā prints* gantā *long, the Pada* ganta*.)*
 
-### Page 370 (better scan PDF 385)
+### Printed p. 370
 
 **Sāyaṇa-bhāṣya** *(p. 370; re-read from the better scan)*
 
@@ -6819,7 +6807,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Page 371 (better scan PDF 386)
+### Printed p. 371
 
 **Rik 39.9, continued** *(from p. 371)*
 
@@ -6842,7 +6830,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 39.10 (pp. 372–375, PDF 386–389)
+### Printed p. 372
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 372; Saṃhitā accents as printed (marks checked at 900 dpi; the heavy head-serifs of the letters are not marks); Pada unaccented. The print sets* śavaḥ *on a line of its own and closes the Saṃhitā with ॥ and no Ṛk number; the Pada closes with ॥ ೧೦ ॥.)*
 
@@ -6862,7 +6851,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 *(The Saṃhitā prints* bibhṛthā *with a long final vowel, the Pada* bibhṛtha *short.)*
 
-### Page 373 (better scan PDF 388)
+### Printed p. 373
 
 **Sāyaṇa-bhāṣya** *(p. 373; re-read from the better scan)*
 
@@ -6874,7 +6863,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Pratipadārtha** *(p. 373)* — "**sudānavaḥ** — O Maruts, endowed with auspicious (and abundant) gifts; **marutaḥ** — O Maruts; **asāmi** — fully; **ojaḥ** — [your] strength; **bibhṛtha** — you bear; **dhūtayaḥ** — O Maruts, who make [things] tremble; **asāmi** — fully; **śavaḥ** — [your] power; **parimanyave** — full of anger; **ṛṣidviṣe** — [against] the enemy who hates the ṛṣis (for his destruction); **iṣuṃ na** — as one shoots a sharp arrow; **dviṣam** — your destructive hatred (anger); **sṛjata** — discharge upon the enemy."
 
-### Page 374 (better scan PDF 389)
+### Printed p. 374
 
 **Bhāvārtha** *(p. 374)* — "O Maruts, you are good givers; your strength is surpassing. As a sharpened arrow is used to destroy an enemy, use your anger in the form of hatred against the enemy who harms and hates the ṛṣis."
 
@@ -6903,11 +6892,11 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-## SŪKTA 40 *(printed p. 376 = PDF 390)*
+## Sūkta 40 (Maṇḍala 1)
 
 **Fortieth Sūkta** *(large Kannada title line: "nalavattaneya sūktavu")*
 
-### Page 376 (PDF 390) — Sāyaṇa's introduction and the Kannada anuvāda
+### Printed p. 376
 
 **Sāyaṇa's introduction** *(printed in Kannada script; re-read from the better scan, PDF 391)*
 
@@ -6923,7 +6912,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Page 377 (PDF 391) — heading of Sūkta 40 and Rik 40.1
+### Printed p. 377
 
 **॥ ॐ ॥**
 
@@ -6939,7 +6928,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Translation of the heading:** "Sūkta 40; Maṇḍala 1, Anuvāka 8; Aṣṭaka 1, Adhyāya 3, Varga 20, 21; number of ṛks in the sūkta: 8; Ṛṣi: Kaṇva Ghaura; Deity: Brahmaṇaspati; Metre: Prāgātha of the Bārhata kind — Riks 1, 3, 5, 7 Bṛhatī; Riks 2, 4, 6, 8 Satobṛhatī." *(Varga numerals and metre line zoom-checked, PDF 392.)*
 
-### Rik 40.1 (pp. 377–381, PDF 391–395)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 377; Saṃhitā accents as printed (checked at 900 dpi; the short mid-height strokes inside* uttiṣṭha *and* tvemahe *are parts of the letters, not marks); Pada unaccented. The print sets* sacā *on a third line.)*
 
@@ -6961,7 +6950,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 *(The Saṃhitā prints* tvemahe *with the sandhi* tvā + īmahe*, and* bhavā *with a long final vowel, the Pada* bhava *short.)*
 
-### Page 378 (better scan PDF 393)
+### Printed p. 378
 
 **Sāyaṇa-bhāṣya** *(p. 378)*
 
@@ -6977,7 +6966,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **English Translation (the source's own, p. 378)** — "Rise up, Brahmanaspati ; we who desire to worship the gods Solicit you ; may the liberal Maruts also come up with you ; and Indra, be a partaker of the libation."
 
-### Page 379 (better scan PDF 394)
+### Printed p. 379
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 379–380**
 - **brahmaṇaspate** — "Brahmaṇaspati is the deity of this sūkta. Who is this Brahmaṇaspati? We shall explain in brief what his place and station among the deities are. The great ṛṣi Yāska in the Nirukta (Ni. 10-14), when considering Brahmaṇaspati, says:
@@ -6990,7 +6979,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **prāśūḥ** = *somasya prāśakaḥ* — "one who partakes of the Soma juice: that is, one who drinks."
 - **sacā** = *sahitaḥ* — "accompanied: accompanied by Brahmaṇaspati."
 
-### Page 380 (better scan PDF 395)
+### Printed p. 380
 
 **Vyākaraṇa-prakriyā** *(pp. 380–381 — grammar pages, characterized)*
 - **uttiṣṭha**: *udo 'nūrdhvakarmaṇi* — उदोऽनूर्ध्वकर्मणि — (Pā. Sū. 1-3-28 [as printed; for 1-3-24]): the *ātmanepada* after the root *sthā* with *ud*, in the sense of an action not of the "upward-direction" kind; here the deity Brahmaṇaspati rises from his place upward, so *sthā* here denotes an action that suits an upward direction, and so *ātmanepada* does not come by this sūtra; hence the *parasmaipada* alone. *Ṣṭhā gatinivṛttau*, first class; *dhātvādeḥ ṣaḥ saḥ*: *s*; the *th* [stays]; *loṭ*, *sip*, *hi*; *śap*; *pāghrādhmā…* — पाघ्राध्मा— — (abbreviated, no number) gives *tiṣṭha* for *sthā*; *tiṣṭha + a + hi*; *ato heḥ* — loss of *hi*, or *pararūpa* in the alternative where the *a*-ending substitute…; *ud* + *tiṣṭha* = *uttiṣṭha*.
@@ -7002,7 +6991,8 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 ---
 
-### Rik 40.2 (p. 381 foot, PDF 395–)
+### Printed p. 381
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 381; Saṃhitā accents as printed; Pada unaccented. The Saṃhitā closes with ॥ and no Ṛk number; the Pada closes with ॥ ೨ ॥.)*
 
@@ -7018,7 +7008,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Rik 40.2, continued** *(from p. 382; the Saṃhitā is above)*
 
-### Page 382 (better scan PDF 397)
+### Printed p. 382
 
 **Pada-pāṭha** *(p. 382)*
 
@@ -7036,7 +7026,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 
 **Translation:** "O son of strength [*sahasas putra*], great protector of strength, Brahmaṇaspati. '*Putra*: he protects much, or he protects from the hell *pura*', says the Nirukta (Ni. 2-11). *Martyaḥ*, the man, *hite*, when wealth has been thrown among the enemies [= abandoned by them] becomes the occasion, *tvām it*, on you alone *upabrūte*, he calls: having come close, he praises; the sense is: he prays for the winning of that wealth. O Maruts, the man who, wanting wealth, *ācake*, praises you, who are with Brahmaṇaspati — may that man *dadhīta*, hold, obtain, wealth that has good horses (*svaśvya*) and good heroism (*suvīrya*). *Sahasas putra*: as [in] *brahmaṇaspate*; by *patiputra…* the visarga becomes *s*. *Upabrūte*: the prohibition of *nighāta* by *hi ca*; the preverb is unaccented by *tiṅaś codāttavati*. *Hite*: in the participle, the substitute *hi* for *dhā*. *Suvīryam*: a bahuvrīhi, 'of which the heroism is good'; the first syllable of the latter member is acute by *vīravīryau ca*. *Svaśvyam*: 'a collection of horses' is *aśvīya*; by *keśāśvābhyāṃ yañchāv anyatarasyām* [Pā. Sū. 4-2-48 [?]] the suffix *cha* in the sense of collection; *īya* for *cha*; '*svaśvya*, that which has fine horses'; the loss of *ī* is Vedic; the first syllable of the latter member is acute by *parādiś chandasi bahulam*. *Dadhīta*: when the *s* of *sīyuṭ* is lost, the first syllable is acute by *abhyastānām ādiḥ*; no *nighāta* because it begins a *pāda*. *Ācake*: root *kai gai rai śabde*; *ā* by *ādeca…*; in *liṭ*, doubling, shortening and palatalization of the reduplicate; loss of the *ā* by *āto lopa iṭi ca*; accent of the suffix; no *nighāta* because of the connection with *yat*."
 
-### Page 383 (better scan PDF 398)
+### Printed p. 383
 
 **Pratipadārtha** *(p. 383)* — "**sahasas putra** — O Brahmaṇaspati, protector of strength; **martyaḥ** — man; **hite** — placed (with the enemy); **dhane** — for the sake of wealth; **tvām it** — you alone; **upabrūte** — comes close and praises; **marutaḥ** — O Maruts; **yaḥ** — which man, desiring wealth; **vaḥ** — you (together with Brahmaṇaspati); **ā cake** — praises; **svaśvyam** — with excellent horses; **suvīryam** — with excellent heroism; [and] (*iratakka*) **dhanam** — wealth that is [with these]; **dadhīta** — may he obtain."
 
@@ -7052,7 +7042,7 @@ Here some, in the places *maruto mitarāviṇo vā*, would divide the pada as *m
 - **ā dadhīta** = *dhārayet* — "will obtain without doubt" (*niḥsaṃśayaṃ prāpnuyāt*) — "may he obtain, in full."
 - **yo va ā cake** — "one who desires to praise you: that is, one who praises you."
 
-### Page 384 (better scan PDF 399)
+### Printed p. 384
 
 **Vyākaraṇa-prakriyā** *(pp. 384–386 — grammar pages, noted briefly)*
 - **sahasaspatra**: root *saha marṣaṇe*; the Uṇādi *asun*, of the *oṇādika* kind; "*puru trāyate*, so *putra*": the root *trai pālane*; *ato 'nupasarge kaḥ* (no number printed) *ka* and the loss of the *ā*; the *s* for the visarga and the wholly-unaccented as in *brahmaṇaspate*.
@@ -7067,7 +7057,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 40.3 (pp. 386–389, PDF 400–403)
+### Printed p. 386
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 386; Saṃhitā accents as printed (checked at 600–900 dpi); Pada unaccented. The print sets* nayantu naḥ *on a third line.)*
 
@@ -7103,7 +7094,7 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 **Translation:** "*Brahmaṇaspatir devaḥ praitu* — let the god Brahmaṇaspati come forward: let him come to us. *Sūnṛtā devī* — the goddess in the form of pleasant truth, the deity of speech — *praitu*, let her come: let her reach us. *Devāḥ* — the deities, Brahmaṇaspati and the others — *vīram* — the enemy — drive away completely, far off. *Naryam* — beneficial to men — *paṅktirādhasam* — rich in the rows of oblations and so on spoken of in the Brāhmaṇas — *yajñam prati*, towards the sacrifice, *naḥ*, us, *acchā*, facing it, *nayantu*, let them lead. *Praitu*: *eji pararūpam* [Pā. Sū. 6-1-94] would give *pararūpa*; but by *etyedhatyūṭhsu* [Pā. Sū. 6-1-89] *vṛddhi*. *Devy etu*: the *svarita* by *udāttasvaritayor yaṇaḥ svarito 'nudāttasya*. *Naryam*: 'beneficial to men'; the suffix *yat* by the *ugavādi* rule in the *prākkrītīya* section [Pā. Sū. 5-1-2]. *Paṅktirādhasam*: '*paṅktibhī rādhnoti*', he succeeds by the rows; accent of the first member also with a *gati* or *kāraka*; the Uṇādi *asun* [U. Sū. 4-226 [?]]; the accent of the first member. *Yajñam*: *naṅ* after *yaj* by *yajayācetyādinā*."
 
-### Page 387 (better scan PDF 402)
+### Printed p. 387
 
 **Pratipadārtha** *(p. 387)* — "**brahmaṇaspatiḥ** — Brahmaṇaspati, the god; **praitu** — let him come to us; **sūnṛtā** — [she who is] pleasant and in the form of truth; **devī** — the goddess of speech; **praitu** — let her come to us; **devāḥ** — the deities such as Brahmaṇaspati; **vīram** — [the] strong enemy; (let them drive [him] far away); **naryam** — [the sacrifice] that does good to men; **paṅktirādhasam** — full of rows of oblations (as spoken in the Brāhmaṇas); **yajñam acchā** — facing the sacrifice; **naḥ** — us; **nayantu** — let them lead."
 
@@ -7127,7 +7118,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 40.4 (p. 389 foot, PDF 403–)
+### Printed p. 389
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 389; Saṃhitā accents as printed (checked at 900 dpi); Pada unaccented. The print sets* śravaḥ *and* hasam *on lines of their own.)*
 
@@ -7143,7 +7135,7 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 **Rik 40.4, continued** *(from the foot of p. 389; the Saṃhitā is above)*
 
-### Page 390 (better scan PDF 405)
+### Printed p. 390
 
 **Pada-pāṭha** *(p. 390)*
 
@@ -7163,7 +7155,7 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 **Translation:** "The sacrificer who gives to the priest (*vāghate*) wealth that is *sūnaram*, easily led [= easily won, easy to take], that sacrificer, by the favour of Brahmaṇaspati, *akṣiti*, undiminished, *śravaḥ*, food, *dhatte*, obtains. *Tasmai*, for such a sacrificer, *iḷām*, [the goddess] Iḷā, the daughter of Manu ('Iḷā indeed, the daughter of Manu, was the follower of the sacrifice' — from another Śruti), *ā yajāmahe*, we the priests worship on all sides. What kind of Iḷā? *Suvīrām*, accompanied by fine heroes, warriors; *supratūrtim*, greatly and strongly destroying [enemies]; *anehasam*, that cannot be injured by anyone. *Dadāti*: the first syllable of the reduplicated form is acute by *anudātte ca*; no *nighāta* because of the connection with *yat*. *Sūnaram*: '*sukhena nīyate*'; *khal* by *īṣad-duḥ-suṣu kṛcchrākṛcchrārtheṣu* [Pā. Sū. 3-3-126]; the lengthening of the preverb by *nipātasya ca*. *Akṣiti*: 'of which there is no *kṣaya*'; a bahuvrīhi, the accent of the first member; the rule *nañ-subhyām* does not apply, since all operations are optional in the Veda. *Śravaḥ*: '*śrūyate*'; root *śru śravaṇe*; the suffix *asun* is *nit*, so first-syllable acute. *Suvīrām*: 'of whom the heroes are good'; the first syllable of the latter member by *vīravīryau ca*. *Supratūrtim*: *turvī* is in the sense of injuring; after it with *pra*, *ktin* in the abstract; 'of whom the smiting of enemies is excellent'; the accent of the latter member by *parādiś chandasi bahulam*; or it may be regarded as belonging to the *kratvādi* group. *Anehasam*: '*na hanyate*', *anehāḥ*; by *nañi hana eha ca* (U. Sū. 4-223) the suffix *asun* and the substitute *eha* for the root; the loss of the *n* of *nañ* by [Pā. Sū. 6-3-73]; then the augment *nuṭ* before a vowel by [Pā. Sū. 6-3-74]."
 
-### Page 391 (better scan PDF 406)
+### Printed p. 391
 
 **Pratipadārtha** *(p. 391)* — "**yaḥ** — which sacrificer; **vāghate** — to the priest; **sūnaram** — to be accepted with joy; **vasu** — wealth; **dadāti** — gives; **saḥ** — that sacrificer (by Brahmaṇaspati's favour); **akṣiti** — undiminishing; **śravaḥ** — food; **dhatte** — obtains; **tasmai** — for that sacrificer; **suvīrām** — with excellent heroes, accompanied by warriors; **supratūrtim** — one who destroys [enemies] well; **anehasam** — one who is not injured by others; **iḷām** — [the goddess Iḷā], aiming at Iḷā-devī; **ā yajāmahe** — we sacrifice well."
 
@@ -7191,7 +7183,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 40.5 (pp. 394–397, PDF 408–411)
+### Printed p. 394
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 394; Saṃhitā accents as printed; Pada unaccented. The print sets* okāṃsi cakrire *on a third line.)*
 
@@ -7231,7 +7224,7 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 **Bhāvārtha** *(p. 395)* — "In the mantra recited by the *hotṛ* at the time of the sacrifice, Indra, Varuṇa, Mitra, Aryaman and further all the deities have made their dwelling places; that is, the mantra expresses all the deities. Brahmaṇaspati, favouring the *hotṛ* and standing in his mouth, clearly recites this mantra, which is fit for praise and which expresses all the deities."
 
-### Page 395 (better scan PDF 410)
+### Printed p. 395
 
 **English Translation (the source's own, p. 395)** — "Now, Brahmanaspati will sing forth a sacred prayer in which the gods Indra, Varuna, Mitra, and Aryaman have made their abode ( have been praised )" *(printed with the missing letters in "been" and "praised" — "have b:en praised" — as a scan defect; no full stop)*.
 
@@ -7248,7 +7241,7 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
   (8) **आर्यमणं वरुणं मित्रमेषामिन्द्राविष्णू मरुतो अश्विनोत ।** — *āryamaṇaṃ varuṇaṃ mitram eṣām indrāviṣṇū maruto aśvinota* (Ṛ. Saṃ. 4-2-4) — "of these, Aryaman, Varuṇa, Mitra, Indra and Viṣṇu, the Maruts and the Aśvins." The source leaves all eight untranslated; the glosses are mine and tentative the reference numerals are zoom-checked on the better scan (PDF 410–411). "Such examples are as many as are needed in the Ṛgveda."
 - **devā okāṃsi cakrire** — "the deities have made their dwelling places in this mantra; that is, the deities are praised in these mantras: this is the sense, that the praise is addressed to the deities."
 
-### Page 396 (better scan PDF 411)
+### Printed p. 396
 
 **Vyākaraṇa-prakriyā** *(pp. 396–397 — grammar pages, noted briefly)*
 - **mantram**: root *matri guptabhāṣaṇe*, tenth class [print: "10th class"]; *idit*, so *idito num dhātoḥ* (no number printed) gives the augment *num*; *nandigrahipacādibhyo lyuṇinyacaḥ* (no number printed) the suffix *ac* of the *pacādi* kind; since the suffix is *cit* it would be final-acute by *citaḥ*, but the *vṛṣādi* group is an *ākṛtigaṇa*, so this word is added to it, and by *vṛṣādīnāṃ ca* it is first-syllable acute.
@@ -7260,7 +7253,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 40.6 (pp. 398–402, PDF 412–416)
+### Printed p. 398
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 398; Saṃhitā accents as printed (checked at 600–900 dpi); Pada unaccented. The print sets* anehasam *and* vo aśnavat *on lines of their own. [accent ?]: the stroke in* anehasam *stands over the junction of* ha *and* sa*; placed on* ha *as in Ṛk 4.)*
 
@@ -7292,7 +7286,7 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 **Translation:** "O gods, Brahmaṇaspati and the rest, *tam it*, that very *mantra* that expresses all the deities beginning with Indra, *vidatheṣu*, in the sacrifices, *vocema*, we, the priests, would speak. What kind? *Śambhuvam*, bringing about happiness; *anehasam*, not to be injured, free from fault. O *naraḥ*, leaders, gods, *imāṃ vācam*, this speech in the form of a mantra, uttered by us, *pratiharyatha ca*, if you desire it — *viśvā it vāmā*, then all the lovely speech *vaḥ aśnavat*, may it reach you. *Vocema*: root *vaca paribhāṣaṇe*; the benedictive (*āśīrliṅ*); *aṅ* after *liṅ* in the benedictive sense; the augment *um* for *vaca*; since by *chandasy ubhayathā* the *liṅ* is *sārvadhātuka*, the loss of the *s* of *yāsuṭ*; the substitute *iya* for *ya* by *ato yeyaḥ*; *guṇa* by *ād guṇaḥ*; the verb is unaccented by *tiṅ atiṅaḥ*. *Vidatheṣu*: root *vida jñāne*: '*vidyate*, it is known as the means of the fruit': *vidathaḥ*, a sacrifice; the suffix *atha* by *ruvidibhyāṃ kit* (U. Sū. 3-116). *Śambhuvam*: from *bhū* with an implicit causative sense, *kvip* by *kvip ca*; the *yaṇ*-substitution by *oḥ supi* [Pā. Sū. 6-4-83] is prohibited by *na bhūsudhiyoḥ* [Pā. Sū. 6-4-85]. *Pratiharyatha*: root *harya gatikāntyoḥ*; the *śap* being *pit* is unaccented; the verb takes the accent of the root. In *imāṃ ca* the word *ca* is in the sense of *cet*, 'if'; it is a different particle *ceṇ*, not in the sense of conjunction; therefore the prohibition of *nighāta* by *yadyadihanta…* [Pā. Sū. 8-1-30]. *Aśnavat*: root *aśū vyāptau*; *leṭ* with the augment *aṭ*; *parasmaipada* by *vyatyaya*; the loss of the *i* by *itaś ca lopaḥ*; *guṇa* by the rule that when *iyaṅ*/*uvaṅ* and *guṇa*/*vṛddhi* conflict, the later rule [guṇa] applies (Kā. 6-4-77)."
 
-### Page 399 (better scan PDF 414)
+### Printed p. 399
 
 **Pratipadārtha** *(p. 399)* — "**devāḥ** — O Brahmaṇaspati and the other deities; **śambhuvam** — one that brings happiness; **anehasam** — also faultless; **tam it mantram** — that very mantra (that expresses all the deities, Indra and the rest); **vidatheṣu** — in sacrifices; **vocema** — we, the priests, recite; **naraḥ** — O leaders, all deities; **imām** — which is recited by us, this mantra-form; **vācam** — speech; **pratiharyatha** — if you desire (have wished for); **viśvet vāmā** — all speech dear to you; **vaḥ** — you; **aśnavat** — may it pervade."
 
@@ -7300,7 +7294,7 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 **English Translation (the source's own, p. 399)** — "O gods, we will recite that delightful and faultless prayer in our sacrifices ; O brave leaders, if you desire to hear that prayer, that all that is said will reach you."
 
-### Page 400 (better scan PDF 415)
+### Printed p. 400
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 400**
 - **vidatheṣu** = *yajñeṣu* — "*vidyate phalasādhanatvena jñāyate iti vidathaḥ yajñaḥ*: since the word *vidathaḥ* is read among the fifteen names of sacrifice beginning with *yajñaḥ*, *vena* (Ni. 3-19), *vidatheṣu* means 'in sacrifices'."
@@ -7322,7 +7316,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 40.7 (pp. 402–, PDF 416–)
+### Printed p. 402
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 402; Saṃhitā accents as printed (checked at 650–900 dpi); Pada unaccented; the sandhi* asthitāntarvāvat *is as printed. [accent ?]: in line 1 the stroke after* devayan- *stands over the junction of* nta *and* ma *(placed on* ta*); in line 2 the underline near* tān- *lies under the conjunct* nta *(placed on* tā*).)*
 
@@ -7360,7 +7355,7 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Page 404 (better scan PDF 419)
+### Printed p. 404
 
 **Rik 40.7, continued** *(from p. 404)*
 
@@ -7382,7 +7377,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 40.8 (pp. 406–409, PDF 420–423)
+### Printed p. 406
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 406; Saṃhitā accents as printed (checked at 450–600 dpi); Pada unaccented. [accent ?] in line 1: the underline near* rājabhir bhaye *lies under the conjunct* rbha *(placed on* bhi*), and the stroke after* bhaye *stands at the left edge of* ci *(placed on* ye*).)*
 
@@ -7447,11 +7443,11 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-## SŪKTA 41 *(printed p. 410 = PDF 424)*
+## Sūkta 41 (Maṇḍala 1)
 
 **Forty-first Sūkta** *(large Kannada title line: "nalavattondaneya sūktavu")*
 
-### Page 410 (PDF 424) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 410
 
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image)*
 
@@ -7477,7 +7473,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 *(Varga numerals 22, 23 and the deity-line numerals 1–3, 7–9, 4–6 checked at 300 dpi.)*
 
-### Rik 41.1 (pp. 411–412, PDF 425–426)
+### Printed p. 411
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 411; Saṃhitā accents as printed (checked at 300–560 dpi); Pada unaccented.)*
 
@@ -7525,7 +7522,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 41.2 (pp. 413–415, PDF 427–429)
+### Printed p. 413
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 413; Saṃhitā accents as printed (checked at 300–500 dpi); Pada unaccented. [accent ?] in line 2: the stroke in* sarva *stands at the junction of* sa *and* rva *(placed on* va*).)*
 
@@ -7572,7 +7570,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 41.3 (pp. 415–, PDF 429–)
+### Printed p. 415
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 415 foot; Saṃhitā accents as printed (checked at 300 dpi); Pada unaccented; the print has* eṣāṃ*.)*
 
@@ -7623,7 +7622,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 41.4 (pp. 418–421, PDF 432–435)
+### Printed p. 418
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 418; Saṃhitā accents as printed (checked at 350 dpi); Pada unaccented.)*
 
@@ -7673,7 +7673,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 41.5 (pp. 421–423, PDF 435–437)
+### Printed p. 421
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 421; Saṃhitā accents as printed (checked at 350–700 dpi); Pada unaccented.)*
 
@@ -7721,7 +7722,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 41.6 (pp. 424–, PDF 438–)
+### Printed p. 424
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 424; Saṃhitā accents as printed (checked at 420–560 dpi); Pada unaccented.)*
 
@@ -7772,7 +7774,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 41.7 (pp. 426–428, PDF 440–442)
+### Printed p. 426
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 426; Saṃhitā accents as printed (checked at 350–700 dpi); Pada unaccented. [accent ?] in line 1: the stroke in* mitrasyāryamṇaḥ *stands at the junction of* syā *and* rya *(placed on* syā*).)*
 
@@ -7821,7 +7824,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 41.8 (pp. 428–431, PDF 442–445)
+### Printed p. 428
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 428; Saṃhitā accents as printed (checked at 350–630 dpi); Pada unaccented; the print ends line 1 with* devayantaṃ*.)*
 
@@ -7872,7 +7876,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-### Rik 41.9 (pp. 431–434, PDF 445–448)
+### Printed p. 431
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 431; Saṃhitā accents as printed (checked at 350–560 dpi); Pada unaccented. [accent ?] in line 1: the first stroke stands at the junction of* tu *and* ra *in* caturaś *(placed on* ra*).)*
 
@@ -7929,11 +7934,11 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 ---
 
-## SŪKTA 42 *(printed p. 435 = PDF 449)*
+## Sūkta 42 (Maṇḍala 1)
 
 **Forty-second Sūkta** *(large Kannada title line: "nalavattaraḍaneya sūktavu")*
 
-### Page 435 (PDF 449) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 435
 
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image)*
 
@@ -7959,7 +7964,8 @@ The print adds that in the sūtra *pūjanāt pūjitam—* — पूजनात
 
 *(Varga numerals 24, 25 checked at 315 dpi.)*
 
-### Rik 42.1 (pp. 436–441, PDF 450–455)
+### Printed p. 436
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 436; Saṃhitā accents as printed (checked at 350–700 dpi); Pada unaccented; the flat stroke under ಸ್ತಿ is part of the ್ತ glyph.)*
 
@@ -8060,7 +8066,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.2 (pp. 441–444, PDF 455–458)
+### Printed p. 441
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 441 foot; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8115,7 +8122,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.3 (pp. 444–447, PDF 458–461)
+### Printed p. 444
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 444; Saṃhitā accents as printed; Pada unaccented; the initial अ is unmarked in the print and taken as udātta in the IAST.)*
 
@@ -8165,7 +8173,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.4 (pp. 447–449, PDF 461–463)
+### Printed p. 447
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 447; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8211,7 +8220,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.5 (pp. 449–451, PDF 463–465)
+### Printed p. 449
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 449 foot; Saṃhitā accents as printed; Pada unaccented; ಪೂ of pūṣann is unmarked in the print.)*
 
@@ -8264,7 +8274,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.6 (pp. 452–454, PDF 466–468)
+### Printed p. 452
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 452; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8313,7 +8324,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.7 (pp. 454–456, PDF 468–470)
+### Printed p. 454
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 454; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8362,7 +8374,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.8 (pp. 457–, PDF 471–)
+### Printed p. 457
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 457 foot; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8410,7 +8423,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.9 (pp. 459–462, PDF 473–476)
+### Printed p. 459
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 459; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8461,7 +8475,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 42.10 (pp. 462–464, PDF 476–478)
+### Printed p. 462
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 462; Saṃhitā accents as printed; Pada unaccented; the initial न is unmarked in the print and taken as udātta in the IAST.)*
 
@@ -8514,11 +8529,11 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-## SŪKTA 43 *(printed p. 464 foot = PDF 478)*
+## Sūkta 43 (Maṇḍala 1)
 
 **Forty-third Sūkta** *(large Kannada title line at the foot of p. 464: "nalavattamūraneya sūktavu")*
 
-### Pages 464 foot–465 (PDF 478–479) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 464
 
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi images; it begins at the foot of p. 464 and ends at the top of p. 465)*
 
@@ -8546,7 +8561,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Deity line and varga numerals zoom-checked against the print.)*
 
-### Rik 43.1 (pp. 466–469, PDF 480–483)
+### Printed p. 466
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 466; Saṃhitā accents as printed; Pada unaccented; the initial क is unmarked in the print and taken as udātta in the IAST.)*
 
@@ -8611,7 +8627,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 43.2 (pp. 470–, PDF 484–)
+### Printed p. 470
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 470; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8664,7 +8681,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 43.3 (pp. 473–475, PDF 487–489)
+### Printed p. 473
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 473; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8709,7 +8727,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 43.4 (pp. 475–478, PDF 489–492)
+### Printed p. 475
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 475; Saṃhitā accents as printed; Pada unaccented; the initial त is unmarked in the print and taken as udātta in the IAST.)*
 
@@ -8756,7 +8775,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 43.5 (pp. 479–, PDF 493–)
+### Printed p. 479
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 479; Saṃhitā accents as printed; Pada unaccented; the initial य is unmarked in the print and taken as udātta in the IAST.)*
 
@@ -8816,7 +8836,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 43.6 (pp. 482–485, PDF 496–499)
+### Printed p. 482
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 482; Saṃhitā accents as printed; Pada unaccented; the stroke stands over ರ್ವ in* karatyarvate *and is placed on* va*.)*
 
@@ -8867,7 +8888,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 43.7 (pp. 485–487, PDF 499–501)
+### Printed p. 485
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 485 foot; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8913,7 +8935,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 43.8 (p. 487 foot, PDF 501–)
+### Printed p. 487
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 487; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -8967,7 +8990,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 43.9 (pp. 490–492, PDF 504–506)
+### Printed p. 490
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 490; Anuṣṭubh; Saṃhitā accents as printed; Pada unaccented.)*
 
@@ -9027,11 +9051,11 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-## SŪKTA 44 *(printed p. 493 = PDF 507; first sūkta of the Ninth Anuvāka)*
+## Sūkta 44 (Maṇḍala 1)
 
 **Forty-fourth Sūkta** *(large Kannada title line: "nalavattanālkaneya sūktavu")*
 
-### Pages 493–494 (PDF 507–508) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 493
 
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image; the words marked [?] are crowded)*
 
@@ -9057,7 +9081,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Zoom-checked on the better scan, PDF 509: varga ೨೮, ೨೯, ೩೦ = 28, 29, 30 (the earlier reading 38–40 was wrong); deity line "1, 2, agnir aśvināv uṣāḥ | 3-14 agniḥ".)*
 
-### Rik 44.1 (pp. 494–499, PDF 508–513)
+### Printed p. 494
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 494)*
 
@@ -9069,7 +9094,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Saṃhitā accents as printed; Pada unaccented. The anudātta bar of the first word stands under* gne*.)*
 
-### Page 495
+### Printed p. 495
 
 **Pada-pāṭha** *(p. 495)*
 
@@ -9127,7 +9152,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.2 (pp. 499–503, PDF 513–517)
+### Printed p. 499
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 499 foot)*
 
@@ -9139,7 +9165,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Saṃhitā accents as printed; Pada unaccented. The svarita over* bhyā *stands at the joint of* śvi *and* bhyā*; read as* bhyā*.)*
 
-### Page 500
+### Printed p. 500
 
 **Pada-pāṭha** *(p. 500)*
 
@@ -9183,7 +9209,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **sajūḥ** = *sahito bhūtvā* — "having joined."
 - **śravo bṛhat** — "abundant food, or nourishment."
 
-### Page 502
+### Printed p. 502
 
 **Vyākaraṇa-prakriyā** *(pp. 502–503 — grammar pages, noted briefly)*
 - **juṣṭaḥ**: root *juṣī prītisevanayoḥ*; the suffix *kta*; *śvīdito niṣṭhāyām* (printed "Pā. 7-2-1" [as printed; for 7-2-14]): no *iṭ* before the *kta* and *ktavatu* suffixes after the roots *śvi* and *idit* roots; by *ṣṭutva*, *juṣṭa*; *juṣṭārpite ca chandasi* (Pā. Sū. 6-1-209): *juṣṭa* and *arpita* are optionally first-syllable acute in the Veda; *nityaṃ mantre* (Pā. Sū. 6-1-210): in a mantra they are always first-syllable acute. The print remarks that since the first rule already settles the sense this second sūtra need not be made, but that usage in the Veda is *vyavasthita* (fixed), so even optionality cannot prove final-acuteness, and the Śruti has final-acuteness in '*arpitāḥ ṣaṣṭir na calācalāsaḥ*'; that would not be established by the sūtra *nityaṃ mantre*.
@@ -9192,14 +9218,14 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **agne**: begins a *pāda*; therefore the eighth-*adhyāya* unaccentedness does not apply; first-syllable acute by the sūtra of the sixth adhyāya (*ṣāṣṭha sūtra*).
 - **rathīḥ**: root *ramu krīḍāyām*; *hanikuṣinīramikāśibhyaḥ kthan* (U. Sū. 2-159 as read; the middle digit is the ೫ shape): *kthan*; *anudāttopadeśa…* (Pā. Sū. 6-4-37) loss of *m*; the suffix comes in its own sense after *ratha*.
 - **adhvarāṇām**: *dhvaraḥ* = injury; '*na vidyate dhvaraḥ yeṣu te*': a bahuvrīhi; by *nañ-subhyām* the latter member is final-acute.
-### Page 503
+### Printed p. 503
 
 - **suvīryam**: *vīra vīryau ca* (Pā. Sū. 6-2-120): in a bahuvrīhi after *su* the words *vīra* and *vīrya* are first-syllable acute; *vīrya* is first-syllable acute.
 - **asme**: *supāṃ sulug…*: *śe* for the locative; *śeṣe lopaḥ*: the loss of the *d* of *asmad*; the accent that follows the loss of an acute; if the loss of the final [*ad*] is chosen, *asma + e*, *ato guṇe* gives *pararūpa*, and the single-substitute accent comes. Rik 2 ends here (*|| 2 ||*).
 
 ---
 
-### Rik 44.3 (pp. 503–506, PDF 517–520; better scan PDF 518–521)
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 503)*
 
@@ -9239,7 +9265,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 504)** — "We choose to-day Agni, as messenger ; Agni, the good, the beloved of many, the smoke-bannered, who shines with his brightness and who is the protector of the sacrificer at the break of day."
 
-### Page 505
+### Printed p. 505
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 505**
 - **vasum** = *nivāsahetum* — "one who is the cause of dwelling-places, i.e., who protects houses and the like: 'Protector of the dwellings'" (the English words are the source's).
@@ -9254,14 +9280,14 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **purupriyam**: "*purūṇām* = to many; *priyaḥ* = one who is an object of affection"; *samāsasya* (Pā. Sū. 6-1-223): the end of the compound is acute, so final-acute.
 - **dhūmaketum**: root *dhūñ kampane*; *iṣiyudhīndhidasiśyādhūsūbhyo mak* (U. Sū. 1-148, as printed here; the bhāṣya gives 1-144): *mak*, which is *kit*, so no *guṇa*; final-acute from the suffix accent; '*dhūmaḥ ketur yasya saḥ*', a bahuvrīhi, the accent of the first member by *bahuvrīhau prakṛtyā pūrvapadam*.
 - **bhāṛjīkam**: root *ṛja gatisthānārjanopārjaneṣu*; *ṛjeś ca* — ऋजेश्च — (U. Sū. 4-462, as printed here; the bhāṣya gives 4-22): the suffix *īkan* — *kit* is carried forward from the previous rule *iṣeḥ kid dhrasvaś ca*, so no *guṇa*; '*bhāsaḥ* = of light, *ṛjīkaḥ* = one who gives rise to it'; *ādyudāttaprakaraṇe divodāsādīnāṃ chandasy upasaṃkhyānam* gives first-syllable acute to the first member; or '*bhāso 'rjanaṃ yasmin saḥ*', a bahuvrīhi with the accent of the first member.
-### Page 506
+### Printed p. 506
 
 - **vyuṣṭiṣu**: "*ubhī vivāse*: *vivāsa* means leaving; 'they are specially left by darkness': *vyuṣṭayaḥ*, the times of dawn, which are specially dispelled; *ktin* in the passive sense after *vi* + *uṣ*; *titutratatha…* prohibits *iṭ*; *vraścabhrasja…* (no number printed) *ṣ* for *ś*; *uṣ + ti*; *ṣṭunā ṣṭuḥ* gives *ṣṭ*: *uṣṭi*; *tādau ca kṛti nityatau* (so printed; printed "Pā. 6-2-5" [as printed; for 6-2-50]; the last group has one digit, ೫): before a *kṛt* beginning with a *t* the *gati* is always [given] its natural accent, even for a non-*t*-initial *kṛt* that is *nit*; so *vi* keeps the accent; *iko yaṇaci* gives *y*; *udāttasvaritayor yaṇaḥ svarito 'nudāttasya* gives the *svarita* to the following unaccented vowel [*u*]."
 - **adhvaraśriyam**: "*adhvaraṃ śrayate*": root *śriñ sevāyām*; *kvib vacipracchiśrisrudruprajñāṃ dīrgho 'saṃprasāraṇaṃ ca* (U. Sū. 2-216, as printed here; the bhāṣya gives 2-57): *kvip* after the roots *vac paribhāṣaṇe*, *pracch jñīpsāyām*, *śriñ sevāyām*, *sru gatau*, *dru gatau*, *vṛj gatau*, *ju gatau* [a *sautra* root], with a long vowel and without *saṃprasāraṇa*; *adhvara* is the *upapada* of the root *śri*; the accusative singular *am*; *adhvaraśrī + am*: the *ī* here stands after a root and conjunction (*dhātvavayavasaṃyogapūrvaka*); so *eranekācaḥ…* (no number printed) *yaṇ* does not come; *aci śnudhātubhruvāṃ yvor iyaṅuvaṅau* (Pā. Sū. 6-4-77): *iyaṅ*, *uvaṅ* for the final *i*, *u* of a root and of *śnu*, *bhrū* before an *ajādi* suffix: *adhvaraśriy + am*. Rik 3 ends here (*|| 3 ||*).
 
 ---
 
-### Rik 44.4 (pp. 506–509, PDF 520–523; better scan PDF 521–524)
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 506 foot)*
 
@@ -9273,7 +9299,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Saṃhitā accents as printed; Pada unaccented. [accent ?]: the anudātta bar in* acchā *begins at the joint of* a *and* cchā*; read as* cchā*. The print gives only "॥" after the Ṛk, without the number 4.)*
 
-### Page 507
+### Printed p. 507
 
 **Pada-pāṭha** *(p. 507)*
 
@@ -9303,7 +9329,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Page 508
+### Printed p. 508
 
 **Rik 44.4, continued** *(from p. 508)*
 
@@ -9327,9 +9353,9 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.5 (pp. 510–512, PDF 524–526; better scan PDF 525–527)
+### Printed p. 510
+#### Ṛk 5
 
-### Page 510
 
 **Saṃhitā-pāṭha** *(p. 510)*
 
@@ -9361,7 +9387,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Pratipadārtha** *(p. 510)* — "**amṛta** — [you who are] deathless; **viśvasya** — of the whole world; **bhojana** — [you who] make [it] enjoy the fruit of its own actions, or [who] nourish all the world; **havyavāhana** — you who bear oblations; **miyedhya** — you who are worthy of sacrifice; **agne** — O Agni; **trātāram** — [you who are] the protector of the world; **amṛtam** — deathless; **yajiṣṭham** — the best performer of sacrifices; **tvām** — you; **staviṣyāmi** — I will praise."
 
-### Page 511
+### Printed p. 511
 
 **Bhāvārtha** *(p. 511)* — "O Agni, you are deathless. You cause all the worlds to enjoy the fruits of their respective actions. You nourish the whole world. You bear oblations. You are worthy of sacrifice. You are the protector of the world and the best performer of sacrifices. I praise you who are endowed with such excellent qualities."
 
@@ -9377,7 +9403,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Vyākaraṇa-prakriyā** *(pp. 511–512 — grammar pages, noted briefly)*
 - **staviṣyāmi**: root *ṣṭuñ stutau*, an *ajanta* root; the commentators on the *kārikā* "*ūdṛdantaiḥ…*" list the *udāttas*; this root does not belong among them, so it is *anudātta*; by *ekāca upadeśe 'nudāttāt* the prohibition of *iṭ* would properly come; but by *vyatyayo bahulam* the *iṭ* comes; *lṛṭ*, uttama singular *mip* (the print says "bahuvacana" [sic]); *stu + mi*; *sye*: *syatāsī lṛluṭoḥ* (no number printed) gives *sya*; *stu + sya + mi*; *iṭ* as said before; *guṇa*, *av*-substitution; *ato dīrgho yañi* (Pā. Sū. 7-3-101) the long vowel; *ādeśapratyayayoḥ* gives *ṣ*; *āgamā anudāttāḥ*: the *iṭ* is unaccented; *mip* is *pit*, so unaccented; the root accent stands.
-### Page 512
+### Printed p. 512
 
 - **bhojana**: root *bhuja pālanābhyavahārayoḥ*, *rudhādi*; *ṇic*; *nandigrahi…* (no number printed): *lyu*, *ana* for *yu*; *ṇeraniṭi*: the loss of *ṇic*; the penultimate *guṇa*; "*bhojayati*" means 'makes [one] enjoy the fruits of action'. If the sense of protection is taken, '*bhunakti iti bhojanaḥ*': the vocative; no *ṇic* is needed. *Āmantritasya ca* (Pā. Sū. 8-1-19) gives the wholly-unaccented.
 - **trātāram**: root *traiṅ pālane*; *ādeca upadeśe 'śiti*: *ā* for *ai*; *ṇvultṛcau* (no number printed): *tṛc*; *ekāca upadeśe…* prohibits *iṭ*; *trātṛ + am*; *ṛto ṅisarvanāmasthānayoḥ* (Pā. Sū. 7-3-110) *guṇa* of the final *ṛ*… with *ar*; *āp-tṛn-tṛc…* (Pā. Sū. 6-4-11) the lengthening of the penultimate: *trātāram*.
@@ -9387,7 +9413,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.6 (pp. 512–516, PDF 526–530; better scan PDF 527–531)
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 512)*
 
@@ -9399,7 +9425,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Saṃhitā accents as printed; Pada unaccented. [accent ?]: the anudātta bar in* gṛṇate *lies at the joint of* gṛ *and* ṇa*; read as* ṇa*.)*
 
-### Page 513
+### Printed p. 513
 
 **Pada-pāṭha** *(p. 513)*
 
@@ -9425,7 +9451,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Pratipadārtha** *(pp. 513–514)* — "**yaviṣṭhya** — O Agni, the youngest; **gṛṇate** — [for you] the sacrificer who praises; **suśaṃsaḥ** — one who is praised by us; **madhujihvaḥ** — [one with] a tongue of delight; **svāhutaḥ** — [one] to whom oblations are offered on all sides; **bodhi** — know [our wish]; **praskaṇvasya** — of the great ṛṣi named Praskaṇva, son of Kaṇva; **jīvase** — for life; **āyuḥ** — length of life; **pratiran** — increasing well; **daivyam** — the belonging to the gods; **janam** — the person; **namasya** — honour."
 
-### Page 514
+### Printed p. 514
 
 **Bhāvārtha** *(p. 514)* — "O Agni, because oblations are offered to you on every side, your flame rises up attractively and makes all rejoice. We, the sacrificers who praise you, sing your qualities. Understand their purpose well and fulfil the wishes of the sacrificer. You are very youthful. Make Praskaṇva's life shine and increase his span of life. Honour the people who belong to the gods."
 
@@ -9440,7 +9466,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **svāhutaḥ** — "the sense of this word has been given in the fourth ṛk of this sūkta."
 - **praskaṇvasya** — "the son of the ṛṣi Kaṇva is called Praskaṇva. In the Ṛgveda this ṛṣi is the ṛṣi of the sūktas 44 to 50 in the first maṇḍala, the 49th sūkta in the eighth maṇḍala and the 95th sūkta in the ninth maṇḍala — altogether 97 ṛks in these sūktas. The family of the ṛṣi Kaṇva is very famous: the ṛṣis of the sūktas of the eighth maṇḍala are Kaṇva and members of the family of the ṛṣi Kaṇva." *(Numerals zoom-checked on the better scan, PDF 529: 44–50, 49, 95, 97; the 7 of 97 is the looped glyph.)*
 
-### Page 515
+### Printed p. 515
 
 **Vyākaraṇa-prakriyā** *(pp. 515–516 — grammar pages, noted briefly)*
 - **suśaṃsaḥ**: root *śansu stutau*; *ghañ* in the abstract; "*śobhanaṃ śaṃso yasya saḥ*", a bahuvrīhi; the accent of the first member would come, but *ādyudāttaṃ dvyac chandasi* — आद्युदात्तं द्व्यच्छन्दसि — (Pā. Sū. 6-2-119): in the Veda, in a bahuvrīhi after *su*, a latter member of two syllables that is first-syllable acute stays so; so first-syllable acute for the latter member.
@@ -9450,13 +9476,13 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **praskaṇvasya**: "*pra* means origin, from the sage Kaṇva, of whom [he is]; a bahuvrīhi; *praskaṇvahariścandrāv ṛṣī* — प्रस्कण्वहरिश्चन्द्रावृषी — (Pā. Sū. 6-1-153): the augment *suṭ* is irregularly given in *praskaṇva* and *hariścandra* when a *ṛṣi* is meant; the accent of the first member."
 - **pratiran**: the root *tira* with *pra* in the sense of increase.
 - **namasya**: *namovarivaścitraṅaḥ kyac* — नमोवरिवश्चित्रङः क्यच् — (Pā. Sū. 3-1-19): by the vārttika *namasaḥ pūjāyām* *kyac* after *namas* in the sense of honour; accent of the suffix; *anyeṣām api dṛśyate*: the long vowel in the Saṃhitā.
-### Page 516
+### Printed p. 516
 
 - **daivyam**: *devād yañañau* — देवाद्यञ्ञौ — (Pā. Sū. 4-1-85-3, as printed): *yañ* and *añ* after *deva* in the *prāgdīvyatīya* senses; *tasyedam*: *yañ*; *taddhiteṣv acām ādeḥ* *vṛddhi*; *yasyeti ca* the loss of the *a* of *daiva*, *daivya*; *am*; *pūrvarūpa*. Rik 6 ends here (*|| 6 ||*).
 
 ---
 
-### Rik 44.7 (pp. 516–518, PDF 530–532; better scan PDF 531–533)
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 516)*
 
@@ -9490,7 +9516,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Page 517
+### Printed p. 517
 
 **Rik 44.7, continued** *(from p. 517; the Saṃhitā, Pada and the beginning of the bhāṣya are above)*
 
@@ -9522,7 +9548,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.8 (pp. 518–521, PDF 532–535; better scan PDF 533–536)
+### Printed p. 518
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 518)*
 
@@ -9546,7 +9573,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 *kaṇvāsaḥ | tvā | suta-somāsaḥ | indhate | havya-vāham |*
 *su-adhvara || 8 ||*
 
-### Page 519
+### Printed p. 519
 
 **Sāyaṇa-bhāṣya** *(p. 519)*
 
@@ -9564,7 +9591,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 519)** — "O Agni, who is worshipped well in the sacrifices, bring hither, at the break of the day preceeding [sic] the night, Savitru, Ushas, the Aswins, Bhaga and Agni ; the Kanwas having pressed and poured out the soma libations, kindle you, the carrier of oblation ( to the gods )." *(The better scan shows "English Translation" and "Agni" correctly; the misprints noted earlier came from the old scan.)*
 
-### Page 520
+### Printed p. 520
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 520**
 - **savitāram, uṣasam, aśvinā, bhagam, agnim** — "the ṛṣi prays Agni to come bringing these deities. Since Agni is also among the deities here, it is impossible that Agni should call Agni himself. So the main intention is: 'together with these deities we invite you too'."
@@ -9578,13 +9605,13 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **vyuṣṭiṣu**: "explained in the third mantra of this sūkta."
 - **kṣapaḥ**: "*kṣapā* is a name for night. After it *jas*; *āto dhātoḥ* (printed "Pā. 6-140" [as printed; for 6-4-140]): the final *ā* of a *bha*-named *aṅga* that ends in an *ā*-ending root is lost; but *kṣapā* is not an *ā*-ending root; so this sūtra cannot give the loss here. Here the sūtra has been divided (*yogavibhāga*) into *ātaḥ*: [it provides that] the final *ā* of an *ā*-ending *aṅga* that has the *bha* name is lost; the sense of the second part is as said before; here the loss of the *ā* comes by *ātaḥ*."
 - **sutasomāsaḥ**: root *ṣuñ abhiṣave*; *kta* in the passive sense; "*sutaḥ somo yaiḥ te*", a bahuvrīhi; *niṣṭhā* (Pā. Sū. 2-2-36): in a bahuvrīhi a *kta*/*ktavatu*-ending word is used as the first member; so *suta* is put first; *bahuvrīhau prakṛtyā pūrvapadam* gives the accent of the first member.
-### Page 521
+### Printed p. 521
 
 - **havyavāham**: the same *ṇyuṭ* as in the first pāda of Rik 2 (Ṛ. Saṃ. 1-44-2) is possible by *havye 'nantaḥpādam*; but here the word stands at the beginning of the fourth *pāda*, so *havye 'nantaḥ…* does not apply; and *vahaś ca* — वहश्च — (Pā. Sū. 3-2-64): when a *subanta* is the *upapada*, *ṇvi* after *vah*; so *ṇvi*; *upadhāvṛddhi*, *ṭh-tva* [*ḍhatva*] and the like. Rik 8 ends here (*|| 8 ||*).
 
 ---
 
-### Rik 44.9 (pp. 521–524, PDF 535–538; better scan PDF 536–539)
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 521)*
 
@@ -9625,7 +9652,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 522–523**
 - **adhvarāṇāṃ patiḥ** — "*yajñānāṃ pālakaḥ*: the protector of sacrifices: 'protector of sacrifices or lord of the sacrifices' (English as printed). Lord of sacrifices: since Agni has pre-eminence in sacrifices, he is called *yajñapati*."
 - **viśāṃ** — "*prajānāṃ sambandhino ye adhvarās teṣām*: the commentator says it means 'the protector of the sacrifices that the people perform'. Rather than this, it seems more suitable to connect the word *viśām* with the word *dūtaḥ* and take *dūto viśām asi* as 'you are the messenger who goes from the people to the gods'."
-### Page 523
+### Printed p. 523
 
 - **uṣarbudhaḥ** — "the explanation of this word I have given in the first ṛk of this sūkta."
 - **svardṛśaḥ** — "*suṣṭhu arti gacchatīti svaḥ* — it is one who goes in the atmosphere; thus *svaḥ* means the Sun; those who see him are *svardṛśaḥ*. The gods are in heaven, so they look at the Sun who is in heaven. Or, taken with the word *uṣarbudhaḥ*: the gods who, rising at dawn, look at the Sun at the time of his rising."
@@ -9640,7 +9667,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.10 (pp. 524–527, PDF 538–541; better scan PDF 539–542)
+### Printed p. 524
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 524)*
 
@@ -9666,7 +9694,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(The Saṃhitā prints* anūṣasaḥ *with a long* ū *where the Pada has* anu uṣasaḥ*; I give both as printed.)*
 
-### Page 525
+### Printed p. 525
 
 **Rik 44.10, continued** *(from p. 525)*
 
@@ -9690,7 +9718,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Bhāvārtha** *(p. 525)* — "O Agni, by the greatness of your brilliance you not only illuminate everything in the world but are visible to all people. You have lit up thousands of dawns that have passed. Such a great one, you are the protector of every village where men dwell. Such a protector, you are *purohita* in our sacrifices, that is, seated in the eastern part of the altar, and are the benefactor of men, both priests and sacrificers."
 
-### Page 526
+### Printed p. 526
 
 **English Translation (the source's own, p. 526)** — "Resplendent Agni, visible to all, you have always shone after many preceding dawns, you are the protector of peope [sic] in villages, and you are placed in front (on the east side of the altar) for the benefit of man." *(Read from the better scan, PDF 541; the earlier [sic] notes came from the old scan.)*
 
@@ -9704,7 +9732,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Vyākaraṇa-prakriyā** *(pp. 526–527 — grammar pages, noted briefly)*
 - **dīdetha**: root *dīdī dīptau*, used in the Veda only; *liṭ*, *sip*, *thal* in place of *sip* by a rule beginning *parasmaipadānāṃ ṇalatusus…* (as printed); doubling avoided by the Kāśikā statement quoted in the bhāṣya (printed "Kāśi 6-1-8-1"), hence *liṭ*-doubling absent; the *iṭ* augment likewise does not come (*āgamaśāstram anityam*, printed as "paribhā[ṣā] 96"); *guṇa*: *dīdetha*; the all-unaccented (*sarvānudātta*) does not come since the word is at the beginning of a *pāda*; the end-acute from the root remains.
-### Page 527
+### Printed p. 527
 
 - **viśvadarśataḥ**: root *viś praveśane*; the suffix *kvan* by an Uṇādi-sūtra beginning *āśū pṛṣi…* (no number printed); the word is *ādyudātta* by *nit* (the suffix being *nit*). For *dṛś prekṣaṇe*: the suffix *atac* by "*bhṛmṛdṛśi yajiparvi pacy amitanināmi haryibhyo 'tac*" (U. Sū. 3-390); *dṛś + ata*, *guṇa*; *viśvaiḥ darśataḥ* = "*darśanīyaḥ*, one fit to be seen by all". By the *antodātta*-rule: "*marudvṛdhādīnāṃ chandasy upasaṅkhyānam*" (Pā. Sū. 6-2-106-2) the first member gets end-acute.
 - **purohitaḥ**: *pūrvādharāvarāṇām asi puradhavaś caiṣām* (printed "Pā. 5-4-3-9" [as printed; for 5-3-39]): after *pūrva, adhara, avara*, the suffix *asi* (in the senses of direction, place or time), and in place of *pūrva*, *pur*; of *adhara*, *adh*; of *avara*, *av*. Here *pūrva* + *asi* → *pur + as* = *puras*. *taddhitaś cāsarvavibhaktiḥ* (Pā. Sū. 1-1-38): a *taddhita*-ending word that cannot take all the case-endings is called *avyaya*; so *puras* is an indeclinable. The *taddhita*-suffixes counted begin with *bahvalpārthāc chas kārakād anyatarasyām* (Pā. Sū. 5-4-42) and run to *samāsāntāḥ* (Pā. Sū. 5-4-68), so *asi* is counted. *puro 'vyayam* (Pā. Sū. 1-4-67): *gati*-designation; *kugatiprādayaḥ* gives the compound with *hita*; *gatir anantaraḥ* (Pā. Sū. 6-2-49): when a word ending with a *karmaṇi*-suffix follows, the preceding *gati* retains its natural accent. The word *puras* has end-acute by its suffix. From *ḍudhāñ*, the *kta* suffix; *dadhāter hiḥ* (Pā. Sū. 7-4-42): *hi* in place of *dhā*; *hita*. **|| 10 ||**
@@ -9715,7 +9743,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.11 (pp. 528–531; better scan PDF 543–546)
+### Printed p. 528
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 528)*
 
@@ -9755,7 +9784,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Pratipadārtha** *(pp. 528–529)* — "**agne deva** — O god Agni; **yajñasya sādhanam** — as the accomplisher of the sacrifice; **hotāram ṛtvijam** — as one who performs the sacrifice in the seasons beginning with spring; **pracetasam** — as one endowed with excellent knowledge; **jīram** — as the destroyer of the lives of enemies; **dūtam** — as the messenger of the gods; **amartyam** — as one who is free from death; **tvā** — you; **manuṣvat** — in the manner in which Manu established (you) in the sacrificial ground; **(vayam** — we also**) nidhīmahi** — establish (you) here."
 
-### Page 529
+### Printed p. 529
 
 **Bhāvārtha** *(p. 529)* — "O god Agni, you are the accomplisher of the sacrifice. You are one who sacrifices in the seasons beginning with spring, being endowed with excellent knowledge. You destroy the lives of enemies and are free from death. Since you are the messenger of the gods, the destroyer of enemies and the nourisher of friends, Manu established you in the sacrificial ground. Like him we too establish you in this sacrificial ground."
 
@@ -9767,7 +9796,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **manuṣvat** — "*manuvat*: as the Prajāpati Manu established and set Agni in the sacrifice that he performed, in that manner; this is the meaning."
 - **jīram** — "*ju iti sautro dhātuḥ; śatrūṇāṃ vayohānikaram*: the destroyer of the life-span of enemies, one who diminishes (their life), one who makes (it) decay."
 
-### Page 530
+### Printed p. 530
 
 **Vyākaraṇa-prakriyā** *(pp. 530–531 — grammar pages, noted briefly; the crowded stretches not reproduced)*
 - **yajñasya**: root *yaja devapūjādau*; the suffix *naṅ* by "*yajayācayataviccha-pracchā rakṣo naṅ*" (Pā. Sū. 3-3-90; printed "yajayācayatavicchapracchrakṣo naṅ") — यजयाचयतविच्छप्रच्छरक्षो नङ् —; *yaj + na*; the next step by "*stoḥ ścunā ścuḥ*" (Pā. Sū. 8-4-40) — स्तोः श्चुना श्चुः — the *n* becomes *ñ*; the suffix-accent (*pratyayasvara*) then arises.
@@ -9780,7 +9809,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.12 (pp. 531–534; better scan PDF 546–549)
+### Printed p. 531
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 531)*
 
@@ -9826,7 +9856,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 532)** — "O Agni, you are being worshipped by the friendly priests ; when you are placed in front of the altar ( or as a Purohita at a sacrifice ) and are installed as the messenger of the gods, then your flames roar like the resounding billows of the ocean."
 
-### Page 533
+### Printed p. 533
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 533**
 - **yat** — "*yadā*: when."
@@ -9847,7 +9877,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.13 (pp. 534–537; better scan PDF 549–552)
+### Printed p. 534
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 534)*
 
@@ -9895,7 +9926,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 535)** — "O Agni, whose ears can hear, hear our invocation ; let Mitra and Aryaman and other gods that move together in the early morning with all the accompanying gods that carry oblations, sit down at the sacrifice upon the sacred kusa-grass."
 
-### Page 535
+### Printed p. 535
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 535–536**
 - **śrutkarṇa** — "*śṛṇotīti śrut; śrutau karṇau yasyāsau śrutkarṇaḥ*; *śravaṇasamarthābhyāṃ karṇābhyāṃ yuktaḥ*: *śrut* means one who hears, *karṇa* means ear; one whose ears are able to hear the invocation — Agni is meant."
@@ -9904,7 +9935,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **prātaryāvāṇaḥ** — "*prātaḥkāle devayajanaṃ gacchanto devāḥ*: the gods who go to the place of the sacrifice in the morning; this is the meaning."
 - **adhvaram** — "having come here now with reference to the sacrifice we are performing."
 
-### Page 536
+### Printed p. 536
 
 **Vyākaraṇa-prakriyā** *(pp. 536–537 — grammar pages, noted briefly)*
 - **śrudhi**: root *śru śravaṇe*; *loṭ*, *sip*, *hi* as substitute; "*śruśṛṇupṛkṛvṛbhyaś chandasi*" (Pā. Sū. 6-4-102) gives *dhi* in place of *hi*; "*bahulaṃ chandasi*" the *vikaraṇa* (*śnu*) is dropped (*luk*).
@@ -9917,7 +9948,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 44.14 (pp. 537–540; better scan PDF 552–555)
+### Printed p. 537
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 537)*
 
@@ -9965,7 +9997,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 538)** — "Let the liberal Maruts who drink through Agni (fire) and are encouragers of sacrifice, hear our praise ; let Varuna who fulfils the rites with Aswins and Ushas drink the Soma-juice."
 
-### Page 538
+### Printed p. 538
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 538–540**
 - **stomam** — "the praise, this praise that we are making."
@@ -9999,7 +10031,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **dhṛtavrataḥ** — "*gṛhītakarmā*: one who accepts the sacrificial rites that we perform."
 - **sajūḥ** — "*saha*: together with."
 
-### Page 540
+### Printed p. 540
 
 **Vyākaraṇa-prakriyā** *(p. 540 — grammar page, noted briefly)*
 - **sudānavaḥ**: root *ḍudāñ dāne*; the Uṇādi sūtra *dābhābhyāṃ nuḥ* (U. Sū. 3-312, as printed here; the bhāṣya gives 3-32) — the suffix *nu* after the roots *dā* ("to give") and *bhā* ("to shine"), here in the abstract sense (*bhāva*); the word *dānu* is initial-acute; "*śobhanaṃ dānu yeṣāṃ te*", a bahuvrīhi; "*ādyudāttaṃ dvyac chandasi*" gives the second member the initial acute.
@@ -10016,11 +10048,10 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-## SŪKTA 45 *(printed p. 540 foot = PDF 554; second sūkta of the Ninth Anuvāka)*
+## Sūkta 45 (Maṇḍala 1)
 
 **Forty-fifth Sūkta** *(large Kannada title line at the foot of p. 540: "nalavattaidaneya sūktavu")*
 
-### Pages 540–541 (PDF 554–555) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
 
 **Sāyaṇa's introduction** *(printed in Kannada script at the foot of p. 540; checked on the better scan, PDF 555)*
 
@@ -10046,7 +10077,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(The Kannada words "sūktadalliruva ṛksaṃkhyai" = "number of ṛks in the sūkta" and "rall̥i" = "in" are left in their Kannada form inside the Devanagari block, as in earlier sūktas. The varga numerals "31, 32" are confirmed on the better scan (PDF 556); the page header of p. 541 reads "Varga 31".)*
 
-### Rik 45.1 (pp. 542–546, PDF 556–560; better scan PDF 557–561)
+### Printed p. 542
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 542)*
 
@@ -10090,7 +10122,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 543)** — "Agni, ( bring hither and ) worship the Vasus, the Rudras, the Adityas or any other being begotten by Manu, sacrificing well and sprinkling water ( ghee )."
 
-### Page 543
+### Printed p. 543
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 543–546**
 - The Kannada author opens with a general note: "In this sūkta the ṛṣi, calling the Vasus, Rudras and Ādityas, prays that they be gratified by the sacrifice. Who are the Vasus, Rudras and Ādityas indicated here? It is proper to examine subtly what their places are. Here 'Vasus' means deities belonging to the group of Vasus, 'Rudras' deities belonging to the group of Rudras, 'Ādityas' deities belonging to the group of Ādityas. As a rule the Vasus, Rudras and Ādityas are spoken of only in the plural. It is said both in this sūkta and elsewhere that the Vasus are 8, the Rudras 11 and the Ādityas 12 — in all 33 deities [printed 8, 11, 12, "in all 33", zoom-checked; the three figures sum to 31, recorded as printed]. In the second ṛk of this sūkta Agni is asked to come bringing *trayastriṃśatam*, the thirty-three, that is, the Vasu-Rudra-Āditya deities. We give some examples from the Ṛgveda in which these deities are praised."
@@ -10153,7 +10185,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **manujātam** — "born of Manu. Though the name of Manu is cited in many places in the Ṛgveda, little detail is found anywhere. Manu is known as the primal ancestor of the human race and as the guide of the order of sacrifices such as the *yajña* and *yāga*. When he was dividing his property among his sons, his youngest son Nābhānediṣṭha, who was studying in the teacher's house in celibacy, got no share; so, finishing his studies and returning, he questioned his father about his share. [Manu] sent him to the place where the Āṅgiras sages were sacrificing, saying that if he taught them certain mantras they would give him wealth as he wished. This story is told both in the Aitareya Brāhmaṇa and in the Taittirīya Saṃhitā of the Yajurveda. Chiefly, since the sacrifice made by this Manu is famous, the matter of the sacrifice made by Manu is raised in the Ṛgveda. The matter of this Manu is told, besides in the Ṛgveda, in the Atharvaveda, the Taittirīya Saṃhitā, the Kāṭhaka Saṃhitā, the Śatapatha Brāhmaṇa, the Jaiminīya Upaniṣad Brāhmaṇa and other places" — the references printed are: Atharvaveda (14-2-41), Taittirīya Saṃhitā (1-5-1-3; 7-5-15-3; 2-5-9-1; 2-6-7-1; 3-3-2-1, 10-5 [the last two groups split over a line; how they join is unclear [?]]; 6-6-6-1), Kāṭhaka Saṃhitā (8-15), Śatapatha Brāhmaṇa (1-1-4-14), Jaiminīya Upaniṣad Brāhmaṇa (3-15-2). "Because he is the son of Vivasvān (one deity) he is named Manu Vaivasvata, and Vivasvān (Ṛ. Saṃ. 8-52-1; Ath. Saṃ. 8-10-24; Śat. Br. 13-4-3-3); because he belongs to the line of Saraṇyū [? "Saṇarṇā", as printed: *saṇarṇā* — the reading is unclear] he is Sāvarṇi (Sāvarṇa), and because he belongs to the line of Saṃvaraṇa, Sāṃvaraṇi (Ṛ. Saṃ. 8-51-1): so he has many names."
 - **ghṛtapruṣam** — "wetted by water; *ghṛta* means water (Ni. 7-24; the first digit is the 2/7 glyph, read 7 [?])."
 
-### Page 546
+### Printed p. 546
 
 **Vyākaraṇa-prakriyā** *(p. 546 — grammar page, noted briefly)*
 - **yaja**: root *yaja devapūjādau*, *loṭ*, *sip*, *hi*, *śap*; *ato heḥ* gives *luk* of *hi*; *dvyaco 'tastiṅaḥ* (Pā. Sū. 6-3-135) — द्व्यचोऽतस्तिङः — lengthens the final of a *tiṅ*-ending word with two vowels in the Saṃhitā of the Veda: hence *yajā*.
@@ -10163,7 +10195,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 45.2 (pp. 546–549, PDF 560–563; better scan PDF 561–564)
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 546)*
 
@@ -10175,7 +10207,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Saṃhitā accents as printed; Pada unaccented.)*
 
-### Page 547
+### Printed p. 547
 
 **Pada-pāṭha** *(p. 547)*
 
@@ -10205,7 +10237,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 548)** — "The wise gods are givers of rewards to the offerer of oblations ; O Agni with the red horses, being praised by hymns, bring hither three and thirty (thirty-three) gods."
 
-### Page 548
+### Printed p. 548
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 548**
 - **śruṣṭīvānaḥ** — "*phalasya dātāraḥ; prārthitasya phalasya dātāraḥ*: givers of the fruit; givers of the fruit that was prayed for — they give the fruits that are desired."
@@ -10217,7 +10249,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 **Vyākaraṇa-prakriyā** *(pp. 548–549 — grammar pages, noted briefly)*
 - **śruṣṭīvānaḥ**: the root *śruś* in the sense of impulse (*preraṇa*, as printed); after it, in the abstract sense, *ktic*; *iṭ* does not come by *titutra…*; the *ś* becomes *ṣ* by "*vraścabhrasja…*" (no number printed) — व्रश्चभ्रस्ज… — *śruṣ + ti*, then the *ṭ*-change: *śruṣṭi*. Root *vana saṃbhaktau*: "*śruṣṭiṃ vananti = saṃbhajante*", "those who have a liking for impulse"; *vic* by "*anyebhyo 'pi dṛśyante*"; "*anyeṣām api dṛśyate*" lengthens the first member; *jas*; *sarvanāmasthāne cāsambuddhau* (no number printed) gives the lengthening of the penultimate (*upadhādīrgha*).
 - **vicetasaḥ**: *viśiṣṭaṃ cetaḥ yeṣāṃ te*, a bahuvrīhi; the first member keeps its natural accent.
-### Page 549
+### Printed p. 549
 
 - **girvaṇaḥ**: root *gṝ śabde*; *kvip ca* gives *kvip*; *ṛta id dhātoḥ* (no number printed) gives *ir* for *ṛ*, which by *uraṇ raparaḥ* ends in *r*: *gir*; root *vana saṃbhaktau*, "*gīrbhiḥ vanyate*"; *sarvadhātubhyo 'sun* gives the suffix *asun*; *hali ca* (Pā. Sū. 8-2-77) lengthens the *ik* that is the penultimate of a root ending in *r* or *v* when a consonant follows, so the *i* of *gir* should lengthen; or, taking the case-ending that comes after as the cause of *pada*-designation, *vor upadhāyā dīrgha ikaḥ* (Pā. Sū. 8-2-76) lengthens the *ik* before a final *r/v*; but the maxim "*sarve vidhayaś chandasi vikalpyante*" makes these optional in the Chandas, and so they do not come here.
 - **trayastriṃśatam**: "*trayaś ca triṃśac ca = trayastriṃśat*", or "thirty increased by three"; *tre strayaḥ* (Pā. Sū. 6-3-48): when a word expressing a number below a hundred follows, *trayas* is substituted for *tri*; this does not come in a bahuvrīhi, nor when *aśīti* follows (as printed); with *triṃśat* following, a number below a hundred, *tri* becomes *trayas*; *trayas + triṃśat*. *Pañca…viṃśati-triṃśat…* (Pā. Sū. 5-1-59) — when "*trayodaśaśataḥ parimāṇam asya*" is intended, *trin* is substituted for *tri* ; or the suffix *śatip* is added after *tri* by *nipātana*. "Of the thirty-three the *pūraṇa*" (*trayastriṃśatāṃ pūraṇaḥ*): *tasya pūraṇe ḍaṭ* (Pā. Sū. 5-2-48) gives the suffix *ḍaṭ*, and *viṃśatyādibhyas tamaḍ anyatarasyām* (Pā. Sū. 5-2-56) the augment *tamaṭ*: so *trayastriṃśatam* as printed. **|| 2 ||**
@@ -10226,7 +10258,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 45.3 (pp. 549–553, PDF 563–567; better scan PDF 564–568)
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 549)*
 
@@ -10238,7 +10270,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Saṃhitā accents as printed; Pada unaccented.)*
 
-### Page 550
+### Printed p. 550
 
 **Pada-pāṭha** *(p. 550)*
 
@@ -10266,7 +10298,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 550)** — "Agni, accomplisher of great acts, you know all that are born ; hear the invocation of Praskanwa, as you have heard those of Priyamedha, of Atri, of Virupa, of Angiras."
 
-### Page 551
+### Printed p. 551
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), pp. 551–552**
 - **priyamedhavat** — "as one hears the call of the sage named Priyamedha. In the Ṛgveda *Priyamedha Āṅgiras* means the sage named Priyamedha, a son or descendant of Aṅgiras. In the second sūkta of the eighth maṇḍala of the Ṛgveda Saṃhitā he is a ṛṣi of a number of ṛks together with the sage Medhātithi Kāṇva, and he is the ṛṣi of the ṛks of several other sūktas of the same maṇḍala and of one sūkta of the ninth maṇḍala; [as printed: of ṛks 1-40 of the second sūkta of the eighth maṇḍala with Medhātithi Kāṇva, of 19 ṛks of sūkta 68, 18 ṛks of sūkta 69, 6 ṛks of sūkta 87 (the 7 is the flat-footed glyph), and of 6 ṛks of sūkta 28 of the ninth maṇḍala]; in all, the ṛṣi of 89 ṛks. The name of this Priyamedha is cited in many ṛks:" three quotations follow, **untranslated in the source**; I give each in three layers, my gloss *mine and tentative*; the reference numerals were zoom-checked on the better scan (PDF 566–567):
@@ -10319,7 +10351,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
   "Because it is only in this ṛk, we have not learnt more of this sage."
 - **aṅgirasvat** — "the sage Aṅgiras is very famous and the primal ancestor of the sage-line of that name. His name is mentioned in Ṛ. Saṃ. 1-45-3 [this ṛk]; 1-139-9; 3-31-7 and other ṛks."
 
-### Page 553
+### Printed p. 553
 
 **Vyākaraṇa-prakriyā** *(p. 553 — grammar page, noted briefly)*
 - **priyamedhavat**: analysis "*priyamedhasyeva*"; *tatra tasyeva* (Pā. Sū. 5-1-116) — तत्र तस्येव — the suffix *vati* after words ending in the locative or the genitive in the senses "as in that" and "as of that"; the *i* of *vati* is for pronunciation; the list is read as *tasivati*, hence by *taddhitaś cāsarvavibhaktiḥ* the word is *avyaya*, and the following *sup* is dropped by *avyayād āp supaḥ*.
@@ -10329,7 +10361,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 45.4 (pp. 553–555, PDF 567–569; better scan PDF 568–570)
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 553)*
 
@@ -10349,7 +10381,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 *mahi-keravaḥ | ūtaye | priya-medhāḥ | ahūṣata |*
 *rājantam | adhvarāṇām | agnim | śukreṇa | śociṣā || 4 ||*
 
-### Page 554
+### Printed p. 554
 
 **Sāyaṇa-bhāṣya** *(p. 554)*
 
@@ -10372,7 +10404,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **priyamedhāḥ** — "*priyeṇa yajñenopetāḥ*: those who perform a sacrifice dear to the deities, or to Agni; or, if desired, the word may be said to mean the descendants of the sage Priyamedha."
 - **agniṃ śukreṇa śociṣā** — "Agni, who shines with a greatly radiant splendour." *(The sentence is cut off at the end of the line in the print, "… the shining Agni — …").*
 
-### Page 555
+### Printed p. 555
 
 **Vyākaraṇa-prakriyā** *(p. 555 — grammar page, noted briefly)*
 - **mahikeravaḥ**: root *maha pūjāyām*, the Uṇādi suffix *in*: *mahi*; root *ḍukṛñ karaṇe*, the suffix *uṇ* by the Uṇādi rule beginning *kṛ-vā-pā-ji-mi-sv…* (U. Sū. 1-1) — कृवापाजिमिस्वदिसाध्यशूभ्य उण् — *kṛvāpājimisvadisādhyaśūbhya uṇ*; *aco 'ñṇiti* (printed "Pā. 7-1-115" [as printed; for 7-2-115]) — अचोऽञ्णिति — when a *ñit* or *ṇit* suffix follows, the final vowel of the *aṅga* takes *vṛddhi*: *ṛ* → *ār*; *mahikāru*; the *ā* becomes *e* by the Vedic rule; *mahikeru*; before *jas*, *guṇa* by *jasi ca*; *avādeśa*; *ru*, *visarga*. "*Mahayaḥ kāravaḥ yeṣāṃ te*", a bahuvrīhi; the first member keeps its natural accent.
@@ -10381,9 +10413,9 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 45.5 (pp. 556–557, PDF 570–571; better scan PDF 571–572)
+### Printed p. 556
+#### Ṛk 5
 
-### Page 556
 
 **Saṃhitā-pāṭha** *(p. 556)*
 
@@ -10417,7 +10449,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Bhāvārtha** *(p. 556)* — "O Agni, who are invoked in the sacrifice by pouring ghee and who give fruit to the sacrificers, hear well these words of praise that the sons of the sage Kaṇva speak to you for their protection."
 
-### Page 557
+### Printed p. 557
 
 **English Translation (the source's own, p. 557)** — "O generous Agni, invoked with ghee, listen to these praises with which the sons of Kanwa invoke you for protection."
 
@@ -10431,7 +10463,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 45.6 (pp. 557–560, PDF 571–574; better scan PDF 572–575)
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 557)*
 
@@ -10451,7 +10483,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 *tvām | citraśravaḥ-tama | havante | vikṣu | jantavaḥ |*
 *śociḥ-keśam | puru-priya | agne | havyāya | voḷhave || 6 ||*
 
-### Page 558
+### Printed p. 558
 
 **Rik 45.6, continued** *(from p. 558)*
 
@@ -10475,7 +10507,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **English Translation (the source's own, p. 558)** — "Agni, granter of abundant food, who are beloved by many, the sons of men (sacrifices) invoke you, flame-haired, to convey the oblations to the gods."
 
-### Page 559
+### Printed p. 559
 
 **Special Topics (*viśeṣa-viṣayagaḷu*), p. 559**
 - (opening note) "In the Aśvamedha sacrifice, when the *sviṣṭakṛt* offering is made in the *iṣṭi* connected with Pūṣan, this ṛk '*tvāṃ citraśravastama*' is to be recited as *puro-'nuvākyā*, as shown in the section '*sarvānnāmānāpsyan*' of the Āśvalāyana Śrauta-sūtra by the sūtra '*tvāṃ citraśravastama* (Ṛ. Saṃ. 1-45-6) *yad vāhiṣṭhaṃ tad agnaye* (Ṛ. Saṃ. 5-27-7; the 7s are the flat-footed glyph)' (Ā. 10-6)."
@@ -10487,14 +10519,14 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 **Vyākaraṇa-prakriyā** *(pp. 559–560 — grammar pages, noted briefly)*
 - **citraśravastamaḥ**: *śravaḥ* is a name for food; "*citraṃ śravaḥ yasya saḥ*", a bahuvrīhi — one who has food in the form of many kinds of oblations. When the sense of excess (*atiśaya*) is meant, the suffix *tamap* by *atiśāyane tamabiṣṭhanau* (no number printed); the vocative; the all-unaccented by *āmantritasya*.
 - **śociṣkeśam**: root *śuca dīptau* (the root in the first class; the Vedic commentator holds that it also has the sense of "shine"); the Uṇādi rule *arci-śuci-hu-sṛpi-chādi-chardibhya isiḥ* (U. Sū. 2-266, as printed here; the bhāṣya gives 2-109) — roots *arci pūjāyām, śuca śoke, hu dānādanayoḥ, sṛpḷ gatau, chada apavāraṇe* (in the causative), *chardi vamane* — the suffix *isi*; *śuc + is*; *pugantalaghūpadhasya ca* gives *guṇa* of the light penultimate (*u* → *o*): *śocis*. The accent of the suffix: the *i* is acute. "*Śociḥ keśo yasya taṃ*", a bahuvrīhi, "one whose hair is of the form of light"; the first member keeps its natural accent — that is, whatever accent it had first remains after the compound.
-### Page 560
+### Printed p. 560
 
 - **havyāya**: *karmaṇā yam abhipraiti sa sampradānam* (Pā. Sū. 1-4-32) — कर्मणा यमभिप्रैति स संप्रदानम् — "whom the agent has in view by the action is the recipient"; the *vārttika* "*kriyāgrahaṇaṃ kartavyam*" is added: that which is the aim of an action also gets the name *sampradāna*; hence *havya*, the aim of the action of carrying signified by *voḷhave*, gets *sampradāna*; *caturthī sampradāne* (printed "Pā. Sū." with the number left blank) then gives the dative.
 - **voḷhave**: root *vaha prāpaṇe*; *tumarthe sesenasese…* (Pā. Sū. 3-4-9) gives the suffix *tavenū*; *vah + tave*; *ho ḍhaḥ* (Pā. Sū. 8-2-31) — *h* becomes *ḍh* even before a *jhal* and at the end of a word; *jhaṣas tathor dho 'dhaḥ* (Pā. Sū. 8-2-40) *dha* for the *ta*; *ṣṭunā ṣṭuḥ* (Pā. Sū. 8-4-41) the *ṣṭu*-change: the *dh* becomes *ḍh*; *ḍho ḍhe lopaḥ* (Pā. Sū. 8-3-13) the first *ḍh* is dropped; *sahivahor odavarṇasya* (Pā. Sū. 6-3-112) the *o* for the *a* of *vah*: *voḍhave*; by the rule cited as "*ajmadhyasthaḍhakārasya ḷhakāraṃ vai yathā kramam*" (as printed) the *ḍh* is replaced by *ḷh*: *voḷhave*. The suffix is *nit*, so the end of the suffix is acute (*āsyudātta* as printed; the first syllable of the suffix). **|| 6 ||**
 
 ---
 
-### Rik 45.7 (pp. 560–562, PDF 574–576; better scan PDF 575–577)
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 560)*
 
@@ -10520,7 +10552,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Page 561
+### Printed p. 561
 
 **Rik 45.7, continued** *(from p. 561)*
 
@@ -10544,7 +10576,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **saprathastamam** — "*atiśayena prakhyātam*: very much renowned, greatly famous."
 - **diviṣṭiṣu** — "*iṣṭaya eṣaṇāni; divaḥ svargasyaiṣaṇāni yeṣu yogeṣu te diviṣṭayaḥ*: in the sacrifices that are performed in order to attain heaven."
 
-### Page 562
+### Printed p. 562
 
 **Vyākaraṇa-prakriyā** *(p. 562 — grammar page, noted briefly)*
 - **dadhire**: root *ḍudhāñ dhāraṇapoṣaṇayoḥ*, *liṭ*, *jha* as substitute; *liṭas tajhayor eśirec* (Pā. Sū. 3-4-81) — लिटस्तझयोरेशिरेच् — in place of *ta* and *jha* of *liṭ*, *eś* and *irec*; hence *irec* for *jha*; doubling; shortening of the reduplicative syllable; *abhyāse carca* (Pā. Sū. 8-4-54) — अभ्यासे चर्च — the aspirated and other *jhal* letters in the reduplicative syllable become *car* and *jaś* letters: the *dh* of the reduplicative syllable becomes *d*; *dadhā + ire*; *āto lopa iṭi ca* (no number printed) drops the *ā*: *dadhire*. The ending *ire* is *cit*, hence the end-acute; because it stands at the head of the second *pāda*, the all-unaccented by *tiṅ atiṅaḥ* does not come.
@@ -10552,9 +10584,9 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 45.8 (pp. 563–565, PDF 577–579; better scan PDF 578–580)
+### Printed p. 563
+#### Ṛk 8
 
-### Page 563
 
 **Saṃhitā-pāṭha** *(p. 563)*
 
@@ -10593,7 +10625,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Pratipadārtha** *(p. 563)* — "**agne** — O Agni; **sutasomāḥ** — those furnished with pressed Soma juice; **dāśuṣe** — who gives the oblation; **martāya** — (on behalf) of the human sacrificer; **haviḥ** — the oblation; **bibhrataḥ** — and holding; **viprāḥ** — the wise priests; **bṛhat** — of great form; **bhāḥ** — and shining; **tvā** — you; **prayaḥ abhi** — towards the food in the form of the oblation; **ā acucyavuḥ** — have caused to come."
 
-### Page 564
+### Printed p. 564
 
 **Bhāvārtha** *(p. 564)* — "O Agni, the wise priests, having pressed the Soma juice, have taken the oblation up to offer it to you on behalf of the sacrificer who gives the oblation. You are of great form and shining. They have caused you, endowed with radiance, to come towards the food in the form of the oblation."
 
@@ -10614,7 +10646,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 45.9 (pp. 565–567, PDF 579–581; better scan PDF 580–582)
+### Printed p. 565
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 565)*
 
@@ -10642,7 +10675,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Page 566
+### Printed p. 566
 
 **Rik 45.9, continued** *(from p. 566)*
 
@@ -10670,7 +10703,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 - **daivyaṃ janam** — "the people belonging to the gods, that is, the deities. Since in this ṛk no particular deity is stated as *daivyaṃ janam*, it may be inferred that the thirty-three deities named Vasus, Rudras and Ādityas, spoken of in the first ṛk of this sūkta, are meant."
 - **āsādaya** — "make (them) sit, cause (them) to sit down." **vaso** — "leader of the place of dwelling."
 
-### Page 567
+### Printed p. 567
 
 **Vyākaraṇa-prakriyā** *(p. 567 — grammar page, noted briefly)*
 - **prātaryāvṇaḥ**: *prātar* is an indeclinable ending in *r*; root *yā prāpaṇe*; "*prātaḥ yānti*"; *vanip* by *ato manin kvanib vanipaś ca* (Pā. Sū. 3-2-74); *prātaryāvan*, *śas*; *allopo 'naḥ* (no number printed) drops the *a* of *an*; *prātipadikāntanumvibhaktiṣu ca* (no number printed) gives *ṇ* for *n*; because of the second member being a *kṛd*, the first keeps its natural accent, and the root's own accent (*dhātusvara*) alone remains.
@@ -10678,9 +10711,9 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 45.10 (pp. 568–571, PDF 582–585; better scan PDF 583–586)
+### Printed p. 568
+#### Ṛk 10
 
-### Page 568
 
 **Saṃhitā-pāṭha** *(p. 568)*
 
@@ -10746,11 +10779,11 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-## SŪKTA 46 *(printed p. 571 foot = PDF 585; third sūkta of the Ninth Anuvāka, the last sūkta of Volume 4)*
+## Sūkta 46 (Maṇḍala 1)
 
 **Forty-sixth Sūkta** *(large Kannada title line on p. 571: "nalavattāraneya sūktavu")*
 
-### Pages 571–572 (PDF 585–586) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 571
 
 **Sāyaṇa's introduction** *(printed in Kannada script at the foot of p. 571; checked on the better scan, PDF 586)*
 
@@ -10762,7 +10795,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Anuvāda (Kannada), p. 571** — "*Eṣo uṣā* is the third sūkta in the ninth anuvāka. In it there are fifteen ṛks. The ṛṣi of this sūkta is Praskaṇva. This sūkta and the next sūkta have the Aśvin gods as deity; this sūkta is in the Gāyatrī metre. The Anukramaṇikā says: '*eṣo pañconāśvinaṃ tu gāyatram*'. In the time of reciting the mantras of the Prātaranuvāka this sūkta is used for reciting the Gāyatrī-metre Āśvina-śastra mantras connected with the Āśvina rite; this is explained in the Āśvalāyana Śrauta-sūtra by the sūtra '*athāśvina eṣo uṣāḥ*' (Ā. 4-15)." *(Ā. 4-15 in both places, zoom-checked.)*
 
-### Page 572
+### Printed p. 572
 
 **॥ ॐ ॥**
 
@@ -10778,7 +10811,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 *(Varga numerals 33, 34, 35 confirmed on the better scan, PDF 587; "sūktadalliruva ṛksaṃkhyai" is Kannada for "number of ṛks in the sūkta", left in its Kannada form as in earlier sūktas.)*
 
-### Rik 46.1 (pp. 572–573, PDF 586–587; better scan PDF 587–588)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 572)*
 
@@ -10808,7 +10841,7 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 **Translation:** "*Eṣo uṣāḥ*: this very Uṣas, seen by us, *priyā*, the cause of joy to all, *apūrvyā*, not present in the earlier times such as midnight but the present Uṣas, the goddess Uṣas, having come *divaḥ*, from the heavenly world, *vyucchati*, drives off the darkness. O Aśvins, *vām*, you two — *stuṣe*, I praise (you), *bṛhat*, in a great (abundant) way. *Stuṣe*: root *ṣṭuñ stutau*; by the rule that the person-endings replace one another, the first-person singular is replaced by the second-person singular; or, in the *leṭ*, in the first-person singular, *sip* comes by *sibbahulaṃ leṭi*."
 
-### Page 573
+### Printed p. 573
 
 **Pratipadārtha** *(p. 573)* — "**priyā** — the cause of joy (to all); **apūrvyā** — manifest only now, not before this (all night); **eṣo uṣāḥ** — this goddess Uṣas who is seen by our eyes; **divaḥ** — from the sky (coming); **vyucchati** — drives away the darkness; **aśvinā** — O Aśvin gods; **vām** — you; **bṛhat** — exceedingly; **stuṣe** — I praise."
 
@@ -10827,7 +10860,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.2 (pp. 574–576, PDF 588–590)
+### Printed p. 574
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 574)*
 
@@ -10882,7 +10916,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.3 (p. 576 foot, PDF 590–)
+### Printed p. 576
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 576)*
 
@@ -10935,7 +10970,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.4 (pp. 580–583, PDF 594–597)
+### Printed p. 580
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 580)*
 
@@ -10998,7 +11034,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.5 (pp. 583–585, PDF 597–599)
+### Printed p. 583
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 583)*
 
@@ -11049,7 +11086,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.6 (p. 585 foot, PDF 599–)
+### Printed p. 585
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 585)*
 
@@ -11097,7 +11135,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.7 (p. 588 foot, PDF 602–)
+### Printed p. 588
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 588)*
 
@@ -11140,7 +11179,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.8 (pp. 590–592, PDF 604–606)
+### Printed p. 590
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 590)*
 
@@ -11191,7 +11231,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.9 (pp. 592–595, PDF 606–609)
+### Printed p. 592
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 592)*
 
@@ -11233,7 +11274,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.10 (p. 595 foot, PDF 609–)
+### Printed p. 595
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 595)*
 
@@ -11291,7 +11333,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.11 (pp. 597–599, PDF 611–613)
+### Printed p. 597
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 597)*
 
@@ -11338,7 +11381,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.12 (p. 599 foot, PDF 613–)
+### Printed p. 599
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 599)*
 
@@ -11392,7 +11436,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.13 (pp. 601–603, PDF 615–617)
+### Printed p. 601
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 601)*
 
@@ -11442,7 +11487,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.14 (pp. 603–605, PDF 617–619)
+### Printed p. 603
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 603)*
 
@@ -11496,7 +11542,8 @@ In the sūkta before us it is explained in detail that Pūṣan is *pathaspati*.
 
 ---
 
-### Rik 46.15 (pp. 605–608, PDF 620–622)
+### Printed p. 605
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 606)*
 
