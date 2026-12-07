@@ -419,7 +419,7 @@ def _cfg_flag(doc, key, default):
 def remark_parens(doc):
     """opt-in per volume: pubcfg "strip_remarks": true (Vol 3, Dec 7 2026; to be switched on for the other volumes after the user has looked at the list of what goes)"""
     n = 0
-    if not _cfg_flag(doc, 'strip_remarks', False): return doc, 0
+    if not (os.environ.get('RK_STRIP') or _cfg_flag(doc, 'strip_remarks', False)): return doc, 0
     def fix_p(m):
         nonlocal n
         s0 = s = m.group(2)
