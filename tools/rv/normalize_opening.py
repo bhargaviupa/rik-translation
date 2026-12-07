@@ -18,7 +18,13 @@ TITLE = [re.compile(r'^(?:\*\*)?(?:The )?Ṛgveda[- ]?[Ss]aṃhitā with (?:the 
          re.compile(r'^With the Bhāṣya of Sāyaṇa\. Ṛgveda-Saṃhitā\. Part (\d+)\.?\s*$'), re.compile(r'^Sāyaṇa.s Bhāṣya together with the Ṛgveda Saṃhitā, Part (\d+)\.?\s*$')]
 def region(L):
     s = next((i for i, l in enumerate(L) if re.match(r'### (?:Printed p\. 1|Page 1)\b', l)), None)
-    if s is None: return None
+    if s is None:
+        # page-structured file without a page-1 heading (Vol 3): the invocation block stands under the first sūkta heading, up to the Sāyaṇa-bhāṣya label
+        k = next((i for i, l in enumerate(L) if re.match(r'## S[ūu]kta \d+', l)), None)
+        if k is None: return None
+        e = next((i for i in range(k + 1, min(k + 60, len(L))) if re.match(r'\*\*॥ S[āa]ya[ṇn]a-bh[āa][ṣs]yam', L[i])), None)
+        if e is None or not any('Invocation' in L[i] for i in range(k, e)): return None
+        return k, e
     e = s + 1
     while e < len(L) and e < s + 60 and not L[e].startswith('#####') and not re.match(r'### (?:Printed p\.|Page) ', L[e]): e += 1
     return s, e
@@ -29,7 +35,7 @@ def process(L):
     skt_cleanup = False
     for l in L[s + 1:e]:
         t = l.strip()
-        if t and (VERSE.search(l) or OM.search(l) or RENDER.search(l) or (SKT_HEAD.search(l) and len(t) < 200 and 'आरभ्यते' not in l)):
+        if t and ((L[s].startswith('## ') and t.startswith('>')) or re.match(r'^\*\(Printed pp?\. ', t) or re.match(r'^\*\*॥ Invocation and homage verses', t) or re.match(r'^\*\*Translation \(mine', t) or VERSE.search(l) or OM.search(l) or RENDER.search(l) or (SKT_HEAD.search(l) and len(t) < 200 and 'आरभ्यते' not in l)):
             rem.append(l); continue
         m = next((x.match(t) for x in TITLE if x.match(t)), None)
         if m: out.append(f"Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part {m.group(1)}.\n" if l.endswith('\n') else f"Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part {m.group(1)}."); 

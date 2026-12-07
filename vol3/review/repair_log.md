@@ -16,3 +16,11 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (88 entries, 12 sūktas, pp. 1–641); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (88 entries, 12 sūktas, pp. 1–641); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- legacy_to_rk.py: 611 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
+
+- 2026-12-07 — tools/rv/normalize_opening.py: 20 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- 2026-12-07: `### Printed p. 1` mark added after the first sūkta heading (the page-structured file had the page-1 heading inside the removed invocation block).
+
+- 2026-12-07: the second copy of the preface ("## Preface (Pīṭhike)" after the table of contents; every paragraph of it is also in the first copy, which keeps the working notes) taken out; text saved in review/preface_duplicate_removed.md.

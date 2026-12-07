@@ -6,7 +6,7 @@ line; one that consists only of one italic run is a small grey line in volbook. 
 (CSS does not count the text around it): "**(1)** At the beginning of the book …" came out as a centred "(1)" on a line of its own, while
 "**(2)** *The Bhashya-bhumika* …" (two runs) did not (Vol 1, PDF p. 19; user, Nov 26 2026).  The paragraphs are now marked here by class
 (`only-strong`, `only-em`) and the stylesheets select the class."""
-import re, html
+import os, re, html
 _ONLY = re.compile(r'<p>\s*<(strong|em)>((?:(?!</?\1>).)*)</\1>\s*</p>', re.S)
 def label_paragraphs(doc):
     return _ONLY.sub(lambda m: f'<p class="only-{m.group(1)}"><{m.group(1)}>{m.group(2)}</{m.group(1)}></p>', doc)
@@ -203,9 +203,9 @@ def rik_titles(doc):
         return m.group(1) + '<ul class="wm">' + ''.join(f'<li>{x.strip()}</li>' for x in items) + '</ul>'
     return _NEXTP.sub(wm, doc), n[0], n[1]
 
-_PRINTED_EN = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</strong>\s*</p>|<h[3-6][^>]*>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</h[3-6]>)\s*(?:<blockquote\b.*?</blockquote>\s*)+', re.S)
+_PRINTED_EN = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</strong>(?:\s*<em>\s*(?:\(as printed[^<]*\)|<span class="fn">.*?</span>)\s*</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>|<h[3-6][^>]*>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</h[3-6]>)\s*(?:<blockquote\b.*?</blockquote>\s*)+', re.S)
 _PRINTED_EN2 = re.compile(r'<p>\s*<strong>\s*English [Tt]ranslation\s*</strong>\s*<em>\s*\(printed in English[^<]*</em>\s*</p>\s*(?:<p>(?!\s*<strong>)(?:(?!</p>).)*</p>\s*)+', re.S)
-_PE_LABEL = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?(?:\s*<span class="fn">.*?</span>)*\s*</strong>(?:\s*<em>\s*\(as printed\)\s*</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
+_PE_LABEL = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?(?:\s*<span class="fn">.*?</span>)*\s*</strong>(?:\s*<em>\s*(?:\(as printed[^<]*\)|<span class="fn">.*?</span>)\s*</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
                        r'|<p(?: class="[^"]*")?>\s*(?:<em>)?\s*(?:Printed )?English [Tt]ranslation\.?(?:</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
                        r'|<h[3-6][^>]*>\s*(?:॥\s*)?(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?\s*(?:॥\s*)?</h[3-6]>)', re.S)
 _PE_BLOCK = re.compile(r'\s*(?:<h3 class="pg"[^>]*>.*?</h3>|<div class="pgmark"[^>]*></div>|<p>(?!\s*<strong>)(?!\s*<em>\s*Gist)(?:(?!</p>).)*</p>)', re.S)
@@ -401,6 +401,89 @@ def process_remarks(doc):
     return ''.join(parts), n
 
 _PRNOTE = re.compile(r'abbreviations key of Volume|^\s*the sentence (?:runs on|continues)|^\s*Printed: |^\s*Anuvādaka\s*$|Resuming mid-sentence|^\s*Colophon|as (?:printed|read|supplied)|garbled|unreadable|not readable|stray line|software-generated|running head|printer.s ornament|window ends|continues (?:on|in) the next|this page continues|better scan|\bdpi\b|the source.s (?:own )?(?:printed|remark)|my own|\bmine\b|tentative', re.I)
+# ---- working remarks of the making inside a paragraph (Vol 3: "(grammar pages 25–30, noted briefly)", "(p. 604, top; re-read from the print)",
+# "numerals checked against the print, w3.", "Line 2 flagged [accent ?]: …", "… cut off in the better scan, PDF 568"): a parenthesis or a sentence that carries
+# such a mark is taken out whole; "(Grammar pages 436–438, noted briefly: the words treated are …)" keeps what follows the colon.  The .md keeps every word.
+_RKEY = re.compile(r'noted briefly|\bw[234][a-z]?\b|\bv3[a-z]?\b|checked against|re-?read\b|\bas read\b|as printed|from strips|strips at|\bdpi\b|\bPDF\s*\d|\b(?:old|better|first|second|the) scans?\b|\bscans? ?\b|next batch|was missing|from the print|read (?:at|from)|zoom|page width|line width|glyph|illegible|unverified|corrected from|flat-footed|curled|\bthe print\b|this file|flagged|\[accent ?\?\]|recorded as printed|not transcribed|mechanical from|printed = PDF|redone|working file|Kannada print|source file', re.I)
+_RLEAD = re.compile(r'\(\s*[Gg]rammar\b[^:()<>]*(?:\([^()<>]*\))?[^:()<>]*:\s*')
+_BR = re.compile(r'[ \t]*\[(?:[^\]\[<>]{0,40})\?\]')
+def _tagsof(x): return ''.join(re.findall(r'<[^>]+>', x))
+def _txt(x): return re.sub(r'<[^>]+>', '', x)
+def _dev(x): return bool(re.search(r'[\u0900-\u097f]', x))
+def _cfg_flag(doc, key, default):
+    import json, pathlib
+    t = re.search(r'<title>([^<]*)</title>', doc); v = re.search(r'Volume (\d+)', t.group(1)) if t else None
+    f = pathlib.Path(__file__).resolve().parent.parent / f'vol{v.group(1)}' / 'pubcfg.json' if v else None
+    if not (f and f.exists()): return default
+    return json.loads(f.read_text(encoding='utf8')).get(key, default)
+def remark_parens(doc):
+    """opt-in per volume: pubcfg "strip_remarks": true (Vol 3, Dec 7 2026; to be switched on for the other volumes after the user has looked at the list of what goes)"""
+    n = 0
+    if not _cfg_flag(doc, 'strip_remarks', False): return doc, 0
+    def fix_p(m):
+        nonlocal n
+        s0 = s = m.group(2)
+        if not _RKEY.search(_txt(s)): return m.group(0)
+        s = _BR.sub('', s)                                   # [accent ?] and its like
+        # 1. a grammar label up to its colon: "(Grammar pages 449–450, noted briefly (corrected …): " goes, the entries stay
+        s, k = _RLEAD.subn('', s); n += k
+        if k:
+            t = _txt(s)
+            if t.count(')') > t.count('('):
+                j = s.rfind(')'); s = s[:j] + s[j + 1:]
+        # 2. a balanced parenthesis that carries a mark goes whole (its tags stay, so that the markup remains balanced)
+        spans = []; stack = []; intag = False
+        for kk, ch in enumerate(s):
+            if ch == '<': intag = True
+            elif ch == '>': intag = False
+            elif not intag:
+                if ch == '(': stack.append(kk)
+                elif ch == ')' and stack:
+                    j = stack.pop()
+                    if not stack: spans.append((j, kk + 1))
+        o = []; pos = 0
+        for a, b in spans:
+            seg = s[a:b]
+            if _RKEY.search(_txt(seg)) and len(_txt(seg)) < 900:
+                o.append(s[pos:a].rstrip(' \u00a0')); o.append(_tagsof(seg)); pos = b; n += 1
+                if os.environ.get('RK_LOG'): open(os.environ['RK_LOG'], 'a', encoding='utf8').write('P\t' + _txt(seg) + '\n')
+        o.append(s[pos:]); s = ''.join(o)
+        # 3. a sentence that carries a mark goes whole
+        parts = re.split(r'(?<=[.;!?])(?:\*|</em>|</strong>|")*\s+(?=[A-Z(\u0900-\u097f"“])', s)
+        if len(parts) > 0:
+            keep = []
+            for q in parts:
+                tq = _txt(q)
+                if _RKEY.search(tq) and len(tq) < 230:
+                    n += 1; keep.append(_tagsof(q))
+                    if os.environ.get('RK_LOG'): open(os.environ['RK_LOG'], 'a', encoding='utf8').write('S\t' + tq + '\n')
+                    continue
+                if _RKEY.search(tq) and ';' in tq:                  # a long sentence: only the clauses between semicolons that carry a mark go
+                    cl = re.split(r'(?<=;)\s+', q); kept = []
+                    for x in cl:
+                        if _RKEY.search(_txt(x)) and len(_txt(x)) < 260:
+                            n += 1; kept.append(_tagsof(x))
+                            if os.environ.get('RK_LOG'): open(os.environ['RK_LOG'], 'a', encoding='utf8').write('C\t' + _txt(x) + '\n')
+                        else: kept.append(x)
+                    q = ' '.join(y for y in kept if y.strip()); q = re.sub(r';\s*$', '.', q)
+                    keep.append(q); continue
+                keep.append(q)
+            s = ' '.join(x for x in keep if x.strip())
+        s = re.sub(r'<(em|strong|i|b)>\s*</\1>', '', s)
+        s = re.sub(r'\s+([.,;:])', r'\1', s)
+        return m.group(1) + s + m.group(3)
+    doc = re.sub(r'(<(?:p|li)\b[^>]*>)(.*?)(</(?:p|li)>)', fix_p, doc, flags=re.S)
+    return doc, n
+
+def footnotes_off(doc):
+    """pubcfg "footnotes": false -> no footnote prints (CLAUDE.md print rules: no translator comments or footnotes).  Vol 3 (Dec 7 2026): its notes are all readings and remarks of the making."""
+    import json, pathlib
+    t = re.search(r'<title>([^<]*)</title>', doc); v = re.search(r'Volume (\d+)', t.group(1)) if t else None
+    f = pathlib.Path(__file__).resolve().parent.parent / f'vol{v.group(1)}' / 'pubcfg.json' if v else None
+    if not (f and f.exists()) or json.loads(f.read_text(encoding='utf8')).get('footnotes', True): return doc, 0
+    n = len(re.findall(r'<span class="fn">', doc))
+    return re.sub(r'\s*<span class="fn">.*?</span>', '', doc, flags=re.S), n
+
 def process_notes(doc):
     """Footnotes and whole note paragraphs (A1-A5, A7) that only speak of the reading or making of the text go (print/HTML only)."""
     n = 0
@@ -417,7 +500,7 @@ def process_notes(doc):
     doc = re.sub(r'<p>\s*<em>\s*[(\[].*?[)\]]\s*</em>\s*</p>\s*', para, doc, flags=re.S)
     return doc, n
 
-_WORKNOTE = re.compile(r'<p>\s*(?:Colophon at the foot[^<]*|<strong>\s*(?:Source|Relation to earlier volumes|Page numbering|Table of contents \(as read|Closing line of the print|Progress note|Continuity note|Editorial note)\b.*?)</p>\s*', re.S)
+_WORKNOTE = re.compile(r'<p>\s*(?:Colophon at the foot[^<]*|<strong>\s*(?:Source|Relation to earlier volumes|Page numbering|Table of contents \((?:as read|Viṣayānukramaṇike)|Closing line of the print|Progress note|Open flags|Last leaf of the volume|Sūkta \d+ and the colophon|Volume \d+ ends here|Continuity note|Editorial note)\b.*?)</p>\s*', re.S)
 def work_notes(doc):
     """The translator's working notes that stand after the preface of the old volumes (Source / Relation to earlier volumes / Page numbering / "Table of contents (as read …)" with
     its table and the italic notes after it) and the closing "Progress note" never print (user, Dec 5 2026: "vol7 preface end has too much own remarks"; md files keep them)."""
@@ -429,7 +512,10 @@ def work_notes(doc):
     out = []; pos = 0
     for m in _WORKNOTE.finditer(doc):
         out.append(doc[pos:m.start()]); pos = m.end(); n += 1
-        if re.match(r'<p>\s*<strong>\s*Table of contents \(as read', m.group(0)):          # its table and the italic notes after it go too
+        if re.match(r'<p>\s*<strong>\s*Progress note', m.group(0)):          # the plain paragraph that explains the progress note goes with it
+            e = re.compile(r'\s*<p>(?!\s*<strong>)(?:(?!</p>).)*</p>\s*', re.S).match(doc, pos)
+            if e: pos = e.end()
+        if re.match(r'<p>\s*<strong>\s*Table of contents \((?:as read|Viṣayānukramaṇike)', m.group(0)):          # its table and the italic notes after it go too
             t = re.compile(r'\s*<table\b.*?</table>\s*', re.S).match(doc, pos)
             if t: pos = t.end()
             while True:
@@ -786,9 +872,11 @@ def fix(doc, quiet=False, stamp_it=True):
     if stamp_it: doc = stamp(doc)
     doc, c['page headings out of the body'] = page_headings(doc)
     doc, c['printed English of the edition not printed'] = printed_english(doc)
-    doc, c['process remarks in brackets removed'] = process_remarks(doc)
-    doc, c['making-notes removed'] = process_notes(doc)
     doc, c['working notes removed'] = work_notes(doc)
+    doc, c['process remarks in brackets removed'] = process_remarks(doc)
+    doc, c['working remarks in parentheses removed'] = remark_parens(doc)
+    doc, c['footnotes not printed (pubcfg footnotes: false)'] = footnotes_off(doc)
+    doc, c['making-notes removed'] = process_notes(doc)
     doc, c['collected-notes appendix removed'] = notes_appendix_out(doc)
     doc, c['Sūkta headings in one form'] = sukta_titles(doc)
     doc, c['Ṛk section titles'], c['word-meaning lists'] = rik_titles(doc)
