@@ -24,3 +24,93 @@
 - 2026-12-07: `### Printed p. 1` mark added after the first sūkta heading (the page-structured file had the page-1 heading inside the removed invocation block).
 
 - 2026-12-07: the second copy of the preface ("## Preface (Pīṭhike)" after the table of contents; every paragraph of it is also in the first copy, which keeps the working notes) taken out; text saved in review/preface_duplicate_removed.md.
+
+### 2026-12-07 second pass, batch e1-647.tsv
+| page | old → new | why |
+|---|---|---|
+| 17 | `(U. Sū. "1-154" [?])` → `(U. Sū. "1-154")` | SECOND-PASS Q2: Kannada p. 17 reads ೧-೧೫೪ |
+| 23 | `(U. Sū. "1-154" [?])` → `(U. Sū. "1-154")` | SECOND-PASS Q2: Kannada p. 23 reads ೧-೧೫೪ |
+| 33 | `"432–433" [?]` → `"432–433"` | SECOND-PASS Q2: Kannada p. 33 reads ೪೩೨-೪೩೩ |
+| 54 | `After this, [?] (a short word, unclear), *śatṛ*` → `After this, *auṭ*, *śatṛ*` | SECOND-PASS Q1: Kannada p. 54 reads ಔಟ್, ಶತೃ, ಉಗಿತ್ (the suffix auṭ) |
+| 71 | `7-2-10 [?], Kā. 6` → `2-7-102, Kā. 6` | SECOND-PASS Q1: Kannada p. 71 reads ಪಾ. ಸೂ. ೨-೭-೧೦೨ ಕಾ. ೬ |
+| 77 | `(U. Sū. 5-[?])` → `(U. Sū. 5-722)` | SECOND-PASS Q1: Kannada p. 77 reads ಉ. ಸೂ. ೫-೭೨೨ |
+| 77 | `6-1-7 [?], as read` → `6-1-7, as read` | SECOND-PASS Q2: Kannada p. 77 reads ಪಾ. ಸೂ. ೬-೧-೭ |
+| 78 | `(Pā. Sū. 5-4-27 [?])` → `(Pā. Sū. 5-8-27)` | SECOND-PASS Q1: Kannada p. 78 reads ಪಾ. ಸೂ. ೫-೮-೨೭ |
+| 80 | `2-6-69 [?], as read` → `2-6-69, as read` | SECOND-PASS Q2: Kannada p. 80 reads ಪಾ. ಸೂ. ೨-೬-೬೯ |
+| 84 | `4-6-28 [?])` → `4-6-28)` | SECOND-PASS Q2: Kannada p. 84 reads ಉ. ಸೂ. ೪-೬-೨೮ |
+| 84 | `(U. Sū. 4-6-27 [?])` → `(U. Sū. 4-6-72)` | SECOND-PASS Q1: Kannada p. 84 reads ಉ ಸೂ. ೪-೬-೭೨ |
+| 84 | `(U. Sū. 4-6-[?])` → `(U. Sū. 4-6-62)` | SECOND-PASS Q1: Kannada p. 84 reads ಉ. ಸೂ. ೪-೬-೬೨ |
+| 86 | `(U. Sū. 4-[?])` → `(U. Sū. 4-576)` | SECOND-PASS Q1: Kannada p. 86 reads ಉ. ಸೂ. ೪-೫೭೬ |
+| 89 | `(U. Sū., number not clear [?])` → `(U. Sū. 3-497)` | SECOND-PASS Q1: Kannada p. 89 reads ಉ. ಸೂ. ೩-೪೯೭ |
+| 90 | `(U. Sū. 4-167 [?])` → `(U. Sū. 4-167)` | SECOND-PASS Q2: Kannada p. 90 (Sāyaṇa block) reads ಉ. ೪-೧೬೭ |
+| 91 | `Hotrā (Ni. 2-23 [?])` → `Hotrā (Ni. 2-23)` | SECOND-PASS Q2: Kannada p. 91 reads ನಿ. ೨-೨೩ |
+| 91 | `Bhāratī (Ni. 2-23 [?])` → `Bhāratī (Ni. 2-23)` | SECOND-PASS Q2: Kannada p. 91 reads ನಿ. ೨-೨೩- |
+| 91 | `Dhiṣaṇā (2-23 [?])` → `Dhiṣaṇā (2-23)` | SECOND-PASS Q2: Kannada p. 91 reads ೨-೨೩ |
+| 91 | `Ni. 3-19 [?]` → `Ni. 3-19` | SECOND-PASS Q2: Kannada p. 91 reads ನಿ. ೩-೧೯ |
+| 91 | `(Ni. 2-23 [?])` → `(Ni. 2-23)` | SECOND-PASS Q2: Kannada p. 91 reads ನಿ. ೨-೨೩ |
+| 91 | `10-95-[?].` → `10-95-7.` | SECOND-PASS Q1: Kannada p. 91 reads ೧೦-೯೫-೭ |
+| 91 | `4-607 [?], as read` → `4-607, as read` | SECOND-PASS Q2: Kannada p. 91 reads ಉ.ಸೂ. ೪-೬೦೭ |
+| 93 | `(U. Sū. 3-110 [?])` → `(U. Sū. 3-390)` | SECOND-PASS Q1: Kannada p. 93 reads ಉ. ಸೂ. ೩-೩೯೦ |
+| 95 | `2-2-81 [?], as read` → `2-2-41, as read` | SECOND-PASS Q1: Kannada p. 95 reads ಉ. ಸೂ. ೨-೨-೪೧ |
+| 95 | `2-240 [?], as read` → `2-240, as read` | SECOND-PASS Q2: Kannada p. 95 reads ಉ. ಸೂ. ೨-೨೪೦ |
+| 98 | `4-6-28 [?], as read` → `4-6-28, as read` | SECOND-PASS Q2: Kannada p. 98 reads ಉ. ಸೂ. ೪-೬-೨೮ |
+| 104 | `(Ṛ. Saṃ. 6-52-14 [?])` → `(Ṛ. Saṃ. 6-52-15)` | SECOND-PASS Q1: Kannada p. 104 reads ಋ. ಸಂ. ೬-೫೨-೧೫ |
+| 105 | `(Ni. 3-30 [?], as read)` → `(Ni. 3-22, as read)` | SECOND-PASS Q1: Kannada p. 105 reads ನಿ. ೩-೨೨ |
+| 106 | `(U. Sū. 2-[?])` → `(U. Sū. 2-242)` | SECOND-PASS Q1: Kannada p. 106 reads ಉ. ಸೂ. ೨-೨೪೨ |
+| 106 | `4-1-12 [?], as read` → `4-1-12, as read` | SECOND-PASS Q2: Kannada p. 106 reads ಪಾ. ಸೂ ೪-೧-೧೨ |
+| 106 | `Vā. 4444 [?]` → `Vā. 545` | SECOND-PASS Q1: Kannada p. 106 reads ಪಾ. ಸೂ. ೧-೧-೭೨ ವಾ ೫೪೫ |
+| 106 | `Pā. Sū. 1-1-72 Vā. 4445 [?]` → `Pā. Sū. 1-1-82 Vā. 546` | SECOND-PASS Q1: Kannada p. 106 reads ಪಾ. ಸೂ. ೧-೧-೮೨ ವಾ ೫೪೬ |
+| 108 | `1-144 [?], as read` → `1-148, as read` | SECOND-PASS Q1: Kannada p. 108 reads ಉ. ಸೂ. ೧-೧೪೮ |
+| 108 | `7-2-10-6 [?], as read` → `7-2-10-6, as read` | SECOND-PASS Q2: Kannada p. 108 reads ಪಾ. ಸೂ. ಪಾ. ಮಾ. ೭-೨-೧೦-೬ |
+| 108 | `8-8-41 [?], as read` → `8-8-41, as read` | SECOND-PASS Q2: Kannada p. 108 reads ಪಾ. ಸೂ. ೮-೮-೪೧ |
+| 112 | `(U. Sū. 3-75 [?])` → `(U. Sū. 3-75)` | SECOND-PASS Q2: Kannada p. 112 (Sāyaṇa block) reads ಉ. ೩-೭೫ |
+| 114 | `[as printed] (U. Sū. 3-29 [?])` → `[as printed] (U. Sū. 3-289)` | SECOND-PASS Q1: Kannada p. 114 reads ಉ. ಸೂ. ೩-೨೮೯ |
+| 114 | `(U. Sū. 3-26 [?])` → `(U. Sū. 3-286)` | SECOND-PASS Q1: Kannada p. 114 reads ಉ. ಸೂ. ೩-೨೮೬ |
+| 114 | `yū ca* (U. Sū. 3-29 [?])` → `yū ca* (U. Sū. 3-289)` | SECOND-PASS Q1: Kannada p. 114 reads ಉ. ಸೂ. ೩-೨೮೯ |
+| 114 | `(Paribhā. 51 [?])` → `(Paribhā. 51)` | SECOND-PASS Q2: Kannada p. 114 reads ಪರಿಭಾ. ೫೧ |
+| 115 | `(3-6-14 [?], as read)` → `(3-6-15, as read)` | SECOND-PASS Q1: Kannada p. 115 reads ೩-೬-೧೫ |
+| 115 | `(U. Sū. 3-75 [?])` → `(U. Sū. 3-355)` | SECOND-PASS Q1: Kannada p. 115 reads ಉ ಸೂ. ೩-೩೫೫ |
+| 116 | `(U. Sū. 4-6-28 [?])` → `(U. Sū. 4-6-28)` | SECOND-PASS Q2: Kannada p. 116 reads ಉ. ಸೂ. ೪-೬-೨೮ |
+| 121 | `(U. Sū. 3-32 [?])` → `(U. Sū. 3-317)` | SECOND-PASS Q1: Kannada p. 121 reads ಉ. ಸೂ ೩-೩೧೭ |
+| 144 | `(U. Sū. 1-137 [?])` → `(U. Sū. 1-137)` | SECOND-PASS Q2: Kannada p. 144 reads ಉ. ಸೂ. ೧-೧೩೭ |
+| 145 | `(Pā. Sū. 6-1-197 [?])` → `(Pā. Sū. 6-1-167)` | SECOND-PASS Q1: Kannada p. 145 reads ಪಾ. ಸೂ. ೬-೧-೧೬೭ |
+| 146 | `(Phi. Sū. 82 [?])` → `(Phi. Sū. 82)` | SECOND-PASS Q2: Kannada p. 146 reads ಫಿ. ಸೂ. ೮೨ |
+| 165 | `4-628 [?], as read` → `4-628, as read` | SECOND-PASS Q2: Kannada p. 165 reads ಉ. ಸೂ. ೪-೬೨೮ |
+| 168 | `7-1-70 [?], as read` → `7-1-70, as read` | SECOND-PASS Q2: Kannada p. 168 reads ಪಾ. ಸೂ. ೭-೧-೭೦ |
+| 170 | `(Pari. Śe. [?])` → `(Pari. Śe. 79)` | SECOND-PASS Q1: Kannada p. 170 reads ಪರಿ. ಶೇ. ೭೯ |
+| 202 | `(U. Sū. 4-[?] in the small type` → `(U. Sū. 4-555 in the small type` | SECOND-PASS Q1: Kannada p. 202 reads ಉ. ಸೂ. ೪-೫೫೫ |
+| 253 | `2-…; the digits are not clear [?])` → `2-242)` | SECOND-PASS Q1: Kannada p. 253 reads ಉ. ಸೂ. ೨-೨೪೨ |
+| 274 | `pā. sū. 6-4-[?]6 | iti` → `pā. sū. 6-4-76 | iti` | SECOND-PASS Q1: Kannada p. 274 reads ಪಾ. ೬-೪-೭೬ (Sāyaṇa block) |
+| 275 | `u. 4-[?] | ityasi` → `u. 4-227 | ityasi` | SECOND-PASS Q1: Kannada p. 275 reads ಉ. ೪-೨೨೭ (Sāyaṇa block) |
+| 275 | `Uṇ. 4-[?];` → `Uṇ. 4-227;` | SECOND-PASS Q1: Kannada p. 275 reads ಉ. ೪-೨೨೭ (Sāyaṇa block) |
+| 276 | `(Pā. Sū. 6-4-[?]6)` → `(Pā. Sū. 6-4-76)` | SECOND-PASS Q1: Kannada p. 276 reads ಪಾ. ಸೂ ೬-೪-೭೬ |
+| 276 | `(Uṇ. Sū. 4-[?])` → `(Uṇ. Sū. 4-667)` | SECOND-PASS Q1: Kannada p. 276 reads ಉ. ಸೂ. ೪-೬೬೭ |
+| 279 | `anna (Ni. 3-[?])` → `anna (Ni. 3-9)` | SECOND-PASS Q1: Kannada p. 279 reads ನಿ. ೩-೯ |
+| 279 | `dhana (Ni. 3-[?])` → `dhana (Ni. 3-9)` | SECOND-PASS Q1: Kannada p. 279 reads ನಿ. ೩-೯ |
+| 281 | `pā. sū. 6-3-[?] | ityaluk` → `pā. sū. 6-3-21-4 | ityaluk` | SECOND-PASS Q1: Kannada p. 281 reads ಪಾ. ೬.೩.೨೧.೪ (Sāyaṇa block, printed with stops) |
+| 283 | `(Pā. Sū. 6-1-2[?])` → `(Pā. Sū. 6-1-212)` | SECOND-PASS Q1: Kannada p. 283 reads ಪಾ. ಸೂ. ೬-೧-೨೧೨ |
+| 283 | `(Pā. Sū. 6-1-1[?])` → `(Pā. Sū. 6-1-176)` | SECOND-PASS Q1: Kannada p. 283 reads ಪಾ. ಸೂ. ೬-೧-೧೭೬ |
+| 283 | `(Pā. Sū. 6-3-[?])` → `(Pā. Sū. 6-3-21-4)` | SECOND-PASS Q1: Kannada p. 283 reads ಪಾ. ಸೂ. ೬-೩-೨೧-೪ |
+| 283 | `3-1-5[?]` → `3-1-83` | SECOND-PASS Q1: Kannada p. 283 reads ಪಾ ಸೂ. ೩-೧-೮೩ |
+| 285 | `pā. sū. 6-1-[?] | iti vibhakter` → `pā. sū. 6-1-179 | iti vibhakter` | SECOND-PASS Q1: Kannada p. 285 reads ಪಾ. ೬-೧-೧೭೯ (Sāyaṇa block) |
+| 285 | `Pā. Sū. 6-1-[?])` → `Pā. Sū. 6-1-179)` | SECOND-PASS Q1: Kannada p. 285 reads ಪಾ. ೬-೧-೧೭೯ (Sāyaṇa block) |
+| 286 | `4-32-[?]3;` → `4-32-53;` | SECOND-PASS Q1: Kannada p. 286 reads ಋ. ಸಂ. ೪-೩೨-೫೩ |
+| 315 | `6-1-1[?]5-3` → `6-1-145-3` | SECOND-PASS Q1: Kannada p. 315 reads ಪಾ. ಸೂ. ೬-೧-೧೪೫-೩ |
+| 346 | `[20, 21] [?]` → `[20, 21]` | SECOND-PASS Q2: Kannada p. 346 reads ವರ್ಗ—೨೦, ೨೧ |
+| 352 | `4-6[?]8, as printed` → `4-628, as printed` | SECOND-PASS Q1: Kannada p. 352 reads ಉ ಸೂ. ೪-೬೨೮ |
+| 356 | `4-6[?]8, as printed` → `4-628, as printed` | SECOND-PASS Q1: Kannada p. 356 reads ಉ ಸೂ. ೪-೬೨೮ |
+| 365 | `3-3[?]8,` → `3-378,` | SECOND-PASS Q1: Kannada p. 365 reads ಉ. ಸೂ. ೩-೩೭೮ |
+| 455 | `File's U. Sū. 3-40 [?]` → `File's U. Sū. 3-40` | SECOND-PASS Q2: Kannada p. 455 (Sāyaṇa block) reads ಉ ೩-೪೦ |
+| 455 | `U. Sū. 1-6 [?] (confirmed)` → `U. Sū. 1-6 (confirmed)` | SECOND-PASS Q2: Kannada p. 455 (Sāyaṇa block) reads ಉ. ೧-೬ |
+| 473 | `7-[?]-102` → `7-2-102` | SECOND-PASS Q1: Kannada p. 473 reads ಪಾ. ಸೂ. ೭-೨-೧೦೨ |
+| 522 | `of the [?]th sūkta` → `of the 69th sūkta` | SECOND-PASS Q1: Kannada p. 522 reads ಹತ್ತನೆಯ ಮಂಡಲದ ೬೯ನೆಯ ಸೂಕ್ತ |
+| 522 | `but not clear [?])` → `but not clear)` | SECOND-PASS Q2: Kannada p. 522 reads ೬೯ (agrees with the printed form named) |
+| 560 | `8-46-27 [?] [as the source` → `8-46-27 [as the source` | SECOND-PASS Q2: Kannada (p. 562 block) reads ಋ. ಸಂ. ೮-೪೬-೨೭ |
+| 535 | `mī [?] vīra` → `mī vīra` | SECOND-PASS Q2: Kannada p. 537 reads ರಾಜಾ ಮೀ ವೀರ (quotation in the special topics) |
+| 147 | `इत्यस्मिको [?]` → `इत्याष्टमिको` | SECOND-PASS Q1: Kannada p. 147 reads ತಿಙ್ಜನಿತ ಇತ್ಯಾಷ್ಟಮಿಕೋ ನಿಘಾತಃ (the word ಇತ್ಯಾಷ್ಟಮಿಕೋ) |
+| 147 | `ityasmiko [?]` → `ityāṣṭamiko` | SECOND-PASS Q1: Kannada p. 147 reads ಇತ್ಯಾಷ್ಟಮಿಕೋ |
+| 274 | `६-४-[?]६ । इत` → `६-४-७६ । इत` | SECOND-PASS Q1: Kannada p. 274 reads ಪಾ. ೬-೪-೭೬ (Sāyaṇa block) |
+| 275 | ` ४-[?]` → ` ४-२२७` | SECOND-PASS Q1: Kannada p. 275 reads ಉ. ೪-೨೨೭ (Sāyaṇa block) |
+| 281 | `६-३-[?] । इत्` → `६-३-२१-४ । इत्` | SECOND-PASS Q1: Kannada p. 281 reads ಪಾ. ೬.೩.೨೧.೪ (Sāyaṇa block, printed with stops) |
+| 285 | `६-१-[?] । इति` → `६-१-१७९ । इति` | SECOND-PASS Q1: Kannada p. 285 reads ಪಾ. ೬-೧-೧೭೯ (Sāyaṇa block) |
+| 535 | `मी [?] वीर` → `मी वीर` | SECOND-PASS Q2: Kannada p. 537 reads ರಾಜಾ ಮೀ ವೀರ (quotation in the special topics) |
