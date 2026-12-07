@@ -343,3 +343,8 @@
 | 571 | `"6-1-8-5" [?]; "Tvaṣṭṛ ` → `"6-1-8-5"; "Tvaṣṭṛ ` | SECOND-PASS Q2: Kannada p. 571 agrees with the English; only the mark removed [q252] |
 | 572 | `"4-4-117" [?]) with *ag` → `"4-4-117") with *ag` | SECOND-PASS Q2: Kannada p. 572 agrees with the English; only the mark removed [q253] |
 | 574 | `"6-1-8-5" [?]) shows th` → `"6-1-8-5") shows th` | SECOND-PASS Q2: Kannada p. 574 agrees with the English; only the mark removed [q254] |
+
+### 2026-12-07 second pass, batch e128-254_2.tsv
+| page | old → new | why |
+|---|---|---|
+| 570 | `pratyayādyudāttatvādghacaścittvād` → `pratyayādyudāttatvā[?]dghacaścittvād` | SECOND-PASS Q2: reverted: the Devanagari twin (q242) cannot be applied because the Kannada has non-words there (patyaya, tattā, dvacaś); twin edits go together or not at all [q |

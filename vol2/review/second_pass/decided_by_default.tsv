@@ -46,3 +46,19 @@ page	place	as_found	question	why_not_settled	decision
 184	our own remark containing [?] [q74]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
 188	our own remark containing [?] [q76]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
 194	our own remark containing [?] [q77]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+366	[?] mark q144	[?]	remark about one printed word: the word syadarthatvāt stands in the Kannada p. 366 only as part of syadarthatvānniṣṭhāyāmaṇyadarthe; the remark is removed later by cleanup_remarks.py		English kept, mark kept
+405	[?] mark q146	[?]	U. Sū. number for sphāyitañcivañciśaki is not in the Kannada of pp. 404-406 (the Kannada p. 411 prints 2-170 for the same sūtra, but the place on p. 405 is not in the Kannada)		English kept, mark kept
+423	[?] mark q152	[?]	Class remark about an illegible word at the head of a sentence; the Kannada of pp. 422-424 has no such place; removed later by cleanup_remarks.py		English kept, mark kept
+426	[?] mark q154	[?]	Kannada pp. 425-427 has no Phiṭ-sūtra number 24/27 at this place (Sāyaṇa block gives phi. 4-6); English kept		English kept, mark kept
+448	[?] mark q168	[?]	Prose "in the section paśyate": Kannada p. 448 reads paṭhyate, which changes the sense of the sentence; English kept (Devanagari/IAST twins q164/q166 now read paṭhyate)		English kept, mark kept
+460	[?] mark q175	[?]	Kannada pp. 460-461 has the quotation only in the Sāyaṇa block (ehū ṣṭi…, not a word); English kept		English kept, mark kept
+461	[?] mark q176	[?]	Kannada pp. 460-461 has the quotation only in the Sāyaṇa block (ehū ṣṭi…, not a word); English kept		English kept, mark kept
+461	[?] mark q177	[?]	Kannada p. 461 reads pha-bhidi (not a word), p. 460 prabhidi; English kept		English kept, mark kept
+463	[?] mark q179	[?]	Kannada p. 463 reads pṛ (short ṛ) where the English has pṝ; vowel length not settled; English kept		English kept, mark kept
+472	[?] mark q186	[?]	Kannada p. 472 gives the jas sūtra (yuṣmadasmadbhyāñjasoś, 7-1-27) at this step, not the ṅas sūtra the English names; English kept		English kept, mark kept
+477	[?] mark q191	[?]	Kannada p. 477 commentary reads niyadvṛṇakṣi (different from the English block); English kept		English kept, mark kept
+477	[?] mark q192	[?]	Kannada p. 477 commentary reads niyadvṛṇakṣi (different from the English block); English kept		English kept, mark kept
+530	[?] mark q212	[?]	Not in the Kannada of pp. 529-531; English kept		English kept, mark kept
+530	[?] mark q213	[?]	Not in the Kannada of pp. 529-531; English kept		English kept, mark kept
+540	[?] mark q215	[?]	Kannada p. 539 reads nṛ naye (short ṛ) where the English has nṝ; vowel length not settled; English kept		English kept, mark kept
+541	[?] mark q218	[?]	Prose "substitute su": Kannada p. 542 reads svityādeśaḥ; the form of the substitute is not settled; English kept		English kept, mark kept
