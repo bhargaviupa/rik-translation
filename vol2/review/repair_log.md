@@ -155,3 +155,5 @@
 - 2026-12-01 (English review PDF, build 13): no text of the volume changed. Shared print step: sūkta headings in one form (17), Ṛk section titles (920), word meaning one entry per line (122 blocks), printed English of the edition not printed (172 blocks), sentence joined over a heading (1), contents rows without "The Nth sūkta, beginning", no empty pages (was 15), pdf_check tests empty pages and links. Not done: making-footnotes (F56), gods list (F59), Wikisource fill of the three Sanskrit layers (F60), opening pages (F61).
 
 - 2026-12-05 — tools/rv/normalize_opening.py: 3 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- legacy_to_rk.py: 1069 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
