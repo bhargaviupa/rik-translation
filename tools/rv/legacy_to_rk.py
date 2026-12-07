@@ -16,8 +16,9 @@ PP = re.compile(r'\(\s*pp?\.\s*(' + ROM + r')|printed pp?\.\s*(' + ROM + r')')
 CONT = re.compile(r'continued|Vyākaraṇa|grammar', re.I)
 SUK = re.compile(r'^##\s+(?:॥[^॥]*॥\s*[—–-]\s*)?S[ŪUūu]KTA\s+(\d+)\b(?!\s*,)', re.I)
 SUK_STD = re.compile(r'^## Sūkta \d+ \(Maṇḍala \d+\)\s*$')
-SK_BOLD = re.compile(r'^\*\*(?:॥\s*)?सूक्त\s*[—–-]\s*[०-९0-9]+\s*(?:॥\s*)?(?:\(|[—–-]\s*)S[ūu]kta\s+(\d+)')   # '**सूक्त — ९५ (Sūkta 95)**', '**॥ सूक्त — ९४ ॥ — Sūkta 94**'
-SAMH = re.compile(r'^\*\*(?:॥ संहिता(?:पाठः|खण्डः) ॥[^*]*|Saṃhitā-pāṭha\*\*)')                        # a Saṃhitā block opens a Ṛk
+SK_BOLD = re.compile(r'^\*\*(?:॥\s*)?(?:सूक्त\s*[—–-]\s*[०-९0-9]+\s*(?:॥\s*)?(?:\*\*\s*\*?)?(?:\(|[—–-]\s*)?|[^*॥]*ಸೂಕ್ತವು\s*॥\s*[—–-]\s*)S[ūu]kta\s+(\d+)')   # '**सूक्त — ९५ (Sūkta 95)**', '**॥ सूक्त — ९४ ॥ — Sūkta 94**', '**सूक्त—४** *(Sūkta 4)*', '**॥ ಎಂಟನೆಯ ಸೂಕ್ತವು ॥ — Sūkta 8 — …'
+SK_PAGE = re.compile(r'^###\s+Pages?\s+\d+[^\n]*?\bS[ūu]kta\s+(\d+)\]\s*$')                                   # '### Page 2 — [Maṇḍala 1, Adhyāya 1, Sūkta 3]'
+SAMH = re.compile(r'^\*\*(?:॥ संहिता(?:पाठः|खण्डः) ॥[^*]*|॥ Saṃhitā-pāṭhaḥ ॥\*\*|Saṃhitā-pāṭha\*\*)')                  # a Saṃhitā block opens a Ṛk
 SAMH_NO = re.compile(r'(?:R[iṛ]k|Ṛk)\s+(\d+)\.(\d+)|\(R[iṛ]k\s+(\d+)\)')
 DROP = re.compile(r'^###\s+(?:Close of S[ūu]kta|Heading block of S[ūu]kta|Title and Sāyaṇa.s introduction|Sāyaṇa.s introduction)', re.I)
 ORD = {w: i + 1 for i, w in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth Eleventh Twelfth Thirteenth Fourteenth Fifteenth Sixteenth Seventeenth Eighteenth Nineteenth Twentieth Twenty-first Twenty-second Twenty-third Twenty-fourth Twenty-fifth Twenty-sixth Twenty-seventh Twenty-eighth Twenty-ninth Thirtieth'.split())}
@@ -41,6 +42,13 @@ def convert(lines, mandala=None):
                 cur_s = mb.group(1); last_rk = None
                 out.append(f'## Sūkta {cur_s} (Maṇḍala {mandala})\n\n' + ln); log.append((i + 1, '(inserted before) ' + ln, f'## Sūkta {cur_s} (Maṇḍala {mandala})'))
             else: out.append(ln)
+            continue
+        mp = SK_PAGE.match(ln)
+        if mp and mandala and cur_s != mp.group(1):
+            cur_s = mp.group(1); last_rk = None
+            pm = PAGE.match(ln); pg = pm.group(1) if pm else None
+            out.append(f'## Sūkta {cur_s} (Maṇḍala {mandala})' + (f'\n\n### Printed p. {pg}' if pg and pg != last_page else '')); log.append((i + 1, ln, '(sūkta heading)'))
+            if pg: last_page = pg
             continue
         ms = SAMH.match(ln)
         if ms and mandala and cur_s:

@@ -230,13 +230,42 @@ def printed_english_label_form(doc):
         out.append(doc[pos:m.start()]); out.extend(marks); pos = j; n += 1
     out.append(doc[pos:])
     return ''.join(out), n
+_PRINTED_EN_RUNIN = re.compile(r'<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s+of\s+R[iṛ]k[^<(]*?)?(?:\s*\((?:(?!</strong>).)*?\))?[^<]*</strong>(?:\s*<em>(?:(?!</em>).)*</em>)?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*(?:[—–:-]+\s*)?(?:<em>\s*)?["“«][^\n]*?</p>', re.S)
+_PE_CONT = re.compile(r'^\(?(?:Printed English \(heading "English Translation"[^)]*\):?|(?:Printed )?English [Tt]ranslation(?: of R[iṛ]k[\s\d.]+)?[^"“]{0,70}(?:concluded|continued|heading "English Translation")[^"“]{0,40})["“:]?', re.I)
+def printed_english_continued(doc):
+    """the printed English that runs on over a page turn ("English Translation of Rik 92.4, concluded" + its paragraph; "(English Translation of Rik 89.5, concluded: "…")"): not printed either"""
+    n = 0
+    def para(m):
+        nonlocal n
+        t = re.sub(r'<[^>]+>', '', m.group(0)).strip()
+        if len(t) <= 90 and _PE_CONT.match(t) and not re.search(r'["“]', t):   # a label alone: its next paragraph goes too
+            return m.group(0)
+        return m.group(0)
+    # label paragraph (+ the paragraph after it) and the one-paragraph forms
+    out, pos = [], 0
+    for m in re.finditer(r'<p(?: class="[^"]*")?>(?:(?!</p>).)*</p>', doc, re.S):
+        if m.start() < pos: continue
+        t = re.sub(r'<[^>]+>', '', m.group(0)).strip()
+        if not _PE_CONT.match(t): continue
+        if re.search(r'[ऀ-ॿ]', t): continue
+        end = m.end()
+        if len(t) <= 90 and not re.search(r'["“]', t):
+            nx = re.compile(r'\s*(?:<h3 class="pg"[^>]*>.*?</h3>\s*|<div class="pgmark"[^>]*></div>\s*)*(<p(?: class="[^"]*")?>(?:(?!</p>).)*</p>)', re.S).match(doc, end)
+            if nx and not re.search(r'[ऀ-ॿ]|^<p[^>]*>\s*<strong>', nx.group(1)): marks = re.findall(r'<h3 class="pg".*?</h3>|<div class="pgmark"[^>]*></div>', doc[end:nx.end()], re.S); end = nx.end()
+            else: marks = []
+        else: marks = []
+        out.append(doc[pos:m.start()]); out.extend(marks); pos = end; n += 1
+    out.append(doc[pos:])
+    return ''.join(out), n
 def printed_english(doc):
     """A4 rule 28 (user, Dec 1 2026): the edition's own printed English under a Ṛk (heading "English Translation" and the quoted block that follows)
     is not printed in any book; the working file keeps it."""
+    doc, n0 = _PRINTED_EN_RUNIN.subn('', doc)       # the label and the quoted English in one paragraph (Vols 5-9)
     doc, n1 = _PRINTED_EN.subn('', doc)
     doc, n2 = _PRINTED_EN2.subn('', doc)
     doc, n3 = printed_english_label_form(doc)
-    return doc, n1 + n2 + n3
+    doc, n4 = printed_english_continued(doc)
+    return doc, n0 + n1 + n2 + n3 + n4
 
 _LAYERS = ('sanskrit', 'iast', 'gist', 'grammar')      # grammar added Dec 7 2026 (user): the Grammar (Vyākaraṇa-prakriyā) section of every Ṛk
 def _layers_wanted(doc):
