@@ -238,7 +238,7 @@ def printed_english(doc):
     doc, n3 = printed_english_label_form(doc)
     return doc, n1 + n2 + n3
 
-_LAYERS = ('sanskrit', 'iast', 'gist')
+_LAYERS = ('sanskrit', 'iast', 'gist', 'grammar')      # grammar added Dec 7 2026 (user): the Grammar (Vyākaraṇa-prakriyā) section of every Ṛk
 def _layers_wanted(doc):
     """Which of the three layers (A6 / A4 rule 31) the PDF prints: the command line `--layers sanskrit,iast,gist`, else `"layers"` in volN/pubcfg.json
     (volume read from the <title>), else all three.  Nothing is left out unless it is named; at least one must stay."""
@@ -267,12 +267,29 @@ _TRANSP = re.compile(r'<p>\s*<strong>\s*(?:Translation|Gist)\s*:?\s*</strong>(?:
 _EMIAST = re.compile(r'(?:\s*<br ?/?>)?\s*<em class="iast">.*?</em>', re.S)
 _DVSPAN = re.compile(r'<span class="dv">.*?</span>', re.S)
 _WMSTRONG = re.compile(r'(<ul class="wm">.*?</ul>)', re.S)
+def _drop_grammar(doc):
+    """remove every `<div class="rk-sec s-gr">…</div>` (balanced on div); page marks inside it stay"""
+    out, pos, k = [], 0, 0
+    for m in re.finditer(r'<div class="rk-sec s-gr">', doc):
+        if m.start() < pos: continue
+        depth, i = 0, None
+        for t in re.finditer(r'<div\b|</div>', doc[m.start():]):
+            depth += 1 if t.group(0) == '<div' else -1
+            if depth == 0: i = m.start() + t.end(); break
+        if i is None or re.search(r'rk-sec s-(?!gr)|<div class="rk"|class="sukta', doc[m.start() + 20:i]): continue      # a section that swallows others is mis-nested: never cut
+        out.append(doc[pos:m.start()]); out.append(_keep_marks(doc[m.start():i])); pos = i; k += 1
+    out.append(doc[pos:])
+    return ''.join(out), k
+
 def layers(doc):
     """A4 rule 31 (user, Dec 3 2026): the volume chooses which of the three layers of the Sanskrit passages are printed: Sanskrit (Devanagari), IAST,
     Gist (the English that stands with them: the Gist of a Ṛk and the English after a Sāyaṇa block).  The .md files are not changed.  Returns (doc, report)."""
     want = _layers_wanted(doc)
-    if want == set(_LAYERS): return doc, 'all three'
+    if want == set(_LAYERS): return doc, 'all four'
     n = {}
+    if 'grammar' not in want:
+        doc, k = _drop_grammar(doc)
+        if k: n['grammar'] = k
     if 'gist' not in want:
         def g(m): n['gist'] = n.get('gist', 0) + 1; return _keep_marks(m.group(0))
         doc = _GISTSEC.sub(g, doc); doc = _TRANSP.sub(g, doc)      # _TRANSP: a 'Translation:' paragraph the Ṛk structure did not take (a Sāyaṇa block outside a Ṛk)
