@@ -203,10 +203,10 @@ def rik_titles(doc):
         return m.group(1) + '<ul class="wm">' + ''.join(f'<li>{x.strip()}</li>' for x in items) + '</ul>'
     return _NEXTP.sub(wm, doc), n[0], n[1]
 
-_PRINTED_EN = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</strong>(?:\s*<em>\s*(?:\(as printed[^<]*\)|<span class="fn">.*?</span>)\s*</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>|<h[3-6][^>]*>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</h[3-6]>)\s*(?:<blockquote\b.*?</blockquote>\s*)+', re.S)
+_PRINTED_EN = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</strong>(?:\s*<em>\s*(?:\(as printed[^<]*\)|<span class="fn">(?:(?!</span>).){0,800}</span>)\s*</em>)?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*:?\s*</p>|<h[3-6][^>]*>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</h[3-6]>)\s*(?:<blockquote\b.*?</blockquote>\s*)+', re.S)
 _PRINTED_EN2 = re.compile(r'<p>\s*<strong>\s*English [Tt]ranslation\s*</strong>\s*<em>\s*\(printed in English[^<]*</em>\s*</p>\s*(?:<p>(?!\s*<strong>)(?:(?!</p>).)*</p>\s*)+', re.S)
-_PE_LABEL = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?(?:\s*<span class="fn">.*?</span>)*\s*</strong>(?:\s*<em>\s*(?:\(as printed[^<]*\)|<span class="fn">.*?</span>)\s*</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
-                       r'|<p(?: class="[^"]*")?>\s*(?:<em>)?\s*(?:Printed )?English [Tt]ranslation\.?(?:</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
+_PE_LABEL = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*</strong>(?:\s*<em>\s*(?:\(as printed[^<]*\)|<span class="fn">(?:(?!</span>).){0,800}</span>)\s*</em>)?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*</p>'
+                       r'|<p(?: class="[^"]*")?>\s*(?:<em>)?\s*(?:Printed )?English [Tt]ranslation\.?(?:</em>)?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*</p>'
                        r'|<h[3-6][^>]*>\s*(?:॥\s*)?(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?\s*(?:॥\s*)?</h[3-6]>)', re.S)
 _PE_BLOCK = re.compile(r'\s*(?:<h3 class="pg"[^>]*>.*?</h3>|<div class="pgmark"[^>]*></div>|<p>(?!\s*<strong>)(?!\s*<em>\s*Gist)(?:(?!</p>).)*</p>)', re.S)
 def printed_english_label_form(doc):
@@ -497,7 +497,7 @@ def process_notes(doc):
         t = re.sub(r'<[^>]+>', '', m.group(0))
         if re.search(r'[ऀ-ॿ]', t) or not _PRNOTE.search(t): return m.group(0)
         n += 1; return ''
-    doc = re.sub(r'<p>\s*<em>\s*[(\[].*?[)\]]\s*</em>\s*</p>\s*', para, doc, flags=re.S)
+    doc = re.sub(r'<p>\s*<em>\s*[(\[](?:(?!</p>).)*?[)\]]\s*</em>\s*</p>\s*', para, doc, flags=re.S)
     return doc, n
 
 _WORKNOTE = re.compile(r'<p>\s*(?:Colophon at the foot[^<]*|<strong>\s*(?:Source|Relation to earlier volumes|Page numbering|Table of contents \((?:as read|Viṣayānukramaṇike)|Closing line of the print|Progress note|Open flags|Summary of S[ūu]kta \d+ \(my note\)|End of S[ūu]kta \d+ \(my note\)|Summary of the s[ūu]kta \(from|Last leaf of the volume|Sūkta \d+ and the colophon|Volume \d+ ends here|Continuity note|Editorial note)\b.*?)</p>\s*', re.S)
