@@ -6,3 +6,5 @@
 - Number marks (a `[?]` right after a digit) were removed in bulk (user, Dec 7 2026). See Vol 34 DECISIONS.md for the sample check. Pages and counts: `number_marks_removed.tsv`; the marked text is in git history. Word and head marks remain.
 
 - Head marks (a `[?]` in the first line of a page, the running head) removed in bulk (user, Dec 7 2026); counts in `head_marks_removed.tsv`. Only word marks remain.
+
+- Word marks removed in bulk (user, Dec 7 2026); the reader's best reading stays. Each place is a row in `word_marks_removed.tsv` (page, line, word, mark position). No `[?]` remains in the volume.
