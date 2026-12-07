@@ -295,7 +295,7 @@ def restructure(doc, vol=None):
                 # a prose paragraph of the Sāyaṇa section: Gist of the Bhāṣya (or Kannada Commentary), with its working label taken off
                 if t.tag == 'p' and _kind(t.inner) == 'pr' and k == 'bh':
                     inner = t.inner; label = None
-                    m = re.match(r'\s*(?:<strong>\s*(Translation|Gist|Anuv[āa]da)(?:\s*\([^)<]*\))?\s*:?\s*</strong>|(Anuv[āa]da|Translation)(?:\s*\([^)<]*\))?\s*:)\s*:?\s*', inner)
+                    m = re.match(r'\s*(?:<strong>\s*(?:॥\s*)?(Translation|Gist|Anuv[āa]da)(?:\s*\([^)<]*\))?\s*:?\s*(?:॥\s*)?</strong>(?:\s*<em>\s*\([^<]*\)\s*</em>)?|(Anuv[āa]da|Translation)(?:\s*\([^)<]*\))?\s*:)\s*:?\s*', inner)
                     m2 = re.match(r'\s*<em>\s*Sense\s*:?\s*</em>\s*', inner)
                     if m: label = 'gistbh' if ((m.group(1) or '') == 'Gist' or (has_anu and (m.group(1) or m.group(2) or '') == 'Translation')) else 'kc'; inner = inner[m.end():]; inc('working labels taken off (Translation:/Gist:)')
                     elif m2: label = 'gistbh'; inner = inner[m2.end():]; inc('working labels taken off (Sense:)')
