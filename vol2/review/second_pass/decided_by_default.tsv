@@ -1,0 +1,48 @@
+page	place	as_found	question	why_not_settled	decision
+31	Aitareya Āraṇyaka quotation "Brahman, the all-pervading [?]" [q3]	all-pervading [?]	Kannada p. 31 has tatamam (ತತಮಂ) with no Kannada gloss; sense of the English word not settled by the Kannada		English kept, mark kept
+35	Gloss line "not attempted with confidence" [?] [q6]	[?] after remark	Translator remark, not in the Kannada; left for cleanup_remarks.py		English kept, mark kept
+80	sūtra "bahulam uttarapadādiḥ, as printed [?]" [q14]	बहुलमुत्तरपदादिः [?]	Kannada p. 80 reads parādiś candasi bahulam (ಪರಾದಿಶ್ಚಂದಸಿ ಬಹುಲಂ), a different form; spelling candasi doubtful, so English kept		English kept, mark kept
+91	Uṇādi root list ṛ-ṣap-śilp-śap-bāp-rūpa-parṣa [?] [q26]	…parṣa [?]	Kannada p. 91 reads khaṣpa śilpa śaṣṭa bāṣpa rūpa parpa talpāḥ, differing from the English list; not settled		English kept, mark kept
+106	Uṇādi list ṛjrendrāgra … mālāḥ [?] [q35]	…nvera-mālāḥ [?]	Kannada p. 107 reads ṛjendrāgra vajra vipra kubra cubra kṣura khura bhadrogra bhera chela śukra śukla gaurava nnera mālāḥ (u. sū. 2-186); list and sūtra number differ from the English; not settled		English kept, mark kept
+119	sūtra hṛgrahor bhaś chandasi (pā. sū. 8-2-32 [?]) [q42]	८-२-३२ [?]	Kannada p. 119 names the sūtra without a number		English kept, mark kept
+139	viṣṭuti name sūrmī [?] [q56]	सूर्मी [?]	Kannada p. 139 reads ಸೂರ್ಮಾ and p. 146 ಸೂರ್ಯಾ, neither equals sūrmī; not settled		English kept, mark kept
+146	viṣṭuti names list, pratiṣṭuti / pariṣṭuti [?] [q59]	pratiṣṭutiḥ / pariṣṭuti [?]	Kannada p. 146 prints ಪ್ರತಿಷ್ಠುತಿಃ; the form pariṣṭuti is not in the Kannada; not settled		English kept, mark kept
+146	viṣṭuti names list, pratiṣṭuti / pariṣṭuti [?] [q60]	प्रतिष्टुतिः / परिष्टुति [?]	same as q59, Devanagari twin		English kept, mark kept
+146	table row (3) pratiṣṭuti / pariṣṭuti [?] [q61]	pratiṣṭuti / pariṣṭuti [?]	Kannada p. 146 prints ಪ್ರತಿಷ್ಠುತಿಃ; not settled		English kept, mark kept
+146	table row (4) sūrmī [?] [q62]	sūrmī [?]	Kannada p. 146 prints ಸೂರ್ಯಾ; not settled		English kept, mark kept
+244	sūtra kamer ṇiṅ (pā. sū. 3-1-30 [?], the print blurred) [q91]	३-१-३० [?]	Kannada p. 243 block reads pā. sū. 3-1-30 but the prose on p. 245 reads (pā. sū. 3-1-55) for the same sūtra; which one the English renders is not certain		English kept, mark kept
+48	our own remark containing [?] [q7]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+51	our own remark containing [?] [q8]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+67	our own remark containing [?] [q9]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+69	our own remark containing [?] [q10]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+70	our own remark containing [?] [q11]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+72	our own remark containing [?] [q12]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+73	our own remark containing [?] [q13]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+86	our own remark containing [?] [q22]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+90	our own remark containing [?] [q25]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+92	our own remark containing [?] [q29]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+97	our own remark containing [?] [q30]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+98	our own remark containing [?] [q31]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+105	our own remark containing [?] [q33]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+106	our own remark containing [?] [q34]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+115	our own remark containing [?] [q39]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+118	our own remark containing [?] [q40]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+119	our own remark containing [?] [q41]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+123	our own remark containing [?] [q43]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+124	our own remark containing [?] [q44]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+125	our own remark containing [?] [q45]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+127	our own remark containing [?] [q46]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+131	our own remark containing [?] [q47]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+133	our own remark containing [?] [q50]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+136	our own remark containing [?] [q52]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+139	our own remark containing [?] [q53]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+139	our own remark containing [?] [q54]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+146	our own remark containing [?] [q57]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+146	our own remark containing [?] [q58]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+154	our own remark containing [?] [q65]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+155	our own remark containing [?] [q66]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+173	our own remark containing [?] [q72]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+180	our own remark containing [?] [q73]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+184	our own remark containing [?] [q74]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+188	our own remark containing [?] [q76]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept
+194	our own remark containing [?] [q77]	[?] in a translator remark	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows		English kept, mark kept

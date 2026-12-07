@@ -157,3 +157,86 @@
 - 2026-12-05 — tools/rv/normalize_opening.py: 3 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
 
 - legacy_to_rk.py: 1069 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
+
+### 2026-12-07 second pass, batch e1-127.tsv
+| page | old → new | why |
+|---|---|---|
+| 15 | `धतुं [?] वि` → `धतुं वि` | SECOND-PASS Q2: Kannada p. 15 has purubhujemamedhatuṃ viṣṇāpve in the quotation; mark was the old reader's doubt |
+| 15 | `medhatuṃ [?] ` → `medhatuṃ ` | SECOND-PASS Q2: Kannada p. 15 has the same words; IAST twin of the Devanagari edit |
+| 83 | `ni. 2-23 [?] |` → `ni. 2-23 |` | SECOND-PASS Q2: Kannada p. 83 prints ni. 2-23 |
+| 83 | `(Nirukta 2-23 [?])` → `(Nirukta 2-23)` | SECOND-PASS Q2: Kannada p. 83 prints ni. 2-23 |
+| 83 | `(**क्वन्** [?])` → `(**क्वन्**)` | SECOND-PASS Q2: Kannada p. 83 has kvan-mattayāntaḥ in the grammar line |
+| 84 | `Ṛ. Saṃ. 6-6[?]-1[?] [?].` → `Ṛ. Saṃ. 6-61-2.` | SECOND-PASS Q1: Kannada p. 84 reads Ṛ. Saṃ. 6-61-2 after the Saraswati quotation |
+| 85 | `उ. सू. ४-१९६ [?])` → `उ. सू. ४-६३६)` | SECOND-PASS Q1: Kannada p. 85 reads (Ṛ-dhātu) udake nuṭ ca (u. sū. 4-636); p. 83 Bhāṣya block prints 4-196, page 85 taken as printed |
+| 86 | `Part II, page 3 [?])` → `Part II, page 2)` | SECOND-PASS Q1: Kannada p. 86 reads Ṛ. Saṃ. Bhāga II, pēju 2 |
+| 86 | `6th, 7th and 10th [?] Ṛks` → `6th, 9th and 10th Ṛks` | SECOND-PASS Q1: Kannada p. 86 reads 5, 6, 9, 10 neya ṛkkugaḷalliyū |
+| 91 | `Uṇ. Sū. 3-3[?]8 [?])` → `Uṇ. Sū. 6-308)` | SECOND-PASS Q1: Kannada p. 91 reads u. sū. 6-308 after the list khaṣpa śilpa … |
+| 98 | `पा. सू. ६-२-१०२ [?],` → `पा. सू. ६-२-११७,` | SECOND-PASS Q1: Kannada p. 98 reads (pā. sū. 6-2-117) after sormanasī ālomoṣasī |
+| 113 | `(Ni. 2-1[?])` → `(Ni. 3-9)` | SECOND-PASS Q1: Kannada p. 113 reads (ni. 3-9) after the twenty-eight wealth-words |
+| 114 | `(Ni. 3-8 [?])` → `(Ni. 3-8)` | SECOND-PASS Q2: Kannada p. 114 reads (ni. 3-8) for śarma |
+
+### 2026-12-07 second pass, batch e1-127_2.tsv
+| page | old → new | why |
+|---|---|---|
+| 114 | `Phiṭ-sūtra [number as printed "4-1[?]"])` → `Phiṭ-sūtra 82)` | SECOND-PASS Q1: Kannada p. 114 reads ēvādīnām antaḥ (phi. sū. 82) |
+| 133 | `(उ. सू. २-२२५ [?])` → `(उ. सू. २-२२५)` | SECOND-PASS Q2: Kannada p. 133 reads rāteḍaiḥ (u. sū. 2-225) |
+| 139 | `(*pratiṣṭutiḥ* [?]), (4)` → `(*pratiṣṭutiḥ*), (4)` | SECOND-PASS Q2: Kannada p. 139 reads (3) pratiṣṭutiḥ |
+| 155 | `प्रणेतन [?] गच्छेतां` → `प्रणेतन गच्छतां` | SECOND-PASS Q1: Kannada p. 155 reads saṃtevātaḥ praṇetana gacchatāṃ-samaṅgāniyajatraiḥ (word divided at a line end); Devanagari made with sp_sanskrit.py |
+| 155 | `praṇetana [?] gacchetāṃ` → `praṇetana gacchatāṃ` | SECOND-PASS Q1: IAST twin of q67; made with sp_sanskrit.py from Kannada gacchatāṃ |
+| 164 | `३-१-३-७ [?];` → `३-१-३-७;` | SECOND-PASS Q2: Kannada p. 164 reads āgamā anudāttāḥ (pā. sū. 3-1-3-7) |
+| 166 | `[?]-12-3;` → `2-12-3;` | SECOND-PASS Q1: Kannada p. 166 reads 2-12-3 ; 3-30-22 ; … |
+| 168 | `(पा. सू. ६-१-९७; printed "6-1-62" [?])` → `(पा. सू. ६-१-६७)` | SECOND-PASS Q1: Kannada p. 169 (the same quotation) reads atoguṇe (pā. sū. 6-1-67); 6-1-97 and 6-1-62 are not in the Kannada |
+| 184 | `(उ. सू. ४-१८८; printed here "14-628" [?])` → `(उ. सू. १४-६२८)` | SECOND-PASS Q1: Kannada p. 185 reads sarvadhātubhyo'sun (u. sū. 14-628); applied as printed, listed in open.tsv |
+| 200 | `(फि. सू. ८२ [?];` → `(फि. सू. ८२;` | SECOND-PASS Q2: Kannada p. 200 reads ēvādīnām antaḥ (phi. sū. 82) |
+| 202 | `"ata parī[?] gahi"-ending` → `"ataḥ pari jmannā gahi"-ending` | SECOND-PASS Q1: Kannada p. 202 reads atahparijmannāgahi ṛkkinavaregū; made with sp_sanskrit.py |
+| 202 | `(Ā. Sū. 6-4 [?]).` → `(Ā. Sū. 6-4).` | SECOND-PASS Q2: Kannada p. 202 reads ā. 6-4 |
+| 209 | `(Ni. 2-27 [?])` → `(Ni. 2-27)` | SECOND-PASS Q2: Kannada p. 209 reads (ni. 2-27) |
+| 218 | `पा. सू. ८-१-१९; printed "8-1-18" [?])` → `पा. सू. ८-१-१९)` | SECOND-PASS Q1: Kannada p. 218 prints pā. sū. 8-1-19 (āmantritasya); no 8-1-18 in the Kannada |
+| 233 | `परि. २३ [?], the first digit unclear)` → `परि. २३)` | SECOND-PASS Q2: Kannada p. 233 reads (pari. 23) |
+| 237 | `उ. सू. १-३७** [?] (the last digit unclear)` → `उ. सू. १-३७**` | SECOND-PASS Q2: Kannada p. 237 reads u. sū. 1-37 |
+| 240 | `पा. सू. १-१-५२ [?], the last digits unclear)` → `पा. सू. १-१-५३)` | SECOND-PASS Q1: Kannada p. 241 reads alontyasya (pā. sū. 1-1-53) |
+| 240 | `उ. सू. १-३७ [?], the last digit unclear)` → `उ. सू. १-३७)` | SECOND-PASS Q2: Kannada p. 242 reads mṛgayyādayaś ca (u. sū. 1-37) |
+| 243 | `धा. १९, … [?], the numbers unclear)` → `धा. १९, ६३-६७)` | SECOND-PASS Q1: Kannada p. 243 reads janī jṛṣ … (dhā 19, 63-67) |
+| 243 | `(धा. १९-६९ [?])` → `(धा. १९-६९)` | SECOND-PASS Q2: Kannada p. 243 reads dhā. 19-69 |
+| 243 | `पा. सू. ३-१-९७ [?], the last digit unclear)` → `पा. सू. ३-१-९७)` | SECOND-PASS Q2: Kannada p. 243 reads ṇyantādaco yat (pā. sū. 3-1-97) |
+| 246 | `नि. ७-१ [?] ।` → `नि. ७-१ ।` | SECOND-PASS Q2: Kannada p. 246 reads ni. 7-1 |
+| 246 | `ni. 7-1 [?] |` → `ni. 7-1 |` | SECOND-PASS Q2: Kannada p. 246 reads ni. 7-1 |
+| 246 | `(Nirukta 7-1 [?])` → `(Nirukta 7-1)` | SECOND-PASS Q2: Kannada p. 246 reads ni. 7-1 |
+| 248 | `(printed "५-७-३" [?], the` → `(printed "५-७-३", the` | SECOND-PASS Q2: Kannada p. 248 prose reads (5-7-3); p. 246 block reads 5-3-7 |
+| 252 | `पा. सू. ६-१-१८२ [?] ।` → `पा. सू. ६-१-१२२ ।` | SECOND-PASS Q1: Kannada p. 252 reads pā. sū. 6-1-122 |
+| 252 | `pā. sū. 6-1-182 [?] |` → `pā. sū. 6-1-122 |` | SECOND-PASS Q1: IAST twin of q96; Kannada p. 252 reads 6-1-122 |
+| 257 | `आ. ७-२ [?] ।` → `आ. ७-२ ।` | SECOND-PASS Q2: Kannada p. 257 reads ā. 7-2 |
+| 257 | `ā. 7-2 [?] |` → `ā. 7-2 |` | SECOND-PASS Q2: Kannada p. 257 reads ā. 7-2 |
+| 257 | `ref. "7-2" [?], the first digit unclear)` → `ref. "7-2")` | SECOND-PASS Q2: Kannada p. 258 reads (ā. sū. 7-2) |
+| 257 | `(Ā. Sū. 7-2 [?])` → `(Ā. Sū. 7-2)` | SECOND-PASS Q2: Kannada p. 258 reads (ā. sū. 7-2) |
+| 261 | `**7-2-6 [?]** (the first digit unclear)` → `**7-2-6**` | SECOND-PASS Q2: Kannada p. 261 reads maitrāyaṇīya saṃhitā 7-2-6 |
+| 261 | `(Ni. 2-23 [?], the numerals unclear)` → `(Ni. 2-23)` | SECOND-PASS Q2: Kannada p. 261 reads (ni. 2-23) |
+| 261 | `(उ. सू. २-२४१ [?], the bhāṣya` → `(उ. सू. २-२४१, the bhāṣya` | SECOND-PASS Q2: Kannada p. 262 reads (u. sū. 2-241) |
+| 266 | `उ. सू. ४-[?], the printed figures look like "५५८")` → `उ. सू. ४-५५८)` | SECOND-PASS Q1: Kannada p. 266 reads (u. sū. 4-558) |
+| 266 | `उ. सू. ५-[?], the figures unclear)` → `उ. सू. ५-७२२)` | SECOND-PASS Q1: Kannada p. 267 reads (u. sū. 5-722) |
+| 271 | `उ. सू. ४-६७ [?])` → `उ. सू. ४-६२८)` | SECOND-PASS Q1: Kannada p. 271 reads (u. sū. 4-628) |
+| 271 | `उ. सू. ४-६८ [?])` → `उ. सू. ४-६-७२)` | SECOND-PASS Q1: Kannada p. 271 reads (u. sū. 4-6-72); applied as printed, listed in open.tsv |
+| 271 | `उ. सू. ४-५०३ as printed [?])` → `उ. सू. ४-५०५)` | SECOND-PASS Q1: Kannada p. 272 reads (u. sū. 4-505) |
+| 274 | `"Ni. 3-9" as printed [?];` → `"Ni. 3-9" as printed;` | SECOND-PASS Q2: Kannada p. 273 reads ni. 3-9 |
+| 274 | `फि. सू. ५९ [?])` → `फि. सू. ५९)` | SECOND-PASS Q2: Kannada p. 275 reads (phi. sū. 59) |
+| 276 | `उ. सू. ३-१५२ [?])` → `उ. सू. ३-१५२)` | SECOND-PASS Q2: Kannada p. 276 Bhāṣya block reads u. sū. 3-152 |
+| 277 | `उ. सू. ३-४०२ [?];` → `उ. सू. ३-४०२;` | SECOND-PASS Q2: Kannada p. 277 reads (u. sū. 3-402) |
+| 279 | `उ. सू. २-१७० [?];` → `उ. सू. २-१७०;` | SECOND-PASS Q2: Kannada p. 279 reads (u. sū. 2-170) |
+| 281 | `(Ni. 2-21 [?], the first digit unclear)` → `(Ni. 2-21)` | SECOND-PASS Q2: Kannada p. 281 reads (ni. 2-21) |
+| 284 | `ऋ. सं. ८-६४-६ [?])` → `ऋ. सं. ८-७५-६)` | SECOND-PASS Q1: Kannada p. 284 reads ṛ. saṃ. 8-75-6 (vṛṣṇe codasva suṣṭutiṃ) |
+| 287 | `उ. सू. १-१४२ [?], the figures unclear)` → `उ. सू. १-१३७)` | SECOND-PASS Q1: Kannada p. 287 reads artistusu (u. sū. 1-137) |
+| 288 | `ऋ. सं. ८-६४-६ [?], the middle figures unclear)` → `ऋ. सं. ८-७५-६)` | SECOND-PASS Q1: Kannada p. 288 reads (ṛ. saṃ. 8-75-6) |
+| 293 | `उ. सू. १-१५४ [?], the last digit unclear;` → `उ. सू. १-१५४;` | SECOND-PASS Q2: Kannada p. 293 reads (u. sū. 1-154) |
+| 293 | `उ. सू. ४-६९१ [?];` → `उ. सू. ४-६३१;` | SECOND-PASS Q1: Kannada p. 294 reads (u. sū. 4-631) |
+| 296 | `(Ni. "3-7" as read [?], the digits small)` → `(Ni. 3-7)` | SECOND-PASS Q2: Kannada p. 296 reads (ni. 3-7) |
+| 305 | `उ. सू. ४-५४७ [?];` → `उ. सू. ४-५४७;` | SECOND-PASS Q2: Kannada p. 305 reads (u. sū. 4-547) |
+| 316 | `उ. सू. २-१२[?], the last digit unclear;` → `उ. सू. २-१८३;` | SECOND-PASS Q1: Kannada p. 316 reads (u. sū. 2-183) |
+| 316 | `उ. सू. २-३३[?])` → `उ. सू. २-२५१)` | SECOND-PASS Q1: Kannada p. 317 reads (u. sū. 2-251) |
+| 316 | `उ. सू. १-१३६[?], the figures unclear;` → `उ. सू. १-१३६;` | SECOND-PASS Q2: Kannada p. 317 prints (u. sū. 1.1-36): the digits 1-136 agree with the English, separators as the English has them |
+| 322 | `(Ni. "2-24" as read [?])` → `(Ni. 2-24)` | SECOND-PASS Q2: Kannada p. 322 reads (ni. 2-24) |
+| 322 | `(Ni. "3-9" as read [?])` → `(Ni. 3-9)` | SECOND-PASS Q2: Kannada p. 322 reads (ni. 3-9) |
+
+### 2026-12-07 second pass, batch e1-127_3.tsv
+| page | old → new | why |
+|---|---|---|
+| 240 | `पा. सू. ८-३-५९ [?], the print is blurred here)` → `पा. सू. ८-५-५१)` | SECOND-PASS Q1: Kannada p. 241 reads ādeśapratyayayoḥ (pā. sū. 8-5-51) at abibhyuṣā; applied as printed, listed in open.tsv |

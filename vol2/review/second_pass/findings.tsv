@@ -1,0 +1,125 @@
+page	kind	reader	place	as_found	proposed	basis	decision	log
+15	Q2	R1	[?] mark q1	धतुं [?] वि	धतुं वि	Kannada p. 15 has purubhujemamedhatuṃ viṣṇāpve in the quotation; mark was the old reader's doubt	applied	
+15	Q2	R1	[?] mark q2	medhatuṃ [?] 	medhatuṃ 	Kannada p. 15 has the same words; IAST twin of the Devanagari edit	applied	
+83	Q2	R1	[?] mark q15	ni. 2-23 [?] |	ni. 2-23 |	Kannada p. 83 prints ni. 2-23	applied	
+83	Q2	R1	[?] mark q16	(Nirukta 2-23 [?])	(Nirukta 2-23)	Kannada p. 83 prints ni. 2-23	applied	
+83	Q2	R1	[?] mark q17	(**क्वन्** [?])	(**क्वन्**)	Kannada p. 83 has kvan-mattayāntaḥ in the grammar line	applied	
+84	Q1	R1	[?] mark q18/q19/q20	Ṛ. Saṃ. 6-6[?]-1[?] [?].	Ṛ. Saṃ. 6-61-2.	Kannada p. 84 reads Ṛ. Saṃ. 6-61-2 after the Saraswati quotation	applied	
+85	Q1	R1	[?] mark q21	उ. सू. ४-१९६ [?])	उ. सू. ४-६३६)	Kannada p. 85 reads (Ṛ-dhātu) udake nuṭ ca (u. sū. 4-636); p. 83 Bhāṣya block prints 4-196, page 85 taken as printed	applied	
+86	Q1	R1	[?] mark q23	Part II, page 3 [?])	Part II, page 2)	Kannada p. 86 reads Ṛ. Saṃ. Bhāga II, pēju 2	applied	
+86	Q1	R1	[?] mark q24	6th, 7th and 10th [?] Ṛks	6th, 9th and 10th Ṛks	Kannada p. 86 reads 5, 6, 9, 10 neya ṛkkugaḷalliyū	applied	
+91	Q1	R1	[?] mark q27/q28	Uṇ. Sū. 3-3[?]8 [?])	Uṇ. Sū. 6-308)	Kannada p. 91 reads u. sū. 6-308 after the list khaṣpa śilpa …	applied	
+98	Q1	R1	[?] mark q32	पा. सू. ६-२-१०२ [?],	पा. सू. ६-२-११७,	Kannada p. 98 reads (pā. sū. 6-2-117) after sormanasī ālomoṣasī	applied	
+113	Q1	R1	[?] mark q36	(Ni. 2-1[?])	(Ni. 3-9)	Kannada p. 113 reads (ni. 3-9) after the twenty-eight wealth-words	applied	
+114	Q2	R1	[?] mark q37	(Ni. 3-8 [?])	(Ni. 3-8)	Kannada p. 114 reads (ni. 3-8) for śarma	applied	
+114	Q1	R1	[?] mark q38	Phiṭ-sūtra [number as printed "4-1[?]"])	Phiṭ-sūtra 82)	Kannada p. 114 reads ēvādīnām antaḥ (phi. sū. 82)	applied	
+133	Q2	R1	[?] mark q51	(उ. सू. २-२२५ [?])	(उ. सू. २-२२५)	Kannada p. 133 reads rāteḍaiḥ (u. sū. 2-225)	applied	
+139	Q2	R1	[?] mark q55	(*pratiṣṭutiḥ* [?]), (4)	(*pratiṣṭutiḥ*), (4)	Kannada p. 139 reads (3) pratiṣṭutiḥ	applied	
+155	Q1	R1	[?] mark q67	प्रणेतन [?] गच्छेतां	प्रणेतन गच्छतां	Kannada p. 155 reads saṃtevātaḥ praṇetana gacchatāṃ-samaṅgāniyajatraiḥ (word divided at a line end); Devanagari made with sp_sanskrit.py	applied	
+155	Q1	R1	[?] mark q68	praṇetana [?] gacchetāṃ	praṇetana gacchatāṃ	IAST twin of q67; made with sp_sanskrit.py from Kannada gacchatāṃ	applied	
+164	Q2	R1	[?] mark q69	३-१-३-७ [?];	३-१-३-७;	Kannada p. 164 reads āgamā anudāttāḥ (pā. sū. 3-1-3-7)	applied	
+166	Q1	R1	[?] mark q70	[?]-12-3;	2-12-3;	Kannada p. 166 reads 2-12-3 ; 3-30-22 ; …	applied	
+168	Q1	R1	[?] mark q71	(पा. सू. ६-१-९७; printed "6-1-62" [?])	(पा. सू. ६-१-६७)	Kannada p. 169 (the same quotation) reads atoguṇe (pā. sū. 6-1-67); 6-1-97 and 6-1-62 are not in the Kannada	applied	
+184	Q1	R1	[?] mark q75	(उ. सू. ४-१८८; printed here "14-628" [?])	(उ. सू. १४-६२८)	Kannada p. 185 reads sarvadhātubhyo'sun (u. sū. 14-628); applied as printed, listed in open.tsv	applied	
+200	Q2	R1	[?] mark q78	(फि. सू. ८२ [?];	(फि. सू. ८२;	Kannada p. 200 reads ēvādīnām antaḥ (phi. sū. 82)	applied	
+202	Q1	R1	[?] mark q79	"ata parī[?] gahi"-ending	"ataḥ pari jmannā gahi"-ending	Kannada p. 202 reads atahparijmannāgahi ṛkkinavaregū; made with sp_sanskrit.py	applied	
+202	Q2	R1	[?] mark q80	(Ā. Sū. 6-4 [?]).	(Ā. Sū. 6-4).	Kannada p. 202 reads ā. 6-4	applied	
+209	Q2	R1	[?] mark q81	(Ni. 2-27 [?])	(Ni. 2-27)	Kannada p. 209 reads (ni. 2-27)	applied	
+218	Q1	R1	[?] mark q82	पा. सू. ८-१-१९; printed "8-1-18" [?])	पा. सू. ८-१-१९)	Kannada p. 218 prints pā. sū. 8-1-19 (āmantritasya); no 8-1-18 in the Kannada	applied	
+233	Q2	R1	[?] mark q83	परि. २३ [?], the first digit unclear)	परि. २३)	Kannada p. 233 reads (pari. 23)	applied	
+237	Q2	R1	[?] mark q84	उ. सू. १-३७** [?] (the last digit unclear)	उ. सू. १-३७**	Kannada p. 237 reads u. sū. 1-37	applied	
+240	Q1	R1	[?] mark q85	पा. सू. १-१-५२ [?], the last digits unclear)	पा. सू. १-१-५३)	Kannada p. 241 reads alontyasya (pā. sū. 1-1-53)	applied	
+240	Q1	R1	[?] mark q86	पा. सू. ८-३-५९ [?], the print is blurred)	पा. सू. ८-५-५१)	Kannada p. 241 reads ādeśapratyayayoḥ (pā. sū. 8-5-51) at abibhyuṣā; applied as printed, listed in open.tsv	applied	
+240	Q2	R1	[?] mark q87	उ. सू. १-३७ [?], the last digit unclear)	उ. सू. १-३७)	Kannada p. 242 reads mṛgayyādayaś ca (u. sū. 1-37)	applied	
+243	Q1	R1	[?] mark q88	धा. १९, … [?], the numbers unclear)	धा. १९, ६३-६७)	Kannada p. 243 reads janī jṛṣ … (dhā 19, 63-67)	applied	
+243	Q2	R1	[?] mark q89	(धा. १९-६९ [?])	(धा. १९-६९)	Kannada p. 243 reads dhā. 19-69	applied	
+243	Q2	R1	[?] mark q90	पा. सू. ३-१-९७ [?], the last digit unclear)	पा. सू. ३-१-९७)	Kannada p. 243 reads ṇyantādaco yat (pā. sū. 3-1-97)	applied	
+246	Q2	R1	[?] mark q92	नि. ७-१ [?] ।	नि. ७-१ ।	Kannada p. 246 reads ni. 7-1	applied	
+246	Q2	R1	[?] mark q93	ni. 7-1 [?] |	ni. 7-1 |	Kannada p. 246 reads ni. 7-1	applied	
+246	Q2	R1	[?] mark q94	(Nirukta 7-1 [?])	(Nirukta 7-1)	Kannada p. 246 reads ni. 7-1	applied	
+248	Q2	R1	[?] mark q95	(printed "५-७-३" [?], the	(printed "५-७-३", the	Kannada p. 248 prose reads (5-7-3); p. 246 block reads 5-3-7	applied	
+252	Q1	R1	[?] mark q96	पा. सू. ६-१-१८२ [?] ।	पा. सू. ६-१-१२२ ।	Kannada p. 252 reads pā. sū. 6-1-122	applied	
+252	Q1	R1	[?] mark q97	pā. sū. 6-1-182 [?] |	pā. sū. 6-1-122 |	IAST twin of q96; Kannada p. 252 reads 6-1-122	applied	
+257	Q2	R1	[?] mark q98	आ. ७-२ [?] ।	आ. ७-२ ।	Kannada p. 257 reads ā. 7-2	applied	
+257	Q2	R1	[?] mark q99	ā. 7-2 [?] |	ā. 7-2 |	Kannada p. 257 reads ā. 7-2	applied	
+257	Q2	R1	[?] mark q100	ref. "7-2" [?], the first digit unclear)	ref. "7-2")	Kannada p. 258 reads (ā. sū. 7-2)	applied	
+257	Q2	R1	[?] mark q101	(Ā. Sū. 7-2 [?])	(Ā. Sū. 7-2)	Kannada p. 258 reads (ā. sū. 7-2)	applied	
+261	Q2	R1	[?] mark q102	**7-2-6 [?]** (the first digit unclear)	**7-2-6**	Kannada p. 261 reads maitrāyaṇīya saṃhitā 7-2-6	applied	
+261	Q2	R1	[?] mark q103	(Ni. 2-23 [?], the numerals unclear)	(Ni. 2-23)	Kannada p. 261 reads (ni. 2-23)	applied	
+261	Q2	R1	[?] mark q104	(उ. सू. २-२४१ [?], the bhāṣya	(उ. सू. २-२४१, the bhāṣya	Kannada p. 262 reads (u. sū. 2-241)	applied	
+266	Q1	R1	[?] mark q105	उ. सू. ४-[?], the printed figures look like "५५८")	उ. सू. ४-५५८)	Kannada p. 266 reads (u. sū. 4-558)	applied	
+266	Q1	R1	[?] mark q106	उ. सू. ५-[?], the figures unclear)	उ. सू. ५-७२२)	Kannada p. 267 reads (u. sū. 5-722)	applied	
+271	Q1	R1	[?] mark q107	उ. सू. ४-६७ [?])	उ. सू. ४-६२८)	Kannada p. 271 reads (u. sū. 4-628)	applied	
+271	Q1	R1	[?] mark q108	उ. सू. ४-६८ [?])	उ. सू. ४-६-७२)	Kannada p. 271 reads (u. sū. 4-6-72); applied as printed, listed in open.tsv	applied	
+271	Q1	R1	[?] mark q109	उ. सू. ४-५०३ as printed [?])	उ. सू. ४-५०५)	Kannada p. 272 reads (u. sū. 4-505)	applied	
+274	Q2	R1	[?] mark q110	"Ni. 3-9" as printed [?];	"Ni. 3-9" as printed;	Kannada p. 273 reads ni. 3-9	applied	
+274	Q2	R1	[?] mark q111	फि. सू. ५९ [?])	फि. सू. ५९)	Kannada p. 275 reads (phi. sū. 59)	applied	
+276	Q2	R1	[?] mark q112	उ. सू. ३-१५२ [?])	उ. सू. ३-१५२)	Kannada p. 276 Bhāṣya block reads u. sū. 3-152	applied	
+277	Q2	R1	[?] mark q113	उ. सू. ३-४०२ [?];	उ. सू. ३-४०२;	Kannada p. 277 reads (u. sū. 3-402)	applied	
+279	Q2	R1	[?] mark q114	उ. सू. २-१७० [?];	उ. सू. २-१७०;	Kannada p. 279 reads (u. sū. 2-170)	applied	
+281	Q2	R1	[?] mark q115	(Ni. 2-21 [?], the first digit unclear)	(Ni. 2-21)	Kannada p. 281 reads (ni. 2-21)	applied	
+284	Q1	R1	[?] mark q116	ऋ. सं. ८-६४-६ [?])	ऋ. सं. ८-७५-६)	Kannada p. 284 reads ṛ. saṃ. 8-75-6 (vṛṣṇe codasva suṣṭutiṃ)	applied	
+287	Q1	R1	[?] mark q117	उ. सू. १-१४२ [?], the figures unclear)	उ. सू. १-१३७)	Kannada p. 287 reads artistusu (u. sū. 1-137)	applied	
+288	Q1	R1	[?] mark q118	ऋ. सं. ८-६४-६ [?], the middle figures unclear)	ऋ. सं. ८-७५-६)	Kannada p. 288 reads (ṛ. saṃ. 8-75-6)	applied	
+293	Q2	R1	[?] mark q119	उ. सू. १-१५४ [?], the last digit unclear;	उ. सू. १-१५४;	Kannada p. 293 reads (u. sū. 1-154)	applied	
+293	Q1	R1	[?] mark q120	उ. सू. ४-६९१ [?];	उ. सू. ४-६३१;	Kannada p. 294 reads (u. sū. 4-631)	applied	
+296	Q2	R1	[?] mark q121	(Ni. "3-7" as read [?], the digits small)	(Ni. 3-7)	Kannada p. 296 reads (ni. 3-7)	applied	
+305	Q2	R1	[?] mark q122	उ. सू. ४-५४७ [?];	उ. सू. ४-५४७;	Kannada p. 305 reads (u. sū. 4-547)	applied	
+316	Q1	R1	[?] mark q123	उ. सू. २-१२[?], the last digit unclear;	उ. सू. २-१८३;	Kannada p. 316 reads (u. sū. 2-183)	applied	
+316	Q1	R1	[?] mark q124	उ. सू. २-३३[?])	उ. सू. २-२५१)	Kannada p. 317 reads (u. sū. 2-251)	applied	
+316	Q2	R1	[?] mark q125	उ. सू. १-१३६[?], the figures unclear;	उ. सू. १-१३६;	Kannada p. 317 prints (u. sū. 1.1-36): the digits 1-136 agree with the English, separators as the English has them	applied	
+322	Q2	R1	[?] mark q126	(Ni. "2-24" as read [?])	(Ni. 2-24)	Kannada p. 322 reads (ni. 2-24)	applied	
+322	Q2	R1	[?] mark q127	(Ni. "3-9" as read [?])	(Ni. 3-9)	Kannada p. 322 reads (ni. 3-9)	applied	
+31	Q2	R1	[?] mark q3: Aitareya Āraṇyaka quotation "Brahman, the all-pervading [?]"	all-pervading [?]	(mark kept)	Kannada p. 31 has tatamam (ತತಮಂ) with no Kannada gloss; sense of the English word not settled by the Kannada	kept	
+33	Q2	R1	[?] mark q4: Nirukta quotation, Devanagari	ibhrūtrūṇāṃ [?]	(mark kept)	Kannada pp. 31 and 33 read ಇಞ್ಚಿತೂಣಾಂ (not a word the English matches); English has ibhrūtrūṇām	kept	
+33	Q2	R1	[?] mark q5: Nirukta quotation, IAST	ibhrūtrūṇāṃ [?]	(mark kept)	Kannada pp. 31 and 33 read ಇಞ್ಚಿತೂಣಾಂ; English has ibhrūtrūṇām; twin of q4	kept	
+35	Q2	R1	[?] mark q6: Gloss line "not attempted with confidence" [?]	[?] after remark	(mark kept)	Translator remark, not in the Kannada; left for cleanup_remarks.py	kept	
+80	Q2	R1	[?] mark q14: sūtra "bahulam uttarapadādiḥ, as printed [?]"	बहुलमुत्तरपदादिः [?]	(mark kept)	Kannada p. 80 reads parādiś candasi bahulam (ಪರಾದಿಶ್ಚಂದಸಿ ಬಹುಲಂ), a different form; spelling candasi doubtful, so English kept	kept	
+91	Q2	R1	[?] mark q26: Uṇādi root list ṛ-ṣap-śilp-śap-bāp-rūpa-parṣa [?]	…parṣa [?]	(mark kept)	Kannada p. 91 reads khaṣpa śilpa śaṣṭa bāṣpa rūpa parpa talpāḥ, differing from the English list; not settled	kept	
+106	Q2	R1	[?] mark q35: Uṇādi list ṛjrendrāgra … mālāḥ [?]	…nvera-mālāḥ [?]	(mark kept)	Kannada p. 107 reads ṛjendrāgra vajra vipra kubra cubra kṣura khura bhadrogra bhera chela śukra śukla gaurava nnera mālāḥ (u. sū. 2-186); list and sūtra number differ from the English; not settled	kept	
+119	Q2	R1	[?] mark q42: sūtra hṛgrahor bhaś chandasi (pā. sū. 8-2-32 [?])	८-२-३२ [?]	(mark kept)	Kannada p. 119 names the sūtra without a number	kept	
+132	Q2	R1	[?] mark q48: Ānandatīrtha verse, Devanagari	हरिणाकर्षं हितो वितः [?]	(mark kept)	Kannada p. 132 reads ಹರಿಣರ್ಕ್ಸಂಹಿತೋದಿತಃ (not a word); English has hariṇākarṣaṃ hito vitaḥ	kept	
+132	Q2	R1	[?] mark q49: Ānandatīrtha verse, IAST	hariṇākarṣaṃ hito vitaḥ [?]	(mark kept)	Kannada p. 132 reads ಹರಿಣರ್ಕ್ಸಂಹಿತೋದಿತಃ; twin of q48	kept	
+139	Q2	R1	[?] mark q56: viṣṭuti name sūrmī [?]	सूर्मी [?]	(mark kept)	Kannada p. 139 reads ಸೂರ್ಮಾ and p. 146 ಸೂರ್ಯಾ, neither equals sūrmī; not settled	kept	
+146	Q2	R1	[?] mark q59: viṣṭuti names list, pratiṣṭuti / pariṣṭuti [?]	pratiṣṭutiḥ / pariṣṭuti [?]	(mark kept)	Kannada p. 146 prints ಪ್ರತಿಷ್ಠುತಿಃ; the form pariṣṭuti is not in the Kannada; not settled	kept	
+146	Q2	R1	[?] mark q60: viṣṭuti names list, pratiṣṭuti / pariṣṭuti [?]	प्रतिष्टुतिः / परिष्टुति [?]	(mark kept)	same as q59, Devanagari twin	kept	
+146	Q2	R1	[?] mark q61: table row (3) pratiṣṭuti / pariṣṭuti [?]	pratiṣṭuti / pariṣṭuti [?]	(mark kept)	Kannada p. 146 prints ಪ್ರತಿಷ್ಠುತಿಃ; not settled	kept	
+146	Q2	R1	[?] mark q62: table row (4) sūrmī [?]	sūrmī [?]	(mark kept)	Kannada p. 146 prints ಸೂರ್ಯಾ; not settled	kept	
+150	Q2	R1	[?] mark q63: Bhāṣya quotation, Devanagari	प्राग्[?]शरात्रात्	(mark kept)	Kannada p. 150 reads ಪ್ರಾಗ್ನಶರಾತ್ರಾತ್ (not a word); English has a gap	kept	
+150	Q2	R1	[?] mark q64: Bhāṣya quotation, IAST	prāg[?]-śarātrāt	(mark kept)	Kannada p. 150 reads ಪ್ರಾಗ್ನಶರಾತ್ರಾತ್; twin of q63	kept	
+244	Q2	R1	[?] mark q91: sūtra kamer ṇiṅ (pā. sū. 3-1-30 [?], the print blurred)	३-१-३० [?]	(mark kept)	Kannada p. 243 block reads pā. sū. 3-1-30 but the prose on p. 245 reads (pā. sū. 3-1-55) for the same sūtra; which one the English renders is not certain	kept	
+48	Q2	R1	[?] mark q7: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+51	Q2	R1	[?] mark q8: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+67	Q2	R1	[?] mark q9: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+69	Q2	R1	[?] mark q10: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+70	Q2	R1	[?] mark q11: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+72	Q2	R1	[?] mark q12: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+73	Q2	R1	[?] mark q13: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+86	Q2	R1	[?] mark q22: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+90	Q2	R1	[?] mark q25: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+92	Q2	R1	[?] mark q29: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+97	Q2	R1	[?] mark q30: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+98	Q2	R1	[?] mark q31: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+105	Q2	R1	[?] mark q33: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+106	Q2	R1	[?] mark q34: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+115	Q2	R1	[?] mark q39: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+118	Q2	R1	[?] mark q40: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+119	Q2	R1	[?] mark q41: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+123	Q2	R1	[?] mark q43: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+124	Q2	R1	[?] mark q44: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+125	Q2	R1	[?] mark q45: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+127	Q2	R1	[?] mark q46: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+131	Q2	R1	[?] mark q47: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+133	Q2	R1	[?] mark q50: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+136	Q2	R1	[?] mark q52: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+139	Q2	R1	[?] mark q53: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+139	Q2	R1	[?] mark q54: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+146	Q2	R1	[?] mark q57: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+146	Q2	R1	[?] mark q58: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+154	Q2	R1	[?] mark q65: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+155	Q2	R1	[?] mark q66: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+173	Q2	R1	[?] mark q72: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+180	Q2	R1	[?] mark q73: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+184	Q2	R1	[?] mark q74: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+188	Q2	R1	[?] mark q76: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+194	Q2	R1	[?] mark q77: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
