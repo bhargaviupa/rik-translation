@@ -6367,4 +6367,134 @@ Everyone wishes, let this come to me. Then when the word mam is a prefixed word,
 <!-- P3502103 -->
 He explains in the form of its meaning the remaining fourth quarter. The root vid should be taken here in the sense of obtaining. The meaning is: let no contempt of any kind come to you from any side.
 
-**Progress note:** Done through PDF page 294
+<!-- done W0059 (PDF pp. 294-299) -->
+<!-- P3502104 -->
+गृत्समदमभ्युत्थितं कपिंजलोऽभिवाशे तदभिवादिन्ये- षर्ग्भवति ॥ (*gṛtsamadamabhyutthitaṃ kapiñjalo 'bhivāśe tadabhivādinye- ṣargbhavati ‖*) Gritsamada, risen to his purpose, the kapinjala bird cries out; this verse tells of that. (4)
+
+<!-- P3502105 -->
+To establish that the kapinjala is a bird, he gives an introduction for citing the scriptural authority. Gritsamada was a great sage. He set out with the aim of obtaining some benefit by praise. Seeing him so engaged, the bird called kapinjala made a sound again and again, and by sounding indicated that he would succeed. The Rigvedic mantra that follows makes this clear.
+
+<!-- P3502106 -->
+कनिक्रज्जनुषं प्रब्रुवाण इयर्ति वाचमरितेव नावं । (*kanikrajjanuṣaṃ prabruvāṇa iyarti vācamariteva nāvaṃ |*) Crying out again and again, proclaiming its birth, it sends forth its voice like a rower his boat. सुमुंगलश्च शकुने भवासॆ मा त्वा का चिदभिभा विश्व्य विदत् ॥ (*sumuṅgalaśca śakune bhavāsè mā tvā kā cidabhibhā viśvya vidat ‖*) O bird, be very auspicious; let no harm from any side find you. (1)
+
+<!-- P3502107 -->
+The kapinjala bird, sounding again and again and indicating beforehand what is to come, urges on its sound as a boatman gives a signal to move the boat. O kapinjala bird, may you have good fortune. Let no kind of calamity approach you from any direction.
+
+<!-- P3502108 -->
+For the three verses in this hymn and the three verses in the next hymn, Indra in the form of the kapinjala is said to be the deity. Although the word kapinjala is not indicated in these verses, the Anukramani says that Indra in the form of the kapinjala is the deity. The kapinjala is a bird; in English it is called the Francoline partridge or hozel-cock. The word kapinjala does not occur in the Rigveda. In the other Vedas, that is, in the Taittiriya Samhita 2-5-1-1; 5-5-16-1; the Maitrayani Samhita 3-14-1; the Kathaka Samhita 12-10; the Vajasaneyi Samhita 24-20,38; the Shatapatha Brahmana 1-6-2-3; 5-5-4-4; 13-5-1-13; the Jaiminiya Brahmana 1-144-2 and other places, the kapinjala bird is mentioned.
+
+<!-- P3502109 -->
+When Yaska explains the similes called arthopama and luptopama, he says of the kapinjala bird: कपिंजलः कपिरिव जीर्णः कपिरिव जवते ईषत्पिंगलो वा गमनीयं शब्दं पिंजयेतीति वा ॥ (*kapiñjalaḥ kapiriva jīrṇaḥ kapiriva javate īṣatpiṅgalo vā gamanīyaṃ śabdaṃ piñjayetīti vā ‖*) The kapinjala is worn like a monkey, or it moves swiftly like a monkey, or it is slightly tawny, or it makes an agreeable sound ring out.
+
+<!-- P3502110 -->
+(Ni. 3-18)
+
+<!-- P3502111 -->
+That is, the etymology is given that the bird called kapinjala gets its name either because its body looks worn like that of a monkey, or because it has a dull yellow color like a monkey, or because it makes a good, that is auspicious, sweet sound.
+
+<!-- P3502112 -->
+It is well known that if the kapinjala bird sounds (cries) in the southern direction it is a good omen. Therefore the sage Gritsamada prays to the kapinjala bird (Indra in the form of the kapinjala) that no kind of calamity may come to him and that there may be good fortune in all directions.
+
+<!-- P3502113 -->
+भद्रं वद दक्षिणतो भद्रमुत्तरतो वद । (*bhadraṃ vada dakṣiṇato bhadramuttarato vada |*) Speak what is auspicious from the south, speak what is auspicious from the north. भद्रं पुरस्तान्नो वद भद्रं पश्चात्कपिंजल ॥ (*bhadraṃ purastānno vada bhadraṃ paścātkapiñjala ‖*) Speak what is auspicious for us from the front, and what is auspicious from behind, O kapinjala.
+
+<!-- P3502114 -->
+This mantra is stated in the Parishishta, that is, among the khila mantras. O kapinjala bird, being in the southern direction speak an auspicious omen; likewise speak only an auspicious omen in the northern direction, in front of us and behind. Thus the sage Gritsamada prays to the kapinjala bird.
+
+<!-- P3502115 -->
+For this verse Yaska gives an etymology.
+
+<!-- P3502116 -->
+नैक्रंदीज्जन्म प्रब्रुवाणो यथास्य शब्धस्तथा नावेरयति वाचमिमारयितेव नावं सुमुंगलश्च शकुसे भव कल्याण मंगलः । (*naikrandījjanma prabruvāṇo yathāsya śabdhastathā nāverayati vācamimārayiteva nāvaṃ sumuṅgalaśca śakuse bhava kalyāṇa maṅgalaḥ |*) It cried out, proclaiming its birth; as its sound is, so it sends forth speech like a rower his boat; O bird, be very auspicious, of auspicious fortune. Mangala is from the root gir in the sense of praising **NOTE** गिरत्य- र्थानिति वा । (*giratya- rthāniti vā |*) or because it swallows evils. अंगल मंगवत् । (*aṅgala maṅgavat |*) Angala is like a limb. मज्जयति पापकमिति नैरुक्ताः । (*majjayati pāpakamiti nairuktāḥ |*) It cleanses away sin, say the etymologists. मां गच्छॆत्विति वा । (*māṃ gacchètviti vā |*) Or, let it come to me. मा च त्वा काचिदभिभूतिः सर्वतो विदत् ॥ (*mā ca tvā kācidabhibhūtiḥ sarvato vidat ‖*) And let no calamity find you on any side. (Ni. 9-4)
+
+<!-- P3502117 -->
+O shakuna bird, sounding again and again, you indicate by your voice the future event that is to come, as a boatman urges on a boat. May you have good fortune; having explained the principal meaning thus, he explains the component meanings of some words.
+
+<!-- P3502118 -->
+Sumangalah: कल्याणमंगलः । (*kalyāṇamaṅgalaḥ |*) possessed of auspicious fortune, that is, endowed with excellent auspiciousness. मंगलं गिरते गृणात्यर्थे (*maṅgalaṃ girate gṛṇātyarthe*) Mangala is from gir, in the sense of praising; गिरत्यर्थानिति वा । (*giratyarthāniti vā |*) or because it swallows evils. Since it indicates the subject of praise in the present time it is called mangala; or since it destroys evils it is called mangala. Or, if the letter m at the end of the word angalam is transposed and used at the beginning, the form angala becomes mangala. For the word angalam the meaning can also be given that auspiciousness comes through auspicious things such as curds, honey and unbroken rice grains. Or मज्जयति पापकमिति नैरुक्ताः । (*majjayati pāpakamiti nairuktāḥ |*) it cleanses away sin, say the etymologists: the authors of the etymologies say it is called mangala because it submerges and destroys sins. Or मां गच्छॆत्विति वा । (*māṃ gacchètviti vā |*) or let it come to me: he explains that the word mangala may be formed from the sentence mam gacchatu, meaning let some good thing (wealth) come and reach me.
+
+<!-- P3502119 -->
+कनिक्रदत् जनुषं प्रब्रुवाणः नावं अरितेव वाचं (*kanikradat januṣaṃ prabruvāṇaḥ nāvaṃ ariteva vācaṃ*) Crying out, proclaiming its birth, like a rower his boat, its voice iyarti, sends forth: this kapinjala bird (or shakuna bird) keeps sounding again and again. As a boatman, when he rows the boat, pushes again and again, that is, urges it forward, so this kapinjala bird, by sounding again and again, urges, that is makes known, what is to come in the future. The first half of this verse is paroksha, that is, indirect: it imagines the bird to be elsewhere, not in front of him, and describes what it is doing. In the second half he imagines the bird to be before him, addresses it and describes a conversation with it, so the second half is said to be pratyaksha, direct.
+
+<!-- P3502120 -->
+शकुने (त्वं) सुमुंगलश्च भवासि । (*śakune (tvaṃ) sumuṅgalaśca bhavāsi |*) O bird, you are very auspicious. का चिदभिभा त्वा विश्वाय्य मा (*kā cidabhibhā tvā viśvāyya mā*) Let no calamity from any side, ma vidhat, attend you. शकुने त्वं प्रकृष्टकल्याणः भवासि । (*śakune tvaṃ prakṛṣṭakalyāṇaḥ bhavāsi |*) O bird, you are of excellent auspiciousness. किंच कोऽप्यभिभवः त्वा सर्वासु दिक्षु मा प्रापत् ॥ (*kiñca ko 'pyabhibhavaḥ tvā sarvāsu dikṣu mā prāpat ‖*) Moreover, let no calamity reach you in any direction.
+
+<!-- P3502121 -->
+O shakuna bird, be endowed with excellent good fortune (auspiciousness), and let no kind of calamity approach you in any direction: this wish is expressed here.
+
+<!-- P3502122 -->
+The Parishishta mantras that relate to this hymn and the hymns that follow are explained at the end of this mandala.
+
+<!-- P3502123 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the fourth khanda is concluded.
+
+<!-- P3502124 -->
+Now the fifth khanda
+
+<!-- P3502125 -->
+The fifth section follows
+
+<!-- P3502126 -->
+भद्रं वद दक्षिणतो भद्रमुत्तरतो वद भद्र पुरस्तान्नो वद भद्रं पश्चात्कपिंजल॥ (*bhadraṃ vada dakṣiṇato bhadramuttarato vada bhadra purastānno vada bhadraṃ paścātkapiñjala‖*) Speak what is auspicious from the south, speak what is auspicious from the north, speak what is auspicious for us from the front, and what is auspicious from behind, O kapinjala. (Khailike Sukte 3-1) इति सा निगद व्याख्याता (*iti sā nigada vyākhyātā*) That verse is explained by its text alone. गृत्समदो गृत्सो मदनो गृत्स इति मेधाविनाम गृणातेः स्तुतिकर्मणो (*gṛtsamado gṛtso madano gṛtsa iti medhāvināma gṛṇāteḥ stutikarmaṇo*) Gritsamada: gritsa and madana; gritsa is a name for the wise, from the root gri, in the sense of praising. मंडूका मज्जूका मज्जनान्मदतेर्वा मोदति कर्मणो मंदतेर्वा तृप्तिकर्मणो (*maṇḍūkā majjūkā majjanānmadatervā modati karmaṇo mandatervā tṛptikarmaṇo*) Mandukas are majjukas, from bathing, or from the root mad in the sense of rejoicing, or from mand in the sense of being satisfied. मंडयतेरिति वैयाकरणा (*maṇḍayateriti vaiyākaraṇā*) From mandayati, say the grammarians. मंड एषामोक इति वा मंडो मुदेर्वा मुदेर्वा तेषामेषा भवति ॥ (*maṇḍa eṣāmoka iti vā maṇḍo mudervā mudervā teṣāmeṣā bhavati ‖*) Or manda is their home, oka; manda is from mad or from mud; of them there is this verse. (5)
+
+<!-- P3502127 -->
+भद्रं वद दक्षिणतो भद्रमुत्तरतो वद । (*bhadraṃ vada dakṣiṇato bhadramuttarato vada |*) Speak what is auspicious from the south, speak what is auspicious from the north. भद्रं पुर स्तान्नो वद भद्रपश्चात्कपिंजल । (*bhadraṃ pura stānno vada bhadrapaścātkapiñjala |*) Speak what is auspicious for us from the front and from behind, O kapinjala. इति सा निगदव्याख्याता ॥ (*iti sā nigadavyākhyātā ‖*) That verse is explained by its text alone.
+
+<!-- P3502128 -->
+If the bird cries in some directions it is good; if it cries in some directions it is ill. Therefore auspiciousness is begged for. Since all the words in the mantra have well-known meanings, nigadavyakhyata, explained by the text alone, means that it is explained simply by being recited. The purport is: O kapinjala, in whichever direction you cry, tell us only what is for our good.
+
+<!-- P3502129 -->
+गृत्समदो गृत्स मदनः । (*gṛtsamado gṛtsa madanaḥ |*) Gritsamada is gritsa and madana. गृत्स इति मेधाविनामु गृणातेः स्तुतिकर्मणः ॥ (*gṛtsa iti medhāvināmu gṛṇāteḥ stutikarmaṇaḥ ‖*) Gritsa is a name for the wise, from the root gri, in the sense of praising.
+
+<!-- P3502130 -->
+He shows the derivation of the word gritsamada. गृत्सश्चासौ मदनश्च गृत्समदनः (*gṛtsaścāsau madanaśca gṛtsamadanaḥ*) He who is gritsa and also madana is gritsamadana. The word gritsa is formed from the root gri, which gives the sense of praising; it means one who is wise. Madana is formed from the root mad, meaning joy; it means one who is always joyful. The sage who is glad and wise has come to be named Gritsamada.
+
+<!-- P3502131 -->
+मंडूकाः मंजूकाः । (*maṇḍūkāḥ mañjūkāḥ |*) Mandukas are manjukas. मंजनान्मद तेवा मोदतिक र्मणो मंदतेर्वा तृप्तिकर्मणः ॥ (*mañjanānmada tevā modatika rmaṇo mandatervā tṛptikarmaṇaḥ ‖*) From bathing, or from the root mad in the sense of rejoicing, or from mand in the sense of being satisfied.
+
+<!-- P3502132 -->
+He shows the etymology of the word manduka. First he shows the etymology through a synonym. What is manduka is manjuka. It is manjuka from the act of bathing, since the frog is always submerged in water. Or the word comes from the root mad; they are those who are always happy. Or, since they are always contented while in water, it is formed from the root madi in the sense of satisfaction. Whichever derivation is given, the suffix uka is added to the respective roots and the base takes the substitute manda by nipata, and so the word is established.
+
+<!-- P3502133 -->
+मंडयतेरिति वैयाकरणाः ॥ (*maṇḍayateriti vaiyākaraṇāḥ ‖*) From mandayati, say the grammarians.
+
+<!-- P3502134 -->
+In the opinion of the grammarians it is established by adding the suffix uran to the root madi, in the sense of adorning. Brahma has created frogs adorned; because they are variegated with many lines on their bodies, they are adorned.
+
+<!-- P3502135 -->
+मंड निषावोक इति वा ॥ (*maṇḍa niṣāvoka iti vā ‖*) Or manda is the water, and oka its home.
+
+<!-- P3502136 -->
+Or the word manduka is formed from the words manda and oka. Manda means water. Oka means place. Those that have water itself as their dwelling place are mandukas. By Vedic usage a transposition of letters occurs.
+
+<!-- P3502137 -->
+मंडो मदेर्वा मुदेर्वा । (*maṇḍo madervā mudervā |*) Manda is from mad or from mud. तेषामेषा भवति ॥ (*teṣāmeṣā bhavati ‖*) Of them there is this verse. (5)
+
+<!-- P3502138 -->
+He shows the derivation of the word manda. From the root madi, in the sense of joy, the form manda arises by the suffix ka. Or this form arises from the root mud. By Vedic usage a transposition of letters must be admitted in all such instances. The Rigvedic mantra that follows tells of the principal praise of the frogs.
+
+<!-- P3502139 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the fifth khanda is concluded.
+
+<!-- P3502140 -->
+Now the sixth khanda; the sixth section follows
+
+<!-- P3502141 -->
+संवत्सरं शशयाना ब्राह्मणा व्रतचारिणः। (*saṃvatsaraṃ śaśayānā brāhmaṇā vratacāriṇaḥ|*) Lying still for a year, like brahmins keeping a vow, वाचं पर्जन्य जिन्वतां प्र मंडूका अवादिषुः। (*vācaṃ parjanya jinvatāṃ pra maṇḍūkā avādiṣuḥ|*) the frogs have raised their voice that gladdens Parjanya. (Ru-Se-7-103-1) **NOTE** संवत्सरं शिश्याना ब्राह्मणा व्रतचारिणो ब्रुवाणा (*saṃvatsaraṃ śiśyānā brāhmaṇā vratacāriṇo bruvāṇā*) Lying for a year, brahmins keeping a vow, speaking; अपि वोपमूर्थे स्याद्ब्राह्मणा इव व्रतचारिणा इति (*api vopamūrthe syādbrāhmaṇā iva vratacāriṇā iti*) or it may be in the sense of a simile: like brahmins keeping a vow; वाचं पर्जन्यप्रीतां प्रावादिषुर्मंडूका (*vācaṃ parjanyaprītāṃ prāvādiṣurmaṇḍūkā*) the frogs have raised the voice dear to Parjanya. वसिष्ठो वर्षकामः पर्जन्यं तुष्टाव (*vasiṣṭho varṣakāmaḥ parjanyaṃ tuṣṭāva*) Vasishtha, desiring rain, praised Parjanya; तं मंडूका अन्वमोदंत (*taṃ maṇḍūkā anvamodanta*) the frogs rejoiced with him. स मंडूकाननुमोदमानान् दृष्ट्वा तुष्टाव (*sa maṇḍūkānanumodamānān dṛṣṭvā tuṣṭāva*) Seeing the frogs rejoicing, he praised them. तदभिवादिन्येषर्ग्भवति ॥ (*tadabhivādinyeṣargbhavati ‖*) This verse tells of that. (6)
+
+<!-- P3502142 -->
+संवत्सरं शशयाना ब्राह्मणा व्रतचारिणः ॥ (*saṃvatsaraṃ śaśayānā brāhmaṇā vratacāriṇaḥ ‖*) Lying still for a year, like brahmins keeping a vow, वाचं पर्जन्यजिन्वतां प्रमंडूका अवादिषुः (*vācaṃ parjanyajinvatāṃ pramaṇḍūkā avādiṣuḥ*) the frogs have raised their voice that gladdens Parjanya. (Rigveda Samhita 5-7-3) **NOTE**
+
+<!-- P3502143 -->
+He cites the mantra that tells of the praise of the frogs. By this mantra Vasishtha praises the frogs, who were gladdened by the praise of Parjanya (rain). Lying silent for a year until the rainy season, although able to make sound, like those who keep a vow, the frogs, on reaching the rainy season, sound so that Parjanya is pleased.
+
+<!-- P3502144 -->
+संवत्सरं शिश्याना ब्राह्मणा व्रतचारिणो ब्रुवाणाः । (*saṃvatsaraṃ śiśyānā brāhmaṇā vratacāriṇo bruvāṇāḥ |*) Lying for a year, brahmins keeping a vow, speaking. अपिवोपमूर्थे स्यात् । (*apivopamūrthe syāt |*) Or it may be in the sense of a simile. ब्राह्मणा इव व्रतचारिण इति वाचं पर्जन्यप्रीतां प्रावादिषुर्मंडूकाः ॥ (*brāhmaṇā iva vratacāriṇa iti vācaṃ parjanyaprītāṃ prāvādiṣurmaṇḍūkāḥ ‖*) Like brahmins keeping a vow, the frogs have raised the voice dear to Parjanya.
+
+<!-- P3502145 -->
+He explains the meaning of the mantra. Brahmins are those who are always engaged in Vedic recitation and the like. Here the word is used in a secondary sense as an epithet of the frogs. Since the conventional meaning is the principal one, he shows an alternative, that the word brahmana is said in the sense of resemblance. As a brahmin keeping a vow maintains silence, they remain silent until the rainy season. As a brahmin takes up the Veda again after the upakarma, they, delighted by the rain in the rainy season, make sound. They speak words dear to Parjanya.
+
+<!-- P3502146 -->
+वसिष्ठो वर्षकामः पर्जन्यं तुष्टाव (*vasiṣṭho varṣakāmaḥ parjanyaṃ tuṣṭāva*) Vasishtha, desiring rain, praised Parjanya; तं मंडूका अन्वमोदंत । (*taṃ maṇḍūkā anvamodanta |*) the frogs rejoiced with him. स मंडू काननुमोदमानान् दृष्ट्वा तुष्टाव । (*sa maṇḍū kānanumodamānān dṛṣṭvā tuṣṭāva |*) Seeing the frogs rejoicing, he praised them. तदभि वादिन्येषग्र्भवति ॥ (*tadabhi vādinyeṣagrbhavati ‖*) This verse tells of that. (6)
+
+**Progress note:** Done through PDF page 299
