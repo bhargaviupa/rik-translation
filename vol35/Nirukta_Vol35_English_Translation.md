@@ -4166,4 +4166,107 @@ The twenty-fifth section.
 <!-- P3501376 -->
 (Rigveda Samhita 8-4-19)
 
-**Progress note:** Done through PDF page 188
+<!-- done W0039 (PDF pp. 188-193) -->
+<!-- P3501377 -->
+He shows an example that the first Rik in the Havishpantiya hymn praises Agni himself directly. Here no connection with the Sun appears. The oblation in the form of Soma, which is fit to be drunk by the gods, free from old age and dear to the gods, is offered in the fire, which knows Aditya and enters the world of heaven. The priests, endowed with such qualities as generosity, pray to this Agni, who is able to increase this oblation, to carry it to the gods and to bear it, and who is pleasant to all, with the oblation in the form of food. The meaning is that they make him grow. Here the word Vaishvanara does not occur at all. Since the very first mantra plainly speaks of Agni, the Havishpantiya hymn is unable to show that Vaishvanara is the Sun.
+
+<!-- P3501378 -->
+हविर्यत्पानीयमजरं सूर्यविदि दिविस्पृति अभिहुतं जुष्टमग्नौ (*haviryatpānīyamajaraṃ sūryavidi divispṛti abhihutaṃ juṣṭamagnau*) The oblation, which is to be drunk, undecaying, found by the Sun, touching the sky, offered to and pleased in the fire, तस्य भरणाय च भावनायच धारणाय चैतेभ्यः सर्वेभ्यः कर्मभ्यः इममग्निमन्नेन अप प्रथंत (*tasya bharaṇāya ca bhāvanāyaca dhāraṇāya caitebhyaḥ sarvebhyaḥ karmabhyaḥ imamagnimannena apa prathanta*) for his support, for his growth and for his upholding, for all these works, they spread this Agni with food. Thus.
+
+<!-- P3501379 -->
+He explains the meaning of the mantra stated before. By the word स्वर् (*svar*) the meaning Sun is understood. For all the purposes, such as bearing the oblation, they make Agni grow. Here Agni alone is praised. 12 **NOTE**
+
+<!-- P3501380 -->
+अथास्याह (*athāsyāha*) Then he says of him.
+
+<!-- P3501381 -->
+To establish his own view, he states that there is a mantra, in another hymn that contains the word Vaishvanara, which speaks of one of the deities of the middle and highest regions. He shows that mantra further on.
+
+<!-- P3501382 -->
+Thus ends the twenty-fifth section in the seventh chapter of the Nirukta commentary composed by the sage Yaska.
+
+<!-- P3501383 -->
+अथ षट्विंशतिः खंडः (*atha ṣaṭviṃśatiḥ khaṇḍaḥ*) Now the twenty-sixth section.
+
+<!-- P3501384 -->
+The twenty-sixth section.
+
+<!-- P3501385 -->
+अपामुपस्थे महिषा अगृभ्णत विशो राजानमुपतस्थुर्ग्नियुव् (*apāmupasthe mahiṣā agṛbhṇata viśo rājānamupatasthurgniyuv*) In the lap of the waters the great ones took hold; the people attended the king, the worthy of praise; आ दूतो अग्निमभरद्विवस्वतो वैश्वानरं मातरिश्वा परावतः (*ā dūto agnimabharadvivasvato vaiśvānaraṃ mātariśvā parāvataḥ*) the messenger Matarishvan brought Agni Vaishvanara from Vivasvat, from afar (Rigveda Samhita 6-8-4). अपामुपस्थ उपस्थाने महत्यंतरिक्षलोक आसीना महांत इति वागृह्णत माध्यमिका देवगणा विश इव राजानमुपतस्थुर्ग्नियुव्वृग्मंतमिति वार्चनीयमिति वाहरद्यं दूतो देवानां विवस्वत आदित्याद्विवस्वान्विवासनवान् (*apāmupastha upasthāne mahatyantarikṣaloka āsīnā mahānta iti vāgṛhṇata mādhyamikā devagaṇā viśa iva rājānamupatasthurgniyuvvṛgmantamiti vārcanīyamiti vāharadyaṃ dūto devānāṃ vivasvata ādityādvivasvānvivāsanavān*) The lap of the waters means the place of abiding, seated in the great atmosphere, or the great ones; the bands of middle-region gods took hold, and like subjects attended the king, the one with a rik, or the worthy of worship; the messenger of the gods brought him from Vivasvat, from Aditya; Vivasvat is the one who shines forth. प्रेरितवतः परागताद्वास्याग्नेर्वैश्वानरस्य मातरिश्वानमाहर्तारमाह (*preritavataḥ parāgatādvāsyāgnervaiśvānarasya mātariśvānamāhartāramāha*) From the one who has sent, or from one who has gone far, he calls Matarishvan the bringer of this Agni Vaishvanara. मातरिशा वायुर्मार्तर्यंतरिक्षे श्वसिति मातर्याश्वनितीति वाथैनर्मेताभ्यां सर्वाणि स्थानान्यभ्यापादं स्तौति (*mātariśā vāyurmārtaryantarikṣe śvasiti mātaryāśvanitīti vāthainarmetābhyāṃ sarvāṇi sthānānyabhyāpādaṃ stauti*) Matarishvan is the wind, who breathes in the mother, the atmosphere, or moves swiftly in the mother; then he praises him with these two, in all the places, step by step. (26)
+
+<!-- P3501386 -->
+अपामुपस्थे महिषा अगृभ्णत विशो राजानमुपतस्थुर्ग्नियुव् (*apāmupasthe mahiṣā agṛbhṇata viśo rājānamupatasthurgniyuv*) In the lap of the waters the great ones took hold; the people attended the king, the worthy of praise; आ दूतो अग्निमभरद्विवस्वतो वैश्वानरं मातरिश्वा परावतः (*ā dūto agnimabharadvivasvato vaiśvānaraṃ mātariśvā parāvataḥ*) the messenger Matarishvan brought Agni Vaishvanara from Vivasvat, from afar.
+
+<!-- P3501387 -->
+(Rigveda Samhita 4-5-10)
+
+<!-- P3501388 -->
+By quoting a mantra from another hymn in which the word Vaishvanara and various lights occur together, he shows that the word Vaishvanara praises the earthly fire alone. Where the water has gone up and stands, that is, the great Marut deities in the atmosphere seized Agni and praised him as men praise a king. The word ऋर्ग्मियं (*ṛrgmiyaṃ*) and the like is an epithet of Agni: one who has many praises, or one who is worshipped by all. He is Vaishvanara. The messenger of the gods, Vayu, has brought him to this world from the distant Sun, the remover of darkness. Thus here, having named the deities of the middle and highest regions, he states the word Vaishvanara as an epithet of Agni. Having named three lights separately, saying that Matarishvan, that is, Vayu, has brought Agni from Aditya, he speaks of the earthly fire alone as Vaishvanara.
+
+<!-- P3501389 -->
+अपामुपस्थ उपस्थाने महत्यंतरिक्षलोक आसीना महांत इति वा (*apāmupastha upasthāne mahatyantarikṣaloka āsīnā mahānta iti vā*) The lap of the waters means the place of abiding, seated in the great atmosphere, or the great ones; अगृह्णत माध्यमिका देवगणा विश इव राजानमुपतस्थुऋर्ग्मियमृग्मंतमिति वा (*agṛhṇata mādhyamikā devagaṇā viśa iva rājānamupatasthuṛrgmiyamṛgmantamiti vā*) the bands of middle-region gods took hold, and like subjects attended the king, the one with a rik; आर्चनीयमिति वा (*ārcanīyamiti vā*) or the one to be honoured; पूजनीयमिति वा अहरद्यं दूतो देवानां विवस्वत आदित्यात् (*pūjanīyamiti vā aharadyaṃ dūto devānāṃ vivasvata ādityāt*) or the one to be worshipped; whom the messenger of the gods brought from Vivasvat, from Aditya. विवस्वान् विवास नात् (*vivasvān vivāsa nāt*) Vivasvat is so called from shining forth. प्रेरितवतः परागताद्वास्याग्नेर्वैश्वानरस्य मातरिश्वानमाहर्तारमाह (*preritavataḥ parāgatādvāsyāgnervaiśvānarasya mātariśvānamāhartāramāha*) From the one who has sent, or from one who has gone far, he calls Matarishvan the bringer of this Agni Vaishvanara. मातरिश्वा वायु- र्मातर्यंतरिक्षे श्वसिति (*mātariśvā vāyu- rmātaryantarikṣe śvasiti*) Matarishvan is the wind, who breathes in the mother, the atmosphere, मातर्याश्वनितीति वा (*mātaryāśvanitīti vā*) or who moves swiftly in the mother.
+
+<!-- P3501390 -->
+He explains the meaning of the mantra. The word mahisha is stated among the synonyms of mahat, great. It is an epithet of the atmosphere or of the Marut deities. The word ऋर्ग्मियं (*ṛrgmiyaṃ*) is an epithet of Agni: one with a rik, a praise, or one fit to be honoured and worshipped. Matarishvan means Vayu. The word mata means the atmosphere; the meaning is one who moves in it without obstruction, or who moves swiftly. Thus it has been established that all the mantras that the opponents have quoted to prove that the Sun is Vaishvanara do not express the Sun but speak of the earthly fire. The Rik of the Havishmantiya hymn विश्वस्मा अग्निं भुवनाय देवा वैश्वानरं केतु मह्नाम कृण्वन् (*viśvasmā agniṃ bhuvanāya devā vaiśvānaraṃ ketu mahnāma kṛṇvan*) "the gods made Agni Vaishvanara a banner of the days for the whole world" is their proof. Their opinion is that, since no one other than the Sun makes day and night, the Sun is Vaishvanara. But since at the beginning of the hymn Agni himself is directly spoken of, even if further on there are words denoting other deities, since it is said "Agni is the deities", it should be understood that Agni alone is described in the form of each deity. By great fortune many forms arise. In that hymn earthly horses and the like are also described. That being so, the mention of other deities is nothing special. Since Agni is mostly praised, the Havishmantiya hymn supports the earthly fire, and so does not prove the opponent's view.
+
+<!-- P3501391 -->
+अथैवमेताभ्यां सर्वाणि स्थानान्यभ्यापादं स्तौति (*athaivametābhyāṃ sarvāṇi sthānānyabhyāpādaṃ stauti*) Then in this way, with these two, he praises him in all the places, step by step. (26)
+
+<!-- P3501392 -->
+He shows as the conclusion that it is the view of the teacher Shakapuni that the earthly fire alone, taking its place according to each particular deity, is praised. By the sutras stated further on, the seers of the mantras praise the earthly fire alone as occupying the earth, atmosphere and heaven. It is said एकं सद्विप्रा बहुधा वदंति (*ekaṃ sadviprā bahudhā vadanti*) "the wise speak of what is one in many ways", that one god has many names. From difference of place arises difference of name.
+
+<!-- P3501393 -->
+अपा मुपस्थे महिषा अगृभ्णत विशो राजानमुप तस्थु- ऋर्ग्मियं (*apā mupasthe mahiṣā agṛbhṇata viśo rājānamupa tasthu- ṛrgmiyaṃ*) In the lap of the waters the great ones took hold; the people attended the king, the worthy of praise; आ दूरो अग्निमभरद्विवस्वतो वैश्वानरं मातरिश्वा परावतः (*ā dūro agnimabharadvivasvato vaiśvānaraṃ mātariśvā parāvataḥ*) the messenger Matarishvan brought Agni Vaishvanara from Vivasvat, from afar.
+
+<!-- P3501394 -->
+(Rigveda Samhita 6-8-4)
+
+<!-- P3501395 -->
+Its meaning is:
+
+<!-- P3501396 -->
+The Maruts, of great nature, in the middle of the atmosphere, took hold of the form of Vaishvanara in the shape of lightning. All the people praised this Agni, who is worshipful and a lord. Vayu, the messenger of the gods, has received Agni in the form of Vaishvanara from Aditya, who is in a very distant region, and has brought him.
+
+<!-- P3501397 -->
+Thus ends the twenty-sixth section in the seventh chapter of the Nirukta commentary composed by the sage Yaska.
+
+<!-- P3501398 -->
+अथ सप्तविंशतिः खंडः (*atha saptaviṃśatiḥ khaṇḍaḥ*) Now the twenty-seventh section.
+
+<!-- P3501399 -->
+The twenty-seventh section.
+
+<!-- P3501400 -->
+मूर्धा भुवो भवति नक्तमग्निस्ततः सूर्यो जायते प्रात- रुद्यन् (*mūrdhā bhuvo bhavati naktamagnistataḥ sūryo jāyate prāta- rudyan*) At night Agni becomes the head of the earth; then the Sun is born, rising in the morning; मायामू तु यज्ञियानामेतामपो यत्तूर्णिश्चरति प्रजानन् (*māyāmū tu yajñiyānāmetāmapo yattūrṇiścarati prajānan*) this is the skill of those worthy of sacrifice, that, knowing, he moves swiftly among the waters (Rigveda Samhita 10-88-9). मूर्धा मूर्तमस्मिन्धीयते मूर्धा यः सर्वेषां भूतानां भवति नक्तमग्निस्ततः सूर्यो- जायते प्रातरुद्यन्स एव (*mūrdhā mūrtamasmindhīyate mūrdhā yaḥ sarveṣāṃ bhūtānāṃ bhavati naktamagnistataḥ sūryo- jāyate prātarudyansa eva*) The head: in him what has form is placed; he is the head of all beings; at night he is Agni; then, rising in the morning, he alone is born as the Sun. प्रज्ञां त्वेतां मन्यंते यज्ञियानां देवानां यज्ञसंपादिनामपो यत्कर्म चरति प्रजानन्सर्वाणि स्थाना- न्यनुसंचरते त्वरमाणस्तस्योत्तरा भूयसे निर्वचनाय (*prajñāṃ tvetāṃ manyante yajñiyānāṃ devānāṃ yajñasampādināmapo yatkarma carati prajānansarvāṇi sthānā- nyanusañcarate tvaramāṇastasyottarā bhūyase nirvacanāya*) They regard this as the wisdom of the gods worthy of sacrifice, who accomplish the sacrifice: that the work he does among the waters, knowing, he goes through all the places in haste. What follows of it is for a fuller explanation. (27)
+
+<!-- P3501401 -->
+मूर्धा भुवो भवति नक्तमग्निस्ततः सूर्यो जायते प्रातरुद्यन् (*mūrdhā bhuvo bhavati naktamagnistataḥ sūryo jāyate prātarudyan*) At night Agni becomes the head of the earth; then the Sun is born, rising in the morning; मायामू तु यज्ञियानामेता- मपो यत्तूर्णिश्चरति प्रजानन् (*māyāmū tu yajñiyānāmetā- mapo yattūrṇiścarati prajānan*) this is the skill of those worthy of sacrifice, that, knowing, he moves swiftly among the waters.
+
+<!-- P3501402 -->
+(Rigveda Samhita 8-4-11)
+
+<!-- P3501403 -->
+He shows an example that Agni alone takes each place in the form of the other lights. This Agni, endowed with the quality of Vaishvanara, is at night the chief of the earth or of living beings, like the head. The meaning is that he is chief because by him light obtains its food. After the night, having risen in the morning, he himself becomes the Sun in the day. This knowledge of the gods who carry out the sacrifice is known only by the poets who know the truth. The meaning is that this Agni, knowing his duty well, without exceeding the time, takes each place at its own time.
+
+<!-- P3501404 -->
+मूर्धा मूर्तमस्मिन्धीयते (*mūrdhā mūrtamasmindhīyate*) The head: in him what has form is placed; मूर्धा यः सर्वे- षां भूतानां भवति नक्तमग्निः (*mūrdhā yaḥ sarve- ṣāṃ bhūtānāṃ bhavati naktamagniḥ*) he is the head of all beings; at night he is Agni. ततः सूर्यो जायते प्रातरुद्यन् स एव (*tataḥ sūryo jāyate prātarudyan sa eva*) Then, rising in the morning, he alone is born as the Sun. प्रज्ञां त्वेतां मन्यंते यज्ञियानां देवानां यज्ञसंपादिनां (*prajñāṃ tvetāṃ manyante yajñiyānāṃ devānāṃ yajñasampādināṃ*) They regard this as the wisdom of the gods worthy of sacrifice, who accomplish the sacrifice: अपो यत् कर्म चरति प्रजानन् सर्वाणि स्थानानि- अनुसंचरते (*apo yat karma carati prajānan sarvāṇi sthānāni- anusañcarate*) the work that he does among the waters, knowing, he goes through all the places; त्वरमाणः (*tvaramāṇaḥ*) in haste.
+
+<!-- P3501405 -->
+He explains the meaning of the mantra. Since all beings that have form are bound, as it were, in this Agni, he is the head. The loss of the letter t has come by the usage of the seers. The meaning is: as an animal without a head is near death, so if there were no Agni the world itself could not exist. The meaning of the other words is clear.
+
+<!-- P3501406 -->
+तस्योत्तरा भूयसे निर्वचनाय (*tasyottarā bhūyase nirvacanāya*) What follows of it is for a fuller explanation. (27)
+
+<!-- P3501407 -->
+The Rik mantra quoted before shows only that Agni has connection with earth and heaven. But the mantra stated next, by showing that Agni has the endowment of the three places, becomes a means of knowing the surpassing power of Agni and a fuller explanation.
+
+<!-- P3501408 -->
+मूर्धा भुवो भवति नक्तमग्निस्ततः सूर्यो जायते प्रातरुद्यन् (*mūrdhā bhuvo bhavati naktamagnistataḥ sūryo jāyate prātarudyan*) At night Agni becomes the head of the earth; then the Sun is born, rising in the morning, मायामू तु यज्ञियानामेतामपो यत्तूर्णिश्चरति प्रजानन् (*māyāmū tu yajñiyānāmetāmapo yattūrṇiścarati prajānan*) this is the skill of those worthy of sacrifice, that, knowing, he moves swiftly among the waters.
+
+<!-- P3501409 -->
+(Rigveda Samhita 10-88-9)
+
+<!-- P3501410 -->
+Its meaning is: that Vaishvanara fire who by his greatness shines, visible to all, blazing, standing in the region of heaven and full of power, in that same Vaishvanara fire all the gods, protectors of the body, offered the oblation in the form of an offering with words of praise. Thus ends the twenty-seventh section in the seventh chapter of the Nirukta commentary composed by the sage Yaska. अथ अष्टाविंशतिः खंडः (*atha aṣṭāviṃśatiḥ khaṇḍaḥ*) Now the twenty-eighth section. The twenty-eighth section. स्तोमेन हि दिवि देवासो अग्निमजीजनञ्छक्तिभी रोदसिप्राव् (*stomena hi divi devāso agnimajījanañchaktibhī rodasiprāv*) By praise indeed the gods in heaven generated Agni, with their powers, filling the two worlds; तमू अकृण्वन् त्रेधा भुवे कं स ओषधीः पचति विश्वरूपाः (*tamū akṛṇvan tredhā bhuve kaṃ sa oṣadhīḥ pacati viśvarūpāḥ*) him they made threefold for being, for happiness; he ripens the plants of all forms (10-88-10). स्तोमेन यं हि दिवि देवासो अग्निमजनयञ्छक्तिभिः कर्मभिर्द्यावापृथिव्योरापूरणं तमकुर्वंस्त्रेधाभावाय पृथिव्यामंतरिक्षे दिवीति शाकपूणिर्यदस्य दिवि तृतीयं तदसावादित्य इति ब्राह्मणं तदग्नीकृत्य स्तौत्यथैनमेतयादित्यीकृत्य स्तौति (*stomena yaṃ hi divi devāso agnimajanayañchaktibhiḥ karmabhirdyāvāpṛthivyorāpūraṇaṃ tamakurvaṃstredhābhāvāya pṛthivyāmantarikṣe divīti śākapūṇiryadasya divi tṛtīyaṃ tadasāvāditya iti brāhmaṇaṃ tadagnīkṛtya stautyathainametayādityīkṛtya stauti*) By praise, the Agni whom the gods in heaven generated with their powers, by their works, they made the filler of heaven and earth, for threefold being, on earth, in the atmosphere and in heaven, says Shakapuni; what is his third in heaven is that Aditya, so says a Brahmana; making him Agni, he praises him; then, making him Aditya, he praises him with this verse. (28) स्तोमेन हि दिवि देवासो अग्निमजीजनन्छक्तिभी रोदसिप्राव् (*stomena hi divi devāso agnimajījananchaktibhī rodasiprāv*) By praise indeed the gods in heaven generated Agni, with their powers, filling the two worlds; तमू अकृण्वन् त्रेधा भुवे कं स ओषधीः पचति विश्वरूपाः (*tamū akṛṇvan tredhā bhuve kaṃ sa oṣadhīḥ pacati viśvarūpāḥ*) him they made threefold for being, for happiness; he ripens the plants of all forms (Rigveda Samhita 8-4-11). He explains by a mantra example that Agni has the endowment of the three places. स्तोमेन हि यं दिवि देवा अग्निमजनयन् शक्तिभिः कर्मभिः (*stomena hi yaṃ divi devā agnimajanayan śaktibhiḥ karmabhiḥ*) By praise indeed the gods generated Agni in heaven, with their powers and works; द्यावापृथिव्योः पूरणं तमकुर्वन् त्रेधा भावाय पृथिव्यामंतरिक्षे दिवीति शाकपूणिः (*dyāvāpṛthivyoḥ pūraṇaṃ tamakurvan tredhā bhāvāya pṛthivyāmantarikṣe divīti śākapūṇiḥ*) they made him the filler of heaven and earth, for threefold being, on earth, in the atmosphere and in heaven, says Shakapuni.
+
+**Progress note:** Done through PDF page 193
