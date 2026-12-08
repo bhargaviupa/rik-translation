@@ -7294,4 +7294,128 @@ The word ह्रस्व (*hrasva*) hrasva is derived from the root ह्र
 <!-- P3402359 -->
 (20) रभसः (*rabhasaḥ*) Rabhasa. The root rabh means rashness. By the sutra अत्यविचमितमिन (*atyavicamitamina*) (Unadi 3-113) the suffix asach. The meaning is one who begins great undertakings and checks enemies. Example: ‘अद्यैनं वृका रभसासो अद्युः (*adyainaṃ vṛkā rabhasāso adyuḥ*)’ (Rigveda Samhita 8-5-3-4).
 
-**Progress note:** Done through PDF page 438
+<!-- done W0093 (PDF pp. 438-443) -->
+<!-- P3402360 -->
+(21) व्राधत् (*vrādhat*) Vradhat. To the root **NOTE**, by the sutra संश्चत्तृंपद्वेह (*saṃścattṛmpadveha*) (Unadi 2-79) the suffix ti, and the augment a comes, and the word is irregularly formed. Example: ‘स व्राधतो नहुषो वंसुजूनः (*sa vrādhato nahuṣo vaṃsujūnaḥ*)’ (Rigveda Samhita 2-1-2-4).
+
+<!-- P3402361 -->
+(22) विरप्शी (*virapśī*) Virapshi. The root rap, in the sense of distinct speech (Bhvadi, parasmaipada), with the prefix vi preceding: the suffix shak prescribed by the sutra रपभृकम्यभि कुब्भ्यः शक् (*rapabhṛkamyabhi kubbhyaḥ śak*) comes to it. Those who speak in various ways, who praise, are विरप्शाः (*virapśāḥ*) virapshah; that which is accompanied by them is विरप्शी (*virapśī*) virapshi. Or various speaking is विरपण (*virapaṇa*) virapana; that which has it is virapshi; this is the meaning. Examples: “विरप्शी गोमती मही (*virapśī gomatī mahī*)” (Rigveda Samhita 1-1-16-3); “क्रत्वे अपिवो विरप्शीन् (*kratve apivo virapśīn*)” (Rigveda Samhita 4-2-12-2).
+
+<!-- P3402362 -->
+(23) अद्भुतम् (*adbhutam*) Adbhutam. The root bhu means being. To it, by the sutra अदि भुवो डुतच् (*adi bhuvo ḍutac*) (Unadi 5-1), the suffix dutach; the word ad must be the first member. Because it has a d marker, the ti is lost. Kshirasvamin's view is that अद् (*ad*) ad, which gives the sense of wonder, is an indeclinable. Or to the root bhri with the prefix sam, the suffix dutach mentioned above by the rule of manifoldness; sam becomes ad. With the loss of ti it becomes adbhutam. The meaning is that which is well nourished with wealth and the like, that which nourishes well the one who takes refuge. Examples: “सदसस्पतिमद्भुतम् (*sadasaspatimadbhutam*)” (Rigveda Samhita 1-1-35-1); “वषट्कृतस्याद्भुतस्य दस्रा (*vaṣaṭkṛtasyādbhutasya dasrā*)” (Rigveda Samhita 1-2-22-4). Here the name for great is accented on the first syllable, and the word meaning wonderful on the last syllable: so says Madhava's commentary.
+
+<!-- P3402363 -->
+(24) बंहिष्ठः (*baṃhiṣṭhaḥ*) Bamhishtha. The roots बहि (*bahi*) and महि (*mahi*) mean growth (Bhvadi, parasmaipada). By लंघिबंह्योर्नलोपश्च (*laṅghibaṃhyornalopaśca*) (Unadi 1-28) it is irregularly formed as bahu. The suffix ishthan comes to it and it becomes bamhishtha. Kshirasvamin says this suffix has the sense of possession; when ishthan comes in the sense अतिशयेन बहुलः बंहिष्ठः (*atiśayena bahulaḥ baṃhiṣṭhaḥ*), most abundant is bamhishtha, by the sutra प्रियस्थिर (*priyasthira*) (Panini sutra 6-4-157) the word bahula is replaced by bamha. Or by the sutra निचुलवं जुलवकुल (*niculavaṃ julavakula*) the suffix ulach comes to the root bamh and the loss of n is irregularly established. Example: “यद् बंहिष्ठं नाति विधे सुदानू (*yad baṃhiṣṭhaṃ nāti vidhe sudānū*)” (Rigveda Samhita 4-4-31-3).
+
+<!-- P3402364 -->
+(25) बर्हिषत् (*barhiṣat*) Barhishat. The roots बृह (*bṛha*) and बृहि (*bṛhi*) mean growth (Bhvadi, parasmaipada). By the sutra बृंहेर्नलोपश्च (*bṛṃhernalopaśca*) (Unadi 2-102) the suffix isi. When the word ending in s, बर्हिस् (*barhis*) barhis, is the first member, to the root sad by the sutra सत्सूद्विष (*satsūdviṣa*) (Panini sutra 3-2-61) the suffix kvip. Because it is read in the prishodara group, the s of the word barhis is lost. Because it is read in the sushamadi group, there is sha. He who is in a place of growth is mahan, great. An example is to be sought among the synonyms of mahat.
+
+<!-- P3402365 -->
+Thus there are twenty-five names for great (3).
+
+<!-- P3402366 -->
+महान् कस्मान् मानेनान्याञ्जहातीति शाकपूणिः (*mahān kasmān mānenānyāñjahātīti śākapūṇiḥ*) Why is mahan so called? Shakapuni says: because by measure it leaves others. मंहनीयो भवतीति वा (*maṃhanīyo bhavatīti vā*) Or because it is to be honoured (6).
+
+<!-- P3402367 -->
+What is mahan? Because it exceeds measure, it is called great. This is the view of Shakapuni. Or it may be understood to mean that the great is always worthy of worship and excellent.
+
+<!-- P3402368 -->
+तत्र ववक्षित विवक्षस इत्येसे वक्तेर्वा वहतेर्वा साभ्यासाद् (*tatra vavakṣita vivakṣasa ityese vaktervā vahatervā sābhyāsād*) Among these, vavakshitha and vivakshase are from the root vac or the root vah, with reduplication.
+
+<!-- P3402369 -->
+Among these words mahan (mahat) and the rest, there are the words vavakshitha and vivakshase. These two words are derived from the roots वक्ति (*vakti*) vakti or वहति (*vahati*) vahati.
+
+<!-- P3402370 -->
+गृहसामान्यत्रराणि द्वाविंशतिः (*gṛhasāmānyatrarāṇi dvāviṃśatiḥ*) The following twenty-two are names for house (7).
+
+<!-- P3402371 -->
+(1) गयः (*gayaḥ*) (2) कृदरः (*kṛdaraḥ*) (3) गर्त्तः (*garttaḥ*) (4) हर्म्यव् (*harmyav*) (5) अस्तम् (*astam*) (6) पस्त्यम् (*pastyam*) (7) दुरोणे (*duroṇe*) (8) नीलव् (*nīlav*) (9) दुर्याः (*duryāḥ*) (10) स्वसराणि (*svasarāṇi*) (11) अमा (*amā*) (12) दमो (*damo*) (13) कृत्तिः (*kṛttiḥ*) (14) योनिः (*yoniḥ*) (15) सद्म (*sadma*) (16) शरणम् (*śaraṇam*) (17) वरूथम् (*varūtham*) (18) छर्दिः (*chardiḥ*) (19) छदिः (*chadiḥ*) (20) छायाः (*chāyāḥ*) (21) शर्म (*śarma*) (22) अज्म (*ajma*) These twenty-two words all mean house, dwelling.
+
+<!-- P3402372 -->
+इति द्वाविंशतिगृहसामानि (*iti dvāviṃśatigṛhasāmāni*) Thus twenty-two names for house (4).
+
+<!-- P3402373 -->
+(1) गयः (*gayaḥ*) Gaya. He states the twenty-two names of the house. This has been explained among the names of offspring (1-2-8). When it is formed from a root meaning going, the sense that appears is: it is reached for dwelling, and by it people obtain happiness. Because of excess of well-being the house is praised, or those who live in it praise the gods; thus there are both meanings. Example: “अरक्षद्दा शुषे गयम् (*arakṣaddā śuṣe gayam*)” (Rigveda Samhita 1-5-21-2).
+
+<!-- P3402374 -->
+(2) कृवरः (*kṛvaraḥ*) Kridara. The root krit means to cut (Tudadi, parasmaipada). By the sutra कृदरादयश्च (*kṛdarādayaśca*) (Unadi 5-44) the suffix aran; absence of guna and the letter t becoming d are irregularly established. कृत्यते क्लेशः (*kṛtyate kleśaḥ*) by it distress is cut off; the house is that which is bounded by the limit of good rule. Or the root dhrij means disregard (Tudadi 3). By the sutra गृपिन्सृपिस्थगमश्च (*gṛpinsṛpisthagamaśca*) (Panini sutra 3-3-38) the suffix ap. If guna comes, it becomes dara. कृतः दरः अत्र कृदरः (*kṛtaḥ daraḥ atra kṛdaraḥ*) that in which respect is made is kridara: the house, that which has respect shown. By the prishodara rule the letter t is lost. An example is to be sought among the synonyms of house.
+
+<!-- P3402375 -->
+(3) गर्तः (*gartaḥ*) Garta. The root gri means sound (Kryadi, parasmaipada). It is also stated in the sense of praise. By the sutra हसिमृग्रि (*hasimṛgri*) (Unadi 3-83) the suffix tan. With that as cause, guna of the vowel ri of the root. The meaning is that in it sound is made and praise is given. A nigama is to be sought.
+
+<!-- P3402376 -->
+(4) हर्म्यम् (*harmyam*) Harmya. The root hri means taking away. By the sutra मध्यविध्यतिक्य (*madhyavidhyatikya*) the suffix kyan, the augment mud and guna are irregularly established. Here grain and the like are gathered and stored. Or a root **NOTE** meaning going (Bhvadi, parasmaipada): since it is read in the aphya group, the suffix yak. Example: “मन्योरियाय हर्म्येषु तस्थौ (*manyoriyāya harmyeṣu tasthau*)” (Rigveda Samhita 9-3-4-4).
+
+<!-- P3402377 -->
+(5) अस्तम् (*astam*) Astam. To these roots, the root as (Adadi, parasmaipada) meaning being, the root as meaning going, shining and taking, and the root as meaning throwing, the suffix tan prescribed by the sutra हसिमृग्रिण्वामि (*hasimṛgriṇvāmi*) (Unadi 3-83) comes. The form is in the accusative singular. The meaning is: that which gives the pleasures of a wife and the like, that which shines, the house, that which is approached by those who desire a home, in which things are placed. Example: ‘अस्तं न गावो नक्षंत इद्धम् (*astaṃ na gāvo nakṣanta iddham*)’ (Rigveda Samhita 1-5-10-5).
+
+<!-- P3402378 -->
+(6) पस्त्यम् (*pastyam*) Pastya. To the root pas, by the sutra beginning मध्यविध्य (*madhyavidhya*) the Unadi suffix kyach comes, and it is irregularly formed with the augment tuk. Or to the root pat, meaning going, an extra s comes by the particle rule and this form is irregularly established. The meaning is that in it they gather. Examples: ‘वरुणः पस्त्यासु स्वा (*varuṇaḥ pastyāsu svā*)’ (Rigveda Samhita 1-3-14-5); ‘प्रप्रदाश्वान् पस्त्याभिरस्थित (*prapradāśvān pastyābhirasthita*)’ (Rigveda Samhita 1-3-21-2). पस्त्यं (*pastyaṃ*) pastyam is a name for house. Skandasvamin's commentary says that because it begins with a vowel (aj), tap comes in the feminine.
+
+<!-- P3402379 -->
+(7) दुरोणे (*duroṇe*) Durone. In the Bhoja sutra beginning रास्नासास्ना (*rāsnāsāsnā*) the commentary says that by the inclusion of the word adi (and so on) words such as durona are also established. With the prefix दुर् (*dur*) dur preceding, to the root av, the suffix nak, and the word is irregularly formed by the group uth. In the commentary दुरोण इति गृहनाम (*duroṇa iti gṛhanāma*) (Nirukta 4-5) it is said that when lyut comes to the root av preceded by the word दुः (*duḥ*) duh, because it is Vedic, samprasarana and guna come. The meaning is that which removes pain and protects. Examples: ‘जुष्टो दमूना अतिथिर्दुरोणे (*juṣṭo damūnā atithirduroṇe*)’ (Rigveda Samhita 3-4-14-5); ‘मध्ये निषत्तो रणो दुरोणे (*madhye niṣatto raṇo duroṇe*)’ (Rigveda Samhita 1-5-13-2).
+
+<!-- P3402380 -->
+(8) नीलम् (*nīlam*) Nila. To the root ni, meaning leading, by the sutra व्याडक्रोड कुहोडादयः (*vyāḍakroḍa kuhoḍādayaḥ*) the suffix udach comes, and the loss of the beginning of the suffix and the absence of guna are irregularly established. Here things are desired, and it removes fatigue. Example: “आयो महः शूरः सनादनीलः (*āyo mahaḥ śūraḥ sanādanīlaḥ*)” (Rigveda Samhita 8-1-12-1).
+
+<!-- P3402381 -->
+(9) दुर्याः (*duryāḥ*) Duryah. The root duvi means injuring (Bhvadi, parasmaipada). Because it is read in the aphya group, the suffix yat, loss of v and absence of lengthening come, and the word is irregularly formed. The house removes sorrow. Or the suffix ka in the sense of ghan after the root ya, preceded by the word दुः (*duḥ*) duh. The meaning is that which is reached with difficulty, that which has a house door. Example: ‘अवीरहा प्रचरा सोम दुर्यार्त् (*avīrahā pracarā soma duryārt*)’ (Rigveda Samhita 1-6-22-4).
+
+<!-- P3402382 -->
+(10) स्वसराणि (*svasarāṇi*) Svasarani. This has been explained among the names of day (1-9-5). By the word, the meaning is that the house is resorted to by relatives, and in it things are well placed. An example for this is to be sought in a nigama.
+
+<!-- P3402383 -->
+(11) अमा (*amā*) Ama. The root am means going, eating and sound (Bhvadi, parasmaipada). By the sutra पुंसि संज्ञायां घः प्रायेण (*puṃsi sañjñāyāṃ ghaḥ prāyeṇa*) (Panini sutra 3-3-118) the suffix gha. The meaning is that it is approached, in it one eats, and sound is made. There is also an indeclinable ama; it gives the sense of house and the sense of together. By the sutra अव्ययात्त्यप् (*avyayāttyap*) tyap comes and it becomes अमात्य (*amātya*) amatya. Examples: ‘स नो अमा सो अरणे निपातु (*sa no amā so araṇe nipātu*)’ (Rigveda Samhita 8-2-5-7); ‘अमा सते वहसि भूरिवामम् (*amā sate vahasi bhūrivāmam*)’ (Rigveda Samhita 2-1-9-2).
+
+<!-- P3402384 -->
+(12) दमे (*dame*) Dame. The root dam means to calm (Divadi, parasmaipada); the suffix ghan. Though it has an n marker, the prohibition of vriddhi comes by the sutra नोदात्तोपदेश (*nodāttopadeśa*) (Panini sutra 7-3-34). By it cold and the like are driven off; distress is removed. Examples: ‘वर्धमानं स्वे दमे (*vardhamānaṃ sve dame*)’ (Rigveda Samhita 1-1-2-3); “हस्कर्तारं दमे दमे (*haskartāraṃ dame dame*)” (Rigveda Samhita 3-5-6-3).
+
+<!-- P3402385 -->
+(13) कृतिः (*kṛtiḥ*) Kritti. The root krit means to cut (Tudadi, parasmaipada); the suffix ktin. Because it has a k marker, there is no guna. The meaning is to be stated as for the word कृदर (*kṛdara*) kridara. An example is to be sought.
+
+<!-- P3402386 -->
+(14) योनिः (*yoniḥ*) Yoni. This has been explained among the names of water (1-12-6). By it happiness is mixed in, and by it unwelcome things are separated off. The meaning is that it is protected by walls and the like (a compound), as a wife is protected. Example: “जायेव योनावरं विश्वस्मै (*jāyeva yonāvaraṃ viśvasmai*)” (Rigveda Samhita 1-5-10-3).
+
+<!-- P3402387 -->
+(15) सद्म (*sadma*) Sadma. The suffix manin after the root sad. In it people stay and are destroyed. Example: “सद्मेव धीराः सस्मायु चक्रुः (*sadmeva dhīrāḥ sasmāyu cakruḥ*)” (Rigveda Samhita 1-5-11-5).
+
+<!-- P3402388 -->
+Some read वर्म (*varma*) varma. Then the suffix man after the root vri. The meaning is that which is approached by it, which is resorted to by householders. A nigama is to be sought for this.
+
+<!-- P3402389 -->
+(16) शरणम् (*śaraṇam*) Sharana. By the sutra युच् बहुलम् (*yuc bahulam*) (Unadi 2-74) the suffix yuch after the root shri; it is replaced by ana, and there is na. It destroys the distress of cold and the like; it protects from distress and the like; this is the meaning. Madhava's commentary says that the sense of obtaining also appears: that which is approached by people. Example: “तोदस्येव शरण आ महस्य (*todasyeva śaraṇa ā mahasya*)” (Rigveda Samhita 2-2-19-1).
+
+<!-- P3402390 -->
+(17) वरूथम् (*varūtham*) Varutha. The root vri means to cover (Svadi, ubhayapada). By the sutra ज्यावृञ्भ्यामूथन् (*jyāvṛñbhyāmūthan*) (Unadi 2-5) the suffix uthan. Guna of the vowel ri, with r following. It is that which is desired by all. Example: “भवा वरूथं गृणते विभावो (*bhavā varūthaṃ gṛṇate vibhāvo*)” (Rigveda Samhita 1-4-24-4).
+
+<!-- P3402391 -->
+(18) छर्दिः (*chardiḥ*) Chhardih. The root chhard means to kindle (Churadi, parasmaipada). By the sutra अर्चिशुचिहुसृ (*arciśucihusṛ*) (Unadi 2-101) the suffix isi. It shines with its several rooms. The house. Example: ‘प्रणो यच्छतादवकं पृथु छर्दिः (*praṇo yacchatādavakaṃ pṛthu chardiḥ*)’ (Rigveda Samhita 1-4-5-5); ‘वरूथं मस्त यच्छर्दिः (*varūthaṃ masta yacchardiḥ*)’ (Rigveda Samhita 6.4-52-1).
+
+<!-- P3402392 -->
+(19) छदिः (*chadiḥ*) Chhadih. The root chhad means to cover (Churadi, ubhayapada). When nich comes, it becomes छादि (*chādi*) chhadi. As before, when the suffix is added to it, by the sutra इस्मन्वन् क्वि (*ismanvan kvi*) (Panini sutra 6-4-42) the nich is lost and the root is shortened. The meaning is that which is covered. A nigama is to be sought for this.
+
+<!-- P3402393 -->
+(20) छाया (*chāyā*) Chhaya. The root chho means to cut (Divadi, parasmaipada). By the sutra मास्थासमीसूभ्योयः (*māsthāsamīsūbhyoyaḥ*) the suffix ya. The root takes a long a. In the feminine, tap. Because it has the form of a shadow, the house too is denoted by the word chhaya. Example: ‘यस्य छायामृतप् (*yasya chāyāmṛtap*)’ (Rigveda Samhita 8-2-3-2).
+
+<!-- P3402394 -->
+(21) शर्म (*śarma*) Sharma. The Unadi suffix man after the root shri or the root shri with n. Guna for the root shri. If it is the root shri (to serve), the desired form is to be stated by the rule of manifoldness. That which is served by all. That which drives off cold and the like. Examples: “स्यामेदिंद्रस्य शर्मणि (*syāmedindrasya śarmaṇi*)” (Rigveda Samhita 1-1-8-1); “त्रिधातु शर्म वहतं शुभस्पती (*tridhātu śarma vahataṃ śubhaspatī*)” (Rigveda Samhita 1-3-4-6).
+
+<!-- P3402395 -->
+(22) अज्म (*ajma*) Ajma. To the root aj, meaning going and throwing, the man prescribed by the sutra अर्तिस्तुसुहु (*artistusuhu*) (Unadi 1-137) comes by the rule of manifoldness. The meaning appears as for the word अस्त (*asta*) asta. Example: “येषामज्मेषु पृथिवी (*yeṣāmajmeṣu pṛthivī*)” (Rigveda Samhita 1-3-13-3).
+
+<!-- P3402396 -->
+Thus there are twenty-two names for house.
+
+<!-- P3402397 -->
+Separator.
+
+<!-- P3402398 -->
+गृहाः कस्मात् गृह्णंतीति सतां (*gṛhāḥ kasmāt gṛhṇantīti satāṃ*) Why are houses called griha? Because they take in (grihnanti) the good (9).
+
+<!-- P3402399 -->
+How did the single name गृहाः (*gṛhāḥ*) grihah arise? Because the house takes in whatever is brought and put in the house, the house is called griha.
+
+<!-- P3402400 -->
+परिचरणकर्माण उत्तरे धातवो दश (*paricaraṇakarmāṇa uttare dhātavo daśa*) The following ten roots denote service (10).
+
+**Progress note:** Done through PDF page 443
