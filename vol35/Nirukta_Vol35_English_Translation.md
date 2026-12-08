@@ -2432,4 +2432,182 @@ Only in the application to the oblation is the association of Agni with the deit
 <!-- P3500803 -->
 अग्न इंद्रश्च दाशुषो दुरोणे सुतावतो यज्ञमिहोप यातं (*agna indraśca dāśuṣo duroṇe sutāvato yajñamihopa yātaṃ*) O Agni and Indra, come here to the sacrifice in the house of the giver who has pressed the soma. अमर्धंता सोमपेयाय देवाः (*amardhantā somapeyāya devāḥ*) O deities, unharmed, for the drinking of the soma.
 
-**Progress note:** Done through PDF page 111
+<!-- done W0024 (PDF pp. 111-117) -->
+<!-- P3500804 -->
+Its meaning: O Agni, you who are of the nature of a deity, and Indra together, unharmed with regard to the sacrificer, come for the drinking of the soma juice to the sacrifice performed in this sacrificial house of the sacrificer who presses the soma juice and offers the oblation.
+
+<!-- P3500805 -->
+अमर्धंता (*amardhantā*) अनागमनेन यज्ञ हिंसामकुर्वंतौ (*anāgamanena yajña hiṃsāmakurvantau*) Those two who do not harm the sacrifice by not coming. The sense here is the sacrificer's wish: let Indra and Agni, by their coming to the sacrifice, make the sacrifice reach completion, and let them come to drink the soma at the sacrifice performed in the sacrificial house of the sacrificer who is सुतवतः दाशुषः (*sutavataḥ dāśuṣaḥ*) one who has prepared the soma juice and offered the oblation.
+
+<!-- P3500806 -->
+दाशुषः (*dāśuṣaḥ*) हविर्दत्तवतः यजमानस्य (*havirdattavataḥ yajamānasya*) of the sacrificer who has given the oblation. The author of the Nirukta-
+
+<!-- P3500807 -->
+in the passage ओमासश्चर्षणीधृतः (*omāsaścarṣaṇīdhṛtaḥ*) (Rigveda Samhita 1-3-7) has explained the word दाशुषः (*dāśuṣaḥ*) as meaning दत्तवंतः (*dattavantaḥ*), those who have given. Sayana explains that here this word is used in the sense of the sacrificer who has offered the oblation.
+
+<!-- P3500808 -->
+दुरोणे (*duroṇe*) गृहे (*gṛhe*) in the house. The word durona is stated among the names of the house (Ni. 3-13). Yaska has explained it as दुरोण इति गृहनाम दुरवा भवंति दुस्तर्पाः (*duroṇa iti gṛhanāma duravā bhavanti dustarpāḥ*) "durona is a name for the house; such houses are hard to fill" (Ni. 4-4). Here it is used in the sense of the sacrificial hall in which the sacrificers perform the sacrifice.
+
+<!-- P3500809 -->
+The meaning of the word yajna has been explained, showing the views of others.
+
+<!-- P3500810 -->
+अग्नीषोमाविमं सु मे श्रुणुतं वृषणा हवं (*agnīṣomāvimaṃ su me śruṇutaṃ vṛṣaṇā havaṃ*) O Agni and Soma, you mighty ones, hear well this call of mine. प्रति सूक्तानि हर्यतं भवतं दाशुषे मयः (*prati sūktāni haryataṃ bhavataṃ dāśuṣe mayaḥ*) Take delight in each of the hymns, and be a comfort to the giver.
+
+<!-- P3500811 -->
+(Rigveda Samhita 1-93-1)
+
+<!-- P3500812 -->
+Its meaning: O deities Agni and Soma, you fulfil the wishes of all devotees. With that same regard, listen kindly to this call of mine. Accepting separately the praise sentences recited by us, be givers of comfort to the sacrificers who then offer the cooked oblation, the cake and the rest.
+
+<!-- P3500813 -->
+वृषणा (*vṛṣaṇā*) Although this epithet has been used many times in regard to other deities also, there is a special meaning in calling Agni and Soma वृषणा (*vṛṣaṇā*). A prayer of the same sequence of words, such as दधध्वत्नानि दाशुषे (*dadhadhvatnāni dāśuṣe*) and पर्षिराधो मघोनां (*parṣirādho maghonāṃ*), occurs in many contexts. In verses such as Rigveda Samhita 4-15-3, 8-103-7 the order observed is the same for Agni, and in verses such as 9-6-6; 9-1-3 it is the same for Agni and for Soma. The meaning is givers of special riches.
+
+<!-- P3500814 -->
+हर्यतं (*haryataṃ*) Since हर्यति (*haryati*) is read among the verbs of desire such as वश्मि (*vaśmi*) and उश्मसि (*uśmasi*) (Ni. 3-9), and since there is the explanation हर्यतिः प्रेप्साकर्म (*haryatiḥ prepsākarma*) "haryati is an action of wishing to obtain" (Ni. 7-17), हर्यतं (*haryataṃ*) means wish for, desire. Just as in this verse the prayer इमं हवं शृणुतं सूक्तानि प्रति हर्यतं (*imaṃ havaṃ śṛṇutaṃ sūktāni prati haryataṃ*) "hear this call, take delight in the hymns" has been made to both together, so also separately a prayer with the same sequence of words occurs in different places. For example:
+
+<!-- P3500815 -->
+इमं यज्ञमिदं वचो जुजुषाण उपागहि (*imaṃ yajñamidaṃ vaco jujuṣāṇa upāgahi*) Come to this sacrifice, taking pleasure in this speech.
+
+<!-- P3500816 -->
+(Rigveda Samhita 1-107-2)
+
+<!-- P3500817 -->
+इमं यज्ञमिदं वचो जुजुषाण उपागहि (*imaṃ yajñamidaṃ vaco jujuṣāṇa upāgahi*) Come to this sacrifice, taking pleasure in this speech.
+
+<!-- P3500818 -->
+(Rigveda Samhita 1-91-10)
+
+<!-- P3500819 -->
+Just like the prayer made to Agni, in the verse 1-91-10 of the Rigveda Samhita the prayer is made to Soma without the slightest difference. In this verse both are joined. The meaning is: desire our sacrifice and our prayer with the greatest regard.
+
+<!-- P3500820 -->
+मयः (*mayaḥ*) Since it is read among the names of comfort, such as शर्म (*śarma*) and स्योमकं (*syomakaṃ*) (Ni. 3-13), मयः (*mayaḥ*) means comfort. Here it comes to mean giver of comfort. What kind of comfort is obtained by this has been stated in detail in the explanation of the verse 1-91-9 of the Rigveda Samhita. त्वं नो अग्ने वरुणस्य विद्वान्देवस्य हेळोऽव यासिसीष्ठाः (*tvaṃ no agne varuṇasya vidvāndevasya heḷo 'va yāsisīṣṭhāḥ*) O Agni, knowing, you may turn away from us the anger of the god Varuna. यजिष्ठो वह्नितमः शोशुचानो विश्वा द्वेषांसि प्रमुमुग्ध्यस्मत् (*yajiṣṭho vahnitamaḥ śośucāno viśvā dveṣāṃsi pramumugdhyasmat*) Best of sacrificers, best carrier, blazing, free us from all hatreds.
+
+<!-- P3500821 -->
+(Rigveda Samhita 4-1-4)
+
+<!-- P3500822 -->
+Its meaning:
+
+<!-- P3500823 -->
+O Agni, you who know all, turn away from us and remove the anger of Varuna, who is of the nature of a deity. You who are most worthy of worship, carrier of the oblation and shining, release us from all sins and destroy them.
+
+<!-- P3500824 -->
+अग्नीपर्जन्याववतं धियं मेऽस्मिवे सुहवा सुष्टुतिं नः (*agnīparjanyāvavataṃ dhiyaṃ me 'smive suhavā suṣṭutiṃ naḥ*) O Agni and Parjanya, protect my thought; easy to call in this call, accept our fine praise. इळामन्यो जनयद्गर्भमन्यः प्रजावतीरिष आ धत्तमस्मे (*iḷāmanyo janayadgarbhamanyaḥ prajāvatīriṣa ā dhattamasme*) One of you produces the earth, the other the embryo; bestow on us nourishment rich in offspring.
+
+<!-- P3500825 -->
+(Rigveda Samhita 6-52-16)
+
+<!-- P3500826 -->
+Its meaning: O deities Agni and Parjanya, protect my sacrificial action. O deities, easy to be reached by a good call, protect our fine praise in this call of ours for the sacrifice. Parjanya, one of you, produces food. O deities Agni and Parjanya, you filled us with food accompanied by offspring.
+
+<!-- P3500827 -->
+अग्ने देवाँ इह वह सादया योनिषु त्रिषु (*agne devām̐ iha vaha sādayā yoniṣu triṣu*) O Agni, bring the gods here and seat them in the three seats. परि भूष पिब ऋतुना (*pari bhūṣa piba ṛtunā*) Adorn them and drink with the season.
+
+<!-- P3500828 -->
+(Rigveda Samhita 1-15-4)
+
+<!-- P3500829 -->
+Its meaning:
+
+<!-- P3500830 -->
+O Agni, bring the deities to our sacrifice. Seat them in three separate places at the three pressings called the morning, midday and third pressings. Make suitable adornments, and you too drink the soma juice together with the deity of the season.
+
+<!-- P3500831 -->
+अग्नाविष्णू सजोषसेमा वर्धंतु वां गिरः (*agnāviṣṇū sajoṣasemā vardhantu vāṃ giraḥ*) O Agni and Visnu, of one accord, may our songs make you grow. द्युम्नैर्वाजेभिरा गतं (*dyumnairvājebhirā gataṃ*) Come with splendours and with strengths.
+
+<!-- P3500832 -->
+(Vai. Sha. 4-10-1)
+
+<!-- P3500833 -->
+Thus the eighth section in the seventh adhyaya of the Nirukta commentary composed by the revered sage Yaska is concluded.
+
+<!-- P3500834 -->
+अथ नवमः खंडः (*atha navamaḥ khaṇḍaḥ*) Now the ninth section.
+
+<!-- P3500835 -->
+The ninth section
+
+<!-- P3500836 -->
+पूषा त्वेतश्च्यावयतु प्र विद्वाननष्टपशुर्भुवनस्य गोपाः (*pūṣā tvetaścyāvayatu pra vidvānanaṣṭapaśurbhuvanasya gopāḥ*) May Pusan, the knowing one, whose cattle are not lost, the guardian of the world, lead you away from here. स त्वैतेभ्यः परिददत्पितृभ्योऽग्निर्देवेभ्यः सुविदत्रियेभ्यः (*sa tvaitebhyaḥ paridadatpitṛbhyo 'gnirdevebhyaḥ suvidatriyebhyaḥ*) May he hand you over to these fathers; Agni to the gods who have good wealth. (Rigveda Samhita 10-17-3) पूषा त्वेतः प्रच्यावयतु विद्वानसष्टपशुर्भुवनस्य गोपा इत्येष हि सर्वेषां भूतानां गोपायितादित्यः स त्वैतेभ्यः परिददत्पितृभ्य इति सांशयिकस्तृतीयः पादः पूषा पुरस्तास्तस्यान्वादेश इत्येकमग्निरुपरिष्टात्तस्य प्रकीर्तनेत्यपरम् (*pūṣā tvetaḥ pracyāvayatu vidvānasaṣṭapaśurbhuvanasya gopā ityeṣa hi sarveṣāṃ bhūtānāṃ gopāyitādityaḥ sa tvaitebhyaḥ paridadatpitṛbhya iti sāṃśayikastṛtīyaḥ pādaḥ pūṣā purastāstasyānvādeśa ityekamagnirupariṣṭāttasya prakīrtanetyaparam*) "May Pusan, the knowing one, whose cattle are not lost, the guardian of the world, lead you away from here": this one, the sun, is the guardian of all beings. "May he hand you over to these fathers": the third line is doubtful. One view is that Pusan comes first and the later words refer back to him; the other is that Agni, mentioned afterwards, is praised in the later words. अग्निर्देवेभ्यः सुविदत्रियेभ्यः (*agnirdevebhyaḥ suvidatriyebhyaḥ*) Agni to the gods who have good wealth. सुविदत्रं धनं भवति विंदतेर्वैकोपसर्गाद्ददातेर्वा स्याद्व्युपसर्गात् (*suvidatraṃ dhanaṃ bhavati vindatervaikopasargāddadātervā syādvyupasargāt*) Suvidatra is wealth; it is either from the root vid with one prefix, or from the root da with two prefixes. 9
+
+<!-- P3500837 -->
+पूषा त्वेतश्च्यावयतु प्रविद्वाननष्टपशुर्भुवनस्य गोपाः (*pūṣā tvetaścyāvayatu pravidvānanaṣṭapaśurbhuvanasya gopāḥ*) May Pusan, the knowing one, whose cattle are not lost, the guardian of the world, lead you away from here. सत्वैतेभ्यः परिददत्पितृभ्योऽग्निर्देवेभ्यः सुविदत्रियेभ्यः (*satvaitebhyaḥ paridadatpitṛbhyo 'gnirdevebhyaḥ suvidatriyebhyaḥ*) May he hand you over to these fathers; Agni to the gods who have good wealth.
+
+<!-- P3500838 -->
+(Rigveda Samhita 2-6-23)
+
+<!-- P3500839 -->
+Here is cited a Rik mantra that states separate praise for Pusan and Agni. Because there is a difference of opinion about the meaning of this mantra, a section has been devised for it. **NOTE**
+
+<!-- P3500840 -->
+पूषा त्वेतः प्रच्यावयुवतु विद्वानसष्टपशुर्भुवनस्य गोपा इत्येष हि सर्वेषां भूतानां गोपायिताऽदित्यः (*pūṣā tvetaḥ pracyāvayuvatu vidvānasaṣṭapaśurbhuvanasya gopā ityeṣa hi sarveṣāṃ bhūtānāṃ gopāyitā 'dityaḥ*) "May Pusan, the knowing one, whose cattle are not lost, the guardian of the world, lead you away from here": for he, the sun, is the guardian of all beings.
+
+<!-- P3500841 -->
+He explains the meaning of the mantra. Pusan is the one who nourishes the whole world; the meaning is the venerable sun. विद्वान् (*vidvān*), अनिष्टपशु (*aniṣṭapaśu*) and भुवनस्य गोपाः (*bhuvanasya gopāḥ*): these three are his epithets. Vidvan means one who knows everything directly, without any obstruction; therefore he is one whose cattle do not perish. Since all living beings live when the sun is present, the meaning is that he has wealth of cattle. Thus the sun, who stays in the atmosphere, is lord of the path and protector of all beings; may he take you, who have died, from this human world and by a special path place you in a better world. This is the sense of the two lines. There is no doubt in this meaning.
+
+<!-- P3500842 -->
+सत्वैतेभ्यः परिददत्पितृभ्य इति सांशयिकस्तृतीयः पादः (*satvaitebhyaḥ paridadatpitṛbhya iti sāṃśayikastṛtīyaḥ pādaḥ*) "May he hand you over to these fathers": the third line is doubtful.
+
+<!-- P3500843 -->
+That which has doubt is doubtful, samsayika; the meaning is that which is the subject of doubt. By the sutra संशयेमापन्नः (*saṃśayemāpannaḥ*) the affix thak is added to the word samsaya; for it the substitute ika comes, and the initial vowel takes vrddhi, so the form becomes samsayika. The meaning of the third line of the mantra is open to doubt. Since there is the pronoun sah (he), a doubt arises whom is to be taken by it.
+
+<!-- P3500844 -->
+पूषा पुरस्तात् (*pūṣā purastāt*) Pusan comes first.
+
+<!-- P3500845 -->
+He shows the form of the doubt. In the earlier sentence पूषा त्वेतश्च्यावयतु (*pūṣā tvetaścyāvayatu*) "May Pusan lead you away from here", the deity Pusan has been spoken of.
+
+<!-- P3500846 -->
+तस्यान्वादेशः इत्येकम् (*tasyānvādeśaḥ ityekam*) The later words are a repeated reference to him: this is one view.
+
+<!-- P3500847 -->
+If, having told one person to do one action, one takes the same person again in order to enjoin another action, this is called anvadesa. Some hold that, since a doer is told to carry out one task, namely प्रच्यावयतु (*pracyāvayatu*) "make him reach" a special world, and then is told the other task, "place him in the world of the fathers", and must be spoken of again, the pronoun sah refers to the deity Pusan himself. एकं दर्शनं (*ekaṃ darśanaṃ*) "this is one view" is to be supplied. Then it becomes clear that the previously cited mantra praises the deity Pusan with three lines and Agni with the last single line. Others support that the first two lines praise the deity Pusan and the next two lines praise Agni. Then it is established that the word for "he" refers to Agni. After Pusan has taken him by a special path to the better world, let the deity Agni, spoken of next, convey him to the world of the fathers. They construe the sentence thus: let that Agni place him among the gods who dwell in the midst of lightning and who have special knowledge or wealth.
+
+<!-- P3500848 -->
+अग्निरुपरिष्टात्तस्य प्रकीर्तना (*agnirupariṣṭāttasya prakīrtanā*) Agni comes later, his is the mention; इत्यपरम् (*ityaparam*) this is the other view. अग्निर्देवेभ्यः सुविदत्रियेभ्यः (*agnirdevebhyaḥ suvidatriyebhyaḥ*) Agni to the gods who have good wealth.
+
+<!-- P3500849 -->
+Since Agni is introduced in the fourth line, others are of the opinion that the word for "he" refers to the Agni spoken of next. The construction of the sentence has been explained before.
+
+<!-- P3500850 -->
+सुविदत्रं धनं भवति (*suvidatraṃ dhanaṃ bhavati*) Suvidatra is wealth. विंदते र्वैकोपसर्गात् (*vindate rvaikopasargāt*) From the root vid with one prefix, ददातेर्वा स्याद् द्व्युपसर्गात् (*dadātervā syād dvyupasargāt*) or it may be from the root da with two prefixes. 9
+
+<!-- P3500851 -->
+He explains the meaning and derivation of the word in the mantra. सुविदत्रं (*suvidatraṃ*) means wealth, riches. This word is formed from the root vid, in the sense of gaining, together with the one prefix su. The Unadi affix atran has come. Because of the rule of variation, the vowel i of the root does not take guna. The meaning is that one obtains it easily. Or it is formed from the root da, in the sense of giving, together with the two prefixes su and vi. Those who have suvidatra are suvidatriyas. In the Vedic language the affix ghen has come after the word suvidatra, with the substitute iya. **NOTE** The meaning is deities who dwell in the midst of lightning.
+
+<!-- P3500852 -->
+Thus the ninth section in the seventh adhyaya of the Nirukta commentary composed by the revered sage Yaska is finished.
+
+<!-- P3500853 -->
+अथः दशमु खंडः (*athaḥ daśamu khaṇḍaḥ*) Now the tenth section.
+
+<!-- P3500854 -->
+The tenth section
+
+<!-- P3500855 -->
+अथैतानींद्रभकीन्यंतरिक्षलोको माध्यंदिनं सवनं ग्रीष्मस्त्रिष्टुप् (*athaitānīndrabhakīnyantarikṣaloko mādhyandinaṃ savanaṃ grīṣmastriṣṭup*) Now these are the shares of Indra: the atmosphere world, the midday pressing, summer, the Tristubh metre, पंचदशस्तोवो बृहत्साम ये च देवगणाः समाम्नाताः मध्यमे स्थाने याश्च स्त्रियोऽथास्य कर्म रसानुप्रदानं वृत्रवधो या च का च बलकृतिरिंद्रकर्मैव तदथास्य संस्तविका देवा अग्निः सोमो वरुणः पूषा बृहस्पतिर्ब्रह्मणस्पतिः पर्वतः कुत्सोविष्णुर्वायुरथापि मित्रो वरुणेन संस्तूयते पूष्णा रुद्रेण च सोमोऽग्निना च पूषा वातेन च पर्जन्यः (*pañcadaśastovo bṛhatsāma ye ca devagaṇāḥ samāmnātāḥ madhyame sthāne yāśca striyo 'thāsya karma rasānupradānaṃ vṛtravadho yā ca kā ca balakṛtirindrakarmaiva tadathāsya saṃstavikā devā agniḥ somo varuṇaḥ pūṣā bṛhaspatirbrahmaṇaspatiḥ parvataḥ kutsoviṣṇurvāyurathāpi mitro varuṇena saṃstūyate pūṣṇā rudreṇa ca somo 'gninā ca pūṣā vātena ca parjanyaḥ*) the fifteenfold stoma, the brhat chant; and the groups of deities recited in the middle place; and the women; now his action is the giving of the juices, the slaying of Vrtra, and whatever deed of strength there is, that is the action of Indra; now the deities praised together with him are Agni, Soma, Varuna, Pusan, Brhaspati, Brahmanaspati, Parvata, Kutsa, Visnu and Vayu; also Mitra is praised with Varuna, Pusan with Rudra, Soma with Agni, Pusan with Vata, and Parjanya. 10
+
+<!-- P3500856 -->
+अथ एतानींद्रभक्तानि (*atha etānīndrabhaktāni*) Now these are the shares of Indra.
+
+<!-- P3500857 -->
+After explaining the shares of Agni in the previous section, he now explains the shares of Indra. Here too it is to be understood that what has relation to Indra, or whatever Indra possesses, is a share of Indra. The meaning is that what is stated next are the shares of Indra.
+
+<!-- P3500858 -->
+अंतरिक्षलोको (*antarikṣaloko*) The atmosphere world, माध्यंदिनं सवनं (*mādhyandinaṃ savanaṃ*) the midday pressing, ग्रीष्मः (*grīṣmaḥ*) summer, त्रिष्टुप् (*triṣṭup*) the Tristubh metre, पंचदशस्तोमो (*pañcadaśastomo*) the fifteenfold stoma, बृहत्साम (*bṛhatsāma*) the brhat chant. ये च देवगणाः समाम्नाताः मध्यमे स्थाने (*ye ca devagaṇāḥ samāmnātāḥ madhyame sthāne*) And the groups of deities recited in the middle place.
+
+<!-- P3500859 -->
+The atmosphere world, the midday course of work in the sacrifice, the summer season, the Tristubh metre, the fifteenfold stoma and the brhat chants are the shares of Indra. Whatever company of deities, beginning with the Maruts, is stated in the middle place, that is, in the atmosphere, these too become names of Indra.
+
+<!-- P3500860 -->
+याश्च स्त्रियः (*yāśca striyaḥ*) And the women.
+
+<!-- P3500861 -->
+It is to be understood that women such as Aditi are connected with Indra.
+
+<!-- P3500862 -->
+अथास्य कर्म (*athāsya karma*) Now his action: रसानुप्रदानं (*rasānupradānaṃ*) the giving of juices, वृत्रवधः (*vṛtravadhaḥ*) the slaying of Vrtra, या च का च बलकृतिरिंद्रकर्मैव तत् (*yā ca kā ca balakṛtirindrakarmaiva tat*) and whatever deed of strength there is, that is the action of Indra.
+
+**Progress note:** Done through PDF page 117
