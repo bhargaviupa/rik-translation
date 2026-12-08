@@ -486,7 +486,8 @@ def build_eng(cfg, html_only):
     body = body.replace('<span>p. 1</span></h3>', '<span>p. 1</span></h3><div class="om">ॐ</div>', 1)
     suk_ids = [h for h, l, c in toc if c == 'sukta']
     if fe and cfg.get('contents_en'):
-        ch = contents_en_html(cfg, fe, suk_ids, marks={int(x) for x in re.findall(r'(?m)^### Printed p\. (\d+)', md)} or None); blocks = []
+        pids = {int(x) for x in re.findall(r'id="p(\d+)"', body)}                  # the printed-page marks this book really has
+        ch = contents_en_html(cfg, fe, suk_ids, anchors=(set() if not pids else None), marks=pids or None); blocks = []
         ab = abbreviations_en(fe) if fe.get('abbreviations') else ''      # Vol 21 has no list of abbreviations
         idx = ''
     else:
