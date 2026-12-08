@@ -12377,4 +12377,113 @@ Now the seventeenth section (khanda). The seventeenth section. कदा मर�
 <!-- P3404035 -->
 Now the eighteenth section (khanda). The eighteenth section. पत्नीवन्तः सुता इम उशन्तो यन्ति वीतये (*patnīvantaḥ sutā ima uśanto yanti vītaye*) (these pressed ones, with their wives, eager, go to the feast) अपां जग्मिर्निचुम्पुणः (*apāṃ jagmirnicumpuṇaḥ*) (going to the waters, the nichumpuna). पत्नीवन्तः सुता इमेद्भिः सोमाः कामुयमाना यन्ति वीतये पानायापां गन्ता निचुम्पुणः (*patnīvantaḥ sutā imedbhiḥ somāḥ kāmuyamānā yanti vītaye pānāyāpāṃ gantā nicumpuṇaḥ*) (these pressed soma juices, with their wives, desiring, go with the waters to the drinking; nichumpuna is one who goes to the waters). समुद्रोऽपि निचुम्पुण उच्यते निचमनेन पूर्यत आवभृथोऽपि निचुम्पुण उच्यते निच्चैरस्मिन् क्वणन्ति नीच्चैर्दधतीति वा (*samudro 'pi nicumpuṇa ucyate nicamanena pūryata āvabhṛtho 'pi nicumpuṇa ucyate niccairasmin kvaṇanti nīccairdadhatīti vā*) (the ocean too is called nichumpuna, because it is filled by drinking; the avabhritha too is called nichumpuna, because in it they sound low, or because they hold low). अवभृथ निचुम्पुर्णेत्यपि निगमो भवति (*avabhṛtha nicumpurṇetyapi nigamo bhavati*) (there is also the Vedic text: avabhritha, nichumpuna). निचुम्पुण निचुङ्कुणेति च पदिर्गन्तुर्भवति यत् पद्यते (*nicumpuṇa nicuṅkuṇeti ca padirganturbhavati yat padyate*) (nichumpuna, nichunkuna; the root pad means a goer, because it goes). पत्नीवन्तः सुता इम उशन्तो यन्ति वीतये (*patnīvantaḥ sutā ima uśanto yanti vītaye*) अपां जग्मिर्निचुंपुणः (*apāṃ jagmirnicumpuṇaḥ*) पत्नीवन्तः सुता इमेद्भिः सोमाः कामयमाना यन्ति वीतये पानायापां गन्ता निचुंपुणः (*patnīvantaḥ sutā imedbhiḥ somāḥ kāmayamānā yanti vītaye pānāyāpāṃ gantā nicumpuṇaḥ*) (these pressed soma juices, with their wives, desiring, go with the waters to the drinking; nichumpuna is one who goes to the waters) (1). The Rik that is the example: पत्नीवंतः सुता इमे उशंतो यंति वीतये (*patnīvantaḥ sutā ime uśanto yanti vītaye*) अपां जग्मिर्निचुंपुणः (*apāṃ jagmirnicumpuṇaḥ*). Its meaning: these soma juices, mixed with water and just pressed, which are in the vessels called Vasativari and Ekadhana, are made ready for Indra's drinking and reach him alone; that is, Indra drinks that soma. And also the soma juice that satisfies by being drunk, pressed again from the pressed soma plants soaked in water, called rijisha, is likewise offered to Indra alone. In this Rik, having explained two or three kinds of meaning for the word nichumpunah, Yaska gives the derivation: निचुंपुणः (*nicumpuṇaḥ*) निचुंपुणः सोमो निचांतपृणो निचमनेन प्रीणाति (*nicumpuṇaḥ somo nicāntapṛṇo nicamanena prīṇāti*) (nichumpuna is soma, which satisfies by drinking). पत्नीवंतः सुता इमु उशंतो यंति वीतये (*patnīvantaḥ sutā imu uśanto yanti vītaye*) अपां जग्मिर्निचुंपुणः (*apāṃ jagmirnicumpuṇaḥ*) (these pressed ones, with their wives, eager, go to the feast; going to the waters, the nichumpuna).
 
-**Progress note:** Done through PDF page 726
+<!-- done W0148 (PDF pp. 727-730) -->
+<!-- P3404036 -->
+पत्नीवंतः सुता इमेद्भिः सोमाः कामयमाना यंति वीतये पानायापां गंता निचुंपुणः (*patnīvantaḥ sutā imedbhiḥ somāḥ kāmayamānā yanti vītaye pānāyāpāṃ gantā nicumpuṇaḥ*) (these pressed soma juices, with the waters, desiring, go to the drinking; nichumpuna is one who goes to the waters) (Si. 5-18). Nichumpuna means soma, an intoxicating food; for when this (soma) is mixed with water and drunk, exhilaration or joy arises. Therefore soma has the name nichumpuna. These pressed soma juices, mixed with the water that helps them, go near with regard to those who drink, for drinking; that is, those who drink soma drink with regard the soma juice mixed with water (the water of the jar called Vasativari). Here the word patnivantah means mixed with water, in the sense: patnibhih adbhih tadvantah. Therefore soma juice mixed with water has the name nichumpu. समुद्रोऽपि निचुंपुण उच्यते (*samudro 'pi nicumpuṇa ucyate*) (the ocean too is called nichumpuna) निचमनेन पूर्यते (*nicamanena pūryate*) (it is filled by drinking). Nichumpuna also means the ocean; for, because it is filled with water, the ocean too is called nichumpuna. अवभृथोऽपि निचुंपुण उच्यते नीचैरस्मिन् क्वणंति नीचैर्दधतीति वा (*avabhṛtho 'pi nicumpuṇa ucyate nīcairasmin kvaṇanti nīcairdadhatīti vā*) (the avabhritha too is called nichumpuna, because in it they sound low, or because they hold low). अवभृथ निचुंपुण इत्यपि निगमो भवति (*avabhṛtha nicumpuṇa ityapi nigamo bhavati*) (there is also the Vedic text: avabhritha, nichumpuna). निचुंपुण निचुंकुणेति (*nicumpuṇa nicuṅkuṇeti*) (nichumpuna, nichunkuna) (Nirukta 5-18). The avabhritha, the rite of the last day of the sacrifice, is also called nichumpuna. For in the rite of that day the mantras and the like are recited very softly, in a low voice, नीचैरस्मिन् क्वणंति (*nīcairasmin kvaṇanti*) (in it they sound low); or on that day नीचैर्दधतीति वा (*nīcairdadhatīti vā*) (or because they hold low), that is, the sacrificial vessels are carried off by low persons, servants, attendants and the like; therefore the avabhritha has the name nichumpuna. In some places the usage nichunkuna occurs. This word has the same meaning; that is, these two words nichumpuna and nichunkuna are synonyms indicating the same meaning. अवभृथ निचुंपुण निचीरुशसि निचंकुण (*avabhṛtha nicumpuṇa nicīruśasi nicaṅkuṇa*) is the example of a scriptural text in this matter. समुद्रोऽपि निचुंपुण उच्यते, निचमनेन पूर्यते (*samudro 'pi nicumpuṇa ucyate, nicamanena pūryate*) (the ocean too is called nichumpuna, it is filled by drinking) (2). अवभृथोऽपि निचुंपुण उच्यते नीचैरस्मिन् क्वणन्ति नीचैर्दधतीति वा (*avabhṛtho 'pi nicumpuṇa ucyate nīcairasmin kvaṇanti nīcairdadhatīti vā*) (the avabhritha too is called nichumpuna, because in it they sound low, or because they hold low). अवभृथ निचुंपुण (*avabhṛtha nicumpuṇa*) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) (there is also this Vedic text: avabhritha, nichumpuna) (4). This was explained in the preceding sentence.
+
+<!-- P3404037 -->
+निचुंपुण निचुंकुणेति च (*nicumpuṇa nicuṅkuṇeti ca*) (nichumpuna and nichunkuna) (4) (18).
+
+<!-- P3404038 -->
+The two words Nichampuna and Nichankuna have been explained earlier.
+
+<!-- P3404039 -->
+पदम् (*padam*) (63)
+
+<!-- P3404040 -->
+पदिर्गन्तुर्भवति यत् पद्यते (*padirganturbhavati yat padyate*) (padi is a goer, because it goes).
+
+<!-- P3404041 -->
+Padi means one who goes, one who goes on foot; one who walks with the feet.
+
+<!-- P3404042 -->
+Thus ends the eighteenth section (khanda).
+
+<!-- P3404043 -->
+Here the eighteenth section is concluded.
+
+<!-- P3404044 -->
+The nineteenth section (khanda).
+
+<!-- P3404045 -->
+The nineteenth section.
+
+<!-- P3404046 -->
+सुगुरसत् सुहिरण्यः स्वश्वो बृहदस्मै वय इन्द्रो दधाति (*sugurasat suhiraṇyaḥ svaśvo bṛhadasmai vaya indro dadhāti*) (may he have good cows, good gold, good horses; Indra gives him great food) यस्त्वा यन्तं वसुना प्रातरित्वो मुक्षीजयेव पदिमुत्सिनाति (*yastvā yantaṃ vasunā prātaritvo mukṣījayeva padimutsināti*) (who, with wealth, binds you, coming early in the morning, as a net binds a bird). सुगर्भवति सुहिरण्याः सुश्वो महच्चास्मै वय इन्द्रो दधाति यस्त्वा यन्तमन्नेन प्रातरागा-मिन्नतिथे मुक्षीजयेव पदिमुत्सिनाति (*sugarbhavati suhiraṇyāḥ suśvo mahaccāsmai vaya indro dadhāti yastvā yantamannena prātarāgā-minnatithe mukṣījayeva padimutsināti*) (let him have good cows, good gold, good horses, and Indra gives him great food, who with food binds you, a guest coming in the morning, as a net binds a bird). कुमारो मुक्षीजा मोचनाच्च सयनाच्च ततनाच्च पादुः पद्यतेः (*kumāro mukṣījā mocanācca sayanācca tatanācca pāduḥ padyateḥ*) (a boy; mukshija is so called from releasing, from lying down and from spreading; padu is from pad). आविः स्वः कृणुते गूहते बुसं स पादुरस्य निर्णिजो न मुच्यते (*āviḥ svaḥ kṛṇute gūhate busaṃ sa pādurasya nirṇijo na mucyate*) (he makes the heaven manifest, he hides the busa; that padu is not freed from his garment). आविष्कुरुते भासमादित्यो गूहते बुसं (*āviṣkurute bhāsamādityo gūhate busaṃ*) (the sun makes light manifest, he hides the busa). बुसमित्युदकनाम ब्रवीतेः शब्दकर्मणो (*busamityudakanāma bravīteḥ śabdakarmaṇo*) (busa is a name for water; from bru, the act of sounding) भ्रंशतेर्वा (*bhraṃśatervā*) (or from bhramsh) यद्वर्षन् पातयत्युदकं रश्मिभिस्तत् प्रत्यादत्ते (*yadvarṣan pātayatyudakaṃ raśmibhistat pratyādatte*) (because, raining, it makes the water fall, and that he takes back with his rays).
+
+<!-- P3404047 -->
+सुगुरसत्सुहिरण्यः स्वश्वो बृहदस्मै वय इन्द्रो दधाति (*sugurasatsuhiraṇyaḥ svaśvo bṛhadasmai vaya indro dadhāti*) यस्त्वा यन्तं वसुना प्रातरित्वो मुक्षी-जयेव पदिमुत्सिनाति (*yastvā yantaṃ vasunā prātaritvo mukṣī-jayeva padimutsināti*) (the Rik: may he have good cows, good gold, good horses; Indra gives him great food, who, with wealth, binds you coming early in the morning, as a net binds a bird). सुगुर्भवति सुहिरण्यः स्वश्वो महच्चास्मै वय इन्द्रो दधाति यस्त्वा यन्तमन्नेन प्रातरागामिन्नतिथे (*sugurbhavati suhiraṇyaḥ svaśvo mahaccāsmai vaya indro dadhāti yastvā yantamannena prātarāgāminnatithe*) (he has good cows, good gold, good horses, and Indra gives him great food, who with food binds you, a guest coming in the morning). मुक्षीजयेव पदिमुत्सिनाति (*mukṣījayeva padimutsināti*) (as a net binds a bird) कुमारः (*kumāraḥ*) (a boy). मुक्षीजा मोचनाच्च सयनाच्च ततनाच्च (*mukṣījā mocanācca sayanācca tatanācca*) (mukshija is so called from releasing, lying down and spreading) (1).
+
+<!-- P3404048 -->
+The Rik that is the example:
+
+<!-- P3404049 -->
+सुगुरसत्सुहिरण्यः स्वश्वो बृहदस्मै वय इंद्रो दधाति (*sugurasatsuhiraṇyaḥ svaśvo bṛhadasmai vaya indro dadhāti*) (may he have good cows, good gold, good horses; Indra gives him great food) यस्त्वा यंतं वसुना प्रातरित्वोमुक्षीजयेव पदिमुत्सिनाति (*yastvā yantaṃ vasunā prātaritvomukṣījayeva padimutsināti*) (who, with wealth, binds you, coming early in the morning, as a net binds a bird).
+
+<!-- P3404050 -->
+(Rigveda Samhita 1-125-2)
+
+<!-- P3404051 -->
+Its meaning:
+
+<!-- P3404052 -->
+O son, may that king who, as animals are bound with a rope, stopped you, who were coming in the morning (from the gurukula), by giving wealth in cows and the like, be endowed with excellent cows, horses and gold. May Indra grant him abundant food.
+
+<!-- P3404053 -->
+Here the word padi means a bird.
+
+<!-- P3404054 -->
+अथ कक्षीवतः पिता आनीतेन धनेन संतुष्टः राजानं बहुप्रकारेण आशास्ते (*atha kakṣīvataḥ pitā ānītena dhanena santuṣṭaḥ rājānaṃ bahuprakāreṇa āśāste*) (now Kakshivan's father, pleased with the wealth brought, blesses the king in many ways). Kakshivan's father, seeing the riches given by Svanaya, was greatly pleased and blessed Svanaya in many ways. This Rik also tells the manner of that blessing. The author of the Nirukta gives this explanation of this Rik.
+
+<!-- P3404055 -->
+सुगुर्भवति सुहिरण्यः स्वश्वो महच्चास्मै वय इंद्रो दधाति यस्त्वा यंतमन्नेन प्रातरागामिन्नतिथे (*sugurbhavati suhiraṇyaḥ svaśvo mahaccāsmai vaya indro dadhāti yastvā yantamannena prātarāgāminnatithe*) (he has good cows, good gold, good horses, and Indra gives him great food, who with food binds you, a guest coming in the morning). मुक्षीजयेव पदिमुत्सिनाति कुमारः (*mukṣījayeva padimutsināti kumāraḥ*) (as a net binds a bird, a boy). मुक्षीजा मोचनाच्च सयनाच्च ततनाच्च (*mukṣījā mocanācca sayanācca tatanācca*) (mukshija is so called from releasing, lying down and spreading).
+
+<!-- P3404056 -->
+(Nirukta 5-19)
+
+<!-- P3404057 -->
+The purport: as a boy checks the course of a bird by a device in the form of a net, so may Indra grant still more abundantly wealth of cows, gold and the like to that king who drew you, who happened to come as a guest in the morning, by a device in the form of wealth and gold.
+
+<!-- P3404058 -->
+सुगुः असत् (*suguḥ asat*) शोभनैर्बहुभिर्गोभिस्त्वान् भवतु (*śobhanairbahubhirgobhistvān bhavatu*) (may he be possessed of many fine cows). The sense is: may he obtain still more abundantly excellent cows.
+
+<!-- P3404059 -->
+प्रातरित्वः (*prātaritvaḥ*) प्रातरागामिन्नतिथे पुत्र (*prātarāgāminnatithe putra*) (O son, guest coming in the morning). O one who happened to arrive as a guest early in the morning, while returning from the gurukula: thus the son (Kakshivan) is addressed.
+
+<!-- P3404060 -->
+From the root i, in the sense of going, the word itvan is formed, meaning one who goes or comes. Pratar-itvan and agre-tvan: that is, one who comes in the morning, one who goes in front. In this Rik and in the Rik before it, the word pratar-itvan is an epithet of Kakshivan and of Svanaya. The meaning is that Svanaya came to Kakshivan in the morning itself, and that Kakshivan came as a guest in the morning itself.
+
+<!-- P3404061 -->
+पदिं (*padiṃ*) पदिर्गंतुर्भवति यत् पद्यते (*padirganturbhavati yat padyate*) (padi is a goer, because it goes) (Nirukta 5-19). Because he goes (moves about), the epithet padi is applied to a moving person.
+
+<!-- P3404062 -->
+मुक्षीजयेव (*mukṣījayeva*) मुच्यमाना सती बंधनं जनयतीति मुक्षीजा मृगपक्ष्यादिबंधनी रज्जुः (*mucyamānā satī bandhanaṃ janayatīti mukṣījā mṛgapakṣyādibandhanī rajjuḥ*) (mukshija is a rope that, when released, produces a binding, which binds animals, birds and the like). The meaning is: a net which, spread below, binds animals, birds and the like.
+
+<!-- P3404063 -->
+मुक्षीजा मोचनाच्च सयनाच्च ततनाच्च (*mukṣījā mocanācca sayanācca tatanācca*) (mukshija is so called from releasing, lying down and spreading).
+
+<!-- P3404064 -->
+(Nirukta 5-19)
+
+<!-- P3404065 -->
+A net is called mukshija, whether from being spread down, from flying over the ground, or from being cast out widely over the ground.
+
+<!-- P3404066 -->
+उत्सिनाति (*utsināti*) उद्गम्य सिनाति (*udgamya sināti*) (he rises and binds). बध्नाति (*badhnāti*) (he binds). He binds. On the way he attracted you with wealth, gold and the like and stopped your journey; therefore the sense is that he bound you. The riches of wealth, gold and the like are compared to the net, and Kakshivan to the birds and the like.
+
+<!-- P3404067 -->
+पादुः (*pāduḥ*) (64)
+
+<!-- P3404068 -->
+पादुः पद्यतेः (*pāduḥ padyateḥ*) (padu is from pad). आविः स्वः कृणुते गूहते बुसं स पादुरस्य निर्णिजो न मुच्यते (*āviḥ svaḥ kṛṇute gūhate busaṃ sa pādurasya nirṇijo na mucyate*) (he makes the heaven manifest, he hides the busa; that padu is not freed from his garment). आविष्कुरुते भासमादित्यो गूहते बुसम् (*āviṣkurute bhāsamādityo gūhate busam*) (the sun makes light manifest, he hides the busa). बुसमित्युदकनाम ब्रवीतेः शब्दकर्मणः (*busamityudakanāma bravīteḥ śabdakarmaṇaḥ*) (busa is a name for water; from bru, the act of sounding) भ्रंशतेर्वा (*bhraṃśatervā*) (or from bhramsh). यद्वर्षन्न्वा-तयत्युदकं रश्मिभिस्तत्प्रत्यादत्ते (*yadvarṣannvā-tayatyudakaṃ raśmibhistatpratyādatte*) (because, raining, it makes the water fall, and that he takes back with his rays) (2) (19).
+
+<!-- P3404069 -->
+The Rik that is the example:
+
+<!-- P3404070 -->
+सा ते जीवातुरुत तस्य विद्धि मा स्मृतादृगपगूहः समर्ये (*sā te jīvāturuta tasya viddhi mā smṛtādṛgapagūhaḥ samarye*) (that is your life; know it; let not one of such sort conceal himself in the battle) आवि स्वः कृणुते गूहते बुसं स पादुरस्य निर्णिजो न मुच्यते (*āvi svaḥ kṛṇute gūhate busaṃ sa pādurasya nirṇijo na mucyate*) (he makes the heaven manifest, he hides the busa; that padu is not freed from his garment).
+
+<!-- P3404071 -->
+Its meaning:
+
+**Progress note:** Done through PDF page 730
