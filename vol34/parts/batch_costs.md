@@ -24,3 +24,4 @@
 | windows 79-83 | agent sonnet | (pending) | |
 | windows 79-83 | agent sonnet | 234,223 tokens | |
 | windows 84-88 | agent sonnet | 256,250 tokens | |
+| windows 89-93 | agent sonnet | (pending) | |
