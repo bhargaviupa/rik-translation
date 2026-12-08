@@ -7472,4 +7472,179 @@ This mantra sets forth the praise of Apva. O deity presiding over sin, confuse t
 <!-- P3502469 -->
 He explains the meaning of the mantra. It was explained earlier. Here darkness means bewilderment of the mind, that is, no duty appearing.
 
-**Progress note:** Done through PDF page 339
+<!-- done W0066 (PDF pp. 339-345) -->
+<!-- P3502470 -->
+अग्नाय्यग्नेः पत्नी (*agnāyyagneḥ patnī*) Agnayi is the wife of Agni. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this mantra. (33)
+
+<!-- P3502471 -->
+He shows the explanation of the word Agnayi, which has come up in due order. Agnayi is Svaha Devi, the wife of Agni; or she may be another. By the sutra beginning Vrishakapyagni, when the word Agni shows the feminine, the vowel e is substituted; the feminine affix ngish is added, and the substitution of ay takes place. The Rigveda mantra to be stated next sets forth the praise of Agnayi.
+
+<!-- P3502472 -->
+Thus in the ninth adhyaya of the Nirukta commentary composed by the sage Sri Yaska, the thirty-third section is completed.
+
+<!-- P3502473 -->
+Now the thirty-fourth khanda; the thirty-fourth section.
+
+<!-- P3502474 -->
+इहेंद्राणीमुप ह्वये वरुणानीं स्वस्तये (*ihendrāṇīmupa hvaye varuṇānīṃ svastaye*) Here I call upon Indrani and Varunani for our welfare. अग्नायीं सोमुपीतये (*agnāyīṃ somupītaye*) I call Agnayi for the drinking of soma. (Rigveda Samhita 1-22-12) इति सा निगदव्याख्याता (*iti sā nigadavyākhyātā*) Thus it is explained by the recital of the text itself. (34)
+
+<!-- P3502475 -->
+इहेंद्राणी मुसह्वये वरुणानीं स्वस्तये (*ihendrāṇī musahvaye varuṇānīṃ svastaye*) Here I call upon Indrani and Varunani for our welfare. अग्ना- यीं सोमुपीतये (*agnā- yīṃ somupītaye*) I call Agnayi for the drinking of soma. (Rigveda Samhita 1-2-6 9) **NOTE**
+
+<!-- P3502476 -->
+He cites the mantra that sets forth the praise of Agnayi. In this sacrificial rite I invite the wife of Agni for the drinking of soma. For our welfare I call the wife of Indra and the wife of Varuna. He makes it known that, the meaning of the mantra being easy, it is explained by the recital of the text alone.
+
+<!-- P3502477 -->
+Thus in the ninth adhyaya of the Nirukta composed by the sage Sri Yaska, the thirty-fourth section is completed.
+
+<!-- P3502478 -->
+Now the thirty-fifth khanda; the thirty-fifth section.
+
+<!-- P3502479 -->
+अथातोऽष्टौ द्वंद्वान्युलूखलमुसले उलूखलं व्याख्यातं मुसलं मुहुः सरं तयोरेषा भवति (*athāto 'ṣṭau dvandvānyulūkhalamusale ulūkhalaṃ vyākhyātaṃ musalaṃ muhuḥ saraṃ tayoreṣā bhavati*) Now, then, eight pairs: the mortar and the pestle. The mortar has been explained; the pestle is so called from muhuh and sara (going again and again); of these two there is this mantra. (35)
+
+<!-- P3502480 -->
+अथातोऽष्टौ द्वंद्वानि (*athāto 'ṣṭau dvandvāni*) Now, then, eight pairs. उलूखलमुसले (*ulūkhalamusale*) The mortar and the pestle.
+
+<!-- P3502481 -->
+Earlier, the horses and the others belonging to the earth region were explained. Because the pairs are different from those, he now begins another topic. After the explanation of words standing singly, we shall now state eight pairs in order. Since the rule of the single remainder (ekashesha) is an exception to the dual compound, even though the single remainder is prescribed in Havirdhane and the like, mentioning them is proper on account of their likeness in company. Since there are many pairs, he shows by the rule of restriction that there are just eight. The two pairs Ushasanakta and Daivya Hotarau were explained there under the general head of the Apri hymns, so they are not stated again here for fear of repetition. Mitravaruna and the others are not stated because praise is possible for each of them separately. Because Divamusala and the others have no separate praise, only the mortar and pestle and the like are stated, by their association. Of these eight, the mortar and pestle, being material things, are read first. They are also well known as the abode of the earth. Ulukhalamusale is one word; since it has been formed as a dual compound, meaning the mortar and the pestle, the dual number has come.
+
+<!-- P3502482 -->
+उलूखलं व्याख्यातं (*ulūkhalaṃ vyākhyātaṃ*) The mortar has been explained. मुसलं मुहुसरं (*musalaṃ muhusaraṃ*) The pestle is muhusara. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this mantra.
+
+<!-- P3502483 -->
+Ulukhala means the mortar. It was explained earlier (9-30). Musala means the pestle. Muhusara has become musala. It goes again and again to pound paddy and the like. When the word muhuh stands as the first member, the suffix alac is added to the root sri meaning to go, and muhuh is replaced by musa. Because it strikes down after lifting up, muhuh saralam has become musala. The mantra to be stated next sets forth the praise of the mortar and pestle.
+
+<!-- P3502484 -->
+Thus in the ninth adhyaya of the Nirukta composed by the sage Sri Yaska, the thirty-fifth section is completed.
+
+<!-- P3502485 -->
+Now the thirty-sixth khanda; the thirty-sixth section.
+
+<!-- P3502486 -->
+आयजी वाजसातमा ता ह्युच्चा विजर्भृतः (*āyajī vājasātamā tā hyuccā vijarbhṛtaḥ*) The two most worthy of worship, winners of food, those two, on high, are borne about. हरी इवांधासि बप्सता (*harī ivāndhāsi bapsatā*) Like two horses they eat the foods. (Rigveda Samhita 1-28-7) आयुष्टव्ये अन्नानां संभक्ततमो ते ह्युच्चैर्विप्रियेते हरी इवान्नानि भुंजाने (*āyuṣṭavye annānāṃ sambhaktatamo te hyuccairvipriyete harī ivānnāni bhuñjāne*) The two to be praised, the best distributors of foods, those two are moved apart on high, like two horses eating foods. हविर्धाने हविषां निधाने (*havirdhāne haviṣāṃ nidhāne*) The two Havirdhana, the two receptacles of oblations. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this mantra. (36)
+
+<!-- P3502487 -->
+आयजी वाजसातमा ता ह्युच्चा विजर्भृतः (*āyajī vājasātamā tā hyuccā vijarbhṛtaḥ*) The two most worthy of worship, winners of food, those two, on high, are borne about. हरी इवांधांसि बप्सता (*harī ivāndhāṃsi bapsatā*) Like two horses they eat the foods. (Rigveda Samhita 1-2-26)
+
+<!-- P3502488 -->
+He cites the mantra that sets forth the praise of the mortar and pestle. This mortar and this pestle are most worthy of reverence. They possess food. They sound with a deep and mature voice. Like two horses, may they prepare the food in our houses.
+
+<!-- P3502489 -->
+आयुष्टव्ये अन्नानां संभक्ततमो ते ह्युच्चैर्विह्रि- येते हरी इवान्नानि भुंजाने (*āyuṣṭavye annānāṃ sambhaktatamo te hyuccairvihri- yete harī ivānnāni bhuñjāne*) The two to be praised, the best distributors of foods, those two are moved apart on high, like two horses eating foods.
+
+<!-- P3502490 -->
+He explains the meaning of the mantra. It is clear in meaning.
+
+<!-- P3502491 -->
+हविर्धाने हविषां निधाने (*havirdhāne haviṣāṃ nidhāne*) The two Havirdhana, the two receptacles of oblations. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this mantra. (36)
+
+<!-- P3502492 -->
+He shows the explanation of the word Havirdhane. This too is a word ending in the dual. Since it is prescribed by the single remainder, which is an exception to the dual compound, its reckoning among the pairs is to be understood as secondary. It is the name of the vessel in which the oblation, which consists of the soma plant, is placed. The affix lyut is added in the sense of the place. The mantra to be stated next sets forth the praise of the Havirdhana.
+
+<!-- P3502493 -->
+Thus in the ninth adhyaya of the Nirukta composed by the sage Sri Yaska, the thirty-sixth section is completed.
+
+<!-- P3502494 -->
+Now the thirty-seventh khanda; the thirty-seventh section.
+
+<!-- P3502495 -->
+आ वामुपस्थमद्रुहा देवाः सीदंतु यज्ञियाः (*ā vāmupasthamadruhā devāḥ sīdantu yajñiyāḥ*) May the gods worthy of sacrifice, free from malice, sit in your lap. इहाद्य सोमपीतये (*ihādya somapītaye*) Here today for the drinking of soma. (Rigveda Samhita 2-41-21) आसीदंतु वामुपस्थ उपस्थानमद्रोग्ध्व्ये इति वा यज्ञिया देव यज्ञसंपादिना इहाद्य सोम-पानाय (*āsīdantu vāmupastha upasthānamadrogdhvye iti vā yajñiyā deva yajñasampādinā ihādya soma-pānāya*) May they sit in your lap, in your place of attendance, those not to be injured; or the gods worthy of sacrifice, the accomplishers of the sacrifice, here today for the drinking of soma. द्यावापृथिव्यौ व्याख्याते (*dyāvāpṛthivyau vyākhyāte*) The Heaven and Earth are explained. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this mantra. (37)
+
+<!-- P3502496 -->
+आवा मुपस्थमद्रुहा देवाः सीदंतु यज्ञिया (*āvā mupasthamadruhā devāḥ sīdantu yajñiyā*) May the gods worthy of sacrifice, free from malice, sit in your lap. इहाद्य सोमपीतये (*ihādya somapītaye*) Here today for the drinking of soma. (Rigveda Samhita 2-8-10)
+
+<!-- P3502497 -->
+He cites the mantra that sets forth the praise of the particular vessels that hold the oblation. O Heaven and Earth, the support for the placing of the oblation, in your lap, free from malice, may the gods worthy of the sacrifice be present, on the day of this rite, for the drinking of soma.
+
+<!-- P3502498 -->
+आसीदंतु वामुपस्थ उपस्थाने यज्ञिया देवाः यज्ञसंपादिनः इहाद्य सोमपानायु (*āsīdantu vāmupastha upasthāne yajñiyā devāḥ yajñasampādinaḥ ihādya somapānāyu*) May they sit in your lap, in the place of attendance, the gods worthy of sacrifice, the accomplishers of the sacrifice, here today for the drinking of soma.
+
+<!-- P3502499 -->
+He explains the meaning of the mantra. The place where you come and stay is the upasthana. Yajniyah are those worthy of the sacrifice, that is, those who accomplish the sacrifice.
+
+<!-- P3502500 -->
+द्यावापृथिव्यौ व्याख्याते (*dyāvāpṛthivyau vyākhyāte*) The Heaven and Earth are explained. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this mantra. (37)
+
+<!-- P3502501 -->
+The pair Dyavaprithivyau has come in due order. By the sutra Va chhandasi the preceding similar vowel comes, and it becomes Dyavaprithivi. This word, set forth as a dual compound in the sense of Dyauh and Prithivi, was explained earlier. From the root div, meaning to shine, with the affix divip, dyauh is formed: that which shines, the heaven. By the rule Pratheh shivan samprasaranam cha, from the root prath with the affix shivan, prithivi is formed. The followers of the Puranas say that this earth is fifty crore yojanas in extent. When the compound Dyauh cha prithivi cha is made, by the sutra Divo dyava the substitute dyava comes. The mantra to be stated next tells the praise of Heaven and Earth.
+
+<!-- P3502502 -->
+Thus in the ninth adhyaya of the Nirukta composed by the sage Sri Yaska,
+
+<!-- P3502503 -->
+the thirty-seventh section is completed.
+
+<!-- P3502504 -->
+Now the thirty-eighth khanda
+
+<!-- P3502505 -->
+The thirty-eighth section.
+
+<!-- P3502506 -->
+द्यावा नः पृथी इमं सिध्रमद्य दिविस्पृशम् (*dyāvā naḥ pṛthī imaṃ sidhramadya divispṛśam*) O Heaven and Earth, today this accomplishing sacrifice of ours that touches the sky, यज्ञं देवेषु यच्छतम् (*yajñaṃ deveṣu yacchatam*) offer the sacrifice among the gods. (Rigveda Samhita 1-41-20) द्यावापृथिव्यौ न इमं साधनमद्य दिविस्पृशं यज्ञं देवेषु नियच्छतां (*dyāvāpṛthivyau na imaṃ sādhanamadya divispṛśaṃ yajñaṃ deveṣu niyacchatāṃ*) May Heaven and Earth today direct this accomplishing sacrifice of ours, touching the sky, to the gods. विपाट्छुतुद्र्यौ व्याख्याते (*vipāṭchutudryau vyākhyāte*) The Vipat and Shutudri are explained. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this mantra. (38)
+
+<!-- P3502507 -->
+द्यावा नः पृथिवी इमं सिध्रमद्य दिविस्पृशं (*dyāvā naḥ pṛthivī imaṃ sidhramadya divispṛśaṃ*) O Heaven and Earth, today this accomplishing sacrifice of ours that touches the sky, यज्ञं देवीषु यच्छतम् (*yajñaṃ devīṣu yacchatam*) offer the sacrifice among the gods.
+
+<!-- P3502508 -->
+(Rigveda Samhita 2-8-10)
+
+<!-- P3502509 -->
+He cites the mantra that sets forth the praise of Heaven and Earth. O Heaven and Earth, carry for us this sacrifice, which accomplishes heaven and reaches as far as the gods, for the sake of the gods.
+
+<!-- P3502510 -->
+द्यावापृथिव्यौ न इमं साधनमद्य दिविस्पृशं यज्ञं देवेषु नियच्छतम् (*dyāvāpṛthivyau na imaṃ sādhanamadya divispṛśaṃ yajñaṃ deveṣu niyacchatam*) May Heaven and Earth today direct this accomplishing sacrifice of ours, touching the sky, to the gods.
+
+<!-- P3502511 -->
+He explains the meaning of the mantra. That which touches the world of heaven is divisprik. The sacrifice extends as far as there and reaches the gods.
+
+<!-- P3502512 -->
+विपाट्छुतुद्र्यौ व्याख्याते (*vipāṭchutudryau vyākhyāte*) The Vipat and Shutudri are explained. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this mantra. (38)
+
+<!-- P3502513 -->
+The pair Vipat-Shutudri has come in due order. It was explained earlier as Vipat and Shutudri. Vipat is so called because of splitting (Ni. 9-26): while flowing it goes splitting the earth, and so it has become Vipat. Shutudri is so called because it runs off with sorrow (Ni. 9-26): it drives away sorrow. The mantra to be stated next sets forth the praise of the pair Vipat and Shutudri.
+
+<!-- P3502514 -->
+Thus in the ninth adhyaya of the Nirukta composed by the sage Sri Yaska,
+
+<!-- P3502515 -->
+the thirty-eighth section is completed.
+
+<!-- P3502516 -->
+Now the thirty-ninth khanda
+
+<!-- P3502517 -->
+The thirty-ninth section.
+
+<!-- P3502518 -->
+प्र पर्वतानामुशती उपस्थादश्वे इव विषिते हासमाने (*pra parvatānāmuśatī upasthādaśve iva viṣite hāsamāne*) Longing, from the lap of the mountains, like two horses set free, laughing, गावेव शुभ्रे मातरा रिहाणे विपाट्छुतुद्री पयसा जवेते (*gāveva śubhre mātarā rihāṇe vipāṭchutudrī payasā javete*) like two bright cows licking their young, Vipat and Shutudri speed along with water. (Rigveda Samhita 3-33-1) पर्वतानामुपस्थादुपस्थानादुशंत्यसौ कामयमाने अश्वे इव विमुक्ते इति वा विषण्णे इति वा हासमाने (*parvatānāmupasthādupasthānāduśantyasau kāmayamāne aśve iva vimukte iti vā viṣaṇṇe iti vā hāsamāne*) From the lap of the mountains, from the place of attendance, these two desiring, like two horses, released, or dejected, laughing; हासतिः स्वधर्म्यं हर्षमाणे वा (*hāsatiḥ svadharmyaṃ harṣamāṇe vā*) hasati is a word of its own kind, or rejoicing; गावाविव शुभ्रे शोभने मातरौ संरिहाणे विपाट्छुतुद्र्यौ पयसा प्रजवेते (*gāvāviva śubhre śobhane mātarau saṃrihāṇe vipāṭchutudryau payasā prajavete*) like two cows, bright, beautiful, mothers licking, Vipat and Shutudri speed along with water. आत्र्णी अर्तन्यौ वारण्यौ वारिषण्यौ वा (*ātrṇī artanyau vāraṇyau vāriṣaṇyau vā*) Atrni: the two ends of the bow, the two that hold off, or the two that move in water. तयोःरेषा भवति (*tayoḥreṣā bhavati*) Of these two there is this mantra. (39)
+
+<!-- P3502519 -->
+प्र पर्वतानामुशती उपस्थादश्वे इव विषितेहासमाने (*pra parvatānāmuśatī upasthādaśve iva viṣitehāsamāne*) Longing, from the lap of the mountains, like two horses set free, laughing, गावेवशुभ्रेमातरा रिहाणे विपाट्छुतुद्री पयसा जवेते (*gāvevaśubhremātarā rihāṇe vipāṭchutudrī payasā javete*) like two bright cows licking their young, Vipat and Shutudri speed along with water.
+
+<!-- P3502520 -->
+(Rigveda Samhita 3-2-13)
+
+<!-- P3502521 -->
+He cites the mantra that sets forth the praise of Vipat and Shutudri. Like horses let loose from the stable, going gladly in mutual rivalry, like cows running swiftly to lick their calves, these rivers Vipat and Shutudri, issuing from the middle region of the mountains, filled with water, flow swiftly with the wish to meet one another. May they be shallow for us.
+
+<!-- P3502522 -->
+पर्वतानामुपस्थादुपस्थाना दुशंत्या कामयमाने अश्वे इव विमुक्ते इति वा विषण्णे इति वा हासमाने (*parvatānāmupasthādupasthānā duśantyā kāmayamāne aśve iva vimukte iti vā viṣaṇṇe iti vā hāsamāne*) From the lap of the mountains, from the place of attendance, these two desiring, like two horses, released, or dejected, laughing; हासतिः स्पर्धायूम् (*hāsatiḥ spardhāyūm*) hasati means rivalry; हर्षमाणे वा गावाविव शुभ्रे शोभने मातरौ संरिहाणे विपाट्छुतुद्र्यौ पयसा प्रजवेते (*harṣamāṇe vā gāvāviva śubhre śobhane mātarau saṃrihāṇe vipāṭchutudryau payasā prajavete*) or rejoicing; like two cows, bright, beautiful, mothers licking, Vipat and Shutudri speed along with water.
+
+<!-- P3502523 -->
+He explains the meaning of the mantra. When one horse is let loose and another is tied to the yoke and the like, each looking at the other, they laugh as if in jest. There is joy also from mutual rivalry. Shubhra means those that bring about good. The root ju is of the Sautra group, read in the sense of going and speed. Although it is read in the parasmaipada, here by interchange it takes the atmanepada. If one follows the view of Kshirasvamin, who reads ju in the sense of going, then, being of both voices, there is no fault whatever.
+
+<!-- P3502524 -->
+आत्र्णी—अर्तन्यौ वारण्यौ वारिषण्यौ वा (*ātrṇī—artanyau vāraṇyau vāriṣaṇyau vā*) Atrni: the two ends of the bow, the two that hold off, or the two that move in water. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this mantra. (39)
+
+<!-- P3502525 -->
+He shows the explanation of the word Atrni, which has come in due order. The tip of the bow (dhanushkoti) is called Atrni. It is formed from the root r meaning to go. They are the two that make the arrow shoot away from the bow. When the affix ni comes by the sutra Vahishrishru, the root takes the substitute art. The feminine affix ngish comes by the sutra Kridikarat. Devaraja has explained: they go, they come together with the bowstring being drawn, or they become the two instruments of injury. The mantra to be stated next tells the praise of the Atrni, the tip of the bow.
+
+<!-- P3502526 -->
+Thus in the ninth adhyaya of the Nirukta composed by the sage Sri Yaska,
+
+<!-- P3502527 -->
+the thirty-ninth section is completed.
+
+**Progress note:** Done through PDF page 345
