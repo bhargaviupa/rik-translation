@@ -9086,4 +9086,110 @@ This present verse, सविता यंत्रैः (*savitā yantraiḥ*)
 <!-- P3503000 -->
 Now the thirty-third section (khanda). हिरण्यस्तूपः सवितर्यथा त्वांगिरसो जुह्वे वाजे अस्मिन् । (*hiraṇyastūpaḥ savitaryathā tvāṅgiraso juhve vāje asmin |*) "Hiranyastupa, O Savitri, as the Angirasa called you in this contest," एवा त्वार्चन्नवसे वंदमान सोमस्येवांशुं प्रति जागराहवं (*evā tvārcannavase vandamāna somasyevāṃśuṃ prati jāgarāhavaṃ*) "so I, Archan, praising you for help, wake the call as one wakes the stalk of Soma" (Rigveda Samhita 10-149-5). हिरण्यस्तूपो हिरण्यमयः स्तूपो हिरण्यमयः सूपोस्येति वा स्तूपः स्त्यायतेः संघातः सकतर्यथा त्वांगिरसो जुह्वे वाजेऽन्नेऽस्मिन्नेवं त्वार्चन्नवनाय वंदमानः सोमस्येवांशुं प्रतिजागर्य्यहं त्वष्टा व्याख्यातस्तस्यैषा भवति ॥ (*hiraṇyastūpo hiraṇyamayaḥ stūpo hiraṇyamayaḥ sūposyeti vā stūpaḥ styāyateḥ saṅghātaḥ sakataryathā tvāṅgiraso juhve vāje 'nne 'sminnevaṃ tvārcannavanāya vandamānaḥ somasyevāṃśuṃ pratijāgaryyahaṃ tvaṣṭā vyākhyātastasyaiṣā bhavati ‖*) "Hiranyastupa: a golden stupa, or he has a golden stupa; stupa is a mass, from the root stya; Savitri, as the Angirasa called you in this food-contest; so I, praising you for help, wake the call as one wakes the stalk of Soma; Tvashtri has been explained; of him is this verse." **NOTE** 33. हिरण्यस्तूपः सवितर्यथा त्वांगिरसो जुह्वे वाजे अस्मिन् । (*hiraṇyastūpaḥ savitaryathā tvāṅgiraso juhve vāje asmin |*) "Hiranyastupa, O Savitri, as the Angirasa called you in this contest," एवा त्वार्चन्नवसे वंदमानः सोमस्येवांशुं प्रति जागराहवं ॥ (*evā tvārcannavase vandamānaḥ somasyevāṃśuṃ prati jāgarāhavaṃ ‖*) "so I, Archan, praising you for help, wake the call as one wakes the stalk of Soma." (Rigveda Samhita 8-8-7) He quotes the Hairanyastupa mantra that conveys the praise of Savitri. O god Savitri, the impeller of all, just as Hiranyastupa, my father, the son of Angiras, called you in the sacrificial rite for the sake of food, so I, named Archan, call you, praising you for protection. Having called thus, just as the sacrificer remains watchful in guarding the Soma juice until the sacrifice is complete, I shall worship you until the sacrifice ends. हिरण्यस्तूपो हिरण्यमयस्तूपो वा । (*hiraṇyastūpo hiraṇyamayastūpo vā |*) "Hiranyastupa, or one with a golden stupa." स्तूपः स्त्यायु-तेः संघातः । (*stūpaḥ styāyu-teḥ saṅghātaḥ |*) "Stupa is a mass, from the root stya." सवितर्यथा त्वांगिरसो जुह्वे वाजे अन्ने अस्मिन्, (*savitaryathā tvāṅgiraso juhve vāje anne asmin,*) "Savitri, as the Angirasa called you in this contest, in food;" एवं त्वार्चन्नवनायु वंदमानः सोमस्येवांशुं प्रतिजागर्य्यहम् ॥ (*evaṃ tvārcannavanāyu vandamānaḥ somasyevāṃśuṃ pratijāgaryyaham ‖*) "so I, Archan, praising you for help, wake the call as one wakes the stalk of Soma." He explains the meaning of the mantra. One who has a golden stupa is Hiranyastupa. The word stupa means a mass. The root is styai, in the sense of sound and mass; when the suffix pa comes, the root is replaced by stu. Because the suffix has the mark k, guna does not occur.
 
-**Progress note:** Done through PDF page 440
+<!-- done W0086 (PDF pp. 441-446) -->
+<!-- P3503001 -->
+त्वष्टा व्याख्यातस्तस्यैषा भवति ॥ (*tvaṣṭā vyākhyātastasyaiṣā bhavati ‖*) "Tvashtri has been explained; of him is this verse." (33) The author shows the etymology of the word Tvashtri, which comes next in order. It has been explained already where it is said that Tvashtri is so called because he pervades quickly (Ni. 8-13). The mantra that follows sets forth the praise of the deity Tvashtri. हिरण्यस्तूपः सवितर्यथा त्वांगिरसो जुह्वे वाजे अस्मिन् । (*hiraṇyastūpaḥ savitaryathā tvāṅgiraso juhve vāje asmin |*) "Hiranyastupa, O Savitri, as the Angirasa called you in this contest," एवा त्वार्चन्नवसे वंदमानः सोमस्येवांशुं प्रति (*evā tvārcannavase vandamānaḥ somasyevāṃśuṃ prati*) "so I, Archan, praising you for help, as one wakes the stalk of Soma, wake the call." (5) O Savitri, the impeller of all, just as my father, called Hiranyastupa, the son of the sage Angiras, called you with prayer for the sake of food and other offerings, so I also call you with prayer for my protection. Just as at a sacrifice the sacrificers guard the Soma plants with great care, so I too shall be very watchful in your service (in praising you). The sage called Archan, the seer of this hymn, is the son of the sage called Hiranyastupa, the son of the famous sage Angiras; that is, Archan is a grandson of Angiras. In the present verse this sage makes mention of the fact that his father, the sage Hiranyastupa, praised the deity Savitri in the thirty-fifth hymn of the first mandala of the Rigveda Samhita. The family of the sage Angiras is very large and famous. There are forty-four members of this sage's family who are seers of hymns in the Rigveda. Hiranyastupa, the father of the sage Archan, the seer of the present hymn, is one of them. The hymns seen by the sage Hiranyastupa are these: in the first mandala the hymns 31-35 (71 verses); in the 9th mandala the fourth hymn (10 verses); the 9th hymn (10 verses); in all seven hymns (21 verses in all). **NOTE** The hymn seen by the sage Archan of the present hymn is this one only, that is, only the 149th hymn of the 10th mandala, which has 5 verses. For this verse Yaska has given the etymology: हिरण्यस्तूपो हिरण्यमयस्तूपो हिरण्यमयःस्तूपोऽस्येति वा । (*hiraṇyastūpo hiraṇyamayastūpo hiraṇyamayaḥstūpo 'syeti vā |*) "Hiranyastupa: a golden stupa, or he has a golden stupa." स्तूपः स्त्यायतेः संघातः । (*stūpaḥ styāyateḥ saṅghātaḥ |*) "Stupa is a mass, from the root stya." सवितर्यथा त्वांगिरसो जुह्वे वाजे अस्मिन्नेवं त्वार्चन्नवनाय वंदमानः सोमस्येवांशुं प्रति जागर्य्यहं ॥ (*savitaryathā tvāṅgiraso juhve vāje asminnevaṃ tvārcannavanāya vandamānaḥ somasyevāṃśuṃ prati jāgaryyahaṃ ‖*) "Savitri, as the Angirasa called you in this contest, so I, Archan, praising you for help, am watchful as for the stalk of Soma." (Ni. 10-33) Hiranya means of gold, or shining like gold; stupa means a mass of hair, a tuft of hair. The word stupa is formed from the root stya, meaning to gather together. The hair on the head gathered together and tied in a knot is called a tuft; stupa means a tuft. Because the tuft of this sage called Hiranyastupa shone like gold, this name came to the sage. O Savitri, now I call you with prayer to receive the offering prepared at this sacrifice. At a sacrifice the sacrificer looks after the Soma plants with great care. In the same way, in the matter of praising and praying to you for protection, I shall be very careful; thus the sage says here.
+
+<!-- P3503002 -->
+Thus the thirty-third section in the tenth chapter of the Nirukta-bhashya composed by the revered sage Yaska is concluded.
+
+<!-- P3503003 -->
+Now the thirty-fourth section (khanda). देवस्त्वष्टा सविता विश्वरूपः पुपोष प्रजाः पुरुधा जजान । (*devastvaṣṭā savitā viśvarūpaḥ pupoṣa prajāḥ purudhā jajāna |*) "The god Tvashtri, the impeller, of all forms, nourished the creatures and begot them in many ways;" इमा च विश्वा भुवनान्यस्य महद्देवाना मसुरत्वमेकं । (*imā ca viśvā bhuvanānyasya mahaddevānā masuratvamekaṃ |*) "and all these worlds are his; great is the one asuratva (lordly power) of the gods." (Rigveda Samhita 2-55-19) देवस्त्वष्टा सविता सर्वरूपः पोषति प्रजाः रसानुप्रदानेन बहुधा चेमा जनयति इमानि च सर्वाणि भूतान्युदकान्यस्य (*devastvaṣṭā savitā sarvarūpaḥ poṣati prajāḥ rasānupradānena bahudhā cemā janayati imāni ca sarvāṇi bhūtānyudakānyasya*) "The god Tvashtri, the impeller, of all forms, nourishes the creatures by giving them sap, and begets them in many ways; and all these beings, the waters, are his;" the next word, which reads mahachchhasmai, is given here in English only: great is for him. देवानामसुरत्वमेकं प्रज्ञावत्त्वं वानवत्त्वं वासि वासुरिति प्रज्ञाना मास्यत्यनर्थान स्ताश्चास्यामर्था असुरत्वमादिलुप्तं वातो वातीति सतस्तस्यैषा भवति ॥ (*devānāmasuratvamekaṃ prajñāvattvaṃ vānavattvaṃ vāsi vāsuriti prajñānā māsyatyanarthāna stāścāsyāmarthā asuratvamādiluptaṃ vāto vātīti satastasyaiṣā bhavati ‖*) "The one asuratva of the gods means possession of intelligence, or possession of breath; asu is a name for intelligence, it throws away what is useless, and the aims of that are with it; asuratva is vasuratva with the first letter lost; Vata is so called because he blows; of him is this verse." (34) **NOTE**
+
+<!-- P3503004 -->
+देवस्त्वष्टा सविता विश्वरूपः पुपोष प्रजाः पुरुधा जजान । (*devastvaṣṭā savitā viśvarūpaḥ pupoṣa prajāḥ purudhā jajāna |*) "The god Tvashtri, the impeller, of all forms, nourished the creatures and begot them in many ways;" इमा च विश्वा भुवनान्यस्य (*imā ca viśvā bhuvanānyasya*) "and all these worlds are his; great is the one lordly power of the gods." (Rigveda Samhita 2-3-31)
+
+<!-- P3503005 -->
+He quotes the mantra that sets forth the praise of Tvashtri. O Tvashtri, the impeller of all as the inner controller, or the middle god who has brought forth all beings, you are of many kinds of forms and create many kinds of creatures. Having created them, you nourish them by giving them sap and the like. All this water of every kind belongs to that god Tvashtri. By this water alone you possess the chief and abundant lordship over origin, maintenance and dissolution.
+
+<!-- P3503006 -->
+देवस्त्वष्टा सविता सर्वरूपः पोषयति प्रजा (*devastvaṣṭā savitā sarvarūpaḥ poṣayati prajā*) "The god Tvashtri, the impeller, of all forms, nourishes the creatures" by giving them sap, बहुधा चेमा जनयति, इमानि च सर्वाणि भूतानि, उदकान्यस्य, महच्छास्मै (*bahudhā cemā janayati, imāni ca sarvāṇi bhūtāni, udakānyasya, mahacchāsmai*) "and begets them in many ways; and all these beings, the waters, are his; great is for him" the one lordly power of the gods; the words that follow give the meaning: possession of intelligence, or possession of breath; asu is a name for intelligence; नामास्यत्यनर्थानस्ताश्चास्यामर्था असुरत्वमादिलुप्तं ॥ (*nāmāsyatyanarthānastāścāsyāmarthā asuratvamādiluptaṃ ‖*) "it throws away what is useless, and the aims are of it; asuratva is vasuratva with the first letter lost."
+
+<!-- P3503007 -->
+He explains the sense of the mantra. The word bhutani is the explanation of the word bhuvanani; here it means water. The word bhuvana is read in the list of names of water (Nigha. 1-12-14). In the word asya the genitive has the sense of the relation of property and owner. Since this whole world of beings is his, he not only creates it but also nourishes it and makes it grow. In asmai the dative stands in the sense of the genitive. Since this is the one chief strength of the gods, greatness has come to them. For the word asuratva they have given the explanation possession of intelligence. The word asu is read in the list of names of intelligence (Nigha. 3-9-6). It is only because they have intelligence that they remove troubles and the like. The root is asu, in the sense of throwing, with the unadi suffix u. One who has asu is asura; the suffix ra has come in the sense of possession. Or all aims are included in this intelligence; only those who are possessed of intelligence obtain all aims in the world. Thus the gods have the power of producing and the like both from this intelligence and from water. One who has no intelligence, however many means and riches he has, cannot reach success. Asu also means breath. As Amara says, पुंसि भूम्यसवः प्राणाः (*puṃsi bhūmyasavaḥ prāṇāḥ*) "in the masculine, bhumi and asavah mean the breaths." Those who are endowed with breath; the suffix ra is in the sense of possession as before. Some explain it as those who have food from water and the like. Some explain that in vasuratvam, by the loss of the first letter, asuratvam has come about. Vasu means ray (wealth is not meant here). The sense is that they have rays from water. The god Tvashtri is endowed with all these powers.
+
+<!-- P3503008 -->
+वातीति सतः । (*vātīti sataḥ |*) "Vata is so called because he blows, being constant." तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) "Of him is this verse." (34)
+
+<!-- P3503009 -->
+He shows the etymology of the word Vata, which comes next in order. He is one who has constant movement. The root is va, in the sense of going and smelling, with the unadi suffix tan. By the word satah the determination of the root and the agent is made clear. The word vayu is formed through the choice among the three humours, wind, bile and phlegm; this one must be understood as formed from wind alone. The Rik mantra that follows sets forth the praise of Vata.
+
+<!-- P3503010 -->
+Thus the thirty-fourth section in the tenth chapter of the Nirukta composed by the revered sage Yaska is concluded.
+
+<!-- P3503011 -->
+Now the thirty-fifth section (khanda). वात आ वातु भेषजं शंभु मयोभु नो हृदे । (*vāta ā vātu bheṣajaṃ śambhu mayobhu no hṛde |*) "May Vata blow hither a remedy, healing and gladdening, for our heart;" प्र ण आयूंषि तारिषत् (*pra ṇa āyūṃṣi tāriṣat*) "may he prolong our lives." (Rigveda Samhita 10-186-1) वात आवातु भैषज्यानि शंभु मयोभु च नो हृदयाय प्रवर्धयतु च न (*vāta āvātu bhaiṣajyāni śambhu mayobhu ca no hṛdayāya pravardhayatu ca na*) "May Vata blow hither remedies, healing and gladdening, for our heart, and may he prolong our" life. The rest of the sentence says: Agni has been explained; of him is this verse. (35)
+
+<!-- P3503012 -->
+वात आवातु भेषजं शंभुमयोभुनो हृदे । (*vāta āvātu bheṣajaṃ śambhumayobhuno hṛde |*) "May Vata blow hither a remedy, healing and gladdening, for our heart;" प्र ण आयूंषि तारिषत् ॥ (*pra ṇa āyūṃṣi tāriṣat ‖*) "may he prolong our lives." (Rigveda Samhita 8-8-44) (Sama. Sam. Chha. A. 2-2-4-10).
+
+<!-- P3503013 -->
+He quotes the mantra that sets forth the praise of Vata. O Vata, the god of the middle region, the wind, blow towards us whatever medicine is wholesome, taking it up. May it destroy our disease. May those medicines bring happiness to our heart. May our span of life too grow up to the full period of life.
+
+<!-- P3503014 -->
+वात आवातु भैषज्यानि शंभु मयोभु च नो हृदयाय । (*vāta āvātu bhaiṣajyāni śambhu mayobhu ca no hṛdayāya |*) "May Vata blow hither remedies, healing and gladdening, for our heart;" प्रवर्धयतु च न आयुः ॥ (*pravardhayatu ca na āyuḥ ‖*) "and may he prolong our life."
+
+<!-- P3503015 -->
+He explains the sense of the mantra. For the beauty of the sense, a difference of number is stated in bheshajyani and ayuh. Bheshajyam is the same as bheshajam; the suffix shyan is in the sense of the thing itself. So Amara says that bheshaja, aushadha, bheshajya and agada are names of medicine. Because he blows over the many kinds of herbs and roots, he carries their essence in him. By taking it alone the disease is quieted.
+
+<!-- P3503016 -->
+तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) "Of him is this verse." Agni has been explained. (35)
+
+<!-- P3503017 -->
+He shows the etymology of the word Agni, which comes next in order. It has been explained earlier, by the words agranih bhavati and so on (Ni. 7-14). Here only it is to be understood that he is a god of the middle region. The mantra that follows sets forth the praise of Agni.
+
+<!-- P3503018 -->
+वात आ वातु भेषजं शंभु मयोभु नो हृदे । (*vāta ā vātu bheṣajaṃ śambhu mayobhu no hṛde |*) "May Vata blow hither a remedy, healing and gladdening, for our heart;" प्र ण आयूंषि तारिषत् ॥ (*pra ṇa āyūṃṣi tāriṣat ‖*) "may he prolong our lives." (1) 28 **NOTE** For the delight of our mind, may the wind come blowing towards us a wholesome medicine that quiets disease and gives happiness to the mind, and may that wind increase our life, that is, make us live long.
+
+<!-- P3503019 -->
+Yaska has given the etymology for this verse.
+
+<!-- P3503020 -->
+वाते आ वातु भैषज्यानि शंभु मयोभु च नो हृदयोय प्रवर्धयॆतु च न आयुः ॥ (*vāte ā vātu bhaiṣajyāni śambhu mayobhu ca no hṛdayoya pravardhayètu ca na āyuḥ ‖*) "May Vata blow hither remedies, healing and gladdening, for our heart, and may he prolong our life." (Ni. 10-35)
+
+<!-- P3503021 -->
+Shambhu means that which gives happiness to the body, that is, that which removes disease. Mayobhu means that which gives good to the mind, that is, delight. These two kinds of medicines, that is, means of happiness, may the wind come blowing towards us for the delight of our mind, that is, may he blow them to us. And may he increase the measure of our life.
+
+<!-- P3503022 -->
+Thus the thirty-fifth section in the tenth chapter of the Nirukta composed by the revered sage Yaska is concluded.
+
+<!-- P3503023 -->
+Now the thirty-sixth section (khanda).
+
+<!-- P3503024 -->
+The thirty-sixth section.
+
+<!-- P3503025 -->
+प्रति त्यं चारुमध्वरं गोपीथाय प्र हूयसे । (*prati tyaṃ cārumadhvaraṃ gopīthāya pra hūyase |*) "To that lovely sacrifice you are invoked for the drinking;" मरुद्भिरग्न आगहि । (*marudbhiragna āgahi |*) "O Agni, come with the Maruts." (Rigveda Samhita 1-19-1) तं प्रति चारुमध्वरं सोमपानाय प्रहूयसे (*taṃ prati cārumadhvaraṃ somapānāya prahūyase*) "To that lovely sacrifice you are invoked for the drinking of Soma;" the words so 'gne, O Agni, are given in English only; मरुद्भिः सहागच्छेति कमन्यं (*marudbhiḥ sahāgaccheti kamanyaṃ*) "come together with the Maruts; whom other" than the middle god would he speak of? तस्यैषापरा भवति ॥ (*tasyaiṣāparā bhavati ‖*) "Of him is this other verse." (36)
+
+<!-- P3503026 -->
+प्रति त्यं चारुमध्वरं गोपीथाय प्र हूयसे । (*prati tyaṃ cārumadhvaraṃ gopīthāya pra hūyase |*) "To that lovely sacrifice you are invoked for the drinking;" मरुद्भिरग्न आगहि ॥ (*marudbhiragna āgahi ‖*) "O Agni, come with the Maruts." (Rigveda Samhita 1-1-36-1)
+
+<!-- P3503027 -->
+He quotes the mantra that sets forth the praise of Agni, the god of the middle region. O Agni, you come to the famous sacrifice free of defects of limb and are greatly invoked by us for the drinking of Soma. Knowing this, come with the Marut deities.
+
+<!-- P3503028 -->
+तं प्रति चारुमध्वरं सोमपानाय प्रहूयसे (*taṃ prati cārumadhvaraṃ somapānāya prahūyase*) "To that lovely sacrifice you are invoked for the drinking of Soma;" मरुद्भिः साहागच्छेति कमन्यं मध्यमादेव मुवक्ष्यत् । (*marudbhiḥ sāhāgaccheti kamanyaṃ madhyamādeva muvakṣyat |*) "come together with the Maruts; whom other than the middle god would he speak of?" तस्यैष्यापरा भवति ॥ (*tasyaiṣyāparā bhavati ‖*) "Of him is this other verse." (36)
+
+<!-- P3503029 -->
+He explains the sense of the mantra. Although it is well known that the god Agni belongs to the earth region, here, because he is invoked for the drinking of Soma and because association with the Marut deities is stated, and because that is the mark of Indra, the deity of the middle region, he is none other than the middle god. In this mantra the drinking of Soma is stated by the word gopithaya, so the mark is not clear; to show a clear mark he states the next mantra. Since the subject of Soma is set forth there, it becomes clear that Agni is the middle god.
+
+<!-- P3503030 -->
+प्रति त्यं चारुमध्वरं गोपीथाय प्र हूयसे । (*prati tyaṃ cārumadhvaraṃ gopīthāya pra hūyase |*) "To that lovely sacrifice you are invoked for the drinking;" मरुद्भिरग्न आ गहि ॥ (*marudbhiragna ā gahi ‖*) "O Agni, come with the Maruts." (1)
+
+<!-- P3503031 -->
+O Agni, in every excellent sacrifice that is performed without the faults of deficiency, excess or omission, you are invoked for the drinking of Soma. Therefore now come here together with the Marut deities.
+
+<!-- P3503032 -->
+Yaska has explained the meaning of this verse in the Nirukta. That explanation is the same as the commentator has stated. There is no difference.
+
+<!-- P3503033 -->
+Tyam is tam; it is a pronoun. By a change of form, tyam stands in place of tam. We give, by way of example, one or two verses in which the word tyam has the sense of tam.
+
+<!-- P3503034 -->
+त्यं चिदत्रिमृतजुरमर्थमश्वं न यातवे । (*tyaṃ cidatrimṛtajuramarthamaśvaṃ na yātave |*) "Him, Atri, aged by the truth, like a horse for going, the aim." (Rigveda Samhita 10-143-1)
+
+<!-- P3503035 -->
+त्यं सुमेषं महॆयू स्वर्विदं शतं यस्य सुभ्वः साकमीरते । (*tyaṃ sumeṣaṃ mahèyū svarvidaṃ śataṃ yasya subhvaḥ sākamīrate |*) "Him of good offerings, finder of heaven, whose hundred good helpers rise up together." (Rigveda Samhita 1-32-1)
+
+**Progress note:** Done through PDF page 446
