@@ -34,3 +34,4 @@ Every id of kn.md, once, in the same order, each alone on its line in square bra
 - 15. A danda (।, ॥) may be dropped from a copy; it must never stand outside a copy.
 - 16. A ⟦ ⟧ copy is closed at the end of its paragraph (never across [Pid] lines); a numeral inside a quoted Sanskrit span ends the copy: write the number outside it and add a **NOTE** if it looks like a stray page number.
 - 17. Remarks are caught by words such as 'as printed', 'sic', 'in the print', 'garbled in the' (the gate now names the match). A paragraph that is only a separator line (---) or only a list of copies still needs one English word of rendering. A printed numeral in the middle of a sutra: end the copy, write the number outside, add a **NOTE**.
+- 18. The abbreviation ನಿ. in a reference is rendered 'Ni.' (as printed, not expanded to Nirukta or Nighantu) in new windows; windows 1-158 of Vol 34 may expand it either way (see vol34/review/DECISIONS.md).

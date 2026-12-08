@@ -8,3 +8,5 @@
 - Head marks (a `[?]` in the first line of a page, the running head) removed in bulk (user, Dec 7 2026); counts in `head_marks_removed.tsv`. Only word marks remain.
 
 - Word marks of Vol 34 resolved by the user's own corrected file (Dec 8 2026): all 925 marks, 4 unmarked edits. Every change is a row of `user_corrections_applied.tsv`. No `[?]` remains in Vol 34.
+
+- Nirukta Vol 34 translation: the abbreviation ನಿ. in references was expanded inconsistently in the early windows (the brief said Nighantu, agents wrote Nirukta). Decision (Dec 9 2026, no question to the user): from window 164 it is written "Ni." as printed; a later script pass can unify the early windows. Not decided by the editor.
