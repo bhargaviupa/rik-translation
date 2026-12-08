@@ -5303,4 +5303,101 @@ The word ilah is derived either from the root id, which has the sense of praisin
 <!-- P3501751 -->
 प्राचीनं बर्हिः प्रदिशा पृथिव्या वस्तोरस्या वृज्यते अग्रे अह्नां (*prācīnaṃ barhiḥ pradiśā pṛthivyā vastorasyā vṛjyate agre ahnāṃ*) The eastward barhis is spread out by the direction of the earth, at the break of day. व्य प्रथते वितरं वरीयो देवेभ्यो अदितये स्योनं (*vya prathate vitaraṃ varīyo devebhyo aditaye syonaṃ*) It spreads wider and broader for the gods, for Aditi, comfortable. (4)
 
-**Progress note:** Done through PDF page 251
+<!-- done W0051 (PDF pp. 251-255) -->
+<!-- P3501752 -->
+The eastward-pointing seat of darbha grass is spread out early in the morning, with a guiding mantra, to cover the earth in the form of the sacrificial altar. The barhis, extended so as to be comfortable for the gods and for Aditi, is spread out widely.
+
+<!-- P3501753 -->
+बर्हिः (*barhiḥ*) Barhis. बर्हिः परिबर्हणात् (*barhiḥ paribarhaṇāt*) Barhis is so called from cutting around. तस्यैषा भवति (*tasyaiṣā bhavati*) There is this verse about it. प्राचीनं बर्हिः प्रदिशा पृथिव्या वस्तोरस्या वृज्यते अग्रे अह्नां (*prācīnaṃ barhiḥ pradiśā pṛthivyā vastorasyā vṛjyate agre ahnāṃ*) The eastward barhis is spread out by the direction of the earth, at the break of day. व्य प्रथते वितरं वरीयो देवेभ्यो आदितये स्योनं (*vya prathate vitaraṃ varīyo devebhyo āditaye syonaṃ*) It spreads wider and broader for the gods, for Aditi, comfortable. प्राचीनं बर्हिः प्रदिशा पृथिव्या वसनायूस्या प्रवृज्यते अग्रे अह्नां बर्हिः पूर्वाह्ने तद्विप्रथते वितरं विकीर्णतरमिति वा (*prācīnaṃ barhiḥ pradiśā pṛthivyā vasanāyūsyā pravṛjyate agre ahnāṃ barhiḥ pūrvāhne tadviprathate vitaraṃ vikīrṇataramiti vā*) The eastward barhis is spread out over the earth for covering it, at the beginning of the days, that is, in the forenoon; it is spread out widely, more scattered, or more extensive; वरीयो वरतरमुरुतरं वा देवोभ्यश्चादितये च स्योनं (*varīyo varataramurutaraṃ vā devobhyaścāditaye ca syonaṃ*) variyas means more choice or more ample, for the gods and for Aditi, comfortable. स्योनमिति सुखनाम स्यतेरवस्यंत्यैतत् सेवितव्यं भवतीति वा (*syonamiti sukhanāma syateravasyantyaitat sevitavyaṃ bhavatīti vā*) Syonam is a name of comfort, from the root syati, or because people rest in it, or because it is to be resorted to.
+
+<!-- P3501754 -->
+(Ni. 8-9)
+
+<!-- P3501755 -->
+बर्हिः परिबर्हणात् (*barhiḥ paribarhaṇāt*) Barhis is so called from cutting around. तस्यैषा (*tasyaiṣā*) There is this verse about it. Barhis means darbha grass cut evenly and spread as a seat. For the gods, prayed to and invoked in the sacrifice, to come and sit, a seat has been prepared. The seat prepared by spreading evenly cut darbha grass in three layers, one layer upon another so that it is soft to sit on, is called barhis. This seat called barhis is also used for placing the oblations and the like; the oblations and the like are not placed on the ground but on the seat spread with darbha. The darbha used for this seat is cut evenly, that is, to one measure. The word barhis has the sense of being cut around. This darbha is also called barhis because it grows very quickly. A verse containing this word, namely the present verse, is given here as an example.
+
+<!-- P3501756 -->
+प्राचीनं बर्हिः प्रदिशा पृथिव्या वसनायूस्याः (*prācīnaṃ barhiḥ pradiśā pṛthivyā vasanāyūsyāḥ*) The eastward barhis, by the direction, over the earth for covering it, is spread out. Prachinam means toward the east, or with the tips of the darbha (the fore parts) toward the east; barhis means darbha cut to one even measure; pradisha means as prescribed, facing east or north, with the mantra of spreading; it is spread out on the earth in order to cover it. The meaning of the sentence is that on the sacrificial altar, in order that the gods may come and sit, darbha cut to one measure is spread eastward-tipped, with the mantra of spreading, over the earth like a covering.
+
+<!-- P3501757 -->
+अग्रे अह्नां बर्हिः पूर्वाह्ने (*agre ahnāṃ barhiḥ pūrvāhne*) Agre ahnam means at the beginning of the day, that is, in the forenoon; the barhis spreads out widely. The meaning is that the spreading of the darbha is done widely in the forenoon (early morning).
+
+<!-- P3501758 -->
+वितरं विकीर्णतरमिति वा विस्तीर्णमिति वा वरीयो वरतरमुरुतरं वा देवेभ्यश्चा दितये (*vitaraṃ vikīrṇataramiti vā vistīrṇamiti vā varīyo varataramurutaraṃ vā devebhyaścā ditaye*) Vitaram means more scattered, spread out, or more extended, spread out widely; variyah means more choice or more excellent, better than the other parts of the sacrifice; urutaram means more abundant. The spreading of the darbha, abundant and excellent, is prepared and laid out widely so that the gods and Aditi may come and sit comfortably, for them, comfortable. This is the purport.
+
+<!-- P3501759 -->
+स्योनमिति सुखनाम स्यतेरवस्यंत्यैतत् सेवितव्यं भवतीति (*syonamiti sukhanāma syateravasyantyaitat sevitavyaṃ bhavatīti*) Syonam is a name of comfort, or. Syona means comfort. The word syona is derived either from the root syati, meaning to obtain rest, or because people obtain rest in it, or because people resort to it for rest.
+
+<!-- P3501760 -->
+व्यचस्वतीरुर्विया वि श्रयंतां पतिभ्यो न जनयः शुंभमानाः (*vyacasvatīrurviyā vi śrayantāṃ patibhyo na janayaḥ śumbhamānāḥ*) May the spacious ones open wide, like wives adorning themselves for their husbands. देवीर्द्वारो बृहतीर्विश्वमिन्वा देवेभ्यो भवत (*devīrdvāro bṛhatīrviśvaminvā devebhyo bhavata*) O divine doors, great, admitting all, become for the gods easy of entry. (5)
+
+<!-- P3501761 -->
+As wives adorned for the delight of their husbands make room for their pleasure, so may the door deities, wide and great, open widely their closed doors for the entry of the gods. O door deities, of great form and pleasing to all, become givers of easy entry to the gods.
+
+<!-- P3501762 -->
+The word द्वारः (*dvāraḥ*) is explained in this way:
+
+<!-- P3501763 -->
+द्वारः (*dvāraḥ*) Dvarah, doors. जवतेर्वा द्रवतेर्वा वारयतेर्वा (*javatervā dravatervā vārayatervā*) From the root javati, or from dravati, or from varayati. तासामेषा भवति (*tāsāmeṣā bhavati*) There is this verse about them. व्यचस्वतीरुर्विया विश्रयंतां पतिभ्यो न जनयः शुंभमानाः (*vyacasvatīrurviyā viśrayantāṃ patibhyo na janayaḥ śumbhamānāḥ*) May the spacious ones open wide, like wives adorning themselves for their husbands. देवीर्द्वारो बृहतीर्विश्वमिन्वा देवेभ्यो भवत सुप्रायणाः (*devīrdvāro bṛhatīrviśvaminvā devebhyo bhavata suprāyaṇāḥ*) O divine doors, great, admitting all, become for the gods easy of entry. व्यंचनवत्य उरुत्वेन विश्रयंतां पतिभ्य इव जाया ऊरु वैथुने धर्मे शुशोभिषमाणाः वरतमुमंगमूरू (*vyañcanavatya urutvena viśrayantāṃ patibhya iva jāyā ūru vaithune dharme śuśobhiṣamāṇāḥ varatamumaṅgamūrū*) May those having openings open wide by their spaciousness, like wives who, in the duty of union, desire to adorn themselves for their husbands, with their thighs most excellent and agreeable; divine doors, बृहत्यो महत्यो विश्वमिन्वा विश्वमाभिरेति यज्ञे (*bṛhatyo mahatyo viśvaminvā viśvamābhireti yajñe*) great, large, admitting all: all come in by these into the sacrifice. गृहद्वार इति कात्थक्यः (*gṛhadvāra iti kātthakyaḥ*) The doors of the house, says Katthakya. अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Agni, says Shakapuni.
+
+<!-- P3501764 -->
+(Ni. 8-11)
+
+<!-- P3501765 -->
+द्वारः जवतेर्वा द्रवतेर्वा वारयतेर्वा (*dvāraḥ javatervā dravatervā vārayatervā*) Dvarah is from javati, or from dravati, or from varayati. तासामेषा (*tāsāmeṣā*) There is this verse about them. Dvarah means the doors of the sacrificial house. These are ordinarily words ending in the feminine plural. The word dvarah is formed either from the root जु (*ju*) meaning to go forward or inward, or from the root द्रु (*dru*) meaning to run; or it may be formed from the root वृ (*vṛ*) meaning to hinder so that none may go in. Yaska has taken the present verse containing this word as the example and has given the Nirukta explanation of it.
+
+<!-- P3501766 -->
+व्यचस्वतीरुर्विया (*vyacasvatīrurviyā*) vyachasvatih urviya, vishrayantam. व्यचनवत्य उरुत्वेन विश्रयंत्वां (*vyacanavatya urutvena viśrayantvāṃ*) May those having openings open wide by their spaciousness. May the doors of the spacious sacrificial house be opened well, that is, completely. An illustration is given here concerning the opening of the doors.
+
+<!-- P3501767 -->
+पतिभ्यो न जनयः (*patibhyo na janayaḥ*) Like wives for their husbands, adorning themselves. पतिभ्य इव जाया ऊरु वैथुने धर्मे शुशोभिषमाणाः वरतमुमंगमूरू (*patibhya iva jāyā ūru vaithune dharme śuśobhiṣamāṇāḥ varatamumaṅgamūrū*) Like wives who, in the duty of union, desire to adorn themselves for their husbands, with their thighs most excellent and agreeable. The purport is: as wives at the time of union open their thighs wide to give joy to their husbands, so may the doors of the sacrificial house be fully open for the coming of the gods, the priests and sacrificers, and other people. The thighs of women are the most attractive of all the parts of the body.
+
+<!-- P3501768 -->
+देवीर्द्वारो बृहतीर्विश्वमिन्वा देवेभ्यो भवत (*devīrdvāro bṛhatīrviśvaminvā devebhyo bhavata*) O divine doors, great, admitting all, become for the gods easy of entry. देव्यो द्वारो बृहत्यो महत्यो विश्वमिन्वा विश्वमाभिरेति यज्ञे गृहद्वार इति कात्थक्यः (*devyo dvāro bṛhatyo mahatyo viśvaminvā viśvamābhireti yajñe gṛhadvāra iti kātthakyaḥ*) Divine doors, great, large, admitting all: all come in by these into the sacrifice; the doors of the house, says Katthakya. अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Agni, says Shakapuni. बृहत्यः (*bṛhatyaḥ*) Brihatyah means doors that are large; विश्वमिन्वा (*viśvaminvā*) vishvaminva means vishvam abhireti: vishvam, all, abhih, by these, eti, come in. That is, large doors fit for all to enter into the sacrificial house.
+
+<!-- P3501769 -->
+May the deities called Ushasanakta, born of the heavenly world, come together, of great form, of abundant light, possessed of radiant splendour, givers of comfort, worthy of worship, who have together shown kindness for the sacrifice, sit down in the place of sacrifice.
+
+<!-- P3501770 -->
+In this verse the matter of the two deities called Ushasanakta is explained:
+
+<!-- P3501771 -->
+उषःसानक्ता (*uṣaḥsānaktā*) Ushahsanakta. उषासानक्तोषाश्च नक्ता चोषा व्याख्याता (*uṣāsānaktoṣāśca naktā coṣā vyākhyātā*) Ushasanakta means Usha and Nakta; Nakta and Usha have been explained. नक्तेति रात्रिनामानक्ति भूतान्यवश्यायेनापि वा नक्ताव्यक्तवर्णा (*nakteti rātrināmānakti bhūtānyavaśyāyenāpi vā naktāvyaktavarṇā*) Nakta is a name of night: it wets beings with dew; or else nakta is of indistinct colour. तयोरेषा भवति (*tayoreṣā bhavati*) There is this verse about the two.
+
+<!-- P3501772 -->
+(Ni. 8-11)
+
+<!-- P3501773 -->
+The word Ushasanakta denotes the same deities that the word Naktoshasa denotes. In this word the names of two deities are present, Nakta and Ushah. Nakta means night, because it comes without fail every day, and आनक्ति भूतानिक्लेदयति भूतानि (*ānakti bhūtānikledayati bhūtāni*) anakti bhutani kledayati bhutani, it distresses all living beings; therefore night is called nakta. Or आपि वा नक्ता अव्यक्तवर्णा (*āpi vā naktā avyaktavarṇā*) or else nakta is of indistinct colour (na akta, anakta): since there is darkness in the night, unlike the day with its light, no objects are seen clearly. Therefore night, of indistinct colour, is called nakta. Ushah means उषाः कस्मादुच्छतीति सत्या रात्रेरपरः कालः (*uṣāḥ kasmāducchatīti satyā rātreraparaḥ kālaḥ*) why is Ushah so called? It shines forth; it is the latter part of the night (Ni. 2-18). Because it drives away the darkness, it is called Ushah; that is, the last part of the night is called the time of dawn. Then all the darkness of the night departs and light gradually becomes visible. The time that follows the passing of the night's darkness and precedes sunrise, filled with light, is called the time of dawn. The presiding deity of this time is denoted by the name Ushah. Nakta and Ushah are both female deities.
+
+<!-- P3501774 -->
+Naktoshasa. Though it is read in two ways, as Naktoshasa and as Ushasanakta, the meaning is only one. The explanation of the word Ushah has been given earlier. Nakta is the name of night. For nakta means of indistinct colour: because it is dark, things are not seen well, and so the night, being dark, is called nakta. And during night time living beings are unable to carry on their respective activities. अनक्ति क्लेद यतिभूतानि अवश्यायेन (*anakti kleda yatibhūtāni avaśyāyena*) It wets living beings with dew. अपि वानक्ता अव्यक्तवर्णा (*api vānaktā avyaktavarṇā*) Or else nakta is of indistinct colour. यथा अहः सर्वमभिव्यक्तरूपं भवति न तथा रात्रिः (*yathā ahaḥ sarvamabhivyaktarūpaṃ bhavati na tathā rātriḥ*) As the day makes everything of manifest form, the night does not. Since darkness troubles living beings so that their activities and the like cannot go on properly, the night filled with such darkness is called nakta; or, since nothing can be seen well and everything is indistinct, it is called nakta. In the daytime the forms of all things are seen clearly; in the night they are not seen so. Therefore the night time is called nakta. Thus the meaning has been explained (Ni. 8-11).
+
+<!-- P3501775 -->
+It has been said that the explanation of the meaning of the word Ushah has been given earlier. That explanation is as follows:
+
+<!-- P3501776 -->
+The sixteen words beginning with vibhavari and sunari are names of dawn (3-19); and उषाः कस्मादुच्छतीति सत्या रात्रेरपरः कालः (*uṣāḥ kasmāducchatīti satyā rātreraparaḥ kālaḥ*) why is Ushah so called? It shines forth; it is the latter part of the night.
+
+<!-- P3501777 -->
+It is called Ushah because it removes the darkness of the night time. That is, it is the latter time of the night, the last part. To support this meaning an example has been given:
+
+<!-- P3501778 -->
+इदं श्रेष्ठं ज्योतिषां जोतिरागाच्चित्रः प्रकेतो अजिनिष्ट विभ्वा (*idaṃ śreṣṭhaṃ jyotiṣāṃ jotirāgāccitraḥ praketo ajiniṣṭa vibhvā*) This best of lights, the light, has come; the bright, far-shining sign has been born, pervading. यथा प्रसूता सवितुः सवायु एवा रात्र्युषसे योनिमार्क् (*yathā prasūtā savituḥ savāyu evā rātryuṣase yonimārk*) As night, brought forth for the impulsion of Savitri, so has night made room for the dawn, her place of birth.
+
+<!-- P3501779 -->
+(Rigveda Samhita 1-113-1)
+
+<!-- P3501780 -->
+The Nirukta of this verse is ...
+
+<!-- P3501781 -->
+इदं श्रेष्ठं ज्योतिषां ज्योतिरागमुत् (*idaṃ śreṣṭhaṃ jyotiṣāṃ jyotirāgamut*) This best of lights, the light, has come. चित्रं प्रकेतनं प्रज्ञाततममुजनिष्ट विधूततमं यथा प्रसूता सवितुः प्रसवाय रात्रिरादित्यस्य (*citraṃ praketanaṃ prajñātatamamujaniṣṭa vidhūtatamaṃ yathā prasūtā savituḥ prasavāya rātrirādityasya*) The bright sign, the most clearly known, was born, most shaken off, as the night brought forth for the impulsion of the sun. एवं रात्र्युषसे योनिमरिचॆत् स्नानं (*evaṃ rātryuṣase yonimaricèt snānaṃ*) Thus the night made room for the dawn, her place of birth. **NOTE** स्त्रीयोनिरभियुत एसां गर्भः (*strīyonirabhiyuta esāṃ garbhaḥ*) The womb of the woman is joined to them, the embryo of these.
+
+<!-- P3501782 -->
+(Ni. 2-19)
+
+<!-- P3501783 -->
+The best and most brilliant light of the sun is rising. The time of dawn, which precedes the sun's radiance, appears before the light like its banner. How is this? Just as the sun's light shines all day and at the time of setting becomes the source (yoni), that is, the cause, of the night, so the night at its own ending becomes the source, that is, the cause, of the time of dawn. Yoni means place of birth. The main purport is that at the end of the day the night, and at the end of the night the time of dawn, are attained, one after another, as a change. Therefore Ushah means the light that appears before sunrise, pervading all the directions at the close of the night. It means light.
+
+**Progress note:** Done through PDF page 255
