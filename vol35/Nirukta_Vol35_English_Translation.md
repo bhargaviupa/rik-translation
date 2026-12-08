@@ -7294,4 +7294,182 @@ Now the twenty-eighth khanda.
 <!-- P3502410 -->
 The twenty-eighth section.
 
-**Progress note:** Done through PDF page 332
+<!-- done W0065 (PDF pp. 332-339) -->
+<!-- P3502411 -->
+या ओषधीः पूर्वा जाता देवेभ्यस्त्रियुगं पुरा (*yā oṣadhīḥ pūrvā jātā devebhyastriyugaṃ purā*) The herbs that were born first, three ages before the gods, मन्यै नु बभ्रूणामहं शतं धामानि सप्त च (*manyai nu babhrūṇāmahaṃ śataṃ dhāmāni sapta ca*) of these tawny ones I think, their hundred and seven abodes. (Rigveda Samhita 10-97-1) या ओषधयः पूर्वा जाता देवेभ्यस्त्रीणि युगानि पुरा मन्ये नु तद्बभ्रूणामहं (*yā oṣadhayaḥ pūrvā jātā devebhyastrīṇi yugāni purā manye nu tadbabhrūṇāmahaṃ*) The herbs that were born first, three ages before the gods; I think of them, of the tawny ones, बभ्रुवर्णानां हरणानां भरणानामिति वा (*babhruvarṇānāṃ haraṇānāṃ bharaṇānāmiti vā*) of the tawny-coloured, of the removers, or of the bearers. शतं धामानि सप्त च (*śataṃ dhāmāni sapta ca*) A hundred and seven abodes. धामानि त्रयाणि भवंति स्थानानि नामानि जन्मानीति जन्मान्यत्राभिप्रेतानि सप्त शतं पुरुषस्य मर्मणां तेष्वेना दधतीति वा (*dhāmāni trayāṇi bhavanti sthānāni nāmāni janmānīti janmānyatrābhipretāni sapta śataṃ puruṣasya marmaṇāṃ teṣvenā dadhatīti vā*) Dhaman are of three kinds: places, names and births; here births are meant. Seven hundred are the vital parts of man; in these they place these herbs. रात्रिर्व्याख्याता तस्या एषा भवति (*rātrirvyākhyātā tasyā eṣā bhavati*) The night has been explained; of her there is this mantra. (28)
+
+<!-- P3502412 -->
+या ओषधीः पूर्वजाता देवेभ्यस्त्रियुगं पुरा (*yā oṣadhīḥ pūrvajātā devebhyastriyugaṃ purā*) The herbs that were born first, three ages before the gods, मन्यै नु बभ्रूणामहं शतं धामानि सप्त च (*manyai nu babhrūṇāmahaṃ śataṃ dhāmāni sapta ca*) of these tawny ones I think, their hundred and seven abodes. (Rigveda Samhita 8-5-8) **NOTE**
+
+<!-- P3502413 -->
+He explains the praise of the herb. These herbs were born even before the gods, before the Kali, Dvapara and Treta ages, that is, in the Krita age itself. I too quickly know seven hundred places of origin of these tawny ones, and their anointings and the like.
+
+<!-- P3502414 -->
+या ओषधयः पूर्वा जाता देवेभ्यस्त्रीणि युगानि पुरा (*yā oṣadhayaḥ pūrvā jātā devebhyastrīṇi yugāni purā*) The herbs that were born first, three ages before the gods; मन्ये नु तद्बभ्रूणामहं बभ्रुवर्णानां हरणानां भरणानामिति वा (*manye nu tadbabhrūṇāmahaṃ babhruvarṇānāṃ haraṇānāṃ bharaṇānāmiti vā*) I think of them, of the tawny ones, of the tawny-coloured, of the removers, or of the bearers. ‘शतं धामानि सप्तच’ (*‘śataṃ dhāmāni saptaca’*) A hundred and seven abodes.
+
+<!-- P3502415 -->
+21 **NOTE** धामानि त्रयाणि भवंति (*dhāmāni trayāṇi bhavanti*) Dhaman are of three kinds: स्थानानि (*sthānāni*) places, नामानि (*nāmāni*) names, जन्मानीति (*janmānīti*) births; जन्मान्यत्राभिप्रेतानि (*janmānyatrābhipretāni*) here births are meant. सप्तशतं पुरुषस्य मर्मणां तेष्वेना दधातीति वा (*saptaśataṃ puruṣasya marmaṇāṃ teṣvenā dadhātīti vā*) Seven hundred are the vital parts of man; or he places these herbs in them.
+
+<!-- P3502416 -->
+He explains the meaning of the mantra. Babhru means tawny in colour. By a change of letters it becomes harana or bharana. Then the meaning is those that destroy hunger and the like, or those that support the whole multitude of beings. In this mantra seven hundred kinds of herbs are reckoned. Although for dhama the three senses of place, name and birth are known, here place alone is meant. The vital places of man also number seven hundred. In them the anointing and the like with these are done.
+
+<!-- P3502417 -->
+रात्रिर्व्याख्याता (*rātrirvyākhyātā*) The night has been explained. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this mantra. (28)
+
+<!-- P3502418 -->
+He shows the derivation of the word ratri. It was explained earlier by name and by sense, in ratervasyaddanakarmanah (Nighe. 2-6-1): or from the root ra, which has the sense of giving. It brings cold to living beings. It brings happiness through sleep and the like. The mantra that will be stated next conveys the praise of the night.
+
+<!-- P3502419 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni
+
+<!-- P3502420 -->
+the twenty-eighth khanda is concluded.
+
+<!-- P3502421 -->
+Now the twenty-ninth khanda.
+
+<!-- P3502422 -->
+The twenty-ninth khanda.
+
+<!-- P3502423 -->
+आ रात्रि (*ā rātri*) O Night, पार्थिवं रजः पितुरप्रायि धामभिः (*pārthivaṃ rajaḥ pituraprāyi dhāmabhiḥ*) the earthly region has been filled by the father with his abodes. दिवः सदांसि बृहती वितिष्ठस आ त्वेषं वर्तते तमः (*divaḥ sadāṃsi bṛhatī vitiṣṭhasa ā tveṣaṃ vartate tamaḥ*) You, great, stand over the seats of heaven; the shining darkness comes. (Shailika Sukta 25) आ पूपु-रस्त्वं रात्रि पार्थिवं रजः स्थानैर्मध्यमस्य (*ā pūpu-rastvaṃ rātri pārthivaṃ rajaḥ sthānairmadhyamasya*) You, O Night, have filled the earthly region with the places of the middle world; दिवः सदांसि बृहती महती वितिष्ठस आ वर्तते त्वेषं तमो (*divaḥ sadāṃsi bṛhatī mahatī vitiṣṭhasa ā vartate tveṣaṃ tamo*) you, great and mighty, stand over the seats of heaven; the shining darkness comes; रजोऽरण्यान्यरण्यस्य पत्न्यरण्यमपार्णं ग्रामादरमणं भवतीति वा (*rajo 'raṇyānyaraṇyasya patnyaraṇyamapārṇaṃ grāmādaramaṇaṃ bhavatīti vā*) rajas means region; Aranyani is the wife of Aranya; aranya is that which is away from the village, or where there is no delight. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this mantra. (29)
+
+<!-- P3502424 -->
+आ रात्रि (*ā rātri*) O Night, पार्थिवं रजः पितुरप्रायि धामभिः (*pārthivaṃ rajaḥ pituraprāyi dhāmabhiḥ*) the earthly region has been filled by the father with his abodes. दिवः सदांसि बृहती वितिष्ठस आ त्वेषंवर्तते तमः (*divaḥ sadāṃsi bṛhatī vitiṣṭhasa ā tveṣaṃvartate tamaḥ*) You, great, stand over the seats of heaven; the shining darkness comes.
+
+<!-- P3502425 -->
+He explains the praise of the night. O Night, you have joined together this earthly world with the places of the middle world. Besides, you, great, bear the seats of the gods in the heavenly world. **NOTE**
+
+<!-- P3502426 -->
+आ पूपुरस्त्वं रात्रि (*ā pūpurastvaṃ rātri*) You, O Night, have filled पार्थिवं रजः स्थानैर्मध्यमस्य दिवः सदांसि बृहती वितिष्ठस आवर्तते त्वेषं तमो रजः (*pārthivaṃ rajaḥ sthānairmadhyamasya divaḥ sadāṃsi bṛhatī vitiṣṭhasa āvartate tveṣaṃ tamo rajaḥ*) the earthly region with the places of the middle world; you, great, stand over the seats of heaven; the shining darkness comes, the region.
+
+<!-- P3502427 -->
+He explains the meaning of the mantra. O Night, you bear the three worlds and make darkness pervade them. May you bring us welfare.
+
+<!-- P3502428 -->
+अरण्यान्यरण्यस्य पत्नी (*araṇyānyaraṇyasya patnī*) Aranyani is the wife of Aranya. अरण्यवुपार्णं ग्रामात् (*araṇyavupārṇaṃ grāmāt*) The forest is away from the village. अरमणं भवतीति वा (*aramaṇaṃ bhavatīti vā*) Or it is a place of no delight. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this mantra.
+
+<!-- P3502429 -->
+He shows the derivation of the word aranyani, which has come in order. The female deity who protects the forest is called Aranyani. In the view of Katyayana it becomes a great forest. Since it is removed from the village, that is, far away, it is aranyani. The word rinam comes from the root ri, in the sense of going. Although it is current in the sense of debt, here only the going of the root meaning is intended. Apa rina, being read in the group beginning with prishodara, becomes aranyani. Or aramana becomes aranya. This form is made from the root ram with the negative prefix. No delight arises in the forest. The mantra that follows sets forth the praise of this forest.
+
+<!-- P3502430 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the twenty-ninth khanda is concluded.
+
+<!-- P3502431 -->
+Now the thirtieth khanda.
+
+<!-- P3502432 -->
+The thirtieth khanda.
+
+<!-- P3502433 -->
+अरण्यान्यरण्यान्यसौ या प्रेव नश्यसि (*araṇyānyaraṇyānyasau yā preva naśyasi*) O Aranyani, Aranyani, you who seem to be lost, कथा ग्रामं न पृच्छसि न त्वा भीरिव विंदती (*kathā grāmaṃ na pṛcchasi na tvā bhīriva vindatī*) why do you not ask for the village? Does not fear seem to find you? (Yu. Sam. 10-196-1) अरण्यानीत्येना मामं- त्रयते यूसावरण्यानि वनानि पराचीव नश्यसि (*araṇyānītyenā māmaṃ- trayate yūsāvaraṇyāni vanāni parācīva naśyasi*) He addresses Aranyani: you who, in the forests, the woods, seem to vanish away. कथं ग्रामं न पृच्छसि (*kathaṃ grāmaṃ na pṛcchasi*) How is it that you do not ask for the village? न त्वा भीर्विंदती वे तीवः परिभयार्थे (*na tvā bhīrvindatī ve tīvaḥ paribhayārthe*) Does not fear find you? The word iva is in the sense of fear all round. वा श्रद्धा श्रद्धानात्तस्या एषा भवति (*vā śraddhā śraddhānāttasyā eṣā bhavati*) Shraddha is so called from trust; of her there is this mantra. (30)
+
+<!-- P3502434 -->
+अरण्यान्यरण्यान्यसौ यू प्रेव नश्यति (*araṇyānyaraṇyānyasau yū preva naśyati*) O Aranyani, Aranyani, you who seem to be lost, कथाग्रामं न पृच्छसि न त्वा भीरिव विंदती (*kathāgrāmaṃ na pṛcchasi na tvā bhīriva vindatī*) why do you not ask for the village? Does not fear seem to find you?
+
+<!-- P3502435 -->
+(Rigveda Samhita 8-8-4) **NOTE**
+
+<!-- P3502436 -->
+He explains the praise of the forest in this mantra. O presiding deity of the forest, in the forest you become unseen, like one turning away, without turning back. As I look on, you go forward unseen and without fear. Why do you not ask for the village and go there to be glad? Do you truly not feel fear?
+
+<!-- P3502437 -->
+अरण्यानीत्ये नामा मंत्रयते यासावरण्यानि वनानि पराचीव नश्यसि (*araṇyānītye nāmā mantrayate yāsāvaraṇyāni vanāni parācīva naśyasi*) He addresses Aranyani: you who, in the forests, the woods, seem to vanish away. कथं ग्रामं न पृच्छसि (*kathaṃ grāmaṃ na pṛcchasi*) How is it that you do not ask for the village? न त्वा भीर्विंदतीव (*na tvā bhīrvindatīva*) Does not fear seem to find you? इतीव परिभयार्थेवा (*itīva paribhayārthevā*) The word iva is in the sense of fear all round.
+
+<!-- P3502438 -->
+They call to Aranyani and ask. In the great forest she becomes unseen, as if without returning. Is there no fear in going forward in this way? So they ask.
+
+<!-- P3502439 -->
+श्रद्धा श्रद्धानात् (*śraddhā śraddhānāt*) Shraddha is so called from trust. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this mantra. (30)
+
+<!-- P3502440 -->
+He shows the derivation of the word shraddha, which has come in order. Here shrat, which speaks the truth, is the prior member. In the sense that it is placed here, it becomes shraddha. The deity presiding over the unerring intellect that arises in dharma, artha, kama and moksha is called Shraddha. Since it illumines everything connected with fire, it becomes Agni itself. The mantra that will be stated next conveys the praise of this faith.
+
+<!-- P3502441 -->
+Thus in the ninth chapter composed by Sri Yaskamuni the thirtieth khanda is concluded.
+
+<!-- P3502442 -->
+Now the thirty-first khanda.
+
+<!-- P3502443 -->
+The thirty-first khanda.
+
+<!-- P3502444 -->
+श्रद्धयाग्निः समिध्यते श्रद्धया हूयते हविः (*śraddhayāgniḥ samidhyate śraddhayā hūyate haviḥ*) By faith the fire is kindled; by faith the offering is poured. श्रद्धां भगस्य मूर्धनि वचसा वेदयामसि (*śraddhāṃ bhagasya mūrdhani vacasā vedayāmasi*) Faith we make known by speech at the head of fortune. (Rigveda Samhita 10-151-1) श्रद्धयाग्निः साधु समिध्यते श्रद्धया हविः साधु हूयते (*śraddhayāgniḥ sādhu samidhyate śraddhayā haviḥ sādhu hūyate*) By faith the fire is well kindled; by faith the offering is well poured. श्रद्धां भगस्य भागधेयस्य मूर्धनि प्रधानांगे वचनेनावेदयामः (*śraddhāṃ bhagasya bhāgadheyasya mūrdhani pradhānāṅge vacanenāvedayāmaḥ*) Faith, at the head of bhaga, of the portion, that is, at the principal part, we make known by speech. पृथिवी व्याख्याता तसा एषा भवति (*pṛthivī vyākhyātā tasā eṣā bhavati*) The earth has been explained; of her there is this mantra. (31)
+
+<!-- P3502445 -->
+श्रद्धयाग्निः समिध्यते श्रद्धया हूयते हविः (*śraddhayāgniḥ samidhyate śraddhayā hūyate haviḥ*) By faith the fire is kindled; by faith the offering is poured. श्रद्धां भगस्य मूर्धनि वचसा वेदयामसि (*śraddhāṃ bhagasya mūrdhani vacasā vedayāmasi*) Faith we make known by speech at the head of fortune.
+
+<!-- P3502446 -->
+(Rigveda Samhita 8-8-9) **NOTE**
+
+<!-- P3502447 -->
+He explains the praise of faith in this mantra. By a believing mind the Garhapatya fire is kindled. By faith alone offerings such as the purodasha are poured in the Ahavaniya and the other fires. We know you, who are at the principal head of dharma, by the words of the mantra alone.
+
+<!-- P3502448 -->
+श्रद्धयाग्निः साधु समिध्यते (*śraddhayāgniḥ sādhu samidhyate*) By faith the fire is well kindled; श्रद्धया हविः साधु हूयते (*śraddhayā haviḥ sādhu hūyate*) by faith the offering is well poured. श्रद्धां भगस्य भागधेयस्य मूर्धनि प्रधानांगे वचसेनावेदयामः (*śraddhāṃ bhagasya bhāgadheyasya mūrdhani pradhānāṅge vacasenāvedayāmaḥ*) Faith, at the head of bhaga, of the portion, that is, at the principal part, we make known by speech.
+
+<!-- P3502449 -->
+He explains the meaning of the mantra. The fire that is kindled with faith is the good kindling. What is done without faith is as if not done. In the same way, an offering poured with faith is the good offering. For others there is no fruit at all. This very thing is explained by the saying that the gods accept the offering of one who has faith. Bhaga means portion, or dharma. Faith is the head of dharma. This is to be known from the mantra alone.
+
+<!-- P3502450 -->
+पृथिवी व्याख्याता (*pṛthivī vyākhyātā*) The earth has been explained; तस्या एषा भवति (*tasyā eṣā bhavati*) of her there is this mantra. (31)
+
+<!-- P3502451 -->
+He shows the derivation of the word prithivi, which has come in order. "अथवैदर्शनेन पृथुः" (*"athavaidarśanena pṛthuḥ"*) This is the passage beginning with these words (Ni. Pha. 1-4-2).
+
+<!-- P3502452 -->
+By sentences such as that, this was explained earlier. That which is wide without limit is prithivi. The mantra that follows sets forth the praise of the earth.
+
+<!-- P3502453 -->
+Thus in the ninth chapter composed by Sri Yaskamuni the thirty-first khanda is concluded.
+
+<!-- P3502454 -->
+Now the thirty-second khanda; the thirty-sixth khanda. **NOTE**
+
+<!-- P3502455 -->
+स्योना पृथिवि भवानृक्षरा निवेशनी (*syonā pṛthivi bhavānṛkṣarā niveśanī*) O earth, be pleasant, thornless, a place of rest; यच्छा नः शर्म सप्रथः (*yacchā naḥ śarma saprathaḥ*) grant us shelter, wide and ample. (Rigveda Samhita 1-22-15) सुखा नः पृथिवि भवानृक्षरा निवेशयन्यृक्षरः कंटकः (*sukhā naḥ pṛthivi bhavānṛkṣarā niveśayanyṛkṣaraḥ kaṇṭakaḥ*) Be pleasant to us, O earth, thornless, a place of rest; riksharah is a thorn. कंतपो वा कृंततेर्वा कंटतेर्वा स्याद्ग्रतिकर्मण उद्ग्रततमो भवति (*kantapo vā kṛntatervā kaṇṭatervā syādgratikarmaṇa udgratatamo bhavati*) Or kantapa, or from the root krit, or from the root kant, which has the sense of going; it is the most projecting. यच्छ नः शर्म यच्छंतु शरणं सर्वतः पृथ्वस्या व्याख्याता (*yaccha naḥ śarma yacchantu śaraṇaṃ sarvataḥ pṛthvasyā vyākhyātā*) Grant us shelter, protection from all sides, wide; hers has been explained. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this mantra. (32)
+
+<!-- P3502456 -->
+स्योना पृथिवि भवानृक्षरा निवेशनी (*syonā pṛthivi bhavānṛkṣarā niveśanī*) O earth, be pleasant, thornless, a place of rest; यच्छा नः शर्म सप्रथः (*yacchā naḥ śarma saprathaḥ*) grant us shelter, wide and ample. (Rigveda Samhita 1-2-6) **NOTE**
+
+<!-- P3502457 -->
+He quotes the mantra that sets forth the praise of the earth. O earth, be pleasant to us. Be free from thorns and fit for dwelling, and give us abundant welfare from all sides.
+
+<!-- P3502458 -->
+सुखा नः पृथिवि (*sukhā naḥ pṛthivi*) Be pleasant to us, O earth. भवानृक्षरा निवेशन्यृक्षरः कंटक ऋच्छतेः (*bhavānṛkṣarā niveśanyṛkṣaraḥ kaṇṭaka ṛcchateḥ*) Thornless, a place of rest; riksharah is a thorn, from the root rich. कंटकः कंतपो वा, कृंततेर्वा, कंटते र्वा स्याद्ग्रतिकर्मणः उद्ग्रततमोभवति (*kaṇṭakaḥ kantapo vā, kṛntatervā, kaṇṭate rvā syādgratikarmaṇaḥ udgratatamobhavati*) A thorn is kantapa, or from the root krit, or from the root kant, which has the sense of going; it is the most projecting. यच्छ नः शर्म यच्छंतु शरणं सर्वतः पृथु (*yaccha naḥ śarma yacchantu śaraṇaṃ sarvataḥ pṛthu*) Grant us shelter, protection from all sides, wide.
+
+<!-- P3502459 -->
+He explains the meaning of the mantra. Riksharah means a thorn (kantaka). The suffix karach is added to the root richchh, which has the sense of injury. The letter bha is replaced by ksha. Since the word kantaka has come up, he shows its derivation.
+
+<!-- P3502460 -->
+Among the roots of motion, kantati is read (Ni. Ghe. 2-14-20). When the suffix nsul comes upon it, a is substituted; here the sense of injury appears. Since the Adhusikas **NOTE** state the meanings of roots, and since there are many meanings, it must be said so here. Or the meaning is kantapa: kam means happiness, and tapati means destroys. The root is tap, in the sense of burning; since it belongs to the group beginning with pach, the suffix ac. Or, when the suffix nsul is added to the root kriti, which has the sense of cutting, by a change of letters the letter ri becomes a and the letter ta becomes ka. Or to the root kant, in the sense of going, nsul as before. The thorn is high on the plant. On trees such as the bilva, thorns that pierce even the leaves, high and causing pain, are found.
+
+<!-- P3502461 -->
+अप्वा व्याख्याता (*apvā vyākhyātā*) Apva has been explained. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this mantra. (32)
+
+<!-- P3502462 -->
+He shows the derivation of the word apva. “यदेनया विद्धोऽपवीयते व्याधिर्वा भयंवा” (*“yadenayā viddho 'pavīyate vyādhirvā bhayaṃvā”*) Whoever is pierced by her is enveloped by disease or by fear (Ni. Ghe. 6-3-3); this was explained earlier. Those who are enveloped by her are enveloped by disease or fear. The meaning is the deity presiding over sin. The mantra that will be stated next sets forth her praise.
+
+<!-- P3502463 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the thirty-second khanda is concluded.
+
+<!-- P3502464 -->
+Now the thirty-third khanda; the thirty-third khanda.
+
+<!-- P3502465 -->
+अमीषां चित्तं प्रतिलोभयंती गृहाणांगान्यप्वे परे हि (*amīṣāṃ cittaṃ pratilobhayantī gṛhāṇāṅgānyapve pare hi*) Confusing the minds of these, seize their limbs, O Apva, and go forth. अभि प्रेहि निर्दह हृत्सु शोकैरंधेनामित्रास्तमसा सचंताम् (*abhi prehi nirdaha hṛtsu śokairandhenāmitrāstamasā sacantām*) Advance, burn their hearts with griefs; may the enemies be joined with blind darkness. (Rigveda Samhita 10-103-12) अमीषां चित्तानि प्रज्ञानानि प्रतिलोभयमाना गृहाणांगान्यप्वे परेह्यभिप्रेहि निर्दहैषां हृदयानि (*amīṣāṃ cittāni prajñānāni pratilobhayamānā gṛhāṇāṅgānyapve parehyabhiprehi nirdahaiṣāṃ hṛdayāni*) Confusing the minds, the knowledges, of these, seize their limbs, O Apva, go forth, advance, burn their hearts, शोकैरंधेना मित्रास्तमसा संसेव्यंता (*śokairandhenā mitrāstamasā saṃsevyantā*) with griefs; may the enemies be joined with blind darkness. मग्नाय्यग्नेः पत्नी तस्या एषा भवति (*magnāyyagneḥ patnī tasyā eṣā bhavati*) Magnayi is the wife of Agni; of her there is this mantra. (33)
+
+<!-- P3502466 -->
+अमीषा चित्तं प्रतिलोभयंती गृहाणांगान्यप्वे परे हि (*amīṣā cittaṃ pratilobhayantī gṛhāṇāṅgānyapve pare hi*) Confusing the minds of these, seize their limbs, O Apva, and go forth. अभिप्रेहि निर्दह हृत्सु शोकैरंधेनामित्रा स्तमसा सचंताम् (*abhiprehi nirdaha hṛtsu śokairandhenāmitrā stamasā sacantām*) Advance, burn their hearts with griefs; may the enemies be joined with blind darkness. (Rigveda Samhita 8-3-23) (Ya. Va. Sam. 17-44) (Sa. Sam. U. A. 9-3-49) (A. Sam. 3-2-5) **NOTE**
+
+<!-- P3502467 -->
+This mantra sets forth the praise of Apva. O deity presiding over sin, confuse the minds of the enemies who fight with us and enter their limbs. By your entering they become stiff with trembling. In the same way go to the other enemies also and join them. Burn their hearts with grief. By you may they become bewildered by dense darkness.
+
+<!-- P3502468 -->
+अमीषां चित्तानि प्रज्ञानानि प्रतिलोभयमाना गृहा णांगान्यप्वे परेहि अभिप्रेहि (*amīṣāṃ cittāni prajñānāni pratilobhayamānā gṛhā ṇāṅgānyapve parehi abhiprehi*) Confusing the minds, the knowledges, of these, seize their limbs, O Apva, go forth, advance. सर्वहैषां हृदयास शोकैरंधेनामित्रास्तमसा संसेव्यंताम् (*sarvahaiṣāṃ hṛdayāsa śokairandhenāmitrāstamasā saṃsevyantām*) Burn all their hearts with griefs; may the enemies be joined with blind darkness.
+
+<!-- P3502469 -->
+He explains the meaning of the mantra. It was explained earlier. Here darkness means bewilderment of the mind, that is, no duty appearing.
+
+**Progress note:** Done through PDF page 339
