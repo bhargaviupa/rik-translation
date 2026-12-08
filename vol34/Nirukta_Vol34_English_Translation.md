@@ -7418,4 +7418,179 @@ How did the single name गृहाः (*gṛhāḥ*) grihah arise? Because the
 <!-- P3402400 -->
 परिचरणकर्माण उत्तरे धातवो दश (*paricaraṇakarmāṇa uttare dhātavo daśa*) The following ten roots denote service (10).
 
-**Progress note:** Done through PDF page 443
+<!-- done W0094 (PDF pp. 443-449) -->
+<!-- P3402401 -->
+(1) इरज्यति (*irajyati*) he serves, (2) विधेम (*vidhema*) may we serve, (3) सपर्यति (*saparyati*) he serves, (4) नमस्यति (*namasyati*) he pays homage, (5) दुवस्यति (*duvasyati*) he serves, (6) ऋध्नोति (*ṛdhnoti*) he prospers, (7) ऋणद्धि (*ṛṇaddhi*) he prospers, (8) ऋच्छति (*ṛcchati*) he goes, (9) सपति (*sapati*) he serves, (10) विवासति (*vivāsati*) he serves.
+
+<!-- P3402402 -->
+इति दश परिचरणकर्माणः (*iti daśa paricaraṇakarmāṇaḥ*) Thus these are ten words denoting service (5).
+
+<!-- P3402403 -->
+(1) इरज्यति (*irajyati*) He states ten roots that have the sense of service. The root इरज् (*iraj*) with the sense ईर्षायाम् (*īrṣāyām*) (envy), being read in the Kandvadi class, takes the affix यक् (*yak*). Since it was said earlier that roots have many meanings, here the meaning of service must be understood. The Vedic citation (nigama) is to be sought.
+
+<!-- P3402404 -->
+(2) विधेम (*vidhema*) The root विद (*vida*) in the sense विधाने (*vidhāne*) (to arrange, to perform) (Tu-7), in the optative (लिङ् (*liṅ*)); the first person plural form. यज्ञैर्विधेम नमसा हविर्भिः (*yajñairvidhema namasā havirbhiḥ*) (with sacrifices, with homage, with oblations may we serve) (Rigveda Samhita 1-7-24-2).
+
+<!-- P3402405 -->
+(3) सपर्यति (*saparyati*) The root सपर (*sapara*) in the sense पूजायाम् (*pūjāyām*) (worship), of the Kandvadi class; यक् (*yak*), present tense (लट् (*laṭ*)). दूतं देव सपर्यति (*dūtaṃ deva saparyati*) (he serves the messenger of the gods) (Rigveda Samhita 1-1-23-2).
+
+<!-- P3402406 -->
+(4) नमस्यति (*namasyati*) By the rule नमसः संज्ञायाम् (*namasaḥ sañjñāyām*) (Panini sutra 3-1-16, varttika) comes the affix क्यच् (*kyac*). The meaning is that he makes obeisance. यं नमस्यंति कृष्टयः (*yaṃ namasyanti kṛṣṭayaḥ*) (whom the peoples worship) (Rigveda Samhita 1-3-11-4).
+
+<!-- P3402407 -->
+(5) दुवस्यति (*duvasyati*) The root दुवस् (*duvas*) in the senses परिचरणे (*paricaraṇe*) (service) and परितापेच (*paritāpeca*) (and heating), a root read in the Kandvadi class. दुवस्यंति स्वसारो अह्रयाणाम् (*duvasyanti svasāro ahrayāṇām*) (the sisters of the unashamed ones serve) (Rigveda Samhita 1-5-2-2).
+
+<!-- P3402408 -->
+(6) ऋध्नोति (*ṛdhnoti*) The root ऋधु (*ṛdhu*) in the sense वृद्धौ (*vṛddhau*) (growth), of the स्वादि (*svādi*) (Svadi) class; the vikarana श्नुविकरण (*śnuvikaraṇa*), guna (गुण (*guṇa*)), present tense (लट् (*laṭ*)). आ ऋध्नोति हविष्कृतिम् (*ā ṛdhnoti haviṣkṛtim*) (he prospers the offering of the oblation) (Rigveda Samhita 1-1-35-3).
+
+<!-- P3402409 -->
+(7) ऋणद्धि (*ṛṇaddhi*) To the root mentioned before, the vikarana श्नम् (*śnam*) has come by interchange (vyatyaya).
+
+<!-- P3402410 -->
+(8) ऋच्छति (*ṛcchati*) The root ऋच्छ (*ṛccha*) in the senses गतींद्रियप्रलय मूर्तिभावेषु (*gatīndriyapralaya mūrtibhāveṣu*) (going, the senses, dissolution, taking form) (Tu-5), with the vikarana शविकरण (*śavikaraṇa*).
+
+<!-- P3402411 -->
+(9) सपति (*sapati*) The root षप (*ṣapa*) in the sense समवाये (*samavāye*) (union); the initial of the root becomes s. अविद्वांसो विधुष्टरं सपेम (*avidvāṃso vidhuṣṭaraṃ sapema*) (may we, though unlearned, serve the one more learned) (Rigveda Samhita 4-5-18-5).
+
+<!-- P3402412 -->
+(10) विवासति (*vivāsati*) A root read in the Nirukta. Or, the root vas with the prefix vi takes णिच् (*ṇic*); when by the sutra छंदस्युभयथा (*chandasyubhayathā*) the affix शप् (*śap*) comes, the ardhadhatuka designation arises and so the णि (*ṇi*) is elided. हविष्मां आविवासति (*haviṣmāṃ āvivāsati*) (the one with oblations serves) (Rigveda Samhita 1-10-23-3).
+
+<!-- P3402413 -->
+Thus these are ten roots that give the meaning of service.
+
+<!-- P3402414 -->
+Separator.
+
+<!-- P3402415 -->
+सुखनामान्युत्तराणि पंचविंशतिः (*sukhanāmānyuttarāṇi pañcaviṃśatiḥ*) The following twenty-five are names of happiness (5). **NOTE**
+
+<!-- P3402416 -->
+These twenty words are all words denoting the meaning of happiness.
+
+<!-- P3402417 -->
+(1) शिम्बाता (*śimbātā*) Shimbata (2) शतरा (*śatarā*) Shatara (3) शातपन्ता (*śātapantā*) Shatapanta (4) शर्म (*śarma*) Sharma (5) स्यूमकम् (*syūmakam*) Syumaka (6) शेवृधम् (*śevṛdham*) Shevridha (7) मयः (*mayaḥ*) Mayah (8) सुग्म्यम् (*sugmyam*) Sugmya (9) सुदिनम् (*sudinam*) Sudina (10) शूषम् (*śūṣam*) Shusha (11) शुनम् (*śunam*) Shuna (12) शुग्मम् (*śugmam*) Shugma (13) भेषजम् (*bheṣajam*) Bheshaja (14) जलाषम् (*jalāṣam*) Jalasha (15) स्योनम् (*syonam*) Syona (16) सुम्नम् (*sumnam*) Sumna (17) शेवम् (*śevam*) Sheva (18) शिवम् (*śivam*) Shiva (19) शम् (*śam*) Sham (20) कम् (*kam*) Kam: these are the names of happiness.
+
+<!-- P3402418 -->
+इति विंशतिः सुखनामानि (*iti viṃśatiḥ sukhanāmāni*) Thus there are twenty names of happiness (6).
+
+<!-- P3402419 -->
+(1) शिम्बाता (*śimbātā*) The root शिङ् (*śiṅ*) in the sense निशाने (*niśāne*) (sharpening) (Sva-U). By the sutra beginning निंबशिंब (*nimbaśimba*) and so on, the affix va and the augment mu are enjoined irregularly. When shimba is the first member of the compound, the affix घञ् (*ghañ*) comes to the root ata. In the feminine, टाप् (*ṭāp*). Because it reduces sorrow, it is sought in prayer.
+
+<!-- P3402420 -->
+28 **NOTE** (2) शतरा (*śatarā*) To the root ra, in the sense of taking, with the word sata as first member, by the sutra आतोऽनुपसर्गे कः (*āto 'nupasarge kaḥ*) (Panini sutra 3-2-3) comes the affix ka. Sata means many. It gives many sensual pleasures and the like.
+
+<!-- P3402421 -->
+(3) शातपन्ता (*śātapantā*) The root शो (*śo*) in the sense तनूकरणे (*tanūkaraṇe*) (making thin) (Di-Pa); when the affix kta comes, it becomes sata. When this is the first member, the root pat takes the affix tan enjoined by the sutra हसिमृग्रिएवामि (*hasimṛgrievāmi*) (Unadi 3-83). By the wide application (bahulagrahana), the augment nu. Because it reduces sorrow, it is praised. In all three words, by the sutra सुपां सुलक् (*supāṃ sulak*) the substitution of a for the dual ending has occurred. Example: मित्रेव ऋता शतरा शातपन्ता (*mitreva ṛtā śatarā śātapantā*) (like Mitra, the true ones, the bestowers, the sufferers of heat) (Rigveda Samhita 8-6-1-5).
+
+<!-- P3402422 -->
+(4) शर्म (*śarma*) It has been explained among the names of house (3-4-21). तानो देवीः सहवाः शर्म यच्छत (*tāno devīḥ sahavāḥ śarma yacchata*) (O goddesses, victorious ones, grant us that shelter) (Rigveda Samhita 4-2-24-2). Here there is a variant reading शिल्ग (*śilga*). Then, to the root शल (*śala*) in the sense of going, comes the affix ku enjoined by the sutra विलफल्गो र्गुक् (*vilaphalgo rguk*) ca. The a is elided. It is obtained by the meritorious. By it one is satisfied. Because it is non-eternal, **NOTE** the meaning should be understood in the sense of going.
+
+<!-- P3402423 -->
+(5) स्यूमकम् (*syūmakam*) The root षिवु (*ṣivu*) in the sense तंतुसंताने (*tantusantāne*) (spreading threads) (Di-Pa **NOTE**); the initial of the root becomes s. By the sutra अविसिविसिशुषिभ्यः कित् (*avisivisiśuṣibhyaḥ kit*) (Unadi 1-141) comes the affix मन् (*man*). Because it is said to be kit, by the sutra भोः शूडनुनासिके च (*bhoḥ śūḍanunāsike ca*) (Panini sutra 6-4-19) there is samprasarana, then यण् (*yaṇ*). In its own sense the affix ka. What is connected with the meritorious one is merit.
+
+<!-- P3402424 -->
+(6) शेवृधम् (*śevṛdham*) With the word शे (*śe*) as first member, to the root वृधु (*vṛdhu*) the affix ka that is conditioned by a penultimate ik vowel. That which increases happiness. स शेवृधमधि धाद्युम्नमस्मे (*sa śevṛdhamadhi dhādyumnamasme*) (he places for us that splendour that increases happiness) (Rigveda Samhita 1-4-18-6).
+
+<!-- P3402425 -->
+(7) मयः (*mayaḥ*) The root मिइ (*mii*) in the sense हिंसायाम् (*hiṃsāyām*) (harming) (Sva-U); when असुन् (*asun*) comes, guna and the substitution aya. It becomes a word ending in s. That which harms sorrow is happiness. मयः कृणोषि प्रिय आच सूरये (*mayaḥ kṛṇoṣi priya āca sūraye*) (you make happiness for the beloved patron) (Rigveda Samhita 1-2-32-2).
+
+<!-- P3402426 -->
+(8) सुग्म्यम् (*sugmyam*) With su before it, to the root गम् (*gam*), because it is read in the Aghnyadi class, the affix यत् (*yat*). Elision of the penultimate. That which is easily reached by people. उषा ददातु सुग्म्यम् (*uṣā dadātu sugmyam*) (may Usha give what is easy to reach) (Rigveda Samhita 1-4-5-3).
+
+<!-- P3402427 -->
+(9) सुदिनम् (*sudinam*) It has been explained among the names of day (1-7-9). Here it has su before it. That which removes sorrow well; that which is cut off by the reversal of fortune.
+
+<!-- P3402428 -->
+(10) शूषम् (*śūṣam*) It has been explained among the names of strength (2-9-13). By it sorrow is dried up. That which produces affection is happiness. सास्माकेभिरेतरी न शूषैः (*sāsmākebhiretarī na śūṣaiḥ*) (that one with ours is not to be crossed by joys) (Rigveda Samhita 4-5-14-4).
+
+<!-- P3402429 -->
+(11) शूनव् (*śūnav*) The root शुन (*śuna*) in the sense गतौ (*gatau*) (going) (Tu-Ga). To it, by the wide application, the affix ka enjoined by the sutra गेहे कः (*gehe kaḥ*). Because it is kit, there is no guna. शुनं नः फाला विकृषन्तु भूमिम् (*śunaṃ naḥ phālā vikṛṣantu bhūmim*) (may the ploughshares happily turn up the earth for us) (Rigveda Samhita 3-8-9-8).
+
+<!-- P3402430 -->
+(12) शग्मम् (*śagmam*) With the word शं (*śaṃ*) as first member, to the root गम् (*gam*) the affix ka by the sutra गेहे कः (*gehe kaḥ*) (Panini sutra 3-1-144). Because it is kit, by the sutra गमहन (*gamahana*) the penultimate is elided. Because it is read in the Prishodaradi class, the m of sham is elided. Having destroyed evil deeds and the like, happiness is obtained through it. Or, to the root शक् (*śak*) in the sense of ability, the affix मक् (*mak*) enjoined by the sutra युजितिजिरुजां कुश्च (*yujitijirujāṃ kuśca*) (Unadi 1-143), and the substitution of g for k. That which is able to bring satisfaction. वाश्रोऽप्पते शग्मया संसदा (*vāśro 'ppate śagmayā saṃsadā*) (the lowing one comes with the helpful assembly) (Rigveda Samhita 3-4-10-3).
+
+<!-- P3402431 -->
+(13) भेषजम् (*bheṣajam*) (14) जलाषम् (*jalāṣam*) They have been explained among the names of water (1-13-3-100). Here the meaning of happiness must be given to the root. ह्रदं जलाषभेषजम् (*hradaṃ jalāṣabheṣajam*) (the pool, the happy remedy) (Rigveda Samhita 1-3-22-4).
+
+<!-- P3402432 -->
+(15) स्योनम् (*syonam*) The root षिवु (*ṣivu*) in the sense तंतुसंताने (*tantusantāne*) (spreading threads) (Di-Pa); the initial of the root becomes s. When by the sutra सिवेष्टेर्यूट् च (*siveṣṭeryūṭ ca*) (Unadi 3-8) the affix na comes, there is guna. The meaning is to be understood as for the word syuma. In the Nirukta commentary स्योनं सुखनाम (*syonaṃ sukhanāma*) (syona is a name of happiness), Skandasvamin's commentary says that the word syona is formed from the roots षो (*ṣo*) and षिवु (*ṣivu*). By the wide application the augment यूट् (*yūṭ*) has come to the ti of the root. देवेभ्यो अदितये स्योनम् (*devebhyo aditaye syonam*) (happiness for the gods and for Aditi) (Rigveda Samhita 8-6-8-4).
+
+<!-- P3402433 -->
+(16) सुम्नम् (*sumnam*) It is formed irregularly by the Bhoja sutra रास्नासास्नासुम्नद्युम्न (*rāsnāsāsnāsumnadyumna*). It is held to be desired through good action. **NOTE** क्व वः सुम्ना नव्यांसि (*kva vaḥ sumnā navyāṃsi*) (where are your newer joys?) सुम्नाय वर्तयांसि (*sumnāya vartayāṃsi*) (I turn you to joy) (Rigveda Samhita 6-4-55-1).
+
+<!-- P3402434 -->
+(17) शेवम् (*śevam*) (18) शिवम् (*śivam*) The root शीज् (*śīj*) in the sense स्वप्ने (*svapne*) (sleeping) (Ada-A); by the sutra इण्शीभ्यां वन् (*iṇśībhyāṃ van*) (Unadi 1-150) the affix वन् (*van*); by the sutra सर्वनिघृष्ट (*sarvanighṛṣṭa*) (Unadi 1-151) the shortening of the root शीज् (*śīj*) and the affix van, and the absence of guna, are enjoined irregularly. In the Nirukta commentary शेवमिति सुखनाम (*śevamiti sukhanāma*) (sheva is a name of happiness) it is said that it is formed from the root शिव (*śiva*). Then the meaning is that which harms affliction and makes one's own shelter remain. जने स शेव आहूर्यः सन् (*jane sa śeva āhūryaḥ san*) (among the people he who is to be invoked is happiness) (Rigveda Samhita 1-5-13-2) शिवाभिर्न स्मयमानाभिरागात् (*śivābhirna smayamānābhirāgāt*) (he came as with kindly, smiling ones) (Rigveda Samhita 1-5-28-2).
+
+<!-- P3402435 -->
+(19) शम् (*śam*) This is an indeclinable (nipata). Although the affix विन् (*vin*) comes to the root शमु (*śamu*), because of total elision this form results. That which calms affliction is happiness. शं ते संतु प्रचेतसे (*śaṃ te santu pracetase*) (may there be happiness for you, the wise) (Rigveda Samhita 1-1-10-2).
+
+<!-- P3402436 -->
+(20) कम् (*kam*) This also is an indeclinable. Haradatta has said that कं (*kaṃ*) is an indeclinable denoting happiness. श्रियं मे कं भानुभिः संमिमिक्षिरे (*śriyaṃ me kaṃ bhānubhiḥ saṃmimikṣire*) (they have mingled my beauty and happiness with rays) (Rigveda Samhita 1-6-13-6).
+
+<!-- P3402437 -->
+Thus there are twenty names of happiness (6).
+
+<!-- P3402438 -->
+सुखं कस्मात् सुहितं खेभ्यः (*sukhaṃ kasmāt suhitaṃ khebhyaḥ*) Why is it called sukha? Because it is beneficial to the senses (12).
+
+<!-- P3402439 -->
+What is the meaning of the word sukha? It is said that because it produces benefit for the senses (the organs), this activity is called sukha.
+
+<!-- P3402440 -->
+खं पुनः खनतेः (*khaṃ punaḥ khanateḥ*) And kha (the sense) is from the root khan (13).
+
+<!-- P3402441 -->
+What is the sense (खं (*khaṃ*))? It is formed from the root खनति (*khanati*), meaning to dig a pit, as this organ or limb. Because organs such as the ear lie buried in the body like pits, the word खं (*khaṃ*) has come to be named the sense.
+
+<!-- P3402442 -->
+रूपनामान्युत्तराणि षोडश (*rūpanāmānyuttarāṇi ṣoḍaśa*) The following sixteen are names of form (14).
+
+<!-- P3402443 -->
+These sixteen names are words denoting the meaning of form.
+
+<!-- P3402444 -->
+(1) निर्णिक् (*nirṇik*) Nirnik (2) वप्रः (*vapraḥ*) Vapra (3) वर्पः (*varpaḥ*) Varpa (4) वपुः (*vapuḥ*) Vapu (5) अमतिः (*amatiḥ*) Amati (6) अप्सः (*apsaḥ*) Apsa (7) प्सुः (*psuḥ*) Psu (8) अप्नः (*apnaḥ*) Apna (9) पिष्टम् (*piṣṭam*) Pishta (10) पेशः (*peśaḥ*) Pesha (11) कृशनम् (*kṛśanam*) Krishana (12) प्सरः (*psaraḥ*) Psara (13) अर्जुनम् (*arjunam*) Arjuna (14) ताम्रम् (*tāmram*) Tamra (15) अरुषम् (*aruṣam*) Arusha (16) शिल्पम् (*śilpam*) Shilpa: these are the names of form.
+
+<!-- P3402445 -->
+इति षोडश रूपनामानि (*iti ṣoḍaśa rūpanāmāni*) Thus there are sixteen names of form (7).
+
+<!-- P3402446 -->
+(1) निर्णिक् (*nirṇik*) To the root णिजिर् (*ṇijir*), meaning purifying and nourishing, with the prefix नि (*ni*) before it, the affix क्विप् (*kvip*). At the end of the word, the change to k. That which is nourished, that which increases affection, is form. वरुणो बस्त निर्णिजम् (*varuṇo basta nirṇijam*) (Varuna put on the garment) (Rigveda Samhita 1-2-14-3).
+
+<!-- P3402447 -->
+(2) वप्रः (*vapraḥ*) By the sutra आदृगमहनजनः किकिनौ लिट्च (*ādṛgamahanajanaḥ kikinau liṭca*) (Panini sutra 3-2-171), to the root वृ (*vṛ*), meaning covering, the affix ki. By being like the perfect (lit), reduplication; the reduplicative syllable takes a. Because it is kit, there is no guna of the r. Then यण् (*yaṇ*). That which rests on its own support is form. विद्युद् भवन्ती प्रति वप्रं माहत (*vidyud bhavantī prati vapraṃ māhata*) (lightning shining, strike against the form) [Rigveda Samhita 2-3-19-4]
+
+<!-- P3402448 -->
+(3) वर्पः (*varpaḥ*) By the sutra वृज्शीज्भ्यां रूपस्वांगयोर्पुट्च (*vṛjśījbhyāṃ rūpasvāṅgayorpuṭca*) (Unadi 4-196), to the root वृ (*vṛ*) the affix असुन् (*asun*), with the augment p. Guna of the r of the root. That which appears separately is form. मा वर्पो अस्मदप गूह एतत् (*mā varpo asmadapa gūha etat*) (do not hide this form from us) (Rigveda Samhita 3-6-25-6).
+
+<!-- P3402449 -->
+(4) वपुः (*vapuḥ*) It has been explained among the names of water (1-12-90). By form, its own support is increased. वपुर्भिराचरतो अन्यान्या (*vapurbhirācarato anyānyā*) (the two move with forms, one after another) (Rigveda Samhita 1-5-2-3).
+
+<!-- P3402450 -->
+(5) अमतिः (*amatiḥ*) (6) अप्सः (*apsaḥ*) In the Nirukta commentary on अप्स इति रूपनामाप्नातेः (*apsa iti rūpanāmāpnāteḥ*) (apsa is a name of form, from apnoti) (Nirukta 5-13), Skandasvamin has explained it thus. To the root psa with the negative नञ् (*nañ*) before it, when असुन् (*asun*) comes, elision of a by the wide application. Also to the root अप् (*ap*), meaning pervading, when by the sutra व्यत्यावदि (*vyatyāvadi*) (Unadi 3-94) the affix sa comes, shortening. उषाहस्तेव निरिणीते अप्सः (*uṣāhasteva niriṇīte apsaḥ*) (as with the hand of Usha, the form is made clear) (Rigveda Samhita 2-1-8-2) अप्सरसः परिजज्ञे वसिष्ठः (*apsarasaḥ parijajñe vasiṣṭhaḥ*) (Vasishtha was born of the Apsarases) (Rigveda Samhita 7-3-24-2).
+
+<!-- P3402451 -->
+(7) प्सुः (*psuḥ*) The root स्फुर (*sphura*) in the sense स्फुलने (*sphulane*) (trembling) (Tu-Pa); by the sutra मृगय्वादयश्च (*mṛgayvādayaśca*) (Unadi 1-36) the affix डुन् (*ḍun*). The interchange of the letters s, p and ph is enjoined irregularly. Because it is dit, elision of ti. That which shines is form. वहन्ते अह्रुत प्सवः (*vahante ahruta psavaḥ*) (the unfaltering forms carry) (Rigveda Samhita 6-1-42-2).
+
+<!-- P3402452 -->
+(8) अप्नः (*apnaḥ*) It has been explained among the names of offspring (3-2-7). By form, every support is pervaded. अभिसंति जंभया ता अनप्सवः (*abhisanti jambhayā tā anapsavaḥ*) (they stand over, with crushing, those without form) (Rigveda Samhita 2-6-30-4).
+
+<!-- P3402453 -->
+(9) पिष्टम् (*piṣṭam*) The root पिश (*piśa*) in the sense अवयवे (*avayave*) (a limb). By the sutra पिशेः किच्च (*piśeḥ kicca*) (Unadi 3-92) the affix kta. Because it is kit, there is no guna. By the sutra तितुत्रथ (*titutratha*) the augment ida does not come. That which appears divided by each limb is form. Madhava says that the meaning is embracing, and that it is form because it clings to its support. पिष्टं रुक्माभिरंजिभिः (*piṣṭaṃ rukmābhirañjibhiḥ*) (adorned with golden ornaments and anointings) (Rigveda Samhita 4-3-19-1).
+
+<!-- P3402454 -->
+(10) कृशनम् (*kṛśanam*) (11) पेशः (*peśaḥ*) They have been explained among the names of gold (1-2-7). That which shines, or: he shines by form. The word पेश (*peśa*) has the meaning of the word पिष्ट (*piṣṭa*). For कृशन (*kṛśana*) the Vedic citation is to be sought. पेशो मर्या अपेशसे (*peśo maryā apeśase*) (form, O men, to the formless) (Rigveda Samhita 1-1-11-3).
+
+<!-- P3402455 -->
+(12) प्सरः (*psaraḥ*) To the root स्फर (*sphara*), when असुन् (*asun*) comes, because it is read in the Prishodaradi class, the interchange of s and p has occurred. That which shines is form. महि प्सरो वरुणस्य (*mahi psaro varuṇasya*) (the great form of Varuna) (Rigveda Samhita 1-3-23-2) वचो देव प्सरस्तमम् (*vaco deva psarastamam*) (O god, the speech most brilliant) (Rigveda Samhita 1-5-23-1). Some read here the word मरुच्छब्द (*marucchabda*). That has been explained among the names of gold.
+
+<!-- P3402456 -->
+(13) अर्जुनम् (*arjunam*) This has been explained among the names of dawn (1-8-6). अहश्च कृष्ण महरर्जुनं च (*ahaśca kṛṣṇa mahararjunaṃ ca*) (the black day and the bright day) (Rigveda Samhita 4-3-100-1).
+
+<!-- P3402457 -->
+(14) ताम्रम् (*tāmram*) The root तमु (*tamu*) in the sense कांक्षायाम् (*kāṅkṣāyām*) (desire). By the sutra अमितम्योर्दीर्घश्च (*amitamyordīrghaśca*) (Unadi 2-14) the affix रक् (*rak*), and lengthening of the root. That which is desired by all is form. आपो दिवादा ताम्रः (*āpo divādā tāmraḥ*) (the waters, giver by day, the copper-red one) असौ यस्ताम्रो अरुणे (*asau yastāmro aruṇe*) (that one who is copper-red and ruddy) (Yajurveda Vajasaneyi Samhita 16-6)
+
+<!-- P3402458 -->
+(15) अरुषम् (*aruṣam*) It has been explained among the names of dawn (1-8-13).
+
+**Progress note:** Done through PDF page 449
