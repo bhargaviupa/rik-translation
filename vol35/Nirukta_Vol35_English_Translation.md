@@ -1410,4 +1410,137 @@ Having quoted this, saying that it is stated in these sentences, the text shows 
 <!-- P3500465 -->
 (Isha Upanishad 1)
 
-**Progress note:** Done through PDF page 70
+<!-- done W0016 (PDF pp. 70-75) -->
+<!-- P3500466 -->
+The Supreme Self, the lord of the world, in the form of the inner Self is the Self of all beings and rules over everything. Whatever is moving in the world is to be gathered in by one's own Self, which is the lord in the form of the inner Self, in the form that is the supreme truth, "all this is I myself"; so it is declared. This knowledge of Brahman is most necessary, but understanding it is extremely hard. One must first learn it from the words of the revealed texts and afterwards strive for its direct realisation; showing the need of hearing and reflection, the Katha Upanishad says,
+
+<!-- P3500467 -->
+अंगुष्ठमात्रः पुरुषोंतरात्मा सदा जनानां हृदये सन्निविष्टः (*aṅguṣṭhamātraḥ puruṣontarātmā sadā janānāṃ hṛdaye sanniviṣṭaḥ*) The person of the size of a thumb, the inner Self, always dwells in the heart of men. तं स्वाच्छरीरात्प्रवृहेन्मुंजादिवेषीकां धैर्येण (*taṃ svāccharīrātpravṛhenmuñjādiveṣīkāṃ dhairyeṇa*) One should draw him out from one's own body with steadiness, as the reed from the munja grass. तं विद्याच्छुक्रममृतं तं विद्याच्छुक्रममृतमिति (*taṃ vidyācchukramamṛtaṃ taṃ vidyācchukramamṛtamiti*) One should know him as the pure, the immortal; one should know him as the pure, the immortal.
+
+<!-- P3500468 -->
+(Katha Upanishad 2-3-17)
+
+<!-- P3500469 -->
+This great person, of the measure of a thumb only, is the inner Self of all. This Self, dwelling within the bodily frame, is to be released from bondage and made free. But this cannot be done by ordinary effort; it needs extraordinary steadiness. This Self is pure and immortal. To know him, direct realisation of the Self is absolutely necessary. The knowledge of Brahman gained from the teaching of the revealed text is a means to realisation, but it is not itself realisation. Explaining this same point, Sayana says,
+
+<!-- P3500470 -->
+इदं सर्वमहमस्मीति ज्ञानं मे जातं (*idaṃ sarvamahamasmīti jñānaṃ me jātaṃ*) The knowledge "all this I am" has arisen in me. अपि त्वेतेद्धार्षार्वांतिकभूतं (*api tveteddhārṣārvāntikabhūtaṃ*) But whatever is of this kind, आनुभवि- कं सार्वात्म्यं यदस्ति तन्न वि जानामि (*ānubhavi- kaṃ sārvātmyaṃ yadasti tanna vi jānāmi*) the experiential state of being the Self of all that there is, that I do not know. न प्राप्तोऽस्मि (*na prāpto 'smi*) I have not attained it. शास्त्रजनितं सार्वा- त्म्यं जातं न त्वानुभविकमित्यर्थः (*śāstrajanitaṃ sārvā- tmyaṃ jātaṃ na tvānubhavikamityarthaḥ*) The meaning is: the state of being the Self of all, produced by the scripture, has arisen, but not the experiential one.
+
+<!-- P3500471 -->
+It is true that from the teaching of the scripture the knowledge "I am Brahman" has been gained, but this is knowledge by way of illustration only; I have not gained this knowledge in the form of experience. Knowledge produced by scripture never becomes knowledge in the form of one's own experience. Therefore the realisation of Brahman is not complete. The sacred texts proclaim that neither the eye and the other senses nor the Veda and the other revealed texts can give complete realisation. For example, in the Mundaka Upanishad: न चक्षुषा गृह्यते नापि वाचा नान्यैर्देवैस्तपसा कर्मणा वा (*na cakṣuṣā gṛhyate nāpi vācā nānyairdevaistapasā karmaṇā vā*) He is not grasped by the eye, nor by speech, nor by the other gods, nor by austerity or ritual action. ज्ञानप्रसादेन विशुद्धसत्त्वस्ततस्तु तं पश्यते निष्कलं ध्यायमानः (*jñānaprasādena viśuddhasattvastatastu taṃ paśyate niṣkalaṃ dhyāyamānaḥ*) But then, one whose being has been purified by the grace of knowledge sees him, the partless, in meditation.
+
+<!-- P3500472 -->
+(Mundaka Upanishad 3-1-8)
+
+<!-- P3500473 -->
+नायमात्मा प्रवचनेन लभ्यस्त न मेधया न बहुना श्रुतेन (*nāyamātmā pravacanena labhyasta na medhayā na bahunā śrutena*) This Self is not to be gained by instruction, nor by intelligence, nor by much hearing. यमैवैष वृणुते तेन लभ्यः तस्यैष आत्मा विवृणुते तनुं स्वां (*yamaivaiṣa vṛṇute tena labhyaḥ tasyaiṣa ātmā vivṛṇute tanuṃ svāṃ*) He is gained only by the one whom he chooses; to him this Self reveals his own form.
+
+<!-- P3500474 -->
+(Mundaka Upanishad 3-2-3-)
+
+<!-- P3500475 -->
+This Self cannot be grasped by the eye, nor by speech, nor by outward showy rituals. Only to one who has purified his being by the grace of knowledge and meditates does this partless Supreme Self become perceptible. This Self is not obtained by one who studies the Veda and the sciences much and merely gives discourses, nor is he obtained by intelligence. But it has been declared with certainty that he is attainable only by the learned man who, intent on strength, heedfulness, renunciation and knowledge, makes the effort that takes the form of meditation.
+
+<!-- P3500476 -->
+What, then, are the true means of such realisation of Brahman?
+
+<!-- P3500477 -->
+सत्येन लभ्यस्तपसा ह्येष आत्मा सम्यग्ज्ञानेन ब्रह्मचर्येण नित्यं (*satyena labhyastapasā hyeṣa ātmā samyagjñānena brahmacaryeṇa nityaṃ*) This Self is always to be gained by truth, by austerity, by right knowledge and by chastity. अंतःशरीरे ज्योतिर्मयो हि शुभ्रो यं पश्यंति यतयः क्षीणदोषाः (*antaḥśarīre jyotirmayo hi śubhro yaṃ paśyanti yatayaḥ kṣīṇadoṣāḥ*) Within the body he is full of light and pure, whom the ascetics, whose faults are worn away, behold.
+
+<!-- P3500478 -->
+(Mundaka Upanishad 3-1-5)
+
+<!-- P3500479 -->
+This Self is always attained by truth, by austerity, by right knowledge and by chastity. Within the body he is full of light and pure. Only ascetics whose faults have been worn away by austerity preceded by deep meditation are fit to attain the realisation of this inner Self. Sayana has explained that those who, without such reflection and deep meditation, are content merely with hearing the words of the revealed text remain in a state of doubt, lacking complete knowledge of Brahman; this is the meaning of the lamenting words "I do not know" in the verse under discussion. Knowledge, even of one who has gone to the far end of all the sciences, that does not know the truth of the Self cannot be complete knowledge; in the Chandogya Upanishad, in the conversation between Narada and Sanatkumara, Narada says,
+
+<!-- P3500480 -->
+सोहं भगवो मंत्रविदेवास्मि नात्मविच्छ्रुशं ह्येव मे भगवद्दृशेभ्यः तरति शोकमात्मवित् सोऽहं भगवः शोचामि तं मा भगवाञ्छोकस्य पारं तारयत्विति (*sohaṃ bhagavo mantravidevāsmi nātmavicchruśaṃ hyeva me bhagavaddṛśebhyaḥ tarati śokamātmavit so 'haṃ bhagavaḥ śocāmi taṃ mā bhagavāñchokasya pāraṃ tārayatviti*) Such as I am, venerable sir, I am only a knower of hymns, not a knower of the Self. I have heard from those like you, venerable sir, that the knower of the Self crosses sorrow. I, venerable sir, grieve; may you take me across to the farther shore of sorrow.
+
+<!-- P3500481 -->
+(Chandogya Upanishad 7-1-3)
+
+<!-- P3500482 -->
+"I know only the recitation of the hymns of the various sciences. Without knowledge of the truth of the Self there is no release from the sorrow of worldly existence"; this lament was quoted earlier, in the special matters of the 5th verse of this same hymn (page 230). This state of doubt and this lament are expressed by निण्यः संनद्धो मनसा चराम (*niṇyaḥ saṃnaddho manasā carāma*) "Bound with the mind, hidden, I move about". Explaining this, Sayana says: अविद्या कामकर्मभिः सम्यग्बद्धो वेष्टितः (*avidyā kāmakarmabhiḥ samyagbaddho veṣṭitaḥ*) well bound and enveloped by ignorance, desire and action; अत एव भावनासहिष्णुना बहिर्मुखेन विक्षिप्तेन चेतसा युक्तः संचरामि संसारे (*ata eva bhāvanāsahiṣṇunā bahirmukhena vikṣiptena cetasā yuktaḥ sañcarāmi saṃsāre*) therefore, joined with a mind that cannot bear contemplation, turned outward and scattered, I wander in worldly existence; इंद्रिय परवश एव सन् संसारे दुःखमनुभवामि (*indriya paravaśa eva san saṃsāre duḥkhamanubhavāmi*) being wholly subject to the senses, I experience sorrow in worldly existence. The purport, he says, is: bound by ignorance and by actions, accompanied by desire, passion, hatred and the like born of it, and with a mind without inward meditation and full of outward tendencies, I am experiencing the sorrow of worldly existence. Here,
+
+<!-- P3500483 -->
+The word निण्यः (*niṇyaḥ*) means "covered by ignorance". Since निण्यं (*niṇyaṃ*), सस्यः (*sasyaḥ*), सनुतः (*sanutaḥ*) and so on are read among the 6 words meaning "hidden" (Ni. 3-19), the word निण्य (*niṇya*) is seen in many places in the Rigveda Samhita in contexts that give the sense "what is hidden". For example,
+
+<!-- P3500484 -->
+कविर्न निण्यं विदथानि साधन्वृषा यत्सेकं विपिपानो अर्चात् (*kavirna niṇyaṃ vidathāni sādhanvṛṣā yatsekaṃ vipipāno arcāt*) Like a seer accomplishing the hidden rites, when the showerer, drinking the stream, sang praise; दिव इत्था जीजनत्सप्त कारूनह्ना चिच्चक्रुर्वयुना गृणंतः (*diva itthā jījanatsapta kārūnahnā ciccakrurvayunā gṛṇantaḥ*) thus from heaven he brought forth the seven singers, who by day, praising, made their rites with knowledge.
+
+<!-- P3500485 -->
+(Rigveda Samhita 4-16-3)
+
+<!-- P3500486 -->
+Here the sense is that the seer (kavi) is perceptible only to the rain, and, not perceptible to ordinary understanding, remains secret. In some other contexts, when a truth is being sought and the truth is very hidden and the problem very complex and obstructed, this word is used to indicate the agitation of the mind; the verse under discussion gives an example of that. The words संन्नद्धो मनसा तरामि (*saṃnnaddho manasā tarāmi*) show that when the mind is covered by ignorance and, without knowledge of the Self, all the dealings of the Self are drawn only by outward objects, then the Self moves about bound by outward objects alone. The lament of a mind covered with ignorance is described fully in the Isha and other Upanishads.
+
+<!-- P3500487 -->
+अंधं तमः प्रविशंति येऽविद्यामुपासते (*andhaṃ tamaḥ praviśanti ye 'vidyāmupāsate*) Into blind darkness enter those who worship ignorance; ततो भूय इव ते तमो य उ विद्यायोग्ं रताः (*tato bhūya iva te tamo ya u vidyāyogṃ ratāḥ*) into greater darkness, as it were, go those who delight in knowledge alone.
+
+<!-- P3500488 -->
+(Isha Upanishad 9)
+
+<!-- P3500489 -->
+नैषा तर्केण मतिरापनेया प्रोक्तान्येनैव सुज्ञानाय प्रेष्ठ (*naiṣā tarkeṇa matirāpaneyā proktānyenaiva sujñānāya preṣṭha*) This understanding is not to be gained by argument; taught by another, it leads to right knowledge, dearest one. यां त्वमापः सत्यधृतिर्बतासि तादृज् नो भूयान्न चिकेतः प्रष्टा (*yāṃ tvamāpaḥ satyadhṛtirbatāsi tādṛj no bhūyānna ciketaḥ praṣṭā*) You have obtained it, for you are truly steadfast in truth; may we have such a questioner as you, Nachiketas.
+
+<!-- P3500490 -->
+(Katha Upanishad 1-2-7 to 9)
+
+<!-- P3500491 -->
+Brahman in this form of the inner Self is not reached even by the hearing of many, and remains beyond the understanding of many even after hearing the revealed text; very rare is the one who realises the nature of this Supreme Brahman and expounds it. The one who obtains it is very skilful. The nature of this Self cannot be described by a man of ordinary intelligence. Only one who has attained complete realisation can have the experience of it. He alone can be a teacher of others. It is stated definitely that this knowledge of Brahman, which is out of reach of argument and the like, is possible for Nachiketas, steadfast in truth, and others like him, but not for the rest. Sayana explains the same thing by सर्वैकात्म्यरूपमानुभविकमस्ति तप्पदेव (*sarvaikātmyarūpamānubhavikamasti tappadeva*) "the experiential form of the oneness of the Self in all is that very thing", meaning complete knowledge in the form of one's own experience.
+
+<!-- P3500492 -->
+In the latter half of this same verse, यॆदा मागन् प्रथमजा ऋतस्यादिद्वाचो अश्नुवे भागमस्याः (*yèdā māgan prathamajā ṛtasyādidvāco aśnuve bhāgamasyāḥ*) "When the first-born of the order came to me, then I shall enjoy a share of this speech", the nature of the experience is told: as soon as the knowledge of Brahman, complete and preceded by realisation, is obtained, I shall enjoy its flavour. And what is the nature of that experience?
+
+<!-- P3500493 -->
+संप्राप्यैनमृषयो ज्ञानतृप्ताः कृतात्मानो वीतरागाः प्रशांताः (*samprāpyainamṛṣayo jñānatṛptāḥ kṛtātmāno vītarāgāḥ praśāntāḥ*) Having reached him, the seers, satisfied with knowledge, perfected in self, free from passion, tranquil, ते सर्वग्ं सर्वतः प्राप्य धीरा युक्तात्मानः सर्वमेवाविशंति (*te sarvagṃ sarvataḥ prāpya dhīrā yuktātmānaḥ sarvamevāviśanti*) those wise ones, their selves joined, having reached the all everywhere, enter into the all itself. (Mundaka Upanishad 3-2-5)
+
+<!-- P3500494 -->
+The seers who have known this Supreme Self are satisfied by that very knowledge, are perfected in self, have a self established in the nature of the Supreme Brahman, are free from passion and have a tranquil mind.
+
+<!-- P3500495 -->
+तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणं (*taṃ durdarśaṃ gūḍhamanupraviṣṭaṃ guhāhitaṃ gahvareṣṭhaṃ purāṇaṃ*) Him, hard to see, hidden, entered into the secret, set in the cave, dwelling in the depth, the ancient, अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति (*adhyātmayogādhigamena devaṃ matvā dhīro harṣaśokau jahāti*) the wise man, having known the god through the attainment of the discipline of the inner Self, leaves joy and sorrow behind. (Katha Upanishad 1-2-12)
+
+<!-- P3500496 -->
+The wise man who, by the discipline of the inner Self, has realised Brahman, who can be known only with great effort, who is very hidden, who dwells in the cave of the heart, who dwells in the depth, who is ancient, leaves joy and sorrow. He becomes tranquil in mind, without the outward-turned tendency expressed in संनद्धो मनसा चरामि (*saṃnaddho manasā carāmi*) "bound with the mind, I move about", and without passion and hatred, its fruit.
+
+<!-- P3500497 -->
+यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति (*yastu sarvāṇi bhūtānyātmanyevānupaśyati*) But he who sees all beings in the Self alone, सर्वभूतेषु चात्मानं ततो न विजुगुप्सते (*sarvabhūteṣu cātmānaṃ tato na vijugupsate*) and the Self in all beings, from that he does not shrink. यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः (*yasminsarvāṇi bhūtānyātmaivābhūdvijānataḥ*) In him who knows, all beings have become the Self itself; तत्र को मोहः कः शोक एकत्वमनुपश्यतः (*tatra ko mohaḥ kaḥ śoka ekatvamanupaśyataḥ*) there, what delusion, what sorrow is there for him who sees oneness? (Isha Upanishad 6, 7)
+
+<!-- P3500498 -->
+The great knower who by the experiential knowledge "I am Brahman" sees all beings in his own Self, and sees his own Self in all beings, has no aversion at all. For one who has gained the non-dual experience that he himself is of the form of Brahman and the whole universe is his own form, there is neither delusion nor sorrow. To such a tranquil-minded one comes the experience of the bliss of Brahman; that is the intention of the Samhita sentence अश्नुवे भागमस्याः (*aśnuve bhāgamasyāḥ*) "I shall enjoy a share of this".
+
+<!-- P3500499 -->
+अथापि निंदा प्रशंसे (*athāpi nindā praśaṃse*) Again, there is blame and praise. केवलाघो भवति केवलादी (*kevalāgho bhavati kevalādī*) He who eats alone is wholly sinful. भोजस्येदं पुष्करिणीव वेश्म (*bhojasyedaṃ puṣkariṇīva veśma*) This house of the generous giver is like a lotus pond. इत्येवमुक्थसूक्ते द्यूतनिंदा च कृषिप्रशंसा च (*ityevamukthasūkte dyūtanindā ca kṛṣipraśaṃsā ca*) Thus, in the hymn of recitation, there are blame of gambling and praise of farming.
+
+<!-- P3500500 -->
+Mantras containing blame and praise (a verse containing blame); the verse that is the example:
+
+<!-- P3500501 -->
+मोघमन्नं विंदते अप्रचेताः सत्यं ब्रवीमि वध इत्स तस्य नार्यमणं पुष्यति नो सखायं केवलाघो भवति केवलादी (*moghamannaṃ vindate apracetāḥ satyaṃ bravīmi vadha itsa tasya nāryamaṇaṃ puṣyati no sakhāyaṃ kevalāgho bhavati kevalādī*) The foolish man gains food in vain; I speak the truth: it is indeed his death. He does not nourish Aryaman nor a friend; he who eats alone is wholly sinful. (Rigveda Samhita 10-117-6)
+
+<!-- P3500502 -->
+Its meaning is:
+
+<!-- P3500503 -->
+The food in the possession of a man who has no mind to give food is in vain. I say this truly: the very food of such a man is like death to him. The man who does not honour and nourish the gods beginning with Aryaman by offerings and the like, the man who does not nourish his friend by gifts of food, the man who at meals does not seat anyone with him but sits and eats all alone, becomes very sinful. (This is an example of a blaming statement.)
+
+<!-- P3500504 -->
+As another verse in the matter of praise, they give this as an example:
+
+<!-- P3500505 -->
+भोजायाश्वं सं मृजंत्याशुं भोजायास्ते कन्याऽशुंभमाना (*bhojāyāśvaṃ saṃ mṛjantyāśuṃ bhojāyāste kanyā 'śumbhamānā*) For the generous giver they groom the swift horse; for the generous giver this maiden, adorned, shines. भोजस्येदं पुष्करिणीव वेश्म परिष्कृतं देवमानेवचि- त्रं (*bhojasyedaṃ puṣkariṇīva veśma pariṣkṛtaṃ devamānevaci- traṃ*) This house of the generous giver, like a lotus pond, is decorated, wonderful like a dwelling of the gods. (Rigveda Samhita 10-117-10)
+
+<!-- P3500506 -->
+Its meaning is: for the master who gives the sacrificial fee, the attendants adorn the swift horse. A beautiful maiden, adorned, is offered to him. As a lake is adorned with lotus flowers, a house adorned with banners and the like falls to the giver of the fee. That same house is charming like the dwelling of the gods.
+
+<!-- P3500507 -->
+The third example is:
+
+<!-- P3500508 -->
+अक्षैर्मा दीव्यः कृषिमित्कृषस्व वित्ते रमस्व बहु मन्यमानः (*akṣairmā dīvyaḥ kṛṣimitkṛṣasva vitte ramasva bahu manyamānaḥ*) Do not play with dice; plough your field, delight in the wealth, thinking it much. तत्र गावः किशव तत्र जाया तन्मे वि चष्टे सवितायमर्यः (*tatra gāvaḥ kiśava tatra jāyā tanme vi caṣṭe savitāyamaryaḥ*) There are cows, there is a wife; so Savitar, this noble one, tells me. (Rigveda Samhita 10-34-13)
+
+<!-- P3500509 -->
+Its meaning is:
+
+**Progress note:** Done through PDF page 75
