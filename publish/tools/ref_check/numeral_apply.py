@@ -11,13 +11,14 @@ from rapidfuzz import fuzz
 from indic_transliteration.sanscript import transliterate
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "translit"))
-from add_iast import deva_to_iast
+from add_iast import deva_to_iast, nasal_class
 DEV = re.compile(r"[ऀ-ॿ]")
 D2A = str.maketrans("०१२३४५६७८९", "0123456789"); A2D = str.maketrans("0123456789", "०१२३४५६७८९")
 K2A = str.maketrans("೦೧೨೩೪೫೬೭೮೯", "0123456789")
 NUMTOK = re.compile(r"([०-९0-9\[\]]+(?:[-–.,][ ]?[०-९0-9\[\]]+)*)\s*\[\?\]")
 
 def fold(t):
+    t = nasal_class(t)          # A4 rule 36: IAST ṃ before a stop is the nasal of its class on both sides
     return "".join("v" if c == "w" else c for c in (ch.lower() for ch in unicodedata.normalize("NFD", t) if not unicodedata.combining(ch)) if "a" <= c <= "z")
 
 def parts(s): return re.findall(r"\d+", s.translate(D2A))

@@ -6,7 +6,7 @@ line; one that consists only of one italic run is a small grey line in volbook. 
 (CSS does not count the text around it): "**(1)** At the beginning of the book …" came out as a centred "(1)" on a line of its own, while
 "**(2)** *The Bhashya-bhumika* …" (two runs) did not (Vol 1, PDF p. 19; user, Nov 26 2026).  The paragraphs are now marked here by class
 (`only-strong`, `only-em`) and the stylesheets select the class."""
-import re, html
+import os, re, html
 _ONLY = re.compile(r'<p>\s*<(strong|em)>((?:(?!</?\1>).)*)</\1>\s*</p>', re.S)
 def label_paragraphs(doc):
     return _ONLY.sub(lambda m: f'<p class="only-{m.group(1)}"><{m.group(1)}>{m.group(2)}</{m.group(1)}></p>', doc)
@@ -168,7 +168,7 @@ _STRONG = re.compile(r'<strong>((?:(?!</?strong>).)*)</strong>', re.S)
 
 _RIKTITLES = [(re.compile(r'Sa[ṃm]hit[āa]-?\s?p[āa][ṭt]ha[ḥh]?'), 'Saṃhitā Pāṭha'), (re.compile(r'Pada-?\s?p[āa][ṭt]ha[ḥh]?'), 'Pada Pāṭha'),
               (re.compile(r'S[āa]ya[ṇn]a-?\s?bh[āa][ṣs]yam?(?:\s*[—(].*)?'), 'Sāyaṇa Bhāṣya'), (re.compile(r'Prati-?\s?pad[āa]rtha[ḥh]?'), 'Word Meaning'),
-              (re.compile(r'Bh[āa]v[āa]rtha[ḥh]?'), 'Gist'), (re.compile(r'Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu\s*\(Special Topics\)'), 'Special Topics')]
+              (re.compile(r'Bh[āa]v[āa]rtha[ḥh]?'), 'Purport'), (re.compile(r'Vi[śs]e[ṣs]a-?vi[ṣs]ayagaḷu\s*\(Special Topics\)'), 'Special Topics')]
 _LABELP = re.compile(r'<p>\s*<strong>\s*॥\s*([^<]{3,90}?)\s*॥\s*</strong>\s*</p>')
 _LABELP2 = re.compile(r'<p(?: class="only-strong")?>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>((?:\s*<span class="fn">.*?</span>)*)\s*</p>')       # volbook volumes and Vols 12/14: Devanagari working labels
 _LABELP3 = re.compile(r'<p>\s*<strong>\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*</strong>[ \t]*(?!<span class="fn">)((?:(?!</p>).)+?)</p>', re.S)      # label and text in one paragraph (Vol 12: the "> " of a block quotation did not start a line)
@@ -177,7 +177,7 @@ def _split_label(m):
     body = ('<blockquote><p>' + re.sub(r'\s*&gt;\s*', '<br>\n', rest[4:].strip()) + '</p></blockquote>') if rest.startswith('&gt;') else '<p>' + rest + '</p>'
     return f'<p class="rik-title"><strong>{_DEVTITLE[m.group(1)]}</strong></p>' + body
 _LABELH = re.compile(r'(<h[4-6][^>]*>)\s*(?:॥\s*)?(संहितापाठः|पदपाठः|सायणभाष्यम्|भावार्थ|विशेषविषयगळु)\s*(?:॥)?\s*(?:\([^<)]*\))?\s*(</h[4-6]>)')
-_DEVTITLE = {'संहितापाठः': 'Saṃhitā Pāṭha', 'पदपाठः': 'Pada Pāṭha', 'सायणभाष्यम्': 'Sāyaṇa Bhāṣya', 'भावार्थ': 'Gist', 'विशेषविषयगळु': 'Special Topics'}
+_DEVTITLE = {'संहितापाठः': 'Saṃhitā Pāṭha', 'पदपाठः': 'Pada Pāṭha', 'सायणभाष्यम्': 'Sāyaṇa Bhāṣya', 'भावार्थ': 'Purport', 'विशेषविषयगळु': 'Special Topics'}
 _NEXTP = re.compile(r'(<p class="rik-title"><strong>Word Meaning</strong></p>\s*)<p>((?:<strong>|<em>).*?)</p>', re.S)
 def rik_titles(doc):
     """A4 rules 26 and 27: the sections of a Ṛk carry one set of printed titles in every volume (Saṃhitā Pāṭha, Pada Pāṭha, Sāyaṇa Bhāṣya, Word Meaning,
@@ -203,10 +203,10 @@ def rik_titles(doc):
         return m.group(1) + '<ul class="wm">' + ''.join(f'<li>{x.strip()}</li>' for x in items) + '</ul>'
     return _NEXTP.sub(wm, doc), n[0], n[1]
 
-_PRINTED_EN = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</strong>\s*</p>|<h[3-6][^>]*>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</h[3-6]>)\s*(?:<blockquote\b.*?</blockquote>\s*)+', re.S)
+_PRINTED_EN = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</strong>(?:\s*<em>\s*(?:\(as printed[^<]*\)|<span class="fn">(?:(?!</span>).){0,800}</span>)\s*</em>)?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*:?\s*</p>|<h[3-6][^>]*>\s*(?:॥\s*)?English [Tt]ranslation\s*(?:॥\s*)?</h[3-6]>)\s*(?:<blockquote\b.*?</blockquote>\s*)+', re.S)
 _PRINTED_EN2 = re.compile(r'<p>\s*<strong>\s*English [Tt]ranslation\s*</strong>\s*<em>\s*\(printed in English[^<]*</em>\s*</p>\s*(?:<p>(?!\s*<strong>)(?:(?!</p>).)*</p>\s*)+', re.S)
-_PE_LABEL = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?(?:\s*<span class="fn">.*?</span>)*\s*</strong>(?:\s*<em>\s*\(as printed\)\s*</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
-                       r'|<p(?: class="[^"]*")?>\s*(?:<em>)?\s*(?:Printed )?English [Tt]ranslation\.?(?:</em>)?(?:\s*<span class="fn">.*?</span>)*\s*</p>'
+_PE_LABEL = re.compile(r'(?:<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*</strong>(?:\s*<em>\s*(?:\(as printed[^<]*\)|<span class="fn">(?:(?!</span>).){0,800}</span>)\s*</em>)?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*</p>'
+                       r'|<p(?: class="[^"]*")?>\s*(?:<em>)?\s*(?:Printed )?English [Tt]ranslation\.?(?:</em>)?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*</p>'
                        r'|<h[3-6][^>]*>\s*(?:॥\s*)?(?:Printed )?English [Tt]ranslation(?:\s*\((?:as printed|H\. ?H\. Wilson)\))?\.?\s*(?:॥\s*)?</h[3-6]>)', re.S)
 _PE_BLOCK = re.compile(r'\s*(?:<h3 class="pg"[^>]*>.*?</h3>|<div class="pgmark"[^>]*></div>|<p>(?!\s*<strong>)(?!\s*<em>\s*Gist)(?:(?!</p>).)*</p>)', re.S)
 def printed_english_label_form(doc):
@@ -230,13 +230,125 @@ def printed_english_label_form(doc):
         out.append(doc[pos:m.start()]); out.extend(marks); pos = j; n += 1
     out.append(doc[pos:])
     return ''.join(out), n
+_PRINTED_EN_RUNIN = re.compile(r'<p(?: class="[^"]*")?>\s*<strong>\s*(?:Printed )?English [Tt]ranslation(?:\s+of\s+R[iṛ]k[^<(]*?)?(?:\s*\((?:(?!</strong>).)*?\))?[^<]*</strong>(?:\s*<em>(?:(?!</em>).)*</em>)?(?:\s*<span class="fn">(?:(?!</span>).){0,800}</span>)*\s*(?:[—–:-]+\s*)?(?:<em>\s*)?["“«][^\n]*?</p>', re.S)
+_PE_CONT = re.compile(r'^\(?(?:Printed English \(heading "English Translation"[^)]*\):?|(?:Printed )?English [Tt]ranslation(?: of R[iṛ]k[\s\d.]+)?[^"“]{0,70}(?:concluded|continued|heading "English Translation")[^"“]{0,40})["“:]?', re.I)
+def printed_english_continued(doc):
+    """the printed English that runs on over a page turn ("English Translation of Rik 92.4, concluded" + its paragraph; "(English Translation of Rik 89.5, concluded: "…")"): not printed either"""
+    n = 0
+    def para(m):
+        nonlocal n
+        t = re.sub(r'<[^>]+>', '', m.group(0)).strip()
+        if len(t) <= 90 and _PE_CONT.match(t) and not re.search(r'["“]', t):   # a label alone: its next paragraph goes too
+            return m.group(0)
+        return m.group(0)
+    # label paragraph (+ the paragraph after it) and the one-paragraph forms
+    out, pos = [], 0
+    for m in re.finditer(r'<p(?: class="[^"]*")?>(?:(?!</p>).)*</p>', doc, re.S):
+        if m.start() < pos: continue
+        t = re.sub(r'<[^>]+>', '', m.group(0)).strip()
+        if not _PE_CONT.match(t): continue
+        if re.search(r'[ऀ-ॿ]', t): continue
+        end = m.end()
+        if len(t) <= 90 and not re.search(r'["“]', t):
+            nx = re.compile(r'\s*(?:<h3 class="pg"[^>]*>.*?</h3>\s*|<div class="pgmark"[^>]*></div>\s*)*(<p(?: class="[^"]*")?>(?:(?!</p>).)*</p>)', re.S).match(doc, end)
+            if nx and not re.search(r'[ऀ-ॿ]|^<p[^>]*>\s*<strong>', nx.group(1)): marks = re.findall(r'<h3 class="pg".*?</h3>|<div class="pgmark"[^>]*></div>', doc[end:nx.end()], re.S); end = nx.end()
+            else: marks = []
+        else: marks = []
+        out.append(doc[pos:m.start()]); out.extend(marks); pos = end; n += 1
+    out.append(doc[pos:])
+    return ''.join(out), n
 def printed_english(doc):
     """A4 rule 28 (user, Dec 1 2026): the edition's own printed English under a Ṛk (heading "English Translation" and the quoted block that follows)
     is not printed in any book; the working file keeps it."""
+    doc, n0 = _PRINTED_EN_RUNIN.subn('', doc)       # the label and the quoted English in one paragraph (Vols 5-9)
     doc, n1 = _PRINTED_EN.subn('', doc)
     doc, n2 = _PRINTED_EN2.subn('', doc)
     doc, n3 = printed_english_label_form(doc)
-    return doc, n1 + n2 + n3
+    doc, n4 = printed_english_continued(doc)
+    return doc, n0 + n1 + n2 + n3 + n4
+
+_LAYERS = ('sanskrit', 'iast', 'gist', 'grammar')      # grammar added Dec 7 2026 (user): the Grammar (Vyākaraṇa-prakriyā) section of every Ṛk
+def _layers_wanted(doc):
+    """Which of the three layers (A6 / A4 rule 31) the PDF prints: the command line `--layers sanskrit,iast,gist`, else `"layers"` in volN/pubcfg.json
+    (volume read from the <title>), else all three.  Nothing is left out unless it is named; at least one must stay."""
+    import sys, json, pathlib
+    want = None
+    for i, a in enumerate(sys.argv):
+        if a == '--layers' and i + 1 < len(sys.argv): want = [x.strip() for x in sys.argv[i + 1].split(',') if x.strip()]
+    if want is None:
+        t = re.search(r'<title>([^<]*)</title>', doc); v = re.search(r'Volume (\d+)', t.group(1)) if t else None
+        f = pathlib.Path(__file__).resolve().parent.parent / f'vol{v.group(1)}' / 'pubcfg.json' if v else None
+        if f and f.exists(): want = json.loads(f.read_text(encoding='utf8')).get('layers')
+    if not want: return set(_LAYERS)
+    bad = [x for x in want if x not in _LAYERS]
+    if bad or not want: raise SystemExit(f'layers: unknown {bad}; the layers are {list(_LAYERS)}')
+    return set(want)
+
+def _keep_marks(removed):
+    """page marks inside a removed passage stay (they feed the footer), as empty invisible divs"""
+    return ''.join(re.sub(r'<(?:span|div)( class="pgmark"[^>]*)>.*?</(?:span|div)>', r'<div\1></div>', m, flags=re.S)
+                   for m in re.findall(r'<(?:span|div) class="pgmark"[^>]*>.*?</(?:span|div)>', removed, flags=re.S))
+
+_GISTSEC = re.compile(r'<p class="rk-sub">[^<]*</p>\s*(?:<p class="pr">(?:(?!</p>).)*</p>\s*|<div class="pgmark"[^>]*></div>\s*|<h3 class="pg".*?</h3>\s*)*', re.S)      # the two English texts under the Sāyaṇa block (A4 rule 34); the Purport is not one of them
+_DIVTR = re.compile(r'<div class="tr">.*?</div>', re.S)
+_DIVDEV = re.compile(r'<div class="dev [a-z]+">.*?</div>', re.S)
+_TRANSP = re.compile(r'<p>\s*<strong>\s*(?:Translation|Gist)\s*:?\s*</strong>(?:(?!</p>).)*</p>\s*', re.S)
+_EMIAST = re.compile(r'(?:\s*<br ?/?>)?\s*<em class="iast">.*?</em>', re.S)
+_DVSPAN = re.compile(r'<span class="dv">.*?</span>', re.S)
+_WMSTRONG = re.compile(r'(<ul class="wm">.*?</ul>)', re.S)
+def _drop_grammar(doc):
+    """remove every `<div class="rk-sec s-gr">…</div>` (balanced on div); page marks inside it stay"""
+    out, pos, k = [], 0, 0
+    for m in re.finditer(r'<div class="rk-sec s-gr">', doc):
+        if m.start() < pos: continue
+        depth, i = 0, None
+        for t in re.finditer(r'<div\b|</div>', doc[m.start():]):
+            depth += 1 if t.group(0) == '<div' else -1
+            if depth == 0: i = m.start() + t.end(); break
+        if i is None or re.search(r'rk-sec s-(?!gr)|<div class="rk"|class="sukta', doc[m.start() + 20:i]): continue      # a section that swallows others is mis-nested: never cut
+        out.append(doc[pos:m.start()]); out.append(_keep_marks(doc[m.start():i])); pos = i; k += 1
+    out.append(doc[pos:])
+    return ''.join(out), k
+
+def layers(doc):
+    """A4 rule 31 (user, Dec 3 2026): the volume chooses which of the three layers of the Sanskrit passages are printed: Sanskrit (Devanagari), IAST,
+    Gist (the English that stands with them: the Gist of a Ṛk and the English after a Sāyaṇa block).  The .md files are not changed.  Returns (doc, report)."""
+    want = _layers_wanted(doc)
+    if want == set(_LAYERS): return doc, 'all four'
+    n = {}
+    if 'grammar' not in want:
+        doc, k = _drop_grammar(doc)
+        if k: n['grammar'] = k
+    if 'gist' not in want:
+        def g(m): n['gist'] = n.get('gist', 0) + 1; return _keep_marks(m.group(0))
+        doc = _GISTSEC.sub(g, doc); doc = _TRANSP.sub(g, doc)      # _TRANSP: a 'Translation:' paragraph the Ṛk structure did not take (a Sāyaṇa block outside a Ṛk)
+    if 'iast' not in want:
+        def i(m): n['iast'] = n.get('iast', 0) + 1; return _keep_marks(m.group(0))
+        doc = _EMIAST.sub(i, doc); doc = _DIVTR.sub(i, doc)
+    if 'sanskrit' not in want:
+        def d(m): n['sanskrit'] = n.get('sanskrit', 0) + 1; return _keep_marks(m.group(0))
+        doc = _DVSPAN.sub(d, doc); doc = _DIVDEV.sub(d, doc)
+    def wm(m):                                            # word meanings: "देवनागरी (iast) — meaning"; entries come bold or plain
+        def one(li):
+            t = li.group(1)
+            k = t.find(' — ')
+            if k < 0: return '<li>' + t + '</li>'
+            head, rest = t[:k], t[k:]; bold = '<strong>' in head
+            plain = re.sub(r'</?strong>', '', head).strip()
+            mm = re.match(r'^(.*?)\s*\(((?:[^()]|\([^()]*\))*)\)\s*$', plain, re.S)
+            if not mm or not re.search('[ऀ-ॿ]', mm.group(1)) or re.search('[ऀ-ॿ]', mm.group(2)): return '<li>' + t + '</li>'
+            dev, ia = mm.group(1).strip(), mm.group(2).strip()
+            lead = re.match(r'^(\((?:[^()ऀ-ॿ]*)\)\s*)(.*)$', dev, re.S)
+            if 'sanskrit' in want and 'iast' in want: return '<li>' + t + '</li>'
+            if 'sanskrit' in want: new = dev
+            else: new = (lead.group(1) if lead else '') + ia
+            return '<li>' + (f'<strong>{new}</strong>' if bold else new) + rest + '</li>'
+        return re.sub(r'<li>(.*?)</li>', one, m.group(1), flags=re.S)
+    doc = _WMSTRONG.sub(wm, doc)
+    doc = re.sub(r'<p>\s*(?:<br ?/?>\s*)?</p>\s*', '', doc)
+    doc = re.sub(r'<blockquote>\s*</blockquote>\s*', '', doc)
+    return doc, ', '.join(f'{k}: {v} removed' for k, v in sorted(n.items())) + f'; printed: {",".join(sorted(want))}'
+
 _SUKTA_H = re.compile(r'<h2 class="([^"]*\bsukta\b[^"]*)"([^>]*)>(.*?)</h2>', re.S)
 _ABAN = re.compile(r'([\wāīūṛṝḷṃḥśṣṇṭḍñṅ\'’\- ]+)')
 def sukta_titles(doc):
@@ -289,7 +401,177 @@ def stamp(doc):
     print(f'[build] {key} build {nums[key]:02d}')
     return doc.replace('</head>', css + '</head>', 1)
 
-_PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)\]?\s*(?:(\s*\((?:upper|lower)(?: half)?\))?\s*(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
+
+# ---- process remarks in brackets and parentheses (user, Dec 3 2026: "remove what is in brackets or parenthesis")
+_PR1 = (r'as (?:printed|read|supplied|given|seen)(?: twice)?(?: in (?:the )?(?:source|print|text|scan))?(?: "[^"<]{0,60}")?|(?:read from|from) the image(?:[^;,)\]]*)?|small type'
+        r'|mine(?: and tentative)?|my own(?: short)?(?: summary| reading| rendering)?|tentative|best[- ]effort')
+_PRP = re.compile(r'\s*[(\[]\s*(?:' + _PR1 + r')(?:\s*[;,]\s*(?:' + _PR1 + r'))*\s*\.?\s*[)\]]', re.I)
+_PRMARK = re.compile(r'[ \t]*(?:\[\?\]|\[sic\])')
+_PRTAIL = re.compile(r'\s*,\s*(?:' + _PR1 + r')(?=\s*[)\]])', re.I)
+_PRLEAD = re.compile(r'(?<=[(\[])\s*(?:' + _PR1 + r')\s*[;,]\s*', re.I)
+_PRTAIL2 = re.compile(r'\s+(?:' + _PR1 + r')(?=\s*[)\]])', re.I)
+_PRTAG = re.compile(r'<(em|i)>\s*[(\[]\s*(?:' + _PR1 + r')\s*[)\]]\s*</\1>', re.I)
+def process_remarks(doc):
+    """Every bracket or parenthesis that only says how the text was read ("as printed", "as read", "as supplied", "mine", "my own short summary",
+    "read from the image; small type") goes, with its brackets; a parenthesis that also carries content ("Jai. Sū. 2-1-8, as printed") loses only the clause."""
+    n = 0
+    def tagfree(m):
+        nonlocal n; n += 1; return ''
+    doc = _PRTAG.sub(tagfree, doc)
+    # editor markers: out of the print (HTML/PDF only; the md and the tsv lists keep them)
+    doc = re.sub(r'\s*<strong>\s*(?:GLOSS|NOTE)\s*</strong>(?:\s*\{[^}<]*\})?', tagfree, doc)
+    doc = re.sub(r'\s*\*\*(?:GLOSS|NOTE)\*\*', tagfree, doc)
+    parts = re.split(r'(<[^>]*>)', doc)
+    for i in range(0, len(parts), 2):
+        t = parts[i]
+        if '(' not in t and '[' not in t: continue
+        t2, k = _PRP.subn('', t); t2, k2 = _PRTAIL.subn('', t2); t2, k3 = _PRMARK.subn('', t2); t2, k4 = _PRLEAD.subn('', t2); t2, k5 = _PRTAIL2.subn('', t2)
+        n += k + k2 + k3 + k4 + k5; parts[i] = t2
+    return ''.join(parts), n
+
+_PRNOTE = re.compile(r'abbreviations key of Volume|^\s*the sentence (?:runs on|continues)|^\s*Printed: |^\s*Anuvādaka\s*$|Resuming mid-sentence|^\s*Colophon|as (?:printed|read|supplied)|garbled|unreadable|not readable|stray line|software-generated|running head|printer.s ornament|window ends|continues (?:on|in) the next|this page continues|better scan|\bdpi\b|the source.s (?:own )?(?:printed|remark)|my own|\bmine\b|tentative', re.I)
+# ---- working remarks of the making inside a paragraph (Vol 3: "(grammar pages 25–30, noted briefly)", "(p. 604, top; re-read from the print)",
+# "numerals checked against the print, w3.", "Line 2 flagged [accent ?]: …", "… cut off in the better scan, PDF 568"): a parenthesis or a sentence that carries
+# such a mark is taken out whole; "(Grammar pages 436–438, noted briefly: the words treated are …)" keeps what follows the colon.  The .md keeps every word.
+_RKEY = re.compile(r'noted briefly|\bw[234][a-z]?\b|\bv3[a-z]?\b|checked against|re-?read\b|\bas read\b|as printed|from strips|strips at|\bdpi\b|\bPDF\s*\d|\b(?:old|better|first|second|the) scans?\b|\bscans? ?\b|next batch|was missing|from the print|read (?:at|from)|zoom|page width|line width|glyph|illegible|unverified|corrected from|flat-footed|curled|(?:damaged|faint|unclear|illegible|garbled|cut off|crowded) in the print|the print is crowded|this file|flagged|\[accent ?\?\]|recorded as printed|not transcribed|mechanical from|printed = PDF|redone|working file|Kannada print|source file|given in the source|formerly given here|cut off in the scans?|not settled|Glosses of these|number is read|last number is read|my note|\\bmine\\b|tentative|characteri[sz]ed|not yet written|next session|to be viewed|to be written|I could not|my own provisional|provisional rendering|summarized in the source|faint print|numerals are faint|as the convention directs|number is not printed|the source.s own|untranslated in the source', re.I)
+_RLEAD = re.compile(r'\(\s*[Gg]rammar\b[^:()<>]*(?:\([^()<>]*\))?[^:()<>]*:\s*')
+_BR = re.compile(r'[ \t]*\[(?:[^\]\[<>]{0,40})\?\]')
+def _tagsof(x): return ''.join(re.findall(r'<[^>]+>', x))
+def _txt(x): return re.sub(r'<[^>]+>', '', x)
+def _dev(x): return bool(re.search(r'[\u0900-\u097f]', x))
+def _cfg_flag(doc, key, default):
+    import json, pathlib
+    t = re.search(r'<title>([^<]*)</title>', doc); v = re.search(r'Volume (\d+)', t.group(1)) if t else None
+    f = pathlib.Path(__file__).resolve().parent.parent / f'vol{v.group(1)}' / 'pubcfg.json' if v else None
+    if not (f and f.exists()): return default
+    return json.loads(f.read_text(encoding='utf8')).get(key, default)
+def remark_parens(doc):
+    """opt-in per volume: pubcfg "strip_remarks": true (Vol 3, Dec 7 2026; to be switched on for the other volumes after the user has looked at the list of what goes)"""
+    n = 0
+    if not (os.environ.get('RK_STRIP') or _cfg_flag(doc, 'strip_remarks', False)): return doc, 0
+    def fix_p(m):
+        nonlocal n
+        s0 = s = m.group(2)
+        if not _RKEY.search(_txt(s)): return m.group(0)
+        s = _BR.sub('', s)                                   # [accent ?] and its like
+        # 1. a grammar label up to its colon: "(Grammar pages 449–450, noted briefly (corrected …): " goes, the entries stay
+        s, k = _RLEAD.subn('', s); n += k
+        if k:
+            t = _txt(s)
+            if t.count(')') > t.count('('):
+                j = s.rfind(')'); s = s[:j] + s[j + 1:]
+        # 2. a balanced parenthesis that carries a mark goes whole (its tags stay, so that the markup remains balanced)
+        spans = []; stack = []; intag = False
+        for kk, ch in enumerate(s):
+            if ch == '<': intag = True
+            elif ch == '>': intag = False
+            elif not intag:
+                if ch == '(': stack.append(kk)
+                elif ch == ')' and stack:
+                    j = stack.pop()
+                    if not stack: spans.append((j, kk + 1))
+        o = []; pos = 0
+        for a, b in spans:
+            seg = s[a:b]
+            if _RKEY.search(_txt(seg)) and len(_txt(seg)) < 900:
+                o.append(s[pos:a].rstrip(' \u00a0')); o.append(_tagsof(seg)); pos = b; n += 1
+                if os.environ.get('RK_LOG'): open(os.environ['RK_LOG'], 'a', encoding='utf8').write('P\t' + _txt(seg) + '\n')
+        o.append(s[pos:]); s = ''.join(o)
+        # 3. a sentence that carries a mark goes whole
+        parts = re.split(r'(?<=[.;!?])(?:\*|</em>|</strong>|")*\s+(?=[A-Z(\u0900-\u097f"“])', s)
+        if len(parts) > 0:
+            keep = []
+            for q in parts:
+                tq = _txt(q)
+                if _RKEY.search(tq) and len(tq) < 230:
+                    n += 1; keep.append(_tagsof(q))
+                    if os.environ.get('RK_LOG'): open(os.environ['RK_LOG'], 'a', encoding='utf8').write('S\t' + tq + '\n')
+                    continue
+                if _RKEY.search(tq) and ';' in tq:                  # a long sentence: only the clauses between semicolons that carry a mark go
+                    cl = re.split(r'(?<=;)\s+', q); kept = []
+                    for x in cl:
+                        if _RKEY.search(_txt(x)) and len(_txt(x)) < 260:
+                            n += 1; kept.append(_tagsof(x))
+                            if os.environ.get('RK_LOG'): open(os.environ['RK_LOG'], 'a', encoding='utf8').write('C\t' + _txt(x) + '\n')
+                        else: kept.append(x)
+                    q = ' '.join(y for y in kept if y.strip()); q = re.sub(r';\s*$', '.', q)
+                    keep.append(q); continue
+                keep.append(q)
+            s = ' '.join(x for x in keep if x.strip())
+        s = re.sub(r'<(em|strong|i|b)>\s*</\1>', '', s)
+        s = re.sub(r'\s+([.,;:])', r'\1', s)
+        return m.group(1) + s + m.group(3)
+    doc = re.sub(r'(<(?:p|li)\b[^>]*>)(.*?)(</(?:p|li)>)', fix_p, doc, flags=re.S)
+    return doc, n
+
+def footnotes_off(doc):
+    """pubcfg "footnotes": false -> no footnote prints (CLAUDE.md print rules: no translator comments or footnotes).  Vol 3 (Dec 7 2026): its notes are all readings and remarks of the making."""
+    import json, pathlib
+    t = re.search(r'<title>([^<]*)</title>', doc); v = re.search(r'Volume (\d+)', t.group(1)) if t else None
+    f = pathlib.Path(__file__).resolve().parent.parent / f'vol{v.group(1)}' / 'pubcfg.json' if v else None
+    if not (f and f.exists()) or json.loads(f.read_text(encoding='utf8')).get('footnotes', True): return doc, 0
+    n = len(re.findall(r'<span class="fn">', doc))
+    return re.sub(r'\s*<span class="fn">.*?</span>', '', doc, flags=re.S), n
+
+def process_notes(doc):
+    """Footnotes and whole note paragraphs (A1-A5, A7) that only speak of the reading or making of the text go (print/HTML only)."""
+    n = 0
+    def fn(m):
+        nonlocal n
+        if _PRNOTE.search(re.sub(r'<[^>]+>', '', m.group(0))): n += 1; return ''
+        return m.group(0)
+    doc = re.sub(r'\s*<span class="fn">.*?</span>', fn, doc, flags=re.S)
+    def para(m):
+        nonlocal n
+        t = re.sub(r'<[^>]+>', '', m.group(0))
+        if re.search(r'[ऀ-ॿ]', t) or not _PRNOTE.search(t): return m.group(0)
+        n += 1; return ''
+    doc = re.sub(r'<p>\s*<em>\s*[(\[](?:(?!</p>).)*?[)\]]\s*</em>\s*</p>\s*', para, doc, flags=re.S)
+    return doc, n
+
+_WORKNOTE = re.compile(r'<p>\s*(?:Colophon at the foot[^<]*|<strong>\s*(?:Source|Relation to earlier volumes|Page numbering|Table of contents \((?:as read|Viṣayānukramaṇike)|Closing line of the print|Progress note|Open flags|Summary of S[ūu]kta \d+ \(my note\)|End of S[ūu]kta \d+ \(my note\)|Summary of the s[ūu]kta \(from|Last leaf of the volume|Sūkta \d+ and the colophon|Volume \d+ ends here|Continuity note|Editorial note)\b.*?)</p>\s*', re.S)
+def work_notes(doc):
+    """The translator's working notes that stand after the preface of the old volumes (Source / Relation to earlier volumes / Page numbering / "Table of contents (as read …)" with
+    its table and the italic notes after it) and the closing "Progress note" never print (user, Dec 5 2026: "vol7 preface end has too much own remarks"; md files keep them)."""
+    n = 0
+    def rm(m):
+        nonlocal n; n += 1
+        t = m.group(0); rest = ''
+        return ''
+    out = []; pos = 0
+    for m in _WORKNOTE.finditer(doc):
+        out.append(doc[pos:m.start()]); pos = m.end(); n += 1
+        if re.match(r'<p>\s*<strong>\s*Progress note', m.group(0)):          # the plain paragraph that explains the progress note goes with it
+            e = re.compile(r'\s*<p>(?!\s*<strong>)(?:(?!</p>).)*</p>\s*', re.S).match(doc, pos)
+            if e: pos = e.end()
+        if re.match(r'<p>\s*<strong>\s*Table of contents \((?:as read|Viṣayānukramaṇike)', m.group(0)):          # its table and the italic notes after it go too
+            t = re.compile(r'\s*<table\b.*?</table>\s*', re.S).match(doc, pos)
+            if t: pos = t.end()
+            while True:
+                i = re.compile(r'\s*<p>\s*<em>\s*\(.*?\)\s*</em>\s*</p>\s*', re.S).match(doc, pos)
+                if not i: break
+                pos = i.end()
+    out.append(doc[pos:])
+    return ''.join(out), n
+
+def notes_appendix_out(doc):
+    """The "Collected Notes" appendix of the old builders ("Every translator's note and editorial remark of this volume") is a list of the translator's own remarks: it does not print
+    (user, Dec 5 2026), nor its entry in the contents."""
+    n = 0
+    h = re.search(r'<h1 class="appendix" id="notes">', doc)
+    if h:
+        d0 = doc.find('<div class="notes-app">', h.start())
+        if d0 > 0 and d0 - h.start() < 1200:
+            depth, end = 0, None
+            for m in re.finditer(r'<(/?)div\b[^>]*>', doc[d0:]):
+                depth += -1 if m.group(1) else 1
+                if depth == 0: end = d0 + m.end(); break
+            if end and '</body>' in doc[end:]: doc = doc[:h.start()] + doc[end:]; n = 1
+    doc, k = re.subn(r'<li class="su"><a href="#notes">Collected Notes</a></li>', '', doc)
+    doc, k2 = re.subn(r'<a href="#notes"><strong>Collected Notes</strong></a>', '', doc)
+    return doc, n + k + k2
+
+_PGHEAD = re.compile(r'<(h[2-4])([^>]*)>\s*\[?(?:Printed )?[Pp]ages? ([0-9ivxlc]+)((?:[–-][0-9ivxlc]+)?)(?:\s*\(PDF [^)<]*\))?\]?\s*(?:(\s*\((?:upper|lower)(?: half)?\))?\s*(?:—|:)\s*(.*?)|<em>\([^<]*\)</em>|\([^<)]*\))?\s*</\1>', re.S)
 def page_headings(doc):
     """Safety net for every builder: a heading of the working file that is only a page of the original ("Page 221 (continued)",
     "Pages 46–47 — The Bashkala Samhita…") never prints.  It becomes the invisible page mark that feeds the footer; a title after the dash
@@ -540,6 +822,78 @@ def word_meanings(doc):
     out.append(doc[pos:])
     return _WM_LABEL2.sub(lambda m: _WM_LABEL_TEXT % m.group(1), ''.join(out)), n[0]       # a Vol 12/14 label whose entries could not be set as a list is still printed as "Word Meaning"
 
+_GR_LABEL = re.compile(r'<p(?: class="[^"]*")?>\s*(?:<strong>|<em>)?\s*(?:॥\s*)?(?:व्याकरणप्रक्रिया|Vyākaraṇa-prakriyā|Grammar\b)[^<]{0,80}(?:</strong>|</em>)?[^<]{0,80}(?:<span class="fn">.*?</span>)?[^<]{0,40}</p>'
+                       r'|<h[3-6][^>]*>\s*(?:॥\s*)?(?:व्याकरणप्रक्रिया|Vyākaraṇa-prakriyā|Grammar\b)[^<]{0,80}</h[3-6]>|<p class="rik-title"><strong>Grammar[^<]*</strong></p>', re.S)
+_GR_END = re.compile(r'<p class="rik-title">|<h[1-6](?![^>]*class="pg")|<blockquote|<section|<p class="only-strong">', re.S)
+_GR_HEAD = (r'(?:<strong>)?\s*(?:[ऀ-ॿ][ऀ-ॿ\s]*?(?:\s*\((?:<em>)?[^<()]{1,40}(?:</em>)?\))?|<em>[^<]{2,40}</em>(?:\s*\([^<()]{1,40}\))?)\s*(?:</strong>)?\s*[—–]\s')
+_GR_RUNIN = re.compile(r'(?<=\)),\s+(?=[ऀ-ॿ][ऀ-ॿ\s]*\s*\(<em>)|(?<=</span>),\s+(?=[ऀ-ॿ][ऀ-ॿ\s]*\s*\(<em>)')
+_GR_LATIN = re.compile(r'(?:(?<=^)|(?<=[.;] ))<em>[^<]{2,30}</em>\s*\((?:root|the root|a |an |from|vocative|[a-z])')
+_GR_FIRST = re.compile(r'(?<=: )[ऀ-ॿ][ऀ-ॿ\s]*\s*\(<em>')
+_GR_START = re.compile(r'^' + _GR_HEAD); _GR_INNER = re.compile(r'(?<=[.;?!)”"] )' + _GR_HEAD)
+def grammar_lists(doc):
+    """A4 rule 32 (user, Dec 3 2026): the grammatical tail of a Ṛk is printed like the word meanings, one word per line.  The label is one title,
+    "Grammar (Vyākaraṇa-prakriyā)" (REQUIREMENTS N3); the paragraphs and bullets after it that open with a headword and a dash (Devanagari, with or without its
+    transliteration, or an italic Latin word) become the items of a list `ul.gr`, an entry run into the paragraph before it is split off, the text is not changed
+    (the headword is only set plain).  A paragraph that opens with no headword (a summary "Words treated: …", a note) stays where it is, after the list.
+    A section with no such entry is only relabelled.  Returns (doc, number of lists made)."""
+    out, pos, n = [], 0, [0]
+    for m in _GR_LABEL.finditer(doc):
+        if m.start() < pos: continue
+        e = _GR_END.search(doc, m.end()); end = e.start() if e else len(doc)
+        body = doc[m.end():end]; items, rest, pre = [], [], []; last_end = 0
+        for b in re.finditer(r'<ul\b[^>]*>(.*?)</ul>|<p(?: [^>]*)?>(.*?)</p>|<div class="pgmark"[^>]*></div>|<h3 class="pg".*?</h3>', body, re.S):
+            t = b.group(0); last_end = b.end()
+            if b.group(1) is not None:
+                items += [re.sub(r'^(<strong>)?(.*?)(</strong>)?(\s*[—–])', r'\2\4', x.strip(), count=1, flags=re.S) for x in re.findall(r'<li>(.*?)</li>', b.group(1), re.S)]
+            elif b.group(2) is not None:
+                txt = b.group(2).strip(); cuts = [0] if _GR_START.match(txt) else []
+                cuts += [x.start() for x in _GR_INNER.finditer(txt)]
+                run = [x.end() for x in _GR_RUNIN.finditer(txt)]               # "word (iast) (analysis), word (iast) (analysis), …": the entries of a summary paragraph
+                if not cuts and len(run) >= 2: cuts = [_GR_FIRST.search(txt).start()] + run if _GR_FIRST.search(txt) else run
+                lat = [x.start() for x in _GR_LATIN.finditer(txt)]                 # "<em>Ihi</em> (root …). <em>Somakāmam</em> (…); …": italic Latin heads, "word (analysis)"
+                if not cuts and len(lat) >= 2: cuts = lat
+                if not cuts: rest.append(t); continue
+                if cuts[0] != 0: pre.append('<p>' + txt[:cuts[0]].strip() + '</p>')
+                cuts.append(len(txt))
+                for a, z in zip(cuts, cuts[1:]):
+                    items.append(re.sub(r'^<strong>(.*?)</strong>', r'\1', re.sub(r',\s*$', '', txt[a:z].strip()), count=1, flags=re.S))
+            else: rest.append(t)
+        if not e: end = m.end() + last_end          # the last section of the book: what stands after its last element (closing tags) stays
+        title = '<p class="rik-title"><strong>Grammar (Vyākaraṇa-prakriyā)</strong></p>'
+        if not items: out.append(doc[pos:m.start()]); out.append(title); pos = m.end(); continue
+        n[0] += 1
+        out.append(doc[pos:m.start()]); out.append(title + ''.join(pre) + '<ul class="gr">' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>' + ''.join(rest)); pos = end
+    out.append(doc[pos:])
+    return ''.join(out), n[0]
+
+def iast_nasals(doc):
+    """A4 rule 36 (user, Dec 6 2026): in every IAST the anusvāra before a stop is the nasal of its class (iṃdra -> indra; saṃhitā, saṃskṛta, yaṃ natvā stay).
+    The same function that makes the IAST (tools/translit/add_iast.py nasal_class) is applied to the text nodes of the finished HTML, so the transliterations that
+    stand in the English files (italic IAST, word meanings, quotations, words taken from ⟦⟧) are changed too; tags, attributes, style and script are not touched.
+    Returns (doc, number of words changed)."""
+    import sys, pathlib
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / 'tools' / 'translit'))
+    from add_iast import nasal_class
+    n = 0; skip = False; parts = re.split(r'(<[^>]*>)', doc)
+    for k, t in enumerate(parts):
+        if k % 2:
+            m = re.match(r'<(/?)(style|script)\b', t, re.I)
+            if m: skip = not m.group(1)
+            continue
+        if skip or 'ṃ' not in t: continue
+        t2 = nasal_class(t)
+        if t2 != t: n += len(re.findall('ṃ(?=[kgcjṭḍtdpb])', t)); parts[k] = t2
+    return ''.join(parts), n
+
+def rik_design(doc):
+    """A4 rules 34-35 (docs/design/RIK_DESIGN.md): the uniform Ṛk (header Ṛk M.S.R, titled sections, Sanskrit blocks in the template of Vol 2, the two English texts under
+    the Sāyaṇa block, no working label) and the details block of every sūkta; publish/rikprint.py.  Returns (doc, a one-line report)."""
+    import importlib, sys, pathlib
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    rp = importlib.import_module('rikprint')
+    doc, st = rp.restructure(doc)
+    return doc, ', '.join(f'{k} {v}' for k, v in st.items()) or 'nothing found'
+
 def fix(doc, quiet=False, stamp_it=True):
     """Every print rule that holds for all volumes (docs/REQUIREMENTS.md, A4 "Print rules"), applied to the finished HTML of any builder.
     Prints one line of counts, so that each build shows what was done."""
@@ -547,11 +901,18 @@ def fix(doc, quiet=False, stamp_it=True):
     if stamp_it: doc = stamp(doc)
     doc, c['page headings out of the body'] = page_headings(doc)
     doc, c['printed English of the edition not printed'] = printed_english(doc)
+    doc, c['working notes removed'] = work_notes(doc)
+    doc, c['process remarks in brackets removed'] = process_remarks(doc)
+    doc, c['working remarks in parentheses removed'] = remark_parens(doc)
+    doc, c['footnotes not printed (pubcfg footnotes: false)'] = footnotes_off(doc)
+    doc, c['making-notes removed'] = process_notes(doc)
+    doc, c['collected-notes appendix removed'] = notes_appendix_out(doc)
     doc, c['Sūkta headings in one form'] = sukta_titles(doc)
     doc, c['Ṛk section titles'], c['word-meaning lists'] = rik_titles(doc)
     b0 = doc.count('<strong>'); doc = plain_sentences(doc); c['bold sentences and words set plain'] = b0 - doc.count('<strong>')
     doc = label_paragraphs(doc); c['label paragraphs'] = doc.count('<p class="only-strong">')
     doc, c['word-meaning lists made'] = word_meanings(doc)
+    doc, c['grammar lists made'] = grammar_lists(doc)
     doc, jh = join_over_headings(doc)
     doc = join_page_turns(doc); c['paragraphs joined over a page turn'] = doc.count('<span class="pgmark"'); c['joined over a heading'] = jh
     doc, c['generated lists moved to the end'] = generated_to_end(doc)
@@ -561,8 +922,15 @@ def fix(doc, quiet=False, stamp_it=True):
     doc, c['back-links to the contents'] = backlinks(doc)
     doc = sanskrit(doc); c['transliterations on their own line'] = doc.count('<em class="iast">')
     doc, c['English of quotations not printed'] = quotations(doc)
+    doc, c['rik design'] = rik_design(doc)
+    doc, lr = layers(doc)
+    if lr != 'all three': c['layers'] = lr
     doc, c['Kannada-script places'] = no_kannada(doc)
     doc, c['wide tables fitted'] = wide_tables(doc)
+    doc, c['IAST nasals before a stop set to the class nasal (rule 36)'] = iast_nasals(doc)
+    import rikprint as _rp
+    c['working labels left in a label position (0 wanted)'] = _rp.leftover_labels(doc); c['Ṛk headers not of the form Ṛk M.S.R (0 wanted)'] = _rp.rik_headers_wrong(doc)
+    c['IAST ṃ before a stop left in the text (0 wanted)'] = len(re.findall('ṃ(?=[kgcjṭḍtdpb])', ''.join(re.split(r'<[^>]*>', re.sub(r'<(style|script)\b.*?</\1>', '', doc, flags=re.S)))))
     doc, sl = mark_slots(doc); c['front-page slots marked'] = ','.join(sorted(sl)) or 'none'
     if not quiet: print('[printfix] ' + '; '.join(f'{k} {v}' for k, v in c.items()))
     return _embed(doc)

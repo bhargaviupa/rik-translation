@@ -7,7 +7,7 @@ Maṇḍala 1, Third Adhyāya of the Second Aṣṭaka: Sūktas 158–165 (Sūkt
 
 ## Source and inputs
 The user's machine-read markdown, two files merged losslessly (`tools/rv/merge_md.py`) into `vol12/html/rig_12.md` (printed pp. 2–727; part 1 = pp. 2–334, part 2 = pp. 335–727; the converter's `Pages: N/N` footer lines were removed). Its 36 embedded pictures (verse blocks the machine reader could not read, 24 + 12) were extracted to `vol12/html/figures/` (`fig1_lineNNNNN.jpg`, `fig2_…`; page index `figures/INDEX.tsv`, 33 pages) and are marked in the text as `[figure: vol12/html/figures/…jpg]`. **Not in the supplied text: printed p. 1 (title page).** No scan, no numeral file (the old `vol12/scans/Rig_Vol12.pdf` was purged from git on Nov 8 2026). Config: `vol12/volcfg.json` (`source` = `vol12/html/rig_12.md@2-727`, window 3, branch `claude/vol12-html`). The accent reference is `refs/mandala/rv_mandala1.html`.
-**Legacy files in this folder are obsolete** (old scan workflow, nothing translated): `START_PROMPT.md`, `CONTINUE_PROMPT.md`, `vol12_runbook.md`, `vol12_state.md`, `tools/`. Do not follow them.
+**Legacy files in this folder are obsolete** (old scan workflow, nothing translated): `START_PROMPT.md`, `CONTINUE_PROMPT.md`, `vol12_runbook.md`, `vol12_state.md` (now in `archive/vol12/`), `tools/`. Do not follow them.
 
 ## Outputs
 `vol12/Rigveda_Samhita_Vol12_English_Translation.md` and `vol12/Rigveda_Samhita_Vol12_Kannada_Text.md` (empty, progress note "Done through printed p. 1"). Review files in `vol12/review/`, window costs in `vol12/parts/batch_costs.md`.

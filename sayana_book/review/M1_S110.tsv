@@ -1,0 +1,66 @@
+unit	kind	before	after
+0.2	wording	this is the ⟦इदमार्भवं निविद्धानम्⟧	there is ⟦इदमार्भवं निविद्धानम्⟧
+0.2	addition	And: ⟦ततं मे अपस्तदु…⟧	⟦ततं मे अपस्तदु…⟧ (no connective in the unit)
+1.1	addition	this Soma juice	this Soma-⟦रस⟧ (juice not glossed)
+1.1	wording	NOTE: ⟦समुन्दन⟧	NOTE: ⟦समुन्दन⟧ and ⟦रस⟧
+1.2	wording	NOTE: vacuous rule-effect remark	NOTE: fusion remark only
+1.3	wrong attachment	⟦देव्या⟧ in which Soma	in which Soma … all are ⟦देव्या⟧
+1.3	wrong attachment	⟦ऊर्यादित्वेन⟧, because of being ⟦गतित्वात्⟧	group beginning with ⟦ऊर्य⟧ …
+1.3	wording	NOTE with vacuous items	NOTE ⟦ऊर्य⟧, ⟦गतित्वात्⟧ only
+2.2	wording	you went — you went	you (⟦यूयं⟧) went (⟦गतवन्तः⟧), being …
+2.2	wording	by Agni and others in the morning pressing and the rest	by those beginning with Agni in the pressings beginning with the morning pressing
+2.3	wording	operation	injunction
+2.3	wording	NOTE with vacuous items	NOTE ⟦यस्य⟧, ⟦छान्दसः⟧, ⟦पृथ्वादिलक्षण⟧
+3.1	addition	impelled toward you	impelled toward
+3.1	dropped	alone, without help (एव not rendered)	only without help
+3.1	wrong sense	fourfold	having four ⟦व्यूह⟧
+3.1	wording	no NOTE	NOTE ⟦व्यूह⟧ added
+3.2	wording	NOTE ⟦तौदादिकः⟧ (bare tag)	NOTE ⟦छान्दसो⟧ only
+4.1	wrong attachment	having pervaded ⟦क्रियापरं⟧	⟦क्रियापरं⟧, having pervaded
+4.1	wording	being so	being
+4.1	wording	NOTE ⟦क्रियापरं⟧	NOTE ⟦क्रियापरं⟧ + Ṛk quote
+4.2	addition	They obtained them	They obtained
+4.3	wording	reduplication	⟦अभ्यास⟧
+5.1	wrong sense	a vessel	(omitted: not glossed by the unit)
+5.1	wrong sense	a sharp weapon	sharp ⟦शस्त्रेण⟧ (cited)
+5.1	wording	NOTE	NOTE ⟦मानदण्डेन⟧, ⟦शस्त्रेण⟧
+5.2	wrong sense	cited whole, "आदि" unrendered	group beginning with ⟦ईषाअक्ष⟧
+5.2	wording	whole clause cited	"because of" rendered
+5.2	wording	NOTE ⟦भौवादिकः⟧ (bare tag)	removed
+6.1	wrong attachment	"give in accord with ⟦यथाशास्त्रं⟧ (⟦प्रयच्छाम⟧)"	give (⟦प्रयच्छाम⟧) ⟦यथाशास्त्रं⟧ in accord with the ⟦शास्त्र⟧
+6.1	wording	NOTE	NOTE adds ⟦शास्त्र⟧
+6.2	wrong sense	heaven	⟦स्वर्ग⟧
+6.3	wording	⟦तस्य भावस्तरणित्वम्⟧ cited only	rendered
+6.3	dropped	⟦गतौ⟧ sense missing	in the sense of going
+6.3	wording	NOTE with vacuous items	NOTE: untranslated quoted statement
+6.4	wording	being so marked	the ⟦चित्⟧-ness of ⟦इरेच⟧
+6.4	dropped	⟦रजो लोकः⟧ unrendered	⟦रजः⟧ is the world
+6.4	wording	NOTE clause on fused citation	removed
+7.1	wording	sense of cited word not in English	derivation of the ⟦नैरुक्त⟧
+7.1	addition	dear	(removed)
+7.1	wording	NOTE	NOTE adds ⟦नैरुक्त⟧
+7.2	addition	state of having udātta at the beginning (corrects the cited word)	cited as it stands, no sense claimed
+7.2	wording	NOTE with vacuous items	NOTE trimmed
+8.1	dropped	"another" not rendered	another
+8.1	wrong sense	the sixth in the sense of the third	⟦तृतीयार्थे षष्ठी⟧ cited
+8.1	wording	NOTE	NOTE adds ⟦तृतीयार्थे षष्ठी⟧
+8.2	dropped	⟦इत्याद्युदात्तत्वम्⟧ unrendered	state of having udātta at the beginning
+8.2	wrong attachment	a good one	⟦शोभनमपः⟧ is ⟦स्वपः⟧
+8.2	wording	NOTE	NOTE trimmed
+8.3	wrong attachment	by ⟦हलि च⟧, ⟦दीर्घाभावः⟧	absence of ⟦दीर्घ⟧ with respect to ⟦हलि च⟧
+8.3	dropped	cited only	rendered
+8.3	wording	NOTE clause	removed
+8.4	dropped	sense of the root missing	added
+8.4	wording	NOTE with vacuous items	NOTE trimmed
+9.1	wrong sense	The three … by figurative use	all three … (the word ⟦उपचार⟧ of the unit cannot be cited and is not rendered)
+9.1	dropped	⟦वाजस्यान्नस्य⟧ unrendered	of food
+9.1	dropped	"with horses endowed with" missing	added
+9.1	wrong sense	have regard	⟦दातुमाद्रियस्व⟧ cited
+9.1	addition	here; and the rest	removed; those beginning with Mitra
+9.1	wording	NOTE	NOTE adds the word inside ⟦दातुमाद्रियस्व⟧
+9.2	dropped	cited only	rendered
+9.2	wording	NOTE ⟦अडागमः⟧	removed
+9.3	dropped	cited only	rendered
+9.3	wrong attachment	⟦मतुप⟧ ⟦उदात्तत्वम्⟧	state of having udātta of ⟦मतुप⟧
+9.3	wrong sense	regard	⟦आदरे⟧ cited
+9.3	wording	NOTE	NOTE trimmed

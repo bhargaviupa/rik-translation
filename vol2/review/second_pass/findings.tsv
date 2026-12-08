@@ -1,0 +1,379 @@
+page	kind	reader	place	as_found	proposed	basis	decision	log
+15	Q2	R1	[?] mark q1	धतुं [?] वि	धतुं वि	Kannada p. 15 has purubhujemamedhatuṃ viṣṇāpve in the quotation; mark was the old reader's doubt	applied	
+15	Q2	R1	[?] mark q2	medhatuṃ [?] 	medhatuṃ 	Kannada p. 15 has the same words; IAST twin of the Devanagari edit	applied	
+83	Q2	R1	[?] mark q15	ni. 2-23 [?] |	ni. 2-23 |	Kannada p. 83 prints ni. 2-23	applied	
+83	Q2	R1	[?] mark q16	(Nirukta 2-23 [?])	(Nirukta 2-23)	Kannada p. 83 prints ni. 2-23	applied	
+83	Q2	R1	[?] mark q17	(**क्वन्** [?])	(**क्वन्**)	Kannada p. 83 has kvan-mattayāntaḥ in the grammar line	applied	
+84	Q1	R1	[?] mark q18/q19/q20	Ṛ. Saṃ. 6-6[?]-1[?] [?].	Ṛ. Saṃ. 6-61-2.	Kannada p. 84 reads Ṛ. Saṃ. 6-61-2 after the Saraswati quotation	applied	
+85	Q1	R1	[?] mark q21	उ. सू. ४-१९६ [?])	उ. सू. ४-६३६)	Kannada p. 85 reads (Ṛ-dhātu) udake nuṭ ca (u. sū. 4-636); p. 83 Bhāṣya block prints 4-196, page 85 taken as printed	applied	
+86	Q1	R1	[?] mark q23	Part II, page 3 [?])	Part II, page 2)	Kannada p. 86 reads Ṛ. Saṃ. Bhāga II, pēju 2	applied	
+86	Q1	R1	[?] mark q24	6th, 7th and 10th [?] Ṛks	6th, 9th and 10th Ṛks	Kannada p. 86 reads 5, 6, 9, 10 neya ṛkkugaḷalliyū	applied	
+91	Q1	R1	[?] mark q27/q28	Uṇ. Sū. 3-3[?]8 [?])	Uṇ. Sū. 6-308)	Kannada p. 91 reads u. sū. 6-308 after the list khaṣpa śilpa …	applied	
+98	Q1	R1	[?] mark q32	पा. सू. ६-२-१०२ [?],	पा. सू. ६-२-११७,	Kannada p. 98 reads (pā. sū. 6-2-117) after sormanasī ālomoṣasī	applied	
+113	Q1	R1	[?] mark q36	(Ni. 2-1[?])	(Ni. 3-9)	Kannada p. 113 reads (ni. 3-9) after the twenty-eight wealth-words	applied	
+114	Q2	R1	[?] mark q37	(Ni. 3-8 [?])	(Ni. 3-8)	Kannada p. 114 reads (ni. 3-8) for śarma	applied	
+114	Q1	R1	[?] mark q38	Phiṭ-sūtra [number as printed "4-1[?]"])	Phiṭ-sūtra 82)	Kannada p. 114 reads ēvādīnām antaḥ (phi. sū. 82)	applied	
+133	Q2	R1	[?] mark q51	(उ. सू. २-२२५ [?])	(उ. सू. २-२२५)	Kannada p. 133 reads rāteḍaiḥ (u. sū. 2-225)	applied	
+139	Q2	R1	[?] mark q55	(*pratiṣṭutiḥ* [?]), (4)	(*pratiṣṭutiḥ*), (4)	Kannada p. 139 reads (3) pratiṣṭutiḥ	applied	
+155	Q1	R1	[?] mark q67	प्रणेतन [?] गच्छेतां	प्रणेतन गच्छतां	Kannada p. 155 reads saṃtevātaḥ praṇetana gacchatāṃ-samaṅgāniyajatraiḥ (word divided at a line end); Devanagari made with sp_sanskrit.py	applied	
+155	Q1	R1	[?] mark q68	praṇetana [?] gacchetāṃ	praṇetana gacchatāṃ	IAST twin of q67; made with sp_sanskrit.py from Kannada gacchatāṃ	applied	
+164	Q2	R1	[?] mark q69	३-१-३-७ [?];	३-१-३-७;	Kannada p. 164 reads āgamā anudāttāḥ (pā. sū. 3-1-3-7)	applied	
+166	Q1	R1	[?] mark q70	[?]-12-3;	2-12-3;	Kannada p. 166 reads 2-12-3 ; 3-30-22 ; …	applied	
+168	Q1	R1	[?] mark q71	(पा. सू. ६-१-९७; printed "6-1-62" [?])	(पा. सू. ६-१-६७)	Kannada p. 169 (the same quotation) reads atoguṇe (pā. sū. 6-1-67); 6-1-97 and 6-1-62 are not in the Kannada	applied	
+184	Q1	R1	[?] mark q75	(उ. सू. ४-१८८; printed here "14-628" [?])	(उ. सू. १४-६२८)	Kannada p. 185 reads sarvadhātubhyo'sun (u. sū. 14-628); applied as printed, listed in open.tsv	applied	
+200	Q2	R1	[?] mark q78	(फि. सू. ८२ [?];	(फि. सू. ८२;	Kannada p. 200 reads ēvādīnām antaḥ (phi. sū. 82)	applied	
+202	Q1	R1	[?] mark q79	"ata parī[?] gahi"-ending	"ataḥ pari jmannā gahi"-ending	Kannada p. 202 reads atahparijmannāgahi ṛkkinavaregū; made with sp_sanskrit.py	applied	
+202	Q2	R1	[?] mark q80	(Ā. Sū. 6-4 [?]).	(Ā. Sū. 6-4).	Kannada p. 202 reads ā. 6-4	applied	
+209	Q2	R1	[?] mark q81	(Ni. 2-27 [?])	(Ni. 2-27)	Kannada p. 209 reads (ni. 2-27)	applied	
+218	Q1	R1	[?] mark q82	पा. सू. ८-१-१९; printed "8-1-18" [?])	पा. सू. ८-१-१९)	Kannada p. 218 prints pā. sū. 8-1-19 (āmantritasya); no 8-1-18 in the Kannada	applied	
+233	Q2	R1	[?] mark q83	परि. २३ [?], the first digit unclear)	परि. २३)	Kannada p. 233 reads (pari. 23)	applied	
+237	Q2	R1	[?] mark q84	उ. सू. १-३७** [?] (the last digit unclear)	उ. सू. १-३७**	Kannada p. 237 reads u. sū. 1-37	applied	
+240	Q1	R1	[?] mark q85	पा. सू. १-१-५२ [?], the last digits unclear)	पा. सू. १-१-५३)	Kannada p. 241 reads alontyasya (pā. sū. 1-1-53)	applied	
+240	Q1	R1	[?] mark q86	पा. सू. ८-३-५९ [?], the print is blurred)	पा. सू. ८-५-५१)	Kannada p. 241 reads ādeśapratyayayoḥ (pā. sū. 8-5-51) at abibhyuṣā; applied as printed, listed in open.tsv	applied	
+240	Q2	R1	[?] mark q87	उ. सू. १-३७ [?], the last digit unclear)	उ. सू. १-३७)	Kannada p. 242 reads mṛgayyādayaś ca (u. sū. 1-37)	applied	
+243	Q1	R1	[?] mark q88	धा. १९, … [?], the numbers unclear)	धा. १९, ६३-६७)	Kannada p. 243 reads janī jṛṣ … (dhā 19, 63-67)	applied	
+243	Q2	R1	[?] mark q89	(धा. १९-६९ [?])	(धा. १९-६९)	Kannada p. 243 reads dhā. 19-69	applied	
+243	Q2	R1	[?] mark q90	पा. सू. ३-१-९७ [?], the last digit unclear)	पा. सू. ३-१-९७)	Kannada p. 243 reads ṇyantādaco yat (pā. sū. 3-1-97)	applied	
+246	Q2	R1	[?] mark q92	नि. ७-१ [?] ।	नि. ७-१ ।	Kannada p. 246 reads ni. 7-1	applied	
+246	Q2	R1	[?] mark q93	ni. 7-1 [?] |	ni. 7-1 |	Kannada p. 246 reads ni. 7-1	applied	
+246	Q2	R1	[?] mark q94	(Nirukta 7-1 [?])	(Nirukta 7-1)	Kannada p. 246 reads ni. 7-1	applied	
+248	Q2	R1	[?] mark q95	(printed "५-७-३" [?], the	(printed "५-७-३", the	Kannada p. 248 prose reads (5-7-3); p. 246 block reads 5-3-7	applied	
+252	Q1	R1	[?] mark q96	पा. सू. ६-१-१८२ [?] ।	पा. सू. ६-१-१२२ ।	Kannada p. 252 reads pā. sū. 6-1-122	applied	
+252	Q1	R1	[?] mark q97	pā. sū. 6-1-182 [?] |	pā. sū. 6-1-122 |	IAST twin of q96; Kannada p. 252 reads 6-1-122	applied	
+257	Q2	R1	[?] mark q98	आ. ७-२ [?] ।	आ. ७-२ ।	Kannada p. 257 reads ā. 7-2	applied	
+257	Q2	R1	[?] mark q99	ā. 7-2 [?] |	ā. 7-2 |	Kannada p. 257 reads ā. 7-2	applied	
+257	Q2	R1	[?] mark q100	ref. "7-2" [?], the first digit unclear)	ref. "7-2")	Kannada p. 258 reads (ā. sū. 7-2)	applied	
+257	Q2	R1	[?] mark q101	(Ā. Sū. 7-2 [?])	(Ā. Sū. 7-2)	Kannada p. 258 reads (ā. sū. 7-2)	applied	
+261	Q2	R1	[?] mark q102	**7-2-6 [?]** (the first digit unclear)	**7-2-6**	Kannada p. 261 reads maitrāyaṇīya saṃhitā 7-2-6	applied	
+261	Q2	R1	[?] mark q103	(Ni. 2-23 [?], the numerals unclear)	(Ni. 2-23)	Kannada p. 261 reads (ni. 2-23)	applied	
+261	Q2	R1	[?] mark q104	(उ. सू. २-२४१ [?], the bhāṣya	(उ. सू. २-२४१, the bhāṣya	Kannada p. 262 reads (u. sū. 2-241)	applied	
+266	Q1	R1	[?] mark q105	उ. सू. ४-[?], the printed figures look like "५५८")	उ. सू. ४-५५८)	Kannada p. 266 reads (u. sū. 4-558)	applied	
+266	Q1	R1	[?] mark q106	उ. सू. ५-[?], the figures unclear)	उ. सू. ५-७२२)	Kannada p. 267 reads (u. sū. 5-722)	applied	
+271	Q1	R1	[?] mark q107	उ. सू. ४-६७ [?])	उ. सू. ४-६२८)	Kannada p. 271 reads (u. sū. 4-628)	applied	
+271	Q1	R1	[?] mark q108	उ. सू. ४-६८ [?])	उ. सू. ४-६-७२)	Kannada p. 271 reads (u. sū. 4-6-72); applied as printed, listed in open.tsv	applied	
+271	Q1	R1	[?] mark q109	उ. सू. ४-५०३ as printed [?])	उ. सू. ४-५०५)	Kannada p. 272 reads (u. sū. 4-505)	applied	
+274	Q2	R1	[?] mark q110	"Ni. 3-9" as printed [?];	"Ni. 3-9" as printed;	Kannada p. 273 reads ni. 3-9	applied	
+274	Q2	R1	[?] mark q111	फि. सू. ५९ [?])	फि. सू. ५९)	Kannada p. 275 reads (phi. sū. 59)	applied	
+276	Q2	R1	[?] mark q112	उ. सू. ३-१५२ [?])	उ. सू. ३-१५२)	Kannada p. 276 Bhāṣya block reads u. sū. 3-152	applied	
+277	Q2	R1	[?] mark q113	उ. सू. ३-४०२ [?];	उ. सू. ३-४०२;	Kannada p. 277 reads (u. sū. 3-402)	applied	
+279	Q2	R1	[?] mark q114	उ. सू. २-१७० [?];	उ. सू. २-१७०;	Kannada p. 279 reads (u. sū. 2-170)	applied	
+281	Q2	R1	[?] mark q115	(Ni. 2-21 [?], the first digit unclear)	(Ni. 2-21)	Kannada p. 281 reads (ni. 2-21)	applied	
+284	Q1	R1	[?] mark q116	ऋ. सं. ८-६४-६ [?])	ऋ. सं. ८-७५-६)	Kannada p. 284 reads ṛ. saṃ. 8-75-6 (vṛṣṇe codasva suṣṭutiṃ)	applied	
+287	Q1	R1	[?] mark q117	उ. सू. १-१४२ [?], the figures unclear)	उ. सू. १-१३७)	Kannada p. 287 reads artistusu (u. sū. 1-137)	applied	
+288	Q1	R1	[?] mark q118	ऋ. सं. ८-६४-६ [?], the middle figures unclear)	ऋ. सं. ८-७५-६)	Kannada p. 288 reads (ṛ. saṃ. 8-75-6)	applied	
+293	Q2	R1	[?] mark q119	उ. सू. १-१५४ [?], the last digit unclear;	उ. सू. १-१५४;	Kannada p. 293 reads (u. sū. 1-154)	applied	
+293	Q1	R1	[?] mark q120	उ. सू. ४-६९१ [?];	उ. सू. ४-६३१;	Kannada p. 294 reads (u. sū. 4-631)	applied	
+296	Q2	R1	[?] mark q121	(Ni. "3-7" as read [?], the digits small)	(Ni. 3-7)	Kannada p. 296 reads (ni. 3-7)	applied	
+305	Q2	R1	[?] mark q122	उ. सू. ४-५४७ [?];	उ. सू. ४-५४७;	Kannada p. 305 reads (u. sū. 4-547)	applied	
+316	Q1	R1	[?] mark q123	उ. सू. २-१२[?], the last digit unclear;	उ. सू. २-१८३;	Kannada p. 316 reads (u. sū. 2-183)	applied	
+316	Q1	R1	[?] mark q124	उ. सू. २-३३[?])	उ. सू. २-२५१)	Kannada p. 317 reads (u. sū. 2-251)	applied	
+316	Q2	R1	[?] mark q125	उ. सू. १-१३६[?], the figures unclear;	उ. सू. १-१३६;	Kannada p. 317 prints (u. sū. 1.1-36): the digits 1-136 agree with the English, separators as the English has them	applied	
+322	Q2	R1	[?] mark q126	(Ni. "2-24" as read [?])	(Ni. 2-24)	Kannada p. 322 reads (ni. 2-24)	applied	
+322	Q2	R1	[?] mark q127	(Ni. "3-9" as read [?])	(Ni. 3-9)	Kannada p. 322 reads (ni. 3-9)	applied	
+31	Q2	R1	[?] mark q3: Aitareya Āraṇyaka quotation "Brahman, the all-pervading [?]"	all-pervading [?]	(mark kept)	Kannada p. 31 has tatamam (ತತಮಂ) with no Kannada gloss; sense of the English word not settled by the Kannada	kept	
+33	Q2	R1	[?] mark q4: Nirukta quotation, Devanagari	ibhrūtrūṇāṃ [?]	(mark kept)	Kannada pp. 31 and 33 read ಇಞ್ಚಿತೂಣಾಂ (not a word the English matches); English has ibhrūtrūṇām	kept	
+33	Q2	R1	[?] mark q5: Nirukta quotation, IAST	ibhrūtrūṇāṃ [?]	(mark kept)	Kannada pp. 31 and 33 read ಇಞ್ಚಿತೂಣಾಂ; English has ibhrūtrūṇām; twin of q4	kept	
+35	Q2	R1	[?] mark q6: Gloss line "not attempted with confidence" [?]	[?] after remark	(mark kept)	Translator remark, not in the Kannada; left for cleanup_remarks.py	kept	
+80	Q2	R1	[?] mark q14: sūtra "bahulam uttarapadādiḥ, as printed [?]"	बहुलमुत्तरपदादिः [?]	(mark kept)	Kannada p. 80 reads parādiś candasi bahulam (ಪರಾದಿಶ್ಚಂದಸಿ ಬಹುಲಂ), a different form; spelling candasi doubtful, so English kept	kept	
+91	Q2	R1	[?] mark q26: Uṇādi root list ṛ-ṣap-śilp-śap-bāp-rūpa-parṣa [?]	…parṣa [?]	(mark kept)	Kannada p. 91 reads khaṣpa śilpa śaṣṭa bāṣpa rūpa parpa talpāḥ, differing from the English list; not settled	kept	
+106	Q2	R1	[?] mark q35: Uṇādi list ṛjrendrāgra … mālāḥ [?]	…nvera-mālāḥ [?]	(mark kept)	Kannada p. 107 reads ṛjendrāgra vajra vipra kubra cubra kṣura khura bhadrogra bhera chela śukra śukla gaurava nnera mālāḥ (u. sū. 2-186); list and sūtra number differ from the English; not settled	kept	
+119	Q2	R1	[?] mark q42: sūtra hṛgrahor bhaś chandasi (pā. sū. 8-2-32 [?])	८-२-३२ [?]	(mark kept)	Kannada p. 119 names the sūtra without a number	kept	
+132	Q2	R1	[?] mark q48: Ānandatīrtha verse, Devanagari	हरिणाकर्षं हितो वितः [?]	(mark kept)	Kannada p. 132 reads ಹರಿಣರ್ಕ್ಸಂಹಿತೋದಿತಃ (not a word); English has hariṇākarṣaṃ hito vitaḥ	kept	
+132	Q2	R1	[?] mark q49: Ānandatīrtha verse, IAST	hariṇākarṣaṃ hito vitaḥ [?]	(mark kept)	Kannada p. 132 reads ಹರಿಣರ್ಕ್ಸಂಹಿತೋದಿತಃ; twin of q48	kept	
+139	Q2	R1	[?] mark q56: viṣṭuti name sūrmī [?]	सूर्मी [?]	(mark kept)	Kannada p. 139 reads ಸೂರ್ಮಾ and p. 146 ಸೂರ್ಯಾ, neither equals sūrmī; not settled	kept	
+146	Q2	R1	[?] mark q59: viṣṭuti names list, pratiṣṭuti / pariṣṭuti [?]	pratiṣṭutiḥ / pariṣṭuti [?]	(mark kept)	Kannada p. 146 prints ಪ್ರತಿಷ್ಠುತಿಃ; the form pariṣṭuti is not in the Kannada; not settled	kept	
+146	Q2	R1	[?] mark q60: viṣṭuti names list, pratiṣṭuti / pariṣṭuti [?]	प्रतिष्टुतिः / परिष्टुति [?]	(mark kept)	same as q59, Devanagari twin	kept	
+146	Q2	R1	[?] mark q61: table row (3) pratiṣṭuti / pariṣṭuti [?]	pratiṣṭuti / pariṣṭuti [?]	(mark kept)	Kannada p. 146 prints ಪ್ರತಿಷ್ಠುತಿಃ; not settled	kept	
+146	Q2	R1	[?] mark q62: table row (4) sūrmī [?]	sūrmī [?]	(mark kept)	Kannada p. 146 prints ಸೂರ್ಯಾ; not settled	kept	
+150	Q2	R1	[?] mark q63: Bhāṣya quotation, Devanagari	प्राग्[?]शरात्रात्	(mark kept)	Kannada p. 150 reads ಪ್ರಾಗ್ನಶರಾತ್ರಾತ್ (not a word); English has a gap	kept	
+150	Q2	R1	[?] mark q64: Bhāṣya quotation, IAST	prāg[?]-śarātrāt	(mark kept)	Kannada p. 150 reads ಪ್ರಾಗ್ನಶರಾತ್ರಾತ್; twin of q63	kept	
+244	Q2	R1	[?] mark q91: sūtra kamer ṇiṅ (pā. sū. 3-1-30 [?], the print blurred)	३-१-३० [?]	(mark kept)	Kannada p. 243 block reads pā. sū. 3-1-30 but the prose on p. 245 reads (pā. sū. 3-1-55) for the same sūtra; which one the English renders is not certain	kept	
+48	Q2	R1	[?] mark q7: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+51	Q2	R1	[?] mark q8: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+67	Q2	R1	[?] mark q9: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+69	Q2	R1	[?] mark q10: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+70	Q2	R1	[?] mark q11: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+72	Q2	R1	[?] mark q12: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+73	Q2	R1	[?] mark q13: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+86	Q2	R1	[?] mark q22: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+90	Q2	R1	[?] mark q25: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+92	Q2	R1	[?] mark q29: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+97	Q2	R1	[?] mark q30: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+98	Q2	R1	[?] mark q31: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+105	Q2	R1	[?] mark q33: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+106	Q2	R1	[?] mark q34: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+115	Q2	R1	[?] mark q39: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+118	Q2	R1	[?] mark q40: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+119	Q2	R1	[?] mark q41: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+123	Q2	R1	[?] mark q43: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+124	Q2	R1	[?] mark q44: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+125	Q2	R1	[?] mark q45: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+127	Q2	R1	[?] mark q46: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+131	Q2	R1	[?] mark q47: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+133	Q2	R1	[?] mark q50: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+136	Q2	R1	[?] mark q52: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+139	Q2	R1	[?] mark q53: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+139	Q2	R1	[?] mark q54: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+146	Q2	R1	[?] mark q57: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+146	Q2	R1	[?] mark q58: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+154	Q2	R1	[?] mark q65: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+155	Q2	R1	[?] mark q66: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+173	Q2	R1	[?] mark q72: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+180	Q2	R1	[?] mark q73: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+184	Q2	R1	[?] mark q74: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+188	Q2	R1	[?] mark q76: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+194	Q2	R1	[?] mark q77: our own remark containing [?]	[?] in a translator remark	(mark kept)	Class remark: the remark is removed later by cleanup_remarks.py; the numbers it speaks of are settled in their own rows	kept	
+323	Q1	R1	[?] mark q128	४-५५८ [?]	३-५५७	Kannada p. 323 reads the form put here	applied	
+330	Q1	R1	[?] mark q129	"१-११-३८" as printed [?]	"१-११-२८"	Kannada p. 330 reads the form put here	applied	
+332	Q1	R1	[?] mark q130	8-92-2[?], the last digit unclear	8-92-28	Kannada p. 332 reads the form put here	applied	
+341	Q1	R1	[?] mark q131	१-१४२ [?], the figures unclear	१-१३७	Kannada p. 341 reads the form put here	applied	
+341	Q2	R1	[?] mark q132	सू. २-१६४ [?]; the Bhāṣ	सू. २-१६४; the Bhāṣ	Kannada p. 341 agrees with the English; only the mark removed	applied	
+344	Q1	R1	[?] mark q133	"3-9" as printed [?]); so	"3-9"); so	Kannada p. 344 reads the form put here	applied	
+344	Q1	R1	[?] mark q134	"3-9" as printed [?]).	"3-9").	Kannada p. 344 reads the form put here	applied	
+345	Q2	R1	[?] mark q135	सू. ४-६४५ [?]; the Bhāṣ	सू. ४-६४५; the Bhāṣ	Kannada p. 345 agrees with the English; only the mark removed	applied	
+346	Q2	R1	[?] mark q136	सू. १-१४९ [?], the root	सू. १-१४९, the root	Kannada p. 346 agrees with the English; only the mark removed	applied	
+346	Q2	R1	[?] mark q137	सू. ४-६३१ [?]) — after 	सू. ४-६३१) — after 	Kannada p. 346 agrees with the English; only the mark removed	applied	
+354	Q2	R1	[?] mark q138	ṃ. 1-27-9 [?]; 2-31-3; 	ṃ. 1-27-9; 2-31-3; 	Kannada p. 354 agrees with the English; only the mark removed	applied	
+358	Q1	R1	[?] mark q139	३-४०६ [?]	३-४०३	Kannada p. 358 reads the form put here	applied	
+358	Q1	R1	[?] mark q140	३-४०५ [?]	३-४०२	Kannada p. 358 reads the form put here	applied	
+358	Q1	R1	[?] mark q141	४-४९८ [?], the figures unclear	९-४९७	Kannada p. 358 reads the form put here	applied	
+360	Q2	R1	[?] mark q142	सू. ४-६२८ [?]; the Bhāṣ	सू. ४-६२८; the Bhāṣ	Kannada p. 360 agrees with the English; only the mark removed	applied	
+360	Q1	R1	[?] mark q143	३-३२८ [?]	३-३७८	Kannada p. 360 reads the form put here	applied	
+366	Q2	R1	[?] mark q144	[?]	(mark kept)	remark about one printed word: the word syadarthatvāt stands in the Kannada p. 366 only as part of syadarthatvānniṣṭhāyāmaṇyadarthe; the remark is removed later by cleanup_remarks.py	kept	
+379	Q2	R1	[?] mark q145	ū. 2-2-42 [?], as print	ū. 2-2-42, as print	Kannada p. 379 agrees with the English; only the mark removed	applied	
+405	Q2	R1	[?] mark q146	[?]	(mark kept)	U. Sū. number for sphāyitañcivañciśaki is not in the Kannada of pp. 404-406 (the Kannada p. 411 prints 2-170 for the same sūtra, but the place on p. 405 is not in the Kannada)	kept	
+411	Q1	R1	[?] mark q147	2-170 [?] as printed, the second digit 7 or 2)	2-170)	Kannada p. 411 reads the form put here	applied	
+413	Q2	R1	[?] mark q148	[?]	(mark kept)	Kannada p. 414 reads ṭerityadbyasya (not a word); English has adśabdasya	kept	
+413	Q2	R1	[?] mark q149	[?]	(mark kept)	Kannada p. 414 reads ṭerityadbyasya and tvamānekavacane (not words); English kept	kept	
+423	Q2	R1	[?] mark q150	[?]	(mark kept)	Kannada p. 424 reads nyanhantītyaghā / anyebhyo (misprints); English kept	kept	
+423	Q2	R1	[?] mark q151	[?]	(mark kept)	Kannada p. 424 reads nyanhantītyaghā (not a word); English kept	kept	
+423	Q2	R1	[?] mark q152	[?]	(mark kept)	Class remark about an illegible word at the head of a sentence; the Kannada of pp. 422-424 has no such place; removed later by cleanup_remarks.py	kept	
+425	Q1	R1	[?] mark q153	3-21 [?] as printed; the second digit could be 2 or 7)	3-21)	Kannada p. 425 reads the form put here	applied	
+426	Q2	R1	[?] mark q154	[?]	(mark kept)	Kannada pp. 425-427 has no Phiṭ-sūtra number 24/27 at this place (Sāyaṇa block gives phi. 4-6); English kept	kept	
+432	Q1	R1	[?] mark q155	(printed "8-1-2" [?], i.e. 8-1-72)	(8-1-7)	Kannada p. 432 reads the form put here	applied	
+432	Q1	R1	[?] mark q156	(printed "6-3-132" [?], i.e. 6-3-137)	(6-3-137)	Kannada p. 432 reads the form put here	applied	
+433	Q1	R1	[?] mark q157	6-1-97 [?], last digit unclear	6-1-98	Kannada p. 433 reads the form put here	applied	
+433	Q2	R1	[?] mark q158	56 [?], first digit unclear	56	Kannada p. 433 agrees with the English; only the mark removed	applied	
+433	Q2	R1	[?] mark q159	92 [?], second digit 2 or 7	92	Kannada p. 433 agrees with the English; only the mark removed	applied	
+437	Q2	R1	[?] mark q160	"Ṛ. Saṃ. 1-3-9" as printed [?]	"Ṛ. Saṃ. 1-3-9"	Kannada p. 437 agrees with the English; only the mark removed	applied	
+437	Q1	R1	[?] mark q161	3-4-79 [?], printed digits unclear	3-4-97	Kannada p. 437 reads the form put here	applied	
+442	Q1	R1	[?] mark q162	2-283 [?] as printed)	2-275)	Kannada p. 442 reads the form put here	applied	
+446	Q1	R1	[?] mark q163	4-638 [?])	4-628)	Kannada p. 446 reads the form put here	applied	
+448	Q1	R1	[?] mark q164	पश्यते [?]	पठ्यते	Kannada p. 448 reads the form put here	applied	
+448	Q2	R1	[?] mark q165	। आ. ७-१२ [?] । इति ॥	। आ. ७-१२ । इति ॥	Kannada p. 448 agrees with the English; only the mark removed	applied	
+448	Q1	R1	[?] mark q166	paśyate [?] pra vo	paṭhyate pra vo	Kannada p. 448 reads the form put here	applied	
+448	Q2	R1	[?] mark q167	| ā. 7-12 [?] | iti ||*	| ā. 7-12 | iti ||*	Kannada p. 448 agrees with the English; only the mark removed	applied	
+448	Q2	R1	[?] mark q168	[?]	(mark kept)	Prose "in the section paśyate": Kannada p. 448 reads paṭhyate, which changes the sense of the sentence; English kept (Devanagari/IAST twins q164/q166 now read paṭhyate)	kept	
+448	Q2	R1	[?] mark q169	yana 7-12 [?])." *(The 	yana 7-12)." *(The 	Kannada p. 448 agrees with the English; only the mark removed	applied	
+451	Q1	R1	[?] mark q170	4-638 [?])	4-628)	Kannada p. 451 reads the form put here	applied	
+460	Q2	R1	[?] mark q171	[?]	(mark kept)	Kannada p. 460 reads ehū ṣṭityupakramya and yuvākanirvṛṣā (not words); English kept	kept	
+460	Q2	R1	[?] mark q172	[?]	(mark kept)	Kannada p. 460 reads ehū ṣṭityupakramya and yuvākanirvṛṣā (not words); English kept	kept	
+460	Q2	R1	[?] mark q173	[?]	(mark kept)	Kannada p. 460 reads prabhidivyadhigṛdhidhṛṣidraśibhyaḥ (not the sūtra words); English kept	kept	
+460	Q2	R1	[?] mark q174	[?]	(mark kept)	Kannada p. 460 reads prabhidivyadhigṛdhidhṛṣidraśibhyaḥ (not the sūtra words); English kept	kept	
+460	Q2	R1	[?] mark q175	[?]	(mark kept)	Kannada pp. 460-461 has the quotation only in the Sāyaṇa block (ehū ṣṭi…, not a word); English kept	kept	
+461	Q2	R1	[?] mark q176	[?]	(mark kept)	Kannada pp. 460-461 has the quotation only in the Sāyaṇa block (ehū ṣṭi…, not a word); English kept	kept	
+461	Q2	R1	[?] mark q177	[?]	(mark kept)	Kannada p. 461 reads pha-bhidi (not a word), p. 460 prabhidi; English kept	kept	
+463	Q2	R1	[?] mark q178	. "4-578" [?]; the bhāṣ	. "4-578"; the bhāṣ	Kannada p. 463 agrees with the English; only the mark removed	applied	
+463	Q2	R1	[?] mark q179	[?]	(mark kept)	Kannada p. 463 reads pṛ (short ṛ) where the English has pṝ; vowel length not settled; English kept	kept	
+464	Q2	R1	[?] mark q180	[?]	(mark kept)	Kannada p. 464 reads tadetaddṛdhi (not a word); English has vṛdhi	kept	
+464	Q1	R1	[?] mark q181	कस्माददुपदेशादुत्तरस्य [?]	तस्माददुपदेशादुत्तरस्य	Kannada p. 464 reads the form put here	applied	
+464	Q2	R1	[?] mark q182	[?]	(mark kept)	Kannada p. 464 reads tadetaddṛdhi (not a word); English has vṛdhi	kept	
+464	Q1	R1	[?] mark q183	kasmādadupadeśāduttarasya [?]	tasmādadupadeśāduttarasya	Kannada p. 464 reads the form put here	applied	
+464	Q2	R1	[?] mark q184	[?]	(mark kept)	Kannada p. 464 reads tadetaddṛdhi (not a word); English has vṛdhi	kept	
+466	Q2	R1	[?] mark q185	2; 8-14-7 [?]; 8-24-30;	2; 8-14-7; 8-24-30;	Kannada p. 466 agrees with the English; only the mark removed	applied	
+472	Q2	R1	[?] mark q186	[?]	(mark kept)	Kannada p. 472 gives the jas sūtra (yuṣmadasmadbhyāñjasoś, 7-1-27) at this step, not the ṅas sūtra the English names; English kept	kept	
+473	Q2	R1	[?] mark q187	Sū. "1-9" [?]): after *	Sū. "1-9"): after *	Kannada p. 473 agrees with the English; only the mark removed	applied	
+474	Q1	R1	[?] mark q188	6-1-182 [?])	6-1-122)	Kannada p. 474 reads the form put here	applied	
+476	Q2	R1	[?] mark q189	i. "7-27" [?]) — thus p	i. "7-27") — thus p	Kannada p. 476 agrees with the English; only the mark removed	applied	
+477	Q2	R1	[?] mark q190	. "12-17" [?]) — he exp	. "12-17") — he exp	Kannada p. 477 agrees with the English; only the mark removed	applied	
+477	Q2	R1	[?] mark q191	[?]	(mark kept)	Kannada p. 477 commentary reads niyadvṛṇakṣi (different from the English block); English kept	kept	
+477	Q2	R1	[?] mark q192	[?]	(mark kept)	Kannada p. 477 commentary reads niyadvṛṇakṣi (different from the English block); English kept	kept	
+477	Q2	R1	[?] mark q193	i. "6-20" [?]).	i. "6-20").	Kannada p. 477 agrees with the English; only the mark removed	applied	
+478	Q1	R1	[?] mark q194	6-62-3 [?])	6-37-3)	Kannada p. 478 reads the form put here	applied	
+478	Q2	R1	[?] mark q195	. "4-549" [?]): after *	. "4-549"): after *	Kannada p. 478 agrees with the English; only the mark removed	applied	
+478	Q2	R1	[?] mark q196	. "3-292" [?]): after *	. "3-292"): after *	Kannada p. 478 agrees with the English; only the mark removed	applied	
+481	Q1	R1	[?] mark q197	"1-138" [?])	"1-137")	Kannada p. 481 reads the form put here	applied	
+481	Q2	R1	[?] mark q198	-sū. "59" [?]) the firs	-sū. "59") the firs	Kannada p. 481 agrees with the English; only the mark removed	applied	
+485	Q2	R1	[?] mark q199	d 5-5-6-1 [?]; Tai. Brā	d 5-5-6-1; Tai. Brā	Kannada p. 485 agrees with the English; only the mark removed	applied	
+486	Q2	R1	[?] mark q200	d "2-3-9" [?]); so *ved	d "2-3-9"); so *ved	Kannada p. 486 agrees with the English; only the mark removed	applied	
+490	Q1	R1	[?] mark q201	"3-4-79" [?])	"3-4-97")	Kannada p. 490 reads the form put here	applied	
+497	Q2	R1	[?] mark q202	ibhā. 35" [?]), so it d	ibhā. 35"), so it d	Kannada p. 497 agrees with the English; only the mark removed	applied	
+497	Q2	R1	[?] mark q203	. "2-266" [?]; the bhāṣ	. "2-266"; the bhāṣ	Kannada p. 497 agrees with the English; only the mark removed	applied	
+504	Q1	R1	[?] mark q204	6-1-1 [?];	7-1-1;	Kannada p. 504 reads the form put here	applied	
+506	Q1	R1	[?] mark q205	"2-215" [?];	"2-218";	Kannada p. 506 reads the form put here	applied	
+511	Q2	R1	[?] mark q206	. "2-265" [?]; the bhāṣ	. "2-265"; the bhāṣ	Kannada p. 511 agrees with the English; only the mark removed	applied	
+512	Q1	R1	[?] mark q207	आह्वाने चाप [?]	आह्वानेच्छा	Kannada p. 512 reads the form put here	applied	
+512	Q1	R1	[?] mark q208	āhvāne cāpa [?]	āhvānecchā	Kannada p. 512 reads the form put here	applied	
+517	Q1	R1	[?] mark q209	"7-4-69" [?]	"7-469"	Kannada p. 517 reads the form put here	applied	
+521	Q2	R1	[?] mark q210	ibhā. 96" [?]) a rule p	ibhā. 96") a rule p	Kannada p. 521 agrees with the English; only the mark removed	applied	
+522	Q2	R1	[?] mark q211	 "6-3-45" [?] [sic]; th	 "6-3-45" [sic]; th	Kannada p. 522 agrees with the English; only the mark removed	applied	
+530	Q2	R1	[?] mark q212	[?]	(mark kept)	Not in the Kannada of pp. 529-531; English kept	kept	
+530	Q2	R1	[?] mark q213	[?]	(mark kept)	Not in the Kannada of pp. 529-531; English kept	kept	
+530	Q2	R1	[?] mark q214	 "2-1-52" [?]), "karmad	 "2-1-52"), "karmad	Kannada p. 530 agrees with the English; only the mark removed	applied	
+540	Q2	R1	[?] mark q215	[?]	(mark kept)	Kannada p. 539 reads nṛ naye (short ṛ) where the English has nṝ; vowel length not settled; English kept	kept	
+541	Q2	R1	[?] mark q216	ित्यादेशः [?] । तस्य रु	ित्यादेशः । तस्य रु	Kannada p. 541 agrees with the English; only the mark removed	applied	
+541	Q2	R1	[?] mark q217	ityādeśaḥ [?] | tasya r	ityādeśaḥ | tasya r	Kannada p. 541 agrees with the English; only the mark removed	applied	
+541	Q2	R1	[?] mark q218	[?]	(mark kept)	Prose "substitute su": Kannada p. 542 reads svityādeśaḥ; the form of the substitute is not settled; English kept	kept	
+544	Q2	R1	[?] mark q219	. "2-159" [?]; the bhāṣ	. "2-159"; the bhāṣ	Kannada p. 544 agrees with the English; only the mark removed	applied	
+544	Q1	R1	[?] mark q220	"6-4-32" [?]	"6-4-37"	Kannada p. 544 reads the form put here	applied	
+544	Q1	R1	[?] mark q221	"6-7-193" [?] [sic]	"6-1-193" [sic]	Kannada p. 544 reads the form put here	applied	
+560	Q2	R1	[?] mark q222	st member [?]; in the S	st member; in the S	Kannada p. 560 agrees with the English; only the mark removed	applied	
+561	Q1	R1	[?] mark q223	"10-110-7" [?]	"18-110-7"	Kannada p. 561 reads the form put here	applied	
+562	Q2	R1	[?] mark q224	. "7-2-7" [?] they are 	. "7-2-7" they are 	Kannada p. 562 agrees with the English; only the mark removed	applied	
+562	Q2	R1	[?] mark q225	"10-70-7" [?] *purohita	"10-70-7" *purohita	Kannada p. 562 agrees with the English; only the mark removed	applied	
+563	Q1	R1	[?] mark q226	"8-3-5?" [?]	"8-3-51"	Kannada p. 563 reads the form put here	applied	
+564	Q1	R1	[?] mark q227	६-१-१०४ [?]	६-१-१०५	Kannada p. 564 reads the form put here	applied	
+564	Q1	R1	[?] mark q228	pā. sū. 6-1-104 [?]	pā. sū. 6-1-105	Kannada p. 564 reads the form put here	applied	
+564	Q1	R1	[?] mark q229	"6-1-104" [?]	"6-1-105"	Kannada p. 564 reads the form put here	applied	
+565	Q2	R1	[?] mark q230	च सकर्माण [?] आसीदन्तु 	च सकर्माण आसीदन्तु 	Kannada p. 565 agrees with the English; only the mark removed	applied	
+565	Q2	R1	[?] mark q231	sakarmāṇa [?] āsīdantu 	sakarmāṇa āsīdantu 	Kannada p. 565 agrees with the English; only the mark removed	applied	
+566	Q2	R1	[?] mark q232	s "74–75" [?].)	s "74–75".)	Kannada p. 566 agrees with the English; only the mark removed	applied	
+567	Q2	R1	[?] mark q233	 "2-4-82" [?]): Bhāguri	 "2-4-82"): Bhāguri	Kannada p. 567 agrees with the English; only the mark removed	applied	
+567	Q2	R1	[?] mark q234	. "4-628" [?]), *guṇa*,	. "4-628"), *guṇa*,	Kannada p. 567 agrees with the English; only the mark removed	applied	
+567	Q2	R1	[?] mark q235	 "6-3-45" [?]); *matup*	 "6-3-45"); *matup*	Kannada p. 567 agrees with the English; only the mark removed	applied	
+568	Q2	R1	[?] mark q236	"7-1-166" [?]), making 	"7-1-166"), making 	Kannada p. 568 agrees with the English; only the mark removed	applied	
+568	Q1	R1	[?] mark q237	"6-?-104" [?]	"6-1-105"	Kannada p. 568 reads the form put here	applied	
+568	Q2	R1	[?] mark q238	. "4-628" [?]), *guṇa*,	. "4-628"), *guṇa*,	Kannada p. 568 agrees with the English; only the mark removed	applied	
+569	Q2	R1	[?] mark q239	. "2-266" [?]); *laghūp	. "2-266"); *laghūp	Kannada p. 569 agrees with the English; only the mark removed	applied	
+569	Q2	R1	[?] mark q240	-3-108-9" [?]); "na vid	-3-108-9"); "na vid	Kannada p. 569 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q241	. ४-४-११७ [?] । इति घच्	. ४-४-११७ । इति घच्	Kannada p. 570 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q242	[?]	(mark kept)	Kannada p. 570 reads ityupadeśivadbhāvātpatyayādyudāttattā / dvacaśśitvād (misprints); Devanagari twin not edited	kept	
+570	Q2	R1	[?] mark q243	. ६-१-८-५ [?] । इति श्र	. ६-१-८-५ । इति श्र	Kannada p. 570 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q244	सू. १-१३८ [?] । प्रत्यय	सू. १-१३८ । प्रत्यय	Kannada p. 570 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q245	. 4-4-117 [?] | iti gha	. 4-4-117 | iti gha	Kannada p. 570 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q246	[?]	(mark kept)	Kannada p. 570 reads ityupadeśivadbhāvātpatyayādyudāttattā / dvacaśśitvād (misprints); the edit was reverted so the twin of q242 stays unchanged	kept	
+570	Q2	R1	[?] mark q247	. 6-1-8-5 [?] | iti śru	. 6-1-8-5 | iti śru	Kannada p. 570 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q248	sū. 1-138 [?] | pratyay	sū. 1-138 | pratyay	Kannada p. 570 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q249	"4-4-117" [?]), *iya* f	"4-4-117"), *iya* f	Kannada p. 570 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q250	"6-1-8-5" [?]; *asmākam	"6-1-8-5"; *asmākam	Kannada p. 570 agrees with the English; only the mark removed	applied	
+570	Q2	R1	[?] mark q251	. "1-138" [?]), *ākam* 	. "1-138"), *ākam* 	Kannada p. 570 agrees with the English; only the mark removed	applied	
+571	Q2	R1	[?] mark q252	"6-1-8-5" [?]; "Tvaṣṭṛ 	"6-1-8-5"; "Tvaṣṭṛ 	Kannada p. 571 agrees with the English; only the mark removed	applied	
+572	Q2	R1	[?] mark q253	"4-4-117" [?]) with *ag	"4-4-117") with *ag	Kannada p. 572 agrees with the English; only the mark removed	applied	
+574	Q2	R1	[?] mark q254	"6-1-8-5" [?]) shows th	"6-1-8-5") shows th	Kannada p. 574 agrees with the English; only the mark removed	applied	
+574	Q2	R1	[?] mark q255	"1-136" [?]	"1-136"	Kannada p. 574 agrees with the English; only the mark removed	applied	
+575	Q2	R1	[?] mark q256	"38" [?]	"38"	Kannada p. 575 agrees with the English; only the mark removed	applied	
+577	Q2	R1	[?] mark q257	"10-70-10" [?]	"10-70-10"	Kannada p. 577 agrees with the English; only the mark removed	applied	
+578	Q2	R1	[?] mark q258	"2-266" [?]	"2-266"	Kannada p. 578 agrees with the English; only the mark removed	applied	
+583	Q2	R1	[?] mark q259	आ. ८-९१ [?]	आ. ८-९१	Kannada p. 583 agrees with the English; only the mark removed	applied	
+583	Q2	R1	[?] mark q260	ā. 8-91 [?]	ā. 8-91	Kannada p. 583 agrees with the English; only the mark removed	applied	
+583	Q2	R1	[?] mark q261	"8-91" [?]	"8-91"	Kannada p. 583 agrees with the English; only the mark removed	applied	
+598	Q1	R1	[?] mark q262	"3-73" [?]	"3-353"	Kannada p. 598 (or neighbouring page) reads the form put here	applied	
+599	Q2	R1	[?] mark q263	"1-81" [?]	"1-81"	Kannada p. 599 agrees with the English; only the mark removed	applied	
+601	Q1	R1	[?] mark q264	"25" [?]	"28"	Kannada p. 601 (or neighbouring page) reads the form put here	applied	
+601	Q2	R1	[?] mark q265	"677" [?]	"677"	Kannada p. 601 agrees with the English; only the mark removed	applied	
+602	Q1	R1	[?] mark q266	"7-4-2?" [?]	"7-8-2"	Kannada p. 602 (or neighbouring page) reads the form put here	applied	
+602	Q2	R1	[?] mark q267	"12" [?]	"12"	Kannada p. 602 agrees with the English; only the mark removed	applied	
+606	Q1	R1	[?] mark q268	"4-51" [?]	"4-491"	Kannada p. 606 (or neighbouring page) reads the form put here	applied	
+609	Q2	R1	[?] mark q269	"3-385" [?]	"3-385"	Kannada p. 609 agrees with the English; only the mark removed	applied	
+610	Q2	R1	[?] mark q270	"7-3-37" [?]	"7-3-37"	Kannada p. 610 agrees with the English; only the mark removed	applied	
+610	Q1	R1	[?] mark q271	"83" [?]	"93"	Kannada p. 610 (or neighbouring page) reads the form put here	applied	
+612	Q2	R1	[?] mark q272	"3-1-124" [?]	"3-1-124"	Kannada p. 612 agrees with the English; only the mark removed	applied	
+612	Q2	R1	[?] mark q273	"6-1-185" [?]	"6-1-185"	Kannada p. 612 agrees with the English; only the mark removed	applied	
+619	Q2	R1	[?] mark q274	उ. सू. २-१२२ [?]	उ. सू. २-१२२	Kannada p. 619 agrees with the English; only the mark removed	applied	
+619	Q2	R1	[?] mark q275	u. sū. 2-122 [?]	u. sū. 2-122	Kannada p. 619 agrees with the English; only the mark removed	applied	
+620	Q2	R1	[?] mark q276	"2-122" [?]	"2-122"	Kannada p. 620 agrees with the English; only the mark removed	applied	
+621	Q2	R1	[?] mark q277	"2-2-64" [?]	"2-2-64"	Kannada p. 621 agrees with the English; only the mark removed	applied	
+621	Q1	R1	[?] mark q278	"2-128" [?]	"2-278"	Kannada p. 621 (or neighbouring page) reads the form put here	applied	
+625	Q1	R1	[?] mark q279	"4-473" [?]	"4-513"	Kannada p. 625 (or neighbouring page) reads the form put here	applied	
+625	Q2	R1	[?] mark q280	"2-159" [?]	"2-159"	Kannada p. 625 agrees with the English; only the mark removed	applied	
+625	Q2	R1	[?] mark q281	"1-96" [?]	"1-96"	Kannada p. 625 agrees with the English; only the mark removed	applied	
+625	Q1	R1	[?] mark q282	"1-97" [?]	"1-87"	Kannada p. 625 (or neighbouring page) reads the form put here	applied	
+628	Q2	R1	[?] mark q283	ऋ. सं. १-१४-४ [?]	ऋ. सं. १-१४-४	Kannada p. 628 agrees with the English; only the mark removed	applied	
+628	Q2	R1	[?] mark q284	ṛ. saṃ. 1-14-4 [?]	ṛ. saṃ. 1-14-4	Kannada p. 628 agrees with the English; only the mark removed	applied	
+628	Q2	R1	[?] mark q285	"1-14-4" [?]	"1-14-4"	Kannada p. 628 agrees with the English; only the mark removed	applied	
+634	Q1	R1	[?] mark q286	"7-1-25" [?]	"7-1-28"	Kannada p. 634 (or neighbouring page) reads the form put here	applied	
+641	Q2	R1	[?] mark q289	"4-491" [?]	"4-491"	Kannada p. 641 agrees with the English; only the mark removed	applied	
+644	Q2	R1	[?] mark q290	"4-628" [?]	"4-628"	Kannada p. 644 agrees with the English; only the mark removed	applied	
+646	Q2	R1	[?] mark q291	"8-2-77" [?]	"8-2-77"	Kannada p. 646 agrees with the English; only the mark removed	applied	
+648	Q2	R1	[?] mark q292	7-46-4 [?]	7-46-4	Kannada p. 648 agrees with the English; only the mark removed	applied	
+648	Q2	R1	[?] mark q293	3-56-8 [?]	3-56-8	Kannada p. 648 agrees with the English; only the mark removed	applied	
+650	Q1	R1	[?] mark q294	paribhāṣā 96 [?]	paribhāṣā 49	Kannada p. 650 (or neighbouring page) reads the form put here	applied	
+650	Q2	R1	[?] mark q295	उ. सू. २-५० [?]	उ. सू. २-५०	Kannada p. 650 agrees with the English; only the mark removed	applied	
+650	Q2	R1	[?] mark q296	u. sū. 2-50 [?]	u. sū. 2-50	Kannada p. 650 agrees with the English; only the mark removed	applied	
+651	Q2	R1	[?] mark q297	"2-50" [?]	"2-50"	Kannada p. 651 agrees with the English; only the mark removed	applied	
+654	Q1	R1	[?] mark q300	"2-50" [?]	"2-208"	Kannada p. 654 (or neighbouring page) reads the form put here	applied	
+658	Q2	R1	[?] mark q301	"1-10" [?]	"1-10"	Kannada p. 658 agrees with the English; only the mark removed	applied	
+662	Q1	R1	[?] mark q302	"6-1-6" [?]	"6-1-16"	Kannada p. 662 (or neighbouring page) reads the form put here	applied	
+662	Q2	R1	[?] mark q303	"6-1-5" [?]	"6-1-5"	Kannada p. 662 agrees with the English; only the mark removed	applied	
+669	Q2	R1	[?] mark q304	"93-1" [?]), when an	"93-1"), when an	Kannada p. 669 agrees with the English; only the mark removed	applied	
+669	Q2	R1	[?] mark q305	"93-1" [?]) the *guṇa*	"93-1") the *guṇa*	Kannada p. 669 agrees with the English; only the mark removed	applied	
+670	Q2	R1	[?] mark q306	"4-660" [?]	"4-660"	Kannada p. 670 agrees with the English; only the mark removed	applied	
+670	Q2	R1	[?] mark q307	"4-666" [?]	"4-666"	Kannada p. 670 agrees with the English; only the mark removed	applied	
+674	Q2	R1	[?] mark q308	"6-4-45" [?]	"6-4-45"	Kannada p. 674 agrees with the English; only the mark removed	applied	
+678	Q1	R1	[?] mark q309	"4-552" [?]	"4-557"	Kannada p. 678 (or neighbouring page) reads the form put here	applied	
+679	Q2	R1	[?] mark q310	"4-628" [?]	"4-628"	Kannada p. 679 agrees with the English; only the mark removed	applied	
+679	Q1	R1	[?] mark q311	"2-4-54-9" [?]	"2-4-54-19"	Kannada p. 679 (or neighbouring page) reads the form put here	applied	
+679	Q1	R1	[?] mark q312	"2-173" [?]	"2-182"	Kannada p. 679 (or neighbouring page) reads the form put here	applied	
+681	Q1	R1	[?] mark q313	"3-296" [?]	"3-256"	Kannada p. 681 (or neighbouring page) reads the form put here	applied	
+682	Q1	R1	[?] mark q314	"4-5-552" [?]	"4-5-557"	Kannada p. 682 (or neighbouring page) reads the form put here	applied	
+689	Q1	R1	[?] mark q315	"5-2-11" [?]	"5-7-11"	Kannada p. 689 (or neighbouring page) reads the form put here	applied	
+690	Q2	R1	[?] mark q316	सप्तम्याः [?] सुपां	सप्तम्याः सुपां	Kannada p. 690 agrees with the English; only the mark removed	applied	
+690	Q2	R1	[?] mark q317	saptamyāḥ [?] supāṃ	saptamyāḥ supāṃ	Kannada p. 690 agrees with the English; only the mark removed	applied	
+692	Q2	R1	[?] mark q318	[as read; for 2-3-2] [?]	[as read; for 2-3-2]	Kannada p. 692 agrees with the English; only the mark removed	applied	
+694	Q1	R1	[?] mark q319	"1-13[?]" [?]	"1-137"	Kannada p. 694 (or neighbouring page) reads the form put here	applied	
+694	Q1	R1	[?] mark q320	"1-13[?]" [?]	"1-137"	Kannada p. 694 (or neighbouring page) reads the form put here	applied	
+694	Q1	R1	[?] mark q321	"8-2-6[?]" [?]	"8-2-69"	Kannada p. 694 (or neighbouring page) reads the form put here	applied	
+694	Q1	R1	[?] mark q322	"8-2-6[?]" [?]	"8-2-69"	Kannada p. 694 (or neighbouring page) reads the form put here	applied	
+694	Q1	R1	[?] mark q323	"2-[?]" [?]	"2-266"	Kannada p. 694 (or neighbouring page) reads the form put here	applied	
+694	Q1	R1	[?] mark q324	"2-[?]" [?]	"2-266"	Kannada p. 694 (or neighbouring page) reads the form put here	applied	
+694	Q1	R1	[?] mark q325	"8-3-5[?]" [?]	"8-3-51"	Kannada p. 694 (or neighbouring page) reads the form put here	applied	
+694	Q1	R1	[?] mark q326	"8-3-5[?]" [?]	"8-3-51"	Kannada p. 694 (or neighbouring page) reads the form put here	applied	
+695	Q1	R1	[?] mark q327	"4-[?]" [?]	"4-628"	Kannada p. 695 (or neighbouring page) reads the form put here	applied	
+695	Q1	R1	[?] mark q328	"4-[?]" [?]	"4-628"	Kannada p. 695 (or neighbouring page) reads the form put here	applied	
+702	Q2	R1	[?] mark q329	[as read; for 6-2-139] [?]	[as read; for 6-2-139]	Kannada p. 702 agrees with the English; only the mark removed	applied	
+709	Q2	R1	[?] mark q330	समो[?] मो	समो मो	Kannada p. 709 agrees with the English; only the mark removed	applied	
+709	Q2	R1	[?] mark q331	samo[?] mo	samo mo	Kannada p. 709 agrees with the English; only the mark removed	applied	
+712	Q2	R1	[?] mark q332	"4-628" [?]	"4-628"	Kannada p. 712 agrees with the English; only the mark removed	applied	
+717	Q2	R1	[?] mark q336	"2-26" [?]	"2-26"	Kannada p. 717 agrees with the English; only the mark removed	applied	
+721	Q1	R1	[?] mark q337	"3-1-26" [?]	"2-1-26"	Kannada p. 721 (or neighbouring page) reads the form put here	applied	
+724	Q2	R1	[?] mark q338	3-77 [?]	3-77	Kannada p. 724 agrees with the English; only the mark removed	applied	
+726	Q2	R1	[?] mark q340	"12-27" [?]	"12-27"	Kannada p. 726 agrees with the English; only the mark removed	applied	
+726	Q1	R1	[?] mark q341	"3-362" [?]	"3-357"	Kannada p. 726 (or neighbouring page) reads the form put here	applied	
+729	Q1	R1	[?] mark q342	"3-53" [?]	"3-33"	Kannada p. 729 (or neighbouring page) reads the form put here	applied	
+730	Q2	R1	[?] mark q343	"1-77" [?]	"1-77"	Kannada p. 730 agrees with the English; only the mark removed	applied	
+733	Q2	R1	[?] mark q344	"4-628" [?]	"4-628"	Kannada p. 733 agrees with the English; only the mark removed	applied	
+735	Q1	R1	[?] mark q345	"4-83" [?]	"4-82"	Kannada p. 735 (or neighbouring page) reads the form put here	applied	
+735	Q2	R1	[?] mark q346	"1-3-7" [?]	"1-3-7"	Kannada p. 735 agrees with the English; only the mark removed	applied	
+738	Q1	R1	[?] mark q347	"114" [?]	"115"	Kannada p. 738 (or neighbouring page) reads the form put here	applied	
+738	Q2	R1	[?] mark q348	"4-628" [?]	"4-628"	Kannada p. 738 agrees with the English; only the mark removed	applied	
+746	Q1	R1	[?] mark q349	"4-83" [?]	"4-82"	Kannada p. 746 (or neighbouring page) reads the form put here	applied	
+758	Q2	R1	[?] mark q350	"2-2-1-5" [?]	"2-2-1-5"	Kannada p. 758 agrees with the English; only the mark removed	applied	
+759	Q1	R1	[?] mark q351	"1-153" [?]	"1-152"	Kannada p. 759 (or neighbouring page) reads the form put here	applied	
+760	Q2	R1	[?] mark q353	4-79 [?]	4-79	Kannada p. 760 agrees with the English; only the mark removed	applied	
+760	Q2	R1	[?] mark q354	3-86 [?]	3-86	Kannada p. 760 agrees with the English; only the mark removed	applied	
+761	Q1	R1	[?] mark q355	"4-5[?]" [?]	"4-519"	Kannada p. 761 (or neighbouring page) reads the form put here	applied	
+761	Q1	R1	[?] mark q356	"4-5[?]" [?]	"4-519"	Kannada p. 761 (or neighbouring page) reads the form put here	applied	
+762	Q2	R1	[?] mark q357	"1-2-5" [?]	"1-2-5"	Kannada p. 762 agrees with the English; only the mark removed	applied	
+764	Q2	R1	[?] mark q358	"3-366" [?]	"3-366"	Kannada p. 764 agrees with the English; only the mark removed	applied	
+768	Q2	R1	[?] mark q359	"1-7" [?]	"1-7"	Kannada p. 768 agrees with the English; only the mark removed	applied	
+769	Q2	R1	[?] mark q360	"2-208" [?]	"2-208"	Kannada p. 769 agrees with the English; only the mark removed	applied	
+772	Q1	R1	[?] mark q361	"4-57" [?]	"4-497"	Kannada p. 772 (or neighbouring page) reads the form put here	applied	
+773	Q1	R1	[?] mark q362	"4-139" [?]	"4-579"	Kannada p. 773 (or neighbouring page) reads the form put here	applied	
+773	Q1	R1	[?] mark q363	"4-138" [?]	"4-578"	Kannada p. 773 (or neighbouring page) reads the form put here	applied	
+776	Q2	R1	[?] mark q366	4-167 [?]	4-167	Kannada p. 776 agrees with the English; only the mark removed	applied	
+777	Q2	R1	[?] mark q367	"4-11" [?]	"4-11"	Kannada p. 777 agrees with the English; only the mark removed	applied	
+777	Q1	R1	[?] mark q368	(Ni. [?])	(Ni. "2-23")	Kannada p. 777 (or neighbouring page) reads the form put here	applied	
+778	Q1	R1	[?] mark q369	"4-602" [?]	"4-607"	Kannada p. 778 (or neighbouring page) reads the form put here	applied	
+786	Q2	R1	[?] mark q370	"2-166" [?]	"2-166"	Kannada p. 786 agrees with the English; only the mark removed	applied	
+787	Q2	R1	[?] mark q371	1-78 [?]	1-78	Kannada p. 787 agrees with the English; only the mark removed	applied	
+787	Q2	R1	[?] mark q372	"3-2" [?]	"3-2"	Kannada p. 787 agrees with the English; only the mark removed	applied	
+787	Q2	R1	[?] mark q373	"3-13" [?]	"3-13"	Kannada p. 787 agrees with the English; only the mark removed	applied	
+788	Q1	R1	[?] mark q374	"2-241" [?]	"2-242"	Kannada p. 788 (or neighbouring page) reads the form put here	applied	
+788	Q2	R1	[?] mark q375	(U. Sū. "1-77" [?])	(U. Sū. "1-77")	Kannada p. 788 agrees with the English; only the mark removed	applied	
+790	Q2	R1	[?] mark q376	"2-26" [?]	"2-26"	Kannada p. 790 agrees with the English; only the mark removed	applied	
+793	Q2	R1	[?] mark q377	"384" [?]	"384"	Kannada p. 793 agrees with the English; only the mark removed	applied	
+795	Q1	R1	[?] mark q378	"4-631" [?]	"4-6-31"	Kannada p. 795 (or neighbouring page) reads the form put here	applied	
+797	Q2	R1	[?] mark q379	"2-170" [?]	"2-170"	Kannada p. 797 agrees with the English; only the mark removed	applied	
+797	Q2	R1	[?] mark q380	"4-640" [?]	"4-640"	Kannada p. 797 agrees with the English; only the mark removed	applied	
+805	Q1	R1	[?] mark q381	"2-170" [?]	"2-160"	Kannada p. 805 (or neighbouring page) reads the form put here	applied	
+638	Q2	R1	[?] mark q287	[?]	(mark kept)	Class number; Kannada p. 638 prints 6-ṛ 10 (a letter where the middle numeral should stand); mark kept	kept	
+638	Q2	R1	[?] mark q288	[?]	(mark kept)	Kannada p. 638 prints 10-ṛ. 4 (a letter where the middle numeral should stand); mark kept	kept	
+653	Q2	R1	[?] mark q298	[?]	(mark kept)	Class remark: remark left; Kannada p. 653 has 2-7-6; mark kept	kept	
+654	Q2	R1	[?] mark q299	[?]	(mark kept)	Class remark: remark left; Kannada p. 654 has 8-75-3 for this verse; mark kept	kept	
+714	Q2	R1	[?] mark q333	[?]	(mark kept)	Class remark: remark left; Kannada p. 714 reads the Sanskrit as लज् (non-word)	kept	
+714	Q2	R1	[?] mark q334	[?]	(mark kept)	Kannada p. 714 reads ಲಜ್ (non-word) where the English has लट्; mark kept	kept	
+714	Q2	R1	[?] mark q335	[?]	(mark kept)	Twin of q334 (IAST); mark kept	kept	
+725	Q2	R1	[?] mark q339	[?]	(mark kept)	Class remark: remark left; mark kept	kept	
+759	Q2	R1	[?] mark q352	[?]	(mark kept)	Class remark: remark left; the numbers it speaks of are settled in their own rows q353, q354	kept	
+776	Q2	R1	[?] mark q364	[?]	(mark kept)	Class remark: remark left; the numbers it speaks of are settled in their own rows	kept	
+776	Q2	R1	[?] mark q365	[?]	(mark kept)	Class remark: remark left; the numbers it speaks of are settled in their own rows (q369)	kept	

@@ -101,7 +101,8 @@ def mark_samhita(body):
     return body, n[0]
 
 def pandoc_html(md):
-    md = re.sub(r'(?<=[^\n])\n(?=#{1,6} )', '\n\n', md)     # pandoc needs a blank line before a heading: a page mark glued to the line above was swallowed (Vol 17: pp. 7, 494, 531, 571, 811 lost from the Kannada PDF)
+    md = re.sub(r'(?<=[^\n])\n(?=#{1,6} )', '\n\n', md)
+    md = re.sub(r'(?<=[^\n])\n(?=-{3,}[ \t]*\n)', '\n\n', md)     # '---' straight under a paragraph is a rule here, never a setext heading (Vol 9: a Ṛk's text was turned into an h2 and cut the sūkta)     # pandoc needs a blank line before a heading: a page mark glued to the line above was swallowed (Vol 17: pp. 7, 494, 531, 571, 811 lost from the Kannada PDF)
     r = subprocess.run(['pandoc', '-f', 'markdown-yaml_metadata_block-smart+pipe_tables', '-t', 'html5', '--wrap=none'],
                        input=md, capture_output=True, text=True, check=True)
     return r.stdout
@@ -208,9 +209,11 @@ def abbreviations_en(fe):
     return (f'<section class="abbr"><h2>{html.escape(a["title"])}</h2><p class="abintro">{html.escape(a["intro"])}</p>'
             f'<table><tr><th>As printed</th><th>Here</th><th>Work</th></tr>{rows}</table>{note}</section>')
 
-def contents_en_html(cfg, fe, suk_ids):
+def contents_en_html(cfg, fe, suk_ids, anchors=None, marks=None):
     """Contents translated into English; every entry links to the printed-page mark of the body, so the page shown is the page of THIS book.
-    suk_ids: heading ids of the sūktas in order (the n-th sūkta line of the contents links to the n-th sūkta heading)."""
+    suk_ids: heading ids of the sūktas in order (the n-th sūkta line of the contents links to the n-th sūkta heading).
+    anchors: the ids of the printed-page marks the book really has (a set, may be empty); None = every page has one.  For a book of the older builders (Vols 4-10: organised by sūkta and Ṛk,
+    no mark per printed page) a sūkta line links to its heading and an entry shows the printed page of the edition as plain text, without a link."""
     en = {e['src']: e for e in json.loads((ROOT / cfg['contents_en']).read_text(encoding='utf8'))}
     c = cfg['contents']
     lines = (ROOT / c.get('source', cfg['supplied_md'])).read_text(encoding='utf-8').split('\n')
@@ -219,6 +222,10 @@ def contents_en_html(cfg, fe, suk_ids):
     blocks = contents_parse.parse(lines, c.get('start', 'ವಿಷಯಾನುಕ್ರಮಣಿಕೆ'), c.get('end', 'ಸಂಕೇತಾಕ್ಷರಗಳ'), f)
     ov = {str(k): v for k, v in cfg.get('contents_target_overrides', {}).items()}
     h = fe['contents']['heading']
+    def near(pg):                                   # marks: the printed pages the book has a mark for; a number without one links to the nearest mark before it (shown number stays as printed)
+        if not marks or not pg: return pg
+        while pg > 1 and pg not in marks: pg -= 1
+        return pg if pg in marks else min(marks)
     def conv(t):
         return re.sub(r'⟦([^⟧]*)⟧', lambda m: '\0' + deva_to_iast(kn2deva(m.group(1))).replace('è', 'e').replace('ò', 'o') + '\1', t)
     def esc(t):
@@ -235,16 +242,20 @@ def contents_en_html(cfg, fe, suk_ids):
             si += 1; pg = first_pg.get(b['src'])
             mp = re.search(r'\s(\d{1,4})\s*$', b['text'])                   # the printed page at the end of the sūkta line itself (Vol 29): the sūkta begins there
             if mp: pg = ov.get(str(b['src']), int(mp.group(1)))
-            tgt = f'#p{pg}' if pg else (f'#{suk_ids[si-1]}' if si <= len(suk_ids) else '')
+            pg = near(pg)
+            tgt = f'#p{pg}' if (pg and (anchors is None or f'p{pg}' in anchors)) else (f'#{suk_ids[si-1]}' if si <= len(suk_ids) else '')
             mno = re.match(r'\s*(\d+)\.\s+(.*)', t, flags=re.S)                       # '29. The twenty-ninth sūkta, …' -> number column
-            rows.append({'no': mno.group(1) if mno else '', 'html': f'<strong>{mno.group(2) if mno else t}</strong>{fn}', 'href': tgt})
+            if anchors is not None and pg and f'p{pg}' not in anchors:               # an older-builder book: the edition's printed page, like the entries below it (no link)
+                rows.append({'no': mno.group(1) if mno else '', 'html': f'<strong>{mno.group(2) if mno else t}</strong>{fn}', 'page': str(pg)})
+            else: rows.append({'no': mno.group(1) if mno else '', 'html': f'<strong>{mno.group(2) if mno else t}</strong>{fn}', 'href': tgt})
         elif b['t'] in ('mandala', 'center'):
             rows.append({'kind': 'head', 'html': f'<strong>{t}</strong>{fn}'})
         else:
-            pg = ov.get(str(b['src']), b.get('page'))
-            rows.append({'html': t + fn, 'href': f'#p{pg}' if pg else ''})
+            pg = near(ov.get(str(b['src']), b.get('page')))
+            if pg and anchors is not None and f'p{pg}' not in anchors: rows.append({'html': t + fn, 'page': str(pg)})      # no mark for that page in this book: its printed number, no link
+            else: rows.append({'html': t + fn, 'href': f'#p{pg}' if pg else ''})
     out = [f'<section class="econtents"><p class="ph1">{html.escape(h[0])}</p><p class="ph2">{html.escape(h[1])}</p>',
-           printfix.contents_table(rows), '</section>']
+           printfix.contents_table(rows, note='Page numbers are the pages of the printed Kannada edition.' if anchors is not None else ''), '</section>']
     return '\n'.join(out)
 
 NOTE_RX = re.compile(r'^(\[|Running head|\(The supplied|\(In the supplied|\(A small stray|\(Note|Note|Stray line|\(Readings|Title page of the volume)')
@@ -475,7 +486,8 @@ def build_eng(cfg, html_only):
     body = body.replace('<span>p. 1</span></h3>', '<span>p. 1</span></h3><div class="om">ॐ</div>', 1)
     suk_ids = [h for h, l, c in toc if c == 'sukta']
     if fe and cfg.get('contents_en'):
-        ch = contents_en_html(cfg, fe, suk_ids); blocks = []
+        pids = {int(x) for x in re.findall(r'id="p(\d+)"', body)}                  # the printed-page marks this book really has
+        ch = contents_en_html(cfg, fe, suk_ids, anchors=(set() if not pids else None), marks=pids or None); blocks = []
         ab = abbreviations_en(fe) if fe.get('abbreviations') else ''      # Vol 21 has no list of abbreviations
         idx = ''
     else:

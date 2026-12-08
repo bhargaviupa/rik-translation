@@ -299,17 +299,7 @@ Explanation of the meaning of the word ⟦ವಮ್ರಾ⟧. — p. 556
 
 श्री (*śrī*)
 
-श्री महागणाधिपतये नमः (*śrī mahāgaṇādhipataye namaḥ*)
-
-वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*)
-
-यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*)
-
-वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*)
-
-Ṛgveda-Saṃhitā with Sāyaṇa's Bhāṣya, Part 25.
-
-अथ षष्ठाष्टके पंचमोऽध्यायः (*atha ṣaṣṭhāṣṭake paṃcamo 'dhyāyaḥ*)
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 25.
 
 The fifth chapter in the sixth Aṣṭaka. The sixty-eighth sūkta in the eighth maṇḍala.
 

@@ -37,3 +37,5 @@
   - puraṃdhyā |*) (Ṛ. Saṃ. 10-65-8 → puraṃdhyā |*) (Ṛ. Saṃ. 10-65-83 (Kannada ಋ. ಸಂ. ೧೦-೬೫-೮೩ = 10-65-83 printed after this Ṛk; verse number does not fit but is applied as printed)
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 2 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
 - 2026-11-29: Vol 11 "Ṛ. Saṃ. 1 6 2-3" → "1 62-3" (Kannada ೧ ೬೨-೩); "(Ṛ. Saṃ. 5-83-3" → "5-23-2" (Kannada ೫-೨೩-೨), by hand after notes_numbers_apply refused (pair rows).
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 1 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Volume 4 / 5 print build.  python3 build_vol45.py 4|5 [pilot|full]"""
-import re, sys, html, pathlib
+import json, re, sys, html, pathlib
 from weasyprint import HTML
 import build as B
 import vol45_clean, vol67_clean, voice, contents_md
@@ -75,6 +75,7 @@ def build(vol, mode='full'):
     (vol67_clean if vol >= 6 else vol45_clean).clean(vol)
     md = (PUB / 'work' / f'vol{vol}_clean.md').read_text(encoding='utf-8')
     csec = contents_md.section(vol)          # the English contents written into the md (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md); set aside here, its headings are not chapters
+    if csec: md = contents_md.strip(md)          # the contents are printed once (front pages), not again as a chapter of the text
     if mode == 'pilot': md = md[:50000]
     B.FN_STORE.clear()
     body_md, notes = transform(md)
@@ -128,6 +129,13 @@ def build(vol, mode='full'):
                     toc.append('<li class="rl"><ul class="riks">' + ''.join(f'<li><a href="#{r}">{html.escape(l)}</a></li>' for r, l in it[4]) + '</ul></li>')
     toc.append('<li class="su"><a href="#notes">Collected Notes</a></li></ul></section>')
 
+    cen = PUB.parent / f'vol{vol}' / 'contents_en.json'                       # the printed contents translated from the user's scan (volN/contents_src): it replaces the generated list
+    if cen.exists() and (PUB.parent / f'vol{vol}' / 'pubcfg.json').exists():
+        import volbook as VB
+        vcfg = json.loads((PUB.parent / f'vol{vol}' / 'pubcfg.json').read_text(encoding='utf8'))
+        fe = {'contents': {'heading': ['॥ Śrīḥ ॥', 'Contents of the Volume of the Ṛgveda-saṃhitā']}}
+        toc = [VB.contents_en_html(vcfg, fe, [it[1] for it in suk], anchors=set())]
+        print(f'contents: the translated printed contents of the edition ({len(toc[0])} chars) replaces the generated list')
     res = [x for _, b in notes for x in voice.residual(b)]
     if res: print('FIRST-PERSON RESIDUAL:', len(res), res[:5])
     doc = f'''<!doctype html><html lang="en"><head><meta charset="utf-8">

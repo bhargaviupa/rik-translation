@@ -87,3 +87,28 @@ p.rik-title { text-align: center; font-weight: 700; margin: 1em 0 .4em; }
 p.rik-title { break-after: avoid; page-break-after: avoid; }   /* a title is never left alone at the foot of a page (Dec 2 2026) */
 ul.wm { list-style: none; margin: 0 0 .8em; padding: 0; }
 ul.wm li { margin: 0 0 .25em 1.2em; text-indent: -1.2em; text-align: left; }
+ul.gr { list-style: none; margin: 0 0 .8em; padding: 0; }
+ul.gr li { margin: 0 0 .35em 1.2em; text-indent: -1.2em; text-align: left; }
+
+/* A4 rules 34-36 (user, Dec 6 2026): the uniform Ṛk and sūkta opening (publish/rikprint.py; mock docs/design/rik/design.css).  Scoped to .rk / .sk-open;
+   the old blockquote.samhita / span.ak letter-spacing does not apply inside .rk (the builders' spans are taken off by rikprint). */
+.sk-open { text-align: center; margin: .25in 0 .3in; break-inside: avoid; }
+.sk-open .sk-part { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 10.5pt; line-height: 1.5; }
+.sk-open .sk-part.en { font-family: "Noto Serif", serif; font-size: 8pt; font-style: italic; color: #555; margin: .02in 0 .12in; line-height: 1.4; }
+.sk-open .sk-box { display: table; margin: .06in auto .08in; text-align: left; font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; font-size: 10.5pt; line-height: 1.55; }
+.sk-open .sk-box .l2 { padding-left: .38in; }
+.sk-open .sk-box .en3 { font-family: "Noto Serif", serif; font-size: 9pt; }
+.sk-open::after { content: "❖"; display: block; color: #888; margin-top: .14in; font-size: 11pt; }
+.rk h4.rk-no { text-align: center; font-size: 12pt; font-weight: 400; font-style: normal; letter-spacing: .2em; margin: .3in 0 .12in; break-after: avoid; page-break-after: avoid; }
+.rk h4.rk-no::before { content: ""; display: block; width: .9in; border-top: .6pt solid #888; margin: 0 auto .1in; }
+.rk .rk-sec { margin: 0 0 .1in; }
+.rk p.rk-title { font-size: 7.8pt; letter-spacing: .16em; text-transform: uppercase; color: #666; margin: .16in 0 .05in; font-weight: 400; text-align: left; break-after: avoid; page-break-after: avoid; }
+.rk.intro .rk-sec:first-child p.rk-title { margin-top: 0; }
+.rk p.rk-sub { font-size: 8.4pt; font-style: italic; color: #555; margin: .1in 0 .03in; text-align: left; break-after: avoid; page-break-after: avoid; }
+.rk .dev, .rk .tr { border-left: 1.4pt solid #c9b25a; padding-left: .14in; margin: 0; text-align: left; hyphens: none; letter-spacing: 0; word-spacing: normal; }
+.rk .dev { font-family: "Lohit Devanagari", "Noto Serif Devanagari", serif; }
+.rk .dev.sam { font-size: 12.5pt; line-height: 1.75; } .rk .dev.pad { font-size: 10.8pt; line-height: 1.7; } .rk .dev.bh { font-size: 10pt; line-height: 1.65; }
+.rk .tr { font-style: italic; font-size: 8.4pt; line-height: 1.5; color: #444; border-left-color: #e3d9b0; margin-bottom: .07in; }
+.rk .pr { text-align: justify; hyphens: auto; line-height: 1.5; margin: 0 0 .08in; }
+.rk ul.wm, .rk ul.gr { list-style: none; margin: 0; padding: 0; } .rk ul.wm li, .rk ul.gr li { margin: 0 0 .22em 1.2em; text-indent: -1.2em; text-align: left; }
+.rk .ak { letter-spacing: 0; word-spacing: normal; }

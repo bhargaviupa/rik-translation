@@ -1,19 +1,142 @@
 # Volume 4 cleaning audit
 
 - **removed (draft header / contents table)** (draft line 1): # Rigveda Samhita — Volume 4 (English Translation)
-- **removed (draft header / contents table)** (draft line 3): **Source:** `Rig_Vol4.pdf` (622 PDF pages, scanned) — *Ṛgveda-saṃhitā, Sāyaṇa-bhāṣya-sahitā* with Kannada rendering, **Bhāga (Part) 4** ("the Third Adhyāya of the First Aṣṭaka", as the title page reads): Maṇḍala 1, **Sūktas 33–46**, transla…
-- **removed (draft header / contents table)** (draft line 5): **Relation to earlier volumes:** a direct continuation of Volume 3 (`Rigveda_Samhita_Vol3_English_Translation.md`, Sūktas 20–32, Second Adhyāya). All conventions of Volumes 1–3 carry over unchanged (see `CLAUDE.md`): every Sanskrit citation…
-- **removed (draft header / contents table)** (draft line 7): **Page numbering:** printed page 1 = PDF page 15, i.e. **printed page = PDF page − 14** (checked on PDF 16 = printed 2, PDF 20 = printed 6, PDF 24 = printed 10). This differs from Volume 3 (offset 15). PDF pp. 1–14 are front matter: Kannada…
-- **removed (draft header / contents table)** (draft line 9): **Table of contents (as read from PDF pp. 11–14; page numbers are the printed Kannada numerals, read at 100 dpi — treat as approximate):**
-- **removed (draft header / contents table)** (draft line 11): | Sūkta | Opening words (as printed) | First printed page | |---|---|---| | 33 | *etāyāmopa* | 1 | | 34 | *triś cin no adya* | 71 | | 35 | *hvayāmy agnim* | 131 | | 36 | *pra vo yahvam* | 177 | | 37 | *krīḍaṃ vaḥ śardhaḥ* | 251 | | 38 | *ka…
-- **removed (draft header / contents table)** (draft line 28): *(The sūkta numbers were read from small Kannada numerals; 33–46 is fourteen sūktas and agrees with the title page's volume range as far as it can be read. Sūkta 46's opening words are as read from a low-resolution contents page: "ಏಷೋ ಉಷಾ" …
-- **removed (draft header / contents table)** (draft line 30): ---
-- **converted to note (correction)** (draft line 8414): **Correction to the heading of Sūkta 43 above (made now that Riks 3 and 5 have been read).** The ṛk *yathā no mitro varuṇaḥ* (whose deity the anuvāda calls Mitra–Varuṇa) is **Rik 3**, not Rik 5; this agrees with the Anukramaṇikā's "*tṛtīyā …
-- **removed (next-sūkta / next-batch working remark)** (draft line 9782): **Beginning of Sūkta 45 (identification only, not translated here).** Below the closing note, on the same leaf (p. 540 = PDF 554), stands the large title "*nalavattaidaneya sūktavu*" ("the forty-fifth sūkta") and a Sanskrit introduction beg…
-- **removed (next-sūkta / next-batch working remark)** (draft line 10512): **Beginning of Sūkta 46 (identification only, not translated here).** Below the closing note, on the same leaf (p. 571 = PDF 585), stands the large title "*nalavattāraneya sūktavu*" ("the forty-sixth sūkta") and a Sanskrit introduction read…
-- **removed (closing summary / progress / open flags)** (draft line 11353): **Summary of Volume 4 (my note).** Volume 4 (Sūktas 33–46, printed pp. 1–608 = PDF 15–622, the Third Adhyāya of the First Aṣṭaka) is complete in this file: fourteen sūktas, 173 Riks [33: 15; 34: 12; 35: 11; 36: 20; 37: 15; 38: 15; 39: 10; 4…
-- **removed (closing summary / progress / open flags)** (draft line 11355): ---
-- **removed (closing summary / progress / open flags)** (draft line 11357): ---
-- **removed (closing summary / progress / open flags)** (draft line 11359): ---
-- **removed (closing summary / progress / open flags)** (draft line 11361): **Progress note — Volume 4: COMPLETE. Sūktas 33–46 (the Third Adhyāya of the First Aṣṭaka) are all translated; printed pp. 1–608 = PDF 15–622, the last page of the PDF, which ends with the Sanskrit colophon and the Kannada closing sentences…
-- **removed (closing summary / progress / open flags)** (draft line 11363): **Next task:** none in Volume 4. Volume 5 has not been started. A source file `Rig_Vol5.pdf` (and `Rig_Vol6.pdf`, and two Volume 1 PDFs) has been added to the repository by the user, but per CLAUDE.md "Starting the next volume" the basics m…
+- **removed (draft header / contents table)** (draft line 3): ## Preface (Pīṭhike)
+- **removed (draft header / contents table)** (draft line 5): Part 1 of the Ṛgveda Saṃhitā. Although we have already touched on the subject of the seers (ṛṣis) of the Ṛgveda in the introductory section, we wish to say a few things on that subject here. Kātyāyana, in his Sarvānukramaṇī, has given the e…
+- **removed (draft header / contents table)** (draft line 7): Āśvalāyana, in the Tarpaṇa chapter of his Gṛhyasūtra (3-4), gives briefly a list of the principal seers of the Ṛgveda. In it:
+- **removed (draft header / contents table)** (draft line 9): "Now the seers: (1) the Śatarcins, (2) the Mādhyamas, (3) Gṛtsamada, (4) Viśvāmitra, (5) Nāmadeva, (6) Atri, (7) Bharadvāja, (8) Vasiṣṭha, (9) the Pragāthas, (10) the Pāvamānyas, (11) the Kṣudrasūktas, (12) the Mahāsūktas"
+- **removed (draft header / contents table)** (draft line 11): — these are the divisions. Taking up this very list, Ṣaḍguruśiṣya, the commentator on Kātyāyana, discusses it. According to his discussion, all the seers of the first maṇḍala must be called Śatarcins; the seers of maṇḍalas 2 to 9, Mādhyamas…
+- **removed (draft header / contents table)** (draft line 13): It is the opinion of Western scholars that the whole of the eighth maṇḍala is not the work of a single family. In Āśvalāyana's view this whole maṇḍala is to be understood as belonging to the Kāṇva line. There is some proper reason for both …
+- **removed (draft header / contents table)** (draft line 15): ### Printed p. ii
+- **removed (draft header / contents table)** (draft line 17): Since all the seers of the ninth maṇḍala are the authors of the Pavamāna sūktas, they are all together known as Pāvamānis. All of these are seers of the other maṇḍalas themselves; there are no other, new ones. The sūktas of these seers, add…
+- **removed (draft header / contents table)** (draft line 19): A division made in this way can be regarded only from a rough point of view; there is no such exact rule in assigning every maṇḍala to its own family. For example, the sūktas of Madhucchandas Vaiśvāmitra, which could belong to the third maṇ…
+- **removed (draft header / contents table)** (draft line 21): In the group of seers of the tenth maṇḍala there are many royal seers (rājarṣis), beginning with Kavaṣa Ailūṣa; there are Vaiśyas named Vatsarpi and Bhalandana; a woman named Apālā, the daughter of Atri; and a seer named Ūrdhvagrāva who doe…
+- **removed (draft header / contents table)** (draft line 23): For some sūktas the names of the authors have probably been forgotten. In such cases some imagined authors can also be seen. For example, Nārāyaṇa as author of the Puruṣasūkta, Vena as author of the sūkta Ṛ. Saṃ. 10-103; and similarly for s…
+- **removed (draft header / contents table)** (draft line 25): ### Printed p. iii
+- **removed (draft header / contents table)** (draft line 27): is to be followed, then even the sūkta containing the dialogue of Urvaśī and Purūravas would have to be called their work. But to say that they are the authors of that sūkta is not correct from the Western point of view.
+- **removed (draft header / contents table)** (draft line 29): In many cases, from the names of seers found in the respective sūktas, one must say that those sūktas are works of those seers' descendants. According to some books, only four gotras, (1) Bhṛgu, (2) Aṅgirasa, (3) Vasiṣṭha and (4) Kāśyapa, a…
+- **removed (draft header / contents table)** (draft line 31): The commentator Ṣaḍguruśiṣya, citing from the Purāṇas and from the Bṛhaddevatā the life stories of some seers, describes their charm. As described in the Ṛgveda itself, it is known that the seers Vasiṣṭha and Agastya were born of Mitra and …
+- **removed (draft header / contents table)** (draft line 33): In sūkta 9-67 of the Ṛgveda Saṃhitā there is a peculiarity. It has 32 ṛks. It is understood that the first three are the work of Bharadvāja, then three of Kāśyapa, and likewise each following three ṛks are the work of Gautama, Atri, Viśvāmi…
+- **removed (draft header / contents table)** (draft line 35): To publish such a Ṛgveda Saṃhitā, extremely ancient, extremely profound, extremely vast, and the basis of all the śāstras, in simple Kannada together with a critical translation is not an easy task. Even so, with the lofty aim that through …
+- **removed (draft header / contents table)** (draft line 37): ### Printed p. iv
+- **removed (draft header / contents table)** (draft line 39): lord of ours, to his family, to the princess (who bears the name of Gāyatrī, the mantra regarded as the foremost among the Vedic mantras), and to the whole multitude of subjects, I pray that Sarveśvara, the Veda-Puruṣa, may graciously besto…
+- **removed (draft header / contents table)** (draft line 41): Mysore, Virodhi year, Aśvayuja Śuddha Pūrṇimā, Thursday, 6-10-1949
+- **removed (draft header / contents table)** (draft line 45): Translator H. P. Venkata Rao, Court Mahāvidvān
+- **removed (draft header / contents table)** (draft line 50): **Source:** `Rig_Vol4.pdf` (622 PDF pages, scanned) — *Ṛgveda-saṃhitā, Sāyaṇa-bhāṣya-sahitā* with Kannada rendering, **Bhāga (Part) 4** ("the Third Adhyāya of the First Aṣṭaka", as the title page reads): Maṇḍala 1, **Sūktas 33–46**, transla…
+- **removed (draft header / contents table)** (draft line 52): **Relation to earlier volumes:** a direct continuation of Volume 3 (`Rigveda_Samhita_Vol3_English_Translation.md`, Sūktas 20–32, Second Adhyāya). All conventions of Volumes 1–3 carry over unchanged (see `CLAUDE.md`): every Sanskrit citation…
+- **removed (draft header / contents table)** (draft line 54): **Page numbering:** printed page 1 = PDF page 15, i.e. **printed page = PDF page − 14** (checked on PDF 16 = printed 2, PDF 20 = printed 6, PDF 24 = printed 10). This differs from Volume 3 (offset 15). PDF pp. 1–14 are front matter: Kannada…
+- **removed (draft header / contents table)** (draft line 56): **Table of contents (as read from PDF pp. 11–14; page numbers are the printed Kannada numerals, read at 100 dpi — treat as approximate):**
+- **removed (draft header / contents table)** (draft line 58): | Sūkta | Opening words (as printed) | First printed page | |---|---|---| | 33 | *etāyāmopa* | 1 | | 34 | *triś cin no adya* | 71 | | 35 | *hvayāmy agnim* | 131 | | 36 | *pra vo yahvam* | 177 | | 37 | *krīḍaṃ vaḥ śardhaḥ* | 251 | | 38 | *ka…
+- **removed (draft header / contents table)** (draft line 75): *(The sūkta numbers were read from small Kannada numerals; 33–46 is fourteen sūktas and agrees with the title page's volume range as far as it can be read. Sūkta 46's opening words are as read from a low-resolution contents page: "ಏಷೋ ಉಷಾ" …
+- **removed (draft header / contents table)** (draft line 77): ## Table of Contents
+- **removed (draft header / contents table)** (draft line 79): ### The Third Adhyāya of the First Aṣṭaka.
+- **removed (draft header / contents table)** (draft line 81): **33 — The thirty-third sūkta, beginning ⟦ಏತಾಯಾಮೋಪ⟧** — p. 1
+- **removed (draft header / contents table)** (draft line 83): The application (viniyoga) of the sūkta. — p. 1
+- **removed (draft header / contents table)** (draft line 85): The seer, deity and metres. — p. 2
+- **removed (draft header / contents table)** (draft line 87): The followers of Vṛtra called Sanakas. — p. 19
+- **removed (draft header / contents table)** (draft line 89): Explanation of the words ⟦ನವಗ್ವ⟧ and ⟦ದಶಗ್ವ⟧. — p. 29
+- **removed (draft header / contents table)** (draft line 91): Explanation of the word ⟦ಸಧ್ರೀಚೀನ⟧. — p. 48
+- **removed (draft header / contents table)** (draft line 93): Explanation of the word ⟦ಇಲೀಬಿಲಸ್ಯ⟧. — p. 53
+- **removed (draft header / contents table)** (draft line 95): The subject of the seer Kutsa. — p. 62
+- **removed (draft header / contents table)** (draft line 97): The subject of the seers Daśadyu and Śvaitreya. — p. 64
+- **removed (draft header / contents table)** (draft line 99): **34 — The thirty-fourth sūkta, beginning ⟦ತ್ರಿಶ್ಚಿನ್ನೋ ಅದ್ಯ⟧** — p. 71
+- **removed (draft header / contents table)** (draft line 101): The application (viniyoga) of the sūkta. — p. 71
+- **removed (draft header / contents table)** (draft line 103): The seer, deity and metres. — p. 72
+- **removed (draft header / contents table)** (draft line 105): Discussion of the Aśvin deities, etc. — p. 75
+- **removed (draft header / contents table)** (draft line 107): Explanation of the meaning of the word ⟦ಸೋಮ⟧, and the subject of the woman called Venā. — p. 83
+- **removed (draft header / contents table)** (draft line 109): Discussion of the daughter of the Sun. — p. 94
+- **removed (draft header / contents table)** (draft line 111): The meaning of the word ⟦ತ್ರಿಧಾತು⟧, etc. — p. 99
+- **removed (draft header / contents table)** (draft line 113): The meaning of the word ⟦ನಾಸತ್ಯ⟧. — p. 105
+- **removed (draft header / contents table)** (draft line 115): Explanation of the meaning of the words ⟦ಸಪ್ತಮಾತೃ⟧, ⟦ದಿವಃ⟧ and other words, etc. — p. 110
+- **removed (draft header / contents table)** (draft line 117): The form of the chariot of the Aśvin deities. — p. 114
+- **removed (draft header / contents table)** (draft line 119): The thirty-three deities. — p. 123
+- **removed (draft header / contents table)** (draft line 121): **35 — The thirty-fifth sūkta, beginning ⟦ಹ್ವಯಾಮ್ಯಗ್ನಿಂ⟧** — p. 131
+- **removed (draft header / contents table)** (draft line 123): The application (viniyoga) of the sūkta. — p. 131
+- **removed (draft header / contents table)** (draft line 125): The seer, deity and metres. — p. 132
+- **removed (draft header / contents table)** (draft line 127): Description of the Sun's chariot, etc. — p. 144
+- **removed (draft header / contents table)** (draft line 129): Explanation of the word ⟦ಯಾತುಧಾನ⟧. — p. 170
+- **removed (draft header / contents table)** (draft line 131): **36 — The thirty-sixth sūkta, beginning ⟦ಪ್ರ ವೋ ಯಹ್ವಂ⟧** — p. 177
+- **removed (draft header / contents table)** (draft line 133): The application (viniyoga) of the sūkta. — p. 177
+- **removed (draft header / contents table)** (draft line 135): The seer, deity and metres. — p. 178
+- **removed (draft header / contents table)** (draft line 137): The subject of the seer Medhyātithi. — p. 213
+- **removed (draft header / contents table)** (draft line 139): The subject of the king Turvaśa. — p. 240
+- **removed (draft header / contents table)** (draft line 141): The subject of Navavāstu, Bṛhadratha and Turvīti. — p. 243
+- **removed (draft header / contents table)** (draft line 143): **37 — The thirty-seventh sūkta, beginning ⟦ಕ್ರೀಳಂ ವಃ ಶರ್ಧ⟧** — p. 251
+- **removed (draft header / contents table)** (draft line 145): The application (viniyoga) of the sūkta. — p. 251
+- **removed (draft header / contents table)** (draft line 147): The seer, deity and metres. — p. 252
+- **removed (draft header / contents table)** (draft line 149): The subject of the Marut deities. — p. 253
+- **removed (draft header / contents table)** (draft line 151): Explanation of the word ⟦ಪೃಷತೀ⟧. — p. 258
+- **removed (draft header / contents table)** (draft line 153): **38 — The thirty-eighth sūkta, beginning ⟦ಕದ್ಧ ನೂನಂ⟧** — p. 292
+- **removed (draft header / contents table)** (draft line 155): The application (viniyoga) of the sūkta. — p. 292
+- **removed (draft header / contents table)** (draft line 157): The seer, deity and metres. — p. 293
+- **removed (draft header / contents table)** (draft line 159): Explanation of the meaning of the Ṛks, etc. — p. 294
+- **removed (draft header / contents table)** (draft line 161): **39 — The thirty-ninth sūkta, beginning ⟦ಪ್ರಯದಿತ್ಥಾ⟧** — p. 339
+- **removed (draft header / contents table)** (draft line 163): The translation (anuvāda) of the sūkta. — p. 339
+- **removed (draft header / contents table)** (draft line 165): The seer, deity and metres. — p. 340
+- **removed (draft header / contents table)** (draft line 167): Explanation of the meaning of the Ṛks, etc. — p. 341
+- **removed (draft header / contents table)** (draft line 169): **40 — The fortieth sūkta, beginning ⟦ಉತ್ತಿಷ್ಠ ಬ್ರಹ್ಮಣಸ್ಪತೇ⟧** — p. 376
+- **removed (draft header / contents table)** (draft line 171): The application (viniyoga) of the sūkta. — p. 376
+- **removed (draft header / contents table)** (draft line 173): The seer, deity and metres. — p. 377
+- **removed (draft header / contents table)** (draft line 175): The subject of Brahmaṇaspati. — p. 379
+- **removed (draft header / contents table)** (draft line 177): The application (viniyoga) and explanation of the meaning of the Ṛk ⟦ಪ್ರೈತು ಬ್ರಹ್ಮಣಸ್ಪತಿಃ⟧. — p. 387
+- **removed (draft header / contents table)** (draft line 179): The subject of Mitra and Varuṇa. — p. 395
+- **removed (draft header / contents table)** (draft line 181): **41 — The forty-first sūkta, beginning ⟦ಯಂ ರಕ್ಷಂತಿ⟧** — p. 410
+- **removed (draft header / contents table)** (draft line 183): The application (viniyoga) of the sūkta, and its seer, deity and metres. — p. 410
+- **removed (draft header / contents table)** (draft line 185): Explanation of the meaning of the Ṛks, etc. — p. 411
+- **removed (draft header / contents table)** (draft line 187): **42 — The forty-second sūkta, beginning ⟦ಸಂಪೂಷನ್⟧** — p. 433
+- **removed (draft header / contents table)** (draft line 189): The application (viniyoga) of the sūkta, and its seer, deity and metres. — p. 433
+- **removed (draft header / contents table)** (draft line 191): The subject of the deity Pūṣan. — p. 437
+- **removed (draft header / contents table)** (draft line 193): Explanation of the meaning, etc. — p. 438
+- **removed (draft header / contents table)** (draft line 195): **43 — The forty-third sūkta, beginning ⟦ಕದ್ರುದ್ರಾಯ⟧** — p. 465
+- **removed (draft header / contents table)** (draft line 197): The application (viniyoga) of the sūkta, and its seer, deity and metres. — p. 465
+- **removed (draft header / contents table)** (draft line 199): The derivation of the word ⟦ರುದ್ರ⟧, and explanation of its meaning. — p. 467
+- **removed (draft header / contents table)** (draft line 201): The subject of Śaṃyu, the son of Bṛhaspati. — p. 477
+- **removed (draft header / contents table)** (draft line 203): **44 — The forty-fourth sūkta, beginning ⟦ಅಗ್ನೇ ವಿವಸ್ವತ್⟧** — p. 493
+- **removed (draft header / contents table)** (draft line 205): The application (viniyoga) of the sūkta. — p. 493
+- **removed (draft header / contents table)** (draft line 207): The seer, deity and metres. — p. 494
+- **removed (draft header / contents table)** (draft line 209): The derivation of the word ⟦ಜಾತವೇದಃ⟧. — p. 496
+- **removed (draft header / contents table)** (draft line 211): The subject of the seer Praskaṇva. — p. 514
+- **removed (draft header / contents table)** (draft line 213): Explanation of the word ⟦ಪುರೋಹಿತ⟧. — p. 526
+- **removed (draft header / contents table)** (draft line 215): Explanation of the meaning of the word ⟦ಅಗ್ನಿಜಿಹ್ವ⟧. — p. 539
+- **removed (draft header / contents table)** (draft line 217): **45 — The forty-fifth sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ವಸೂನ್⟧** — p. 541
+- **removed (draft header / contents table)** (draft line 219): The application (viniyoga) of the sūkta, and its seer, deity and metres. — p. 541
+- **removed (draft header / contents table)** (draft line 221): The subject of the Vasus, Rudras and Ādityas. — p. 543
+- **removed (draft header / contents table)** (draft line 223): Discussion of Manu. — p. 545
+- **removed (draft header / contents table)** (draft line 225): The subject of the seer Priyamedha. — p. 551
+- **removed (draft header / contents table)** (draft line 227): The subject of the seers Atri, Virūpa and Aṅgirāḥ. — p. 552
+- **removed (draft header / contents table)** (draft line 229): Explanation of the word ⟦ಸಹಸ್ಕೃತ⟧. — p. 566
+- **removed (draft header / contents table)** (draft line 231): **46 — The forty-sixth sūkta, beginning ⟦ಏಷೋ ಉಷಾ⟧** — p. 571
+- **removed (draft header / contents table)** (draft line 233): The application (viniyoga) of the sūkta. — p. 571
+- **removed (draft header / contents table)** (draft line 235): The seer, deity and metres. — p. 572
+- **removed (draft header / contents table)** (draft line 237): Explanation of the meaning of the Ṛks, etc. — p. 573
+- **removed (draft header / contents table)** (draft line 239): ---
+- **removed (draft header / contents table)** (draft line 241): ## Preface (Pīṭhike)
+- **removed (draft header / contents table)** (draft line 243): Part 1 of the Ṛgveda Saṃhitā. Although we have already touched on the subject of the seers (ṛṣis) of the Ṛgveda in the introductory section, we wish to say a few things on that subject here. Kātyāyana, in his Sarvānukramaṇī, has given the e…
+- **removed (draft header / contents table)** (draft line 245): Āśvalāyana, in the Tarpaṇa chapter of his Gṛhyasūtra (3-4), gives briefly a list of the principal seers of the Ṛgveda. In it:
+- **removed (draft header / contents table)** (draft line 247): "Now the seers: (1) the Śatarcins, (2) the Mādhyamas, (3) Gṛtsamada, (4) Viśvāmitra, (5) Nāmadeva, (6) Atri, (7) Bharadvāja, (8) Vasiṣṭha, (9) the Pragāthas, (10) the Pāvamānyas, (11) the Kṣudrasūktas, (12) the Mahāsūktas"
+- **removed (draft header / contents table)** (draft line 249): — these are the divisions. Taking up this very list, Ṣaḍguruśiṣya, the commentator on Kātyāyana, discusses it. According to his discussion, all the seers of the first maṇḍala must be called Śatarcins; the seers of maṇḍalas 2 to 9, Mādhyamas…
+- **removed (draft header / contents table)** (draft line 251): It is the opinion of Western scholars that the whole of the eighth maṇḍala is not the work of a single family. In Āśvalāyana's view this whole maṇḍala is to be understood as belonging to the Kāṇva line. There is some proper reason for both …
+- **removed (draft header / contents table)** (draft line 253): ### Printed p. ii
+- **removed (draft header / contents table)** (draft line 255): Since all the seers of the ninth maṇḍala are the authors of the Pavamāna sūktas, they are all together known as Pāvamānis. All of these are seers of the other maṇḍalas themselves; there are no other, new ones. The sūktas of these seers, add…
+- **removed (draft header / contents table)** (draft line 257): A division made in this way can be regarded only from a rough point of view; there is no such exact rule in assigning every maṇḍala to its own family. For example, the sūktas of Madhucchandas Vaiśvāmitra, which could belong to the third maṇ…
+- **removed (draft header / contents table)** (draft line 259): In the group of seers of the tenth maṇḍala there are many royal seers (rājarṣis), beginning with Kavaṣa Ailūṣa; there are Vaiśyas named Vatsarpi and Bhalandana; a woman named Apālā, the daughter of Atri; and a seer named Ūrdhvagrāva who doe…
+- **removed (draft header / contents table)** (draft line 261): For some sūktas the names of the authors have probably been forgotten. In such cases some imagined authors can also be seen. For example, Nārāyaṇa as author of the Puruṣasūkta, Vena as author of the sūkta Ṛ. Saṃ. 10-103; and similarly for s…
+- **removed (draft header / contents table)** (draft line 263): ### Printed p. iii
+- **removed (draft header / contents table)** (draft line 265): is to be followed, then even the sūkta containing the dialogue of Urvaśī and Purūravas would have to be called their work. But to say that they are the authors of that sūkta is not correct from the Western point of view.
+- **removed (draft header / contents table)** (draft line 267): In many cases, from the names of seers found in the respective sūktas, one must say that those sūktas are works of those seers' descendants. According to some books, only four gotras, (1) Bhṛgu, (2) Aṅgirasa, (3) Vasiṣṭha and (4) Kāśyapa, a…
+- **removed (draft header / contents table)** (draft line 269): The commentator Ṣaḍguruśiṣya, citing from the Purāṇas and from the Bṛhaddevatā the life stories of some seers, describes their charm. As described in the Ṛgveda itself, it is known that the seers Vasiṣṭha and Agastya were born of Mitra and …
+- **removed (draft header / contents table)** (draft line 271): In sūkta 9-67 of the Ṛgveda Saṃhitā there is a peculiarity. It has 32 ṛks. It is understood that the first three are the work of Bharadvāja, then three of Kāśyapa, and likewise each following three ṛks are the work of Gautama, Atri, Viśvāmi…
+- **removed (draft header / contents table)** (draft line 273): To publish such a Ṛgveda Saṃhitā, extremely ancient, extremely profound, extremely vast, and the basis of all the śāstras, in simple Kannada together with a critical translation is not an easy task. Even so, with the lofty aim that through …
+- **removed (draft header / contents table)** (draft line 275): ### Printed p. iv
+- **removed (draft header / contents table)** (draft line 277): lord of ours, to his family, to the princess (who bears the name of Gāyatrī, the mantra regarded as the foremost among the Vedic mantras), and to the whole multitude of subjects, I pray that Sarveśvara, the Veda-Puruṣa, may graciously besto…
+- **removed (draft header / contents table)** (draft line 279): Mysore, Virodhi year, Aśvayuja Śuddha Pūrṇimā, Thursday, 6-10-1949
+- **removed (draft header / contents table)** (draft line 283): Translator H. P. Venkata Rao, Court Mahāvidvān
+- **converted to note (correction)** (draft line 8669): **Correction to the heading of Sūkta 43 above (made now that Riks 3 and 5 have been read).** The ṛk *yathā no mitro varuṇaḥ* (whose deity the anuvāda calls Mitra–Varuṇa) is **Rik 3**, not Rik 5; this agrees with the Anukramaṇikā's "*tṛtīyā …
+- **removed (next-sūkta / next-batch working remark)** (draft line 10037): **Beginning of Sūkta 45 (identification only, not translated here).** Below the closing note, on the same leaf (p. 540 = PDF 554), stands the large title "*nalavattaidaneya sūktavu*" ("the forty-fifth sūkta") and a Sanskrit introduction beg…
+- **removed (next-sūkta / next-batch working remark)** (draft line 10767): **Beginning of Sūkta 46 (identification only, not translated here).** Below the closing note, on the same leaf (p. 571 = PDF 585), stands the large title "*nalavattāraneya sūktavu*" ("the forty-sixth sūkta") and a Sanskrit introduction read…
+- **removed (closing summary / progress / open flags)** (draft line 11608): **Summary of Volume 4 (my note).** Volume 4 (Sūktas 33–46, printed pp. 1–608 = PDF 15–622, the Third Adhyāya of the First Aṣṭaka) is complete in this file: fourteen sūktas, 173 Riks [33: 15; 34: 12; 35: 11; 36: 20; 37: 15; 38: 15; 39: 10; 4…
+- **removed (closing summary / progress / open flags)** (draft line 11610): ---
+- **removed (closing summary / progress / open flags)** (draft line 11612): ---
+- **removed (closing summary / progress / open flags)** (draft line 11614): ---
+- **removed (closing summary / progress / open flags)** (draft line 11616): **Progress note — Volume 4: COMPLETE. Sūktas 33–46 (the Third Adhyāya of the First Aṣṭaka) are all translated; printed pp. 1–608 = PDF 15–622, the last page of the PDF, which ends with the Sanskrit colophon and the Kannada closing sentences…
+- **removed (closing summary / progress / open flags)** (draft line 11618): **Next task:** none in Volume 4. Volume 5 has not been started. A source file `Rig_Vol5.pdf` (and `Rig_Vol6.pdf`, and two Volume 1 PDFs) has been added to the repository by the user, but per CLAUDE.md "Starting the next volume" the basics m…

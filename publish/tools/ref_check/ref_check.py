@@ -11,12 +11,13 @@ import argparse, json, os, re, sys, unicodedata
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "translit"))
-from add_iast import deva_to_iast          # repo's Devanagari -> IAST
+from add_iast import deva_to_iast, nasal_class          # repo's Devanagari -> IAST
 from rapidfuzz import fuzz
 
 DEV = re.compile(r"[ऀ-ॿ]")
 
 def fold(text):
+    text = nasal_class(text)          # A4 rule 36: IAST ṃ before a stop is the nasal of its class on both sides
     """Loose skeleton: Latin letters only, diacritics stripped. Returns (folded, idx) idx[i]=position in text."""
     out, idx = [], []
     for i, ch in enumerate(text):

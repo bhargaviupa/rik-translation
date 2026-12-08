@@ -490,36 +490,11 @@ The nature and greatness of the stomas, etc. — p. 697
 
 ---
 
-## Sūkta 122 — *pra vaḥ pāntam* (printed pp. 1–70)
+## Sūkta 122 (Maṇḍala 1)
 
 ### Printed p. 1  (PDF 22) — title page of the Second Aṣṭaka
 
 *(Ornament: Oṃ in a sun-disc.)*
-
-**॥ श्रीः ॥ ॥ श्री गणाधिपतये नमः ॥** — *Śrīḥ. Śrī Gaṇādhipataye namaḥ* — "Prosperity. Salutation to Śrī Gaṇādhipati."
-
-> वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
-> यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥
-> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
-> प्रक्रिया प्रथमे काण्डे साकल्येनोपवर्णिता ।
-> अत ऊर्ध्वं तनी ज्ञेया स्मर्यते च क्वचित्क्वचित् ॥
-> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
-> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
-
-> *vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame |*
-> *yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanam ‖*
-> *yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat |*
-> *nirmame tamahaṃ vande vidyātīrthamaheśvaram ‖*
-> *prakriyā prathame kāṇḍe sākalyenopavarṇitā |*
-> *ata ūrdhvaṃ tanī jñeyā smaryate ca kvacitkvacit ‖*
-> *vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ |*
-> *tasmātsarvaprayatnena vedameva sadā japet ‖*
-
-"I bow to Gajānana, bowing to whom, at the beginning of all undertakings, the gods headed by Vāgīśa (Brahmā) are fulfilled." / "I praise Vidyātīrtha-Maheśvara, whose breath is the Vedas and who made the whole world out of the Vedas." / "The grammatical process (*prakriyā*) was described completely in the first Kāṇḍa (the First Aṣṭaka); henceforth it is to be known [the printed word after *ūrdhvaṃ* reads *ta?nī*, not *tu*; the sense of this pāda is therefore uncertain, `[?]`] and is recalled here and there." / "The Veda is Śiva, Śiva is the Veda, one who studies the Veda is Sadāśiva; therefore with all effort one should always recite the Veda alone." *(Sense mine and tentative; the third verse is the author's own note that the grammar notes of the First Aṣṭaka, which came at the end of each Ṛk, will now be given where they arise — compare the Kannada on p. 4 below.)*
-
-**सायणभाष्यसहिता ऋग्वेदसंहिता** — *Sāyaṇabhāṣyasahitā Ṛgvedasaṃhitā*. **भाग—१०** (Part 10).
-**॥ द्वितीयाष्टके प्रथमोऽध्यायः ॥** — *Dvitīyāṣṭake prathamo 'dhyāyaḥ*. Kannada: "The first Adhyāya in the Second Aṣṭaka. In the first Maṇḍala, the hundred-and-twenty-second Sūkta."
 
 **Kannada introduction (begins).** The Sūkta *pra vaḥ pāntam*, which begins in the first Adhyāya of the Second Aṣṭaka, and the four Sūktas after it (Sūktas 122–126) were seen by the seer Kakṣīvān, born to the seer Dīrghatamas in the woman named Uśik. The woman Uśik was a maidservant of the queen of the king of Kaliṅga; the king of Kaliṅga, desiring that a son should be born to him, sent his wife to the seer Dīrghatamas for union; and then the king's wife, not liking it, …
 
@@ -2121,7 +2096,7 @@ As to the chariot of Mitra and Varuṇa, whose form is mild to the eyes of the w
 
 **Colophon of the Sūkta (Kannada):** *illige nūra ippatteraḍane sūkta mugidudu* — "Here the hundred-and-twenty-second Sūkta ends."
 
-## Sūkta 123 — *pṛthū rathaḥ* (begins at the foot of printed p. 70; the contents table gives p. 71)
+## Sūkta 123 (Maṇḍala 1)
 
 **Heading (Kannada):** *nūra ippattamūraneya sūktavu* — "The hundred-and-twenty-third Sūkta."
 
@@ -3548,7 +3523,7 @@ Here ends the 123rd Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 124 — *uṣā ucchantī* (begins at the foot of printed p. 128)
+## Sūkta 124 (Maṇḍala 1)
 
 **ನೂರ ಇಪ್ಪತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು — Nūra ippattanālkaneya sūktavu** (the one hundred and twenty-fourth Sūkta).
 
@@ -5156,7 +5131,7 @@ Here ends the 124th Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 125 — *prātā ratnam* (begins at the foot of printed p. 187)
+## Sūkta 125 (Maṇḍala 1)
 
 **ನೂರ ಇಪ್ಪತ್ತೈದನೆಯ ಸೂಕ್ತವು — Nūra ippattaidaneya sūktavu** (the one hundred and twenty-fifth Sūkta).
 
@@ -6020,7 +5995,7 @@ Here ends the 125th Sūkta. *(Kannada closing line: "ನೂರ ಇಪ್ಪತ�
 
 ---
 
-## Sūkta 126 — *amandān stomān* (begins on printed p. 219)
+## Sūkta 126 (Maṇḍala 1)
 
 **ನೂರ ಇಪ್ಪತ್ತಾರನೆಯ ಸೂಕ್ತವು — Nūra ippattāraneya sūktavu** (the one hundred and twenty-sixth Sūkta).
 
@@ -6736,7 +6711,7 @@ Here ends the 126th Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 127 — *agniṃ hotāram* (begins at the head of printed p. 249; the Anuvāka 19 opens here)
+## Sūkta 127 (Maṇḍala 1)
 
 ### Printed p. 249  (PDF 270)
 
@@ -8456,7 +8431,7 @@ Here ends the 127th Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 128 — *ayaṃ jāyata* (begins on printed p. 321; Anuvāka 19, second Sūkta)
+## Sūkta 128 (Maṇḍala 1)
 
 ### Printed p. 321  (PDF 342, lower part)
 
@@ -9603,7 +9578,7 @@ Here ends the 128th Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 129 — *yaṃ tvaṃ ratham indra* (begins on printed p. 364; Anuvāka 19, third Sūkta)
+## Sūkta 129 (Maṇḍala 1)
 
 ### Printed p. 364 (continued; PDF 385, lower part)
 
@@ -10663,7 +10638,7 @@ Here ends the 129th Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 130 — *indra yāhy upa naḥ* (begins on printed p. 417; Anuvāka 19, fourth Sūkta)
+## Sūkta 130 (Maṇḍala 1)
 
 ### Printed p. 417  (PDF 438)
 
@@ -11666,7 +11641,7 @@ Here ends the 130th Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 131 — *indrāya hi dyaur asuro* (begins on printed p. 466; Anuvāka 19, fifth Sūkta)
+## Sūkta 131 (Maṇḍala 1)
 
 ### Printed p. 466 (continued; PDF 487, lower part)
 
@@ -12376,7 +12351,7 @@ Here ends the 131st Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 132 — *tvayā vayaṃ maghavan* (begins on printed p. 501; Anuvāka 19, sixth Sūkta)
+## Sūkta 132 (Maṇḍala 1)
 
 ### Printed p. 501 (continued; PDF 522, lower part)
 
@@ -12920,7 +12895,7 @@ The Niruktakāra reads the word *rāti* among the ten names of the acts of givin
 
 ***(ornamental rule)***
 
-#### Ṛk 6 — (the last)
+#### Ṛk 6
 
 **॥ संहितापाठः ॥**
 
@@ -13022,7 +12997,7 @@ Here ends the 132nd Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 133 — *ubhe punāmi* (begins on printed p. 534; Anuvāka 19, seventh and last Sūkta)
+## Sūkta 133 (Maṇḍala 1)
 
 ### Printed p. 534 (continued; PDF 555, lower part)
 
@@ -13709,7 +13684,7 @@ Here ends the 133rd Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 134 — *ā tvā juvo* (begins on printed p. 566; Anuvāka 20, first of six Sūktas)
+## Sūkta 134 (Maṇḍala 1)
 
 ### Printed p. 566  (PDF 587)
 
@@ -14729,7 +14704,7 @@ Here ends the 134th Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 135 — *stīrṇaṃ barhiḥ* (begins on printed p. 606; Anuvāka 20, second Sūkta)
+## Sūkta 135 (Maṇḍala 1)
 
 **ನೂರ ಮೂವತ್ತೈದನೆಯ ಸೂಕ್ತವು — Nūra mūvattaidaneya sūktavu** (the one hundred and thirty-fifth Sūkta).
 
@@ -16277,7 +16252,7 @@ Here ends the 135th Sūkta. *(Kannada closing line: "ಇಲ್ಲಿಗೆ ನ�
 
 ---
 
-## Sūkta 136 — *pra su jyeṣṭham* (begins on printed p. 664; Anuvāka 20, third Sūkta)
+## Sūkta 136 (Maṇḍala 1)
 
 **ನೂರ ಮೂವತ್ತಾರನೆಯ ಸೂಕ್ತವು — Nūra mūvattāraneya sūktavu** (the one hundred and thirty-sixth Sūkta).
 
