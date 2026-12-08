@@ -1286,4 +1286,128 @@ Its meaning is: before everything, that is, at the beginning of creation, a dark
 <!-- P3500424 -->
 It has been said that formerly this world did not exist. Then how did the origin of this world come about? When a thing is made, a maker who makes it is needed, a basic material for it is needed, and a cause for it is needed. For example, to make a pot there must be a potter who can make it. He is the maker. The basic material needed for it is clay. The cause is also needed. This being so, who is the maker for the work of making the world? The unmanifest Brahman himself is the maker. What is the basic material for making the world? The basic material is another substance (raw material) that existed before the finished article (finished article). Here, since only the Supreme Brahman exists and there is no other thing, with the help of what substance will Brahman, the maker, make the world? That is, Brahman has no need of a basic material (raw material) for creating the world. It is not necessary to him. Brahman himself, being of unmanifest nature, is transformed into the form of it, that is, into the world and other things. That is, Brahman is not different, and the world and the rest, which have the nature of being, are not different. Therefore it should be understood that a small part of the non-existent itself was transformed into the existent.
 
-**Progress note:** Done through PDF page 65
+<!-- done W0015 (PDF pp. 65-70) -->
+<!-- P3500425 -->
+तम आसीत् तमसा गूळ्हं अग्रे अप्रकेतं (*tama āsīt tamasā gūḷhaṃ agre apraketaṃ*) "There was darkness, hidden by darkness, in the beginning, unrecognizable"--before creation there was no world and the rest. But because there was no world it does not mean that the existent, the original cause of it, did not exist; the non-existent was transformed into the existent, and that became the original cause of the world and the rest. Before this came about, in the state of dissolution, everything was full of darkness. It was not possible to see or know anything. Everything was watery, like the water that spreads everywhere in the sea, or was covered with a darkness as dense as water. This very state is described in the Shruti and other texts by sentences such as आपो वा इदमग्रे सलिलमासीत् (*āpo vā idamagre salilamāsīt*) "In the beginning this was water, a flood". Here the commentator has given another meaning for the word tamas: आत्मतत्त्वस्थावरकत्वान्मायोपरसंज्ञं भावरूपाज्ञानमत्र तम इत्युच्यते (*ātmatattvasthāvarakatvānmāyoparasañjñaṃ bhāvarūpājñānamatra tama ityucyate*) "Because it covers the principle of the self, the positive ignorance, which has maya as another name, is here called darkness." तेन तमसा निगूढं संवृतं कारणभूतेन तेनाच्छादितं भवति (*tena tamasā nigūḍhaṃ saṃvṛtaṃ kāraṇabhūtena tenācchāditaṃ bhavati*) "Hidden by that darkness means enveloped, covered by that darkness which is the cause." आच्छादकात् तस्मात्तमसो नामरूपाभ्यां यदाविर्भवनं तदेव तस्य जन्मेत्युच्यते (*ācchādakāt tasmāttamaso nāmarūpābhyāṃ yadāvirbhavanaṃ tadeva tasya janmetyucyate*) "The manifestation, in name and form, from that covering darkness is itself called its birth." एतेन कारणावस्थायामसदेव कार्यमुत्पद्यते इत्यसद्वानिनो ये मन्यंते ते प्रत्याख्याताः (*etena kāraṇāvasthāyāmasadeva kāryamutpadyate ityasadvānino ye manyante te pratyākhyātāḥ*) "By this, those who hold the doctrine of the non-existent, that the effect arises from the non-existent in the state of cause, are refuted." Here the covering that covers the self, so that the form of the Supreme Brahman called the principle of the self is not known, is maya, that is, ignorance; the covering called ignorance is darkness. The thing endowed with name and form that comes out of that darkness of ignorance, which covers, is what is called the origin of the world. The view of the upholders of the non-existent is that the non-existent in the state of cause itself takes the form of the effect. But this is contrary to the Shruti sentences such as असद्वा इदमग्र आसीत् (*asadvā idamagra āsīt*) "In the beginning this was non-existent", ततो वै (*tato vai*) "then indeed", सदजायत (*sadajāyata*) "the existent was born": at first only the non-existent was there, and afterwards that itself came into being as the existent. Manu also has described the state of the non-existent: आसीदिदं तमोभूतमप्रज्ञानमलक्षणं (*āsīdidaṃ tamobhūtamaprajñānamalakṣaṇaṃ*) "This was darkness, without knowledge, without mark", अप्रतर्क्यमनिर्देश्यं प्रसुप्तमिव सर्वतः (*apratarkyamanirdeśyaṃ prasuptamiva sarvataḥ*) "unthinkable, indescribable, as if wholly asleep" (Manu 1-5). It is spread everywhere like darkness. It is not possible to know it, to examine it, or to describe it as being just so. It is like a man in the state of sleep, without any movement or any kind of activity, who sleeps motionless. This is the sense: it cannot be described in words.
+
+<!-- P3500426 -->
+सलिलं सर्वं आ इदं (*salilaṃ sarvaṃ ā idaṃ*) "All this was a flood"--here the commentator has given for this sentence the sense of an omitted comparison. Salila means water. यथा क्षीरेषाविभागापन्नं नीरं दुर्विज्ञानं तथा तमसाविभागापन्नं जगन्न शक्यविज्ञानमित्यर्थः (*yathā kṣīreṣāvibhāgāpannaṃ nīraṃ durvijñānaṃ tathā tamasāvibhāgāpannaṃ jaganna śakyavijñānamityarthaḥ*) "As water mixed with milk, being undivided, is hard to distinguish, so the world, undivided in darkness, cannot be known; this is the meaning." Just as, in water mixed with milk, one cannot say separately which is milk and which is water, so in the darkness, that is, in the darkness of unmanifest nature, one cannot point out and say which is the world that exists there as a seed,
+
+<!-- P3500427 -->
+तुच्छ्येन आभु अपिहितं यत् आसीत् तपसः तत् महिना अजायत एकं (*tucchyena ābhu apihitaṃ yat āsīt tapasaḥ tat mahinā ajāyata ekaṃ*) "That One which was covered by the void was born by the greatness of heat"--here the meaning "nothing", the absence of anything, is indicated by the word tuchchha. The sense is that the one Supreme Brahman, the thing Brahman alone, which was covered by such an absence (the lack of any thing), and besides which there was nothing else, by its greatness in the form of meditation, brought forth the world, which has the nature of effect, different from the cause.
+
+<!-- P3500428 -->
+अथापि परिदेवना तस्माच्चिद्भावात् (*athāpi paridevanā tasmāccidbhāvāt*) Again, lamentation from some state of being: सुदेवो अद्य प्रपतेदनावृत् (*sudevo adya prapatedanāvṛt*) "Today may the god fall forth, unobstructed"; न विजानामि यदि वेदमुस्मि (*na vijānāmi yadi vedamusmi*) "I do not know whether I am this."
+
+<!-- P3500429 -->
+परिदेवना (*paridevanā*) Lamentation--to be afflicted with grief. The example verse is--
+
+<!-- P3500430 -->
+सुदेवो अद्य प्रपतेदनावृत्परावतं परमां गंतवा उ (*sudevo adya prapatedanāvṛtparāvataṃ paramāṃ gantavā u*) Today may the good god fall forth, unobstructed, or go to the farthest distance; अधा शयीत निर्ऋतेरुपस्थेऽथैनं वृका रभसासो अद्युः (*adhā śayīta nirṛterupasthe 'thainaṃ vṛkā rabhasāso adyuḥ*) then may he lie in the lap of Nirriti, and then may the rushing wolves eat him.
+
+<!-- P3500431 -->
+(Rigveda Samhita 10-95-14)
+
+<!-- P3500432 -->
+Its meaning is: (the words of Pururavas) O Urvashi, may your husband, who was playing with you, fall down on the ground this very moment, or may he disappear to a most distant country (renouncing the worldly) from which he will never return, or may he lie on the lap of the evil goddess called Nirriti, or may swift wolves devour him.
+
+<!-- P3500433 -->
+Pururavas, unable to bear the grief of separation from Urvashi, indicates that rather than live consumed by sorrow it is better to give up life by meeting various troubles, and he shows his dejection by various lamentations. This is what he says touchingly in the verse. Yaska has given this verse as an example of a verse that shows dejection or sorrow. (Ni. 2-3)
+
+<!-- P3500434 -->
+The main sense of the verse is: O Urvashi, I who until now was playing with you, parted from you and worn out with the pain of separation, how can I live? Should not this body of mine fall motionless on the ground? Or should I go even to a most distant country from which I shall not return? Or should I lie on the bed of death and come under death? Or should not even wolves eat me?
+
+<!-- P3500435 -->
+To Pururavas, lamenting in this way, Urvashi in the next verse gives a reply in words of the same kind and consoles him.
+
+<!-- P3500436 -->
+The second example is--
+
+<!-- P3500437 -->
+न वि जानामि यदिवेदमस्मि निण्यः संनद्धो मनसा चरामि (*na vi jānāmi yadivedamasmi niṇyaḥ saṃnaddho manasā carāmi*) I do not know what I am like; hidden and bound, I move with my mind. यदा मागन्प्रथमजा ऋतस्यादिद्वाचो अश्नुवे भागमस्याः (*yadā māganprathamajā ṛtasyādidvāco aśnuve bhāgamasyāḥ*) When the first-born of truth has come to me, then I shall obtain a share of this speech.
+
+<!-- P3500438 -->
+(Rigveda Samhita 1-164-32)
+
+<!-- P3500439 -->
+Its meaning is--
+
+<!-- P3500440 -->
+I have not reflected on and known the truth whether I may be that Brahman who pervades this whole universe. Therefore I conduct myself covered by ignorance, bound by objects and the like, and with a mind turned outward. When the true knowledge of the Supreme Brahman, who is of the nature of truth, is obtained, at that very moment I shall realize the sense of the Upanishad sentences that teach the truth “अहं ब्रह्मास्मि (*ahaṃ brahmāsmi*)” "I am Brahman".
+
+<!-- P3500441 -->
+This verse shows the necessity of the knowledge of the highest truth, “अहं ब्रह्मास्मि (*ahaṃ brahmāsmi*)” "I am Brahman", and the nature of the remorse that arises from the lack of this knowledge. The author of the Nirukta has included this among the lamentation sentences.
+
+<!-- P3500442 -->
+“अथापि परिदेवना कस्माच्चिद्ध्वावात् (*athāpi paridevanā kasmācciddhvāvāt*)” "Again, lamentation from some state of being."
+
+<!-- P3500443 -->
+(Ni. 2-3)
+
+<!-- P3500444 -->
+It is explained that this is a sentence indicating remorse, which brings to light a mental feeling. Durgacharya has explained the Nirukta sentence thus: “आत्म-निंदापूर्वको विलापः परिदेवना (*ātma-nindāpūrvako vilāpaḥ paridevanā*)” "Lamentation preceded by self-reproach is paridevana"; the expression of feeling preceded by self-reproach for one's own ignorance and the like is called paridevana.
+
+<!-- P3500445 -->
+Sayana, showing by what means this knowledge of Brahman can be obtained, first says ‘परं शास्त्रजनितमिदमहमस्मीति ज्ञानं (*paraṃ śāstrajanitamidamahamasmīti jñānaṃ*)’ "the highest knowledge 'I am this' born of the scripture": this is the knowledge to be obtained from the most excellent Vedanta scripture; one lacking in discernment, without that knowledge of the scripture, expresses his ignorance with remorse as "I". This is the first meaning. After that, for the words “यदिवेदं (*yadivedaṃ*)”, showing the comparison sense of the word इव (*iva*) "like", he has given the second meaning also. The first indicates the knowledge born of the scripture, and the second the knowledge that is the direct realization of the self. If one acquires only the knowledge born of the scripture, it is not enough,
+
+<!-- P3500446 -->
+“Come, sit; I shall explain to you, and as I explain, एह्यास्व व्याख्यास्यामि ते व्याचिक्षाणस्य तु (*ehyāsva vyākhyāsyāmi te vyācikṣāṇasya tu*) ... मे निदिध्यासस्व (*me nididhyāsasva*) meditate on me." आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मंतव्यो निदिध्यासितव्यो मैत्रेय्यात्मनो वा अरे दर्शनेन श्रवणेन मत्या विज्ञानेनेदं सर्वं विदितं (*ātmā vā are draṣṭavyaḥ śrotavyo mantavyo nididhyāsitavyo maitreyyātmano vā are darśanena śravaṇena matyā vijñānenedaṃ sarvaṃ viditaṃ*) The self, O Maitreyi, is to be seen, heard, reflected upon and meditated upon; by the seeing of the self, by hearing, by thought and by knowledge, all this is known.
+
+<!-- P3500447 -->
+(Brihadaranyaka Upanishad 2-4-4, 5)
+
+<!-- P3500448 -->
+One must not think that complete knowledge is obtained as soon as the teaching of the scripture has been heard. After hearing, reflection, and after reflection, meditation, are the absolutely necessary means. That meditation is called knowledge in the Brihadaranyaka. Yajnavalkya, when instructing Maitreyi that the nature of this self should be known by hearing, by thought and by knowledge, has shown the necessity of these three means. In the present verse also, Sayana says: “शास्त्रजनितं सार्वात्म्यं जातं न तु आनुभाविकं (*śāstrajanitaṃ sārvātmyaṃ jātaṃ na tu ānubhāvikaṃ*)” "The universal selfhood arose from the scripture, but not from experience"; that is, the knowledge born of the scripture, “अहं ब्रह्मास्मि (*ahaṃ brahmāsmi*)” "I am Brahman", has been understood, but in this matter no direct realization preceded by reflection has arisen; this self-reproach is indicated, he says. But since the knowledge of Brahman born of the scripture is the basis of reflection and meditation, the teaching of the scripture is most necessary. Therefore Sayana first quotes Shruti sentences to indicate what the knowledge taught by the scripture is. The nature of that knowledge is,
+
+<!-- P3500449 -->
+यदिवेदं अस्मि (*yadivedaṃ asmi*) "As if I am this"--यदपीदं कृत्स्नः प्रपंचोऽप्यहमिवास्मि (*yadapīdaṃ kṛtsnaḥ prapañco 'pyahamivāsmi*) "Even this entire manifold world I am, as it were." नामरूपांशं परमार्थं त्यक्त्वा सर्वत्र अनुगतोऽस्मि (*nāmarūpāṃśaṃ paramārthaṃ tyaktvā sarvatra anugato 'smi*) "Leaving aside the portion of name and form, I am present everywhere in the highest reality."
+
+<!-- P3500450 -->
+I am the Supreme Brahman. The whole universe is my form; this individual name and form of mine are false. If one passes beyond this false knowledge and acquires the knowledge of the highest truth, then the knowledge of difference goes and the knowledge that everything is Brahman is obtained; this is the knowledge of unity. If it is asked what is the authority for this, the authority is that all the Upanishads and all the Shruti sentences teach it.
+
+<!-- P3500451 -->
+सर्वं खल्विदं ब्रह्म तज्जलानिति शांत उपासीत (*sarvaṃ khalvidaṃ brahma tajjalāniti śānta upāsīta*) All this is indeed Brahman; from it we are born, in it we dissolve and in it we breathe; let one meditate, calm.
+
+<!-- P3500452 -->
+(Chandogya Upanishad 3-14-1)
+
+<!-- P3500453 -->
+स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो (*sa ya eṣo 'ṇimaitadātmyamidaṃ sarvaṃ tatsatyaṃ sa ātmā tattvamasi śvetaketo*) That which is this subtle essence, all this has that as its self; that is the truth; that is the self; that you are, O Shvetaketu.
+
+<!-- P3500454 -->
+(Chandogya Upanishad 6-8-2)
+
+<!-- P3500455 -->
+अथातोऽहंकारादेश एवामेवाधस्तादहमुपरिष्टादहं पश्चादहं पुरस्तादहं दक्षिणतोऽहमुत्तरतोऽहमेवेदं सर्वमिति (*athāto 'haṅkārādeśa evāmevādhastādahamupariṣṭādahaṃ paścādahaṃ purastādahaṃ dakṣiṇato 'hamuttarato 'hamevedaṃ sarvamiti*) Now, therefore, the teaching about the I: I am below, I am above, I am behind, I am in front, I am to the south, I am to the north, I am all this.
+
+<!-- P3500456 -->
+(Chandogya Upanishad 2-25-1)
+
+<!-- P3500457 -->
+The principle made known by the experience "I" is the Supreme Brahman. The "I" is not a thing different from Brahman. Since everything is made of Brahman, the thing that is spoken of in worldly dealing by the word ‘अहं (*ahaṃ*)’ "I" is also that Brahman. Everything is Brahman, everything is the self. As it is said ‘इदं सर्वं यदयमात्मा (*idaṃ sarvaṃ yadayamātmā*)’ "all this is what this self is", what is in the lower region, what is in the upper part, what is in front, what is in the south, what is in the north, everything is Brahman in the form of the self; so it is taught in the Chandogya. Expounding this same principle in the Brihadaranyaka Upanishad,
+
+<!-- P3500458 -->
+ब्रह्म वा इदमग्र आसीत्तदात्मानमेवावेत् (*brahma vā idamagra āsīttadātmānamevāvet*) Brahman indeed was this in the beginning; it knew only itself: अहं ब्रह्मास्मीति (*ahaṃ brahmāsmīti*) "I am Brahman." तस्मात्तत्सर्वम-भवत्तद्यो यो देवानां प्रत्यबुध्यत स एव तदभवत्तथर्षीणां तथा मनुष्या-णां तद्धैतत्पश्यन्नृषिर्वामदेवः प्रतिपेदेऽहं मनुरभवं सूर्यश्चेति (*tasmāttatsarvama-bhavattadyo yo devānāṃ pratyabudhyata sa eva tadabhavattatharṣīṇāṃ tathā manuṣyā-ṇāṃ taddhaitatpaśyannṛṣirvāmadevaḥ pratipede 'haṃ manurabhavaṃ sūryaśceti*) Therefore it became all; and whoever among the gods awoke to that, he became that; so also among the seers, so among men; seeing this, the seer Vamadeva understood: "I was Manu and the sun." तदिदमप्येतर्हि य एवं वेदाहं ब्रह्मास्मीति स इदं सर्वं भवति तस्य ह न देवाश्च नाभूत्या ईशते (*tadidamapyetarhi ya evaṃ vedāhaṃ brahmāsmīti sa idaṃ sarvaṃ bhavati tasya ha na devāśca nābhūtyā īśate*) Even now whoever knows thus, "I am Brahman", becomes all this; even the gods cannot prevent his becoming so. आत्मा ह्येषां स भवति अथ योऽन्यां देवतामुपास्तेऽन्योऽसावनोऽहमस्मीति न स वेद यथा पशुरेवं स देवानां (*ātmā hyeṣāṃ sa bhavati atha yo 'nyāṃ devatāmupāste 'nyo 'sāvano 'hamasmīti na sa veda yathā paśurevaṃ sa devānāṃ*) He becomes their self; but whoever worships another deity, thinking "he is one and I am another", does not know; as an animal, so he is to the gods.
+
+<!-- P3500459 -->
+(Brihadaranyaka Upanishad 1-4-10)
+
+<!-- P3500460 -->
+In the beginning Brahman alone existed, and by the knowledge "I am all" it itself became the whole universe. Whoever among the gods obtains this knowledge, that is, the knowledge “अहं ब्रह्मास्मि (*ahaṃ brahmāsmi*)” "I am Brahman", they too become the self of the universe; the seers who have obtained this knowledge of the Supreme Self also obtain the very nature of Brahman, which pervades the universe. The seer Vamadeva, who knew this truth, understood: 'I am Manu, I am the sun.' The same is said in the Rigveda also,
+
+<!-- P3500461 -->
+अहं मनुरभवं सूर्यश्चाहं कक्षीवा ऋषिरस्मि विप्रः (*ahaṃ manurabhavaṃ sūryaścāhaṃ kakṣīvā ṛṣirasmi vipraḥ*) I was Manu and the sun; I am the sage Kakshivan, the wise; अहं कुत्समार्जनेयं न्यृंजेऽहं कविरुशना पश्यता मा (*ahaṃ kutsamārjaneyaṃ nyṛñje 'haṃ kaviruśanā paśyatā mā*) I overcame Kutsa, the son of Arjuni; I am the seer Ushanas; look at me.
+
+<!-- P3500462 -->
+(Rigveda Samhita 4-26-1)
+
+<!-- P3500463 -->
+Having quoted this, saying that it is stated in these sentences, the text shows that Vamadeva and other knowers attained the state of Brahman. But it also warns that those who hold the knowledge of difference, "Brahman is one thing and I am another", become sacrificial animals for the gods. Expounding this same principle in the Isha Upanishad,
+
+<!-- P3500464 -->
+ईशावास्यमिदग्ं सर्वं यत्किंच जगत्यां जगत् (*īśāvāsyamidagṃ sarvaṃ yatkiñca jagatyāṃ jagat*) All this, whatever moves in the moving world, is to be covered by the Lord.
+
+<!-- P3500465 -->
+(Isha Upanishad 1)
+
+**Progress note:** Done through PDF page 70
