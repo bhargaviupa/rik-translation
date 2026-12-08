@@ -1960,4 +1960,119 @@ The root "in" has the meaning of going; it is stated in the Adadi class as paras
 <!-- P3400603 -->
 (5) हिरण्यम्॥ (*hiraṇyam‖*) हृञ्-हरणे (*hṛñ-haraṇe*) The root "hri" in the sense of taking; अस्मात् (*asmāt*) from this, हर्यतेः कन्यन् हिर् च (*haryateḥ kanyan hir ca*) (Unadi 5-43) इति विधीयमानः कन्यन् प्रत्ययो हिरादेशश्च बाहुलकाद् भवतः॥ (*iti vidhīyamānaḥ kanyan pratyayo hirādeśaśca bāhulakād bhavataḥ‖*) the suffix "kanyan", thus enjoined, and the substitute "hir", occur through the extension "bahulaka". तथा च अन्यन्नित्यधिकृत्य (*tathā ca anyannityadhikṛtya*) And so, taking "anyan" as the governing term, हृञ् इच्च (*hṛñ icca*) "hri, and i", इति भोजसूत्रप्॥ (*iti bhojasūtrap‖*) thus runs the rule of Bhoja.
 
-**Progress note:** Done through PDF page 160
+<!-- done W0035 (PDF pp. 160-164) -->
+<!-- P3400604 -->
+Because the root "hri" has the indicatory "n", it is ubhayapadi. To it, by the rule beginning "haryateh", the suffix "kanyan" is added and "anya" remains. Because it has the indicatory "k", guna does not occur. Since an "n" arises before "r", the change to "n" (retroflex) takes place by the rule "at-ku-pv-an-num". It becomes "hiranya". In the Bhoja rule हृञ् इच्च (*hṛñ icca*) "hri, and i", the substitution of "i" for the "ri" of the root is stated, and then the suffix "anyan". Since "i" comes in place of "ri", when "r" follows by the rule उरण्‌रपरः (*uraṇraparaḥ*) the form is the same as before. ह्रियते इति हिरण्यम् (*hriyate iti hiraṇyam*) "It is carried, hence hiranya": for business it is carried by people into the hands of people. Or, being a commodity, it is not of a nature to stay in one place; it keeps going from hand to hand. Or this form is made from two roots: हि-गतौवृद्धौ च (*hi-gatauvṛddhau ca*) "hi" in going and growing, and रमु-क्रीडायाम् (*ramu-krīḍāyām*) "ramu" in playing. To the combination of the roots "hi" and "ram" the suffix "kanyan" is added by the extension "bahulam", and by the same extension the "m" is dropped. The meaning is that it is beneficial in misfortune or famine, and always pleases everyone. The Nirukta says: हर्यतेः प्रेप्साकर्मणः (*haryateḥ prepsākarmaṇaḥ*) (Nirukta 2-10), "haryati" is an action of desiring to obtain. To the root "hri" giving the meaning "to wish to obtain", the suffix "kanyan" and the substitute "hir" are added as before. Although the form is the same as before, the meaning differs: सर्वदा प्राप्तुं इष्यते (*sarvadā prāptuṃ iṣyate*) "it is wished to be obtained always"; that is, everyone always wishes to obtain it. The author of the Subodhini has explained: हर्यते स्वभया दीप्यते (*haryate svabhayā dīpyate*) "it shines by its own light". Example:
+
+<!-- P3400605 -->
+"He who has the form of gold and the look of gold" (Rigveda Samhita 2-35-10)
+
+<!-- P3400606 -->
+(6) पेशः॥ (*peśaḥ‖*) पिश गतौ (*piśa gatau*) The root "pish" in the sense of going; असुन्। (*asun|*) the suffix "asun". अय इत्यनेन समानार्थत्वम्. (*aya ityanena samānārthatvam.*) It has the same meaning as the word "ayah".
+
+<!-- P3400607 -->
+To the root "pish", which has the sense of going, the suffix "asun" is added by the Unadi rule "asun", and by the rule "pugantalaghupadhasya cha" the penultimate vowel of the root takes guna. "Peshas" becomes a word ending in "s". As before, it is to be understood that it reaches the body of a person in the form of ornaments. Example:
+
+<!-- P3400608 -->
+त्रिवंधुरेण त्रिवृता सुपेशसा॥ (*trivandhureṇa trivṛtā supeśasā‖*) "By the triple-seated, triple-turned, well-formed one" (Rigveda Samhita 1-42-2); "with a golden chariot" (Rigveda Samhita 8-5-35); "your golden chariot" (Rigveda Samhita 8-5-29). In such mantras, as in the expression "the golden-haired", since gold is meant, "peshah" means gold. In the Brihadaranyaka also the word "pesha" is cited in the sense of gold: तद्यथा पेशस्करी पेशसोमात्रा मपादायान्यन्नवतरं कल्याणतरं रूपं तनुते (*tadyathā peśaskarī peśasomātrā mapādāyānyannavataraṃ kalyāṇataraṃ rūpaṃ tanute*) "As a goldsmith, taking a bit of gold, fashions another form, newer and more beautiful" (4-4-5). In the context of the commentary on the Vajasaneyaka mantra "Sarasvati, by the mind, the beautiful" (19-93), the teacher Uvata also says: "Pesha is a name of gold, a name of form."
+
+<!-- P3400609 -->
+(7) कृशनम्। (*kṛśanam|*) कृश तनूकरणे (*kṛśa tanūkaraṇe*) The root "krish" in the sense of making thin; क्या प्या वृजि मंदि निधाञ्भ्यः क्युः (*kyā pyā vṛji mandi nidhāñbhyaḥ kyuḥ*) (Unadi 2-76) इति विधीयमानः क्युः बाहुलकाद् भवति॥ (*iti vidhīyamānaḥ kyuḥ bāhulakād bhavati‖*) the suffix "kyu", thus enjoined, occurs through the extension "bahulaka".
+
+<!-- P3400610 -->
+To the root "krish" the suffix "kyu", enjoined by the Unadi rule beginning "kya-sya", comes by the extension "bahulam". When the "k" is dropped as indicatory and "yu" remains, "ana" is substituted for it by the rule युवोरनाकौ (*yuvoranākau*). Because of the indicatory "k", guna does not occur for the penultimate vowel of the root. "Krish + ana" gives "krishanam". That which makes thin is "krishana". Gold makes thin those mixed with it; or when mixed with silver, it itself becomes thin in form. Madhavacharya says: कृशिर्दीप्त्यर्थः (*kṛśirdīptyarthaḥ*) "krishi has the sense of shining". According to the grammarians' doctrine that roots have many meanings, the meaning is that for the root "krish", which gives the sense of thinness, the sense of shining is to be stated here. Then the meaning is that it shines by its own radiance. Example:
+
+<!-- P3400611 -->
+स्मद्दिष्टयः कृशनिनो निरेके (*smaddiṣṭayaḥ kṛśanino nireke*) (Rigveda Samhita 2-18-23); "like a horse adorned with gold" (Rigveda Samhita 10-64-11); "the one of every form, approached with gold ornaments" (Rigveda Samhita 1-32-4).
+
+<!-- P3400612 -->
+(8) लोहम्। (*loham|*) लुह-कत्थनादौ (*luha-katthanādau*) The root "luh" in boasting and the like; घञ् (*ghañ*) (Panini sutra 3-3-10). कत्थते श्लाघतेs नेनार्थः त्रिवर्गसाधनत्वात् पुरुषैः संप्रार्थ्यते वा॥ (*katthate ślāghates nenārthaḥ trivargasādhanatvāt puruṣaiḥ samprārthyate vā‖*) By this one boasts, one praises wealth; or it is earnestly desired by men because it is a means to the three aims of life. लूञ्छेदः (*lūñchedaḥ*) "Lun" means cutting: इति श्रीभोजदेवः॥ (*iti śrībhojadevaḥ‖*) so says the illustrious Bhojadeva.
+
+<!-- P3400613 -->
+To the root "luh", which gives the sense of praising and the like, the suffix "ghan" is added by the rule "ghan". As a consequence of the suffix, the light penultimate vowel of the root takes guna: "loh + a", "loham". By this people praise. Because it is a means of obtaining the threefold aims of life, namely dharma, artha and kama, it is desired by people. Bhojadeva says that the form "loha" arises from the root "lun" (to cut) with the suffix "a". Then the meaning is that, if it is given to a worthy recipient, it cuts off the connection with sin. For these, the Vedic examples must be sought.
+
+<!-- P3400614 -->
+(9) कनकम्’। (*kanakam’|*) कनी-दीप्तिकांतिगतिषु (*kanī-dīptikāntigatiṣu*) The root "kani" in shining, brightness and going; वृञादिभ्यः संज्ञायाम् (*vṛñādibhyaḥ sañjñāyām*) (Unadi 5-36) इति वुन्प्रत्ययो धात्वर्थेस्वपि॥ (*iti vunpratyayo dhātvarthesvapi‖*) thus the suffix "vun", also in the senses of the root.
+
+<!-- P3400615 -->
+To the root "kan", which gives the senses of shining, brightness and going, the suffix "vun" is added when the sense of the root is shown. By the rule युवोरनाकौ (*yuvoranākau*) "aka" is substituted for "vu". "Kan + aka" becomes "kanakam". The meaning is that it shines by its own brightness, is desired by all, and at the time of business passes from people to people. For this also a Vedic example must be sought.
+
+<!-- P3400616 -->
+(10) कांचनम्॥ (*kāñcanam‖*) कचि-दीप्ति बंधनयोः (*kaci-dīpti bandhanayoḥ*) The root "kachi" in shining and binding; युच्-बहुलम् (*yuc-bahulam*) (Panini sutra 3-3-130) इति युच्‌प्रत्ययः॥ (*iti yucpratyayaḥ‖*) thus the suffix "yuch".
+
+<!-- P3400617 -->
+To the root "kachi", which gives the sense of shining and binding, the suffix "yuch" is added by the extension "bahulam". In the root the "i" is indicatory. Because of that, the augment "num" comes by the rule इदितो नुम् धातोः (*idito num dhātoḥ*). By the rule युवोरनाकौ (*yuvoranākau*) "ana" is substituted for the suffix. By the extension "bahulam" itself the "a" of the root is lengthened. "Kanch + ana" gives "kanchanam". The meaning is that it shines with a beautiful colour, or that it is bound on the limbs of people in forms such as earrings and bangles. The Vedic example must be sought.
+
+<!-- P3400618 -->
+[11] भर्म। (*bharma|*) डु भृइ्-धारणपोषणयोः (*ḍu bhṛi-dhāraṇapoṣaṇayoḥ*) The root "bhri" in holding and nourishing; मनिन् (*manin*) [Panini sutra 3-2-75]. भ्रियते धार्यते अंगुल्यादिभिः॥ (*bhriyate dhāryate aṅgulyādibhiḥ‖*) It is borne, it is worn on the fingers and the like.
+
+<!-- P3400619 -->
+To the root "bhri", which gives the sense of holding and nourishing, the suffix "manin" is added. Since the "i" is indicatory, it is ubhayapadi: "bhri + man". By सार्वधातुकार्धधातुकयोः (*sārvadhātukārdhadhātukayoḥ*) the "ri" of the root takes guna. "Bharman" becomes a word ending in "n". The meaning is that it is worn on the fingers and the like, worn to ward off misfortune, or with it one nourishes his family. The root "hri" in the sense of taking: if the suffix "manin" is added to this root also, then by the rule हृग्रहो-र्भश्छंदसि (*hṛgraho-rbhaśchandasi*) the "h" of the root is replaced by "bh" in the Veda. Guna as before. The meaning is that at the time of business one takes it away from another. Example:
+
+<!-- P3400620 -->
+"He crosses with heroes, with gifts of strength" (Rigveda Samhita 8-97-30); "Come, O unharmed, to the offering" (Rigveda Samhita 8-18-4)
+
+<!-- P3400621 -->
+(12) अमृतम्। (*amṛtam|*) नइ् पूर्वात् म्रियतेः (*nai pūrvāt mriyateḥ*) From the root "mri" preceded by "na"; तनिमृज्भ्यां किच्च (*tanimṛjbhyāṃ kicca*) (Unadi 3-85) इति तन्‌प्रत्यये रूपम्॥ (*iti tanpratyaye rūpam‖*) the form is with the suffix "tan".
+
+<!-- P3400622 -->
+When the root "mrij", meaning giving up life, is preceded by "na", the suffix "tan" is added to it; when it is "amri + ta", since indicatory "k" is stated for the suffix, guna does not occur for the "ri" of the root. "Amritam". The meaning is that if it is present in a time of famine and the like, no one dies by it, or that it never suffers death (destruction). In whatever state, even if melted for thousands of years, it is not destroyed. In the Khailika mantra (Atharvaveda Samhita 19-26-1) it is said that, being born of fire, it is indestructible. By giving gold to a worthy recipient one does not die, or by wearing it on the body one does not become dead. Since it is said आयुर्वै हिरण्यम् (*āyurvai hiraṇyam*) "gold is indeed life", "no death" means that one becomes long-lived. The Vedic text also makes this clear:
+
+<!-- P3400623 -->
+यो बिभर्ति दाक्षायणं हिरण्यं स देवेषु कृणुते दीर्घमायुः स मनुष्येषु कृणुते दीर्घमायुः॥ (*yo bibharti dākṣāyaṇaṃ hiraṇyaṃ sa deveṣu kṛṇute dīrghamāyuḥ sa manuṣyeṣu kṛṇute dīrghamāyuḥ‖*) "He who wears the gold of Dakshayana makes long life among the gods; he makes long life among men" (Yajurveda Vajasaneyi Samhita 34-51). "Having made all immortal things for me" (Rigveda Samhita 1-72-1). शुक्रं त्वाशुक्रेण क्रीणामि चंद्रं चंद्रेणामृतममृतेन (*śukraṃ tvāśukreṇa krīṇāmi candraṃ candreṇāmṛtamamṛtena*) "I buy you, the bright, with the bright; the shining with the shining; the immortal with the immortal" (Yajurveda Vajasaneyi Samhita 4-26).
+
+<!-- P3400624 -->
+(13) मरुत्। (*marut|*) मितममितं वा रोचते, मितममितं वा रोचयति (*mitamamitaṃ vā rocate, mitamamitaṃ vā rocayati*) It shines moderately or immoderately; it makes shine moderately or immoderately. माते पूर्वार्धं, कौतेर्वोत्तरार्धं, (*māte pūrvārdhaṃ, kautervottarārdhaṃ,*) the first half is from "mati", the latter half from "kauti". पृषोदरादित्वात् (*pṛṣodarāditvāt*) (Panini sutra 6-3-109) साधुः॥ (*sādhuḥ‖*) it is correct because it belongs to the class beginning with "prishodara".
+
+<!-- P3400625 -->
+The form "marut" is made from the roots "mrij" and "ruch". Since it belongs to the class beginning with "prishodara", all operations not established by other rules apply. Since gold is of the nature of light, it shines moderately through fire and other luminous things, or it shines beyond counting through enjoyments and the like. By giving it to worthy recipients it makes one shine in both worlds, this and the next. A well-known verse also gives the sense: "Gold, if kept with you alone, brings you grief; if offered into worthy hands, if given away, it makes you radiant."
+
+<!-- P3400626 -->
+Or the root "mrij", meaning giving up life: to this root the suffix "ruti" is added by the extension "bahulam". The "i" is indicatory, and the "ri" of the root takes guna as a consequence of the suffix. "Marut"; although the loss of "r" occurs, the lengthening does not occur, being Vedic. The meaning is that people die through it. Since thieves kill and rob one who has gold, death comes through gold. A Vedic text for this must be sought.
+
+<!-- P3400627 -->
+(14) दत्रम् (*datram*) डु दाञ् दाने (*ḍu dāñ dāne*) The root "da" in giving; अमि चिमि मिदि शंसिभ्यः क्त्रः (*ami cimi midi śaṃsibhyaḥ ktraḥ*) (Unadi 4-159) इति विधीयमानः क्त्रो बाहुलकात् भवति॥ (*iti vidhīyamānaḥ ktro bāhulakāt bhavati‖*) the suffix "ktra", thus enjoined, occurs through the extension "bahulaka".
+
+<!-- P3400628 -->
+To the root "da", which gives the sense of giving, the suffix "ktra" is added by the Unadi rule beginning "ami". By the rule "lashakvataddhite" the "k" is dropped. When the suffix follows, "dad" is substituted for the root by the rule दोदद्घोः (*dodadghoḥ*) (Panini sutra 6-4-46). When it is "dad + tra", "t" is substituted for "d" by the rule "khari cha". "Datram": it is given to a worthy recipient; the meaning is that it is given in charity. Example:
+
+<!-- P3400629 -->
+इंद्रं यत्ते माहिनं दत्रमस्ति (*indraṃ yatte māhinaṃ datramasti*) (Rigveda Samhita 3-36-9)
+
+<!-- P3400630 -->
+(15) जातरूपम्॥ (*jātarūpam‖*) जनी प्रादुर्भावे (*janī prādurbhāve*) The root "jani" in coming into being; the suffix "ta" after it. जनसनखनाम्— (*janasanakhanām—*) (Panini sutra 6-4-42) इत्यात्वम्। (*ityātvam|*) thus the change to "a" (long). जातः॥ (*jātaḥ‖*) Born. रुच दीप्तौ (*ruca dīptau*) The root "ruch" in shining; खल्प शिल्प वाष्प रूप पर्पतल्पाः (*khalpa śilpa vāṣpa rūpa parpatalpāḥ*) (Unadi 3-26) इति पप्रत्ययांतो निपातितः॥ (*iti papratyayānto nipātitaḥ‖*) thus a form ending in the suffix "pa" is irregularly formed.
+
+<!-- P3400631 -->
+This form is made from two roots. To the root "jan", which gives the sense of being born, the suffix "kta" is added; when it is "jan + ta", by the rule beginning जनसन (*janasana*), since a suffix with indicatory "k" and the like follows, "a" (long) is substituted for the root. When the final "n" takes the change to "a", it becomes "jata". To the root "ruch", which has the sense of shining, the Unadi suffix "pa" is added, and "rupa" is irregularly formed. Because it is irregular, the "u" of the root is lengthened and the "ch" dropped. That which has a natural form, without any artificial aid, is "jatarupa". The word "rupa" means brightness.
+
+<!-- P3400632 -->
+Regarding gold, it is said in the Ramayana that it has natural radiance: इह हैमवते भागे गर्भोऽयं सन्निवेश्यताम्॥ (*iha haimavate bhāge garbho 'yaṃ sanniveśyatām‖*) "Let this embryo be placed here in the Himalayan region." निक्षिप्तमाने गर्भे तु तेजोभिरभिरंजितम् । (*nikṣiptamāne garbhe tu tejobhirabhirañjitam |*) When the embryo was placed, it was tinged with splendours; सर्वं पर्वतसन्नद्धं सौवर्णमभवद्वनम् । (*sarvaṃ parvatasannaddhaṃ sauvarṇamabhavadvanam |*) the whole forest bound to the mountain became golden. जातरूपमिति ख्यातं तदाप्रभृति राघव । (*jātarūpamiti khyātaṃ tadāprabhṛti rāghava |*) From then on, O descendant of Raghu, it was known as jatarupa; सुवर्णं पुरुषव्याघ्र हुताशनसमप्रभम्॥ (*suvarṇaṃ puruṣavyāghra hutāśanasamaprabham‖*) gold, O tiger among men, equal in lustre to fire (Uttarakanda). Or the meaning is that for those who wear gold a beautiful form arises through it. Example:
+
+<!-- P3400633 -->
+"And having placed a purifier made of gold between, he sprinkles" (Aitareya Brahmana 8-18).
+
+<!-- P3400634 -->
+Thus the fifteen names of gold are well established.
+
+<!-- P3400635 -->
+———
+
+<!-- P3400636 -->
+Thus the ninth section (khanda).
+
+<!-- P3400637 -->
+Here the ninth section is completed.
+
+<!-- P3400638 -->
+———
+
+<!-- P3400639 -->
+Now the tenth section (khanda).
+
+<!-- P3400640 -->
+The tenth section.
+
+<!-- P3400641 -->
+———
+
+**Progress note:** Done through PDF page 164
