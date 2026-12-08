@@ -5706,4 +5706,104 @@ Now the fifteen further names of apatya (offspring). The fifteen words indicated
 <!-- P3401840 -->
 When the suffix kvip comes to the root tuj in the sense of injuring, everything is dropped. At the end of the word, by the sutra चोः कुः (*coḥ kuḥ*) the change to a guttural. It means one who causes distress to the mother and father by dwelling in the womb and the like. By the mantras यदा पिपेष (*yadā pipeṣa*) and the like also it is said that the son is one who troubles his parents. Madhava has given the root tuj the senses of motion and impelling. As before, kvip and so on. It means that through him the father goes to the world of the fathers and frees himself from the debt to the fathers; or that he is impelled by the wind at the time of birth. Or kvip is added to the root puc in the sense of grace; because it belongs to the group prsodara and the like, the s is dropped; it means that through him the father and mother are made glad. Examples: "तुचे तु नो भवन्तु वरिवोविदः (*tuce tu no bhavantu varivovidaḥ*)" (Rigveda Samhita 6-2-33-4) तुचे तनाय तत् सु नो (*tuce tanāya tat su no*) (Rigveda Samhita 6-1-29-3)
 
-**Progress note:** Done through PDF page 325
+<!-- done W0070 (PDF pp. 325-329) -->
+<!-- P3401841 -->
+(2) तोकम् (*tokam*) To the root tud, which gives the sense of pain, by the sutra पुंसि संज्ञायां घः प्रायेण (*puṃsi sañjñāyāṃ ghaḥ prāyeṇa*) (Panini sutra 3-3-118) the suffix gha. Guna of the light penultimate vowel. Because it belongs to the group prsodara and the like, the substitution of k for d. It means that at the time of dwelling in the womb the mother suffers pain through him and is troubled by disease and the like. Or the root is stuc in the sense of praise. The suffix ka, enjoined by the sutra कृदाधारार्चिकलिभ्यः कः (*kṛdādhārārcikalibhyaḥ kaḥ*), comes by the extended application, and s is dropped. He who is praised: the son. In the story of Harischandra in the Aitareya Brahmana, by the mantras beginning ऋण- मस्मिन् (*ṛṇa- masmin*) it is praised that through a son there is release from debt and the attainment of immortality. Or tu, a root of the Sutra, gives the sense of growth. The suffix ka as before. Guna. It means one who is brought up by the mother and father. Example: "मा नस्तोकेषु तनयेषु रीरिषः (*mā nastokeṣu tanayeṣu rīriṣaḥ*)" (Rigveda Samhita 5-4-13-3): "Do not harm our offspring and descendants."
+
+<!-- P3401842 -->
+(3) तनयः (*tanayaḥ*) The root is tan in the sense of extending. By the sutra "वलिमुलि तनिभ्यः कयन् (*valimuli tanibhyaḥ kayan*)" (Unadi 4-97) the suffix kayan. The portion ayu remains. He who extends the family. Example: "मा नस्तोके तनये मास आयौ (*mā nastoke tanaye māsa āyau*)" (Rigveda Samhita 1-9-6-3)
+
+<!-- P3401843 -->
+(4) तोक्म (*tokma*) If masin comes to any one of the roots stated before, tuj, stuc, tan, tuv, the desired form is accomplished because it belongs to the group prsodara and the like. An example of this must be sought.
+
+<!-- P3401844 -->
+(5) तक्म (*takma*) To the root tak in the sense of going, the suffix masin. Or, when masin comes to the root tuc, a is substituted for u by the extended application. It means that through him the father reaches the world of the fathers. A Vedic text must be sought.
+
+<!-- P3401845 -->
+(6) शेषः (*śeṣaḥ*) The root is sis in the sense of enjoying everything; a root read in the tenth class. The Unadi suffix asun. Guna of the light penultimate vowel. He who enjoys all the wealth after the father is dead; it means that the son does not die with the father, but remains for the family and the earth. Or the root is pis in the sense of distinguishing. The suffix asun as before. He becomes distinguished through learning and the like from the father and others. The Brahmana says: "पुनातु पित्रा प्रजा मे पतच्छ्रेयसीनात्मनः कुरुते (*punātu pitrā prajā me patacchreyasīnātmanaḥ kurute*)". In the Mahabharata too it is said, "They desire sons of greater merit even than themselves." Or the root sip, giving the sense of injuring; the suffix asun as before. One who injures the father and mother. Examples:
+
+<!-- P3401846 -->
+"न शेषे अग्ने अन्यजातमस्ति (*na śeṣe agne anyajātamasti*)" (Rigveda Samhita 5-2-6-2) "मा शेषसा नू तनसा (*mā śeṣasā nū tanasā*)" (Rigveda Samhita 4-4-8-4)
+
+<!-- P3401847 -->
+(7) अष्णः (*aṣṇaḥ*) This has been explained among the names of karma (2-1). By the extended application it is used also in the sense of son. In the sutra आप्नोतेर्ह्रस्वश्च नुट् वा (*āpnoterhrasvaśca nuṭ vā*) Bhojaraja had not stated the sense of karma. Through him one obtains all desires; it means one who is obtained only by great merit. Although Madhava says आष्णं धनं (*āṣṇaṃ dhanaṃ*) (wealth), it may be the son also. Example: "यच्चित्रमप्न उषसो वहन्ति (*yaccitramapna uṣaso vahanti*)" (Rigveda Samhita 1-8-4-5)
+
+<!-- P3401848 -->
+(8) गयः (*gayaḥ*) To the root gam in the sense of going, by the sutra अघ्न्यादयश्च (*aghnyādayaśca*) (Unadi 4-108) the suffix yak comes and the form is irregularly fixed. By the irregular fixing alone the m is dropped. Even if yak comes to the root gaj in the sense of going, shortening must be stated by the irregular fixing. In the sense of going the meaning is understood as before. Examples: "इंद्रो वसुभिः परि पातु नो गयम् (*indro vasubhiḥ pari pātu no gayam*)" (Rigveda Samhita 8-2-10-3) "गयस्फानः प्रतरणासु वीरः (*gayasphānaḥ prataraṇāsu vīraḥ*)" (Rigveda Samhita 1-6-22-4). Here, Haradatta says, gaya is a name of house and of son. Madhava says it is only a name of house.
+
+<!-- P3401849 -->
+(9) जाः (*jāḥ*) The root is jani in the sense of coming into being. In the sutra अन्येष्वपि दृश्यते (*anyeṣvapi dṛśyate*) the word api shows that the operation applies even where there is no qualifying addition; so the suffix da comes even when the root stands alone. Because it is dit, the ti portion (an) is dropped; because it ends in a, tap in the feminine. A form ending in the plural. He who is born of mother and father is the son. Examples: "सोमः परि क्रतुना पश्यते जाः (*somaḥ pari kratunā paśyate jāḥ*)" (Rigveda Samhita 7-2-26-4) "अनमीवो रुद्र जासु नो भव (*anamīvo rudra jāsu no bhava*)" (Rigveda Samhita 5-4-13-2)
+
+<!-- P3401850 -->
+(10) अपत्यम् (*apatyam*) By the sutra अघ्न्यादयश्च (*aghnyādayaśca*) (Unadi 4-108), the suffix yak comes either to the root tan preceded by the prefix apa, or to the root pat preceded by nan, and the form is irregularly fixed. He who extends the family; it means that through him the father and mother do not fall into hell. Example: "कुवेरपत्यमा दुहे (*kuverapatyamā duhe*)" (Rigveda Samhita 6-7-35-2)
+
+<!-- P3401851 -->
+(11) यहुः (*yahuḥ*) To the root ya in the sense of reaching, or the root hve in the sense of rivalry, by the sutra मृगय्वादयश्च (*mṛgayvādayaśca*) (Unadi 1-36) the suffix ku comes and the form is irregularly fixed. One who is obtained by virtue of merit; one who is called by his name by the father and mother. Example: "ईशानः सह सो यहो (*īśānaḥ saha so yaho*)" (Rigveda Samhita 1-3-27-4)
+
+<!-- P3401852 -->
+(12) सूनुः (*sūnuḥ*) The root is su in the sense of the birth of a creature. By the sutra सुवः कित् (*suvaḥ kit*) (Unadi 3-34) the suffix nu. Because it is stated to be kit, guna does not come. He who is borne by the mother. Example: "अग्निं सूनुं सनुश्रुतं सहसो जातवेदसम् (*agniṃ sūnuṃ sanuśrutaṃ sahaso jātavedasam*)" (Rigveda Samhita 3-1-9-4)
+
+<!-- P3401853 -->
+(13) नपात् (*napāt*) To the root pat preceded by nan, kvip after the causative form. By the varttika बहुलमन्यत्रापि संज्ञा-छंदसो (*bahulamanyatrāpi sañjñā-chandaso*) the n is dropped. न पातयति इति नपात् (*na pātayati iti napāt*): he does not cause to fall, therefore napat. By the sutra नभ्रान्नपात् (*nabhrānnapāt*) (Panini sutra 6-3-75), since the natural form comes to nan, there is no dropping. He does not cause the father and mother to fall into hell. Or, through him the father does not fall into hell. Example: "एहि वां विमुचो नपात् (*ehi vāṃ vimuco napāt*)" (Rigveda Samhita 4-8-20-1)
+
+<!-- P3401854 -->
+(14) प्रजा (*prajā*) To the root jan preceded by the prefix pra, by the sutra उपसर्गे च संज्ञायाम् (*upasarge ca sañjñāyām*) (Panini sutra 3-2-99) the suffix da. The ti portion (an) is dropped. Tap in the feminine. A form ending in the plural. "प्रजां देवि दिदिड्ढिः (*prajāṃ devi didiḍḍhiḥ*)" (Rigveda Samhita 2-7-15-6; 8-10-2)
+
+<!-- P3401855 -->
+(15) बीजवत् (*bījavat*) The root is bija in the senses of begetting, shining, eating and making known. To it the suffix ac. Bhojaraja states the suffix jak for the root vi. Since there is no difference in the words, it becomes also bijam. He who is born; it means that through them the father obtains release from debt. Madhava gives the root bij the sense of impelling. One who is impelled by the father and others for a work. Just as the seed exists for further and further growth, so the son also becomes the cause of the growth of the father's family. Therefore the son is the seed. Example:
+
+<!-- P3401856 -->
+"यस्यां बीजं मनुष्या ६ वपन्ति (*yasyāṃ bījaṃ manuṣyā 6 vapanti*)" (Rigveda Samhita 8-3-12-2)
+
+<!-- P3401857 -->
+Thus there are fifteen names of son.
+
+<!-- P3401858 -->
+——
+
+<!-- P3401859 -->
+आपत्यं कस्मात् अपततं भवति (*āpatyaṃ kasmāt apatataṃ bhavati*): why is it called apatya? Because it is extended away from the father. नानेन पततीति वा (*nānena patatīti vā*): or because by him one does not fall.
+
+<!-- P3401860 -->
+After the names of karma, the names of apatya will be explained. What is apatya? अपततं भवति (*apatataṃ bhavati*): it is that which is extended away. पितुः सकाशादपेत्य पृथुगिव ततं भवति (*pituḥ sakāśādapetya pṛthugiva tataṃ bhavati*): having come forth from the father, it is spread out broadly. Because the son, born of the father, extends and continues his lineage so that it does not cease, the son is called apatya. Or he protects the father so that he does not fall into hell: पुन्नामनरकात् त्रायत इति पुत्र (*punnāmanarakāt trāyata iti putra*): he saves from the hell called put, therefore he is putra.
+
+<!-- P3401861 -->
+तद्यथा जनयितुः प्रजैवमर्थिणीये ऋजा उदा-हरिष्यामः (*tadyathā janayituḥ prajaivamarthiṇīye ṛjā udā-hariṣyāmaḥ*): We shall cite the following verses to show, as it were, that the offspring, begotten by the father, belongs to the father; that the progeny (descendants) born of the father is related to the father will be made clear by the following Rik verses.
+
+<!-- P3401862 -->
+Thus the first section of the third chapter
+
+<!-- P3401863 -->
+Here ends the first section in the third chapter.
+
+<!-- P3401864 -->
+——
+
+<!-- P3401865 -->
+Now the second section
+
+<!-- P3401866 -->
+The second section.
+
+<!-- P3401867 -->
+परिषद्यं ह्यरणस्य रेक्णो नित्यस्य रायः पतयः स्याम (*pariṣadyaṃ hyaraṇasya rekṇo nityasya rāyaḥ patayaḥ syāma*) न शेषो अग्ने अन्यजातमस्त्यचेतानस्य मा पथो वि दुक्षः (*na śeṣo agne anyajātamastyacetānasya mā patho vi dukṣaḥ*) (Rigveda Samhita 2-4-2): May we be lords of the wealth, the lasting wealth, of the one who is free from debt; there is no offspring born of another, O Agni; do not cut off the paths of one who is without understanding. परिहर्तव्यं हि नोपसर्तव्य-मरणस्य (*parihartavyaṃ hi nopasartavya-maraṇasya*): for it is to be avoided, not to be approached, of the one without debt. रेक्णोऽरणोऽपार्णो भवति (*rekṇo 'raṇo 'pārṇo bhavati*): aranah means one who is without debt. रेक्ण इति धननाम रिच्यते प्रयतो नित्यस्य रायः पतयः स्याम (*rekṇa iti dhananāma ricyate prayato nityasya rāyaḥ patayaḥ syāma*): reknah is a name of wealth; it is left behind by the one who is attentive; may we be lords of the lasting wealth. पित्र्यस्येव धनस्य (*pitryasyeva dhanasya*): as of the wealth of the father. न शेषो अग्ने अन्यजातमस्ति (*na śeṣo agne anyajātamasti*): there is no offspring born of another, O Agni. शेष इत्यपत्यनाम शिष्यते प्रयतोऽचेतयमानस्य तत्रमत्स्य भवति मा नः पथो विदूदुष इति (*śeṣa ityapatyanāma śiṣyate prayato 'cetayamānasya tatramatsya bhavati mā naḥ patho vidūduṣa iti*): sesah is a name of apatya, it remains behind; it belongs to the one who is without understanding. तस्योत्तरा भूयसे निर्वचनाय (*tasyottarā bhūyase nirvacanāya*): the next verse is for a fuller explanation of it. 2
+
+<!-- P3401868 -->
+The meaning of the verse परिषद्यं ह्यरणस्य (*pariṣadyaṃ hyaraṇasya*) is this: is not wealth a full and capable means for a good state free from debt? Therefore may we become owners of imperishable wealth. O Agni, a son born in another's womb does not have the true pride of being a son. Do not obstruct the paths that lead to the begetting of a son for me, who am not of full understanding.
+
+<!-- P3401869 -->
+परिहर्तव्यं हि नोपसर्तव्यं (*parihartavyaṃ hi nopasartavyaṃ*): for it is to be avoided, not to be approached. अरणस्य रेक्ण अरणोऽपार्णो भवति (*araṇasya rekṇa araṇo 'pārṇo bhavati*): aranah means one who is without debt. रेक्ण इति धननाम (*rekṇa iti dhananāma*): reknah is a name of wealth. रिच्यते प्रयतः स्याम (*ricyate prayataḥ syāma*): it is left behind by the one who is attentive; may we be. पित्र्यस्येव धनस्य (*pitryasyeva dhanasya*): as of the wealth of the father. न शेषो अग्ने अन्यजातमस्ति शेष इत्यपत्यनाम (*na śeṣo agne anyajātamasti śeṣa ityapatyanāma*): there is no offspring born of another, O Agni; sesah is a name of apatya. शिष्यते प्रयतः (*śiṣyate prayataḥ*): it remains behind, being attentive. अचेतयमानस्य तत्रमत्स्य भवति (*acetayamānasya tatramatsya bhavati*): it belongs to the one who is without understanding. मा नः पथो विदूदुष इति (*mā naḥ patho vidūduṣa iti*): do not cut off our paths.
+
+<!-- P3401870 -->
+In this verse, which has the form of a dialogue between the sage Vasistha and Agni, when the sons of the sage Vasistha had been killed for other reasons, he prays to Agni with the wish that a son should be born to him again, and he desires that it should be an aurasa son. क्रीतक कृत्रिमद-त्त्रकादीनां पुत्राणामन्यतमं कुरुष्व पुत्रमिति (*krītaka kṛtrimada-ttrakādīnāṃ putrāṇāmanyatamaṃ kuruṣva putramiti*): make for me a son, one of the sons beginning with the purchased, the made, the adopted and the like. **NOTE** Among sons there are many kinds. One kind is that those who have no children take the children of others for a price, bring them up, protect them like their own children, and regard them as sons. A son of this kind is called a kritaka (purchased) son. A man who, from many causes such as disease, has no power to beget a son in his own wife, causes a son to be begotten in his wife by another man (his relative or a different man), and regards that son as his own son. A son of this kind is called a krtrima (made) son. When he has no son, he receives the child of another, who is fit, as an adoption, that is, receives him in the manner stated by the sastra, and regards him as his heir. A son of this kind is called a datta (given) son. These three kinds are generally in practice. Yet, desiring none of these, the sage Vasistha asks Agni for an aurasa son, who is born of his own body in contact with his wife. Among the many kinds of sons mentioned above, the aurasa son is the best, because he is born of one's own body; in this view there is no doubt or difference of opinion. All accept this. Further:
+
+<!-- P3401871 -->
+अंगादंगात्संभवसि हृदयादधिजायसे (*aṅgādaṅgātsambhavasi hṛdayādadhijāyase*): you are born from limb to limb, you are born from the heart. आत्मा वै पुत्रनामासि स जीव शरदः शतं (*ātmā vai putranāmāsi sa jīva śaradaḥ śataṃ*): you are indeed the self, called son; live a hundred autumns.
+
+<!-- P3401872 -->
+(Taittiriya, Ekagni Kanda 2-11)
+
+<!-- P3401873 -->
+A Sruti sentence of this kind supports these. This is a sentence that the father speaks to his son who has just been born (at the jatakarma, while smelling the son's head). O son, you are born of my own limbs and heart. Therefore I myself am in you in the form of a son. In truth there is no difference between me and you. Live, obtaining a life of a hundred years: this is the meaning of this blessing mantra. Therefore the aurasa son is the best among sons, and the sage Vasistha has prayed to Agni, in this verse and in the next, to grant him such an aurasa son.
+
+**Progress note:** Done through PDF page 329
