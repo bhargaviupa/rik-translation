@@ -41,3 +41,5 @@
 | windows 124-128 | agent sonnet | (pending) | |
 | windows 124-128 | agent sonnet | 204,534 tokens | |
 | windows 129-133 | agent sonnet | (pending) | |
+| windows 129-133 | agent sonnet | 231,563 tokens | |
+| windows 134-138 | agent sonnet | (pending) | |
