@@ -10993,4 +10993,140 @@ Its meaning is--Agni was born the first time in the heavenly worlds. The second 
 <!-- P3403583 -->
 मंदिने (*mandine*), that is, स्तुतिकर्मणः (*stutikarmaṇaḥ*) of the action of praise; it means worthy of praise or of being praised.
 
-**Progress note:** Done through PDF page 597
+<!-- done W0120 (PDF pp. 597-601) -->
+<!-- P3403584 -->
+प्र मंदिने पितुमदर्चता वचो यः कृष्णगर्भा निरहन्नृजिश्वना (*pra mandine pitumadarcatā vaco yaḥ kṛṣṇagarbhā nirahannṛjiśvanā*) To the praiseworthy one offer speech rich in food, who with Rijishvan slew the pregnant (wives) of Krishna, अवस्यवो वृषणंवज्रदक्षिणां मरुत्वंतं सख्याय हवामहे (*avasyavo vṛṣaṇaṃvajradakṣiṇāṃ marutvantaṃ sakhyāya havāmahe*) desiring help, we call for friendship the showerer who holds the thunderbolt in his right hand, the one accompanied by the Maruts.
+
+<!-- P3403585 -->
+(Rigveda Samhita 1-181-1)
+
+<!-- P3403586 -->
+Its meaning is--O priests, Indra is one who rejoices in hymns. Recite to him in abundance the hymn-speech accompanied by oblations. That Indra, joined with his friend the king named Rijishvan, not only killed the asura named Krishna but also killed his pregnant wives, so that no asura offspring remained. We too, desiring protection, call to us for friendship the showerer of desired objects, who holds the thunderbolt in his right hand and is accompanied by the Maruts, Indra.
+
+<!-- P3403587 -->
+गौः (*gauḥ*) (the word gau), 54.
+
+<!-- P3403588 -->
+गौर्व्याख्यातः (*gaurvyākhyātaḥ*) Gau has been explained.
+
+<!-- P3403589 -->
+The word गौः (*gauḥ*) (in the senses of cow and so on) we have explained and described before. (Nirukta chapter 2 section 6)
+
+<!-- P3403590 -->
+Thus the twenty-fourth section (khanda).
+
+<!-- P3403591 -->
+Here the twenty-fourth section is concluded.
+
+<!-- P3403592 -->
+Divider.
+
+<!-- P3403593 -->
+Now the twenty-fifth section (khanda).
+
+<!-- P3403594 -->
+The twenty-fifth section.
+
+<!-- P3403595 -->
+अत्राह गोरमन्वत नाम त्वष्टुरपीच्यं (*atrāha goramanvata nāma tvaṣṭurapīcyaṃ*) Here indeed they perceived the name of the cow, the hidden one of Tvashtr, इत्था चंद्रमसो गृहे (*itthā candramaso gṛhe*) thus in the house of the moon. (Rigveda Samhita 1-84-15) अत्र ह गोः सममंसतादित्यरश्मयः स्वं नामापीच्यमपगतमपचित-मपिहितमंतर्हितं वामुत्र चंद्रमसो गृहे (*atra ha goḥ samamaṃsatādityaraśmayaḥ svaṃ nāmāpīcyamapagatamapacita-mapihitamantarhitaṃ vāmutra candramaso gṛhe*) Here indeed the rays of the sun thought of the cow's own name, apichya, meaning gone away, put aside, covered, hidden, or yonder in the house of the moon. गातु-व्याख्यातः (*gātu-vyākhyātaḥ*) Gatu has been explained. गातुं कृणवन्नुषसो जनायेत्यपि निगवो भवति (*gātuṃ kṛṇavannuṣaso janāyetyapi nigavo bhavati*) There is also a Vedic passage: making a path for the people of the dawn. दंसयः कर्माणि दंसयंत्येनानि (*daṃsayaḥ karmāṇi daṃsayantyenāni*) Dansayah means works, for these are accomplished. कुत्सायु मन्मन्नह्यश्च दंसय इत्यपि निगमो भवति (*kutsāyu manmannahyaśca daṃsaya ityapi nigamo bhavati*) There is also a Vedic passage: for Kutsa, thinking of him, and the serpents, your works. स तूताव नेनमश्नोत्यंहतिः (*sa tūtāva nenamaśnotyaṃhatiḥ*) He prospers; distress does not reach him. स तूताव नैनमंहतिरश्नोत्यंहति-श्चांहश्चांपुश्च हंतेर्निरूढोपधाद्विपरीतं (*sa tūtāva nainamaṃhatiraśnotyaṃhati-ścāṃhaścāmpuśca hanternirūḍhopadhādviparītaṃ*) He prospers; distress does not reach him; the words anhati, anhas and anhu are from the root han (to strike), with the fixed penultimate letter reversed. बृहस्पते चयस इत्वियारुं (*bṛhaspate cayasa itviyāruṃ*) O Brihaspati, you pierce the one who is hostile. बृहस्पते यच्चातयसि देवपीयुं पीयतिर्हिंसाकर्मा वियुते द्यावापृथिव्यौ वियवनात् (*bṛhaspate yaccātayasi devapīyuṃ pīyatirhiṃsākarmā viyute dyāvāpṛthivyau viyavanāt*) O Brihaspati, when you strike the reviler of the gods; piyati is an action of injury; viyute means heaven and earth, from being separated. सामान्यावियुते दूरे अंते (*sāmānyāviyute dūre ante*) Samanya, separate, far apart, at the ends. समानं संमानमात्रं भवति मात्रा मानाद्दूरं व्याख्यातमंतोऽततेर्ऋधगिति पृथग्भावस्य प्रवचनं भवतथाप्यृध्नोत्यर्थे दृश्यते (*samānaṃ saṃmānamātraṃ bhavati mātrā mānāddūraṃ vyākhyātamanto 'taterṛdhagiti pṛthagbhāvasya pravacanaṃ bhavatathāpyṛdhnotyarthe dṛśyate*) Samana means just equal measure; matra (measure) is from mana (measuring); dura (far) has been explained; anta (end) is from the root at (to go); rdhak is a statement of separateness, yet it is also seen in the sense of prospering. ऋधगया ऋधगुताशमिष्ठाः (*ṛdhagayā ṛdhagutāśamiṣṭhāḥ*) Rdhak, they sacrificed; rdhak, and the best appeasers. ऋध्नुवन्नयाक्षीर्ऋ-ध्नुवन्नशमिष्ठा इति चास्या इति चास्येति चोदात्तं प्रथमादेशेनुदात्तमन्यादेशे तीव्रार्थतरमुदात्तमु- ल्लीयोर्थतरमनुदात्तं (*ṛdhnuvannayākṣīrṛ-dhnuvannaśamiṣṭhā iti cāsyā iti cāsyeti codāttaṃ prathamādeśenudāttamanyādeśe tīvrārthataramudāttamu- llīyorthataramanudāttaṃ*) Prospering, he sacrificed; prospering, the best appeasers; and the forms asya and asye: the acute accent in the first substitution, the grave in the other; the acute has the stronger sense, the grave the weaker. अस्या ऊ षु ण उप सातये भुवोऽहेळमानो ररिवा अजाश्व श्रवस्यतामजाश्व (*asyā ū ṣu ṇa upa sātaye bhuvo 'heḷamāno rarivā ajāśva śravasyatāmajāśva*) For the winning of this, be to us unangered and generous, O Aja-horsed one, to those who seek fame, O Aja-horsed one. अस्यै नः सातयः उपभवाहेळमानोऽक्रुध्यन्नरिवाना-तिरभ्यस्तोऽजाश्वेति पूषणमाहाजाश्वाजा अजना अथानु-दात्तं (*asyai naḥ sātayaḥ upabhavāheḷamāno 'krudhyannarivānā-tirabhyasto 'jāśveti pūṣaṇamāhājāśvājā ajanā athānu-dāttaṃ*) For this, for our winning, be near; unangered means not growing wroth; ariva... the reduplicated form; "Aja-horsed" he says of Pushan; aja is from aja (driving); then the unaccented. दीर्घायुरस्याः यः पतिर्जीवाति शरदः शतं (*dīrghāyurasyāḥ yaḥ patirjīvāti śaradaḥ śataṃ*) Long-lived be her husband; may he live a hundred autumns. दीर्घायुरस्या यः पतिर्जीवतु स शरदः शतं शरच्छ्रुता अस्यावोषधयो भवंति शीर्णा आप इति वास्येत्यस्या इत्येतेन व्याख्यातं (*dīrghāyurasyā yaḥ patirjīvatu sa śaradaḥ śataṃ śaracchrutā asyāvoṣadhayo bhavanti śīrṇā āpa iti vāsyetyasyā ityetena vyākhyātaṃ*) Let her husband be long-lived and live a hundred autumns; the plants of this one are autumn-ripened, or the waters are dried up; asya and asyah are explained by this. 25
+
+<!-- P3403596 -->
+Divider.
+
+<!-- P3403597 -->
+अत्राह गोरमन्वत नाम त्वष्टुरपीच्यं (*atrāha goramanvata nāma tvaṣṭurapīcyaṃ*) Here indeed they perceived the name of the cow, the hidden one of Tvashtr, इत्था चंद्र- मसो गृहे (*itthā candra- maso gṛhe*) thus in the house of the moon.
+
+<!-- P3403598 -->
+(Taittiriya Brahmana 1-3-8)
+
+<!-- P3403599 -->
+अत्र ह गोः सममंसतादित्यरश्मयः स्वं नामापीच्य- मपचितमपगतमपिहितमंतर्हितं वामुत्र चंद्र- मसो गृहे (*atra ha goḥ samamaṃsatādityaraśmayaḥ svaṃ nāmāpīcya- mapacitamapagatamapihitamantarhitaṃ vāmutra candra- maso gṛhe*) Here indeed the rays of the sun thought of the cow's own name, apichya, meaning gone away, put aside, covered, hidden, or yonder in the house of the moon. (1) The meaning of the Rik अत्राह (*atrāha*): they found here the radiance of the shining Aditya, hidden in the night, in the orb of the moon moving here.
+
+<!-- P3403600 -->
+Here the word अपीच्यं (*apīcyaṃ*) is explained as अपचितं अपगतं अपहितं अंतर्हितं (*apacitaṃ apagataṃ apahitaṃ antarhitaṃ*). The rays of the sun go out from the orb of the sun and enter the orb of the moon and are hidden in it; that is, since they have gathered in the interior, they are not visible to the eye. Yet the light of those rays is seen by our eyes as ordinary light, without much brilliance **NOTE**. अपीच्यं (*apīcyaṃ*) means अंतर्हितं (*antarhitaṃ*), gathered within.
+
+<!-- P3403601 -->
+इत्था (*itthā*)--in this manner, that is, the meaning is that the rays of the sun are reflected on the orb of the moon. At night the sun is not seen. Then the radiance belonging to the sun falls on the watery orb of the moon, dispels the darkness in the night as in daytime and produces light. Therefore people understand that the moon, thus endowed with light, is itself the sun (since the light of the moon comes from the sun). The commentators have said that since Indra is reckoned as one of the twelve Adityas, and Indra himself produces light both by day and by night, this Rik should be understood as addressed to Indra. Since in this Rik the radiance of the moon is prominent, this Rik has its application in the Chandramasyeshti.
+
+<!-- P3403602 -->
+That is, one ray among the rays of the sun, named Sushumna, falls on the orb of the moon and makes it shine. This must be understood by looking at it from the earlier point of view. Since the moon shines by the ray of the sun, it must be understood that the light in the moon has come from the sun itself. Because it is said आदित्यो (*ādityo*)**NOTE**पिगौरुच्यते (*pigaurucyate*) (Nighantu 3-6) the Aditya too is called gau; so here gau is a name for the Aditya, and सर्वे (*sarve*)**NOTE**पि रश्मयो गाव उच्यंते (*pi raśmayo gāva ucyante*) all the rays too are called gavah (Nighantu 2-7); gavah is also a name for the rays of the sun.
+
+<!-- P3403603 -->
+गातुः (*gātuḥ*) (the word gatu), 55.
+
+<!-- P3403604 -->
+गातुर्व्याख्यातः (*gāturvyākhyātaḥ*) Gatu has been explained. गातुं कृणवन्नुषसो जनाय इत्यपि निगमो भवति (*gātuṃ kṛṇavannuṣaso janāya ityapi nigamo bhavati*) There is also a Vedic passage: making a path for the people of the dawn.
+
+<!-- P3403605 -->
+The meaning of the word gatu has already been explained before. Gatu means going or protection. The Vedic sentences गातुं कृण्वन्नुषसो जनाय (*gātuṃ kṛṇvannuṣaso janāya*) and गातुं यज्ञाय गातुं यज्ञपतये (*gātuṃ yajñāya gātuṃ yajñapataye*) and so on are examples.
+
+<!-- P3403606 -->
+दंसयः (*daṃsayaḥ*) (the word dansayah), 56.
+
+<!-- P3403607 -->
+दंसयः कर्माणि दंसयंत एनानि (*daṃsayaḥ karmāṇi daṃsayanta enāni*) Dansayah means works, for these are accomplished. कुत्साय मन्मन्नह्यश्च दंसयः इत्यपि निगमो भवति (*kutsāya manmannahyaśca daṃsayaḥ ityapi nigamo bhavati*) There is also a Vedic passage: for Kutsa, thinking of him, and the serpents, your works.
+
+<!-- P3403608 -->
+तव त्य इंद्र सख्येषु वह्नय ऋतं मन्वाना व्यदर्दिरुर्बलं (*tava tya indra sakhyeṣu vahnaya ṛtaṃ manvānā vyadardirurbalaṃ*) O Indra, in your friendship those bearers of oblations, observing the sacred order, split open Bala, यत्रा दशस्यन्नुषसो रिणन्नपः कुत्साय मन्मन्नह्यश्च दंसयः (*yatrā daśasyannuṣaso riṇannapaḥ kutsāya manmannahyaśca daṃsayaḥ*) when, honouring (you), you released the dawns and the waters; for Kutsa, thinking of him, were the works against the serpent.
+
+<!-- P3403609 -->
+(Rigveda Samhita 10-138-1)
+
+<!-- P3403610 -->
+Its meaning is--O Indra, while your friendship was there, those Angirasa sages, who offer hymns and oblations to the gods and who know the performance of sacrifice, split open the asura named Vala who had stolen the cows of the gods. When Kutsa praised you, you made the dawns for him, that is, made light, released the waters that had been covered by Vritra and brought them out from there; and all the works of the asura Vritra, who obstructs the waters, became fruitless.
+
+<!-- P3403611 -->
+दंसयः कर्माणि दंसयंत एतानि (*daṃsayaḥ karmāṇi daṃsayanta etāni*) Dansayah means works, for these are accomplished. कुत्साय मन्मन्नह्यश्च दंसयः इत्यपि निगमो भवति (*kutsāya manmannahyaśca daṃsayaḥ ityapi nigamo bhavati*) There is also a Vedic passage: for Kutsa, thinking of him, and the serpents, your works. दंसयः (*daṃsayaḥ*) means works, deeds; because these are done and completed, they are called dansayah. Ordinarily the works done by servants (Shudras, cultivators, farmers) are called dansaya.
+
+<!-- P3403612 -->
+तूताव (*tūtāva*) (the word tutava), 57.
+
+<!-- P3403613 -->
+स तूताव नैनमश्नोत्यंहतिः (*sa tūtāva nainamaśnotyaṃhatiḥ*) He prospers; distress does not reach him. स तुताव नैनमंहतिरश्नोत्यंहतिश्चांहश्चांहुश्च हंतेर्निरूढोपधाद्विपरीतं (*sa tutāva nainamaṃhatiraśnotyaṃhatiścāṃhaścāṃhuśca hanternirūḍhopadhādviparītaṃ*) He prospers; distress does not reach him; the words anhati, anhas and anhu are from the root han (to strike), with the fixed penultimate letter reversed.
+
+<!-- P3403614 -->
+यस्मै त्वं मा यजसे स साधत्यनर्वा क्षेति दधते सुवीर्यं (*yasmai tvaṃ mā yajase sa sādhatyanarvā kṣeti dadhate suvīryaṃ*) For whom you sacrifice, he succeeds; unassailed he dwells, he who holds heroic strength; स तूताव नैनमश्नोत्यंहतिरग्ने सख्ये मा रिषामा वयंतव (*sa tūtāva nainamaśnotyaṃhatiragne sakhye mā riṣāmā vayantava*) he prospers, distress does not reach him; O Agni, in your friendship may we not be harmed.
+
+<!-- P3403615 -->
+(Rigveda Samhita 1-94-3)
+
+<!-- P3403616 -->
+Its meaning is--O Agni, the sacrificer for whom you perform a sacrifice addressed to the gods obtains his desired objects. He lives free from care, without the fear of enemies' siege. He obtains wealth that is the means of excellent strength. He obtains prosperity. Poverty has no contact with him. O Agni, since we are in friendship with you, favour and protect us so that we may not be harmed.
+
+<!-- P3403617 -->
+The word तूताव (*tūtāva*) means he obtains prosperity. The words अंहतिः अंहः अंहुः (*aṃhatiḥ aṃhaḥ aṃhuḥ*) are formed from the root हंति (*hanti*). These words have the meanings of injury, sinful action and so on.
+
+<!-- P3403618 -->
+चयसे (*cayase*) (the word chayase), 58.
+
+<!-- P3403619 -->
+बृहस्पते चयस इत्प्रियारुं (*bṛhaspate cayasa itpriyāruṃ*) O Brihaspati, you pierce the one who is hostile. बृहस्पते याच्च्यातयसि देवपीयुं पीयतिर्हिंसाकर्मा (*bṛhaspate yāccyātayasi devapīyuṃ pīyatirhiṃsākarmā*) O Brihaspati, when you strike the reviler of the gods; piyati is an action of injury.
+
+<!-- P3403620 -->
+यो त्वा देवोस्त्रिकं मन्यमानाः पापा भद्रमुपजीवंति पज्राः (*yo tvā devostrikaṃ manyamānāḥ pāpā bhadramupajīvanti pajrāḥ*) Those who, thinking you a god's..., sinful, live upon the good, the stout ones, न मूढ्येष अनुदासि वामुं बृहस्पते चयस इत्प्रियारुं (*na mūḍhyeṣa anudāsi vāmuṃ bṛhaspate cayasa itpriyāruṃ*) you do not grant desirable wealth to the foolish; O Brihaspati, you pierce the one who is hostile.
+
+<!-- P3403621 -->
+(Rigveda Samhita 1-190-5)
+
+<!-- P3403622 -->
+Its meaning is--O revered Brihaspati, those sinners who live worn out by sin, thinking of you, the auspicious one, as an old cow, a useless one, to such sinners of wicked mind you never give the desired riches. But those who offer soma and perform sacrifice you certainly favour.
+
+<!-- P3403623 -->
+चयसे (*cayase*) means चातयसि (*cātayasi*), you strike, you injure. पीयतिः (*pīyatiḥ*) also means to injure.
+
+<!-- P3403624 -->
+वियुते (*viyute*) (the word viyute), 59.
+
+<!-- P3403625 -->
+वियुते द्यावापृथिव्यौ वियवनात् (*viyute dyāvāpṛthivyau viyavanāt*) Viyute means heaven and earth, from being separated. समान्या वियुते दूरे अंते (*samānyā viyute dūre ante*) Samanya, separate, far apart, at the ends. समानं संमानमात्रं भवति मात्रा मानाद्दूरं व्याख्यातमंतोततेः (*samānaṃ saṃmānamātraṃ bhavati mātrā mānāddūraṃ vyākhyātamantotateḥ*) Samana means just equal measure; matra (measure) is from mana (measuring); dura (far) has been explained; anta (end) is from the root at (to go).
+
+<!-- P3403626 -->
+इम्मै वै सहासांते शम्मामात्रं न्यैतामिति ह विज्ञायते (*immai vai sahāsānte śammāmātraṃ nyaitāmiti ha vijñāyate*) So it is known: these two sat together and went off with measure of peace. समान्या वियुते दूरे अंते ध्रुवे पदे तस्थतुर्जागरूके (*samānyā viyute dūre ante dhruve pade tasthaturjāgarūke*) The two, alike and apart, far at the ends, stand in the firm place, watchful; उत स्वसारा युवती भवंती आदु ब्रुवाते मिथुनानि नाम (*uta svasārā yuvatī bhavantī ādu bruvāte mithunāni nāma*) and being sisters and young women, they declare their names as pairs.
+
+<!-- P3403627 -->
+(Rigveda Samhita 3-54-7)
+
+<!-- P3403628 -->
+Its meaning is--Heaven and earth, who have attained unity of purpose through mutually helpful works and yet are far apart, intent on their tasks, are established in the eternal region of the atmosphere. And, ever young and as sisters, they are called by designating each other with names that denote a pair.
+
+**Progress note:** Done through PDF page 601
