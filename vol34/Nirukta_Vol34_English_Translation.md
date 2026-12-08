@@ -12880,4 +12880,113 @@ Here the explanation of the word मिथुन (*mithuna*) (mithuna) is given.
 <!-- P3404196 -->
 यत्र विवदेते देव्यौ होतारावयं चाग्निरसौ च मध्यमः कतरो नौ यज्ञे भूयो वेदेत्याशक्नुवंति सत्सहमुदनं समानख्याना ऋत्विजस्ते-षां यज्ञं समश्नुवानानां को न इदं विवक्ष्यतीति (*yatra vivadete devyau hotārāvayaṃ cāgnirasau ca madhyamaḥ kataro nau yajñe bhūyo vedetyāśaknuvanti satsahamudanaṃ samānakhyānā ṛtvijaste-ṣāṃ yajñaṃ samaśnuvānānāṃ ko na idaṃ vivakṣyatīti*) Where the two divine Hotris dispute, this Agni and that middle one, which of us two knows more in the sacrifice? The priests of equal standing are able to reach the joint feast; among them, as they attain the sacrifice, who of us will declare this? (Ni. 6-30). The seer has praised this Vaishvanara fire in this Rik, accepting it as the earthly fire. Of the lower and the upper fires who know the matter of the sacrifice, which knows more? Who is able to decide this matter? The priests and others who take equal shares in the sacrifice are able to decide it. दैव्यौ होतारौ (*daivyau hotārau*) means the Hotris who are of divine nature, the fire called Hotri who invokes the gods in the sacrifice. Since the word होतारौ (*hotārau*) here is in the dual, the two deities are the earthly fire (the sacrificial fire) established on the earth and the wind or lightning fire in the middle region. Since both are only different forms of fire, they are addressed by the dual word Hotarau. अवरः परश्च (*avaraḥ paraśca*) means the lower and the upper. The lower is to be understood as the earthly fire in the earth region, and परः (*paraḥ*) as the fire (lightning) in the middle region. Which of these two has the greater knowledge? Among the priests who take equal shares, that is, the chief parts, in rites such as the sacrifice and know the matter of the sacrifice well, which priest is able to decide this matter? तस्योत्तरा भूयसे निर्वचनाय (*tasyottarā bhūyase nirvacanāya*) The next verse is for fuller explanation of it. यावन्मात्रमुषसो न प्रतीकं सुपर्ण्यो वसते मातरिश्वः (*yāvanmātramuṣaso na pratīkaṃ suparṇyo vasate mātariśvaḥ*) As long as Matarishva, the winged one, dwells not in the face of the dawns. तावद्धात्युप यज्ञमायन्ब्राह्मणो होतुरवरो निषीदन् (*tāvaddhātyupa yajñamāyanbrāhmaṇo hoturavaro niṣīdan*) So long the Brahmana, sitting lower than the Hotri, comes to the sacrifice (Rigveda Samhita 10-88-19). यावन्मात्रमुषसः प्रत्यक्तं भवति प्रतिदर्शनमिति वास्त्युपमानस्य संप्रत्य-र्थे प्रयोग इहेव निधेहीति यथा सुपर्ण्यः सुपतना एता रात्रयो वसते मातरिश्वन्ज्योतिर्वर्णस्य तावदुपदधाति यज्ञमागच्छन् ब्राह्मणो होतास्याग्नेर्होतुरवरो निषीदन् (*yāvanmātramuṣasaḥ pratyaktaṃ bhavati pratidarśanamiti vāstyupamānasya sampratya-rthe prayoga iheva nidhehīti yathā suparṇyaḥ supatanā etā rātrayo vasate mātariśvanjyotirvarṇasya tāvadupadadhāti yajñamāgacchan brāhmaṇo hotāsyāgnerhoturavaro niṣīdan*) As long as the face of the dawns is visible, or as long as one sees them; the usage of the comparison is in the sense of "now", as in "put it just here"; as the well-flying nights, Matarishva dwells in the light-coloured one; so long he sets forth the sacrifice, coming to it, the Brahmana, the Hotri of this fire, sitting lower than the Hotri (Ni. 6-31). A further Rik is given as an example on this matter. In the previous Rik Agni and Vayu are praised. In this Rik only Agni is praised. Matarishva (the wind) was asked concerning a certain person whether the Brahmana, the human Hotri taking part in the sacrifice, can hold, that is, can know, the knowledge (the understanding of the performance of the sacrifice) possessed by Agni, the Hotri of the gods; and that person has given the following answer to it.
 
-**Progress note:** Done through PDF page 815
+<!-- done W0168 (PDF pp. 816-820) -->
+<!-- P3404197 -->
+O Matarishva, as long as (for what length of time) the birds with excellent wings hold the dawn, so long the Brahmana, the human Hotri, seated in the sacrificial enclosure near the sacrificial fire at a lower place than the fire, holds that, that is, understands a little by the favour of the fire. The word for "not" in this Rik does not carry the sense of comparison; it has the sense of "now" (samprati). Just as the word for "here" means "in this place", yet the sentence इहैव निधेहि (*ihaiva nidhehi*) has the sense of "put it down now", so it is to be understood. Therefore the sentence यावन्मात्रमुषसो न प्रतीकं (*yāvanmātramuṣaso na pratīkaṃ*) means: for just so long as the dawn-time at the end of the night extends, that is, for what length of time (only a short time). The sentence सुपर्ण्यः सुपतना एता रात्रयो वसते मातरिश्वन् (*suparṇyaḥ supatanā etā rātrayo vasate mātariśvan*) means: O Matarishva, the birds with excellent wings, flying, hold the dawn-time. That is, the birds here mean the nights. The word सुपर्ण्य (*suparṇya*) which indicates this means various wings; it indicates the sense of the various (excellent) colours of the dawn-time. Therefore the sense of suparnyah is that when the dawn rises at the end of the night, that dawn has various or lovely colours. The duration of this dawn-time is very small. Since the sun rises very quickly after the dawn-time, the time of dawn is very small in measure: only for a very short time, is the sense. The human Hotri is lower than the divine Hotri, Agni. Therefore the Brahmana, the human Hotri, seated at a lower place than the fire established on the sacrificial altar, performs the work of the Hotri only for a very short time, by the favour of Agni, who is specially wise; this is the main sense. From this the smallness of man and the greatness of Agni become evident. Since in this Rik it is said that the Brahmana, the human Hotri, seated at the sacrificial altar, performs the work of the Hotri praising Agni, the divine Hotri, it is clearly shown that here by the Vaishvanara fire the earthly fire is praised and not the Aditya. होतृजपस्त्वन्नग्निर्वैश्वानरीयो भवति देव सवितरेतं त्वा वृणतेऽग्निं होत्राय सह पित्रा वैश्वानरेणेतिममेवाग्निं सवितारमाह सर्वस्य प्रसवितारं मध्यमं वोत्तमं वा पितरं (*hotṛjapastvannagnirvaiśvānarīyo bhavati deva savitaretaṃ tvā vṛṇate 'gniṃ hotrāya saha pitrā vaiśvānareṇetimamevāgniṃ savitāramāha sarvasya prasavitāraṃ madhyamaṃ vottamaṃ vā pitaraṃ*) The muttered prayer of the Hotri is addressed to Agni Vaishvanara: "O god Savitri, the Hotri chooses you, Agni, for the office of Hotri, together with your father Vaishvanara"; he calls this very Agni Savitri, the begetter of all, and the father, either the middle one or the highest. यस्तु सूक्तं भजते यस्मै हविर्निरुप्यतेऽयमेव सोऽग्निर्वैश्वानरः (*yastu sūktaṃ bhajate yasmai havirnirupyate 'yameva so 'gnirvaiśvānaraḥ*) But he to whom the hymn is addressed, and for whom the oblation is poured out, he is this very Agni Vaishvanara. निपातमेवैते उत्तरे ज्योतिषी एतेन नामधेयेन भजेते भजेते (*nipātamevaite uttare jyotiṣī etena nāmadheyena bhajete bhajete*) These two higher lights share this name only by chance (Ni. 6-31). The muttered mantras and the like that the Hotri recites in the sacrifice address and praise Vaishvanara, not Agni; the mantra mutter is: देवसवितरेतं त्वा वृणतेऽग्निं होत्राय सह पित्रा वैश्वानरेण (*devasavitaretaṃ tvā vṛṇate 'gniṃ hotrāya saha pitrā vaiśvānareṇa*). This sentence means: O shining god Savitri, the Hotri has chosen you, that is, Agni, for the work of praising, together with your father Vaishvanara. An explanation of this sentence is necessary. Here the seer has called Agni Savitri. Here Savitri (the word savitri) means the producer of all things (or creatures). It is in this sense that this word is used here. He has addressed as father either the wind of the middle region or the Aditya of the highest (heavenly) region. That Vaishvanara to whom the hymn is addressed and for whom the oblation is offered is this earthly fire. As said in sentences such as सूर्यो वैश्वानरः (*sūryo vaiśvānaraḥ*) (the sun is Vaishvanara) and अग्निर्वैश्वानरः (*agnirvaiśvānaraḥ*) (Agni is Vaishvanara), the light of the form of lightning in the middle region and the light of the form of the Aditya in the heavenly region, these two lights, are spoken of by the one name Vaishvanara. That is, the main sense is that the earthly fire, spoken of by the word Vaishvanara, shines in three forms: in heaven in the form of the Aditya, in the atmosphere in the form of lightning, and on earth in the form of the earthly fire. Virudhah (9). वीरुध ओषधयो भवन्ति विरोहणात् (*vīrudha oṣadhayo bhavanti virohaṇāt*) The virudhs are plants, from growing up. वीरुधः पार-यिष्णवः (*vīrudhaḥ pāra-yiṣṇavaḥ*) The virudhs, the bringers across; इत्यपि निगमो भवति (*ityapi nigamo bhavati*) there is also this Vedic passage (4). Virudhah means plants, the herbs used for medicine. From growing up: since they grow on the earth they have received the name virudhah. The illustrative Rik: ओषधीः प्रतिमोदध्वं पुष्पवतीः प्रसूवरीः (*oṣadhīḥ pratimodadhvaṃ puṣpavatīḥ prasūvarīḥ*) Rejoice, O plants, flowering and fruitful; अश्वा इव सजित्वरीर्वीरुधः पारयिष्णवः (*aśvā iva sajitvarīrvīrudhaḥ pārayiṣṇavaḥ*) like victorious horses, the virudhs that carry across (Rigveda Samhita 10-97-3). Its meaning: O plants, you who are furnished with flowers and rich in fruit, be givers of delight, conquering the diseases of men as horses conquer in battle, having the growth of many branches and carrying all across from disease. Nakshaddabham (10). नक्षद्दाभमश्नुवानदाभमभ्यशनेन दभ्नोतीति (*nakṣaddābhamaśnuvānadābhamabhyaśanena dabhnotīti*) Nakshaddabha is one who, reaching, harms the one approaching by coming near. नक्षद्दाभं ततुरिं पर्वतेष्ठाम् (*nakṣaddābhaṃ taturiṃ parvateṣṭhām*) The one who harms the approaching, the swift, the dweller on the mountain; इत्यपि निगमो भवति (*ityapi nigamo bhavati*) there is also this Vedic passage (5). नक्षद्दाभं (*nakṣaddābhaṃ*) means one who rushes forward and confronts the enemy.
+
+<!-- P3404198 -->
+The illustrative Rik:
+
+<!-- P3404199 -->
+तमु नः पूर्वे पितरो नवग्वाः सप्त विप्रासो अभि वाजयंतः (*tamu naḥ pūrve pitaro navagvāḥ sapta viprāso abhi vājayantaḥ*) Him our ancient fathers, the Navagvas, the seven sages, desiring food, नक्षद्दाभं ततुरिं पर्वतेष्ठामद्रोघवाचं मतिभिः शविष्ठं (*nakṣaddābhaṃ taturiṃ parvateṣṭhāmadroghavācaṃ matibhiḥ śaviṣṭhaṃ*) with hymns approached the one who harms the approaching, the swift, mountain-dwelling, of true speech, the mightiest.
+
+<!-- P3404200 -->
+(Rigveda Samhita 6-22-2)
+
+<!-- P3404201 -->
+Its meaning:
+
+<!-- P3404202 -->
+The ancient Angirases, called Navagvas, seven in number, wise, desiring food and our fathers, praised with hymns that same Indra, who checks enemies that rush upon him, who is swift, who dwells on the mountain, whose command is not transgressed and who is full of strength.
+
+<!-- P3404203 -->
+That is: योऽभ्यशनेन दभ्नोति हिनस्ति स नक्षद्दाभ इत्युच्यते (*yo 'bhyaśanena dabhnoti hinasti sa nakṣaddābha ityucyate*) he who harms, injures, by coming near is called nakshaddabha. नक्षद्दाभ (*nakṣaddābha*) is the name of one who harms, that is, strikes, a man who is trying to come near. Or the name nakshaddabha belongs to one who rushes with speed at an enemy approaching him or coming before him and strikes him with a weapon. And this name also applies to one who dwells on a mountain. On this matter the present Rik itself, नक्षद्दाभं ततुरिं पर्वतेष्ठां (*nakṣaddābhaṃ taturiṃ parvateṣṭhāṃ*), is given as the example.
+
+<!-- P3404204 -->
+Askridhoyuh (11)
+
+<!-- P3404205 -->
+अस्कृधोयुरकृध्वायुः, कृध्विति ह्रस्वनाम निकृत्तं भवति (*askṛdhoyurakṛdhvāyuḥ, kṛdhviti hrasvanāma nikṛttaṃ bhavati*) Askridhoyu is akridhvayu; krudhu is a name for short, it means cut off. यो अस्कृधोयुरजरः स्वर्वान् (*yo askṛdhoyurajaraḥ svarvān*) He who has long life, ageless, possessed of light; इत्यपि निगमो भवति (*ityapi nigamo bhavati*) there is also this Vedic passage (5).
+
+<!-- P3404206 -->
+The illustrative Rik:
+
+<!-- P3404207 -->
+तमिूमह इंद्रमस्य रायः पुरुवीरस्य नृवतः पुरुक्षोः (*tamiūmaha indramasya rāyaḥ puruvīrasya nṛvataḥ purukṣoḥ*) We beg him, Indra, for this wealth, rich in many heroes, in men and in abundant food. यो अस्कृधोयुरजरः स्वर्वांतमा भर हरिवो मादयध्यै (*yo askṛdhoyurajaraḥ svarvāntamā bhara harivo mādayadhyai*) He who has long life, ageless, possessed of light: bring him, O lord of the bay horses, that we may rejoice.
+
+<!-- P3404208 -->
+(Rigveda Samhita 6-22-3)
+
+<!-- P3404209 -->
+Its meaning:
+
+<!-- P3404210 -->
+For this wealth, which is accompanied by many heroic sons and the like, filled with attendants and rich in cattle and other possessions, we beg that same Indra. O Indra, lord of horses named Hari, bring, for our satisfaction, that wealth which is continuous without break, permanent, free from decay and full of happiness.
+
+<!-- P3404211 -->
+अस्कृधोयुः (*askṛdhoyuḥ*) means one of long life. The word कृधु (*kṛdhu*) means निकृत्तं (*nikṛttaṃ*), cut off, shortened. अकृध (*akṛdha*) means not shortened, one whose life (ayuh) is long. Therefore the word अस्कृधोयुः (*askṛdhoyuḥ*) or अकृध्वायुः (*akṛdhvāyuḥ*) means one whose life is not short, that is, long; the sense is one who lives for a long time. On this matter the present Rik itself is given as the example.
+
+<!-- P3404212 -->
+Thus the third section
+
+<!-- P3404213 -->
+Here the third section is concluded.
+
+<!-- P3404214 -->
+The fourth section
+
+<!-- P3404215 -->
+The fourth section
+
+<!-- P3404216 -->
+आजासः पूषणं रथे निशृंभास्ते जनश्रियं (*ājāsaḥ pūṣaṇaṃ rathe niśṛmbhāste janaśriyaṃ*) The goats, the firm-stepping ones, carry in the chariot Pushan, the glory of the people, देवं वहन्तु बिभ्रतः (*devaṃ vahantu bibhrataḥ*) the god, bearing him. आवहन्वाः पूषणं रथं निश्रथ्यहारिणस्ते जनश्रियं जातश्रियं बृबदुक्थो महदुक्थो वक्तव्य- मस्मा उक्थमिति बृबदुक्थो वा (*āvahanvāḥ pūṣaṇaṃ rathaṃ niśrathyahāriṇaste janaśriyaṃ jātaśriyaṃ bṛbaduktho mahaduktho vaktavya- masmā ukthamiti bṛbaduktho vā*) Let them bring Pushan to the chariot, they who carry without slackening, the glory of the people, the glory of those born; Brihaduktha is one with great praise, or one to whom praise is to be spoken, or Brihaduktha. बृबदुक्थं हवामह इत्यपि निगमो भवति ऋदूदरः सोमो मृदूदरो मृदुरुदरेष्विति वा (*bṛbadukthaṃ havāmaha ityapi nigamo bhavati ṛdūdaraḥ somo mṛdūdaro mṛdurudareṣviti vā*) "We call Brihaduktha": there is also this Vedic passage. Rijudara is soma, mridudara, soft in the belly, or soft in the bellies. ऋदूदरेण सख्या सचेयेत्यपि निगमो भवति (*ṛdūdareṇa sakhyā saceyetyapi nigamo bhavati*) "May I be joined in friendship with the soft-bellied one": there is also this Vedic passage. ऋदूपे इत्युपरिष्टाद् व्याख्यास्यामः (*ṛdūpe ityupariṣṭād vyākhyāsyāmaḥ*) The word rijupe we shall explain further on. पुलुकामः पुरुकामः (*pulukāmaḥ purukāmaḥ*) Pulukama is purukama, of many desires. पुलुकामो हि मर्त्य इत्यपि निगमो भवति (*pulukāmo hi martya ityapi nigamo bhavati*) "For mortal man is of many desires": there is also this Vedic passage. असिन्वती असज्ज्वादन्तौ (*asinvatī asajjvādantau*) Asinvati: the two that do not eat, not clinging. असिन्वती बभ्रती भूर्यत्त इत्यपि निगमो भवति (*asinvatī babhratī bhūryatta ityapi nigamo bhavati*) "The two not eating, bearing much": there is also this Vedic passage. कपनाः कंपनः क्रिमयो भवन्ति (*kapanāḥ kampanaḥ krimayo bhavanti*) Kapanas are the trembling ones, they are worms. मोषथा वृक्षं कपनेव वेधस इत्यपि निगमो भवति (*moṣathā vṛkṣaṃ kapaneva vedhasa ityapi nigamo bhavati*) "You steal the tree like worms, O wise ones": there is also this Vedic passage. भाऋजीकः प्रसिद्धभाः (*bhāṛjīkaḥ prasiddhabhāḥ*) Bharijika is the well-known light. धूमकेतुः समिधा भाऋजीक इत्यपि निगमो भवति (*dhūmaketuḥ samidhā bhāṛjīka ityapi nigamo bhavati*) "The smoke-bannered one with fuel, the bright one": there is also this Vedic passage. रुजाना नद्यो भवन्ति रुजन्ति कूलानि (*rujānā nadyo bhavanti rujanti kūlāni*) Rujanas are rivers, for they break the banks. संरुजानाः पिपिष इंद्रशत्रुरित्यपि निगमो भवति (*saṃrujānāḥ pipiṣa indraśatrurityapi nigamo bhavati*) "Breaking, he crushed, the enemy of Indra": there is also this Vedic passage. जूर्णिर्जवतेर्वा द्रवतेर्वा दूनोतेर्वा (*jūrṇirjavatervā dravatervā dūnotervā*) Jurni is from the root jav, to move fast, or from dru, to run, or from du, to burn. क्षिस्त्रा जूर्णिर्न वक्षतीत्यपि निगमो भवति (*kṣistrā jūrṇirna vakṣatītyapi nigamo bhavati*) "Like a swift thrown one he does not carry": there is also this Vedic passage. परि फ्रंसमोमना वां वयोगात् (*pari phraṃsamomanā vāṃ vayogāt*) May the age of you two come round, with protection. पर्य्गाद्वां फ्रंसमहरवनेनान्नप् निशृंभाः (*parygādvāṃ phraṃsamaharavanenānnap niśṛmbhāḥ*) He went around you two, the lord of the sacrificial fuel; nishrimbhas (12).
+
+<!-- P3404217 -->
+निशृंभा निश्रथ्यहारिणः (*niśṛmbhā niśrathyahāriṇaḥ*) Nishrimbhas are those who carry without slackening. आजासः पूषणं रथे निशृंभास्ते जनश्रियम् (*ājāsaḥ pūṣaṇaṃ rathe niśṛmbhāste janaśriyam*) The goats carry in the chariot Pushan, the firm-stepping ones, the glory of the people, देवं वहन्तु बिभ्रतः (*devaṃ vahantu bibhrataḥ*) the god, bearing him. आवहन्वाः पूषणं रथे निश्रथ्यहारिणस्ते (*āvahanvāḥ pūṣaṇaṃ rathe niśrathyahāriṇaste*) Let them bring Pushan in the chariot, they who carry without slackening, जनश्रियं जातश्रियं (*janaśriyaṃ jātaśriyaṃ*) the glory of the people, the glory of the born (1).
+
+<!-- P3404218 -->
+निशृंभाः (*niśṛmbhāḥ*) means those of firm going.
+
+<!-- P3404219 -->
+The illustrative Rik:
+
+<!-- P3404220 -->
+अजासः पूषणं रथे निशृंभास्ते जनश्रियं (*ajāsaḥ pūṣaṇaṃ rathe niśṛmbhāste janaśriyaṃ*) May the goats, the firm-stepping ones, carry in the chariot Pushan, the glory of the people, देवं वहंतु बिभ्रतः (*devaṃ vahantu bibhrataḥ*) the god, bearing him.
+
+<!-- P3404221 -->
+(Rigveda Samhita 6-55-6)
+
+<!-- P3404222 -->
+Its meaning:
+
+<!-- P3404223 -->
+May the vehicles of the god Pushan, which are of the form of goats and draw the chariot together, seat Pushan, who is to come near the praiser, in the chariot, and bring him bearing him.
+
+<!-- P3404224 -->
+Here the word निशृंभाः (*niśṛmbhāḥ*) is an adjective of the word अजासः (*ajāsaḥ*), goats. It is well known that goats are the vehicles of the god Pushan (Ni. 2-28). निशृंभाः (*niśṛmbhāḥ*) means moving swiftly, setting down firm steps that do not slip. जनश्रियं (*janaśriyaṃ*) means जातश्रियं (*jātaśriyaṃ*), those who have wealth.
+
+<!-- P3404225 -->
+बृबदुक्थम् (*bṛbaduktham*) (13)
+
+<!-- P3404226 -->
+बृबदुक्थो महदुक्थो वक्तव्यमस्मा उक्थमिति बृबदुक्थो वा (*bṛbaduktho mahaduktho vaktavyamasmā ukthamiti bṛbaduktho vā*) Brihaduktha is one of great praise, or one to whom praise is to be spoken, or Brihaduktha. बृबदुक्थं हवामहे (*bṛbadukthaṃ havāmahe*) We call Brihaduktha; इत्यपि निगमो भवति (*ityapi nigamo bhavati*) there is also this Vedic passage (2).
+
+<!-- P3404227 -->
+The illustrative Rik:
+
+<!-- P3404228 -->
+बृबदुक्थं हवामहे सृप्रकरस्नमूतये (*bṛbadukthaṃ havāmahe sṛprakarasnamūtaye*) We call Brihaduktha, of the outstretched arms, for help, साधु कृण्वंतमवसे (*sādhu kṛṇvantamavase*) who does good, for aid.
+
+<!-- P3404229 -->
+(Rigveda Samhita 8-32-10)
+
+<!-- P3404230 -->
+Its meaning:
+
+<!-- P3404231 -->
+We pray and call upon Indra, who has stretched out his arms upward for the protection of the world, who performs various excellent deeds of valour in order to save the people of the world from distress, and who is praised with great hymns.
+
+<!-- P3404232 -->
+When Yaska gives the explanation of the word सृप्रः (*sṛpraḥ*), he has also given the explanation of the word सृप्रकरस्नं (*sṛprakarasnaṃ*) which occurs in this Rik.
+
+**Progress note:** Done through PDF page 820
