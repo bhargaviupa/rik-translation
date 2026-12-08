@@ -11,5 +11,6 @@
 | vol35 windows 36-40 | agent sonnet | 241,306 tokens | |
 | vol35 windows 41-45 | agent sonnet | 226,126 tokens | |
 | vol35 windows 46-50 | agent sonnet | 251,051 tokens | |
-| vol35 windows 51-55 | agent sonnet | (see hand-back) | |
-| vol35 windows 56-60 | agent sonnet | (pending) | |
+| vol35 windows 51-55 | agent sonnet | 246,526 tokens | |
+| vol35 windows 56-60 | agent sonnet | (see hand-back) | |
+| vol35 windows 61-65 | agent sonnet | (pending) | |
