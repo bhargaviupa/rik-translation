@@ -99,7 +99,7 @@ def build(mode='full'):
     bad = [(s[2], len(s[3]), EXPECTED.get(s[2])) for s in suktas if len(s[3]) != EXPECTED.get(s[2])]
     print('Rik-count check (sūkta, found, expected) mismatches:', bad)
 
-    toc = ['<section class="toc"><h2>Contents</h2><ul class="chap">']
+    toc = ['<section class="toc gen"><h2>Contents</h2><ul class="chap">']
     for cid, lab, inbody in front:
         if not inbody: toc.append(f'<li class="ch rm"><a href="#{cid}">{html.escape(lab)}</a></li>')
     toc.append('<li class="su"><a href="#part1">The Ṛgveda Saṃhitā — Maṇḍala 1, Sūktas 3–19</a></li>')

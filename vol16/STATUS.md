@@ -72,3 +72,5 @@ Hand changes to accented text (MANUAL rows in the cumulative accent report): 24 
 `vol16/AGENT_BRIEF.md`, `vol16/html/HEAD_FIXES.md`, `vol16/parts/batch_costs.md`, `vol16/review/accent_report_cumulative.tsv`, `vol16/review/doubts.tsv`, the last lines of the English file.
 
 - **Nov 18 2026, glosses (T12):** 9 more labelled glosses replaced by the marker `**GLOSS**` (9 markers in the volume now; removed text in `review/glosses_removed.tsv`, 2 labelled lines left in `review/glosses_left.tsv`); see `review/repair_log.md`. Unlabelled glosses not yet looked for. No final copy while a marker remains (D9).
+
+- 2026-12-02: English review PDF built (vol16/review/vol16_full_Eng.pdf, 1352 pages). Clean-up NOT run (dry run paren 83, ownnote 327: ownnote removed content: 'Gist so far' summaries of the bhāṣya on pp. 533, 705, 784 inside *[...]* notes); remarks and footnotes still print. NOTE 21, GLOSS 9, [sic] 118 stay.

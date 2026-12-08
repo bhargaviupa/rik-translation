@@ -27,3 +27,5 @@ Done through printed p. 600 (final). Audit PASS; Kannada headings written (61 s�
 0. 87 NOTE marks (not yet settled by `tools/rv/notes_resolve.py`: needs the user's yes) and 4 GLOSS marks; the QA sample and the finishing checklist (HANDBOOK §11) are not done; not merged to `main`.
 1. User: the 127 transcribed pages need a proofread against the scan (accents, uncertain words).
 2. Dispatcher: confirm sūkta range and the preface from the text before/while translating.
+
+- 2026-12-02: English review PDF built (vol22/review/vol22_full_Eng.pdf, 1111 pages). STATUS.md says 'Done through printed p. 600 (final)' although the progress line is not marked final in the md (prep report: completeness unclear; read vol22/STATUS.md). Clean-up dry run: nothing to remove. NOTE 52, GLOSS 4 print.

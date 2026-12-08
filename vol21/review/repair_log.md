@@ -10,3 +10,13 @@
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en deva 1, en latin 1, en latin-twin 1, kn kannada 1; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en deva 26, en latin 34, kn kannada 33; every change is a row of review/refs_applied.tsv.
 - 2026-11-28 (user): contents_en.json entry for Sūkta 63: the stray numeral ೧ (a footnote mark) removed from the incipit (⟦ಕ್ವ ೧ ತ್ಯಾ ವಲ್ಲೂ⟧ → ⟦ಕ್ವ ತ್ಯಾ ವಲ್ಲೂ⟧) and its printed footnote note removed; the supplied md is not changed.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (103 entries, 66 sūktas, pp. 1–828); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (103 entries, 66 sūktas, pp. 1–828); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 32 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 2 also in second_pass/open.tsv; 34 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 34 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 4 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 1 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

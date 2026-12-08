@@ -1,0 +1,53 @@
+id	action	old	new	odd	reason
+2	keep			0	Kannada ಸಾ. ಸಂ. ೧-೩೦-೩ = 1-30-3
+3	fix	(9-106-8)	(9-06-8)	1	Kannada ೯-೦೬-೮ (9-06-8) as printed; 106 is a guess, print followed
+4	keep			0	Kannada ತೈ. ಸಂ. ೨-೫-೨-೧ = 2-5-2-1; English already reads Tai. Saṃ.
+5	keep			0	Kannada ಐ. ಬ್ರಾ. ೧೨ ೨೧ (hyphen missing) = 12-21
+6	keep			0	Kannada ಆ. ೩-೪ = 3-4 as in English; bhāṣya block is Sanskrit, not touched
+7	keep			0	Kannada ಬೃ. ದೇ. ೩-೧೪೭ ರಿಂದ ೧೫೦ = 3-147 to 150
+8	keep			0	Kannada ಋ. ಸಂ. ೧-೧೧೬-೬ = 1-116-6
+9	keep			0	Kannada ೧-೩೩-೧೨ and ೬-೪೦-೧೦, ೧೧ = English numbers
+10	fix	(4-30-14	(4-34-14	0	Kannada ೪-೩೪-೧೪ (4-34-14) on p. 231
+11	keep			0	Kannada ಋ. ಸಂ. ೧-೧೬೧ ೧೧ (hyphen missing) = 1-161-11
+12	keep			0	No printed verse number to compare; heading is structural, English stays
+13	keep			0	Particulars garbled (ಸೂಕ್ತ—ಶಿಲ); no number in the English place; Kannada head line ಸೂಕ್ತ ೩೮ stays
+14	keep			0	Kannada ಆ. ೨-೧೨ = 2-12
+15	keep			0	Kannada ಅ. ೬-೧೨ = 6-12 (abbreviation only)
+16	keep			1	Kannada ೫-೬-೧ printed (5-6-1); elsewhere ೫-೬೧ on p. 438; print followed
+17	keep			0	Kannada ಐ. ಬ್ರಾ. ೨-೨೫ = 2-25 on p. 472
+18	keep			0	Kannada ೧೦-೧೧ = 10-11 (abbreviation garbled); quotation is Sanskrit
+19	keep			1	Kannada ಋ. ಸಂ. ೧೮-೧೪೧-೩ = 18-141-3; Maṇḍala 18 impossible, print followed
+20	keep			0	Kannada ಆ. ೩-೨ = 3-2
+21	keep			0	Kannada ಋ. ಸಂ. ೩-೮-೧೦ = 3-8-10 (abbreviation differs only)
+22	keep			0	Kannada ಋ. ಸಂ. ೧೦-೬೨-೬ = 10-62-6
+23	keep			0	Kannada ೧-೧೧೦-೨; ೩ = 1-110-2, 3
+24	fix	(1-8-59-5)	(1-859-5)	1	Kannada ೧-೮೫೯-೫ printed (1-859-5); impossible sūkta, print followed
+25	fix	(6-71-1, 2)	(6-711, 2)	1	Kannada ೬-೭೧೧, ೨ printed (6-711, 2); impossible, print followed
+26	keep			1	Kannada ೧೨-೧೩೯-೧ = 12-139-1; Maṇḍala 12 impossible, print followed
+27	keep			0	Kannada ೧೦-೬೫-೯ (10-65-9) on p. 592
+28	keep			0	Kannada ೮ ೮೭-೭ (hyphen missing) = 8-87-7
+29	fix	Ṛk 10-72-7	Ṛk 11-72-7	1	Kannada ೧೧-೭೨-೭ printed (11-72-7); Maṇḍala 11 impossible, print followed
+30	keep			0	Kannada ೧-೧೬೮-೫ = 1-168-5
+31	keep			0	Kannada ನಿ. ೧೦-೧೪ = 10-14 printed here
+32	keep			1	Kannada ನಿ. ೧೪-೧೫ = 14-15 as printed
+33	keep			0	Kannada ಆ. ೯-೧ = 9-1
+34	keep			1	Kannada ನಿ. ೯ ೪- printed broken; English as printed
+35	keep			0	English cites VII. 70-1 and 8-46-28 as in the printed English quotation (Kannada pp. 633 lines in English)
+36	keep			0	Kannada ಶ. ಬ್ರಾ. ೨-೬-೩-೮ = 2-6-3-8
+37	keep			1	Sanskrit block says eleven (ekādaśarcam), Kannada anuvāda says ಹದಿಮೂರು (thirteen); no digits; English stays
+38	keep			0	Kannada ಋ. ಸಂ. ೫-೪:-೬ garbled colon; digits 5-4-6 read as 5-40-6; English stays
+39	keep			0	Kannada ತೈ. ಬ್ರಾ. ೨-೪-೧.-೬ = 2-4-1-6
+40	keep			0	Kannada (-೦-೮೮-೧೮) first digit garbled; 88-18 agree; English stays
+41	keep			0	Kannada ೮ ೩೯-೮ = 8-39-8
+42	keep			1	Kannada ೮.೪೩-೩೧ and ೫ ೨-೩ printed so; English as printed
+43	keep			1	Kannada ೧೦-೮-೪ ; ೧೦-೧೫೬-೪ ; ೧೦-೨೮-೪ as printed; print followed
+44	keep			0	Kannada ೧:-೭೯-೫ garbled colon; digits 1-79-5 agree
+45	keep			0	Kannada ೧-೨೭.೭ ; ಸಾ. ಸಂ. ೨-೭೬೫ = 1-27-7; Sā. Ve. 2-765
+46	keep			1	Kannada :-೬-೩ first number illegible; English as printed
+47	keep			0	Kannada ಆ. ೪-೨೩ = 4-23
+48	keep			1	Kannada ನಿ. ೪+೪ = 4+4 as printed
+49	keep			0	Sanskrit block (pada) number, not touched; English has no number here
+50	keep			0	Kannada ಬೃ. ದೇ. ೨೫-೧೬ = 25-16 as printed
+51	keep			0	Kannada ಋ. ಸಂ. ೪-೧೩, ೧೪ = 4-13 and 4-14
+52	keep			0	Only number in English place is 1-3-16, Kannada ೧-೩-೧೬ same; no Bṛ. De. number in English
+53	keep			0	Kannada ಆ ೩-೧೨ = 3-12

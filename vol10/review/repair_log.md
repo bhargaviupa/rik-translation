@@ -1047,3 +1047,13 @@
 | 696 | `(Ṛ. Saṃ. 6-[?]-[?], as read "೬-೬೮-೧" [?].)` → `(Ṛ. Saṃ. 7-82-1.)` | SECOND-PASS Q1: Kannada p.696 ಋ. ಸಂ. 7-82-1 after indrāvaruṇā yuvam adhvarāya no (q233) |
 | 696 | `(Śa. Brā. 4-[?]-[?]-[?], as read "೪-೩-೩-೧೦" [?]; the opening is doubtful [?].)` → `(Śa. Brā. 4-2-3-10.)` | SECOND-PASS Q1: Kannada p.696 ಶ. ಬ್ರಾ. 4-2-3-10 after ukthebhyo hy enaṃ gṛhṇāṇi; doubt clause removed (q236) |
 | 696 | `(Ai. Brā. 4-12, as read "೪-೧೩" [?].)` → `(Ai. Brā. 4-12.)` | SECOND-PASS Q1: Kannada p.696 ಐ. ಬ್ರಾ. 4-12 (q241) |
+- 2026-11-28 front matter: the editor's Pīṭhike (source lines 378-470 of vol10/html/rig_10_1.html) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
+- 2026-11-28 (user: the preface must stand at the very top of the English file, as in the Kannada file): the English Preface section moved, unchanged, to directly under the title line (no line added, lost or changed; checked by script). It had been below the source/page-numbering notes (Vols 1–10) or the status note (Vol 14). Vols 7 and 8: the translator's note said 'placed here between the contents…'; reworded to say it is at the head of the file and where it stands in the book.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 15 sūktas, pp. 1–697); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 15 sūktas, pp. 1–697); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 20 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- legacy_to_rk.py: 16 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.

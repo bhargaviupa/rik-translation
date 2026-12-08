@@ -1,43 +1,10 @@
 # Rigveda Samhita — Volume 8 (English Translation)
 
-**Source:** `Rig_Vol8.pdf` (852 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 8**, "Prathamāṣṭakadalli ēḷaneya adhyāyavu" — the **Seventh Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas 95–112** (eighteen sūktas, read from the contents). Series: *Śrī Jayacāmarājendra Vedaratna Mālā*; translator and editor H. P. Venkata Rao (Āsthāna Mahāvidvān); printed at Sree Sharada Press, Mysore. PDF 1 is the cover (carrying the heading *Viṣayānukramaṇike*); PDF 2 the title page; PDF 3 a portrait; PDF 4 the list of the Vedavimarśana Vidvanmaṇḍali; PDF 5 a portrait; PDF 6–14 the Kannada *Pīṭhike* (preface, Roman folios i–ix); PDF 15–20 the contents (*Viṣayānukramaṇike*, folios x–xv).
-
-**Relation to earlier volumes:** a direct continuation of Volume 7 (Sūktas 81–94, the Sixth Adhyāya). All conventions of Volumes 1–7 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, [?] for doubtful readings and numerals, the source's own English reproduced with [sic], grammar pages noted briefly, accent marks not reproduced.
-
-**Page numbering:** PDF 21 is the title page of the Seventh Adhyāya (Om emblem, invocation, "Prathamāṣṭake saptamo 'dhyāyaḥ", and the first lines of Sāyaṇa's introduction) = printed page 1 (unnumbered); PDF 22 carries the printed folio 2. So **printed page = PDF page − 20**. The last topic of the contents is on printed p. 827; the last printed page is therefore about 832 (PDF 852).
-
-**Table of contents.** This volume's contents (PDF 15–20) is a topic index; the opening words of each Sūkta are as printed in its contents heading, the page numbers are the printed Kannada numerals read at 100 dpi (treat as approximate):
-
-| Sūkta | Opening words (as printed in the contents) | First printed page |
-|---|---|---|
-| 95 | *dve virūpe* | 1 |
-| 96 | *sa pratnathā* | 61 |
-| 97 | *apa naḥ śośucad agham* | 110 |
-| 98 | *vaiśvānarasya sumatau* | 134 |
-| 99 | *jātavedase sunavāma* | 157 |
-| 100 | *sa yo vṛṣā* | 165 |
-| 101 | *pra mandine* | 265 |
-| 102 | *imāṃ te dhiyam* | 313 |
-| 103 | *tat ta indriyam* | 356 |
-| 104 | *yoniṣ ṭa indra* | 394 |
-| 105 | *candramā apsv antaḥ* | 440 |
-| 106 | *indraṃ mitraṃ varuṇam* | 529 |
-| 107 | *yajño devānām* | 561 |
-| 108 | *ya indrāgnī* | 573 |
-| 109 | *vi hy akhyam manasā* | 620 |
-| 110 | *tataṃ me apaḥ* | 657 |
-| 111 | *takṣan ratham* | 701 |
-| 112 | *īḷe dyāvāpṛthivī* | 722 |
-
-*(Sūkta numbers and opening words were read from the Kannada-script contents; the Sanskrit opening words are the reading of the contents headings and are to be confirmed against each Sūkta's own heading when it is reached. The subject-index entries under each Sūkta, e.g. "the three kinds of birth of Agni" (95), the *nivid* (96), the story of the demoness Dīrghajihvī (97), the Aṅgirā and Marut discussions (100), the Ṛbhus (110), and the long list of the Aśvins' rescues (112), are not reproduced here; they recur in the Special Topics.)*
-
----
-
 ## ಪೀಠಿಕೆ — PĪṬHIKE (PREFACE of the translator, H. P. Venkata Rao) — Roman folios i–ix (PDF 6–14)
 
-*(Translated, as in Volume 7, and placed here between the contents note and the Seventh Adhyāya, where it stands in the book. Kannada prose rendered in plain English; the Sanskrit citations are in three layers; the small Kannada reference numerals are given as read and are doubtful [?]. Folios: PDF 6 = i (unnumbered head-page), PDF 7 = ii, PDF 8 = iii, and so on, folio = PDF − 5.)*
+*(Translated, as in Volume 7, and placed here at the head of the file (in the book it stands between the contents note and the Seventh Adhyāya), where it stands in the book. Kannada prose rendered in plain English; the Sanskrit citations are in three layers; the small Kannada reference numerals are given as read and are doubtful [?]. Folios: PDF 6 = i (unnumbered head-page), PDF 7 = ii, PDF 8 = iii, and so on, folio = PDF − 5.)*
 
-### Page i (PDF 6)
+### Printed p. i
 
 **Pīṭhike.**
 
@@ -79,7 +46,7 @@
 
 *(The line is that quoted in Volume 7, p. 566, from the* Bṛhaddevatā*; the print's reading is as given there.)*
 
-### Page ii (PDF 7)
+### Printed p. ii
 
 *(Running head: "ii".)*
 
@@ -127,7 +94,7 @@
 
 "— the twelve Ādityas are well known. Though the twelve, Bhaga and the rest, are thus well known, yet *ṛtāvarī yoṣā* (Ṛ. Saṃ. 9-114-3, as corrected by the reader): in the universal activity of Aditi, who is of the nature of the *ṛta*, Mitra and Varuṇa, *ṛtāvānā samrājā*, true and illuminators of the world (Ṛ. Saṃ. 8-257, as corrected by the reader) are the constant helpers."
 
-### Page iii (PDF 8)
+### Printed p. iii
 
 *(Running head: "iii".)*
 
@@ -171,7 +138,7 @@
 
 ---
 
-### Page iv (PDF 9)
+### Printed p. iv
 
 *(Running head: "iv".)*
 
@@ -196,7 +163,7 @@
 
 
 *(Read from the print letter by letter; several words — especially* prādhanvadyaṃ*,* praivādhanvadyaṃ *— are doubtful. **GLOSS**)*
-### Page v (PDF 10)
+### Printed p. v
 
 *(Running head: "v".)*
 
@@ -226,7 +193,7 @@
 
 "So, because Trita has a direct relation with Agni, and this is in Trita's own words, the views of the learned who state an identity with Indra, Vāyu and other deities may be said not to declare the right nature of Trita. That Trita is a portion (*aṃśa*) of Vaidyutāgni, the lightning-fire, must be stated on many authorities. To give the right reasons showing that this view is correct, and before concluding that he is called by the synonymous name Vaidyutāgni, [it is first needed, with great detachment and in a scholarly order,] to take up the Vedic studies…" *(continues on folio vi)*
 
-### Page vi (PDF 11)
+### Printed p. vi
 
 *(Running head: "vi".)*
 
@@ -254,7 +221,7 @@
 
 ---
 
-### Page vii (PDF 12)
+### Printed p. vii
 
 *(Running head: "vii".)*
 
@@ -308,7 +275,7 @@
 
 "In this part there is also, in the 14th Ṛk of the 112th sūkta (1-112-14, confirmed by the reader), the matter of Ātithigva and Divodāsa, which is somewhat open to discussion. There the word *ātithigva* is an epithet of Divodāsa. [The two kinds of sense of the word *ātithigva*, and the matter of Divodāsa, are explained as special topics of that Ṛk.] Some scholars say that Ātithigva and Divodāsa are two different persons; others, that they are the name of one person. But from the evidence of the Ṛksaṃhitā itself it can be said that although Divodāsa is one, the persons called Ātithigva are four. Divodāsa is one of these four Ātithigvas."
 
-### Page viii (PDF 13)
+### Printed p. viii
 
 *(Running head: "viii".)*
 
@@ -334,7 +301,7 @@
 
 "In the same way some other matters worthy of discussion have been explained, as suitable, in those contexts. Kutsa's feeling, language and style are mature. Kutsa is well known as foremost among devout praisers. Expressions such as '*agne sakhye mā riṣāmā vayaṃ tava*', '*apa naḥ śośucad agham*', '*marutvān no bhavatv indra ūtī*', '*vittaṃ me asya rodasī*' are examples of the expression of devotional feeling by the seer Kutsa. Since the sūktas of this seer will continue in the next adhyāya too, the maturity of Kutsa's poetic style will be explained in the next part, as far as is possible."
 
-### Page ix (PDF 14)
+### Printed p. ix
 
 *(Running head: "ix".)*
 
@@ -342,40 +309,374 @@
 
 *(Signature block, as printed:)* "Mysore. Vikṛti year, Caitra Śuddha Pratipad [as read: 'prathamā'], Sunday [*bhānuvāra*]. 19–3–1950. — Translator: H. P. Venkatarao, Āsthāna Mahāvidvān." *(A printer's ornament follows. The Pīṭhike ends here; PDF 19–3 are the contents.)*
 
+**Source:** `Rig_Vol8.pdf` (852 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 8**, "Prathamāṣṭakadalli ēḷaneya adhyāyavu" — the **Seventh Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas 95–112** (eighteen sūktas, read from the contents). Series: *Śrī Jayacāmarājendra Vedaratna Mālā*; translator and editor H. P. Venkata Rao (Āsthāna Mahāvidvān); printed at Sree Sharada Press, Mysore. PDF 1 is the cover (carrying the heading *Viṣayānukramaṇike*); PDF 2 the title page; PDF 3 a portrait; PDF 4 the list of the Vedavimarśana Vidvanmaṇḍali; PDF 5 a portrait; PDF 6–14 the Kannada *Pīṭhike* (preface, Roman folios i–ix); PDF 15–20 the contents (*Viṣayānukramaṇike*, folios x–xv).
+
+**Relation to earlier volumes:** a direct continuation of Volume 7 (Sūktas 81–94, the Sixth Adhyāya). All conventions of Volumes 1–7 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page before writing, [?] for doubtful readings and numerals, the source's own English reproduced with [sic], grammar pages noted briefly, accent marks not reproduced.
+
+**Page numbering:** PDF 21 is the title page of the Seventh Adhyāya (Om emblem, invocation, "Prathamāṣṭake saptamo 'dhyāyaḥ", and the first lines of Sāyaṇa's introduction) = printed page 1 (unnumbered); PDF 22 carries the printed folio 2. So **printed page = PDF page − 20**. The last topic of the contents is on printed p. 827; the last printed page is therefore about 832 (PDF 852).
+
+**Table of contents.** This volume's contents (PDF 15–20) is a topic index; the opening words of each Sūkta are as printed in its contents heading, the page numbers are the printed Kannada numerals read at 100 dpi (treat as approximate):
+
+| Sūkta | Opening words (as printed in the contents) | First printed page |
+|---|---|---|
+| 95 | *dve virūpe* | 1 |
+| 96 | *sa pratnathā* | 61 |
+| 97 | *apa naḥ śośucad agham* | 110 |
+| 98 | *vaiśvānarasya sumatau* | 134 |
+| 99 | *jātavedase sunavāma* | 157 |
+| 100 | *sa yo vṛṣā* | 165 |
+| 101 | *pra mandine* | 265 |
+| 102 | *imāṃ te dhiyam* | 313 |
+| 103 | *tat ta indriyam* | 356 |
+| 104 | *yoniṣ ṭa indra* | 394 |
+| 105 | *candramā apsv antaḥ* | 440 |
+| 106 | *indraṃ mitraṃ varuṇam* | 529 |
+| 107 | *yajño devānām* | 561 |
+| 108 | *ya indrāgnī* | 573 |
+| 109 | *vi hy akhyam manasā* | 620 |
+| 110 | *tataṃ me apaḥ* | 657 |
+| 111 | *takṣan ratham* | 701 |
+| 112 | *īḷe dyāvāpṛthivī* | 722 |
+
+*(Sūkta numbers and opening words were read from the Kannada-script contents; the Sanskrit opening words are the reading of the contents headings and are to be confirmed against each Sūkta's own heading when it is reached. The subject-index entries under each Sūkta, e.g. "the three kinds of birth of Agni" (95), the *nivid* (96), the story of the demoness Dīrghajihvī (97), the Aṅgirā and Marut discussions (100), the Ṛbhus (110), and the long list of the Aśvins' rescues (112), are not reproduced here; they recur in the Special Topics.)*
+
+## Table of Contents
+
+### The Seventh Adhyāya of the First Aṣṭaka.
+
+**95 — The ninety-fifth sūkta, beginning ⟦ದ್ವೇ ವಿರೂಪೇ⟧** — p. 1
+
+The application (viniyoga) of the sūkta. — p. 1
+
+The seer, deity and metres. — p. 3
+
+Description of the origin of Agni, etc. — p. 11
+
+The three kinds of birth of Agni. — p. 17
+
+The forms of Agni as lightning and the like. — p. 23
+
+Explanation of the meaning of the word ⟦ಭದ್ರ⟧ and explanation of the word ⟦ವಾಶ್ರಾಃ⟧, etc. — p. 35
+
+Explanation of the meaning of the word ⟦ಅದಬ್ಧೇಭಿಃ⟧, etc. — p. 51
+
+**96 — The ninety-sixth sūkta, beginning ⟦ಸ ಪ್ರತ್ನಥಾ⟧** — p. 61
+
+The application (viniyoga) of the sūkta. — p. 61
+
+The seer, deity and metres. — p. 62
+
+Explanation of the word ⟦ದ್ರವಿಣೋದಾಃ⟧. — p. 64
+
+The nature of the special mantra called ⟦ನಿವಿತ್⟧, etc. — p. 74
+
+Explanation of the word ⟦ಮಾತರಿಶ್ವಾ⟧. — p. 86
+
+Explanation of the word ⟦ಬುಧ್ನ⟧, etc. — p. 96
+
+The particles ⟦ನೂ ಚಿತ್⟧. — p. 100
+
+**97 — The ninety-seventh sūkta, beginning ⟦ಅಪ ನಃ ಶೋಶುಚತ್⟧** — p. 110
+
+The application (viniyoga) of the sūkta. — p. 110
+
+The seer, deity and metres. — p. 111
+
+The story of the demoness ⟦ದೀರ್ಘಜಿಹ್ವೀ⟧. — p. 113
+
+Explanation of the meaning of the word ⟦ಸೂರಯಃ⟧, etc. — p. 120
+
+Explanation of the word ⟦ಸಹಸ್ವಾನ್⟧, etc. — p. 125
+
+Explanation of the meaning of the word ⟦ಸ್ವಸ್ತಿ⟧. — p. 133
+
+**98 — The ninety-eighth sūkta, beginning ⟦ವೈಶ್ವಾನರಸ್ಯ ಸುಮತೌ⟧** — p. 134
+
+The application (viniyoga) of the sūkta. — p. 134
+
+The seer, deity and metres. — p. 135
+
+The greatness of Agni Vaiśvānara. — p. 137
+
+Account of the nature of Agni Vaiśvānara, according to the Śatapatha Brāhmaṇa. — p. 140
+
+The special application (viniyoga) of the Ṛk beginning ⟦ಪೃಷ್ಟೋ ದಿವಿ⟧. — p. 149
+
+**99 — The ninety-ninth sūkta, beginning ⟦ಜಾತವೇದಸೇ⟧** — p. 157
+
+The application (viniyoga) of the sūkta. — p. 157
+
+The seer, deity and metres. — p. 158
+
+The nature of Agni called ⟦ಜಾತವೇದಾಃ⟧, etc. — p. 160
+
+**100 — The one hundredth sūkta, beginning ⟦ಸ ಯೋ ವೃಷಾ⟧** — p. 165
+
+The application (viniyoga) of the sūkta. — p. 165
+
+The seer, deity and metres. — p. 166
+
+Discussion of the meaning of the words ⟦ವೃಷಾ⟧, ⟦ವೃಷನ್⟧ and the like. — p. 168
+
+The friendship of Indra with the Maruts, etc. — p. 172
+
+Explanation of the meanings of the words ⟦ವೃತ್ರ⟧ and ⟦ವೃತ್ರಹನ್⟧. — p. 179
+
+The story of the seer Aṅgiras. — p. 187
+
+The Maruts as sons of Rudra. — p. 193
+
+Derivation of the word ⟦ಮನ್ಯು⟧. — p. 198
+
+Explanation of the meaning of the word ⟦ಪ್ರಾಧತ್⟧, etc. — p. 212
+
+Explanation of the word ⟦ಜಾಮಿ⟧. — p. 221
+
+The two kinds of powers of Indra. — p. 225
+
+Explanation of the meaning of the word ⟦ಪಂಚಜನಾ⟧, etc. — p. 227
+
+Explanation of Indra's thunderbolt (vajra). — p. 232
+
+The subject of ⟦ಋಜ್ರಾಶ್ವ⟧, ⟦ನಾಹುಷ⟧ and others. — p. 247
+
+The nature and explanation of the ⟦ಉಕ್ಥ⟧ mantra. — p. 252
+
+**101 — The one hundred first sūkta, beginning ⟦ಪ್ರ ಮಂದಿನೇ⟧** — p. 265
+
+The application (viniyoga) of the sūkta. — p. 265
+
+The seer, deity and metres. — p. 267
+
+The subject of the asura named Śambara. — p. 274
+
+The account of Pipru and Śuṣṇa. — p. 275
+
+Explanation of the words ⟦ಬ್ರಹ್ಮವಾಹ⟧, ⟦ನಿಯುತ್ವ⟧ and the like. — p. 305
+
+Explanation of the meaning of the word ⟦ಸುಶಿಪ್ರ⟧. — p. 308
+
+**102 — The one hundred second sūkta, beginning ⟦ಇಮಾಂ ತೇ ಧಿಯಂ⟧** — p. 313
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 313
+
+Discussion of the meaning of the word ⟦ಸಿಮ⟧. — p. 335
+
+Explanation of the meaning of the word ⟦ಪುರಂದರ⟧, etc. — p. 339
+
+Discussion of Indra's might. — p. 344
+
+**103 — The one hundred third sūkta, beginning ⟦ತತ್ತ ಇಂದ್ರಿಯಂ⟧** — p. 356
+
+The translation (anuvāda) of the sūkta, and the seer, deity and metres. — p. 356
+
+Discussion of the meaning of the word ⟦ಇಂದ್ರಿಯ⟧. — p. 358
+
+The meanings of the words ⟦ಅಹಿಂ⟧ and ⟦ಅಹನ್⟧, etc. — p. 364
+
+Explanation of the words ⟦ಜಾತೂಭರ್ಮಾ⟧ and ⟦ಶ್ರದ್ಧಧಾನಃ⟧. — p. 370
+
+Explanation of the meaning of the word ⟦ವನ⟧. — p. 380
+
+Account of the asura named ⟦ಕುಯವ⟧. — p. 392
+
+**104 — The one hundred fourth sūkta, beginning ⟦ಯೋನಿಷ್ಟ ಇಂದ್ರ⟧** — p. 394
+
+The application (viniyoga) of the sūkta. — p. 394
+
+The seer, deity and metres. — p. 395
+
+Discussion of the meaning of the word ⟦ಯೋನಿ⟧. — p. 397
+
+Discussion of the meaning of the word ⟦ಆಯುಶ್ಯ⟧. — p. 411
+
+Examination of the word ⟦ಜೀವಶಂಸೇ⟧. — p. 423
+
+Indra's drinking of the soma juice. — p. 436
+
+**105 — The one hundred fifth sūkta, beginning ⟦ಚಂದ್ರಮಾ ಅಪ್ಸ್ವ⟧** — p. 440
+
+The application (viniyoga) of the sūkta. — p. 440
+
+The seer, deity and metres. — p. 441
+
+Account of the seers ⟦ಏಕತ⟧, ⟦ದ್ವಿತ⟧ and ⟦ತ್ರಿತ⟧. — p. 443
+
+The opinion of the Western scholar Wilson on the subject of Trita. — p. 445
+
+Explanation of the translation of the word ⟦ಸ್ವಃ⟧. — p. 455
+
+The meaning of the word ⟦ಅವಮ⟧, etc. — p. 459
+
+The subject of the thirty-three deities. — p. 464
+
+The praise and greatness of Trita. — p. 473
+
+Account of the seven rays. — p. 482
+
+The five deities who give the fruit of performing the sacrifice. — p. 486
+
+Discussion of the meaning of the word ⟦ಸುಪರ್ಣ⟧. — p. 491
+
+Account of Agni as kinsman of the gods. — p. 500
+
+Examination of the meaning of the word ⟦ಗಾತುವಿತ್⟧. — p. 508
+
+Account of the Devayāna and the Pitṛyāṇa. — p. 512
+
+Examination of the meaning of the word ⟦ಅಂಹುರ⟧. — p. 518
+
+**106 — The one hundred sixth sūkta, beginning ⟦ಇಂದ್ರಂ ಮಿತ್ರಂ⟧** — p. 529
+
+The application (viniyoga) of the sūkta. — p. 529
+
+The seer, deity and metres. — p. 530
+
+Explanation of the meaning of the word ⟦ಸುದಾನು⟧, etc. — p. 533
+
+Explanation of the meaning of the word ⟦ಆದಿತ್ಯ⟧. — p. 536
+
+Description of the nature of the Pitṛs, etc. — p. 540
+
+Explanation of the meaning of the word ⟦ನರಾಶಂಸ⟧, etc. — p. 546
+
+The account of Śaṃyu, son of Bṛhaspati. — p. 553
+
+Discussion of the meaning of the word ⟦ಅದಿತಿ⟧. — p. 559
+
+**107 — The one hundred seventh sūkta, beginning ⟦ಯಜ್ಞೋ ದೇವಾನಾಂ⟧** — p. 561
+
+The application (viniyoga) of the sūkta. — p. 561
+
+The seer, deity and metres. — p. 562
+
+The nature of the word ⟦ಯಜ್ಞ⟧. — p. 564
+
+**108 — The one hundred eighth sūkta, beginning ⟦ಯ ಇಂದ್ರಾಗ್ನೀ⟧** — p. 573
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 573
+
+Discussion of the companionship of Indra and Agni. — p. 575
+
+Indra's drinking of soma in abundance. — p. 581
+
+The valour, strength and other qualities of Indra and Agni. — p. 592
+
+Examination of the meaning of the word ⟦ಅಸುರ⟧. — p. 569
+
+The account of Yadu, Turvaśa, Druhyu, Anu and Pūru. — p. 604
+
+**109 — The one hundred ninth sūkta, beginning ⟦ವಿ ಹ್ಯಖ್ಯಂ ಮನಸಾ⟧** — p. 620
+
+The application (viniyoga) of the sūkta. — p. 620
+
+The seer, deity and metres. — p. 621
+
+Explanation of the meaning of the word ⟦ವಸ್ಯೈ⟧, etc. — p. 623
+
+The differences between ⟦ಜ್ಞಾಸ⟧ and ⟦ಸಜಾತ⟧ relatives. — p. 624
+
+The meaning of the word ⟦ವಿಜಾಮಾತು⟧, etc. — p. 629
+
+Explanation of the meaning of the word ⟦ಅದ್ರಿ⟧. — p. 633
+
+Explanation of the meaning of the word ⟦ಅಶ್ವಿನಾ⟧, etc. — p. 639
+
+Explanation of the meanings of the words ⟦ಚರ್ಷಣಿ⟧ and ⟦ಸಿಂಧು⟧. — p. 647
+
+The various meanings of the word ⟦ಶಿಕ್ಷತಿ⟧. — p. 651
+
+**110 — The one hundred tenth sūkta, beginning ⟦ತತಂ ಮೇ ಅಪಃ⟧** — p. 657
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 657
+
+Derivation of the word ⟦ಸಮುದ್ರ⟧, etc. — p. 660
+
+How the Ṛbhus received the hospitality of Āditya and became worthy of drinking soma at the sacrifice. — p. 666
+
+How the Ṛbhus made the sacrificial vessels, the camasa and others. — p. 671
+
+Explanation of the meaning of the word ⟦ಋಭು⟧. — p. 685
+
+How the Ṛbhus protected the calf that had no mother. — p. 693
+
+The companionship of Indra with the Ṛbhus, etc. — p. 699
+
+**111 — The one hundred eleventh sūkta, beginning ⟦ತಕ್ಷನ್ರಥಂ⟧** — p. 701
+
+The application (viniyoga) of the sūkta. — p. 701
+
+The seer, deity and metres. — p. 702
+
+Account of the artistic skill of the Ṛbhus. — p. 704
+
+Explanation of the word ⟦ರಥ⟧. — p. 711
+
+Explanation of the meanings of the words ⟦ಅರ್ವನ್⟧ and ⟦ಸಕ್ಷಣಿ⟧, etc. — p. 712
+
+**112 — The one hundred twelfth sūkta, beginning ⟦ಈಳೇ ದ್ಯಾವಾಪೃಥಿವೀ⟧** — p. 722
+
+The application (viniyoga) of the sūkta, and the seer, deity and metres. — p. 722
+
+Explanation of the meaning of the word ⟦ಕಾರ⟧, etc. — p. 726
+
+The distinctive features of the chariot of the Aśvins, etc. — p. 732
+
+How the Aśvins made the barren cow of the seer ⟦ಶಯು⟧ bear a calf and give milk, etc. — p. 736
+
+Discussion of the meaning of the word ⟦ದ್ವಿಮಾತಾ⟧. — p. 741
+
+How the Aśvins protected Rebha, Vandana and Kaṇva. — p. 746
+
+How they protected Bhujyu, Karkandhu and Vayya. — p. 753
+
+How they protected the king Śucanti, the seer Atri, Purukutsa and Pṛśnigu. — p. 757
+
+Explanation of the word ⟦ಪರಾವೃಜ⟧. — p. 762
+
+The subject of Parāvṛja, Ṛjrāśva and Śroṇa. — p. 763
+
+How the Aśvins freed the bird called Vartikā from the mouth of the wolf. — p. 764
+
+How they protected Vasiṣṭha and Kutsa. — p. 768
+
+How the Aśvins restored the severed leg of Viśpalā. — p. 771
+
+How they protected the king Vaśa. — p. 772
+
+The relation of ⟦ಪಜ್ರ⟧ with the Aṅgirases. — p. 775
+
+How the waterless river called Rasā was made to carry water. — p. 780
+
+How they protected the king Triśoka. — p. 781
+
+How they protected the seers Māndhātā and Bharadvāja. — p. 784
+
+The subject of Trasadasyu. — p. 789
+
+How they protected Vamra, Kali, Pṛthi and Vyaśva. — p. 792
+
+The account of the king Śaryāta. — p. 800
+
+How the king ⟦ವಿಮುದ⟧ was brought his wife and given her. — p. 807
+
+The subject of the king Sudās. — p. 808
+
+How the Aśvins rescued the king Bhujyu who was sinking in the sea; the account of Adhrigu. — p. 812
+
+The subject of Kṛśānu. — p. 816
+
+How they protected Kutsa Ārjuneya, Turvīti, Dabhīti, Dhvasanti and Puruṣanti. — p. 821
+
+The nature of the Prātaranuvāka mantras and the manner of reciting them, etc. — p. 827
+
 ---
 
 ## ॥ सप्तमोऽध्यायः ॥ — THE SEVENTH ADHYĀYA OF THE FIRST AṢṬAKA
 
-### Page 1 (PDF 21)
-
-*(Title page of the Seventh Adhyāya; no running head, no folio.)*
-
-॥ ॐ ॥ ॥ श्रीः ॥ ॥ श्री महागणाधिपतये नमः ॥ — *Oṃ. Śrīḥ. Śrī mahāgaṇādhipataye namaḥ.* — "Oṃ. Prosperity. Salutation to the glorious Lord of the Gaṇas." *(An Oṃ-emblem in a ring of rays stands above.)*
-
-Invocation verses (six lines; the same invocation as at the head of the earlier adhyāyas):
-
-> वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥
-> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
-> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
-
-*vāgīśādyāḥ sumanasaḥ sarvārthānām upakrame | yaṃ natvā kṛtakṛtyāḥ syus taṃ namāmi gajānanam ‖*
-*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tam ahaṃ vande vidyātīrthamaheśvaram ‖*
-*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmāt sarvaprayatnena vedam eva sadā japet ‖*
-
-*Translation (the same verses as in the earlier volumes, editorial and tentative):* "May the gods headed by Vāgīśa (Brahmā), by bowing to whom, at the beginning of all undertakings, [one] would be successful — to him I bow, the elephant-faced one. Him whose breath the Vedas are, who out of the Vedas fashioned the whole world — to him, Maheśvara, the holy ford of learning, I bow. The Veda is Śiva, Śiva is the Veda; the student of the Veda is Sadāśiva; therefore, with all effort, one should always recite the Veda alone."
+### Printed p. 1
 
 Title block:
-
-> सायणभाष्यसहिता — *sāyaṇabhāṣyasahitā* — "With Sāyaṇa's commentary"
-> ऋग्वेद संहिता — *ṛgveda saṃhitā* — "Ṛgveda Saṃhitā"
-> भाग—८ — *bhāga 8* — "Part 8"
-> ॥ प्रथमाष्टके सप्तमोऽध्यायः ॥ — *prathamāṣṭake saptamo 'dhyāyaḥ* — "In the first aṣṭaka, the seventh adhyāya"
-> ॥ ಮೊದಲನೆಯ ಅಷ್ಟಕದಲ್ಲಿ ಏಳನೆಯ ಅಧ್ಯಾಯವು ॥ — *modalaneya aṣṭakadalli ēḷaneya adhyāyavu* — "In the first aṣṭaka, the seventh adhyāya."
-> ॥ श्री गणेशायनमः ॥ — *śrī gaṇeśāya namaḥ* — "Salutation to the glorious Gaṇeśa."
-
-> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
-> *yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tam ahaṃ vande vidyātīrthamaheśvaram ‖*
 
 *(The verse is repeated here as printed.)*
 
@@ -384,7 +685,7 @@ Title block:
 > प्रथमे मण्डले पञ्चदशेऽनुवाके प्रथमं सूक्तं व्याख्यातं । द्वे विरूपे इत्येकादशर्चं द्वितीयं सूक्तं । अत्रानुक्रम्यते । द्वे एकादशौषसाय वाग्नेयं
 > *prathame maṇḍale pañcadaśe 'nuvāke prathamaṃ sūktaṃ vyākhyātaṃ | dve virūpe ity ekādaśarcaṃ dvitīyaṃ sūktaṃ | atrānukramyate | dve ekādaśauṣasāya vāgneyaṃ* *(the sentence continues on p. 2)*
 
-### Page 2 (PDF 22)
+### Printed p. 2
 
 *(Running head: left 2; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -400,11 +701,13 @@ Title block:
 
 *(A printer's ornament follows.)*
 
-### Page 3 (PDF 23)
+### Printed p. 3
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right: 3.)*
 
 **॥ ओं ॥ — *Oṃ.***
+
+## Sūkta 95 (Maṇḍala 1)
 
 **सूक्त — ९५ (Sūkta 95)**
 
@@ -412,7 +715,8 @@ Title block:
 ॥ अष्टक—१ ॥ अध्याय—७ ॥ वर्ग—१, २ ॥ — *Aṣṭaka 1; Adhyāya 7; Varga 1, 2.*
 *Number of Ṛks in the sūkta:* 11. *Ṛṣi:* Kutsa Āṅgirasa. *Devatā:* *agnir agnir auṣasyo vā* (as printed; presumably "Agni, or the Agni of the dawn", the first word repeated by the print [?]). *Chandas:* Triṣṭubh.
 
-### Rik 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.1)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -432,7 +736,7 @@ Title block:
 
 ---
 
-### Page 4 (PDF 24)
+### Printed p. 4
 
 *(Running head: left 4; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -446,7 +750,7 @@ Title block:
 
 *Grammatical tail of the bhāṣya (characterized, not transcribed; grammar words and sūtras named only where legible):* *svarthe* — root *ṛ* (to go), the suffix *thān* in the sense of the action or the object (*uṣikuṣigārtibhyas than*), first-syllable acute because the suffix is *ṇit*-marked; the compound 'those two whose purpose is fine' takes the accent of the later member's first syllable in a two-syllabled word (*dvyac chandasi*); *anyānyā* — the doubling of a pronoun in the sense of reciprocal action ('*karmavyatihāre sarvanāmno dve bhavata iti vaktavyam*'; '*samāsavac ca bahulam*', Pā. Sū. Vā. 8-1-12-11), with the accent of the repeated word (*āmreḍita*) as the unaccented second member; *dhāpayete* — root *dheṭ* (to drink), *ā*-substitution, *ṇic* in the causal sense, with the augment *puk* by the rule beginning *arti-hrī…* (Pā. Sū. 7-3-36), with a long discussion (clotted in the print) on whether the rule on 'the technical rule stated for the particular form' applies; *hariḥ* — root *hṛñ* (to take), the Uṇādi suffix *in*, first-syllable acute because of the *ñ*-marker; *bhavati* — the verb is unaccented after the nominative (the rule on '*ekānyābhyāṃ samarthābhyām*', Pā. Sū. 8-1-65) *(continues on p. 5)*.
 
-### Page 5 (PDF 25)
+### Printed p. 5
 
 *(Running head: left "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 5.)*
 
@@ -481,7 +785,7 @@ Title block:
 
 *(The Special Topics continue on p. 6.)*
 
-### Page 6 (PDF 26)
+### Printed p. 6
 
 *(Running head: left 6; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -511,7 +815,7 @@ Title block:
 
 ---
 
-### Page 7 (PDF 27)
+### Printed p. 7
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 7.)*
 
@@ -561,13 +865,13 @@ Title block:
 
 **॥ व्याकरणप्रक्रिया ॥ — Vyākaraṇa-prakriyā (Rik 95.1)** *(grammar pages, pp. 7–9, noted briefly; the sūtra numbers are given only where read, and all are doubtful [?])*
 
-### Page 8 (PDF 28)
+### Printed p. 8
 
 *(Running head: left 8; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
 *Grammar of Rik 95.1, p. 7 to p. 9 (grammar pages, noted briefly):* ***svarthe*** — root *ṛ* (to go); the suffix *thān* in the sense of the action or of the object by *uṣikuṣigārtibhyas thān*; *guṇa* of the root by *sārvadhātukārdhadhātukayoḥ*; *raparaḥ* by *uraṇ raparaḥ*; the suffix being *ṇit*-marked, initial acute by *ñnityādir nityam* (Pā. Sū. 1-197); the compound 'those two whose purpose is fine' has the later member's initial acute by *ādyudāttaṃ dvyac chandasi* (Pā. Sū. 6-2-119). — ***anyānyā*** — '*karmavyatihāre sarvanāmno dve bhavata iti vaktavyaṃ, samāsavac ca bahulam*' (Mahābhāṣya, as read): doubling is stated of pronouns in the sense of reciprocal action, with the compound-like treatment optional; so the pronoun *anya* is doubled; by the compound-like treatment, the case-ending is elided (*supo dhātuprātipadikayoḥ*); since the doubling arises on the strength of *bahulam*, the second is the *āmreḍita*, by *tasya paramām reḍitam* (Pā. Sū. 8-1-2), and has the unaccented *anudātta* by *anudātte ca* (Pā. Sū. 8-1-3). — ***dhāpayete*** — root *dheṭ* (to drink); *ā*-substitution by *āde ca upadeśe 'śiti* (Pā. Sū. 6-1-45); then *ṇic* by *hetumati ca* (Pā. Sū. 3-1-26), since the causer's action is shown; the root, ending in *a*-vowel after *ṇic*, takes the augment *puk* by *arti-hrī-…* (Pā. Sū. 7-3-36); the long discussion whether the *paribhāṣā* '*lakṣaṇapratipadoktayoḥ pratipadoktasyaiva grahaṇam*' (Paribhāṣā 115) applies, whether the form produced by a sūtra or the natural form is meant, and the sūtras *śācchāsā…* (Pā. Sū. 7-3-37) and *nigaraṇacalanārthebhyaś ca* (Pā. Sū. 1-3-89) with the vārttika *pādādiṣu dheṭa upasaṃkhyānam*, to explain how the *ātmanepada* arises for *dheṭ*, is given in the print (clotted in places; not reproduced); the *loṭ* dual third person *ātām*; *ṭita ātmanepadānāṃ ṭer e*; the *e*-ending; *āto ṅitaḥ* (Pā. Sū. 8-2-81) gives *iya* for the *ā*; *lopo vyor vali* elides the *y*; *guṇa* for *ṇic*'s *i* because of *śap*; *ay*-substitution; *nighāta* accent, following a verb-ending word.
 
-### Page 9 (PDF 29)
+### Printed p. 9
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 9.)*
 
@@ -575,7 +879,8 @@ Title block:
 
 ---
 
-### Rik 2
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.2)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -586,7 +891,7 @@ Title block:
 
 ---
 
-### Page 10 (PDF 30)
+### Printed p. 10
 
 *(Running head: left 10; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -607,7 +912,7 @@ Title block:
 
 *Grammatical tail of the bhāṣya (characterized, not transcribed):* *tvaṣṭuḥ* — from the root *tviṣ* (to shine), formed by the Uṇādi rule on *naptṛ-neṣṭṛ-tvaṣṭṛ…* (U. Sū. 2-96) with the ending in *tṛn* given irregularly, first-syllable acute as the suffix is *ṇit*-marked [as read]; *vibhṛtram* — root *hṛñ* (to take), *niṣṭhā* in the passive, with the Vedic addition of *r*; the *gati* (*vi*) keeps its natural accent (*gatir anantaraḥ*); *bha*-substitution by *hṛgrahor bhaḥ*, or the Uṇādi suffix *ktra*; *tigmānīkam* — root *tij* (to sharpen); the *k*-substitution (*kutva*) by *yujirucitijāṃ kuś ca* (U. Sū. 1-145) with *mak*; *anīkam* — root *an* (breathing), *kīkan* by *anidṛśibhyāṃ ca*; bahuvrīhi with the first member's natural accent; *pari ṣīm* — *ṣatva* by *pūrvapadāt*. *(Numerals and several words of the print are small and doubtful [?].)*
 
-### Page 11 (PDF 31)
+### Printed p. 11
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 11.)*
 
@@ -631,7 +936,7 @@ Title block:
 
 "The origin of Agni is described in many places. In some contexts the original place of the origin of Agni is said to be the atmosphere, and in others the earth. The description in this Ṛk gives room for both senses. First —" *(continues on p. 12)*
 
-### Page 12 (PDF 32)
+### Printed p. 12
 
 *(Running head: left 12; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -665,7 +970,7 @@ Title block:
 
 **GLOSS**
 
-### Page 13 (PDF 33)
+### Printed p. 13
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 13.)*
 
@@ -697,7 +1002,7 @@ Title block:
 
 ---
 
-### Page 14 (PDF 34)
+### Printed p. 14
 
 *(Running head: left 14; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -722,7 +1027,7 @@ Title block:
 
 ***tvaṣṭuḥ*** — root *tviṣ* (to shine); the suffix *tṛn* is given irregularly by the Uṇādi rule *naptṛ-neṣṭṛ-tvaṣṭṛ…* (U. Sū. 2-252); *ñit*/*nit*-marked, hence the first syllable acute by *ñnityādir nityam* (Pā. Sū. 6-1-197); the genitive/ablative singular *ṅas*: *ṛta ut* (Pā. Sū. 6-1-111) turns the *ṛ* and the *a* of the ending into a single *u*; the substitute for the *ṛ* gets *r* by *uraṇ raparaḥ*; the *s* after the *r* is lost by *rātsasya* (Pā. Sū. 8-2-24); the final *r* becomes *visarga* by *kharavasānayor visarjanīyaḥ*. — ***janayanta*** — root *janī* (to arise); *ṇic* by *hetumati ca* as the causer's action is shown; vṛddhi of the penultimate by *ata upadhāyāḥ*; for the *janījṛṣknasurañjo 'mantāś ca* group the *mit*-designation arises, so before *ṇic* the penultimate is shortened by *mitāṃ hrasvaḥ* (Pā. Sū. 6-4-92); *laṅ* in the present sense by *chandasi luṅlaṅliṭaḥ*; third person plural *jhi* → *anta* by *jho 'ntaḥ*; *śap*; guṇa for *ṇic* and *ay*-substitution; the augment *aṭ* does not arise by *bahulaṃ chandasy amāṅyoge 'pi*; *nighāta* accent after a verb-ending word.
 
-### Page 15 (PDF 35)
+### Printed p. 15
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 15.)*
 
@@ -730,7 +1035,8 @@ Title block:
 
 ---
 
-### Rik 3
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.3)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -739,7 +1045,7 @@ Title block:
 
 *trīṇi jānā pari bhūṣanty asya samudra ekaṃ divy ekam apsu | pūrvām anu pra diśaṃ pārthivānām ṛtūn praśāsad vi dadhāv anuṣṭhu ‖ 3 ‖*
 
-### Page 16 (PDF 36)
+### Printed p. 16
 
 *(Running head: left 16; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -762,7 +1068,7 @@ Title block:
 
 *Grammatical tail of the bhāṣya (characterized, not transcribed):* *jānā* — root *janī*; the suffix *ghañ* with initial acute because the word falls into the *vṛṣādi* group, the *śi* ending elided by *śeś chandasi bahulam*; *bhūṣanti* — root *bhūṣa* (to adorn), *bhvādi*; or from *bhū* in the *leṭ*, with *sip* (the form is explained by *sib bahulaṃ leṭi*), the non-addition of *iṭ* and of guṇa defended by the non-universality of augment-rules; *divi*, *apsu* — case-ending acute (*udidam*); *pārthivānām* — the *añ* suffix by *pṛthivyā ñāñau*; *praśāsat* — *śās* (to instruct), *śatṛ*, with the *num*-prohibition (the reduplicate-class rule *jakṣityādayaḥ ṣaṭ*, *nābhyastāc chatuḥ*); the accent of the later member of the *kṛt* compound; *anuṣṭhu* — a *ku* suffix given by the Uṇādi rule on *apa-duḥ-su-ṣṭha* (U. Sū. 1-26), by *bahulam* also after the root *sthā* with the prefix *anu*. *(The tail is partly clotted; sūtra numerals small and doubtful [?].)*
 
-### Page 17 (PDF 37)
+### Printed p. 17
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 17; foot: printer's signature "2 … Volume 8".)*
 
@@ -784,7 +1090,7 @@ Title block:
 
 ---
 
-### Page 18 (PDF 38)
+### Printed p. 18
 
 *(Running head: left 18; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -832,7 +1138,7 @@ Title block:
 
 "— and shows with it: '*tam akurvan tredhābhāvāya pṛthivyām antarikṣe divīti śākapūṇiḥ*' [as read] ('they made him threefold in being: on earth, in the atmosphere and in heaven' — so Śākapūṇi). Following Śākapūṇi's explanation, in these three places — the divisions of the earth, the atmosphere and the heavenly world — Agni has become manifest in three forms," *(continues on p. 19)*
 
-### Page 19 (PDF 39)
+### Printed p. 19
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 19.)*
 
@@ -864,13 +1170,13 @@ Title block:
 
 ***jānā*** — root *janī* (to arise); an *ñit*-suffix (*ghañ*); vṛddhi of the penultimate by *ata upadhāyāḥ*; though the final acute *karṣātvataḥ* (Pā. Sū. 6-1-159) would be due, since *vṛṣādi* is an *ākṛtigaṇa* the initial acute comes by *vṛṣādīnāṃ ca* (Pā. Sū. 6-1-203); in the neuter plural *śi* in place of *jas* and *śas* by *jaśśasoḥ śiḥ*; the *śi* elided by *śeś chandasi bahulam* (Pā. Sū. 6-1-70).
 
-### Page 20 (PDF 40)
+### Printed p. 20
 
 *(Running head: left 20; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
 *Grammar of Rik 95.3, continued (noted briefly):* ***bhūṣanti*** — root *bhūṣa* (to adorn), *bhvādi*; or from *bhū* (being): in the *leṭ* third person plural, *sip* by *sibbahulaṃ leṭi* (Pā. Sū. 3-1-34); the *iṭ* is not added because by the maxim '*āgamaśāstram anityam*' the augment-rule on *ārdhadhātukasyeḍ valādeḥ* does not apply, and by '*saṃjñāpūrvako vidhir anityaḥ*' the guṇa that would result from the suffix is not made; the ending *jhi* → *anta* by *jho 'ntaḥ* (Pā. Sū. 7-1-3); *ṣatva* for the *s* of *sip* by *ādeśapratyayayoḥ*; *nighāta*. — ***divi apsu*** — the locative singular and plural; in both, the case-ending acute by *ūḍidaṃ padādi…* (Pā. Sū. 6-1-171). — ***pārthivānām*** — 'these belong to the earth': *añ* by *pṛthivyā ñāñau* (Pā. Sū. 4-1-85-2), a suffix of the *prāg-dīvyatīya* class; since *ñit*, vṛddhi of the first vowel by *taddhiteṣv acām ādeḥ*; elision of the *ī* by *yasyeti ca*; the form *pārthiva*; initial acute by *ñnityādir nityam*; in the genitive plural, *nuṭ* by *hrasvanadyāpo nuṭ* and lengthening by *nāmi* (Pā. Sū. 6-4-3). — ***praśāsat*** — root *śās* (to instruct); *śatṛ* in the present sense; elision of *śap* by *adiprabhṛtibhyaḥ śapaḥ*; the words *jakṣityādayaḥ ṣaṭ* (Pā. Sū. 6-1-6) give the designation *abhyasta*, so *num* would arise before the *su*, but is prohibited by *nābhyastāc chatuḥ* (Pā. Sū. 7-1-78); the form *śāsat*; *pra* is a *gati*; by *gatikārakopapadāt kṛt* (Pā. Sū. 6-2-139) the accent of the first member of the *kṛt* compound is retained. — ***dadhau*** — root *ḍu dhāñ* (to hold, nourish); *liṭ*, third person singular; *nighāta*, after a verb-ending word. — ***anuṣṭhu*** — *anu* is the preposition; *ṣṭhā* (cessation of motion); *uṇādayo bahulam*: by the force of the word *bahulam*, the *ku* suffix prescribed for the root *sthā* by *apaduḥsuṣu sthaḥ* (U. Sū. 1-25) occurs here also, where *anu* comes first; the suffix being *kit*… *(continues on p. 21)*
 
-### Page 21 (PDF 41)
+### Printed p. 21
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 21.)*
 
@@ -878,7 +1184,8 @@ Title block:
 
 ---
 
-### Rik 4
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.4)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -903,7 +1210,7 @@ Title block:
 
 ---
 
-### Page 22 (PDF 42)
+### Printed p. 22
 
 *(Running head: left 22; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -925,7 +1232,7 @@ Title block:
 
 "None among you is able to know this Agni, who is hidden in each thing in a different form. This Agni, existing as a son in the cloud-waters in the form of lightning, afterwards accepts the oblation of the sacrifice and, as the scriptural saying has it, '*yajñād bhavati parjanyaḥ*' ['from the sacrifice comes the rain-cloud'], through the offering of the sacrifice" *(continues on p. 23)*
 
-### Page 23 (PDF 43)
+### Printed p. 23
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 23.)*
 
@@ -953,7 +1260,7 @@ Title block:
 
 **GLOSS** "Here *niṇyaḥ* is *antarhitaḥ, mūḍhacittaḥ*, 'hidden, of deluded mind': the sense is 'one of confused mind', 'one whose mind is agitated'; the cause is that the truth is beyond reach."
 
-### Page 24 (PDF 44)
+### Printed p. 24
 
 *(Running head: left 24; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -986,7 +1293,7 @@ Title block:
 
 **GLOSS** *(continues on p. 25)*
 
-### Page 25 (PDF 45)
+### Printed p. 25
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 25.)*
 
@@ -1011,7 +1318,7 @@ Title block:
 
 ---
 
-### Page 26 (PDF 46)
+### Printed p. 26
 
 *(Running head: left 26; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1019,7 +1326,7 @@ Title block:
 
 *imam*, concluded: *pūrvarūpa* (*ami pūrvaḥ*); the case-ending acute by *ūḍidaṃ padādi…*. — ***ciketa*** — root *kit* (to know); *liṭ* in the present sense by *chandasi luṅlaṅliṭaḥ* (Pā. Sū. 3-4-6); in the third person singular *ṇal* in place of the ending by *parasmaipadānāṃ ṇalatusus…* [as read]; reduplication of the root; the reduplicate keeps its first consonant (*ādihal śeṣaḥ*), *cutva* (*k* → *c*); guṇa of the light penultimate by *pugantalaghūpadhasya ca*; the form *ciketa*; *nighāta* after a verb-ending word. — ***janayata*** — as in 95.2: *ṇic* by *hetumati ca*, vṛddhi of the penultimate by *ata upadhāyāḥ*, *mit*-designation of the root by *janījṛṣknasurañjo 'mantāś ca* and shortening by *mitāṃ hrasvaḥ* (Pā. Sū. 6-4-92); after *ṇijanta*, as before, a Vedic *laṅ* in the present sense; the ending *ta* in the third person singular; *kartari śap*; guṇa and *ay* for the *ṇic*; *bahulaṃ chandasy amāṅyoge 'pi* gives non-addition of the augment *aṭ*; *nighāta*. — ***bahvīnām*** — the word *bahu*, when the feminine sense is intended, takes *ṅīṣ* by *nityaṃ chandasi* (Pā. Sū. 4-1-46); *yaṇ*-substitution (*bahv*); *bahvī* is the form; in the genitive plural, *ām*; because the stem ends in a *nadī*-word, *nuṭ* by *hrasvanadyāpo nuṭ*; since *nām* follows a *jyā*-ending word, the acute on *ām* by *jyāś chandasi bahulam* (Pā. Sū. 6-1-178). — ***apasām*** — root *āp* (to pervade), *svādi*; *asi* by *āpaḥ karmākhyāyāṃ hrasvo nuṭ ca vā* (U. Sū. 4-647): although the sense of 'work' is not present here, the suffix is applied by the wording *bahulam*; by that connexion the root's *ā* is shortened; the word *apas*; the *ā*-vowel after *p* acute through the suffix accent; genitive plural. — ***upasthāt*** — *upa* the preposition; *ṣṭhā* (cessation of motion); *upapadasthān* (*upatiṣṭhaty atra*, 'standing near it'); the *ka* suffix by *kṛtyalyuṭo bahulam* (Pā. Sū. 3-3-113), by the force of *bahulam* in the locative-type sense, and *ātaś copasarge* (Pā. Sū. 3-1-136) after the verb-root ending in *ā* when the *upasarga* is the upapada; since it is *kit*, the *ā* of the root is elided by *āto lopa iṭi ca* (Pā. Sū. 6-4-64); the accent of the *kṛt* compound — the first member's natural accent would arise, but since the word belongs to the *marudvṛdhādi* group, the first member's final acute by *marudvṛdhādīnāṃ chandasy upasaṃkhyānam* (Pā. Sū. 6-2-103-2); the fifth case, singular.
 
-### Page 27 (PDF 47)
+### Printed p. 27
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 27.)*
 
@@ -1027,7 +1334,8 @@ Title block:
 
 ---
 
-### Rik 5
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.5)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -1045,7 +1353,7 @@ Title block:
 
 *(Reading note, now that the Pada has been viewed: the Pada divides the Saṃhitā's* āviṣṭyaḥ *as* āviḥ-tyaḥ *as printed [the second part* tya*].)*
 
-### Page 28 (PDF 48)
+### Printed p. 28
 
 *(Running head: left 28; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1061,7 +1369,7 @@ Title block:
 
 "*āsu* — in these (cloud-)waters (Agni, in the form of lightning, among others); *cāruḥ* — of charming lustre; *jihmānām* — (in the form of waves) of the crooked waters; *upasthe* — in the sides; *svayaśāḥ* — making himself shine by himself; *ūrdhvaḥ* — one with the upward-turned flame; *āviṣṭyaḥ* — manifest; *vardhate* — grows; *ubhe* — both heaven and earth; *tvaṣṭuḥ* — shining; *jāyamānāt* — rising, from the sight of this Agni; *bibhyatuḥ* — became afraid; (afterwards) *siṃhaṃ prati* — towards the all-overcoming Agni; *pratīcī* — facing, confronting; *joṣayete* — they serve (they pay honour)."
 
-### Page 29 (PDF 49)
+### Printed p. 29
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 29.)*
 
@@ -1084,7 +1392,7 @@ Title block:
 
 ---
 
-### Page 30 (PDF 50)
+### Printed p. 30
 
 *(Running head: left 30; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1114,7 +1422,7 @@ Title block:
 
 ***ubhe*** — *dyāvāpṛthivyau iti vā, ahorātre iti vā, araṇī iti vā* (*Ni.* 8-15): "the Nirukta-author explains it as either heaven and earth, or day and night," *(continues on p. 31)*
 
-### Page 31 (PDF 51)
+### Printed p. 31
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 1"; centre "Ṛgvedasaṃhitā"; right 31.)*
 
@@ -1128,7 +1436,7 @@ Title block:
 
 ***āviṣṭyaḥ*** — *āviḥ* is an indeclinable ending in a consonant; to it the suffix *tyap*, prescribed in the 'remainder' section for the Veda by *chandasi* (Pā. Sū. 42-104-1); the suffix being a *taddhita* beginning with *t*, *ṣatva* of the *s* of *āvis* by *hrasvāt tādau taddhite* (Pā. Sū. 8-3-101); the suffix being *pit*, it is unaccented, so the indeclinable's own accent stays. — ***vardhate*** — root *vṛdhu* (to grow); *laṭ*, third person singular; *nighāta*. — ***āsu*** — the word *idam*; in the substitution of a repeated (anvādeśa) form, the *aś*-substitute is prescribed by *idamo 'nvādeśe 'śanudātta stṛtīyādau* (Pā. Sū. 2-4-32); since it is *śit*, it replaces the whole by the maxim *anekāl śit sarvasya*; the seventh-case plural *sup*; the *aś*-substitute is unaccented, and so is the case-ending, hence all is unaccented. Although *ūḍidaṃ padādi…* (Pā. Sū. 6-1-171) would give the case-ending its acute, that applies to a case-ending after an *idam* with final acute, and so does not arise here, since it is stated for the word *idam* with *antodātta*. — ***svayaśāḥ*** — 'whose fame is his own' — the bahuvrīhi keeps the first member's natural accent (*bahuvrīhau prakṛtyā pūrvapadam*, Pā. Sū. 6-2-1). — ***tvaṣṭuḥ*** — explained in the second Ṛk of this very sūkta.
 
-### Page 32 (PDF 52)
+### Printed p. 32
 
 *(Running head: left 32; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1136,11 +1444,12 @@ Title block:
 
 ---
 
-### Rik 6
 
-### Page 33 (PDF 53)
+### Printed p. 33
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 33; foot: printer's signature "3 … Volume 8".)*
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.6)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -1165,7 +1474,7 @@ Title block:
 
 ---
 
-### Page 34 (PDF 54)
+### Printed p. 34
 
 *(Running head: left 34; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1192,7 +1501,7 @@ Title block:
 
 "In this description beauty, fear and devotion, affection (*vātsalya*), and fidelity to the rite are mingled together. The service of Agni by the day and night, or by heaven and earth, is likened to the service of a king by beautiful women with auspicious limbs, and to the way cows tend their calves with affection. By praising the fidelity of the priests to the rite, the glory of Agni is described."
 
-### Page 35 (PDF 55)
+### Printed p. 35
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 35.)*
 
@@ -1214,7 +1523,7 @@ Title block:
 > *vāśreva vidyun mimāti vatsaṃ na mātā sisakti |*
 > (*Ṛ. Saṃ.* 1-38-8)
 
-### Page 36 (PDF 56)
+### Printed p. 36
 
 *(Running head: left 36; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1260,7 +1569,7 @@ Title block:
 
 **GLOSS** "— by such sentences Agni is said to be a son in whom the fire-sticks take pride. Therefore, whether *ubhe* is understood as heaven and earth, or day and night, or the two fire-sticks, this comparison suits the context quite appropriately."
 
-### Page 37 (PDF 57)
+### Printed p. 37
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 37.)*
 
@@ -1274,11 +1583,12 @@ Title block:
 
 ---
 
-### Rik 7
 
-### Page 38 (PDF 58)
+### Printed p. 38
 
 *(Running head: left 38; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.7)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -1306,7 +1616,7 @@ Title block:
 
 *Grammatical tail of the bhāṣya (characterized, not transcribed):* *yaṃyamīti* — root *yam* (to stop); the *yaṅ* with *luk*; the augment *nuk* of the reduplicate for a root with a nasal ending (*nugato 'nunāsikāntasya*, Pā. Sū. 7-4-85), taken as a mark of the *anusvāra*; *sicau* — root *ṣic* (to flow), 'those that unite with the fruit of what is sprinkled' — heaven and earth; *kvip*; *yatate* — root *yatī* (to strive); *atkam* — root *at* (continuous going), *kan* by *iṇbhīkāpāśalyatimarcibhyaḥ kan* (U. Sū. 3-43), initial acute from the *nit*-ness; *simasmāt* — *sima* is a synonym of *sarva*; *navā vasanā* — in both, *śi* elided by *śeś chandasi bahulam*; *jahāti* — root *ohāk* (to abandon), of the *juhotyādi* class. *(Numerals small and doubtful [?].)*
 
-### Page 39 (PDF 59)
+### Printed p. 39
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 39.)*
 
@@ -1326,7 +1636,7 @@ Title block:
 
 "Here Agni, with his radiance stretched upward, is compared to the spreading of the sun's rays. In this spreading of radiance there is a kind of fearsome beauty. Revealing these qualities, Agni, engaged in his everyday duties, takes the essence of the world in one way, and, returning that essence in another way, gives the whole world a new splendour."
 
-### Page 40 (PDF 60)
+### Printed p. 40
 
 *(Running head: left 40; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1358,7 +1668,7 @@ Title block:
 
 "In these places the word *sica* is explained by Sāyaṇa too as 'the skirt of a garment'. Therefore, here Skandasvāmin's explanation will fit even better. Besides, Sāyaṇa" *(continues on p. 41)*
 
-### Page 41 (PDF 61)
+### Printed p. 41
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 41.)*
 
@@ -1390,7 +1700,7 @@ Title block:
 
 ---
 
-### Page 42 (PDF 62)
+### Printed p. 42
 
 *(Running head: left 42; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1407,7 +1717,7 @@ Title block:
 
 ***yaṃyamīti*** — root *yam* (to stop); since the intensive sense is shown, *yaṅ* by *dhātor ekāco halādeḥ kriyāsamabhihāre yaṅ* (Pā. Sū. 3-1-22); *luk* of the *yaṅ* by *yaño 'ci ca* (Pā. Sū. 2-4-74); doubling of the root by *sanyaṅoḥ* (the print gives no number); the reduplicate keeps the first consonant (*ādihal śeṣaḥ*); since the root ends in a nasal, the reduplicate takes *nuk* by *nugato 'nunāsikāntasya* (Pā. Sū. 7-4-841) — the *nuk* is explained there as a mark of the *anusvāra*; otherwise, as there is no cause for an *anusvāra*, it would have to be *n*; by *sanādyantā dhātavaḥ* (the print gives no number) the form takes the designation 'root'; *laṭ*, third person singular *tip*; *śap* elided by *carkarītaṃ ca*, which is read in the *adādi* class; *īṭ* for the *pit* ending (*ti*) by *yaṅo vā* (Pā. Sū. 7-3-94); the form *yaṃyamīti*; *nighāta* after a verb-ending word. — ***savitā*** — root *ṣū* (to impel); *tṛc*; *iṭ* by *ārdhadhātukasyeḍ valādeḥ*; guṇa and *av*-substitution; final acute by *citaḥ*. — ***sicau*** — root *ṣica* (to flow); '*siñcataḥ phalena saṃyojayataḥ*': the two that unite with the fruit — heaven and earth; *kvip* by *kvip ca* (Pā. Sū. 3-2-76); since it is *kit*, no guṇa of the light penultimate; *kvip* being elided entirely, the root's accent remains; the dual (the print has 'accusative singular' [?]). — ***yatete*** — root *yatī* (to strive); *laṭ*, third person [singular, as the print has it]; *ṭita ātmanepadānāṃ ṭere*; *śap*; *nighāta*, since a verb-ending word precedes (*tiṅ atiṅaḥ*). — ***bhīmaḥ*** — 'from whom they fear': root *ñibhī* (fear); *bhīmādayo 'pādāne* (Pā. Sū. 3-4-74), the form given with the suffix *ma*; final acute by the suffix accent.
 
-### Page 43 (PDF 63)
+### Printed p. 43
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 43.)*
 
@@ -1415,7 +1725,8 @@ Title block:
 
 ---
 
-### Rik 8
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.8)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -1424,7 +1735,7 @@ Title block:
 
 *tveṣaṃ rūpaṃ kṛṇuta uttaraṃ yat saṃpṛñcānaḥ sadane gobhir adbhiḥ | kavir budhnaṃ pari marmṛjyate dhīḥ sā devatātā samitir babhūva ‖ 8 ‖*
 
-### Page 44 (PDF 64)
+### Printed p. 44
 
 *(Running head: left 44; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1452,7 +1763,7 @@ Title block:
 
 "*sadane* — in the atmosphere; *gobhiḥ* — that move; *adbhiḥ* — with the (cloud-)waters; *sampṛñcānaḥ* — mingling (in the form of lightning); *tveṣaṃ* — shining; *uttaraṃ* — excellent and superior; *rūpaṃ* — (the lightning) radiant form; *yat* — when; *kṛṇute* — he makes (then); *kaviḥ* — the wise; *dhīḥ* — he who sustains the whole world, Agni; *budhnaṃ* — the atmosphere, the foundation of the waters; *pari marmṛjyate* — all around (with his radiance) adorns; *sā devatātā* — that radiance spread out by the god Agni; *samitiḥ babhūva* — (after being praised by us) became of a concentrated form (joined together)."
 
-### Page 45 (PDF 65)
+### Printed p. 45
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 45.)*
 
@@ -1477,7 +1788,7 @@ Title block:
 
 ---
 
-### Page 46 (PDF 66)
+### Printed p. 46
 
 *(Running head: left 46; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1509,7 +1820,7 @@ Title block:
 
 ***budhnam*** — *budhnam antarikṣam | baddhā asmin dhṛtā āpa iti vā*: "'the atmosphere is *budhna*; or, because the waters are bound, held, in it': since the waters are held and detained here, the atmosphere is called *budhna* (Ni. 10-46)." *(continues on p. 47)*
 
-### Page 47 (PDF 67)
+### Printed p. 47
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 47.)*
 
@@ -1532,13 +1843,13 @@ Title block:
 
 ***tveṣam*** — root *tviṣ* (to shine); since *pacādi* is an *ākṛtigaṇa*, *ac* by *nandigrahapacādibhyo lyuṇinyacaḥ* (Pā. Sū. 3-1-134); guṇa of the light penultimate by *pugantalaghūpadhasya ca*; final acute by *citaḥ*; accusative singular. — ***kṛṇute*** — root *kṛvi* (injuring, doing); *num* from the *i*-marker; *u* as *vikaraṇa* by *dhinvikṛṇvor a ca* (Pā. Sū. 3-1-80) which gives final *a*; *ato lopaḥ*; *laṭ*, third person singular; *nighāta*.
 
-### Page 48 (PDF 68)
+### Printed p. 48
 
 *(Running head: left 48; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
 *Grammar of Rik 95.8, continued (noted briefly):* ***sampṛñcānaḥ*** — root *pṛcī* (mixing), *rudhādi*; *śānac* in the present sense; *śnam* by *rudhādibhyaḥ śnam* (Pā. Sū. 7-2-45, as printed); *sārvadhātukam apit* makes the suffix *ṅit*-like, so no guṇa; *śnasor allopaḥ* (Pā. Sū. 6-4-111) elides the *a* of *śna* before the *śānac*; *naś cāpadāntasya jhali* gives the *anusvāra* for the *n*; *anusvārasya yayi parasavarṇaḥ* (the print gives no number); since *śānac* is *cit*, final acute by *citaḥ*; *sam* is a *gati*, and by *gatikārakopapadāt kṛt* (the print gives no number) the accent of the *kṛdanta* compound's first member holds. — ***sadane*** — 'where the Gandharvas and others sit': the atmosphere; root *ṣadḷ* (dissolving, going, sinking); *lyuṭ* in the sense of the locus; *dhātvādeḥ ṣaḥ saḥ*; *ana* by *yuvor anākau* (the print gives no number); the form *sadana*; the suffix being *lit*, the syllable before it is acute by *liti* (Pā. Sū. 6-1-193). — ***gobhiḥ*** — root *gamḷ* (to go); *ḍo* by *gamer ḍoḥ* (U. Sū. 2-225); being *ḍit*, the *ṭi* (*am*) is elided even without the *bha*-designation; the stem *go*, ending in *o*; instrumental plural. — ***adbhiḥ*** — the word *ap*, feminine and always plural; *bhis* following, *apo bhi* (Pā. Sū. 7-4-48) gives a *d*-ending; the case-ending acute by *ūḍidaṃ padādi* (Pā. Sū. 6-1-171). — ***marmṛjyate*** — root *mṛjūṣ* (to purify); since the intensive sense is shown, *yañ* by *dhātor ekāco halādeḥ kriyāsamabhihāre yaṅ* (Pā. Sū. 3-1-22) [here the print's *yañ*, with the rule *sanyaṅoḥ*]; doubling; the reduplicate keeps its first consonant; *uraṭ*; again *ādihal śeṣaḥ*; since the word is *marmṛjyate marmṛjyamānāsaḥ* by the *upasaṃkhyāna* (Pā. Sū. 7-491-1), the reduplicate gets the augment *ruk*; *laṭ*, third person singular; *śap*; *ṭita ātmanepadānāṃ ṭere*; *nighāta*. — ***devatātā*** — 'spread by the god'; root *tanu* (to extend); *kta* (*niṣṭhā*, Pā. Sū. 3-2-102) in the passive; since it is *kit* it does not take the *ṇit*-guṇa; *anudāttopadeśa-vanati-tanotyādīnām anunāsikalopo jhali kṅiti* (Pā. Sū. 6-4-37) elides the nasal; *ā* by *vyatyayo bahulam*; a third-case tatpuruṣa; the first member's natural accent by *tṛtīyā karmaṇi* (Pā. Sū. 6-2-48).
 
-### Page 49 (PDF 69)
+### Printed p. 49
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 49; foot: printer's signature "4 … Volume 8".)*
 
@@ -1546,7 +1857,8 @@ Title block:
 
 ---
 
-### Rik 9
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.9)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -1571,7 +1883,7 @@ Title block:
 
 ---
 
-### Page 50 (PDF 70)
+### Printed p. 50
 
 *(Running head: left 50; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1606,7 +1918,7 @@ Title block:
 
 **GLOSS** *(continues on p. 51)*
 
-### Page 51 (PDF 71)
+### Printed p. 51
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 51.)*
 
@@ -1642,7 +1954,7 @@ Title block:
 > *adabdhebhir adṛpitebhir iṣṭe 'nimiṣadbhiḥ pari pāhi no jāḥ ‖*
 > (*Ṛ. Saṃ.* 1-143-8)
 
-### Page 52 (PDF 72)
+### Printed p. 52
 
 *(Running head: left 52; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1662,7 +1974,7 @@ Title block:
 
 ***jrayaḥ*** — root *ji*, *jri* (to overcome); *asun* by *sarvadhātubhyo 'sun* (printed as Pā. Sū. 4-628); guṇa of the root's *i* by *sārvadhātukārdhadhātukayoḥ*; *ay*-substitution; the form *jrayas*; since it is *nit*, the initial acute. — ***eti*** — root *iṇ* (to go), *adādi*; *laṭ*, third person singular *tip*; *luk* of *śap*; guṇa of the root's *i* through *tip*; *nighāta*. — ***virocamānam*** — root *ruc* (to shine); *śānac* in the present sense; *śap*; guṇa of the light penultimate; *muk* by *āne muk* (Pā. Sū. 7-2-82) for a stem ending in a vowel; the *śap* being *pit*, it is unaccented; since after a root with *adupadeśa* the *laśarvataddhita* is unaccented, by *tāsyanudāttet* (Pā. Sū. 6-1-186) the *āna* too is unaccented, so the root's accent stays; *vi* is a *gati*, and by *gatikārakopapadāt kṛt* the accent of the later member of the *kṛt* compound. — ***viśvebhiḥ*** — *viśva* + *bhis*: *aisbhāva* is optional by *vā chandasi*, so it does not arise here; *e* for the *a* before *bhis* in the plural by *bahuvacane jhaly et*; the *s* of the ending becomes *ru* and *visarga*. — ***iddhaḥ*** — root *iñindhī* (to shine); *kta* in the passive; the nasal of the penultimate dropped by *aniditāṃ hala upadhāyāḥ kṅiti*; *jhaṣas tathor dho 'dhaḥ* turns the *t* of the suffix to *dh*; *jhalāṃ jaś jhaśi* turns the earlier *dh* to *d*; final acute by the suffix accent.
 
-### Page 53 (PDF 73)
+### Printed p. 53
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 53.)*
 
@@ -1670,7 +1982,8 @@ Title block:
 
 ---
 
-### Rik 10
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.10)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -1686,7 +1999,7 @@ Title block:
 
 ---
 
-### Page 54 (PDF 74)
+### Printed p. 54
 
 *(Running head: left 54; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1711,7 +2024,7 @@ Title block:
 
 "Agni makes the mass of water which moves in the atmosphere flow in the form of a stream. With those spotless masses of water in the form of waves he makes the earth completely covered, as if drowned in water. Afterwards, placing all the foods in the bellies of the crops and the like, for their ripening he moves, after the rain, within all the crops that are newly born."
 
-### Page 55 (PDF 75)
+### Printed p. 55
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 55.)*
 
@@ -1749,7 +2062,7 @@ Title block:
 
 ***sanāni*** — *annanāmaitat | sakalāny annāni*: "'a name for food: all foods', that is, all the best foods." *(continues on p. 56)*
 
-### Page 56 (PDF 76)
+### Printed p. 56
 
 *(Running head: left 56; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1757,7 +2070,7 @@ Title block:
 
 ***dhanvan*** — the roots *ravi*, *ravi*, *dhavi* mean going; since *i*-marked, *num* by *idito num dhātoḥ*; *kanin* by *kaninyuvṛṣitakṣirājidhanvidhārya…* [as read, 'kanin yuvṛṣi…']; the stem *dhanvan*; with the locative singular following, the case-ending is elided by *supāṃ suluk* (Pā. Sū. 7-1-39); initial acute by *ñnityādir nityam*; (Yāska, Ni. 5-5: *dhanvāntarikṣaṃ dhanvanty asmād āpaḥ*, 'the waters flow from this'). — ***kṛṇute*** — root *kṛvi* (injuring, doing); explained in the 8th Ṛk of this sūkta. — ***gātum*** — root *gāj* (going); *tu* by *kamimanijanigā…*; the form *gātu*; final acute by the suffix accent; accusative singular. — ***ūrmim*** — root *ṛ* (going); *mi* by *arter ūc ca* (U. Sū. 4-484); by the 'conjunction' with it, the root's *ṛ* becomes *ū*; *raparaḥ* by *uraṇ raparaḥ*, since the substitute stands in the place of an *ṛ*; the form *ūrmi*; final acute by the suffix accent; accusative singular *am*, with *ami pūrvaḥ* the earlier form as the single substitute. — ***nakṣati*** — root *nakṣa* (to go); *laṭ*, third person singular; *nighāta* after a verb-ending word. — ***viśvā*** — *viśvāni* in the neuter; in Vedic *śeś chandasi bahulam* (Pā. Sū. 6-1-30) elides *śi*. — ***dhatte*** — root *dhāñ* (to hold, nourish; *juhotyādi*); *laṭ*, third person singular; *ṭita ātmanepadānāṃ ṭere*; *śap* → *ślu* by *juhotyādibhyaḥ śluḥ*; doubling of the root by *ślau*; with *dhā + te*, the reduplicate is shortened (*hrasvaḥ*); *abhyāse carca* gives *jaś*; by *śnābhyastayor ātaḥ* (Pā. Sū. 64-112) the *ā* of the root is elided before *ṅit*; by *dadhas tathoś ca* (Pā. Sū. 8-2-38) the *dh* of the doubled root, which ends in a *jhaṣ*, takes *bhaṣ*-substitution before *t* and *th*; the earlier *dh* of the reduplicate becomes *d*; *khari ca* *carva*; the form *dhatte*; *nighāta*.
 
-### Page 57 (PDF 77)
+### Printed p. 57
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 57.)*
 
@@ -1765,7 +2078,8 @@ Title block:
 
 ---
 
-### Rik 11
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 95.11)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -1792,7 +2106,7 @@ Title block:
 
 ---
 
-### Page 58 (PDF 78)
+### Printed p. 58
 
 *(Running head: left 58; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
@@ -1819,7 +2133,7 @@ Title block:
 
 ***samidhā vṛdhānaḥ*** — *asmābhir dattatvena samidādidravyeṇa vardhamānaḥ san*: "'growing by the materials such as kindling-wood given by us': it is prayed that, nourished by the materials offered by us, he favour us with food. This is Sāyaṇa's explanation. Skandasvāmin explains: '*stutir atrābhipretā na kāṣṭhamayī | samit śabdaḥ atra kāṣṭhair ity arthaḥ*' [as read [?]], saying that the word *samit* here means not 'wood' but 'praise'. Of these, in stating the first meaning there is nothing improper."
 
-### Page 59 (PDF 79)
+### Printed p. 59
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 2"; centre "Ṛgvedasaṃhitā"; right 59.)*
 
@@ -1853,13 +2167,13 @@ Title block:
 
 ***eva*** — by the sūtra *cādayo 'sattve*the word takes the designation *nipāta*; in the Saṃhitā the lengthening by *nipātasya ca* (Pā. Sū. 6-2-139).
 
-### Page 60 (PDF 80)
+### Printed p. 60
 
 *(Running head: left 60; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 95".)*
 
 *Grammar of Rik 95.11, continued (noted briefly):* ***samidhā*** — root *ñi indhī* (to shine); with *sam* as upapada, *kvip*; since the suffix is *kit*, *aniditāṃ hala upadhāyāḥ kṅiti* elides the penultimate *n*; the stem *samidh*, ending in *dh*; the *kṛt*-compound's first-member accent; the instrumental singular. — ***vṛdhānaḥ*** — root *vṛdhu* (to grow); since it expresses prompting, with the causal sense included; the root takes *cānaś* by *tācchīlyavayovacanaśaktiṣu cānaś* (Pā. Sū. 3-2-129); being *śit*-marked, *śap*, as ordinarily, but by *bahulaṃ chandasi* *śap* is elided; then, by *sārvadhātukam apit* (Pā. Sū. 122-4) the *cānaś* is treated as *ṅit* [as read: *jit*], so by *kṅiti ca* (Pā. Sū. 1-1-5) the guṇa is prohibited and the root's light penultimate takes no guṇa; since the *laśarvataddhita* is the *sārvadhātuka*… the accent *cit*-svara alone remains; final acute by *citaḥ* (Pā. Sū. 6-1-163). — ***revat*** — 'he has *rayi*': *tad asyāsty asminn iti matup*; with *matup* following, the stem *rayi* has *saṃprasāraṇa* by *rayer matau bahulam*; since two letters could take *saṃprasāraṇa*, *na saṃprasāraṇe saṃprasāraṇam* (Pā. Sū. 6-1-37) prohibits the earlier one; when the *y* turns to *i*, *saṃprasāraṇāc ca* gives the earlier form for the following *i*; the *r*-vowel, followed by *i*, takes guṇa by *ād guṇaḥ*; by *chandasīraḥ* (Pā. Sū. 8-2-19) the *m* of *matup* after a word ending in *re* becomes *v*; the form *revat*; since *matup* is *pit* it is unaccented, but by the vārttika *reśabdāc ca* (Kā. 6-1-176-1) the acute comes on it; the dative singular with the case-ending elided by *supāṃ suluk* (Pā. Sū. 7-1-39). — ***pāvaka*** — root *pūñ* (to purify); *ṇvul* in the agent sense; *akādeśa* by *yuvor anākau* (Pā. Sū. 7-161); vṛddhi of the root's vowel because of the *ñit*/*ṇit*; *āv*-substitution before *aṭ*; in the vocative the *nighāta* accent arises by *āmantritasya ca* (Pā. Sū. 8-1-19). — ***bhāhi*** — root *bhā* (to shine); *loṭ* second person singular; the verb is unaccented, after a verb-ending word. — ***māmahantām*** — root *mahā* (to honour), *bhvādi*; *loṭ*, third person plural; by *vyatyayo bahulam* the *ātmanepada* ending *jha*; *jho 'ntaḥ*; by *bahulaṃ chandasi* *śap* gets *ślu*; *ślau*…
 
-### Page 61 (PDF 81)
+### Printed p. 61
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 61.)*
 
@@ -1869,7 +2183,7 @@ Title block:
 
 ---
 
-## Sūkta 96
+## Sūkta 96 (Maṇḍala 1)
 
 **ತೊಂಭತ್ತಾರನೆಯ ಸೂಕ್ತವು** — *tombhattāraneya sūktavu*, "the ninety-sixth Sūkta" *(Kannada heading, printed at the head of p. 61)*
 
@@ -1884,7 +2198,7 @@ Title block:
 
 ---
 
-### Page 62 (PDF 82)
+### Printed p. 62
 
 *(Running head: left 62; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -1902,7 +2216,8 @@ Title block:
 ॥ अष्टक—१ ॥ अध्याय—७ ॥ वर्ग—३, ४ ॥ — *Aṣṭaka 1; Adhyāya 7; Varga 3, 4.*
 *Number of Ṛks in the sūkta:* 9. *Ṛṣi:* Kutsa Āṅgirasa. *Devatā:* *agnir agnir draviṇodā vā* (as printed; "Agni, or Agni Draviṇodas" [?]). *Chandas:* Triṣṭubh.
 
-### Rik 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.1)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -1911,7 +2226,7 @@ Title block:
 
 *sa pratnathā sahasā jāyamānaḥ sadyaḥ kāvyāni baḷ adhatta viśvā | āpaś ca mitraṃ dhiṣaṇā ca sādhan devā agniṃ dhārayan draviṇodām ‖ 1 ‖*
 
-### Page 63 (PDF 83)
+### Printed p. 63
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 63.)*
 
@@ -1939,7 +2254,7 @@ Title block:
 
 *(The Pratipadārtha continues on p. 64.)*
 
-### Page 64 (PDF 84)
+### Printed p. 64
 
 *(Running head: left 64; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -1975,7 +2290,7 @@ Title block:
 
 **GLOSS** *(continues on p. 65)*
 
-### Page 65 (PDF 85)
+### Printed p. 65
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 65; foot: printer's signature "5 … Volume 8".)*
 
@@ -2007,7 +2322,7 @@ Title block:
 
 ---
 
-### Page 66 (PDF 86)
+### Printed p. 66
 
 *(Running head: left 66; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2045,7 +2360,7 @@ Title block:
 *(**GLOSS**. The first verse's first word is printed *drannaḥ* (Kannada script, as read), doubtful.)*
 "In these Ṛks the words *sahasaspūtra*, *sahasaḥ sūnu* and *sahaso yaho* are, respectively, used in praising Agni. Therefore, although other deities too can give strength and wealth, it is Agni, particularly, who is presented by the word *draviṇodāḥ*."
 
-### Page 67 (PDF 87)
+### Printed p. 67
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 67.)*
 
@@ -2091,7 +2406,7 @@ Title block:
 
 "The giver of wealth, the giver of strength, and one born by strength: and for this very reason the praise 'draviṇodāḥ' befits Agni. Therefore the author of the Bṛhaddevatā affirms that this epithet belongs to the deity Agni."
 
-### Page 68 (PDF 88)
+### Printed p. 68
 
 *(Running head: left 68; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2129,7 +2444,7 @@ Title block:
 
 ***kāvyāni*** — *kaveḥ krāntadarśinaḥ pragalbhasya karmāṇi*: "of the one who is wise and powerful, his works of carrying oblations and the rest."
 
-### Page 69 (PDF 89)
+### Printed p. 69
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 69.)*
 
@@ -2155,7 +2470,7 @@ Title block:
 
 ---
 
-### Page 70 (PDF 90)
+### Printed p. 70
 
 *(Running head: left 70; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2185,13 +2500,13 @@ Title block:
 
 ***pratnathā*** — the word *pratna*, 'ancient', formed from the prefix *pra* with the suffix *na* by *nuś ca purāṇe prāt* (Pā. Sū. 3-328), or with *tnap*, *tna* and *kha* — here *tnap*; the form *pratna* means 'long-standing'; when likeness is intended, by *pratnapūrvaviśvemāt thāl chandasi* (Pā. Sū. 5-3-111) the suffix *thāl* in the sense of 'as'; since it is *lit*-marked, the acute on the syllable before the suffix by *liti* (Pā. Sū. 6-1-193). — ***jāyamānaḥ*** — root *janī* (to arise); *śānac* in the present sense; *śyan* by *divādibhyaḥ śyan*; *jā* for the root by *jñājanor jā* (Pā. Sū. 7-3-79); *muk* by *āne muk* for the stem *jāya*, ending in a vowel; the *laśarvataddhita* unaccented by *tāsyanudāttet*; since *śyan* is *nit*, the initial acute.
 
-### Page 71 (PDF 91)
+### Printed p. 71
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 71.)*
 
 *Grammar of Rik 96.1, continued (noted briefly):* ***kāvyāni*** — 'the work of the *kavi*': by *guṇavacanabrāhmaṇādibhyaḥ karmaṇi ca* (Pā. Sū. 5-1-124) the suffix *ṣyañ* in the sense of 'state, action'; because of it, the vṛddhi of the first vowel by *taddhiteṣv acām ādeḥ*; elision of the *i* by *yasyeti ca*; the form *kāvya*; since the suffix is *ñit*, the initial acute by *ñnityādir nityam*; in the plural, when *śi* comes, the neuter plural has the designation *sarvanāmasthāna*, so the stem takes *num*, and the penultimate is lengthened. — ***adhatta*** — root *ḍu dhāñ* (to hold, nourish), *juhotyādi*; *laṅ*, third person singular; *nighāta* after a verb-ending word. — ***viśvā*** — by *śeś chandasi bahulam* the elision of *śi* in the neuter plural. — ***apaḥ*** — the word *ap*, feminine, always plural; with *jas* following, *apṛ-tṛn-svasṛ…* lengthens the penultimate. — ***sādhan*** — root *ṣidhu* (to accomplish); since the causer's action is shown, *ṇic* by *hetumati ca* (Pā. Sū. 3-1-26); with *ṇic* following, *sidhyater apāralaukike* (Pā. Sū. 61-49) turns the root's *i* into *ā*; *ṣatva* of the initial *s* by *dhātvādeḥ ṣaḥ saḥ*; the form *sādhi*, which takes the designation 'root' by *sanādyantā dhātavaḥ*; then *leṭ*, third person plural *jhi*; *jho 'ntaḥ*; *itaś ca lopaḥ parasmaipadeṣu* (Pā. Sū. 3-4-97) elides the final *i*; *leṭo 'ḍāṭau* gives the augment *aḍ*; *śap*; *chandasy ubhayathā* (Pā. Sū. 3-4-117 [?]) gives *śap* the designation *ārdhadhātuka*, so *ṇer aniṭi* (Pā. Sū. 6-4-51) elides *ṇi*; by *saṃyogāntalopa* the final *t* of the ending is dropped; the form *sādhan*; *nighāta*. — ***dhārayan*** — root *dhṛñ* (to hold); as before, after the *ṇijanta*, the *leṭ* third person plural; with *jhi*, the form arises, and the *nighāta*. — ***draviṇodām*** — 'one who gives *draviṇa*': root *dru* (to go); *inan* by *drudakṣibhyām inan* (U. Sū. 2-208); guṇa of the root; *āv*-substitution; *aṭ-kupvāṅ-num-vyavāye 'pi* gives *ṇatva* of the suffix; the Vedic *suk* augment for the first member; the word *draviṇas*. The root *ḍudāñ* (to give) takes *vic* by *anyebhyo 'pi dṛśyante* (Pā. Sū. 3-2-75); by the total elision of *vic* the form *draviṇodā* arises. If one takes it as a word ending in *s*, then the root *dā* takes the suffix *asun*…
 
-### Page 72 (PDF 92)
+### Printed p. 72
 
 *(Running head: left 72; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2199,7 +2514,8 @@ Title block:
 
 ---
 
-### Rik 2
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.2)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -2224,7 +2540,7 @@ Title block:
 
 *(The print's text of this bhāṣya contains clotted words — especially* guṇeniṣṭha *and* ākṣṇīyena *— read as given [?]; the grammatical tail follows on p. 73. Sense, mine and tentative, from the Kannada below: "That Agni, praised by the ancient* nivid *('Agni is kindled by the gods…') — a praise that sets forth qualities — and by the hymn belonging to Manu, begot these peoples of the Manus: being praised by Manu, he begot all the human creatures. And with an all-covering radiance he pervades heaven and the waters, the atmosphere. The rest is as before.")*
 
-### Page 73 (PDF 93)
+### Printed p. 73
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 73.)*
 
@@ -2251,7 +2567,7 @@ Title block:
 
 ---
 
-### Page 74 (PDF 94)
+### Printed p. 74
 
 *(Running head: left 74; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2281,7 +2597,7 @@ Title block:
 
 "The mantras that describe, and invite, the extraordinary qualities of a deity, or of a group of deities, are well known by the name *nivid* mantras."
 
-### Page 75 (PDF 95)
+### Printed p. 75
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 75.)*
 
@@ -2311,7 +2627,7 @@ Title block:
 
 7. "*rathīr adhvarāṇām*" — *asau vai rathīr adhvarāṇām eṣa hi yajñaitac carati rathīr iva*: "as a charioteer goes to the place he wishes, so Agni in the form of the sun, together with the sacrificer, goes with the oblations as a chariot, to the places he desires."
 
-### Page 76 (PDF 96)
+### Printed p. 76
 
 *(Running head: left 76; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2353,7 +2669,7 @@ Title block:
 
 **GLOSS**
 
-### Page 77 (PDF 97)
+### Printed p. 77
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 77.)*
 
@@ -2389,7 +2705,7 @@ Title block:
 
 ---
 
-### Page 78 (PDF 98)
+### Printed p. 78
 
 *(Running head: left 78; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2417,7 +2733,7 @@ Title block:
 
 ***kavyatā*** — root *ku* (to sound); since the root ends in a vowel, *yat* in the sense of the action by *aco yat* (Pā. Sū. 3-1-96); guṇa of the root's *u* because of the suffix, by *sārvadhātukārdhadhātukayoḥ*; *av*-substitution by *vānto yi pratyaye*; the form *kavya*. '*kavyaṃ* = *kavanaṃ* = praise; he makes it': *kavyat* — *tat karoti tad ācaṣṭe* (Pā. Sū. 3-1-26-5): when the sense of the root's meaning is intended, after the noun-stem *kavya* the suffix *ṇic*; *sanādyantā dhātavaḥ* gives the designation 'root'; then *kvip ca* (Pā. Sū. 3-2-76) gives *kvip*; by *bahulam anyatrāpi saṃjñācchandasoḥ* the *ṇi* is elided; since the suffix is *kit*, the *tuk* augment by *hrasvasya piti kṛti tuk* (Pā. Sū. 6-3-71) after the short *a*; the form *kavyat*; since the suffix is elided, the final acute by *dhātoḥ* (Pā. Sū. 6-1-162). — ***āyoḥ*** — root *iṇ* (to go); *uṇ* by *chandasīṇaḥ* (U. Sū. 1-2); since it is *ṇit*-marked, vṛddhi of the root's vowel by *ato 'ñṇiti*… [as read]; *āy*-substitution; the form *āyu*; the final acute by the suffix accent; the sixth case, singular.
 
-### Page 79 (PDF 99)
+### Printed p. 79
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 79.)*
 
@@ -2425,7 +2741,8 @@ Title block:
 
 ---
 
-### Rik 3
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.3)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -2448,7 +2765,7 @@ Title block:
 > हे विशः सर्वे मनुष्याः । आरीरग्निं स्वामिनं गच्छन्त्यो यूयमेतमग्निमीळत स्तुध्वं । कीदृशं । प्रथमं सर्वेषु देवेषु मुख्यं । यज्ञसाधं…
 > *he viśaḥ sarve manuṣyāḥ | ārīr agniṃ svāminaṃ gacchantyo yūyam etam agnim īḷata studdhvaṃ | kīdṛśaṃ | prathamaṃ sarveṣu deveṣu mukhyaṃ | yajñasādhaṃ…* *(the sentence continues on p. 80)*
 
-### Page 80 (PDF 100)
+### Printed p. 80
 
 *(Running head: left 80; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2469,7 +2786,7 @@ Title block:
 
 "O human race, approach the divine Agni, and praise him — chief among all the gods, accomplisher of sacrifices such as the *darśa-pūrṇamāsa*, one gratified by oblations, worshipped by songs of praise, growing as the digestive fire by the food that is eaten, the protector of the oblations, and the giver of wealth without a break" *(continues on p. 81)*
 
-### Page 81 (PDF 101)
+### Printed p. 81
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 81; foot: printer's signature "6 … Volume 8".)*
 
@@ -2507,7 +2824,7 @@ Title block:
 
 ---
 
-### Page 82 (PDF 102)
+### Printed p. 82
 
 *(Running head: left 82; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2537,7 +2854,7 @@ Title block:
 
 *(**GLOSS**. The print has* prota *for the usual* potrād *[?].)* *(continues on p. 83)*
 
-### Page 83 (PDF 103)
+### Printed p. 83
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 83.)*
 
@@ -2555,7 +2872,7 @@ Title block:
 
 ***īḷata*** — root *īḍ* (to praise), *adādi*; *loṭ*, second person plural; by *vyatyayo bahulam* the *parasmaipada* ending in place of the *ātmanepada*; by *bahulaṃ chandasi* the *śap* is not elided [here]; by *loṭo laṅvat* the *loṭ* is treated like *laṅ*, and *tas-thas-thā-…* gives *ta* for *tha*; the form *īḷata*; *nighāta*. — ***yajñasādham*** — 'one who accomplishes the sacrifice': root *ṣidhu* (to accomplish); with *ṇic* (*puk*-augment), by *sidhyater apāralaukike* (Pā. Sū. 6-1-49) the root's vowel becomes *ā*; the form *sādhi*; after the *ṇic*-ending word, *kvip* by *kvip ca* (Pā. Sū. 3-2-76); *ṇer aniṭi* (Pā. Sū. 64-51) elides the *ṇi* when *kvip* follows; and *kvip* itself is elided wholly; the stem *yajñasādh*, ending in *dh*; *gatikārakopapadāt kṛt* (Pā. Sū. 61-139 [as printed; standard 6-2-139]) gives the first member's natural accent in the *kṛt* compound; accusative singular. — ***ārīḥ*** — root *ṛ* (to go); since the intensive sense is shown, *yaj* by the rule *sūcisūtri…* (Pā. Sū. 3-1-22-3); *yajoś ca* (Pā. Sū. 2-4-74): by the word *ca* the *bahula* is drawn along, so that, though the cause is lacking, the *yaj* is elided; *pratyayalope pratyayalakṣaṇam* (Pā. Sū. 1-1-62) the effect of the elided suffix is retained, so by *sanyaṅoḥ* (Pā. Sū. 6-1-9) the root is doubled; *uraṭ* (Pā. Sū. 7-4-66) gives *a*; *raparaḥ*; *halādiḥ śeṣaḥ* drops the other consonant…
 
-### Page 84 (PDF 104)
+### Printed p. 84
 
 *(Running head: left 84; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2563,11 +2880,12 @@ Title block:
 
 *(A printer's ornament follows.)*
 
-### Page 85 (PDF 105)
+### Printed p. 85
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 85.)*
 
-### Rik 4
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.4)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -2592,7 +2910,7 @@ Title block:
 
 ---
 
-### Page 86 (PDF 106)
+### Printed p. 86
 
 *(Running head: left 86; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2616,7 +2934,7 @@ Title block:
 
 ***mātariśvā*** — *mātari sarvasya jagato nirmātari antarikṣe śvasan vartamānaḥ*: "'Agni who dwells, breathing, in the atmosphere, the maker of all the world, in the mother', thus Sāyaṇa, as an epithet of Agni; and since *mātariśvasambandhād agnir eva mātariśvety ucyate* ('from the connexion with Mātariśvan, Agni himself is called Mātariśvan'), Skandasvāmin explains that Agni too has the name Mātariśvan, because Mātariśvan [Vāyu] is the cause of Agni's manifestation. In this there is room for both meanings."
 
-### Page 87 (PDF 107)
+### Printed p. 87
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 87.)*
 
@@ -2654,7 +2972,7 @@ Title block:
 
 ***viśāṃ gopāḥ*** — *sarvāsāṃ prajānāṃ rakṣitā*: "'the protector of all the peoples'. In many places such as Ṛ. Saṃ. 1-12-2; 1-267; 1-31-11; 2-1-8; 11-5 the expressions *viśpatiḥ*, *viśāṃ* [*gopāḥ*] occur." *(continues on p. 88)*
 
-### Page 88 (PDF 108)
+### Printed p. 88
 
 *(Running head: left 88; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2676,7 +2994,7 @@ Title block:
 
 ***mātariśvā*** — this is formed by *śvanuksan…* (U. Sū. 1-152): when the word *mātṛ* is the upapada, the suffix *kanin* arises after the root *śvas* (to breathe), and it is stated as irregular (*nipātana*); therefore the case-ending is not elided in the first member (*mātari*); with *su* following, the lengthening of the penultimate (before the *n* ending) by *nāntopadhāyā*… — ***vidat*** — root *vidḷ* (to obtain); here, since the causer's action is shown, it is to be taken as containing the causative sense; *luṅ* in the sense of *loṭ* by *chandasi luṅlaṅliṭaḥ*; third person singular, *tip*; *itaś ca* elides its *i*; since the root has the *ḷ*-marker, *aṅ* in place of *cli* by *puṣādidyutādyḷdit…* (Pā. Sū. 3-1-55); since it is *ṅit*, no guṇa of the light penultimate; by *bahulaṃ chandasy amāṅyoge 'pi* the augment *aṭ* does not arise; since the verb stands at the beginning of a pāda, the *nighāta* is blocked by *apādādau*; the *aṅ* suffix's accent.
 
-### Page 89 (PDF 109)
+### Printed p. 89
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 89.)*
 
@@ -2686,7 +3004,8 @@ Title block:
 
 ---
 
-### Rik 5
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.5)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -2702,7 +3021,7 @@ Title block:
 
 ---
 
-### Page 90 (PDF 110)
+### Printed p. 90
 
 *(Running head: left 90; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2722,7 +3041,7 @@ Title block:
 
 "*naktoṣasā* — night and day, both together; *varṇaṃ* — their own forms; *āmemyāne* — mutually destroying and effacing; *samīcī* — joining together; *ekaṃ śiśuṃ* — to one child in the form of Agni; *dhāpayete* — they cause to drink (the oblations); *rukmaḥ* — the shining Agni; *dyāvākṣāmā* — of heaven and earth; *antaḥ* — in the midst; *vi bhāti* — shines exceedingly;" *(continues on p. 91)*
 
-### Page 91 (PDF 111)
+### Printed p. 91
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 91.)*
 
@@ -2742,7 +3061,7 @@ Title block:
 
 ***varṇam āmemyāne*** — *parasparaṃ punaḥ-punar hiṃsantyau*: "'mutually harming again and again': mutually effacing and destroying — even the darkness is destroyed by the brilliance of night, and by the brilliance of day. The form of the root *mī*, with the prefix *ā* added, has been used to give the sense 'to hurt'. Although the usages that arise from the root *ā + mī* in many places are in the sense of 'harm, destroy', here alone it is proper to say that day and night exchange (*vinimaya*) their own nature. Since day and night are called 'sisters born of the same womb' (Ṛ. Saṃ. 1-124-8), and since it is described that, like the only child of the mother, they show affection to the child, this sense fits. Monier-Williams's Dictionary too, for the root *ā + mī* in this context, gives the sense 'to change, alter' (I. 96-5) [English, as printed], citing this very Ṛk, and ud-" *(continues on p. 92)*
 
-### Page 92 (PDF 112)
+### Printed p. 92
 
 *(Running head: left 92; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2772,7 +3091,7 @@ Title block:
 
 ***naktoṣasā*** — *naktā* is the name of the night: *naktā uṣāś ca* = *naktoṣasā*. With the dual ending *au* following, in the genitive/dual by *supāṃ suluk* (Pā. Sū. 6-1-39) the *a* [*ā*] substitution for the ending; by *anyeṣām api dṛśyate* (Pā. Sū. 6-3-137) the lengthening of the preceding vowel in the Saṃhitā.
 
-### Page 93 (PDF 113)
+### Printed p. 93
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 3"; centre "Ṛgvedasaṃhitā"; right 93.)*
 
@@ -2780,7 +3099,7 @@ Title block:
 
 ---
 
-### Page 94 (PDF 114)
+### Printed p. 94
 
 *(Running head: left 94; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2790,7 +3109,8 @@ Title block:
 
 ---
 
-### Rik 6
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.6)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -2799,7 +3119,7 @@ Title block:
 
 *rāyo budhnaḥ saṃgamano vasūnāṃ yajñasya ketur manmasādhano veḥ | amṛtatvaṃ rakṣamāṇāsa enaṃ devā agniṃ dhārayan draviṇodām ‖ 6 ‖*
 
-### Page 95 (PDF 115)
+### Printed p. 95
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 4"; centre "Ṛgvedasaṃhitā"; right 95.)*
 
@@ -2825,7 +3145,7 @@ Title block:
 
 "Agni, who by sacrifice and the like is the cause of wealth, who brings riches to the sacrificers, who is the guide of the sacrifice, and who accomplishes the desired goals of one who approaches and worships him" *(continues on p. 96)*
 
-### Page 96 (PDF 116)
+### Printed p. 96
 
 *(Running head: left 96; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2859,7 +3179,7 @@ Title block:
 
 "Thus, though the word *budhna* is not used in the sense of 'atmosphere' in ordinary usage, 'support', 'cause', 'root' is its chief meaning. In this Ṛk, *rāyo budhnaḥ* —" *(continues on p. 97)*
 
-### Page 97 (PDF 117)
+### Printed p. 97
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 4"; centre "Ṛgvedasaṃhitā"; right 97; foot: printer's signature "7 … Volume 8".)*
 
@@ -2899,7 +3219,7 @@ Title block:
 
 ---
 
-### Page 98 (PDF 118)
+### Printed p. 98
 
 *(Running head: left 98; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2917,11 +3237,12 @@ Title block:
 
 ***rāyaḥ*** — the word *rai*; with the sixth-case *jas*… [as read] *ec* → *āy* by *eco 'yavāyāvaḥ*; the case-ending acute by *ūḍidaṃ padādi* (Pā. Sū. 6-1-171). — ***saṃgamanaḥ*** — *sam* the preposition; root *gamḷ* (to go), of the *nandyādi* group; by *nandigrahipacādibhyo lyuṇinyacaḥ* (Pā. Sū. 3-1-134) *lyu* in the agent sense; *yuvor anākau* (Pā. Sū. 7-1-1) for *ana*; since it is *lit*-marked, the syllable before the suffix is acute by *liti* (Pā. Sū. 6-1-183 as printed; standard 6-1-193); with *sam*, as a *gati*, *gatikārakopapadāt kṛt* (Pā. Sū. 6-2-139) gives the *kṛt*-compound accent. — ***yajñasya*** — root *yaja* (worship, union, giving); *naṅ* by *yajayācayatavichapracchaviśa…* (Pā. Sū. 3-3-90); *śnātvādi*: *ikārādeśa* [as read [?]]; the final acute by the suffix accent; the genitive singular. — ***manmasādhanaḥ*** — *manma* is *mananīya* (to be thought on); the one who accomplishes it, *sādhana*; *gatikārakopapadāt kṛt* gives the *kṛdanta*'s first-member accent. — ***veḥ*** — root *vī* (going and the rest), *Uṇādi* suffix *i*; because of its *ṭi*-elision, the form is *vi*; the genitive singular; by *ghe[r]ṅiti* guṇa, the earlier form. — ***rakṣamāṇāsaḥ*** — nominative plural; by *ājjaseḥ asuk* (Pā. Sū. 7-1-50) the *asuk* augment for *jas*; since it is *kit* it joins the end; the *s* becomes *ru* and *visarga*; the *śānac* is *cit*, but since the root has the *adupadeśa*, it is unaccented by *tāsyanudāttet*, so the root's accent remains. ‖ 6 ‖
 
-### Page 99 (PDF 119)
+### Printed p. 99
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 4"; centre "Ṛgvedasaṃhitā"; right 99.)*
 
-### Rik 7
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.7)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -2946,7 +3267,7 @@ Title block:
 
 *Sense (mine, from the Kannada that follows):* "*Nū ca* is a cluster of particles in the sense of 'now' (*adya*). 'The particle *nū cit*' — '*purāṇanavayor nū ca*' (Ni. 4-17) says Yāska. *Nū ca* — now, in this time, and *purā ca*, formerly; of all riches (*rayīṇām*) the abode; of what is born (*jātasya*), of the whole class of effects, and of what is being born (*jāyamānasya*), of the settler (*kṣām*, 'the one who gives a dwelling'); of what is (*sataḥ*, the unchanging nature that exists everywhere, the eternal [elements] such as space) and of what is coming into being (*bhavataḥ*), of the many, innumerable, other creatures, the *gopā* — the protector, the guardian; the giver of wealth: Agni, endowed with such qualities, the gods hold, as the bearer of oblations." Tail (characterized): *nū ca* — lengthening by *ṛci tunughamakṣu…*; *rayīṇām* — the acute on *nām* by *nāmy atarasyām* [as read]; *kṣām* — root *kṣi* (to dwell, to go), with *kvip* — or, alternatively, from *prai*, *jai*, *sai* (to waste) with *kvit-sup*; *sataḥ* — root *as*, *śatṛ*, elision of *śap*, loss of the *a* by *śnasor allopaḥ*; the case-ending acute by *śatur anumo…*. *(The tail on* kṣām *is very compressed and is characterized only; numerals small and doubtful [?].)*
 
-### Page 100 (PDF 120)
+### Printed p. 100
 
 *(Running head: left 100; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -2968,7 +3289,7 @@ Title block:
 
 ***nū ca*** — *nipātasamudāyaḥ adya ity asyārthe | asmin kāle*: "'a cluster of particles, in the sense of *adya*, "today"', 'in this time': 'now', these particles are used in the sense of 'new', as 'what is new', and also in the sense of 'old' (*prācīna*, 'ancient'): *nū cid iti nipātaḥ purāṇanavayor nū ceti* ('the particle *nū cit*, in the sense of old and new, as *nū ca*'): in both senses these particles are used, 'old' and 'new', 'former' and 'present' (Ni. 4-17); so the Nirukta-author gives illustrative sentences from the Ṛksaṃhitā and explains them:" *(continues on p. 101)*
 
-### Page 101 (PDF 121)
+### Printed p. 101
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 4"; centre "Ṛgvedasaṃhitā"; right 101.)*
 
@@ -3010,7 +3331,7 @@ Title block:
 
 ---
 
-### Page 102 (PDF 122)
+### Printed p. 102
 
 *(Running head: left 102; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -3018,7 +3339,7 @@ Title block:
 
 ***nū ca*** — by *ṛci tunughamakṣutaṅkutroruṣyāṇām* (Pā. Sū. 6-3-133) in the Saṃhitā the *nu* is lengthened. — ***sadanam*** — 'where [the Gandharvas and others] sit': root *ṣadḷ* (to dissolve, go, wear away), with the *lyuṭ* suffix in the sense of the locus; *yuvor anākau* gives *ana*; since it is *lit*-marked, *liti* gives the acute to the syllable before the suffix. — ***rayīṇām*** — the word *rayi* in the genitive plural: *ām*; the augment *nuṭ* by *hrasvanadyāpo nuṭ*; *nāmi* lengthens the vowel before *nām*; the acute on *nām* by *nāmany atarasyām* [*nāmany atarasyām*] (Pā. Sū. 6-1-177). — ***kṣām*** — root *kṣi* (to dwell, to go); since the causer's action is shown, *ṇic* by *hetumati ca* (Pā. Sū. 3-1-26); because the suffix is *ṇit*, vṛddhi by *aco ñṇiti*; *āy* for the *ai* after the *ac*; *kṣāy* takes the designation 'root' by *sanādyantā dhātavaḥ*; then *kvip* by *kvip ca* (Pā. Sū. 3-2-76); because of it, *ṇer aniṭi* elides *ṇi*; then, by the statement *ver aprktasya* and *lopo balīyān* the elision of *v* (*kvip*'s elision) … and *lopo vyor vali* elides the *y*; although the *ṇi*-elision, being in a preceding position, would count as the original by *acaḥ parasmin pūrvavidhau*, by *na padāntadvirvacanavareyalopasvarasavarṇānusvāradīrghajaścartvavidhiṣu* (Pā. Sū. 1-1-58) the maxim is forbidden in the domain of the elision of *y*, so no *valādi*-cause stands inside; then by *ver aprktasya* (Pā. Sū. 6-1-67) the *v* is elided; the form *kṣā*. Or: from the roots *kṣai*, *jai*, *pai*, *sai* (to waste); *kvip* by *kvip ca*; *ā* by *ādeca upadeśe 'śiti* (Pā. Sū. 6-1-45); the form *kṣā*. — ***sataḥ*** — root *as* (to be), *adādi*; *śatṛ* in the present sense; the *śap* elided by *adiprabhṛtibhyaḥ śapaḥ*; since the *śatṛ* is *sārvadhātuka* by *sārvadhātukam apit*, treated as *ṅit*, the *a* of the root is elided by *śnasor allopaḥ* (Pā. Sū. 6-4-111); the form *sat*; the sixth case, singular; since *śatṛ* is *num*-less, the case-ending is acute by *śatur anumo nadyajādī* (Pā. Sū. 6-1-173).
 
-### Page 103 (PDF 123)
+### Printed p. 103
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 4"; centre "Ṛgvedasaṃhitā"; right 103.)*
 
@@ -3026,7 +3347,8 @@ Title block:
 
 ---
 
-### Rik 8
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.8)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -3042,7 +3364,7 @@ Title block:
 
 *draviṇaḥ-dāḥ | draviṇasaḥ | turasya | draviṇaḥ-dāḥ | sanarasya | pra | yaṃsat | draviṇaḥ-dāḥ | vīravatīm | iṣam | naḥ | draviṇaḥ-dāḥ | rāsate | dīrgham | āyuḥ ‖ 8 ‖*
 
-### Page 104 (PDF 124)
+### Printed p. 104
 
 *(Running head: left 104; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -3069,7 +3391,7 @@ Title block:
 
 ***draviṇodāḥ*** — "The derivation of the word *draviṇodāḥ*, and the point that this epithet belongs to Agni as deity alone, were explained, with the authorities, in the Special Topics of the 63rd–6[4]th leaves of the Ṛgveda Saṃhitā's [this] part, and in this very part, in the Special Topics of the first Ṛk of this sūkta [pp. 64–70]." *(continues on p. 105)*
 
-### Page 105 (PDF 125)
+### Printed p. 105
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 4"; centre "Ṛgvedasaṃhitā"; right 105.)*
 
@@ -3103,7 +3425,7 @@ Title block:
 
 ---
 
-### Page 106 (PDF 126)
+### Printed p. 106
 
 *(Running head: left 106; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -3129,7 +3451,7 @@ Title block:
 
 ***draviṇodāḥ*** — explained already in the first Ṛk of this sūkta. — ***draviṇasaḥ*** — root *dru* (to go); *inan* by *drudakṣibhyām inan* (U. Sū. 2-208); guṇa of the root's *u* because of the suffix, *av*-substitution; by *aṭkupvāṅnumvyavāye 'pi* the *n* of the suffix becomes *ṇ*; the Vedic *suk* augment; the form *draviṇas*; the sixth case, singular. — ***turasya*** — root *tura* (to hasten); since it ends with an *ik*-vowel as penultimate, *igupadhajñāprīkiraḥ kaḥ* (Pā. Sū. 3-1-135) gives the suffix *ka*; since it is *kit*, no guṇa of the light penultimate; the form *tura*; final acute by the suffix accent; the sixth case, singular.
 
-### Page 107 (PDF 127)
+### Printed p. 107
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 4"; centre "Ṛgvedasaṃhitā"; right 107.)*
 
@@ -3139,7 +3461,8 @@ Title block:
 
 ---
 
-### Rik 9
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 96.9)** *(Triṣṭubh; accent marks printed here, not reproduced)* — *the last Ṛk of the Sūkta; it is the same as Rik 95.11*
 
@@ -3148,7 +3471,7 @@ Title block:
 
 *evā no agne samidhā vṛdhāno revat pāvaka śravase vi bhāhi | tan no mitro varuṇo māmahantām aditiḥ sindhuḥ pṛthivī uta dyauḥ ‖ 9 ‖*
 
-### Page 108 (PDF 128)
+### Printed p. 108
 
 *(Running head: left 108; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 96".)*
 
@@ -3182,7 +3505,7 @@ Title block:
 
 *(The print has "possessed o" at the line end: "of" lost.)*
 
-### Page 109 (PDF 129)
+### Printed p. 109
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 4"; centre "Ṛgvedasaṃhitā"; right 109.)*
 
@@ -3206,7 +3529,7 @@ Title block:
 
 ---
 
-### Page 110 (PDF 130)
+### Printed p. 110
 
 *(Running head: left 110; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3214,7 +3537,7 @@ Title block:
 
 ---
 
-## Sūkta 97
+## Sūkta 97 (Maṇḍala 1)
 
 **ತೊಂಭತ್ತೇಳನೆಯ ಸೂಕ್ತವು** — *tombhattēḷaneya sūktavu*, "the ninety-seventh Sūkta" *(Kannada heading, printed at the head of p. 110)*
 
@@ -3227,7 +3550,7 @@ Title block:
 
 **Anuvāda (Kannada):** "*Apa naḥ* is the fourth sūkta in the fifteenth anuvāka. It has eight Ṛks. The seer of this sūkta is Kutsa. The metre is Gāyatrī. The deity is Agni endowed with the quality of purity, or Agni alone. In the Anukramaṇikā it is said '*apa no 'ṣṭau śucaye gāyatram*'. The application is *laiṅgika*. A story is told here: Formerly a rākṣasī named Dīrghajihvī was causing obstacles to the sacrifices and rites performed by the seers. Though Indra tried, as the seers prayed, to destroy that rākṣasī, it was not possible. Then Indra called Kutsa, who was a friend to all, and said: 'O Kutsa, you destroy this rākṣasī; this work can be done by you alone'; and Kutsa destroyed the rākṣasī. Then the goddess of speech spoke to Kutsa: 'The act of killing a woman that you did is very improper; you who are known as a friend of all should not have done such a cruel thing.' Then Kutsa, filled with grief (sorrow), praised Agni with this sūkta and removed his grief and his sin. In the Tāṇḍya Brāhmaṇa too, on this matter: '*dīrghajihvī vā idaṃ rakṣo yajñahā yajñān analihatyaicarat tām indraḥ kayo cana māyayā hantuṃ nāśaṃsat atha ha sumitraḥ kutsaḥ kalyāṇa āsa tam-*'" *(continues on p. 111)*
 
-### Page 111 (PDF 131)
+### Printed p. 111
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 111.)*
 
@@ -3243,7 +3566,8 @@ Title block:
 ॥ अष्टक—१ ॥ अध्याय—७ ॥ वर्ग—५ ॥ — *Aṣṭaka 1; Adhyāya 7; Varga "5".*
 *Number of Ṛks in the sūkta:* 8. *Ṛṣi:* Kutsa Āṅgirasa. *Devatā:* *agnir agniḥ śucir vā* (as printed; "Agni, or the pure Agni" [?]). *Chandas:* Gāyatrī.
 
-### Rik 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 97.1)** *(Gāyatrī; accent marks printed here, not reproduced)*
 
@@ -3259,7 +3583,7 @@ Title block:
 
 *apa | naḥ | śośucat | agham | agne | śuśugdhi | ā | rayim | apa | naḥ | śośucat | agham ‖ 1 ‖*
 
-### Page 112 (PDF 132)
+### Printed p. 112
 
 *(Running head: left 112; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3286,7 +3610,7 @@ Title block:
 
 ***apa no 'ṣṭau śucaye gāyatram*** — "*(Sarvānukramaṇī)* '*śucaguṇako 'gniḥ śuddho 'gnir vā devatā*': thus Sāyaṇa tells of the deity indicated in this sūkta. In speaking of the quality of Agni, '*śuciguṇako 'gniḥ*' ('Agni endowed with the quality of purity'), one must understand the right meaning of the word *śuci*. In ordinary worldly usage the word *śuci* is applied only to material purity, in the sense of 'merely stainless'. But here there is a still greater meaning."
 
-### Page 113 (PDF 133)
+### Printed p. 113
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 113; foot: printer's signature "8 … Volume 8".)*
 
@@ -3312,7 +3636,7 @@ Title block:
 
 ---
 
-### Page 114 (PDF 134)
+### Printed p. 114
 
 *(Running head: left 114; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3335,7 +3659,7 @@ Title block:
 
 "There is no fault in such a repetition. In such contexts the Nirukta-author maintains that an intensity of feeling is seen —"
 
-### Page 115 (PDF 135)
+### Printed p. 115
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 115.)*
 
@@ -3355,7 +3679,7 @@ Title block:
 
 ***śośucat*** — root *śuca* (to grieve); since the sense of intensity is shown, *yaṅ* by *dhātor ekāco halādeḥ kriyāsamabhihāre yaṅ* (Pā. Sū. 3-1-225); *yaño 'ci ca* elides it before the following endings; by *pratyayalakṣaṇa* the doubling by *sanyaṅoḥ* (Pā. Sū. 6-1-9); the reduplicate keeps its first consonant (*halādiḥ śeṣaḥ*); *guṇo yaṅluk[oḥ]* (Pā. Sū. 2-4-822) gives guṇa to it; after the *yaṅ-luk*-ending root, *leṭ*, third person singular, *tip*; *itaś ca lopaḥ parasmaipadeṣu* elides the *i*; *leṭo 'ḍāṭau* (Pā. Sū. 3-4-94) gives the augment *aṭ*; since the *yaṅ-luk*-ending form is read among the *adādi* by 'it is like the *adādi*', *adiprabhṛtibhyaḥ śapaḥ* elides *śap*; the form *śośucat*; the initial acute by *abhyastānām ādiḥ* (Pā. Sū. 6-1-1-189 [sic, as printed]). Here, since the sense of 'and' is understood — *agham śośucac ca rayiṃ śuśugdhi ca* — by *cādilope vibhāṣā* (Pā. Sū. 8-1-63) the *nighāta* is prohibited. — ***śuśugdhi*** — root *śuca* (to shine); *loṭ*, second person singular, *sip*; *serhy apicca*: *hi* for it; by *bahulaṃ chandasi* *śap* gets *ślu*; *ślau* doubles the root; the reduplicate keeps its first consonant; with *śuśuc + hi*, *hujhalbhyo her dhiḥ* *(continues on p. 116)*
 
-### Page 116 (PDF 136)
+### Printed p. 116
 
 *(Running head: left 116; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3365,7 +3689,8 @@ Title block:
 
 ---
 
-### Rik 2
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 97.2)** *(Gāyatrī; accent marks printed here, not reproduced)*
 
@@ -3386,7 +3711,7 @@ Title block:
 > सुक्षेत्रिया शोभनक्षेत्रेच्छया सुगातुया शोभनमार्गेच्छया वसूया च धनेच्छया निमित्तभूतया च यजामहे । अग्निं हविर्भिः पूजयामः । यद्वा । सुक्षेत्रिया देवयजनलक्षणशोभनदेशसम्बन्धिना हविषाग्निं यजामहे । सोऽस्माकमघमप शोशुचत् । विनश्यतु ॥ सुक्षेत्रिया । शोभनं क्षेत्रं सुक्षेत्रं । तद्विषयेच्छा…
 > *sukṣetriyā śobhanakṣetrecchayā sugātuyā śobhanamārgecchayā vasūyā ca dhanecchayā nimittabhūtayā ca yajāmahe | agniṃ havirbhiḥ pūjayāmaḥ | yadvā | sukṣetriyā devayajanalakṣaṇaśobhanadeśasambandhinā haviṣāgniṃ yajāmahe | so 'smākam agham apa śośucat | vinaśyatu ‖ sukṣetriyā | śobhanaṃ kṣetraṃ sukṣetraṃ | tadviṣayecchā…* *(the sentence continues on p. 117)*
 
-### Page 117 (PDF 137)
+### Printed p. 117
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 117.)*
 
@@ -3421,7 +3746,7 @@ Title block:
 
 ---
 
-### Page 118 (PDF 138)
+### Printed p. 118
 
 *(Running head: left 118; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3439,7 +3764,7 @@ Title block:
 
 ***sukṣetriyā*** — *śobhanaṃ kṣetraṃ sukṣetram*: when 'he wishes it for himself' is intended, the suffix *kyac* by *supa ātmanaḥ kyac* (Pā. Sū. 3-1-0 as printed); *kyac*'s *ī*-elision and lengthening are blocked in the Veda, by *na chandasy aputrasya* (Pā. Sū. 7-4-25); by *vyatyayo bahulam* (Pā. Sū. 3-1-85) the *ī*, etc. arise; by *sanādyantā dhātavaḥ* it takes the designation 'root' (*sukṣetriya*); since it ends in a suffix, the suffix *a* (*aṅ*) in the sense of the action by *aprī-… ṭ* (Pā. Sū. 3-3-102); *ato lopaḥ* elides the *a* of *kyac*; for the feminine, *ajādyatas ṭāp* gives *ṭāp*; through the accent of *kyac*, the end is acute, and when *ṭāp* [and the *a*] combine in one substitute, it too is acute; the instrumental singular follows: *supāṃ suluk* (Pā. Sū. 7-1-39) gives *ā* for the ending, and similarly in *sugātuyā* and *vasūyā*. Or: *śobhanaṃ kṣetram asyāsti*, 'he has an excellent field': with the instrumental singular, *iyoḍiyājīkārāṇām upasaṃkhyānam* (Vārttika on Pā. Sū. 7-1-39-1): *ḍiyā* for the instrumental ending; since it is *ḍit*, the earlier *ṭi* is elided; since it is *cit* [? as read], the final acute.
 
-### Page 119 (PDF 139)
+### Printed p. 119
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 119.)*
 
@@ -3449,7 +3774,8 @@ Title block:
 
 ---
 
-### Rik 3
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 97.3)** *(Gāyatrī; accent marks printed here, not reproduced)*
 
@@ -3484,7 +3810,7 @@ Title block:
 
 > (In like manner as among these your worshippers Kutsa) is the pre-eminent panegyrist, so are our encomiasts (of you) the most distinguished : may our sin be repented of.
 
-### Page 120 (PDF 140)
+### Printed p. 120
 
 *(Running head: left 120; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3504,7 +3830,7 @@ Title block:
 
 ***sūrayaḥ*** — "*rebhaḥ*, *jaritā*, *kāruḥ* and so on are read among the thirteen names of the praiser (Ni. 3-19); so *sūrayaḥ* means 'those who praise', devotees who praise. The word *sūri*, in contexts in which it gives the meaning 'the wise, the discerning, the intelligent', is used in many places. When it is used with reference to the seers, who have the power of vision — extraordinary, both of the eye and of the mind — by which they grasp the true natures of the gods and the hidden truths of the universe, this epithet gives a special sense." *(continues on p. 121)*
 
-### Page 121 (PDF 141)
+### Printed p. 121
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 121.)*
 
@@ -3550,7 +3876,7 @@ Title block:
 
 ---
 
-### Page 122 (PDF 142)
+### Printed p. 122
 
 *(Running head: left 122; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3568,11 +3894,12 @@ Title block:
 
 *(A printer's ornament follows.)*
 
-### Page 123 (PDF 143)
+### Printed p. 123
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 123.)*
 
-### Rik 4
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 97.4)** *(Gāyatrī; accent marks printed here, not reproduced)*
 
@@ -3603,7 +3930,7 @@ Title block:
 
 "O Agni, in the way that all those who praise you grow with sons, grandsons and the like, so may we too, being your devotees and praisers, favour [us] that our line may grow with sons, grandsons and the like. May our sin be destroyed."
 
-### Page 124 (PDF 144)
+### Printed p. 124
 
 *(Running head: left 124; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3631,11 +3958,12 @@ Title block:
 
 ***jāyemahi*** — root *janī* (to arise); since the sense of prayer is shown, *liṅ*; first person plural *mahiṅ*; *śyan* by *divādibhyaḥ śyan* (Pā. Sū. 3-1-69); with it following, *jñājanor jā* (Pā. Sū. 7-3-79) gives *jā* for the root; for *liṅ*, the augment *yāsuṭ* by *yāsuṭ parasmaipadeṣūdātto ṅicca*; since a short *a* follows, *yāsuṭ* arises; *ato yeyaḥ* (Pā. Sū. 7-2-80) gives *iya* for it; *lopo vyor vali* elides the *y* there; the *i* with *a* goes by guṇa to *e* [*ekādeśa*]; the form *jāyemahi*; since the *laśarvataddhita* follows an *adupadeśa*, *tāsyanudāttet* (Pā. Sū. 6-1-186) makes it unaccented; since *śyan* is *nit*, the initial acute by *ñnityādir nityam*; since *yat* is related to it, by *yadvṛttān nityam* (Pā. Sū. 8-1-66) the *nighāta* is blocked. — ***te*** — the word *yuṣmad*; in the genitive singular, *tava* is the form; *temayāv ekavacanasya* (Pā. Sū. 8-1-22): the *te* substitute [also by *anudātta*]. ‖ 4 ‖
 
-### Page 125 (PDF 145)
+### Printed p. 125
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 125.)*
 
-### Rik 5
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 97.5)** *(Gāyatrī; accent marks printed here, not reproduced)*
 
@@ -3676,7 +4004,7 @@ Title block:
 
 ---
 
-### Page 126 (PDF 146)
+### Printed p. 126
 
 *(Running head: left 126; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3714,7 +4042,7 @@ Title block:
 
 ***sahasvataḥ*** — 'he who has *sahas*': *sahasvān*; the suffix *matup* by *tad asyāsty asminn iti matup*; since the stem ends in a vowel-like *s* (*ādupadhā*), the *m* of *matup* becomes *v* by *mādupadhāyāś ca matorvo 'yavādibhyaḥ*; since *matup* is *pit*, it is unaccented; the sixth case, singular. — ***viśvataḥ*** — in the sense of the fifth case, *tasil* by *pañcamyās tasil* (Pā. Sū. 5-3-7); since it is *lit*-marked, the syllable before the suffix is acute by *liti* (Pā. Sū. 6-1-193). — ***yanti*** — root *iṇ* (to go), *adādi*; *laṭ*, third person plural *jhi*; *jho 'ntaḥ* gives *ant*; *iṇo yaṇ* (Pā. Sū. 6-4-81) gives *yaṇ* for the root-vowel before the *aj*-initial suffix; since *yat* [the word *yad*] is connected with it, the *nighāta* is blocked by *yadvṛttān nityam* (Pā. Sū. 8-1-66); so the root's initial acute [the *ādyudātta*] remains.
 
-### Page 127 (PDF 147)
+### Printed p. 127
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 127.)*
 
@@ -3724,7 +4052,8 @@ Title block:
 
 ---
 
-### Rik 6
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 97.6)** *(Gāyatrī; accent marks printed here, not reproduced)*
 
@@ -3747,7 +4076,7 @@ Title block:
 
 *(Sense, mine and tentative: "O Agni, you are 'faced on all sides' — with flames in all directions; your flames, which are in the place of faces, are not checked anywhere; therefore, O Agni of all-sided face, you surround (*paribhūḥ asi*), from every direction, every group of dangers: be our protector — be a guardian, is the sense. The rest as before.")*
 
-### Page 128 (PDF 148)
+### Printed p. 128
 
 *(Running head: left 128; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3775,7 +4104,7 @@ Title block:
 
 "— in this, *agnir asti* [*sic*, 'Agni is'] in the places called Āhavanīya, Mārjālīya, Gārhapatya and Āgnīdhrīya in the four directions, east and the rest — such is the sense: 'you are there in the four directions, east and the rest, in the places named Āhavanīya, Mārjālīya, Gārhapatya and Āgnīdhrīya'. Where the meaning 'pervade all regions' arises, it is not possible to say that the purport is 'accept all'. For example —" *(continues on p. 129)*
 
-### Page 129 (PDF 149)
+### Printed p. 129
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 129; foot: printer's signature "9 … Volume 8".)*
 
@@ -3793,7 +4122,8 @@ Title block:
 
 ---
 
-### Rik 7
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 97.7)** *(Gāyatrī; accent marks printed here, not reproduced)*
 
@@ -3811,7 +4141,7 @@ Title block:
 
 ---
 
-### Page 130 (PDF 150)
+### Printed p. 130
 
 *(Running head: left 130; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3840,7 +4170,7 @@ Title block:
 
 ***dviṣo no nāveva atipāraya*** — "Of the two kinds of construction given above, the first suits the context better: 'as, to cross a river that is deep, full of the current and filled with dangerous water-creatures, there is no way without the help of a boatman, so, to escape from the swarm of enemies and be far away, the help of Agni is utterly necessary': giving this comparison, he prays: 'as the boatman, by a boat, makes us cross on the river, so make us cross over the enemies, and take us to a distant place free of enemies'."
 
-### Page 131 (PDF 151)
+### Printed p. 131
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 131.)*
 
@@ -3852,7 +4182,8 @@ Title block:
 
 ---
 
-### Rik 8
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 97.8)** *(Gāyatrī; accent marks printed here, not reproduced)* — *the last Ṛk of the sūkta*
 
@@ -3869,7 +4200,7 @@ Title block:
 *saḥ | naḥ | sindhum-iva | nāvayā | ati | parṣā | svastaye | apa | naḥ | śośucat | agham ‖ 8 ‖*
 
 
-### Page 132 (PDF 152)
+### Printed p. 132
 
 *(Running head: left 132; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 97".)*
 
@@ -3898,7 +4229,7 @@ Title block:
 
 ***ati parṣa*** — *atipāraya*: "'carry across, bring [us] to a protected place. [This is] a feature common to all the works of the seers: in all times of praying 'free us from sin, from sorrow and from enemies, and take us to a region that is far-off and safe', the protection of the deities is compared to a boat."
 
-### Page 133 (PDF 153)
+### Printed p. 133
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 5"; centre "Ṛgvedasaṃhitā"; right 133.)*
 
@@ -3944,7 +4275,7 @@ Title block:
 
 ---
 
-### Page 134 (PDF 154)
+### Printed p. 134
 
 *(Running head: left 134; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -3954,7 +4285,7 @@ Title block:
 
 ---
 
-## Sūkta 98
+## Sūkta 98 (Maṇḍala 1)
 
 **ತೊಂಭತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು** — *tombhatteṇṭaneya sūktavu*, "the ninety-eighth Sūkta" *(Kannada heading)*
 
@@ -3969,7 +4300,7 @@ Title block:
 
 *(Printer's ornaments follow.)*
 
-### Page 135 (PDF 155)
+### Printed p. 135
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 6 [?]"; centre "Ṛgvedasaṃhitā"; right 135.)*
 
@@ -3981,7 +4312,8 @@ Title block:
 ॥ अष्टक—१ ॥ अध्याय—७ ॥ वर्ग—६ ॥ — *Aṣṭaka 1; Adhyāya 7; Varga "6" as read.*
 *Number of Ṛks in the sūkta:* 3. *Ṛṣi:* Kutsa Āṅgirasa. *Devatā:* *agnir vaiśvānaro vā* (as printed; "Agni, or Vaiśvānara" [?]). *Chandas:* Triṣṭubh.
 
-### Rik 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 98.1)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -3997,7 +4329,7 @@ Title block:
 
 *vaiśvānarasya | su-matau | syāma | rājā | hi | kam | bhuvanānām | abhi-śrīḥ | itaḥ | jātaḥ | viśvam | idam | vi | caṣṭe | vaiśvānaraḥ | yatate | sūryeṇa ‖ 1 ‖*
 
-### Page 136 (PDF 156)
+### Printed p. 136
 
 *(Running head: left 136; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4016,7 +4348,7 @@ Title block:
 
 "Worshipping Agni, lord of all humankind, may we always be worthy of his favour, so that his mind is gracious. That Agni is the visible lord, worthy of worship, of all beings. Agni, born of the two fire-sticks, as soon as he is born looks over the whole world with special sight; and, by the spreading of his flames, he unites with the rays of the sun."
 
-### Page 137 (PDF 157)
+### Printed p. 137
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 6"; centre "Ṛgvedasaṃhitā"; right 137.)*
 
@@ -4050,7 +4382,7 @@ Title block:
 
 ---
 
-### Page 138 (PDF 158)
+### Printed p. 138
 
 *(Running head: left 138; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4084,7 +4416,7 @@ Title block:
 
 *(Read from the print, doubtful in several words [?]; the sense, with the Kannada: "the ascent of these worlds is by the ascent of the pressings (*savana*); after the ascent there is the wish to descend; therefore in the Hotṛ's Agni-Māruta śastra the entry is with the Vaiśvānarīya sūkta".)*
 
-### Page 139 (PDF 159)
+### Printed p. 139
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 6 [?]"; centre "Ṛgvedasaṃhitā"; right 139.)*
 
@@ -4119,7 +4451,7 @@ Title block:
 
 "The sentence of the Saṃhitā — that Vaiśvānara spreads himself widely and unites with the sun — supports this argument. That Vaiśvānara should of himself spread and unite with himself is impossible: it is natural to say that one thing, extending, unites with another. After the sacrificer has kindled Agni on the earth, its rays spread to the upper world and appear there also; seeing the union of the rays of Āditya, who pervades the atmospheric world, with these, it is described that '*yatate sūryeṇa*'" *(continues on p. 140)*
 
-### Page 140 (PDF 160)
+### Printed p. 140
 
 *(Running head: left 140; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4146,7 +4478,7 @@ Title block:
 > *atha haite 'ruṇe aupaveśau samājagmuḥ satyayajñaḥ pauluṣir mahāśālo jābālo buḍila āśvatarāśvir indradyumno bhāllaveyo janaḥ śārkarākṣyas te ha* *(the passage continues on p. 141)*
 
 
-### Page 141 (PDF 161)
+### Printed p. 141
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 6 [?]"; centre "Ṛgvedasaṃhitā"; right 141.)*
 
@@ -4160,7 +4492,7 @@ Title block:
 
 ---
 
-### Page 142 (PDF 162)
+### Printed p. 142
 
 *(Running head: left 142; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4176,13 +4508,13 @@ Title block:
 
 "Satyayajña Pauluṣi, Mahāśāla Jābāla, Buḍila Āśvatarāśvi, Indradyumna Bhāllaveya and Jana Śārkarākṣya, all together at the house of Aruṇa Aupaveśi, met to learn the nature of the Vaiśvānara fire; and though all discussed it, since each had no conclusive knowledge, differences of opinion among them arose and they were in doubt (verse 1). Then all of them went to Aśvapati Kaikeya, who knew the nature of the Vaiśvānara fire completely. He gave each of the guests who came to him a separate lodging, a gift due to each, and thousands of drinks, and honoured them. The next morning all of them, without agreeing among themselves, holding fuel in their hands, announced: 'We wish to become your pupils' (verse 2)."
 
-### Page 143 (PDF 163)
+### Printed p. 143
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 6 [?]"; centre "Ṛgvedasaṃhitā"; right 143.)*
 
 "Then he said: 'You, who are all masters of the whole of the Śāstra and sons of masters, have studied: why have you come to me with the intention of becoming pupils?' — astonished, he asked them. Then they said: 'We wish to learn from you the nature of the Vaiśvānara fire; and also to be taught its secret.' Then he said, 'I know it'; and when he had made them his pupils, he taught them (verse 3). Afterwards, addressing Aruṇa Aupaveśi, he asked: 'Gautama, which Vaiśvānara do you know?' Aruṇa replied: 'The earth, O king.' Then the king said: 'Yes: Vaiśvānara, the support of all, is that [the earth]. Because you know this secret, you are firmly established with cattle, sons and the rest. One who knows this wins death and attains the full lifespan; but truly these are only the feet of Vaiśvānara. If you had not come here (to know the complete nature of Vaiśvānara), your feet would have become slack and wasted away; or they would not have come within your reach' (verse 4). Then, addressing Satyayajña Pauluṣi, 'O Prācīnayogya, which Vaiśvānara do you know?' — he said, 'The waters.' Approving this, the king said: 'This is the wealth of Vaiśvānara. Since you know that nature of wealth, you are rich and flourishing; the one who knows it wins death and attains full life unbroken. But this is only the bladder of Vaiśvānara. Had you not come here, your bladder would have become useless' (verse 5). Then, addressing Mahāśāla Jābāla: 'Aupamanyava, which Vaiśvānara do you know?' He gave the answer 'Space.' Approving it, the king said: 'This is the *bahula*, the abundant Vaiśvānara; because you know this you have abundance of cattle and sons; the one who knows it wins death and attains full life. But this is only the main trunk of Vaiśvānara. Had you not come here, your body would have lost its use' (verse 6). Again addressing Buḍila Āśvatarāśvi: 'Vaiyāghrapadya, which Vaiśvānara do you know?' He said, 'The wind alone is Vaiśvānara.' Approving this, the royal seer said: 'The wind is Vaiśvānara, of separate paths; because you know this, chariots of various kinds follow you. The one who knows it wins death and attains full life; but this is only the breath of Vaiśvānara. Had you not come to me, your breath would have been of no use, or you would not have had the knowledge of it' (verse 7). Afterwards he asked Indradyumna Bhāllaveya which Vaiśvānara he knew; he answered 'the sun'; approving it, [he said:] *'Indeed, the splendid, Soma-…, [Vaiśvānara], the one of good radiance'*" *(continues on p. 144)*
 
-### Page 144 (PDF 164)
+### Printed p. 144
 
 *(Running head: left 144; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4192,7 +4524,7 @@ Title block:
 
 "Thus the manner of explaining the nature of the Vaiśvānara fire, showing its relation to the performance of rites and to the attainment of spiritual knowledge, can be seen in the Chāndogya and other Upaniṣads too. In the Chāndogya Upaniṣad (5-11 to 5-18) also the story relating to the Vaiśvānara fire is told as in the Śatapatha Brāhmaṇa; but there are slight differences in the names and in the narrative. Even so, Aśvapati Kaikeya, understanding the views of all the seers who had come to him for instruction, and approving them all, in the end explained the all-sided form of Vaiśvānara, which has all those parts, in the way the Śatapatha Brāhmaṇa also does: all are separate parts of the Vaiśvānara fire, and their harmony in the complete Vaiśvānara is one."
 
-### Page 145 (PDF 165)
+### Printed p. 145
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 7, Varga 6"; centre "Ṛgvedasaṃhitā"; right 145; foot: printer's signature "10 … Volume 8".)*
 
@@ -4228,7 +4560,7 @@ Title block:
 
 ---
 
-### Page 146 (PDF 166)
+### Printed p. 146
 
 *(Running head: left 146; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4270,15 +4602,16 @@ Title block:
 
 Grammar pages, noted briefly. They treat: *vaiśvānarasya* (*viśveṣāṃ narāṇāṃ sambandhī*; the *aṇ* affix by *tasyedam*, *vṛddhi* by *taddhiteṣv acām ādeḥ*, and lengthening of the prior member by *nare saṃjñāyām* [Pā. Sū. 6-3-129], accent by the affix); *sumatau* (root *man jñāne*, *ktin* by *striyāṃ ktin*, loss of the nasal by the rule on roots with anudātta *upadeśa*; *śobhanā matiḥ sumatiḥ*, a *bahuvrīhi*; the accent on the last member by *tādau ca niti* [6-2-50], *kārakāt* [6-2-[?]] and *nañsubhyām* [6-2-172]); *syām* (root *as bhuvi*, *adādi*; *liṅ*, first person plural, *mus*; loss of *s* by *nityaṃ ñitaḥ*; *yāsuṭ*; loss of the root *a* by *śnasor allopaḥ* [Pā. Sū. 6-4-111]; *tiṅ* accent); *caṣṭe* (root *cakṣiṅ vyaktāyāṃ vāci*, *adādi*, used also in the sense of seeing; *laṭ*, third person singular *ta*; *ṭita ātmanepadānāṃ ṭer e*; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ* [Pā. Sū. 2-4-72]; loss of *k* by *skoḥ saṃyogādyor ante ca* [8-2-29]; change to *ṭ*, giving *caṣṭe*; *nighāta* accent because a *tiṅ* follows a word that precedes it); *yatate* (root *yatī prayatne*, *laṭ*, third person singular, with *nighāta*); *sūryeṇa* (*saraty ākāśe iti sūryaḥ*, root *sṛ gatau*, or root *sū preraṇe*, *suvati karmaṇi lokaṃ prerayati iti sūryaḥ*; the form fixed by *rājasūyasūrya…* [Pā. Sū. 3-1-114] with *kyap*, *rut*; the third case singular). The Rik is then marked *॥ 1 ॥*, closing Rik 98.1.
 
-### Page 147 (PDF 167)
+### Printed p. 147
 
 *(Running head: left "A. 1 A. 7 Va. 6 [?]"; centre "Ṛgvedasaṃhitā"; right 147.)*
 
 This page is the continuation of the grammar of 98.1 described above; it closes the Rik with the mark ‖ 1 ‖ and a rule of dashes.
 
-### Page 148 (PDF 168)
+### Printed p. 148
 
-## Rik 98.2 (Sūkta 98, second Rik) — printed pp. 148–152
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 98.2)**
 
@@ -4309,7 +4642,7 @@ This page is the continuation of the grammar of 98.1 described above; it closes 
 
 "This Agni Vaiśvānara is in the sky, the world of heaven, *pṛṣṭaḥ* — in touch [with it] in the form of the sun — or: poured in, placed there. So on earth, on the ground, he is *pṛṣṭaḥ* — in touch, or placed — in the form of the *gārhapatya* fire and the rest. So too he, Agni, being *pṛṣṭaḥ*, in touch with *all the plants*, has entered them (*ā viveśa*): he has gone inside for the sake of cooking; for it is by the earthly fire that has entered within that all plants are cooked. Vaiśvānara, *pṛṣṭaḥ* — touched, joined with — his strength, *sahasā*, not shared by others, may guard us, protect us, from the harming enemy (*riṣaḥ*); and likewise may that Vaiśvānara guard us from the harming one by night also."
 
-### Page 149 (PDF 169)
+### Printed p. 149
 
 *(Running head: left "A. 1 A. 7 Va. 6 [?]"; centre "Ṛgvedasaṃhitā"; right 149.)*
 
@@ -4340,7 +4673,7 @@ This page is the continuation of the grammar of 98.1 described above; it closes 
 
 ---
 
-### Page 150 (PDF 170)
+### Printed p. 150
 
 *(Running head: left 150; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4372,7 +4705,7 @@ This page is the continuation of the grammar of 98.1 described above; it closes 
 
 **GLOSS**
 
-### Page 151 (PDF 171)
+### Printed p. 151
 
 *(Running head: left "A. 1 A. 7 Va. 6 [?]"; centre "Ṛgvedasaṃhitā"; right 151.)*
 
@@ -4405,7 +4738,7 @@ This page is the continuation of the grammar of 98.1 described above; it closes 
 
 **GLOSS**
 
-### Page 152 (PDF 172)
+### Printed p. 152
 
 *(Running head: left 152; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4417,11 +4750,12 @@ This page is the continuation of the grammar of 98.1 described above; it closes 
 
 Grammar page, noted briefly. It treats: *pṛṣṭaḥ* (root *spṛś saṃsparśane*, affix *kta*; *s* → *ṣ* by the rule *vraścabhrasja…* [Pā. Sū. 8-2-36], *t* → *ṭ* by the *ṣṭutva* rule; Vedic loss of the initial *s* — or root *pṛṣu secane*, *kta* by *niṣṭhā* [Pā. Sū. 3-2-102 as read, ?], *iṭ* barred by *yasya vibhāṣā* [Pā. Sū. 7-2-15 as read, ?], no *guṇa* of the penult because the affix has *k*, final acute by the affix); *divi* (*div*, locative singular; the case-ending acute by *ūḍidaṃpadādi…* [Pā. Sū. 6-1-171 as read, ?]); *pṛthivyām* (*pṛthivī*, locative, *ṅi* → *ām* by a rule beginning *ṅer āṃ…* [name clotted, ?], *yaṇ*, then the ending acute by *udāttayaṇo hal pūrvāt* [Pā. Sū. 6-1-174 as read, ?]); *viveśa* (root *viś praveśane*, *liṭ*, third person singular, *ṇal*; doubling of the root; *guṇa* of the penult; *nighāta* accent because it follows a non-verb); *riṣaḥ* (root *riṣ hiṃsāyām*, *kvip* by *kvip ca* [Pā. Sū. 3-2-76 as read, ?]; no *guṇa* as the affix has *k*; ablative singular; the ending acute by *sāvekācas tṛtīyādiḥ…* [Pā. Sū. 6-1-168 as read, ?]); *pātu* (root *pā rakṣaṇe*, *loṭ*, third person singular, *nighāta*). The Rik is closed with an ornament.
 
-## Rik 98.3 (Sūkta 98, third and last Rik) — printed pp. 153–[?]
+### Printed p. 153
 
-### Page 153 (PDF 173)
 
 *(Running head: left "A. 1 A. 7 Va. 6 [?]"; centre "Ṛgvedasaṃhitā"; right 153.)*
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 98.3)**
 
@@ -4452,7 +4786,7 @@ Grammar page, noted briefly. It treats: *pṛṣṭaḥ* (root *spṛś saṃspa
 
 ---
 
-### Page 154 (PDF 174)
+### Printed p. 154
 
 *(Running head: left 154; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4478,7 +4812,7 @@ Grammar page, noted briefly. It treats: *pṛṣṭaḥ* (root *spṛś saṃspa
 
 "— 'It spreads (*tāyate*) among the good (*sat*), or it is born (*prabhavati*) among the good: therefore it is called *satya*,' the Nirukta-author explains. According to this derivation, the fruit that is of the nature of truth too must come to the good: so the sense is that for the true rite of the good there is a true fruit that fits it.
 
-### Page 155 (PDF 175)
+### Printed p. 155
 
 *(Running head: left "A. 1 A. 7 Va. 6 [?]"; centre "Ṛgvedasaṃhitā"; right 155.)*
 
@@ -4514,7 +4848,7 @@ For the performance of rites of this truth-nature, it is extremely necessary to 
 
 "Besides this, there are many sentences that point to the fruit, the wealth, of those who, knowing the nature of the deities who are of the form of truth, performed their rites, as in the former contexts; and with them, too, is the prayer that it may be auspicious for us through truth itself."
 
-### Page 156 (PDF 176)
+### Printed p. 156
 
 *(Running head: left 156; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 98".)*
 
@@ -4559,13 +4893,13 @@ In this present Ṛk too the same idea is expressed. It is said that Agni too, b
 
 Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *loṭ*, third person singular; *tip* → *tu* by *eruḥ* [as read: *iruḥ*? ?]; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ*; *nighāta* accent because it follows a non-verb); *rāyaḥ* (*rai*, *jas*; *āy*-substitution by *eco 'yavāyāvaḥ* [as read, ?]; the final *s* → *ru* → visarga); *maghavānaḥ* (*maghaṃ asyāsti*, the sense of possession intended; the affix *vanip* by the vārttika *chandasīvanipau ca vaktavyau* [Pā. Sū. 5-2-122-2, vārttika]; the word *maghavan* is thus made, ending in *n*; being *pit* it is *anudātta*; the lengthening of the penult before *jas* by *sarvanāmasthāne cāsambuddhau*); *sacantām* (root *ṣac sevane secane ca*, *bhvādi*; *loṭ*, third person plural, *jhi*; *anta*-substitution for *jh*; *āmetaḥ* [Pā. Sū. 3-4-90] — *ām* for the *e*; *śap* as the *vikaraṇa*; *pararūpa*; *nighāta* accent); *māmahantām* (root *maha pūjāyām*, *loṭ*, third person plural; *anta*; *bahulaṃ chandasi*, *śap* → *śluḥ*; doubling of the root by *ślau*; lengthening of the reduplicative syllable by *anyeṣām api dṛśyate*; *nighāta* accent). The Rik is closed with *‖ 3 ‖*.
 
-### Page 157 (PDF 177)
+### Printed p. 157
 
 *(Running head: left "A. 1 A. 7 Va. 6"; centre "Ṛgvedasaṃhitā"; right 157. The grammar of Rik 98.3 given above begins at the foot of p. 156 and is completed at the head of this page.)*
 
 *(Printed line, centred:)* **ತೊಂಭತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು ಸಮಾಪ್ತವು** — *tombhatteṇṭaneya sūktavu samāptavu*, "The ninety-eighth Sūkta is ended."
 
-## Sūkta 99
+## Sūkta 99 (Maṇḍala 1)
 
 **ತೊಂಭತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು** — *tombhattombhattaneya sūktavu*, "the ninety-ninth Sūkta" *(Kannada heading)*
 
@@ -4580,7 +4914,7 @@ Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *lo
 
 ---
 
-### Page 158 (PDF 178)
+### Printed p. 158
 
 *(Running head: left 158; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 99".)*
 
@@ -4601,7 +4935,8 @@ Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *lo
 - देवता — अग्निरग्निर्जातवेदा वा — *Deity: Agni, or Agni Jātavedas.*
 - छन्दः — त्रिष्टुप् — *Metre: Triṣṭubh.*
 
-## Rik 99.1 (the only Rik of Sūkta 99) — printed pp. 158–[?]
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 99.1)**
 
@@ -4612,7 +4947,7 @@ Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *lo
 
 *(Accent-marks are printed on this Saṃhitā and Pada; not reproduced, per the standing rule.)*
 
-### Page 159 (PDF 179)
+### Printed p. 159
 
 *(Running head: left "A. 1 A. 7 Va. 7"; centre "Ṛgvedasaṃhitā"; right 159.)*
 
@@ -4644,7 +4979,7 @@ Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *lo
 
 *(The Sanskrit grammatical tail is characterized, not transcribed in full: it explains* jātavedase *(a* kāraka*-prefixed compound with* asun *from* vid*, keeping the accent of the first member),* arātīyataḥ *(*kyac *by* upamānād ācāre *[Pā. Sū. 3-1-10], then* śatṛ *and the acute on the ending),* dahāti *(root* dah *'to burn up',* leṭ *with* aḍāgama*),* vedaḥ *('wealth', from* vid *'to obtain', with* asun*),* parṣat *(root* pṝ *'to protect, to fill',* leṭ*,* aḍāgama*,* sip *by* sib bahulaṃ leṭi*),* durgāṇi *(from* gam *with* ḍa*; the rule name, partly clotted, is read as given [?]). The sūtra numerals other than the one named are not printed here.)*
 
-### Page 160 (PDF 180)
+### Printed p. 160
 
 *(Running head: left 160; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 99".)*
 
@@ -4670,7 +5005,7 @@ Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *lo
 
 "— 'Why [is he called] Jātavedas? Because he knows [all] that is born; or because the born know him; or because he is found in everything that is born; or one who has [rightful] possession of the born, or whose wealth is born, or whose knowledge is born, or whose wisdom is born' — the Nirukta-author explains that the meaning may be taken in any of these ways: the one who knows everything that is born; or he whom everything that is born knows; or he who exists in all born things; or he to whom all the wealth that is born belongs; or he who has wisdom that knows everything. (*Ni.* 7-19 [as read].) In the Bṛhaddevatā also the nature and the places of Jātavedas are explained in detail —"
 
-### Page 161 (PDF 181)
+### Printed p. 161
 
 *(Running head: left "A. 1 A. 7 Va. 7"; centre "Ṛgvedasaṃhitā"; right 161. A printer's signature "11 · VOLUME 8" stands at the foot.)*
 
@@ -4708,7 +5043,7 @@ Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *lo
 
 ---
 
-### Page 162 (PDF 182)
+### Printed p. 162
 
 *(Running head: left 162; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 99".)*
 
@@ -4746,7 +5081,7 @@ Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *lo
 > *purudruho hi kṣitayo janānāṃ prati pratīcīr dahatād arātīḥ ‖*
 > (*Ṛ. Saṃ.* 3-18-1)
 
-### Page 163 (PDF 183)
+### Printed p. 163
 
 *(Running head: left "A. 1 A. 7 Va. 7"; centre "Ṛgvedasaṃhitā"; right 163.)*
 
@@ -4780,13 +5115,13 @@ Grammar pages, noted briefly. They treat: *astu* (root *as bhuvi*, *adādi*; *lo
 
 Grammar pages, noted briefly. They treat: *jātavedase* (*jātāni vettīti jātavedāḥ*, root *vid jñāne*; *asun* when the first member is a *kāraka*, by *gatikārakayor api pūrvapadaprakṛtisvaratvaṃ ca* [Uṇ. Sū. 4-666]; *guṇa* of the penult; *jātavedas*; the accent of the first member follows from the sūtra itself; dative singular); *sunavāma* (root *ṣuñ abhiṣave*; *s* for *ṣ* by *dhātvādeḥ ṣaḥ saḥ*; *loṭ*, first person plural, loss of *s*; *śnu* by *svādibhyaḥ śnuḥ*; *āṭ* by *āḍuttamasya pic ca* [Pā. Sū. 3-4-92]; *guṇa* and *av*-substitution; no *guṇa* of the root vowel since the *vikaraṇa* acts as *ṅit*; *nighāta* accent); *arātīyataḥ* (*na vidyate rātir dānam asmin* — *arātiḥ*, 'enemy'; *arātim ivācarati*, *upamānād ācāre* [Pā. Sū. 3-1-10], *kyac*; lengthening by *akṛtsārvadhātukayor dīrghaḥ*; the *kyac*-final stem takes the name of a root by *sanādyantā dhātavaḥ*; *śatṛ*; genitive singular; acute on the ending by *śaturanumo nadyajādī* [Pā. Sū. 6-1-173]); *dahāti* (root *dah bhasmīkaraṇe*; *leṭ*, *tip*; *aṭ* by *leṭo 'ḍāṭau* [Pā. Sū. 3-494; *nighāta*); *vedaḥ* (*vidyate labhyate*, root *vid lābhe*; *asun* by *sarvadhātubhya asun* [Uṇ. Sū. 4-6-28]; *guṇa*; the affix being marked, the accent falls on the first syllable; accusative singular); *parṣat* (root *pṝ pālanapūraṇayoḥ*, with the causative sense included; *leṭ*, *tip*; loss of *i* by *itaś ca* [Pā. Sū. 3-4-97]; *aṭ*; *sip* by *sib bahulaṃ leṭi* [Pā. Sū. 3-1-34]; *guṇa*; *raparatva*; *nighāta*); *durgāṇi* (*duḥkhena gamyate eṣu*, root *gam*; *ḍa* by a vārttika under Pā. Sū. 3-2-48-3 beginning *su-duror*; because the affix is *ḍit* the final of the root is dropped; the accent is on the last syllable by the affix); *viśvā* (neuter plural, *śi*-substitution; loss of the *i* of *śi* by *śe chandasi bahulam* [Pā. Sū. 6-1-70]).
 
-### Page 164 (PDF 184)
+### Printed p. 164
 
 *(Running head: left 164; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 99".)*
 
 *The grammar of Rik 99.1 continues over this page (characterized in the paragraph above, which covers pp. 163–165).*
 
-### Page 165 (PDF 185)
+### Printed p. 165
 
 *(Running head: left "A. 1 A. 7 Va. 8"; centre "Ṛgvedasaṃhitā"; right 165.)*
 
@@ -4794,7 +5129,7 @@ Grammar pages, noted briefly. They treat: *jātavedase* (*jātāni vettīti jāt
 
 *(Printed line, centred:)* **೯೯ ನೇ ಸೂಕ್ತವು ಸಮಾಪ್ತವಾಗಿದೆ** — *99ne sūktavu samāptavāgide*, "The 99th Sūkta is concluded."
 
-## Sūkta 100
+## Sūkta 100 (Maṇḍala 1)
 
 **ನೂರನೆಯ ಸೂಕ್ತವು** — *nūraneya sūktavu*, "the hundredth Sūkta" *(Kannada heading)*
 
@@ -4807,7 +5142,7 @@ Grammar pages, noted briefly. They treat: *jātavedase* (*jātāni vettīti jāt
 
 ---
 
-### Page 166 (PDF 186)
+### Printed p. 166
 
 *(Running head: left 166; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -4820,7 +5155,8 @@ Grammar pages, noted briefly. They treat: *jātavedase* (*jātāni vettīti jāt
 - देवता — इन्द्रः — *Deity: Indra.*
 - छन्दः — त्रिष्टुप् — *Metre: Triṣṭubh.*
 
-## Rik 100.1 — printed pp. 166–[?]
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.1)**
 
@@ -4838,7 +5174,7 @@ Grammar pages, noted briefly. They treat: *jātavedase* (*jātāni vettīti jāt
 
 *saḥ | yaḥ | vṛṣā | vṛṣṇyebhiḥ | sam-okāḥ | mahaḥ | divaḥ | pṛthivyāḥ | ca | sam-rāṭ | satīna-satvā | havyaḥ | bhareṣu | marutvān | naḥ | bhavatu | indraḥ | ūtī ‖ 1 ‖*
 
-### Page 167 (PDF 187)
+### Printed p. 167
 
 *(Running head: left "A. 1 A. 7 Va. 8"; centre "Ṛgvedasaṃhitā"; right 167.)*
 
@@ -4866,7 +5202,7 @@ Grammar pages, noted briefly. They treat: *jātavedase* (*jātāni vettīti jāt
 
 "May Indra, who fulfils the desired objects of his devotees, who is endowed with all powers, the sole lord of the very vast heavenly world and of the earth, the sender of water, he who is called by all for help in battles — may he, together with the Maruts, be for our protection."
 
-### Page 168 (PDF 188)
+### Printed p. 168
 
 *(Running head: left 168; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -4894,7 +5230,7 @@ The word *vṛṣan* is used in many places in the sense of *pumān*, 'a male, c
 
 "— here *vṛṣaṇā* means *yuvāsā* [as printed, ?]; and"
 
-### Page 169 (PDF 189)
+### Printed p. 169
 
 *(Running head: left "A. 1 A. 7 Va. 8"; centre "Ṛgvedasaṃhitā"; right 169.)*
 
@@ -4944,7 +5280,7 @@ The word *vṛṣan* is used in many places in the sense of *pumān*, 'a male, c
 
 ---
 
-### Page 170 (PDF 190)
+### Printed p. 170
 
 *(Running head: left 170; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -4973,7 +5309,7 @@ The word *vṛṣan* is used in many places in the sense of *pumān*, 'a male, c
 > *asyed u bhiyā girayaś ca dṛḷhā dyāvā ca bhūmā januṣas tujete |*
 > (*Ṛ. Saṃ.* 1-61-14)
 
-### Page 171 (PDF 191)
+### Printed p. 171
 
 *(Running head: left "A. 1 A. 7 Va. 8"; centre "Ṛgvedasaṃhitā"; right 171.)*
 
@@ -5019,7 +5355,7 @@ The word *vṛṣan* is used in many places in the sense of *pumān*, 'a male, c
 
 "— in this Ṛk also, praising the heroic deeds of Indra, the epithet *satīnamanyuḥ* is joined, and as *satīnasatvā* is used in this Ṛk, the quality of Indra who sends down water *[the sentence continues on p. 172]*"
 
-### Page 172 (PDF 192)
+### Printed p. 172
 
 *(Running head: left 172; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5055,7 +5391,7 @@ The word *vṛṣan* is used in many places in the sense of *pumān*, 'a male, c
 
 *Marutvān* — the eternal companionship between Indra and the Maruts is well known in the Śruti. The relation of ruler and subjects between Indra and the Maruts, the offering of oblations jointly to Indra and the Maruts in the principal sacrificial acts, and the help the Maruts give Indra when he fights against the demon Vṛtra, are praised in many places in the Saṃhitās and the Brāhmaṇas. A story of old, which tells how Indra, together with the Maruts, stood apart from the other gods, can be seen in the Śatapatha Brāhmaṇa."
 
-### Page 173 (PDF 193)
+### Printed p. 173
 
 *(Running head: left "A. 1 A. 7 Va. 9 [?]"; centre "Ṛgvedasaṃhitā"; right 173.)*
 
@@ -5093,7 +5429,7 @@ The word *vṛṣan* is used in many places in the sense of *pumān*, 'a male, c
 
 ---
 
-### Page 174 (PDF 194)
+### Printed p. 174
 
 *(Running head: left 174; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5113,11 +5449,12 @@ The word *vṛṣan* is used in many places in the sense of *pumān*, 'a male, c
 
 Grammar pages, noted briefly. They treat: *vṛṣṇyebhiḥ* (the word *vṛṣan*; *yat* in the sense 'born in, belonging to' by *bhave chandasi* [Pā. Sū. 4-4-110 as read, ?]; *bha*-designation before *yat* by *yaci bham* [Pā. Sū. 1-4-18]; loss of the *a* of *an* by *ālloponaḥ* [Pā. Sū. 6-4-134 as read]; the rule *ye cābhāvakarmaṇoḥ* [Pā. Sū. 6-4-164 as read] — which would keep the stem unchanged — is said not to apply here, by a line of reasoning to be accepted; the instrumental plural *bhis*, kept as *bhis* and not *ais* by *bahulaṃ chandasi* [Pā. Sū. 7-1-10 as read]; *e* by *bahuvacane jhaly et* [Pā. Sū. 7-3-103 as read]; accent on the first syllable by *yato 'nāvaḥ* [Pā. Sū. 61-2-3 as read]); *mahaḥ* (root *mah pūjāyām*, *kvip* by *kvip ca* [Pā. Sū. 3-2-76 as read]; or from *mahat* with Vedic loss of the *at*; the ending acute by *sāvekācas tṛtīyādiḥ* [Pā. Sū. 6-1-168 as read]); *divaḥ* (*ūḍidaṃpadādi* [Pā. Sū. 6-1-171 as read]); *pṛthivyāḥ* (*udāttayaṇo hal pūrvāt* [Pā. Sū. 6-1-174 as read]); *samrāṭ* (root *rājṛ dīptau*, *kvip* by *kvip ca*, total loss of the affix; *mo rāji samaḥ kvau* [Pā. Sū. 8-3-25 as read], so that the *m* of *sam* stays *m*; the accent of the finite-participle-like compound member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read]; *ṣatva* of *j* by *vraścabhrasja…*; *ḍ* for the word-final; *ṭ* as the optional pause-form *cartva*); *satīnasatvā* (root *padḷ viśaraṇagatyavasādaneṣu*; *satīnaṃ* = 'rain-water that settles in the clouds', formed with the Uṇādi *īna*, *d* → *t*; or *satī mādhyamikā vāk*, 'the middle-region speech', *satī inā īśvarā yasya tat satīnam*, with the masculine-like form by *vyatyayo bahulam* [Pā. Sū. 3-1-85]; *satvā* by the Uṇādi *vanip* with the augment *tuṭ* by *pra īrasadyos tuṭ ca* [Uṇ. Sū. 4-[1?]58 as read, ?]; *satīnasatvan*, with the accent of the first member since it belongs to the *marudvṛdh…* list; lengthening of the penult before *su*; loss of *n*); *marutvān* (*maruto 'sya santi*; *matup* by *tad asyāstyasmin* [Pā. Sū. 5-2-94 as read]; *m* → *v* by *jhayaḥ* [Pā. Sū. 8-2-10 as read]; lengthening by *atvasantasya* [Pā. Sū. 6-4-14 as read]; *num* because of the marked affix; the loss of the final consonant of the cluster is treated as not having taken place [*asiddha*] so *n* is not dropped); *ūtī* (*ūtiyūtijūti…* [Pā. Sū. 3-3-97 as read], a *ktin*-ending noun with the accent fixed; dative singular, with *supāṃ sulug…* [Pā. Sū. 7-1-39 as read] and the single substitute that is the preceding homogeneous long vowel). The Rik closes with the mark *‖ 1 ‖*.
 
-### Page 175 (PDF 195)
+### Printed p. 175
 
 *(Running head: left "A. 1 A. 7 Va. 9 [?]"; centre "Ṛgvedasaṃhitā"; right 175. The grammar of Rik 100.1 given above is completed at the head of this page; a rule of dashes follows.)*
 
-## Rik 100.2 — printed pp. 175–[?]
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.2)**
 
@@ -5126,7 +5463,7 @@ Grammar pages, noted briefly. They treat: *vṛṣṇyebhiḥ* (the word *vṛ�
 
 *yasyānāptaḥ sūryasyeva yāmo bhare-bhare vṛtrahā śuṣmo asti | vṛṣantamaḥ sakhibhiḥ svebhir evair marutvān no bhavatv indra ūtī ‖ 2 ‖*
 
-### Page 176 (PDF 196)
+### Printed p. 176
 
 *(Running head: left 176; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5159,7 +5496,7 @@ Grammar pages, noted briefly. They treat: *vṛṣṇyebhiḥ* (the word *vṛ�
 
 "Indra, whose speed of movement, like the sun's, can be overtaken by no one, who is swift in going; who, together with his friends the Maruts, showers desired objects abundantly; who is the destroyer of enemies in all battles and the one who makes the Rākṣasas waste away — may that Indra, together with the Maruts, be for our protection."
 
-### Page 177 (PDF 197)
+### Printed p. 177
 
 *(Running head: left "A. 1 A. 7 Va. 9 [?]"; centre "Ṛgvedasaṃhitā"; right 177. A printer's signature "12 · VOLUME 8" stands at the foot.)*
 
@@ -5203,7 +5540,7 @@ Grammar pages, noted briefly. They treat: *vṛṣṇyebhiḥ* (the word *vṛ�
 
 ---
 
-### Page 178 (PDF 198)
+### Printed p. 178
 
 *(Running head: left 178; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5237,7 +5574,7 @@ Grammar pages, noted briefly. They treat: *vṛṣṇyebhiḥ* (the word *vṛ�
 
 *Vṛṣantamaḥ* — *atiśayena kāmānāṃ varṣitā*: one who showers desired objects in abundance. The special meanings of the word *vṛṣan* were told in the explanation of the previous Ṛk."
 
-### Page 179 (PDF 199)
+### Printed p. 179
 
 *(Running head: left "A. 1 A. 7 Va. 9 [?]"; centre "Ṛgvedasaṃhitā"; right 179.)*
 
@@ -5263,7 +5600,7 @@ This word *vṛtra* has arisen from the root *vṛ*; *vṛ* has the senses of 't
 
 *Śuṣmaḥ* — since *ojaḥ, pājaḥ* and the like are read among the names of strength, *śuṣma* means strength (*Ni.* 3-9): '*śuṣmam iti balanāma śoṣayatīti sataḥ*' [as printed, ?] (*Ni.* 2-23). Here it is an epithet of Indra as 'the strong'. *Sarveṣām asurāṇāṃ śoṣakaḥ* — 'one who makes all the enemies wither': the sense is, one who has the strength that makes them waste away."
 
-### Page 180 (PDF 200)
+### Printed p. 180
 
 *(Running head: left 180; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5271,11 +5608,12 @@ This word *vṛtra* has arisen from the root *vṛ*; *vṛ* has the senses of 't
 
 Grammar page, noted briefly. It treats: *anāptaḥ* (root *āp-ḷ vyāptau*; *kta* in the passive by *niṣṭhā* [Pā. Sū. 3-2-102 as read]; *na āptaḥ*, a negative *tatpuruṣa*; the accent of the first member kept, as the first member is an indeclinable, by *tatpuruṣe tulyārthatṛtīyā…* [Pā. Sū. 6-2-2 as read]); *sūryasya* (root *sṛ gatau*; *rājasūyasūrya…* [Pā. Sū. 3-1-114 as read], *kyap*-ending form fixed by *nipātana*; genitive singular); *yāmaḥ* (root *yā prāpaṇe*; *man* in the sense of the action by *artistusu…* [Uṇ. Sū. 1-121 as read]; the affix being *nit*, acute on the first syllable by *ñnityādir nityam* [Pā. Sū. 6-1-197 as read]; the sense is 'going'); *vṛtrahā* (*vṛtraṃ hatavān*; *kvip* after *han* when *vṛtra* is the first member by *brahmabhrūṇavṛtreṣu kvip* [Pā. Sū. 3-2-87 as read]; the accent of the first member kept in the *kṛd*-ended compound; lengthening of the penult before the nominative *su*); *asti* (root *as bhuvi*, *adādi*; *laṭ*, third person singular, *tip*; *luk* of *śap*; because the relative *yasya* has been mentioned before, the *nighāta* accent is prevented by *yadvṛttān nityam* [Pā. Sū. 8-1-66 as read]; the root keeps its accent since *tip* is *pit*); *vṛṣantamaḥ* (*atiśayena vṛṣā*; *tamap* by *atiśāyane tamabiṣṭhanau* [Pā. Sū. 5-3-55 as read]; *pada*-status by *svādiṣv asarvanāmasthāne* [Pā. Sū. 1-4-17 as read]; loss of *n* by *nalopaḥ prātipadikāntasya* [Pā. Sū. 8-2-17 as read]; the augment *nuṭ* by a rule that the print gives as *nādhasya…* [read thus, ?]; *tamap* being *pit*, unaccented); *svebhiḥ* (instrumental plural, *bhis* before it; the *ais* option by *bahulaṃ chandasi* [Pā. Sū. 7-1-10 as read]; *e* by *bahuvacane jhaly et* [Pā. Sū. 7-3-103 as read]); *evyaiḥ* (root *iṇ gatau*; *van* by *iṇśīṅbhyāṃ van* [Uṇ. Sū. 1-150 as read]; *guṇa* of the root vowel; acute on the first syllable since the affix is *nit*, by *ñnityādir nityam*). The Rik is closed with *‖ 2 ‖* and a rule of dashes.
 
-### Page 181 (PDF 201)
+### Printed p. 181
 
 *(Running head: left "A. 1 A. 7 Va. 8"; centre "Ṛgvedasaṃhitā"; right 181.)*
 
-## Rik 100.3 — printed pp. 181–[?]
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.3)**
 
@@ -5302,7 +5640,7 @@ Grammar page, noted briefly. It treats: *anāptaḥ* (root *āp-ḷ vyāptau*; *
 
 ---
 
-### Page 182 (PDF 202)
+### Printed p. 182
 
 *(Running head: left 182; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5329,7 +5667,7 @@ Grammar page, noted briefly. It treats: *anāptaḥ* (root *āp-ḷ vyāptau*; *
 
 "In explaining this Ṛk, between Sāyaṇa's bhāṣya and Skandasvāmin's bhāṣya there is a difference in the order of construction (*anvayakrama*) and in the explanation of the meaning, but the main intention is the same. In Sāyaṇa's bhāṣya, for the word *panthāsaḥ* is given '*raśmayaḥ*' — 'rays'; Skandasvāmin has *mārgāḥ* — 'paths'" *(continues on p. 183)*
 
-### Page 183 (PDF 203)
+### Printed p. 183
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 183.)*
 
@@ -5345,7 +5683,7 @@ According to the second explanation: '*diva iti pañcamī | na śabdaḥ upari�
 
 *Pauṃsyebhiḥ* — since *ojaḥ, pājaḥ* and the like are read among the twenty-eight names of strength (*Ni.* 3-9 as read), and also among the forty-six names of battle, such as *raṇaḥ, vivāk, vikhādaḥ*, the word has the two senses 'strength' and 'battle'. Here it means 'by strengths'; 'prowess endowed with manly capacity' is the sense. This epithet is used very often of Indra —"
 
-### Page 184 (PDF 204)
+### Printed p. 184
 
 *(Running head: left 184; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5383,7 +5721,7 @@ According to the second explanation: '*diva iti pañcamī | na śabdaḥ upari�
 
 Grammar pages, noted briefly. They treat: *divaḥ* (the ending acute by *ūḍidaṃpadādi* [Pā. Sū. 6-1-171]); *retasaḥ* (*reta* is a name of water; *rīyate gacchatīti retaḥ*, root *rī gatireṣaṇayoḥ*; *asun* by *sphurībhyāṃ tuṭ ca* [Uṇ. Sū. 4-641] with the augment *tuṭ*; *guṇa* of the root vowel; acute on the first syllable by *ñnityādir nityam*; the *jas*-substitute for *śas* by the statement *supāṃ suluk…*, read in the print as *supāṃ supo bhavanti*); *dughānāḥ* (root *duh prapūraṇe*; *śānac* for *laṭ* in the active; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ*; *gh* for *h* by *vyatyayo bahulam* [Pā. Sū. 3-1-85], even though no cause for it is present; the final acute that the *c*-marked affix would give is replaced by the first-syllable acute, since *vṛṣa* etc. is an open list [*ākṛtigaṇa*], by *vṛṣādīnāṃ ca* [Pā. Sū. 6-1-203 as read]); *panthāsaḥ* (*patanti iti panthāno raśmayaḥ*; root *patḷ gatau*; *ini* by *pateṣṭh ca* [Uṇ. Sū. 4-452]; the word *pathin*; *jas*: *a* for *i* by *pathimathyṛbhukṣām āt* [Pā. Sū. 7-1-85 as read]; the augment *asuk* by *ajjhaser asuk* [Pā. Sū. 7-1-50 as read]; or, in the Vedic manner, *n* → *s* by letter-interchange; *th* → *nth* by *tho nthaḥ* [Pā. Sū. 7-31-87 as read]; *s* → *ru* → visarga; acute on the first syllable by *pathimathoḥ sarvanāmasthāne* [Pā. Sū. 6-1-199 as read]).
 
-### Page 185 (PDF 205)
+### Printed p. 185
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 185.)*
 
@@ -5391,11 +5729,12 @@ The grammar of Rik 100.3 continues: *yanti* (root *iṇ gatau*, *adādi*; *laṭ
 
 ---
 
-### Page 186 (PDF 206)
+### Printed p. 186
 
 *(Running head: left 186; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
-## Rik 100.4 — printed pp. 186–191
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.4)**
 
@@ -5425,7 +5764,7 @@ The grammar of Rik 100.3 continues: *yanti* (root *iṇ gatau*, *adādi*; *laṭ
 
 *(Characterized: the roots* agi, ragi, lagi *in the sense of going;* aṅgirās *is formed with* asun *by an Uṇādi rule [numeral clotted, ?], with the feminine/the word* apsarās *treated together [as read, ?];* ṛgmin *from* ṛc *'to praise', with the* kvip *of the class* sampad *and the possessive* mini*, the* k *and* g *by the word's status as* pada*;* gātu *from* gā *'to sing' with* tu *by* kamimanijani…*. The words marked [?] are clotted.)*
 
-### Page 187 (PDF 207)
+### Printed p. 187
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 187.)*
 
@@ -5451,7 +5790,7 @@ The grammar of Rik 100.3 continues: *yanti* (root *iṇ gatau*, *adādi*; *laṭ
 
 "[— that is: 'among the Aṅgiras seers Indra is the most Aṅgiras'; here the word *aṅgiras* is to be seen as 'connected with Aṅgirases'; he is connected, to the highest degree, with the Aṅgirases by being praiseworthy.] In the first" *(continues on p. 188)*
 
-### Page 188 (PDF 208)
+### Printed p. 188
 
 *(Running head: left 188; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5485,7 +5824,7 @@ Second: it is the name of a line of seers. That the seer Aṅgiras, who was born
 
 "This story is also described in the Aitareya Brāhmaṇa."
 
-### Page 189 (PDF 209)
+### Printed p. 189
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 189.)*
 
@@ -5530,7 +5869,7 @@ Here, since we need to know what relation Indra has with the Aṅgirases, how it
 
 ---
 
-### Page 190 (PDF 210)
+### Printed p. 190
 
 *(Running head: left 190; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5544,13 +5883,14 @@ Here, since we need to know what relation Indra has with the Aṅgirases, how it
 
 Grammar pages, noted briefly. They treat: *aṅgirobhiḥ* (*aṅganti gacchantīti aṅgirasaḥ*; the roots *agi, ragi, lagi* in the sense of going; the Uṇādi affix *asun*, fixed by the rule *aṅgirā apsarāḥ* [Uṇ. Sū. 675-676]; the word *aṅgiras*; before *bhis*, *s* → *ru* → *u* with *guṇa*; since the affix is *nit*, acute on the first syllable; the instrumental in the sense of the ablative in this mantra); *aṅgirastamaḥ* (*atiśayena aṅgirāḥ*; *tamap* by *atiśāyane tamabiṣṭhanau* [Pā. Sū. 5-3-551 as read]; being *pit*, unaccented); *bhūt* (*luṅ* in the sense of the present in the Veda by *chandasi luṅlaṅliṭaḥ* [Pā. Sū. 3-4-6 as read]; loss of the *i* of *tip* by *itaś ca* [Pā. Sū. 3-4-100 as read]; *luk* of *sic* by *gātisthāghupābhūbhyaḥ sicaḥ* [Pā. Sū. 2-4-76 as read]; the *aṭ* does not come, by *bahulaṃ chandasy māṅyoge 'pi* [Pā. Sū. 6-4-75 as read]; *nighāta*); *vṛṣā* (root *vṛṣu secane*; the Uṇādi *kanin*; acute on the first syllable, the affix being *nit*); *ṛgmibhiḥ* (root *ṛc stutau*; *kvip* by the class *sampadādibhyaḥ* [vārttika, as read [Pā. Sū. 3-3-108, ?]]; the form *ṛc*; *mini* in the possessive sense; *c* → *k* by *coḥ kuḥ* [Pā. Sū. 8-2-30 as read] since the word has *pada* status; *g* by *jhalāṃ jaśo 'nte* [Pā. Sū. 8-2-39 as read]; *ṛgmin*; final acute by the affix; instrumental); *gātubhiḥ* (root *gā stutau*; *tu* in the passive by *kamimanijani…* [Uṇ. Sū. 1-73 as read, ?]; final acute by the affix).
 
-### Page 191 (PDF 211)
+### Printed p. 191
 
 *(Running head: left "A. 1 A. 7 Va. 8"; centre "Ṛgvedasaṃhitā"; right 191.)*
 
 The grammar of Rik 100.4 concludes: *jyeṣṭhaḥ* (*atiśayena praśastaḥ jyeṣṭhaḥ*; *iṣṭhan* after the word *praśasya* by *atiśāyane tamabiṣṭhanau* [Pā. Sū. 5-3-551; the substitution *jya* for *praśasya* by *jya ca* [Pā. Sū. 5-3-61]; if loss of the final were to arise, it does not, since *prakṛtyaikāc* [Pā. Sū. 6-4-163] keeps the stem; *guṇa*; acute on the first syllable, the affix being *nit*). The Rik is closed with *‖ 4 ‖* and a printed ornament.
 
-## Rik 100.5 — printed pp. 191–196
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.5)**
 
@@ -5568,7 +5908,7 @@ The grammar of Rik 100.4 concludes: *jyeṣṭhaḥ* (*atiśayena praśastaḥ j
 
 *(The Pada's* sasahvān *is read with short* a*, against the Saṃhitā's* sāsahvān*; see the like doubt at 100.3 [?].)*
 
-### Page 192 (PDF 212)
+### Printed p. 192
 
 *(Running head: left 192; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5600,7 +5940,7 @@ The grammar of Rik 100.4 concludes: *jyeṣṭhaḥ* (*atiśayena praśastaḥ j
 
 > Mighty with the Rudras, as if with his sons, victorious in battle over his enemies, and sending down with his co-dwellers (the waters which are productive of) food ; Indra, associated with the Maruts, be our protection.
 
-### Page 193 (PDF 213)
+### Printed p. 193
 
 *(Running head: left "A. 1 A. 7 Va. 11 [?]"; centre "Ṛgvedasaṃhitā"; right 193. A printer's signature "13 · VOLUME 8" stands at the foot.)*
 
@@ -5645,7 +5985,7 @@ The grammar of Rik 100.4 concludes: *jyeṣṭhaḥ* (*atiśayena praśastaḥ j
 
 ---
 
-### Page 194 (PDF 214)
+### Printed p. 194
 
 *(Running head: left 194; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5663,7 +6003,7 @@ The grammar of Rik 100.4 concludes: *jyeṣṭhaḥ* (*atiśayena praśastaḥ j
 
 *Ṛbhvā* — for the word *ṛbhvan* the Nirukta-author, explaining *Ṛ. Saṃ.* 10-120-6 (*Ni.* 11-21 as read), says '*urubhūtam mahattvāt svarūpavat*' [as read, ?] — 'one who has the nature of vastness'; Sāyaṇa too gives the meaning *mahān*, 'great': the sense is, the great Indra. This epithet has also been used where the sense 'shining exceedingly' is to be given. For example —"
 
-### Page 195 (PDF 215)
+### Printed p. 195
 
 *(Running head: left "A. 1 A. 7 Va. 9"; centre "Ṛgvedasaṃhitā"; right 195.)*
 
@@ -5695,13 +6035,14 @@ The grammar of Rik 100.4 concludes: *jyeṣṭhaḥ* (*atiśayena praśastaḥ j
 
 Grammar pages, noted briefly. They treat: *rudrebhiḥ* (*rudra* + *bhis*; the substitution *ais* does not come, by *bahulaṃ chandasi* [Pā. Sū. 3-1-10; *e* by *bahuvacane jhaly et*; *s* → *ru* → visarga); *nṛṣāhye* (root *saha marṣaṇe*; *ṣ* for the initial *s* by *dhātvādeḥ ṣaḥ saḥ* [Pā. Sū. 6-1-64]; *yat* in the passive by *śakisahoś ca* [Pā. Sū. 3-1-99]; lengthening of the root's *a* in the Saṃhitā by *anyeṣām api dṛśyate* [Pā. Sū. 6-3-137]; *nṛbhiḥ sāhyaḥ nṛṣāhyaḥ*; the acute on the first syllable that *yato 'nāvaḥ* [Pā. Sū. 6-1-213] would give is replaced by the accent of the last member of a *kṛt*-ended compound with a *kāraka* first member, by *gatikārakopapadāt kṛt* [Pā. Sū. 6-1-139, as printed; standard 6-2-139]; locative singular).
 
-### Page 196 (PDF 216)
+### Printed p. 196
 
 *(Running head: left 196; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
 The grammar of Rik 100.5 continues: *sāsahvān* (root *ṣah abhibhave*; *kvasu* for *liṭ* by *kvasuś ca* [Pā. Sū. 3-2-107 as read]; doubling of the root; *ādihalśeṣa*; Vedic lengthening of the reduplicative syllable; acute on the affix; before *su* lengthening of the penult by *atvasantasya* [Pā. Sū. 6-4-14 as read]; *num* because the affix is *ugit*, by *ugidacāṃ sarvanāmasthāne 'dhātoḥ* [Pā. Sū. 7-1-70 as read]; the loss of the final consonant of the cluster is treated as not having happened, so *n* is not lost); *amitrān* (*mitrāṇi eṣu na santi*; the acute on the second member by *nañ jaramaramitramṛtāḥ* [Pā. Sū. 6-2-116 as read]); *sanīḷebhiḥ* (*samānaṃ nīḷaṃ yeṣāṃ te sanīḷāḥ*; *sa* for *samāna* by *samānasya chandasy amūrdhaprabhṛtyudarkeṣu* [Pā. Sū. 6-3-84 as read]; *ais* does not arise, by *bahulaṃ chandasi*; *e*); *tūrvan* (root *turvī hiṃsārthe*, *bhvādi*; *śatṛ* in the sense of the present; the penult lengthened because it ends in *r*; *śap*; the single substitute *a* by *ato guṇe* [Pā. Sū. 7-1-10 as read]; the *lasārvadhātuka* accent being the low one after a root with *a*-initial *upadeśa*, by *tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam* [Pā. Sū. 6-1-186 as read], the root keeps its own accent; *num* before the nominative *su* since the affix is *ugit*, and, as before, the loss of *t* is treated as not having happened so that *n* is not lost; the form *tūrvan*). The Rik is closed with *‖ 5 ‖* and a rule of dashes.
 
-## Rik 100.6 — printed pp. 196–201
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.6)**
 
@@ -5710,7 +6051,7 @@ The grammar of Rik 100.5 continues: *sāsahvān* (root *ṣah abhibhave*; *kvasu
 
 *sa manyumīḥ samadanasya kartāsmākebhir nṛbhiḥ sūryaṃ sanat | asminn ahan satpatiḥ puruhūto marutvān no bhavatv indra ūtī ‖ 6 ‖*
 
-### Page 197 (PDF 217)
+### Printed p. 197
 
 *(Running head: left "A. 1 A. 7 Va. 9 [?]"; centre "Ṛgvedasaṃhitā"; right 197.)*
 
@@ -5741,7 +6082,7 @@ The grammar of Rik 100.5 continues: *sāsahvān* (root *ṣah abhibhave*; *kvasu
 
 ---
 
-### Page 198 (PDF 218)
+### Printed p. 198
 
 *(Running head: left 198; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5777,7 +6118,7 @@ The grammar of Rik 100.5 continues: *sāsahvān* (root *ṣah abhibhave*; *kvasu
 > *prajāpater visrastād devatā udakrāṃs tam eka eva devo nājahān manyur eva so 'smin antarvartito 'tiṣṭhat so 'rodīt tasya yāny aśrūṇi prāskandaṃs tāny asmin manyau pratyatiṣṭhat sa eva śataśīrṣā rudraḥ samabhavat sahasrākṣaḥ śateṣudhiḥ |*
 > (*Śat. Brā.* 9-1-1-6; several words clotted in print [?])
 
-### Page 199 (PDF 219)
+### Printed p. 199
 
 *(Running head: left "A. 1 A. 7 Va. 9 [?]"; centre "Ṛgvedasaṃhitā"; right 199.)*
 
@@ -5805,7 +6146,7 @@ The grammar of Rik 100.5 continues: *sāsahvān* (root *ṣah abhibhave*; *kvasu
 
 "— he has said that the word *samat* has the meaning 'battle'. The word *samadana* is a synonym of the word *samat*. Because Indra, even at his birth, manifested the aspects of the war-deity, and afterwards fought and destroyed all the Asuras, he is praised as the maker of battle."
 
-### Page 200 (PDF 220)
+### Printed p. 200
 
 *(Running head: left 200; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5821,13 +6162,14 @@ The grammar of Rik 100.5 continues: *sāsahvān* (root *ṣah abhibhave*; *kvasu
 
 Grammar pages, noted briefly. They treat: *manyumīḥ* (*manyuṃ mināti*; root *mīñ hiṃsāyām*; *kvip* by *kvip ca* [Pā. Sū. 3-2-76 as read]; since the first member is a *kāraka*, the accent of the last member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read]; nominative singular); *samadanasya* (*saha mādyanty asmin iti samadanaḥ saṃgrāmaḥ*; root *madī harṣe*; *lyuṭ* in the locus; *ana* for *yu* by *yuvoranākau* [Pā. Sū. 7-1-1 as read]; *sa* for *saha* by *sahasya saḥ saṃjñāyām* [Pā. Sū. 6-6-78 as read]; the syllable before the affix is acute because the affix is *lit*, by *liti* [Pā. Sū. 6-1-193 as read]; genitive); *kartā* (root *ḍukṛñ karaṇe*; *tṛc* in the agent; final acute by *citaḥ* [Pā. Sū. 6-1-163 as read]); *asmākebhiḥ* (*asmākaṃ sambandhinaḥ asmākāḥ*; *aṇ* in the sense of 'connected with'; *asmāka* for *asmad* by *tasmin aṇi ca yuṣmākāsmākau* [Pā. Sū. 4-3-2 as read]; the *vṛddhi* that *aṇ* would cause does not arise, since a rule that depends on a name is not invariable [*saṃjñāpūrvako vidhir anityaḥ*, Paribhāṣā 93 as read]; *asmāka* + *bhis*: *ais* does not come, by *bahulaṃ chandasi* [Pā. Sū. 7-1-10 as read]; the accent rule for this is stated at the place *prāsmākāsaś ca sūrayaḥ* [*Ṛ. Saṃ.* 1-97-3 as read]); *sanat* (root *vana ṣaṇa sambhaktau*; *leṭ*, third person singular, *tip*; loss of the final *i* by *itaś ca lopaḥ* [Pā. Sū. 3-4-97 as read]; *aṭ* by *leṭo 'ḍāṭau* [Pā. Sū. 3-4-94 as read]; *nighāta*); *ahan* (the locative ending dropped by *supāṃ suluk…* [Pā. Sū. 7-1-39 as read]).
 
-### Page 201 (PDF 221)
+### Printed p. 201
 
 *(Running head: left "A. 1 A. 7 Va. 11 [?]"; centre "Ṛgvedasaṃhitā"; right 201.)*
 
 The grammar of Rik 100.6 concludes: *satpatiḥ* (*satāṃ patiḥ*; though the acute on the last syllable might be expected for the compound, the accent of the first member comes by *patyāvaiśvarye* [Pā. Sū. 6-2-18 as read]); *puruhūtaḥ* (*purubhiḥ hūtaḥ*; root *hu dānādanayoḥ* [as read]; *kta*; acute on the last syllable by the affix; in the compound, as the first member is a *kāraka*, the accent of the last member by *gatikārakopapadāt kṛt*). The Rik is closed with *‖ 6 ‖* and a printed ornament.
 
-## Rik 100.7 — printed pp. 201–206
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.7)**
 
@@ -5845,7 +6187,7 @@ The grammar of Rik 100.6 concludes: *satpatiḥ* (*satāṃ patiḥ*; though the
 
 ---
 
-### Page 202 (PDF 222)
+### Printed p. 202
 
 *(Running head: left 202; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5871,7 +6213,7 @@ The grammar of Rik 100.6 concludes: *satpatiḥ* (*satāṃ patiḥ*; though the
 
 "At the time of fighting with heroes, the Maruts, who go along with that Indra for his help, make sounds that suggest victory and rejoice. Men make that Indra the protector of their wealth. That Indra alone is the lord of all the rites that bring about the desired objects. May such an Indra, together with the Maruts, be our protector."
 
-### Page 203 (PDF 223)
+### Printed p. 203
 
 *(Running head: left "A. 1 A. 7 Va. 11 [?]"; centre "Ṛgvedasaṃhitā"; right 203.)*
 
@@ -5911,7 +6253,7 @@ The grammar of Rik 100.6 concludes: *satpatiḥ* (*satāṃ patiḥ*; though the
 
 **GLOSS**
 
-### Page 204 (PDF 224)
+### Printed p. 204
 
 *(Running head: left 204; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -5941,7 +6283,7 @@ The grammar of Rik 100.6 concludes: *satpatiḥ* (*satāṃ patiḥ*; though the
 
 Grammar pages, noted briefly. They treat: *ūtayaḥ* (a *ktin*-ending noun fixed by *nipātana*, with its accent, by *ūtiyūtijūti…* [Pā. Sū. 3-3-97 as read]; the root *av rakṣaṇe*, used here in the sense of going; *ktin* in the agent by *bahulam* under *kṛtyalyuṭo bahulam* [Pā. Sū. 3-3-113 as read]; the prohibition of *iṭ* [a rule beginning *śri-…*, as read, Pā. Sū. 7-2-[9?]]; the root's *v* and its penultimate vowel become *ūṭ*, by *jvaratvarasrivyavimavām upadhāyāś ca* [Pā. Sū. 6-4-20 as read], giving *ūti*; or *ktic* in the agent by *ktic ktau ca saṃjñāyām* [Pā. Sū. 3-3-174 as read], with the advantage that no appeal to *nipātana* is needed; acute on the last syllable because the affix is *cit*; nominative plural).
 
-### Page 205 (PDF 225)
+### Printed p. 205
 
 *(Running head: left "A. 1 A. 7 Va. 11 [?]"; centre "Ṛgvedasaṃhitā"; right 205.)*
 
@@ -5949,13 +6291,14 @@ The grammar of Rik 100.7 continues: *raṇayan* (root *ramu krīḍāyām*; the 
 
 ---
 
-### Page 206 (PDF 226)
+### Printed p. 206
 
 *(Running head: left 206; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
 The grammar of Rik 100.7 concludes: *trām* (*ā* for *e* by *ādeca upadeśe 'śiti* [Pā. Sū. 6-1-45 as read]; accusative singular); *karuṇasya* (root *ḍukṛñ karaṇe*; the affix *unan* in the sense of the action by *kyavṛtyādāribhya unan* [Uṇ. Sū. 3-133]; *guṇa* of the root vowel because of the affix; *raparatva* by *uraṇ raparaḥ* [Pā. Sū. 1-1-51 as read]; the *ṇ* of the affix by *āṭkupvāṅnumvyavāye 'pi* [Pā. Sū. 8-4-2 as read]; the first-syllable acute that *nit* gives is made to stand by *vyatyayo bahulam* [Pā. Sū. 3-1-85 as read], in the print's words, 'if another accent were attained'); *īśe* (root *īśa aiśvarye*, *adādi*; *laṭ*, third person singular, *ta*; *e* by *ṭita ātmanepadānāṃ ṭere* [Pā. Sū. 3-4-79 as read]; loss of the *t* of the ending in the Veda by *lopas ta ātmanepadeṣu* [Pā. Sū. 7-1-41 as read]; the form *īśe*; *nighāta* accent because it follows a non-verb). The Rik is closed with *‖ 7 ‖* and a rule of dashes.
 
-## Rik 100.8 — printed pp. 206–210
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.8)**
 
@@ -5969,7 +6312,7 @@ The grammar of Rik 100.7 concludes: *trām* (*ā* for *e* by *ādeca upadeśe '�
 > तम् । अप्सन्त । शवसः । उत्ऽसवेषु । नरः । नरम् । अवसे । तम् । धनाय ।
 > *[the Pada continues on p. 207]*
 
-### Page 207 (PDF 227)
+### Printed p. 207
 
 *(Running head: left "A. 1 A. 7 Va. 12 [?]"; centre "Ṛgvedasaṃhitā"; right 207.)*
 
@@ -5994,7 +6337,7 @@ The grammar of Rik 100.7 concludes: *trām* (*ā* for *e* by *ādeca upadeśe '�
 
 "Indra, even in the dreadful battle that causes pitch darkness and mental confusion, gives the light that has the form of victory. The subjects who are his devotees approach that Indra who brings victory in battles that call for valour. And for food or for protection, and for wealth too, they take refuge in him. May Indra, together with the Maruts, be our protector."
 
-### Page 208 (PDF 228)
+### Printed p. 208
 
 *(Running head: left 208; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6023,7 +6366,7 @@ The grammar of Rik 100.7 concludes: *trām* (*ā* for *e* by *ādeca upadeśe '�
 > वृत्रस्य गात्रादन्यो यः प्रादुर्भूतो महासुरः ॥
 > *nirjaghānāyudhaṃ śakro vṛtreṇa kṣiptam ojasā | vṛtrasya gātrād anyo yaḥ prādurbhūto mahāsuraḥ ‖*
 
-### Page 209 (PDF 229)
+### Printed p. 209
 
 *(Running head: left "A. 1 A. 7 Va. 12 [?]"; centre "Ṛgvedasaṃhitā"; right 209. A printer's signature "14 · VOLUME 8" stands at the foot.)*
 
@@ -6069,7 +6412,7 @@ Grammar page, noted briefly. It begins with *apsanta* (root *āp-ḷ vyāptau*; 
 
 ---
 
-### Page 210 (PDF 230)
+### Printed p. 210
 
 *(Running head: left 210; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6077,7 +6420,8 @@ Grammar page, noted briefly. It begins with *apsanta* (root *āp-ḷ vyāptau*; 
 
 Grammar page, noted briefly. The grammar of Rik 100.8 continues: *apsanta* (*anta* for *jha* as above; by the preceding sūtra itself, with *vyatyaya*, the affix *ksa* comes; loss of the *k* by *laśakvataddhite* [Pā. Sū. 1-3-8 as read]; *pararūpa* by *ato guṇe* [Pā. Sū. 6-1-97 as read]; shortening of the root's *ā* by *vyatyaya*; the form *apsanta*; *nighāta* by *tiṅ atiṅaḥ* [Pā. Sū. 8-1-28 as read]); *utsaveṣu* (*utsūyate harṣaṃ [yodhānām] iti utsavaḥ*; root *ṣū prasavaiśvaryayoḥ*; the affix *ac* [the print reads *aṭ*] by *nandigrahipacādibhyaḥ* [Pā. Sū. 3-1-134 as read]; *guṇa* and *av*-substitution; acute on the last syllable by *citaḥ*; in the compound, by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read], the accent of the last member; locative plural); *avase* (root *ava rakṣaṇe*; *asun* by *sarvadhātubhya asun* [Uṇ. Sū. 4-628]; the word *avas*; acute on the first syllable by *ñnityādir nityam* [Pā. Sū. 6-1-197 as read]; dative singular); *vidat* (root *vidḷ lābhe*; *luṅ* in the present sense in the Veda by *chandasi luṅlaṅliṭaḥ* [Pā. Sū. 3-4-6 as read]; *tip*; loss of the *i* by *itaś ca*; *cli* by *cli luṅi* [Pā. Sū. 3-1-43 as read]; since the root is *ḷdit*, *aṅ* by *puṣādidyutādyḷditaḥ parasmaipadeṣu* [Pā. Sū. 3-1-55 as read]; the affix being *ṅit*, no *guṇa* of the root's penult; no *aṭ* by *bahulaṃ chandasy māṅyoge 'pi* [Pā. Sū. 6-4-75 as read]; *nighāta*). The Rik is closed with *‖ 8 ‖* and a printed ornament.
 
-## Rik 100.9 — printed pp. 210–[?]
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.9)**
 
@@ -6086,7 +6430,7 @@ Grammar page, noted briefly. The grammar of Rik 100.8 continues: *apsanta* (*ant
 
 *sa savyena yamati vrādhataś cit sa dakṣiṇe saṃgṛbhītā kṛtāni | sa kīriṇā cit sanitā dhanāni marutvān no bhavatv indra ūtī ‖ 9 ‖*
 
-### Page 211 (PDF 231)
+### Printed p. 211
 
 *(Running head: left "A. 1 A. 7 Va. 12 [?]"; centre "Ṛgvedasaṃhitā"; right 211.)*
 
@@ -6110,7 +6454,7 @@ Grammar page, noted briefly. The grammar of Rik 100.8 continues: *apsanta* (*ant
 
 "*saḥ* — that Indra; *savyena* — with the left hand; *vrādhataś cit* — even [an enemy] who is able to do harm, if he is a powerful one; *yamati* — [he] stops, holds back; *saḥ* — that same Indra; *dakṣiṇe* — with the right [hand]; *kṛtāni* — [havis] offered by the sacrificers —"
 
-### Page 212 (PDF 232)
+### Printed p. 212
 
 *(Running head: left 212; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6135,7 +6479,7 @@ Grammar page, noted briefly. The grammar of Rik 100.8 continues: *apsanta* (*ant
 
 *Vrādhataś cit* — '*vrādhan*' is read among the names of *mahat*' — *mahato 'pi śatrūn* [Sāyaṇa]: as the bhāṣya-author says, *vrādhan* is read among the names of 'great'. In general the word *mahat* is used in the sense 'worshipful', 'honoured'. But since the epithet *vrādhan* is used mostly with reference to enemies, it comes to mean 'one with exceedingly great power'. It is unusual that this epithet should be applied to deities."
 
-### Page 213 (PDF 233)
+### Printed p. 213
 
 *(Running head: left "A. 1 A. 7 Va. 12 [?]"; centre "Ṛgvedasaṃhitā"; right 213.)*
 
@@ -6173,7 +6517,7 @@ Grammar page, noted briefly. The grammar of Rik 100.8 continues: *apsanta* (*ant
 
 ---
 
-### Page 214 (PDF 234)
+### Printed p. 214
 
 *(Running head: left 214; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6185,13 +6529,14 @@ Grammar page, noted briefly. The grammar of Rik 100.8 continues: *apsanta* (*ant
 
 Grammar pages, noted briefly. They treat: *yamati* (root *yamu uparame*; since the causative sense is shown, *ṇic* by *hetumati ca* [Pā. Sū. 3-1-26 as read]; *vṛddhi* of the penult by *ata upadhāyāḥ* [Pā. Sū. 7-2-116 as read]; the root is called *mit* by the rule *janījṛṣknasurañjo 'mantāś ca* [as read], since it ends in *m*; shortening of the penult by *mitāṃ hrasvaḥ* [Pā. Sū. 6-4-92 as read]; the *śap* of the *laṭ* counting as *ārdhadhātuka* as well by *chandasy ubhayathā* [Pā. Sū. 3-4-117 as read]; loss of *ṇi* by *ṇer aniṭi* [Pā. Sū. 6-4-51 as read]; *nighāta* accent); *vrādhataḥ* (root *vradhu vṛddhau*; the Uṇādi affix *ati* and the augment *ām* after the root's last vowel by *midaco 'ntyāt paraḥ* [Pā. Sū. 1-31-13 as read]; *yaṇ*; acute on the first syllable by *vṛṣādīnāṃ ca* [Pā. Sū. 6-1-203 as read]; the case is printed as 'accusative plural', as read); *saṃgṛbhītā* (root *graha upādāne*; the third person singular ending in the *liṅ*-like form; loss of the *vikaraṇa* by *bahulaṃ chandasi*; *suṭ* by *suṭ tithoḥ* [Pā. Sū. 3-4-107 as read]; *sīyuṭ* by *liṅaḥ sīyuṭ* [Pā. Sū. 3-4-102 as read]; loss of the *s* by *liṅaḥ salopo 'nantyasya* [Pā. Sū. 7-2-79 as read]; loss of *y* by *lopo vyor vali* [Pā. Sū. 6-1-66 as read]; the affix being treated as *ṅit*, no *guṇa*; *samprasāraṇa* by *grahijyāvayi…* [Pā. Sū. 6-1-16 as read]; the form *gṛhīta*; *bh* for *h* by *hṛgrahor bhaś chandasi* [vārttika]; lengthening by *dvyaco 'tastiṅaḥ* [Pā. Sū. 6-3-135 as read]; *nighāta*).
 
-### Page 215 (PDF 235)
+### Printed p. 215
 
 *(Running head: left "A. 1 A. 7 Va. 12 [?]"; centre "Ṛgvedasaṃhitā"; right 215.)*
 
 The grammar of Rik 100.9 concludes: *kṛtāni* (root *ḍukṛñ karaṇe*; *kta* in the passive by *niṣṭhā* [Pā. Sū. 3-2-102 as read]; acute on the last syllable by the affix; accusative plural); *sanitā* (root *ṣaṇu dāne*; *s* for *ṣ* by *dhātvādeḥ ṣaḥ saḥ* [Pā. Sū. 6-4-64 as read]; *tṛn* in the sense of habit by *tācchīlyārthe* [Pā. Sū. 3-2-135 as read]; *iṭ* by *ārdhadhātukasyeḍ valādeḥ* [Pā. Sū. 7-2-35 as read]; the word *sanitṛ*, as its affix is *nit*, is acute on the first syllable; nominative singular); *dhanāni* (in *dhanāni sanitā* the genitive would be expected by *kartṛkarmaṇoḥ kṛti* [Pā. Sū. 2-3-65 as read], but, since a word ending in the present-time *tṛn* is joined, it is prevented by *na lokāvyaya…* [Pā. Sū. 2-3-69 as read]). The Rik is closed with *‖ 9 ‖* and a rule of dashes.
 
-## Rik 100.10 — printed pp. 215–219
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.10)**
 
@@ -6205,7 +6550,7 @@ The grammar of Rik 100.9 concludes: *kṛtāni* (root *ḍukṛñ karaṇe*; *kt
 > सः । ग्रामेभिः । सनिता । सः । रथेभिः । विदे । विश्वाभिः । कृष्टिऽभिः । नु । अद्य ।
 > *[the Pada continues on p. 216]*
 
-### Page 216 (PDF 236)
+### Printed p. 216
 
 *(Running head: left 216; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6234,7 +6579,7 @@ The grammar of Rik 100.9 concludes: *kṛtāni* (root *ḍukṛñ karaṇe*; *kt
 
 > He, along with his attendants, in [sic] a benefactor ; he is quickly recognized by all men to-day, through his chariots ; by his manly energies he is victor over unruly (adversaries) : may Indra, associated with the Maruts, be our protection.
 
-### Page 217 (PDF 237)
+### Printed p. 217
 
 *(Running head: left "A. 1 A. 7 Va. 9 [?]"; centre "Ṛgvedasaṃhitā"; right 217.)*
 
@@ -6275,7 +6620,7 @@ The grammar of Rik 100.9 concludes: *kṛtāni* (root *ḍukṛñ karaṇe*; *kt
 
 ---
 
-### Page 218 (PDF 238)
+### Printed p. 218
 
 *(Running head: left 218; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6302,13 +6647,14 @@ The grammar of Rik 100.9 concludes: *kṛtāni* (root *ḍukṛñ karaṇe*; *kt
 
 Grammar pages, noted briefly. They treat: *grāmebhiḥ* (the word *grāma*, instrumental plural, *bhis* following; *ais* does not arise by *bahulaṃ chandasi* [Pā. Sū. 7-1-10 as read]; *e* by *bahuvacane jhaly et* [Pā. Sū. 7-3-103 as read]; *s* → *ru* → visarga; acute on the first syllable by *grāmādīnāṃ ca* [Phiṭ-sūtra 38]; likewise *rathebhiḥ*); *vide* (root *vida jñāne*; *laṭ* in the passive, third person singular, *ta*; the *vikaraṇa* dropped by *bahulaṃ chandasi*; *e* for the *ṭi* of the ending by *ṭita ātmanepadānāṃ ṭere* [Pā. Sū. 3-4-79 as read]; loss of the *t* of the ending by *lopas ta ātmanepadeṣu* [Pā. Sū. 6-141 as read]; since it stands at the beginning of the pāda no *nighāta*; final acute by the affix); *kṛṣṭibhiḥ* (root *kṛṣa vilekhane*; *ktic* by *ktic ktau ca saṃjñāyām* [Pā. Sū. 3-3-174 as read]; acute on the last syllable by *citaḥ* [Pā. Sū. 6-1-163 as read]; *ṭ* for the affix's *t* by the *ṣṭutva* rule; instrumental plural); *pauṃsyebhiḥ* (as before, no *ais*; *e*).
 
-### Page 219 (PDF 239)
+### Printed p. 219
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 219.)*
 
 The grammar of Rik 100.10 concludes: *aśastīḥ* (root *śaṃsu stutau*; *ktin* in the passive, in the feminine, by *striyāṃ ktin* [Pā. Sū. 3-3-94 as read]; because the affix is *kit*, the nasal of the penult is lost by *aniditāṃ hala upadhāyāḥ kṅiti* [Pā. Sū. 6-4-24 as read]; the form *śastiḥ*; *na śastiḥ aśastiḥ*, a negative *tatpuruṣa*; the accent of the first member kept, as it is an indeclinable, by *tatpuruṣe tulyārthatṛtīyā…* [Pā. Sū. 6-2-2 as read]; accusative plural); *abhibhūḥ* (*abhi bhavati iti abhibhūḥ*; *kvip* by *kvip ca*; the accent of the last member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read]). The Rik is closed with *‖ 10 ‖* and a printed ornament.
 
-## Rik 100.11 — printed pp. 219–223
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.11)**
 
@@ -6324,7 +6670,7 @@ The grammar of Rik 100.10 concludes: *aśastīḥ* (root *śaṃsu stutau*; *kti
 
 *saḥ | jāmi-bhiḥ | yat | sam-ajāti | mīḷhe | ajāmi-bhiḥ | vā | puru-hūtaḥ | evaiḥ | apām | tokasya | tanayasya | jeṣe | marutvān | naḥ | bhavatu | indraḥ | ūtī ‖ 11 ‖*
 
-### Page 220 (PDF 240)
+### Printed p. 220
 
 *(Running head: left 220; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6349,7 +6695,7 @@ The grammar of Rik 100.10 concludes: *aśastīḥ* (root *śaṃsu stutau*; *kti
 
 > Invoked by many, he goes to battle with his kinsmen, or with (followers) not of his kindred ; he secures the (triumph) of those who trust in him, and of their sons and grandsons : may Indra associated with the Maruts, be our protection.
 
-### Page 221 (PDF 241)
+### Printed p. 221
 
 *(Running head: left "A. 1 A. 7 Va. 10"; centre "Ṛgvedasaṃhitā"; right 221.)*
 
@@ -6393,7 +6739,7 @@ The grammar of Rik 100.10 concludes: *aśastīḥ* (root *śaṃsu stutau*; *kti
 
 ---
 
-### Page 222 (PDF 242)
+### Printed p. 222
 
 *(Running head: left 222; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6431,13 +6777,14 @@ The grammar of Rik 100.10 concludes: *aśastīḥ* (root *śaṃsu stutau*; *kti
 
 Grammar pages, noted briefly. They treat: *samajāti* (the preverb *sam*; root *aja gatikṣepaṇayoḥ*; *leṭ*, third person singular, *tip*; *aṭ* by *leṭo 'ḍāṭau* [Pā. Sū. 3-4-44 as read]; the form *ajāti*; because the relative *yat* is related to it earlier, the *nighāta* accent is prevented by *yadvṛttān nityam* [Pā. Sū. 8-1-66 as read]; since *tip* is *pit* it is unaccented, and the root's accent remains; since the finite verb retains an acute, the preverb *sam* gets the *nighāta* accent by the rule beginning *tiṅ ca…* [Pā. Sū. 8-1-71 as read]); *evyaiḥ* (root *iṇ gatau*; *van* by *iṇśīṅbhyāṃ van* [Uṇ. Sū. 1-150 as read]; *guṇa* by *sārvadhātukārdhadhātukayoḥ* [Pā. Sū. 7-3-84 as read]; acute on the first syllable, the affix being *nit*; instrumental plural).
 
-### Page 223 (PDF 243)
+### Printed p. 223
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 223.)*
 
 The grammar of Rik 100.11 concludes: *apām* (the word *ap* is always feminine and plural; genitive plural; the ending acute by *ūḍidaṃpadādi* [Pā. Sū. 61-171 as read]); *jeṣe* (root *ji jaye*; the Uṇādi affix *sa*; *guṇa* because of the affix; *ṣ* for *s* by *ādeśapratyayayoḥ* [Pā. Sū. 8-3-59 as read], the *i* being the cause; a locative in the sense of the dative, 'since the *kārakas* arise as the speaker intends'; or from the root *jeṣṛ gatau* [as read, ?] with *kvip* by *kvip ca*, with total loss, the form *jyeṣ*; dative singular, with the ending *ṅe* standing as *e*; acute on the ending by *sāvekācas tṛtīyādiḥ* [Pā. Sū. 6-1-168 as read]). The Rik is closed with *‖ 11 ‖* and a rule of dashes.
 
-## Rik 100.12 — printed pp. 223–230
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.12)**
 
@@ -6446,7 +6793,7 @@ The grammar of Rik 100.11 concludes: *apām* (the word *ap* is always feminine a
 
 *sa vajrabhṛd dasyuhā bhīma ugraḥ sahasracetāḥ śatanītha ṛbhvā | camrīṣo na śavasā pāñcajanyo marutvān no bhavatv indra ūtī ‖ 12 ‖*
 
-### Page 224 (PDF 244)
+### Printed p. 224
 
 *(Running head: left 224; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6470,7 +6817,7 @@ The grammar of Rik 100.11 concludes: *apām* (the word *ap* is always feminine a
 
 "*saḥ* — that Indra; *vajrabhṛt* — the bearer of the thunderbolt weapon (which cannot be borne by others); *dasyuhā* — the destroyer of the Rākṣasas who have the form of robbers; *bhīmaḥ* — the fearful; *ugraḥ* — the one with fierce splendour; *sahasracetāḥ* — the one with manifold knowledge (the all-knowing); *śatanīthaḥ* — the one who is praised in many ways, or the one who makes many kinds of things be obtained; *ṛbhvā* —" *(continues on p. 225)*
 
-### Page 225 (PDF 245)
+### Printed p. 225
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 225. A printer's signature "15 · VOLUME 8" stands at the foot.)*
 
@@ -6492,7 +6839,7 @@ The grammar of Rik 100.11 concludes: *apām* (the word *ap* is always feminine a
 
 ---
 
-### Page 226 (PDF 246)
+### Printed p. 226
 
 *(Running head: left 226; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6530,7 +6877,7 @@ The grammar of Rik 100.11 concludes: *apām* (the word *ap* is always feminine a
 > *tava tviṣo janiman rejata dyaur ejad bhūmir bhiyasā svasya manyoḥ |*
 > (*Ṛ. Saṃ.* 4-17-2 as read)
 
-### Page 227 (PDF 247)
+### Printed p. 227
 
 *(Running head: left "A. 1 A. 7 Va. 10"; centre "Ṛgvedasaṃhitā"; right 227.)*
 
@@ -6567,7 +6914,7 @@ In former times all the gods, addressing Agni, prayed that the oblation offered 
 > *tad adya vācaḥ prathamaṃ masīya yenāsurāṃ abhi devā asāma | ūrjāda uta yajñiyāsaḥ pañca janā mama hotraṃ juṣadhvam ‖*
 > (*Ṛ. Saṃ.* 10-53-4 as read)
 
-### Page 228 (PDF 248)
+### Printed p. 228
 
 *(Running head: left 228; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6603,7 +6950,7 @@ In former times all the gods, addressing Agni, prayed that the oblation offered 
 
 "The view of Śākapūṇi: the four priests beginning with the Hotṛ, together with the sacrificer, make five groups."
 
-### Page 229 (PDF 249)
+### Printed p. 229
 
 *(Running head: left "A. 1 A. 7 Va. 10"; centre "Ṛgvedasaṃhitā"; right 229.)*
 
@@ -6623,7 +6970,7 @@ Grammar page, noted briefly. It treats: *vajrabhṛt* (*vajraṃ bibharti iti va
 
 ---
 
-### Page 230 (PDF 250)
+### Printed p. 230
 
 *(Running head: left 230; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6631,7 +6978,8 @@ Grammar page, noted briefly. It treats: *vajrabhṛt* (*vajraṃ bibharti iti va
 
 Grammar page, noted briefly. The grammar of Rik 100.12 concludes: *śatanīthaḥ* (root *nīñ prāpaṇe*; *kthan* by *hanikuṣinīramikāśibhyaḥ kthan* [Uṇ. Sū. 2-159]; as the affix is *kit*, no *guṇa* of the root vowel; *śata* and the root-word together, as before, in a *bahuvrīhi*; the accent of the first member); *camrīṣaḥ* (root *īṣa gatau*; *camrām īṣati gacchatīti camrīṣaḥ*; since the root stands as the last member, *ka* by *igupadhajñāprīkiraḥ kaḥ* [Pā. Sū. 3-1-135 as read]; in the Veda, by letter-interchange, *r* comes in and the vowel is lengthened; the form *camrīṣa*; since the first member is a *kāraka*, the accent of the last member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read]; or from the root *camu adane* with the Uṇādi *īṣan*, *r* coming in as before, and the final acute by *vyatyaya*); *pāñcajanyaḥ* (in the sense 'born among the five peoples', *ñya* by the statement *bahirdevapañcajanebhyaś ca vaktavyam* [Kāśikā 4-3-58-1, vārttika 1, as read]; *vṛddhi* by *taddhiteṣv acām ādeḥ*; loss of the final *a* by *yasyeti ca* [Pā. Sū. 6-4-148 as read]; as the affix is *ñit*, acute on the first syllable by *ñnityādir nityam*). The Rik is closed with *‖ 12 ‖* and a printed ornament.
 
-## Rik 100.13 — printed pp. 230–235
+
+#### Ṛk 13
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.13)**
 
@@ -6640,7 +6988,7 @@ Grammar page, noted briefly. The grammar of Rik 100.12 concludes: *śatanītha�
 
 *tasya vajraḥ krandati smat svarṣā [as printed] divo na tveṣo ravathaḥ śimīvān | taṃ sacante sanayas taṃ dhanāni marutvān no bhavatv indra ūtī ‖ 13 ‖*
 
-### Page 231 (PDF 251)
+### Printed p. 231
 
 *(Running head: left "A. 1 A. 7 Va. 10"; centre "Ṛgvedasaṃhitā"; right 231.)*
 
@@ -6664,7 +7012,7 @@ Grammar page, noted briefly. The grammar of Rik 100.12 concludes: *śatanītha�
 
 "*tasya* — of that Indra; *vajraḥ* — the thunderbolt weapon; *smat* — greatly; *krandati* — (makes the enemies) weep, makes them wail; (*yaḥ* — that Indra, who is) *svarṣāḥ* — the giver of excellent waters; *divo na* — like the sun that shines in the world of heaven; *tveṣaḥ* — shining; *ravathaḥ* — the one who makes a roaring sound; *śimīvān* — (the cause of benefit to the world) endowed with action; *tam* — that Indra; *sanayaḥ* — liberal gifts; *sacante* — attend; *tam* — him; *dhanāni* — wealth also (attends); *marutvān* — together with the Maruts; *indraḥ* — Indra; *naḥ* — our; *ūtī* — for protection; *bhavatu* — may he be."
 
-### Page 232 (PDF 252)
+### Printed p. 232
 
 *(Running head: left 232; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6707,7 +7055,7 @@ Grammar page, noted briefly. The grammar of Rik 100.12 concludes: *śatanītha�
 > *samudre antaḥ śayata udnā vajro abhīvṛtaḥ | bharanty asmai saṃyataḥ puraḥprasravaṇā balim ‖*
 > (*Ṛ. Saṃ.* 8-100-9 as read)
 
-### Page 233 (PDF 253)
+### Printed p. 233
 
 *(Running head: left "A. 1 A. 7 Va. 10"; centre "Ṛgvedasaṃhitā"; right 233.)*
 
@@ -6743,7 +7091,7 @@ In the present Ṛk, as in the Ṛk 2-4-9 [as read], he has explained '*saha*, *
 
 ---
 
-### Page 234 (PDF 254)
+### Printed p. 234
 
 *(Running head: left 234; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6751,13 +7099,14 @@ In the present Ṛk, as in the Ṛk 2-4-9 [as read], he has explained '*saha*, *
 
 Grammar pages, noted briefly. They treat: *krandati* (root *kadi kradi kladi āhvāne rodane ca*; since the causative sense is shown, *ṇic* by *hetumati ca* [Pā. Sū. 3-1-26 as read]; since the root is *idit*, the augment *num* by *idito num dhātoḥ* [Pā. Sū. 7-1-58 as read]; *krand* gets the name of a root by *sanādyantā dhātavaḥ* [Pā. Sū. 3-1-32 as read]; *laṭ*, third person singular, *tip*; *śap*; the *śap* counting as *ārdhadhātuka* in the Veda by *chandasy ubhayathā* [Pā. Sū. 3-4-117 as read], loss of *ṇi* by *ṇer aniṭi* [Pā. Sū. 6-4-51 as read]; the form *krandati*; *nighāta* accent); *svarṣāḥ* (root *ṛ gatau*; with *su* as the preceding member, *viṭ* [*viC*] by *anyeṣām api dṛśyate* [Pā. Sū. 3-2-75 as read], with total loss of the affix; *suṣṭhu ṛcchati gacchatīti svar udakam* — 'water' [as read, 'that which goes well']; *svar sanotīti svarṣāḥ*, root *ṣaṇu dāne*; *viṭ* by *janasanakhanakramagamo viṭ* [Pā. Sū. 3-2-67 as read]; *s* for the initial *ṣ* by *dhātvādeḥ ṣaḥ saḥ* [Pā. Sū. 6-1-64 as read]; *ā* for the nasal of the root by *viḍvanor anunāsikasyāt* [Pā. Sū. 6-4-41 as read]; the *ṣ* of *svarṣā* by *sanoter anaḥ* [Pā. Sū. 8-3-108 as read]; the word ends in *ā*; the accent of the last member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read]); *divaḥ* (*ūḍidaṃpadādi* [Pā. Sū. 6-1-171 as read]); *tveṣaḥ* (root *tviṣa dīptau*; since it belongs to the *pacādi* class, *ac* by *nandigrahipacādibhyo lyuṇinyacaḥ* [Pā. Sū. 3-1-134 as read]; *guṇa* of the penult because of the affix; acute on the last syllable by the affix); *ravathaḥ* (root *ru śabde*; *atha* by *śīṅśapiruguminañcijīviprāṇibhyo 'thaḥ* [Uṇ. Sū. 3-393]; *guṇa* by *sārvadhātukārdhadhātukayoḥ* [Pā. Sū. 7-3-84 as read]; *av*-substitution; the form *ravatha*; the accent of the affix makes the word acute on the middle syllable); *sacante* (root *ṣac sevane secane ca* [print: *paca*, as read, ?], *bhvādi*; *laṭ*, third person plural; *nighāta*).
 
-### Page 235 (PDF 255)
+### Printed p. 235
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 235.)*
 
 The grammar of Rik 100.13 concludes: *sanayaḥ* (root *ṣaṇu dāne*; *s* for the initial *ṣ* by *dhātvādeḥ ṣaḥ saḥ*; the Uṇādi affix *i* in the sense of the action; the form *sani*; nominative plural; by the accent of the affix, *sanayaḥ* is acute on the middle syllable). The Rik is closed with *‖ 13 ‖* and a rule of dashes.
 
-## Rik 100.14 — printed pp. 235–239
+
+#### Ṛk 14
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.14)**
 
@@ -6773,7 +7122,7 @@ The grammar of Rik 100.13 concludes: *sanayaḥ* (root *ṣaṇu dāne*; *s* for
 
 *yasya | ajasram | śavasā | mānam | ukthaṃ | pari-bhujat | rodasī iti | viśvataḥ | sīm | saḥ | pāriṣat | kratu-bhiḥ | mandasānaḥ | marutvān | naḥ | bhavatu | indraḥ | ūtī ‖ 14 ‖*
 
-### Page 236 (PDF 256)
+### Printed p. 236
 
 *(Running head: left 236; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6798,7 +7147,7 @@ The grammar of Rik 100.13 concludes: *sanayaḥ* (root *ṣaṇu dāne*; *s* for
 
 > May he, of whom the excellent measure (of all things), through strength, eternally and everywhere cherishes heaven and earth, propitiated by our acts, convey us beyond (evil) : may Iudra [sic], associated with the Maruts, be our protection.
 
-### Page 237 (PDF 257)
+### Printed p. 237
 
 *(Running head: left "A. 1 A. 7 Va. 10"; centre "Ṛgvedasaṃhitā"; right 237.)*
 
@@ -6837,7 +7186,7 @@ Thus, not only in bodily power but in the power of the Self also, Indra is the m
 
 ---
 
-### Page 238 (PDF 258)
+### Printed p. 238
 
 *(Running head: left 238; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6867,17 +7216,18 @@ Skandasvāmin has made another construction:"
 
 Grammar pages, noted briefly. They treat: *mānam* (root *māṅ māne*; *lyuṭ* in the sense of the action; *ana* for *yu* by *yuvoranākau* [Pā. Sū. 7-1-1 as read]; the syllable before the affix acute by *liti* [Pā. Sū. 6-1-193 as read]); *uktham* (root *vaca paribhāṣaṇe*; *thak* in the passive by a rule beginning *pātṛtudi…* [as read [?]]; since the affix is *kit*, *samprasāraṇa* by *vacisvapiyajādīnāṃ kiti* [Pā. Sū. 6-1-15 as read]; the single substitute by *samprasāraṇāc ca* [Pā. Sū. 6-1-108 as read]; *k* for *c* by *coḥ kuḥ* [Pā. Sū. 8-2-30 as read]; final acute by the affix; accusative singular).
 
-### Page 239 (PDF 259)
+### Printed p. 239
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 239.)*
 
 The grammar of Rik 1.4 continues: *paribhujat* (root *bhuja pālanābhyavahārayoḥ*, with the preverb *pari*; *leṭ*, third person singular, *tip*; loss of the *i* by *itaś ca lopaḥ* [Pā. Sū. 3-4-97]; *aṭ* by *leṭo 'ḍāṭau* [Pā. Sū. 3-4-94]; the *śa*-*vikaraṇa* in place of *śap* by *vyatyayo bahulam* [Pā. Sū. 3-1-85]; since the relative *yasya* has been mentioned earlier, the *nighāta* is prevented by *yadvṛttān nityam* [Pā. Sū. 8-1-66], and the accent of the root remains; the preverb *pari* receives the *nighāta* by *tiṅ codāttavati* [Pā. Sū. 8-1-71]); *viśvataḥ* (in the sense of 'from all', *tasil* by *pañcamyās tasil*; the preceding syllable acute by *liti* [Pā. Sū. 9-1-134 as read]); *pāriṣat* (root *pāra tīra karmaparisamāptau*; *leṭ*, *tip*; loss of *i*; *aṭ*; *sip* by *sib bahulaṃ leṭi* [Pā. Sū. 3-1-34]; *ārdhadhātukaṃ śeṣaḥ* gives it *ārdhadhātuka* status and *iṭ* by *ārdhadhātukasyeḍ valādeḥ* [Pā. Sū. 7-2-35]; the root belongs to the *curādi* class and so takes *ṇic* in its own sense; though the *iṭ*-initial affix follows, by *vyatyaya* the *ṇic* is dropped; the form *pāriṣat*; *nighāta*); *mandasānaḥ* (root *madi stutimodamadasvapnakāntigatiṣu*; *asānac* by *ṛñjivṛdhimandisahibhyaḥ kit* [Uṇ. Sū. 2-244]; *num* by *idito num dhātoḥ*; the form *mandasāna*; final acute, the affix being *cit*, by *citaḥ* [Pā. Sū. 6-1-163]). The Rik is closed with *‖ 14 ‖* and a rule of dashes.
 
-## Rik 100.15 — printed pp. 240–243
+### Printed p. 240
 
-### Page 240 (PDF 260)
 
 *(Running head: left 240; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
+
+#### Ṛk 15
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.15)**
 
@@ -6900,7 +7250,7 @@ The grammar of Rik 1.4 continues: *paribhujat* (root *bhuja pālanābhyavahāray
 
 "Of Indra, the deity, endowed with such qualities as generosity, of whose *śavas* — of whose strength — the *antam*, the limit, the gods, the groups of gods, the Vasus and the rest, did not reach; and likewise mortals, men, and the waters [as the print has it, *āpaś ca nāpo 'pi*, ?] have not attained it: such an Indra, by his *tvakṣas* — his own strength that makes his enemies weak — *prarikvā* — greatly surpasses — *kṣmaḥ* — the earth — and *divaḥ* — the heaven; the sense is that his strength exceeds [that of] both worlds. May that Indra, joined with the Maruts, be for our protection."
 
-### Page 241 (PDF 261)
+### Printed p. 241
 
 *(Running head: left "A. 1 A. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 241. A printer's signature "16 · VOLUME 8" stands at the foot.)*
 
@@ -6924,7 +7274,7 @@ The grammar of Rik 1.4 continues: *paribhujat* (root *bhuja pālanābhyavahāray
 
 ---
 
-### Page 242 (PDF 262)
+### Printed p. 242
 
 *(Running head: left 242; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -6963,7 +7313,7 @@ The grammar of Rik 1.4 continues: *paribhujat* (root *bhuja pālanābhyavahāray
 
 *(Note: the bhāṣya's clause printed on p. 240 and read there as* lokadvayodapasya *is, on this repeat on p. 242, read as* lokadvayād apy asya*, 'than even the two worlds, his [strength]'; the earlier reading was a misreading.)*
 
-### Page 243 (PDF 263)
+### Printed p. 243
 
 *(Running head: left "A. 1 A. 7 Va. 10"; centre "Ṛgvedasaṃhitā"; right 243.)*
 
@@ -6971,11 +7321,12 @@ The grammar of Rik 1.4 continues: *paribhujat* (root *bhuja pālanābhyavahāray
 
 Grammar page, noted briefly. It treats: *devatā* (*deva eva devatā*; *tal* in the sense of the thing itself by *devāt tal* [Pā. Sū. 5-4-27]; feminine by *talantaṃ striyām*; the sixth-case ending dropped by *supāṃ suluk…* [Pā. Sū. 7-1-39]); *martāḥ* (root *mṛṅ prāṇatyāge*; *tan* by *asihasi…* [Uṇ. Sū.]; *guṇa* of the root vowel because of the affix; *raparatva* by *uraṇ raparaḥ*; the form *marta*; acute on the first syllable, the affix being *nit*, by *ñnityādir nityam*); *āpuḥ* (root *āp-ḷ vyāptau*; *liṭ*, third person plural; since the relative is related to it, the *nighāta* is prevented by *yadvṛttān nityam*; acute on the last syllable by the affix); *prarikvā* (root *ricir virecane*; *kvanip* by *anyebhyo 'pi dṛśyante* [Pā. Sū. 3-2-75]; preverb *pra*; *rikvan*; *k* for *c* in the Vedic manner; since *vanip* is *pit*, unaccented, the root's accent remains; nominative singular); *tvakṣasā* (root *takṣū tvakṣū tanūkaraṇe*; *asun* by *sarvadhātubhya asun* [Uṇ. Sū. 4-628]; the word *tvakṣas*; acute on the first syllable by *ñnityādir nityam*; instrumental singular); *kṣmaḥ* (*kṣmā* is a name of the earth; by the splitting of the rule *ato dhātoḥ* [Pā. Sū. 6-4-140], the desired result is reached: when the stem ending in *ā* has *bha*-status, before *jas*, the *ā* is dropped; or from the root *kṣmāyī vidhūnane* with *kvip* by *kvip ca* [Pā. Sū. 3-2-76]; loss of *v* by *verapṛktasya* and of *y* by *lopo vyor vali*; the form *kṣmā*, a stem by *kṛttaddhitasamāsāś ca*; the loss of the final *ā* is natural; since the ending is unaccented, the ending is acute by *anudāttasya ca yatrodāttalopaḥ* [Pā. Sū. 6-1-161]). The Rik is closed with *‖ 15 ‖*.
 
-## Rik 100.16 — printed pp. 244–250
+### Printed p. 244
 
-### Page 244 (PDF 264)
 
 *(Running head: left 244; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.16)**
 
@@ -7004,7 +7355,7 @@ Grammar page, noted briefly. It treats: *devatā* (*deva eva devatā*; *tal* in 
 
 *(The grammatical tail is characterized, not fully read:* lalāmī *(possessive* ī *after* lalāma*),* dyukṣā *(root* kṣi *'to dwell, to go', with an Uṇādi* ḍa*),* ṛjrāśva *(*ṛjra *a* nipātana *form with* ra*),* vṛṣaṇvant *(augment* nuṭ *before* matup*),* ciketa *(root* kit *'to know', with the Vedic* liṭ *in the present sense, in the passive, and* tip *by* vyatyaya*).)*
 
-### Page 245 (PDF 265)
+### Printed p. 245
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 245.)*
 
@@ -7032,7 +7383,7 @@ Grammar page, noted briefly. It treats: *devatā* (*deva eva devatā*; *tal* in 
 
 ---
 
-### Page 246 (PDF 266)
+### Printed p. 246
 
 *(Running head: left 246; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7070,7 +7421,7 @@ Skandasvāmin also —"
 
 *Dyukṣā* — *divi dyuloke kṛtanivāsā*: one that has made her dwelling in the heavenly world: that dwells in the world of heaven."
 
-### Page 247 (PDF 267)
+### Printed p. 247
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 247.)*
 
@@ -7093,7 +7444,7 @@ Skandasvāmin also —"
 
 "— in this Ṛk, for the words *nāhuṣīṣu vikṣu* [Sāyaṇa gave:] *nahuṣā iti manuṣyanāma tatsambandhinīṣu vikṣu | yadvā | nāhuṣo nāma kaścid rājā | tadīyāsu vikṣu | prajāsu |* — 'for *nahuṣa* is a name for man; among the subjects connected with them; or, there was a king named Nahuṣa; among the subjects belonging to him' — two kinds of" *(the sentence continues on p. 248)*
 
-### Page 248 (PDF 268)
+### Printed p. 248
 
 *(Running head: left 248; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7125,7 +7476,7 @@ Skandasvāmin also —"
 
 "— and so, saying 'So be it', he quickly went to the river Sarasvatī; she received him and gave milk and ghee, as he had wished. Thus, since the story of the king named Nahuṣa is famous in the Ṛksaṃhitā itself, the meaning in the present Ṛk may also be taken as Skandasvāmin has explained it."
 
-### Page 249 (PDF 269)
+### Printed p. 249
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 249.)*
 
@@ -7137,7 +7488,7 @@ Grammar page, noted briefly. It treats: *sumadaṃśuḥ* (*sumat aṃśuḥ yas
 
 ---
 
-### Page 250 (PDF 270)
+### Printed p. 250
 
 *(Running head: left 250; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7145,7 +7496,8 @@ Grammar page, noted briefly. It treats: *sumadaṃśuḥ* (*sumat aṃśuḥ yas
 
 Grammar page, noted briefly. The grammar of Rik 100.16 concludes: *ciketa* (root *kita jñāne*; *liṭ* in the sense of the present by *chandasi luṅlaṅliṭaḥ* [Pā. Sū. 3-4-6 as read]; the active *tip* by *vyatyayo bahulam* [Pā. Sū. 3-1-85 as read]; *ṇal* for it by *parasmaipadānāṃ ṇalatusus…* [Pā. Sū. 3-4-82 as read]; doubling of the root; *ādihalśeṣa* in the reduplicative; *c* for the *k* by *kuhoś cuḥ* [Pā. Sū. 7-4-62 as read]; *guṇa* of the root's penult; the form *ciketa*; *nighāta* accent). The Rik is closed with *‖ 16 ‖* and a rule of dashes.
 
-## Rik 100.17 — printed pp. 250–256
+
+#### Ṛk 17
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.17)**
 
@@ -7161,7 +7513,7 @@ Grammar page, noted briefly. The grammar of Rik 100.16 concludes: *ciketa* (root
 
 *etat | tyat | te | indra | vṛṣṇe | uktham | vārṣāgirāḥ | abhi | gṛṇanti | rādhaḥ | ṛjra-aśvaḥ | pṛṣṭi-bhiḥ | ambarīṣaḥ | saha-devaḥ | bhayamānaḥ | su-rādhāḥ ‖ 17 ‖*
 
-### Page 251 (PDF 271)
+### Printed p. 251
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 251.)*
 
@@ -7186,7 +7538,7 @@ Grammar page, noted briefly. The grammar of Rik 100.16 concludes: *ciketa* (root
 
 > Indra, showerer (of benefits) the Varshagiras, Rijraswa and his companions Ambarisha, Sahadeva, Bhayamana and Surdhas [sic], address to you this propitiatory praise.
 
-### Page 252 (PDF 272)
+### Printed p. 252
 
 *(Running head: left 252; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7215,7 +7567,7 @@ Here, because the greatness of Indra is praised through the *uktha*, the power o
 
 "The Asuras driven out from there took refuge in the *uktha* of the Brāhmaṇācchaṃsin."
 
-### Page 253 (PDF 273)
+### Printed p. 253
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 253.)*
 
@@ -7249,7 +7601,7 @@ For this reason, in the Śatapatha Brāhmaṇa also —"
 
 ---
 
-### Page 254 (PDF 274)
+### Printed p. 254
 
 *(Running head: left 254; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7287,19 +7639,20 @@ It is said in the Anukramaṇikā: '*sa yo vṛṣaikonā vārṣāgirā ṛjrā
 
 Grammar pages, noted briefly. They begin with *uktham* — 'explained at the fourteenth mantra' [as printed; i.e. at Rik 100.14].
 
-### Page 255 (PDF 275)
+### Printed p. 255
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 255.)*
 
 The grammar of Rik 100.17 continues: *vārṣāgirāḥ* (*vṛṣāgiraḥ apatyaṃ pumān vārṣāgiraḥ*; *aṇ* after *vṛṣāgira* in the sense of 'son' by *tasyāpatyam* [Pā. Sū. 4-1-92]; since the affix is *ñit*, acute on the first syllable; *vṛddhi* by *taddhiteṣv acām ādeḥ* [Pā. Sū. 7-2-117]; *raparatva* by *uraṇ raparaḥ*; the form *vārṣāgira*; nominative plural); *gṛṇanti* (root *gṝ śabde*, *kryādi*; since it belongs to the *pvādi* class, shortening by *pvādīnāṃ hrasvaḥ* [Pā. Sū. 7-3-80]; *laṭ*, third person plural, *jhi* → *anta*; *śnā* by *kryādibhyaḥ śnā* [Pā. Sū. 3-1-81]; since the affix is treated as *ṅit*, loss of the *ā* of *śnā* by *śnābhyastayor ātaḥ* [Pā. Sū. 6-4-112]; *ṇ* because of the preceding *ṛ*; *nighāta*); *rādhaḥ* (root *rādha sādha saṃsiddhau*; *rādhnoti samyaddho bhavaty aneneti rādhaḥ*; *asun*, in the instrumental sense, the Uṇādi affix that goes with all roots; the word *rādhas*; acute on the first syllable by *ñnityādir nityam*); *ṛjrāśvaḥ* (*ṛjrāḥ gatimantaḥ aśvāḥ yasya saḥ*; in the *bahuvrīhi* the first member keeps its accent); *ambarīṣaḥ* (root *abi śabde*; the Uṇādi *īṣan* [Uṇ. Sū. 4-649]; *num* by *idito num dhātoḥ*; *r* in the Vedic manner; the accent of the affix stays by *vyatyaya*); *sahadevaḥ* (*devaiḥ saha vartate*; *sa* for *saha* optionally by *vopasarjanasya* [Pā. Sū. 6-3-82], and here it does not apply; the accent of the first member in the *bahuvrīhi* by *bahuvrīhau prakṛtyā pūrvapadam* [Pā. Sū. 6-2-1]); *bhayamānaḥ* (root *ñibhī bhaye*; since the causative sense is included, the root has the causative meaning; *śānac* in the sense of the present by *vyatyayo bahulam*; *ślu* does not replace *śap* by *bahulaṃ chandasi*; *guṇa* of the root vowel because of *śap*; *ay*-substitution; *muk* to a vowel-ending stem by *āne muk* [Pā. Sū. 82-82; *bhayamāna*; since the root has *a*-ending *upadeśa*, the *lasārvadhātuka* affix *āna* is unaccented by *tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam* [Pā. Sū. 6-1-189; the root's own accent remains).
 
-### Page 256 (PDF 276)
+### Printed p. 256
 
 *(Running head: left 256; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
 The grammar of Rik 100.17 concludes: *surādhāḥ* (*rādhaḥ* is a name of wealth; *śobhanaṃ rādhaḥ yasya saḥ*; the accent of the last member by *sormanasī alomoṣasī* [Pā. Sū. 6-2-117 as read]). The Rik is closed with *‖ 17 ‖* and a rule of dashes.
 
-## Rik 100.18 — printed pp. 256–261
+
+#### Ṛk 18
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.18)**
 
@@ -7320,7 +7673,7 @@ The grammar of Rik 100.17 concludes: *surādhāḥ* (*rādhaḥ* is a name of we
 > पुरुहूतो बहुभिर्यजमानैराहूत इन्द्र एवैर्गमनशीलैर्मरुद्भिर्युक्तः सन् पृथिव्यां भूमौ वर्तमानान् दस्यून् उपक्षपयितॄन् राक्षसान् शिम्यूंश्च शमयितॄन् … शमयित्वा स्व-
 > *puruhūto bahubhir yajamānair āhūta indra evair gamanaśīlair marudbhir yuktaḥ san pṛthivyāṃ bhūmau vartamānān dasyūn upakṣapayitṝn rākṣasān śimyūṃś ca śamayitṝn … śamayitvā sva-* *(the line breaks off at the foot of p. 256)*
 
-### Page 257 (PDF 277)
+### Printed p. 257
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 257. A printer's signature "17 · VOLUME 8" stands at the foot.)*
 
@@ -7348,7 +7701,7 @@ The grammar of Rik 100.17 concludes: *surādhāḥ* (*rādhaḥ* is a name of we
 
 ---
 
-### Page 258 (PDF 278)
+### Printed p. 258
 
 *(Running head: left 258; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7386,7 +7739,7 @@ The grammar of Rik 100.17 concludes: *surādhāḥ* (*rādhaḥ* is a name of we
 
 "— here, for *evaiḥ*, Sāyaṇa has explained *aśvaiḥ*, yet there he has shown a doubtful mind [about it]. Here, since it is natural as a qualifier of *stomebhiḥ*" *(the sentence continues on the next page)*
 
-### Page 259 (PDF 279)
+### Printed p. 259
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 259.)*
 
@@ -7420,7 +7773,7 @@ The grammar of Rik 100.17 concludes: *surādhāḥ* (*rādhaḥ* is a name of we
 
 "— in places like this, since it is connected with the Maruts and the other deities, the meaning is only 'a weapon that harms enemies'."
 
-### Page 260 (PDF 280)
+### Printed p. 260
 
 *(Running head: left 260; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7432,13 +7785,14 @@ Together with such friendly Maruts, Indra released the sun from the enemy who ha
 
 Grammar pages, noted briefly. They treat: *dasyūn* (root *dasu upakṣaye*; *yu* by *yajimaniśundhidasijanibhyo yuḥ* [Uṇ. Sū. 3-[2?]00 as read, ?]; the form *dasyu*; the accent of the affix would be expected, but by *vṛṣādīnāṃ ca* [Pā. Sū. 6-1-203 as read] the first syllable is acute; accusative plural); *śimyūn* (root *śamu upaśame*; *śamayati sarvaṃ tiraskaroti iti rākṣasādiḥ śimyuḥ*; the affix *yun*, established in the Uṇādi; *i* for the *a* of the root in the Veda by letter-interchange; acute on the first syllable, the affix being *nit*, by *ñnityādir nityam* [Pā. Sū. 6-1-197 as read]; accusative plural); *hatvā* (root *han hiṃsāgatyoḥ*; *ktvā* by *samānakartṛkayoḥ pūrvakāle ktvā* [Pā. Sū. 3-4-21 as read]; since *kit*, loss of the nasal by *anudāttopadeśavanatitanotyādīnām anunāsikalopo jhali kṅiti* [Pā. Sū. 6-4-57 as read]); *pṛthivyām* (*udāttayaṇo hal pūrvāt* [Pā. Sū. 6-1-174 as read]); *śarvā* (root *śṝ hiṃsāyām*; *vanip* by *anyebhyo 'pi dṛśyante* [Pā. Sū. 3-2-75 as read]; *guṇa* of the root vowel because of the affix; the word *śarvan*; before the instrumental ending, *ḍā* by *supāṃ suluk…* [Pā. Sū. 7-1-39 as read]; since *ḍit*, loss of the *ṭi* part (*an*) of the stem; *śarvā*; since *vanip* is *pit*, the root's accent remains); *sanat* (root *vana ṣaṇa sambhaktau*; *leṭ*, third person singular, *tip*; loss of the *i* by *itaś ca*; *śap*; *s* for the initial *ṣ* by *dhātvādeḥ ṣaḥ saḥ*; no *aṭ* by *bahulaṃ chandasy māṅyoge 'pi* [Pā. Sū. 6-475 as read]; since it is at the beginning of the pāda, no *nighāta*; since *śap* is *pit*, unaccented, the root's accent remains).
 
-### Page 261 (PDF 281)
+### Printed p. 261
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 261.)*
 
 The grammar of Rik 100.18 concludes: *śvitnyebhiḥ* (root *śvitā varṇe*; the Uṇādi affix *nak*; since *kit*, no *guṇa* of the penult; the form *śvitna*; *śvitnaṃ śuklavarṇam arhantīti śvitnyāḥ*; *ya* in the sense of 'worthy of' in the Veda by *arhārthe chandasi ca* [Pā. Sū. 5-1-67 as read]; loss of the *a* by *yasyeti ca* [Pā. Sū. 6-4-148 as read]; the form *śvitnya*; *bhis* follows, and *ais* does not arise by *bahulaṃ chandasi* [Pā. Sū. 7-1-10 as read]; *e* by *bahuvacane jhaly et* [Pā. Sū. 7-3-103 as read]); *suvajraḥ* (*śobhanaḥ vajraḥ yasya saḥ*; the accent on *su* would be expected [*susvara*], but, since the last member has two syllables [*ac*], the last member keeps its acute on the first syllable by *ādyudāttaṃ dvyac chandasi* [Pā. Sū. 6-3-119 as read]; nominative singular). The Rik is closed with *‖ 18 ‖* and a printed ornament.
 
-## Rik 100.19 (the last Rik of Sūkta 100) — printed pp. 261–264
+
+#### Ṛk 19
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 100.19)**
 
@@ -7454,7 +7808,7 @@ The grammar of Rik 100.18 concludes: *śvitnyebhiḥ* (root *śvitā varṇe*; t
 
 ---
 
-### Page 262 (PDF 282)
+### Printed p. 262
 
 *(Running head: left 262; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7481,7 +7835,7 @@ The grammar of Rik 100.18 concludes: *śvitnyebhiḥ* (root *śvitā varṇe*; t
 
 "May Indra be, at all times, one who speaks words of partisanship for us. And may we also, staying always on the straight path, enjoy abundant food. May Mitra, Varuṇa, Aditi, the deity of the sea, the earth and the heavenly world guard that desired object which we have prayed for."
 
-### Page 263 (PDF 283)
+### Printed p. 263
 
 *(Running head: left "A. 1 A. 7 Va. 11"; centre "Ṛgvedasaṃhitā"; right 263.)*
 
@@ -7511,7 +7865,7 @@ The grammar of Rik 100.18 concludes: *śvitnyebhiḥ* (root *śvitā varṇe*; t
 
 *Tan no mitro varuṇaḥ* — this prayer, a prayer to many deities at the end of the sūkta, shows, in the form of a conclusion (*udarka*), the style of the seer Kutsa's works: so it was said earlier in the explanation of the last Ṛk of the ninety-fourth sūkta [as read, ?]. Even though this style is seen in the works of other seers, the distinction of Kutsa's style" *(the sentence continues on the next page)*
 
-### Page 264 (PDF 284)
+### Printed p. 264
 
 *(Running head: left 264; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 100".)*
 
@@ -7523,11 +7877,11 @@ Grammar page, noted briefly. It treats: *viśvāhā* (*viśvāni sarvāṇi ahā
 
 *(Printed line, centred:)* **೧೦೦ ನೇ ಸೂಕ್ತವು ಸಮಾಪ್ತವು** — *100ne sūktavu samāptavu*, "The 100th Sūkta is concluded." *(An ornament follows.)*
 
-### Page 265 (PDF 285)
+### Printed p. 265
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 265.)*
 
-## Sūkta 101
+## Sūkta 101 (Maṇḍala 1)
 
 **ನೂರೊಂದನೆಯ ಸೂಕ್ತವು** — *nūrondaneya sūktavu*, "the hundred-and-first Sūkta" *(Kannada heading)*
 
@@ -7544,7 +7898,7 @@ Grammar page, noted briefly. It treats: *viśvāhā* (*viśvāni sarvāṇi ahā
 
 ---
 
-### Page 266 (PDF 286)
+### Printed p. 266
 
 *(Running head: left 266; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -7559,7 +7913,8 @@ Grammar page, noted briefly. It treats: *viśvāhā* (*viśvāni sarvāṇi ahā
 - देवता — इन्द्रः — *Deity: Indra.*
 - छन्दः — १-७ जगती । ८-११ त्रिष्टुप् — *Metre: Ṛks 1–7 Jagatī; 8–11 Triṣṭubh.*
 
-## Rik 101.1 — printed pp. 266–271
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.1)**
 
@@ -7573,7 +7928,7 @@ Grammar page, noted briefly. It treats: *viśvāhā* (*viśvāni sarvāṇi ahā
 > प्र । मन्दिने । पितुऽमत् । अर्चत । वचः । यः । कृष्णऽगर्भाः । निःऽअहन् । ऋजिश्वना ।
 > *[the Pada continues on p. 267]*
 
-### Page 267 (PDF 287)
+### Printed p. 267
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 267.)*
 
@@ -7598,7 +7953,7 @@ Grammar page, noted briefly. It treats: *viśvāhā* (*viśvāni sarvāṇi ahā
 
 "O priests, praise, with words of hymn together with oblations, Indra, who is to be delighted by hymns. That Indra, together with his friend the king named Ṛjiśvan, killed the Asura named Kṛṣṇa, and also killed his pregnant wives, and so made it that there should be no Asura progeny. We too, desiring protection, call to us, to be our friend, that Indra who showers desired objects, holds the thunderbolt in his right hand, and is together with the Maruts."
 
-### Page 268 (PDF 288)
+### Printed p. 268
 
 *(Running head: left 268; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -7632,7 +7987,7 @@ Showing the derivation of the word *mandine* in the manner given above, the Niru
 > *pitum nu stoṣaṃ maho dharmāṇaṃ taviṣīm |*
 > (*Ṛ. Saṃ.* 1-187-1)
 
-### Page 269 (PDF 289)
+### Printed p. 269
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 269.)*
 
@@ -7668,7 +8023,7 @@ Showing the derivation of the word *mandine* in the manner given above, the Niru
 
 ---
 
-### Page 270 (PDF 290)
+### Printed p. 270
 
 *(Running head: left 270; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -7680,13 +8035,14 @@ Showing the derivation of the word *mandine* in the manner given above, the Niru
 
 Grammar pages, noted briefly. They treat: *mandine* (root *madi stutimodamadasvapnakāntigatiṣu*; *num* by *idito num dhātoḥ* [Pā. Sū. 7-1-58 as read]; the Uṇādi affix *ini*; the word *mandin*; the *i* of the affix acute; dative singular; Yāska says the same: *mandī mandateḥ stutikarmaṇaḥ* [*Ni.* 4-24?]1 as read]); *pitumat* (*pituḥ asya asti*; *matup* by *hrasvanuḍbhyāṃ matup* [Pā. Sū. 6-1-176 as read]; in the Veda, since a short vowel precedes, *matup* is acute); *arcata* (root *arca pūjāyām*; *loṭ*, second person plural; since the *ṅit*-ness is wanting, *ta* by *tasthasthamipāṃ tāṃtaṃtāmaḥ* [Pā. Sū. 3-4-101 as read]; *nighāta* accent); *vacaḥ* (root *vaca paribhāṣaṇe*; *asun*, the affix attached to all roots; *vacas*; the first syllable acute, the affix being *nit*; accusative singular); *kṛṣṇagarbhāḥ* (*kṛṣṇena niṣiktāḥ garbhāḥ yāsu tāḥ*; the last syllable of the first member acute by *parādiś chandasi bahulam* [Pā. Sū. 6-1-199 as read]); *ahan* (root *han hiṃsāgatyoḥ*; *laṅ*, third person singular; since the relative *yaḥ* is related to it, no *nighāta*; since the augment *aṭ* is acute, the word is acute on the first syllable); *avasyavaḥ* (root *ava rakṣaṇe*; the Uṇādi *asun*, which goes with all roots; the word *avas*; *avaḥ ātmanaḥ icchati* — in the sense 'wishes for protection for himself', *kyac* by *supa ātmanaḥ kyac* [Pā. Sū. 3-1-8 as read]; the word gets the name of a root by *sanādyantā dhātavaḥ* [Pā. Sū. 3-1-32 as read]; *u* by *kyāc chandasi* [Pā. Sū. 3-2-170 as read]; loss of *a* by *ato lopaḥ* [Pā. Sū. 6-4-48 as read]; the word *avasyu*; the final acute by the affix; *jas*, *guṇa* by *jasi ca* [Pā. Sū. 7-3-109 as read], *av*-substitution; *avasyavaḥ*).
 
-### Page 271 (PDF 291)
+### Printed p. 271
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 271.)*
 
 The grammar of Rik 101.1 concludes: *vṛṣaṇam* (root *vṛṣu secane*; the Uṇādi *kanin*; in the accusative singular the lengthening of the penult, which might be expected, does not come here, since by *vā ṣapūrvasya nigame* [Pā. Sū. 6-49 it is optional); *sakhyāya* (*sakhyuḥ karma sakhyam*; *ya* after *sakhi* by *sakhyur yaḥ* [Pā. Sū. 5-1-126]; loss of the *i* by *yasyeti ca* [Pā. Sū. 6-4-148]; final acute by the affix; dative singular); *havāmahe* (root *hveñ spardhāyāṃ śabde ca*; *laṭ*, first person plural, *mahiṅ*; *e* for the *ṭi* by *ṭita ātmanepadānām ṭere* [Pā. Sū. 3-4-79]; *samprasāraṇa* by *bahulaṃ chandasi*; the single substitute by *samprasāraṇāc ca*; *śap*; *guṇa* of *a* because of it; *av*-substitution; lengthening by *ato dīrgho yañi* before the *mahiṅ* beginning with *m*, giving the form *havāmahe*; *nighāta* accent). The Rik is closed with *‖ 1 ‖* and a rule of dashes.
 
-## Rik 101.2 — printed pp. 271–277
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.2)**
 
@@ -7695,7 +8051,7 @@ The grammar of Rik 101.1 concludes: *vṛṣaṇam* (root *vṛṣu secane*; the
 
 *yo vyaṃsaṃ jāhṛṣāṇena manyunā yaḥ śambaraṃ yo ahan pipruṃ avratam | indro yaḥ śuṣṇam aśuṣaṃ ny āvṛṇaṅ marutvantaṃ sakhyāya havāmahe ‖ 2 ‖*
 
-### Page 272 (PDF 292)
+### Printed p. 272
 
 *(Running head: left 272; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -7721,7 +8077,7 @@ The grammar of Rik 101.1 concludes: *vṛṣaṇam* (root *vṛṣu secane*; the
 
 "*yaḥ* — which Indra; *jahṛṣāṇena* — [with] growing; *manyunā* — wrath; *vyaṃsam* — Vṛtra, who was deprived of arms; *ahan* — killed; *yaḥ* — which Indra; *śambaram* — the Rākṣasa named Śambara; (so killed;) *yaḥ* — which Indra; *avratam* — the one who is hostile to rites such as sacrifices; *pipruṃ* — the Asura named Pipru; (killed besides;) *yaḥ indraḥ* — which Indra; *aśuṣam* — [him whom others] could not kill or wither; *śuṣṇam* — [one who withers up the world,] the Asura named Śuṣṇa; *ni avṛṇak* — uprooted completely;" *(continues on p. 273)*
 
-### Page 273 (PDF 293)
+### Printed p. 273
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 273. A printer's signature "18 · VOLUME 8" stands at the foot.)*
 
@@ -7756,7 +8112,7 @@ Skandasvāmin explained, taking *vyaṃsa* as the name of a certain Rākṣasa, 
 
 ---
 
-### Page 274 (PDF 294)
+### Printed p. 274
 
 *(Running head: left 274; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -7804,7 +8160,7 @@ Skandasvāmin explained, taking *vyaṃsa* as the name of a certain Rākṣasa, 
 > *uta dāsaṃ kaulitaraṃ bṛhataḥ parvatād adhi | avāhann indra śambaram ‖*
 > (*Ṛ. Saṃ.* 4-30-14)
 
-### Page 275 (PDF 295)
+### Printed p. 275
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 275.)*
 
@@ -7836,7 +8192,7 @@ But the bhāṣya-author has called him an Asura.
 
 *Aśuṣaṃ śuṣṇaṃ* — [Indra killed] Śuṣṇa, who could not be killed: that is, no one other than Indra could kill him. The Asura named Śuṣṇa dried up all the waters, and, though he was extremely powerful, he was at last killed by Indra. Apart from Vṛtra, this is the foe most harmful [to the world], the Asura who caused drought. After his slaying the earth became full of the abundance of crops and full of fruit."
 
-### Page 276 (PDF 296)
+### Printed p. 276
 
 *(Running head: left 276; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -7879,7 +8235,7 @@ But the bhāṣya-author has called him an Asura.
 
 Grammar pages, noted briefly. They treat: *vyaṃsam* (*vigataḥ aṃśaḥ yasmāt saḥ vyaṃsaḥ*; in the *bahuvrīhi* the first member keeps its accent by *bahuvrīhau prakṛtyā pūrvapadam* [Pā. Sū. 6-2-1]; the *i* of *vi* is acute; since *yaṇ* takes its place, the unaccented *a* following it receives the *svarita* by *udāttasvaritayor yaṇaḥ svaritaḥ* [Pā. Sū. 8-2-4]).
 
-### Page 277 (PDF 297)
+### Printed p. 277
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 277.)*
 
@@ -7889,11 +8245,12 @@ The grammar of Rik 101.2 concludes: *jahṛṣāṇena* (root *hṛṣa tuṣṭ
 
 ---
 
-### Page 278 (PDF 298)
+### Printed p. 278
 
 *(Running head: left 278; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
-## Rik 101.3 — printed pp. 278–[281]
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.3)**
 
@@ -7920,7 +8277,7 @@ The grammar of Rik 101.2 concludes: *jahṛṣāṇena* (root *hṛṣa tuṣṭ
 
 **॥ प्रतिपदार्थः ॥ — Pratipadārtha (Kannada)** *(begins on p. 279)*
 
-### Page 279 (PDF 299)
+### Printed p. 279
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 279.)*
 
@@ -7951,7 +8308,7 @@ The grammar of Rik 101.2 concludes: *jahṛṣāṇena* (root *hṛṣa tuṣṭ
 > *utābhaye puruhūta śravobhir eko dṛḷham avado vṛtrahā san | ime cid indra rodasī apāre yat saṃgṛbhṇā maghavan kāśir it te ‖*
 > (*Ṛ. Saṃ.* 3-30-5; the first line is given as read, the second is clotted in places [?])
 
-### Page 280 (PDF 300)
+### Printed p. 280
 
 *(Running head: left 280; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -7977,13 +8334,14 @@ The grammar of Rik 101.2 concludes: *jahṛṣāṇena* (root *hṛṣa tuṣṭ
 
 Grammar pages, noted briefly. They treat: *dyāvāpṛthivī* (*dyauś ca pṛthivī ca dyāvāpṛthivyau*; in the compound, *dyāvā* for *div* by *divo dyāvā* [Pā. Sū. 6-3-29 as read]; this substitute is fixed by *nipātana* as acute on the first syllable; the word *pṛthivī*, ending in the affix *ṅīṣ*, is acute on the last; then in the compound the accent of both members is retained by *devatādvandve ca* [Pā. Sū. 6-2-141 as read]; to it, the dual ending following, the single substitute of the previous homogeneous long vowel comes by *vā chandasi* [Pā. Sū. 6-1-106 as read]); *pauṃsyam* (*puṃsaḥ bhāvaḥ pauṃsyam*; *ṣyañ*; as it is *ñit*, *vṛddhi* by *taddhiteṣv acām ādeḥ*; acute on the first syllable by *ñnityādir nityam* [Pā. Sū. 6-1-197 as read]); *sūryaḥ* (*sarati ākāśe iti sūryaḥ*; root *sṛ gatau*; *kyap*-ending form fixed by *nipātana* in *rājasūyasūrya…* [Pā. Sū. 3-1-114 as read]; since the affix is *pit*, unaccented, the root's accent remains).
 
-### Page 281 (PDF 301)
+### Printed p. 281
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 281.)*
 
 The grammar of Rik 101.3 concludes: *sindhavaḥ* (root *syandū prasravaṇe*; *uṇ* by an Uṇādi rule [Uṇ. Sū. 1-11], with *samprasāraṇa* of the root and *dh* for *d*, by *skandeḥ samprasāraṇaṃ dhaś ca*; the form *sindhu*; in the nominative plural *jas*, *guṇa* by *jasi ca*, *av*-substitution); *saścati* (root *saśca gatau*; *laṭ*, third person plural; the singular *tip* by *vyatyayo bahulam* [Pā. Sū. 3-1-85]; *śap*; because of the relative [*yasya*], no *nighāta*; since *śap* and *tip* are *pit*, unaccented, the root's accent remains). The Rik is closed with *‖ 3 ‖* and a rule of dashes.
 
-## Rik 101.4 — printed pp. 281–286
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.4)**
 
@@ -8001,7 +8359,7 @@ The grammar of Rik 101.3 concludes: *sindhavaḥ* (root *syandū prasravaṇe*; 
 
 ---
 
-### Page 282 (PDF 302)
+### Printed p. 282
 
 *(Running head: left 282; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8022,7 +8380,7 @@ The grammar of Rik 101.3 concludes: *sindhavaḥ* (root *syandū prasravaṇe*; 
 
 "Which Indra is the sovereign of all horses and cows; who is independent; who stands firm in every sacrificial act and is praised by the praisers; and who, even if the enemy is mighty, slays him who is without sacrifice and who hates those who sacrifice; that Indra, together with the Maruts, we call to make friendship with us."
 
-### Page 283 (PDF 303)
+### Printed p. 283
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 283.)*
 
@@ -8050,7 +8408,7 @@ The grammar of Rik 101.3 concludes: *sindhavaḥ* (root *syandū prasravaṇe*; 
 > *tvam indrābhibhūr asi tvaṃ sūryam arocayaḥ | viśvakarmā viśvadevo mahām̐ asi ‖*
 > (*Ṛ. Saṃ.* 8-98-2)
 
-### Page 284 (PDF 304)
+### Printed p. 284
 
 *(Running head: left 284; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8080,7 +8438,7 @@ The grammar of Rik 101.3 concludes: *sindhavaḥ* (root *syandū prasravaṇe*; 
 
 "— there, for the word *vīḷitā*, the sense *dṛḍhīkṛtā* is shown; so here also *vīḷoḥ* means *dṛḍhasya*, 'of the firm, hard': in the enemy sense it is construed 'extremely hard, or firm'. 'However strong the enemy may be, however hard, he destroys him,' is the sense. And for the full sense of the word *vīḷa* and the fitting context of its use, also —" *(the sentence continues on the next page)*
 
-### Page 285 (PDF 305)
+### Printed p. 285
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 285.)*
 
@@ -8096,7 +8454,7 @@ Grammar pages, noted briefly. They treat: *gavām* (the word *go*; genitive plur
 
 ---
 
-### Page 286 (PDF 306)
+### Printed p. 286
 
 *(Running head: left 286; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8104,7 +8462,8 @@ Grammar pages, noted briefly. They treat: *gavām* (the word *go*; genitive plur
 
 Grammar page, noted briefly. The grammar of Rik 101.4 concludes: *vadhaḥ* (by the word *bahulam* in *kṛtyalyuṭo bahulam* [Pā. Sū. 3-3-113 as read] and by *hanaś ca vadhaḥ* [Pā. Sū. 3-3-76 as read], the affix *ap* in the agent; by its connection, the substitute *vadha* for the root *han*; this ends in *a*; loss of the *a* by *ato lopaḥ* [Pā. Sū. 6-4-44 as read]; since the affix *ap* is unaccented, and the loss of the acute *a* is made, the affix is made acute by *anudāttasya ca yatrodāttalopaḥ* [Pā. Sū. 6-1-161 as read]). The Rik is closed with *‖ 4 ‖* and a rule of dashes.
 
-## Rik 101.5 — printed pp. 286–290
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.5)**
 
@@ -8120,7 +8479,7 @@ Grammar page, noted briefly. The grammar of Rik 101.4 concludes: *vadhaḥ* (by 
 
 *yaḥ | viśvasya | jagataḥ | prāṇataḥ | patiḥ | yaḥ | brahmaṇe | prathamaḥ | gāḥ | avindat | indraḥ | yaḥ | dasyūn | adharān | ava-atirat | marutvantam | sakhyāya | havāmahe ‖ 5 ‖*
 
-### Page 287 (PDF 307)
+### Printed p. 287
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 287.)*
 
@@ -8145,7 +8504,7 @@ Grammar page, noted briefly. The grammar of Rik 101.4 concludes: *vadhaḥ* (by 
 
 > Who is the lord of all moving and breathing creatures, who first recovered the (stolen) cows for the Brahman and who slew the humbled Dasyus : we invoke to become our friend, Indra, attended by the Maruts.
 
-### Page 288 (PDF 308)
+### Printed p. 288
 
 *(Running head: left 288; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8172,7 +8531,7 @@ Grammar page, noted briefly. The grammar of Rik 101.4 concludes: *vadhaḥ* (by 
 
 "In former times the cows of the Aṅgirases were carried off by the Asuras called Paṇis, who hid them in a secret place on a mountain. Then the Aṅgirases prayed to Indra that they might get those cows. Indra, to search for them, sent Saramā, the bitch of the gods." *(the passage continues on the next page)*
 
-### Page 289 (PDF 309)
+### Printed p. 289
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 289. A printer's signature "19 · VOLUME 8" stands at the foot.)*
 
@@ -8194,7 +8553,7 @@ Grammar pages, noted briefly. They treat: *jagataḥ* (root *gamḷ sṛpḷ gat
 
 ---
 
-### Page 290 (PDF 310)
+### Printed p. 290
 
 *(Running head: left 290; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8202,7 +8561,8 @@ Grammar pages, noted briefly. They treat: *jagataḥ* (root *gamḷ sṛpḷ gat
 
 Grammar page, noted briefly. The grammar of Rik 101.5 concludes: *avindat* (continued: *yadvṛttānnityam* [Pā. Sū. 8-3-9 as read] — since the relative is related to it, no *nighāta*; since the augment *aṭ* is acute, the word is acute on the first syllable); *dasyūn* (root *dasu upakṣaye*; *yu* by *yajimaniśundhidasijanibhyo yuḥ* [Uṇ. Sū. 3-[2?]00 as read, ?]; by its being in the *vṛṣādi* class, acute on the first syllable by *vṛṣādīnāṃ ca* [Pā. Sū. 6-1-[2?]03 as read]; accusative plural); *adharān* (*ava* with the lengthened *a*… *adhara*, with *ru* [i.e. *r*] by *samāsapāde*…, [Pā. Sū. 8-3-9], and the nasal inserted before it by *ato 'ṭi nityam* [Pā. Sū. 8-3-3 as read], the preceding being always nasalized); *avātirat* (the root *tira*, preceded by the preverb *ava*, is used in the sense of killing; *laṅ*, third person singular; since the relative is related to it, no *nighāta*; the augment *aṭ* being acute, the word is acute on the first syllable; since the verb is acute, the preverb [*ava*] receives the *nighāta* accent by *tiṅ codāttavati* [Pā. Sū. 8-1-71 as read]). The Rik is closed with *‖ 5 ‖* and a printed ornament.
 
-## Rik 101.6 — printed pp. 290–294
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.6)**
 
@@ -8211,7 +8571,7 @@ Grammar page, noted briefly. The grammar of Rik 101.5 concludes: *avindat* (cont
 
 *yaḥ śūrebhir havyo yaś ca bhīrubhir yo dhāvadbhir hvayate yaś ca jigyubhiḥ | indraṃ yaṃ viśvā bhuvanābhi saṃdadhur marutvantaṃ sakhyāya havāmahe ‖ 6 ‖*
 
-### Page 291 (PDF 311)
+### Printed p. 291
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 291.)*
 
@@ -8235,7 +8595,7 @@ Grammar page, noted briefly. The grammar of Rik 101.5 concludes: *avindat* (cont
 
 "*yaḥ* — which Indra; *śūrebhiḥ* — by men of valour; *havyaḥ* — is called (for help in battle); *yaḥ ca* — and which Indra; *bhīrubhiḥ* — by men of fearful nature (is called); *yaḥ* — who; *dhāvadbhiḥ* — by those who run from defeat; *hvayate* — is called (for protection); *yaḥ ca* — and which Indra; *jigyubhiḥ* — by those who have obtained victory (is called); *yam indram* — which Indra; *viśvā bhuvanā* — all beings; *abhi saṃdadhuḥ* — in their own work-times set facing themselves; *marutvantam* — that Indra together with the Maruts; *sakhyāya* — to make friendship (with us); *havāmahe* — we call."
 
-### Page 292 (PDF 312)
+### Printed p. 292
 
 *(Running head: left 292; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8261,7 +8621,7 @@ Grammar page, noted briefly. The grammar of Rik 101.5 concludes: *avindat* (cont
 
 "— in Ṛks such as these, Indra's valour is most nourishing, abundant and many-sided: therefore the protections that go with that valour are of many kinds. As the branches of a tree spread in many directions, so Indra's protections spread in many directions *(the sentence continues on the next page)*
 
-### Page 293 (PDF 313)
+### Printed p. 293
 
 *(Running head: left "A. 1 A. 7 Va. 12"; centre "Ṛgvedasaṃhitā"; right 293.)*
 
@@ -8289,7 +8649,7 @@ Grammar page, noted briefly. It treats: *śūrebhiḥ* (the word *śūra*, *bhis
 
 ---
 
-### Page 294 (PDF 314)
+### Printed p. 294
 
 *(Running head: left 294; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8297,11 +8657,12 @@ Grammar page, noted briefly. It treats: *śūrebhiḥ* (the word *śūra*, *bhis
 
 Grammar page, noted briefly. The grammar of Rik 101.6 continues: *havyaḥ* (continued: by *dhātos tannimittasyaiva* [Pā. Sū. 6-1-80 as read] the *v*-substitution for the vowel, and so the form *havya*; acute on the first syllable by *yato 'nāvaḥ* [Pā. Sū. 6-1-213 as read]); *bhīrubhiḥ* (root *ñibhī bhaye*; *kru* by *bhiyaḥ krukluknau* [Pā. Sū. 3-2-174]; since the affix is *kit*, no *guṇa* of the root; the *ya* of *ā* … *iyaṅ* for the root's *ī*, by *lakṣaṇa*…, hence *bhīru*; final acute by the affix; instrumental plural); *dhāvadbhiḥ* (root *sṛ gatau*; *śatṛ* in the sense of the present; in the sense of speed, by *pāghrādhmā…* [Pā. Sū. 7-3-78 as read] the substitute *dhau* for the root before *śap*, which is *ārdhadhātuka*-like; with *dhau* + *a* + *at*, *āv*-substitution for *au*; *pararūpa* by *ato guṇe* [Pā. Sū. 6-1-97 as read]; the word *dhāvat*; since *śap* is *pit*, unaccented; since the root has *a*-ending *upadeśa*, the *lasārvadhātuka* affix [*at*] is unaccented by *tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam* [Pā. Sū. 6-1-186 as read]; the root keeps its final acute); *jigyubhiḥ* (root *ji jaye*; *kvasu* by *kvasuś ca* [Pā. Sū. 2-107 as read]; because of the choice of *liṭ*, the substitute *kvasu* for it; doubling of the root; *j* → *g* for the *j* after the reduplicative by *sanliṭoḥ jeḥ* [Pā. Sū. 7-3-56 as read]; the word *jigyus*; since it has *bha*-status before *bhis* by *ayasmayādīni chandasi* [Pā. Sū. 1-4-20 as read], *samprasāraṇa* of the *v* of *vasu* by *vasoḥ samprasāraṇam* [Pā. Sū. 6-4-131 as read]; Vedic loss of *s*; the form *jigyubhiḥ*); *viśvā bhuvanā* (in the neuter plural, *śi*, loss of *i* by *śeś chandasi bahulam* [Pā. Sū. 6-1-70 as read]); *saṃdadhuḥ* (root *dhāñ dhāraṇapoṣaṇayoḥ*; *liṭ*, third person plural; since the relative is related to it, no *nighāta*; final acute by the affix; the preverb *sam* is unaccented by *tiṅ codāttavati* [Pā. Sū. 8-1-71 as read]). The Rik is closed with *‖ 6 ‖* and a rule of dashes.
 
-### Page 295 (PDF 315)
+### Printed p. 295
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 295.)*
 
-## Rik 101.7 — printed pp. 295–299
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.7)**
 
@@ -8326,7 +8687,7 @@ Grammar page, noted briefly. The grammar of Rik 101.6 continues: *havyaḥ* (con
 
 *(The grammatical tail is characterized:* pradiśā *(root* diś *'to give out', with* kvip *as in the class of* sampad*);* jraya *(root* ji/jri *'to overcome', 'that by which one is overcome': speed, with* asun *as instrument);* manīṣā *(no change of the stem, as of the class* īṣākṣa*…).)*
 
-### Page 296 (PDF 316)
+### Printed p. 296
 
 *(Running head: left 296; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8354,7 +8715,7 @@ Grammar page, noted briefly. The grammar of Rik 101.6 continues: *havyaḥ* (con
 
 *Vicakṣaṇaḥ* — *paṇḍitaḥ* says Skandasvāmin; *sūryātmanā prakāśamānaḥ* says Sāyaṇa. Since the word *vicakṣaṇa* has [the sense 'wise'] in all the Saṃhitā sentences, and since Sāyaṇa too, for this word in the remaining places, [has given] *prājña*, *sarvajña* —"
 
-### Page 297 (PDF 317)
+### Printed p. 297
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 297.)*
 
@@ -8386,7 +8747,7 @@ Grammar page, noted briefly. The grammar of Rik 101.6 continues: *havyaḥ* (con
 
 ---
 
-### Page 298 (PDF 318)
+### Printed p. 298
 
 *(Running head: left 298; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8408,13 +8769,14 @@ If the word *yoṣā* is explained as *mādhyamikā vāk*, 'the speech of the mi
 
 Grammar pages, noted briefly. They treat: *eti* (root *iṇ gatau*, *adādi*; *laṭ*, third person singular, *tip*; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ* [Pā. Sū. 2-4-72 as read]; *guṇa* of the root's *i*, since *tip* is the cause; the form *eti*; since it stands at the beginning of the pāda no *nighāta*… [as printed: *nighāta* accent because *ati*… follows a non-verb]); *pradiśā* (root *diśa atisarjane*; *kvip* in the sense of the action by *sampadādibhyaḥ kvip* [vārttika, Pā. Sū. 3-3-[10?]8 as read]; total loss of the affix; the word *diś*; compounded with *pra*, the accent of the last member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read]; instrumental singular); *vicakṣaṇaḥ* (root *cakṣiṅ vyaktāyāṃ vāci*; *yuc* by [a rule on agent and the like]; *ana* for *yu* by *yuvoranākau* [Pā. Sū. 7-1-1 as read]; *ṇ* by *āṭkupvāṅ…* [Pā. Sū. 8-4-2 as read]; final acute by *citaḥ* [Pā. Sū. 6-1-163 as read]; *vi* being a preverb, the accent of the last member as before); *rudrebhiḥ* (by *bahulaṃ chandasi* [Pā. Sū. 7-1-10 as read] the *ais* is optional, so does not come here; *e* [by *bahuvacane jhaly et*]); *tanute* (root *tanu vistāre*; *laṭ*, third person singular; *nighāta*).
 
-### Page 299 (PDF 319)
+### Printed p. 299
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 299.)*
 
 The grammar of Rik 101.7 concludes: *jrayaḥ* (root *ji jri abhibhave*; *jrīyate 'bhibhūyate 'neneti jrayaḥ vegaḥ*; *asun* in the sense of the instrument; *guṇa* because of the affix; *ay*-substitution; the word *jrayas*; since the affix is *nit*, acute on the first syllable by *ñnityādir nityam* [Pā. Sū. 6-1-197 as read]); *manīṣā* + *abhi* (the lengthening of the same-class vowel would be expected here; but since *īṣākṣa…* is in the class, the stem remains unchanged in the Saṃhitā, by *prakṛtibhāva*). The Rik is closed with *‖ 7 ‖* and a rule of dashes.
 
-## Rik 101.8 — printed pp. 299–302 *(the first of the four Triṣṭubh Ṛks)*
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.8)**
 
@@ -8430,7 +8792,7 @@ The grammar of Rik 101.7 concludes: *jrayaḥ* (root *ji jri abhibhave*; *jrīya
 
 *yat | vā | marutvaḥ | parame | sadha-sthe | yat | vā | avame | vṛjane | mādayāse | ataḥ | ā | yāhi | adhvaram | naḥ | accha | tvā-yā | haviḥ | cakṛma | satya-rādhaḥ ‖ 8 ‖*
 
-### Page 300 (PDF 320)
+### Printed p. 300
 
 *(Running head: left 300; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8455,7 +8817,7 @@ The grammar of Rik 101.7 concludes: *jrayaḥ* (root *ji jri abhibhave*; *jrīya
 
 > Attended by the winds, giver of true wealth, whether you may be pleased (to dwell) in a stately mansion or in a lowly dwelling, come to our sacrifice : desirous of your presence we offer you oblations.
 
-### Page 301 (PDF 321)
+### Printed p. 301
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 301.)*
 
@@ -8487,7 +8849,7 @@ Grammar page, noted briefly. It begins with *marutvaḥ* (*marut asya asti iti m
 
 ---
 
-### Page 302 (PDF 322)
+### Printed p. 302
 
 *(Running head: left 302; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8495,11 +8857,12 @@ Grammar page, noted briefly. It begins with *marutvaḥ* (*marut asya asti iti m
 
 Grammar page, noted briefly. The grammar of Rik 1.8 continues: *sadhasthe* (root *ṣṭhā gatinivṛttau*; *ka* by *supi sthaḥ* [Pā. Sū. 3-2-4 as read], when the first member is a subanta; loss of the *ā* of the root by *ato lopa iṭi ca* [Pā. Sū. 6-4-64 as read]; the substitute *sadha* for *saha* by *sadhamādasthayoś chandasi* [Pā. Sū. 6-3-96 as read] before a form of the root *sthā* [and *mad*]; the form *sadhastha*; locative); *vṛjane* (root *vṛjī varjane*; *lyuṭ* in the sense of the locus; *ana* for *yu* by *yuvoranākau* [Pā. Sū. 7-1-1 as read]; no *guṇa* of the penult by the statement *saṃjñāpūrvako vidhir anityaḥ*; acute on the middle syllable by the affix); *mādayāse* (root *mada tṛptiyoge*, *curādi*; since the root has an *anubandha* *ṅ*-like marker [*anudāttetva*], it is regularly *ātmanepada*; *ṇic* in its own sense by *satyāpapāśarūpavīṇātūlaślokasenālomatvacavarmavarṇacūrṇacurādibhyo ṇic* [Pā. Sū. 3-1-21 as read]; *guṇa*/*vṛddhi* of the root's penult by *ata upadhāyāḥ* [Pā. Sū. 7-2-116 as read]; the *ṇic*-ended *mādi*, then *leṭ*, second person singular, *thās* by *thāsaḥ se* [Pā. Sū. 3-4-80 as read], *aṭ* by *leṭo 'ḍāṭau* [Pā. Sū. 3-4-94 as read]; *śap*; *guṇa* of the *ṇic*; *ay*-substitution; the form *mādayāse*; since the relative is related to it, no *nighāta* by *yadvṛttānnityam* [Pā. Sū. 8-1-66 as read]; by the accent of *ṇic*, the vowel after the *d* is acute); *yāhi* (root *yā prāpaṇe*; *loṭ*, second person singular; the preverb *ā* is unaccented because it stands before a verb); *tvāyā* (explained as 'wishes you for himself', *kyac* by *supa ātmanaḥ kyac* [Pā. Sū. 3-1-8 as read]; with *yuṣmad* + *ya*, by *pratyayottarapadayoś ca* [Pā. Sū. 7-2-98 as read], *tva* for the stem up to *m*; *ā* for the *d* by *vyatyaya*; the word, ending in *kyac*, takes the name of a root by *sanādyantā dhātavaḥ*; for it *a* by *apratyayāt* [Pā. Sū. 3-3-102 as read]; loss of the *a*; in the feminine *ṭāp* by *ajādyatas ṭāp* [Pā. Sū. 4-1-4 as read]; then, the third-case ending following, the loss of the ending by *supāṃ suluk…* [Pā. Sū. 7-1-39 as read]); *satyarādhaḥ* (*satyaṃ rādhaḥ dhanaṃ yasya saḥ*; the vocative with its accent: the *nighāta* by *āmantritasya ca* [Pā. Sū. 8-1-19 as read]). The Rik is closed with *‖ 8 ‖* and a printed ornament.
 
-## Rik 101.9 — printed pp. 303–306
+### Printed p. 303
 
-### Page 303 (PDF 323)
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 303.)*
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.9)**
 
@@ -8528,7 +8891,7 @@ Grammar page, noted briefly. The grammar of Rik 1.8 continues: *sadhasthe* (root
 
 "*sudakṣa* — O Indra, of excellent strength; *tvāyā* — desiring (your help); *somam* — the Soma juice; *suṣuma* — we have pressed and offered; *brahmavāhaḥ* — O Indra, worthy to be attained by praise;"
 
-### Page 304 (PDF 324)
+### Printed p. 304
 
 *(Running head: left 304; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8558,7 +8921,7 @@ Grammar page, noted briefly. The grammar of Rik 1.8 continues: *sadhasthe* (root
 
 "— in Ṛks like these, all the gods praised and followed Indra's strength and valour; and so, in many other contexts, the praise of the greatness of Indra's prowess is understood; and this address *sudakṣa* here makes known that point."
 
-### Page 305 (PDF 325)
+### Printed p. 305
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 305. A printer's signature "20 · VOLUME 8" stands at the foot.)*
 
@@ -8594,7 +8957,7 @@ Grammar page, noted briefly. The grammar of Rik 1.8 continues: *sadhasthe* (root
 
 ---
 
-### Page 306 (PDF 326)
+### Printed p. 306
 
 *(Running head: left 306; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8612,11 +8975,12 @@ Grammar page, noted briefly. The grammar of Rik 1.8 continues: *sadhasthe* (root
 
 Grammar page, noted briefly. It treats: *tvāyā* — explained in the previous mantra [Rik 101.8]; *suṣuma* (root *ṣuñ abhiṣave*; *liṭ*, first person plural; *ma* for the ending by *parasmaipadānāṃ ṇalatusus…* [Pā. Sū. 3-4-82 as read]; doubling of the root; though by *kṛsṛbhṛ…* [Pā. Sū. 7-2-13 as read] the augment *iṭ* is ruled out [being restricted to those roots], properly *iṭ* should come here; but by the statement *āgamaśāsanam anityam* the augment *iṭ* does not come; *ṣ* for the *s* of the root by *ādeśapratyayayoḥ* [Pā. Sū. 8-3-59 as read]; since the verb is at the beginning of the pāda [as the print puts it], no *nighāta* because …); *cakṛma* (root *ḍukṛñ karaṇe*; *liṭ*, first person plural; since *kryādi*'s rule applies, no augment *iṭ*; *nighāta* of the finite verb); *niyutvaḥ* (*niyutaḥ aśvāḥ asya santi iti niyutvān*; *matup* by *tadasyāsty asmin* [Pā. Sū. 5-2-94 as read]; *m* → *v* by *jhayaḥ* [Pā. Sū. 8-2-10 as read]; in the vocative, *ru* for the *n* by *matuvasoru sambuddhau chandasi* [Pā. Sū. 8-3-1 as read]; visarga); *adhā* (the word *atha*; *dh* for *th* by Vedic letter-interchange; the lengthening of the vowel in the Saṃhitā by *dvyaco 'tastiṅaḥ* [Pā. Sū. 6-3-135 as read]); *mādayasva* (root *mada tṛptiyoge*, *curādi*; *nityaṃ ātmanepade*; *loṭ*, second person singular, *thās*, *sa* by *thāsaḥ se*; *va* by *sevāsitasi…* [Pā. Sū. 3-4-91 as read] — print: *savābhyāṃ vāmau*, i.e. *sevābhyāṃ vāmau*…, [Pā. Sū. 3-4-91 as read, ?]; *śap*; *guṇa* of *ṇic*; *ay*-substitution; since the verb has accent on the last syllable, *nighāta*). The Rik is closed with *‖ 9 ‖* and a rule of dashes.
 
-## Rik 101.10 — printed pp. 307–310
+### Printed p. 307
 
-### Page 307 (PDF 327)
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 307.)*
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.10)**
 
@@ -8645,7 +9009,7 @@ Grammar page, noted briefly. It treats: *tvāyā* — explained in the previous 
 
 "*indra* — O Indra; *ye te* — those [horses] which have attained your very nature; *haribhiḥ* — with those horses; *mādayasva* — be satisfied; *śipre* — [your] jaws —"
 
-### Page 308 (PDF 328)
+### Printed p. 308
 
 *(Running head: left 308; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8675,7 +9039,7 @@ Grammar page, noted briefly. It treats: *tvāyā* — explained in the previous 
 
 "— here, *suśipra*: *he śobhanahano śobhananāsika vā*: 'O one with beautiful jaws or beautiful nose' — since *śipre hanū nāsike vā* has been said by Yāska, the word *śipra* has two meanings, jaw or nose: so *suśipra* means 'one with beautiful jaws', or 'one with beautiful noses': thus Indra is addressed. In the same way, the meaning 'jaw' or 'nose' —"
 
-### Page 309 (PDF 329)
+### Printed p. 309
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 309.)*
 
@@ -8713,7 +9077,7 @@ In the present Ṛk, in the address *suśipra*, 'Indra, with beautiful jaws or n
 
 ---
 
-### Page 310 (PDF 330)
+### Printed p. 310
 
 *(Running head: left 310; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8721,7 +9085,8 @@ In the present Ṛk, in the address *suśipra*, 'Indra, with beautiful jaws or n
 
 Grammar page, noted briefly. It treats: *vi ṣyasva* (root *ṣo antakarmaṇi*; *s* for the initial *ṣ* by *dhātvādeḥ ṣaḥ saḥ* [Pā. Sū. 6-1-64 as read]; the middle voice by *vyatyayo bahulam* [Pā. Sū. 3-1-85 as read]; *loṭ*, second person singular, *thās*; *se* for it by *thāsaḥ se* [Pā. Sū. 3-4-80 as read]; *va* for the *e* by *sevāsitasi…*, print: *savābhyāṃ vāmau* [Pā. Sū. 3-4-91 as read, ?]; *śyan* by *divādibhyaḥ śyan* [Pā. Sū. 3-1-69 as read]; loss of *o* by *oataḥ śyani* [Pā. Sū. 7-3-71 as read]; the form *syasva*; since the cause [*i*] is in the preverb, *ṣ* by *upasargāt sunoti…* [Pā. Sū. 8-3-65 as read]; *nighāta* accent); *sṛjasva* (root *sṛja visarge*, *tudādi*; the middle voice by *vyatyayo bahulam*; *loṭ*, second person singular; *nighāta*); *suśipra* (*śobhane śipre yasya saḥ suśipraḥ*; the vocative, with *nighāta* by *āmantritasya ca* [Pā. Sū. 8-1-19 as read]); *juṣasva* (root *juṣī prītisevanayoḥ*; *loṭ*, second person singular; *nighāta*). The Rik is closed with *‖ 10 ‖* and a rule of dashes.
 
-## Rik 101.11 (the last Rik of Sūkta 101) — printed pp. 310–312
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 101.11)**
 
@@ -8730,7 +9095,7 @@ Grammar page, noted briefly. It treats: *vi ṣyasva* (root *ṣo antakarmaṇi*
 
 *marutstotrasya vṛjanasya gopā vayam indreṇa sanuyāma vājam | tan no mitro varuṇo māmahantām aditiḥ sindhuḥ pṛthivī uta dyauḥ ‖ 11 ‖*
 
-### Page 311 (PDF 331)
+### Printed p. 311
 
 *(Running head: left "A. 1 A. 7 Va. 13"; centre "Ṛgvedasaṃhitā"; right 311.)*
 
@@ -8762,7 +9127,7 @@ Grammar page, noted briefly. It treats: *vi ṣyasva* (root *ṣo antakarmaṇi*
 
 > Protected by that destroyer of (foes), who is united in praise with the Maruts, we may receive sustenance from Indra ; and may Mitra, Varuna, Aditi,—ocean, and heaven, preserve it to us.
 
-### Page 312 (PDF 332)
+### Printed p. 312
 
 *(Running head: left 312; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 101".)*
 
@@ -8782,11 +9147,11 @@ Grammar page, noted briefly. It treats: *vi ṣyasva* (root *ṣo antakarmaṇi*
 
 Grammar page, noted briefly. It treats: *marutstotrasya* (*marudbhiḥ saha stotraṃ yasya saḥ marutstotraḥ*; in the *bahuvrīhi* the first member keeps its accent by *bahuvrīhau prakṛtyā pūrvapadam* [Pā. Sū. 6-3-1 as read]); *sanuyāma* (root *ṣaṇu dāne*; *s* for *ṣ* by *dhātvādeḥ ṣaḥ saḥ* [Pā. Sū. 6-1-64 as read]; *liṅ*, first person plural, *mas*; loss of *s* by *nityaṃ ṅitaḥ* [Pā. Sū. 3-499 as read]; *yāsuṭ* by *yāsuṭ parasmaipadeṣūdāttaḥ ṅicca* [Pā. Sū. 3-4-103 as read]; loss of *s* by *liṅaḥ salopo 'nantyasya* [Pā. Sū. 7-2-79 as read]; *u* by *tanādikṛñbhya uḥ* [Pā. Sū. 3-1-79 as read]; *nighāta*); *māmahantām* (root *maha pūjāyām*; *loṭ*, third person plural, *jhi*; *anta* by *jho 'ntaḥ*; *e* by *ṭita ātmanepadānām ṭere*; *ām* for the *e* by *āmetaḥ* [Pā. Sū. 3-4-90 as read]; *śap* replaced by *śla* by *bahulaṃ chandasi*; doubling of the root by *ślau* [Pā. Sū. 6-1-10 as read]; *halādiśeṣa*; the form *māmahantām*). The Rik is closed with *‖ 11 ‖* and a rule of dashes. *(No separate closing line, "…sūktavu samāptavu", is printed for Sūkta 101 on this page.)*
 
-### Page 313 (PDF 333)
+### Printed p. 313
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 313.)*
 
-## Sūkta 102
+## Sūkta 102 (Maṇḍala 1)
 
 **ನೂರ ಎರಡನೆಯ ಸೂಕ್ತವು** — *nūra eraḍaneya sūktavu*, "the hundred-and-second Sūkta" *(Kannada heading)*
 
@@ -8814,11 +9179,12 @@ Grammar page, noted briefly. It treats: *marutstotrasya* (*marudbhiḥ saha stot
 
 ---
 
-### Page 314 (PDF 334)
+### Printed p. 314
 
 *(Running head: left 314; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
-## Rik 102.1 — printed pp. 314–318
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.1)**
 
@@ -8843,7 +9209,7 @@ Grammar page, noted briefly. It treats: *marutstotrasya* (*marudbhiḥ saha stot
 
 *(The grammatical tail is characterized, not fully read:* ānaje *(root* añj *'to anoint, to shine, to go', in the Vedic* liṭ *passive; doubling; the* ā *of the reduplicative by* ata ādeḥ*; the augment* nuṭ *for a root with two consonants [Pā. Sū. 7-4-71]);* utsave/prasave *(root* sū *'to impel', with* ap*; the locative of the purpose [Pā. Sū. 2-3-36-6]);* sasahi *(root* ṣah *with* ki *and the doubling as if* liṭ*, lengthened in the Saṃhitā by* anyeṣām api dṛśyate*);* amadan *(root* mad *with the causative* ṇic*; shortening of the penult by* mitāṃ hrasvaḥ*; loss of* ṇi*).)*
 
-### Page 315 (PDF 335)
+### Printed p. 315
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 315.)*
 
@@ -8865,7 +9231,7 @@ Grammar page, noted briefly. It treats: *marutstotrasya* (*marudbhiḥ saha stot
 
 *Utsave prasave* — *sū preraṇe*: *utsavārtham abhivṛddhyartham* — for the sake of increase, for prosperity, or for the increase of wealth (*śrī*)."
 
-### Page 316 (PDF 336)
+### Printed p. 316
 
 *(Running head: left 316; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -8893,7 +9259,7 @@ Among the many kinds mentioned above, the Ṛks that are *daivata* ('addressed t
 
 *(The Nirukta passage is given on p. 316 in the print and its explanation runs across the page break to p. 317; I have joined the Kannada explanation here as the print does at the head of p. 317.)*
 
-### Page 317 (PDF 337)
+### Printed p. 317
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 317.)*
 
@@ -8903,7 +9269,7 @@ Grammar page, noted briefly. It treats: *dhiyam* (root *dhyai cintāyām*; *kvip
 
 ---
 
-### Page 318 (PDF 338)
+### Printed p. 318
 
 *(Running head: left 318; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -8911,11 +9277,12 @@ Grammar page, noted briefly. It treats: *dhiyam* (root *dhyai cintāyām*; *kvip
 
 Grammar page, noted briefly. The grammar of Rik 102.1 concludes: *ānaje* (continued: since *yat* is related to it, the *nighāta* is prevented by *yadvṛttānnityam* [Pā. Sū. 8-1-66 as read], and by the accent of the affix the word is acute on the last syllable); *utsave* (*prasave*; root *sū preraṇe*; *ap* in the sense of the action by *ṛdor ap* [Pā. Sū. 3-3-57 as read]; *guṇa* of the root vowel by *sārvadhātukārdhadhātukayoḥ* [Pā. Sū. 7-3-84 as read]; *av*-substitution; the locative *saptamī* by the statement that, since it is connected with the [fruit of the] action, a word expressing the cause takes the seventh case, *nimittāt karmayoge* [vārttika under Pā. Sū. 2-3-36-3 as read, ?]; the accent of the last member of the compound by *thāthaghañktājabitrāṇām* [Pā. Sū. 6-2-114 as read]); *sasahim* (root *ṣaha abhibhave*; *ki* by *ādṛgamahanajanaḥ kikinau liṭ ca* [Pā. Sū. 3-2-171 as read], by the rule *utsargaś chandasi* — hence it comes here too; *liṭ* said to be as if present, so doubling of the root; *ādihalśeṣa*; lengthening of the reduplicative by *anyeṣām api dṛśyate* [Pā. Sū. 6-3-137 as read]; final acute by the affix; accusative singular); *devāsaḥ* (the word *deva*, *jas* following; the augment *asuk* by *ājjaser asuk* [Pā. Sū. 7-1-50 as read]); *amadan* (root *madī harṣe*; since the causative sense is shown, *ṇic* by *hetumati ca* [Pā. Sū. 3-1-26 as read]; *vṛddhi* of the penult by *ata upadhāyāḥ* [Pā. Sū. 7-2-116 as read]; because the root *madī harṣaglapanayoḥ* is read among the *ghaṭādi* verbs, it is called *mit*, and the shortening of the penult by *mitāṃ hrasvaḥ* [Pā. Sū. 6-4-92 as read]; *laṅ*, third person plural, *jhi* → *anta* [*an* with loss]; loss of the *i* by *itaś ca*; loss of *t* by *saṃyogāntasya lopaḥ*; *śap*; *śap* is *ārdhadhātuka* in the Veda by *chandasy ubhayathā* [Pā. Sū. 3-4-117 as read], hence loss of *ṇi* by *ṇer aniṭi* [Pā. Sū. 6-4-51 as read]; *nighāta* accent). The Rik is closed with *‖ 1 ‖* and a printed ornament.
 
-### Page 319 (PDF 339)
+### Printed p. 319
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 319.)*
 
-## Rik 102.2 — printed pp. 319–323
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.2)**
 
@@ -8936,7 +9303,7 @@ Grammar page, noted briefly. The grammar of Rik 102.1 concludes: *ānaje* (conti
 > अस्येन्द्रस्य श्रवो यशः कीर्तिं सप्त इमं मे गङ्गे इत्यस्यामृचि प्राधान्येन प्रतिपादिता गङ्गाद्याः सप्तसंख्याका नद्यो बिभ्रति । धारयन्ति । वृत्रहननेनेन्द्रस्य यद्वृष्टेः प्रदातृत्वं तत्प्रभूतजलोपेता नद्यः प्रकटयन्तीत्यर्थः । अपि च द्यावाक्षामा द्यावापृथिव्यौ । पृथिवीत्यन्तरिक्षनाम । अन्तरिक्षं चास्य सूर्यात्मना वर्तमानस्येन्द्रस्य दर्शतं सर्वैः प्राणिभिर्दर्शनीयं वपुः । रूपनामैतत् । प्रकाशात्मकं रूपं धारयन्ति । किंच हे इन्द्र अस्मे अस्माकमभिचक्षे द्रष्टव्यानां पदार्थानामाभिमुख्येन प्रकाशनार्थं श्रद्धे कं श्रद्धार्थं । चक्षुषा दृष्टे हि वस्तुनीदं सत्यमिति श्रद्धोत्पद्यते । कमित्येतत्पादपूरणम् । तदुभयार्थं सूर्याचन्द्रमसौ वितर्तुरं परस्परव्यतिहारेण तरणं पुनःपुनर्गमनं यथा भवति तथा चरतः । वर्तेते । त्वमेव तद्रूपः सन्वर्तस इत्यर्थः ॥ अस्य । ऊदिदमिति विभक्ते-
 > *asyendrasya śravo yaśaḥ kīrtiṃ sapta imaṃ me gaṅge ity asyām ṛci prādhānyena pratipāditā gaṅgādyāḥ saptasaṃkhyākā nadyo bibhrati | dhārayanti | vṛtrahananendrasya yad vṛṣṭeḥ pradātṛtvaṃ tatprabhūtajalopetā nadyaḥ prakaṭayantīty arthaḥ | api ca dyāvākṣāmā dyāvāpṛthivyau | pṛthivīty antarikṣanāma | antarikṣaṃ cāsya sūryātmanā vartamānasyendrasya darśataṃ sarvaiḥ prāṇibhir darśanīyaṃ vapuḥ | rūpanāmaitat | prakāśātmakaṃ rūpaṃ dhārayanti | kiṃca he indra asme asmākam abhicakṣe draṣṭavyānāṃ padārthānām ābhimukhyena prakāśanārthaṃ śraddhe kaṃ śraddhārthaṃ | cakṣuṣā dṛṣṭe hi vastunīdaṃ satyam iti śraddhotpadyate | kam ity etat pādapūraṇam | tad ubhayārthaṃ sūryācandramasau vitarturaṃ parasparavyatihāreṇa taraṇaṃ punaḥpunargamanaṃ yathā bhavati tathā carataḥ | vartete | tvam eva tadrūpaḥ san vartasa ity arthaḥ ‖ asya | ūḍidam iti vibhakte-* *(the line continues on p. 320)*
 
-### Page 320 (PDF 340)
+### Printed p. 320
 
 *(Running head: left 320; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -8957,7 +9324,7 @@ Grammar page, noted briefly. The grammar of Rik 102.1 concludes: *ānaje* (conti
 
 > The seven rivers display his glory ; heaven and earth, and sky display his visible form : the sun and moon, Indra, perform their revolutions, that we may see, and have faith in what we see.
 
-### Page 321 (PDF 341)
+### Printed p. 321
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 321. A printer's signature "21 · VOLUME 8" stands at the foot.)*
 
@@ -8989,7 +9356,7 @@ Grammar page, noted briefly. The grammar of Rik 102.1 concludes: *ānaje* (conti
 
 ---
 
-### Page 322 (PDF 342; the same page is repeated in the scan at PDF 343)
+### Printed p. 322
 
 *(Running head: left 322; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9011,11 +9378,12 @@ Grammar page, noted briefly. It treats: *śravaḥ* (root *śru śravaṇe*; *as
 
 *(Printed p. 323 is MISSING from the scan: PDF 343 repeats printed p. 322 — the same page, with the same running head "322" — and the next page, PDF 344, is printed p. 324. The text of printed p. 323 — presumably the end of the grammar of Rik 102.2 and its closing mark* ‖ 2 ‖*, perhaps a rule of dashes — is therefore not translated; no matter is supplied.)*
 
-### Page 324 (PDF 344)
+### Printed p. 324
 
 *(Running head: left 324; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
-## Rik 102.3 — printed pp. 324–327
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.3)**
 
@@ -9042,7 +9410,7 @@ Grammar page, noted briefly. It treats: *śravaḥ* (root *śru śravaṇe*; *as
 
 *(The grammatical tail is characterized:* ava *(the root* av *as a verb of motion here);* saṃgama *(*ap *in the sense of the object by* grahavṛdṛniścigamaś ca*, with the accent of the last member);* ājā *(the locative ending replaced by* ḍā*);* tvāyat *(denominative* kyac *with* tva *for the stem as before, then* śatṛ*, and the single-substitute accent).)*
 
-### Page 325 (PDF 345)
+### Printed p. 325
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 325.)*
 
@@ -9068,7 +9436,7 @@ Grammar page, noted briefly. It treats: *śravaḥ* (root *śru śravaṇe*; *as
 
 ---
 
-### Page 326 (PDF 346)
+### Printed p. 326
 
 *(Running head: left 326; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9082,13 +9450,14 @@ Grammar page, noted briefly. It treats: *śravaḥ* (root *śru śravaṇe*; *as
 
 Grammar pages, noted briefly. They treat: *ava* (the root *ava rakṣaṇādiṣu*, used here in the sense of motion; *loṭ*, second person singular, *sip*; *hi* for it; *śap*; loss of the *hi* by *ato heḥ* [Pā. Sū. 6-4-105 as read]; since the verb stands at the beginning of the foot, the *nighāta* accent comes); *sātaye* (fixed by *nipātana* as acute on the last syllable by *ūtiyūti…* [Pā. Sū. 3-3-97 as read]; dative singular); *anumadāma* (root *madī harṣaglepanayoḥ* [as printed; *harṣaglapanayoḥ*]; *loṭ*, first person plural; because *yat* is related to it, the *nighāta* is prevented by *yadvṛttānnityam* [Pā. Sū. 8-1-66 as read]; since *śap* is *pit*, it is unaccented; the *lasārvadhātuka* affix is unaccented by *tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam* [Pā. Sū. 61-186 as read], so the root's accent remains; the preverb *anu* receives the unaccented tone by *tiṅ codāttavati* [Pā. Sū. 8-1-71 as read]); *saṃgame* (root *gamḷ gatau*; *ap* in the sense of the object by *grahavṛdṛniścigamaś ca* [Pā. Sū. 3-3-58 as read]; the accent of the last member by *thāthaghañktājabitrāṇām* [Pā. Sū. 6-2-144 as read]; locative singular); *ājā* (the word *āji*, in the locative singular: the ending replaced by *ḍā* by *supāṃ suluk…* [Pā. Sū. 7-1-39 as read]; because of *ḍit*, loss of the *ṭi*-part); *tvāyadbhyaḥ* (*tvām ātmana icchati tvāyati*; *kyac* by *supa ātmanaḥ kyac* [Pā. Sū. 3-1-8 as read] after the word *yuṣmad*; *tva* for the stem up to *m* by *pratyayottarapadayoś ca* [Pā. Sū. 7-2-98 as read]; *ā* for the *d* by *vyatyaya*; the *kyac*-ending form takes the name of a root by *sanādyantā dhātavaḥ* [Pā. Sū. 3-1-32 as read]; *śatṛ* in the sense of the present; since the root has *a*-ending *upadeśa*, the *lasārvadhātuka* is unaccented and, the single substitute with the *a* of *kyac* by *ato guṇe*, the substitute is acute by *udāttenoodāttaḥ*, i.e. *ekādeśa udāttenodāttaḥ* [Pā. Sū. 8-2-5 as read]; dative plural); *yaccha* (root *dāṇ dāne*; *loṭ*, second person singular, *sip*; *hi* for *sip* by *serhyapicca* [Pā. Sū. 3-4-87 as read]; *śap*; *pāghrādhmā…* [Pā. Sū. 7-3-78 as read]: *yaccha* substituted for the stem)" *(the grammar continues on the next page)*
 
-### Page 327 (PDF 347)
+### Printed p. 327
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 327.)*
 
 "[*yaccha* — the substitute *yaccha*; loss of the *hi* by *ato heḥ* [Pā. Sū. 6-4-105 as read]; the form *yaccha*; by the accent of the verb at the beginning of the foot [as printed], *nighāta*]." The Rik is closed with *‖ 3 ‖* and a printed ornament.
 
-## Rik 102.4 — printed pp. 327–330
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.4)**
 
@@ -9124,7 +9493,7 @@ Grammar pages, noted briefly. They treat: *ava* (the root *ava rakṣaṇādiṣ
 
 "O Indra, by your help, with you united with us, may we conquer the enemy who besets us. In every battle protect our portion so that the enemies' oppression does not reach it. O Indra, make wealth easy for us to reach. And, O Indra, rich in wealth, cause the strength of our enemies to be destroyed."
 
-### Page 328 (PDF 348)
+### Printed p. 328
 
 *(Running head: left 328; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9138,7 +9507,7 @@ Grammar pages, noted briefly. They treat: *ava* (the root *ava rakṣaṇādiṣ
 
 *Asmākam aṃśam ut ava bhare bhare* — protect our portion, that is, our houses and the like, our wealth, our sovereignty and other things that belong to us, so that they do not fall under the power of enemies in each battle. Since the word *bhare* is read twice, it suggests the sense 'in every battle'."
 
-### Page 329 (PDF 349)
+### Printed p. 329
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 329.)*
 
@@ -9156,7 +9525,7 @@ Grammar page, noted briefly. It treats: *jayema* (root *ji jaye*; *vidhiliṅ*, 
 
 ---
 
-### Page 330 (PDF 350)
+### Printed p. 330
 
 *(Running head: left 330; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9164,7 +9533,8 @@ Grammar page, noted briefly. It treats: *jayema* (root *ji jaye*; *vidhiliṅ*, 
 
 Grammar page, noted briefly. The grammar of Rik 102.4 concludes: *vṛṣṇyā* (in the neuter plural, the loss of the *śi* ending by *śeś chandasi bahulam* [Pā. Sū. 6-1-70 as read]); *ruja* (root *rujo bhaṅge*, *tudādi*; *loṭ*, second person singular, *sip*, *hi* for it; *śa* by *tudādibhyaḥ śaḥ* [Pā. Sū. 1-78 as read]; by *sārvadhātukam apit* [Pā. Sū. 1-2-4 as read] it is treated as *ṅit*, so no *guṇa* of the penult; loss of the *hi* by *ato heḥ* [Pā. Sū. 6-4-105 as read]; *nighāta* accent at the end of the verb). The Rik is closed with *‖ 4 ‖* and a printed ornament.
 
-## Rik 102.5 — printed pp. 330–332
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.5)**
 
@@ -9180,7 +9550,7 @@ Grammar page, noted briefly. The grammar of Rik 102.4 concludes: *vṛṣṇyā*
 
 *nānā | hi | tvā | havamānāḥ | janāḥ | ime | dhanānām | dhartaḥ | avasā | vipanyavaḥ | asmākam | sma | ratham | ā | tiṣṭha | sātaye | jaitram | hi | indra | ni-bhṛtam | manaḥ | tava ‖ 5 ‖*
 
-### Page 331 (PDF 351)
+### Printed p. 331
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 331.)*
 
@@ -9209,7 +9579,7 @@ Grammar page, noted briefly. The grammar of Rik 102.4 concludes: *vṛṣṇyā*
 
 "*Vipanyavaḥ* — since *vipraḥ, ugraḥ* and the like are read among the twenty-four [as read, ?] names of the wise (*medhāvin*), the word *vipanyavaḥ* is read there too (*Ni.* 3-19); the sense of this word is 'intelligent'. The bhāṣya-author says 'praisers'."
 
-### Page 332 (PDF 352)
+### Printed p. 332
 
 *(Running head: left 332; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9227,11 +9597,12 @@ Grammar page, noted briefly. The grammar of Rik 102.4 concludes: *vṛṣṇyā*
 
 Grammar page, noted briefly. It treats: *havamānāḥ* (root *hveñ spardhāyāṃ śabde ca*; *śānac* in the sense of the present; *samprasāraṇa* by *bahulaṃ chandasi*; the single substitute by *samprasāraṇāc ca* [Pā. Sū. 6-1-108 as read]; *śap*; *guṇa* of the *u* because of it; *av*-substitution; *muk* to a stem ending in *a* by *āne muk* [Pā. Sū. 72-82 as read]; since *śap* is a *lasārvadhātuka* and unaccented, the root's accent remains); *tiṣṭha* (root *ṣṭhā gatinivṛttau*; *loṭ*, second person singular, *sip*; *hi* for it; *śap*; *tiṣṭha* substituted by *pāghrādhmā…* [Pā. Sū. 7-3-78 as read]; loss of the *hi* by *ato heḥ* [Pā. Sū. 6-4-105 as read]; since the verb is preceded by the preverb *ā*, *nighāta* by the rule for a verb that follows an unaccented preposition); *sātaye* (root *ṣaṇu dāne*; *ktin* in the sense of the action by *striyāṃ ktin* [Pā. Sū. 3-3-94 as read]; *ā* for the nasal of the root by *janasanakhanāṃ sanjhaloḥ* [Pā. Sū. 6-4-4-2 as read]; the form *sāti*; *ūtiyūti…* [Pā. Sū. 3-3-97 as read] acute on the last syllable by *nipātana*; dative singular). The Rik is closed with *‖ 5 ‖* and a rule of dashes.
 
-### Page 333 (PDF 353)
+### Printed p. 333
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 333.)*
 
-## Rik 102.6 — printed pp. 333–337
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.6)**
 
@@ -9254,7 +9625,7 @@ Grammar page, noted briefly. It treats: *havamānāḥ* (root *hveñ spardhāyā
 
 ---
 
-### Page 334 (PDF 354)
+### Printed p. 334
 
 *(Running head: left 334; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9283,7 +9654,7 @@ Grammar page, noted briefly. It treats: *havamānāḥ* (root *hveñ spardhāyā
 
 "*Gojitā* — *śatrūṇāṃ parājayena gavāṃ lambhayitārau* | *gā jayata iti gojitau*: the hands of Indra, who has the capacity, in battle, to defeat the enemies and win the cows that are with them."
 
-### Page 335 (PDF 355)
+### Printed p. 335
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 335.)*
 
@@ -9315,7 +9686,7 @@ Grammar page, noted briefly. It treats: *havamānāḥ* (root *hveñ spardhāyā
 
 *Pratimānam ojasā* — *sarveṣāṃ prāṇinām yad ojo balam asti tena sarveṇa pratimānaṃ pratinidhitvena mīyamānaḥ*: 'measured, as the representative of all the strength that there is in all living beings': whatever strength or capacity is in all beings, all of that is united in Indra" *(the sentence continues on p. 336)*
 
-### Page 336 (PDF 356)
+### Printed p. 336
 
 *(Running head: left 336; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9329,13 +9700,14 @@ Grammar page, noted briefly. It treats: *havamānāḥ* (root *hveñ spardhāyā
 
 Grammar pages, noted briefly. They treat: *gojitā* (*gā jayataḥ iti gojitau*; the case-ending replaced by *ā* by *supāṃ suluk…* [Pā. Sū. 7-1-39 as read]); *bāhū* (*bādhata iti bāhuḥ*; the affix *ku* after the root *bādh* by *ārtidṛśikamibhyaḥ…* [Uṇ. Sū. 1-27]; *h* for *dh*; final acute by the affix; dual); *amitakratuḥ* (*amitāḥ kratavaḥ yasya saḥ*; the accent of the first member by *bahuvrīhau prakṛtyā pūrvapadam* [Pā. Sū. 6-2-1 as read]); *simaḥ* (root *ṣiñ bandhane*; the Uṇādi affix *mak*; since it is *kit*, no *guṇa*; final acute by the affix); *karman karman* (the doubling by *nityavīpsayoḥ* [Pā. Sū. 8-1-4 as read]; the latter, taking the name *āmreḍita*, is unaccented by *anudāttaṃ ca* [Pā. Sū. 8-1-3 as read]; the locative ending dropped by *supāṃ suluk…*); *khajaṅkaraḥ* (root *khaja manthe*; *ac* of the *pacādi* class by *nandigrahipacādibhyo lyuṇinyacaḥ* [Pā. Sū. 3-1-134 as read]; *khaja*; and by the *ca* of *kṣemapriyamadre 'ṇ ca* [Pā. Sū. 3-2-44 as read], which gathers what is not stated, *khac* after the root *ḍukṛñ* when *khaja* is the preceding word; *guṇa* of the root vowel because of the affix; *raparatva*; since it ends in a *kit* affix [*khac* is *khit*] the augment *mum* by *arurdviṣadajantasya mum* [Pā. Sū. 6-3-67 as read]; the form *khajaṅkara*; the accent of the last member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read]); *akalpaḥ* (*na vidyate kalpo yasya saḥ akalpaḥ*; the accent of the last member by *nañsubhyām* [Pā. Sū. 6-2-172 as read])."
 
-### Page 337 (PDF 357)
+### Printed p. 337
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 337. A printer's signature "22 · VOLUME 8" stands at the foot.)*
 
 The grammar of Rik 1.4 concludes: *siṣāsavaḥ* (root *vana ṣaṇa sambhaktau*; *san* by *dhātoḥ karmaṇaḥ samānakartṛkād icchāyāṃ vā* [Pā. Sū. 3-1-7 as read]; no augment *iṭ* by *sanīvantardha…* [Pā. Sū. 7-2-49 as read], it being optional; *ā* for the nasal by *janasanakhanāṃ sanjhaloḥ* [Pā. Sū. 6-4-42 as read]; the doubling of the root by *sanyaṅoḥ* [Pā. Sū. 6-1-9 as read]; shortening in the reduplicative by *hrasvaḥ* [Pā. Sū. 7-4-59 as read]; *i* by *sanyataḥ* [Pā. Sū. 6-4-79 as read]; *ṣ* for *s* by *ādeśapratyayayoḥ* [Pā. Sū. 8-3-59 as read]; the *san*-ending form takes the name of a root by *sanādyantā dhātavaḥ*; then *u* by *sanāśaṃsabhikṣa uḥ* [Pā. Sū. 3-2-168 as read]; loss of the *ā* of *san* [i.e. of the final *a*] by *ato lopaḥ* [Pā. Sū. 6-4-48 as read]; the form *siṣāsu*; since the *u*-affix is *sit-*like [as printed], the accent of the stem remains; nominative plural); *hvayante* (root *hveñ spardhāyāṃ śabde ca*; *laṭ*, third person plural; since a verb follows an indeclinable [*vi*], *nighāta*). The Rik is closed with *‖ 6 ‖* and a printed ornament.
 
-## Rik 102.7 — printed pp. 337–341
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.7)**
 
@@ -9351,7 +9723,7 @@ The grammar of Rik 1.4 concludes: *siṣāsavaḥ* (root *vana ṣaṇa sambhakt
 
 ---
 
-### Page 338 (PDF 358)
+### Printed p. 338
 
 *(Running head: left 338; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9380,7 +9752,7 @@ The grammar of Rik 1.4 concludes: *siṣāsavaḥ* (root *vana ṣaṇa sambhakt
 
 "O Indra, rich in wealth, the food that you give with favour to your devotees among men is greater than what a hundred people need; it is greater than that, greater than the number that a thousand people need. Beyond men's reckoning, our great praise makes manifest and makes you shine. O destroyer of the cities of enemies, after our praise you destroy all our enemies by [your] extraordinary power."
 
-### Page 339 (PDF 359)
+### Printed p. 339
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 339.)*
 
@@ -9404,7 +9776,7 @@ The grammar of Rik 1.4 concludes: *siṣāsavaḥ* (root *vana ṣaṇa sambhakt
 
 *Puraṃdara* — *śatrūṇāṃ purāṃ dārayitar indra*: 'breaker of enemies' cities'. Concerning Indra's destroying the cities of the Dasyus, Śambara and the others —"
 
-### Page 340 (PDF 360)
+### Printed p. 340
 
 *(Running head: left 340; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9448,7 +9820,7 @@ The grammar of Rik 1.4 concludes: *siṣāsavaḥ* (root *vana ṣaṇa sambhakt
 
 Grammar pages, noted briefly. They treat: *ririce* (root *ricir virecane*; *liṭ* in the passive; the middle-voice affix by *bhāvakarmaṇoḥ* [Pā. Sū. 2-2-3; third person singular, *ta*; *eś* for it by *liṭas tajhayor eśirec* [Pā. Sū. 3-4-81]; doubling of the root; *halādiśeṣa*; the form *ririce*; since it stands at the beginning of the foot [as printed: *ati…*], *nighāta*)" *(the grammar continues on the next page)*
 
-### Page 341 (PDF 361)
+### Printed p. 341
 
 *(Running head: left "A. 1 A. 7 Va. 14"; centre "Ṛgvedasaṃhitā"; right 341.)*
 
@@ -9458,11 +9830,12 @@ The grammar of Rik 102.7 continues: *kṛṣṭiṣu* (root *kṛṣa vilekhane*
 
 ---
 
-### Page 342 (PDF 362)
+### Printed p. 342
 
 *(Running head: left 342; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
-## Rik 102.8 — printed pp. 342–346
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.8)**
 
@@ -9487,7 +9860,7 @@ The grammar of Rik 102.7 continues: *kṛṣṭiṣu* (root *kṛṣa vilekhane*
 
 "O *nṛpate* — protector of men — Indra! You are the *pratimāna*, the counterpart, the representative, of the strength (*ojas*) of all living beings. What kind of counterpart? *Triviṣṭidhātu*: the word *dhātu* means a strand of a rope; as in 'he makes a three-stranded, five-stranded cord'. As a *triviṣṭi* — a rope of three strands — is the stronger, so Indra too is stronger: that is the sense. And more: you *ati vavakṣitha* — desire to bear exceedingly — *tisro bhūmīḥ*, the three worlds, *trīṇi rocanā*, the three lights: the fire in the form of lightning in the mid-air, the earthly fire existing on the earth in the form of the *āhavanīya* and the rest, [and the sun in heaven] — thus the three worlds and the three lights. And you desire to bear this whole world, all beings. By protecting the whole world, you alone are the sustainer of all. For, Indra, from of old (*sanāt*), by birth (*januṣā*), from your birth on, you are *aśatru* — without a rival."
 
-### Page 343 (PDF 363)
+### Printed p. 343
 
 *(Running head: left "A. 1 A. 7 Va. 15"; centre "Ṛgvedasaṃhitā"; right 343.)*
 
@@ -9507,7 +9880,7 @@ The grammar of Rik 102.7 continues: *kṛṣṭiṣu* (root *kṛṣa vilekhane*
 
 > Strong as a thrice-twisted rope, you are the type of strength ; protector of men, that are more than able to sustain the three spheres, the three luminaries, and all this world of beings, Indra, who have from birth ever been without a rival.
 
-### Page 344 (PDF 364)
+### Printed p. 344
 
 *(Running head: left 344; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9525,7 +9898,7 @@ The grammar of Rik 102.7 continues: *kṛṣṭiṣu* (root *kṛṣa vilekhane*
 > *tisro bhūmīr dhārayan trīr uta dyūn trīṇi vratā vidathe antar eṣām |*
 > (*Ṛ. Saṃ.* 2-27-8)
 
-### Page 345 (PDF 365)
+### Printed p. 345
 
 *(Running head: left "A. 1 A. 7 Va. 15"; centre "Ṛgvedasaṃhitā"; right 345.)*
 
@@ -9551,7 +9924,7 @@ Grammar page, noted briefly. It begins with *triviṣṭidhātu* (*tridhā tripr
 
 ---
 
-### Page 346 (PDF 366)
+### Printed p. 346
 
 *(Running head: left 346; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9559,11 +9932,12 @@ Grammar page, noted briefly. It begins with *triviṣṭidhātu* (*tridhā tripr
 
 Grammar page, noted briefly. The grammar of Rik 102.8 continues: *triviṣṭidhātu* (concluded: 'a rope made fast by joining [strands] is exceedingly firm; taking over from it the quality of firmness, it shows by *lakṣaṇā* ["transference of sense"] the firm counterpart'); *pratimānam* (*pratimīyate iti pratimānam*; root *māṅ māne*; *lyuṭ*; *ana* for *yu* by *yuvoranākau* [Pā. Sū. 6-1-193 as read]; by *liti* [Pā. Sū. 6-2-139 as read] the syllable before the affix is acute; since the first member is a preverb, the accent of the last member of the compound by *gatikārakopapadāt kṛt*); *tisraḥ* (the word *tri*; in the feminine, *śas* following, *tisṛ* by *tricaturoḥ striyāṃ tisṛcatasṛ* [Pā. Sū. 7-2-99 as read]; this is prescribed as acute on the last syllable; *ṛ* → *r* by *ācirutiḥ…* [as printed, i.e. *iko yaṇaci*; Pā. Sū. 6-1-77?, ?]; the *yaṇ*-substitution for an acute vowel [*udāttasthāne*], the following unaccented ending being *halpūrva*, the ending is acute by *udāttayaṇo hal pūrvāt* [Pā. Sū. 6-1-174 as read]); *rocanā* (*rocanāni*; in the neuter plural, loss of the *i* by *śeś chandasi bahulam* [Pā. Sū. 6-1-70 as read]); *vavakṣitha* (root *vaha prāpaṇe*; *san* in the sense of wishing by *dhātoḥ karmaṇaḥ samānakartṛkād icchāyāṃ vā* [Pā. Sū. 3-1-7 as read]; *ḍh* → *ḍ*… *hoḍhaḥ* [as printed], *k* for the *h* of the root, with *ṣ* by *ṣaḍhoḥ kaḥ si* [Pā. Sū. 8-2-41 as read]; *ṣ* by *ādeśapratyayayoḥ* [Pā. Sū. 8-3-59 as read]; doubling of the root by *sanyaṅoḥ* [Pā. Sū. 6-1-9 as read]; because of the Veda, no *i* in the reduplicative by *sanyataḥ* [Pā. Sū. 7-4-79 as read]; the *san*-ending form takes the name of a root by *sanādyantā dhātavaḥ*; *liṭ* in the sense of the present by *chandasi luṅlaṅliṭaḥ* [Pā. Sū. 3-4-6 as read]; the *ām* of *kāspratyayād āmamantre liṭi* [Pā. Sū. 3-1-35 as read] is not made, since the rule is prohibited for a mantra and, by *anabhyāsasya*… [a statement as read, ?] the doubling does not arise again; second person singular, *thal* for *sip* by *parasmaipadānāṃ ṇalatususthalthusaṇalvamāḥ* [Pā. Sū. 3-4-82 as read]; *iṭ* by *ārdhadhātukasyeḍ valādeḥ* [Pā. Sū. 7-2-35 as read]; *nighāta*); *aśatruḥ* (*na vidyate śatruḥ yasya saḥ aśatruḥ*; the accent of the last member by *nañsubhyām* [Pā. Sū. 6-2-172 as read]). The Rik is closed with *‖ 8 ‖* and a printed ornament.
 
-### Page 347 (PDF 367)
+### Printed p. 347
 
 *(Running head: left "A. 1 A. 7 Va. 15"; centre "Ṛgvedasaṃhitā"; right 347.)*
 
-## Rik 102.9 — printed pp. 347–350
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.9)**
 
@@ -9584,7 +9958,7 @@ Grammar page, noted briefly. The grammar of Rik 102.8 continues: *triviṣṭidh
 > हे इन्द्र देवेषु प्रथमं श्रेष्ठं त्वां हवामहे । योगार्थमाह्वयामहे । तथा त्वं पृतनासु संग्रामेषु सासहिर्बभूथ । शत्रूणामभिभविताासि । उत्तरार्धः परोक्षकृतः । स इन्द्रो नोऽस्माकं कारुं स्तुतीनां कर्तारमुपमन्युमुपमन्तारं सर्वज्ञमुद्भिदं शत्रूणामुद्भेत्तारमिममेवंगुणविशिष्टं पुत्रं कृणोतु । करोतु । अपि च प्रसवे युद्धोत्पत्तावस्मदीयं रथं पुरोऽस्मभ्यो रथेभ्यः पुरतो वर्तमानं करोतु । यद्वा । कारुमित्यादीनि रथविशेषणानि । कारुं युद्धस्य कर्तारमुपमन्युमुपगतेन प्राप्तेन मन्युना क्रोधेन युक्तमुद्भिदं मार्गेऽवस्थितानां वृक्षादीनामुद्भेत्तारमतिवेगेन भङ्क्तारं ॥ बभूथ । बभूथातत्नथ जगृम्भ ववर्थेति निगम इति निपातनादिडभावः । स इमं । सोऽचि
 > *he indra deveṣu prathamaṃ śreṣṭhaṃ tvāṃ havāmahe | yogārtham āhvayāmahe | tathā tvaṃ pṛtanāsu saṃgrāmeṣu sāsahir babhūtha | śatrūṇām abhibhavitāsi | uttarārdhaḥ parokṣakṛtaḥ | sa indro no 'smākaṃ kāruṃ stutīnāṃ kartāram upamanyum upamantāraṃ sarvajñam udbhidaṃ śatrūṇām udbhettāram imam evaṃguṇaviśiṣṭaṃ putraṃ kṛṇotu | karotu | api ca prasave yuddhotpattāv asmadīyaṃ rathaṃ puro 'smabhyo rathebhyaḥ purato vartamānaṃ karotu | yadvā | kārum ity ādīni rathaviśeṣaṇāni | kāruṃ yuddhasya kartāram upamanyum upagatena prāptena manyunā krodhena yuktam udbhidaṃ mārge 'vasthitānāṃ vṛkṣādīnām udbhettāram ativegena bhaṅktāraṃ ‖ babhūtha | babhūthātatnatha jagṛmbha vavartheti nigama iti nipātanād iḍabhāvaḥ | sa imam | so 'ci* *(the line continues on p. 348)*
 
-### Page 348 (PDF 368)
+### Printed p. 348
 
 *(Running head: left 348; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9613,7 +9987,7 @@ Grammar page, noted briefly. The grammar of Rik 102.8 continues: *triviṣṭidh
 
 *Pṛtanāsu* — *saṃgrāmeṣu*: since *raṇaḥ, vivāk* and the like, the forty-four names of battle, include the word *pṛtanā*, *pṛtanāsu* means 'in battles' (*Ni.* 3-9)."
 
-### Page 349 (PDF 369)
+### Printed p. 349
 
 *(Running head: left "A. 1 A. 7 Va. 15"; centre "Ṛgvedasaṃhitā"; right 349.)*
 
@@ -9642,7 +10016,7 @@ Grammar page, noted briefly. It begins with *havāmahe* (root *hveñ spardhāyā
 
 ---
 
-### Page 350 (PDF 370)
+### Printed p. 350
 
 *(Running head: left 350; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9650,7 +10024,8 @@ Grammar page, noted briefly. It begins with *havāmahe* (root *hveñ spardhāyā
 
 Grammar page, noted briefly. The grammar of Rik 102.9 continues: *babhūtha* (root *bhū sattāyām*; *liṭ*, second person singular; by the statement *babhūthātatnthajagṛmbhavavartheti nigame* [Pā. Sū. 7-2-64 as read], the form being fixed by *nipātana*, the augment *iṭ* does not come in the Veda; at the end of the verb, *nighāta*); *sasahiḥ* (root *ṣaha marṣaṇe*; *ki* by *ādṛgamahana…* [Pā. Sū. 3-2-171 as read], by the force of the word *ca*; because *liṭ* is meant, doubling; *halādiśeṣa*; lengthening of the reduplicative by *anyeṣām api dṛśyate* [Pā. Sū. 6-3-137 as read]; final acute by the affix); *sem̐* (*sa imam*; loss of the *su* of *saḥ* by *so 'ci lope cet pādapūraṇam* [Pā. Sū. 6-1-134 as read], since it completes the foot); *kārum* (root *ḍukṛñ karaṇe*; *uṇ* by *kṛvāpājimisvadisādhyaśūbhya uṇ* [Uṇ. Sū. 1-134 as read]; *vṛddhi* of the root's *ṛ* because of it; final acute by the affix); *prasave* (root *ṣūṅ prāṇiprasave*; *ap* by *ṛdor ap* [Pā. Sū. 3-3-57 as read]; *guṇa* by *sārvadhātukārdhadhātukayoḥ* [Pā. Sū. 7-3-84 as read]; *av*-substitution; in a compound with the preverb, the accent of the last member by *thāthaghañktājabitrāṇām* [Pā. Sū. 6-2-144 as read]; locative singular). The Rik is closed with *‖ 9 ‖* and a printed ornament.
 
-## Rik 102.10 — printed pp. 350–353
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.10)**
 
@@ -9659,7 +10034,7 @@ Grammar page, noted briefly. The grammar of Rik 102.9 continues: *babhūtha* (ro
 
 *tvaṃ jigetha na dhanā rurodhithārbheṣv ājā maghavan mahatsu ca | tvām ugram avase saṃ śiśīmasy athā na indra havaneṣu codaya ‖ 10 ‖*
 
-### Page 351 (PDF 371)
+### Printed p. 351
 
 *(Running head: left "A. 1 A. 7 Va. 15"; centre "Ṛgvedasaṃhitā"; right 351.)*
 
@@ -9685,7 +10060,7 @@ Grammar page, noted briefly. The grammar of Rik 102.9 continues: *babhūtha* (ro
 
 "*indra* — O Indra; *tvaṃ* — you; *jigetha* — conquer (enemies); *dhanā* — the riches taken by enemies; *na rurodhitha* — you do not withhold (you distribute to all your devotees); *maghavan* — O Indra, endowed with wealth; *arbheṣu ājā* — in small battles; *mahatsu ca* — and in great battles; *avase* — for (our) protection; *ugraṃ* — of fierce strength; *tvāṃ* — you; *saṃ śiśīmasi* — (by praises) we make sharp (make you well pleased); *atha* — afterwards; *indra* — O Indra; *havaneṣu* — when (for battle) we call; *naḥ* — us; *codaya* — urge on."
 
-### Page 352 (PDF 372)
+### Printed p. 352
 
 *(Running head: left 352; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
@@ -9715,7 +10090,7 @@ Some are of the opinion that the seer made this praise to pray to Indra to obtai
 
 Grammar page, noted briefly. It treats: *jigetha* (root *ji jaye*; *liṭ*, second person singular; *thal* for *sip* by *parasmaipadānāṃ ṇalatususthalthusaṇalvamāḥ* [Pā. Sū. 3-4-82 as read]; by *kṛsṛbhṛvṛstudrusruśruvo liṭi* [Pā. Sū. 7-2-13 as read] the *iṭ* is fixed [as printed: *iṇ-niṣedha*…]; though it would come, by *acas tāsvat thalo nityam anito* [Pā. Sū. 7-2-61 as read] the *iṭ* is prohibited, for the root ends in a vowel)" *(the grammar continues on the next page)*
 
-### Page 353 (PDF 373)
+### Printed p. 353
 
 *(Running head: left "A. 1 A. 7 Va. 15"; centre "Ṛgvedasaṃhitā"; right 353. A printer's signature "23 · VOLUME 8" stands at the foot.)*
 
@@ -9723,11 +10098,12 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 
 ---
 
-### Page 354 (PDF 374)
+### Printed p. 354
 
 *(Running head: left 354; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 102".)*
 
-## Rik 102.11 — printed pp. 354–355 *(the last Rik of Sūkta 102; Triṣṭubh)*
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 102.11)**
 
@@ -9754,7 +10130,7 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 
 "*viśvāhā* — at all times; *naḥ* — for us; *indraḥ* — Indra; *adhivaktā* — one who speaks words of partisanship; *astu* — may he be (and we also); *aparihvṛtāḥ* — leaving the crooked path (staying on the straight path); *vājam* — (abundant) food; *sanuyāma* — may we enjoy; *naḥ* — our; *tat* — that prayed-for desired object; *mitraḥ* — Mitra; *varuṇaḥ* — and Varuṇa; *aditiḥ* — Aditi; *sindhuḥ* — the deity presiding over the sea; *pṛthivī* — the earth; *uta* — and; *dyauḥ* — the heavenly world also; *māmahantām* — may they guard."
 
-### Page 355 (PDF 375)
+### Printed p. 355
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 355.)*
 
@@ -9776,7 +10152,7 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 
 *(Printed line, centred:)* **ನೂರ ಎರಡನೇ ಸೂಕ್ತ ಸಮಾಪ್ತವು** — *nūra eraḍane sūkta samāptavu*, "The hundred-and-second Sūkta is ended."
 
-## Sūkta 103
+## Sūkta 103 (Maṇḍala 1)
 
 **ನೂರಮೂರನೆಯ ಸೂಕ್ತವು** — *nūramūraneya sūktavu*, "the hundred-and-third Sūkta" *(Kannada heading)*
 
@@ -9789,7 +10165,7 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 
 *(A rule of dashes follows.)*
 
-### Page 356 (PDF 376)
+### Printed p. 356
 
 *(Running head: left 356; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -9810,7 +10186,8 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 - देवता — इन्द्रः — *Deity: Indra.*
 - छन्दः — त्रिष्टुप् — *Metre: Triṣṭubh.*
 
-## Rik 103.1 — printed pp. 356–362
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 103.1)**
 
@@ -9819,7 +10196,7 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 
 *tat ta indriyaṃ paramaṃ parācair adhārayanta kavayaḥ puredam | kṣamed am anyad divy anyad asya sam ī pṛcyate samaneva ketuḥ ‖ 1 ‖*
 
-### Page 357 (PDF 377)
+### Printed p. 357
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 357.)*
 
@@ -9847,7 +10224,7 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 
 ---
 
-### Page 358 (PDF 378)
+### Printed p. 358
 
 *(Running head: left 358; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -9875,7 +10252,7 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 > *māntarāṃ bhujam ā rīriṣo naḥ śraddhitaṃ te mahata indriyāya |*
 > (*Ṛ. Saṃ.* 1-104-6)
 
-### Page 359 (PDF 379)
+### Printed p. 359
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 359.)*
 
@@ -9931,7 +10308,7 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 > *anu te dāyi maha indriyāya satrā te viśvam anu vṛtrahatye |*
 > (*Ṛ. Saṃ.* 6-25-8)
 
-### Page 360 (PDF 380)
+### Printed p. 360
 
 *(Running head: left 360; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -9959,7 +10336,7 @@ The grammar of Rik 102.10 continues: *jigetha* (continued: because the root ends
 
 *Kṣamed am anyad divy anyat* — *idam agnyākhyaṃ jyotiḥ kṣamā bhūmau vartate* | *anyad asyaikaṃ sūryākhyaṃ dyuloke*: the fire-like light of Indra on earth, and the sun-like light in the mid-air, spreading" *(the sentence continues on the next page)*
 
-### Page 361 (PDF 381)
+### Printed p. 361
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 361.)*
 
@@ -9987,7 +10364,7 @@ Grammar pages, noted briefly. They treat: *indriyam* (*indrasya liṅgaṃ balam
 
 ---
 
-### Page 362 (PDF 382)
+### Printed p. 362
 
 *(Running head: left 362; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -9995,7 +10372,8 @@ Grammar pages, noted briefly. They treat: *indriyam* (*indrasya liṅgaṃ balam
 
 Grammar page, noted briefly. The grammar of Rik 103.1 concludes: *kṣamā* (the locative ending, following, is dropped by *supāṃ suluk…* [Pā. Sū. 7-1-39 as read]); *divi* (the ending acute by *ūḍidaṃpadādi…* [Pā. Sū. 6-1-171 as read]); *īm* (in the Saṃhitā, Vedic loss of the other *m*); *samaneva* (root *ṣama ṣṭama avaiklavye*; *yuc* by *anyebhyo 'pi dṛśyate* [Pā. Sū. 3-3-130 as read]; *ana* for *yu* by *yuvoranākau* [Pā. Sū. 7-2-1 as read]; *s* for the initial *ṣ* of the root; the locative ending following, replaced by *ā* by *supāṃ suluk…*; the form *samanā*; *samanā iva* — *samaneva*; the loss of the ending [of the first member] before *iva* and the accent of the first member by *ivena vibhaktyalopaḥ pūrvapadaprakṛtisvaratvaṃ ca* [vārttika, as read], so the compound). The Rik is closed with *‖ 1 ‖* and a rule of dashes.
 
-## Rik 103.2 — printed pp. 362–368
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 103.2)**
 
@@ -10009,7 +10387,7 @@ Grammar page, noted briefly. The grammar of Rik 103.1 concludes: *kṣamā* (the
 > सः । धारयत् । पृथिवीम् । पप्रथत् । च । वज्रेण । हत्वा । निः । अपः । ससर्ज ।
 > *[the Pada continues on p. 363]*
 
-### Page 363 (PDF 383)
+### Printed p. 363
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 363.)*
 
@@ -10034,7 +10412,7 @@ Grammar page, noted briefly. The grammar of Rik 103.1 concludes: *kṣamā* (the
 
 "Indra raised up the earth, which was oppressed by Asuras, saved it from harm, and made the earth spread widely. Killing Vṛtra and the rest with the thunderbolt, he let out the rain-waters and the like from the clouds. He struck, with the thunderbolt, the cloud in the mid-air. He split the Asura named Rauhiṇa. Indra, endowed with wealth, by his battle deeds killed Vṛtra the Asura, who was deprived of arms."
 
-### Page 364 (PDF 384)
+### Printed p. 364
 
 *(Running head: left 364; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10062,7 +10440,7 @@ Grammar page, noted briefly. The grammar of Rik 103.1 concludes: *kṣamā* (the
 
 "— in explaining the derivation of the word *ahi*, gives the meaning 'cloud' and says *āhanti ayanāt* (*Ni.* 2-17): 'since it moves in the mid-air, the cloud has the name *ahi*'. Here too Sāyaṇa has said *antarikṣe vartamānaṃ meghaṃ*: 'the cloud that is in the mid-air'. And"
 
-### Page 365 (PDF 385)
+### Printed p. 365
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 365.)*
 
@@ -10092,7 +10470,7 @@ Grammar page, noted briefly. The grammar of Rik 103.1 concludes: *kṣamā* (the
 
 ---
 
-### Page 366 (PDF 386)
+### Printed p. 366
 
 *(Running head: left 366; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10124,7 +10502,7 @@ Grammar page, noted briefly. The grammar of Rik 103.1 concludes: *kṣamā* (the
 
 "— since Viṣṇu is *makha*, and Indra is *makhavān*, 'one who has Makha', it is explained in the Śatapatha Brāhmaṇa that the gods, being fond of the indirect, call him *maghavān*."
 
-### Page 367 (PDF 387)
+### Printed p. 367
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 367.)*
 
@@ -10138,13 +10516,14 @@ Grammar page, noted briefly. The grammar of Rik 103.1 concludes: *kṣamā* (the
 
 Grammar pages, noted briefly. They treat: *dhārayat* (root *dhṛṅ avasthāne*; after the *ṇic*-ended form, *laṅ*, third person singular; the augment *aṭ* does not come, by *bahulaṃ chandasy māṅyoge 'pi* [Pā. Sū. 6-4-75 as read]; *nighāta* at the end of the verb); *pṛthivīm* (the word *pṛthivī* ends in the affix *ṅīṣ*, so acute on the last syllable; with *am*, by *ami pūrvaḥ* [Pā. Sū. 6-1-107 as read] the single substitute prior form; the substitute is acute by *udāttenodāttaḥ* [Pā. Sū. 8-2-5 as read]); *paprathat* (*pṛthuṃ karoti prathayati*; *ṇic* by the vārttika *tatkaroti tadācaṣṭe*; by the statement *nāniṣṭhavatvātipadikasya kāryam* [Pā. Sū. 6-4-153 vārttika 1, as read], the *iṣṭhan*-type rule on the *a*-ending stem applies even to the *ṇic*-ending form; then *ra ṛto halāder laghoḥ* [Pā. Sū. 6-4-161 as read] for the *ṛ*, *ra*; loss of *ṭi* by *ṭeḥ* [Pā. Sū. 6-4-143 as read]; no *guṇa* of the penult, since a *ṇic*-based [*sthānivadbhāva*] under *aci ñiṇiti…* [as read, ?]; the form *prathi*, called a root; *luṅ*, third person singular, *tip*; loss of *i* by *itaś ca*; *caṅ* by *ṇiśrisrubhyaḥ kartari caṅ* [Pā. Sū. 3-1-48 as read]; doubling of *caṅ*-root by *caṅi* [Pā. Sū. 6-1-11 as read]; *halādiśeṣa*; loss of *ṇi* by *ṇer aniṭi* [Pā. Sū. 6-4-57 as read]; the accent of the reduplicative's former part by *caṅy anyatarasyām* [Pā. Sū. 6-1-218 as read]; the question whether the *ṇi*-loss counts as present is answered by *na padāntadvirvacana…* [Pā. Sū. 1-1-58 as read] in respect of accent; here, though *pṛthivīm* is the preceding word, since it is in another sentence [*vākyāntaragata*], the *nighāta* does not come by *samānavākye nighātayuṣmadasmadādeśāḥ* [as read]); *sasarja* (root *sṛja visarge*; *liṭ*, third person singular; since a verb follows an indeclinable, the *nighāta*)" *(the grammar continues on the next page)*
 
-### Page 368 (PDF 388)
+### Printed p. 368
 
 *(Running head: left 368; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
 The grammar of Rik 103.2 concludes: *apaḥ* (the word *ap*; accusative plural; the ending acute by *ūḍidaṃpadādi…* [Pā. Sū. 6-1-171 as read]); *ahan* (root *han hiṃsāgatyoḥ*; *laṅ*, third person singular; since it stands at the beginning of the foot no *nighāta*; the augment *aṭ* being acute, the word is acute on the first syllable); *abhinat* (root *bhidir vidāraṇe*; *laṅ*, third person singular; though *ahim* before it precedes a finite verb [*atiṅanta*], since it belongs to another sentence the *nighāta* does not come; acute on the first syllable); *vyaṃsam* (*vigataḥ aṃśaḥ yasya saḥ vyaṃsaḥ*, a *bahuvrīhi*; the accent of the first member by *bahuvrīhau prakṛtyā pūrvapadam* [Pā. Sū. 6-2-1 as read]; *yaṇ* for *i* of *vi* before the vowel; since *yaṇ* has come in the place of an acute, the following unaccented vowel receives the *svarita* by *udāttasvaritayor yaṇaḥ svaritaḥ* [Pā. Sū. 8-2-4 as read]). The Rik is closed with *‖ 2 ‖* and a rule of dashes.
 
-## Rik 103.3 — printed pp. 368–373
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 103.3)**
 
@@ -10160,7 +10539,7 @@ The grammar of Rik 103.2 concludes: *apaḥ* (the word *ap*; accusative plural; 
 
 *saḥ | jātū-bharmā | śrat-dadhānaḥ | ojaḥ | puraḥ | vi-bhindan | acarat | vi | dāsīḥ | vidvān | vajrin | dasyave | hetim | asya | āryam | sahaḥ | vardhaya | dyumnam | indra ‖ 3 ‖*
 
-### Page 369 (PDF 389)
+### Printed p. 369
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 369. A printer's signature "24 · VOLUME 8" stands at the foot.)*
 
@@ -10181,7 +10560,7 @@ The grammar of Rik 103.2 concludes: *apaḥ* (the word *ap*; accusative plural; 
 
 ---
 
-### Page 370 (PDF 390)
+### Printed p. 370
 
 *(Running head: left 370; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10209,7 +10588,7 @@ The grammar of Rik 103.2 concludes: *apaḥ* (the word *ap*; accusative plural; 
 
 "— in this Ṛk, as he gives for the word *bharman* the sense *bharaṇa*, here also if *bharaṇa* is given, then the sense becomes 'protector, nourisher of all born creatures'. And *jātu*, the word, may also mean *sarvadā*, 'always'."
 
-### Page 371 (PDF 391)
+### Printed p. 371
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 371.)*
 
@@ -10233,7 +10612,7 @@ The grammar of Rik 103.2 concludes: *apaḥ* (the word *ap*; accusative plural; 
 
 "— in Ṛks like these Indra is praised: as soon as he was born, he showed his capacity and sought out his enemies with a weapon in his hand. By showing these ideas in the present Ṛk, Indra's self-confidence and his firm trust in his own capacity are made known. [The Ṛk] praises his self-reliance, that, however hard the enemy that confronts him, his strength is never in vain and can destroy the enemy completely."
 
-### Page 372 (PDF 392)
+### Printed p. 372
 
 *(Running head: left 372; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10253,13 +10632,14 @@ The grammar of Rik 103.2 concludes: *apaḥ* (the word *ap*; accusative plural; 
 
 Grammar pages, noted briefly. They treat: *jātobharmā* (root *janī prādurbhāve*; *ḍa* by *anyeṣv api dṛśyate* [Pā. Sū. 3-2-101], the word *dṛśi* in that sūtra being used to override all qualifications [*viśeṣaṇa*], so that the affix *ḍa* comes after the bare root; by the force of its being *ḍit*, loss of the *ṭi*-part of the root; the form *ja*; *jān turvati iti jātuḥ* — 'one who destroys those who are born'; root *turvī hiṃsāyām*; *kvip* by *kvip ca* [Pā. Sū. 3-2-76]; since *kvip* follows, loss of the *v* of the root by *rālopaḥ* [Pā. Sū. 6-4-21]; the form *jātūr*; *bhriyate iti bharma*; *manin* by *anyebhyo 'pi dṛśyante*; *jātoḥ bharma yasya saḥ jātobharmā*; in the Veda the loss of the *r*; in the *bahuvrīhi*, by *bahuvrīhau prakṛtyā pūrvapadam* [Pā. Sū. 6-2-1] the accent of the first member; or, by another view, with the root *janī*, *kta* by *niṣṭhā* [Pā. Sū. 3-2-102], *ā* for the nasal by *janasanakhanāṃ sanjhaloḥ* [Pā. Sū. 6-4-42 as read]; *jātaṃ sarvaṃ bharma bhartavyaṃ yena* — 'by whom everything born is to be borne'; in the *bahuvrīhi* the first member keeps its accent as before; by letter-interchange *ū* in place of *a* in the Veda)" *(the grammar continues on the next page)*
 
-### Page 373 (PDF 393)
+### Printed p. 373
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 373.)*
 
 The grammar of Rik 103.3 concludes: *acarat* (root *cara gatibhakṣaṇayoḥ*; *laṅ*, third person singular; since the verb is preceded by an indeclinable [*vi*]… the *nighāta*; the augment *aṭ* acute); *vidvān* (root *vida jñāne*; *śatṛ* for *laṭ*, replaced by *vasu* by *vido laṭo vā* [Pā. Sū. 3-4-83 as read — print gives *videḥ śaturvasuḥ*, Pā. Sū. 7-1-36 as read, ?]; *num* because the affix is *ugit* in the nominative singular); *dasyave* (root *dasu upakṣaye*; *yu* by *yajimanśundhidasijanibhyo yuḥ* [Uṇ. Sū. 3-300 as read]; the word *dasyu*; acute on the first syllable by *vṛṣādīnāṃ ca* [Pā. Sū. 6-1-203 as read]); *vardhaya* (root *vṛdhu vṛddhau*; since the causative sense is shown, *ṇic* by *hetumati ca* [Pā. Sū. 3-1-26 as read]; guṇa of the short penult by *pugantalaghūpadhasya ca* [Pā. Sū. 7-3-86 as read]; after the *ṇic*-ended form, *loṭ*, second person singular, *sip*, *hi* for it; *śap*; *guṇa* of *ṇic*; *ay*-substitution; loss of *hi* by *ato heḥ* [Pā. Sū. 6-4-105 as read]; *nighāta* at the end of the verb). The Rik is closed with *‖ 3 ‖* and a printed ornament.
 
-## Rik 103.4 — printed pp. 373–378
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 103.4)**
 
@@ -10272,7 +10652,7 @@ The grammar of Rik 103.3 concludes: *acarat* (root *cara gatibhakṣaṇayoḥ*;
 
 ---
 
-### Page 374 (PDF 394)
+### Printed p. 374
 
 *(Running head: left 374; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10298,7 +10678,7 @@ The grammar of Rik 103.3 concludes: *acarat* (root *cara gatibhakṣaṇayoḥ*;
 
 "*kīrtenyam* — the power fit to be praised; *bibhrat* — [Indra,] who has it; *maghavā* — Indra, endowed with wealth; *nāma* — the name (known among all enemies); *tat* — that (Indra's) strength; *ūcuṣe* — to the sacrificer who praises; *mānuṣā* — pertaining to men; *imā yugāni* — these ages, now visible, the *kṛta*, *tretā* and the rest (he brings about, causes to be); *dasyuhatyāya* — for the killing of the Dasyus, Vṛtra and the rest; *upaprayan* — (setting out to attack them); *vajrī* — the one who holds the thunderbolt; *sūnuḥ* — the one who drives enemies away;" *(continues on the next page)*
 
-### Page 375 (PDF 395)
+### Printed p. 375
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 375.)*
 
@@ -10324,7 +10704,7 @@ The grammar of Rik 103.3 concludes: *acarat* (root *cara gatibhakṣaṇayoḥ*;
 > *yugaśabdaḥ kālavacanaḥ | sarvatra cātra saptamyarthe prathamā | manuṣyāṇāṃ sambandhiṣu stotreṣu paurṇamāsyamāvāsyādiṣu yāgakāleṣu | kīrtenyam ātmīyaṃ nāma* *(the sentence continues on p. 376)*
 > (Skandasvāmin, as read; the passage runs over the page break)
 
-### Page 376 (PDF 396)
+### Printed p. 376
 
 *(Running head: left 376; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10365,7 +10745,7 @@ The grammar of Rik 103.3 concludes: *acarat* (root *cara gatibhakṣaṇayoḥ*;
 
 "— in these Ṛks, *upakramamāṇāḥ* means those who begin. In the Ṛk at hand alone it means 'one who, beginning the attack on enemies, falls upon the enemies without break'."
 
-### Page 377 (PDF 397)
+### Printed p. 377
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 377.)*
 
@@ -10383,7 +10763,7 @@ Grammar page, noted briefly. It treats: *ūcuṣe* (root *brūñ vyaktāyāṃ v
 
 ---
 
-### Page 378 (PDF 398)
+### Printed p. 378
 
 *(Running head: left 378; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10391,7 +10771,8 @@ Grammar page, noted briefly. It treats: *ūcuṣe* (root *brūñ vyaktāyāṃ v
 
 Grammar page, noted briefly. The grammar of Rik 103.4 concludes: *bibhrat* (continued: since *śatṛ* follows a reduplicated stem, the augment *num* does not come, by *nābhyastād āc chatuḥ* [Pā. Sū. 7-1-78 as read, *nābhyastācchatuḥ*]; acute on the first syllable by *abhyastānām ādiḥ* [Pā. Sū. 6-1-189 as read]); *upaprayan* (root *iṇ gatau*; *śatṛ* in the sense of the present; *yaṇ* for the root by *iko yaṇaci* [Pā. Sū. 6-4-81 as read]; the accent of the affix remains; since the verb is accented [*tiṅ*…] by *tiṅ codāttavati* [Pā. Sū. 8-1-81 as read], the preverb receives the *nighāta*; in a compound with a preverb, the accent of the last member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139 as read]); *dadhe* (root *ḍudhāñ dhāraṇapoṣaṇayoḥ*; *liṭ*, third person singular; since *yat* is related to it, the *nighāta* does not come; final acute by the affix). The Rik is closed with *‖ 4 ‖* and a printed ornament.
 
-## Rik 103.5 — printed pp. 378–383
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 103.5)**
 
@@ -10407,7 +10788,7 @@ Grammar page, noted briefly. The grammar of Rik 103.4 concludes: *bibhrat* (cont
 
 *tat | asya | idam | paśyata | bhūri | puṣṭam | śrat | indrasya | dhattana | vīryāya | saḥ | gāḥ | avindat | saḥ | avindat | aśvān | saḥ | oṣadhīḥ | saḥ | apaḥ | saḥ | vanāni ‖ 5 ‖*
 
-### Page 379 (PDF 399)
+### Printed p. 379
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 379.)*
 
@@ -10430,7 +10811,7 @@ Grammar page, noted briefly. The grammar of Rik 103.4 concludes: *bibhrat* (cont
 
 "O priests and sacrificers! Behold the grown, extensive, well-known prowess of this Indra. Keep confidence in that prowess. By that same prowess Indra regained and made his own the cows carried off by the Paṇis; he also obtained the horses; and by that same prowess he obtained the plants and roots and the like, the rain-waters and the like, and valuable wealth."
 
-### Page 380 (PDF 400)
+### Printed p. 380
 
 *(Running head: left 380; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10464,7 +10845,7 @@ The word *vana* is read among the names of ray (*raśmi*, *kiraṇa*) (*Ni.* 2-1
 
 "— in this Ṛk, *vanāni* means 'trees'; and —"
 
-### Page 381 (PDF 401)
+### Printed p. 381
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 381.)*
 
@@ -10512,7 +10893,7 @@ Grammar page, noted briefly; it is printed on the next page (p. 382).
 
 ---
 
-### Page 382 (PDF 402)
+### Printed p. 382
 
 *(Running head: left 382; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10535,13 +10916,14 @@ Grammar page, noted briefly; it is printed on the next page (p. 382).
 
 Grammar page, noted briefly. They treat: *paśyata* (root *dṛśir prekṣaṇe*; *loṭ*, second person plural; *ta* by *loṭo laṅvat* [Pā. Sū. 3-4-85] and *tasthasthamipāṃ tāṃtaṃtāmaḥ* [Pā. Sū. 3-4-101]; *śap*; *paśya* substituted for the root by *pāghrādhmāsthāmnādāṇdṛśyartiśadasadām…* [Pā. Sū. 6-3-68; *nighāta*); *puṣṭam* (root *puṣa puṣṭau*; *kta* by *niṣṭhā* [Pā. Sū. 3-2-102]; *ṭ* for the *t* of the affix by the *ṣṭutva* rule; final acute by the affix); *dhattana* (root *ḍudhāñ dhāraṇapoṣaṇayoḥ*; *loṭ*, second person plural; *ta*; *tana* for it by *taptanaptanathanāś ca* [Pā. Sū. 7-1-45]; *śluḥ*, hence doubling of the root; *nighāta*); *vīryāya* (*vīrasya bhāvaḥ vīryam*; *yat* by *yat*…; loss of the *a* by *yasyeti ca*; *svarita* by *tit svaritam* [Pā. Sū. 6-1-185]; dative singular); *gāḥ* (root *gamḷ gatau*; *ḍo* by *gamer ḍoḥ*; since *ḍit*, loss of the *ṭi*-part; the word *go*; *śas* following; *ā* for the *au*-/*o* by *auto 'mśasoḥ* [Pā. Sū. 6-1-93]; *s* → *ru* → visarga); *avindat* (root *vidḷ lābhe*; *laṅ*, third person singular, *tip*; loss of the *i* by *itaś ca* [Pā. Sū. 3-4-100]; *śa* by *tudādibhyaḥ śaḥ* [Pā. Sū. 3-1-77]; *num* by *śe muciādīnām* [Pā. Sū. 6-1-59 after the root's last vowel" *(the grammar continues on the next page)*
 
-### Page 383 (PDF 403)
+### Printed p. 383
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 383.)*
 
 "— *mid acontyāt paraḥ* [Pā. Sū. 1-1-47 as read]; the anusvāra for the *n* by the rule of the final; the form *avindat*; *nighāta*); *apaḥ* (the word *ap*; accusative plural; the ending acute by *ūḍidaṃpadādi…* [Pā. Sū. 6-1-171 as read]). The Rik is closed with *‖ 5 ‖* and a rule of dashes.
 
-## Rik 103.6 — printed pp. 383–386
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 103.6)**
 
@@ -10557,7 +10939,7 @@ Grammar page, noted briefly. They treat: *paśyata* (root *dṛśir prekṣaṇe
 
 *bhūri-karmaṇe | vṛṣabhāya | vṛṣṇe | satya-śuṣmāya | sunavāma | somam | yaḥ | ā-dṛtya | paripanthī-iva | śūraḥ | ayajvanaḥ | vi-bhajan | eti | vedaḥ ‖ 6 ‖*
 
-### Page 384 (PDF 404)
+### Printed p. 384
 
 *(Running head: left 384; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10584,7 +10966,7 @@ Grammar page, noted briefly. They treat: *paśyata* (root *dṛśir prekṣaṇe
 
 > We offer the Soma libation to him who is the performer of many exploits, the best (of the gods), the showerer (of benefits), the possessor of true strength, the hero who, holding respect for wealth, takes it from him who performs no sacrifice like a foot-pad (from a traveller), and proceeds (to give it) to the sacrificer.
 
-### Page 385 (PDF 405)
+### Printed p. 385
 
 *(Running head: left "A. 1 A. 7 Va. 16"; centre "Ṛgvedasaṃhitā"; right 385. A printer's signature "25 · VOLUME 8" stands at the foot.)*
 
@@ -10606,7 +10988,7 @@ Grammar page, noted briefly. It treats: *bhūrikarmaṇe* (*bhūri karma yasya s
 
 ---
 
-### Page 386 (PDF 406)
+### Printed p. 386
 
 *(Running head: left 386; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10614,7 +10996,8 @@ Grammar page, noted briefly. It treats: *bhūrikarmaṇe* (*bhūri karma yasya s
 
 Grammar page, noted briefly. The grammar of Rik 103.6 concludes: *ādṛtya* (root *dṛṅ ādare*; *ktvā* by *samānakartṛkayoḥ pūrvakāle* [Pā. Sū. 3-4-21 as read]; as the compound is formed with the preverb *ā*, *lyap* for it by *samāse 'nañpūrve ktvo lyap* [Pā. Sū. 7-1-37 as read]; by *sthānivadādeśo 'nalvidhau* [Pā. Sū. 1-1-56 as read] it is treated as *kṛt*, so *tuk* by *hrasvasya piti kṛti tuk* [Pā. Sū. 6-1-71 as read]; as it ends in *kit* it is acute on the last syllable); *paripanthīva* (by *chandasi paripanthiparipariṇau paryavasthātari* [Pā. Sū. 5-2-89 as read], formed by *nipātana*, ending in the affix *ini*); *ayajvanaḥ* (*na yajvā ayajvā*, the negative *tatpuruṣa*; the accent of the *nañ* stem kept by *tatpuruṣe tulyārthatṛtīyā…* [Pā. Sū. 6-2-2 as read]); *eti* (root *iṇ gatau*, *adādi*; *laṭ*, third person singular, *tip*; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ* [Pā. Sū. 2-4-72 as read]; *guṇa* of the root by *sārvadhātukārdhadhātukayoḥ*; because *yaḥ* is related to it, no *nighāta* by *yadvṛttānnityam* [Pā. Sū. 8-1-66 as read]; since *tip* is *pit*, unaccented, the root's accent remains); *vedaḥ* (root *vidḷ lābhe*; *asun*; *guṇa* of the root vowel; the form *vedas*; acute on the first syllable by *ñnityādir nityam* [Pā. Sū. 6-1-197 as read]). The Rik is closed with *‖ 6 ‖* and a printed ornament.
 
-## Rik 103.7 — printed pp. 386–390
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 103.7)**
 
@@ -10623,7 +11006,7 @@ Grammar page, noted briefly. The grammar of Rik 103.6 concludes: *ādṛtya* (ro
 
 *tad indra preva vīryaṃ cakartha yat sasantaṃ vajreṇābodhayo 'him | anu tvā patnīr hṛṣitaṃ vayaś ca viśve devāso amadann anu tvā ‖ 7 ‖*
 
-### Page 387 (PDF 407)
+### Printed p. 387
 
 *(Running head: left "A. 1 A. 7 Va. 17"; centre "Ṛgvedasaṃhitā"; right 387.)*
 
@@ -10649,7 +11032,7 @@ Grammar page, noted briefly. The grammar of Rik 103.6 concludes: *ādṛtya* (ro
 
 "*indra* — O Indra; *sasantaṃ* — [who was] drunk with wanton pride; *ahiṃ* — Vṛtra; *vajreṇa* — with the thunderbolt; *yat* — by which prowess of yours; *abodhayaḥ* — [you] woke up (and then fought); *tat vīryaṃ* — that heroic deed of yours; *preva cakartha* — you made famous; *hṛṣitaṃ tvā* — you, who were gladdened (by the killing of Vṛtra); *anu* — following; *patnīḥ* — the wives of the gods; *amadan* — rejoiced; *vayaḥ ca* — the Maruts, whose nature is to move about; *viśve devāsaḥ* — (and) all the other gods; *tvā anu* — following you; (rejoiced)."
 
-### Page 388 (PDF 408)
+### Printed p. 388
 
 *(Running head: left 388; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10677,7 +11060,7 @@ Grammar page, noted briefly. The grammar of Rik 103.6 concludes: *ādṛtya* (ro
 
 "— since in Ṛks like these Vṛtra is described as lying asleep, and since in sūktas such as 1-32 the identity of Vṛtra and Ahi is stated, in this Ṛk too *ahi* must be taken as meaning Vṛtra, as Sāyaṇa says."
 
-### Page 389 (PDF 409)
+### Printed p. 389
 
 *(Running head: left "A. 1 A. 7 Va. 17"; centre "Ṛgvedasaṃhitā"; right 389.)*
 
@@ -10711,7 +11094,7 @@ Grammar page, noted briefly. It treats: *cakartha* (root *ḍukṛñ karaṇe*; 
 
 ---
 
-### Page 390 (PDF 410)
+### Printed p. 390
 
 *(Running head: left 390; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10719,7 +11102,8 @@ Grammar page, noted briefly. It treats: *cakartha* (root *ḍukṛñ karaṇe*; 
 
 Grammar page, noted briefly. The grammar of Rik 103.7 concludes: *abodhayaḥ* (root *budha avagamane*; after the *ṇic*-ended form, *laṅ*, second person singular, *sip*; the augment *aṭ* being acute, the word is acute on the first syllable; since *yat* is related to it, the *nighāta* is prevented by *yadvṛttānnityam* [Pā. Sū. 8-1-66 as read]); *patnīḥ* (*patyur no yajñasaṃyoge* [Pā. Sū. 4-1-33 as read], the affix *ṅīp*; *n* by that connection [*nuk*]; *jas* following the word *patnī*; the long vowel of the prior form by *vā chandasi* [Pā. Sū. 6-1-106 as read]); *hṛṣitam* (root *hṛṣu tuṣṭau*, *divādi*; *kta* by *niṣṭhā*; *iṭ* by *ārdhadhātukasyeḍ valādeḥ* [Pā. Sū. 7-2-35 as read]; acute on the last syllable); *devāsaḥ* (the word *deva*, with *jas* following; *asuk* by *ājjaser asuk* [Pā. Sū. 7-1-50 as read]); *amadan* (root *madī harṣe*, *divādi*; *laṅ*, third person plural, *jhi*; *anta* by *jho 'ntaḥ*; loss of *i* by *itaś ca*; *śap* instead of *śyan* by *vyatyayo bahulam* [Pā. Sū. 3-1-85 as read]; loss of the final consonant by *saṃyogāntasya lopaḥ*; *nighāta*). The Rik is closed with *‖ 7 ‖* and a rule of dashes.
 
-## Rik 103.8 — printed pp. 390–392 *(the last Rik of Sūkta 103)*
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 103.8)**
 
@@ -10728,7 +11112,7 @@ Grammar page, noted briefly. The grammar of Rik 103.7 concludes: *abodhayaḥ* (
 
 *śuṣṇaṃ pipruṃ kuyavaṃ vṛtram indra yadāvadhīr vi puraḥ śambarasya | tan no mitro varuṇo māmahantām aditiḥ sindhuḥ pṛthivī uta dyauḥ ‖ 8 ‖*
 
-### Page 391 (PDF 411)
+### Printed p. 391
 
 *(Running head: left "A. 1 A. 7 Va. 17"; centre "Ṛgvedasaṃhitā"; right 391.)*
 
@@ -10757,7 +11141,7 @@ Grammar page, noted briefly. The grammar of Rik 103.7 concludes: *abodhayaḥ* (
 
 "O Indra, when you killed Śuṣṇa, Pipru, Kuyava and Vṛtra, the Rākṣasas, you utterly destroyed also the cities of the Asura Śambara. Therefore may Mitra, Varuṇa, Aditi, the deity presiding over the sea, the earth and the deity of the heavenly world favour the desired objects that we have prayed for."
 
-### Page 392 (PDF 412)
+### Printed p. 392
 
 *(Running head: left 392; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 103".)*
 
@@ -10791,7 +11175,7 @@ Grammar page, noted briefly. The grammar of Rik 103.7 concludes: *abodhayaḥ* (
 > *dāsaṃ yac chuṣṇaṃ kuyavaṃ ny asmā arandhaya ārjuneyāya śikṣan |*
 > (*Ṛ. Saṃ.* 7-19-2)
 
-### Page 393 (PDF 413)
+### Printed p. 393
 
 *(Running head: left "A. 1 A. 7 Va. 17"; centre "Ṛgvedasaṃhitā"; right 393.)*
 
@@ -10816,7 +11200,7 @@ Grammar page, noted briefly. It treats: *śuṣṇam* (root *śuṣa śoṣaṇe
 
 ---
 
-### Page 394 (PDF 414)
+### Printed p. 394
 
 *(Running head: left 394; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104" [as the numeral reads: the head here already carries the next sūkta's number].)*
 
@@ -10826,7 +11210,7 @@ Grammar page, noted briefly. The grammar of Rik 103.8 concludes: *avadhīḥ* (r
 
 *(Printed line, centred:)* **ನೂರ ಮೂರನೆಯ ಸೂಕ್ತವು ಸಮಾಪ್ತಿಯಾದುದು** — *nūra mūraneya sūktavu samāptiyādudu*, "The hundred-and-third Sūkta is concluded." *(An ornament follows.)*
 
-## Sūkta 104
+## Sūkta 104 (Maṇḍala 1)
 
 **ನೂರನಾಲ್ಕನೆಯ ಸೂಕ್ತವು** — *nūranālkaneya sūktavu*, "the hundred-and-fourth Sūkta" *(Kannada heading)*
 
@@ -10841,7 +11225,7 @@ Grammar page, noted briefly. The grammar of Rik 103.8 concludes: *avadhīḥ* (r
 
 *(A rule of dashes follows.)*
 
-### Page 395 (PDF 415)
+### Printed p. 395
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 395.)*
 
@@ -10856,7 +11240,8 @@ Grammar page, noted briefly. The grammar of Rik 103.8 concludes: *avadhīḥ* (r
 - देवता — इन्द्रः — *Deity: Indra.*
 - छन्दः — त्रिष्टुप् — *Metre: Triṣṭubh.*
 
-## Rik 104.1 — printed pp. 395–400
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.1)**
 
@@ -10872,7 +11257,7 @@ Grammar page, noted briefly. The grammar of Rik 103.8 concludes: *avadhīḥ* (r
 
 *yoniḥ | te | indra | ni-sade | akāri | tam | ā | ni | sīda | svānaḥ | na | arvā | vi-mucya | vayaḥ | ava-sāya | aśvān | doṣā | vastoḥ | vahīyasaḥ | pra-pitve ‖ 1 ‖*
 
-### Page 396 (PDF 416)
+### Printed p. 396
 
 *(Running head: left 396; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -10895,7 +11280,7 @@ Grammar page, noted briefly. The grammar of Rik 103.8 concludes: *avadhīḥ* (r
 
 "O Indra, a place in the form of the sacrificial altar has been made ready for you to sit. Wakefully loosening from your chariot the reins of the horses, and releasing from the chariot also the horses that carry you, with regard, by day and by night, at the time of the sacrifice, come, like a horse that, as soon as it is released, neighs and goes quickly to its own place, and sit on the altar."
 
-### Page 397 (PDF 417)
+### Printed p. 397
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 397.)*
 
@@ -10939,7 +11324,7 @@ Grammar page, noted briefly. The grammar of Rik 103.8 concludes: *avadhīḥ* (r
 
 ---
 
-### Page 398 (PDF 418)
+### Printed p. 398
 
 *(Running head: left 398; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -10971,7 +11356,7 @@ Grammar page, noted briefly. The grammar of Rik 103.8 concludes: *avadhīḥ* (r
 
 "— gives for *vastoḥ* the sense 'by day' (*Ni.* 3-15); in these Ṛks too it means 'by day'."
 
-### Page 399 (PDF 419)
+### Printed p. 399
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 399.)*
 
@@ -10979,13 +11364,14 @@ Grammar page, noted briefly. The grammar of Rik 103.8 concludes: *avadhīḥ* (r
 
 Grammar pages, noted briefly. They treat: *niṣade* (root *ṣadḷ viśaraṇagatyavasādaneṣu*; *kvip* in the sense of the action by *sampadādibhyaḥ kvip* [vārttika as read]; *ṣ* for *s* after a preverb by *upasargāt sadir aprateḥ* [Pā. Sū. 8-3-66]; accent of the last member by *gatikārakopapadāt kṛt* [Pā. Sū. 6-2-139]; dative singular); *akāri* (root *ḍukṛñ karaṇe*; *luṅ* in the passive, third person singular, *ta*; *ciṇ* by *ciṇ bhāvakarmaṇoḥ* [Pā. Sū. 3-1-66]; *luk* of *ta* by *ciṇo luk* [Pā. Sū. 6-4-104]; *vṛddhi* by *ato ṇṇiti*… [as printed]; no *nighāta*, since it stands at the start); *niṣīda* (root *ṣadḷ*; *loṭ*, second person singular; *sīda* by *pāghrādhmā…* [Pā. Sū. 7-3-78]); *svānaḥ* (root *svana dhvane*; *ghañ* in the agent by *bahulam*; *vṛddhi* by *ata upadhāyāḥ* [Pā. Sū. 7-2-116]; accent on the last syllable by *karṣātvato ghaño 'nta udāttaḥ* [Pā. Sū. 6-1-159]); *vayaḥ* (the reins, from *vī gatyādiṣu*; the Uṇādi *i* by *ajiravyādibhya iḥ* [Uṇ. Sū. 4-578]; loss of *ṭi*; the first case in the sense of the second; plural *jas*, *guṇa*, *ay*); *avasāya* (root *ṣo antakarmaṇi*; *ā* by *ādeca upadeśe 'śiti* [Pā. Sū. 6-1-45]; *lyap* for *ktvā* by *samāse 'nañpūrve ktvo lyap* [Pā. Sū. 3-1-37; accent of the last member); *vahīyasaḥ* (root *vah prāpaṇe*; *tṛc* in the agent; *ḍh* by *hoḍhaḥ*; *ṣṭutva*; loss of *ḍh*; *o* for the *a* by *sahivahor odavarṇasya* [Pā. Sū. 6-3-112]; the form *voḍhṛ*; *īyasun* in the Veda by *chandasi ca* [Pā. Sū. 5-3-59]; by *turiṣṭhemeyaḥsu* [Pā. Sū. 6-4-174] loss of *tṛ* before *īyasun*; the genitive singular ending acute)" *(the grammar concludes on the next page)*
 
-### Page 400 (PDF 420)
+### Printed p. 400
 
 *(Running head: left 400; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
 *(The grammar of 104.1 concludes: the loss of* tṛ *by the rule just cited, the* ṣṭutva, *the loss of* ḍh *and the lengthening being treated as not having occurred (asiddha), so that only* tṛ *is lost; the form* vahīyas*, acute on the first syllable since* īyasun *is* nit*.)* The Rik is closed with *‖ 1 ‖* and a rule of dashes.
 
-## Rik 104.2 — printed pp. 400–406
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.2)**
 
@@ -11001,7 +11387,7 @@ Grammar pages, noted briefly. They treat: *niṣade* (root *ṣadḷ viśaraṇa
 
 *o iti | tye | naraḥ | indram | ūtaye | guḥ | nu | cit | tān | sadyaḥ | adhvanaḥ | jagamyāt | devāsaḥ | manyum | dāsasya | ścamnan | te | naḥ | ā | vakṣan | suvitāya | varṇam*
 
-### Page 401 (PDF 421)
+### Printed p. 401
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 401. A printer's signature "26 · VOLUME 8" at the foot.)*
 
@@ -11024,7 +11410,7 @@ Grammar pages, noted briefly. They treat: *niṣade* (root *ṣadḷ viśaraṇa
 
 ---
 
-### Page 402 (PDF 422)
+### Printed p. 402
 
 *(Running head: left 402; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11058,7 +11444,7 @@ Grammar pages, noted briefly. They treat: *niṣade* (root *ṣadḷ viśaraṇa
 
 "— citing this Ṛk the Nirukta-author (*Ni.* 1-4) says that *nu* is a particle of comparison. In the same way it also has the sense 'quickly, alertly'
 
-### Page 403 (PDF 423)
+### Printed p. 403
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 403.)*
 
@@ -11088,7 +11474,7 @@ Grammar pages, noted briefly. They treat: *niṣade* (root *ṣadḷ viśaraṇa
 
 *Te naḥ suvitāya varṇam ā vakṣan* — Sāyaṇa: 'may those gods bring Indra to our sacrifice, which is fit for their coming'; he explains *suvitāya* as *suṣṭhu prāptavyāya yajñāya* and *varṇam* as *aniṣṭanivārakam indram*, 'Indra who averts the unwished'."
 
-### Page 404 (PDF 424)
+### Printed p. 404
 
 *(Running head: left 404; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11104,7 +11490,7 @@ Grammar pages, noted briefly. They treat: *niṣade* (root *ṣadḷ viśaraṇa
 
 Grammar pages, noted briefly. They treat: *guḥ* (root *iṇ gatau*, *adādi*; *luṅ* in the present sense in the Veda by *chandasi luṅlaṅliṭaḥ* [Pā. Sū. 3-4-6 as read]; *gā* for *iṇ* in the *luṅ* by *iṇo gā luṅi* [Pā. Sū. 2-4-45 as read]; *luk* of *cli* by *gātisthāghupābhūbhyaḥ sicaḥ parasmaipadeṣu* [Pā. Sū. 2-4-77 as read]; third person plural; no *aṭ* by *bahulaṃ chandasy māṅyoge 'pi* [Pā. Sū. 6-4-75 as read]); *nu* (lengthened in the Saṃhitā by *ṛcitunughamakṣutvaḥ…* [Pā. Sū. 6-3-133 as read]); *jagamyāt* (root *gamḷ gatau*, with the causative sense included; *liṅ*, *śap* replaced by *śluḥ* by *bahulaṃ chandasi*; doubling by *ślau* [Pā. Sū. 6-1-10 as read]; *j* for *g* in the reduplicative by *kuhoś cuḥ* [Pā. Sū. 7-4-62 as read]; loss of the *i* of *tip*; *yāsuṭ* by *yāsuṭ parasmaipadeṣūdāttaḥ ṅicca* [Pā. Sū. 3-4-103 as read]; *nighāta* at the end of the verb)" *(the grammar concludes on the next page)*
 
-### Page 405 (PDF 425)
+### Printed p. 405
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 405.)*
 
@@ -11112,11 +11498,12 @@ The grammar of Rik 104.2 concludes: *devāsaḥ* (*asuk* for *jas* by *ājjaser 
 
 ---
 
-### Page 406 (PDF 426)
+### Printed p. 406
 
 *(Running head: left 406; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
-## Rik 104.3 — printed pp. 406–409
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.3)**
 
@@ -11149,7 +11536,7 @@ The grammar of Rik 104.2 concludes: *devāsaḥ* (*asuk* for *jas* by *ājjaser 
 
 "The Asura named Kuyava, who knows the secret of others' wealth, comes and carries off that wealth himself; and, being in the water, he carries off himself the foamy water. In the flowing water carried off by him the two wives of Kuyava bathe. O Indra, cause those two, with Kuyava's wives, to sink and be destroyed in the unfathomable current of the river Śiphā."
 
-### Page 407 (PDF 427)
+### Printed p. 407
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 407.)*
 
@@ -11167,7 +11554,7 @@ The grammar of Rik 104.2 concludes: *devāsaḥ* (*asuk* for *jas* by *ājjaser 
 > *ava priyam arśasānasya sāhvām̐ chiro bharad dāśasya svadhāvān |*
 > (*Ṛ. Saṃ.* 2-20-6)
 
-### Page 408 (PDF 428)
+### Printed p. 408
 
 *(Running head: left 408; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11189,13 +11576,14 @@ The grammar of Rik 104.2 concludes: *devāsaḥ* (*asuk* for *jas* by *ājjaser 
 
 Grammar pages, noted briefly. They treat: *tmanā* (from *ātmanā*, loss of the *ā* in mantras by *mantreṣv āṅyādeḥ ātmanaḥ* [Pā. Sū. 6-4-141]); *bharate* (root *hṛñ haraṇe*; *laṭ*, third person singular; *bh* for *h* by *hṛgrahor bhaś chandasi* [vārttika as read]; *nighāta*); *ketavedāḥ* (root *kita jñāne*; *ghañ* in the passive; *guṇa* of the short penult by *pugantalaghūpadhasya ca* [Pā. Sū. 7-3-86]; *ketaṃ vedo yena saḥ*; accent of the first member by *bahuvrīhau prakṛtyā pūrvapadam* [Pā. Sū. 6-2-1]; *keta* is acute on the first syllable, ending in *ghañ*); *udan* (the word *udaka*; before the locative ending, *udan* by *pad-dan-no-māṣ-hṛd-…* [Pā. Sū. 6-1-63]; the locative dropped by *supāṃ suluk…* [Pā. Sū. 7-1-39])" *(concluded on p. 409)*
 
-### Page 409 (PDF 429)
+### Printed p. 409
 
 *(Running head: left "A. 1 A. 7 Va. 18 [?]"; centre "Ṛgvedasaṃhitā"; right 409.)*
 
 The grammar of Rik 104.3 concludes: *snātaḥ* (root *snā śauce*; *s* by *dhātvādeḥ ṣaḥ saḥ* [as printed, Pā. Sū. 6-1-64]; *laṭ*, third person dual, *tas*; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ* [Pā. Sū. 2-4-72 as read]; since the verb follows an indeclinable, *nighāta*). The Rik is closed with *‖ 3 ‖* and a rule of dashes.
 
-## Rik 104.4 — printed pp. 409–416
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.4)**
 
@@ -11217,7 +11605,7 @@ The grammar of Rik 104.3 concludes: *snātaḥ* (root *snā śauce*; *s* by *dh�
 > *uparasyodakamadhya uptasyāvasthitasyāyoḥ pareṣām upadravārtham itas tato gacchataḥ kuyavasyāsurasya nābhiḥ saṃnaddham āvasanasthānaṃ yuyopa | gopayām āsīt | …* *(the bhāṣya continues on p. 410)*
 
 ---
-### Page 410 (PDF 430)
+### Printed p. 410
 
 *(Running head: left 410; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11246,7 +11634,7 @@ The dwelling-place of the Asura named Kuyava, who goes about harassing others, l
 
 ---
 
-### Page 411 (PDF 431)
+### Printed p. 411
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 411.)*
 
@@ -11274,7 +11662,7 @@ is cited (*Śat. Br.* 13-5-1-18), and this also shows a prayer made to Āyu toge
 
 ---
 
-### Page 412 (PDF 432)
+### Printed p. 412
 
 *(Running head: left 412; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11307,7 +11695,7 @@ The word **āyuḥ** has been used in many places as a synonym for "man" (the sa
 
 ---
 
-### Page 413 (PDF 433)
+### Printed p. 413
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 413.)*
 
@@ -11351,7 +11739,7 @@ The word **āyuḥ** has been used in many places as a synonym for "man" (the sa
 The Kannada runs on: "…more exceedingly heroic than Vṛtra and the others, and standing above them, the body of that Āyu, who had been turned back by the very uses of weapons" *(sentence unfinished at the foot of p. 413; it continues on p. 414)*.
 
 ---
-### Page 414 (PDF 434)
+### Printed p. 414
 
 *(Running head: left 414; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11385,17 +11773,18 @@ Grammar pages, noted briefly. They begin at the foot of p. 414 with *yuyopa* (ro
 
 ---
 
-### Page 415 (PDF 435)
+### Printed p. 415
 
 *(Running head: left "A. 1 A. 7 Va. 18 [?]"; centre "Ṛgvedasaṃhitā"; right 415. The page is faint in the scan; the grammar of Rik 104.4 is continued and concluded here, as summarized under p. 414 above.)*
 
 ---
 
-## Rik 104.5 — printed pp. 416–421
+### Printed p. 416
 
-### Page 416 (PDF 436)
 
 *(Running head: left 416; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 104" [?].)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.5)**
 
@@ -11420,7 +11809,7 @@ Grammar pages, noted briefly. They begin at the foot of p. 414 with *yuyopa* (ro
 
 ---
 
-### Page 417 (PDF 437)
+### Printed p. 417
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 417. At the foot, the printer's signature "27" and "VOLUME 8" (the print's own signature line; noted only).)*
 
@@ -11446,7 +11835,7 @@ O Indra! The road that leads to the house of the Asura named Kuyava has become v
 "Since the track that leads to the dwelling of the Dasyu has been seen by us, as a cow knows the way to her stall, therefore do you, Maghavan, ( defend us ) from his repeated violence ; do not cast us away as [the scan is blurred here: "11 a" / "as"] a libertine throws away wealth."
 
 ---
-### Page 418 (PDF 438)
+### Printed p. 418
 
 *(Running head: left 418; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11480,7 +11869,7 @@ he has shown how, in that Ṛk, the word *nīthā* has the sense 'hymn' (*stotra
 
 ---
 
-### Page 419 (PDF 439)
+### Printed p. 419
 
 *(Running head: left "A. 1 A. 7 Va. 18"; centre "Ṛgvedasaṃhitā"; right 419.)*
 
@@ -11509,7 +11898,7 @@ Grammar pages, noted briefly. *Nīthā* (root *ṇīñ prāpaṇe*; the suffix *
 
 ---
 
-### Page 420 (PDF 440)
+### Printed p. 420
 
 *(Running head: left 420; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 10[?]".)*
 
@@ -11517,11 +11906,12 @@ The grammar of Rik 104.5 continues (noted briefly): *gāt* (root *iṇ gatau*; *
 
 ---
 
-## Rik 104.6 — printed pp. 421–426
+### Printed p. 421
 
-### Page 421 (PDF 441)
 
 *(Running head: left "A. 1 A. 7 Va. 19"; centre "Ṛgvedasaṃhitā"; right 421.)*
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.6)**
 
@@ -11545,7 +11935,7 @@ The grammar of Rik 104.5 continues (noted briefly): *gāt* (root *iṇ gatau*; *
 "O Indra, you, that same one, grant us a share (*ā bhaja*, make us share) in Sūrya, the sun, the impeller of all: make us devoted [to it] face to face. So too make us share in the waters. And further: in the state of sinlessness (*anāgāstve*), freedom from sin, which is to be praised and desired by living beings (*jīva-śaṃse*), make us share. Further, do not injure (*mā hiṃsīḥ*) our offspring, that is within us in the form of an embryo and sustains [us] (*bhujam*): do not harm [it]. For your great, abundant strength (*indriya*) we have put our faith (*śraddhitam*): we have put trust; the meaning is that we praise your strength with high regard. Therefore you, who have such strength, must not harm [us] — so the connexion with what precedes. *Anāgāstve*: he in whom there is no *āgas*, sin, is *anāgāḥ*; its state is *anāgāstva*; the lengthening of the penult is Vedic. *Jīvaśaṃse*: root *śans*, in praise; the suffix *ghañ* in the passive; the final acute of the latter member [by a *thāthādi* rule]. *Bhujam*: *bhunakti pālayatīti bhuk*, offspring; *kvip*. *Rīriṣaḥ*: root *riṣ*, in harming."
 
 ---
-### Page 422 (PDF 442)
+### Printed p. 422
 
 *(Running head: left 422; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11578,7 +11968,7 @@ O Indra! Impel us to devotion in the sun-deity, in the water-deities, and in the
 
 ---
 
-### Page 423 (PDF 443)
+### Printed p. 423
 
 *(Running head: left "A. 1 A. 7 Va. 19"; centre "Ṛgvedasaṃhitā"; right 423.)*
 
@@ -11606,7 +11996,7 @@ In many Ṛks such as these, since faith in regard to Indra's greatness of valou
 
 ---
 
-### Page 424 (PDF 444)
+### Printed p. 424
 
 *(Running head: left 424; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11631,18 +12021,19 @@ Grammar pages, noted briefly. *Sūrye* (*sarati ākāśe iti sūryaḥ*, root *s
 
 ---
 
-### Page 425 (PDF 445)
+### Printed p. 425
 
 *(Running head: left "A. 1 A. 7 Va. 19"; centre "Ṛgvedasaṃhitā"; right 425.)*
 
 The grammar of Rik 104.6 continues and concludes (noted briefly). *Bhaja* (root *bhaja sevāyām*; *loṭ*, second person singular; *nighāta* of the finite verb). *Jīvaśaṃse* (root *śaṃs stutau*; *ghañ* in the passive: *jīvaiḥ śaṃsanīya iti jīvaśaṃsaḥ*; final acute of the latter member by *thāthaghañktājabitrāṇām*, Pā. Sū. 6-2-144 as read; locative singular). *Bhujam* (*bhunakti pālayati iti bhuk — prajā*; root *bhuja pālanābhyavahārayoḥ*; *kvip* by *kvip ca*, Pā. Sū. 3-2-36 as read; accusative singular). *Rīriṣaḥ* (root *riṣ hiṃsāyām*; *ṇic* in its own sense; *luṅ*, *sip*; *itaś ca*; *caṅ* by *ṇiśri-dru-srubhyaḥ kartari caṅ*, Pā. Sū. 3-1-48 as read; reduplication of the root with a single vowel, *caṅi*, Pā. Sū. 6-1-11 as read; *ādi-hal-śeṣa*; loss of *ṇi* by *ṇer aniṭi*, Pā. Sū. 6-4-51 as read; the shortening of the penult by *ṇau caṅy upadhāyā hrasvaḥ*, Pā. Sū. 7-4-1 as read, and the rule that *i* is lengthened for the reduplicate by *sanvallaghuni…*, and *dīrgho laghoḥ*, 7-4-94; the Vedic form of the shortening; *ru*-visarga; *nighāta*). *Śraddhitam* (*śrat* in the *ūryādi* class takes the *gati* name by *ūryādicviḍācaś ca*, Pā. Sū. 1-4-61 as read; the root *dhā* with *kta*; *hi* by *dadhāter hiḥ*, Pā. Sū. 7-4-42 as read; *hita*; accent of the prior member by *gatir anantaraḥ*, Pā. Sū. 6-2-49 as read). *Mahate* (*mahat*; the fourth-case ending is acute by the vārttika *bṛhanmahator upasaṃkhyānam*). *Indriyāya* (*indrasya liṅgam indriyam*; formed as a *nipātana* with the suffix *gha*, by *indriyam indraliṅgam indradṛṣṭam…*, Pā. Sū. 5-2-93 as read). The Rik is closed with *‖ 6 ‖* and a rule of dashes.
 
 ---
-## Rik 104.7 — printed pp. 426–429
+### Printed p. 426
 
-### Page 426 (PDF 446)
 
 *(Running head: left 426; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.7)**
 
@@ -11667,7 +12058,7 @@ The grammar of Rik 104.6 continues and concludes (noted briefly). *Bhaja* (root 
 
 **॥ प्रतिपदार्थः ॥ — Pratipadārtha (Kannada; English)** *(p. 427)*
 
-### Page 427 (PDF 447)
+### Printed p. 427
 
 *(Running head: left "A. 1 A. 7 Va. 19"; centre "Ṛgvedasaṃhitā"; right 427.)*
 
@@ -11694,7 +12085,7 @@ O Indra, I make contemplation of you even now. In your strength I put faith and 
 
 ---
 
-### Page 428 (PDF 448)
+### Printed p. 428
 
 *(Running head: left 428; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11722,13 +12113,14 @@ Grammar pages, noted briefly. *Adhā* (from *atha*, with *th* → *dh* by *var�
 
 ---
 
-### Page 429 (PDF 449)
+### Printed p. 429
 
 *(Running head: left "A. 1 A. 7 Va. 19"; centre "Ṛgvedasaṃhitā"; right 429.)*
 
 The grammar of Rik 104.7 concludes (noted briefly). *Codasva* (root *cuda preraṇe*; *loṭ*, second person singular *thās*; *se* substituted; *e* → *va* by *sa-vābhyāṃ vāmau*, Pā. Sū. 3-4-91; *chandasy ubhayathā*, Pā. Sū. 3-4-117, by which *śap* is both *ārdhadhātuka* and *sārvadhātuka*; loss of *ṇic* by *ṇer aniṭi*, Pā. Sū. 6-4-51; *nighāta*). *Akṛte* (*na kṛtam akṛtam*, in that [locative]; the negative *tatpuruṣa* compound; the *avyaya* prior member keeps its own accent by *tatpuruṣe tulyārthatṛtīyā…*, Pā. Sū. 6-2-2). *Kṣudhyadbhyaḥ* (root *kṣudha bubhukṣāyām*; the suffix *śatṛ* in the sense of *laṭ*; *śyan* as the *vikaraṇa* by *divādibhyaḥ śyan*, Pā. Sū. 3-1-69; the form *kṣudhyat*; fourth case plural; since *śyan* is *nit*, by *ñnityādir nityam* the initial syllable is acute). *Dāḥ* (root *ḍudāñ dāne*; already explained in the fifth Mantra of this same Sūkta). The Rik is closed with *‖ 7 ‖* and a rule of dashes.
 
-## Rik 104.8 — printed pp. 429–433
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.8)** *(at the foot of p. 429)*
 
@@ -11738,7 +12130,7 @@ The grammar of Rik 104.7 concludes (noted briefly). *Codasva* (root *cuda prera�
 *mā no vadhīr indra mā parā dā mā naḥ priyā bhojanāni pra moṣīḥ | āṇḍā mā no maghavañ chakra nir bhen mā naḥ pātrā bhet sahajānuṣāṇi ‖ 8 ‖* *(accent-marks in the print not reproduced; "sahajānuṣāṇi" as printed, to be checked against the Pada on p. 430)*
 
 ---
-### Page 430 (PDF 450)
+### Printed p. 430
 
 *(Running head: left 430; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11762,7 +12154,7 @@ The grammar of Rik 104.7 concludes (noted briefly). *Codasva* (root *cuda prera�
 
 ---
 
-### Page 431 (PDF 451)
+### Printed p. 431
 
 *(Running head: left "A. 1 A. 7 Va. 19"; centre "Ṛgvedasaṃhitā"; right 431.)*
 
@@ -11794,7 +12186,7 @@ O Indra, do not harm us. And do not abandon us, withdrawing your protection. Do 
 
 ---
 
-### Page 432 (PDF 452)
+### Printed p. 432
 
 *(Running head: left 432; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11818,13 +12210,14 @@ Grammar pages, noted briefly. *Vadhīḥ* (root *han hiṃsāgatyoḥ*; *luṅ*,
 
 ---
 
-### Page 433 (PDF 453)
+### Printed p. 433
 
 *(Running head: left "A. 1 A. 7 Va. 19 [?]"; centre "Ṛgvedasaṃhitā"; right 433 [partly lost in the scan].)*
 
 The grammar of Rik 104.8 concludes (noted briefly). *Moṣīḥ* (root *muṣa steye*; *luṅ*, second person singular *sip*; loss of *i*; *cli* → *sic*; the *iṭ* augment; *vṛddhi* would arise but is blocked by *neṭi*, Pā. Sū. 3-2-4; *īṭ* of the suffix by *asti-sico 'pṛkte*; loss of *sic* by *iṭa īṭi*; no *aṭ* because of the *mā*-conjunction; *nighāta*). *Āṇḍā* (*aṇḍasya imāni āṇḍāni*; *aṇ* by *tasyedam*; initial *vṛddhi* by *taddhiteṣv acām ādeḥ*; the neuter plural *śi*; its loss by *śeś chandasi bahulam*, Pā. Sū. 6-1-70). *Bhet* (root *bhidir vidāraṇe*; *luṅ*, second person singular *sip*; loss of *i* by *itaś ca*; the *vikaraṇa* *śnam* is dropped by *bahulaṃ chandasi*; *guṇa* of the light penult by *pugantalaghūpadhasya ca*, Pā. Sū. 7-3-86; loss of *sip* by *hal-ṅyābbhyo…*; no *aṭ*; final *cartva* by *vāvasāne*; *nighāta*). *Sahajānuṣāṇi* (root *saṇa saṃbhaktau*; *kvip*; *ā* by *janasanakhanāṃ sañjhaloḥ*, Pā. Sū. 6-4-42 as read; *jānubhyāṃ sananti iti jānuṣāṇi*, 'those that go on the knees'; *jānuṣaiḥ sahitāni sahajānuṣāṇi*; the accent of the prior member by *tatpuruṣe tulyārthatṛtīyā…*, Pā. Sū. 6-2-2 as read). The Rik is closed with *‖ 8 ‖* and an ornament.
 
-## Rik 104.9 — printed pp. 433–439 *(the last Ṛk of the Sūkta)*
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 104.9)** *(first line at the foot of p. 433; the second line is on p. 434; the page ends with the printer's signature "28 / VOLUME 6" [sic: as printed, noted only])*
 
@@ -11832,7 +12225,7 @@ The grammar of Rik 104.8 concludes (noted briefly). *Moṣīḥ* (root *muṣa s
 > *arvāṅ ehi somakāmaṃ tvāhur ayaṃ sutas tasya pibā madāya |* *(the second half of the Ṛk follows on p. 434)*
 
 ---
-### Page 434 (PDF 454)
+### Printed p. 434
 
 *(Running head: left 434; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11864,7 +12257,7 @@ The grammar of Rik 104.8 concludes (noted briefly). *Moṣīḥ* (root *muṣa s
 
 ---
 
-### Page 435 (PDF 455)
+### Printed p. 435
 
 *(Running head: left "A. 1 A. 7 Va. 19 [?]"; centre "Ṛgvedasaṃhitā"; right 435.)*
 
@@ -11888,7 +12281,7 @@ O Indra, the wise say that Soma-juice is very dear to you. We have pressed this 
 
 ---
 
-### Page 436 (PDF 456)
+### Printed p. 436
 
 *(Running head: left 436; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11924,7 +12317,7 @@ O Indra, the wise say that Soma-juice is very dear to you. We have pressed this 
 
 ---
 
-### Page 437 (PDF 457)
+### Printed p. 437
 
 *(Running head: left "A. 1 A. 7 Va. 19"; centre "Ṛgvedasaṃhitā"; right 437.)*
 
@@ -11956,7 +12349,7 @@ O Indra, the wise say that Soma-juice is very dear to you. We have pressed this 
 In Ṛks such as these, Indra is described to the human sacrificers as the best of fathers, a friend, and a giver of happiness. Here too, describing that same relation, [the poet] seeks his love." (Kannada.)
 
 ---
-### Page 438 (PDF 458)
+### Printed p. 438
 
 *(Running head: left 438; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 104".)*
 
@@ -11966,7 +12359,7 @@ Grammar pages, noted briefly. *Ihi* (root *iṇ gatau*; *loṭ*, second person s
 
 ---
 
-### Page 439 (PDF 459)
+### Printed p. 439
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 439.)*
 
@@ -11978,7 +12371,7 @@ The grammar of Rik 104.9 concludes (noted briefly): *śṛṇuhi* — the loss o
 
 ---
 
-## Sūkta 105
+## Sūkta 105 (Maṇḍala 1)
 
 **ನೂರೈದನೆಯ ಸೂಕ್ತವು** — *nūraidaneya sūktavu*, "the hundred-and-fifth Sūkta" *(Kannada heading; the title and Sāyaṇa's introduction begin at the foot of printed p. 439, not at p. 440 as the contents had it)*
 
@@ -11989,7 +12382,7 @@ The grammar of Rik 104.9 concludes (noted briefly): *śṛṇuhi* — the loss o
 
 ---
 
-### Page 440 (PDF 460)
+### Printed p. 440
 
 *(Running head: left 440; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12009,7 +12402,7 @@ The grammar of Rik 104.9 concludes (noted briefly): *śṛṇuhi* — the loss o
 
 ---
 
-### Page 441 (PDF 461)
+### Printed p. 441
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 441.)*
 
@@ -12028,7 +12421,8 @@ The grammar of Rik 104.9 concludes (noted briefly): *śṛṇuhi* — the loss o
 - देवता — विश्वेदेवाः — *Deity: the Viśvedevas.*
 - छन्दः — १–७, ९–१८ पङ्क्तिः । ८ महाबृहती यवमध्या । १९ त्रिष्टुप् — *Metre: Ṛks 1–7 and 9–18 Paṅkti; 8 Mahābṛhatī Yavamadhyā; 19 Triṣṭubh* (the numerals "1–7" and "9–18" as printed).
 
-## Rik 105.1 — printed pp. 441–449
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.1)**
 
@@ -12038,7 +12432,7 @@ The grammar of Rik 104.9 concludes (noted briefly): *śṛṇuhi* — the loss o
 *candramā apsv antarā suparṇo dhāvate divi | na vo hiraṇyanemayaḥ padaṃ vindanti vidyuto vittaṃ me asya rodasī ‖ 1 ‖* *(accent-marks in the print not reproduced; the Pada follows on p. 442)*
 
 ---
-### Page 442 (PDF 462)
+### Printed p. 442
 
 *(Running head: left 442; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12062,7 +12456,7 @@ The grammar of Rik 104.9 concludes (noted briefly): *śṛṇuhi* — the loss o
 
 ---
 
-### Page 443 (PDF 463)
+### Printed p. 443
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 443.)*
 
@@ -12089,7 +12483,7 @@ This Sūkta was seen by Trita fallen in a well (or by Kutsa), and is in the form
 
 ---
 
-### Page 444 (PDF 464)
+### Printed p. 444
 
 *(Running head: left 444; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12102,7 +12496,7 @@ This Sūkta was seen by Trita fallen in a well (or by Kutsa), and is in the form
 
 ---
 
-### Page 445 (PDF 465)
+### Printed p. 445
 
 *(Running head: left "A. 1 A. 7 Va. 20 [?]"; centre "Ṛgvedasaṃhitā"; right 445.)*
 
@@ -12115,7 +12509,7 @@ The Kannada sentence before the English runs: "The Western scholar Wilson has wr
 *(Notes on the scan: the printed name "Rosen" and "Langlois" are the original's; the scan is slightly blurred in several places, so words such as "reliques", "scholiast" are as printed.)*
 
 ---
-### Page 446 (PDF 466)
+### Printed p. 446
 
 *(Running head: left 446; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12145,7 +12539,7 @@ The Kannada sentence before the English runs: "The Western scholar Wilson has wr
 
 ---
 
-### Page 447 (PDF 467)
+### Printed p. 447
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 447.)*
 
@@ -12173,7 +12567,7 @@ Grammar pages, noted briefly. *Candramāḥ* (*candram āhlādanaṃ sarvasya ja
 
 ---
 
-### Page 448 (PDF 468)
+### Printed p. 448
 
 *(Running head: left 448; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12181,11 +12575,12 @@ The grammar of Rik 105.1 continues and concludes (noted briefly). *Apsu* (*ūḍ
 
 ---
 
-### Page 449 (PDF 469)
+### Printed p. 449
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 449. At the foot, the printer's signature "29 / VOLUME 6" [sic: as printed, noted only].)*
 
-## Rik 105.2 — printed pp. 449–452
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.2)**
 
@@ -12209,7 +12604,7 @@ The grammar of Rik 105.1 continues and concludes (noted briefly). *Apsu* (*ūḍ
 "Men who are in need (*arthinaḥ*) and who desire wealth indeed (*id vai*) obtain the wealth they desire; I do not obtain it. *U* is a mere filler. And further, another's wife (*jāyā*) goes to her husband (*patim*) and joins (*ā yuvate*) him, comes face to face with him; whereas mine has been in sorrow by my absence. And further, those two, wife and husband united, *tuñjāte vṛṣṇyaṃ payaḥ*: they urge on the potent fluid (*payaḥ*, water, whose form is virility), by mutual embrace, for the sake of procreation; and afterwards the wife, taking the essence of the husband — his virility, the *rasa* — into the womb, holding it in the form of an embryo, *duhe* (milks forth), gives birth in the form of a son. But in my case not even a son is born. Therefore, O Heaven and Earth, take note of this sorrow of mine." The grammatical tail concerns: *u* (a particle; by *ūñ*, Pā. Sū. 1-1-17, and the opinion of Śākalya, it is *pragṛhya*, so that before a vowel it remains unchanged); *yuvate* (root *yu miśraṇe*; the middle ending by *vyatyaya*; *śap* in the place of the loss, by *vyatyaya*); *tuñjāte* (root *tuji piji hiṃsābalādānaniketaneṣu*; *num* from the *it*; *śnam* by *vyatyaya*; loss of *n* after *śnā*); *duhe* (root *duha prapūraṇe*; the loss of *ta* by *lopas ta ātmanepadeṣu*).
 
 ---
-### Page 450 (PDF 470)
+### Printed p. 450
 
 *(Running head: left 450; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12233,7 +12628,7 @@ As the bhāṣya-writer says in the introduction to this Sūkta, with the word *
 
 ---
 
-### Page 451 (PDF 471)
+### Printed p. 451
 
 *(Running head: left "A. 1 A. 7 Va. 20 [?]"; centre "Ṛgvedasaṃhitā"; right 451.)*
 
@@ -12247,13 +12642,14 @@ Grammar pages, noted briefly. *U* (in *u-arthinaḥ*: by *ūñ*, Pā. Sū. 1-1-1
 
 ---
 
-### Page 452 (PDF 472)
+### Printed p. 452
 
 *(Running head: left 452; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
 The grammar of Rik 105.2 concludes (noted briefly). *Paridāya* (root *ḍudāñ dāne*; *lyap* for the suffix *ktvā* by *samāse 'ñ-pūrve ktvo lyap*, Pā. Sū. 7-1-37). *Duhe* (root *duha prapūraṇe*, *adādi*; *laṭ*, third person singular, *ta*; *e* for the *ṭi* by *ṭita ātmanepadānāṃ ṭere*; loss of the *t* of the ending by *lopas ta ātmanepadeṣu*, Pā. Sū. 7-1-41; *nighāta* since a finite verb follows a non-verb). The Rik is closed with *‖ 2 ‖* and an ornament.
 
-## Rik 105.3 — printed pp. 452–457
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.3)**
 
@@ -12271,7 +12667,7 @@ The grammar of Rik 105.2 concludes (noted briefly). *Paridāya* (root *ḍudāñ
 
 ---
 
-### Page 453 (PDF 473)
+### Printed p. 453
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 453.)*
 
@@ -12291,7 +12687,7 @@ The grammar of Rik 105.2 concludes (noted briefly). *Paridāya* (root *ḍudāñ
 O gods, because I am without a son, do not, for that reason, make my fathers, grandfathers, great-grandfathers and the others who dwell in heaven fall from their dwelling above in heaven. Let me never be without a son who gives joy to the company of ancestors who are fit for drinking Soma. O Heaven and Earth, understanding well the affliction that has come to me by my falling into the well, hear this hymn of mine and lift me up out of the well.
 
 ---
-### Page 454 (PDF 474)
+### Printed p. 454
 
 *(Running head: left 454; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12321,7 +12717,7 @@ O gods, because I am without a son, do not, for that reason, make my fathers, gr
 
 ---
 
-### Page 455 (PDF 475)
+### Printed p. 455
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 455.)*
 
@@ -12365,7 +12761,7 @@ O gods, because I am without a son, do not, for that reason, make my fathers, gr
 
 ---
 
-### Page 456 (PDF 476)
+### Printed p. 456
 
 *(Running head: left 456; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12382,13 +12778,14 @@ Grammar pages, noted briefly. *Mo, su* (*mā* and *u*, two *nipātas*, are used 
 
 ---
 
-### Page 457 (PDF 477)
+### Printed p. 457
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 457.)*
 
 ... *saṃprasāraṇa* is completed; because the root is *odit*, the *na*-substitution for the *t* of *niṣṭhā* by *oditaś ca*, Pā. Sū. 8-2-45; lengthening by *halaḥ*, Pā. Sū. 6-4-2; by *vyatyaya* the initial acute; or, since *vṛṣādi* is an *ākṛtigaṇa*, the initial acute by *vṛṣādīnāṃ ca*, Pā. Sū. 6-1-203). *Bhūma* (root *bhū sattāyām*; *luṅ*, first person plural, *mas*; the loss of *s* by *nityaṃ ṅitaḥ*, Pā. Sū. 3-4-99; loss of *sic* by *gātisthāghupābhūbhyaḥ…*, Pā. Sū. 2-4-77; no *aṭ* because of the *mā* conjunction; *nighāta*). The Rik is closed with *‖ 3 ‖* and a rule of dashes.
 
-## Rik 105.4 — printed pp. 457–462
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.4)**
 
@@ -12405,7 +12802,7 @@ Grammar pages, noted briefly. *Mo, su* (*mā* and *u*, two *nipātas*, are used 
 *yajñam | pṛcchāmi | avamam | saḥ | tat | dūtaḥ | vi | vocati | kva | ṛtam | pūrvyam | gatam | kaḥ | tat | bibharti | nūtanaḥ | vittam | me | asya | rodasī iti ‖ 4 ‖*
 
 ---
-### Page 458 (PDF 478)
+### Printed p. 458
 
 *(Running head: left 458; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12432,7 +12829,7 @@ Grammar pages, noted briefly. *Mo, su* (*mā* and *u*, two *nipātas*, are used 
 
 ---
 
-### Page 459 (PDF 479)
+### Printed p. 459
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 459.)*
 
@@ -12467,7 +12864,7 @@ Where, Agni, is your former benevolence, what new being now possesses it ? Heave
 
 ---
 
-### Page 460 (PDF 480)
+### Printed p. 460
 
 *(Running head: left 460; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12492,7 +12889,7 @@ In many such sentences, as praised, the divine messenger Agni should *vi vocatu*
 
 ---
 
-### Page 461 (PDF 481)
+### Printed p. 461
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 461.)*
 
@@ -12527,13 +12924,14 @@ In many such sentences, as praised, the divine messenger Agni should *vi vocatu*
 Grammar pages, noted briefly. *Yajñam* (root *yaja devapūjāsaṅgatikaraṇadāneṣu*; the suffix *naṅ* by *yajayācayatavicchaprachaviccharakṣo naṅ*, Pā. Sū. 3-3-90; accent of the suffix, final acute; accusative singular). *Pṛcchāmi* (root *pṛccha jijñāsāyāṃ vāci*; *laṭ*, first person singular; *nighāta*). *Vocati* (root *vaca paribhāṣaṇe*; *leṭ*, third person singular, *tip*; the augment *aṭ* by *leṭo 'ḍāṭau*, Pā. Sū. 3-4-94; by *vyatyaya*, the *luṅ*-form *(continued on p. 462)*
 
 ---
-### Page 462 (PDF 482)
+### Printed p. 462
 
 *(Running head: left 462; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
 The grammar of Rik 105.4 continues (noted briefly). *Vocati*, continued: although the *aṅ* [of the *luṅ* aorist] is absent, the root receives the *uva* augment by a sūtra [*vaceḥ um*, Pā. Sū. 7-4-20]; since it is *mit*, it comes after the last vowel; *guṇa*; *nighāta* by *tiṅ atiṅaḥ*. *Kva* (the word *kim*; in the sense of the locative the suffix *at* by *kimo 't*, Pā. Sū. 5-3-12; before *at*, *kva* is substituted for *kim* by *kvāti*, Pā. Sū. 7-2-105; loss of *a* by *yasyeti ca*; because *at* is *tit*, the *svarita* accent by *tit svaritam*, Pā. Sū. 6-1-185; before *ṛtam* — *kva ṛtam* — the *prakṛtibhāva* by *ṛtyakaḥ*, Pā. Sū. 6-1-128, since the next word begins with the *ṛ* of *ṛta*). *Pūrvyam* (*pūrvasmin bhavaḥ pūrvyam*; the suffix *yat* by *bhave chandasi*, Pā. Sū. 4-4-110; loss of *a* by *yasyeti ca*; accusative singular). *Gatam* (root *gam gatau*; the suffix *kta*; the loss of the nasal *m* by *anudāttopadeśavanatitanotyādīnām…*, Pā. Sū. 6-4-37; the form *gata*; accent of the suffix, final acute). *Bibharti* (root *ḍubhṛñ dhāraṇapoṣaṇayoḥ* [print: *bharaṇe*], *juhotyādi*; *laṭ*, third person singular, *tip*; *śluḥ* by *juhotyādibhyaḥ śluḥ*; reduplication in *ślu*; *i* in the reduplicate by *bhṛñām it*, Pā. Sū. 7-4-76; *guṇa* of the root vowel before the ending, followed by *r*; *nighāta* since it follows a non-verb). The Rik is closed with *‖ 4 ‖* and an ornament.
 
-## Rik 105.5 — printed pp. 462–467
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.5)**
 
@@ -12544,7 +12942,7 @@ The grammar of Rik 105.4 continues (noted briefly). *Vocati*, continued: althoug
 
 ---
 
-### Page 463 (PDF 483)
+### Printed p. 463
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 463.)*
 
@@ -12573,7 +12971,7 @@ O gods, you who are in the three worlds pervaded by the radiance of the shining 
 
 ---
 
-### Page 464 (PDF 484)
+### Printed p. 464
 
 *(Running head: left 464; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12600,7 +12998,7 @@ In this Ṛk, Sūrya in the heavenly world, Vāyu in the mid-region, and Agni on
 
 ---
 
-### Page 465 (PDF 485)
+### Printed p. 465
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 465. At the foot, the printer's signature "30 / VOLUME 6" [sic: as printed, noted only].)*
 
@@ -12628,7 +13026,7 @@ In this Ṛk, Sūrya in the heavenly world, Vāyu in the mid-region, and Agni on
 — the eight Vasus, the eleven Rudras, the twelve Ādityas, and Heaven and Earth together: these are the thirty-three deities. Prajāpati" *(the passage continues on p. 466: "…among these themselves")*
 
 ---
-### Page 466 (PDF 486)
+### Printed p. 466
 
 *(Running head: left 466; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12659,7 +13057,7 @@ In the Aitareya Brāhmaṇa too —
 
 ---
 
-### Page 467 (PDF 487)
+### Printed p. 467
 
 *(Running head: left "A. 1 A. 7 Va. 20"; centre "Ṛgvedasaṃhitā"; right 467.)*
 
@@ -12673,11 +13071,12 @@ Grammar page, noted briefly. *Sthana* (root *as bhuvi*; *loṭ*, second person p
 
 ---
 
-### Page 468 (PDF 488)
+### Printed p. 468
 
 *(Running head: left 468; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
-## Rik 105.6 — printed pp. 468–471
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.6)**
 
@@ -12703,7 +13102,7 @@ Grammar page, noted briefly. *Sthana* (root *as bhuvi*; *loṭ*, second person p
 
 ---
 
-### Page 469 (PDF 489)
+### Printed p. 469
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 469.)*
 
@@ -12729,7 +13128,7 @@ O gods, where has gone your practice of truth, which gives me the desired object
 — here the word *ṛta* means Āditya; and since the word *dharṇasi* is read among the names of strength (*Ni.* 3-9), it means 'strength', or power. 'In the whole of it, among you, where has gone the power of Āditya, which has the character of ability to favour his devotees?' — such a meaning, too, is possible, so Skandasvāmin has explained."
 
 ---
-### Page 470 (PDF 490)
+### Printed p. 470
 
 *(Running head: left 470; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12752,13 +13151,14 @@ Grammar pages, noted briefly. *Dharṇasi* (root *dhṛṅ dhāraṇe*; the form
 
 ---
 
-### Page 471 (PDF 491)
+### Printed p. 471
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 471.)*
 
 — the grammar of Rik 105.6 concludes (noted briefly). *Mahaḥ* (from *mahataḥ*, the Vedic loss of the *at* before the ending; or else from the root *maha pūjāyām* with *kvip* by *kvip ca*, Pā. Sū. 3-2-76; in either way the word has a single vowel, so the ending is acute by *sāvekācas tṛtīyādiḥ*, Pā. Sū. 6-1-168). *Krāmema* (root *kramu pādavikṣepe*; *liṅ*, first person plural, *mas*; the loss of *s* by *nityaṃ ṅitaḥ*; *śap*; the lengthening by *kramaḥ parasmaipadeṣu*, Pā. Sū. 7-3-76; the *yāsuṭ* augment by *yāsuṭ parasmaipadeṣūdātto ṅic ca*, Pā. Sū. 3-4-103; *iy* by *ato yeyaḥ*, Pā. Sū. 7-2-80; loss of *y* by *lopo vyor vali*; *guṇa*; the form *krāmema*; *nighāta*). *Dūḍhyaḥ* (formed under *pṛṣodarādīni yathopadiṣṭam*, Pā. Sū. 6-3-109, the form being as taught in the *pṛṣodarādi* list; as the root *dhyai* [*ṭhyai*, as printed [?]] is read there, the *ū* for the *r* of the prior member *dur*, and *ṣṭutva* of the first letter of the latter member by a *nipātana*; *savarṇadīrgha*; where an *udātta* is replaced by *yaṇ*, *svarita* by *udāttasvaritayor yaṇaḥ svaritaḥ*, Pā. Sū. 8-2-4). The Rik is closed with *‖ 6 ‖* and an ornament.
 
-## Rik 105.7 — printed pp. 471–476
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.7)**
 
@@ -12769,7 +13169,7 @@ Grammar pages, noted briefly. *Dharṇasi* (root *dhṛṅ dhāraṇe*; the form
 
 ---
 
-### Page 472 (PDF 492)
+### Printed p. 472
 
 *(Running head: left 472; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 105".)*
 
@@ -12793,7 +13193,7 @@ Grammar pages, noted briefly. *Dharṇasi* (root *dhṛṅ dhāraṇe*; the form
 
 ---
 
-### Page 473 (PDF 493)
+### Printed p. 473
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 473.)*
 
@@ -12821,7 +13221,7 @@ In the Bṛhaddevatā, describing his greatness — that Trita, the foremost amo
 — promptly knowing his praise, filled with knowledge and the power of knowledge, informed the other ṛṣis that this ṛṣi is full of greatness and is endowed with praise, and [made known] the mental pain of his wish to sacrifice. In Skandasvāmin's bhāṣya too" *(the passage continues on p. 474: "…his **yogaiśvarya**, the greatness")*
 
 ---
-### Page 474 (PDF 494)
+### Printed p. 474
 
 *(Running head: left 474; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12855,7 +13255,7 @@ In the Bṛhaddevatā, describing his greatness — that Trita, the foremost amo
 
 ---
 
-### Page 475 (PDF 495)
+### Printed p. 475
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 475.)*
 
@@ -12867,11 +13267,12 @@ Grammar pages, noted briefly. *Asmi* (root *as bhuvi*; *laṭ*, first person sin
 
 ---
 
-### Page 476 (PDF 496)
+### Printed p. 476
 
 *(Running head: left 476; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
-## Rik 105.8 — printed pp. 476–480
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.8)** *(metre: Mahābṛhatī Yavamadhyā, per the Sūkta's introduction)*
 
@@ -12897,7 +13298,7 @@ Grammar pages, noted briefly. *Asmi* (root *as bhuvi*; *laṭ*, first person sin
 
 ---
 
-### Page 477 (PDF 497)
+### Printed p. 477
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 477.)*
 
@@ -12917,7 +13318,7 @@ Grammar pages, noted briefly. *Asmi* (root *as bhuvi*; *laṭ*, first person sin
 O Indra, as co-wives crowd round their husband on all sides and torment him, the side-stones of this well crowd round me and press me on every side. O Indra of manifold deeds, mental pains eat me, your devotee, in many ways, as a rat gnaws the thread laid in the weaver's loom, or as it licks its own tail dipped in ghee and the like. O Heaven and Earth, know well this sorrow of mine, hear my hymn and lift me up out of the sorrow.
 
 ---
-### Page 478 (PDF 498)
+### Printed p. 478
 
 *(Running head: left 478; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -12942,7 +13343,7 @@ The Nirukta-author has given this explanation of this Ṛk:
 
 ---
 
-### Page 479 (PDF 499)
+### Printed p. 479
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 479.)*
 
@@ -12968,13 +13369,14 @@ Grammar pages, noted briefly. *Tapanti* (root *tapa santāpe*; *laṭ*, third pe
 
 ---
 
-### Page 480 (PDF 500)
+### Printed p. 480
 
 *(Running head: left 480; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
 — "*mūṣa*, that is, *mūṣikā*, mice: the purport is that these two words are formed from the root *muṣa*." *Śiśnā* (root *śnā śauce*, *adādi*; the suffix *ka* by the statement *ghañarthe kavidhānaṃ sthāsnāpāvyadhihaniyudhyartham*, 'in the sense of *ghañ*, the suffix *ka* is prescribed [for roots] *sthā*, *snā*, *pā*, *vyadhi*, *hani*, *yudh*' [as read]; in the Veda *s* → *ś* by *varṇavyatyaya*; the doubling of the root before *ka* by the statement *kṛñādīnāṃ ke dve bhavata iti vaktavyam*, Kā. 6-1-12-1; *i* in the reduplicate by *bahulaṃ chandasi*, Pā. Sū. 7-4-78; the neuter plural *śi*, then lengthening and so on; the loss of *śi* by *śeś chandasi bahulam*, Pā. Sū. 6-1-70). *Adanti* (root *ada bhakṣaṇe*; *laṭ*, third person plural; *nighāta*). *Stotāram* (root *ṣṭuñ stutau*; the suffix *tṛc* in the active sense; the final acute by *cito 'ntodāttaḥ*, Pā. Sū. 6-1-166; before *am*, *guṇa* of *ṛ* by *ṛto 'ñ sarvanāmasthānayoḥ*, Pā. Sū. 7-3-110, with *raparatva*; the lengthening of the penult by *āpṛn tṛc…*, Pā. Sū. 6-4-11). The Rik is closed with *‖ 8 ‖* and an ornament.
 
-## Rik 105.9 — printed pp. 480–484
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.9)**
 
@@ -12985,7 +13387,7 @@ Grammar pages, noted briefly. *Tapanti* (root *tapa santāpe*; *laṭ*, third pe
 
 ---
 
-### Page 481 (PDF 501)
+### Printed p. 481
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 481. At the foot, the printer's signature "31 / VOLUME 6" [sic: as printed, noted only].)*
 
@@ -13012,7 +13414,7 @@ Grammar pages, noted briefly. *Tapanti* (root *tapa santāpe*; *laṭ*, third pe
 In these seven rays of the sun, which are in the form of the seven vital breaths, my navel has spread widely. Trita, who has crossed the darkness of ignorance and is the son of the waters, has known this earlier story of his. This ṛṣi of illumined knowledge, in order to come out of the well, [praises] these rays, which are his own kin *(continued on p. 482)*
 
 ---
-### Page 482 (PDF 502)
+### Printed p. 482
 
 *(Running head: left 482; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13042,7 +13444,7 @@ In Ṛks such as these it is said that Trita, as an inhabitant of the mid-region
 
 ---
 
-### Page 483 (PDF 503)
+### Printed p. 483
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 483.)*
 
@@ -13077,7 +13479,7 @@ In Ṛks such as these it is said that Trita, as an inhabitant of the mid-region
 
 ---
 
-### Page 484 (PDF 504)
+### Printed p. 484
 
 *(Running head: left 484; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13087,7 +13489,8 @@ In Ṛks such as these it is said that Trita, as an inhabitant of the mid-region
 
 Grammar page, noted briefly. *Ātatā* (root *tanu vistāre*; *niṣṭhā* in the passive, *kta*, Pā. Sū. 3-2-102; since it is *kit*, the loss of the nasal by *anudāttopadeśavanatitanotyādīnām*, Pā. Sū. 6-4-37; being compounded with the *gati*-named *ā(ṅ)*, the accent of the prior member by *gatir anantaraḥ*, Pā. Sū. 6-2-49; the feminine *ṭāp* by *ajādyatas ṭāp*). *Veda* (root *vida jñāne*; *laṭ*, third person singular, *tip*; *ṇal* by *vido laṭo vā*, Pā. Sū. 3-4-83; *guṇa* of the light penult; *nighāta*). *Jāmitvāya* (root *jam* in the sense of going: *jamati gacchati iti jāmiḥ*, with the Uṇādi suffix *iṇ*; as *ñit*, the *vṛddhi* of the penult by *ata upadhāyāḥ*, Pā. Sū. 7-2-116; *jāmeḥ bhāvaḥ jāmitvam*, the suffix *tva* by *tasya bhāvas tvatalau*, Pā. Sū. 5-1-119; the final acute from the suffix; fourth case singular). *Rebhati* (root *rebhṛ śabde*, *bhvādi*; *laṭ*, third person singular; *nighāta*). The Rik is closed with *‖ 9 ‖* and a rule of dashes.
 
-## Rik 105.10 — printed pp. 484–489
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.10)**
 
@@ -13098,7 +13501,7 @@ Grammar page, noted briefly. *Ātatā* (root *tanu vistāre*; *niṣṭhā* in t
 
 ---
 
-### Page 485 (PDF 505)
+### Printed p. 485
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 485.)*
 
@@ -13117,7 +13520,7 @@ Grammar page, noted briefly. *Ātatā* (root *tanu vistāre*; *niṣṭhā* in t
 "The *ukṣaṇaḥ* are the five who 'sprinkle' (the showerers who rain down desires). 'May Indra, Tvaṣṭṛ, Varuṇa, Agni, Aryaman, Savitṛ grant us [that] boon' — the five deities set forth by this half-Ṛk (*Ṛ.* 1-1073); or else the five are Agni, Vāyu, Sūrya, Candramas and Vidyut (lightning). So the Śāṭyāyanaka says: 'these are the five lights that shine in these worlds: Agni on the earth; Vāyu in the mid-region; Āditya in the sky; the Moon among the stars; lightning in the waters' — *nakṣatre* means the world of the stars; *apsu*, in the waters in the clouds. The Taittirīya also says the same: 'Agni on the earth, Vāyu in the mid-region, Sūrya in the sky, the Moon in the directions, the stars in the heavenly world.' These five deities have stood (*tasthuḥ*) in the middle of the great (*mahaḥ*), wide heaven (*divaḥ*). Among the gods (*devatrā*), swiftly (*nu*), my hymn which is to be recited (*pravācyam*), worthy of the gods: towards it they come together (*sadhrīcīnāḥ*), simultaneously; those gods accept my service, and afterwards they turn back (*ni vavṛtuḥ*): satisfied, they go back. [The rest] as before." *(Grammatical tail, noted briefly:* *ukṣaṇaḥ*, no lengthening of the penult; *devatrā*, the suffix *tra* in the locative sense; *pravācyam*, *yat* after *vāc* with the causal; *sadhrīcīnāḥ*, from *sahāñc* with *kvin*, loss of the nasal, *sadhri* for *saha*, Pā. Sū. 6-395; *vavṛtuḥ*, *liṭ* in the Vedic present sense, middle/active by *vyatyaya*, lengthening of the reduplicate in the Saṃhitā.)
 
 ---
-### Page 486 (PDF 506)
+### Printed p. 486
 
 *(Running head: left 486; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13149,7 +13552,7 @@ The five deities who are in the middle of the exceedingly wide heavenly world an
 
 ---
 
-### Page 487 (PDF 507)
+### Printed p. 487
 
 *(Running head: left "A. 1 A. 7 Va. 21"; centre "Ṛgvedasaṃhitā"; right 487.)*
 
@@ -13179,7 +13582,7 @@ The five deities who are in the middle of the exceedingly wide heavenly world an
 
 ---
 
-### Page 488 (PDF 508)
+### Printed p. 488
 
 *(Running head: left 488; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13189,13 +13592,14 @@ Grammar pages, noted briefly. *Ukṣaṇaḥ* (the word *ukṣan*; before *jas*,
 
 ---
 
-### Page 489 (PDF 509)
+### Printed p. 489
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 489.)*
 
 — by *ādi-hal-śeṣa*; *a* for the vowel by *uraṭ*; when *t* follows, *ādihalśeṣa*; the lengthening of the reduplicate in the Saṃhitā by *anyeṣām api dṛśyate*, Pā. Sū. 6-3-137; *nighāta*, since it follows a non-verb). The Rik is closed with *‖ 10 ‖* and an ornament.
 
-## Rik 105.11 — printed pp. 489–494
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.11)**
 
@@ -13217,7 +13621,7 @@ Grammar pages, noted briefly. *Ukṣaṇaḥ* (the word *ukṣan*; before *jas*,
 > *suparṇāḥ | raśmināmaitat | śobhanapatanā ete sūryaraśmaya ārodhane sarvasyāvarake vyāpte divo 'ntarikṣasya madhya āsate vartante | te sūryaraśmayaḥ patho mārgād vṛkam araṇyaśvānaṃ sedhanti | niṣedhanti | nivārayanti | kīdṛśaṃ | yahvatīrma…* *(the passage is cut at the foot of p. 489 and continues on p. 490)*
 
 ---
-### Page 490 (PDF 510)
+### Printed p. 490
 
 *(Running head: left 490; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13242,7 +13646,7 @@ The charmingly flying rays of the sun stay in the middle of the all-pervading mi
 
 ---
 
-### Page 491 (PDF 511)
+### Printed p. 491
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 491.)*
 
@@ -13294,7 +13698,7 @@ The charmingly flying rays of the sun stay in the middle of the all-pervading mi
 
 ---
 
-### Page 492 (PDF 512)
+### Printed p. 492
 
 *(Running head: left 492; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13306,18 +13710,19 @@ Grammar pages, noted briefly. *Suparṇāḥ* (*śobhanāḥ parṇāḥ yasya s
 
 ---
 
-### Page 493 (PDF 513)
+### Printed p. 493
 
 *(Running head: left "A. 1 A. 7 Va. 22 [?]"; centre "Ṛgvedasaṃhitā"; right 493.)*
 
 The grammar of Rik 105.11 continues and concludes (noted briefly). *Āsate* (root *āsa upaveśane*, *adādi*; *laṭ*, third person plural, middle; *ata* for *jh* by *ātmanepadeṣv anataḥ*, Pā. Sū. 7-1-5; *e* for the *ṭi*; *nighāta* since it follows a non-verb). *Ārodhane* (*ārudhyate āvriyate 'nena iti ārodhanam*; root *rudhir āvaraṇe*; *lyuṭ* in the instrumental sense; *ana* by *yuvor anākau*, Pā. Sū. 7-2-1; *guṇa* of the light penult; because the suffix is *lit*, the acute before the suffix by *liti*). *Sedhanti* (root *ṣidhu gatyām*: though by itself it denotes motion, with *ni* understood it denotes 'prevent'; *laṭ*, third person plural; *nighāta*). *Pathaḥ* (the word *pathin*; fifth case singular; being a *bha*-word the *ṭi* is lost by *bhasya ṭer lopaḥ*, Pā. Sū. 7-1-88; since the ending is *anudātta*, by *anudāttasya ca yatrodāttalopaḥ*, Pā. Sū. 6-1-161, the ending is acute; in Yāska's view the fifth case is here in the sense of the third). *Yahvatīḥ* (*yahva* is a name for 'great'; the suffix *kvip* in the sense of conduct by the vārttika *sarvaprātipadikebhyaḥ kvib vā vaktavyaḥ*; the name 'root' by *sanādyantā dhātavaḥ*; then *laṭ* with *śatṛ*, the form *yahvat*; the feminine by *ugitaś ca*, Pā. Sū. 4-1-6, *ṅīp*; no *num*, because the *āgama*-teaching is not invariable; since *num* is absent, the accent of the *nadī* by *śatur anumo nadyajādī*, does not apply by *vyatyaya*). *Apaḥ* (*ūḍidaṃ padādi*, Pā. Sū. 6-1-171: the ending is acute). The Rik is closed with *‖ 11 ‖* and an ornament.
 
 ---
-### Page 494 (PDF 514)
+### Printed p. 494
 
 *(Running head: left 494; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
-## Rik 105.12 — printed pp. 494–499
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.12)**
 
@@ -13346,7 +13751,7 @@ The grammar of Rik 105.11 continues and concludes (noted briefly). *Āsate* (roo
 
 ---
 
-### Page 495 (PDF 515)
+### Printed p. 495
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 495.)*
 
@@ -13371,7 +13776,7 @@ O gods, your strength, which is new, worthy of praise and fit to be recited by t
 
 ---
 
-### Page 496 (PDF 516)
+### Printed p. 496
 
 *(Running head: left 496; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13402,7 +13807,7 @@ In many Ṛks such as these, all the deities — Indra, Varuṇa, Agni and the r
 
 ---
 
-### Page 497 (PDF 517)
+### Printed p. 497
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 497. At the foot, the printer's signature "32 / VOLUME 6" [sic: as printed, noted only].)*
 
@@ -13430,7 +13835,7 @@ In many Ṛks such as these, all the deities — Indra, Varuṇa, Agni and the r
 Grammar pages, noted briefly. *Ukthyam* (root *vaca paribhāṣaṇe*; an Uṇādi suffix *than*; *c* → *k* by *co kuḥ*; *saṃprasāraṇa* of *va*, the form *ukta*, then *ukthāya arham → ukthyam*, with *yat* in the sense of 'worthy of'; the *svarita* accent by *tit svaritam*, Pā. Sū. 6-1-185). *Hitam* (root *ḍudhāñ dhāraṇapoṣaṇayoḥ*; *kta* in the passive by *niṣṭhā*, Pā. Sū. 3-2-102; *hi* for the root by *dadhāter hiḥ*, Pā. Sū. 3-2-42; the final acute from the suffix) *(the grammar continues on p. 498)*
 
 ---
-### Page 498 (PDF 518)
+### Printed p. 498
 
 *(Running head: left 498; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13438,11 +13843,12 @@ The grammar of Rik 105.12 continues and concludes (noted briefly). *Devāsaḥ* 
 
 ---
 
-### Page 499 (PDF 519)
+### Printed p. 499
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 499.)*
 
-## Rik 105.13 — printed pp. 499–503
+
+#### Ṛk 13
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.13)**
 
@@ -13467,7 +13873,7 @@ The grammar of Rik 105.12 continues and concludes (noted briefly). *Devāsaḥ* 
 
 **॥ प्रतिपदार्थः ॥ — Pratipadārtha (Rik 105.13), Page 500**
 
-### Page 500 (PDF 520)
+### Printed p. 500
 
 *(Running head: left 500; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13498,7 +13904,7 @@ As described in Ṛks beginning in this way, here also it is said that Agni has 
 
 ---
 
-### Page 501 (PDF 521)
+### Printed p. 501
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 501.)*
 
@@ -13536,7 +13942,7 @@ As described in Ṛks beginning in this way, here also it is said that Agni has 
 Grammar pages, noted briefly. *Āpyam* (root *āpḷ vyāptau*; the causal *ṇic* by *hetumati ca*, Pā. Sū. 3-1-26; after the causal, the suffix *i* by an Uṇādi rule *ajer iḥ* [?], U. Sū. 4-578; loss of *ṇi* by *ṇer aniṭi*, Pā. Sū. 6-4-51; the form *āpi*; the sense of the abstract, from it—) *(the grammar continues on p. 502)*
 
 ---
-### Page 502 (PDF 522)
+### Printed p. 502
 
 *(Running head: left 502; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13544,11 +13950,12 @@ The grammar of Rik 105.13 continues and concludes (noted briefly). *Āpyam*, con
 
 ---
 
-### Page 503 (PDF 523)
+### Printed p. 503
 
 *(Running head: left "A. 1 A. 7 Va. 22 [?]"; centre "Ṛgvedasaṃhitā"; right 503.)*
 
-## Rik 105.14 — printed pp. 503–506
+
+#### Ṛk 14
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.14)**
 
@@ -13577,7 +13984,7 @@ The grammar of Rik 105.13 continues and concludes (noted briefly). *Āpyam*, con
 
 ---
 
-### Page 504 (PDF 524)
+### Printed p. 504
 
 *(Running head: left 504; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13609,7 +14016,7 @@ May Agni, who calls the gods, who is exceedingly wise, endowed with generosity a
 
 ---
 
-### Page 505 (PDF 525)
+### Printed p. 505
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 505.)*
 
@@ -13635,13 +14042,14 @@ May Agni, who calls the gods, who is exceedingly wise, endowed with generosity a
 Grammar page, noted briefly. *Acchā* (*nipātasya ca*, Pā. Sū. 6-3-136: lengthening in the Saṃhitā). *Havyā* (the neuter plural *havyāni*; the loss of *śi* by *śeś chandasi bahulam*, Pā. Sū. 6-1-70). *Suṣūdati* (root *ṣūda kṣaraṇe*; *leṭ*, third person singular, *tip*; the augment *aṭ* by *leṭo 'ḍāṭau*, Pā. Sū. 3-4-94; *śap* becomes *ślu* by *bahulaṃ chandasi*, Pā. Sū. 2-4-76; the doubling of the root by *ślau*, Pā. Sū. 6-1-10; shortening of the reduplicate; *ṣatva* by *ādeśapratyayayoḥ*; *nighāta* as it follows a non-verb) *(the grammar continues on p. 506)*
 
 ---
-### Page 506 (PDF 526)
+### Printed p. 506
 
 *(Running head: left 506; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
 The grammar of Rik 105.14 concludes (noted briefly). *Medhiraḥ* (*medhā asya asti iti medhiraḥ*: by the vārttika *medhārathābhyām iranirac cau vaktavyau*, Pā. Sū. 5-2-109-3, the suffix *iran* in the sense of 'possessing' after the word *medhā*; loss of *ā* by *yasyeti ca*, Pā. Sū. 6-4-148; the form *medhira*; since the suffix is *nit*, the initial acute by *ñnityādir nityam*, Pā. Sū. 6-1-197; nominative singular). The Rik is closed with *‖ 14 ‖* and an ornament.
 
-## Rik 105.15 — printed pp. 506–510
+
+#### Ṛk 15
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.15)**
 
@@ -13664,7 +14072,7 @@ The grammar of Rik 105.14 concludes (noted briefly). *Medhiraḥ* (*medhā asya 
 
 ---
 
-### Page 507 (PDF 527)
+### Printed p. 507
 
 *(Running head: left "A. 1 A. 7 Va. 22 [?]"; centre "Ṛgvedasaṃhitā"; right 507.)*
 
@@ -13687,7 +14095,7 @@ Varuṇa, who wards off what is undesired, performs the protecting rite. We pray
 
 ---
 
-### Page 508 (PDF 528)
+### Printed p. 508
 
 *(Running head: left 508; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 105".)*
 
@@ -13705,7 +14113,7 @@ Varuṇa, who wards off what is undesired, performs the protecting rite. We pray
 
 ---
 
-### Page 509 (PDF 529)
+### Printed p. 509
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 509.)*
 
@@ -13733,7 +14141,7 @@ Varuṇa, who wards off what is undesired, performs the protecting rite. We pray
 Grammar pages, noted briefly. *Brahma* (the word *brahman*; in the neuter, the loss of the *su* ending by *svamor napuṃsakāt*, Pā. Sū. 2-1-23; the loss of *n* by *nalopaḥ prātipadikāntasya*, Pā. Sū. 8-2-7; lengthening in the Saṃhitā by *ānyeṣām api dṛśyate*, Pā. Sū. 6-3-137) *(the grammar continues on p. 510)*
 
 ---
-### Page 510 (PDF 530)
+### Printed p. 510
 
 *(Running head: left 510; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13741,11 +14149,12 @@ The grammar of Rik 105.15 continues and concludes (noted briefly; numerals small
 
 ---
 
-### Page 511 (PDF 531)
+### Printed p. 511
 
 *(Running head: left "A. 1 A. 7 Va. 22"; centre "Ṛgvedasaṃhitā"; right 511.)*
 
-## Rik 105.16 — printed pp. 511–516
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.16)**
 
@@ -13768,7 +14177,7 @@ The grammar of Rik 105.15 continues and concludes (noted briefly; numerals small
 
 ---
 
-### Page 512 (PDF 532)
+### Printed p. 512
 
 *(Running head: left 512; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -13796,7 +14205,7 @@ In this Ṛk the greatness of Āditya is praised. In this description, since the
 
 ---
 
-### Page 513 (PDF 533)
+### Printed p. 513
 
 *(Running head: left "A. 1 A. 7 Va. 23"; centre "Ṛgvedasaṃhitā"; right 513. At the foot, the printer's signature "33 / VOLUME 6" [sic: as printed, noted only].)*
 
@@ -13828,7 +14237,7 @@ According to the second meaning given by Sāyaṇa, [the sense is] the sun who i
 > *ye te panthāḥ savitaḥ pūrvyāso 'reṇavaḥ sukṛtā antarikṣe | tebhir no adya pathibhiḥ sugebhī rakṣā ca no adhi ca brūhi deva ‖* (*Ṛ. Saṃ.* 1-35-11 as read)" *(Kannada; the Sanskrit of the Ṛks is as read, not completed from memory.)*
 
 ---
-### Page 514 (PDF 534)
+### Printed p. 514
 
 *(Running head: left 514; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 105".)*
 
@@ -13864,7 +14273,7 @@ The same idea is stated in the Muṇḍaka Upaniṣad also:
 
 ---
 
-### Page 515 (PDF 535)
+### Printed p. 515
 
 *(Running head: left "A. 1 A. 7 Va. 23"; centre "Ṛgvedasaṃhitā"; right 515.)*
 
@@ -13878,13 +14287,14 @@ Grammar pages, noted briefly. *Panthāḥ* (root *pathḷ gatau*; the suffix *in
 
 ---
 
-### Page 516 (PDF 536)
+### Printed p. 516
 
 *(Running head: left 516; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
 The grammar of Rik 105.16 concludes (noted briefly). *Devāḥ* (vocative plural; *nighāta* by *āmantritasya ca*, Pā. Sū. 8-1-19). *Atikrame* (root *kramu pādavikṣepe*; the suffix *ken* in the sense of the *kṛtya* by *kṛtyārthe tavaikenkenyatvanaḥ*, Pā. Sū. 3-4-14; because it is *nit*, the initial acute by *ñnityādir nityam*, Pā. Sū. 6-1-197). *Martāsaḥ* (the word *marta*; before *jas*, the *asuk* augment by *ājjaser asuk*, Pā. Sū. 7-1-50; *nighāta* by *āmantritasya ca*). *Paśyatha* (root *dṛśir prekṣaṇe*; *laṭ*, second person [plural], *tha*; with *śap* following, *paśya* for the root by *pāghrādhmā…*, Pā. Sū. 7-3-78; *nighāta*). The Rik is closed with *‖ 16 ‖* and an ornament.
 
-## Rik 105.17 — printed pp. 516–520
+
+#### Ṛk 17
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.17)**
 
@@ -13902,7 +14312,7 @@ The grammar of Rik 105.16 concludes (noted briefly). *Devāḥ* (vocative plural
 
 ---
 
-### Page 517 (PDF 537)
+### Printed p. 517
 
 *(Running head: left "A. 1 A. 7 Va. 23"; centre "Ṛgvedasaṃhitā"; right 517.)*
 
@@ -13926,7 +14336,7 @@ The ṛṣi named Trita, thrown into the well, calls on the gods for protection.
 "Trita, fallen into the well, invokes the Gods for succour ; Brihaspati, who liberates many from sin, heard (the supplication). Heaven and earth, be conscious of this (my affliction)."
 
 ---
-### Page 518 (PDF 538)
+### Printed p. 518
 
 *(Running head: left 518; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 15 Sū. 105".)*
 
@@ -13960,7 +14370,7 @@ To show that the word *aṃhūra* denotes a sin that is the cause of sorrow, the
 
 ---
 
-### Page 519 (PDF 539)
+### Printed p. 519
 
 *(Running head: left "A. 1 A. 7 Va. 23"; centre "Ṛgvedasaṃhitā"; right 519.)*
 
@@ -13970,11 +14380,12 @@ Grammar page, noted briefly. *Havate* (root *hveñ spardhāyāṃ śabde ca*; *l
 
 ---
 
-### Page 520 (PDF 540)
+### Printed p. 520
 
 *(Running head: left 520; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
-## Rik 105.18 — printed pp. 520–526
+
+#### Ṛk 18
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.18)**
 
@@ -13997,7 +14408,7 @@ Grammar page, noted briefly. *Havate* (root *hveñ spardhāyāṃ śabde ca*; *l
 
 ---
 
-### Page 521 (PDF 541)
+### Printed p. 521
 
 *(Running head: left "A. 1 A. 7 Va. 23"; centre "Ṛgvedasaṃhitā"; right 521.)*
 
@@ -14015,7 +14426,7 @@ Grammar page, noted briefly. *Havate* (root *hveñ spardhāyāṃ śabde ca*; *l
 Once, when I was going along the road, a red-coloured wolf saw me. After that, seeing me, from the longing to eat me, as a carpenter troubled by a pain in the back raises his body upward to relieve his back, so this wolf too raised up his body and came rushing at me. O Heaven and Earth, know this sorrow of mine.
 
 ---
-### Page 522 (PDF 542)
+### Printed p. 522
 
 *(Running head: left 522; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -14034,7 +14445,7 @@ The Nirukta-author, when giving the derivation of the word *vṛka*, takes this 
 
 ---
 
-### Page 523 (PDF 543)
+### Printed p. 523
 
 *(Running head: left "A. 1 A. 7 Va. 23 [?]"; centre "Ṛgvedasaṃhitā"; right 523.)*
 
@@ -14055,7 +14466,7 @@ Here the Bṛhaddevatā-writer shows two kinds of defect in Yāska: first, Yāsk
 
 ---
 
-### Page 524 (PDF 544)
+### Printed p. 524
 
 *(Running head: left 524; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -14094,7 +14505,7 @@ Here the Bṛhaddevatā-writer shows two kinds of defect in Yāska: first, Yāsk
 
 ---
 
-### Page 525 (PDF 545)
+### Printed p. 525
 
 *(Running head: left "A. 1 A. 7 Va. 23"; centre "Ṛgvedasaṃhitā"; right 525.)*
 
@@ -14103,13 +14514,14 @@ Here the Bṛhaddevatā-writer shows two kinds of defect in Yāska: first, Yāsk
 Grammar pages, noted briefly. *Sakṛt* (*ekasya sakṛc ca*, Pā. Sū. 5-4-19: formed as a *nipātana* in the counting of the repetition of an action). *Vṛkaḥ* (root *vṛñ varaṇe*; the suffix *ka* by *svṛbhūśuṣimuṣibhyaḥ kit*, U. Sū. 3-321; since it is *kit*, no *guṇa* of the root). *Pathā* (the word *pathin*; before the third case singular, the *bha*-designation and loss of *ṭi* by *bhasya ṭer lopaḥ*; the ending is acute by *anudāttasya ca yatrodāttalopaḥ*, Pā. Sū. 6-1-161). *Yantam* (root *yā prāpaṇe*; *śatṛ* in the sense of *laṭ*; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ*, Pā. Sū. 2-4-72; since *śatṛ* is *apit* it is treated as *ṅit* [*sārvadhātukam apit*]; loss of *ā* by *āto lopa iṭi ca*, Pā. Sū. 6-4-94; accent of the suffix, initial acute; accusative singular). *Dadarśa* (root *dṛśir prekṣaṇe*; *liṭ*, third person singular; because of the connection with *hi*, the prohibition of *nighāta* by *hica*; *ṇal*; since it is *lit*, the acute before the suffix by *liti*, Pā. Sū. 6-1-193). *Jihīte* (root *ohāṅ gatau*, *juhotyādi*; *laṭ*, third person singular, *ta*; *e* for the *ṭi* by *ṭita ātmanepadānāṃ ṭere*; *ślu* by *juhotyādibhyaḥ śluḥ*, Pā. Sū. 2-4-75; the doubling of the root by *ślau*; *i* in the reduplicate by *bhṛñām it*, Pā. Sū. 7-4-76; *cutva* and *jaśtva* by *kuhoś cuḥ*; *ī* for the final *ā* by *ī halyaghoḥ*, Pā. Sū. 6-4-113; *nighāta*). *Nicāyya* (root *cāyṛ pūjānicāmanayoḥ*; since roots are accepted as having many senses, here used in the sense of 'seeing'; *lyap* for *ktvā* in a compound whose first member is not *nañ* by *samāse 'nañpūrve ktvo lyap*, Pā. Sū. 7-1-37; the lengthening in the Saṃhitā by *ānyeṣām api dṛśyate*, Pā. Sū. 6-3-137). *Pṛṣṭyāmayī* (root *spṛśa saṃsparśane*; *spṛśyate 'nena iti spṛṣṭiḥ*, with *ktin* in the instrumental sense; *ṣatva* of the *ś* by *vraścabhrasja…*; *ṭutva* of the *t*; the Vedic loss of the *s* of the root; *pṛṣṭyāmayaḥ asya asti iti pṛṣṭyāmayī*" *(the grammar continues on p. 526)*
 
 ---
-### Page 526 (PDF 546)
+### Printed p. 526
 
 *(Running head: left 526; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
 The grammar of Rik 105.18 concludes (noted briefly). *Pṛṣṭyāmayī*, concluded: the suffix *ini* in the sense of 'having' by *ata iniṭhanau*, Pā. Sū. 5-2-115; loss of *a* by *yasyeti ca*; the accent of the suffix, final acute. The Rik is closed with *‖ 18 ‖* and an ornament.
 
-## Rik 105.19 — printed pp. 526–529
+
+#### Ṛk 19
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 105.19)** *(the last Ṛk of the Sūkta; Triṣṭubh)*
 
@@ -14133,7 +14545,7 @@ The grammar of Rik 105.18 concludes (noted briefly). *Pṛṣṭyāmayī*, concl
 
 ---
 
-### Page 527 (PDF 547)
+### Printed p. 527
 
 *(Running head: left "A. 1 A. 7 Va. 23"; centre "Ṛgvedasaṃhitā"; right 527.)*
 
@@ -14156,7 +14568,7 @@ By the help of this hymn of ours, which is fit to be proclaimed aloud, may we, b
 
 ---
 
-### Page 528 (PDF 548)
+### Printed p. 528
 
 *(Running head: left "428" [sic: printed for 528; the numeral is a misprint]; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 105".)*
 
@@ -14174,7 +14586,7 @@ Grammar pages, noted briefly. *Enā* (the word *idam*; before the third case sin
 
 ---
 
-### Page 529 (PDF 549)
+### Printed p. 529
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 529. At the foot, the printer's signature "34 / VOLUME 6" [sic: as printed, noted only].)*
 
@@ -14186,7 +14598,7 @@ The grammar of Rik 105.19 concludes (noted briefly). *Sarvavīrāḥ* (*sarve v�
 
 ---
 
-## Sūkta 106
+## Sūkta 106 (Maṇḍala 1)
 
 **ನೂರಆರನೆಯ ಸೂಕ್ತವು** — *nūraāraneya sūktavu*, "the hundred-and-sixth Sūkta" *(Kannada heading)*
 
@@ -14200,7 +14612,7 @@ The grammar of Rik 105.19 concludes (noted briefly). *Sarvavīrāḥ* (*sarve v�
 **अनुवादवु — Anuvāda (Kannada):** "From this Sūkta the sixteenth *anuvāka* of the first Maṇḍala begins. In this anuvāka (106–115) there are ten Sūktas [the Sanskrit above says seventeen: *saptadaśa*]. Among them, this Sūkta *indraṃ mitram* is the first. It has seven Ṛks. In the Anukramaṇikā — '*indraṃ mitraṃ*' *(the passage continues on p. 530)*
 
 ---
-### Page 530 (PDF 550)
+### Printed p. 530
 
 *(Running head: left 530; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14219,7 +14631,8 @@ The Anuvāda of Sūkta 106 concludes: "…*saptā triṣṭubantam*' ['the last 
 - देवता — विश्वेदेवाः — *Deity: the Viśvedevas.*
 - छन्दः — १–६ जगती । ७ त्रिष्टुप् — *Metre: Ṛks 1–6 Jagatī; 7 Triṣṭubh.*
 
-## Rik 106.1 — printed pp. 530–534
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 106.1)**
 
@@ -14230,7 +14643,7 @@ The Anuvāda of Sūkta 106 concludes: "…*saptā triṣṭubantam*' ['the last 
 
 ---
 
-### Page 531 (PDF 551)
+### Printed p. 531
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 531.)*
 
@@ -14258,7 +14671,7 @@ For our protection we invoke Indra, Mitra, Varuṇa, Agni, the strength that has
 
 ---
 
-### Page 532 (PDF 552)
+### Printed p. 532
 
 *(Running head: left 532; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14294,7 +14707,7 @@ For our protection we invoke Indra, Mitra, Varuṇa, Agni, the strength that has
 
 ---
 
-### Page 533 (PDF 553)
+### Printed p. 533
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 533.)*
 
@@ -14327,7 +14740,7 @@ For our protection we invoke Indra, Mitra, Varuṇa, Agni, the strength that has
 > *sadā dānuṃ puruhūta kṣiyantam ahastam indra saṃ piṇak kaṇārum |* (*Ṛ. Saṃ.* 2-0- as read; the last words are as read, doubtful)" *(the passage continues on p. 534)*
 
 ---
-### Page 534 (PDF 554)
+### Printed p. 534
 
 *(Running head: left 534; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14339,11 +14752,12 @@ Grammar page, noted briefly. *Ūtaye* (*ūtiyūtijūti…*, Pā. Sū. 3-3-97: fo
 
 ---
 
-### Page 535 (PDF 555)
+### Printed p. 535
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 535.)*
 
-## Rik 106.2 — printed pp. 535–539
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 106.2)**
 
@@ -14376,7 +14790,7 @@ O gods, sons of Aditi: come, with all your heroes and with all the heroic men, f
 
 ---
 
-### Page 536 (PDF 556)
+### Printed p. 536
 
 *(Running head: left 536; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14395,7 +14809,7 @@ O gods, sons of Aditi: come, with all your heroes and with all the heroic men, f
 
 ---
 
-### Page 537 (PDF 557)
+### Printed p. 537
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 537.)*
 
@@ -14429,7 +14843,7 @@ O gods, sons of Aditi: come, with all your heroes and with all the heroic men, f
 **Sarvatātaye** — *sarvair vīrapuruṣaiḥ tatāya vistāritāya yuddhāya |* "for a battle that is extended by all the heroic men: that is, to help us in the battle that is to be fought by [?] us, in the battle that is waged. In general, the word *sarvatāti* is used in the sense of *yajña* [sacrifice]. For example —" *(the passage continues on p. 538)*
 
 ---
-### Page 538 (PDF 558)
+### Printed p. 538
 
 *(Running head: left 538; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14452,11 +14866,12 @@ Grammar page, noted briefly. *Ādityāḥ* (*aditeḥ apatyāni pumāṃsaḥ ā
 
 ---
 
-### Page 539 (PDF 559)
+### Printed p. 539
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 539.)*
 
-## Rik 106.3 — printed pp. 539–544
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 106.3)**
 
@@ -14485,7 +14900,7 @@ Grammar page, noted briefly. *Ādityāḥ* (*aditeḥ apatyāni pumāṃsaḥ ā
 
 ---
 
-### Page 540 (PDF 560)
+### Printed p. 540
 
 *(Running head: left 540; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14513,7 +14928,7 @@ May the ancestors, Agniṣvātta and the rest, who can be praised with ease, pro
 
 ---
 
-### Page 541 (PDF 561)
+### Printed p. 541
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 541.)*
 
@@ -14550,7 +14965,7 @@ May the ancestors, Agniṣvātta and the rest, who can be praised with ease, pro
 > *ye ceha pitaro ye ca neha yāṃś ca vidma yāṃ u ca na pravidma | tvaṃ vettha yadi te jātavedaḥ svadhābhir yajñaṃ sukṛtaṃ juṣasva ‖* (*Ṛ. Saṃ.* 10-15-13 as read)" *(the passage continues on p. 542)*
 
 ---
-### Page 542 (PDF 562)
+### Printed p. 542
 
 *(Running head: left 542; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14582,7 +14997,7 @@ May the ancestors, Agniṣvātta and the rest, who can be praised with ease, pro
 
 ---
 
-### Page 543 (PDF 563)
+### Printed p. 543
 
 *(Running head: left "A. 1 A. 7 Va. 24 [?]"; centre "Ṛgvedasaṃhitā"; right 543.)*
 
@@ -14614,7 +15029,7 @@ In the Aitareya Brāhmaṇa there is a small story concerning the marriage of He
 
 ---
 
-### Page 544 (PDF 564)
+### Printed p. 544
 
 *(Running head: left 544; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14624,7 +15039,8 @@ In the Aitareya Brāhmaṇa there is a small story concerning the marriage of He
 
 Grammar page, noted briefly. *Avantu* (root *ava rakṣaṇe*; *loṭ*, third person plural *jhi*; *tu* is substituted for the ending by *tuhyos tātaṅ āśiṣy anyatarasyām*, i.e. *ant* ending, *uḥ* by *eruḥ*, Pā. Sū. 3-4-86; since it begins a pāda, there is no *nighāta*; because the suffix is *pit* [*śap*], the root accent remains, giving the initial acute). *Devī* (the dual of the feminine; before the nominative dual, *vā chandasi* [the earlier similar vowel lengthening], Pā. Sū. 6-1-106). *Devaputre* (*devāḥ putrāḥ yayos te devaputre*; the accent of the prior member by *bahuvrīhau prakṛtyā pūrvapadam*, Pā. Sū. 6-2-1). *Ṛtāvṛdhā* (root *vṛdhu vṛddhau*; because the instigator's action is shown, a causal sense is included; *kvip* by *kvip ca*, Pā. Sū. 3-2-76; *ṛtasya vardhayitryau ṛtāvṛdhau*; the ending *ā* by *supāṃ suluk*, Pā. Sū. 7-1-39; the lengthening of the earlier member by *ānyeṣām api dṛśyate*, Pā. Sū. 6-3-137; the accent of the *kṛdanta* latter member by *gatikārakopapadāt kṛt*, Pā. Sū. 6-2-139). The Rik is closed with *‖ 3 ‖* and an ornament.
 
-## Rik 106.4 — printed pp. 544–550
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 106.4)**
 
@@ -14635,7 +15051,7 @@ Grammar page, noted briefly. *Avantu* (root *ava rakṣaṇe*; *loṭ*, third pe
 
 ---
 
-### Page 545 (PDF 565)
+### Printed p. 545
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 545. At the foot, the printer's signature "35 / VOLUME" [sic: as printed, noted only].)*
 
@@ -14665,7 +15081,7 @@ Grammar page, noted briefly. *Avantu* (root *ava rakṣaṇe*; *loṭ*, third pe
 *Narāśaṃsam* — he who is praised by men; *vājinam* — the strong, Agni; *vājayan* — causing to blaze; *iha* — at this sacrifice (I praise); *kṣayadvīram* — the one who causes all the heroes to dwindle; *pūṣaṇam* — the god Pūṣan, who nourishes; *sumnaiḥ* — with hymns that give happiness; *īmahe* — we pray; *durgāt* — from the impassable road; *ratham na* — as a charioteer [brings] the chariot safely through; *vasavaḥ* — those who protect the dwelling; *sudānavaḥ* — exceedingly liberal Indra and the others; *naḥ* — us; *viśvasmāt aṃhasaḥ* — from all sin; *niṣ piparttana* — [may you] release and protect.
 
 ---
-### Page 546 (PDF 566)
+### Printed p. 546
 
 *(Running head: left 546; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14693,7 +15109,7 @@ Making blaze Agni, who is praised by men and who gives food, we worship [him], a
 
 ---
 
-### Page 547 (PDF 567)
+### Printed p. 547
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 547.)*
 
@@ -14728,7 +15144,7 @@ Making blaze Agni, who is praised by men and who gives food, we worship [him], a
 
 ---
 
-### Page 548 (PDF 568)
+### Printed p. 548
 
 *(Running head: left 548; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14766,7 +15182,7 @@ The word *vāja* occurs among the names of food (*Ni.* 3-9) and among the names 
 
 ---
 
-### Page 549 (PDF 569)
+### Printed p. 549
 
 *(Running head: left "A. 1 A. 7 Va. 24"; centre "Ṛgvedasaṃhitā"; right 549.)*
 
@@ -14783,13 +15199,14 @@ The word *vāja* occurs among the names of food (*Ni.* 3-9) and among the names 
 Grammar pages, noted briefly. *Narāśaṃsam* (*naraiḥ śaṃsanīyo narāśaṃsaḥ*; both members keep their accent at once by *ubhe vanaspatyādiṣu*, Pā. Sū. 6-2-140; the word *nara* is *abanta* by *ṛdorap*, Pā. Sū. 3-3-57 and is initial-acute; the lengthening by *nipātana*; the word *śaṃsa* is formed with *ghañ* after the root *śaṃsu stutau*, and has the initial acute). *Vājayan* (root *vaja vraja gatau*; since the instigator's action is shown, *ṇic* by *hetumati ca*, Pā. Sū. 3-1-26; the *vṛddhi* of the penult by *ata upadhāyāḥ*, Pā. Sū. 7-2-116; after the causal, *śatṛ* in the sense of *laṭ*; *śap* as the vikaraṇa; *guṇa* of *ṇic*; *ay* substituted; the accent of the *ṇic* remains; nominative singular). *Kṣayadvīram* (root *kṣi kṣaye*; *śatṛ* in the sense of *laṭ*; where *śap* would have been expected, *śa* is substituted by *vyatyayo bahulam*, Pā. Sū. 3-1-85; by *chandasy ubhayathā*, Pā. Sū. 3-4-117, this receives the name *ārdhadhātuka* [as well as *sārvadhātuka*], hence by *sārvadhātukam apit* it is not treated as *ṅit*; so *guṇa* of the root's *ik*, and *ay*; with *kṣay + at*, since *at* after the *adupadeśa* has the *lasārvadhātuka* [accent], by *tāsyanudāttenṅidvidupadeśāl lasārvadhātukam anudāttam…*, Pā. Sū. 6-1-186, it is *anudātta*; by *ato guṇe*, Pā. Sū. 6-1-87, *pararūpa*; since a single substitute with an acute arises, by *ekādeśa udāttenodāttaḥ*, Pā. Sū. 8-2-5, the single substitute is acute. The word *kṣayat* ends in *t*" *(the grammar continues on p. 550)*
 
 ---
-### Page 550 (PDF 570)
+### Printed p. 550
 
 *(Running head: left 550; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
 The grammar of Rik 106.4 concludes (noted briefly). *Kṣayadvīram*, concluded: "…the word *kṣayat* ends in *t*; *kṣayanto vīrā yasmin tat kṣayadvīram*; a *bahuvrīhi*, the accent of the prior member by *bahuvrīhau prakṛtyā pūrvapadam*, Pā. Sū. 6-2-1." *Pūṣaṇam* (formed as a *nipātana* with the suffix *kanin*, by *śṛ-ṣkhyādibhyaḥ…* [as printed: *śnusnūṣakhan* [?]], Uṇ. 1-57; the lengthening of the penult, which would arise by *inhan…*, Pā. Sū. 6-4-12, does not arise, since the rule has been restricted to the *su* [nominative singular] only). *Īmahe* (root *īṅ gatau*; *laṭ*, first person plural, *mahiṅ*; *e* for the *ṭi* by *ṭita ātmanepadānāṃ ṭere*; the *vikaraṇa* [*śyan*] is lost by *bahulaṃ chandasi*; *nighāta*). The Rik is closed with *‖ 4 ‖* and an ornament.
 
-## Rik 106.5 — printed pp. 550–554
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 106.5)**
 
@@ -14807,7 +15224,7 @@ The grammar of Rik 106.4 concludes (noted briefly). *Kṣayadvīram*, concluded:
 
 ---
 
-### Page 551 (PDF 571)
+### Printed p. 551
 
 *(Running head: left "A. 1 A. 7 Va. 24 [?]"; centre "Ṛgvedasaṃhitā"; right 551.)*
 
@@ -14832,7 +15249,7 @@ O Bṛhaspati, always bring us happiness. We ask for that power of yours, establ
 
 ---
 
-### Page 552 (PDF 572)
+### Printed p. 552
 
 *(Running head: left 552; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14867,7 +15284,7 @@ O Bṛhaspati, always bring us happiness. We ask for that power of yours, establ
 
 ---
 
-### Page 553 (PDF 573)
+### Printed p. 553
 
 *(Running head: left "A. 1 A. 7 Va. 24 [?]"; centre "Ṛgvedasaṃhitā"; right 553.)*
 
@@ -14896,7 +15313,7 @@ O Bṛhaspati, always bring us happiness. We ask for that power of yours, establ
 — from this Brāhmaṇa sentence it is understood that Śaṃyu, the son of Bṛhaspati, formerly recognized the excellence of the sacrifice and went to the world of the gods to obtain the happiness which could be got by that knowledge. By the fire, that knowledge was lost to men."
 
 ---
-### Page 554 (PDF 574)
+### Printed p. 554
 
 *(Running head: left 554; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14913,11 +15330,12 @@ Grammar page, noted briefly. *Bṛhaspate* (*tadbṛhatoḥ karapatyoś coradeva
 
 ---
 
-### Page 555 (PDF 575)
+### Printed p. 555
 
 *(Running head: left "A. 1 A. 7 Va. 24 [?]"; centre "Ṛgvedasaṃhitā"; right 555.)*
 
-## Rik 106.6 — printed pp. 555–557
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 106.6)**
 
@@ -14942,7 +15360,7 @@ Grammar page, noted briefly. *Bṛhaspate* (*tadbṛhatoḥ karapatyoś coradeva
 
 ---
 
-### Page 556 (PDF 576)
+### Printed p. 556
 
 *(Running head: left 556; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -14968,7 +15386,7 @@ The ṛṣi named Kutsa, thrown into a well, called on Indra — the destroyer o
 
 ---
 
-### Page 557 (PDF 577)
+### Printed p. 557
 
 *(Running head: left "A. 1 A. 7 Va. 24 [?]"; centre "Ṛgvedasaṃhitā"; right 557.)*
 
@@ -14979,11 +15397,12 @@ The ṛṣi named Kutsa, thrown into a well, called on Indra — the destroyer o
 Grammar page, noted briefly. *Vṛtrahaṇam* (*vṛtraṃ hatavān vṛtrahā*; root *han hiṃsāgatyoḥ*; the suffix *kvip* in the past sense by *brahmabhrūṇavṛtreṣu kvip*, Pā. Sū. 3-2-87 as read; accusative singular: since the rule that the penult is lengthened is restricted by *inhanpūṣāryamṇāṃ śau*, Pā. Sū. 6-4-12, there is no lengthening of the penult here). *Śacīpatim* (since this is read in the *vanaspatyādi* group by *ubhe vanaspatyādiṣu*; the word *śacī* ends in *ī* [*jīnanta*] and has the initial acute). *Nibāḷhaḥ* (root *bāhṛ prayatne*; it is used in the sense of falling by virtue of the prefix *ni*: that the sense of a root changes by the prefix has been said before; the suffix *kta* by *niṣṭhā*, Pā. Sū. 3-2-102 as read; the *iṭ* augment is not applied by the statement *āgamānuśāsanam anityam*; *ḍhatva* for the *h* by *hoḍhaḥ*, Pā. Sū. 8-2-31 as read; *ṣṭutva* for the *t* of the suffix by *jhaṣas tathor dho 'dhaḥ*, Pā. Sū. 8-2-40 as read; *ṣṭutva*; loss of the first *ḍh* by *ḍho ḍhe lopaḥ*; or, by *dṛḍhaśabda…* [as printed: *bhṛśārthe iḍabhāvaḥ nipātitaḥ*, by *kṣubdhasvāntadhvāntalagnamliṣṭaviribdhaphāṇṭabāḍhāni mantharabhṛśeṣu*, Pā. Sū. 7-2-18], the absence of *iṭ* is established as a *nipātana* in the sense of 'exceedingly'; here the word *bāḍha* because of its power has the sense of falling; the accent of the prior member *ni* by *gatir anantaraḥ*, Pā. Sū. 6-2-49 as read). *Ahvat* (root *hveñ spardhāyāṃ śabde ca*; *luṅ*, third person singular, *tip*; *ṅ* for *cli* [*aṅ*] by *luñi ca*..., [print: *cler luṅi*]; *aṅ* substitution by *lipisicihvaś ca*, Pā. Sū. 3-1-53 as read; *ā* for the vowel by *ādeca upadeśe 'śiti*, Pā. Sū. 6-1-45 as read; loss of *ā* by *āto lopa iṭi ca*, Pā. Sū. 6-4-64 as read; the *aṭ* augment for the aorist; *nighāta*). The Rik is closed with *‖ 6 ‖* and an ornament.
 
 ---
-### Page 558 (PDF 578)
+### Printed p. 558
 
 *(Running head: left 558; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
-## Rik 106.7 — printed pp. 558–561 *(the last Ṛk of the Sūkta; Triṣṭubh)*
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 106.7)**
 
@@ -15012,7 +15431,7 @@ Grammar page, noted briefly. *Vṛtrahaṇam* (*vṛtraṃ hatavān vṛtrahā*;
 
 ---
 
-### Page 559 (PDF 579)
+### Printed p. 559
 
 *(Running head: left "A. 1 A. 7 Va. 24 [?]"; centre "Ṛgvedasaṃhitā"; right 559.)*
 
@@ -15036,7 +15455,7 @@ May Aditi, the divine one, the mother of all the gods, together with all the god
 
 ---
 
-### Page 560 (PDF 580)
+### Printed p. 560
 
 *(Running head: left 560; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 106".)*
 
@@ -15067,7 +15486,7 @@ Grammar pages, noted briefly. *Pātu* (root *pā rakṣaṇe*; *loṭ*, third pe
 
 ---
 
-### Page 561 (PDF 581)
+### Printed p. 561
 
 *(Running head: left "A. 1 A. 7 Va. 25"; centre "Ṛgvedasaṃhitā"; right 561. At the foot, the printer's signature "36 / VOLUME" [sic: as printed, noted only].)*
 
@@ -15079,7 +15498,7 @@ The grammar of Rik 106.7 concludes (noted briefly). *Trāyatām* (root *traiṅ 
 
 ---
 
-## Sūkta 107
+## Sūkta 107 (Maṇḍala 1)
 
 **ನೂರ ಏಳನೆಯ ಸೂಕ್ತವು** — *nūra ēḷaneya sūktavu*, "the hundred-and-seventh Sūkta" *(Kannada heading)*
 
@@ -15094,7 +15513,7 @@ The grammar of Rik 106.7 concludes (noted briefly). *Trāyatām* (root *traiṅ 
 *(A rule of dashes follows.)*
 
 ---
-### Page 562 (PDF 582)
+### Printed p. 562
 
 *(Running head: left 562; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 107".)*
 
@@ -15109,7 +15528,8 @@ The grammar of Rik 106.7 concludes (noted briefly). *Trāyatām* (root *traiṅ 
 - देवता — विश्वेदेवाः — *Deity: the Viśvedevas.*
 - छन्दः — त्रिष्टुप् — *Metre: Triṣṭubh.*
 
-## Rik 107.1 — printed pp. 562–567
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 107.1)**
 
@@ -15127,7 +15547,7 @@ The grammar of Rik 106.7 concludes (noted briefly). *Trāyatām* (root *traiṅ 
 
 ---
 
-### Page 563 (PDF 583)
+### Printed p. 563
 
 *(Running head: left "A. 1 A. 7 Va. 25"; centre "Ṛgvedasaṃhitā"; right 563.)*
 
@@ -15152,7 +15572,7 @@ May our sacrifice bring happiness to the gods, Indra and the others. O Ādityas,
 
 ---
 
-### Page 564 (PDF 584)
+### Printed p. 564
 
 *(Running head: left 564; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 107".)*
 
@@ -15188,7 +15608,7 @@ May our sacrifice bring happiness to the gods, Indra and the others. O Ādityas,
 
 ---
 
-### Page 565 (PDF 585)
+### Printed p. 565
 
 *(Running head: left "A. 1 A. 7 Va. 25"; centre "Ṛgvedasaṃhitā"; right 565.)*
 
@@ -15215,7 +15635,7 @@ May our sacrifice bring happiness to the gods, Indra and the others. O Ādityas,
 Grammar pages, noted briefly. *Eti* (root *iṇ gatau*, *adādi*; *laṭ*, third person singular; *nighāta* by *tiṅ atiṅaḥ*)
 
 ---
-### Page 566 (PDF 586)
+### Printed p. 566
 
 *(Running head: left 566; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 107".)*
 
@@ -15223,13 +15643,14 @@ The grammar of Rik 107.1 continues (noted briefly; numerals small and doubtful).
 
 ---
 
-### Page 567 (PDF 587)
+### Printed p. 567
 
 *(Running head: left "A. 1 A. 7 Va. 25"; centre "Ṛgvedasaṃhitā"; right 567.)*
 
 The grammar of Rik 107.1 concludes. *Varivovittarā*, concluded: "the feminine *ṭāp* [as above]; since *tarap* is *pit*, it is *anudātta* and the accent of the root remains; in the compound, the accent of the *kṛdanta* latter member of the compound." *Asat* (root *asu bhuvi*; *leṭ*, third person singular, *tip*; loss of *i* by *itaś ca lopaḥ parasmaipadeṣu*, Pā. Sū. 3-4-97; the augment *aṭ* by *leṭo 'ḍāṭau*, Pā. Sū. 3-4-94; because of the *yad*-connection there is no *nighāta*; the augment being *anudātta*, the accent of the root remains). The Rik is closed with *‖ 1 ‖* and an ornament.
 
-## Rik 107.2 — printed pp. 567–570
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 107.2)**
 
@@ -15247,7 +15668,7 @@ The grammar of Rik 107.1 concludes. *Varivovittarā*, concluded: "the feminine *
 
 ---
 
-### Page 568 (PDF 588)
+### Printed p. 568
 
 *(Running head: left 568; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 107".)*
 
@@ -15272,7 +15693,7 @@ May all the gods who are praised by the chant-form mantras of the Aṅgiras ṛ�
 
 ---
 
-### Page 569 (PDF 589)
+### Printed p. 569
 
 *(Running head: left "A. 1 A. 7 Va. 25"; centre "Ṛgvedasaṃhitā"; right 569.)*
 
@@ -15294,13 +15715,14 @@ May all the gods who are praised by the chant-form mantras of the Aṅgiras ṛ�
 Grammar pages, noted briefly. *Gamantu* (root *gam gatau*; *loṭ*, third person plural *jhi*; *ant* for *jh*; *u* by *eruḥ*, Pā. Sū. 3-4-86; *luk* of *śap* by *bahulaṃ chandasi*; no *nighāta*-substitution for the root; although, since the suffix *jhi* is *ṅit*, the loss of the penult would be expected, by *chandasy ubhayathā*, Pā. Sū. 3-4-117, since *jhi* receives the name *ārdhadhātuka*, it is not *ṅit*, so the *ṅit*-rule does not apply, and by *gamahanajanakhanaghasāṃ lopaḥ kṅity anaṅi*, Pā. Sū. 6-4-98, the loss of the penult does not arise; *nighāta* since a verb follows a non-verb). *Stūyamānāḥ* (root *ṣṭuñ stutau*; *śānac* in the sense of *laṭ* in the passive; *ṣatva* of the initial *s* of the root; *yak* by *sārvadhātuke yak*, Pā. Sū. 3-1-67; the root-vowel lengthened before *yak* by *akṛtsārvadhātukayor dīrghaḥ*, Pā. Sū. 7-4-25; *muk* by *āne muk*, Pā. Sū. 7-2-82; since the *lasārvadhātuka* is *anudātta*, the accent of *yak* remains)
 
 ---
-### Page 570 (PDF 590)
+### Printed p. 570
 
 *(Running head: left 570; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 107".)*
 
 The grammar of Rik 107.2 concludes (noted briefly). *Stūyamānāḥ*, concluded: "…the *muk* augment *āne muk*; since the *lasārvadhātuka* is *anudātta*, the accent of *yak* stays" *(as at the foot of p. 569)*. *Indriyaiḥ* (for the word *indra*, the form *indriyam* is a *nipātana* with the suffix *gha*, by *indriyam indraliṅgam indradṛṣṭam indrasṛṣṭam indrajuṣṭam indradattam iti vā*, Pā. Sū. 5-2-93; *īya* for *gha* by *āyaneyīnīyiyaḥ phaḍhakhacchaghām pratyayādīnām*, Pā. Sū. 7-1-2; loss of *a* by *yasyeti ca*, Pā. Sū. 6-4-148; by *cit* the final acute, Pā. Sū. 6-1-163). *Yaṃsat* (root *yamu uparame*; *leṭ*, third person singular, *tip*; the augment *aṭ* by *itaś ca lopaḥ*, Pā. Sū. 3-4-92, *leṭo 'ḍāṭau*; *sip* for the root by *sibbahulaṃ leṭi*, Pā. Sū. 3-1-34; anusvāra for the *m* of the root; since a non-verb precedes, *nighāta*). The Rik is closed with *‖ 2 ‖* and an ornament.
 
-## Rik 107.3 — printed pp. 570–573
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 107.3)** *(the last Ṛk of the Sūkta)*
 
@@ -15317,7 +15739,7 @@ The grammar of Rik 107.2 concludes (noted briefly). *Stūyamānāḥ*, concluded
 
 ---
 
-### Page 571 (PDF 591)
+### Printed p. 571
 
 *(Running head: left "A. 1 A. 7 Va. 25"; centre "Ṛgvedasaṃhitā"; right 571.)*
 
@@ -15350,7 +15772,7 @@ May Indra graciously give us the food that we have prayed for; may Varuṇa, Agn
 
 ---
 
-### Page 572 (PDF 592)
+### Printed p. 572
 
 *(Running head: left 572; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 107".)*
 
@@ -15375,11 +15797,11 @@ Grammar page, noted briefly. *Aryamā* (the word *aryaman*: formed with the suff
 
 ---
 
-### Page 573 (PDF 593)
+### Printed p. 573
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 573.)*
 
-## Sūkta 108
+## Sūkta 108 (Maṇḍala 1)
 
 **ನೂರ ಎಂಟನೆಯ ಸೂಕ್ತವು** — *nūra eṇṭaneya sūktavu*, "the hundred-and-eighth Sūkta" *(Kannada heading)*
 
@@ -15403,7 +15825,8 @@ Grammar page, noted briefly. *Aryamā* (the word *aryaman*: formed with the suff
 - देवता — इन्द्राग्नी — *Deity: Indra and Agni.*
 - छन्दः — त्रिष्टुप् — *Metre: Triṣṭubh.*
 
-## Rik 108.1 — printed pp. 573–578
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.1)**
 
@@ -15413,7 +15836,7 @@ Grammar page, noted briefly. *Aryamā* (the word *aryaman*: formed with the suff
 *ya indrāgnī citratamo ratho vām abhi viśvāni bhuvanāni caṣṭe |*
 
 ---
-### Page 574 (PDF 594)
+### Printed p. 574
 
 *(Running head: left 574; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15442,7 +15865,7 @@ Grammar page, noted briefly. *Aryamā* (the word *aryaman*: formed with the suff
 
 ---
 
-### Page 575 (PDF 595)
+### Printed p. 575
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 575.)*
 
@@ -15474,7 +15897,7 @@ O Indra and Agni, in your beautiful chariot which shines in a wonderful way over
 
 ---
 
-### Page 576 (PDF 596)
+### Printed p. 576
 
 *(Running head: left 576; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15501,7 +15924,7 @@ Second: the association [of Indra and Agni] exists even in the Agni that is in t
 
 ---
 
-### Page 577 (PDF 597)
+### Printed p. 577
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 577. At the foot, the printer's signature "37 / VOLUME 8" [sic: as printed, noted only].)*
 
@@ -15520,13 +15943,14 @@ Second: the association [of Indra and Agni] exists even in the Agni that is in t
 Grammar page, noted briefly. *Citratamaḥ* (*atiśayena citraḥ citratamaḥ*; the suffix *tamap* in the sense of a high degree by *atiśāyane tamabiṣṭhanau*, Pā. Sū. 5-3-55). *Vām* (the word *yuṣmad*; in the sixth dual case, *vām* by *yuṣmadasmadoḥ ṣaṣṭhīcaturthīdvitīyāsthayor vāṃnāvau*, Pā. Sū. 8-1-20; the *nighāta*-substitution by *nighātayuṣmadasmadādeśa*; the substitute is wholly *anudātta*). *Caṣṭe* (root *cakṣiṅ vyaktāyāṃ vāci*; since roots have several meanings, here used in the sense of showing; *adādi*; *laṭ*, third person singular, *ta*; *e* for the *ṭi* by *ṭita ātmanepadānāṃ ṭere*; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ*, Pā. Sū. 2-4-72; loss of *k* by *skoḥ saṃyogādyor ante ca*, Pā. Sū. 8-2-29; *ṭutva* of the *t* by *ṣṭunā ṣṭuḥ*; since the root is *anudāttet* the *lasārvadhātuka* is *anudātta* by *tāsyanudāttenṅidvidupadeśāl lasārvadhātukam anudāttam*, Pā. Sū. 6-1-189, the accent of the root remains; because of the *yad*-connection the *nighāta* is prohibited by *yadvṛttān nityam*, Pā. Sū. 8-1-66). *Yātam* (root *yā prāpaṇe*; *loṭ*, second person dual; *nighāta*). *Saratham* (*samānaś cāsau rathaś ca sarathaḥ*; *sa* for *samāna* by *samānasya chandasi…*, Pā. Sū. 9-3-84; the accent of the latter member by *parādiś chandasi bahulam*, Pā. Sū. 6-2-199) *(the grammar continues on p. 578)*
 
 ---
-### Page 578 (PDF 598)
+### Printed p. 578
 
 *(Running head: left 578; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
 The grammar of Rik 108.1 concludes (noted briefly). *Tasthivāṃsā* (root *ṣṭhā gatinivṛttau*; *kvasu* for *liṭ* by *liṭaḥ kvasuś ca*, Pā. Sū. 3-2-107; because of it the doubling of the root; *ādi-hal-śeṣa* by *halādiḥ śeṣaḥ*; since the root is *ekāc*, *iṭ* augment for *vasu* by *vasvekājāddhasām*, Pā. Sū. 7-2-67; the loss of *ā* of the root by *āto lopa iṭi ca*, Pā. Sū. 6-4-64; the word becomes *tasthivas*; before the nominative dual, *ā* for the ending by *supāṃ suluk*, Pā. Sū. 7-1-39; *num*; anusvāra; the form *tasthivāṃsā*). *Atha* (*nipātasya ca*, Pā. Sū. 6-3-136: lengthening [in the Saṃhitā]). *Somasya* (since in the rule for *sampradāna* the statement *kriyāgrahaṇaṃ kartavyam* is made, the object here receives the name *sampradāna*, and the sixth case is used in the sense of the fourth). *Pibatam* (root *pā pāne*; *loṭ*, second person dual; *tam* for *thas*; *pib* for the root by *pāghrādhmā…*, Pā. Sū. 7-3-78; *nighāta*). The Rik is closed with *‖ 1 ‖* and an ornament.
 
-## Rik 108.2 — printed pp. 578–583
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.2)**
 
@@ -15537,7 +15961,7 @@ The grammar of Rik 108.1 concludes (noted briefly). *Tasthivāṃsā* (root *ṣ
 
 ---
 
-### Page 579 (PDF 599)
+### Printed p. 579
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 579.)*
 
@@ -15561,7 +15985,7 @@ The grammar of Rik 108.1 concludes (noted briefly). *Tasthivāṃsā* (root *ṣ
 
 ---
 
-### Page 580 (PDF 600)
+### Printed p. 580
 
 *(Running head: left 580; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15595,7 +16019,7 @@ O Indra and Agni, to whatever extent this whole universe pervades everything in 
 
 ---
 
-### Page 581 (PDF 601)
+### Printed p. 581
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 581.)*
 
@@ -15630,7 +16054,7 @@ O Indra and Agni, to whatever extent this whole universe pervades everything in 
 — in Ṛks such as these the word gives the sense 'worship, serve'. In the Ṛk at hand too, thus —" *(continued on p. 582)*
 
 ---
-### Page 582 (PDF 602)
+### Printed p. 582
 
 *(Running head: left 582; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15648,13 +16072,14 @@ Grammar pages, noted briefly. *Uruvyacā* (root *vyaca vyājīkaraṇe*; the suf
 
 ---
 
-### Page 583 (PDF 603)
+### Printed p. 583
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 583.)*
 
 The grammar of Rik 108.2 concludes. *Yuvabhyām* (the word *yuṣmad*; before *bhyām*, *yuvāvau dvivacane*, Pā. Sū. 7-2-92: the *yuvā* substitution for the part ending in *ma*; the lengthening does not arise by *vyatyaya*; then *śeṣe lopaḥ*, Pā. Sū. 7-2-90: the loss of *d* following the part ending in *ma*). The Rik is closed with *‖ 2 ‖* and a rule of dashes.
 
-## Rik 108.3 — printed pp. 583–587
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.3)**
 
@@ -15677,7 +16102,7 @@ The grammar of Rik 108.2 concludes. *Yuvabhyām* (the word *yuṣmad*; before *b
 
 ---
 
-### Page 584 (PDF 604)
+### Printed p. 584
 
 *(Running head: left 584; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15704,7 +16129,7 @@ O Indra and Agni, you have made your auspicious name renowned as always conjoine
 
 ---
 
-### Page 585 (PDF 605)
+### Printed p. 585
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 585.)*
 
@@ -15731,7 +16156,7 @@ O Indra and Agni, you have made your auspicious name renowned as always conjoine
 > *ā vo yakṣy amṛtatvaṃ suvīraṃ yathā vo devā varivaḥ karāṇi | ā bāhvor vajram indrasya dheyām atheme viśvāḥ pṛtanā jayāti ‖* (*Ṛ. Saṃ.* 10-3-3 as read; the words as read from the print, doubtful)" *(the passage continues on p. 586)*
 
 ---
-### Page 586 (PDF 606)
+### Printed p. 586
 
 *(Running head: left 586; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15749,13 +16174,14 @@ Grammar pages, noted briefly. *Cakrāthe* (root *ḍukṛñ karaṇe*; *liṭ*, 
 
 ---
 
-### Page 587 (PDF 607)
+### Printed p. 587
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 587.)*
 
 The grammar of Rik 108.3 concludes (noted briefly). *Vṛtrahaṇā*, concluded: "…by *ṛto*… [the restriction] as stated, the lengthening of the penult does not arise; *vṛtrahaṇ + au*, then by *eco 'yavāyāvaḥ*, *āv* is substituted; the loss of *v* by *lopaḥ śākalyasya*, Pā. Sū. 8-3-19." *Sthaḥ* (root *as bhuvi*; *laṭ*, second person dual, *thas*; since it is *ñit*-like [*apit*], no *guṇa*; loss of *a* of the root by *śnasor allopaḥ*, Pā. Sū. 6-4-111; *nighāta*). *Niṣadya* (root *ṣadḷ viśaraṇagatyavasādaneṣu*; *lyap* for *ktvā* in a compound whose first member is not *nañ* by *samāse 'nañpūrve ktvo lyap*, Pā. Sū. 7-1-37; *ṣatva* by *sadiraprateḥ*, Pā. Sū. 8-3-66; because of the *bha*, the lengthening of the *a*...). *Vṛṣethām* (root *vṛṣa secane*; by *vyatyayo bahulam*, Pā. Sū. 3-1-85, the *ātmanepada* and the *śa* vikaraṇa; since the *vikaraṇa* is *ñit*, no *guṇa* of the light penult; middle second person dual, *āthām*; *e* for the *ṭi*; *ānāv* for the *ā* of *āthām* by *āmetaḥ*, Pā. Sū. 3-4-90; *ā* → *iy* for *ātaḥ*, by *ātoṅitaḥ*, Pā. Sū. 7-2-81; loss of *y* by *lopo vyor vali*; *guṇa*; *nighāta* since a verb follows a non-verb). The Rik is closed with *‖ 3 ‖*.
 
-## Rik 108.4 — printed pp. 587–590
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.4)**
 
@@ -15772,7 +16198,7 @@ The grammar of Rik 108.3 concludes (noted briefly). *Vṛtrahaṇā*, concluded:
 
 ---
 
-### Page 588 (PDF 608)
+### Printed p. 588
 
 *(Running head: left 588; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15797,7 +16223,7 @@ The *adhvaryu* and the *pratiprasthātṛ* are watching for you, having kindled 
 
 ---
 
-### Page 589 (PDF 609)
+### Printed p. 589
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 589.)*
 
@@ -15816,13 +16242,14 @@ The *adhvaryu* and the *pratiprasthātṛ* are watching for you, having kindled 
 Grammar pages, noted briefly. *Ānajānā* (root *añju vyaktimrakṣaṇagatiṣu*; *liṭ* → *kānac* by *liṭaḥ kānajvā*, Pā. Sū. 3-2-106; since it is *kit*, the loss of the nasal [*anidītāṃ halupadhāyāḥ kṅiti*]; the doubling of the root because of the suffix; for the reduplicate, the lengthening [of the *a*] by *ata ādeḥ*, Pā. Sū. 7-4-70; though the root is not *dvihal* [the *halādi* with two consonants], the augment *nuṭ* by *tasmān nuḍ dvihalaḥ*, Pā. Sū. 7-4-71, by *vyatyaya*; the form *ānajāna*; before the dual, *ā* for the ending by *supāṃ suluk*, Pā. Sū. 7-1-39; since it is *cit*, the final acute by *cito 'ntodāttaḥ*, Pā. Sū. 6-1-163) *(continued on p. 590)*
 
 ---
-### Page 590 (PDF 610)
+### Printed p. 590
 
 *(Running head: left 590; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
 The grammar of Rik 108.4 continues and concludes (noted briefly). *Ānajānā*, concluded: "…when a single substitute arises, the acute by *ekādeśa udāttenodāttaḥ*, Pā. Sū. 8-2-5; further, as before, *ā* for the ending." *Tistirāṇā* (root *stṛñ ācchādane*; as above, *kānac* for *liṭ*; the doubling of the root; *ṛta it*, Pā. Sū. 7-1-100: first *i* for the root's *ṛ*; *uraṇ raparaḥ*, so *r* follows; since the doubling has arisen, *śarpūrvāḥ khayaḥ*, Pā. Sū. 7-4-61, the *kh*-class remains [in the reduplicate], the *t* being retained; since the *repha* is the cause, *ṇatva* of the suffix's *n* by *aṭkupvāṅnumvyavāye 'pi*; the final acute; before the dual, *ā* for the ending as before; since it is a single substitute, the *udātta* accent). *Pariṣiktebhiḥ* (root *ṣica kṣaraṇe*; *kta* in the passive; *k* for *c* by *coḥ kuḥ*; since *pari* is a *gati* [prefix], the accent of the prior member by *gatir anantaraḥ*, Pā. Sū. 6-2-49; before *bhis* [instrumental plural], *ais* for *bhis* does not arise by *bahulaṃ chandasi*; *e* for the *a* by *bahuvacane jhaly et*). *Saumanasāya* (*sumanasaḥ bhāvaḥ saumanasam*; the suffix *ṇya* [*ṣyañ*], by *ṇit* the *vṛddhi* by *taddhiteṣv acām ādeḥ*; the accent of the suffix, final acute). The Rik is closed with *‖ 4 ‖* and a rule of dashes.
 
-## Rik 108.5 — printed pp. 590–595
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.5)**
 
@@ -15833,7 +16260,7 @@ The grammar of Rik 108.4 continues and concludes (noted briefly). *Ānajānā*, 
 
 ---
 
-### Page 591 (PDF 611)
+### Printed p. 591
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 591.)*
 
@@ -15861,7 +16288,7 @@ O Indra and Agni, whatever heroic deeds in the form of the slaying of Vṛtra an
 
 ---
 
-### Page 592 (PDF 612)
+### Printed p. 592
 
 *(Running head: left 592; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15893,7 +16320,7 @@ O Indra and Agni, whatever heroic deeds in the form of the slaying of Vṛtra an
 
 ---
 
-### Page 593 (PDF 613)
+### Printed p. 593
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 593. At the foot, the printer's signature "38 / VOLUME 8" [sic: as printed, noted only].)*
 
@@ -15931,7 +16358,7 @@ O Indra and Agni, whatever heroic deeds in the form of the slaying of Vṛtra an
 — in places such as these, the portion stating that Indra, in the form of the sun, causes the spreading of form to all beings that are formless, is told here also. And Agni too is in the form of the sun; his work is also to give beautiful form to a world that has been enveloped in ignorance. Therefore the deeds that arose from the association (*sāhacarya*) of Indra and Agni are praised." *(The passage ends the page; the Special Topics continue on p. 594.)*
 
 ---
-### Page 594 (PDF 614)
+### Printed p. 594
 
 *(Running head: left 594; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -15953,11 +16380,12 @@ Grammar page, noted briefly. *Cakrathuḥ* (root *ḍukṛñ karaṇe*; *liṭ*,
 
 ---
 
-### Page 595 (PDF 615)
+### Printed p. 595
 
 *(Running head: left "A. 1 A. 7 Va. 27"; centre "Ṛgvedasaṃhitā"; right 595.)*
 
-## Rik 3.8 — printed pp. 595–599
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 3.8)**
 
@@ -15982,7 +16410,7 @@ Grammar page, noted briefly. *Cakrathuḥ* (root *ḍukṛñ karaṇe*; *liṭ*,
 
 ---
 
-### Page 596 (PDF 616)
+### Printed p. 596
 
 *(Running head: left 596; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -16009,7 +16437,7 @@ The word *asura* is, in the Purāṇas and elsewhere, a synonym for 'demon' (*r�
 
 ---
 
-### Page 597 (PDF 617)
+### Printed p. 597
 
 *(Running head: left "A. 1 A. 7 Va. 26"; centre "Ṛgvedasaṃhitā"; right 597. At the foot, the printer's signature "37"? [no: the page carries no signature].)*
 
@@ -16049,7 +16477,7 @@ The word *asura* is, in the Purāṇas and elsewhere, a synonym for 'demon' (*r�
 — in such, the meaning 'full of wisdom'; and" *(the passage continues on p. 598)*
 
 ---
-### Page 598 (PDF 618)
+### Printed p. 598
 
 *(Running head: left 598; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -16086,13 +16514,14 @@ Grammar pages, noted briefly. *Abravam* (root *brūñ vyaktāyāṃ vāci*; *la�
 
 ---
 
-### Page 599 (PDF 619)
+### Printed p. 599
 
 *(Running head: left "A. 1 A. 7 Va. 27 [?]"; centre "Ṛgvedasaṃhitā"; right 599.)*
 
 The grammar of Rik 108.6 concludes (noted briefly). *Asuraiḥ* (root *asu kṣepaṇe*; the suffix *uran* by *aser uran*, U. Sū. 1-42; the form *asura*; since it is *nit*, the initial acute by *ñnityādir nityam*, Pā. Sū. 6-1-197; the instrumental plural). *Vihavyaḥ* (root *hu dānādanayoḥ*; *yat* by *aco yat*, Pā. Sū. 3-1-97; since it is the cause, by *sārvadhātukārdhadhātukayoḥ*, Pā. Sū. 7-3-84, *guṇa* of the *ik* of the root; because of the *y* [of *yat*], *o* arises, and by *dhātos tannimittasyaiva*, Pā. Sū. 6-1-80, *av* is substituted for the *o*; the form *havya*; the initial acute by *yato 'nāvaḥ*, Pā. Sū. 6-1-213; since it forms a compound with the *gati* *vi*, the accent of the *kṛdanta* latter member by *gatikārakopapadāt kṛt*, Pā. Sū. 6-2-139). *Atha* (*nipātasya ca*, Pā. Sū. 6-3-136: lengthening in the Saṃhitā). The Rik is closed with *‖ 6 ‖* and an ornament.
 
-## Rik 108.7 — printed pp. 599–602
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.7)**
 
@@ -16109,7 +16538,7 @@ The grammar of Rik 108.6 concludes (noted briefly). *Asuraiḥ* (root *asu kṣe
 
 ---
 
-### Page 600 (PDF 620)
+### Printed p. 600
 
 *(Running head: left 600; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -16138,7 +16567,7 @@ O Indra and Agni, worthy of the sacrifice and granters of desired objects, wheth
 
 ---
 
-### Page 601 (PDF 621)
+### Printed p. 601
 
 *(Running head: left "A. 1 A. 7 Va. 27"; centre "Ṛgvedasaṃhitā"; right 601.)*
 
@@ -16162,13 +16591,14 @@ O Indra and Agni, worthy of the sacrifice and granters of desired objects, wheth
 Grammar page, noted briefly. *Madathaḥ* (root *madī harṣe*, *divādi*; *laṭ*, second person dual, *thas*; the vikaraṇa *śap* by *vyatyayo bahulam*, Pā. Sū. 3-1-85; the *s* of the ending → *ru* → visarga; because of the *yad*-connection, no *nighāta* by *yadvṛttān nityam*, Pā. Sū. 8-1-66; since *śap* is *pit*, it is *anudātta*; the *lasārvadhātuka* by *tāsyanudāttenṅidvidupadeśāl lasārvadhātukam anudāttam*, Pā. Sū. 6-1-186 being *anudātta*, the accent of the root remains). *Yajatrā* (root *yaja devapūjāsaṅgatikaraṇadāneṣu*; in the passive sense, the suffix *atran* by *aminakṣiyajivadhipatibhyo 'trān*, U. Sū. 3-385; the form *yajatra*; before the dual, *ā* for the ending by *supāṃ suluk*, Pā. Sū. 7-1-39; vocative: *nighāta* by *āmantritasya ca*, Pā. Sū. 8-1-19).
 
 ---
-### Page 602 (PDF 622)
+### Printed p. 602
 
 *(Running head: left 602; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
 The grammar of Rik 108.7 concludes (noted briefly). *Yātam* (root *yā prāpaṇe*, *adādi*; *loṭ*, second person dual; *tam* for *thas* by *tasthasthamipāṃ tāṃtaṃtāmaḥ*, Pā. Sū. 3-4-101; *luk* of *śap* by *adiprabhṛtibhyaḥ śapaḥ*, Pā. Sū. 2-4-72; since the word *hi* is connected, the prohibition of *nighāta* by *hi ca*, Pā. Sū. 8-1-34, so, by the accent of the suffix, the final acute). The Rik is closed with *‖ 7 ‖* and an ornament.
 
-## Rik 108.8 — printed pp. 602–608
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.8)**
 
@@ -16191,7 +16621,7 @@ The grammar of Rik 108.7 concludes (noted briefly). *Yātam* (root *yā prāpa�
 
 ---
 
-### Page 603 (PDF 623)
+### Printed p. 603
 
 *(Running head: left "A. 1 A. 7 Va. 27 [?]"; centre "Ṛgvedasaṃhitā"; right 603.)*
 
@@ -16214,7 +16644,7 @@ O Indra and Agni, who grant the desired objects: whether you are together among 
 
 ---
 
-### Page 604 (PDF 624)
+### Printed p. 604
 
 *(Running head: left 604; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -16242,7 +16672,7 @@ O Indra and Agni, who grant the desired objects: whether you are together among 
 
 ---
 
-### Page 605 (PDF 625)
+### Printed p. 605
 
 *(Running head: left "A. 1 A. 7 Va. 27 [?]"; centre "Ṛgvedasaṃhitā"; right 605.)*
 
@@ -16282,7 +16712,7 @@ By the fact that these names occur in the plural, they are understood to be diff
 — from the context seen in Ṛks such as these, the scholar *Zimmer* (printed in English letters) has held that the descendants of Vṛcīvat and the descendants of Turvaśa are two names of one and the same family. But here those two names" *(the passage continues on p. 606)*
 
 ---
-### Page 606 (PDF 626)
+### Printed p. 606
 
 *(Running head: left 606; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -16314,7 +16744,7 @@ By the fact that these names occur in the plural, they are understood to be diff
 
 ---
 
-### Page 607 (PDF 627)
+### Printed p. 607
 
 *(Running head: left "A. 1 A. 7 Va. 27"; centre "Ṛgvedasaṃhitā"; right 607.)*
 
@@ -16337,13 +16767,14 @@ Grammar pages, noted briefly. *Yaduṣu* (root *yamu uparame*; *niyamyante indri
 
 ---
 
-### Page 608 (PDF 628)
+### Printed p. 608
 
 *(Running head: left 608; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
 The grammar of Rik 1.8 concludes (noted briefly). *Anuṣu* [concluded]: "since the *nit* continues from the earlier rule, by *ñnityādir nityam* the initial acute." *Pūruṣu* (root *pūrī āpyāyane*; *pūryante iti pūravaḥ*; the Uṇādi suffix *u*; the word *pūru* has the final acute by the accent of the suffix). *Sthaḥ* (root *as bhuvi*, *adādi*; *laṭ*, second person dual, *thas*; loss of the *a* of the root by *śnasor allopaḥ*, Pā. Sū. 6-4-111; since the word *yad* is connected, the *nighāta* is prohibited by *nipātair yadyadihantakuvidnetracet*…, Pā. Sū. 8-1-30; so by the accent of the suffix the final [initial] acute). The Rik is closed with *‖ 8 ‖* and a rule of dashes.
 
-## Rik 108.9 — printed pp. 608–610
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.9)**
 
@@ -16361,7 +16792,7 @@ The grammar of Rik 1.8 concludes (noted briefly). *Anuṣu* [concluded]: "since 
 
 ---
 
-### Page 609 (PDF 629)
+### Printed p. 609
 
 *(Running head: left "A. 1 A. 7 Va. 27"; centre "Ṛgvedasaṃhitā"; right 609. At the foot, the printer's signature "39 / VOLUME 8" [sic: as printed, noted only].)*
 
@@ -16389,7 +16820,7 @@ O Indra and Agni, who grant the desired objects: whether you are in the lowest, 
 **Avamasyāṃ pṛthivyām** — *sannikṛṣṭāyām asyāṃ bhūmyām |* "'in this nearest earth': the word *avama* is given the sense of 'near', 'close'. This word is read among the *aṅkita-nāmāni* (*Ni.* 3-9); the word *avama*, with the sense 'youngest', or 'at the bottom, lower' (*keḷamaṭṭada*), 'situated below', is also…" *(continued on p. 610)*
 
 ---
-### Page 610 (PDF 630)
+### Printed p. 610
 
 *(Running head: left 610; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -16399,7 +16830,8 @@ O Indra and Agni, who grant the desired objects: whether you are in the lowest, 
 
 Grammar, noted briefly. *Avamasyām* (after the word *avama*, the locative singular ending *ṅi* receives the augment *syāṭ* by *vyatyayo bahulam*, Pā. Sū. 3-1-85; *ṅeḥ ām* by *jisarvanāmnaḥ…* [as printed: *ṅer ām*, Pā. Sū. 7-3-116]; likewise in *madhyamasyām* and *paramasyām*). *Pṛthivyām* (since the word is read in the *śārṅgaravādi* group, the word ends in *īn* [*ṅīn*]; in the locative, *yaṇ* is substituted; by *udāttayaṇo hal pūrvāt*, Pā. Sū. 6-1-174, the ending receives the acute). The Rik is closed with *‖ 9 ‖* and an ornament.
 
-## Rik 108.10 — printed pp. 610–612
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.10)**
 
@@ -16416,7 +16848,7 @@ Grammar, noted briefly. *Avamasyām* (after the word *avama*, the locative singu
 
 ---
 
-### Page 611 (PDF 631)
+### Printed p. 611
 
 *(Running head: left "A. 1 A. 7 Va. 27"; centre "Ṛgvedasaṃhitā"; right 611.)*
 
@@ -16445,7 +16877,7 @@ O Indra and Agni, who grant the desired objects: whether you two are in the exce
 
 ---
 
-### Page 612 (PDF 632)
+### Printed p. 612
 
 *(Running head: left 612; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -16453,7 +16885,8 @@ O Indra and Agni, who grant the desired objects: whether you two are in the exce
 
 *(The print heads this section jointly and gives one sentence:)* "The grammar of this has been explained in the previous Ṛk." The Rik is closed with *‖ 10 ‖*. *(There are no separate Special Topics for 108.10.)*
 
-## Rik 108.11 — printed pp. 612–614
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.11)**
 
@@ -16478,7 +16911,7 @@ O Indra and Agni, who grant the desired objects: whether you two are in the exce
 
 ---
 
-### Page 613 (PDF 633)
+### Printed p. 613
 
 *(Running head: left "A. 1 A. 7 Va. 27"; centre "Ṛgvedasaṃhitā"; right 613.)*
 
@@ -16499,13 +16932,14 @@ O Indra and Agni, who grant the desired objects: whether you are both in the hea
 Grammar, noted briefly. *Divi* (*ūḍidaṃ padādi*, Pā. Sū. 6-1-171: the locative ending is acute). *Pṛthivyām* (*udāttayaṇo hal pūrvāt*, Pā. Sū. 6-1-174: the ending is acute). *Oṣadhīṣu* (*oṣaḥ pākaḥ āsu dhīyate iti oṣadhayaḥ*; root *ḍudhāñ dhāraṇapoṣaṇayoḥ*; the suffix *ki* by *karmaṇy adhikaraṇe ca*, Pā. Sū. 3-3-93; the loss of *ā* of the root by *āto lopa iṭi ca*, Pā. Sū. 6-4-64, because of the suffix; since the word is read in the *dāsībhārādi* group, the accent of the prior member remains by *prakṛtisvara*; since *oṣaḥ* ends in *ghu* [*dhā*], the initial acute by *ñnityādir nityam*, Pā. Sū. 6-1-197; in the locative [and other] cases, the *oṣadhi* word has the lengthening by *oṣadheś ca vibhaktāv aprathamāyām*, [as printed, vārttika]).
 
 ---
-### Page 614 (PDF 634)
+### Printed p. 614
 
 *(Running head: left 614; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
 The grammar of Rik 108.11 concludes. *Apsu* (*ūḍidaṃ padādi*, Pā. Sū. 6-1-171: the locative ending is acute). The Rik is closed with *‖ 11 ‖* and an ornament.
 
-## Rik 108.12 — printed pp. 614–618
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.12)**
 
@@ -16528,7 +16962,7 @@ The grammar of Rik 108.11 concludes. *Apsu* (*ūḍidaṃ padādi*, Pā. Sū. 6-
 
 ---
 
-### Page 615 (PDF 635)
+### Printed p. 615
 
 *(Running head: left "A. 1 A. 7 Va. 27 [?]"; centre "Ṛgvedasaṃhitā"; right 615.)*
 
@@ -16555,7 +16989,7 @@ O Indra and Agni, who grant the desired objects: even if you two are rejoicing, 
 
 ---
 
-### Page 616 (PDF 636)
+### Printed p. 616
 
 *(Running head: left 616; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
@@ -16595,7 +17029,7 @@ O Indra and Agni, who grant the desired objects: even if you two are rejoicing, 
 
 ---
 
-### Page 617 (PDF 637)
+### Printed p. 617
 
 *(Running head: left "A. 1 A. 7 Va. 27"; centre "Ṛgvedasaṃhitā"; right 617.)*
 
@@ -16625,13 +17059,14 @@ O Indra and Agni, who grant the desired objects: even if you two are rejoicing, 
 Grammar, noted briefly. *Uditā* (root *iṇ gatau*, with *ut*; *niṣṭhā*, *kta*; by *gatir anantaraḥ*, Pā. Sū. 6-2-49, since *ut* is a *gati*, the accent of the prior member; before the dual of the sixth case, *ḍā* [for *os*] by *supāṃ suluk*, Pā. Sū. 7-1-39). *Sūryasya* (root *ṣūṅ prasave* [print: *ṣūr*, *prasave*]; the form is a *nipātana* with the suffix *kyap* by *rājasūyasūrya…*, Pā. Sū. 3-1-114; the sixth case singular). *Divaḥ* (*ūḍidaṃ padādi*, Pā. Sū. 6-1-171: the ending is acute). *Mādayethe* (root *madī tṛptiyoge* [print: *mada*], *curādi*, always in the middle voice; the suffix *ṇic* by *satyāpapāśa…*, Pā. Sū. 3-1-25, in its own sense; the *vṛddhi* of the penult by *ata upadhāyāḥ*, Pā. Sū. 7-2-116; *laṭ*, second person dual, *āthām*; *ā* → *e* [*iy*?] for the *ā* by *ātoṅitaḥ*, Pā. Sū. 7-2-81; the loss of *y* by *lopo vyor vali*, Pā. Sū. 6-1-66; *śap*; since its cause [the suffix] has *guṇa*, *ay*; because of the *yad*-connection, the prohibition of *nighāta* by *nipātair yadyadihantakuvidnetracet*…, Pā. Sū. 8-1-30) *(continued on p. 618)*
 
 ---
-### Page 618 (PDF 638)
+### Printed p. 618
 
 *(Running head: left 618; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 108".)*
 
 The grammar of Rik 108.12 concludes: *mādayethe*, continued: "…the accent of the *ṇic* remains, since the ending is a *lasārvadhātuka*, by *tāsyanudāttenṅidvidupadeśāl lasārvadhātukam anudāttam*, Pā. Sū. 6-1-186, it is *anudātta*." The Rik is closed with *‖ 12 ‖* and an ornament.
 
-## Rik 108.13 — printed pp. 618–620 *(the last Ṛk of the Sūkta)*
+
+#### Ṛk 13
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 108.13)**
 
@@ -16656,7 +17091,7 @@ The grammar of Rik 108.12 concludes: *mādayethe*, continued: "…the accent of 
 
 ---
 
-### Page 619 (PDF 639)
+### Printed p. 619
 
 *(Running head: left "A. 1 A. 7 Va. 27"; centre "Ṛgvedasaṃhitā"; right 619.)*
 
@@ -16690,7 +17125,7 @@ O Indra and Agni, having thus drunk your portion of the Soma-juice in the manner
 
 ---
 
-### Page 620 (PDF 640)
+### Printed p. 620
 
 *(Running head: left 620; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -16704,7 +17139,7 @@ Grammar, noted briefly. *Papivāṃsā* (root *pā pāne*; when *liṭ* is optio
 
 ---
 
-## Sūkta 109
+## Sūkta 109 (Maṇḍala 1)
 
 **ನೂರ ಒಂಭತ್ತನೆಯ ಸೂಕ್ತವು** — *nūra oṃbhattaneya sūktavu*, "the hundred-and-ninth Sūkta" *(Kannada heading; at the foot of printed p. 620)*
 
@@ -16721,7 +17156,7 @@ Grammar, noted briefly. *Papivāṃsā* (root *pā pāne*; when *liṭ* is optio
 
 ---
 
-### Page 621 (PDF 641)
+### Printed p. 621
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 621.)*
 
@@ -16736,7 +17171,8 @@ Grammar, noted briefly. *Papivāṃsā* (root *pā pāne*; when *liṭ* is optio
 - देवता — इन्द्राग्नी — *Deity: Indra and Agni.*
 - छन्दः — त्रिष्टुप् — *Metre: Triṣṭubh.*
 
-## Rik 109.1 — printed pp. 621–626
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 109.1)**
 
@@ -16753,7 +17189,7 @@ Grammar, noted briefly. *Papivāṃsā* (root *pā pāne*; when *liṭ* is optio
 *vi | hi | akhyam | manasā | vasyaḥ | icchan | indrāgnī iti | jñāsaḥ | uta | vā | sa-jātān | na | anyā | yuvat | pra-matiḥ | asti | mahyam | saḥ | vām | dhiyam | vāja-yantīm | atakṣam ‖ 1 ‖*
 
 ---
-### Page 622 (PDF 642)
+### Printed p. 622
 
 *(Running head: left 622; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -16778,7 +17214,7 @@ O Indra and Agni, I, wishing for excellent wealth, have known with my mind that 
 
 ---
 
-### Page 623 (PDF 643)
+### Printed p. 623
 
 *(Running head: left "A. 1 A. 7 Va. 28 [?]"; centre "Ṛgvedasaṃhitā"; right 623.)*
 
@@ -16820,7 +17256,7 @@ O Indra and Agni, I, wishing for excellent wealth, have known with my mind that 
 
 ---
 
-### Page 624 (PDF 644)
+### Printed p. 624
 
 *(Running head: left 624; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -16856,7 +17292,7 @@ O Indra and Agni, I, wishing for excellent wealth, have known with my mind that 
 
 ---
 
-### Page 625 (PDF 645)
+### Printed p. 625
 
 *(Running head: left "A. 1 A. 7 Va. 28 [?]"; centre "Ṛgvedasaṃhitā"; right 625. At the foot, the printer's signature "40 / VOLUME 8" [sic: as printed, noted only].)*
 
@@ -16880,7 +17316,7 @@ O Indra and Agni, I, wishing for excellent wealth, have known with my mind that 
 **Atakṣam** — *akārṣam |* "I made, I fashioned."
 
 ---
-### Page 626 (PDF 646)
+### Printed p. 626
 
 *(Running head: left 626; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -16888,13 +17324,14 @@ O Indra and Agni, I, wishing for excellent wealth, have known with my mind that 
 
 Grammar page, noted briefly. *Akhyam* (root *khyā prakathane*, *adādi*; *luṅ*, first person singular, *mip*; *am* for *mip* by *tasthasthamipāṃ tāṃtaṃtāmaḥ*, Pā. Sū. 3-4-101; where *cli* would be expected, *aṅ* for *cli* by *asyatiyaktikhyātibhyo 'ṅ*, Pā. Sū. 3-1-52; loss of *ā* of the root by *āto lopa iṭi ca*, Pā. Sū. 6-4-64; the augment *aṭ*; because of the word *hi*, the prohibition of *nighāta* by *hi ca*, Pā. Sū. 8-1-34, the initial acute by the augment). *Vasyaḥ* (*atiśayena praśastaṃ vasu vasyaḥ*; in the sense of a high degree, the suffix *īyasun* by *dvivacanavibhajyopapade tarabīyasunau*, Pā. Sū. 5-3-57; the loss of the *ṭi* [*u*] by *ṭer*, Pā. Sū. 6-4-155; when *vasīyas* [would arise], the loss of *ī* in the Veda; the form *vasyas*; since the suffix is *nit*, the initial acute by *ñnityādir nityam*). *Icchan* (root *iṣu icchāyām*; *śatṛ* in the sense of *laṭ*; vikaraṇa *śa*; *ccha* for the root by *iṣugamiyamāṃ chaḥ*, Pā. Sū. 7-3-77; *pararūpa*; the accent of the vikaraṇa). *Jñāsaḥ* (*sukhaduḥkhādikaṃ sāmyena jānantīti jñāsaḥ jñātayaḥ*, 'those who know pleasure, pain and the like equally [with us], kinsmen' [the Kannada: 'relatives who know our pleasure and pain as their own']; root *jñā avabodhane*; the Uṇādi suffix *asun*, as read in connection with the *sarvadhātu* [rule]; the form *jñās*; nominative plural; by *vyatyaya* the ending is acute). *Yuvat* (the word *yuṣmad*; before *bhyām*, the *luk* of the ending by *supāṃ suluk*, Pā. Sū. 7-1-39; since *yuvāvau dvivacane*, Pā. Sū. 7-2-92, teaches *yuva* [for the part up to *ma*] in the sense of duality [as well], because the ending is not following, the loss of *d* does not arise; *cartva* for the *d* by *vāvasāne*). *Atakṣam* (root *takṣū tanūkaraṇe*; since roots have several meanings, here used in the sense of making only; *laṅ*, first person singular; since a verb follows a non-verb [*atakṣam*, at the end], *nighāta*). The Rik is closed with *‖ 1 ‖* and a rule of dashes.
 
-## Rik 109.2 — printed pp. 627–630
+### Printed p. 627
 
 ---
 
-### Page 627 (PDF 647)
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 627.)*
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 109.2)**
 
@@ -16921,7 +17358,7 @@ Grammar page, noted briefly. *Akhyam* (root *khyā prakathane*, *adādi*; *luṅ
 
 ---
 
-### Page 628 (PDF 648)
+### Printed p. 628
 
 *(Running head: left 628; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -16939,7 +17376,7 @@ O Indra and Agni, I have heard that you two are greater givers of wealth than th
 
 ---
 
-### Page 629 (PDF 649)
+### Printed p. 629
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 629.)*
 
@@ -16955,7 +17392,7 @@ O Indra and Agni, I have heard that you two are greater givers of wealth than th
 — the southern people (*dākṣiṇātya*) call the husband of a purchased girl a *vijāmātṛ*: his is not a true relation (*sambandha*) that has been fully accomplished. Since he produces offspring, the name *jāmātṛ* has arisen. As an explanation of the meaning of the word *syāla*, the learned say that the wife's brother is called *syāla* since he has the closest connection (*atyanta hatti ravāda saṃbandha*); or else, because he helps to take the parched grain (*lāja*) out of the *syā* [the winnowing-basket] to pour into the fire at the time of marriage, so the name *syāla* has arisen. Indra and Agni are more generous than such *vijāmātṛ*s and *syāla*s: that is the purport. For the word *navya* the sense is *navatara*, 'exceedingly new': the prayer is made: 'I compose such a new and exceedingly attractive hymn.'"
 
 ---
-### Page 630 (PDF 650)
+### Printed p. 630
 
 *(Running head: left 630; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -16965,11 +17402,12 @@ Grammar page, noted briefly. *Aśravam* (root *śru śravaṇe*; *laṅ*, first 
 
 ---
 
-### Page 631 (PDF 651)
+### Printed p. 631
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 631.)*
 
-## Rik 109.3 — printed pp. 631–637
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 109.3)**
 
@@ -16994,7 +17432,7 @@ Grammar page, noted briefly. *Aśravam* (root *śru śravaṇe*; *laṅ*, first 
 
 ---
 
-### Page 632 (PDF 652)
+### Printed p. 632
 
 *(Running head: left 632; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17012,7 +17450,7 @@ Grammar page, noted briefly. *Aśravam* (root *śru śravaṇe*; *laṅ*, first 
 
 ---
 
-### Page 633 (PDF 653)
+### Printed p. 633
 
 *(Running head: left "A. 1 A. 7 Va. 28 [?]"; centre "Ṛgvedasaṃhitā"; right 633.)*
 
@@ -17039,7 +17477,7 @@ Grammar page, noted briefly. *Aśravam* (root *śru śravaṇe*; *laṅ*, first 
 > *indro dīrghāya cakṣasa ā sūryaṃ rohayad divi |* (*Ṛ. Saṃ.* 1-7-3 as read)" *(continued on p. 634)*
 
 ---
-### Page 634 (PDF 654)
+### Printed p. 634
 
 *(Running head: left 634; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17083,7 +17521,7 @@ Grammar page, noted briefly. *Aśravam* (root *śru śravaṇe*; *laṅ*, first 
 
 ---
 
-### Page 635 (PDF 655)
+### Printed p. 635
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 635.)*
 
@@ -17113,7 +17551,7 @@ Grammar page, noted briefly. *Aśravam* (root *śru śravaṇe*; *laṅ*, first 
 
 ---
 
-### Page 636 (PDF 656)
+### Printed p. 636
 
 *(Running head: left 636; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17133,13 +17571,14 @@ Grammar, noted briefly. *Chedma* (root *chidir dvaidhīkaraṇe*; *luṅ*, first
 
 ---
 
-### Page 637 (PDF 657)
+### Printed p. 637
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 637.)*
 
 The grammar of Rik 109.3 concludes. *Madanti* (root *madi stutau*; although it is *idit*, by the statement *āgamānuśāsanam anityam* the augment *num* by *idito num dhātoḥ*, Pā. Sū. 7-1-58, does not arise; *laṭ*, third person plural; since a verb follows a non-verb, *nighāta*). The Rik is closed with *‖ 3 ‖* and an ornament.
 
-## Rik 109.4 — printed pp. 637–641
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 109.4)**
 
@@ -17161,7 +17600,7 @@ The grammar of Rik 109.3 concludes. *Madanti* (root *madi stutau*; although it i
 > *he indrāgnī yuvābhyāṃ madāya yuvayor harṣāya devī dyotamānośatī yuvāṃ kāmayamānā dhiṣaṇā mantrarūpā vāk somam abhiṣuṇoti |* *(continued on p. 638)*
 
 ---
-### Page 638 (PDF 658)
+### Printed p. 638
 
 *(Running head: left 638; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17186,7 +17625,7 @@ O Indra and Agni! In order to give you both delight, our word in the form of a m
 
 ---
 
-### Page 639 (PDF 659)
+### Printed p. 639
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 639.)*
 
@@ -17224,7 +17663,7 @@ O Indra and Agni! In order to give you both delight, our word in the form of a m
 
 ---
 
-### Page 640 (PDF 660)
+### Printed p. 640
 
 *(Running head: left 640; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17251,13 +17690,14 @@ Grammar, noted briefly. *Yuvābhyām* (the word *yuṣmad*; the dative dual is h
 
 ---
 
-### Page 641 (PDF 661)
+### Printed p. 641
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 641. At the foot, the printer's signature "41 / VOLUME 8" [sic: as printed, noted only].)*
 
 The grammar of Rik 109.4 concludes. *Dhāvatam* (root *dhāvu gatiśuddhyoḥ*; *loṭ*, second person dual; since a verb follows a non-verb, *nighāta*). *Pṛṅktam* (root *pṛcī saṃparke*, *rudhādi*; *loṭ*, second person dual, *thas*; since *loṭ* is in place of *laṭ*, *lot* has *laṅ*-like treatment by *loṭo laṅvat*, Pā. Sū. 3-4-85; *tam* for *thas* by *tasthasthamipāṃ…*, Pā. Sū. 3-4-101; the vikaraṇa *śnam* by *rudhādibhyaḥ śnam*, Pā. Sū. 3-1-78; since the suffix is *ñit*-like, no *guṇa*; the loss of the *a* of the vikaraṇa by *śnasor allopaḥ*, Pā. Sū. 6-4-111; for the remaining *n*, anusvāra by *naś chavy apradāntasya jhali* [as printed: *naśchapadāntasya jhali*]; *parasavarṇa* by *anusvārasya yayi parasavarṇaḥ*; *c* → *k* for the root's *c* by *coḥ kuḥ*; since a vowel [? *ac*] that follows... [by *acaḥ parasmin pūrvavidhau*, Pā. Sū. 1-1-57] the substituted-form *sthānivadbhāva* would arise, but by *na padāntadvirvacana…*, Pā. Sū. 1-1-58, it is prohibited in the rules of the *anusvāra* and *parasavarṇa* — so no fault arises in the anusvāra). *Apsu* (*ūḍidaṃ padādi*, Pā. Sū. 6-1-171: the ending is acute). The Rik is closed with *‖ 4 ‖* and a rule of dashes.
 
-## Rik 109.5 — printed pp. 641–645
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 109.5)**
 
@@ -17267,7 +17707,7 @@ The grammar of Rik 109.4 concludes. *Dhāvatam* (root *dhāvu gatiśuddhyoḥ*; 
 *yuvām indrāgnī vasuno vibhāge tavastamā śuśrava vṛtrahatye | tāvāsadyā barhiṣi yajñe asmin pra carṣaṇī mādayethāṃ sutasya ‖ 5 ‖* *(accent-marks in the print not reproduced; the Saṃhitā has "tāvāsadyā" and "pra carṣaṇī", the Pada "tau | ā-sadya" and "pra | carṣaṇī iti")*
 
 ---
-### Page 642 (PDF 662)
+### Printed p. 642
 
 *(Running head: left 642; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17295,7 +17735,7 @@ O Indra and Agni, at the time when you divide wealth among all the praisers, I h
 
 ---
 
-### Page 643 (PDF 663)
+### Printed p. 643
 
 *(Running head: left "A. 1 A. 7 Va. 28"; centre "Ṛgvedasaṃhitā"; right 643.)*
 
@@ -17330,7 +17770,7 @@ O Indra and Agni, at the time when you divide wealth among all the praisers, I h
 
 ---
 
-### Page 644 (PDF 664)
+### Printed p. 644
 
 *(Running head: left 644; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17359,13 +17799,14 @@ Grammar, noted briefly. *Vibhāge* (root *bhaja sevāyām*; *ghañ* in the abstr
 
 ---
 
-### Page 645 (PDF 665)
+### Printed p. 645
 
 *(Running head: left "A. 1 A. 7 Va. 29"; centre "Ṛgvedasaṃhitā"; right 645.)*
 
 The grammar of Rik 109.5 continues and concludes. *Tavastamā*, concluded: "…the root *tava* means growth; since it is a root given only in the sūtras; with the suffix *asi* in the active sense [Uṇ.]; after it, *tamap*; before the dual, *ā* for the ending by *supāṃ suluk*, Pā. Sū. 7-1-39; the lengthening to the earlier similar vowel." *Śuśrava* (root *śru śravaṇe*; *liṭ*, first person singular; *ṇal* for *mip* [in the *liṭ*]; since *ṇal* in the first person is optionally *ṇit* by *ṇalutta mo vā*, Pā. Sū. 7-1-91, and since it is optionally so, *vṛddhi* of the vowel of the root, which would arise because of it, does not arise; *guṇa*; *av*; since a verb follows a non-verb, *nighāta*). *Vṛtrahatye* (root *han hiṃsāgatyoḥ*; in the abstract sense, *kyap* by *hanas ta ca*, Pā. Sū. 3-1-108; in conjunction with it the substitution of *t* for the final *n* of the root; the form *vṛtrasya hatyam vṛtrahatyam*; by *gatikārakopapadāt kṛt*, Pā. Sū. 6-2-139, the accent of the *kṛdanta* latter member; locative singular). *Āsadya* (root *ṣadḷ viśaraṇagatyavasādaneṣu*; by *samāse 'nañpūrve ktvo lyap*, Pā. Sū. 7-1-37, *lyap* for the suffix *ktvā*; the accent of the *kṛdanta* latter member). *Mādayethām* (root *mada tṛptiyoge*, *curādi*, always in the middle voice; *loṭ*, second person dual, *āthām*; *ṇic* in its own sense by *satyāpapāśa…*, Pā. Sū. 3-1-25; because of *śap*, *guṇa* of *ṇic*; *ay*; since a verb follows a non-verb, *nighāta*). The Rik is closed with *‖ 5 ‖* and an ornament.
 
-## Rik 109.6 — printed pp. 645–649
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 109.6)**
 
@@ -17375,7 +17816,7 @@ The grammar of Rik 109.5 continues and concludes. *Tavastamā*, concluded: "…t
 *pra carṣaṇibhyaḥ pṛtanāhaveṣu pra pṛthivyā riricāthe divaś ca | pra sindhubhyaḥ pra giribhyo mahitvā prendrāgnī viśvā bhuvanāty anyā ‖ 6 ‖* *(accent-marks in the print not reproduced; the Saṃhitā has "prendrāgnī … bhuvanāty anyā", the Pada "pra | indrāgnī iti | viśvā | bhuvanā | ati | anyā")*
 
 ---
-### Page 646 (PDF 666)
+### Printed p. 646
 
 *(Running head: left 646; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17402,7 +17843,7 @@ The grammar of Rik 109.5 continues and concludes. *Tavastamā*, concluded: "…t
 
 ---
 
-### Page 647 (PDF 667)
+### Printed p. 647
 
 *(Running head: left "A. 1 A. 7 Va. 29"; centre "Ṛgvedasaṃhitā"; right 647.)*
 
@@ -17430,7 +17871,7 @@ O Indra and Agni, when your devotees call you at the times of battle to help the
 
 ---
 
-### Page 648 (PDF 668)
+### Printed p. 648
 
 *(Running head: left 648; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17456,13 +17897,14 @@ Grammar, noted briefly. *Pṛtanāhaveṣu* (*pṛtanāsu havaḥ pṛtanāhava�
 
 ---
 
-### Page 649 (PDF 669)
+### Printed p. 649
 
 *(Running head: left "A. 1 A. 7 Va. 29"; centre "Ṛgvedasaṃhitā"; right 649.)*
 
 The grammar of Rik 109.6 concludes. *Riricāthe* (root *ricir virecane*; since the sense is the present, *liṭ* by *chandasi luṅlaṅliṭaḥ*, Pā. Sū. 3-4-6, or *laṭ*; in either case, by *vyatyayo bahulam*, Pā. Sū. 3-1-85, *śluḥ* for the vikaraṇa; the middle ending *āthām* in the dual; *e* for the *ṭi* by *ṭita ātmanepadānāṃ ṭere*, Pā. Sū. 3-4-79; the doubling of the root, and so on; since a verb follows a non-verb, *nighāta*). *Divaḥ* (*ūḍidaṃ padādi*, Pā. Sū. 6-1-171: the ending is acute). *Sindhubhyaḥ* (root *syandū prasravaṇe*; *saṃprasāraṇa* of the root and *dh* for *d*, by *syandeḥ saṃprasāraṇaṃ dhaś ca*, Uṇ. 1-11; the suffix *u*; the root receives *saṃprasāraṇa* and the final *dh*). *Viśvā bhuvanā* (since the plural follows, *śi* is substituted; the form; by *śeś chandasi bahulam*, Pā. Sū. 6-1-70, the loss of *śi*; the same procedure in *anyā*). *Mahitvā* (root *maha pūjāyām*; the Uṇādi suffix *in*; the form *mahi*; *mahno bhāvaḥ mahitvam*; the suffix *tva* in the abstract sense by *tasya bhāvas tvatalau*, Pā. Sū. 5-1-119; before the instrumental, the substitution of *ḍā* for the ending by *supāṃ suluk*, Pā. Sū. 6-1-39). The Rik is closed with *‖ 6 ‖* and a rule of dashes.
 
-## Rik 109.7 — printed pp. 649–654
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 109.7)**
 
@@ -17472,7 +17914,7 @@ The grammar of Rik 109.6 concludes. *Riricāthe* (root *ricir virecane*; since t
 *ā bharataṃ śikṣataṃ vajrabāhū asmāṃ indrāgnī avataṃ śacībhiḥ | ime nu te raśmayaḥ sūryasya yebhiḥ sapitvaṃ pitaro na āsan ‖ 7 ‖* *(accent-marks in the print not reproduced; "asmāṁ" is as printed)*
 
 ---
-### Page 650 (PDF 670)
+### Printed p. 650
 
 *(Running head: left 650; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17495,7 +17937,7 @@ O *vajrabāhū*, thunderbolt-armed Indra and Agni! *ā bharatam*: bring wealth f
 
 ---
 
-### Page 651 (PDF 671)
+### Printed p. 651
 
 *(Running head: left "A. 1 A. 7 Va. 29 [?]"; centre "Ṛgvedasaṃhitā"; right 651.)*
 
@@ -17522,7 +17964,7 @@ O Indra and Agni, who hold the thunderbolt in your hands, bring wealth for us an
 
 ---
 
-### Page 652 (PDF 672)
+### Printed p. 652
 
 *(Running head: left 652; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17559,7 +18001,7 @@ O Indra and Agni, who hold the thunderbolt in your hands, bring wealth for us an
 
 ---
 
-### Page 653 (PDF 673)
+### Printed p. 653
 
 *(Running head: left "A. 1 A. 7 Va. 29"; centre "Ṛgvedasaṃhitā"; right 653.)*
 
@@ -17575,13 +18017,14 @@ O Indra and Agni, who hold the thunderbolt in your hands, bring wealth for us an
 Grammar, noted briefly. *Bharatam* (root *hṛñ haraṇe*; *loṭ*, second person dual; *tam* for *thas* by *tasthasthamipāṃ tāṃtaṃtāmaḥ*, Pā. Sū. 3-4-101; the vikaraṇa *śap*; *guṇa* of the root's *ik* by *sārvadhātukārdhadhātukayoḥ*, Pā. Sū. 7-3-84; *uraṇ raparaḥ*, so *r* follows; the form *harata*; by *hṛgrahor bhaś chandasi*, [vārttika] the *h* becomes *bh*; since a verb follows a non-verb, *nighāta*). *Śikṣatam* (root *śikṣa vidyopādāne*; as before the *loṭ*, second person dual form; since it is placed together with the word *āṅ* [as a synonym], here, since a verb follows the verb earlier, *nighāta* does not arise; since the *lasārvadhātuka* ending follows an *anudāttet* root, by *tāsyanudāttenṅidvidupadeśāl lasārvadhātukam anudāttam*, Pā. Sū. 6-1-189, it is *anudātta*; since *śap* is *pit*, it is *anudātta*; then the accent of the root remains). *Avatam* (root *ava rakṣaṇe*; *loṭ*, second person dual; since a verb follows a non-verb, *nighāta*). *Yebhiḥ* (the word *yad*; in the instrumental plural, *ais* for *bhis* does not arise by *bahulaṃ chandasi*, Pā. Sū. 7-1-10; *e* arises for the *a*, giving *yebhiḥ*). *Sapitvam* (root *aplṛ vyāptau*; when *sa* is the prior word-member, by *kṛtyārthe tavaikenkenyatvanaḥ*, Pā. Sū. 3-4-14, the suffix *tvan*; by *pṛṣodarādi* the root takes the form *pi*; *aṇ*-like...; or else, from the root *pasa samavāye*; the suffix *in* by *sarvadhātubhya in*, Uṇ. 4-55-7; by *dhātvādeḥ ṣaḥ saḥ*, Pā. Sū. 6-1-64, *s* for the initial; from *sapi*, the abstract *sapitvam*, by *tasya bhāvas tvatalau*, Pā. Sū. 5-1-119, the suffix *tva*; by the accent of the suffix, final acute) *(continued on p. 654)*
 
 ---
-### Page 654 (PDF 674)
+### Printed p. 654
 
 *(Running head: left 654; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
 The grammar of Rik 109.7 concludes (noted briefly; numerals small and doubtful). *Āsan* (root *asa gatidīptyādāneṣu*; *laṅ*, third person plural; *jhi* → *jus* by *jher jus*; the *ant* substitution [*jhi* → *ant*]; loss of the *i* by *itaś ca*; the vikaraṇa *śap*; *pararūpa* by *ato guṇe*; the augment *āṭ* by *āḍ ajādīnām*, Pā. Sū. 6-4-72, for the vowel-initial root; by *saṃyogāntalopa* the final *t* of the suffix is lost; the form *āsan*). *Yebhiḥ* (as above, since the word *yad* is connected, the prohibition of *nighāta* by *yadvṛttān nityam*, Pā. Sū. 8-1-66, arises; because the augment *āṭ* is *udātta*, the initial acute). The Rik is closed with *‖ 7 ‖* and a rule of dashes.
 
-## Rik 109.8 — printed pp. 654–656 *(the last Ṛk of the Sūkta)*
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 109.8)**
 
@@ -17599,7 +18042,7 @@ The grammar of Rik 109.7 concludes (noted briefly; numerals small and doubtful).
 
 ---
 
-### Page 655 (PDF 675)
+### Printed p. 655
 
 *(Running head: left "A. 1 A. 7 Va. 29"; centre "Ṛgvedasaṃhitā"; right 655.)*
 
@@ -17632,7 +18075,7 @@ O Indra and Agni, who hold the thunderbolt weapon in the hand and destroy the fo
 
 ---
 
-### Page 656 (PDF 676)
+### Printed p. 656
 
 *(Running head: left 656; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 109".)*
 
@@ -17650,9 +18093,9 @@ O Indra and Agni, who hold the thunderbolt weapon in the hand and destroy the fo
 Grammar, noted briefly. *Puraṃdarā* (*puraṃ dārayataḥ iti puraṃdarau*; root *dṝ vidāraṇe*; since *pur* is the word-member [*upapada*], the suffix *khac* by *pūḥsarvayor dārisahoḥ*, Pā. Sū. 3-2-41; the *guṇa* of the root because of it; *uraṇ raparaḥ*, so *r* follows; the augment *am* for the prior member by the *nipātana* in *vācaṃyamapuraṃdarau ca*, Pā. Sū. 6-3-99; the nominative dual; before it, *ā* for the ending by *supāṃ suluk*, Pā. Sū. 7-1-39). *Śikṣatam* (root *śikṣa vidyopādāne*; *loṭ*, second person dual; since a vocative [*āmantrita*], *puraṃdarā*, though it stands before, is by *āmantritaṃ pūrvam avidyamānavat*, Pā. Sū. 1-7-22, treated as non-existent for it, and since it falls at the beginning of the pāda, no *nighāta*; since the *lasārvadhātuka* is *anudātta*, the accent of the root remains). *Vajrahastā* (before the *au* ending, *ā* for the ending by *supāṃ suluk*, Pā. Sū. 7-1-39; vocative: *nighāta* by *āmantritasya ca*, Pā. Sū. 8-1-19). "The remaining words have been explained earlier." The Rik is closed with *‖ 8 ‖* and an ornament.
 
 ---
-## Sūkta 110
+## Sūkta 110 (Maṇḍala 1)
 
-### Page 657 (PDF 677)
+### Printed p. 657
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 657. At the foot, the printer's signature "42 / VOLUME 8" [sic: as printed, noted only].)*
 
@@ -17678,7 +18121,8 @@ Grammar, noted briefly. *Puraṃdarā* (*puraṃ dārayataḥ iti puraṃdarau*;
 - देवता — ऋभवः — *Deity: the Ṛbhus.*
 - छन्दः — १–४, ६–८ जगती । ५, ९ त्रिष्टुप् — *Metre: Ṛks 1–4 and 6–8 Jagatī; 5 and 9 Triṣṭubh* (numerals as read).
 
-## Rik 110.1 — printed pp. 657–663
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.1)**
 
@@ -17689,7 +18133,7 @@ Grammar, noted briefly. *Puraṃdarā* (*puraṃ dārayataḥ iti puraṃdarau*;
 
 ---
 
-### Page 658 (PDF 678)
+### Printed p. 658
 
 *(Running head: left 658; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -17716,7 +18160,7 @@ Grammar, noted briefly. *Puraṃdarā* (*puraṃ dārayataḥ iti puraṃdarau*;
 
 ---
 
-### Page 659 (PDF 679)
+### Printed p. 659
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 659.)*
 
@@ -17738,7 +18182,7 @@ O Ṛbhus, I performed rites such as the Agniṣṭoma extensively in former tim
 
 ---
 
-### Page 660 (PDF 680)
+### Printed p. 660
 
 *(Running head: left 660; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -17761,7 +18205,7 @@ O Ṛbhus, I performed rites such as the Agniṣṭoma extensively in former tim
 "First, because it unites the prefixes *sam* and *ud* with the root *dru* ('to move', 'to run'), and goes up and flows around; or, second, because the prefixes *sam* and *abhi* join the same root *dru* and give the sense 'the waters (of rivers) run towards it'; or because the prefix *sam* joins the root *mud* ('to rejoice') and the water-creatures rejoice in it; or because it is the store (*nidhi*) of water, or because *sam* joins the root *und* ('to wet', 'to moisten') and gives the sense 'to wet': in this way the derivation of the word *samudra* has been given. In this context, for showing the difference between the *samudra* that is a synonym of the mid-region and the *samudra* of the earth, he cites an *itihāsa* also."
 
 ---
-### Page 661 (PDF 681)
+### Printed p. 661
 
 *(Running head: left "A. 1 A. 7 Va. 30 [?]"; centre "Ṛgvedasaṃhitā"; right 661.)*
 
@@ -17793,7 +18237,7 @@ O Ṛbhus, I performed rites such as the Agniṣṭoma extensively in former tim
 
 ---
 
-### Page 662 (PDF 682)
+### Printed p. 662
 
 *(Running head: left 662; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -17816,7 +18260,7 @@ Grammar, noted briefly. *Tatam* (root *tanu vistāre*; *kta* by *niṣṭhā*, P
 
 ---
 
-### Page 663 (PDF 683)
+### Printed p. 663
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 663.)*
 
@@ -17824,11 +18268,12 @@ The grammar of Rik 110.1 concludes. *Ucathāya* (root *vaca paribhāṣaṇe*; t
 
 ---
 
-### Page 664 (PDF 684)
+### Printed p. 664
 
 *(Running head: left 664; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
-## Rik 110.2 — printed pp. 664–669
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.2)**
 
@@ -17850,7 +18295,7 @@ The grammar of Rik 110.1 concludes. *Ucathāya* (root *vaca paribhāṣaṇe*; t
 > *he ṛbhavo 'pākāḥ paripakvajñānāḥ prāñcaḥ pūrvakālīnā mamāpayaḥ prāpayitāro madīyā jñātayaḥ ke cit evaṃbhūtā ye kecana yūyam ābhogayam upabhogyaṃ somam icchanto yad yadā praitana tapaścaritum araṇyaṃ gatavantaḥ | ṛbhavo hi sudhanvana āṅgirasasya putrāḥ | taduktaṃ yāskena | ṛbhur vibhvā vāja iti sudhanvana āṅgirasasya trayaḥ putrā babhūvuḥ | ni. 11-16 | iti | kutso 'py āṅgirasaḥ | atas tena madīyā jñātaya ity uktaṃ | he saudhanvanāsaḥ sudhanvanaḥ putrāḥ | tadānīṃ caritasya samupārjitasya tapaso bhūmanā bhūmnā bahutvena dāśuṣo havīṃṣi dattavataḥ savituḥ somābhiṣavaṃ kurvato yajamānasya saṃbandhi yajñagṛham āgacchata | tapasā labdhasomāḥ santaḥ kṛtapānā yūyaṃ gatavantaḥ | yadvā | dāśuṣaḥ prātaḥsavanād iṣṭagṛhādibhir apasāritebhya ṛbhubhyaḥ somapānaṃ dattavataḥ savitur gṛhaṃ nivāsasthānaṃ tṛtīya…* *(the bhāṣya continues on p. 665; Sanskrit as read, with small clotted words — "apākāḥ paripakvajñānāḥ", "prāpayitāro", "ābhogayam" — read as printed; "ni. 11-16" is read as printed, doubtful.)*
 
 ---
-### Page 665 (PDF 685)
+### Printed p. 665
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 665.)*
 
@@ -17875,7 +18320,7 @@ O Ṛbhus, sons of Sudhanvan, ancient ones, who belong to the group of my kinsme
 
 ---
 
-### Page 666 (PDF 686)
+### Printed p. 666
 
 *(Running head: left 666; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -17904,7 +18349,7 @@ O Ṛbhus, sons of Sudhanvan, ancient ones, who belong to the group of my kinsme
 
 ---
 
-### Page 667 (PDF 687)
+### Printed p. 667
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 667.)*
 
@@ -17925,7 +18370,7 @@ O Ṛbhus, sons of Sudhanvan, ancient ones, who belong to the group of my kinsme
 
 ---
 
-### Page 668 (PDF 688)
+### Printed p. 668
 
 *(Running head: left 668; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -17943,13 +18388,14 @@ O Ṛbhus, sons of Sudhanvan, ancient ones, who belong to the group of my kinsme
 Grammar, noted briefly. *Ābhogayam* (*ā samantāt bhogaḥ ābhogaḥ*, 'enjoyment on all sides': root *bhuja pālanābhyavahārayoḥ*; *ghañ* in the abstract sense; *guṇa* of the light penult; *k* for *j* by *cajoḥ kuḥ ghiṇṇyatoḥ*, Pā. Sū. 7-3-52; 'worthy of that' [*tadarhaḥ*]: *ābhogayaḥ*; the suffix *ya* by *chandasi ca*, Pā. Sū. 5-4-142; though the word has the *bha*-name, the loss [of the *a*] by *yasya iti ca* does not arise here, being Vedic; by *vyatyayo bahulam*, the accent falls on the former [syllable] of the suffix; by the compound with *āṅ*, the accent of the *kṛdanta* latter member. Or else: from the root *bhuja* preceded by *āṅ*, the Uṇādi suffix *i* in the passive sense; and the change to *g* [*kutva*]; *guṇa* in a vowel-initial context by *vyatyaya*; the form *ābhogi*; by the suffix accent the acute on the syllable following the *g*)* *(continued on p. 669)*
 
 ---
-### Page 669 (PDF 689)
+### Printed p. 669
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 669.)*
 
 The grammar of Rik 110.2 continues and concludes (noted briefly; numerals small and doubtful). *Ābhogayam*, concluded: "…[the Uṇādi alternative] by the substitution *tana* [*tanādeśa*]…" *Aitana* (root *iṇ gatau*; *laṅ*, second person plural; *tana* for *tha* by *taptanaptanathanāś ca*, Pā. Sū. 7-1-45; the augment *āṭ* by *āḍ ajādīnām*, Pā. Sū. 6-4-72; *vṛddhi* by *āṭaś ca*, Pā. Sū. 6-1-90; because of the *yad*-connection, no *nighāta*; since the augment is *udātta*, the word is initial-acute; the suffix, being *pit*, is *anudātta*). *Āpayaḥ* (root *āplṛ vyāptau*; the Uṇādi suffix *i*; the form *āpi*; the final acute by the suffix; the nominative plural, *jas*, *guṇa* by *jasi ca*, *ay*). *Bhūmanā* (the word *bahu*, which is read in the *pṛthvādi* group, in the abstract sense by *pṛthvādibhya imanij vā*, Pā. Sū. 5-1-122, the suffix *imanic*; loss of the *i* of *imanic* after *bahu* by *bahor lopo bhū ca bahoḥ*, Vārttika; *bhū* for *bahu*; the loss of the initial *i* of the suffix by *ādeḥ parasya*, Pā. Sū. 1-1-54; the form *bhūman*; final acute by *cit*, Pā. Sū. 6-1-163; the loss of *ā* [*a*] by *allopo 'naḥ* is expected in the instrumental, but by the statement *saṃjñāpūrvako vidhir anityaḥ* it does not arise here). *Āgacchata* (root *gamḷ gatau*; *laṅ*, second person plural; *tha* → *ta*; the vikaraṇa *śap*; *ccha* for the final of the root by *iṣugamiyamāṃ chaḥ*, Pā. Sū. 7-3-77; the augment *āṭ*; because it begins a pāda no *nighāta*). *Dāśuṣaḥ* (by *dāśvān sāhvān*, Pā. Sū. 6-1-12, *kvasu*-ending formed by *nipātana*; in the sixth case, since the *bha*-name arises, *vasoḥ saṃprasāraṇam*, *saṃprasāraṇa* and *pūrvarūpa*; *ṣatva* by *śāsivasighasīnāṃ ca*, Pā. Sū. 8-3-60). The Rik is closed with *‖ 2 ‖* and an ornament.
 
-## Rik 110.3 — printed pp. 669–674
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.3)**
 
@@ -17960,7 +18406,7 @@ The grammar of Rik 110.2 continues and concludes (noted briefly; numerals small 
 
 ---
 
-### Page 670 (PDF 690)
+### Printed p. 670
 
 *(Running head: left 670; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -17988,7 +18434,7 @@ O Ṛbhus, when you approached Savitṛ, who cannot be hidden and is accessible 
 
 ---
 
-### Page 671 (PDF 691)
+### Printed p. 671
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 671. At the foot, the printer's signature "43 / VOLUME 8" is not printed on this page; noted only.)*
 
@@ -18020,7 +18466,7 @@ O Ṛbhus, when you approached Savitṛ, who cannot be hidden and is accessible 
 
 ---
 
-### Page 672 (PDF 692)
+### Printed p. 672
 
 *(Running head: left 672; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18050,7 +18496,7 @@ O Ṛbhus, when you approached Savitṛ, who cannot be hidden and is accessible 
 — as is described in Ṛks such as these, Agni, as messenger of the gods, went to the sons of Sudhanvan, made the one cup into four, and helped the gods; then he said to them that they would obtain eligibility for the Soma-drinking together with them; at that time they said: 'is it only this one task for you? To make horses, chariots, or to make the cow; to make the aged parents young: all this can be done by us'; and in the same way even now" *(the passage continues on p. 673)*
 
 ---
-### Page 673 (PDF 693)
+### Printed p. 673
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 673. At the foot, the printer's signature "43 / VOLUME 8" [sic: as printed, noted only].)*
 
@@ -18066,13 +18512,14 @@ Grammar, noted briefly. *Savitā* (root *ṣūṅ prasave* [print: *ṣū prera�
 
 ---
 
-### Page 674 (PDF 694)
+### Printed p. 674
 
 *(Running head: left 674; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
 The grammar of Rik 110.3 concludes. *Asurasya* (root *asu kṣepaṇe*; the suffix *uran* by *aser uran*, U. Sū. 1-42; since it is *nit*, the initial acute). *Bhakṣaṇam* (root *bhakṣa adane*; *lyuṭ* in the instrumental sense; *ana* for *yu* by *yuvor anākau*; *ṇatva* because of the *ṣ* [*r*]). *Akṛṇuta* (root *kṛvi hiṃsākaraṇayoś ca*; *laṅ*, second person plural; *ta* for *tha*; *num* by *idito num dhātoḥ*, Pā. Sū. 7-1-58; *u* by *dhinvikṛṇvor a ca*, Pā. Sū. 3-1-80; the *u*-vikaraṇa; because *u* is the cause, the loss of the *a* by *ato lopaḥ*, Pā. Sū. 6-4-48; since the loss of the *a* has *sthānivadbhāva* by *acaḥ parasmin pūrvavidhau*, *guṇa* of the light penult does not arise because of *u*; *ṇatva* because of the *ṛ*; the augment *aṭ*; since a verb follows a non-verb, *nighāta*). *Caturvayam* (*vaya* means *avayava*, 'part': *catvāro vayā yasya saḥ caturvayaḥ* — *taṃ*; by *bahuvrīhau prakṛtyā pūrvapadam*, Pā. Sū. 6-2-1, the accent of the prior member). The Rik is closed with *‖ 3 ‖* and a rule of dashes.
 
-## Rik 110.4 — printed pp. 674–678
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.4)**
 
@@ -18083,7 +18530,7 @@ The grammar of Rik 110.3 concludes. *Asurasya* (root *asu kṣepaṇe*; the suff
 
 ---
 
-### Page 675 (PDF 695)
+### Printed p. 675
 
 *(Running head: left "A. 1 A. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 675.)*
 
@@ -18107,7 +18554,7 @@ The grammar of Rik 110.3 concludes. *Asurasya* (root *asu kṣepaṇe*; the suff
 
 ---
 
-### Page 676 (PDF 696)
+### Printed p. 676
 
 *(Running head: left 676; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18135,7 +18582,7 @@ The Nirukta explains this Ṛk thus:
 *(the passage continues on p. 677)*
 
 ---
-### Page 677 (PDF 697)
+### Printed p. 677
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 10 [?]"; centre "Ṛgvedasaṃhitā"; right 677.)*
 
@@ -18178,7 +18625,7 @@ In this Ṛk *dhītibhiḥ* means *karmabhiḥ*, 'with works'; and in
 
 ---
 
-### Page 678 (PDF 698)
+### Printed p. 678
 
 *(Running head: left 678; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18194,9 +18641,11 @@ In this Ṛk *dhītibhiḥ* means *karmabhiḥ*, 'with works'; and in
 
 ---
 
-### Page 679 (PDF 699)
+### Printed p. 679
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 679.)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.5)** *(accent-marks not reproduced; printed Kannada script)*
 
@@ -18223,7 +18672,7 @@ In this Ṛk *dhītibhiḥ* means *karmabhiḥ*, 'with works'; and in
 
 ---
 
-### Page 680 (PDF 700)
+### Printed p. 680
 
 *(Running head: left 680; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18258,7 +18707,7 @@ In this Ṛk the sense is 'pervading'; and in
 *(the passage continues on p. 681)*
 
 ---
-### Page 681 (PDF 701)
+### Printed p. 681
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 30"; centre "Ṛgvedasaṃhitā"; right 681.)*
 
@@ -18299,7 +18748,7 @@ and afterwards:
 
 ---
 
-### Page 682 (PDF 702)
+### Printed p. 682
 
 *(Running head: left 682; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18309,9 +18758,11 @@ and afterwards:
 
 ---
 
-### Page 683 (PDF 703)
+### Printed p. 683
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 683.)*
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.6)** *(accent-marks not reproduced)*
 
@@ -18338,7 +18789,7 @@ and afterwards:
 
 ---
 
-### Page 684 (PDF 704)
+### Printed p. 684
 
 *(Running head: left 684; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18359,7 +18810,7 @@ To the Ṛbhus who belong to the antarikṣa and are leaders of the sacrifice, w
 *(The right-hand ends of several lines of the printed English are cut off in the scan; "present", "knowledge" and "(of the" are completed from the sense.)*
 
 ---
-### Page 685 (PDF 705)
+### Printed p. 685
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 685.)*
 
@@ -18388,7 +18839,7 @@ In this Ṛk, the Ṛbhus, abiding in the dwelling-place of Agohya, the sun, mak
 
 ---
 
-### Page 686 (PDF 706)
+### Printed p. 686
 
 *(Running head: left 686; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18400,13 +18851,15 @@ In this Ṛk, the Ṛbhus, abiding in the dwelling-place of Agohya, the sun, mak
 
 ---
 
-### Page 687 (PDF 707)
+### Printed p. 687
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 687.)*
 
 *(Grammar, concluded; short.)* *Aruhan*: root *ruha bījajanmani prādurbhāve ca*; *luṅ*, third-plural; *an* by *jho 'ntaḥ* (*pā.* 7-1-3); loss of the *i* by *itaś ca*; the *cli* is replaced by *aṅ* through the Vedic *kṛmṛdṛruhibhyaś chandasi* (*pā.* 3-1-52-1); because it is *ṅit* there is no *guṇa* in the root; the augment *aṭ*; *nighāta*. *Divaḥ*: *ūḍidaṃpadādyappumraidyubhyaḥ* (*pā.* 6-1-171) gives the case-ending the *udātta*. *Rajaḥ*: root *rañja rāge*, 'in which they delight is *rajas*, the world': so Yāska explains; 'the worlds are called *rajāṃsi*' (*Ni.* 4-19); in the locative sense the Uṇādi suffix *asun*; by the *vārttika rajakarajanarajaḥsūpasaṅkhyānam* the root's penultimate nasal is dropped, giving *rajas*; the sixth-case ending is dropped (*luk*) by *supāṃ suluk* (*pā.* 7-1-39). ‖ 6 ‖
 
 *(An ornamental rule — :o: — closes Ṛk 110.6 and its commentary.)*
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.7)** *(accent-marks not reproduced)*
 
@@ -18425,7 +18878,7 @@ In this Ṛk, the Ṛbhus, abiding in the dwelling-place of Agohya, the sun, mak
 
 ---
 
-### Page 688 (PDF 708)
+### Printed p. 688
 
 *(Running head: left 688; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18451,7 +18904,7 @@ In this Ṛk, the Ṛbhus, abiding in the dwelling-place of Agohya, the sun, mak
 Through strength, Indra the exceedingly praiseworthy, the one among the sons of Sudhanvan who is Ṛbhu, is our protecting lord. With foods offered by us, and with riches, Ṛbhu for us… *(the Bhāvārtha runs on to p. 689)*
 
 ---
-### Page 689 (PDF 709)
+### Printed p. 689
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 689. At the foot, the printer's signature "44 / VOLUME 8" — noted only.)*
 
@@ -18488,7 +18941,7 @@ By such sentences the very close companionship and relation of Indra and the Ṛ
 
 ---
 
-### Page 690 (PDF 710)
+### Printed p. 690
 
 *(Running head: left 690; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18506,11 +18959,13 @@ By such sentences the very close companionship and relation of Indra and the Ṛ
 
 ---
 
-### Page 691 (PDF 711)
+### Printed p. 691
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 691.)*
 
 *(Grammar, concluded: the last words of the page's first paragraph, as above, close with* ‖ 7 ‖. *An ornamental rule —  :o: — closes Ṛk 110.7.)*
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.8)** *(accent-marks not reproduced)*
 
@@ -18540,7 +18995,7 @@ By such sentences the very close companionship and relation of Indra and the Ṛ
 
 ---
 
-### Page 692 (PDF 712)
+### Printed p. 692
 
 *(Running head: left 692; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18555,7 +19010,7 @@ By such sentences the very close companionship and relation of Indra and the Ṛ
 O Ṛbhus! After the cow of your devotee, the ṛṣi, had died, you created another cow and fitted it with the skin of the dead cow; and you joined it with the calf in such a way that the feeling comes to the calf that it is its mother. O sons of Sudhanvan, leaders of the sacrifice, O Ṛbhus! by your practice of excellent works such as *yāga* and *dāna* you made the aged mother and father again endowed with youth.
 
 ---
-### Page 693 (PDF 713)
+### Printed p. 693
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 693.)*
 
@@ -18579,7 +19034,7 @@ The sense, as the Kannada gives it: a certain ṛṣi's *agnihotra* cow died, le
 
 ---
 
-### Page 694 (PDF 714)
+### Printed p. 694
 
 *(Running head: left 694; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18633,7 +19088,7 @@ In this Ṛk Sāyaṇa shows in the bhāṣya that two meanings are possible, 'a
 
 ---
 
-### Page 695 (PDF 715)
+### Printed p. 695
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 695.)*
 
@@ -18643,13 +19098,15 @@ In this Ṛk Sāyaṇa shows in the bhāṣya that two meanings are possible, 'a
 
 ---
 
-### Page 696 (PDF 716)
+### Printed p. 696
 
 *(Running head: left 696; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
 *(Grammar, concluded; short.)* *Akṛṇotana*: root *kṛvi hiṃsākaraṇayoś ca*; *idito num dhātoḥ* (*pā.* 7-1-58) the augment *num*; in the second-person plural of *laṅ*, *ta* for *tha* by *tasthasthamipāṃ…* (*pā.* 3-4-101); the suffix *u* by *dhinvikṛṇvyor a ca* (*pā.* 3-1-80); with it the root's final becomes *a*-ending [*akāra*]; when a substitute for the place of *va* comes, *āto lopaḥ* (*pā.* 6-4-48) its loss; *aci paraḥ… pūrvavidhau*, so by *sthānivadbhāva* no *guṇa* of the light penultimate occurs, the *u* being the cause; the *guṇa* of the suffix *u* itself, because of it; the augment *aṭ*; *taptanaptanathanāś ca* (*pā.* 7-1-45): *tana* for the *ta*-suffix; because it is *pit*, the *guṇa*-prohibition does not arise; *nighāta* accent after a finite verb. ‖ 8 ‖
 
 *(An ornamental rule — :o: — closes Ṛk 110.8 and its commentary.)*
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 110.9)** *(accent-marks not reproduced)*
 
@@ -18670,7 +19127,7 @@ In this Ṛk Sāyaṇa shows in the bhāṣya that two meanings are possible, 'a
 *(As printed, the Saṃhitā has* māmahantām *and the Pada* mamahantām; *recorded as read.)*
 
 ---
-### Page 697 (PDF 717)
+### Printed p. 697
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 697.)*
 
@@ -18699,7 +19156,7 @@ O Indra! joined with the Ṛbhus, your younger brothers, when occasion arises to
 
 ---
 
-### Page 698 (PDF 718)
+### Printed p. 698
 
 *(Running head: left 698; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18733,7 +19190,7 @@ In all such Ṛks the sense is 'for the obtaining of food', or 'for the sake of 
 
 ---
 
-### Page 699 (PDF 719)
+### Printed p. 699
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 31"; centre "Ṛgvedasaṃhitā"; right 699.)*
 
@@ -18776,7 +19233,7 @@ Since there is no need to recite Ṛks addressed to the Ṛbhus, an objection ar
 
 ---
 
-### Page 700 (PDF 720)
+### Printed p. 700
 
 *(Running head: left 700; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 110".)*
 
@@ -18793,7 +19250,7 @@ Since there is no need to recite Ṛks addressed to the Ṛbhus, an objection ar
 *Vājebhiḥ*: by *bahulaṃ chandasi* (*pā.* 7-1-10) *ais* does not arise for *bhis*; by *bahuvacane jhaly et* *e*. *Vājasātau*: root *vana ṣaṇa sambhaktau*; *striyāṃ ktin* (*pā.* 3-3-94) *ktin* in the abstract sense; by *janasanakhanāṃ sañjhaloḥ* (*pā.* 6-4-42) the root takes *ā*; 'that in which is the sharing of *vājas*' = *vājasātiḥ*; its locative; in the *bahuvrīhi*, *bahuvrīhau prakṛtyā pūrvapadam* (*pā.* 6-2-1) the prior member keeps its own accent. *Aviḍḍhi*: root *viṣḷ vyāptau*; *loṭ*, second-person singular *sip*; *serhy apicca* gives *hi* for it; by *bahulaṃ chandasi* *luk* of *śap*; after a final consonant [*jhal*-ending] the *hi* becomes *dhi* by *hujhalbhyo herdhiḥ* (*pā.* 6-4-101); the *ṣ* before *dh* becomes *ḍ* by *ṣṭunā ṣṭuḥ*, [with] *jhalāṃ jaś jhaśi*; by *chandasy api dṛśyate* (*pā.* 6-4-73) the mention of *dṛś* gives *aṭ* in *loṭ* also: hence *aviḍḍhi* [with the augment]. [Alternatively, if it is from] *av rakṣaṇe*: *loṭ* as before; by *sibbahulaṃ leṭi* (*pā.* 3-1-34) the mention of *bahulam* gives *sip* in the place of the conjugation sign; being *tiṅ* it is *śit*, a *sārvadhātuka*; *ārdhadhātukasyeḍ valādeḥ* the augment *iṭ*; after *iṭ* the *s* ... *ādeśapratyayayoḥ* *ṣatva*; then the *hi* after a *jhal* becomes *dhi* as before; *ḍhatva*, *ṣṭutva*, *jaśtva*; *nighāta* accent after a finite verb. *Ṛbhumān*: *ṛbhu*; 'he has this' = *ṛbhumān*; *matup* by *tad asyāsty asmin*; *hrasvanudbhyāṃ matup* (*pā.* 6-1-176) gives *matup* the *udātta*; nominative singular.
 
 ---
-### Page 701 (PDF 721)
+### Printed p. 701
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 701.)*
 
@@ -18819,15 +19276,19 @@ Since there is no need to recite Ṛks addressed to the Ṛbhus, an objection ar
 
 ---
 
-### Page 702 (PDF 722)
+### Printed p. 702
 
 *(Running head: left 702; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 16 Sū. 111" — small Kannada numerals.)*
 
 **॥ ओम् ॥ — Oṃ**
 
+## Sūkta 111 (Maṇḍala 1)
+
 **सूक्त—१११ — Sūkta 111**
 
 Maṇḍala 1 ‖ Anuvāka 16 ‖ Sūkta 111 ‖ Aṣṭaka 1 ‖ Adhyāya 7 ‖ Varga 32 ‖ Number of Ṛks in the Sūkta: 5 ‖ Ṛṣi: Kutsa Āṅgirasa ‖ Devatā: the Ṛbhus ‖ Chandas: *jagatī* 4, *triṣṭubh* 1 *(the print shows a further small numeral before "jagatī", doubtful [?])*.
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 1.16)** *(accent-marks not reproduced)*
 
@@ -18845,7 +19306,7 @@ Maṇḍala 1 ‖ Anuvāka 16 ‖ Sūkta 111 ‖ Aṣṭaka 1 ‖ Adhyāya 7 ‖
 
 ---
 
-### Page 703 (PDF 723)
+### Printed p. 703
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 703.)*
 
@@ -18869,7 +19330,7 @@ The Ṛbhus, workers of excellent skill, constructed, for the conveyance of the 
 
 ---
 
-### Page 704 (PDF 724)
+### Printed p. 704
 
 *(Running head: left 704; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
@@ -18913,7 +19374,7 @@ In places such as this, the qualities described are set out again here.
 > *(Bṛhaddevatā citation; Sanskrit as read from the print, doubtful in the second line; no gloss attempted. The passage continues past the foot of this page.)*
 
 ---
-### Page 705 (PDF 725)
+### Printed p. 705
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 705. At the foot, the printer's signature "45 / VOLUME 8" — noted only.)*
 
@@ -18925,13 +19386,15 @@ In places such as this, the qualities described are set out again here.
 
 ---
 
-### Page 706 (PDF 726)
+### Printed p. 706
 
 *(Running head: left 706; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
 *(Grammar, concluded; short.)* …*the accent of the prior member by* bahuvrīhau prakṛtyā pūrvapadam; *the dual.* *Yuvat*: root *yu miśraṇāmiśraṇayoḥ*; the suffix *kanin* by *kanin yuvṛṣi…* (*Uṇ.* 1-154); here the word *yuvan*, by its force, indicates the quality (*dharma*) which is the cause of application of the word, *yuvatva*, 'youthfulness'; this is called *bhāvapradhānanirdeśa*, an expression in which the abstract sense is primary; to it the suffix *matup* in the sense of 'there is this in it'; the Vedic loss of a letter in the middle (the *n*); since *matup* is *pit*, the root-accent remains; in the accusative singular, *luk* of *am* by *svamor napuṃsakāt*. ‖ 1 ‖
 
 *(An ornament closes Rik 111.1.)*
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 111.2)** *(accent-marks not reproduced)*
 
@@ -18951,7 +19414,7 @@ In places such as this, the qualities described are set out again here.
 
 ---
 
-### Page 707 (PDF 727)
+### Printed p. 707
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 707.)*
 
@@ -18979,7 +19442,7 @@ O Ṛbhus! For the sake of our sacrifice, prepare for us food in the form of obl
 
 ---
 
-### Page 708 (PDF 728)
+### Printed p. 708
 
 *(Running head: left 708; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
@@ -19005,13 +19468,15 @@ O Ṛbhus! For the sake of our sacrifice, prepare for us food in the form of obl
 *Yajñāya*: root *yaja devapūjāsaṅgatikaraṇadāneṣu*; *naṅ* by *yajayācayatavichapraccharakṣo naṅ* (*pā.* 3-3-90); the suffix-accent makes it end in *udātta*; dative singular. *Takṣata*: root *takṣū tanūkaraṇe*; *loṭ*, second-person plural; *nighāta* after a finite verb. *Ṛbhumat*: the word *ṛbhu* has the Nirukta derivation '*uru bhāti*' (*Ni.* 11-15), which shows it denotes only 'luminous'; 'to this belongs ṛbhu' = *ṛbhumat*; *matup* by *tad asyāsty asmin*; the *matup* takes *udātta* by *hrasvanuḍbhyāṃ matup* (*pā.* 6-1-176). *Kratve*: the word *kratu*; the dative ending follows; by *jasādiṣu chandasi vā vacanam* [the rule on] *ghi*, *ṅiti*, *guṇa* does not arise (*pā.* 7-3-111); then the *yaṇ* substitution. *Yathā*: by *nipātasya ca* (*pā.* 6-3-139) the lengthening in the Veda. *Kṣayāma*: root *kṣi nivāsagatyoḥ*; *loṭ*, first-person plural, *mas*; because of *liḍvadbhāva* [?], by *nityaṃ ṅitaḥ* (*pā.* 3-4-99) the loss of *s*; by *vyatyayo bahulam* (*pā.* 3-1-85) the sign *śap* comes; with it as the cause … *(the page ends mid-sentence; the grammar continues on p. 709)*
 
 ---
-### Page 709 (PDF 729)
+### Printed p. 709
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 709.)*
 
 *(Grammar of Rik 111.2, continued; short.)* *Kṣayāma* (concluded): with the *śap* [conjugation sign] as cause, *guṇa* of the root's *ik* and the *ay* substitution; *āḍuttamasya pic ca* (*pā.* 3-4-92) gives the augment *āṭ*; since *yathā* precedes, the *nighāta* accent does not arise; the root-accent remains. *Sarvavīrayā*: 'she who has all heroes' = *sarvavīrā*; its instrumental; in the *bahuvrīhi* the prior member keeps its own accent. *Viśā*: *sāvekācas tṛtīyādiḥ* (*pā.* 6-1-168) gives the case-ending the *udātta*. *Dhāsatha*: root *ḍudhāñ dhāraṇapoṣaṇayoḥ*; *leṭ*, second-person plural, *tha*; by *leṭo 'ḍāṭau* (*pā.* 3-4-94) the augment *aṭ*; *sibbahulaṃ leṭi* (*pā.* 3-1-34) the sign *sip*; the form *dhāsatha*; *nighāta* accent after a finite verb; by *anyeṣām api dṛśyate* (*pā.* 6-3-137) the lengthening in the Saṃhitā. *Indriyam*: 'Indra's strength' = *indriyam*; by *indriyam indraliṅgam indradṛṣṭam…* (*pā.* 5-2-93) the *gha*-ending [suffix] is irregularly formed; because it is *cit*, the *iyādeśa* of the suffix, and by *citaḥ* (*pā.* 6-1-163) the final syllable is *udātta*. ‖ 2 ‖
 
 *(An ornamental rule — :o: — closes Rik 111.2.)*
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 111.3)** *(accent-marks not reproduced)*
 
@@ -19027,7 +19492,7 @@ O Ṛbhus! For the sake of our sacrifice, prepare for us food in the form of obl
 
 ---
 
-### Page 710 (PDF 730)
+### Printed p. 710
 
 *(Running head: left 710; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
@@ -19054,7 +19519,7 @@ O Ṛbhus, leaders of the sacrifice! Give us, the performers of the sacrifice, f
 
 ---
 
-### Page 711 (PDF 731)
+### Printed p. 711
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 711.)*
 
@@ -19102,7 +19567,7 @@ Here, since Sāyaṇa derives *ratha* from the root *raṃh* in the sense of mot
 
 ---
 
-### Page 712 (PDF 732)
+### Printed p. 712
 
 *(Running head: left 712; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
@@ -19142,7 +19607,7 @@ The purport of this is that, since the Maruts' vehicles are deer, it would not b
 Thus, though *arvan* is read among the names of 'horse', the usages of the word are as above; yet the usages in the sense of 'horse' are the more numerous. In the Ṛk before us the sense is simply 'for the horse'.
 
 ---
-### Page 713 (PDF 733)
+### Printed p. 713
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 713.)*
 
@@ -19185,13 +19650,15 @@ In Ṛks such as these, [*sakṣaṇi*] is used in the sense of 'overcoming' (*s
 
 ---
 
-### Page 714 (PDF 734)
+### Printed p. 714
 
 *(Running head: left 714; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
 *(Grammar, concluded; short.)* *Maheta*: root *maha pūjāyām*; *vidhiliṅ*, third-person singular, *ta*; by *liṅaḥ sīyuṭ* (*pā.* 3-4-102) the augment *sīyuṭ*; *suṭ tithoḥ* (*pā.* 3-4-107) the augment *suṭ*; by *liṅaḥ salopo 'nantyasya* (*pā.* 7-2-79) both *s*'s are dropped; *guṇa* of the *i* together with the conjugation sign; the form *maheta*; *nighāta* after a finite verb. *Sakṣaṇim*: root *saha abhibhave*; the Uṇādi suffix *sani*; as that follows, by *hoḍhaḥ* (*pā.* 8-2-31) the root's *h* becomes *ḍh*; as an *s* follows, by *ṣaḍhoḥ kaḥ si* (*pā.* 8-2-41) the *ḍh* becomes *k*; as an *s* follows the *k*, by *ādeśapratyayayoḥ* (*pā.* 8-3-59) it becomes *ṣ*; from the conjunction of *k* and *ṣ*, *kṣ*; by the suffix-accent the word has the *udātta* in the middle. ‖ 3 ‖
 
 *(An ornament closes Rik 111.3.)*
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 111.4)** *(accent-marks not reproduced)*
 
@@ -19207,7 +19674,7 @@ In Ṛks such as these, [*sakṣaṇi*] is used in the sense of 'overcoming' (*s
 
 ---
 
-### Page 715 (PDF 735)
+### Printed p. 715
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 715.)*
 
@@ -19229,7 +19696,7 @@ In Ṛks such as these, [*sakṣaṇi*] is used in the sense of 'overcoming' (*s
 
 ---
 
-### Page 716 (PDF 736)
+### Printed p. 716
 
 *(Running head: left 716; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
@@ -19272,7 +19739,7 @@ In Ṛks such as these it is an epithet of Indra;
 — the Nirukta-writer has explained *ṛbhukṣā* as '*ṛbhūṇāṃ rājā*', 'king of the Ṛbhus' (*Ni.* 9-3 as read). Sāyaṇa gives one meaning, *devānāṃ nivāsabhūtaḥ prajāpatiḥ* — 'Prajāpati, the abode of the gods', and another, *etannāma indraviśeṣaṇam*, 'this name is a special epithet of Indra'. Whichever it qualifies, it shows the greatness of that deity. In the Ṛk before us too the sense is simply '*mahāntam indram*', 'great Indra'. *Uru-bhāsa* *(the passage runs on to p. 717)*
 
 ---
-### Page 717 (PDF 737)
+### Printed p. 717
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 717.)*
 
@@ -19288,13 +19755,15 @@ In Ṛks such as these it is an epithet of Indra;
 
 ---
 
-### Page 718 (PDF 738)
+### Printed p. 718
 
 *(Running head: left 718; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
 *(Grammar, continued; short.)* …*the suffix* ktin; *being* kit, *by* ghumāsthāgāpājahātisāṃ hali *(pā. sū. 6-4-66) the root takes* ī*:* somapītaye — *'the drinking of Soma' = *somapītiḥ*; since it belongs to the *dāsībhārādi* class, the prior member keeps its own accent.* *Ubhā*: in all three of these words beginning with this one [*ubhā*, *mitrāvaruṇā*, *aśvinā*] the dual *au* of the case-ending becomes *ā* by *supāṃ suluk* (*pā.* 7-1-39). *Hinvantu*: root *hi gatau vṛddhau ca*; as it shows the sense of urging, it is a root with causative sense included (*antarbhāvitaṇyartha*); *loṭ*, third-person plural, *jhi*; *anta* by *jho 'ntaḥ*; *u* for the *i* by *eruḥ* (*pā.* 3-4-86); since it belongs to the *svādi* class, the sign *śnu* by *svādibhyaḥ śnuḥ* (*pā.* 3-1-73); setting aside *uvaṅ*, *yaṇ* by *huśnuvoḥ sārvadhātuke* (*pā.* 6-4-87); the form *hinvantu*; *nighāta* after a finite verb. *Dhiye*: by *sāvekācas tṛtīyādiḥ* (*pā.* 6-1-168) the case-ending takes *udātta*. *Jiṣe*: root *ji jaye*; to show the sense of the infinitive, by *tumarthe sesenase…* (*pā.* 3-4-9) the suffix [*kse* as printed]; being *kit*, no *guṇa* of the root; by *ādeśapratyayayoḥ* the suffix gets *ṣatva*; by the suffix-accent it ends in *udātta*. ‖ 4 ‖
 
 *(An ornamental rule — :o: — closes Rik 111.4.)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 111.5)** *(accent-marks not reproduced; the fifth Ṛk, in the* triṣṭubh *metre)*
 
@@ -19305,7 +19774,7 @@ In Ṛks such as these it is an epithet of Indra;
 
 ---
 
-### Page 719 (PDF 739)
+### Printed p. 719
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 32"; centre "Ṛgvedasaṃhitā"; right 719.)*
 
@@ -19338,7 +19807,7 @@ May Ṛbhu, the first of the sons of Sudhanvan, supply us with wealth for the ca
 
 ---
 
-### Page 720 (PDF 740)
+### Printed p. 720
 
 *(Running head: left 720; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 111".)*
 
@@ -19373,7 +19842,7 @@ In this Ṛk the sense is 'the sacrificer, together with priests, men, who perfo
 *Ṛbhuḥ*: 'he shines widely' (*uru bhāti*) = *ṛbhuḥ*; root *bhā dīptau*; the Uṇādi suffix *ku*; by *āto lopa iṭi ca* (*pā.* 6-4-64) the *ā* is lost; *ṛbhā*[-for-*uru*] is the substitute for *uru*; by the suffix-accent it ends in *udātta*. *(the page ends here; the grammar continues on p. 721)*
 
 ---
-### Page 721 (PDF 741)
+### Printed p. 721
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 721. At the foot, the printer's signature "46 / VOLUME 8" — noted only.)*
 
@@ -19396,7 +19865,7 @@ In this Ṛk the sense is 'the sacrificer, together with priests, men, who perfo
 
 ---
 
-### Page 722 (PDF 742)
+### Printed p. 722
 
 *(Running head: left 722; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112" — small Kannada numerals.)*
 
@@ -19408,15 +19877,19 @@ In this Ṛk the sense is 'the sacrificer, together with priests, men, who perfo
 
 **॥ ओम् ॥ — Oṃ**
 
+## Sūkta 112 (Maṇḍala 1)
+
 **सूक्त—११२ — Sūkta 112**
 
 Maṇḍala 1 ‖ Anuvāka 16 ‖ Sūkta 112 ‖ Aṣṭaka 1 ‖ Adhyāya 7 ‖ Varga 33, 34, 35, 36, 37 *(the small Kannada numerals are doubtful)* ‖ Number of Ṛks in the Sūkta: 25 ‖ Ṛṣi: Kutsa Āṅgirasa ‖ Devatā: in Rik 1, for the first *pāda*, Dyāvāpṛthivī [Heaven and Earth]; for the second *pāda*, Agni; for the third and fourth *pādas* the Aśvins; Riks 2–25, the Aśvins ‖ Chandas: Riks 1–23 *jagatī*; Riks 24, 25 *triṣṭubh*. *(The print gives "Rik 1–23" and the numerals read as given; the heading's compressed numerals are partly doubtful.)*
 
 ---
 
-### Page 723 (PDF 743)
+### Printed p. 723
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 723.)*
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.1)** *(accent-marks not reproduced)*
 
@@ -19444,7 +19917,7 @@ Maṇḍala 1 ‖ Anuvāka 16 ‖ Sūkta 112 ‖ Aṣṭaka 1 ‖ Adhyāya 7 ‖
 
 ---
 
-### Page 724 (PDF 744)
+### Printed p. 724
 
 *(Running head: left 724; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19459,7 +19932,7 @@ Maṇḍala 1 ‖ Anuvāka 16 ‖ Sūkta 112 ‖ Aṣṭaka 1 ‖ Adhyāya 7 ‖
 To give the Aśvin deities foreknowledge of their coming, I praise Heaven and Earth, who are near them. At the time of their coming, the Agni installed for the sacrifice directed to them *(the Bhāvārtha runs on to p. 725)*
 
 ---
-### Page 725 (PDF 745)
+### Printed p. 725
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 725.)*
 
@@ -19497,7 +19970,7 @@ As is said there, a sentence showing identity — that Heaven and Earth, since t
 
 ---
 
-### Page 726 (PDF 746)
+### Printed p. 726
 
 *(Running head: left 726; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19543,7 +20016,7 @@ For the word *yāman* in this Ṛk, Sāyaṇa has *yāti gacchatīti yāmaḥ st
 
 ---
 
-### Page 727 (PDF 747)
+### Printed p. 727
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 727.)*
 
@@ -19576,7 +20049,7 @@ In all such Ṛks the sense is only '*kartāram*', 'the doer'. In the Ṛk befor
 
 ---
 
-### Page 728 (PDF 748)
+### Printed p. 728
 
 *(Running head: left 728; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19585,13 +20058,15 @@ In all such Ṛks the sense is only '*kartāram*', 'the doer'. In the Ṛk befor
 *Īḷe*: root *īḍa stutau*; *laṭ*, singular, with the augment *iṭ* [the print says "third person"; the form is first person]; by *ṭita ātmanepadānāṃ ṭer e* (*pā.* 3-4-79) *e*; the *luk* of *śap* by *ādiprabhṛtibhyaḥ śapaḥ* (*pā.* 2-4-72); since it is at the beginning of a *pāda* there is no *nighāta*; because the root is *anudāttet*, by *tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam* (*pā.* 6-1-86) the *sārvadhātuka* is *anudātta*, and the root-accent remains. *Dyāvāpṛthivī*: *dyauś ca pṛthivī ca*; in the compound, by *divo dyāvā* (*pā.* 6-3-29) the substitute *dyāvā*, with first-syllable *udātta*, is irregularly formed; since the word *pṛthivī* belongs to the *śārṅgaravādi* [class], it ends in *ṅīṣ* and is final-*udātta*; by *devatādvandve ca* (*pā.* 6-2-141) both members keep their own accents in the compound; since [the sūtra], with its *paryudāsa* of *pṛthivī*, is as stated, the prohibition (*pratiṣedha*) does not arise from them [as read; the sūtra-name is clotted]; the dual *au* following, by *vā chandasi* the lengthening to the earlier homogeneous vowel. *Pūrvacittaye*: root *citī saṃjñāne*, a root with causative sense included; *striyāṃ ktin* (*pā.* 3-3-94) the suffix *ktin* in the abstract sense; by a *vārttika* of the Veda [the listing beginning *marud…*, *pā.* 6-2-103-2] the *kṛdanta*'s own accent is set aside and the final-*udātta* of the prior member arises. *Surucam*: root *ruca dīptāv abhiprītyāṃ ca*; *kvip* in the abstract sense by *sampadādibhyaḥ kvip* (a *vārttika*; *nā.* 2-233); 'she whose splendour (*ruk*) is good' = *suruk*; by *nañsubhyām* (*pā.* 6-2-172) the final of the second member is *udātta*; accusative singular. *Yāman*: root *yā prāpaṇe*; the suffix *manin* by *āto maninkvanibvanipaś ca* (*pā.* 3-2-74), which, by the strength of the word *bahulam* in *kṛtyalyuṭo bahulam* (*pā.* 3-3-113), occurs in the abstract sense; being *nit*, by *ñnityādir nityam* the first syllable is *udātta*. *Kāram*: 'that by which it is done' = *kāraḥ*; the suffix *ghañ* after the root *kṛñ* in the sense of the instrument; *vṛddhi* of the root's vowel by *aco 'ñṇiti*; by *karṣātvataḥ* (*pā.* 6-1-159) the final syllable is *udātta*. *Jinvathaḥ*: root *jivi prīṇane*; here 'pleasing' is understood by implication [*lakṣaṇā*] as 'filling' (*āpūraṇa*): a man who is filled with wealth becomes pleased in the world; by *idito num dhātoḥ* the augment *num*; *laṭ*, second-person dual, *thas*… *(the page ends mid-sentence; the grammar continues on p. 729)*
 
 ---
-### Page 729 (PDF 749)
+### Printed p. 729
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 729.)*
 
 *(Grammar of Rik 112.1, concluded; short; sūtra numbers only as read, doubtful.)* *Jinvathaḥ* (concluded): the second-person dual ending *thas*; the sign *śap*; the form *jinvathaḥ*; because *yad* is connected (*yābhiḥ*), the *nighāta* accent does not arise (*yad vṛttān nityam*); since *śap* is *pit*, it is *anudātta*; since the *sārvadhātuka* following a root that is *adupadeśa* is *anudātta* by *tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam* (*pā.* 6-1-186), the root-accent remains. Though the [*yad*-connected] prohibition might seem to apply only to an immediately adjacent *yad* word, in that very sūtra [*pā.* 8-1-66] it is laid down that a prohibition holds also when the *yad* word is separated; so here too the prohibition applies. *Ūṣu*: by *ikaḥ suñi* (*pā.* 6-3-134) the *u* of *ū* is lengthened; by *suñaḥ* (*pā.* 8-3-107) the *s* of *su* becomes *ṣ*; since it is *su* + *ūti*, and *īṣā* belongs to the *akṣādi* [class], sandhi does not apply (*prakṛtibhāva*). *Ūtibhiḥ*: root *av rakṣaṇe*; *striyāṃ ktin* (*pā.* 3-3-94) in the abstract sense; by *jvaratvarasrivyavimavāṃ upadhāyāś ca* (*pā.* 6-4-20) *ūṭh* replaces the penultimate (the *a*) and the *v*; the form *ūti*; by *ūtiyūtijūti…* (*pā.* 3-3-37) the irregular *ktin* takes the *udātta*. *Gatam*: root *gamḷ gatau*; *loṭ*, second-person dual; since there is *laṅvadbhāva* [?], *tam* by *tasthasthamipāṃ tāmtamtāmaḥ* (*pā.* 3-4-101); by *bahulaṃ chandasi* *luk* of the conjugation sign; since the suffix is *sārvadhātukam apit* [and so treated as *ṅit*], by *anudāttopadeśa…* (*pā.* 6-4-37) the nasal *m* of the root is lost; *nighāta* after a finite verb. ‖ 1 ‖
 
 *(An ornament closes Rik 112.1.)*
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.2)** *(accent-marks not reproduced)*
 
@@ -19602,7 +20077,7 @@ In all such Ṛks the sense is only '*kartāram*', 'the doer'. In the Ṛk befor
 
 ---
 
-### Page 730 (PDF 750)
+### Printed p. 730
 
 *(Running head: left 730; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19629,7 +20104,7 @@ In all such Ṛks the sense is only '*kartāram*', 'the doer'. In the Ṛk befor
 
 ---
 
-### Page 731 (PDF 751)
+### Printed p. 731
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 731.)*
 
@@ -19656,7 +20131,7 @@ O Aśvin deities! just as disciples gather round and stand about the teacher who
 
 ---
 
-### Page 732 (PDF 752)
+### Printed p. 732
 
 *(Running head: left 732; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19692,13 +20167,15 @@ In many Ṛks such as these, [the Aśvins are] furnished with a chariot made of 
 *Tasthuḥ*: root *ṣṭhā gatinivṛttau*; by *chandasi luṅlaṅliṭaḥ* (*pā.* 3-4-6) *liṭ* in the sense of the present; in the third-person plural *us* replaces *jhi*; reduplication of the root, and so on; *nighāta* accent after a finite verb. *(the page ends here; the grammar continues on p. 733)*
 
 ---
-### Page 733 (PDF 753)
+### Printed p. 733
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 733.)*
 
 *(Grammar of Rik 112.2, continued; short; sūtra numbers only as read, doubtful.)* *Vacasam*: root *vaca paribhāṣaṇe*; the suffix *asun* by the rule that all roots take *asun*; 'there is *vacas* in him' = *vacasam*; the suffix *ac* by *arśa ādibhyo 'c* (*pā.* 5-2-127); by the suffix-accent it ends in *udātta*. *Mantave*: root *mana jñāne*; the suffix *tu* by *kamimanijani…* (*Uṇ.* 1-72); the root's *n* becomes *anusvāra*, then *parasavarṇa*; since the suffix is *nit*, the first syllable is *udātta*; dative singular. *Dhiyaḥ*: 'those who contemplate' = *dhiyaḥ*, praisers; root *dhyai cintāyām*; *kvip* by *kvip ca* (*pā.* 3-2-76); since the *ca*-word in this sūtra draws on the mention of *dṛś* [?] (*anuvṛtti*), the root takes *saṃprasāraṇa*; by *saṃprasāraṇāc ca* the earlier form; nominative plural. *Karman*: the locative singular of *karman* following; by *supāṃ suluk* (*pā.* 7-1-39) its *luk*; by *na jasambuddhyoḥ* (*pā.* 8-2-8) the loss of *n* is prohibited, even though the word has the designation *pada*. *Iṣṭaye*: by *ktic ktau ca saṃjñāyām* (*pā.* 3-3-174) the suffix *ktic*; since it is *cit*, the final syllable is *udātta*; dative singular. ‖ 2 ‖
 
 *(An ornamental rule — :o: — closes Rik 112.2.)*
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.3)** *(accent-marks not reproduced)*
 
@@ -19709,7 +20186,7 @@ In many Ṛks such as these, [the Aśvins are] furnished with a chariot made of 
 
 ---
 
-### Page 734 (PDF 754)
+### Printed p. 734
 
 *(Running head: left 734; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19736,7 +20213,7 @@ In many Ṛks such as these, [the Aśvins are] furnished with a chariot made of 
 
 ---
 
-### Page 735 (PDF 755)
+### Printed p. 735
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 735.)*
 
@@ -19767,7 +20244,7 @@ O Aśvin deities, leaders! endowed with strength arisen from the drinking of the
 
 ---
 
-### Page 736 (PDF 756)
+### Printed p. 736
 
 *(Running head: left 736; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19816,7 +20293,7 @@ O Aśvin deities, leaders! endowed with strength arisen from the drinking of the
 > *(Sanskrit as read from the print; doubtful; no gloss attempted.)*
 
 ---
-### Page 737 (PDF 757)
+### Printed p. 737
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 737. At the foot, the printer's signature "47 / VOLUME 8" — noted only.)*
 
@@ -19849,13 +20326,15 @@ that Agni too did just this same helping for Śayu. In this Ṛk the cow is not 
 
 ---
 
-### Page 738 (PDF 758)
+### Printed p. 738
 
 *(Running head: left 738; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
 *(Grammar, continued; short.)* …*and since the following syllable is* anudātta, *by* udāttasvaritayor yaṇaḥ svarito 'nudāttasya *the following syllable takes the* svarita. *Pinvathaḥ*: root *pivi secane*; by *idito num dhātoḥ* (*pā.* 7-1-58) the augment *num*; in the sense of the agent, the sign *śap*; *laṭ*, second-person dual; since *yābhiḥ* precedes, by *yad vṛttān nityam* (*pā.* 8-1-66) the *nighāta* is prohibited; *śap*, the *sārvadhātuka* being *anudātta*, leaves the root-accent. *Narā*: nominative [vocative] dual; the *au* ending, by *supāṃ suluk* (*pā.* 7-1-39) replaced by *ā*; by *āmantritasya* the vocative-*nighāta*. ‖ 3 ‖
 
 *(An ornament closes Rik 1.3.)*
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.4)** *(accent-marks not reproduced)*
 
@@ -19873,7 +20352,7 @@ that Agni too did just this same helping for Śayu. In this Ṛk the cow is not 
 
 ---
 
-### Page 739 (PDF 759)
+### Printed p. 739
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 739.)*
 
@@ -19893,7 +20372,7 @@ that Agni too did just this same helping for Śayu. In this Ṛk the cow is not 
 
 ---
 
-### Page 740 (PDF 760)
+### Printed p. 740
 
 *(Running head: left 740; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19919,7 +20398,7 @@ Vāyu, who moves about everywhere and who, together with his son Agni, rules the
 "By whichever extremely swift protections, the Vāyu who moves everywhere (*parijmā*), for the sake of the beings who are, as it were, his progeny, by his own power, is *dvimātā*, the creator of the two kinds of beings. Or, the two originating *prakṛti*s are called 'mothers': the root-*prakṛti* which is the origin of the Brāhmī creation, and the *prakṛti* of ordinary activity [*vyāvahārika*], which is the origin of the divine creation — that is, he who has these two parts of *prakṛti* as his mother…" *(the passage runs on to p. 741)*
 
 ---
-### Page 741 (PDF 761)
+### Printed p. 741
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 741.)*
 
@@ -19955,7 +20434,7 @@ In the olden time, when Soma was being drunk, a quarrel arose as to who should d
 
 ---
 
-### Page 742 (PDF 762)
+### Printed p. 742
 
 *(Running head: left 742; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -19986,7 +20465,7 @@ Therefore, for the word *trimantuḥ*: *trayāṇām atītānāgatavartamānān�
 
 ---
 
-### Page 743 (PDF 763)
+### Printed p. 743
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 743.)*
 
@@ -20000,9 +20479,11 @@ Therefore, for the word *trimantuḥ*: *trayāṇām atītānāgatavartamānān�
 
 ---
 
-### Page 744 (PDF 764)
+### Printed p. 744
 
 *(Running head: left 744; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.5)** *(accent-marks not reproduced)*
 
@@ -20030,7 +20511,7 @@ Therefore, for the word *trimantuḥ*: *trayāṇām atītānāgatavartamānān�
 *Grammatical tail (begun at the foot of p. 744; short):* *rebham*: root *rebha śabde*; 'he who praises' = *rebhaḥ*, with the suffix *ac* of the *pacādi* class. *Nivṛtam*: root *vṛñ varaṇe*; with the causative sense included in the root, *niṣṭhā* in the passive; by *gatir anantaraḥ* the prefix keeps its own accent. *Sitam*: root *ṣiñ bandhane*. *Adbhyaḥ*: by *ūḍidaṃ…* the case-ending takes the *udātta*. *Vandanam*: root *vadi abhivādanastutyoḥ*; 'he who praises' = *vandanaḥ*; the suffix *lyu* by the *nandyādi* rule; by the *lit*-accent, [the suffix's accent …]
 
 ---
-### Page 745 (PDF 765)
+### Printed p. 745
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 745.)*
 
@@ -20060,7 +20541,7 @@ O Aśvin deities! With whichever of your protections you lifted up, in the atmos
 
 ---
 
-### Page 746 (PDF 766)
+### Printed p. 746
 
 *(Running head: left 746; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20111,7 +20592,7 @@ praising the Aśvin deities by it.
 
 ---
 
-### Page 747 (PDF 767)
+### Printed p. 747
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 747.)*
 
@@ -20155,7 +20636,7 @@ In many Ṛks such as these (*Ṛ.* 8-5-23, 8-5-25) it is likewise to be underst
 
 ---
 
-### Page 748 (PDF 768)
+### Printed p. 748
 
 *(Running head: left 748; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20201,7 +20682,7 @@ In many Ṛks such as these (*Ṛ.* 8-5-23, 8-5-25) it is likewise to be underst
 "Kaṇva saw the cow with a thousand streams, delightful to all and worthy of worship; and when he called her she fulfilled all his desires: this is also stated in the Vājasaneyi Saṃhitā" *(the passage runs on to p. 749)*
 
 ---
-### Page 749 (PDF 769)
+### Printed p. 749
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 33"; centre "Ṛgvedasaṃhitā"; right 749.)*
 
@@ -20213,13 +20694,15 @@ In many Ṛks such as these (*Ṛ.* 8-5-23, 8-5-25) it is likewise to be underst
 
 ---
 
-### Page 750 (PDF 770)
+### Printed p. 750
 
 *(Running head: left 750; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
 *(Grammar, concluded; short.)* *Siṣāsantam*: root *vana ṣaṇa sambhaktau*; in the sense of wishing, by *dhātoḥ karmaṇaḥ samānakartṛkād icchāyāṃ vā* (*pā.* 3-1-7) the suffix *san*; since *sanīvantardha…* (*pā.* 7-2-49) lays down an option, the augment *iṭ* does not occur here; by *janasanakhanāṃ sañjhaloḥ* (*pā.* 6-4-42) the root takes *ā*, with the final substituted; by *sanyaṅoḥ* (*pā.* 6-1-9) doubling of the root; shortening of the reduplicant by *hrasvaḥ*; *i* for it by *sanyataḥ* (*pā.* 7-4-79); after the *san*-ending root, the suffix *śatṛ*; by *abhyastānām ādiḥ* (*pā.* 6-1-101) the first syllable is *udātta*; accusative singular. *Āvatam*: root *av rakṣaṇe*; *laṅ*, second-person dual; since *yad* is connected, the *nighāta* does not arise; since the augment *aṭ* is *udātta*, the first syllable is *udātta*. ‖ 5 ‖
 
 *(An ornamental rule — :o: — closes Rik 112.5.)*
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.6)** *(accent-marks not reproduced)*
 
@@ -20237,7 +20720,7 @@ In many Ṛks such as these (*Ṛ.* 8-5-23, 8-5-25) it is likewise to be underst
 
 ---
 
-### Page 751 (PDF 771)
+### Printed p. 751
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 751.)*
 
@@ -20265,7 +20748,7 @@ O Aśvin deities! with whichever protections you protected the royal sage named 
 
 ---
 
-### Page 752 (PDF 772)
+### Printed p. 752
 
 *(Running head: left 752; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20300,7 +20783,7 @@ O Aśvin deities! with whichever protections you protected the royal sage named 
 In Ṛks such as these, *jasuraye* and *jasamānāya* mean *śrāntāya*, *utkleśanārhāya*: 'for the weary, for one who has been worn out by distress', 'harassed'. So here too it means 'the harassed'.
 
 ---
-### Page 753 (PDF 773)
+### Printed p. 753
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 753. At the foot, the printer's signature "48 / VOLUME 8" — noted only.)*
 
@@ -20345,7 +20828,7 @@ A king named Bhujyu, when he was travelling over the sea, had his ship wrecked i
 
 ---
 
-### Page 754 (PDF 774)
+### Printed p. 754
 
 *(Running head: left 754; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20379,13 +20862,15 @@ In Ṛks such as these the matter of Vayya is told. For the word *vayyam* in the
 
 ---
 
-### Page 755 (PDF 775)
+### Printed p. 755
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 755.)*
 
 *(Grammar, concluded; short.)* *Jijinvathuḥ*: root *jivi prīṇane*; by *idito num dhātoḥ* the augment *num*; *liṭ*, second-person dual; by *parasmaipadānāṃ ṇalatusus…* (*pā.* 3-4-82) the substitute *athus*; since the cause is *liṭ*, doubling of the root; of the reduplicant the consonant at the beginning remains; because *yad* is connected, the *nighāta* is prohibited by *yad vṛttān nityam* (*pā.* 8-1-66), so the first syllable of the suffix takes the *udātta*. ‖ 6 ‖
 
 *(An ornament closes Rik 112.6.)*
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 11.2)** *(accent-marks not reproduced)*
 
@@ -20408,7 +20893,7 @@ In Ṛks such as these the matter of Vayya is told. For the word *vayyam* in the
 
 ---
 
-### Page 756 (PDF 776)
+### Printed p. 756
 
 *(Running head: left 756; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20430,7 +20915,7 @@ In Ṛks such as these the matter of Vayya is told. For the word *vayyam* in the
 O Aśvin deities! with whichever of your protections you made Śucanti one filled with wealth and having an excellent dwelling-place, and made the fierce, heated fire pleasant to Atri; and, moreover, with whichever protections you protected Pṛśnigu and Purukutsa: with all those protections of yours come to us also, with willingness.
 
 ---
-### Page 757 (PDF 777)
+### Printed p. 757
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 757.)*
 
@@ -20462,7 +20947,7 @@ The asuras threw the ṛṣi Atri into a pit of fire; he prayed to the Aśvin de
 
 ---
 
-### Page 758 (PDF 778)
+### Printed p. 758
 
 *(Running head: left 758; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20515,7 +21000,7 @@ Purukutsa, being without a son, performed austerity out of desire for a son, and
 
 ---
 
-### Page 759 (PDF 779)
+### Printed p. 759
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 759.)*
 
@@ -20560,13 +21045,15 @@ In this [Ṛk] it is said that when Purukutsa's wife pleased Indra and Varuṇa 
 
 ---
 
-### Page 760 (PDF 780)
+### Printed p. 760
 
 *(Running head: left 760; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
 *(Grammar, continued and concluded; short.)* *Suṣaṃsadam*: 'he who has a good assembly' = *susaṃsad*; by *nañsubhyām* (*pā.* 6-2-172 as read [?]) the final syllable of the second member is *udātta*. *Taptam*: root *tapa santāpe*; the suffix *kta* by *niṣṭhā*; by the suffix-accent it ends in *udātta*; accusative singular. *Omyāvantam*: root *av rakṣaṇe*; by *anyebhyo 'pi dṛśyante* (*pā.* 3-2-75) the suffix *manin*; by *jvaratvarasrivyavimavāṃ upadhāyāś ca* (*pā.* 6-4-20 as read) *ūṭh* for the penultimate and the *v*; *guṇa* because *manin* is the cause; the word *oman*; for it, in the sense of 'worthy of this', by *chandasi ca* (*pā.* 5-1-67 as read) the suffix *yat*; by *nastaddhite* (*pā.* 6-4-144 as read) the loss of the *ṭi* (*an*); though, since a suffix such as *yat* follows, the *prakṛtibhāva* would be reached by *ye cābhāvakarmaṇoḥ* (*pā.* 6-4-164), here, because of *vyatyaya*, it does not occur; by the suffix-accent it ends in *udātta*; 'there is *omya* in it' = *omyāvān*; the suffix *matup* by *tad asyāsty asmin* (*pā.* 5-2-94 as read); by *mādupadhāyāś ca matorvo 'yavādibhyaḥ* (*pā.* 8-2-9 as read) the *m* of *matup* becomes *v*; since it is *pit*, it is *anudātta*; accusative singular. *Pṛśniguṃ*: *pṛśni* means 'of various colours'; 'he who has spotted cows of various colours' = *pṛśniguḥ*; by *gostriyor upasarjanasya* (*pā.* 1-2-48 as read) the meaning of the word *go* being non-principal, it is shortened; by *ec iko hrasvādeśe* [as printed [?]] (*pā.* 1-1-48 as read) it is the *u*; by *bahuvrīhau prakṛtyā pūrvapadam* (*pā.* 6-2-1 as read) the prior member keeps its own accent. ‖ 7 ‖
 
 *(An ornament closes Rik 112.7.)*
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.8)** *(accent-marks not reproduced; begun at the foot of p. 760; the first line is on p. 760, the second on p. 761)*
 
@@ -20575,7 +21062,7 @@ In this [Ṛk] it is said that when Purukutsa's wife pleased Indra and Varuṇa 
 > *(Read at first as* śucibhir *from the small print of p. 760; the Pada on p. 761 prints* śacībhiḥ*, and the bhāṣya's gloss* śacībhiḥ karmabhiḥ *agrees: corrected here. Recorded as a correction to my first reading.)*
 
 ---
-### Page 761 (PDF 781)
+### Printed p. 761
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 761.)*
 
@@ -20607,7 +21094,7 @@ In this [Ṛk] it is said that when Purukutsa's wife pleased Indra and Varuṇa 
 
 ---
 
-### Page 762 (PDF 782)
+### Printed p. 762
 
 *(Running head: left 762; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20629,7 +21116,7 @@ O Aśvin deities, who give the objects desired! with whichever helping works you
 
 ---
 
-### Page 763 (PDF 783)
+### Printed p. 763
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 763.)*
 
@@ -20661,7 +21148,7 @@ In the order of construction and in the exposition of the meanings, both Sāya�
 
 ---
 
-### Page 764 (PDF 784)
+### Printed p. 764
 
 *(Running head: left 764; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20696,7 +21183,7 @@ In the order of construction and in the exposition of the meanings, both Sāya�
 > *(Sanskrit as read from the print; the numerals are doubtful; no gloss attempted.)*
 
 ---
-### Page 765 (PDF 785)
+### Printed p. 765
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 765.)*
 
@@ -20708,9 +21195,11 @@ In the order of construction and in the exposition of the meanings, both Sāya�
 
 ---
 
-### Page 766 (PDF 786)
+### Printed p. 766
 
 *(Running head: left 766; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.9)** *(accent-marks not reproduced)*
 
@@ -20742,7 +21231,7 @@ In the order of construction and in the exposition of the meanings, both Sāya�
 
 ---
 
-### Page 767 (PDF 787)
+### Printed p. 767
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 767.)*
 
@@ -20776,7 +21265,7 @@ O Aśvin deities, free of old age! with whichever of your helps you made the riv
 
 ---
 
-### Page 768 (PDF 788)
+### Printed p. 768
 
 *(Running head: left 768; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20813,7 +21302,7 @@ Then the ṛṣis, the gods, the Gandharvas and the Apsarases, seeing Sarasvatī
 — saying that it is stated in this Ṛk.
 
 ---
-### Page 769 (PDF 789)
+### Printed p. 769
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 769.)*
 
@@ -20825,6 +21314,8 @@ Then the ṛṣis, the gods, the Gandharvas and the Apsarases, seeing Sarasvatī
 
 *(An ornamental rule — :o: — closes Rik 112.9.)*
 
+#### Ṛk 10
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.10)** *(accent-marks not reproduced; the first line is on p. 769, the second on p. 770)*
 
 > याभि॑र्वि॒श्पलां॑ धन॒साम॑थ॒र्व्यं॑ स॒हस्र॑मीळ्ह आ॒जावजि॑न्वतम् ।
@@ -20832,7 +21323,7 @@ Then the ṛṣis, the gods, the Gandharvas and the Apsarases, seeing Sarasvatī
 
 ---
 
-### Page 770 (PDF 790)
+### Printed p. 770
 
 *(Running head: left 770; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20862,7 +21353,7 @@ Then the ṛṣis, the gods, the Gandharvas and the Apsarases, seeing Sarasvatī
 
 ---
 
-### Page 771 (PDF 791)
+### Printed p. 771
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 34"; centre "Ṛgvedasaṃhitā"; right 771.)*
 
@@ -20898,7 +21389,7 @@ Skandasvāmi has also quoted it, saying that this matter is told in this Ṛk to
 
 ---
 
-### Page 772 (PDF 792)
+### Printed p. 772
 
 *(Running head: left 772; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20933,13 +21424,15 @@ Skandasvāmi has also quoted it, saying that this matter is told in this Ṛk to
 *Dhanasām*: 'she who shares wealth' = *dhanasā*, its accusative; root *ṣaṇa sambhaktau*; by *janasanakhan…* (*pā.* 3-2-67 as read) the suffix *viṭ*; with it following, by *vidvanoranunāsikasyāt* (*pā.* 6-4-41 as read) the root ends in *ā*; by the accent of the *kṛdanta* after the prior member, [the accent follows the rule]… *(continued on p. 773)*
 
 ---
-### Page 773 (PDF 793)
+### Printed p. 773
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 773.)*
 
 *(Grammar of Rik 112.10, concluded; short; sūtra numbers only as read, doubtful.)* *Aśvyam*: 'the offspring of Aśva' = *aśvyam*; the suffix *yat* by *chandasi ca* [as printed]; the *a* dropped by *yasyeti ca*; by the suffix-accent it ends in *udātta*; accusative singular. *Preṇim*: root *preṇ gatipreraṇaśleṣaṇeṣu*; the Uṇādi suffix *i*; by the suffix-accent it ends in *udātta*; accusative singular. ‖ 10 ‖
 
 *(An ornamental rule — :o: — closes Rik 112.10.)*
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.11)** *(accent-marks not reproduced)*
 
@@ -20957,7 +21450,7 @@ Skandasvāmi has also quoted it, saying that this matter is told in this Ṛk to
 
 ---
 
-### Page 774 (PDF 794)
+### Printed p. 774
 
 *(Running head: left 774; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -20987,7 +21480,7 @@ O Aśvin deities, generous donors! with whichever of your helps, as the cause, t
 
 ---
 
-### Page 775 (PDF 795)
+### Printed p. 775
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 775.)*
 
@@ -21029,7 +21522,7 @@ A maid-servant named Uśik, who worked in the house of the king of Aṅga, was s
 
 ---
 
-### Page 776 (PDF 796)
+### Printed p. 776
 
 *(Running head: left 776; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21086,7 +21579,7 @@ it is understood that those born in his family were called *Pajras*. In this sam
 "When Kakṣīvān, having finished his studies in the house of his teacher, was returning home, he grew tired on the way and slept in the forest. Then Svanaya, a king, the son of Bhāvayavya, who had come there for sport with his wife and his retinue [and his *purohita*], saw him, *(the passage continues on p. 777)*
 
 ---
-### Page 777 (PDF 797)
+### Printed p. 777
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 777.)*
 
@@ -21132,7 +21625,7 @@ And in Ṛks such as these. The *Aitareya Brāhmaṇa* says:
 
 ---
 
-### Page 778 (PDF 798)
+### Printed p. 778
 
 *(Running head: left 778; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21141,6 +21634,8 @@ And in Ṛks such as these. The *Aitareya Brāhmaṇa* says:
 *Sudānū*: 'those two who have good *dāna*' = *sudānū*; by *āmantritasya ca* (*pā.* 8-1-19) the *nighāta*. *Auśijāya*: 'the male descendant of Uśij' = *auśijaḥ*; the suffix *aṇ* by *tasyāpatyam* (*pā.* 4-1-92 as read); *vṛddhi* of the first syllable by *taddhiteṣv acām ādeḥ* (*pā.* 7-2-117); by the suffix-accent it ends in *udātta*; dative singular. *Akṣarat*: root *kṣara sañcalane*; *laṅ*, third-person singular; since *yad* is connected, the *nighāta* does not arise by *yad vṛttān nityam* (*pā.* 8-1-66 as read); since the augment *aṭ* is *udātta*, the word has its first syllable *udātta*. *Kakṣīvantam*: '*kakṣyā* is the horse's girth-rope; he has it' — the suffix *matup* in the sense 'having this'; 'he who is joined with it' = *kakṣīvān*; by *āsandīvad aṣṭhīvac cakrīvat kakṣīvat…* (*pā.* 8-2-12 as read) the irregular formation, *va* for the *m* of *matup*; *saṃprasāraṇa*; the word *kakṣīvat*; since *matup* is *pit* it is *anudātta*; accusative singular. *Stotāram*: root *ṣṭuñ stutau*; in the sense of the agent, the suffix *tṛc*; since it is *cit*, it ends in *udātta*; because of the suffix, *guṇa* of the root's light penultimate; the accusative *am* following, by *aptṛntṛc…* the lengthening of the penultimate; before that, by *ṛto ṅi sarvanāmasthānayoḥ* [?], *guṇa* had come. ‖ 11 ‖
 
 *(An ornamental rule — :o: — closes Rik 112.11.)*
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.12)** *(accent-marks not reproduced)*
 
@@ -21152,7 +21647,7 @@ And in Ṛks such as these. The *Aitareya Brāhmaṇa* says:
 
 ---
 
-### Page 779 (PDF 799)
+### Printed p. 779
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 779.)*
 
@@ -21183,7 +21678,7 @@ And in Ṛks such as these. The *Aitareya Brāhmaṇa* says:
 
 ---
 
-### Page 780 (PDF 800)
+### Printed p. 780
 
 *(Running head: left 780; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21214,7 +21709,7 @@ When the group of demons called Paṇi carried off the cows, the divine herdsmen
 > *(Sanskrit as read; no gloss attempted.)*
 
 ---
-### Page 781 (PDF 801)
+### Printed p. 781
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 781.)*
 
@@ -21268,7 +21763,7 @@ The royal sage called Triśoka, desiring that he should go to heaven with all hi
 
 ---
 
-### Page 782 (PDF 802)
+### Printed p. 782
 
 *(Running head: left 782; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21282,9 +21777,11 @@ The royal sage called Triśoka, desiring that he should go to heaven with all hi
 
 ---
 
-### Page 783 (PDF 803)
+### Printed p. 783
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 783.)*
+
+#### Ṛk 13
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.13)** *(accent-marks not reproduced)*
 
@@ -21315,7 +21812,7 @@ The royal sage called Triśoka, desiring that he should go to heaven with all hi
 
 ---
 
-### Page 784 (PDF 804)
+### Printed p. 784
 
 *(Running head: left 784; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21341,7 +21838,7 @@ O Aśvin deities! with whichever protections you went round, in order to free th
 "When a neighbouring king invaded Māndhātṛ's realm, Māndhātṛ, lacking the power to check him, prayed to the Aśvin deities; and they came, helped him, and gave the kingdom back to him": thus the story is told. Māndhātṛ is also called the son of Yuvanāśva, and the seer of the 134th *sūkta* of the tenth Maṇḍala. Besides this, his excellent qualities, and the high station he obtained, are praised in some Ṛks of the Ṛk-Saṃhitā. For example— *(the passage continues on p. 785)*
 
 ---
-### Page 785 (PDF 805)
+### Printed p. 785
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 785. At the foot, the printer's signature "50 / VOLUME 8" — noted only.)*
 
@@ -21383,13 +21880,15 @@ O Aśvin deities! with whichever protections you went round, in order to free th
 
 ---
 
-### Page 786 (PDF 806)
+### Printed p. 786
 
 *(Running head: left 786; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
 *(Grammar, concluded; short.)* …*since it is* ñit, *by* taddhiteṣv acām ādeḥ (*pā.* 7-2-117) the *vṛddhi* of the first syllable; by *ñnityādir nityam* (*pā.* 6-1-193 as read) the first syllable is *udātta*. ‖ 13 ‖
 
 *(An ornament closes Rik 112.13.)*
+
+#### Ṛk 14
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.14)** *(accent-marks not reproduced)*
 
@@ -21418,7 +21917,7 @@ O Aśvin deities! with whichever protections you went round, in order to free th
 
 ---
 
-### Page 787 (PDF 807)
+### Printed p. 787
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 787.)*
 
@@ -21448,7 +21947,7 @@ O Aśvin deities! with whichever protections you protected the royal sage named 
 
 ---
 
-### Page 788 (PDF 808)
+### Printed p. 788
 
 *(Running head: left 788; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21484,7 +21983,7 @@ it is known that Divodāsa was the son of Vadhryaśva. He may be said to be the 
 "From one passage (R. V. VI 61-1), where Divodasa is said to have fought against the Pani's, the Paravatas and Brisaya, Hillebrandt has inferred that he was engaged in conflicts with tribes of Arachoria and interpreting the name as the heavenly Dasa conjectures that he was himself a Dasa. This conclusion is not probable, for the Saraswathi on which the battle in question took place and which can hardly be the Haraqnaiti of Arachosia, would naturally designate the later Saraswathi, while the Paravatas are mentioned in the" *(the quotation runs on to p. 789; printed in English as given)*
 
 ---
-### Page 789 (PDF 809)
+### Printed p. 789
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 789.)*
 
@@ -21521,7 +22020,7 @@ In many Ṛks such as these Trasadasyu is called the son of Purukutsa.
 
 ---
 
-### Page 790 (PDF 810)
+### Printed p. 790
 
 *(Running head: left 790; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21535,9 +22034,11 @@ In many Ṛks such as these Trasadasyu is called the son of Purukutsa.
 
 ---
 
-### Page 791 (PDF 811)
+### Printed p. 791
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 791.)*
+
+#### Ṛk 15
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.15)** *(accent-marks not reproduced)*
 
@@ -21569,7 +22070,7 @@ In many Ṛks such as these Trasadasyu is called the son of Purukutsa.
 
 ---
 
-### Page 792 (PDF 812)
+### Printed p. 792
 
 *(Running head: left 792; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21598,7 +22099,7 @@ O Aśvin deities! with whichever protections you protected the ṛṣi named Vam
 The ṛṣi named Vamra, performing austerities in the summer season, was very thirsty; to get water he prayed to the Aśvin deities; they then caused rain to fall for him, though there was no cloud in the sky: thus the story is told, and it is indicated here. The ṛṣi named Vamra is renowned as the seer of the ninety-ninth sūkta of the tenth Maṇḍala [as read]. In the *Sarvānukramaṇī* [as the Pīṭhike of the bhāṣya, the Kannada gives the reference "Sā. Bhā. Pīṭhikā. 10-99"]: "*kaṃ naḥ*: this twelve-Ṛk ninth sūkta, the seer of which is Vamra, son of Vikhanas, is addressed to Indra and in the Triṣṭubh metre." In this same sūkta the ṛṣi who is its seer speaks, in some places, in the first person, with his own name.
 
 ---
-### Page 793 (PDF 813)
+### Printed p. 793
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 35"; centre "Ṛgvedasaṃhitā"; right 793.)*
 
@@ -21648,7 +22149,7 @@ those born in his line and other men of knowledge are called *kalayaḥ*.
 
 ---
 
-### Page 794 (PDF 814)
+### Printed p. 794
 
 *(Running head: left 794; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21671,9 +22172,11 @@ those born in his line and other men of knowledge are called *kalayaḥ*.
 
 ---
 
-### Page 795 (PDF 815)
+### Printed p. 795
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 795.)*
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.16)** *(accent-marks not reproduced)*
 
@@ -21701,7 +22204,7 @@ those born in his line and other men of knowledge are called *kalayaḥ*.
 
 ---
 
-### Page 796 (PDF 816)
+### Printed p. 796
 
 *(Running head: left 796; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21722,7 +22225,7 @@ O Aśvin deities, leaders! with whichever of your helps you formerly made the wa
 *(In the scan the printed English is partly smudged at the line ends ("Atri and", "evil"); read from the sense.)*
 
 ---
-### Page 797 (PDF 817)
+### Printed p. 797
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 797.)*
 
@@ -21760,13 +22263,15 @@ in the Ṛk, and likewise Saubhari:
 
 ---
 
-### Page 798 (PDF 818)
+### Printed p. 798
 
 *(Running head: left 798; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
 *(Grammar, concluded; short.)* *Īṣathuḥ*: root *iṣu icchāyām*; *liṭ*, second-person dual, *athus*; doubling of the root because of the *liṭ*; by *abhyāsasya savarṇe* [as printed, *pā.* 6-4-78 as read] — the sūtra excluding [a following] homogeneous vowel — the substitution *iy* does not occur in the reduplicant; lengthening of the homogeneous vowel; since *yābhiḥ* is connected, by *yad vṛttān nityam* (*pā.* 8-1-66 as read) the *nighāta* is prohibited, so by the suffix's first-syllable *udātta* the word is *udātta* in the middle. *Śārīḥ*: from the word *śara*, in the sense of 'product of', by *anudāttetaś ca halādeḥ* (*pā.* 4-3-140 as read) the suffix *añ*; by *taddhiteṣv acām ādeḥ* (*pā.* 7-2-117 as read) *vṛddhi* of the first syllable; when the feminine is intended, by *ṭiḍḍhāṇañ…* the suffix *ṅīp*. *Syūmaraśmaye*: root *sivu tantusantāne*; by *dhātvādeḥ ṣaḥ saḥ* (*pā.* 6-4-64 as read) *s* for the initial *ṣ*; to it the Uṇādi suffix *man*; by *chvoḥ śūḍanunāsike ca* *ūṭh* for the root's *v*; the *bahuvrīhi* compound; by *bahuvrīhau prakṛtyā pūrvapadam* (*pā.* 6-2-1 as read) the prior member keeps its accent. ‖ 16 ‖
 
 *(An ornament closes Rik 112.16.)*
+
+#### Ṛk 17
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.17)** *(accent-marks not reproduced)*
 
@@ -21789,7 +22294,7 @@ Corrected Saṃhitā, as the Pada and the bhāṣya require:
 
 ---
 
-### Page 799 (PDF 819)
+### Printed p. 799
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 799.)*
 
@@ -21816,7 +22321,7 @@ O Aśvin deities! with whichever of your helps the royal sage named Patharvan, e
 
 ---
 
-### Page 800 (PDF 820)
+### Printed p. 800
 
 *(Running head: left 800; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21846,7 +22351,7 @@ A king named Śaryāta, having lost his strength in battle and being unable to b
 > *(Sanskrit as read from the Kannada-script print, in three layers as far as legible; I have not completed the clotted places from memory, and I give no English rendering beyond the Kannada's own sense, which follows on p. 801.)*
 
 ---
-### Page 801 (PDF 821)
+### Printed p. 801
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 801. At the foot, the printer's signature "51 / VOLUME 8" — noted only.)*
 
@@ -21867,13 +22372,15 @@ The Kannada gives the sense thus: "While Bhṛgus (or Aṅgirases) were gaining 
 
 ---
 
-### Page 802 (PDF 822)
+### Printed p. 802
 
 *(Running head: left 802; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
 *(Grammar, concluded; short.)* *Ajman*: root *aja gatikṣepaṇayoḥ*; 'in which they go or throw arrows' = *ajma*; in the sense of the location (*adhikaraṇa*) the Uṇādi suffix *manin*; though *vī*-substitution would be reached by *ajer vyaghañapoḥ*, by the *vārttika valādāv ārdhadhātuke vikalpa iṣyate* (*pā.* 2-4-56-2 as read) it does not occur; the locative following, *luk* by *supāṃ suluk* (*pā.* 7-1-39 as read). *Avathaḥ*: root *av rakṣaṇe*; *laṭ*, second-person dual, *thas*; the sign *śap*; since *yad* is connected, no *nighāta*; since *śap* is *pit*, it is *anudātta*; since *tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam* (*pā.* 6-2-139 as read) the sārvadhātuka after a root of the *adupadeśa* class is *anudātta*, the root-accent remains. *Mahādhane*: *mahat* with *dhana* as the following member; by *āṅmahataḥ samānādhikaraṇajātīyayoḥ* (*pā.* 6-3-46 as read) the substitute *mahā*; by the compound-accent it ends in *udātta*; locative singular. ‖ 17 ‖
 
 *(An ornamental rule — :o: — closes Rik 112.17.)*
+
+#### Ṛk 18
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.18)** *(accent-marks not reproduced)*
 
@@ -21890,7 +22397,7 @@ The Kannada gives the sense thus: "While Bhṛgus (or Aṅgirases) were gaining 
 
 ---
 
-### Page 803 (PDF 823)
+### Printed p. 803
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 803.)*
 
@@ -21917,7 +22424,7 @@ O Aṅgiras, praise the Aśvin deities. O Aśvin deities! with whichever of your
 
 ---
 
-### Page 804 (PDF 824)
+### Printed p. 804
 
 *(Running head: left 804; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21941,7 +22448,7 @@ O Aṅgiras, praise the Aśvin deities. O Aśvin deities! with whichever of your
 > *(Sanskrit as read; no gloss attempted.)*
 
 ---
-### Page 805 (PDF 825)
+### Printed p. 805
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 805.)*
 
@@ -21955,6 +22462,8 @@ O Aṅgiras, praise the Aśvin deities. O Aśvin deities! with whichever of your
 
 *(An ornament closes Rik 112.18.)*
 
+#### Ṛk 19
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.19)** *(accent-marks not reproduced; the first line is on p. 805, the second on p. 806)*
 
 > याभिः॒ पत्नी॑र्विम॒दाय॑ न्यू॒हथु॒रा घ॑ वा॒ याभि॑ररु॒णीरशि॑क्षतम् ।
@@ -21962,7 +22471,7 @@ O Aṅgiras, praise the Aśvin deities. O Aśvin deities! with whichever of your
 
 ---
 
-### Page 806 (PDF 826)
+### Printed p. 806
 
 *(Running head: left 806; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -21993,7 +22502,7 @@ O Aṅgiras, praise the Aśvin deities. O Aśvin deities! with whichever of your
 
 ---
 
-### Page 807 (PDF 827)
+### Printed p. 807
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 807.)*
 
@@ -22026,7 +22535,7 @@ O Aśvin deities! with whichever of your protections you gave a wife to the ṛ�
 
 ---
 
-### Page 808 (PDF 828)
+### Printed p. 808
 
 *(Running head: left 808; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -22070,7 +22579,7 @@ The king named Sudāsa, son of Pijavana, desired to perform a sacrifice with the
 From Ṛks such as these it is known that Sudāsa, with the help of Indra and the other deities, conquered the ten kings [*the print: "…ten…"; the last words of the page are partly obscured*].
 
 ---
-### Page 809 (PDF 829)
+### Printed p. 809
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 809.)*
 
@@ -22107,13 +22616,15 @@ In this Ṛk it is described that Sudāsa, together with his *purohita* Viśvām
 
 ---
 
-### Page 810 (PDF 830)
+### Printed p. 810
 
 *(Running head: left 810; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
 *(Grammar, concluded; short.)* *Sudevyam*: since it is listed in the *digādi* class, by *digādibhyo yat* (*pā.* 4-3-254) the suffix *yat*; by *yasyeti ca* (*pā.* 6-4-148 as read) the loss of the *a*, because *yat* is the cause; since *yat* is *tit*, by *tit svaritam* (*pā.* 6-1-185 as read) the *udātta* accent is set aside and the *svarita* accent comes; since it is a compound, the *kṛdanta* keeps the accent of the prior member. ‖ 19 ‖
 
 *(An ornament closes Rik 112.19.)*
+
+#### Ṛk 20
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.20)** *(accent-marks not reproduced)*
 
@@ -22139,7 +22650,7 @@ In this Ṛk it is described that Sudāsa, together with his *purohita* Viśvām
 
 ---
 
-### Page 811 (PDF 831)
+### Printed p. 811
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 811.)*
 
@@ -22169,7 +22680,7 @@ O Aśvin deities! with whichever of your protections you become makers of happin
 
 ---
 
-### Page 812 (PDF 832)
+### Printed p. 812
 
 *(Running head: left 812; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -22210,7 +22721,7 @@ In the Ṛk the word *adhrigu* is a synonym of Agni; and *adhrigur mantro bhavat
 > *(Sanskrit as read from the print; the first words are doubtful; no gloss attempted.)*
 
 ---
-### Page 813 (PDF 833)
+### Printed p. 813
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 36"; centre "Ṛgvedasaṃhitā"; right 813.)*
 
@@ -22232,9 +22743,11 @@ The Kannada gives the sense: when all the gods prayed that Indra should be in th
 
 ---
 
-### Page 814 (PDF 834)
+### Printed p. 814
 
 *(Running head: left 814; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
+
+#### Ṛk 21
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.21)** *(accent-marks not reproduced)*
 
@@ -22270,7 +22783,7 @@ The Kannada gives the sense: when all the gods prayed that Indra should be in th
 
 ---
 
-### Page 815 (PDF 835)
+### Printed p. 815
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 815.)*
 
@@ -22311,7 +22824,7 @@ The *Aitareya Brāhmaṇa* tells the same story with some difference:
 
 ---
 
-### Page 816 (PDF 836)
+### Printed p. 816
 
 *(Running head: left 816; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -22342,13 +22855,15 @@ The *Aitareya Brāhmaṇa* tells the same story with some difference:
 *Asane*: root *asu kṣepaṇe*; by *karaṇādhikaraṇayoś ca* (*pā.* 3-3-117) the suffix *lyuṭ* in the sense of the location; *ana* for *yu* by *yuvor anākau* (*pā.* 7-2-1); since the suffix is *lit*, by *liti* (*pā.* 6-1-193) the syllable before the suffix is *udātta*; locative singular. *Arvantam*: root *ṛ gatau*; by *anyebhyo 'pi dṛśyante* the suffix *vanip*; because of it, *guṇa* of the root; in the accusative singular, by *arvaṇas trasāvanañaḥ* (*pā.* 6-4-127) the final becomes *t*; the augment *num* by *ugitaś ca*; *anusvāra* and *parasavarṇa*. *(continued on p. 817)*
 
 ---
-### Page 817 (PDF 837)
+### Printed p. 817
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 817. At the foot, the printer's signature "52 / VOLUME 8" — noted only.)*
 
 *(Grammar of Rik 112.21, concluded; short.)* *Bharathaḥ*: root *bhṛñ bharaṇe*; *laṭ*, second-person dual; since it follows a [word ending in the] *ati…* class, by *tiṅ atiṅaḥ* (*pā.* 8-1-28) the *nighāta* accent. *Saraḍbhyaḥ*: root *sṛ gatau*; the Uṇādi suffix *aṭi*; because of it, *guṇa* of the root's *ik*; by *uraṇ raparaḥ* the *raparaḥ*; by the suffix's first-syllable *udātta*, the *a* after the *r* is *udātta*. ‖ 21 ‖
 
 *(An ornament closes Rik 112.21.)*
+
+#### Ṛk 22
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.22)** *(accent-marks not reproduced)*
 
@@ -22370,7 +22885,7 @@ The *Aitareya Brāhmaṇa* tells the same story with some difference:
 
 ---
 
-### Page 818 (PDF 838)
+### Printed p. 818
 
 *(Running head: left 818; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -22398,7 +22913,7 @@ O Aśvin deities! with whichever of your protections you protected, in battle, t
 
 ---
 
-### Page 819 (PDF 839)
+### Printed p. 819
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 819.)*
 
@@ -22416,13 +22931,15 @@ In this Ṛk the various protections and helps of the Aśvin deities are describ
 
 ---
 
-### Page 820 (PDF 840)
+### Printed p. 820
 
 *(Running head: left 820; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
 *(Grammar, concluded; short.)* *Rathān*: by *dīrghād aṭi samānapāde* (*pā.* 8-3-9) the substitute *ru* for the *n*; by *ato 'ṭi nityam* (*pā.* 8-3-3) the nasalized *ā* before it. ‖ 22 ‖
 
 *(An ornamental rule — :o: — closes Rik 112.22.)*
+
+#### Ṛk 23
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.23)** *(accent-marks not reproduced)*
 
@@ -22449,7 +22966,7 @@ In this Ṛk the various protections and helps of the Aśvin deities are describ
 *(Sanskrit as read: "O Aśvins, doers of manifold deeds! *ārjuneyam*: *Arjuna* is a name of Indra; as the Vājasaneyaka has it: 'this is Indra's secret name, namely *Arjuna*'; his son, Kutsa, whom with whichever protections you protected well. And likewise Turvīti and Dabhīti, whom with whichever protections you protected. And further: with whichever [protections] Dhvasanti, so named, and Puruṣanti, so named, [you protected]…")*
 
 ---
-### Page 821 (PDF 841)
+### Printed p. 821
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 821.)*
 
@@ -22481,7 +22998,7 @@ O Aśvin deities of manifold deeds! with whichever of your protections you prote
 
 ---
 
-### Page 822 (PDF 842)
+### Printed p. 822
 
 *(Running head: left 822; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -22532,7 +23049,7 @@ The *Phalgunīs* [*nakṣatra*s] are Indra's stars; the name has its connection 
 
 ---
 
-### Page 823 (PDF 843)
+### Printed p. 823
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 823.)*
 
@@ -22586,7 +23103,7 @@ The *Phalgunīs* [*nakṣatra*s] are Indra's stars; the name has its connection 
 
 ---
 
-### Page 824 (PDF 844)
+### Printed p. 824
 
 *(Running head: left 824; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -22610,13 +23127,15 @@ Sāyaṇa explains these two names as words that indicate masculines — as the 
 *Ārjuneyam*: by *śubhrādibhyaś ca* (*pā.* 4-1-123) the suffix *ḍhak*, since the *ca* is [read as] a connective for words not mentioned [in the list]: 'the offspring of Arjunī, a male'; by *āyaneyīnīyiyaḥ phaḍhakhachaghāṃ pratyayādīnām* (*pā.* 7-1-2) the substitute *eya* for *ḍh*; by *yasyeti ca* the loss of the *a*; since the suffix is *kit*, *vṛddhi* of the first syllable. *Turvītim*: root *turvī hiṃsārthaḥ*; 'he who injures enemies' = *turvītiḥ*; to it the Uṇādi suffix *īti*; the *ī* is *udātta* by the suffix-accent. *Dabhītim*: root *dabhi dambhe*; the Uṇādi suffix *īti*; since it is *kit*, by *anidītāṃ hala upadhāyāḥ kṅiti* the penultimate nasal is lost; the *ī* is *udātta* by the suffix-accent. *Dhvasantim*: root *dhvaṃsu gatau*; the Uṇādi suffix *jhic* [?] comes; by *jho 'ntaḥ* (*pā.* 7-1-3) *anta* for it; since it is *cit*, by *anidītāṃ hala…* the penultimate letter is lost; by the suffix-accent the middle syllable is *udātta*. *Puruṣantim*: 'he who gives much' = *puruṣantiḥ*; the root *ṣaṇa*, 'to give', with *kric* by *ktic ktau ca saṃjñāyām* (*pā.* 3-3-174), since it is intended as a name: *(the page ends here; the grammar continues on p. 825)*
 
 ---
-### Page 825 (PDF 845)
+### Printed p. 825
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 825.)*
 
 *(Grammar of Rik 112.23, concluded; short.)* …*the nasal is lost by* anudāttopadeśavanatitanotyādīnām anunāsikalopo jhali kṅiti [print: *anudāttopadeśa…*, *pā.* 6-4-37]; *but if it were so, the loss of the nasal would be reached; by* naktici dīrghaś ca *(pā.* 6-4-39*)* the loss of the nasal is — *the prohibition of lengthening of the penultimate occurs; the* kṛdanta *keeps the accent of its prior member.* ‖ 23 ‖
 
 *(An ornamental rule — :o: — closes Rik 112.23.)*
+
+#### Ṛk 24
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.24)** *(accent-marks not reproduced; the metre of Riks 24–25 is Triṣṭubh)*
 
@@ -22644,7 +23163,7 @@ Sāyaṇa explains these two names as words that indicate masculines — as the 
 
 ---
 
-### Page 826 (PDF 846)
+### Printed p. 826
 
 *(Running head: left 826; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -22662,7 +23181,7 @@ O Aśvin deities! make our speech endowed with works. O Aśvin deities, who give
 
 ---
 
-### Page 827 (PDF 847)
+### Printed p. 827
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 827.)*
 
@@ -22687,7 +23206,7 @@ In reciting the *prātaranuvāka* mantras, the order which the *hotṛ* follows 
 
 ---
 
-### Page 828 (PDF 848)
+### Printed p. 828
 
 *(Running head: left 828; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 
@@ -22698,13 +23217,15 @@ In reciting the *prātaranuvāka* mantras, the order which the *hotṛ* follows 
 *Apnasvatīm*: *āpaḥ karmākhyāyāṃ hrasvo nuṭ ca vā* (*Uṇ.* 4-647): after the word *ap*, in the sense of 'work', shortening, the augment *nuṭ*, and the suffix *asun*: 'there is *apnas* in her' = *apnasvatī*; the suffix *matup* by *tad asyāsty asmin* (*pā.* 5-2-94); since the stem ends in [*s*, after] an *a*-vowel-penultimate, by *mādupadhāyāś ca matorvo 'yavādibhyaḥ* (*pā.* 8-2-9) *va* for the *m* of *matup*; by *tasau matvarthe* (*pā.* 1-4-19) the *bha*-designation, since it is not a *pada*, the change of *s* to *ru* does not occur; for the feminine, *ṅīp* by *ugitaś ca* (*pā.* 4-1-6). *Aśvinā*: in the vocative dual, with *au* following, by *supāṃ suluk* (*pā.* 7-1-39) the substitute *ā*. *Asme*: the word *asmad*; by *supāṃ suluk* the substitute *śe* for the sixth case; by *śeṣe lopaḥ* the loss of the *d*. *Kṛtam*: root *ḍukṛñ karaṇe*; *loṭ*, second-person dual; since it is *laṅvadbhāva*, the substitute *tam*; by *bahulaṃ chandasi* *luk* of the sign: the form *kṛtam*. *Adyūtye*: root *dyuta dīptau*; since the root ends in a consonant, by *ṛhaloṛ ṇyat* (*pā.* 3-1-124) the suffix *ṇyat* in the abstract sense; by irregular change of letters, *ū* for the *u*; 'in it there is no *dyautya*, brightness' = *adyūtyam*; in the *bahuvrīhi*, by *vyatyaya*, the final syllable is *udātta*; locative singular. *Ni hvaye*: the prefix *ni*; by *nisamupavibhyo hvaḥ* (*pā.* 1-3-30) the *ātmanepada* after *hvā*; *laṭ*, first-person singular; since it follows [a word ending in a verbal *ati*…], the *nighāta* accent.
 
 ---
-### Page 829 (PDF 849)
+### Printed p. 829
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 829.)*
 
 *(Grammar of Rik 112.24, concluded; short.)* *Vṛdhe*: root *vṛdhu vṛddhau*; by *sampadādibhyaḥ kvip* (a *vārttika*, *vā.* 2233) *kvip* in the abstract sense; dative singular; since it is monosyllabic, by *sāvekācas tṛtīyādiḥ* (*pā.* 6-1-168) the case-ending takes the *udātta*. *Bhavatam*: root *bhū sattāyām*; *loṭ*, second-person dual; since it follows a [word ending in the] *tiṅ* *ati*…, the *nighāta* accent. ‖ 24 ‖
 
 *(An ornament closes Rik 112.24.)*
+
+#### Ṛk 25
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 112.25)** *(accent-marks not reproduced; the last Ṛk of the Sūkta, a Triṣṭubh)*
 
@@ -22734,7 +23255,7 @@ In reciting the *prātaranuvāka* mantras, the order which the *hotṛ* follows 
 
 ---
 
-### Page 830 (PDF 850)
+### Printed p. 830
 
 *(Running head: left 830; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112". This page is reproduced from a larger, clearer scan.)*
 
@@ -22756,7 +23277,7 @@ O Aśvin deities! both in the day-times and in the night-times, protect us, your
 
 ---
 
-### Page 831 (PDF 851)
+### Printed p. 831
 
 *(Running head: left small Kannada numerals "Aṣṭ. 1 Adh. 7 Va. 37"; centre "Ṛgvedasaṃhitā"; right 831.)*
 
@@ -22786,7 +23307,7 @@ in this Ṛk it is explained as 'darkness'. But the use of this word as a synony
 
 ---
 
-### Page 832 (PDF 852)
+### Printed p. 832
 
 *(Running head: left 832; centre "Sāyaṇabhāṣyasahitā"; right "Maṃ. 1 A. 7 Sū. 112".)*
 

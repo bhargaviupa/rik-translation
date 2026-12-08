@@ -10,3 +10,11 @@
 - front matter: the volume's preface (translated by tools/rv/api_front.py) inserted before printed p. 1 in the English and the Kannada file; 13 NOTE rows added at the top of review/notes.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en latin 17, kn kannada 15; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en deva 26, en latin 49, kn kannada 42; every change is a row of review/refs_applied.tsv.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (140 entries, 53 sūktas, pp. 1–838); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (140 entries, 53 sūktas, pp. 1–838); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 42 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 3 also in second_pass/open.tsv; 38 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 38 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 4 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

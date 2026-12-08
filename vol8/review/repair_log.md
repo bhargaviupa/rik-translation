@@ -2743,3 +2743,15 @@
 | 831 | `(*pā.* 7-3-19 as read [?])` → `(*pā.* 7-3-19)` | SECOND-PASS Q1: Kannada p. 831 has 7-3-19 in the same context |
 | 831 | `(*pā.* 6-1-197 as read [?])` → `(*pā.* 6-1-197)` | SECOND-PASS Q1: Kannada p. 831 has 6-1-197 in the same context |
 - 2026-11-27: Rigveda_Samhita_Vol8_Kannada_Text.md: 21 Pratipadārtha words corrected by tools/rv/pratipada_apply.py (one letter, confirmed by the supplied Pada block and the Wikisource Pada); each is a row of data/source_fixes.tsv.
+- 2026-11-28 front matter: the editor's Pīṭhike (source lines 2-361 of vol8/html/rig_8_1.md) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
+- 2026-11-28 (user's scan pre-8.pdf): the file is a portrait of the guru (Siddhalinga Svāmi), not a text page; the Pīṭhike's page v of Vol 8 (page number missing at the source, text length consistent) is still to be checked against a scan of that page.
+- 2026-11-28 (user's scan pre-8.pdf, second file = printed p. v; the first file was a portrait, kept as pre-8_portrait.pdf): page v of the Pīṭhike is present in the text (it begins at the Kannada line 'ತಂ ದೇವಾ ಅನುವಿದ್ಯ ಸಹಸೈವಾದ್ಭ…' and ends '…ಅತ್ಯಂತ ಆಸಕ್ತಿಯಿಂದಲೂ ಶಾ…', as on the scan); only its page mark was missing: '<!-- roman v -->' set in the Kannada file (the English file already has '### Page v (PDF 10)'). No text changed. Compared by eye at 80 dpi (first and last lines and distinctive phrases), not letter by letter.
+- 2026-11-28 (user: the preface must stand at the very top of the English file, as in the Kannada file): the English Preface section moved, unchanged, to directly under the title line (no line added, lost or changed; checked by script). It had been below the source/page-numbering notes (Vols 1–10) or the status note (Vol 14). Vols 7 and 8: the translator's note said 'placed here between the contents…'; reworded to say it is at the head of the file and where it stands in the book.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (163 entries, 18 sūktas, pp. 1–827); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (163 entries, 18 sūktas, pp. 1–827); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 19 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- legacy_to_rk.py: 1181 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.

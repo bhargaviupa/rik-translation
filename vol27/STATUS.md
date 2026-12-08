@@ -38,3 +38,5 @@ Done: 1 (last window p. 992, colophon and benediction), 2 (`check_labels`: 1947 
 3. 17 printed numbers without a page of their own (see above).
 4. Front matter and PDFs (checklist step 6) not done: needs the user's front-matter scan PDF.
 5. QA findings left for the editor: see the last line of `review/repair_log.md`.
+
+- 2026-12-02: English review PDF built (vol27/review/vol27_full_Eng.pdf, 1578 pages). Completeness: STATUS.md says whole volume done through p. 992. Family C: clean-up dry run found nothing to remove. NOTE 238, GLOSS 9 print. The preface slot 'Preface to the English Translation' prints three bracketed editor placeholders from the md ({{...}}).

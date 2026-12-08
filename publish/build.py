@@ -150,7 +150,7 @@ def front_matter(vol, vtitle, entries, cover='cover_vol3.jpg', toc_html=None):
             toc.append('<li class="rl"><ul class="riks">' + ''.join(
                 f'<li><a href="#{rid}">{html.escape(rl)}</a></li>' for rid, rl in riks) + '</ul></li>')
     toc = '\n'.join(toc)
-    toc_block = toc_html or ('<section class="toc"><h2>Contents</h2><p class="tocsub">Sūkta by Sūkta, and Rik by Rik</p><ul>' + toc + '<li class="su"><a href="#notes">Collected Notes</a></li></ul></section>')
+    toc_block = toc_html if toc_html is not None else ('<section class="toc gen"><h2>Contents</h2><p class="tocsub">Sūkta by Sūkta, and Rik by Rik</p><ul>' + toc + '<li class="su"><a href="#notes">Collected Notes</a></li></ul></section>')
     return f'''
 <section class="cover"><img src="assets/{cover}" alt="Original Kannada cover">
   <div class="cap">Ṛgveda-saṃhitā &nbsp;·&nbsp; Volume {vol} &nbsp;·&nbsp; English Translation</div></section>
@@ -168,7 +168,7 @@ def front_matter(vol, vtitle, entries, cover='cover_vol3.jpg', toc_html=None):
   Śrī Jayacāmarājendra Vedaratna-mālā · Mysore, 1949</span></div>
 </section>
 <section class="copyright"><p><b>© 2026 Bhargavi Upadhya.</b> The English translation, together with its notes, footnotes, collected notes and apparatus, is the copyright of Bhargavi Upadhya. All rights reserved.</p>
-<p>This translation is based on the Kannada edition of the <i>Ṛgveda-saṃhitā with the Sāyaṇa-bhāṣya</i>, edited and translated by Asthāna Mahāvidvān H. P. Venkata Rao and printed at Śrī Śāradā Press, Mysore, 1949, published by the gracious permission of His Highness Śrī Jayacāmarājendra Wadiyar Bahadur, G.C.B., G.C.S.I., Maharaja of Mysore. The ornate cover reproduced on the first page is from that edition.</p>
+<p>This translation is based on the Kannada edition of the <i>Ṛgveda-saṃhitā with the Sāyaṇa-bhāṣya</i>, edited and translated by Asthāna Mahāvidvān H. P. Venkata Rao and printed at [printer to be supplied], 1949, published by the gracious permission of His Highness Śrī Jayacāmarājendra Wadiyar Bahadur, G.C.B., G.C.S.I., Maharaja of Mysore. The ornate cover reproduced on the first page is from that edition.</p>
 <p>The English translation was prepared with the assistance of Claude, an artificial-intelligence model made by Anthropic, working from scanned pages of the original. Readings that remain uncertain are marked [?] in the text.</p>
 <p><i>[Publisher, ISBN, edition and printing details — to be supplied. Permissions status of the 1949 original and of the portraits — to be confirmed before publication.]</i></p></section>
 <section class="portrait"><h2>Patron of the First Edition</h2>
@@ -209,6 +209,9 @@ def build(vol, mode):
         return f'<h3 id="{rid}">{inner}</h3>'
     body_html = re.sub(r'<(h2|h3)[^>]*>(.*?)</\1>', tag, body_html, flags=re.S)
     suktas = entries
+    import contents_md          # the English contents written into the md (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md): set aside above, its headings are not sūktas
+    csec = contents_md.section(vol)
+    if csec: body_html = resolve_refs(pandoc_html(transform(csec)[0])) + '\n' + body_html
     doc = f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>Ṛgveda-saṃhitā, Volume {vol}</title><link rel="stylesheet" href="style.css"></head><body>
 {front_matter(vol, "Maṇḍala 1 · Sūktas 20–32 · Second Adhyāya of the First Aṣṭaka", entries)}

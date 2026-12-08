@@ -1391,3 +1391,18 @@
 | 567 | ` [as read, doubtful [?]]` → `` | SECOND-PASS Q2: Kannada p.567 ಯಾವ ಋಷಿಯ ಸೂಕ್ತದ ಕೊನೆಯ ಅರ್ಧವೂ ಬಹುದೇವತಾಕವಾಗಿಲ್ಲ agrees (q309) |
 | 567 | `*phiñ* [?])` → `*ghañ*)` | SECOND-PASS Q1: Kannada p.567 ಭಾವಾರ್ಥದಲ್ಲಿ ಘಞ್ ಪ್ರತ್ಯಯ; IAST by sp_sanskrit.py (q310) |
 - 2026-11-27: Rigveda_Samhita_Vol7_Kannada_Text.md: 20 Pratipadārtha words corrected by tools/rv/pratipada_apply.py (one letter, confirmed by the supplied Pada block and the Wikisource Pada); each is a row of data/source_fixes.tsv.
+- 2026-11-28 front matter: the editor's Pīṭhike (source lines 2-224 of vol7/html/rig_7_1.md) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
+- 2026-11-28 (correction): the trailing printer's line 'ಕೆ. ವೆಂಕಟಸುಬ್ಬಯ್ಯ, ಪ್ರಿಂಟರ್…' (not part of the Pīṭhike) removed again from the inserted block.
+- 2026-11-28 (user's scan pre-7.pdf, pages ii–v): page v's mark '<!-- roman v -->' set in the Kannada Pīṭhike before the quotation 'ಅಗ್ನೇರ್ಗಾಯತ್ರ್ಯ…'. Page iii (the table of the numbers of ṛks per metre and two paragraphs) is NOT in the supplied text: the text goes from the end of page ii straight to page iv. Page ii, iv and v are present. Open: the missing page iii has to be added from the scan.
+- 2026-11-28 (user's scan pre-7.pdf): page iii of the Pīṭhike, missing from the supplied text, added from the scan (two independent readings that agree; tools/rv/en_page.py): Kannada after the line 'ವಿಧವಾದ ಛಂದಸ್ಸುಗಳ ಮತ್ತು ಋಕ್ಕುಗಳ …' (tables as HTML like page ii), English as '### Page iii' before '### Page iv (PDF 9)'. In the English: the remark '(the passage breaks off here …)' and the sentence of the opening note saying that folio iii is missing were replaced; '[4253 [?]]' became '4253' (the number is on the scan page). Open: the English of page iii is a first translation, not yet read by a second reader.
+- 2026-11-28 (user: the preface must stand at the very top of the English file, as in the Kannada file): the English Preface section moved, unchanged, to directly under the title line (no line added, lost or changed; checked by script). It had been below the source/page-numbering notes (Vols 1–10) or the status note (Vol 14). Vols 7 and 8: the translator's note said 'placed here between the contents…'; reworded to say it is at the head of the file and where it stands in the book.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (109 entries, 14 sūktas, pp. 1–554); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (108 entries, 14 sūktas, pp. 1–554); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (108 entries, 14 sūktas, pp. 1–554); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 17 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- legacy_to_rk.py: 759 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.

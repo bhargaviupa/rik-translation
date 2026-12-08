@@ -109,3 +109,4 @@
 | w0643 pp. 643-648 | claude-sonnet-5-5 batch API, effort medium | 1 request | in 22242 + cache write 0 + cache read 6181, out 9978 | $0.073 |
 | w0649 pp. 649-654 | claude-sonnet-5-5 batch API, effort medium | 1 request | in 19432 + cache write 0 + cache read 6181, out 8772 | $0.064 |
 | w0655 pp. 655-657 | claude-sonnet-5-5 batch API, effort medium | 1 request | in 8033 + cache write 0 + cache read 6181, out 6050 | $0.039 |
+| front matter (board, abbreviations, contents) | claude-sonnet-5-5 direct | 1 requests | | $0.190 |

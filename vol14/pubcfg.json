@@ -2,9 +2,9 @@
  "vol": 14,
  "range_line": "Maṇḍala 1 · Sūkta 184 – Maṇḍala 2 · Sūkta 23",
  "adhyaya_line": "Fifth and Sixth Adhyāyas of the Second Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>Śrī Vināyak Printing Works, Mysore",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied]",
  "year": "",
- "press": "Śrī Vināyak Printing Works, Mysore",
+ "press": "",
  "kannada_md": "vol14/Rigveda_Samhita_Vol14_Kannada_Text.md",
  "out": "vol14_full",
  "kannada_only": true,
@@ -18,5 +18,7 @@
    "",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "english_md": "vol14/Rigveda_Samhita_Vol14_English_Translation.md",
+ "press_original": "Śrī Vināyak Printing Works, Mysore"
 }

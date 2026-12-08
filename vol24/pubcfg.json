@@ -2,13 +2,13 @@
  "vol": 24,
  "range_line": "Maṇḍala 8 · Sūktas 21–67",
  "adhyaya_line": "Second, Third and Fourth Adhyāyas of the Sixth Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied]",
  "year": "",
  "press": "",
  "kannada_md": "vol24/Rigveda_Samhita_Vol24_Kannada_Text.md",
  "out": "vol24_full",
  "kannada_only": true,
- "_note": "Kannada book only (publish/pubcfg_kan.py from publish/kan_titles.tsv: scope: vol24/STATUS.md; no colophon in the Kannada file). The English book of this volume has no print build yet.",
+ "_note": "Kannada book only (publish/pubcfg_kan.py from publish/kan_titles.tsv: scope: vol24/STATUS.md; no colophon in the Kannada file). English book: build_all.py / volbook.py N eng (english_md added Nov 29 2026).",
  "supplied_md": "vol24/html/rig_24.md",
  "contents": {
   "start": "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ",
@@ -18,5 +18,6 @@
    "ಋಗ್ವೇದಸಂಹಿತೆಯ ಇಪ್ಪತ್ತನಾಲ್ಕನೆಯ ಭಾಗದ",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "english_md": "vol24/Rigveda_Samhita_Vol24_English_Translation.md"
 }

@@ -2,7 +2,7 @@
 
 ## Preface (Pīṭhike)
 
-In this part of the Ṛgveda-saṃhitā the sūktas of the sixth maṇḍala are completed, and the explanation of nineteen sūktas of the seventh maṇḍala is given. The seer of the sixth maṇḍala is Bharadvāja, and the seer of the seventh is Vasiṣṭha. Of these two seers, there are many grounds for saying that Bharadvāja lived hundreds of years before the seer Vasiṣṭha, and that Vasiṣṭha and Viśvāmitra were contemporaries. That Bharadvāja was the priest of a king named Divodāsa is indicated in such places as the Pañcaviṃśa Brāhmaṇa 15-3-7; Ṛgveda-saṃhitā 1-116-88**NOTE**; 6-16-5; 6-31-4. The son of this Divodāsa was one named Pijavana. Vasiṣṭha was the priest of Sudāsa, who was his son or of his line. Viśvāmitra, too, was for a time the priest of this Sudāsa. Therefore it can be said beyond dispute that Bharadvāja was much earlier than Vasiṣṭha and Viśvāmitra.
+In this part of the Ṛgveda-saṃhitā the sūktas of the sixth maṇḍala are completed, and the explanation of nineteen sūktas of the seventh maṇḍala is given. The seer of the sixth maṇḍala is Bharadvāja, and the seer of the seventh is Vasiṣṭha. Of these two seers, there are many grounds for saying that Bharadvāja lived hundreds of years before the seer Vasiṣṭha, and that Vasiṣṭha and Viśvāmitra were contemporaries. That Bharadvāja was the priest of a king named Divodāsa is indicated in such places as the Pañcaviṃśa Brāhmaṇa 15-3-7; Ṛgveda-saṃhitā 1-116-88; 6-16-5; 6-31-4. The son of this Divodāsa was one named Pijavana. Vasiṣṭha was the priest of Sudāsa, who was his son or of his line. Viśvāmitra, too, was for a time the priest of this Sudāsa. Therefore it can be said beyond dispute that Bharadvāja was much earlier than Vasiṣṭha and Viśvāmitra.
 
 In the last sūkta of the sixth maṇḍala there is a description of war and of the weapons and other equipment used in war. Among these weapons, bows and arrows are the chief. There is a description of what the bows were like, in what manner the arrows were made, and how they were used. From some mantras it becomes known that there was a custom of dipping the arrows in a poison prepared from the juice of a certain kind of herb and then discharging them. But it appears that such poisoned arrows were used only by the Dasyus, the former inhabitants of this country, who were the enemies of the Āryan people. It is a matter known to all that even now, in many countries, uncivilised forest-dwellers still follow this very practice. To obtain protection from such arrows, there are many descriptions of men fighting seated in chariots, wearing armours made of metal. Moreover, since in that time the king, the lord of the country, himself fought the enemies on the field of battle together with his army, a whole body of soldiers as bodyguards was always near the king for his protection. These were called Rathagopas. In wars there was the use of horses, chariots, warriors and the like, but the use of elephants and of swords is nowhere mentioned.
 
@@ -12,7 +12,7 @@ Although the seer Vasiṣṭha helped Sudāsa in many ways as his priest, it bec
 
 वसिष्ठो हतपुत्रोऽकामयत विंदेय प्रजामभि सौदासान्भवेयमिति स एतमेकस्मान्नपंचाशमपश्यत्तमाहरत्तेनायजत ततो वै सोऽविंदत प्रजामभि सौदासानभवत् || (*vasiṣṭho hataputro 'kāmayata viṃdeya prajāmabhi saudāsānbhaveyamiti sa etamekasmānnapaṃcāśamapaśyattamāharattenāyajata tato vai so 'viṃdata prajāmabhi saudāsānabhavat ‖*)
 
-(Tai. Saṃ. 7-4-7-1**NOTE**)
+(Tai. Saṃ. 7-4-7-1)
 
 This is what is stated. That is, when his sons had been killed by the Saudāsas (the sons of Sudāsa), Vasiṣṭha wished that offspring might be born to him again and that with the help of those sons he might conquer the Saudāsas; he realised (as seer) the mantra beginning एकस्मान्न पंचाशं (*ekasmānna paṃcāśaṃ*) and by its power performed the sacrifice. As its result sons were born to him, and with the help of those sons he conquered the sons of Sudāsa. So it stands.
 
@@ -28,18 +28,243 @@ Translator:
 H. P. Venkata Rao,
 Court Mahāvidvān.
 
+## Table of Contents
+
+### The Seventh Adhyāya in the Fourth Aṣṭaka.
+
+### Sūktas of the Sixth Maṇḍala.
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಇಂದ್ರಂ ವೋ ನರಃ⟧** — p. 1
+
+Introduction to the sūkta: the seer, deity and metres, the application (viniyoga), etc. — p. 2
+
+**30 — The thirtieth sūkta, beginning ⟦ಭೂಯ ಇದ್ವಾವೃಧೇ⟧** — p. 11
+
+Explanation of the particles ⟦ನೂ ಚಿತ್⟧, etc. — p. 15
+
+**31 — The thirty-first sūkta, beginning ⟦ಅಭೂರೇಕಃ⟧** — p. 19
+
+**32 — The thirty-second sūkta, beginning ⟦ಅಪೂರ್ವಾ ಪುರುತಮಾನಿ⟧** — p. 25
+
+**33 — The thirty-third sūkta, beginning ⟦ಯ ಓಜಿಷ್ಠ ಇಂದ್ರ⟧** — p. 31
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಸಂ ಚ ತ್ವೇ ಜಗ್ಮುಃ⟧** — p. 38
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಕದಾ ಭುವನ್⟧** — p. 45
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಸತ್ರಾ ಮದಾಸಃ⟧** — p. 51
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಅರ್ವಾಗ್ರಥಂ⟧** — p. 58
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಅಪಾದಿತ ಉದು⟧** — p. 65
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಮಂದ್ರಸ್ಯ ಕನೇಃ⟧** — p. 72
+
+**40 — The fortieth sūkta, beginning ⟦ಇಂದ್ರ ಪಿಬ ತುಭ್ಯಂ⟧** — p. 78
+
+**41 — The forty-first sūkta, beginning ⟦ಅಹೇಳಮಾನ ಉಪ ಯಾಹಿ⟧** — p. 86
+
+**42 — The forty-second sūkta, beginning ⟦ಪ್ರತ್ಯಸ್ಮೈ ಪಿಪೀಪತೇ⟧** — p. 92
+
+**43 — The forty-third sūkta, beginning ⟦ಯಸ್ಯ ತ್ಯಚ್ಛಂಬರಂ⟧** — p. 97
+
+**44 — The forty-fourth sūkta, beginning ⟦ಯೋ ರಯಿವಃ⟧** — p. 102
+
+**45 — The forty-fifth sūkta, beginning ⟦ಯ ಆನಯತ್⟧** — p. 132
+
+**46 — The forty-sixth sūkta, beginning ⟦ತ್ವಾಮಿದ್ದಿ ಹವಾಮಹೇ⟧** — p. 163
+
+**47 — The forty-seventh sūkta, beginning ⟦ಸ್ವಾದುಷ್ಕಿಲಾಯಂ⟧** — p. 180
+
+Discussion of whether the deities have hands and other limbs, form, etc., as human beings have; Yāska's explanation and opinions. — p. 191
+
+Yāska's explanation of the word ⟦ಚೋಷ್ಕೂ ಯತೇ⟧, etc. — p. 206
+
+Discussion of the statement that Indra can assume many forms; citation of Vedic passages, etc. — p. 209
+
+Yāska's Nirukta on the Ṛk ⟦ವನಸ್ಪತೇ ವೀಡ್ವಂಗಃ⟧. — p. 219
+
+Explanation of the meaning of the word ⟦ದುಂದುಭಿ⟧. — p. 223
+
+### Here ends the Seventh Adhyāya in the Fourth Aṣṭaka.
+
+### The Eighth Adhyāya.
+
+**48 — The forty-eighth sūkta, beginning ⟦ಯಜ್ಞಾಯಜ್ಞಾ ವಃ⟧** — p. 227
+
+The application (viniyoga) of the sūkta, etc. — p. 228
+
+The explanation given in the Aitareya Brāhmaṇa concerning the Ṛk ⟦ಯಜ್ಞಾಯಜ್ಞಾ ವಃ⟧. — p. 231
+
+**49 — The forty-ninth sūkta, beginning ⟦ಸ್ತುಷೇ ಜನಂ ಸುವ್ರತಂ⟧** — p. 255
+
+The special application (viniyoga) of the Ṛk ⟦ಪಾವೀರವೀ ಕನ್ಯಾ⟧. — p. 265
+
+**50 — The fiftieth sūkta, beginning ⟦ಹುವೇ ವೋ ದೇವೀಂ⟧** — p. 276
+
+Yāska's Nirukta on the Ṛk ⟦ಮಿಮ್ಯಕ್ಷ ಯೇಷು ರೋದಸೀ⟧. — p. 283
+
+**51 — The fifty-first sūkta, beginning ⟦ಉದು ತ್ಯಚ್ಚಕ್ಷುಃ⟧** — p. 295
+
+**52 — The fifty-second sūkta, beginning ⟦ನ ತದ್ದಿವಾ ನ ಪೃಥಿವ್ಯಾ⟧** — p. 315
+
+**53 — The fifty-third sūkta, beginning ⟦ವಯಮು ತ್ವಾ ಪಥಸ್ಪತೇ⟧** — p. 335
+
+**54 — The fifty-fourth sūkta, beginning ⟦ಸಂ ಪೂಷನ್ನಿದುಷಾ⟧** — p. 344
+
+**55 — The fifty-fifth sūkta, beginning ⟦ಏಹಿ ವಾಂ ವಿಮುಚಃ⟧** — p. 354
+
+Explanation of the word ⟦ಆಘೃಣೇ⟧. — p. 356
+
+**56 — The fifty-sixth sūkta, beginning ⟦ಯ ಏನಮಾದಿದೇಶತಿ⟧** — p. 360
+
+**57 — The fifty-seventh sūkta, beginning ⟦ಇಂದ್ರಾ ನು ಪೂಷಣಾ⟧** — p. 367
+
+**58 — The fifty-eighth sūkta, beginning ⟦ಶುಕ್ರಂ ತೇ ಅನ್ಯತ್⟧** — p. 372
+
+Explanation of the Ṛk ⟦ಶುಕ್ರಂ ತೇ⟧. — p. 375
+
+**59 — The fifty-ninth sūkta, beginning ⟦ಪ್ರ ನು ವೋಚ⟧** — p. 379
+
+Explanation and exposition of the word ⟦ಜೋಷವಾಕಂ⟧, etc. — p. 383
+
+**60 — The sixtieth sūkta, beginning ⟦ಶ್ನಥದ್ವೃತ್ರಂ⟧** — p. 391
+
+**61 — The sixty-first sūkta, beginning ⟦ಇಯಮದದಾತ್⟧** — p. 498
+
+Explanation of the Ṛk ⟦ಇಯಂ ಶುಷ್ಮೇಭಿಃ⟧. — p. 411
+
+### Here ends the Eighth Adhyāya in the Fourth Aṣṭaka.
+
+### The First Adhyāya in the Fifth Aṣṭaka.
+
+**62 — The sixty-second sūkta, beginning ⟦ಸ್ತುಷೇ ನರಾ ದಿವಃ⟧** — p. 425
+
+**63 — The sixty-third sūkta, beginning ⟦ಕ್ವ ತ್ಯಾ ವಲ್ಲೂ⟧** — p. 440
+
+**64 — The sixty-fourth sūkta, beginning ⟦ಉದು ಶ್ರಿಯ ಉಷಸಃ⟧** — p. 453
+
+**65 — The sixty-fifth sūkta, beginning ⟦ಏಷಾ ಸ್ಯಾ ನಃ⟧** — p. 460
+
+**66 — The sixty-sixth sūkta, beginning ⟦ವಪುರ್ನು ತಶ್ಚಿ ಕಿತುಷೇ⟧** — p. 468
+
+**67 — The sixty-seventh sūkta, beginning ⟦ವಿತ್ವೇಷಾಂ ವಃ ಸತಾಂ⟧** — p. 482
+
+**68 — The sixty-eighth sūkta, beginning ⟦ಶ್ರುಷ್ಟೀ ವಾಂ ಯಜ್ಞಃ⟧** — p. 497
+
+**69 — The sixty-ninth sūkta, beginning ⟦ಸಂ ವಾಂ ಕರ್ಮಣಾ⟧** — p. 511
+
+**70 — The seventieth sūkta, beginning ⟦ಘೃತವತೀ ಭುವನಾನಾಂ⟧** — p. 521
+
+**71 — The seventy-first sūkta, beginning ⟦ಉದು ಷ್ಯ ದೇವಃ⟧** — p. 530
+
+**72 — The seventy-second sūkta, beginning ⟦ಇಂದ್ರಾಸೋಮಾ ಮಹಿ⟧** — p. 539
+
+**73 — The seventy-third sūkta, beginning ⟦ಯೋ ಅದ್ರಿಭಿತ್⟧** — p. 545
+
+**74 — The seventy-fourth sūkta, beginning ⟦ಸೋಮಾರುದ್ರಾ ಧಾರಯೇಥಾಂ⟧** — p. 549
+
+**75 — The seventy-fifth sūkta, beginning ⟦ಜೀಮೂತಸ್ಯೇವ ಭವತಿ⟧** — p. 555
+
+Explanation of the word for the bow, etc. — p. 560
+
+Description of the armour and the bowstring (⟦ಜ್ಯಾ⟧), etc. — p. 562
+
+Yāska's Nirukta on the Ṛk ⟦ವಕ್ಷ್ಯಂತೀವೇದಾ⟧. — p. 563
+
+Explanation of the Ṛk ⟦ತೇ ಆಚರಂತೀ⟧ (⟦ಆರ್ತ್ನೀ⟧). — p. 565
+
+Explanation of the meaning of the word ⟦ಇಷುಧಿ⟧; explanation of the Ṛk ⟦ಬಹ್ವೀನಾಂ ಪಿತಾ⟧. — p. 568
+
+Description of the charioteer and the reins; explanation of the Ṛk ⟦ರಥೇ ತಿಷ್ಠನ್⟧. — p. 571
+
+Description of the chariot's guard (as printed: ⟦ರಥಗೋಪರನಿವರಣೆ⟧); explanation of the Ṛk ⟦ಸ್ವಾದುಷಂಸದಃ⟧. — p. 576
+
+Praise of the arrow; explanation of the Ṛk ⟦ಸುಪರ್ಣಂ ವಸ್ತ್ರೇ⟧. — p. 580
+
+Description of the whip (⟦ಕಶಾ⟧, or ⟦ಅಶ್ವಾಜನಿ⟧); explanation of the Ṛk ⟦ಆ ಜಘಂತಿ⟧. — p. 583
+
+Description of the hand-guard (⟦ಹಸ್ತಘ್ನ⟧); explanation of the Ṛk ⟦ಅಹಿರಿವ ಭೋಗೈಃ⟧. — p. 586
+
+### Here ends the Sixth Maṇḍala.
+
+### The Seventh Maṇḍala.
+
+Introduction to the Seventh Maṇḍala. — p. 595
+
+A short account of the seer Vasiṣṭha. — p. 596
+
+The origin of the seer Vasiṣṭha and his greatness. — p. 596
+
+Vasiṣṭha and Sudās. — p. 606
+
+Vasiṣṭha and Viśvāmitra. — p. 609
+
+**1 — The first sūkta, beginning ⟦ಅಗ್ನಿಂ ನರೋ ದೀಧಿತಿಂ⟧** — p. 616
+
+The application (viniyoga) of the sūkta, the seer, deity and metres, etc. — p. 617
+
+Explanation and exposition of the meaning of the word ⟦ಅಥರ್ಯುಂ⟧. — p. 619
+
+### Here ends the First Adhyāya in the Fifth Aṣṭaka.
+
+### The Second Adhyāya.
+
+Introduction to the Āprī-sūktas. — p. 648
+
+**2 — The second sūkta, beginning ⟦ಜುಷಸ್ವ ನಃ⟧** — p. 653
+
+Explanation of the Ṛk ⟦ನರಾಶಂಸಸ್ಯ ಮಹಿಮಾನಂ⟧. — p. 656
+
+**3 — The third sūkta, beginning ⟦ಅಗ್ನಿಂವೋ ದೇವಂ⟧** — p. 667
+
+**4 — The fourth sūkta, beginning ⟦ಪ್ರ ವಃ ಶುಕ್ರಾಯ⟧** — p. 679
+
+Discussion of the meaning of the word ⟦ಅಪತ್ಯ⟧ and its explanation; explanation of the Ṛk ⟦ಪರಿಷದ್ಯಂ⟧, etc. — p. 688
+
+Yāska's Nirukta on the Ṛk ⟦ನಹಿ ಗ್ರಭಾಯ⟧. — p. 692
+
+**5 — The fifth sūkta, beginning ⟦ಪ್ರಾಗ್ನಯೇ ತವಸೇ⟧** — p. 695
+
+**6 — The sixth sūkta, beginning ⟦ಪ್ರ ಸಮ್ರಾಜಃ⟧** — p. 705
+
+**7 — The seventh sūkta, beginning ⟦ಪ್ರ ವೋ ದೇವಂ⟧** — p. 714
+
+**8 — The eighth sūkta, beginning ⟦ಇಂಧೇ ರಾಜಾ⟧** — p. 723
+
+**9 — The ninth sūkta, beginning ⟦ಅಬೋಧಿ ಜಾರಃ⟧** — p. 731
+
+**10 — The tenth sūkta, beginning ⟦ಉಷೋ ನ ಜಾರಃ⟧** — p. 739
+
+**11 — The eleventh sūkta, beginning ⟦ಮಹಾ ಅಸ್ಯಧ್ವರಸ್ಯ⟧** — p. 746
+
+**12 — The twelfth sūkta, beginning ⟦ಅಗನ್ಮ ಮಹಾ ನಮಸಾ⟧** — p. 752
+
+**13 — The thirteenth sūkta, beginning ⟦ಪ್ರಾಗ್ನಯೇ ವಿಶ್ವಶುಚೇ⟧** — p. 756
+
+**14 — The fourteenth sūkta, beginning ⟦ಸಮಿಧಾ ಜಾತವೇದಸೇ—⟧** — p. 759
+
+**15 — The fifteenth sūkta, beginning ⟦ಉಪಸದ್ಯಾಯ⟧** — p. 763
+
+**16 — The sixteenth sūkta, beginning ⟦ಏನಾ ವೋ ಅಗ್ನಿಂ⟧** — p. 777
+
+The meaning and use of the word ⟦ಏನಾ⟧. — p. 779
+
+**17 — The seventeenth sūkta, beginning ⟦ಅಗ್ನೇ ಭವ ಸುಷಮಿಧಾ⟧** — p. 791
+
+**18 — The eighteenth sūkta, beginning ⟦ತ್ವೇ ಹ ಯತ್ಪಿತರಃ⟧** — p. 797
+
+**19 — The nineteenth sūkta, beginning ⟦ಯಸ್ತಿಗ್ಮಶೃಂಗಃ⟧** — p. 828
+
+---
+
 ### Printed p. 1
-**Title page**
-Om. Śrī. Salutation to Śrī Gaṇādhipati.
-नागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*nāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) **GLOSS**
-यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) **GLOSS**
-वेदः शिवः शिवो वेदो वेदाध्याया सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyā sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*) **GLOSS**
-The Ṛgveda-saṃhitā with the Bhāṣya of Sāyaṇa (with a Kannada translation of the meaning and explanation). Volume 21.
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 21.
 Fourth Aṣṭaka, Seventh Adhyāya.
 The Seventh Adhyāya in the Fourth Aṣṭaka; the Twenty-ninth Sūkta of the Sixth Maṇḍala.
 
 **Preface**
-This volume of the Ṛgveda-saṃhitā contains four adhyāyas in all: the 7th and 8th adhyāyas of the fourth aṣṭaka and the 1st and 2nd adhyāyas of the fifth aṣṭaka. That is, it takes in the sūktas 29-35 (47) of the sixth maṇḍala **NOTE**, and the sūktas 1-19 of the seventh maṇḍala (66 sūktas in all). Of these, the seventh adhyāya of the fourth aṣṭaka, which begins first (19 sūktas), is wholly devoted to the deity Indra. All the matter concerning Indra we have set out at length in pages 569-582 of the 5th volume and pages 631-683 of the 16th volume of the Ṛgveda-saṃhitā, and besides this we have explained, according to the occasion, the passages concerning Indra that come here and there in other volumes, 
+This volume of the Ṛgveda-saṃhitā contains four adhyāyas in all: the 7th and 8th adhyāyas of the fourth aṣṭaka and the 1st and 2nd adhyāyas of the fifth aṣṭaka. That is, it takes in the sūktas 29-35 (47) of the sixth maṇḍala, and the sūktas 1-19 of the seventh maṇḍala (66 sūktas in all). Of these, the seventh adhyāya of the fourth aṣṭaka, which begins first (19 sūktas), is wholly devoted to the deity Indra. All the matter concerning Indra we have set out at length in pages 569-582 of the 5th volume and pages 631-683 of the 16th volume of the Ṛgveda-saṃhitā, and besides this we have explained, according to the occasion, the passages concerning Indra that come here and there in other volumes, 
 
 ### Printed p. 2
 fully and at length. Therefore in this adhyāya the matters said before will be left out and only new matters will be described. That is, the Ṛks will be explained with the meaning of the words and the purport, and special topics will be added only in the places where they are needed.
@@ -551,7 +776,6 @@ I now glorify his vast and Asura-destroying (vigour) : those exploits that he ha
 > अ॒द्या चि॒न्नू चि॒त्तदपो॑ न॒दीनां॒ यदा॑भ्यो॒ अर॑दो गा॒तुमिं॑द्र ।  
 > नि पर्व॑ता अद्म॒सदो॒ न से॑दु॒स्त्वया॑ दृ॒ळ्हानि॑ सुक्रतो॒ रजां॑सि॥
 
-**NOTE**
 
 ### Printed p. 14
 
@@ -741,12 +965,12 @@ The thirty-first sūkta
 
 ##### Gist of the bhāṣya
 
-Sāyaṇa says: the sūkta of five Ṛks beginning अभूरेक (*abhūreka*) is the eighth sūkta, with Suhotra of the Bharadvāja family as its seer. The penultimate Ṛk is Śakvarī and the remaining three are Triṣṭubh. The deity is Indra. The Anukramaṇī says: अभूरेकः सुहोत्रस्तु चतुर्थी शक्वरी (*abhūrekaḥ suhotrastu caturthī śakvarī*). In the niṣkevalya of the Mahāvrata the eight sūktas beginning with this one are to be recited; likewise the fifth Āraṇyaka says: अभूरेको रयिपते रयाणामित्यष्टौ सूक्तानि (*abhūreko rayipate rayāṇāmityaṣṭau sūktāni*) (Ai. Ā. 5-2-2). On the sixth day of the Pṛṣṭha rite this sūkta is the one with the nivid in the niṣkevalya. It is stated in the sūtra: एंद्र याहुप नः प्र घा न्वस्याभूरेक इति निष्केवल्यं । (*eṃdra yāhupa naḥ pra ghā nvasyābhūreka iti niṣkevalyaṃ |*) (Ā. 60) **NOTE**. In the Viśvajit, in the Acchāvāka's śastra at the midday pressing, this is to be recited as the Sāmasūkta. It is stated in the sūtra: अभूरेको रयिपते रयाणामिति सामसूक्तानि (*abhūreko rayipate rayāṇāmiti sāmasūktāni*) (Ā. 8-7).
+Sāyaṇa says: the sūkta of five Ṛks beginning अभूरेक (*abhūreka*) is the eighth sūkta, with Suhotra of the Bharadvāja family as its seer. The penultimate Ṛk is Śakvarī and the remaining three are Triṣṭubh. The deity is Indra. The Anukramaṇī says: अभूरेकः सुहोत्रस्तु चतुर्थी शक्वरी (*abhūrekaḥ suhotrastu caturthī śakvarī*). In the niṣkevalya of the Mahāvrata the eight sūktas beginning with this one are to be recited; likewise the fifth Āraṇyaka says: अभूरेको रयिपते रयाणामित्यष्टौ सूक्तानि (*abhūreko rayipate rayāṇāmityaṣṭau sūktāni*) (Ai. Ā. 5-2-2). On the sixth day of the Pṛṣṭha rite this sūkta is the one with the nivid in the niṣkevalya. It is stated in the sūtra: एंद्र याहुप नः प्र घा न्वस्याभूरेक इति निष्केवल्यं । (*eṃdra yāhupa naḥ pra ghā nvasyābhūreka iti niṣkevalyaṃ |*) (Ā. 60). In the Viśvajit, in the Acchāvāka's śastra at the midday pressing, this is to be recited as the Sāmasūkta. It is stated in the sūtra: अभूरेको रयिपते रयाणामिति सामसूक्तानि (*abhūreko rayipate rayāṇāmiti sāmasūktāni*) (Ā. 8-7).
 
 Translation (Anuvāda): This sūkta "Abhūr ekaḥ" is the eighth sūkta in the third anuvāka. In it there are five Ṛks. The seer of this sūkta is a person named Suhotra of the Bharadvāja gotra; Indra is the deity; the Ṛk before the last, that is, the fourth Ṛk of this sūkta, is in the Śakvarī metre; the remaining four Ṛks are in the Triṣṭup metre. In the Anukramaṇī it is said: अभूरेकः सुहोत्रस्तु चतुर्थी शक्वरी (*abhūrekaḥ suhotrastu caturthī śakvarī*). In the rite called Mahāvrata, the use of the eight sūktas from this sūkta onward, for the niṣkevalya-śastra mantras, is indicated in the fifth Āraṇyaka of the Aitareya Āraṇyaka by the sentence अभूरेको रयिपते रयाणामित्यष्टौ सूक्तानि (*abhūreko rayipate rayāṇāmityaṣṭau sūktāni*) (Ai. Ā. 5-2-2). On the sixth day of the Pṛṣṭha sacrifice also, this sūkta is to be recited, inserted among the niṣkevalya-śastra mantras as a nivid-bearing sūkta; this is set forth by the sūtra of the Āśvalāyana Śrauta-sūtra, ऐंद्र या ह्युप नः प्र घान्वस्याभूरेक इति निष्केवल्यं (*aiṃdra yā hyupa naḥ pra ghānvasyābhūreka iti niṣkevalyaṃ*) (Ā. 8-1). In the Viśvajit rite also, at the time of the midday pressing, in the śastra-mantras recited by the priest called Acchāvāka, this sūkta is to be recited as a Sāmasūkta; this is set forth by the sūtra of the Āśvalāyana Śrauta-sūtra, अभूरेको रयिपते रयाणामिति सामसूक्तानि (*abhūreko rayipate rayāṇāmiti sāmasūktāni*) (Ā. 8-7).
 
 ### Printed p. 19
-Sūkta 31. Maṇḍala 6. Anuvāka 3. Sūkta 31. Aṣṭaka 4. Adhyāya 6 **NOTE**. Varga 3. Number of Ṛks in the sūkta: 5. Seer: Suhotra. Deity: Indra. Metre: 1, 3, 5 Triṣṭup; 4 Śakvarī **NOTE**.
+Sūkta 31. Maṇḍala 6. Anuvāka 3. Sūkta 31. Aṣṭaka 4. Adhyāya 6. Varga 3. Number of Ṛks in the sūkta: 5. Seer: Suhotra. Deity: Indra. Metre: 1, 3, 5 Triṣṭup; 4 Śakvarī **NOTE**.
 
 #### Ṛk 1
 
@@ -1318,7 +1542,7 @@ The sūkta of five Ṛks beginning य ओजिष्ठः (*ya ojiṣṭhaḥ
 
 Anuvāda: This sūkta, beginning with य ओजिष्ठः (*ya ojiṣṭhaḥ*), is the tenth sūkta in the third anuvāka. It has five Ṛks. The seer of this sūkta is Śunahotra, born in the Bhāradvāja lineage; the metre is Triṣṭup. In the Anukramaṇī it is said: य ओ जिष्ठः शुनहोत्रस्तु (*ya o jiṣṭhaḥ śunahotrastu*). In the rite called Mahāvrata this sūkta is applied to the Niṣkevalya-śastra mantras.
 
-Sūkta 33. Maṇḍala 6. Anuvāka 3. Sūkta 23 **NOTE**. Aṣṭaka 4. Adhyāya 7. Varga 5. Number of Ṛks in the sūkta: 5. Seer: Śunahotra. Deity: Indra. Metre: Triṣṭup.
+Sūkta 33. Maṇḍala 6. Anuvāka 3. Sūkta 23. Aṣṭaka 4. Adhyāya 7. Varga 5. Number of Ṛks in the sūkta: 5. Seer: Śunahotra. Deity: Indra. Metre: Triṣṭup.
 
 ### Printed p. 32
 
@@ -2212,7 +2436,6 @@ O Indra, turn the enemies who are present at this time of the sacrifice in anoth
 Direct him who is actually our adversary into a different (course): mighty Indra, you are a hero, the destroyer (of enemies). therefore are you glorified : never may I desist from the praise of the giver of pure (gifts): satisfy ; sage Indra, the Angirasas with food.
 
 ## Sūkta 36 (Maṇḍala 6)
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -3887,7 +4110,6 @@ Drink, Indra. with that well-formed and expanded tongue wherewith you ever quaff
 
 #### Ṛk 3
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -4510,7 +4732,7 @@ Aṣṭaka—4. Adhyāya—7. Varga—16, 17, 18, 19, 20.
 Number of Ṛks in the Sūkta—24.
 Ṛṣi—शंयुर्बार्हस्पत्यः (*śaṃyurbārhaspatyaḥ*).
 Devatā—इंद्रः (*iṃdraḥ*).
-Chandas—Ṛks 1-6 Ānuṣṭubha; 7, 9 Virāj; 8 Virāj or Triṣṭubh; Ṛks **NOTE** Triṣṭubh.
+Chandas—Ṛks 1-6 Ānuṣṭubha; 7, 9 Virāj; 8 Virāj or Triṣṭubh; Ṛks Triṣṭubh.
 
 ### Printed p. 103
 
@@ -5041,7 +5263,6 @@ O wealthy Indra, we are ready for your service alone, you who grant desires. O I
 Indra, possessor of affluence, we have recourse to you, the bountiful lord of steeds, be not unfavourable to us: no other kinsman is beheld (by us) amongst men: why else have they called you the bestower of wealth?
 
 #### Ṛk 11
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -5095,7 +5316,7 @@ O Indra, showerer of desires, do not give us up to the harming enemy. Do not let
 ##### English translation
 Give us not up, showerer (of benefits), to the obstructor (of our rites) : relying upon the friendship of you, lord of riches, may we be unharmed : many are the hindrances (opposed) to you amongst men: slay those who make no libations, root out those who present no offering.
 
-#### Ṛk 12 **NOTE**
+#### Ṛk 12
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -7188,7 +7409,7 @@ May our most elevating praise be near, Indra, to you, and urge us to (the acquir
 
 ##### Gist of the bhāṣya
 
-Bṛbu is the name of the carpenter of the Paṇis. Bharadvāja, having obtained wealth from him, extolled his gift with this triplet. This is also recalled by Manu: भरद्वाजः क्षुधार्तस्तु सपुत्रो विजने वने । बर्हीर्गाः प्रतिजग्राह बृबोस्तक्ष्णो महायशाः ॥ (*bharadvājaḥ kṣudhārtastu saputro vijane vane | barhīrgāḥ pratijagrāha bṛbostakṣṇo mahāyaśāḥ ‖*) (Ma 10-107) **GLOSS** **NOTE** The Paṇis are so called from trading (पणनात् (*paṇanāt*)): they are merchants, or else asuras of this name. Of them Bṛbu the carpenter has taken his stand (स्थलेऽध्यस्थात् (*sthale 'dhyasthāt*)) on the loftiest (वर्षिष्टे (*varṣiṣṭe*)) place, one raised up like a head (मूर्धन् (*mūrdhan*)). He is गांग्यः (*gāṃgyaḥ*), born on the high bank of the Gaṅgā, and, like a कक्षॆ (*kakṣè*), he is broad (उरुः (*uruḥ*)), spread wide. The meaning is: though low by birth, by being a giver he becomes the best everywhere.
+Bṛbu is the name of the carpenter of the Paṇis. Bharadvāja, having obtained wealth from him, extolled his gift with this triplet. This is also recalled by Manu: भरद्वाजः क्षुधार्तस्तु सपुत्रो विजने वने । बर्हीर्गाः प्रतिजग्राह बृबोस्तक्ष्णो महायशाः ॥ (*bharadvājaḥ kṣudhārtastu saputro vijane vane | barhīrgāḥ pratijagrāha bṛbostakṣṇo mahāyaśāḥ ‖*) (Ma 10-107) **GLOSS** The Paṇis are so called from trading (पणनात् (*paṇanāt*)): they are merchants, or else asuras of this name. Of them Bṛbu the carpenter has taken his stand (स्थलेऽध्यस्थात् (*sthale 'dhyasthāt*)) on the loftiest (वर्षिष्टे (*varṣiṣṭe*)) place, one raised up like a head (मूर्धन् (*mūrdhan*)). He is गांग्यः (*gāṃgyaḥ*), born on the high bank of the Gaṅgā, and, like a कक्षॆ (*kakṣè*), he is broad (उरुः (*uruḥ*)), spread wide. The meaning is: though low by birth, by being a giver he becomes the best everywhere.
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -7449,7 +7670,7 @@ Wonderful wielder of the thunderbolt, Indra, the lord of clouds, mighty in resol
 
 ##### Gist of the bhāṣya
 
-In the Mahāvrata, in the niṣkevalya, the remainder of the sūkta beginning with यः सत्राहा (*yaḥ satrāhā*) is to be recited. For it is laid down: यः सत्राहा विचर्षणिरिति शेषोऽयं ते अस्तु हर्यत इति सूक्ते । (*yaḥ satrāhā vicarṣaṇiriti śeṣo 'yaṃ te astu haryata iti sūkte |*) (Ai. Ā. 5-2-4) **GLOSS** On the Cāturviṃśika day, at the midday pressing, the pragātha यः सत्राहेति (*yaḥ satrāheti*) is an optional anurūpa. And it is laid down in the sūtra: यः सत्राहा विचर्षणः स्वादोरित्था विषूवतः । (*yaḥ satrāhā vicarṣaṇaḥ svādoritthā viṣūvataḥ |*) (Ā. 7-4) **GLOSS** **NOTE** The Indra who is the slayer (सत्राहा (*satrāhā*)) of mighty enemies and the all-seer (विचर्षणिः (*vicarṣaṇiḥ*), he who sees everything in particular): that Indra we call (हूमहे (*hūmahe*)), summoning him with words of praise. The latter half is in the direct address. O thousand-organed one (सहस्रमुष्क (*sahasramuṣka*), with a thousand members), whatever woman Indra met, in his eagerness for enjoyment
+In the Mahāvrata, in the niṣkevalya, the remainder of the sūkta beginning with यः सत्राहा (*yaḥ satrāhā*) is to be recited. For it is laid down: यः सत्राहा विचर्षणिरिति शेषोऽयं ते अस्तु हर्यत इति सूक्ते । (*yaḥ satrāhā vicarṣaṇiriti śeṣo 'yaṃ te astu haryata iti sūkte |*) (Ai. Ā. 5-2-4) **GLOSS** On the Cāturviṃśika day, at the midday pressing, the pragātha यः सत्राहेति (*yaḥ satrāheti*) is an optional anurūpa. And it is laid down in the sūtra: यः सत्राहा विचर्षणः स्वादोरित्था विषूवतः । (*yaḥ satrāhā vicarṣaṇaḥ svādoritthā viṣūvataḥ |*) (Ā. 7-4) **GLOSS** The Indra who is the slayer (सत्राहा (*satrāhā*)) of mighty enemies and the all-seer (विचर्षणिः (*vicarṣaṇiḥ*), he who sees everything in particular): that Indra we call (हूमहे (*hūmahe*)), summoning him with words of praise. The latter half is in the direct address. O thousand-organed one (सहस्रमुष्क (*sahasramuṣka*), with a thousand members), whatever woman Indra met, in his eagerness for enjoyment
 
 ### Printed p. 167
 
@@ -8072,11 +8293,11 @@ Rushing rapidly like rivers in their downward course, and although neighing loud
 
 ##### Gist of the bhāṣya
 
-The fourth sūkta, beginning स्वादुः (*svāduḥ*), has thirty-one Ṛks; its seer is Garga, son of Bharadvāja. The Ṛk प्रस्तोक इन्नु (*prastoka innu*) is in the triṣṭubh metre, दशाश्वान् (*daśāśvān*) in anuṣṭubh, दश रथान् (*daśa rathān*) in gāyatrī, महि राधः (*mahi rādhaḥ*) a dvipadā of two lines of eleven syllables, युजानो हरित (*yujāno harita*) a bṛhatī, दिवस्पृथिव्याः (*divaspṛthivyāḥ*) a jagatī, and the rest are triṣṭubh. The deity of the first five Ṛks is Soma. In the first line of the half-verse अगव्यूति क्षेत्रं (*agavyūti kṣetraṃ*) the deities are the gods named in it; the next line has Bhūmi, the third Bṛhaspati and the fourth Indra. The four Ṛks beginning प्रस्तोक (*prastoka*) are in praise of the gift of the king Prastoka, son of Sṛñjaya, and so have that as deity. The three beginning वनस्पते वीड्वंगः (*vanaspate vīḍvaṃgaḥ*) have the chariot as deity; the three beginning उप श्वासय (*upa śvāsaya*) have the drum (dundubhi) as deity. The half-verse समश्वपर्णाः (*samaśvaparṇāḥ*) is addressed to Indra; the rest have Indra as deity. He quotes the Anukramaṇī to the same effect. He adds that it is prescribed in the sūtra: the four Ṛks beginning स्वादुष्किलायं (*svāduṣkilāyaṃ*) are recited in the middle (of the invocations), reference A. 5-20. **NOTE**
+The fourth sūkta, beginning स्वादुः (*svāduḥ*), has thirty-one Ṛks; its seer is Garga, son of Bharadvāja. The Ṛk प्रस्तोक इन्नु (*prastoka innu*) is in the triṣṭubh metre, दशाश्वान् (*daśāśvān*) in anuṣṭubh, दश रथान् (*daśa rathān*) in gāyatrī, महि राधः (*mahi rādhaḥ*) a dvipadā of two lines of eleven syllables, युजानो हरित (*yujāno harita*) a bṛhatī, दिवस्पृथिव्याः (*divaspṛthivyāḥ*) a jagatī, and the rest are triṣṭubh. The deity of the first five Ṛks is Soma. In the first line of the half-verse अगव्यूति क्षेत्रं (*agavyūti kṣetraṃ*) the deities are the gods named in it; the next line has Bhūmi, the third Bṛhaspati and the fourth Indra. The four Ṛks beginning प्रस्तोक (*prastoka*) are in praise of the gift of the king Prastoka, son of Sṛñjaya, and so have that as deity. The three beginning वनस्पते वीड्वंगः (*vanaspate vīḍvaṃgaḥ*) have the chariot as deity; the three beginning उप श्वासय (*upa śvāsaya*) have the drum (dundubhi) as deity. The half-verse समश्वपर्णाः (*samaśvaparṇāḥ*) is addressed to Indra; the rest have Indra as deity. He quotes the Anukramaṇī to the same effect. He adds that it is prescribed in the sūtra: the four Ṛks beginning स्वादुष्किलायं (*svāduṣkilāyaṃ*) are recited in the middle (of the invocations), reference A. 5-20.
 
 ##### Anuvāda
 
-This sūkta beginning स्वादुः (*svāduḥ*) is the fourth sūkta in the fourth Anuvāka. It has thirty-one Ṛks. The seer of this sūkta is Garga, son of the ṛṣi Bharadvāja. Of this sūkta, the Ṛk beginning "Prastoka inn" (the 22nd) is in the triṣṭubh metre; the Ṛk beginning "daśāśvān" (the 23rd) is in the anuṣṭubh metre; the Ṛk beginning "daśa rathān" (the 24th) is in the gāyatrī metre; the Ṛk beginning "mahi rādhaḥ" (the 25th) is in the metre called dvipadā, with two lines of eleven syllables; the Ṛk beginning "yujāno daritā" (the 19th) **NOTE** is in the bṛhatī metre; the Ṛk beginning "divaspṛthivyāḥ" (the 27th) is in the jagatī metre. The remaining Ṛks are in the triṣṭubh metre. The deity of the first five Ṛks of this sūkta is Soma. For the first line of the first half of the twentieth Ṛk, "agavyūti kṣetram", the deities are those mentioned in it; for the second line the deities are Bhūmi, for the third line Bṛhaspati, and for the fourth line Indra. In the four Ṛks beginning with "Prastoka" (22-25) there is praise of the gift of the king named Prastoka, son of Sṛñjaya, so the deity of those four Ṛks is the praise of Prastoka's gift. For the three Ṛks beginning with "vanaspate vīḍvaṅgaḥ" (26-28) the chariot is the deity. For the three beginning with "upaśvāsaya" (24-31) **NOTE**, except the latter half of the last Ṛk, the drum is the deity. For the latter half of the thirty-first Ṛk, "samaśvaparṇāḥ", Indra is the deity. For all the remaining Ṛks Indra is the deity. In the Anukramaṇī it is said: स्वादुरेकत्रिंशद्गर्गः पंचादौ सौम्योऽगव्यूत्यर्धर्चो लिंगोक्तदेवतः प्रस्तोक इति त्रिष्टुबनुष्टुब्बायत्री द्विपदा सांजयस्य प्रस्तोकस्य दानस्तुतिः परौ तृचौ रथदुंदुभिदेवत्यावैंद्रोऽन्त्यर्थर्चो युजानो बृहती त्रिष्टुम्महि द्विपदा दिवस्पृथिव्या जगती (*svādurekatriṃśadgargaḥ paṃcādau saumyo 'gavyūtyardharco liṃgoktadevataḥ prastoka iti triṣṭubanuṣṭubbāyatrī dvipadā sāṃjayasya prastokasya dānastutiḥ parau tṛcau rathaduṃdubhidevatyāvaiṃdro 'ntyartharco yujāno bṛhatī triṣṭummahi dvipadā divaspṛthivyā jagatī*). That the first four Ṛks of this sūkta are to be recited for the Āgnimāruta śastra mantras is made clear by the sūtra of the Āśvalāyana Śrauta-sūtra, स्वादुष्किलायमिति चतस्रो मध्यॆ चाह्वानां (*svāduṣkilāyamiti catasro madhyè cāhvānāṃ*) (Ā. 5-20).
+This sūkta beginning स्वादुः (*svāduḥ*) is the fourth sūkta in the fourth Anuvāka. It has thirty-one Ṛks. The seer of this sūkta is Garga, son of the ṛṣi Bharadvāja. Of this sūkta, the Ṛk beginning "Prastoka inn" (the 22nd) is in the triṣṭubh metre; the Ṛk beginning "daśāśvān" (the 23rd) is in the anuṣṭubh metre; the Ṛk beginning "daśa rathān" (the 24th) is in the gāyatrī metre; the Ṛk beginning "mahi rādhaḥ" (the 25th) is in the metre called dvipadā, with two lines of eleven syllables; the Ṛk beginning "yujāno daritā" (the 19th) **NOTE** is in the bṛhatī metre; the Ṛk beginning "divaspṛthivyāḥ" (the 27th) is in the jagatī metre. The remaining Ṛks are in the triṣṭubh metre. The deity of the first five Ṛks of this sūkta is Soma. For the first line of the first half of the twentieth Ṛk, "agavyūti kṣetram", the deities are those mentioned in it; for the second line the deities are Bhūmi, for the third line Bṛhaspati, and for the fourth line Indra. In the four Ṛks beginning with "Prastoka" (22-25) there is praise of the gift of the king named Prastoka, son of Sṛñjaya, so the deity of those four Ṛks is the praise of Prastoka's gift. For the three Ṛks beginning with "vanaspate vīḍvaṅgaḥ" (26-28) the chariot is the deity. For the three beginning with "upaśvāsaya" (24-31), except the latter half of the last Ṛk, the drum is the deity. For the latter half of the thirty-first Ṛk, "samaśvaparṇāḥ", Indra is the deity. For all the remaining Ṛks Indra is the deity. In the Anukramaṇī it is said: स्वादुरेकत्रिंशद्गर्गः पंचादौ सौम्योऽगव्यूत्यर्धर्चो लिंगोक्तदेवतः प्रस्तोक इति त्रिष्टुबनुष्टुब्बायत्री द्विपदा सांजयस्य प्रस्तोकस्य दानस्तुतिः परौ तृचौ रथदुंदुभिदेवत्यावैंद्रोऽन्त्यर्थर्चो युजानो बृहती त्रिष्टुम्महि द्विपदा दिवस्पृथिव्या जगती (*svādurekatriṃśadgargaḥ paṃcādau saumyo 'gavyūtyardharco liṃgoktadevataḥ prastoka iti triṣṭubanuṣṭubbāyatrī dvipadā sāṃjayasya prastokasya dānastutiḥ parau tṛcau rathaduṃdubhidevatyāvaiṃdro 'ntyartharco yujāno bṛhatī triṣṭummahi dvipadā divaspṛthivyā jagatī*). That the first four Ṛks of this sūkta are to be recited for the Āgnimāruta śastra mantras is made clear by the sūtra of the Āśvalāyana Śrauta-sūtra, स्वादुष्किलायमिति चतस्रो मध्यॆ चाह्वानां (*svāduṣkilāyamiti catasro madhyè cāhvānāṃ*) (Ā. 5-20).
 
 ### Printed p. 181
 
@@ -9759,7 +9980,7 @@ In the course of explaining the meaning of the word dundubhi, Yāska has given a
 
 दुंदुभिः । दुंदुभिरिति शब्दानुकरणं । द्रुमो भिन्न इति वा । दुंदुभ्यतेर्ना स्याच्छब्दकर्मणः ॥ तस्यैषा भवति ॥ (*duṃdubhiḥ | duṃdubhiriti śabdānukaraṇaṃ | drumo bhinna iti vā | duṃdubhyaternā syācchabdakarmaṇaḥ ‖ tasyaiṣā bhavati ‖*)
 
-उप श्वासय पृथिवीं च दिवं च बहुधा ते घोषं मन्यतां विष्ठितं स्थावरं जंगमं च यत् स दुंदुभे सहजोषण इंद्रेण च देवेभ्यश्च दूरात् दूरतरमपसेध शत्रून् ॥ (*upa śvāsaya pṛthivīṃ ca divaṃ ca bahudhā te ghoṣaṃ manyatāṃ viṣṭhitaṃ sthāvaraṃ jaṃgamaṃ ca yat sa duṃdubhe sahajoṣaṇa iṃdreṇa ca devebhyaśca dūrāt dūrataramapasedha śatrūn ‖*) (Ni. 9-13)**NOTE**
+उप श्वासय पृथिवीं च दिवं च बहुधा ते घोषं मन्यतां विष्ठितं स्थावरं जंगमं च यत् स दुंदुभे सहजोषण इंद्रेण च देवेभ्यश्च दूरात् दूरतरमपसेध शत्रून् ॥ (*upa śvāsaya pṛthivīṃ ca divaṃ ca bahudhā te ghoṣaṃ manyatāṃ viṣṭhitaṃ sthāvaraṃ jaṃgamaṃ ca yat sa duṃdubhe sahajoṣaṇa iṃdreṇa ca devebhyaśca dūrāt dūrataramapasedha śatrūn ‖*) (Ni. 9-13)
 
 Dundubhi means the nagāri drum; because it makes the sound dhuṃ dhuṃ, it has come by the name dundubhi. Or else, drumas means a tree; because this is made by splitting and cutting it, it is named dundubhi. Or it may also be derived from the word दुंदुभ्य (*duṃdubhya*), which means making a sound.
 
@@ -12320,7 +12541,6 @@ Durgācārya, commenting on this etymology, says: अभ्यर्द्धय
 युद्ध याथ प्रविक्ते अध्वनि भूमा रेजंते (*yuddha yātha pravikte adhvani bhūmā rejaṃte*): O Maruts, when you come, that is, move (blowing with violence), on the path specially marked out separately for your movement, all beings, that is, all creatures, tremble with fear. Describing thus the extraordinary power and might of the Maruts, the commentator has explained the meaning, giving as an example in this matter the Vedic sentence प्र वेपयंति पर्वतान् वि विंचंति वनस्पतीन् (*pra vepayaṃti parvatān vi viṃcaṃti vanaspatīn*) (Ṛ. Saṃ. 1-39-5), whose meaning is: when the Maruts move with violence they make even the mountains, known as immovable, tremble; they bring down the great trees of the forest, roots and all.
 
 #### Ṛk 6
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -12371,7 +12591,6 @@ O praiser, worship with a new hymn that well-known, valiant Indra, who is please
 Praise, worshipper, with a new hymn, that hero, Indra, who is deserving of praise : may he, so glorified, hear our invocation : may he, so lauded, bestow upon us abundant food.
 
 #### Ṛk 7
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -12812,7 +13031,7 @@ May Ahirbudhnya, Aja-ekapad, and Earth and Ocean, hear us : may the universal go
 
 ##### विशेषविषयगळु (Special Topics)
 
-In reciting the Agnimāruta śastra mantras, this Ṛk "uta no 'hiḥ" is to be included and recited; this is set out by the sūtra of the Āśvalāyana Śrauta-sūtra उत नोऽहिर्बुध्न्यः शृणोतु देवानां पत्नीरुशतीरवंतु नः (*uta no 'hirbudhnyaḥ śṛṇotu devānāṃ patnīruśatīravaṃtu naḥ*) (A. 5-20). **NOTE**
+In reciting the Agnimāruta śastra mantras, this Ṛk "uta no 'hiḥ" is to be included and recited; this is set out by the sūtra of the Āśvalāyana Śrauta-sūtra उत नोऽहिर्बुध्न्यः शृणोतु देवानां पत्नीरुशतीरवंतु नः (*uta no 'hirbudhnyaḥ śṛṇotu devānāṃ patnīruśatīravaṃtu naḥ*) (A. 5-20).
 Ahirbudhnya: concerning this deity, see what is written in Ṛ. Saṃ. Part 5, p. 588, and Part 14, pp. 142-143.
 Aja Ekapād: concerning this deity, see what is written in Ṛ. Saṃ. Part 5, p. 588, and Part 15, p. 174.
 
@@ -13432,7 +13651,6 @@ May they, exceeding in splendour, so guide us, that all iniquities may disappear
 
 #### Ṛk 11
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -13748,7 +13966,6 @@ After going on a journey to some other place and returning, this Ṛk beginning 
 
 ## Sūkta 52 (Maṇḍala 6)
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -16657,7 +16874,7 @@ With those your golden vessels, which navigate within the ocean-firmament, you d
 
 ##### विशेषविषयगळु (Special Topics)
 
-When the vapā and puroḍāśa offerings are made in the animal sacrifice performed for the deity Pūṣan, the two ṛks beginning यास्ते पूषन् (*yāste pūṣan*) (this ṛk and the next) are to be recited as anuvākyā mantras. This is set out by the Sūtra of the Āśvalāyana Śrauta Sūtra: यास्ते पूषन्नावो अंतः समुद्र इति द्वे पूषेमा आशा अनु वेद सर्वाः (*yāste pūṣannāvo aṃtaḥ samudra iti dve pūṣemā āśā anu veda sarvāḥ*) (Ā. 2-7). **NOTE**
+When the vapā and puroḍāśa offerings are made in the animal sacrifice performed for the deity Pūṣan, the two ṛks beginning यास्ते पूषन् (*yāste pūṣan*) (this ṛk and the next) are to be recited as anuvākyā mantras. This is set out by the Sūtra of the Āśvalāyana Śrauta Sūtra: यास्ते पूषन्नावो अंतः समुद्र इति द्वे पूषेमा आशा अनु वेद सर्वाः (*yāste pūṣannāvo aṃtaḥ samudra iti dve pūṣemā āśā anu veda sarvāḥ*) (Ā. 2-7).
 
 #### Ṛk 4
 
@@ -17492,7 +17709,7 @@ I invoke those two, the whole of whose deeds of old have been celebrated : Indra
 
 ##### विशेषविषयगळु (Special Topics)
 
-On the day of the sacrifice called Cāturviṃśika, at the morning pressing, among the śastra mantras recited by the priest called Acchāvāka, the three ṛks beginning with ता हुवे (*tā huve*) (ṛks 4–6 of this sūkta) are to be recited as the ṣaḍaha-stotriya tṛca; this is set out by the Āśvalāyana Śrauta Sūtra, in the Sūtra ता हुवे ययोरिदमियं वामस्य मन्मनः (*tā huve yayoridamiyaṃ vāmasya manmanaḥ*) (Ā. 3-2) **NOTE**. And in the sacrifices called Pṛṣṭha and Abhiplava ṣaḍaha, for the increase of the stoma, the nine ṛks beginning with ता हुवे (*tā huve*) (ṛks 4–12 of this sūkta) are to be recited as āvāpa mantras; this is set out by the Āśvalāyana Śrauta Sūtra, in the Sūtra ता हुवे ययोरिदमिति नवेयं वामस्य मन्मन इत्येकादश (*tā huve yayoridamiti naveyaṃ vāmasya manmana ityekādaśa*) (Ā. 7-5).
+On the day of the sacrifice called Cāturviṃśika, at the morning pressing, among the śastra mantras recited by the priest called Acchāvāka, the three ṛks beginning with ता हुवे (*tā huve*) (ṛks 4–6 of this sūkta) are to be recited as the ṣaḍaha-stotriya tṛca; this is set out by the Āśvalāyana Śrauta Sūtra, in the Sūtra ता हुवे ययोरिदमियं वामस्य मन्मनः (*tā huve yayoridamiyaṃ vāmasya manmanaḥ*) (Ā. 3-2). And in the sacrifices called Pṛṣṭha and Abhiplava ṣaḍaha, for the increase of the stoma, the nine ṛks beginning with ता हुवे (*tā huve*) (ṛks 4–12 of this sūkta) are to be recited as āvāpa mantras; this is set out by the Āśvalāyana Śrauta Sūtra, in the Sūtra ता हुवे ययोरिदमिति नवेयं वामस्य मन्मन इत्येकादश (*tā huve yayoridamiti naveyaṃ vāmasya manmana ityekādaśa*) (Ā. 7-5).
 
 #### Ṛk 5
 
@@ -17911,7 +18128,7 @@ I invoke you both, Indra and Agni, to be present at the sacrifice ; and both tog
 
 ##### विशेषविषयगळु (Special Topics)
 
-In the animal sacrifice made for Indra and Agni, when the oblation is offered, this ṛk beginning उभा वां (*ubhā vāṃ*) is to be recited as an anuvākyā mantra; this is set out by the Sūtra of the Āśvalāyana Śrauta Sūtra, उभा वामिंद्राग्नी आहुवध्यॆ शुचिं नु स्तोमं नवजातमद्य (*ubhā vāmiṃdrāgnī āhuvadhyè śuciṃ nu stomaṃ navajātamadya*) (A. 3-7) **NOTE**.
+In the animal sacrifice made for Indra and Agni, when the oblation is offered, this ṛk beginning उभा वां (*ubhā vāṃ*) is to be recited as an anuvākyā mantra; this is set out by the Sūtra of the Āśvalāyana Śrauta Sūtra, उभा वामिंद्राग्नी आहुवध्यॆ शुचिं नु स्तोमं नवजातमद्य (*ubhā vāmiṃdrāgnī āhuvadhyè śuciṃ nu stomaṃ navajātamadya*) (A. 3-7).
 
 #### Ṛk 14
 
@@ -18016,7 +18233,7 @@ Hear, Indra and Agni, the invocation of the institutor of the rite as he offers 
 
 ##### Gist of the bhāṣya
 
-The sūkta beginning इयमददात् (*iyamadadāt*) has fourteen ṛks and is the twelfth sūkta. Its seer is Bharadvāja; its deity is Sarasvatī. The first three ṛks are in Jagatī, the thirteenth is also Jagatī, the fourteenth is Triṣṭubh, and the rest are Gāyatrī. So it is stated in the Anukramaṇī: इयं षळूना सारस्वतं त्रिजगत्यादि जगतीत्रिष्टुबंतं (*iyaṃ ṣaḷūnā sārasvataṃ trijagatyādi jagatītriṣṭubaṃtaṃ*). **GLOSS** On this Śaunaka says (Ṛgvi. 2-23) **NOTE**: a twice-born who, purified, recites this Sarasvatī sūkta beginning with इयं (*iyaṃ*) in the morning becomes eloquent and wise. As for its application: on the sixth day of the Pārśvika (Pṛṣṭha) sacrifice, in the Praluga, the tṛca beginning इयमददात् (*iyamadadāt*) is the Sārasvata. It is laid down in the Sūtra: इयमददाद्रभसमृणच्युतमिति प्रलुगं (*iyamadadādrabhasamṛṇacyutamiti pralugaṃ*) (Ā. 8-1).
+The sūkta beginning इयमददात् (*iyamadadāt*) has fourteen ṛks and is the twelfth sūkta. Its seer is Bharadvāja; its deity is Sarasvatī. The first three ṛks are in Jagatī, the thirteenth is also Jagatī, the fourteenth is Triṣṭubh, and the rest are Gāyatrī. So it is stated in the Anukramaṇī: इयं षळूना सारस्वतं त्रिजगत्यादि जगतीत्रिष्टुबंतं (*iyaṃ ṣaḷūnā sārasvataṃ trijagatyādi jagatītriṣṭubaṃtaṃ*). **GLOSS** On this Śaunaka says (Ṛgvi. 2-23): a twice-born who, purified, recites this Sarasvatī sūkta beginning with इयं (*iyaṃ*) in the morning becomes eloquent and wise. As for its application: on the sixth day of the Pārśvika (Pṛṣṭha) sacrifice, in the Praluga, the tṛca beginning इयमददात् (*iyamadadāt*) is the Sārasvata. It is laid down in the Sūtra: इयमददाद्रभसमृणच्युतमिति प्रलुगं (*iyamadadādrabhasamṛṇacyutamiti pralugaṃ*) (Ā. 8-1).
 
 ##### Anuvāda
 
@@ -18649,7 +18866,7 @@ She who by her majesty, her greatness, is great, endowed with splendid glories o
 The goddess Sarasvatī who by her greatness has a great form and is endowed with radiant food, who is known pre-eminently among these river-goddesses, who among the other rivers with currents has the most exceedingly swift current, and who, growing great so as to be all-pervading, has been created by Prajāpati as a chariot is made: she is worthy of the knowledge of the singer of praise and worthy of his praise.
 
 ##### English translation
-She who is distinguished amongst them as eminent in greatness and in her glories ; she who is the most impetuous of all other streams : she who has been created vast in capacity as a chariot, she Saraswati, is to be glorified by the discreet (worshipper).**NOTE**
+She who is distinguished amongst them as eminent in greatness and in her glories ; she who is the most impetuous of all other streams : she who has been created vast in capacity as a chariot, she Saraswati, is to be glorified by the discreet (worshipper).
 
 ### Printed p. 423
 
@@ -18788,7 +19005,7 @@ it is said: स्तुष एकादशाश्विनं तु (*stuṣ
 
 ##### Gist of the bhāṣya
 
-"I praise the Aśvins, the two leaders of the world of heaven and the two lords, the rulers, of this world, accompanied by horses; singing their praise with stotras accomplished by sung mantras and with śastras accomplished by mantras recited for worship, I call them." Of what sort? They who are immediately उस्रा (*usrā*), warders-off of enemies; who at dawn, at the end of the night, keep separating all round to the ends, the limits, of the earth the vast वरांसि (*varāṃsi*), the darknesses that hinder form. Or else: the वरांसि (*varāṃsi*) are splendours, and they spread them out all round by removing the darkness.**NOTE**
+"I praise the Aśvins, the two leaders of the world of heaven and the two lords, the rulers, of this world, accompanied by horses; singing their praise with stotras accomplished by sung mantras and with śastras accomplished by mantras recited for worship, I call them." Of what sort? They who are immediately उस्रा (*usrā*), warders-off of enemies; who at dawn, at the end of the night, keep separating all round to the ends, the limits, of the earth the vast वरांसि (*varāṃsi*), the darknesses that hinder form. Or else: the वरांसि (*varāṃsi*) are splendours, and they spread them out all round by removing the darkness.
 
 ### Printed p. 427
 
@@ -19392,7 +19609,7 @@ it is said क्व तैकपदांतं त्रैष्टुभं 
 - Number of ṛks in the sūkta: 11
 - Ṛṣi: भरद्वाजो बार्हस्पत्यः (*bharadvājo bārhaspatyaḥ*)
 - Deity: अश्विनौ (*aśvinau*)
-- Metre: 1-1 Triṣṭup; 11 Ekapadā**NOTE**
+- Metre: 1-1 Triṣṭup; 11 Ekapadā
 
 #### Ṛk 1
 
@@ -20009,7 +20226,7 @@ The sūkta beginning उदु श्रिय (*udu śriya*) is the third sūkt
 
 ##### Anuvāda
 
-Translation: this sūkta उदु श्रिये (*udu śriye*) is the third sūkta in the sixth anuvāka. It has six ṛks. Bharadvāja is the seer of this sūkta; the goddess Uṣas is the deity; the metre is Triṣṭup. In the Anukramaṇikā it is said उदु श्रिये षळुषस्यं तु (*udu śriye ṣaḷuṣasyaṃ tu*) **GLOSS**. At the time of reciting the Prātaranuvāka mantras, for the mantras of Triṣṭup metre connected with the rite of Uṣas**NOTE**, and for the Āśvina-śastra mantras, the use of this sūkta and the following sūkta is explained by the sūtra of the Āśvalāyana Śrauta Sūtra, उदु श्रिय इति सूक्ते (*udu śriya iti sūkte*) (A. 4-14).**NOTE**
+Translation: this sūkta उदु श्रिये (*udu śriye*) is the third sūkta in the sixth anuvāka. It has six ṛks. Bharadvāja is the seer of this sūkta; the goddess Uṣas is the deity; the metre is Triṣṭup. In the Anukramaṇikā it is said उदु श्रिये षळुषस्यं तु (*udu śriye ṣaḷuṣasyaṃ tu*) **GLOSS**. At the time of reciting the Prātaranuvāka mantras, for the mantras of Triṣṭup metre connected with the rite of Uṣas**NOTE**, and for the Āśvina-śastra mantras, the use of this sūkta and the following sūkta is explained by the sūtra of the Āśvalāyana Śrauta Sūtra, उदु श्रिय इति सूक्ते (*udu śriya iti sūkte*) (A. 4-14).
 
 ##### Particulars
 
@@ -20487,7 +20704,6 @@ The Dawns in beautiful chariots drawn by purple steeds in pairs, shine gloriousl
 > मर्त्या॑य ।  
 > म॒घोनी॑र्वी॒रव॒त्पत्य॑माना॒ अवो॑ धात विध॒ते रत्न॑म॒द, ॥ ८ ॥
 
-**NOTE**
 
 ##### ॥ पदपाठः ॥ (Pada-pāṭha)
 
@@ -21198,7 +21414,7 @@ There is no propeller, no obstructer, of him, whom Maruts, you protect in battle
 
 ##### Gist of the bhāṣya
 
-O Agni, to the host of Maruts, who are praising or being praised, swift, and possessed of their own strength, bring forth a wonderful, beautiful अर्कं (*arkaṃ*), that is, food, an oblation, since it is read among the names of food. "Bring forth" is said to Agni and to the priests who are his helpers: all of you bring it forth. As in the world, when many are engaged in one task, a prayer addresses the chief one alone and says "you all do thus", so here too Agni alone, the chief, is addressed and yet the plural is used. The Maruts are those who overcome the powers of enemies by their own strength; from fear of those honourable Maruts the earth trembles. The word for the Maruts' host, though the Maruts are included within it, takes them separately in thought, and so "who" refers back to them. He quotes as an example the Mahābhāṣya, अथ शब्दानुशासनं (*atha śabdānuśāsanaṃ*) followed by केषां शब्दानां (*keṣāṃ śabdānāṃ*) (M. 1.1-1) **NOTE**, and the example from the world: when "a king's man" is said, one asks "whose kingdom?"
+O Agni, to the host of Maruts, who are praising or being praised, swift, and possessed of their own strength, bring forth a wonderful, beautiful अर्कं (*arkaṃ*), that is, food, an oblation, since it is read among the names of food. "Bring forth" is said to Agni and to the priests who are his helpers: all of you bring it forth. As in the world, when many are engaged in one task, a prayer addresses the chief one alone and says "you all do thus", so here too Agni alone, the chief, is addressed and yet the plural is used. The Maruts are those who overcome the powers of enemies by their own strength; from fear of those honourable Maruts the earth trembles. The word for the Maruts' host, though the Maruts are included within it, takes them separately in thought, and so "who" refers back to them. He quotes as an example the Mahābhāṣya, अथ शब्दानुशासनं (*atha śabdānuśāsanaṃ*) followed by केषां शब्दानां (*keṣāṃ śabdānāṃ*) (M. 1.1-1), and the example from the world: when "a king's man" is said, one asks "whose kingdom?"
 
 ##### प्रतिपदार्थ (Pratipadārtha)
 
@@ -21391,7 +21607,7 @@ This sūkta विश्लेषां वः (*viśleṣāṃ vaḥ*) is the s
 
 ##### Gist of the bhāṣya
 
-Among all existing beings, O Mitra and Varuṇa, the most senior, I have set about to increase you with praises. You two together are "uneven", that is, unequal; that your unevenness is another matter is shown by another passage: त्रिरश्रिं हंति चतुरश्रिरुग्रः (*triraśriṃ haṃti caturaśrirugraḥ*) (Ṛ. Saṃ. 1-152-2) **GLOSS** **NOTE**. You two, the best restrainers, hold the people together with your own arms, as one holds horses with a rein; the plural "arms" is used for honour.
+Among all existing beings, O Mitra and Varuṇa, the most senior, I have set about to increase you with praises. You two together are "uneven", that is, unequal; that your unevenness is another matter is shown by another passage: त्रिरश्रिं हंति चतुरश्रिरुग्रः (*triraśriṃ haṃti caturaśrirugraḥ*) (Ṛ. Saṃ. 1-152-2) **GLOSS**. You two, the best restrainers, hold the people together with your own arms, as one holds horses with a rein; the plural "arms" is used for honour.
 
 ### Printed p. 484
 
@@ -22032,7 +22248,7 @@ at the time of the third pressing, the priests of the hotṛ group are to recite
 
 ##### Particulars
 
-- Maṇḍala 6; Anuvāka 6; Sūkta 88 **NOTE**
+- Maṇḍala 6; Anuvāka 6; Sūkta 88
 - Aṣṭaka 5; Adhyāya 1; Varga 11, 12
 - Number of ṛks in the sūkta: 11
 - Ṛṣi: भरद्वाजो बार्हस्पत्यः (*bharadvājo bārhaspatyaḥ*)
@@ -22650,7 +22866,7 @@ us: sitting on the sacred grass, be exhilarated (by the draught).
 
 ##### Gist of the bhāṣya
 
-The sūkta beginning सं वां कर्मणा (*saṃ vāṃ karmaṇā*) has eight ṛks and is the eighth sūkta. Bharadvāja is its seer, the metre is Triṣṭubh, and the deity is Indra and Viṣṇu. So it is given in the Anukramaṇikā: सं वामष्टावैंद्रावैष्णवमिति (*saṃ vāmaṣṭāvaiṃdrāvaiṣṇavamiti*) **GLOSS**. In the ukthya rite, at the third pressing, this sūkta is used in the śastra of the Acchāvāka. It is laid down: सं वां कर्मणेंद्राविष्णू मदपती मदानामिति याज्ञा (*saṃ vāṃ karmaṇeṃdrāviṣṇū madapatī madānāmiti yājñā*) (Ā. 6-1) **GLOSS**. When there is an excess of Soma and, at the morning pressing, an occasional śastra has been set aside, then, according to the view of Gāṇagāri, the ṛk सं वां (*saṃ vāṃ*) is its śastra yājyā. It is laid down: ऐंद्रावैष्णव्येति गाणगारिद्वैवतप्रधानत्वात्सं वां कर्मणा समिषा हिनोमि (*aiṃdrāvaiṣṇavyeti gāṇagāridvaivatapradhānatvātsaṃ vāṃ karmaṇā samiṣā hinomi*) (Ā. 6-7) **GLOSS**. When there is an excess of Soma at the midday pressing, the ṛk या विश्वासां (*yā viśvāsāṃ*) is the śastra yājyā. It is laid down: या विश्वासां जनितारा मतीनामिति याज्ञा (*yā viśvāsāṃ janitārā matīnāmiti yājñā*) (A. 6-7) **GLOSS** **NOTE**. In the ukthya, at the third pressing, for the Acchāvāka the ṛk इंद्राविष्णू मदपती (*iṃdrāviṣṇū madapatī*) is the śastra yājyā; the sūtra has been quoted above. At the third pressing, for the Acchāvāka, the ṛk इंद्राविष्णू पिबतं (*iṃdrāviṣṇū pibataṃ*) is the prasthita yājyā. It is laid down: इंद्राविष्णू पिबतं मध्वो अस्येमं स्तोममर्हते जातवेदसे (*iṃdrāviṣṇū pibataṃ madhvo asyemaṃ stomamarhate jātavedase*) (Ā. 5-5) **GLOSS**.
+The sūkta beginning सं वां कर्मणा (*saṃ vāṃ karmaṇā*) has eight ṛks and is the eighth sūkta. Bharadvāja is its seer, the metre is Triṣṭubh, and the deity is Indra and Viṣṇu. So it is given in the Anukramaṇikā: सं वामष्टावैंद्रावैष्णवमिति (*saṃ vāmaṣṭāvaiṃdrāvaiṣṇavamiti*) **GLOSS**. In the ukthya rite, at the third pressing, this sūkta is used in the śastra of the Acchāvāka. It is laid down: सं वां कर्मणेंद्राविष्णू मदपती मदानामिति याज्ञा (*saṃ vāṃ karmaṇeṃdrāviṣṇū madapatī madānāmiti yājñā*) (Ā. 6-1) **GLOSS**. When there is an excess of Soma and, at the morning pressing, an occasional śastra has been set aside, then, according to the view of Gāṇagāri, the ṛk सं वां (*saṃ vāṃ*) is its śastra yājyā. It is laid down: ऐंद्रावैष्णव्येति गाणगारिद्वैवतप्रधानत्वात्सं वां कर्मणा समिषा हिनोमि (*aiṃdrāvaiṣṇavyeti gāṇagāridvaivatapradhānatvātsaṃ vāṃ karmaṇā samiṣā hinomi*) (Ā. 6-7) **GLOSS**. When there is an excess of Soma at the midday pressing, the ṛk या विश्वासां (*yā viśvāsāṃ*) is the śastra yājyā. It is laid down: या विश्वासां जनितारा मतीनामिति याज्ञा (*yā viśvāsāṃ janitārā matīnāmiti yājñā*) (A. 6-7) **GLOSS**. In the ukthya, at the third pressing, for the Acchāvāka the ṛk इंद्राविष्णू मदपती (*iṃdrāviṣṇū madapatī*) is the śastra yājyā; the sūtra has been quoted above. At the third pressing, for the Acchāvāka, the ṛk इंद्राविष्णू पिबतं (*iṃdrāviṣṇū pibataṃ*) is the prasthita yājyā. It is laid down: इंद्राविष्णू पिबतं मध्वो अस्येमं स्तोममर्हते जातवेदसे (*iṃdrāviṣṇū pibataṃ madhvo asyemaṃ stomamarhate jātavedase*) (Ā. 5-5) **GLOSS**.
 
 ##### Anuvāda
 
@@ -22662,7 +22878,7 @@ This sūkta सं वां कर्मणा (*saṃ vāṃ karmaṇā*) is t
 
 ##### Particulars
 
-- Maṇḍala 6; Anuvāka 6; Sūkta 69 **NOTE**
+- Maṇḍala 6; Anuvāka 6; Sūkta 69
 - Aṣṭaka 5; Adhyāya 1; Varga 13
 - Number of ṛks in the sūkta: 8
 - Ṛṣi: भरद्वाजो बार्हस्पत्यः (*bharadvājo bārhaspatyaḥ*)
@@ -23126,7 +23342,7 @@ You have both (ever) been victorious : never have been conquered ; neither of yo
 
 ##### Gist of the bhāṣya
 
-The sūkta beginning धृतवती भुवनानां (*dhṛtavatī bhuvanānāṃ*) has six ṛks and is the ninth sūkta. Bharadvāja is its seer, the metre is Jagatī, and the deity is Heaven and Earth. So it is given in the Anukramaṇikā: धृतवती षट् द्यावापृथिवीयं जागतं (*dhṛtavatī ṣaṭ dyāvāpṛthivīyaṃ jāgataṃ*) **GLOSS**. In the Abhiplava rite, on the fifth day, in the Vaiśvadeva-śastra, the first tṛca is used as the nivid-dhāna of Heaven and Earth. It is laid down: धृतवती भुवनानामभिश्रियेंद्र ऋभुभिर्वाजवद्भिरिति तृचौ (*dhṛtavatī bhuvanānāmabhiśriyeṃdra ṛbhubhirvājavadbhiriti tṛcau*) (Ā. 7-7) **GLOSS**. In the Bṛhaspatisava also this tṛca is used in the Vaiśvadeva-śastra. It is laid down: (Ā. 9-5) **NOTE**. In the Abhiplava, on the third day, in the Vaiśvadeva-śastra, the three ṛks beginning धृतेन द्यावापृथिवी (*dhṛtena dyāvāpṛthivī*) are used as the nivid-dhāna of Heaven and Earth. It is laid down: धृतेन द्यावापृथिवी इति तिस्रोऽनश्वो जातः (*dhṛtena dyāvāpṛthivī iti tisro 'naśvo jātaḥ*) (Ā. 7-7) **GLOSS**.
+The sūkta beginning धृतवती भुवनानां (*dhṛtavatī bhuvanānāṃ*) has six ṛks and is the ninth sūkta. Bharadvāja is its seer, the metre is Jagatī, and the deity is Heaven and Earth. So it is given in the Anukramaṇikā: धृतवती षट् द्यावापृथिवीयं जागतं (*dhṛtavatī ṣaṭ dyāvāpṛthivīyaṃ jāgataṃ*) **GLOSS**. In the Abhiplava rite, on the fifth day, in the Vaiśvadeva-śastra, the first tṛca is used as the nivid-dhāna of Heaven and Earth. It is laid down: धृतवती भुवनानामभिश्रियेंद्र ऋभुभिर्वाजवद्भिरिति तृचौ (*dhṛtavatī bhuvanānāmabhiśriyeṃdra ṛbhubhirvājavadbhiriti tṛcau*) (Ā. 7-7) **GLOSS**. In the Bṛhaspatisava also this tṛca is used in the Vaiśvadeva-śastra. It is laid down: (Ā. 9-5). In the Abhiplava, on the third day, in the Vaiśvadeva-śastra, the three ṛks beginning धृतेन द्यावापृथिवी (*dhṛtena dyāvāpṛthivī*) are used as the nivid-dhāna of Heaven and Earth. It is laid down: धृतेन द्यावापृथिवी इति तिस्रोऽनश्वो जातः (*dhṛtena dyāvāpṛthivī iti tisro 'naśvo jātaḥ*) (Ā. 7-7) **GLOSS**.
 
 ##### Anuvāda
 
@@ -23134,7 +23350,7 @@ This sūkta धृतवती भुवनानां (*dhṛtavatī bhuvanān
 
 ##### Particulars
 
-- Maṇḍala 6; Anuvāka 6; Sūkta 70 **NOTE**
+- Maṇḍala 6; Anuvāka 6; Sūkta 70
 - Aṣṭaka 5; Adhyāya 1; Varga 14
 - Number of ṛks in the sūkta: 6
 - Ṛṣi: भरद्वाजो बार्हस्पत्यः (*bharadvājo bārhaspatyaḥ*)
@@ -23506,8 +23722,8 @@ This sūkta उदु ष्य देवः (*udu ṣya devaḥ*) is the tenth 
 
 ##### Particulars
 
-- Maṇḍala 6; Anuvāka 6; Sūkta 71 **NOTE**
-- Aṣṭaka 25 **NOTE**; Adhyāya 1; Varga 15
+- Maṇḍala 6; Anuvāka 6; Sūkta 71
+- Aṣṭaka 25; Adhyāya 1; Varga 15
 - Number of ṛks in the sūkta: 6
 - Ṛṣi: भरद्वाजो बार्हस्पत्यः (*bharadvājo bārhaspatyaḥ*)
 - Deity: सविता (*savitā*)
@@ -23853,7 +24069,7 @@ This sūkta इंद्रासोमा महि (*iṃdrāsomā mahi*) is t
 
 ##### Particulars
 
-- Maṇḍala 6; Anuvāka 6; Sūkta 72 **NOTE**
+- Maṇḍala 6; Anuvāka 6; Sūkta 72
 - Aṣṭaka 5; Adhyāya 1; Varga 16
 - Number of ṛks in the sūkta: 5
 - Ṛṣi: भरद्वाजो बार्हस्पत्यः (*bharadvājo bārhaspatyaḥ*)
@@ -25259,7 +25475,7 @@ In this Ṛk the sage prays to the Brāhmaṇas engaged in the performance of sa
 
 पितरः (*pitaraḥ*)—Two kinds of meaning can be given to this word. पितरः (*pitaraḥ*)—पालकाः (*pālakāḥ*): those who protect us from the violence of enemies. Or our forefathers, elders, the sage Aṅgirases, and so on.
 
-सोम्यासः (*somyāsaḥ*)—सोमसंपादिनः (*somasaṃpādinaḥ*) (Ni. 1-19)**NOTE**: those who, in sacrifices and the like, crush the soma creepers, squeeze out the juice and prepare it for the pressings and so on; or those who are engaged in the sacrificial rites in which the pressing of the soma is the chief thing; the foremost of the Brāhmaṇas.
+सोम्यासः (*somyāsaḥ*)—सोमसंपादिनः (*somasaṃpādinaḥ*) (Ni. 1-19): those who, in sacrifices and the like, crush the soma creepers, squeeze out the juice and prepare it for the pressings and so on; or those who are engaged in the sacrificial rites in which the pressing of the soma is the chief thing; the foremost of the Brāhmaṇas.
 
 ### Printed p. 579
 
@@ -25449,7 +25665,7 @@ In this Ṛk the kaśā or whip, which is used to urge the horses, is praised. T
 
 ### Printed p. 584
 
-जघनं जंघन्यते । अश्वाजनि प्रचेतसः प्रवृद्धचेतसोऽश्वान् समत्सु समरणेषु संग्रामेषु चोदय ॥ (*jaghanaṃ jaṃghanyate | aśvājani pracetasaḥ pravṛddhacetaso 'śvān samatsu samaraṇeṣu saṃgrāmeṣu codaya ‖*) (Ni. 9-19, 22)**NOTE**
+जघनं जंघन्यते । अश्वाजनि प्रचेतसः प्रवृद्धचेतसोऽश्वान् समत्सु समरणेषु संग्रामेषु चोदय ॥ (*jaghanaṃ jaṃghanyate | aśvājani pracetasaḥ pravṛddhacetaso 'śvān samatsu samaraṇeṣu saṃgrāmeṣu codaya ‖*) (Ni. 9-19, 22)
 
 आश्वाजनी (*āśvājanī*) means the whip used for striking the horse. It is also named कशा (*kaśā*). This कशा (*kaśā*), or whip, causes fear to the horse; that is, the horse is afraid of the stroke of the whip. The word कशा (*kaśā*) is derived from the root कृष्यति (*kṛṣyati*), which means "to pull". It is very slender. And the word कशा (*kaśā*) also has the meaning "speech"; for speech makes meanings manifest, therefore कशा (*kaśā*) means speech. Or, when one strikes a horse one lifts the whip up and strikes, so it (the whip) is above, or in the sky. Therefore, the meaning that it is शा (*śā*), abiding, in the ख (*kha*), the sky, being suggested, it is named खशा (*khaśā*) or कशा (*kaśā*). Or the word कशा (*kaśā*) may be derived from the root क्रोशति (*krośati*), which means "to cry out, to shout". By the stroke of this whip the horse cries out, that is, makes a sound. Therefore this whip has come to be called कशा (*kaśā*): such is the derivation of the form of the word कशा (*kaśā*) and the explanation of its meaning. To support this, Yāska has taken the present Ṛk beginning आ जंघंति (*ā jaṃghaṃti*) itself as the example and given the explanation.
 
@@ -25521,7 +25737,6 @@ The हस्तघ्न (*hastaghna*) is a long strip of leather (belt). They 
 
 #### Ṛk 15
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -25861,7 +26076,7 @@ O sacrificers called Pratṛt, the venerable Vasiṣṭha comes to you. **NOTE**
 
 Prajāpati obtained a son named Marīci. The son of Marīci was the great seer Kaśyapa. This Kaśyapa married thirteen divine maidens, daughters of Dakṣa. Those maidens bore the names Aditi, Diti, Danu, Kālā, Danāyu, Siṃhakā and so on.
 
-तत्रैका त्वदितिर्देवी द्वादशाजनयत्सुतान् । भगश्चैवार्यमांशश्च मित्रो वरुण एव च । धाता चैव विधाता च विवस्वांश्च महाद्युतिः ॥ (*tatraikā tvaditirdevī dvādaśājanayatsutān | bhagaścaivāryamāṃśaśca mitro varuṇa eva ca | dhātā caiva vidhātā ca vivasvāṃśca mahādyutiḥ ‖*) (Bṛ. De. 5. 146,447) **NOTE**
+तत्रैका त्वदितिर्देवी द्वादशाजनयत्सुतान् । भगश्चैवार्यमांशश्च मित्रो वरुण एव च । धाता चैव विधाता च विवस्वांश्च महाद्युतिः ॥ (*tatraikā tvaditirdevī dvādaśājanayatsutān | bhagaścaivāryamāṃśaśca mitro varuṇa eva ca | dhātā caiva vidhātā ca vivasvāṃśca mahādyutiḥ ‖*) (Bṛ. De. 5. 146,447)
 
 Among these daughters, Aditi, the goddess-natured, bore twelve sons: Bhaga, Arama, Aṃśa, Mitra, Varuṇa, Dhātṛ, Vidhātṛ, Vivasvān of great splendour, and
 
@@ -25879,11 +26094,11 @@ Of these twelve Ādityas, Mitra and Varuṇa both saw, at the time of the sacrif
 
 As soon as that seed fell into that vessel, the seers Agastya and Vasiṣṭha, mighty and ascetic, were born from it. The manner of their birth is this:
 
-बहुधा पतिते शुक्रे कलशेऽथ जले स्थले । स्थले वसिष्ठस्तु मुनिः संभूत ऋषिसत्तमः ॥ (*bahudhā patite śukre kalaśe 'tha jale sthale | sthale vasiṣṭhastu muniḥ saṃbhūta ṛṣisattamaḥ ‖*) (Bṛ. De. 5-151) **NOTE**
+बहुधा पतिते शुक्रे कलशेऽथ जले स्थले । स्थले वसिष्ठस्तु मुनिः संभूत ऋषिसत्तमः ॥ (*bahudhā patite śukre kalaśe 'tha jale sthale | sthale vasiṣṭhastu muniḥ saṃbhūta ṛṣisattamaḥ ‖*) (Bṛ. De. 5-151)
 
 That seed, fallen from Mitra and Varuṇa, was divided in many ways. It was spilt in the jar, in the water and on the earth. From the portion spilt on the earth, the great seer Vasiṣṭha, the best of all seers, was born on the earth (Agastya was born in the jar, and Matsya in the water).
 
-कुंभ इत्यभिधानं तु परिमाणस्य लक्ष्यते । ततोऽप्सु गृह्यमाणासु वसिष्ठिः पुष्करे स्थितः ॥ (*kuṃbha ityabhidhānaṃ tu parimāṇasya lakṣyate | tato 'psu gṛhyamāṇāsu vasiṣṭhiḥ puṣkare sthitaḥ ‖*) (Bṛ. De. 5-15) **NOTE**
+कुंभ इत्यभिधानं तु परिमाणस्य लक्ष्यते । ततोऽप्सु गृह्यमाणासु वसिष्ठिः पुष्करे स्थितः ॥ (*kuṃbha ityabhidhānaṃ tu parimāṇasya lakṣyate | tato 'psu gṛhyamāṇāsu vasiṣṭhiḥ puṣkare sthitaḥ ‖*) (Bṛ. De. 5-15)
 
 Because the jar, the source of the birth of the seer Agastya, was a means of measure, it came to be called by that name. At the time when the water was being drawn up, the great seer Vasiṣṭha was seen standing on the lotus (*puṣkara*). This very fact is described in the Ṛk quoted above by the words विश्वे देवाः पुष्करे त्वाददंतॆ (*viśve devāḥ puṣkare tvādadaṃtè*) (Ṛ. Saṃ. 7-33-11). Explaining this Ṛk, the author of the Nirukta
 
@@ -25903,7 +26118,7 @@ From the root *vas*, which denotes a most excellent act, the word Vasiṣṭha w
 
 Because of those great qualities, Indra, the lord of the horses named Hari, declared: “This Vasiṣṭha too should have a share in the Soma.” This very occasion is told in the Brāhmaṇas and other works with the words ऋषयो वा इंद्रं (*ṛṣayo vā iṃdraṃ*) and so on. This account will be explained further on.
 
-वसिष्ठश्च वसिष्ठाश्च ब्राह्मणा ब्रह्मकर्मणि । सर्वकर्मसु यज्ञेषु दक्षिणीयतमास्तथा ॥ (*vasiṣṭhaśca vasiṣṭhāśca brāhmaṇā brahmakarmaṇi | sarvakarmasu yajñeṣu dakṣiṇīyatamāstathā ‖*) (Bṛ. De. 5-158) **NOTE**
+वसिष्ठश्च वसिष्ठाश्च ब्राह्मणा ब्रह्मकर्मणि । सर्वकर्मसु यज्ञेषु दक्षिणीयतमास्तथा ॥ (*vasiṣṭhaśca vasiṣṭhāśca brāhmaṇā brahmakarmaṇi | sarvakarmasu yajñeṣu dakṣiṇīyatamāstathā ‖*) (Bṛ. De. 5-158)
 
 Therefore Vasiṣṭha, and all the seers born in the family of Vasiṣṭha, used to hold the position of the priest called Brahman in all rites. This position, worthy of the best sacrificial fee in all rites, belonged to no one else but them.
 
@@ -26071,7 +26286,7 @@ When Vasiṣṭha's son Śakti was being thrown into the fire by the sons of Sud
 
 ### Printed p. 609
 
-महर्षिभिश्च देवैश्च कार्यार्थं शपथाः कृताः । वसिष्ठैश्चापि शपथं शेषे पैजवने नृपे ॥ (*maharṣibhiśca devaiśca kāryārthaṃ śapathāḥ kṛtāḥ | vasiṣṭhaiścāpi śapathaṃ śeṣe paijavane nṛpe ‖*) (Ṛ. Saṃ. 8-110) **NOTE**
+महर्षिभिश्च देवैश्च कार्यार्थं शपथाः कृताः । वसिष्ठैश्चापि शपथं शेषे पैजवने नृपे ॥ (*maharṣibhiśca devaiśca kāryārthaṃ śapathāḥ kṛtāḥ | vasiṣṭhaiścāpi śapathaṃ śeṣe paijavane nṛpe ‖*) (Ṛ. Saṃ. 8-110)
 
 Great seers and gods too take oaths for the accomplishment of an undertaking. For example, the passage above states that Vasiṣṭha took an oath in order to take revenge on the son of Pijavana. Kullūka, the commentator on this very part, has given an account of them. But this account differs from the account given above. It is as follows.
 
@@ -26191,7 +26406,7 @@ The Manusmṛti tells that Vasiṣṭha is one of the ten maharṣis created by 
 
 ऊर्जायां च वसिष्ठस्य सप्ताजायंत वै सुताः । रजो गात्रोर्ध्वबाहुश्च सवनश्चानघस्तथा ॥ सुतपाः शुक्र इत्येते सर्वे सप्तर्षयोऽमलाः । (*ūrjāyāṃ ca vasiṣṭhasya saptājāyaṃta vai sutāḥ | rajo gātrordhvabāhuśca savanaścānaghastathā ‖ sutapāḥ śukra ityete sarve saptarṣayo 'malāḥ |*)
 
-(Bṛ. De. 1-10) **NOTE**
+(Bṛ. De. 1-10)
 
 The same Viṣṇu Purāṇa tells that to Vasiṣṭha, by his wife named Ūrjā, seven sons were born: Rajas, Gātra, Ūrdhvabāhu, Savana, Anagha, Sutapas and Śukra. Because they were Vasiṣṭha's sons, it incidentally praises Vasiṣṭha himself, saying that all of them were sages of the utmost purity. In sum, it describes Vasiṣṭha as a great sage who, although he took human form and was born on the earth, possessed a divine form and divine brilliance and spread divine knowledge.
 
@@ -27205,7 +27420,6 @@ Bestow upon me, Agni. quickly, abundant wholesome food : send sustenance, divine
 > मा त्वे सचा॒ तन॑ये॒ नित्य॒ आ ध॒ज्मा वी॒रो अ॒स्मन्नर्यो॒ वि  ॑
 > दासीत् । २ ॥
 
-**NOTE**
 
 ##### ॥ पदपाठः ॥ (Pada-pāṭha)
 
@@ -27518,7 +27732,7 @@ These four sūktas belong to one group. In them there is one Ṛk each having �
 
 These two Āprī sūktas belong to the second group. In them there is one Ṛk each on behalf of both deities, Narāśaṃsa and Tanūnapāt. Therefore, since both deities are present in these Āprī sūktas, in the sūkta 1-142, leaving out Indra, there came to be twelve homas in place of the eleven Prayāja homas.
 
-1. समिद्धो आद्य राजसि (*samiddho ādya rājasi*)—Ṛ. Saṃ. 1-118 (आगस्तो मैत्रावरुणिः (*āgasto maitrāvaruṇiḥ*)) **NOTE**
+1. समिद्धो आद्य राजसि (*samiddho ādya rājasi*)—Ṛ. Saṃ. 1-118 (आगस्तो मैत्रावरुणिः (*āgasto maitrāvaruṇiḥ*))
 2. समित्समित्सुमना (*samitsamitsumanā*)—Ṛ. Saṃ. 3-4 (गाधिनो विश्वामित्रः (*gādhino viśvāmitraḥ*))
 3. समिद्धो विश्वतस्पतिः (*samiddho viśvataspatiḥ*)—Ṛ. Saṃ. 9-5 (काश्यपोऽसितो देवलो वा (*kāśyapo 'sito devalo vā*))
 4. समिद्धो अद्य मनुषो (*samiddho adya manuṣo*)—Ṛ. Saṃ. 10-110 (जमदग्निर्भार्गवः (*jamadagnirbhārgavaḥ*))
@@ -27570,7 +27784,7 @@ Thus, stating the respective views, at first,
 तव प्रयाजा अनुयाजाश्च केवल ऊर्जस्वंतो हविषः संतु भागाः । तवाग्ने यज्ञोऽयमस्तु सर्वस्तुभ्यं नमंतां प्रदिशश्च तस्रः ॥ (*tava prayājā anuyājāśca kevala ūrjasvaṃto haviṣaḥ saṃtu bhāgāḥ | tavāgne yajño 'yamastu sarvastubhyaṃ namaṃtāṃ pradiśaśca tasraḥ ‖*) (Ṛ. Saṃ. 10-51-9) **GLOSS**
 
 ### Printed p. 651
-Citing this Ṛk, and giving his own explanation that the Prayāja and Anuyāja mantras are addressed to Agni alone, as stated in it, he afterwards states the other opinions. Of these, this same opinion is supported by a Brāhmaṇa sentence. But some say that it is addressed to the metre-deities (Śa. Brā. 1-3-2-9), others that it is addressed to the deities in the form of seasons (Śa. Brā. 1 3-2-8) **NOTE**, others that it is addressed to the sacrificial animal (Kā. Brā. 3-4) **NOTE**, some that it is addressed to the deity in the form of the vital breath (Ai. Brā. 1-11, Śa. Brā. 11-2-7-27), and still others that it is addressed to the Self alone (Tai. Saṃ. 6-1-5-4). Having collected and stated all that has been said, he then states his own definite opinion, that to say it is addressed to Agni is the sound view.
+Citing this Ṛk, and giving his own explanation that the Prayāja and Anuyāja mantras are addressed to Agni alone, as stated in it, he afterwards states the other opinions. Of these, this same opinion is supported by a Brāhmaṇa sentence. But some say that it is addressed to the metre-deities (Śa. Brā. 1-3-2-9), others that it is addressed to the deities in the form of seasons (Śa. Brā. 1 3-2-8), others that it is addressed to the sacrificial animal (Kā. Brā. 3-4) **NOTE**, some that it is addressed to the deity in the form of the vital breath (Ai. Brā. 1-11, Śa. Brā. 11-2-7-27), and still others that it is addressed to the Self alone (Tai. Saṃ. 6-1-5-4). Having collected and stated all that has been said, he then states his own definite opinion, that to say it is addressed to Agni is the sound view.
 
 In Kātyāyana's Sarvānukramaṇī, after pointing out the difference between the words Āpra and Āprī (this difference is told at the end of the Āprī sūkta, that is, the 1-142 sūkta), it is shown that the Ṛks addressed to the deity Narāśaṃsa are known as Āpra mantras, and the Ṛks addressed to the deity Tanūnapāt as Āprī mantras. In the Bṛhaddevatā—
 
@@ -28204,7 +28418,7 @@ The sūkta beginning अग्निं वो देवं (*agniṃ vo devaṃ
 
 ##### Anuvāda
 
-This sūkta, अग्निं वो देवं (*agniṃ vo devaṃ*), is the third sūkta in the first anuvāka. In it there are ten ṛks. For this sūkta Vasiṣṭha is the ṛṣi; Agni is the deity; the metre is Triṣṭup. In the Anukramaṇikā it is said: अग्निं वो दश (*agniṃ vo daśa*). The ten sūktas that follow from this sūkta अग्निं वो देवं (*agniṃ vo devaṃ*), but leaving out the third and the fourth sūktas, are applied, at the time of reciting the Prātaranuvāka mantras, for the ṛks of Triṣṭup metre connected with the Āgneya-kratu and for the Āśvina-śastra mantras, as is made clear by the sūtra of the Āśvalāyana Śrauta-sūtra, अग्निं वो देवमिति दशानां तृतीयचतुर्थे उद्धरेत् (*agniṃ vo devamiti daśānāṃ tṛtīyacaturthe uddharet*) (A. 4-13) **NOTE**. In the ten-night sacrifice called Vyūḷva, on the eighth day, this sūkta is to be recited as the Ājyaśastra mantras, as is made clear by the sūtra of the Āśvalāyana Śrauta-sūtra, द्वितीयस्याग्निं पो देवमित्याज्यं (*dvitīyasyāgniṃ po devamityājyaṃ*) (Ā. 8-10) **NOTE**.
+This sūkta, अग्निं वो देवं (*agniṃ vo devaṃ*), is the third sūkta in the first anuvāka. In it there are ten ṛks. For this sūkta Vasiṣṭha is the ṛṣi; Agni is the deity; the metre is Triṣṭup. In the Anukramaṇikā it is said: अग्निं वो दश (*agniṃ vo daśa*). The ten sūktas that follow from this sūkta अग्निं वो देवं (*agniṃ vo devaṃ*), but leaving out the third and the fourth sūktas, are applied, at the time of reciting the Prātaranuvāka mantras, for the ṛks of Triṣṭup metre connected with the Āgneya-kratu and for the Āśvina-śastra mantras, as is made clear by the sūtra of the Āśvalāyana Śrauta-sūtra, अग्निं वो देवमिति दशानां तृतीयचतुर्थे उद्धरेत् (*agniṃ vo devamiti daśānāṃ tṛtīyacaturthe uddharet*) (A. 4-13). In the ten-night sacrifice called Vyūḷva, on the eighth day, this sūkta is to be recited as the Ājyaśastra mantras, as is made clear by the sūtra of the Āśvalāyana Śrauta-sūtra, द्वितीयस्याग्निं पो देवमित्याज्यं (*dvitīyasyāgniṃ po devamityājyaṃ*) (Ā. 8-10) **NOTE**.
 
 ### Printed p. 668
 
@@ -28593,7 +28807,6 @@ protect us completely by the gift of cities that are well known, immeasurable, f
 When we present to you, Agni, the sacred offering along with oblations mixed with milk and butter, then protect us, Agni, with those vast unbounded, innumerable golden cities.
 
 #### Ṛk 8
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -29978,7 +30191,6 @@ They propitiate the wise, the manifesting, the sustaining, the enlightener of th
 
 #### Ṛk 3
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -30255,7 +30467,7 @@ This sūkta, प्र वो देवं (*pra vo devaṃ*), is the seventh s�
 
 ##### Particulars
 
-- Maṇḍala 7; Anuvāka 1; Sūkta 7 **NOTE**
+- Maṇḍala 7; Anuvāka 1; Sūkta 7
 - Aṣṭaka 5; Adhyāya 2; Varga 10
 - Number of ṛks in the sūkta: 7
 - Ṛṣi: वसिष्ठः (*vasiṣṭhaḥ*)
@@ -31416,7 +31628,7 @@ is the metre. In the Anukramaṇikā it is said: उषो न पंच (*uṣo
 
 ##### Particulars
 
-- Maṇḍala 7; Anuvāka 1; Sūkta 10**NOTE**
+- Maṇḍala 7; Anuvāka 1; Sūkta 10
 - Aṣṭaka 5; Adhyāya 2; Varga 13
 - Number of ṛks in the sūkta: 5
 - Ṛṣi: वसिष्ठः (*vasiṣṭhaḥ*)
@@ -32538,7 +32750,7 @@ In the recitation of the Prātaranuvāka mantras, this sūkta has its applicatio
 ##### Particulars
 
 - Maṇḍala 7; Anuvāka 1; Sūkta 15
-- Aṣṭaka 5; Adhyāya 2; Varga 8, 19, 20**NOTE**
+- Aṣṭaka 5; Adhyāya 2; Varga 8, 19, 20
 - Number of ṛks in the sūkta: 15
 - Ṛṣi: वसिष्ठः (*vasiṣṭhaḥ*)
 - Deity: अग्निः (*agniḥ*)
@@ -33850,7 +34062,7 @@ This sūkta, beginning आग्ने भव सुषमिधा (*āgne bhav
 
 ##### Particulars
 
-- Maṇḍala 7; Anuvāka 1; Sūkta 18 **NOTE**
+- Maṇḍala 7; Anuvāka 1; Sūkta 18
 - Aṣṭaka 5; Adhyāya 2; Varga 23
 - Number of ṛks in the sūkta: 7
 - Seer: Vasiṣṭha
@@ -34015,7 +34227,6 @@ May Jatavedas render the immortal gods pleased by the sacrifice : let him sacrif
 
 #### Ṛk 5
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -34163,9 +34374,9 @@ In the Mahāvrata-iṣṭi the first fifteen ṛks of this sūkta are to be reci
 
 - Maṇḍala 7; Anuvāka 2; Sūkta 18
 - Aṣṭaka 5; Adhyāya 2; Varga 24, 25, 26, 27, 28
-- Number of ṛks in the sūkta: 35 **NOTE**
+- Number of ṛks in the sūkta: 35
 - Seer: Vasiṣṭha
-- Deity: 1-21 Indra; 22-25 the praise of the gift of Sudās Paijavana **NOTE**
+- Deity: 1-21 Indra; 22-25 the praise of the gift of Sudās Paijavana
 - Metre: Triṣṭup
 
 #### Ṛk 1
@@ -34884,7 +35095,6 @@ Indra, in his might, quickly demolished all their strongholds, and their seven (
 > नि । गव्यवः । अनवः । द्रुह्यवः । च । षष्टिः । शता । सुसुपुः । षट् । सहस्रा ।  
 > षष्टिः । वीरासः । अधि । षट् । दुवःऽयु । विश्वा । इत् । इंद्रस्य । वीर्या । कृतानि ॥ ४ ॥
 
-**NOTE**
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -35032,7 +35242,6 @@ Indra has scattered over the earth the hostile rival of the hero (Sudas) the sen
 
 #### Ṛk 17
 
-**NOTE**
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
@@ -36089,7 +36298,6 @@ Chief leader (of rites), these praises of men addressed to you revert to us, who
 > नू इं॑द्र शूर॒ स्तव॑मान ऊ॒ती ब्रह्म॑जूतस्त॒न्वा॑ वावृधस्व ।  
 > उप॑ नो॒ वाजा॑न्मि मी॒ह्युप॒ स्तीन्न्यू॒यं पा॑त स्व॒स्तिभिः॒ सदा॑ नः ॥
 
-**NOTE**
 
 ##### ॥ पदपाठः ॥ (Pada-pāṭha)
 

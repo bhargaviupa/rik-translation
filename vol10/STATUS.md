@@ -18,7 +18,7 @@ Scan-based legacy workflow. Numeral aids were dropped (they did not help); a sep
 Fully translated.
 
 ## Open items
-The user's numeral files (`vol10/numerals/*.xlsx`, see its README) are available for the numeral pass (`publish/tools/numeral_pass/METHOD.md`). Open flags are in the progress note at the end of the English file.
+The user's numeral files (`archive/vol10/numerals/*.xlsx`, see its README) are available for the numeral pass (`archive/publish/tools/numeral_pass/METHOD.md`). Open flags are in the progress note at the end of the English file.
 
 ## Publication (print PDF)
 Built (`build_vol45.py 10 full`); `vol10/review/vol10_full.pdf`.

@@ -27,3 +27,15 @@
 - 2026-11-18: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en deva 55, en latin 51, en latin-twin 2, kn kannada 89, places 1; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en latin 2; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: kn kannada 1; every change is a row of review/refs_applied.tsv.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (166 entries, 21 sūktas, pp. 2–692); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (166 entries, 21 sūktas, pp. 2–692); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 33 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 5 also in second_pass/open.tsv; 94 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 92 number NOTE rows decided by reading the supplied Kannada; 2 English numbers corrected to the Kannada:
+  - Ṛ. Saṃ. 4-23-8 → Ṛ. Saṃ. 4-25-7 (Kannada ( ೬. స. ೪-೨೫-೭ ) = 4-25-7 for this Ṛk (abbreviation garbled, digits clear); English had 4-23-8)
+  - puraṃdhyā |*) (Ṛ. Saṃ. 10-65-8 → puraṃdhyā |*) (Ṛ. Saṃ. 10-65-83 (Kannada ಋ. ಸಂ. ೧೦-೬೫-೮೩ = 10-65-83 printed after this Ṛk; verse number does not fit but is applied as printed)
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 2 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+- 2026-11-29: Vol 11 "Ṛ. Saṃ. 1 6 2-3" → "1 62-3" (Kannada ೧ ೬೨-೩); "(Ṛ. Saṃ. 5-83-3" → "5-23-2" (Kannada ೫-೨೩-೨), by hand after notes_numbers_apply refused (pair rows).
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 1 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

@@ -1033,3 +1033,16 @@
 | page | old → new | why |
 |---|---|---|
 | 342 | `alloपaḥ` → `allopaḥ` | SECOND-PASS H21: letter of another script inside a Latin word; Kannada ಶ್ನಸೋರಲ್ಲೋಪಃ (śnasor allopaḥ, Pā. 6-4-111) |
+- 2026-11-28 front matter: the editor's Pīṭhike (from the supplied text, translated by tools/rv/en_front.py) inserted in the English file (before '## ') and in the Kannada file; 0 NOTE details in review/preface_notes.tsv.
+- 2026-11-28 (user: Vol 6 title is ಮುನ್ನುಡಿ, source line 155): the page break 'ii.' of the source (line ~172, mid-sentence after 'ಇದರಂತೆ ಇತರ') was not recognised as a page mark by the script; now '<!-- roman ii -->' in the Kannada file and '### Printed p. ii' in the English file, at the same place. No text changed.
+- 2026-11-28 (user: the preface must stand at the very top of the English file, as in the Kannada file): the English Preface section moved, unchanged, to directly under the title line (no line added, lost or changed; checked by script). It had been below the source/page-numbering notes (Vols 1–10) or the status note (Vol 14). Vols 7 and 8: the translator's note said 'placed here between the contents…'; reworded to say it is at the head of the file and where it stands in the book.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (141 entries, 16 sūktas, pp. 1–617); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (139 entries, 16 sūktas, pp. 1–617); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (139 entries, 16 sūktas, pp. 1–617); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 8 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- legacy_to_rk.py: 860 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.

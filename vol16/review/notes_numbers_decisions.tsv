@@ -1,0 +1,5 @@
+id	action	old	new	odd	reason
+2	keep			1	Kannada prints a Latin 4 before ೫೩-೯ (4-೫೩-೯) and cites the verse as ೩-೫೩-೯ elsewhere; printed number does not fit, English follows the print
+3	keep			1	Kannada prints ಋ. ಸಂ. ೩-೫-೨ = 3-5-2; English follows the print (verse cited elsewhere as 3-53-12)
+4	keep			1	Kannada prints (೨೨) twice for verses 21 and 22; English follows the print
+5	keep			1	Kannada prints ೫೨ನೇ ಸೂಕ್ತದ ೨೧ ರಿಂದ ೨೪ (52nd hymn); English follows the print

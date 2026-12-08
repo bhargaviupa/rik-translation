@@ -1,0 +1,10 @@
+{
+ "contents": {
+  "heading": [
+   "॥ Śrīḥ ॥",
+   "Contents of the 12th Volume of the Ṛgveda-saṃhitā"
+  ],
+  "page_note": "Page numbers are the pages of this book."
+ },
+ "_doc": "English front matter of the volume (api_frontmatter.py; a draft for the editor). Strings may contain {{fn: text}} = a footnote. Read by publish/volbook.py (English PDF)."
+}

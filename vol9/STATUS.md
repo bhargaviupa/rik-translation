@@ -18,7 +18,7 @@ Scan-based legacy workflow.
 Translated (complete).
 
 ## Open items
-Numeral pass status: not recorded (`vol9/numerals/` is empty); check `publish/tools/numeral_pass/METHOD.md` before starting one.
+Numeral pass status: not recorded (`archive/vol9/numerals/` is empty); check `archive/publish/tools/numeral_pass/METHOD.md` before starting one.
 
 ## Publication (print PDF)
 Built with `build_vol45.py 9 full` (title page image `assets/title_vol9.jpg`); `vol9/review/vol9_full.pdf`.

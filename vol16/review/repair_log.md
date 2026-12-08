@@ -45,3 +45,15 @@ kn.md: lines 62-67 (Sutra-22 introduction of Sayana, prose in the supplied text)
 - 2026-11-19: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en latin 2; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en latin 1, kn kannada 5; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en kannada 1, kn kannada 1; every change is a row of review/refs_applied.tsv.
+- front matter: the volume's preface (translated by tools/rv/api_front.py) inserted before printed p. 1 in the English and the Kannada file; 10 NOTE rows added at the top of review/notes.tsv.
+- 2026-11-28 (user's preface page scans pre-16.pdf checked): the page of the Pīṭhike on the scan is present in the text; only its page mark was wrong or missing. Kannada: roman mark set; English: '### Printed p. …' set at the same place (vol16: 16 = ix, 18 = viii (was 'vii' twice), 30 = v, the break falls mid-sentence). No text changed.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (128 entries, 31 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (127 entries, 31 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (127 entries, 31 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 1 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 0 also in second_pass/open.tsv; 4 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 4 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+
+- 2026-12-02: English review PDF vol16_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1352 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Clean-up NOT run (dry run paren 83, ownnote 327: ownnote removed content: 'Gist so far' summaries of the bhāṣya on pp. 533, 705, 784 inside *[...]* notes); remarks and footnotes still print. NOTE 21, GLOSS 9, [sic] 118 stay.

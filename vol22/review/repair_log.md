@@ -19,3 +19,14 @@
 - QA total for Vol 22: 48 pages, 6 ERRORs (all repaired), 13 MINORs (10 repaired).
 
 - 2026-11-28: removed `kn_gaps.md` and `kn_full_notes.md` (made by `tools/rv/kn_full.py` for a partial script file of 221 pages, Nov 26). `main` has the complete Kannada Text file of the translation (600 pages, no gaps); the notes described a file that no longer exists. `pubcfg.json` remade from `publish/kan_titles.tsv` (scope confirmed from the English `## Sūkta` headings: Maṇḍala 7, Sūktas 20–80).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (109 entries, 61 sūktas, pp. 1–596); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (109 entries, 61 sūktas, pp. 1–596); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 9 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 1 also in second_pass/open.tsv; 23 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 23 number NOTE rows decided by reading the supplied Kannada; 1 English numbers corrected to the Kannada:
+  - the above Ṛk 2-33-2 → the above Ṛk 2-34-2 (Kannada ಮೇಲಿನ ಋ. ಸಂ. ೨-೩೪-೨ ನೇ ಋಕ್ಕಿನಲ್ಲಿ (2-34-2), also in the page head ಭಾಷ್ಯ. ಋ. ಸಂ. ೨-೩೪-೨)
+
+- 2026-12-02: English review PDF vol22_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1111 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). STATUS.md says 'Done through printed p. 600 (final)' although the progress line is not marked final in the md (prep report: completeness unclear; read vol22/STATUS.md). Clean-up dry run: nothing to remove. NOTE 52, GLOSS 4 print.
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 5 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

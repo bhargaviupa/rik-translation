@@ -101,7 +101,8 @@ def mark_samhita(body):
     return body, n[0]
 
 def pandoc_html(md):
-    md = re.sub(r'(?<=[^\n])\n(?=#{1,6} )', '\n\n', md)     # pandoc needs a blank line before a heading: a page mark glued to the line above was swallowed (Vol 17: pp. 7, 494, 531, 571, 811 lost from the Kannada PDF)
+    md = re.sub(r'(?<=[^\n])\n(?=#{1,6} )', '\n\n', md)
+    md = re.sub(r'(?<=[^\n])\n(?=-{3,}[ \t]*\n)', '\n\n', md)     # '---' straight under a paragraph is a rule here, never a setext heading (Vol 9: a Ṛk's text was turned into an h2 and cut the sūkta)     # pandoc needs a blank line before a heading: a page mark glued to the line above was swallowed (Vol 17: pp. 7, 494, 531, 571, 811 lost from the Kannada PDF)
     r = subprocess.run(['pandoc', '-f', 'markdown-yaml_metadata_block-smart+pipe_tables', '-t', 'html5', '--wrap=none'],
                        input=md, capture_output=True, text=True, check=True)
     return r.stdout
@@ -184,6 +185,22 @@ def preface_en(fe):
     dl = '<br>'.join(html.escape(x) for x in f['dateline']); sg = '<br>'.join(html.escape(x) for x in f['signature'])
     return (f'<section class="preface"><h2>{html.escape(f["title"])}</h2>{paras}'
             f'<div class="sign"><div class="dl">{dl}</div><div class="sg">{sg}</div></div></section>')
+
+def own_preface_html(cfg):
+    """The editor's own Preface to the English Edition (REQUIREMENTS A2, F15): volN/own_preface.json, made by tools/rv/own_preface.py.
+    A paragraph that still holds a {{slot}} is shown as a placeholder (review copy); no file at all gives one placeholder page."""
+    try:
+        if json.loads((PUB / 'frontmatter' / 'order.json').read_text(encoding='utf8')).get('embed'): return ''    # the embedder sets row our_preface (publish/frontmatter/embed.py)
+    except (OSError, ValueError): pass
+    f = ROOT / f'vol{cfg["vol"]}' / 'own_preface.json'
+    if not f.exists():
+        return '<section class="preface"><h2>Preface to the English Edition</h2><div class="placeholder">[Preface to the English edition — to be supplied]</div></section>'
+    d = json.loads(f.read_text(encoding='utf-8'))
+    ph = lambda x: '{{' in x
+    paras = ''.join(f'<p class="placeholder">{html.escape(x)}</p>' if ph(x) else f'<p>{html.escape(x)}</p>' for x in d['paragraphs'])
+    lines = lambda k: '<br>'.join(html.escape(x) for x in d.get(k, []) if not ph(x))
+    sign = f'<div class="sign"><div class="dl">{lines("dateline")}</div><div class="sg">{lines("signature")}</div></div>' if lines('dateline') or lines('signature') else ''
+    return f'<section class="preface own"><h2>{html.escape(d.get("title", "Preface to the English Edition"))}</h2>{paras}{sign}</section>'
 
 def abbreviations_en(fe):
     a = fe['abbreviations']
@@ -322,9 +339,12 @@ def intro_headings(body):
     return re.sub(r'<p><strong>Pīṭhike \(Introduction\)([^<]*)</strong></p>', rep, body)
 
 def printed_at(cfg):
-    """' at PRESS, YEAR' from what the volume's pubcfg has (press and year only where they are known: an empty one is left out, never guessed)"""
-    parts = [x for x in (cfg.get('press', 'Śrī Śāradā Press, Mysore'), cfg.get('year', '')) if x and x.strip()]
-    return (' at ' + ', '.join(parts)) if parts else ''
+    """' at PRINTER, YEAR': the printer of the original is NOT named (user, Dec 1 2026: old press details are not printed); the name comes from
+    publish/release.json "printer" when the user fills it, else the placeholder.  The year of the original's printing, where pubcfg has it, stays."""
+    try: pr = json.loads((PUB / 'release.json').read_text(encoding='utf8')).get('printer', '').strip()
+    except Exception: pr = ''
+    parts = [pr or '[printer to be supplied]'] + ([cfg['year'].strip()] if cfg.get('year', '').strip() else [])
+    return ' at ' + ', '.join(parts)
 
 def front(cfg, lang, fmi, toc_blocks):
     eng = lang == 'eng'
@@ -417,6 +437,12 @@ def references_list_html(cfg, kan=False):
     return ('<section class="abbr refl"><h2>List of references</h2><p class="abintro">The works cited in this volume and the form of each name used in the notes '
             f'(one list for all volumes)</p><table>{head}{body}</table></section>')
 
+def cut_contents_section(md):
+    """('## Table of Contents' section of the English md, up to the next '## ' heading or '---') -> (md without it, the section or '')"""
+    lines = md.split('\n'); i = next((k for k, l in enumerate(lines) if l.strip() == '## Table of Contents'), None)
+    if i is None: return md, ''
+    j = next((k for k in range(i + 1, len(lines)) if lines[k].startswith('## ') or lines[k].strip() == '---'), len(lines))
+    return '\n'.join(lines[:i] + lines[j:]), '\n'.join(lines[i:j])
 def build_eng(cfg, html_only):
     md = (ROOT / cfg['english_md']).read_text(encoding='utf-8')
     md = re.sub(r'\n---\n+\*\*Progress note:\*\*[^\n]*\n*\Z', '\n', md)      # only the closing note line; a stray note inside a file used to delete everything after it (Vol 13 Kannada PDF: 5 pages)
@@ -432,6 +458,7 @@ def build_eng(cfg, html_only):
     md, niast = add_block_iast(md, cfg.get('iast_block_labels', ('संहितापाठः', 'पदपाठः')))
     print(f'[eng] headings added: {added}; Kannada-script quotations converted: {nconv}; IAST lines added to Saṃhitā/Pada blocks: {niast}; ⟦ left: {md.count("⟦")}')
     md = apply_without(md, cfg, 'eng')
+    md, csec = cut_contents_section(md)       # the English contents written into the md (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md): taken out of the body, set as the contents page
     body = pandoc_html(md)
     body, nv = mark_samhita(body); print(f'[eng] verses set in the spaced Saṃhitā style: {nv}')
     toc, st = [], {'n': 0}
@@ -463,10 +490,11 @@ def build_eng(cfg, html_only):
         ab = abbreviations_en(fe) if fe.get('abbreviations') else ''      # Vol 21 has no list of abbreviations
         idx = ''
     else:
-        idx = '' if cfg.get('no_index') else '<section class="toc"><h2>Index of Sūktas</h2><ul>' + ''.join(f'<li class="{"su" if c == "part" else "ch sk"}"><a href="#{h}">{html.escape(l)}</a></li>' for h, l, c in toc) + '</ul></section>'   # pubcfg "no_index": no contents page until the user decides (Vol 30)
+        idx = '' if cfg.get('no_index') else '<section class="toc gen"><h2>Index of Sūktas</h2><ul>' + ''.join(f'<li class="{"su" if c == "part" else "ch sk"}"><a href="#{h}">{html.escape(l)}</a></li>' for h, l, c in toc) + '</ul></section>'   # pubcfg "no_index": no contents page until the user decides (Vol 30)
         ch, blocks = contents_html(cfg) if cfg.get('contents') else ('', []); ab = abbreviations(cfg)
+    if csec: ch = '<section class="econtents">' + pandoc_html(csec) + '</section>'          # the md's own section replaces contents_en.json
     refl = references_list_html(cfg)
-    write(wrap(front(cfg, 'eng', fm(cfg), blocks), ch + '\n' + refl + '\n' + ab + '\n' + idx + '\n' + body, False, cfg['vol']), cfg['out'] + '_Eng', html_only, cfg['vol'])
+    write(wrap(front(cfg, 'eng', fm(cfg), blocks), ch + '\n' + own_preface_html(cfg) + '\n' + refl + '\n' + ab + '\n' + idx + '\n' + body, False, cfg['vol']), cfg['out'] + '_Eng', html_only, cfg['vol'])
 
 def kannada_front_matter_fallback(cfg):
     """Only used when the volume has no preface scans: the supplied text up to the Pīṭhike (the Om line that opens printed p. 1)."""
@@ -581,7 +609,7 @@ def build_kan(cfg, html_only):
     body = re.sub(r'<(h1|h2|h3|h4)(?![^>]*class="lv)[^>]*>(.*?)</\1>', head, body, flags=re.S)        # headings with a level class keep it
     idx = ''
     if toc and not ncont:                 # the original's own contents are the contents of the book where the text has them
-        idx = '<section class="toc"><h2>' + ('ವಿಷಯಸೂಚಿ' if any(c == 'chapter' for h, t, c in toc) else 'ಸೂಕ್ತಸೂಚಿ') + '</h2><ul>' + ''.join(f'<li class="{"su" if c == "part" else "ch sk"}"><a href="#{h}">{html.escape(t)}</a></li>' for h, t, c in toc) + '</ul></section>\n'
+        idx = '<section class="toc gen"><h2>' + ('ವಿಷಯಸೂಚಿ' if any(c == 'chapter' for h, t, c in toc) else 'ಸೂಕ್ತಸೂಚಿ') + '</h2><ul>' + ''.join(f'<li class="{"su" if c == "part" else "ch sk"}"><a href="#{h}">{html.escape(t)}</a></li>' for h, t, c in toc) + '</ul></section>\n'
     labels = '|'.join(['ಸಂಹಿತಾಪಾಠಃ', 'ಪದಪಾಠಃ', 'ಸಾಯಣಭಾಷ್ಯಂ', 'ಪ್ರತಿಪದಾರ್ಥ', 'ಭಾವಾರ್ಥ', 'English Translation\\.', 'ವಿಶೇಷವಿಷಯಗಳು'])
     body = re.sub(rf'<p><em>({labels})</em></p>', r'<p class="lab">\1</p>', body)
     try: ch, blocks = contents_html(cfg, {int(x) for x in re.findall(r'(?m)^### Printed p\. (\d+)', md)}) if cfg.get('contents') else ('', [])

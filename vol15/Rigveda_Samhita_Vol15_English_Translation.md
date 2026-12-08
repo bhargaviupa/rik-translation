@@ -1,30 +1,419 @@
 # Rigveda Samhita — Volume 15 (Kannada → English translation)
 
+## Preface (Pīṭhike)
+
+### Printed p. iii
+
+In this part some limbs of the sacrifice (yajña) have been described. The yajña is not a single rite. Many rites together make up the principal rite called yajña. In it there are many subsidiary rites, such as the milking of the cow, the churning of fire, the bringing of fire, the conveying of Soma, the Ātithya offering, the three savanas (the morning savana, the midday savana and the third savana), and the Ṛtuyāja oblations. Of these, only the Ṛtuyāja oblations, the conveying of Soma and the three savanas have been described in this part. In describing subsidiary rites of the sacrifice of this kind, their meaning has to be explained from two points of view. For in every principal rite performed in sacrifices and the like, the priests called the Hotṛ and the Adhvaryu have their roles. The Hotṛ, or the priests of the Hotṛ group, recite according to the prescribed manner the mantras suited to the occasion of each rite; the Adhvaryu, or the priests who assist the Adhvaryu, carry out the actions proper to the occasion in that rite. However small the actions performed in sacrifices may be, they must be performed according to rule and accompanied by the recitation of mantras. Since the description, method and similar matters of the actions belong to the Adhvaryu group, and since their description is given in the Yajurveda, no discussion of those matters has been made here. But since the discussion of the mantras to be recited by the Hotṛ group in each rite belongs to the Ṛgveda, only the mantras to be recited by the Hotṛ group, and when and how they are to be recited, and similar matters, have been explained here, as stated in the Aitareya Brāhmaṇa. For all matters belonging to the Ṛgveda, such as the explanation of the mantra-procedures recited by the Hotṛ group, are stated in the two Brāhmaṇa works of the Ṛgveda, the Aitareya and the Kauṣītakī. A Brāhmaṇa is a work that explains, for every principal subsidiary rite and every main rite performed in sacrifices and the like, all matters: the rule the Hotṛ must follow, the mantra to be recited, the earlier history connected with that rite, why the rite is to be performed, what fruit is obtained if it is performed in what manner, the fault that arises if it is not performed according to rule, its expiation, and so on. Since the presentation of subject matter in the two Brāhmaṇas mentioned above, the Aitareya and the Kauṣītakī, is more or less the same, and since in the southern country the Kauṣītakī Brāhmaṇa is not widely current and the Aitareya Brāhmaṇa is in use, we have explained all matters connected with the Hotṛ following the Aitareya Brāhmaṇa.
+
+### Printed p. ii
+
+To publish such a Ṛgveda Saṃhitā, extremely ancient, extremely profound, extremely vast, and the foundation of all the śāstras, in simple Kannada together with a critical translation is no easy task. Yet with the weighty aim that through such a great undertaking all people, scholars and common folk alike, may gain growth of knowledge and become worthy of the grace of God, His Highness Śrī Jayachāmarājendra Wodeyar Bahadur, G.C.B., G.C.S.I., the sovereign of the throne of Karnataka, a lover of Vedic learning, himself a scholar, beloved of his subjects and devoted to God, and his Government, are encouraging the publication of this work, which requires great expense, out of their own resources; this must be called the good fortune of the multitude of the people of Karnataka. I pray that the Lord of all, the Veda-Puruṣa, may bestow, in still greater measure, on our generous-minded Sovereign, on his family, on the princess (who bears the name of the mantra Gāyatrī, regarded as the foremost of the Vedic mantras), and on the whole body of his subjects, all wealth, both worldly fruits such as long life, health and prosperity, and the spiritual knowledge that leads to the highest good.
+
+Mysore
+Nandana year, Śrāvaṇa Śukla Pañcamī, Sunday
+Śāka 27-7-1952
+
+Translator:
+H. P. Venkata Rao,
+Āsthāna Mahāvidvān (Great Scholar of the Court).
+
+## Table of Contents
+
+### The Seventh Adhyāya of the Second Aṣṭaka
+
+### Of the Second Maṇḍala:
+
+**24 — The twenty-fourth sūkta, beginning ⟦ಸೋಮಾಮವಿಡ್ಡಿ⟧** — p. 1
+
+Introduction to the sūkta; explanation of the deity ⟦ಬೃಹಸ್ಪತಿ⟧, etc. — p. 1
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 10
+
+Explanation of the words ⟦ಮನ್ಯು⟧ and ⟦ಶಂಬರಾಣಿ⟧, etc. — p. 16
+
+Explanation of the word ⟦ಅಶ್ಮಾಸ್ಯಂ⟧ — p. 22
+
+The glory of the mantra-power of ⟦ಬ್ರಹ್ಮಣಸ್ಪತಿ⟧, etc. — p. 24
+
+On the ⟦ಪಣೆ⟧ (Paṇis), etc. — p. 26
+
+Discussion of the threefold debt (ṛṇatraya) — p. 42
+
+**25 — The twenty-fifth sūkta, beginning ⟦ಇಂಧಾನೋ ಅಗ್ನಿಂ⟧** — p. 49
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 49
+
+**26 — The twenty-sixth sūkta, beginning ⟦ಋಜುರಿಚ್ಛಂಸಃ⟧** — p. 59
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 59
+
+**27 — The twenty-seventh sūkta, beginning ⟦ಇಮಾ ಗಿರ⟧** — p. 68
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 68
+
+Meaning of the word ⟦ಪಾಕ⟧, etc. — p. 91
+
+**28 — The twenty-eighth sūkta, beginning ⟦ಇದಂ ಕವೇರಾದಿತ್ಯಸ್ಯ⟧** — p. 103
+
+Application of the sūkta; its ṛṣi, deity and metre, etc. — p. 103
+
+Explanation of the words ⟦ವ್ರತ⟧ and ⟦ಸುಭಗಾಸಃ⟧ — p. 107
+
+Explanation of the meaning of the word ⟦ಸಿಂಧು⟧ — p. 111
+
+Explanation of the meaning of the word ⟦ವೃಕ⟧ — p. 122
+
+**29 — The twenty-ninth sūkta, beginning ⟦ಧೃತವ್ರತಾ⟧** — p. 125
+
+Application of the sūkta; ṛṣi, deity and metre, etc. — p. 125
+
+**30 — The thirtieth sūkta, beginning ⟦ಋತಂ ದೇವಾಯ⟧** — p. 139
+
+Application of the sūkta; its ṛṣi, deity and metre, etc. — p. 139
+
+Explanation of the meaning of the word ⟦ವೃತ್ರ⟧, etc. — p. 145
+
+The difference between the words ⟦ತೋಕ⟧ and ⟦ತನಯ⟧ — p. 149
+
+**31 — The thirty-first sūkta, beginning ⟦ಅಸ್ಮಾಕಂ ಮಿಶ್ರಾವರುಣಾ⟧** — p. 161
+
+Application; ṛṣi, deity and metre; explanation of meanings — p. 161
+
+Explanation of the meaning of the word ⟦ಗ್ನಾಃ⟧ — p. 168
+
+On the deities ⟦ಅಹಿರ್ಬುಧ್ವ್ಯ⟧ and ⟦ಅಜಏಕಪಾತ್⟧ — p. 173
+
+**32 — The thirty-second sūkta, beginning ⟦ಅಸ್ಯ ಮೇ⟧** — p. 177
+
+Application; ṛṣi, deity and metre, etc. — p. 177
+
+Special application of the ṛk ⟦ರಾಕಾಮಹಂ⟧ — p. 186
+
+Meaning of the word ⟦ರಾಕಾ⟧; the nature of this deity, etc. — p. 186
+
+Special application of the ṛk ⟦ಸಿನೀವಾಲಿ⟧ and description of the nature of the deity of that name, etc. — p. 189
+
+**33 — The thirty-third sūkta, beginning ⟦ಆ ತೇ ಪಿತಃ⟧** — p. 194
+
+Application; ṛṣi, deity and metre; explanation of meanings, etc. — p. 194
+
+Explanation of the word ⟦ರುದ್ರ⟧ — p. 196
+
+Explanation of the meanings of the words ⟦ಋದೂದರಃ⟧, ⟦ಸುಶಿಪ್ರಃ⟧, etc. — p. 205
+
+Special application of the ṛk ⟦ಪ್ರ ಬಭ್ರವೇ⟧ — p. 209
+
+Special application of the ṛk ⟦ಸ್ತುಹಿ ಶ್ರುತಂ ಗರ್ತಸದಂ⟧ — p. 215
+
+**34 — The thirty-fourth sūkta, beginning ⟦ಧಾರಾವರಾ⟧** — p. 224
+
+Application; ṛṣi, deity and metre, etc. — p. 224
+
+Explanation of the word ⟦ಋಜೀಷಿಣಃ⟧, etc. — p. 227
+
+Description of the words ⟦ಅನವಭ್ರರಾಧಸಃ⟧, ⟦ವಯುನಂ⟧, etc. — p. 235
+
+Explanation of the word ⟦ದಶಗ್ವ⟧ — p. 251
+
+Explanation of the ⟦ಪಂಚಹೋತೃ⟧ (the five Hotṛs) — p. 255
+
+**35 — The thirty-fifth sūkta, beginning ⟦ಉಪೇಮಸೃಷ್ಟಿ⟧** — p. 258
+
+Application; ṛṣi, deity and metre, etc. — p. 258
+
+Special application of the ṛk ⟦ಸಮನ್ಯಾ ಯಂತಿ⟧ — p. 263
+
+Special application of the ṛk ⟦ಅಹಾಂನಪಾದಾಹಿ⟧ — p. 275
+
+**36 — The thirty-sixth sūkta, beginning ⟦ಶುಭ್ಯಂ ಹಿನ್ವಾನಃ⟧** — p. 288
+
+Application; ṛṣi, deity and metre, etc. — p. 288
+
+Special application of the ṛk ⟦ಅಮೇವ ನಃ⟧ — p. 293
+
+Explanation of the ⟦ನಿವಿನ್⟧ mantras, etc. — p. 301
+
+### End of the Seventh Adhyāya of the Second Aṣṭaka
+
+### The Eighth Adhyāya
+
+**37 — The thirty-seventh sūkta, beginning ⟦ಮಂದಸ್ವ ಹೋತ್ರಾತ್⟧** — p. 304
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 304
+
+Introduction to the sūkta: on the ⟦ಋತುಯಾಜ⟧ offerings — p. 306
+
+Explanation of the ⟦ಋತುಯಾಜ⟧ offerings (as in the Aitareya Brāhmaṇa and the Taittirīya Saṃhitā) — p. 307
+
+On the deity ⟦ದ್ರವಿಣೋದಾ⟧ — p. 315
+
+Explanation of the words ⟦ಧಿಷ್ಟ್ಯ⟧ and ⟦ಧಿಷಣಾ⟧ — p. 323
+
+**38 — The thirty-eighth sūkta, beginning ⟦ಉದು ಷ್ಯ ದೇವಃ⟧** — p. 331
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 331
+
+On the deity ⟦ಸವಿತೃ⟧ — p. 332
+
+Derivation (nirvacana) and explanation of the word ⟦ವ್ರತ⟧, etc. — p. 336
+
+Usage of the word ⟦ನೂನಂ⟧, etc. — p. 341
+
+On the deities ⟦ಮಿತ್ರ⟧, ⟦ವರುಣ⟧ and ⟦ಅರ್ಯಮಾ⟧ — p. 355
+
+**39 — The thirty-ninth sūkta, beginning ⟦ಗ್ರಾವಾಣೇವ⟧** — p. 370
+
+Application; ṛṣi, deity and metre — p. 370
+
+Usage of the word ⟦ಅಸ್ಮೇ⟧, with examples — p. 381
+
+**40 — The fortieth sūkta, beginning ⟦ಸೋಮಾಪೂಷಣಾ⟧** — p. 388
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 388
+
+Introduction to the sūkta: explanation of the ⟦ಸಂಸ್ತವಿಕ⟧ mantra — p. 389
+
+On the ⟦ಸೋಮ⟧ plant — p. 390
+
+On the deity ⟦ಪೂಷನ್⟧ — p. 394
+
+Explanation of the words ⟦ಸಪ್ತಚಕ್ರಂ⟧, ⟦ಪಂಚರಶ್ಮಿ⟧, etc. — p. 401
+
+**41 — The forty-first sūkta, beginning ⟦ವಾಯೋ ಯೇ ತೇ⟧** — p. 410
+
+Application of the sūkta — p. 410
+
+Ṛṣi, deity and metre — p. 412
+
+The various vehicles of the different deities — p. 414
+
+The particles (nipātas) ⟦ಕಂ⟧, ⟦ಈಂ⟧, ⟦ಇತ್⟧, ⟦ಉ⟧ — p. 418
+
+The eight sons of ⟦ಅದಿತಿ⟧ — p. 421
+
+Derivation (nirvacana), formation of the form, and explanation of the word ⟦ಅಶ್ವಿನಾ⟧, etc. — p. 422
+
+⟦ನಾಸತ್ಯಾ⟧ (the same) [ditto marks in the print] — p. 423
+
+Explanation of the word ⟦ಧಿಷಣಾ⟧, with examples — p. 427
+
+On the ⟦ವಿಶ್ವೇದೇವ⟧ deities — p. 434
+
+Explanation of the meaning of the word ⟦ಬರ್ಹಿಃ⟧ — p. 435
+
+On the ⟦ಮರುದ್ದಣ⟧ (the Marut hosts): the Maruts as sons of Rudra — p. 439
+
+On the goddess ⟦ಸರಸ್ವತೀ⟧, etc. — p. 444
+
+On the river ⟦ಸರಸ್ವತೀ⟧, etc. — p. 447
+
+Preliminary introduction to the rite called ⟦ಸೋಮಪ್ರವಾಹಣ⟧ — p. 457
+
+Explanation of the rite called ⟦ಸೋಮಪ್ರವಾಹಣ⟧, bringing the Soma to the northern altar (as in the Aitareya Brāhmaṇa) — p. 459
+
+How the Gāyatrī, in the form of a hawk, brought the Soma from heaven to earth (as in the Taittirīya Saṃhitā) — p. 467
+
+Concluding introduction to the ⟦ಸೋಮಪ್ರವಾಹಣ⟧ rite — p. 470
+
+**42 — The forty-second sūkta, beginning ⟦ನಿಕ್ರದಜ್ಜನುಷಂ⟧** — p. 476
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 476
+
+On the bird called ⟦ಕಪಿಂಜಲ⟧ — p. 478
+
+Explanation of the meaning of the word ⟦ಸುಮಂಗಲ⟧, etc. — p. 479
+
+Derivation of the word ⟦ವೀರ⟧ — p. 481
+
+Formation of the word ⟦ಸ್ತೇನ⟧, etc. — p. 483
+
+**43 — The forty-third sūkta, beginning ⟦ಪ್ರದಕ್ಷಿಣಿತ್⟧** — p. 484
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 484
+
+On the ⟦ಕಪಿಂಜಲ⟧ bird announcing good omens — p. 488
+
+The mantras, with meaning — p. 490
+
+The supplementary mantras to be recited at the end of the Maṇḍala, with meaning — p. 492
+
+### End of the Second Maṇḍala.
+
+### The Third Maṇḍala.
+
+Introduction: an account of the ṛṣi Viśvāmitra, the seer of the Maṇḍala — p. 494
+
+**1 — The first sūkta, beginning ⟦ಸೋಮಸ್ಯ ಮಾ ತವಸಂ⟧** — p. 494
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 494
+
+Explanation of the word ⟦ಅಚ್ಚೆ⟧ — p. 496
+
+On the meaning of the word ⟦ಅದ್ರಿ⟧ and the formation of its form, etc. — p. 498
+
+Usage of the particle ⟦ಚಿತ್⟧, etc. — p. 503
+
+The various meanings of the word ⟦ಪೂತದಕ್ಷಃ⟧ — p. 504
+
+How Agni hid himself in the waters — p. 506
+
+The threefold origin or transformations of Agni — p. 510
+
+Explanation of the meaning of the word ⟦ಸುಮತಿ⟧ — p. 534
+
+Derivation of ⟦ದಮೂನಾಃ⟧, etc. — p. 538
+
+Explanation of the word ⟦ಜಾತವೇದ⟧ [?] — p. 443
+
+On the deity ⟦ಇಳಾ⟧ — p. 549
+
+The glory of ⟦ವೈಶ್ವಾನರಾಗ್ನಿ⟧ — p. 551
+
+**2 — The second sūkta, beginning ⟦ವೈಶ್ವಾನರಾಯ⟧** — p. 560
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 560
+
+The nature of the ⟦ನಿವಿನ್⟧ mantras, etc. — p. 562
+
+Derivation and explanation of the meaning of the word ⟦ರಥ⟧, etc. — p. 568
+
+The story of the ṛṣi ⟦ಭೃಗು⟧, etc. — p. 573
+
+Explanation of the meaning of the word ⟦ವೃಕ್ತಬರ್ಹಿಷಃ⟧ — p. 577
+
+Agni as the leader of the gods — p. 586
+
+Explanation of the words ⟦ಪ್ರವತ⟧, ⟦ಉದ್ಧತ⟧, ⟦ನಿವತ⟧ — p. 591
+
+Explanation of the meaning of the word ⟦ನಾಕ⟧, etc. — p. 596
+
+Meaning of the word ⟦ಮಾತರಿಶ್ವಾ⟧, formation of its form, etc. — p. 598
+
+**3 — The third sūkta, beginning ⟦ವೈಶ್ವಾನರಾಯ ಪೃಥುಪಾಜಸೇ⟧** — p. 603
+
+Introduction to the sūkta — p. 603
+
+The relation between the Agniṣṭoma and Agni — p. 603
+
+The place of ⟦ವೈಶ್ವಾನರಾಗ್ನಿ⟧ in the Āgnimāruta-śastra, etc. — p. 615
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 616
+
+Meaning of the word ⟦ಧರುಣ⟧, etc. — p. 618
+
+Meaning of the word ⟦ದುವಸ್ಯತಿ⟧, etc. — p. 623
+
+Explanation and derivation of the word ⟦ಹೋತೃ⟧, etc. — p. 626
+
+Derivation, formation of the form and explanation of the word ⟦ಪುರೋಹಿತ⟧, etc. — p. 629
+
+Meaning of the word ⟦ಚಿತ್ತ⟧, etc. — p. 642
+
+On Prajāpati and the year; the eight names of Agni — p. 647
+
+Explanation of the word ⟦ಜೂತಿ⟧ — p. 657
+
+The various meanings of the word ⟦ಪಿತರಾ⟧, etc. — p. 664
+
+**4 — The fourth sūkta, beginning ⟦ಸಮಿತ್ಸಮಿತ್⟧ (the Āprī sūkta)** — p. 665
+
+Introduction to the sūkta — p. 665
+
+General explanation of the Āprī sūktas — p. 665
+
+The difference between the words ⟦ಅಪ್ರೀ⟧ and ⟦ಆಪ್ರ⟧ — p. 672
+
+Application of the sūkta — p. 674
+
+Ṛṣi, deity and metre — p. 675
+
+On the deity ⟦ಸಮಿದ್ಧಃ ಅಗ್ನಿಃ⟧ — p. 677
+
+⟦ತನೂನಪಾತ್⟧ — p. 680
+
+⟦ಈಡ್ಯಃ⟧ (ditto) — p. 683
+
+⟦ಬರ್ಹಿಃ⟧ — p. 686
+
+⟦ದುರಃ⟧ (⟦ದ್ವಾರೋ ದೇವೀಃ⟧) — p. 689
+
+Discussion of the ⟦ಸಪ್ತಹೋತೃ⟧ (the seven Hotṛs), etc. — p. 693
+
+Explanation of the rite called ⟦ಪ್ರಾತಸ್ಸವನ⟧ (the mantras to be recited according to the Aitareya Brāhmaṇa) — p. 693
+
+⟦ಮಾಧ್ಯಂದಿನಸವನ⟧ — p. 694
+
+⟦ತೃತೀಯಸವನ⟧ — p. 695
+
+Explanation of the ⟦ಉನ್ನೀಯಮಾನ⟧ sūktas — p. 696
+
+The ⟦ಉನ್ನೀಯಮಾನ⟧ sūkta to be recited at the time of the ⟦ಪ್ರಾತಃಸವನ⟧ — p. 697
+
+At the time of the ⟦ಮಾಧ್ಯಂದಿನಸವನ⟧ (ditto) — p. 700
+
+At the time of the ⟦ತೃತೀಯಸವನ⟧ (ditto) — p. 701
+
+The mantras to be recited by the ⟦ಸಪ್ತಹೋತೃ⟧ at the time of the ⟦ಪ್ರಾತಃಸವನ⟧ (explanation according to context, etc.) — p. 703
+
+The mantras of the ⟦ಮಾಧ್ಯಂದಿನಸವನ⟧ with explanation — p. 706
+
+Of the ⟦ತೃತೀಯಸವನ⟧ (ditto, ditto) — p. 709
+
+Some special matters concerning the Soma-pressing (⟦ಸೋಮಾಭಿಷವಣ⟧) at the ⟦ತೃತೀಯಸವನ⟧ — p. 711
+
+On the deity ⟦ನಕ್ತೋಷಾಸಾ⟧ — p. 717
+
+⟦ದೈವ್ಯಾ ಹೋತಾರಾ⟧ (ditto) — p. 723
+
+⟦ತಿಸ್ರೋ ದೇವ್ಯಃ⟧ (⟦ಇಳಾ⟧, ⟦ಸರಸ್ವತೀ⟧, ⟦ಭಾರತೀ⟧) — p. 727
+
+⟦ತ್ವಷ್ಟಾ⟧ (ditto) — p. 735
+
+⟦ವನಸ್ಪತಿಃ⟧ (ditto) — p. 740
+
+⟦ಸ್ವಾಹಾಕೃತಯಃ⟧ (ditto) — p. 744
+
+**5 — The fifth sūkta, beginning ⟦ಪ್ರತ್ಯಗ್ನಿರುಷಸಃ⟧** — p. 748
+
+Application of the sūkta; its ṛṣi, deity and metre — p. 748
+
+Derivation and explanation of the meaning of the word ⟦ಸಸಸ್ಯ⟧, etc. — p. 760
+
+⟦ಚರ್ಮ⟧ (ditto, ditto) — p. 760
+
+How Agni pervades the herbs and trees — p. 764
+
+Derivation of the word ⟦ಮಾತರಿಶ್ವಾ⟧ — p. 766
+
+How ⟦ಮಾತರಿಶ್ವ⟧ brought Agni to the earth — p. 769
+
+**6 — The sixth sūkta, beginning ⟦ಪ್ರಕಾರವೋ ಮನನಾ⟧** — p. 773
+
+Application of the sūkta — p. 773
+
+Ṛṣi, deity and metre — p. 774
+
+Explanation of the words ⟦ಕಾರವಃ⟧, ⟦ಸ್ಟ್ರುಕ್⟧, ⟦ದಕ್ಷಿಣಾವಾಟ್⟧, etc. — p. 775
+
+The seven tongues of Agni — p. 777
+
+The gods are fond of the indirect (parokṣa) — p. 779
+
+On the thirty-three deities — p. 790
+
+### End of the contents of the Eighth Adhyāya of the Second Aṣṭaka.
+
+---
+
 ### Printed p. 1
 
 *Note: printed p. 1 was missing from the first pass (it has no running head, so the page splitter did not find it); it is inserted here, before p. 2. Its last sentence breaks off and continues at the top of p. 2.*
 
 *Title page of the volume: invocation, title, and the start of the Pīṭhike. (The supplied text has the Om sign above the invocation; it is left out of the Kannada file, which is Kannada script only, and of the Sanskrit block here.)*
 
-> ॥ श्रीः ॥
-> ॥ श्री गणाधिपतये नमः ॥
-
 > *‖ śrīḥ ‖*
 > *‖ śrī gaṇādhipataye namaḥ ‖*
-
-> वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे ।
-> यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥
-> यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥
-> वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः ।
-> तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥
-
-> *vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame |*
-> *yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*
-> *yasya niśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat |*
-> *nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*
-> *vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ |*
-> *tasmātsarvaprayatnena vedameva sadā japet ‖*
 
 Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā, Part 15. In the Second Aṣṭaka, the Seventh Adhyāya. The twenty-fourth sūkta in the Second Maṇḍala.
 

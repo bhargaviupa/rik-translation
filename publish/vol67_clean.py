@@ -11,7 +11,18 @@ def clean9(vol=9, first=113):
     text = (ROOT / f"vol{vol}" / f"Rigveda_Samhita_Vol{vol}_English_Translation.md").read_text(encoding='utf-8')
     i = text.rfind('**Progress note'); text = text[:i] if i > 0 else text
     k = text.find('## Sūkta %d' % first); front = text[:k]; body = text[k:]
-    out = ['# ' + ADH[vol]]
+    out = []
+    fl = front.split('\n')          # the Pīṭhike (preface of the original) stands before the first sūkta in the English file: keep it (it is page 8 of the common front pages, slot original_preface)
+    ps = next((i for i, l in enumerate(fl) if re.match(r'^## (Pīṭhike|Preface)', l)), None)
+    if ps is not None:
+        pe = next((i for i in range(ps + 1, len(fl)) if re.match(r'^## ', fl[i]) or fl[i].strip() == '---'), len(fl))
+        out.append('# Pīṭhike — Preface of H. P. Venkata Rao')
+        for l in fl[ps + 1:pe]:
+            if re.match(r'^\*\((PDF |Translated at)', l): continue          # a working remark of the file, not text of the preface
+            if re.match(r'^\*\*(Source|Covers|Page offset|Reference aids|Conventions|Status):\*\*', l) or re.match(r'^\*\(Ornament:', l): continue   # set-up notes of the file, not preface text
+            m = re.match(r'^### Printed p\. (\S+)', l)
+            out.append('<div class="pgmark">original p. %s</div>' % m.group(1) if m else l)
+    out.append('# ' + ADH[vol])
     lines = body.split('\n')
     def incipit(i):
         # sūkta heading without a name (Vol 11 from Sūkta 139): first two words of its first IAST Saṃhitā line

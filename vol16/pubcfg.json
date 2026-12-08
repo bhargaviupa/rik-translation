@@ -2,9 +2,9 @@
  "vol": 16,
  "range_line": "Maṇḍala 3 · Sūktas 7–39",
  "adhyaya_line": "First and Second Adhyāyas of the Third Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>Śrī Śakti Electric Press, Mysore",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied]",
  "year": "",
- "press": "Śrī Śakti Electric Press, Mysore",
+ "press": "",
  "kannada_md": "vol16/Rigveda_Samhita_Vol16_Kannada_Text.md",
  "out": "vol16_full",
  "kannada_only": true,
@@ -18,5 +18,7 @@
    "",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "english_md": "vol16/Rigveda_Samhita_Vol16_English_Translation.md",
+ "press_original": "Śrī Śakti Electric Press, Mysore"
 }

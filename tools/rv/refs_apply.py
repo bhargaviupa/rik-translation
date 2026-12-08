@@ -259,7 +259,7 @@ def run(vols, R, placefile, scripts, write):
 
 QMARK = re.compile(r'^[^A-Za-z(]{0,12}(?:\(?as read\)?\s*)?\[\?\]|^\S*\?')
 def questions(vols):
-    """reference numbers still marked doubtful in the English file, per volume (REFERENCES_OPEN_NUMBERS.tsv)"""
+    """reference numbers still marked doubtful in the English file, per volume (archive/references/REFERENCES_OPEN_NUMBERS.tsv)"""
     out = []; print('vol\tdoubtful reference numbers\tnumerals files (volN/numerals/*.xlsx)')
     for v in vols:
         fs = dict(files_of(v))
@@ -276,7 +276,7 @@ def questions(vols):
                 out.append((v, i + 1, '', m.group(), re.sub(r'\s+', ' ', l[max(0, m.start() - 50):m.end() + 40]))); n += 1
         d = os.path.join(ROOT, f'vol{v}', 'numerals'); x = sorted(f for f in os.listdir(d) if f.endswith('.xlsx') and 'Numerals' in f) if os.path.isdir(d) else []
         print(f'{v}\t{n}\t{len(x)}' + (': ' + ', '.join(x[:3]) + (' …' if len(x) > 3 else '') if x else ''))
-    with open(os.path.join(ROOT, 'REFERENCES_OPEN_NUMBERS.tsv'), 'w', encoding='utf8') as f:
+    with open(os.path.join(ROOT, 'archive', 'references', 'REFERENCES_OPEN_NUMBERS.tsv'), 'w', encoding='utf8') as f:
         f.write('vol\tline\twork\tnumber as it stands\ttext\n')
         for r in out: f.write('\t'.join(map(str, r)) + '\n')
     print(f'{len(out)} places written to REFERENCES_OPEN_NUMBERS.tsv')

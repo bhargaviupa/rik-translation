@@ -7,3 +7,18 @@
 - **Nov 18 2026, labelled glosses of quoted passages replaced by the marker `**GLOSS**`** (user, Nov 17 2026, requirement B3.5; gloss session, `docs/GLOSS_PROMPT.md` step 1): 0 by `tools/rv/gloss_marker.py 14 --write`, 3 in single odd forms by a hand list through `gloss_marker.py --list` (exact text, found once in its line); removed text in `review/glosses_removed.tsv`; 2 labelled lines left in `review/glosses_left.tsv` (remarks and "Sense …" renderings, not glosses of a quotation). Checked: every change read before and after (3 of 3); by script: markers added = log rows, brackets, quotation marks and italics balanced. Damaged: 0.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en deva 3, en latin 1, en latin-twin 3, kn kannada 6; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en kannada 1, kn kannada 1; every change is a row of review/refs_applied.tsv.
+- front matter: the volume's preface (translated by tools/rv/api_front.py) inserted before printed p. 1 in the English and the Kannada file; 0 NOTE rows added at the top of review/notes.tsv.
+- 2026-11-28 (user: the preface must stand at the very top of the English file, as in the Kannada file): the English Preface section moved, unchanged, to directly under the title line (no line added, lost or changed; checked by script). It had been below the source/page-numbering notes (Vols 1–10) or the status note (Vol 14). Vols 7 and 8: the translator's note said 'placed here between the contents…'; reworded to say it is at the head of the file and where it stands in the book.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (274 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (271 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (271 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (271 entries, 30 sūktas, pp. 3–947); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-12-02: tools/rv/cleanup_remarks.py 14 all --write (REQUIREMENTS B4.6, B2.6): session 0, paren 244, ownnote 231, twin 0, leaders 0 lines; every removal is a row of review/removed_remarks.tsv.
+
+- 2026-12-02: English review PDF vol14_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1417 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Clean-up run (paren 244, ownnote 231; read: ownnote rows are page/scan/continuation notes, paren rows only ', as printed' clauses, numbers kept; headings equal before/after). [?] 56 and [sic] 81 stay. Word Meaning: 282 lists made (shared WM splits widened for Vols 12/14).
+- 2026-12-02 rebuild: 1421 pages, build 14 (final shared step; Ṛk titles 1466, Word Meaning lists 282 of about 309).

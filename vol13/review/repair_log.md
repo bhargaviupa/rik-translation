@@ -17,3 +17,17 @@
 - Not repaired (QA findings left): the end-of-Ṛk mark "॥ N ॥" after the grammar section is kept in only 39 of 151 grammar sections (pp. 299, 358, 478 among them); 13 Pratipadārtha headwords stand in IAST only; Kannada words inside the composed Sanskrit grammar on pp. 120 and 478; the Special Topics heading and "…" repeated where a topic runs over a page (pp. 247, 457); the Wilson text on the wrong page (pp. 210, 271); small omissions and wordings on pp. 210, 271, 295, 457, 470. QA total for Vol 13: 48 pages, 8 ERRORs (all repaired), 20 MINORs (about half repaired).
 
 - 2026-11-28: removed the stale line `**Progress note:** Done through printed p. 0; nothing translated yet.` (line 6 of the Kannada Text file, left from its empty state; the volume is translated). It made the print build cut the file at that point (Kannada PDF of 5 pages). No other change.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (172 entries, 18 sūktas, pp. 1–652); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (171 entries, 18 sūktas, pp. 1–652); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (171 entries, 18 sūktas, pp. 1–652); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 24 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 3 also in second_pass/open.tsv; 38 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 38 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 0 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+- 2026-11-29: Vol 13 p. 113 metre "8-10" → "8-18" (Kannada ೮-೧೮ as printed, impossible; open.tsv).
+
+- 2026-12-02: English review PDF vol13_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 872 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Completeness unclear: read vol13/STATUS.md (progress note: to p. 657, not marked final). Clean-up dry run: nothing to remove (family C). NOTE 154 print. Sūkta headings without incipit.
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 3 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

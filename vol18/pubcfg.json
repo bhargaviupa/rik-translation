@@ -2,14 +2,14 @@
  "vol": 18,
  "range_line": "Maṇḍala 4 · Sūktas 19–58 and Maṇḍala 5 · Sūktas 1–8",
  "adhyaya_line": "Sixth, Seventh and Eighth Adhyāyas of the Third Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>Sree Sharada Press, Mysore, 1952",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied], 1952",
  "year": "1952",
  "note_style": "NOTE",
  "english_md": "vol18/Rigveda_Samhita_Vol18_English_Translation.md",
  "kannada_md": "vol18/Rigveda_Samhita_Vol18_Kannada_Text.md",
  "supplied_md": "vol18/html/rig_18.md",
  "out": "vol18_full",
- "press": "Śrī Śāradā Press, Mysore",
+ "press": "",
  "assets": "publish/assets/vol18",
  "front": {
   "cover": "cover",
@@ -25,5 +25,6 @@
    "ಋಗ್ವೇದಸಂಹಿತೆಯ ಹದಿನೆಂಟನೆಯ ಭಾಗದ",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "press_original": "Śrī Śāradā Press, Mysore"
 }

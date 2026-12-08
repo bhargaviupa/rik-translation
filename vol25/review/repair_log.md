@@ -93,3 +93,14 @@
 
 - Nov 27 2026 (user: "preface:install"): the translated preface (`review/preface_en.md`, one agent, no NOTE) installed in the English file after the title line as `## Preface (Pīṭhike)`, as in Vols 24 and 29. Nothing else changed.
 - 2026-11-27: tools/rv/kn_headings.py: 79 Sūkta and 794 Ṛk headings (and Maṇḍala headings) added to the Kannada file from the structure of the English file (no other text changed). Sūkta headings stand before the printed "ಮಂಡಲ—M ॥ ಅನುವಾಕ ॥ ಸೂಕ್ತ—N" line; a Pīṭhike printed above that line belongs to the sūkta that follows.
+- 2026-11-28 front matter: the editor's Pīṭhike (source lines 50-73 of vol25/html/rig_25.md) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (122 entries, 79 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (122 entries, 79 sūktas, pp. 1–872); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 7 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 0 also in second_pass/open.tsv; 40 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 40 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+
+- 2026-12-02: English review PDF vol25_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1474 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Family C: clean-up dry run found nothing to remove. NOTE 294, GLOSS 31 print.
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 5 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

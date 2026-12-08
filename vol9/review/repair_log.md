@@ -594,3 +594,14 @@
 | 590 | `8-3-2` → `8-3-3` | NUMBER the supplied text reads 8-3-3 (one digit differs; no other candidate on pages 589-591); 1 occurrence(s) on the page |
 | 595 | `6-1-185` → `6-1-155` | NUMBER the supplied text reads 6-1-155 (one digit differs; no other candidate on pages 594-596); 1 occurrence(s) on the page |
 | 602 | `6-1-168` → `6-1-18` | NUMBER the supplied text reads 6-1-18 (one digit differs; no other candidate on pages 601-603); 1 occurrence(s) on the page |
+- 2026-11-28 front matter: the editor's Pīṭhike (source lines 2-221 of vol9/html/rig_9_1.md) inserted as '## ಪೀಠಿಕೆ' before the first printed page of the Kannada file (tools/rv/kn_front.py); no change to the English file.
+- 2026-11-28 (user: the preface must stand at the very top of the English file, as in the Kannada file): the English Preface section moved, unchanged, to directly under the title line (no line added, lost or changed; checked by script). It had been below the source/page-numbering notes (Vols 1–10) or the status note (Vol 14). Vols 7 and 8: the translator's note said 'placed here between the contents…'; reworded to say it is at the head of the file and where it stands in the book.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 9 sūktas, pp. 2–601); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 9 sūktas, pp. 2–601); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 9 sūktas, pp. 2–601); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- legacy_to_rk.py: 215 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
+- Vol 9 line 452: label '॥ सायणभाष्यम् ॥ — Sāyaṇa-bhāṣya (introduction to Sūkta 113)' set in the form of the other sūktas ('Sāyaṇa's introduction to Sūkta 113'); no other word touched (Dec 7 2026).

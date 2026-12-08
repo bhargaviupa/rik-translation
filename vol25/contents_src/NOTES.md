@@ -1,0 +1,23 @@
+# Vol 25 contents source (2026-11-28)
+- `contents_scan.pdf`: 6 pages, printed pp. iii–viii (iii: no signature shown, heading page; iv, v, vi, vii, viii). It covers the whole printed contents, Sūktas 8.68–103 and 9.1–43 (pp. 1–872). The supplied text (`html/rig_25.md`, lines 75–242) is NOT truncated at p. 556: it runs to Sūkta 9.43 (p. 872) and the colophon; every page of the print is therefore compared with the scan.
+- `contents_kn.md`: the supplied contents text, "…" leaders removed, wrapped print lines joined, ornament comments and signatures (`iv`…`viii`, `ಪುಟಸಂಖ್ಯೆ`) left out. All page numbers of all 133 entries agree with the scan (read at 300 dpi).
+- Corrections to the supplied (OCR) text, read on the scan (the print's ಮ often looks like ನ/ವ; incipits also checked against the Kannada Text file):
+  - `ಪ್ರಭರ್ಮುಣಿ` → `ಪ್ರಭರ್ಮಣಿ` (p. iv; body has ಪ್ರಭರ್ಮಣಿ)
+  - `೮೫. ಆ ನೋ ಹವಂ` → `ಆ ಮೇ ಹವಂ` (p. iv; body: ‘ಆ ಮೇ ಹವಮ್’)
+  - `ದ್ಯುಮ್ನಾ ವಾಂ` → `ದ್ಯುಮ್ನೀ ವಾಂ` (p. iv; body: ‘ದ್ಯುಮ್ನೀ ವಾಮ್’)
+  - `ಅನೂಾಸು ಪಕ್ವಂ` → `ಆಮಾಸು ಪಕ್ವಂ` (p. v; body 8.89: ಆಮಾಸು … ಪಕ್ವಂ)
+  - `ಉಷ್ಟ್ವೋಪಳಿ` → `ಉದ್ಘೇದಭಿ` (p. v; scan and body)
+  - `ಗೌರ್ಧಯುತಿ` → `ಗೌರ್ಧಯತಿ` (p. v; body)
+  - `ಶಾಂತಮಾ ವಃ` → `ಪಾಂತಮಾ ವಃ` (p. v; body: ‘ಪಾಂತಮಾ ವಃ’)
+  - `ಅಸರ್ಶರಾತಿಂ` → `ಅನರ್ಶರಾತಿಂ` (p. v; body; the print's ನ/ಸ is hard to tell: see doubts)
+  - `ಪ್ರ ನಿಮ್ನೇವ` → `ಪ್ರ ನಿಮ್ನೇನೇವ` (p. vii; scan and body)
+  - `ಪುನಾನೋ ಅಕ್ರಮೀದಭಿ … 856` → `556` (p. viii; the supplied text had 856, the scan prints 556: see misprints)
+  - (supplied "ಪ್ರಯೋಗ ನೆಂಬ", "ಸೋಮುವನ್ನು", "ಸಾಮು", "ಸೋಮು" are as printed and kept.)
+- Misprints kept as printed (the user decides):
+  - line 99 (Sūkta 9.10, ಪ್ರ ಸ್ವಾನಾಸಃ), p. vi: printed 555, expected about 655 (between 647 and 664).
+  - line 131 (Sūkta 9.40, ಪುನಾನೋ ಅಕ್ರಮೀದಭಿ), p. viii: printed 556, expected 856 (between 850 and 861).
+  - line 104 (Sūkta 9.13), p. vii: the Kannada ordinal reads `ಹದಿನೂರನೆಯ` (printed so; ಹದಿಮೂರನೆಯ meant). Text, not a number.
+- Doubts (print degraded / glyphs alike): line 75 `ಅನರ್ಶರಾತಿಂ` (second letter ನ or ಸ, body has ನ); line 66 `ಸಪ್ತಸರ್ವತಗಳನ್ನು` (scan seems to read ಸರ್ವತ, body says ಸಪ್ತಪರ್ವತ; kept as read, likely print misprint or glyph confusion for ಪರ್ವತ); line 131 incipit `ಅಕ್ರಮೀದಭಿ` is damaged in the scan (reads ಅಕ್ರಮೀ + a stray mark), completed from the body (ಪುನಾನೋ ಅಕ್ರಮೀದಭಿ); line 133 `ಜನಯನ್ರೋಚನಾ` and line 132 `ಪ್ರ ಯೇ ಗಾವಃ` also have damaged letters in the scan, read from the supplied text and the body (ಪ್ರ ಯೇ ಗಾವೋ in body; contents prints ಗಾವಃ, kept); line 134 `ಯೋ ಅತ್ಯ ಇವ` damaged letters, as supplied. Print has `ಪ್ರಾಸ್ಯ ಧಾರಾಃ`, `ಪವಸ್ವ ದೇವವೀಃ`, `ಪವಸ್ವ ದಕ್ಷಸಾಧನಃ`, `ಸಮಿದ್ಧೋ ವಿಶ್ವತಃ` with visarga where the body's verse text differs: kept as printed. Sūkta 9.2/9.25 incipits in the English are copied from these lines.
+- Closing marker `<!-- end of contents -->` is not print. Wrapped entries joined: lines 24, 25, 57, 64, 67, 68, 79, 83.
+- Printer's colophon (p. viii): "Printed by K. Venkatasubbiah, at Sri Vinayak Printig Works, Mysore." (misspelled "Printig" in print; the scan shows "Printi-g"). Press: Śrī Vināyak Printing Works, Mysore. (The title page names Śrī Chāmuṇḍeśvarī Electric Press, Mysore, for this volume: dispatcher to decide which is the press of Vol 25.)
+- `contents_en.tsv`: one row per parsed block (133); `../contents_en.json` made by `make_contents_en.py 25 --end 'end of contents'`. Line 5 and line 2/3 headings are the first-adhyāya headings of the volume.

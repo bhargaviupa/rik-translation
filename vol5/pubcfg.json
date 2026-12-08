@@ -2,13 +2,12 @@
  "vol": 5,
  "range_line": "Maṇḍala 1 · Sūktas 47–61 and the Pariśiṣṭa",
  "adhyaya_line": "Fourth Adhyāya of the First Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>Śrī Cāmuṇḍeśvarī Electric Press, Mysore, 1950",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied], 1950",
  "year": "1950",
- "press": "Śrī Cāmuṇḍeśvarī Electric Press, Mysore",
+ "press": "",
  "kannada_md": "vol5/Rigveda_Samhita_Vol5_Kannada_Text.md",
  "out": "vol5_full",
- "kannada_only": true,
- "_note": "Kannada book only (publish/pubcfg_kan.py from publish/kan_titles.tsv: scope: REQUIREMENTS L, running heads; press and year: colophon (\"Mysore, 1950\")). The English book of this volume has no print build yet.",
+ "_note": "Both books by volbook.py (Dec 7 2026; md headings brought to the standard marks by tools/rv/legacy_to_rk.py). Kannada book: publish/pubcfg_kan.py from publish/kan_titles.tsv.",
  "supplied_md": "vol5/html/rig_5_1.md",
  "contents": {
   "start": "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ",
@@ -18,5 +17,10 @@
    "",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "press_original": "Śrī Cāmuṇḍeśvarī Electric Press, Mysore",
+ "english_md": "vol5/Rigveda_Samhita_Vol5_English_Translation.md",
+ "no_index": true,
+ "strip_remarks": true,
+ "footnotes": false
 }

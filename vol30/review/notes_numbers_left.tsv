@@ -1,0 +1,70 @@
+class	window	printed page	question	words before the mark
+differ	w0007	12	verse number printed ೧ (1); the sequence suggests 11	
+competing	w0013	14	ಸಿ, ೧೦-೪೬, ೪೭ printed; abbreviation ಸಿ. not in the list, read "Si."	ಿ ।⟧ ⟦ಸಮಸ್ಮಿಞ್ಚಾಯಮಾನ..................ದೇವಾ⟧ (Si. 10-46, 47) 
+no_kannada_number	w0019	22	ಎಂಟು ಋಕ್ಕುಗಳಲ್ಲಿ "eight Ṛks" but only two references given	It is used in eight Ṛks; nowhere else. 
+no_kannada_number	w0044	46	reference 11-5-19 is not in the supplied text of these pages in this form	ಸಖ್ಯಮಸ್ತಿ ಪುನರ್ಗೃಹಾನಿಹೀತಿ ಹೈವೈನಂ ತದುವಾಚ ।⟧ Śa. Brā. 11-5-19 
+no_kannada_number	w0080	82	ತಪ್ತನಬಿತಿ printed; the Sanskrit rule-reference is garbled	 a man falls ill, you cure him (⟦ನಿಷ್ಕೃಥ⟧: you restore him).
+competing	w0110	112	reference printed in garbled script (వి. ೨-೧೨), read as Ni. 2-12	್ರಹ್ಮಾಸೀತ್ ಸೋಽಸ್ಮೈ ವಾಚಮಯಚ್ಛತ್ ಬೃಹದುಪವ್ಯಾಖ್ಯಾತಂ ॥⟧ (Ni. 2-12)
+differ	w0183	185	Ni. 2-15 as printed in the bhāṣya; the Kannada Special Topics cites this passage as ನಿ. ೯-೧೫	ಮಧ್ಯೆ⟧: the end of a course is also called kāṣṭhā (Ni. 2-15)
+differ	w0226	226	ಏಕಾದಶಷಟ್ಕೈಕಾದಶಕೇ in the Sanskrit; the Kannada Anuvāda prints the syllable counts as ೧, ೬, ೧೧	 ಗಾಯತ್ರೀ ವೇತಿ ॥⟧. He adds that the viniyoga has been stated.
+competing	w0239	245	ಸೂಕ್ತ—೧೮೬ printed; the sūkta is 106 elsewhere on the page	Sūkta 106. Maṇḍala 10. Anuvāka 9. Sūkta 186. 
+no_kannada_number	w0289	292	ಯುಗ್ಮ "even" vs. the Kannada text "other odd-numbered Ṛks" (ಅಸಮಸಂಖ್ಯೆಯ) here; text of the verse and gloss do not agree	
+no_kannada_number	w0319	319	reference printed as 10-85-41 in the introduction and 10-85-4 after the verse	
+differ	w0331	331	verse number printed ೨೪ with translation numbered 1; the verse is 23 in sequence	nto the middle of a lake on the mountain called Śaryaṇāvat. 
+differ	w0362	366	Ṛk number printed ೧೧ although the preceding Ṛk was numbered ೯	
+competing	w0368	372	ref. ೪-೮-೧೨ printed; the passage is elsewhere 4-18-12	en your father was seized by the foot and harmed?" (4-8-12) 
+competing	w0386	389	reference printed in Kannada as "CO-C30-೫", garbled; numbers not readable	
+no_kannada_number	w0392	394	reference 1-61-10 is not in the supplied text of these pages in this form	ow on and join the ocean. (1-32.5; 1-32-1; 1, 57.6; 1-61-10 
+no_kannada_number	w0398	398	reference 9-15-9 is not in the supplied text of these pages in this form	(9-15-9 
+competing	w0398	400	ಕೊನೆಯ ಉಲ್ಲೇಖ "(೬ ac.a)" garbled; the reference cannot be read	(6 ac.a)
+no_kannada_number	w0398	401	reference 8-9-20 is not in the supplied text of these pages in this form	(8-9-20 
+no_kannada_number	w0398	402	reference printed with Latin digits "5-22-9, 51"; unclear	(5-22-9, 51)
+no_kannada_number	w0398	402	reference printed in Gurmukhi-like digits; cannot be read	(ਤ-੨੩-੩੩)
+no_kannada_number	w0398	403	reference printed as ಅ-ಆ-ಇ; unreadable	(A-Ā-I)
+no_kannada_number	w0398	403	reference 10-54-3 is not in the supplied text of these pages in this form	(10-54-3 
+differ	w0410	413	reference printed as ೧೦-೨-೧೧ after the 10-103 series; perhaps ೧೦-೧೦೩-೧೧	
+no_kannada_number	w0416	416	reference begins with the letter ತ instead of a number	(⟦ತ-೭೪-೧೩⟧) 
+no_kannada_number	w0416	416	reference begins with the letter ಟ instead of a number	(⟦ಟ-೭-೫⟧) 
+differ	w0416	417	reference ೨-೧೦-೮ printed; on the next line the stray reference ೯-೧೧-೮೮ also stands	(2-10-8) 
+no_kannada_number	w0416	421	reference 6-68-10 is not in the supplied text of these pages in this form	(6-68-10 
+no_kannada_number	w0422	422	reference printed as (7-1552-0), garbled	(7-1552-0)
+no_kannada_number	w0422	422	reference printed thus, garbled	(C-2538-2 : C.77-5)
+no_kannada_number	w0422	425	reference printed as ತ್ರೈ. ಸಂ. (Tai. Saṃ. assumed); number 2-53-2-1 as printed	(Tai. Saṃ. 2-53-2-1)
+differ	w0428	429	ಗಂತದಶನಾದಿಗಳಿ೦ದ printed; the word is unclear (ಗಂತದಶನ), rendered only as "through his … and the like"	 our strength, our brilliance, has stayed behind in Vṛtra." 
+competing	w0434	438	reference printed with a non-Kannada letter (సి. ೧-೫); read as Ni.	ಸಂಪ್ರದಿತ್ಸಾಂಚಕಾರ । ಸ ಇಂದ್ರ ಏತ್ಯ ಪರಿದೇವಯಾಂಚಕ್ರೇ ।⟧ (Ni. 1-5) 
+no_kannada_number	w0440	441	reference 10-131-4 is not in the supplied text of these pages in this form	⟦ಯುವಂ ಸುರಾಮಮಶ್ವಿನಾ ನಮುಚಾವಾಸುರೇ ಸಚಾ⟧ (Ṛ. Saṃ. 10-131-4 
+no_kannada_number	w0470	471	reference 3-3-74 is not in the supplied text of these pages in this form	ೇಞ್⟧ (to call) and is irregularly formed by (Pā. Sū. 3-3-74 
+differ	w0488	490	ನೂರ ಹದಿಮೂರನೆಯ ಸೂಕ್ತವು printed before this sūkta, while the particulars give ಸೂಕ್ತ-೧೧೪	
+competing	w0494	496	reference printed ತ್ವೈ. ಆ. ೮-೬; read as Tai. Ā.	s the śruti says: ⟦ಸೃಷ್ಟ್ವಾ ತದೇವಾನುಪ್ರಾವಿಶತ್⟧ (Tai. Ā. 8-6).
+competing	w0506	506	ಐ. ಆ. ೧-೩-೮ is followed by a second line printed ಇ. ಆ. ೧-೩-೮; read as a duplicate of the same reference	್ರಧಾ ಪಂಚದಶಾನ್ನ್ಯುಕ್ಥೇತಿ ಪಂಚ ಹಿ ದಶತೋ ಭವಂತಿ ॥⟧ (Ai. Ā. 1-3-8) 
+differ	w0542	544	reference printed ಕೃ. ಉ. (also ೩-೯ on p. 547); Taittirīya Upaniṣad (ತೈ. ಉ.) intended? abbreviation transliterated Kṛ. U.	
+no_kannada_number	w0554	557	reference 4-1-30 is not in the supplied text of these pages in this form	ತಾಪಿ ಚಾಪರೀಷು⟧: the form is made with ⟦ಜೀಪ್⟧ (Pā. Sū. 4-1-30 
+no_kannada_number	w0572	573	reference 6-101-3 is not in the supplied text of these pages in this form	use madness and destroy the power of speech (A. Ve. 6-101-3 
+no_kannada_number	w0572	573	reference 7-104-21 is not in the supplied text of these pages in this form	he Yātudhānas scatter the offered oblations about (7-104-21 
+differ	w0584	585	printed ೧೦೯ here, while the next line and the head say ೧೧೯	Sūkta—109 
+no_kannada_number	w0590	593	reference 1-4 is not in the supplied text of these pages in this form	 ಸಮುಚ್ಚಯಾರ್ಥೇ ಭವತಿ । ವಾಯುರ್ವಾ ತ್ವಾ ಮನುರ್ವಾ ತ್ವಾ ।⟧ (Ni. 1-4 
+differ	w0640	645	ಆ. ಗೃ. ೧-೪-೮ printed here, but the bhāṣya block has ೧-೪-೪	 ಇತಿ ತಿಸೃಭಿಃ ಪ್ರಜಾಪತೇ ನ ತ್ವದೇತಾನ್ಯನ್ಯ ಇತಿ ಚ⟧ (Ā. Gṛ. 1-4-8).
+no_kannada_number	w0778	778	reference 1-4-23 is not in the supplied text of these pages in this form	d: ⟦ಪ್ರಕೃತಿಶ್ಚ ಪ್ರತಿಜ್ಞಾದೃಷ್ಟಾಂತಾನುಪರೋಧಾತ್⟧ (Ve. Sū. 1-4-23 
+no_kannada_number	w0790	795	reference 10-90-6 is not in the supplied text of these pages in this form	ghee, summer its fuel, autumn its oblation (Ṛ. Saṃ. 10-90-6 
+differ	w0802	803	ಆ. ೭-೮ printed in the Kannada; the Sanskrit bhāṣya has ಆ. ೭-೪	⟦ಕದ್ವಂತಃ ಪ್ರಗಾಥಾ ಅಪ ಪ್ರಾಚ ಇಂದ್ರ ವಿಶ್ವಾ ಅಮಿತ್ರಾನ್⟧ (Ā. 7-8). 
+differ	w0916	921	ಧನಾರ್ಥಿಃ ೩ ॥ ೫೪ ॥ printed: stray "೩" after the last word of verse 54	ಾ ದ್ವಿಷತೋ ವಿಂದತೇ ಧನಂ । ಅಥವಾ ಜಪ್ಯಮೇವ ಸ್ಯಾದ್ರಾಯಸ್ಪೋಷಧನಾರ್ಥಿಃ⟧ 
+competing	w0953	955	ಅಶ್ವನಾಮಗಳಲ್ಲಿಯೂ (ನಿ. ೨-೨೭) printed here, but ನಿ. ೨-೨೨ a few lines above for the same horse names	 rays (Ni. 2-15) and among the names of the horse (Ni.2-27) 
+differ	w0953	955	೧೮ನೇ ಮಂಡಲದ ೧೭೮ನೇ ಸೂಕ್ತ printed; 18th maṇḍala? elsewhere in the same text ಋ. ಸಂ. ೧೦-೧೭೮	anemi Tārkṣya, is the seer of sūkta 178 of the 18th maṇḍala 
+differ	w1074	1074	ಐ. ಆ. ೪-೧-೧ in the Sanskrit block, but ೫-೧-೧ in the Kannada Anuvāda; both kept as printed	s: ⟦ತೀವ್ರಸ್ಯಾಭಿವಯಸೋ ಅಸ್ಯ ಪಾಹೀತಿ ಮಾಧ್ಯಂದಿನೇ⟧ (Ai. Ā. 4-1-1). 
+differ	w1111	1116	ಆ ಗೃ. ೩-೭-೭ printed with "i" after it in the bhāṣya; abbreviation ಆ. ಗೃ. read as Ā. Gṛ.	evāḥ kapota iti pratyṛcaṃ juhuyāj japed vā" (Ā. Gṛ. 3-7-7). 
+no_kannada_number	w1137	1139	reference 1-135-4 is not in the supplied text of these pages in this form	and with Indra and to drink Soma before all others (1-135-4 
+differ	w1143	1148	the printed reference shows "(೨, ೧-೧೭)" and "(ನಿ. ೧-೧೭)" together; Ni. 1-17 kept	ಾನ್ ಇತಿ ಸೃತಿರುಪಸೃಷ್ಟೋ ವಿಮೋಚನೇ ತಸ್ಮಾದವಗೃಹ್ಣಂತಿ ॥⟧ (Ni. 1-17) 
+differ	w1149	1152	Kannada Anuvāda quotes ಆ. ೮-೬ and ಆ. ೯-೯ as printed; the sūtra is attributed to Āśvalāyana Śrauta Sūtra by the Kannada	
+differ	w1161	1164	ಸೂಕ್ತ-೧೨೨ printed, while the running head and the heading say 172	Sūkta 122
+differ	w1197	1197	ಕೃ. ಆ. ೨-೨ printed; abbreviation not in the list; Tai. Ā.?	್ರಹ್ಮೇತಿ ಬ್ರಹ್ಮೈವ ಸನ್ಬ್ರಹ್ಮಾಪ್ಯೇತಿ ಯ ಏವಂ ವೇದ ॥⟧ (Kṛ. Ā. 2-2)
+differ	w1197	1197	ಕೃ. ಉ. ೪-೧೪ printed; abbreviation not in the list; Tai. U.?	ದ್ಯಾ ತಪತಿ ಯ ಏಷೋಽನ್ತರಾದಿತ್ಯೇ ಹಿರಣ್ಮಯಃ ಪುರುಷಃ ॥⟧ (Kṛ. U. 4-14)
+differ	w1197	1197	శ్రీ. ఆ. ೨-೨ printed in Telugu script; Tai. Ā.?	ಾದಿತ್ಯೋ ಬ್ರಹ್ಮೇತಿ ಬ್ರಹ್ಮೈವ ಸನ್ಬ್ರಹ್ಮಾಪ್ಯೇತಿ ॥⟧ (Śrī. Ā. 2-2)
+differ	w1197	1199	ಕೃ. ಉ. ೨-೬ printed; abbreviation not in the list; Tai. U.?	ಯದಿದಂ ಕಿಂಚ । ತತ್ಸೃಷ್ಟ್ವಾ । ತದೇವಾನು ಪ್ರಾವಿಶತ್ ।⟧ (Kṛ. U. 2-6)
+differ	w1216	1221	ಆ. ೪-೧೩ printed here, but the bhāṣya (b11) cites ಆ. ೫-೧೩	na Śrauta-sūtra ⟦ಶ್ರಾತಂ ಹವಿರಿತ್ಯುಕ್ತಃ⟧ … *anvāha* (Ā. 4-13).
+differ	w1222	1226	reference printed as a garbled abbreviation followed by ೧-೨೦; read here as Ni. 1-20	iven the Nirukta: ⟦ಮೃಗೋ ನ ಭೀಮಃ ಕುಚರೋ ಗಿರಿಷ್ಠಾಃ⟧ (Ni. 1-20). 
+differ	w1228	1229	ಅ. ೪-೬ printed in the block; the Anuvāda has ಆ. ೪-೬; read as Āśvalāyana	lso given in the sūtra: ⟦ಗಣಾನಾಂ ತ್ವಾ ಪ್ರಥಶ್ಚ ಯಸ್ಯ⟧ (Ā. 4-6) 
+differ	w1228	1230	ಋಷಿಃ line prints "೭. ಘರ್ಮಃ ಸೌರ್ಯಃ"; the third Ṛk is expected	 Pratha Vāsiṣṭha; 2. Saprathas Bhāradvāja; 7. Gharma Saurya 
+differ	w1240	1246	the second and third verses both bear the number ೨ in print	 ನಾರ್ಯಾಂ ಗವೀನ್ಯಾಂ । ಪುಮಾಂಸಂ ಪುತ್ರಾನಾ ಧೇಹಿ ದಶಮೇ ಮಾಸಿ ಸೂತವೇ ॥⟧
+differ	w1265	1265	ಮಂಡಲ-೮ printed in the particulars of this sūkta, while the running heads give ಮಂ. ೧೦; kept as printed	
+differ	w1265	1265	ಆ. ೮-೧೨ in the Kannada Anuvāda, ಆ. ೮-೧೩ in the bhāṣya; both kept as printed	ಪೃಶ್ನಿರಕ್ರಮೀದಿತ್ಯುಪಾಂಶು ತಿಸ್ರಃ ಪರಾಚೀಃ ಶಸ್ತ್ರಾ ।⟧ (Ā. 8-13). 
+no_kannada_number	w1265	1269	reference 3-12-9-1 is not in the supplied text of these pages in this form	ಯಜುರ್ವೇದೇ ತಿಷ್ಠತಿ ಮಧ್ಯೆ ಅಹ್ನ ಇತ್ಯಾದಿ ।⟧ (Tai. Brā. 3-12-9-1 

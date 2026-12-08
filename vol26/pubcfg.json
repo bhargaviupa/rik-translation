@@ -2,7 +2,7 @@
  "vol": 26,
  "range_line": "Maṇḍala 9 · Sūktas 44–100",
  "adhyaya_line": "First to Fourth Adhyāyas of the Seventh Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied]",
  "year": "",
  "press": "",
  "kannada_md": "vol26/Rigveda_Samhita_Vol26_Kannada_Text.md",
@@ -18,5 +18,6 @@
    "",
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
- }
+ },
+ "english_md": "vol26/Rigveda_Samhita_Vol26_English_Translation.md"
 }

@@ -1,13 +1,8 @@
 # Volume 1 cleaning audit
 
 - **removed (draft header / front-matter description)** (draft line 1): # Rigveda Samhita — Volume 1 (Kannada → English Translation)
-- **removed (draft header / front-matter description)** (draft line 3): *Source: 01_Rigveda_Samhitha_Volume_1.pdf (945 pages, scanned, Kannada script)* *Sanskrit quotations/mantras are given in Devanagari script alongside an IAST transliteration and English rendering.*
-- **removed (draft header / front-matter description)** (draft line 6): ---
-- **removed (draft header / front-matter description)** (draft line 8): ## Front matter (pages 1–5)
-- **removed (draft header / front-matter description)** (draft line 10): - **Page 1 (Title page):** *Rigveda Samhita*, Part 1 (*"with Introduction and Sayana's Commentary Preface"*) — ornate title page with images of deities. - **Page 2:** Publication notice — "Published by the gracious permi…
-- **removed (draft header / front-matter description)** (draft line 15): ---
-- **removed (remark in a page heading)** (draft line 112): ### Page xi (bibliography, continued)
-- **removed (remark in a page heading)** (draft line 183): ### Page xi (closing of the Preface)
+- **removed (remark in a page heading)** (draft line 98): ### Page xi (bibliography, continued)
+- **removed (remark in a page heading)** (draft line 169): ### Page xi (closing of the Preface)
 - **converted to note (gap filled)** (draft line 717): printed pages 17–24, originally missing from the source scan, were supplied from a second, more complete scan of this same edition and are translated below.
 - **removed (remark in a page heading)** (draft line 962): ### Page 25 *(resuming mid-paragraph)*
 - **removed (page-turn heading: text continues)** (draft line 1618): ### Page 65 — The Bashkala Samhita, continued

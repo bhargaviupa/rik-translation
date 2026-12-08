@@ -2,13 +2,12 @@
  "vol": 9,
  "range_line": "Maṇḍala 1 · Sūktas 113–121",
  "adhyaya_line": "Eighth Adhyāya of the First Aṣṭaka",
- "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā",
+ "imprint": "Śrī Jayacāmarājendra Vedaratna-mālā<br>[printer to be supplied]",
  "year": "",
  "press": "",
  "kannada_md": "vol9/Rigveda_Samhita_Vol9_Kannada_Text.md",
  "out": "vol9_full",
- "kannada_only": true,
- "_note": "Kannada book only (publish/pubcfg_kan.py from publish/kan_titles.tsv: scope: REQUIREMENTS L; no colophon in the Kannada file). The English book of this volume has no print build yet.",
+ "_note": "Both books by volbook.py (Dec 7 2026; md headings brought to the standard marks by tools/rv/legacy_to_rk.py). Kannada book: publish/pubcfg_kan.py from publish/kan_titles.tsv.",
  "supplied_md": "vol9/html/rig_9_1.md",
  "contents": {
   "source": "vol9/contents_src/contents_kn.md",
@@ -20,5 +19,9 @@
    "ವಿಷಯಾನುಕ್ರಮಣಿಕೆ"
   ]
  },
- "contents_en": "vol9/contents_en.json"
+ "contents_en": "vol9/contents_en.json",
+ "english_md": "vol9/Rigveda_Samhita_Vol9_English_Translation.md",
+ "no_index": true,
+ "strip_remarks": true,
+ "footnotes": false
 }

@@ -34,3 +34,19 @@
 - 2026-11-18: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: en deva 36, en latin 53, en latin-twin 3, kn kannada 61; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (../../../tmp/claude-0/-home-user-rik-translation/c297b4c4-404a-5969-9329-baebf0e5ffee/scratchpad/refs_unify.tsv), numbers untouched: en latin 3, kn kannada 15; every change is a row of review/refs_applied.tsv.
 - 2026-11-26: tools/rv/refs_apply.py: reference names made uniform by the one list (rv/references.tsv), numbers untouched: kn kannada 1; every change is a row of review/refs_applied.tsv.
+- 2026-11-28 (user's preface page scans pre-18.pdf checked): the page of the Pīṭhike on the scan is present in the text; only its page mark was wrong or missing. Kannada: roman mark set; English: '### Printed p. …' set at the same place (vol18: 16 = ix, 18 = viii (was 'vii' twice), 30 = v, the break falls mid-sentence). No text changed.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (247 entries, 46 sūktas, pp. 1–849); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (242 entries, 48 sūktas, pp. 1–849); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (242 entries, 48 sūktas, pp. 1–849); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 31 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 3 also in second_pass/open.tsv; 52 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 52 number NOTE rows decided by reading the supplied Kannada; 5 English numbers corrected to the Kannada:
+  - (9-106-8) → (9-06-8) (Kannada ೯-೦೬-೮ (9-06-8) as printed; 106 is a guess, print followed)
+  - (4-30-14 → (4-34-14 (Kannada ೪-೩೪-೧೪ (4-34-14) on p. 231)
+  - (1-8-59-5) → (1-859-5) (Kannada ೧-೮೫೯-೫ printed (1-859-5); impossible sūkta, print followed)
+  - (6-71-1, 2) → (6-711, 2) (Kannada ೬-೭೧೧, ೨ printed (6-711, 2); impossible, print followed)
+  - Ṛk 10-72-7 → Ṛk 11-72-7 (Kannada ೧೧-೭೨-೭ printed (11-72-7); Maṇḍala 11 impossible, print followed)
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 5 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

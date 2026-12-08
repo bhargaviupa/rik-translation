@@ -1,6 +1,588 @@
 # Rigveda Samhita, Volume 14 — English Translation (from the supplied machine-read text)
 
+## Preface (Pīṭhike)
+### Printed p. i
+Foreword.
+
+In this part the first Maṇḍala is completed, and about half of the second Maṇḍala is completed. Of the ten Maṇḍalas in the Ṛgveda, the first Maṇḍala and the last, the tenth, are larger in extent than the other Maṇḍalas; moreover, in the two together there are a total of one hundred and ninety-one sūktas and many mantra-seers (ṛṣis), and there is also a variety of subject-matter. For these reasons and for other reasons too, these two Maṇḍalas hold a place of prominence in the Ṛgveda. For that very reason we have written out and explained the first Maṇḍala at length. It is no exaggeration to say that, until now, no such extensive translation and explanation of the Ṛgveda has been published anywhere, whether in the Kannada language or in other languages. From now on, the explanation on certain specific subjects will be collected as far as possible and printed. In keeping with this method, from now on the grammar section will be left out; and in cases where many subjects that arose earlier have to be explained again, only the page numbers of the earlier parts where those subjects occur will be indicated.
+
+The labour that the scholars of this country in former times, and the Western scholars, have put into the research and criticism of the Vedas is no small matter. Rendering into the Kannada language the essence of the rare works that are the fruit of their immense labour, searching out and adding, with great effort, many related subjects along with it, and making the work worthy of the respect of all, so as to give encouragement to the Kannada language and to the people who speak Kannada, and so that people may easily understand the meanings of the Vedas and become fit for the grace of God: with this good purpose His Highness the Maharaja and his Government have undertaken this enterprise, which requires great expense. It is the duty of everyone to help and cooperate in such a good work.
+
+To publish such a Ṛgveda Saṃhitā, extremely ancient, extremely profound, extremely extensive and the foundation of all the śāstras, in simple Kannada with critical discussion is not an easy task. Yet with the lofty purpose that, through such a great undertaking, all people, scholars and laymen alike, may gain an increase of knowledge and become fit for the grace of God, the Lord of the throne of Karnataka, a patron of Vedic learning, himself a scholar, beloved of his subjects and devoted to God, Śrī Jayachamarajendra Wodeyar Bahadur, G.C.B., G.C.S.I., the great and gracious Sovereign, is encouraging this publication, which requires great expense, with his generous patronage; this must be called the merit of the multitudes of the people of Karnataka. To such generous-minded
+
+### Printed p. ii
+our Sovereign, and to his family, to the Princess (who bears the mantra-name Gāyatrī, the mantra regarded as the most important among the Vedic mantras), to the second Princess, and to the whole multitude of subjects, I pray that the Lord of all, the Vedic Person, may graciously bestow in abundance all wealth, the worldly fruits such as long life, health and prosperity, and also the spiritual knowledge that leads to the highest goal.
+
+Mysore
+Śrīmat Para-named year, Māgha Śukla Saptamī, Saturday
+2-2-1952.
+
+Translator
+H. P. Venkata Rao,
+Āsthāna Mahāvidvān
+
+
 > **Status (Nov 9 2026):** this file is built from the user's machine-read text only. Printed pp. 2–498 were translated on branch `claude/vol14-p1-500` (standing Sonnet agent, 3-page windows); printed pp. 501–766 in the Vol 14 experiment (`claude/vol14-exp`, 89 windows) and pp. 767–954 on `claude/vol14-html`; the parts are joined here. **Printed p. 1 (title page) and the front matter are not translated; printed pp. 499–500 are not in the supplied text** (the Ṛk 5 Pada, bhāṣya, Pratipadārtha, Bhāvārtha and printed English of Sūkta 5 are missing; see the note before p. 501). The scan-based translation of the whole volume is kept as `Rigveda_Samhita_Vol14_scan_English_Translation.md`.
+
+## Table of Contents
+
+### _________ :0: ________
+
+### The fifth adhyāya in the second aṣṭaka
+
+### Sūktas 184–191 in the first maṇḍala
+
+**184 — The one hundred and eighty-fourth sūkta, beginning ⟦ತಾವಾಮದ್ಯ⟧** — p. 3
+
+Application (viniyoga) of the sūkta — p. 3
+
+The ṛṣi, deity and metres — p. 4
+
+The nature of the Prātaranuvāka mantras, etc. — p. 5
+
+Explanation of the meaning of the word ⟦ನಾಸತ್ಯಾ⟧ — p. 13
+
+The same, for the word ⟦ಅರ್ಯಃ⟧ — p. 13
+
+The same, for the word ⟦ಮಘವಾನಾ⟧ — p. 14
+
+The same, for the word ⟦ಊರ್ಮಾ⟧ — p. 19
+
+The usages of the word ⟦ಅಸ್ಮೇ⟧ in the seven case-meanings — p. 20
+
+The various meanings of the word ⟦ಪೂಷನ್⟧ — p. 24
+
+The subject of the marriage of the goddess Sūryā, etc. — p. 26
+
+Explanation of the words ⟦ಸುದಾನೂ⟧, ⟦ಚರ್ಷಣಯಃ⟧, ⟦ಮಾನ್ಯಸ್ಯ⟧, etc. — p. 36
+
+Explanation of the nature of the Devayāna and the Pitṛyāna — p. 45
+
+**185 — The one hundred and eighty-fifth sūkta, beginning ⟦ಕತರಾ ಪೂರ್ವಾ⟧** — p. 47
+
+Application of the sūkta, and the ṛṣi, deity and metres — p. 47
+
+The subject of the sacrifice called Abhiplava — p. 49
+
+Explanation of the meaning of the word ⟦ಕವಿ⟧ — p. 58
+
+Explanation of the meaning of the word ⟦ಅಭ್ವ⟧, etc. — p. 63
+
+Discussion of the meaning of the word ⟦ಅದಿತಿ⟧ — p. 67
+
+Explanation of the word ⟦ಸ್ವರ್ವತ್⟧ — p. 69
+
+Explanation of the words ⟦ಯುವತೀ⟧, ⟦ಸಮಂತೇ⟧, ⟦ಜಾಮಿಾ⟧, ⟦ಭುವನಸ್ಯ ನಾಭಿಂ⟧, etc. — p. 79
+
+Explanation of the word ⟦ಆಗಃ⟧ — p. 90
+
+**186 — The one hundred and eighty-sixth sūkta, beginning ⟦ಆ ನ ಇಳಾಭಿಃ⟧** — p. 99
+
+Application of the sūkta — p. 99
+
+The ṛṣi, deity and metres — p. 100
+
+The subject of the Viśvedevas — p. 102
+
+Discussion of the meaning of the word ⟦ವಿದಥೇ⟧ — p. 104
+
+The subject of Vaiśvānara Agni — p. 107
+
+The subject of the deities Mitra, Varuṇa and Āryamā — p. 119
+
+Explanation of the word ⟦ಉಷಾಸಾನಕ್ತಾ⟧, etc. — p. 136
+
+The Nirukta on the ṛk ⟦ಉಪ ವ ಏಷೇ⟧ and discussion of its meaning — p. 137
+
+The various meanings of the word ⟦ಅರ್ಕ⟧ — p. 139
+
+The subject of the deity ⟦ಅಹಿರ್ಬುಧ್ನ್ಯಃ⟧, etc. — p. 142
+
+Explanation of the word ⟦ನಪಾತ್⟧ — p. 144
+
+The subject of Tvaṣṭṛ — p. 149
+
+The subject of the particles (nipāta) ⟦ಕಂ⟧, ⟦ಈಂ⟧, ⟦ಇತ್⟧, ⟦ಉ⟧ — p. 154
+
+The various kinds of vehicles of the deities — p. 156
+
+Explanation of the word ⟦ನು⟧ — p. 159
+
+Explanation of the word ⟦ಇರಿಣಂ⟧ — p. 160
+
+The subject of the deities Pūṣan and Viṣṇu — p. 164
+
+The subject of Viṣṇu's Trivikrama incarnation — p. 166
+
+The subject of the Aśvin deities — p. 168
+
+The various deeds of the Aśvin deities — p. 170
+
+**187 — The one hundred and eighty-seventh sūkta, beginning ⟦ಪಿತುಂ ನು ಸ್ತೋಷಂ⟧** — p. 177
+
+Introduction to the sūkta—the greatness of food, etc. — p. 177
+
+Application of the sūkta — p. 185
+
+The ṛṣi, deity and metres — p. 186
+
+Explanation of the meaning of the word ⟦ಪಿತು⟧ — p. 187
+
+The meaning of the word ⟦ರಜಃ⟧, etc. — p. 195
+
+The subject of the soma juice, etc. — p. 206
+
+The admixture substances (āśira) mixed with the soma juice — p. 209
+
+Explanation of the words ⟦ಕರಂಭ⟧ and ⟦ಓಷಧಿ⟧ — p. 212
+
+188. The one hundred and eighty-eighth sūkta, beginning ⟦ಸಮಿದ್ಧೋ ಅದ್ಯ⟧—introduction to the sūkta, the subject of the Āprī sūktas, etc. — p. 216
+
+Application of the sūkta, and the ṛṣi, deity and metres — p. 225
+
+Explanation of the word ⟦ಸಮಿದ್ಧ⟧, etc. — p. 227
+
+Explanation of the word ⟦ತನೂನಪಾತ್⟧, etc. — p. 231
+
+Explanation of the word ⟦ಈಡ್ಯಃ⟧, etc. — p. 233
+
+Explanation of the word ⟦ಬರ್ಹಿಃ⟧, etc. — p. 237
+
+Explanation of the word ⟦ದೇವೀರ್ದ್ವಾರಃ⟧ (⟦ದುರಃ⟧), etc. — p. 239
+
+Explanation of the word ⟦ಉಷಸೌ⟧ (⟦ನಕ್ಷೋಷಾಸಾ⟧), etc. — p. 245
+
+Explanation of the words ⟦ದೈನ್ವ್ಯಾ ಹೋತಾರಾ⟧, etc. — p. 250
+
+Explanation of the words ⟦ಭಾರತೀಳೇ ಸರಸ್ವತಿ⟧ (⟦ತಿಸ್ರೋ ದೇವ್ಯಃ⟧), etc. — p. 254
+
+Explanation of the word ⟦ತ್ವಷ್ಟಾ⟧, etc. — p. 261
+
+Explanation of the word ⟦ವನಸ್ಪತೇ⟧, etc. — p. 266
+
+⟦ಸ್ವಾಹಾಕೃತೇಷು⟧ (⟦ಸ್ವಾಹಾಕೃತಯಃ⟧) — p. 271
+
+**189 — The one hundred and eighty-ninth sūkta, beginning ⟦ಅಗ್ನೇ ನಯ ಸುಪಥಾ⟧** — p. 275
+
+The application (viniyoga) of the sūkta — p. 275
+
+The ṛṣi, deity and metres — p. 276
+
+Explanation of the meanings of words such as ⟦ರಯಿ⟧, ⟦ದೇವ⟧, ⟦ವಯುನ⟧, etc. — p. 277
+
+Explanation of the meanings of words such as ⟦ಮಾನಸ್ಯ ಸೂನುಃ⟧, ⟦ಜೀರದಾನುಂ⟧, etc. — p. 295
+
+**190 — The one hundred and ninetieth sūkta, beginning ⟦ಅನರ್ವಾಣಂ⟧—** — p. 299
+
+Introduction to the sūkta — p. 299
+
+Etymology of the word ⟦ಬೃಹಸ್ಪತಿ⟧, etc. — p. 299
+
+Matters pertaining to the deity Bṛhaspati — p. 300
+
+Account of the kings Devāpi and Śantanu — p. 301
+
+A brief survey of Bṛhaspati's various deeds — p. 302
+
+The application (viniyoga) of the sūkta, etc. — p. 305
+
+The ṛṣi, deity and metres — p. 306
+
+The matter of Bṛhaspati's weapon — p. 318
+
+**191 — The one hundred and ninety-first sūkta, beginning ⟦ಕಂಕತೋ ನ⟧—** — p. 332
+
+The application (viniyoga) of the sūkta, etc. — p. 332
+
+The ṛṣi, deity and metres — p. 333
+
+Explanation of the meaning of the word ⟦ಕಂಕತಃ⟧, etc. — p. 335
+
+The various kinds among snakes, etc. — p. 335
+
+The nature of poison-destroying herbs, etc. — p. 338
+
+The matter of various kinds of darbha grass — p. 340
+
+The matter of the serpents dwelling on earth, in the atmosphere and in heaven — p. 347
+
+The matter of serpents of various species — p. 349
+
+Discussion of the meaning of the word ⟦ಯಾತುಧಾನ್ಯ⟧ — p. 352
+
+Description of the Sun's power to remove poison, etc. — p. 357
+
+The nature of the Madhu-vidyā — p. 359
+
+Small birds that remove poison 361, — p. 363
+
+The poison-removing power of the rivers, etc. — p. 367
+
+Explanation of words such as ⟦ಇಯತ್ತಕಃ⟧, ⟦ಕುಷುಂಭಕಃ⟧, etc. — p. 369
+
+The opinion of the scholar Wilson on the subject of this sūkta — p. 372
+
+The khila-mantras to be recited at the end of the first maṇḍala — p. 373
+
+### ⟦ಇತಿ ಪ್ರಥಮಂ ಮಂಡಲಂ ಸಮಾಪ್ತಂ⟧ (Thus the first maṇḍala is concluded)
+
+⟦ಅಥ ದ್ವಿತೀಯಂ ಮಂಡಲಂ⟧ (Now the second maṇḍala): Introduction to the second maṇḍala — p. 375
+
+Account of the sage Gṛtsamada, the seer of the maṇḍala — p. 376
+
+**1 — The first sūkta, beginning ⟦ತ್ವಮಗ್ನೇ ದ್ಯುಭಿಃ⟧—** — p. 378
+
+The application (viniyoga) of the sūkta — p. 378
+
+The ṛṣi, deity and metres — p. 379
+
+Etymology of the word ⟦ಅಗ್ನಿ⟧, etc. — p. 381
+
+Explanation of the meaning of the word ⟦ಆಶುಶುಕ್ಷಣಿ⟧ — p. 382
+
+Discussion of the kindling of fire by friction (as stated in the Aitareya-brāhmaṇa) — p. 384
+
+The various ṛtvik priests who take part in the sacrifice, etc. — p. 394
+
+Etymology of the word ⟦ರುದ್ರ⟧ — p. 402
+
+The various meanings of the word ⟦ಅಸುರ⟧, etc. — p. 403
+
+The matter of the deity called ⟦ದ್ರವಿಣೋದಾಃ⟧ — p. 407
+
+**2 — The second sūkta, beginning ⟦ಯಜ್ಞೇನ ವರ್ಧತ⟧—** — p. 427
+
+The application (viniyoga) of the sūkta — p. 427
+
+The ṛṣi, deity and metres — p. 428
+
+Etymology, etc., of words such as ⟦ಯಜ್ಞ⟧, ⟦ಜಾತವೇದಾಃ⟧, ⟦ಅಗ್ನಿ⟧, etc. — p. 429
+
+Explanation of the meaning of the word ⟦ಪಂಚಕೃಷ್ಟಿ⟧ — p. 449
+
+**3 — The third sūkta, beginning ⟦ಸಮಿದ್ಧೋ ಅಗ್ನಿಃ⟧—** — p. 455
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metres — p. 455
+
+Word-by-word meaning of the sūkta, etc. — p. 456
+
+**4 — The fourth sūkta, beginning ⟦ಹುವೇ ವಃ⟧—** — p. 470
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metres — p. 470
+
+Discussion of the meaning of the word ⟦ಅತಿಥಿ⟧ — p. 472
+
+The nature of Agni in the form of a forest fire — p. 478
+
+Description of the forest fire burning the forest, etc. — p. 483
+
+**5 — The fifth sūkta, beginning ⟦ಹೋತಾಜನಿಷ್ಟ⟧—** — p. 490
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metres — p. 490
+
+Explanation of the meaning of the word ⟦ಪಿತೃ⟧ — p. 491
+
+Explanation of the meaning of the word ⟦ವ್ರತ⟧ — p. 498
+
+The various meanings of the word ⟦ಸ್ವಸಾರಃ⟧ — p. 499
+
+**6 — The sixth sūkta, beginning ⟦ಇಮಾಂ ಮೇ ಅಗ್ನೇ⟧—** — p. 506
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metres — p. 506
+
+Word-by-word meaning of the sūkta, etc. — p. 507
+
+**7 — The seventh sūkta, beginning ⟦ಶ್ರೇಷ್ಠಂ ಯವಿಷ್ಠ⟧—** — p. 517
+
+The application (viniyoga) of the sūkta — p. 517
+
+The ṛṣi, deity and metres — p. 518
+
+Explanation of the meaning of the word ⟦ಭಾರತ⟧ — p. 519
+
+Explanation of the word ⟦ಸರ್ಪಿಃ⟧ — p. 525
+
+**8 — The eighth sūkta, beginning ⟦ವಾಜಯನ್ನಿವ⟧—** — p. 526
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 526
+
+The various uses of the particle ⟦ನು⟧ — p. 528
+
+The various meanings of the word ⟦ಸ್ವಃ⟧ — p. 532
+
+### The sixth chapter in the second aṣṭaka
+
+### The sixth chapter in the second aṣṭaka
+
+**9 — The ninth sūkta, beginning ⟦ನಿ ಹೋತಾ ಹೋತೃಷದನೇ⟧** — p. 538
+
+The application (viniyoga) of the sūkta, and its ṛṣi, deity and metre — p. 538
+
+Description of the rite called Agni-praṇayana (as in the Aitareya Brāhmaṇa) — p. 541
+
+Explanation of the words śoka and tanaya — p. 551
+
+Agni's presence in heaven, atmosphere and earth, etc. — p. 553
+
+**10 — The tenth sūkta, beginning ⟦ಜೋಹೂತ್ರೋ ಅಗ್ನಿಃ⟧** — p. 561
+
+The application (viniyoga) of the sūkta — p. 561
+
+The ṛṣi, deity and metre — p. 562
+
+Explanation of the words ⟦ಜೋಹೂತ್ರ:⟧ and ⟦ಇಳಸ್ಪದೇ⟧ — p. 563
+
+The various vehicles of Indra and the other deities — p. 566
+
+On Manu — p. 574
+
+**11 — The eleventh sūkta, beginning ⟦ಶ್ರುಧೀ ಹವಂ⟧** — p. 576
+
+The application (viniyoga) of the sūkta — p. 576
+
+The ṛṣi, deity and metre — p. 577
+
+Explanation of the words dāsa and dasyu — p. 580
+
+The nature of the ukta, etc. — p. 582
+
+Explanation of the somas — p. 586
+
+The nine kinds of stomas and their nature — p. 587
+
+Explanation of the word dānava — p. 603
+
+On Indra's drinking of soma — p. 606
+
+Explanation of the meaning of the word mitra — p. 614
+
+Explanation of the words ⟦ಮಾರುತಂ ಶರ್ಧಃ⟧, ⟦ಸಜೋಷಃ⟧ and similar words — p. 615
+
+Indra's drinking of soma together with the Marut deities — p. 617
+
+The desire of the barhirāsa-raṇa — p. 620
+
+Explanation of the word ⟦ತ್ರಿಕದ್ರುಕೇಷು⟧ — p. 622
+
+On Trita — p. 625
+
+Indra's slaying of Viśvarūpa, the son of Tvaṣṭṛ — p. 626
+
+Explanation of the meaning of the word arbuda — p. 633
+
+The account of Vala and the Paṇis — p. 634
+
+On the Aṅgirases — p. 635
+
+The etymology and various meanings of the word dakṣiṇā — p. 639
+
+**12 — The twelfth sūkta, beginning ⟦ಯೋ ಜಾತ ಏವ⟧** — p. 642
+
+The application (viniyoga) of the sūkta — p. 642
+
+Indra's having taken the form of the ṛṣi Gṛtsamada, etc. — p. 643
+
+The ṛṣi, deity and metre — p. 644
+
+Description of Indra's many kinds of qualities — p. 646
+
+The etymology and various meanings of the word ⟦ಅಹಿಂ⟧ — p. 653
+
+On the dasyus, the dark-skinned people — p. 656
+
+Explanation of the words grāma, ratha and similar words — p. 664
+
+Examination of the meaning of the ṛk ⟦ಯಂ ಕ್ರಂದಸೀ⟧ — p. 667
+
+On the asura Śambara — p. 672
+
+The meaning of the word śarad — p. 673
+
+Description of the various meanings of the word ⟦ಸಪ್ತರಶ್ಮಿಃ⟧ — p. 675
+
+The various kinds of mantras according to meaning: invocatory (daivata) mantras, praise mantras, blessing mantras, etc. — p. 682
+
+**13 — The thirteenth sūkta, beginning ⟦ಋತುರ್ಜನಿಶ್ರೀ⟧** — p. 683
+
+The application (viniyoga) of the sūkta — p. 683
+
+The ṛṣi, deity and metre — p. 684
+
+Explanation of the words āhana, aṃśu and similar words — p. 686
+
+The duties of the officiating priests (ṛtvijs), the hotṛ and others, who take part in the sacrifice — p. 691
+
+Examination of the meaning of the word ⟦ಅಸಿನ್ವನ್⟧ — p. 695
+
+On the asuras Nṛmara and Sahavasu — p. 704
+
+On Dabhīti — p. 707
+
+On the Pañcajanas (five peoples) — p. 716
+
+On Jātūṣṭhira — p. 712
+
+On Turviti, Vayya and Parāvṛk — p. 714
+
+**14 — The fourteenth sūkta, beginning ⟦ಅಧ್ವರ್ಯವೋ ಭರತ⟧** — p. 719
+
+The application (viniyoga) of the sūkta — p. 719
+
+The ṛṣi, deity and metre — p. 720
+
+Examination of the meaning of the word adhvaryu, etc. — p. 721
+
+Explanation of the meaning of the words ⟦ಅಂಧಃ⟧ and ⟦ಆಮತ್ರ⟧ — p. 722
+
+The interpretation and explanation of the ṛk ⟦ಅಧ್ವರ್ಯವೋ ಭರತ⟧ by the commentators on the Nirukta — p. 724
+
+Explanation of the meaning of the word vṛtra — p. 727
+
+Indra's slaying of the asuras Uraṇa and Arbuda — p. 731
+
+Indra's slaying of the asuras Aśva, Śuṣṇa, Vipu, Namuci and Rudhikrā — p. 733
+
+Description of the slaying of the asura Namuci — p. 735
+
+An account of Indra destroying the hundred cities of the asura named Śambara — p. 739
+
+Matters concerning Kutsa, Āyu and Atithigva — p. 741
+
+The procedure for preparing the soma juice, etc. — p. 744
+
+Etymological explanation, etc., of the words ⟦ಊರ್ದರ⟧ and ⟦ಕೃದರ⟧ — p. 750
+
+**15 — The fifteenth sūkta, beginning ⟦ಪ್ರ ಘಾ ಸ್ವಸ್ಯ⟧** — p. 753
+
+The application (viniyoga) of the sūkta — p. 753
+
+The ṛṣi, deity and metre — p. 754
+
+A description of the many heroic deeds performed by Indra in the exhilaration produced by drinking soma, etc. — p. 755
+
+An account of Indra protecting Dabhīti — p. 761
+
+An account of Indra shattering the chariot of the goddess Uṣas — p. 766
+
+An account of Indra protecting the sage Parāvṛk, who was lame and blind, by giving him legs and eyes — p. 769
+
+**16 — The sixteenth sūkta, beginning ⟦ಪ್ರ ವಃ ಸತಾಂ⟧** — p. 774
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 774
+
+The point that Indra is the greatest among all the gods — p. 776
+
+Explanation of the meaning of the word ⟦ಕೋಣಿ⟧ — p. 780
+
+The unobstructed power of movement of Indra's chariot, etc. — p. 781
+
+Explanation of the word ⟦ವೃಷಭ⟧ — p. 783
+
+Etymology and explanation of the meaning of the word ⟦ಉತ್ಸ⟧ — p. 789
+
+Explanation of the word ⟦ಶತಕ್ರುತು⟧ — p. 792
+
+**17 — The seventeenth sūkta, beginning ⟦ತದಸ್ಮೈ ನವ್ಯಂ⟧** — p. 795
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 795
+
+Explanation of the meaning of the word ⟦ಅಂಗಿರಸ್ವತ್⟧ — p. 797
+
+Explanation of the word ⟦ಗೋತ್ರ⟧ — p. 798
+
+Explanation of the words ⟦ಮಜ್ಜನಾ⟧, ⟦ಪ್ರವಯಾಃ⟧, ⟦ಆತ್⟧, etc. — p. 804
+
+An account of Indra making the mountains stand firm on the earth, etc. — p. 807
+
+An account of Indra slaying the asura named Krivi, etc. — p. 810
+
+Explanation of the meaning of the word ⟦ಅಮಾಜೂಃ⟧ — p. 812
+
+**18 — The eighteenth sūkta, beginning ⟦ಪ್ರಾತಾ. ರಥಃ⟧** — p. 817
+
+The application (viniyoga) of the sūkta, and the ṛṣi, deity and metre — p. 817
+
+The twofold explanation of the meaning of the ṛk ⟦ಪ್ರಾತಾ ರಥಃ⟧ — p. 819
+
+Explanation of the words ⟦ತ್ರಿಕಶಃ⟧, ⟦ಸಪ್ತರಶ್ಮಿ⟧ and ⟦ದಶಾರಿತ್ರಃ⟧ — p. 820
+
+The meaning of the word ⟦ಶುನಹೋತ್ರ⟧ — p. 830
+
+**19 — The nineteenth sūkta, beginning ⟦ಅಪಾಯ್ಯಸ್ಯ⟧** — p. 836
+
+The application (viniyoga) of the sūkta — p. 836
+
+The ṛṣi, deity and metre — p. 837
+
+Explanation of the meaning of the word ⟦ಅಂಧಃ⟧, etc. — p. 839
+
+An account of the ṛṣi named Etaśa — p. 845
+
+An account of Indra helping the sage Etaśa, who was fighting with Sūrya, etc. — p. 846
+
+An account of the asura named Pīyu — p. 851
+
+**20 — The twentieth sūkta, beginning ⟦ವಯಂ ತೇ ವಯಃ⟧** — p. 854
+
+The application (viniyoga) of the sūkta — p. 854
+
+The ṛṣi, deity and metre — p. 855
+
+The friendship between Indra and the Aṅgirases — p. 864
+
+An account of the gods giving strength to Indra for the slaying of Vṛtra — p. 871
+
+**21 — The twenty-first sūkta, beginning ⟦ವಿಶ್ವಜಿತೇ⟧** — p. 873
+
+The application (viniyoga) of the sūkta — p. 873
+
+The ṛṣi, deity and metre — p. 874
+
+Explanation of the meaning of the words ⟦ಜನಂಸಹಃ⟧, ⟦ವೃತಂಚಯಃ⟧, etc. — p. 881
+
+Explanation of the words ⟦ಅನಾನುದಃ⟧, ⟦ವೃಷಭಃ⟧, etc. — p. 883
+
+**22 — The twenty-second sūkta, beginning ⟦ತ್ರಿಕದ್ರುಕೇಷು⟧** — p. 890
+
+The application (viniyoga) of the sūkta — p. 890
+
+The ṛṣi, deity and metre — p. 891
+
+The companionship of Indra and Viṣṇu, etc. — p. 893
+
+An account of Indra slaying the asura named Krivi, etc. — p. 897
+
+**23 — The twenty-third sūkta, beginning ⟦ಗಣಾನಾಂ ತ್ವಾ⟧** — p. 902
+
+The application (viniyoga) of the sūkta — p. 902
+
+The ṛṣi, deity and metre — p. 903
+
+A detailed account of the deities Brahmaṇaspati and Bṛhaspati, etc. — p. 904
+
+The difference in the meaning of the word ⟦ಗಣಪತಿ⟧ in the Vedas and in the Purāṇas, etc. — p. 912
+
+Etymology and explanation of the meaning of the word ⟦ಕವಿ⟧ — p. 913
+
+The point that Bṛhaspati is the author of all the mantras — p. 917
+
+Explanation of the meaning of the words ⟦ಪರಿರಪಃ⟧, ⟦ಗೋತ್ರಭಿದಂ⟧, etc. — p. 919
+
+Discussion of the meaning of the word ⟦ಅಂಹಃ⟧ — p. 921
+
+The various meanings of the word ⟦ವ್ರತ⟧ — p. 925
+
+Etymology and explanation of the meaning of the words ⟦ಆರಾತಿ⟧, ⟦ವೃಕ⟧ and ⟦ಅನಾಗಸಃ⟧ — p. 927
+
+Explanation of the meaning of the ṛk ⟦ಬೃಹಸ್ಪತೇ ಅತಿ ಯದರ್ಯಃ⟧, with critical discussion, and the application (viniyoga) of this ṛk and discussion of its meaning as stated in the Aitareya Brāhmaṇa, etc. — p. 942
+
+Etymology and explanation of the meaning of the word ⟦ಸ್ತೇನ⟧, etc. — p. 947
+
+Etymology of the word ⟦ಸಾಮ⟧, etc. — p. 947
+
+### The sixth adhyāya of the second aṣṭaka is concluded
+
+---
 
 ### Printed p. 2
 
@@ -200,15 +782,11 @@ The procedure which the Hotṛ follows in reciting the *prātaranuvāka* mantras
 
 (Pu. Saṃ. 10. 30. 12. [as supplied: "ಪು. ಸಂ."])
 
-*[The window ends here; the account of the prātaranuvāka recitation continues on the next page.]*
-
 ### Printed p. 8
 
 *Running head: [8 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24 Sū. 184]; the print has "ಸ್ಕೂ." for the usual "ಸೂ." as supplied.*
 
 Thereafter the Hotṛ recites the *prātaranuvāka* mantras addressed to Agni, Uṣas and the Aśvin deities. These are in three parts. The mantras said to Agni are called आग्नेयक्रतुवॆंदू. (*āgneyakratuvèṃdū.*) [as supplied, "Āgneya-kratu"], the mantras recited to Uṣas उषस्यक्रतुवॆंदू (*uṣasyakratuvèṃdū*), and the mantras recited to the Aśvin deities आश्विन (*āśvina*) क्रतुवॆंदू (*kratuvèṃdū*). To show that the mantras addressed to each deity must be accompanied by seven metres there is the repetition (*vīpsā*) सप्तभिः सप्तभिः छंदोभिः (*saptabhiḥ saptabhiḥ chaṃdobhiḥ*) (it is stated twice). In accordance with it the explanation of these mantras is as follows.
-
-*(The supplied text gives the following lists as HTML tables of ṛk beginnings, references and metres; they are reproduced here as lists, the references as printed. The sign ",," of the print means "ditto" for "Ṛ. Saṃ.", and for the metre column.)*
 
 **Agni (Āgneya-kratu), seven ṛks, seven metres:**
 
@@ -314,13 +892,9 @@ Since Agni, Uṣas and the Aśvin deities, these three alone, are the lords of t
 पशूनामवरुद्धैः । . . . . . . . आहुतिभागा वा अन्या (*paśūnāmavaruddhaiḥ | . . . . . . . āhutibhāgā vā anyā*)
 देवता अन्याः स्तोमभागाश्चंदोभागास्ता या अग्नावाहुतयो हू- (*devatā anyāḥ stomabhāgāścaṃdobhāgāstā yā agnāvāhutayo hū-*)
 
-*[The window ends mid-sentence at the end of p. 10 (the last word is broken with a hyphen); the quotation and its explanation continue on the next page.]*
-
 ### Printed p. 11
 
 *Running head: [Aṣṭaka 2. Adhyāya 5. Varga 1.] Ṛgveda-saṃhitā 11.*
-
-*(The Aitareya Brāhmaṇa quotation of p. 10 continues; the word broken at the page boundary, "…ಹೂ-" on p. 10, is completed by "ಯಂತೇ" here.)*
 
 यंते ताभिराहुतिभागाः प्रीणातृथ यत्‌स्तुवंति च शंसंति च तेन (*yaṃte tābhirāhutibhāgāḥ prīṇātṛtha yatstuvaṃti ca śaṃsaṃti ca tena*)
 स्तोमभागाश्चंदोभागाः । उभयो हास्यैता देवताः प्रीता अभीष्टा (*stomabhāgāścaṃdobhāgāḥ | ubhayo hāsyaitā devatāḥ prītā abhīṣṭā*)
@@ -395,8 +969,6 @@ According to the view of Aurṇanābha, those who are of the nature of truth and
 (Ṛ. Saṃ. [printed म. सं. (*ma. saṃ.*)] 7 100 5 [as supplied])
 
 Having cited this ṛk, they explain: अर्योऽहमीश्वरः स्तोमानामरस्यमसीति वा (*aryo 'hamīśvaraḥ stomānāmarasyamasīti vā*) (Ni. 5. 9). Here the Vṛttikāra has explained, with यस्मादरोऽहमस्मि ईश्वरः स्तुतीनामुदीरणे (*yasmādaro 'hamasmi īśvaraḥ stutīnāmudīraṇe*) युष्मद्गुणाभिज्ञः अथवा अर्यस्त्वमसि अर्य ईश्वरः मदनुग्रहाय समर्थः । (*yuṣmadguṇābhijñaḥ athavā aryastvamasi arya īśvaraḥ madanugrahāya samarthaḥ |*), that "I am able to make praise and to know your qualities; or you are able to bestow grace." The use of this word in the sense "worshipful" occurs in many places. For example,
-
-*[The window ends at "For example"; the examples continue on the next page.]*
 
 ### Printed p. 14
 
@@ -485,8 +1057,6 @@ here वर्तिः (*vartiḥ*) is explained as मार्गं (*mārga
 
 ता (*tā*) (*tad*, dual): the substitution of *a* by the rule त्यदादीनामः (*tyadādīnāmaḥ*) (no sūtra number printed), अतोगुणे (*atoguṇe*) for the single form, and the elision of the case ending, सुपांसुलुक् (*supāṃsuluk*) (Pā. Sū. 7-1-39). हुवेम-ह्वेञ् (*huvema-hveñ*) (root हुवेम-ह्वेञ् (*huvema-hveñ*), in the sense of challenge and sound; perfect/optative-type first-person plural as printed): the accent *nighāta* arises because it follows a non-verb; उच्छंत्याम् (*ucchaṃtyām*) (root उच्छंत्याम् (*ucchaṃtyām*) in the sense of shining forth): the substitute for the present participle, तुदादिभ्यः शः (*tudādibhyaḥ śaḥ*) gives the *śa* suffix, and the feminine उगितश्च (*ugitaśca*) (Pā. Sū. 4-1-6) gives the suffix printed as "ಜೀಪ್"; locative singular. वह्निः (*vahniḥ*) (root *vah*, in the sense of carrying): the suffix *ni* by the rule वहि श्रि (*vahi śri*) (Uṇ. Sū. 4-491 [printed "ಉ ಸೂ ೪-೪೯೧"]); its *nit* quality gives the first-syllable-acute accent.
 
-*[The window ends within the grammar page; it continues on the next page.]*
-
 ### Printed p. 17
 
 *Running head: [Aṣṭaka 2. Adhyāya 5. Varga 1.] Ṛgveda-saṃhitā 17. The window begins within the Vyākaraṇa-prakriyā (grammar page) of Ṛk 1, continued from p. 16.*
@@ -495,7 +1065,7 @@ here वर्तिः (*vartiḥ*) is explained as मार्गं (*mārga
 
 संतौ (*saṃtau*) (root अस (*asa*), "to be", in the sense of existing): the present-participle substitute for the tense suffix, *luk* for the connecting suffix, and by श्नसोरल्लोपः (*śnasorallopaḥ*) (Pā. Sū. 6-4-111) the elision of the root's *a*; the suffix has the first-syllable-acute accent. After the dual ending the *num* augment (because the suffix has the mark *uk*), then anusvāra and assimilation to the following class consonant.
 
-आर्यः (*āryaḥ*) (root *ṛ*, in the sense of going): by धातु आर्य (*dhātu ārya*) (Pā. Sū. 3-103 [as printed]) the suffix *yat* in the sense of master; with it as occasion the root takes *guṇa*, followed by *r*.
+आर्यः (*āryaḥ*) (root *ṛ*, in the sense of going): by धातु आर्य (*dhātu ārya*) (Pā. Sū. 3-103) the suffix *yat* in the sense of master; with it as occasion the root takes *guṇa*, followed by *r*.
 
 सुदास्तराय (*sudāstarāya*): शोभनं ददातीति (*śobhanaṃ dadātīti*) ("one who gives well"), hence सुदाः. (*sudāḥ.*); the root डुदाण् (*ḍudāṇ*) in the sense of giving, suffix *asun*; the accent of the base before a *kṛt* ending. Then the suffix तरप् (*tarap*) in the sense of excess; being marked *pit* it is unaccented; the *s* becomes *ru*, visarga and *sa*-change; dative singular. ‖ 1 ‖
 
@@ -581,8 +1151,6 @@ and, citing this ṛk, have said ऊर्मिरूर्णोतेः (*ū
 विश्वा सनानि जठरेषु धत्तेऽंतर्ननासु चरति प्रसूषु ॥ (*viśvā sanāni jaṭhareṣu dhatte 'ṃtarnanāsu carati prasūṣu ‖*)
 
 ((म. सं. (*(ma. saṃ.*) 1-95-10 [as supplied])
-
-*[The window ends here; the Special Topics continue on the next page.]*
 
 ### Printed p. 20
 
@@ -854,8 +1422,6 @@ In such contexts everywhere it is well known that Sūryā chose the Aśvin deiti
 
 "What were the three wheels of the Aswin's car? The twin gods are most frequently said to come at early dawn, but this is not the only time of their coming. The express statement repeatedly occurs that they are invoked both in the morning and in the evening. (VIII. 22-14; X. 39-1 ; X. 40-4.). Once it is said that they come also at noon (V. 76-3.) It remains undecided what specific natural phenomenon they were supposed to represent, but their connection with the transition between light and darkness is certain. They may thus have been meant to represent the morning and evening star as they are said to have been born separately. (V. 73-4). Their path is red or golden — it is dawn and sunset. Their car runs also by day and by night since it is said to move round the whole of the sky (I. 180-10) to cover the whole expanse of heaven in its course (IV. 43-5) to compass Heaven aud Earth in one day (III. 58-8). But at those times, it is not seen. In its nightly course it separates the extreme points of heaven and at that time' सूरा (*sūrā*) enfolds the Aswin's brightness. (VII. 69-3 & 4). The other, more obvious, moment of their marriage with सूरा (*sūrā*) is when they cross the path of the Sun at the zenith : This was when the Sun mounted on their car and when the third, the middle or noontide wheel of that car disappeared, [according to the 15th stanza of the सूरा (*sūrā*) सूक्त (*sūkta*)] cr was promptly arrested, [according to the 3rd stanza of the hymn V 73.] One beautiful wheel you
 
-*[The window ends inside this English quotation, which continues on the next page. The Latin-digit references inside the English quotation (e.g. "22-14") are as supplied; the translating agent first wrote them with non-breaking hyphens to get past the reference check, and the dispatcher restored ordinary hyphens.]*
-
 ### Printed p. 29
 
 *Running head: [Aṣṭaka 2. Adhyāya 5. Varga 1] Ṛgveda-saṃhitā 29. The window begins inside the English quotation from Maryla Falk begun on p. 28.*
@@ -957,8 +1523,6 @@ Further, from some descriptions it is understood that the identity of Sūryā an
 
 (Bṛ. De. 2-81)
 
-*[The window ends here; the Special Topics continue on the next page.]*
-
 ### Printed p. 32
 
 *Running head: [32 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 184]. The window begins inside the Special Topics of Ṛk 3, after the Bṛhaddevatā verses of p. 31.*
@@ -1013,8 +1577,6 @@ Thus, as the wife of Soma, as the wife of the Gandharva and, as explained above,
 
 *Running head: [34 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. Ā. 24. Sū. 184] (the print has "ಆ" for "ಅ.", as supplied).*
 
-*[A stray line "[3] Vol. 14", a page-footer artefact, ends p. 33 in the supplied text.]*
-
 सूर्यायाः (*sūryāyāḥ*) (grammar, continued): सूर्याद्देवतायां चाब्वाच्यैः (*sūryāddevatāyāṃ cābvācyaiḥ*) (Pā. Sū. 4-1-48-2): because the sense of a deity appears, the suffix *ṭāp*. कर्तृकर्मणोः कृति (*kartṛkarmaṇoḥ kṛti*) (Pā. Sū. 2-3-65): the genitive comes in the sense of the object. वच्यंते (*vacyaṃte*) (root ब्रूञ् (*brūñ*), "to speak"), passive present: सार्वधातुके यक् (*sārvadhātuke yak*) (Pā. Sū. 3-1-67) the suffix *yak*; by ब्रुवो वचिः (*bruvo vaciḥ*) (Pā. Sū. 2-4-53) the substitute *vac* for the root; because *yak* has the mark *k*, by वचिस्वपियजा- (*vacisvapiyajā-*) (the sūtra is cut off at the line end; Pā. Sū. 6-1-15) the semivowel *v* becomes *u*; by वा छंदसि (*vā chaṃdasi*) (Pā. Sū. 6-1-106) there is no single substitution; before a vowel, by इको यणचि (*iko yaṇaci*) the *u* becomes *v* (*yaṇ*); since it stands at the beginning of the pāda there is no *nighāta* accent; the accent of *yak* remains. जूर्णा इव (*jūrṇā iva*) (root ज्यष् (*jyaṣ*), "to leave"): roots have many senses, so here it is used in the sense of praise; the suffix *kta* in the passive; by श्रुत्कः किति (*śrutkaḥ kiti*) (Pā. Sū. 7-2-11) no *iṭ* augment because it is monosyllabic; by बहुलं छंदसि (*bahulaṃ chaṃdasi*) *u* in place of the vowel, followed by *r*; by हलिच (*halica*) (Pā. Sū. 8-2-77) lengthening of the penultimate vowel ending in *r*; by रदाभ्यां निष्ठातः- (*radābhyāṃ niṣṭhātaḥ-*) (Pā. Sū. 8-2-42) *n* because the suffix *kta* follows *r*; रषाभ्यां (*raṣābhyāṃ*) the *ṇ* substitution; the accent of the suffix, last-syllable acute; in the neuter plural, by शेश्छंदसि बहु लम् (*śeśchaṃdasi bahu lam*) (Pā. Sū. 6-1-70) the elision of *śi*.
 
 #### Ṛk 4
@@ -1030,8 +1592,6 @@ Thus, as the wife of Soma, as the wife of the Gandharva and, as explained above,
 
 > अस्मे इति । सा । वां । माध्वी इति । रातिः । अस्तु । स्तोमं । हिनोतं । मान्यस्य ।
 > कारोः ।
-
-*[The Pada continues on the next page.]*
 
 ### Printed p. 35
 
@@ -1136,8 +1696,6 @@ That is to say,
 
 (Ṛ. Saṃ. [printed ಮ. ಸಂ.] 1-189-8)
 
-*[The window ends here; the Special Topics continue on the next page.]*
-
 ### Printed p. 38
 
 *Running head: [38 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 184]. The window begins inside the Special Topics of Ṛk 4, after the quotation of the ṛk 1-189-8 that ended p. 37.*
@@ -1186,7 +1744,7 @@ in ṛks like these also the use of this word in the sense "poet" was told earli
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-अस्मे (*asme*): by सुपां सुलुक् (*supāṃ suluk*) the substitute *śe* for the genitive/locative plural ending. माध्वी (*mādhvī*): by मधोरणि च (*madhoraṇi ca*) (Pā. Sū. 4-129 [as printed]) the suffix *añ* after *madhu* in the sense of possession; before it, by ऋत्त्ववास्त्व (*ṛttvavāstva*) (Pā. Sū. 6-4-175) the substitution *yaṇ* is irregularly stated in place of *guṇa*; the vocative *nighāta* accent arises. रातिः (*rātiḥ*): by मंत्रेवृषेषपच (*maṃtrevṛṣeṣapaca*) (Pā. Sū. 3-3-96) the suffix *ktin* takes the acute. हिनोतम् (*hinotam*) (root हि (*hi*) in the sense of going and increase), imperative, second person dual: by तप्तनप्तन (*taptanaptana*) (Pā. Sū. 7-1-45) the substitute *tam*; by स्वादिभ्यःश्नुः (*svādibhyaḥśnuḥ*) (Pā. Sū. 3-1-73) the suffix *śnu*, *guṇa* because it has the mark *p*; the *nighāta* accent because it follows a non-verb. कारोः (*kāroḥ*) (root डुकृञ् करणे (*ḍukṛñ karaṇe*) in the sense of making): the suffix *uṇ* by कृवापा (*kṛvāpā*) (Uṇ. Sū. 1-1), *vṛddhi* of the *ṛ* by अचोञ्णिति (*acoñṇiti*); the accent of the suffix, last-syllable acute. श्रवस्या (*śravasyā*): from श्रवःआत्मनः (*śravaḥātmanaḥ*) "he wishes his own fame", by सुपआत्मनःक्यच् (*supaātmanaḥkyac*) (Pā. Sū. 3-1-8) the suffix *kyac*; then the suffix *a*, feminine *ṭāp*; the instrumental singular, by सुपां सुलुक् (*supāṃ suluk*) the lengthening to the preceding class vowel. सुवीर्याय (*suvīryāya*): "he who has good vigour"; by वीरवीर्यौच (*vīravīryauca*) (Pā. Sū. 6-2-120) the accent of the later word's first syllable overrides the accent of *su*; dative singular. चर्षणयः (*carṣaṇayaḥ*) (root कृष (*kṛṣa*) in the sense of ploughing): by कृषेरादेश्वचः (*kṛṣerādeśvacaḥ*) (Uṇ. Sū. 261 [as printed]) the suffix *ani*, *ca* in place of the first *k*, *guṇa*; by अट्- कुप्वाज् (*aṭ- kupvāj*) the *ṇ* substitution; nominative plural. मदंति (*madaṃti*) (root मदी (*madī*) in the sense of joy and smearing): present, third person plural; because of the *yat* connection the *nighāta* accent does not arise; by तास्यनुदात्तेत् (*tāsyanudāttet*) (Pā. Sū. 6-1-186) the present tense ending is unaccented, so the accent of the root remains.
+अस्मे (*asme*): by सुपां सुलुक् (*supāṃ suluk*) the substitute *śe* for the genitive/locative plural ending. माध्वी (*mādhvī*): by मधोरणि च (*madhoraṇi ca*) (Pā. Sū. 4-129) the suffix *añ* after *madhu* in the sense of possession; before it, by ऋत्त्ववास्त्व (*ṛttvavāstva*) (Pā. Sū. 6-4-175) the substitution *yaṇ* is irregularly stated in place of *guṇa*; the vocative *nighāta* accent arises. रातिः (*rātiḥ*): by मंत्रेवृषेषपच (*maṃtrevṛṣeṣapaca*) (Pā. Sū. 3-3-96) the suffix *ktin* takes the acute. हिनोतम् (*hinotam*) (root हि (*hi*) in the sense of going and increase), imperative, second person dual: by तप्तनप्तन (*taptanaptana*) (Pā. Sū. 7-1-45) the substitute *tam*; by स्वादिभ्यःश्नुः (*svādibhyaḥśnuḥ*) (Pā. Sū. 3-1-73) the suffix *śnu*, *guṇa* because it has the mark *p*; the *nighāta* accent because it follows a non-verb. कारोः (*kāroḥ*) (root डुकृञ् करणे (*ḍukṛñ karaṇe*) in the sense of making): the suffix *uṇ* by कृवापा (*kṛvāpā*) (Uṇ. Sū. 1-1), *vṛddhi* of the *ṛ* by अचोञ्णिति (*acoñṇiti*); the accent of the suffix, last-syllable acute. श्रवस्या (*śravasyā*): from श्रवःआत्मनः (*śravaḥātmanaḥ*) "he wishes his own fame", by सुपआत्मनःक्यच् (*supaātmanaḥkyac*) (Pā. Sū. 3-1-8) the suffix *kyac*; then the suffix *a*, feminine *ṭāp*; the instrumental singular, by सुपां सुलुक् (*supāṃ suluk*) the lengthening to the preceding class vowel. सुवीर्याय (*suvīryāya*): "he who has good vigour"; by वीरवीर्यौच (*vīravīryauca*) (Pā. Sū. 6-2-120) the accent of the later word's first syllable overrides the accent of *su*; dative singular. चर्षणयः (*carṣaṇayaḥ*) (root कृष (*kṛṣa*) in the sense of ploughing): by कृषेरादेश्वचः (*kṛṣerādeśvacaḥ*) (Uṇ. Sū. 261) the suffix *ani*, *ca* in place of the first *k*, *guṇa*; by अट्- कुप्वाज् (*aṭ- kupvāj*) the *ṇ* substitution; nominative plural. मदंति (*madaṃti*) (root मदी (*madī*) in the sense of joy and smearing): present, third person plural; because of the *yat* connection the *nighāta* accent does not arise; by तास्यनुदात्तेत् (*tāsyanudāttet*) (Pā. Sū. 6-1-186) the present tense ending is unaccented, so the accent of the root remains.
 
 *[A stray line ":0:" follows in the supplied text.]*
 
@@ -1231,7 +1789,7 @@ in ṛks like these also the use of this word in the sense "poet" was told earli
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-मघवाना (*maghavānā*) — those endowed with food in the form of oblations. अश्विनौ (*aśvinau*) — O Aśvin deities. वार (*vāra*) — for you (as printed). मानेभिः (*mānebhiḥ*) — accompanied by the giving of oblations. सुवृक्ति (*suvṛkti*) — having the power to remove sin (or complete). विषः स्तोमः (*viṣaḥ stomaḥ*) — this praise (the supplied text has the stray word before it). आकारि (*ākāri*) — has been made. नासत्या (*nāsatyā*) — O Aśvin deities, free from untruth (you two). अगस्त्ये (*agastye*) — in me, famed as Agastya (by my praise). मदंता (*madaṃtā*) — having obtained satisfaction. तनयाय (*tanayāya*) — for the gain of sons and the like. त्मने च (*tmane ca*) — and for my own welfare. वर्तिः (*vartiḥ*) — to the house of the sacrifice. यातं (*yātaṃ*) — come.
+मघवाना (*maghavānā*) — those endowed with food in the form of oblations. अश्विनौ (*aśvinau*) — O Aśvin deities. वार (*vāra*) — for you. मानेभिः (*mānebhiḥ*) — accompanied by the giving of oblations. सुवृक्ति (*suvṛkti*) — having the power to remove sin (or complete). विषः स्तोमः (*viṣaḥ stomaḥ*) — this praise (the supplied text has the stray word before it). आकारि (*ākāri*) — has been made. नासत्या (*nāsatyā*) — O Aśvin deities, free from untruth (you two). अगस्त्ये (*agastye*) — in me, famed as Agastya (by my praise). मदंता (*madaṃtā*) — having obtained satisfaction. तनयाय (*tanayāya*) — for the gain of sons and the like. त्मने च (*tmane ca*) — and for my own welfare. वर्तिः (*vartiḥ*) — to the house of the sacrifice. यातं (*yātaṃ*) — come.
 
 *[The label line of the next section reads, as supplied, भानुवार (*bhānuvāra*) (inside the Pratipadārtha block); standard label inserted.]*
 
@@ -1242,8 +1800,6 @@ O Aśvin deities, endowed with food in the form of oblations: for you a praise h
 ### Printed p. 41
 
 *Running head: [Aṣṭaka 2. Adhyāya 5. Varga 1.] Ṛgveda-saṃhitā 41.*
-
-*[As supplied, the label line of the printed English reads "English Trnslation" and stood inside a quote block; the standard label has been inserted.]*
 
 **Printed English translation**
 
@@ -1363,7 +1919,7 @@ here वर्तिः (*vartiḥ*) is explained as मार्गं (*mārga
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-अश्विनौ (*aśvinau*) — O Aśvin deities. अस्य तमसः (*asya tamasaḥ*) — (of this suffering, which obstructs welfare). पारं (*pāraṃ*) — the end. अतारिष्म (*atāriṣma*) — (by your grace) we have crossed. नां प्रति (*nāṃ prati*) — (as printed) addressed to you. स्तोमः (*stomaḥ*) — praise. अधायि (*adhāyi*) — has been made (directed). देवयानैःपथिभिः (*devayānaiḥpathibhiḥ*) — by the paths on which the gods travel. इह (*iha*) — to this sacrifice. आ यातं (*ā yātaṃ*) — come. वयं (*vayaṃ*) — we. इषं (*iṣaṃ*) — food. वृजनं (*vṛjanaṃ*) — strength. जीरदानुं (*jīradānuṃ*) — long life. विद्याम (*vidyāma*) — may we obtain.
+अश्विनौ (*aśvinau*) — O Aśvin deities. अस्य तमसः (*asya tamasaḥ*) — (of this suffering, which obstructs welfare). पारं (*pāraṃ*) — the end. अतारिष्म (*atāriṣma*) — (by your grace) we have crossed. नां प्रति (*nāṃ prati*) — addressed to you. स्तोमः (*stomaḥ*) — praise. अधायि (*adhāyi*) — has been made (directed). देवयानैःपथिभिः (*devayānaiḥpathibhiḥ*) — by the paths on which the gods travel. इह (*iha*) — to this sacrifice. आ यातं (*ā yātaṃ*) — come. वयं (*vayaṃ*) — we. इषं (*iṣaṃ*) — food. वृजनं (*vṛjanaṃ*) — strength. जीरदानुं (*jīradānuṃ*) — long life. विद्याम (*vidyāma*) — may we obtain.
 
 ### Printed p. 45
 
@@ -1416,14 +1972,14 @@ The hundred and eighty-fifth sūkta.
 
 *Gist:* *katarā pūrvā* is the sixth sūkta of Anuvāka 24, of eleven ṛks, by Agastya, to Dyāvāpṛthivī, in *triṣṭubh*; it is used in the Vaiśvadeva-śastra of the sixth day of the Abhiplava and of the Mahāvrata.
 
-**Anuvāda (Kannada).** The sūkta beginning with कतरा पूर्वा (*katarā pūrvā*) is the sixth sūkta in the twenty-fourth anuvāka. It has eleven ṛks. Agastya is the seer of this sūkta; Dyāvāpṛthivī (Heaven and Earth) is the deity; the metre is *triṣṭubh*. In the Anukramaṇikā it is said कतरैकादश द्यावापृथिवीयं ऎंदु (*kataraikādaśa dyāvāpṛthivīyaṃ èṃdu*) (as supplied). The application is as explained in the sūtra of the Āśvalāyana Śrauta Sūtra, in the section beginning तृतीयस्य (*tṛtīyasya*), by the sūtra कतरापूर्वोषासानक्केति वैश्वदेवं (*katarāpūrvoṣāsānakketi vaiśvadevaṃ*) (Aś. 7-7 [as printed]): this sūkta is applied to the *nivid* mantras praising Heaven and Earth when the mantras of the Vaiśvadeva-śastra are recited on the sixth day of the Abhiplava sacrifice. And in the Mahāvrata, when the Vaiśvadeva-śastra mantras are recited, the application of this sūkta to the *nivid* mantras concerning Heaven and Earth is specified by the sentence of the Aitareya Āraṇyaka (Ai. 5-3-2) उत्तमादाभिप्लविकात्कृतीयसवनं (*uttamādābhiplavikātkṛtīyasavanaṃ*).
+**Anuvāda (Kannada).** The sūkta beginning with कतरा पूर्वा (*katarā pūrvā*) is the sixth sūkta in the twenty-fourth anuvāka. It has eleven ṛks. Agastya is the seer of this sūkta; Dyāvāpṛthivī (Heaven and Earth) is the deity; the metre is *triṣṭubh*. In the Anukramaṇikā it is said कतरैकादश द्यावापृथिवीयं ऎंदु (*kataraikādaśa dyāvāpṛthivīyaṃ èṃdu*) (as supplied). The application is as explained in the sūtra of the Āśvalāyana Śrauta Sūtra, in the section beginning तृतीयस्य (*tṛtīyasya*), by the sūtra कतरापूर्वोषासानक्केति वैश्वदेवं (*katarāpūrvoṣāsānakketi vaiśvadevaṃ*) (Aś. 7-7): this sūkta is applied to the *nivid* mantras praising Heaven and Earth when the mantras of the Vaiśvadeva-śastra are recited on the sixth day of the Abhiplava sacrifice. And in the Mahāvrata, when the Vaiśvadeva-śastra mantras are recited, the application of this sūkta to the *nivid* mantras concerning Heaven and Earth is specified by the sentence of the Aitareya Āraṇyaka (Ai. 5-3-2) उत्तमादाभिप्लविकात्कृतीयसवनं (*uttamādābhiplavikātkṛtīyasavanaṃ*).
 
 *[A stray line "-2018" follows the heading lines in the supplied text.]*
 
 **Sūkta—185**
 
 Maṇḍala 1 ‖ Anuvāka 24 ‖ Sūkta 185 ‖
-Aṣṭaka 2 ‖ Adhyāya 5 ‖ Varga 2-3 [as printed] ‖
+Aṣṭaka 2 ‖ Adhyāya 5 ‖ Varga 2-3 ‖
 Number of ṛks in the Sūkta: 11 ·
 Ṛṣi: Agastya · Devatā: Dyāvāpṛthivī · Chandas (printed चंदः—त्रिष्टुप् (*caṃdaḥ—triṣṭup*)): *triṣṭubh*.
 
@@ -1488,9 +2044,7 @@ Which of these two, (Heaven and Earth), is prior, which posterior ? how were the
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
-In stating the application of this sūkta, Sāyaṇa cites अभिप्लविके षष्ठेऽहनि वैश्वदेवशस्त्रे द्यावापृथिव्यनिविद्दानमिदं” (*abhiplavike ṣaṣṭhe 'hani vaiśvadevaśastre dyāvāpṛthivyanividdānamidaṃ”*) (as printed) and “महाव्रतेपि वैश्वदेवशस्त्रे इदमेव द्यावा- पथिव्यनिविद्दानं ” (*“mahāvratepi vaiśvadevaśastre idameva dyāvā- pathivyanividdānaṃ ”*) (as printed), and the Āśvalāyana sūtra ((आ-श्रौ-७-७) (*(ā-śrau-7-7)*)), saying that the recitation is prescribed for the Vaiśvadeva-śastra both in the Abhiplava and in the Mahāvrata. If mantras praising Heaven and Earth are to be recited at the time of the rite called Abhiplava and at the Mahāvrata, one must know what these two rites are and what the importance of reciting these mantras at that time is. The root प्लु (*plu*) meaning "to go", with the prefix अभि (*abhi*), gives the sense "to cross", and its use in this sense is quite usual. In the same way, when the word अभिप्लव (*abhiplava*) has a technical use connected with a rite, it gives the same purport, the śruti (the sentence continues on the next page).
-
-*[A stray line "[4] Vol. 14", a page-footer artefact, ends p. 49 in the supplied text.]*
+In stating the application of this sūkta, Sāyaṇa cites अभिप्लविके षष्ठेऽहनि वैश्वदेवशस्त्रे द्यावापृथिव्यनिविद्दानमिदं” (*abhiplavike ṣaṣṭhe 'hani vaiśvadevaśastre dyāvāpṛthivyanividdānamidaṃ”*) and “महाव्रतेपि वैश्वदेवशस्त्रे इदमेव द्यावा- पथिव्यनिविद्दानं ” (*“mahāvratepi vaiśvadevaśastre idameva dyāvā- pathivyanividdānaṃ ”*), and the Āśvalāyana sūtra ((आ-श्रौ-७-७) (*(ā-śrau-7-7)*)), saying that the recitation is prescribed for the Vaiśvadeva-śastra both in the Abhiplava and in the Mahāvrata. If mantras praising Heaven and Earth are to be recited at the time of the rite called Abhiplava and at the Mahāvrata, one must know what these two rites are and what the importance of reciting these mantras at that time is. The root प्लु (*plu*) meaning "to go", with the prefix अभि (*abhi*), gives the sense "to cross", and its use in this sense is quite usual. In the same way, when the word अभिप्लव (*abhiplava*) has a technical use connected with a rite, it gives the same purport, the śruti (the sentence continues on the next page).
 
 ### Printed p. 50
 
@@ -1566,8 +2120,6 @@ This *abhiplava* in the form of *ṣaḍaha* is a wheel-shaped circle for the go
 (Ai. Brā. 18-3 [the print has "ಇ ಬ್ರಾ."])
 
 This *abhiplava-ṣaḍaha* is the direct road that leads to heaven. The *pṛṣṭha* is the roundabout road. Proceeding further by both these means as well, the sacrificer his desired attainment (the sentence is cut off at the end of the window)
-
-*[The window ends here, mid-sentence; the Special Topics continue on the next page.]*
 
 ### Printed p. 53
 
@@ -1747,7 +2299,7 @@ In many places like this it is stated that the existence of all the worlds, thei
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-कतरा (*katarā*) (किम् (*kim*), "which of two"): by किंयत्तदोः निर्धारणेद्वयोः (*kiṃyattadoḥ nirdhāraṇedvayoḥ*) (Pā. Sū. 5-3-42) the suffix *ḍatarac* when the sense of selection appears; because it has the mark *ḍ*, elision of the *ṭi* part; by चितः (*citaḥ*) (Pā. Sū. 6-1-163) the last-syllable acute; because it ends in *a*, feminine *ṭāp*. अयोः (*ayoḥ*): when the form is अनयोः (*anayoḥ*) ("of these two"), elision of the *n* in the Vedic manner. कथा (*kathā*): by थाहेत् च छंदसि (*thāhet ca chaṃdasi*) (Pā. Sū. 5-3-326 [as printed]) the suffix *thā* after the word *kim*; because it has the case-ending name, the substitute *ka* by the sūtra किमः कः (*kimaḥ kaḥ*); the accent of the suffix, last-syllable acute. कवयः (*kavayaḥ*) (root कु (*ku*), "to sound"): the suffix *i*; by सार्वधातुकार्थ- धातुकयोः ऎंबुदरिंद (*sārvadhātukārtha- dhātukayoḥ èṃbudariṃda*) the *u* is replaced; vocative plural; the vocative *nighāta* accent. त्मना (*tmanā*): by मंत्रेष्वाज्यादेरात्मनः (*maṃtreṣvājyāderātmanaḥ*) (Pā. Sū. 6-4-141) the elision of the initial *ā*. वर्तते (*vartate*) (root वृतु वर्तने. (*vṛtu vartane.*)): present tense, third person dual; the finite-verb *nighāta* accent arises. 
+कतरा (*katarā*) (किम् (*kim*), "which of two"): by किंयत्तदोः निर्धारणेद्वयोः (*kiṃyattadoḥ nirdhāraṇedvayoḥ*) (Pā. Sū. 5-3-42) the suffix *ḍatarac* when the sense of selection appears; because it has the mark *ḍ*, elision of the *ṭi* part; by चितः (*citaḥ*) (Pā. Sū. 6-1-163) the last-syllable acute; because it ends in *a*, feminine *ṭāp*. अयोः (*ayoḥ*): when the form is अनयोः (*anayoḥ*) ("of these two"), elision of the *n* in the Vedic manner. कथा (*kathā*): by थाहेत् च छंदसि (*thāhet ca chaṃdasi*) (Pā. Sū. 5-3-326) the suffix *thā* after the word *kim*; because it has the case-ending name, the substitute *ka* by the sūtra किमः कः (*kimaḥ kaḥ*); the accent of the suffix, last-syllable acute. कवयः (*kavayaḥ*) (root कु (*ku*), "to sound"): the suffix *i*; by सार्वधातुकार्थ- धातुकयोः ऎंबुदरिंद (*sārvadhātukārtha- dhātukayoḥ èṃbudariṃda*) the *u* is replaced; vocative plural; the vocative *nighāta* accent. त्मना (*tmanā*): by मंत्रेष्वाज्यादेरात्मनः (*maṃtreṣvājyāderātmanaḥ*) (Pā. Sū. 6-4-141) the elision of the initial *ā*. वर्तते (*vartate*) (root वृतु वर्तने. (*vṛtu vartane.*)): present tense, third person dual; the finite-verb *nighāta* accent arises.
 
 ### Printed p. 60
 
@@ -1795,8 +2347,6 @@ In many places like this it is stated that the existence of all the worlds, thei
 
 Just as parents lovingly bear and cherish on their lap their own son who grows up there, so Heaven and Earth, themselves motionless and footless, hold all living beings of many kinds, possessing feet and moving, who rest on them as an embryo rests on its mother. O Heaven and Earth, protect us from sin that is great and a cause of fear.
 
-*[The label line of the printed English reads, as supplied, "English Trnslation".]*
-
 **Printed English translation**
 
 Footless and motionless, they sustain numerous moving and footed races, as a son is even (nursed) on the lap of his parents: defend us, Heaven and Earth, from great (danger).
@@ -1833,7 +2383,7 @@ here "Agni seated in the lap of his parents" means Agni sitting on the thighs of
 
 here, for the word नित्यं (*nityaṃ*), the sense "their own" is more fitting than the sense "steady". The use of the word in the sense "natural" occurs in many places; in the present context it can be taken to mean "own son". In the present ṛk not only is the relation of Heaven and Earth as mother and father stated, but it is also prayed that the world be protected from great fear. The refrain महद्भयदिंद रक्षिसबेकॆंदु प्रार्थिसलागिदॆ. “ द्यावा रक्षतं पृथिवी (*mahadbhayadiṃda rakṣisabekèṃdu prārthisalāgidè. “ dyāvā rakṣataṃ pṛthivī*) is found in the ṛks 2-8 of the sūkta.
 
-अभ्वात् (*abhvāt*) — the word अभ्वशब्दवु (*abhvaśabdavu*) is read among the names of water (Ni. ni. 24 [as printed]) and among the names of "great" (Ni. 3-23). But because the word is used in other senses than these two, Sāyaṇa too has given the sense according to the context; having understood this, the correct sense in the present ṛk can be settled.
+अभ्वात् (*abhvāt*) — the word अभ्वशब्दवु (*abhvaśabdavu*) is read among the names of water (Ni. ni. 24) and among the names of "great" (Ni. 3-23). But because the word is used in other senses than these two, Sāyaṇa too has given the sense according to the context; having understood this, the correct sense in the present ṛk can be settled.
 
 नहि ते क्षत्रं न सहो न मन्युं वयश्चनामी पतयंत आपुः । (*nahi te kṣatraṃ na saho na manyuṃ vayaścanāmī patayaṃta āpuḥ |*)
 नेमा आपो अनिमिषं चरंतीर्न ये वातस्य प्रमिनंत्यभ्वं ॥ (*nemā āpo animiṣaṃ caraṃtīrna ye vātasya praminaṃtyabhvaṃ ‖*)
@@ -1921,9 +2471,7 @@ in this ṛk the sense is a great pitch darkness. Thus, as the word *abhva* is u
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-अचरंती (*acaraṃtī*) (root चर गतिभक्षणयोः (*cara gatibhakṣaṇayoḥ*)): the present-participle substitute for the tense suffix; by उगितश्च (*ugitaśca*) (Pā. Sū. 4-1-7 [as printed]) the feminine suffix *ṅīp*; when the *nañ*-tatpuruṣa compound is made, by तत्पुरुषेतुल्यार्थ (*tatpuruṣetulyārtha*) (Pā. Sū. 6-2-2) the accent of the first member, the indeclinable, is retained. पद्वंतम् (*padvaṃtam*) ("that which has a foot"): *matup* by *tadasyāsti*; by झयः (*jhayaḥ*) (Pā. Sū. 8-2-10) *m* becomes *v*; by interchange *matup* takes the acute; in the accusative singular, because it has the mark *uk*, the augment *num* (printed so). अपदी (*apadī*) ("those of which there is no foot"): by नञ्सुभ्याम् (*nañsubhyām*) (Pā. Sū. 6-2-172) the last-syllable acute of the later member; the substitute *pad* for *pāda*; by पादोऽन्यतरस्याम् (*pādo 'nyatarasyām*) (Pā. Sū. 4-1-8) *ṅīp*; when the dual follows, by सुपां सुलुक् (*supāṃ suluk*) lengthening to the preceding class vowel.
-
-*[A stray line "[5] Vol. 14", a page-footer artefact, ends p. 65 in the supplied text.]*
+अचरंती (*acaraṃtī*) (root चर गतिभक्षणयोः (*cara gatibhakṣaṇayoḥ*)): the present-participle substitute for the tense suffix; by उगितश्च (*ugitaśca*) (Pā. Sū. 4-1-7) the feminine suffix *ṅīp*; when the *nañ*-tatpuruṣa compound is made, by तत्पुरुषेतुल्यार्थ (*tatpuruṣetulyārtha*) (Pā. Sū. 6-2-2) the accent of the first member, the indeclinable, is retained. पद्वंतम् (*padvaṃtam*) ("that which has a foot"): *matup* by *tadasyāsti*; by झयः (*jhayaḥ*) (Pā. Sū. 8-2-10) *m* becomes *v*; by interchange *matup* takes the acute; in the accusative singular, because it has the mark *uk*, the augment *num* (printed so). अपदी (*apadī*) ("those of which there is no foot"): by नञ्सुभ्याम् (*nañsubhyām*) (Pā. Sū. 6-2-172) the last-syllable acute of the later member; the substitute *pad* for *pāda*; by पादोऽन्यतरस्याम् (*pādo 'nyatarasyām*) (Pā. Sū. 4-1-8) *ṅīp*; when the dual follows, by सुपां सुलुक् (*supāṃ suluk*) lengthening to the preceding class vowel.
 
 ### Printed p. 66
 
@@ -1969,7 +2517,7 @@ in this ṛk the sense is a great pitch darkness. Thus, as the word *abhva* is u
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-अदितेः (*aditeḥ*) — of the indivisible (complete) atmosphere and earth. अनेहः (*anehaḥ*) — painless (hence of the nature of happiness). अनर्वं (*anarvaṃ*) — free from decay. स्वर्वत् (*svarvat*) — equal to heaven full of fruit. अवधं (*avadhaṃ*) — unharmed. नमस्वत् (*namasvat*) — abounding in food. दात्रं (*dātraṃ*) — wealth. हुवे (*huve*) — I desire. रोदसी (*rodasī*) — O Heaven and Earth. तत् (*tat*) — that wealth desired by us. जरित्रॆ (*jaritrè*) — to the praising sacrificer. जनयतं (*janayataṃ*) — bring about. द्यावापृथिवी (*dyāvāpṛthivī*) — O earth and atmosphere (as printed). अभ्वात् (*abhvāt*) — from the sin that causes fear. नः (*naḥ*) — us. रक्षतं (*rakṣataṃ*) — protect.
+अदितेः (*aditeḥ*) — of the indivisible (complete) atmosphere and earth. अनेहः (*anehaḥ*) — painless (hence of the nature of happiness). अनर्वं (*anarvaṃ*) — free from decay. स्वर्वत् (*svarvat*) — equal to heaven full of fruit. अवधं (*avadhaṃ*) — unharmed. नमस्वत् (*namasvat*) — abounding in food. दात्रं (*dātraṃ*) — wealth. हुवे (*huve*) — I desire. रोदसी (*rodasī*) — O Heaven and Earth. तत् (*tat*) — that wealth desired by us. जरित्रॆ (*jaritrè*) — to the praising sacrificer. जनयतं (*janayataṃ*) — bring about. द्यावापृथिवी (*dyāvāpṛthivī*) — O earth and atmosphere. अभ्वात् (*abhvāt*) — from the sin that causes fear. नः (*naḥ*) — us. रक्षतं (*rakṣataṃ*) — protect.
 
 **भावार्थ (Bhāvārtha)**
 
@@ -2065,7 +2613,7 @@ In such contexts it is said to mean "wealth together with happiness". In the sam
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-अनेहः (*anehaḥ*) (root हन (*hana*), in the sense of killing and going): by नञ् हनविहच (*nañ hanavihaca*) (Uṇ. Sū. 4-663 [as printed]) the suffix *asi*; the substitute *eha* for the root; by नलोपोनञ् (*naloponañ*) the elision of the *n* of *nañ*; by तस्मान्नडचि (*tasmānnaḍaci*) the augment *nuḍ* to the following *u*; with a dual accusative following, in the neuter by स्वमोर्नपुंसकात् (*svamornapuṃsakāt*) (Pā. Sū. [printed ೭ವ೧-೨೩, with a stray letter between the digits]) the elision of the case ending; by the accent of a word ending in a *kṛt* suffix, last-syllable acute. दात्रम् (*dātram*) (root डुदाञ् दाने (*ḍudāñ dāne*), "to give"): by दादिभ्यश्चंदसि (*dādibhyaścaṃdasi*) (Uṇ. Sū. 4-609) the suffix *tran*; by interchange last-syllable acute. हुवे (*huve*) (root ह्वेञ् (*hveñ*), in the sense of challenge and sound): present, first person singular; because it stands at the beginning of the pāda there is no *nighāta*; by the suffix accent, last-syllable acute. स्वर्वत् (*svarvat*) (*svar* means heaven; "that which has it"): the suffix *matup*; because it is *pit* it is unaccented; by नजिस्वरौस्वरिता (*najisvarausvaritā*) (printed "ಫಿ ಸೂ. ೭೪") the *svarita* accent of *svar*.
+अनेहः (*anehaḥ*) (root हन (*hana*), in the sense of killing and going): by नञ् हनविहच (*nañ hanavihaca*) (Uṇ. Sū. 4-663) the suffix *asi*; the substitute *eha* for the root; by नलोपोनञ् (*naloponañ*) the elision of the *n* of *nañ*; by तस्मान्नडचि (*tasmānnaḍaci*) the augment *nuḍ* to the following *u*; with a dual accusative following, in the neuter by स्वमोर्नपुंसकात् (*svamornapuṃsakāt*) (Pā. Sū. [printed ೭ವ೧-೨೩, with a stray letter between the digits]) the elision of the case ending; by the accent of a word ending in a *kṛt* suffix, last-syllable acute. दात्रम् (*dātram*) (root डुदाञ् दाने (*ḍudāñ dāne*), "to give"): by दादिभ्यश्चंदसि (*dādibhyaścaṃdasi*) (Uṇ. Sū. 4-609) the suffix *tran*; by interchange last-syllable acute. हुवे (*huve*) (root ह्वेञ् (*hveñ*), in the sense of challenge and sound): present, first person singular; because it stands at the beginning of the pāda there is no *nighāta*; by the suffix accent, last-syllable acute. स्वर्वत् (*svarvat*) (*svar* means heaven; "that which has it"): the suffix *matup*; because it is *pit* it is unaccented; by नजिस्वरौस्वरिता (*najisvarausvaritā*) (printed "ಫಿ ಸೂ. ೭೪") the *svarita* accent of *svar*.
 
 *[The window ends here, within the grammar page.]*
 
@@ -2157,7 +2705,7 @@ Here Heaven and Earth are described as the mother and father of the whole univer
 
 उपहूते द्यावापृथिवी पूर्वजे ऋतावरी देवी देवपुत्रे इति । (*upahūte dyāvāpṛthivī pūrvaje ṛtāvarī devī devaputre iti |*)
 
-(Śa. Brā. 1-8-1.-29 [as printed])
+(Śa. Brā. 1-8-1.-29)
 
 in Brāhmaṇa sentences like this too, the epithet "having the gods as sons" for Heaven and Earth is established. In the present ṛk too the same point is told. And "Heaven and Earth are the parents, the support and protectors of the whole universe": thus their greatness is described; the sentence is cut off at the end of the window.
 
@@ -2566,7 +3114,7 @@ give the sense "radiant appearance". Here it means "those of beautiful form, cha
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-सद्मनी-षद्‌ल्य (*sadmanī-ṣadlya*) (root *sad*, with the senses of loosening, going and sinking): by अन्येभ्योपिदृश्यंते (पा. सू. ३-२-७३६) (*anyebhyopidṛśyaṃte (pā. sū. 3-2-736)*) (Pā. Sū. 3-2-736, as printed) the suffix *manin*; because it has the mark *n*, the first-syllable acute. बृहती (*bṛhatī*): by the vārttika बृहन्महतोरुपसंख्यानं (*bṛhanmahatorupasaṃkhyānaṃ*) the suffix *ṅīp* takes the acute. सुपां सुलुक् (*supāṃ suluk*): with a dual following, the single substitution by lengthening to the preceding class vowel. जनित्री (*janitrī*) (root जनी (*janī*), "to be born"): the suffix *tṛn* in the agent sense; the augment *iṭ*; by यन्नेभ्यो जतीप् (पा. सू. ४-१-४) (*yannebhyo jatīp (pā. sū. 4-1-4)*) (Pā. Sū. 4-1-4) the feminine suffix *ṅīp*; the *yaṇ* substitution; because the suffix has the mark *n*, the first-syllable acute. दधाते (*dadhāte*): because it stands at the beginning of the pāda there is no *nighāta*; the suffix accent, first-syllable acute. सुप्रतीके (*supratīke*) ("those of which the face is good"): by परादिच्छंदसि बहुलम् (पा. सू. ६-२-१९९) (*parādicchaṃdasi bahulam (pā. sū. 6-2-199)*) (Pā. Sū. 6-2-199) the first-syllable acute of the later member.
+सद्मनी-षद्‌ल्य (*sadmanī-ṣadlya*) (root *sad*, with the senses of loosening, going and sinking): by अन्येभ्योपिदृश्यंते (पा. सू. ३-२-७३६) (*anyebhyopidṛśyaṃte (pā. sū. 3-2-736)*) (Pā. Sū. 3-2-736) the suffix *manin*; because it has the mark *n*, the first-syllable acute. बृहती (*bṛhatī*): by the vārttika बृहन्महतोरुपसंख्यानं (*bṛhanmahatorupasaṃkhyānaṃ*) the suffix *ṅīp* takes the acute. सुपां सुलुक् (*supāṃ suluk*): with a dual following, the single substitution by lengthening to the preceding class vowel. जनित्री (*janitrī*) (root जनी (*janī*), "to be born"): the suffix *tṛn* in the agent sense; the augment *iṭ*; by यन्नेभ्यो जतीप् (पा. सू. ४-१-४) (*yannebhyo jatīp (pā. sū. 4-1-4)*) (Pā. Sū. 4-1-4) the feminine suffix *ṅīp*; the *yaṇ* substitution; because the suffix has the mark *n*, the first-syllable acute. दधाते (*dadhāte*): because it stands at the beginning of the pāda there is no *nighāta*; the suffix accent, first-syllable acute. सुप्रतीके (*supratīke*) ("those of which the face is good"): by परादिच्छंदसि बहुलम् (पा. सू. ६-२-१९९) (*parādicchaṃdasi bahulam (pā. sū. 6-2-199)*) (Pā. Sū. 6-2-199) the first-syllable acute of the later member.
 
 *[The supplied text prints the stray word बॆंगळूरु (*bèṃgaḷūru*) before the Saṃhitā of Ṛk 7; the label of the Saṃhitā was missing in that place and the standard label has been inserted. The Saṃhitā and Pada lines were broken in the supplied text and have been joined.]*
 
@@ -2648,8 +3196,6 @@ nowhere else. There too it praises the qualities of Heaven and Earth.
 > दे॒वान्वा॒ यच्च॑कृ॒मा कच्चि॒दागः॒ सखा॑यं वा॒ सद॒मिजा स्प॑तिं
 > वा॑ ।
 
-*[The Saṃhitā of Ṛk 8 begins at the end of p. 88; the block is incomplete and continues on the next page.]*
-
 ### Printed p. 89
 
 *Running head: [Aṣṭaka 2. Ā. 5. Varga 3] Ṛgveda-saṃhitā 89 (as supplied). The Saṃhitā of Ṛk 8 began at the end of p. 88 (previous window, block incomplete); the remaining two lines are given here as a separate block, and the Pada follows.*
@@ -2729,7 +3275,7 @@ It need not be thought that the offence the ṛṣi mentions concerns the gods a
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-चक्रम—यद्योगविरुवुदरिंद (*cakrama—yadyogaviruvudariṃda*) ("because of the word *yat* (the relative) the verb-*nighāta* does not occur; by the suffix accent the last syllable is acute"). जास्पतिम्—जायंते (*jāspatim—jāyaṃte*) ("those who are born" इति जाः. (*iti jāḥ.*)): by the sense of the word "seeing" the suffix *ḍa* although no upapada is present; because of the mark *ḍ* the loss of *ṭi*; plural by the nature of the word; "the husband of the *jā*s"; the first-member's own accent. आग:— (*āga:—*) (root इण् गतौ धातु. (*iṇ gatau dhātu.*), "to go"): by इण आगोपराधेच (उ. सू. ४-६५१) (*iṇa āgoparādheca (u. sū. 4-651)*) (Uṇ. Sū. 4-651, as printed) the suffix *asun*; the substitute *āga* for the root; because of the mark *n* the first-syllable acute. भूयाः— (*bhūyāḥ—*) (root भू सत्तायां धातु. (*bhū sattāyāṃ dhātu.*), "to be"): by व्यत्ययो बहुलम् (पा. सू. ३-१-८५) (*vyatyayo bahulam (pā. sū. 3-1-85)*) (Pā. Sū. 3-1-85) the second-person singular ending in place of the third-person singular of the optative (benedictive); because it follows a non-verb the *nighāta* accent arises.
+चक्रम—यद्योगविरुवुदरिंद (*cakrama—yadyogaviruvudariṃda*) ("because of the word *yat* (the relative) the verb-*nighāta* does not occur; by the suffix accent the last syllable is acute"). जास्पतिम्—जायंते (*jāspatim—jāyaṃte*) ("those who are born" इति जाः. (*iti jāḥ.*)): by the sense of the word "seeing" the suffix *ḍa* although no upapada is present; because of the mark *ḍ* the loss of *ṭi*; plural by the nature of the word; "the husband of the *jā*s"; the first-member's own accent. आग:— (*āga:—*) (root इण् गतौ धातु. (*iṇ gatau dhātu.*), "to go"): by इण आगोपराधेच (उ. सू. ४-६५१) (*iṇa āgoparādheca (u. sū. 4-651)*) (Uṇ. Sū. 4-651) the suffix *asun*; the substitute *āga* for the root; because of the mark *n* the first-syllable acute. भूयाः— (*bhūyāḥ—*) (root भू सत्तायां धातु. (*bhū sattāyāṃ dhātu.*), "to be"): by व्यत्ययो बहुलम् (पा. सू. ३-१-८५) (*vyatyayo bahulam (pā. sū. 3-1-85)*) (Pā. Sū. 3-1-85) the second-person singular ending in place of the third-person singular of the optative (benedictive); because it follows a non-verb the *nighāta* accent arises.
 
 #### Ṛk 9
 
@@ -2742,8 +3288,6 @@ It need not be thought that the offence the ṛṣi mentions concerns the gods a
 
 > उभा । शंसा । नर्या । मां । अविष्टां । उभे इति । मां । ऊती इति । अवसा ।
 > सचेतां ।
-
-*[The Pada of Ṛk 9 is incomplete at the end of p. 91 and continues on the next page.]*
 
 ### Printed p. 92
 
@@ -2784,8 +3328,6 @@ May Heaven and Earth, who do good to men and are fit objects of praises of both 
 
 May both these, accepting praise, and friendly to man, be favourable to me : may they both be associated as guardians for my protection: deities, we your adorers, propitiating you with (sacrificial) food, desire ample (wealth), for the sake of making liberal donations.
 
-*[The printed English runs over the page break between p. 92 and p. 93 after the word "deities,"; it is given here as one paragraph.]*
-
 ### Printed p. 93
 
 *Running head: [Aṣṭaka 2. Ā. 3. Varga 3.] Ṛgveda-saṃhitā 93 (the print has "ಅ. ೩" for the second abbreviation, as supplied).*
@@ -2799,14 +3341,14 @@ May both these, accepting praise, and friendly to man, be favourable to me : may
 प्रतत्ते अद्य शिविविष्ट नामार्यः शंसामि वयुनानि विद्वान् । (*pratatte adya śiviviṣṭa nāmāryaḥ śaṃsāmi vayunāni vidvān |*)
 तं त्वा गृणामि तवसमतव्यान् क्षयेतमस्य रजसः पराके ॥ (*taṃ tvā gṛṇāmi tavasamatavyān kṣayetamasya rajasaḥ parāke ‖*)
 
-((ऋ. सं. ७-१००-५) (*(ṛ. saṃ. 7-100-5)*), as printed; the book prints "ಪು. ಸಂ.")
+((ऋ. सं. ७-१००-५) (*(ṛ. saṃ. 7-100-5)*); the book prints "ಪು. ಸಂ.")
 
 Having quoted this ṛk, he explains: अर्योऽहमीश्वरः स्तोमानामर्यस्त्वमसीति वा (नि. ५-९) (*aryo 'hamīśvaraḥ stomānāmaryastvamasīti vā (ni. 5-9)*) ("I am the lord, *arya*; or, you are the lord of the praises"). Here the vṛttikāra explains: यस्मादर्योऽहमस्मि ईश्वरः स्तुतीनामुदीरणे यष्मद्गुणाभिज्ञः अथवा अर्यस्त्वमसि आर्य ईश्वरः मदनुग्रहाय समर्थः । (*yasmādaryo 'hamasmi īśvaraḥ stutīnāmudīraṇe yaṣmadguṇābhijñaḥ athavā aryastvamasi ārya īśvaraḥ madanugrahāya samarthaḥ |*), that is, "since I, being the lord in uttering praises, know your qualities, [*arya* means] I am able to know your qualities in order to praise; or *arya* is you, the lord, able to bestow favour on me". The word is used in the sense "venerable" in many places. For example
 
 पृथू रथो दक्षिणाया अयोज्यैनं देवासो अमृतासो अस्तुः । (*pṛthū ratho dakṣiṇāyā ayojyainaṃ devāso amṛtāso astuḥ |*)
 कृष्णादुदस्थादर्या ३ विहायाश्चि कित्संती मानुषाय क्षयाय । (*kṛṣṇādudasthādaryā 3 vihāyāści kitsaṃtī mānuṣāya kṣayāya |*)
 
-((ऋ. सं. १-१२३-२) (*(ṛ. saṃ. 1-123-2)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. १-१२३-२) (*(ṛ. saṃ. 1-123-2)*); the book prints "ಮ. ಸಂ.")
 
 in this ṛk the adjective कृष्णादुदस्थादर्या (*kṛṣṇādudasthādaryā*) (printed with a figure ೩ after it) occurs in describing the qualities of the goddess Uṣas, understood from the context. Sāyaṇa has explained this word as "venerable". And its use in the sense "lord of all" is the more frequent.
 
@@ -2936,8 +3478,6 @@ in these ṛks, and also in ऋ सं. ५-४३-१५ ; ६-५१-५ ; ६
 > हे द्यावापृथिवी द्यावापृथिव्यौ इदमस्माभिः क्रियमाणं स्तोत्रं सत्यमस्तु ।
 > अवितथं भवतु । फलवद्भवत्वित्यर्थः । इदमित्युक्तं किं तदित्याह । हे पितर्द्यौः हे
 
-*[Stray line in the supplied text: "[7] Vol. 14"; from here the bhāṣya continues on printed p. 98, whose header is printed as supplied.]*
-
 ### Printed p. 98
 
 *Running head: [98 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 185] (the print has "ಸಾಯಣಭಾವ್ಯಸಹಿತಾ" as supplied).*
@@ -3001,11 +3541,9 @@ In this ṛk the ṛṣi prays to the gods that all the acts of protection and t
 **Sūkta—186** (printed सूक्त—१८६ (*sūkta—186*))
 
 Maṇḍala 1 ‖ Anuvāka 24 ‖ Sūkta 186 ‖
-Aṣṭaka 2 ‖ Adhyāya 5 ‖ Varga 4-5 [as printed] ‖
+Aṣṭaka 2 ‖ Adhyāya 5 ‖ Varga 4-5 ‖
 Number of ṛks in the Sūkta: 11 ·
 Ṛṣi: Agastya · Devatā: Viśve Devāḥ · Chandas: *triṣṭubh*.
-
-*[The supplied text prints an apostrophe-like mark before each of the last four heading lines; kept as supplied.]*
 
 #### Ṛk 1
 
@@ -3063,14 +3601,12 @@ May the divine Savitri, the benefactor of all men, come benignantly to our solem
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
-*[The words discussed below do not occur in the Saṃhitā of Ṛk 1 given above; they are translated as supplied.]*
-
 सजोषाः—जुषी (*sajoṣāḥ—juṣī*) — for this word, derived from the root सजोषाः—जुषी (*sajoṣāḥ—juṣī*) ("*juṣ*", in the senses of pleasure and service), Yāska in his Nirukta, having quoted the ṛk
 
 अजुह्वान ईड्यो वंद्यश्चायाह्यग्ने वसुभिः सजोषाः । (*ajuhvāna īḍyo vaṃdyaścāyāhyagne vasubhiḥ sajoṣāḥ |*)
 त्वं देवनामसि यह्व होता स एनान् यक्षीषितो यजीयान् ॥ (*tvaṃ devanāmasi yahva hotā sa enān yakṣīṣito yajīyān ‖*)
 
-((ऋ. सं. १०-११०-३) (*(ṛ. saṃ. 10-110-3)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. १०-११०-३) (*(ṛ. saṃ. 10-110-3)*); the book prints "ಮ. ಸಂ.")
 
 explains: सजोषाः-सह जोषणः (समानप्रीतिर्भूत्वा) (*sajoṣāḥ-saha joṣaṇaḥ (samānaprītirbhūtvā)*), that is, "being of equal pleasure"; this is his explanation of the meaning.
 
@@ -3106,7 +3642,7 @@ Among Western scholars, Langlois, Kaegi and Hopkins hold that the Viśve Devā�
 
 The main point is this: in the earliest, very ancient time the meaning "all the gods" was current for the Viśve Devāḥ, and in course of time it came into use to regard the Viśve Devāḥ as a separate group of gods of that name. In many Brāhmaṇas and Purāṇas the Viśve Devāḥ are indicated as a separate group of gods. But that even in Yāska's time there was a difference of opinion on this matter is known from Yāska's Nirukta itself.
 
-In the Ṛgveda, besides the ṛks to the Viśve Devāḥ that occur here and there, there are 58 separate sūktas addressed to the Viśve Devāḥ: in the first Maṇḍala 14, 89, 90, 105, 106 (printed "१.०६ (*1.06*)"), 107, 121, and (the next page begins) 12 [as printed]
+In the Ṛgveda, besides the ṛks to the Viśve Devāḥ that occur here and there, there are 58 separate sūktas addressed to the Viśve Devāḥ: in the first Maṇḍala 14, 89, 90, 105, 106 (printed "१.०६ (*1.06*)"), 107, 121, and (the next page begins) 12
 
 ### Printed p. 104
 
@@ -3126,7 +3662,7 @@ Some scholars have tried to give the exact meaning of this word, and each has gi
 अमादेषां भियसा भूमिरेजति नर्न पूर्णा क्षरति व्यथिर्यती। (*amādeṣāṃ bhiyasā bhūmirejati narna pūrṇā kṣarati vyathiryatī|*)
 दॊरेदृशो ये चितयंत एमभिरंतर्महे विदथे येतिरे नरः ॥ (*dòredṛśo ye citayaṃta emabhiraṃtarmahe vidathe yetire naraḥ ‖*)
 
-((ऋ. सं. ५-५९-२) (*(ṛ. saṃ. 5-59-2)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. ५-५९-२) (*(ṛ. saṃ. 5-59-2)*); the book prints "ಮ. ಸಂ.")
 
 has explained the word *vidathe* as "(sacrificial) assembly" (printed in English: "the great sacrificial assembly"). And in giving his explanation, after stating the meanings that other German scholars have given to this word and their opinions on its root, he concludes at the end: "Vidatha may have been the name of a sacred act. as Veda is of sacred knowledge. But the fact remains that it is best translated by assembly, particularly an assembly for sacrificial purposes." (Sacred Books of the East, Vol. 32, p. 349-50; the reference is printed twice in the supplied text.)
 
@@ -3136,7 +3672,7 @@ Some have said that a sacred act is the meaning of the word *vidatha*, as sacred
 
 *Running head: [Aṣṭaka 2. Ā. 5. Varga 4] Ṛgveda-saṃhitā 105 (as supplied, "ಅ ೫"). The window continues the Special Topics of Ṛk 1 of Sūkta 186 (the word *vidatha*) from p. 104.*
 
-The scholar Hermann Oldenberg, in his work *Vedic Hymns*, in explaining the word विदथे (*vidathe*) in the ṛk १-३१-६ने (*1-31-6ne*) [as printed], has stated his opinion in this way. His words are quoted and then his opinions are stated.
+The scholar Hermann Oldenberg, in his work *Vedic Hymns*, in explaining the word विदथे (*vidathe*) in the ṛk १-३१-६ने (*1-31-6ne*), has stated his opinion in this way. His words are quoted and then his opinions are stated.
 
 On the derivation and meaning of विदथ (*vidatha*) Various opinions have been prononnced [sic] in the last years which have been collected by prof. Max Muller in bi- note on R. V V-59-2 (S. B. E. Vol. 32 p. 349 sq.) without trying to discuss here all different theories, I proceed to state my own opinion- I propose to derive विदथ (*vidatha*) from वि (*vi*)+धा (*dhā*); The Verb वि (*vi*)+धा (*dhā*) means 'to distribute, to arrange, to ordain;' thus the original meaning of विदथ (*vidatha*) must be like the meaning of विधान (*vidhāna*), 'distribution, disposition, ordinance; In V. 3-6, we read विदथेषु आह्नां (*vidatheṣu āhnāṃ*): this phrase receives its explanation by VII. 66-11 we may call attention also to VI. 51-2 within the sphere of the Vedic poets ' thoughts, the most prominent example of something most artificially विहित (*vihita*) was the secrifice [sic]. यज्ञ (*yajña*) and विदथ (*vidatha*), Sacrifice and ordinance became nearly synony-mous. (III 3·3) .... .... .... .... finally विदथ (*vidatha*) seems to mean 'the act of disposing of any business' or the like; this meaning appears, I believe, in some passages like the well-known phrase, बृहद्वदेम विदथे (*bṛhadvadema vidathe*) 'ऎवीरा (*èvīrā*):-may we with Valiant men mightily raise our voice in the determining of ordinances. Thus the word विदथ (*vidatha*) and सभा (*sabhā*) approach each other in their meaning; a person influential in council is called hoth विदथ (*vidatha*), and सभेय (*sabheya*) '.
 
@@ -3147,7 +3683,7 @@ The main substance of this writing is this: the word *vidatha* is formed by addi
 वयमग्ने वनुयाम त्वोता वसूयवो हविषा बुध्यमानाः । (*vayamagne vanuyāma tvotā vasūyavo haviṣā budhyamānāḥ |*)
 वयं समर्ये विदथेष्वह्नां वयं राया सहसस्पुत्र मर्तान् ॥ (*vayaṃ samarye vidatheṣvahnāṃ vayaṃ rāyā sahasasputra martān ‖*)
 
-((ऋ. सं. ५-३-६) (*(ṛ. saṃ. 5-3-6)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. ५-३-६) (*(ṛ. saṃ. 5-3-6)*); the book prints "ಮ. ಸಂ.")
 
 and of the words वि-दधुः (*vi-dadhuḥ*) in the ṛk
 
@@ -3187,13 +3723,13 @@ The summary of this writing is that it is not right that some have given the sen
 *Running head: [Ā. 2. A. 5. Va. 4] Ṛgveda-saṃhitā 107 (as supplied, "ಆ. ೨. ಅ. ೫. ವ. .೪").*
 
 गृहान् गच्छ गृहपत्नी यथासो वशिनी त्वं विदथवा वदासि ॥ (*gṛhān gaccha gṛhapatnī yathāso vaśinī tvaṃ vidathavā vadāsi ‖*)
-((ऋ. सं. १०-८५-२६) (*(ṛ. saṃ. 10-85-26)*), as printed; the book prints "ಮ ಸಂ.")
+((ऋ. सं. १०-८५-२६) (*(ṛ. saṃ. 10-85-26)*); the book prints "ಮ ಸಂ.")
 
 In this ṛk it is plain that the sense is that Pūṣan and the Aśvin deities should lead you safely to the husband's house. And further:
 
 ये स्तोतृभ्यो गोअग्रामश्वपेशसमग्ने रातिमुपसृजंति सूरयः । (*ye stotṛbhyo goagrāmaśvapeśasamagne rātimupasṛjaṃti sūrayaḥ |*)
 अस्माञ्च तांश्च प्र हि नेषि वस्य आ बृहद्वदेम विदथे सुवीराः ॥ (*asmāñca tāṃśca pra hi neṣi vasya ā bṛhadvadema vidathe suvīrāḥ ‖*)
-((ऋ. सं. २१-१६) (*(ṛ. saṃ. 21-16)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. २१-१६) (*(ṛ. saṃ. 21-16)*); the book prints "ಮ. ಸಂ.")
 
 in this ṛk also, since *suvīrāḥ* is explained as "accompanied by good sons and so on", the sense is "house". But since sacrificial work is done in the house, here it comes to be "sacrificial house". The same sense lies in what Yāska and others have said, that it is a synonym of *yajña*. Thus many scholars among the Westerners have given their own personal opinions.
 
@@ -3208,8 +3744,6 @@ Since the different meanings house, sacrifice and assembly all fit, none of them
 ((नि. ७-२१) (*(ni. 7-21)*))
 
 Asking "What is Vaiśvānara? Why has this deity this name?", he gives the answer that this deity (Agni) is called Vaiśvānara because he leads all, that is, is the guide of all, or because in sacrifices and the like the sacrificer and priests carry this Agni from the old altar to the place of the Āhavanīya fire. And this Agni (all living beings
-
-*[The window ends here, in the middle of the sentence; the next window continues from "ಸಕಲ ಪ್ರಾಣಿಗಳನ್ನೂ".]*
 
 ### Printed p. 108
 
@@ -3226,7 +3760,7 @@ Asking "What is Vaiśvānara? Why has this deity this name?", he gives the answe
 इंद्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान् । (*iṃdraṃ mitraṃ varuṇamagnimāhuratho divyaḥ sa suparṇo garutmān |*)
 एकं सद्विप्रा बहुधा वदंत्यग्निं यमं मातरिश्वानमाहुः ॥ (*ekaṃ sadviprā bahudhā vadaṃtyagniṃ yamaṃ mātariśvānamāhuḥ ‖*)
 
-((ऋ. सं. १-१६४-९६) (*(ṛ. saṃ. 1-164-96)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. १-१६४-९६) (*(ṛ. saṃ. 1-164-96)*); the book prints "ಮ. ಸಂ.")
 
 ### Printed p. 109
 
@@ -3236,7 +3770,7 @@ Asking "What is Vaiśvānara? Why has this deity this name?", he gives the answe
 
 वया इदग्ने अग्नयस्ते अन्वे त्वे विश्वे अमृता मादयंते । (*vayā idagne agnayaste anve tve viśve amṛtā mādayaṃte |*)
 वैश्वानर नाभिरसि क्षितीनां स्तूणेव जना उपमिद्ययंथ ॥ (*vaiśvānara nābhirasi kṣitīnāṃ stūṇeva janā upamidyayaṃtha ‖*)
-((ऋ. सं. १-५९-१) (*(ṛ. saṃ. 1-59-1)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. १-५९-१) (*(ṛ. saṃ. 1-59-1)*); the book prints "ಮ. ಸಂ.")
 
 The Vaiśvānara Agni is the cause of the existence of the whole world of gods, men and the rest, and is the leader of all the dealings of the world; therefore all beings who desire their own welfare and the welfare of the world must know the nature of this Vaiśvānara Agni, the Self of all, and worship him; the Śruti texts that teach the performance of rites and the Śruti texts that teach spiritual knowledge alike declare the necessity of the worship of Vaiśvānara Agni. The Saṃhitās, the Ṛgveda and others, say वैश्वानरस्य सुमतौ स्याम (ऋ. सं. (*vaiśvānarasya sumatau syāma (ṛ. saṃ.*) १-९८-१) (*1-98-1)*) ("may we be in the good graces of Vaiśvānara"); the Brāhmaṇas such as the Śatapatha say स यो ह्येतमेवमग्निं वैश्वानरं पुरुषविधं पुरुषेऽंतः प्रतिष्ठितं वेदाप पुनर्म्मृत्युं जयति सर्वमायुरेति (*sa yo hyetamevamagniṃ vaiśvānaraṃ puruṣavidhaṃ puruṣe 'ṃtaḥ pratiṣṭhitaṃ vedāpa punarmmṛtyuṃ jayati sarvamāyureti*) — "whoever knows Vaiśvānara Agni, who is of the form of a man and abides within man, conquers death again and attains the whole life" — that all who know the nature of this Vaiśvānara Agni, who is hidden within man and has the form of man, conquer death and obtain full life ((श. ब्रा. १०-६-१-११) (*(śa. brā. 10-6-1-11)*)); and the Upaniṣads such as the Chāndogya have declared the greatness of the worship of Vaiśvānara Agni: अथ य एतदेवं विद्वानग्नि होत्रं जुहोति तस्य सर्वॆषु लोकेषु सर्वॆषु भूतेषु सर्वॆष्वात्मसु हुतं भवति (*atha ya etadevaṃ vidvānagni hotraṃ juhoti tasya sarvèṣu lokeṣu sarvèṣu bhūteṣu sarvèṣvātmasu hutaṃ bhavati*) ("then he who, knowing this, performs the Agnihotra, his offering is made in all worlds, in all beings, in all selves"); that is, the man who, knowing the nature of Vaiśvānara Agni, performs the Agnihotra offers as it were in all beings, all worlds and all selves ((छा. उ. ५-२४-२) (*(chā. u. 5-24-2)*)). Therefore it is most necessary in this context to know what the nature of this deity is, and what the relation of this deity is to the performance of rites and the acquisition of spiritual knowledge. In the above ṛk (राजा हि कं भुवनानामभिश्रीः । (*rājā hi kaṃ bhuvanānāmabhiśrīḥ |*) "for he is the king, the lustre of the worlds") Vaiśvānara is described as the venerable lord of all beings. But the question who that Vaiśvānara is arises at the same time, and the author of the Nirukta, in explaining this very ṛk, has taken many examples and concluded that Vaiśvānara is the terrestrial Agni. His explanation is as follows:
 
@@ -3263,8 +3797,6 @@ Because he is the leader and guide of all, or because all take him as the chief 
 
 There is a rule that the abundance of oblations should follow the order of ascent: earth, atmosphere and heaven. After the order of ascent, the order of descent must be carried out. Following this course the sacrificer, in this Vaiśvānarīya sūkta recited to Agni and the Maruts, praises Vaiśvānara first, in the order of descent. It is with this intention that here is indicated
 
-*[The window ends here, in the middle of the sentence ("ಇಲ್ಲಿ ನಿರ್ದೇಶಿ…"); the next window continues from it.]*
-
 ### Printed p. 111
 
 *Running head: [Aṣṭaka 2. Ā. 5. Varga 4.] Ṛgveda-saṃhitā 111 (as supplied, "ಅ. ೨ ಅ. ೫. ವ. ೪."). The window continues the Vaiśvānara discussion of the Special Topics of Ṛk 1 of Sūkta 186 from p. 110; the sentence is completed here.*
@@ -3273,13 +3805,13 @@ There is a rule that the abundance of oblations should follow the order of ascen
 
 सोऽपि न स्तोत्रियमाद्रियताग्नेयो हि भवति । तत अगच्छति मध्यस्थाना देवता रुद्रं च मरुतश्च ततोग्निमिहस्थानमत्र वै स्तोत्रियं शंसति । (*so 'pi na stotriyamādriyatāgneyo hi bhavati | tata agacchati madhyasthānā devatā rudraṃ ca marutaśca tatognimihasthānamatra vai stotriyaṃ śaṃsati |*)
 
-(The Sanskrit as printed.) Because this sūkta is addressed chiefly to Agni, and then, after indicating Rudra and the Maruts, the sacrificer again praises the very Agni belonging to the terrestrial world, in the terrestrial sacrificial hall where he recites this sūkta, the Vaiśvānara Agni indicated here is a deity of the earth, not of the atmosphere: thus they refute the above opinion. And in support of their position that this Vaiśvānara Agni is a terrestrial deity they have also quoted the appropriate Śruti passages:
+ Because this sūkta is addressed chiefly to Agni, and then, after indicating Rudra and the Maruts, the sacrificer again praises the very Agni belonging to the terrestrial world, in the terrestrial sacrificial hall where he recites this sūkta, the Vaiśvānara Agni indicated here is a deity of the earth, not of the atmosphere: thus they refute the above opinion. And in support of their position that this Vaiśvānara Agni is a terrestrial deity they have also quoted the appropriate Śruti passages:
 
 अथाप्याह - इतो जातो विश्वमिदं वि चष्टे वैश्वानरो यतते सूर्येण ॥ (*athāpyāha - ito jāto viśvamidaṃ vi caṣṭe vaiśvānaro yatate sūryeṇa ‖*)
 ((ऋ. सं. १-९८-१) (*(ṛ. saṃ. 1-98-1)*))
 न च पुनरात्मनात्मा संयततेऽन्येनैवान्यः संयतत इत इममादधात्यमु- तोऽमुष्य रश्मयः प्रादुर्भवंतीतोऽस्यार्चिषस्तयोर्भासोः संसंगं दृष्टैवमवक्ष्यत् ॥ (*na ca punarātmanātmā saṃyatate 'nyenaivānyaḥ saṃyatata ita imamādadhātyamu- to 'muṣya raśmayaḥ prādurbhavaṃtīto 'syārciṣastayorbhāsoḥ saṃsaṃgaṃ dṛṣṭaivamavakṣyat ‖*)
 
-The statement of the Saṃhitā that Vaiśvānara spreads himself widely and joins the Sun helps this support. If Vaiśvānara were the Sun himself, it would be impossible that he should spread and join himself. It is natural to say that one thing extends and joins another. After the sacrificer has kindled Agni on the earth, its rays spread to the world above and appear there too. They join the rays of Āditya spread through the atmosphere, and, seeing the two become one, it is described by the words यतते सूरेयण (*yatate sūreyaṇa*) [the supplied text reads this last word as printed]. And further:
+The statement of the Saṃhitā that Vaiśvānara spreads himself widely and joins the Sun helps this support. If Vaiśvānara were the Sun himself, it would be impossible that he should spread and join himself. It is natural to say that one thing extends and joins another. After the sacrificer has kindled Agni on the earth, its rays spread to the world above and appear there too. They join the rays of Āditya spread through the atmosphere, and, seeing the two become one, it is described by the words यतते सूरेयण (*yatate sūreyaṇa*). And further:
 
 अथ यान्येतान्यौत्तमिकानि सूक्तानि भागानि वा सावित्राणि वा सौर्याणि वा पौष्णानि वा वैष्णवानि वा वैश्वदेव्यानि वा तेषु वैश्वानरीयाः प्रवादा अभविष्यन्नादित्यकर्मणा चैनमस्तोष्यन्नित्युदेषीत्यस्तमेषीति विपरैषीति । (*atha yānyetānyauttamikāni sūktāni bhāgāni vā sāvitrāṇi vā sauryāṇi vā pauṣṇāni vā vaiṣṇavāni vā vaiśvadevyāni vā teṣu vaiśvānarīyāḥ pravādā abhaviṣyannādityakarmaṇā cainamastoṣyannityudeṣītyastameṣīti viparaiṣīti |*)
 
@@ -3293,7 +3825,7 @@ here only descriptions addressed to Agni occur, so it is firmly established that
 
 यस्तु सूक्तं भजते यस्मै हविर्निरूप्यतेयमेव सोऽग्निर्वैश्वानरः । (*yastu sūktaṃ bhajate yasmai havirnirūpyateyameva so 'gnirvaiśvānaraḥ |*)
 
-the praise recited in the sūkta and the offering of the oblation can be said with certainty to be offered to Agni in the form of Vaiśvānara ((नि. ७-२२ रिंद ७-३१) (*(ni. 7-22 riṃda 7-31)*), as printed). Even if the manifestation of this Vaiśvānara Agni is on the earth, he is the very one: राजा हि कं भुवनानामभिश्रीः । (*rājā hi kaṃ bhuvanānāmabhiśrīḥ |*) ("for he is the king, the lustre of the worlds") — the lord and refuge of all beings. Therefore it has been clearly stated in many places that gods, men and all can attain the highest good only by his worship. It is one method to know his terrestrial form through the performance of rites and to worship him; it is another kind of worship to be done through spiritual knowledge, knowing his greatness as all-pervading and indwelling in all things, moving and unmoving, of the whole world. The relation between the performance of rites and the worship by knowledge, and the greatness of Vaiśvānara Agni, the Self of all, is set out in the Śatapatha and other Brāhmaṇas and the Chāndogya and other Upaniṣads. The story of the ṛṣis who went to choose an excellent teacher to learn his true nature is told in the Śatapatha Brāhmaṇa ((१०-६-१-१ रिंद ११) (*(10-6-1-1 riṃda 11)*), as printed).
+the praise recited in the sūkta and the offering of the oblation can be said with certainty to be offered to Agni in the form of Vaiśvānara ((नि. ७-२२ रिंद ७-३१) (*(ni. 7-22 riṃda 7-31)*)). Even if the manifestation of this Vaiśvānara Agni is on the earth, he is the very one: राजा हि कं भुवनानामभिश्रीः । (*rājā hi kaṃ bhuvanānāmabhiśrīḥ |*) ("for he is the king, the lustre of the worlds") — the lord and refuge of all beings. Therefore it has been clearly stated in many places that gods, men and all can attain the highest good only by his worship. It is one method to know his terrestrial form through the performance of rites and to worship him; it is another kind of worship to be done through spiritual knowledge, knowing his greatness as all-pervading and indwelling in all things, moving and unmoving, of the whole world. The relation between the performance of rites and the worship by knowledge, and the greatness of Vaiśvānara Agni, the Self of all, is set out in the Śatapatha and other Brāhmaṇas and the Chāndogya and other Upaniṣads. The story of the ṛṣis who went to choose an excellent teacher to learn his true nature is told in the Śatapatha Brāhmaṇa ((१०-६-१-१ रिंद ११) (*(10-6-1-1 riṃda 11)*)).
 
 अपि वा विश्वानर एव स्यात् प्रत्यृतः सर्वाणि भूतानि तस्य वैश्वानरः । (*api vā viśvānara eva syāt pratyṛtaḥ sarvāṇi bhūtāni tasya vaiśvānaraḥ |*)
 (नि. ७-२१) (*(ni. 7-21)*) — As in the derivation by the Nirukta-author, "one who pervades everywhere and has entered all beings", this story makes known the nature of Viśvānara, the inner controller of all:
@@ -3380,7 +3912,7 @@ At the end, pointing to the head, he said that this is the most excellent part o
 
 *[As supplied, the label line reads व्याकरणक्रिया (*vyākaraṇakriyā*) (without the usual label form); standard label inserted.]*
 
-इळाभिः—ईड (*iḷābhiḥ—īḍa*) (root *īḍ*, "to praise"): shortening by the Vedic rule; by क्विप् च ऎंबुदरिंद (*kvip ca èṃbudariṃda*) the suffix *kvip*; the accent of the root remains; by टापंचापि हलंतानां यथा वाचा दिशा निशा (*ṭāpaṃcāpi halaṃtānāṃ yathā vācā diśā niśā*) ((कौ (*(kau*) २-४-८२) (*2-4-82)*), as printed) the feminine suffix *ṭāp* comes even after a consonant-ending word; instrumental plural form. सुशस्ति—शंसु (*suśasti—śaṃsu*) (root सुशस्ति—शंसु (*suśasti—śaṃsu*) "to praise"): by स्त्रीयां क्तिन् ऎंबुदरिंद क्तिन् (*strīyāṃ ktin èṃbudariṃda ktin*) the suffix *ktin*; by अनुदा- त्तोपदेशवनति—(पा. सू. ६-४-३७) (*anudā- ttopadeśavanati—(pā. sū. 6-4-37)*) (Pā. Sū. 6-4-37) loss of the nasal; "those in which the praises are good"; by नञ्सुभ्याम् (पा. सू. ६-२-१७२) (*nañsubhyām (pā. sū. 6-2-172)*) (Pā. Sū. 6-2-172) the last syllable is acute; by सुपां सुलुक् (पा. सू. ७-१-३९) (*supāṃ suluk (pā. sū. 7-1-39)*) (Pā. Sū. 7-1-39) *luk* of the ending when an instrumental plural follows. विश्वानरः—नरे (*viśvānaraḥ—nare*) ("*nare saṃjñāyām*", Pā. Sū. 6-3-129): since the word *nara* follows, the preceding word *viśva* is lengthened. एतु—इण् (*etu—iṇ*) (root *iṇ*, "to go"): imperative, third person singular; the verb-*nighāta* accent arises. मत्सथ—मदी (*matsatha—madī*) (root *madī*, in the sense of delight and anointing): the causal sense is implied; present tense, second person plural, the suffix *tha*; by the force of the word *bahulam* in सिब्बहुलं लेटि (पा. सू. ३-१-३४) (*sibbahulaṃ leṭi (pā. sū. 3-1-34)*) (Pā. Sū. 3-1-34) *sip* here also; by खरि च ऎंबुदरिंद (*khari ca èṃbudariṃda*) the substitution of the voiceless letter for the *d* of the root; because *yathā* precedes there is no *nighāta*; by तास्यनुदात्तेत् (पा. सू ६-१-१८६) (*tāsyanudāttet (pā. sū 6-1-186)*) (Pā. Sū. 6-1-186) the *laḥ sārvadhātuka* is unaccented and so the accent of the root remains. मनीषा—सुपां (*manīṣā—supāṃ*) — by the sūtra मनीषा—सुपां सुलुक् (*manīṣā—supāṃ suluk*) the *luk* of the ending when an instrumental singular follows.
+इळाभिः—ईड (*iḷābhiḥ—īḍa*) (root *īḍ*, "to praise"): shortening by the Vedic rule; by क्विप् च ऎंबुदरिंद (*kvip ca èṃbudariṃda*) the suffix *kvip*; the accent of the root remains; by टापंचापि हलंतानां यथा वाचा दिशा निशा (*ṭāpaṃcāpi halaṃtānāṃ yathā vācā diśā niśā*) ((कौ (*(kau*) २-४-८२) (*2-4-82)*)) the feminine suffix *ṭāp* comes even after a consonant-ending word; instrumental plural form. सुशस्ति—शंसु (*suśasti—śaṃsu*) (root सुशस्ति—शंसु (*suśasti—śaṃsu*) "to praise"): by स्त्रीयां क्तिन् ऎंबुदरिंद क्तिन् (*strīyāṃ ktin èṃbudariṃda ktin*) the suffix *ktin*; by अनुदा- त्तोपदेशवनति—(पा. सू. ६-४-३७) (*anudā- ttopadeśavanati—(pā. sū. 6-4-37)*) (Pā. Sū. 6-4-37) loss of the nasal; "those in which the praises are good"; by नञ्सुभ्याम् (पा. सू. ६-२-१७२) (*nañsubhyām (pā. sū. 6-2-172)*) (Pā. Sū. 6-2-172) the last syllable is acute; by सुपां सुलुक् (पा. सू. ७-१-३९) (*supāṃ suluk (pā. sū. 7-1-39)*) (Pā. Sū. 7-1-39) *luk* of the ending when an instrumental plural follows. विश्वानरः—नरे (*viśvānaraḥ—nare*) ("*nare saṃjñāyām*", Pā. Sū. 6-3-129): since the word *nara* follows, the preceding word *viśva* is lengthened. एतु—इण् (*etu—iṇ*) (root *iṇ*, "to go"): imperative, third person singular; the verb-*nighāta* accent arises. मत्सथ—मदी (*matsatha—madī*) (root *madī*, in the sense of delight and anointing): the causal sense is implied; present tense, second person plural, the suffix *tha*; by the force of the word *bahulam* in सिब्बहुलं लेटि (पा. सू. ३-१-३४) (*sibbahulaṃ leṭi (pā. sū. 3-1-34)*) (Pā. Sū. 3-1-34) *sip* here also; by खरि च ऎंबुदरिंद (*khari ca èṃbudariṃda*) the substitution of the voiceless letter for the *d* of the root; because *yathā* precedes there is no *nighāta*; by तास्यनुदात्तेत् (पा. सू ६-१-१८६) (*tāsyanudāttet (pā. sū 6-1-186)*) (Pā. Sū. 6-1-186) the *laḥ sārvadhātuka* is unaccented and so the accent of the root remains. मनीषा—सुपां (*manīṣā—supāṃ*) — by the sūtra मनीषा—सुपां सुलुक् (*manīṣā—supāṃ suluk*) the *luk* of the ending when an instrumental singular follows.
 
 #### Ṛk 2
 
@@ -3435,7 +3967,7 @@ May all the triumphant gods, Mitra, Aryaman, Varuna equally well pleased, come (
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
-When the oblation addressed to the Viśve Devāḥ is offered in the animal sacrifice, this ṛk beginning आ नो विश्वे (*ā no viśve*) is to be used as the *puro-'nuvākyā* mantra; this is set out in the sūtra of the Āśvalāyana Śrauta-sūtra नो देवानामुपवेतु शंस आ नो विश्व आस्प्रागमंतु देवाः ऎंब सूत्रदिंद।(आ. (*no devānāmupavetu śaṃsa ā no viśva āsprāgamaṃtu devāḥ èṃba sūtradiṃda|(ā.*) (as printed).
+When the oblation addressed to the Viśve Devāḥ is offered in the animal sacrifice, this ṛk beginning आ नो विश्वे (*ā no viśve*) is to be used as the *puro-'nuvākyā* mantra; this is set out in the sūtra of the Āśvalāyana Śrauta-sūtra नो देवानामुपवेतु शंस आ नो विश्व आस्प्रागमंतु देवाः ऎंब सूत्रदिंद।(आ. (*no devānāmupavetu śaṃsa ā no viśva āsprāgamaṃtu devāḥ èṃba sūtradiṃda|(ā.*).
 
 आस्क्रा:-शत्रुगळन्नु (*āskrā:-śatrugaḷannu*) — those who defeat or attack the enemies. It is prayed that the gods, having defeated our enemies, come to our sacrificial ground and bestow on us food and other nourishment.
 
@@ -3446,12 +3978,12 @@ When the oblation addressed to the Viśve Devāḥ is offered in the animal sacr
 त्वमग्ने वरुणो जायसे यत्त्वं मित्रो भवसि यत्समिद्धः । (*tvamagne varuṇo jāyase yattvaṃ mitro bhavasi yatsamiddhaḥ |*)
 (((पु. सं ५-३-१) (*((pu. saṃ 5-3-1)*), as printed with a doubled parenthesis; the book prints "ಪು. ಸಂ")
 त्वमर्यमा भवसि यत्कनीनां नाम स्वधावन् गुह्यं बिभर्षि । (*tvamaryamā bhavasi yatkanīnāṃ nāma svadhāvan guhyaṃ bibharṣi |*)
-((ऋ. सं. ५-३-२) (*(ṛ. saṃ. 5-3-2)*), as printed; the book prints "ಮಿ. ಸಂ.")
+((ऋ. सं. ५-३-२) (*(ṛ. saṃ. 5-3-2)*); the book prints "ಮಿ. ಸಂ.")
 
 in these ṛks it is said that Agni has these three names: Varuṇa when he is born, Mitra when he is well kindled and blazing, and Aryaman in the offerings connected with the maiden (marriage rites). Moreover, in the Taittirīya Brāhmaṇa:
 
 मित्रोऽसि वरुणोऽसीत्याह । मैत्रं वा अहः । वारुणी रात्रिः । अहोरात्रा- भ्यामेवैनमुपावहरति (*mitro 'si varuṇo 'sītyāha | maitraṃ vā ahaḥ | vāruṇī rātriḥ | ahorātrā- bhyāmevainamupāvaharati*)
-((कै. ब्रा, १-७-१०-१) (*(kai. brā, 1-7-10-1)*), as printed; the book prints "ಕೈ. ಬ್ರಾ,")
+((कै. ब्रा, १-७-१०-१) (*(kai. brā, 1-7-10-1)*); the book prints "ಕೈ. ಬ್ರಾ,")
 
 it is said that Mitra is the lord of the day and Varuṇa the lord of the night. It should therefore be noted that these three deities are in some places said to be part-deities of the Sun and in some places different names of Agni.
 
@@ -3464,14 +3996,14 @@ In the Purāṇas and elsewhere Mitra is one of the twelve Ādityas. In the Ṛg
 इमा गिर आदित्येभ्यो धृतस्नूः सनाद्राजभ्यो जुह्वा जुहोमि । (*imā gira ādityebhyo dhṛtasnūḥ sanādrājabhyo juhvā juhomi |*)
 शृणोतु मित्रो अर्यमा भगो नस्तुविजातो वरुणो दक्षो अंशः ॥ (*śṛṇotu mitro aryamā bhago nastuvijāto varuṇo dakṣo aṃśaḥ ‖*)
 
-((ऋ. सं. २-२७-१) (*(ṛ. saṃ. 2-27-1)*), as printed; the book prints "ಮ ಸಂ.")
+((ऋ. सं. २-२७-१) (*(ṛ. saṃ. 2-27-1)*); the book prints "ಮ ಸಂ.")
 
 that is, only six names are given: Mitra, Aryaman, Bhaga, Varuṇa, Dakṣa and Aṃśa.
 
 देवा आदित्या ये सप्त तेभिः सोमाभि रक्ष न इंद्रायेंदो परि स्रव । (*devā ādityā ye sapta tebhiḥ somābhi rakṣa na iṃdrāyeṃdo pari srava |*)
-((पु. सं ९-११४-३) (*(pu. saṃ 9-114-3)*), as printed; the book prints "ಪು. ಸಂ")
+((पु. सं ९-११४-३) (*(pu. saṃ 9-114-3)*); the book prints "ಪು. ಸಂ")
 
-in this मक्किनल्लि (*makkinalli*) [as printed] it is said that the sons of Aditi are seven.
+in this मक्किनल्लि (*makkinalli*) it is said that the sons of Aditi are seven.
 
 अष्टौ पुत्रासो अदितेर्ये जातास्तन्व १ स्परि । (*aṣṭau putrāso aditerye jātāstanva 1 spari |*)
 देवा उपप्रैत्सप्तभिः परा मार्तंडमास्यत् । (*devā upapraitsaptabhiḥ parā mārtaṃḍamāsyat |*)
@@ -3572,8 +4104,6 @@ That the Sun is, as it were, his eye is found in the very first ṛk of the sūk
 
 ### Printed p. 124
 
-*[Page break of the print; the supplied text prints the header as "124 ಸಾಯಿಣಭಾವ್ಯಸಹಿತಾ [ ಮಂ. ೧. ಅ. ೨೪. ಸೂ. ೧೮೬" in the middle of the text, with no page marker.]*
-
 In these and similar ṛks Mitra, Varuṇa and Aryaman are prayed to come and sit on the sacred grass spread on the sacrificial altar for the drinking of Soma.
 
 यदी सखाया सख्याय सोमैः सुतेभिः सुप्रयसा मादय्यते । (*yadī sakhāyā sakhyāya somaiḥ sutebhiḥ suprayasā mādayyate |*)
@@ -3650,7 +4180,7 @@ It is said again and again that the decrees of Varuṇa are well established; fo
 
 परि धामानि मर्मृशद्वरुणस्य पुरो गये विश्वे देवा अनु व्रतं नभंता- (*pari dhāmāni marmṛśadvaruṇasya puro gaye viśve devā anu vrataṃ nabhaṃtā-*)
 मन्यके समे ॥ (*manyake same ‖*)
-((ऋ. सं. ८-४१-७) (*(ṛ. saṃ. 8-41-7)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. ८-४१-७) (*(ṛ. saṃ. 8-41-7)*); the book prints "ಮ. ಸಂ.")
 न वां देवा अमृता आ मिनंति व्रतानि मित्रावरुणा ध्रुवाणि । (*na vāṃ devā amṛtā ā minaṃti vratāni mitrāvaruṇā dhruvāṇi |*)
 ((ऋ. सं. ५-६९-४) (*(ṛ. saṃ. 5-69-4)*))
 
@@ -3664,7 +4194,7 @@ Since he is the regulator of morals, Varuṇa becomes very angry at sin; for bot
 
 ### Printed p. 128
 
-*Running head: [128 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 185] (the supplied text reads "೧೮೫" here for 186, as printed).*
+*Running head: [128 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 185] (the supplied text reads "೧೮೫" here for 186).*
 
 परि नो हेळो वरुणस्य वृज्या उरुं न इंद्रः कृणवदु लोकं ॥ (*pari no heḷo varuṇasya vṛjyā uruṃ na iṃdraḥ kṛṇavadu lokaṃ ‖*)
 (ऋ. सं. ७-८४-२) (*(ṛ. saṃ. 7-84-2)*)
@@ -3700,7 +4230,7 @@ in this ṛk the bridegroom says: "O gods, Bhaga, Aryaman, Savitṛ and Purandhi
 
 न तमंहो न दुरितं देवासो अष्ट मर्त्यं । (*na tamaṃho na duritaṃ devāso aṣṭa martyaṃ |*)
 सजोषसो यमर्यमा मित्रो नयंति वरुणो अति द्विषः ॥ (*sajoṣaso yamaryamā mitro nayaṃti varuṇo ati dviṣaḥ ‖*)
-((ऋ. सं. १०-१२६-१) (*(ṛ. saṃ. 10-126-1)*), as printed; the book prints "ಮ. ಸಂ.")
+((ऋ. सं. १०-१२६-१) (*(ṛ. saṃ. 10-126-1)*); the book prints "ಮ. ಸಂ.")
 शुनमस्मभ्यमूतये वरुणो मित्रो आर्यमा । (*śunamasmabhyamūtaye varuṇo mitro āryamā |*)
 शर्म यच्छंतु सप्रथ आदित्यासो यदीमहे अति द्विषः ॥ (*śarma yacchaṃtu sapratha ādityāso yadīmahe ati dviṣaḥ ‖*)
 ((ऋ. सं. १०-१२६-७) (*(ṛ. saṃ. 10-126-7)*))
@@ -3709,7 +4239,7 @@ Although in the sūkta ऋ. सं. १०-१२६ (*ṛ. saṃ. 10-126*) the 
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-गमंतु—गम्‌ल्य (*gamaṃtu—gamlya*) (root गमंतु—गम्‌ल्य (*gamaṃtu—gamlya*) "to go"): when the third person plural of the imperative follows, by बहुलं (*bahulaṃ*) छंदसि ऎंबुदरिंद (*chaṃdasi èṃbudariṃda*) the *luk* of the thematic suffix; because it follows a non-verb the *nighāta* accent arises. भुवन्—भू (*bhuvan—bhū*) (root भुवन्—भू (*bhuvan—bhū*) "to be"): when the optative follows, by लिज्याशिष्यज् (*lijyāśiṣyaj*) ((पा. सू. ३-१-८६) (*(pā. sū. 3-1-86)*)) the suffix *aj*; because it is marked *j* there is no guṇa of the *u* of the root; by अचिश्नु- (*aciśnu-*) धातुभ्रुवां (*dhātubhruvāṃ*) ... [the sentence breaks off at the end of p. 129 and continues in the next window]: आगमशास्त्रमनित्यम् (परि. ९३ २) (*āgamaśāstramanityam (pari. 93 2)*) (as printed).
+गमंतु—गम्‌ल्य (*gamaṃtu—gamlya*) (root गमंतु—गम्‌ल्य (*gamaṃtu—gamlya*) "to go"): when the third person plural of the imperative follows, by बहुलं (*bahulaṃ*) छंदसि ऎंबुदरिंद (*chaṃdasi èṃbudariṃda*) the *luk* of the thematic suffix; because it follows a non-verb the *nighāta* accent arises. भुवन्—भू (*bhuvan—bhū*) (root भुवन्—भू (*bhuvan—bhū*) "to be"): when the optative follows, by लिज्याशिष्यज् (*lijyāśiṣyaj*) ((पा. सू. ३-१-८६) (*(pā. sū. 3-1-86)*)) the suffix *aj*; because it is marked *j* there is no guṇa of the *u* of the root; by अचिश्नु- (*aciśnu-*) धातुभ्रुवां (*dhātubhruvāṃ*) ... [the sentence breaks off at the end of p. 129 and continues in the next window]: आगमशास्त्रमनित्यम् (परि. ९३ २) (*āgamaśāstramanityam (pari. 93 2)*).
 
 *[Stray lines in the supplied text, twice: "[9] Vol. 14". The window ends mid-sentence.]*
 
@@ -3717,7 +4247,7 @@ Although in the sūkta ऋ. सं. १०-१२६ (*ṛ. saṃ. 10-126*) the 
 
 *Running head: [130 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24 Sū. 186], with tabs between the words in the supplied text. The window continues the Ṛk 2 grammar page of Sūkta 186 from p. 129, in the middle of the note on *bhuvan*.*
 
-... [the sentence begins on p. 129, with the rule "ಆಗಮಶಾಸ್ತ್ರಮನಿತ್ಯಮ್ (ಪರಿ. ೯೩ ೨)"] the augment यासुटागम (*yāsuṭāgama*) (as printed) does not occur. Because it stands at the beginning of the pāda there is no *nighāta* accent; by the accent of the root, the first syllable is acute. वृधासः—वृधु (*vṛdhāsaḥ—vṛdhu*) (root वृधासः—वृधु (*vṛdhāsaḥ—vṛdhu*) "to grow"): by इगुपधज्ञाप्रीकिरः कॆः ऎंबुदरिंद (*igupadhajñāprīkiraḥ kèḥ èṃbudariṃda*) the suffix *ka*; because it is marked *k* there is no guṇa of the penultimate short vowel; by the suffix accent the last syllable is acute; when *jas* follows it, by आज्जसेरसुक् (पा. सू- ७-१-५०) (*ājjaserasuk (pā. sū- 7-1-50)*) (Pā. Sū. 7-1-50) the augment *asuk*. करन्-डुकृञ् (*karan-ḍukṛñ*) (root करन्-डुकृञ् (*karan-ḍukṛñ*) "to do"): by छंदसि लुज्लज्‌लिटः ऎंबुदरिंद (*chaṃdasi lujlajliṭaḥ èṃbudariṃda*) *luṅ* in the sense of the imperfect (*laṅ*); by कैमृदुरुहिभ्यः-(पा. सू. ३-१-५९) (*kaimṛduruhibhyaḥ-(pā. sū. 3-1-59)*) (Pā. Sū. 3-1-59) *aj* for *cli*; by गुणः (पा सू. ७-४-१६) (*guṇaḥ (pā sū. 7-4-16)*) (Pā. Sū. 7-4-16) guṇa with *r* of the *ṛ* of the root when *aj* follows; by बहुलं छंदस्यमाज्‌योगेऽपि (पा. सू. ६-४-७५) (*bahulaṃ chaṃdasyamājyoge 'pi (pā. sū. 6-4-75)*) (Pā. Sū. 6-4-75) the augment *aṭ* does not occur; because it stands at the beginning of the pāda there is no *nighāta* accent (the print has "ನಿಘಾಶಸ್ವರ" as supplied); the accent of the root remains. सुसाहा—सह (*susāhā—saha*) (root सुसाहा—सह (*susāhā—saha*) "to bear, to endure"): the suffix *kvip*; in a compound with a prefix the accent of the later member, a *kṛt* word; instrumental singular form (printed "ವಿಕವಚನ", as supplied); the lengthening in the Saṃhitā is Vedic. विथुरम्—व्यथॆ (*vithuram—vyathè*) (root विथुरम्—व्यथॆ (*vithuram—vyathè*) "to tremble, to fear"): by व्यथेः संप्रसारणं किच्चि (उ सू. १-३९) (*vyatheḥ saṃprasāraṇaṃ kicci (u sū. 1-39)*) (Uṇ. Sū. 1-39) the suffix *uraca*; since the prohibition न संप्रसारणे संप्रसारणम् (*na saṃprasāraṇe saṃprasāraṇam*) applies, *saṃprasāraṇa* of *y* to *i* occurs, the earlier form replaced by the later; because the suffix has the mark *c*, by चितः (पा. सू. ६-१-१६३) ऎंबुदरिंद (*citaḥ (pā. sū. 6-1-163) èṃbudariṃda*) (Pā. Sū. 6-1-163) the last syllable is acute.
+... [the sentence begins on p. 129, with the rule "ಆಗಮಶಾಸ್ತ್ರಮನಿತ್ಯಮ್ (ಪರಿ. ೯೩ ೨)"] the augment यासुटागम (*yāsuṭāgama*) does not occur. Because it stands at the beginning of the pāda there is no *nighāta* accent; by the accent of the root, the first syllable is acute. वृधासः—वृधु (*vṛdhāsaḥ—vṛdhu*) (root वृधासः—वृधु (*vṛdhāsaḥ—vṛdhu*) "to grow"): by इगुपधज्ञाप्रीकिरः कॆः ऎंबुदरिंद (*igupadhajñāprīkiraḥ kèḥ èṃbudariṃda*) the suffix *ka*; because it is marked *k* there is no guṇa of the penultimate short vowel; by the suffix accent the last syllable is acute; when *jas* follows it, by आज्जसेरसुक् (पा. सू- ७-१-५०) (*ājjaserasuk (pā. sū- 7-1-50)*) (Pā. Sū. 7-1-50) the augment *asuk*. करन्-डुकृञ् (*karan-ḍukṛñ*) (root करन्-डुकृञ् (*karan-ḍukṛñ*) "to do"): by छंदसि लुज्लज्‌लिटः ऎंबुदरिंद (*chaṃdasi lujlajliṭaḥ èṃbudariṃda*) *luṅ* in the sense of the imperfect (*laṅ*); by कैमृदुरुहिभ्यः-(पा. सू. ३-१-५९) (*kaimṛduruhibhyaḥ-(pā. sū. 3-1-59)*) (Pā. Sū. 3-1-59) *aj* for *cli*; by गुणः (पा सू. ७-४-१६) (*guṇaḥ (pā sū. 7-4-16)*) (Pā. Sū. 7-4-16) guṇa with *r* of the *ṛ* of the root when *aj* follows; by बहुलं छंदस्यमाज्‌योगेऽपि (पा. सू. ६-४-७५) (*bahulaṃ chaṃdasyamājyoge 'pi (pā. sū. 6-4-75)*) (Pā. Sū. 6-4-75) the augment *aṭ* does not occur; because it stands at the beginning of the pāda there is no *nighāta* accent (the print has "ನಿಘಾಶಸ್ವರ" as supplied); the accent of the root remains. सुसाहा—सह (*susāhā—saha*) (root सुसाहा—सह (*susāhā—saha*) "to bear, to endure"): the suffix *kvip*; in a compound with a prefix the accent of the later member, a *kṛt* word; instrumental singular form (printed "ವಿಕವಚನ", as supplied); the lengthening in the Saṃhitā is Vedic. विथुरम्—व्यथॆ (*vithuram—vyathè*) (root विथुरम्—व्यथॆ (*vithuram—vyathè*) "to tremble, to fear"): by व्यथेः संप्रसारणं किच्चि (उ सू. १-३९) (*vyatheḥ saṃprasāraṇaṃ kicci (u sū. 1-39)*) (Uṇ. Sū. 1-39) the suffix *uraca*; since the prohibition न संप्रसारणे संप्रसारणम् (*na saṃprasāraṇe saṃprasāraṇam*) applies, *saṃprasāraṇa* of *y* to *i* occurs, the earlier form replaced by the later; because the suffix has the mark *c*, by चितः (पा. सू. ६-१-१६३) ऎंबुदरिंद (*citaḥ (pā. sū. 6-1-163) èṃbudariṃda*) (Pā. Sū. 6-1-163) the last syllable is acute.
 
 #### Ṛk 3
 
@@ -3842,7 +4372,7 @@ has explained the word *sūri* in it as *īrayitā*, "inciter" ((नि. १२-
 
 *Running head: [Aṣṭaka 2. Ā. 5. Varga 4 ] Ṛgveda-saṃhitā 135 (as supplied).*
 
-...the augment *aḍāṭ*. Because it stands at the beginning of the pāda there is no *nighāta* accent; because the augment is unaccented, the accent of the root remains. सुकीर्तिः (*sukīrtiḥ*) ("he whose fame is good"): by नञ्सुभ्याम् (पा. सू. ६-२-१७२) (*nañsubhyām (pā. sū. 6-2-172)*) the last syllable of the later member is acute. पर्षत् (*parṣat*) (root पृ पालनपूरणयोः (*pṛ pālanapūraṇayoḥ*)): *leṭ*; third person singular *śip* [as printed]; loss of *i*; augment *aḍ*; by सिब्बहुलं लेटि (पा. सू. ३-१-३४) (*sibbahulaṃ leṭi (pā. sū. 3-1-34)*) *sip*; on that account guṇa of the *ṛ* of the root with *r*; because of the *r* the *s* of *sip* becomes *ṣ*; the verb-*nighāta* accent.
+...the augment *aḍāṭ*. Because it stands at the beginning of the pāda there is no *nighāta* accent; because the augment is unaccented, the accent of the root remains. सुकीर्तिः (*sukīrtiḥ*) ("he whose fame is good"): by नञ्सुभ्याम् (पा. सू. ६-२-१७२) (*nañsubhyām (pā. sū. 6-2-172)*) the last syllable of the later member is acute. पर्षत् (*parṣat*) (root पृ पालनपूरणयोः (*pṛ pālanapūraṇayoḥ*)): *leṭ*; third person singular *śip*; loss of *i*; augment *aḍ*; by सिब्बहुलं लेटि (पा. सू. ३-१-३४) (*sibbahulaṃ leṭi (pā. sū. 3-1-34)*) *sip*; on that account guṇa of the *ṛ* of the root with *r*; because of the *r* the *s* of *sip* becomes *ṣ*; the verb-*nighāta* accent.
 
 *[Stray line in the supplied text: "________ :0: ________".]*
 
@@ -3976,11 +4506,11 @@ and thus has given four derivations of the word *arka*. (1) देवः । त
 
 everyone respects and desires it with regard; that is, because all respect and wish for it with love and regard, the word *arka* also means food. (4) अर्को वृक्षो भवति य एष प्रसिद्धः । संवृत्तः हि संगतः संव्याप्तः कटुकिम्ना कटुकभावेन भवति (*arko vṛkṣo bhavati ya eṣa prasiddhaḥ | saṃvṛttaḥ hi saṃgataḥ saṃvyāptaḥ kaṭukimnā kaṭukabhāvena bhavati*): further, the name of a kind of tree, well known, also belongs to the word *arka*. The *arka* tree is called *ekkada giḍa* in the Karnāṭaka language; since its fuel sticks are used in sacrifices and it is used in medicine, the *arka* tree is a thing known to all; because it is bitter it is called कटुकिम्मा (*kaṭukimmā*) ["ಕಟುಕಿಮ್ಮಾ" as supplied in the first quotation, "ಕಟುಕಿಮ್ನಾ" in the second; marked [?]].
 
-As an example for the explanation of the word *arka* Yāska has quoted the ṛk beginning गायंति त्वा (*gāyaṃti tvā*) and given its explanation; since it is unnecessary here it is not set out. (See Ṛg. Saṃ. part 2, page 385, as printed.)
+As an example for the explanation of the word *arka* Yāska has quoted the ṛk beginning गायंति त्वा (*gāyaṃti tvā*) and given its explanation; since it is unnecessary here it is not set out.
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-ईषे (*īṣe*) (root इष गतौ (*iṣa gatau*), "to go"): by छंदसिलुज् लज् लिटः (*chaṃdasiluj laj liṭaḥ*) the *liṭ* in the sense of the present; first person singular; because it follows a non-verb the *nighāta* accent arises. जिगीषा (*jigīṣā*) (जेतुमिच्छा जिगीषा (*jetumicchā jigīṣā*), "the wish to conquer"; root जि जये (*ji jaye*)): by धातोः कर्मणः समान- (*dhātoḥ karmaṇaḥ samāna-*) (पा. सू. ३-१ ७) (*(pā. sū. 3-1 7)*) (as printed, the numeral incomplete) the suffix *san* in the sense of wish; doubling by सन्यजोः (*sanyajoḥ*); by अज्जनगमां सनि (पा. सू. ६-४-१६) (*ajjanagamāṃ sani (pā. sū. 6-4-16)*) lengthening of the *i* of the root when *san* follows; by सन्‌लिटो (*sanliṭo*) र्जेः (पा. सू ७-३-५७) (*rjeḥ (pā. sū 7-3-57)*) the guttural change of *j*; by अप्रत्ययात् (पा. सू. ३-३-१०२) (*apratyayāt (pā. sū. 3-3-102)*) the suffix *a* after a *san*-ending root; the feminine *ṭāp*; by सुपां सुलुक् (*supāṃ suluk*) *luk* of the instrumental singular; by the suffix accent the last syllable is acute. उषासानक्ता (*uṣāsānaktā*) ("Uṣas and night"): by उषासोषसः (पा. सू. ६-३-३१) (*uṣāsoṣasaḥ (pā pā. sū. 6-3-31)*) (as printed "ಸಾ." for "ಸೂ.") the substitute *uṣāsā* for the earlier member in a dvandva; by देवताद्वंद्वे च (पा. सू. ६-२-१४१) (*devatādvaṃdve ca (pā. sū. 6-2-141)*) both members keep their own accent; by the sūtra सुपां सुलुक् (*supāṃ suluk*) the substitute *ā* for the dual ending. अहन् (*ahan*): by सुपां सुलुक् (*supāṃ suluk*) *luk* when the locative singular follows; by न जि संबुद्ध्योः (*na ji saṃbuddhyoḥ*) the loss of *n* does not occur. विमिमानः (*vimimānaḥ*) (root माज् माने (*māj māne*)): the substitute *śānac* for the present; because of the *śluk* suffix doubling of the root; by भृञामित् (पा. सू. ७-४-७६) (*bhṛñāmit (pā. sū. 7-4-76)*) *i* for the reduplicative syllable; by अभ्यस्तानामादिः (*abhyastānāmādiḥ*)
+ईषे (*īṣe*) (root इष गतौ (*iṣa gatau*), "to go"): by छंदसिलुज् लज् लिटः (*chaṃdasiluj laj liṭaḥ*) the *liṭ* in the sense of the present; first person singular; because it follows a non-verb the *nighāta* accent arises. जिगीषा (*jigīṣā*) (जेतुमिच्छा जिगीषा (*jetumicchā jigīṣā*), "the wish to conquer"; root जि जये (*ji jaye*)): by धातोः कर्मणः समान- (*dhātoḥ karmaṇaḥ samāna-*) (पा. सू. ३-१ ७) (*(pā. sū. 3-1 7)*) the suffix *san* in the sense of wish; doubling by सन्यजोः (*sanyajoḥ*); by अज्जनगमां सनि (पा. सू. ६-४-१६) (*ajjanagamāṃ sani (pā. sū. 6-4-16)*) lengthening of the *i* of the root when *san* follows; by सन्‌लिटो (*sanliṭo*) र्जेः (पा. सू ७-३-५७) (*rjeḥ (pā. sū 7-3-57)*) the guttural change of *j*; by अप्रत्ययात् (पा. सू. ३-३-१०२) (*apratyayāt (pā. sū. 3-3-102)*) the suffix *a* after a *san*-ending root; the feminine *ṭāp*; by सुपां सुलुक् (*supāṃ suluk*) *luk* of the instrumental singular; by the suffix accent the last syllable is acute. उषासानक्ता (*uṣāsānaktā*) ("Uṣas and night"): by उषासोषसः (पा. सू. ६-३-३१) (*uṣāsoṣasaḥ (pā pā. sū. 6-3-31)*) (as printed "ಸಾ." for "ಸೂ.") the substitute *uṣāsā* for the earlier member in a dvandva; by देवताद्वंद्वे च (पा. सू. ६-२-१४१) (*devatādvaṃdve ca (pā. sū. 6-2-141)*) both members keep their own accent; by the sūtra सुपां सुलुक् (*supāṃ suluk*) the substitute *ā* for the dual ending. अहन् (*ahan*): by सुपां सुलुक् (*supāṃ suluk*) *luk* when the locative singular follows; by न जि संबुद्ध्योः (*na ji saṃbuddhyoḥ*) the loss of *n* does not occur. विमिमानः (*vimimānaḥ*) (root माज् माने (*māj māne*)): the substitute *śānac* for the present; because of the *śluk* suffix doubling of the root; by भृञामित् (पा. सू. ७-४-७६) (*bhṛñāmit (pā. sū. 7-4-76)*) *i* for the reduplicative syllable; by अभ्यस्तानामादिः (*abhyastānāmādiḥ*)
 
 ### Printed p. 141
 
@@ -4143,8 +4673,6 @@ The thirty-fifth sūkta of the second Maṇḍala is addressed to Apāṃ Napāt
 
 While Agni became more and more conpsicions [sic], Apan Napat seems to have waned in popnlarity [sic], nntil [sic] he was so far forgotten that a confusion arose concerning the two uses of the expression अपांनशात् (*apāṃnaśāt*) " the son of the waters" was swallowed np [sic] in Agni, a son of the waters as he was occasionally (twice in the Rik) called, since he too. because of his original lightning nature, was supposed to have been born of the rain-clouds. To the same source is te be traced the myth of his hiding in the waters, for this myth probably had no connection originally with Apan Napat, beyond the mere fact that both he and Agni were forms of lightning which, appearing when the thunderstorm was at its hight [sic] seemed to disappear in the clouds from which they came. The conclusion seems to be warranted, therefore, that Agni and Apan Napat were once distinct Gods-Gods, of the lightning, who were, however, associated with each other and were much alike in certain particulars and that this association, and resemblance nlii-mately resulted, possibly at the close of the Vedic Period, in a confusion and union of the two, as a result of which Apan Napat was absorbed by Agni- (Journal of American Oriental Society Vol. XIX (2) p. 144)
 
-*[The page break of the print (p. 146/147) falls inside this English quotation, at "nlii-" / "mately"; the quotation is given unbroken above.]*
-
 ### Printed p. 147
 
 *Running head: [Aṣṭaka 2. Ā. 5. Varga 4] Ṛgveda-saṃhitā 147 (as supplied, "ಅ. ೨ ಅ. ೫. ವ. ೪").*
@@ -4160,7 +4688,7 @@ in these and similar ṛks the word *manojuva* is used in the sense stated above
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-आहिः (*āhiḥ*) [as printed with the long ā] (root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*)): by आजि श्रिहनिभ्यांह्रस्वश्च (उ सू. ४-५;७७) (*āji śrihanibhyāṃhrasvaśca (u sū. 4-5;77)*) the suffix *iṇ*; shortening of the *ā*; because the suffix is marked *ḍ* the *ṭi* (*an*) of the root is lost; the form is *ahi*. बुध्न्यः (*budhnyaḥ*): बुध्नमहर्तिति बुध्न्यः (*budhnamahartiti budhnyaḥ*) ("he who deserves the atmosphere"): the Vedic suffix *yat* in the sense "deserving"; by the sūtra यस्येति च (*yasyeti ca*) loss of *a*; by तित्‌स्वरितम् (पा. सू. ६-१-१८५) (*titsvaritam (pā. sū. 6-1-185)*) the *svarita* accent occurs. कॆः (*kèḥ*) [as printed, for *kaḥ*] (root डुकृञ् करणे (*ḍukṛñ karaṇe*)): by छंदसि लुज्लज्लिटः (*chaṃdasi lujlajliṭaḥ*) *laṅ* in the sense of the imperative; when *tip* comes, by इतश्च (*itaśca*) loss of *i*; by बहुलं छंदसि (*bahulaṃ chaṃdasi*) *luk* of the thematic suffix; guṇa with *r* of the *ṛ* of the root because of *tip*; by हल्ज्याभ्योदीर्घा—(पा सू. (*haljyābhyodīrghā—(pā sū.*) ६-१-६८) (*6-1-68)*) the loss of *tip*; *visarga* for the *r* because of the pause; by the Vedic rule the augment *aṭ* does not occur; the *nighāta* accent arises. पिप्युषी (*pipyuṣī*) (root ओप्यायी वृद्धौ (*opyāyī vṛddhau*)): when the Vedic *liṭ* comes, by क्वसुश्च (पा. सू. (*kvasuśca (pā. sū.*) ३-२-१०७) (*3-2-107)*) the substitute *kvasu*; by लिड्यजोश्च (पा. सू. ६-१-२९) (*liḍyajośca (pā. sū. 6-1-29)*) the substitute *pī* for the root; doubling and so on of the root because of the suffix; in the feminine, by उगितश्च (*ugitaśca*) *ṅīp*; because of the *bha* designation *saṃprasāraṇa* of the *v* of the suffix, the earlier form; *yaṇ* substitution for the *ī* of the root; by शासिवसिघसीनां च (पा. सू, ८-३-६०) (*śāsivasighasīnāṃ ca (pā. sū, 8-3-60)*) *ṣ* for the *s* of the suffix; from the first-syllable acute of the suffix the word becomes middle-acute. [The window ends here, in the middle of the Ṛk 5 grammar page.]
+आहिः (*āhiḥ*) (root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*)): by आजि श्रिहनिभ्यांह्रस्वश्च (उ सू. ४-५;७७) (*āji śrihanibhyāṃhrasvaśca (u sū. 4-5;77)*) the suffix *iṇ*; shortening of the *ā*; because the suffix is marked *ḍ* the *ṭi* (*an*) of the root is lost; the form is *ahi*. बुध्न्यः (*budhnyaḥ*): बुध्नमहर्तिति बुध्न्यः (*budhnamahartiti budhnyaḥ*) ("he who deserves the atmosphere"): the Vedic suffix *yat* in the sense "deserving"; by the sūtra यस्येति च (*yasyeti ca*) loss of *a*; by तित्‌स्वरितम् (पा. सू. ६-१-१८५) (*titsvaritam (pā. sū. 6-1-185)*) the *svarita* accent occurs. कॆः (*kèḥ*) [as printed, for *kaḥ*] (root डुकृञ् करणे (*ḍukṛñ karaṇe*)): by छंदसि लुज्लज्लिटः (*chaṃdasi lujlajliṭaḥ*) *laṅ* in the sense of the imperative; when *tip* comes, by इतश्च (*itaśca*) loss of *i*; by बहुलं छंदसि (*bahulaṃ chaṃdasi*) *luk* of the thematic suffix; guṇa with *r* of the *ṛ* of the root because of *tip*; by हल्ज्याभ्योदीर्घा—(पा सू. (*haljyābhyodīrghā—(pā sū.*) ६-१-६८) (*6-1-68)*) the loss of *tip*; *visarga* for the *r* because of the pause; by the Vedic rule the augment *aṭ* does not occur; the *nighāta* accent arises. पिप्युषी (*pipyuṣī*) (root ओप्यायी वृद्धौ (*opyāyī vṛddhau*)): when the Vedic *liṭ* comes, by क्वसुश्च (पा. सू. (*kvasuśca (pā. sū.*) ३-२-१०७) (*3-2-107)*) the substitute *kvasu*; by लिड्यजोश्च (पा. सू. ६-१-२९) (*liḍyajośca (pā. sū. 6-1-29)*) the substitute *pī* for the root; doubling and so on of the root because of the suffix; in the feminine, by उगितश्च (*ugitaśca*) *ṅīp*; because of the *bha* designation *saṃprasāraṇa* of the *v* of the suffix, the earlier form; *yaṇ* substitution for the *ī* of the root; by शासिवसिघसीनां च (पा. सू, ८-३-६०) (*śāsivasighasīnāṃ ca (pā. sū, 8-3-60)*) *ṣ* for the *s* of the suffix; from the first-syllable acute of the suffix the word becomes middle-acute. [The window ends here, in the middle of the Ṛk 5 grammar page.]
 
 ### Printed p. 148
 
@@ -4293,7 +4821,7 @@ in these and similar contexts this epithet describes the qualities of the gods w
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-त्वष्टा (*tvaṣṭā*) (root त्वक्षू तनूकरणे (*tvakṣū tanūkaraṇe*)): the suffix *tṛn* in the agent sense; because it is marked *n* the first syllable is acute; nominative singular form. गंतु (*gaṃtu*) (root गम्‌ल्य गत् (*gamlya gat*)): imperative, third person singular, with *tu*; by एरुः (*eruḥ*) *u*; by बहुलं छंदसि (*bahulaṃ chaṃdasi*) *luk* of the thematic suffix; anusvāra of the *m* of the root, and the homorganic nasal; the verb-*nighāta* accent. अच्छ (*accha*): by निपातस्य च (पा. सू. ६-३-१-३६) (*nipātasya ca (pā. sū. 6-3-1-36)*) [as printed] lengthening in the Saṃhitā. सजोषाः (*sajoṣāḥ*) (root जुषी प्रीतिसेवनयोः (*juṣī prītisevanayoḥ*)): the Uṇādi suffix *asun*; "he whose joy is the same"; by the sūtra समानस्य छंदसि (*samānasya chaṃdasi*) the substitute *sa* for *samāna*; nominative singular form. वृत्रहा (*vṛtrahā*) (root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*)): by ब्रह्मभ्रूण—(पा. सू. ३-२-८७) (*brahmabhrūṇa—(pā. sū. 3-2-87)*) *kvip* when *vṛtra* is the upapada; "who has slain Vṛtra"; in the compound the accent of the *kṛt* later member. चर्षणिप्राः (*carṣaṇiprāḥ*) (root प्रा, पूरणे (*prā, pūraṇe*)): by क्विप् च (*kvip ca*) *kvip*; it becomes a word ending in *a*; the accent of the later member. नराम् (*narām*) (root नृ नये (*nṛ naye*)): *kvip*; genitive plural; by सावेकाचस्तृ- (*sāvekācastṛ-*) तीयादिः (पा. सू. ६-१-१६८) (*tīyādiḥ (pā. sū. 6-1-168)*) the ending is acute. गम्याः (*gamyāḥ*) (root गम्‌ल्य गतौ (*gamlya gatau*)): optative; by व्यत्ययो बहुलम् (*vyatyayo bahulam*) the second-person singular ending in place of the third-person singular; by बहुलं छंदसि (*bahulaṃ chaṃdasi*) *luk* of the thematic suffix; the augment *yāsuṭ* for *sip*; *ruttva* and visarga for the *s*; the verb-*nighāta* accent.
+त्वष्टा (*tvaṣṭā*) (root त्वक्षू तनूकरणे (*tvakṣū tanūkaraṇe*)): the suffix *tṛn* in the agent sense; because it is marked *n* the first syllable is acute; nominative singular form. गंतु (*gaṃtu*) (root गम्‌ल्य गत् (*gamlya gat*)): imperative, third person singular, with *tu*; by एरुः (*eruḥ*) *u*; by बहुलं छंदसि (*bahulaṃ chaṃdasi*) *luk* of the thematic suffix; anusvāra of the *m* of the root, and the homorganic nasal; the verb-*nighāta* accent. अच्छ (*accha*): by निपातस्य च (पा. सू. ६-३-१-३६) (*nipātasya ca (pā. sū. 6-3-1-36)*) lengthening in the Saṃhitā. सजोषाः (*sajoṣāḥ*) (root जुषी प्रीतिसेवनयोः (*juṣī prītisevanayoḥ*)): the Uṇādi suffix *asun*; "he whose joy is the same"; by the sūtra समानस्य छंदसि (*samānasya chaṃdasi*) the substitute *sa* for *samāna*; nominative singular form. वृत्रहा (*vṛtrahā*) (root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*)): by ब्रह्मभ्रूण—(पा. सू. ३-२-८७) (*brahmabhrūṇa—(pā. sū. 3-2-87)*) *kvip* when *vṛtra* is the upapada; "who has slain Vṛtra"; in the compound the accent of the *kṛt* later member. चर्षणिप्राः (*carṣaṇiprāḥ*) (root प्रा, पूरणे (*prā, pūraṇe*)): by क्विप् च (*kvip ca*) *kvip*; it becomes a word ending in *a*; the accent of the later member. नराम् (*narām*) (root नृ नये (*nṛ naye*)): *kvip*; genitive plural; by सावेकाचस्तृ- (*sāvekācastṛ-*) तीयादिः (पा. सू. ६-१-१६८) (*tīyādiḥ (pā. sū. 6-1-168)*) the ending is acute. गम्याः (*gamyāḥ*) (root गम्‌ल्य गतौ (*gamlya gatau*)): optative; by व्यत्ययो बहुलम् (*vyatyayo bahulam*) the second-person singular ending in place of the third-person singular; by बहुलं छंदसि (*bahulaṃ chaṃdasi*) *luk* of the thematic suffix; the augment *yāsuṭ* for *sip*; *ruttva* and visarga for the *s*; the verb-*nighāta* accent.
 
 #### Ṛk 7
 
@@ -4558,8 +5086,6 @@ he quotes this ṛk and supports the sense of comparison, "like a tree", for the
 सुदिने—मेघावरणादिरहिते दिने (*sudine—meghāvaraṇādirahite dine*) — the bhāṣyakāra says that a day with clear sunshine without clouds is a *sudina*; this is also the usage in practice. मेघच्छ- (*meghaccha-*)
 
 ### Printed p. 160
-
-*[Page break of the print; the supplied text prints the header "160 ಗಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೧. ಆ. ೨೪. ಸೂ. ೧೮೬" in the middle of a word, with no page marker.]*
 
 हैदुर्दिनं (*haidurdinaṃ*) — "a day on which clouds cover the sky and the sun's rays do not fall is a *durdina*": so the lexicon explains. Therefore *sudina* means a day free of clouds and full of the sun's light.
 
@@ -4864,15 +5390,13 @@ in this ṛk, which names the same Kali, it is said that when he took a wife and
 
 They granted for the young women, wives of Vimada, a chariot ((१-११२-१९) (*(1-112-19)*)), or one wife to him ((१-११७-१) (*(1-117-1)*)). It seems she was the wife of Puramitra ((ऋ. सं. १-११३-२० ; १०-३९-७) (*(ṛ. saṃ. 1-113-20 ; 10-39-7)*)), and her name was Kamadhyu ((१०-६५-१२) (*(10-65-12)*))
 
-*[Page break of the print, p. 170/171: the supplied text prints the page-171 header as "ಅ.. ೨. ಆ. ೫. ವ ೫] ಋಗ್ವೇದಸಂಹಿತಾ 17]" in the middle of the text, with no page marker.]*
-
 ### Printed p. 171
 
 ...they brought back to Viśvaka, the son of Kṛṣṇa, his lost son and gave him over ((ऋ सं. १-११६-२३; १-११७-७ ; १०-६५-१२) (*(ṛ saṃ. 1-116-23; 1-117-7 ; 10-65-12)*)). In the ṛks ऋ. सं. ८-७५-१ रिंद ३ (*ṛ. saṃ. 8-75-1 riṃda 3*) the names Viśvaka and Viṣṇāpu are indicated.
 
 The story of Bhujyu is told again and again. Bhujyu is the son of a king named Tugra. While he was making a sea voyage and was sinking, Bhujyu held a piece of wood and floated amid the waves. Then he took refuge in the Aśvin deities. In a ship with a hundred oars on the great ocean whose depth could not be known, the Aśvin deities seated him and took him home. In a ship without leaks that seemed to fly through the sky, or in four boats with wings, or in three flying chariots with a hundred feet and six horses, or in their chariot swift as thought, with the help of their horses that fly swiftly, they brought Bhujyu seated and delivered him to his house. ((१-११६-३, ४-५ , १-११७-१४, १५ ; (*(1-116-3, 4-5 , 1-117-14, 15 ;*) १-१८२-५, ६, ७ ; ७-६८-७ ; १-११२-६, २० ; १.-११८-६ ; १-११९-४ ; १-१५८-३ ; ६-६२-६ ; (*1-182-5, 6, 7 ; 7-68-7 ; 1-112-6, 20 ; 1.-118-6 ; 1-119-4 ; 1-158-3 ; 6-62-6 ;*) ७-६९-७ ; ८-५-२२ ; १०-३९-४ ; १०-४७-७ ; १०-६५-१२ ; १०-१४३-५ ) (*7-69-7 ; 8-5-22 ; 10-39-4 ; 10-47-7 ; 10-65-12 ; 10-143-5 )*))
 
-When a woman named Viśpalā had her leg cut off in battle and prayed to the Aśvin deities, they came and provided her with an iron leg and saved her; this is said in the ṛks ऋ. सं. १-११२-१० ; १.१.६- (*ṛ. saṃ. 1-112-10 ; 1.1.6-*) १५ ; १-११७-११ ; १-११८-८ ; १०-३९-८ (*15 ; 1-117-11 ; 1-118-8 ; 10-39-8*) [as printed; the second reference has stray full stops].
+When a woman named Viśpalā had her leg cut off in battle and prayed to the Aśvin deities, they came and provided her with an iron leg and saved her; this is said in the ṛks ऋ. सं. १-११२-१० ; १.१.६- (*ṛ. saṃ. 1-112-10 ; 1.1.6-*) १५ ; १-११७-११ ; १-११८-८ ; १०-३९-८ (*15 ; 1-117-11 ; 1-118-8 ; 10-39-8*) [the second reference has stray full stops].
 
 (When the ass, the vehicle of the Aśvin deities, was in the form of a wolf) one Ṛjrāśva cut a hundred sheep from the flock he was tending and gave them as food to the wolf. His father, angered by this, had Ṛjrāśva's eyes pulled out and made him blind. Then the wolf praised the Aśvin deities; they were pleased and gave Ṛjrāśva eyes ((ऋ. सं. १-११६-१६; १-११७-१७, १८) (*(ṛ. saṃ. 1-116-16; 1-117-17, 18)*)). In the ṛk ऋ. सं. १-१००-१७ (*ṛ. saṃ. 1-100-17*) there is mention of Ṛjrāśva praising Indra.
 
@@ -5034,13 +5558,13 @@ for the word *asme* in this ṛk the sense is *asmāsu*, "in us": the locative s
 
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
-अस्मे (*asme*): by सुपां सुलुक्—(पा. सू. ७-१-३४) (*supāṃ suluk—(pā. sū. 7-1-34)*) the substitute *śe* for the genitive plural [as printed]. यजत्राः (*yajatrāḥ*) (root यज देवपूजासंगतिकरणदानेषु (*yaja devapūjāsaṃgatikaraṇadāneṣu*)): by अमिनक्षियजि—(उ. सू. (*aminakṣiyaji—(u. sū.*) ३-३८५) (*3-385)*) the suffix *atran*; in the vocative the *āmantrita-nighāta* accent. सदनी (*sadanī*) (root षद्ल्य विशरणगत्यवसादनेषु (*ṣadlya viśaraṇagatyavasādaneṣu*)): when the suffix *lyuṭ* comes, the substitute *ana* for it; by लिति (पा. सू ६-१-१९३) (*liti (pā. sū 6-1-193)*) the syllable before the suffix is acute; in the feminine, because it is marked *ṭ*, the suffix *ṅīp* comes.
+अस्मे (*asme*): by सुपां सुलुक्—(पा. सू. ७-१-३४) (*supāṃ suluk—(pā. sū. 7-1-34)*) the substitute *śe* for the genitive plural. यजत्राः (*yajatrāḥ*) (root यज देवपूजासंगतिकरणदानेषु (*yaja devapūjāsaṃgatikaraṇadāneṣu*)): by अमिनक्षियजि—(उ. सू. (*aminakṣiyaji—(u. sū.*) ३-३८५) (*3-385)*) the suffix *atran*; in the vocative the *āmantrita-nighāta* accent. सदनी (*sadanī*) (root षद्ल्य विशरणगत्यवसादनेषु (*ṣadlya viśaraṇagatyavasādaneṣu*)): when the suffix *lyuṭ* comes, the substitute *ana* for it; by लिति (पा. सू ६-१-१९३) (*liti (pā. sū 6-1-193)*) the syllable before the suffix is acute; in the feminine, because it is marked *ṭ*, the suffix *ṅīp* comes.
 
 ### Printed p. 177
 
 *Running head: [Aṣṭaka 2. Ā. 5. Varga 5. ] Ṛgveda-saṃhitā 177 (as supplied, "ಆ" for the second abbreviation). The window continues the Ṛk 11 grammar page of Sūkta 186 from p. 176, after the *sadanī* entry.*
 
-भूयाः (*bhūyāḥ*) (root भू सत्तायां (*bhū sattāyāṃ*)): by व्यत्ययो बहुलम् (*vyatyayo bahulam*) the second-person singular ending in place of the third-person singular of the optative; because it follows a non-verb the *nighāta* accent arises. यतते (*yatate*) (root यती प्रयत्ने (*yatī prayatne*)): present, third person singular; by यद्वृत्ता- (*yadvṛttā-*) न्नित्यम् (पा. सू. ८-१-६६) (*nnityam (pā. sū. 8-1-66)*) the prohibition of *nighāta*; by तास्यनुदात्तेत् (*tāsyanudāttet*) the *laḥ sārvadhātuka* is unaccented, so the accent of the root remains. वसूयुः (*vasūyuḥ*): when the sense "he wishes for wealth (*vasūni*)" is intended, by सुप आत्मनः क्यच् (पा. सू. ३-१-८) (*supa ātmanaḥ kyac (pā. sū. 3-1-8)*) the suffix *kyac*; by क्याच्छंदसि (पा. सू, ३-२-१२०) (*kyācchaṃdasi (pā. sū, 3-2-120)*) the suffix *u* after it [as printed]; by अतो लोपः (*ato lopaḥ*) loss of the *a* of *kyac*; by the Vedic rule lengthening of the earlier vowel in the Saṃhitā; by the suffix accent it is acute on the last syllable.
+भूयाः (*bhūyāḥ*) (root भू सत्तायां (*bhū sattāyāṃ*)): by व्यत्ययो बहुलम् (*vyatyayo bahulam*) the second-person singular ending in place of the third-person singular of the optative; because it follows a non-verb the *nighāta* accent arises. यतते (*yatate*) (root यती प्रयत्ने (*yatī prayatne*)): present, third person singular; by यद्वृत्ता- (*yadvṛttā-*) न्नित्यम् (पा. सू. ८-१-६६) (*nnityam (pā. sū. 8-1-66)*) the prohibition of *nighāta*; by तास्यनुदात्तेत् (*tāsyanudāttet*) the *laḥ sārvadhātuka* is unaccented, so the accent of the root remains. वसूयुः (*vasūyuḥ*): when the sense "he wishes for wealth (*vasūni*)" is intended, by सुप आत्मनः क्यच् (पा. सू. ३-१-८) (*supa ātmanaḥ kyac (pā. sū. 3-1-8)*) the suffix *kyac*; by क्याच्छंदसि (पा. सू, ३-२-१२०) (*kyācchaṃdasi (pā. sū, 3-2-120)*) the suffix *u* after it; by अतो लोपः (*ato lopaḥ*) loss of the *a* of *kyac*; by the Vedic rule lengthening of the earlier vowel in the Saṃhitā; by the suffix accent it is acute on the last syllable.
 
 नूर ऎंभत्तेळनॆय सूक्तवु. (*nūra èṃbhatteḷanèya sūktavu.*) ("The hundred and eighty-seventh sūkta.")
 
@@ -5058,8 +5582,6 @@ so says the Śruti sentence. At the creation of the universe, or of the five ele
 *[Stray lines in the supplied text, twice: "[12] Vol. 14".]*
 
 ### Printed p. 178
-
-*[Page break of the print; the supplied text prints the header "178 ಸಾಯಣಭಾನ್ಯಸಹಿತಾ [ ಮಂ. ೧. ಅ. ೨೪. ಸೂ. ೧೮೭" in the middle of the sentence, with no page marker. The sūkta number is 187.]*
 
 ...arose man (and other beings too), it is said. And the answers to the questions "what is the excellence of food? what is the use of food? why is food called *anna*?" are given there too:
 
@@ -5191,8 +5713,6 @@ Besides, a gift made without considering place, time and worthiness, without pro
 
 It is explained that if a man worships food as the form of Parabrahman, he gets the fruit according to his attitude of worship. For example:
 
-*[Page break of the print, p. 183/184: the supplied text prints the page-184 header in the middle of the sentence, with no page marker.]*
-
 ### Printed p. 184
 
 तत्पतिष्ठेत्युपासीत । प्रतिष्ठावान्भवति (*tatpatiṣṭhetyupāsīta | pratiṣṭhāvānbhavati*) — if he worships it as "establishment" he becomes endowed with the means of happiness such as food and clothing and has an established position. One who worships it as radiance (*mahaḥ*) becomes rich in wealth and the like, endowed with the qualities of greatness and worthy of honour. One who worships it as mind (*manaḥ*) becomes endowed with the power of thought. One who worships it as *namaḥ* (worthy of salutation) is saluted by all and holds all in his power. All desires of this man, that is, all his wishes, are subject to him, that is, are fulfilled (the supplied text has "ಇவனுக்கு" here, in Tamil script; rewritten in Kannada letters as इवनुक्कु (*ivanukku*) and marked [?]). One who worships it as Brahman becomes a knower of the Vedas and the secret principles of their meaning. One who worships it as तद्ब्रह्मणः परिमर (*tadbrahmaṇaḥ parimara*) ("the dying around of Brahman") finds his enemies, afflictions and diseases around him destroyed; all enemies, haters and unfriendly ones are utterly destroyed. He who is in this man, and he who is in the Sun, is the same. One who has this knowledge, departing from this world, passes beyond the states of the self called *annamaya*, *prāṇamaya*, *manomaya*, *vijñānamaya* and *ānandamaya*, and, becoming a *vidyādhara* (a god with the power of taking whatever forms he wishes), enjoying desires, wanders here and there singing these *sāman* verses (as the Upaniṣad says above). "What a wonder this is! I am food, I am the eater of food, I am the praiser; I was born before the Truth (*ṛta*), and before the gods, in the navel of immortality (in the middle). He who gives to me becomes like me. I am food. I eat him who eats food. I conquer this whole universe, this world. One who knows this becomes like a golden light." There are many such descriptions of food, or of the deity (Brahman) who is the lord of food. There are many more mantras in the Vedas that contain matters about food; for fear of too long a book they cannot all be explained here.
@@ -5237,7 +5757,7 @@ It is explained that if a man worships food as the form of Parabrahman, he gets 
 ॥ ओं ॥ (*‖ oṃ ‖*)
 सूक्त—१८७ (*sūkta—187*)
 Maṇḍala 1 ‖ Anuvāka 24 ‖ Sūkta 187 ‖
-Aṣṭaka 2 ‖ Adhyāya 5 ‖ Varga 6-7 [as printed] ‖
+Aṣṭaka 2 ‖ Adhyāya 5 ‖ Varga 6-7 ‖
 Number of ṛks in the Sūkta: 11 ·
 Ṛṣi: Agastya · Devatā: Anna-stuti (praise of food; printed "ಅನ್ನ ಸ್ತುತಿಃ") · Chandas: 1. *anuṣṭubh-garbhoṣṭik* (printed "ಅನುಷ್ಟುಬ್ಬರ್ಭೋಷ್ಠಿಕ್"); 2, 4, 8-10 *gāyatrī*; 3, 5, 6, 7, 11 *anuṣṭubh*.
 
@@ -5954,7 +6474,7 @@ juice can be taken from it; therefore, where possible, the Soma plant was brough
 
 The method of preparing the Soma juice: the leaves on the Soma plant or creeper are removed, the stalk is put into a mortar and crushed with a stone. If the plant is not fresh it is soaked for a day or two in water, and when it has become soft the juice is taken. The mortar in which the Soma plant is crushed is called उलूखल (*ulūkhala*) (*ulūkhala*). It is generally made of stone, but sometimes of wood. The pounding stone put on top in the mortar has the names ग्रावा (*grāvā*) (ऋ. सं. १-८३-६ ; १-१३५-७ (*ṛ. saṃ. 1-83-6 ; 1-135-7*)) and अद्रि (*adri*) (ऋ. सं. १-१३०-२ ; १-१३५-५ ; १-१३७-१ (*ṛ. saṃ. 1-130-2 ; 1-135-5 ; 1-137-1*)). The *ulūkhala* may be supposed not to have been like the mortar we use now but only a small hollow in the middle of a stone. The mortar called *ulūkhala* was also used for pounding grain with a pestle (मुसल (*musala*)).
 
-The vessel in which Soma is placed to be offered to the gods is called चमू (*camū*) (*camū*). The vessels the priests use for drinking Soma are called कलश (*kalaśa*) and चमस (*camasa*). In some places the word *camū* is also used to denote the उलूखल ग्रावा (*ulūkhala grāvā*) (the mortar and the pounding stone, mortar and pestle (*mortar and pestle*)) (ऋ सं. १-२८-९ ; ४-१८-३ (*ṛ saṃ. 1-28-9 ; 4-18-3*); ६-५ २ (*6-5 2*), as printed).
+The vessel in which Soma is placed to be offered to the gods is called चमू (*camū*) (*camū*). The vessels the priests use for drinking Soma are called कलश (*kalaśa*) and चमस (*camasa*). In some places the word *camū* is also used to denote the उलूखल ग्रावा (*ulūkhala grāvā*) (the mortar and the pounding stone, mortar and pestle (*mortar and pestle*)) (ऋ सं. १-२८-९ ; ४-१८-३ (*ṛ saṃ. 1-28-9 ; 4-18-3*); ६-५ २ (*6-5 2*)).
 
 When the Soma plants are crushed it is the custom to place them on skins; the skin is called त्वक् (*tvak*); a cow's skin was used for this (ऋ. सं. (*ṛ. saṃ.*) १०-९४-९ ; १०-११६-४ (*10-94-9 ; 10-116-4*), the opening bracket is missing in the print). The vessels in which Soma is stored have the names कोश (*kośa*) (ऋ सं. ७-१०१-४ ; ८-२०-८ (*ṛ saṃ. 7-101-4 ; 8-20-8*)), सदस्य (*sadasya*) (ऋ. सं. ३-६२-१५ ; ९-१-२ ; ९-१७-८ (*ṛ. saṃ. 3-62-15 ; 9-1-2 ; 9-17-8*)), द्रु (*dru*) (ऋ सं. ९-१-२ ; ९-६५-६ ; ९-९८-२ (*ṛ saṃ. 9-1-2 ; 9-65-6 ; 9-98-2*)), वन (*vana*) (ऋ. सं. २-१४-९ ; ९-६६-९ (*ṛ. saṃ. 2-14-9 ; 9-66-9*)), द्रोण (*droṇa*) (ऋ. सं. ९-१५-७ ; ९-३३-२ (*ṛ. saṃ. 9-15-7 ; 9-33-2*)) and others. स्रुव (*sruva*) means a ladle (ladle (*ladle*); ऋ सं. १-११६-२४ (*ṛ saṃ. 1-116-24*)). The cloth or sieve used for straining the Soma juice is called पवित्र (*pavitra*). In some cases the Soma was also strained through the gaps between the fingers.
 
@@ -6078,8 +6598,6 @@ Since *rasāśira* is said here, it means Soma mixed with either milk or curds.
 ### Printed p. 212
 
 *Running head: [212 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 187] (as supplied).*
-
-*(The Ṛk 9 grammar page ended on p. 211; p. 212 begins directly with Ṛk 10.)*
 
 #### Ṛk 10
 
@@ -6245,8 +6763,6 @@ In this ṛk food in the form of Soma is praised. Here an illustration is given 
 
 (पा. सू. ६-३-६६ (*pā. sū. 6-3-66*)) the substitute *sadha* for *saha* when *māda* follows; if the final-acute accent of the second member by the *thāthādi* rule were to arise, then as an exception by परादिच्छंदसि बहुलम् (*parādicchaṃdasi bahulam*) (पा. सू. ६-२-१९९ (*pā. sū. 6-2-199*)) the first syllable of the second member is acute.
 
-*(Ṛk 11 is the last ṛk of Sūkta 187. No colophon line is printed in the supplied text; the next lines begin the introduction to Sūkta 188.)*
-
 #### Sūkta 188
 
 नूर ऎंभत्तॆंटनॆय सूक्तवु (*nūra èṃbhattèṃṭanèya sūktavu*) — "the hundred and eighty-eighth sūkta".
@@ -6399,8 +6915,6 @@ Among these sūktas, the praises seen by Vasiṣṭha, Atri, Vadhryaśva and G�
 
 *Running head: [Aṣṭaka 2. Adhyāya 5. Varga 8] Ṛgveda-saṃhitā 221 (as supplied).*
 
-*(Continuation of the introduction to Sūkta 188; the Bṛhaddevatā verses continue from p. 220.)*
-
 पुरुषस्य तु यन्मेधे यजुष्टेव तु तानि षट् ॥ (*puruṣasya tu yanmedhe yajuṣṭeva tu tāni ṣaṭ ‖*)
 अत्रैव प्रैषसूक्तं स्यान्नयजुष्वाद्रियेत तत् । (*atraiva praiṣasūktaṃ syānnayajuṣvādriyeta tat |*)
 तेषां प्रैषगतं सूक्तं यच्च दीर्घतमा जगौ । (*teṣāṃ praiṣagataṃ sūktaṃ yacca dīrghatamā jagau |*)
@@ -6415,8 +6929,6 @@ Among these sūktas, the praises seen by Vasiṣṭha, Atri, Vadhryaśva and G�
 
 In these sentences it is said that if the Praiṣa sūkta is included there are eleven Āprī sūktas in all, and otherwise ten sūktas. Following the Nirukta statement itself, the order of the sūktas addressed to deities such as Narāśaṃsa and Tanūnapāt and composed by sages such as Medhātithi is given. The Praiṣa sūkta is systematic and gathers together the essence of all the Āprī sūktas so as to give one definite picture. It combines all the individual epithets of the deities addressed in the Āprī sūktas and sets out the nature and duty of each deity separately. In addressing each deity too, it first utters a fixed portion of mantra, होता यक्षत् (*hotā yakṣat*) ("may the hotṛ sacrifice"), and then names the deity concerned. By first examining the deity, the epithet of the deity and the duty set out in the Praiṣa sūkta, one can then learn the agreement or the differences of opinion on what the purpose of such Āprī sūktas is, what their characteristics are, and what benefit arises from reciting them.
 
-*(The supplied text gives the following as an HTML table of three columns: number, deity, epithets. It is reproduced here as a list, row by row.)*
-
 *Table header:* संख्यॆ (*saṃkhyè*) (number), देवता (*devatā*) (deity), विशेषणगळु (*viśeṣaṇagaḷu*) (epithets).
 
 - १. (*1.*) — अग्निः (समित्) (*agniḥ (samit)*) — समिधा, सुसमिधा, समिद्धः (*samidhā, susamidhā, samiddhaḥ*)
@@ -6429,8 +6941,6 @@ In these sentences it is said that if the Praiṣa sūkta is included there are 
 ### Printed p. 222
 
 *Running head: [222 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 188] (as supplied).*
-
-*(The table continues on this page.)*
 
 - ७. (*7.*) — उषासानक्ता (*uṣāsānaktā*) — बृहती, सुपेशसा पतिभ्यः योनिं कृणवान्ने (*bṛhatī, supeśasā patibhyaḥ yoniṃ kṛṇavānne*) / संस्मयमाने (*saṃsmayamāne*) (a line break within the cell)
 - ८. (*8.*) — दैव्या होतारा (*daivyā hotārā*) — मंद्रा, पोतारा, कवी, प्रचेतसा (*maṃdrā, potārā, kavī, pracetasā*)
@@ -6603,7 +7113,7 @@ and other ṛks Agni is called the messenger who carries the oblation to the god
 ध्मातेर्वैतत्कृतं रूपं ध्मातो हीध्मः समिध्यते ॥ (*dhmātervaitatkṛtaṃ rūpaṃ dhmāto hīdhmaḥ samidhyate ‖*)
 (बृ. दे. २-१८८) (*(bṛ. de. 2-188)*)
 
-Here the identity of the *idhma* in the form of wood with the all-pervading Agni is stated. The word *idhma* is formed from the root ध्या (*dhyā*) (as printed). The authors of the Bṛhaddevatā explain the words *idhma* and *samiddha* as being so named because it blazes up after being blown. This explanation follows the explanation of the Nirukta-authors. In the Nirukta too:
+Here the identity of the *idhma* in the form of wood with the all-pervading Agni is stated. The word *idhma* is formed from the root ध्या (*dhyā*). The authors of the Bṛhaddevatā explain the words *idhma* and *samiddha* as being so named because it blazes up after being blown. This explanation follows the explanation of the Nirukta-authors. In the Nirukta too:
 
 शासामिध्मः प्रथमागामी भवति । इद्मः समिंधनात् । (*śāsāmidhmaḥ prathamāgāmī bhavati | idmaḥ samiṃdhanāt |*)
 (नि. ८-५) (*(ni. 8-5)*)
@@ -6836,8 +7346,6 @@ In this ṛk the word *iḷāvān* is an epithet of Agni, and so the Bṛhaddeva
 
 *Running head: [236 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 188] (as supplied).*
 
-*(The sahasrasāḥ entry of the Ṛk 3 grammar page ended on p. 235; p. 236 begins directly with Ṛk 4.)*
-
 #### Ṛk 4
 
 *[As supplied, the label line reads संहिताचार्य (*saṃhitācārya*); standard label inserted.]*
@@ -6878,7 +7386,7 @@ O Ādityas, the priests, endowed with the strength in the form of mantras, have 
 
 **Printed English translation**
 
-By the power (of their prayers) they have strewn the sacred grass, the seat of numerous heroes, pointing to the east, on which Adityas, you are manifest (as printed, without a final full stop)
+By the power (of their prayers) they have strewn the sacred grass, the seat of numerous heroes, pointing to the east, on which Adityas, you are manifest
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 4)**
 
@@ -6986,8 +7494,6 @@ In this ṛk the door-deities of the sacrificial house, देवीर्द्
 अग्निरिति शाकपूणिः ॥ (*agniriti śākapūṇiḥ ‖*)
 (नि. ८-१०) (*(ni. 8-10)*)
 
-*[The reference is printed with Telugu letters; rewritten in Kannada letters by script only.]*
-
 ### Printed p. 240
 
 *Running head: [240 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 23. Sū. 188] (as supplied; the print has "೨೩" for the adhyāya).*
@@ -7075,8 +7581,6 @@ Regarding the preparation of the four doors of the sacrificial house, the Taitti
 ### Printed p. 243
 
 *Running head: [Aṣṭaka 2. Ā. 5. Varga 8] Ṛgveda-saṃhitā 243 (as supplied).*
-
-*(Continuation of the Special Topics of Ṛk 5 of Sūkta 188 on the four doors; the Taittirīya-saṃhitā passage announced at the end of p. 242.)*
 
 प्राचीनवग्ंशं करोति देवमनुष्या दिशो व्यभजंत प्राचीं देवा दक्षिणा (*prācīnavagṃśaṃ karoti devamanuṣyā diśo vyabhajaṃta prācīṃ devā dakṣiṇā*)
 पितरः प्रतीचीं मनुष्या उदीचीग्‌ं रुद्राः ॥ (*pitaraḥ pratīcīṃ manuṣyā udīcīgṃ rudrāḥ ‖*)
@@ -7374,7 +7878,7 @@ says that these two hotṛs are the terrestrial and middle (atmospheric) Agnis.
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 7, noted briefly; it breaks off at the end of the window)
 
-प्रथमा (*prathamā*): by सुपां सुलुक् (*supāṃ suluk*) (पा सू. ७-२९ (*pā sū. 7-29*), as printed) the substitute *ā* for the dual ending.
+प्रथमा (*prathamā*): by सुपां सुलुक् (*supāṃ suluk*) (पा सू. ७-२९ (*pā sū. 7-29*)) the substitute *ā* for the dual ending.
 
 ### Printed p. 253
 
@@ -7382,7 +7886,7 @@ says that these two hotṛs are the terrestrial and middle (atmospheric) Agnis.
 
 **Vyākaraṇa-prakriyā** (continuation of the Ṛk 7 grammar page, noted briefly)
 
-सुवाचसा (*suvācasā*): शोभनं वाचः. ययोस्ते (*śobhanaṃ vācaḥ. yayoste*); by आद्युदात्तं द्वैच्‌छंदसि (*ādyudāttaṃ dvaicchaṃdasi*) (पा सू. ६-१-११९ (*pā sū. 6-1-119*)) the final member is accented on its last syllable (as printed); as before, the substitute *ā* for the dual. दैव्या (*daivyā*): देवमर्हत इति दैव्या (*devamarhata iti daivyā*); by देवाद्यञञौ (*devādyañañau*) (पा. सू. ४-१.८५-२ (*pā. sū. 4-1.85-2*), as printed) the suffix *yañ*; by तद्धितेष्वचामादेः (*taddhiteṣvacāmādeḥ*) (पा. सू. ७-२-१८७ (*pā. sū. 7-2-187*), as printed) vṛddhi of the first vowel; by इत्यादि- र्नित्यम् (*ityādi- rnityam*) the first syllable is acute; as before, the substitute *ā* for the ending. यक्षताम् (*yakṣatām*) (root यज देवपूजासंगतिकरणदानेषु (*yaja devapūjāsaṃgatikaraṇadāneṣu*)): *loṭ*, second person dual; by the strength of the word *bahula* in सिब्बहुलंलेटि (*sibbahulaṃleṭi*) (पा. सू. ३-१-३४ (*pā. sū. 3-1-34*)) the suffix *sip*; by व्रक्ष भृस्थ (*vrakṣa bhṛstha*) the *j* becomes *ṣ*; by षढोःकःसि (*ṣaḍhoḥkaḥsi*) that becomes *k*; by आदेशप्रत्य- ययोः (*ādeśapratya- yayoḥ*) (पा. सू. ८-२-५९ (*pā. sū. 8-2-59*), as printed) because of the *k* the *s* becomes *ṣ*; the form is *yakṣatām*; owing to the connection with a finite verb the *nighāta* accent.
+सुवाचसा (*suvācasā*): शोभनं वाचः. ययोस्ते (*śobhanaṃ vācaḥ. yayoste*); by आद्युदात्तं द्वैच्‌छंदसि (*ādyudāttaṃ dvaicchaṃdasi*) (पा सू. ६-१-११९ (*pā sū. 6-1-119*)) the final member is accented on its last syllable; as before, the substitute *ā* for the dual. दैव्या (*daivyā*): देवमर्हत इति दैव्या (*devamarhata iti daivyā*); by देवाद्यञञौ (*devādyañañau*) (पा. सू. ४-१.८५-२ (*pā. sū. 4-1.85-2*)) the suffix *yañ*; by तद्धितेष्वचामादेः (*taddhiteṣvacāmādeḥ*) (पा. सू. ७-२-१८७ (*pā. sū. 7-2-187*)) vṛddhi of the first vowel; by इत्यादि- र्नित्यम् (*ityādi- rnityam*) the first syllable is acute; as before, the substitute *ā* for the ending. यक्षताम् (*yakṣatām*) (root यज देवपूजासंगतिकरणदानेषु (*yaja devapūjāsaṃgatikaraṇadāneṣu*)): *loṭ*, second person dual; by the strength of the word *bahula* in सिब्बहुलंलेटि (*sibbahulaṃleṭi*) (पा. सू. ३-१-३४ (*pā. sū. 3-1-34*)) the suffix *sip*; by व्रक्ष भृस्थ (*vrakṣa bhṛstha*) the *j* becomes *ṣ*; by षढोःकःसि (*ṣaḍhoḥkaḥsi*) that becomes *k*; by आदेशप्रत्य- ययोः (*ādeśapratya- yayoḥ*) (पा. सू. ८-२-५९ (*pā. sū. 8-2-59*)) because of the *k* the *s* becomes *ṣ*; the form is *yakṣatām*; owing to the connection with a finite verb the *nighāta* accent.
 
 *[Stray line of the supplied text: ________ :0: ________ (*________ :0: ________*); not part of the text.]*
 
@@ -7488,7 +7992,7 @@ identity is stated between these three goddesses and the vital principles *prā�
 सैषा तु त्रिविधा वाग्वै दिवि च व्योम्मि चेह च । (*saiṣā tu trividhā vāgvai divi ca vyommi ceha ca |*)
 व्यस्ता चैव समस्ता च भजत्यग्नीनिमानपि ॥ (*vyastā caiva samastā ca bhajatyagnīnimānapi ‖*)
 
-त्रिस्रो देव्यः (*trisro devyaḥ*) (as printed) means the speech-presiding deities in the three worlds (the three forms of speech are described in the verses बृ. दे. २-७२ रिंद ८२ (*bṛ. de. 2-72 riṃda 82*)). As the verse
+त्रिस्रो देव्यः (*trisro devyaḥ*) means the speech-presiding deities in the three worlds (the three forms of speech are described in the verses बृ. दे. २-७२ रिंद ८२ (*bṛ. de. 2-72 riṃda 82*)). As the verse
 
 अयं प्रयोगस्त्वेतेषां ज्योतिषां त्रिषु वर्ततां । (*ayaṃ prayogastveteṣāṃ jyotiṣāṃ triṣu vartatāṃ |*)
 (बृ. डे. १-९०) (*(bṛ. ḍe. 1-90)*)
@@ -7609,7 +8113,7 @@ The Sarasvatī river at that time was a large river. Rising in the Sismur range 
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 8, noted briefly)
 
-भारति (*bhārati*): being read in the *śārṅgaravādi* group, by शार्जरवादिभ्योजीन् (*śārjaravādibhyojīn*) (पा. सू ४-१-७३ (*pā. sū 4-1-73*)) the suffix *ṅīn*; being at the beginning of the pāda, no vocative *nighāta* accent; by आमंत्रितस्य (*āmaṃtritasya*) (पा. सू. ६-१-१९८ (*pā. sū. 6-1-198*)) the first syllable is acute. इळे (*iḷe*): by आमंत्रितं पूर्वमविद्यमानवत् (*āmaṃtritaṃ pūrvamavidyamānavat*) (पा. सू. ८-१-७२ (*pā. sū. 8-1-72*)) the preceding vocative counts as non-existent, so this does not stand after a word and the wholly unaccented accent does not occur; the first syllable is acute from before; and for the following word *sarasvati*, since these two words are as if absent, by the preceding rule too the first syllable is acute. उपब्रुवॆ (*upabruvè*) (root ब्रूञ् व्यक्तायां वाचि (*brūñ vyaktāyāṃ vāci*)): *laṭ*, first person singular; by यद्वृत्तान्वित्यम् (*yadvṛttānvityam*) (पा. सू. ८-१-६६ (*pā. sū. 8-1-66*)) the *nighāta* accent is prohibited, so by the suffix accent the last syllable is acute; by तिजिचोदात्तवति (*tijicodāttavati*) (पा. सू. ८-१-७१ (*pā. sū. 8-1-71*)) the preverb (*upa*) is wholly unaccented. चोदयत (*codayata*) (root चुद प्रेरणे (*cuda preraṇe*)): *loṭ*, second person plural; owing to the connection with a finite verb the *nighāta* accent. श्रिये (*śriye*): dative singular; by सावेकाचस्तृतीयादिः (*sāvekācastṛtīyādiḥ*) (पा. सू. ६-१-१८ (*pā. sū. 6-1-18*), as printed) the ending is acute.
+भारति (*bhārati*): being read in the *śārṅgaravādi* group, by शार्जरवादिभ्योजीन् (*śārjaravādibhyojīn*) (पा. सू ४-१-७३ (*pā. sū 4-1-73*)) the suffix *ṅīn*; being at the beginning of the pāda, no vocative *nighāta* accent; by आमंत्रितस्य (*āmaṃtritasya*) (पा. सू. ६-१-१९८ (*pā. sū. 6-1-198*)) the first syllable is acute. इळे (*iḷe*): by आमंत्रितं पूर्वमविद्यमानवत् (*āmaṃtritaṃ pūrvamavidyamānavat*) (पा. सू. ८-१-७२ (*pā. sū. 8-1-72*)) the preceding vocative counts as non-existent, so this does not stand after a word and the wholly unaccented accent does not occur; the first syllable is acute from before; and for the following word *sarasvati*, since these two words are as if absent, by the preceding rule too the first syllable is acute. उपब्रुवॆ (*upabruvè*) (root ब्रूञ् व्यक्तायां वाचि (*brūñ vyaktāyāṃ vāci*)): *laṭ*, first person singular; by यद्वृत्तान्वित्यम् (*yadvṛttānvityam*) (पा. सू. ८-१-६६ (*pā. sū. 8-1-66*)) the *nighāta* accent is prohibited, so by the suffix accent the last syllable is acute; by तिजिचोदात्तवति (*tijicodāttavati*) (पा. सू. ८-१-७१ (*pā. sū. 8-1-71*)) the preverb (*upa*) is wholly unaccented. चोदयत (*codayata*) (root चुद प्रेरणे (*cuda preraṇe*)): *loṭ*, second person plural; owing to the connection with a finite verb the *nighāta* accent. श्रिये (*śriye*): dative singular; by सावेकाचस्तृतीयादिः (*sāvekācastṛtīyādiḥ*) (पा. सू. ६-१-१८ (*pā. sū. 6-1-18*)) the ending is acute.
 
 #### Ṛk 9
 
@@ -7774,7 +8278,7 @@ These and other sentences praise Tvaṣṭṛ's work of making. Moreover he has 
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 9, noted briefly)
 
-समानजे (*samānaje*): preverb सम् (*sam*), root अंजू व्यक्तिम्रक्षकांतिगतिष्टु (*aṃjū vyaktimrakṣakāṃtigatiṣṭu*); in the Vedic manner *liṭ*; by लिटस्तझयोरेशिरेज् (*liṭastajhayoreśirej*) (पा. सू. ३-४-८१ (*pā. sū. 3-4-81*)) the substitute *eś* for the ending *ta*; because the suffix is treated as marked *k*, the nasal is dropped; when reduplications come on that basis, by तस्मान्नुट्- द्विहलः (*tasmānnuṭ- dvihalaḥ*) (पा. सू ७-४-७१ (*pā. sū 7-4-71*)) the augment *nuṭ*; by हिच (*hica*) (पा. सू. ८-१-३४ (*pā. sū. 8-1-34*)) the *nighāta* accent is prohibited, so by the suffix accent the last syllable is acute; by तिजिचोदात्तवति (*tijicodāttavati*) (पा. सू. ८-१-७१ (*pā. sū. 8-1-71*)) *sam* is unaccented. स्फातिम् (*sphātim*): root स्थायी वृद्धौ (*sthāyī vṛddhau*) (as printed); by क्तिच्‌क्तौच— (*kticktauca—*) (पा. सू. ३-३-१७४ (*pā. sū. 3-3-174*)) the suffix *ktic*; by लोपोव्यो— (*lopovyo—*) the dropping of *y*; being marked *c*, the last syllable is acute. यज (*yaja*): root यज देवपूजादिषु (*yaja devapūjādiṣu*); *loṭ*, second person singular; the verb-*nighāta* accent.
+समानजे (*samānaje*): preverb सम् (*sam*), root अंजू व्यक्तिम्रक्षकांतिगतिष्टु (*aṃjū vyaktimrakṣakāṃtigatiṣṭu*); in the Vedic manner *liṭ*; by लिटस्तझयोरेशिरेज् (*liṭastajhayoreśirej*) (पा. सू. ३-४-८१ (*pā. sū. 3-4-81*)) the substitute *eś* for the ending *ta*; because the suffix is treated as marked *k*, the nasal is dropped; when reduplications come on that basis, by तस्मान्नुट्- द्विहलः (*tasmānnuṭ- dvihalaḥ*) (पा. सू ७-४-७१ (*pā. sū 7-4-71*)) the augment *nuṭ*; by हिच (*hica*) (पा. सू. ८-१-३४ (*pā. sū. 8-1-34*)) the *nighāta* accent is prohibited, so by the suffix accent the last syllable is acute; by तिजिचोदात्तवति (*tijicodāttavati*) (पा. सू. ८-१-७१ (*pā. sū. 8-1-71*)) *sam* is unaccented. स्फातिम् (*sphātim*): root स्थायी वृद्धौ (*sthāyī vṛddhau*); by क्तिच्‌क्तौच— (*kticktauca—*) (पा. सू. ३-३-१७४ (*pā. sū. 3-3-174*)) the suffix *ktic*; by लोपोव्यो— (*lopovyo—*) the dropping of *y*; being marked *c*, the last syllable is acute. यज (*yaja*): root यज देवपूजादिषु (*yaja devapūjādiṣu*); *loṭ*, second person singular; the verb-*nighāta* accent.
 
 *[Stray/garbled line of the supplied text where the Saṃhitā label belongs: 108 गानगळु (*108 gānagaḷu*); standard label inserted.]*
 
@@ -8056,8 +8560,6 @@ in these ṛks it is indicated that, because the gods rejoice at the mantra *sv�
 
 पुरोगा: (*purogā:*): root गम्‌ल्य गत् (*gamlya gat*); by जनसनखन क्रमगमॊविट् (*janasanakhana kramagamòviṭ*) (पा. सू. ३-२-६७ (*pā. sū. 3-2-67*)) the suffix *viṭ*; when it follows, by विड्वनोरनुनासिकस्यात् (*viḍvanoranunāsikasyāt*) (पा. सू. ६-४-४१ (*pā. sū. 6-4-41*)) the nasal *m* of the root becomes *ā*; the suffix is wholly dropped; in the compound the accent of the first member of the *kṛt* compound. गायत्रेण (*gāyatreṇa*): गायत्राः संबंधि गायत्रम्. तस्येदम् (*gāyatrāḥ saṃbaṃdhi gāyatram. tasyedam*) (पा. सू. ४-३-१२२ (*pā. sū. 4-3-122*)) the suffix *aṇ*; by यस्येतिच (*yasyetica*) the preceding *ī* is dropped; by the suffix accent the last syllable is acute; instrumental singular. अज्यते (*ajyate*) (root अंजूव्यक्तिम्रक्षकांतिगतिषु (*aṃjūvyaktimrakṣakāṃtigatiṣu*)): *laṭ* in the passive, third person singular; owing to the connection with a finite verb the *nighāta* accent. रोचते (*rocate*) (root रुच दीप्ति (*ruca dīpti*)): *bhvādi*, *laṭ*, third person singular; by तिज्जतिजः (*tijjatijaḥ*) (पा. सू. ८-१-२८ (*pā. sū. 8-1-28*)) the *nighāta* accent.
 
-*(Sūkta 188 ends here, with eleven ṛks. No colophon line is printed in the supplied text.)*
-
 #### Sūkta 189
 
 नूर ऎंभत्तॊंभत्तनॆय सूक्तवु. (*nūra èṃbhattòṃbhattanèya sūktavu.*) — "the hundred and eighty-ninth sūkta."
@@ -8207,13 +8709,13 @@ where too *vayunāni* is explained as *prajñānāni*, "wisdoms".
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 1, noted briefly)
 
-नय (*naya*) (root णीञ् प्रापणे (*ṇīñ prāpaṇe*)): *loṭ*, second person singular; by आमंत्रितं पूर्वमविद्यमनवत् (*āmaṃtritaṃ pūrvamavidyamanavat*) the preceding vocative *agne*, though present, counts as absent, so the *nighāta* accent does not occur; the stem-suffix *śap* being unaccented, the accent of the root remains. राये (*rāye*): the dative has come in the sense of the accusative by the statement सुपांसुपो भवंति (*supāṃsupo bhavaṃti*); by ऊडिदं पदादि— (*ūḍidaṃ padādi—*) (पा. सू. १-१७१ (*pā. sū. 1-171*), as printed) the ending is acute. वयुनानि (*vayunāni*) (root अज गतिक्षेपणयोः (*aja gatikṣepaṇayoḥ*)): by अजियमिशीज्भ्यश्च (*ajiyamiśījbhyaśca*) (उ. सू ३-४४१ (*u. sū 3-441*)) the suffix *unan*; by अजेव्यघञ्षपोः (*ajevyaghañṣapoḥ*) (पा. सू २-४-५६ (*pā. sū 2-4-56*)) the substitute *vī* for the root; on account of the suffix guṇa of its *ī*; the substitute *ay*; by *vyatyaya* the suffix has the first-syllable acute. युयोधि (*yuyodhi*): being at the beginning of the pāda, the *nighāta* accent does not occur; by the prescription that *hi* is unmarked-*p*, the acute comes, so the last syllable is acute. जुहुराणम् (*juhurāṇam*) (root हुर्छा कौटिल्ये (*hurchā kauṭilye*)): by हुर्छेःसनो लुक् छलोपश्च (*hurcheḥsano luk chalopaśca*) (उ. सू. २-२८४ (*u. sū. 2-284*)) the suffix *ānac* after the desiderative; *luk* of the desiderative; dropping of the root's *cha*
+नय (*naya*) (root णीञ् प्रापणे (*ṇīñ prāpaṇe*)): *loṭ*, second person singular; by आमंत्रितं पूर्वमविद्यमनवत् (*āmaṃtritaṃ pūrvamavidyamanavat*) the preceding vocative *agne*, though present, counts as absent, so the *nighāta* accent does not occur; the stem-suffix *śap* being unaccented, the accent of the root remains. राये (*rāye*): the dative has come in the sense of the accusative by the statement सुपांसुपो भवंति (*supāṃsupo bhavaṃti*); by ऊडिदं पदादि— (*ūḍidaṃ padādi—*) (पा. सू. १-१७१ (*pā. sū. 1-171*)) the ending is acute. वयुनानि (*vayunāni*) (root अज गतिक्षेपणयोः (*aja gatikṣepaṇayoḥ*)): by अजियमिशीज्भ्यश्च (*ajiyamiśījbhyaśca*) (उ. सू ३-४४१ (*u. sū 3-441*)) the suffix *unan*; by अजेव्यघञ्षपोः (*ajevyaghañṣapoḥ*) (पा. सू २-४-५६ (*pā. sū 2-4-56*)) the substitute *vī* for the root; on account of the suffix guṇa of its *ī*; the substitute *ay*; by *vyatyaya* the suffix has the first-syllable acute. युयोधि (*yuyodhi*): being at the beginning of the pāda, the *nighāta* accent does not occur; by the prescription that *hi* is unmarked-*p*, the acute comes, so the last syllable is acute. जुहुराणम् (*juhurāṇam*) (root हुर्छा कौटिल्ये (*hurchā kauṭilye*)): by हुर्छेःसनो लुक् छलोपश्च (*hurcheḥsano luk chalopaśca*) (उ. सू. २-२८४ (*u. sū. 2-284*)) the suffix *ānac* after the desiderative; *luk* of the desiderative; dropping of the root's *cha*
 
 ### Printed p. 279
 
 *Running head: [Aṣṭaka 2. Ā. 5. Varga 10] Ṛgveda-saṃhitā 279 (as supplied).*
 
-(continued); by अट् कुप्वाज्— (*aṭ kupvāj—*) the suffix's *n* becomes *i*; the suffix being marked *c*, the last syllable is acute. नमउक्तिम् (*namauktim*): by तादौचनिति— (*tādaucaniti—*) (पा. सू. ६-२-५० (*pā. sū. 6-2-50*)) the preverb takes its natural accent. विधेम (*vidhema*) (root विध विधाने (*vidha vidhāne*)): *tudādi*, *liṅ*, first person plural; by शिज्जतिजः (*śijjatijaḥ*) (पा. सू. ८-१-२५ (*pā. sū. 8-1-25*), as printed) the *nighāta* accent.
+(continued); by अट् कुप्वाज्— (*aṭ kupvāj—*) the suffix's *n* becomes *i*; the suffix being marked *c*, the last syllable is acute. नमउक्तिम् (*namauktim*): by तादौचनिति— (*tādaucaniti—*) (पा. सू. ६-२-५० (*pā. sū. 6-2-50*)) the preverb takes its natural accent. विधेम (*vidhema*) (root विध विधाने (*vidha vidhāne*)): *tudādi*, *liṅ*, first person plural; by शिज्जतिजः (*śijjatijaḥ*) (पा. सू. ८-१-२५ (*pā. sū. 8-1-25*)) the *nighāta* accent.
 
 #### Ṛk 2
 
@@ -8295,7 +8797,7 @@ This ṛk अग्ने त्वं पाराय (*agne tvaṃ pārāya*) 
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 2, noted briefly)
 
-पारय (*pāraya*) (root पार तीरसमाप्ति (*pāra tīrasamāpti*)): *loṭ* after the causative, second person singular; owing to the connection with a finite verb the *nighāta* accent. दुर्गाणि (*durgāṇi*) (root गम्‌ल्य गत् (*gamlya gat*)): by सुदुरोरधिकरणे (*suduroradhikaraṇe*) the suffix *ḍa*; because of the *ḍ*-marking the *ṭi* of the root is dropped; the accent of the first member of the *kṛt* compound. विश्वा (*viśvā*): by शेष्वंदसि बहुलम् (*śeṣvaṃdasi bahulam*) (पा. सू. ६-१-७० (*pā. sū. 6-1-70*), as printed) the *śi* is dropped. पृथ्वी (*pṛthvī*): being read in the *gaurādi* group, the suffix *ṅīṣ*; by the suffix accent the last syllable is acute. भवा (*bhavā*) (root भू सत्तायां (*bhū sattāyāṃ*)): *loṭ*, second person singular; being at the beginning of the pāda the *nighāta* accent does not occur and the accent of the root remains; by द्वचोतस्तिजः (*dvacotastijaḥ*) (पा. सू. ६-३-१३५ (*pā. sū. 6-3-135*)) lengthening in the Saṃhitā. तनयाय (*tanayāya*) (root तनु विस्तारे (*tanu vistāre*)): by वलिमलितनिभ्यःकयन् (*valimalitanibhyaḥkayan*) (उ. सू ४-५३९ (*u. sū 4-539*)) the suffix *kayan*; the suffix being marked *n*, by इत्यादिर्नित्यम् (*ityādirnityam*) the first syllable is acute.
+पारय (*pāraya*) (root पार तीरसमाप्ति (*pāra tīrasamāpti*)): *loṭ* after the causative, second person singular; owing to the connection with a finite verb the *nighāta* accent. दुर्गाणि (*durgāṇi*) (root गम्‌ल्य गत् (*gamlya gat*)): by सुदुरोरधिकरणे (*suduroradhikaraṇe*) the suffix *ḍa*; because of the *ḍ*-marking the *ṭi* of the root is dropped; the accent of the first member of the *kṛt* compound. विश्वा (*viśvā*): by शेष्वंदसि बहुलम् (*śeṣvaṃdasi bahulam*) (पा. सू. ६-१-७० (*pā. sū. 6-1-70*)) the *śi* is dropped. पृथ्वी (*pṛthvī*): being read in the *gaurādi* group, the suffix *ṅīṣ*; by the suffix accent the last syllable is acute. भवा (*bhavā*) (root भू सत्तायां (*bhū sattāyāṃ*)): *loṭ*, second person singular; being at the beginning of the pāda the *nighāta* accent does not occur and the accent of the root remains; by द्वचोतस्तिजः (*dvacotastijaḥ*) (पा. सू. ६-३-१३५ (*pā. sū. 6-3-135*)) lengthening in the Saṃhitā. तनयाय (*tanayāya*) (root तनु विस्तारे (*tanu vistāre*)): by वलिमलितनिभ्यःकयन् (*valimalitanibhyaḥkayan*) (उ. सू ४-५३९ (*u. sū 4-539*)) the suffix *kayan*; the suffix being marked *n*, by इत्यादिर्नित्यम् (*ityādirnityam*) the first syllable is acute.
 
 #### Ṛk 3
 
@@ -8371,7 +8873,7 @@ gives for the word *amīvā* in it the sense रोगभूतः (*rogabhūta�
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 3, noted briefly)
 
-अनग्नित्रा (*anagnitrā*): अग्निना त्राताः अग्नित्राः न अग्नित्राः अनग्नित्राः (*agninā trātāḥ agnitrāḥ na agnitrāḥ anagnitrāḥ*); by तत्पुरुषे तुल्यार्थ— (*tatpuruṣe tulyārtha—*) (पा. सू. ६-२-२ (*pā. sū. 6-2-2*)) the first member *nañ* keeps its natural accent. अमंत (*amaṃta*) (root माज् माने शब्दे च (*māj māne śabde ca*)): in the Vedic manner *laṅ* in the present sense; by *vyatyaya* *luk* of the stem-suffix; third person plural; since *yat* is understood, by यद्व- त्तान्नित्यम् (*yadva- ttānnityam*) the *nighāta* accent is prohibited; since the augment *aṭ* is acute, the first syllable is acute. कृष्टीः (*kṛṣṭīḥ*) (root कृष विलेखने (*kṛṣa vilekhane*)): by क्तिच् कौच संज्ञायाम् (*ktic kauca saṃjñāyām*) (पा सू ३-३-१७४ (*pā sū 3-3-174*)) the suffix *ktic*; on account of the connection with *ṣ*, retroflex *ṭ*; being marked *c*, the last syllable is acute. सुविताय (*suvitāya*): सुष्टु इतः सुवितः (*suṣṭu itaḥ suvitaḥ*), root इण् गतौ (*iṇ gatau*); the suffix *kta*; by तन्नादीनां छंदसि बहुलमुपसंख्यानम् (*tannādīnāṃ chaṃdasi bahulamupasaṃkhyānam*) (पा. सू. ६-४-७७-१ (*pā. sū. 6-4-77-1*), as printed) *uva* for the *u*; by the suffix accent the last syllable is acute. अमृतेभिः (*amṛtebhiḥ*): by नञतो जरमर— (*nañato jaramara—*) (पा. सू. ६-२-११६ (*pā. sū. 6-2-116*)) the first syllable of the final member is acute; in the Vedic usage the *bhis* ending optionally takes *ais*, so by बहुवचनेझल्येत् (*bahuvacanejhalyet*) it takes *e*. यजत्र (*yajatra*): root यज देवपूजादिषु (*yaja devapūjādiṣu*); by अमिनक्षियजि— (*aminakṣiyaji—*) (उ सू. ३-३८४ (*u sū. 3-384*)) the suffix *atran*; in the vocative, by आमंत्रितस्यच (*āmaṃtritasyaca*) the *nighāta* accent.
+अनग्नित्रा (*anagnitrā*): अग्निना त्राताः अग्नित्राः न अग्नित्राः अनग्नित्राः (*agninā trātāḥ agnitrāḥ na agnitrāḥ anagnitrāḥ*); by तत्पुरुषे तुल्यार्थ— (*tatpuruṣe tulyārtha—*) (पा. सू. ६-२-२ (*pā. sū. 6-2-2*)) the first member *nañ* keeps its natural accent. अमंत (*amaṃta*) (root माज् माने शब्दे च (*māj māne śabde ca*)): in the Vedic manner *laṅ* in the present sense; by *vyatyaya* *luk* of the stem-suffix; third person plural; since *yat* is understood, by यद्व- त्तान्नित्यम् (*yadva- ttānnityam*) the *nighāta* accent is prohibited; since the augment *aṭ* is acute, the first syllable is acute. कृष्टीः (*kṛṣṭīḥ*) (root कृष विलेखने (*kṛṣa vilekhane*)): by क्तिच् कौच संज्ञायाम् (*ktic kauca saṃjñāyām*) (पा सू ३-३-१७४ (*pā sū 3-3-174*)) the suffix *ktic*; on account of the connection with *ṣ*, retroflex *ṭ*; being marked *c*, the last syllable is acute. सुविताय (*suvitāya*): सुष्टु इतः सुवितः (*suṣṭu itaḥ suvitaḥ*), root इण् गतौ (*iṇ gatau*); the suffix *kta*; by तन्नादीनां छंदसि बहुलमुपसंख्यानम् (*tannādīnāṃ chaṃdasi bahulamupasaṃkhyānam*) (पा. सू. ६-४-७७-१ (*pā. sū. 6-4-77-1*)) *uva* for the *u*; by the suffix accent the last syllable is acute. अमृतेभिः (*amṛtebhiḥ*): by नञतो जरमर— (*nañato jaramara—*) (पा. सू. ६-२-११६ (*pā. sū. 6-2-116*)) the first syllable of the final member is acute; in the Vedic usage the *bhis* ending optionally takes *ais*, so by बहुवचनेझल्येत् (*bahuvacanejhalyet*) it takes *e*. यजत्र (*yajatra*): root यज देवपूजादिषु (*yaja devapūjādiṣu*); by अमिनक्षियजि— (*aminakṣiyaji—*) (उ सू. ३-३८४ (*u sū. 3-384*)) the suffix *atran*; in the vocative, by आमंत्रितस्यच (*āmaṃtritasyaca*) the *nighāta* accent.
 
 ### Printed p. 284
 
@@ -8416,7 +8918,7 @@ O youngest Agni, protect us by unbroken and uninterrupted means of protection, a
 
 ### Printed p. 285
 
-*Running head: [ಅ. ಅ.ವ ೫. ವ ೧೦] Ṛgveda-saṃhitā 285 (as supplied, as printed).*
+*Running head: [ಅ. ಅ.ವ ೫. ವ ೧೦] Ṛgveda-saṃhitā 285 (as supplied).*
 
 *(Continuation of the Bhāvārtha of Ṛk 4 of Sūkta 189, which broke off at the end of the previous window with the words "O mighty…".)*
 
@@ -8453,7 +8955,7 @@ in this and other ṛks Agni is described by the word *yuvā*. The word is used 
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 4, noted briefly)
 
-पाहि (*pāhi*) (root पा रक्षणे (*pā rakṣaṇe*)): *loṭ*, second person singular; being at the beginning of the pāda, the *nighāta* accent does not occur; by the prescription that *hi* is unmarked-*p* it becomes acute. पायुभिः (*pāyubhiḥ*): the same root; by कृवापा— (*kṛvāpā—*) (उ. सू. १-१ (*u. sū. 1-1*)) the suffix *uṇ*; by आतोयुक् चिण् कृतोः (*ātoyuk ciṇ kṛtoḥ*) the augment *yuk*; by the suffix accent the last syllable is acute. शुशुक्वान् (*śuśukvān*) (root शुच दीप्ति (*śuca dīpti*)): when *liṭ* comes, by क्वसुश्च (*kvasuśca*) the substitute *kvasu*; on that basis reduplication of the root; by *vyatyaya* the root's *c* becomes a velar; by the suffix accent the vowel after *v* is acute. जरितारम् (*jaritāram*): since roots have many meanings, the root ज्यष् (*jyaṣ*) (as printed) is used here in the sense of praise; the suffix *tṛc* in the agent sense; the augment *iṭ*; guṇa of the root's *ṛ* and *r* following; the suffix being marked *c*, the last syllable is acute. यविष्ठ (*yaviṣṭha*): अशतियेन युवा (*aśatiyena yuvā*) (as printed); by अतिशायनेतमबिष्ठन् (*atiśāyanetamabiṣṭhan*) (पा. सू. ५-३-५५ (*pā. sū. 5-3-55*)) the suffix *iṣṭhan*; by स्कूलदूर— (*skūladūra—*) (पा. सू. ६-४-१५६ (*pā. sū. 6-4-156*)) *van* is dropped; guṇa of the *u*; the substitute *av*; in the vocative the vocative *nighāta* accent. विदत् (*vidat*) (root विद्‌ल्य लाभे (*vidlya lābhe*)): by माजिलुज् (*mājiluj*) (पा. सू. ३-३-१७५ (*pā. sū. 3-3-175*)) when *māṅ* is in the compound, *luṅ* in the third person singular with *tip*; by इतत्व (*itatva*) the final *i* of it is dropped; because it is marked *l*, by पुषादिद्युतादि— (*puṣādidyutādi—*) (पा. सू ३-१-५५ (*pā. sū 3-1-55*)) the substitute *aṅ* for *cli*; because it is marked *ṅ*, the guṇa of the penultimate does not occur; by नमाज् योगे (*namāj yoge*) (पा. सू. ६-४-७४ (*pā. sū. 6-4-74*)) the augment *aṭ* does not occur; owing to the connection with a finite verb the *nighāta* accent. सहस्व (*sahasva*): by मतुवसोरुः संबुद्धौ (*matuvasoruḥ saṃbuddhau*) (पा. सू. ८-३-१ (*pā. sū. 8-3-1*)) *ru* in the vocative; by आमंतित्रस्य च (*āmaṃtitrasya ca*) (as printed) the *nighāta* accent.
+पाहि (*pāhi*) (root पा रक्षणे (*pā rakṣaṇe*)): *loṭ*, second person singular; being at the beginning of the pāda, the *nighāta* accent does not occur; by the prescription that *hi* is unmarked-*p* it becomes acute. पायुभिः (*pāyubhiḥ*): the same root; by कृवापा— (*kṛvāpā—*) (उ. सू. १-१ (*u. sū. 1-1*)) the suffix *uṇ*; by आतोयुक् चिण् कृतोः (*ātoyuk ciṇ kṛtoḥ*) the augment *yuk*; by the suffix accent the last syllable is acute. शुशुक्वान् (*śuśukvān*) (root शुच दीप्ति (*śuca dīpti*)): when *liṭ* comes, by क्वसुश्च (*kvasuśca*) the substitute *kvasu*; on that basis reduplication of the root; by *vyatyaya* the root's *c* becomes a velar; by the suffix accent the vowel after *v* is acute. जरितारम् (*jaritāram*): since roots have many meanings, the root ज्यष् (*jyaṣ*) is used here in the sense of praise; the suffix *tṛc* in the agent sense; the augment *iṭ*; guṇa of the root's *ṛ* and *r* following; the suffix being marked *c*, the last syllable is acute. यविष्ठ (*yaviṣṭha*): अशतियेन युवा (*aśatiyena yuvā*); by अतिशायनेतमबिष्ठन् (*atiśāyanetamabiṣṭhan*) (पा. सू. ५-३-५५ (*pā. sū. 5-3-55*)) the suffix *iṣṭhan*; by स्कूलदूर— (*skūladūra—*) (पा. सू. ६-४-१५६ (*pā. sū. 6-4-156*)) *van* is dropped; guṇa of the *u*; the substitute *av*; in the vocative the vocative *nighāta* accent. विदत् (*vidat*) (root विद्‌ल्य लाभे (*vidlya lābhe*)): by माजिलुज् (*mājiluj*) (पा. सू. ३-३-१७५ (*pā. sū. 3-3-175*)) when *māṅ* is in the compound, *luṅ* in the third person singular with *tip*; by इतत्व (*itatva*) the final *i* of it is dropped; because it is marked *l*, by पुषादिद्युतादि— (*puṣādidyutādi—*) (पा. सू ३-१-५५ (*pā. sū 3-1-55*)) the substitute *aṅ* for *cli*; because it is marked *ṅ*, the guṇa of the penultimate does not occur; by नमाज् योगे (*namāj yoge*) (पा. सू. ६-४-७४ (*pā. sū. 6-4-74*)) the augment *aṭ* does not occur; owing to the connection with a finite verb the *nighāta* accent. सहस्व (*sahasva*): by मतुवसोरुः संबुद्धौ (*matuvasoruḥ saṃbuddhau*) (पा. सू. ८-३-१ (*pā. sū. 8-3-1*)) *ru* in the vocative; by आमंतित्रस्य च (*āmaṃtitrasya ca*) the *nighāta* accent.
 
 *[Stray line of the supplied text: :0: (*:0:*); not part of the text.]*
 
@@ -8531,7 +9033,7 @@ Abandon us not, Agni, to a wicked, voracious, malevolent foe; (abandon us) not t
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 5, noted briefly)
 
-सृजः (*sṛjaḥ*) (root स्रज विसर्गे (*sraja visarge*), as printed, *tudādi*): when *māṅ* is in the compound, *laṅ*, second person singular; because of the connection with *māṅ* the augment *aṭ* does not occur; owing to the connection with a finite verb the *nighāta* accent. अविष्यवे (*aviṣyave*): by सनाशंसभीक्षउः (*sanāśaṃsabhīkṣauḥ*) the suffix *u* after the desiderative stem *aviṣya*; by आतोलोपः (*ātolopaḥ*) (पा. सू ६-४-४८ (*pā. sū 6-4-48*)) the preceding *a* is dropped; by the suffix accent the last syllable is acute; dative singular. दुच्चुनाय्कॆ (*duccunāykè*): दुष्टं शुनं यस्य सः (*duṣṭaṃ śunaṃ yasya saḥ*); the change of gender is by *vyatyaya*; by परादिश्चंदसि बहुलम् (*parādiścaṃdasi bahulam*) (पा. सू. ६-१-१९९ (*pā. sū. 6-1-199*)) the first syllable of the final member is acute. दत्वते (*datvate*): दंताः अस्य संति इति तद्वान् (*daṃtāḥ asya saṃti iti tadvān*); the substitute *dat* for *danta*; by the statement स्वर विधौव्यंजन- मविद्यमानवत् (*svara vidhauvyaṃjana- mavidyamānavat*) the intervening *t* counts as absent, so by ह्रस्वनुड्ड्यां- मतुप् (*hrasvanuḍḍyāṃ- matup*) (पा. सू. ६-१-१७६ (*pā. sū. 6-1-176*)) the suffix *matup* is acute; dative singular. दशते (*daśate*) (root दंश दशने (*daṃśa daśane*)): the participle for *laṭ*; the stem-suffix *śap*; by दंशसंज स्वंजां शपि (*daṃśasaṃja svaṃjāṃ śapi*) (पा सू. ६-४-२५ (*pā sū. 6-4-25*)) the nasal of the root is dropped; by तास्यनुदात्तेत्— (*tāsyanudāttet—*) (पा. सू. ६-१-१८६ (*pā. sū. 6-1-186*)) the *lasārvadhātuka* ending is unaccented, so the accent of the root remains. रिषते (*riṣate*) (root रिष हिंसायां (*riṣa hiṃsāyāṃ*)): the participle for *laṭ*; by the statement संज्ञापूर्वको विधिरनित्यः (*saṃjñāpūrvako vidhiranityaḥ*) guṇa of the penultimate does not occur; as before the accent of the root remains. दाः (*dāḥ*) (root डुदाज् दाने (*ḍudāj dāne*), as printed): *luṅ* because of the connection with *māṅ*, second person singular; because of the connection with *māṅ* the augment *aṭ* does not occur; the verb-*nighāta* accent (the print has "ತಿಜಿಂತಸಿಘಾತ", as supplied).
+सृजः (*sṛjaḥ*) (root स्रज विसर्गे (*sraja visarge*), as printed, *tudādi*): when *māṅ* is in the compound, *laṅ*, second person singular; because of the connection with *māṅ* the augment *aṭ* does not occur; owing to the connection with a finite verb the *nighāta* accent. अविष्यवे (*aviṣyave*): by सनाशंसभीक्षउः (*sanāśaṃsabhīkṣauḥ*) the suffix *u* after the desiderative stem *aviṣya*; by आतोलोपः (*ātolopaḥ*) (पा. सू ६-४-४८ (*pā. sū 6-4-48*)) the preceding *a* is dropped; by the suffix accent the last syllable is acute; dative singular. दुच्चुनाय्कॆ (*duccunāykè*): दुष्टं शुनं यस्य सः (*duṣṭaṃ śunaṃ yasya saḥ*); the change of gender is by *vyatyaya*; by परादिश्चंदसि बहुलम् (*parādiścaṃdasi bahulam*) (पा. सू. ६-१-१९९ (*pā. sū. 6-1-199*)) the first syllable of the final member is acute. दत्वते (*datvate*): दंताः अस्य संति इति तद्वान् (*daṃtāḥ asya saṃti iti tadvān*); the substitute *dat* for *danta*; by the statement स्वर विधौव्यंजन- मविद्यमानवत् (*svara vidhauvyaṃjana- mavidyamānavat*) the intervening *t* counts as absent, so by ह्रस्वनुड्ड्यां- मतुप् (*hrasvanuḍḍyāṃ- matup*) (पा. सू. ६-१-१७६ (*pā. sū. 6-1-176*)) the suffix *matup* is acute; dative singular. दशते (*daśate*) (root दंश दशने (*daṃśa daśane*)): the participle for *laṭ*; the stem-suffix *śap*; by दंशसंज स्वंजां शपि (*daṃśasaṃja svaṃjāṃ śapi*) (पा सू. ६-४-२५ (*pā sū. 6-4-25*)) the nasal of the root is dropped; by तास्यनुदात्तेत्— (*tāsyanudāttet—*) (पा. सू. ६-१-१८६ (*pā. sū. 6-1-186*)) the *lasārvadhātuka* ending is unaccented, so the accent of the root remains. रिषते (*riṣate*) (root रिष हिंसायां (*riṣa hiṃsāyāṃ*)): the participle for *laṭ*; by the statement संज्ञापूर्वको विधिरनित्यः (*saṃjñāpūrvako vidhiranityaḥ*) guṇa of the penultimate does not occur; as before the accent of the root remains. दाः (*dāḥ*) (root डुदाज् दाने (*ḍudāj dāne*)): *luṅ* because of the connection with *māṅ*, second person singular; because of the connection with *māṅ* the augment *aṭ* does not occur; the verb-*nighāta* accent (the print has "ತಿಜಿಂತಸಿಘಾತ", as supplied).
 
 #### Ṛk 6
 
@@ -8608,7 +9110,7 @@ Agni, born for sacrifice, (a man) praising you, who are excellent, for (the sake
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 6, noted briefly)
 
-त्वावान् (*tvāvān*): the word *yuṣmad*; when the suffix *matup* comes, by आ सर्वनाम्नः (*ā sarvanāmnaḥ*) (पा. सू. ६-३-९१ (*pā. sū. 6-3-91*)) *ā* for the *d*; by प्रत्ययोत्तरपदयोश्च (*pratyayottarapadayośca*) (पा. सू. ८-३-३ (*pā. sū. 8-3-3*), as printed) the substitute *tvā* up to the *m*; lengthening; since *matup* is marked *p*, it is unaccented and the nominal accent remains; by दीर्घादट समानपादे (*dīrghādaṭa samānapāde*) *ru* for the *n*; by अतोटिनित्यम् (*atoṭinityam*) nasalisation of the preceding *ā*. यंसत् (*yaṃsat*) (root यम उपरमे (*yama uparame*)): *leṭ*, third person singular, *tip*; by इतश्च लोपः (*itaśca lopaḥ*) (पा. सू. ३-४-९७ (*pā. sū. 3-4-97*)) the final *i* is dropped; by लेटोडाट् (*leṭoḍāṭ*) (पा. सू. ३-४-९४ (*pā. sū. 3-4-94*)) the augment *aṭ*; by सिब्बहुलंलेटि (*sibbahulaṃleṭi*) (पा. सू. ३-१-३४ (*pā. sū. 3-1-34*)) *sip*; the root's *m* becomes *anusvāra* owing to *s*; the verb-*nighāta* accent. वरूथम् (*varūtham*) (root वृञ् वरणे (*vṛñ varaṇe*)): by जृ वृञ्भ्यामूथन् (*jṛ vṛñbhyāmūthan*) (उ. सू. २-१६३ (*u. sū. 2-163*)) the suffix *ūthan*; by सार्वधातुकार्थधातुकयोः (*sārvadhātukārthadhātukayoḥ*) guṇa of the root's *ṛ* with *r*; the suffix being marked *n*, by इत्त्यादिर्नित्यम् (*ittyādirnityam*) the first syllable is acute. रिरिक्षोः (*ririkṣoḥ*): रिरिक्षतीति रिरिक्षुः (*ririkṣatīti ririkṣuḥ*), root रिष हिंसायां (*riṣa hiṃsāyāṃ*); by धातोःकर्मणः समा— (*dhātoḥkarmaṇaḥ samā—*) (पा. सू ३-१-७ (*pā. sū 3-1-7*)) *san* in the sense of wishing; on account of *san* reduplication of the root; by सनाशंसभिक्षउः (*sanāśaṃsabhikṣauḥ*)
+त्वावान् (*tvāvān*): the word *yuṣmad*; when the suffix *matup* comes, by आ सर्वनाम्नः (*ā sarvanāmnaḥ*) (पा. सू. ६-३-९१ (*pā. sū. 6-3-91*)) *ā* for the *d*; by प्रत्ययोत्तरपदयोश्च (*pratyayottarapadayośca*) (पा. सू. ८-३-३ (*pā. sū. 8-3-3*)) the substitute *tvā* up to the *m*; lengthening; since *matup* is marked *p*, it is unaccented and the nominal accent remains; by दीर्घादट समानपादे (*dīrghādaṭa samānapāde*) *ru* for the *n*; by अतोटिनित्यम् (*atoṭinityam*) nasalisation of the preceding *ā*. यंसत् (*yaṃsat*) (root यम उपरमे (*yama uparame*)): *leṭ*, third person singular, *tip*; by इतश्च लोपः (*itaśca lopaḥ*) (पा. सू. ३-४-९७ (*pā. sū. 3-4-97*)) the final *i* is dropped; by लेटोडाट् (*leṭoḍāṭ*) (पा. सू. ३-४-९४ (*pā. sū. 3-4-94*)) the augment *aṭ*; by सिब्बहुलंलेटि (*sibbahulaṃleṭi*) (पा. सू. ३-१-३४ (*pā. sū. 3-1-34*)) *sip*; the root's *m* becomes *anusvāra* owing to *s*; the verb-*nighāta* accent. वरूथम् (*varūtham*) (root वृञ् वरणे (*vṛñ varaṇe*)): by जृ वृञ्भ्यामूथन् (*jṛ vṛñbhyāmūthan*) (उ. सू. २-१६३ (*u. sū. 2-163*)) the suffix *ūthan*; by सार्वधातुकार्थधातुकयोः (*sārvadhātukārthadhātukayoḥ*) guṇa of the root's *ṛ* with *r*; the suffix being marked *n*, by इत्त्यादिर्नित्यम् (*ittyādirnityam*) the first syllable is acute. रिरिक्षोः (*ririkṣoḥ*): रिरिक्षतीति रिरिक्षुः (*ririkṣatīti ririkṣuḥ*), root रिष हिंसायां (*riṣa hiṃsāyāṃ*); by धातोःकर्मणः समा— (*dhātoḥkarmaṇaḥ samā—*) (पा. सू ३-१-७ (*pā. sū 3-1-7*)) *san* in the sense of wishing; on account of *san* reduplication of the root; by सनाशंसभिक्षउः (*sanāśaṃsabhikṣauḥ*)
 
 ### Printed p. 292
 
@@ -8691,7 +9193,7 @@ For this word Yāska cited the verse
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 7, noted briefly)
 
-तान् + अग्ने (*tān + agne*): by दीर्घादटसमानपादे (*dīrghādaṭasamānapāde*) (पा सू. ८-३-९ (*pā sū. 8-3-9*)) *ru* for the *n*; by आतोटिनित्यम् (*ātoṭinityam*) (पा. सू. ८-३-३ (*pā. sū. 8-3-3*)) nasalisation of the preceding *ā*. वेषि (*veṣi*) (root वी कांत्यादिषु (*vī kāṃtyādiṣu*); "radiance" here means desire): *laṭ*, second person singular *sip*; by अदिप्रभृतिभ्यः (*adiprabhṛtibhyaḥ*) *luk* of *śap*; on account of *sip* guṇa of the *ī*; being at the beginning of the pāda the *nighāta* accent does not occur; since *sip* is unaccented the accent of the root remains. शास्य: (*śāsya:*) (root शासु अनुशिष्टौ (*śāsu anuśiṣṭau*)): by एतिस्तुशास्— (*etistuśās—*) (पा. सू. ३-१-१०९ (*pā. sū. 3-1-109*)) the suffix *kyap*; the *y* remains; being marked *p* it is unaccented and the accent of the root remains. भूः (*bhūḥ*) (root भू सत्तायां (*bhū sattāyāṃ*)): by छंदसिलुज्जलज्लिट: (*chaṃdasilujjalajliṭa:*) *luṅ* in the sense of *loṭ*; second person singular; in the Vedic manner the augment *aṭ* does not occur; the verb-*nighāta* accent. मर्मृजेन्यः (*marmṛjenyaḥ*) (root मृजू शुद्धौ (*mṛjū śuddhau*)): the suffix *ṣeṇyaṇ* after the intensive; on account of *yaj* reduplication of the root; the first syllable of the suffix is acute. उशिग्भिः (*uśigbhiḥ*) (root वश कांतौ (*vaśa kāṃtau*)): by वशःकित् (*vaśaḥkit*) (उ. सं. २-२२९ (*u. saṃ. 2-229*), as printed) the suffix *iji*; because it is marked *k*, by ग्रहिज्यावयि- (*grahijyāvayi-*) (पा. सू. ६-१-१६ (*pā. sū. 6-1-16*)) *samprasāraṇa* of the root's *v* to *u*; the preceding form replaces the following *a*; the word *uśij* results; instrumental plural; by the first-syllable acute of the suffix the *i* is acute. अक्रः (*akraḥ*) (root क्रमु पादविक्षेपे (*kramu pādavikṣepe*)): in the Vedic manner the suffix *ḍa*; because of the *ḍ*-marking the *ṭi* (*am*) is dropped; by the suffix accent the last syllable is acute.
+तान् + अग्ने (*tān + agne*): by दीर्घादटसमानपादे (*dīrghādaṭasamānapāde*) (पा सू. ८-३-९ (*pā sū. 8-3-9*)) *ru* for the *n*; by आतोटिनित्यम् (*ātoṭinityam*) (पा. सू. ८-३-३ (*pā. sū. 8-3-3*)) nasalisation of the preceding *ā*. वेषि (*veṣi*) (root वी कांत्यादिषु (*vī kāṃtyādiṣu*); "radiance" here means desire): *laṭ*, second person singular *sip*; by अदिप्रभृतिभ्यः (*adiprabhṛtibhyaḥ*) *luk* of *śap*; on account of *sip* guṇa of the *ī*; being at the beginning of the pāda the *nighāta* accent does not occur; since *sip* is unaccented the accent of the root remains. शास्य: (*śāsya:*) (root शासु अनुशिष्टौ (*śāsu anuśiṣṭau*)): by एतिस्तुशास्— (*etistuśās—*) (पा. सू. ३-१-१०९ (*pā. sū. 3-1-109*)) the suffix *kyap*; the *y* remains; being marked *p* it is unaccented and the accent of the root remains. भूः (*bhūḥ*) (root भू सत्तायां (*bhū sattāyāṃ*)): by छंदसिलुज्जलज्लिट: (*chaṃdasilujjalajliṭa:*) *luṅ* in the sense of *loṭ*; second person singular; in the Vedic manner the augment *aṭ* does not occur; the verb-*nighāta* accent. मर्मृजेन्यः (*marmṛjenyaḥ*) (root मृजू शुद्धौ (*mṛjū śuddhau*)): the suffix *ṣeṇyaṇ* after the intensive; on account of *yaj* reduplication of the root; the first syllable of the suffix is acute. उशिग्भिः (*uśigbhiḥ*) (root वश कांतौ (*vaśa kāṃtau*)): by वशःकित् (*vaśaḥkit*) (उ. सं. २-२२९ (*u. saṃ. 2-229*)) the suffix *iji*; because it is marked *k*, by ग्रहिज्यावयि- (*grahijyāvayi-*) (पा. सू. ६-१-१६ (*pā. sū. 6-1-16*)) *samprasāraṇa* of the root's *v* to *u*; the preceding form replaces the following *a*; the word *uśij* results; instrumental plural; by the first-syllable acute of the suffix the *i* is acute. अक्रः (*akraḥ*) (root क्रमु पादविक्षेपे (*kramu pādavikṣepe*)): in the Vedic manner the suffix *ḍa*; because of the *ḍ*-marking the *ṭi* (*am*) is dropped; by the suffix accent the last syllable is acute.
 
 #### Ṛk 8
 
@@ -8707,7 +9209,7 @@ For this word Yāska cited the verse
 
 ### Printed p. 295
 
-*Running head: [ಅ. ಅ.ವ ೫. ವ ೧೧] Ṛgveda-saṃhitā 295 (as supplied, as printed).*
+*Running head: [ಅ. ಅ.ವ ೫. ವ ೧೧] Ṛgveda-saṃhitā 295 (as supplied).*
 
 *[As supplied, a line reading । हदहातु । (*| hadahātu |*) with block marks stands where the Pada label belongs; standard label inserted.]*
 
@@ -8827,8 +9329,6 @@ in these and other ṛks the word is also an epithet of the sacrificer who offer
 
 अवोचाम (*avocāma*) (root ब्रूञ् व्यक्तायां वाचि (*brūñ vyaktāyāṃ vāci*)): in the Vedic manner *luṅ* in the present sense; by ब्रुवोवचिः (*bruvovaciḥ*) (पा. सू. २-४-५३ (*pā. sū. 2-4-53*)) the substitute *vac* for the root; by अस्यतिवक्तिख्या— (*asyativaktikhyā—*) (पा. सू. ३-१-८२ (*pā. sū. 3-1-82*)) the substitute *aṅ* for *cli*; when it follows, by वचउम् (*vacaum*) the augment *um*, with guṇa; being at the beginning of the pāda the *nighāta* accent does not occur; by the accent of the augment *aṭ* the first syllable is acute. मानस्य (*mānasya*) (root माज् माने (*māj māne*)): the suffix *ghañ*; being marked *ñ*, the first syllable is acute. In मानस्य सूनुः (*mānasya sūnuḥ*) the nominative has come in the sense of the locative by the statement सुपां सुपो भवंति (*supāṃ supo bhavaṃti*). सहसाने (*sahasāne*) (root षह मर्षणे (*ṣaha marṣaṇe*)): by धात्पादेः षः. सः (*dhātpādeḥ ṣaḥ. saḥ*) (पा. सू. ६-१-६४ (*pā. sū. 6-1-64*)) *s* for the initial; by ऋञ्चिवृधिमंदिसहिभ्यःकित् (*ṛñcivṛdhimaṃdisahibhyaḥkit*) (उ. सू. २-२६४ (*u. sū. 2-264*)) the suffix *asānac*; being marked *c*, by चितः (*citaḥ*) (पा. सू. ६-१-१६३ (*pā. sū. 6-1-163*)) the last syllable is acute; locative singular. सनेम (*sanema*) (root षण संभक्तौ (*ṣaṇa saṃbhaktau*)): as before *s* for the initial; *liṅ*, first person plural; by तिज्जतिजः (*tijjatijaḥ*) the *nighāta* accent.
 
-*(No colophon of Sūkta 189 is printed in the supplied text; the next lines begin the introduction to the following sūkta.)*
-
 ### Printed p. 299
 
 *Running head: [ಅ. ೨. ಅ ೫. ವ. ೧೧.] Ṛgveda-saṃhitā 299 (as supplied).*
@@ -8914,8 +9414,6 @@ He is called Brahmā (the priest called Brahmā) (१०-१४१-३ (*10-141-
 
 *Running head: [Aṣṭaka 2. Adhyāya 5. Varga 11] Ṛgveda-saṃhitā 303 (as supplied).*
 
-*(Continuation of the introduction to the sūkta whose deity is Bṛhaspati; the list of his qualities from p. 302.)*
-
 ...one who prolongs life (१०-१००-५ (*10-100-5*)); plants arose from him (१०-९७-१५ (*10-97-15*) and १९ (*19*)); tawny horses are said to be his vehicle (नि. २-२८ (*ni. 2-28*)). Hearing the distressed cry of Trita, thrown into a well by demons and calling the gods to his help, Bṛhaspati delivered him from that dangerous condition (१-१०५-१७ (*1-105-17*)); it is also said that Bṛhaspati, together with Indra, made the water that was covered in darkness flow again (२-२३-१८ ; १-५६-५ (*2-23-18 ; 1-56-5*)).
 
 Bṛhaspati by his own power broke the rock door of the well filled with honey; the gods drank that honey and sent rain abundantly (२-२४-३, ४ (*2-24-3, 4*)); when Bṛhaspati, with rays spitting fire, broke the strongholds of Vala, the herds of cows became visible; he drove the cows out as one breaks an egg; seeing the honey (water) covered by rock, he split it by his lion-roar alone and brought it out (१०-६८-४ रिंद ९ (*10-68-4 riṃda 9*)); Bṛhaspati brought the cows out of the rocks; he seized Vala's cows and took them in his power (१०-६८-५ (*10-68-5*)). Bṛhaspati is endowed with divinity (२-२३-२ (*2-23-2*)); he is one's own to all the gods (३-६२-४ ; ४-५०-६ (*3-62-4 ; 4-50-6*)) and has the most divinity among the gods; in the form of a god he gathers all the gods and all things into himself (२-२४-११ ; ८-६१-१८ (*2-24-11 ; 8-61-18*)); being capable, he keeps the two ends of the earth far apart (४-५०-१ (*4-50-1*)); the rising of the sun and moon one after the other is his imitable deed (१०-६८-१० (*10-68-10*)). In the Taittirīya-saṃhitā (the Yajurveda) the relation of Bṛhaspati to certain stars is stated: Bṛhaspati is the deity of the Puṣya asterism (तै. सं. ४-४ १०-१ (*tai. saṃ. 4-4 10-1*)); in the Purāṇas and elsewhere Bṛhaspati is described as Vācaspati and as the presiding deity of the planet Jupiter.
@@ -8971,8 +9469,6 @@ In this ṛk Agni is prayed to bring Indra with the Vasus, Rudra with the Maruts
 #### Sūkta 190
 
 नूर तॊंभत्तनॆय सूक्तवु. (*nūra tòṃbhattanèya sūktavu.*) — "the hundred-and-ninetieth sūkta."
-
-*[As supplied, Sāyaṇa's introduction to this sūkta has no label line; its lines are printed as plain lines and are given here as a block.]*
 
 **Sāyaṇa-bhāṣya** (introduction)
 
@@ -9077,7 +9573,7 @@ Bṛhaspati is of beautiful radiance and praiseworthy; the gods and mortals, lea
 
 **Printed English translation**
 
-Priests, augment by your hymns Brihaspati, who deserts not (his worshipper) ; the showerer (of benefits), the pleasant-tongued, the adorable ; of whom resplendent, gods and men, (the ministers) of the institutor of the sacrifice, emulous in sacred songs, proclaim (the praise) (as printed, without a final full stop)
+Priests, augment by your hymns Brihaspati, who deserts not (his worshipper) ; the showerer (of benefits), the pleasant-tongued, the adorable ; of whom resplendent, gods and men, (the ministers) of the institutor of the sacrifice, emulous in sacred songs, proclaim (the praise)
 
 *[As supplied, the label line of the Special Topics reads विशेषविवरगळु (*viśeṣavivaragaḷu*), run on after the printed English; standard label inserted.]*
 
@@ -9125,7 +9621,7 @@ On the sentence अथवा नवमानस्य (संबंधिनस�
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 1, noted briefly)
 
-अनर्वाणम् (*anarvāṇam*): by नञ्सुभ्याम् (*nañsubhyām*) (पा सू. ६-२-१७२ (*pā sū. 6-2-172*)) the last syllable of the final member is acute; accusative singular; since अर्वणस्त्रसावनञ्ः (*arvaṇastrasāvanañḥ*) (पा. सू. ६-४-१७२ (*pā. sū. 6-4-172*), as printed) prohibits, in *anañ*, the substitute *tṛ* as a final does not occur. मंद्रजिह्वम् (*maṃdrajihvam*): मंद्रा जिह्वा यस्य सः (*maṃdrā jihvā yasya saḥ*); by बहुव्रीहौप्रकृत्या— (*bahuvrīhauprakṛtyā—*) (पा. सू. ६-२-१ (*pā. sū. 6-2-1*)) the first member keeps its natural accent. वर्धयॆ (*vardhayè*) (the print): root वृधु वर्धने (*vṛdhu vardhane*); since the agency of the causer appears, by हेतुमतिच (*hetumatica*) (पा. सू. ३-१-२६ (*pā. sū. 3-1-26*)) *ṇic*; *loṭ* after the causative; second person singular; owing to the connection with a finite verb the *nighāta* accent. गाथान्या (*gāthānyā*) (the print): root णीञ् प्रापणे (*ṇīñ prāpaṇe*); by णोनः (*ṇonaḥ*) *n* for the initial; गाथाः नयंति इति गाथान्यः (*gāthāḥ nayaṃti iti gāthānyaḥ*); the suffix *kvip*; by the accent of the final member of the *kṛt* compound the *ī* is acute; when *jas* follows, the substitute *yaṇ*; since an unaccented ending follows the *yaṇ* that has come in the place of the acute, by उदात्तस्वरितयोर्यणः— (*udāttasvaritayoryaṇaḥ—*) (पा. सू. ८-२-४ (*pā. sū. 8-2-4*)) the svarita accent comes. आशृण्वंति (*āśṛṇvaṃti*) (root श्रु श्रवणे (*śru śravaṇe*)): *laṭ*, third person plural, the ending *jhi*; by झोंतः (*jhoṃtaḥ*) the substitute *anta* for it; by श्रुवः शृच (*śruvaḥ śṛca*) (पा. सू. ३-१-७४ (*pā. sū. 3-1-74*)) the substitute *śṛ* for the root; the stem-suffix *śnu*; *yaṇ*; being at the beginning of the pāda the *nighāta* accent does not occur; the suffix's first syllable is acute; by तिजिचोदात्तवति (*tijicodāttavati*) (पा सू. ८-१-७१ (*pā sū. 8-1-71*)) the preverb (*ā*) is unaccented. नवमानस्य (*navamānasya*) (root णि स्तुत् (*ṇi stut*), as printed): by शोनः (*śonaḥ*) *n* for the initial; the participle *śānac* for *laṭ*; by *vyatyaya* the agent suffix has come in the passive; the stem-suffix *śap*; by सार्वधातुकार्थ— (*sārvadhātukārtha—*)
+अनर्वाणम् (*anarvāṇam*): by नञ्सुभ्याम् (*nañsubhyām*) (पा सू. ६-२-१७२ (*pā sū. 6-2-172*)) the last syllable of the final member is acute; accusative singular; since अर्वणस्त्रसावनञ्ः (*arvaṇastrasāvanañḥ*) (पा. सू. ६-४-१७२ (*pā. sū. 6-4-172*)) prohibits, in *anañ*, the substitute *tṛ* as a final does not occur. मंद्रजिह्वम् (*maṃdrajihvam*): मंद्रा जिह्वा यस्य सः (*maṃdrā jihvā yasya saḥ*); by बहुव्रीहौप्रकृत्या— (*bahuvrīhauprakṛtyā—*) (पा. सू. ६-२-१ (*pā. sū. 6-2-1*)) the first member keeps its natural accent. वर्धयॆ (*vardhayè*) (the print): root वृधु वर्धने (*vṛdhu vardhane*); since the agency of the causer appears, by हेतुमतिच (*hetumatica*) (पा. सू. ३-१-२६ (*pā. sū. 3-1-26*)) *ṇic*; *loṭ* after the causative; second person singular; owing to the connection with a finite verb the *nighāta* accent. गाथान्या (*gāthānyā*) (the print): root णीञ् प्रापणे (*ṇīñ prāpaṇe*); by णोनः (*ṇonaḥ*) *n* for the initial; गाथाः नयंति इति गाथान्यः (*gāthāḥ nayaṃti iti gāthānyaḥ*); the suffix *kvip*; by the accent of the final member of the *kṛt* compound the *ī* is acute; when *jas* follows, the substitute *yaṇ*; since an unaccented ending follows the *yaṇ* that has come in the place of the acute, by उदात्तस्वरितयोर्यणः— (*udāttasvaritayoryaṇaḥ—*) (पा. सू. ८-२-४ (*pā. sū. 8-2-4*)) the svarita accent comes. आशृण्वंति (*āśṛṇvaṃti*) (root श्रु श्रवणे (*śru śravaṇe*)): *laṭ*, third person plural, the ending *jhi*; by झोंतः (*jhoṃtaḥ*) the substitute *anta* for it; by श्रुवः शृच (*śruvaḥ śṛca*) (पा. सू. ३-१-७४ (*pā. sū. 3-1-74*)) the substitute *śṛ* for the root; the stem-suffix *śnu*; *yaṇ*; being at the beginning of the pāda the *nighāta* accent does not occur; the suffix's first syllable is acute; by तिजिचोदात्तवति (*tijicodāttavati*) (पा सू. ८-१-७१ (*pā sū. 8-1-71*)) the preverb (*ā*) is unaccented. नवमानस्य (*navamānasya*) (root णि स्तुत् (*ṇi stut*)): by शोनः (*śonaḥ*) *n* for the initial; the participle *śānac* for *laṭ*; by *vyatyaya* the agent suffix has come in the passive; the stem-suffix *śap*; by सार्वधातुकार्थ— (*sārvadhātukārtha—*)
 
 ### Printed p. 310
 
@@ -9204,7 +9700,7 @@ In the animal sacrifice, when the *vapā* offering is made to Bṛhaspati, this 
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 2, noted briefly)
 
-ऋत्वियाः (*ṛtviyāḥ*): by छंदसि घस् (*chaṃdasi ghas*) (पा. सू. ५-१-१०६ (*pā. sū. 5-1-106*)) the suffix *ghas* for the word *ṛtu*; by आयनेयीनी — (*āyaneyīnī —*) (पा. सू. ७-१-२ (*pā. sū. 7-1-2*)) the substitute *iya*; by सितिच (*sitica*) (पा. सू. १-४-१६ (*pā. sū. 1-4-16*)) the *pada* designation, as an exception to the *bha* designation, because the suffix is marked *n*, so that by ओर्गुणः (*orguṇaḥ*) (पा. सू. ६-४-१४६ (*pā. sū. 6-4-146*)) guṇa of the *u* does not occur; *yaṇ*; the suffix's first syllable is acute. सचंते (*sacaṃte*) (root षच समवाये (*ṣaca samavāye*)): *s* for the initial; *laṭ*, third person plural; owing to the connection with a finite verb the *nighāta* accent. देवयताम् (*devayatām*): देवान् आत्मनः इच्छंतः देवयंतः तेषाम् (*devān ātmanaḥ icchaṃtaḥ devayaṃtaḥ teṣām*); by सुप आत्मनः क्यच् (*supa ātmanaḥ kyac*) the suffix *kyac*; *laṭ* after it with the participle substitute; genitive plural; since an ending beginning with a vowel follows the participle without *num*, by ततुरनुमो नद्यजादी (*taturanumo nadyajādī*) (पा. सू ६-१-१७३ (*pā. sū 6-1-173*)) it is acute. असर्जि (*asarji*) (root सृज विसर्गॆ (*sṛja visargè*)): *luṅ* in the passive, third person singular, suffix *ta*; by चिण् भावकर्मणोः (*ciṇ bhāvakarmaṇoḥ*) (पा. सू ३-१-६६ (*pā. sū 3-1-66*)) the substitute *ciṇ* for *cli*; on that basis guṇa of the root's penultimate; by चिणोलुक् (*ciṇoluk*) (पा. सू. ६-४-१०४ (*pā. sū. 6-4-104*)) *luk* of the suffix after *ciṇ*; the augment *aṭ*; by यद्वृत्तान्वितम् (*yadvṛttānvitam*) (पा. सू. ८-१-६६ (*pā. sū. 8-1-66*)) because of the connection with *yat* the *nighāta* is prohibited; by the accent of the augment *aṭ* the first syllable is acute. अञ्ज् : (*añj :*) (root अंजू व्यक्तिम्रक्षणकांतिगतिपु (*aṃjū vyaktimrakṣaṇakāṃtigatipu*), as printed): the suffix *ac* applying to all roots; being marked *n*, the first syllable is acute. वरांसि (*varāṃsi*) (root वृञ् वरणे (*vṛñ varaṇe*)): as before the suffix *asun*; on that basis by सार्वधातुका— (*sārvadhātukā—*) guṇa of the root's *ṛ*; accusative plural (the supplied text breaks off here, at the end of the window).
+ऋत्वियाः (*ṛtviyāḥ*): by छंदसि घस् (*chaṃdasi ghas*) (पा. सू. ५-१-१०६ (*pā. sū. 5-1-106*)) the suffix *ghas* for the word *ṛtu*; by आयनेयीनी — (*āyaneyīnī —*) (पा. सू. ७-१-२ (*pā. sū. 7-1-2*)) the substitute *iya*; by सितिच (*sitica*) (पा. सू. १-४-१६ (*pā. sū. 1-4-16*)) the *pada* designation, as an exception to the *bha* designation, because the suffix is marked *n*, so that by ओर्गुणः (*orguṇaḥ*) (पा. सू. ६-४-१४६ (*pā. sū. 6-4-146*)) guṇa of the *u* does not occur; *yaṇ*; the suffix's first syllable is acute. सचंते (*sacaṃte*) (root षच समवाये (*ṣaca samavāye*)): *s* for the initial; *laṭ*, third person plural; owing to the connection with a finite verb the *nighāta* accent. देवयताम् (*devayatām*): देवान् आत्मनः इच्छंतः देवयंतः तेषाम् (*devān ātmanaḥ icchaṃtaḥ devayaṃtaḥ teṣām*); by सुप आत्मनः क्यच् (*supa ātmanaḥ kyac*) the suffix *kyac*; *laṭ* after it with the participle substitute; genitive plural; since an ending beginning with a vowel follows the participle without *num*, by ततुरनुमो नद्यजादी (*taturanumo nadyajādī*) (पा. सू ६-१-१७३ (*pā. sū 6-1-173*)) it is acute. असर्जि (*asarji*) (root सृज विसर्गॆ (*sṛja visargè*)): *luṅ* in the passive, third person singular, suffix *ta*; by चिण् भावकर्मणोः (*ciṇ bhāvakarmaṇoḥ*) (पा. सू ३-१-६६ (*pā. sū 3-1-66*)) the substitute *ciṇ* for *cli*; on that basis guṇa of the root's penultimate; by चिणोलुक् (*ciṇoluk*) (पा. सू. ६-४-१०४ (*pā. sū. 6-4-104*)) *luk* of the suffix after *ciṇ*; the augment *aṭ*; by यद्वृत्तान्वितम् (*yadvṛttānvitam*) (पा. सू. ८-१-६६ (*pā. sū. 8-1-66*)) because of the connection with *yat* the *nighāta* is prohibited; by the accent of the augment *aṭ* the first syllable is acute. अञ्ज् : (*añj :*) (root अंजू व्यक्तिम्रक्षणकांतिगतिपु (*aṃjū vyaktimrakṣaṇakāṃtigatipu*)): the suffix *ac* applying to all roots; being marked *n*, the first syllable is acute. वरांसि (*varāṃsi*) (root वृञ् वरणे (*vṛñ varaṇe*)): as before the suffix *asun*; on that basis by सार्वधातुका— (*sārvadhātukā—*) guṇa of the root's *ṛ*; accusative plural (the supplied text breaks off here, at the end of the window).
 
 ### Printed p. 313
 
@@ -9307,7 +9803,7 @@ In these and other ṛks the word *bhīma* is used in the sense of terrible prow
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 3, noted briefly)
 
-नमसः (*namasaḥ*) (root णमु प्रह्वत्वे शब्दे च (*ṇamu prahvatve śabde ca*)): by नोनः (*nonaḥ*) *n* for the initial; the Uṇādi suffix *asun*; because it is marked *n*, the first syllable is acute; genitive singular. यंसत् (*yaṃsat*) (root यम उपरमे (*yama uparame*)): *leṭ*, third person singular; by सिब्बहुलं लेटि (*sibbahulaṃ leṭi*) (पा. सू. ३-१-३४ (*pā. sū. 3-1-34*), as printed) *sip*; by तिज्जतिजिः (*tijjatijiḥ*) (as printed) the *nighāta* accent. बाहू (*bāhū*): by *vyatyaya* the nominative dual has been substituted for the instrumental dual; by the suffix accent the last syllable is acute. अहन्यः (*ahanyaḥ*): अह्नि भवः (*ahni bhavaḥ*) (one who is in the day); the suffix *yat* in the sense of the state; because it is marked *t*, by तित्स्वरितम् (*titsvaritam*) (पा सू ६-१-१८५ (*pā sū 6-1-185*)) it takes the svarita accent (the supplied text breaks off here, at the end of the window).
+नमसः (*namasaḥ*) (root णमु प्रह्वत्वे शब्दे च (*ṇamu prahvatve śabde ca*)): by नोनः (*nonaḥ*) *n* for the initial; the Uṇādi suffix *asun*; because it is marked *n*, the first syllable is acute; genitive singular. यंसत् (*yaṃsat*) (root यम उपरमे (*yama uparame*)): *leṭ*, third person singular; by सिब्बहुलं लेटि (*sibbahulaṃ leṭi*) (पा. सू. ३-१-३४ (*pā. sū. 3-1-34*)) *sip*; by तिज्जतिजिः (*tijjatijiḥ*) the *nighāta* accent. बाहू (*bāhū*): by *vyatyaya* the nominative dual has been substituted for the instrumental dual; by the suffix accent the last syllable is acute. अहन्यः (*ahanyaḥ*): अह्नि भवः (*ahni bhavaḥ*) (one who is in the day); the suffix *yat* in the sense of the state; because it is marked *t*, by तित्स्वरितम् (*titsvaritam*) (पा सू ६-१-१८५ (*pā sū 6-1-185*)) it takes the svarita accent (the supplied text breaks off here, at the end of the window).
 
 ### Printed p. 316
 
@@ -9315,7 +9811,7 @@ In these and other ṛks the word *bhīma* is used in the sense of terrible prow
 
 *(Continuation of the Ṛk 3 grammar page of Sūkta 190, after the *ahanyaḥ* entry which ended the previous window.)*
 
-अस्ति (*asti*): because *yaḥ* precedes, by यद्वृत्तान्नित्यम् (*yadvṛttānnityam*) (पा. सू. ८-१-६६ (*pā. sū. 8-1-66*)) the *nighāta* accent is prohibited; because the suffix is marked *p*, the accent of the root remains. भीम: (*bhīma:*) (root इंभी भये (*iṃbhī bhaye*), as printed): by भियः सुग्वा (*bhiyaḥ sugvā*) (उ सू १-१४५ (*u sū 1-145*)) the suffix *mak*; by the suffix accent the last syllable is acute. Yāska has explained भीमः भिभ्यत्यस्मात् (*bhīmaḥ bhibhyatyasmāt*) (नि. १-२० (*ni. 1-20*)).
+अस्ति (*asti*): because *yaḥ* precedes, by यद्वृत्तान्नित्यम् (*yadvṛttānnityam*) (पा. सू. ८-१-६६ (*pā. sū. 8-1-66*)) the *nighāta* accent is prohibited; because the suffix is marked *p*, the accent of the root remains. भीम: (*bhīma:*) (root इंभी भये (*iṃbhī bhaye*)): by भियः सुग्वा (*bhiyaḥ sugvā*) (उ सू १-१४५ (*u sū 1-145*)) the suffix *mak*; by the suffix accent the last syllable is acute. Yāska has explained भीमः भिभ्यत्यस्मात् (*bhīmaḥ bhibhyatyasmāt*) (नि. १-२० (*ni. 1-20*)).
 
 #### Ṛk 4
 
@@ -9353,7 +9849,7 @@ In these and other ṛks the word *bhīma* is used in the sense of terrible prow
 
 ### Printed p. 317
 
-*Running head: [ಅ. ೨. ಅ. ೫. ವ. ೧೨ j] Ṛgveda-saṃhitā 317 (as supplied, as printed).*
+*Running head: [ಅ. ೨. ಅ. ೫. ವ. ೧೨ j] Ṛgveda-saṃhitā 317 (as supplied).*
 
 *[As supplied, a line reading प्रसिद्धवाद (*prasiddhavāda*) with a block mark stands where the Pratipadārtha label belongs; standard label inserted. The following lines carry block marks in the supplied text and are given as prose.]*
 
@@ -9426,7 +9922,7 @@ Here it is said that Bṛhaspati wears golden weapons.
 शिशीते नूनं परशुं स्वायसं येन वृश्चदेतशो ब्रह्मणस्पतिः ॥ (*śiśīte nūnaṃ paraśuṃ svāyasaṃ yena vṛścadetaśo brahmaṇaspatiḥ ‖*)
 (ऋ. सं. १०-५३-९) (*(ṛ. saṃ. 10-53-9)*)
 
-In this ṛk it is said that Bṛhaspati uses, for the slaying of enemies, the iron axe sharpened and handed over by तृष्टवु (*tṛṣṭavu*) (as printed; Tvaṣṭṛ).
+In this ṛk it is said that Bṛhaspati uses, for the slaying of enemies, the iron axe sharpened and handed over by तृष्टवु (*tṛṣṭavu*) (Tvaṣṭṛ).
 
 *[As supplied, the label line of the grammar page reads व्याकरणक्रिया (*vyākaraṇakriyā*), run on after the previous line; standard label inserted.]*
 
@@ -9481,7 +9977,7 @@ The page explains the forms of Ṛk 4: ईयते (*īyate*) (a root of motion
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-देव—पूज्यनाद ऎलै बृहस्पतिये (*deva—pūjyanāda èlai bṛhaspatiye*) (O revered Bṛhaspati). ये पापाः—याव पापिगळु (*ye pāpāḥ—yāva pāpigaḷu*) (the sinners who). पज्राः—हवि र्लक्षणान्नयुक्तरागि (*pajrāḥ—havi rlakṣaṇānnayuktarāgi*) (possessed of food in the form of oblations). भद्रं—कल्याणात्मकनाद (*bhadraṃ—kalyāṇātmakanāda*) (auspicious). त्वा—निन्नन्नु (*tvā—ninnannu*) (you). हॆच्चु प्रयोजनकारियागदॆ इरुव (*hèccu prayojanakāriyāgadè iruva*) (of little use) उस्रिकं—जीर्णवाद गोवॆंदु (*usrikaṃ—jīrṇavāda govèṃdu*) (as a worn-out cow). मन्यमानाः—तिळिदवरागि (*manyamānāḥ—tiḷidavarāgi*) (thinking). उपजीवंति— जीविसुत्तारॆयो (*upajīvaṃti— jīvisuttārèyo*) (live). दूढ्ये—दुष्टबुद्धियुळ्ळ आ पापिष्ठरिगॆ (*dūḍhye—duṣṭabuddhiyuḷḷa ā pāpiṣṭharigè*) (to those evil-minded sinners). वामं—कांक्षितवाद धनवन्नु (*vāmaṃ—kāṃkṣitavāda dhanavannu*) (the desired wealth). न अनु ददासि—अवरवर अनुकूलक्कॆ बेकागुवंतॆ कॊडुवुदे इल्ल (*na anu dadāsi—avaravara anukūlakkè bekāguvaṃtè kòḍuvude illa*) (you never give as suits each of them). बृहस्पते—ऎलै (*bṛhaspate—èlai*) (O; the entry is divided across the page boundary, as printed).
+देव—पूज्यनाद ऎलै बृहस्पतिये (*deva—pūjyanāda èlai bṛhaspatiye*) (O revered Bṛhaspati). ये पापाः—याव पापिगळु (*ye pāpāḥ—yāva pāpigaḷu*) (the sinners who). पज्राः—हवि र्लक्षणान्नयुक्तरागि (*pajrāḥ—havi rlakṣaṇānnayuktarāgi*) (possessed of food in the form of oblations). भद्रं—कल्याणात्मकनाद (*bhadraṃ—kalyāṇātmakanāda*) (auspicious). त्वा—निन्नन्नु (*tvā—ninnannu*) (you). हॆच्चु प्रयोजनकारियागदॆ इरुव (*hèccu prayojanakāriyāgadè iruva*) (of little use) उस्रिकं—जीर्णवाद गोवॆंदु (*usrikaṃ—jīrṇavāda govèṃdu*) (as a worn-out cow). मन्यमानाः—तिळिदवरागि (*manyamānāḥ—tiḷidavarāgi*) (thinking). उपजीवंति— जीविसुत्तारॆयो (*upajīvaṃti— jīvisuttārèyo*) (live). दूढ्ये—दुष्टबुद्धियुळ्ळ आ पापिष्ठरिगॆ (*dūḍhye—duṣṭabuddhiyuḷḷa ā pāpiṣṭharigè*) (to those evil-minded sinners). वामं—कांक्षितवाद धनवन्नु (*vāmaṃ—kāṃkṣitavāda dhanavannu*) (the desired wealth). न अनु ददासि—अवरवर अनुकूलक्कॆ बेकागुवंतॆ कॊडुवुदे इल्ल (*na anu dadāsi—avaravara anukūlakkè bekāguvaṃtè kòḍuvude illa*) (you never give as suits each of them). बृहस्पते—ऎलै (*bṛhaspate—èlai*) (O; the entry is divided across the page boundary).
 
 ### Printed p. 321
 
@@ -9523,17 +10019,17 @@ In this ṛk it is described that Bṛhaspati gives nothing to those who do not 
 
 पज्रा: (*pajrā:*) — Sāyaṇa has given two kinds of meaning for this word: हविर्लक्षणान्नवंतः (*havirlakṣaṇānnavaṃtaḥ*) (those who have food in the form of oblations), or पापेन जीर्णा वा नराः (*pāpena jīrṇā vā narāḥ*) (men worn out by sin, that is, sinful men).
 
-बृहस्पते—चयस इप्पियारुं (*bṛhaspate—cayasa ippiyāruṃ*) (as printed): for these words Yāska says बृहस्पते यच्चातयसि देवपीयुं पीयतिर्हिंसाकर्म (*bṛhaspate yaccātayasi devapīyuṃ pīyatirhiṃsākarma*) (नि. ४-२५ (*ni. 4-25*)), that is, the word *piyāru* is formed from the root *pīyati*, which means an act of harming. So the word means one who harms, that is, a harmer of the gods, one who does not worship the gods and desires only his own enjoyment. Such a harmer of the gods, they have explained, you, Bṛhaspati, destroy.
+बृहस्पते—चयस इप्पियारुं (*bṛhaspate—cayasa ippiyāruṃ*): for these words Yāska says बृहस्पते यच्चातयसि देवपीयुं पीयतिर्हिंसाकर्म (*bṛhaspate yaccātayasi devapīyuṃ pīyatirhiṃsākarma*) (नि. ४-२५ (*ni. 4-25*)), that is, the word *piyāru* is formed from the root *pīyati*, which means an act of harming. So the word means one who harms, that is, a harmer of the gods, one who does not worship the gods and desires only his own enjoyment. Such a harmer of the gods, they have explained, you, Bṛhaspati, destroy.
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 5, noted briefly)
 
-The page explains: उस्रिकम् (*usrikam*) (from *usriyā*, with the suffix *ka* in the sense of contempt, a syllable is elided and the acute goes to the end by *vyatyaya*); मन्यमानाः (*manyamānāḥ*) (root *man*, *śānac* for the present, *śyan*; initial acute by the rule इत्यादिर्नित्यम् (*ityādirnityam*)); पापाः (*pāpāḥ*) (पापं येषामस्ति इति पापाः (*pāpaṃ yeṣāmasti iti pāpāḥ*), the suffix *āc* in the possessive sense by आर्शआदिभ्योआच् (*ārśaādibhyoāc*), elision of the preceding *a* by यस्येति च (*yasyeti ca*), final acute by चितः (*citaḥ*) (पा. सू. ६१-१६३ (*pā. sū. 61-163*), as printed)); उपजीवंति (*upajīvaṃti*) (root *jīv*, present third person plural; no *nighāta* because of the connection with *yad*; the prefix is unaccented by the rule तिजिचोदा- त्तम् (*tijicodā- ttam*) (पा. सू. ८-१-७१ (*pā. sū. 8-1-71*))); दूढ्ये (*dūḍhye*) (from दुर्धियः (*durdhiyaḥ*), with the suffix *kvip* by the rule क्विप् च (*kvip ca*), *samprasāraṇa*, the form being accepted through the *pṛṣodarādi* group, and the locative put for the dative by *vyatyaya*).
+The page explains: उस्रिकम् (*usrikam*) (from *usriyā*, with the suffix *ka* in the sense of contempt, a syllable is elided and the acute goes to the end by *vyatyaya*); मन्यमानाः (*manyamānāḥ*) (root *man*, *śānac* for the present, *śyan*; initial acute by the rule इत्यादिर्नित्यम् (*ityādirnityam*)); पापाः (*pāpāḥ*) (पापं येषामस्ति इति पापाः (*pāpaṃ yeṣāmasti iti pāpāḥ*), the suffix *āc* in the possessive sense by आर्शआदिभ्योआच् (*ārśaādibhyoāc*), elision of the preceding *a* by यस्येति च (*yasyeti ca*), final acute by चितः (*citaḥ*) (पा. सू. ६१-१६३ (*pā. sū. 61-163*))); उपजीवंति (*upajīvaṃti*) (root *jīv*, present third person plural; no *nighāta* because of the connection with *yad*; the prefix is unaccented by the rule तिजिचोदा- त्तम् (*tijicodā- ttam*) (पा. सू. ८-१-७१ (*pā. sū. 8-1-71*))); दूढ्ये (*dūḍhye*) (from दुर्धियः (*durdhiyaḥ*), with the suffix *kvip* by the rule क्विप् च (*kvip ca*), *samprasāraṇa*, the form being accepted through the *pṛṣodarādi* group, and the locative put for the dative by *vyatyaya*).
 
 ### Printed p. 323
 
-*Running head (as supplied): [अ. व अ. ५ व. १३] ऋग्वेदसंहिता 323 (*[a. va a. 5 va. 13] ṛgvedasaṃhitā 323*) (as printed).*
+*Running head (as supplied): [अ. व अ. ५ व. १३] ऋग्वेदसंहिता 323 (*[a. va a. 5 va. 13] ṛgvedasaṃhitā 323*).*
 
-(The grammar page of Ṛk 5 continues.) चयसे (*cayase*) (root *caya*, present second person singular; no *nighāta* because of the connection with *it*); पियारुं (*piyāruṃ*) (root *pīj*, as printed; since roots have many meanings it is used here in the sense of harming; the desired form is obtained through an Uṇādi suffix marked *n*).
+(The grammar page of Ṛk 5 continues.) चयसे (*cayase*) (root *caya*, present second person singular; no *nighāta* because of the connection with *it*); पियारुं (*piyāruṃ*) (root *pīj*; since roots have many meanings it is used here in the sense of harming; the desired form is obtained through an Uṇādi suffix marked *n*).
 
 *[A figure line of the supplied text, figure line of the supplied text: vol14/html/figures_p1/fig_1_1_line3874.jpg, viewed as an image (*figure line of the supplied text: vol14/html/figures_p1/fig_1_1_line3874.jpg, viewed as an image*), was viewed; it repeats the Saṃhitā and Pada of Ṛk 6. The Saṃhitā agrees with the machine text. Two words of the Pada differ in the image (split forms with accent signs) and are marked with a query, left as supplied.]*
 
@@ -9611,7 +10107,7 @@ The matter stated in this ṛk is not clear or is troublesome. Even so, the bhā
 
 अनर्वाणः (*anarvāṇaḥ*): the bhāṣyakāra has given the meaning अपापाः (*apāpāḥ*), those free from sin, but has not explained how this meaning fits the word. Yāska says in the Nirukta: अनर्वा प्रत्यृतोऽन्यस्मिन् (*anarvā pratyṛto 'nyasmin*) (नि ६-२३ (*ni 6-23*)), and यः अन्यस्मिन् न आश्रितो भवति स्वप्रधान एव सः अनर्वा इत्युच्यते (*yaḥ anyasmin na āśrito bhavati svapradhāna eva saḥ anarvā ityucyate*): the man who does not take shelter in others but is himself chief, that is, independent, is called *anarvā*. Therefore, by the view of the Nirukta authors, *anarvāṇaḥ* (nominative plural) means independent men, those not under another.
 
-अपीवृताः (*apīvṛtāḥ*), अपोर्णुवंतः (*aporṇuvaṃtaḥ*): for these words Sāyaṇa has given in order the explanation अज्ञानेनावृताः अपगतावरण- वंतः (*ajñānenāvṛtāḥ apagatāvaraṇa- vaṃtaḥ*); that is, *apīvṛtāḥ* means those covered by ignorance, blind with ignorance, without understanding; *apōrṇuvantaḥ* means those who have turned away from the covering of ignorance, the free from ignorance, the knowers. Whether these two views are the right meanings of these words remains in doubt. The bhāṣyakāra too, unable to explain the meaning of these words properly, has given another kind of meaning also: यद्वा । अनर्वाणस्त्वामप्राप्नुवंतो येऽस्मद्विरो- धिनो नोऽस्मानभि चक्षते अभिवदंति निंदंति तेऽपीवृता आच्छादिता रक्षिता अप्यपो- र्णुवंतोऽपगतरक्षणा भवंति (*yadvā | anarvāṇastvāmaprāpnuvaṃto ye 'smadviro- dhino no 'smānabhi cakṣate abhivadaṃti niṃdaṃti te 'pīvṛtā ācchāditā rakṣitā apyapo- rṇuvaṃto 'pagatarakṣaṇā bhavaṃti*). That is: those men, our opponents, who without taking shelter in you revile us, even if they have their own protection, may that protection not reach them; so they have said. This meaning too is not very reasonable. In both these kinds of meaning there is room for doubt (the sentence continues on the next page; the word is printed संशयक्कॆ (*saṃśayakkè*) at the end of this page and वकाशविद्दे इदॆ (*vakāśavidde idè*) at the start of the next, as printed).
+अपीवृताः (*apīvṛtāḥ*), अपोर्णुवंतः (*aporṇuvaṃtaḥ*): for these words Sāyaṇa has given in order the explanation अज्ञानेनावृताः अपगतावरण- वंतः (*ajñānenāvṛtāḥ apagatāvaraṇa- vaṃtaḥ*); that is, *apīvṛtāḥ* means those covered by ignorance, blind with ignorance, without understanding; *apōrṇuvantaḥ* means those who have turned away from the covering of ignorance, the free from ignorance, the knowers. Whether these two views are the right meanings of these words remains in doubt. The bhāṣyakāra too, unable to explain the meaning of these words properly, has given another kind of meaning also: यद्वा । अनर्वाणस्त्वामप्राप्नुवंतो येऽस्मद्विरो- धिनो नोऽस्मानभि चक्षते अभिवदंति निंदंति तेऽपीवृता आच्छादिता रक्षिता अप्यपो- र्णुवंतोऽपगतरक्षणा भवंति (*yadvā | anarvāṇastvāmaprāpnuvaṃto ye 'smadviro- dhino no 'smānabhi cakṣate abhivadaṃti niṃdaṃti te 'pīvṛtā ācchāditā rakṣitā apyapo- rṇuvaṃto 'pagatarakṣaṇā bhavaṃti*). That is: those men, our opponents, who without taking shelter in you revile us, even if they have their own protection, may that protection not reach them; so they have said. This meaning too is not very reasonable. In both these kinds of meaning there is room for doubt (the sentence continues on the next page; the word is printed संशयक्कॆ (*saṃśayakkè*) at the end of this page and वकाशविद्दे इदॆ (*vakāśavidde idè*) at the start of the next).
 
 ### Printed p. 326
 
@@ -9621,7 +10117,7 @@ For how? A man covered by ignorance giving counsel to another does not seem righ
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 6, noted briefly)
 
-The page explains: सुप्रैतु: (*supraitu:*) (root *iṇ* of motion, suffix *tṛn* in the agent sense, *vṛddhi* after the prefix by the rule एत्येधत्र्योष्टु (*etyedhatryoṣṭu*), as printed; genitive singular); सुयवसः (*suyavasaḥ*) (because it is read in the *kratvādi* group, an acute on the first syllable of the second member by क्रत्वादयश्च (*kratvādayaśca*) (पा. सू. ६-२-११८ (*pā. sū. 6-2-118*))); अनर्वाणः (*anarvāṇaḥ*) (a possessive compound with *nañ*; the final *tṛ* does not arise because of the prohibition in अर्वणस्तृसावनञ् (*arvaṇastṛsāvanañ*); the acute on the end of the second member by नञ् सु- भ्याम् (*nañ su- bhyām*) (पा. सू ६-२-१७२ (*pā. sū 6-2-172*))); चक्षते (*cakṣate*) (root चक्षिज् व्यक्तायां वाचि (*cakṣij vyaktāyāṃ vāci*), middle voice, *at* substituted by आत्मनेपदेष्वनतः (*ātmanepadeṣvanataḥ*); no *nighāta* because of the connection with *yat*; acute on the root); अपीवृताः (*apīvṛtāḥ*) (आपि (*āpi*) as printed, is a prefix; root *vṛ*, suffix *kta*; lengthening of the first member by निपातस्य च (*nipātasya ca*) (पा. सू. ६-३-१३९ (*pā. sū. 6-3-139*)); the *gati* status by गतिरनंतरः (*gatiranaṃtaraḥ*) (पा. सू. ६-२-४९ (*pā. sū. 6-2-49*)) gives *apī* its own accent); अस्थु? (*asthu?*) (printed with a question mark; root ष्ठा गतिनिवृत्तौ (*ṣṭhā gatinivṛttau*); *luṅ* in the sense of the present in the Veda; *luk* of *sic* by गातिस्थाघ्रुपा (*gātisthāghrupā*) (पा. सू. २-४-७७ (*pā. sū. 2-4-77*)); the substitute *us* by आतः (*ātaḥ*) (पा सू. ३-४-४१० (*pā sū. 3-4-410*), as printed); *nighāta* because it follows a verb form, printed अतिजंत (*atijaṃta*)).
+The page explains: सुप्रैतु: (*supraitu:*) (root *iṇ* of motion, suffix *tṛn* in the agent sense, *vṛddhi* after the prefix by the rule एत्येधत्र्योष्टु (*etyedhatryoṣṭu*); genitive singular); सुयवसः (*suyavasaḥ*) (because it is read in the *kratvādi* group, an acute on the first syllable of the second member by क्रत्वादयश्च (*kratvādayaśca*) (पा. सू. ६-२-११८ (*pā. sū. 6-2-118*))); अनर्वाणः (*anarvāṇaḥ*) (a possessive compound with *nañ*; the final *tṛ* does not arise because of the prohibition in अर्वणस्तृसावनञ् (*arvaṇastṛsāvanañ*); the acute on the end of the second member by नञ् सु- भ्याम् (*nañ su- bhyām*) (पा. सू ६-२-१७२ (*pā. sū 6-2-172*))); चक्षते (*cakṣate*) (root चक्षिज् व्यक्तायां वाचि (*cakṣij vyaktāyāṃ vāci*), middle voice, *at* substituted by आत्मनेपदेष्वनतः (*ātmanepadeṣvanataḥ*); no *nighāta* because of the connection with *yat*; acute on the root); अपीवृताः (*apīvṛtāḥ*) (आपि (*āpi*) as printed, is a prefix; root *vṛ*, suffix *kta*; lengthening of the first member by निपातस्य च (*nipātasya ca*) (पा. सू. ६-३-१३९ (*pā. sū. 6-3-139*)); the *gati* status by गतिरनंतरः (*gatiranaṃtaraḥ*) (पा. सू. ६-२-४९ (*pā. sū. 6-2-49*)) gives *apī* its own accent); अस्थु? (*asthu?*) (printed with a question mark; root ष्ठा गतिनिवृत्तौ (*ṣṭhā gatinivṛttau*); *luṅ* in the sense of the present in the Veda; *luk* of *sic* by गातिस्थाघ्रुपा (*gātisthāghrupā*) (पा. सू. २-४-७७ (*pā. sū. 2-4-77*)); the substitute *us* by आतः (*ātaḥ*) (पा सू. ३-४-४१० (*pā sū. 3-4-410*)); *nighāta* because it follows a verb form, printed अतिजंत (*atijaṃta*)).
 
 *[As supplied, the label line reads संशयापाति (*saṃśayāpāti*), in place of the Saṃhitā label; standard label inserted.]*
 
@@ -9638,8 +10134,6 @@ The page explains: सुप्रैतु: (*supraitu:*) (root *iṇ* of motio
 ### Printed p. 327
 
 *Running head (as supplied): [अ. २. अ. ५. व. १३.] ऋग्वेदसंहिता 327 (*[a. 2. a. 5. va. 13.] ṛgvedasaṃhitā 327*).*
-
-*(The Saṃhitā of Ṛk 7 continues from the previous page; the verse numeral is printed at its end.)*
 
 > स विद्वा उभयं चष्टे अंतर्बृहस्पतिस्तर आपश्च गृध्रः ॥ ७ ॥
 
@@ -9683,15 +10177,11 @@ As men surround their masters, and as rivers flowing between two banks flow towa
 
 *Running head (as supplied): [328 सायणभाष्यसहिता [ मं. १. अ. २४. सू. १९०] (*[328 sāyaṇabhāṣyasahitā [ maṃ. 1. a. 24. sū. 190]*).*
 
-*(Continuation of the Bhāvārtha of Ṛk 7 of Sūkta 190, from the end of the previous page.)*
-
 ...being wise and desiring water, standing in the middle, meditates on the manner of crossing the want of water and on the water, and brings about the increase of water.
 
 **Printed English translation**
 
 To whom praises (necessarily) proceed, as men (assemble round a master); as rivers, rolling between their banks, flow to the ocean: that wise Brihaspati, greedy (after rain), and stationary in the midst, contemplates both (the ferry and the water),
-
-*[The printed English reads "contem- plates" with a hyphen and space inside one line of the supplied text; joined as "contemplates". The printed English ends with a comma, as supplied.]*
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 7)**
 
@@ -9727,7 +10217,7 @@ In the present ṛk, in समुद्रं न स्रवतः रोध�
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 7, noted briefly)
 
-The page explains: अवनयः (*avanayaḥ*) (root *av*; the suffix *ani* by the rule आर्तिसृधृध (*ārtisṛdhṛdha*) (उ. सू. २-२५९ (*u. sū. 2-259*)); nominative plural; acute on the suffix); यंति (*yaṃti*) (root *iṇ*; present third person plural; prohibition of *nighāta* by यद्वृत्तान्वित्यम् (*yadvṛttānvityam*), as printed); स्रवतः (*sravataḥ*) (root सु गतौ (*su gatau*); by the vārttika सर्वप्रातिपदिकेभ्यः क्विब्वा वक्तव्यः (*sarvaprātipadikebhyaḥ kvibvā vaktavyaḥ*) the suffix *kvip* is added when the action is intended, and the word *sravat* results; acute on the end by the root accent; nominative plural).
+The page explains: अवनयः (*avanayaḥ*) (root *av*; the suffix *ani* by the rule आर्तिसृधृध (*ārtisṛdhṛdha*) (उ. सू. २-२५९ (*u. sū. 2-259*)); nominative plural; acute on the suffix); यंति (*yaṃti*) (root *iṇ*; present third person plural; prohibition of *nighāta* by यद्वृत्तान्वित्यम् (*yadvṛttānvityam*)); स्रवतः (*sravataḥ*) (root सु गतौ (*su gatau*); by the vārttika सर्वप्रातिपदिकेभ्यः क्विब्वा वक्तव्यः (*sarvaprātipadikebhyaḥ kvibvā vaktavyaḥ*) the suffix *kvip* is added when the action is intended, and the word *sravat* results; acute on the end by the root accent; nominative plural).
 
 ### Printed p. 330
 
@@ -9788,7 +10278,7 @@ In this ṛk the sage, concluding the sūkta, prays to Bṛhaspati for the incre
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 8, noted briefly; the supplied text ends within this page)
 
-एवा (*evā*): lengthening in the Saṃhitā by the rule निपातस्यच (*nipātasyaca*) (पा. सू. ६-३-१३६ (*pā. sū. 6-3-136*)); तुविजातः (*tuvijātaḥ*) (बूहनामुपकारकतया तत्संबंधित्वेन जातः तुविजातः (*būhanāmupakārakatayā tatsaṃbaṃdhitvena jātaḥ tuvijātaḥ*), as printed; a genitive *tatpuruṣa* compound; the acute on the end by the rule षष्ठीतत्पुरुष समासः समासस्य (*ṣaṣṭhītatpuruṣa samāsaḥ samāsasya*)).
+एवा (*evā*): lengthening in the Saṃhitā by the rule निपातस्यच (*nipātasyaca*) (पा. सू. ६-३-१३६ (*pā. sū. 6-3-136*)); तुविजातः (*tuvijātaḥ*) (बूहनामुपकारकतया तत्संबंधित्वेन जातः तुविजातः (*būhanāmupakārakatayā tatsaṃbaṃdhitvena jātaḥ tuvijātaḥ*); a genitive *tatpuruṣa* compound; the acute on the end by the rule षष्ठीतत्पुरुष समासः समासस्य (*ṣaṣṭhītatpuruṣa samāsaḥ samāsasya*)).
 
 ### Printed p. 332
 
@@ -9796,15 +10286,11 @@ In this ṛk the sage, concluding the sūkta, prays to Bṛhaspati for the incre
 
 *(Continuation of the grammar page of Ṛk 8 of Sūkta 190, after the *tuvijātaḥ* entry.)*
 
-धायि (*dhāyi*) (डुधाञ् धारणपोषणयोः (*ḍudhāñ dhāraṇapoṣaṇayoḥ*), the root, in the passive; *luṅ* in the present sense in the Veda; third person singular; by the rule बहुलं छंदसि (*bahulaṃ chaṃdasi*) (पा. सू. ६-४-७५ (*pā. sū. 6-4-75*)) the augment *aṭ* does not occur; the verbal *nighāta* accent arises, the print giving तिजिंतनिघात्वर (*tijiṃtanighātvara*), as printed); धातु (*dhātu*) (the same root; *loṭ*, third person singular; the suffix printed जप् प्रत्यय (*jap pratyaya*); *u* substituted for *i* by the rule एरुः (*eruḥ*); in the Veda the *śnu*-type vikaraṇa, printed श्लविकरण (*ślavikaraṇa*), does not occur, so the root takes no reduplication; because it stands after a verb form, printed अतिजंत (*atijaṃta*), the *nighāta* accent arises).
-
-*(No colophon of Sūkta 190 is printed in the supplied text; the next line begins the following sūkta.)*
+धायि (*dhāyi*) (डुधाञ् धारणपोषणयोः (*ḍudhāñ dhāraṇapoṣaṇayoḥ*), the root, in the passive; *luṅ* in the present sense in the Veda; third person singular; by the rule बहुलं छंदसि (*bahulaṃ chaṃdasi*) (पा. सू. ६-४-७५ (*pā. sū. 6-4-75*)) the augment *aṭ* does not occur; the verbal *nighāta* accent arises, the print giving तिजिंतनिघात्वर (*tijiṃtanighātvara*)); धातु (*dhātu*) (the same root; *loṭ*, third person singular; the suffix printed जप् प्रत्यय (*jap pratyaya*); *u* substituted for *i* by the rule एरुः (*eruḥ*); in the Veda the *śnu*-type vikaraṇa, printed श्लविकरण (*ślavikaraṇa*), does not occur, so the root takes no reduplication; because it stands after a verb form, printed अतिजंत (*atijaṃta*), the *nighāta* accent arises).
 
 #### Sūkta 191
 
 नूर तॊंभत्तॊंदनॆय सूक्तवु. (*nūra tòṃbhattòṃdanèya sūktavu.*) — "the hundred and ninety-first sūkta."
-
-*[As supplied, no label line is printed before Sāyaṇa's introduction; the following lines are the introduction to Sūkta 191, printed as plain lines, and are given here as a block; standard label inserted.]*
 
 **Sāyaṇa-bhāṣya** (introduction)
 
@@ -9822,7 +10308,7 @@ In this ṛk the sage, concluding the sūkta, prays to Bṛhaspati for the incre
 
 *Gist:* A sūkta of sixteen ṛks by Agastya to the deities water, grass and sun; a poison-curing hymn, with metres per the Anukramaṇikā; Śaunaka's use is given.
 
-**Anuvāda (Kannada)** of Sāyaṇa's introduction to Sūkta 191. This sūkta beginning कंकतो न (*kaṃkato na*) is the twelfth sūkta in the twenty-fourth anuvāka. It has sixteen ṛks. Agastya is the seer of this sūkta. The deities are the अष्टृणसूर्यरु (*aṣṭṛṇasūryaru*) (water, grass, sun), the metre is *triṣṭubh*. The three ṛks beginning सूर्ये विषं (*sūrye viṣaṃ*) (the tenth, eleventh and twelfth ṛks) are of the metre called महाबृहती छंदस्कवु (*mahābṛhatī chaṃdaskavu*) (as printed). In the Anukramaṇikā it is said that in a ṛk of this metre the first two pādas have eight syllables each, the third pāda seven, the fourth six, the fifth ten and the sixth nine (अनु. १०-३ (*anu. 10-3*)). The thirteenth ṛk, beginning नवानां (*navānāṃ*), is of the metre महाबृहती छंद स्ववु (*mahābṛhatī chaṃda svavu*) (as printed); in a ṛk of this metre there are four pādas of eight syllables and one pāda of twelve syllables, as stated in the Anukramaṇikā
+**Anuvāda (Kannada)** of Sāyaṇa's introduction to Sūkta 191. This sūkta beginning कंकतो न (*kaṃkato na*) is the twelfth sūkta in the twenty-fourth anuvāka. It has sixteen ṛks. Agastya is the seer of this sūkta. The deities are the अष्टृणसूर्यरु (*aṣṭṛṇasūryaru*) (water, grass, sun), the metre is *triṣṭubh*. The three ṛks beginning सूर्ये विषं (*sūrye viṣaṃ*) (the tenth, eleventh and twelfth ṛks) are of the metre called महाबृहती छंदस्कवु (*mahābṛhatī chaṃdaskavu*). In the Anukramaṇikā it is said that in a ṛk of this metre the first two pādas have eight syllables each, the third pāda seven, the fourth six, the fifth ten and the sixth nine (अनु. १०-३ (*anu. 10-3*)). The thirteenth ṛk, beginning नवानां (*navānāṃ*), is of the metre महाबृहती छंद स्ववु (*mahābṛhatī chaṃda svavu*); in a ṛk of this metre there are four pādas of eight syllables and one pāda of twelve syllables, as stated in the Anukramaṇikā
 
 ### Printed p. 333
 
@@ -9939,7 +10425,7 @@ In this ṛk two kinds of snakes are indicated: two kinds, snakes with little po
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 1, noted briefly)
 
-The page explains: कंकत: (*kaṃkata:*) (the root तक गत् (*taka gat*); the desired form is obtained by transposition of letters; the initial acute arises from the same transposition); सतीनकंकतः (*satīnakaṃkataḥ*) (by the rule तत्पुरुषे (*tatpuruṣe*) (पा. सू. ६-२-२ (*pā. sū. 6-2-2*)) the accent of the first member remains; the word *satīna* has the acute on the end by the accent of the nominal stem); अदृष्टाः (*adṛṣṭāḥ*) (by the rule न दृष्टाः परादिश्चंदसि बहुलम् (*na dṛṣṭāḥ parādiścaṃdasi bahulam*) (पा. सू. ६ २-१९९ (*pā. sū. 6 2-199*), as printed) the acute on the first syllable of the second member); अलिप्सत (*alipsata*) (root लिप उपदेहे (*lipa upadehe*), as printed, of the *tudādi* class; *luṅ* in the present sense in the Veda; *at* substituted for the third person plural; the augment *āṭ*; because it follows a verb form, printed अतिजंत (*atijaṃta*), the *nighāta* accent arises).
+The page explains: कंकत: (*kaṃkata:*) (the root तक गत् (*taka gat*); the desired form is obtained by transposition of letters; the initial acute arises from the same transposition); सतीनकंकतः (*satīnakaṃkataḥ*) (by the rule तत्पुरुषे (*tatpuruṣe*) (पा. सू. ६-२-२ (*pā. sū. 6-2-2*)) the accent of the first member remains; the word *satīna* has the acute on the end by the accent of the nominal stem); अदृष्टाः (*adṛṣṭāḥ*) (by the rule न दृष्टाः परादिश्चंदसि बहुलम् (*na dṛṣṭāḥ parādiścaṃdasi bahulam*) (पा. सू. ६ २-१९९ (*pā. sū. 6 2-199*)) the acute on the first syllable of the second member); अलिप्सत (*alipsata*) (root लिप उपदेहे (*lipa upadehe*), as printed, of the *tudādi* class; *luṅ* in the present sense in the Veda; *at* substituted for the third person plural; the augment *āṭ*; because it follows a verb form, printed अतिजंत (*atijaṃta*), the *nighāta* accent arises).
 
 ### Printed p. 337
 
@@ -9991,17 +10477,15 @@ The herb, just as it comes near the one bitten by poison, destroys some poison-b
 
 (The antidote), coming (to the bitten person), destroys the nnseen (venomons creatures); departing, (it destroys them) ; deprived (of substance), it destroys them (by its odour); being ground, it pulverises them-
 
-*[The supplied text of the printed English reads "nnseen" and "venomons", apparent misreadings of the print; kept as supplied. The printed English ends with a hyphen, as supplied.]*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 2)**
 
 In this ṛk the nature of herbs that can destroy or remove poison is described.
 
 अदृष्टान् हंति आयती (*adṛṣṭān haṃti āyatī*): the poison-removing herb, even as it comes, kills the poisonous creatures hidden so as not to be seen by the eye; that is, by the power of the herb the poisonous creatures are destroyed at once.
 
-अथो हंति परायती—परागच्छंती सम्मार्जनसमयेऽर्वाक्षप्रवृत्ता हंति (*atho haṃti parāyatī—parāgacchaṃtī sammārjanasamaye 'rvākṣapravṛttā haṃti*) (as printed): they have given the meaning of this sentence as that it destroys the poison which goes out of the body at the time of washing the wound bitten by a snake. This does not appear so fitting. The word परायिती (*parāyitī*) (as printed) means going backward. Therefore the meaning that the herb destroys the serpents and the like who, in fear that the men they have bitten will kill them, escape and run backward out of sight, fits here.
+अथो हंति परायती—परागच्छंती सम्मार्जनसमयेऽर्वाक्षप्रवृत्ता हंति (*atho haṃti parāyatī—parāgacchaṃtī sammārjanasamaye 'rvākṣapravṛttā haṃti*): they have given the meaning of this sentence as that it destroys the poison which goes out of the body at the time of washing the wound bitten by a snake. This does not appear so fitting. The word परायिती (*parāyitī*) means going backward. Therefore the meaning that the herb destroys the serpents and the like who, in fear that the men they have bitten will kill them, escape and run backward out of sight, fits here.
 
-आथो अवघ्नती हंति (*ātho avaghnatī haṃti*) (as printed): the herb kills snakes by its sharp smell. Snakes cannot bear the smell of some herbs (नागदाळीसप्पु (*nāgadāḷīsappu*) and the like); therefore they leave the place where such herbs are. If the word *avaghnatī* is taken as formed with the prefix *ava* from the root घ्रा (जिघ्र) (*ghrā (jighra)*), meaning "smell", the meaning given above fits. Or, if it is taken as formed from the root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*) ("kill"), the word *avaghnatī* may mean the poisonous creatures that bite (men) and kill; that the herb kills (destroys) such poisonous creatures is another way in which the meaning may be given.
+आथो अवघ्नती हंति (*ātho avaghnatī haṃti*): the herb kills snakes by its sharp smell. Snakes cannot bear the smell of some herbs (नागदाळीसप्पु (*nāgadāḷīsappu*) and the like); therefore they leave the place where such herbs are. If the word *avaghnatī* is taken as formed with the prefix *ava* from the root घ्रा (जिघ्र) (*ghrā (jighra)*), meaning "smell", the meaning given above fits. Or, if it is taken as formed from the root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*) ("kill"), the word *avaghnatī* may mean the poisonous creatures that bite (men) and kill; that the herb kills (destroys) such poisonous creatures is another way in which the meaning may be given.
 
 अथो पिनष्टि पिंषती (*atho pinaṣṭi piṃṣatī*): some herbs used for medicines are used after being powdered. Such a powder crushes (grinds) and kills the poisonous creatures, that is, destroys them; this is the purport.
 
@@ -10017,7 +10501,7 @@ or that they destroy poison-laden serpents and the like; so the bhāṣyakāra h
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 2, noted briefly)
 
-The page explains: हंति (*haṃti*) (root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*), of the *adādi* class; present third person singular; the verbal *nighāta* accent); आयती (*āyatī*) (root इण् गतौ (*iṇ gatau*); the suffix *śatṛ*; *ṅīp* when the feminine is intended; the acute on the end by the rule ततुत नुमोनद्यजादी (*tatuta numonadyajādī*) (पा. सू. ६-१-१७३ (*pā. sū. 6-1-173*)); the same in पराऋती अवघ्नती (*parāṛtī avaghnatī*), as printed); अवघ्नती (*avaghnatī*) (root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*); the suffix *śatṛ* in the sense of the present; by *vyatyaya* an agent suffix stands here in the passive; in the sense "being pounded" the form would have to be अवहन्यमाना (*avahanyamānā*), therefore the suffix *śatṛ* itself denotes the object); पिनष्टि (*pinaṣṭi*) (root पिषल्य संचूर्णने (*piṣalya saṃcūrṇane*), as printed, of the *rudhādi* class; present third person singular with the suffix *tip*; the *śnam* vikaraṇa, because marked *m*, comes after the last vowel; the substitution of *ṭ* for the suffix by the rule of *ṣṭutva*; the verbal *nighāta* accent because it follows a verb form).
+The page explains: हंति (*haṃti*) (root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*), of the *adādi* class; present third person singular; the verbal *nighāta* accent); आयती (*āyatī*) (root इण् गतौ (*iṇ gatau*); the suffix *śatṛ*; *ṅīp* when the feminine is intended; the acute on the end by the rule ततुत नुमोनद्यजादी (*tatuta numonadyajādī*) (पा. सू. ६-१-१७३ (*pā. sū. 6-1-173*)); the same in पराऋती अवघ्नती (*parāṛtī avaghnatī*)); अवघ्नती (*avaghnatī*) (root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*); the suffix *śatṛ* in the sense of the present; by *vyatyaya* an agent suffix stands here in the passive; in the sense "being pounded" the form would have to be अवहन्यमाना (*avahanyamānā*), therefore the suffix *śatṛ* itself denotes the object); पिनष्टि (*pinaṣṭi*) (root पिषल्य संचूर्णने (*piṣalya saṃcūrṇane*), as printed, of the *rudhādi* class; present third person singular with the suffix *tip*; the *śnam* vikaraṇa, because marked *m*, comes after the last vowel; the substitution of *ṭ* for the suffix by the rule of *ṣṭutva*; the verbal *nighāta* accent because it follows a verb form).
 
 *[Two readings, one in the Saṃhitā and one in the Pada, are marked with a query, as they differ from the bhāṣya or from the other line.]*
 
@@ -10074,11 +10558,11 @@ All the poison-bearers that hide in the grasses *śarā*, *kuśa*, *sairya*, *mu
 
 In this ṛk are mentioned the various grasses, darbha and the like, in which snakes hide so as not to be seen by the eye.
 
-शरासः—वेणुदंडसदृशा अंतश्चिद्रास्त्रणविशेषाः (*śarāsaḥ—veṇudaṃḍasadṛśā aṃtaścidrāstraṇaviśeṣāḥ*): a kind of grass or darbha that is tall and straight like a bamboo and looks as if cut in the middle (Sacoharum Sara (*Sacoharum Sara*), as printed). This kind of darbha grows thickly and in regions where there is water. Since they are about waist-high, it is not possible to know what is at their roots; the meaning is that snakes are hiding in such a region where nothing can be seen by the eye.
+शरासः—वेणुदंडसदृशा अंतश्चिद्रास्त्रणविशेषाः (*śarāsaḥ—veṇudaṃḍasadṛśā aṃtaścidrāstraṇaviśeṣāḥ*): a kind of grass or darbha that is tall and straight like a bamboo and looks as if cut in the middle (Sacoharum Sara (*Sacoharum Sara*)). This kind of darbha grows thickly and in regions where there is water. Since they are about waist-high, it is not possible to know what is at their roots; the meaning is that snakes are hiding in such a region where nothing can be seen by the eye.
 
 कुशरासः— कुत्सितशरा अंतश्चिद्राः शरसदृशास्त्रणविशेषाः (*kuśarāsaḥ— kutsitaśarā aṃtaścidrāḥ śarasadṛśāstraṇaviśeṣāḥ*): the darbha called *kuśara* too is just like the darbha *śara* mentioned above, that is, it belongs to the same kind, but it does not grow very tall.
 
-दर्भासः (*darbhāsaḥ*): the grass called darbha, used in sacrifices and in domestic rites. It grows as thick as a हॆंची कड्डि (*hèṃcī kaḍḍi*) (as printed) (Poa cynosuroides (*Poa cynosuroides*)).
+दर्भासः (*darbhāsaḥ*): the grass called darbha, used in sacrifices and in domestic rites. It grows as thick as a हॆंची कड्डि (*hèṃcī kaḍḍi*) (Poa cynosuroides (*Poa cynosuroides*)).
 
 ### Printed p. 341
 
@@ -10096,7 +10580,7 @@ Besides these kinds of grass there are many other kinds of grass; only a few are
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 3, noted briefly)
 
-The page explains: शरासः (*śarāsaḥ*) (the suffix *jas* in the nominative plural; the augment *asuk* by the rule आज्जसेरसुक् (*ājjaserasuk*); the acute on the middle syllable by the accent of the single substitute); कुशरासः (*kuśarāsaḥ*) (कुत्सिताः शराः कुशरासः (*kutsitāḥ śarāḥ kuśarāsaḥ*); as before the augment *asuk* for *jas*; the accent of the first member by the rule तत्पुरुषे- तुल्यार्थ (*tatpuruṣe- tulyārtha*) (पा. सू ६-२-२ (*pā. sū 6-2-2*)), where अव्ययेनञ्- कु निपातानाम् (*avyayenañ- ku nipātānām*) is read); न्यलिप्सत (*nyalipsata*) (the prefix *ni*; the root लिप उपदेहे (*lipa upadehe*), as printed; *luṅ*; *at* substituted for the third person plural; the *nighāta* accent because it follows a verb form, printed अतिजंत (*atijaṃta*)).
+The page explains: शरासः (*śarāsaḥ*) (the suffix *jas* in the nominative plural; the augment *asuk* by the rule आज्जसेरसुक् (*ājjaserasuk*); the acute on the middle syllable by the accent of the single substitute); कुशरासः (*kuśarāsaḥ*) (कुत्सिताः शराः कुशरासः (*kutsitāḥ śarāḥ kuśarāsaḥ*); as before the augment *asuk* for *jas*; the accent of the first member by the rule तत्पुरुषे- तुल्यार्थ (*tatpuruṣe- tulyārtha*) (पा. सू ६-२-२ (*pā. sū 6-2-2*)), where अव्ययेनञ्- कु निपातानाम् (*avyayenañ- ku nipātānām*) is read); न्यलिप्सत (*nyalipsata*) (the prefix *ni*; the root लिप उपदेहे (*lipa upadehe*); *luṅ*; *at* substituted for the third person plural; the *nighāta* accent because it follows a verb form, printed अतिजंत (*atijaṃta*)).
 
 *[As supplied, the label line of the Saṃhitā reads संबाळाति (*saṃbāḷāti*); standard label inserted. Three readings, one in the Saṃhitā and two in the Pada, are marked with a query, as they differ from the bhāṣya or from the other line.]*
 
@@ -10168,13 +10652,11 @@ In the first sentence of this ṛk there is the verb नि असदन् (*ni
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 4, noted briefly)
 
-The page explains: गोष्ठे (*goṣṭhe*) (root ष्ठा गतिनिवृत्तौ (*ṣṭhā gatinivṛttau*); the suffix *ka* when the word *go* is the upapada, by the rule सुपि स्थः (*supi sthaḥ*) (पा. सू. ३-२-४ (*pā. sū. 3-2-4*)); *ṣatva* of the root's *s* by the rule अंबांबगोभूमि (*aṃbāṃbagobhūmi*) (पा. सू. ८-२९-२ (*pā. sū. 8-29-2*), as printed); elision of the *ā* by आतोलोप इटि च (*ātolopa iṭi ca*); the accent of the verbal-derivative second member; locative singular); आसदन् (*āsadan*) (root षदल्य विशरणगत्यवसादनेषु (*ṣadalya viśaraṇagatyavasādaneṣu*), as printed; *luṅ* in the present sense in the Veda; *aj* substituted for *cli* by the rule पुषादिद्युता (*puṣādidyutā*); *ant* substituted for the plural suffix *jh*; the augment *aṭ*; the verbal *nighāta* accent); अविक्षत (*avikṣata*) (root विश प्रवेशने (*viśa praveśane*); *luṅ*, third person plural; the verbal *nighāta* accent); नि (*ni*) (the name *upasarga* is prescribed when a verb is connected; since here only *ni* is heard, a suitable verb is supplied; the supplied text ends within this grammar page).
+The page explains: गोष्ठे (*goṣṭhe*) (root ष्ठा गतिनिवृत्तौ (*ṣṭhā gatinivṛttau*); the suffix *ka* when the word *go* is the upapada, by the rule सुपि स्थः (*supi sthaḥ*) (पा. सू. ३-२-४ (*pā. sū. 3-2-4*)); *ṣatva* of the root's *s* by the rule अंबांबगोभूमि (*aṃbāṃbagobhūmi*) (पा. सू. ८-२९-२ (*pā. sū. 8-29-2*)); elision of the *ā* by आतोलोप इटि च (*ātolopa iṭi ca*); the accent of the verbal-derivative second member; locative singular); आसदन् (*āsadan*) (root षदल्य विशरणगत्यवसादनेषु (*ṣadalya viśaraṇagatyavasādaneṣu*); *luṅ* in the present sense in the Veda; *aj* substituted for *cli* by the rule पुषादिद्युता (*puṣādidyutā*); *ant* substituted for the plural suffix *jh*; the augment *aṭ*; the verbal *nighāta* accent); अविक्षत (*avikṣata*) (root विश प्रवेशने (*viśa praveśane*); *luṅ*, third person plural; the verbal *nighāta* accent); नि (*ni*) (the name *upasarga* is prescribed when a verb is connected; since here only *ni* is heard, a suitable verb is supplied; the supplied text ends within this grammar page).
 
 ### Printed p. 344
 
 *Running head (as supplied): [344 सायणभाष्यसहिता [ मं. १. ९अ. २४. सू १९१] (*[344 sāyaṇabhāṣyasahitā [ maṃ. 1. 9a. 24. sū 191]*), as printed, with a stray ೯.*
-
-*(The Ṛk 4 grammar page ended at the end of the previous window; no continuation of it is printed at the head of this page.)*
 
 *[As supplied, the label line of the Saṃhitā reads संपादक (*saṃpādaka*); standard label inserted. Two readings of the Saṃhitā are marked with a query, as they differ from the Pada.]*
 
@@ -10229,7 +10711,7 @@ Or they may be discovered (in the dark), as thieves in the (dusk of) evening; fo
 
 (The reference is printed म. सं. १९२१ (*ma. saṃ. 1921*), as supplied.) In such ṛks त्याः (*tyāḥ*) means ताः (*tāḥ*).
 
-प्रत्यदृशन् प्रदोषं (*pratyadṛśan pradoṣaṃ*) (as printed): are seen at night, that is, in the dark night snakes are generally known by the sound of their breathing; this is the purport.
+प्रत्यदृशन् प्रदोषं (*pratyadṛśan pradoṣaṃ*): are seen at night, that is, in the dark night snakes are generally known by the sound of their breathing; this is the purport.
 
 तस्करा इव (*taskarā iva*): the example of thieves is given with regard to moving in the dark. It is well known that thieves generally steal at night, when darkness has spread, at the time when everyone is asleep, so that nobody may see them. Likewise these wicked snakes, moving about in the dark night, cause danger to people.
 
@@ -10237,7 +10719,7 @@ Or they may be discovered (in the dark), as thieves in the (dusk of) evening; fo
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 5, noted briefly)
 
-The page explains: त्यॆ (*tyè*) (the word *tyad*; *śi* substituted for *jas* in the nominative plural; by the rule त्यदादीनामः (*tyadādīnāmaḥ*) the substitution of *a*, the following form; the printed line ends with गुण (*guṇa*)); अदृश्रन् (*adṛśran*) (root दृशिर् प्रेक्षणे (*dṛśir prekṣaṇe*); *luṅ* in the present sense in the Veda; *aj* substituted for *cli* by the rule इरितोवा (*iritovā*) (पा. सू. ३-१-५७ (*pā. sū. 3-1-57*)); the augment *ruṭ* for *jhi* by the rule बहुलंछंदसि (*bahulaṃchaṃdasi*) (पा. सू. ७-१-८ (*pā. sū. 7-1-8*)); the *nighāta* accent because it follows a verb form, printed अतिजंत (*atijaṃta*)); तस्कराः (*taskarāḥ*) (by the rule तद्बृहतोः करपत्यो (*tadbṛhatoḥ karapatyo*) (वा ३७१३ (*vā 3713*), as printed), when the word *pati* follows the word *tad* and the sense of thief appears, the augment *suṭ* in the middle and elision of the *d*); विश्वदृष्टाः (*viśvadṛṣṭāḥ*) (विश्वं दृष्टं यैस्ते विश्वदृष्टाः (*viśvaṃ dṛṣṭaṃ yaiste viśvadṛṣṭāḥ*); since a name is intended, by the rule बहुव्रीहौ विश्वं (*bahuvrīhau viśvaṃ*) the word *viśva* does not take the acute on the end; by the rule बहुव्रीहौ प्रकृत्या पूर्वपथम् (*bahuvrīhau prakṛtyā pūrvapatham*), as printed, the acute on the first syllable by the accent of the first member).
+The page explains: त्यॆ (*tyè*) (the word *tyad*; *śi* substituted for *jas* in the nominative plural; by the rule त्यदादीनामः (*tyadādīnāmaḥ*) the substitution of *a*, the following form; the printed line ends with गुण (*guṇa*)); अदृश्रन् (*adṛśran*) (root दृशिर् प्रेक्षणे (*dṛśir prekṣaṇe*); *luṅ* in the present sense in the Veda; *aj* substituted for *cli* by the rule इरितोवा (*iritovā*) (पा. सू. ३-१-५७ (*pā. sū. 3-1-57*)); the augment *ruṭ* for *jhi* by the rule बहुलंछंदसि (*bahulaṃchaṃdasi*) (पा. सू. ७-१-८ (*pā. sū. 7-1-8*)); the *nighāta* accent because it follows a verb form, printed अतिजंत (*atijaṃta*)); तस्कराः (*taskarāḥ*) (by the rule तद्बृहतोः करपत्यो (*tadbṛhatoḥ karapatyo*) (वा ३७१३ (*vā 3713*)), when the word *pati* follows the word *tad* and the sense of thief appears, the augment *suṭ* in the middle and elision of the *d*); विश्वदृष्टाः (*viśvadṛṣṭāḥ*) (विश्वं दृष्टं यैस्ते विश्वदृष्टाः (*viśvaṃ dṛṣṭaṃ yaiste viśvadṛṣṭāḥ*); since a name is intended, by the rule बहुव्रीहौ विश्वं (*bahuvrīhau viśvaṃ*) the word *viśva* does not take the acute on the end; by the rule बहुव्रीहौ प्रकृत्या पूर्वपथम् (*bahuvrīhau prakṛtyā pūrvapatham*), as printed, the acute on the first syllable by the accent of the first member).
 
 ### Printed p. 346
 
@@ -10282,8 +10764,6 @@ O serpents, heaven is your father, the earth your mother; Soma (the atmosphere, 
 
 *Running head (as supplied): [अ. २. अ ५. व. १५ ] ऋग्वेदसंहिता 347 (*[a. 2. a 5. va. 15 ] ṛgvedasaṃhitā 347*).*
 
-*(Continuation of the Bhāvārtha of Ṛk 6 of Sūkta 191, from the end of the previous page.)*
-
 ...although you cannot be seen by others, you can see everything else. Without coming to us and troubling us, abide in your own places and enjoy happiness.
 
 **Printed English translation**
@@ -10308,7 +10788,7 @@ So far the sage Agastya has censured the harm that serpents and the like cause t
 ये वावटेषु शेरते तेभ्यः सर्पेभ्यो नमः ॥ (*ye vāvaṭeṣu śerate tebhyaḥ sarpebhyo namaḥ ‖*)
 (तै. सं. ४-२-८-३) (*(tai. saṃ. 4-2-8-3)*)
 
-(The reference is printed कृ. सं. (*kṛ. saṃ.*), as supplied.) In these mantras the names of many kinds of snakes are given: the serpents that are in the shining heaven; the serpents that wish to be in the rays of the sun (बिसलिनल्लि (*bisalinalli*), in the sunshine); the serpents that are in water (Annaconda (*Annaconda*), as printed); the serpents that are used like the arrows of the rākṣasas; the serpents that live on trees (हसरु हावु (*hasaru hāvu*), as printed); and the serpents that live in ruined wells.
+(The reference is printed कृ. सं. (*kṛ. saṃ.*), as supplied.) In these mantras the names of many kinds of snakes are given: the serpents that are in the shining heaven; the serpents that wish to be in the rays of the sun (बिसलिनल्लि (*bisalinalli*), in the sunshine); the serpents that are in water (Annaconda (*Annaconda*)); the serpents that are used like the arrows of the rākṣasas; the serpents that live on trees (हसरु हावु (*hasaru hāvu*)); and the serpents that live in ruined wells.
 
 ### Printed p. 348
 
@@ -10371,7 +10851,7 @@ Those (who move with their) shoulders, those (who move with their) bodies, those
 
 अंस्याः—अंसार्हा, अंसगा, अंसे भवा, अंसाभ्यां खादंतो वा (*aṃsyāḥ—aṃsārhā, aṃsagā, aṃse bhavā, aṃsābhyāṃ khādaṃto vā*): that is, serpents chiefly having shoulders, snakes that make their movements and the like mainly with the shoulders; for this very reason serpents have the names भुजंग (*bhujaṃga*) and भुजग (*bhujaga*); those born from the shoulder, those that bite with the shoulder; thus the nature of four kinds of snakes is explained. Here "those that bite with the shoulder" means that the poison spreads by mere touch; they are to be understood as snakes of that kind. That snakes move by the shoulders is a poetic fancy (*utprekṣā*). That snakes have no legs is known to everyone. Yet, since the structure of their backbone is formed so as to suit moving, they can move very fast. Therefore it is customary to say that snakes move by the shoulder.
 
-अंग्याः—अंगगाः अंगेन शरीरेण हंतारो वा (*aṃgyāḥ—aṃgagāḥ aṃgena śarīreṇa haṃtāro vā*): two kinds of meaning are given: moving by the limb, or killing by the limb. Moving by the limb means moving in a crooked way, as said before; killing by the limb means that, like the snakes belonging to the kind called कॊळकुमंडल (*kòḷakumaṃḍala*) (as printed), they make the poison spread and kill by mere touch; the purport is snakes of that kind.
+अंग्याः—अंगगाः अंगेन शरीरेण हंतारो वा (*aṃgyāḥ—aṃgagāḥ aṃgena śarīreṇa haṃtāro vā*): two kinds of meaning are given: moving by the limb, or killing by the limb. Moving by the limb means moving in a crooked way, as said before; killing by the limb means that, like the snakes belonging to the kind called कॊळकुमंडल (*kòḷakumaṃḍala*), they make the poison spread and kill by mere touch; the purport is snakes of that kind.
 
 सूचिका:—सूचीसदृशपुच्छरोमाणो वृश्चिकाद्याः (*sūcikā:—sūcīsadṛśapuccharomāṇo vṛścikādyāḥ*) (printed सूचिका: (*sūcikā:*) against the Saṃhitā सूचीकाः (*sūcīkāḥ*)): the meaning is poisonous creatures such as scorpions that have at the tail hooks sharp like the point of a needle (the supplied text ends here, at the end of the window).
 
@@ -10509,7 +10989,7 @@ Because he destroys these, the sun is also named *adṛṣṭahā*. For as soon 
 
 ### Printed p. 354
 
-*Running head (unmarked in the supplied text, as printed): 354 रायणभाष्यसहिता [ मं. १. अ. २४. सू. १९१ (*354 rāyaṇabhāṣyasahitā [ maṃ. 1. a. 24. sū. 191*).*
+*Running head (unmarked in the supplied text): 354 रायणभाष्यसहिता [ मं. १. अ. २४. सू. १९१ (*354 rāyaṇabhāṣyasahitā [ maṃ. 1. a. 24. sū. 191*).*
 
 नाशमाडुववनू आद (*nāśamāḍuvavanū āda*) (the entry continues: destroying). आसौ सूर‍्यः—ई सूर‍्यनु (*āsau sūryaḥ—ī sūryanu*) (this sun). विश्वानि—समस्तवाद विषगळन्नू (*viśvāni—samastavāda viṣagaḷannū*) (all the poisons). पुरु— पूर्णवागि (*puru— pūrṇavāgi*) (completely). जूर्वन्—नाशमाडुत्ता (*jūrvan—nāśamāḍuttā*) (destroying). उदपप्तत्—उदयिसि मेलक्कॆ बरुत्तानॆ. (*udapaptat—udayisi melakkè baruttānè.*) (rises up on high).
 
@@ -10521,13 +11001,11 @@ The sun, the Āditya form that absorbs poison, water and the like for the benefi
 
 The Sun has risen on high, destroying all the many (poisons) ; Aditya, the all-seeing, the destroyer of the unseen, (rises) for (the good of) living benigs.
 
-*(The printed English reads "benigs" for "beings", as supplied.)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 9)**
 
 In the previous ṛk the rising of the sun, and thereby the flight of the wicked creatures, were mentioned; in this ṛk it is explained how the sun gradually climbs higher, and how by the sharpness of its rays that arises therefrom, poisons and the like are destroyed.
 
-सूर्यः—सर्वस्य प्रेरक आदित्यः (*sūryaḥ—sarvasya preraka ādityaḥ*): the sun who impels the whole world, that is, all the creatures in the world. If we did not receive the heat that comes from the sun through its rays, we could not live. As said in ऋ. सं. १-११५-१ (*ṛ. saṃ. 1-115-1*), सूर्य आत्मा जगतः (*sūrya ātmā jagataḥ*), the sun himself is the soul of the whole world. Without the brilliance of the sun not even a blade of grass on the earth could move. For the whole class of creatures and for men the brilliance (heat) of the sun is absolutely necessary. Since heat (fire) is one of the five elements, the brilliance of the sun is necessary just as air, water and food are necessary. There is a difference between the brilliance that arises from fire and the like and the brilliance of the sun. The brilliance of the sun has the power to remove poison and to produce health. Therefore it is said here, by the sentence पुरु विश्वानि विषाणि जूर्वन-हिंसन् (*puru viśvāni viṣāṇi jūrvana-hiṃsan*), that the sharp rays of the midday sun destroy poison. Earlier the sage प्रसृण्वऋषियु (*prasṛṇvaṛṣiyu*) (as printed) prayed:
+सूर्यः—सर्वस्य प्रेरक आदित्यः (*sūryaḥ—sarvasya preraka ādityaḥ*): the sun who impels the whole world, that is, all the creatures in the world. If we did not receive the heat that comes from the sun through its rays, we could not live. As said in ऋ. सं. १-११५-१ (*ṛ. saṃ. 1-115-1*), सूर्य आत्मा जगतः (*sūrya ātmā jagataḥ*), the sun himself is the soul of the whole world. Without the brilliance of the sun not even a blade of grass on the earth could move. For the whole class of creatures and for men the brilliance (heat) of the sun is absolutely necessary. Since heat (fire) is one of the five elements, the brilliance of the sun is necessary just as air, water and food are necessary. There is a difference between the brilliance that arises from fire and the like and the brilliance of the sun. The brilliance of the sun has the power to remove poison and to produce health. Therefore it is said here, by the sentence पुरु विश्वानि विषाणि जूर्वन-हिंसन् (*puru viśvāni viṣāṇi jūrvana-hiṃsan*), that the sharp rays of the midday sun destroy poison. Earlier the sage प्रसृण्वऋषियु (*prasṛṇvaṛṣiyu*) prayed:
 
 हृद्रोगं मम सूर्य हरिमाणं च नाशय । (*hṛdrogaṃ mama sūrya harimāṇaṃ ca nāśaya |*)
 (य. सं. १-५०-११) (*(ya. saṃ. 1-50-11)*)
@@ -10538,7 +11016,7 @@ In the previous ṛk the rising of the sun, and thereby the flight of the wicked
 
 *Running head (as supplied): [अ. २ अ. ५ व. १५] ऋग्वेदसंहिता 355 (*[a. 2 a. 5 va. 15] ṛgvedasaṃhitā 355*).*
 
-पर्वतेभ्यः—पर्ववद्भ्यः प्राणिभ्यस्तेषामुपकारायादित्यो विषोदकादी- नामदनशीलः उदपस्तत् (*parvatebhyaḥ—parvavadbhyaḥ prāṇibhyasteṣāmupakārāyādityo viṣodakādī- nāmadanaśīlaḥ udapastat*) (as printed): Sāyaṇa has explained the word *parvata* as creatures with bodies like joints (गिण्णुगळंतॆ (*giṇṇugaḷaṃtè*)); that is, the different parts of the body, foot, knee, thigh, belly, neck and head, together form one big thing; likewise on a *parvata* (hill) many rocks lie one over another and all of them together bear the name *parvata*. That example is here compared to the bodies of creatures. And the words "for doing good to such creatures" have been supplied to complete the sense of the sentence.
+पर्वतेभ्यः—पर्ववद्भ्यः प्राणिभ्यस्तेषामुपकारायादित्यो विषोदकादी- नामदनशीलः उदपस्तत् (*parvatebhyaḥ—parvavadbhyaḥ prāṇibhyasteṣāmupakārāyādityo viṣodakādī- nāmadanaśīlaḥ udapastat*): Sāyaṇa has explained the word *parvata* as creatures with bodies like joints (गिण्णुगळंतॆ (*giṇṇugaḷaṃtè*)); that is, the different parts of the body, foot, knee, thigh, belly, neck and head, together form one big thing; likewise on a *parvata* (hill) many rocks lie one over another and all of them together bear the name *parvata*. That example is here compared to the bodies of creatures. And the words "for doing good to such creatures" have been supplied to complete the sense of the sentence.
 
 विश्वदृष्टो अदृष्टहा (*viśvadṛṣṭo adṛṣṭahā*): the explanation and meaning of these words have been given in the previous ṛk itself.
 
@@ -10620,7 +11098,7 @@ The bhāṣyakāra says: आदित्य- मंडले चतुर्थ�
 
 दृतिं सुरावतो गृहे (*dṛtiṃ surāvato gṛhe*): the sage has given an example for the matter of collecting the poison and placing it in the sunshine:
 
-सुरावतो गृहे सुरानिर्मातृसदने दृतिमिव चर्ममयं सुरापात्रमिन (*surāvato gṛhe surānirmātṛsadane dṛtimiva carmamayaṃ surāpātramina*) (as printed) । यथा तत्कर्तुर्न दोषाय भवति तद्वद्विषमादित्यस्य न बाधकमित्यर्थः (*yathā tatkarturna doṣāya bhavati tadvadviṣamādityasya na bādhakamityarthaḥ*): as a man who makes liquor stores the liquor in a leather bag in his house, I too take out all the poison and place it in one place in the sunshine (the sentence continues on the next page).
+सुरावतो गृहे सुरानिर्मातृसदने दृतिमिव चर्ममयं सुरापात्रमिन (*surāvato gṛhe surānirmātṛsadane dṛtimiva carmamayaṃ surāpātramina*) । यथा तत्कर्तुर्न दोषाय भवति तद्वद्विषमादित्यस्य न बाधकमित्यर्थः (*yathā tatkarturna doṣāya bhavati tadvadviṣamādityasya na bādhakamityarthaḥ*): as a man who makes liquor stores the liquor in a leather bag in his house, I too take out all the poison and place it in one place in the sunshine (the sentence continues on the next page).
 
 ### Printed p. 358
 
@@ -10628,7 +11106,7 @@ The bhāṣyakāra says: आदित्य- मंडले चतुर्थ�
 
 so the sage gives the simile. And as, by thus collecting liquor and placing it in one place (without drinking it), no harm of any kind arises to that liquor-maker, so, it is described, no harm arises to the sun from the poison collection placed in the sunshine.
 
-चित्—चिदिति पूजायां । अत्यंतमविनश्वरा (*cit—ciditi pūjāyāṃ | atyaṃtamavinaśvarā*): Yāska says that the particle *cit* is used in many kinds of meaning: चिदि- त्येषोऽनेककर्मा (*cidi- tyeṣo 'nekakarmā*); and आचार्यश्चिदिदं ब्रूयादिति पूजायां । दधिचिदित्युपमार्थे! कुल्माषांश्चिद्वाहरेत्यवकुत्सिते (*ācāryaścididaṃ brūyāditi pūjāyāṃ | dadhicidityupamārthe! kulmāṣāṃścidvāharetyavakutsite*) (as printed). In the sentence *ācāryaś cit* the particle *cit* is used in the sense of worship; in *dadhi cit* in the sense of comparison; in *kulmāṣāṃś cit* in a censuring sense; having given examples in this way, he explained the meaning. Here Sāyaṇa has explained it as used in the sense of worship.
+चित्—चिदिति पूजायां । अत्यंतमविनश्वरा (*cit—ciditi pūjāyāṃ | atyaṃtamavinaśvarā*): Yāska says that the particle *cit* is used in many kinds of meaning: चिदि- त्येषोऽनेककर्मा (*cidi- tyeṣo 'nekakarmā*); and आचार्यश्चिदिदं ब्रूयादिति पूजायां । दधिचिदित्युपमार्थे! कुल्माषांश्चिद्वाहरेत्यवकुत्सिते (*ācāryaścididaṃ brūyāditi pūjāyāṃ | dadhicidityupamārthe! kulmāṣāṃścidvāharetyavakutsite*). In the sentence *ācāryaś cit* the particle *cit* is used in the sense of worship; in *dadhi cit* in the sense of comparison; in *kulmāṣāṃś cit* in a censuring sense; having given examples in this way, he explained the meaning. Here Sāyaṇa has explained it as used in the sense of worship.
 
 सो चिन्नु न मराति नो वयं (*so cinnu na marāti no vayaṃ*): for this sentence Sāyaṇa says पूज्यः सः सूर‍्यः खलु न मराति । न म्रियते । नो वयं मराम । तदनुग्रहात्तत्रैव विषस्य योजितत्वा द्वयमपि न म्रियामहै (*pūjyaḥ saḥ sūryaḥ khalu na marāti | na mriyate | no vayaṃ marāma | tadanugrahāttatraiva viṣasya yojitatvā dvayamapi na mriyāmahai*). Since the poison is placed in the sunshine, there is no harm to the sun; therefore the sun does not die, and we do not die. The main purport is that since the sun has the power to take away poison, no evil befalls the sun from the poison we place in the sunshine; by the grace of that sun our poison is removed and no evil befalls us either, that is, we too do not die. The reason for this will be told in the next sentence.
 
@@ -10652,7 +11130,7 @@ In this matter the scholar Wilson ऎंब पंडितनु (*Wilson èṃ
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 10, noted briefly; the supplied text ends within it)
 
-The page explains: सजामि (*sajāmi*) (root षण्ण संगे (*ṣaṇṇa saṃge*); since the Veda has a change of vikaraṇa, *śa* in place of *śap* in the present; because it behaves as if marked *j*, elision of the penultimate nasal; lengthening of the stem by the rule अतोदीर्घो- यञ् (*atodīrgho- yañ*); the verbal *nighāta* accent); दृतिम् (*dṛtim*) (root द्वि विदारणे (*dvi vidāraṇe*), as printed; the suffix *ti* by the rule दृणातेर्ह्रस्वश्च (*dṛṇāterhrasvaśca*) (उ. सू. ६२३ (*u. sū. 623*)); the root is shortened; because it is marked *n* by the rule पदिप्रथिभ्यां नित् (*padiprathibhyāṃ nit*), an acute on the first syllable by the rule printed इत्यादि- निर्त्यम् (*ityādi- nirtyam*)); मराति (*marāti*) (root मृज् प्राणत्यागे (*mṛj prāṇatyāge*), as printed; by *vyatyaya* the parasmaipada suffix also arises; the augment *aṭ* for the *tip* of the *leṭ* by the rule लेटोऽडाट् (*leṭo 'ḍāṭ*); *guṇa* of the root's *ṛ*; the verbal *nighāta* accent because it follows a verb form); मराम (*marāma*) (the same root; *leṭ*, first person plural; the accent operations as before); हरिष्ठाः (*hariṣṭhāḥ*) (हरिसु तिष्ठतीति हरिष्ठाः (*harisu tiṣṭhatīti hariṣṭhāḥ*); the root ष्ठा गतिनिवृत्तौ (*ṣṭhā gatinivṛttau*); the suffix *ka* by the rule सुपिस्थः (*supisthaḥ*) (पा सू. ३-२-४ (*pā sū. 3-2-4*)); elision of the root's *ā* by the rule आतोलोप इटिच (*ātolopa iṭica*)).
+The page explains: सजामि (*sajāmi*) (root षण्ण संगे (*ṣaṇṇa saṃge*); since the Veda has a change of vikaraṇa, *śa* in place of *śap* in the present; because it behaves as if marked *j*, elision of the penultimate nasal; lengthening of the stem by the rule अतोदीर्घो- यञ् (*atodīrgho- yañ*); the verbal *nighāta* accent); दृतिम् (*dṛtim*) (root द्वि विदारणे (*dvi vidāraṇe*); the suffix *ti* by the rule दृणातेर्ह्रस्वश्च (*dṛṇāterhrasvaśca*) (उ. सू. ६२३ (*u. sū. 623*)); the root is shortened; because it is marked *n* by the rule पदिप्रथिभ्यां नित् (*padiprathibhyāṃ nit*), an acute on the first syllable by the rule printed इत्यादि- निर्त्यम् (*ityādi- nirtyam*)); मराति (*marāti*) (root मृज् प्राणत्यागे (*mṛj prāṇatyāge*); by *vyatyaya* the parasmaipada suffix also arises; the augment *aṭ* for the *tip* of the *leṭ* by the rule लेटोऽडाट् (*leṭo 'ḍāṭ*); *guṇa* of the root's *ṛ*; the verbal *nighāta* accent because it follows a verb form); मराम (*marāma*) (the same root; *leṭ*, first person plural; the accent operations as before); हरिष्ठाः (*hariṣṭhāḥ*) (हरिसु तिष्ठतीति हरिष्ठाः (*harisu tiṣṭhatīti hariṣṭhāḥ*); the root ष्ठा गतिनिवृत्तौ (*ṣṭhā gatinivṛttau*); the suffix *ka* by the rule सुपिस्थः (*supisthaḥ*) (पा सू. ३-२-४ (*pā sū. 3-2-4*)); elision of the root's *ā* by the rule आतोलोप इटिच (*ātolopa iṭica*)).
 
 ### Printed p. 360
 
@@ -10779,11 +11257,11 @@ In this ṛk it is prayed that the twenty-one kinds of particles or birds of Agn
 
 *Running head (as supplied): [364 सायणभाष्यसहिता [ मं. १. अ. २४. सू १९१] (*[364 sāyaṇabhāṣyasahitā [ maṃ. 1. a. 24. sū 191]*).*
 
-विष्णुलिंगकाः—विविधाः विष्णुलिंगकाः । सप्तसु जिह्वासु लोहितशुक्लकृष्णभेदे- नैकविंशतिर्यासां ताः । यद्वा । त्रिःसप्तैकविंशतिभेदा विष्णुलिंगका सूक्ष्मचटकिका विषप्रतिपक्षभूताः (*viṣṇuliṃgakāḥ—vividhāḥ viṣṇuliṃgakāḥ | saptasu jihvāsu lohitaśuklakṛṣṇabhede- naikaviṃśatiryāsāṃ tāḥ | yadvā | triḥsaptaikaviṃśatibhedā viṣṇuliṃgakā sūkṣmacaṭakikā viṣapratipakṣabhūtāḥ*) (as printed): it is said that the particles of Agni are of twenty-one kinds. That Agni has seven tongues, that is, seven flames (Flames (*Flames*)), is well known. In each flame there are twenty-one particles with the distinctions red, white and black. Or, *viṣṇuliṅga* means sparrows or the small birds called गरुडपक्षि (*garuḍapakṣi*) (as printed); among them there are twenty-one varieties or kinds; they are of the nature of eating poison without minding it. The other matters are as in the previous ṛk.
+विष्णुलिंगकाः—विविधाः विष्णुलिंगकाः । सप्तसु जिह्वासु लोहितशुक्लकृष्णभेदे- नैकविंशतिर्यासां ताः । यद्वा । त्रिःसप्तैकविंशतिभेदा विष्णुलिंगका सूक्ष्मचटकिका विषप्रतिपक्षभूताः (*viṣṇuliṃgakāḥ—vividhāḥ viṣṇuliṃgakāḥ | saptasu jihvāsu lohitaśuklakṛṣṇabhede- naikaviṃśatiryāsāṃ tāḥ | yadvā | triḥsaptaikaviṃśatibhedā viṣṇuliṃgakā sūkṣmacaṭakikā viṣapratipakṣabhūtāḥ*): it is said that the particles of Agni are of twenty-one kinds. That Agni has seven tongues, that is, seven flames (Flames (*Flames*)), is well known. In each flame there are twenty-one particles with the distinctions red, white and black. Or, *viṣṇuliṅga* means sparrows or the small birds called गरुडपक्षि (*garuḍapakṣi*); among them there are twenty-one varieties or kinds; they are of the nature of eating poison without minding it. The other matters are as in the previous ṛk.
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 12, noted briefly)
 
-The page explains: पुष्यम् (*puṣyam*) (root पुष पुष्टौ (*puṣa puṣṭau*); the Vedic suffix printed श प्रत्यय (*śa pratyaya*); because it is marked *ś*, when it follows, the vikaraṇa *śyan*; because it is marked *n*, the acute on the first syllable); अक्षन् (*akṣan*) (root आद भक्षणे (*āda bhakṣaṇe*), as printed; *luṅ* in the sense of the imperative in the Veda; by the rule पा. सू. २-४-३७ (*pā. sū. 2-4-37*) the root takes the substitute printed घस्ल्य (*ghaslya*); by the rule मंत्रेघस (*maṃtreghasa*) *luk* for *cli*; by the rule गहमन (*gahamana*) elision of the penultimate, *catva* and *ṣatva*; the augment *aṭ*; the verbal *nighāta* accent).
+The page explains: पुष्यम् (*puṣyam*) (root पुष पुष्टौ (*puṣa puṣṭau*); the Vedic suffix printed श प्रत्यय (*śa pratyaya*); because it is marked *ś*, when it follows, the vikaraṇa *śyan*; because it is marked *n*, the acute on the first syllable); अक्षन् (*akṣan*) (root आद भक्षणे (*āda bhakṣaṇe*); *luṅ* in the sense of the imperative in the Veda; by the rule पा. सू. २-४-३७ (*pā. sū. 2-4-37*) the root takes the substitute printed घस्ल्य (*ghaslya*); by the rule मंत्रेघस (*maṃtreghasa*) *luk* for *cli*; by the rule गहमन (*gahamana*) elision of the penultimate, *catva* and *ṣatva*; the augment *aṭ*; the verbal *nighāta* accent).
 
 #### Ṛk 13
 
@@ -10909,7 +11387,7 @@ The page explains: मयूर्यः (*mayūryaḥ*) (the word printed म�
 
 *Running head (as supplied): [368 सायणभाष्यसहिता [मं. १ अ. २४. सू. १९१] (*[368 sāyaṇabhāṣyasahitā [maṃ. 1 a. 24. sū. 191]*).*
 
-(The grammar page of Ṛk 14 continues.) जभ्रिरे (*jabhrire*) (root हृञ् हरणे (*hṛñ haraṇe*); *liṭ* in the sense of the imperative in the Veda; the substitute इरेच् (*irec*) for the third person plural; because it is treated as marked *k* (कित्वातिदेश (*kitvātideśa*)), *guṇa* does not occur; *yaṇ*; the verbal *nighāta* accent because it follows a verb form); कुंभिनीः (*kuṃbhinīḥ*) (कुंभः आसामस्ति इति कुंभिनीः (*kuṃbhaḥ āsāmasti iti kuṃbhinīḥ*); the suffix इनिप्रत्यय (*inipratyaya*) in the possessive sense; because the stem ends in *n* in the feminine, जीप् (*jīp*); by the first-syllable acute of the suffix *ini* the word becomes accented in the middle; in the Veda, when *jis* (as printed) follows, lengthening to the similar vowel).
+(The grammar page of Ṛk 14 continues.) जभ्रिरे (*jabhrire*) (root हृञ् हरणे (*hṛñ haraṇe*); *liṭ* in the sense of the imperative in the Veda; the substitute इरेच् (*irec*) for the third person plural; because it is treated as marked *k* (कित्वातिदेश (*kitvātideśa*)), *guṇa* does not occur; *yaṇ*; the verbal *nighāta* accent because it follows a verb form); कुंभिनीः (*kuṃbhinīḥ*) (कुंभः आसामस्ति इति कुंभिनीः (*kuṃbhaḥ āsāmasti iti kuṃbhinīḥ*); the suffix इनिप्रत्यय (*inipratyaya*) in the possessive sense; because the stem ends in *n* in the feminine, जीप् (*jīp*); by the first-syllable acute of the suffix *ini* the word becomes accented in the middle; in the Veda, when *jis* follows, lengthening to the similar vowel).
 
 *[As supplied, the label line of the Saṃhitā reads संहितपारकि (*saṃhitapāraki*), and two label lines पदपठः (*padapaṭhaḥ*), a duplicate, stand before the Pada; standard labels inserted. Two readings, one in the Saṃhitā and one in the Pada of Ṛk 15, and two in the Saṃhitā of Ṛk 16, are marked with a query.]*
 
@@ -10962,17 +11440,17 @@ In this ṛk the sage hopes that the mongoose will destroy the poison.
 
 इयत्तकः-कुत्सितेयत्तः अल्पप्रमाण इत्यर्थः (*iyattakaḥ-kutsiteyattaḥ alpapramāṇa ityarthaḥ*): that is, one with a very small bodily form, small.
 
-कुषुंभकः--कुं पृथिवीं सुंभति विलिखतीति सर्पाणां कुत्सितं सुंभयिता निग्र- हीता कुषुंभको नकुलः (*kuṣuṃbhakaḥ--kuṃ pṛthivīṃ suṃbhati vilikhatīti sarpāṇāṃ kutsitaṃ suṃbhayitā nigra- hītā kuṣuṃbhako nakulaḥ*): कु (*ku*) means the earth (the ground); because when snakes crawl on that ground there is a mark of their movement like a crooked line drawn, कुत्सितं (*kutsitaṃ*) means snakes. Because it provokes such snakes, fights them and kills them, the mongoose is named कुषुंकभ (*kuṣuṃkabha*) (as printed), that is, *nakula* or mongoose (( the neul or or viverra Mungoose) (*( the neul or or viverra Mungoose)*), as printed). It is well known that these mongooses kill the snakes that are their natural enemies. Such a mongoose is prayed to remove the poison of the body. Here the verb हरतु (*haratu*) has to be supplied.
+कुषुंभकः--कुं पृथिवीं सुंभति विलिखतीति सर्पाणां कुत्सितं सुंभयिता निग्र- हीता कुषुंभको नकुलः (*kuṣuṃbhakaḥ--kuṃ pṛthivīṃ suṃbhati vilikhatīti sarpāṇāṃ kutsitaṃ suṃbhayitā nigra- hītā kuṣuṃbhako nakulaḥ*): कु (*ku*) means the earth (the ground); because when snakes crawl on that ground there is a mark of their movement like a crooked line drawn, कुत्सितं (*kutsitaṃ*) means snakes. Because it provokes such snakes, fights them and kills them, the mongoose is named कुषुंकभ (*kuṣuṃkabha*), that is, *nakula* or mongoose (( the neul or or viverra Mungoose) (*( the neul or or viverra Mungoose)*)). It is well known that these mongooses kill the snakes that are their natural enemies. Such a mongoose is prayed to remove the poison of the body. Here the verb हरतु (*haratu*) has to be supplied.
 
-तकं भिनद्मि अश्वना (*takaṃ bhinadmi aśvanā*) (as printed): तकं (*takaṃ*) means तं (*taṃ*), that small or base creature. It says that if the mongoose does not remove the poison, it will crush that base creature with a stone. In the procedures for removing poison, until the poison has gone completely and the cure has come, stones are struck one against another, and here too it is done so, is Sāyaṇa's explanation.
+तकं भिनद्मि अश्वना (*takaṃ bhinadmi aśvanā*): तकं (*takaṃ*) means तं (*taṃ*), that small or base creature. It says that if the mongoose does not remove the poison, it will crush that base creature with a stone. In the procedures for removing poison, until the poison has gone completely and the cure has come, stones are struck one against another, and here too it is done so, is Sāyaṇa's explanation.
 
-ततो विषं प्र वावृते पराचीरनु संवृताः (*tato viṣaṃ pra vāvṛte parācīranu saṃvṛtāḥ*) (as printed): by this sentence in the second half the wish is expressed that the poison, leaving the body, may go off very far in various directions without coming back near me.
+ततो विषं प्र वावृते पराचीरनु संवृताः (*tato viṣaṃ pra vāvṛte parācīranu saṃvṛtāḥ*): by this sentence in the second half the wish is expressed that the poison, leaving the body, may go off very far in various directions without coming back near me.
 
 *[A stray line of the supplied text, [24] Vol. 14 (*[24] Vol. 14*), is kept as an italic note in the Kannada text. The running head of printed p. 370 stands unmarked inside the text; the marker for p. 370 was inserted in the Kannada text, and the page is carried in the page list of the window.]*
 
 ### Printed p. 370
 
-*Running head (unmarked in the supplied text, as printed): 370 सायणभाव्यसहिता [ मं. १. अ. २४. सू. १९१ (*370 sāyaṇabhāvyasahitā [ maṃ. 1. a. 24. sū. 191*).*
+*Running head (unmarked in the supplied text): 370 सायणभाव्यसहिता [ मं. १. अ. २४. सू. १९१ (*370 sāyaṇabhāvyasahitā [ maṃ. 1. a. 24. sū. 191*).*
 
 **Vyākaraṇa-prakriyā** (grammar page for Ṛk 15, noted briefly)
 
@@ -11032,7 +11510,7 @@ Hastening forth at the command (of Agastya), thus spoke the mungoose.—The veno
 
 कुषुंभकस्तत् (*kuṣuṃbhakastat*): this last ṛk (of the sūkta, or of the maṇḍala) is used in the *dadhisaktu* homa in the rite called अध्यायोपा कर्म (*adhyāyopā karma*) (as divided by the printed line break) or उत्सर्जन (*utsarjana*), as explained by the Āśvalāyana Gṛhya Sūtra in the sūtra दधिसक्तूञ्ज्होतीत्युपक्रम्य कुषुंभकस्तदब्रवीत् (*dadhisaktūñjhotītyupakramya kuṣuṃbhakastadabravīt*) (आ. गृ. सू. ३-५-५ (*ā. gṛ. sū. 3-5-5*)).
 
-In the above *adhyāyopākarma* and *utsarjana* procedures, when the *dadhisaktu* homa is performed, the students of the Ṛgveda recite and offer the first ṛk of each maṇḍala, अग्निमाळे पुरोहितं (*agnimāḷe purohitaṃ*) (as printed) (ऋ. सं. १-१-१ (*ṛ. saṃ. 1-1-1*)), and the last ṛk of the maṇḍala, कुषुंबकस्तदब्रवीत् (*kuṣuṃbakastadabravīt*) (as printed) (ऋ. सं. १-१९१-१६ (*ṛ. saṃ. 1-191-16*)); then likewise the first ṛk of the second maṇḍala, त्वमग्ने द्युभिस्तृमाशुशुक्षणिः (*tvamagne dyubhistṛmāśuśukṣaṇiḥ*) (ऋ. सं. २-१-१ (*ṛ. saṃ. 2-1-1*)), and the last ṛk of the same maṇḍala, आवदंस्त्वं शकुने भद्रमा वद (*āvadaṃstvaṃ śakune bhadramā vada*) (ऋ सं. २-४३-३ (*ṛ saṃ. 2-43-3*)). In the same way, up to the tenth maṇḍala, they recite and offer the first and last ṛks of each maṇḍala, that is, twenty ṛks in all.
+In the above *adhyāyopākarma* and *utsarjana* procedures, when the *dadhisaktu* homa is performed, the students of the Ṛgveda recite and offer the first ṛk of each maṇḍala, अग्निमाळे पुरोहितं (*agnimāḷe purohitaṃ*) (ऋ. सं. १-१-१ (*ṛ. saṃ. 1-1-1*)), and the last ṛk of the maṇḍala, कुषुंबकस्तदब्रवीत् (*kuṣuṃbakastadabravīt*) (ऋ. सं. १-१९१-१६ (*ṛ. saṃ. 1-191-16*)); then likewise the first ṛk of the second maṇḍala, त्वमग्ने द्युभिस्तृमाशुशुक्षणिः (*tvamagne dyubhistṛmāśuśukṣaṇiḥ*) (ऋ. सं. २-१-१ (*ṛ. saṃ. 2-1-1*)), and the last ṛk of the same maṇḍala, आवदंस्त्वं शकुने भद्रमा वद (*āvadaṃstvaṃ śakune bhadramā vada*) (ऋ सं. २-४३-३ (*ṛ saṃ. 2-43-3*)). In the same way, up to the tenth maṇḍala, they recite and offer the first and last ṛks of each maṇḍala, that is, twenty ṛks in all.
 
 गिरेः प्रवर्तमानकः (*gireḥ pravartamānakaḥ*): it means coming out at once from the holes and the like at the foot of the hill. In the previous ṛk the sage Agastya addressed the mongoose: destroy the poison in the body, or I will crush you with a stone; as soon as he said this, the mongoose, frightened, came out at once from the hole region of the mountain, its dwelling place (printed निनासस्थान (*nināsasthāna*)), and said this (the next sentence) in order to console the sage Agastya; this is the purport.
 
@@ -11058,11 +11536,7 @@ The page explains: अब्रवीत् (*abravīt*) (root ब्रूञ�
 
 (The grammar page of Ṛk 16 continues.) प्रवर्तमानकः (*pravartamānakaḥ*) (प्रवर्तमान एव प्रवर्तकः (*pravartamāna eva pravartakaḥ*); the suffix *ka* in the same sense, or when the sense "small" is shown; the acute by the accent of the suffix); वृश्चिकस्य (*vṛścikasya*) (by the rule वृश्चिकृषोः किकिन् (*vṛścikṛṣoḥ kikin*) (उ. सू. १-१६८ (*u. sū. 1-168*)) the suffix *kikan*; because it is marked *n*, the acute on the first syllable).
 
-*(The Ṛk 16 of the sūkta ends here; no colophon line is printed in the supplied text, and the following supplementary verses begin.)*
-
 प्रथममंडलस्यांते परितव्यानि विलसूक्तानि (परिशिष्टानि) (*prathamamaṃḍalasyāṃte paritavyāni vilasūktāni (pariśiṣṭāni)*) (the heading as printed: "at the end of the first maṇḍala, the supplementary sūktas [*khila*], the appendices, are to be recited"):
-
-*[The supplementary verses that follow, printed as plain lines, are given as a block.]*
 
 > मा बिभेर्न मरिष्यसि परि त्वा सामि सर्वतः ।
 > घनेन हन्मि वृश्चिकमहिं दंडेनागतं ॥ १ ॥
@@ -11114,9 +11588,7 @@ The page explains: अब्रवीत् (*abravīt*) (root ब्रूञ�
 
 *Running head (as supplied): [374 सायणभाष्यसहिता [मं. १. आ. २४ सू. १९१] (*[374 sāyaṇabhāṣyasahitā [maṃ. 1. ā. 24 sū. 191]*).*
 
-*(Continuation of the Kannada commentary on the supplementary verses of Sūkta 191, from mid-sentence at the end of the previous page.)*
-
-...will kill. O serpent, run away and take shelter in a hole in the earth. If not, I shall strike you with my staff, which is swift like the chariot of the sun, strong like the arms of Viṣṇu, and falls on its target like the Garuḍa bird. At the mere coming of Garuḍa the three worlds tremble; the whole earth with its mountains, forests and the like shakes with fear. By the force of Garuḍa's coming the sun and moon become lightless and the stars do not shine; the gods tremble with fear; the wind does not blow. Therefore, O serpent full of great poison, go far away. May it be well with you. In this matter remember the word of the sage Āstika at the time of the completion of the sacrifice of King Janamejaya. The head of any serpent that, without heeding the warning words spoken by the sage Āstika, does not go away, will split into a hundred pieces like the fruit of the *śiṃśapā* tree. O river Narmadā, salutation to you in the morning and in the night time; protect and save me from the poisonous serpent. I remember the sage of great majesty named Jaratkāru's son, born of the maiden Jaratkāru (as printed). For those who remember the name of that great sage there is no fear of poisonous serpents. Therefore, O poisonous serpent, go far away; may it be well with you. For the man who remembers Asiti, Arthasiddhi and Sunīti there is no fear of serpents whether by night or by day. And the man who remembers the five great sages Agasti, Mādhava, Mucukunda, Kapila and Āstika (as printed) sleeps happily at night, free from fear of serpents.
+...will kill. O serpent, run away and take shelter in a hole in the earth. If not, I shall strike you with my staff, which is swift like the chariot of the sun, strong like the arms of Viṣṇu, and falls on its target like the Garuḍa bird. At the mere coming of Garuḍa the three worlds tremble; the whole earth with its mountains, forests and the like shakes with fear. By the force of Garuḍa's coming the sun and moon become lightless and the stars do not shine; the gods tremble with fear; the wind does not blow. Therefore, O serpent full of great poison, go far away. May it be well with you. In this matter remember the word of the sage Āstika at the time of the completion of the sacrifice of King Janamejaya. The head of any serpent that, without heeding the warning words spoken by the sage Āstika, does not go away, will split into a hundred pieces like the fruit of the *śiṃśapā* tree. O river Narmadā, salutation to you in the morning and in the night time; protect and save me from the poisonous serpent. I remember the sage of great majesty named Jaratkāru's son, born of the maiden Jaratkāru. For those who remember the name of that great sage there is no fear of poisonous serpents. Therefore, O poisonous serpent, go far away; may it be well with you. For the man who remembers Asiti, Arthasiddhi and Sunīti there is no fear of serpents whether by night or by day. And the man who remembers the five great sages Agasti, Mādhava, Mucukunda, Kapila and Āstika sleeps happily at night, free from fear of serpents.
 
 *[A stray line of the supplied text, -27048 (*-27048*), is kept as an italic note in the Kannada text.]*
 
@@ -11151,7 +11623,7 @@ The page explains: अब्रवीत् (*abravīt*) (root ब्रूञ�
 
 The Ṛgveda Saṃhitā has ten divisions. These divisions are called maṇḍalas. Mainly, the whole collection of mantras composed by, or seen by, each individual sage and his descendants (or group) has been put together and fixed as one maṇḍala. But in the maṇḍalas called १, ९, १० नॆय (*1, 9, 10 nèya*) there are many sages of different groups. In the ninth maṇḍala, although there are different sages, all the mantras bear the name of one deity, पवमानसोम (*pavamānasoma*). That is, unlike the other maṇḍalas, the mantras have not been put together according to the sages; all the mantras having Soma as the deity, seen by all the sages, have been put together and made one maṇḍala. Therefore all the mantras in that maṇḍala have one deity, पवमानः सोमः (*pavamānaḥ somaḥ*); only the sages are different. In the first maṇḍala the mantras of sages who were seers of a hundred ṛks, or somewhat more or less than a hundred, have been put together. Under the name of each sage there are about १०० (*100*) ṛks. Therefore the sages of this maṇḍala are called शतर्चिनरु (*śatarcinaru*) (those who composed a hundred ṛks), and this maṇḍala is called शतर्चिनमंडल (*śatarcinamaṃḍala*).
 
-Following this same order, for the maṇḍalas 2, 3, 4, 5, 6, 7, 8नॆय (*2, 3, 4, 5, 6, 7, 8nèya*) the sages Gṛtsamada, Viśvāmitra, Vāmadeva, Atri, Bharadvāja, Vasiṣṭha and Kaṇva respectively are said to be the seers (the print has द्रष्टगळॆंदु (*draṣṭagaḷèṃdu*)). In the tenth maṇḍala many large sūktas and very small sūktas that could not be classified in any way are included; all of them are put together in this maṇḍala, and it is called the maṇḍala of small sūktas and great sūktas. As in the first maṇḍala, in this tenth maṇḍala too there are in all १९१ (*191*) sūktas (as printed). For the second maṇḍala now in hand, since the sage Gṛtsamada is the seer, it is customary to call this maṇḍala गार्त्सद मंडल (*gārtsada maṃḍala*). In every maṇḍala there are divisions called *anuvākas*, each containing several sūktas, according to the sage or the division of subject. In the first maṇḍala there are २४ (*24*) such anuvākas and in all १९१ (*191*) sūktas. In this second maṇḍala there are ४ (*4*) anuvākas and in all ४३ (*43*) sūktas. This maṇḍala is smaller in size than all the maṇḍalas.
+Following this same order, for the maṇḍalas 2, 3, 4, 5, 6, 7, 8नॆय (*2, 3, 4, 5, 6, 7, 8nèya*) the sages Gṛtsamada, Viśvāmitra, Vāmadeva, Atri, Bharadvāja, Vasiṣṭha and Kaṇva respectively are said to be the seers (the print has द्रष्टगळॆंदु (*draṣṭagaḷèṃdu*)). In the tenth maṇḍala many large sūktas and very small sūktas that could not be classified in any way are included; all of them are put together in this maṇḍala, and it is called the maṇḍala of small sūktas and great sūktas. As in the first maṇḍala, in this tenth maṇḍala too there are in all १९१ (*191*) sūktas. For the second maṇḍala now in hand, since the sage Gṛtsamada is the seer, it is customary to call this maṇḍala गार्त्सद मंडल (*gārtsada maṃḍala*). In every maṇḍala there are divisions called *anuvākas*, each containing several sūktas, according to the sage or the division of subject. In the first maṇḍala there are २४ (*24*) such anuvākas and in all १९१ (*191*) sūktas. In this second maṇḍala there are ४ (*4*) anuvākas and in all ४३ (*43*) sūktas. This maṇḍala is smaller in size than all the maṇḍalas.
 
 ### Printed p. 376
 
@@ -11164,7 +11636,7 @@ Let us examine carefully the matter of the sage Gṛtsamada, the seer of this ma
 
 That is: *gṛtsamada* means *gṛtsamadana*; the word *gṛtsa* is derived from the root *gṛṇāti*, which gives the sense of the act of praise; he has said that the word *gṛtsa* is a name for *medhāvī* (an intelligent man). The word *madana* means one who is joyful or has joy. The analysis of the compound is गृत्सश्चासौ मदनश्च गृत्समदनः (*gṛtsaścāsau madanaśca gṛtsamadanaḥ*). Therefore the word *gṛtsamada* means a man who is intelligent and joyful (smiling-faced).
 
-This sage Gṛtsamada was at first the son of a sage named Śunahotra, born in the line of the sage Aṅgiras. Once, while he was performing a sacrifice, asuras came and carried him off. At Gṛtsamada's prayer Indra rescued him and brought him back. By Indra's command the name Gṛtsamada became established for him. And he became known as the son of Śunaka or Śaunaka of the Bhṛgu family. And in the work called ऋष्यन-क्रमणिकॆ (*ṛṣyana-kramaṇikè*) (as printed), composed by the great sage Kātyāyana, a pupil of the sage Śaunaka, when the names of the sages of the various sūktas are given, it is said:
+This sage Gṛtsamada was at first the son of a sage named Śunahotra, born in the line of the sage Aṅgiras. Once, while he was performing a sacrifice, asuras came and carried him off. At Gṛtsamada's prayer Indra rescued him and brought him back. By Indra's command the name Gṛtsamada became established for him. And he became known as the son of Śunaka or Śaunaka of the Bhṛgu family. And in the work called ऋष्यन-क्रमणिकॆ (*ṛṣyana-kramaṇikè*), composed by the great sage Kātyāyana, a pupil of the sage Śaunaka, when the names of the sages of the various sūktas are given, it is said:
 
 त्वमग्न इति गृत्समदः शौनको बृगुतां गतः । (*tvamagna iti gṛtsamadaḥ śaunako bṛgutāṃ gataḥ |*)
 शौनहोत्रः प्रकृत्या तु य आंगिरस उच्यत इति ॥ (*śaunahotraḥ prakṛtyā tu ya āṃgirasa ucyata iti ‖*)
@@ -11181,7 +11653,7 @@ In the Mahābhārata there is a different history about this sage. According to 
 
 In the Mahābhārata, in another place: when the war of the gods and the asuras took place and the gods were defeated, Indra disappeared into a secret place; while the asuras were lying in wait to kill him, Gṛtsamada took on the disguise of Indra, deceived the asuras, and thereby helped Indra to escape; so it is said. Besides, in the holy place called Naimiṣāraṇya, when the sages were performing for twelve years a sacrificial session (*satra*) and were passing the time hearing the Purāṇas and good stories from the Sūta-Paurāṇika named Lomaharṣaṇa, the name of Gṛtsamada is mentioned among that company of sages. But it is not clear whether he is the very Gṛtsamada who is the seer of this maṇḍala, or another sage with the name Gṛtsamada. And it is also known that in the branches (*śākhās*) of the Atharvaveda Gṛtsamada is one of the founders of a branch. The bhāṣyakāra Sāyaṇa has indicated this matter here and there.
 
-In the first sūkta of this maṇḍala, seen by the sage Gṛtsamada, there are १६ (*16*) ṛks. Except for the one last ṛk, a concluding one that prays for wishes, the remaining १५ (*15*) ṛks all begin with words that denote "you", such as त्वं त्वां (*tvaṃ tvāṃ*). Not only that, in many ṛks every pāda begins with the word for "you". Sūktas with such alliteration are many in the Ṛgveda. In the ३१ नॆय (*31 nèya*) sūkta of the first maṇḍala also, as in the present sūkta, many ṛks begin with the word त्वं (*tvaṃ*). In some sūktas all the ṛks begin with the word एतच्छ (*etaccha*) (as printed). In the sūktas ३, १५, २२, २७ २८, ३८ (*3, 15, 22, 27 28, 38*) and so on of the ninth maṇḍala every ṛk begins with the word एतच्छब्द (*etacchabda*) (as printed); in some sūktas, that is, in the ३७ ने (*37 ne*) sūkta of the ninth maṇḍala, every ṛk begins with the word तच्चशब्द (*taccaśabda*) (as printed), and in that with the word सः (*saḥ*). In the same maṇḍala, in the १४ नॆय (*14 nèya*) sūkta seen by the sage Gṛtsamada, every ṛk (except the last ṛk) begins with the word अध्वर्यवः (*adhvaryavaḥ*). And in the २५ नॆय (*25 nèya*) sūkta of this same maṇḍala the last pāda of every ṛk ends like a refrain with यंयं युजं कृणुते ब्रह्मणस्पतिः (*yaṃyaṃ yujaṃ kṛṇute brahmaṇaspatiḥ*). In this way mantras and sūktas bound by various kinds of alliteration have been composed with the aim of singing, and they also show the composing skill and eloquence of the sages. In the present maṇḍala too the sage Gṛtsamada has praised various deities with ṛks and sūktas full of various alliterations and of meaning. There is no need to say that all such mantras belong to the class of very mature poetry.
+In the first sūkta of this maṇḍala, seen by the sage Gṛtsamada, there are १६ (*16*) ṛks. Except for the one last ṛk, a concluding one that prays for wishes, the remaining १५ (*15*) ṛks all begin with words that denote "you", such as त्वं त्वां (*tvaṃ tvāṃ*). Not only that, in many ṛks every pāda begins with the word for "you". Sūktas with such alliteration are many in the Ṛgveda. In the ३१ नॆय (*31 nèya*) sūkta of the first maṇḍala also, as in the present sūkta, many ṛks begin with the word त्वं (*tvaṃ*). In some sūktas all the ṛks begin with the word एतच्छ (*etaccha*). In the sūktas ३, १५, २२, २७ २८, ३८ (*3, 15, 22, 27 28, 38*) and so on of the ninth maṇḍala every ṛk begins with the word एतच्छब्द (*etacchabda*); in some sūktas, that is, in the ३७ ने (*37 ne*) sūkta of the ninth maṇḍala, every ṛk begins with the word तच्चशब्द (*taccaśabda*), and in that with the word सः (*saḥ*). In the same maṇḍala, in the १४ नॆय (*14 nèya*) sūkta seen by the sage Gṛtsamada, every ṛk (except the last ṛk) begins with the word अध्वर्यवः (*adhvaryavaḥ*). And in the २५ नॆय (*25 nèya*) sūkta of this same maṇḍala the last pāda of every ṛk ends like a refrain with यंयं युजं कृणुते ब्रह्मणस्पतिः (*yaṃyaṃ yujaṃ kṛṇute brahmaṇaspatiḥ*). In this way mantras and sūktas bound by various kinds of alliteration have been composed with the aim of singing, and they also show the composing skill and eloquence of the sages. In the present maṇḍala too the sage Gṛtsamada has praised various deities with ṛks and sūktas full of various alliterations and of meaning. There is no need to say that all such mantras belong to the class of very mature poetry.
 
 *[A stray line of the supplied text, :0: (*:0:*), is kept as an italic note in the Kannada text.]*
 
@@ -11213,7 +11685,7 @@ In the first sūkta of this maṇḍala, seen by the sage Gṛtsamada, there are
 
 *Gist:* The second maṇḍala, of Gṛtsamada, has four anuvākas; the first has eleven sūktas; the first sūkta has sixteen ṛks, to Agni, in Jagatī metre.
 
-**Anuvāda (Kannada)** of Sāyaṇa's introduction to Sūkta 1 of Maṇḍala 2. The first maṇḍala, seen by the sages called शतर्चिनरॆंब (*śatarcinarèṃba*) (the word printed), has been explained; now the second maṇḍala, seen by the sage Gṛtsamada, is explained. The second maṇḍala begins with the sūkta त्वमग्नेद्युभिः (*tvamagnedyubhiḥ*) (as printed). In this maṇḍala there are four anuvākas. Among them, in the first anuvāka there are eleven sūktas; among those sūktas, त्वमग्ने म्यभिः (*tvamagne myabhiḥ*) (as printed, a misreading of the same words) is the first sūkta. It has sixteen ṛks. Gṛtsamada, the seer of the maṇḍala, is the sage of this sūkta; this sage Gṛtsamada, first born as the son of Śunahotra in the Aṅgiras family, was once, while performing a sacrifice, carried off by asuras and then rescued by Indra. Afterwards, according to Indra's word, he became the son of the sage named Śunaka in the Bhṛgu family and famous by the name Gṛtsamada. In the Anukramaṇikā:
+**Anuvāda (Kannada)** of Sāyaṇa's introduction to Sūkta 1 of Maṇḍala 2. The first maṇḍala, seen by the sages called शतर्चिनरॆंब (*śatarcinarèṃba*) (the word printed), has been explained; now the second maṇḍala, seen by the sage Gṛtsamada, is explained. The second maṇḍala begins with the sūkta त्वमग्नेद्युभिः (*tvamagnedyubhiḥ*). In this maṇḍala there are four anuvākas. Among them, in the first anuvāka there are eleven sūktas; among those sūktas, त्वमग्ने म्यभिः (*tvamagne myabhiḥ*) is the first sūkta. It has sixteen ṛks. Gṛtsamada, the seer of the maṇḍala, is the sage of this sūkta; this sage Gṛtsamada, first born as the son of Śunahotra in the Aṅgiras family, was once, while performing a sacrifice, carried off by asuras and then rescued by Indra. Afterwards, according to Indra's word, he became the son of the sage named Śunaka in the Bhṛgu family and famous by the name Gṛtsamada. In the Anukramaṇikā:
 
 य अंगिरसः शौनहोत्रो भूत्वा भार्गवः शौनकोऽभवत्स गृत्समदो द्वितीयं मंडलमपश्यदिति (*ya aṃgirasaḥ śaunahotro bhūtvā bhārgavaḥ śaunako 'bhavatsa gṛtsamado dvitīyaṃ maṃḍalamapaśyaditi*);
 
@@ -11342,7 +11814,7 @@ That is: आशु मत्तु शु (*āśu mattu śu*) are *kṣipra* nam
 
 ...quickly harms (burns) enemies, or quickly provides what the sacrificer needs; this is the meaning.
 
-Or the word *śuk* is formed from the root *śuc*, which gives the sense "shine". Here the nominative case is used in the sense of the ablative. *ā* is the prefix. Therefore, if in आ+शुशुक्षणिः (*ā+śuśukṣaṇiḥ*) the word *śuśukṣaṇi* is taken to indicate the desired meaning (*cikīrṣita*), the word *āśuśukṣaṇiḥ* means one (Agni) who desires to shine all around. Or the word *śuciḥ* may be formed from the root *śocati*, meaning "shine". In this context there is room for the meanings stated above. Besides, the word *śuciḥ* has another meaning: *śuciḥ* means what is sacred, pure, free from sin; this is another meaning. On this view अ+अशुशुक्षणिः==आशुशुक्षणिः (*a+aśuśukṣaṇiḥ==āśuśukṣaṇiḥ*) means one free from sin (Agni). (अ denotes negetive. As there are two अ s, two negetives make an affirmative ; Sinless) (*(a denotes negetive. As there are two a s, two negetives make an affirmative ; Sinless)*) (as printed). The Nirukta authors approve this kind of meaning.
+Or the word *śuk* is formed from the root *śuc*, which gives the sense "shine". Here the nominative case is used in the sense of the ablative. *ā* is the prefix. Therefore, if in आ+शुशुक्षणिः (*ā+śuśukṣaṇiḥ*) the word *śuśukṣaṇi* is taken to indicate the desired meaning (*cikīrṣita*), the word *āśuśukṣaṇiḥ* means one (Agni) who desires to shine all around. Or the word *śuciḥ* may be formed from the root *śocati*, meaning "shine". In this context there is room for the meanings stated above. Besides, the word *śuciḥ* has another meaning: *śuciḥ* means what is sacred, pure, free from sin; this is another meaning. On this view अ+अशुशुक्षणिः==आशुशुक्षणिः (*a+aśuśukṣaṇiḥ==āśuśukṣaṇiḥ*) means one free from sin (Agni). (अ denotes negetive. As there are two अ s, two negetives make an affirmative ; Sinless) (*(a denotes negetive. As there are two a s, two negetives make an affirmative ; Sinless)*). The Nirukta authors approve this kind of meaning.
 
 द्युभि: अहोभि: (*dyubhi: ahobhi:*): on the days fit for sacrifice, such as the full moon and the new moon, Agni is produced by churning for the sacrifice; therefore, addressing Agni, it is said that you are born on such days.
 
@@ -11463,7 +11935,7 @@ While reciting the *rākṣoghna* sūkta, if Agni is born after one ṛk has bee
 तत्समृद्धं आ स्वै योन्‌नौ निषीदत्त्विति एष ह ना अस्य स्वो योनिर्य- (*tatsamṛddhaṃ ā svai yonnau niṣīdattviti eṣa ha nā asya svo yonirya-*)
 दग्निरग्नेः ॥ (*dagniragneḥ ‖*)
 
-Up to here the six ṛks used for the churning of Agni (the six ṛks अभित्वा (*abhitvā*), महीद्यौः (*mahīdyauḥ*), त्वामग्ने (*tvāmagne*), तमुत्वा (*tamutvā*) and उत ब्रुवंतु (*uta bruvaṃtu*)) have been stated (as printed); and now
+Up to here the six ṛks used for the churning of Agni (the six ṛks अभित्वा (*abhitvā*), महीद्यौः (*mahīdyauḥ*), त्वामग्ने (*tvāmagne*), तमुत्वा (*tamutvā*) and उत ब्रुवंतु (*uta bruvaṃtu*)) have been stated; and now
 
 आ यं हस्ते न खादिनं शिशुं जातं न बिभ्रति । विशामग्निं स्वध्वरं ॥ (*ā yaṃ haste na khādinaṃ śiśuṃ jātaṃ na bibhrati | viśāmagniṃ svadhvaraṃ ‖*)
 (ऋ. सं. ६-१६-४०) (*(ṛ. saṃ. 6-16-40)*)
@@ -11474,14 +11946,12 @@ Up to here the six ṛks used for the churning of Agni (the six ṛks अभि�
 
 *Running head (as supplied): [388 सायणभाष्यसहिता [ मं. २. अ. १. सू १] (*[388 sāyaṇabhāṣyasahitā [ maṃ. 2. a. 1. sū 1]*).*
 
-*(Continuation of the Brāhmaṇa rules for churning Agni in the Special Topics of Ṛk 1, from mid-sentence at the end of the previous page.)*
-
 ...As a newborn child is lifted in the hands, the priests lift in their hands the Agni born in the fire-stick. The main purport is that this Agni in the form of a child plays the chief part in the sacrifice made by the people and consumes the oblations and the like. The use of the word for "hand" in the first pāda means: the priests churn this Agni with their hands; therefore it is said that they lift him in their hands. In the second pāda the example of a newborn child is given for the Agni that has just been born. The word न (*na*) used here indicates the sense of assent, like ओं (*oṃ*). In ordinary language the word न (*na*) indicates only the sense of prohibition; but in the Vedas this word indicates the sense of prohibition, of comparison and of assent; here the sense of assent is meant. And the word देवानां (*devānāṃ*) may be understood as mantras that propound the deities, or, by the transposition of letters, as वेदानां (*vedānāṃ*), "of the Vedas". Now the eighth ṛk of the churning of Agni, that is,
 
 प्र देवं देववीतये भरता वसुवित्तमं । आ स्वे योन् नि षीदतु ॥ (*pra devaṃ devavītaye bharatā vasuvittamaṃ | ā sve yon ni ṣīdatu ‖*)
 (ऋ. सं. ६-१६-४१) (*(ṛ. saṃ. 6-16-41)*)
 
-(The reference is printed ऋ. सं. ६-१६-४१ (*ṛ. saṃ. 6-16-41*), as supplied.) the Hotṛ recites. "O priests, now place the Agni who has been born in his own place, the fire-pit called Āhavanīya; may he sit there in the place that is Agni's own": this ṛk with that meaning is suited to the rite of placing Agni in the Āhavanīya pit. Here, in accordance with the *praiṣa* mantra recited in every rite, the Hotṛ recites the mantra suited to that rite and of the right meaning. How: as soon as Agni is born, the Adhvaryu says to the Hotṛ the *praiṣa* mantra जातायानुब्रू ३ हि (*jātāyānubrū 3 hi*); in reply the Hotṛ recites the suited ṛk उत ब्रुवंतु जंतवः (*uta bruvaṃtu jaṃtavaḥ*). In the same way, when the Agni that has been born is placed in the pit called Āhavanīya, as soon as the Adhvaryu says the *praiṣa* mantra प्रह्रियमाणायानुब्रू३ हि (*prahriyamāṇāyānubrū3 hi*), the Hotṛ recites the ṛk प्र देवं देवनीतये (*pra devaṃ devanītaye*) (as printed), which is right for that occasion. It is to be understood that it goes thus in every rite. In the Taittirīya Saṃhitā of the Yajurveda, on this matter:
+(The reference is printed ऋ. सं. ६-१६-४१ (*ṛ. saṃ. 6-16-41*), as supplied.) the Hotṛ recites. "O priests, now place the Agni who has been born in his own place, the fire-pit called Āhavanīya; may he sit there in the place that is Agni's own": this ṛk with that meaning is suited to the rite of placing Agni in the Āhavanīya pit. Here, in accordance with the *praiṣa* mantra recited in every rite, the Hotṛ recites the mantra suited to that rite and of the right meaning. How: as soon as Agni is born, the Adhvaryu says to the Hotṛ the *praiṣa* mantra जातायानुब्रू ३ हि (*jātāyānubrū 3 hi*); in reply the Hotṛ recites the suited ṛk उत ब्रुवंतु जंतवः (*uta bruvaṃtu jaṃtavaḥ*). In the same way, when the Agni that has been born is placed in the pit called Āhavanīya, as soon as the Adhvaryu says the *praiṣa* mantra प्रह्रियमाणायानुब्रू३ हि (*prahriyamāṇāyānubrū3 hi*), the Hotṛ recites the ṛk प्र देवं देवनीतये (*pra devaṃ devanītaye*), which is right for that occasion. It is to be understood that it goes thus in every rite. In the Taittirīya Saṃhitā of the Yajurveda, on this matter:
 
 आग्नये मध्यमानायानुब्रूहीत्याह सावित्रीमृचमन्वाह सॆवितृप्रसूत (*āgnaye madhyamānāyānubrūhītyāha sāvitrīmṛcamanvāha sèvitṛprasūta*)
 एवैनं मंथति जातायानुब्रूहि प्रह्रियमाणायानुब्रूहीत्याह (*evainaṃ maṃthati jātāyānubrūhi prahriyamāṇāyānubrūhītyāha*)
@@ -11552,7 +12022,7 @@ Here it was said in the sentence above "even if he is not a Brāhmaṇa as the �
 तृतीयो बहुयाज्याख्यश्च तुर्थोऽशौतयाजकः । (*tṛtīyo bahuyājyākhyaśca turtho 'śautayājakaḥ |*)
 पंचमो ग्रामयाजी च षष्ठो ब्रह्मबंधुः स्मृतः ॥ (*paṃcamo grāmayājī ca ṣaṣṭho brahmabaṃdhuḥ smṛtaḥ ‖*)
 
-On the question who the non-Brāhmaṇas are, the sage named शातातप (*śātātapa*) has spoken as follows. The first, राजभृत्य (*rājabhṛtya*), are those who depend on the king for their livelihood and serve him. The second are those who live by buying and selling and the like, who keep a shop and live by selling goods. The third are those who, although they have income sufficient for a livelihood, from the greed to earn more wealth make it their occupation to have sacrifices (or priestly work) performed for anyone at all; they are called बहुयाजि (*bahuyāji*). The fourth, अश्लौतयाजक (*aślautayājaka*), are those who, although accomplished in the study of the Veda for performing Śrauta acts, that is, sacrifices and the like, do not engage in the Śrauta rites nor have them performed for others, but engage only in the inferior Smārta rites. The fifth, ग्रामयाजक (*grāmayājaka*), are those who, in villages or cities, for greed of money have sacrifices performed for anyone, whether worthy or unworthy; they are called village-and-city priests (as printed, ग्रामनगरयाजक (*grāmanagarayājaka*)). The sixth, ब्रह्मबंधु (*brahmabaṃdhu*), are those who do not perform at the proper time the twilight rites and the like at sunrise and sunset; they are called *brahmabandhu*. The rite performed by these six kinds of priests is what is called above अब्राह्मणोक्त (*abrāhmaṇokta*) or दुरुक्कोक्त (*durukkokta*) (as printed).
+On the question who the non-Brāhmaṇas are, the sage named शातातप (*śātātapa*) has spoken as follows. The first, राजभृत्य (*rājabhṛtya*), are those who depend on the king for their livelihood and serve him. The second are those who live by buying and selling and the like, who keep a shop and live by selling goods. The third are those who, although they have income sufficient for a livelihood, from the greed to earn more wealth make it their occupation to have sacrifices (or priestly work) performed for anyone at all; they are called बहुयाजि (*bahuyāji*). The fourth, अश्लौतयाजक (*aślautayājaka*), are those who, although accomplished in the study of the Veda for performing Śrauta acts, that is, sacrifices and the like, do not engage in the Śrauta rites nor have them performed for others, but engage only in the inferior Smārta rites. The fifth, ग्रामयाजक (*grāmayājaka*), are those who, in villages or cities, for greed of money have sacrifices performed for anyone, whether worthy or unworthy; they are called village-and-city priests (as printed, ग्रामनगरयाजक (*grāmanagarayājaka*)). The sixth, ब्रह्मबंधु (*brahmabaṃdhu*), are those who do not perform at the proper time the twilight rites and the like at sunrise and sunset; they are called *brahmabandhu*. The rite performed by these six kinds of priests is what is called above अब्राह्मणोक्त (*abrāhmaṇokta*) or दुरुक्कोक्त (*durukkokta*).
 
 ता एतास्त्रयोदशान्वाह रूपसमृद्धा एतद्वै यज्ञस्य समृद्धं यद्रू- (*tā etāstrayodaśānvāha rūpasamṛddhā etadvai yajñasya samṛddhaṃ yadrū-*)
 पसमृद्धं यत्कर्म क्रियमाणमृगभिवदति । तासां त्रिःप्रथमामन्वाह (*pasamṛddhaṃ yatkarma kriyamāṇamṛgabhivadati | tāsāṃ triḥprathamāmanvāha*)
@@ -11567,8 +12037,6 @@ On the question who the non-Brāhmaṇas are, the sage named शातातप 
 ### Printed p. 392
 
 *Running head (as supplied): [392 सायणभाष्यसहिता [ मं. २ अ. १. सू १] (*[392 sāyaṇabhāṣyasahitā [ maṃ. 2 a. 1. sū 1]*).*
-
-*(Continuation of the Aitareya Brāhmaṇa summary of the thirteen churning ṛks, from mid-sentence at the end of the previous page.)*
 
 ...the churning of Agni, the birth of Agni, taking Agni and placing him in the Āhavanīya, and joining him there with the Āhavanīya fire: all these rites being carried out completely by the recitation of ṛks suited to the occasion is called रूपसमृद्धि (*rūpasamṛddhi*). Of these thirteen ṛks the first ṛk (the ṛk अभि त्वा देव सवितः (*abhi tvā deva savitaḥ*)) and the last ṛk (the ṛk यज्ञेन यज्ञमयजंत देवाः (*yajñena yajñamayajaṃta devāḥ*)) must be recited three times by the Hotṛ. Therefore in all, seventeen ṛks have been recited in this work of churning Agni. Prajāpati is of the nature of the number seventeen. For twelve months and five ṛks (seasons) together make one year; that year is Prajāpati; therefore he who knows the meaning of these ṛks, placed in Prajāpati, attains prosperity. By reciting the first and the last ṛks three times each, the binding (the knots) of the sacrifice becomes firm and tight and has room to stay steady without slipping: so it is set forth in the Aitareya Brāhmaṇa (ऐ. ब्रा. ३-५ (*ai. brā. 3-5*)) on the work of churning Agni. The procedure of churning Agni is complete (as printed: अग्नि निर्मंथनविधियु समाप्तवु (*agni nirmaṃthanavidhiyu samāptavu*)).
 
@@ -11711,7 +12179,7 @@ You, Agni, are Indra, the showerer (of bounties) on the good ; you are the adora
 
 वृषभः— कामानां वर्षिता (*vṛṣabhaḥ— kāmānāṃ varṣitā*): the showerer of wishes, one who gives the desired objects.
 
-इंद्रो वृषभः सतां असि (*iṃdro vṛṣabhaḥ satāṃ asi*): you are one who grants desired objects to good men, like Indra. Or इंद्रो सतां असि (*iṃdro satāṃ asi*) (as printed): you are reckoned the best among all good men; this is the purport.
+इंद्रो वृषभः सतां असि (*iṃdro vṛṣabhaḥ satāṃ asi*): you are one who grants desired objects to good men, like Indra. Or इंद्रो सतां असि (*iṃdro satāṃ asi*): you are reckoned the best among all good men; this is the purport.
 
 विष्णुरुरुगायः—बहुभिर्गीयमानो विष्णुरसि (*viṣṇururugāyaḥ—bahubhirgīyamāno viṣṇurasi*): like Viṣṇu you are sung by many on the matter of your qualities.
 
@@ -11747,8 +12215,6 @@ You, Agni, are Indra, the showerer (of bounties) on the good ; you are the adora
 ### Printed p. 398
 
 *Running head (as supplied): [398 सायणभाष्यसहिता [मं. २. अ. १. सू. १] (*[398 sāyaṇabhāṣyasahitā [maṃ. 2. a. 1. sū. 1]*).*
-
-*(Continuation of the bhāṣya of Ṛk 4 of Sūkta 1 of Maṇḍala 2, from mid-sentence at the end of the previous page.)*
 
 > देवोऽसि । यतः सत्पतिः सतामभिमतप्रदानेन पालयिता अतोऽर्यमा भवसि ।
 > दातृत्वं चार्यन्नो लिंगं । अर्यमेति तमाहुर्यो ददातिति । यस्यार्यवन्नो
@@ -11848,9 +12314,9 @@ You, Agni, are Twashtri, (the giver) of great wealth to (your) worshipper : thes
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 5)**
 
-त्वष्टा—फलस्य साधु संपदयिता (*tvaṣṭā—phalasya sādhu saṃpadayitā*) (as printed): for this word the bhāṣyakāra has taken the sense of one who well provides the sacrificers with the fruit of sacrificial rites and the like. Or the word *tvaṣṭā* may also be said to mean the divine craftsman named त्वष्टनामकनाद देवशिल्पि (*tvaṣṭanāmakanāda devaśilpi*). As the divine craftsman (printed तृष्ण (*tṛṣṇa*)) makes for the gods the implements they need, in the same way you (Agni) too are one who gives all kinds of wealth and prosperity to the gods and to men: this is the purport.
+त्वष्टा—फलस्य साधु संपदयिता (*tvaṣṭā—phalasya sādhu saṃpadayitā*): for this word the bhāṣyakāra has taken the sense of one who well provides the sacrificers with the fruit of sacrificial rites and the like. Or the word *tvaṣṭā* may also be said to mean the divine craftsman named त्वष्टनामकनाद देवशिल्पि (*tvaṣṭanāmakanāda devaśilpi*). As the divine craftsman (printed तृष्ण (*tṛṣṇa*)) makes for the gods the implements they need, in the same way you (Agni) too are one who gives all kinds of wealth and prosperity to the gods and to men: this is the purport.
 
-ग्नावः— ग्नावो याः स्तुतिवाचः संति तास्तव स्वभूताः (*gnāvaḥ— gnāvo yāḥ stutivācaḥ saṃti tāstava svabhūtāḥ*): the word ग्नाः (*gnāḥ*) is read among the names of speech (नि. २-२३ (*ni. 2-23*); the print has वाज्ञाम (*vājñāma*), as printed). Since all praise sentences are on your behalf, the purport is that you are of the very form of the praise sentences.
+ग्नावः— ग्नावो याः स्तुतिवाचः संति तास्तव स्वभूताः (*gnāvaḥ— gnāvo yāḥ stutivācaḥ saṃti tāstava svabhūtāḥ*): the word ग्नाः (*gnāḥ*) is read among the names of speech (नि. २-२३ (*ni. 2-23*); the print has वाज्ञाम (*vājñāma*)). Since all praise sentences are on your behalf, the purport is that you are of the very form of the praise sentences.
 
 #### Ṛk 6
 
@@ -11871,8 +12337,6 @@ You, Agni, are Twashtri, (the giver) of great wealth to (your) worshipper : thes
 *(Continuation of the Saṃhitā of Ṛk 6 of Sūkta 1 of Maṇḍala 2, after the two lines committed at the end of the previous window.)*
 
 > त्वं वातैररुण्यर्यासि शंगयस्त्वं पूषा विधतः पासि नु त्मना ॥ ६ ॥
-
-*[The last word of the Saṃhitā, which stood alone on the next line, is joined to its line. No Pada label is printed in the supplied text; the following lines are the Pada, given as a block with the standard label inserted.]*
 
 **॥ पदपाठः ॥**
 
@@ -11923,11 +12387,9 @@ O Agni, you, of the form of Rudra, are the Āditya of the great heaven. You are 
 
 You, Agni, are Rudra, the expeller (of foes) from the expanse of heaven; you are the strength of the Maruts, you are supreme over (sacrificial) food, you, who are pleasantly domiciled (in the hall of sacrifice), go with ruddy horses, (fleet as) the wind ; as Pushan, you cherish, of your own will, those, who offer worship.
 
-*(The printed English reads "sacrifi-cial" with a printed hyphen; joined as "sacrificial".)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 6)**
 
-रुद्रः— रुद्दुःखं दुःखरेतुर्वा पापादिः । तस्य द्रावयिता (*rudraḥ— rudduḥkhaṃ duḥkhareturvā pāpādiḥ | tasya drāvayitā*) (as printed): रुत् (*rut*) means sorrow. What is the cause of sorrow is sin. Because he drives away that sin, this god has the name Rudra. Since in the Taittirīya Saṃhitā of the Yajurveda it is said रुद्रो ना एष यदग्निः (*rudro nā eṣa yadagniḥ*) (तै. सं. ५-४-३ (*tai. saṃ. 5-4-3*)), the purport is that this Agni is of the very form of Rudra. Or रौति मामनिष्टा नरा दुःखे पतिष्यंतीति रुद्रः (*rauti māmaniṣṭā narā duḥkhe patiṣyaṃtīti rudraḥ*): because men, not worshipping me, Agni, with sacrifices and the like, become vessels of sorrow, such an Agni has the name Rudra. In the Nirukta also:
+रुद्रः— रुद्दुःखं दुःखरेतुर्वा पापादिः । तस्य द्रावयिता (*rudraḥ— rudduḥkhaṃ duḥkhareturvā pāpādiḥ | tasya drāvayitā*): रुत् (*rut*) means sorrow. What is the cause of sorrow is sin. Because he drives away that sin, this god has the name Rudra. Since in the Taittirīya Saṃhitā of the Yajurveda it is said रुद्रो ना एष यदग्निः (*rudro nā eṣa yadagniḥ*) (तै. सं. ५-४-३ (*tai. saṃ. 5-4-3*)), the purport is that this Agni is of the very form of Rudra. Or रौति मामनिष्टा नरा दुःखे पतिष्यंतीति रुद्रः (*rauti māmaniṣṭā narā duḥkhe patiṣyaṃtīti rudraḥ*): because men, not worshipping me, Agni, with sacrifices and the like, become vessels of sorrow, such an Agni has the name Rudra. In the Nirukta also:
 
 रुद्रो रौतीति सतः । रोरूयमाणो द्रवतीति वा रोदयतेर्वा । यद- (*rudro rautīti sataḥ | rorūyamāṇo dravatīti vā rodayatervā | yada-*)
 रुदत्तद्रुद्रस्य रुद्रत्वं इति काठकं । यदरोदीत्तद्रुद्रस्य रुद्रत्वं इति (*rudattadrudrasya rudratvaṃ iti kāṭhakaṃ | yadarodīttadrudrasya rudratvaṃ iti*)
@@ -11940,9 +12402,9 @@ Yāska has given the etymology so. Following this, Sāyaṇa has explained the w
 
 *Running head (as supplied): [कि. २. अ. ५. व. १८ ] ऋग्वेदसंहिता 403 (*[ki. 2. a. 5. va. 18 ] ṛgvedasaṃhitā 403*), as printed.*
 
-*Rudra* means रौति-स्तनयित्तु शब्दं करोतीति रुद्रः (*rauti-stanayittu śabdaṃ karotīti rudraḥ*): because he makes a sound like the thunder of a cloud, he has the name Rudra; or रोरूयमाणो द्रवति (*rorūyamāṇo dravati*): one who moves about in the midst of the cloud making sound; or रोदयतेर्वा (*rodayatervā*): one who does deeds that make enemies weep and makes them weep; thus the meaning has been explained. And यदरुदत् तद्रुद्रत्वं (*yadarudat tadrudratvaṃ*): following the famous history in the Kāṭhaka Saṃhitā that he wept, distressed on seeing his father Prajāpati struck by arrows; or following the idea यदरोदीत् तम्म्रुद्रस्य रुद्रत्वं (*yadarodīt tammrudrasya rudratvaṃ*) (as printed) belonging to the Maitrāyaṇīya branch, because he wept this god has the name Rudra; thus they have explained the etymology of the word Rudra (नि. १०-७ (*ni. 10-7*)). Sāyaṇa, in giving the meaning of the word Rudra, has put it somewhat differently: because at the time of dissolution he makes everyone weep, or because he destroys the sorrow called *saṃsāra*, or because he is propounded by the Upaniṣads in the form of sound, or because he teaches the knowledge of the self to those who worship by it, or because he destroys ignorance that covers knowledge like pitch darkness that covers light, this god deserves the name Rudra; thus he has explained the meaning of the word Rudra according to the different meanings of the word रुत् (*rut*). We have explained this etymology of the word Rudra and its various meanings, in places suited to the context, in ऋ. सं. भाग 5 पेजु 589, भाग 6 पेजु 350, भाग 9 पेजु 101, भाग 10 पेजु 379; भाग 13 पेजु 541 (*ṛ. saṃ. bhāga 5 peju 589, bhāga 6 peju 350, bhāga 9 peju 101, bhāga 10 peju 379; bhāga 13 peju 541*).
+*Rudra* means रौति-स्तनयित्तु शब्दं करोतीति रुद्रः (*rauti-stanayittu śabdaṃ karotīti rudraḥ*): because he makes a sound like the thunder of a cloud, he has the name Rudra; or रोरूयमाणो द्रवति (*rorūyamāṇo dravati*): one who moves about in the midst of the cloud making sound; or रोदयतेर्वा (*rodayatervā*): one who does deeds that make enemies weep and makes them weep; thus the meaning has been explained. And यदरुदत् तद्रुद्रत्वं (*yadarudat tadrudratvaṃ*): following the famous history in the Kāṭhaka Saṃhitā that he wept, distressed on seeing his father Prajāpati struck by arrows; or following the idea यदरोदीत् तम्म्रुद्रस्य रुद्रत्वं (*yadarodīt tammrudrasya rudratvaṃ*) belonging to the Maitrāyaṇīya branch, because he wept this god has the name Rudra; thus they have explained the etymology of the word Rudra (नि. १०-७ (*ni. 10-7*)). Sāyaṇa, in giving the meaning of the word Rudra, has put it somewhat differently: because at the time of dissolution he makes everyone weep, or because he destroys the sorrow called *saṃsāra*, or because he is propounded by the Upaniṣads in the form of sound, or because he teaches the knowledge of the self to those who worship by it, or because he destroys ignorance that covers knowledge like pitch darkness that covers light, this god deserves the name Rudra; thus he has explained the meaning of the word Rudra according to the different meanings of the word रुत् (*rut*). We have explained this etymology of the word Rudra and its various meanings, in places suited to the context, in ऋ. सं. भाग 5 पेजु 589, भाग 6 पेजु 350, भाग 9 पेजु 101, भाग 10 पेजु 379; भाग 13 पेजु 541 (*ṛ. saṃ. bhāga 5 peju 589, bhāga 6 peju 350, bhāga 9 peju 101, bhāga 10 peju 379; bhāga 13 peju 541*).
 
-असुरः—शत्रुणां निरसिता (*asuraḥ—śatruṇāṃ nirasitā*) (as printed): "one who repels enemies"; this is an epithet either of Agni or of the word Rudra (the printed word is विशेषणदप (*viśeṣaṇadapa*)). Or असुर्बलं तस्य दातादित्यरूपश्च । त्वमसि (*asurbalaṃ tasya dātādityarūpaśca | tvamasi*): *asu* means strength, and Agni is praised: you are of the Āditya form that gives that strength. The *asuratva* of Agni in relation to heaven is stated in the ṛk
+असुरः—शत्रुणां निरसिता (*asuraḥ—śatruṇāṃ nirasitā*): "one who repels enemies"; this is an epithet either of Agni or of the word Rudra (the printed word is विशेषणदप (*viśeṣaṇadapa*)). Or असुर्बलं तस्य दातादित्यरूपश्च । त्वमसि (*asurbalaṃ tasya dātādityarūpaśca | tvamasi*): *asu* means strength, and Agni is praised: you are of the Āditya form that gives that strength. The *asuratva* of Agni in relation to heaven is stated in the ṛk
 
 उत वा दिवो आसुराय मन्म प्रान्थांसीव यज्यवे भरध्वं । (*uta vā divo āsurāya manma prānthāṃsīva yajyave bharadhvaṃ |*)
 (ऋ. सं. ५-४१-३) (*(ṛ. saṃ. 5-41-3)*)
@@ -11952,7 +12414,7 @@ The word *asura* is a synonym of the word *rākṣasa* in the Purāṇas and the
 बृहच्छ्रवा असुरो बर्हणा कृतः पुरो हरिभ्यां वृषभो रथो हि षः । (*bṛhacchravā asuro barhaṇā kṛtaḥ puro haribhyāṃ vṛṣabho ratho hi ṣaḥ |*)
 (ऋ. सं. १-५४-३) (*(ṛ. saṃ. 1-54-3)*)
 
-In this ṛk the word *asura* is an epithet of Indra. Here too, as said in that ṛk, one meaning is आसुरः— शत्रूणां निरसिता (*āsuraḥ— śatrūṇāṃ nirasitā*) (as printed), and another यद्वा आसुः प्राणो बलं (*yadvā āsuḥ prāṇo balaṃ*) (the supplied text ends here, in the middle of the sentence, at the end of the window).
+In this ṛk the word *asura* is an epithet of Indra. Here too, as said in that ṛk, one meaning is आसुरः— शत्रूणां निरसिता (*āsuraḥ— śatrūṇāṃ nirasitā*), and another यद्वा आसुः प्राणो बलं (*yadvā āsuḥ prāṇo balaṃ*) (the supplied text ends here, in the middle of the sentence, at the end of the window).
 
 ### Printed p. 404
 
@@ -12062,8 +12524,6 @@ In such ṛks (ऋ. सं. १-१०६-१ (*ṛ. saṃ. 1-106-1*)), when the
 
 *Running head (as supplied): [अ. २. आ. ५. व. १८.] ऋग्वेदसंहिता 407 (*[a. 2. ā. 5. va. 18.] ṛgvedasaṃhitā 407*).*
 
-*(Continuation of the bhāṣya of Ṛk 7 of Sūkta 1 of Maṇḍala 2, from mid-word at the end of the previous page.)*
-
 > यानां धनानां मणिमुक्तादीनां धारयितासि । तथा हे नृपते नृणां पालकाग्ने
 > त्वं भगो भजनीयः सन् वस्वो वसुनो धनस्येशिषे । समर्थो भवसि दातुं । यो
 > यजमानो दमे यज्ञगृहे ते त्वामविधत् परिचरति तस्य पायुः पालकस्त्वमसि ॥
@@ -12104,7 +12564,7 @@ Besides, Yāska has given the explanation for the ṛk द्रविणोद�
 द्रविणसस्तस्मात् पिब त्विति वा । यज्ञेषु देवमीळते । याचंति स्तुवंति, (*draviṇasastasmāt piba tviti vā | yajñeṣu devamīḷate | yācaṃti stuvaṃti,*)
 वर्धयंति पूजयंतीति वा ॥ (*vardhayaṃti pūjayaṃtīti vā ‖*)
 
-That is, the priests who desire wealth, oblations and the like pray to you, called Draviṇodāḥ, in the sacrifices, to drink soma; this is the main meaning. Here, although *draviṇodāḥ* is the nominative singular, how did it become an epithet of the word देवं (*devaṃ*), the accusative singular? The words must be supplied so as to give the sense द्रविणोदा यः देवः तं देवं (*draviṇodā yaḥ devaḥ taṃ devaṃ*), "that god who is the giver of wealth". द्रविणसः (*draviṇasaḥ*): since they pray to the god, for the sake of worshipping the deity, for wealth or oblations, the word द्रविणिसः (*draviṇisaḥ*) (as printed) means priests; and ईळते (*īḷate*) may be said to have many meanings: they beg, praise, extol, worship.
+That is, the priests who desire wealth, oblations and the like pray to you, called Draviṇodāḥ, in the sacrifices, to drink soma; this is the main meaning. Here, although *draviṇodāḥ* is the nominative singular, how did it become an epithet of the word देवं (*devaṃ*), the accusative singular? The words must be supplied so as to give the sense द्रविणोदा यः देवः तं देवं (*draviṇodā yaḥ devaḥ taṃ devaṃ*), "that god who is the giver of wealth". द्रविणसः (*draviṇasaḥ*): since they pray to the god, for the sake of worshipping the deity, for wealth or oblations, the word द्रविणिसः (*draviṇisaḥ*) means priests; and ईळते (*īḷate*) may be said to have many meanings: they beg, praise, extol, worship.
 
 तत्को द्रविणोदा इंद्र इति क्रौष्टुकिः । (*tatko draviṇodā iṃdra iti krauṣṭukiḥ |*)
 स बलधनयोर्दातृतमस्तस्य च सर्वा बलकृतिः ॥ (*sa baladhanayordātṛtamastasya ca sarvā balakṛtiḥ ‖*)
@@ -12155,8 +12615,6 @@ In these ṛks the words सहसस्पुत्र (*sahasasputra*), सह
 ### Printed p. 410
 
 *Running head (as supplied): [410 सायणभाष्यसहिता [मं. २. ४. १. सू. १.] (*[410 sāyaṇabhāṣyasahitā [maṃ. 2. 4. 1. sū. 1.]*), as printed, with a stray ೪.*
-
-*(No grammar page of Ṛk 7 and no Ṛk heading is printed at the head of this page; it opens with the label line of the Saṃhitā, printed twice, followed by the Saṃhitā of Ṛk 8, the verse numeral ೮ being printed at its end. The first of the two label lines is kept as a note in the Kannada text.)*
 
 #### Ṛk 8
 
@@ -12212,8 +12670,6 @@ You are the accomplisher, as substitute, of the desired objects, tenfold, hundre
 
 The people adore you, Agni, the protector of the people in their dwellings ; they propitiate you as a benevolent sovereign ; leader of a radiant host, you are lord over all offerings ; you are the distributor of tens, and hundreds, and thousands (of good things).
 
-*(The printed English reads "dwel-ings" with a printed hyphen; joined as "dwellings".)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 8)**
 
 सुविदत्रं (*suvidatraṃ*): formed with the prefix सु (*su*) from the root विद ज्ञाने (*vida jñāne*), this word means one with good knowledge.
@@ -12260,7 +12716,7 @@ The people adore you, Agni, the protector of the people in their dwellings ; the
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). पितरं पालकनाद (*pitaraṃ pālakanāda*) (the protector (the entry is printed without a dash)). त्वां—निन्नन्नु (*tvāṃ—ninnannu*) (you). नरः—यजमानरु (*naraḥ—yajamānaru*) (the sacrificers). इष्टिभिः—यागादिगळिंद (पितृवन्नु पूजिसुवंतॆ पूजिसुत्तारॆ) (*iṣṭibhiḥ—yāgādigaḷiṃda (pitṛvannu pūjisuvaṃtè pūjisuttārè)*) (by sacrifices and the like (they worship as one worships a father)). तनूरुचं—शरीरक्कॆ कांति यन्नु कॊडतक्क (*tanūrucaṃ—śarīrakkè kāṃti yannu kòḍatakka*) (the one who gives lustre to the body). त्वां—निन्नन्नु (*tvāṃ—ninnannu*) (you). शर्मा—कर्मगळिंद (*śarmā—karmagaḷiṃda*) (by rites). भ्रात्राय—सहोदरनंतॆयू उपचरिसुत्तारॆ (*bhrātrāya—sahodaranaṃtèyū upacarisuttārè*) (as a brother (they serve)). यः—याव यजमाननु (*yaḥ—yāva yajamānanu*) (which sacrificer). ते—निन्नन्नु (*te—ninnannu*) (you). अविधत्—उपचरिसुत्तानॆयो (अवनिगॆ) (*avidhat—upacarisuttānèyo (avanigè)*) (serves (him)). त्वं—नीनु (*tvaṃ—nīnu*) (you). पुत्रः - पुत्रनागि (*putraḥ - putranāgi*) (as son). भवसि—आगुत्तीयॆ (*bhavasi—āguttīyè*) (you become). त्वं—नीनु (*tvaṃ—nīnu*) (you). सखा—स्नेहित नंतॆ (*sakhā—snehita naṃtè*) (like a friend). सुशेवः—सुखकारियागिरुत्ता (*suśevaḥ—sukhakāriyāgiruttā*) (while being a giver of comfort). अधृषः—आसक्तनागिरुत्तलू (*adhṛṣaḥ—āsaktanāgiruttalū*) (while being attached (as printed)). पासि—रक्षिसुत्तीयॆ. (*pāsi—rakṣisuttīyè.*) (you protect).
+अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). पितरं पालकनाद (*pitaraṃ pālakanāda*) (the protector (the entry is printed without a dash)). त्वां—निन्नन्नु (*tvāṃ—ninnannu*) (you). नरः—यजमानरु (*naraḥ—yajamānaru*) (the sacrificers). इष्टिभिः—यागादिगळिंद (पितृवन्नु पूजिसुवंतॆ पूजिसुत्तारॆ) (*iṣṭibhiḥ—yāgādigaḷiṃda (pitṛvannu pūjisuvaṃtè pūjisuttārè)*) (by sacrifices and the like (they worship as one worships a father)). तनूरुचं—शरीरक्कॆ कांति यन्नु कॊडतक्क (*tanūrucaṃ—śarīrakkè kāṃti yannu kòḍatakka*) (the one who gives lustre to the body). त्वां—निन्नन्नु (*tvāṃ—ninnannu*) (you). शर्मा—कर्मगळिंद (*śarmā—karmagaḷiṃda*) (by rites). भ्रात्राय—सहोदरनंतॆयू उपचरिसुत्तारॆ (*bhrātrāya—sahodaranaṃtèyū upacarisuttārè*) (as a brother (they serve)). यः—याव यजमाननु (*yaḥ—yāva yajamānanu*) (which sacrificer). ते—निन्नन्नु (*te—ninnannu*) (you). अविधत्—उपचरिसुत्तानॆयो (अवनिगॆ) (*avidhat—upacarisuttānèyo (avanigè)*) (serves (him)). त्वं—नीनु (*tvaṃ—nīnu*) (you). पुत्रः - पुत्रनागि (*putraḥ - putranāgi*) (as son). भवसि—आगुत्तीयॆ (*bhavasi—āguttīyè*) (you become). त्वं—नीनु (*tvaṃ—nīnu*) (you). सखा—स्नेहित नंतॆ (*sakhā—snehita naṃtè*) (like a friend). सुशेवः—सुखकारियागिरुत्ता (*suśevaḥ—sukhakāriyāgiruttā*) (while being a giver of comfort). अधृषः—आसक्तनागिरुत्तलू (*adhṛṣaḥ—āsaktanāgiruttalū*) (while being attached). पासि—रक्षिसुत्तीयॆ. (*pāsi—rakṣisuttīyè.*) (you protect).
 
 *[As supplied, the label line of the Bhāvārtha reads बावार्थ (*bāvārtha*); standard label inserted.]*
 
@@ -12272,15 +12728,11 @@ O Agni, the sacrificers serve you, the protector, by sacrifices and other rites 
 
 *Running head (as supplied): [अ. २. अ ५. व. १८] ऋग्वेदसंहिता 413 (*[a. 2. a 5. va. 18] ṛgvedasaṃhitā 413*).*
 
-*(Continuation of the Bhāvārtha of Ṛk 9 of Sūkta 1 of Maṇḍala 2, from mid-sentence at the end of the previous page.)*
-
 ...for the sacrificer who serves you, you are a helper in the form of a son; and you protect, remaining attached and giving comfort, like a friend.
 
 **Printed English translation**
 
 (Devout) men (worship) you, Agni, as a father, with secred rites; they (cherish) you, who are the illuminator of the body, with acts (of kindness), as a brother ; you are as a son to him who propitiates you, and you protect us, a faithful and firm friend.
-
-*(The printed English reads "secred" for "sacred" [sic] and ends a line with a printed hyphen in "protect-"; it is reproduced as supplied, the line-end hyphen being joined.)*
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 9)**
 
@@ -12288,7 +12740,7 @@ In this ṛk Agni is praised with words that indicate love and trust: father, br
 
 पितरं—पालकं (*pitaraṃ—pālakaṃ*): one who protects people like a father. The use of the word "father" here indicates Agni's love and trust towards the people who worship him.
 
-तनूरुचं—शरीराणां दीपकं, शरीरेषु दीप्त्यमानं वैश्वानरात्मना (*tanūrucaṃ—śarīrāṇāṃ dīpakaṃ, śarīreṣu dīptyamānaṃ vaiśvānarātmanā*) (as printed): one who shines in the bodies of creatures in the form of heat. The heat in the bodies of creatures is the very form of Agni. The digesting of food and the like in the stomach is also the work of Agni. Agni, being in such a form, has the name Vaiśvānara fire.
+तनूरुचं—शरीराणां दीपकं, शरीरेषु दीप्त्यमानं वैश्वानरात्मना (*tanūrucaṃ—śarīrāṇāṃ dīpakaṃ, śarīreṣu dīptyamānaṃ vaiśvānarātmanā*): one who shines in the bodies of creatures in the form of heat. The heat in the bodies of creatures is the very form of Agni. The digesting of food and the like in the stomach is also the work of Agni. Agni, being in such a form, has the name Vaiśvānara fire.
 
 त्वं पुत्रो भवसि यस्तेऽविधत् (*tvaṃ putro bhavasi yaste 'vidhat*): the purport is that to the man who serves you with sacrifices and the like you are dear and a protector like a son.
 
@@ -12368,8 +12820,6 @@ You, Agni, are (ever) resplendent, and are to be glorified when present ; you ar
 ### Printed p. 416
 
 *Running head (as supplied): [416 सायणभाष्यसहिता [मं. २ अ. १. सू. १.] (*[416 sāyaṇabhāṣyasahitā [maṃ. 2 a. 1. sū. 1.]*).*
-
-*(No grammar page of Ṛk 10 is present at the head of this page; it opens directly with the Saṃhitā of Ṛk 11, the verse numeral ೧೧ being printed at its end.)*
 
 #### Ṛk 11
 
@@ -12470,8 +12920,6 @@ You, divine Agni, are Aditi to the donor of the oblation; you are Hotra and Bhar
 
 *Running head (as supplied): [अ. २. अ. ५. व. १९ ] ऋग्वेदसंहिता 419 (*[a. 2. a. 5. va. 19 ] ṛgvedasaṃhitā 419*).*
 
-*(Continuation of Ṛk 12 of Sūkta 1 of Maṇḍala 2: the Bhāvārtha follows the Pratipadārtha of the previous page.)*
-
 **भावार्थ (Bhāvārtha)**
 
 O Agni, when you are well nourished you become the supreme accomplisher of food. In your attractive form, red and the like, pleasing to behold, fortunes lie hidden. You yourself are the accomplisher of food. You carry us across sin; you are great and of the form of wealth, of manifold forms, spread out and extensive everywhere.
@@ -12528,8 +12976,6 @@ When, well-cherished Agni, you are (the giver of) excellent food : in your desir
 
 अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). त्वां—निन्नन्नु (*tvāṃ—ninnannu*) (you). आदित्यासः—अदितिपुत्रराद इंद्रादिगळु (*ādityāsaḥ—aditiputrarāda iṃdrādigaḷu*) (the Ādityas, Indra and the other sons of Aditi). आस्यः—हविस्सन्नु भक्षिसुव मुखवन्नागि (माडिकॊंडरु) (*āsyaḥ—havissannu bhakṣisuva mukhavannāgi (māḍikòṃḍaru)*) (as the mouth that eats the oblation (made); printed "āsyaḥ", the Pada reads otherwise). कवे—क्रांतप्रज्ञनाद अग्निये (*kave—krāṃtaprajñanāda agniye*) (O Kavi, Agni of far-reaching wisdom). त्वां—निन्नन्ने (*tvāṃ—ninnanne*) (you alone). शुचयः—प्रकाशमानराद देवतॆगळु (*śucayaḥ—prakāśamānarāda devatègaḷu*) (the resplendent gods). जिह्वां—आस्वादनॆमाडतक्क नालिगॆ यन्नागि (*jihvāṃ—āsvādanèmāḍatakka nāligè yannāgi*) (as the tongue with which to taste). चक्रिरे—माडिकॊंडरु (*cakrire—māḍikòṃḍaru*) (they have made). त्वां—निन्नन्ने (*tvāṃ—ninnanne*) (you alone). रातिषाचः—हविस्सिन रूपद धनवन्नु हॊंदिद देवतॆगळु (*rātiṣācaḥ—havissina rūpada dhanavannu hòṃdida devatègaḷu*) (the gods who have obtained wealth in the form of the oblation). अध्वरेषु—यज्ञगळल्लि (*adhvareṣu—yajñagaḷalli*) (at the sacrifices). सश्चिते—सेविसुत्तारॆ (*saścite—sevisuttārè*) (they serve (printed "saścite")). त्वे—निन्नल्लि (निन्न मूलकवे) (*tve—ninnalli (ninna mūlakave)*) (in you (through you)). देवाः—सकल देवतॆगळू (*devāḥ—sakala devatègaḷū*) (all the gods). आहुतं—अर्पितवाद (*āhutaṃ—arpitavāda*) (offered). हविः—हविस्सन्नु (*haviḥ—havissannu*) (the oblation). अदंति— भक्षिसुत्तारॆ. (*adaṃti— bhakṣisuttārè.*) (they eat).
 
-*(The printed Pratipadārtha has the word for "tongue" divided by a line break, joined here in the gloss; two printed forms differ from the Pada and are kept as printed.)*
-
 **भावार्थ (Bhāvārtha)**
 
 O Kavi Agni, Indra and the other gods have made you both their mouth that eats the oblation and their tongue that tastes. The gods who have obtained wealth in the form of the oblation serve you alone at the sacrifices. All the gods eat the oblation offered to them through you alone.
@@ -12546,8 +12992,6 @@ The Adityas have made, you Agni, their mouth ; the pure (deities) have made you 
 
 *Running head (as supplied): [अ. २. अ. ५ व. १९.] ऋग्वेदसंहिता 421 (*[a. 2. a. 5 va. 19.] ṛgvedasaṃhitā 421*).*
 
-*(The printed words for "therefore" and "oblation" in this passage are misspelt in the print and are left as printed.)*
-
 त्वां जिह्वां शुचयश्च क्रिरे कवे (*tvāṃ jihvāṃ śucayaśca krire kave*): as said before, the resplendent gods have made you, Agni, their tongue. That is, the gods eat the oblations and the like only through your mouth (through offering in you), and they taste with your tongue (flame). Such is the purport.
 
 त्वां रातिषाचः अध्वरेषु सश्चिरे (*tvāṃ rātiṣācaḥ adhvareṣu saścire*): at the sacrifices all the gods assemble, look to you alone and rely on you in order to obtain their oblation. The gods partake of the oblations and the like that the sacrificers offer in you.
@@ -12555,8 +12999,6 @@ The Adityas have made, you Agni, their mouth ; the pure (deities) have made you 
 त्वे देवाः हवि: आदंति आहुतं (*tve devāḥ havi: ādaṃti āhutaṃ*): the gods eat the oblation that is offered in you (in Agni). Although the matters stated in the four pādas of this ṛk are described by different words, the meaning is all one: the gods eat, through Agni, only the oblations and the like offered in Agni.
 
 #### Ṛk 14
-
-*[A figure line of the supplied text, an image repeating the Saṃhitā and Pada of this ṛk, was viewed. One word, the verb "you are born", appears there with a different conjunct than in the machine text, in both the Saṃhitā and the Pada; both are corrected to the image, as noted in the Kannada text. The machine text prints the closing mark of the Pada twice; the repeat is kept as a note. Lines broken at the line end are joined.]*
 
 **॥ संहितापाठः ॥**
 
@@ -12586,8 +13028,6 @@ The Adityas have made, you Agni, their mouth ; the pure (deities) have made you 
 
 *Gist:* Immortal, benevolent gods eat the offering through Agni's mouth; mortals taste the juicy food through him; he is the embryo of plants, producing food.
 
-*(The bhāṣya ends with a grammatical remark on the form of the third-case singular of the word for "mouth" and on the accent of the case ending; it is transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). त्वे—निन्नल्लि (*tve—ninnalli*) (in you). विश्वे—समस्तवाद (*viśve—samastavāda*) (all). अमृतासः—मरणधर्म रहितरादवरू (*amṛtāsaḥ—maraṇadharma rahitarādavarū*) (the immortals, free from the nature of death). अद्रुहः—लोकक्कॆ हितवन्नॆसगुववरू आद (*adruhaḥ—lokakkè hitavannèsaguvavarū āda*) (the benefactors of the world). देवाः—देवतॆगळु (*devāḥ—devatègaḷu*) (the gods). आसा—निन्न मुखदिंद (*āsā—ninna mukhadiṃda*) (through your mouth). आहुतं—यज्ञदल्लि अर्पिसिद (*āhutaṃ—yajñadalli arpisida*) (offered in the sacrifice). हविः—हविस्सन्नु (*haviḥ—havissannu*) (the oblation). अदंति—भक्षिसुत्तारॆ (*adaṃti—bhakṣisuttārè*) (they eat). मर्ताः—मानवरु (*martāḥ—mānavaru*) (mortals, human beings). त्वया—निन्न सहायदिंदले (*tvayā—ninna sahāyadiṃdale*) (by your help). आसुतिं—रसरूपवाद अन्नादिगळन्नु (*āsutiṃ—rasarūpavāda annādigaḷannu*) (the food and the like in the form of juice). स्वदंतॆ—तिन्नुत्तारॆ (*svadaṃtè—tinnuttārè*) (they taste (printed "svadante")). शुचिः—कांतियुतनाद (*śuciḥ—kāṃtiyutanāda*) (of radiant lustre). त्वं—नीनु (*tvaṃ—nīnu*) (you). वीरुधां—लतादिगळ (*vīrudhāṃ—latādigaḷa*) (of the plants and creepers). गर्भः—गर्भरूपदल्लि अवुगळ नडुवॆ इद्दु (*garbhaḥ—garbharūpadalli avugaḷa naḍuvè iddu*) (as the embryo, being in their midst). जज्जिषे—सस्याद्यन्नवन्नु उत्पादनॆमाडुत्तीयॆ. (*jajjiṣe—sasyādyannavannu utpādanèmāḍuttīyè.*) (you produce the food of plants and the like (the word printed is the verb "you are born", with the Saṃhitā and Pada form corrected to the image, as noted)).
@@ -12606,17 +13046,13 @@ What was stated in the previous ṛk, namely that the gods eat the oblations thr
 
 अमृतासः— अमरधर्माणः । (*amṛtāsaḥ— amaradharmāṇaḥ |*) Those who are without death; it is a tradition that the gods have no death. In the Ṛgveda the gods are called by the word *amṛta* and human beings by the word *marta* मर्त अथवा (*marta athavā*)
 
-*(The supplied text ends here, in the middle of the sentence, at the end of the last line of p. 422; the Special Topics of Ṛk 14 continue in the next window.)*
-
 ### Printed p. 423
 
 *Running head (as supplied): [अ. २. अ. ५. व. १९.] ऋग्वेदसंहिता 423 (*[a. 2. a. 5. va. 19.] ṛgvedasaṃhitā 423*).*
 
-*(Continuation of the Special Topics of Ṛk 14, from mid-sentence at the end of the previous page. A line-end hyphen inside the Nirukta quotation is joined.)*
-
 ...or मर्त्य (*martya*) (*martya*). Therefore the word *amṛta* in the first half of this ṛk is an adjective of the word *devāḥ* (gods). In the second half the word *martāsaḥ* denotes human beings.
 
-अद्रुहः— अद्रोद्धारः । (*adruhaḥ— adroddhāraḥ |*) (as printed) Since the gods plan harm to no one, they are praised with the adjective *adruhaḥ*.
+अद्रुहः— अद्रोद्धारः । (*adruhaḥ— adroddhāraḥ |*) Since the gods plan harm to no one, they are praised with the adjective *adruhaḥ*.
 
 आसुतिं—रसरूपमन्नादिकं । (*āsutiṃ—rasarūpamannādikaṃ |*) Food, soma and the like, edible or drinkable foodstuffs.
 
@@ -12673,8 +13109,6 @@ O Agni, of excellent birth and divine self, you have joined the gods by your str
 
 You are associated, Agni, by your vigour, with those (goods) [sic] ; divine, well-born Agni, you exceed (them in strength), for the (sacrificial) food that is here prepared is, by your power, subsequently diffused through both regions, heaven and earth.
 
-*(The printed "goods" is evidently a misprint for "gods".)*
-
 ### Printed p. 425
 
 *Running head (as supplied): [अ. २. अ. ५ व. १९ ] ऋग्वेदसंहिता 425 (*[a. 2. a. 5 va. 19 ] ṛgvedasaṃhitā 425*).*
@@ -12701,13 +13135,9 @@ You are associated, Agni, by your vigour, with those (goods) [sic] ; divine, wel
 > ये । स्तोतृभ्यः । गोऽग्रां । अश्वपेशसं । अग्ने । रातिं । उपसृजंति । सूरयः ।
 > अस्मान् । च । तान् । च । प्र । हि । नेषि । वस्यः । आ । बृहत् । वदेम । विदथे । सुवीराः ॥ १६ ॥
 
-*(The supplied text ends here, at the end of the Pada of Ṛk 16 on p. 425; the bhāṣya follows in the next window. Saṃhitā and Pada lines split at the line end are joined.)*
-
 ### Printed p. 426
 
 *Running head (as supplied): [426 सायणभाष्यसहिता [मं. २. अ. १ सू. १ (*[426 sāyaṇabhāṣyasahitā [maṃ. 2. a. 1 sū. 1*).*
-
-*(Continuation of Ṛk 16, the last ṛk of Sūkta 1 of Maṇḍala 2: its bhāṣya follows the Pada of the previous page.)*
 
 *[As supplied, the label line of the bhāṣya reads सायणभ-ष,ं (*sāyaṇabha-ṣa,ṃ*), inside the quoted block; standard label inserted.]*
 
@@ -12728,8 +13158,6 @@ You are associated, Agni, by your vigour, with those (goods) [sic] ; divine, wel
 
 अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). ये—यारु (*ye—yāru*) (those who). सूरयः—सद्बुद्धियिंद प्रेरितरागिद्दारॆयो अंतह यजमानरु (*sūrayaḥ—sadbuddhiyiṃda preritarāgiddārèyo aṃtaha yajamānaru*) (the wise sacrificers, inspired by good intellect). स्तोतृभ्यः—स्तुतिकर्तरिगॆ (*stotṛbhyaḥ—stutikartarigè*) (to the praisers). गोअग्रां—गोवुगळे मुख्यवागिरुवुदू (*goagrāṃ—govugaḷe mukhyavāgiruvudū*) (a gift in which cows are principal). अश्वपेशसं.—अश्वदिंद निरूपिसल्पडुवुदू आद (*aśvapeśasaṃ.—aśvadiṃda nirūpisalpaḍuvudū āda*) (characterised by horses (printed with a full stop before the dash)). रातिं—दानवन्नु (*rātiṃ—dānavannu*) (the gift). उपसृजंति—कॊडुत्तारॆ (*upasṛjaṃti—kòḍuttārè*) (they give). तांश्च—यजमानरन्नू (*tāṃśca—yajamānarannū*) (the sacrificers). आस्मांश्च—ऋत्विक्कुगळाद नम्मन्नू (*āsmāṃśca—ṛtvikkugaḷāda nammannū*) (and us, the priests (printed with a long first vowel)). वस्यः—उत्तमवाद स्वर्गादि स्थानक्कॆ (*vasyaḥ—uttamavāda svargādi sthānakkè*) (to the best place, heaven and the like). आ प्र हि नेषि—=तिशयवाद रीतियल्लि करॆदुकॊंडु होगु (*ā pra hi neṣi—=tiśayavāda rītiyalli karèdukòṃḍu hogu*) (lead us in an excessive manner (the first letter of the word for "excessive" is printed as an equals sign, which is marked with a query in the Kannada text)). सुवीराः—श्रेष्ठवाद पुत्रादिगळिंद कूडिद नावु (*suvīrāḥ—śreṣṭhavāda putrādigaḷiṃda kūḍida nāvu*) (we, accompanied by excellent sons and the like). विदथे यज्ञदल्लि (*vidathe yajñadalli*) (in the sacrifice (printed without a dash)). बृहत्—महत्तूरितवाद मंत्रवन्नु (*bṛhat—mahattūritavāda maṃtravannu*) (the great, greatness-filled (mantra)). वदेम—पठिसुवॆवु (*vadema—paṭhisuvèvu*) (we shall recite).
 
-*(The doubt in the Pratipadārtha is one printed sign, an equals sign in place of the first letter of the word for "excessive", marked with a query in the Kannada text; the entry is kept as supplied.)*
-
 **भावार्थ (Bhāvārtha)**
 
 O Agni, the sacrificers, inspired by good intellect, give to the praisers a gift consisting of cows and horses. Lead those sacrificers, and us, the priests, in an excellent manner to the best place, heaven and the like. We, accompanied by excellent sons and the like, will recite a great mantra at the sacrifice.
@@ -12737,8 +13165,6 @@ O Agni, the sacrificers, inspired by good intellect, give to the praisers a gift
 **Printed English translation**
 
 The pious are they who present, as a gift, to the reciters of your praises, an excellent cow and an excellent horse; do you, Agni, lead both us and them to the best of abodes, (or heaven) ,that we and our worthy descendants may repeat the solemn prayer to you at the sacrifice.
-
-*(The printed English divides "descendants" by a line break and a hyphen, joined here; the printed space before the comma after "(or heaven)" is as supplied.)*
 
 *[As supplied, the label line of the Special Topics reads विशेषविवरगळु (*viśeṣavivaragaḷu*); standard label inserted.]*
 
@@ -12778,8 +13204,6 @@ In this ṛk, the last of this sūkta, the sage prays to Agni for the fulfilment
 
 *Running head (as supplied): [428 सायणभाष्यसहिता [ मं. २. अ.१ . सू २.] (*[428 sāyaṇabhāṣyasahitā [ maṃ. 2. a.1 . sū 2.]*).*
 
-*(Continuation of the Anuvāda, from mid-sentence at the end of the previous page.)*
-
 Śrauta Sūtra, in the sūtra यज्ञेन वर्धतेत्याग्निमारुतं (*yajñena vardhatetyāgnimārutaṃ*) (आ. ७-४ (*ā. 7-4*)). And on the second day of the sacrifices called Pṛṣṭha and Abhiplava-ṣaḍaha too, this sūkta is used for the nivid mantras of the deity Jātavedas, as indicated by the sentence चातर्विंशिकं तृतीयसवनं (*cātarviṃśikaṃ tṛtīyasavanaṃ*).
 
 **Sūkta 2 — heading lines (printed as plain lines)**
@@ -12816,13 +13240,9 @@ In this ṛk, the last of this sūkta, the sage prays to Agni for the fulfilment
 
 *Gist (of the part supplied):* Sacrificers or priests are to make Agni Jātavedas grow by the sacrifice, and worship him with oblation and extended praise.
 
-*(The supplied text ends here, in the middle of the bhāṣya of Ṛk 1 on p. 428, at the word meaning "worship"; the rest of the bhāṣya follows in the next window.)*
-
 ### Printed p. 429
 
 *Running head (as supplied): [अ. २. आ ५. व. २०] ऋग्वेदसंहिता 429 (*[a. 2. ā 5. va. 20] ṛgvedasaṃhitā 429*).*
-
-*(Continuation of the bhāṣya of Ṛk 1 of Sūkta 2 of Maṇḍala 2, as a quoted block, from the Pada-pāṭha section of the previous page.)*
 
 > कीदृशं तं । समिधानं । समिध्यमानं । सुप्रयसं । शोभनान्नं । स्वर्णरं । स्वर्गे
 > नेतव्या यजमाना यस्य तादृशं । यद्वा स्वरिति सर्वपर्यायः । स्तुतीनां नेतारः
@@ -12844,13 +13264,11 @@ Make Agni, who is well kindled, who has excellent food, who leads the sacrificer
 
 Exalt with sacrifice, Agni, who knows all that has been born ; worship him with oblations, and with ample praise ; him who is well kindled, well fed, much lauded, resplendent, the conveyer of oblations; the giver gf [sic] strength (to the body).
 
-*(The printed "gf" is a misprint for "of" [sic].)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 1)**
 
 यज्ञेन—यागेन । (*yajñena—yāgena |*) Sāyaṇa has explained the meaning thus: *yajña* is the rite of offering the substance in the form of oblation into Agni with a deity in view, and the sacrificers who satisfy Agni by performing this rite make Agni grow.
 
-Yāska has read the word *yajña* among the fifteen names of sacrifice beginning with यज्ञः वेनः ऎंबिवे (*yajñaḥ venaḥ èṃbive*) (as printed) (नि. ३-१९ (*ni. 3-19*)) and has explained it: यज्ञः कस्मात् प्रख्यातं कर्मेति नैरुक्ताः । या इच्छो भवतीति वा, यजुरुन्नतो भवतीति वा, बहुकृष्णाजिन इत्यौपमन्यवो, यजूंष्येनं नयंतीति वा । (*yajñaḥ kasmāt prakhyātaṃ karmeti nairuktāḥ | yā iccho bhavatīti vā, yajurunnato bhavatīti vā, bahukṛṣṇājina ityaupamanyavo, yajūṃṣyenaṃ nayaṃtīti vā |*) (rendered after the Kannada explanation that follows: "Why is it *yajña*? A famous rite, say the Nairuktas; or ... (the printed second clause is as supplied); or because the *yajus* verses lead it"; the words as printed are kept). In the world and in the Veda it is well known as the rite of worshipping deities such as Agni by the offering of oblations. (The sentence continues on the next page.)
+Yāska has read the word *yajña* among the fifteen names of sacrifice beginning with यज्ञः वेनः ऎंबिवे (*yajñaḥ venaḥ èṃbive*) (नि. ३-१९ (*ni. 3-19*)) and has explained it: यज्ञः कस्मात् प्रख्यातं कर्मेति नैरुक्ताः । या इच्छो भवतीति वा, यजुरुन्नतो भवतीति वा, बहुकृष्णाजिन इत्यौपमन्यवो, यजूंष्येनं नयंतीति वा । (*yajñaḥ kasmāt prakhyātaṃ karmeti nairuktāḥ | yā iccho bhavatīti vā, yajurunnato bhavatīti vā, bahukṛṣṇājina ityaupamanyavo, yajūṃṣyenaṃ nayaṃtīti vā |*) (rendered after the Kannada explanation that follows: "Why is it *yajña*? A famous rite, say the Nairuktas; or ... (the printed second clause is as supplied); or because the *yajus* verses lead it"; the words as printed are kept). In the world and in the Veda it is well known as the rite of worshipping deities such as Agni by the offering of oblations. (The sentence continues on the next page.)
 
 ### Printed p. 430
 
@@ -12874,7 +13292,7 @@ The Nirukta-writer (Yāska) says: जातवेदाः कस्मात्
 
 ...or one who is worthy of many kinds of praise; thus the power of Agni is described in two senses of this word. And the meaning that many people praise Agni is also explained. (A line-end hyphen inside the quoted Sanskrit above is joined.)
 
-द्युक्षं—दीप्तं द्युनिवासिनं वा । (*dyukṣaṃ—dīptaṃ dyunivāsinaṃ vā |*) Taking it to mean that Agni is radiant, or dwells in the middle region, and explaining the meaning that without the grace of this Agni living beings would have no bodily strength under the words वृजिनेषु धूर्षदं (*vṛjineṣu dhūrṣadaṃ*) (as printed), Sāyaṇa has also described the experience of the world: अग्निपाटवे सति शारीरं बलं भवतीति प्रसिद्धं (*agnipāṭave sati śārīraṃ balaṃ bhavatīti prasiddhaṃ*) (as printed) (it is well known that when fire is sound, bodily strength exists).
+द्युक्षं—दीप्तं द्युनिवासिनं वा । (*dyukṣaṃ—dīptaṃ dyunivāsinaṃ vā |*) Taking it to mean that Agni is radiant, or dwells in the middle region, and explaining the meaning that without the grace of this Agni living beings would have no bodily strength under the words वृजिनेषु धूर्षदं (*vṛjineṣu dhūrṣadaṃ*), Sāyaṇa has also described the experience of the world: अग्निपाटवे सति शारीरं बलं भवतीति प्रसिद्धं (*agnipāṭave sati śārīraṃ balaṃ bhavatīti prasiddhaṃ*) (it is well known that when fire is sound, bodily strength exists).
 
 In this ṛk the sage, the seer of the mantra, describes the many kinds of greatness of Agni, addresses the sacrificers and the priests, and instructs them: worship Agni, who is full of such greatness, with oblations and with cakes and cooked rice, and praise him with various kinds of praise.
 
@@ -12900,8 +13318,6 @@ In this ṛk the sage, the seer of the mantra, describes the many kinds of great
 > शीलेष्वहस्सु स्वसरणाधिकरणेषु गोष्ठेषु वा धेनवो वत्सं न । वत्समिव । किंच हे
 
 *Gist (of the part supplied):* Nights and days, that is the sacrificers at all times, long for Agni as cows long for the calf.
-
-*(The supplied text ends here, in the middle of the bhāṣya of Ṛk 2 on p. 431, after the words "moreover, O"; the rest follows in the next window. The Pada line is joined to its closing mark.)*
 
 ### Printed p. 432
 
@@ -12931,11 +13347,9 @@ O Agni, as cows in the stalls love the calf and long for its nearness, so the sa
 
 The mornings and evenings, Agni, are desirous (of worshipping) you, as cows in their stalls long for their calves: adored of many, you self-controlled, are verily spread through the sky : you (are present at all) the sacred rites of men, and shine brightly by night.
 
-*(The printed English divides "self-controlled" by a line break and a hyphen, joined here.)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 2)**
 
-नक्तीः-रात्रिः । उषसः-अहानि । (*naktīḥ-rātriḥ | uṣasaḥ-ahāni |*) *Nakti* means night; *uṣas* means days. In the first meaning the bhāṣya says सर्वासु रात्रिषु सर्वेष्टप्यहस्सु (*sarvāsu rātriṣu sarveṣṭapyahassu*) (as printed): in all nights and in all days as well Agni is desired to be worshipped by the sacrificers; this first meaning is explained for the sentence अभित्वा रात्रीरुषसो ववाशिरे (*abhitvā rātrīruṣaso vavāśire*). In the second meaning: यद्वा नक्तशब्दः सायंकालं लक्षयति । सायं प्रातरग्निहोत्रस्य सद्भावात् । (*yadvā naktaśabdaḥ sāyaṃkālaṃ lakṣayati | sāyaṃ prātaragnihotrasya sadbhāvāt |*) (or the word *nakta* denotes the evening, because the agnihotra exists in the evening and in the morning); thus the meaning "evening" is given for the word *nakta*. The performers of the sacrifice desire Agni every evening and every morning (the sentence continues on the next page)
+नक्तीः-रात्रिः । उषसः-अहानि । (*naktīḥ-rātriḥ | uṣasaḥ-ahāni |*) *Nakti* means night; *uṣas* means days. In the first meaning the bhāṣya says सर्वासु रात्रिषु सर्वेष्टप्यहस्सु (*sarvāsu rātriṣu sarveṣṭapyahassu*): in all nights and in all days as well Agni is desired to be worshipped by the sacrificers; this first meaning is explained for the sentence अभित्वा रात्रीरुषसो ववाशिरे (*abhitvā rātrīruṣaso vavāśire*). In the second meaning: यद्वा नक्तशब्दः सायंकालं लक्षयति । सायं प्रातरग्निहोत्रस्य सद्भावात् । (*yadvā naktaśabdaḥ sāyaṃkālaṃ lakṣayati | sāyaṃ prātaragnihotrasya sadbhāvāt |*) (or the word *nakta* denotes the evening, because the agnihotra exists in the evening and in the morning); thus the meaning "evening" is given for the word *nakta*. The performers of the sacrifice desire Agni every evening and every morning (the sentence continues on the next page)
 
 ### Printed p. 433
 
@@ -12945,13 +13359,13 @@ The mornings and evenings, Agni, are desirous (of worshipping) you, as cows in t
 
 यद्वा अहानि रात्रयश्च त्वामेव कामयंते होतुं काले कर्मणश्चोदनात् कालानां कामनमुपचर्यते । (*yadvā ahāni rātrayaśca tvāmeva kāmayaṃte hotuṃ kāle karmaṇaścodanāt kālānāṃ kāmanamupacaryate |*) (or the days and nights desire you alone, to offer the homa; since the rite is enjoined for its time, desire is attributed figuratively to the times). Even the inanimate nights and days, following the injunction that agnihotra is to be performed at the respective times, themselves desire Agni in order to worship him: thus the third meaning is explained. Since the injunction सायंप्रातरग्निहोत्रं जुहुयात् (*sāyaṃprātaragnihotraṃ juhuyāt*) teaches the necessary duty in the performance of agnihotra, the sage, the seer of the mantra, has expressed this same view.
 
-स्वसरेषु धेनवः वत्सं न (*svasareṣu dhenavaḥ vatsaṃ na*): in this sentence the word न (*na*) is a particle of comparison. For the word *svasara* (the print has स्वर (*svara*)) the bhāṣya explains two meanings: स्वयं सरणीलेषु अहस्सु (*svayaṃ saraṇīleṣu ahassu*) (as printed), days that pass of themselves; or सुखसरणाधिकरणेषु गोष्ठेषु वा (*sukhasaraṇādhikaraṇeṣu goṣṭheṣu vā*) (as printed), places where cows are tied, fit for comfortable movement.
+स्वसरेषु धेनवः वत्सं न (*svasareṣu dhenavaḥ vatsaṃ na*): in this sentence the word न (*na*) is a particle of comparison. For the word *svasara* (the print has स्वर (*svara*)) the bhāṣya explains two meanings: स्वयं सरणीलेषु अहस्सु (*svayaṃ saraṇīleṣu ahassu*), days that pass of themselves; or सुखसरणाधिकरणेषु गोष्ठेषु वा (*sukhasaraṇādhikaraṇeṣu goṣṭheṣu vā*), places where cows are tied, fit for comfortable movement.
 
-Yāska has read the word स्वसर (*svasara*) among the names of day (नि. २-२१ (*ni. 2-21*)) and has explained: स्वसराण्यहानि भवन्ति स्वयं सारीण्यपि वा (*svasarāṇyahāni bhavanti svayaṃ sārīṇyapi vā*) (the *svasaras* are days; or they go of themselves), and has given the example उस्रा इव स्वसराणि (*usrā iva svasarāṇi*) (नि ५-४ (*ni 5-4*)). The word स्वसर (*svasara*) is also read among the "graha" names (as printed) (नि. ३-१३ (*ni. 3-13*)). As milch cows long for their calves day and night in order to yield milk, so the sacrificers long for Agni at evening and morning for the offering of oblations: thus a comparison is made.
+Yāska has read the word स्वसर (*svasara*) among the names of day (नि. २-२१ (*ni. 2-21*)) and has explained: स्वसराण्यहानि भवन्ति स्वयं सारीण्यपि वा (*svasarāṇyahāni bhavanti svayaṃ sārīṇyapi vā*) (the *svasaras* are days; or they go of themselves), and has given the example उस्रा इव स्वसराणि (*usrā iva svasarāṇi*) (नि ५-४ (*ni 5-4*)). The word स्वसर (*svasara*) is also read among the "graha" names (नि. ३-१३ (*ni. 3-13*)). As milch cows long for their calves day and night in order to yield milk, so the sacrificers long for Agni at evening and morning for the offering of oblations: thus a comparison is made.
 
-Sāyaṇa has explained the word अरतिः (*aratiḥ*) as "one who pervades", and has described the meaning that Agni, described by many people, remaining in a fixed manner, like the sky in all regions, तत्रत्यानां हविः प्रदानाय्कॆव सर्वत्र व्याप्तः (*tatratyānāṃ haviḥ pradānāykèva sarvatra vyāptaḥ*) (as printed), pervading everywhere in order to offer oblations to the gods who are in the middle region, shines greatly at all times in the sacrifices performed by the sacrificers, in the morning and the other pressings, by the sentence मानुषा युगा क्षपः आ भासि (*mānuṣā yugā kṣapaḥ ā bhāsi*).
+Sāyaṇa has explained the word अरतिः (*aratiḥ*) as "one who pervades", and has described the meaning that Agni, described by many people, remaining in a fixed manner, like the sky in all regions, तत्रत्यानां हविः प्रदानाय्कॆव सर्वत्र व्याप्तः (*tatratyānāṃ haviḥ pradānāykèva sarvatra vyāptaḥ*), pervading everywhere in order to offer oblations to the gods who are in the middle region, shines greatly at all times in the sacrifices performed by the sacrificers, in the morning and the other pressings, by the sentence मानुषा युगा क्षपः आ भासि (*mānuṣā yugā kṣapaḥ ā bhāsi*).
 
-युगा युगानि । युगशब्दः कालोपलक्षकः । प्रातरादि सवनानि सर्वॆषु सवनेषु । (*yugā yugāni | yugaśabdaḥ kālopalakṣakaḥ | prātarādi savanāni sarvèṣu savaneṣu |*) (as printed) The word *yuga* denotes time, and by it the meaning "the morning, midday and third pressings" is explained.
+युगा युगानि । युगशब्दः कालोपलक्षकः । प्रातरादि सवनानि सर्वॆषु सवनेषु । (*yugā yugāni | yugaśabdaḥ kālopalakṣakaḥ | prātarādi savanāni sarvèṣu savaneṣu |*) The word *yuga* denotes time, and by it the meaning "the morning, midday and third pressings" is explained.
 
 By the word पुरुवार (*puruvāra*) it is explained that Agni is praised in many ways by many people.
 
@@ -13066,8 +13480,6 @@ Yāska has explained the meaning of the word *mitra*: मित्रः प्�
 
 *Running head (as supplied): [अ. २. अ. ५. व. २०. । ऋग्वेदसंहिता 437] (*[a. 2. a. 5. va. 20. | ṛgvedasaṃhitā 437]*).*
 
-*(Continuation of the Pratipadārtha of Ṛk 4, the entry at the end of the previous page being completed.)*
-
 चैतन्यवन्नुंटुमाडुववनू (*caitanyavannuṃṭumāḍuvavanū*) ((completing the previous entry) one who gives animation). पाथो न—उदकदंतॆ (*pātho na—udakadaṃtè*) (like water). पायुं—रक्षकनू (*pāyuṃ—rakṣakanū*) (the protector). उभे जानसी— सकलक्कू जननियराद द्यावापृथिविगळॆरडन्नू (*ubhe jānasī— sakalakkū jananiyarāda dyāvāpṛthivigaḷèraḍannū*) (both the parents of all, heaven and earth (printed "jānasī")). अनु - व्यापिसिरुववनू (*anu - vyāpisiruvavanū*) (pervading). रजसि—अंतरिक्षदल्लि आ उक्षमाणं—सर्वत्र वृष्टियन्नु सुरिसुववनू (*rajasi—aṃtarikṣadalli ā ukṣamāṇaṃ—sarvatra vṛṣṭiyannu surisuvavanū*) (in the atmosphere, pouring rain everywhere (two entries printed run together)). तं—पूज्यनू आद अग्नियन्नु (*taṃ—pūjyanū āda agniyannu*) (the worshipful Agni). स्वे-ह्वारे—स्वकीयवू निर्जनवू आद (*sve-hvāre—svakīyavū nirjanavū āda*) (of his own, solitary). दमे—यागगृहदल्लि (*dame—yāgagṛhadalli*) (in the sacrificial house). आ दधुः—स्थापिसुत्तारॆ. (*ā dadhuḥ—sthāpisuttārè.*) (they place).
 
 **भावार्थ (Bhāvārtha)**
@@ -13078,17 +13490,13 @@ The gods place in the sacrificial house, his own and solitary, that Agni who has
 
 They have placed him in his solitary dwelling, who is shedding moisture upon the earth ; resplendent as gold, traversing the firmament, animate with flames ; and pervading the two parents (of all things, heaven and earth) like refreshing water.
 
-*(The printed English divides "moisture" by a line break and a hyphen, joined here.)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 4)**
 
 चंद्रमिव सुरुचं उक्षमाणं तं दमे आ दधुः । (*caṃdramiva surucaṃ ukṣamāṇaṃ taṃ dame ā dadhuḥ |*) In this sentence, since the word *candra* is read among the fifteen names of gold (नि. २-१० (*ni. 2-10*)), Agni is very bright like gold (*hiraṇya*). And, being in the atmosphere, he pours rain-water everywhere; or, on the sacrificial altar in the form of the earth, he is satisfied with offering materials such as ghee: two meanings are described. For the word रजसि (*rajasi*) Yāska has given the meaning "night" (नि २-१८ (*ni 2-18*)) and "heaven and earth" (नि. ३-२२ (*ni. 3-22*)); Sāyaṇa has given here the meaning "heaven and earth".
 
 पाथो न पायुं (*pātho na pāyuṃ*): Agni, growing on the sacrificial altar by his limbs in the form of flames, and pervading the atmosphere too, protects everything as water does; भूम्यां होमाधारत्वेन स्थित्वा हविष्प्रापणाय द्युलोकगामिनं (*bhūmyāṃ homādhāratvena sthitvā haviṣprāpaṇāya dyulokagāminaṃ*): it is explained that he is a support for the homa on earth, moves in the atmosphere in order to offer the oblations to the gods, and, pervading both earth and atmosphere, protects everything.
 
-The word पृश्नि (*pṛśni*) is read among the six common names beginning with स्वः ऎंबिवे (*svaḥ èṃbive*) (as printed) (नि. २-१३ (*ni. 2-13*)). Sāyaṇa here describes under पृश्न्याः पतरं द्युलोकस्यांतरिक्षस्य गंतारं (*pṛśnyāḥ pataraṃ dyulokasyāṃtarikṣasya gaṃtāraṃ*) the meaning that Agni pervades and moves in the atmosphere.
-
-*(The supplied text ends here, at the end of p. 437; the Special Topics of Ṛk 4 may continue in the next window.)*
+The word पृश्नि (*pṛśni*) is read among the six common names beginning with स्वः ऎंबिवे (*svaḥ èṃbive*) (नि. २-१३ (*ni. 2-13*)). Sāyaṇa here describes under पृश्न्याः पतरं द्युलोकस्यांतरिक्षस्य गंतारं (*pṛśnyāḥ pataraṃ dyulokasyāṃtarikṣasya gaṃtāraṃ*) the meaning that Agni pervades and moves in the atmosphere.
 
 ### Printed p. 438
 
@@ -13099,8 +13507,6 @@ The word पृश्नि (*pṛśni*) is read among the six common names begi
 दमे (*dame*): the word is read among the names of house (नि. ३-१३ (*ni. 3-13*)). Here too it is used in the sense of a dwelling-house.
 
 #### Ṛk 5
-
-*[A figure line of the supplied text, an image repeating the Saṃhitā and Pada of this ṛk, was viewed. One word of the Saṃhitā shows a doubled letter in the image and is corrected to the image, as noted in the Kannada text; the other words agree with the machine text. Split lines of the Saṃhitā and Pada are joined.]*
 
 **॥ संहितापाठः ॥**
 
@@ -13136,8 +13542,6 @@ The word पृश्नि (*pṛśni*) is read among the six common names begi
 
 *Running head (as supplied): [अ. २. अ. ५. व. २०.] ऋग्वेदसंहिता 439 (*[a. 2. a. 5. va. 20.] ṛgvedasaṃhitā 439*).*
 
-*(Continuation of the Pratipadārtha of Ṛk 5, the entry at the end of the previous page being completed.)*
-
 वाद ज्वालॆयुळ्ळ अग्नियु (*vāda jvālèyuḷḷa agniyu*) ((completing the previous entry) having flames, Agni). वृधसानासु—दट्टवागि बॆळॆदिरुव ओषधिगळ पॊदॆयल्लि (*vṛdhasānāsu—daṭṭavāgi bèḷèdiruva oṣadhigaḷa pòdèyalli*) (in the thicket of densely grown plants). जर्भुरत्— दहिसुत्ता (*jarbhurat— dahisuttā*) (burning). स्तृभिः—नक्षत्रगळिंद (*stṛbhiḥ—nakṣatragaḷiṃda*) (with the stars). द्यौ: न - अंतरिक्षवन्नु कांतियुतवन्नागि माडुवंतॆ (*dyau: na - aṃtarikṣavannu kāṃtiyutavannāgi māḍuvaṃtè*) (as one makes the atmosphere bright (the head word is printed with a colon)). रोदसी अनु—द्यावापृथिविगळॆरडन्नू (*rodasī anu—dyāvāpṛthivigaḷèraḍannū*) (both heaven and earth). चितयत्—चैतन्ययुक्तवागुवंतॆ माडुत्तानॆ. (*citayat—caitanyayuktavāguvaṃtè māḍuttānè.*) (he makes them animate).
 
 **भावार्थ (Bhāvārtha)**
@@ -13150,17 +13554,17 @@ May he, the presenter of oblations (to the gods), be around all sacrifices ; men
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 5)**
 
-The meaning that Agni is the object denoted by the word होतृ (*hotṛ*), which denotes the priest called *hotṛ*, one of the priests, is given here for the word होता (*hotā*); the meaning "accomplisher of homa" is also explained. It is described that men worship this Agni हव्यैः गिरा यंजते (*havyaiḥ girā yaṃjate*) (as printed), with oblations and with praises, so that he may be pleased.
+The meaning that Agni is the object denoted by the word होतृ (*hotṛ*), which denotes the priest called *hotṛ*, one of the priests, is given here for the word होता (*hotā*); the meaning "accomplisher of homa" is also explained. It is described that men worship this Agni हव्यैः गिरा यंजते (*havyaiḥ girā yaṃjate*), with oblations and with praises, so that he may be pleased.
 
-हिरिशिप्रः—हरणशीलदीपोष्टीषो वा (*hiriśipraḥ—haraṇaśīladīpoṣṭīṣo vā*) (as printed): it is explained that Agni wears a charming and very radiant turban. Here the word शिप्र (*śipra*) is explained as "turban", and a ṛk in which this word is used in this sense is cited: अंसेषु वा ऋष्टयः पत्सु खादयो वक्षस्सु रुक्मा मरुतो रथे शुभः । (*aṃseṣu vā ṛṣṭayaḥ patsu khādayo vakṣassu rukmā maruto rathe śubhaḥ |*) अग्निभ्राजसो विद्युत्तो गभस्तोः शिप्राः शीर्षसु वितता हिरण्ययीः ॥ (*agnibhrājaso vidyutto gabhastoḥ śiprāḥ śīrṣasu vitatā hiraṇyayīḥ ‖*) (ऋ. सं. ५-५४-११ (*ṛ. saṃ. 5-54-11*)) (rendered loosely: on the shoulders spears, on the feet anklets, on the breasts golden ornaments; the Maruts are splendid on the chariot; fire-bright and flashing, with golden turbans spread on their heads).
+हिरिशिप्रः—हरणशीलदीपोष्टीषो वा (*hiriśipraḥ—haraṇaśīladīpoṣṭīṣo vā*): it is explained that Agni wears a charming and very radiant turban. Here the word शिप्र (*śipra*) is explained as "turban", and a ṛk in which this word is used in this sense is cited: अंसेषु वा ऋष्टयः पत्सु खादयो वक्षस्सु रुक्मा मरुतो रथे शुभः । (*aṃseṣu vā ṛṣṭayaḥ patsu khādayo vakṣassu rukmā maruto rathe śubhaḥ |*) अग्निभ्राजसो विद्युत्तो गभस्तोः शिप्राः शीर्षसु वितता हिरण्ययीः ॥ (*agnibhrājaso vidyutto gabhastoḥ śiprāḥ śīrṣasu vitatā hiraṇyayīḥ ‖*) (ऋ. सं. ५-५४-११ (*ṛ. saṃ. 5-54-11*)) (rendered loosely: on the shoulders spears, on the feet anklets, on the breasts golden ornaments; the Maruts are splendid on the chariot; fire-bright and flashing, with golden turbans spread on their heads).
 
-वृधसानासु जर्भुरत् (*vṛdhasānāsu jarbhurat*): प्रवर्धमानास्वोषधीषु ज्वालासु वा पूर्यमाणो यज्ञं गंता । यद्वा द्वितीयार्थे सप्तमी । वर्धमाना ओषधीः पुनः पुनः दर्ह । (*pravardhamānāsvoṣadhīṣu jvālāsu vā pūryamāṇo yajñaṃ gaṃtā | yadvā dvitīyārthe saptamī | vardhamānā oṣadhīḥ punaḥ punaḥ darha |*) (as printed) Agni, spreading in the growing herbs or in his own flames, enters the sacrificial house; and, since the seventh case in the word वृधसानासु (*vṛdhasānāsu*) has come in the sense of the second case, he is one who devours the growing herbs now and then: two kinds of meaning are explained.
+वृधसानासु जर्भुरत् (*vṛdhasānāsu jarbhurat*): प्रवर्धमानास्वोषधीषु ज्वालासु वा पूर्यमाणो यज्ञं गंता । यद्वा द्वितीयार्थे सप्तमी । वर्धमाना ओषधीः पुनः पुनः दर्ह । (*pravardhamānāsvoṣadhīṣu jvālāsu vā pūryamāṇo yajñaṃ gaṃtā | yadvā dvitīyārthe saptamī | vardhamānā oṣadhīḥ punaḥ punaḥ darha |*) Agni, spreading in the growing herbs or in his own flames, enters the sacrificial house; and, since the seventh case in the word वृधसानासु (*vṛdhasānāsu*) has come in the sense of the second case, he is one who devours the growing herbs now and then: two kinds of meaning are explained.
 
 ### Printed p. 440
 
 *Running head (as supplied): [440 सायणभाष्यसहिता [ मं २. अ. १. सू २.] (*[440 sāyaṇabhāṣyasahitā [ maṃ 2. a. 1. sū 2.]*).*
 
-दौ स्तृभिर्न रोदसी अनु चितयत् (*dau stṛbhirna rodasī anu citayat*) — नक्षत्रैरिव ज्वालाभिः विस्फुलिंगैश्च भुवमंतरिक्षं च व्याप्न्नोति (*nakṣatrairiva jvālābhiḥ visphuliṃgaiśca bhuvamaṃtarikṣaṃ ca vyāpnnoti*) (as printed; a line-end hyphen inside it is joined): it is described that Agni, as the stars pervade the atmosphere, pervades the earth and the atmosphere with his flames and sparks.
+दौ स्तृभिर्न रोदसी अनु चितयत् (*dau stṛbhirna rodasī anu citayat*) — नक्षत्रैरिव ज्वालाभिः विस्फुलिंगैश्च भुवमंतरिक्षं च व्याप्न्नोति (*nakṣatrairiva jvālābhiḥ visphuliṃgaiśca bhuvamaṃtarikṣaṃ ca vyāpnnoti*) (a line-end hyphen inside it is joined): it is described that Agni, as the stars pervade the atmosphere, pervades the earth and the atmosphere with his flames and sparks.
 
 #### Ṛk 6
 
@@ -13193,13 +13597,9 @@ The meaning that Agni is the object denoted by the word होतृ (*hotṛ*),
 
 सः—(ऎलै अग्निये) मेलॆ वर्णितवाद गुणगळुळ्ळ (*saḥ—(èlai agniye) melè varṇitavāda guṇagaḷuḷḷa*) (he, O Agni, having the qualities described above). नः—नम्म (*naḥ—namma*) (our). स्वस्तये—क्षेम क्कागि (*svastaye—kṣema kkāgi*) (for welfare). रेवत् रयिं—वृद्धियन्नु हॊंदि दानक्कॆ योग्यवाद धनवन्नु (*revat rayiṃ—vṛddhiyannu hòṃdi dānakkè yogyavāda dhanavannu*) (wealth that has increased and is fit for giving). आस्मासु—नमगॆ (*āsmāsu—namagè*) (to us). संददस्वान्.—कॊडुत्तलू (*saṃdadasvān.—kòḍuttalū*) (giving (printed with a full stop)). समिधानः—(नम्मिंद) प्रज्वलितनागियू (*samidhānaḥ—(nammiṃda) prajvalitanāgiyū*) ((by us) kindled). दीदिहि—प्रकाशिसु (*dīdihi—prakāśisu*) (shine).
 
-*(The supplied text ends here, in the middle of the Pratipadārtha of Ṛk 6, at the end of p. 440; the rest follows in the next window.)*
-
 ### Printed p. 441
 
 *Running head (as supplied): [अ. २. अ. ५. व. २ ] ऋग्वेदसंहिता 441 (*[a. 2. a. 5. va. 2 ] ṛgvedasaṃhitā 441*).*
-
-*(Continuation of the Pratipadārtha of Ṛk 6 of Sūkta 2 of Maṇḍala 2, from the entries after the last entry of the previous page.)*
 
 नः—नमगॆ (*naḥ—namagè*) (to us). सुविताय—उत्तमवाद फलवन्नु कॊडुवुदक्कागि (*suvitāya—uttamavāda phalavannu kòḍuvudakkāgi*) (for giving excellent fruit). रोदसी—द्यावापृथिविगळन्नु (*rodasī—dyāvāpṛthivigaḷannu*) (heaven and earth). आ कृणुष्ट—भोगप्रदवन्नागि माडु (*ā kṛṇuṣṭa—bhogapradavannāgi māḍu*) (make (them) bestowers of enjoyment). देव—द्योतमाननाद (*deva—dyotamānanāda*) (the shining one). अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). मनुषः—यजमाननु अर्पिसिद (*manuṣaḥ—yajamānanu arpisida*) (offered by the sacrificer). हव्या—हविस्सुगळन्नु (*havyā—havissugaḷannu*) (the oblations). वीतये—देवतॆगळ भक्षणक्कॆ योग्यवादुदन्नागि माडु. (*vītaye—devatègaḷa bhakṣaṇakkè yogyavādudannāgi māḍu.*) (make fit for the gods to eat).
 
@@ -13213,21 +13613,17 @@ O Agni, of divine self, for our welfare grow, give us wealth fit for giving, and
 
 You, Agni, are he who, for our good, is possessed of riches; kindled by us, blaze as the liberal donor of wealth to us: render heaven earth propitious to us, so that divine Agni, (the gods) may partake of the oblations of the institutor of the rite.
 
-*(As printed: "heaven earth", without "and".)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 6)**
 
 The wish of the priests is described: "May Agni, for their welfare, grant wealth that increases day after day, be served abundantly by them, and grow." In this meaning the word रेवत् (*revat*) is an adjective of the word रयिं (*rayiṃ*). Taking the word रेवत् (*revat*) as an adverb in सः नः स्वस्तये रेवत् दीदिहि (*saḥ naḥ svastaye revat dīdihi*) (रा धनं समृद्धिमत् यथा तथा दीप्यस्व (*rā dhanaṃ samṛddhimat yathā tathā dīpyasva*): shine in such a way that wealth is abundant), a second meaning is also described: for the welfare of us, the priests, may Agni, who makes his grace shine as abundant wealth, grow well.
 
-नः सुविताय रोदसी कृणुष्ट-अस्मभ्यं सुविताय शोभनफलाय द्यावापृथिव्य उभौ लोकौ भोगप्रदौ कुर्वित्यर्थः (*naḥ suvitāya rodasī kṛṇuṣṭa-asmabhyaṃ suvitāya śobhanaphalāya dyāvāpṛthivya ubhau lokau bhogapradau kurvityarthaḥ*) (a line-end hyphen inside it is joined): the wish of the priests and the sacrificers is described that Agni may grant that the two worlds, earth and atmosphere, be favourable for our welfare and for other excellent good. And, as the form of Agni's grace, the subjugation relating to heaven and earth, and मनुषः हव्या नीतये-मनुष्यस्य मम यजमानस्य संबंधीनि हवींषि देवेभ्यो भक्षणाय (*manuṣaḥ havyā nītaye-manuṣyasya mama yajamānasya saṃbaṃdhīni havīṃṣi devebhyo bhakṣaṇāya*) (as printed): the wish is explained that the oblations offered by the human sacrificer, intended for the gods, may attain their purpose in the form of oblations.
+नः सुविताय रोदसी कृणुष्ट-अस्मभ्यं सुविताय शोभनफलाय द्यावापृथिव्य उभौ लोकौ भोगप्रदौ कुर्वित्यर्थः (*naḥ suvitāya rodasī kṛṇuṣṭa-asmabhyaṃ suvitāya śobhanaphalāya dyāvāpṛthivya ubhau lokau bhogapradau kurvityarthaḥ*) (a line-end hyphen inside it is joined): the wish of the priests and the sacrificers is described that Agni may grant that the two worlds, earth and atmosphere, be favourable for our welfare and for other excellent good. And, as the form of Agni's grace, the subjugation relating to heaven and earth, and मनुषः हव्या नीतये-मनुष्यस्य मम यजमानस्य संबंधीनि हवींषि देवेभ्यो भक्षणाय (*manuṣaḥ havyā nītaye-manuṣyasya mama yajamānasya saṃbaṃdhīni havīṃṣi devebhyo bhakṣaṇāya*): the wish is explained that the oblations offered by the human sacrificer, intended for the gods, may attain their purpose in the form of oblations.
 
 ### Printed p. 442
 
 *Running head (as supplied): [442 सायणभाष्यसहिता [ मं. २ अ. १. सू. २.] (*[442 sāyaṇabhāṣyasahitā [ maṃ. 2 a. 1. sū. 2.]*).*
 
 #### Ṛk 7
-
-*[A figure line of the supplied text, an image repeating the Saṃhitā and Pada of this ṛk and standing inside the Saṃhitā block, was viewed; all its words agree with the machine text, and the notes in the Kannada text record the details. The labels over the Pada and the bhāṣya are garbled in the supplied text, standing inside the block, and standard labels are inserted. The split Saṃhitā and Pada lines are joined.]*
 
 **॥ संहितापाठः ॥**
 
@@ -13252,8 +13648,6 @@ The wish of the priests is described: "May Agni, for their welfare, grant wealth
 
 *Gist:* Agni is asked for abundant cattle-wealth, thousands of sons and servants, the doors of food for fame, and favourable heaven and earth.
 
-*(The bhāṣya contains short grammatical remarks on the form of the verb, the accent and the particle; they are transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 अग्ने—ऎलै अग्निये, (*agne—èlai agniye,*) (O Agni (printed with a comma)). नः—नमगॆ (*naḥ—namagè*) (to us). बृहतः—प्रभूतवाद गवाश्वादिगळन्नु (*bṛhataḥ—prabhūtavāda gavāśvādigaḷannu*) (abundant cows, horses and the like). दाः— कॊडु (*dāḥ— kòḍu*) (give). सहस्रिणः—सहस्रसंख्याकवाद (*sahasriṇaḥ—sahasrasaṃkhyākavāda*) (of the number of a thousand). पुत्रभृत्यादिगळन्नु (*putrabhṛtyādigaḷannu*) ((continuing) sons, servants and the like). दाः—कॊडु (*dāḥ—kòḍu*) (give). श्रुत्यै—कीर्ति यन्नु तरतक्क (*śrutyai—kīrti yannu taratakka*) (that brings fame (the word is divided by a line break)). अन्नं—अन्नद (*annaṃ—annada*) (of food). दुरो न—बागिलन्नू सह (*duro na—bāgilannū saha*) (the door also). आपा वृधि—तॆरॆ (अदक्कागि) (*āpā vṛdhi—tèrè (adakkāgi)*) (open (for that)). द्यावापृथिवी—द्यावापृथिविगळन्नु (*dyāvāpṛthivī—dyāvāpṛthivigaḷannu*) (heaven and earth). ब्रह्मणा—यज्ञादिकर्मदिंद (*brahmaṇā—yajñādikarmadiṃda*) (by sacrifice and the like). प्राची—नमगनुकूल वागुवंतॆ (*prācī—namaganukūla vāguvaṃtè*) (so as to be favourable to us (the word is divided by a line break)). कृधि—माडु (*kṛdhi—māḍu*) (make). स्वर्ण—अदित्यनु जगत्तन्नु प्रकाशिसुवंतॆ (*svarṇa—adityanu jagattannu prakāśisuvaṃtè*) (like the sun lighting up the world). शुक्रं—प्रकाशमान नाद निन्नन्नु (*śukraṃ—prakāśamāna nāda ninnannu*) (you, the radiant one (the word is divided by a line break)). उषसः—उषःकालगळु (*uṣasaḥ—uṣaḥkālagaḷu*) (the dawn-times). वि दिद्युतः—बॆळगुवंतॆ माडुत्तवॆ. (*vi didyutaḥ—bèḷaguvaṃtè māḍuttavè.*) (they make shine).
@@ -13270,8 +13664,6 @@ O Agni, give us abundant cows, horses and the like. Give us sons, servants and t
 
 Bestow upon us, Agni, infinite possessions: grant us thousands (of cattle and dopendants [sic]): open to us, for your reputation, the doors of abundance : make heaven and earth, propitiated by sacred prayer, favourable to us, and may the mornings light you up like the sun.
 
-*(The printed English divides "abundance" by a line break and a hyphen, joined here; the printed "dopendants" is a misprint for "dependants" [sic].)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 7)**
 
 In this ṛk, having given for the word बृहतः (*bṛhataḥ*) the meaning "abundant wealth such as cows and horses" (बृहतः-महतः प्रभूतान् गवाश्वादिधनविशेषान् (*bṛhataḥ-mahataḥ prabhūtān gavāśvādidhanaviśeṣān*)), the wish is expressed that Agni may grant wealth of this kind by the thousand (सहस्र (*sahasra*)).
@@ -13281,8 +13673,6 @@ In this ṛk, having given for the word बृहतः (*bṛhataḥ*) the mean
 द्यावापृथिवी ब्रह्मणा प्राची कृधि (*dyāvāpṛthivī brahmaṇā prācī kṛdhi*): in this sentence, explaining the word ब्रह्मणा (*brahmaṇā*) as परिवृढेन कर्मणा (*parivṛḍhena karmaṇā*), that is, by an abundant, merit-giving rite, the wish is expressed that Agni may make earth and atmosphere favourable to us through our performance of rites.
 
 स्वर्ण शुक्रमुषसो विदिद्युतः (*svarṇa śukramuṣaso vididyutaḥ*)—उषःकालाः दीप्तं त्वा आदित्य इव विद्योतयंति । उषःकाले ह्यग्नयः प्रज्वाल्यंते । (*uṣaḥkālāḥ dīptaṃ tvā āditya iva vidyotayaṃti | uṣaḥkāle hyagnayaḥ prajvālyaṃte |*) (a line-end hyphen inside it is joined): the dawn-times make you, the radiant one, shine like the sun; for fires are kindled at dawn. The meaning "sun" is given for the word स्वः (*svaḥ*). As the sun shines in the dawn-times with his rays, the dawn-time makes Agni shine with his lustres: thus it is described.
-
-*(The supplied text ends here, at the end of p. 443, after a complete passage of the Special Topics of Ṛk 7.)*
 
 ### Printed p. 444
 
@@ -13333,7 +13723,7 @@ Kindled at the beautiful dawn, (Agni) shines with brilliant lustre, like the sun
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 8)**
 
-सः अरुषेण भानुना स्वर्णः दीदेत् (*saḥ aruṣeṇa bhānunā svarṇaḥ dīdet*)—अग्निः उषसि दीपितस्सर् रोचमानेन तेजसा आदित्य इव दीप्यते (*agniḥ uṣasi dīpitassar rocamānena tejasā āditya iva dīpyate*) (as printed): since Agni has the oblations offered by the sacrificers at the dawn-times, he is described as shining with radiance and glowing like the sun with his shining lustres.
+सः अरुषेण भानुना स्वर्णः दीदेत् (*saḥ aruṣeṇa bhānunā svarṇaḥ dīdet*)—अग्निः उषसि दीपितस्सर् रोचमानेन तेजसा आदित्य इव दीप्यते (*agniḥ uṣasi dīpitassar rocamānena tejasā āditya iva dīpyate*): since Agni has the oblations offered by the sacrificers at the dawn-times, he is described as shining with radiance and glowing like the sun with his shining lustres.
 
 सः मनुषः होत्राभिः स्वध्वरः (*saḥ manuṣaḥ hotrābhiḥ svadhvaraḥ*): Agni, praised by the praises of the sacrificer who accomplishes the homa (the means of the homa), has a sacrifice that is fully performed. Since Yāska has read the word printed here in the names of speech (the print has a misprint in the compound name) (नि. २-२२ (*ni. 2-22*)), the meaning "praise-word" is explained for this word (the printed form of "praise-word" is also misspelt and is left as printed).
 
@@ -13376,8 +13766,6 @@ Yāska has read the words विशः आयवः (*viśaḥ āyavaḥ*) among
 
 *Gist:* Among the immortals Agni is first; our praise and also his intelligence, like a milch cow, yield endless wealth of cattle and horses at sacrifices.
 
-*(The bhāṣya contains a short grammatical remark on the comparison with the omitted word; it is transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 बृहद्दिवेषु—अत्यतिशयवागि प्रकाशिसतक्क (*bṛhaddiveṣu—atyatiśayavāgi prakāśisatakka*) (among the exceedingly shining). अमृतेषु—देवतॆगळ नडुवॆ (*amṛteṣu—devatègaḷa naḍuvè*) (among the immortals, the gods). पूर्व्य-- प्रथमनाद (*pūrvya-- prathamanāda*) (the first (printed with a double hyphen)). अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). त्वां—निन्नन्नु (*tvāṃ—ninnannu*) (you). मानुषा—मानवराद (*mānuṣā—mānavarāda*) (of men). नः—नम्म (*naḥ—namma*) (our). धीः—कर्मवु अथवा स्तुतियु (*dhīḥ—karmavu athavā stutiyu*) (praise or rite). एव—ई रीतियल्लि (*eva—ī rītiyalli*) (in this way). पीपाय—कॊंडाडुत्तदॆ (हागॆये निन्न बुद्धियू सह) (*pīpāya—kòṃḍāḍuttadè (hāgèye ninna buddhiyū saha)*) (it celebrates (and likewise your intelligence)). वृजनेषु—यज्ञगळल्लि (*vṛjaneṣu—yajñagaḷalli*) (at the sacrifices). कारवे—स्तोतृविगॆ (*kārave—stotṛvigè*) (to the praiser). दुहाना धेनुः—करॆय तक्क हसुविनंतॆ (*duhānā dhenuḥ—karèya takka hasuvinaṃtè*) (like a milch cow that yields). त्मना—स्वप्रेरणॆयिंदले (*tmanā—svapreraṇèyiṃdale*) (spontaneously). इषणि—इष्टार्थगळल्लिरुव कालदल्लि (*iṣaṇi—iṣṭārthagaḷalliruva kāladalli*) (in the time of desired objects). शतिनं— अपरिमितवागि (*śatinaṃ— aparimitavāgi*) (without measure). पुरुरूपं—गवाश्वादिरूपवाद नाना विध इष्टार्थगळन्नु कॊडुत्तदॆ. (*pururūpaṃ—gavāśvādirūpavāda nānā vidha iṣṭārthagaḷannu kòḍuttadè.*) (gives the many kinds of desired objects in the form of cows, horses and the like).
@@ -13392,10 +13780,6 @@ O Agni, first among the exceedingly shining gods, our praise, human beings' prai
 
 Amongst men our praise, Agni, celebrtaes [sic] you, who are first amongst the greatly-splendid immortals ; (may it be to us) as a milch cow spontaneously yielding at sacrifices to the worshipper, infinite and multiform (blessings according to his) desire.
 
-*(The printed English reads "celebrtaes" [sic] and divides "spontaneously" by a line break and a hyphen, joined here.)*
-
-*(The supplied text ends here, at the end of the printed English of Ṛk 9 on p. 446; the Special Topics of Ṛk 9 follow in the next window.)*
-
 ### Printed p. 447
 
 *Running head (as supplied): [अ. २. अ ५. व. २१] ऋग्वेदसंहिता 447 (*[a. 2. a 5. va. 21] ṛgvedasaṃhitā 447*).*
@@ -13406,9 +13790,9 @@ Amongst men our praise, Agni, celebrtaes [sic] you, who are first amongst the gr
 
 बृहद्दिवेषु अमृतेषु पूर्व्य (*bṛhaddiveṣu amṛteṣu pūrvya*): Agni is addressed as one very ancient among the gods who shine with much radiance.
 
-नः धीः पीपाय (*naḥ dhīḥ pīpāya*): अस्मदीया बुद्धिः स्तुतिः कर्म वा एवं व्यायॆयॆति । यद्वा (मानुषा) मनुष्यान् धीः त्वदीया बुद्धिः कर्म वा स्वाययॆयॆतु । (*asmadīyā buddhiḥ stutiḥ karma vā evaṃ vyāyèyèti | yadvā (mānuṣā) manuṣyān dhīḥ tvadīyā buddhiḥ karma vā svāyayèyètu |*) (as printed; the printed forms of the verb differ from those of the bhāṣya) (our intelligence, praise or rite thus makes grow; or, your intelligence or rite makes human beings grow). Two kinds of meaning are explained for this sentence. Explaining the word for "intelligence" as praise or rite, the one meaning is that our praise or rite, of us the sacrificers among human beings, grows likewise in regard to Agni. In the second meaning it is explained that the intelligence or rite of Agni, who accepts worship, makes the sacrificers grow.
+नः धीः पीपाय (*naḥ dhīḥ pīpāya*): अस्मदीया बुद्धिः स्तुतिः कर्म वा एवं व्यायॆयॆति । यद्वा (मानुषा) मनुष्यान् धीः त्वदीया बुद्धिः कर्म वा स्वाययॆयॆतु । (*asmadīyā buddhiḥ stutiḥ karma vā evaṃ vyāyèyèti | yadvā (mānuṣā) manuṣyān dhīḥ tvadīyā buddhiḥ karma vā svāyayèyètu |*) (the printed forms of the verb differ from those of the bhāṣya) (our intelligence, praise or rite thus makes grow; or, your intelligence or rite makes human beings grow). Two kinds of meaning are explained for this sentence. Explaining the word for "intelligence" as praise or rite, the one meaning is that our praise or rite, of us the sacrificers among human beings, grows likewise in regard to Agni. In the second meaning it is explained that the intelligence or rite of Agni, who accepts worship, makes the sacrificers grow.
 
-त्वदीया धीः वृजनेषु कारवे दुहाना धेनुः (*tvadīyā dhīḥ vṛjaneṣu kārave duhānā dhenuḥ*): by this sentence it is described that the intelligence of Agni is a nourisher or protector, like a cow that gives milk, toward the sacrificers who praise at the sacrifices. The same view is stated in इषिणि त्मना शतिनं पुरुरूपं (*iṣiṇi tmanā śatinaṃ pururūpaṃ*)—अत्मनैव एषणायां सत्यां अपरिमितसंख्याकं गवाश्वादिरूपेण नानारूपं धनसमूहं दुहाना भवति । (*atmanaiva eṣaṇāyāṃ satyāṃ aparimitasaṃkhyākaṃ gavāśvādirūpeṇa nānārūpaṃ dhanasamūhaṃ duhānā bhavati |*) (as printed) (by himself, desire being there, he yields a mass of wealth of many forms, of unmeasured number, in the form of cows, horses and the like). It is explained at length that Agni's desire for the good of the sacrificers consists in giving many kinds of wealth, such as cows and horses, by the thousand. Although there is no word of comparison here, the meaning is explained for the word for "cow" as धेनुरिव (*dhenuriva*), "like a cow".
+त्वदीया धीः वृजनेषु कारवे दुहाना धेनुः (*tvadīyā dhīḥ vṛjaneṣu kārave duhānā dhenuḥ*): by this sentence it is described that the intelligence of Agni is a nourisher or protector, like a cow that gives milk, toward the sacrificers who praise at the sacrifices. The same view is stated in इषिणि त्मना शतिनं पुरुरूपं (*iṣiṇi tmanā śatinaṃ pururūpaṃ*)—अत्मनैव एषणायां सत्यां अपरिमितसंख्याकं गवाश्वादिरूपेण नानारूपं धनसमूहं दुहाना भवति । (*atmanaiva eṣaṇāyāṃ satyāṃ aparimitasaṃkhyākaṃ gavāśvādirūpeṇa nānārūpaṃ dhanasamūhaṃ duhānā bhavati |*) (by himself, desire being there, he yields a mass of wealth of many forms, of unmeasured number, in the form of cows, horses and the like). It is explained at length that Agni's desire for the good of the sacrificers consists in giving many kinds of wealth, such as cows and horses, by the thousand. Although there is no word of comparison here, the meaning is explained for the word for "cow" as धेनुरिव (*dhenuriva*), "like a cow".
 
 #### Ṛk 10
 
@@ -13449,8 +13833,6 @@ Amongst men our praise, Agni, celebrtaes [sic] you, who are first amongst the gr
 
 *Gist:* May we, with Agni's horse and food, surpass our equals, and may our wealth shine like the sun among the five peoples.
 
-*(The bhāṣya contains short grammatical remarks on the particle and on the active ending used for a passive sense; they are transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). वयं—यजमानराद नावु (*vayaṃ—yajamānarāda nāvu*) (we, the sacrificers). सुवीर्यं—श्रेष्ठवाद सामर्थ्य दिंदॊडगूडिरुवंतॆ माडतक्क (*suvīryaṃ—śreṣṭhavāda sāmarthya diṃdòḍagūḍiruvaṃtè māḍatakka*) (that which makes us possessed of excellent strength (the word is divided by a line break)). अर्वता वा (निन्निंद दत्तवाद) अश्वदिंदलू (*arvatā vā (ninniṃda dattavāda) aśvadiṃdalū*) (by the horse (given by you) also). ब्रह्मणा वा— अन्नदिंदलू (*brahmaṇā vā— annadiṃdalū*) (by food also). जनान्—नम्म सुत्तलू इरतक्क जनरन्नु (*janān—namma suttalū iratakka janarannu*) (the people around us). अति चितयेम—मीरिसि प्रकाशिसु वंतागलि (*ati citayema—mīrisi prakāśisu vaṃtāgali*) (may we shine surpassing (the word is divided by a line break)). अस्माकं—नम्म (*asmākaṃ—namma*) (our). उच्चा—अतिप्रभूतवादुदू (*uccā—atiprabhūtavādudū*) (very abundant). दुस्तरं—इतररिंद पडॆयलु साध्यविल्लदुदू आद (*dustaraṃ—itarariṃda paḍèyalu sādhyavilladudū āda*) (that which others cannot obtain). द्युम्नं—धनवु (*dyumnaṃ—dhanavu*) (wealth). पंच कृष्णिषु—निषादादि पंचवर्णद जनर नडुवॆ (*paṃca kṛṣṇiṣu—niṣādādi paṃcavarṇada janara naḍuvè*) (among the people of the five classes, the Niṣādas and others (printed "kṛṣṇiṣu")). स्वर्ण—सूर्यनंतॆ (*svarṇa—sūryanaṃtè*) (like the sun). शुशुचीत—प्रकाशिसलि (*śuśucīta—prakāśisali*) (may it shine).
@@ -13467,21 +13849,19 @@ O Agni, may we sacrificers, through the horse that makes us possessed of excelle
 
 May we manifest vigour among other men, Agni, through the steed and the food (which you have given) : and may our unsurpassed wealth shine like the sun over (that of) the five clases [sic] of beings.
 
-*(The printed English reads "clases" [sic].)*
-
 *[As supplied, the label line of the Special Topics reads विशेषविवरगळु (*viśeṣavivaragaḷu*); standard label inserted.]*
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 10)**
 
-वयं अर्वता ना ब्रह्मणा वा जर्ना अति चितयेम (*vayaṃ arvatā nā brahmaṇā vā jarnā ati citayema*) (as printed): two kinds of meaning are given for this sentence. In the first meaning: वयं यजमानाः अरणकुशलेन अश्वेन त्वद्द- (*vayaṃ yajamānāḥ araṇakuśalena aśvena tvadda-*) (the word is divided by the page break, with its hyphen)
+वयं अर्वता ना ब्रह्मणा वा जर्ना अति चितयेम (*vayaṃ arvatā nā brahmaṇā vā jarnā ati citayema*): two kinds of meaning are given for this sentence. In the first meaning: वयं यजमानाः अरणकुशलेन अश्वेन त्वद्द- (*vayaṃ yajamānāḥ araṇakuśalena aśvena tvadda-*) (the word is divided by the page break, with its hyphen)
 
 ### Printed p. 449
 
-*Running head (as supplied): [अ. २. अ. ५. व. २१ ] ऋग्वेदसंहिता 419 (*[a. 2. a. 5. va. 21 ] ṛgvedasaṃhitā 419*) (as printed; the page number is a misprint for 449).*
+*Running head (as supplied): [अ. २. अ. ५. व. २१ ] ऋग्वेदसंहिता 419 (*[a. 2. a. 5. va. 21 ] ṛgvedasaṃhitā 419*) (the page number is a misprint for 449).*
 
 तेन अन्नेन च अस्मत्समानान् अतिक्रम्य ज्ञायेमहि (*tena annena ca asmatsamānān atikramya jñāyemahi*): we, the sacrificers, shall be known as surpassing those who are our equals, even by the horse and other wealth granted by Agni, which moves swiftly, and by food: such is the purport. In the second meaning: यद्वा त्वद्दत्तेनान्नेन च सुवीर्यं प्रकाशयेम (*yadvā tvaddattenānnena ca suvīryaṃ prakāśayema*): the grace of Agni is described: even through the horses and the food granted by Agni, we, the sacrificers, shall also be powerful.
 
-पंच कृष्णिषु (*paṃca kṛṣṇiṣu*) means the five peoples. Some say that there are five kinds of people: Gandharvas, Pitṛs, gods, Asuras and Rākṣasas. The opinion of Upamanyu and others is that the five kinds are the four castes beginning with the Brāhmaṇas, together with the people of the hunter tribe called Niṣāda (Sāyaṇa has approved this; the print misspells his name). The Nairuktakāras say that the name Niṣāda means those who kill animals, or that they are called Niṣādas because sin is full in them. Besides, at that time there may have been five main tribes (tribes, as printed in English). The poet may have said पंच कृष्णिषु (*paṃca kṛṣṇiṣu*) with this view in mind. Anyhow, it is clear that even in the time of Yāska, the Nirukta writer, there was a difference of opinion on this point.
+पंच कृष्णिषु (*paṃca kṛṣṇiṣu*) means the five peoples. Some say that there are five kinds of people: Gandharvas, Pitṛs, gods, Asuras and Rākṣasas. The opinion of Upamanyu and others is that the five kinds are the four castes beginning with the Brāhmaṇas, together with the people of the hunter tribe called Niṣāda (Sāyaṇa has approved this; the print misspells his name). The Nairuktakāras say that the name Niṣāda means those who kill animals, or that they are called Niṣādas because sin is full in them. Besides, at that time there may have been five main tribes. The poet may have said पंच कृष्णिषु (*paṃca kṛṣṇiṣu*) with this view in mind. Anyhow, it is clear that even in the time of Yāska, the Nirukta writer, there was a difference of opinion on this point.
 
 #### Ṛk 11
 
@@ -13510,8 +13890,6 @@ May we manifest vigour among other men, Agni, through the steed and the food (wh
 
 *Running head (as supplied): [450 सायणभाष्यसहिता [ मं. २. आ. १. सू. २] (*[450 sāyaṇabhāṣyasahitā [ maṃ. 2. ā. 1. sū. 2]*).*
 
-*(Continuation of the bhāṣya of Ṛk 11 of Sūkta 2 of Maṇḍala 2, as a quoted block, from the relative clause at the end of the previous page.)*
-
 > सुजाताः शोभनजननाः सूरयः स्तोत्रार ऋत्विज इषयंत । गमयंति स्तोत्राणि ।
 > किंच हे अग्ने यज्ञं यजनीयं यं वाजिनो हविर्लक्षणान्नवंतो यजमाना
 > नित्ये तोक औरसे पुत्रे निमित्तभूते सति । यद्वा तस्मिन्न्यथा दीप्यते । पुत्रगृहे यथा
@@ -13524,8 +13902,6 @@ May we manifest vigour among other men, Agni, through the steed and the food (wh
 
 अग्ने—ऎलै अग्निये (*agne—èlai agniye*) (O Agni). यज्ञं—पूजार्हनू (*yajñaṃ—pūjārhanū*) (one worthy of worship). दीदिवांसं—प्रकाशमाननू आद यं—याव निन्नन्नु (*dīdivāṃsaṃ—prakāśamānanū āda yaṃ—yāva ninnannu*) (radiant, and that you (the two entries run together in the print)). वाजिनः—अन्नवंतराद यजमानरु (*vājinaḥ—annavaṃtarāda yajamānaru*) (the sacrificers possessed of food). नित्ये तोके—शाश्वतवाद पुत्रादि संपत्तिगोस्कर (*nitye toke—śāśvatavāda putrādi saṃpattigoskara*) (for eternal wealth in sons and the like). स्वे दमे—तम्मयागगृहदल्लि (*sve dame—tammayāgagṛhadalli*) (in their own sacrificial house). उपयंति—(स्तोत्रादिगळिंद) समीपिसुत्तारॆयो ( मत्तु ) (*upayaṃti—(stotrādigaḷiṃda) samīpisuttārèyo ( mattu )*) (they approach (with hymns and the like) (the bracketed "and" is in the print)). यस्मिन्—याव निन्नल्लि (*yasmin—yāva ninnalli*) (in whom). सुजाताः—श्रेष्ठवाद उत्पत्तियुळ्ळ (*sujātāḥ—śreṣṭhavāda utpattiyuḷḷa*) (of excellent birth). सूरयः—स्तोतृगळु (*sūrayaḥ—stotṛgaḷu*) (the praisers). इषयंत—तम्मस्तुतिगळन्नर्पिसुत्तारॆयो अंतह (*iṣayaṃta—tammastutigaḷannarpisuttārèyo aṃtaha*) (they offer their praises, such a one). सहस्य—शक्तियुत नाद अग्निये (*sahasya—śaktiyuta nāda agniye*) (O mighty Agni). प्रशंस्यः सः—स्तुत्यर्हनाद नीनु (*praśaṃsyaḥ saḥ—stutyarhanāda nīnu*) (you, worthy of praise). नः—नम्म सोत्रादिगळन्नु (*naḥ—namma sotrādigaḷannu*) (our hymns and the like (printed "sotra")). जोधि-तिळि (*jodhi-tiḷi*) (know (printed "jodhi" with a hyphen)).
 
-*(Printed oddities of the Pratipadārtha and Bhāvārtha are kept as printed: the verb for "approach" in the Bhāvārtha begins with a different letter, and the word for "know" at the end of the Pratipadārtha begins with a different letter than in the Pada.)*
-
 **भावार्थ (Bhāvārtha)**
 
 O mighty Agni, you who are worthy of worship and radiant, whom the sacrificers with food approach with hymns and the like in their own sacrificial house for eternal wealth in sons and the like, and in whom the priests of excellent birth offer their praises: such a one, worthy of praise, do you know our hymns and the like.
@@ -13536,7 +13912,7 @@ Vigorous Agni, hear (our prayers); for you are he who is to be lauded ; to whom 
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 11)**
 
-शत्रूणामभिभवितः बलप्रभव वा (*śatrūṇāmabhibhavitaḥ balaprabhava vā*) (as printed): for the word सहस्य (*sahasya*) the meaning is given as "one who overcomes enemies", or "one who, churned in the fire-stick by the strength of the priests' arms, has come into being". And the prayer of the priests is expressed that this god Agni may take note of the hymns and the like made by us, the priests and sacrificers, and that the hymns and the like recited by the priests and others, who are born on earth and have become qualified to worship this very mighty god, may reach this very god.
+शत्रूणामभिभवितः बलप्रभव वा (*śatrūṇāmabhibhavitaḥ balaprabhava vā*): for the word सहस्य (*sahasya*) the meaning is given as "one who overcomes enemies", or "one who, churned in the fire-stick by the strength of the priests' arms, has come into being". And the prayer of the priests is expressed that this god Agni may take note of the hymns and the like made by us, the priests and sacrificers, and that the hymns and the like recited by the priests and others, who are born on earth and have become qualified to worship this very mighty god, may reach this very god.
 
 ### Printed p. 451
 
@@ -13544,7 +13920,7 @@ Vigorous Agni, hear (our prayers); for you are he who is to be lauded ; to whom 
 
 वाजिनः यज्ञं नित्ये तोके स्वे दमे उपयंति (*vājinaḥ yajñaṃ nitye toke sve dame upayaṃti*): two kinds of meaning are explained for this sentence. Since the word तोक (*toka*), which denotes "son", is used here, हविर्लक्षणान्नवंतो यजमानाः औरसे पुत्रे निमित्तभूते सति यद्वा तस्मिन् यथा दीप्यते (*havirlakṣaṇānnavaṃto yajamānāḥ aurase putre nimittabhūte sati yadvā tasmin yathā dīpyate*) (a line-end hyphen inside it is joined): the sacrificers who have food in the form of oblations approach you (Agni) for the sake of obtaining a son; or, पुत्रगृहे पिता यथा दीप्यते तद्वत् (*putragṛhe pitā yathā dīpyate tadvat*), they approach you who shine like a father in his son's house: this is the second meaning. It is explained that at the dwelling-places of Agni, the sacrificial grounds and the pressing-places, the priests approach Agni with offerings of oblations and with hymns.
 
-The word वाजश्यब्दवु (*vājaśyabdavu*) (as printed) has been read by Yāska in many senses, such as food and strength.
+The word वाजश्यब्दवु (*vājaśyabdavu*) has been read by Yāska in many senses, such as food and strength.
 
 *[A stray ornament line of the supplied text, _________ :0: ________ (*_________ :0: ________*), is kept as an italic note in the Kannada text.]*
 
@@ -13597,8 +13973,6 @@ Agni, knowing all that is born, may we, both adorers and priests, be yours for t
 Here Agni is addressed by the word जातवेदः (*jātavedaḥ*). The meaning of this word has been explained in many places.
 
 (हे) जातवेदः अग्ने स्तोतारः सूरयश्च उभयासः (*(he) jātavedaḥ agne stotāraḥ sūrayaśca ubhayāsaḥ*): we have explained the meaning of the word जातवेदः (*jātavedaḥ*) before. This word has two kinds of meaning: Agni who knows all beings that are born or are being born (or the matter of those beings) is one meaning, and that all born beings know Agni is another meaning that is possible. The commentators have explained the word स्तोतारः (*stotāraḥ*) as the priests who praise, and the word सूरयः (*sūrayaḥ*) as the wise sacrificers; but there is no rule that those who praise Agni must be priests. Likewise there is no rule that the wise people, the intelligent, indicated by the word सूरयः (*sūrayaḥ*) must be the sacrificers who perform the sacrifice; yet there is no fault in the commentators' explanation, saying "priests, sacrificers", to fit one kind of meaning.
-
-*(The supplied text ends here, at the end of p. 452, after a complete passage of the Special Topics of Ṛk 12; the Special Topics may continue in the next window.)*
 
 ### Printed p. 453
 
@@ -13666,8 +14040,6 @@ Since this ṛk is also read at the end of the first sūkta (the १६ने �
 > समिद्दो अग्निरित्येकादशर्चं तृतीयं सूक्तं गार्त्समदं त्रैष्टुभं । सप्तमी
 > जगती । समिद्दोऽग्निरग्निना नराशंसतनूनपादादय एकादश प्रयाजदेवताः । समिद्द
 
-*(The bhāṣya block is interrupted by the page break in mid-sentence and continues on the next page.)*
-
 ### Printed p. 455
 
 *Running head (as supplied): [अ. २. अ. ५ व. २१ ] ऋग्वेदसंहिता 455 (*[a. 2. a. 5 va. 21 ] ṛgvedasaṃhitā 455*).*
@@ -13695,7 +14067,7 @@ Since this ṛk is also read at the end of the first sūkta (the १६ने �
 भारत्यः । ९. त्वष्टा । १०. वनस्पतिः । ११. स्वाहाकृतयः ॥ (*bhāratyaḥ | 9. tvaṣṭā | 10. vanaspatiḥ | 11. svāhākṛtayaḥ ‖*)
 छंदः—१-६, ८-११. त्रिष्टुप् । ७, जगती ॥ (*chaṃdaḥ—1-6, 8-11. triṣṭup | 7, jagatī ‖*)
 
-(Sense: Om; sūkta 3; maṇḍala 2, anuvāka 1, sūkta 3; aṣṭaka 2, adhyāya 5, varga 22, 23; the number of ṛks, as printed; seer Gṛtsamada, with the printed names of his lineage, partly corrupt; Āprī sūkta; the deities, eleven in number, one for each ṛk, as listed, with several printed names corrupt; metre: ṛks 1-6 and 8-11 Triṣṭubh, ṛk 7 Jagatī.)
+(Sense: Om; sūkta 3; maṇḍala 2, anuvāka 1, sūkta 3; aṣṭaka 2, adhyāya 5, varga 22, 23; the number of ṛks; seer Gṛtsamada, with the printed names of his lineage, partly corrupt; Āprī sūkta; the deities, eleven in number, one for each ṛk, as listed, with several printed names corrupt; metre: ṛks 1-6 and 8-11 Triṣṭubh, ṛk 7 Jagatī.)
 
 #### Ṛk 1
 
@@ -13703,8 +14075,6 @@ Since this ṛk is also read at the end of the first sūkta (the १६ने �
 
 > समि॑द्धो अ॒ग्निर्निहि॑तः पृथि॒व्यां प्र॒त्यज् विश्वा॑नि॒ भुव॑नान्यस्थात् ।
 > होता॑ पाव॒कः प्र॒दिनः॑ सुमे॒धा दे॒वो दे॒वान्य॑जत्व॒ग्निरर्ह॑न् ॥ १ ॥
-
-*(The supplied text ends here, after the Saṃhitā of Ṛk 1 of Sūkta 3 at the end of p. 455; the Pada follows in the next window. The Saṃhitā lines are joined.)*
 
 ### Printed p. 456
 
@@ -13793,8 +14163,6 @@ May Agni called Narāśaṃsa, with excellent flames, by his greatness making ma
 
 May the bright Narashansa, illumining the receptacles (of the offering) making manifest by his greatness the three radiant (regions), and diffusing the oblation at the season of sacrifice with butter-dispensing purpose, satisfy the gods
 
-*(The printed English ends without a full stop, as supplied.)*
-
 #### Ṛk 3
 
 *[The Saṃhitā lines are joined; one reading of the Pada is marked with a query, as it differs from the Saṃhitā and the bhāṣya.]*
@@ -13824,13 +14192,9 @@ May the bright Narashansa, illumining the receptacles (of the offering) making m
 
 अग्नि—ऎलै अग्निये (*agni—èlai agniye*) (O Agni). ईळितः—नम्मिंद स्तुतनागि (*īḷitaḥ—nammiṃda stutanāgi*) (praised by us). मनसा—नम्मल्लि अनुरक्तवाद मनस्सिनिंद (*manasā—nammalli anuraktavāda manassiniṃda*) (with a mind devoted to us). अर्हन्—यागयोग्यनागि (*arhan—yāgayogyanāgi*) (worthy of the sacrifice). मानुषात्—मानवनाद होतृविगिंतलू (*mānuṣāt—mānavanāda hotṛvigiṃtalū*) (than the human hotṛ).
 
-*(The supplied text ends here, in the middle of the Pratipadārtha of Ṛk 3 at the end of p. 458; the rest follows in the next window.)*
-
 ### Printed p. 459
 
 *Running head (as supplied): [अ. २ अ. ५ व. २२] ऋग्वेदसंहिता 459 (*[a. 2 a. 5 va. 22] ṛgvedasaṃhitā 459*).*
-
-*(Continuation of the Pratipadārtha of Ṛk 3 of Sūkta 3 of Maṇḍala 2, after the last entry of the previous page.)*
 
 पूर्वः—पूर्वभावियागि (*pūrvaḥ—pūrvabhāviyāgi*) (first, before (him)). नः—नमगोस्कर (*naḥ—namagoskara*) (for us). अद्य—इंदु (*adya—iṃdu*) (today). देवान्—यागार्हराद देवतॆगळन्नुद्देशिसि (*devān—yāgārharāda devatègaḷannuddeśisi*) (the gods who are worthy of the sacrifice, addressing them). यक्षि—यागमाडु (*yakṣi—yāgamāḍu*) (sacrifice). सः—अंतह पूज्यनाद नीनु (*saḥ—aṃtaha pūjyanāda nīnu*) (you, such a worshipful one). मरुतां शर्धः— मरुत्तुगळ संघातरूपवाद गुंपन्नू (*marutāṃ śardhaḥ— maruttugaḷa saṃghātarūpavāda guṃpannū*) (the host of the Maruts, the group in the form of a multitude). अच्युतं—क्षयरहितनाद (*acyutaṃ—kṣayarahitanāda*) (the undecaying). इंद्रं—इंद्रनन्नू (*iṃdraṃ—iṃdranannū*) (Indra). आ वह—करॆदुकॊंडु बा (आनंतर) (*ā vaha—karèdukòṃḍu bā (ānaṃtara)*) (bring (afterwards)). नरः—यज्ञनेतृगळाद ऎलै ऋत्विक्कुगळे (*naraḥ—yajñanetṛgaḷāda èlai ṛtvikkugaḷe*) (O priests, leaders of the sacrifice). बर्हिषदं—दर्भासनद मेलॆ कुळितिरुव इंद्रनन्नु (*barhiṣadaṃ—darbhāsanada melè kuḷitiruva iṃdranannu*) (Indra seated on the sacred grass). यजध्वं—पूजिसि (*yajadhvaṃ—pūjisi*) (worship).
 
@@ -13842,11 +14206,7 @@ O Agni, praised by us, worthy of the sacrifice, with a mind devoted to us, do yo
 
 Agni, you are the venerable Ilita ; do you, with mind favourably disposed towards us, offer to-day sacrifice to the gods, before the human (ministrant priest) ; as such, bring hither the company of the Maruts, the undecaying Indra, to whom, seated on the sacred grass, do you priests, offer worship.
 
-*(The printed English divides "disposed", "ministrant" and "undecaying" by line breaks and hyphens, joined here.)*
-
 #### Ṛk 4
-
-*[A figure line of the supplied text, an image repeating the Saṃhitā and Pada of this ṛk, was viewed. One word shows a different conjunct in the image, in both the Saṃhitā and the Pada, and is corrected to the image, as noted in the Kannada text; the other words agree with the machine text. Split Saṃhitā lines are joined.]*
 
 **॥ संहितापाठः ॥**
 
@@ -13863,8 +14223,6 @@ Agni, you are the venerable Ilita ; do you, with mind favourably disposed toward
 > हे बर्हिर्देव एतदभिमानिन्नग्ने वर्धमानं सुवीरं शोभनवीरसंपादकं
 > सुभरं सुपूर्णं स्तीर्णमस्मदीय्यैर्यृत्विघ्निरास्तृतं भव । किमर्थं । राये
 
-*(The bhāṣya block is interrupted by the page break in mid-sentence and continues on the next page.)*
-
 ### Printed p. 460
 
 *Running head (as supplied): [460 सायणभाष्यसहिता [मं २. अ. १. सू. ३] (*[460 sāyaṇabhāṣyasahitā [maṃ 2. a. 1. sū. 3]*).*
@@ -13875,8 +14233,6 @@ Agni, you are the venerable Ilita ; do you, with mind favourably disposed toward
 > बर्हिर्निषीदत । अस्मिन्बर्हिषि निषीदतेत्यर्थः ॥
 
 *Gist:* Divine Barhis, grow and be strewn well-filled on the altar for wealth; Vasus, Viśvedevas and Ādityas, worthy of sacrifice, sit on this ghee-sprinkled grass.
-
-*(The bhāṣya contains short grammatical remarks on the seventh case, the substitution in the Saṃhitā and the Vedic usage; they are transcribed in the block and not explained.)*
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
@@ -13935,8 +14291,6 @@ May the door-goddesses, who are of great extent, invoked with salutations and ea
 
 Let the divine doors, spacious and easily accessible, and to be saluted with prostrations, be set open: let them be celebrated as expansive, uninjurable and conferring sanctity upon the illustrious class (of worshippers), possessed of virtuous progeny.
 
-*(The supplied text ends here, at the end of the printed English of Ṛk 5 on p. 461; Ṛk 6 follows in the next window.)*
-
 ### Printed p. 462
 
 *Running head (as supplied): [462 सायणभाष्यसहिता [मं. २ अ १. सू. ३] (*[462 sāyaṇabhāṣyasahitā [maṃ. 2 a 1. sū. 3]*).*
@@ -13971,8 +14325,6 @@ Let the divine doors, spacious and easily accessible, and to be saluted with pro
 
 *Gist:* Day and Night, ancient and rain-giving, like two weavers weave the extended thread of the sacrifice for our good deeds and grant the fruit.
 
-*(The bhāṣya contains short grammatical remarks on the dual ending, the participle and on the formation of the word for "ancient"; they are transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 सनता—पुरातनॆयरू (*sanatā—purātanèyarū*) (the ancient ones (feminine)). उक्षिते—फलवन्नु सुरिसुववरू (*ukṣite—phalavannu surisuvavarū*) (the showerers of fruit). [अथवा सनता—स्तोत्र गळिंद (*[athavā sanatā—stotra gaḷiṃda*) ((the bracketed alternative begins here) with praises, the alternative for "ancient"). उक्षिते—पूजितरादवरू (*ukṣite—pūjitarādavarū*) (the worshipped ones (the entry closes with a bracket that stands before the next entry)). ] सुदुघे—इष्टार्थगळन्नु करॆयुववरू (*] sudughe—iṣṭārthagaḷannu karèyuvavarū*) (the milkers of desired objects). पयस्वती— उदकवन्नु हॊंदिरुववरू आद (*payasvatī— udakavannu hòṃdiruvavarū āda*) (those who have water). उषासानक्ता—अहोरात्र देवतॆगळु (*uṣāsānaktā—ahorātra devatègaḷu*) (Day and Night, the deities (the word is divided by a line break)). यज्ञस्य—यज्ञद (*yajñasya—yajñada*) (of the sacrifice).
@@ -13981,9 +14333,7 @@ Let the divine doors, spacious and easily accessible, and to be saluted with pro
 
 *Running head (as supplied): [अ. २. अ. ५. व. २३.] ऋग्वेदसंहिता 463 (*[a. 2. a. 5. va. 23.] ṛgvedasaṃhitā 463*).*
 
-*(Continuation of the Pratipadārtha of Ṛk 6 after the last entry of the previous page.)*
-
-पेशः—रूपवन्नु (निर्मिसलु) (*peśaḥ—rūpavannu (nirmisalu)*) ((to form) the shape). साधु—उत्तमवाद (*sādhu—uttamavāda*) (excellent). नः—नन्न (*naḥ—nanna*) (my (as printed)). अपांसि—कर्मगळन्नु द्देशिसि (*apāṃsi—karmagaḷannu ddeśisi*) (in regard to the deeds (the word is divided by a line break)). ततं—विस्त्रृतवाद (*tataṃ—vistrṛtavāda*) (the extended). तंतुं—तंतुस्थानीयवाद यज्ञावयववन्नु (*taṃtuṃ—taṃtusthānīyavāda yajñāvayavavannu*) (the thread-like part of the sacrifice). रण्विते— ऒट्टिगॆ सेरि कॆलस माडुव (*raṇvite— òṭṭigè seri kèlasa māḍuva*) (working together). वय्या इव—नॆय्दॆय स्त्रीयरंतॆ (*vayyā iva—nèydèya strīyaraṃtè*) (like women weavers). समीची—परस्पर अनुकूल कारकरागि (*samīcī—paraspara anukūla kārakarāgi*) (mutually helpful (the word is divided by a line break)). संवयंती—यज्ञवन्नु निर्वहिसुत्तारॆ. (*saṃvayaṃtī—yajñavannu nirvahisuttārè.*) (they carry out the sacrifice).
+पेशः—रूपवन्नु (निर्मिसलु) (*peśaḥ—rūpavannu (nirmisalu)*) ((to form) the shape). साधु—उत्तमवाद (*sādhu—uttamavāda*) (excellent). नः—नन्न (*naḥ—nanna*) (my). अपांसि—कर्मगळन्नु द्देशिसि (*apāṃsi—karmagaḷannu ddeśisi*) (in regard to the deeds (the word is divided by a line break)). ततं—विस्त्रृतवाद (*tataṃ—vistrṛtavāda*) (the extended). तंतुं—तंतुस्थानीयवाद यज्ञावयववन्नु (*taṃtuṃ—taṃtusthānīyavāda yajñāvayavavannu*) (the thread-like part of the sacrifice). रण्विते— ऒट्टिगॆ सेरि कॆलस माडुव (*raṇvite— òṭṭigè seri kèlasa māḍuva*) (working together). वय्या इव—नॆय्दॆय स्त्रीयरंतॆ (*vayyā iva—nèydèya strīyaraṃtè*) (like women weavers). समीची—परस्पर अनुकूल कारकरागि (*samīcī—paraspara anukūla kārakarāgi*) (mutually helpful (the word is divided by a line break)). संवयंती—यज्ञवन्नु निर्वहिसुत्तारॆ. (*saṃvayaṃtī—yajñavannu nirvahisuttārè.*) (they carry out the sacrifice).
 
 **भावार्थ (Bhāvārtha)**
 
@@ -14027,8 +14377,6 @@ In regard of our good deeds, Day and Night, perpetually reverenced, are interwea
 
 *Gist:* The two divine hotṛs, born of heavenly Agni, foremost and most wise, worship the gods in due seasons at the three high places.
 
-*(The bhāṣya contains a short grammatical remark on the form of the verb; it is transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 प्रधमा—(यज्ञार्हराद देवतॆगळल्लि) मुख्यरू (*pradhamā—(yajñārharāda devatègaḷalli) mukhyarū*) (the foremost (first word misprinted) among the gods worthy of the sacrifice). विदुष्टरा—प्राज्ञरल्लॆल्ला श्रेष्ठरू (*viduṣṭarā—prājñarallèllā śreṣṭharū*) (the wisest of the wise). वपुष्टरा—अत्युत्तमवाद देहवुळ्ळवरू (*vapuṣṭarā—atyuttamavāda dehavuḷḷavarū*) (those of the most excellent body). ऋचा—मंत्रदिंद (*ṛcā—maṃtradiṃda*) (with the mantra). ऋजु—न्यूनतॆयिल्लदॆ (*ṛju—nyūnatèyilladè*) (without deficiency). सं यक्षतः—(देवतॆगळन्नु) पूर्णवागि पूजिसुववरू (*saṃ yakṣataḥ—(devatègaḷannu) pūrṇavāgi pūjisuvavarū*) (those who worship fully). ऋतुथा—यज्ञ कालगळल्लॆल्ला (*ṛtuthā—yajña kālagaḷallèllā*) (in all the times of the sacrifice (the word is divided by a line break)). देवान्—यज्ञार्हराद देवतॆगळन्नु उदेशिसि (*devān—yajñārharāda devatègaḷannu udeśisi*) (addressing the gods worthy of the sacrifice (misspelt in the print)). यजंतौ—यज्ञ माडुववरू (*yajaṃtau—yajña māḍuvavarū*) (those who sacrifice). दैव्या होतारा—देवतॆगळन्नु यज्ञक्कॆ करॆयुववरू आद अग्निय ऎरडु रूपगळू सह (*daivyā hotārā—devatègaḷannu yajñakkè karèyuvavarū āda agniya èraḍu rūpagaḷū saha*) (the two forms of Agni, the divine hotṛs who call the gods to the sacrifice, also). पृथिव्याः— पृथिविय (*pṛthivyāḥ— pṛthiviya*) (of the earth). नाभा अधि—नाभिरूपियाद उत्तरवेदियल्लि (*nābhā adhi—nābhirūpiyāda uttaravediyalli*) (on the navel-like northern altar). त्रिषु सानुषु—उच्च प्रदेशगळाद गाह्यपत्यादिस्थानगळल्लि (*triṣu sānuṣu—ucca pradeśagaḷāda gāhyapatyādisthānagaḷalli*) (in the high places, the Gārhapatya and other places (misspelt in the print)). समंजतः—ऒट्टिगॆ सेरिकॊंडु पूजिसल्पडलि. (*samaṃjataḥ—òṭṭigè serikòṃḍu pūjisalpaḍali.*) (let them be worshipped, joined together).
@@ -14040,8 +14388,6 @@ May the two forms of Agni called the divine hotṛs, who are foremost among the 
 **Printed English translation**
 
 Let the two divine invokers of the gods, the first (to be reverenced), most wise, sincerely worshipping with sacred texts, most excellent in form, offering homage to the gods in due season, present oblations in the three high places upon the navel of the earth.
-
-*(The supplied text ends here, at the end of the printed English of Ṛk 7 on p. 464; Ṛk 8 follows in the next window.)*
 
 ### Printed p. 465
 
@@ -14119,8 +14465,6 @@ May the three goddesses, Saraswati, perfecting our understanding, the divine Ila
 
 *Gist:* May a golden-formed, active, manly son, devoted to the gods, be born; may Tvaṣṭā give us offspring and the gods' food come to us.
 
-*(The bhāṣya begins with a remark on the ritual use of the ṛk and a Sūtra reference, as printed inside the block.)*
-
 *[As supplied, the label line of the Pratipadārtha reads प्रतिसदार्थ (*pratisadārtha*), inside the bhāṣya block, and the Pratipadārtha and Bhāvārtha lines carry the quote marks of the block; the label is replaced by the standard label and the lines are un-quoted.]*
 
 **प्रतिपदार्थ (Pratipadārtha)**
@@ -14130,8 +14474,6 @@ May the three goddesses, Saraswati, perfecting our understanding, the divine Ila
 ### Printed p. 467
 
 *Running head (as supplied): [अ. २. अ. ५. व. २३ ] ऋग्वेदसंहिता 467 (*[a. 2. a. 5. va. 23 ] ṛgvedasaṃhitā 467*).*
-
-*(Continuation of the Pratipadārtha of Ṛk 9, the entry at the end of the previous page being completed.)*
 
 वनू (*vanū*) ((completing the previous entry)). वीरः—पौरुषशक्तियुळ्ळवनू (*vīraḥ—pauruṣaśaktiyuḷḷavanū*) (manly in strength). देवकामः—देवतॆगळिंद अपेक्षितनादवनू आद पुत्रनु (*devakāmaḥ—devatègaḷiṃda apekṣitanādavanū āda putranu*) (desired by the gods, the son). जायते—( त्वष्टृविन अनुग्रहदिंद ) उत्पन्ननागलि (*jāyate—( tvaṣṭṛvina anugrahadiṃda ) utpannanāgali*) (let him be born (by the favour of Tvaṣṭā)). त्वष्टा—त्वष्टृनामकनाद देवनु (*tvaṣṭā—tvaṣṭṛnāmakanāda devanu*) (Tvaṣṭā, the god so named). अस्मे—नमगॆ (*asme—namagè*) (to us). नाभिं—वंशक्कॆ बंधकवाद (*nābhiṃ—vaṃśakkè baṃdhakavāda*) (binding the family). प्रजां—पुत्रादिरूपवाद प्रजॆगळन्नु (*prajāṃ—putrādirūpavāda prajègaḷannu*) (progeny in the form of sons and the like). विष्यतु- अनुग्रहिसि कॊडलि (*viṣyatu- anugrahisi kòḍali*) (let him favour and give (printed with a hyphen)). अथ—मत्तु (*atha—mattu*) (and). देवानां—देवतॆगळ संबंधियाद (*devānāṃ—devatègaḷa saṃbaṃdhiyāda*) (of the gods, belonging to them). पाथः अपि—अन्नवू कूड (*pāthaḥ api—annavū kūḍa*) (food also). एतु—नमगॆ सेरलि (*etu—namagè serali*) (let it come to us).
 
@@ -14163,8 +14505,6 @@ May a tawny-hued, well-grown (son), the bestower of food, active, manly, a worsh
 
 > वनस्पतियूर्पाभिमान्येतन्नामकोऽग्निरवसृजन् आस्मदीयं कर्मानुजानन्
 > उपास्मत्समीपे स्थात् । तिष्ठतु । अग्निः पाकाधारोऽग्निश्च हविः पशुरूपं धीभिः कर्म-
-
-*(The bhāṣya block is interrupted by the page break in the middle of a word and continues on the next page.)*
 
 ### Printed p. 468
 
@@ -14202,13 +14542,9 @@ May Agni, who is Vanaspati, approving (of our rite), approach : and by his espec
 > घृ॒तं मि॑मिक्षे घृ॒तम॑स्य॒ योनि॑र्घृ॒ते श्रि॒तो घृ॒तम्व॑स्य॒ धाम॑ ।
 > अ॒नु॒ष्व॒धमा व॑ह मा॒दय॑स्व॒ स्वाहा॑कृतं वृषभ वक्षि ह॒व्यं ॥११॥
 
-*(The supplied text ends here, after the Saṃhitā of Ṛk 11 of Sūkta 3 on p. 468; the Pada follows in the next window.)*
-
 ### Printed p. 469
 
 *Running head (as supplied): [आ. २ आ ५. व. २३.] ऋग्वेदसंहिता 469 (*[ā. 2 ā 5. va. 23.] ṛgvedasaṃhitā 469*).*
-
-*(Continuation of Ṛk 11 of Sūkta 3 of Maṇḍala 2: its Pada follows the Saṃhitā of the previous page. One reading of the Pada is marked with a query, as it differs from the Saṃhitā.)*
 
 **॥ पदपाठः ॥**
 
@@ -14238,8 +14574,6 @@ Ghee is the origin of this Agni; he has taken refuge in ghee alone; therefore I 
 **Printed English translation**
 
 I sprinkle the butter, for butter is his birth-place, he is nourished by butter ; butter is his radiance ; Agni, showerer (of benefits), bring the gods to the offered oblation ; exhilarate them ; convey to them the offering that has been reverently sanotified [sic].
-
-*(The printed English reads "sanotified" [sic] for "sanctified".)*
 
 ### Printed p. 470
 
@@ -14288,7 +14622,7 @@ I sprinkle the butter, for butter is his birth-place, he is nourished by butter 
 
 ### Printed p. 471
 
-*Running head (as supplied, unmarked in the supplied text, where it stood inside the block, and inserted as a page marker in the Kannada text): अ. २. अ. ५ व. २४ ] सुग्वेदसंहिता 471 (*a. 2. a. 5 va. 24 ] sugvedasaṃhitā 471*) (as printed; the first word of the title is misread).*
+*Running head (as supplied, unmarked in the supplied text, where it stood inside the block, and inserted as a page marker in the Kannada text): अ. २. अ. ५ व. २४ ] सुग्वेदसंहिता 471 (*a. 2. a. 5 va. 24 ] sugvedasaṃhitā 471*) (the first word of the title is misread).*
 
 *[As supplied, the label line of the Pada reads सदाशिव (*sadāśiva*); standard label inserted. The Pada's closing mark is printed with a different sign, as supplied.]*
 
@@ -14328,7 +14662,7 @@ I invoke, on your behalf, the resplendent, the sinless Agni, the guest of mortal
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 1)**
 
-Addressing the sacrificers, the seer of the mantra says that on their behalf he invokes Agni, सुवृक्तिं—सुवर्जितं पापैः (*suvṛktiṃ—suvarjitaṃ pāpaiḥ*) (as printed): "sin" means the acts that cause sorrow, and Agni is one freed from them; or शोभनस्तुतिं वा (*śobhanastutiṃ vā*): one praised with auspicious hymns. And it is described that Agni is always worthy of worship, like a guest, for the sacrificers.
+Addressing the sacrificers, the seer of the mantra says that on their behalf he invokes Agni, सुवृक्तिं—सुवर्जितं पापैः (*suvṛktiṃ—suvarjitaṃ pāpaiḥ*): "sin" means the acts that cause sorrow, and Agni is one freed from them; or शोभनस्तुतिं वा (*śobhanastutiṃ vā*): one praised with auspicious hymns. And it is described that Agni is always worthy of worship, like a guest, for the sacrificers.
 
 जातवेदाः यः देवः मित्र इव दिधिषाय्यः अग्निः सखेव आदित्य इव वा मनुष्यप्रभृति देवपर्यंतेषु जनेषु धारयिता भवति (*jātavedāḥ yaḥ devaḥ mitra iva didhiṣāyyaḥ agniḥ sakheva āditya iva vā manuṣyaprabhṛti devaparyaṃteṣu janeṣu dhārayitā bhavati*) (a line-end hyphen inside it is joined): Agni, the omniscient, is the supporter of all beings from men up to gods like a friend, that is, a well-wisher like a friend who does good to all beings, or a protector like the sun: thus it is explained in two ways.
 
@@ -14337,14 +14671,12 @@ Addressing the sacrificers, the seer of the mantra says that on their behalf he 
 जुष्टो दमूना अतिथिर्दुरोण इमं नो यज्ञमुप याहि विद्वान् । (*juṣṭo damūnā atithirduroṇa imaṃ no yajñamupa yāhi vidvān |*)
 विश्वा अग्ने अभियुजो विहत्या शत्रूयतामा भरा योजनानि ॥ (*viśvā agne abhiyujo vihatyā śatrūyatāmā bharā yojanāni ‖*)
 
-(पु. सं ५-४-५ (*pu. saṃ 5-4-5*)) (as printed) (rendered loosely: pleasing in the house, a guest in the dwelling, come, knowing, to this our sacrifice of ours; O Agni, having struck down all attacks, bring the possessions of those who behave as enemies; the printed last word is a misprint), have given the explanation of the word:
+(पु. सं ५-४-५ (*pu. saṃ 5-4-5*)) (rendered loosely: pleasing in the house, a guest in the dwelling, come, knowing, to this our sacrifice of ours; O Agni, having struck down all attacks, bring the possessions of those who behave as enemies; the printed last word is a misprint), have given the explanation of the word:
 
 अतिथिरभ्यतितो गृहान् भवति । अभ्येति तिथिषु परकुलानीति वा परगृहाणीति वा। (*atithirabhyatito gṛhān bhavati | abhyeti tithiṣu parakulānīti vā paragṛhāṇīti vā|*)
 अयमपीतरोऽतिथेरेतस्मादेव । (*ayamapītaro 'titheretasmādeva |*)
 
-(नि ४-४ (*ni 4-4*)). Durgācārya, commenting on it, says: गृहान् अभि अभिमुख्येन असौ अतितो भवति (*gṛhān abhi abhimukhyena asau atito bhavati*) — since he comes seeking houses, he is called a guest. Or, he comes and joins the houses of those who sacrifice on lunar days such as the new moon; therefore Agni is called a guest. Or अभ्येति तिथिसु परकुलानि पौर्णमास्यादिषु यजमानकुलानि अभ्यागच्छति इति अतिथिः । (*abhyeti tithisu parakulāni paurṇamāsyādiṣu yajamānakulāni abhyāgacchati iti atithiḥ |*) आयमपीतरोऽतिथिरेतस्मादेव। (*āyamapītaro 'tithiretasmādeva|*) (as printed): that is, because on other lunar days (days) he goes to the sacrificial houses of other families, and on sacrificial days such as the full moon he comes to the houses of the sacrificers, for these two reasons the name "guest" has come to Agni; thus he has explained the meaning.
-
-*(The supplied text ends here, at the end of the Special Topics of Ṛk 1 on p. 472; Ṛk 2 follows in the next window.)*
+(नि ४-४ (*ni 4-4*)). Durgācārya, commenting on it, says: गृहान् अभि अभिमुख्येन असौ अतितो भवति (*gṛhān abhi abhimukhyena asau atito bhavati*) — since he comes seeking houses, he is called a guest. Or, he comes and joins the houses of those who sacrifice on lunar days such as the new moon; therefore Agni is called a guest. Or अभ्येति तिथिसु परकुलानि पौर्णमास्यादिषु यजमानकुलानि अभ्यागच्छति इति अतिथिः । (*abhyeti tithisu parakulāni paurṇamāsyādiṣu yajamānakulāni abhyāgacchati iti atithiḥ |*) आयमपीतरोऽतिथिरेतस्मादेव। (*āyamapītaro 'tithiretasmādeva|*): that is, because on other lunar days (days) he goes to the sacrificial houses of other families, and on sacrificial days such as the full moon he comes to the houses of the sacrificers, for these two reasons the name "guest" has come to Agni; thus he has explained the meaning.
 
 ### Printed p. 473
 
@@ -14399,7 +14731,7 @@ Here, for the word भृगवः (*bhṛgavaḥ*) the meaning अस्मत�
 
 एषः भूम विश्वानि अभ्यस्तु—अग्निः ( भूम्ना ) अत्यर्थं अस्मद्विरोधीनि भूतजातानि अभिभवतु (*eṣaḥ bhūma viśvāni abhyastu—agniḥ ( bhūmnā ) atyarthaṃ asmadvirodhīni bhūtajātāni abhibhavatu*) (a line-end hyphen inside it is joined): the wish of the sacrificers is described that Agni may conquer all the beings that belong to the enemies of us, the sacrificers.
 
-देवानां अरतिः— अवतिरीश्वरः । शीघ्रमरणशीलो वा । (*devānāṃ aratiḥ— avatirīśvaraḥ | śīghramaraṇaśīlo vā |*) (as printed): two kinds of meaning are explained for the word अरति (*arati*) here: that Agni is the lord of the gods, or that among the gods he is the one who comes most quickly of all to the sacrifice.
+देवानां अरतिः— अवतिरीश्वरः । शीघ्रमरणशीलो वा । (*devānāṃ aratiḥ— avatirīśvaraḥ | śīghramaraṇaśīlo vā |*): two kinds of meaning are explained for the word अरति (*arati*) here: that Agni is the lord of the gods, or that among the gods he is the one who comes most quickly of all to the sacrifice.
 
 #### Ṛk 3
 
@@ -14447,10 +14779,6 @@ When the gods were going to heaven to dwell, they placed Agni, dear to the gods,
 
 The gods, intending to dwell (in heaven), left, as a dear friend amongst the human races, that Agni, who, present in the obanber [sic] of sacrifice, is bounteous to the donor of offerings, aud [sic] shines on the nights when he is wished for.
 
-*(The printed English reads "obanber" and "aud" [sic].)*
-
-*(The supplied text ends here, at the end of the printed English of Ṛk 3 on p. 475; Ṛk 4 follows in the next window.)*
-
 ### Printed p. 476
 
 *Running head (as supplied): [476 सायणभाष्यसहिता [मं. २ अ. १. सू. ४] (*[476 sāyaṇabhāṣyasahitā [maṃ. 2 a. 1. sū. 4]*).*
@@ -14461,7 +14789,7 @@ The gods, intending to dwell (in heaven), left, as a dear friend amongst the hum
 
 देवाः क्षेष्यंतः मानुषीषु विक्षु प्रियं मित्रं न धुः (*devāḥ kṣeṣyaṃtaḥ mānuṣīṣu vikṣu priyaṃ mitraṃ na dhuḥ*): two kinds of meaning are explained for this sentence. देवाः स्वर्ग० प्रतिगच्छंतः मनुष्यसंबंधिनीषु प्रजासु अग्निं प्रीणयितारं स्थापितवंतः (*devāḥ svarga0 pratigacchaṃtaḥ manuṣyasaṃbaṃdhinīṣu prajāsu agniṃ prīṇayitāraṃ sthāpitavaṃtaḥ*) (the print has the digit zero for the anusvāra in the second word): the first meaning is that when the gods were going to heaven, they first established among the people who belong to men Agni, who gives them delight. The second meaning is by way of illustration: क्षेष्यंतः मित्रं न— रायं प्रतिगच्छंतो नराः प्रियं सखायं स्वगृहरक्षार्थं स्थापयंति तद्वत् (*kṣeṣyaṃtaḥ mitraṃ na— rāyaṃ pratigacchaṃto narāḥ priyaṃ sakhāyaṃ svagṛharakṣārthaṃ sthāpayaṃti tadvat*): as people going out to gain their wealth place their dear friends to guard their houses, so the gods have placed Agni among men: this second meaning is also explained.
 
-यः दास्यते दमे आ दाक्षाय्यः—एवं देवैः स्थापितः अग्निः हविर्दत्तवते यजमानाय यागगृहे आहितः समर्थयिता दाता वा (*yaḥ dāsyate dame ā dākṣāyyaḥ—evaṃ devaiḥ sthāpitaḥ agniḥ havirdattavate yajamānāya yāgagṛhe āhitaḥ samarthayitā dātā vā*) (as printed): Agni, thus established by the gods, placed in the sacrificial hall in his own dwelling by the sacrificers, fulfils the desired objects of the sacrificer who offers the oblation, or increases the wealth of the sacrificers: thus it is described.
+यः दास्यते दमे आ दाक्षाय्यः—एवं देवैः स्थापितः अग्निः हविर्दत्तवते यजमानाय यागगृहे आहितः समर्थयिता दाता वा (*yaḥ dāsyate dame ā dākṣāyyaḥ—evaṃ devaiḥ sthāpitaḥ agniḥ havirdattavate yajamānāya yāgagṛhe āhitaḥ samarthayitā dātā vā*): Agni, thus established by the gods, placed in the sacrificial hall in his own dwelling by the sacrificers, fulfils the desired objects of the sacrificer who offers the oblation, or increases the wealth of the sacrificers: thus it is described.
 
 This Agni, उर्माः आ दीदयत् (*urmāḥ ā dīdayat*)—सर्वासु रात्रिषु दीप्यते सर्वरात्रीरादिपयति वा (*sarvāsu rātriṣu dīpyate sarvarātrīrādipayati vā*) (a line-end hyphen inside it is joined): he shines in the night-time, that is, he shines fully the whole night from evening to morning; or he shines in the nights of all days: two kinds of meaning are explained.
 
@@ -14501,8 +14829,6 @@ This Agni, उर्माः आ दीदयत् (*urmāḥ ā dīdayat*)—
 
 *Gist:* Agni's growth is delightful like one's own; he shakes his flames among the fuel as a chariot-horse its tail.
 
-*(The bhāṣya contains grammatical remarks, including a reference to Pāṇini, on the verb form, the substitution and the accent; they are transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 रथ्यः—रथवन्नु वहिसलु योग्यवाद (*rathyaḥ—rathavannu vahisalu yogyavāda*) (fit to draw a chariot). अत्यः—अश्ववु (*atyaḥ—aśvavu*) (the horse). वारान्—सॊळ्ळॆगळन्नु ऒडिसुव तन्न बालद गॊंचलन्नु (*vārān—sòḷḷègaḷannu òḍisuva tanna bālada gòṃcalannu*) (the tuft of his tail that drives away mosquitoes (printed "oḍisuva")). दोधवीति न—बीसि आडिसुवंतॆ (*dodhavīti na—bīsi āḍisuvaṃtè*) (like one who sways and shakes it). यः—याव अग्नियु (*yaḥ—yāva agniyu*) (which Agni). ओषधीषु—काष्ठादिगळल्लि (*oṣadhīṣu—kāṣṭhādigaḷalli*) (in the fuel and the like). जिह्वां—जिह्वारूपवाद तन्न ज्वालॆयन्नु (*jihvāṃ—jihvārūpavāda tanna jvālèyannu*) (his flame in the form of a tongue). वि भरिभ्रत्—नाना कडॆगळल्लियू प्रसरिसि विहरिसुत्तानॆयो (*vi bharibhrat—nānā kaḍègaḷalliyū prasarisi viharisuttānèyo*) (he spreads about in many places and ranges). अस्य—आ अग्निय पुष्टियुतवाद प्रसरवु (*asya—ā agniya puṣṭiyutavāda prasaravu*) (the nourished spread of that Agni). स्वस्य— द्रष्टृविन (*svasya— draṣṭṛvina*) (of the seer himself). पुष्टिः इव—स्वंत शरीरद पुष्टियुतवाद बॆळवणिगॆयंतॆ (*puṣṭiḥ iva—svaṃta śarīrada puṣṭiyutavāda bèḷavaṇigèyaṃtè*) (like the nourishing growth of one's own body). रण्वा—रमणीयवागिदॆ (*raṇvā—ramaṇīyavāgidè*) (is delightful). हियानस्य—वृद्धियन्नु हॊंदि हरडुववनू (*hiyānasya—vṛddhiyannu hòṃdi haraḍuvavanū*) (of the one who grows and spreads). धक्षोः—काष्ठादिगळन्नु दहिसुववनू आद अदे अग्निय (*dhakṣoḥ—kāṣṭhādigaḷannu dahisuvavanū āda ade agniya*) (who burns the fuel and the like, of that same Agni). संदृष्टिः—मनोहरवाद दर्शनवू सह आकर्षकवागिदॆ. (*saṃdṛṣṭiḥ—manoharavāda darśanavū saha ākarṣakavāgidè.*) (the charming sight too is attractive).
@@ -14523,17 +14849,15 @@ The cherishing of Agni is as agreeable as (the cherishing) of one's self ; (plea
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 4)**
 
-अस्य पुष्टिः रण्वा स्वस्य पुष्टिरिव (*asya puṣṭiḥ raṇvā svasya puṣṭiriva*)—अग्नेः शरीरवृद्धिः रमणीया शब्दयुक्ता वा । (*agneḥ śarīravṛddhiḥ ramaṇīyā śabdayuktā vā |*) Agni's bodily growth is charming or accompanied by sound. An illustration is given for this: यथा लोके स्वकीया पुष्टिं स्वस्मै रमणीया (*yathā loke svakīyā puṣṭiṃ svasmai ramaṇīyā*) (as printed): as, in the world, the bodily nourishment of living beings is agreeable to each of them, so is the illustration for Agni's bodily growth. यद्वा अस्याग्नेः संबंधिनी पुष्टिः यजमानविषया रणा स्वस्याग्नेः पुष्टिः यथा रण्वा तद्वत् (*yadvā asyāgneḥ saṃbaṃdhinī puṣṭiḥ yajamānaviṣayā raṇā svasyāgneḥ puṣṭiḥ yathā raṇvā tadvat*) (as printed): another kind of meaning is explained: as the growth of this Agni by the oblations offered by the sacrificers is charming toward the sacrificers, so this Agni's own bodily growth also gives joy.
+अस्य पुष्टिः रण्वा स्वस्य पुष्टिरिव (*asya puṣṭiḥ raṇvā svasya puṣṭiriva*)—अग्नेः शरीरवृद्धिः रमणीया शब्दयुक्ता वा । (*agneḥ śarīravṛddhiḥ ramaṇīyā śabdayuktā vā |*) Agni's bodily growth is charming or accompanied by sound. An illustration is given for this: यथा लोके स्वकीया पुष्टिं स्वस्मै रमणीया (*yathā loke svakīyā puṣṭiṃ svasmai ramaṇīyā*): as, in the world, the bodily nourishment of living beings is agreeable to each of them, so is the illustration for Agni's bodily growth. यद्वा अस्याग्नेः संबंधिनी पुष्टिः यजमानविषया रणा स्वस्याग्नेः पुष्टिः यथा रण्वा तद्वत् (*yadvā asyāgneḥ saṃbaṃdhinī puṣṭiḥ yajamānaviṣayā raṇā svasyāgneḥ puṣṭiḥ yathā raṇvā tadvat*): another kind of meaning is explained: as the growth of this Agni by the oblations offered by the sacrificers is charming toward the sacrificers, so this Agni's own bodily growth also gives joy.
 
-हियानस्य धक्षोः संदृष्टिः रण्वा (*hiyānasya dhakṣoḥ saṃdṛṣṭiḥ raṇvā*)—समृद्धिं गच्छतो कार्ष्णा दग्गु मिच्छोः अस्याग्नेः संदर्शनाविर्भावोपि रण्वा । (*samṛddhiṃ gacchato kārṣṇā daggu micchoḥ asyāgneḥ saṃdarśanāvirbhāvopi raṇvā |*) (as printed): it is explained that the manifestation by which Agni, grown great and wishing to burn the herbs and the like that are in the forest, makes himself appear is also radiant and delightful to all.
+हियानस्य धक्षोः संदृष्टिः रण्वा (*hiyānasya dhakṣoḥ saṃdṛṣṭiḥ raṇvā*)—समृद्धिं गच्छतो कार्ष्णा दग्गु मिच्छोः अस्याग्नेः संदर्शनाविर्भावोपि रण्वा । (*samṛddhiṃ gacchato kārṣṇā daggu micchoḥ asyāgneḥ saṃdarśanāvirbhāvopi raṇvā |*): it is explained that the manifestation by which Agni, grown great and wishing to burn the herbs and the like that are in the forest, makes himself appear is also radiant and delightful to all.
 
-रथ्यः अत्यो न वार्ता दोधवीति (*rathyaḥ atyo na vārtā dodhavīti*) (as printed)—रथार्हः वाजी यथा दंशवारणसाधर्ना वार्ला कंपयति तद्वत् अग्निः काष्ठेषु ज्वालाः कंपयति (*rathārhaḥ vājī yathā daṃśavāraṇasādharnā vārlā kaṃpayati tadvat agniḥ kāṣṭheṣu jvālāḥ kaṃpayati*) (as printed): it is explained that as a horse that draws a chariot waves its tail to drive away flies and the like that trouble its body, so Agni, when he spreads over the fuel, makes his flames spread around and tremble. The word अत्य (*atya*) has been read by Yāska among the names of the horse (नि. २-२७ (*ni. 2-27*)).
+रथ्यः अत्यो न वार्ता दोधवीति (*rathyaḥ atyo na vārtā dodhavīti*)—रथार्हः वाजी यथा दंशवारणसाधर्ना वार्ला कंपयति तद्वत् अग्निः काष्ठेषु ज्वालाः कंपयति (*rathārhaḥ vājī yathā daṃśavāraṇasādharnā vārlā kaṃpayati tadvat agniḥ kāṣṭheṣu jvālāḥ kaṃpayati*): it is explained that as a horse that draws a chariot waves its tail to drive away flies and the like that trouble its body, so Agni, when he spreads over the fuel, makes his flames spread around and tremble. The word अत्य (*atya*) has been read by Yāska among the names of the horse (नि. २-२७ (*ni. 2-27*)).
 
 In this ṛk Agni in the form of a forest fire is described. As the bodily nourishment of people is agreeable and pleasing to them, so when Agni grows great and burns the fuel and the like with a roaring sound, it is charming and delightful to the people who watch it. An illustration is given for this here: when mosquitoes settle on a horse's hindquarters and bite, the horse merely sweeps its tail around to drive them off; in the same way Agni spreads his flames around, envelops trees and the like and burns them: this meaning is described here. It is also said that such a sight, though fearful, is in a way attractive or charming to look at.
 
 *[A stray ornament line of the supplied text, :੦: (*:੦:*), is kept as an italic note in the Kannada text.]*
-
-*(The supplied text ends here, at the end of the Special Topics of Ṛk 4 on p. 478; Ṛk 5 follows in the next window.)*
 
 ### Printed p. 479
 
@@ -14566,8 +14890,6 @@ In this ṛk Agni in the form of a forest fire is described. As the bodily nouri
 
 *Gist:* Whose greatness my kinsmen praise loudly, who shapes his form for the priests, shines in many colours at oblations, and though ageing becomes young again.
 
-*(The bhāṣya contains short grammatical remarks on the formation of two words; they are transcribed in the block and not explained.)*
-
 *[As supplied, the label line of the Pratipadārtha reads प्रतिसदार्फ् (*pratisadārph*), inside the bhāṣya block, and its lines carry the quote marks of the block; the label is replaced by the standard label and the lines are un-quoted.]*
 
 **प्रतिपदार्थ (Pratipadārtha)**
@@ -14588,13 +14910,13 @@ Whose greatness my colleagues loudly extol, who has manifested his real form to 
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 5)**
 
-अभ्वं वनदः आ पनंत—यस्य महत्त्वं संभक्तारः यद्वा वनदो अवनदो बृशं शब्दयंतः स्तोतारः समंतात् स्तुवंति (*abhvaṃ vanadaḥ ā panaṃta—yasya mahattvaṃ saṃbhaktāraḥ yadvā vanado avanado bṛśaṃ śabdayaṃtaḥ stotāraḥ samaṃtāt stuvaṃti*) (as printed): the word for "great", spelt in the print with the Kannada ending, has been read by Yāska among the names of "great" (नि. ३-१३ (*ni. 3-13*)); here it is used in the sense of Agni's greatness. For the word वनद (*vanada*) the meaning is given that they make the greatness manifest, or that they sound loudly. It is explained that when the priests of the sacrificers praise Agni they make his abundant greatness manifest by hymns, or praise him with a loud voice so that all may know.
+अभ्वं वनदः आ पनंत—यस्य महत्त्वं संभक्तारः यद्वा वनदो अवनदो बृशं शब्दयंतः स्तोतारः समंतात् स्तुवंति (*abhvaṃ vanadaḥ ā panaṃta—yasya mahattvaṃ saṃbhaktāraḥ yadvā vanado avanado bṛśaṃ śabdayaṃtaḥ stotāraḥ samaṃtāt stuvaṃti*): the word for "great", spelt in the print with the Kannada ending, has been read by Yāska among the names of "great" (नि. ३-१३ (*ni. 3-13*)); here it is used in the sense of Agni's greatness. For the word वनद (*vanada*) the meaning is given that they make the greatness manifest, or that they sound loudly. It is explained that when the priests of the sacrificers praise Agni they make his abundant greatness manifest by hymns, or praise him with a loud voice so that all may know.
 
 उशिग्भ्यः वर्णं नामिमीत (*uśigbhyaḥ varṇaṃ nāmimīta*): the meaning is that Agni creates for the priests who wish to see his own form a form that matches his greatness. The word उशिक् (*uśik*) (with the sense of "desiring") is stated among the names of lustre-acts (नि. ३-९ (*ni. 3-9*)) and is explained by Yāska: उशिग् वष्टेः कांति कर्मणः (*uśig vaṣṭeḥ kāṃti karmaṇaḥ*) (नि ६-१ (*ni 6-1*)).
 
 रंसु-चित्रेण चिकिते (*raṃsu-citreṇa cikite*): it is explained that by the offering of oblations such as ghee this Agni shines with the lustres of charming things such as gold. That is, the purport is that Agni's flames, endowed with many colours such as red, golden and white, are delightful to look at.
 
-जुजुर्वान् मुहुः आ युवा (*jujurvān muhuḥ ā yuvā*)—ज्वालोपशमे जीर्णर्स्स स एव पुनः पुनः मिश्रयिता तरुणो ना भवति (*jvālopaśame jīrṇarssa sa eva punaḥ punaḥ miśrayitā taruṇo nā bhavati*) (as printed): Agni, when his flames subside and he is lustreless, shines again, having attained youth, at the time of receiving oblations (the sentence continues on the next page).
+जुजुर्वान् मुहुः आ युवा (*jujurvān muhuḥ ā yuvā*)—ज्वालोपशमे जीर्णर्स्स स एव पुनः पुनः मिश्रयिता तरुणो ना भवति (*jvālopaśame jīrṇarssa sa eva punaḥ punaḥ miśrayitā taruṇo nā bhavati*): Agni, when his flames subside and he is lustreless, shines again, having attained youth, at the time of receiving oblations (the sentence continues on the next page).
 
 ### Printed p. 481
 
@@ -14631,13 +14953,9 @@ That an old man becomes young is unknown in the world; but Agni, though old many
 
 *Gist:* Agni, eager, burns the woods, flows like water, sounds like a chariot-horse, is dark-pathed, hot and shines like the sky with stars.
 
-*(The bhāṣya contains an exclamation mark in place of a danda after a word, as printed, and short grammatical remarks; they are transcribed in the block and not explained. The supplied text ends here, after the bhāṣya of Ṛk 6 at the end of p. 481; the Pratipadārtha follows in the next window.)*
-
 ### Printed p. 482
 
 *Running head (as supplied): [482 सायणभाष्यसहिता [मं. २. अ. १. सू. ४] (*[482 sāyaṇabhāṣyasahitā [maṃ. 2. a. 1. sū. 4]*).*
-
-*(Continuation of Ṛk 6 of Sūkta 4 of Maṇḍala 2: its Pratipadārtha follows the bhāṣya of the previous page. The Pratipadārtha has two bracketed alternatives, as printed.)*
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
@@ -14651,11 +14969,9 @@ The Agni who burns the forests as if parched with thirst, who spreads swiftly in
 
 Who shines amidst the forests, as if satisfying himself (with food) : who (rushes along), like water down a deolivity [sic], and thunders like a chariot (of war); dark-pathed, consuming, yet delightful, he is regarded like the sky smiling with constellations.
 
-*(The printed English reads "deolivity" [sic] for "declivity".)*
-
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 6)**
 
-Here Agni is described as being in the form of a forest fire. वना ततृषाणो न आभाति (*vanā tatṛṣāṇo na ābhāti*)—वृक्षसमूर्हा तृषित इव त्वरमाणः आभासयति । (*vṛkṣasamūrhā tṛṣita iva tvaramāṇaḥ ābhāsayati |*) (as printed): it is described that Agni spreads through the groups of trees in the forest like a hungry person who eats his food hurriedly; or यद्वा वने आभाति (*yadvā vane ābhāti*), that he shines of himself in the forest. Because Agni's spreading is very swift, a comparison with a hungry person is stated.
+Here Agni is described as being in the form of a forest fire. वना ततृषाणो न आभाति (*vanā tatṛṣāṇo na ābhāti*)—वृक्षसमूर्हा तृषित इव त्वरमाणः आभासयति । (*vṛkṣasamūrhā tṛṣita iva tvaramāṇaḥ ābhāsayati |*): it is described that Agni spreads through the groups of trees in the forest like a hungry person who eats his food hurriedly; or यद्वा वने आभाति (*yadvā vane ābhāti*), that he shines of himself in the forest. Because Agni's spreading is very swift, a comparison with a hungry person is stated.
 
 वार्ण पथा (*vārṇa pathā*)—उदकमिव प्रवणेन मार्गेण इतस्ततो गच्छति (*udakamiva pravaṇena mārgeṇa itastato gacchati*): as water flows very swiftly and spreads in low ground, so Agni too spreads quickly here and there among the trees in the forest: thus the spreading of Agni is compared to the spreading of water.
 
@@ -14665,7 +14981,7 @@ Here Agni is described as being in the form of a forest fire. वना तत�
 
 रथ्येव स्वानीत् (*rathyeva svānīt*)—रथो यथा युद्धमार्गेण गच्छन् स्वनति (*ratho yathā yuddhamārgeṇa gacchan svanati*): as a horse that draws a chariot neighs when charging in war to attack the enemies, so Agni, spreading and burning in the forest, makes fearful crackling sounds; or he makes a sound like the noise made by the swiftly moving chariot of a charioteer attacking the enemies: the illustration of the sound is explained.
 
-कृष्णाध्वा तपुः रण्वः नभोभिः स्वयमानः दौरिव चिकेत (*kṛṣṇādhvā tapuḥ raṇvaḥ nabhobhiḥ svayamānaḥ dauriva ciketa*) (as printed): here the seer has explained the meaning by giving a very excellent and natural comparison. As a forest fire burns the forest and goes forward, the region burnt by the fire becomes black like collyrium. Wherever a fire burns well and the embers go out, that region appears black: this is well known in the world, and those who have seen lands burnt by a forest fire know it well. Therefore it is natural that the region burnt by Agni is called a black path. Even though the forest is burnt and the ground is black, it is natural that here and there, in places in the middle, embers and flames are not yet extinguished. Such a region is compared to the sky with stars; that is, the black earth is compared to the blue sky, and the embers or flames of the fire here and there to the stars; or it is compared to the sun shining with great radiance in the blue sky. In this context it should be understood that the fire still burning unextinguished in the middle of the burnt black earth is compared to the sun. Here the poet has used the words दौरिव स्वयमानः नभोभिः (*dauriva svayamānaḥ nabhobhiḥ*) in a very serious and meaningful way. Just as, when the sky with stars is described as shining like a smiling man, the sight of a smiling man or woman delights the mind, so the sight of the blue sky shining with stars also delights the mind. In the same way the seer explains that there is a black earth burnt by Agni, and thereby displays his skill in composition. (Some words of this passage are misspelt in the print and are left as printed.)
+कृष्णाध्वा तपुः रण्वः नभोभिः स्वयमानः दौरिव चिकेत (*kṛṣṇādhvā tapuḥ raṇvaḥ nabhobhiḥ svayamānaḥ dauriva ciketa*): here the seer has explained the meaning by giving a very excellent and natural comparison. As a forest fire burns the forest and goes forward, the region burnt by the fire becomes black like collyrium. Wherever a fire burns well and the embers go out, that region appears black: this is well known in the world, and those who have seen lands burnt by a forest fire know it well. Therefore it is natural that the region burnt by Agni is called a black path. Even though the forest is burnt and the ground is black, it is natural that here and there, in places in the middle, embers and flames are not yet extinguished. Such a region is compared to the sky with stars; that is, the black earth is compared to the blue sky, and the embers or flames of the fire here and there to the stars; or it is compared to the sun shining with great radiance in the blue sky. In this context it should be understood that the fire still burning unextinguished in the middle of the burnt black earth is compared to the sun. Here the poet has used the words दौरिव स्वयमानः नभोभिः (*dauriva svayamānaḥ nabhobhiḥ*) in a very serious and meaningful way. Just as, when the sky with stars is described as shining like a smiling man, the sight of a smiling man or woman delights the mind, so the sight of the blue sky shining with stars also delights the mind. In the same way the seer explains that there is a black earth burnt by Agni, and thereby displays his skill in composition. (Some words of this passage are misspelt in the print and are left as printed.)
 
 #### Ṛk 7
 
@@ -14701,8 +15017,6 @@ Here Agni is described as being in the form of a forest fire. वना तत�
 
 *Gist:* Agni spreads over the wide earth, ranges freely like an unherded beast, blackening what he burns and drying the bushes.
 
-*(The bhāṣya contains short grammatical remarks on the accent and the particle; they are transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 यः—याव अग्नियु (*yaḥ—yāva agniyu*) (which Agni). व्यस्थात्—नानाप्रदेशगळन्नु व्यापिसिरुत्तानॆयो (मत्तु) (*vyasthāt—nānāpradeśagaḷannu vyāpisiruttānèyo (mattu)*) (pervades the various regions (and)). उर्विं—विस्त्रतवाद पृथिवियन्नु (*urviṃ—vistratavāda pṛthiviyannu*) (the wide earth). अभि दक्षत्—व्यापिसि सुत्तलू हरडुत्तानॆयो (*abhi dakṣat—vyāpisi suttalū haraḍuttānèyo*) (spreads around, pervading). सः अग्निः—आ अग्नियु (*saḥ agniḥ—ā agniyu*) (that Agni). पशुर्न—पशुवु स्वच्छंददिंद सुत्तुवंतॆ (*paśurna—paśuvu svacchaṃdadiṃda suttuvaṃtè*) (like an animal that wanders at will). स्वयुः—ताने स्वतंत्रवागि विहरिसुत्तलू (*svayuḥ—tāne svataṃtravāgi viharisuttalū*) (ranging by himself, freely). अगोपाः—नियमरहितनागियू (*agopāḥ—niyamarahitanāgiyū*) (without restraint). शोचिष्मान्—कांतियन्नु हरडुत्तलू (*śociṣmān—kāṃtiyannu haraḍuttalū*) (spreading lustre). कृष्णव्यथिः—दहिसिद कंटकादिगळिगॆ कृष्णरूपवाद विकारवन्नुंटुमाडुत्तलू (*kṛṣṇavyathiḥ—dahisida kaṃṭakādigaḷigè kṛṣṇarūpavāda vikāravannuṃṭumāḍuttalū*) (causing a black change in the thorns and the like that he burns (the entry begins before a line break)). भूम— अत्यधिकवागि (*bhūma— atyadhikavāgi*) (exceedingly). अस्वयन्न—(वृक्षगळ रसवन्नु) आस्वादनॆमाडुवंतॆयू (*asvayanna—(vṛkṣagaḷa rasavannu) āsvādanèmāḍuvaṃtèyū*) (as if tasting (the juices of the trees)). अतसानि—तरुगुल्मादि गळन्नु नीरसवागि माडुवंतॆयू (*atasāni—tarugulmādi gaḷannu nīrasavāgi māḍuvaṃtèyū*) (as if making the bushes and the like juiceless (the word is divided by a line break)). उष्णन्—दहिसुत्तलू (*uṣṇan—dahisuttalū*) (burning). एति—संचरिसुत्तानॆ. (*eti—saṃcarisuttānè.*) (he ranges).
@@ -14711,13 +15025,9 @@ Here Agni is described as being in the form of a forest fire. वना तत�
 
 The Agni who pervades the various regions and spreads in many ways, who pervades the wide earth and spreads around: that Agni ranges by himself and freely, like an animal wandering at will, without restraint, spreading lustre, causing a black change and distress in the thorns and the like that he burns, and burning as if tasting the juices of the trees exceedingly and making the bushes and the like juiceless.
 
-*(The supplied text ends here, at the end of the Bhāvārtha of Ṛk 7 on p. 484; the printed English follows in the next window.)*
-
 ### Printed p. 485
 
 *Running head (as supplied): [अ. २. अ. ५. व. २५. ] ऋग्वेदसंहिता 485 (*[a. 2. a. 5. va. 25. ] ṛgvedasaṃhitā 485*).*
-
-*(Continuation of Ṛk 7 of Sūkta 4 of Maṇḍala 2: its printed English and Special Topics follow the Bhāvārtha of the previous page.)*
 
 **Printed English translation**
 
@@ -14725,11 +15035,11 @@ He who is in many places ; who spreads over the whole earth, like an animal with
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 7)**
 
-When Agni pervades the forest and burns it, व्यस्थात् विविधं विश्वं व्याप्ोति (*vyasthāt vividhaṃ viśvaṃ vyāpoti*) (as printed): he pervades the whole forest in many ways, leaving not a bit; and उर्विं अभिदक्षत्—विस्त्रतां पृथिवीं सर्वां अभिमुख्येन प्रवर्धमानो भवति । (*urviṃ abhidakṣat—vistratāṃ pṛthivīṃ sarvāṃ abhimukhyena pravardhamāno bhavati |*) (a line-end hyphen inside it is joined): it is described that he not only pervades all the trees and herbs in the forest, but spreads over the wide forest land so that no one else has any chance to enter it. In regard to this Agni's spreading and ranging of his own accord in the forests, the comparison with an animal is stated: पशुर्न स्वयुः अगोपाः एति—जातः पशुः यथा स्वच्छंदेन चरति तथा स्वयमेव गच्छ् निर्यामकवर्जितो गच्छति । (*paśurna svayuḥ agopāḥ eti—jātaḥ paśuḥ yathā svacchaṃdena carati tathā svayameva gacch niryāmakavarjito gacchati |*) (as printed). It is explained that as an animal born and growing in the forest (such as an elephant) is not subject to anyone else and lives by moving as it wishes, so Agni, born in the forest, grows by his own free behaviour without coming under the control of those who keep him in order.
+When Agni pervades the forest and burns it, व्यस्थात् विविधं विश्वं व्याप्ोति (*vyasthāt vividhaṃ viśvaṃ vyāpoti*): he pervades the whole forest in many ways, leaving not a bit; and उर्विं अभिदक्षत्—विस्त्रतां पृथिवीं सर्वां अभिमुख्येन प्रवर्धमानो भवति । (*urviṃ abhidakṣat—vistratāṃ pṛthivīṃ sarvāṃ abhimukhyena pravardhamāno bhavati |*) (a line-end hyphen inside it is joined): it is described that he not only pervades all the trees and herbs in the forest, but spreads over the wide forest land so that no one else has any chance to enter it. In regard to this Agni's spreading and ranging of his own accord in the forests, the comparison with an animal is stated: पशुर्न स्वयुः अगोपाः एति—जातः पशुः यथा स्वच्छंदेन चरति तथा स्वयमेव गच्छ् निर्यामकवर्जितो गच्छति । (*paśurna svayuḥ agopāḥ eti—jātaḥ paśuḥ yathā svacchaṃdena carati tathā svayameva gacch niryāmakavarjito gacchati |*). It is explained that as an animal born and growing in the forest (such as an elephant) is not subject to anyone else and lives by moving as it wishes, so Agni, born in the forest, grows by his own free behaviour without coming under the control of those who keep him in order.
 
 Here the comparison with an animal suits Agni very well. Animals such as tigers, lions and wild buffaloes, born and grown in the forest and subject to no one, range about, moving wherever they like. In the same way the forest fire, born in the forest itself (from the friction of trees), invades and burns the whole of the wide forest, and no one can stop it: this is the main purport.
 
-कृष्णव्यथिः भूम अस्वदयन्न आतसानि उष्णन् (*kṛṣṇavyathiḥ bhūma asvadayanna ātasāni uṣṇan*)—कृष्णवर्णं प्राप्ताः दग्धाः वृथाकराः कंटकादयो येन (*kṛṣṇavarṇaṃ prāptāḥ dagdhāḥ vṛthākarāḥ kaṃṭakādayo yena*) (as printed): burning all the thorns and the like and making them black so that those who see them feel sorrow; वृक्षगर्ता रर्सा आस्वादयतीव (*vṛkṣagartā rarsā āsvādayatīva*) (as printed): sucking and consuming all the essential juices in the trees, like one who tastes them; संततानि नीरसानि वा तरुगुल्मादीनि दहन्नेति (*saṃtatāni nīrasāni vā tarugulmādīni dahanneti*): burning all the densely grown, juiceless (dried) trees and bushes, Agni pervades the forest and goes ever forward: thus it is described. Here, when Agni burns green trees, the juice in the trees dries up from Agni's heat and the tree is also burnt; its comparison to tasting the juice is also natural and full of meaning.
+कृष्णव्यथिः भूम अस्वदयन्न आतसानि उष्णन् (*kṛṣṇavyathiḥ bhūma asvadayanna ātasāni uṣṇan*)—कृष्णवर्णं प्राप्ताः दग्धाः वृथाकराः कंटकादयो येन (*kṛṣṇavarṇaṃ prāptāḥ dagdhāḥ vṛthākarāḥ kaṃṭakādayo yena*): burning all the thorns and the like and making them black so that those who see them feel sorrow; वृक्षगर्ता रर्सा आस्वादयतीव (*vṛkṣagartā rarsā āsvādayatīva*): sucking and consuming all the essential juices in the trees, like one who tastes them; संततानि नीरसानि वा तरुगुल्मादीनि दहन्नेति (*saṃtatāni nīrasāni vā tarugulmādīni dahanneti*): burning all the densely grown, juiceless (dried) trees and bushes, Agni pervades the forest and goes ever forward: thus it is described. Here, when Agni burns green trees, the juice in the trees dries up from Agni's heat and the tree is also burnt; its comparison to tasting the juice is also natural and full of meaning.
 
 ### Printed p. 486
 
@@ -14781,7 +15091,7 @@ Verily your praise has been recited (by us) at the third (daily) sacrifice, as i
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 8)**
 
-Addressing Agni: remembering the praises and the like pleasing to Agni that the sacrificers and priests have performed from the time the sacrifice began until now, तृतीये विदथे (*tṛtīye vidathe*)—at the third pressing; or यद्वा प्रातरनुवाकसंबंधिनां आग्नेयोषस्याश्विनानां मध्यॆ तृतीयक्रत् (*yadvā prātaranuvākasaṃbaṃdhināṃ āgneyoṣasyāśvinānāṃ madhyè tṛtīyakrat*) (as printed), at the time of performing sacrifices: among the three kinds of mantras connected with the morning anuvāka recited in the morning, अग्नेयक्रतु, उषस्य कत्तु आश्विनिक्रतु (*agneyakratu, uṣasya kattu āśvinikratu*) (as printed), the hymns and the like recited in the third, a different rite, are recited by us. The wish is expressed that Agni may listen to these hymns. From this it is described that the sacrificers pray: संयद्वीरं (*saṃyadvīraṃ*), sons who subdue heroes, बृहंतं क्षुमंतं वाजं (*bṛhaṃtaṃ kṣumaṃtaṃ vājaṃ*), abundant food, fame and wealth, may Agni grant.
+Addressing Agni: remembering the praises and the like pleasing to Agni that the sacrificers and priests have performed from the time the sacrifice began until now, तृतीये विदथे (*tṛtīye vidathe*)—at the third pressing; or यद्वा प्रातरनुवाकसंबंधिनां आग्नेयोषस्याश्विनानां मध्यॆ तृतीयक्रत् (*yadvā prātaranuvākasaṃbaṃdhināṃ āgneyoṣasyāśvinānāṃ madhyè tṛtīyakrat*), at the time of performing sacrifices: among the three kinds of mantras connected with the morning anuvāka recited in the morning, अग्नेयक्रतु, उषस्य कत्तु आश्विनिक्रतु (*agneyakratu, uṣasya kattu āśvinikratu*), the hymns and the like recited in the third, a different rite, are recited by us. The wish is expressed that Agni may listen to these hymns. From this it is described that the sacrificers pray: संयद्वीरं (*saṃyadvīraṃ*), sons who subdue heroes, बृहंतं क्षुमंतं वाजं (*bṛhaṃtaṃ kṣumaṃtaṃ vājaṃ*), abundant food, fame and wealth, may Agni grant.
 
 #### Ṛk 9
 
@@ -14797,13 +15107,9 @@ Addressing Agni: remembering the praises and the like pleasing to Agni that the 
 > त्वया । यथा । गृत्समदासः । अग्ने । गुहा । वन्वंतः। उपरान् । अभि । स्युरिति स्युः ।
 > सुवीरासः । अभिमात्रिसहः । स्मत् । सूरिभ्यः । गृणते । तत् । वयः । धाः । ॥ ९ ॥
 
-*(The supplied text ends here, after the Pada of Ṛk 9 on p. 487; the bhāṣya follows in the next window.)*
-
 ### Printed p. 488
 
 *Running head (as supplied): [488 सायणभाष्यसहिता [मं. २. अ. १. सू. ४] (*[488 sāyaṇabhāṣyasahitā [maṃ. 2. a. 1. sū. 4]*).*
-
-*(Continuation of Ṛk 9 of Sūkta 4 of Maṇḍala 2: its bhāṣya follows the Pada of the previous page.)*
 
 **॥ सायणभाष्यम् ॥**
 
@@ -14818,8 +15124,6 @@ Addressing Agni: remembering the praises and the like pleasing to Agni that the 
 > वयोऽन्नं धाः । धेहि ॥
 
 *Gist:* May the Gṛtsamadas, praising Agni, with his help win hidden treasures and become heroic and enemy-subduing; Agni is asked to give food to praisers.
-
-*(The bhāṣya contains short grammatical remarks on the change of number and on the Vedic usage; they are transcribed in the block and not explained.)*
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
@@ -14843,7 +15147,7 @@ By you (Agni), may the Gritsamadas, repeating your praise, become masters of the
 
 वन्वंतः (*vanvaṃtaḥ*)—छांदसं भजंतो गृत्समदा ऋषयः (*chāṃdasaṃ bhajaṃto gṛtsamadā ṛṣayaḥ*): it is explained that these are the seers, Gṛtsamada and others, his descendants or relatives, who have become worthy of Agni's grace and pursue the study of the Veda. Here the seer of the mantra, Gṛtsamada himself, speaks with reference to himself, his own people and the people of his line.
 
-यथा गुहा उपर्ना अभि स्युः (*yathā guhā uparnā abhi syuḥ*)—गुहायां वर्धमान्ना उपरि वर्तमान्ना वा धनविशेषान् स्वाधीन्ना कुर्युः । यद्वा गूढान् अधिकत्वेन वर्तमान्ना पापा अभिभवेयुः तथा कुरु । (*guhāyāṃ vardhamānnā upari vartamānnā vā dhanaviśeṣān svādhīnnā kuryuḥ | yadvā gūḍhān adhikatvena vartamānnā pāpā abhibhaveyuḥ tathā kuru |*) (as printed, with several garbled forms): addressing Agni, one kind of prayer is explained, that the wealth which is hidden away in caves (in a lonely or secret place) or which lies on the surface of the earth may come under the control of us, the seers, who live by the study of the Veda alone, through his grace. The second kind: the prayer for Agni's grace is expressed that we may have the strength by which the hidden and abundant sins that we have committed secretly, so that no one knows, may be destroyed.
+यथा गुहा उपर्ना अभि स्युः (*yathā guhā uparnā abhi syuḥ*)—गुहायां वर्धमान्ना उपरि वर्तमान्ना वा धनविशेषान् स्वाधीन्ना कुर्युः । यद्वा गूढान् अधिकत्वेन वर्तमान्ना पापा अभिभवेयुः तथा कुरु । (*guhāyāṃ vardhamānnā upari vartamānnā vā dhanaviśeṣān svādhīnnā kuryuḥ | yadvā gūḍhān adhikatvena vartamānnā pāpā abhibhaveyuḥ tathā kuru |*): addressing Agni, one kind of prayer is explained, that the wealth which is hidden away in caves (in a lonely or secret place) or which lies on the surface of the earth may come under the control of us, the seers, who live by the study of the Veda alone, through his grace. The second kind: the prayer for Agni's grace is expressed that we may have the strength by which the hidden and abundant sins that we have committed secretly, so that no one knows, may be destroyed.
 
 सूरिभ्यः गृणते (*sūribhyaḥ gṛṇate*)—मेधाविभ्यः यजमानेभ्यः यद्वा सूरिभ्यः स्तोतृभ्यः (*medhāvibhyaḥ yajamānebhyaḥ yadvā sūribhyaḥ stotṛbhyaḥ*): Yāska has read the word for "wise" among the names of praise (नि. ३-१९ (*ni. 3-19*)). Here two kinds of meaning are given for it, "for the priests who recite praise" or "for the wise sacrificers", and Agni is prayed to give abundant sons, wealth, food and the like.
 
@@ -14861,8 +15165,6 @@ By you (Agni), may the Gritsamadas, repeating your praise, become masters of the
 > इत्यतिदिष्टत्वात् ॥
 
 *Gist:* The fifth sūkta has eight ṛks, seer Somāhuti, deity Agni, Anuṣṭubh metre; used in the morning litany and Āśvina śastra, and in the twenty-four-day rite.
-
-*(In the supplied text the Anuvāda and the heading lines of the sūkta follow on the next page inside the same quoted block; they are moved out and un-quoted, nothing being dropped.)*
 
 ### Printed p. 490
 
@@ -14894,13 +15196,9 @@ By you (Agni), may the Gritsamadas, repeating your praise, become masters of the
 > होता । अजनिष्ट । चेतनः । पिता । पितृभ्यः । ऊतये ।
 > प्रयक्षन् । जेन्यं । वसु । शकेम । वाजिनः । यमं ॥ १ ॥
 
-*(The supplied text ends here, after the Pada of Ṛk 1 of Sūkta 5 on p. 490; the bhāṣya follows in the next window.)*
-
 ### Printed p. 491
 
 *Running head (as supplied): [अ. २ अ. ५ व. २६] ऋग्वेदसंहिता 491 (*[a. 2 a. 5 va. 26] ṛgvedasaṃhitā 491*).*
-
-*(Continuation of Ṛk 1 of Sūkta 5 of Maṇḍala 2: its bhāṣya follows the Pada of the previous page.)*
 
 **॥ सायणभाष्यम् ॥**
 
@@ -14913,8 +15211,6 @@ By you (Agni), may the Gritsamadas, repeating your praise, become masters of the
 > तद्यथावरोद्दुं शक्नुमस्तद्वत् ॥
 
 *Gist:* Agni, hotṛ, instigator and protector of our rite, is born to protect the sacrificers; with food offered may we win worshipful, conquerable, controllable wealth.
-
-*[In the supplied text a word of the bhāṣya for the sixth case was printed with Devanagari letters for its conjuncts inside the Kannada text; it is rewritten letter for letter as Kannada, as noted in the Kannada text. The bhāṣya contains short grammatical remarks; they are transcribed in the block and not explained.]*
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
@@ -14930,7 +15226,7 @@ An invoker (of the gods), our instructor and protector, has heen [sic] born for 
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 1)**
 
-चेतनः— चेतॆयिता अस्मदनुष्ठितस्य । (*cetanaḥ— cetèyitā asmadanuṣṭhitasya |*) (as printed): one who is the impeller of the sacrificial rites and the like that we perform or are performing; that is, one who gives us the power and capacity to accomplish them.
+चेतनः— चेतॆयिता अस्मदनुष्ठितस्य । (*cetanaḥ— cetèyitā asmadanuṣṭhitasya |*): one who is the impeller of the sacrificial rites and the like that we perform or are performing; that is, one who gives us the power and capacity to accomplish them.
 
 पिता (*pitā*): Sāyaṇa has explained that this word, formed from the root meaning "to protect", means "protector". Yāska, having cited the ṛk (cited in the next lines) ... (the sentence continues on the next page)
 
@@ -14941,7 +15237,7 @@ An invoker (of the gods), our instructor and protector, has heen [sic] born for 
 दौर्मे पिता जनिता नाभिरत्र बंधुर्मे माता पृथिवी महीयं । (*daurme pitā janitā nābhiratra baṃdhurme mātā pṛthivī mahīyaṃ |*)
 उत्तानयोश्चन्वो ३ र्योनिरंतरत्रा पिता दुहितुर्गर्भमाधात् ॥ (*uttānayoścanvo 3 ryoniraṃtaratrā pitā duhiturgarbhamādhāt ‖*)
 
-(ऋ. सं. १-१६४-३३ (*ṛ. saṃ. 1-164-33*)) (as printed; the first abbreviation is a misprint) (rendered loosely: heaven is my father, the begetter; here is the navel, the bond; my kinsman is my mother, this great earth; of the two upturned bowls the womb is in between; there the father placed the embryo of the daughter), has said of the word पिता (*pitā*) there: पाता ना पालयिता ना (*pātā nā pālayitā nā*) (as printed), "protector or preserver" or "guardian" (नि. ४-२१ (*ni. 4-21*)); and, having cited the ṛk
+(ऋ. सं. १-१६४-३३ (*ṛ. saṃ. 1-164-33*)) (the first abbreviation is a misprint) (rendered loosely: heaven is my father, the begetter; here is the navel, the bond; my kinsman is my mother, this great earth; of the two upturned bowls the womb is in between; there the father placed the embryo of the daughter), has said of the word पिता (*pitā*) there: पाता ना पालयिता ना (*pātā nā pālayitā nā*), "protector or preserver" or "guardian" (नि. ४-२१ (*ni. 4-21*)); and, having cited the ṛk
 
 उदीरतामवर उत्परास उन्मध्यमाः पितरः सोम्यासः । (*udīratāmavara utparāsa unmadhyamāḥ pitaraḥ somyāsaḥ |*)
 असुं य ईयुरवृका ऋतज्ञास्ते नोऽवन्नु पितरो हवेषु ॥ (*asuṃ ya īyuravṛkā ṛtajñāste no 'vannu pitaro haveṣu ‖*)
@@ -14983,8 +15279,6 @@ In this ṛk and in the following ṛks Agni is addressed and praised as the pri
 
 *Gist:* In Agni, the leader of the sacrifice, the seven hotṛ-rays are spread; as the divine potṛ he, as eighth, accomplishes the whole rite.
 
-*(The bhāṣya contains a short grammatical remark on the change of gender; it is transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 यज्ञस्य नेतरि—यज्ञक्कॆ नेतृवाद (निर्वाहकनाद) (*yajñasya netari—yajñakkè netṛvāda (nirvāhakanāda)*) (in the leader (manager) of the sacrifice). यस्मिन्—याव अग्नियल्लि (*yasmin—yāva agniyalli*) (in which Agni). सप्त रश्मयः—(सप्तरश्मिरूपदल्लिरुव) सप्तसंख्याकराद होतृगळू (*sapta raśmayaḥ—(saptaraśmirūpadalliruva) saptasaṃkhyākarāda hotṛgaḷū*) (the seven hotṛs in the form of the seven rays). आ तताः—तम्म तम्म कर्तव्यगळॊडनॆ सर्वत्र व्यापिसिद्दारॆयो अंतह (*ā tatāḥ—tamma tamma kartavyagaḷòḍanè sarvatra vyāpisiddārèyo aṃtaha*) (have spread everywhere with their respective duties, such). पोता—(देवतॆगळिगॆ) पोतृवॆंब ऋत्विक्काद अग्नियु (*potā—(devatègaḷigè) potṛvèṃba ṛtvikkāda agniyu*) (Agni, the priest called potṛ (for the gods)). मनुष्वत्—मानव ऋक्कुगळल्लि ऒब्बनाद पोतृविनंतॆ (*manuṣvat—mānava ṛkkugaḷalli òbbanāda potṛvinaṃtè*) (like the potṛ, one of the human priests). दैव्यं—देवतात्मवाद यज्ञदल्लि (*daivyaṃ—devatātmavāda yajñadalli*) (in the divine sacrifice). अष्टमं—(उळिद एळु ऋत्विक्कुगळॊडनॆ) सेरि ऎंटनॆय ऋत्विक्कागि (*aṣṭamaṃ—(uḷida eḷu ṛtvikkugaḷòḍanè) seri èṃṭanèya ṛtvikkāgi*) (joining the other seven priests as the eighth priest). तत् विश्वं— समस्तवाद कर्तव्यवन्नु (*tat viśvaṃ— samastavāda kartavyavannu*) (the whole duty). इन्वति—व्यापिसुत्तानॆ. (निर्वहिसुत्तानॆ) (*invati—vyāpisuttānè. (nirvahisuttānè)*) (he pervades (he accomplishes)).
@@ -14993,13 +15287,9 @@ In this ṛk and in the following ṛks Agni is addressed and praised as the pri
 
 In Agni, the accomplisher of the sacrifice, the seven hotṛs, in the form of seven rays, are spread everywhere with their respective duties. That Agni, the divine potṛ, accomplishes the whole duty of the sacrifice, like a human potṛ.
 
-*(The supplied text ends here, at the end of the Bhāvārtha of Ṛk 2 on p. 493; the printed English follows in the next window.)*
-
 ### Printed p. 494
 
 *Running head (as supplied): [494 सायणभाष्यसहिता [ मं. २ अ. १. सू. ५] (*[494 sāyaṇabhāṣyasahitā [ maṃ. 2 a. 1. sū. 5]*).*
-
-*(Continuation of Ṛk 2 of Sūkta 5 of Maṇḍala 2: its printed English and Special Topics follow the Bhāvārtha of the previous page.)*
 
 **Printed English translation**
 
@@ -15014,13 +15304,13 @@ In whom, as conductor of the sacrifice, the seven rays are manifested and who, a
 दक्षस्य वादिते जन्मनि व्रते राजाना मित्रावरुणा निवाससि । (*dakṣasya vādite janmani vrate rājānā mitrāvaruṇā nivāsasi |*)
 अतूर्तपंथाः पुरुरथो आर्यमा सप्तहोता विषुरूपेषु जन्मसु ॥ (*atūrtapaṃthāḥ pururatho āryamā saptahotā viṣurūpeṣu janmasu ‖*)
 
-(ऋ. सं. १०-६४-५ (*ṛ. saṃ. 10-64-5*)) (as printed; the first abbreviation is a misprint; the verse names Aryaman as the one with seven hotṛs), has explained the word for "seven hotṛs" as the seven rays of Agni:
+(ऋ. सं. १०-६४-५ (*ṛ. saṃ. 10-64-5*)) (the first abbreviation is a misprint; the verse names Aryaman as the one with seven hotṛs), has explained the word for "seven hotṛs" as the seven rays of Agni:
 
 सप्तहोता सप्तास्मै रश्मयो रसानभिसन्नामयंति । सप्तैनमृषयः स्तुवंतीति वा । (*saptahotā saptāsmai raśmayo rasānabhisannāmayaṃti | saptainamṛṣayaḥ stuvaṃtīti vā |*)
 
 (नि. ११-२३ (*ni. 11-23*)) (a line-end hyphen inside it is joined) (rendered loosely: "Saptahotṛ": his seven rays bring to him the saps; or the seven seers praise him). That is, he has explained that Agni has the name "of seven hotṛs" because Agni's rays (flames) are seven, or because the seven seers praise this Agni. In the present ṛk the purport is the seven hotṛs, like seven rays, or the seven priests.
 
-मनुष्यत् दैव्यं अष्टमं पोता विश्वं तत् इन्वति (*manuṣyat daivyaṃ aṣṭamaṃ potā viśvaṃ tat invati*) (as printed): in this sentence of the second half the meaning is explained that Agni, with the seven priests mentioned above, becomes the eighth priest, the potṛ, in the sacrifice performed by men and himself helps to accomplish the sacrificial rite.
+मनुष्यत् दैव्यं अष्टमं पोता विश्वं तत् इन्वति (*manuṣyat daivyaṃ aṣṭamaṃ potā viśvaṃ tat invati*): in this sentence of the second half the meaning is explained that Agni, with the seven priests mentioned above, becomes the eighth priest, the potṛ, in the sacrifice performed by men and himself helps to accomplish the sacrificial rite.
 
 *[A stray ornament line of the supplied text, in a script other than Kannada, is kept as an italic note in the Kannada text.]*
 
@@ -15058,8 +15348,6 @@ In whom, as conductor of the sacrifice, the seven rays are manifested and who, a
 
 *Gist:* Agni knows all offerings made and hymns recited by the priests and, within each priest, accomplishes all their rites like a wheel's rim.
 
-*(The bhāṣya contains short grammatical remarks; they are transcribed in the block and not explained.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 वा—अथवा (*vā—athavā*) (or). ईं अनु—ई यज्ञवन्नु उद्देशिसि (*īṃ anu—ī yajñavannu uddeśisi*) (with reference to this sacrifice). यत्—याव हविस्सुगळन्नु (*yat—yāva havissugaḷannu*) (which oblations). दधन्वे—(अध्वर्वादिगळु) अर्पिसुवरो मत्तु (*dadhanve—(adhvarvādigaḷu) arpisuvaro mattu*) ((the adhvaryu and others) offer, and). ब्रह्माणि—याव शस्त्रादियाद मंत्रगळन्नु (*brahmāṇi—yāva śastrādiyāda maṃtragaḷannu*) (which hymns of praise and the like). वोचत्—(होत्रादिगळु) पठिसुवरो (*vocat—(hotrādigaḷu) paṭhisuvaro*) ((the hotṛ and others) recite). तत्—आ ऎल्लवन्नू सह (*tat—ā èllavannū saha*) (all that also). वेरु—अग्नियु तिळिदे इरु त्तानॆ (अपेक्षिसुत्तानॆ ई अग्नियु) (*veru—agniyu tiḷide iru ttānè (apekṣisuttānè ī agniyu)*) (Agni knows (he desires, this Agni) (the word is divided by a line break)). विश्वानि—समस्तवाद (*viśvāni—samastavāda*) (all). काव्या—ऋत्विक्कुगळ कर्मगळन्नु (*kāvyā—ṛtvikkugaḷa karmagaḷannu*) (the acts of the priests). नेमिः—चक्रद हॊरवलयवु (*nemiḥ—cakrada hòravalayavu*) (the rim of a wheel). चक्रं इव—चक्रवन्नु पूर्णवागि व्यापिसुवंतॆ (*cakraṃ iva—cakravannu pūrṇavāgi vyāpisuvaṃtè*) (as if pervading the wheel completely). परि अभवत्- पूर्णवागि व्यापिसिद्दानॆ (*pari abhavat- pūrṇavāgi vyāpisiddānè*) (he has pervaded completely).
@@ -15075,8 +15363,6 @@ Agni knows all the oblations that the adhvaryu and others offer for this sacrifi
 **Printed English translation**
 
 Whatever (offerings the priest) presents, whatever prayers he recites, he, (Agni), knows them all : he comprehends all priestly acts, as the circumference (includes the spokes) of a wheel.
-
-*(The printed English divides "circumference" by a line break and a hyphen, joined here.)*
 
 **Viśeṣaviṣayagaḷu (Special Topics, Ṛk 3)**
 
@@ -15100,8 +15386,6 @@ In the previous ṛk it was said that Agni, like the hotṛ and other priests, h
 > साकं । हि । शुचिना । शुचिः । प्रश्रास्ता । क्रतुना । अजनि ।
 > विद्वान् । अस्य । व्रता । ध्रुवा । वयार्ष इव । अनु । रोहते ॥ ४ ॥
 
-*(The supplied text ends here, after the Pada of Ṛk 4 on p. 496; the bhāṣya follows in the next window.)*
-
 ### Printed p. 497
 
 *Running head (as supplied): [अ. २. अ ५ व. २६ ] ऋग्वेदसंहिता 497 (*[a. 2. a 5 va. 26 ] ṛgvedasaṃhitā 497*).*
@@ -15117,8 +15401,6 @@ In the previous ṛk it was said that Agni, like the hotṛ and other priests, h
 > यजमानो वया इव विस्तृताः शाखा इवानुरोहते । क्रमेणानुतिष्ठति ॥
 
 *Gist:* Agni, regulator of the sacrifice, is born with the purifying rites; the wise sacrificer follows his rules in order, as branches spring from a stem.
-
-*(The bhāṣya contains a short grammatical remark; it is transcribed in the block and not explained.)*
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
@@ -15160,8 +15442,6 @@ The word for "rite" (the Kannada word with its ending: the rite-word) has been r
 > कु॒वित्ति॒सृभ्य॒ आ वरं॒ स्वसा॑रो॒ या इ॒दं य॒युः ॥ ५ ॥
 
 *[A stray line of the supplied text at the end of the file, "Pages: 266/266", is kept as an italic note in the Kannada text.]*
-
-*[Printed pp. 499-500 are not in the supplied text. The Pada, bhāṣya, Pratipadārtha, Bhāvārtha and printed English of Ṛk 5 of Sūkta 5 (Maṇḍala 2) fall on those pages and are therefore missing from this edition; the next section of the supplied text (printed p. 501) continues in the middle of the Special Topics of Ṛk 5. Nothing has been supplied or invented for the missing pages.]*
 
 ### Printed p. 501
 
@@ -16173,7 +16453,7 @@ Who, sagacious, invincible, and of graceful gait, destroys, when propitiated, hi
 
 in the commentary on the mantra त्वामिंद्र मतिभिः सुते सुनिथासो वसूयवः । गोभिः क्राणा अनूषत (*tvāmiṃdra matibhiḥ sute sunithāso vasūyavaḥ | gobhiḥ krāṇā anūṣata*) Durgācārya explains: सुनीथासः सुष्टु ये स्तोतुं शक्नुवंति ते सुनीथाः (*sunīthāsaḥ suṣṭu ye stotuṃ śaknuvaṃti te sunīthāḥ*), "those who are able to praise well" (Ni. 4-19).
 
-अजुर्यः (*ajuryaḥ*)—अजरणीयोऽनभिभाव्यः (*ajaraṇīyo 'nabhibhāvyaḥ*). This word is formed from the root ज्ञ वयोहानौ (*jña vayohānau*) [as printed]; since it has the negative prefix आ (*ā*) (sic, as printed: "ಉಗಸರ್ಗ"), it means "one who is not old", that is, one who, like a youth, is unopposed.
+अजुर्यः (*ajuryaḥ*)—अजरणीयोऽनभिभाव्यः (*ajaraṇīyo 'nabhibhāvyaḥ*). This word is formed from the root ज्ञ वयोहानौ (*jña vayohānau*); since it has the negative prefix आ (*ā*) (sic, as printed: "ಉಗಸರ್ಗ"), it means "one who is not old", that is, one who, like a youth, is unopposed.
 
 चारुप्रतीकः (*cārupratīkaḥ*)—for the word प्रतीक (*pratīka*) Yāska gives the etymology प्रतीकं-प्रत्यक्तं भवति प्रत्यंचितं प्रतिगतं प्रकाशस्य (*pratīkaṃ-pratyaktaṃ bhavati pratyaṃcitaṃ pratigataṃ prakāśasya*) (Ni. 7-31); hence चारुप्रतीकः (*cārupratīkaḥ*) means one who has a charming form or shape.
 
@@ -16262,7 +16542,7 @@ The Nirukta-kāra states that the sun has this name because he is very far-trave
 
 Because he makes the days move, too, the sun is called स्वः (*svaḥ*). Where the word is used in the Ṛgveda:
 
-प्रत्यज् देवानां विशः प्रत्यज्जुदेषि मानुषान् । प्रत्यज् विश्वं स्वर्दृशे (*pratyaj devānāṃ viśaḥ pratyajjudeṣi mānuṣān | pratyaj viśvaṃ svardṛśe*) (Ṛ. Saṃ. 1-50-5) [as printed]
+प्रत्यज् देवानां विशः प्रत्यज्जुदेषि मानुषान् । प्रत्यज् विश्वं स्वर्दृशे (*pratyaj devānāṃ viśaḥ pratyajjudeṣi mānuṣān | pratyaj viśvaṃ svardṛśe*) (Ṛ. Saṃ. 1-50-5)
 
 in such Ṛks the word स्वः (*svaḥ*) means the heavenly world (svarga).
 
@@ -16270,7 +16550,7 @@ in such Ṛks the word स्वः (*svaḥ*) means the heavenly world (svarga)
 
 in such Ṛks the word स्वः (*svaḥ*) means "in the sky, in the atmosphere" (नभसि (*nabhasi*)).
 
-दानो अग्ने बृहतो दाः सहस्रिणो दुरो न वाजं श्रुत्या अपा वृधि । प्राची द्यावापृथिवी ब्रह्मणा कृधि स्व १ र्ण शुक्रमुषसो वि दिम्युतुः (*dāno agne bṛhato dāḥ sahasriṇo duro na vājaṃ śrutyā apā vṛdhi | prācī dyāvāpṛthivī brahmaṇā kṛdhi sva 1 rṇa śukramuṣaso vi dimyutuḥ*) (Ṛ. Saṃ. 2-2-7) [as printed]
+दानो अग्ने बृहतो दाः सहस्रिणो दुरो न वाजं श्रुत्या अपा वृधि । प्राची द्यावापृथिवी ब्रह्मणा कृधि स्व १ र्ण शुक्रमुषसो वि दिम्युतुः (*dāno agne bṛhato dāḥ sahasriṇo duro na vājaṃ śrutyā apā vṛdhi | prācī dyāvāpṛthivī brahmaṇā kṛdhi sva 1 rṇa śukramuṣaso vi dimyutuḥ*) (Ṛ. Saṃ. 2-2-7)
 
 ### Printed p. 533
 
@@ -16284,11 +16564,11 @@ In this Ṛk—सुखवान्, स्वर्गवान् ना अ�
 
 तं शिशीता स्वध्वरं सत्यं सत्वानमृत्वियं । उतो नु चिद्य ओहत आंडा शुष्णस्य भेदत्यजैः स्वर्वतीरपो नभंतामन्यके समे (*taṃ śiśītā svadhvaraṃ satyaṃ satvānamṛtviyaṃ | uto nu cidya ohata āṃḍā śuṣṇasya bhedatyajaiḥ svarvatīrapo nabhaṃtāmanyake same*) (Ṛ. Saṃ. 8-40-11)
 
-In such passages, when सर्वतीः अपः (*sarvatīḥ apaḥ*) [sic, as printed] is an epithet of water, दिव्यानि (*divyāni*) means water produced in the heavenly world. This epithet also describes the qualities of other deities such as Agni.
+In such passages, when सर्वतीः अपः (*sarvatīḥ apaḥ*) [sic] is an epithet of water, दिव्यानि (*divyāni*) means water produced in the heavenly world. This epithet also describes the qualities of other deities such as Agni.
 
-ज्योतिष्मतीमदितिं धारयत् क्षितिं स्वर्वतीमा सचेते दिवे दिवे जागृवांसा दिवेदिवे (*jyotiṣmatīmaditiṃ dhārayat kṣitiṃ svarvatīmā sacete dive dive jāgṛvāṃsā divedive*) (Ṛ. Saṃ. 1-136-3) [as printed]
+ज्योतिष्मतीमदितिं धारयत् क्षितिं स्वर्वतीमा सचेते दिवे दिवे जागृवांसा दिवेदिवे (*jyotiṣmatīmaditiṃ dhārayat kṣitiṃ svarvatīmā sacete dive dive jāgṛvāṃsā divedive*) (Ṛ. Saṃ. 1-136-3)
 
-Here स्वर्णती (*svarṇatī*) [as printed] is an epithet of Aditi. Here it is explained as यज्ञनिष्पत्तिद्दारा स्वर्गवतीं (*yajñaniṣpattiddārā svargavatīṃ*) [as printed], as if so interpreted.
+Here स्वर्णती (*svarṇatī*) is an epithet of Aditi. Here it is explained as यज्ञनिष्पत्तिद्दारा स्वर्गवतीं (*yajñaniṣpattiddārā svargavatīṃ*), as if so interpreted.
 
 आ ते शुष्मो वृषभ एतु पश्चादोत्तरादधराद पुरस्तात् । आ विश्वतो अभि समेत्वर्वाजिंद्र द्युम्नं स्वर्वद्धेह्यस्मे (*ā te śuṣmo vṛṣabha etu paścādottarādadharāda purastāt | ā viśvato abhi sametvarvājiṃdra dyumnaṃ svarvaddhehyasme*) (Ṛ. Saṃ. 6-19-9)
 
@@ -16383,7 +16663,7 @@ according to the Śruti sentence अद्यत्तेऽत्ति च भ
 
 ### Printed p. 536
 
-*Running head: Sāyaṇa-bhāṣya-sahitā, Maṇḍala 2, Anuvāka 1, Sūkta 7 [as printed], p. 536.*
+*Running head: Sāyaṇa-bhāṣya-sahitā, Maṇḍala 2, Anuvāka 1, Sūkta 7, p. 536.*
 
 ; सचेमहि (*sacemahi*)—may we be united (and likewise); पृतन्यतः (*pṛtanyataḥ*)—the enemies who have armies; अभिष्याम (*abhiṣyāma*)—may we obtain the power to defeat (them).
 
@@ -16399,7 +16679,7 @@ May we, uninjured, be secure in the protection of Agni, Indra, Soma, and the god
 
 In this Ṛk, which forms the conclusion of the sūkta, protection is sought and prayed for from Agni, Indra, Soma and all the other gods.
 
-पृतन्यतः (*pṛtanyataḥ*)—Since the word प्रतना (*pratanā*) [sic, as printed; the Ṛk has पृतना (*pṛtanā*)] is read among the forty-six names of battle beginning with रणः (*raṇaḥ*) (Ni. 3-9), पृतना (*pṛtanā*) means war. पृतन्यतः (*pṛtanyataḥ*) means enemies who, accompanied by armies, intend to make war.
+पृतन्यतः (*pṛtanyataḥ*)—Since the word प्रतना (*pratanā*) [sic; the Ṛk has पृतना (*pṛtanā*)] is read among the forty-six names of battle beginning with रणः (*raṇaḥ*) (Ni. 3-9), पृतना (*pṛtanā*) means war. पृतन्यतः (*pṛtanyataḥ*) means enemies who, accompanied by armies, intend to make war.
 
 The eighth sūkta is ended.
 
@@ -16612,7 +16892,7 @@ The ṛks of the Triṣṭup metre beginning इमं महे विदथ्
 
 (1) इमं महे विदथ्याय शूषं शश्वत् कृत्व ईड्याय प्र जभ्रुः । (*imaṃ mahe vidathyāya śūṣaṃ śaśvat kṛtva īḍyāya pra jabhruḥ |*)
 शृणोतु नो दम्येभिरनीकैः शृणोत्वग्निर्दिवैरजस्रः ॥ (*śṛṇotu no damyebhiranīkaiḥ śṛṇotvagnirdivairajasraḥ ‖*)
-(Ṛ. [sic as printed] Saṃ. 3-54-1)
+(Ṛ. Saṃ. 3-54-1)
 
 recites this ṛk of the Triṣṭup metre. The explanation of the meaning of this ṛk too is stated in the Brāhmaṇa sentence itself—
 
@@ -16646,7 +16926,7 @@ From the time of the Soma-krayaṇa (buying of the Soma), and in the rites perfo
 
 (2) अयमु ष्य प्र देवयुर्होता यज्ञाय नीयते । (*ayamu ṣya pra devayurhotā yajñāya nīyate |*)
 रथो न योरभीवृतो फृणीनाइच्छितति त्मना ॥ (*ratho na yorabhīvṛto phṛṇīnāicchitati tmanā ‖*)
-(Ṛ. [sic as printed] Saṃ. 10-176-3)
+(Ṛ. Saṃ. 10-176-3)
 
 recites this ṛk in a firm voice. This speech (the goddess of speech) was formerly among the Gandharvas. Now she speaks thus: "I was formerly among the Gandharvas at the time of the Soma-krayaṇa. Now I have come back." Since this is said, the hotṛ recites the mantra in a firm voice accordingly.
 
@@ -16667,7 +16947,7 @@ The mantra that is the third ṛk is as follows—
 
 (3) अयमग्निरुरुष्यत्यमृतादिव जन्मनः । (*ayamagniruruṣyatyamṛtādiva janmanaḥ |*)
 सहसश्चित्सहीयान् देवो जीवातवे कृतः ॥ (*sahasaścitsahīyān devo jīvātave kṛtaḥ ‖*)
-(Ṛ. [sic as printed] Saṃ. 18-176-4 [sic, as printed])
+(Ṛ. Saṃ. 18-176-4 [sic])
 
 The main sense of this ṛk: because this Agni produces for the sacrificers a birth of divine form, he protects them by warding off the fear that comes from men and the fear that comes from the gods. This Agni is exceedingly stronger than strength. He has been made (created) for the sacrifice or for granting long life. Thus here the hotṛ, by reciting the first half of this ṛk, makes the sacrificer free from death, that is, one possessed of long life. By reciting the second half, the power of this Agni becomes very capable. Therefore by reciting this ṛk Agni becomes favourable to protect our life.
 
@@ -16695,7 +16975,7 @@ After that the hotṛ recites the fifth ṛk—
 
 (5) अग्ने विश्वेभिः स्वनीक देवैरूर्णावंतं प्रथमः सीद योनिं । (*agne viśvebhiḥ svanīka devairūrṇāvaṃtaṃ prathamaḥ sīda yoniṃ |*)
 कुलायिनं धृतवंतं सवित्रे यज्ञं नय यजमानाय साधु ॥ (*kulāyinaṃ dhṛtavaṃtaṃ savitre yajñaṃ naya yajamānāya sādhu ‖*)
-(Ṛ. [sic as printed] Saṃ. 6-15-16)
+(Ṛ. Saṃ. 6-15-16)
 
 The main sense of the first half of this ṛk: "O Agni, you who are endowed with armies in the form of flames, come, as the chief of all the gods, and sit in this navel-place called the northern altar." By the use of the word विश्वेभिः (*viśvebhiḥ*) here it is indicated that all the gods are established together with Agni; that is, the sense is that Agni, together with all the gods, will sit on the northern altar, which is like a bird's nest, made soft by spreading strands of wool. Being on the northern altar, the navel region, which is abundantly supplied with firewood and the like and sprinkled with ghee, ... the sacrificer's sacrificial rites (text breaks off at the end of this page)
 
@@ -16912,7 +17192,7 @@ Among these three kinds, the Agni who manifests on the earth is known as Pavamā
 
 स्तोमेन हि दिवि देवासो अग्निमजीजनइृक्तिभी रोदसिप्रां । तमू अकृण्वन् त्रेधा भुवे कं स ओषधीः पचति विश्वरूपः ॥ (*stomena hi divi devāso agnimajījanaiṛktibhī rodasiprāṃ | tamū akṛṇvan tredhā bhuve kaṃ sa oṣadhīḥ pacati viśvarūpaḥ ‖*)
 
-(Ṛ. Saṃ. 10-88-10, as printed)
+(Ṛ. Saṃ. 10-88-10)
 
 says: तमकुर्वंस्त्रेधाभावाय पृथिव्यामंतरिक्षे दिवीति शाकपूणिः (*tamakurvaṃstredhābhāvāya pṛthivyāmaṃtarikṣe divīti śākapūṇiḥ*). Following the explanation of Śākapūṇi, he explains clearly, by the examples of Saṃhitā sentences, that in these three places, with the divisions earth, atmosphere and heaven, Agni has manifested in three forms, Agni, Jātavedas and Vaiśvānara (Ni. 7-14 to 7-25).
 
@@ -17709,7 +17989,7 @@ and other Ṛks. In contrast to this, the colour of the Āryas is said to be fai
 
 (Ṛ. Saṃ. 5-29-10)
 
-In this Ṛk these Dasyus are described as noseless or flat-nosed, and as speaking a bad language. That they do not perform sacrifices (अय ज्ञानः (*aya jñānaḥ*)), that they have no god (अब्रह्मा (*abrahmā*)), that they are enemies of the gods (ब्रह्मद्विषः (*brahmadviṣaḥ*)), that they do evil work (आपव्रतान् (*āpavratān*), अकर्मा (*akarmā*), अन्यव्रतः (*anyavrataḥ*)), and that they behave contrary to human nature (अमानुषः (*amānuṣaḥ*)) are descriptions found in many Ṛks, Ṛ. Saṃ. 1-3, 3-4, 5 [as printed]; 4-16-9; 5-7-10; 5-42-9; 6-14-3; 8-70-10; 10-22-7, 8 and others.
+In this Ṛk these Dasyus are described as noseless or flat-nosed, and as speaking a bad language. That they do not perform sacrifices (अय ज्ञानः (*aya jñānaḥ*)), that they have no god (अब्रह्मा (*abrahmā*)), that they are enemies of the gods (ब्रह्मद्विषः (*brahmadviṣaḥ*)), that they do evil work (आपव्रतान् (*āpavratān*), अकर्मा (*akarmā*), अन्यव्रतः (*anyavrataḥ*)), and that they behave contrary to human nature (अमानुषः (*amānuṣaḥ*)) are descriptions found in many Ṛks, Ṛ. Saṃ. 1-3, 3-4, 5; 4-16-9; 5-7-10; 5-42-9; 6-14-3; 8-70-10; 10-22-7, 8 and others.
 
 ### Printed p. 582
 
@@ -18005,7 +18285,7 @@ We are invigorating your brilliant strength(by our praises), and placing the thu
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
-अस्मे (*asme*)—The word अस्मे (*asme*) is used in all seven case-meanings; that is, the word is used in the senses "we", "us", "by us" and so on. In this ṛk the sense of the sixth case, "our", must be understood. Various uses of the word अस्मे (*asme*), with examples, are explained at Ṛ. Saṃ. Part 6, page 538, and at 9.82 [as printed, with a full stop]; 10-170, and other places.
+अस्मे (*asme*)—The word अस्मे (*asme*) is used in all seven case-meanings; that is, the word is used in the senses "we", "us", "by us" and so on. In this ṛk the sense of the sixth case, "our", must be understood. Various uses of the word अस्मे (*asme*), with examples, are explained at Ṛ. Saṃ. Part 6, page 538, and at 9.82; 10-170, and other places.
 
 दासी विशः (*dāsī viśaḥ*)—Asura peoples. The explanation of the words दास (*dāsa*) and दस्यु (*dasyu*) and other matters we have explained at length in this Part, on the pages numbered five hundred and eighty to five hundred and eighty-two.
 
@@ -18335,8 +18615,6 @@ it is stated that heaven and earth trembled with fear on seeing the greatness of
 
 > वृष्णः कामानां वर्षकस्यास्येंद्रस्य वज्रोऽरोरवीत् । भृशं शब्दमकरोत् ।
 > कदेत्यपेक्षायामाह । यद्यदा अमानुषं मनुष्याणां रहितं। यद्वा मानुषोऽ-
-
-*(the bhāṣya runs on to the next page)*
 
 ### Printed p. 603
 
@@ -18967,7 +19245,7 @@ Trikadrukeṣu: Sāyaṇa explains this word as "in the first three days, named 
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-Śūra: valiant. Indra: O Indra. Yena: by which strength. Dānum: the son of Dānu. Vṛtram: Vṛtra the Asura. Aurṇavābham: (as one destroys) the enveloping spider. Avābhinat: you struck down. Āryasya [as printed; the Pada has *āryāya*]: for the royal sage who performs the rites. Jyotiḥ: the shining Āditya. Apāvṛṇoḥ: you uncovered and made to shine. Śavaḥ: strength (such as that). Dhiṣṭa: bear. Dasyuḥ: Vṛtra, the destroyer of rites. Savyataḥ: on your left side. Ni ṣādi: (struck by you) has fallen.
+Śūra: valiant. Indra: O Indra. Yena: by which strength. Dānum: the son of Dānu. Vṛtram: Vṛtra the Asura. Aurṇavābham: (as one destroys) the enveloping spider. Avābhinat: you struck down. Āryasya [the Pada has *āryāya*]: for the royal sage who performs the rites. Jyotiḥ: the shining Āditya. Apāvṛṇoḥ: you uncovered and made to shine. Śavaḥ: strength (such as that). Dhiṣṭa: bear. Dasyuḥ: Vṛtra, the destroyer of rites. Savyataḥ: on your left side. Ni ṣādi: (struck by you) has fallen.
 
 **भावार्थ (Bhāvārtha)**
 
@@ -19057,7 +19335,7 @@ In this Ṛk the sage praises Indra, saying that for the royal sage named Trita 
 
 As stated in the Ṛg-veda, in three or four contexts Indra and Trita perform one and the same deed (the slaying of Rākṣasas). On one occasion Indra is the one who urges Trita on; in another place it is said that Indra himself is encouraged by Trita. Twice Indra has worked for Trita. As stated in the present Ṛk and as stated in the following Ṛk, Indra has slain for Trita the one named Viśvarūpa and also Arbuda. Trita seeks Agni; he kindles Agni in heaven; in the houses of men he dwells in place of Agni; his dwelling is hidden far away; Soma is there too. Indra drinks Soma, but Trita prepares the Soma. This is the difference between Indra and Trita.
 
-From the points stated above, Trita may be called a lightning deity, that is, the atmospheric form of Agni; like the deities Agni, Vāyu, Indra and Sūrya he is a deity of the middle region. But since all the deeds of this deity have been done by Indra, he is a minor deity in the Ṛg-veda. It may be that the connexion between Trita and Soma is stated because, in the form of lightning, he brought Soma from heaven to earth. Since the evidence is not abundant, learned men have held one opinion each concerning him. To mention only a few: the scholar named Roth (Roth) has said that he is the deity of water and wind; the one named Hillbrandt (Hillbrandt) [as printed], that he is the deity of the kindled sky; the one named Perry (Perry), that he is the deity of the storm; another scholar, Pischel (Pischel), that he was first a deity of the sea and of water, afterwards a physician among men, and then obtained divinity. The one named Hardy (Hardy) has said that he is a moon deity.
+From the points stated above, Trita may be called a lightning deity, that is, the atmospheric form of Agni; like the deities Agni, Vāyu, Indra and Sūrya he is a deity of the middle region. But since all the deeds of this deity have been done by Indra, he is a minor deity in the Ṛg-veda. It may be that the connexion between Trita and Soma is stated because, in the form of lightning, he brought Soma from heaven to earth. Since the evidence is not abundant, learned men have held one opinion each concerning him. To mention only a few: the scholar named Roth (Roth) has said that he is the deity of water and wind; the one named Hillbrandt (Hillbrandt), that he is the deity of the kindled sky; the one named Perry (Perry), that he is the deity of the storm; another scholar, Pischel (Pischel), that he was first a deity of the sea and of water, afterwards a physician among men, and then obtained divinity. The one named Hardy (Hardy) has said that he is a moon deity.
 
 In the present Ṛk, since Trita bears Indra's friendship, it is said that for his sake Indra slew the son of Tvaṣṭṛ named Viśvarūpa.
 
@@ -19174,7 +19452,7 @@ In the matters stated above, the slaying of Viśvarūpa by Indra, the fault of b
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-मंदिनः (*maṃdinaḥ*) (as printed in this section; the Pada reads another spelling)—intoxicating. अस्य (*asya*)—of this Soma juice. सुवानस्य (*suvānasya*)—that is pressed. श्रितस्य (*śritasya*) (as printed)—for the sage called Trita. वावृधानः (*vāvṛdhānaḥ*)—having grown (by drinking the Soma juice), you. अर्बुदं (*arbudaṃ*)—the cloud, or the asura called Arbuda. न्यस्तः (*nyastaḥ*)—destroyed completely. सूरो न चक्रं (*sūro na cakraṃ*) (as printed)—as the sun turns his wheel. अंगिरस्वान् (*aṃgirasvān*)—joined with the sages called Aṅgiras. इंद्रः (*iṃdraḥ*)—Indra. अवर्तयत् (*avartayat*)—whirled the bolt. वलं (*valaṃ*)—Vala, the asura who is lord of the Paṇis. भिनत् (*bhinat*)—split.
+मंदिनः (*maṃdinaḥ*) (the Pada reads another spelling)—intoxicating. अस्य (*asya*)—of this Soma juice. सुवानस्य (*suvānasya*)—that is pressed. श्रितस्य (*śritasya*)—for the sage called Trita. वावृधानः (*vāvṛdhānaḥ*)—having grown (by drinking the Soma juice), you. अर्बुदं (*arbudaṃ*)—the cloud, or the asura called Arbuda. न्यस्तः (*nyastaḥ*)—destroyed completely. सूरो न चक्रं (*sūro na cakraṃ*)—as the sun turns his wheel. अंगिरस्वान् (*aṃgirasvān*)—joined with the sages called Aṅgiras. इंद्रः (*iṃdraḥ*)—Indra. अवर्तयत् (*avartayat*)—whirled the bolt. वलं (*valaṃ*)—Vala, the asura who is lord of the Paṇis. भिनत् (*bhinat*)—split.
 
 **भावार्थ (Bhāvārtha)**
 
@@ -19198,7 +19476,7 @@ Invigorated(by the libation) of the exulting Trita, offering you the Soma, you h
 
 For the word *arbuda* in the sense of an asura of this name:
 
-महांतं चिदर्बुदं नि क्रमीः पदा सनादेव दस्युहत्याय बज्जिषे । (*mahāṃtaṃ cidarbudaṃ ni kramīḥ padā sanādeva dasyuhatyāya bajjiṣe |*) (Ṛ. Saṃ. 1-51-6, as printed)
+महांतं चिदर्बुदं नि क्रमीः पदा सनादेव दस्युहत्याय बज्जिषे । (*mahāṃtaṃ cidarbudaṃ ni kramīḥ padā sanādeva dasyuhatyāya bajjiṣe |*) (Ṛ. Saṃ. 1-51-6)
 
 यो अर्बुदमव नीचा बबाधे तमिंद्रं सोमस्य भृथे हिनोत । (*yo arbudamava nīcā babādhe tamiṃdraṃ somasya bhṛthe hinota |*) (Ṛ. Saṃ. 2-14-4)
 
@@ -19228,7 +19506,7 @@ There is a somewhat obscure story. A race took place between the horse called Et
 
 *Running head: Ṛgveda-saṃhitā, Aṣṭaka 2, Adhyāya 6, Varga 6; p. 635 (printed 685 [sic]).*
 
-surrounded that cave and freed the cows that were in it. This matter is described in the Yajurveda, Taittirīya Saṃhitā 2-1-1-1, and here and there in other mantras of the Ṛgveda. In the Ṛgveda the matter of this Vala is mentioned in the Ṛks Ṛ. Saṃ. 1-62-4; 2-11-20; 2-14-3; 2-15-8; 2-12-3; 2-24-3; 3-30-10; 3-34-10; 40-50-5 (as printed); 6-18-5; 6-39-2; 8-14-7; 8-24-30; 10-62-2; 10-67-6; 10-68-6, 9, 10; 10-138-1.
+surrounded that cave and freed the cows that were in it. This matter is described in the Yajurveda, Taittirīya Saṃhitā 2-1-1-1, and here and there in other mantras of the Ṛgveda. In the Ṛgveda the matter of this Vala is mentioned in the Ṛks Ṛ. Saṃ. 1-62-4; 2-11-20; 2-14-3; 2-15-8; 2-12-3; 2-24-3; 3-30-10; 3-34-10; 40-50-5; 6-18-5; 6-39-2; 8-14-7; 8-24-30; 10-62-2; 10-67-6; 10-68-6, 9, 10; 10-138-1.
 
 It is customary to call the soldiers of this Vala the Paṇis. In many places it is said that they stole cows and hid them in caves; on this subject we have written at length at Ṛ. Saṃ. Part 2, page two hundred twenty-eight; and at the places given there as three-six-thirty, five-six-ninety-eight, six-fifteen, ten-one-seventy-five and thirteen-five-thirty-six (page references printed with Latin digits).
 
@@ -19236,13 +19514,13 @@ These Paṇis are great misers. Even when asked for the sake of sacrifices and t
 
 अंगिरस्वान् (*aṃgirasvān*)—who the Aṅgirā sages are, what the course of their origin is, and similar matters, we have explained at length in Ṛ. Saṃ. Part 3, pages five hundred twenty to five hundred twenty-two; and details concerning them we have written at Ṛ. Saṃ. Part six-three-sixty-five, eight-one-eighty-seven, nine-two-fifteen, ten-two-thirty-nine and ten-five-twenty-two (page references printed with Latin digits).
 
-These Aṅgirases are sons of Agni (10-62-4); it is also thought that one Aṅgiras among them is the original ancestor. In many mantras (Ṛ. Saṃ. 10-14-5, 6, etc.) the Aṅgirases are called Pitṛs (Fathers). In particular Yama and the Aṅgirases are regarded as the Pitṛs. Together with the Ādityas, Vasus and Maruts, Soma is offered to the Aṅgirases (7-44-4; 8-35-14), and they are praised like gods (3-53-7; 10 6-2 [as printed]). In the sacrifice they hold the place of the priest called Brahman (7-42-1); they discovered Agni, who was hidden in the forests (5-11-6); and they reflected on and determined the first rule relating to the sacrifice (10-67-2). Through the sacrifice itself they gained immortality and friendship with Indra (10-621 [as printed]); such descriptions occur. The matter of their performing a sacrifice is told in Tai. Brā. 2-1-1.
+These Aṅgirases are sons of Agni (10-62-4); it is also thought that one Aṅgiras among them is the original ancestor. In many mantras (Ṛ. Saṃ. 10-14-5, 6, etc.) the Aṅgirases are called Pitṛs (Fathers). In particular Yama and the Aṅgirases are regarded as the Pitṛs. Together with the Ādityas, Vasus and Maruts, Soma is offered to the Aṅgirases (7-44-4; 8-35-14), and they are praised like gods (3-53-7; 10 6-2). In the sacrifice they hold the place of the priest called Brahman (7-42-1); they discovered Agni, who was hidden in the forests (5-11-6); and they reflected on and determined the first rule relating to the sacrifice (10-67-2). Through the sacrifice itself they gained immortality and friendship with Indra (10-621); such descriptions occur. The matter of their performing a sacrifice is told in Tai. Brā. 2-1-1.
 
 ### Printed p. 636
 
 *Running head: Sāyaṇa-bhāṣya-sahitā, Maṇḍala 2, Anuvāka 1, Sūkta 11; p. 636.*
 
-Indra and they have a very close relationship. It was for them that Indra showed the cows (8-52-3); for them Indra opened the doors of the cowsheds (1-51-3); accompanied by them Indra pierced and killed Vala (2-11-20) and drove the cows out (6-17-6); with the idea that he is their leader, Indra is called *aṅgirastama* on two occasions (1-100-4; 1-130-3); similarly Agni is called the leader of the Aṅgirases (1-31-1, 2); the Soma that gives Indra zeal is also said to have opened the doors of the cowsheds for the Aṅgirases (9-86-23); in the episode of the release of the cows the singing of the Aṅgirases is peculiar: praised by them, Indra pierced Vala (2-15-8), broke the doors of the cowsheds (4-16-18), and, after killing Vala, opened the doors of his fortress (6-18-5); the singing of the Maruts, who sing in many ways, is compared to the singing of the Aṅgirases (10-78-5); and it is said that the gods are invited to the sacrifice by the Sāman songs of the Aṅgirases (1-107-2). The praise-words uttered by ordinary priests are compared to the praise of the Aṅgirases (1-62-1, 2, etc.); keeping Indra with them, the Aṅgirases shut up the cow-stalls and horse-stalls (10-62-2) [as printed]; by the power of the rites they performed, they drove the cows out and pierced and killed Vala (10-62-2); by the power of the sacrificial rite they performed, they broke the rock and, together with the cows, shouted with joy and gladness (4-3-11); with their songs they broke the rock and saw the light (1-72-2); in the episode where Saramā searched for the cows carried off by the asura called Paṇi, for the sake of Indra, the Aṅgirases also have a part (10-108-8, 10); and it is also said that the Aṅgirases themselves discovered the cows and horses hidden by the Paṇis (1-83-4).
+Indra and they have a very close relationship. It was for them that Indra showed the cows (8-52-3); for them Indra opened the doors of the cowsheds (1-51-3); accompanied by them Indra pierced and killed Vala (2-11-20) and drove the cows out (6-17-6); with the idea that he is their leader, Indra is called *aṅgirastama* on two occasions (1-100-4; 1-130-3); similarly Agni is called the leader of the Aṅgirases (1-31-1, 2); the Soma that gives Indra zeal is also said to have opened the doors of the cowsheds for the Aṅgirases (9-86-23); in the episode of the release of the cows the singing of the Aṅgirases is peculiar: praised by them, Indra pierced Vala (2-15-8), broke the doors of the cowsheds (4-16-18), and, after killing Vala, opened the doors of his fortress (6-18-5); the singing of the Maruts, who sing in many ways, is compared to the singing of the Aṅgirases (10-78-5); and it is said that the gods are invited to the sacrifice by the Sāman songs of the Aṅgirases (1-107-2). The praise-words uttered by ordinary priests are compared to the praise of the Aṅgirases (1-62-1, 2, etc.); keeping Indra with them, the Aṅgirases shut up the cow-stalls and horse-stalls (10-62-2); by the power of the rites they performed, they drove the cows out and pierced and killed Vala (10-62-2); by the power of the sacrificial rite they performed, they broke the rock and, together with the cows, shouted with joy and gladness (4-3-11); with their songs they broke the rock and saw the light (1-72-2); in the episode where Saramā searched for the cows carried off by the asura called Paṇi, for the sake of Indra, the Aṅgirases also have a part (10-108-8, 10); and it is also said that the Aṅgirases themselves discovered the cows and horses hidden by the Paṇis (1-83-4).
 
 Bṛhaspati, too, is included in the release of the cows connected with the Paṇis (10-108-6, 10); when he breaks the mountain and brings the cows, he too has the epithet Aṅgirasa. On many occasions Agni is called by the word *aṅgira*. When, staying with Indra, he drove out the cows and made the waters flow, Bṛhaspati is called Aṅgirasa (2-23-18). Apart from this one occasion, all other uses of the word *aṅgirasa* in the singular refer to Agni. Agni is called the first among the Aṅgirā sages (1-31-1), the ancient Aṅgiras (the tenth Maṇḍala, Sūkta 92, Ṛk 15, and the first Maṇḍala, Sūkta 127, Ṛk 2; the print joins them with a colon, which the checker reads as one reference, 10-92-15-1-127-2), one with much inspiration (6-11-3), and the chief among the Aṅgirases (1-75-2), and so on.
 
@@ -19770,7 +20048,7 @@ He, who having destroyed Ahi, set free the seven rivers; who re-covered the cows
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
-In this Ṛk too, four heroic deeds of Indra are described: Indra struck the demon Vṛtra, or the cloud, brought down rain and made the waters flow; he released the cows hidden by Vala; he produced (created) lightning-fire in the middle of the clouds in the atmosphere [the printed word reads "antaśikṣa", a misprint for the atmosphere; as printed]; and in battle he is unconquered by enemies.
+In this Ṛk too, four heroic deeds of Indra are described: Indra struck the demon Vṛtra, or the cloud, brought down rain and made the waters flow; he released the cows hidden by Vala; he produced (created) lightning-fire in the middle of the clouds in the atmosphere [the printed word reads "antaśikṣa", a misprint for the atmosphere]; and in battle he is unconquered by enemies.
 
 यो हत्वा अहिं अरिणात् सप्त सिंधून् (*yo hatvā ahiṃ ariṇāt sapta siṃdhūn*) — the commentary's passage on this is the one given in the bhāṣya above. That is, Indra struck the cloud (with the thunderbolt), made the held-back rain fall, and made the fallen water flow in the form of a flood, or in the form of the seven rivers beginning with the Gaṅgā: such is the meaning.
 
@@ -19796,7 +20074,7 @@ In support of this meaning, there is the passage of the Vājasaneyi Saṃhitā o
 
 यो गा उदाजदपधा वलस्य (*yo gā udājadapadhā valasya*) — About the asura named Vala and the cows hidden by him, we have given a detailed explanation in this same volume on pages six hundred thirty-four to six hundred thirty-seven. Here too it is said that Indra released the cows of the gods which this asura Vala had held back and kept in a cave.
 
-यः अश्मनोः अंतः अग्निं जजान (*yaḥ aśmanoḥ aṃtaḥ agniṃ jajāna*) — The word ashman is derived from the root अशू (*aśū*) "to pervade" (Svādi, Ātmanepada); for it the explanation is: because it pervades the atmosphere, ashman means the cloud. So अश्मनोः (*aśmanoḥ*) means "of the clouds" [dual in the text, "of two clouds"]. The word ashmā is also read among the cloud-names (the printed word reads "mena-names", a misprint for the cloud-names, as printed) (Ni. 2-21). Between two extremely soft clouds Indra produced the fire of lightning. It is very easy, and well known in the world, to produce fire by the friction of two very hard things such as stones. But to produce lightning between two clouds which are as soft as cotton is not possible for ordinary men or for the gods. The sage describes that it is possible only for the supremely glorious Indra, and so praises Indra's surpassing power. The use of the dual form here, अश्मनोः (*aśmanoḥ*), "between two clouds", is noteworthy; for, according to the opinion of modern scientists, electricity arises from the friction of two clouds charged with different kinds of electric current. (Even the modern scientists agree that clouds charged defferenty [sic] by positive and negetive [sic] electricity coming together cause lightning).
+यः अश्मनोः अंतः अग्निं जजान (*yaḥ aśmanoḥ aṃtaḥ agniṃ jajāna*) — The word ashman is derived from the root अशू (*aśū*) "to pervade" (Svādi, Ātmanepada); for it the explanation is: because it pervades the atmosphere, ashman means the cloud. So अश्मनोः (*aśmanoḥ*) means "of the clouds" [dual in the text, "of two clouds"]. The word ashmā is also read among the cloud-names (the printed word reads "mena-names", a misprint for the cloud-names) (Ni. 2-21). Between two extremely soft clouds Indra produced the fire of lightning. It is very easy, and well known in the world, to produce fire by the friction of two very hard things such as stones. But to produce lightning between two clouds which are as soft as cotton is not possible for ordinary men or for the gods. The sage describes that it is possible only for the supremely glorious Indra, and so praises Indra's surpassing power. The use of the dual form here, अश्मनोः (*aśmanoḥ*), "between two clouds", is noteworthy; for, according to the opinion of modern scientists, electricity arises from the friction of two clouds charged with different kinds of electric current. (Even the modern scientists agree that clouds charged defferenty [sic] by positive and negetive [sic] electricity coming together cause lightning).
 
 ### Printed p. 655
 
@@ -19905,7 +20183,7 @@ so also the meaning may be given that Indra defeated his enemies, attacked them 
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-सः (*saḥ*) — as for that Indra. कुह स्म इति (*kuha sma iti*) — "where is he?" घोरं (*ghoraṃ*) — terrible to the enemy. यं (*yaṃ*) — whom (concerning whom). पृच्छंति (*pṛcchaṃti*) — they ask. एनं (*enaṃ*) — concerning such an Indra. विषः (*viṣaḥ*) [sic, as printed] — he. न अस्तीति (*na astīti*) — "he is not in one place only". आहुः (*āhuḥ*) — (the learned) say. सः (*saḥ*) — that same Indra. विजइव (*vijaiva*) — as one who agitates. अर्यः (*aryaḥ*) — belonging to the enemy. पुष्टिः (*puṣṭiḥ*) — nourishing cattle, horses and the like. आ मिनाति (*ā mināti*) — destroys on every side. जनासः (*janāsaḥ*) — O people. सः (*saḥ*) — he who has such great qualities. इंद्रः (*iṃdraḥ*) — Indra. अस्मै (*asmai*) — in this Indra. श्रद्धत्त (*śraddhatta*) [sic, as printed] — place faith.
+सः (*saḥ*) — as for that Indra. कुह स्म इति (*kuha sma iti*) — "where is he?" घोरं (*ghoraṃ*) — terrible to the enemy. यं (*yaṃ*) — whom (concerning whom). पृच्छंति (*pṛcchaṃti*) — they ask. एनं (*enaṃ*) — concerning such an Indra. विषः (*viṣaḥ*) [sic] — he. न अस्तीति (*na astīti*) — "he is not in one place only". आहुः (*āhuḥ*) — (the learned) say. सः (*saḥ*) — that same Indra. विजइव (*vijaiva*) — as one who agitates. अर्यः (*aryaḥ*) — belonging to the enemy. पुष्टिः (*puṣṭiḥ*) — nourishing cattle, horses and the like. आ मिनाति (*ā mināti*) — destroys on every side. जनासः (*janāsaḥ*) — O people. सः (*saḥ*) — he who has such great qualities. इंद्रः (*iṃdraḥ*) — Indra. अस्मै (*asmai*) — in this Indra. श्रद्धत्त (*śraddhatta*) [sic] — place faith.
 
 **भावार्थ (Bhāvārtha)**
 
@@ -20009,7 +20287,7 @@ He, who is the encourager of the rich, and of the poor, and of the priest, who r
 
 (Continuation of the sentence of p. 662.) Yāska explains the word नाधमानाः (*nādhamānāḥ*) as याचमानाः (*yācamānāḥ*) ("those who ask") (Ni. 4-2), and has listed the word कीरि (*kīri*) among the names of the praiser (Ni. 3-19).
 
-युक्तग्राव्यो योऽविता सुशिप्रः सुतसोमस्य (*yuktagrāvyo yo 'vitā suśipraḥ sutasomasya*) — यश्च सुशिप्रः शोभनहनुः सुशीर्षको वा सन् युक्तग्राव्योऽभिषवार्थमुद्यतग्राव्णः सुतसोमस्याभिषुतसोमस्य यजमानस्याविता रक्षिता भवति (*yaśca suśipraḥ śobhanahanuḥ suśīrṣako vā san yuktagrāvyo 'bhiṣavārthamudyatagrāvṇaḥ sutasomasyābhiṣutasomasya yajamānasyāvitā rakṣitā bhavati*) — Here ग्राव्णः (*grāvṇaḥ*) is the genitive singular of the word ग्रावन् (*grāvan*). Yāska explains the word ग्रावाणः (*grāvāṇaḥ*) as ग्रावाणो हंतेर्वा गृह्णातेर्वा (*grāvāṇo haṃtervā gṛhṇātervā*) (Ni. 9-8). That is: this (the stone) is taken in the hand (गृह्णातेर्वा (*gṛhṇātervā*)) for striking, that is, crushing, the Soma plant, and so it is called ग्रावाणः (*grāvāṇaḥ*). Or, from गृणातेर्वा (*gṛṇātervā*), सूयंतेर्वा (*sūyaṃtervā*) [as printed], because it is praised it is called ग्रावाणः (*grāvāṇaḥ*); such is the explanation of the meaning. Here युक्तग्राव्णः (*yuktagrāvṇaḥ*) means: standing ready, holding the stones called ग्रावाणः (*grāvāṇaḥ*) needed for the work, in order to crush the Soma plants and press out the juice.
+युक्तग्राव्यो योऽविता सुशिप्रः सुतसोमस्य (*yuktagrāvyo yo 'vitā suśipraḥ sutasomasya*) — यश्च सुशिप्रः शोभनहनुः सुशीर्षको वा सन् युक्तग्राव्योऽभिषवार्थमुद्यतग्राव्णः सुतसोमस्याभिषुतसोमस्य यजमानस्याविता रक्षिता भवति (*yaśca suśipraḥ śobhanahanuḥ suśīrṣako vā san yuktagrāvyo 'bhiṣavārthamudyatagrāvṇaḥ sutasomasyābhiṣutasomasya yajamānasyāvitā rakṣitā bhavati*) — Here ग्राव्णः (*grāvṇaḥ*) is the genitive singular of the word ग्रावन् (*grāvan*). Yāska explains the word ग्रावाणः (*grāvāṇaḥ*) as ग्रावाणो हंतेर्वा गृह्णातेर्वा (*grāvāṇo haṃtervā gṛhṇātervā*) (Ni. 9-8). That is: this (the stone) is taken in the hand (गृह्णातेर्वा (*gṛhṇātervā*)) for striking, that is, crushing, the Soma plant, and so it is called ग्रावाणः (*grāvāṇaḥ*). Or, from गृणातेर्वा (*gṛṇātervā*), सूयंतेर्वा (*sūyaṃtervā*), because it is praised it is called ग्रावाणः (*grāvāṇaḥ*); such is the explanation of the meaning. Here युक्तग्राव्णः (*yuktagrāvṇaḥ*) means: standing ready, holding the stones called ग्रावाणः (*grāvāṇaḥ*) needed for the work, in order to crush the Soma plants and press out the juice.
 
 सुशिप्रः (*suśipraḥ*) — one with excellent cheeks, or one with a (fine) head, that is, Indra of beautiful form.
 
@@ -20291,7 +20569,7 @@ He, who with the thunderbolt has destroyed many committing great sin, and offeri
 > *caraṃtamahimāhaṃtāraṃ dānuṃ dānavaṃ śayānaṃ śaṃbaramasuraṃ jaghāna hatavān sa*
 > *iṃdro nāhamiti ‖*
 
-*Gist:* Hidden for forty years in the mountain caves for fear of Indra, the demon Śambara was found in the fortieth year and slain by Indra; the grammatical note explains the loss of स् (*s*) in ओजायमानं (*ojāyamānaṃ*) (Pā. Sū. 3-1-11-2, as printed).
+*Gist:* Hidden for forty years in the mountain caves for fear of Indra, the demon Śambara was found in the fortieth year and slain by Indra; the grammatical note explains the loss of स् (*s*) in ओजायमानं (*ojāyamānaṃ*) (Pā. Sū. 3-1-11-2).
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
@@ -20325,7 +20603,7 @@ Some Western scholars express a different opinion about this Śambara. Some hold
 
 दानुं—दानवं । दनोः पुत्रं । (*dānuṃ—dānavaṃ | danoḥ putraṃ |*) "the son of Danu, the mother of the rākṣasas". The commentator says in the bhāṣya of Ṛ. Saṃ. 1-32-9 that दानुर्दादनी वृत्रमाता (*dānurdādanī vṛtramātā*) (Dānu is Dā-danī, the mother of Vṛtra).
 
-शरदि (*śaradi*) — in the autumn, that is, in the year. This word is formed from the root श्व हिंसायां (*śva hiṃsāyāṃ*) [as printed]; शीर्यंते अस्यां ओषधयः इति शरत् संवत्सरः (*śīryaṃte asyāṃ oṣadhayaḥ iti śarat saṃvatsaraḥ*): the plants, leaves and the like dry up in this season and fall down; therefore that season is called शरत् (*śarat*) or the autumn season. Since autumn comes only once in a year, it is customary in the Vedas to use the word शरत् (*śarat*) in the sense of "year".
+शरदि (*śaradi*) — in the autumn, that is, in the year. This word is formed from the root श्व हिंसायां (*śva hiṃsāyāṃ*); शीर्यंते अस्यां ओषधयः इति शरत् संवत्सरः (*śīryaṃte asyāṃ oṣadhayaḥ iti śarat saṃvatsaraḥ*): the plants, leaves and the like dry up in this season and fall down; therefore that season is called शरत् (*śarat*) or the autumn season. Since autumn comes only once in a year, it is customary in the Vedas to use the word शरत् (*śarat*) in the sense of "year".
 
 तच्चक्षुर्देवहितं शुक्रमुच्चरत् । (*taccakṣurdevahitaṃ śukramuccarat |*)
 पश्येम शरदः शतं जीवेम शरदः शतं ॥ (*paśyema śaradaḥ śataṃ jīvema śaradaḥ śataṃ ‖*)
@@ -20591,7 +20869,7 @@ In this Ṛk, which concludes the sūkta, the seer addresses Indra directly and 
 
 तद्यानि नामानि प्राधान्यस्तु तीनां देवतानां तद्वैवतमित्याचक्षते । यत्काम (*tadyāni nāmāni prādhānyastu tīnāṃ devatānāṃ tadvaivatamityācakṣate | yatkāma*) ऋषिय स्यां देवतायामार्थपत्यमिच्छन्तुतिं प्रयुंक्ते तद्वैवतः स (*ṛṣiya syāṃ devatāyāmārthapatyamicchantutiṃ prayuṃkte tadvaivataḥ sa*) मंत्रो भवति । तास्त्रिविधा ऋचः परोक्षकृताः प्रत्यक्षकृता आध्यात्मिकाश्च । (*maṃtro bhavati | tāstrividhā ṛcaḥ parokṣakṛtāḥ pratyakṣakṛtā ādhyātmikāśca |*) तत्र परोक्षकृताः सर्वाभिर्नामविभक्तिभिर्युज्यंते प्रथमपुरुषैश्चाख्यातस्य । (*tatra parokṣakṛtāḥ sarvābhirnāmavibhaktibhiryujyaṃte prathamapuruṣaiścākhyātasya |*) अथ प्रत्यक्षकृता मध्यमपुरुषोपयोगास्त्वमिति चैतेन सर्वनाम्मा । (*atha pratyakṣakṛtā madhyamapuruṣopayogāstvamiti caitena sarvanāmmā |*) अथाध्यात्मिक्य उत्तमपुरुषयोगा अहमिशि चैतेन सर्वनाम्मा । परोक्ष- (*athādhyātmikya uttamapuruṣayogā ahamiśi caitena sarvanāmmā | parokṣa-*) कृताः प्रत्यक्षकृताश्च मंत्रा भूयिष्ठा अल्पश आध्यात्मिकाः ॥ (*kṛtāḥ pratyakṣakṛtāśca maṃtrā bhūyiṣṭhā alpaśa ādhyātmikāḥ ‖*) (Nirukta, Daivata-kāṇḍa 7-1 to 3)
 
-That is, among mantras there are many kinds according to sense: the deity-mantra (दैवतमंत्र (*daivatamaṃtra*)), praise (स्तुति (*stuti*)), blessing (आशीः (*āśīḥ*)), oath (शपथ (*śapatha*)), curse (अभिशाप (*abhiśāpa*)), कश्चिद्भाव (*kaścidbhāva*), lament (परिदेवना (*paridevanā*)), censure (निंदा (*niṃdā*)) and eulogy (प्रशंसा (*praśaṃsā*)). A deity-mantra is one that describes the greatness of the deities; praise is a mantra containing hymns or prayers; आशीः (*āśīḥ*) is a benediction, a mantra wishing good; शपथ (*śapatha*) is a vow; अभिशाप (*abhiśāpa*) is an ill wish; कश्चिद्भाव (*kaścidbhāva*) is the explanation of some subject or principle; परिदेवना (*paridevanā*) is grief; निंदा (*niṃdā*) is blame, reviling; प्रशंसा (*praśaṃsā*) is praise, extolling; दानस्तु (*dānastu*) and so on [as printed].
+That is, among mantras there are many kinds according to sense: the deity-mantra (दैवतमंत्र (*daivatamaṃtra*)), praise (स्तुति (*stuti*)), blessing (आशीः (*āśīḥ*)), oath (शपथ (*śapatha*)), curse (अभिशाप (*abhiśāpa*)), कश्चिद्भाव (*kaścidbhāva*), lament (परिदेवना (*paridevanā*)), censure (निंदा (*niṃdā*)) and eulogy (प्रशंसा (*praśaṃsā*)). A deity-mantra is one that describes the greatness of the deities; praise is a mantra containing hymns or prayers; आशीः (*āśīḥ*) is a benediction, a mantra wishing good; शपथ (*śapatha*) is a vow; अभिशाप (*abhiśāpa*) is an ill wish; कश्चिद्भाव (*kaścidbhāva*) is the explanation of some subject or principle; परिदेवना (*paridevanā*) is grief; निंदा (*niṃdā*) is blame, reviling; प्रशंसा (*praśaṃsā*) is praise, extolling; दानस्तु (*dānastu*) and so on.
 
 Among the many kinds of mantra mentioned above, the Ṛks called deity-mantras are of three kinds: परोक्षकृत (*parokṣakṛta*), प्रत्यक्षकृत (*pratyakṣakṛta*) and आध्यात्मिक (*ādhyātmika*). परोक्षकृत (*parokṣakṛta*) means: since the deity praised is not present before the speaker, the mantras use, in speaking of that deity, third-person nominal words and verbal forms (Third person both in subject and predicate); प्रत्यक्षकृत (*pratyakṣakṛta*) means the Ṛks that praise the deity as if present before one's eyes, addressing it with second-person words such as "you" and "your" (Second person); आध्यात्मिक (*ādhyātmika*) means the mantras that praise using the first person (First person). Among these three kinds, the two kinds परोक्षकृत (*parokṣakṛta*) and प्रत्यक्षकृत (*pratyakṣakṛta*) are the more numerous; the आध्यात्मिक (*ādhyātmika*) mantras are only few. In the present sūkta the first fourteen Ṛks are परोक्षकृत (*parokṣakṛta*) mantras; the last, the fifteenth Ṛk, is प्रत्यक्षकृत (*pratyakṣakṛta*).
 
@@ -20689,7 +20967,7 @@ The season(of the rains) is the parent(of the Soma plant), which, as soon as bor
 
 and shows that the word आहनसः (*āhanasaḥ*) in it is a word ending in स (*sa*) and in the nominative plural.
 
-अभवत् पिप्युषी पयः अंशोः पीयूषं प्रथमं तत् उक्ष्यं (*abhavat pipyuṣī payaḥ aṃśoḥ pīyūṣaṃ prathamaṃ tat ukṣyaṃ*) (as printed) — या चांशुरूपा सोमलता पयः सारभूतं पिप्युषी वर्धयंत्यभवत् । अंशोस्तस्याः सोमलतायाः पीयूषं रसभूतं पय उक्ष्यं प्रशस्यं हविरिंद्रस्य भवति (*yā cāṃśurūpā somalatā payaḥ sārabhūtaṃ pipyuṣī vardhayaṃtyabhavat | aṃśostasyāḥ somalatāyāḥ pīyūṣaṃ rasabhūtaṃ paya ukṣyaṃ praśasyaṃ haviriṃdrasya bhavati*) — On the word अंशु (*aṃśu*) Yāska says:
+अभवत् पिप्युषी पयः अंशोः पीयूषं प्रथमं तत् उक्ष्यं (*abhavat pipyuṣī payaḥ aṃśoḥ pīyūṣaṃ prathamaṃ tat ukṣyaṃ*) — या चांशुरूपा सोमलता पयः सारभूतं पिप्युषी वर्धयंत्यभवत् । अंशोस्तस्याः सोमलतायाः पीयूषं रसभूतं पय उक्ष्यं प्रशस्यं हविरिंद्रस्य भवति (*yā cāṃśurūpā somalatā payaḥ sārabhūtaṃ pipyuṣī vardhayaṃtyabhavat | aṃśostasyāḥ somalatāyāḥ pīyūṣaṃ rasabhūtaṃ paya ukṣyaṃ praśasyaṃ haviriṃdrasya bhavati*) — On the word अंशु (*aṃśu*) Yāska says:
 
 अंशुः शमष्टमात्रो भवति । अननाय शं भवतीति वा । (*aṃśuḥ śamaṣṭamātro bhavati | ananāya śaṃ bhavatīti vā |*)
 
@@ -21207,7 +21485,7 @@ You, for whose sole pleasure a thousand(steeds are ready); by whom all are to be
 
 इंद्रो मायाभिः पुरुरूप ईयते युक्ता ह्यस्य हरयः शता दश (*iṃdro māyābhiḥ pururūpa īyate yuktā hyasya harayaḥ śatā daśa*)
 
-(M. Saṃ. 6-47-18, as printed). It says that when Indra fights the asuras he takes on many magical forms and uses thousands of horses as mounts. Here
+(M. Saṃ. 6-47-18). It says that when Indra fights the asuras he takes on many magical forms and uses thousands of horses as mounts. Here
 
 ### Printed p. 707
 
@@ -21299,7 +21577,7 @@ You are he, from whose manhood all the rivers(have proceeded); to whom(the pions
 
 इंद्राय द्याव ओषधीरुतापो रयिं रक्षंति जीरयो वनानि (*iṃdrāya dyāva oṣadhīrutāpo rayiṃ rakṣaṃti jīrayo vanāni*)
 
-(Ṛ. [sic, as printed] Saṃ. 3-51-5)
+(Ṛ. [sic] Saṃ. 3-51-5)
 
 the commentator quotes this Ṛk and explains its sense: heaven, the plants and trees, the waters, men and the trees all keep guarded the wealth that is in them (the things in the form of wealth) in order to offer it to Indra.
 
@@ -21461,7 +21739,7 @@ The commentator's passage on the words of the Ṛk begins: नीचा सं�
 
 ### Printed p. 716
 
-*Running head: Sāyaṇa-bhāṣya-sahitā; Maṇḍala 2, Adhyāya 3 (as printed), Sūkta 13; p. 716.*
+*Running head: Sāyaṇa-bhāṣya-sahitā; Maṇḍala 2, Adhyāya 3, Sūkta 13; p. 716.*
 
 The passage continues: मुदनयः (*mudanayaḥ*) ... आपद्भ्य ऊर्ध्वं नीतवानसि (*āpadbhya ūrdhvaṃ nītavānasi*) (you have lifted him up out of calamities); किंच अंधं संतं श्रोणं पंगुं संतं चक्षुर्दानादपंगुकरणाच्चोदनयः (*kiṃca aṃdhaṃ saṃtaṃ śroṇaṃ paṃguṃ saṃtaṃ cakṣurdānādapaṃgukaraṇāccodanayaḥ*) (also, being blind and lame, you lifted him up by giving him sight and curing his lameness); किं कुर्वन् आत्मानं कीर्तिमंतं कुर्वन् (*kiṃ kurvan ātmānaṃ kīrtimaṃtaṃ kurvan*) (doing what? making yourself renowned).
 
@@ -21755,7 +22033,7 @@ Gist: Adhvaryus, bring the Soma to the Uttaravedi for Indra, who with his thunde
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-अध्वरवः (*adhvaravaḥ*) (as printed in the supplied text)—O Adhvaryus. यः (*yaḥ*)—the Indra who. अशन्या (*aśanyā*)—with the lightning fire. वृक्षं इव (*vṛkṣaṃ iva*)—as one splits and burns a tree. अपः (*apaḥ*)—the waters. वन्विवांसं (*vanvivāṃsaṃ*)—who stood enclosing. वृत्रं (*vṛtraṃ*)—the demon Vṛtra, or the cloud. जघान (*jaghāna*)—split with the thunderbolt. तस्मै (*tasmai*)—to such. तद्वशाय (*tadvaśāya*)—to Indra, who desires Soma, in order to offer to him. एतं (*etaṃ*)—this Soma. भरत (*bharata*)—bring (to the Uttaravedi). एषः इंद्रः (*eṣaḥ iṃdraḥ*)—this Indra. अस्य (*asya*)—of this Soma juice. पीतिं (*pītiṃ*)—to obtain the drinking. अर्हति (*arhati*)—is worthy.
+अध्वरवः (*adhvaravaḥ*)—O Adhvaryus. यः (*yaḥ*)—the Indra who. अशन्या (*aśanyā*)—with the lightning fire. वृक्षं इव (*vṛkṣaṃ iva*)—as one splits and burns a tree. अपः (*apaḥ*)—the waters. वन्विवांसं (*vanvivāṃsaṃ*)—who stood enclosing. वृत्रं (*vṛtraṃ*)—the demon Vṛtra, or the cloud. जघान (*jaghāna*)—split with the thunderbolt. तस्मै (*tasmai*)—to such. तद्वशाय (*tadvaśāya*)—to Indra, who desires Soma, in order to offer to him. एतं (*etaṃ*)—this Soma. भरत (*bharata*)—bring (to the Uttaravedi). एषः इंद्रः (*eṣaḥ iṃdraḥ*)—this Indra. अस्य (*asya*)—of this Soma juice. पीतिं (*pītiṃ*)—to obtain the drinking. अर्हति (*arhati*)—is worthy.
 
 **भावार्थ (Bhāvārtha)**
 
@@ -21783,9 +22061,9 @@ Priests, offer the libation to him who slew the rain-arresting Vritra, as(he str
 
 This is the explanation he gives. That is: having asked "Who is Vṛtra?", he answers, and indicates the difference of opinion: the etymologists (Nairuktas) say that it is the cloud; the narrators of ancient history (Aitihāsikas) say that it is the demon Vṛtra, son of Tvaṣṭṛ Prajāpati. From the mixing of the sun's rays and the water of the ocean, that is, when the sun's rays fall upon the ocean, the act of raining arises as its effect. This very rain (a heavy downpour accompanied by lightning, flashes and thunder) is described by comparison with a battle. That is, when the clouds in the atmosphere, or the demon Vṛtra, hold back the rain from falling on the earth, Indra strikes them with his thunderbolt (lightning) and makes the rain fall. They have expressed their view that the battle between Indra and Vṛtra means just this description.
 
-The commentator says: वृणोत्याकाशमिति वृत्रो मेघः । वृणोतेराच्छादनार्थात् (*vṛṇotyākāśamiti vṛtro meghaḥ | vṛṇoterācchādanārthāt*) (स्वादि परस्मैपदि (*svādi parasmaipadi*)). That is, because it remains covering the sky, Vṛtra means the cloud; this is the explanation of the meaning. Further, आच्छादयति ह्यसौ कृत्सं नभः (*ācchādayati hyasau kṛtsaṃ nabhaḥ*)—because it covers the whole region of the atmosphere and makes darkness spread, Vṛtra means the cloud; or गच्छत्यसौ कृत्सं नभः (*gacchatyasau kṛtsaṃ nabhaḥ*)—because it moves about in the sky, Vṛtra means the cloud; or वर्धतेर्वा वृद्ध्यर्थात् (*vardhatervā vṛddhyarthāt*) (भू. अ. (*bhū. a.*)) बाहुलकात् त्रन्, धकारस्य तकारो व्यत्ययेन, वर्धते हि वर्षासु मेघः (*bāhulakāt tran, dhakārasya takāro vyatyayena, vardhate hi varṣāsu meghaḥ*)—that is, because it grows in the rainy season, Vṛtra means the cloud. In this sense it should be understood that the word वृत्र (*vṛtra*) is formed from the root वृथ् (*vṛth*) [as printed], and that the त (*ta*) has arisen by variation in place of the ध (*dha*). How these meanings have support in the Vedas themselves:
+The commentator says: वृणोत्याकाशमिति वृत्रो मेघः । वृणोतेराच्छादनार्थात् (*vṛṇotyākāśamiti vṛtro meghaḥ | vṛṇoterācchādanārthāt*) (स्वादि परस्मैपदि (*svādi parasmaipadi*)). That is, because it remains covering the sky, Vṛtra means the cloud; this is the explanation of the meaning. Further, आच्छादयति ह्यसौ कृत्सं नभः (*ācchādayati hyasau kṛtsaṃ nabhaḥ*)—because it covers the whole region of the atmosphere and makes darkness spread, Vṛtra means the cloud; or गच्छत्यसौ कृत्सं नभः (*gacchatyasau kṛtsaṃ nabhaḥ*)—because it moves about in the sky, Vṛtra means the cloud; or वर्धतेर्वा वृद्ध्यर्थात् (*vardhatervā vṛddhyarthāt*) (भू. अ. (*bhū. a.*)) बाहुलकात् त्रन्, धकारस्य तकारो व्यत्ययेन, वर्धते हि वर्षासु मेघः (*bāhulakāt tran, dhakārasya takāro vyatyayena, vardhate hi varṣāsu meghaḥ*)—that is, because it grows in the rainy season, Vṛtra means the cloud. In this sense it should be understood that the word वृत्र (*vṛtra*) is formed from the root वृथ् (*vṛth*), and that the त (*ta*) has arisen by variation in place of the ध (*dha*). How these meanings have support in the Vedas themselves:
 
-(1) यदिमाल्लोकानवृणोत्तद्वत्रस्य वृत्रत्वं स इषुमात्रमिषुमात्रं विष्टज् अवर्धत (*yadimāllokānavṛṇottadvatrasya vṛtratvaṃ sa iṣumātramiṣumātraṃ viṣṭaj avardhata*) (Tai. Saṃ.) [as printed]
+(1) यदिमाल्लोकानवृणोत्तद्वत्रस्य वृत्रत्वं स इषुमात्रमिषुमात्रं विष्टज् अवर्धत (*yadimāllokānavṛṇottadvatrasya vṛtratvaṃ sa iṣumātramiṣumātraṃ viṣṭaj avardhata*) (Tai. Saṃ.)
 
 (2) अस्मा इदु प्र भरा तूतुजानो वृत्ताय वज्रमीशानः कियेधाः । (*asmā idu pra bharā tūtujāno vṛttāya vajramīśānaḥ kiyedhāḥ |*) (Ṛ. Saṃ. 1-61-12)
 
@@ -21983,7 +22261,7 @@ Priests, offer the Soma libation to that Indra, who slew Ashna, the, unabsorbabl
 
 In this Ṛk it is said that Indra destroyed the asuras named Āśna, Śuṣṇa, Pipu, Namuci and Rudhikra.
 
-यः सु अश्वं जघान (*yaḥ su aśvaṃ jaghāna*)—अश्नाति भक्षयति प्राणिजातमिति । यद्वा अश्नुते स्वतेजसा सर्वं व्याप्नोतीत्यश्नः । कश्चिदसुरः । तमसुरं सुष्टु इंद्रो जघान । (*aśnāti bhakṣayati prāṇijātamiti | yadvā aśnute svatejasā sarvaṃ vyāpnotītyaśnaḥ | kaścidasuraḥ | tamasuraṃ suṣṭu iṃdro jaghāna |*) Because he devours all living beings, this asura is named Ashma [sic, as printed]; or, because he pervades everything with his own radiance (power), he may also be called Ashma [sic, as printed]. Here it is said that Indra struck this asura named Aśna well and destroyed him. Since the name of that Aśna asura occurs nowhere else, little is known about him.
+यः सु अश्वं जघान (*yaḥ su aśvaṃ jaghāna*)—अश्नाति भक्षयति प्राणिजातमिति । यद्वा अश्नुते स्वतेजसा सर्वं व्याप्नोतीत्यश्नः । कश्चिदसुरः । तमसुरं सुष्टु इंद्रो जघान । (*aśnāti bhakṣayati prāṇijātamiti | yadvā aśnute svatejasā sarvaṃ vyāpnotītyaśnaḥ | kaścidasuraḥ | tamasuraṃ suṣṭu iṃdro jaghāna |*) Because he devours all living beings, this asura is named Ashma [sic]; or, because he pervades everything with his own radiance (power), he may also be called Ashma [sic]. Here it is said that Indra struck this asura named Aśna well and destroyed him. Since the name of that Aśna asura occurs nowhere else, little is known about him.
 
 यः शुष्णं अशुषं यो व्यंसं (*yaḥ śuṣṇaṃ aśuṣaṃ yo vyaṃsaṃ*)—अशुषं केनाप्यशोषणीयं शुष्णमसुरं यश्च तमसुरं व्यंसमंसहीनं कृत्वा जघान (*aśuṣaṃ kenāpyaśoṣaṇīyaṃ śuṣṇamasuraṃ yaśca tamasuraṃ vyaṃsamaṃsahīnaṃ kṛtvā jaghāna*)—it is said that Indra first cut off the arms of the asura Śuṣṇa, who cannot be dried up, and afterwards slew him. Or, since the word यः (*yaḥ*) is read twice here, it may be taken that there are two separate sentences, यः शुष्णं आशुषं जघान (*yaḥ śuṣṇaṃ āśuṣaṃ jaghāna*) and यः व्यंसं जघान (*yaḥ vyaṃsaṃ jaghāna*). In that case the meaning can be given as: for the first sentence, Indra slew the asura Śuṣṇa; for the second, he cut the asura Vṛtra into pieces and slew him. The matter of Indra's slaying the asuras Śuṣṇa and Pipu mentioned in this Ṛk is
 
@@ -21997,7 +22275,7 @@ also stated in the Ṛk
 इंद्रो यः शुष्णमशुषं न्यावृणङ्मरुत्वंतं सख्याय हवामहे ॥ (*iṃdro yaḥ śuṣṇamaśuṣaṃ nyāvṛṇaṅmarutvaṃtaṃ sakhyāya havāmahe ‖*)
 (Ṛ. Saṃ. 1-101-2)
 
-Here too it is said that Indra slew the asura Śuṣṇa, who is अशुषं (*aśuṣaṃ*) (not to be killed), that is, who cannot be killed by anyone other than Indra. This asura named Śuṣṇa drinks up all the water on the earth and causes drought. He is extremely powerful; apart from Vṛtra he is the most dangerous enemy. After he was slain by Indra the earth became rich in plants and full of fruit. The name of this Śuṣṇa is read about forty times in the Ṛgveda. He is chiefly the enemy of Kutsa. It is said that Indra destroys Śuṣṇa for Kutsa's sake or together with Kutsa (Ṛ. Saṃ. 4-16-12, 5-29-9, etc.); since there are descriptions that he has horns (1-33-12), eggs (8-40-10, 11) and hisses (1-54-5), he may be called an asura of serpent form. He has strong forts ( -51-11 [sic, as printed, the first numeral missing]; 4-30-13), and these are moving forts (8-1-28). Indra destroys Śuṣṇa's forts and releases the waters (1-51-11). Having destroyed Śuṣṇa's line, he wins the heavenly waters (स्वर्वतीः (*svarvatīḥ*)) (8-40-10). The epithet कुयव (*kuyava*) (one who produces bad grain) is used four times of Śuṣṇa. In the Ṛks Ṛ. Saṃ. 1-103-8 and 1-104-3 the word कुयव (*kuyava*) itself is used in place of the name of Śuṣṇa. There are descriptions (8-85-17) and others that the result of the battle between Indra and Śuṣṇa is not only the release of the waters but may also be the gaining of the cows or of the sun. In the Kāṭhaka it is said that Śuṣṇa is a dānava who keeps nectar within himself. From the sentences mentioned above, Śuṣṇa may be called the cause of drought. We have dealt with him in Ṛ. Saṃ. Part 5-693, 6-72, 8-275, 10-2550, 13-380 and so on.
+Here too it is said that Indra slew the asura Śuṣṇa, who is अशुषं (*aśuṣaṃ*) (not to be killed), that is, who cannot be killed by anyone other than Indra. This asura named Śuṣṇa drinks up all the water on the earth and causes drought. He is extremely powerful; apart from Vṛtra he is the most dangerous enemy. After he was slain by Indra the earth became rich in plants and full of fruit. The name of this Śuṣṇa is read about forty times in the Ṛgveda. He is chiefly the enemy of Kutsa. It is said that Indra destroys Śuṣṇa for Kutsa's sake or together with Kutsa (Ṛ. Saṃ. 4-16-12, 5-29-9, etc.); since there are descriptions that he has horns (1-33-12), eggs (8-40-10, 11) and hisses (1-54-5), he may be called an asura of serpent form. He has strong forts ( -51-11; 4-30-13), and these are moving forts (8-1-28). Indra destroys Śuṣṇa's forts and releases the waters (1-51-11). Having destroyed Śuṣṇa's line, he wins the heavenly waters (स्वर्वतीः (*svarvatīḥ*)) (8-40-10). The epithet कुयव (*kuyava*) (one who produces bad grain) is used four times of Śuṣṇa. In the Ṛks Ṛ. Saṃ. 1-103-8 and 1-104-3 the word कुयव (*kuyava*) itself is used in place of the name of Śuṣṇa. There are descriptions (8-85-17) and others that the result of the battle between Indra and Śuṣṇa is not only the release of the waters but may also be the gaining of the cows or of the sun. In the Kāṭhaka it is said that Śuṣṇa is a dānava who keeps nectar within himself. From the sentences mentioned above, Śuṣṇa may be called the cause of drought. We have dealt with him in Ṛ. Saṃ. Part 5-693, 6-72, 8-275, 10-2550, 13-380 and so on.
 
 पिपुं (*pipuṃ*)—It is said in many Ṛks that the asura named Pipu was defeated by Indra many times. Just as Indra fought with Śambara for Divodāsa and Atithigva, so he fought with Pipu for Ṛjiśvan. The matter of Pipu is described in the Ṛks Ṛ. Saṃ. 1-101-1, 2; 4-16-13, 5-29-11, 6-20-7, 8-49-10, 10-99-11, 10-138-3, 1-103-8, 6-18-8, and so on.
 
@@ -22111,7 +22389,7 @@ O Adhvaryus, offer Soma, bringing it, to that Indra who split with the very hard
 
 **Printed English translation**
 
-Priests, present the Soma libation to him, who, with the adamantine (thunderbolt). demolished [sic, as printed] the hundred ancient cities of Shambara, and cast down the hundred thousand(descendants) [sic, as printed] of Varchin.
+Priests, present the Soma libation to him, who, with the adamantine (thunderbolt). demolished [sic] the hundred ancient cities of Shambara, and cast down the hundred thousand(descendants) [sic] of Varchin.
 
 ### Printed p. 739
 
@@ -22275,7 +22553,7 @@ Priests, leaders(of the ceremony), may you, quickly bringing the offer- ing to I
 
 *Running head: Sāyaṇabhāṣyasahitā; Maṃ. 2, A. 2, Sū. 14; p. 744.*
 
-When Soma plants are crushed, it is customary to place them on hides. This hide is called त्वक् (*tvak*). A cow-hide was used for it (Ṛ. Saṃ. 10-94-9, 10-116-4). The vessels in which the Soma is stored have names such as कोश (*kośa*) (Ṛ. Saṃ. 7-101-4, 8-20-8), सधस्थ (*sadhastha*) (Ṛ. Saṃ. 3-62-15, 9-1-2, 9-17-8), द्रु (*dru*) (Ṛ. Saṃ 9-1-2, 9-65-6, 9-98-2), वन (*vana*) (Ṛ. Saṃ. 2-14-9, 9-66-9) and द्रोण (*droṇa*) (Ṛ. Saṃ 9-15-7, 9-33-2). स्रुव (*sruva*) means a ladle (Ṛ. Saṃ 1-1-6-24 [as printed]); the cloth or sieve that strains the Soma juice is called पवित्र (*pavitra*); in some cases the Soma was also strained through the gaps between the fingers.
+When Soma plants are crushed, it is customary to place them on hides. This hide is called त्वक् (*tvak*). A cow-hide was used for it (Ṛ. Saṃ. 10-94-9, 10-116-4). The vessels in which the Soma is stored have names such as कोश (*kośa*) (Ṛ. Saṃ. 7-101-4, 8-20-8), सधस्थ (*sadhastha*) (Ṛ. Saṃ. 3-62-15, 9-1-2, 9-17-8), द्रु (*dru*) (Ṛ. Saṃ 9-1-2, 9-65-6, 9-98-2), वन (*vana*) (Ṛ. Saṃ. 2-14-9, 9-66-9) and द्रोण (*droṇa*) (Ṛ. Saṃ 9-15-7, 9-33-2). स्रुव (*sruva*) means a ladle (Ṛ. Saṃ 1-1-6-24); the cloth or sieve that strains the Soma juice is called पवित्र (*pavitra*); in some cases the Soma was also strained through the gaps between the fingers.
 
 मृजंति त्वा समग्रवोऽव्ये जीरावधि स्वणि । रेभो यदज्यसे वने । (*mṛjaṃti tvā samagravo 'vye jīrāvadhi svaṇi | rebho yadajyase vane |*)
 (Pu. Saṃ 9-66-9)
@@ -22324,7 +22602,7 @@ O Adhvaryus, prepare the pleasant Soma for this Indra, and lift up in the ladle 
 
 ### Printed p. 746
 
-*Running head: Sāyaṇabhāṣyasahitā; Maṃ. 2, A. 2, Sū. 1, 4 [as printed]; p. 746.*
+*Running head: Sāyaṇabhāṣyasahitā; Maṃ. 2, A. 2, Sū. 1, 4; p. 746.*
 
 s; offer the exhilarating Soma to Indra in the fire.
 
@@ -22395,7 +22673,7 @@ Priests, fill the bountiful Indra with libations, as the udder of a cow is fille
 
 ### Printed p. 749
 
-*Running head: A. 2, A. 6, P. 14 [as printed]; Sugvedasaṃhitā [sic, as supplied for Ṛgvedasaṃhitā]; p. 749.*
+*Running head: A. 2, A. 6, P. 14; Sugvedasaṃhitā [sic, as supplied for Ṛgvedasaṃhitā]; p. 749.*
 
 #### Ṛk 11
 
@@ -22443,7 +22721,7 @@ Priests, fill with libations, as a granary(is filled) with barley, Indra, who is
 
 तं ऊर्दरं न पृणत यवेन इंद्रं सोमेभिः (*taṃ ūrdaraṃ na pṛṇata yavena iṃdraṃ somebhiḥ*)—Fill Indra, the owner of all wealth in earth, mid-region and heaven (that is, Indra's belly), with Soma juices, as a granary is filled with barley. In the previous Ṛk Indra's belly was compared to the udder of a cow filled with milk; in this Ṛk it is compared to a granary filled with barley. On the word ऊर्दर (*ūrdara*) Yāska has given this explanation:
 
-ऊर्दरं कृदरमित्यावपनस्य । ऊर्दरमुद्दीर्णं भवंति ऊर्जे दीर्णं वा । तमूर्दरं न पृणता य वेन इत्यपि निगमो भवति। तमूर्दरमिव पूरयति यवेन । कृदरं कृतदरं भवति ॥ (*ūrdaraṃ kṛdaramityāvapanasya | ūrdaramuddīrṇaṃ bhavaṃti ūrje dīrṇaṃ vā | tamūrdaraṃ na pṛṇatā ya vena ityapi nigamo bhavati| tamūrdaramiva pūrayati yavena | kṛdaraṃ kṛtadaraṃ bhavati ‖*) ((२ २-२०) (*(2 2-20)*) [reference as printed; the digits and spacing are as supplied])
+ऊर्दरं कृदरमित्यावपनस्य । ऊर्दरमुद्दीर्णं भवंति ऊर्जे दीर्णं वा । तमूर्दरं न पृणता य वेन इत्यपि निगमो भवति। तमूर्दरमिव पूरयति यवेन । कृदरं कृतदरं भवति ॥ (*ūrdaraṃ kṛdaramityāvapanasya | ūrdaramuddīrṇaṃ bhavaṃti ūrje dīrṇaṃ vā | tamūrdaraṃ na pṛṇatā ya vena ityapi nigamo bhavati| tamūrdaramiva pūrayati yavena | kṛdaraṃ kṛtadaraṃ bhavati ‖*) ((२ २-२०) (*(2 2-20)*) [the digits and spacing are as supplied])
 
 The word ऊर्दर (*ūrdara*) is stated, as ऊर्दरं कृदरं (*ūrdaraṃ kṛdaraṃ*), among the twenty-six "dviśa" names (Ni. 3-20); "dviśa names" are two words with one and the same meaning, that is, the two words ऊर्दरं कृदरं (*ūrdaraṃ kṛdaraṃ*) are synonyms. The word कृदर (*kṛdara*) is read among the names of houses (Ni. 3-13). The two words ऊर्दर (*ūrdara*) and कृदर (*kṛdara*) are names of an आवपन (*āvapana*) (a house for storing grain); or else, because it is filled up to the top, or because it is stored for food, a granary is called ऊर्दर (*ūrdara*). Having explained thus, he gave the present Ṛk itself as the example. This word ऊर्दर (*ūrdara*) is read in the Ṛgveda [printed ऋग्वदल्लि (*ṛgvadalli*), sic] only in this Ṛk; it is not used anywhere else.
 
@@ -22534,7 +22812,7 @@ Translation—This sūkta beginning प्र घा नस्वस्य (*pra
 
 ### Printed p. 754
 
-*Running head: Sāyaṇa-bhāṣya-sahitā; Maṇḍala 2, Adhyāya 3 (as printed), Sūkta 15; p. 754.*
+*Running head: Sāyaṇa-bhāṣya-sahitā; Maṇḍala 2, Adhyāya 3, Sūkta 15; p. 754.*
 
 ## Sūkta 15 (Maṇḍala 2)
 
@@ -22709,7 +22987,7 @@ and by paths flowing for a long time he created them so that they flow without h
 
 In this Ṛk three heroic deeds of Indra are described. सद्मेव प्राचो वि मिमाय मानैः (*sadmeva prāco vi mimāya mānaiḥ*)—Indra built the quarters beginning with the east according to the measures by which sacrificial houses must be built. Here सद्म (*sadma*) may mean a sacrificial house, or it may mean an ordinary dwelling-house. But for an ordinary house there is no rule that it must have just such a measure; only when a sacrificial house is built must it be built following the rules and regulations relating to it. Therefore, from the use of the word मानैः (*mānaiḥ*) ("by measures") in this sentence, the meaning "sacrificial house" for the word सद्म (*sadma*) is what is to be understood.
 
-वज्रेण खानि अतृणत् नदीनां (*vajreṇa khāni atṛṇat nadīnāṃ*)—Since the thunderbolt is Indra's chief instrument for any work he has to do, it is described here that Indra dug with the thunderbolt the channels in which the rivers flow, or the river-beds. In this matter, as an example of the same meaning, the passage इंद्रो अस्मै अरदद्वज्रबाहुरपाहन्वृत्रं परिधिं नदीनां । (*iṃdro asmai aradadvajrabāhurapāhanvṛtraṃ paridhiṃ nadīnāṃ |*) (Ṛ. Saṃ. 3-33-6 [as printed]) has been given.
+वज्रेण खानि अतृणत् नदीनां (*vajreṇa khāni atṛṇat nadīnāṃ*)—Since the thunderbolt is Indra's chief instrument for any work he has to do, it is described here that Indra dug with the thunderbolt the channels in which the rivers flow, or the river-beds. In this matter, as an example of the same meaning, the passage इंद्रो अस्मै अरदद्वज्रबाहुरपाहन्वृत्रं परिधिं नदीनां । (*iṃdro asmai aradadvajrabāhurapāhanvṛtraṃ paridhiṃ nadīnāṃ |*) (Ṛ. Saṃ. 3-33-6) has been given.
 
 वृथा असृजत् पथिभिः दीर्घयाथैः (*vṛthā asṛjat pathibhiḥ dīrghayāthaiḥ*)—Indra created the river-beds mentioned above effortlessly, that is, without any kind of labour, as rivers flowing by paths of long duration or very great length. Here the word वृथा (*vṛthā*) means "effortlessly". When we have to do any work, much labour must be spent; but Indra created the beds of all the rivers, extending over many yojanas, without any labour, is the meaning intended. For the word दीर्घयाथैः (*dīrghayāthaiḥ*) the meaning "flowing for a very long time or for a very great distance"
 
@@ -22931,8 +23209,6 @@ By his great power he turned the Sindhu towards the north; with his thunderbolt 
 
 ### Printed p. 767
 
-*(Header: "A. 2 A. 6 V. 16", "Ṛgvedasaṃhitā", "767". The page begins inside the Special Topics of the preceding Ṛk 6, whose Sanskrit quotation is given here in Kannada script, with its sources.)*
-
 दिवश्चिद्वा दुहितरं महान्महीयमानां । उषासमिंद्र सं पिणक् ॥ (*divaścidvā duhitaraṃ mahānmahīyamānāṃ | uṣāsamiṃdra saṃ piṇak ‖*)
 अपोषा अनसः सरत्संपिष्टादह बिभ्युषी । नि यत्सीं शिश्नथद्वृषा ॥ (*apoṣā anasaḥ saratsaṃpiṣṭādaha bibhyuṣī | ni yatsīṃ śiśnathadvṛṣā ‖*)
 एतदस्या अनः शये सुसंसिष्टं विपाश्या । ससार सीं परावतः ॥ (*etadasyā anaḥ śaye susaṃsiṣṭaṃ vipāśyā | sasāra sīṃ parāvataḥ ‖*)
@@ -22986,7 +23262,7 @@ The Kannada: "in this Mukku (verse) the same purport is indicated."
 
 The Kannada (the label is printed बानार्थ (*bānārtha*), as supplied): "The sage named Parāvṛk, knowing the disappearance (hiding) of the maidens who were mocking him, became visible to all and stood up. Having formerly been lame, and having by Indra's favour got his leg properly, he chased those maidens and caught them. Having formerly been blind, and afterwards having got eyes, he saw them all. When exhilaration arose from the drinking of the soma juice, Indra did these great deeds." *(The text twice prints कनैयर (*kanaiyara*) for कन्यॆयर (*kanyèyara*), as supplied.)*
 
-**English Translation** *(as printed)*
+**English Translation**
 
 Conscious of the disappearancee [sic] of the damsels, tho(Rishi) [sic] Paravrij, becoming manifest, stood up; the lame man overtook(them), the blind man beheld(them): in the exhilaration of the Soma, Indra has done these(deeds).
 
@@ -22995,8 +23271,6 @@ Conscious of the disappearancee [sic] of the damsels, tho(Rishi) [sic] Paravrij,
 परावृक् (*parāvṛk*)—He is a sage. He was lame and blind. It is said in many places that by Indra's favour he obtained legs and eyes. We have described him at length on pages 715–717 of this same volume.
 
 ### Printed p. 769
-
-*(Header: "A. 2 A. 6 V. 16", "Ṛgvedasaṃhitā", "769". The page begins with the continuing commentary on the preceding Ṛk.)*
 
 सः विद्वान् अपगोहं कनीनां आविः भवन् उदतिष्ठत् परावृक् (*saḥ vidvān apagohaṃ kanīnāṃ āviḥ bhavan udatiṣṭhat parāvṛk*)—The Kannada: "In former times there was a very intelligent sage named Parāvṛk. He had no legs and was lame. His eyes also could not see; therefore he was blind. Seeing this, some maidens (girls), out of mischief, came near him and, troubling him in various ways, went on mocking him. If he resisted, they would run far away. This sage, being lame, had no strength to catch them. Therefore he praised Indra, and Indra, pleased with his prayer, gave him legs and eyes. By that he became able to walk and see like everyone. That is what is described in this Ṛk. While those maidens were looking on, this sage appeared before them and stood up. Until then those maidens were not visible to him; now they became visible. Until then he had no strength to walk. Now, because legs had come, he stood up before them like everyone else, or chased them and caught them. This is the main purport."
 
@@ -23042,7 +23316,7 @@ Conscious of the disappearancee [sic] of the damsels, tho(Rishi) [sic] Paravrij,
 
 Indra, praised by the sages called Aṅgirases, split the Asura named Vala. He caused the doors of the mountain, made firm with stones, to open. And he tore apart the artificial, obstructing doors of these mountains and released them. When exhilaration arose from the drinking of soma juice, Indra did these great deeds.
 
-**English Translation** *(as printed)*
+**English Translation**
 
 Praised by the Angirasas, he destroyed Vala: he forced open the firm shut(doors) of the mountain; he broke down their artificial defences: in the exhilaration of the Soma, Indra has done these(deeds)-
 
@@ -23093,7 +23367,7 @@ Praised by the Angirasas, he destroyed Vala: he forced open the firm shut(doors)
 
 O Indra, you have joined the violent Asura named Chumuri and the Asura named Dhuni with long sleep. You have fully protected the royal sage named Dabhiti. Dabhiti's chamberlain holding a staff obtained the wealth of the Asuras in this battle. When exhilaration arose from the drinking of soma juice, Indra did these great deeds.
 
-**English Translation** *(as printed; continues on the next page)*
+**English Translation** *(continues on the next page)*
 
 You have slain the Dasyus, Chumuri and Dhuni, having cast them into(profound) sleep: you have protected Dabhiti, whilst his chamberlain
 
@@ -23165,7 +23439,7 @@ Indra—O Indra. te—given by you; maghonī—possessing abundant wealth; sā d
 
 O Indra, that donation given by you, possessing abundant wealth, assuredly fulfils the desired object of the sacrificer who praises you, in an excellent manner. Give such a donation to us also, the praisers. You, the adorable, do not disregard us. We, accompanied by excellent sons, shall recite abundant praise at this sacrifice.
 
-**English Translation** *(as printed)*
+**English Translation**
 
 That opulent donation which proceeds, Indra, from you, assuredly bestows npon [sic] him who praises you the boon(that he desires): grant it to(us) your adorers: do not yon [sic], who are the object of adoration, disregard our prayers; so that, blessed with worthy descendants, we may glorify you at this sacrifice.
 
@@ -23181,22 +23455,18 @@ This Ṛk was already read earlier at Ṛ. Saṃ. 2-11-21, so its special topics
 
 ## Sūkta 16
 
-*(Printed title: "ಹದಿನಾರನೆಯ ಸೂಕ್ತವು" — "The sixteenth sūkta".)*
-
 **Sāyaṇa's introduction (Sanskrit, printed as running prose in the supplied text):** it begins प्र वः सतां (*pra vaḥ satāṃ*) and names the sūkta as the fifth, of nine Ṛks, Gārtsamada, to Indra; it quotes the Anukramaṇikā प्र वो नवांत्या त्रिष्टुब् (*pra vo navāṃtyā triṣṭub*), says the ninth is Triṣṭubh and the rest Jagatī, and that in the third paryāya of the Atirātra the Acchāvāka's śastra uses the sūkta प्र वः सतां (*pra vaḥ satāṃ*); the Āśvalāyana sūtra in the khaṇḍa Atirātra is quoted: प्र वः सतां प्रो द्रोणे हरयः कर्माग्मन्निति याज्या (*pra vaḥ satāṃ pro droṇe harayaḥ karmāgmanniti yājyā*) (Ā. 6-4).
 
 **Anuvāda**
 
 The Kannada: "This sūkta, प्र वः सतां (*pra vaḥ satāṃ*), is the fifth sūkta in the second anuvāka. It has nine Ṛks. Gṛtsamada is the ṛṣi; Indra is the deity. Since the Anukramaṇikā says प्र वो नवांत्या त्रिष्टुप् (*pra vo navāṃtyā triṣṭup*), the last Ṛk of this sūkta, the ninth, is in the Triṣṭup metre; the remaining Ṛks are in Jagatī. The application of this sūkta is for the śastra mantras to be recited by the priest called Acchāvāka in the third paryāya of the sacrifice called Atirātra; this is explained by the sūtra of the Āśvalāyana Śrauta Sūtra, in the khaṇḍa called Atirātra, प्र वः सतां प्रो द्रोणे हरयः कर्माग्मन्निति याज्या (*pra vaḥ satāṃ pro droṇe harayaḥ karmāgmanniti yājyā*) (Ā. 6-4)."
 
-*(Two Oṃ lines are printed, "॥ ಓಂ ॥" and "॥ ಒಂ ॥", as supplied.)*
-
 **सूक्त—16**
 
 ॥ मंडल—2 ॥ अनुवाक—2 ॥ सूक्त—16 ॥
 ॥ अष्टक—2 ॥ अध्याय—6 ॥ वर्ग—17, 18 ॥
 
-Number of Ṛks in the sūkta—9. Ṛṣi—Gaitsamada [as printed]. Devatā—Indra. Chandas—Ṛks 1 to 8 Jagatī; 9 Triṣṭup. *(Printed "೦-೮ ಜಗತೀ", the first numeral as supplied.)*
+Number of Ṛks in the sūkta—9. Ṛṣi—Gaitsamada. Devatā—Indra. Chandas—Ṛks 1 to 8 Jagatī; 9 Triṣṭup. *(Printed "೦-೮ ಜಗತೀ", the first numeral as supplied.)*
 
 #### Ṛk 1
 
@@ -23282,8 +23552,6 @@ In passages such as these it is stated that Indra is the best of the gods.
 
 ### Printed p. 777
 
-*(Header: "[A. 2 A. 6 V. 17] Ṛgvedasaṃhitā 777". The Saṃhitā of Ṛk 2 is split by the page break at the end of p. 776: its first line and a half stand on p. 776, the rest on p. 777 within one block.)*
-
 **॥ पदपाठः ॥**
 
 *(The supplied text prints the Pada with the label garbled as "ಹಡಪಾರಃ", and the Devanagari lines carry stray image-markup text; the first Pada line survives only in that markup. The block was rebuilt from it. Kannada vowel signs and conjunct marks that had slipped into the Devanagari were rewritten in Devanagari script; no letter was changed. The Pada reads तन्वि where the Saṃhitā has तन्वी३, and शीर्षणी where the Saṃhitā has शीर्षणि; noted as supplied. [Updated Nov 5 2026: the verse lines of this block were afterwards read from the picture embedded in the supplied file and now follow it; slips mentioned here that concern those verse lines no longer apply.])*
@@ -23336,13 +23604,9 @@ In the second half of this Ṛk Indra's form is described. Indra has filled his 
 
 चन (*cana*)—This word consists of the two particles च (*ca*) and न (*na*). च (*ca*) indicates चित् (*cit*), and न (*na*) the sense of negation. Hence the word चन (*cana*) means "not at all".
 
-*(A stray word, "ಪಂಡಿತರಾಜ", printed twice in the supplied text on this page, appears to be a stamp or marginal mark and is left out.)*
-
 #### Ṛk 3
 
 **॥ संहितापाठः ॥**
-
-*(The Saṃhitā of Ṛk 3 begins at the foot of p. 778 and continues on p. 779.)*
 
 > न क्षो॒णीभ्यां॑ परि॒भ्वे॑ त इंद्रि॒यं न स॑मु॒द्रॆः पर्व॑तैरिंद्र॒॑
 > ते॒ रथः॑ ।
@@ -23354,13 +23618,9 @@ In the second half of this Ṛk Indra's form is described. Indra has filled his 
 
 *(Header: "[A. 2 A. 6 V. 17] Ṛgvedasaṃhitā 779".)*
 
-*(Saṃhitā of Ṛk 3, continued from p. 778.)*
-
 > न ते वज्रमन्वश्नोति कश्चन यदाशुभिः पतसि योजना पुरु ॥
 
 **॥ पदपाठः ॥**
-
-*(The supplied text prints the label as "ಪಥಪಾಠ:"; read as the Pada label.)*
 
 > न । क्षोणीभ्यां । परिभ्वे । ते । इंद्रियं । न । समुद्रैः । पर्वतैः । इंद्र । ते
 > रथः ।
@@ -23529,8 +23789,6 @@ The next Sanskrit passage explains अध्वर्यू (*adhvaryū*) and �
 
 *(Header: "786 Sāyaṇabhāṣyasahitā [Maṃ. 2. A. 2. Sū. 16]".)*
 
-*(The Special Topics of Ṛk 5 are completed in the paragraph that closes p. 785 above.)*
-
 #### Ṛk 6
 
 **॥ संहितापाठः ॥**
@@ -23563,8 +23821,6 @@ The next Sanskrit passage explains अध्वर्यू (*adhvaryū*) and �
 
 ### Printed p. 787
 
-*(Header: "A. 2 A. 6 V. 18 Ṛgvedasaṃhitā 787", as printed.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 वृषभ (*vṛṣabha*)—O Indra, giver of what is wished. ते (*te*)—your. वज्रः (*vajraḥ*)—thunderbolt. वृषा (*vṛṣā*)—it is a showerer of desires. उत (*uta*)—and. ते (*te*)—your. रथः (*rathaḥ*)—chariot also. वृषा (*vṛṣā*)—a showerer of desires. हरी (*harī*)—your horses called Hari. वृषणा (*vṛṣaṇā*)—are able to shower fruit. आयुधा (*āyudhā*)—the other weapons. वृषभाणि (*vṛṣabhāṇi*)—are capable. वृष्णः (*vṛṣṇaḥ*)—showering. मदस्य (*madasya*)—and intoxicating, to the Soma. त्वं (*tvaṃ*)—you yourself. ईशिषे (*īśiṣe*)—are the lord. इंद्र (*iṃdra*)—O Indra. वृषभस्य (*vṛṣabhasya*)—having the capacity to sprinkle. सोमस्य (*somasya*)—with the drinking of the Soma. तृप्नुहि (*tṛpnuhi*)—be satisfied.
@@ -23581,7 +23837,7 @@ Your thunderbolt, Indra, is the rainer(of bounties): your chariot, the showerer(
 
 In this Ṛk the sage describes Indra's thunderbolt, his chariot, his two horses called हरी (*harī*), and his other weapons (apart from the thunderbolt) as all granting the wished-for fruit to those who praise him; and then, "You, such an Indra, are lord also of the Soma juice that gives every fruit. Therefore drink this excellent Soma juice which we have pressed and prepared, and be satisfied": thus the sage prays to Indra.
 
-*Notes on the text as supplied (not corrected):* the Saṃhitā and the bhāṣya quotation read तृप्लुहि (*tṛpluhi*) while the Pada and the Pratipadārtha read तृप्नुहि (*tṛpnuhi*); the Saṃhitā reads वृष्टो (*vṛṣṭo*) where the Pada has वृष्णः (*vṛṣṇaḥ*) and the bhāṣya वृष्णो (*vṛṣṇo*); the Bhāvārtha and Special Topics headings on p. 785 were garbled in the supplied text (labels only, repaired); the bhāṣya has त्वमेदेशिषे (*tvamedeśiṣe*) (as supplied; the Pada and Pratipadārtha have ईशिषे (*īśiṣe*)).
+*Notes on the text as supplied:* the Saṃhitā and the bhāṣya quotation read तृप्लुहि (*tṛpluhi*) while the Pada and the Pratipadārtha read तृप्नुहि (*tṛpnuhi*); the Saṃhitā reads वृष्टो (*vṛṣṭo*) where the Pada has वृष्णः (*vṛṣṇaḥ*) and the bhāṣya वृष्णो (*vṛṣṇo*); the Bhāvārtha and Special Topics headings on p. 785 were garbled in the supplied text (labels only, repaired); the bhāṣya has त्वमेदेशिषे (*tvamedeśiṣe*) (as supplied; the Pada and Pratipadārtha have ईशिषे (*īśiṣe*)).
 
 ### Printed p. 788
 
@@ -23641,8 +23897,6 @@ Victorious in battle,(through) your(favour) I approach you, who are gratified by
 उत्सं (*utsaṃ*)—कूपं (*kūpaṃ*). Since the word उत्स (*utsa*) is read among the names of wells (Nirukta 3-19), उत्स (*utsa*) means a well. Besides this, the word उत्स (*utsa*) is also understood to mean a cloud. In this connection Yāska gives the etymology: उत्स उत्सरणाद्वोत्सदनाद्वोत्स्यंदनाद्वोनत्तेर्वा (*utsa utsaraṇādvotsadanādvotsyaṃdanādvonattervā*) (Nirukta 10-10). The commentator Durgācārya on this (continued on p. 790):
 
 ### Printed p. 790
-
-*(Header: "750 Sāyaṇabhāṣyasahitā [Maṃ. 2 A. 2. Sū. 16]", the page number printed "750" as supplied.)*
 
 उत्सः मेघः । स कस्मात् । उत्सदनाद्वा उत्सूर्वस्य सदेः ऊर्ध्वमसौ सन्न इत्युत्सः ॥ उत्संदनाद्वा उत्सूर्वस्य वा स्यंदतेः उपर्यसाववस्थितः स्यंदतीत्युत्सः ॥ उनत्तीर्वा उंदी क्लेदने इत्यस्य क्लेदयत्यसौ ॥ (*utsaḥ meghaḥ | sa kasmāt | utsadanādvā utsūrvasya sadeḥ ūrdhvamasau sanna ityutsaḥ ‖ utsaṃdanādvā utsūrvasya vā syaṃdateḥ uparyasāvavasthitaḥ syaṃdatītyutsaḥ ‖ unattīrvā uṃdī kledane ityasya kledayatyasau ‖*)
 
@@ -23767,8 +24021,6 @@ The prayer is that, rather than removing the enemies' distress after it has surr
 
 ### Printed p. 794
 
-*(Header: "794 Sāyaṇabhāṣyasahitā [Maṃ. 2 A. 2 Sū. 17". The page begins in the middle of the Pratipadārtha of Ṛk 9 of Sūkta 16, continued from p. 793.)*
-
 **Pratipadārtha** *(continued from p. 793)*
 
 नूनं (*nūnaṃ*)—assuredly: खंडितवागियू (*khaṃḍitavāgiyū*). वरं (*varaṃ*)—excellently. प्रति दुहीयत् (*prati duhīyat*)—fulfils the desired object (such a dakṣiṇā). स्तोतृभ्यः (*stotṛbhyaḥ*)—to us also, who are the praisers. शिक्ष (*śikṣa*)—give. भगः (*bhagaḥ*)—you, the adorable one. नः (*naḥ*)—us. माति धक् (*māti dhak*) (as supplied)—do not disregard. सुवीराः (*suvīrāḥ*)—we, endowed with excellent heroic sons. विदथे (*vidathe*)—in this sacrifice. बृहत् (*bṛhat*)—abundant hymn of praise. वदेम (*vadema*)—we recite.
@@ -23788,8 +24040,6 @@ This Ṛk was already read earlier at Ṛ. Saṃ. 2-11-21, so its special topics
 ---
 
 ## Sūkta 17
-
-*(Printed title: "ಹದಿನೇಳನೆಯ ಸೂಕ್ತವು" — "The seventeenth sūkta".)*
 
 **Sāyaṇa's introduction (Sanskrit):**
 
@@ -23822,8 +24072,6 @@ The Kannada: "This sūkta, तदस्मै (*tadasmai*), is the sixth sūkta 
 > देवता—इंद्रः ।
 > छंदः—त्रिष्टुप् ।
 > छंदः—१-७, जगती । ८-९. त्रिष्टुप्
-
-*(As supplied: the printed "ಗೃತ್ಸಮದೆಃ" for the ṛṣi's name, and the chandas printed twice, first "ತ್ರಿಷ್ಟುಪ್" alone and then "1-7 Jagatī, 8-9 Triṣṭup"; the second agrees with the Anuvāda.)*
 
 #### Ṛk 1
 
@@ -23881,8 +24129,6 @@ The Kannada: "This sūkta, तदस्मै (*tadasmai*), is the sixth sūkta 
 **भावार्थ (Bhāvārtha)**
 
 O praisers, offer and worship with a new and excellent hymn of praise, as the Aṅgirasa ṛṣis offered it formerly, that Indra of such greatness: by whose greatness, at the very time of his birth, his enemy-destroying powers spread out and extend as if most ancient, and who, by his own strength, when exhilarated by drinking the Soma juice, released and divided up all the clouds that were enclosed by Vṛtra and made firm.
-
-*(The Kannada text ends here at the foot of p. 796; the printed English of Ṛk 1 and the Special Topics follow on the next page.)*
 
 ### Printed p. 797
 
@@ -23957,8 +24203,6 @@ Since the hymns and rites performed by these well-known persons are regarded as 
 > *saḥ | bhūtu | yaḥ | ha | prathamāya | dhāyase | ojaḥ | mimānaḥ | mahimānaṃ | ā |*
 > *atirat |*
 > *śūraḥ | yaḥ | yutsu | tanvaṃ | parivyata | śīrṣaṇi | dyāṃ | mahinā | prati | amuñcata ‖*
-
-*(As supplied: the first Saṃhitā line was recovered from a stray attribute of the supplied text, and the supplied Saṃhitā reads प्रथमय where the Pada has ಪ್ರಥಮಾಯ; the second verse-line mixes scripts in the source. Reported, not changed. [Updated Nov 5 2026: the verse lines of this block were afterwards read from the picture embedded in the supplied file and now follow it; slips mentioned here that concern those verse lines no longer apply.])*
 
 **॥ सायणभाष्यम् ॥**
 
@@ -24164,8 +24408,6 @@ He indeed, the ancient Indra, making himself by his might sovereign over all wor
 
 *(Header: "806 Sāyaṇabhāṣyasahitā [Maṃ. 2 A. 2. Sū. 17".)*
 
-*(Continuation of the Saṃhitā of Ṛk 5 from p. 805.)*
-
 > अधारयत्पृथिवीं विश्वधायसमस्तभ्नान्मायया द्यामनस्रसः ॥ ५ ॥
 
 **॥ पदपाठः ॥**
@@ -24248,13 +24490,9 @@ In this Ṛk four heroic deeds of Indra are described. They will be explained on
 > स तादृश इंद्रोऽस्मै जगतेऽरमलं पर्याप्तो बभूव । रक्षकत्वेन स्वामी
 > बभूवेत्यर्थः । पिता सर्वस्य पालकः पजापतिर्विश्वस्मात्सर्वस्माज्जनुषो जनात् परि
 
-*(The bhāṣya breaks off at the foot of p. 808 and continues on the next page.)*
-
 ### Printed p. 809
 
 *(Header: "[A. 2. A. 6. V. 20.] Ṛgvedasaṃhitā 809".)*
-
-*(The bhāṣya of Ṛk 6 continues from p. 808.)*
 
 > ततोऽप्युत्कृष्टाद्देदसो ज्ञानात् तद्विशिष्टं बाहुभ्यां स्वकीयाभ्यां बाहुभ्यां
 > यमाकृणोत् । तुविष्टणिर्बहुकीर्तिर्महास्वनो वा स इंद्रो येन ज्ञानेन
@@ -24447,8 +24685,6 @@ This Ṛk and the next form the conclusion of this sūkta. A prayer is made that
 
 ### Printed p. 815
 
-*(Header: "[A. 2. A. 6. V. 20.] Ṛgvedasaṃhitā 815". The page begins in the middle of the Special Topics of Ṛk 8, continued from p. 814.)*
-
 (rites we perform), that is the meaning. Moreover, since only the word अपांसि (*apāṃsi*) occurs here, the sense "give us sacrificial and other rites" does not fit properly. Therefore the meaning must be made out thus: make the sacrificial and other rites that we perform be duly accomplished, and give the fruits that correspond to them.
 
 अविड्डि इंद्र चित्रया नः ऊती (*aviḍḍi iṃdra citrayā naḥ ūtī*)—O Indra, protect us with manifold kinds of protection, that is, protection from the harassment of enemies, protection by giving food and the like so that no hunger-affliction arises, protection so that no diseases arise, and so on: protect us by these manifold means of protection; this is the purport.
@@ -24529,8 +24765,6 @@ Since this Ṛk was read earlier at Ṛ. Saṃ. 2-11-21 (the supplied text spell
 *(Header: "[A. 2 A. 6 V. 21] Ṛgvedasaṃhitā 817".)*
 
 ## Sūkta 18
-
-*(Printed title: "ಹದಿನೆಂಟನೆಯ ಸೂಕ್ತವು" — "The eighteenth sūkta".)*
 
 **Sāyaṇa's introduction (Sanskrit):**
 
@@ -24620,7 +24854,7 @@ other rites that are its parts and with contemplative praises, came to be resoun
 
 **Printed English translation (Ṛk 1)**
 
-A laudable and pure sacrifice has been instituted at dawn; having four pairs(of stones for bruising the Soma; three tones(of prayer): seven metres, and ten vessels; beneficial to man, conferring heaven, and sanctifiable with solemn rites and praises. [Parentheses unclosed as printed.]
+A laudable and pure sacrifice has been instituted at dawn; having four pairs(of stones for bruising the Soma; three tones(of prayer): seven metres, and ten vessels; beneficial to man, conferring heaven, and sanctifiable with solemn rites and praises.
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
@@ -24841,11 +25075,7 @@ In this Ṛk the sage describes that, so that Indra may come to the sacrificial 
 > हे इंद्र होतृभिराहूयमानस्त्वं द्वाभ्यां हरिभ्यामश्विभ्यामिमं यज्ञं
 > प्रति सोमपानार्थमायाहि । चतुर्भिर्हरिभिरायाहि । कथा षड्विरागच्छ सोम-
 
-*(The bhāṣya of this Ṛk continues on the next page; it begins: O Indra, invoked by the Hotṛs, come to this sacrifice with two horses Hari to drink the Soma; come with four horses.)*
-
 ### Printed p. 827
-
-*(Header: "[A. 2. A. 6. V. 21] Ṛgvedasaṃhitā 827". The page begins in the middle of the Sāyaṇa-bhāṣya of Ṛk 4, continued from p. 826.)*
 
 **Sāyaṇa-bhāṣya** (continued from p. 826)
 
@@ -24875,8 +25105,6 @@ Come, Indra, when invoked, with two horses, or with four, or with six, or with e
 In this Ṛk and in the next two Ṛks Indra is prayed to come to the sacrificial ground with horses, to drink the Soma. In so praying it is natural to invite him to come with द्वाभ्यां हरिभ्यां (*dvābhyāṃ haribhyāṃ*), that is, with the two horses of Indra called Harī. But in the other phrases, चतुर्भिः षड्भिः अष्टाभिः दशभिः (*caturbhiḥ ṣaḍbhiḥ aṣṭābhiḥ daśabhiḥ*), "come with four, six, eight, ten horses", is this not a contradiction? To this the bhāṣya answers: यद्यपींद्रस्य द्वावेव हरी तथापि तयोर्विभूतिभेदानानात्वं । अतोऽश्वबहुत्वमविरुद्धं । (*yadyapīṃdrasya dvāveva harī tathāpi tayorvibhūtibhedānānātvaṃ | ato 'śvabahutvamaviruddhaṃ |*) (the bhāṣya above reads नात्वं (*nātvaṃ*) where this passage has नानात्वं (*nānātvaṃ*)). The horses of Indra called Harī are only two (the page ends here; continued on p. 828).
 
 ### Printed p. 828
-
-*(Header: "828 Sāyaṇabhāṣyasahitā [Maṃ. 2. A. 2. Sū. 18". The page begins in the middle of the Special Topics of Ṛk 4, continued from p. 827.)*
 
 **Special Topics** *(continued from p. 827)*
 
@@ -25149,8 +25377,6 @@ That opulent donation which proceeds, Indra, from you, assuredly bestows upon hi
 
 This Ṛk was already read earlier at Ṛ. Saṃ. 2-11-21, so its special topics have been written there at length; they may be seen on pages 638 to 640 of this same part.
 
-*(Printed title: "ಹತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು" — "The nineteenth sūkta". A short rule follows the title.)*
-
 ---
 
 ## Sūkta 19
@@ -25235,8 +25461,6 @@ It has been partaken(by Indra) for his exhilaration, of this agreeable (sacrific
 अंधसः (*aṃdhasaḥ*)—the word अंधः (*aṃdhaḥ*) is read among the names of food (Ni. 3-9). And "अंध इत्यन्ननामाध्यानीयं भवति (*aṃdha ityannanāmādhyānīyaṃ bhavati*)" (Ni. 5-1). Since everyone prays for or desires it, अंधः (*aṃdhaḥ*) means food. This food may be in the form of any nourishment, or in the form of the Soma juice fit for drinking. The author of the Nirukta explains it by the Vedic passage आमत्रेभिः सिंचता मद्यमंधः (*āmatrebhiḥ siṃcatā madyamaṃdhaḥ*); the sense is the Soma juice that produces exhilaration. In the present Ṛk the use of the two words मदाय (*madāya*) (producing exhilaration or joy) and सुवानस्य (*suvānasya*) (preparing the Soma juice) supports precisely the meaning "Soma juice" for the word अंधसः (*aṃdhasaḥ*). In many places, where the Soma juice is indicated, the word अंधः (*aṃdhaḥ*) is used.
 
 त्वं विप्रत्वं कविर्मधु प्रजातमंधसः (*tvaṃ vipratvaṃ kavirmadhu prajātamaṃdhasaḥ*) (Ṛ. Saṃ. 9-18-2 [as supplied])
-
-*(The page ends here; the passage of the Special Topics may continue on p. 839.)*
 
 ### Printed p. 839
 
@@ -25609,13 +25833,9 @@ In this Ṛk the matters are those already stated before: that Indra destroyed t
 
 O Indra, we who make you strong through desire for food now offer to you alone the praise composed of our own impulse. Having taken refuge in you alone, may we attain your well-known friendship. For the slaying of the asura named Pīyu, who has no devotion to the gods, hurl his slaying weapon, the thunderbolt.
 
-*(The label of this section is printed in the supplied text as "ಪ್ರಾರಂಭ".)*
-
 **English Translation (as printed)**
 
 Through desire of food, Indra, we, contributing to your vigour, spont-aneously address to you(our) praise; secure of you, may we rely upon your friendship; hurl your thunderbolt against the godless Piyu-
-
-*(The printed English breaks off here at the end of the page, as supplied.)*
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
@@ -25682,8 +25902,6 @@ for you alone (aimed at you). अवस्यवः (*avasyavaḥ*)—those who 
 
 **भावार्थ (Bhāvārtha)**
 
-*(The label of this section is printed in the supplied text as "ಭಾನುವಾರ!"; it is given here in the standard form.)*
-
 O mighty Indra, the sages called Gṛtsamada, who are wise and full of joy, have composed for you alone a praise worth pondering, as those who wish to travel make roads. May these sages, who wish to recite praise of you, the venerable, obtain food together with excellent houses, strength and happiness.
 
 **English Translation (as printed)**
@@ -25691,8 +25909,6 @@ O mighty Indra, the sages called Gṛtsamada, who are wise and full of joy, have
 Thus, hero, have the Gritsamadas fabricated praises to you, as they who are desirous of travelling(construct) roads: may those who worship you, adorable Indra, obtain food, strength, habitations, and felicity.
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
-
-*(The label of this section is printed in the supplied text as "ವಿಶೇಷವಿವರಗಳು"; it is given here in the standard form.)*
 
 गृत्समदाः (*gṛtsamadāḥ*)—Because the plural गृत्समदाः (*gṛtsamadāḥ*) is used, the meaning is the sage Gṛtsamada together with his relatives or descendants, or those belonging to that sage's retinue. For this word Yāska has given the explanation गृत्समदो गृत्समदनो गृत्स इति मेधाविनि नाम गृणातेः स्तुतिकर्मणः (*gṛtsamado gṛtsamadano gṛtsa iti medhāvini nāma gṛṇāteḥ stutikarmaṇaḥ*) (Ni. 5-9). That is, the word गृत्स (*gṛtsa*), formed from the root गृणाति (*gṛṇāti*) meaning "to praise", means "wise" (intelligent). Therefore the word गृत्समद (*gṛtsamada*) means a sage who is wise and joyful.
 
@@ -25720,8 +25936,6 @@ may Gṛtsamada and his relatives (we), who have composed a new hymn for you and
 
 **॥ पदपाठः ॥**
 
-*(The label is printed in the supplied text as "ಪರಪಾಠಃ"; the Pada ends in the supplied text with a stray fragment of the title attribute, which is left out. [Updated Nov 5 2026: the verse lines of this block were afterwards read from the picture embedded in the supplied file and now follow it; slips mentioned here that concern those verse lines no longer apply.])*
-
 > नूनं । सा । ते । प्रति । वरं । जरित्रे । दुहीयत् । इंद्र । दक्षिणा । मघोनी ।
 > शिक्ष । स्तोतृभ्यः । मा । अति । धक् । भगः । नः । बृहत् । वदेम । विदथे । सुवीराः ॥
 
@@ -25729,8 +25943,6 @@ may Gṛtsamada and his relatives (we), who have composed a new hymn for you and
 > *śikṣa | stotṛbhyaḥ | mā | ati | dhak | bhagaḥ | naḥ | bṛhat | vadema | vidathe | suvīrāḥ ‖*
 
 **॥ सायणभाष्यम् ॥**
-
-*(The label is garbled in the supplied text as "ಸಹಾಯಧಾನ್ಯ, C"; it is given here in the standard form. The text breaks off at the end of the page, with the end of the bhāṣya. [Updated Nov 5 2026: the verse lines of this block were afterwards read from the picture embedded in the supplied file and now follow it; slips mentioned here that concern those verse lines no longer apply.])*
 
 > अहर्गणेषु माध्यंदिनसवनेषु तायमानरूपेष्टच्छावाकस्याहरहः शस्य-
 > संज्ञकमभितष्ट्ववेति सूक्तं । नूनं सा त इत्येषा तस्यांते शंसनीया । सूत्रितं च ।
@@ -25767,8 +25979,6 @@ That opulent donation which proceeds, Indra, from you, assuredly bestows upon hi
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
 This Ṛk was already read earlier at Ṛ. Saṃ. 2-11-21, so its special topics have been written there at length; they may be seen on pages 638 to 640 of this same part.
-
-*(Printed title: "ಇಪ್ಪತ್ತನೆಯ ಸೂಕ್ತವು" — "The twentieth sūkta".)*
 
 ---
 
@@ -25932,9 +26142,9 @@ O Indra, protect us with your protections. You protect from enemies the men who 
 
 इनः (*inaḥ*)—ईश्वरः । (*īśvaraḥ |*) Lord, master. The word इन (*ina*) is read among the names of the lord (Ni. 3-11). And there is also the etymology तत्रेन इत्येतत् सनित ऐश्वर्येणेति वा सनितमनेनैश्वर्यमिति वा । (*tatrena ityetat sanita aiśvaryeṇeti vā sanitamanenaiśvaryamiti vā |*); that is, इन (*ina*) means one who is endowed with lordship, or one who causes lordship to reach others.
 
-वरूता (*varūtā*)—This word is formed from the root वृञ् वरणे (*vṛñ varaṇe*). By बाधकानां निवारकोसि (*bādhakānāṃ nivārakosi*) (as printed) is meant: you ward off, restrain those who cause affliction, and remove afflictions.
+वरूता (*varūtā*)—This word is formed from the root वृञ् वरणे (*vṛñ varaṇe*). By बाधकानां निवारकोसि (*bādhakānāṃ nivārakosi*) is meant: you ward off, restrain those who cause affliction, and remove afflictions.
 
-अभि नक्षति (*abhi nakṣati*)—The word नक्षति (*nakṣati*) is read among the words denoting motion (Ni. 3-9) and among the action-names denoting pervading (Ni. 3-310 [sic], as printed). Here अभि नक्षति (*abhi nakṣati*) means हविषा परिचरति (*haviṣā paricarati*): he serves with oblations and the like. (The supplied text has परितवागिदॆ (*paritavāgidè*) and सूचिसुवु शब्दगळल्लियू (*sūcisuvu śabdagaḷalliyū*), evident slips for the "read" and "words" of the sense given.)
+अभि नक्षति (*abhi nakṣati*)—The word नक्षति (*nakṣati*) is read among the words denoting motion (Ni. 3-9) and among the action-names denoting pervading (Ni. 3-310 [sic]). Here अभि नक्षति (*abhi nakṣati*) means हविषा परिचरति (*haviṣā paricarati*): he serves with oblations and the like. (The supplied text has परितवागिदॆ (*paritavāgidè*) and सूचिसुवु शब्दगळल्लियू (*sūcisuvu śabdagaḷalliyū*), evident slips for the "read" and "words" of the sense given.)
 
 #### Ṛk 3
 
@@ -26061,11 +26271,11 @@ the desire of wealth of his present pious adorer.
 
 उ—अथाप्युकार एतस्मिन्नेवार्थे (*u—athāpyukāra etasminnevārthe*) (Ni. 1-5). Yāska's explanation is that the particle उ (*u*) is used in the sense of एव (*eva*) (that very).
 
-यस्मिन् पुरा ववृधुः शापदुः च—यस्मिन्निंद्रे पूर्वं स्तोतारो प्रवृद्धा अभवन् शत्रून् हिंसितवंतश्च । (*yasmin purā vavṛdhuḥ śāpaduḥ ca—yasminniṃdre pūrvaṃ stotāro pravṛddhā abhavan śatrūn hiṃsitavaṃtaśca |*) (as printed) The sacrificers, the praising ṛtvijs and others too, having in the past many times pleased Indra with praises and with rites such as sacrifices, obtained by his favour the desired objects such as wealth and grew; and by Indra's favour alone they also conquered their enemies in battles. The sage describes that he will praise such an Indra.
+यस्मिन् पुरा ववृधुः शापदुः च—यस्मिन्निंद्रे पूर्वं स्तोतारो प्रवृद्धा अभवन् शत्रून् हिंसितवंतश्च । (*yasmin purā vavṛdhuḥ śāpaduḥ ca—yasminniṃdre pūrvaṃ stotāro pravṛddhā abhavan śatrūn hiṃsitavaṃtaśca |*) The sacrificers, the praising ṛtvijs and others too, having in the past many times pleased Indra with praises and with rites such as sacrifices, obtained by his favour the desired objects such as wealth and grew; and by Indra's favour alone they also conquered their enemies in battles. The sage describes that he will praise such an Indra.
 
 सः वस्वः कामं पीपरत्—वसुनः काममभिलाषं पूरयतु । (*saḥ vasvaḥ kāmaṃ pīparat—vasunaḥ kāmamabhilāṣaṃ pūrayatu |*) The meaning is: may Indra fulfil the wish for which (the praisers) ask for wealth, the wish they desire for themselves.
 
-इयानः ब्रह्मण्यतः नूतनस्य आयोः (*iyānaḥ brahmaṇyataḥ nūtanasya āyoḥ*)—Since the word आयुः (*āyuḥ*) is read among the names of man (Ni 3-7) [as printed, no full stop], आयोः (*āyoḥ*) means "of a man". नूतनस्य (*nūtanasya*)—of the new, that is, one who now (at the present time) is praising Indra. The chief sense is: may Indra fulfil the desired objects of the man, the sacrificer, who is now (in this sacrifice) praising, asking for what he needs in the matter of wealth.
+इयानः ब्रह्मण्यतः नूतनस्य आयोः (*iyānaḥ brahmaṇyataḥ nūtanasya āyoḥ*)—Since the word आयुः (*āyuḥ*) is read among the names of man (Ni 3-7), आयोः (*āyoḥ*) means "of a man". नूतनस्य (*nūtanasya*)—of the new, that is, one who now (at the present time) is praising Indra. The chief sense is: may Indra fulfil the desired objects of the man, the sacrificer, who is now (in this sacrifice) praising, asking for what he needs in the matter of wealth.
 
 ### Printed p. 863
 
@@ -26084,8 +26294,6 @@ the desire of wealth of his present pious adorer.
 > *muṣṇannuṣasaḥ sūryeṇa stavānaśnasya cicchiśnathatpūrvyāṇi ‖ 5 ‖*
 
 **॥ पदपाठः ॥**
-
-*(The Pada was printed twice in the supplied text, the first time followed by a fragment of the title attribute; the duplicate and the fragment are left out. [Updated Nov 5 2026: the verse lines of this block were afterwards read from the picture embedded in the supplied file and now follow it; slips mentioned here that concern those verse lines no longer apply.])*
 
 > सः । अज्ञिरसां । उचथा । जुजुष्वान् । ब्रह्म । तूतोत् । इन्द्रः । गातुं । इष्णन् ।
 > मुष्णन् । उषसः । सूर्येण । स्तवान् । अश्नस्य । चित् । शिश्नथत् । पूर्व्याणि ॥ ५ ॥
@@ -26237,8 +26445,6 @@ May the renowned and graceful Indra, who is verily divine, be present over men: 
 
 ### Printed p. 868
 
-*(Header: "868 Sāyaṇabhāṣyasahitā [Maṃ. 2 A. 2 Sū. 28]", as supplied; the sūkta number is probably 20 but is printed or read as 28 in the supplied text.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 वृत्रहा (*vṛtrahā*)—the slayer of Vṛtra; पुरंदरः (*puraṃdaraḥ*)—the destroyer of enemy cities; सः इंद्रः (*saḥ iṃdraḥ*)—that Indra; कृष्णयोनीशि [?] (*kṛṣṇayonīśi [?]*)—belonging to a low caste; दासीशि [?] (*dāsīśi [?]*)—the demon hosts; वि ऐरयत् (*vi airayat*)—chased and drove far away; मनवे (*manave*)—for Manu; क्षां (*kṣāṃ*)—the earth; अपः च (*apaḥ ca*)—and the waters; अजनयत् (*ajanayat*)—created; यजमानस्य (*yajamānasya*)—of the sacrificer; सत्रा (*satrā*)—great; शंसं (*śaṃsaṃ*)—wish; तूतोत् (*tūtot*)—let him fulfil.
@@ -26260,8 +26466,6 @@ Indra, the slayer of Vritra, the destroyer of cities, has scattered the black-sp
 मनवे क्षां अपः च अजनयत् (*manave kṣāṃ apaḥ ca ajanayat*)—That Indra created the earth and the water for Manu. "For Manu" here means for the descendants of Manu, the human beings, for men.
 
 ### Printed p. 869
-
-*(Header: "[A. 2. Adhyāya 6. Varga 26] Ṛgvedasaṃhitā 869", as supplied; "Ṛgveda" appears as "Mgveda" on p. 871.)*
 
 सत्रा शंसं यजमानस्य तूतोत् (*satrā śaṃsaṃ yajamānasya tūtot*)—Sāyaṇa gives two kinds of meaning for this sentence. One: यजमानस्य महांतं अभिलाषं कामप्रदानेन पूरयितु (*yajamānasya mahāṃtaṃ abhilāṣaṃ kāmapradānena pūrayitu*)—let Indra fulfil, by granting desired objects, the great wish and desires of the sacrificer who performs the sacrifice. The other: यद्वा सत्रा महत् शंसं शंसनीयं शस्त्रं (*yadvā satrā mahat śaṃsaṃ śaṃsanīyaṃ śastraṃ*) … वर्धयत् (*vardhayat*)—or, let him grant desired objects and fulfil the sacrificer who recites the great śastra mantras and praises him.
 
@@ -26401,8 +26605,6 @@ That opulent donation which proceeds, Indra, from you, assuredly bestows upon hi
 
 The Kannada: "Since this Ṛk was recited earlier at Ṛ. Saṃ. 2-11-21, its special topics may be learnt from what is written at length there, that is, on pages 638 to 640 of this same volume." (The page range is printed in Latin digits in the supplied text.)
 
-*(The Sūkta 20 closes here; no Sanskrit colophon or Kannada closing line is printed. The Kannada line "ಇಪ್ಪತ್ತೊಂದನೆಯ ಸೂಕ್ತವು." ("the twenty-first sūkta") follows.)*
-
 ## Sūkta 21
 
 **Sāyaṇa's introduction (Sanskrit):**
@@ -26430,11 +26632,7 @@ The Kannada: "This sūkta, विश्वजिते (*viśvajite*), is the te
 > देवता—इंद्र ।
 > छंदः—३-५ जगती ६, त्रिष्टप्.
 
-*(In the heading block the supplied text reads ಗೃತ್ಸಮದುಃ for the ṛṣi's name and gives the metre as "3-5 Jagatī, 6 Triṣṭup" (as supplied, and the opening Ṛks are not numbered 1 to 5 there); the Varga number is printed 27.)*
-
 #### Ṛk 1
-
-*(The supplied text carries a stray word "ಪಡೆದ" between the Saṃhitā and Pada, and prints the label of the bhāṣya as "ಕಾಯಣಭಾಷ್ಯ, ೨"; the stray word is dropped and the label given in standard form. Slips in the Saṃhitā and Pada against each other, such as ಅಬ್ಬಿತೇ for ಅಪ್ಜಿತೇ, are left as supplied. The page ends in the middle of the bhāṣya, which continues on p. 875.)*
 
 **॥ संहितापाठः ॥**
 
@@ -26462,8 +26660,6 @@ The Kannada: "This sūkta, विश्वजिते (*viśvajite*), is the te
 ### Printed p. 875
 
 *(Header: "[Aṣṭaka 2, Adhyāya 6, Varga 27] Ṛgveda Saṃhitā 875", as supplied.)*
-
-*(Continuation of the Sāyaṇa-bhāṣya of Ṛk 1, begun on p. 874.)*
 
 > तस्या जेत्रे । अश्वजिते गोजिते बलेनापहृतानां गवां जेत्रे । अब्बिते वृत्रेणा-
 > क्रांतानामपां जेत्रे । यजताय यजनीयाय । तस्मा इंद्राय हर्यतं। हर्य
@@ -26553,7 +26749,7 @@ For the words विश्वजिते (*viśvajite*), धनजिते (*d
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-अभिभुवे (*abhibhuve*)—to him who defeats everything and himself wins victory; अभिभंगाय (*abhibhaṃgāya*)—the destroyer of enemies; वन्वते (*vanvate*)—who has taken the wealth (of the enemies); अषाळ्याय (*aṣāḷyāya*) (as printed)—the unobstructed one; सहमानाय (*sahamānāya*)—who endures everything; वेधसे (*vedhase*)—who creates everything; तुविग्रये (*tuvigraye*)—who is praised by all; वह्नये (*vahnaye*)—who bears everything; दुष्टरीतवे (*duṣṭarītave*)—who is not harmed by others; सत्रासहे (*satrāsahe*) who always gains victory; इंद्राय (*iṃdrāya*)—for Indra; नमः (*namaḥ*)—praise accompanied by homage; वोचत (*vocata*)—recite.
+अभिभुवे (*abhibhuve*)—to him who defeats everything and himself wins victory; अभिभंगाय (*abhibhaṃgāya*)—the destroyer of enemies; वन्वते (*vanvate*)—who has taken the wealth (of the enemies); अषाळ्याय (*aṣāḷyāya*)—the unobstructed one; सहमानाय (*sahamānāya*)—who endures everything; वेधसे (*vedhase*)—who creates everything; तुविग्रये (*tuvigraye*)—who is praised by all; वह्नये (*vahnaye*)—who bears everything; दुष्टरीतवे (*duṣṭarītave*)—who is not harmed by others; सत्रासहे (*satrāsahe*) who always gains victory; इंद्राय (*iṃdrāya*)—for Indra; नमः (*namaḥ*)—praise accompanied by homage; वोचत (*vocata*)—recite.
 
 **भावार्थ (Bhāvārtha)**
 
@@ -26566,8 +26762,6 @@ Offer adoration to Indra, the overcomer, the destoyer [sic], the munificent, the
 ### Printed p. 878
 
 *(Header: "878 Sāyaṇabhāṣyasahitā [Maṃ. 2. A. 2. Sū. 21]", as supplied.)*
-
-*(Special Topics of Ṛk 2, continued from the previous page.)*
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
@@ -26635,8 +26829,6 @@ In this Ṛk too the yajamāna tells the priests to praise Indra, and he describ
 
 *(Header: "880 Sāyaṇabhāṣyasahitā. Maṃ. 2 A. 2. Sū 21.", as supplied.)*
 
-*(Continuation of the Sāyaṇa-bhāṣya of Ṛk 3, begun on p. 879.)*
-
 > चयतिर्हिंसाकर्मा । तथा च ब्राह्मणं । यो वै भागिनं भागान्नुदते चयते वैनं
 > स यदि वैनं न चयतेऽथ पुत्रमथ पौत्रं चयते त्वैवैनं । ऐ- ब्रा. २-७ । इति ।
 > सहुरिः ॥ जसिसहोरुरिन्नित्युरिन्प्रत्ययः ॥ अभिभविता शत्रूणां विक्षु प्रजास्वारितः
@@ -26688,8 +26880,6 @@ I proclaim the mighty exploits of that Indra, who is ever victorious: the benefa
 *(Header: "882 Sāyaṇabhāṣyasahitā [Maṃ. 2 A. 2. Sū. 21.]", as supplied.)*
 
 इंद्रस्य वोचं प्र कृतानि वीर्या (*iṃdrasya vocaṃ pra kṛtāni vīryā*)—तादृशस्येंद्रस्य कृतानि (*tādṛśasyeṃdrasya kṛtāni*) (the bhāṣya continues in Sanskrit). The sense is: the seer declares that he will describe and recite the many kinds of heroic deeds of Indra, who is endowed with the qualities mentioned above, such as the slaying of Vṛtra.
-
-*(The supplied text has a stray line "೧೦೬ ಶಾರಾದಿ" here, between the end of the Special Topics and the verse; left in kn.md, not translated; reported.)*
 
 #### Ṛk 4
 
@@ -26904,8 +27094,6 @@ The word अस्मे (*asme*) is used in all seven case-meanings. Here the f
 
 ## Sūkta 22
 
-*(Sūkta 21 has no Sanskrit colophon or Kannada closing line in the supplied text; the Special Topics of its Ṛk 6 ended on p. 889. The Kannada line "ಇಪ್ಪತ್ತೆರಡನೆಯ ಸೂಕ್ತವು." ("the twenty-second sūkta") opens the next page.)*
-
 ### Printed p. 890
 
 *(Header: "890 Sāyaṇabhāṣyasahitā [Maṃ. 2 A. 2. Sū. 22]", as supplied.)*
@@ -26930,8 +27118,6 @@ The Kannada: "This sūkta, त्रिकद्रुकेषु (*trikadruke�
 
 ### Printed p. 891
 
-*(Header: "[Aṣṭaka 2, Adhyāya 6, Varga 28] Ṛgveda Saṃhitā 891", as supplied; the Varga number is given in the heading block as 28. The Kannada text of the Anuvāda runs on from p. 890.)*
-
 **Sūkta heading block:**
 
 > ॥ ओं ॥
@@ -26943,8 +27129,6 @@ The Kannada: "This sūkta, त्रिकद्रुकेषु (*trikadruke�
 > ऋषिः—गृत्समदॆः ।
 > देवता—इंद्रः ।
 > छंदः—१. अष्टिः । २-३ अतिशक्वरी । ४. अतिशक्वर्यष्टिर्वा ।
-
-*(In the heading block the supplied text prints the sūkta number twice; for the ṛṣi's name it reads ಗೃತ್ಸಮದೆಃ, as supplied. Metre: "1. Aṣṭi; 2-3 Atiśakvarī; 4. Atiśakvarī or Aṣṭi". Number of Ṛks in the sūkta: 4.)*
 
 #### Ṛk 1
 
@@ -26988,7 +27172,7 @@ The Kannada: "This sūkta, त्रिकद्रुकेषु (*trikadruke�
 
 **प्रतिपदार्थ (Pratipadārtha)**
 
-महिषः (*mahiṣaḥ*) (the great-souled one) and तुविशुष्कः (*tuviśuṣkaḥ*) (the one of abundant strength; as supplied, the Saṃhitā has ತುವಿಶುಷ್ಮಃ) and तृपत् (*tṛpat*) (the one who desires satisfaction)—Indra; त्रिकद्रुकेषु (*trikadrukeṣu*)—on the days (ahas) of the Trikadruka; सुतं (*sutaṃ*)—pressed; यवाशिरं (*yavāśiraṃ*)—mixed with barley; सोमं (*somaṃ*)—the Soma; विष्णुना (*viṣṇunā*)—together with Viṣṇu; यथा अवशत् (*yathā avaśat*)—in the way he had wished before; आपिबत् (*āpibat*)—drank. सः (*saḥ*)—that same Soma; महां (*mahāṃ*)—the great-souled; उरु (*uru*)—the one expanded in lustre; ईं (*īṃ*)—this Indra; ममाद (*mamāda*)—satisfied. महिं (*mahiṃ*) (as supplied; the Saṃhitā has ಮಹಿ)—the great deeds such as the slaying of Vṛtra; कर्म (*karma*)—deeds; कर्तवे (*kartave*)—in order to accomplish. सत्यः (*satyaḥ*)—the one of true nature; इंदुः (*iṃduḥ*)—the flowing one; देवः (*devaḥ*)—the shining one (the supplied text ends this word with ಅವ, as printed). सः (*saḥ*)—that Soma juice; सत्यं (*satyaṃ*)—the one of true nature; देवं (*devaṃ*)—the one who desires Soma; एनं इंद्रं (*enaṃ iṃdraṃ*)—this Indra; सश्चत् (*saścat*)—joining, may it pervade his body.
+महिषः (*mahiṣaḥ*) (the great-souled one) and तुविशुष्कः (*tuviśuṣkaḥ*) (the one of abundant strength; as supplied, the Saṃhitā has ತುವಿಶುಷ್ಮಃ) and तृपत् (*tṛpat*) (the one who desires satisfaction)—Indra; त्रिकद्रुकेषु (*trikadrukeṣu*)—on the days (ahas) of the Trikadruka; सुतं (*sutaṃ*)—pressed; यवाशिरं (*yavāśiraṃ*)—mixed with barley; सोमं (*somaṃ*)—the Soma; विष्णुना (*viṣṇunā*)—together with Viṣṇu; यथा अवशत् (*yathā avaśat*)—in the way he had wished before; आपिबत् (*āpibat*)—drank. सः (*saḥ*)—that same Soma; महां (*mahāṃ*)—the great-souled; उरु (*uru*)—the one expanded in lustre; ईं (*īṃ*)—this Indra; ममाद (*mamāda*)—satisfied. महिं (*mahiṃ*) (as supplied; the Saṃhitā has ಮಹಿ)—the great deeds such as the slaying of Vṛtra; कर्म (*karma*)—deeds; कर्तवे (*kartave*)—in order to accomplish. सत्यः (*satyaḥ*)—the one of true nature; इंदुः (*iṃduḥ*)—the flowing one; देवः (*devaḥ*)—the shining one (the supplied text ends this word with ಅವ). सः (*saḥ*)—that Soma juice; सत्यं (*satyaṃ*)—the one of true nature; देवं (*devaṃ*)—the one who desires Soma; एनं इंद्रं (*enaṃ iṃdraṃ*)—this Indra; सश्चत् (*saścat*)—joining, may it pervade his body.
 
 **भावार्थ (Bhāvārtha)**
 
@@ -27018,11 +27202,11 @@ The adorable and powerful(Indra), partaking of the Soma, mixed with barley, effu
 
 *(Header: "894 Sāyaṇabhāṣyasahitā [Maṃ. 2. A. 2. Sū. 22]", as supplied.)*
 
-इंद्राविष्णू पिबतं मध्वो अस्य सोमस्य दस्रा जठरं पृणेथां (*iṃdrāviṣṇū pibataṃ madhvo asya somasya dasrā jaṭharaṃ pṛṇethāṃ*) (Ṛ. Saṃ. 6-69 7, as printed). In this Ṛk Indra and Viṣṇu are invited to drink the Soma, with the prayer that they drink this tasty Soma juice so that their bellies are filled.
+इंद्राविष्णू पिबतं मध्वो अस्य सोमस्य दस्रा जठरं पृणेथां (*iṃdrāviṣṇū pibataṃ madhvo asya somasya dasrā jaṭharaṃ pṛṇethāṃ*) (Ṛ. Saṃ. 6-69 7). In this Ṛk Indra and Viṣṇu are invited to drink the Soma, with the prayer that they drink this tasty Soma juice so that their bellies are filled.
 
 अहिं यद्वत्रमपो वव्रिवांसं हन्नृजीषिन् विष्णुना सचानः (*ahiṃ yadvatramapo vavrivāṃsaṃ hannṛjīṣin viṣṇunā sacānaḥ*) (Ṛ. Saṃ. 6-20-2). In this Ṛk it is said that Indra, together with Viṣṇu, slew Vṛtra.
 
-इंद्राविष्णू दृंहिताः शंबरस्य नव पुरो नवतिं च शृथिष्टं (*iṃdrāviṣṇū dṛṃhitāḥ śaṃbarasya nava puro navatiṃ ca śṛthiṣṭaṃ*) (Ṛ. Saṃ. 7-99-5, as printed). In this Ṛk it is said that Indra and Viṣṇu together destroyed the ninety-nine cities of the demon Śambara. Besides this, in many other matters the friendship and companionship of Indra and Viṣṇu is mentioned here and there.
+इंद्राविष्णू दृंहिताः शंबरस्य नव पुरो नवतिं च शृथिष्टं (*iṃdrāviṣṇū dṛṃhitāḥ śaṃbarasya nava puro navatiṃ ca śṛthiṣṭaṃ*) (Ṛ. Saṃ. 7-99-5). In this Ṛk it is said that Indra and Viṣṇu together destroyed the ninety-nine cities of the demon Śambara. Besides this, in many other matters the friendship and companionship of Indra and Viṣṇu is mentioned here and there.
 
 सः ईं ममाद महि कर्म कर्तवे महां उरुं (*saḥ īṃ mamāda mahi karma kartave mahāṃ uruṃ*)—पीतः स सोमो महांतं तेजसा विस्तीर्णमेनमिंद्रं महद्वत्रहननादिलक्षणं कर्म कर्तुममादयत् (*pītaḥ sa somo mahāṃtaṃ tejasā vistīrṇamenamiṃdraṃ mahadvatrahananādilakṣaṇaṃ karma kartumamādayat*). That Soma, drunk by Indra, gave great delight to Indra, of great glory and endowed with lustre and strength, so that he might perform deeds such as the slaying of Vṛtra. That is, delighted by the drinking of Soma, Indra performed great deeds such as the slaying of Vṛtra. The main purport is that in such great deeds the drinking of Soma produced great delight and encouragement in Indra.
 
@@ -27030,7 +27214,7 @@ The adorable and powerful(Indra), partaking of the Soma, mixed with barley, effu
 
 इंदुः (*iṃduḥ*)—इंदुरिंधेरुनत्तीर्वा (*iṃduriṃdherunattīrvā*) (Ni. 10-42). The Niruktakāras explain that this word may be formed either from the root इंथ (*iṃtha*) (as supplied), meaning "to blaze", or from the root उद् (*ud*) (as supplied), meaning "to flow so as to wet", and then quote the Ṛk
 
-प्र तद्वोचेयं भव्यायेंदवे हवो न य इषवान्मन्न रेजति रक्षोहा मन्म रेजति (*pra tadvoceyaṃ bhavyāyeṃdave havo na ya iṣavānmanna rejati rakṣohā manma rejati*) (Ṛ. Saṃ. 1-129-6, as printed; the comma after सं (*saṃ*) as supplied)
+प्र तद्वोचेयं भव्यायेंदवे हवो न य इषवान्मन्न रेजति रक्षोहा मन्म रेजति (*pra tadvoceyaṃ bhavyāyeṃdave havo na ya iṣavānmanna rejati rakṣohā manma rejati*) (Ṛ. Saṃ. 1-129-6; the comma after सं (*saṃ*) as supplied)
 
 ### Printed p. 895
 
@@ -27283,8 +27467,6 @@ The Kannada: "With this sūkta गणानां त्वा (*gaṇānāṃ t
 > २-४, ६-८, १०, १२-१६, १८ बृहस्पतिः ॥
 > छंदः—१-१४, १६-१८, जगती । १५, १९ त्रिष्टुप्
 
-*(Number of Ṛks in the sūkta: 19. Ṛṣi: Gṛtsamada. Deities: Ṛks 1, 5, 9, 11, 17, 19 Brahmaṇaspati; Ṛks 2-4, 6-8, 10, 12-16, 18 Bṛhaspati. Metre: Ṛks 1-14 and 16-18 Jagatī; Ṛks 15 and 19 Triṣṭup. The Varga numbers are printed as 29, 30, 31, 32.)*
-
 #### Ṛk 1
 
 *(In the supplied text the Saṃhitā and Pada, and the label of the bhāṣya, were run together with a duplicate of both inside an HTML title attribute; the duplicate was left out, the Saṃhitā was joined into the two lines of the reference, and the Pada was set on its own lines. In the Saṃhitā the first words गणानां त्वा (*gaṇānāṃ tvā*) are printed in Kannada script and the rest in Devanagari, as supplied. In the first Pada line the supplied text had Telugu vowel and anusvara signs in the word *gaṇānāṃ*, which were written as the same signs in Kannada script. The Devanagari-script Saṃhitā and Pada words of the supplied text were converted letter for letter into Kannada script in kn.md. The Saṃhitā ends *sārdasaṃ* against the Pada and bhāṣya *sadanam*; left as supplied, no correction made. [Updated Nov 5 2026: the verse lines of this block were afterwards read from the picture embedded in the supplied file and now follow it; slips mentioned here that concern those verse lines no longer apply.])*
@@ -27325,8 +27507,6 @@ The Kannada: "With this sūkta गणानां त्वा (*gaṇānāṃ t
 
 ### Printed p. 904
 
-*(Header: "904 Sāyaṇabhāṣyasahitā [Maṃ. 2. A. 3 Sū. 25]", as supplied; the sūkta number 25 is printed in the header while the sūkta is the twenty-third.)*
-
 **Sāyaṇa-bhāṣya (continued)**
 
 > स्वामिनं त्वा त्वां हवामहे । अस्मिन्कर्मण्याह्वयामः । किंच नोऽस्माकं स्तुतीति
@@ -27351,13 +27531,11 @@ We invoke you, Brahmanaspati, chief leader of the(heavenly) bands: a sage of sag
 
 *(The Kannada heading of this section is विशेषविवरगळु (*viśeṣavivaragaḷu*), "special details", as supplied.)*
 
-There are in all 19 Ṛks in this sūkta. Among them the deity Brahmaṇaspati is praised in Ṛks 1, 5, 9, 11, 13 and 19 (as printed here; the heading block on p. 903 prints 17 in place of 13), and the deity Bṛhaspati in the remaining Ṛks. It is necessary to examine closely who these deities are and what their nature is. The great sage Yāska (the supplied text prints ಯಾಸ್ಯ) says in his Nirukta (Ni. 10-14) about Brahmaṇaspati as follows—
+There are in all 19 Ṛks in this sūkta. Among them the deity Brahmaṇaspati is praised in Ṛks 1, 5, 9, 11, 13 and 19 (the heading block on p. 903 prints 17 in place of 13), and the deity Bṛhaspati in the remaining Ṛks. It is necessary to examine closely who these deities are and what their nature is. The great sage Yāska (the supplied text prints ಯಾಸ್ಯ) says in his Nirukta (Ni. 10-14) about Brahmaṇaspati as follows—
 
 ब्रह्मणस्पतिः । ब्रह्मणस्पतिर्ब्रह्मणः पाता ना पालयिता वा । (*brahmaṇaspatiḥ | brahmaṇaspatirbrahmaṇaḥ pātā nā pālayitā vā |*) (as supplied: पाता ना पालयिता (*pātā nā pālayitā*) with ನಾ, not corrected).
 
 Here, since the word brahma has the meanings food, wealth and hymn of praise (Ni. 3-9), ब्रह्मणः पाता (*brahmaṇaḥ pātā*) means अन्नस्यपाता (*annasyapātā*)—lord or overseer of food (provisions). How Brahmaṇaspati is the overseer of food, Yāska—
-
-*(The page ends here; the passage continues on p. 905.)*
 
 ### Printed p. 905
 
@@ -27413,8 +27591,6 @@ In these and other Ṛks there is a description of Bṛhaspati as the ṛtvij ca
 
 ### Printed p. 907
 
-*(Header: "[Aṣṭaka 2, Adhyāya 6, Varga 29] Ṛgveda-saṃhitā 907"; the supplied text prints ಮುಗ್ವೇದಸಂಹಿತಾ with ಮು for ಋ, a misprint or OCR slip, not corrected.)*
-
 (he is) praised there also. The word Bṛhaspati is recited about 120 times in the Ṛgveda. On many occasions the deities Bṛhaspati and Brahmaṇaspati are praised interchangeably in one and the same mantra. Even so, Bṛhaspati is one deity and Brahmaṇaspati another.
 
 Some Western scholars, and some among modern scholars too, have expressed the opinion that because Bṛhaspati and Brahmaṇaspati are praised interchangeably in Ṛ. Saṃ. sūkta 2-23, both are one and the same deity. But the ancient Veda commentators, Yāska, Śaunaka, Sāyaṇa and others, have said clearly that Bṛhaspati is one and Brahmaṇaspati another. Of the 19 Ṛks of the sūkta Ṛ. Saṃ. 2-23 mentioned above, only 6 Ṛks, namely 1, 5, 9, 11, 17, 19, praise Bṛhaspati. The remaining 13 Ṛks are addressed to Brahmaṇaspati. Yāska too has given different etymological explanations for the word Bṛhaspati and the word Brahmaṇaspati. Therefore Bṛhaspati is one and Brahmaṇaspati another.
@@ -27424,8 +27600,6 @@ Bṛhaspati has a distinctiveness quite different from the other deities. While 
 अत्रेतिहासमाचक्षते । देवापिश्चार्ष्टिषेणः शंतनुश्च कौरवा भ्रातरा बभूवतुः। स शंतनुः कनीयानभिषेजचयांचक्रे । देवापिस्तपः प्रतिपेदे । ततः शंतनो राज्ञे द्वादश वर्षाणि देवो न ववर्ष । तमूचुब्राह्मणा अधर्मस्त्वया चरितो ज्येष्ठं भ्रातरमंतरित्याभिषेचितं तस्मात्ते देवो न वर्षतीति । स शंतनुर्देवापिं शिशिक्ष राज्येन । तमुवाच देवापिः पुरोहितस्तेऽसानि याजयानि च त्वेति ॥ (*atretihāsamācakṣate | devāpiścārṣṭiṣeṇaḥ śaṃtanuśca kauravā bhrātarā babhūvatuḥ| sa śaṃtanuḥ kanīyānabhiṣejacayāṃcakre | devāpistapaḥ pratipede | tataḥ śaṃtano rājñe dvādaśa varṣāṇi devo na vavarṣa | tamūcubrāhmaṇā adharmastvayā carito jyeṣṭhaṃ bhrātaramaṃtarityābhiṣecitaṃ tasmātte devo na varṣatīti | sa śaṃtanurdevāpiṃ śiśikṣa rājyena | tamuvāca devāpiḥ purohitaste 'sāni yājayāni ca tveti ‖*) (Ni. 2-10)
 
 Long ago, in the Kuru family, a king named Ṛṣṭiṣeṇa had two sons, Devāpi and Śantanu. Of them Devāpi was the elder, Śantanu the younger. After their father Ṛṣṭiṣeṇa died, his elder son Devāpi wished to become king. But his younger brother Śantanu, giving him no opportunity for that, desired to be lord of the kingdom himself, drove out his elder brother Devāpi and began to rule the kingdom himself. The elder brother Devāpi, in distress, went to the forest and passed his time performing austerities. While matters stood so, in his country for 12 years it did not rain
-
-*(The page ends here; the passage continues on p. 908.)*
 
 ### Printed p. 908
 
@@ -27491,8 +27665,6 @@ A word or two must be said about the application (viniyoga) of this Ṛk. Becaus
 
 ### Printed p. 913
 
-*(Header: "[A. 2 A. 6. V. 29] Ṛgveda-saṃhitā 913" [the text prints "Mugveda" for Ṛgveda, as supplied].)*
-
 उपमश्रवस्तमं (*upamaśravastamaṃ*)—उपमीयतेऽनयेत्युपमा । सर्वेषामन्नानामुपमानं श्रवोऽन्नं यस्य स तथोक्तः । अतिशयेनोपमश्रवा उपमश्रवस्तमः । (*upamīyate 'nayetyupamā | sarveṣāmannānāmupamānaṃ śravo 'nnaṃ yasya sa tathoktaḥ | atiśayenopamaśravā upamaśravastamaḥ |*) The word śravaḥ is read among the names of food (Ni. 3-9). The literal sense: one who has food of which no comparison can be given, that is, which is without limit, which cannot be stated as "so much", which is exceedingly abundant and of many kinds; that is, the lord of abundant and manifold food and other nourishment.
 
 ज्येष्ठराजं (*jyeṣṭharājaṃ*)—ज्येष्ठाः प्रशस्यतमाः । तेषां मध्ये राजंतं । (*jyeṣṭhāḥ praśasyatamāḥ | teṣāṃ madhye rājaṃtaṃ |*) One who shines exceedingly in the midst of the most excellent; that is, the meaning is: the most excellent even among the excellent.
@@ -27504,8 +27676,6 @@ A word or two must be said about the application (viniyoga) of this Ṛk. Becaus
 मेधावी कविः क्रांतदर्शनो भवति कवतेर्वा । (*medhāvī kaviḥ krāṃtadarśano bhavati kavatervā |*) (the text prints "Si. 12-13" [sic], presumably for Nirukta 12-13) is how the Nirukta author has given the derivation of the word kavi: the word kavi, formed from the root kram, may mean one who has far-seeing vision; or, formed from the root kam, it may mean a praiser, a reciter of praise; this is the view of the Nirukta author. What is the nature of the kavi? What is his power? It is necessary to know for what nature and power the word kavi is used in the Ṛk-saṃhitā.
 
 It can be said that the word kavi is used to convey the same quality as the words ṛṣi, sumedha, dhīra and rebha show. The one who has the extraordinary, supernatural power to know all the affairs of past, future and present times is the dhīra; he is the ṛṣi, he is the kavi; and one who has this power is fit for the creation of poetry in the form of hymns. Therefore the praiser also has the names kavi, rebha and so on. In secular literature and in the treatises on poetics too, the words kavi and kāvya have a name indicating this same kind of extraordinary power...
-
-*(The page ends here; the last line is cut off in the supplied text and continues on the next page. A running title "[58] Vol. 14." with a stray repeated line appears at the foot: printer's signature.)*
 
 ### Printed p. 914
 
@@ -27547,11 +27717,7 @@ In the present Ṛk the word kavi is an epithet that shows the extraordinary qua
 
 ### Printed p. 916
 
-*(Header: "916 Sāyaṇa-bhāṣya-sahitā । Maṃ. 2. A. 3. Sū. 23", as supplied; the supplied text prints "ಸಾಯುಧಭಾಷ್ಯಸಹಿತಾ" with a slip in the word Sāyaṇa.)*
-
 **॥ पदपाठः ॥**
-
-*(The Ṛk number is not printed after the Pada in the supplied text. The Saṃhitā and Pada have ಅಸುರ್ಯ, the bhāṣya ಅಸುರ್ಯ and the Pratipadārtha ಆಸುರ; the Pada has ಯಜ್ಞಿಯು where the Saṃhitā has ಯಜ್ಞಿಯಂ; the verse in the Special Topics has ವ್ಯೂಣೋತಿ where the prose has ವ್ಯೂರ್ಣೋತಿ; the bhāṣya has ಆಪಿ, ಯಜ್ಜಿಯಂ, ಜನಯಿತ್ಯೈವ and ಬ್ರಹಣ್ವದ್ರಿಷ್ಯತಿ as supplied; all left as they stand.)*
 
 > देवाः । चित् । ते । असुर्य । प्रचेतसः । बृहस्पते । यज्ञियु । भागं । आनशुः ।
 > उस्राः इव । सूर्यः । ज्योतिषा । महः । विश्वेषां । इत् । जनिता । ब्रह्मणां । असि॥
@@ -27656,7 +27822,7 @@ Having repelled revilers, and(dispersed) the darkness, you stand, Brihaspati, on
 
 यो गोत्रभिद्दप्रभद्यो हरिष्याः स इंद्र चित्रा अभि तृंधि वाजान् (*yo gotrabhiddaprabhadyo hariṣyāḥ sa iṃdra citrā abhi tṛṃdhi vājān*) (Ṛ. Saṃ. 6-17-2)
 
-गोत्रभिदं गोविदं वज्रबाहुं जयंतमज्ज प्रमृणंतमोजसा (*gotrabhidaṃ govidaṃ vajrabāhuṃ jayaṃtamajja pramṛṇaṃtamojasā*) (Ṛ. Saṃ. 18-103-6, as printed)
+गोत्रभिदं गोविदं वज्रबाहुं जयंतमज्ज प्रमृणंतमोजसा (*gotrabhidaṃ govidaṃ vajrabāhuṃ jayaṃtamajja pramṛṇaṃtamojasā*) (Ṛ. Saṃ. 18-103-6)
 
 In these Ṛks the word गोत्रभित् (*gotrabhit*) is used as an epithet of Indra in the sense "he who cleaves the cloud (with the thunderbolt)".
 
@@ -27725,8 +27891,6 @@ In these Ṛks the words aṃhaḥ, aṃhatiḥ and aṃhuḥ are used, respecti
 *brahmadviṣaḥ*—ब्राह्मणानां मंत्राणां वा द्वेष्टुः (*brāhmaṇānāṃ maṃtrāṇāṃ vā dveṣṭuḥ*): of him who hates Brahmins or mantras is the meaning. The word brahma is used in the sense of food and also in the sense of mantra.
 
 ### Printed p. 922
-
-*(Header: "922 Sāyaṇa-bhāṣya-sahitā [Maṃ. 2. A. 3. Sū. 25]", as supplied; the Sūkta number is printed 25 against 23 elsewhere.)*
 
 In this Ṛk the many kinds of greatness of Bṛhaspati are described. Bṛhaspati instructs the people well, makes them perform good works such as sacrifices, and makes them walk in the good way. He protects the people from calamity, that is, from troubles. No sin or poverty comes to the sacrificer who offers the oblation to Bṛhaspati in sacrifices and the like. He punishes those who hate the mantras, that is, the asuras or wicked people. He destroys the bad quality called wrath, or spoils the minds of enemies. The sage describes in this Ṛk that to be endowed with qualities of this kind is Bṛhaspati's greatness. *(Supplied slip: "ಶವಿಸ್ಸನ್ನು" for हविस्सन्नु (*havissannu*) "oblation"; "ದುರ್ಗಣ" for "durguṇa" as supplied.)*
 
@@ -27836,8 +28000,6 @@ deceit against us.
 
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
-*(The supplied text prints the heading as "ವಿಶೇಷವಿವರಗಳು" (viśeṣavivaragaḷu), unmarked and run on directly after the English; the Kannada file gives the standard label.)*
-
 पथिकृत् (*pathikṛt*)—सन्मार्गश्च भविसि (*sanmārgaśca bhavisi*) [sic, as supplied]. One who makes people walk in the good way, a guide of the good way.
 
 व्रताय (*vratāya*)—त्वत्संबंधिने यज्ञाय (*tvatsaṃbaṃdhine yajñāya*): the sacrifice performed with thee in view is the meaning. There is an etymology: व्रतमिति कर्मनाम वृणोतीति सतः (*vratamiti karmanāma vṛṇotīti sataḥ*) (Ni. 2-13). That is, the word व्रत (*vrata*) has the meaning "work", because this word is formed from the root वृञ् वरणे (*vṛñ varaṇe*) and gives the sense "covers". Because work, good or bad, always covers (clings to) the doer, व्रत (*vrata*) is called work. Or: अन्नमपि व्रतमुच्यते यदा वृणोति शरीरं (*annamapi vratamucyate yadā vṛṇoti śarīraṃ*). Food too is called व्रत (*vrata*), because food pervades the body; that is, food enters the blood, spreads through the whole body and produces nourishment. Therefore the word व्रत (*vrata*) also means food. And: इदमपीतरत् व्रतमेतस्मादेव निवृत्ति कर्म वारयतीति सतः (*idamapītarat vratametasmādeva nivṛtti karma vārayatīti sataḥ*). Besides the ordinary meaning "work", the word व्रत (*vrata*) also means "work of abstention", because in this sense it is formed from the root वारयति (*vārayati*), meaning "restrain, hold back", and holds the mind back from bad pursuits, that is, from infatuation with women and the like. Thus Yāska has given three kinds of explanation for the word व्रत (*vrata*).
@@ -27942,8 +28104,6 @@ he has given, for the word अरातयः (*arātayaḥ*) occurring in it, t
 
 ### Printed p. 929
 
-*(Header: Ṛgveda-saṃhitā, page 929; the start of the supplied header is garbled.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 अवस्पर्तः (*avaspartaḥ*)—one who protects from troubles. बृहस्पते (*bṛhaspate*)—O Bṛhaspati. तनूनां (*tanūnāṃ*)—of our bodies, or of our sons. त्रातारं (*trātāraṃ*)—protector. अधिवक्तारं (*adhivaktāraṃ*)—one who, out of affection, speaks to us encouraging words. अस्मयुं (*asmayuṃ*)—one who, because we offer oblations, desires us; (the supplied text then has अद (*ada*), apparently for आद (*āda*) "being"; not corrected). त्वा (*tvā*)—you. हवामहे (*havāmahe*)—we call. देवनिदः (*devanidaḥ*)—the asuras who revile (the supplied text reads "ದೇಹ", apparently for "ದೇವ", gods; not corrected). निबर्हय (*nibarhaya*)—destroy. दुरेवाः (*durevāḥ*)—enemies of evil mind. उत्तरं (*uttaraṃ*)—excellent. सुम्मं (*summaṃ*)—happiness. मा उन्नशन् (*mā unnaśan*)—may they not attain.
@@ -27967,8 +28127,6 @@ Brihaspati, defender(from calamity), we invoke you, the protector of our persons
 आस्मयुं (*āsmayuṃ*) (as supplied)—हविष्पदानस्मान् कामयमानं त्वां (*haviṣpadānasmān kāmayamānaṃ tvāṃ*). You, who with a kindly mind desire us who offer oblations.
 
 ### Printed p. 930
-
-*(Header: Sāyaṇa-bhāṣya-sahitā, Maṃ. 2, A. 3, Sū. 23, page 930, as supplied.)*
 
 दुरेवाः (*durevāḥ*)—दुष्टगमना दुर्बुद्धयः शत्रवः (*duṣṭagamanā durbuddhayaḥ śatravaḥ*). Those who proceed along an evil path, those of evil mind; that is, the meaning is enemies.
 
@@ -28012,8 +28170,6 @@ Brihaspati, defender(from calamity), we invoke you, the protector of our persons
 
 ### Printed p. 931
 
-*(Header: Ṛgveda-saṃhitā, page 931, as supplied.)*
-
 (continued from the previous page: गळन्नु (*gaḷannu*), the accusative plural ending of "wealths".) मनुष्या (*manuṣyā*)—from men who are givers. आ ददीमहि (*ā dadīmahi*)—we receive. याः अरातयः (*yāḥ arātayaḥ*)—which enemies. दूरे (*dūre*)—being in a far-off place, (and). याः (*yāḥ*)—which enemies. तळितः (*taḷitaḥ*)—being near. नः (*naḥ*)—us. अभि संति (*abhi saṃti*)—defeat and harm. अनप्नसः (*anapnasaḥ*)—actionless. ताः (*tāḥ*)—those enemies. जंभय (*jaṃbhaya*)—destroy.
 
 **भावार्थ (Bhāvārtha)**
@@ -28045,8 +28201,6 @@ Through you, Brahmanaspati,(our) benefactor, may we obtain desirable wealth from
 > *mahi ‖ 10 ‖*
 
 ### Printed p. 932
-
-*(Header: Sāyaṇa-bhāṣya-sahitā, Maṃ. 2, A. 3, Sū. 23, page 932, as supplied.)*
 
 *(The label before the Pada of Ṛk 10 is garbled in the supplied text (ಬರಹ); given as the standard label. The Pada reads उत्कतमं (*utkatamaṃ*) where the Saṃhitā has उत्तमं (*uttamaṃ*), अभिदिप्पुः (*abhidippuḥ*) where the Saṃhitā has अभिदिप्सु (*abhidipsu*), and शारिषीमहि (*śāriṣīmahi*) where the Saṃhitā (printed on the previous page) has a different first letter; all as supplied, not corrected.)*
 
@@ -28081,8 +28235,6 @@ Through you, Brihaspati,(who are) the fulfiller of our desires, pure, and associ
 
 ### Printed p. 933
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 31] Ṛgveda-saṃhitā, page 933, as supplied.)*
-
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
 वयः (*vayaḥ*)—since the word वय (*vaya*) is read among the names of food (नि. ३-९ (*ni. 3-9*): Ni. 3-9), वयः (*vayaḥ*) means food in the form of oblation, that is, an oblation fit to be offered to the gods.
@@ -28112,8 +28264,6 @@ and says that here, from the context, the word denotes a cloud: प्रकर�
 > *asi satya ṛṇayā brahmaṇaspata ugrasya ciddamitā vīḷuharṣiṇaḥ‖*
 
 ### Printed p. 934
-
-*(Header: Sāyaṇa-bhāṣya-sahitā, Maṃ. 2, A. 3, Sū. 23, page 934, as supplied.)*
 
 *(The label before the Pada is garbled (सदहारु (*sadahāru*)); given as the standard label. The Pada reads अननुदः (*ananudaḥ*) for the Saṃhitā's अनानुदो (*anānudo*), ससहिः (*sasahiḥ*) for सासहिः (*sāsahiḥ*), वमिता (*vamitā*) for दमिता (*damitā*); all as supplied, not corrected. Likewise the labels before the Pratipadārtha (प्रतिवादि (*prativādi*)) and the Bhāvārtha (बसवण्ण (*basavaṇṇa*)) were garbled and are given as the standard labels. The supplied bhāṣya has बग्निर्गंता (*bagnirgaṃtā*) and a grammar-note numeral run of "Pā-" with a space; as supplied.)*
 
@@ -28148,8 +28298,6 @@ O Brahmaṇaspati, you who are the unrivalled giver, the rainer of desires, who 
 
 ### Printed p. 935
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 31] Ṛgveda-saṃhitā, page 935, as supplied.)*
-
 **Printed English translation**
 
 You, Brahmanaspati, who have no requiter(of your bounty), who are the showerer(of benefits), the repairer to combat, the consnmer [sic] of foes, the victor in battles, you are true, the discharger of debts, the humiliator of the fierce and of the exulting.
@@ -28177,8 +28325,6 @@ You, Brahmanaspati, who have no requiter(of your bounty), who are the showerer(o
 > *bṛhaspate mā praṇaktasya no vadho ni karma manyuṃ durevasya śardhataḥ ‖ 12 ‖*
 
 ### Printed p. 936
-
-*(Header: Sāyaṇa-bhāṣya-sahitā, Maṃ. 2, A. 3, Sū. 23, page 936, as supplied.)*
 
 *(The Saṃhitā block was split by the page break in the supplied text; the two halves are joined above, no letter changed. The label before the Pada is garbled in the supplied text (ಪದಹಾರಃ) and is given as the standard label. The Pada reads ದುಃಏವಸ್ಯ for the Saṃhitā's ದುರೇವಸ್ಯ, as supplied, not corrected.)*
 
@@ -28211,8 +28357,6 @@ O Bṛhaspati, the enemy who with a godless mind of demonic nature harms us, who
 
 ### Printed p. 937
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 31] Ṛgveda-saṃhitā, page 937, as supplied; the bhāvārtha above runs over from p. 936.)*
-
 **Printed English translation**
 
 Let not, Brihaspati, the murderous(weapon) of that man reach us, who, with unrighteous mind, seeks to harm us: who, fierce and arrogant, designs to kill(your) worshippers: may we baffle the wrath of the strong evildoer.
@@ -28244,8 +28388,6 @@ Let not, Brihaspati, the murderous(weapon) of that man reach us, who, with unrig
 
 ### Printed p. 938
 
-*(Header: [Maṃ. 2 A. 3 Sū. 25] Sāyaṇabhāṣyasahitā, page 938, as supplied; the Ṛg-veda-saṃhitā header of this volume otherwise reads Sūkta 23.)*
-
 **॥ सायणभाष्यम् ॥**
 
 > स बृहस्पतिर्भरेषु संग्रामेषु हव्यो योद्धृभिः स्वरक्षणार्थमाह्वातव्यो
@@ -28274,8 +28416,6 @@ Brihaspati is to be invoked in battles: he is to be approached with reverence: h
 भरेषु (*bhareṣu*), वाजेषु (*vājeṣu*)—Since these words are read among the names of battle (Ni. 3-9), the meaning is "in battles".
 
 ### Printed p. 939
-
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 31] Ṛgveda-saṃhitā, page 939, as supplied.)*
 
 धनंधनं (*dhanaṃdhanaṃ*)—Because the word धन (*dhana*) is used twice here, the sense is excessive, exceeding, very great wealth. Or, since the word is used in connection with the plural वाजेषु (*vājeṣu*), the sense is: he who gives us abundant wealth in every battle.
 
@@ -28348,8 +28488,6 @@ Consume with your brightest(weapon) the Rakshasas, who have held your witnessed 
 
 ### Printed p. 941
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 31] Ṛgveda-saṃhitā, page 941, as supplied.)*
-
 **॥ सायणभाष्यम् ॥**
 
 > बार्हस्पत्ये पशावेषा हविषोऽनुवाक्या । प्रदानानामिति खंडे सूत्रितं । बृह-
@@ -28407,8 +28545,6 @@ In the first it is used of Agni, in the second of Bṛhaspati.
 
 ### Printed p. 943
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 31] Ṛgveda-saṃhitā, page 943, as supplied.)*
-
 The splendour of Brahman (ब्रह्मवर्चस्सु (*brahmavarcassu*)) is a certain excellent radiance in the man who, having reflected well on the nature of Brahman and understood it, also manifests it in practice. Again, it is the radiance in the man who makes the study of the Veda a rule, understands well the meaning of the Vedic mantras, performs sacrifices and the like according to rule, and, having reflected from experience that all things in the universe are of the nature of the Supreme Brahman and that nothing exists apart from Brahman, behaves with equal regard to all, free of every kind of doubt, and is always cheerful in peace and contentment. Such splendour of Brahman is found in sages, ascetics and great men. Only those who, without special attachment to worldly affairs, are engaged in Vedic rites and in the pursuit of knowledge of the truth are fortunate enough to obtain it. The sage prays to Bṛhaspati to grant such splendour of Brahman. Such a prayer is not especially common in the Ṛgveda, but in the Yajurveda, in praising Agni and the other deities, the prayer to grant the splendour of Brahman is found frequently.
 
 जनेषु द्युमत् क्रतुमत् विभाति—ब्राह्मणेषु दीप्तियुक्तं ज्ञानोपेतं यद्ब्रह्मवर्चसं विभाति । (*janeṣu dyumat kratumat vibhāti—brāhmaṇeṣu dīptiyuktaṃ jñānopetaṃ yadbrahmavarcasaṃ vibhāti |*) This sentence and the following यद्दीदयच्छवसा (*yaddīdayacchavasā*) also connect, like the previous one, with the last sentence. The splendour of Brahman that shines brightly among Brahmins and is endowed with knowledge: grant that splendour. This sentence too describes the nature of the splendour of Brahman. It is ordinarily found in Brahmins alone; since it is joined with knowledge of Brahman, one who shines with it may be called all-knowing.
@@ -28436,8 +28572,6 @@ The explanation of this Ṛk, given in the Aitareya-brāhmaṇa at the conclusio
 तदस्मासु द्रविणं धेहि चित्रमिति चित्रमिव वै ब्रह्मवर्चसं । (*tadasmāsu draviṇaṃ dhehi citramiti citramiva vai brahmavarcasaṃ |*) The word चित्र (*citra*) in the fourth pāda, as an epithet of the splendour of Brahman, indicates that the splendour of Brahman arising from the Veda and from the practice enjoined by the śāstras is most wonderful.
 
 ### Printed p. 945
-
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 32] Ṛgveda-saṃhitā, page 945, as supplied.)*
 
 ब्रह्मवर्चसी ब्रह्मयशसी भवति यत्रैवं विद्वानेतया परिदधाति तस्मादेवं विद्वानेतया परिदध्यात् ॥ (*brahmavarcasī brahmayaśasī bhavati yatraivaṃ vidvānetayā paridadhāti tasmādevaṃ vidvānetayā paridadhyāt ‖*) (इ. ब्रा. (*i. brā.*) 17-5, as supplied.) By reciting this Ṛk the man obtains the splendour of Brahman and fame. Therefore the man who desires the splendour of Brahman and renown should recite this Ṛk.
 
@@ -28512,8 +28646,6 @@ Deliver us not to the thieves, the enemies delighting in violence, who seize eve
 
 ### Printed p. 947
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 32] Ṛgveda-saṃhitā, page 947, as supplied; the running title is misprinted in the supplied text.)*
-
 **विशेषविषयगळु (Viśeṣaviṣayagaḷu)**
 
 In this Ṛk Bṛhaspati is prayed not to put us, who praise him, under the control of thieves; and it is described what wicked-natured people those thieves are.
@@ -28577,8 +28709,6 @@ That is, this mantra (the mantra of the Sāmaveda, or the Sāman) is equal to th
 
 ### Printed p. 949
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 32] Ṛgveda-saṃhitā, page 949, as supplied.)*
-
 **प्रतिपदार्थ (Pratipadārtha)**
 
 ब्रह्मणस्पते (*brahmaṇaspate*)—O Brahmaṇaspati. त्वा (*tvā*)—you. त्वष्टा (*tvaṣṭā*)—Prajāpati. विश्वेभ्यः (*viśvebhyaḥ*)—than all. भुवनेभ्यः (*bhuvanebhyaḥ*)—worlds. परि (*pari*)—as superior. अजनत् हि (*ajanat hi*)—has he not created. साम्नःसाम्नः (*sāmnaḥsāmnaḥ*)—for every hymn in the form of Sāman. कविः (*kaviḥ*)—(you yourself) are the maker and speaker. सः ब्रह्मणस्पतिः (*saḥ brahmaṇaspatiḥ*)—that same Brahmaṇaspati. महः (*mahaḥ*)—of the great. ऋतस्य (*ṛtasya*)—sacrifice. धर्तरि (*dhartari*)—in regard to the sacrificer who is its upholder (gratitude). ऋणचित् (*ṛṇacit*)—has kept the feeling of doing a favour (and moreover). ऋणयाः (*ṛṇayāḥ*)—he is the destroyer of the debt in the form of sin. द्रुहः (*druhaḥ*)—of the treacherous Asura. हंता (*haṃtā*)—he is also the destroyer.
@@ -28599,11 +28729,9 @@ Twashtri engendered you(chief) amongst all beings,(whence) you are the reciter o
 
 ### Printed p. 950
 
-*(Header: Sāyaṇabhāṣyasahitā, Maṃ. 2, A. 3, Sū. 23, page 950, as supplied.)*
-
 **Special Topics** *(continued from p. 949; Ṛk 17)*
 
-साम्नः साम्नः कविः (*sāmnaḥ sāmnaḥ kaviḥ*)—Sāyaṇa: "Therefore you are the *kavi* of every Sāman. The root *ku* denotes sound; the suffix *i* is added by the rule 'ac iri' (as printed); so *kavi* means one who utters, the maker." Accordingly you are the utterer of all the Sāma-mantras and also their composer. The commentator thus says that the word कवि (*kavi*) is formed from the root कु (*ku*) and that कवि (*kavi*) therefore means one who utters a mantra.
+साम्नः साम्नः कविः (*sāmnaḥ sāmnaḥ kaviḥ*)—Sāyaṇa: "Therefore you are the *kavi* of every Sāman. The root *ku* denotes sound; the suffix *i* is added by the rule 'ac iri'; so *kavi* means one who utters, the maker." Accordingly you are the utterer of all the Sāma-mantras and also their composer. The commentator thus says that the word कवि (*kavi*) is formed from the root कु (*ku*) and that कवि (*kavi*) therefore means one who utters a mantra.
 
 सः ब्रह्मणस्पतिः महः ऋतस्य धर्तरि ऋणचित् (*saḥ brahmaṇaspatiḥ mahaḥ ṛtasya dhartari ṛṇacit*)—Sāyaṇa: "That Brahmaṇaspati gathers, as it were, a debt owed to the worshipper who is the upholder of the great sacrifice; hence *ṛṇacit*." That Brahmaṇaspati is grateful (mindful of a benefit received) towards the sacrificer who is performing the great sacrifice. The sacrificer's sacrifice and praise directed to Brahmaṇaspati make Brahmaṇaspati his debtor, that is, one who feels he must return a favour for a favour. The sacrificer regards praising Brahmaṇaspati itself as a debt, and to discharge that debt Brahmaṇaspati gives the sacrificer wealth and the like. This is the purport.
 
@@ -28632,8 +28760,6 @@ Twashtri engendered you(chief) amongst all beings,(whence) you are the reciter o
 
 ### Printed p. 951
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 32] Ṛgveda-saṃhitā, page 951, as supplied.)*
-
 **॥ सायणभाष्यम् ॥**
 
 > अंगिर आंगिरस हे बृहस्पते गवामावारको बलेनाधिष्ठितः पर्वतस्तव श्रिय
@@ -28661,8 +28787,6 @@ When Brihaspati, descendant of Angiras, for your glory, Parvata had concealed th
 अंगिर: (*aṃgira:*)—Since Bṛhaspati is well known as born in the line of Aṅgiras, he is addressed here by the very word अंगिरः (*aṃgiraḥ*).
 
 ### Printed p. 952
-
-*(Header: Sāyaṇabhāṣyasahitā, Maṃ. 2, A. 3, Sū. 25 as supplied (the sūkta in hand is 23); page 952.)*
 
 गोत्रं (*gotraṃ*)—Sāyaṇa: "the herd of cows." The herd of cows. Although the word गोत्र (*gotra*) also means a cloud, here only a herd of cows is meant. Here गवां गोत्रं (*gavāṃ gotraṃ*) is a doubled expression (the same idea twice); such doubled usage is found in many places in the Ṛgveda.
 
@@ -28709,8 +28833,6 @@ When Brihaspati, descendant of Angiras, for your glory, Parvata had concealed th
 
 ### Printed p. 953
 
-*(Header: [Aṣṭaka 2, Adhyāya 6, Varga 32] Ṛgveda-saṃhitā, page 953, as supplied.)*
-
 **भावार्थ (Bhāvārtha)**
 
 O Brahmaṇaspati, you who are the regulator of this world, understand and accept this hymn addressed to you. Please also our offspring in the form of sons, grandsons and so on. All the protections given by the gods who are like you are altogether auspicious. Therefore, at this sacrifice, we, accompanied by excellent sons, grandsons and so on, shall recite abundant praise.
@@ -28728,8 +28850,6 @@ In this last Ṛk, which forms the conclusion of the sūkta, Brahmaṇaspati is 
 सूक्तस्य बोधि तनयं च जिन्व (*sūktasya bodhi tanayaṃ ca jinva*)—अस्मदीयमिदं सूक्तं बुध्यस्व पुत्रपौत्रादिलक्षणसंतानं प्रीणय (*asmadīyamidaṃ sūktaṃ budhyasva putrapautrādilakṣaṇasaṃtānaṃ prīṇaya*) । "Know this hymn of ours; please the offspring in the form of sons, grandsons and so on." The meaning is: "Know, that is, listen with regard, to this hymn in the form of praise which we recite for your favour; and having so listened and been satisfied by it, please all our kinsfolk, beginning with our sons and grandsons." Since the word तनय (*tanaya*) is read among the names of offspring (Ni. 3-2), तनयं (*tanayaṃ*) means the progeny of sons, grandsons and so on. As this word is formed from the root तनु विस्तारे (*tanu vistāre*) ("tanu, to extend"), and because it extends, that is, increases, the family, the etymological sense of तनय (*tanaya*) may be given as progeny beginning with sons.
 
 ### Printed p. 954
-
-*(Header: 954 Sāyaṇabhāṣyasahitā, Maṃ. 2, A. 3, Sū. [garbled in the supplied header]; page 954. The sūkta in hand is 23.)*
 
 विश्वं तद्भद्रं यत् अवंति देवाः (*viśvaṃ tadbhadraṃ yat avaṃti devāḥ*)—भवादृशा देवा यदवंति रक्षंति तत्तादृशं विश्वं सर्वं भद्रं कल्याणं भवति (*bhavādṛśā devā yadavaṃti rakṣaṃti tattādṛśaṃ viśvaṃ sarvaṃ bhadraṃ kalyāṇaṃ bhavati*) । "O Brahmaṇaspati, whatever you, and the other gods who like you are gracious towards us, protect, all of it turns out auspicious." That is, every rite protected by the gods reaches its completion auspiciously: such is the meaning.
 

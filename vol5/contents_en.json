@@ -1,0 +1,670 @@
+[
+ {
+  "src": 261,
+  "en": "47. The forty-seventh sūkta, beginning ⟦ಆಯಂ ವಾಂ ಮಧುಮತ್ತಮಃ⟧",
+  "note": "The Kannada opening word reads ⟦ಆಯಂ⟧; this looks like a misprint, since the verse normally begins with ayaṃ."
+ },
+ {
+  "src": 262,
+  "en": "The application (viniyoga) of the sūkta"
+ },
+ {
+  "src": 263,
+  "en": "The ṛṣis, deities and metres"
+ },
+ {
+  "src": 264,
+  "en": "The form of the chariot of the Aśvin deities, etc."
+ },
+ {
+  "src": 266,
+  "en": "48. The forty-eighth sūkta, beginning ⟦ಸಹ ವಾಮೇನ⟧"
+ },
+ {
+  "src": 267,
+  "en": "The application of the sūkta, and the ṛṣis, deities and metres"
+ },
+ {
+  "src": 268,
+  "en": "The nature of the deity Uṣas; the meaning and derivation of the word Uṣas, etc."
+ },
+ {
+  "src": 269,
+  "en": "Explanation of the meanings of words such as ⟦ಸೂನರೀ⟧, ⟦ಪ್ರಭುಂಜತೀ⟧ and ⟦ಜರಯಂತೀ⟧"
+ },
+ {
+  "src": 270,
+  "en": "Explanation of the meaning of the word ⟦ಓದತೀ⟧, etc."
+ },
+ {
+  "src": 271,
+  "en": "Explanation of the words ⟦ಭಾನು⟧ and ⟦ದಿವಿಷ್ಟಿಸು⟧"
+ },
+ {
+  "src": 272,
+  "en": "Explanation of the word ⟦ವಿಶ್ವವಾರಂ⟧, etc."
+ },
+ {
+  "src": 274,
+  "en": "49. The forty-ninth sūkta, beginning ⟦ಉಷೋ ಭದ್ರೇಭಿಃ⟧"
+ },
+ {
+  "src": 275,
+  "en": "The application of the sūkta, and the ṛṣis, deities and metres"
+ },
+ {
+  "src": 276,
+  "en": "Explanation of the meaning of the word ⟦ಅರುಣಪ್ಸವಃ⟧"
+ },
+ {
+  "src": 278,
+  "en": "50. The fiftieth sūkta, beginning ⟦ಉದುತ್ಯಂ⟧"
+ },
+ {
+  "src": 279,
+  "en": "The application of the sūkta, and the ṛṣis, deities and metres"
+ },
+ {
+  "src": 280,
+  "en": "The derivation of the word ⟦ಸೂರ್ಯ⟧, etc."
+ },
+ {
+  "src": 281,
+  "en": "Explanation of the word ⟦ನಕ್ಷತ್ರ⟧"
+ },
+ {
+  "src": 282,
+  "en": "Explanation of words such as ⟦ತರಣಿಃ⟧ and ⟦ವಿಶ್ವದರ್ಶತಃ⟧"
+ },
+ {
+  "src": 283,
+  "en": "Explanation of the word ⟦ಭುರಣ್ಯಂತಂ⟧"
+ },
+ {
+  "src": 284,
+  "en": "The special application of the ṛk ⟦ಉದ್ವಯಂ ತಮಸಃ⟧, etc."
+ },
+ {
+  "src": 286,
+  "en": "51. The fifty-first sūkta, beginning ⟦ಅಭಿತ್ಯಂ ಮೇಷಂ⟧"
+ },
+ {
+  "src": 287,
+  "en": "The application of the sūkta"
+ },
+ {
+  "src": 288,
+  "en": "The ṛṣis, deities and metres"
+ },
+ {
+  "src": 289,
+  "en": "The derivation of the form, and the explanation of the meaning, of the word ⟦ಋಭು⟧"
+ },
+ {
+  "src": 290,
+  "en": "Explanation of the word ⟦ಆದ್ರಿ⟧"
+ },
+ {
+  "src": 291,
+  "en": "The account of Sipu"
+ },
+ {
+  "src": 292,
+  "en": "The matter of Ṛjiśvan"
+ },
+ {
+  "src": 293,
+  "en": "The matter of Kutsa and Atithigva"
+ },
+ {
+  "src": 300,
+  "en": "The discussion of Śambara",
+  "note": "The Kannada text has a stray numeral 4 before the entry; it is not translated."
+ },
+ {
+  "src": 303,
+  "en": "Explanation of the word ⟦ಆರ್ಯ⟧, etc."
+ },
+ {
+  "src": 304,
+  "en": "The account of the ṛṣi named Uśanāḥ"
+ },
+ {
+  "src": 305,
+  "en": "The matter of Śāryāta, etc."
+ },
+ {
+  "src": 306,
+  "en": "The account of the woman Vyacayā and of the king Vṛṣaṇaśva"
+ },
+ {
+  "src": 307,
+  "en": "The account of the ṛṣi Kakṣīvān"
+ },
+ {
+  "src": 309,
+  "en": "52. The fifty-second sūkta, beginning ⟦ತ್ಯಂ ಸುಮೇಷಂ⟧"
+ },
+ {
+  "src": 310,
+  "en": "The application of the sūkta, and the ṛṣis, deities and metres"
+ },
+ {
+  "src": 311,
+  "en": "The account of Ekata, Dvita, Trita and Traita"
+ },
+ {
+  "src": 312,
+  "en": "The discussion of Vala"
+ },
+ {
+  "src": 313,
+  "en": "The discussion of how heaven and earth trembled in fear of Indra, etc."
+ },
+ {
+  "src": 314,
+  "en": "The special application of the ṛk ⟦ತ್ವಂ ಭುವಃ⟧"
+ },
+ {
+  "src": 316,
+  "en": "53. The fifty-third sūkta, beginning ⟦ನ್ಯೂ ೩ ಷು ವಾಚಂ⟧",
+  "note": "The opening words contain a Kannada numeral ೩ (3) inside the word, which is probably a misprinted accent mark."
+ },
+ {
+  "src": 317,
+  "en": "The application of the sūkta"
+ },
+ {
+  "src": 318,
+  "en": "The ṛṣis, deities and metres"
+ },
+ {
+  "src": 319,
+  "en": "Explanation of the meanings of the words ⟦ಪುರುಶ್ಚಂದ್ರ⟧ and ⟦ಗೋಅಗ್ರ⟧"
+ },
+ {
+  "src": 320,
+  "en": "The account of Indra's slaying of the asura named Namuci"
+ },
+ {
+  "src": 321,
+  "en": "Explanation of words such as ⟦ಕರಂಜ⟧, ⟦ಪರ್ಣಯ⟧ and ⟦ಅನನುದ⟧"
+ },
+ {
+  "src": 322,
+  "en": "The matter of the king Suśravas"
+ },
+ {
+  "src": 323,
+  "en": "The matter of the king Tūrvayāṇa"
+ },
+ {
+  "src": 325,
+  "en": "54. The fifty-fourth sūkta, beginning ⟦ಮಾ ನೋ ಅಸ್ಮಿನ್⟧"
+ },
+ {
+  "src": 326,
+  "en": "The application of the sūkta"
+ },
+ {
+  "src": 327,
+  "en": "The ṛṣis, deities and metres"
+ },
+ {
+  "src": 328,
+  "en": "The details of Indra's battle with the asura Śambara"
+ },
+ {
+  "src": 329,
+  "en": "The matter of Indra's battle with the asura Śuṣṭa"
+ },
+ {
+  "src": 330,
+  "en": "The discussion of Turvaśa, Yadu, Vayya and Turviti"
+ },
+ {
+  "src": 332,
+  "en": "55. The fifty-fifth sūkta, beginning ⟦ದಿವಶ್ಚಿತಸ್ಯ⟧"
+ },
+ {
+  "src": 333,
+  "en": "The application of the sūkta, and the ṛṣis, deities and metres"
+ },
+ {
+  "src": 334,
+  "en": "The word-by-word meaning of the ṛks"
+ },
+ {
+  "src": 336,
+  "en": "56. The fifty-sixth sūkta, beginning ⟦ಏಷ ಪ್ರ ಪೂರ್ವೀಃ⟧"
+ },
+ {
+  "src": 337,
+  "en": "The application of the sūkta"
+ },
+ {
+  "src": 344,
+  "en": "The ṛṣis, deities and metres",
+  "note": "The Kannada text has a stray numeral 5 (in Telugu form) before the entry; it is not translated."
+ },
+ {
+  "src": 347,
+  "en": "57. The fifty-seventh sūkta, beginning ⟦ಪ್ರ ಮಂಹಿಷ್ಠಾಯ⟧"
+ },
+ {
+  "src": 348,
+  "en": "The application of the sūkta"
+ },
+ {
+  "src": 349,
+  "en": "The ṛṣis, deities and metres"
+ },
+ {
+  "src": 350,
+  "en": "Explanation of the time of dawn (Uṣas), etc."
+ },
+ {
+  "src": 351,
+  "en": "58. The fifty-eighth sūkta, beginning ⟦ನೂಚಿತ್ಸಹೋಜಾಃ⟧"
+ },
+ {
+  "src": 352,
+  "en": "The application of the sūkta"
+ },
+ {
+  "src": 353,
+  "en": "The ṛṣis, deities and metres"
+ },
+ {
+  "src": 354,
+  "en": "The word-by-word meaning, the general meaning, etc."
+ },
+ {
+  "src": 355,
+  "en": "59. The fifty-ninth sūkta, beginning ⟦ವಯಾ ಇದಗ್ನೇ⟧"
+ },
+ {
+  "src": 356,
+  "en": "Application (viniyoga) of the sūkta, and its ṛṣi, deities and metres"
+ },
+ {
+  "src": 357,
+  "en": "Special application (viniyoga) of the ṛk beginning ⟦ಮೂರ್ಧಾ ದಿವೋ⟧"
+ },
+ {
+  "src": 358,
+  "en": "Derivation of the form of the word ⟦ವೈಶ್ವಾನರ⟧"
+ },
+ {
+  "src": 359,
+  "en": "60. The sixtieth sūkta, beginning ⟦ವಹ್ನಿಂ ಯಶಸಂ⟧"
+ },
+ {
+  "src": 360,
+  "en": "Application (viniyoga) of the sūkta"
+ },
+ {
+  "src": 361,
+  "en": "Ṛṣi, deities and metres"
+ },
+ {
+  "src": 362,
+  "en": "Word-by-word meanings, etc."
+ },
+ {
+  "src": 363,
+  "en": "61. The sixty-first sūkta, beginning ⟦ಆಸ್ಮಾ ಇದು⟧"
+ },
+ {
+  "src": 364,
+  "en": "Application (viniyoga) of the sūkta"
+ },
+ {
+  "src": 365,
+  "en": "Ṛṣi, deities and metres"
+ },
+ {
+  "src": 366,
+  "en": "Explanation of the word ⟦ಕಿಯೇಧಾಃ⟧, etc."
+ },
+ {
+  "src": 367,
+  "en": "Derivation of the form, meaning, etc. of the word ⟦ವರಾಹ⟧"
+ },
+ {
+  "src": 368,
+  "en": "Explanation of the meaning of the word ⟦ನೋಧಾ⟧"
+ },
+ {
+  "src": 369,
+  "en": "About the king named Svatva"
+ },
+ {
+  "src": 370,
+  "en": "Appendix (Pariśiṣṭa)"
+ },
+ {
+  "src": 371,
+  "en": "1. Deities of the heavenly region — Dyaus"
+ },
+ {
+  "src": 373,
+  "en": "Varuṇa"
+ },
+ {
+  "src": 374,
+  "en": "Mitra"
+ },
+ {
+  "src": 375,
+  "en": "Sūrya"
+ },
+ {
+  "src": 376,
+  "en": "Savitṛ"
+ },
+ {
+  "src": 383,
+  "en": "6. Pūṣaṇi",
+  "note": "The Kannada text has a stray numeral \"6\" before the heading, and the name is printed as Pūṣaṇi, probably a misprint for Pūṣan."
+ },
+ {
+  "src": 386,
+  "en": "Viṣṇu"
+ },
+ {
+  "src": 387,
+  "en": "Vivasvān"
+ },
+ {
+  "src": 388,
+  "en": "The Ādityas"
+ },
+ {
+  "src": 389,
+  "en": "Uṣas"
+ },
+ {
+  "src": 390,
+  "en": "The Aśvin deities"
+ },
+ {
+  "src": 392,
+  "en": "2. Deities of the atmospheric region — Indra"
+ },
+ {
+  "src": 394,
+  "en": "Trita Āptya"
+ },
+ {
+  "src": 395,
+  "en": "Apāṃ Napāt"
+ },
+ {
+  "src": 396,
+  "en": "Mātariśvan"
+ },
+ {
+  "src": 397,
+  "en": "Ahirbudhnya"
+ },
+ {
+  "src": 398,
+  "en": "Aja Ekapād"
+ },
+ {
+  "src": 399,
+  "en": "Rudra"
+ },
+ {
+  "src": 400,
+  "en": "The Marut deities"
+ },
+ {
+  "src": 401,
+  "en": "Vāyu–Vāta"
+ },
+ {
+  "src": 402,
+  "en": "Parjanya"
+ },
+ {
+  "src": 404,
+  "en": "3. Deities of the earth — the Rivers"
+ },
+ {
+  "src": 406,
+  "en": "Pṛthivī"
+ },
+ {
+  "src": 407,
+  "en": "Agni"
+ },
+ {
+  "src": 408,
+  "en": "Bṛhaspati"
+ },
+ {
+  "src": 409,
+  "en": "Soma"
+ },
+ {
+  "src": 411,
+  "en": "4. Deities of abstract (conceptual) form — Tvaṣṭṛ"
+ },
+ {
+  "src": 413,
+  "en": "Viśvakarman–Prajāpati"
+ },
+ {
+  "src": 414,
+  "en": "Manyu, Śraddhā, etc."
+ },
+ {
+  "src": 415,
+  "en": "Aditi"
+ },
+ {
+  "src": 416,
+  "en": "Diti"
+ },
+ {
+  "src": 418,
+  "en": "5. Of the female deities",
+  "note": "The Kannada heading is incomplete: it ends in a singular-looking form (the noun for \"deities\" is cut off, so the heading reads \"of the female deities\" with nothing following)."
+ },
+ {
+  "src": 419,
+  "en": "6. Pairs of deities"
+ },
+ {
+  "src": 420,
+  "en": "7. Groups of deities"
+ },
+ {
+  "src": 427,
+  "en": "8. Lower deities — the Ṛbhus",
+  "note": "The Kannada text has a stray numeral \"7\" before the number 8."
+ },
+ {
+  "src": 430,
+  "en": "9. Apsaras women"
+ },
+ {
+  "src": 431,
+  "en": "10. The Gandharvas"
+ },
+ {
+  "src": 432,
+  "en": "11. Protective deities"
+ },
+ {
+  "src": 433,
+  "en": "12. Historical persons — Manu"
+ },
+ {
+  "src": 436,
+  "en": "The Bhṛgus"
+ },
+ {
+  "src": 437,
+  "en": "Atharvan"
+ },
+ {
+  "src": 438,
+  "en": "Dadhyañc"
+ },
+ {
+  "src": 439,
+  "en": "The Aṅgirases"
+ },
+ {
+  "src": 440,
+  "en": "The Virūpas"
+ },
+ {
+  "src": 441,
+  "en": "The Navagvas, the Daśagvas, the Saptarṣis"
+ },
+ {
+  "src": 442,
+  "en": "Atri"
+ },
+ {
+  "src": 443,
+  "en": "Kaṇva, Medhyātithi"
+ },
+ {
+  "src": 444,
+  "en": "Kutsa"
+ },
+ {
+  "src": 445,
+  "en": "Kāvya Uśanā"
+ },
+ {
+  "src": 447,
+  "en": "13. Animals and inanimate objects —"
+ },
+ {
+  "src": 448,
+  "en": "The horse Dadhikrā"
+ },
+ {
+  "src": 449,
+  "en": "Tārkṣya, Vaidya"
+ },
+ {
+  "src": 450,
+  "en": "Etaśa"
+ },
+ {
+  "src": 451,
+  "en": "The bull"
+ },
+ {
+  "src": 452,
+  "en": "The cow, the goat, the donkey, Saramā"
+ },
+ {
+  "src": 453,
+  "en": "Boar, tortoise, monkey, frog, birds, beasts of prey"
+ },
+ {
+  "src": 454,
+  "en": "Ahi (the serpent)"
+ },
+ {
+  "src": 456,
+  "en": "14. Physical objects"
+ },
+ {
+  "src": 457,
+  "en": "Herbs and trees",
+  "note": "The Kannada reads literally 'of herbs, trees', with a stray genitive ending on the first word; the sense is taken as 'herbs and trees'."
+ },
+ {
+  "src": 458,
+  "en": "Implements"
+ },
+ {
+  "src": 459,
+  "en": "Weapons, emblems"
+ },
+ {
+  "src": 461,
+  "en": "15. Deities of sin and piśācīs—",
+  "note": "The Kannada spells the last word with ತ (ta), not ಶ (śa), which looks like a misprint for 'piśācīs'. It is translated as 'piśācīs'."
+ },
+ {
+  "src": 462,
+  "en": "Asuras"
+ },
+ {
+  "src": 463,
+  "en": "Paṇis, Dāsa or Dasyu"
+ },
+ {
+  "src": 464,
+  "en": "Vṛtra"
+ },
+ {
+  "src": 471,
+  "en": "8 Vala",
+  "note": "The Kannada has a Latin numeral '8' before the name, which looks like a printing or OCR artifact. It is reproduced as it stands."
+ },
+ {
+  "src": 474,
+  "en": "Arbuda, Viśvarūpa, Svarbhānu, Uraṇa, Śuṣṇa"
+ },
+ {
+  "src": 475,
+  "en": "Śambara, Pipru",
+  "note": "The Kannada spells the second name 'Pipu'; the usual form Pipru is given."
+ },
+ {
+  "src": 476,
+  "en": "Namuci, Dhuni, Cumuri"
+ },
+ {
+  "src": 477,
+  "en": "⟦ವರ್ಚಿಃ ರಕ್ಷಸಃ⟧ (Varcin and the rakṣasas)"
+ },
+ {
+  "src": 478,
+  "en": "Piśāca, Arāti, Kimidī"
+ },
+ {
+  "src": 479,
+  "en": "16. Funeral rites—"
+ },
+ {
+  "src": 480,
+  "en": "Ātman (the soul)"
+ },
+ {
+  "src": 481,
+  "en": "Svarga (heaven)"
+ },
+ {
+  "src": 482,
+  "en": "Naraka (hell)"
+ },
+ {
+  "src": 483,
+  "en": "Pitṛs (the Fathers)"
+ },
+ {
+  "src": 484,
+  "en": "Yama"
+ },
+ {
+  "src": 485,
+  "en": "Mṛtyu, Vivasvat, etc."
+ },
+ {
+  "src": 490,
+  "en": "vertical lines or artifacts.",
+  "note": "This entry is English text, not Kannada, and is not a real contents entry. It looks like a scanning or OCR remark left in the data. It is reproduced as it stands."
+ }
+]

@@ -21,3 +21,12 @@
 
 - 2026-11-28: tools/rv/cleanup_remarks.py 30 all --write (REQUIREMENTS B4.6, B2.6): session 1, paren 0, ownnote 3, twin 0, leaders 0 lines; every removal is a row of review/removed_remarks.tsv.
 - 2026-11-28: the clean-up's "session" row (p. 1288) removed the trailing progress note; it was restored unchanged (CLAUDE.md rule 3: exactly one trailing progress note). Only the three window-break remarks (pp. 265, 670, 856) are real removals.
+- 2026-11-28 (user's preface page scans pre-30.pdf checked): the page of the Pīṭhike on the scan is present in the text; only its page mark was wrong or missing. Kannada: roman mark set; English: '### Printed p. …' set at the same place (vol30: 16 = ix, 18 = viii (was 'vii' twice), 30 = v, the break falls mid-sentence). No text changed.
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (281 entries, 97 sūktas, pp. 1–1286); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (281 entries, 97 sūktas, pp. 1–1286); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+- 2026-11-29: tools/rv/notes_numbers.py: 25 NOTE rows about a number closed (English equals the supplied Kannada number); marks and rows removed; 3 also in second_pass/open.tsv; 69 number rows left in review/notes_numbers_left.tsv.
+- 2026-11-29: tools/rv/notes_numbers_apply.py: 69 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 9 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
