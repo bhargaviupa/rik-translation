@@ -28,7 +28,7 @@ def read_pages(n):
         out.append((pg, head, paras))
     return out
 
-def plan(n, letters=9000):
+def plan(n, letters=9000, keep=0):
     P = paths(n); os.makedirs(P['nk'], exist_ok=True)
     paras = []   # [pdf_page, text]
     for pg, head, ps in read_pages(n):
@@ -36,8 +36,14 @@ def plan(n, letters=9000):
             if i == 0 and paras and not paras[-1][1].rstrip().endswith(END) and not re.match(r'\s*(ಅಥ|ಇತಿ)\b', p):
                 paras[-1][1] += ' ' + p; paras[-1][2] = pg     # sentence continues over the page break
             else: paras.append([pg, p, pg])
-    wins = []; cur = []; size = 0
+    wins = []; cur = []; size = 0; skip = 0
+    if keep:      # windows already translated stay as they are (ids and cut); only their text is refreshed from the pages
+        old = json.load(open(P['win'], encoding='utf-8'))['windows'][:keep]; skip = sum(len(w) for w in old)
+        for w in old:
+            wins.append([{'id': q['id'], 'p0': paras[int(q['id'][len(str(n))+1:]) - 1][0], 'p1': paras[int(q['id'][len(str(n))+1:]) - 1][2],
+                          'kn': paras[int(q['id'][len(str(n))+1:]) - 1][1]} for q in w])
     for k, (pg0, text, pg1) in enumerate(paras, 1):
+        if k <= skip: continue
         if cur and size + len(text) > letters:
             wins.append(cur); cur = []; size = 0
         cur.append({'id': f'P{n}{k:05d}', 'p0': pg0, 'p1': pg1, 'kn': text}); size += len(text)
@@ -72,10 +78,12 @@ def nxt(n):
         f"## End of what is already translated (context only, do not repeat)\n{tail or '(start of the volume)'}\n\n## kn.md\n\n{kn}\n")
     print(wd)
 
+def norm(s): return re.sub(r'[\s\-\u200c\u200d–—]+', '', s)
+
 def numbers(s): return set(re.findall(r'\d+', s.translate(KDIG)))
 
-def gates(n, wd):
-    W, done = state(n); w = W[done]
+def gates(n, wd, k=None):
+    W, done = state(n); w = W[done if k is None else k - 1]
     en = open(os.path.join(wd, 'en.md'), encoding='utf-8').read(); prob = []
     parts = re.split(r'^\[(P\d+)\]\s*$', en, flags=re.M)
     got = {parts[i]: parts[i+1].strip() for i in range(1, len(parts), 2)}
@@ -86,7 +94,7 @@ def gates(n, wd):
         t = got.get(p['id'], ''); i = p['id']
         if not t: prob.append(f'{i}: empty'); continue
         for seg in re.findall(r'⟦([^⟧]*)⟧', t):
-            if seg.strip() and seg.strip() not in p['kn']: prob.append(f'{i}: ⟦{seg[:30]}⟧ not in kn.md'); break
+            if seg.strip() and norm(seg) not in norm(p['kn']): prob.append(f'{i}: ⟦{seg[:30]}⟧ not in kn.md'); break
         if t.count('⟦') != t.count('⟧'): prob.append(f'{i}: unbalanced ⟦ ⟧')
         outside = re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*\{[^}]*\}', '', t)
         if re.search(r'[ऀ-ॿ]', outside): prob.append(f'{i}: Devanagari typed')
@@ -115,7 +123,7 @@ def done(n, wd, note=''):
         for q in re.findall(r'\*\*NOTE\*\*\{([^}]*)\}', t): notes.append((p['id'], q))
         t = re.sub(r'\*\*NOTE\*\*\{[^}]*\}', '**NOTE**', t)
         t = re.sub(r'⟦([^⟧]*)⟧', convert_seg, t)
-        out.append(f'\n{t}\n')
+        out.append(f"\n<!-- {p['id']} -->\n{t}\n")
     txt = open(P['en'], encoding='utf-8').read() if os.path.exists(P['en']) else f'# Nirukta, Vol {n}: English translation\n'
     txt = re.sub(r'\n\*\*Progress note:\*\*.*\n?$', '\n', txt).rstrip('\n') + '\n' + ''.join(out)
     txt += f"\n**Progress note:** Done through PDF page {w[-1]['p1']}\n"
@@ -129,6 +137,30 @@ def done(n, wd, note=''):
     r = subprocess.run(['git', 'push', '-q', 'origin', 'HEAD'], cwd=ROOT, capture_output=True, text=True)
     print('VERIFIED' if r.returncode == 0 else 'PUSH FAILED ' + r.stderr[-200:], f'window {k}')
 
+def render(n, k, wd):
+    W = json.load(open(paths(n)['win'], encoding='utf-8'))['windows']; w = W[k-1]
+    en = open(os.path.join(wd, 'en.md'), encoding='utf-8').read()
+    parts = re.split(r'^\[(P\d+)\]\s*$', en, flags=re.M); got = {parts[i]: parts[i+1].strip() for i in range(1, len(parts), 2)}
+    out = [f"\n<!-- done W{k:04d} (PDF pp. {w[0]['p0']}-{w[-1]['p1']}) -->"]
+    for p in w:
+        t = re.sub(r'\*\*NOTE\*\*\{[^}]*\}', '**NOTE**', got[p['id']]); t = re.sub(r'⟦([^⟧]*)⟧', convert_seg, t)
+        out.append(f"\n<!-- {p['id']} -->\n{t}\n")
+    return ''.join(out), w[-1]['p1']
+
+def rebuild(n):
+    """Regenerate the English file from the en.md of every finished window (the en.md files are the source; repairs are made there)."""
+    P = paths(n); d = state(n)[1]; txt = f'# Nirukta, Vol {n}: English translation\n'; last = 0
+    for k in range(1, d + 1):
+        o, last = render(n, k, os.path.join(P['work'], f'w{k:04d}')); txt += o
+    open(P['en'], 'w', encoding='utf-8').write(txt + f'\n**Progress note:** Done through PDF page {last}\n'); print('rebuilt', d, 'windows')
+
+def recheck(n):
+    P = paths(n); bad = 0
+    for k in range(1, state(n)[1] + 1):
+        w, got, prob = gates(n, os.path.join(P['work'], f'w{k:04d}'), k)
+        if prob: bad += 1; print(f'w{k:04d}:', *prob[:8], sep='\n  ')
+    print('recheck: windows with problems', bad)
+
 def audit(n):
     P = paths(n); W, d = state(n); print(f'vol{n}: {d}/{len(W)} windows done')
     if os.path.exists(P['en']):
@@ -139,8 +171,10 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if len(a) < 2: sys.exit(__doc__)
     c, n = a[0], int(a[1])
-    if c == 'plan': plan(n, int(a[a.index('--letters')+1]) if '--letters' in a else 9000)
+    if c == 'plan': plan(n, int(a[a.index('--letters')+1]) if '--letters' in a else 9000, int(a[a.index('--keep')+1]) if '--keep' in a else 0)
     elif c == 'next': nxt(n)
     elif c == 'done': done(n, a[2], a[a.index('--note')+1] if '--note' in a else '')
     elif c == 'audit': audit(n)
+    elif c == 'rebuild': rebuild(n)
+    elif c == 'recheck': recheck(n)
     else: sys.exit(__doc__)
