@@ -3857,4 +3857,131 @@ In this way the twenty-second section in the seventh chapter of the Nirukta comm
 <!-- P3501274 -->
 The twenty-third section.
 
-**Progress note:** Done through PDF page 172
+<!-- done W0036 (PDF pp. 172-178) -->
+<!-- P3501275 -->
+प्र नू महित्वं वृषभस्य वोचं यं पूरवो वृत्रहणं सचंते (*pra nū mahitvaṃ vṛṣabhasya vocaṃ yaṃ pūravo vṛtrahaṇaṃ sacante*) I proclaim now the greatness of the showerer, whom the Purus attend as the slayer of Vritra; वैश्वानरो दस्युमग्निर्जघन्वा अधूनोत्काष्ठा अव शंबरं भेत् (*vaiśvānaro dasyumagnirjaghanvā adhūnotkāṣṭhā ava śambaraṃ bhet*) Vaishvanara Agni, having slain the Dasyu, shook down the waters and split Shambara (Rigveda Samhita 1-59-6). प्रब्रवीमि तन्महित्वं महाभाग्यं वृषभस्य वर्षितुरपां (*prabravīmi tanmahitvaṃ mahābhāgyaṃ vṛṣabhasya varṣiturapāṃ*) I proclaim that greatness, that high fortune, of the showerer, the one who rains the waters; यं पूरवः पूरयितव्या मनुष्या वृत्रहणं मेघहनं संचते सेवंते वर्षकामा (*yaṃ pūravaḥ pūrayitavyā manuṣyā vṛtrahaṇaṃ meghahanaṃ sañcate sevante varṣakāmā*) whom the Purus, that is, men who are to be filled, desirous of rain, serve as the slayer of Vritra, the slayer of the cloud. दस्युर्दस्यतेः (*dasyurdasyateḥ*) The word dasyu is from the root dasyati, in the sense of destruction; the saps waste away in him; उपदासयति कर्माणि (*upadāsayati karmāṇi*) he causes works to fail. तमग्निर्वैश्वानरो घ्नन्नवाधूनोदपः काष्ठा अभिवच्छंबरं (*tamagnirvaiśvānaro ghnannavādhūnodapaḥ kāṣṭhā abhivacchambaraṃ*) Agni Vaishvanara, striking him, shook down the waters, the quarters, and split Shambara, the cloud. इति पूर्वे याज्ञिका (*iti pūrve yājñikā*) But the earlier ritualists say that he is the Sun. एषां लोकानां रोहेण सवनानां रोह आम्नातो (*eṣāṃ lokānāṃ roheṇa savanānāṃ roha āmnāto*) By the ascent through these worlds an ascent through the pressings is handed down; रोहात्प्रत्यवरोहश्चिकीर्षितस्तमनुकृतिं (*rohātpratyavarohaścikīrṣitastamanukṛtiṃ*) from the ascent a descent is desired, and its imitation: होताग्निमारुते शस्त्रे वैश्वानरीयेण (*hotāgnimārute śastre vaiśvānarīyeṇa*) the Hotri, in the Agni-Maruta recitation, begins with the hymn addressed to Vaishvanara
+
+<!-- P3501276 -->
+11 सूक्तेन प्रतिपद्यते (*sūktena pratipadyate*) begins with the hymn (Ai. Bra. 12-3). **NOTE** सोऽपि न स्तोत्रियमूद्रियेताग्नेयो हि भवति (*so 'pi na stotriyamūdriyetāgneyo hi bhavati*) He should not begin with the stotriya verses, for they are addressed to Agni. तत आगच्छति मध्यस्थाना देवता रुद्रं च मरुतश्च (*tata āgacchati madhyasthānā devatā rudraṃ ca marutaśca*) Then he comes to the deities of the middle region, Rudra and the Maruts; ततोऽग्निमिहस्थानमत्रैव स्तोत्रियं (*tato 'gnimihasthānamatraiva stotriyaṃ*) then, at this very point, he recites the stotriya verse to Agni, the god of this region. Moreover, वैश्वानरीयो द्वादशकपालो (*vaiśvānarīyo dvādaśakapālo*) the offering to Vaishvanara is on twelve potsherds; हि द्वादशविधं कर्म (*hi dvādaśavidhaṃ karma*) for his work is of twelve kinds. Moreover there is a ब्राह्मणं (*brāhmaṇaṃ*) Brahmana passage: वा आदित्योऽग्निर्वैश्वानर (*vā ādityo 'gnirvaiśvānara*) "That Sun is Agni Vaishvanara." Again, निपितौसौर्यवैश्वानरी (*nipitausauryavaiśvānarī*) the invocation (nivit) is addressed to Surya Vaishvanara: यो द्यां भात्या (*yo dyāṃ bhātyā*) he who shines upon heaven, and upon earth; for he illumines heaven and earth. Moreover, छांदोविकं सूक्तं सौर्यवैश्वानरं भवति (*chāndovikaṃ sūktaṃ sauryavaiśvānaraṃ bhavati*) the hymn in the metrical rite is addressed to Surya Vaishvanara: दिवि पृष्टो (*divi pṛṣṭo*) "set on the back of heaven" he shines; for it is he who shines in heaven. हविष्पांतीयं सूक्तं सौर्यवैश्वानरं (*haviṣpāntīyaṃ sūktaṃ sauryavaiśvānaraṃ*) The Havishpantiya hymn also is addressed to Surya Vaishvanara. Shakapuni holds that Vaishvanara is this very Agni. उत्तरे ज्योतिषी (*uttare jyotiṣī*) The two later lights are the two Vishvanaras; वैश्वानरोऽयं यत्राभ्यां जायते (*vaiśvānaro 'yaṃ yatrābhyāṃ jāyate*) this Vaishvanara is the one in which he is born from these two. कथं न्वयमेताभ्यां जायुत (*kathaṃ nvayametābhyāṃ jāyuta*) How then is he born from these two? यत्र वैद्युतः शरणमभिवंति यावदनुपात्तो भवति (*yatra vaidyutaḥ śaraṇamabhivanti yāvadanupātto bhavati*) Where they take shelter from the lightning-fire, so long as it has not been taken up.
+
+<!-- P3501277 -->
+मध्यमधर्मैव तावद्भवत्युदकेंधसः शरीरोपशमन उपादीयमान एवायं संपद्यत उदकोपशमनः (*madhyamadharmaiva tāvadbhavatyudakendhasaḥ śarīropaśamana upādīyamāna evāyaṃ sampadyata udakopaśamanaḥ*) So long as it has the nature of the middle region, with water for fuel, being quenched in the body, this fire arises when it is taken up, quenched by water; it is the heat of the body. प्रथमसमुदीर्णे आदित्ये कंसं वा मणिं वा परिमृज्य प्रतिस्वरे यत्र शुष्कगोमयमुपसंस्पर्शयन्धारयति तत्प्रदीप्यते सोयमेव (*prathamasamudīrṇe āditye kaṃsaṃ vā maṇiṃ vā parimṛjya pratisvare yatra śuṣkagomayamupasaṃsparśayandhārayati tatpradīpyate soyameva*) When the sun has just risen in the north, one polishes a bronze vessel or a jewel, and holds dry cow-dung against it where the reflection falls; it is kindled, and this very fire comes into being. Moreover he says: वैश्वानरो यतते (*vaiśvānaro yatate*) Vaishvanara strives with the sun. न च पुनरात्मनात्मा संयततेऽन्येनैवान्यः संयतत (*na ca punarātmanātmā saṃyatate 'nyenaivānyaḥ saṃyatata*) One does not strive with oneself; one strives with another. This one places it, and from that one the rays appear; seeing the meeting of the lights of the two, the poet would have spoken so: इममूदधात्यमुतोऽमुष्य रश्मयः प्रादुर्भवंतीतोऽस्यार्चिषस्तयोर्भासोः संसंगं (*imamūdadhātyamuto 'muṣya raśmayaḥ prādurbhavantīto 'syārciṣastayorbhāsoḥ saṃsaṅgaṃ*) this one he places, and from that one the rays appear, and from this one the flames, the meeting of the two lights. Then: यान्येतान्यौत्तमिकानि सूक्तानि भागानि वा सावित्राणि वा पौष्णानि वा वैष्णवानि वा तेषु वैश्वानरीयाः प्रवादा (*yānyetānyauttamikāni sūktāni bhāgāni vā sāvitrāṇi vā pauṣṇāni vā vaiṣṇavāni vā teṣu vaiśvānarīyāḥ pravādā*) among those concluding hymns or portions, whether addressed to Savitri, Pushan or Vishnu, there are statements concerning Vaishvanara; अभविष्यन्नादित्यकर्मणा चैनमस्तोष्यन्नित्यदेशीत्यस्तमेषेति विपर्येषीत्याग्नेयेष्वेव हि सूक्तेषु वैश्वानरीयाः प्रवादा भवंत्यग्निकर्मणा चैनं स्तौतीति दहसीति वहसीति पचसीति यथो एतद्वर्षकर्मणा ह्येनं स्तौतीत्यस्मिन्नप्येतदुपपद्यते (*abhaviṣyannādityakarmaṇā cainamastoṣyannityadeśītyastameṣeti viparyeṣītyāgneyeṣveva hi sūkteṣu vaiśvānarīyāḥ pravādā bhavantyagnikarmaṇā cainaṃ stautīti dahasīti vahasīti pacasīti yatho etadvarṣakarmaṇā hyenaṃ stautītyasminnapyetadupapadyate*) the poet would have praised him by the action of the Sun, saying "you rise, you set, you go round"; but statements about Vaishvanara occur only in hymns addressed to Agni, and he praises him by the action of Agni, saying "you burn, you carry, you cook"; and as for the statement that he praises him by the action of rain, this also is fitting here. समानमेतदुदकमुच्चैत्यव चाहभिः (*samānametadudakamuccaityava cāhabhiḥ*) This water is the same, it goes up and comes down with the days. भूमिं पर्जन्या जिन्वंति दिवं जिन्वंत्यग्नयः (*bhūmiṃ parjanyā jinvanti divaṃ jinvantyagnayaḥ*) The rain-clouds refresh the earth, the fires refresh heaven (Rigveda Samhita 1-164-51). सा निगदव्याख्याता (*sā nigadavyākhyātā*) That verse is explained by the Nigada text. (23)
+
+<!-- P3501278 -->
+प्र नू महित्वं वृषभस्य वोचं यं पूरवो वृत्र- हणं सचंते (*pra nū mahitvaṃ vṛṣabhasya vocaṃ yaṃ pūravo vṛtra- haṇaṃ sacante*) I proclaim now the greatness of the showerer, whom the Purus attend as the slayer of Vritra; वैश्वानरो दस्युमग्निर्जघन्वानधू- नोत्काष्ठा अव शंबरं भेत् (*vaiśvānaro dasyumagnirjaghanvānadhū- notkāṣṭhā ava śambaraṃ bhet*) Vaishvanara Agni, having slain the Dasyu, shook down the waters and split Shambara.
+
+<!-- P3501279 -->
+(Rigveda Samhita 1-4-23)
+
+<!-- P3501280 -->
+He shows an example to prove that by the word Vaishvanara the lightning fire of the middle region is praised. In this mantra Vaishvanara is connected in a single sentence with the work of raining; therefore the Acharya's opinion is that Vaishvanara is a deity of the middle region and no one other than that is Vaishvanara.
+
+<!-- P3501281 -->
+ब्रवीमि तन्महित्वं महाभाग्यं वृषभस्य वर्षितुरपां यं पूरवः पूरयितव्या मनुष्याः वृत्रहणं मेघहसं सचंते सेवंते वर्षकामाः (*bravīmi tanmahitvaṃ mahābhāgyaṃ vṛṣabhasya varṣiturapāṃ yaṃ pūravaḥ pūrayitavyā manuṣyāḥ vṛtrahaṇaṃ meghahasaṃ sacante sevante varṣakāmāḥ*) I proclaim that greatness, the high fortune of the showerer, the one who rains the waters, whom the Purus, men who are to be filled, serve as the slayer of Vritra, the slayer of the cloud, desiring rain. दस्युर्दस्यते क्षयार्थात् (*dasyurdasyate kṣayārthāt*) The word dasyu is from dasyate, in the sense of destruction; उपद- स्यंत्यस्मिन्रसाः (*upada- syantyasminrasāḥ*) the saps waste away in him; उपदासयति कर्माणि (*upadāsayati karmāṇi*) he causes works to fail. तमग्निर्वैश्वानरो घ्नन्नवाधूनोदपः काष्ठा अभिनवच्छंबरं मेघम् (*tamagnirvaiśvānaro ghnannavādhūnodapaḥ kāṣṭhā abhinavacchambaraṃ megham*) Agni Vaishvanara, striking him, shook down the waters, the quarters, and split Shambara, the cloud.
+
+<!-- P3501282 -->
+He explains the meaning of the mantra. I shall explain well the greatness of Vaishvanara. Men who desire rain serve this Vaishvanara, who destroys the clouds that obstruct rain and, removing the obstacle, causes rain to pour. He has slain the dasyus, that is, those who dry up the sap. The word दस्यु (*dasyu*) is formed from the root दसु (*dasu*) with the sense उपक्षये (*upakṣaye*) of wasting away. Or, dasyus are those who cause good works to be spoiled. काष्ठाः (*kāṣṭhāḥ*) means that he made the rain water fall downward. He strikes the cloud that does not pour water and makes the water pour. From this explanation it is evident that Vaishvanara is the deity of the middle region.
+
+<!-- P3501283 -->
+अथासावादित्य इति पूर्वे याज्ञिकाः (*athāsāvāditya iti pūrve yājñikāḥ*) But the earlier ritualists say that he is the Sun.
+
+<!-- P3501284 -->
+He begins to state another opinion. The earlier ritualists say that this Vaishvanara is the Sun. Those who first performed the sacrifice according to rule, having determined the nature of the sacrifice from the Veda, which consists of injunctions, mantras and explanatory passages, are the earlier ritualists.
+
+<!-- P3501285 -->
+एषां लोकानां रोहेण सवनानां रोह आम्नातः (*eṣāṃ lokānāṃ roheṇa savanānāṃ roha āmnātaḥ*) By the ascent through these worlds an ascent through the pressings is handed down.
+
+<!-- P3501286 -->
+He explains by what reasoning the earlier ritualists have said that the Sun is Vaishvanara.
+
+<!-- P3501287 -->
+As the order of ascent of the worlds is earth, atmosphere and heaven, so the order of the pressings is stated: in the Veda they are stated in order as the morning pressing, the midday pressing and the evening pressing.
+
+<!-- P3501288 -->
+रोहात् त्यवरोहश्च्कीर्षितस्तामनुकृतिं होताऽऽग्नी मारुते शस्त्रे वैश्वानरीयेण सूक्तेन प्रतिपद्यते (*rohāt tyavarohaśckīrṣitastāmanukṛtiṃ hotā ' 'gnī mārute śastre vaiśvānarīyeṇa sūktena pratipadyate*) From the ascent a descent is desired, and its imitation: the Hotri, in the Agni-Maruta recitation, begins with the hymn addressed to Vaishvanara.
+
+<!-- P3501289 -->
+Since the Hotri is one who praises, he praises the morning pressing, which is joined with Agni and the other deities belonging to the earth. At the midday pressing he praises what belongs to the atmosphere. At the third pressing he praises what belongs to heaven. Thus, praising each in turn, he ascends from earth to atmosphere and from atmosphere to heaven. The sacrificer who has reached the third pressing, having obtained heaven, might fall back to earth; to prevent this, in the final recitation to Agni and the Maruts the Hotri desires the descent. That is, he descends from heaven to earth. How is this? Unlike other recitations, he does not begin with the stotriya triplet, but begins the recitation with the Vaishvanara hymn belonging to the region of heaven. They begin first with वैश्वानराय पृथुपाजसे (*vaiśvānarāya pṛthupājase*) "to Vaishvanara of wide strength" (Yajurveda Samhita 3-1-3). Here, if Vaishvanara is not taken to mean the Sun, the descent becomes unaccountable.
+
+<!-- P3501290 -->
+सोऽपि न स्त्रोत्रियमूद्रियेताग्नेयो हि भवति (*so 'pi na strotriyamūdriyetāgneyo hi bhavati*) He should not begin with the stotriya verses, for they are addressed to Agni.
+
+<!-- P3501291 -->
+The stotriya triplet is Agni's; that is, it declares the praise of Agni. Agni is well known as belonging to the earth. If this is accepted here also at the time of the descent, that is, if one begins with the stotriya triplet, then there would be no imitation of the descent. While ascending, beginning with the stotriya is proper in the other recitations. Here, since he desires descent, he praises first the deity of the region of heaven, and therefore begins first with the Vaishvanara hymn. By this it is established that the Sun is Vaishvanara.
+
+<!-- P3501292 -->
+तत आगच्छति मध्यमस्थाना देवता रुद्रंच मरुतश्च (*tata āgacchati madhyamasthānā devatā rudrañca marutaśca*) Then he comes to the deities of the middle region, Rudra and the Maruts.
+
+<!-- P3501293 -->
+He confirms that this is certainly an imitation of the descent. After praising with the Vaishvanara hymn for the sake of descent, he comes down and begins to praise Rudra and the Maruts in the middle region. The mantra with which he begins to praise the deity of the middle region is आते पितर्मरुतां सुम्नमेतु (*āte pitarmarutāṃ sumnametu*) "may the favour of the father of the Maruts come to you" (Rigveda Samhita 2-4-11).
+
+<!-- P3501294 -->
+ततोऽग्निमिहस्थानमत्रैव स्त्रोत्रियं शंसति (*tato 'gnimihasthānamatraiva strotriyaṃ śaṃsati*) Then, at this very point, he recites the stotriya verse to Agni, the god of this region.
+
+<!-- P3501295 -->
+After praising the deity of the middle region, having concluded the praise of Agni, who belongs to the earth, he praises with the stotriya triplet. That mantra begins यज्ञायज्ञावो अग्नये (*yajñāyajñāvo agnaye*) "at every sacrifice, to Agni" (Rigveda Samhita 6 4-3). **NOTE** Since the rite is thus imitated, it is established that the Sun is Vaishvanara.
+
+<!-- P3501296 -->
+अथापि वैश्वानरीयो द्वादशकपालो भवति (*athāpi vaiśvānarīyo dvādaśakapālo bhavati*) Moreover, the offering to Vaishvanara is on twelve potsherds; एतस्य हि द्वादशविधं कर्म (*etasya hi dvādaśavidhaṃ karma*) for his work is of twelve kinds. अथापि ब्राह्मणं भवति (*athāpi brāhmaṇaṃ bhavati*) Moreover there is a Brahmana passage: असौ वा आदित्योऽग्निर्वै- श्वानरः (*asau vā ādityo 'gnirvai- śvānaraḥ*) "That Sun is Agni Vaishvanara."
+
+<!-- P3501297 -->
+He shows another proof that the Sun is Vaishvanara. Because of the similarity of the qualities of the deity, in the sacrifice, supposing injunctions of quality, the cakes and other offerings connected with Vaishvanara are always prepared on twelve potsherds. The rite also is divided in twelve ways, over twelve months. Thus, since the rule of the potsherds imitates a quality of the deity, it is evident that the Sun is Vaishvanara.
+
+<!-- P3501298 -->
+अथापि निवित् सौर्यवैश्वानरी भवति (*athāpi nivit sauryavaiśvānarī bhavati*) Again, the invocation (nivit) is addressed to Surya Vaishvanara.
+
+<!-- P3501299 -->
+He shows another proof for the meaning stated above. The nivit named सौर्यवैश्वानरी (*sauryavaiśvānarī*) is well known. A special mantra of a particular form is called a nivit; it stands in the middle of the recitation. From this name it is clear that Vaishvanara is the Sun, and neither the earthly fire nor the one of the middle region. That which belongs to Surya Vaishvanara is Saurya-Vaishvanari; the suffix an has come from the sutra तस्येदं (*tasyedaṃ*). In that nivit the words to be stated next occur.
+
+<!-- P3501300 -->
+आ यो द्यां भात्या पृथिवीमिति (*ā yo dyāṃ bhātyā pṛthivīmiti*) He who shines upon heaven, and upon earth.
+
+<!-- P3501301 -->
+In the Saurya-Vaishvanari nivit mantra it is said: he who illumines the world of heaven and shines all around upon the earth. No one other than the Sun illumines heaven and earth.
+
+<!-- P3501302 -->
+एष हि द्यावापृथिव्यावाभासयति (*eṣa hi dyāvāpṛthivyāvābhāsayati*) For he illumines heaven and earth.
+
+<!-- P3501303 -->
+He gives the explanation of the sentence stated before. It is this Sun who illumines heaven and earth. Therefore it is established that the Sun is Vaishvanara.
+
+<!-- P3501304 -->
+अथापि छांदोमिकं सूक्तं सौर्यवैश्वानरं भवति (*athāpi chāndomikaṃ sūktaṃ sauryavaiśvānaraṃ bhavati*) Moreover, the hymn in the Chandomika rite is addressed to Surya Vaishvanara: दिवि पृष्टो अरोचत (*divi pṛṣṭo arocata*) "set on the back of heaven he shone" (Yajurveda Vajasaneyi Samhita 43-2-2) (Rigveda Samhita 1-7-6) (5-2-7).
+
+<!-- P3501305 -->
+He explains that, besides the nivit named Saurya-Vaishvanari, there is also a hymn. The hymn called Saurya-Vaishvanara, belonging to the Chandomika rite, is also well known; he says later that it is prescribed in the ten-night rites of the metrical sacrifice. That mantra is as follows.
+
+<!-- P3501306 -->
+दिवि पृष्टो अरोचताग्निर्वैश्वानरो बृहत् (*divi pṛṣṭo arocatāgnirvaiśvānaro bṛhat*) Agni Vaishvanara, set on the back of heaven, shone, great; क्ष्मया वृधान ओजसा चनो हितो ज्योतिषा बाधते तमः (*kṣmayā vṛdhāna ojasā cano hito jyotiṣā bādhate tamaḥ*) growing by the earth, by his strength, placed for food, he drives away darkness with his light.
+
+<!-- P3501307 -->
+No deity other than the Sun stays in the world of heaven and shines.
+
+<!-- P3501308 -->
+एष हि 'दिवि पृष्टो अरोचत' इति (*eṣa hi 'divi pṛṣṭo arocata ' iti*) For it is he who is "set on the back of heaven, he shone".
+
+<!-- P3501309 -->
+This Aditya, being in the world of heaven, shines. The words "Agni, Vaishvanara" are his epithets. He is the great one, the most weighty. By his own light he destroys the darkness of night for the benefit of the world. Growing through the earth, that is, drawing sap from it, he again pours rain by strength or by radiance, and is helpful, that is, a support, to food. The moon too is known as the lord of plants by his radiance.
+
+<!-- P3501310 -->
+अथापि हविष्मांतीयं सूक्तं सौर्यवैश्वानरं भवति (*athāpi haviṣmāntīyaṃ sūktaṃ sauryavaiśvānaraṃ bhavati*) Moreover, the Havishmantiya hymn is addressed to Surya Vaishvanara.
+
+<!-- P3501311 -->
+The hymn that contains the word havishmanta is called Havishmantiya; in this hymn there is the expression हविष्मांतमंजरं (*haviṣmāntamañjaraṃ*) "the undecaying one with offerings" (Rigveda Samhita 8-4-10). The suffix cha in the sense of "possessing" has come by the sutra मतौ छः सूक्तसाम्नोः (*matau chaḥ sūktasāmnoḥ*). This hymn also is addressed to Surya Vaishvanara. Therefore this mantra is able to show that the Sun is Vaishvanara.
+
+<!-- P3501312 -->
+विश्वस्मा अग्निं भुवनाय देवा वैश्वानरं केतुमह्नामकृण्वन् (*viśvasmā agniṃ bhuvanāya devā vaiśvānaraṃ ketumahnāmakṛṇvan*) The gods made Agni Vaishvanara the banner of the days for the whole world.
+
+<!-- P3501313 -->
+(Rigveda Samhita 8-4-12) Here the word Vaishvanara denotes the Sun. Indra and the other gods, for the sake of all the worlds, made the god called Agni, who is beneficial to all living creatures, a signal of the day. Apart from the Sun, other deities do not make the day. The earthly fire has no such power. It is Aditya who, by his rising and setting, makes day and night. For all these reasons we conclude that the Sun is Vaishvanara.
+
+<!-- P3501314 -->
+अयमेवाग्निर्वैश्वानर इति शाकपूणिः (*ayamevāgnirvaiśvānara iti śākapūṇiḥ*) Shakapuni holds that Vaishvanara is this very Agni.
+
+<!-- P3501315 -->
+He confirms the conclusion stated above by the strength of another opinion. What the ritualists said, that the Sun is Vaishvanara, is not right. The Nirukta authority named Shakapuni has said that this earthly fire is Vaishvanara. He will explain the reason for this later.
+
+<!-- P3501316 -->
+विश्वानरावेते उत्तरे ज्योतिषी (*viśvānarāvete uttare jyotiṣī*) These two later lights are the two Vishvanaras; वैश्वानरोऽयं यत्राभ्यां जायते (*vaiśvānaro 'yaṃ yatrābhyāṃ jāyate*) this Vaishvanara is the one that is born from these two.
+
+**Progress note:** Done through PDF page 178
