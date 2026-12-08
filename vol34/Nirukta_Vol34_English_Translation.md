@@ -531,4 +531,97 @@ Now the tenth section in the first chapter. The tenth section.
 
 Some examples are now given of the particles कं (*kaṃ*), ईं (*īṃ*), इत् (*it*), उ (*u*) mentioned before, and the idea that particles in some contexts have no meaning is stated in the verse क्रियावाचकमाख्यातमुपसर्गो विशेषकृत् । सत्त्वाभिधायकं नाम निपातः पदपूरणः (*kriyāvācakamākhyātamupasargo viśeṣakṛt | sattvābhidhāyakaṃ nāma nipātaḥ padapūraṇaḥ*): "The verb denotes action; the prefix makes it specific; the noun denotes a thing; the particle is a filler of the word." निष्टक्रासश्चिदिन्नरो भूरितोका वृकादिव । बिभ्यस्यंतो ववाशिरे शिशिरं जीवनाय कं (*niṣṭakrāsaścidinnaro bhūritokā vṛkādiva | bibhyasyanto vavāśire śiśiraṃ jīvanāya kaṃ*) The men, with many children, like those afraid of a wolf, cried out for the cool, for life, for happiness. शिशिरं जीवनाय शिशिरं शृणातेः शम्नातेर्वा (*śiśiraṃ jīvanāya śiśiraṃ śṛṇāteḥ śamnātervā*) The word for cool is from the root meaning "to crush" or from the root meaning "to quieten".
 
-**Progress note:** Done through PDF page 62
+<!-- done W0014 (PDF pp. 63-69) -->
+<!-- P3400153 -->
+It is not known in which Veda the mantra निष्क्रात्रसः (*niṣkrātrasaḥ*) mentioned above occurs. Its meaning is: men without clothing, living with their many children, frightened by the wolf, long for a summer season (free from the wolf's raids and from cold) that is suitable to live in. Here the words जीवनाय कं (*jīvanāya kaṃ*) are used. These words are found also in the verse मुंचामि त्वा हविषा जीवनाय कं (*muñcāmi tvā haviṣā jīvanāya kaṃ*) (Rigveda Samhita 10-161-1). There the particle कं (*kaṃ*) has no meaning and is used merely to fill out the word. The word शिशिरं (*śiśiraṃ*) may be formed from the root शृणाति (*śṛṇāti*) meaning "to crush", or from the root शम्नाति (*śamnāti*) meaning "to harm, to destroy". This verse is an example of the particle कं (*kaṃ*) used as a word-filler.
+
+एमेनं सृजता सुते (*emenaṃ sṛjatā sute*) "Come, pour him out in the soma." आसृजत्यैनं सुते (*āsṛjatyainaṃ sute*) It means: pours him out in the soma. Here the verse एमेनं सृजता सुते मंदिमिंद्राय मंदिने । चक्रं विश्वानि चक्रये (*emenaṃ sṛjatā sute mandimindrāya mandine | cakraṃ viśvāni cakraye*) (Rigveda Samhita 1-9-2) is given to show the use of the particle ईं (*īṃ*). O priests, Adhvaryu and the others, the soma juice has now been pressed from the plant and prepared so as to be fit for drinking. This soma juice gives joy to those who drink it and is the cause of performing good rites. Offer such soma juice to Indra, who is joyful and the doer of all deeds: this is the intention of the verse. Here आ (*ā*) + ईं (*īṃ*) + एवं (*evaṃ*) is एमेनं (*emenaṃ*), and the particle ईं (*īṃ*) is a word-filler; this is the example for the particle ईं (*īṃ*).
+
+तमिद्वर्धंतु नो गिरः (*tamidvardhantu no giraḥ*) "May our songs magnify him." तु वर्षयंतु नो गिरः (*tu varṣayantu no giraḥ*) May our songs make him grow. स्तुतयो गिरो गृणातेः (*stutayo giro gṛṇāteḥ*) "Songs", that is praises, is from the root meaning "to praise". For the use of the particle इत् (*it*) here, the verse तमिद्वर्धंतु नो गिरो वत्सं संशश्वतीरिव । य इंद्रस्य हृदंसनिः (*tamidvardhantu no giro vatsaṃ saṃśaśvatīriva | ya indrasya hṛdaṃsaniḥ*) (Rigveda Samhita 9-61-14) is cited. Its meaning: as cows rich in milk lick their calves with affection and make them thrive, may our words of praise increase that very soma which gives satisfaction to the heart of Indra. The particle इत् (*it*) used here serves to fill out the line, or it may be taken as used in the sense of "only". गिरः (*giraḥ*) means praises, words in the form of praise; the word is formed from a root meaning "to speak".
+
+अयमु ते समतसि (*ayamu te samatasi*) "This, for you, in the gathering." अयं ते समतसि (*ayaṃ te samatasi*) This is for you in the gathering. Here a verse containing the particle उ (*u*) is cited: अयमु ते समतसि कपोत इव गर्भधिं । वचस्तस्मिन्न ओहसे (*ayamu te samatasi kapota iva garbhadhiṃ | vacastasminna ohase*) (Rigveda Samhita 10-30-4). O Indra, this soma juice also has been prepared for you. As a dove joins its mate who bears the young, you too join this soma juice and receive it. Therefore you accept this our word in the form of praise: this is the meaning of the verse. The particle उ (*u*) here has no definite meaning and is used merely as a word-filler.
+
+इवोऽपि दृश्यते सुविदुरिव सुविज्ञायेते इव (*ivo 'pi dṛśyate suviduriva suvijñāyete iva*) The particle इव (*iva*) too is seen, as above, used as a word-filler. In that context the word इव (*iva*) has no meaning. सुविदुरिव (*suviduriva*) means "(the Brahmins) know the sacrificial rite well", and सुविज्ञायेते इव (*suvijñāyete iva*) means "these two are well known"; in both sentences the word इव (*iva*) is used only as a filler and has no meaning.
+
+अथापिनेत्येष इदित्येतेन संप्रयुज्यते परिभये (*athāpinetyeṣa idityetena samprayujyate paribhaye*) Further, न (*na*) is used together with इत् (*it*) in the sense of fear all around. As said before, the particle इत् (*it*) has no meaning and is used only as a filler. In some contexts it is used with the particle न (*na*) to indicate fear. For example, in नेज्जिह्मायंत्यो नरकं पतामेति (*nejjihmāyantyo narakaṃ patāmeti*) the joint use of the two words न (*na*) and इत् (*it*) indicates fear. (10)
+
+Thus ends the tenth section in the first chapter. Here the tenth section is concluded.
+
+Now the eleventh section in the first chapter. The eleventh section.
+
+हविर्भिरेके स्वरितः सचंते सुन्वंत एके सवनेषु सोमान् । प्राचीर्मदंत उत दक्षिणाभिर्नेज्जिह्मायंत्योः नरकं पतामेति (*havirbhireke svaritaḥ sacante sunvanta eke savaneṣu somān | prācīrmadanta uta dakṣiṇābhirnejjihmāyantyoḥ narakaṃ patāmeti*) "Some attain the heaven with oblations; others press the soma at the libations; others rejoice with the eastern gifts of fees; lest, wavering, we fall into hell." नरकं न्यरकं नीचैर्गमनं नास्मिन्रमणं स्थानमल्पमप्यस्तीति वा (*narakaṃ nyarakaṃ nīcairgamanaṃ nāsminramaṇaṃ sthānamalpamapyastīti vā*) Hell is न्यरकं (*nyarakaṃ*), going downwards; or, there is not even a little pleasant place in it. अथापि न चेत्येष इदित्येतेन संप्रयुज्यतेऽनु पृष्टे न चेत्सुरां पिबंतीति (*athāpi na cetyeṣa idityetena samprayujyate 'nu pṛṣṭe na cetsurāṃ pibantīti*) Further, न च (*na ca*) is used together with इत् (*it*) in a question: "Do they not drink liquor?" सुरा सुनोतेः (*surā sunoteḥ*) Liquor is from the root meaning "to press". सुनोतेरेवमुच्चावचेष्वर्थेषु निपतंति त उपेक्षितव्याः (*sunoterevamuccāvaceṣvartheṣu nipatanti ta upekṣitavyāḥ*) Thus they occur in high and low meanings, and they are to be disregarded (11).
+
+To give an example of the use of the words न (*na*) + इत् (*it*) mentioned above, the mantra beginning हविर्भिरेके (*havirbhireke*) is explained. By offering oblations in sacrifices some wish to go to the heavenly world. Others, pressing the soma juice in the sacrifice and wishing to offer it to the gods, desire the heavenly world thereby. Still others desire heaven by praising the gods with words, and others by giving fees to the priests. But we women, unable to do any of the things mentioned, fall into hell. This is the main intention of this mantra. Here the words न (*na*) + इत् (*it*) = नेत् (*net*) have no meaning and are used as word-fillers. Hell, न्यरकं (*nyarakaṃ*), is नि (*ni*) + अरकं (*arakaṃ*): a place fit to be gone to by the low, by sinners; or, since there is not even a little place in it for taking pleasure, it has the name hell. This is the explanation of the word for hell.
+
+In some other contexts the words न च (*na ca*) join with the particle इत् (*it*) and are used when asking a question. न चेत् सुरां पिबंतीति (*na cet surāṃ pibantīti*) means: "Do they not drink liquor?", they ask.
+
+<!-- P3400154 -->
+The word for liquor is formed from the root सुनोति (*sunoti*) meaning "to press". The liquor called sura is distilled from many substances such as flour; it is an intoxicating substance in liquid form.
+
+<!-- P3400155 -->
+एवमुच्चावचेष्वर्थेषु निपतंति त उपेक्षितव्याः (*evamuccāvaceṣvartheṣu nipatanti ta upekṣitavyāḥ*) Thus they occur in high and low meanings, and they are to be disregarded.
+
+<!-- P3400156 -->
+In this way the particles are used in many different meanings; therefore their many meanings and uses must be noted.
+
+<!-- P3400157 -->
+Thus ends the eleventh section in the first chapter.
+
+<!-- P3400158 -->
+Here the eleventh section is concluded.
+
+<!-- P3400159 -->
+Now the twelfth section in the first chapter.
+
+<!-- P3400160 -->
+The twelfth section in the first chapter.
+
+<!-- P3400161 -->
+इतीमानि चत्वारि पदजातान्यनुक्रांतानि नामाख्याते चोपसर्गनिपाताश्च (*itīmāni catvāri padajātānyanukrāntāni nāmākhyāte copasarganipātāśca*) Thus these four classes of words have been listed: noun and verb, and prefix and particle. तत्र नामान्याख्यातजानीति शाकटायनो नैरुक्तसमयश्च (*tatra nāmānyākhyātajānīti śākaṭāyano nairuktasamayaśca*) Among them, Shakatayana and the school of the etymologists say that nouns are derived from verbs. न सर्वाणीति गार्ग्यो वैयाकरणानां चैके (*na sarvāṇīti gārgyo vaiyākaraṇānāṃ caike*) Gargya and some of the grammarians say: not all. तद्यत्र स्वरसंस्कारौ समर्थौ प्रादेशिकेन गुणेनान्वितौ स्यातां संविज्ञातानि तानि (*tadyatra svarasaṃskārau samarthau prādeśikena guṇenānvitau syātāṃ saṃvijñātāni tāni*) यथा गौरश्वः पुरुषो हस्तीत्यथ (*yathā gauraśvaḥ puruṣo hastītyatha*) Those words in which accent and formation are adequate and in agreement with a local quality are well understood, as in cow, horse, man, elephant. चेत्सर्वाण्याख्यातजानि नामानि स्युर्यः कश्च तत्कर्म कुर्यात्सर्वं तत्सत्त्वं तथाचक्षीरन्यः कश्चाध्वानमश्नुवीताश्वः स वचनीयः स्याद्यत्किंचित्तृंद्यात्तृणं तदथापि (*cetsarvāṇyākhyātajāni nāmāni syuryaḥ kaśca tatkarma kuryātsarvaṃ tatsattvaṃ tathācakṣīranyaḥ kaścādhvānamaśnuvītāśvaḥ sa vacanīyaḥ syādyatkiñcittṛndyāttṛṇaṃ tadathāpi*) Now if all nouns were derived from verbs, then whoever performed that action, every such being would be called accordingly: whoever traversed a road would be called a horse, and whatever pierced would be called grass. चेत्सर्वाण्याख्यातजानि नामानि स्युर्यावद्भिर्भावैः संप्रयुज्येत तावद्भ्यो नामधेयप्रतिलंभः स्यात्तत्रैवं स्थूणा दरशया वा संजनी च स्यात् (*cetsarvāṇyākhyātajāni nāmāni syuryāvadbhirbhāvaiḥ samprayujyeta tāvadbhyo nāmadheyapratilambhaḥ syāttatraivaṃ sthūṇā daraśayā vā sañjanī ca syāt*) Moreover, if all nouns were derived from verbs, a name would be obtained for as many things as it is joined with by actions; in that case a post would be called the one lying in a hole, or the one that joins together. (12) इतीमानि चत्वारि पदजातान्यनुक्रांतानि नामाख्याते चोपसर्गनिपाताश्च (*itīmāni catvāri padajātānyanukrāntāni nāmākhyāte copasarganipātāśca*) Thus these four classes of words have been listed: noun and verb, and prefix and particle.
+
+<!-- P3400162 -->
+In this way four kinds of words have been explained, that is, four classes of words: noun, verb, prefix and particle.
+
+<!-- P3400163 -->
+तत्र नामान्याख्यातजानीति शाकटायनो नैरुक्तसमयश्च (*tatra nāmānyākhyātajānīti śākaṭāyano nairuktasamayaśca*) Among these, Shakatayana and the school of the etymologists say that nouns are derived from verbs.
+
+<!-- P3400164 -->
+Shakatayana says that, in this group of four kinds of words, all the nouns are produced from verbs. The opinion of the Nirukta writers is of the same kind.
+
+<!-- P3400165 -->
+न सर्वाणीति गार्ग्यो वैयाकरणानां चैके (*na sarvāṇīti gārgyo vaiyākaraṇānāṃ caike*) Gargya and some of the grammarians say: not all.
+
+<!-- P3400166 -->
+As stated, Gargya says that not all nouns are produced from verbs; some may be, some are not. Some among the grammarians also support the opinion of Gargya.
+
+<!-- P3400167 -->
+तद्यत्र स्वरसंस्कारौ समर्थौ प्रादेशिकेन गुणेनान्वितौ स्यातां संविज्ञातानि तानि (*tadyatra svarasaṃskārau samarthau prādeśikena guṇenānvitau syātāṃ saṃvijñātāni tāni*) यथा गौरश्वः पुरुषो हस्तीति (*yathā gauraśvaḥ puruṣo hastīti*) Those words in which accent and formation are adequate and in agreement with a local quality are well understood, as in cow, horse, man, elephant.
+
+<!-- P3400168 -->
+Nouns produced from verbs are of two kinds. Some words, by accent marks such as the raised and the unraised, show specifically the direct meaning of the root: the word karaka (from the root meaning "to do") and the word pachaka are formed directly from roots. Others undergo change according to the rules of grammar, that is, are altered; though such words look different through the change of formation, they too are produced indirectly (not directly) from verbs. These two classes of nouns are called derived from verbs. Still other nouns cannot be called derived from verbs in any way, because they have no connection with the verb, and in the several regions those words are in use in a definite meaning, and everybody knows them in a general way. For example, the words for cow, horse, man and elephant have no direct or indirect connection with the verb; as is customary in the various regions, those words denote definite things. Thus nouns are of three kinds.
+
+<!-- P3400169 -->
+अथ चेत् सर्वाण्याख्यातजानि नामानि स्युर्यः कश्च तत्कर्म कुर्यात्सर्वं तत् सत्त्वं तथाऽचक्षीरन् यः कश्चाध्वानमश्नुवीताश्वः स वचनीयः स्यात् यत्किंचित् तृंद्यात्तृणं तत् (*atha cet sarvāṇyākhyātajāni nāmāni syuryaḥ kaśca tatkarma kuryātsarvaṃ tat sattvaṃ tathā 'cakṣīran yaḥ kaścādhvānamaśnuvītāśvaḥ sa vacanīyaḥ syāt yatkiñcit tṛndyāttṛṇaṃ tat*) Now if all nouns were derived from verbs, then whoever performed that action, every such being would be called accordingly: whoever traversed a road would be called a horse, and whatever pierced would be called grass.
+
+<!-- P3400170 -->
+Suppose it were said that all nouns are produced from verbs and contain the meanings of those verbs. Then the person who performs a given action would have to be called after the nature of that action. For example, if a man quickly traverses a road, he would have to be called a horse, because the quality or ability of quickly traversing a road belongs to the horse; and whatever pricks (like a thorn) would have to be called grass, that is, grass would have to be called a thorn. Therefore, if a connection with the verb were asserted for all nouns in some way or other, the meanings of those words would not agree with usage. For this reason it must be said that many words are not derived from verbs but are independent words.
+
+<!-- P3400171 -->
+अथापि चेत्सर्वाण्याख्यातजानि नामानि स्युर्यावद्भिर्भावैः संप्रयुज्येत तावद्भ्यो नामधेयप्रतिलंभः स्यात् तत्रैवं स्थूणा दरशया संजनी च स्यात् (*athāpi cetsarvāṇyākhyātajāni nāmāni syuryāvadbhirbhāvaiḥ samprayujyeta tāvadbhyo nāmadheyapratilambhaḥ syāt tatraivaṃ sthūṇā daraśayā sañjanī ca syāt*) Moreover, if all nouns were derived from verbs, a name would be obtained for as many things as it is joined with by actions; in that case a post would be called the one lying in a hole, or the one that joins together.
+
+<!-- P3400172 -->
+If it were said that all nouns are produced from verbs alone, then there would have to be as many nouns as there are verbs, or as many kinds of nouns as the verbs indicate kinds of states. For example, though the word sthanu has the customary meaning "post", if it were considered derived from a verb and its meaning given accordingly, it would have to be called darashaya, that which bears the beam, or sanjani, that which is buried in a hole. This is contrary to the customary meaning; therefore the opinion that not all nouns are produced from verbs is the reasonable one.
+
+<!-- P3400173 -->
+Thus ends the twelfth section in the first chapter.
+
+<!-- P3400174 -->
+The twelfth section is concluded.
+
+<!-- P3400175 -->
+Now the thirteenth section in the first chapter.
+
+<!-- P3400176 -->
+The thirteenth section.
+
+**Progress note:** Done through PDF page 69
