@@ -5328,4 +5328,149 @@ Thus the twenty-six names of the horse.
 <!-- P3401715 -->
 तत्र दधिक्रा इत्येतत् दधत् क्रामतीति वा दधत् क्रदंतीति वा दधदाकारी भवतीति वा (*tatra dadhikrā ityetat dadhat krāmatīti vā dadhat kradantīti vā dadhadākārī bhavatīti vā*) Among them, dadhikra: it is so called because it goes bearing; or because it neighs bearing; or because it takes a bearing form.
 
-**Progress note:** Done through PDF page 309
+<!-- done W0067 (PDF pp. 309-314) -->
+<!-- P3401716 -->
+Among these twenty-six names of the horse, dadhikra has a doubtful sense. That is, this word is a name of the horse, and there is also a deity of this name. दधत् क्रामतीति वा (*dadhat krāmatīti vā*) When it is explained as referring to the horse, this horse is called dadhikra because it goes carrying the rider; or दधत् क्रदंतीति वा (*dadhat kradantīti vā*) because it neighs (makes a sound) while going with the rider seated; or दधकारी भवतीति वा (*dadhakārī bhavatīti vā*) because, when the rider is seated on it, it holds the neck and other parts in a certain manner and appears of an attractive form; hence it (the horse) is also called dadhikra.
+
+<!-- P3401717 -->
+तस्याश्वश्चत् देवतावच्च निगमा भवंति (*tasyāśvaścat devatāvacca nigamā bhavanti*) Of it there are Vedic passages both as horse and as deity. अथैतदश्ववत् (*athaitadaśvavat*) Now this passage on the horse. This word dadhikra has two kinds of use: one in the sense of an ordinary horse, and another in the sense of the deity named Dadhikra. Its explanation in the sense of the deity we shall give later (Nirukta 10-31). For its explanation in the sense of the horse, the following verse is given as an example.
+
+<!-- P3401718 -->
+Thus ends the twenty-seventh section (khanda)
+
+<!-- P3401719 -->
+Here ends the twenty-seventh section.
+
+<!-- P3401720 -->
+——
+
+<!-- P3401721 -->
+Now the twenty-eighth section (khanda)
+
+<!-- P3401722 -->
+The twenty-eighth section.
+
+<!-- P3401723 -->
+उत स्य वाजी क्षिपणिं तुरण्यति ग्रीवायां बद्धो अपि कक्ष आसनि (*uta sya vājī kṣipaṇiṃ turaṇyati grīvāyāṃ baddho api kakṣa āsani*) And that swift one hastens his stroke; bound at the neck, at the flank, at the mouth. क्रतुं दधिक्रा अनु संतवीत्वत् (*kratuṃ dadhikrā anu santavītvat*) Dadhikra stretches out following the sacrifice, पथामंकास्यन्वापनीफणत् (*pathāmaṅkāsyanvāpanīphaṇat*) pervading the bends of the paths. (Rigveda Samhita 4-40-4) अपि स वाजी वेजनवान् क्षेपणमनु तूर्णमश्नुतेऽध्वानं (*api sa vājī vejanavān kṣepaṇamanu tūrṇamaśnute 'dhvānaṃ*) Moreover that swift one, possessed of tremor, quickly traverses the road following the stroke. ग्रीवायां बद्धो (*grīvāyāṃ baddho*) Bound at the neck: ग्रीवा गिरतेर्वा गृणातेर्वा गृह्णातेर्वापिकक्ष आसनीति व्याख्यातं (*grīvā giratervā gṛṇātervā gṛhṇātervāpikakṣa āsanīti vyākhyātaṃ*) the neck (griva) is from the root girati, or from grnati, or from grhnati; at the flank and the mouth: this has been explained. क्रतुं दधिक्राः कर्म वा प्रज्ञां वा (*kratuṃ dadhikrāḥ karma vā prajñāṃ vā*) Dadhikra, the action or the intelligence. अनु संतवीत्वत् (*anu santavītvat*) Stretching out following. तनोतेः पूर्वया प्रकृत्या निगमः (*tanoteḥ pūrvayā prakṛtyā nigamaḥ*) It is from the root tanoti; the Vedic passage is by the earlier base. पथामंकासि पथां (*pathāmaṅkāsi pathāṃ*) The bends of the paths. कुटिलानि पंथाः पततेर्वा पद्यतेर्वा पंथतेर्वांकोऽज्ञते रापनीफणदिति फणतेश्चर्करीतवृत्तं (*kuṭilāni panthāḥ patatervā padyatervā panthatervāṅko 'jñate rāpanīphaṇaditi phaṇateścarkarītavṛttaṃ*) Crooked; paths are from the root patati, or from padyate, or from panthati; anka is from the root anchati; apanifanat is the intensive of the root phanati. दशोत्तराण्यादिष्टोपयोजनानीत्याचक्षते साहचर्यज्ञानाय (*daśottarāṇyādiṣṭopayojanānītyācakṣate sāhacaryajñānāya*) They tell of the ten further yokings, for the knowledge of association. ज्वलतिकर्माण उत्तरे धातव एकादश तावंत्यैवोत्तराणि ज्वलतो नामधेयानि नामधेयानि (*jvalatikarmāṇa uttare dhātava ekādaśa tāvantyaivottarāṇi jvalato nāmadheyāni nāmadheyāni*) The following eleven roots have the sense of blazing, and just so many further names of blazing. (28)
+
+<!-- P3401724 -->
+The meaning of the verse beginning Uta sya vaji kshipanim: The well-known god Dadhikra, in the form of a horse, bound at the neck, at the flank and at the mouth, greatly quickens the stroke of his feet. This same god Dadhikra, following the sacrifice and having exceedingly mighty strength, pervades and travels over all the windings of the paths completely.
+
+<!-- P3401725 -->
+अपि स वाजी वेजनवान् क्षेपणमनु तूर्णमश्नुतेऽध्वानं (*api sa vājī vejanavān kṣepaṇamanu tūrṇamaśnute 'dhvānaṃ*) And this horse is very swift; that is, it travels very fast by the stroke of its feet. When going on the road, it goes at great speed.
+
+<!-- P3401726 -->
+ग्रीवायां बद्धः (*grīvāyāṃ baddhaḥ*) Bound at the neck. ग्रीवा गिरतेर्वा गृणातेर्वा गृह्णातेर्वा (*grīvā giratervā gṛṇātervā gṛhṇātervā*) The neck is from the root girati, or from grnati, or from grhnati. अपि कक्ष आसनीति व्याख्यातं (*api kakṣa āsanīti vyākhyātaṃ*) At the flank and at the mouth: this has been explained.
+
+<!-- P3401727 -->
+This horse is bound at the neck or at the shoulder (with a thick rope). Griva means neck. The word griva may be derived from the root girati, meaning to swallow, or from the root grnati, meaning to make sound, or from the root grhnati, meaning to seize. That it is bound at the sides and at the mouth has been explained earlier.
+
+<!-- P3401728 -->
+क्रतुं दधिक्राः कर्म वा प्रज्ञां वा (*kratuṃ dadhikrāḥ karma vā prajñāṃ vā*) Dadhikra, the action or the intelligence. Kratu means action: this horse does the work, that is, the work of going; it goes swiftly. Or the word kratu also means prajna, that is, intelligence, understanding. This horse is very intelligent.
+
+<!-- P3401729 -->
+अनुसंतवीश्वत् (*anusantavīśvat*) तनोतेः पूर्वया प्रकृत्या निगमः (*tanoteḥ pūrvayā prakṛtyā nigamaḥ*) The word anusantavitvat is derived from the root tanoti, meaning to extend, to spread. The Vedic passage is by the earlier base.
+
+<!-- P3401730 -->
+पथामंकांसि पथां कुटिलानि पंथाः पततेर्वा पस्यतेर्वा पंथतेर्वा अंकोऽंचतेः (*pathāmaṅkāṃsi pathāṃ kuṭilāni panthāḥ patatervā pasyatervā panthatervā aṅko 'ñcateḥ*) The bends of the paths are the crooked ones of the paths; path (pantha) is from the root patati, or from pasyati, or from panthati; anka is from the root anchati. आपनीफणदिति फणतेश्चर्करीतवृत्तं (*āpanīphaṇaditi phaṇateścarkarītavṛttaṃ*) Apanifanat is the intensive form of the root phanati.
+
+<!-- P3401731 -->
+The word patham may be derived from the root patati, meaning going, or from pasyati, or from panthati. For these three roots the sense of going is just this: going, moving about. The word anka is derived from the root anchati, meaning to bend, to be crooked. The road is crooked in many places; it means turning and bent. On such a road too the horse goes swiftly. The word apanifanat is derived from the root phanati, meaning to bind, to tie.
+
+<!-- P3401732 -->
+दशोत्तराण्याश्वोपयोजनानीत्याचक्षते साहचर्यज्ञानाय (*daśottarāṇyāśvopayojanānītyācakṣate sāhacaryajñānāya*) They tell of the ten further yokings of horses, for the knowledge of association.
+
+<!-- P3401733 -->
+The ten words stated below are said to be the vehicles (horses) of different deities.
+
+<!-- P3401734 -->
+(1) हरी इंद्रस्य (*harī indrasya*) the two bay horses of Indra (2) रोहितोऽग्नेः (*rohito 'gneḥ*) the red horses of Agni (3) हरित आदित्यस्य (*harita ādityasya*) the green horses of Aditya (4) रासभावश्विनोः (*rāsabhāvaśvinoḥ*) the two asses of the two Ashvins (5) अजाः पूष्णः (*ajāḥ pūṣṇaḥ*) the goats of Pushan (6) पृषत्यो मरुताम् (*pṛṣatyo marutām*) the spotted mares of the Maruts (7) अरुण्यो गाव उषसः (*aruṇyo gāva uṣasaḥ*) the ruddy cows of Ushas (8) श्यावाः सवितुः (*śyāvāḥ savituḥ*) the dark-brown horses of Savitar (9) विश्वरूपा बृहस्पतेः (*viśvarūpā bṛhaspateḥ*) the many-formed ones of Brihaspati (10) नियुतो वायोः (*niyuto vāyoḥ*) the niyut horses of Vayu.
+
+<!-- P3401735 -->
+इति दशादिम्योपयोजनानि (*iti daśādimyopayojanāni*) Thus the ten yokings. 15
+
+<!-- P3401736 -->
+दशोत्तराण्याश्वोपयोजनानीत्याचक्षते साहचर्यज्ञानाय (*daśottarāṇyāśvopayojanānītyācakṣate sāhacaryajñānāya*) (Nirukta 2-24) They tell of the ten further yokings of horses, for the knowledge of association. इति हासपक्षेपि पूर्वपक्षा परपक्षावहोरात्रे वा (*iti hāsapakṣepi pūrvapakṣā parapakṣāvahorātre vā*) The earlier fortnight and the later fortnight, or day and night. **NOTE**
+
+<!-- P3401737 -->
+Skandasvamin's commentary on this Nirukta passage. (1) हरी इंद्रस्य (*harī indrasya*) are the instruments of such acts as the drinking of Soma. (2) रोहितोऽग्नेः (*rohito 'gneḥ*) the horses that blaze in the permanent fortnight are pervasive ones. (3) हरित आदित्यस्य (*harita ādityasya*) the green ones are the rays of the sun, which are full (emerald). (4) रासभावश्विनोः (*rāsabhāvaśvinoḥ*) at the time of the Ashvins' enjoyment they are of dark colour; this usage is from the dusky colour suited to a picture. (5) अजाः पूष्णः (*ajāḥ pūṣṇaḥ*) ajah means those given to going. In the time of the form of Pushan the rays spread out. (6) पृषत्यो मरुताम् (*pṛṣatyo marutām*) in the rainy season, everywhere, by the impulse of the wind, there are strange lines of clouds. (7) अरुण्यो गाव उषसः (*aruṇyo gāva uṣasaḥ*) at the time of dawn, when the darkness is destroyed, they come with a golden colour. (8) श्यावाः सवितुः (*śyāvāḥ savituḥ*) at the time of Savitar the rays are of a dark colour (blue). (9) विश्वरूपा बृहस्पतेः (*viśvarūpā bṛhaspateḥ*) by the scriptural statement छंदांसि वै विश्वरूपाणि (*chandāṃsi vai viśvarūpāṇi*) (Shatapatha Brahmana 8-4) they are of various forms. (10) नियुतो वायोः (*niyuto vāyoḥ*) when rain falls, because the water pervades grass, leaves and the like, they are of mixed colour. The derivation of these words:
+
+<!-- P3401738 -->
+(1) हरी (*harī*) The root is hri, in the sense of carrying. By the sutra हृसिषिरुहिवृतिविदि (*hṛsiṣiruhivṛtividi*) (Unadi 4-135) the suffix in is added. Guna comes to the r of the root. हरिः (*hariḥ*) In the dual the form is हरी (*harī*). They are those that carry the chariot. In the Tandyaka (6-1-1) it is said that the earlier fortnight and the later fortnight of Indra are called hari, and that with them he accepts everything. Then the suffix in must be stated in the instrumental sense. In the Aitareya Brahmana (2-3-6) it is said that the Rik and Saman verses are what the word Hari denotes for Indra. Example: इंद्रो हरी युयजे अश्विना रथम् (*indro harī yuyaje aśvinā ratham*) (Rigveda Samhita 2-3-5-1)
+
+<!-- P3401739 -->
+(2) रोहितः (*rohitaḥ*) The root is रुह (*ruha*) in the sense of बीजजन्मनि प्रादुर्भावे (*bījajanmani prādurbhāve*) the birth of seed, the coming forth. By the sutra हस्यरुहि (*hasyaruhi*) (Unadi 1-94) the suffix iti is added. The light penultimate vowel of the root takes guna. It means that which is mounted, or those that draw the chariot. Example: रोहिदश्व शुचिव्रत (*rohidaśva śucivrata*) (Rigveda Samhita 6-3-32-2)
+
+<!-- P3401740 -->
+(3) हरितः (*haritaḥ*) To the root hri, meaning carrying, the suffix iti is added by the preceding sutra. Guna comes to the r of the root. They draw the chariot; they destroy the darkness. Or, since the word harit denotes yellow or emerald colour, it means those having that colour. Example: यदेतदयुक्त हरितः सधस्थात् (*yadetadayukta haritaḥ sadhasthāt*) (Rigveda Samhita 1-8-2-4)
+
+<!-- P3401741 -->
+(4) रासभौ (*rāsabhau*) The root is रास्य (*rāsya*) in the sense of शब्दे (*śabde*) sound. By the sutra रासिवल्लिभ्याञ्च (*rāsivallibhyāñca*) (Unadi 3-121) the suffix abhach is added: those that make sound. Rasabhau is a word in the dual. Examples: युञ्जाथां रासभं रथे (*yuñjāthāṃ rāsabhaṃ rathe*) (Rigveda Samhita 6-6-8-2); तद्रासभो नासत्या सहस्रमाजा (*tadrāsabho nāsatyā sahasramājā*) (Rigveda Samhita 1-8-8-2)
+
+<!-- P3401742 -->
+(5) अजाः (*ajāḥ*) To the root aj, meaning going and throwing, the suffix ach is added because it is read in the pachadi group. By a reversal the change to vi does not come. They are those that go everywhere, those that destroy darkness. Example: अहेलमानो (*ahelamāno*) rarivah अजाश्व श्रवस्यतामजाश्व (*ajāśva śravasyatāmajāśva*) (Rigveda Samhita 2-2-2-4)
+
+<!-- P3401743 -->
+(6) पृषत्यः (*pṛṣatyaḥ*) The root is पृषु (*pṛṣu*) , वृषु (*vṛṣu*) in the sense of सेचने (*secane*) sprinkling. It is irregularly formed by the varttika वर्तमाने पृषत् (*vartamāne pṛṣat*) (Panini sutra 6-4-30, va). Madhava has given the feminine: पृषत्यः सह संगताः (*pṛṣatyaḥ saha saṅgatāḥ*). Then by the sutra छंयोगादाख्यायाम् (*chaṃyogādākhyāyām*) (Panini sutra 4-1-48) the suffix jip is added: पृषती (*pṛṣatī*). In the plural the form is prishatyah. It means those that are joined together. Example:
+
+<!-- P3401744 -->
+उपो रथेषु पृषतीरयुग्ध्वम् (*upo ratheṣu pṛṣatīrayugdhvam*) (Rigveda Samhita 1-3-19-1)
+
+<!-- P3401745 -->
+(7) गावः (*gāvaḥ*) This has been explained among the names of rays (1-5-3). It means those that have the nature of going. Example:
+
+<!-- P3401746 -->
+युंक्ते गवा मरुणानामनीकम् (*yuṅkte gavā maruṇānāmanīkam*) (Rigveda Samhita 2-1-9-1)
+
+<!-- P3401747 -->
+(8) श्यावाः (*śyāvāḥ*) The root is श्यैङ् (*śyaiṅ*) in the sense of गतौ (*gatau*) going. By the inclusive word bahula, the suffix va enjoined by the sutra क्या ग्या श्या (*kyā gyā śyā*) (Unadi 1-153) comes. By the sutra आदेचउपदे (*ādecaupade*) the root takes the long a. The grey-red colour is called shyava. Those that have that colour also become shyavas. When matup is added to a word expressing a quality, it is dropped by the varttika गुणवचनेभ्यो मतुपो लुग्वक्तव्यः (*guṇavacanebhyo matupo lugvaktavyaḥ*). Example:
+
+<!-- P3401748 -->
+वि जानाञ् च्यावाः शितिपादो अख्यन् (*vi jānāñ cyāvāḥ śitipādo akhyan*) (Rigveda Samhita 1-3-6-5)
+
+<!-- P3401749 -->
+(9) विश्वरूपाः (*viśvarūpāḥ*) It means horses of various colours. Example:
+
+<!-- P3401750 -->
+बृहस्पतिश्च सविता च विश्वरूपैरिहागतम् (*bṛhaspatiśca savitā ca viśvarūpairihāgatam*) Brihaspati and Savitar, come here with the many-formed ones. बृहस्पतिर्विश्वरूपा सुपाजत (*bṛhaspatirviśvarūpā supājata*) Brihaspati, by the many-formed ones, drove them well. (Rigveda Samhita 2-3-5-1)
+
+<!-- P3401751 -->
+(10) नियुतः (*niyutaḥ*) To the root yu, in the sense of mixing, preceded by the prefix ni, the suffix kvip is added. When a suffix with the marker p, such as i, is in the word, the root takes the augment tuk. In the plural the form is niyutah. They bring themselves or the chariot into contact with grass and leaves. Or, when preceded by ni, to the root यमु (*yamu*) in the sense of उपरमे (*uparame*) stopping, the suffix u is added. The ti part (am) of the root is dropped. It means those that are restrained by the charioteer. Example:
+
+<!-- P3401752 -->
+नियुद्भिर्वा यविष्ठये मरोणे (*niyudbhirvā yaviṣṭhaye maroṇe*) (Rigveda Samhita 5-6-14-3)
+
+<!-- P3401753 -->
+Thus these ten words are used for horses and also for rays.
+
+<!-- P3401754 -->
+अथ ज्वलतिकर्माणः (*atha jvalatikarmāṇaḥ*) Now those with the sense of blazing. ज्वलतो नामधेयानि (*jvalato nāmadheyāni*) The names of the blazing.
+
+<!-- P3401755 -->
+The eleven words given below are words with the sense of jvalati, shines.
+
+<!-- P3401756 -->
+(1) भ्राजते (*bhrājate*) (2) भ्राशते (*bhrāśate*) (3) भ्राश्यति (*bhrāśyati*) (4) दीदयति (*dīdayati*) (5) शोचति (*śocati*) (6) मन्दते (*mandate*) (7) भन्दते (*bhandate*) (8) रोचते (*rocate*) (9) द्योतते (*dyotate*) (10) ज्योतते (*jyotate*) (11) द्युमत् (*dyumat*) These are the eleven words that mean to shine.
+
+<!-- P3401757 -->
+इत्येकादश ज्वलतिकर्माणः (*ityekādaśa jvalatikarmāṇaḥ*) Thus the eleven with the sense of blazing. 18
+
+<!-- P3401758 -->
+(1) भ्राजते (*bhrājate*) He now states the eleven roots that express the act of shining. टुभ्राजृ दीप्तौ (*ṭubhrājṛ dīptau*) The root bhraj, in the sense of shining, is stated in the first conjugation in the middle voice. Example: भ्राजते श्रेणिदन् (*bhrājate śreṇidan*) (Rigveda Samhita 2-2-2-3)
+
+<!-- P3401759 -->
+(2) भ्राशते (*bhrāśate*) (3) भ्राश्यति (*bhrāśyati*) The roots are टु (*ṭu*) भ्रासृ भ्राशृ (*bhrāsṛ bhrāśṛ*) दीप्तौ (*dīptau*) in the sense of shining. They are stated in the first conjugation in the middle voice. These forms arise when the verbal sign shvi comes. By the sutra पाभ्राशभ्लाश भ्रमु क्रमु त्रसि त्रुट लष (*pābhrāśabhlāśa bhramu kramu trasi truṭa laṣa*) (Panini sutra 3-1-70) the verbal sign shyan comes optionally, and then the form is bhrashyati. By Vedic usage it takes the active voice. Example: नि तिग्मानि भ्राशयन् भ्राश्यानि (*ni tigmāni bhrāśayan bhrāśyāni*) (Rigveda Samhita 8-6-20-5). According to Madhava, things such as bitumen are called भ्राश्यानि (*bhrāśyāni*). There is a variant reading भ्लाश्यति (*bhlāśyati*).
+
+<!-- P3401760 -->
+(4) दीदयति (*dīdayati*) This is a root stated in the Nirukta (10-99). Or the root दिधीज् (*didhīj*) in the sense of दीप्तिदेवनयोः (*dīptidevanayoḥ*) shining and playing is stated in the second conjugation in the middle voice. By a reversal the letter dh is replaced by d. By the sutra बहुलम् छंदसि (*bahulam chandasi*) (Panini sutra 2-4-73) the dropping of the verbal sign shap does not occur. By Vedic usage the active ending comes. Example: यो अनिध्मो दीदयदप्स्वंतः (*yo anidhmo dīdayadapsvantaḥ*) (Rigveda Samhita 7-2-24-4)
+
+<!-- P3401761 -->
+(5) शोचति (*śocati*) The root is शुच (*śuca*) in the sense of शोके (*śoke*) grieving; first conjugation, active voice. Because roots have many meanings, it should be understood that it also has the sense of shining. Example:
+
+<!-- P3401762 -->
+अजस्रेण शोचिषा शोशुचान (*ajasreṇa śociṣā śośucāna*) (Rigveda Samhita 5-2-7-4)
+
+<!-- P3401763 -->
+(6) मन्दते (*mandate*) The root is मदि (*madi*) in the sense of स्तुतिमोद मद स्वप्नकांतिगतिषु (*stutimoda mada svapnakāntigatiṣu*), praise, joy, intoxication, sleep, brilliance and going. Here, as before, the sense of shining is to be stated. Because it has the marker i, the augment num has come. First conjugation, middle voice. A Vedic passage has to be sought.
+
+**Progress note:** Done through PDF page 314
