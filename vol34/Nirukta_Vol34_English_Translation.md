@@ -7043,4 +7043,146 @@ Here the ocean (the sky) is said to be one of good motion,
 <!-- P3402276 -->
 सुपर्णं वस्ते मृगो अस्या दंतो गोभिः सन्नद्धा पतति प्रसूता (*suparṇaṃ vaste mṛgo asyā danto gobhiḥ sannaddhā patati prasūtā*) The deer wears the fair-winged one; its tooth is bound with cows, it flies, sent forth. (Rigveda Samhita 6-75-11)
 
-**Progress note:** Done through PDF page 427
+<!-- done W0091 (PDF pp. 428-433) -->
+<!-- P3402277 -->
+In the Rik cited in the Nirukta (9-19) it is also explained as an arrow with beautiful flight. In the present Rik, in the divine aspect the rays are explained as being of beautiful flight, and in the aspect of the self the senses are explained as being of beautiful flight. When it says सुपर्णा अभिस्वरंति (*suparṇā abhisvaranti*), one must examine what meanings are indicated in the divine aspect and in the aspect of the self.
+
+<!-- P3402278 -->
+For the word अभिस्वरंति (*abhisvaranti*) the author of the Nirukta gives the meaning अभिप्रयंति (*abhiprayanti*). Durga, explaining these, says (स्वृशब्दोपतापयोः (*svṛśabdopatāpayoḥ*)) that it is formed from the root sri in the sense of heating, and the sense is that they make all beings hot. That is, by sucking up the moisture in the earth they make the earth hot. This does not appear natural. Therefore he shows another derivation of it too and gives a second meaning: अथ अभिमुख्येन रसान् गृहीत्वा आदित्य मंडलं प्रयांति (*atha abhimukhyena rasān gṛhītvā āditya maṇḍalaṃ prayānti*) now, taking up the moisture, they go facing the orb of the sun. In both meanings the taking up of moisture is the main point; according to the first explanation it applies to heating the earth. But since the devotion of the rays to protecting the world is described here, it is more fitting that, for the performance of that duty and from knowledge of their duty (vidatha), they carry that moisture to the sun and gather it there, so as to be favourable to the falling of rain again. In the Rik Samhita this word is used in two senses. First,
+
+<!-- P3402279 -->
+रथानां न ये (*rathānāṃ na ye*) 1 **NOTE** राः सनाभयो जिगीवांसो न शूरा अभिद्यवः (*rāḥ sanābhayo jigīvāṃso na śūrā abhidyavaḥ*) Like chariots, of one nave, like heroes who have conquered, radiant on every side; वरेयवो न मर्या घृतप्रुषोऽभिस्वर्तारो अर्कं न सुष्टुभः (*vareyavo na maryā ghṛtapruṣo 'bhisvartāro arkaṃ na suṣṭubhaḥ*) like men desiring a boon, sprinkling ghee, they sing out around, like good praisers the hymn.
+
+<!-- P3402280 -->
+(Rigveda Samhita 10-78-4)
+
+<!-- P3402281 -->
+In this Rik, अभिस्वर्तार अभितः शब्दयितारः (*abhisvartāra abhitaḥ śabdayitāraḥ*) abhisvartarah means those who sound around, one who recites words of praise; therefore the word अभिस्वर (*abhisvara*) comes to mean words of praise. Likewise,
+
+<!-- P3402282 -->
+नेमिं नमंति चक्षसा मेषं विप्रा अभिस्वरा (*nemiṃ namanti cakṣasā meṣaṃ viprā abhisvarā*) The sages bend the wheel-rim with their eye, the ram, with a sounding hymn; सुदीतयो वो अद्रुहोऽपि कर्णे तरस्विनः समृक्वभिः (*sudītayo vo adruho 'pi karṇe tarasvinaḥ samṛkvabhiḥ*) you of good light, without malice, swift, in the ear with the singers.
+
+<!-- P3402283 -->
+(Rigveda Samhita 8-97-12)
+
+<!-- P3402284 -->
+here too अभिस्वरा अभिस्वरणेन स्तोत्रेण (*abhisvarā abhisvaraṇena stotreṇa*) abhisvara means by a sounding, by a hymn of praise. Besides this, it is also used in the sense of mutual following.
+
+<!-- P3402285 -->
+एकपाद्भ्यो द्विपदो वि चक्रमे द्विपात्त्रिपादमभ्येति पश्चात् (*ekapādbhyo dvipado vi cakrame dvipāttripādamabhyeti paścāt*) From the one-footed he strode to the two-footed; the two-footed goes up to the three-footed behind. चतुष्पदेति द्विपदामुभिस्वरे संपश्यन् पंक्तीरुपतिष्ठमानः (*catuṣpadeti dvipadāmubhisvare sampaśyan paṅktīrupatiṣṭhamānaḥ*) The four-footed comes to the two-footed, looking on in the meeting, approaching the rows.
+
+<!-- P3402286 -->
+(Rigveda Samhita 10-117-8)
+
+<!-- P3402287 -->
+27 **NOTE** In this Rik, to explain that the superior and the inferior are in mutual regard and in mutual following, it is described as अभिस्वरे संपश्यन् (*abhisvare sampaśyan*). Here the word abhisvara means approaching. It means going to meet, or going following. In the present Rik both meanings can be applied. How? As in,
+
+<!-- P3402288 -->
+शीर्ष्णः क्षीरं दुह्रते गावो अस्य वब्रिं वसाना उदकं पदापुः (*śīrṣṇaḥ kṣīraṃ duhrate gāvo asya vabriṃ vasānā udakaṃ padāpuḥ*) From his head the cows yield milk, clothed in his form, they have obtained water with their foot.
+
+<!-- P3402289 -->
+(Rigveda Samhita 1-164-7)
+
+<!-- P3402290 -->
+As explained in the preceding Rik of this same hymn, the rays of the sun, in carrying out the sun's duty, serve him by pouring down water and again drawing up water and bringing it to the sun. They know his mind and do their duties; they draw water from the earth, go facing him, and make it favourable to the falling of rain again; as thus described, here also अमृतस्य भागं अभिस्वरंति (*amṛtasya bhāgaṃ abhisvaranti*) the sense may be that they draw up the portion of water (knowing their duty) and bring it to him; or that by their hymn of praise, which is their form of service, and by approaching him with water, they impelled him to pour down rain again.
+
+<!-- P3402291 -->
+Of amrita: in the divine aspect the word amrita is explained as water. The author of the Nirukta reads this word among the names of water (Nighantu 2-24), and in explaining this Rik too he has taken it as उदकस्य (*udakasya*) of water (Nighantu 3-12).
+
+<!-- P3402292 -->
+तस्य ये प्रांचो रश्मयः (*tasya ye prāñco raśmayaḥ*) Its eastern rays ... **NOTE** ता अमृता आप्तः (*tā amṛtā āptaḥ*) those are the immortal waters.
+
+<!-- P3402293 -->
+(Chandogya Upanishad 2-1-2)
+
+<!-- P3402294 -->
+In the Chandogya Upanishad, where the relation between the sun and the waters is told, the word आपः (*āpaḥ*) has the qualifier अमृताः (*amṛtāḥ*). Shankaracharya explains this as विमृतार्त्याद्यंतरसवत्य आपो भवंति (*vimṛtārtyādyantarasavatya āpo bhavanti*): the waters have a flavour free from death and the like. Continuing this,
+
+<!-- P3402295 -->
+In the aspect of the self: just as the author of the Nirukta explains अमृतस्य (*amṛtasya*) (अमरधर्माणः (*amaradharmāṇaḥ*), of immortal nature) as ज्ञानस्य (*jñānasya*), of knowledge, Sayana too explains it so and adds a qualification. He shows a difference between consciousness limited by objects and consciousness limited by mental modifications. This explanation is like that in
+
+<!-- P3402296 -->
+द्वे अक्षरे ब्रह्मपरे त्वनंते विद्याविद्ये निहिते यत्र गूढे (*dve akṣare brahmapare tvanante vidyāvidye nihite yatra gūḍhe*) In the imperishable, infinite, supreme Brahman, knowledge and ignorance are hidden, placed. क्षरं त्वविद्या ह्यमृतं तु विद्या विद्याविद्ये ईशते यस्तु सोऽन्यः (*kṣaraṃ tvavidyā hyamṛtaṃ tu vidyā vidyāvidye īśate yastu so 'nyaḥ*) Ignorance is perishable, knowledge is immortal; he who rules both knowledge and ignorance is other.
+
+<!-- P3402297 -->
+(Shvetashvatara Upanishad 5-1)
+
+<!-- P3402298 -->
+In the imperishable and infinite supreme Brahman, knowledge and ignorance are placed. Of these, ignorance is perishable and knowledge is immortal; as this difference is shown, here too a difference is shown between consciousness limited by objects and consciousness limited by mental modifications. The self is the support of both; therefore, यत्र यस्मिन्नात्मनि अभिस्वरंति (*yatra yasminnātmani abhisvaranti*) where, that is in which self, they sing out: the self, the one support of both, is described.
+
+<!-- P3402299 -->
+अनिमेषं (*animeṣaṃ*) Animesham: in the sense relating to water it means incessantly, and in the sense relating to knowledge it means that which is without winking.
+
+<!-- P3402300 -->
+धीरः पाकमत्रा विवेश (*dhīraḥ pākamatrā viveśa*) For this Sayana gives two explanations. First: स परमेश्वरः धीरः समाधिनिष्ठः सर्वदा अविक्रियो मां पाकं परि पक्वमनस्कं यागादिना अपगतरजस्तमस्कत्वेजन दर्पणवदतिनिर्मलसत्त्वोपस्कृतमनस्कं मां आ विवेश (*sa parameśvaraḥ dhīraḥ samādhiniṣṭhaḥ sarvadā avikriyo māṃ pākaṃ pari pakvamanaskaṃ yāgādinā apagatarajastamaskatvejana darpaṇavadatinirmalasattvopaskṛtamanaskaṃ māṃ ā viveśa*) That supreme lord, steady, firm in concentration, ever unchanging, has entered me, who am ripe in mind, whose mind, with darkness and passion removed by sacrifice and the like, is adorned with a mirror-like, very pure sattva. That is, the supreme lord, firm in concentration, has entered me, whose mind is ripened, filled with the quality of sattva, and very pure like a mirror, since the qualities of passion and darkness have been destroyed by sacrifices and other good acts. And second,
+
+<!-- P3402301 -->
+यद्वा, अपरिपक्वमनाः अहं पूर्वं अज्ञानवशायां पदस्यः ईश्वरोऽस्तीति अविद्वान् ततः परमुस्ति कश्चिस्सर्वज्ञः (*yadvā, aparipakvamanāḥ ahaṃ pūrvaṃ ajñānavaśāyāṃ padasyaḥ īśvaro 'stīti avidvān tataḥ paramusti kaścissarvajñaḥ*) Or: I, of unripe mind, formerly under the sway of ignorance, did not know that there is a lord; then there is some omniscient one beyond. **NOTE** पश्चाद्गुरुशास्त्राभ्यां स विवाहमुस्मीति मत्वा (*paścādguruśāstrābhyāṃ sa vivāhamusmīti matvā*) afterwards, through the teacher and the scripture, thinking "I am he", **NOTE** परिपूर्णः परमात्माभवं (*paripūrṇaḥ paramātmābhavaṃ*) I became the full supreme self. He has explained the meaning thus: in the earlier stage of the practice of knowledge, keeping the notion of difference that I am one and the lord another, and afterwards, by study of the scriptures and the teacher's instruction, giving up the feeling of difference and with the feeling अहमुस्मि (*ahamusmi*) (I am), I attained unity with the lord. According to the second meaning, how the word paka means one of unripe mind was shown in the fifth Rik of this same hymn, in explaining the sentence पाकः पृज्छामि मनसा विजानन् (*pākaḥ pṛjchāmi manasā vijānan*). The author of the Nirukta also explains this and states पाकः पक्तव्यो भवति विपक्वप्र आत्मेत्यात्मगतिमाचष्टे (*pākaḥ paktavyo bhavati vipakvapra ātmetyātmagatimācaṣṭe*).
+
+<!-- P3402302 -->
+Thus the twelfth section. Here the twelfth section is concluded.
+
+<!-- P3402303 -->
+Now the thirteenth section. The thirteenth section.
+
+<!-- P3402304 -->
+बहुनामान्युराणि द्वादश (*bahunāmānyurāṇi dvādaśa*) The following twelve are names for many. बहु कस्मा प्रभवतीति सतो (*bahu kasmā prabhavatīti sato*) Why is it bahu? Because it prevails. ह्रस्वनामान्युत्तराण्येकादश (*hrasvanāmānyuttarāṇyekādaśa*) The following eleven are names for small. ह्रस्वो ह्रसतेर्मह- न्नामान्युत्तराणि पंचविंशतिर्महान् कस्मान् मानेनात्य जहातीति शाकपूणिर्महनीयो भवतीति वा (*hrasvo hrasatermaha- nnāmānyuttarāṇi pañcaviṃśatirmahān kasmān mānenātya jahātīti śākapūṇirmahanīyo bhavatīti vā*) Hrasva is from the root hras (to shrink). The following twenty-five are names for great. Why is mahan so called? Shakapuni says: because it does not leave off with measure; or because it is to be honoured. तत्र ववक्षत विवक्षस इत्येते वक्तेर्वा वहतेर्वा साभ्या- साद् (*tatra vavakṣata vivakṣasa ityete vaktervā vahatervā sābhyā- sād*) Among these, vavakshatha and vivakshase are from the root vac or from the root vah, with reduplication. गृहनामान्युत्तराणि द्वाविंशतिर्गृहाः कस्माद् गृण्हंतीति सतां (*gṛhanāmānyuttarāṇi dvāviṃśatirgṛhāḥ kasmād gṛṇhantīti satāṃ*) The following twenty-two are names for house. Why are houses called griha? Because they take in (grihnanti) the good; परिचरणकर्माण उत्तरे धातवो दश (*paricaraṇakarmāṇa uttare dhātavo daśa*) the following ten roots denote service. सुखनामान्युत्तराणि विंशतिः सुखं कस्मात् सहितं खेभ्यः खं पुनः खनते (*sukhanāmānyuttarāṇi viṃśatiḥ sukhaṃ kasmāt sahitaṃ khebhyaḥ khaṃ punaḥ khanate*) The following twenty are names for happiness. Why is it sukha? It is joined with the senses (kha); kha is again from the root khan (to dig). रूपनामान्युत्तराणि षोडश रूपं रोचतेः (*rūpanāmānyuttarāṇi ṣoḍaśa rūpaṃ rocateḥ*) The following sixteen are names for form. Rupa is from the root ruch (to shine). प्रशस्यनामान्युत्तराणि दश प्रज्ञा- नामान्युत्तराण्येकादश (*praśasyanāmānyuttarāṇi daśa prajñā- nāmānyuttarāṇyekādaśa*) The following ten are names for the praiseworthy; the following eleven are names for understanding. सत्यनामान्युत्तराणि षट् सत्यं कस्मात् सत्सु तायते सत्प्रभवं भवस्तीति वा (*satyanāmānyuttarāṇi ṣaṭ satyaṃ kasmāt satsu tāyate satprabhavaṃ bhavastīti vā*) The following six are names for truth. Why is it satya? Because it extends among the good, or because it is the origin of the good. अष्टा उत्तराणि पदानि (*aṣṭā uttarāṇi padāni*) The following eight words, पश्यतिकर्माण उत्तरे धातवश्चायति प्रभृतीनि च (*paśyatikarmāṇa uttare dhātavaścāyati prabhṛtīni ca*) the following roots that denote seeing, and chayati and the rest, नामान्यामिश्राणि नवोत्तराणि पदानि (*nāmānyāmiśrāṇi navottarāṇi padāni*) the following nine mixed names and words, सर्वपद समाम्नायाघात (*sarvapada samāmnāyāghāta*) the whole collection of words ends. उपमा यदतत्तत सदृ- शमिति गार्ग्यस्तदासां कर्म ज्यायसा वा गुणेन प्रख्यातत- मेनवा कनीयांसं वा प्रख्यातं वोपमिमीतेथापि कनीयसा ज्यायांसम् (*upamā yadatattata sadṛ- śamiti gārgyastadāsāṃ karma jyāyasā vā guṇena prakhyātata- menavā kanīyāṃsaṃ vā prakhyātaṃ vopamimītethāpi kanīyasā jyāyāṃsam*) A comparison (upama) is, says Gargya, a likeness of what is not that to that. Its function is to compare a lesser, or a well-known one, with a greater or more famous quality; or again, the greater with the lesser (13).
+
+<!-- P3402305 -->
+बहुनामान्युत्तराणि द्वादश (*bahunāmānyuttarāṇi dvādaśa*) The following twelve are names for many (1).
+
+<!-- P3402306 -->
+(1) उरु (*uru*) (2) तुवि (*tuvi*) (3) पुरु (*puru*) (4) भूरि (*bhūri*) (5) शश्वत् (*śaśvat*) (6) विश्वम् (*viśvam*) (7) परीणसा (*parīṇasā*) (8) व्यानशिः (*vyānaśiḥ*) (9) शतम् (*śatam*) (10) सहस्रम् (*sahasram*) (11) सलिलम् (*salilam*) (12) कुवित् (*kuvit*) These twelve words denote a large quantity, much, abundance.
+
+<!-- P3402307 -->
+इति द्वादश बहुनामानि (*iti dvādaśa bahunāmāni*) Thus twelve names for many (1).
+
+<!-- P3402308 -->
+(1) उरु (*uru*) Uru. He states the twelve names that give the sense of abundance. The word uru has been explained among the names of the earth. The meaning is that by it the small is covered. Example: (Rigveda Samhita 6-5-26-1) “उरुक्रदुरुणस्कृधि (*urukraduruṇaskṛdhi*)” (2) तुवि (*tuvi*) Tuvi. This is a root from the sutras. It is stated in the sense of growth. By the sutra अच इः (*aca iḥ*) (Unadi 4-134) the suffix i. The meaning is that which has grown. ‘तुविजाता उरुक्षया (*tuvijātā urukṣayā*)’ (Rigveda Samhita 1-1-4-4).
+
+<!-- P3402309 -->
+(3) पुरु (*puru*) Puru. The root pri means to protect and to fill. By the sutra प्रभिदिव्यधिगधि (*prabhidivyadhigadhi*) (Unadi 1-23) the suffix ku. The letter k is a marker and is lost. By the sutra उदोष्ठ्यपूर्वस्य (*udoṣṭhyapūrvasya*) (Panini sutra 7-1-102) the vowel becomes u. When r follows, it becomes puru; the meaning is that which is full. “पुरुभुजा चनस्यतम् (*purubhujā canasyatam*)” (Rigveda Samhita 1-1-5-1).
+
+<!-- P3402310 -->
+(4) भूरि (*bhūri*) Bhuri. After the root bhu, by the sutra अदिशदि भूशुभिभ्यः क्त्रिन् (*adiśadi bhūśubhibhyaḥ ktrin*) (Unadi 4-65) the suffix ktrin. Because it has a k marker, guna does not come. It becomes a giver of favour to all. “यत्र गावो भूरिशृंगा अयासः (*yatra gāvo bhūriśṛṅgā ayāsaḥ*)” (Rigveda Samhita 2-2-24-5).
+
+<!-- P3402311 -->
+(5) शश्वत् (*śaśvat*) Shashvat. The root shvi, which has a marker u and o, means going and growth. By the sutra संश्चतृंप (*saṃścatṛmpa*) **NOTE** doubling; the vowels i and v of the reduplicative syllable take a; the d marker and the high accent on the first syllable are irregularly established. It grows; it is approached by all. “अहं धनानि संजयामि शश्वतः (*ahaṃ dhanāni sañjayāmi śaśvataḥ*)” (Rigveda Samhita 8-1-5-1); “याश्चिद्धि शश्वता तना (*yāściddhi śaśvatā tanā*)” (Rigveda Samhita 1-2-21-1).
+
+<!-- P3402312 -->
+(6) विश्वम् (*viśvam*) (7) परीणसा (*parīṇasā*) (8) व्यानशिः (*vyānaśiḥ*) The root ash means to pervade. When the prefix vi precedes, by the Bhashya-varttika उत्सगतः छंदसि गमादिभ्यो दर्शनात् (*utsagataḥ chandasi gamādibhyo darśanāt*) the suffix ki. Doubling and the rest by its behaving like the perfect. When the reduplicative syllable is lengthened by the sutra अत आदेः (*ata ādeḥ*), the augment nut comes by the sutra अश्नोतेश्च (*aśnoteśca*). The meaning is that which pervades in various ways. ‘व्यानशिः पवसे सोमधर्मभिः (*vyānaśiḥ pavase somadharmabhiḥ*)’ (Rigveda Samhita 9-3-12-5)
+
+<!-- P3402313 -->
+(9) शतम् (*śatam*) Shatam. By the sutra पंक्तिविंशतित्रिंशत् चत्वारिंशत् पंचाशत्षष्ठि सप्तत्यशीतिनवति शतम् (*paṅktiviṃśatitriṃśat catvāriṃśat pañcāśatṣaṣṭhi saptatyaśītinavati śatam*) (Panini sutra 5-1-59) the numbers that exceed by ten, up to one hundred, are irregularly formed. Because the Nirukta (3-10) has irregularly formed दशदशतः (*daśadaśataḥ*), the word shata also has the sense of many. Example: ‘वाजयामः शतक्रतो (*vājayāmaḥ śatakrato*)’ (Rigveda Samhita 1-1-8-4).
+
+<!-- P3402314 -->
+(10) सहस्रम् (*sahasram*) Sahasram. The word सहस् (*sahas*) has been explained among the names of strength (2-2-17). After the word sahas the suffix ra has come in the sense of possession. Though small, it has a future power in it. Example: ‘सहस्राक्षरा परमे व्योमन् (*sahasrākṣarā parame vyoman*)’ (Rigveda Samhita 2-3-21-1).
+
+<!-- P3402315 -->
+(11) सलिलम् (*salilam*) Salilam. This has been explained among the names of water (1-12-7). Like water, it is approached by all. ‘अप्रकेतं सलिलं सर्वमा इदम् (*apraketaṃ salilaṃ sarvamā idam*)’ (Rigveda Samhita 8-7-12-3). Haradatta has said that salila means many.
+
+<!-- P3402316 -->
+(12) कुवित् (*kuvit*) Kuvit. This is a particle. ‘कुवित् सोमस्याप्रामिति (*kuvit somasyāprāmiti*)’ (Rigveda Samhita 6-6-26-2)
+
+<!-- P3402317 -->
+Thus there are twelve names for many (1).
+
+<!-- P3402318 -->
+Separator.
+
+<!-- P3402319 -->
+बहु कस्मात् प्रभवतीति सतः (*bahu kasmāt prabhavatīti sataḥ*) Why is it bahu? Because it prevails (2).
+
+<!-- P3402320 -->
+Because the word bahu exerts influence, these are called bahu. Likewise uru means extent, tuvi means growth, puru means fully, and so on; these meanings indicate bahu, many, abundantly.
+
+<!-- P3402321 -->
+ह्रस्वनामानुत्तराण्येकादश (*hrasvanāmānuttarāṇyekādaśa*) The following eleven are names for small (3).
+
+<!-- P3402322 -->
+(1) ऋहन् (*ṛhan*) (2) ह्रस्वः (*hrasvaḥ*) (3) निष्टृष्टः (*niṣṭṛṣṭaḥ*) (4) मायुकः (*māyukaḥ*) (5) प्रतिष्ठा (*pratiṣṭhā*) (6) कृधु (*kṛdhu*) (7) वभ्रकः (*vabhrakaḥ*) (8) दभ्रम् (*dabhram*) (9) अर्भकः (*arbhakaḥ*) (10) क्षुल्लकः (*kṣullakaḥ*) (11) अल्पः (*alpaḥ*) These eleven words denote smallness, little, minute.
+
+<!-- P3402323 -->
+इत्येकादश ह्रस्वनामानि (*ityekādaśa hrasvanāmāni*) Thus eleven names for small (2).
+
+**Progress note:** Done through PDF page 433
