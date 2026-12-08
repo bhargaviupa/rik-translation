@@ -9765,7 +9765,7 @@ May riches worthy of laudation come, Savitri to us : riches that are in the best
 
 In this Ṛk there are praises of Savitṛ, of Indra, and of a deity called Parvata, said to be Indra's friend.
 
-## Sūkta 38 (Maṇḍala 2)
+## Sūkta 38 (Maṇḍala 7)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
