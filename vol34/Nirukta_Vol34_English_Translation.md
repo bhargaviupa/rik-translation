@@ -4036,4 +4036,77 @@ It is irregularly formed by the suffix ran added to the root ruch, meaning to sh
 <!-- P3401289 -->
 (6) गांधर्वी ॥ (*gāndharvī ‖*) Gandharvi. ‘ गविगंध्यज्यज्ञो वः ’ । (*‘ gavigandhyajyajño vaḥ ’ |*) "In go, gandhi, ajya, jna, the suffix va." धृञ्-धारणे (*dhṛñ-dhāraṇe*) (root dhri, to hold; first class, ubhayapadi) इत्यस्मात् गोशब्दोपपदात् वप्रत्ययः (*ityasmāt gośabdopapadāt vapratyayaḥ*) from this, with the word go as the preceding member, the suffix va; उपपदस्य गमादेशः, (*upapadasya gamādeśaḥ,*) the preceding member is replaced by gam; गंधर्वः, (*gandharvaḥ,*) gandharva; गोर्यज्ञस्य धारयितेंद्रः ॥ (*goryajñasya dhārayitendraḥ ‖*) Indra, the upholder of the cow or the sacrifice.
 
-**Progress note:** Done through PDF page 248
+<!-- done W0053 (PDF pp. 248-250) -->
+<!-- P3401290 -->
+The suffix va is added to the root dhri, meaning to hold, when the word go is the preceding member, and the word go is replaced by gam. With the suffix as the cause, guna for the ri of the root: gandharva. The word go here means the sacrifice. Indra, who nourishes the sacrifice, is Gandharva. Bhoja states the suffix va for the root gandha, meaning to injure, and the augment ra for the root: गंधयते हिनस्ति देवशत्रून्. (*gandhayate hinasti devaśatrūn.*) "he injures, he harms the enemies of the gods". The meaning is Indra, who destroys the enemies of the gods. In the sense of "belonging to him", the suffix an is added by the sutra ‘ तस्येदम् ’ (*‘ tasyedam ’*). The a is dropped. Vriddhi of the first vowel. In the feminine, jish by the sutra ‘ टिड्ढाणञ्—’ (*‘ ṭiḍḍhāṇañ—’*). This meaning is also explained in the Brahmana: the meaning is the mantras and the like connected with Indra. In the Aitareya Brahmana it is said that Soma is the king of the gandharvas, that he is the singer of the gods, and that speech connected with him is gandharvi. Vedic passage for this:
+
+<!-- P3401291 -->
+“तां गंधर्वो ऽवदीत् गर्भे अंतः (*tāṃ gandharvo 'vadīt garbhe antaḥ*)” “Gandharva spoke to her within the womb.” “अग्निर्गांधर्वीं पथ्यामृतस्य (*agnirgāndharvīṃ pathyāmṛtasya*)” (Rigveda Samhita 8-3-15-6) Agni, the gandharvi, the path of the truth.
+
+<!-- P3401292 -->
+(7) गभीरा । (*gabhīrā |*) Gabhira. (8) गंभीरा ॥ (*gambhīrā ‖*) Gambhira. भीयंते रातीति भीराः । (*bhīyante rātīti bhīrāḥ |*) "Those who give fear are bhira." “आतोऽनुपसर्गे कः (*āto 'nupasarge kaḥ*)” गवां भीरा गभीरा च । (*gavāṃ bhīrā gabhīrā ca |*) The bhira of cows is gabhira. पृषोदरादित्वात् गो शब्दस्य गभावो गंभावश्च ॥ (*pṛṣodarāditvāt go śabdasya gabhāvo gambhāvaśca ‖*) Because of the prishodara group, the word go becomes gabha and gambha.
+
+<!-- P3401293 -->
+When the word bhi is the preceding member, the suffix ka is added to the root ra. Genitive tatpurusha compound: "of cows, bhira". Since it belongs to the prishodara group, the word go is replaced by ga and gam. By the mere hearing of thunder, roaring and similar speech of the middle region, the suffix iran is added to the root gam; the augment num and the optional dropping of the m of the root are irregularly formed. The meaning is: that which goes in the sacrifice, that which is reached by those who seek knowledge. Or the root is gadhri, meaning to stand firm, to desire, and to string together. For these, the substitution of bh as the final letter, shortening, and optionally the augment num are irregularly stated, and the form gabhira results. The meaning is that speech is established in its own place, is desired by living beings, and is strung together in prose, verse and the like. An example for the words gambhira and gabhira must be sought.
+
+<!-- P3401294 -->
+(9) मंद्रा । (*mandrā |*) Mandra. मदि-स्तुतिमोदमद स्वप्नकांतिगतिषु (*madi-stutimodamada svapnakāntigatiṣu*) (root madi, in the senses of praise, joy, intoxication, sleep, beauty and going; first class, atmanepada) गच्छति स्वाभिधेयं प्राप्नोति ॥ (*gacchati svābhidheyaṃ prāpnoti ‖*) it goes, it reaches its own meaning.
+
+<!-- P3401295 -->
+The Unadi suffix rak is added to the root madi, which has the meaning of praise and so on. Since the root is marked with i, the augment num. Because it ends in a, tap in the feminine. It reaches its own meaning; the meaning is that it is reached by those who seek the meaning. Example:
+
+<!-- P3401296 -->
+स मंद्रया च जिह्वया (*sa mandrayā ca jihvayā*) (Rigveda Samhita 5-2-22-3)
+
+<!-- P3401297 -->
+(10) मंद्राजनी ॥ (*mandrājanī ‖*) Mandrajani. मंद्रशब्दो व्याख्यातः । (*mandraśabdo vyākhyātaḥ |*) The word mandra has been explained. ‘अज-गतिक्षेपणयोः’ । (*‘aja-gatikṣepaṇayoḥ’ |*) "The root aja, in the senses of going and throwing." ल्युट् । (*lyuṭ |*) The suffix lyut. पिप्पल्यादिषु द्रष्टव्यम् ॥ (*pippalyādiṣu draṣṭavyam ‖*) It is to be seen in the group beginning with pippali.
+
+<!-- P3401298 -->
+The word mandra has been explained before. With the word mandra as the preceding member, the suffix lyut is added to the root aja, which gives the meaning of going and throwing. It is replaced by ana. In the feminine, since it is read in the pippali group, jish. That speech which has a mandra (deep) movement, and throwing, that is, impulsion and utterance, is mandrajani. Example:
+
+<!-- P3401299 -->
+मंद्राजनी चोदते अंतरासनि (*mandrājanī codate antarāsani*) (Rigveda Samhita 7-2-31-2)
+
+<!-- P3401300 -->
+(11) वाशी ॥ (*vāśī ‖*) Vashi. वाशृ-शब्दे (*vāśṛ-śabde*) (root vashri, to sound; fourth class, atmanepada) ‘ वसिवपियराजिव्रजि—’ (*‘ vasivapiyarājivraji—’*) (Unadi 4-123) इति इञ् कर्तरि कारके वा दृश्यते वाशिः । (*iti iñ kartari kārake vā dṛśyate vāśiḥ |*) thus the suffix in, either in the sense of the agent or otherwise; it is seen: vashi. कृदिकारादक्तिनः इति जीष् वाशी ॥ (*kṛdikārādaktinaḥ iti jīṣ vāśī ‖*) By "from a krit ending in i, other than ktin", jish: vashi.
+
+<!-- P3401301 -->
+The Unadi suffix i is added to the root vash, meaning sound. Since it is a krit word ending in i, jish in the feminine. That which sounds is vashi, speech. Or, that which is praised and so on, as before. Example:
+
+<!-- P3401302 -->
+ते वाशीमंत इष्मिणो अभीशवो (*te vāśīmanta iṣmiṇo abhīśavo*) (Rigveda Samhita 1-6-13-6); ‘ वाशीभिस्त क्षताश्मन्मयोभिः (*‘ vāśībhista kṣatāśmanmayobhiḥ*) (Rigveda Samhita 8-5-19-4)
+
+<!-- P3401303 -->
+(12) वाणी ॥ (*vāṇī ‖*) Vani. The suffix i is added by the extended application of the rule of variety to the root vana, meaning sound. As before, since it ends in i, jish for the word vani. Example:
+
+<!-- P3401304 -->
+वाणीः पुरुहूतं धमंतीः (*vāṇīḥ puruhūtaṃ dhamantīḥ*) (Rigveda Samhita 3-2-2-10); “अभिवाणीर्ऋषीणां सप्त नूषत (*abhivāṇīrṛṣīṇāṃ sapta nūṣata*) (Rigveda Samhita 7-5-6-3)
+
+<!-- P3401305 -->
+(13) वाणीची ॥ (*vāṇīcī ‖*) Vanichi. ‘वाणीं अंचति’ (*‘vāṇīṃ añcati’*) is the analysis: "it goes to speech". With the word vani as the preceding member, the suffix kvin is added to the root anch, meaning to go and to honour, by the sutra “ऋत्विक् (*ṛtvik*) ...”. By the sutra “असिदितां— (*asiditāṃ—*)” the n is dropped.
+
+<!-- P3401306 -->
+When it is vani + anch, the a of the root is dropped by the sutra ‘अचः’ (*‘acaḥ’*). By the vartika ‘अंचतेश्छोप संख्यानम्’ (*‘añcateśchopa saṅkhyānam’*) jip. Vanichi. The meaning is that it reaches speech in the form of praise. Example:
+
+<!-- P3401307 -->
+रथे वाणीच्याहिता (*rathe vāṇīcyāhitā*) (Rigveda Samhita 4-4-15-4)
+
+<!-- P3401308 -->
+(14) वाणः ॥ (*vāṇaḥ ‖*) Vana. That which is sounded is vana. The suffix ghan is added to the root vana, meaning sound, by the sutra ‘अकर्तरिच कारके संज्ञायाम्’ (*‘akartarica kārake sañjñāyām’*). Or vanana is vana: the suffix ghan in the abstract sense. That which has vanana is vana. Since it is included in the arshas group, the suffix ach in the sense of "possessing". By ‘यस्येतिच’ (*‘yasyetica’*) the preceding a is dropped. That which is accompanied by praise is vak. Example:
+
+<!-- P3401309 -->
+दीना दक्षा वि दुहन्ति प्र वाणम् (*dīnā dakṣā vi duhanti pra vāṇam*) (Rigveda Samhita 3-6-12-4)
+
+<!-- P3401310 -->
+(15) पविः । (*paviḥ |*) Pavi. The suffix i is added to the root pun, meaning to purify, by the sutra ‘अच इः’ (*‘aca iḥ’*) (Unadi 4-134). With that as the cause, guna for the u of the root. Substitution av. As the revealed text says “पावका नः सरस्वती” (*“pāvakā naḥ sarasvatī”*) "Sarasvati the purifier of us", speech purifies us. It becomes pure by recitation. The poet says: ‘वाचं शौरिकथालापप्रसंगे पुनीमहे’ (*‘vācaṃ śaurikathālāpaprasaṅge punīmahe’*) "we purify speech in the course of conversation about the tales of Shauri (Krishna)". That which is a means of purification is also vak. Madhava also says that speech is a giver of purity to the learned. Example:
+
+<!-- P3401311 -->
+वाणस्य चोदया पविम् (*vāṇasya codayā pavim*) (Rigveda Samhita 9-1-2-1)
+
+<!-- P3401312 -->
+(16) भारती ॥ (*bhāratī ‖*) Bharati. The root is dubhrin, to hold and to nourish. To it the suffix atach is added by the sutra ‘ भमृदृशियजि ’— (*‘ bhamṛdṛśiyaji ’—*). Guna for the ri of the root. When the form is bharata, the suffix an is added in its own sense by the sutra “प्रज्ञादिभ्यश्च” (*“prajñādibhyaśca”*) (Panini sutra 5-4-38). By the sutra ‘तद्धिते’— (*‘taddhite’—*) vriddhi of the first vowel; since it ends in an, jip in the feminine. The meaning is: by pouring water it upholds the world; its meaning is borne by living beings (it becomes the instrument of business). Bharata means Agni. As the breath, it bears the oblation, it is said in the Vajasaneya. That which is connected with it is bharati. It is said in the Upanishad that Agni entered the mouth as speech. Or bharata is the name of a priest. Since it is the means of praise, that which belongs to the priest is bharati. Example:
+
+<!-- P3401313 -->
+आ भारती भारतीभिः सजोषा (*ā bhāratī bhāratībhiḥ sajoṣā*) (Rigveda Samhita 2-8-23-3)
+
+**Progress note:** Done through PDF page 250
