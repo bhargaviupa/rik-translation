@@ -8853,4 +8853,164 @@ He quotes the mantra that conveys the praise of Tarkshya. Let us in this rite ca
 <!-- P3502923 -->
 तं भृशमन्नवंतं, (*taṃ bhṛśamannavantaṃ,*) "Him, greatly possessed of food;" जूतिर्गतिः प्रीतिर्वा-देवजूतं देवगतं देवप्रीतं वा । (*jūtirgatiḥ prītirvā-devajūtaṃ devagataṃ devaprītaṃ vā |*) "juti is going or love: urged by the gods, gone to the gods, or loved by the gods;" सहस्वंतं, (*sahasvantaṃ,*) "the strong," तारयितारं रथानां, (*tārayitāraṃ rathānāṃ,*) "the carrier of chariots across," अरिष्टनेमिं पृतनाजितमाशुं स्वस्तये तार्क्ष्यमिह ह्वयेमेति । (*ariṣṭanemiṃ pṛtanājitamāśuṃ svastaye tārkṣyamiha hvayemeti |*) "the unharmed rim, the conqueror of armies, the swift; let us call Tarkshya here for our welfare." कमन्यं मध्यमादेव मवक्ष्यत् ॥ (*kamanyaṃ madhyamādeva mavakṣyat ‖*) "Whom other than the middle god would he speak of?"
 
-**Progress note:** Done through PDF page 430
+<!-- done W0084 (PDF pp. 430-436) -->
+<!-- P3502924 -->
+He explains the meaning of the mantra. He says tam, "him", because the word tya has the same sense as the word tad (the sense is "the one not well known"). Here the sense of bhrisha, "greatly", is seen. If, in connection with the verb hvayema, "let us call", the meaning "possessed of vigour" is intended, the sense is one who causes fear to enemies and makes them tremble. If the word juti is given the sense of love, the meaning is one equally loved with the gods. If the sense of going is given, then, since roots meaning going also have the sense of knowing, the meaning is one known as the foremost among the gods. Arishtanemi: one who is struck by the thunderbolt by no one. The word nemi is given among the synonyms of the thunderbolt (Nighe 2-3-25). Tarkshya: when this word is well known to mean Garuda, he shows the answer to the doubt that may arise whether this mantra can praise him. Because of the qualities mentioned before, what other god than the middle god Vayu does it support? The meaning is that, since the deeds of strength and the like belong to Indra, it is Vayu who is set forth.
+
+<!-- P3502925 -->
+तस्यैषा अपरा भवति ॥ (*tasyaiṣā aparā bhavati ‖*) "Of him is this other verse." 28.
+
+<!-- P3502926 -->
+Another mantra, to be stated next, also becomes the proof that this is the praise of the middle Tarkshya and not the praise of Garuda. Because the earlier mantra mentions a deed of strength, it becomes a ground of doubt. The king of birds, like Indra, is well known to be mighty. Since in the next mantra the rain-making act of Tarkshya is set forth, and that is a mark of the middle god, it becomes clear that Tarkshya here means the god Vayu.
+
+<!-- P3502927 -->
+त्यमू षु वाजिनं देवजूतं सहावानं तरुतारं रथानां । (*tyamū ṣu vājinaṃ devajūtaṃ sahāvānaṃ tarutāraṃ rathānāṃ |*) "Him indeed, the swift, urged on by the gods, the mighty, the carrier of chariots across," अरिष्टनेमिं पृतनाजमाशुं स्वस्तये तार्क्ष्यमिहा हुवेमु ॥ (*ariṣṭanemiṃ pṛtanājamāśuṃ svastaye tārkṣyamihā huvemu ‖*) "the unharmed rim, the conqueror of armies, the swift Tarkshya, let us call here for our welfare."
+
+<!-- P3502928 -->
+We call and invoke with prayer, for the welfare and prosperity of ourselves, the god called Suvarna, who is Tarkshya, or the son of Triksha: the very famous one, endowed with power, entreated by the gods for the bringing of Soma, or worthy of the gods' love; the defeater of enemies, the one who in battle wins the enemies' chariot; the one with an unharmed, that is unobstructed, chariot or weapon, or the father of one called Arishtanemi; the conqueror of enemy armies, and the swift-moving one.
+
+<!-- P3502929 -->
+We have explained the derivation of the word Tarkshya in the introduction to the 144th hymn of this same mandala. The explanation that Yaska gives for this verse is as follows.
+
+<!-- P3502930 -->
+Him. भृतमन्नवंतं । (*bhṛtamannavantaṃ |*) "Rich in food." जूतिर्गतिः प्रीतिर्वा । (*jūtirgatiḥ prītirvā |*) "Juti is going or love." देवगतं देवप्रीतं वा । (*devagataṃ devaprītaṃ vā |*) "Gone to the gods, or loved by the gods." सहस्वंतं तारायितारं रथासामरिष्टनेमिं पृतनाजितमाशुं स्वस्तये तार्क्ष्यमिह ह्वयेमेति । (*sahasvantaṃ tārāyitāraṃ rathāsāmariṣṭanemiṃ pṛtanājitamāśuṃ svastaye tārkṣyamiha hvayemeti |*) "The strong, the carrier across, of chariots, the unharmed rim, the conqueror of armies, the swift; let us call Tarkshya here for our welfare." कमन्यं मध्यमादेवनुवक्ष्यत् ॥ (*kamanyaṃ madhyamādevanuvakṣyat ‖*) "Whom other than the middle god would he go on to speak of?"
+
+<!-- P3502931 -->
+(Ni. 10-28)
+
+<!-- P3502932 -->
+Since there is no difference between the meaning given by Yaska and the explanation of Sayana, there is no need to explain the meaning of the Nirukta. Its meaning is just as in the word-by-word meanings we have written. To explain the matter of this deity, Yaska has taken the third verse of this hymn as an example and has given its explanation also. That is explained in the special topics of the third verse.
+
+<!-- P3502933 -->
+Thus the twenty-eighth section in the tenth chapter of the Nirukta composed by the revered sage Yaska is concluded.
+
+<!-- P3502934 -->
+Now the twenty-ninth section (khanda).
+
+<!-- P3502935 -->
+The twenty-ninth section follows.
+
+<!-- P3502936 -->
+सद्यश्चिद्यः शवसा पंचकृष्टीः सूर्य इव ज्योतिषापस्ततान । (*sadyaścidyaḥ śavasā pañcakṛṣṭīḥ sūrya iva jyotiṣāpastatāna |*) "He who at once by his might stretched out the waters for the five peoples, like the sun with his light;" सहस्रसाः शतसा अस्य रंहिर्न स्मा वरंते युवतिं न शर्यां (*sahasrasāḥ śatasā asya raṃhirna smā varante yuvatiṃ na śaryāṃ*) "his swift course bestowing thousands and hundreds, they do not hold back, as one does not hold back the arrow from the maiden" (Rigveda Samhita 10-128-3). सद्योऽपि यः शवसा बलेन तनोत्यपः सूर्य इव ज्योतिषा पंच मनुष्यजातानि सहस्रसानिनी शतसानित्यस्य सा गर्तिन स्मैनां वारयंति प्र युवतीमिव शरमयीमिषुं मन्युर्मन्यते दीर्घस्त्रिकर्मणः क्रोधकर्मणो वधकर्मणो वा मन्यंत्यस्मादिषवस्त- स्यैषा भवति ॥ (*sadyo 'pi yaḥ śavasā balena tanotyapaḥ sūrya iva jyotiṣā pañca manuṣyajātāni sahasrasāninī śatasānityasya sā gartina smaināṃ vārayanti pra yuvatīmiva śaramayīmiṣuṃ manyurmanyate dīrghastrikarmaṇaḥ krodhakarmaṇo vadhakarmaṇo vā manyantyasmādiṣavasta- syaiṣā bhavati ‖*) "Even at once, he who by might, by strength, stretches out the waters, like the sun with his light, the five human classes; the course of him bestowing thousands, bestowing hundreds; they do not hold him back, as one does not hold back a reed-made arrow from a maiden. Manyu is so called from the thinking of one of long, that is of anger-work or killing-work; arrows are so called from it; of him is this verse." 29.
+
+<!-- P3502937 -->
+सद्यश्चिद्यः शवसा पंचकृष्टीः सूर्य इव ज्योतिषा- पस्ततान । (*sadyaścidyaḥ śavasā pañcakṛṣṭīḥ sūrya iva jyotiṣā- pastatāna |*) "He who at once by his might stretched out the waters for the five peoples, like the sun with his light;" सहस्रसाः शतसा अस्य रंहिर्नस्मा वरंते युवतिं न शर्यां ॥ (*sahasrasāḥ śatasā asya raṃhirnasmā varante yuvatiṃ na śaryāṃ ‖*) "his swift course bestowing thousands and hundreds, they do not hold back, as one does not hold back the arrow from the maiden."
+
+<!-- P3502938 -->
+(Rigveda Samhita 8-5-66)
+
+<!-- P3502939 -->
+He quotes the mantra that conveys the praise of Tarkshya through his uncommon deeds such as bringing rain. Just as the sun in the rainy season spreads the water he had first drawn up by his heat, so this famous middle god Tarkshya, at the proper time, by his strength pours down water in abundance for the welfare of the four classes of men together with the Nishadas as the fifth. The movements of this Tarkshya are of many kinds. No one is able to stop this movement. Just as an arrow shot from a bow cannot be turned aside when it reaches its target, so his course is unobstructed.
+
+<!-- P3502940 -->
+सद्योऽपि यः शवसा बलेन तनोत्यपः सूर्य इव ज्योतिषा पंचमनुष्यजातानि, (*sadyo 'pi yaḥ śavasā balena tanotyapaḥ sūrya iva jyotiṣā pañcamanuṣyajātāni,*) "Even at once he who by might, by strength, stretches out the waters, like the sun with his light, the five human classes;" सहस्रसानिनी शत- सानिन्यस्य सा गतिर्न स्मैनां वारयंति प्रयुवतीमिव शरमयीमिषुम् ॥ (*sahasrasāninī śata- sāninyasya sā gatirna smaināṃ vārayanti prayuvatīmiva śaramayīmiṣum ‖*) "his course bestows thousands and bestows hundreds; they do not hold her back, as one does not hold back a reed-made arrow from a maiden."
+
+<!-- P3502941 -->
+He explains the meaning of the mantra. Amara says that jati and jata mean the general. The five human classes: the meaning is human beings divided by their several classes. The sense is five kinds of people: Brahmana, Kshatriya, Vaishya, Shudra and Nishada. Since सहस्रसानिनी, (*sahasrasāninī,*) "bestowing thousands," and shatasanini, "bestowing hundreds," are explained with the causative ending, it becomes clear that many kinds of course are natural to him. It is his nature always to move with these many courses.
+
+<!-- P3502942 -->
+मन्युर्मन्यतेर्दीर्घस्त्रिकर्मणः क्रोधकर्मणो वध कर्मणो वा मन्यंत्यस्मादिषवः । (*manyurmanyaterdīrghastrikarmaṇaḥ krodhakarmaṇo vadha karmaṇo vā manyantyasmādiṣavaḥ |*) "Manyu is from the thinking of one of long work, of anger-work, or of killing-work; arrows think from him." तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) "Of him is this verse." 29.
+
+<!-- P3502943 -->
+He gives the explanation of the word manyu, which comes next in order. To the root man, in the sense of shining, the suffix yuch is added; by the general rule no substitution takes place. One who shines greatly, one who is very angry, or one who kills: from this middle god Manu **NOTE** streams of water go forth like arrows. These harm the enemies. The mantra that follows conveys the praise of the deity Manyu.
+
+<!-- P3502944 -->
+सद्यश्चिद्यः शवसा पंच कृष्टीः सूर्य इव ज्योतिषापस्ततान । (*sadyaścidyaḥ śavasā pañca kṛṣṭīḥ sūrya iva jyotiṣāpastatāna |*) "He who at once by his might stretched out the waters for the five peoples, like the sun with his light;" सहस्रसाः शतसा अस्य रंहिर्न स्मा वरंते युवतिं न शर्यां ॥ (*sahasrasāḥ śatasā asya raṃhirna smā varante yuvatiṃ na śaryāṃ ‖*) "his swift course bestowing thousands and hundreds, they do not hold back, as one does not hold back the arrow from the maiden."
+
+<!-- P3502945 -->
+Just as the sun spreads waters over the earth as rain by his heat, so the god Tarkshya, by his power, extends and spreads waters over the earth for the benefit of the five kinds of people; the coming of such a god Tarkshya will give us wealth by hundreds and thousands of shares. Just as the arrow shot from the bow cannot be stopped from reaching its mark, so no one can stop, or obstruct, the gift that the god Tarkshya is about to give us.
+
+<!-- P3502946 -->
+Five peoples: five kinds of people, five groups of people; the people of the four classes beginning with the Brahmanas together with the hunters, five kinds in all. For a detailed explanation of these five peoples see the Rigveda Samhita, pages 13-407. 14-710.
+
+<!-- P3502947 -->
+Yaska has given the explanation for this verse.
+
+<!-- P3502948 -->
+सद्योऽपि यः शवसा बलेन तनोत्यपः सूर्य इव ज्योतिषा पंच मनुष्यजातानि सहस्रसानिनी शतसानिन्यस्य सा गतिर्न स्कैनां वारयंति प्रयुवतीमिव शरमया मिषुं ॥ (*sadyo 'pi yaḥ śavasā balena tanotyapaḥ sūrya iva jyotiṣā pañca manuṣyajātāni sahasrasāninī śatasāninyasya sā gatirna skaināṃ vārayanti prayuvatīmiva śaramayā miṣuṃ ‖*) "Even at once he who by might, by strength, stretches out the waters, like the sun with his light, the five human classes; his course bestows thousands and bestows hundreds; they do not hold her back, as one does not hold back a reed-made arrow from a maiden." (Ni. 18-29) **NOTE**
+
+<!-- P3502949 -->
+Since there is no difference between the meaning of the Sayana commentary that we have explained and Yaska's explanation, there is no need to explain it again.
+
+<!-- P3502950 -->
+Thus in the tenth chapter of the Nirukta-bhashya composed by the revered sage Yaska
+
+<!-- P3502951 -->
+the twenty-first section is concluded. **NOTE**
+
+<!-- P3502952 -->
+Now the thirtieth section (khanda).
+
+<!-- P3502953 -->
+The thirtieth section follows.
+
+<!-- P3502954 -->
+त्वया मन्यो सरथमारुजंतो हर्षमाणासोऽधृषिता मरुत्वः॥ (*tvayā manyo sarathamārujanto harṣamāṇāso 'dhṛṣitā marutvaḥ‖*) "O Manyu, ascending the same chariot with you, breaking, rejoicing, unassailed, O lord of the Maruts;" तिग्मेषव आयुधा संशिशाना अभि प्र यंतु नरो अग्निरूपाः (*tigmeṣava āyudhā saṃśiśānā abhi pra yantu naro agnirūpāḥ*) "with sharp arrows, sharpening their weapons, let the men, fire-formed, advance" (Rigveda Samhita 10-84-1 **NOTE**. त्वया मन्यो सरथमारुह्य रुजंतो हर्ष- माणानरो अग्निरूपा अग्निकर्माणः संनद्धाः कवचिन इति वा दधिक्रा व्याख्यातस्तस्यैषा भवति ॥ (*tvayā manyo sarathamāruhya rujanto harṣa- māṇānaro agnirūpā agnikarmāṇaḥ saṃnaddhāḥ kavacina iti vā dadhikrā vyākhyātastasyaiṣā bhavati ‖*) "With you, O Manyu, having ascended the same chariot, breaking, rejoicing, the men, fire-formed, of fire-like work, or armed, mailed; Dadhikra has been explained; of him is this verse." 30.
+
+<!-- P3502955 -->
+त्वया मन्यो सरथमारुजंतो हर्षमाणासोऽधृषिता मरुत्वः । (*tvayā manyo sarathamārujanto harṣamāṇāso 'dhṛṣitā marutvaḥ |*) "O Manyu, ascending the same chariot with you, breaking, rejoicing, unassailed, O lord of the Maruts;" तिग्मेषव आयुधा संशिशाना अभिप्रयंतु नरो अग्निरूपाः ॥ (*tigmeṣava āyudhā saṃśiśānā abhiprayantu naro agnirūpāḥ ‖*) "with sharp arrows, sharpening their weapons, let the men, fire-formed, advance."
+
+<!-- P3502956 -->
+(Atharvaveda Samhita 4-30-1) Rigveda Samhita (8-3-19-1)
+
+<!-- P3502957 -->
+He quotes the mantra that conveys the praise of the deity Manyu. The word marutvat is well known as denoting Indra; here it must be understood as indicating Vayu. O god Manyu, O Vayu of the middle region, mounting one and the same chariot with you, scorning the enemies, delighted, made very strong by your support, unscorned by the enemies, having sharp arrows, engaged in the work of weapons, that is, cutting down with arrows and destroying the enemies with various weapons, may these warriors, burning the enemy army like fire and being in fire-like state through armour and the like, go forth to battle.
+
+<!-- P3502958 -->
+त्वया मन्यो! (*tvayā manyo!*) "By you, O Manyu!" सरथमारुह्य रुजंतो हर्षमाणासोऽधृ- षिता मरुत्वः! (*sarathamāruhya rujanto harṣamāṇāso 'dhṛ- ṣitā marutvaḥ!*) "having ascended the same chariot, breaking, rejoicing, unassailed, O lord of the Maruts!" तिग्मेषव आयुधानि संश्यमाना अभिप्रयंतु नरोऽग्निरूपा अग्निकर्माणः । (*tigmeṣava āyudhāni saṃśyamānā abhiprayantu naro 'gnirūpā agnikarmāṇaḥ |*) "With sharp arrows, sharpening their weapons, let the men advance, fire-formed, of fire-like work;" सन्नद्धाः कवचिन इति वा ॥ (*sannaddhāḥ kavacina iti vā ‖*) "or armed, mailed."
+
+<!-- P3502959 -->
+He explains the meaning of the mantra. It conveys a clear meaning.
+
+<!-- P3502960 -->
+दधिक्रा व्याख्यातस्तस्यैषा भवति ॥ (*dadhikrā vyākhyātastasyaiṣā bhavati ‖*) "Dadhikra has been explained; of him is this verse." 30.
+
+<!-- P3502961 -->
+He shows the explanation of the word dadhikra, which comes next in order. It has been explained as dadhat kramati, "holding he strides" (Nigham-3-28), in the middle of the names of the horse. Here it conveys the middle god. Since the deed of strength and the rain-making deed are to be explained later, it is settled that this is the middle one. The meaning is that he holds water in the atmosphere and moves all around. The mantra that follows conveys the praise of the god Dadhikra.
+
+<!-- P3502962 -->
+Here ends, in the tenth chapter of the Nirukta composed by the revered sage Yaska,
+
+<!-- P3502963 -->
+the thirtieth section.
+
+<!-- P3502964 -->
+Now the thirty-first section (khanda).
+
+<!-- P3502965 -->
+The thirty-first section follows.
+
+<!-- P3502966 -->
+आ दधिक्राः शवसा पंच कृष्टीः सूर्य इव ज्योतिषापस्ततान । (*ā dadhikrāḥ śavasā pañca kṛṣṭīḥ sūrya iva jyotiṣāpastatāna |*) "Dadhikra by his might has stretched out the waters for the five peoples, like the sun with his light;" सहस्रसाः शतसा वाज्यर्वा पृणक्तु मध्वा समिमा वचांसि । (*sahasrasāḥ śatasā vājyarvā pṛṇaktu madhvā samimā vacāṃsi |*) "the swift steed, bestowing thousands and hundreds, let him mingle these words with honey" (Rigveda Samhita 4-38-10). आतनोतिदधिक्राः शवसा बलेनापः सूर्य इव ज्योतिषा पंच मनुष्यजातानि सहस्रसाः शतसा वाजी वेजनवानर्वेरणवान्सं- पृणक्तु नो मधुनोदकेन वचनानीमानीति मधु धमतेर्विपरीतस्य सविता सर्वस्य प्रसविता तस्यैषा भवति ॥ (*ātanotidadhikrāḥ śavasā balenāpaḥ sūrya iva jyotiṣā pañca manuṣyajātāni sahasrasāḥ śatasā vājī vejanavānarveraṇavānsaṃ- pṛṇaktu no madhunodakena vacanānīmānīti madhu dhamaterviparītasya savitā sarvasya prasavitā tasyaiṣā bhavati ‖*) "He stretches out: Dadhikra by his might, by his strength, the waters, like the sun with his light, the five human classes; bestowing thousands, bestowing hundreds; the swift one, possessed of speed, the steed, possessed of going; let him mingle for us these words with honey, that is, with water; madhu is from the root dham reversed; Savita is the impeller of all; of him is this verse." 31.
+
+<!-- P3502967 -->
+आ दधिक्राः शवसा पंचकृष्टीः सूर्य इव ज्योतिषा पस्ततान । (*ā dadhikrāḥ śavasā pañcakṛṣṭīḥ sūrya iva jyotiṣā pastatāna |*) "Dadhikra by his might has stretched out the waters for the five peoples, like the sun with his light;" सहस्रसाः शतसा वाज्यर्वा पृणक्तु मध्वा समिमा वचांसि ॥ (*sahasrasāḥ śatasā vājyarvā pṛṇaktu madhvā samimā vacāṃsi ‖*) "the swift steed, bestowing thousands and hundreds, let him mingle these words with honey."
+
+<!-- P3502968 -->
+(Rigveda Samhita 3-7-12)
+
+<!-- P3502969 -->
+He quotes the mantra that conveys the praise of the middle god Dadhikra. Just as the sun covers the world with his heat, so this middle god named Dadhikra, by his strength, extends and gives water for the five kinds of men. Giving water in many ways, may this god, of excessive speed and always moving, mingle this our word of praise with water. As soon as he hears the praise, may he pour water.
+
+<!-- P3502970 -->
+आतनोति दधिक्राः शवसा—बलेनापः सूर्य इव ज्योतिषा पंच मनुष्यजातानि सहस्रसाः शतसा वाजी वेजनवानर्वेरणवान् संपृणक्तु नो मधुनोद केन वचनानीमानीति ॥ (*ātanoti dadhikrāḥ śavasā—balenāpaḥ sūrya iva jyotiṣā pañca manuṣyajātāni sahasrasāḥ śatasā vājī vejanavānarveraṇavān sampṛṇaktu no madhunoda kena vacanānīmānīti ‖*) "He stretches out: Dadhikra by might, by strength, the waters, like the sun with his light, the five human classes; bestowing thousands, bestowing hundreds; the swift one, possessed of speed, the steed, possessed of going; let him mingle for us these words with honey, that is, with water."
+
+<!-- P3502971 -->
+He explains the meaning of the mantra. The five classes are to be understood either as the five of gods, men, asuras, rakshasas and fathers, or, as said before, the five with the Nishada as the fifth class. The word jata means class.
+
+<!-- P3502972 -->
+मधु धमतेर्विपरीतस्य ॥ (*madhu dhamaterviparītasya ‖*) "Madhu is from the root dham reversed."
+
+<!-- P3502973 -->
+He shows the derivation of the word madhu in the mantra. To the root dham, which means going, the Unadi suffix u is added. The first and last letters are reversed. The meaning is water, that which is thrown out of the cloud.
+
+<!-- P3502974 -->
+सविता सर्वस्य प्रसविता । (*savitā sarvasya prasavitā |*) "Savita is the impeller of all." तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) "Of him is this verse." 31.
+
+<!-- P3502975 -->
+He shows the explanation of the word savita, which comes next in order. Although it has been explained in the passage "he calls this very Agni Savita", it is stated again because, through connection with the rain-making act, it belongs to the middle region. He is the impeller of all deeds, through deeds such as the giving of rain. The root su is read in the sense of begetting and lordship. When the suffix trin is added, guna and the substitution av take place. Prasava means permission. The mantra that follows conveys the praise of the deity Savitri.
+
+<!-- P3502976 -->
+आ दधिक्राः शवसा पंच कृष्टीः सूर्यइव ज्योतिषापस्ततान । (*ā dadhikrāḥ śavasā pañca kṛṣṭīḥ sūryaiva jyotiṣāpastatāna |*) "Dadhikra by his might has stretched out the waters for the five peoples, like the sun with his light;" सहस्रसाः शतसा वाज्यर्वा पृणक्तु मध्वा समिमा वचांसि ॥ (*sahasrasāḥ śatasā vājyarvā pṛṇaktu madhvā samimā vacāṃsi ‖*) "the swift steed, bestowing thousands and hundreds, let him mingle these words with honey."
+
+**Progress note:** Done through PDF page 436
