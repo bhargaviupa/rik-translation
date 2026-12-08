@@ -49,7 +49,7 @@ def state(n):
     P = paths(n); W = json.load(open(P['win'], encoding='utf-8'))['windows']
     done = 0
     if os.path.exists(P['en']):
-        m = re.findall(r'<!-- done W(\d+) -->', open(P['en'], encoding='utf-8').read())
+        m = re.findall(r'<!-- done W(\d+)\b', open(P['en'], encoding='utf-8').read())
         done = len(m)
     return W, done
 
