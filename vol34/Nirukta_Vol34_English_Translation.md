@@ -3612,4 +3612,107 @@ The twenty-first section.
 <!-- P3401149 -->
 ———
 
-**Progress note:** Done through PDF page 230
+<!-- done W0049 (PDF pp. 230-234) -->
+<!-- P3401150 -->
+अहश्च कृष्णमहरर्जुनं च वि वर्तेते रजसी वेद्याभिः । (*ahaśca kṛṣṇamahararjunaṃ ca vi vartete rajasī vedyābhiḥ |*) वैश्वानरो जायमानो न राजातिर- ज्योतिषाग्निस्तमांसि॥ (*vaiśvānaro jāyamāno na rājātira- jyotiṣāgnistamāṃsi‖*) (Rigveda Samhita 6-9-1) The day dark and the day bright (arjuna) alternate, the two regions, by the things to be known. Vaishvanara, like a king as he is born, Agni overcame the darknesses with his light. अहश्च कृष्णं रात्रिः शुक्लं चाहरर्जुनं विवर्तेते रजसी वेद्याभिर्वेदितव्याभिः प्रवृत्तिभिर्वैश्वानरो जायमान इवोद्यन्नादित्यः सर्वे- षां ज्योतिषां राजावाहन्नग्निर्ज्योतिषा तमांसि- (*ahaśca kṛṣṇaṃ rātriḥ śuklaṃ cāhararjunaṃ vivartete rajasī vedyābhirveditavyābhiḥ pravṛttibhirvaiśvānaro jāyamāna ivodyannādityaḥ sarve- ṣāṃ jyotiṣāṃ rājāvāhannagnirjyotiṣā tamāṃsi-*) The night is the dark, and the bright day; the two regions alternate through the activities that are to be known; Vaishvanara, as if being born, is the rising Aditya, the king of all lights; Agni drove away the darknesses with his light. नामान्युत्तराणि त्रिंशन्मेघः कस्मान्मेहतीति सत आ उपर उपल इत्येताभ्यां साधारणानि पर्वतनामभिरुपर उपलो मेघो भवत्युपरमंतेऽस्मिन्नभ्राण्युपरता आप इति वा तेषामेषा भवति ॥ (*nāmānyuttarāṇi triṃśanmeghaḥ kasmānmehatīti sata ā upara upala ityetābhyāṃ sādhāraṇāni parvatanāmabhirupara upalo megho bhavatyuparamante 'sminnabhrāṇyuparatā āpa iti vā teṣāmeṣā bhavati ‖*) The following are names: thirty names of the cloud. Why is it called megha? Because it sprinkles. From the word sata up to upara and upala these are shared with the names of the mountain. Upara, upala is the cloud: in it the clouds come to rest, or the waters have come to rest. Of these this is the verse. 21.
+
+<!-- P3401151 -->
+The meaning of the verse beginning "ahash cha krishnam" is as follows.
+
+<!-- P3401152 -->
+The night, full of darkness, and the day, full of its own radiance, both subject to the command of Vaishvanara, light up the world and move in alternation by their revolutions, visible to all. Agni in the form of Vaishvanara, as soon as he is born, shines like a lord (a king) and with his radiance has completely destroyed the darkness.
+
+<!-- P3401153 -->
+The day is full of light (brightness), and the night is full of darkness, that is, it is black. These two, day and night, of mutually opposed qualities, go on without interruption, one becoming the other. There is no end to this alternation. Everyone should know this. Agni, the leader Vaishvanara, born (in the night), is the lord of all lights like the sun. Just as the sun, having risen, is king of all lights, so Vaishvanara Agni too, as soon as he is born, removes the darkness in the night and produces the light that all need.
+
+<!-- P3401154 -->
+Now the names of the cloud.
+
+<!-- P3401155 -->
+(1) अद्रिः । (*adriḥ |*) (2) ग्रावा । (*grāvā |*) (3) गोत्रः । (*gotraḥ |*) (4) वलः । (*valaḥ |*) (5) अश्नः (*aśnaḥ*) (6) पुरुभोजाः (*purubhojāḥ*) (7) वलिशानः (*valiśānaḥ*) (8) अश्मा (*aśmā*) (9) पर्वतः (*parvataḥ*) (10) गिरिः (*giriḥ*) (11) व्रजः (*vrajaḥ*) (12) चरुः (*caruḥ*) (13) वराहः (*varāhaḥ*) (14) शुंबरः (*śumbaraḥ*) (15) रौहिणः (*rauhiṇaḥ*) (16) रैवतः (*raivataḥ*) (17) फलिगः (*phaligaḥ*) (18) उपरः (*uparaḥ*) (19) उपलः (*upalaḥ*) (20) चमसः (*camasaḥ*) (21) अहिः (*ahiḥ*) (22) अभ्रम् (*abhram*) (23) वलाहकः (*valāhakaḥ*) (24) मेघः (*meghaḥ*) (25) दृतिः (*dṛtiḥ*) (26) ओदनः (*odanaḥ*) (27) वृषन्धिः (*vṛṣandhiḥ*) (28) वृत्रः (*vṛtraḥ*) (29) असुरः (*asuraḥ*) (30) कोशः (*kośaḥ*) इति त्रिंशन्मेघनामानि ॥ (*iti triṃśanmeghanāmāni ‖*) These are the thirty names of the cloud.
+
+<!-- P3401156 -->
+Up to the words upara and upala, since they are common names of the mountain and the cloud, the names of the cloud and of the mountain are explained in order.
+
+<!-- P3401157 -->
+(1) अद्रिः । (*adriḥ |*) Adri. आद-भक्षणे (*āda-bhakṣaṇe*) (root ada, to eat; second class, parasmaipada) ‘ अदिशदिभूशभिभ्यः क्रिन् ’ (*‘ adiśadibhūśabhibhyaḥ krin ’*) (Unadi 4-53) इति क्रिन् प्रत्ययः । (*iti krin pratyayaḥ |*) thus the suffix krin. नञ्पूर्वात् दृ-विदारणे (*nañpūrvāt dṛ-vidāraṇe*) (or) from the root dri, to split, preceded by the negative na, इत्यस्मात् बाहुलकात् रिन्‌प्रत्ययः टिलोपश्च ॥ (*ityasmāt bāhulakāt rinpratyayaḥ ṭilopaśca ‖*) from this, by the rule of variety, the suffix rin, and the loss of the ti part.
+
+<!-- P3401158 -->
+The suffix krin is added to the root ada, meaning to eat. The k and n become markers and ri remains: ad + ri. The cloud eats the earthly moisture drawn up by the sun's rays. The mountain eats the water poured down by the cloud, or the things produced on the mountain are eaten by living beings; the meaning is that men living on them eat the things. Or, to the root dri, meaning to split, with na as the preceding member, the suffix rin is added by the extended application of the rule of variety, and the ti (the vowel ri) of the root is dropped. ‘ न दीर्यर्ते इति अद्रिः ’ (*‘ na dīryarte iti adriḥ ’*) that which cannot be split is the mountain or the cloud. An example for the cloud:
+
+<!-- P3401159 -->
+विजयुषा ययथुः सास्वद्रेः (*vijayuṣā yayathuḥ sāsvadreḥ*) (Rigveda Samhita 1-4-16-1). An example for the mountain: नांतरिक्षं साद्रयः सोमो अक्षाः (*nāntarikṣaṃ sādrayaḥ somo akṣāḥ*) (Rigveda Samhita 9-4-15-2).
+
+<!-- P3401160 -->
+(2) ग्रावा ॥ (*grāvā ‖*) Grava. हन्तेः (*hanteḥ*) From the root han, अन्येभ्योऽपि दृश्यंते (*anyebhyo 'pi dṛśyante*) (Panini sutra 3-2-75), इति क्वनिप् । (*iti kvanip |*) thus the suffix kvanip. पृषोदरादित्वात् धातोर्ग्रादेशः ॥ (*pṛṣodarāditvāt dhātorgrādeśaḥ ‖*) Because it belongs to the group beginning with prishodara, the root is replaced by gra.
+
+<!-- P3401161 -->
+The root is han, to hurt and to go. When the suffix kvanip is added, since the word belongs to the prishodara group, there is the substitution gra for the root; the word is gravan. It is struck by Indra; or, since the meaning is that the moon is hurt by the cloud, that which hurts the moon is grava. Or the root gri, meaning to swallow, to sound, and denoting praise, takes the suffix kvanip as before. Since the sutra says "are seen" (‘दृश्यंते’ (*‘dṛśyante’*)), the desired result is obtained. In the rainy season it pours water; it has arisen from the sky; it thunders; it is praised by people for the sake of rain. Grava means cloud. The mountain also is hurt when its wings are cut; it releases the water poured by the cloud through streams; it too makes sound through the cries of lions and other creatures in its caves; and, being full of useful things, it is praised by living beings: thus there are various meanings. An example for the cloud:
+
+<!-- P3401162 -->
+“ इंद्र ग्रावणोऽअदितिःवा सजोषाः (*indra grāvaṇo 'aditiḥvā sajoṣāḥ*) ” (Rigveda Samhita 4-1-29-5). An example for the mountain: ग्रावाणो अप मुच्चुनामप सेभत (*grāvāṇo apa muccunāmapa sebhata*) (Rigveda Samhita 8-8-33-2); “ ग्रावाण उपरेष्वा महीयुते (*grāvāṇa upareṣvā mahīyute*) ( Rigveda Samhita 8-8-36-3 )
+
+<!-- P3401163 -->
+(3) गोत्रः । (*gotraḥ |*) Gotra. गुज्-अव्यक्ते शब्दे (*guj-avyakte śabde*) (root guj, to make an indistinct sound; first class, atmanepada) “ गुधृवीपचिवणि— (*gudhṛvīpacivaṇi—*) ” (Unadi 4-162) इति त्रप्रत्ययः ॥ (*iti trapratyayaḥ ‖*) thus the suffix tra. मेघो गर्जितलक्षणमव्यक्ताक्षरं शब्दकरोति. (*megho garjitalakṣaṇamavyaktākṣaraṃ śabdakaroti.*) The cloud makes a sound with indistinct syllables, marked by thundering.
+
+<!-- P3401164 -->
+The Unadi suffix tra is added to the root gu, meaning sound. By the sutra ‘ सार्वधातुका—’ (*‘ sārvadhātukā—’*) there is guna for the u of the root. Because it makes a thundering sound, the cloud is gotra. People make the sound, along with the noise of the thunderbolt, that in the rainy season the cloud has come for rain. Or go means water brought by the sun's rays; the meaning is that it is guarded in a season other than the rainy season; so, with the word go as the preceding member, to the root trai (to protect) the suffix ka is added by the sutra ‘आतोऽनुपसर्गे कः’ (*‘āto 'nupasarge kaḥ’*) (Panini sutra 3-2-3); ‘आतोलोपइटिच’ (*‘ātolopaiṭica’*) when ka follows, the long a is dropped. In autumn and similar seasons the water in the clouds remains condensed. Or the cloud is that which protects the cow by giving water through rain. The mountain also makes sound by the noise made when streams and the like fall, protects the rainwater in lakes and the like, and also protects cows well with grass and so on. Therefore it too is gotra. An example for the cloud:
+
+<!-- P3401165 -->
+गोत्रा शिक्षन् पधीचे मातरिश्वने (*gotrā śikṣan padhīce mātariśvane*) (Rigveda Samhita 8-1-5-2); त्वं गोत्रमंगिरोभ्योऽ- वृणोरप (*tvaṃ gotramaṅgirobhyo '- vṛṇorapa*) (Rigveda Samhita 1-4-9-3); उद्गोत्राणि ससृजे दंसनावान् (*udgotrāṇi sasṛje daṃsanāvān*) (Rigveda Samhita 3-2-25-4). An example for the mountain:
+
+<!-- P3401166 -->
+गोत्रभिदं गोविदं वज्रबाहुम् (*gotrabhidaṃ govidaṃ vajrabāhum*) (Rigveda Samhita 8-5-22-6)
+
+<!-- P3401167 -->
+(4) वलः ॥ (*valaḥ ‖*) Vala. वृ-आवरणे (*vṛ-āvaraṇe*) (root vri, to cover; fifth class, ubhayapadi) “ग्रहवृदृनिश्चिगमश्च” (*“grahavṛdṛniścigamaśca”*) (Panini sutra 3-3-35) इत्यप् । (*ityap |*) thus the suffix ap. अपिलकादित्वात् लत्वम् । (*apilakāditvāt latvam |*) Because of the group beginning with apilaka, there is the change to l. यद्वा, वल-संवरणे (*yadvā, vala-saṃvaraṇe*) Or, the root vala, to enclose; अस्मात् “पुंसि संज्ञायां घः प्रायेण” (*asmāt “puṃsi sañjñāyāṃ ghaḥ prāyeṇa”*) (Panini sutra 3-3-118) इति घः (*iti ghaḥ*) thus the suffix gha.
+
+<!-- P3401168 -->
+The suffix ap is added to the root vri, meaning to cover. By the sutra ‘सार्वधातुका (*‘sārvadhātukā*) there is guna. If it comes as ra, it becomes vara. The substitution of l for the letter r gives vala. Or, to the root vala, meaning to enclose, when a name is shown, the suffix gha is added; the a remains. व्रियते अनेन इति वलः. (*vriyate anena iti valaḥ.*) That by which something is covered is vala. By it the quarters and the sky are covered. By the mountain also, because it spreads wide, the earth and sky are covered. An example for the cloud:
+
+<!-- P3401169 -->
+अलातृणो वल इंद्र व्रजो गोः (*alātṛṇo vala indra vrajo goḥ*) (Rigveda Samhita 3-2-2-5). An example for the mountain: इंद्रो वलं रक्षितारं दुघानाम् (*indro valaṃ rakṣitāraṃ dughānām*) (Rigveda Samhita 8-2-15-6)
+
+<!-- P3401170 -->
+(5) अश्नः ॥ (*aśnaḥ ‖*) Ashna. अशू-व्याप्तौ (*aśū-vyāptau*) (root ashu, to pervade; fifth class, atmanepada) अश-भोजने (*aśa-bhojane*) (root asha, to eat; ninth class, parasmaipada) आभ्यां ‘इण्सिञ्जि’— (*ābhyāṃ ‘iṇsiñji’—*) (Unadi 3-2) इति विधीयमानो नक्प्रत्ययो बाहुलकाद् भवति । (*iti vidhīyamāno nakpratyayo bāhulakād bhavati |*) from these two the suffix nak, which is prescribed there, is applied by the rule of variety. शात् (*śāt*) (Panini sutra 8-4-44) इति प्रतिषेधात् श्चुत्वं न भवति । (*iti pratiṣedhāt ścutvaṃ na bhavati |*) Because of the prohibition by this, the change to a palatal does not occur.
+
+<!-- P3401171 -->
+The suffix nak is added, by the extended application of the rule of variety, to the root ashu, meaning to pervade, and the root asha, meaning to eat. Since a dental follows the sibilant, the change to a palatal does not occur, because it is prohibited by the sutra ‘शात्’ (*‘śāt’*). In both the cloud and the mountain the meaning is: it pervades the sky, it gathers the water that is to be rained down, it collects the water that has been poured down. From the word ashana the meaning "collecting" must be stated by transferred sense. For the mountain a Vedic passage must be sought. An example for the cloud:
+
+<!-- P3401172 -->
+अश्नापिनद्धं मधुपर्यपश्यन् (*aśnāpinaddhaṃ madhuparyapaśyan*) (Rigveda Samhita 8-2-18-2)
+
+<!-- P3401173 -->
+(6) पुरुभोजाः । (*purubhojāḥ |*) Purubhoja. भुज-पालनाभ्यवहारयोः (*bhuja-pālanābhyavahārayoḥ*) (root bhuj, to protect and to eat; sixth class, parasmaipada) इत्यस्मात् ‘निदिभुजिभ्यां विश्वे’ (*ityasmāt ‘nidibhujibhyāṃ viśve’*) (Unadi 4-231) इति विश्वशब्दे उपपदे विहितोऽसुप्रत्ययः पुरुशब्देऽप्युपपदे बाहुल-कात् भवति । (*iti viśvaśabde upapade vihito 'supratyayaḥ puruśabde 'pyupapade bāhula-kāt bhavati |*) The suffix asu, prescribed when the word vishva is the preceding member, applies also when the word puru is the preceding member, by the rule of variety.
+
+<!-- P3401174 -->
+The root bhuj has two meanings: protecting, and eating. Although the suffix asu is prescribed when the word vishva is the preceding member, by the extended application of the rule of variety it comes also when the word puru is the preceding member. Bhuj + as; guna for the penultimate short vowel. Purubhojas becomes a word ending in s. In the nominative singular the lengthening and so on apply, and it becomes purubhojah. Puru means many. The cloud protects many kinds of living beings by rain; the mountain protects them from famine and the like. It is well known that the ocean and mountains, like a king, destroy famine. In the sense of eating, through its capacity the cloud collects water in order to pour down abundant water; the meaning is that the mountain collects what rain has come. Or the suffix is in the passive sense: it is protected and eaten by many. For the cloud, Indra and the sun's rays are the protectors. For the mountain, the respective kings are the protectors. It is eaten by means of water. For both of these a Vedic passage must be sought.
+
+<!-- P3401175 -->
+(7) वलिशानः । (*valiśānaḥ |*) Valishana. वल-संवरणे (*vala-saṃvaraṇe*) (root vala, to enclose; first class, atmanepada) औणादिकः क्विप्। (*auṇādikaḥ kvip|*) the Unadi suffix kvip. ईश ऐश्वर्ये (*īśa aiśvarye*) (root isha, to rule; second class, atmanepada) लट् शानच् ॥ (*laṭ śānac ‖*) the present tense, with the substitute shanach.
+
+<!-- P3401176 -->
+The suffix kvip is added to the root vala, meaning to enclose; it gives val. When the present tense is applied to the root isha, since it is atmanepada, the substitute shanach comes to it: val + ishana. Because it is read in the prishodara group, the long i is shortened. It becomes valishana. In common usage, the Veda and the Nighantu it is seen only as valishana (with a long i). Covering the sky, it desires to pour rain. The mountain also, with its body covering earth and sky, becomes able to protect men from famine and the like. For both of these a Vedic passage must be sought.
+
+<!-- P3401177 -->
+(8) अश्मा ॥ (*aśmā ‖*) Ashma. अशू-व्याप्तौ (*aśū-vyāptau*) (root ashu, to pervade; fifth class, atmanepada) अश-भोजने (*aśa-bhojane*) (root asha, to eat; ninth class, parasmaipada) अशिशकिभ्यां छंदसि (*aśiśakibhyāṃ chandasi*) (Unadi 4-144) इति मनिन् । (*iti manin |*) thus the suffix manin. अश्म इत्यनेन समानार्थः ॥ (*aśma ityanena samānārthaḥ ‖*) It has the same meaning as ashma.
+
+<!-- P3401178 -->
+When the suffix manin is added to the root ashu, meaning to pervade, and to the root asha, meaning to eat, it becomes ashman, a word ending in n. In the nominative singular there is loss of su and lengthening and so on: ashma. That it pervades the sky and so on should be understood as stated under the word ashna (5). An example for the cloud:
+
+<!-- P3401179 -->
+अपावृणोदुसो अश्मव्रजानाम् (*apāvṛṇoduso aśmavrajānām*) (Rigveda Samhita 8-7-12-6). (For the mountain) अश्मनोरंतरग्निं जजान (*aśmanorantaragniṃ jajāna*) (Rigveda Samhita 2-6 7-3)
+
+<!-- P3401180 -->
+(9) पर्वतः ॥ (*parvataḥ ‖*) Parvata. पृ-पालनपूरणयोः (*pṛ-pālanapūraṇayoḥ*) (root pri, to protect and to fill; ninth class, parasmaipada) “स्वामुदिपद्यर्तिप्यशकिभ्यो वनिप्” (*“svāmudipadyartipyaśakibhyo vanip”*) (Unadi 4-109) पृणंति पालयंति अवयविनं पूर्यंते वा तेन इति पर्वाणि । (*pṛṇanti pālayanti avayavinaṃ pūryante vā tena iti parvāṇi |*) The parts fill and protect the whole, or are filled by it: thus they are parvani. यदा प्रीणातेर्बाहुलकात् वनिपि ईकारस्याकारः स च पकारात् परः प्रीणयंति स्वाश्रयमिति ॥ (*yadā prīṇāterbāhulakāt vanipi īkārasyākāraḥ sa ca pakārāt paraḥ prīṇayanti svāśrayamiti ‖*) Or, from the root pri (prina), by the rule of variety, when vanip is added, the long i is replaced by a, and it comes after the letter p: they please their own support.
+
+<!-- P3401181 -->
+The Unadi suffix vanip is added to the root pri, meaning to protect. With that as the cause, there is guna for the ri of the root: parvan. It protects the whole made of parts, or is filled by it. By the extended application of the rule of variety, when vanip is added to the root pri, the long i is replaced by a; coming after p it becomes parvan. The meaning is that it pleases its own support. Parva means a part. For the sense "having this", the suffix tap is added by the vartika ‘पर्वमरुद्भ्यां तप् वक्तव्यः’ (*‘parvamarudbhyāṃ tap vaktavyaḥ’*) (Panini sutra 5-2-115, vartika). The n is dropped: parvata. Since both cloud and mountain are of the nature of deities, the word is used in the sense of "having parts". Or, since a collection of parts such as smoke is directly seen in the cloud, and a collection of rocks, trees and the like in the mountain, the state of having parts is quite proper.
+
+<!-- P3401182 -->
+Or the root parv, to fill. To it the suffix atach is added by the sutra ‘भृमृदृशियज—’ (*‘bhṛmṛdṛśiyaja—’*) (Unadi 3-107): parv + ata. The cloud fills the earth with rain water and covers the sky. The mountain also fills the earth with the water of streams and rivers, and covers earth and sky by its height and so on; this is the meaning. An example for the cloud:
+
+<!-- P3401183 -->
+नि पर्वता अद्मसदो न सेदुः (*ni parvatā admasado na seduḥ*) (Rigveda Samhita 4-7-2-3); बलित्था पर्वतानाम् (*balitthā parvatānām*) (Rigveda Samhita 4-4-29-1). An example for the mountain:
+
+**Progress note:** Done through PDF page 234
