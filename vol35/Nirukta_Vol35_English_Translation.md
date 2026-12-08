@@ -5799,4 +5799,140 @@ Thus the seventeenth section in the eighth chapter of the Nirukta commentary com
 <!-- P3501915 -->
 Now the eighteenth section (khanda), which is the eighteenth khanda.
 
-**Progress note:** Done through PDF page 271
+<!-- done W0055 (PDF pp. 271-277) -->
+<!-- P3501916 -->
+अंजंति त्वामध्वरे देवयंतो वनस्पते मधुना दैव्येन (*añjanti tvāmadhvare devayanto vanaspate madhunā daivyena*) Those desiring the gods anoint you at the sacrifice, O Vanaspati, with divine honey. यदूर्ध्वस्तिष्ठा द्रविणेह धत्ताद्यद्वा क्षयो मातुरस्या उपस्थे (*yadūrdhvastiṣṭhā draviṇeha dhattādyadvā kṣayo māturasyā upasthe*) Whether you stand upright and bestow wealth here, or whether your dwelling is in the lap of this mother. (Mai. Sam. 3-8-1) अंजंति त्वामध्वरे देवान्कामयमाना वनस्पते मधुना दैव्येन च घृतेन च यदूर्ध्वः स्थास्यसि द्रविणानि च नो दास्यसि यद्वा ते कृतः क्षयो मातुरस्या उपस्थे उपस्थानेऽग्निरिति शाकपूणिस्तस्यैषापराभवति (*añjanti tvāmadhvare devānkāmayamānā vanaspate madhunā daivyena ca ghṛtena ca yadūrdhvaḥ sthāsyasi draviṇāni ca no dāsyasi yadvā te kṛtaḥ kṣayo māturasyā upasthe upasthāne 'gniriti śākapūṇistasyaiṣāparābhavati*) Those desiring the gods anoint you at the sacrifice, O Vanaspati, with divine honey and with ghee; whether you will stand upright and give us wealth, or whether your dwelling has been made in the lap, in the place of attendance, of this mother; Agni, says Shakapuni; there is another verse about him. (18)
+
+<!-- P3501917 -->
+अंजंति त्वामध्वरे देवयंतो वनस्पते मधुना दैव्येन (*añjanti tvāmadhvare devayanto vanaspate madhunā daivyena*) Those desiring the gods anoint you at the sacrifice, O Vanaspati, with divine honey. यदूर्ध्वस्तिष्ठा द्रविणेह धत्ताद्यद्वा क्षयो मातुरस्या उपस्थे (*yadūrdhvastiṣṭhā draviṇeha dhattādyadvā kṣayo māturasyā upasthe*) Whether you stand upright and bestow wealth here, or whether your dwelling is in the lap of this mother.
+
+<!-- P3501918 -->
+(Ya. Sam. 3-1-3)
+
+<!-- P3501919 -->
+A mantra is cited that makes manifest the meaning sacrificial post by the word Vanaspati. O post (made of khadira wood and the like), the priests such as the Adhvaryu, who desire to worship the gods at the sacrifice, make you smooth with the divine ghee. Since you have been anointed, you stand tall. Since your place is in the lap of the earth, which is like a mother, standing high you complete the acts of the sacrifice, and through this you will provide us with the abundant wealth to be obtained from it; with this thought they make you smooth with ghee.
+
+<!-- P3501920 -->
+अंजंति त्वामध्वरे देवान्कामयमाना वनस्पते मधुना दैव्येन च घृतेन च यदूर्ध्वः (*añjanti tvāmadhvare devānkāmayamānā vanaspate madhunā daivyena ca ghṛtena ca yadūrdhvaḥ*) Those desiring the gods anoint you at the sacrifice, O Vanaspati, with divine honey and with ghee, whether you will stand upright, you will give us wealth, द्रविणानि च नो (*draviṇāni ca no*) and wealth to us, यद्वा ते कृतः क्षयो मातुरस्या उपस्थे उपस्थाने (*yadvā te kṛtaḥ kṣayo māturasyā upasthe upasthāne*) or whether your dwelling has been made in the lap of this mother, in the place of attendance.
+
+<!-- P3501921 -->
+The meaning of the mantra is explained. उपतिष्ठत्यस्मिन्निति (*upatiṣṭhatyasminniti*) Because one stands near in it: upastha. The explanation is upasthana. The suffix aj has come after the root stha in the sense of the locus. It means the lap (thigh). The purport is that because it is well buried in the earth it stands tall. The divine ghee is called मधु दैव्यं (*madhu daivyaṃ*) madhu daivyam; the Brahmana says: this indeed is the divine honey, namely ghee.
+
+<!-- P3501922 -->
+अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Agni, says Shakapuni. तस्यैषाऽपरा भवति (*tasyaiṣā 'parā bhavati*) There is another verse about him. (18)
+
+<!-- P3501923 -->
+The teacher Shakapuni understands that Agni himself is Vanaspati. The Vedic verse to be told later sets forth Agni by the word Vanaspati.
+
+<!-- P3501924 -->
+Thus the eighteenth section in the eighth chapter of the Nirukta commentary composed by Sri Yaskamuni is concluded.
+
+<!-- P3501925 -->
+Now the nineteenth section (khanda), which is the nineteenth khanda.
+
+<!-- P3501926 -->
+देवेभ्यो वनस्पते हवींषि हिरण्यपर्ण प्रदिवस्ते अर्थं (*devebhyo vanaspate havīṃṣi hiraṇyaparṇa pradivaste arthaṃ*) For the gods, O Vanaspati, the oblations, O golden-leaved one, your ancient business. प्रदक्षिणिद्रशनया नियूय ऋतस्य वक्षि पथिभी रजिष्ठैः (*pradakṣiṇidraśanayā niyūya ṛtasya vakṣi pathibhī rajiṣṭhaiḥ*) Having bound them with the girdle, to the right, carry them by the straightest paths of the sacrifice. (Mai. Sam. 4-13-6) देवेभ्यो वनस्पते हवींषि हिरण्यपर्ण ऋतपर्णाऽपि (*devebhyo vanaspate havīṃṣi hiraṇyaparṇa ṛtaparṇā 'pi*) For the gods, O Vanaspati, the oblations, O golden-leaved one, or ritaparna, मार्थे स्याद्धिरण्यवर्णपर्णेति प्रदिवस्ते अर्थं पुराणस्ते सोऽर्थो यं ते प्रब्रूमो यज्ञस्य वह पथिभीरजिष्ठैर्ऋजुतमै (*mārthe syāddhiraṇyavarṇaparṇeti pradivaste arthaṃ purāṇaste so 'rtho yaṃ te prabrūmo yajñasya vaha pathibhīrajiṣṭhairṛjutamai*) it may be in the sense of comparison, having leaves of golden colour; your ancient business: that business is old to you, which we tell you; carry of the sacrifice by the straightest paths, रिति वा तस्यैषाऽपरा भवति (*riti vā tasyaiṣā 'parā bhavati*) or by those most abounding in dust; there is another verse about him. (19)
+
+<!-- P3501927 -->
+देवेभ्यो वनस्पते हवींषि हिरण्यपर्ण प्रदिवस्ते अर्थं (*devebhyo vanaspate havīṃṣi hiraṇyaparṇa pradivaste arthaṃ*) For the gods, O Vanaspati, the oblations, O golden-leaved one, your ancient business. प्रदक्षिणिद्रशनया नियूय ऋतस्य वक्षि पथिभी रजिष्ठैः (*pradakṣiṇidraśanayā niyūya ṛtasya vakṣi pathibhī rajiṣṭhaiḥ*) Having bound them with the girdle, to the right, carry them by the straightest paths of the sacrifice.
+
+<!-- P3501928 -->
+A Vedic verse is cited that sets forth Agni by the word Vanaspati. O Agni, possessed of flames: holding these oblations, the cooked cake and the like, firmly with the tongues called flames, so that they do not spoil, carry them to the gods by sacrificial paths that go to the right and are straight. We tell you this task of carrying the oblations, which has come to you by your own right. By the task of carrying oblations that is well known in this mantra, it is established that Vanaspati means Agni.
+
+<!-- P3501929 -->
+देवेभ्यो वनस्पते (*devebhyo vanaspate*) For the gods, O Vanaspati, the oblations, O golden-leaved one, O ritaparna. अपिवोपमार्थे स्याद्धिरण्यवर्णपर्णेति (*apivopamārthe syāddhiraṇyavarṇaparṇeti*) Or in the sense of comparison it may be: having leaves of golden colour.
+
+<!-- P3501930 -->
+The meaning of the mantra is explained. हिरण्यपर्ण (*hiraṇyaparṇa*) Hiranyaparna is an epithet of Agni. It means one with golden flames. Parna means flame. The blazing flame is of golden form. Ritaparna means the sacrificial post; it is a tree whose golden-coloured, that is, ripened, leaves have fallen. Since a well-grown tree is used for the sacrificial post, it is said to be a tree that has shed its leaves. Or, one who has flames of the colour of gold is Hiranyaparna. Since the flame of Agni is of a golden hue, the colour of gold is mentioned as a comparison.
+
+<!-- P3501931 -->
+प्रदिवस्ते (*pradivaste*) Pradivaste arttham: purana, that business is old to you, which we tell you; carry of the sacrifice; by the paths, rajishtha, सोऽर्थोऽयं ते प्रब्रूमो यज्ञस्य (*so 'rtho 'yaṃ te prabrūmo yajñasya*) this is the business which we tell you, of the sacrifice. ऋजुतमैः रजस्वलतमैः प्रसिष्टतमैरिति वा तस्यैषाऽपरा भवति (*ṛjutamaiḥ rajasvalatamaiḥ prasiṣṭatamairiti vā tasyaiṣā 'parā bhavati*) By the straightest, by those most abounding in dust, or by the most well directed; there is another verse about him. (19)
+
+<!-- P3501932 -->
+The task that is entrusted to you is not new. It has been known to you from the beginning. The meaning is that it has come by your own right. Though the word ऋत (*ṛta*) rita denotes truth (Nigha. 3-10-6), in the Vedic tradition the sacrifice itself is truth, so rita means sacrifice. रजिष्ठैः (*rajiṣṭhaiḥ*) Rajishthaih is an epithet of the paths: a straight path. By this one can go quickly and reach the gods. Or it is a path with water. **NOTE** रजः (*rajaḥ*) Rajas means that. If there is such here and there on the road it is comfortable for travellers. Or the meaning is a path that has been crushed to powder by repeated treading of feet. The purport is that, since it is a highway that many have travelled, no confusion arises as to which is the road. The mantra to be told later sets forth Agni himself by the word Vanaspati. To make the understanding firm, examples are shown again and again.
+
+<!-- P3501933 -->
+Thus the nineteenth section in the eighth chapter composed by Sri Yaskamuni is concluded.
+
+<!-- P3501934 -->
+Now the twentieth section (khanda).
+
+<!-- P3501935 -->
+This is the twentieth khanda.
+
+<!-- P3501936 -->
+वनस्पते रशनया नियूय पिष्टतमया वयुनानि विद्वान् (*vanaspate raśanayā niyūya piṣṭatamayā vayunāni vidvān*) O Vanaspati, having bound with the girdle, with the best-formed, knowing the ways. वह देवत्रा दिधिषो हवींषि प्र च दातारममृतेषु वोचः (*vaha devatrā didhiṣo havīṃṣi pra ca dātāramamṛteṣu vocaḥ*) Carry the oblations to the gods, O supporter, and proclaim the giver among the immortals. (Vai. Sam. 4-10-7) वनस्पते रशनया नियूय सुरूपतमया वयुनानि विद्वान्प्रज्ञानानि प्रजानन्वह देवान्यज्ञे दातुर्हवींषि प्रब्रूहि च दातारममृतेषु देवेषु (*vanaspate raśanayā niyūya surūpatamayā vayunāni vidvānprajñānāni prajānanvaha devānyajñe dāturhavīṃṣi prabrūhi ca dātāramamṛteṣu deveṣu*) O Vanaspati, having bound with the girdle, with the best-formed, knowing the ways, that is, knowing the forms of knowledge, carry the gods to the sacrifice and the oblations of the giver, and proclaim the giver among the immortals, the gods. स्वाहाकृतयः स्वाहेत्येतत्सु आहेति वा स्वा वागाहेति वा स्वं प्राहेति वा स्वाहुतं हविर्जुहोतीति वा (*svāhākṛtayaḥ svāhetyetatsu āheti vā svā vāgāheti vā svaṃ prāheti vā svāhutaṃ havirjuhotīti vā*) Svahakritayah: svaha is su aha, he says well, or sva vag aha, his own speech says, or svam praha, he declares his own, or he offers the oblation well offered; there is this verse about them. (20)
+
+<!-- P3501937 -->
+वनस्पते रशनया नियूय पिष्टतमया वयुनानि विद्वान् (*vanaspate raśanayā niyūya piṣṭatamayā vayunāni vidvān*) O Vanaspati, having bound with the girdle, with the best-formed, knowing the ways. वहा देवत्रा दिधिषो हवींषि प्र च दातारममृतेषु वोचः (*vahā devatrā didhiṣo havīṃṣi pra ca dātāramamṛteṣu vocaḥ*) Carry the oblations to the gods, O supporter, and proclaim the giver among the immortals.
+
+<!-- P3501938 -->
+(Ya. Sam. 8-2-22)
+
+<!-- P3501939 -->
+To confirm that Vanaspati means Agni, another mantra is cited. O Agni, holding firmly with the very firm tongue in the form of flame, so that they do not fall, knowing for our benefit the acts that belong to your own right, carry the oblation to the gods for the sake of the fruit that the sacrificer is to obtain. Name this sacrificer who has given, and make him known to the gods.
+
+<!-- P3501940 -->
+Vanaspate rashanaya niyuya: सुरूपतमया (*surūpatamayā*) with the best-formed; vayunani vidvan: प्रज्ञानानि प्रजानन् (*prajñānāni prajānan*) knowing the forms of knowledge. वह देवान् यज्ञे दातुर्हवींषि (*vaha devān yajñe dāturhavīṃṣi*) Carry the gods to the sacrifice and the oblations of the giver. प्रब्रूहि च (*prabrūhi ca*) And proclaim the giver among the immortals, that is, among the gods.
+
+<!-- P3501941 -->
+The meaning of the mantra is explained. The explanation of the word पिष्टतमया (*piṣṭatamayā*) pishtatamaya in the mantra is सुरूपतमया (*surūpatamayā*) surupatamaya. The meaning is practised in doing the work. The immortals are the gods. The meaning is: tell them well that this particular sacrificer is the one who gave.
+
+<!-- P3501942 -->
+स्वाहाकृतयः (*svāhākṛtayaḥ*) Svahakritayah. स्वाहेत्येतत्सु आहेति वा स्वा वागाहेति वा (*svāhetyetatsu āheti vā svā vāgāheti vā*) Svaha is su aha, he says well, or sva vag aha, his own speech says. स्वं प्राहेति वा स्वाहुतं हविर्जुहोतीति वा तासामेषा भवति (*svaṃ prāheti vā svāhutaṃ havirjuhotīti vā tāsāmeṣā bhavati*) Or svam praha, he declares his own, or he offers the oblation well offered; there is this verse about them. (20)
+
+<!-- P3501943 -->
+The etymology of the word svahakriti is shown. Those that are consecrated in the excellent prayaja with svahakara, after invocation for the sacrifice, are called svahakriti. By the repeated recitation svaha, svaha, the consecration of the sending forth is made in the excellent prayaja. The derivation of the word svaha is shown. Su means well, aha means says. Saying well to the deity of the offering, with the ghee mantra, तुभ्यमिदं (*tubhyamidaṃ*) this is for you, is called svaha. Then su is the first member, and aha is the second member. The etymology stated in the Brahmana is shown: स्वा वाक् (*svā vāk*) sva vak aha, svaha. Because the words offer to him have been spoken, the svahakara was born. Then sva is the first member and aha becomes the second member. Svam praha is svaha. Here the word sva conveys the sense of the action; the word pra indicates excellence. Or स्वाहुतं (*svāhutaṃ*) svahutam aha is svaha. Then the oblation becomes the principal designation. The Vedic verse that will be cited later is to set forth svahakriti.
+
+<!-- P3501944 -->
+Here the twentieth section in the eighth chapter of the Nirukta commentary composed by Sri Yaskamuni is concluded.
+
+<!-- P3501945 -->
+Now the twenty-first section (khanda).
+
+<!-- P3501946 -->
+This is the twenty-first khanda.
+
+<!-- P3501947 -->
+सद्यो जातो व्यमिमीत यज्ञमग्निर्देवानामभवत्पुरोगाः (*sadyo jāto vyamimīta yajñamagnirdevānāmabhavatpurogāḥ*) Born at once, Agni measured out the sacrifice; he became the leader of the gods. अस्य होतुः प्रदिश्यृतस्य वाचि स्वाहाकृतं हविरदंतु देवाः (*asya hotuḥ pradiśyṛtasya vāci svāhākṛtaṃ haviradantu devāḥ*) At the word of this Hotri, in the direction of the truth, let the gods eat the oblation offered with svaha. (Rigveda Samhita 10-110-11) सद्यो जायमानो निरमिमीत यज्ञमग्निर्देवानामभवत्पुरोगाम्यस्य होतुः प्रदिश्यृतस्य वाच्यास्ये स्वाहाकृतं हविरदंतु देवा इतीमा आप्रीदेवता अनुक्रांता अथ किं देवताः प्रयाजानुयाजा आग्नेया इत्येके (*sadyo jāyamāno niramimīta yajñamagnirdevānāmabhavatpurogāmyasya hotuḥ pradiśyṛtasya vācyāsye svāhākṛtaṃ haviradantu devā itīmā āprīdevatā anukrāntā atha kiṃ devatāḥ prayājānuyājā āgneyā ityeke*) Being born at once, Agni fashioned the sacrifice; he became the leader of the gods; of this Hotri, in the direction of the truth, in the mouth by speech, let the gods eat the oblation offered with svaha. Thus these Apri deities have been enumerated. Now what deities have the prayajas and anuyajas? They belong to Agni, say some. (21)
+
+<!-- P3501948 -->
+सद्यो जातो व्यमिमीत (*sadyo jāto vyamimīta*) Born at once, he measured out; yajnam agnir devanam abhavat purogah, he became the leader of the gods. अस्य होतुः प्रदिश्यृतस्य वाचि स्वाहाकृतं हविरदंतु देवाः (*asya hotuḥ pradiśyṛtasya vāci svāhākṛtaṃ haviradantu devāḥ*) At the word of this Hotri, in the direction of the truth, let the gods eat the oblation offered with svaha.
+
+<!-- P3501949 -->
+A Vedic verse is cited that sets forth the svahakrita. As soon as this Agni was born he arranged the sacrifice. For that very reason he became chief among the gods. May the deities called svahakriti taste this ghee, thrown by mantra into the mouth of this one who has come in the form of the Ahavaniya in the eastern direction and who accomplishes the offering.
+
+<!-- P3501950 -->
+सद्यो जायमानो निरमिमीत (*sadyo jāyamāno niramimīta*) Being born at once, he fashioned; the sacrifice, Agni, the leader of the gods. Of this Hotri, in the direction of the truth, वाच्यास्ये (*vācyāsye*) in the mouth by speech, may the gods eat the oblation offered with svaha.
+
+<!-- P3501951 -->
+The meaning of the mantra is explained. By the word vak, the mouth that rests on speech is to be understood. It has been said earlier that the word rita means sacrifice.
+
+<!-- P3501952 -->
+इतीमा आप्रीदेवता अनुक्रांताः (*itīmā āprīdevatā anukrāntāḥ*) Thus these Apri deities have been enumerated.
+
+<!-- P3501953 -->
+The word इति (*iti*) iti indicates the end of the topic. The eleven Apri deities beginning with Idhma, mentioned in the Apri hymn, have been explained as the topic came up. Since there is no discussion concerning the twelfth, the svahakritis, it should be understood that the selection is only up to Vanaspati at the end.
+
+<!-- P3501954 -->
+अथ किं देवताः प्रयाजानुयाजाः (*atha kiṃ devatāḥ prayājānuyājāḥ*) Now what deities have the prayajas and anuyajas?
+
+<!-- P3501955 -->
+The word atha indicates another inquiry. The question has arisen what the deity is in the prayaja. Because it is well known as at the time when the prayajas are being offered, the series of acts from the ashruta call to the sacrificer's upasthana is called prayaja. Since these prayajas are said to belong to various deities, a disagreement arises, and so a settled rule is proper.
+
+<!-- P3501956 -->
+आग्नेया इत्येके (*āgneyā ityeke*) They belong to Agni, say some. (21)
+
+<!-- P3501957 -->
+The view of some is that they belong to the deity Agni. The Brahmana sentence that the prayajas belong to Agni will be cited later. Agni, the son of Sucika, holds a dialogue with the Vishvedevas. The Vishvedevas ask: come, eat our oblation. Then Agni asks: let us also have a share in the sacrifice. When the Vishvedevas say, ask, the Agni deities ask by the sacrificial mantras to be told later.
+
+<!-- P3501958 -->
+Here the twenty-first section in the eighth chapter of the Nirukta composed by Sri Yaskamuni is concluded.
+
+<!-- P3501959 -->
+Now the twenty-second section (khanda).
+
+<!-- P3501960 -->
+This is the twenty-second khanda.
+
+**Progress note:** Done through PDF page 277
