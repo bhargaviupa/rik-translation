@@ -10153,4 +10153,179 @@ Its meaning: Agni shines with his exceedingly great brilliance. By his greatness
 <!-- P3403305 -->
 अग्निः सुतुकः सुतुकेभिरश्वैः (*agniḥ sutukaḥ sutukebhiraśvaiḥ*) Agni, swift, with swift horses. सुतुकनः सुतुकनैरिति वा (*sutukanaḥ sutukanairiti vā*) Sutukanah means with swift ones. सुप्रजाः सुप्रजोभिरिति वा (*suprajāḥ suprajobhiriti vā*) Suprajah means with good offspring. स आ वक्षि महि न आ च सत्सि दिवस्पृथिव्योररतिर्युवत्योः (*sa ā vakṣi mahi na ā ca satsi divaspṛthivyoraratiryuvatyoḥ*) Bring the great ones and sit among us, ranger between the two young ones, heaven and earth. अग्निः सुतुकः सुतुकेभिरश्वैरभस्वद्भी रभस्वाऽ एह गम्याः (*agniḥ sutukaḥ sutukebhiraśvairabhasvadbhī rabhasvā ' eha gamyāḥ*) May Agni, swift, with swift horses, impetuous with impetuous ones, come hither. (Rigveda Samhita 10-3-2) Its meaning: O Agni, famous as you are, bring to our sacrifice the great gods. You who move as the sun through heaven and earth that are joined together, come to our sacrifice. May Agni, worthy of easy entry and swift, come to our sacrifice together with horses of good going and speed. सुतुकः अग्निः सुतुकः सुतुकनः कुतुकनैरिति वा सुप्रजाः सुप्रजोभिरिति वा (*sutukaḥ agniḥ sutukaḥ sutukanaḥ kutukanairiti vā suprajāḥ suprajobhiriti vā*) Sutuka means Agni who is swift. When Agni sets about burning he pervades and burns everything very swiftly; therefore he is of very swift going. His horses too are of swift going, or born of good breed, that is, good thoroughbred horses, famous for running fast. सुप्रायणाः (*suprāyaṇāḥ*) (36) सुप्रायणा अस्मिन् यज्ञे विश्रयंतां (*suprāyaṇā asmin yajñe viśrayantāṃ*) Let those of good going rest in this sacrifice. सुप्रगमनाः (*supragamanāḥ*) Of good going. Suprayanah means सुप्रगमनाः (*supragamanāḥ*), those of good going; अप्रायुवः अप्रमाद्यंतः प्रमाद-मकुर्वाणाः असयुह्यमाना इत्यर्थः (*aprāyuvaḥ apramādyantaḥ pramāda-makurvāṇāḥ asayuhyamānā ityarthaḥ*) aprayuvah: not being careless, making no carelessness, not being harmed; that is, when they cross the road, that is, when they run, without carelessness, without fear, without any difficulty. अप्रायुवो रक्षितारश्च (*aprāyuvo rakṣitāraśca*) Aprayuvah and protectors: because they are free of carelessness they protect from difficulties. Protection means guarding so that carelessness and difficulties do not occur. As an example this verse is given: आ नो भद्राः क्रतवो यंतु विश्वतोऽदब्धासो अपरितास उद्भिदः (*ā no bhadrāḥ kratavo yantu viśvato 'dabdhāso aparitāsa udbhidaḥ*) May auspicious purposes come to us from every side, unhindered, unobstructed, overcoming; देवानो यथा सदमिद्वृधे असन्नप्रायुवो रक्षितारो दिवेदिवे (*devāno yathā sadamidvṛdhe asannaprāyuvo rakṣitāro divedive*) that the gods may always be for our increase, unfailing protectors day by day. (Rigveda Samhita 1-89-1) Its meaning: may the great sacrifices such as the Agnishtoma, auspicious, not injured by enemies, not obstructed by enemies, and destroyers of enemies, come to us from all directions, in the manner in which the gods, who do not forsake devoted sacrificers and protect them every day, always become the cause of their prosperity. Thus ends the eighteenth section. Here the eighteenth section is concluded. Now the nineteenth section. The nineteenth section. देवा नो सदमिद्वृधे असन्नप्रायुवो रक्षितारो दिवे दिवे (*devā no sadamidvṛdhe asannaprāyuvo rakṣitāro dive dive*) The gods be for our increase always, unfailing protectors day by day. देवा नो यथा सदा वर्धनाय स्युरप्रा-युवोऽप्रमाद्यंतो रक्षितारश्चाहन्यहनि (*devā no yathā sadā vardhanāya syuraprā-yuvo 'pramādyanto rakṣitāraścāhanyahani*) That the gods may always be for our increase, not careless, protectors day by day. च्यवन ऋषि-र्भवति च्यावयिता स्तोमानां च्यवानमित्यस्यस्य निगमा भवंति (*cyavana ṛṣi-rbhavati cyāvayitā stomānāṃ cyavānamityasyasya nigamā bhavanti*) Chyavana is a seer, the one who sets praises in motion; of the word chyavana there are Vedic passages. युवं च्यवानं सनयं यथा रथं पुनर्युवानं चरथाय तक्षथुः (*yuvaṃ cyavānaṃ sanayaṃ yathā rathaṃ punaryuvānaṃ carathāya takṣathuḥ*) You two have fashioned Chyavana, like a chariot for going, young again. युवां च्यवनं सनयुं पुराणं यथा रथु पुनर्युवानं चरणाय ततक्षथुर्युवा प्रयौति कर्माणि तक्षतिः करोतिकर्मा (*yuvāṃ cyavanaṃ sanayuṃ purāṇaṃ yathā rathu punaryuvānaṃ caraṇāya tatakṣathuryuvā prayauti karmāṇi takṣatiḥ karotikarmā*) You two fashioned old Chyavana, like a chariot, young again for going; yuva means joining actions; takshati is in the sense of doing. रजो रजते-ज्योतिः रज उच्यत उदकं रज उच्यते लोका रजां-स्युच्यंतेऽसृगहनी रजसी उच्येते (*rajo rajate-jyotiḥ raja ucyata udakaṃ raja ucyate lokā rajāṃ-syucyante 'sṛgahanī rajasī ucyete*) Rajas is from the root raj: light is called rajas; water is called rajas; the worlds are called rajamsi; the two, blood and day, are called the two rajasi. रजांसि चित्रा विचरंति तन्यव इत्यपि निगवो भवति (*rajāṃsi citrā vicaranti tanyava ityapi nigavo bhavati*) There is also a Vedic passage: the bright rajamsi move about, the thundering ones. हरो हरतेर्ज्योतिर्हर उच्यते उदकं हर उच्यते लोका हरांस्युच्यंतेऽसृ-गहनी हरसी उच्येते (*haro haraterjyotirhara ucyate udakaṃ hara ucyate lokā harāṃsyucyante 'sṛ-gahanī harasī ucyete*) Haras is from the root hri: light is called haras; water is called haras; the worlds are called haramsi; the two, blood and day, are called the two harasi. प्रत्यग्ने हरसा हरश्शणेहीत्यपि निगवो भवति (*pratyagne harasā haraśśaṇehītyapi nigavo bhavati*) There is also a Vedic passage: O Agni, strike back the heat with heat. जुहुरे वि चितयंतः (*juhure vi citayantaḥ*) They have offered, perceiving. जुष्विरे विचेतय-माना व्यंत इत्येषोऽनेककर्मा पदं देवस्य नमसा व्यंत इति पश्यतिकर्मा वीहि पूर पुरोळाशमिति स्वादति-कर्मा (*juṣvire vicetaya-mānā vyanta ityeṣo 'nekakarmā padaṃ devasya namasā vyanta iti paśyatikarmā vīhi pūra puroḷāśamiti svādati-karmā*) They have enjoyed, perceiving; vyantah is a word of several senses: vyantah in the verse, the place of the god with homage, is in the sense of seeing; vihi in the verse, eat the cake, is in the sense of tasting. वीतं पातु पयस उस्रियायाः (*vītaṃ pātu payasa usriyāyāḥ*) Enjoy, drink the milk of the cow. अश्नीतं पिबतं पयस उस्रियाया उस्रियेति गोनामोस्रावि णोऽस्यां भोगा उस्रेति च (*aśnītaṃ pibataṃ payasa usriyāyā usriyeti gonāmosrāvi ṇo 'syāṃ bhogā usreti ca*) Eat and drink the milk of the cow; usriya is a name of the cow, because enjoyments flow in her; and also usra. त्वामिंद्र मतिभिः सुते सुनीथासो वसूयवः (*tvāmindra matibhiḥ sute sunīthāso vasūyavaḥ*) You, O Indra, with thoughts, at the pressing, good leaders, seekers of wealth, गोभिः क्राणा अनूषत गोभिः कुर्वाणा अस्तोषत (*gobhiḥ krāṇā anūṣata gobhiḥ kurvāṇā astoṣata*) with words doing, have praised. आ तू सिंच हरिमिंद्रोरुपस्थे वाशीभिस्तक्षताश्मन्मयीभिः (*ā tū siñca harimindrorupasthe vāśībhistakṣatāśmanmayībhiḥ*) Pour the bay one into the lap of Indra, which you fashion with stone-made implements. आ सिंच हरिं द्रोरुपस्थे द्रुममयस्य हरिः सोमो हरितवर्णोऽयमपीततो हरिरेतस्मादेव (*ā siñca hariṃ drorupasthe drumamayasya hariḥ somo haritavarṇo 'yamapītato hariretasmādeva*) Pour the bay one into the lap of the wooden vessel; hari is Soma, of green colour; this other, hari, is from the same root. वाशीभिस्तक्षताश्मन्मयीभिः (*vāśībhistakṣatāśmanmayībhiḥ*) With stone-made implements you fashion. वाशीभिरश्मम-यीभिरिति वा वाग्भिरिति वा (*vāśībhiraśmama-yībhiriti vā vāgbhiriti vā*) Vashibhih means with stone-made ones, or with words. स शर्धदर्यो विषुणस्य जंतोर्मा शिश्नदेवा अपि गुर्युतं नः (*sa śardhadaryo viṣuṇasya jantormā śiśnadevā api guryutaṃ naḥ*) He will put down the arya of the diverse creature; let not those whose god is the phallus come near our sacrifice. स उत्साहतां वो विषुणस्य जंतोर्विषमस्य मा शिश्नदेवा अब्रह्म-चर्याः शिश्नं श्नथतेः (*sa utsāhatāṃ vo viṣuṇasya jantorviṣamasya mā śiśnadevā abrahma-caryāḥ śiśnaṃ śnathateḥ*) He will overcome, of the diverse, the uneven creature; shishnadevah means the unchaste; shishna is from the root shnath. अपि गुर्युतं नः (*api guryutaṃ naḥ*) Let it come near us. सत्यं वा यज्ञं वा (*satyaṃ vā yajñaṃ vā*) Truth, or sacrifice (19). अप्रायुवः (*aprāyuvaḥ*) (37) देवा नो यथा सदमिद्वृधे असन्नप्रायुवो रक्षितारो दिवे दिवे (*devā no yathā sadamidvṛdhe asannaprāyuvo rakṣitāro dive dive*) That the gods may always be for our increase, unfailing protectors day by day. देवा नो यथा सदा वर्धनाय स्युर-प्रायुवोऽप्रमाद्यंतो रक्षितारश्चाहन्यहनि (*devā no yathā sadā vardhanāya syura-prāyuvo 'pramādyanto rakṣitāraścāhanyahani*) That the gods may always be for our increase, not careless, protectors day by day. The verse as an example: आ नो भद्रा क्रतवो यंतु विश्वतोऽदब्धासो अपरितास उद्भिदः (*ā no bhadrā kratavo yantu viśvato 'dabdhāso aparitāsa udbhidaḥ*) May auspicious purposes come to us from every side, unhindered, unobstructed, overcoming; देवा नो यथा सदमिद्वृधे असन्नप्रायुवो रक्षितारो दिवे दिवे (*devā no yathā sadamidvṛdhe asannaprāyuvo rakṣitāro dive dive*) that the gods may always be for our increase, unfailing protectors day by day. (Rigveda Samhita 1-89-1) Its meaning: may the great sacrifices such as the Agnishtoma, auspicious, not injured by enemies, not obstructed by enemies, and destroyers of enemies, come to us from all directions, in the manner in which the gods, who do not forsake devoted sacrificers and protect them every day, always become the cause of their prosperity. The explanation of the word aprayuvah has been given together with the explanation of the earlier word suprayanah.
 
-**Progress note:** Done through PDF page 565
+<!-- done W0114 (PDF pp. 566-571) -->
+<!-- P3403306 -->
+च्यवनः (*cyavanaḥ*) Chyavana (38)
+
+<!-- P3403307 -->
+च्यवन ऋषिर्भवति च्यावयिता स्तोमानां च्यावानमित्य- प्यस्य निगमा भवंति (*cyavana ṛṣirbhavati cyāvayitā stomānāṃ cyāvānamitya- pyasya nigamā bhavanti*) Chyavana is a seer, one who sets the praises in motion; of the form chyavana there are also Vedic passages. युवं च्यवानं सनयं यथा रथं पुनर्युवानं चरथाय तक्षथुः (*yuvaṃ cyavānaṃ sanayaṃ yathā rathaṃ punaryuvānaṃ carathāya takṣathuḥ*) You two fashioned Chyavana, like a chariot, young again for going about. युवां च्यवनं सनयं पुराणं यथा रथं पुनर्युवानं चरणाय ततक्षथुः (*yuvāṃ cyavanaṃ sanayaṃ purāṇaṃ yathā rathaṃ punaryuvānaṃ caraṇāya tatakṣathuḥ*) You two fashioned old Chyavana, like a chariot, young again for going. युवा प्रयौति कर्माणि (*yuvā prayauti karmāṇi*) Yuva means he joins actions. तक्षतिः करोति- कर्मा (*takṣatiḥ karoti- karmā*) Takshati is in the sense of doing.
+
+<!-- P3403308 -->
+युवं च्यवानं सनयं यथा रथं पुनर्युवानं चरथाय तक्षथुः (*yuvaṃ cyavānaṃ sanayaṃ yathā rathaṃ punaryuvānaṃ carathāya takṣathuḥ*) You two fashioned Chyavana, like a chariot, young again for going about. निष्टौग्र्यमूहथुरद्भ्यस्परि विश्वेत्ता वां सवनेषु प्रवाच्या (*niṣṭaugryamūhathuradbhyaspari viśvettā vāṃ savaneṣu pravācyā*) You carried the son of Tugra out of the waters; all these deeds of yours are to be proclaimed at the sacrificial pressings. (Rigveda Samhita 10-39-4)
+
+<!-- P3403309 -->
+Its meaning: O Ashvins, as one makes a worn-out chariot new, you made the aged seer Chyavana (Chyavana) able to move about freely. You brought the son of Tugra out of the water. All these extraordinary deeds of yours are to be well praised at the times of sacrifice.
+
+<!-- P3403310 -->
+The word chyavana is the name of a seer. The word may also be chyavana in the other form. This Chyavana was a seer, a son of Bhrigu. When he had grown old, his body worn out and old age come upon him, he praised the Ashvins, and they came, removed his old age and graciously gave him new youth; this is said in Rigveda verses such as युवं च्यवानं सनयं (*yuvaṃ cyavānaṃ sanayaṃ*) (Rigveda Samhita 10-39-4), युवं च्यवानं जरसो मुमुक्तं (*yuvaṃ cyavānaṃ jaraso mumuktaṃ*) (Rigveda Samhita 7-68-5), युवं च्यवानमश्विना जरंतं (*yuvaṃ cyavānamaśvinā jarantaṃ*) (Rigveda Samhita 1-118-6), and the like.
+
+<!-- P3403311 -->
+रजः (*rajaḥ*) Rajas (39)
+
+<!-- P3403312 -->
+रजो रजतेर्ज्योती रज उच्यते (*rajo rajaterjyotī raja ucyate*) Rajas is from the root raj; light is called rajas. उदकं रज उच्यते (*udakaṃ raja ucyate*) Water is called rajas. लोका रजांस्युच्यंते (*lokā rajāṃsyucyante*) The worlds are called rajamsi. आस्पगहनी रजसी उच्येते (*āspagahanī rajasī ucyete*) The two, blood and day, are called the two rajasi. रजांसि चित्रा विचरंति तान्यवः इत्यपि निगमो भवति (*rajāṃsi citrā vicaranti tānyavaḥ ityapi nigamo bhavati*) There is also a Vedic passage: the bright rajamsi move about, the thundering ones.
+
+<!-- P3403313 -->
+भुवो यज्ञस्य रजसश्च नेता यत्रा नियुद्भिः सचसे शिवाभिः (*bhuvo yajñasya rajasaśca netā yatrā niyudbhiḥ sacase śivābhiḥ*) You are the leader of the sacrifice and of the rajas, where you join with the auspicious teams of horses. दिवि मूर्धानं दधिषे स्वर्षां जिह्वामग्ने चकृषे हव्यवाहं (*divi mūrdhānaṃ dadhiṣe svarṣāṃ jihvāmagne cakṛṣe havyavāhaṃ*) You hold in heaven the head, the winner of light; O Agni, you have made your tongue the bearer of the oblation. (Rigveda Samhita 10-8-6)
+
+<!-- P3403314 -->
+Its meaning: O Agni, in whatever atmosphere you join the wind, yoked to auspicious horses, there you become the conveyor of water for the sacrifice. You hold the Sun, who is chief like the head of the heavenly world and pervades everywhere. O Agni, you make your tongue of flame the bearer of the oblation.
+
+<!-- P3403315 -->
+The word रजः (*rajaḥ*) is formed from the root rajati, which means to give light. Rajas means light. Rajas is also a name for water; for water is absolutely necessary to all creatures, and therefore everyone takes it away with him. The worlds also have the name rajamsi; for men and other creatures, after the fruit of their deeds, leave their respective worlds and go. अस्पगहनी रजसी उच्येते (*aspagahanī rajasī ucyete*) means that day and night are also called the two rajasi; for day and night come one after the other. Besides, light drives away darkness. रजांसि चित्रा विचरंति तान्यवः (*rajāṃsi citrā vicaranti tānyavaḥ*) is the Vedic passage that there is.
+
+<!-- P3403316 -->
+हरः (*haraḥ*) Haras (40)
+
+<!-- P3403317 -->
+हरो हरतेर्ज्योतिर्हर उच्यते (*haro haraterjyotirhara ucyate*) Haras is from the root hri; light is called haras. उदकं हर उच्यते (*udakaṃ hara ucyate*) Water is called haras. लोका हरांस्युच्यंते (*lokā harāṃsyucyante*) The worlds are called haramsi. आस्पगहनी हरसी उच्येते (*āspagahanī harasī ucyete*) The two, blood and day, are called the two harasi. प्रत्यग्ने हरसा हरः शृणीहि इत्यपि निगमो भवति (*pratyagne harasā haraḥ śṛṇīhi ityapi nigamo bhavati*) There is also a Vedic passage: O Agni, strike back the heat with heat.
+
+<!-- P3403318 -->
+The word हरः (*haraḥ*) is formed from the root harati, which means to take away. Haras is a name for jyotis, light. Because this light removes darkness, it has this name. Haras is also a name for water; for water is absolutely necessary to all creatures, and therefore they take water.
+
+<!-- P3403319 -->
+हरांसि लोका उच्यंते (*harāṃsi lokā ucyante*) The worlds also have the name haramsi; for men and other creatures, as soon as the fruit of their deeds is exhausted, are carried away from these worlds to another place. अस्पगहनी हरसी उच्येते (*aspagahanī harasī ucyete*) Harasi means day and night; for the times called day and night keep coming and going, one after the other. प्रत्यग्ने हरसा हरः शृणीहि (*pratyagne harasā haraḥ śṛṇīhi*) is the example of the Vedic passage on this matter.
+
+<!-- P3403320 -->
+जुहुरे (*juhure*) Juhure (41)
+
+<!-- P3403321 -->
+जुहुरे विचितयंतः (*juhure vicitayantaḥ*) They have offered, perceiving. जुह्विरे विचेयमानाः (*juhvire viceyamānāḥ*) They have enjoyed, perceiving.
+
+<!-- P3403322 -->
+जुहुरे विचितयंतोऽनिमिषं नृम्णं पांति (*juhure vicitayanto 'nimiṣaṃ nṛmṇaṃ pānti*) Perceiving, they have offered; without closing the eye they guard the treasure. आ दृळ्हां पुरे विविशुः (*ā dṛḷhāṃ pure viviśuḥ*) They have entered the strong fortress. (Rigveda Samhita 5-9-2)
+
+<!-- P3403323 -->
+Its meaning: O Agni, people who fully know your power always perform the sacrifice and invite you to the sacrifice. Increasing your strength with praises and the like, they protect you. They conquer and enter a city that cannot be besieged by enemies.
+
+<!-- P3403324 -->
+The two words जुहुरे (*juhure*), जुह्विरे (*juhvire*) both mean only that they make offerings in fire. This word is generally used in contexts of making offerings.
+
+<!-- P3403325 -->
+व्यंतः (*vyantaḥ*) Vyantah (42)
+
+<!-- P3403326 -->
+व्यंत इत्येषोऽनेककर्मा (*vyanta ityeṣo 'nekakarmā*) Vyantah is a word of several senses. पदं देवस्य नमसा व्यंतः इति पश्यतिकर्मा (*padaṃ devasya namasā vyantaḥ iti paśyatikarmā*) In the passage, the place of the god with homage, vyantah is in the sense of seeing. व्रीहि शूर पुरोळाशं इति स्वादति- कर्मा (*vrīhi śūra puroḷāśaṃ iti svādati- karmā*) In the passage, eat the cake, O hero, vrihi is in the sense of tasting. वीतं पातं पयस उस्रियायाः (*vītaṃ pātaṃ payasa usriyāyāḥ*) Enjoy, drink the milk of the cow. अश्नीतं पिबतं पयस उस्रियायाः (*aśnītaṃ pibataṃ payasa usriyāyāḥ*) Eat and drink the milk of the cow. उस्रियेति गोनाम (*usriyeti gonāma*) Usriya is a name of the cow. उस्रा विसोऽस्यां भोगाः (*usrā viso 'syāṃ bhogāḥ*) Enjoyments flow in her. उस्रेति च (*usreti ca*) And also usra.
+
+<!-- P3403327 -->
+The word व्यंतः (*vyantaḥ*) has several meanings. In the sentence पदं देवस्य नमसा व्यंतः (*padaṃ devasya namasā vyantaḥ*) the word vyantah has the meaning of seeing.
+
+<!-- P3403328 -->
+पदं देवस्य नमसा व्यंतः श्रवस्यवः श्रव आपन्नमुक्तं (*padaṃ devasya namasā vyantaḥ śravasyavaḥ śrava āpannamuktaṃ*) Those who seek fame, with homage seeing the place of the god, have reached the unfailing food. नामानि चिद्दधिरे यज्ञियानि भद्रायां ते रणयंत संदृष्टौ (*nāmāni ciddadhire yajñiyāni bhadrāyāṃ te raṇayanta sandṛṣṭau*) They have also held the sacrificial names; they rejoice in your auspicious sight.
+
+<!-- P3403329 -->
+(Rigveda Samhita 6-1-4)
+
+<!-- P3403330 -->
+Its meaning: O Agni, the masters of the sacrifice, who come together for your worship with food in the form of oblation, and who desire food, have prepared your venerable place, which has the form of the Ahavaniya fire, and food that no one can carry off. They rejoice on account of your auspicious sight. They also recite your worshipful names, such as जातवेदा (*jātavedā*) and the rest.
+
+<!-- P3403331 -->
+इमा ब्रह्म ब्रह्मवाहः क्रियंत आ बर्हिः सीद (*imā brahma brahmavāhaḥ kriyanta ā barhiḥ sīda*) These prayers are made, O bearer of prayers; sit on the sacred grass. व्रीहि शूर पुरोळाशं (*vrīhi śūra puroḷāśaṃ*) Eat the cake, O hero.
+
+<!-- P3403332 -->
+(Rigveda Samhita 3-41-2)
+
+<!-- P3403333 -->
+Its meaning: O Indra, who are pleased by praises and draw near to us, these praises have been made by us. Therefore sit on the seat of sacred grass. O mighty Indra, eat this oblation in the form of the cake.
+
+<!-- P3403334 -->
+In the sentence व्रीहि शूर पुरोळाशं (*vrīhi śūra puroḷāśaṃ*) the word vrihi has the meaning of eating. उत वां विक्षु मद्यास्वंधो गाव आपश्च पीपयंत देवीः (*uta vāṃ vikṣu madyāsvandho gāva āpaśca pīpayanta devīḥ*) May the cows and the divine waters fill you both among the people with intoxicating food. उतो नो अस्य पूर्व्यः पतिर्दन् वीतं पातं पयस उस्रियायाः (*uto no asya pūrvyaḥ patirdan vītaṃ pātaṃ payasa usriyāyāḥ*) And may the ancient lord of this our sacrifice give; enjoy, drink the milk of the cow.
+
+<!-- P3403335 -->
+(Rigveda Samhita 1-153-4)
+
+<!-- P3403336 -->
+Its meaning: O Mitra and Varuna, may the shining cows and the waters fill you both with food fit to be eaten, for the increase of the people in the form of the sacrificer who gladdens you. Moreover, may Agni, the guardian of this our sacrifice, the ancient one, be a giver of the oblation. May he eat the cakes and the like. And may he drink the milk of the cow.
+
+<!-- P3403337 -->
+Here वीतं (*vītaṃ*) means पातं (*pātaṃ*). पातं पयस उस्रियायाः (*pātaṃ payasa usriyāyāḥ*) means: drink the milk of the cow.
+
+<!-- P3403338 -->
+उस्रियेति गोनाम (*usriyeti gonāma*) Usriya is a name of the cow. उस्राविणोऽस्यां भोगाः (*usrāviṇo 'syāṃ bhogāḥ*) Enjoyments flow in her. The words उस्रा (*usrā*) and उस्रिया (*usriyā*) are read among the names of the cow (Nighantu 3-8). Because milk, the means of comfort, flows, the cow is well known by the name usra or usriya.
+
+<!-- P3403339 -->
+क्राणाः (*krāṇāḥ*) Kranah (43) त्वामिंद्र मतिभिः सुते सुनीथा सो वसूयवः (*tvāmindra matibhiḥ sute sunīthā so vasūyavaḥ*) You, O Indra, with thoughts, at the pressing, good leaders, seekers of wealth, गोभिः क्राणा अनूषत (*gobhiḥ krāṇā anūṣata*) with words doing, have praised. गोभिः कुर्वाणा(गाः) अस्तोषत (*gobhiḥ kurvāṇā(gāḥ) astoṣata*) Doing with words, they have praised.
+
+<!-- P3403340 -->
+तामिंद्र मतिभिः सुते सुनीथासो वसूयवः (*tāmindra matibhiḥ sute sunīthāso vasūyavaḥ*) You, O Indra, with thoughts, at the pressing, good leaders, seekers of wealth, गोभिः क्राणा अनूषत (*gobhiḥ krāṇā anūṣata*) with words doing, have praised.
+
+<!-- P3403341 -->
+In this verse क्राणाः (*krāṇāḥ*) means कुर्वाणाः (*kurvāṇāḥ*), that is, they praised. The chief meaning: O Indra, for you the Soma juice has been pressed and made ready by wise men, that is, intelligent men. Therefore now, desiring wealth, we praise you with excellent praises. This is the meaning.
+
+<!-- P3403342 -->
+वाशी (*vāśī*) Vashi (44)
+
+<!-- P3403343 -->
+आ तू षिंच हरिमिां द्रोणुपस्थे वाशीभिस्तक्षताश्मन्म- यीभिः (*ā tū ṣiñca harimiāṃ droṇupasthe vāśībhistakṣatāśmanma- yībhiḥ*) Pour the bay one into the lap of the wooden vessel, which you fashion with stone-made implements. आ षिंच हरिं द्रोणुपस्थे (*ā ṣiñca hariṃ droṇupasthe*) Pour the bay one into the lap of the wooden vessel. द्रुमयस्य हरिः सोमो हरितवर्णः (*drumayasya hariḥ somo haritavarṇaḥ*) Of the wooden vessel; hari is Soma, of green colour. अयमुपेतरो हरिरेतस्मा- देव (*ayamupetaro hariretasmā- deva*) This other, hari, is from the same root. वाशीभिस्तक्षताश्मन्मयीभिः (*vāśībhistakṣatāśmanmayībhiḥ*) With stone-made implements you fashion. वाशीभिरश्ममयी- भिरिति वा वाग्भिरिति वा (*vāśībhiraśmamayī- bhiriti vā vāgbhiriti vā*) Vashibhih means with stone-made ones, or with words.
+
+<!-- P3403344 -->
+आ तू षिंच हरिमिां द्रोणुपस्थे वाशीभिस्तक्षताश्मन्मयीभिः (*ā tū ṣiñca harimiāṃ droṇupasthe vāśībhistakṣatāśmanmayībhiḥ*) Pour the bay one into the lap of the wooden vessel, which you fashion with stone-made implements. परिष्वजध्वं दश कक्ष्याभिरुभे धुरा प्रति वह्निं युनक्त (*pariṣvajadhvaṃ daśa kakṣyābhirubhe dhurā prati vahniṃ yunakta*) Embrace with the ten girths; yoke the carrier to both ends of the yoke.
+
+<!-- P3403345 -->
+(Rigveda Samhita 10-101-10)
+
+<!-- P3403346 -->
+Its meaning: O Adhvaryu, pour this Soma juice into the vessel made of wood. Prepare the vessels with hammers made of stone that is like steel. Bind and adorn them, wrapping them round and round with ten cords. Yoke to the yoke the oxen that bear the load at both sides of the yoke.
+
+<!-- P3403347 -->
+आसिंच हरिं द्रोणुपस्थे (*āsiñca hariṃ droṇupasthe*) O Adhvaryu, pour into the vessel made of wood the Soma juice, of the colour that gleams like gold (green-coloured). द्रु (*dru*) means wood. द्रोणुपस्थे (*droṇupasthe*) means in a vessel made of wood, that is, in the wooden vessel in which the Soma juice is collected and kept. This is called the Drona vessel.
+
+<!-- P3403348 -->
+हरिः सोमो हरितवर्णः (*hariḥ somo haritavarṇaḥ*) and अयमुपेतरो हरिरेतस्मादेव (*ayamupetaro hariretasmādeva*): here हरिं (*hariṃ*) means the Soma juice of green colour. When the juice is pressed from the Soma plants, it gleams like the colour of gold. The word hari also has the meaning of a monkey. Because the colour of this monkey too is green, it has become the custom to call the monkey hari.
+
+<!-- P3403349 -->
+वाशीभिरश्ममयीभिरिति वा वाग्भिरति वा तक्षत (*vāśībhiraśmamayībhiriti vā vāgbhirati vā takṣata*): two kinds of meaning can be given for this sentence. The word अश्ममयीभिः (*aśmamayībhiḥ*), formed from the root अशू व्याप्तौ (*aśū vyāptau*), means pervading everywhere; वाशीभिः (*vāśībhiḥ*) means स्तुतिलक्षणाभिः वाग्भिः (*stutilakṣaṇābhiḥ vāgbhiḥ*), with words in the form of praise. Therefore, O priests, prepare this Soma with words in the form of praise that pervade everywhere. Praise and prepare this Soma with the mantras and hymns that extol the deity Soma: this is one kind of meaning.
+
+<!-- P3403350 -->
+वाशीभिः (*vāśībhiḥ*) means with hammers or with chisels; अश्ममयीभिः (*aśmamayībhiḥ*) means made of stone. Therefore, for the first half of this verse: O priests, pour the Soma juice of green colour into a wooden vessel carved with hammers (chisels) made of stone, that is, made by carving stone with chisels, or made of metal and the like hard as stone. This is the other kind of meaning.
+
+<!-- P3403351 -->
+विषुणः (*viṣuṇaḥ*) Vishunah
+
+<!-- P3403352 -->
+स शर्धदर्यो विषुणस्य जंतोर्मा शिश्नदेवा अपिगुर्ऋतं नः (*sa śardhadaryo viṣuṇasya jantormā śiśnadevā apigurṛtaṃ naḥ*) He will put down the arya of the diverse creature; let not those whose god is the phallus come near our sacrifice. स उत्सहतां यो विषुणस्य जंतोर्विषमस्य मा शिश्नदेवा अब्रह्मचर्याः (*sa utsahatāṃ yo viṣuṇasya jantorviṣamasya mā śiśnadevā abrahmacaryāḥ*) He who will overcome, of the diverse, the uneven creature; let not the shishnadevah, the unchaste, come. शिश्नं श्नथतेः (*śiśnaṃ śnathateḥ*) Shishna is from the root shnath. अपिगुर्ऋतं नः (*apigurṛtaṃ naḥ*) Let it come near us. सत्यं वा यज्ञं वा (*satyaṃ vā yajñaṃ vā*) Truth, or sacrifice.
+
+<!-- P3403353 -->
+न यातव इंद्र जूजुवुर्नो न वंदनाः शविष्ठ वेद्याभिः (*na yātava indra jūjuvurno na vandanāḥ śaviṣṭha vedyābhiḥ*) Let not the demons, O Indra, harass us, nor the praises, O mightiest, with the altars. स शर्धदर्यो विषुणस्य जंतोर्मा शिश्नदेवा अपिगुर्ऋतं नः (*sa śardhadaryo viṣuṇasya jantormā śiśnadevā apigurṛtaṃ naḥ*) He will put down the arya of the diverse creature; let not those whose god is the phallus come near our sacrifice.
+
+<!-- P3403354 -->
+(Rigveda Samhita 7-21-5)
+
+<!-- P3403355 -->
+Its meaning: O Indra, may the demons not harm us. O Indra, most powerful, may that same demonic power not separate us from our sons and the rest. That same Indra, the lord, shows zeal in the restraint of creatures of distorted form. Therefore may the demons who are devoted to unjust sports not cause obstruction to our sacrifice.
+
+<!-- P3403356 -->
+Shishna means the testicle, the phallus. Wild people who regard this organ as the chief thing and give it first place are customarily called शिश्नदेवा (*śiśnadevā*). Yaska has called them wild or rough people, people of no moral rule, who, without the rule of celibacy, are always attached to play with the phallus (to intercourse with women).
+
+<!-- P3403357 -->
+The word शिश्न (*śiśna*) is formed from the root श्नथति (*śnathati*), which means to thrust (a limb) inside.
+
+<!-- P3403358 -->
+इत्येकोनविंशः खंडः (*ityekonaviṃśaḥ khaṇḍaḥ*) Thus ends the nineteenth section
+
+<!-- P3403359 -->
+Here the nineteenth section is concluded
+
+<!-- P3403360 -->
+Separator
+
+<!-- P3403361 -->
+अथ विंशः खंडः (*atha viṃśaḥ khaṇḍaḥ*) Now the twentieth section
+
+<!-- P3403362 -->
+The twentieth section
+
+<!-- P3403363 -->
+आ घा ता गच्छानुत्तरा युगानि यत्र जामयः कृण्वन्नजामि (*ā ghā tā gacchānuttarā yugāni yatra jāmayaḥ kṛṇvannajāmi*) Surely those later ages will come, in which sisters will do what is not proper for sisters. उप बर्बृहि वृषभाय बाहुमन्य- मिच्छस्व सुभगे पतिं मत् (*upa barbṛhi vṛṣabhāya bāhumanya- micchasva subhage patiṃ mat*) Lay your arm as a pillow for a bull; seek, fortunate one, a husband other than me. (Rigveda Samhita 10-10-10)
+
+**Progress note:** Done through PDF page 571
