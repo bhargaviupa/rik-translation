@@ -5249,4 +5249,83 @@ This is formed from two words. The first word दधत् (*dadhat*) is common.
 <!-- P3401689 -->
 (8) दधिक्रावा (*dadhikrāvā*) As before, there are two words here too. The meaning is to be understood as before. By the rule अन्येभ्योऽपि दृश्यंते (*anyebhyo 'pi dṛśyante*) (Panini sutra 3-2-75) only the suffix vanip is different. Example: दधिक्रावेषमूर्जं स्वर्जनत् (*dadhikrāveṣamūrjaṃ svarjanat*) (Rigveda Samhita 3-2-14-2)
 
-**Progress note:** Done through PDF page 304
+<!-- done W0066 (PDF pp. 305-309) -->
+<!-- P3401690 -->
+(9) एतग्वा (*etagvā*) Here too the form is made of two words. To the root इण् (*iṇ*), meaning going, the suffix tan is added in the sense of the object, by the sutra हसिस्वग्ध्यारावाविद (*hasisvagdhyārāvāvida*) (Unadi 3-83). Since there is the rule भूतेऽपिदृश्यंते (*bhūte 'pidṛśyante*), it comes in the sense of past time. Because of the suffix, guna is applied to the root. एतं (*etaṃ*) means that which has been reached. When this is the preceding word, to the root gam, meaning going, the suffix van enjoined by the sutra beginning Inshibhyam van (Unadi 1-150) comes, by the inclusive word bahula, and the ti part (am) is dropped. गम्यत इति ग्वः (*gamyata iti gvaḥ*) एतः प्राप्तः गंतव्यो येन सः (*etaḥ prāptaḥ gantavyo yena saḥ*) Etagvah: one that quickly reaches what is to be reached. By excess of speed the horse goes without delay to the place to which it should go. Madhava's explanation is एतग्वाः प्राप्तगंतव्याः (*etagvāḥ prāptagantavyāḥ*). Or the word eta is a synonym of white colour. When it is the preceding word, the suffix kvip is added to the root gav. When it follows, by the sutra गमः क्वौ (*gamaḥ kvau*) (Panini sutra 6-4-40) the nasal m of the root is dropped. By the varttika ऊङ् गमादीनाम् (*ūṅ gamādīnām*) the ending u is substituted. The prefix a is added. By a reversal the places of the a and the u are exchanged. When the suffix of possession is applied in the sense that it has the attainment of white colour, because the usage is Vedic that suffix is dropped. Etagvah means white-coloured horses. Or eta means white colour; when the sense is intended as one that has it, the suffix va comes by the sutra केशाद्वोऽन्यतरस्याम् (*keśādvo 'nyatarasyām*). The letter g comes in addition. Madhava also gives this meaning: एतस्य श्वेतवर्णस्य ग्वो मत्वर्थीयो भवति (*etasya śvetavarṇasya gvo matvarthīyo bhavati*). Any horse has white colour somewhere on its body. The author of the Padamanjari says that when a word, saying one meaning by usage, is employed in another meaning, an etymology must be devised to fit that meaning. Since it is appropriate, the various meanings are explained here. In some places the word is read as etagva, ending in a. Example:
+
+<!-- P3401691 -->
+एतग्वा चिन्न सुयुजायुजानः (*etagvā cinna suyujāyujānaḥ*) (Rigveda Samhita 5-5-17-2) एतग्वा चिच्य एतशा युयोजते (*etagvā cicya etaśā yuyojate*) (Rigveda Samhita 6-5-9-2) Here, by the sutra सुपां सुलुक् (*supāṃ suluk*) (Panini sutra 7-1-39) the long a is substituted for the case ending.
+
+<!-- P3401692 -->
+(10) एतशः (*etaśaḥ*) The root is इण् (*iṇ*), in the sense of going (गतौ (*gatau*)). By the sutra इणस्तशन्तशसुनौ (*iṇastaśantaśasunau*) (Unadi 3-145) the suffix tashan is added. Because of it, guna is applied to the root. Etashah means one that is skilled in going. Or, because it is read in the lomadi group, the suffix shas is added to the word eta. Since it is read in the prishodara group, the desired form results. Examples: एतशो वहति धूर्षु युक्तः (*etaśo vahati dhūrṣu yuktaḥ*) (Rigveda Samhita 5-5-5-2); यदेतशेभिः पतर्सै रथेर्यसि (*yadetaśebhiḥ patarsai ratheryasi*) (Rigveda Samhita 7-8-12-3)
+
+<!-- P3401693 -->
+(11) पैद्वः (*paidvaḥ*) To the root pad, meaning going, by the inclusive word bahula, the suffix va enjoined by the sutra क्यागृश्छ्व्याभ्यो वः (*kyāgṛśchvyābhyo vaḥ*) comes. Since it is read in the prishodara group, the letter a of the root is replaced by ai. Paidva: पद्यते (*padyate*) it goes, or that by which people go. Madhava also says: पदेः पैद्वो गति क्रियायाम् (*padeḥ paidvo gati kriyāyām*)
+
+<!-- P3401694 -->
+Madhava says this too. Example: पैद्वो न हित्व महि नाम्नां हन्ता (*paidvo na hitva mahi nāmnāṃ hantā*) (Rigveda Samhita 7-3-24-4)
+
+<!-- P3401695 -->
+(12) दौर्गहः (*daurgahaḥ*) When the prefix dur is the preceding word, to the root grah, meaning taking, or the root gah (meaning to churn), the suffix khal is added by the sutra ईषद्दुः सुषु कृच्छ्रार्थेषु खल् (*īṣadduḥ suṣu kṛcchrārtheṣu khal*) (Panini sutra 3-3-126). The a remains. Because it is placed in the prishodara group, the r of the root grah is dropped, and the root gah has a short vowel. दुर्गह एव दौर्गहः (*durgaha eva daurgahaḥ*) In its own sense, because it is included in the prajna group, the suffix an is added. Because it has the marker n, the first vowel takes vriddhi. It means that which cannot be reached by those who do not know the secret of the horse. Or durgaha means water, which is difficult to enter; that which is born there is the horse. If the suffix an comes by the sutra तत्रभवः (*tatrabhavaḥ*), the form given above results. In the Shatapatha Brahmana it is said that water is the original cause of the horse. Example: सप्तऋषयोः दौर्गहे बध्यमाने (*saptaṛṣayoḥ daurgahe badhyamāne*) (Rigveda Samhita 3-7-19-3)
+
+<!-- P3401696 -->
+(13) औच्च्शैः श्रवसः (*auccśaiḥ śravasaḥ*) The horse born when the nectar was churned is called उच्च्शैः श्रवाः (*uccśaiḥ śravāḥ*); these are Indra's horses. Uchchaihshravas means one possessed of great fame (shravas). Those born from him or in his family: by the sutra तस्यापत्यम् (*tasyāpatyam*) (Panini sutra 4-1-92) the suffix an is added. By the sutra तद्धितेष्वचा (*taddhiteṣvacā*) the first vowel takes vriddhi. It becomes Auchchaihshravasa. A Vedic passage for it has to be sought as an example.
+
+<!-- P3401697 -->
+(14) तार्क्ष्यः (*tārkṣyaḥ*) The form is made of two words: तूर्णं अश्नुते गंतव्यम् (*tūrṇaṃ aśnute gantavyam*) it quickly reaches what is to be reached; तीर्णे अंतरिक्षे क्षियति (*tīrṇe antarikṣe kṣiyati*) it dwells in the crossed sky. It means that it quickly reaches the place to be reached and flies off in the sky. The preceding word is turna or tirna. When it is the preceding word, a suffix is added to the root ash or the root kshi and this form results. Placing it in the prishodara group, the desired form must be established. When a horse runs with speed it appears as if flying in the sky. Or, because in speed it is equal to Tarkshya, that is Garuda, this too is denoted by the word Tarkshya. Amara says तुरंग गरुडौ तार्क्ष्यौ (*turaṅga garuḍau tārkṣyau*). Kshirasvamin says तृक्षस्य अपत्यं तार्क्ष्यः (*tṛkṣasya apatyaṃ tārkṣyaḥ*). Since it is read in the Garga group, the suffix yat is used in the sense of offspring. For this too a Vedic passage has to be sought.
+
+<!-- P3401698 -->
+(15) आशुः (*āśuḥ*) The root is अशू (*aśū*) in the sense of व्याप्तौ (*vyāptau*) pervading. By the sutra कृवापाजिमिस्वदिसाध्यशूभ्य उण् (*kṛvāpājimisvadisādhyaśūbhya uṇ*) (Unadi 1-1) the suffix un is added. Because it has the marker n, the penultimate vowel takes vriddhi. It means that it covers the road. Or, to the root ash, meaning eating, un is added by the inclusive word bahula. The horse is one that eats much. In the Nighantu ashu is also stated as a name meaning swift; then it means one that has speed. Example: द्रवच्चक्रेष्वाशुषु (*dravaccakreṣvāśuṣu*) (Rigveda Samhita 6-3-13-8)
+
+<!-- P3401699 -->
+(16) बृध्नः (*bṛdhnaḥ*) Bhaskaramishra has explained that the girth (sword belt) is called bradhna. Uvata the teacher has explained it as praise. Not only is the horse bound, but because it is as useful as food, people praise it. Example: युंजंति ब्रध्नमरुषञ्चरंतवम् (*yuñjanti bradhnamaruṣañcarantavam*) (Rigveda Samhita 1-1-11-1)
+
+<!-- P3401700 -->
+(17) अरुषः (*aruṣaḥ*) The root is ऋ (*ṛ*) in the sense of गतिप्रापणयोः (*gatiprāpaṇayoḥ*) going and reaching. By the inclusive word bahula the suffix ushan is added. Because of it, guna is applied to the letter r of the root. It goes forward; or it is reached by people. In the Nighantu (2-7) arusha is stated as a name of form. In the sense of possessing it, since it is read in the arsha group, the suffix ach is added. It means one of excellent form. Example: हरिं व्यं जंस्यरुषो न युज्यते (*hariṃ vyaṃ jaṃsyaruṣo na yujyate*) (Rigveda Samhita 6-2-27-1)
+
+<!-- P3401701 -->
+(18) मंज्ष्टत्वः (*mañjṣṭatvaḥ*) The root is मन (*mana*) in the sense of ज्ञाने (*jñāne*) knowing. Because it is read in the prishodara group, the stated form results. In महीमे अस्य वृषनाम श्रूषे मांश्चत्वे वा पृशने वा वधत्रे (*mahīme asya vṛṣanāma śrūṣe māṃścatve vā pṛśane vā vadhatre*) (Rigveda Samhita 6-4-21-4) the commentary of Madhava the teacher is as follows. Mahi means great; ime means these; asya, to the moon; shrushe, they are pleasing. Manshchatve: this is a name of the horse. मक्षुचरतीति (*makṣucaratīti*) it goes quickly. Those that go quickly. When fighting with horses, the enemies are injured. Such is the explanation. The reading मंश्चते (*maṃścate*) is also seen. In the mantra ब्रध्नं मांश्चतोर्वरुणस्य बभ्रुम् (*bradhnaṃ māṃścatorvaruṇasya babhrum*) too it is said that मंश्चतु (*maṃścatu*) is a name of the horse. Only here is it said to be an epithet of Varuna.
+
+<!-- P3401702 -->
+(19) अव्यथयः (*avyathayaḥ*) From this up to eight words are in the plural form, says the Nirukta (2-247). The root is व्यथ (*vyatha*) in the sense of भयचलनयोः (*bhayacalanayoḥ*) fear and shaking. By the sutra इन् सर्वधातुभ्यः (*in sarvadhātubhyaḥ*) the suffix in is added. One who suffers is vyathi. नव्यथयः अव्यथयः (*navyathayaḥ avyathayaḥ*) Avyathayah is formed by the negative compound. When facing battle, they are those that, even though there is cause for fear, are not afraid. Or vyathi means a name of anger (Nighantu 2-13): they are those that do not get angry even when mounted, struck or bound. Example: पतत्रिभीरश्वैरव्यथिभिः (*patatribhīraśvairavyathibhiḥ*) (Rigveda Samhita 5-5-13-6)
+
+<!-- P3401703 -->
+(20) श्येनासः (*śyenāsaḥ*) The root is श्यैङ् (*śyaiṅ*) in the sense of गतौ (*gatau*) going (first conjugation, middle voice). By the sutra शास्त्यह्स् (*śāstyahs*) the suffix inach is added. When the root takes the long a, guna comes. It goes as if praising; it means those of beautiful going. When jas comes, the augment asuk has come. Example: श्येनासो न दु वसनासो अर्थम् (*śyenāso na du vasanāso artham*) (Rigveda Samhita 3-5-3-3).
+
+<!-- P3401704 -->
+(20) सुपर्णाः (*suparṇāḥ*) The root is प्या (*pyā*) in the sense of पालनपूरणयोः (*pālanapūraṇayoḥ*) protecting and filling. By the sutra धाप्वावस्यज्यतिभ्यो नः (*dhāpvāvasyajyatibhyo naḥ*) (Unadi 3-6) the suffix na is added. When guna comes to the r of the root, the change to n follows. It means that they are well protected by being given grass and the like, and that with their neighing they fill the sky at the time of battle. Or, to the root pat, meaning going, the suffix na is added by the inclusive word bahula, and the letter t is replaced by r. It means those that have a charming gait. In the horse list an example has to be sought.
+
+<!-- P3401705 -->
+(21) पतज्गाः (*patajgāḥ*) To the root pat, meaning going, the suffix angach is added by the sutra पतेरंगच् (*pateraṅgac*) (Unadi sutra 1-107). Or, in the section on the suffix khach, by the varttika गमेस्त्त खच्युपसंख्यानम् (*gamestta khacyupasaṅkhyānam*) the suffix khach is added. Because dit is stated for it as an option, the ti part (am) is dropped. When a word ending in khit is the latter member, the augment mum comes by the sutra मित्यनव्ययस्य (*mityanavyayasya*) (Panini sutra 6-3-66). Then the anusvara and the assimilation to the following class. It is well known that horses were formerly birds. Example: रथे युक्तास आशवः पतंगाः (*rathe yuktāsa āśavaḥ pataṅgāḥ*) (Rigveda Samhita 1-8-18-4). Here six words are epithets.
+
+<!-- P3401706 -->
+(23) नरः (*naraḥ*) The root is णीञ् (*ṇīñ*) in the sense of प्रापणे (*prāpaṇe*) leading. The initial n comes in place of n-cerebral. By the sutra नयतेर्डिच्च (*nayaterḍicca*) (Unadi 3-93) the suffix rn is added. Because it has the marker d, the ti part (the letter i) of the root is dropped. It becomes the word nri. When the nominative jas follows it, if guna comes, it becomes narah. It carries the rider; it carries out the work. Example:
+
+<!-- P3401707 -->
+त्वं सूरो हरितो रामयोनृर्न् (*tvaṃ sūro harito rāmayonṛrn*) (Rigveda Samhita 1-8-26-3) Madhava's commentary says that नृन् (*nṛn*) means horses.
+
+<!-- P3401708 -->
+(24) ह्वार्याणाम् (*hvāryāṇām*) The root is ह्वृ (*hvṛ*) in the sense of कौटिल्ये (*kauṭilye*) being crooked. By the sutra ऋहलोर्ण्यत् (*ṛhalorṇyat*) (Panini sutra 3-1-124) the suffix nyat is added. The ya remains. Because it has the marker n, vriddhi comes by the sutra अचो ञ्णिति (*aco ñṇiti*). It is stated in the genitive plural. ह्वार्याः (*hvāryāḥ*) It means that when the bridle is pulled they twist their mouths crookedly. Or the Nighantu gives to the root hvri the meaning eating. By the inclusive word bahula, nyat is added. It means those that eat grass and the like. Madhava mentions the root hvari in the sense of going; then it means those with the habit of going. Example:
+
+<!-- P3401709 -->
+पुत्रो न ह्वार्याणाम् (*putro na hvāryāṇām*) (Rigveda Samhita 4-1-1-4)
+
+<!-- P3401710 -->
+(25) हंसासः (*haṃsāsaḥ*) The root is हिन (*hina*) in the sense of हिंसागत्योः (*hiṃsāgatyoḥ*) injuring and going. By the sutra वृत्रवदिहनिकमि (*vṛtravadihanikami*) (Unadi 3-55) the suffix sa is added. When it is han plus sa, the letter n takes anusvara. In the plural, by the sutra आज्जसेरसुक् (*ājjaserasuk*) the augment asuk comes. Hamsasah: those that go on the road; as they go they injure (spoil) the road with their feet. Example: हंसासो ये वां मधुमंतो अस्रिधः (*haṃsāso ye vāṃ madhumanto asridhaḥ*) (Rigveda Samhita 3-27-10-4)
+
+<!-- P3401711 -->
+(26) अश्वाः (*aśvāḥ*) The root अशू (*aśū*), with the sense of pervading (marked u), takes the suffix kvan by the sutra अशूप्रुषिलटिकसि (*aśūpruṣilaṭikasi*) (Unadi 1-145). The va remains. In the plural the form is ashvah. If to the root ash, meaning eating, kvan comes by the inclusive word bahula, the form is still ashva. It means those that pervade the road, those that have abundant food. Example: यदाक्षिषुर्दिव्यमज्मनश्वाः (*yadākṣiṣurdivyamajmanaśvāḥ*) (Rigveda Samhita 1-3-12-5)
+
+<!-- P3401712 -->
+Thus the twenty-six names of the horse.
+
+<!-- P3401713 -->
+—— तेषामष्टा उत्तराणि बहुवत् (*teṣāmaṣṭā uttarāṇi bahuvat*) Of these twenty-six names of the horse, the last eight names are always used only in the plural.
+
+<!-- P3401714 -->
+अश्वः कस्मादश्नुतेऽध्वानं महाशनो भवतीति वा (*aśvaḥ kasmādaśnute 'dhvānaṃ mahāśano bhavatīti vā*) The derivation of the word ashva is as follows: अश्नोति अध्वानं (*aśnoti adhvānaṃ*) it pervades the road, that is, because it traverses the way it is called ashva. Or महाशनो वा भवतीति वा (*mahāśano vā bhavatīti vā*) because it eats very much food (grass, grain and so on), the name ashva has come to it.
+
+<!-- P3401715 -->
+तत्र दधिक्रा इत्येतत् दधत् क्रामतीति वा दधत् क्रदंतीति वा दधदाकारी भवतीति वा (*tatra dadhikrā ityetat dadhat krāmatīti vā dadhat kradantīti vā dadhadākārī bhavatīti vā*) Among them, dadhikra: it is so called because it goes bearing; or because it neighs bearing; or because it takes a bearing form.
+
+**Progress note:** Done through PDF page 309
