@@ -5027,4 +5027,134 @@ The ninth section.
 <!-- P3501660 -->
 प्राचीनं बर्हिः प्रदिशा पृथिव्या वस्तोरस्या वृज्यते अग्ने अह्नां व्यु प्रथते वितरं वरीयो देवेभ्यो आदितये स्योनव् (*prācīnaṃ barhiḥ pradiśā pṛthivyā vastorasyā vṛjyate agne ahnāṃ vyu prathate vitaraṃ varīyo devebhyo āditaye syonav*) The eastward barhis is spread by the direction of the earth, at the break of day, O Agni; it spreads wider and broader for the gods, for Aditi, comfortable.
 
-**Progress note:** Done through PDF page 235
+<!-- done W0048 (PDF pp. 236-242) -->
+<!-- P3501661 -->
+(Rigveda 10-110-4) प्राचीनं बर्हिः प्रदिशा पृथिव्या वसनायास्याः प्रवृज्यतेऽग्रेऽह्नां बर्हिः पूर्वाह्ने तद्विपृथते (*prācīnaṃ barhiḥ pradiśā pṛthivyā vasanāyāsyāḥ pravṛjyate 'gre 'hnāṃ barhiḥ pūrvāhne tadvipṛthate*) The eastward barhis is spread out by the direction of the earth, in front of the days, the barhis at forenoon; it spreads wide. वितरं वितीर्णतरमिति वा विस्तीर्णतरमिति वा (*vitaraṃ vitīrṇataramiti vā vistīrṇataramiti vā*) Vitaram means more spread out, or more extended. वरीयो वरतरमुरुतरं वा (*varīyo varataramurutaraṃ vā*) Variyah means more excellent, or broader. देवेभ्यश्चादितये च स्योनं (*devebhyaścāditaye ca syonaṃ*) For the gods and for Aditi, comfortable. स्योनमिति सुखनाम स्यतेरवस्यंत्येतत्सेवितव्यं भवतीति वा (*syonamiti sukhanāma syateravasyantyetatsevitavyaṃ bhavatīti vā*) Syonam is a name for comfort; from the root syati, they end with it; or it is what is to be resorted to. द्वारो जवतेर्वा द्रवतेर्वा वारयतेर्वा तासामेषा भवति (*dvāro javatervā dravatervā vārayatervā tāsāmeṣā bhavati*) The doors are so called from the root javati, or from dravati, or from varayati; of them there is this verse. (9)
+
+<!-- P3501662 -->
+प्राचीनं बर्हिः प्रदिशा पृथिव्या वस्तोरस्या वृज्यते अग्ने अह्नाम् (*prācīnaṃ barhiḥ pradiśā pṛthivyā vastorasyā vṛjyate agne ahnām*) The eastward barhis is spread out by the direction of the earth, at the break of day, O Agni. व्युप्रथते वितरं वरीयो देवेभ्यो आदितये स्योनम् (*vyuprathate vitaraṃ varīyo devebhyo āditaye syonam*) It spreads wider and broader for the gods, for Aditi, comfortable.
+
+<!-- P3501663 -->
+(Rigveda Samhita 8-6-8)
+
+<!-- P3501664 -->
+They cite the mantra that conveys the praise of the barhis. The eastward fist of darbha grass is cut or spread out. That too not at will, but by a mantra that is well recited. The sacrificial altar, which is the earth, is covered with it in the forenoon. It is superior to the other limbs of the sacrifice. Spread out in many ways, it is pleasant to the deities and to the earth that is the altar.
+
+<!-- P3501665 -->
+प्राचीनं बर्हिः प्रदिशा पृथिव्याः वसनायुस्याः प्रवृज्यते (*prācīnaṃ barhiḥ pradiśā pṛthivyāḥ vasanāyusyāḥ pravṛjyate*) The eastward barhis is spread out by the direction of the earth. अग्रे अह्नां बर्हिः पूर्वाह्ने तद्विप्रथते (*agre ahnāṃ barhiḥ pūrvāhne tadviprathate*) In front of the days, the barhis at forenoon, it spreads out. वितरं (*vitaraṃ*) Vitaram means more scattered, or more extended, विस्तीर्णतरमिति वा (*vistīrṇataramiti vā*) or more spread out. वरीयो (*varīyo*) Variyah वरतरमुरुतरं वा (*varataramurutaraṃ vā*) means more excellent, or broader. देवेभ्यश्चादितये च स्योनव् (*devebhyaścāditaye ca syonav*) For the gods and for Aditi, comfortable.
+
+<!-- P3501666 -->
+The meaning of the mantra is explained. Here, through the praise of the barhis, the limb of the sacrifice, that is, the handful of darbha grass, Agni himself is praised. It was said earlier that what concerns the place of the earth is the subject. Some describe that Agni is meant by the word barhis. Others hold that, since this word barhis is read among the names of the atmosphere (Ni. Gha. 1-3-4), Agni, who has come to occupy that place, is meant. Prachinam barhih means the grown light of the Ahavaniya fire. It is made to grow by mantras such as प्रांचमुद्धरंति (*prāñcamuddharanti*) and the like. The earth that is the altar is covered by fire itself. By the casting in of the Samidhenis, in the Ajyabhaga and the Aghara and the other rites, in the forenoon, it is scattered in many ways. This light is the most excellent and the greatest of all lights. It brings comfort to the sacrificer and to others.
+
+<!-- P3501667 -->
+15 **NOTE** स्योनमिति सुखनाम (*syonamiti sukhanāma*) Syonam is a name for comfort. स्यतेरवस्यंत्येतत् (*syateravasyantyetat*) From the root syati, they end with it. सेवितव्यं भवतीति वा (*sevitavyaṃ bhavatīti vā*) Or it is what is to be resorted to.
+
+<!-- P3501668 -->
+They show the derivation of the word syona. When the suffix na comes after the root so, in the sense of ending, yu is the substitute for the letter ta and guna occurs, and it becomes syona. It is a name for comfort. It is accomplished also from the root seva. What is resorted to by all is comfort.
+
+<!-- P3501669 -->
+द्वारो जवतेर्वा द्रवतेर्वा वारयतेर्वा तासा-मेषा भवति (*dvāro javatervā dravatervā vārayatervā tāsā-meṣā bhavati*) The doors are so called from the root javati, or from dravati, or from varayati; of them there is this verse. (9)
+
+<!-- P3501670 -->
+They show the derivation of the word dvara. The door of the sacrificial house is called dvara. This is the view of Kathakya. Some hold that it is formed from the root ju of the Sutra, in the sense of going. Some are of the opinion that it is from the root dru in the sense of going. Others say that the word dvara is from the root vri, in the sense of obstructing action. From it the meaning "they go" appears. Since the door is also the obstruction to going, the view of the third also is proper. There are two forms, dvar and dvara. The Amara says स्त्री द्वार्द्वारं प्रतीहारः (*strī dvārdvāraṃ pratīhāraḥ*). The Rig mantra that is cited next states the principal praise of the door.
+
+<!-- P3501671 -->
+Here ends the ninth section in the eighth chapter of the Nirukta commentary composed by the revered sage Yaska.
+
+<!-- P3501672 -->
+Now the tenth section (khanda).
+
+<!-- P3501673 -->
+The tenth section.
+
+<!-- P3501674 -->
+व्यचस्वतीरुर्विया विश्रयंतां पतिभ्यो न जनयः शुंभमू-नाः (*vyacasvatīrurviyā viśrayantāṃ patibhyo na janayaḥ śumbhamū-nāḥ*) May the wide ones open broadly, like wives adorning themselves for their husbands. देवीर्द्वारो बृहतीर्विश्वमिन्वा देवेभ्यो भवत सुप्रायणाः (*devīrdvāro bṛhatīrviśvaminvā devebhyo bhavata suprāyaṇāḥ*) O divine doors, great, all-pervading, be easy to enter for the gods (Rigveda Samhita 10-110-5). व्यंचनवत्य उरुत्वेन विश्रयंतां पतिभ्य इव जाया ऊरू वैथुने धर्मे शुशोभिषमाणा वरतमुमंगमूरू (*vyañcanavatya urutvena viśrayantāṃ patibhya iva jāyā ūrū vaithune dharme śuśobhiṣamāṇā varatamumaṅgamūrū*) Possessed of openings, let them open by their breadth, like wives to their husbands, wishing to shine in the act of union, spreading the thighs, the best of bodies. दैव्यो द्वारो बृहत्यो विश्वमिन्वा विश्वमाभिरेति (*daivyo dvāro bṛhatyo viśvaminvā viśvamābhireti*) The divine doors are great and all-pervading, for through them one goes to everything. यज्ञे गृहद्वार इति कात्थक्योऽग्निरिति (*yajñe gṛhadvāra iti kātthakyo 'gniriti*) In the sacrifice, the house door, says Kathakya; Agni, शाकपूणिरुषासानक्तोषाश्च (*śākapūṇiruṣāsānaktoṣāśca*) says Shakapuni. Ushasanakta is Ushas and Nakta. नक्ता चोषा व्याख्याता नक्तेति रात्रिनामानक्ति भूतान्यवश्यायेनापि वा नक्ता-व्यक्तवर्णा तयोरेषा भवति (*naktā coṣā vyākhyātā nakteti rātrināmānakti bhūtānyavaśyāyenāpi vā naktā-vyaktavarṇā tayoreṣā bhavati*) Nakta, and Ushas has been explained; nakta is a name of the night; it anoints beings with mist; or it is nakta, of unclear colour; of these two there is this verse. (10)
+
+<!-- P3501675 -->
+व्यचस्वतीरुर्विया विश्रयंतां पतिभ्यो न जनयः शुं-भनूनाः (*vyacasvatīrurviyā viśrayantāṃ patibhyo na janayaḥ śuṃ-bhanūnāḥ*) May the wide ones open broadly, like wives adorning themselves for their husbands. देवीर्द्वारो बृहतीर्विश्वमिन्वा देवेभ्यो भवत सुप्रायणाः (*devīrdvāro bṛhatīrviśvaminvā devebhyo bhavata suprāyaṇāḥ*) O divine doors, great, all-pervading, be easy to enter for the gods.
+
+<!-- P3501676 -->
+(Rigveda Samhita 8-6-8)
+
+<!-- P3501677 -->
+They cite the mantra that conveys the principal praise of the door. May the great door deities, who pervade, have ample room. They show an illustration. Wives adorn themselves for their husbands and spread their excellent thighs in the act of union. In the same way, O deities presiding over the doors, we pray that, being well pleased and provided with the implements of the sacrifice, you may stand open for the priests, the sacrificer and the others to go in comfort.
+
+<!-- P3501678 -->
+व्यंचनवत्यः उरुत्वेन विश्रयंतां पतिभ्य इव जाया ऊरू मैथुने धर्मे शुशोभिषमाणा वरतनु-मंगनूरू (*vyañcanavatyaḥ urutvena viśrayantāṃ patibhya iva jāyā ūrū maithune dharme śuśobhiṣamāṇā varatanu-maṅganūrū*) Possessed of openings, let them open by their breadth, like wives to their husbands, wishing to shine in the act of union, the best of bodies. देव्यो द्वारो बृहत्यो महत्यो विश्वमिन्वाः विश्वमाभिरेति (*devyo dvāro bṛhatyo mahatyo viśvaminvāḥ viśvamābhireti*) The divine doors are great and large and all-pervading, for through them one goes to everything. यज्ञे (*yajñe*) In the sacrifice, इति कात्थक्यः (*iti kātthakyaḥ*) the house door, says Kathakya.
+
+<!-- P3501679 -->
+The meaning of the mantra is explained. Vyachasvatih means those having many kinds of movement. Vishvaminva means that all the implements of the sacrifice are obtained through this door. The suffix an in the instrument sense comes after the root ivi, in the sense of pervading. By the rule of wide application the desired form is accomplished. The great sage Kathakya understands the door of the house in the sacrifice as the door.
+
+<!-- P3501680 -->
+अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Shakapuni says it is Agni.
+
+<!-- P3501681 -->
+From the context, the authors of the Nirukta, Shakapuni and others, say that the door means Agni alone. Then the meaning of the mantra stated before is to be formed thus. The flames of Agni are the doors. It rises up in many ways. Or he obtains the oblation through the flames. Or, from the derivation that he melts, door means the flames. In the sense of obstruction, the meaning is that he holds off the demons and the like by means of these flames.
+
+<!-- P3501682 -->
+Some explain the meaning that they are resorted to for the removal of cold. Vishvaminvah means that these flames bring all the oblation under their own control. We pray that the flames of Agni, being such, may carry the oblation easily for the deities.
+
+<!-- P3501683 -->
+उषासानक्ता (*uṣāsānaktā*) Ushasanakta उषाश्च नक्ता च (*uṣāśca naktā ca*) is Ushas and Nakta. उषा व्याख्याता (*uṣā vyākhyātā*) Ushas has been explained. नक्तेति रात्रिनामु (*nakteti rātrināmu*) Nakta is a name of the night. अनक्ति भूतान्यवश्यायेन (*anakti bhūtānyavaśyāyena*) It anoints beings with mist. असिवाऽन-क्ताऽव्यक्तवर्णा (*asivā 'na-ktā 'vyaktavarṇā*) Or it is anakta, of unclear colour. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this verse. (12) **NOTE**
+
+<!-- P3501684 -->
+They show the derivation of the word Ushasanakta (2) **NOTE**. The compound has been resolved as उषाश्च नक्ताच (*uṣāśca naktāca*). Of these, the word ushas was explained earlier as उच्छतीति सत्याः (*ucchatīti satyāḥ*) (Nigha. 2-18). The suffix asun comes after the root ucch, in the sense of shining out, or after the root vash, in the sense of desire, and it becomes ushas. The meaning is the lovely one. Nakta means night. भूतानि अनक्ति इति नक्ता (*bhūtāni anakti iti naktā*) It is nakta because it anoints beings; it makes creatures wet with mist. At night everything is covered with cold. The Amara says अवश्यायस्तु नीहारस्तुषारस्तुहिनं हिमं (*avaśyāyastu nīhārastuṣārastuhinaṃ himaṃ*). Avashyaya means frost. The root anj, in the senses of manifesting, anointing, shining and going, takes the Unadi suffix ktan in the agent sense, and the root takes the augment nu; the form is nakta. Or the word anakta means of unclear colour. The negative particle conveys prohibition. न अक्ता न व्यक्ता (*na aktā na vyaktā*) Not anointed, not made manifest. As day makes all things manifest, night does not make them manifest. Therefore night is anakta. In a dvandva compound the dual takes the long a. The word ushas takes the substitute ushasa. Thus Ushasanakta means the presiding goddesses of day and night. When the meaning is taken as Agni, Ushas is the brightness of Agni, which drives away the darkness. The word nakta means the oblation. Agni is the one endowed with brightness and oblations. Thus the Rig mantra that is stated next conveys the principal praise of the goddesses shown by the word Ushasanakta, or of brightness and the oblation.
+
+<!-- P3501685 -->
+Thus ends the tenth section in the eighth chapter of the Nirukta commentary composed by the revered sage Yaska.
+
+<!-- P3501686 -->
+Now the eleventh section (khanda).
+
+<!-- P3501687 -->
+The eleventh section.
+
+<!-- P3501688 -->
+आ सुष्टयंती यजते उपाके उषासानक्ता सदतां नियोनौ (*ā suṣṭayantī yajate upāke uṣāsānaktā sadatāṃ niyonau*) May the two, well adorned, worthy of worship, close at hand, Ushasanakta, sit in the place of birth. दिव्ये योषणे बृहती सुरुक्मे अधि श्रियं शुक्रपिशं दधाने (*divye yoṣaṇe bṛhatī surukme adhi śriyaṃ śukrapiśaṃ dadhāne*) The two divine women, great, of fair brilliance, bearing a bright and shining beauty (Rigveda Samhita 10-110-6). सेष्मीयमाणे इति वा सुष्वाप-यंत्याविति वा सीदतामिति वा न्यासीदतामिति वा (*seṣmīyamāṇe iti vā suṣvāpa-yantyāviti vā sīdatāmiti vā nyāsīdatāmiti vā*) Smiling, or putting to sleep, or let them sit, or let them sit down. यज्ञिये उप-क्रांते दिव्ये योषणे बृहत्यौमहत्यौ सुरुक्मे सुरोचने अधिदधाने शुक्रपेशसं श्रियं (*yajñiye upa-krānte divye yoṣaṇe bṛhatyaumahatyau surukme surocane adhidadhāne śukrapeśasaṃ śriyaṃ*) The two worthy of sacrifice, approaching, divine, women, great and large, of fair gold, of fair light, bearing a bright and shining beauty. शुक्रं शोचतेर्ज्वलतिकर्मणः पेशइति रूपनामु पिंशतेर्विपिसितं भवति (*śukraṃ śocaterjvalatikarmaṇaḥ peśaiti rūpanāmu piṃśatervipisitaṃ bhavati*) Shukra is from the root shochati, in the sense of burning; pesha is a name of form; from the root pimsh it becomes vipishita. दैव्याहोतरा दैव्यौ होतारावयं चाग्निरसौ च मध्यमस्तयोरेषा भवति (*daivyāhotarā daivyau hotārāvayaṃ cāgnirasau ca madhyamastayoreṣā bhavati*) The divine Hotris are the two divine Hotris: this Agni and the one in the middle; of these two there is this verse. (11)
+
+<!-- P3501689 -->
+आ सुष्टयंती यजते उपाके उषानक्ता सदतां नियोनौ (*ā suṣṭayantī yajate upāke uṣānaktā sadatāṃ niyonau*) May the two, well adorned, worthy of worship, close at hand, Ushanakta, sit in the place of birth. दिव्ये योषणे बृहती सुरुक्मे अधिश्रियं शुक्रपिशं दधाने (*divye yoṣaṇe bṛhatī surukme adhiśriyaṃ śukrapiśaṃ dadhāne*) The two divine women, great, of fair brilliance, bearing a bright and shining beauty.
+
+<!-- P3501690 -->
+(Rigveda Samhita 8-6-8)
+
+<!-- P3501691 -->
+They cite the mantra that praises the deity denoted by the word Ushasanakta. O goddesses presiding over day and night, of beautiful movement, worthy of worship, each surpassing the other, shining, separate from each other, full of qualities, of beautiful radiance, setting up a white splendour, we pray that you come into this sacrificial place by rule and be seated.
+
+<!-- P3501692 -->
+सेष्मीयमाणे इति वा सुष्वापयंत्याविति वाऽऽसीदता-मिति वा न्यासीदतामिति वा (*seṣmīyamāṇe iti vā suṣvāpayantyāviti vā ' 'sīdatā-miti vā nyāsīdatāmiti vā*) Smiling, or putting to sleep, or let them sit, or let them sit down. यज्ञिये (*yajñiye*) The two worthy of sacrifice, उपक्रांते दिव्ये (*upakrānte divye*) approaching, divine, योषणे बृहत्यौ-महत्यौ सुरुक्मेसुरोचने (*yoṣaṇe bṛhatyau-mahatyau surukmesurocane*) women, great and large, of fair gold, of fair light. अधि-दधाने शुक्रपेशसं श्रियम् (*adhi-dadhāne śukrapeśasaṃ śriyam*) Bearing a bright and shining beauty.
+
+<!-- P3501693 -->
+The meaning of the mantra is explained. For sushtayanti the explanation is sheshmiyamane and so on. The meaning is those who smile on seeing each other's splendour, or those who make the people sleep well. Since the prefixes are connected with the verb, the prefix a is to be joined to sadatam. In the Veda there is a separated use of the prefix and the root. When the meaning is formed as nyasidatam, the ni that stands later is taken together with the earlier part. In asidatam the word ni is to be understood as stated only to fill the metre. The meaning of the remaining words is plain.
+
+<!-- P3501694 -->
+शुक्रं शोचतेर्ज्वलतिकर्मणः (*śukraṃ śocaterjvalatikarmaṇaḥ*) Shukra is from the root shochati, in the sense of burning.
+
+<!-- P3501695 -->
+They show the derivation of the word in the mantra, shukrapeshasam. The root is shuch, in the sense of shining. The suffix ra comes after it by the Unadi sutra beginning Rijendragravajravipra. The root takes a substitute ending in ka. The absence of guna is accomplished by a particle rule. Or, if kvip comes after the root shuch, it becomes shuk. The suffix ra comes in the sense of possessing that. The meaning is brightness.
+
+<!-- P3501696 -->
+पेश इति रूपनाम पिंशतेर्विपिशितं भवति (*peśa iti rūpanāma piṃśatervipiśitaṃ bhavati*) Pesha is a name of form; from the root pimsh it becomes vipishita.
+
+<!-- P3501697 -->
+Form is called pesha. The root is pish, in the sense of limb. Since it is read in the group beginning with muc, it takes the augment num, and so they indicate it as pimshateh. Bhattoji Dikshita also states the sense of shining. They show the authority of tradition: त्वष्टारूपाणि पिंशतु (*tvaṣṭārūpāṇi piṃśatu*). Vipishitam means blossomed.
+
+<!-- P3501698 -->
+दैव्याहोतारा (*daivyāhotārā*) The divine Hotris दैव्यौ होतारौ (*daivyau hotārau*) are the two divine Hotris. अयं चाग्निरसौ च मध्यमः (*ayaṃ cāgnirasau ca madhyamaḥ*) This Agni and that one in the middle. तयोरेषा भवति (*tayoreṣā bhavati*) Of these two there is this verse. (11)
+
+<!-- P3501699 -->
+They show the derivation of the word daivyahotara (9) **NOTE**. There are two words here. In both words the substitute a has come in place of the dual. The earthly one and the middle one are the names of Agni. The meaning is Agni and Aditya. The Rig mantra stated next conveys the principal praise of these two.
+
+<!-- P3501700 -->
+Thus ends the eleventh section in the eighth chapter of the Nirukta commentary composed by the revered sage Yaska.
+
+<!-- P3501701 -->
+Now the twelfth section (khanda).
+
+<!-- P3501702 -->
+The twelfth section.
+
+<!-- P3501703 -->
+दैव्या होतारा प्रथमा सुवाचा मिमाना यज्ञं मनुषो यजध्यै (*daivyā hotārā prathamā suvācā mimānā yajñaṃ manuṣo yajadhyai*) The two divine Hotris, first, of good speech, measuring out the sacrifice of man in order to worship. प्रचोदयंता विदथेषु कारू प्राचीनं ज्योतिः प्रदिशा दिशंता (*pracodayantā vidatheṣu kārū prācīnaṃ jyotiḥ pradiśā diśantā*) Urging on, the two makers in the sacrifices, pointing out the eastern light by direction (Rigveda Samhita 10-110-7). दैव्यौ होतारौ प्रथमौ सुवाचौ निर्मिमानौ यज्ञं मनुष्यस्य मनुष्यस्य यजनाय प्रचोदयमानौ यज्ञेषु कर्तारौ पूर्वस्यां दिशि यष्टव्यमिति प्रदिशंतौ (*daivyau hotārau prathamau suvācau nirmimānau yajñaṃ manuṣyasya manuṣyasya yajanāya pracodayamānau yajñeṣu kartārau pūrvasyāṃ diśi yaṣṭavyamiti pradiśantau*) The two divine Hotris, first, of good speech, fashioning the sacrifice for the worship of man, urging on, the makers in the sacrifices, pointing out in the eastern direction that worship is to be done. तिस्रो देवी-स्तिस्रो देव्यस्तासामेषा भवति (*tisro devī-stisro devyastāsāmeṣā bhavati*) The three goddesses, the three goddesses; of them there is this verse. (12)
+
+**Progress note:** Done through PDF page 242
