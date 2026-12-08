@@ -1881,4 +1881,83 @@ In conformity with the meaning that "rain-action" gives, namely the pouring of r
 <!-- P3400577 -->
 शाकपूणिः संकल्पयांचक्रे=सर्वा देवता जानामीति तस्मै देवतोभयलिंगा प्रादुर्बभूव । तां न जज्ञे तां पप्रच्छ विविदिषाणि त्वेति ॥ सास्मा पकाम्यच मादिशैषा मद्देवतेति (*śākapūṇiḥ saṅkalpayāñcakre=sarvā devatā jānāmīti tasmai devatobhayaliṅgā prādurbabhūva | tāṃ na jajñe tāṃ papraccha vividiṣāṇi tveti ‖ sāsmā pakāmyaca mādiśaiṣā maddevateti*) Shakapurni reflected: "I know all the deities." To him a deity of both sexes appeared. He did not know her; he asked her: "I wish to know." She appeared and pointed out: "This is my deity."
 
-**Progress note:** Done through PDF page 155
+<!-- done W0034 (PDF pp. 155-160) -->
+<!-- P3400578 -->
+After an example was given of how one mantra yields three kinds of meaning, the opinion of the teacher called Shakapurni is given here in order to state another example. The teacher Shakapurni resolved: "I know all the deities by the meaning of the mantras alone." Then one of the deities of the respective mantras appeared before him, having the forms of both a woman's and a man's body. Then, being in doubt, he questioned that deity: "Are you a man or a woman?" and "Are you a creature that dwells in the atmosphere, or a creature in the region above the atmosphere, having the form of the sun?" Then that deity said: "I am the deity set forth by the mantra अयं सशिज्क्ते (*ayaṃ saśijkte*) which I now speak. Knowing the meaning of this mantra, you may understand my true state." So it spoke.
+
+<!-- P3400579 -->
+Thus the eighth section (khanda).
+
+<!-- P3400580 -->
+Here the eighth section is completed.
+
+<!-- P3400581 -->
+Now the ninth section (khanda).
+
+<!-- P3400582 -->
+The ninth section.
+
+<!-- P3400583 -->
+अयं स शिंक्ते येन गौरभीवृता मिमाति मायुं ध्वसनावधि श्रिता। (*ayaṃ sa śiṅkte yena gaurabhīvṛtā mimāti māyuṃ dhvasanāvadhi śritā|*) He sounds, by whom the cow, covered over, bleats like a calf, resting upon the destroyer. सा चित्त्रभिर्नि हि चकार मर्त्यं विद्यु-द्धवंती प्रति वप्रिमौहत (*sā cittrabhirni hi cakāra martyaṃ vidyu-ddhavantī prati vaprimauhata*) She, by her varied acts, has brought the mortal low; shining with lightning, she has carried back the covering (Rigveda Samhita 1-164-29). अयं स शब्दायते येन गौरभिप्रवृत्ता मिमाति मायुं शब्दं करोति मायुमिवादित्यमिति वा (*ayaṃ sa śabdāyate yena gaurabhipravṛttā mimāti māyuṃ śabdaṃ karoti māyumivādityamiti vā*) This one makes a sound, by whom the cow, set in motion, bleats; that is, it makes a sound, or it is like the sun making a bleating sound. वागेषा माध्यमिका ध्वंसने मेघेऽधिश्रिता (*vāgeṣā mādhyamikā dhvaṃsane meghe 'dhiśritā*) This is the speech of the middle region, resting upon the cloud, the destroyer. सा चित्त्रभिः कर्मभिर्नीचैर्निकरोति मर्त्यं विद्युद्धवंती प्रत्यूहते वप्रिं (*sā cittrabhiḥ karmabhirnīcairnikaroti martyaṃ vidyuddhavantī pratyūhate vapriṃ*) By her varied acts she brings the mortal low; shining with lightning, she carries back the covering. वप्रिरिति रूप-नाम वृणोतीति सतो (*vapririti rūpa-nāma vṛṇotīti sato*) "Vapri" is a name of form; it is so called because it covers. वर्षेण प्रच्छाद्य पृथिवीं तत्पुनरादत्ते (*varṣeṇa pracchādya pṛthivīṃ tatpunarādatte*) Having covered the earth with rain, she takes it back again. (9)
+
+<!-- P3400584 -->
+अयं स शिंक्ते येन गौरभीवृता मिमाति मायुं ध्वंसनावधिश्रिता। (*ayaṃ sa śiṅkte yena gaurabhīvṛtā mimāti māyuṃ dhvaṃsanāvadhiśritā|*) "He sounds, by whom the cow, covered over, bleats like a calf, resting upon the destroyer." सा चित्त्रभिर्निहि चकार मत्र्यं विद्युद्धवंती प्रति वप्रिमौहत॥ (*sā cittrabhirnihi cakāra matryaṃ vidyuddhavantī prati vaprimauhata‖*) "She, by her varied acts, has brought the mortal low; shining with lightning, she has carried back the covering." अयं स शब्दायते (*ayaṃ sa śabdāyate*) This one makes a sound; येन गौरभिप्रवृत्ता मिमाति मायुं (*yena gaurabhipravṛttā mimāti māyuṃ*) by whom the cow, set in motion, bleats; शब्दं करोति मायुमिवादित्यमिति वा। (*śabdaṃ karoti māyumivādityamiti vā|*) it makes a sound, or the sun is like a bleating calf. वागेषा माध्यमिका ध्वंसने मेघेऽधिश्रिता। (*vāgeṣā mādhyamikā dhvaṃsane meghe 'dhiśritā|*) This is the speech of the middle region, resting upon the cloud, the destroyer. सा चित्त्रभिः कर्मभिर्नीचैर्निकरोति मर्त्यं विद्युद्धवंती प्रत्यूहते वप्रिम्॥ (*sā cittrabhiḥ karmabhirnīcairnikaroti martyaṃ vidyuddhavantī pratyūhate vaprim‖*) By her varied acts she brings the mortal low; shining with lightning, she carries back the covering. वप्रिरिति रूपनाम वृणोतीति सतः। (*vapririti rūpanāma vṛṇotīti sataḥ|*) "Vapri" is a name of form; it is so called because it covers. वर्षेण प्रच्छाद्य पृथिवीं तत् पुनरादत्ते॥ (*varṣeṇa pracchādya pṛthivīṃ tat punarādatte‖*) Having covered the earth with rain, she takes it back again.
+
+<!-- P3400585 -->
+The mantra that gives a meaning bearing a twofold doubt is explained as the opinion of the teacher Shakapurni. In this mantra the word "gau" is used in two kinds of meaning, cloud or sun. In the world it is well known that the cloud makes sound. The sound that comes from the cloud, having no letters at all, is only a noise. Staying in the space between earth and heaven, this cloud, obtaining the name "madhyastha" or "madhyamika", causes sound to arise from itself. This sound is like the cruel or terrible sound spoken by base people in the world. Before this sound arises, a light having the form of lightning is seen. Just as men are frightened on hearing a terrible sound, so people are scorned by the sounds called thunderbolt and thunder that come from this cloud. One does not fear hearing a sound without the flash of lightning. Thus the cloud frightens the human world by the form of lightning. After frightening in this way, the cloud takes the form of rain and spreads over the whole earth. Thus, having explained the meaning of the word "go" as the cloud, the meaning "middle region" is explained.
+
+<!-- P3400586 -->
+For the word "go" the meaning of the sun, the one belonging to the region of heaven, is also explained. In this meaning of the sun, it is also to be inferred that a person, moving in the orb of the sun, making sounds in many ways that others cannot understand, draws up water from the respective reservoirs. Because the meaning is stated in two ways, the meaning of this word is called ubhayalinga [linga means "indicating" or "denoting"]. Just as the meaning of the word "go" in one sense is stated to be the cloud, pouring the rain needed by the earth, so also the meaning that refers to the deity who draws up the water on the earth in the form of the sun in the atmosphere, and performs the three kinds of acts called creation, preservation and destruction, can be inferred. For this very reason, in the Daivata section the meaning of the mantra is explained as the deity in the three worlds called earth, atmosphere and heaven.
+
+<!-- P3400587 -->
+The one deity set forth by the mantra is called the middle region in the form of lightning, and is called the region of heaven in the form of the sun. Mantras of this kind are the basis of doubt about this twofold nature of the deity. Seeing these, the authors of this work say that this meaning has arisen from the view of the teacher Shakapurni.
+
+<!-- P3400588 -->
+In the twenty-one words beginning with "bhu" or "prithivi" the manner of explaining the meaning in a general way has been shown. The many kinds of meanings of the word "go" have been explained. The meanings of the remaining words may be inferred in the same way. For the word ग्मा (*gmā*) the meaning "that which is the support for creatures to move" is stated, and for the word ज्मा (*jmā*) the meaning "they move".
+
+<!-- P3400589 -->
+All the words stated in this section of the Nighantu are groups of words each containing its respective meaning. These must be searched for in the respective mantras and their meanings understood. In understanding the meaning, the useful meanings and the essential meanings are to be distinguished separately. (2-9-1)
+
+<!-- P3400590 -->
+Now the names of gold.
+
+<!-- P3400591 -->
+The names are as follows: hemu (1), chandram (2), rukmam (3), ayah (4), hiranyam (5), peshah (6), krishanam (7), loham (8), kanakam (9), kanchanam (10), bharma (11), amritam (12), marut (13), datram (14), jatarupam (15). In Kannada letters: हेमु (*hemu*) (1) चंद्रम् (*candram*) (2) रुक्मम् (*rukmam*) (3) आयः (*āyaḥ*) (4) हिरण्यम् (*hiraṇyam*) (5) पेशः (*peśaḥ*) (6) कृशनम् (*kṛśanam*) (7) लोहम् (*loham*) (8) कनकम् (*kanakam*) (9) कांच-नम् (*kāñca-nam*) (10) भर्म (*bharma*) (11) अमृतम् (*amṛtam*) (12) मरुत् (*marut*) (13) दत्रम् (*datram*) (14) जातरूपम् (*jātarūpam*) (15)
+
+<!-- P3400592 -->
+These are the fifteen names of gold.
+
+<!-- P3400593 -->
+(1) हेमु॥ (*hemu‖*) हि गतौ वृद्धौ च (*hi gatau vṛddhau ca*) The root "hi" in the sense of going and growing; अस्माद्धातोः (*asmāddhātoḥ*) from this root, नामन् सीमन् व्योमन् हेमन् रोमन् लोमन् विधर्मन् पापन् (*nāman sīman vyoman heman roman loman vidharman pāpan*) (Unadi 4-150) इति मनिन्प्रंतं निपात्यते। (*iti maninprantaṃ nipātyate|*) thus a form ending in the suffix "manin" is irregularly formed. हि नोति गच्छति अनेन सुखं पुरुषः॥ (*hi noti gacchati anena sukhaṃ puruṣaḥ‖*) A person goes to happiness by this.
+
+<!-- P3400594 -->
+The root "hi" is stated in the Svadi class as parasmaipada in the senses of going and growth. By the Unadi rule beginning "naman", the form "heman" is irregularly formed with the suffix "manin". The meaning is that people obtain happiness by this. Or the suffix is in the passive: it is obtained by those who desire wealth. Or the suffix may be said to be in the agent sense itself: गच्छति वा स्वयं कटकादिरूपां विकृतिम् (*gacchati vā svayaṃ kaṭakādirūpāṃ vikṛtim*) or it itself goes to a modified form such as a bracelet; that is, it takes on the modification of bracelets and the like. If the sense of growth is accepted, हिनोति इति हेमु (*hinoti iti hemu*) "it grows, hence heman": by trade and the like it increases day by day. The author of the Subodhini says: "It grows by being mixed with copper and the like." It is well known in the world that its lustre also increases through copper. Or, by the extension "bahulam", the suffix "manin" comes to the root डुधाञ्-धारण पोषणयोः (*ḍudhāñ-dhāraṇa poṣaṇayoḥ*) (to hold and to nourish), and it becomes "hema". By irregular formation "hi" is the substitute for the root "dha". It is beneficial in misfortune. Or the meaning is that it is buried in the earth for fear of thieves and robbers. Example: अस्य प्रेषा हेमना पूयमानः (*asya preṣā hemanā pūyamānaḥ*) (Rigveda Samhita 9-67-1); आश्वो न स्वे दम आ हेम्यावान् (*āśvo na sve dama ā hemyāvān*) (Rigveda Samhita 9-2-8); "hemyavan" means furnished with a golden handle.
+
+<!-- P3400595 -->
+(2) चंद्रव्॥ (*candrav‖*) चदि-आह्लादने दीप्तौ च (*cadi-āhlādane dīptau ca*) The root "chadi" in the sense of gladdening and shining; अस्मात् (*asmāt*) from this, स्थायि तञ्च वञ्चु शकि क्षपि क्षुदि- (*sthāyi tañca vañcu śaki kṣapi kṣudi-*) (Unadi 2-12) इत्यादिना रक्॥ (*ityādinā rak‖*) by the rule beginning thus, the suffix "rak".
+
+<!-- P3400596 -->
+The root "chadi" is stated in the Bhvadi class in the sense of gladdening or shining. Since it has the indicatory letter "i", the augment "num" comes by the rule इदितोनुम् धातोः (*iditonum dhātoḥ*) (the root with indicatory "i" takes "num"). By the Unadi rule beginning स्थायितंचि (*sthāyitañci*) the suffix "rak" gives "chandra". चंदयतिः आह्लादयति तद्वत् दीप्यते वा स्वयं तैजसत्वात् (*candayatiḥ āhlādayati tadvat dīpyate vā svayaṃ taijasatvāt*) It gladdens, or like that it shines, by itself being of the nature of light; it gladdens people. In the sense of shining: since the authorities of the science accept gold as luminous, it shines. Or the suffix "rak" is added to the causative root "chadi", and by the extension "bahulam" the "nich" is dropped, the form being "chandra" itself; since the causative sense appears, दीपयति धारयितॄन् (*dīpayati dhārayitṝn*) it makes the wearers shine: the meaning is that gold makes those who wear gold shine. Or one may state the instrument sense: the wearer is made to shine by gold. If one follows the Nirukta चंद्रः चंदतेः कांतिकर्मणः (*candraḥ candateḥ kāntikarmaṇaḥ*) (Nirukta 11-5), "chandra" is from "chandati", an action of brightness, the root "chadi" has the meaning "brightness". They explain कांतिः इच्छा (*kāntiḥ icchā*) "brightness is desire". The suffix "rak" is added as before to the root "chadi" in the sense of desire. The meaning is that gold is desired by all. Example: यो वध्वक्षंद्रं वहतु (*yo vadhvakṣandraṃ vahatu*) (Rigveda Samhita 11-95-31); दक्षिणा चंद्रमुत यद्दिरण्यव् (*dakṣiṇā candramuta yaddiraṇyav*) (Rigveda Samhita 10-107-8).
+
+<!-- P3400597 -->
+3 रुक्मव्॥ (*rukmav‖*) रुच दीप्तौ (*ruca dīptau*) The root "ruch" in the sense of shining; युजिरुचितिजां कुश्च (*yujirucitijāṃ kuśca*) (Unadi 1-141) इति मक् प्रत्ययः कुत्वं च। (*iti mak pratyayaḥ kutvaṃ ca|*) thus the suffix "mak", and the change to a "k" sound.
+
+<!-- P3400598 -->
+The root "ruch" in the sense of brightness is stated in the Bhvadi class as atmanepada. To it, by the Unadi rule beginning युजरुचि (*yujaruci*), the suffix "mak" is added; the "ch" of the root changes to "k", that is, "k" is substituted. The form is रुक्मम् (*rukmam*). Since the suffix has the indicatory "k", the penultimate vowel of the root does not take guna. Being of the nature of light, the meaning is that it shines. Or, if the instrument sense is stated as before, the meaning is that one is made to shine by it. One adorned with gold ornaments shines. Example:
+
+<!-- P3400599 -->
+आ रुक्मैरायुधा नरः (*ā rukmairāyudhā naraḥ*) (Rigveda Samhita 5-52-8); एष रुक्मिभिरीयते (*eṣa rukmibhirīyate*) (Rigveda Samhita 9-15-5).
+
+<!-- P3400600 -->
+(4) अयः॥ (*ayaḥ‖*) इण् गतौ (*iṇ gatau*) The root "in" in the sense of going; असन् (*asan*) (Unadi 4-184). एत अंगुलियकादि. (*eta aṅguliyakādi.*) रूपेण शरीरव्. (*rūpeṇa śarīrav.*) It reaches the body in the form of finger-rings and the like.
+
+<!-- P3400601 -->
+The root "in" has the meaning of going; it is stated in the Adadi class as parasmaipada. To it, by the Unadi rule असुन् (*asun*), the suffix "asun" is added; "as" remains. When it is "i + as", by the rule सार्वधातुकार्धधातुकयोः (*sārvadhātukārdhadhātukayoḥ*) the "i" of the root takes guna, "e": "e + as". By the rule एचोऽयिवा (*eco 'yivā*) the "e" is replaced by "ay". "Ayus" becomes a word ending in "s". In the form of ornaments such as a ring it reaches the body of a person. Or, in the form of money, it reaches people. Or the meaning is that in religious acts such as giving it passes from one person's hand to another's hand. Example:
+
+<!-- P3400602 -->
+अयः शीर्षा मदेरघुः (*ayaḥ śīrṣā maderaghuḥ*) (Rigveda Samhita 9-101-3)
+
+<!-- P3400603 -->
+(5) हिरण्यम्॥ (*hiraṇyam‖*) हृञ्-हरणे (*hṛñ-haraṇe*) The root "hri" in the sense of taking; अस्मात् (*asmāt*) from this, हर्यतेः कन्यन् हिर् च (*haryateḥ kanyan hir ca*) (Unadi 5-43) इति विधीयमानः कन्यन् प्रत्ययो हिरादेशश्च बाहुलकाद् भवतः॥ (*iti vidhīyamānaḥ kanyan pratyayo hirādeśaśca bāhulakād bhavataḥ‖*) the suffix "kanyan", thus enjoined, and the substitute "hir", occur through the extension "bahulaka". तथा च अन्यन्नित्यधिकृत्य (*tathā ca anyannityadhikṛtya*) And so, taking "anyan" as the governing term, हृञ् इच्च (*hṛñ icca*) "hri, and i", इति भोजसूत्रप्॥ (*iti bhojasūtrap‖*) thus runs the rule of Bhoja.
+
+**Progress note:** Done through PDF page 160
