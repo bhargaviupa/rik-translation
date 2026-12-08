@@ -3222,4 +3222,119 @@ To the root vas, which gives the meaning of covering, the suffix u is added. Sin
 <!-- P3401020 -->
 Thus the twenty-three names of night.
 
-**Progress note:** Done through PDF page 215
+<!-- done W0046 (PDF pp. 215-219) -->
+<!-- P3401021 -->
+अथ रात्रिनामानि (*atha rātrināmāni*) Now the names of night.
+
+<!-- P3401022 -->
+The twenty-three words beginning with shyavi and kshapa denote night.
+
+<!-- P3401023 -->
+रात्रिनामान्युत्तराणि त्रयोविंशतिः (*rātrināmānyuttarāṇi trayoviṃśatiḥ*) The following twenty-three are names of night. रात्रिः कस्मात् पुरमयति भूतानि नक्तञ्चारीण्युपरमतीतराणि ध्रुवी- करोति (*rātriḥ kasmāt puramayati bhūtāni naktañcārīṇyuparamatītarāṇi dhruvī- karoti*) Why is night called ratri? It gives rest to beings; it gives pleasure to those that move by night, and it makes the others still. रातेर्वा स्याद्दानकर्मणः प्रदीयंतेऽस्यामु वश्श्यायाः (*rātervā syāddānakarmaṇaḥ pradīyante 'syāmu vaśśyāyāḥ*) Or it may be from the root ra, in the sense of giving, since in it are given ... (the sentence breaks off here).
+
+<!-- P3401024 -->
+Although the word kashtha is also a name of the quarters, since it denotes other things, the matter not relevant has been explained and now the twenty-three names of night are explained here. The reason that the names of night are explained in connection with the names of the quarters is that darkness gathers in the quarters. That in which darkness is abundant in the quarters is called night. Before this night is explained, the names of the quarters were stated for this very purpose. These names are twenty-three. Because it is black through darkness, night is called "shyavi". Beings spend the day happily through their respective tasks and then sleep, and so beings obtain happiness. For this very reason night is named "kshapa". In this time called night, after beings have slept, they perform their respective tasks as if made new. Since it gives sleep to beings and protects them, night came to be called "sharvari". In this way the meaning of the parts of the names of night should be explained.
+
+<!-- P3401025 -->
+The time that gladdens all beings greatly is called night. Lions and the like are very glad that, after the time of light has passed, the time for roaming has come. They cause all the beings that act by day to be distressed. Men and others, as soon as this time comes, finish their work and become quiet, and set out for their respective dwellings. The meaning of the word ratri formed from the root "ramu" is explained. As for the word ratri formed from the root that has the sense of giving: because it gives rain with streams of water, and because it is mostly at this time that dew falls, the time in which dew falls abundantly is called night.
+
+<!-- P3401026 -->
+अथ उषो नामानि (*atha uṣo nāmāni*) Now the names of dawn.
+
+<!-- P3401027 -->
+(1) विभावरी (*vibhāvarī*) Vibhavari, (2) सूनरी (*sūnarī*) Sunari, (3) भास्वती (*bhāsvatī*) Bhasvati, (4) ओदती (*odatī*) Odati, (5) चित्रामघा (*citrāmaghā*) Citramagha, (6) अर्जुनी (*arjunī*) Arjuni, (7) वाजिनी (*vājinī*) Vajini, (8) वाजिनीवती (*vājinīvatī*) Vajinivati, (9) सुम्नावरी (*sumnāvarī*) Sumnavari, (10) अहना (*ahanā*) Ahana, (11) द्योतना (*dyotanā*) Dyotana, (12) श्वेत्या (*śvetyā*) Shvetya, (13) अरुषी (*aruṣī*) Arushi, (14) सूनृता (*sūnṛtā*) Sunrita, (15) सूनृतावती (*sūnṛtāvatī*) Sunritavati, (16) सूनृतावरी (*sūnṛtāvarī*) Sunritavari: इति षोडश उषानामानि (*iti ṣoḍaśa uṣānāmāni*) thus the sixteen names of dawn.
+
+<!-- P3401028 -->
+These sixteen are names of the time of dawn.
+
+<!-- P3401029 -->
+(1) विभावरी (*vibhāvarī*) Vibhavari. भा-दीप्तौ (*bhā-dīptau*) The root bha in the sense of shining (Ada. Pa.), with the prefix vi. आतोमनिन्क्वनिब्वनिपश्च (*ātomaninkvanibvanipaśca*) (Panini Sutra 3-2-74) इति वनिप् (*iti vanip*) thus the suffix vanip. वनोरच (*vanoraca*) (Panini Sutra 4-1-7) इति जीब्रेफौ (*iti jībrephau*) thus the feminine suffix and the letter ra.
+
+<!-- P3401030 -->
+To the root bha, which has the sense of shining, because it ends in a, the suffix vanip is added. The prefix is vi: vi+bha+van. In the feminine, by the rule वनो रच (*vano raca*) the suffix jip is added, and the letter na is replaced by ra. Vibhavari. The meaning is that through its connection with the rays of the sun it shines in a special way. Example:
+
+<!-- P3401031 -->
+आपप्रुषी विभावरि (*āpapruṣī vibhāvari*) O Vibhavari, who fills (the sky). (Rigveda Samhita 6-8-3-6)
+
+<!-- P3401032 -->
+[2] सूनरी (*sūnarī*) Sunari. शोभना नरा अस्यां संति (*śobhanā narā asyāṃ santi*) In her there are excellent men; मत्वर्थीय ईकारः व्यत्ययेन हल्ज्यादि लोपः (*matvarthīya īkāraḥ vyatyayena haljyādi lopaḥ*) the suffix i in the sense of possession, and by irregularity the dropping of the consonant and the feminine suffix and so on. बहुव्रीहिः (*bahuvrīhiḥ*) A bahuvrihi compound. पिप्पल्यादेराकृति गणत्वादीकारः (*pippalyāderākṛti gaṇatvādīkāraḥ*) Because the pippali group is an open group, the suffix i is added.
+
+<!-- P3401033 -->
+In the sense of possession, "in which there are auspicious men", the suffix i is added to the word sunara by the rule छंदसीवनिपौ (*chandasīvanipau*). By the rule यस्येतिच (*yasyetica*) the letter a is dropped. By irregularity, although the word does not end in the proper form, the dropping of su occurs. Or it is a bahuvrihi compound, "the time at which there are good men". Because it belongs to the pippali group, the suffix i comes. The great poet Kalidasa too, when describing King Atithi, says "as the mind attains purity at the break of day". Or, because the meaning appears that it makes time pass well, it should be understood that there are two words. The root is ni, "to lead". When it comes after su, by the rule अच इः (*aca iḥ*) (Unadi 4-134) the suffix i is added. On account of it the letter ri takes guna. By the rule of variety, the word su is lengthened. Sunari, because it is a krit-ending word ending in i, takes jish by the rule कृदिकारादक्तिनः (*kṛdikārādaktinaḥ*). Because the word nara can mean a deity, Madhava has explained it as "that which is accompanied by deities". Then, by the rule अन्येषामपि दृश्यते (*anyeṣāmapi dṛśyate*) the preceding word is lengthened. By irregularity the separation mark does not come. Example:
+
+<!-- P3401034 -->
+ज्योतीष्युणोति सूनरि (*jyotīṣyuṇoti sūnari*) O Sunari, she uncovers the lights. (Rigveda Samhita 5-6-1-1)
+
+<!-- P3401035 -->
+(3) भास्वती (*bhāsvatī*) Bhasvati. भासृ-दीप्तौ (*bhāsṛ-dīptau*) The root bhas in the sense of shining (Bhu. A.); the suffix क्विप् (*kvip*) kvip. भासत इति भासः प्रकाशः (*bhāsata iti bhāsaḥ prakāśaḥ*) That which shines is bhas, light. भासा तद्वती भास्वती (*bhāsā tadvatī bhāsvatī*) Possessing that light she is bhasvati.
+
+<!-- P3401036 -->
+When the suffix kvip is added to the root bhas, which has the sense of shining, the whole of the suffix is dropped. Bhas becomes a word ending in s. To blaze means light. That which has it is bhasvati. The suffix matup; the substitution of va. Because it has the marker u, jip is added in the feminine. By the rule तसौमत्वर्थे (*tasaumatvarthe*) the word ending in s is given the designation bha, and so the change of the letter sa to ru and the visarga do not occur. Through the rays of the sun the morning is full of light. Example:
+
+<!-- P3401037 -->
+भास्वती नेत्री सूनृतानाम् (*bhāsvatī netrī sūnṛtānām*) Bhasvati, the leader of true words. [Rigveda Samhita 1-8-1-4]
+
+<!-- P3401038 -->
+(4) ओदती (*odatī*) Odati. उन्दी-क्लेदने (*undī-kledane*) The root und in the sense of wetting (Ru. Pa.). उन्देर्लटः शतरि (*underlaṭaḥ śatari*) From und, in the present tense, the suffix shatri. छंदस्युभयथा (*chandasyubhayathā*) (Panini Sutra 3-4-117) इति शतुरार्धधातुकत्वेन विकरणाभावः (*iti śaturārdhadhātukatvena vikaraṇābhāvaḥ*) by this, because shatri is treated as ardhadhatuka, there is no vikarana. अनिदितां (*aniditāṃ*) (Panini Sutra 6-4-24) इति नलोपः व्यत्ययेन गुणः (*iti nalopaḥ vyatyayena guṇaḥ*) thus the dropping of the nasal; by irregularity guna; जीप् (*jīp*) and jip.
+
+<!-- P3401039 -->
+When the present tense is added to the root und, which has the sense of wetting, the shatri substitute follows. When it is und+at, although shatri has the marker sh, in the Veda it also takes the designation ardhadhatuka, so the vikarana suffix (shnam) does not come. Because the sarvadhatuka suffix is without the marker p, shatri takes the marker j; by the rule अनिदितां (*aniditāṃ*) the penultimate nasal of the root is dropped. ud+at. By irregularity, although it has the marker j, guna comes. Because the suffix has the marker u, jip comes in the feminine. Odati. The meaning is that it makes the world moist with dew. Example:
+
+<!-- P3401040 -->
+पदं न वेत्योदती (*padaṃ na vetyodatī*) She knows not a footprint, wetting (the earth). (Rigveda Samhita 1-4-4-1)
+
+<!-- P3401041 -->
+[5] चित्रामघा (*citrāmaghā*) Citramagha. चिङ्-चयने (*ciṅ-cayane*) The root ci in the sense of gathering [Sva. U.]. अमिचिमिमिदिशंसि भ्यः क्त्रः (*amicimimidiśaṃsi bhyaḥ ktraḥ*) By this rule [Unadi 4-154] इति क्त्र प्रत्ययः (*iti ktra pratyayaḥ*) the suffix ktra. चित्रम् (*citram*) Citra. महंति दानकर्मा (*mahanti dānakarmā*) "Mahanti" is a verb of giving [Nighantu 3-20]. घञर्थेक विधानमित्यत्र परिगणनस्योपलक्षणार्थत्वात् कप्रत्यये (*ghañartheka vidhānamityatra parigaṇanasyopalakṣaṇārthatvāt kapratyaye*) The prescription of ka in the sense of ghan, since the enumeration there is only indicative, the suffix ka; अनिदितां (*aniditāṃ*) by this इति नलोपः (*iti nalopaḥ*) the dropping of the nasal. पृषोदरादित्वात् घत्वम् (*pṛṣodarāditvāt ghatvam*) Because it belongs to the prishodara group, the change to gha.
+
+<!-- P3401042 -->
+This word is formed from two words. To the root ci, which gives the meaning of joining, the Unadi suffix ktra is added. Because it has the marker k, guna does not come to the vowel i of the root. Citram. To the root mamh, which means giving, the suffix ka is added in the sense of ghan. Although the enumeration there names only these roots, since it is only indicative it applies to this too. Because the letter ka is a marker, a suffix with k following, by the rule अनिदितां (*aniditāṃ*) the preceding vowel is lengthened. In the feminine, tap. Citramagha. मह्यते अर्थिभ्यः इति मघं धनम् (*mahyate arthibhyaḥ iti maghaṃ dhanam*) That which is given to petitioners is magha, wealth. The meaning is wealth given to those who ask. The time of dawn has wonderful wealth. Example: वाजिनीवती सूर्यस्य योषा चित्रामघा (*vājinīvatī sūryasya yoṣā citrāmaghā*) Vajinivati, wife of Surya, with wonderful wealth [Rigveda Samhita 5-5-22-5].
+
+<!-- P3401043 -->
+[6] अर्जुनी (*arjunī*) Arjuni. अर्ज सर्ज अर्जने (*arja sarja arjane*) The roots arj and sarj in the sense of acquiring [Cu. Pa.]. आर्जेर्णिलुकि उनन्प्रत्ययः (*ārjerṇiluki unanpratyayaḥ*) From arj, with the dropping of ni, the suffix unan [Unadi 3-55]; अर्जयति (*arjayati*) she acquires. यद्वा अर्ज-गतिस्थानार्जनेषु (*yadvā arja-gatisthānārjaneṣu*) Or the root arj in the senses of going, standing and acquiring (Bhu. Pa.); बाहुलकादुनन् (*bāhulakādunan*) the suffix unan by variety.
+
+<!-- P3401044 -->
+To the root arj, which has the sense of acquiring, when the suffix nic is added in the causative sense, the suffix unan follows. By the rule णेरनिटि (*ṇeraniṭi*) the nic is dropped. Arjuna results. To the root arj, which gives the senses of going and so on, the suffix unan is added by the rule of variety. The meaning is that which is obtained by petitioners, or which remains in their keeping. The form-name arjuna is stated in the Nighantu. Through its connection with the rays of the sun it becomes white. That which has it is arjuni. By the rule अतो जीष् (*ato jīṣ*) nish is added. The word arjuni also means ray or cow. That has it as its vehicle. By the Vedic text या गोमतीरुषसः सर्ववीराः (*yā gomatīruṣasaḥ sarvavīrāḥ*) "the dawns that are rich in cows and in all heroes" this meaning is made clear. Then, in the sense of possession, the suffix in the form of the letter i, and by irregularity the dropping of su. Example:
+
+<!-- P3401045 -->
+द्विषच्चतुष्पदर्जुनि (*dviṣaccatuṣpadarjuni*) O Arjuni, bestow on the two-footed and four-footed. (Rigveda Samhita 1-4-6-3)
+
+<!-- P3401046 -->
+(7) वाजिनी (*vājinī*) Vajini. वाज इत्यन्ननामु (*vāja ityannanāmu*) Vaja is a name of food (Nighantu 2-8). वाजी हविर्लक्षणमन्नमस्या अस्ति (*vājī havirlakṣaṇamannamasyā asti*) She has food in the form of the oblation. अत इनिठनौ (*ata iniṭhanau*) [Panini Sutra 5-2-115] ऋन्नेभ्योङीप् (*ṛnnebhyoṅīp*) [Panini Sutra 4-1-5].
+
+<!-- P3401047 -->
+It is said in the Nighantu that vaja is a name of food. In the sense of possession, "having food in the form of the oblation", since the word ends in a, the suffix ini is added. Because vajin is a word ending in n, nip is added in the feminine. Vajini. In the morning, when homa and the like are performed, the oblation is used. Through the oblation given to the gods this too becomes possessed of oblation. Example:
+
+<!-- P3401048 -->
+वायविंद्रश्च चेतथः सुतानां वाजिनीवसू (*vāyavindraśca cetathaḥ sutānāṃ vājinīvasū*) O Vayu and Indra, you take note of the pressed soma, you who are rich in vajini. (Rigveda Samhita 1-1-3-5)
+
+<!-- P3401049 -->
+(8) वाजिनीवती (*vājinīvatī*) Vajinivati. वाजो बलं वेगो वा तेन तद्वती वाजिनी (*vājo balaṃ vego vā tena tadvatī vājinī*) Vaja is strength or speed; possessing that she is vajini. कासौ उषसः स्वभूता तेन तद्वती वाजिनीवती (*kāsau uṣasaḥ svabhūtā tena tadvatī vājinīvatī*) Who is she? She who belongs to dawn; possessing that, she is vajinivati. संज्ञायम् (*sañjñāyam*) In a name, छंदसीरः (*chandasīraḥ*) (Panini Sutra 8-2-15) इति वा मतुपो वत्वम् (*iti vā matupo vatvam*) or by this rule the change of matup to vat.
+
+<!-- P3401050 -->
+Vaja means strength or speed. That which has it is vajini. The suffix ini as before. Because it relates to the morning itself, that which has vajini is vajinivati. The suffix matup. Because a name is evident, even without the cause the letter ma of matup is changed to va. Or vaja means food such as the oblation. That which has it is the series of sacrifices. That which has these sacrifices and the like is vajinivati. It is at twilight that homa and the like are mostly performed. Vaja means food. That which has it is vajini, a mass of food. That which has a series of food is vajinivati. Because Madhava has explained "vajinivati: at dawn indeed all obtain food", the meaning should be construed here as having the relation of greater and lesser between the two possessive suffixes. Example: वृश्वेभ्यः सुभगे वाजिनीवति (*vṛśvebhyaḥ subhage vājinīvati*) O fortunate Vajinivati, to all (Rigveda Samhita 4-2-22-3); अस्मभ्यं वाजिनीवति (*asmabhyaṃ vājinīvati*) to us, O Vajinivati (Rigveda Samhita 3-8-7-3).
+
+<!-- P3401051 -->
+(9) सुम्नावरी (*sumnāvarī*) Sumnavari. सुपूर्वात् म्ना-अभ्यासे (*supūrvāt mnā-abhyāse*) From the root mna in the sense of practice (Bhva. Pa.), preceded by su, उपसर्गे च संज्ञायाम् (*upasarge ca sañjñāyām*) (Panini Sutra 3-2-99) इति जनेर्विधीयमानो ड प्रत्ययो बाहुलकाद् भवति (*iti janervidhīyamāno ḍa pratyayo bāhulakād bhavati*) the suffix da, prescribed for the root jan, comes by variety. छंदसीवनिपौ (*chandasīvanipau*) वनो रच (*vano raca*) (Panini Sutra 4-1-7) इति ङीब्रौ (*iti ṅībrau*) thus nip and ra. अन्येषामपि दृश्यते (*anyeṣāmapi dṛśyate*) इति दीर्घः (*iti dīrghaḥ*) thus lengthening.
+
+<!-- P3401052 -->
+To the root mna, which has the sense of practice, by the rule of variety, when it is preceded by su, the suffix da is added. When it is sumna+a, because the suffix has the marker d, the last vowel (a) is dropped: sumnam. Happiness is what is prayed for by practice, "may it always come to me from everyone". That which has sumna is the time of dawn. In the sense of possession, in the Veda, the suffix vanip. By the rule अन्येषामपि (*anyeṣāmapi*) the preceding word is lengthened. In the feminine, by the rule वनोरच (*vanoraca*) nip, and the letter na changes to ra. This form sumnavari occurs only in the Veda. Example:
+
+<!-- P3401053 -->
+सुम्नावरी सूनृता ईरयन्ती (*sumnāvarī sūnṛtā īrayantī*) Sumnavari, urging on true words. (Rigveda Samhita 1-9-3-2)
+
+<!-- P3401054 -->
+(10) अहना (*ahanā*) Ahana. अहि गतौ (*ahi gatau*) The root ahi in the sense of going (Bhva. Pa.); अह–व्याप्तौ (*aha–vyāptau*) the root aha in the sense of pervading (Sva. Pa.). युच् बहुलम् (*yuc bahulam*) By this rule (Unadi 2-74) इति युच्‌प्रत्ययः (*iti yucpratyayaḥ*) the suffix yuc; बहुलवचनात् पूर्वत्र नकार लोपः (*bahulavacanāt pūrvatra nakāra lopaḥ*) by the statement of variety, the dropping of the letter na in the former.
+
+<!-- P3401055 -->
+The root ahi has the sense of going; or the root aha has the sense of pervading. To it the suffix yuc is added. By the rule युवोरनाकौ (*yuvoranākau*) it is replaced by ana. Although the augment num comes to ahi, by the rule of variety the letter na is dropped. In the feminine, tap. Ahana. It goes in the sky, or it quickly wastes away. The meaning is that it pervades all the world with its own brightness, or is pervaded by the rays of the sun. Example:
+
+<!-- P3401056 -->
+गृहं गृहपुहना यात्यच्छा (*gṛhaṃ gṛhapuhanā yātyacchā*) Ahana goes to the house, to the house (of the sacrificer). [Rigveda Samhita 2-1-4-4]
+
+<!-- P3401057 -->
+[11] द्योतना (*dyotanā*) Dyotana. ण्यंतात् द्युत दीप्तौ भू-आ (*ṇyantāt dyuta dīptau bhū-ā*) From the causative of dyut in the sense of shining (Bhu. A.), ण्यासश्रंथो युच् (*ṇyāsaśrantho yuc*) Panini Sutra 3-3-107, इति बाहुलकात् कर्तरि युच् (*iti bāhulakāt kartari yuc*) by variety the suffix yuc in the agent sense. णेरनिटि (*ṇeraniṭi*) [Panini 6-4-51] इति णि लोपः (*iti ṇi lopaḥ*) thus the dropping of ni.
+
+<!-- P3401058 -->
+When the suffix nic is added to the root dyut, dyoti results. After the causative form, by the rule ण्यासश्रंथ (*ṇyāsaśrantha*) the suffix yuc comes in the agent sense. It is replaced by ana. Because, when this follows, it is an ardhadhatuka suffix not preceded by a prior-valid operation, the ni is dropped. In the feminine, tap. Dyotana. Because it is light, it illuminates all things.
+
+**Progress note:** Done through PDF page 219
