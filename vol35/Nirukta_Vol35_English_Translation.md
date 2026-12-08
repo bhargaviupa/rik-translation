@@ -312,4 +312,161 @@ Its meaning:
 <!-- P3500103 -->
 O Indra, destroy the enemies who are fighting with us. Likewise make the enemies who in the enemy army are fighting facing us fall down. Whichever enemy surrounds us on all sides and wishes to destroy us, make him fall down and become subject to death, which is like darkness.
 
-**Progress note:** Done through PDF page 19
+<!-- done W0004 (PDF pp. 19-24) -->
+<!-- P3500104 -->
+अथासि प्रत्यक्षकृताः स्तोतारो भवतं परोक्षकृतानि स्तोतव्यानि (*athāsi pratyakṣakṛtāḥ stotāro bhavataṃ parokṣakṛtāni stotavyāni*) (now, in the directly addressed verses the praisers are addressed, and in the indirectly addressed the objects of praise are spoken of). माचदन्यद्विसंरत (*mācadanyadvisaṃrata*) (do not praise anything else). कण्वा अभि प्रगायुत (*kaṇvā abhi pragāyuta*) (O Kanvas, sing forth). उपप्रेत कुशिकाश्चेतयध्वं (*upapreta kuśikāścetayadhvaṃ*) (come near; O Kushikas, awake).
+
+<!-- P3500105 -->
+Directly addressed and indirectly addressed: in certain riks that combine these two kinds, the people who praise are spoken of as directly addressed, and the deities who are praised as indirectly addressed. Three examples on this subject are given here.
+
+<!-- P3500106 -->
+मा चिवन्यद्वि शंसत सखायो मा रिषण्यत (*mā civanyadvi śaṃsata sakhāyo mā riṣaṇyata*) (friends, do not praise anyone else, do not do yourselves harm) इंद्रमित्स्तोता वृषणं सचा सुते मुहुरुक्था च शंसत (*indramitstotā vṛṣaṇaṃ sacā sute muhurukthā ca śaṃsata*) (praise together Indra alone, the bull, when the soma is pressed, and recite the hymns again and again).
+
+<!-- P3500107 -->
+Its meaning:
+
+<!-- P3500108 -->
+O friends, by no means recite any praise other than the praise of Indra. Do not bring trouble upon yourselves. When the soma juice has been pressed, join together and praise Indra alone, the giver of desires. Recite again and again the uktha hymns (praises) addressed to Indra.
+
+<!-- P3500109 -->
+Of the ten mandalas in all in the Rigveda Samhita, the deity of all the hymns of the ninth mandala is Pavamana Soma. In this mandala there is no praise of any other deity. But in the remaining nine mandalas there is praise of all the deities except the deity Soma. When the hymns of these mandalas are arranged, all the mandalas begin with hymns that praise Agni. That is, the first hymn and a few hymns after it are devoted to Agni. But in this eighth mandala, contrary to this, the mandala begins at the start with a hymn addressed to the deity Indra. This is a peculiarity of this mandala, and in this mandala, after 92 hymns, there is a part called Valakhilya consisting of 11 hymns. In these Valakhilya hymns there are 80 riks in all. Some regard them as supplementary mantras. For this very reason Sayanacharya did not write a commentary on these hymns. But in the Sayana commentary on the Rigveda published by the committee of the Vedic Research Institute of the city of Poona, a commentary has been written on these Valakhilya hymns. As stated in the introduction to that book, the commentary on these hymns, found in a manuscript obtained from a scholar at Kashi, has been examined and published. They state that it is not known who wrote it. Since no other commentary is available, we too have given this one here. As in the fifth mandala, in this mandala too there are many well-known sages who were seers of hymns. Since not many facts are known about them, we have written only the introduction of the sage Kanva, and for the rest we have given here only the hymns and riks seen by the other sages of this mandala.
+
+<!-- P3500110 -->
+Introduction of the sage Kanva
+
+<!-- P3500111 -->
+The name of Kanva is very famous in the Samhitas beginning with the Rigveda and in the Brahmanas and others. In passages such as युवं कण्वाय नासत्या (*yuvaṃ kaṇvāya nāsatyā*) (you, O Nasatyas, to Kanva) (8-5-22), Kanva's having divine favour and his being a seer of mantras are praised in many contexts. The eighth mandala of the Rik Samhita is famous as the Kanva mandala. A historical circumstance by which this sage's name became famous for this mandala is reported as follows.
+
+<!-- P3500112 -->
+कण्वश्चैव प्रगाथश्च घोरपुत्रौ बभूवतुः (*kaṇvaścaiva pragāthaśca ghoraputrau babhūvatuḥ*) (Kanva and Pragatha were sons of Ghora) गुरुणा तावनुज्ञातावूषतुः सहिता वने (*guruṇā tāvanujñātāvūṣatuḥ sahitā vane*) (permitted by their teacher, the two lived together in the forest).
+
+<!-- P3500113 -->
+(Brihaddevata 6-35)
+
+<!-- P3500114 -->
+Kanva and Pragatha were both sons of the sage called Ghora. After they had studied and finished their studies together under one teacher, the teacher blessed them and sent them away. Then both of them lived together in one forest.
+
+<!-- P3500115 -->
+वसतोस्तु तयोस्तत्र कण्वपत्न्याः शिरः स्वपत् (*vasatostu tayostatra kaṇvapatnyāḥ śiraḥ svapat*) (while the two were living there, he slept with his head) कृत्वा कनीयान् कण्वस्य उत्संगे नान्वबुध्यत (*kṛtvā kanīyān kaṇvasya utsaṅge nānvabudhyata*) (the younger one, having laid it on the lap of Kanva's wife, did not wake).
+
+<!-- P3500116 -->
+While Kanva and Pragatha were living together in the forest, once the younger Pragatha lay down on the lap of Kanva's wife and fell asleep. For a long time he did not wake up. Then the elder Kanva saw this.
+
+<!-- P3500117 -->
+तस्मैकामुस्त्तं कण्वः क्रुद्धः पापाभिशंकया (*tasmaikāmusttaṃ kaṇvaḥ kruddhaḥ pāpābhiśaṅkayā*) **NOTE** (Kanva, angry, from the suspicion of sin) बोधयामास पादेन दिधक्षन्निव तेजसा (*bodhayāmāsa pādena didhakṣanniva tejasā*) (woke him with his foot, as if wishing to burn him with his fiery splendour). (37)
+
+<!-- P3500118 -->
+When he saw this, great anger arose in Kanva towards Pragatha. Suspecting sinful conduct in Pragatha, he resolved to curse him. Then he kicked him with his foot and woke him up, and looked at him with a cruel gaze full of his fiery splendour, as if to burn him.
+
+<!-- P3500119 -->
+विदित्वा तस्य तं भावं प्रगाथः प्रांजलिस्थितः (*viditvā tasya taṃ bhāvaṃ pragāthaḥ prāñjalisthitaḥ*) (having understood that feeling of his, Pragatha stood with folded hands) मातृत्वे च पितृत्वे च वरयामास तावुभौ (*mātṛtve ca pitṛtve ca varayāmāsa tāvubhau*) (and chose the two of them as mother and as father). (38)
+
+<!-- P3500120 -->
+By this gaze of Kanva, full of suspicion and full of anger, Pragatha understood the resolve in his mind; he joined his hands in salutation, made known to him his own blameless conduct, and with devotion declared that when Kanva and his wife were like father and mother to him, he could never attempt that sinful act.
+
+<!-- P3500121 -->
+स घौरो वाथ काण्वो वा वंशजैर्बहुभिः सह (*sa ghauro vātha kāṇvo vā vaṃśajairbahubhiḥ saha*) (he, whether the son of Ghora or the son of Kanva, together with many born in the family) ददर्शास्यैश्च सहिते ऋषिर्मंडलमष्टमं (*dadarśāsyaiśca sahite ṛṣirmaṇḍalamaṣṭamaṃ*) (and with others, the sage saw the eighth mandala). (39)
+
+<!-- P3500122 -->
+This sage, famous either as the son of Ghora or as the son of Kanva, and a seer of mantras, together with the other sages of that same Kanva family became the maker of the eighth mandala of the Rik Samhita; thus the Brihaddevata tells the circumstance by which the eighth mandala of the Rik Samhita became known by the name Kanva mandala. But it is understood that in many contexts the word Kanva does not indicate a proper name; the word Kanva has been explained, according to the context, as a praiser or as an intelligent person. In such contexts the word Kanva cannot be said to mean the sage Kanva. For example:
+
+<!-- P3500123 -->
+ईळते त्वामवस्यवः कण्वासो वृक्तबर्हिषः (*īḷate tvāmavasyavaḥ kaṇvāso vṛktabarhiṣaḥ*) (seeking help, the Kanvas, who have spread the sacred grass, praise you) हविष्मंतो अरंकृतः (*haviṣmanto araṅkṛtaḥ*) (the ones with oblations, well adorned).
+
+<!-- P3500124 -->
+(Rigveda Samhita 1-14-5)
+
+<!-- P3500125 -->
+In this passage Sayana has given this explanation of the word Kanva. “कण्वशब्दार्थः (*kaṇvaśabdārthaḥ*) (the meaning of the word kanva): कणंति ध्वनंति स्तोत्रादिपाठेनेति कण्वाः ऋत्विजः (*kaṇanti dhvananti stotrādipāṭheneti kaṇvāḥ ṛtvijaḥ*) (those who sound, who make noise by reciting praises and so on, are the Kanvas, the priests).” The word kanva is formed from the root kan, which gives the meaning of "sound". Sayana states that this name is well known for the priests because they make a sound in the form of praise. He explains that, just as the suffix va joins with the root ash to become ashva, the suffix va joins with the root kan to become the word kanva. Likewise.
+
+<!-- P3500126 -->
+“कण्वासस्त्वा सुतसोमास इंधते (*kaṇvāsastvā sutasomāsa indhate*) (the Kanvas, with pressed soma, kindle you)” (1-14-8)
+
+<!-- P3500127 -->
+“दिवस्कण्वास इंदवो वसु सिंधूनां पदे (*divaskaṇvāsa indavo vasu sindhūnāṃ pade*) (the Kanvas of heaven, the drops, the wealth in the place of the rivers)” (1-46-9)
+
+<!-- P3500128 -->
+In these and other places too it is explained in the same way. If it is objected that these praisers are themselves sons of Kanva, as in the words "sages, sacrificers", then in reply it is explained as “कण्वपुत्राः यज्ञा मेधाविनः ऋत्विजः (*kaṇvaputrāḥ yajñā medhāvinaḥ ṛtvijaḥ*) (the sons of Kanva are the sacrificers, the intelligent ones, the priests)” (1-46-9). That is, there is no rule that Kanvas must be Kanva or the sons of Kanva. In this way in about twelve contexts Sayana has explained it so. In such contexts Sayana's explanation seems to be appropriate.
+
+<!-- P3500129 -->
+In the Rik Samhita the word Kanva occurs directly in about sixty-five mantras. Of these, 32 mantras are addressed to Indra, 18 refer to the Ashvin deities, 12 mantras are in praise of Agni, 7 mantras are addressed to the Maruts, 2 mantras praise Ushas, and 1 praises Indra and Agni and 1 the Vishvedevas.
+
+<!-- P3500130 -->
+In the mantras that praise Agni, only the manner of kindling Agni is praised. There is the praise that Agni, kindled by the Kanvas, shines exceedingly. Agni, kindled by the Kanvas, is praised as the most Kanva-like. For example:
+
+<!-- P3500131 -->
+“स इदग्निः कण्वतमः कण्वसखार्येः परस्यांतरस्य तरुषः (*sa idagniḥ kaṇvatamaḥ kaṇvasakhāryeḥ parasyāntarasya taruṣaḥ*) (he, Agni, the most Kanva-like, the friend of the Kanva, the lord, of the far and the near, the overcomer)
+
+<!-- P3500132 -->
+(Rigveda Samhita 10-113-5)
+
+<!-- P3500133 -->
+The word Kanvatamah is an epithet of Agni. The word Kanva means a praiser, and Kanvatamah means one who praises exceedingly. He is also Kanvasakha, that is, the friend of the praiser. In general, in all the praises that are addressed to Indra, the word Kanva is understood to mean the sage Kanva or a sage born in the Kanva family. Besides, there are many contexts that indicate the influence of this sage and of the sages born in his line. For example:
+
+<!-- P3500134 -->
+धीभिः सातानि काण्वस्य वाजिनः प्रियमेधैरभिद्युभिः (*dhībhiḥ sātāni kāṇvasya vājinaḥ priyamedhairabhidyubhiḥ*) (by the prayers, the gifts of the strong son of Kanva, with the Priyamedhas, shining) षष्टिं सहस्रानु निर्मजामजे नियूर्थानि गवामृषिः (*ṣaṣṭiṃ sahasrānu nirmajāmaje niyūrthāni gavāmṛṣiḥ*) (the sage drove forth sixty thousand cows, the harnessed ones).
+
+<!-- P3500135 -->
+(Rigveda Samhita 8-4-20)
+
+<!-- P3500136 -->
+In this passage the greatness of the praise of the sage Kanva is described. It tells of the satisfaction and generosity that were the fruit of the praise: the sacrificer, pleased by this great sage's praise, gave excellent cows to the number of sixty thousand. Is it not so that the sages too compared their own skill in composition to the praises of Kanva, and from that the power of composition of Kanva is known,
+
+<!-- P3500137 -->
+अहं प्रत्नेन मन्मना गिरः शुंभामि कण्ववत् (*ahaṃ pratnena manmanā giraḥ śumbhāmi kaṇvavat*) (I adorn my songs with an ancient thought, like Kanva) येनेंद्रः शुष्ममिद्दधे (*yenendraḥ śuṣmamiddadhe*) (by which Indra holds his strength).
+
+<!-- P3500138 -->
+(Rigveda Samhita 8-6-11)
+
+<!-- P3500139 -->
+Another sage, born in the Kanva line, says: "I shall compose a praise, excellent and full of meditation, like the work of that sage Kanva, by whose praise Indra is pleased."
+
+<!-- P3500140 -->
+इत्था दीवंतमुद्रिसः काण्वं मेध्यातिथिं (*itthā dīvantamudrisaḥ kāṇvaṃ medhyātithiṃ*) (thus the playing one, the son of Kanva, Medhyatithi) मेषो भूतोऽभि यन्नयः (*meṣo bhūto 'bhi yannayaḥ*) (becoming a ram, you led him).
+
+<!-- P3500141 -->
+(Rigveda Samhita 8-2-40)
+
+<!-- P3500142 -->
+The description that Indra, the bearer of the thunderbolt, came in the form of a ram to Medhyatithi, the son of Kanva, **NOTE** also shows the greatness of Kanva and of the sages born in the Kanva line. Sentences such as “कण्वासस्त्वा ब्रह्मभिः स्तोमवाहसः (*kaṇvāsastvā brahmabhiḥ stomavāhasaḥ*) (the Kanvas, bearers of praise, with prayers, you)” (8-4-2) show the close relationship between Indra and the Kanvas. It is also known that in many contexts Indra is together with the Kanvas. In passages such as “आ तू षिंच कण्वमंतं (*ā tū ṣiñca kaṇvamantaṃ*) (pour now to the one with the Kanvas)” (8-2-22) the word Kanvamantam is an epithet of Indra. There are many such contexts.
+
+<!-- P3500143 -->
+Like Kanva, Praskanva too has composed praises, praising Agni and others. But such praises are in two mantras only. Of these, the first is,
+
+<!-- P3500144 -->
+प्रियमेधवदत्रिवज्जातवेदो विरूपवित् (*priyamedhavadatrivajjātavedo virūpavit*) (like Priyamedha, like Atri, O Jatavedas, knower of the Virupas) अंगिरस्वन्महिव्रत प्रस्कण्वस्य श्रुधी हवं (*aṅgirasvanmahivrata praskaṇvasya śrudhī havaṃ*) (like Angiras, O one of great vows, hear the call of Praskanva).
+
+<!-- P3500145 -->
+(1-45-3)
+
+<!-- P3500146 -->
+In this mantra it is understood that Praskanva is the son of Kanva.
+
+<!-- P3500147 -->
+Sayana too has explained him as the son of Kanva. Here the sage who saw the mantra prays that Agni should accept his praises as he accepted the praises of the sages such as Priyamedha. The second is one addressed to Indra.
+
+<!-- P3500148 -->
+तत्त्वा यामि सुवीर्यं तद्ब्रह्म पूर्वचित्तये (*tattvā yāmi suvīryaṃ tadbrahma pūrvacittaye*) (that I ask of you, the good strength, that prayer, for the first thought) येना यतिभ्यो भृगवे धने हिते येन प्रस्कण्वमाविथ (*yenā yatibhyo bhṛgave dhane hite yena praskaṇvamāvitha*) (by which you aided the Yatis and Bhrigu in the winning of wealth, by which you helped Praskanva).
+
+<!-- P3500149 -->
+(Rigveda Samhita 8-3-9)
+
+<!-- P3500150 -->
+The prayer is that Indra, who gave protection to Yati, Bhrigu and the others, should give protection to Praskanva also.
+
+<!-- P3500151 -->
+Besides this, there are contexts in which the word Kanva is used in the sense of a power possessed of darkness (Atharvaveda 2-2-5). But in the present case only the matter of Kanva, the seer and maker of the eighth mandala of the Rik Samhita, and of his descendants has to be considered. Although the name of the sage Kanva is famous in the Puranas and the like, in the other Samhitas and Brahmanas and the like this name is not so famous. In the Rik Samhita too the word Kanva is often used in the ordinary meaning of praisers.
+
+<!-- P3500152 -->
+क्रीळं वः शर्धो मारुतमनर्वाणं रथे शुभं (*krīḷaṃ vaḥ śardho mārutamanarvāṇaṃ rathe śubhaṃ*) (the sporting host of the Maruts, unopposed, beautiful in the chariot) कण्वा अभि प्रगायत (*kaṇvā abhi pragāyata*) (O Kanvas, sing forth).
+
+<!-- P3500153 -->
+(Rigveda Samhita 1-37-1)
+
+<!-- P3500154 -->
+This is the second example. Its meaning:
+
+<!-- P3500155 -->
+O people of the line of the sage Kanva, the Marut deities, possessed of great strength, are moving about seated in their beautiful and unobstructed chariot. Sing well the praise of the host of such Marut deities, with praises and the like.
+
+**Progress note:** Done through PDF page 24
