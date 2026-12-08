@@ -6953,4 +6953,179 @@ He quotes the mantra that sets forth the praise of ashvajani, a synonym of kasha
 <!-- P3502297 -->
 आघ्नंति सानून्येषां सरणानि सक्थीनि (*āghnanti sānūnyeṣāṃ saraṇāni sakthīni*) They strike the upper parts of these, the movers, the thighs. सक्थिः सचतेः (*sakthiḥ sacateḥ*) Sakthi is from the root sach. आसक्तोऽस्मिन्मायो-जघनानि चोपघ्नति (*āsakto 'sminmāyo-jaghanāni copaghnati*) It is attached to it; and it strikes the haunches. जघनं जंघन्यते (*jaghanaṃ jaṅghanyate*) Jaghana is from the root jaghn. अश्वाजनि प्रचेतसः पुवृद्ध चेतसोऽश्वान् समत्सु समरेषु संग्रामेषु चोदय (*aśvājani pracetasaḥ puvṛddha cetaso 'śvān samatsu samareṣu saṅgrāmeṣu codaya*) O ashvajani, pracheta means of grown mind; urge the horses in the battles, in the conflicts.
 
-**Progress note:** Done through PDF page 319
+<!-- done W0063 (PDF pp. 319-326) -->
+<!-- P3502298 -->
+He explains the meaning of the mantra. The word sanu means the high part of the thigh. Sakthi is said in the masculine according to the intention of the word. The root sach has the senses of sprinkling and serving. The suffix kthin is added to this root and the meaningful name sakthi arises. The word jaghana is formed from the root han, in the sense of motion, with the suffix ac in the passive after the dropping of the yan; the meaning is that which is reached by a bend.
+
+<!-- P3502299 -->
+उलूखल मुरुकरं वोर्करं वोर्ध्वखं वा (*ulūkhala murukaraṃ vorkaraṃ vordhvakhaṃ vā*) The ulukhala is that which makes wide room, or that which makes food, or that which is hollowed above.
+
+<!-- P3502300 -->
+उरु मे कुर्वित्यब्रवीत्तदूलूखलमभवत् (*uru me kurvityabravīttadūlūkhalamabhavat*) Make wide room for me, it said, and that became the ulukhala. उरुकरं चैतदुलूखलमित्याचक्षतेऽपरोक्षेण (*urukaraṃ caitadulūkhalamityācakṣate 'parokṣeṇa*) This, which makes wide room, they call the ulukhala, not indirectly. इति च ब्राह्मणम् (*iti ca brāhmaṇam*) So says the Brahmana. तस्मैषा भवति (*tasmaiṣā bhavati*) Of it there is this mantra. (20)
+
+<!-- P3502301 -->
+He shows the derivation of the word ulukhala. Urukara becomes ulukhala by a change of letters. It is the producer of much food. Ulukhala means the mortar. The word uru is the prior member and the root kri is the latter member. Or urkara becomes ulukhala. Urk means food (Nigha. 2-7-15); it makes that, it makes food. Since in it paddy is pounded and made into rice, it is the producer of food. Or urdhvakha becomes ulukhala: that which is hollowed only in the upper part, that is, bored out. For this he shows the Brahmana authority beginning with uru me. Since it asked to make its mouth wide, it became urukara. That now has become, in plain view, the ulukhala. The mantra that will be stated next sets forth the praise of the mortar.
+
+<!-- P3502302 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni
+
+<!-- P3502303 -->
+the twentieth khanda is concluded.
+
+<!-- P3502304 -->
+Now the twenty-first khanda.
+
+<!-- P3502305 -->
+The twenty-first section.
+
+<!-- P3502306 -->
+यच्चिद्धि त्वं गृहेगृह उलूखल युज्यसे (*yacciddhi tvaṃ gṛhegṛha ulūkhala yujyase*) O mortar, you who are employed in every house, इह द्युमत्तमं वद जयतामिव दुंदुभिः (*iha dyumattamaṃ vada jayatāmiva dundubhiḥ*) here sound most brilliantly, like the drum of conquerors. (Rigveda Samhita 1-25-5) इति सा निगद व्याख्याता (*iti sā nigada vyākhyātā*) This mantra has been explained as a recited text. (21)
+
+<!-- P3502307 -->
+यच्चिद्धि त्वं गृहे गृह उलूखल युज्यसे इह द्युमत्तमं वद जयतामिव दुंदुभिः (*yacciddhi tvaṃ gṛhe gṛha ulūkhala yujyase iha dyumattamaṃ vada jayatāmiva dundubhiḥ*) O mortar, you who are employed in every house, here sound most brilliantly, like the drum of conquerors.
+
+<!-- P3502308 -->
+(Rigveda Samhita 1-2-25) **NOTE**
+
+<!-- P3502309 -->
+इति सा निगदव्याख्याता (*iti sā nigadavyākhyātā*) This mantra has been explained as a recited text. (21)
+
+<!-- P3502310 -->
+He quotes the mantra that sets forth the praise of the mortar. O mortar, you are employed in house after house for pounding in the preparation of food. Even so, in the Vedic rite, in our house, sound loudly with the blows of the pestle. Sound, kindled, as the drums of kings who gain victory in battle sound. Since the meaning is easy, he tells us that it is explained by the mere reading.
+
+<!-- P3502311 -->
+Here in the ninth chapter of the Nirukta composed by Sri Yaskamuni
+
+<!-- P3502312 -->
+the twenty-first khanda is concluded.
+
+<!-- P3502313 -->
+Now the twenty-second khanda.
+
+<!-- P3502314 -->
+The twenty-second section.
+
+<!-- P3502315 -->
+वृषभः प्रजां वर्षतीति वा (*vṛṣabhaḥ prajāṃ varṣatīti vā*) The vrishabha showers progeny; वातिबृहति रेत इति वा (*vātibṛhati reta iti vā*) or because it abundantly sheds seed; तद्वृषकर्मा वर्षणाद्वृषभस्तस्यैषा भवति (*tadvṛṣakarmā varṣaṇādvṛṣabhastasyaiṣā bhavati*) that is the act of the root vrish; from showering, vrishabha; of it there is this mantra. (22)
+
+<!-- P3502316 -->
+वृषभः प्रजां वर्षतीति वा (*vṛṣabhaḥ prajāṃ varṣatīti vā*) The vrishabha showers progeny; अति बृहति रेत इति वा (*ati bṛhati reta iti vā*) or because it abundantly sheds seed; तद् वृषकर्मणा (*tad vṛṣakarmaṇā*) that is by the act of the root vrish; वर्षणाद्वृषभस्तस्यैषा भ वति (*varṣaṇādvṛṣabhastasyaiṣā bha vati*) from showering, vrishabha; of it there is this mantra. (22)
+
+<!-- P3502317 -->
+He shows the derivation of the word vrishabha, which has come in order. Because it sprinkles into the womb the seed that is the cause of the birth of progeny, it is called vrishabha. The root is vrish, to sprinkle. By the rule rishivrishibhyam kit the suffix abhach is marked with k, and so the guna does not arise. Or, to shed seed into the womb, it lifts its body up with energy; the root is vyuha, in the sense of exertion. When the suffix abhach is added to it, the letter ha is replaced by bha. This is the general mark of a male animal. Since the ox also has this mark of shedding seed, from the act of shedding seed it is vrisha, and by the addition of bha it is vrishabha. The mantra that will be stated next sets forth the praise of the bull.
+
+<!-- P3502318 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni
+
+<!-- P3502319 -->
+the twenty-second khanda is concluded.
+
+<!-- P3502320 -->
+Now the twenty-third khanda.
+
+<!-- P3502321 -->
+The twenty-third section.
+
+<!-- P3502322 -->
+न्यक्रंदयन्नुपयंत एनमुमेहयन्वृषभं मध्य आजेः (*nyakrandayannupayanta enamumehayanvṛṣabhaṃ madhya ājeḥ*) Those who came near made him bellow, and made the bull sound forth in the middle of the contest. नते सूभर्वं शतवत्सहस्रं गवां मुद्गलः पृधने जिगाय (*nate sūbharvaṃ śatavatsahasraṃ gavāṃ mudgalaḥ pṛdhane jigāya*) By it Mudgala won in battle the good Subharva, and a hundred and a thousand cows. (Rigveda Samhita 10-102-5) न्यक्रंदयन्नुपयंत एनमिति व्याख्यातमुमेहयन्वृषभं मध्य आजेराजयुनस्याजवनस्येति वा (*nyakrandayannupayanta enamiti vyākhyātamumehayanvṛṣabhaṃ madhya ājerājayunasyājavanasyeti vā*) The words "those who came near made him bellow" have been explained; "made the bull sound forth in the middle of the contest": aji is from the going of the ajayu, or of the speed, ajavana. तेन तं सूभर्वं राजानं (*tena taṃ sūbharvaṃ rājānaṃ*) By it, that king Subharva; भर्वतिरत्तिकर्मा (*bharvatirattikarmā*) the root bharv has the sense of eating; तद्वा सूभर्वं (*tadvā sūbharvaṃ*) or subharva means one with good food. सहस्रं गवां मुद्गलः पृधने जिगायु (*sahasraṃ gavāṃ mudgalaḥ pṛdhane jigāyu*) A thousand of cows Mudgala won in battle. प्रधन इति संग्रामनाम प्रकीर्णान्यस्मिन्धनानि भवंति (*pradhana iti saṅgrāmanāma prakīrṇānyasmindhanāni bhavanti*) Pradhana is a name of battle; in it riches are scattered about. द्रुघणो द्रुम- मयो घनस्तत्रेतिहास माचक्षते (*drughaṇo druma- mayo ghanastatretihāsa mācakṣate*) The drughana is a club made of wood. Of this they relate a story: मुद्गलो भार्म्यश्व ऋषिर्वृषभं च द्रुघणं च युक्त्वा संग्रामे व्यवहृत्याजिं जिगाय (*mudgalo bhārmyaśva ṛṣirvṛṣabhaṃ ca drughaṇaṃ ca yuktvā saṅgrāme vyavahṛtyājiṃ jigāya*) the sage Mudgala, son of Bhramyashva, having yoked a bull and a club, fought in battle and won the contest. तदभिवादि- न्येषर्ग्भवति (*tadabhivādi- nyeṣargbhavati*) A verse referring to this is the following. (23)
+
+<!-- P3502323 -->
+स्यक्रंदयन्सपयंत एनमुर्वोहयन्वृषभं मध्य आजेः (*syakrandayansapayanta enamurvohayanvṛṣabhaṃ madhya ājeḥ*) Those who came near made him bellow, and made the bull sound forth in the middle of the contest. तेन सूभर्वं शतवत्सहस्रं गवां मुद्गलः प्रधने जिगाय (*tena sūbharvaṃ śatavatsahasraṃ gavāṃ mudgalaḥ pradhane jigāya*) By it Mudgala won in battle the good Subharva, and a hundred and a thousand cows.
+
+<!-- P3502324 -->
+(Rigveda Samhita 9-5-20) **NOTE**
+
+<!-- P3502325 -->
+He quotes the mantra that conveys the praise of the bull. The people who had come near made this bull snort, and made a tremendous noise. In the middle of the battle they made it pass urine and dung for rest. With this bull I, Mudgala, conquered King Subharva in battle.
+
+<!-- P3502326 -->
+"स्यक्रंदन्नुपयंत एनं" (*"syakrandannupayanta enaṃ"*) The words "those who came near made him bellow" इति व्याख्यातम् (*iti vyākhyātam*) have been explained. अवोह-स्वृषभं मध्य आजी (*avoha-svṛṣabhaṃ madhya ājī*) They made the bull sound forth in the middle of the contest; राजयुनस्याजवनस्येति वा (*rājayunasyājavanasyeti vā*) of the ajayu or of the speed. तेन तं सूभर्व राजानं (*tena taṃ sūbharva rājānaṃ*) By it that king Subharva; भर्वतिरत्त्रिकर्मा (*bharvatirattrikarmā*) the root bharv has the sense of eating; तद्वा-सूधर्वं (*tadvā-sūdharvaṃ*) or subharva. सहस्रं (*sahasraṃ*) A thousand. गवां मुद्गलः प्रधने जिगाय (*gavāṃ mudgalaḥ pradhane jigāya*) Of cows Mudgala won in battle. प्रधन इति संग्रामनाम (*pradhana iti saṅgrāmanāma*) Pradhana is a name of battle. प्रकीर्णान्यस्मिन्धनानि भवंति (*prakīrṇānyasmindhanāni bhavanti*) In it riches are scattered about.
+
+<!-- P3502327 -->
+He explains the meaning of the mantra. Samgrama is that which has victory, or that which has the speed of falling arrows. Subharva means a certain king. Or, since the root bharv has the sense of eating, it means one who has plenty to eat, such as gram. Pradhana is a name of war. When fighting, ornaments and the like are cut and strewn about, so it becomes that which has much wealth.
+
+<!-- P3502328 -->
+द्रुघणः द्रुममयो घनः (*drughaṇaḥ drumamayo ghanaḥ*) The drughana is a club made of wood.
+
+<!-- P3502329 -->
+He shows the derivation of the word drughana, which has come in order. Drumamaya ghana becomes drughana. Dru is the base; it is a word that is a synonym of druma, a tree. Amara lists dru among the words for tree. By the rule tat prakrita vachane mayat the suffix mayat is added. When the form drumamaya has been made, the mayat is dropped. In ghana, the root is hana; when the suffix ap is added, the form ghana is substituted. By the rule murtau ghanah it is irregularly formed. Murti means hardness; when the sense of hardness appears, it becomes ghana. Drumamayashchasau ghanashcha: wooden and hard. Drughana means a cudgel, a hard club. An iron club also has this name. Amara says drughano mudgaraghanau.
+
+<!-- P3502330 -->
+तत्रेतिहासमाचक्षते (*tatretihāsamācakṣate*) Of this they relate a story.
+
+<!-- P3502331 -->
+In regard to the previously mentioned bull and this drughana, for the sake of gaining praise, he states a story.
+
+<!-- P3502332 -->
+मुद्गलो भार्म्यश्वऋषिवृषभं च द्रुघणं च युक्त्वा संग्रामे व्यवहृत्याजिं जिगाय (*mudgalo bhārmyaśvaṛṣivṛṣabhaṃ ca drughaṇaṃ ca yuktvā saṅgrāme vyavahṛtyājiṃ jigāya*) The sage Mudgala, son of Bhramyashva, having yoked a bull and a club, fought in battle and won the contest. तदभिवा-दिन्येषर्ग्भवति (*tadabhivā-dinyeṣargbhavati*) A verse referring to this is the following. (23)
+
+<!-- P3502333 -->
+Mudgala, the son of the great sage Bhramyashva, had no cow of his own and no second ox to yoke to the cart. So he yoked this very drughana on the other side with one ox and fought with the king. He acted in battle, fought according to his strength, and won. The Rigveda mantra that will be stated next explains this matter.
+
+<!-- P3502334 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the twenty-third khanda is concluded.
+
+<!-- P3502335 -->
+अथ चतुर्विंशतिः खंडः (*atha caturviṃśatiḥ khaṇḍaḥ*) Now the twenty-fourth khanda.
+
+<!-- P3502336 -->
+The twenty-fourth section.
+
+<!-- P3502337 -->
+इमं तं पश्य वृषभस्य युंजं काष्ठाया मध्ये द्रुघणं शयानम् (*imaṃ taṃ paśya vṛṣabhasya yuñjaṃ kāṣṭhāyā madhye drughaṇaṃ śayānam*) Look at this companion of the bull, the club lying in the middle of the course, येन जिगाय शतवत्सहस्रं गवां मुद्गलः पृतनाज्येषु (*yena jigāya śatavatsahasraṃ gavāṃ mudgalaḥ pṛtanājyeṣu*) with which Mudgala won a hundred and a thousand cows in the battles. (Rigveda Samhita 10-102-1) इमं तं पश्य वृषभस्य सहयुजं काष्ठाया मध्ये द्रुघणं शयानं येन जिगाय शतवत्सहस्रं गवां मुद्गलः पृतनाज्येषु (*imaṃ taṃ paśya vṛṣabhasya sahayujaṃ kāṣṭhāyā madhye drughaṇaṃ śayānaṃ yena jigāya śatavatsahasraṃ gavāṃ mudgalaḥ pṛtanājyeṣu*) Look at this club, the yoke-fellow of the bull, lying in the middle of the course, with which Mudgala won a hundred and a thousand cows in the battles. पृतनाज्यमिति संग्रामनाम (*pṛtanājyamiti saṅgrāmanāma*) Pritanajya is a name of battle; पृतनानामजनाद्वा जयनाद्वा (*pṛtanānāmajanādvā jayanādvā*) from the going of armies, or from winning. मुद्गलो मुद्गवान् (*mudgalo mudgavān*) Mudgala is one who has mudga. मुद्गिलो वा मदनं गिलतीति वा मदगिलो वा मदंगिलो वा (*mudgilo vā madanaṃ gilatīti vā madagilo vā madaṅgilo vā*) Or mudgila; or because he swallows desire; or madagila; or madamgila. भार्म्यश्वो भृम्यश्वस्य पुत्रो (*bhārmyaśvo bhṛmyaśvasya putro*) Bharmyashva is the son of Bhramyashva. भृम्यश्वो भृमयोऽस्याश्वा अश्वभरणाद्वा (*bhṛmyaśvo bhṛmayo 'syāśvā aśvabharaṇādvā*) Bhramyashva is one whose horses are bhrami, restless; or from the keeping of horses. पितुरित्यन्न नाम (*piturityanna nāma*) Pitu is a name of food; पातेर्वा पिबतेर्वा प्यायतेर्वा (*pātervā pibatervā pyāyatervā*) from the root pa, to protect, or from the root pa, to drink, or from the root pyay, to grow. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (24)
+
+<!-- P3502338 -->
+इमं तं पश्य वृषभस्य युंजं काष्ठाया मध्ये द्रुघणं शयानं (*imaṃ taṃ paśya vṛṣabhasya yuñjaṃ kāṣṭhāyā madhye drughaṇaṃ śayānaṃ*) Look at this companion of the bull, the club lying in the middle of the course, येन जिगांय शतवत् सहस्रं गवां मुद्गलः पृतनाज्येषु (*yena jigāṃya śatavat sahasraṃ gavāṃ mudgalaḥ pṛtanājyeṣu*) with which Mudgala won a hundred and a thousand cows in the battles.
+
+<!-- P3502339 -->
+He quotes the mantra that sets forth the praise of Mudgala. When his friends asked the sage Mudgala how he had conquered the king without the help of an army, Mudgala explains. See the drughana, which lies, having slain the enemies, in the middle of the wood joined with the ox that is my helper in front. By its help alone I, Mudgala, won a thousand cows in battle.
+
+<!-- P3502340 -->
+इमं तं पश्य वृषभस्य सहयुजं काष्ठाया मध्ये द्रुघणं शयानं (*imaṃ taṃ paśya vṛṣabhasya sahayujaṃ kāṣṭhāyā madhye drughaṇaṃ śayānaṃ*) Look at this club, the yoke-fellow of the bull, lying in the middle of the course, येन जिगाय शतवत्सहस्रं गवां मुद्गलः पृतनाज्येषु (*yena jigāya śatavatsahasraṃ gavāṃ mudgalaḥ pṛtanājyeṣu*) with which Mudgala won a hundred and a thousand cows in the battles.
+
+<!-- P3502341 -->
+He explains the meaning of the mantra. Since the sense is easy, he has only translated the part of the mantra.
+
+<!-- P3502342 -->
+पृतनाज्यमिति संग्रामनाम (*pṛtanājyamiti saṅgrāmanāma*) Pritanajya is a name of battle; पृतनानामजनाद्वा (*pṛtanānāmajanādvā*) from the going of armies, जयनाद्वा (*jayanādvā*) or from winning.
+
+<!-- P3502343 -->
+He explains the meaning of the difficult words in the mantra. Pritanajya means war. Pritana means men (Nigham. 2-3-25). The place where they go and gather in a special way is pritanajya; the root is aj, in the sense of going. Or it is that which is accompanied by victory and defeat; then the latter member is to be understood as formed from the root ji, in the sense of victory.
+
+<!-- P3502344 -->
+मुद्गलो मुद्गवान् (*mudgalo mudgavān*) Mudgala is one who has mudga. मुद्गिलो वा (*mudgilo vā*) Or mudgila. मदनं गिलतीति वा (*madanaṃ gilatīti vā*) Or because he swallows desire. मदंगिलो वा (*madaṅgilo vā*) Or madamgila. मुदंगिलो वा (*mudaṅgilo vā*) Or mudamgila.
+
+<!-- P3502345 -->
+He shows the derivation of the word mudgala. Mudga means green gram. One who has it; the suffix la comes in the sense of possession. Or mudgila becomes mudgala: one whose food is green gram. Or मदनं गिलति इति मुद्गलः (*madanaṃ gilati iti mudgalaḥ*) he who swallows desire is Mudgala. Madana means Manmatha; one who has brought him under control. The purport is one who has conquered the senses. The word madana is the prior member and gilati is the latter member. Or मदंगिलः मुद्गलः (*madaṅgilaḥ mudgalaḥ*) madamgila becomes Mudgala. Mada means excitement; one who has swallowed it is of a calm nature. Or मुदंगिलः मुद्गलः (*mudaṅgilaḥ mudgalaḥ*) mudamgila becomes Mudgala: one who has swallowed joy. The meaning is one who has put away all pleasures of the objects of the senses.
+
+<!-- P3502346 -->
+भार्म्यश्वः भृम्यश्वस्य पुत्रः (*bhārmyaśvaḥ bhṛmyaśvasya putraḥ*) Bharmyashva is the son of Bhramyashva. भृम्यश्वः भृमयोऽश्वा श्वाः (*bhṛmyaśvaḥ bhṛmayo 'śvā śvāḥ*) **NOTE** Bhramyashva is one whose horses are bhrami. अश्वभरणाद्वा (*aśvabharaṇādvā*) Or from the keeping of horses.
+
+<!-- P3502347 -->
+Recalling the sage Bharmyashva mentioned before, he shows the derivation of that word. Bhramyashva is the father; his son is Bharmyashva. He who has bhrami, that is, who keeps restless horses, is Bhramyashva. The suffix mij is added to the root bhri; bhramis are horses.
+
+<!-- P3502348 -->
+पितुरित्यन्ननामु (*piturityannanāmu*) Pitu is a name of food; पातेर्वा पिबतेर्वा प्यायतेर्वा (*pātervā pibatervā pyāyatervā*) from the root pa, to protect, or from the root pa, to drink, or from the root pyay, to grow. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (24)
+
+<!-- P3502349 -->
+He shows the derivation of the word pitu, which has come in order. Pitu is a name of food. It is formed from the root pa, in the sense of protection. The suffix tu is added, in the passive or in the active. By the wide scope of the rule, the a of the root becomes i. It is that which is protected, or it protects life. Or the suffix tu is added to the root pa, in the sense of drinking, and this form results. Or it is formed from the root pyayi, in the sense of growth; by the wide scope of the rule the root takes the form pi. Food is that which promotes growth. The mantra that will be stated next conveys the praise of pitu, that is, of food.
+
+<!-- P3502350 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the twenty-fourth khanda is concluded.
+
+<!-- P3502351 -->
+Now the twenty-fifth khanda.
+
+<!-- P3502352 -->
+The twenty-fifth section.
+
+<!-- P3502353 -->
+पितुं सुस्तोषं महो धर्माणं तपिषीव् (*pituṃ sustoṣaṃ maho dharmāṇaṃ tapiṣīv*) I praise food well, the bearer of great strength; यस्य त्रितो व्योजसा वृत्रं विपर्वमर्दयत् (*yasya trito vyojasā vṛtraṃ viparvamardayat*) by whose might Trita shattered Vritra limb from limb. (Rigveda Samhita 1-187-1) तं पितुं स्तौमि महतो धारयितारं बलस्य (*taṃ pituṃ staumi mahato dhārayitāraṃ balasya*) That food I praise, the upholder of great strength. तविषीति बलनामु तवतेर्वृद्धिकर्मणो (*taviṣīti balanāmu tavatervṛddhikarmaṇo*) Tavishi is a name of strength, from the root tu, which has the sense of growth. यस्य त्रित ओजसा बलेन त्रितस्त्रिस्थान इंद्रो वृत्रं विपर्वाणं व्यर्दयति (*yasya trita ojasā balena tritastristhāna indro vṛtraṃ viparvāṇaṃ vyardayati*) By whose force, by strength, Trita, who is Indra of the three places, shatters Vritra limb from limb. नद्यो व्याख्यातास्ता सामेषा भवति (*nadyo vyākhyātāstā sāmeṣā bhavati*) The rivers have been explained; of them there is this mantra. (25)
+
+<!-- P3502354 -->
+पितुं न स्तोषं महो धर्माणं तविषीम् (*pituṃ na stoṣaṃ maho dharmāṇaṃ taviṣīm*) I praise food, the bearer of great strength; यस्य त्रितो व्योजसा वृत्रं विपर्वमर्दयत् (*yasya trito vyojasā vṛtraṃ viparvamardayat*) by whose might Trita shattered Vritra limb from limb.
+
+<!-- P3502355 -->
+(Rigveda Samhita 2-5-6) **NOTE** He quotes the mantra that sets forth the praise of pitu. I praise the food that protects and bears great strength. By the strength of that food Indra, whose power is unchecked in the three places, destroyed the demon Vritra so that he did not come again.
+
+**Progress note:** Done through PDF page 326
