@@ -4552,4 +4552,98 @@ The root bhishaj, in the sense of treating, is stated in the kandu group. By suc
 <!-- P3401459 -->
 [41] शवः (*śavaḥ*) Shava. टु ओ श्वि-गतिवृद्ध्योः (*ṭu o śvi-gativṛddhyoḥ*) (tu o shvi, in going and growing) (bhu group) श्वेः संप्रसारणांच (*śveḥ samprasāraṇāñca*) [Unadi 4-188] इत्यसुन् (*ityasun*) (thus asun).
 
-**Progress note:** Done through PDF page 273
+<!-- done W0059 (PDF pp. 273-278) -->
+<!-- P3401460 -->
+The root shvi, in the senses of going and growing. Both tu and o are markers that drop. When the suffix asun comes to it there is samprasarana (u for the va) as the prior form. When it stands as shu plus as, there is guna and the substitute ava. Shavas becomes a word ending in s. The meaning is going, and growing in the rainy season. The Nighantu [2-14] says that the word comes from the root shava, in the sense of going: शवति=गच्छति इति शवः (*śavati=gacchati iti śavaḥ*) (it goes, thus shava). Going. An example must be sought. Madhava, my younger brother, does not say shava in the Nighantu but says शिवं (*śivaṃ*) शापम् (*śāpam*) (shiva, shapa). Since shiva is also used in the world as a synonym of water, stating it among Vedic words is not of much use. Shapa appears unfamiliar; in general no earlier teacher has stated this name. शपंति अनेन इति शापम् (*śapanti anena iti śāpam*) (they curse by this, thus shapa): to the root shapa, in the sense of cursing, by the rule अकर्तरि च कारके संज्ञायाम् (*akartari ca kārake sañjñāyām*) (and when the agent is not the kara, in a name) the suffix ghan comes, and then there is vriddhi of the penultimate letter. The meaning is that which is the means of a curse. It is well known that sages always curse while holding water in the hand.
+
+<!-- P3401461 -->
+(42) यहः (*yahaḥ*) (yaha). This word is formed from two roots. The meaning is that which is reached by those who are thirsty, and, being itself a deity, that which is invoked in the sacrifice. So from the two roots या-प्रापणे (*yā-prāpaṇe*) (ya, in reaching) and ह्वेञ्-स्पर्धायाम् (*hveñ-spardhāyām*) (hve, in challenging) the suffix asun comes and the intended form results. It should be understood as belonging to the prishodara group. A Vedic example must be sought.
+
+<!-- P3401462 -->
+(43) ओजः (*ojaḥ*) (ojas). The root ubja, stated in the sense of straightness, must here be taken in the sense of contempt. To it, by the rule उब्जेर्बलोपश्च (*ubjerbalopaśca*) (Unadi 4-187), comes asun, and the letter ba is dropped. Guna for the short penultimate vowel. Ojas becomes a word ending in s. In the Nirukta the sense of growth is stated for it. The meaning is that it throws down regions by its speed, and that it grows in the rainy season. An example must be sought for this too.
+
+<!-- P3401463 -->
+(44) सुखम् (*sukham*) (sukha). Because it produces happiness, water is sukha. In the Nirukta passage सुखं कस्मात् (*sukhaṃ kasmāt*) (why is it called sukha?) सुहितं खेभ्यः (*suhitaṃ khebhyaḥ*) (good for the kha) (Nighantu 3-13), Skandasvamin explains in the commentary as follows. Kha means the senses. That which gives benefit to them. Here, because of the connection with the word hita, the fourth case is not used in the form खेभ्यः (*khebhyaḥ*) (for the khas). Because the senses are insentient, a connection with happiness and the like is excluded for them, so the fifth case in the sense of cause must be stated. Happiness arises from the contact of sense and object. Here too, since a direct connection does not fit, a suitable object of connection must be supplied. The meaning is that which, through the senses, brings the person a surpassing benefit. Happiness and the like are qualities of the self. Or else खेभ्यः (*khebhyaḥ*) is indeed in the fourth case. Since there is an order in which the self first joins with the mind and the mind connects with the senses, kha means the self. That this is pervading the whole body is said in the Upanishads: पर्ण्यः स एषः इह प्रदिष्टः आ नखाग्रेभ्यो यथा क्षुरः (*parṇyaḥ sa eṣaḥ iha pradiṣṭaḥ ā nakhāgrebhyo yathā kṣuraḥ*) (he is thus indicated here, as far as the tips of the nails, like a razor). As the Nirukta says खं पुनः खनतेः (*khaṃ punaḥ khanateḥ*) [Nirukta 3-11] (kha again is from the root khan), उत्खनति=विनाशयति परब्रह्मप्राप्तिसुखम् (*utkhanati=vināśayati parabrahmaprāptisukham*) (it digs out, that is, destroys, the happiness of attaining the supreme Brahman), इति सुखम् (*iti sukham*) (thus sukha). Happiness arising from the senses hides the happiness of Brahman. The meaning is that without discrimination one takes the happiness of objects alone to be happiness and does not go toward attaining the supreme Brahman. A Vedic text for this must be sought.
+
+<!-- P3401464 -->
+(45) क्षत्रम् (*kṣatram*) (kshatra). Ksha is a root of the sutras. Skandasvamin states the sense of firmness, Madhava the sense of breaking into pieces (becoming fragments), and the author of the Subodhini the senses of going and injuring. To this root, by the rule गुधृवीपचि (*gudhṛvīpaci*) (Unadi 4-182), comes the suffix tra, and the change to the cha series. It becomes kshatra. Outside the rainy season, water drawn up by the sun's rays stays firm in the clouds, solid like stone, and also stays firm in a reservoir. The meaning is that it is eaten, that when taken in excess it produces phlegm and the like and brings harm to living beings, that it goes to low ground, and that it is sought by the thirsty.
+
+<!-- P3401465 -->
+Or kshatra is a name of strength. Since it belongs to the arsha-adi group, the suffix ach. Water has strength. The Nighantu says kshatra is a name of wealth. Since it is a cause of wealth, water is kshatra. क्षतात् त्रायते इति क्षत्रम् (*kṣatāt trāyate iti kṣatram*) (it protects from injury, thus kshatra): it protects from distress such as famine and drought. Since it is read in the prishodara group, the intended form is established. Example: युवं नो येषु वरुण क्षत्रम् (*yuvaṃ no yeṣu varuṇa kṣatram*) [Rigveda Samhita 4-4-2-6]: great, strength, wealth, according to Madhavacharya's commentary. उत द्यावापृथिवी क्षत्रमुरु (*uta dyāvāpṛthivī kṣatramuru*) [Rigveda Samhita 4-8-8-3]: here kshatra means wealth. For both these words the meaning water is possible.
+
+<!-- P3401466 -->
+(46) आवयाः (*āvayāḥ*) (avaya). The prefix a. The root vi, in the senses of going, pervading, bearing, shining, throwing and eating. The suffix asi, laid down by the rule इणश्चासिः (*iṇaścāsiḥ*) (and asi after ini), comes to this too through the rule of variety. Guna for the long i of the root, and the substitute aya. Avayas becomes a word ending in s. The meaning is that it is driven forth by the cloud and goes forward. An example must be sought.
+
+<!-- P3401467 -->
+(47) शुभम् (*śubham*) (shubha). To the root shubh, in the sense of shining, the suffix kvip. It becomes शुभ् (*śubh*) (shubh). The meaning is that, being a deity, it shines with its own brilliance. In the Veda it is always seen in the accusative singular. Example:
+
+<!-- P3401468 -->
+शुभं पृक्षमिषमूर्जं वहंत (*śubhaṃ pṛkṣamiṣamūrjaṃ vahanta*) [Rigveda Samhita 5-1-1-4] (they bear the splendid sustenance, food and strength). इषं जनाय वहथः शुभस्पतीः (*iṣaṃ janāya vahathaḥ śubhaspatīḥ*) [Rigveda Samhita 4-8-15-4] (you two bring food for the people, lords of splendour). द्रवत्पाणी शुभस्पती (*dravatpāṇī śubhaspatī*) [Rigveda Samhita 1-1-6-1] (with swift hands, lords of splendour).
+
+<!-- P3401469 -->
+(48) यादुः (*yāduḥ*) (yadu). To the root ya, in the sense of reaching, the suffix u, laid down by the rule भृमृशीतृ (*bhṛmṛśītṛ*) (bhri, mri, shi, tri), and the augment dut come through the rule of variety. Ya plus du. The meaning is that it goes to low ground. Madhava holds that yadu is said of the action of going. Example: ददाति मह्यं यादुरी (*dadāti mahyaṃ yādurī*) [Rigveda Samhita 2-1-11-6] (the yadu-possessing one gives to me). Yadu means water. Skandasvamin's commentary says that the suffix ra comes in the sense of possessing it.
+
+<!-- P3401470 -->
+(49) भूतम् (*bhūtam*) (bhuta). To the root bhu, in the sense of being, in the sense of the agent, the participial suffix ta [kta]; the augment ida does not come. The meaning is that which existed before. Manu has said: अप एव ससर्जादौ तासु वीर्यमवासृजत् (*apa eva sasarjādau tāsu vīryamavāsṛjat*) (in the beginning he created the waters alone and cast his seed in them). The meaning is that he first created water and placed his seed in it. Since the root bhu also has the sense of reaching, the meaning is that which is reached by the thirsty. Since it is included among the five great elements, earth and the rest, this too is a bhuta. An example must be sought.
+
+<!-- P3401471 -->
+(50) भुवनम् (*bhuvanam*) (bhuvana). To the root bhu, in the sense of being, by the rule भूसूधूञ्भ्रस्जि (*bhūsūdhūñbhrasji*) [Unadi 2-73] the suffix kyu. For it the substitute ana. When it stands as bhu plus ana, by the rule अचिश्नुधातुभ्रुवां (*aciśnudhātubhruvāṃ*) (before a vowel, of the shnu suffix, of roots, and of bhru) the substitute uva.
+
+<!-- P3401472 -->
+Since all things come to be from it, it is bhuvana. Example: य इमा विश्वा भुवनानि जुह्वत् (*ya imā viśvā bhuvanāni juhvat*) [Rigveda Samhita 8-3-16-1] (who sacrifices all these worlds). इमा च विश्वा भुवनास्यस्य (*imā ca viśvā bhuvanāsyasya*) [Rigveda Samhita 3-3-10-4] (and all these worlds of him).
+
+<!-- P3401473 -->
+(51) भविष्यत् (*bhaviṣyat*) (bhavishyat). To the root bhu, when लृट् (*lṛṭ*) (the future, lrit) comes by the rule शेषे च (*śeṣe ca*) (and in the remainder), the substitute shatri by the rule लृटः सद्वा (*lṛṭaḥ sadvā*) [Panini sutra 3-3-14] (or sat for lrit); then by स्यतासीलृलुटोः (*syatāsīlṛluṭoḥ*) (sya in lri and lut) the sya vikarana. Bhu plus sya plus at. The augment ida. Guna for the long u of the root, and the substitute ava. By the rule आदेश प्रत्यययोः (*ādeśa pratyayayoḥ*) (of a substitute and a suffix) the change to sha. Bhavishyat. Water exists in the future time as well. It is said that even at the time of dissolution water has no destruction. A Vedic example must be sought.
+
+<!-- P3401474 -->
+(52) महत् (*mahat*) (mahat). To the root maha, in the sense of honouring, the suffix shatri comes, and by the rule वर्तमाने पृषन्महद्बृहज्जगच्छतवच्च (*vartamāne pṛṣanmahadbṛhajjagacchatavacca*) (Unadi 2-84) (in the present sense, prishat, mahat, brihat, jagat, shatavat) it is irregularly formed as mahat. By it the deity is honoured, and being a deity it is itself honoured. Or the word mana, from the root ha in the sense of leaving: since it is read in the prishodara group, this form is established. By its measure, that is, by the extent it has, it leaves, that is, surpasses, other things of smaller extent. The meaning is this. The Vishnu Purana states the greatness of water in everything. Example:
+
+<!-- P3401475 -->
+महत्त उल्बं स्थविरं तदासीत् (*mahatta ulbaṃ sthaviraṃ tadāsīt*) (Rigveda Samhita 8-1-10-1) (that great womb was firm).
+
+<!-- P3401476 -->
+(53) आपः (*āpaḥ*) (apah). To the root ap, in the sense of pervading, the suffix kvip. This is always plural. The whole world is pervaded by water. If the suffix is stated in the passive, the meaning is that which is obtained by Indra. Or Indra obtains it. This meaning is stated in the Veda: तदाप्नोदिंद्रो वो यतीस्तस्मादापो अनु ष्ठन (*tadāpnodindro vo yatīstasmādāpo anu ṣṭhana*) (Atharvaveda Samhita 3-13-2) (Indra obtained that, O ones who go; therefore you are the waters). Example:
+
+<!-- P3401477 -->
+आपो हि ष्ठा मयोभुवः (*āpo hi ṣṭhā mayobhuvaḥ*) (Rigveda Samhita 6-4-31) (you waters are indeed givers of happiness).
+
+<!-- P3401478 -->
+(54) व्योम (*vyoma*) (vyoma). This has been explained among the names of the sky (3-3). The meaning is that it protects living beings and surrounds the earth. The Vedic text must be sought.
+
+<!-- P3401479 -->
+(55) यशः (*yaśaḥ*) (yashas). To the root asha, giving the senses of pervading and eating, the suffix asun, laid down by the rule अशेर्देवने युट् च (*aśerdevane yuṭ ca*) (Unadi 4-196) (after asha, in the sense of playing, also the augment yut), comes by the rule of variety in the sense of water too. The augment yut. Because it is marked with t, it comes as the initial part. Yashas becomes a word ending in s. Bhojadeva says simply अशेर्युट् च (*aśeryuṭ ca*) (after asha, also yut). The meaning is that it pervades the world and is consumed by living beings. Example:
+
+<!-- P3401480 -->
+तिर्यग्बिलश्चमस ऊर्ध्वबुध्नो यस्मिन् यशो निहितं विश्वरूपम् (*tiryagbilaścamasa ūrdhvabudhno yasmin yaśo nihitaṃ viśvarūpam*) (a bowl with its opening sideways and its base upward, in which glory of every form is placed). अत्रासत ऋषयः सप्त साकं ये अस्य गोपा महतो बभूवुः (*atrāsata ṛṣayaḥ sapta sākaṃ ye asya gopā mahato babhūvuḥ*) (here the seven sages sat together, who became the guardians of this great one) (Atharvaveda Samhita 10-26-9).
+
+<!-- P3401481 -->
+(56) महः (*mahaḥ*) (mahas). To the root maha, in the sense of honouring, the Unadi suffix asun. Mahas becomes a word ending in s. The meaning of the word mahat must be stated here. Example:
+
+<!-- P3401482 -->
+महोभ्यः स्वाहा (*mahobhyaḥ svāhā*) (hail to the great ones). महो अर्णः (*maho arṇaḥ*) (Rigveda Samhita 1-1-6-3) (the great flood). मह्ना जिनोषि महिनि (*mahnā jinoṣi mahini*) (Rigveda Samhita 4-4-29-1) (by greatness you quicken, O great one).
+
+<!-- P3401483 -->
+(57) सर्णीकम् (*sarṇīkam*) (sarnika). To the root sri, in the sense of going, by the rule सर्तेर्नुम् च (*sarternum ca*) (Unadi 4-23) (after sri, also the augment num) the suffix ikan. The augment na. Although the marker k continues from before, by the rule of variety it does not apply here. Therefore, because of the suffix, guna for the ri of the root. Because it stands after r, the change of na to na with retroflex n. Sarnika. The meaning is that which has the nature of running. Example:
+
+<!-- P3401484 -->
+सलिलाय त्वा सर्णीकाय त्वा सतीकाय त्वा (*salilāya tvā sarṇīkāya tvā satīkāya tvā*) (to the flood, to the swift one, to the sateeka, to you).
+
+<!-- P3401485 -->
+(58) स्वतीकम् (*svatīkam*) (svatika). The root sva-ri, in the senses of शब्दोपतापयोः (*śabdopatāpayoḥ*) (sound and heat); the Nighantu states the sense of going for it and the Nirukta the sense of honouring. By the rule अलीकादयश्च (*alīkādayaśca*) (Unadi 4-25) (and alika and the rest) the suffix ikan is irregularly formed. Therefore the augment tuk is established by that very rule. Since the marker k is governing, guna does not come. The meanings are making a sound, having the nature of going, that by which the gods are honoured, that which is itself honoured, and the like. An example must be sought. Some read सर्तीकम् (*sartīkam*) (sartika). Then it should be understood that to the root sad-ri, in the senses of going and sinking, the suffix ikan comes as before, and the stated form results. The change of da to ta. The meaning is that which goes and destroys the vada and the like. The earlier mantra सतीकाय त्वा (*satīkāya tvā*) (to the sateeka, to you) itself becomes the example. Because the opinion of the Padakaras is peculiar, they make a division at the word sa.
+
+<!-- P3401486 -->
+(59) सतीनम् (*satīnam*) (satina). This word has the same meaning as the word सतीकम् (*satīkam*) (satika); by irregular formation the change of da to ta has come. Or sati means the beautiful one, that is, the speech of the middle region. सति ईना अस्य (*sati īnā asya*) (in the sati, she is its lord): that which has it as master is सतीनः (*satīnaḥ*) (satina). Since the prohibition of the masculine form comes by the rule संज्ञापूरण्योश्च (*sañjñāpūraṇyośca*) (and in a name and an ordinal), the masculine form has not come. Example:
+
+<!-- P3401487 -->
+अथो सतीन कंकतः (*atho satīna kaṅkataḥ*) (Rigveda Samhita 2-5-14-1) (and then like the satina, the comb). सतीन सत्वा हवो भरेषु (*satīna satvā havo bhareṣu*) (Rigveda Samhita 1-6-8-1) (like the satina, the brave one, to be invoked in battles).
+
+<!-- P3401488 -->
+(60) गहनम् (*gahanam*) (gahana). To the root गाहू (*gāhū*) (gahu), in the sense of churning, by the rule युच् बहुलम् (*yuc bahulam*) (Unadi 2-74) (yuch, variously) the suffix yuch. By the rule युवोरनाकौ (*yuvoranākau*) (ana and aka for yu and vu) the substitute ana for it. By the rule of variety the root is shortened. That which is entered by living beings is gahana. Example:
+
+<!-- P3401489 -->
+अंभः किमासीत् गहनं गभीरम् (*ambhaḥ kimāsīt gahanaṃ gabhīram*) (Rigveda Samhita 8-7-12-1) (what was the water, deep and impenetrable).
+
+<!-- P3401490 -->
+(61) गभीरम् (*gabhīram*) (gabhira). To the root gam, in the sense of going, by the rule गभीरगंभीरौ (*gabhīragambhīrau*) (Unadi 4-24) (gabhira and gambhira) the augment num, the suffix iran, and the dropping of the letter ma come, and it is irregularly formed as gabhira. The meaning is that it goes in the sacrifice, and the like. Example:
+
+**Progress note:** Done through PDF page 278
