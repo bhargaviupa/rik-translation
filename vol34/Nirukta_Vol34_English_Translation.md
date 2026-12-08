@@ -3455,4 +3455,161 @@ The word rishati is explained as having the nature of possessing great brightnes
 <!-- P3401097 -->
 Night, being of dark colour, comes near to the time of dawn, who has borne a child, and, having looked at him, goes away. That is, the custom of relatives enquiring after the welfare of a mother who has given birth is shown here. By this, night is the part before the time of dawn.
 
-**Progress note:** Done through PDF page 225
+<!-- done W0048 (PDF pp. 225-230) -->
+<!-- P3401098 -->
+Night and dawn are compared to two very close relatives at the times of the sun's rising and setting. Seeing that the time of the sun's setting has come, night comes near like a relative and joins him. The time of dawn, knowing the time of the sun's rising, approaches like a kinsman. By this it is stated that for the sun, night and the time of dawn are two close relatives who enquire after his joys and sorrows.
+
+<!-- P3401099 -->
+These two times, night and dawn, are deities because they undergo neither birth nor death.
+
+<!-- P3401100 -->
+These two times, being joined to each other face to face, are like friends. The time of dawn shines with its own light. The time of night shows its authority through the power of its darkness and the multitude of stars. After all the authority of night has passed, that is, after the enemy with his small, small armies has gone away having done harm, the manner in which the sun, full of great brilliance, and the time of dawn come is described by comparing it to a king who comes after driving away an enemy. In the same way, explaining the mutual pressing together of the sky and night, it is said that these two compete with each other.
+
+<!-- P3401101 -->
+Dawn gives opportunity so that night may be nourished. Night acts so that dawn may prosper.
+
+<!-- P3401102 -->
+अथाहर्नामानि (*athāharnāmāni*) Now the names of day.
+
+<!-- P3401103 -->
+(1) वस्तोः (*vastoḥ*) Vastoh, (2) द्यौः (*dyauḥ*) Dyauh, (3) भानुः (*bhānuḥ*) Bhanuh, (4) वासरम् (*vāsaram*) Vasaram, (5) स्वसराणि (*svasarāṇi*) Svasarani, (6) घ्रंसः (*ghraṃsaḥ*) Ghramsah, (7) घर्मः (*gharmaḥ*) Gharmah, (8) घृणिः (*ghṛṇiḥ*) Ghrinih, (9) दिनम् (*dinam*) Dinam, (10) दिवा (*divā*) Diva, (11) दिवे दिवे (*dive dive*) Dive dive, (12) द्यविद्यवि (*dyavidyavi*) Dyavidyavi: इति द्वादशाहर्नामानि (*iti dvādaśāharnāmāni*) thus the twelve names of day. (9)
+
+<!-- P3401104 -->
+(1) वस्तोः (*vastoḥ*) Vastoh. वस्ते (*vaste*) (Ada. Pa.) आच्छादयतीति ज्योतिः (*ācchādayatīti jyotiḥ*) it covers, thus light. व्यत्ययेन कर्तरि तोसुन् (*vyatyayena kartari tosun*) By irregularity, the suffix tosun in the agent sense (Panini Sutra 3-4-13).
+
+<!-- P3401105 -->
+To the root vas, which gives the meaning of covering, the suffix tosun is added by irregularity. The word vastos results. In some mantras it is seen as a compound, दोषावस्तोः (*doṣāvastoḥ*) "dosha-vastoh". That which covers the world with light is light (jyotis). That which has this is the day. Because it is in apposition with words in the locative such as kuha and kva, the indeclinable vastoh also gives only a locative sense. By the rule अव्ययादाप्सुपः (*avyayādāpsupaḥ*) the case ending that comes after it is dropped. Example:
+
+<!-- P3401106 -->
+कुहस्विद्दोषा कुह वस्तोरश्विना (*kuhasviddoṣā kuha vastoraśvinā*) Where by night, where by day, O Ashvins? (Rigveda Samhita 7-8-18-2)
+
+<!-- P3401107 -->
+(2) द्यौः (*dyauḥ*) Dyauh. द्युत-दीप्तौ (*dyuta-dīptau*) The root dyut in the sense of shining (Bhu. A.); बाहुलकात् डो प्रत्ययः (*bāhulakāt ḍo pratyayaḥ*) by variety the suffix do. द्योतते किरण–संबंधात् (*dyotate kiraṇa–sambandhāt*) It shines through its connection with rays. यद्वा द्यु-अभिगमने (*yadvā dyu-abhigamane*) Or the root dyu in the sense of approaching (Ada. Pa.): द्युगमिभ्यां डोः (*dyugamibhyāṃ ḍoḥ*) the suffix do from dyu and gam, इति श्री भोजदेवः (*iti śrī bhojadevaḥ*) so says Shri Bhojadeva.
+
+<!-- P3401108 -->
+To the root dyut, which has the sense of shining, by the rule of variety the suffix dos is added. Because it has the marker d, the last part (ut) of the root is dropped. The word dyo results. In the nominative singular, because it is treated as having the marker n, vriddhi comes. The change to ru and visarga. Dyauh: the meaning is that which shines through its connection with the rays of the sun. In the view of Bhojadeva, the suffix dos is added to the root dyu, which has the sense of approaching. Dropping of the last part (u). The meaning is that in it beings go toward their respective desired places. By the rule गोतो णित् (*goto ṇit*) it is treated as having the marker n, so vriddhi comes and the form is as before. Example: मध्य आरोधने दिवः (*madhya ārodhane divaḥ*) "in the middle of the enclosure of the sky" (Rigveda Samhita 1-2-22-1). Some read dyuh, ending in u. Then to the root dyut the suffix u is added by the rule द्युद्रुभ्यांच (*dyudrubhyāñca*), stated within the section headed डिच्च (*ḍicca*). Or it is the root dyu in the sense of approaching. By the rule अश्र्वादयश्च (*aśrvādayaśca*) (Unadi 5-30) it is irregularly formed ending in the suffix dun. When the suffix u is stated, since it is said to have the marker d, the last part of the root is dropped. Dyu becomes a word ending in u. In both these derivations the meaning is to be understood as stated before. Example:
+
+<!-- P3401109 -->
+द्युभिरक्तुभिः परिपातमस्मान् (*dyubhiraktubhiḥ paripātamasmān*) Protect us with days and nights (Rigveda Samhita 1-2-64-5); स्वनग्ने द्युभिस्त्वमाशुशुक्षणि (*svanagne dyubhistvamāśuśukṣaṇi*) O Agni, you with the days, blazing (Rigveda Samhita 2-5-12-1).
+
+<!-- P3401110 -->
+(3) भानुः (*bhānuḥ*) Bhanuh. भा-दीप्तौ (*bhā-dīptau*) The root bha in the sense of shining (Ada. Pa.); भादाभ्यां नुः (*bhādābhyāṃ nuḥ*) the suffix nu from bha and da (Unadi 3-31).
+
+<!-- P3401111 -->
+To the root bha, which has the sense of shining, the suffix nu is added in the agent sense. The meaning is that which shines through its connection with the sun. Although Madhava says that bhanu means ray, the day also is denoted by the word bhanu. Example: उद्द्वेव्या उषसो भानुरर्त (*uddvevyā uṣaso bhānurarta*) The light of the divine dawns has risen. (Rigveda Samhita 3-4-15-2)
+
+<!-- P3401112 -->
+(4) वासरम् (*vāsaram*) Vasaram. वस-निवासे (*vasa-nivāse*) The root vas in the sense of dwelling (Bhu. Pa.); णिजंतः शुद्धोऽपि विपूर्वस्यार्थे वर्तते (*ṇijantaḥ śuddho 'pi vipūrvasyārthe vartate*) the causative, even without the prefix, has the sense of the root with vi. अर्ति कमिभ्रमिदिवि चमि वासिभ्यश्चित् (*arti kamibhramidivi cami vāsibhyaścit*) (Unadi 3-128) इत्यरच् प्रत्ययः (*ityarac pratyayaḥ*) thus the suffix arac. विवासयति शीतादिकम् (*vivāsayati śītādikam*) It causes cold and the like to depart.
+
+<!-- P3401113 -->
+Although it is the bare root vas, the meaning of the causative root vas with the prefix vi is to be accepted here. To the causative vasi the suffix irac, prescribed by the rule अर्तिकर्ति (*artikarti*), is added. By the rule णेरनिटि (*ṇeraniṭi*) the nic is dropped. Vasara results. The meaning is that which drives away cold and the like: day. Or to the root vas the suffix nic is added in its own sense. By the rule अत उपधायाः (*ata upadhāyāḥ*) the letter a takes vriddhi. To vasi, in the locative sense, the suffix arac. Dropping of ni. The meaning is that in it people dwell happily. Or the root is vasya in the sense of shining. The suffix arac comes by the very rule stated before. That which shines is vasara, the day.
+
+<!-- P3401114 -->
+Or, to the root sri in the sense of going, when it follows the prefix vi, by the rule नंदिग्रह पचादिभ्यः (*nandigraha pacādibhyaḥ*) the suffix ac is added, because it belongs to the pacadi group. On account of it the letter ri of the root takes guna. Because visara belongs to the prishodara group, vi is replaced by va. The meaning is that which has varied motion. In the Nirukta commentary on वासराणि वेसराणि (*vāsarāṇi vesarāṇi*) (Nirukta 4-7) Skandasvamin says that the word vasara is the word vesara by similarity. Vesara means a mule. Here there are two opposed characters. Both the class of horse and the class of donkey are contained in it. In the same way the day also has two opposed characters. Because in the earlier part cold is greater and in the afternoon heat is greater, through this connection with opposed characters a likeness to the mule arises. The letter e is replaced by a. Example:
+
+<!-- P3401115 -->
+अहानीव सूर्यो वासराणि (*ahānīva sūryo vāsarāṇi*) As the sun the days and the vasaras (Rigveda Samhita 6-4-12-2). Since here repetition arises with the word ahani, a Vedic text is to be sought for the word vasara alone.
+
+<!-- P3401116 -->
+(5) स्वसराणि (*svasarāṇi*) Svasarani. स्वशब्दे उपपदे सृ-गत्यर्थात् पचाद्यच् (*svaśabde upapade sṛ-gatyarthāt pacādyac*) When the word sva is the first member, from the root sri in the sense of going, the suffix ac of the pacadi group (Panini Sutra 3-1-134). स्वेन आत्मनैव गच्छंति (*svena ātmanaiva gacchanti*) They go by themselves alone.
+
+<!-- P3401117 -->
+To the root sri, which has the sense of going, and whose first member is the word sva, the suffix ac is added because it belongs to the pacadi group. On account of it the letter ri of the root takes guna. Svasara. In the plural it becomes svasarani. The meaning is that here (in the day) they go of themselves. Or, as the authors of the Nirukta say (Nighantu 2-14), svar means the sun. When this is the first member, to the root sri, which has the sense of going and gives the causative meaning, by the rule पुंसि संज्ञायां घः प्रायेण (*puṃsi sañjñāyāṃ ghaḥ prāyeṇa*) the suffix gha is added. Guna and the like come. Because it belongs to the prishodara group, the letter ra of the word svar is dropped. The meaning is that it is brought to an end by the sun. The sun, by his rising and setting, makes the day go. Or, to the root asu, in the sense of throwing, preceded by the prefix su, because it belongs to the krdara group, the suffix arac is added: su+as+ara. Svasaram results. Because Madhava has explained that the word is formed from the root with a prefix, this derivation is accepted by him. The meaning is that it is well pushed on by the sun with his groups of approaches. Example:
+
+<!-- P3401118 -->
+उस्रा इव स्वसराणि (*usrā iva svasarāṇi*) Like cows, the days (Rigveda Samhita 1-1-6-2).
+
+<!-- P3401119 -->
+(6) घ्रंसः (*ghraṃsaḥ*) Ghramsah. ग्रह-उपादाने (*graha-upādāne*) The root grah in the sense of taking (Kri. U.); from this the suffix ghan; पृषोदरादित्वात् (*pṛṣodarāditvāt*) (Panini Sutra 6-3-109) because it belongs to the prishodara group, गकारस्य घकारो नुमागमः हकारस्य सकारः (*gakārasya ghakāro numāgamaḥ hakārasya sakāraḥ*) the letter ga becomes gha, the augment num, and the letter ha becomes sa. गृह्यंतेऽस्मिन् रसा अवश्याया आदित्येन (*gṛhyante 'smin rasā avaśyāyā ādityena*) In it, saps and dews are drawn up by the sun.
+
+<!-- P3401120 -->
+To the root grah, which has the sense of taking, the suffix ghan is added in the locative sense. When it is grah+a, because it belongs to the prishodara group, the letter ga of the root changes to gha and the letter ha to sa, and the augment num also comes. Because it has the marker n, when it follows the last vowel, it becomes ghramsah. The meaning is that in it saps and the like are drawn up by the sun. Example:
+
+<!-- P3401121 -->
+यो अस्मै घ्रंस उत वा य ऊधनि (*yo asmai ghraṃsa uta vā ya ūdhani*) Whoever to him, in the day or in the udder (Rigveda Samhita 4-2-3-3).
+
+<!-- P3401122 -->
+(7) घर्मः (*gharmaḥ*) Gharmah. घृ-क्षरणदीप्त्योः (*ghṛ-kṣaraṇadīptyoḥ*) The root ghri in the senses of flowing and shining (Ju. Pa.). घर्मः (*gharmaḥ*) (Unadi 1-146) इति मप्रत्ययांतो निपातः (*iti mapratyayānto nipātaḥ*) the form ending in the suffix ma is irregularly formed. जिघर्ति दीप्यते रश्मिसंबंधात् (*jigharti dīpyate raśmisambandhāt*) It shines through its connection with rays.
+
+<!-- P3401123 -->
+To the root ghri, which has the sense of shining, gharma is irregularly formed with the suffix ma. That which shines through the sun's rays is gharma, the day. A Vedic text is to be sought for this.
+
+<!-- P3401124 -->
+(8) घृणः (*ghṛṇaḥ*) Ghrinah. जिघर्तेर्णः (*jigharterṇaḥ*) From jigharti, the suffix na. इण्सिञ्जिदीञ्ःस्यनिभ्यो नक् (*iṇsiñjidīñḥsyanibhyo nak*) By this rule (Unadi 3-2) इतीणादिभ्यो विधीयमानो नक्प्रत्ययो बाहुलकाद् भवति (*itīṇādibhyo vidhīyamāno nakpratyayo bāhulakād bhavati*) the suffix nak, prescribed for ina and the others, comes by variety. पूर्ववर्थः (*pūrvavarthaḥ*) The meaning is as before.
+
+<!-- P3401125 -->
+To the root ghri, which has the sense of shining, by the rule of variety the suffix nak, prescribed for ina and the others, comes. Because the suffix has the marker k, the letter ri of the root does not take guna. By the vartika ऋवर्णान्नस्यणत्ववाच्यं (*ṛvarṇānnasyaṇatvavācyaṃ*) the letter na of the suffix is changed to retroflex. The meaning is that which shines through the sun's rays. Example:
+
+<!-- P3401126 -->
+घृणा वयोरुषासः परित्म न् (*ghṛṇā vayoruṣāsaḥ paritma n*) Through the heat the birds of the dawns all around (Rigveda Samhita 3-2-19-6).
+
+<!-- P3401127 -->
+(9) दिनम् (*dinam*) Dinam. दो- अवखंडने (*do- avakhaṇḍane*) The root do in the sense of cutting off (Di. Pa.); in the suffix nak, the Unadi suffix mentioned before, by variety द्यतिस्यतिमास्था (*dyatisyatimāsthā*) (Panini Sutra 7-4-41) इतीत्वम् (*itītvam*) the change to i. द्युतितमः दिनम् (*dyutitamaḥ dinam*) That which destroys darkness is dinam.
+
+<!-- P3401128 -->
+To the root do, which gives the meaning of cutting up, the suffix nak is added by the rule of variety as before. Because it has the marker k, by the rule द्यतिस्यति (*dyatisyati*) the letter a of the root changes to i. Dina results. That which cuts off darkness. The meaning is that it destroys it. Example:
+
+<!-- P3401129 -->
+अथा सरिभ्यः सुदिना व्युच्छान् (*athā saribhyaḥ sudinā vyucchān*) Then for the singers, good days dawned. (Rigveda Samhita 5-2-24-1)
+
+<!-- P3401130 -->
+(10) दिवे दिवे (*dive dive*) Dive dive. दिवु-क्रीडाविजिगीषाव्यवहारद्युतिस्तुति मोदमदस्वप्नकांतिगतिषु (*divu-krīḍāvijigīṣāvyavahāradyutistuti modamadasvapnakāntigatiṣu*) The root divu in the senses of play, desire to conquer, business, shining, praise, joy, intoxication, sleep, beauty and going (Di. Pa.). दिवेर्दिविः (*diverdiviḥ*) From div, the suffix divi इत्यधिकरणे दिवि प्रत्ययः (*ityadhikaraṇe divi pratyayaḥ*) in the locative sense.
+
+<!-- P3401131 -->
+To the root div, which gives the ten meanings beginning with play, the suffix divi is added in the locative sense. Because it has the marker d, the last part (iv) of the root is dropped. The word div results. In it the group of beings obtains delight and the like. By the rule सुपां सुलुक् (*supāṃ suluk*) (Panini Sutra 7-1-39), when the locative singular comes, it is replaced by she. Because it has the marker sh, e remains. By irregularity the designation pragrihya does not come. Or, by the rule व्यत्ययो बहुलम् (*vyatyayo bahulam*) the dative singular has come in place of the locative singular. When the sense of repetition appears, doubling occurs by the rule सर्वस्य द्वे (*sarvasya dve*) (Panini Sutra 8-1-4). The meaning is on every day. Because it is seen so in the mantra, this name is given. Example:
+
+<!-- P3401132 -->
+उपत्वाग्ने दिवेदिवे (*upatvāgne divedive*) To you, O Agni, day by day (Rigveda Samhita 1-1-2-7); दिवेदिवे वाममस्मभ्यं सावीः (*divedive vāmamasmabhyaṃ sāvīḥ*) day by day you have given us treasure (Rigveda Samhita 5-1-15-6).
+
+<!-- P3401133 -->
+(11) द्यवि द्यवि (*dyavi dyavi*) Dyavi dyavi. द्यो शब्दो व्याख्यातः (*dyo śabdo vyākhyātaḥ*) The word dyo is explained (2). सप्तम्येकवचनं वीप्सादि पूर्वत् (*saptamyekavacanaṃ vīpsādi pūrvat*) The locative singular and the repetition as before.
+
+<!-- P3401134 -->
+This is of the second name, the word dyo. Because it is also seen in the mantra in this manner, it is given as a name of day. The derivation is to be understood as for the word dyo. Doubling has come in the sense of repetition. Because it is in the locative, the meaning is on each day. Example:
+
+<!-- P3401135 -->
+मिनीमसि द्यवि द्यवि (*minīmasi dyavi dyavi*) We diminish day by day (Rigveda Samhita 1-2-16-1).
+
+<!-- P3401136 -->
+Thus the twelve names of day.
+
+<!-- P3401137 -->
+———
+
+<!-- P3401138 -->
+अथाहर्नामानि (*athāharnāmāni*) Now the names of day.
+
+<!-- P3401139 -->
+These twelve are the ahar names, that is, names of day.
+
+<!-- P3401140 -->
+अहः कस्मादुपाहलंत्यस्मिन् कर्माणि (*ahaḥ kasmādupāhalantyasmin karmāṇi*) Why is day called ahas? Because in it they bring (upaharanti) rites.
+
+<!-- P3401141 -->
+As to why the day got the name ahas: in the day (because there is good light) people are able to do their respective tasks and works. That is, the time from sunrise to sunset is called ahas (day).
+
+<!-- P3401142 -->
+तस्यैष निपातो भवति वैश्वानरीयामृचि (*tasyaiṣa nipāto bhavati vaiśvānarīyāmṛci*) Of it there is this occurrence in the verse addressed to Vaishvanara.
+
+<!-- P3401143 -->
+Because the use of the word ahas occurs in the following verse addressed to Vaishvanara (Agni) as its deity, it is explained here.
+
+<!-- P3401144 -->
+इति द्वितीयोऽध्याये विंशः खंडः (*iti dvitīyo 'dhyāye viṃśaḥ khaṇḍaḥ*) Thus the twentieth section in the second chapter.
+
+<!-- P3401145 -->
+Here the twentieth section in the second chapter is completed.
+
+<!-- P3401146 -->
+———
+
+<!-- P3401147 -->
+अथैकोनविंशः खंडः (*athaikonaviṃśaḥ khaṇḍaḥ*) Now the nineteenth section (khanda).**NOTE**
+
+<!-- P3401148 -->
+The twenty-first section.
+
+<!-- P3401149 -->
+———
+
+**Progress note:** Done through PDF page 230
