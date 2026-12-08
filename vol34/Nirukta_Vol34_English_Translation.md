@@ -9890,4 +9890,188 @@ Vashi means vani, speech, word. The word वाश्यत (*vāśyata*) is the
 <!-- P3403218 -->
 (Rigveda Samhita 3-53-3)
 
-**Progress note:** Done through PDF page 553
+<!-- done W0112 (PDF pp. 553-559) -->
+<!-- P3403219 -->
+Its meaning: O Adhvaryu, let the two of us praise Indra. Do you assent together with me. Let us compose a loving praise addressed to Indra. Sit on this grass seat of the sacrificer; afterwards let the recitation of the shastra mantras composed for Indra go forward.
+
+<!-- P3403220 -->
+वाहः (*vāhaḥ*) स्तोमु एवहि देवानां वोढा भवति (*stomu evahi devānāṃ voḍhā bhavati*): the praise is the praise recited addressed to the deities. It carries to the gods the wishes of those who recite it, and makes them known. Vahah means carrying, bearing.
+
+<!-- P3403221 -->
+परितक्म्य (*paritakmya*) (27)
+
+<!-- P3403222 -->
+परितक्म्येत्युपरिष्टाद्व्याख्यास्यामः (*paritakmyetyupariṣṭādvyākhyāsyāmaḥ*) We shall explain paritakmya further on.
+
+<!-- P3403223 -->
+We shall explain the word paritakmya later. As an example:
+
+<!-- P3403224 -->
+किमिच्छंती सरमा प्रेदमानट् दूरे ह्यध्वा जगुरिः पराचैः (*kimicchantī saramā predamānaṭ dūre hyadhvā jaguriḥ parācaiḥ*) What does Sarama wish, that she has come here? For the road is far, and she has gone away, turned back;
+
+<!-- P3403225 -->
+कास्मेहितिः का परितक्म्यासीत्कथं रसाया अतरः पयांसि (*kāsmehitiḥ kā paritakmyāsītkathaṃ rasāyā ataraḥ payāṃsi*) what was the errand for us, what the night? How did you cross the waters of the Rasa?
+
+<!-- P3403226 -->
+(Rigveda Samhita 10-108-1)
+
+<!-- P3403227 -->
+Its meaning: What does Sarama desire, that she has come here? The road to this place is very long. Even those who walk continuously, without stopping anywhere, cannot walk this road. Therefore, O Sarama, what is the purpose of your coming to us? By what manner of going have you come here? How did you cross the waters of the river Rasa?
+
+<!-- P3403228 -->
+देवशुनींद्रेण प्रहिता पणिभिरसुरैः समूद इत्याख्यानं (*devaśunīndreṇa prahitā paṇibhirasuraiḥ samūda ityākhyānaṃ*): the account is that the asuras called Panis once stole the cows of the gods and hid them in a cave. To find them, Indra sent the divine dog (female) called Sarama. After wandering in many places, she at last swam across the deep river called Rasa, came to the place where the Panis were, and conversed with them. This is told in the hymn (Rigveda Samhita 10-108). As soon as they saw Sarama, the Panis questioned her as in the verse above.
+
+<!-- P3403229 -->
+सरमा सरणात् (*saramā saraṇāt*): the word sarama is derived from the word sarana, formed from the root sri, to move. It means one who moves or goes about.
+
+<!-- P3403230 -->
+किमिच्छंती सरमेदं प्रानट् (*kimicchantī saramedaṃ prānaṭ*): the asuras first say among themselves what Sarama may have come wanting from them, and then ask Sarama directly.
+
+<!-- P3403231 -->
+दूरे ह्यध्वा जगुरिर्जंगम्यतेः परांचनैर्चितः (*dūre hyadhvā jagurirjaṅgamyateḥ parāñcanaircitaḥ*): the road by which she has come is very long. The word jaguri is formed from the root gam, to go; jaguri means going, moving about. पर अंचनैः पराज्मुखैर्गमनैः विप्रकृष्टो देवनिवासात् (*para añcanaiḥ parājmukhairgamanaiḥ viprakṛṣṭo devanivāsāt*): paranchana means going from one place to another; it means leaving one region behind and going to the region ahead. That is, Sarama has set out from the dwelling of Indra and come to the city of the Panis.
+
+<!-- P3403232 -->
+का तवास्मास्वर्थहितिरासीत् (*kā tavāsmāsvarthahitirāsīt*): what business have you with us? For what purpose have you come to us?
+
+<!-- P3403233 -->
+परितक्म्या रात्रिः परित एनां तक्म (*paritakmyā rātriḥ parita enāṃ takma*) तक्मेत्युष्णनाम तकत इति सतः (*takmetyuṣṇanāma takata iti sataḥ*) The word takma is formed from the root takati, meaning to go. Takma means heat, warmth. On both sides of the night, that is, before the night and at the end of the night, there is heat. Before the night, that is, before sunset, there is sunshine (heat). At the end of the night, that is, when the night is over and the sun has risen in the morning, there is sunshine (heat). Therefore the night, the time enclosed on both ends by heat (sunshine), is called paritakmya.
+
+<!-- P3403234 -->
+कथं रसाया अतरः पयांसीति रसा नदी रसतेः शब्दकर्मणः कथं रसानि तास्युदकानीति वा (*kathaṃ rasāyā ataraḥ payāṃsīti rasā nadī rasateḥ śabdakarmaṇaḥ kathaṃ rasāni tāsyudakānīti vā*): O Sarama, how did you cross the unfathomable waters of the river Rasa? Rasa is the name of a river; the word rasa is formed from the root rasati, meaning to make a sound. Rasa means a river that flows roaring as water flows. Or rasa is also a name for water; it means a river full of unfathomable water.
+
+<!-- P3403235 -->
+इति षोडशः खंडः (*iti ṣoḍaśaḥ khaṇḍaḥ*) Thus the sixteenth section.
+
+<!-- P3403236 -->
+Here the sixteenth section is concluded.
+
+<!-- P3403237 -->
+Separator.
+
+<!-- P3403238 -->
+अथ सप्तदशः खंडः (*atha saptadaśaḥ khaṇḍaḥ*) Now the seventeenth section.
+
+<!-- P3403239 -->
+The seventeenth section.
+
+<!-- P3403240 -->
+सुविते सु इते सूते सुगते प्रजायामिति वा (*suvite su ite sūte sugate prajāyāmiti vā*) Suvite is su ite, or sute, or sugate; or in progeny. सुविते माधा इत्यपि निगमो भवति (*suvite mādhā ityapi nigamo bhavati*) There is also a Vedic passage: place me in suvita. दयतिरनेककर्मा (*dayatiranekakarmā*) Dayati has several senses. नवेन पूर्वं दयमानाः स्यामेत्युपदयाकर्मा (*navena pūrvaṃ dayamānāḥ syāmetyupadayākarmā*) May we be protected by the new before: it is in the sense of protection. य एक इद्विदयते वस्विति दानकर्मा वा विभागकर्मा वा (*ya eka idvidayate vasviti dānakarmā vā vibhāgakarmā vā*) He who alone distributes wealth: it is in the sense of giving or of dividing. दुर्वर्तुर्भीमो दयते वनानीति दहतिकर्मा दुर्वर्तुर्दुर्वारः (*durvarturbhīmo dayate vanānīti dahatikarmā durvarturdurvāraḥ*) The terrible, irresistible one consumes the woods: it is in the sense of burning; durvartu means hard to restrain. विदद्वसुर्दयमानो वि शत्रूनिति हिंसाकर्मा (*vidadvasurdayamāno vi śatrūniti hiṃsākarmā*) Possessor of wealth, he smites the enemies: it is in the sense of injuring. इमे सुता इंद्रवः प्रातरित्वना सजोषसा पिबतमश्विना तान् (*ime sutā indravaḥ prātaritvanā sajoṣasā pibatamaśvinā tān*) These pressed drops: O Ashvins, who come early and are of one accord, drink them. अयं हि वामूतये वंदनाय मां पायसो दोषा दयमानो अ बूबुधत् (*ayaṃ hi vāmūtaye vandanāya māṃ pāyaso doṣā dayamāno a būbudhat*) For this has awakened me, for your protection and for reverence, in the evening, flying. दयमान इति (*dayamāna iti*) Dayamana thus. नूचिदिति निपातः (*nūciditi nipātaḥ*) Nuchit is a particle. पुराणनवयोर्नू-चेति च (*purāṇanavayornū-ceti ca*) And nu and cha are used for the old and the new. अद्या चिन्नु चित्तदपो नदीनां (*adyā cinnu cittadapo nadīnāṃ*) Even today that work of the rivers; अद्य च पुरा च तदेव कर्म नदीनां (*adya ca purā ca tadeva karma nadīnāṃ*) today and before, that same is the work of the rivers. नूच पुरा च सदनं रयीणां (*nūca purā ca sadanaṃ rayīṇāṃ*) Now and of old, the seat of riches; अद्य च पुरा च रयीणां रयिरति धननाम रातेर्दानकर्मणः (*adya ca purā ca rayīṇāṃ rayirati dhananāma rāterdānakarmaṇaḥ*) today and before, of riches; rayi is a name for wealth, from the root ra, in the sense of giving (17).
+
+<!-- P3403241 -->
+Separator.
+
+<!-- P3403242 -->
+सुविते (*suvite*) (28)
+
+<!-- P3403243 -->
+सुविते सु इते सूते सुगते प्रजायामिति वा (*suvite su ite sūte sugate prajāyāmiti vā*) Suvite is su ite, or sute, or sugate; or in progeny. सुविते मा धा इत्यपि निगमो भवति (*suvite mā dhā ityapi nigamo bhavati*) There is also a Vedic passage: place me in suvita.
+
+<!-- P3403244 -->
+An example of the Vedic passage:
+
+<!-- P3403245 -->
+अनु मे दीक्षां दीक्षापतिर्मन्यतामनु तपस्तपस्पतिरंजसा सत्यमुपगेषां सुविते मा धाः (*anu me dīkṣāṃ dīkṣāpatirmanyatāmanu tapastapaspatirañjasā satyamupageṣāṃ suvite mā dhāḥ*) May the lord of initiation approve my initiation, may the lord of austerity approve my austerity; may I quickly reach truth; place me in a good course. (Taittiriya Samhita)
+
+<!-- P3403246 -->
+The word suvite is su plus ite, suvite. सुगते इत्यर्थः (*sugate ityarthaḥ*) It means going well. Or su plus ite is sute: सूते देवदत्ता पुत्रमिति (*sūte devadattā putramiti*) a woman named Devadatta has borne a son. Sute or suvite also has the meaning of a woman who bears, who has given birth. As an example of this the Vedic passage सुविते मा धाः (*suvite mā dhāḥ*) is given here.
+
+<!-- P3403247 -->
+दयते (*dayate*) (29)
+
+<!-- P3403248 -->
+दयतिरनेककर्मा (*dayatiranekakarmā*) Dayati has several senses. नवेन पूर्वं दयमानाः स्याम इत्युपदयाकर्मा (*navena pūrvaṃ dayamānāḥ syāma ityupadayākarmā*) May we be protected by the new before: it is in the sense of protection. य एक इद्विदयते वसु इति दान-कर्मा वा विभागकर्मा वा (*ya eka idvidayate vasu iti dāna-karmā vā vibhāgakarmā vā*) He who alone distributes wealth: it is in the sense of giving or of dividing. दुर्वर्तुर्भीमो दयते वनानि इति दहतिकर्मा (*durvarturbhīmo dayate vanāni iti dahatikarmā*) The terrible one consumes the woods: it is in the sense of burning. दुर्वर्तुर्दुर्वारः विदद्वसुर्दयमानो विशत्रून् इति हिंसाकर्मा (*durvarturdurvāraḥ vidadvasurdayamāno viśatrūn iti hiṃsākarmā*) Durvartu means hard to restrain; possessor of wealth, he smites the enemies: it is in the sense of injuring. इमे सुता इंदवः प्रातरित्वना सजोषसा पिबतम- (*ime sutā indavaḥ prātaritvanā sajoṣasā pibatama-*) These pressed drops: O you who come early and are of one accord, drink them (the passage continues in the next paragraph).
+
+<!-- P3403249 -->
+(35) **NOTE** श्विना तान् (*śvinā tān*) O Ashvins, drink them. अयं हि वामूतये वंदनाय मां वायसो दोषा दयमानो अबूबुधत् (*ayaṃ hi vāmūtaye vandanāya māṃ vāyaso doṣā dayamāno abūbudhat*) For this has awakened me, for your protection and for reverence, in the evening, flying. दयमान इति (*dayamāna iti*) Dayamana thus.
+
+<!-- P3403250 -->
+The word dayate has several meanings. In the sentence नवेन पूर्वं दयमानाः इत्युपदयाकर्मा (*navena pūrvaṃ dayamānāḥ ityupadayākarmā*) the word dayamanah has the meaning of protection.
+
+<!-- P3403251 -->
+य एक इद्वि दयते वसु मर्ताय दाशुषे (*ya eka idvi dayate vasu martāya dāśuṣe*) He who alone distributes wealth to the mortal who offers, ईशानो अप्रतिष्कुत इंद्रो अंग (*īśāno apratiṣkuta indro aṅga*) the lord, unopposed, Indra indeed.
+
+<!-- P3403252 -->
+(Rigveda Samhita 1-84-7)
+
+<!-- P3403253 -->
+Its meaning: he who bestows wealth in particular on the sacrificer who offers the oblation. For no one other than Indra, who has no opposing word and is lord of the whole world, can be this. This is certain.
+
+<!-- P3403254 -->
+In the verse above the word dayate has the sense of giving: to favour, to give. Here विदयते दाशुषे (*vidayate dāśuṣe*) means that he distributes wealth to the sacrificer (or sacrificers) who offers the oblation in the sacrifice. Therefore the word dayate also has the meaning of dividing.
+
+<!-- P3403255 -->
+अथ जिह्वा पापतीति प्र वृष्णो गोषुयुधो नाशनिः सृजाना (*atha jihvā pāpatīti pra vṛṣṇo goṣuyudho nāśaniḥ sṛjānā*) Then the tongue flickers: like the thunderbolt of the bull, fighting for cattle, let loose, शूरस्येव प्रसितिः क्षातिरग्नेर्दुर्वर्तुर्भीमो दयते वनानि (*śūrasyeva prasitiḥ kṣātiragnerdurvarturbhīmo dayate vanāni*) like the onrush of a hero is the sweep of Agni; the terrible, irresistible one consumes the woods.
+
+<!-- P3403256 -->
+(Rigveda Samhita 6-6-5)
+
+<!-- P3403257 -->
+Its meaning: the flame of Agni, the giver of rain, spreads with exceedingly great speed like the thunderbolt hurled by Indra, the guardian of cows. Like the blow of a hero, the flame of Agni is unbearable. Agni, of irresistible power and terrible, burns up the forest trees.
+
+<!-- P3403258 -->
+इंद्रः पूर्भिदातिरद्दासमर्कैर्विदद्वसुर्दयमानो वि शत्रून् (*indraḥ pūrbhidātiraddāsamarkairvidadvasurdayamāno vi śatrūn*) Indra, breaker of strongholds, overcame the Dasa with songs; possessor of wealth, he smites the enemies; ब्रह्मजूतस्तन्वा वावृधानो भूरिदात्र आपृणद्रोदसी उभे (*brahmajūtastanvā vāvṛdhāno bhūridātra āpṛṇadrodasī ubhe*) impelled by prayer, growing in body, a giver of much, he has filled both worlds.
+
+<!-- P3403259 -->
+(Rigveda Samhita 3-34-1)
+
+<!-- P3403260 -->
+Its meaning: Indra, destroyer of enemy cities, possessor of famous wealth, a great smiter of enemies, made the day shine all round and increase with his adorable splendours. Drawn by praises, growing by his own body, furnished with many kinds of weapons, Indra satisfied both heaven and earth.
+
+<!-- P3403261 -->
+Here the word dayamanah has the sense of injuring, of smiting.
+
+<!-- P3403262 -->
+O Ashvin deities, these soma juices have been properly prepared. This morning come together, both of you, and drink these soma juices. I have come here for my protection and to pay homage to you both. The crows flying (this morning) have awakened me.
+
+<!-- P3403263 -->
+In this verse the word dayamanah indicates the sense of going, that is, of moving. Here the word dayamanah, in the sense of going (flying), is an adjective of the word vayasa (crow).
+
+<!-- P3403264 -->
+नूचित् (*nūcit*) (30) नूच (*nūca*) (31)
+
+<!-- P3403265 -->
+नूचिदिति निपातः पुराणनवयोर्नूर्चेति च (*nūciditi nipātaḥ purāṇanavayornūrceti ca*) Nuchit is a particle; and nu and cha are used for the old and the new. अद्या चिन्नू- चित्रदपो नदीनां (*adyā cinnū- citradapo nadīnāṃ*) Even today that work of the rivers; अद्य च पुरा च तदेव कर्म नदीनां (*adya ca purā ca tadeva karma nadīnāṃ*) today and before, that same is the work of the rivers. नू च पुरा च सदनं रयीणां (*nū ca purā ca sadanaṃ rayīṇāṃ*) Now and of old, the seat of riches; अद्य च पुरा च सदनं रयीणां (*adya ca purā ca sadanaṃ rayīṇāṃ*) today and before, the seat of riches. रयिरिति धननाम रातेर्दान- कर्मणः (*rayiriti dhananāma rāterdāna- karmaṇaḥ*) Rayi is a name for wealth, from the root ra, in the sense of giving.
+
+<!-- P3403266 -->
+The particles (indeclinables) नूचित् (*nūcit*) or नूच (*nūca*) indicate the two times, past and present. As is said in the verse given below beginning अद्याचिन्नू (*adyācinnū*): in former times and now the work of the rivers is to carry water, to flow full of water. This is their constant work. The idea is that the rivers flow now just as they flowed in earlier times.
+
+<!-- P3403267 -->
+अद्या चिन्नू चित्रदपो नदीनां यदाभ्यो अरदो गातुमिंद्र (*adyā cinnū citradapo nadīnāṃ yadābhyo arado gātumindra*) Even today that work of the rivers, that you, O Indra, cut a path for them; नि पर्वता अद्मसदो न सेदुस्त्वया वृळ्हानि सुक्रतो रजांसि (*ni parvatā admasado na sedustvayā vṛḷhāni sukrato rajāṃsi*) the mountains settled down like those seated at a meal; by you, O wise one, the worlds have been made firm.
+
+<!-- P3403268 -->
+(Rigveda Samhita 6-30-3)
+
+<!-- P3403269 -->
+Its meaning: O Indra, those deeds of yours, the making of a path for the rivers to flow, were famous in the past just as they are now. The mountains stand unmoving like people who sit motionless to eat food. O Indra, doer of excellent deeds, by you all the worlds have been made to stand firm.
+
+<!-- P3403270 -->
+In this verse the word nuchit has the meaning of in former times. The word admasadah in this verse is explained as clouds. How: adma means food, nourishment. The clouds that sit in the sky to supply water for producing such food (grain and the like) are explained as admasadah.
+
+<!-- P3403271 -->
+नूच पुरा च सदनं रयीणां जातस्य च जायमानस्य च क्षां (*nūca purā ca sadanaṃ rayīṇāṃ jātasya ca jāyamānasya ca kṣāṃ*) Now and of old the seat of riches, the abode of what is born and what is being born; सतश्च गोपा भवतश्च भूरेर्देवा अग्निं धारयन्द्रविणोदां (*sataśca gopā bhavataśca bhūrerdevā agniṃ dhārayandraviṇodāṃ*) guardian of what is and of what shall be in abundance, the gods have held Agni, the giver of wealth.
+
+<!-- P3403272 -->
+(Rigveda Samhita 1-96-2)
+
+<!-- P3403273 -->
+Its meaning: the gods have kept as their messenger, to distribute the oblations, Agni: who is the dwelling of all wealth, present and past; who ought to be the dwelling of all beings, born before and to be born hereafter; who is the protector of the sky and the rest, existing without beginning in all places and times, and of other countless beings; and who is the giver of wealth.
+
+<!-- P3403274 -->
+In this verse the words नूच (*nūca*) have the meaning of now, the present time. नूच (*nūca*): now; पुरा च (*purā ca*): before. The meaning is clear.
+
+<!-- P3403275 -->
+इति सप्तदशः खंड (*iti saptadaśaḥ khaṇḍa*) Thus the seventeenth section.
+
+<!-- P3403276 -->
+Here the seventeenth section is concluded.
+
+<!-- P3403277 -->
+Separator.
+
+<!-- P3403278 -->
+अथाष्टादशः खंडः (*athāṣṭādaśaḥ khaṇḍaḥ*) Now the eighteenth section.
+
+<!-- P3403279 -->
+The eighteenth section.
+
+**Progress note:** Done through PDF page 559
