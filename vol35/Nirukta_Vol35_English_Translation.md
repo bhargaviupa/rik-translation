@@ -569,4 +569,95 @@ In this hymn too Indra has praised his own heroic deeds; only some of them are e
 <!-- P3500188 -->
 Description of the slaying of the demon Vritra
 
-**Progress note:** Done through PDF page 29
+<!-- done W0006 (PDF pp. 29-33) -->
+<!-- P3500189 -->
+The demon Vritra is of evil nature. His nature is known to no one, and he has no good understanding at all. It is his habit to lie always blocking the waters. It is described that Indra killed this base Vritra with the thunderbolt on the day of the full moon. In this matter the commentator--
+
+<!-- P3500190 -->
+quotes a sentence of the Taittiriya Samhita and shows that in it the slaying of Vritra by Indra on the day of the full moon is stated. Since all the sages have praised Indra's slaying of Vritra, it is necessary to give here a detailed account of that slaying. Therefore the mantra portion of the Yajurveda that gives that account, and its explanation in translation, are set out here--
+
+<!-- P3500191 -->
+त्वष्टा हतपुत्रो वींद्रग्ं सोममाहरत्स्मिन्निंद्र उपहवमैच्छत (*tvaṣṭā hataputro vīndragṃ somamāharatsminnindra upahavamaicchata*) Tvashta, whose son had been slain, brought soma without Indra; Indra desired an invitation to it. तं नोपाह्वयत पुत्रं मेवधीरिति (*taṃ nopāhvayata putraṃ mevadhīriti*) Tvashta did not invite him, saying, "He has killed my son." स यज्ञवेशसं कृत्वा प्रासहा सोममपिचत्तस्य यदत्यशिष्यत (*sa yajñaveśasaṃ kṛtvā prāsahā somamapicattasya yadatyaśiṣyata*) Having made a havoc of the sacrifice, Indra forcibly drank the soma; what of it was left over, तत्त्वष्टाहवनीयमुप प्रावर्तयत्स्वाहेंद्रशत्रुर्वर्धस्वेति (*tattvaṣṭāhavanīyamupa prāvartayatsvāhendraśatrurvardhasveti*) Tvashta cast upon the ahavaniya fire, saying "Svaha! Enemy of Indra, grow!" वर्तयत्तद्वृत्रस्य वृत्रत्वं (*vartayattadvṛtrasya vṛtratvaṃ*) That he cast it (is the reason for) Vritra's being Vritra. यदब्रवीत्स्वाहेंद्रशत्रुर्दधस्वेति तस्मादस्येंद्रः शत्रुर भवत्स्स संभवन्नग्नीषोमावभि समभवत्स इषुमात्रमिषुमात्रं विष्वङ्वर्धत (*yadabravītsvāhendraśatrurdadhasveti tasmādasyendraḥ śatrura bhavatssa sambhavannagnīṣomāvabhi samabhavatsa iṣumātramiṣumātraṃ viṣvaṅvardhata*) Because he said it so, Indra became his enemy; being born, he overcame Agni and Soma, and he grew in all directions, an arrow's length at a time. स इमान् लोकानवृणोद्यदिमान् लोकानवृणोत्तद्वृत्रस्य वृत्रत्वं (*sa imān lokānavṛṇodyadimān lokānavṛṇottadvṛtrasya vṛtratvaṃ*) He covered these worlds; because he covered these worlds, that is Vritra's being Vritra. तस्मादिं— द्रोऽभिभेत् (*tasmādiṃ— dro 'bhibhet*) Therefore Indra was afraid.
+
+<!-- P3500192 -->
+(Taittiriya Samhita 2-5-2-1)
+
+<!-- P3500193 -->
+In this anuvaka the account of Indra's slaying of Vritra is given. There is another story as the background of this narrative; although we have explained it earlier, it is necessary to explain briefly here another story as an introduction to the account that follows. In former times the creator Tvashta had a son named Vishvarupa. He was the priest of the gods. Yet since he was born of an Asura woman, he had a special fondness for the Asuras. Indra feared that this Vishvarupa, though priest to them, being partial to the Asuras, would watch for the moment and help the Asuras and plot so that the gods would have no kingdom at all. Therefore Indra killed him by another means. This very matter is told here by the sentence त्वष्टा हतपुत्रं वींद्रग्ं सोममाहरत् (*tvaṣṭā hataputraṃ vīndragṃ somamāharat*) (Tvashta, his son slain, brought soma without Indra). In anger that Indra had killed his son, Tvashta, when he performed a sacrifice, did not invite Indra to it but performed it leaving him out. He did not give him soma to drink either. Enraged by this, Indra came to his sacrifice, caused an obstacle to the sacrifice, and forcibly drank the soma juice prepared for the sacrifice. Seeing this, Tvashta thought that he must take fitting revenge on Indra, and pouring into the ahavaniya fire the soma that remained after Indra had drunk, he prayed to Agni with स्वाहेंद्र शत्रुर्वर्धस्व (*svāhendra śatrurvardhasva*) --"May there be a son who will conquer Indra and be Indra's own enemy"--and offered the remainder of the soma in the fire. While he offered thus, because the accent of the mantra went wrong, instead of a son who would conquer Indra, a son who is conquered by Indra came to be. This son is Vritra. This is the manner of his origin. If the accent goes wrong when mantras are recited at sacrifices, harm comes to the sacrificer, as--
+
+<!-- P3500194 -->
+दुष्टः शब्दः स्वरतो वर्णतो वा मिथ्याप्रयुक्तो न तमर्थमाह (*duṣṭaḥ śabdaḥ svarato varṇato vā mithyāprayukto na tamarthamāha*) A wrongly formed word, wrongly used in accent or in letter, does not express that meaning. स वाग्वज्रो यजमानं हिनस्ति यथेंद्रशत्रुः स्वरतोऽपराधात् (*sa vāgvajro yajamānaṃ hinasti yathendraśatruḥ svarato 'parādhāt*) Such a word becomes a thunderbolt and harms the sacrificer, as in the case of Indrashatru through an error of accent.
+
+<!-- P3500195 -->
+(Paniniya Siksha)
+
+<!-- P3500196 -->
+The great sage Panini has taken this very mantra as his example. Thus, through the change of accent in the mantra, instead of the son who would subdue Indra, whom Tvashta wanted, a son who would be slain by Indra was born. Even so, this Vritra went on growing by the offering made in the fire to the deities Agni and Soma. Every day he grew by the measure of a bow, and with a huge form he spread over all these worlds everywhere. Because he was of a nature to spread over all regions in this way, he came to be called Vritra. The word Vritra is formed from the root meaning to cover, to enclose, to pervade, and so suggests the meaningful name "he who pervades everything". Seeing Vritra's growth of this kind, Indra became afraid.
+
+<!-- P3500197 -->
+स प्रजापतिमुपाधावथ्फत्रुर्मेऽजनीति तस्मै वज्रग्ं सिक्त्वाऽप्रायच्छदेतेन जहीति तेनाभ्यायत (*sa prajāpatimupādhāvathphatrurme 'janīti tasmai vajragṃ siktvā 'prāyacchadetena jahīti tenābhyāyata*) He ran to Prajapati, saying, "An enemy has been born to me." Prajapati sharpened the thunderbolt and gave it to him, saying, "Kill him with this"; with it Indra went against Vritra.
+
+<!-- P3500198 -->
+(Taittiriya Samhita 2-5-2-9)
+
+<!-- P3500199 -->
+Then Indra went to Prajapati and prayed: "O Brahma, an enemy has been born to me. How is he to be killed?" Prajapati comforted Indra, telling him not to be afraid, made his thunderbolt sharp and gave it back, saying, "Kill your enemy with this weapon." Indra took it and came to Vritra.
+
+<!-- P3500200 -->
+तावब्रूतामग्नीषोमौ मा प्रहारावमंतः स्व इति मम वै युवग्ं स्थ इत्यब्रवीस्तामभ्येतमिति (*tāvabrūtāmagnīṣomau mā prahārāvamantaḥ sva iti mama vai yuvagṃ stha ityabravīstāmabhyetamiti*) Agni and Soma said, "Do not strike; we are within him." "You are mine," said Indra; "come to me." तौ भागधेयमैच्छेतां ताभ्यामेतमग्नीषोमीयमेकापशकपालं पूर्णमासे प्रायच्छत् (*tau bhāgadheyamaicchetāṃ tābhyāmetamagnīṣomīyamekāpaśakapālaṃ pūrṇamāse prāyacchat*) The two wished a share; to them he gave this Agni-Soma offering on an eleven-potsherd cake at the full moon. तावब्रूतामभि संदष्टौ वै स्वो न शक्नुव ऐतुमिति (*tāvabrūtāmabhi sandaṣṭau vai svo na śaknuva aitumiti*) The two said, "We are held fast between his teeth; we cannot come." स इंद्र आत्मनः शीतरूरावजनयत्तच्छीतरूरयोर्जन्म य एवग्ं शीतरूरयोर्जन्म वेद (*sa indra ātmanaḥ śītarūrāvajanayattacchītarūrayorjanma ya evagṃ śītarūrayorjanma veda*) Indra produced from himself chill and fever; this is the origin of chill and fever; whoever knows thus the origin of chill and fever, नैनग्ं शीतरूरौ हतस्ताभ्यामेनमभ्यनयत्तस्माज्जंजभ्यमानादग्नीषोमौ निरक्रामतां (*nainagṃ śītarūrau hatastābhyāmenamabhyanayattasmājjañjabhyamānādagnīṣomau nirakrāmatāṃ*) chill and fever do not strike him. With them he approached Vritra, and from him as he gaped, Agni and Soma came out.
+
+<!-- P3500201 -->
+(Taittiriya Samhita 2-5-2-10)
+
+<!-- P3500202 -->
+Then, when Indra was ready to strike Vritra with his weapon, Agni and Soma held Indra back, saying, "Do not strike"--"O Indra, do not strike Vritra now. We, the deities Agni and Soma, are dwelling in the mouth of this Vritra." Indra said, "O Agni and Soma, you are indeed ours. Therefore leave Vritra's body and come to me; afterwards I shall kill Vritra." Hearing that, the deities Agni and Soma said, "O Indra, if we are to do as you say, what favour will you do us? If you arrange a share for us too in the sacrifice, we shall do as you say." Indra agreed to this, and for them in the full-moon sacrifice he appointed the share of the offering, the cake offering called the eleven-potsherd. Then, although Agni and Soma had thus obtained the boon they wished, they said to Indra, "O Indra, we cannot now come out of Vritra's mouth. We are caught between Vritra's teeth and gripped hard. Unless he opens his mouth we cannot come out." Then Indra thought of a means for this. From his own body he created chill-fever and the great heat that arises from it. This was the first time that chill-fever afflicted people in the world. The man who knows this manner of origin of chill-fever is not troubled by this chill-fever. Then Indra took the chill-fevers he had created, led them to the demon Vritra, and made them enter his body. Then Vritra, shaking with cold, worn by the heat of the fever and exhausted, opened his mouth wide to draw breath. At once the deities Agni and Soma came out of his mouth.
+
+<!-- P3500203 -->
+प्राणापानौ वा एनं तदजहितां प्राणो वै दक्षोऽपानः क्रतुस्तस्माज्जंजभ्यमानो ब्रूयान्मयि दक्षक्रतू इति प्राणापानावेवात्मन्धत्ते सर्वमायुरेति (*prāṇāpānau vā enaṃ tadajahitāṃ prāṇo vai dakṣo 'pānaḥ kratustasmājjañjabhyamāno brūyānmayi dakṣakratū iti prāṇāpānāvevātmandhatte sarvamāyureti*) Then the in-breath and out-breath left him. The in-breath is daksha, the out-breath is kratu; therefore one who is gaping should say "In me, dakshakratu"; he thus places the in-breath and out-breath in himself and reaches the full span of life.
+
+<!-- P3500204 -->
+After that the winds called prana and apana left that Vritra, that is, went out of his body. The word prana has the meaning daksha and the word apana the meaning kratu. Daksha means skill in the doing of work, intelligence; kratu means bodily strength for work, capacity. These two left that Vritra who had his mouth open. Therefore, while performing a sacrificial rite, if one makes a bodily movement or yawns and opens the mouth, then one must utter the mantra मयि दक्षक्रतू (*mayi dakṣakratū*) (in me, skill and strength). If one does so, prana and apana do not leave the sacrificer but stay firm, and long life results.
+
+<!-- P3500205 -->
+स देवता वृत्रान्निर्हूये वार्त्रघ्नग्ं हविः पूर्णमासे निरवपद् (*sa devatā vṛtrānnirhūye vārtraghnagṃ haviḥ pūrṇamāse niravapad*) Having called the deities out from Vritra, he offered at the full moon the Vritra-slaying oblation. घ्नंति वा एनं पूर्णमास अमावास्यायां स्याययंति तस्माद्वार्त्रघ्नी पूर्णमासेऽनूच्येते वृधन्वती अमावास्यायां (*ghnanti vā enaṃ pūrṇamāsa amāvāsyāyāṃ syāyayanti tasmādvārtraghnī pūrṇamāse 'nūcyete vṛdhanvatī amāvāsyāyāṃ*) They strike him at the full moon and make him swell at the new moon; therefore the Vritra-slaying verses are recited at the full moon, and the verses containing the word "grow" at the new moon.
+
+<!-- P3500206 -->
+Then Indra called out all the deities, Agni-Soma and the rest, who were in the mouth of the demon Vritra, and on the day of the full moon prepared the offering, in the form of the oblation of ghee portions, that was the means of Vritra's destruction. In worldly experience too it is known to everyone that the enemy called darkness, which covers everything everywhere, is destroyed by the shining moonlight of the full moon. But on the day of the new moon there is no light, and then the enemy darkness (Vritra) spreads everywhere and grows. Therefore, for the slaying of Vritra, on the day of the full moon, before the offerings called the Agni-Soma ghee portions,
+
+<!-- P3500207 -->
+अग्निर्वृत्राणि जंघनद्द्रविणस्युर्विपन्यया (*agnirvṛtrāṇi jaṅghanaddraviṇasyurvipanyayā*) Agni, desiring wealth, has struck down the Vritras with praise; समिद्धः शुक्र आहुतः (*samiddhaḥ śukra āhutaḥ*) kindled, bright, offered to.
+
+<!-- P3500208 -->
+(Rigveda Samhita 6-16-34)
+
+<!-- P3500209 -->
+त्वं सोमासि सत्पतिस्त्वं राजोत वृत्रहा (*tvaṃ somāsi satpatistvaṃ rājota vṛtrahā*) You, Soma, are lord of the good; you are king and slayer of Vritra; त्वं भद्रो असि क्रतुः (*tvaṃ bhadro asi kratuḥ*) you are the auspicious power.
+
+<!-- P3500210 -->
+(Rigveda Samhita 1-91-5)
+
+<!-- P3500211 -->
+These verses are to be recited as the introductory verses (puronuvakya). Since both these verses contain words that indicate the slaying of Vritra, these verses are called the Vartraghni verses. For the slaying of Vritra took place on the day of the full moon. Therefore on that day it is fitting to recite the verses concerning the slaying of Vritra and make the offering. On the day of the new moon darkness has grown; that is, Vritra, who pervades everything with his power, attains growth. Therefore on that day the verses containing words formed from the root meaning to grow, vridh, which denotes growth--
+
+<!-- P3500212 -->
+आग्निः प्रत्नेन मन्मना शुंभमानस्तन्वं (*āgniḥ pratnena manmanā śumbhamānastanvaṃ*) Agni, with ancient thought, adorning his own body, 1 स्वां (*svāṃ*) **NOTE** कविर्विप्रेण वावृधे (*kavirvipreṇa vāvṛdhe*) the seer has grown through the inspired priest.
+
+<!-- P3500213 -->
+(Rigveda Samhita 8-44-12)
+
+<!-- P3500214 -->
+सोम गीर्भिष्ट्वा वयं वर्धयानो वचोविदः (*soma gīrbhiṣṭvā vayaṃ vardhayāno vacovidaḥ*) O Soma, we who know the words make you grow with songs; सुमृळीको न आ विश (*sumṛḷīko na ā viśa*) be gracious and enter into us.
+
+<!-- P3500215 -->
+(Rigveda Samhita 1-91-11)
+
+<!-- P3500216 -->
+These verses are to be recited. These verses, which contain words indicating growth, are called the Vridhanvati verses. They are to be recited on the day of the new moon, when darkness has grown.
+
+<!-- P3500217 -->
+शश्वस्थाप्य वार्त्रघ्नग्ं हविर्वज्रमादाय पुनरभ्यायत (*śaśvasthāpya vārtraghnagṃ havirvajramādāya punarabhyāyata*) Having set up the Vritra-slaying oblation and taking the thunderbolt, he again went against him. ते अब्रूतां द्यावा पृथिवी मा प्रहारावयोर्वै श्रित इति (*te abrūtāṃ dyāvā pṛthivī mā prahārāvayorvai śrita iti*) Heaven and Earth said, "Do not strike; he rests upon us two." ते अब्रूतां वरं वृणावहै नक्षत्रविहं (*te abrūtāṃ varaṃ vṛṇāvahai nakṣatravihaṃ*) The two said, "Let us choose a boon: the nakshatra-vihan (that I may be)"
+
+<!-- P3500218 -->
+ताहमसानीत्यसावब्रवीच्चित्रविहिताहमितीयं तस्मान्नक्षत्रविहितासौ चित्रविहितेयं (*tāhamasānītyasāvabravīccitravihitāhamitīyaṃ tasmānnakṣatravihitāsau citravihiteyaṃ*) "May I be that," said the one (the sky); "I am adorned with variegated lights," said this one (the earth); therefore the sky is adorned with stars and the earth is variegated. य एवं द्यावापृथिव्योर्वरं वेदैनं वरो गच्छति स आभ्यामेव प्रसूत इंद्रो वृत्रमहन् (*ya evaṃ dyāvāpṛthivyorvaraṃ vedainaṃ varo gacchati sa ābhyāmeva prasūta indro vṛtramahan*) Whoever thus knows the boon of Heaven and Earth, the boon comes to him; Indra, impelled by these two, slew Vritra.
+
+**Progress note:** Done through PDF page 33
