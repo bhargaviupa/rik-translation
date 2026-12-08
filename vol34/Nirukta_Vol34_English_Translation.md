@@ -8776,4 +8776,236 @@ The meaning is that the gods are in one half and the asuras in the other half.
 <!-- P3402849 -->
 ऋक्षाः स्तृभिरिति नक्षत्राणाम् (*ṛkṣāḥ stṛbhiriti nakṣatrāṇām*) (rkshah and stRbhih are of the stars); नक्षत्राणि नक्षतेर्गति- कर्मणः (*nakṣatrāṇi nakṣatergati- karmaṇaḥ*) (nakshatras are from the root naksh, which is a verb of motion); नेमानि क्षत्राणीति च ब्राह्मणम् (*nemāni kṣatrāṇīti ca brāhmaṇam*) (and the Brahmana says, these are the kshatras). ऋक्षा उदीर्णानीव ख्यायन्ते (*ṛkṣā udīrṇānīva khyāyante*) (the rkshas appear as if risen up); स्तृभिस्तीर्णानीव ख्यायन्ते (*stṛbhistīrṇānīva khyāyante*) (the strbhis appear as if strewn). "अमी य ऋक्षा निहितास उच्चा (*amī ya ṛkṣā nihitāsa uccā*)" (those stars that are placed on high); "पश्यन्तो द्यामिव स्तृभिः (*paśyanto dyāmiva stṛbhiḥ*)" (seeing the sky, as it were, by the stars). इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) (these are the two Vedic passages as well) (6).
 
-**Progress note:** Done through PDF page 508
+<!-- done W0105 (PDF pp. 508-515) -->
+<!-- P3402850 -->
+ऋक्षाः (*ṛkṣāḥ*) and स्तृभिः (*stṛbhiḥ*) are two names of the stars. The word nakshatra is not a synonym of these. To the root naksh, in the sense of motion, the affix atran comes, and the word nakshatra is formed; the meaning is that which is always moving. Imani = these; nakshatrani is not wealth (dhana). The Brahmana says that through contact with the rays of the sun they shine like gold. ऋक्षाः (*ṛkṣāḥ*) = they appear as if pushed upward by someone. स्तृभिः (*stṛbhiḥ*) = they appear as if spread across the sky.
+
+<!-- P3402851 -->
+Example for ऋक्षाः (*ṛkṣāḥ*):
+
+<!-- P3402852 -->
+अमी य ऋक्षा निहितास उच्चा नक्तं ददृशे कुहचिदद्दिवेयः (*amī ya ṛkṣā nihitāsa uccā naktaṃ dadṛśe kuhacidaddiveyaḥ*) (these stars that are placed on high, seen by night, where do they go by day?) अदब्धानि वरुणस्य व्रतानि विचाकशच्चंद्रमा नक्तमेति (*adabdhāni varuṇasya vratāni vicākaśaccandramā naktameti*) (the laws of Varuna are unbroken; the moon goes shining by night).
+
+<!-- P3402853 -->
+(Rigveda Samhita 1-2-14-5)
+
+<!-- P3402854 -->
+Example for स्तृभिः (*stṛbhiḥ*): ऋतावानं विचेतसं पश्यंतो द्यामिव स्तृभिः (*ṛtāvānaṃ vicetasaṃ paśyanto dyāmiva stṛbhiḥ*) (seeing him who is true and wise, as one sees the sky by its stars) विश्वेषामाध्वराणां हस्कर्तारं दमे दमे (*viśveṣāmādhvarāṇāṃ haskartāraṃ dame dame*) (the doer of all sacrifices, in house after house) (Rigveda Samhita 3-5-6-3)
+
+<!-- P3402855 -->
+वम्रीभिरुपजिह्विका इति सीमिकानाम् (*vamrībhirupajihvikā iti sīmikānām*) (vamribhih and upajihvika are of the ants). वम्र्यो वम- नात् (*vamryo vama- nāt*) (the vamris are so called from vomiting). सीमिका स्यमनात् (*sīmikā syamanāt*) (the simika from moving). उपजिह्विका उपजिघ्र्यः (*upajihvikā upajighryaḥ*) (the upajihvikas are the smellers). "यदत्त्युपजिह्विका यद्वम्रो अतिसर्पति (*yadattyupajihvikā yadvamro atisarpati*)" (what the upajihvika eats, what the vamra creeps over). इत्यपि निगमो भवति (*ityapi nigamo bhavati*) (this too is a Vedic passage) (7).
+
+<!-- P3402856 -->
+वम्रीभिः (*vamrībhiḥ*) and उपजिह्विका (*upajihvikā*) are two names of the ant. वम्रीभिः (*vamrībhiḥ*) is a word in the instrumental case; the case ending is not meant. वमनात् (*vamanāt*) = from spitting out water it has become वम्री (*vamrī*). The earth becomes wet with that water. स्यमनात् (*syamanāt*) = because it always moves, they are called सीमिका (*sīmikā*). उपजिघ्र्यः (*upajighryaḥ*) = because the sense of smell is keen, and they know by smelling, it has become "उपजिह्विका (*upajihvikā*)". Example:
+
+<!-- P3402857 -->
+यदत्त्युप जिह्विका यद्वम्रो अतिसर्पति (*yadattyupa jihvikā yadvamro atisarpati*) (what the upajihvika eats, what the vamra creeps over) सर्वं तदस्तु ते घृतं (*sarvaṃ tadastu te ghṛtaṃ*) (let all that be ghee for you) (Rigveda Samhita 6-7-12-6)
+
+<!-- P3402858 -->
+Separator line. 32 **NOTE** ऊर्दरं कृदरमित्यावपनस्य (*ūrdaraṃ kṛdaramityāvapanasya*) (urdara and krdara are of the granary). ऊर्दरमुद्दीर्णं भवन्ति ऊर्जे दीर्णं वा (*ūrdaramuddīrṇaṃ bhavanti ūrje dīrṇaṃ vā*) (urdara is what is opened upward, or what is opened for food). "तमूर्दरं न पृणता यवेन (*tamūrdaraṃ na pṛṇatā yavena*)" (fill him like a granary with barley). इत्यपि निगमो भवति (*ityapi nigamo bhavati*) (this too is a Vedic passage). तमूर्दरमिव पूरयति यवेन (*tamūrdaramiva pūrayati yavena*) (he fills him like a granary with barley). कृदरं कृतदरं भवति (*kṛdaraṃ kṛtadaraṃ bhavati*) (krdara is what has been given an opening). "समिद्धो अञ्जन् (*samiddho añjan*) कृदरं सतीनाम् (*kṛdaraṃ satīnām*)" (kindled, anointing, the granary of the good). इत्यपि निगमो भवति (*ityapi nigamo bhavati*) (this too is a Vedic passage) (9) (20).
+
+<!-- P3402859 -->
+ऊर्दरं (*ūrdaraṃ*) and कृदरं (*kṛdaraṃ*) are two names of the granary. आवपन (*āvapana*) = where things are stored. उद्दीर्णं (*uddīrṇaṃ*) = उत् (*ut*) = what has been filled in, दीर्णं (*dīrṇaṃ*) = is taken out upward (भवति (*bhavati*)). ऊर्जे (*ūrje*) = for food, दीर्णं (*dīrṇaṃ*) = a hole is bored and it is taken out. Example: तं (*taṃ*) = that Indra, यवेन (*yavena*) = with barley, उर्दरमिव (*urdaramiva*) = like a granary (fill him, that is, satisfy him, with soma). कृदरं (*kṛdaraṃ*) = कृत (*kṛta*) = made, दरं (*daraṃ*) = having an opening. The meaning is that it is provided with a small door for taking out the stored barley and the like.
+
+<!-- P3402860 -->
+Example in which the word ऊर्दरं (*ūrdaraṃ*) occurs:
+
+<!-- P3402861 -->
+अध्वर्यवो यो दिव्यस्य वस्वो यः पार्थिवस्य क्षम्यस्य राजा (*adhvaryavo yo divyasya vasvo yaḥ pārthivasya kṣamyasya rājā*) (O priests, who is king of the heavenly wealth, of the earthly, of what belongs to the ground) तमूर्दरं न पृणता यवेनेन्द्रं सोमेभिस्तदपो वो अस्तु (*tamūrdaraṃ na pṛṇatā yavenendraṃ somebhistadapo vo astu*) (fill him, Indra, like a granary with barley, with soma; let that work be yours).
+
+<!-- P3402862 -->
+(Rigveda Samhita 2-6-14-5)
+
+<!-- P3402863 -->
+Example from a verse in which the word कृदर (*kṛdara*) occurs:
+
+<!-- P3402864 -->
+समिद्धो अञ्जन्कृदरं मतीनां घृतमग्ने मधुमत्पिन्वमानः (*samiddho añjankṛdaraṃ matīnāṃ ghṛtamagne madhumatpinvamānaḥ*) (kindled, anointing the granary of thoughts, O Agni, making the sweet ghee swell) वाजेन्वाजिनं जातवेदो देवानां वक्षि प्रियमा सदस्थम् (*vājenvājinaṃ jātavedo devānāṃ vakṣi priyamā sadastham*) (O Jatavedas, with strength carry the strong one to the dear seat of the gods).
+
+<!-- P3402865 -->
+(Yajurveda Vajasaneyi Samhita 29-1)
+
+<!-- P3402866 -->
+इति विंशः खंडः (*iti viṃśaḥ khaṇḍaḥ*) (thus the twentieth section).
+
+<!-- P3402867 -->
+Here the twentieth section comes to its end. एकविंशः खंडः (*ekaviṃśaḥ khaṇḍaḥ*) (the twenty-first section).
+
+<!-- P3402868 -->
+The twenty-first section.
+
+<!-- P3402869 -->
+रम्भः पिनाकमिति दण्डस्य (*rambhaḥ pinākamiti daṇḍasya*) (rambha and pinaka are of the staff). रम्भ आरभन्त एनम् (*rambha ārabhanta enam*) (rambha: they lay hold of it). आ त्वा रम्भं न जिव्रयो ररम्भेत्यपि निगमो भवति (*ā tvā rambhaṃ na jivrayo rarambhetyapi nigamo bhavati*) (the aged laid hold of you as of a staff: this too is a Vedic passage). आरभामहे त्वा जीर्णा इव दण्डं (*ārabhāmahe tvā jīrṇā iva daṇḍaṃ*) (we lay hold of you as the aged lay hold of a staff). पिनाकं प्रति पिनष्ट्येनेन (*pinākaṃ prati pinaṣṭyenena*) (with this one crushes against it, hence the pinaka). कृत्तिवासाः पिनाकहस्तोऽवततधन्वेत्यपि निगमो भवति (*kṛttivāsāḥ pinākahasto 'vatatadhanvetyapi nigamo bhavati*) (clad in hide, pinaka in hand, with strung bow: this too is a Vedic passage). मेना ग्ना इति स्त्रीणां (*menā gnā iti strīṇāṃ*) (mena and gna are of women). स्त्रिय स्त्यायतेरपत्रपणकर्मणो (*striya styāyaterapatrapaṇakarmaṇo*) (stri, women, from the root styai, which has the sense of shrinking in shame). मेना मानयन्त्येना (*menā mānayantyenā*) (the menas, because they honour). ग्ना गच्छन्त्येनाः (*gnā gacchantyenāḥ*) (the gnas, because they are approached). अमेनांश्चिज्जनिवतश्च कर्थ (*amenāṃścijjanivataśca kartha*) (you made even the unwomanly ones into those with wives). ग्नास्त्वा कृन्त्नपसोऽतन्वतेत्यपि निगमौ भवतः (*gnāstvā kṛntnapaso 'tanvatetyapi nigamau bhavataḥ*) (the women spread you out whole by austerity: these two also are Vedic passages). शेपो वैतस इति पुंस्प्रजननस्य (*śepo vaitasa iti puṃsprajananasya*) (shepa and vaitasa are of the male organ of generation). शेपः शपतेः स्पृशतिकर्मणो वैतसो वितस्तं भवति (*śepaḥ śapateḥ spṛśatikarmaṇo vaitaso vitastaṃ bhavati*) (shepa is from the root shap, which has the sense of touching; vaitasa is what is stretched out). यस्यामुशन्तः प्रहराम शेपम् (*yasyāmuśantaḥ praharāma śepam*) (in whom, desiring, we thrust the organ). त्रिः स्म माह्नः श्नथयो वैतसेनेत्यपि निगमौ भवतः (*triḥ sma māhnaḥ śnathayo vaitasenetyapi nigamau bhavataḥ*) (thrice you pierced me with the vaitasa: these two also are Vedic passages). अयैनेत्युपदेशस्य (*ayainetyupadeśasya*) (aya and ena are of instruction). अया ते अग्ने समिधा विधेमेति स्त्रियाः (*ayā te agne samidhā vidhemeti striyāḥ*) (with this fuel, O Agni, may we serve you: of the feminine). एना वो अग्निमिति नपुंसकस्य (*enā vo agnimiti napuṃsakasya*) (you, with this, Agni: of the neuter). एना पत्या तन्वंगं संसृजस्वेति पुंसः (*enā patyā tanvaṅgaṃ saṃsṛjasveti puṃsaḥ*) (join your body with this husband: of the masculine). सिषक्ति सचत इति सेवमानस्य (*siṣakti sacata iti sevamānasya*) (sishakti and sachate are of the one who serves). स नः सिषक्तु यस्तुरः (*sa naḥ siṣaktu yasturaḥ*) (may he who is swift attend us). सनः सेवतां यस्तुरः (*sanaḥ sevatāṃ yasturaḥ*) (may he, the swift one, serve us). सचस्वा नः स्वस्तये (*sacasvā naḥ svastaye*) (attend us for well-being). सेवस्व नः स्वस्तये (*sevasva naḥ svastaye*) (serve us for well-being). स्वस्तीत्यविनाशिनामास्तिरभि (*svastītyavināśināmāstirabhi*) (svasti is a name of the imperishable; asti is) पूजितः सु अस्तीति (*pūjitaḥ su astīti*) (honoured; su asti, so it is). भ्यसते रेजत इति भयवेपनयोः (*bhyasate rejata iti bhayavepanayoḥ*) (bhyasate and rejate are of fear and trembling). यस्य शुष्माद्रोदसी अभ्यसेतां (*yasya śuṣmādrodasī abhyasetāṃ*) (from whose strength heaven and earth trembled). रेजते अग्ने पृथिवी मखेभ्य इत्यपि निगमौ भवतः (*rejate agne pṛthivī makhebhya ityapi nigamau bhavataḥ*) (the earth trembles, O Agni, at the sacrifices: these two also are Vedic passages). द्यावापृथिवीनामधेयान्युत्तराणि चतुर्विंशतिस्तयोरेषा भवति (*dyāvāpṛthivīnāmadheyānyuttarāṇi caturviṃśatistayoreṣā bhavati*) (the further names of heaven and earth are twenty-four; of these two this verse is) (21).
+
+<!-- P3402870 -->
+रम्भः पिनाकमिति दण्डस्य (*rambhaḥ pinākamiti daṇḍasya*) (rambha and pinaka are of the staff). रम्भ (*rambha*), आरभन्त एनम् (*ārabhanta enam*) (rambha: they lay hold of it). "आ त्वारम्भं न जिव्रयो ररम्भ (*ā tvārambhaṃ na jivrayo rarambha*)" (the aged laid hold of you as of a staff) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) (this too is a Vedic passage). आरभामहे त्वा जीर्णा इव दण्डं (*ārabhāmahe tvā jīrṇā iva daṇḍaṃ*) (we lay hold of you as the aged lay hold of a staff). पिनाकं प्रतिपिन–ष्ट्येनेन (*pinākaṃ pratipina–ṣṭyenena*) (with this one crushes against it, hence the pinaka). "अवतत धन्वा पिनाकहस्तः कृत्तिवासाः (*avatata dhanvā pinākahastaḥ kṛttivāsāḥ*)" (with strung bow, pinaka in hand, clad in hide). इत्यपि निगमो भवति (*ityapi nigamo bhavati*) (this too is a Vedic passage) (1).
+
+<!-- P3402871 -->
+रंभः (*rambhaḥ*) and पिनाकं (*pinākaṃ*) are two names of a stick. आरंभंत एनं (*ārambhanta enaṃ*) = the meaning of the word rambha is that people resort to it so as not to slip. Example: O Indra, we who are aged resort to you as to a staff. एनेन (*enena*) = with this; प्रतिपिनष्टि (*pratipinaṣṭi*) = they strike. Therefore the staff is denoted by the word pinaka. पिनाकहस्तः (*pinākahastaḥ*) = one who has a staff in his hand.
+
+<!-- P3402872 -->
+Example for the word रंभॆ (*rambhè*):
+
+<!-- P3402873 -->
+आ त्वा रम्भं न जिव्रियो ररम्भा शवसस्पते (*ā tvā rambhaṃ na jivriyo rarambhā śavasaspate*) (the aged laid hold of you as of a staff, O lord of strength) उश्मसि त्वा सदस्थ आ (*uśmasi tvā sadastha ā*) (we desire you in the assembly).
+
+<!-- P3402874 -->
+(Rigveda Samhita 6-3-45-5)
+
+<!-- P3402875 -->
+Example for the word पिनाक (*pināka*):
+
+<!-- P3402876 -->
+एष ते रुद्र भागस्तं जुषस्व तेनावसेन परो मूजवतोऽतीहि (*eṣa te rudra bhāgastaṃ juṣasva tenāvasena paro mūjavato 'tīhi*) (this is your share, O Rudra; enjoy it; with that provision go beyond the Mujavat mountain) अवततधन्वा पिनाकहस्तः कृत्तिवासाः (*avatatadhanvā pinākahastaḥ kṛttivāsāḥ*) (with strung bow, pinaka in hand, clad in hide).
+
+<!-- P3402877 -->
+(Krishna Yajurveda Samhita)
+
+<!-- P3402878 -->
+मेना ग्ना इति स्त्रीणाम् (*menā gnā iti strīṇām*) (mena and gna are of women). स्त्रियः स्त्यायतेरपत्र पण कर्मणः (*striyaḥ styāyaterapatra paṇa karmaṇaḥ*) (stri, women, from the root styai, which has the sense of shrinking in shame). मेना मानयन्त्येनाः (*menā mānayantyenāḥ*) (the menas, because they honour). ग्ना गच्छन्त्येनाः (*gnā gacchantyenāḥ*) (the gnas, because they are approached). "अमेनां–श्चिज्जनिवतश्चकर्थ (*amenāṃ–ścijjanivataścakartha*)" (you made even the unwomanly ones into those with wives). ग्नास्त्वाकृन्त्नपसोतन्वत इत्यपि निगमौ भवतः (*gnāstvākṛntnapasotanvata ityapi nigamau bhavataḥ*) (the women spread you out whole by austerity: these two also are Vedic passages) (2).
+
+<!-- P3402879 -->
+मेनाः (*menāḥ*) and ग्नाः (*gnāḥ*) are names of women. अपत्रपणकर्मणः (*apatrapaṇakarmaṇaḥ*) = of the sense of shame; स्त्यायतेः (*styāyateḥ*) = from the root स्त्रै (*strai*) the word stri is formed. The meaning is those who feel shy before men even when they are self-willed. मेनाः (*menāḥ*) = those who are especially honoured in auspicious rites. ग्नाः (*gnāḥ*) = those who are approached in the duty of union.
+
+<!-- P3402880 -->
+Example for the word मेना (*menā*):
+
+<!-- P3402881 -->
+आ प्र द्रव हरिवो मा विवेनः पिशज्ञराते अभि नः सचस्व (*ā pra drava harivo mā vivenaḥ piśajñarāte abhi naḥ sacasva*) (run hither, O lord of bay horses, do not be unwilling; O giver of tawny gifts, attend us) नहि त्वदिंद्र वस्यो अन्यदस्त्यमे नांष्ठिज्ञनिवतश्चकर्थ (*nahi tvadindra vasyo anyadastyame nāṃṣṭhijñanivataścakartha*) (for there is nothing better than you, O Indra; you made even the unwomanly ones into those with wives).
+
+<!-- P3402882 -->
+(Rigveda Samhita 4-1-29-2)
+
+<!-- P3402883 -->
+शेपो वैतस इति पुंस्प्रजननस्य (*śepo vaitasa iti puṃsprajananasya*) (shepa and vaitasa are of the male organ of generation). शेपः शपतेः स्पृशति– कर्मणः (*śepaḥ śapateḥ spṛśati– karmaṇaḥ*) (shepa is from the root shap, which has the sense of touching). वैतसो वितस्तं भवति (*vaitaso vitastaṃ bhavati*) (vaitasa is what is stretched out). "यस्यामुशन्तः प्रहराम शेपम् (*yasyāmuśantaḥ praharāma śepam*)" (in whom, desiring, we thrust the organ); "त्रिः स्म माह्नः (*triḥ sma māhnaḥ*) श्नथयो वैतसेन (*śnathayo vaitasena*)" (thrice you pierced me with the vaitasa). इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) (these two also are Vedic passages) (3).
+
+<!-- P3402884 -->
+शेपः (*śepaḥ*) and वैतसः (*vaitasaḥ*) are two names of the male organ. शेपः (*śepaḥ*) = this form is made from the root शप (*śapa*), which gives the sense of touching. By it a woman is touched. वैतसः (*vaitasaḥ*) = what is very much reduced before the remembrance of women.
+
+<!-- P3402885 -->
+Example for the word शेप (*śepa*):
+
+<!-- P3402886 -->
+तां पूषञ्छिवतमा मेरयस्व यस्यां बीजं मनुष्या वपंति (*tāṃ pūṣañchivatamā merayasva yasyāṃ bījaṃ manuṣyā vapanti*) (O Pushan, rouse that most auspicious woman in whom men sow seed) या न ऊरू उशती विश्रयाते यस्यामुशन्तः प्रहराम शेपम् (*yā na ūrū uśatī viśrayāte yasyāmuśantaḥ praharāma śepam*) (who, desiring, spreads her thighs for us, in whom, desiring, we thrust the organ).
+
+<!-- P3402887 -->
+(Rigveda Samhita 8-3-27-2)
+
+<!-- P3402888 -->
+Example for the word वैतस (*vaitasa*):
+
+<!-- P3402889 -->
+त्रिः स्म मान्हः श्नथयो वैतसेनोत स्म मेऽव्यत्स्यै पृणासि (*triḥ sma mānhaḥ śnathayo vaitasenota sma me 'vyatsyai pṛṇāsi*) (thrice a day you pierced me with the vaitasa, and you fill me also) पुरूरवोऽनु ते केतमायं राजा मे वीर तन्वं स्दाशीः (*purūravo 'nu te ketamāyaṃ rājā me vīra tanvaṃ sdāśīḥ*) (O Pururavas, I have come after your intention; O hero, you, my king, gave me your body).
+
+<!-- P3402890 -->
+(Rigveda Samhita 8-5-1-5)
+
+<!-- P3402891 -->
+अय्यैनेत्युपदेशस्य (*ayyainetyupadeśasya*) (aya and ena are of instruction). "अया ते अग्ने समिधा विधेम (*ayā te agne samidhā vidhema*)" इति स्त्रियाः (*iti striyāḥ*) (with this fuel, O Agni, may we serve you: of the feminine); "एना वो अग्निम् (*enā vo agnim*)" इति नपुंसकस्य (*iti napuṃsakasya*) (you, with this, Agni: of the neuter); "एनापत्या तन्वंगसंसृजस्व (*enāpatyā tanvaṅgasaṃsṛjasva*)" इति पुंसः (*iti puṃsaḥ*) (join your body with this husband: of the masculine) (4).
+
+<!-- P3402892 -->
+अया (*ayā*) and एना (*enā*) are two names of instruction. To show that these do not differ in the three genders, he gives examples for all three genders.
+
+<!-- P3402893 -->
+Example for the feminine gender:
+
+<!-- P3402894 -->
+अया ते अग्ने समिधा विधेम प्रति स्तोमं शस्यमानं गृभाय (*ayā te agne samidhā vidhema prati stomaṃ śasyamānaṃ gṛbhāya*) (with this fuel, O Agni, may we serve you; accept the praise that is recited) दहाशसो रक्षसः पाह्यस्मान् द्रुहो निदो मित्रमहो अवद्यात् (*dahāśaso rakṣasaḥ pāhyasmān druho nido mitramaho avadyāt*) (protect us from the burning demons, from the hater, the reviler, from blame, O friend of great might).
+
+<!-- P3402895 -->
+(Rigveda Samhita 3-4-35-5)
+
+<!-- P3402896 -->
+Example for the neuter gender:
+
+<!-- P3402897 -->
+एना वो अग्निं नमसोर्जो नपातमाहुवे (*enā vo agniṃ namasorjo napātamāhuve*) (with this homage I call for you Agni, the son of strength) प्रियं चेतिष्ठमरतिं स्वध्वरं विश्वस्य दूतममृतम् (*priyaṃ cetiṣṭhamaratiṃ svadhvaraṃ viśvasya dūtamamṛtam*) (the dear, the most attentive, the ruler, the good sacrificer, the immortal messenger of all).
+
+<!-- P3402898 -->
+(Rigveda Samhita 5-3-31-1) **NOTE**
+
+<!-- P3402899 -->
+सिषक्तु सचत इति सेवमानस्य (*siṣaktu sacata iti sevamānasya*) (sishaktu and sachate are of the one who serves). 'स नः सिषक्तु यस्तुरः (*sa naḥ siṣaktu yasturaḥ*)' सेवतां यस्तुरः (*sevatāṃ yasturaḥ*) (may he, the swift one, serve us). 'सचस्वा नः स्वस्तये (*sacasvā naḥ svastaye*). सेवस्व नः स्वस्तये (*sevasva naḥ svastaye*) (serve us for well-being). स्वस्तीत्यविनाशिनाम (*svastītyavināśināma*) (svasti is a name of the imperishable). अस्तिरभिपूजितः सु अस्तीति (*astirabhipūjitaḥ su astīti*) (asti is honoured; su asti, so it is) (5).
+
+<!-- P3402900 -->
+सिषक्तु (*siṣaktu*) and सचते (*sacate*) are two names of the one who serves. Here only the meaning of the root is to be intended.
+
+<!-- P3402901 -->
+यो रेवान्यो अमीवहा वसुवित्पुष्टिवर्धनः (*yo revānyo amīvahā vasuvitpuṣṭivardhanaḥ*) (who is wealthy, who destroys disease, who finds riches, who increases prosperity) सनः सिषक्तु यस्तुवरः (*sanaḥ siṣaktu yastuvaraḥ*) (may he, the swift one, attend us).
+
+<!-- P3402902 -->
+(Rigveda Samhita 1-1-34-2)
+
+<!-- P3402903 -->
+यः (*yaḥ*) = who, रेवान् (*revān*) = the one with wealth, यः (*yaḥ*) = who, अमीवहा (*amīvahā*) = the destroyer of disease, तानु (*tānu*) = सः (*saḥ*), he. नः (*naḥ*) = us; सिषक्तु (*siṣaktu*) (सेवतां (*sevatāṃ*)) = may he serve. नः (*naḥ*) = us, स्वस्तये (*svastaye*) = for happiness, सचस्व (*sacasva*) (सेवस्व (*sevasva*)) = serve well. स्वस्ति इति (*svasti iti*) = svasti is अविनाशिनाम (*avināśināma*) = the name of a word without destruction. Some say it is a name of the atmosphere. अस्ति (*asti*) joined with the prefix su tells the meaning "honoured". This is an example for the word सिषक्तु (*siṣaktu*).
+
+<!-- P3402904 -->
+Example for the word सचते (*sacate*):
+
+<!-- P3402905 -->
+सनः पितेव सूनवेऽग्ने सूपायनो भव (*sanaḥ piteva sūnave 'gne sūpāyano bhava*) (like a father to a son, O Agni, be easy of access to us) सचस्वा नः स्वस्तये (*sacasvā naḥ svastaye*) (attend us for well-being).
+
+<!-- P3402906 -->
+(Rigveda Samhita 1-1-1-9)
+
+<!-- P3402907 -->
+भ्यसते रेजत इति भयुवेपनयोः (*bhyasate rejata iti bhayuvepanayoḥ*) (bhyasate and rejate are of fear and trembling). "यस्य शुष्माद्रोदसी अभ्यसेताम् (*yasya śuṣmādrodasī abhyasetām*)" (from whose strength heaven and earth trembled); "रेजते अग्ने पृथिवी मखेभ्यः (*rejate agne pṛthivī makhebhyaḥ*)" (the earth trembles, O Agni, at the sacrifices). इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) (these two also are Vedic passages) (6).
+
+<!-- P3402908 -->
+भ्यसते (*bhyasate*) and रेजते (*rejate*) both give the meaning of fearing and trembling.
+
+<!-- P3402909 -->
+Example from a verse in which भ्यसते (*bhyasate*) occurs:
+
+<!-- P3402910 -->
+यो जात एव प्रथमो मनस्वाद्देवो देवान्क्रतुना पर्यभूषत् (*yo jāta eva prathamo manasvāddevo devānkratunā paryabhūṣat*) (who, as soon as born, the first wise god, surpassed the gods by his skill) यस्य शुष्माद्रोदसी अभ्यसेतां नृम्णस्य मह्ना सजनास इंद्रः (*yasya śuṣmādrodasī abhyasetāṃ nṛmṇasya mahnā sajanāsa indraḥ*) (from whose strength heaven and earth trembled, by the greatness of his manliness: he, O people, is Indra).
+
+<!-- P3402911 -->
+(Rigveda Samhita 2-6-2-1)
+
+<!-- P3402912 -->
+Example from a verse in which the word रेजते (*rejate*) occurs:
+
+<!-- P3402913 -->
+प्र चित्रमर्कः गृणते तुराय मारुताय स्वतवसे भरध्वं (*pra citramarkaḥ gṛṇate turāya mārutāya svatavase bharadhvaṃ*) (bring forth a bright song to the swift one who sings, to the Marut, the self-strong) ये सहांसि सहसा सहंते रेजते अग्ने पृथिवीमखेभ्यः (*ye sahāṃsi sahasā sahante rejate agne pṛthivīmakhebhyaḥ*) (who overcome powers by power; the earth trembles, O Agni, at the sacrifices).
+
+<!-- P3402914 -->
+(Rigveda Samhita 5-1-8-4)
+
+<!-- P3402915 -->
+Separator.
+
+<!-- P3402916 -->
+द्यावापृथिवीनामधेयान्युत्तराणि चतुर्विंशतिः (*dyāvāpṛthivīnāmadheyānyuttarāṇi caturviṃśatiḥ*) (the further names of heaven and earth are twenty-four) (7) (21).
+
+<!-- P3402917 -->
+Now follow twenty-four names of heaven and earth (dyavaprthivi), earth and sky, that have a relation of duality, such as स्वधे (*svadhe*) and पुरंधी (*purandhī*) (7).
+
+<!-- P3402918 -->
+(1) स्वधे (*svadhe*) svadhe (2) पुरन्धी (*purandhī*) purandhi (3) धिषणे (*dhiṣaṇe*) dhishane (4) रोदसी (*rodasī*) rodasi (5) क्षोणी (*kṣoṇī*) kshoni (6) अम्भसी (*ambhasī*) ambhasi (7) नभसी (*nabhasī*) nabhasi (8) रजसी (*rajasī*) rajasi (9) सदसी (*sadasī*) sadasi (10) सद्मनी (*sadmanī*) sadmani (11) घृतवती (*ghṛtavatī*) ghrtavati (12) बहुले (*bahule*) bahule (13) गभीरे (*gabhīre*) gabhire (14) गंभीरे (*gambhīre*) gambhire (15) ओण्यौ (*oṇyau*) onyau (16) चम्वौ (*camvau*) camvau (17) पार्श्वे (*pārśve*) parshve (18) मही (*mahī*) mahi (19) उर्वी (*urvī*) urvi (20) पृथ्वी (*pṛthvī*) prthvi (21) अदिती (*aditī*) aditi (22) अही (*ahī*) ahi (23) दूरेअन्ते (*dūreante*) dure ante (24) अपारे (*apāre*) apare. These are the names of heaven and earth.
+
+<!-- P3402919 -->
+अपारे इति चतुर्विंशतिर्द्यावापृथिव्योर्नामधेयानि (*apāre iti caturviṃśatirdyāvāpṛthivyornāmadheyāni*) (apare: thus these are the twenty-four names of heaven and earth) (21).
+
+<!-- P3402920 -->
+(1) स्पधे (*spadhe*) He states one name for earth and sky. This word is explained among the names of food (1-12-97). तस्मिन्जले (*tasminjale*) (in that water) the class of living beings is sustained; in these two one's own wealth is placed. Because it is the name of two, it always stands in the dual number. A Vedic passage is to be sought.
+
+<!-- P3402921 -->
+(2) पुरक्षी (*purakṣī*) पुराणि धीयन्तेऽनयोः (*purāṇi dhīyante 'nayoḥ*) (cities are established in these two): in these two the cities have their place. By the sutra कर्मण्यधिकरहे च (*karmaṇyadhikarahe ca*), when the word pura, denoting the object, is present, the affix ki comes to the root धा (*dhā*). The a is dropped. Because it belongs to the group beginning with prshodara, an extra m comes.
+
+<!-- P3402922 -->
+(3) धिषणे (*dhiṣaṇe*) It is explained among the names of speech (1-11-44). They are able to protect themselves, they bear gods, men and others, and they are praised.
+
+<!-- P3402923 -->
+(4) रोदसी (*rodasī*) This also occurs in the feminine dual. In heaven and earth it is neuter dual. It is also an indeclinable. Because there is a Vedic passage for all, it is stated in general. रुधिर् (*rudhir*) आवरणे (*āvaraṇe*) (to obstruct). The Unadi affix asun. Guna of the short penultimate vowel. Because it belongs to the group beginning with prshodara, the dha is replaced by dha **NOTE**. In the feminine, because it has u as a mark, the affix ngip comes (ङीप् (*ṅīp*)). By the sutra वा छंदसि (*vā chandasi*) there is lengthening by the preceding homogeneous vowel. By these two, the world of beings is obstructed in various ways. "नमो दिवे बृहते रोदसीभ्यां (*namo dive bṛhate rodasībhyāṃ*)" (homage to the great heaven and to the two worlds) (Rigveda Samhita 2-1-26-6); 'इमे चिदिंद्र रोदसी अपारे (*ime cidindra rodasī apāre*)' (these two worlds, O Indra, are boundless) (Rigveda Samhita 3-2-1-5). Madhava's commentary says that the word रोदसी (*rodasī*) with the acute accent on the last syllable denotes the wife of Rudra.
+
+<!-- P3402924 -->
+(5) क्षोणी (*kṣoṇī*) It is explained among the names of the earth (1-1-7). 'आयः क्षोणी सचते माहिना वाम् (*āyaḥ kṣoṇī sacate māhinā vām*)' (the earth attends to your greatness) (Rigveda Samhita 2-4-23-5).
+
+<!-- P3402925 -->
+(6) अंभसी (*ambhasī*) It is explained among the names of water (1-12-4). By the rule of wide application the insertion of num occurs here also. Or, since the meaning is "water is in these", the possessive affix comes and is dropped (luk).
+
+<!-- P3402926 -->
+(7) नभसी (*nabhasī*) The root णह (*ṇaha*) बंधने (*bandhane*) (to bind). The initial of the root becomes n. By the sutra नहेर्दिवि भश्च (*naherdivi bhaśca*) (Unadi 4-205) the affix asun, and h is replaced by bh. Because of the relation with the sky, the earth too is denoted by the word nabhah. The meaning is that it is connected with the virtuous.
+
+**Progress note:** Done through PDF page 515
