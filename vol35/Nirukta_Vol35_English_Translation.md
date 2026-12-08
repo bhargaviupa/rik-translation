@@ -5400,4 +5400,125 @@ The Nirukta of this verse is ...
 <!-- P3501783 -->
 The best and most brilliant light of the sun is rising. The time of dawn, which precedes the sun's radiance, appears before the light like its banner. How is this? Just as the sun's light shines all day and at the time of setting becomes the source (yoni), that is, the cause, of the night, so the night at its own ending becomes the source, that is, the cause, of the time of dawn. Yoni means place of birth. The main purport is that at the end of the day the night, and at the end of the night the time of dawn, are attained, one after another, as a change. Therefore Ushah means the light that appears before sunrise, pervading all the directions at the close of the night. It means light.
 
-**Progress note:** Done through PDF page 255
+<!-- done W0052 (PDF pp. 255-260) -->
+<!-- P3501784 -->
+The explanation of the commentator (Sayana): उषश्शब्दश्च लोके कालविशेषवाचिनौ इह तु तत्कालाभिमानिवह्निमूर्तिद्वये प्रयुज्येते (*uṣaśśabdaśca loke kālaviśeṣavācinau iha tu tatkālābhimānivahnimūrtidvaye prayujyete*) the word nakta and the word usha, in common usage, denote particular times, but here they are applied to the two forms of fire presiding over those times. नक्तोषासा नक्तोषोनामिके (*naktoṣāsā naktoṣonāmike*) Naktoshasa means the two forms of fire named Nakta and Usha. That is, in ordinary usage these two words, nakta (night) and ushah (morning), have meanings that indicate the particular times, night and morning. Here, that is, in this verse or in the Rigveda, these words convey the meaning of the deities presiding over night and morning. Therefore the words Naktoshasa or Ushasanakta are used in the sense of the two forms of Agni, the deities presiding over night and the dawn time. The word supeshasa (having a good form or shape), used in places, supports this meaning. For night and morning, being divisions of time, have neither form nor shape; if they are said to be the presiding deities of those times, a form can be assigned to those deities. Since such a statement is made in this verse, it should be understood that the deities presiding over those times are meant. The letter sha in the word naktoshasa is lengthened for the convenience of the metre.
+
+<!-- P3501785 -->
+In the verse Rigveda Samhita 1-142-7, the epithet ऋतस्य मातरा (*ṛtasya mātarā*) mothers of the truth (rita) is very important.
+
+<!-- P3501786 -->
+द्रवंतां तॆ उषसा वाजयंती अग्ने वातस्य पथ्याभिरच्छ (*dravantāṃ tè uṣasā vājayantī agne vātasya pathyābhiraccha*) May your two dawns, eager for strength, run, O Agni, along the paths of the wind. यत्सीमंजंति पूर्व्यं हविर्भिरा वंधुरेव तस्थतुर्दुरोणे (*yatsīmañjanti pūrvyaṃ havirbhirā vandhureva tasthaturduroṇe*) When they anoint him first with oblations, they stand in the house as on a chariot seat. (Rigveda Samhita 3-14-3)
+
+<!-- P3501787 -->
+In this verse the constant relation between the sacrifice and these two is described. In all the verses that invite them (there are about twenty such verses) they are prayed to come with the other deities and sit on the seat of darbha grass. Above all, they have the closest relation with Agni, who blazes at dawn and in the evening. For that reason it is a figurative description that they hold and carry Agni between them.
+
+<!-- P3501788 -->
+तमु उच्छैत्युषा नक्तानक्तेमां हिमबिंदुभिः (*tamu ucchaityuṣā naktānaktemāṃ himabindubhiḥ*) Usha drives away the darkness, and night wets everyone with drops of dew. अपि वाव्यक्त वर्णेति नॆइद् पूर्वाइजीरिदं भवेत् (*api vāvyakta varṇeti nèid pūrvāijīridaṃ bhavet*) Or else night is of indistinct colour. **NOTE** (Bri. De. 3-9)
+
+<!-- P3501789 -->
+Of these two, Ushas drives away the darkness. Night makes everyone wet and pervaded with drops of dew. Or, because it has no definite colour, the root anj joins with the prefix in and yields the meaning of indistinct colour.
+
+<!-- P3501790 -->
+सा हि दोषा भवत्यादौ निशीथे सा तमस्वती (*sā hi doṣā bhavatyādau niśīthe sā tamasvatī*) She at the beginning is Dosha, and at midnight she is Tamasvati. नाम्ना भवत्युषाश्चैव सैषा प्रागुदयाद्रवेः (*nāmnā bhavatyuṣāścaiva saiṣā prāgudayādraveḥ*) By name she is also Usha, this same one before the rising of the sun. (Bri. De. 4-10)
+
+<!-- P3501791 -->
+At the beginning this deity is called (Pra)dosha, at midnight Tamasvati, and before sunrise Ushas. Dosha, Tamasvati, Kshavi and Nakta are all names of night, as read in the Nighantu (Nighantu 1-7).
+
+<!-- P3501792 -->
+In other places of the Rigveda Samhita, by epithets such as तंतुं ततं संवयंती (*tantuṃ tataṃ saṃvayantī*) weaving the stretched thread (Rigveda Samhita 2-3-6), the help of Ushasa and Nakta in the extension of the sacrifice is described.
+
+<!-- P3501793 -->
+Yaska has given the Nirukta explanation of the present verse in this way:
+
+<!-- P3501794 -->
+आसुष्वयंती यजते उपाके उषाके उषासानक्ता सदतां नियोनौ (*āsuṣvayantī yajate upāke uṣāke uṣāsānaktā sadatāṃ niyonau*) The two deities, worthy of worship, near at hand, Usha and Nakta, causing sleep, let them sit in their own seat. दिव्ये योषणे बृहती सुरुक्मे अधि श्रियं शुक्रपिशं दधाने (*divye yoṣaṇe bṛhatī surukme adhi śriyaṃ śukrapiśaṃ dadhāne*) The two divine women, great, richly golden, bearing a bright and shining beauty. सेष्मियमाणे इति वा सुष्वापयंत्याविति वा सीदतामिति वा न्या सीदतामिति वा (*seṣmiyamāṇe iti vā suṣvāpayantyāviti vā sīdatāmiti vā nyā sīdatāmiti vā*) Smiling at each other, or causing to sleep; let them sit, or let them sit down. यज्ञिये उपक्रांते दिव्ये योषणे बृहत्या महत्या सुरुक्मे सुरोचने अधिदधाने शुक्रपेशसं श्रियं शुक्रं शोचतेर्ज्वलतिकर्मणः (*yajñiye upakrānte divye yoṣaṇe bṛhatyā mahatyā surukme surocane adhidadhāne śukrapeśasaṃ śriyaṃ śukraṃ śocaterjvalatikarmaṇaḥ*) The two worthy of the sacrifice, approaching, the two divine women, great, large, well shining, bearing a beauty of bright form; shukra is from the root shochati, of the sense of blazing. पेश इति रूपनाम पिंशतेर्विपिशितं भवति (*peśa iti rūpanāma piṃśatervipiśitaṃ bhavati*) Pesha is a name of form, from the root pimshati; vipishita, well adorned.
+
+<!-- P3501795 -->
+Asushvayanti: परस्परं स्मयमाने (*parasparaṃ smayamāne*) smiling at each other, or सुष्वापयंत्या (*suṣvāpayantyā*) **NOTE** जनान् स्वापयंत्याः (*janān svāpayantyāḥ*) causing people to sleep. Asushvayanti means those who look at each other and smile gently, or those who make people sleep well. That is, when the dawn time comes people are cheerful, and in the night they sleep. The purport is that these deities called Ushasanakta, endowed with such qualities, सदतां नियोनौ (*sadatāṃ niyonau*) let them sit in their own seat, in their own place.
+
+<!-- P3501796 -->
+Yajniye means those worthy of worship in the sacrifice, or those who are helpers in carrying out the sacrificial act.
+
+<!-- P3501797 -->
+उपाके—उपक्रांते (*upāke—upakrānte*) Upake means upakrante, those who are near at hand.
+
+<!-- P3501798 -->
+दिव्ये (*divye*) Divye yoshane means those who in the heavenly world, that is, in the atmosphere, are not apart from one another. The meaning is that they are joined together, since after night the dawn time arrives.
+
+<!-- P3501799 -->
+बृहती (*bṛhatī*) Brihati, great; sukme: सुरोचने (*surocane*) well shining. Those who shine with abundant radiance.
+
+<!-- P3501800 -->
+आधिश्रियं शुक्रपिशं (*ādhiśriyaṃ śukrapiśaṃ*) Adhishriyam shukrapisham dadhane: श्रियं अधिदधाने (*śriyaṃ adhidadhāne*) bearing beauty. Those who in the upper part of the atmosphere bear a radiance of white colour, that is, who shine with abundant radiance.
+
+<!-- P3501801 -->
+शुक्रं (*śukraṃ*) Shukram is from the root shuch, of the sense of blazing: shine, give light. The word shukra is formed from the root शुच् (*śuc*) shuch, meaning to shine. Shukram means shining.
+
+<!-- P3501802 -->
+पेशइतिरूपनाम पिंशतेर्विपिशितं (*peśaitirūpanāma piṃśatervipiśitaṃ*) Pesha is a name of form, from pimshati, vipishita becomes. Pesha means a name for form. The word pesha is derived from the root पिश् (*piś*) pish, meaning to adorn. Vipishita means well adorned.
+
+<!-- P3501803 -->
+The main purport is this. May the deities of the dawn time and of night, Ushasanakta, smiling gently, or making people sleep, helpers in the sacrificial act, near at hand, joined together with each other in the atmosphere, shining with abundant radiance, bearing a gleaming divine radiance of white colour, come and sit in the place prepared for them in this our sacrificial altar.
+
+<!-- P3501804 -->
+दैव्या होतारा प्रथमा सुवाचा मिमाना यज्ञं मनुषो यजध्यै (*daivyā hotārā prathamā suvācā mimānā yajñaṃ manuṣo yajadhyai*) The two divine Hotris, first, of good speech, fashioning the sacrifice of man for worship. प्रचोदयंता विदथेषु कारू प्राचीनं ज्योतिः प्रदिशा दिशंता (*pracodayantā vidatheṣu kārū prācīnaṃ jyotiḥ pradiśā diśantā*) Urging on, in the sacrifices, the doers, pointing out by direction the eastern light. (7)
+
+<!-- P3501805 -->
+May the chief ones, having excellent words of praise, who fashion the sacrifice so that the sacrificer may perform it, who urge the priests on in sacrifices, the praisers, who with excellent mantras point out the fire of the east in the form of the Ahavaniya, those connected with the gods, Agni and Aditya, come and sit in the sacrifice.
+
+<!-- P3501806 -->
+दैव्या होतारा दैव्या डोतारावयं जाग्निरसौ च मध्यमः (*daivyā hotārā daivyā ḍotārāvayaṃ jāgnirasau ca madhyamaḥ*) The two divine Hotris are this Agni and that one in the middle region. तयोरेषा भवति (*tayoreṣā bhavati*) There is this verse about the two. (Ni. 8-12)
+
+<!-- P3501807 -->
+In this verse the two deities called दैव्या होतारौ (*daivyā hotārau*) divine Hotris are praised. Regarding who these deities are, Sayana says that they are Agni and Aditya. But Yaska, and following him Durgacharya, the commentator on the Nirukta, say that the divine Hotris are अयं चाग्निरसौ च मध्यमः (*ayaṃ cāgnirasau ca madhyamaḥ*) this Agni and that one in the middle region, that is, the terrestrial fire of this world and Vayu, the deity of the middle region. Yaska gives the explanation for the present verse itself, as an example of the verse praising these deities:
+
+<!-- P3501808 -->
+दैव्या होतारा प्रथमा सुवाचा मिमाना यज्ञं मनुषो यजध्यै (*daivyā hotārā prathamā suvācā mimānā yajñaṃ manuṣo yajadhyai*) The two divine Hotris, first, of good speech, fashioning the sacrifice of man for worship. प्रचोदयंता विदथेषु कारू प्राचीनं ज्योतिः प्रदिशा दिशंता (*pracodayantā vidatheṣu kārū prācīnaṃ jyotiḥ pradiśā diśantā*) Urging on, in the sacrifices, the doers, pointing out by direction the eastern light. देव्या होतारौ प्रथमौ सुवाचौ निर्मिमाना यज्ञं मनुष्यस्यमनुष्यस्य प्रचोदयमानौ यज्ञेषु कर्तारौ पूर्वस्यां दिशि यष्टव्यमिति प्रदिशंता (*devyā hotārau prathamau suvācau nirmimānā yajñaṃ manuṣyasyamanuṣyasya pracodayamānau yajñeṣu kartārau pūrvasyāṃ diśi yaṣṭavyamiti pradiśantā*) The two divine Hotris, first, of good speech, fashioning the sacrifice of each man, urging on the doers in the sacrifices, pointing out that worship is to be done in the eastern direction. (Ni. 8-12)
+
+<!-- P3501809 -->
+दैव्या होतारा प्रथमा (*daivyā hotārā prathamā*) Daivya hotara prathama suvacha: दैव्यौ होतारौ प्रथमौ सुवाचौ (*daivyau hotārau prathamau suvācau*) the two divine Hotris, first, of good speech. The two deities called देव्या होतारौ (*devyā hotārau*) divine Hotris, connected with the gods and invoking the deities, are chief among the gods, having excellent words or being praised with excellent words.
+
+<!-- P3501810 -->
+मिमाना यज्ञं मनुषो (*mimānā yajñaṃ manuṣo*) Mimana yajnam manusho yajadhyai: यज्ञं मनुष्यस्य मनुष्यस्य यजनाय (*yajñaṃ manuṣyasya manuṣyasya yajanāya*) fashioning the sacrifice, for the worship of each man. They carry out in due form the acts of the sacrifice of every sacrificer; that is, they bear the leadership or the burden of protection of the sacrifice.
+
+<!-- P3501811 -->
+प्रचोदयंता विदथेषु (*pracodayantā vidatheṣu*) Prachodayanta vidatheshu kuru: prachodayamanau, urging on, in the sacrifices, यज्ञेषु कर्तारौ (*yajñeṣu kartārau*) the doers in the sacrifices. Vidatha means sacrifice; karu means doers, those who make. These deities urge on the mantras and the ritual acts that the priests and others are to recite in the sacrifices, and favour the masters of the sacrifice, or invoke the deities intended.
+
+<!-- P3501812 -->
+प्राचीनं ज्योतिः प्रदिशा (*prācīnaṃ jyotiḥ pradiśā*) Prachinam jyotih pradisha dishanta: दिशि यष्टव्यमिति प्रदिशंतौ (*diśi yaṣṭavyamiti pradiśantau*) pointing out that worship is to be done in the direction. प्राचीनं ज्योतिः (*prācīnaṃ jyotiḥ*) The eastern light means the fire called Ahavaniya, established in the east on the sacrificial altar; the purport is that they command that the fire churned in the fire-sticks be brought, with the mantras of the rite of leading forth the fire, such as प्राचीमनु प्रदिशं प्रेहि विद्वान् (*prācīmanu pradiśaṃ prehi vidvān*) go knowing toward the eastern direction, to the Ahavaniya fire-pit in the east, be established there, and that oblations be offered in that fire.
+
+<!-- P3501813 -->
+The purport of the verse is that the deities called देव्या होतारौ (*devyā hotārau*) divine Hotris (Agni and Aditya, or Vayu and Agni), endowed with such qualities, should come and sit in the place prepared for them in this our sacrificial altar. Since this verse has no verb, the words सदतां नियोनौ (*sadatāṃ niyonau*) let them sit in their seat of the preceding verse must be supplied here also.
+
+<!-- P3501814 -->
+आ नो यज्ञं भारती तूयमेत्विळा मनुष्वदिह चेतयंती (*ā no yajñaṃ bhāratī tūyametviḷā manuṣvadiha cetayantī*) May Bharati come quickly to our sacrifice, and Ila, perceiving here like a man. तिस्रो देवीर्बर्हिरेदं स्योनं सरस्वती स्वपसः सदंतु (*tisro devīrbarhiredaṃ syonaṃ sarasvatī svapasaḥ sadantu*) May the three goddesses, with Sarasvati, doers of good work, sit on this comfortable barhis. (8)
+
+<!-- P3501815 -->
+May the goddess Bharati, the radiant form of Aditya, come swiftly to our sacrifice. May Ila, who knows her duty like human beings, and Sarasvati come. May these three deities of excellent work come and sit in this comfortable sacrificial altar.
+
+<!-- P3501816 -->
+In this verse the three goddesses, Ila, Sarasvati and Bharati, are praised as तिस्रो देवीः (*tisro devīḥ*) the three goddesses. Yaska has given the Nirukta explanation of this verse:
+
+<!-- P3501817 -->
+तिस्रो देवीः तस्रो देव्यः (*tisro devīḥ tasro devyaḥ*) Tisro devih means three goddesses. तासामेषा भवति (*tāsāmeṣā bhavati*) There is this verse about them. आ नो यज्ञं भारती तूय मेत्विळा मनुष्वदिह चेतयंती (*ā no yajñaṃ bhāratī tūya metviḷā manuṣvadiha cetayantī*) May Bharati come quickly to our sacrifice, and Ila, perceiving here like a man. तिस्रो देवीर्बर्हिरेदं स्योनं सरस्वती स्वपसः सदंतु (*tisro devīrbarhiredaṃ syonaṃ sarasvatī svapasaḥ sadantu*) May the three goddesses, with Sarasvati, doers of good work, sit on this comfortable barhis. ऐतु नो यज्ञं भारती क्षिप्रं (*aitu no yajñaṃ bhāratī kṣipraṃ*) May Bharati come quickly to our sacrifice. भरत आदित्यस्तस्य भा इळा च मनुष्यवदिह चेतयमाना तिस्रो देव्यो बर्हिरिदं सुखं सरस्वती च सुकॆर्माण आसीदंतु (*bharata ādityastasya bhā iḷā ca manuṣyavadiha cetayamānā tisro devyo barhiridaṃ sukhaṃ sarasvatī ca sukèrmāṇa āsīdantu*) Bharata is Aditya, his light is Bharati; and Ila, perceiving here like a man; may the three goddesses and Sarasvati, doers of good work, sit on this comfortable barhis.
+
+<!-- P3501818 -->
+(Ni. 8-13)
+
+<!-- P3501819 -->
+तिस्रो देवीस्तिस्रो देव्यः (*tisro devīstisro devyaḥ*) Tisro devih is tisro devyah. तासामेषा (*tāsāmeṣā*) There is this verse about them. Tisro devih means three goddesses. They are Ila, Sarasvati and Bharati. The explanation of the present verse that praises them is described here.
+
+<!-- P3501820 -->
+आ नो यज्ञं भारती तूयं (*ā no yajñaṃ bhāratī tūyaṃ*) A no yajnam Bharati tuyam etu: नो यज्ञं भारती क्षिप्रं (*no yajñaṃ bhāratī kṣipraṃ*) may Bharati come quickly to our sacrifice. भरत (*bharata*) Bharata is Aditya, भा (*bhā*) his light. Here Bharata means Aditya. सर्वभूतान्युदकेन बिभर्तीति भरत आदित्यः (*sarvabhūtānyudakena bibhartīti bharata ādityaḥ*) Bharata is Aditya, because he bears all beings with water. Because he bears, that is, nourishes, all living beings with the water of rain, Aditya is called Bharata. तस्य भा (*tasya bhā*) His light: his radiance or his ray is called bha. Aditya is a deity of the heavenly region. The purport of the sentence is: may Bharati, such a deity of the heavenly region, come quickly to our sacrifice.
+
+<!-- P3501821 -->
+इळा मनुष्वदिह (*iḷā manuṣvadiha*) Ila manushvad iha chetayanti: च मनुष्यवदिह चेतयमाना (*ca manuṣyavadiha cetayamānā*) and Ila, perceiving here like a man. चेतयमाना (*cetayamānā*) Chetayamana means one who knows; what she knows is, as when men invite men to a meal and they come quickly, so this goddess Ila knows that she is prayed to and called in the sacrifice to eat the oblation. May such goddess Ila also come quickly to our sacrifice. This deity Ila is a deity of the earth region.
+
+<!-- P3501822 -->
+सरस्वती—सरस्वती च (*sarasvatī—sarasvatī ca*) Sarasvati, and Sarasvati. May this goddess सरस्वती (*sarasvatī*) Sarasvati, a deity of the middle region, also come quickly to our sacrifice.
+
+<!-- P3501823 -->
+तिस्रो देवीर्बर्हिरेदं स्योनं स्वपसः (*tisro devīrbarhiredaṃ syonaṃ svapasaḥ*) Tisro devir barhir edam syonam svapasah sadantu: देव्यो बर्हिरिदं सुखं सुकॆर्माण आसीदंतु (*devyo barhiridaṃ sukhaṃ sukèrmāṇa āsīdantu*) may the three goddesses sit on this comfortable barhis, doers of good work. स्वपसः (*svapasaḥ*) Svapasah means su apasah: those who have excellent work, those who do excellent works. स्योनं (*syonaṃ*) Syonam means comfort. Therefore the meaning of the sentence is: may the three goddesses Ila, Sarasvati and Bharati, who have excellent work and are established in the three places, earth, atmosphere and heaven, come and sit on this seat of darbha grass called barhis.
+
+**Progress note:** Done through PDF page 260
