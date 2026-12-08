@@ -2187,4 +2187,116 @@ Or, when "nan" (the negative) precedes, to the root "kash" the suffix "ach" is a
 <!-- P3400678 -->
 तिस्रो महीरुपरास्तस्थुरत्यागुह द्वे निहिते दर्श्येका (*tisro mahīruparāstasthuratyāguha dve nihite darśyekā*) "Three great ones stand below; two are hidden in the cave, one is seen" (Rigveda Samhita 3-58-3); तस्मान्नांतरिक्षं पश्यति— (*tasmānnāntarikṣaṃ paśyati—*) "therefore one does not see the atmosphere"; तस्माद्वा एतस्मादात्मन आकाशः संभूतः (*tasmādvā etasmādātmana ākāśaḥ sambhūtaḥ*) "From this Self, indeed, space arose" (Taittiriya Upanishad 2-1).
 
-**Progress note:** Done through PDF page 169
+<!-- done W0037 (PDF pp. 169-173) -->
+<!-- P3400679 -->
+(8) अप्सः । (*apsaḥ |*) आपल् (*āpal*) the root "apl" व्याप्तौ (*vyāptau*) in pervading; आप्नोतेर्ह्रस्वश्च (*āpnoterhrasvaśca*) (Unadi 2-35) इति क्विप् प्रत्ययः उपधाह्रस्वश्च । (*iti kvip pratyayaḥ upadhāhrasvaśca |*) thus the suffix "kvip", and the penultimate vowel is shortened. जसि (*jasi*) In the nominative plural, अप्तृन् तृच्स्वसृ— (*aptṛn tṛcsvasṛ—*) (Panini sutra 6-4-11) इत्यादिना दीर्घः ॥ (*ityādinā dīrghaḥ ‖*) by the rule beginning thus, lengthening. आप्नोति अंतरिक्षं सर्वं जगत् ॥ (*āpnoti antarikṣaṃ sarvaṃ jagat ‖*) It pervades the atmosphere, the whole world.
+
+<!-- P3400680 -->
+When the suffix "kvip", prescribed for roots in general, comes to the root "ap", the root is shortened. "Ap" becomes a word ending in "p". When the nominative plural suffix "jas" follows these, the penultimate vowel is lengthened by the rule beginning "aptrin". "Apas", with the change of "s" to visarga, becomes "apah". By the rule beginning "apah strinbhumni" this word is always a feminine plural. The meaning is that these pervade the whole world, or are obtained by creatures. Example:
+
+<!-- P3400681 -->
+ततीयुपस्स सृपणा अजस्रवम् । (*tatīyupassa sṛpaṇā ajasravam |*) "The waters flowed on, ever unceasing" (Rigveda Samhita 10-45).
+
+<!-- P3400682 -->
+(9) पृथिवी ॥ (*pṛthivī ‖*) प्रथ प्रख्याने (*pratha prakhyāne*) The root "prath" in becoming known; प्रथेः षिवन् संप्रसारणं च (*pratheḥ ṣivan samprasāraṇaṃ ca*) (Unadi 1-152) "the suffix 'shivan' after 'prath', and the vowel-change"; षिद्गौरादिभ्यश्च (*ṣidgaurādibhyaśca*) (Panini sutra 4-1-41) इति जीष् । (*iti jīṣ |*) thus the feminine suffix "ngish". प्रथते पृथिवी । (*prathate pṛthivī |*) She becomes known, hence "prithivi".
+
+<!-- P3400683 -->
+To the root "prath", which gives the sense of being famous, the Unadi suffix "shivan" is added. The "r" of the root changes to its vowel (the "ri" vowel). In the suffix "iva" remains. When it is "prith + iva", since in the feminine the suffix has indicatory "sh", the feminine ending comes by the rule beginning "shidgaura"; by the rule "yasyeti cha" the "a" is dropped. The meaning is that the earth is well known. Example:
+
+<!-- P3400684 -->
+यः पार्थिवस्य क्षम्यस्य राजा ॥ (*yaḥ pārthivasya kṣamyasya rājā ‖*) "Who is king of what belongs to the earth" (Rigveda Samhita 2-14-11); स दाधार पृथिवीं द्यामुतेमाम् (*sa dādhāra pṛthivīṃ dyāmutemām*) "He upheld the earth and this heaven" (Rigveda Samhita 10-121-1).
+
+<!-- P3400685 -->
+(10) भूः ॥ (*bhūḥ ‖*) भवतेः क्विप् ॥ (*bhavateḥ kvip ‖*) From "bhavati", the suffix "kvip". भवत्यस्माद् वृष्ट्यादिः ॥ (*bhavatyasmād vṛṣṭyādiḥ ‖*) From it rain and the like come into being.
+
+<!-- P3400686 -->
+To the root "bhu", when the sense of the root is shown, the suffix "kvip" is added. When "kvip" is wholly dropped, it becomes "bhuh". The meaning is that from it rain and the like come to be. For this a Vedic example must be sought.
+
+<!-- P3400687 -->
+(11) स्वयंभूः ॥ (*svayambhūḥ ‖*) स्वयं भवति ॥ (*svayaṃ bhavati ‖*) It comes to be of itself. स्वयंभ्वित्यूकारांतं केषुचित् । (*svayambhvityūkārāntaṃ keṣucit |*) In some texts the form "svayambhu" ends in a long "u". तदा (*tadā*) Then पृगय्वादित्वात् (*pṛgayvāditvāt*) (Unadi 1-46) कुः ॥ (*kuḥ ‖*) the suffix "ku" occurs.
+
+<!-- P3400688 -->
+The sky comes to be of itself; it is created by no one. According to the view of the logicians and others, the sky is eternal, and the form "svayambhuh" ending in a short vowel is also used. Then, since it belongs to the class beginning with "mrigayu", the suffix "ku" is added; short vowel. Since no Vedic text is found for either, there is no decision. If it is found anywhere, the short or long form must then be decided.
+
+<!-- P3400689 -->
+(12) अध्वा ॥ (*adhvā ‖*) अद–भक्षणे (*ada–bhakṣaṇe*) The root "ad" in eating; अदेर्धच (*aderdhaca*) (Unadi 4112) इति वनिप् धकारश्चांतादेशः । (*iti vanip dhakāraścāntādeśaḥ |*) thus the suffix "vanip", and "dh" is the substitute for the final letter. अदनं स्वस्ति गच्छतां पक्ष्यादीनां विषमस्थानाभावात् ॥ (*adanaṃ svasti gacchatāṃ pakṣyādīnāṃ viṣamasthānābhāvāt ‖*) Birds and the like go without harm, since there are no uneven places.
+
+<!-- P3400690 -->
+To the root "ad", meaning eating, the suffix "vanip" is added. The "d" of the root is replaced by "dh". "Addh + van" becomes "adhvan". In the nominative singular lengthening and so on occur and it becomes "adhva". The meaning is that, since there is no uneven place, birds and the like go in it without difficulty. Or, to a root of going preceded by the prefix "adhi", the suffix "vanip", established by the extension "bahulam", is added. By the same extension the "i" of the prefix and the root is dropped. The meaning is that deities and others go in it. Madhava has stated that the prefix "adhi" has the sense of the action of going. Or "adhva" means a road; that which has it is the sky. The suffix of possession is dropped. The meaning is that it is furnished with the paths of clouds and the like. To the root "ata" in constant going, when "vanip" is added by the rule of Bhoja "atehsh cha", the "t" of the root is replaced by "dh". The meaning is that the sun and the others always move in it. Example:
+
+<!-- P3400691 -->
+"The earth trembles on the broad road" [Rigveda Samhita 6-50-5]; "on the unstumbling road, the crooked path" [Rigveda Samhita 6-42-14].
+
+<!-- P3400692 -->
+[13] पुष्करम् ॥ (*puṣkaram ‖*) पुष-पुष्टौ (*puṣa-puṣṭau*) The root "push" in nourishing; पुषः कित् (*puṣaḥ kit*) [Unadi 4-4] इति करन्‌प्रत्ययः । (*iti karanpratyayaḥ |*) thus the suffix "karan". पुषिरश्रांतोऽन्तर्णीतण्यर्थः । (*puṣiraśrānto 'ntarṇītaṇyarthaḥ |*) The root "push" carries within it the sense of the causative. पोषयति भूतानि अवकाशप्रदानेन ॥ (*poṣayati bhūtāni avakāśapradānena ‖*) It nourishes beings by giving room.
+
+<!-- P3400693 -->
+To the root "push", meaning nourishing, the Unadi suffix is added. Since indicatory "k" is extended to it, guna does not occur for the light penultimate vowel of the root. Here the sense of the causative, contained within the root, must be stated; that is, the causative sense must be given to the root without the suffix "nich". The sky nourishes the whole community of creatures by giving room, or by giving water and the like. Kshirasvamin has explained: पुष्कं वारि राति इति पुष्करम् (*puṣkaṃ vāri rāti iti puṣkaram*) "that which gives water (pushka) is pushkara". By giving water it becomes "pushkara". When "pushka" is the prior member, the suffix "ka" is added to the root "ra" by the rule आतोऽनुपसर्गेकः (*āto 'nupasargekaḥ*); since it is indicatory "k", the "a" of the root is dropped, and "pushkaram" results. The view of Bhojadeva is that to the root "push", which contains the causative sense, the suffix "kara" is added by his rule beginning "hridrikrisrip"; the meaning is the same as before.
+
+<!-- P3400694 -->
+Or "vapuh" is a name of water (2-1-11); in the sense of "having the nature of producing a body", the suffix "ta" is added by the rule कृइओ हेतुताच्छिल्यानुलोम्येषु (*kṛio hetutācchilyānulomyeṣu*) (Panini sutra 3-2-20). When the "t" is dropped as indicatory by the rule "chutu", "a" remains. As a consequence of the suffix the "ri" of the root takes guna, and the form "vapushtara" results. Since it belongs to the class beginning with "prishodara", the initial "v" is dropped. The meaning is that it always gives water. Example: "All the gods gave you in the lotus (pushkara)" [Rigveda Samhita 7-33-11].
+
+<!-- P3400695 -->
+(14) सगरः ॥ (*sagaraḥ ‖*) सह शब्दपूर्वात् गै-निगरणे (*saha śabdapūrvāt gai-nigaraṇe*) From the root "gri" in swallowing, preceded by the word "saha"; ऋदोरप् (*ṛdorap*) [Panini sutra 3-3-57] "the suffix 'ap' after a root ending in 'ri'"; सहस्य सभावः (*sahasya sabhāvaḥ*) [Panini sutra 6-3-78] "'sa' for 'saha'". सह गिरंत्यस्मिन् स्थिता आदित्यरश्मयो भौम-रसमिति सगरः ॥ (*saha girantyasmin sthitā ādityaraśmayo bhauma-rasamiti sagaraḥ ‖*) The sun's rays stationed in it together swallow the earth's moisture: hence "sagara".
+
+<!-- P3400696 -->
+When the word "saha" precedes, the suffix "ap" is added to the root "gri". As a consequence of the suffix, the "ri" of the root takes guna [and "r" follows]. By the rule "sahasya sah samjnayam", since a name is shown, "sa" is substituted for the word "saha". The sun's rays in it draw the moisture of the earth. Or the meaning is that the clouds and the like in it pour out rain water. "Giryate iti garah": that which is drunk is water. That which has "gara" is "sagara"; the sky is furnished with water. Grihadeva also in his commentary explains the same meaning [they swallow gara, water: "garagirah"].
+
+<!-- P3400697 -->
+Or the root "gai" in sound. When the suffix "ap" is added to it as before, it becomes "gah", meaning sound. That which has sound is the sky. These are always accompanied by sound, which is their own quality. Example:
+
+<!-- P3400698 -->
+"Sending the waters from the depth of the ocean (sagara)" [Rigveda Samhita 10-99-4].
+
+<!-- P3400699 -->
+(15) समुद्रः ॥ (*samudraḥ ‖*) समुद्द्रवंति संगता ऊर्ध्वं द्रवंति गच्छंत्यस्मादापो रश्मिभिरा-कृष्यमाणा आदित्यमंडलम् । (*samuddravanti saṅgatā ūrdhvaṃ dravanti gacchantyasmādāpo raśmibhirā-kṛṣyamāṇā ādityamaṇḍalam |*) From it waters run together, join and run upward, being drawn by the rays to the orb of the sun. समुत् पूर्वात् द्रवतेर्गत्यर्थात् (*samut pūrvāt dravatergatyarthāt*) From "dravati", in the sense of going, preceded by "sam" and "ut"; अन्येष्वपि दृश्यते (*anyeṣvapi dṛśyate*) (Panini sutra 3-2-101) इति अपादाने ड प्रत्ययो टिलोपे च रूसस् ॥ (*iti apādāne ḍa pratyayo ṭilope ca rūsas ‖*) thus the suffix "da" in the ablative sense, and with the dropping of "ti" the form results.
+
+<!-- P3400700 -->
+The root "dru", in going. When the prefixes "sam" and "ut" precede, the suffix "da" is added in the ablative sense. Since it has indicatory "d", the name "bha" applies. Even otherwise the "ti" of the root is dropped. By the extension "bahulam" the "t" of the prefix "ut" is dropped. The meaning is that the water drawn by the rays goes together upward to the orb of the sun through it. If the suffix "da" is stated in the sense of the object, water in the form of the earth's moisture, urged by the wind, or in the rainy season produced from the orb of the sun through the rays, pours down in it. Then the prefix "ut" must be given the sense "abhi".
+
+<!-- P3400701 -->
+To the root "mud", in joy, preceded by the prefix "sam", the suffix "rak" is added in the locative sense by the rule beginning स्थायितंचिवंचि— (*sthāyitañcivañci—*) (Unadi 2-12). By the extension "bahulam" the nasal and "p" are dropped. "Sa + mud + ra" becomes "samudra". The meaning is that creatures that move in the sky rejoice in them. Or, when the word "sam", giving the sense of union, precedes, the suffix "ra" is added to the word "udaka" in the sense of possession. In the Veda "ud" is substituted for the word "udaka". The meaning is that it is furnished with water that has become one in the rainy season.
+
+<!-- P3400702 -->
+Or to the root "und" in wetting, preceded by the prefix "sam", the suffix "rak" is added by the rule स्थायितंटि वंचि— (*sthāyitaṇṭi vañci—*). Since it has indicatory "k", the nasal that is the penultimate of the root is dropped by the rule beginning "anidit". The meaning is that it wets the whole world with rain water. Example:
+
+<!-- P3400703 -->
+एकः सुपर्णः स समुद्रमा विवेश. (*ekaḥ suparṇaḥ sa samudramā viveśa.*) "One bird of beautiful wings has entered the ocean" (Rigveda Samhita 9-6-18, 4).
+
+<!-- P3400704 -->
+(1) आध्वरम् ॥ (*ādhvaram ‖*) अध्वा व्याख्यातः । (*adhvā vyākhyātaḥ |*) The word "adhva" has been explained. अध्वानं मार्गं राति ददाति (*adhvānaṃ mārgaṃ rāti dadāti*) It gives a road, स्वस्मिन् गच्छतां पक्ष्यादीनाम् ॥ (*svasmin gacchatāṃ pakṣyādīnām ‖*) to birds and the like that go in it.
+
+<!-- P3400705 -->
+The word "adhva" has been explained earlier. When it is the prior member, the suffix "ka" is added to the root "ra"; since it has indicatory "k", the "a" of the root is dropped. The meaning is that it gives a path to birds and the like that go in it. Or the paths of clouds and the like are in it. Then the suffix "ra" in the sense of possession must be stated for the word "adhvan".
+
+<!-- P3400706 -->
+Or the root "dhvara" in hurting. When "nan" (the negative) precedes, the suffix "gha" is added to it by the rule पुंसि संज्ञायां घः प्रायेण (*puṃsi sañjñāyāṃ ghaḥ prāyeṇa*) (Panini sutra 3-3-118). Because it has no form, the meaning is that it is incapable of being hurt. Example:
+
+<!-- P3400707 -->
+"The two children, playing, go round the sacrifice (adhvara)" (Rigveda Samhita 9-3-23, 3). On the word "adhvara" Skandasvamin has explained it as "sacrifice". For this meaning a Vedic example must be sought. Thus the sixteen names of the sky.
+
+<!-- P3400708 -->
+———
+
+<!-- P3400709 -->
+अंतरिक्षनामान्युत्तराणि षोळश ॥ (*antarikṣanāmānyuttarāṇi ṣoḷaśa ‖*) The following sixteen are names of the atmosphere.
+
+<!-- P3400710 -->
+Six and ten together make sixteen words, denoting the atmosphere. The meaning is explained as "ambara" because it has water; as "viyat" because it pervades the atmosphere in many ways; and as "vyoma" because it protects creatures in many ways. In the same way the meaning of the other words can be explained [2-10-3].
+
+<!-- P3400711 -->
+अंतरिक्षं कस्मादंतरा क्षांतं भवत्यंतरेमो इति वा शरीरेष्वंतरक्षयमिति वा ॥ (*antarikṣaṃ kasmādantarā kṣāntaṃ bhavatyantaremo iti vā śarīreṣvantarakṣayamiti vā ‖*) Why is the atmosphere called "antariksha"? Because it is settled in the middle; or because these two are within it; or because it is the imperishable within bodies.
+
+<!-- P3400712 -->
+Because it lies between heaven and earth, it is called "antariksha". Because it also lies at the edge of the earth, it is called antariksha. Or it is to be understood that earth and heaven are two things existing apart; therefore it has the name antariksha. Among the five elements beginning with earth, since four, namely earth, water, fire and wind, undergo destruction, whereas this does not undergo destruction, it is also called antariksha. [2-10-4]
+
+<!-- P3400713 -->
+तत्र समुद्र इत्येत्वार्थिवेन समुद्रेण संदिह्यते ॥ (*tatra samudra ityetvārthivena samudreṇa sandihyate ‖*) Among them, the word "samudra" is confused with the terrestrial ocean.
+
+<!-- P3400714 -->
+In this group of sixteen words the name "samudra" is a basis for two kinds of meaning. The meaning of the parts of the word "samudra" is the reason for this. The meaning "to throw out of the earth the water that is in the earth" also comes from the word "samudra". Because the meaning "to throw water out" thus arises in the atmosphere also, room for doubt arises. This matter is explained here. The conventional meaning of the word "samudra" as used in worldly practice is not explained here. [2-10-5]
+
+<!-- P3400715 -->
+समुद्रः कस्मात्समुद्द्रवंत्यस्मादापः समभिद्रवंत्ये नमोपः सम्मोदंतेऽस्मि भूतानि समुदको भवति समुनत्तीति वा ॥ (*samudraḥ kasmātsamuddravantyasmādāpaḥ samabhidravantye namopaḥ sammodante 'smi bhūtāni samudako bhavati samunattīti vā ‖*) Why is it called "samudra"? Because waters flow together from it; because waters run together towards it; because beings rejoice in it; or it is "samudaka", abounding in water; or because it wets thoroughly.
+
+**Progress note:** Done through PDF page 173
