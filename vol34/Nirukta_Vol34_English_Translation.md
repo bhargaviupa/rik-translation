@@ -6753,4 +6753,125 @@ The following Rik is the example for this.
 <!-- P3402180 -->
 (Rigveda Samhita 8-12-12)
 
-**Progress note:** Done through PDF page 417
+<!-- done W0089 (PDF pp. 417-422) -->
+<!-- P3402181 -->
+The meaning of this Rik is: O Indra, who cut the cloud to pieces with the thunderbolt and who has renowned worship, this Soma juice has been pressed for your delight. O destroyer of enemies, Indra, you are invoked with excellent praises.
+
+<!-- P3402182 -->
+तळिदित्यंतिकवधयोः संसृष्टकर्म ताडयतीति सतः (*taḷidityantikavadhayoḥ saṃsṛṣṭakarma tāḍayatīti sataḥ*) The word talit is used for near and for killing; it has the sense of striking, because it is associated with the act of striking.
+
+<!-- P3402183 -->
+The word talit (tadit) is used in two senses, nearness and killing. Because this word has the sense of striking, it agrees with the word for killing. Vidyut (lightning) also has the sense of tadit, because lightning too strikes and kills.
+
+<!-- P3402184 -->
+Thus the tenth section.
+
+<!-- P3402185 -->
+Here the tenth section is concluded.
+
+<!-- P3402186 -->
+Separator.
+
+<!-- P3402187 -->
+Now, in the third chapter, the eleventh section.
+
+<!-- P3402188 -->
+The eleventh section.
+
+<!-- P3402189 -->
+त्वया वयं सुवृधा बृह्मणस्पते स्वार्हा वसु मनुष्याददीमहि (*tvayā vayaṃ suvṛdhā bṛhmaṇaspate svārhā vasu manuṣyādadīmahi*) O Brihmanaspati, through you, the good promoter of growth, may we receive desirable wealth from men. या नो दूरे तडितो या अरात- योऽभि संति जम्भया ता अनप्नसः (*yā no dūre taḍito yā arāta- yo 'bhi santi jambhayā tā anapnasaḥ*) Whatever enemies are far from us or near, crush them and make them formless. त्वया वयं सुवर्धयित्रा बृह्मणस्पते स्पृहणीयानि वसूनि मनु- ष्येभ्य आददीमहि (*tvayā vayaṃ suvardhayitrā bṛhmaṇaspate spṛhaṇīyāni vasūni manu- ṣyebhya ādadīmahi*) Through you, O Brihmanaspati, the good promoter of growth, may we receive desirable riches from men. याश्च नो दूरे तडितो याश्चा- न्तिकेऽरातयोऽदानकर्माणो वा दानप्रज्ञा वा जम्भय (*yāśca no dūre taḍito yāścā- ntike 'rātayo 'dānakarmāṇo vā dānaprajñā vā jambhaya*) Whatever enemies are far from us and whatever are near, who do not give or who have no mind to give, crush them. ता अनप्नसोऽप्न इति रूपनामाप्नोतीति सतो (*tā anapnaso 'pna iti rūpanāmāpnotīti sato*) The formless ones;  Apna is a name for form, because it obtains (a body). विद्युत्र- डिद्भवतीति शाकपूणिः (*vidyutra- ḍidbhavatīti śākapūṇiḥ*) Shakapuni says that lightning is tadit. सा ह्यवताडयति दूराच्च दृश्यतेऽपि त्विदमंत्तिकनामैवाभिप्रेतं स्यात् (*sā hyavatāḍayati dūrācca dṛśyate 'pi tvidamanttikanāmaivābhipretaṃ syāt*) It is seen from afar and strikes down; yet it may be that only a name for nearness is intended here. दूरे चित् सन्तडिदिवाति- रोचसे (*dūre cit santaḍidivāti- rocase*) Though far away, you shine like a tadit. दूरेऽपि सन्नन्तिक इव सन्दृश्यस इति (*dūre 'pi sannantika iva sandṛśyasa iti*) Though far, you are seen as if near. वप्रनामा न्युत्तराण्यष्टादश (*vapranāmā nyuttarāṇyaṣṭādaśa*) The following eighteen are names of the thunderbolt. वप्रः कस्मात् वर्जयतीति सतस्तत्र कुत्स इत्येतत् कृंततेर्ऋषिः कुत्सो भवति कत्ता स्तोमानामित्यौपमन्यवोऽत्राप्यस्य वधकर्मैव भवति तत्सखि इंद्रः शुष्णं जघानेत्यैश्वर्यकर्माण उत्तरे धातवश्चत्वार ईश्वरनामान्युत्तराणि चत्वारि तत्रेन इत्येतत् सनित ऐश्वर्येणेति वा सनितमनेनैश्वर्यमिति वा (*vapraḥ kasmāt varjayatīti satastatra kutsa ityetat kṛntaterṛṣiḥ kutso bhavati kattā stomānāmityaupamanyavo 'trāpyasya vadhakarmaiva bhavati tatsakhi indraḥ śuṣṇaṃ jaghānetyaiśvaryakarmāṇa uttare dhātavaścatvāra īśvaranāmānyuttarāṇi catvāri tatrena ityetat sanita aiśvaryeṇeti vā sanitamanenaiśvaryamiti vā*) Why is it vapra? Because it keeps away (varjayati). Among these, of the word kutsa, Aupamanyava says that the sage Kutsa is so called from the root krit (to cut), as a maker of hymns of praise; here too the sense of killing belongs to it: his friend Indra slew Shushna. The next four roots have the sense of lordship, and the next four are names of the lord. Among these, ina is so called either because it is obtained by lordship, or because lordship is obtained by him. (11)
+
+<!-- P3402190 -->
+Separator.
+
+<!-- P3402191 -->
+‘त्वया वयं सुवृधा बृह्मणस्पते स्वार्हा वसु मनुष्या ददीमहि (*tvayā vayaṃ suvṛdhā bṛhmaṇaspate svārhā vasu manuṣyā dadīmahi*) Through you, O Brihmanaspati, good promoter of growth, may we receive desirable wealth from men. या नो दूरे तळितो या अरातयोऽभि संति जम्भया ता अनप्नसः (*yā no dūre taḷito yā arātayo 'bhi santi jambhayā tā anapnasaḥ*) Whatever enemies are far from us or near, crush them, the formless. त्वया वयं सुवर्धयित्रा बृह्मणस्पते स्पृहणीयानि वसूनि मनुष्येभ्य आददीमहि (*tvayā vayaṃ suvardhayitrā bṛhmaṇaspate spṛhaṇīyāni vasūni manuṣyebhya ādadīmahi*) Through you, O Brihmanaspati, promoter of growth, may we receive desirable riches from men. याश्च नो दूरे तळितो याश्चांतिकेऽरात- योऽदान कर्माणो वादानप्रज्ञा वा जम्भय ता अनप्नसः (*yāśca no dūre taḷito yāścāntike 'rāta- yo 'dāna karmāṇo vādānaprajñā vā jambhaya tā anapnasaḥ*) Whatever enemies, far from us or near, do not give or have no mind to give, crush them, the formless. अप्न इति रूपनामाप्नोतीति सतः (*apna iti rūpanāmāpnotīti sataḥ*) Apna is a name for form, because it obtains (a body). (1)
+
+<!-- P3402192 -->
+The meaning of the Rik त्वया वयं (*tvayā vayaṃ*) (Rigveda Samhita 2-23-8) is:
+
+<!-- P3402193 -->
+O Brihmanaspati, by the help of you who bring us to growth, we obtain the most desired riches from generous men. Whatever enemies, far away or near, defeat and torment us, destroy those enemies who are without rites.
+
+<!-- P3402194 -->
+त्वया वयं सुवर्धयित्रा ब्रह्मणस्पते (*tvayā vayaṃ suvardhayitrā brahmaṇaspate*) O Brahmanaspati, we, ever prospering through you, स्पार्हा वसु मनुष्या ददीवहिं (*spārhā vasu manuṣyā dadīvahiṃ*) may obtain the riches we desire, by your favour, through men. याश्च नो दूरे तळितो याश्चांतिके (*yāśca no dūre taḷito yāścāntike*) Those who are far from us or near, अरातयः अदानकर्माणो वादानप्रज्ञा वा (*arātayaḥ adānakarmāṇo vādānaprajñā vā*) the enemies who give nothing or have no mind to give us anything, जंभयु वा अनप्नसः (*jambhayu vā anapnasaḥ*) paralyse them and make them formless. Apna means form, because आप्नो तीति सतः (*āpno tīti sataḥ*) it obtains (the shape of the body); hence apna is form.
+
+<!-- P3402195 -->
+विद्युत्तळिद्भवतीति शाकपूणिः (*vidyuttaḷidbhavatīti śākapūṇiḥ*) Shakapuni says that lightning is talit. सा ह्यवताडयति दूराच्च दृश्यते (*sā hyavatāḍayati dūrācca dṛśyate*) For it strikes down and is seen from afar. अपि त्विदमन्तिकनामैवाभिप्रेतं स्यात् (*api tvidamantikanāmaivābhipretaṃ syāt*) Yet only a name for nearness may be intended here: दूरे चित् सन्तळिदिवातिरोचसे (*dūre cit santaḷidivātirocase*) though far away, you shine like talit; दूरेऽपि सन्नंतिक इव सन्दृश्यस इति (*dūre 'pi sannantika iva sandṛśyasa iti*) though far, you are seen as if near. (1)
+
+<!-- P3402196 -->
+Acharya Shakapuni holds that the word tadik is also a name for vidyut (lightning), because lightning strikes, that is, hits; and though it is far away it appears as if near. Therefore this word is included among the names for nearness (names of things near). The Rik दूरे चित् संतळि दिवातिरोचते (*dūre cit santaḷi divātirocate*) indicates this meaning, that though far away it appears as if near.
+
+<!-- P3402197 -->
+The Rik given as an example:
+
+<!-- P3402198 -->
+यो विश्वतः सुप्रतीकः सपृज्ञसि दूरे चित्सन्तळिदिवातिरोचसे (*yo viśvataḥ supratīkaḥ sapṛjñasi dūre citsantaḷidivātirocase*) You who are fair of form on all sides, and shine though far away like lightning, रात्र्याश्चिदंघो अति देव पश्यस्यग्ने सख्ये मा रिषामा वयं तव (*rātryāścidaṅgho ati deva paśyasyagne sakhye mā riṣāmā vayaṃ tava*) O god, you see beyond even the darkness of night; O Agni, in your friendship may we not come to harm.
+
+<!-- P3402199 -->
+(Rigveda Samhita 1-94-7)
+
+<!-- P3402200 -->
+Its meaning: O Agni, you shine with a lovely body, evenly in all places without any difference. Though you are very far away, you shine as if near. By your radiance you pierce even the thick darkness of night and shine. Because of your friendship, may we suffer no kind of harm.
+
+<!-- P3402201 -->
+(1) didyut (2) nemi (3) heti (4) namas (5) pavi (6) srika (7) vrika (8) badha (9) vajra (10) arka (11) kutsa (12) kulisha (13) tuja (14) tigma (15) meni (16) svadhiti (17) sayaka (18) परशुः (*paraśuḥ*); these are the list.
+
+<!-- P3402202 -->
+इत्यष्टादश वज्रनामानि (*ityaṣṭādaśa vajranāmāni*) Thus these are eighteen names of the thunderbolt. (20)
+
+<!-- P3402203 -->
+(1) Didyut. The root dyut means to shine (Bhvadi, atmanepada). By the vartika द्युतिगमि जुहोतीनां द्वे च (*dyutigami juhotīnāṃ dve ca*) (Panini sutra 3-2-175, Panini 2) when kvip comes, the root is doubled. By the sutra द्युतिस्वाप्योः संप्रसारणम् (*dyutisvāpyoḥ samprasāraṇam*) (Panini sutra 7-4-67) the reduplicative syllable takes samprasarana. It shines because of its brilliant lustre. The root also, when kvip comes, takes the intended form because it belongs to the prishodara group. It shines, thus didyut. Because it cuts enemies, the thunderbolt is denoted by the word didyut. Examples: अस्तेव दिद्युत्त्वेष प्रतीका (*asteva didyuttveṣa pratīkā*) (Rigveda Samhita 1-5-10-4); यत्रा वो दिद्युद्रवति (*yatrā vo didyudravati*) (Rigveda Samhita 2-4-2-1); यूतेदिद्युदवन्यृष्य (*yūtedidyudavanyṛṣya*) (Rigveda Samhita 5-4-13-3).
+
+<!-- P3402204 -->
+(2) Nemi. The root ni means to lead. By the sutra नियो मिः (*niyo miḥ*) (Unadi 4-43) the suffix mi. With that as cause, guna of the root vowel i. नयति शत्रून् विनाशम् (*nayati śatrūn vināśam*) it brings enemies to destruction; the meaning is that by it the enemy is made to obtain ruin. Or the root nam means to bend. In the Veda, by the Bhashya-varttika गमादिभ्यो दर्शनात् (*gamādibhyo darśanāt*) the suffix ki is added to it. As it is said to behave like the perfect, when the root is doubled, by the sutra अत एकहल्मध्ये (*ata ekahalmadhye*) (Panini sutra 6-4-120) there is e in place of a and loss of the reduplicative syllable. Here the causative sense is included: it makes enemies bend. Example: अरिष्टनेमिं पृतनाजमाशुम् (*ariṣṭanemiṃ pṛtanājamāśum*) (Rigveda Samhita 8-8-36-1).
+
+<!-- P3402205 -->
+(3) Heti. To the root han, meaning to injure, or the root hi, by the sutra ऊतियूति जूति सातिहेति कीर्तियश्च (*ūtiyūti jūti sātiheti kīrtiyaśca*) (Panini sutra 3-3-97) when ktin comes, the n of the root han is replaced by i, and guna of the root hi is irregularly established. By it enemies are killed, victory is obtained by it, or wealth is increased; this is the meaning. Example: ब्रह्मद्विषे तपुषि हेतिमस्य (*brahmadviṣe tapuṣi hetimasya*) (Rigveda Samhita 3-2-4-2).
+
+<!-- P3402206 -->
+(4) नमः (*namaḥ*) Namas. The suffix asun after the root nam; it becomes a word ending in s, namas. Its meaning is to be understood as for the word nemi. For an example, look in the synonyms of vajra.
+
+<!-- P3402207 -->
+(5) Pavi. To the root pavi, meaning motion, by the sutra अचइः (*acaiḥ*) (Unadi 4-134) the suffix i. It goes towards the enemy; by it fame is obtained; this is the meaning. Example: सृकं संशाय पविमिंद्र तिग्मम् (*sṛkaṃ saṃśāya pavimindra tigmam*) (Rigveda Samhita 8-8-32-2). The words srika and tigma are here words of action.
+
+<!-- P3402208 -->
+(6) Srika. To the root sri, meaning motion, by the sutra सृव्रभूसुषिमुषिभ्यः कक् (*sṛvrabhūsuṣimuṣibhyaḥ kak*) (Unadi 3-49) the suffix ka. Because it has a k marker, guna does not come. The nigama stated before is itself the example.
+
+<!-- P3402209 -->
+(7) Vrika. वृक-आदाने (*vṛka-ādāne*) (Bhvadi-3) by the sutra इगुपधज्ञाप्रीकिरः कः (*igupadhajñāprīkiraḥ kaḥ*) (Panini sutra 3-1-135), since it has an ik-vowel before the final consonant, the suffix ka. Ka goes, and a remains. Because of the k marker there is no guna: it takes the life of the enemy. Even if ka is added to the root vraj, it takes the resulting form because it belongs to the prishodara group. Its meaning is to be understood as for the word heti. An example is to be sought.
+
+<!-- P3402210 -->
+(8) Badha. The suffix ghan after the root badh. By the sutra जनिवध्योश्च (*janivadhyośca*) (Panini sutra 7-3-35) the prohibition of vriddhi comes. Its meaning is to be understood as for the word heti. Example: वृत्रस्य यद् भृष्टिमता बधेन (*vṛtrasya yad bhṛṣṭimatā badhena*) (Rigveda Samhita 1-4-14-5); इंद्रो अस्या अववधर्जभार (*indro asyā avavadharjabhāra*)
+
+<!-- P3402211 -->
+(9) Vraja. The root vraj means to go (Bhvadi, parasmaipada). By the sutra ऋज्रेंद्र— (*ṛjrendra—*) (Unadi 2-27) the suffix ran comes and the word is irregularly formed. Or the causative nic after the root vri, and then the suffix rak; guna; when it comes with r following, the r is lost. It separates enemies from their lives. Some give this root the sense of destruction; then it means that it destroys enemies. Example: त्वष्टास्मै वज्रं स्वर्यंततक्षः (*tvaṣṭāsmai vajraṃ svaryantatakṣaḥ*) (Rigveda Samhita 1-2-36-2).
+
+<!-- P3402212 -->
+(10) Arka. The root arch means to worship. By the sutra कृदाधारार्चिकलिभ्यः कः (*kṛdādhārārcikalibhyaḥ kaḥ*) (Unadi 3-38) the suffix ka. By the sutra चोः कुः (*coḥ kuḥ*) (Panini sutra 8-2-30) the letter c is replaced by k. Example: इंद्रः पर्भिदातिरद्दासमर्कैः (*indraḥ parbhidātiraddāsamarkaiḥ*) (Rigveda Samhita 3-2-15-1).
+
+<!-- P3402213 -->
+(11) Kutsa. To the root krit, meaning to cut, by the sutra स्तुवृष्टिकृत्यृपिभ्यः कित् (*stuvṛṣṭikṛtyṛpibhyaḥ kit*) (Unadi 3-63) the suffix sa; by the rule of manifoldness the a of the root becomes u. The thunderbolt cuts enemies. Or the root kutsa, meaning to throw (Churadi, atmanepada), with ghan; by it he throws enemies far away. Example: सद्यो दस्यन् प्रमृण कुत्सेन (*sadyo dasyan pramṛṇa kutsena*) (Rigveda Samhita 3-5-99-2). Here, because it is Vedic, the letter y has come in addition.
+
+<!-- P3402214 -->
+(12) Kulisha. In the sense that it makes even the family mountains small by cutting their wings, with the word kula as the first member, to the root sho, meaning to make thin, by the sutra आतोनुपसर्गे कः (*ātonupasarge kaḥ*) (Panini sutra 3-2-3) the suffix ka; when the root takes a, by the sutra अतोलोपः (*atolopaḥ*) there is loss. Because it is read in the prishodara group, the a of la becomes i. Or the root shad, meaning to cut (Bhvadi, Tudadi, parasmaipada), with the causative sense included, with the word kula as the first member, by the sutra अन्येष्वपि दृश्यते (*anyeṣvapi dṛśyate*) (Panini sutra 3.2-101) the suffix da; since it has a d marker,
+
+<!-- P3402215 -->
+the ti of the root is lost (ad); as before, a becomes i. The end of a cloud or the high part of a mountain is called kula. To sharpen it is the thunderbolt. Example: स्कंधा सीव कुलिशेनाविवृक्णहिः (*skandhā sīva kuliśenāvivṛkṇahiḥ*) (Rigveda Samhita).
+
+<!-- P3402216 -->
+(13) तुजः (*tujaḥ*) Tuja. To the root tuj, meaning to injure, because it is read in the pachadi group, the suffix ach. Its meaning is to be understood as for the word heti. An example is to be sought.
+
+<!-- P3402217 -->
+(14) Tigma. तिज-निशाने (*tija-niśāne*) of the Churadi class. By the sutra युजिरुचि तिजां कुश्च (*yujiruci tijāṃ kuśca*) (Unadi 1-143) the suffix mak. Change to k (the letter g). It is that which is made sharp. Madhava's commentary says: from the root tij, meaning enthusiasm, comes the word tigma; it fills fighters with enthusiasm. Example: वि तिग्मेन वृषभेणा पुरोभेत् (*vi tigmena vṛṣabheṇā purobhet*) (Rigveda Samhita 1-3-3-4).
+
+<!-- P3402218 -->
+(15) Meni. To the root man, meaning splendour, by the Bhashya-varttika उत्सर्गतश्छंदसि गमादिभ्यो दर्शनात् (*utsargataśchandasi gamādibhyo darśanāt*) the suffix ki. By its behaving like the perfect, doubling, loss of the reduplicative syllable, and e. Since it is a weapon, it is desired. Or to the root min, meaning to injure, by the sutra वीज्यात्वरिभ्यः (*vījyātvaribhyaḥ*) (Unadi 4-44) the prescribed suffix ni comes to it by the rule of manifoldness. Guna. Its meaning is understood as for the word heti. An example is to be sought.
+
+<!-- P3402219 -->
+(16) Svadhiti. With the word sva as the first member, the suffix ktin after the root dhi, meaning to hold. By it one's own wealth is held. Example: न स्वदितिर्वनन्वति (*na svaditirvananvati*) (Rigveda Samhita 6-2-12-4).
+
+<!-- P3402220 -->
+(17) Sayaka. षोऽन्तकर्मणि (*ṣo 'ntakarmaṇi*) (Divadi, parasmaipada). The suffix nvul; it is replaced by aka. Because it has an n marker, vriddhi. By the sutra आतोयुक् चिण्कृतोः (*ātoyuk ciṇkṛtoḥ*) (Panini sutra 7-3-33) the augment yuk comes. That which brings an end to enemies (a destroyer); or nvul after the root shin, meaning to bind. Vriddhi; replacement by ay. It makes wealth and the like firm, as if tied. Example: “पुरीषिणं सायकेना हिरण्ययुम् (*purīṣiṇaṃ sāyakenā hiraṇyayum*)” (Rigveda Samhita 8-1-5-5)
+
+**Progress note:** Done through PDF page 422
