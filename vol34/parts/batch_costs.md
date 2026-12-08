@@ -12,3 +12,4 @@
 | repair windows 28-33 | agent sonnet | 125,144 tokens | |
 | windows 34-38 | agent sonnet | (pending) | |
 | windows 39-43 | agent sonnet | (pending) | |
+| windows 44-48 | agent sonnet | (pending) | |
