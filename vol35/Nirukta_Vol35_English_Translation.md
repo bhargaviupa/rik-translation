@@ -10108,4 +10108,116 @@ He explains the meaning of the mantra. वर्प (*varpa*) Varpa is read amon
 <!-- P3503334 -->
 स्तुषेय्यं पुरुवर्पसमृभ्वमिनतम माप्त्यमाप्त्यानां । (*stuṣeyyaṃ puruvarpasamṛbhvaminatama māptyamāptyānāṃ |*) I would praise him of many forms, the Ribhu, the most mighty, the Aptya among the Aptyas; आ दर्षते शवसा सप्त दानून् प्रसाक्षते प्रतिमानानि भूरि ॥ (*ā darṣate śavasā sapta dānūn prasākṣate pratimānāni bhūri ‖*) with strength he shatters the seven Danus and overcomes the many rivals. (6)
 
-**Progress note:** Done through PDF page 536
+<!-- done W0106 (PDF pp. 536-540) -->
+<!-- P3503335 -->
+Indra, who by his power split the seven chief demons, Vritra, Namuchi, Kuyava and others, or the clouds; who can withstand the exceeding strength of enemies, or can assail and seize the enemies' impregnable places; who is worthy of praise, who can assume many forms, who is exceedingly radiant, lord of all, and among the gods who are to be invoked with prayer is the most exceedingly entreated: that Indra I praise.
+
+<!-- P3503336 -->
+Explaining the word Aptyanam in this verse, Yaska has given an etymology for this verse.
+
+<!-- P3503337 -->
+आप्त्यः (*āptyaḥ*) Aptya. आप्त्य आप्नोतेः (*āptya āpnoteḥ*) Aptya is from the root apnoti (to obtain). तेषामेषा निपातो भवत्र्यैंद्र्यमृचि (*teṣāmeṣā nipāto bhavatryaindryamṛci*) Of these there is this particle in the verse addressed to Indra. स्तुषेय्यं पुरुवर्पसमृभ्वमिनतमाप्त्यमाप्त्यानां (*stuṣeyyaṃ puruvarpasamṛbhvaminatamāptyamāptyānāṃ*) I would praise him of many forms, the Ribhu, the most mighty, the Aptya among the Aptyas; आ दर्षते शवसा सप्तदानून् प्रसाक्षते प्रतिमानानि भूरि (*ā darṣate śavasā saptadānūn prasākṣate pratimānāni bhūri*) with strength he shatters the seven Danus and overcomes the many rivals. स्तोतव्यं बहुरूपमु- रुभूतमिश्वरतमाप्तव्यमाप्त्यानामादृणाति यु (*stotavyaṃ bahurūpamu- rubhūtamiśvaratamāptavyamāptyānāmādṛṇāti yu*) He who is to be praised, of many forms, greatly become, the most lordly, to be attained among those to be attained, shatters; शवसा बलेन सप्त दात्यानिति वा सप्त दानवानिति वा (*śavasā balena sapta dātyāniti vā sapta dānavāniti vā*) with strength, that is with force, the seven daityas, or the seven danavas; प्रसाक्षते प्रतिमानानि बहूनि (*prasākṣate pratimānāni bahūni*) he overcomes the many rivals.
+
+<!-- P3503338 -->
+(Ni. 11-2-1)
+
+<!-- P3503339 -->
+The word Aptya is formed from the root apluri vyaptau (to pervade). This word is used here incidentally in the present verse, which is addressed to Indra.
+
+<!-- P3503340 -->
+स्तुषेय्यं पुरुवर्पसमृभ्वं (*stuṣeyyaṃ puruvarpasamṛbhvaṃ*) स्तोतव्यं बहुरूपमुरुभूतमीश्वरतमं (*stotavyaṃ bahurūpamurubhūtamīśvaratamaṃ*) That is: to be praised, of many forms, greatly become, the most lordly. The words in this line and those in the next line are adjectives describing the qualities of Indra. Indra is worthy of being praised. Since Indra is a god of great glory, all people praise him. Indra can assume many forms. As the Vedic sentence इंद्रोमायाभिः पुरुरूप ईयते (*indromāyābhiḥ pururūpa īyate*) says, Indra by his power or glory is able to assume whatever forms he wishes. They say that ऋभ्वं (*ṛbhvaṃ*) means उरुभूतं (*urubhūtaṃ*). The meaning is one who has a great form, or one who has an excellent glory.
+
+<!-- P3503341 -->
+इनतमं आप्त्यं आप्त्यानां (*inatamaṃ āptyaṃ āptyānāṃ*) ईश्वरतमं आप्तव्यं आप्तव्यानां (*īśvaratamaṃ āptavyaṃ āptavyānāṃ*) That is: the most lordly, to be attained among those to be attained. Ina means master, lord, ruler. Inatama means the exceeding or most excellent ruler, the one who is master of all. Apta means one worthy to be attained, that is, one whom people desire to obtain, or desire to come to them, or to come near them. Among the gods endowed with such qualities, Indra is आप्तव्यं (*āptavyaṃ*) most exceedingly desired to be near them. That is, people desire that Indra, being near, should hear their praises and grant them the wishes they want; therefore people long for Indra more than for all other gods. This is the chief sense.
+
+<!-- P3503342 -->
+आ दर्षते शवसा सप्त दानून् (*ā darṣate śavasā sapta dānūn*) आ दृणाति यः शवसा बलेन सप्त दात्यानिति वा सप्त दानवानिति वा (*ā dṛṇāti yaḥ śavasā balena sapta dātyāniti vā sapta dānavāniti vā*) That is: he who shatters with strength, with force, the seven daityas or the seven danavas. Here two kinds of meaning are given for the word danavan. सप्त दात्यान् सप्तसर्पण शीलान् वृष्ट्युदकप्रदात्यान् मेघान् (*sapta dātyān saptasarpaṇa śīlān vṛṣṭyudakapradātyān meghān*) That is: the seven daityas are the clouds that move in seven ways and give rain-water. One meaning is thus: the clouds that move in the sky, that give, that is shower, rain-water. Or दानवानिति वा (*dānavāniti vā*) the danavas: the sons born of the woman named Danu, one of the wives of the sage Kashyapa, are called danavas. Because these are of evil nature, it is the custom to say that they belong to the group of asuras. Therefore the sense of this sentence is: Indra by his power and strength splits the moving clouds, or the asuras called danavas.
+
+<!-- P3503343 -->
+प्रसाक्षते प्रतिमानानि भूरि (*prasākṣate pratimānāni bhūri*) प्र साक्षते प्रतिमानानि बहूनि (*pra sākṣate pratimānāni bahūni*) The many rivals are overcome. Since it is said here साक्षतिराप्नोति कर्मा (*sākṣatirāpnoti karmā*) (sakshati is a verb of obtaining), prasakshate means he approaches, that is, he approaches and defeats. The sense is that Indra overcomes the strength and power of many asuras, or approaches the places of the asuras and conquers them.
+
+<!-- P3503344 -->
+Thus the twenty-first section in the eleventh adhyaya of the Nirukta commentary composed by the sage Yaska is concluded.
+
+<!-- P3503345 -->
+Now the twenty-second section (khanda)
+
+<!-- P3503346 -->
+The twenty-second section
+
+<!-- P3503347 -->
+अथातो मध्यस्थाना स्त्रियस्तासामदितिः प्रथमागामिनी भवत्यदि- तिर्व्याख्याता तस्या एषा भवति (*athāto madhyasthānā striyastāsāmaditiḥ prathamāgāminī bhavatyadi- tirvyākhyātā tasyā eṣā bhavati*) Now next, the female deities of the middle region. Among them Aditi comes first; Aditi has been explained; of her there is this verse. (22)
+
+<!-- P3503348 -->
+अथातो मध्यस्थानाः स्त्रियः (*athāto madhyasthānāḥ striyaḥ*) Now next, the female deities of the middle region.
+
+<!-- P3503349 -->
+The explanation of Vibhu and the others, which are plural and denote the groups of middle-region deities, is finished. Now, because what is distinguished by gender will be explained, the word atha indicates a new topic. The meaning is that the women who have the middle region as their place will now be specified.
+
+<!-- P3503350 -->
+तासामदितिः प्रथमूगामिनी भवति (*tāsāmaditiḥ prathamūgāminī bhavati*) Among them Aditi comes first. अदितिः व्याख्याता (*aditiḥ vyākhyātā*) Aditi has been explained. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this verse. (22)
+
+<!-- P3503351 -->
+Among them Aditi presents herself first. Her etymology was given earlier as "अदीना देवमाता (*adīnā devamātā*)" (Ni. 2-22), that is, Aditi is the unimpaired mother of the gods. The mantra that follows sets forth the praise of Aditi.
+
+<!-- P3503352 -->
+Here the twenty-second section in the eleventh adhyaya of the Nirukta composed by the sage Yaska is completed.
+
+<!-- P3503353 -->
+Now the twenty-third section (khanda)
+
+<!-- P3503354 -->
+The twenty-third section
+
+<!-- P3503355 -->
+दक्षस्य वादिते जन्मनि व्रते राजाना मित्रावरुणा विवासति (*dakṣasya vādite janmani vrate rājānā mitrāvaruṇā vivāsati*) अतूर्तपंथाः पुरुरथो अर्यमा सप्तहोता विषुरूपेषु जन्मसु (*atūrtapanthāḥ pururatho aryamā saptahotā viṣurūpeṣu janmasu*) (Rigveda Samhita 10-64-5) Of Daksha, or of Aditi, in birth and in rite, she serves the royal Mitra and Varuna; Aryaman of unobstructed path, of many chariots, with seven hotris, in manifold forms of birth. दक्षस्य वादिते जन्मनि व्रते कर्मणि राजानौ मित्रावरुणौ परिचरसि (*dakṣasya vādite janmani vrate karmaṇi rājānau mitrāvaruṇau paricarasi*) In the birth of Daksha or of Aditi, in the rite, that is in the act, you attend the royal Mitra and Varuna. विवासतिः परिचर्यायां हविष्मां आविवासतीत्या (*vivāsatiḥ paricaryāyāṃ haviṣmāṃ āvivāsatītyā*) Vivasati is in the sense of attending, as in "he who has the oblation attends"; or it is from the root ashas (to wish): the fused word that follows (shastervarturtapantha) gives in English: or from ashas, and aturtapantha. अत्वरमाणपंथा बहुरथोऽर्यमादित्योऽरी- न्नियच्छति (*atvaramāṇapanthā bahuratho 'ryamādityo 'rī- nniyacchati*) One whose path is not hurried; of many chariots; Aryaman, the Aditya, restrains the enemies. सप्तहोता सप्तास्मै रश्मयो रसानभि संनामयंति सप्तैन- मृषयः स्तुवंतीति वा (*saptahotā saptāsmai raśmayo rasānabhi saṃnāmayanti saptaina- mṛṣayaḥ stuvantīti vā*) Saptahota: to him seven rays bend the saps down, or seven sages praise him. विषमरूपेषु जन्मसु कर्मसूदेयेष्वादित्यो दक्ष इत्याहुरादित्यमध्ये च स्तुतोऽदितिर्दाक्षायणे अदितेर्दक्षो अजायत दक्षाद्वादितिः परीति च (*viṣamarūpeṣu janmasu karmasūdeyeṣvādityo dakṣa ityāhurādityamadhye ca stuto 'ditirdākṣāyaṇe aditerdakṣo ajāyata dakṣādvāditiḥ parīti ca*) In unequal forms, in births, in the rising rites. They say the Aditya is Daksha, and he is praised in the midst of the Adityas; Aditi is the daughter of Daksha, and "from Aditi Daksha was born, and from Daksha Aditi was born". तत्कथमुपपद्येत समानजन्मानौ स्याता- मित्यपि वा (*tatkathamupapadyeta samānajanmānau syātā- mityapi vā*) How can that be reconciled? They may be of the same birth; or else, देवधर्मेणेतरेतर जन्मानौ स्यातामितरे‍तप्रकृती (*devadharmeṇetaretara janmānau syātāmitaretaprakṛtī*) by the nature of gods they may be born each from the other, each the source of the other. अग्निरस्यदितिरुच्यते तस्मैषा भवति (*agnirasyaditirucyate tasmaiṣā bhavati*) Agni too is called Aditi; of him there is this verse. (23)
+
+<!-- P3503356 -->
+दक्षस्य वादिते जन्मनि व्रते राजाना मित्रावरुणा विवाससि (*dakṣasya vādite janmani vrate rājānā mitrāvaruṇā vivāsasi*) अतूर्त पंथाः पुरुरथो अर्यमा सप्तहोता विषुरूपेषु जन्मसु (*atūrta panthāḥ pururatho aryamā saptahotā viṣurūpeṣu janmasu*) Of Daksha, or of Aditi, in birth and in rite, you serve the royal Mitra and Varuna; Aryaman of unobstructed path, of many chariots, with seven hotris, in manifold forms of birth. (Rigveda Samhita 8-2-6)
+
+<!-- P3503357 -->
+He cites the mantra that sets forth the praise of Aditi. O goddess presiding over the morning, when you gave birth at the rising of the sun, by that you pervade the day and night, which belong to Mitra and Varuna. Among those lords of all the worlds, Daksha, that is the sun, of constant course, of manifold movement, dispeller of darkness, accompanied by seven rays, rises in many forms.
+
+<!-- P3503358 -->
+दक्षस्य वादिते जन्मनि व्रते कर्मणि राजानौ मित्राव- रुणौ परिचरसि (*dakṣasya vādite janmani vrate karmaṇi rājānau mitrāva- ruṇau paricarasi*) In the birth of Daksha or of Aditi, in the rite, that is in the act, you attend the royal Mitra and Varuna. विवासतिः परिचर्यायां (*vivāsatiḥ paricaryāyāṃ*) Vivasati is in the sense of attending, as in हविष्मां आविवासति (*haviṣmāṃ āvivāsati*) (he who has the oblation attends). आशास्ते वा (*āśāste vā*) Or it is from ashas (to wish). अतूर्तपंथा अत्वरमाणपंथाः (*atūrtapanthā atvaramāṇapanthāḥ*) Aturtapantha means one whose path is not hurried. बहुरथोऽर्यमाऽऽदित्योऽरी- न्नियच्छति (*bahuratho 'ryamā ' 'dityo 'rī- nniyacchati*) Of many chariots; Aryaman, the Aditya, restrains the enemies. सप्तहोता (*saptahotā*) Saptahota: सप्तास्मै रश्मयो ऽसानभिस- न्नमयंति (*saptāsmai raśmayo 'sānabhisa- nnamayanti*) to him seven rays bend down the saps; सप्तैनमृषयः स्तुवंतीति वा (*saptainamṛṣayaḥ stuvantīti vā*) or seven sages praise him. विषमरूपेषु जन्मसु कर्मसूदयेषु (*viṣamarūpeṣu janmasu karmasūdayeṣu*) In unequal forms, in births, in the rising rites.
+
+<!-- P3503359 -->
+He explains the sense of the mantra. O Aditi, when the sun was born from you, he engaged in action as soon as he was born, and therefore became lord of the world. By this you attend those Mitra and Varuna. He shows scriptural authority that the root vivasati has the sense of attending. The sense of the mantra is: O Agni, show kindness to those who serve you. Or the meaning is that you wish that my sons too may be engaged in service to the world in the same way. It is well known that the seven rays of the Aditya draw up the saps. Or the meaning is one who is praised by the seven sages.
+
+<!-- P3503360 -->
+आदित्यो दक्ष इत्याहुरादित्यमध्ये च स्तुतः (*ādityo dakṣa ityāhurādityamadhye ca stutaḥ*) They say Daksha is the Aditya, and he is praised in the midst of the Adityas.
+
+<!-- P3503361 -->
+Because he is praised in the midst of the Adityas in mantras such as "Tuvijato vapuno daksho vamsah" (Rigveda Samhita 2-7-6-1), those who know the truth of the deities say that Daksha means the Aditya.
+
+<!-- P3503362 -->
+अदिति दाक्षायणे (*aditi dākṣāyaṇe*) Aditi is the daughter of Daksha. अदितेर्दक्षो अजायत दक्षाद्वदिति परि इतिच (*aditerdakṣo ajāyata dakṣādvaditi pari itica*) From Aditi Daksha was born, and from Daksha Aditi, thus too. (Rigveda Samhita 8-3-1-4)
+
+<!-- P3503363 -->
+तत्कथमुपपद्येत (*tatkathamupapadyeta*) How can that be reconciled?
+
+<!-- P3503364 -->
+He explains the objection that arises here. The tradition-keepers say that Dakshayani, the daughter of Daksha, is Aditi. In the mantra it appears still more contradictory: Daksha was born from Aditi, and the mantra says that Aditi took birth from Daksha. In the present mantra it is said that the Aditya who is Daksha was born from Aditi. Since these statements contradict one another, how is it to be decided? Such is the objection.
+
+<!-- P3503365 -->
+समानजन्मानौ स्याताव् (*samānajanmānau syātāv*) They may be of the same birth.
+
+<!-- P3503366 -->
+They may be born at one time. That is, after the dawn comes the rising of the sun, and because of the sunrise there is the time of dawn. Since they thus depend on each other, it is consistent.
+
+<!-- P3503367 -->
+अपि वा (*api vā*) Or else, देवधर्मेणेतरेतरजन्मानौ स्यातामितरेतर प्रकृती (*devadharmeṇetaretarajanmānau syātāmitaretara prakṛtī*) by the nature of gods they may be born each from the other, each the source of the other.
+
+<!-- P3503368 -->
+Or, because these are gods and have great glory, it can be said of Daksha, in relation to Aditi, that he is both cause and effect. Janma means effect; prakriti means cause.
+
+<!-- P3503369 -->
+अग्निरप्यदितिरुच्यते (*agnirapyaditirucyate*) Agni too is called Aditi. तस्यैषा भवति (*tasyaiṣā bhavati*) Of him there is this verse. (23)
+
+<!-- P3503370 -->
+He shows that because Agni too is denoted by the word Aditi, the statement is not exclusive. The mantra that follows sets forth the praise of Agni, who is signified by the word Aditi.
+
+<!-- P3503371 -->
+दक्षस्य वादिते जन्मनि व्रते राजाना मित्रावरुणा विवाससि (*dakṣasya vādite janmani vrate rājānā mitrāvaruṇā vivāsasi*) अतूर्तपंथाः पुरुरथो अर्यमा सप्त- होता विषुरूपेषु जन्मसु (*atūrtapanthāḥ pururatho aryamā sapta- hotā viṣurūpeṣu janmasu*) Of Daksha, or of Aditi, in birth and in rite, you serve the royal Mitra and Varuna; Aryaman of unobstructed path, of many chariots, with seven hotris, in manifold forms of birth. (3)
+
+**Progress note:** Done through PDF page 540
