@@ -10328,4 +10328,170 @@ The twentieth section
 <!-- P3403363 -->
 आ घा ता गच्छानुत्तरा युगानि यत्र जामयः कृण्वन्नजामि (*ā ghā tā gacchānuttarā yugāni yatra jāmayaḥ kṛṇvannajāmi*) Surely those later ages will come, in which sisters will do what is not proper for sisters. उप बर्बृहि वृषभाय बाहुमन्य- मिच्छस्व सुभगे पतिं मत् (*upa barbṛhi vṛṣabhāya bāhumanya- micchasva subhage patiṃ mat*) Lay your arm as a pillow for a bull; seek, fortunate one, a husband other than me. (Rigveda Samhita 10-10-10)
 
-**Progress note:** Done through PDF page 571
+<!-- done W0115 (PDF pp. 572-577) -->
+<!-- P3403364 -->
+आगमिष्यंति तान्युत्तराणि युगानि यत्र जामयः करि- ष्यंत्यजामिकर्माणि (*āgamiṣyanti tānyuttarāṇi yugāni yatra jāmayaḥ kari- ṣyantyajāmikarmāṇi*) Those later ages will come in which sisters will do deeds not proper to kin. जाम्यतिरेकनाम (*jāmyatirekanāma*) Jami is a name of excess. बालिशस्य वास- मानजातीयस्य वोपजन उपधेहि वृषभाय बाहु- मन्यमिच्छस्व सुभगे पतिं मदिति व्याख्यातं (*bāliśasya vāsa- mānajātīyasya vopajana upadhehi vṛṣabhāya bāhu- manyamicchasva subhage patiṃ maditi vyākhyātaṃ*) Of a foolish one, or of one of the same kind, near by: place your arm for the bull; seek, fortunate one, a husband other than me; this has been explained. (20)
+
+<!-- P3403365 -->
+जामिः (*jāmiḥ*) Jami (46)
+
+<!-- P3403366 -->
+आ घा ता गच्छानुत्तरा युगानि यत्र जामयः कृण्वन्नजामि (*ā ghā tā gacchānuttarā yugāni yatra jāmayaḥ kṛṇvannajāmi*) Surely those later ages will come, in which sisters will do what is not proper for sisters. उप बर्बृहि वृषभाय बाहुमन्यमिच्छस्व सुभगे पतिं मत् (*upa barbṛhi vṛṣabhāya bāhumanyamicchasva subhage patiṃ mat*) Lay your arm as a pillow for a bull; seek, fortunate one, a husband other than me.
+
+<!-- P3403367 -->
+(Rigveda Samhita 10-10-10)
+
+<!-- P3403368 -->
+Its meaning: O Yami, times will come in future in which sisters will make husbands of men who are not their brothers. Therefore, O beautiful one, desire and choose as your husband one other than myself. Making your arm a pillow for that man, who has the power to fulfil your desire, give him pleasure.
+
+<!-- P3403369 -->
+The word जामि (*jāmi*) has the meaning of a kinsman, and also the meanings sister (the female born of the same mother) and fool. अजामि (*ajāmi*) means an act done by those who are not kinsmen, an act performed mutually; that is, before marriage the husband and wife have no relation whatever. The family of the bride is one, the family of the bridegroom another. It is the custom that people of different families thus choose each other and marry. This kind of act too is called jami. अजामि (*ajāmi*) means the act that is the opposite of that; that is, where the bride and the bridegroom are of the same family, and moreover are brother and sister, their marriage is forbidden. This kind of forbidden act is called ajami. In the verse under discussion it is indicated that a time will come in future when brothers and sisters will perform the forbidden act of sexual union. That is, now (in the time of the seer) the act of sexual union between brother and sister is forbidden. उत्तरोत्तर (*uttarottara*) means that later, in the Kali age, they will be attached to this kind of sexual union (taking place between brother and sister). Such a time will come in future. Therefore the seer describes: O fair-limbed one, leaving me, choose as husband another man who will satisfy you with the pleasure of love, give him shelter in the pillow of your arm, and enjoy the delight of love with him.
+
+<!-- P3403370 -->
+इति विंशः खंडः (*iti viṃśaḥ khaṇḍaḥ*) Thus ends the twentieth section
+
+<!-- P3403371 -->
+Here the twentieth section is concluded
+
+<!-- P3403372 -->
+Separator 36 **NOTE**
+
+<!-- P3403373 -->
+अथ एकविंशः खंडः (*atha ekaviṃśaḥ khaṇḍaḥ*) Now the twenty-first section
+
+<!-- P3403374 -->
+The twenty-first section
+
+<!-- P3403375 -->
+द्यौर्मे पिता जनिता नाभिरत्र बंधुर्मे माता पृथिवी महीयं (*dyaurme pitā janitā nābhiratra bandhurme mātā pṛthivī mahīyaṃ*) Heaven is my father, the begetter; the navel is here, my kinsman; this great earth is my mother. उत्तानयोश्चम्वो (*uttānayoścamvo*) 3 **NOTE** र्योनिरंतरत्रा पिता दुहितुर्गर्भमाधात् (*ryonirantaratrā pitā duhiturgarbhamādhāt*) Between the two outstretched bowls is the womb; there the father placed the embryo of the daughter. (Rigveda Samhita 1-164-33) द्यौर्मे पिता पाता वा पालयिता वा जनयिता नाभिरत्र बंधुर्मे माता पृथिवी महतीयं (*dyaurme pitā pātā vā pālayitā vā janayitā nābhiratra bandhurme mātā pṛthivī mahatīyaṃ*) Heaven is my father, either protector or sustainer or begetter; the navel is here, my kinsman; this earth is my great mother. बंधुः संबंध- नान्नाभिः (*bandhuḥ sambandha- nānnābhiḥ*) Bandhu, kinsman, because of connection; nabhi, the navel, because of binding together. संनहनान्नाभ्या संनद्धा गर्भा जायंत इत्याहु- रेतस्मादेव (*saṃnahanānnābhyā saṃnaddhā garbhā jāyanta ityāhu- retasmādeva*) They say that embryos are born bound together by the navel; for this very reason ज्ञातीन् सनाभय इत्याचक्षते (*jñātīn sanābhaya ityācakṣate*) they call relatives sanabhayah, of the same navel, सबंधवः इति च ज्ञातिः संज्ञानात् (*sabandhavaḥ iti ca jñātiḥ sañjñānāt*) and sabandhavah, kinsmen; a jnati, relative, is so called from knowing one another. उत्तानयोश्चम्वो (*uttānayoścamvo*) 3 र्योनिरंतः (*ryonirantaḥ*) The womb is between the two outstretched bowls. उत्तान उत्त्रतान ऊर्ध्वतानो वा (*uttāna uttratāna ūrdhvatāno vā*) Uttana means stretched out, or stretched upward. तत्र पिता दुहितु- र्गर्भं दधाति पर्जन्यः पृथिव्याः (*tatra pitā duhitu- rgarbhaṃ dadhāti parjanyaḥ pṛthivyāḥ*) There the father, Parjanya, places the embryo of the daughter, the earth. शंयुः सुखयुः (*śaṃyuḥ sukhayuḥ*) Shamyu means one who joins happiness. अथा नः शंयोररपो दधात (*athā naḥ śaṃyorarapo dadhāta*) And so, give us the happiness and removal of evil. (Rigveda Samhita 10-15-4) रपो रिप्रमिति पापनामनी भवतः (*rapo ripramiti pāpanāmanī bhavataḥ*) Rapas and ripra are two names of sin. शमनं च रोगाणां यौवनं च (*śamanaṃ ca rogāṇāṃ yauvanaṃ ca*) The allaying of diseases and the keeping off of भयानामथापि शंयुर्बार्हस्पत्य उच्यते (*bhayānāmathāpi śaṃyurbārhaspatya ucyate*) fears. Moreover Shamyu is called the son of Brihaspati. तच्छंयोरावृणीमहे गातुं यज्ञाय गातुं यज्ञ- पतय इत्यपि निगवो भवति (*tacchaṃyorāvṛṇīmahe gātuṃ yajñāya gātuṃ yajña- pataya ityapi nigavo bhavati*) There is also a Vedic passage: we choose that happiness, a going for the sacrifice, a going for the lord of the sacrifice. गमनं यज्ञाय गमनं यज्ञपतये (*gamanaṃ yajñāya gamanaṃ yajñapataye*) Going for the sacrifice, going for the lord of the sacrifice. (21)
+
+<!-- P3403376 -->
+Separator
+
+<!-- P3403377 -->
+पिता (*pitā*) Pita (47)
+
+<!-- P3403378 -->
+द्यौर्मे पिता जनिता नाभिरत्र बंधुर्मे माता पृथिवी महीयं (*dyaurme pitā janitā nābhiratra bandhurme mātā pṛthivī mahīyaṃ*) Heaven is my father, the begetter; the navel is here, my kinsman; this great earth is my mother. उत्तानयोश्चम्वो (*uttānayoścamvo*) 3 **NOTE** र्योनिरंतरत्रा पिता दुहितुर्गर्भमाधात् (*ryonirantaratrā pitā duhiturgarbhamādhāt*) Between the two outstretched bowls is the womb; there the father placed the embryo of the daughter.
+
+<!-- P3403379 -->
+(Rigveda Samhita 1-164-33)
+
+<!-- P3403380 -->
+Its meaning: The world of heaven is for me the protector and the cause of birth. This earth, which is a kinsman to all and is extended, is in the form of mother to me. In the atmosphere, the place of the maker of all beings, in the middle between this heaven and earth, which are stretched upward and are like a bowl, the means of enjoyment, the Sun has placed the water, which is the embryo, **NOTE**.
+
+<!-- P3403381 -->
+द्यौर्मे पिता पाता वा पालियिता वा जनयिता ना- भिरत्र बंधुर्मे माता पृथिवी महतीयं (*dyaurme pitā pātā vā pāliyitā vā janayitā nā- bhiratra bandhurme mātā pṛthivī mahatīyaṃ*) Heaven is my father, either protector or sustainer or begetter; the navel is here, my kinsman; this earth is my great mother. बंधुः संबंधनान्नाभिः (*bandhuḥ sambandhanānnābhiḥ*) Bandhu, kinsman, because of connection; nabhi, because of binding. सन्नहनान्नाभ्या सन्नद्धा गर्भा जायंत इत्याहुरेतस्मादेव (*sannahanānnābhyā sannaddhā garbhā jāyanta ityāhuretasmādeva*) They say that embryos are born bound together by the navel; for this very reason ज्ञातीन् सनाभय इत्याचक्षते (*jñātīn sanābhaya ityācakṣate*) they call relatives sanabhayah, of the same navel, संबं- धव इति च ज्ञातिः संज्ञानात् (*sambaṃ- dhava iti ca jñātiḥ sañjñānāt*) and sambandhavah, kinsmen; a jnati, relative, is so called from knowing one another. उत्तानयोश्चम्वोर्यो- निरंतः (*uttānayoścamvoryo- nirantaḥ*) The womb is between the two outstretched bowls. उत्तान उत्त्रतान ऊर्ध्वतानो वा (*uttāna uttratāna ūrdhvatāno vā*) Uttana means stretched out, or stretched upward. तत्र पिता दुहितुर्गर्भं दधाति पर्जन्यः पृथिव्याः (*tatra pitā duhiturgarbhaṃ dadhāti parjanyaḥ pṛthivyāḥ*) There the father, Parjanya, places the embryo of the daughter, the earth.
+
+<!-- P3403382 -->
+द्यौर्मे पिता वा पालयिता वा जनयिता (*dyaurme pitā vā pālayitā vā janayitā*): the world of heaven is my father; he is my protector, and he is also the one who caused my birth. नाभिरत्र बंधुर्मे मा पृथिवी महतीयं बंधुः (*nābhiratra bandhurme mā pṛthivī mahatīyaṃ bandhuḥ*): because there is the relation of the navel (the relation of the womb), my mother is my chief kinsman; that is, this great earth before us is my mother. संबंधनान्नाभिः सन्नहनान्नाभ्या संनद्धा गर्भा जायंत इत्या- हुरेतस्मादेव ज्ञातीन् सनाभय इत्याचक्षते (*sambandhanānnābhiḥ sannahanānnābhyā saṃnaddhā garbhā jāyanta ityā- huretasmādeva jñātīn sanābhaya ityācakṣate*): because sons and the rest have a connection with the mother through the navel (in the time of the womb), the knowing say that the children in the womb are mutually related through the navel (the umbilical cord). Therefore those born of one mother are called sanabhi or jnati, relatives. संबंधव इति ज्ञातिः संज्ञानात् (*sambandhava iti jñātiḥ sañjñānāt*): such people are called kinsmen and relatives.
+
+<!-- P3403383 -->
+द्वे स्रुती अशृणवं पितृणामहं देवानामुत मर्त्यानां (*dve srutī aśṛṇavaṃ pitṛṇāmahaṃ devānāmuta martyānāṃ*) I have heard two paths, of the fathers, and of the gods and of mortals. ताभ्यामिदं विश्वमेजत्समेति यदंतरा पितरं मातरं च (*tābhyāmidaṃ viśvamejatsameti yadantarā pitaraṃ mātaraṃ ca*) By these two this moving whole world comes together, what is between father and mother.
+
+<!-- P3403384 -->
+(Rigveda Samhita 10-88-15)
+
+<!-- P3403385 -->
+Its meaning: I always hear two kinds of utterances (sounds); namely the sounds of the gods and of men. With these two kinds of sounds the whole interval between this heaven and earth is filled. That is, between heaven and earth, which are in the form of my mother and father, the sounds of gods and of men are always heard.
+
+<!-- P3403386 -->
+उत्तान उत्त्रतान ऊर्ध्वतानो वा (*uttāna uttratāna ūrdhvatāno vā*) Uttana means stretched out, or stretched upward. तत्र पिता दुहितुर्गर्भं दधाति पर्जन्यः पृथिव्याः (*tatra pitā duhiturgarbhaṃ dadhāti parjanyaḥ pṛthivyāḥ*) There the father, Parjanya, places the embryo of the daughter, the earth. शंयुः सुखयुः (*śaṃyuḥ sukhayuḥ*) Shamyu means one who joins happiness. अथानः शंयोररपो दधात (*athānaḥ śaṃyorarapo dadhāta*) And so, give us happiness and removal of evil.
+
+<!-- P3403387 -->
+Heaven and earth stand in the place of mother and father to all creatures. Between them the atmosphere is in the place of the womb, the उत्तानॆ (*uttānè*), that is, the high place of birth. In this place of birth Parjanya (the father) bestows rain in the womb of the earth. By that there is benefit to all beings. शं (*śaṃ*) means happiness, and युः (*yuḥ*) means making, producing.
+
+<!-- P3403388 -->
+शंयोः (*śaṃyoḥ*) Shamyoh (48)
+
+<!-- P3403389 -->
+शंयुः सुखंयुः (*śaṃyuḥ sukhaṃyuḥ*) Shamyu means one who joins happiness. अथा नः शंयोररपो दधात (*athā naḥ śaṃyorarapo dadhāta*) And so, give us happiness and removal of evil. रपो रिप्रमिति पापनामनी भवतः (*rapo ripramiti pāpanāmanī bhavataḥ*) Rapas and ripra are two names of sin. शमनं च रोगाणां यावनं च भयानां (*śamanaṃ ca rogāṇāṃ yāvanaṃ ca bhayānāṃ*) The allaying of diseases and the keeping off of fears. अथापि शंयुर्बार्हस्पत्य उच्यते (*athāpi śaṃyurbārhaspatya ucyate*) Moreover Shamyu is called the son of Brihaspati. तच्छंयोरावृणीमहे गातुं यज्ञाय गातुं यज्ञपतये इत्यपि निगमो भवति (*tacchaṃyorāvṛṇīmahe gātuṃ yajñāya gātuṃ yajñapataye ityapi nigamo bhavati*) There is also a Vedic passage: we choose that happiness, a going for the sacrifice, a going for the lord of the sacrifice. गमनं यज्ञाय गमनं यज्ञपतये (*gamanaṃ yajñāya gamanaṃ yajñapataye*) Going for the sacrifice, going for the lord of the sacrifice.
+
+<!-- P3403390 -->
+The word शंयु (*śaṃyu*) is a word made of two words, शं (*śaṃ*), happiness (a dual-ending form), and युः (*yuḥ*), making, producing. The word shamyu is a name of the son of Brihaspati. Here the word शंयोः (*śaṃyoḥ*) is in the fifth case.
+
+<!-- P3403391 -->
+तच्छंयोरावृणीमहे गातुं यज्ञाय गातुं यज्ञपतये इत्यपि निगमो भवति (*tacchaṃyorāvṛṇīmahe gātuṃ yajñāya gātuṃ yajñapataye ityapi nigamo bhavati*) There is also a Vedic passage: we choose that happiness, a going for the sacrifice, a going for the lord of the sacrifice. गमनं यज्ञाय गमनं यज्ञपतये (*gamanaṃ yajñāya gamanaṃ yajñapataye*) Going for the sacrifice, going for the lord of the sacrifice.
+
+<!-- P3403392 -->
+(Taittiriya Brahmana 3-5-11 and Maitrayani Samhita 4-13-10)
+
+<!-- P3403393 -->
+ओमानं शंयोर्ममकाय सूनवे (*omānaṃ śaṃyormamakāya sūnave*) Protection, happiness, for my son. (Rigveda Samhita 1-34-6) तच्छंयोः सुम्नमीमहे (*tacchaṃyoḥ sumnamīmahe*) That happiness, that comfort we ask.
+
+<!-- P3403394 -->
+(Rigveda Samhita 1-34-6)
+
+<!-- P3403395 -->
+Its meaning: O Ashvins, who are bringers of good fortune and guardians of medicines, grant us three times the medicines that are produced in the world of the gods, the world of the earth and the atmosphere. Grant to my son the very happiness of Shamyu, the son of Brihaspati. Keeping under control our three humours, wind, bile and phlegm, give us the health of the body that comes from it.
+
+<!-- P3403396 -->
+अथा नः शंयोररपो दधातन (*athā naḥ śaṃyorarapo dadhātana*): this is a Vedic sentence. It means: protect us from sins. अपो रिप्रमिति पापनामनी भवतः (*apo ripramiti pāpanāmanī bhavataḥ*): the two words अपः (*apaḥ*) and रिप्रं (*ripraṃ*) both indicate the name sin. Here the prayer is made that disturbances be allayed and fear be removed. तच्छंयोरावृणीवहे (*tacchaṃyorāvṛṇīvahe*): गातुं यज्ञाय गातुं यज्ञपतये इत्यपि निगमो भवति (*gātuṃ yajñāya gātuṃ yajñapataye ityapi nigamo bhavati*): this is a Vedic sentence. The chief purport of the sentence is: we ask protection for the sacrifice and for the sacrificer who performs the sacrifice.
+
+<!-- P3403397 -->
+इत्येकविंशः खंडः (*ityekaviṃśaḥ khaṇḍaḥ*) Thus ends the twenty-first section
+
+<!-- P3403398 -->
+Here the twenty-first section is concluded
+
+<!-- P3403399 -->
+अथ द्वाविंशतिः खंडः (*atha dvāviṃśatiḥ khaṇḍaḥ*) Now the twenty-second section
+
+<!-- P3403400 -->
+The twenty-second section
+
+<!-- P3403401 -->
+अदितिरदीना देवमाता (*aditiradīnā devamātā*) Aditi, the undiminished mother of the gods (49)
+
+<!-- P3403402 -->
+अदितिरदीना देवमाता (*aditiradīnā devamātā*) Aditi, the undiminished mother of the gods (22)
+
+<!-- P3403403 -->
+अदिति (*aditi*) is the name of the mother of the gods. The gods are the gods beginning with Indra. अदीना (*adīnā*) means one who is not poor, not needy, one endowed with all wealth. The matter of this Aditi I have told at length in the next section. इति द्वाविंशतिः खंडः (*iti dvāviṃśatiḥ khaṇḍaḥ*) Thus ends the twenty-second section.
+
+<!-- P3403404 -->
+Here the twenty-second section is concluded
+
+<!-- P3403405 -->
+अथ त्रयोविंशः खंडः (*atha trayoviṃśaḥ khaṇḍaḥ*) Now the twenty-third section
+
+<!-- P3403406 -->
+The twenty-third section
+
+<!-- P3403407 -->
+अदितिर्द्यौरदितिरंतरिक्षमदितिर्माता स पिता स पुत्रः (*aditirdyauraditirantarikṣamaditirmātā sa pitā sa putraḥ*) Aditi is heaven, Aditi the atmosphere; Aditi is mother, she is father, she is son. विश्वेदेवा अदितिः पंचजना अदितिर्जातमदितिर्जनित्वं (*viśvedevā aditiḥ pañcajanā aditirjātamaditirjanitvaṃ*) Aditi is all the gods, Aditi the five peoples; Aditi is what is born, Aditi what is to be born. (Rigveda Samhita 1-89-10) इत्यदितिर्विभूतिमाचष्ट एनान्यदीनानीति वा (*ityaditirvibhūtimācaṣṭa enānyadīnānīti vā*) Thus he tells the greatness of Aditi; or he calls these things undiminished. यमेषीरे भृगवः (*yameṣīre bhṛgavaḥ*) Whom the Bhrigus ... एरिर इतीर्तिरुपसृष्टोऽभ्यस्तः (*erira itīrtirupasṛṣṭo 'bhyastaḥ*) Eriré is the root ir, with a prefix, reduplicated. (23)
+
+<!-- P3403408 -->
+अदितिर्द्यौरदितिरंतरिक्षमदितिर्माता स पिता स पुत्रः (*aditirdyauraditirantarikṣamaditirmātā sa pitā sa putraḥ*) Aditi is heaven, Aditi the atmosphere; Aditi is mother, she is father, she is son. विश्वेदेवा अदितिः पंचजना अदितिर्जातमदितिर्जनित्वं (*viśvedevā aditiḥ pañcajanā aditirjātamaditirjanitvaṃ*) Aditi is all the gods, Aditi the five peoples; Aditi is what is born, Aditi what is to be born.
+
+<!-- P3403409 -->
+(Rigveda Samhita 1-89-10)
+
+<!-- P3403410 -->
+इत्यदितेर्विभूतिमाचष्टे एनान्यदीनानीति वा (*ityaditervibhūtimācaṣṭe enānyadīnānīti vā*) Thus he tells the greatness of Aditi; or he calls these things undiminished.
+
+<!-- P3403411 -->
+The meaning of the verse अदितिर्द्यौः (*aditirdyauḥ*): the undivided Aditi is the giver of birth to the whole universe. She is the mother and the father of the world. All that is born is she. Aditi is the place of origin of everything. The five classes of people, those of the (four) castes and the Nishadas, are she. Aditi is all the gods. She is the shining heaven. She is the atmosphere, she is the whole universe, she is the ruler of the universe.
+
+<!-- P3403412 -->
+Leaving aside the two goddesses Aditi-Nishtigri and Ushas, it is known that among those who are directly designated as mother of the gods, Aditi is the first deity.
+
+<!-- P3403413 -->
+1. The special features that describe the nature of Aditi.
+
+<!-- P3403414 -->
+Although there is no separate hymn addressed to Aditi, she is praised and prayed to in the mantras contained in many hymns. She is prayed to grant sons and the like, and wealth such as cattle. Her protection and forgiveness are asked in many places (1-43-2). She is also described as the mother of Varuna and of some other gods. In the Nighantu the word अदिति (*aditi*) is read among (1) the names of the earth, (2) the names of speech, (3) the names of the cow, (4) the names of heaven and earth (Nighantu 1-1; 1-11; 2-11; 3-30). In the Nirukta, in section 4-22, Aditi is described as अदीना देवमाता (*adīnā devamātā*), the great mother of the gods. In the Rigveda Samhita (1-113-19) Ushas, the mother of the gods, is described as the face of Aditi (Sayana gives a somewhat different meaning). Here the coarse meaning is the face of Aditi. One may say also that she is a changed form of her. In another part of the Nirukta (11-23), following the classification of the gods (as shown before), in explaining the gods of the atmosphere, first place is given to Aditi among the goddesses.
+
+<!-- P3403415 -->
+" अथातो मध्यस्थानाः स्त्रियः (*athāto madhyasthānāḥ striyaḥ*) Now then the goddesses of the middle region. तासां अदितिः प्रथमागामिनी भवति (*tāsāṃ aditiḥ prathamāgāminī bhavati*) Of them Aditi is the first to come. "
+
+<!-- P3403416 -->
+(Nirukta 11-23)
+
+<!-- P3403417 -->
+Among the goddesses of the middle world Aditi takes the first place.
+
+<!-- P3403418 -->
+In the Rigveda Samhita 4-55-3; 4-55-7; 5-51-11; 6-50-1; 7-37-4; 7-40-2; 8-25-10 8-22-5; 8-54-10, and other such verses Aditi is called a goddess; and in the mantras 2-40-6; 7-40-4; 10-63-14 she is called देवी अदितिरनर्वा (*devī aditiranarvā*), the goddess Aditi, unassailable, Aditi of unobstructed power, of divine nature; and
+
+**Progress note:** Done through PDF page 577
