@@ -97,11 +97,5 @@ Its meaning: Vritra, full of arrogant pride, with the conceit that there was no 
 [P3404265]
 ⟦ಜೂರ್ಣಿರ್ಜವತೇರ್ವಾ ದ್ರವತೇರ್ವಾ ದೂನೋತೇರ್ವಾಃ⟧ Jurni is from the root to speed, or to run, or to burn. ⟦ಕ್ಷಿಪ್ರಾ ಜೂರ್ಣಿರ್ನ ವಕ್ಷತಿ⟧ ⟦ಇತ್ಯಪಿ ನಿಗಮೋ ಭವತಿ⟧ There is also the Vedic passage: swift as a jurni it carries (10).
 
-[P3404266]
-⟦ಜೂರ್ಣಿಃ⟧ means power or an army;
-
-[P3404267]
-The example Rik: ⟦ಪ್ರಪ್ರಾ ವೋ ಅಸ್ಮೇ ಸ್ವಯಶೋಭಿರೂತೀ ಪರಿವರ್ಗ ಇಂದ್ರೋ ದುರ್ಮತೀನಾಂ ದರೀಮನ್ತು- ರ್ಮತೀನಾಂ । ಸ್ವಯಂ ಸಾರಿಷಯಭ್ಯೇ ಯಾ ನ ಉಪೇಷ ಆತ್ರೈಃ । ಹತೇಮಸನ್ನ ವಕ್ಷತಿಕ್ಷಿಪ್ತಾ ಜೂರ್ಣಿರ್ನವಕ್ಷತಿ⟧ May Indra, with his own glorious aids, protect us from the wicked thoughts of the hostile; the passage is hard to read and the swift jurni carries.
-
 [P3404268]
 (Rigveda Samhita 1-134-8)
