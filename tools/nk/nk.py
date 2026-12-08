@@ -107,7 +107,7 @@ def gates(n, wd, k=None):
         outside = re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*\{[^}]*\}', '', t)
         if re.search(r'[ऀ-ॿ]', outside): prob.append(f'{i}: Devanagari typed')
         if re.search(r'[' + KN + ']', outside): prob.append(f'{i}: Kannada letters outside ⟦ ⟧')
-        if re.search(r'[āīūṛṝḷṅñṭḍṇśṣḥṃ]', outside.replace('**NOTE**','')): prob.append(f'{i}: IAST typed')
+        if re.search(r'[āīūṛṝḷṅñṭḍṇśṣḥṃțșţ]', outside.replace('**NOTE**','')): prob.append(f'{i}: IAST typed')
         mm = re.search(r'(?i)as supplied|as printed|\bsic\b|\[\?\]|translator\x27?s? note|note by the translator|in the print|garbled in the', outside)
         if mm: prob.append(f'{i}: remark "{mm.group()}" (rephrase; also the grammar term sic is caught)')
         bad = numbers(re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*\{[^}]*\}', '', t)) - numbers(p['kn'])
