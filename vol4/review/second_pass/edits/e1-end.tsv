@@ -1,0 +1,60 @@
+page	target	old	new	kind	basis
+front	en	–[?] 	–iv 	Q1	Kannada front matter has Roman page marks ii, iii, iv after the unmarked first page, so the preface runs i-iv
+571	en	ā* [?] |	ā* |	Q2	Kannada p. 571 reads ಏಷೋ ಉಷಾ
+17	en	४ [?])	४)	Q2	Kannada pp. 19-20 reads ಋ. ಸಂ. ೩-೨೯-೧೪
+17	en	२ [?])	२)	Q2	Kannada pp. 19-20 reads ಋ. ಸಂ. ೧೦-೬೯-೧೨
+17	en	4 [?])	4)	Q2	Kannada pp. 19-20 reads ಋ. ಸಂ. ೩-೨೯-೧೪
+17	en	12 [?])*	12)*	Q2	Kannada pp. 19-20 reads ಋ. ಸಂ. ೧೦-೬೯-೧೨
+26	en	-9 [?] f	-9 f	Q2	Kannada p. 31 reads ಪಾ. ಸೂ. ೬-೧-೯
+56	en	१-१४[?]	१-१४५	Q1	Kannada p. 56 reads ಉ. ೧೧೪೫ (hyphen not printed); read 1-145
+56	en	1-14[?]	1-145	Q1	Kannada p. 56 reads ಉ. ೧೧೪೫ (hyphen not printed); read 1-145
+67	en	ं त्वदीयसं[?]लनेन च	ं त्वदीयपरिपालनेन च	Q1	Kannada p. 67 reads ತ್ವದೀಯಪರಿಪಾಲನೇನ; Devanagari made with sp_sanskrit.py
+67	en	tvadīyasaṃ[?]lanena	tvadīyaparipālanena	Q1	Kannada p. 67 reads ತ್ವದೀಯಪರಿಪಾಲನೇನ; IAST made with sp_sanskrit.py
+67	en	[?] …	protection	Q1	Kannada p. 67 reads ತ್ವದೀಯಪರಿಪಾಲನೇನ (tvadīyaparipālanena, through your protection)
+91	en	5[?]-	5-	Q1	Kannada p. 91 reads ಋ. ಸಂ. ೧-೫-೪
+127	en	n" [?]; 	n"; 	Q2	Kannada p. 131 reads ಇದರಲ್ಲಿ ಹತ್ತು ಋಕ್ಕುಗಳಿರುವವು (ten)
+132	en	0[?];	07;	Q1	Kannada p. 134 reads ಉ. ಸೂ. ೪-೫೦೭
+155	en	' [?].	'.	Q2	Kannada p. 155 has the bhāṣya sentence sarveṣāṃ bhūtānāṃ prāṇān ādāyodeti, as the English renders it
+166	en	-[?]]	-149]	Q1	Kannada p. 167 reads ಉ. ಸೂ. ೧-೧೪೯
+171	en	-2 [?]),	-2),	Q2	Kannada p. 171 reads ೧೯-೪೬-೨ and the other numbers as the English has them
+171	en	119[?]th	192nd	Q1	Kannada p. 172 reads ೧೯೨ ನೇ ಧಾತು
+179	en	सिद्ध[?]न्वेति	सिद्धमेवेति	Q1	Kannada p. 179 reads ಸಿದ್ಧಮೇವೇತಿ; Devanagari made with sp_sanskrit.py
+179	en	siddha[?]nveti	siddhameveti	Q1	Kannada p. 179 reads ಸಿದ್ಧಮೇವೇತಿ; IAST made with sp_sanskrit.py
+181	en	pṝbhidi—* [?]	pṛbhidi—*	Q1	Kannada p. 181 reads ಪೃಭಿದಿ (short ṛ), U. Sū. ೧-೨೩
+184	en	Ni. [?]-2[?]	Ni. 5-25	Q1	Kannada p. 184 reads ನಿ.೫-೨೫
+185	en	2-26 [?]	2-266	Q1	Kannada p. 185 reads ಉ. ಸೂ. ೨-೨೬೬
+188	en	28 [?] a	28 a	Q2	Kannada p. 188 reads ಉ. ಸೂ. ೪-೬೨೮
+191	en	U. Sū. 1-152 [?], as printed here; 1-158 [?] in the bhāṣya tail	U. Sū. 1-157, as printed here; 1-158 in the bhāṣya tail	Q1	Kannada p. 191 reads ಉ ಸೂ. ೧-೧೫೭ in the grammar note and p. 190 reads ಉ. ೧-೧೫೮ in the bhāṣya tail
+202	en	Paribhā. 9[?]	Paribhā. 95	Q1	Kannada p. 202 reads ಪರಿಭಾ. ೯೫
+217	en	Paribhā. 3[?]	Paribhā. 35	Q1	Kannada p. 217 reads ಪರಿಭಾ ೩೫
+241	en	१ [?])	१)	Q2	Kannada p. 241 reads ಋ. ಸಂ. ೬-೪೫-೧
+241	en	-1 [?])*	-1)*	Q2	Kannada p. 241 reads ಋ. ಸಂ. ೬-೪೫-೧
+246	en	Ni. 3-[?]	Ni. 3-7	Q1	Kannada p. 246 reads ನಿ. ೩-೭
+251	en	७-१८ [?]	२-१८	Q1	Kannada p. 251 reads ಆ. ೨_೧೮ and ಆ. ೨-೧೮
+251	en	 7-18 [?] 	 2-18 	Q1	Kannada p. 251 reads ಆ. ೨_೧೮ and ಆ. ೨-೧೮
+251	en	 7-18 [?];	 2-18;	Q1	Kannada p. 251 reads ಆ. ೨-೧೮
+251	en	7-18 [?]), in the section *tathā tataḥ*, the sūtra '*krīḷaṃ vaḥ śardho mārutam* (Ṛ. Saṃ. 1-37-1) *atyāso na ye marutaḥ svañcaḥ* (Ṛ. Saṃ. 7-59-16 [?]	2-18), in the section *tathā tataḥ*, the sūtra '*krīḷaṃ vaḥ śardho mārutam* (Ṛ. Saṃ. 1-37-1) *atyāso na ye marutaḥ svañcaḥ* (Ṛ. Saṃ. 7-59-16	Q1	Kannada p. 251 reads ಆ. ೨-೧೮ and ಋ. ಸಂ. ೭-೫೯-೧೬
+263	en	6-4-109 [?]	6-3-109	Q1	Kannada p. 263 reads ಕಾ. ೬-೩-೧೦೯
+264	en	" [?] 	" 	Q2	Kannada p. 264 reads ಉ.ಸೂ. ೪-೪೯೬ (as printed)
+269	en	-5 [?] a	-5 a	Q2	Kannada p. 269 reads ನಿ. ೨-೫
+279	en	2-13 [?]	2-15	Q1	Kannada p. 280 reads ನಿ. ೨-೧೫
+316	en	nt [?]; 	nt; 	Q2	Kannada p. 318 reads ಪಾ. ಸೂ ೭-೧-೯೧ (as the English has it)
+319	en	pā. sū. 4-1-85 | iti p	pā. sū. 4-1-85-2 | iti p	Q1	Kannada p. 320 reads ಪಾ. ೪-೧-೮೫-೨; IAST twin
+319	en	४-१-८४ [?]	४-१-८५-२	Q1	Kannada p. 320 reads ಪಾ. ೪-೧-೮೫-೨
+321	en	s doubtful [?]]: *asun*;	s doubtful]: *asun*;	Q2	Kannada p. 323 reads ಉ. ಸೂ. ೪-೬-೨೮
+336	en	"4-6-28" as read, as in Rik 11; middle and last groups doubtful [?]]	"4-628" as read, as in Rik 11; middle and last groups doubtful]	Q1	Kannada p. 337 reads ಉ. ಸೂ. ೪-೬೨೮
+350	en	59 [?] |	59 |	Q2	Kannada p. 352 reads ಪಾ. ಸೂ. ೩-೨-೫೯
+382	en	४८ [?] ।	४८ ।	Q2	Kannada p. 382 reads ಪಾ. ೪-೨-೪೮
+382	en	48 [?] |	48 |	Q2	Kannada p. 382 reads ಪಾ. ೪-೨-೪೮
+382	en	8 [?]]	8]	Q2	Kannada p. 382 reads ಪಾ. ೪-೨-೪೮
+386	en	6 [?]]	6]	Q2	Kannada p. 387 reads ಉ. ೪-೨೨೬
+452	en	5-[?]-[?]29	5-3-929	Q1	Kannada p. 453 reads ಪಾ. ಸೂ. ೫-೩-೯೨೯ (applied as printed)
+462	en	U. Sū. 1-144 [?]]	U. Sū. 1-1-144]	Q1	Kannada p. 462 reads ಉ. ೧-೧-೧೪೪
+466	en	2-169 [?]: third digit 6 or 7	2-22	Q1	Kannada p. 466 reads ಉ. ೨-೨೨ (ರೋದೇರ್ಣಿಲುಕ್ಚ)
+507	en	 [?]]; first-syllable acute as *nit*; *svāhutam* — root *hu dānādanayoḥ*; '*āhūyate 'smin*': *āhutaḥ*; *su* in the sense of honour, with *karmapravacanīya* name [Pā. Sū. 1-4-94 [?]	]; first-syllable acute as *nit*; *svāhutam* — root *hu dānādanayoḥ*; '*āhūyate 'smin*': *āhutaḥ*; *su* in the sense of honour, with *karmapravacanīya* name [Pā. Sū. 1-4-94	Q2	Kannada p. 507 reads ಉ. ೪-೨ and ಪಾ. ೧-೪-೯೪
+513	en	 4-1-85 [?] 	 4-1-85-3 	Q1	Kannada p. 513 reads ಪಾ ೪-೧-೮೫.೩ (devād yañau); the Devanagari twin already has ४-१-८५-३
+513	en	 4-1-85 [?]]	 4-1-85-3]	Q1	Kannada p. 513 reads ಪಾ ೪-೧-೮೫.೩
+543	en	3-3-2-1, 10-5 [the last two groups split over a line; how they join is unclear [?]]; 6-6-6-1	3-3-2-1; 5-4-10-5; 6-6-6-1	Q1	Kannada p. 545 reads ೩-೩-೨-೧ ೫-೪-೧೦-೫ ; ೬-೬-೬-೧
+543	en	Ni. 7-24; the first digit is the 2/7 glyph, read 7 [?]	Ni. 2-24	Q1	Kannada p. 545 reads (ನಿ. ೨-೨೪)
+592	en	 [?] । इत्याकारस्य इसादेशः । अत्र लोपोऽभ्यासस्य । पा. सू. ७-४-५८ [?] । इत्यभ्यासलोपः । सः स्यार्धधातुके । पा. सू. ७-४-४९ [?]	 । इत्याकारस्य इसादेशः । अत्र लोपोऽभ्यासस्य । पा. सू. ७-४-५८ । इत्यभ्यासलोपः । सः स्यार्धधातुके । पा. सू. ७-४-४९	Q2	Kannada pp. 594-595 read ಪಾ. ಸೂ. ೭-೪-೫೪, ೭-೪-೫೮, ೭-೪-೪೯
+592	en	 [?] | ity ākārasya isādeśaḥ | atra lopo 'bhyāsasya | pā. sū. 7-4-58 [?] | ity abhyāsalopaḥ | saḥ syārdhadhātuke | pā. sū. 7-4-49 [?]	 | ity ākārasya isādeśaḥ | atra lopo 'bhyāsasya | pā. sū. 7-4-58 | ity abhyāsalopaḥ | saḥ syārdhadhātuke | pā. sū. 7-4-49	Q2	Kannada pp. 594-595 read ಪಾ. ಸೂ. ೭-೪-೫೪, ೭-೪-೫೮, ೭-೪-೪೯

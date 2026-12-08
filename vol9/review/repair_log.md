@@ -602,3 +602,6 @@
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 9 sūktas, pp. 2–601); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
 
 - 2026-11-28 — English contents written into the md as the standard "## Table of Contents" section by publish/tools/frontmatter/contents_to_md.py (130 entries, 9 sūktas, pp. 2–601); user-authorised edit (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md).
+
+- legacy_to_rk.py: 215 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
+- Vol 9 line 452: label '॥ सायणभाष्यम् ॥ — Sāyaṇa-bhāṣya (introduction to Sūkta 113)' set in the form of the other sūktas ('Sāyaṇa's introduction to Sūkta 113'); no other word touched (Dec 7 2026).

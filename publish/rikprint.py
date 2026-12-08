@@ -38,7 +38,7 @@ def _label_key(text, allow_gist=False):
     if not t or len(t) > 120: return None, None
     for k, rx in _ALIAS:
         m = rx.match(t)
-        if m and (not t[m.end():].strip() or re.match(r'^\s*[—–(\-]', t[m.end():])):
+        if m and (not t[m.end():].strip() or re.match(r'^\s*:?\s*$', t[m.end():]) or re.match(r'^\s*[—–(\-]', t[m.end():])):
             return k, (re.search(r'(?:R[iṛ]|Ṛ)k\s+(\d+)\.(\d+)', t) or None)
     if allow_gist and t == 'Gist': return 'pr', None
     return None, None
@@ -112,7 +112,11 @@ def particulars(vol):
     if vol in _cache: return _cache[vol]
     res = {}; second = []; f = ROOT / f'vol{vol}' / f'Rigveda_Samhita_Vol{vol}_Kannada_Text.md'
     if f.exists():
-        L = [re.sub(r'^[>\s]+', '', x).strip() for x in f.read_text(encoding='utf8').split('\n')]
+        raw = f.read_text(encoding='utf8').split('\n')
+        L = []
+        for x in raw:       # the six lines run on in one line in places (Vol 3, sūktas 21, 22): split before each new part
+            x = re.sub(r'^[>\s]+', '', x).strip()
+            L.extend(y.strip() for y in re.split(r'\s{2,}(?=॥|ಋಷಿ|ದೇವತಾ|ಛಂದ)', x)) if re.match(r'^॥\s*[^\s॥]{2,14}\s*[-–—_:]+\s*[೦-೯]+\s*॥', x) else L.append(x)
         for i, l in enumerate(L):
             m = _L1.match(l)
             if not m or i + 1 >= len(L): continue
@@ -264,10 +268,19 @@ def restructure(doc, vol=None):
     def build_sections(toks, region_kind):
         """toks of one region -> (leading html, [section htmls])"""
         lead, secs, cur = [], [], None
+        # where the region has both a 'Translation:' of the Sanskrit and an 'Anuvāda' (the Kannada rendering), the first is the Gist of the Bhāṣya (Vol 3)
+        has_anu = any(x.kind == 'blk' and x.tag == 'p' and re.match(r'\s*<strong>\s*Anuv[āa]da', x.inner) for x in toks)
         def close():
             nonlocal cur
             if cur is not None: secs.append(cur); cur = None
+        _NOTE = r'(?:\s*(?:<em>\s*)?(?:\([^<]*\)|<span class="fn">.*?</span>)(?:\s*</em>)?)*'
+        _RUNGR = re.compile(r'\s*(?:<strong>)?\s*(?:॥\s*)?(Vyākaraṇa-prakriyā|Bhāvārtha[ḥh]?|Prati-?padārtha[ḥh]?|Viśeṣa-viṣayagaḷu)\s*(?:॥)?\s*(?:</strong>)?' + _NOTE + r'\s*(?:[—–-]+\s*)?(?=\S)', re.S)
         for t in toks:
+            if t.kind == 'blk' and t.tag == 'p' and (mg := _RUNGR.match(t.inner)) and t.inner[mg.end():].strip() and re.match(r'\s*(?:[—–:]|$)|\s*<', t.inner[mg.end(1):mg.end(1) + 40].replace('</strong>', '', 1)) is not None:
+                kk, _ = _label_key(mg.group(1))
+                if kk:                                              # a label run into its first entry (Vols 3, 4): the title is set, the label and its page note are taken off
+                    close(); cur = dict(key=kk, items=[], sub=None, devcls=None); inc('section titles set'); inc('run-in labels split off')
+                    t = T('blk', f'<p{t.at}>{t.inner[mg.end():]}</p>', 'p', t.at, t.inner[mg.end():])
             if t.kind == 'blk' and t.tag in ('p', 'h4', 'h5', 'h6'):
                 key = None
                 if t.tag == 'p':
@@ -285,9 +298,9 @@ def restructure(doc, vol=None):
                 # a prose paragraph of the Sāyaṇa section: Gist of the Bhāṣya (or Kannada Commentary), with its working label taken off
                 if t.tag == 'p' and _kind(t.inner) == 'pr' and k == 'bh':
                     inner = t.inner; label = None
-                    m = re.match(r'\s*(?:<strong>\s*(Translation|Gist|Anuv[āa]da)(?:\s*\([^)<]*\))?\s*:?\s*</strong>|(Anuv[āa]da|Translation)(?:\s*\([^)<]*\))?\s*:)\s*:?\s*', inner)
+                    m = re.match(r'\s*(?:<strong>\s*(?:॥\s*)?(Translation|Gist|Anuv[āa]da)(?:\s*\([^)<]*\))?\s*:?\s*(?:॥\s*)?</strong>(?:\s*<em>\s*\([^<]*\)\s*</em>)?|(Anuv[āa]da|Translation)(?:\s*\([^)<]*\))?\s*:)\s*:?\s*', inner)
                     m2 = re.match(r'\s*<em>\s*Sense\s*:?\s*</em>\s*', inner)
-                    if m: label = 'gistbh' if (m.group(1) or '') == 'Gist' else 'kc'; inner = inner[m.end():]; inc('working labels taken off (Translation:/Gist:)')
+                    if m: label = 'gistbh' if ((m.group(1) or '') == 'Gist' or (has_anu and (m.group(1) or m.group(2) or '') == 'Translation')) else 'kc'; inner = inner[m.end():]; inc('working labels taken off (Translation:/Gist:)')
                     elif m2: label = 'gistbh'; inner = inner[m2.end():]; inc('working labels taken off (Sense:)')
                     if label and cur['sub'] != label:
                         cur['sub'] = label; cur['items'].append(f'<p class="rk-sub">{"Gist of the Bhāṣya" if label == "gistbh" else "Kannada Commentary"}</p>'); inc('Sāyaṇa English labels set')

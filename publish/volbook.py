@@ -101,7 +101,8 @@ def mark_samhita(body):
     return body, n[0]
 
 def pandoc_html(md):
-    md = re.sub(r'(?<=[^\n])\n(?=#{1,6} )', '\n\n', md)     # pandoc needs a blank line before a heading: a page mark glued to the line above was swallowed (Vol 17: pp. 7, 494, 531, 571, 811 lost from the Kannada PDF)
+    md = re.sub(r'(?<=[^\n])\n(?=#{1,6} )', '\n\n', md)
+    md = re.sub(r'(?<=[^\n])\n(?=-{3,}[ \t]*\n)', '\n\n', md)     # '---' straight under a paragraph is a rule here, never a setext heading (Vol 9: a Ṛk's text was turned into an h2 and cut the sūkta)     # pandoc needs a blank line before a heading: a page mark glued to the line above was swallowed (Vol 17: pp. 7, 494, 531, 571, 811 lost from the Kannada PDF)
     r = subprocess.run(['pandoc', '-f', 'markdown-yaml_metadata_block-smart+pipe_tables', '-t', 'html5', '--wrap=none'],
                        input=md, capture_output=True, text=True, check=True)
     return r.stdout

@@ -155,3 +155,315 @@
 - 2026-12-01 (English review PDF, build 13): no text of the volume changed. Shared print step: sūkta headings in one form (17), Ṛk section titles (920), word meaning one entry per line (122 blocks), printed English of the edition not printed (172 blocks), sentence joined over a heading (1), contents rows without "The Nth sūkta, beginning", no empty pages (was 15), pdf_check tests empty pages and links. Not done: making-footnotes (F56), gods list (F59), Wikisource fill of the three Sanskrit layers (F60), opening pages (F61).
 
 - 2026-12-05 — tools/rv/normalize_opening.py: 3 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+
+- legacy_to_rk.py: 1069 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
+
+### 2026-12-07 second pass, batch e1-127.tsv
+| page | old → new | why |
+|---|---|---|
+| 15 | `धतुं [?] वि` → `धतुं वि` | SECOND-PASS Q2: Kannada p. 15 has purubhujemamedhatuṃ viṣṇāpve in the quotation; mark was the old reader's doubt |
+| 15 | `medhatuṃ [?] ` → `medhatuṃ ` | SECOND-PASS Q2: Kannada p. 15 has the same words; IAST twin of the Devanagari edit |
+| 83 | `ni. 2-23 [?] |` → `ni. 2-23 |` | SECOND-PASS Q2: Kannada p. 83 prints ni. 2-23 |
+| 83 | `(Nirukta 2-23 [?])` → `(Nirukta 2-23)` | SECOND-PASS Q2: Kannada p. 83 prints ni. 2-23 |
+| 83 | `(**क्वन्** [?])` → `(**क्वन्**)` | SECOND-PASS Q2: Kannada p. 83 has kvan-mattayāntaḥ in the grammar line |
+| 84 | `Ṛ. Saṃ. 6-6[?]-1[?] [?].` → `Ṛ. Saṃ. 6-61-2.` | SECOND-PASS Q1: Kannada p. 84 reads Ṛ. Saṃ. 6-61-2 after the Saraswati quotation |
+| 85 | `उ. सू. ४-१९६ [?])` → `उ. सू. ४-६३६)` | SECOND-PASS Q1: Kannada p. 85 reads (Ṛ-dhātu) udake nuṭ ca (u. sū. 4-636); p. 83 Bhāṣya block prints 4-196, page 85 taken as printed |
+| 86 | `Part II, page 3 [?])` → `Part II, page 2)` | SECOND-PASS Q1: Kannada p. 86 reads Ṛ. Saṃ. Bhāga II, pēju 2 |
+| 86 | `6th, 7th and 10th [?] Ṛks` → `6th, 9th and 10th Ṛks` | SECOND-PASS Q1: Kannada p. 86 reads 5, 6, 9, 10 neya ṛkkugaḷalliyū |
+| 91 | `Uṇ. Sū. 3-3[?]8 [?])` → `Uṇ. Sū. 6-308)` | SECOND-PASS Q1: Kannada p. 91 reads u. sū. 6-308 after the list khaṣpa śilpa … |
+| 98 | `पा. सू. ६-२-१०२ [?],` → `पा. सू. ६-२-११७,` | SECOND-PASS Q1: Kannada p. 98 reads (pā. sū. 6-2-117) after sormanasī ālomoṣasī |
+| 113 | `(Ni. 2-1[?])` → `(Ni. 3-9)` | SECOND-PASS Q1: Kannada p. 113 reads (ni. 3-9) after the twenty-eight wealth-words |
+| 114 | `(Ni. 3-8 [?])` → `(Ni. 3-8)` | SECOND-PASS Q2: Kannada p. 114 reads (ni. 3-8) for śarma |
+
+### 2026-12-07 second pass, batch e1-127_2.tsv
+| page | old → new | why |
+|---|---|---|
+| 114 | `Phiṭ-sūtra [number as printed "4-1[?]"])` → `Phiṭ-sūtra 82)` | SECOND-PASS Q1: Kannada p. 114 reads ēvādīnām antaḥ (phi. sū. 82) |
+| 133 | `(उ. सू. २-२२५ [?])` → `(उ. सू. २-२२५)` | SECOND-PASS Q2: Kannada p. 133 reads rāteḍaiḥ (u. sū. 2-225) |
+| 139 | `(*pratiṣṭutiḥ* [?]), (4)` → `(*pratiṣṭutiḥ*), (4)` | SECOND-PASS Q2: Kannada p. 139 reads (3) pratiṣṭutiḥ |
+| 155 | `प्रणेतन [?] गच्छेतां` → `प्रणेतन गच्छतां` | SECOND-PASS Q1: Kannada p. 155 reads saṃtevātaḥ praṇetana gacchatāṃ-samaṅgāniyajatraiḥ (word divided at a line end); Devanagari made with sp_sanskrit.py |
+| 155 | `praṇetana [?] gacchetāṃ` → `praṇetana gacchatāṃ` | SECOND-PASS Q1: IAST twin of q67; made with sp_sanskrit.py from Kannada gacchatāṃ |
+| 164 | `३-१-३-७ [?];` → `३-१-३-७;` | SECOND-PASS Q2: Kannada p. 164 reads āgamā anudāttāḥ (pā. sū. 3-1-3-7) |
+| 166 | `[?]-12-3;` → `2-12-3;` | SECOND-PASS Q1: Kannada p. 166 reads 2-12-3 ; 3-30-22 ; … |
+| 168 | `(पा. सू. ६-१-९७; printed "6-1-62" [?])` → `(पा. सू. ६-१-६७)` | SECOND-PASS Q1: Kannada p. 169 (the same quotation) reads atoguṇe (pā. sū. 6-1-67); 6-1-97 and 6-1-62 are not in the Kannada |
+| 184 | `(उ. सू. ४-१८८; printed here "14-628" [?])` → `(उ. सू. १४-६२८)` | SECOND-PASS Q1: Kannada p. 185 reads sarvadhātubhyo'sun (u. sū. 14-628); applied as printed, listed in open.tsv |
+| 200 | `(फि. सू. ८२ [?];` → `(फि. सू. ८२;` | SECOND-PASS Q2: Kannada p. 200 reads ēvādīnām antaḥ (phi. sū. 82) |
+| 202 | `"ata parī[?] gahi"-ending` → `"ataḥ pari jmannā gahi"-ending` | SECOND-PASS Q1: Kannada p. 202 reads atahparijmannāgahi ṛkkinavaregū; made with sp_sanskrit.py |
+| 202 | `(Ā. Sū. 6-4 [?]).` → `(Ā. Sū. 6-4).` | SECOND-PASS Q2: Kannada p. 202 reads ā. 6-4 |
+| 209 | `(Ni. 2-27 [?])` → `(Ni. 2-27)` | SECOND-PASS Q2: Kannada p. 209 reads (ni. 2-27) |
+| 218 | `पा. सू. ८-१-१९; printed "8-1-18" [?])` → `पा. सू. ८-१-१९)` | SECOND-PASS Q1: Kannada p. 218 prints pā. sū. 8-1-19 (āmantritasya); no 8-1-18 in the Kannada |
+| 233 | `परि. २३ [?], the first digit unclear)` → `परि. २३)` | SECOND-PASS Q2: Kannada p. 233 reads (pari. 23) |
+| 237 | `उ. सू. १-३७** [?] (the last digit unclear)` → `उ. सू. १-३७**` | SECOND-PASS Q2: Kannada p. 237 reads u. sū. 1-37 |
+| 240 | `पा. सू. १-१-५२ [?], the last digits unclear)` → `पा. सू. १-१-५३)` | SECOND-PASS Q1: Kannada p. 241 reads alontyasya (pā. sū. 1-1-53) |
+| 240 | `उ. सू. १-३७ [?], the last digit unclear)` → `उ. सू. १-३७)` | SECOND-PASS Q2: Kannada p. 242 reads mṛgayyādayaś ca (u. sū. 1-37) |
+| 243 | `धा. १९, … [?], the numbers unclear)` → `धा. १९, ६३-६७)` | SECOND-PASS Q1: Kannada p. 243 reads janī jṛṣ … (dhā 19, 63-67) |
+| 243 | `(धा. १९-६९ [?])` → `(धा. १९-६९)` | SECOND-PASS Q2: Kannada p. 243 reads dhā. 19-69 |
+| 243 | `पा. सू. ३-१-९७ [?], the last digit unclear)` → `पा. सू. ३-१-९७)` | SECOND-PASS Q2: Kannada p. 243 reads ṇyantādaco yat (pā. sū. 3-1-97) |
+| 246 | `नि. ७-१ [?] ।` → `नि. ७-१ ।` | SECOND-PASS Q2: Kannada p. 246 reads ni. 7-1 |
+| 246 | `ni. 7-1 [?] |` → `ni. 7-1 |` | SECOND-PASS Q2: Kannada p. 246 reads ni. 7-1 |
+| 246 | `(Nirukta 7-1 [?])` → `(Nirukta 7-1)` | SECOND-PASS Q2: Kannada p. 246 reads ni. 7-1 |
+| 248 | `(printed "५-७-३" [?], the` → `(printed "५-७-३", the` | SECOND-PASS Q2: Kannada p. 248 prose reads (5-7-3); p. 246 block reads 5-3-7 |
+| 252 | `पा. सू. ६-१-१८२ [?] ।` → `पा. सू. ६-१-१२२ ।` | SECOND-PASS Q1: Kannada p. 252 reads pā. sū. 6-1-122 |
+| 252 | `pā. sū. 6-1-182 [?] |` → `pā. sū. 6-1-122 |` | SECOND-PASS Q1: IAST twin of q96; Kannada p. 252 reads 6-1-122 |
+| 257 | `आ. ७-२ [?] ।` → `आ. ७-२ ।` | SECOND-PASS Q2: Kannada p. 257 reads ā. 7-2 |
+| 257 | `ā. 7-2 [?] |` → `ā. 7-2 |` | SECOND-PASS Q2: Kannada p. 257 reads ā. 7-2 |
+| 257 | `ref. "7-2" [?], the first digit unclear)` → `ref. "7-2")` | SECOND-PASS Q2: Kannada p. 258 reads (ā. sū. 7-2) |
+| 257 | `(Ā. Sū. 7-2 [?])` → `(Ā. Sū. 7-2)` | SECOND-PASS Q2: Kannada p. 258 reads (ā. sū. 7-2) |
+| 261 | `**7-2-6 [?]** (the first digit unclear)` → `**7-2-6**` | SECOND-PASS Q2: Kannada p. 261 reads maitrāyaṇīya saṃhitā 7-2-6 |
+| 261 | `(Ni. 2-23 [?], the numerals unclear)` → `(Ni. 2-23)` | SECOND-PASS Q2: Kannada p. 261 reads (ni. 2-23) |
+| 261 | `(उ. सू. २-२४१ [?], the bhāṣya` → `(उ. सू. २-२४१, the bhāṣya` | SECOND-PASS Q2: Kannada p. 262 reads (u. sū. 2-241) |
+| 266 | `उ. सू. ४-[?], the printed figures look like "५५८")` → `उ. सू. ४-५५८)` | SECOND-PASS Q1: Kannada p. 266 reads (u. sū. 4-558) |
+| 266 | `उ. सू. ५-[?], the figures unclear)` → `उ. सू. ५-७२२)` | SECOND-PASS Q1: Kannada p. 267 reads (u. sū. 5-722) |
+| 271 | `उ. सू. ४-६७ [?])` → `उ. सू. ४-६२८)` | SECOND-PASS Q1: Kannada p. 271 reads (u. sū. 4-628) |
+| 271 | `उ. सू. ४-६८ [?])` → `उ. सू. ४-६-७२)` | SECOND-PASS Q1: Kannada p. 271 reads (u. sū. 4-6-72); applied as printed, listed in open.tsv |
+| 271 | `उ. सू. ४-५०३ as printed [?])` → `उ. सू. ४-५०५)` | SECOND-PASS Q1: Kannada p. 272 reads (u. sū. 4-505) |
+| 274 | `"Ni. 3-9" as printed [?];` → `"Ni. 3-9" as printed;` | SECOND-PASS Q2: Kannada p. 273 reads ni. 3-9 |
+| 274 | `फि. सू. ५९ [?])` → `फि. सू. ५९)` | SECOND-PASS Q2: Kannada p. 275 reads (phi. sū. 59) |
+| 276 | `उ. सू. ३-१५२ [?])` → `उ. सू. ३-१५२)` | SECOND-PASS Q2: Kannada p. 276 Bhāṣya block reads u. sū. 3-152 |
+| 277 | `उ. सू. ३-४०२ [?];` → `उ. सू. ३-४०२;` | SECOND-PASS Q2: Kannada p. 277 reads (u. sū. 3-402) |
+| 279 | `उ. सू. २-१७० [?];` → `उ. सू. २-१७०;` | SECOND-PASS Q2: Kannada p. 279 reads (u. sū. 2-170) |
+| 281 | `(Ni. 2-21 [?], the first digit unclear)` → `(Ni. 2-21)` | SECOND-PASS Q2: Kannada p. 281 reads (ni. 2-21) |
+| 284 | `ऋ. सं. ८-६४-६ [?])` → `ऋ. सं. ८-७५-६)` | SECOND-PASS Q1: Kannada p. 284 reads ṛ. saṃ. 8-75-6 (vṛṣṇe codasva suṣṭutiṃ) |
+| 287 | `उ. सू. १-१४२ [?], the figures unclear)` → `उ. सू. १-१३७)` | SECOND-PASS Q1: Kannada p. 287 reads artistusu (u. sū. 1-137) |
+| 288 | `ऋ. सं. ८-६४-६ [?], the middle figures unclear)` → `ऋ. सं. ८-७५-६)` | SECOND-PASS Q1: Kannada p. 288 reads (ṛ. saṃ. 8-75-6) |
+| 293 | `उ. सू. १-१५४ [?], the last digit unclear;` → `उ. सू. १-१५४;` | SECOND-PASS Q2: Kannada p. 293 reads (u. sū. 1-154) |
+| 293 | `उ. सू. ४-६९१ [?];` → `उ. सू. ४-६३१;` | SECOND-PASS Q1: Kannada p. 294 reads (u. sū. 4-631) |
+| 296 | `(Ni. "3-7" as read [?], the digits small)` → `(Ni. 3-7)` | SECOND-PASS Q2: Kannada p. 296 reads (ni. 3-7) |
+| 305 | `उ. सू. ४-५४७ [?];` → `उ. सू. ४-५४७;` | SECOND-PASS Q2: Kannada p. 305 reads (u. sū. 4-547) |
+| 316 | `उ. सू. २-१२[?], the last digit unclear;` → `उ. सू. २-१८३;` | SECOND-PASS Q1: Kannada p. 316 reads (u. sū. 2-183) |
+| 316 | `उ. सू. २-३३[?])` → `उ. सू. २-२५१)` | SECOND-PASS Q1: Kannada p. 317 reads (u. sū. 2-251) |
+| 316 | `उ. सू. १-१३६[?], the figures unclear;` → `उ. सू. १-१३६;` | SECOND-PASS Q2: Kannada p. 317 prints (u. sū. 1.1-36): the digits 1-136 agree with the English, separators as the English has them |
+| 322 | `(Ni. "2-24" as read [?])` → `(Ni. 2-24)` | SECOND-PASS Q2: Kannada p. 322 reads (ni. 2-24) |
+| 322 | `(Ni. "3-9" as read [?])` → `(Ni. 3-9)` | SECOND-PASS Q2: Kannada p. 322 reads (ni. 3-9) |
+
+### 2026-12-07 second pass, batch e1-127_3.tsv
+| page | old → new | why |
+|---|---|---|
+| 240 | `पा. सू. ८-३-५९ [?], the print is blurred here)` → `पा. सू. ८-५-५१)` | SECOND-PASS Q1: Kannada p. 241 reads ādeśapratyayayoḥ (pā. sū. 8-5-51) at abibhyuṣā; applied as printed, listed in open.tsv |
+
+### 2026-12-07 second pass, batch e128-254.tsv
+| page | old → new | why |
+|---|---|---|
+| 323 | `४-५५८ [?]` → `३-५५७` | SECOND-PASS Q1: Kannada p. 323 reads the form put here [q128] |
+| 330 | `"१-११-३८" as printed [?]` → `"१-११-२८"` | SECOND-PASS Q1: Kannada p. 330 reads the form put here [q129] |
+| 332 | `8-92-2[?], the last digit unclear` → `8-92-28` | SECOND-PASS Q1: Kannada p. 332 reads the form put here [q130] |
+| 341 | `१-१४२ [?], the figures unclear` → `१-१३७` | SECOND-PASS Q1: Kannada p. 341 reads the form put here [q131] |
+| 341 | `सू. २-१६४ [?]; the Bhāṣ` → `सू. २-१६४; the Bhāṣ` | SECOND-PASS Q2: Kannada p. 341 agrees with the English; only the mark removed [q132] |
+| 344 | `"3-9" as printed [?]); so` → `"3-9"); so` | SECOND-PASS Q1: Kannada p. 344 reads the form put here [q133] |
+| 344 | `"3-9" as printed [?]).` → `"3-9").` | SECOND-PASS Q1: Kannada p. 344 reads the form put here [q134] |
+| 345 | `सू. ४-६४५ [?]; the Bhāṣ` → `सू. ४-६४५; the Bhāṣ` | SECOND-PASS Q2: Kannada p. 345 agrees with the English; only the mark removed [q135] |
+| 346 | `सू. १-१४९ [?], the root` → `सू. १-१४९, the root` | SECOND-PASS Q2: Kannada p. 346 agrees with the English; only the mark removed [q136] |
+| 346 | `सू. ४-६३१ [?]) — after ` → `सू. ४-६३१) — after ` | SECOND-PASS Q2: Kannada p. 346 agrees with the English; only the mark removed [q137] |
+| 354 | `ṃ. 1-27-9 [?]; 2-31-3; ` → `ṃ. 1-27-9; 2-31-3; ` | SECOND-PASS Q2: Kannada p. 354 agrees with the English; only the mark removed [q138] |
+| 358 | `३-४०६ [?]` → `३-४०३` | SECOND-PASS Q1: Kannada p. 358 reads the form put here [q139] |
+| 358 | `३-४०५ [?]` → `३-४०२` | SECOND-PASS Q1: Kannada p. 358 reads the form put here [q140] |
+| 358 | `४-४९८ [?], the figures unclear` → `९-४९७` | SECOND-PASS Q1: Kannada p. 358 reads the form put here [q141] |
+| 360 | `सू. ४-६२८ [?]; the Bhāṣ` → `सू. ४-६२८; the Bhāṣ` | SECOND-PASS Q2: Kannada p. 360 agrees with the English; only the mark removed [q142] |
+| 360 | `३-३२८ [?]` → `३-३७८` | SECOND-PASS Q1: Kannada p. 360 reads the form put here [q143] |
+| 379 | `ū. 2-2-42 [?], as print` → `ū. 2-2-42, as print` | SECOND-PASS Q2: Kannada p. 379 agrees with the English; only the mark removed [q145] |
+| 411 | `2-170 [?] as printed, the second digit 7 or 2)` → `2-170)` | SECOND-PASS Q1: Kannada p. 411 reads the form put here [q147] |
+| 425 | `3-21 [?] as printed; the second digit could be 2 or 7)` → `3-21)` | SECOND-PASS Q1: Kannada p. 425 reads the form put here [q153] |
+| 432 | `(printed "8-1-2" [?], i.e. 8-1-72)` → `(8-1-7)` | SECOND-PASS Q1: Kannada p. 432 reads the form put here [q155] |
+| 432 | `(printed "6-3-132" [?], i.e. 6-3-137)` → `(6-3-137)` | SECOND-PASS Q1: Kannada p. 432 reads the form put here [q156] |
+| 433 | `6-1-97 [?], last digit unclear` → `6-1-98` | SECOND-PASS Q1: Kannada p. 433 reads the form put here [q157] |
+| 433 | `56 [?], first digit unclear` → `56` | SECOND-PASS Q2: Kannada p. 433 reads the form put here [q158] |
+| 433 | `92 [?], second digit 2 or 7` → `92` | SECOND-PASS Q2: Kannada p. 433 reads the form put here [q159] |
+| 437 | `"Ṛ. Saṃ. 1-3-9" as printed [?]` → `"Ṛ. Saṃ. 1-3-9"` | SECOND-PASS Q2: Kannada p. 437 reads the form put here [q160] |
+| 437 | `3-4-79 [?], printed digits unclear` → `3-4-97` | SECOND-PASS Q1: Kannada p. 437 reads the form put here [q161] |
+| 442 | `2-283 [?] as printed)` → `2-275)` | SECOND-PASS Q1: Kannada p. 442 reads the form put here [q162] |
+| 446 | `4-638 [?])` → `4-628)` | SECOND-PASS Q1: Kannada p. 446 reads the form put here [q163] |
+| 448 | `पश्यते [?]` → `पठ्यते` | SECOND-PASS Q1: Kannada p. 448 reads the form put here [q164] |
+| 448 | `। आ. ७-१२ [?] । इति ॥` → `। आ. ७-१२ । इति ॥` | SECOND-PASS Q2: Kannada p. 448 agrees with the English; only the mark removed [q165] |
+| 448 | `paśyate [?] pra vo` → `paṭhyate pra vo` | SECOND-PASS Q1: Kannada p. 448 reads the form put here [q166] |
+| 448 | `| ā. 7-12 [?] | iti ||*` → `| ā. 7-12 | iti ||*` | SECOND-PASS Q2: Kannada p. 448 agrees with the English; only the mark removed [q167] |
+| 448 | `yana 7-12 [?])." *(The ` → `yana 7-12)." *(The ` | SECOND-PASS Q2: Kannada p. 448 agrees with the English; only the mark removed [q169] |
+| 451 | `4-638 [?])` → `4-628)` | SECOND-PASS Q1: Kannada p. 451 reads the form put here [q170] |
+| 463 | `. "4-578" [?]; the bhāṣ` → `. "4-578"; the bhāṣ` | SECOND-PASS Q2: Kannada p. 463 agrees with the English; only the mark removed [q178] |
+| 464 | `कस्माददुपदेशादुत्तरस्य [?]` → `तस्माददुपदेशादुत्तरस्य` | SECOND-PASS Q1: Kannada p. 464 reads the form put here [q181] |
+| 464 | `kasmādadupadeśāduttarasya [?]` → `tasmādadupadeśāduttarasya` | SECOND-PASS Q1: Kannada p. 464 reads the form put here [q183] |
+| 466 | `2; 8-14-7 [?]; 8-24-30;` → `2; 8-14-7; 8-24-30;` | SECOND-PASS Q2: Kannada p. 466 agrees with the English; only the mark removed [q185] |
+| 473 | `Sū. "1-9" [?]): after *` → `Sū. "1-9"): after *` | SECOND-PASS Q2: Kannada p. 473 agrees with the English; only the mark removed [q187] |
+| 474 | `6-1-182 [?])` → `6-1-122)` | SECOND-PASS Q1: Kannada p. 474 reads the form put here [q188] |
+| 476 | `i. "7-27" [?]) — thus p` → `i. "7-27") — thus p` | SECOND-PASS Q2: Kannada p. 476 agrees with the English; only the mark removed [q189] |
+| 477 | `. "12-17" [?]) — he exp` → `. "12-17") — he exp` | SECOND-PASS Q2: Kannada p. 477 agrees with the English; only the mark removed [q190] |
+| 477 | `i. "6-20" [?]).` → `i. "6-20").` | SECOND-PASS Q2: Kannada p. 477 agrees with the English; only the mark removed [q193] |
+| 478 | `6-62-3 [?])` → `6-37-3)` | SECOND-PASS Q1: Kannada p. 478 reads the form put here [q194] |
+| 478 | `. "4-549" [?]): after *` → `. "4-549"): after *` | SECOND-PASS Q2: Kannada p. 478 agrees with the English; only the mark removed [q195] |
+| 478 | `. "3-292" [?]): after *` → `. "3-292"): after *` | SECOND-PASS Q2: Kannada p. 478 agrees with the English; only the mark removed [q196] |
+| 481 | `"1-138" [?])` → `"1-137")` | SECOND-PASS Q1: Kannada p. 481 reads the form put here [q197] |
+| 481 | `-sū. "59" [?]) the firs` → `-sū. "59") the firs` | SECOND-PASS Q2: Kannada p. 481 agrees with the English; only the mark removed [q198] |
+| 485 | `d 5-5-6-1 [?]; Tai. Brā` → `d 5-5-6-1; Tai. Brā` | SECOND-PASS Q2: Kannada p. 485 agrees with the English; only the mark removed [q199] |
+| 486 | `d "2-3-9" [?]); so *ved` → `d "2-3-9"); so *ved` | SECOND-PASS Q2: Kannada p. 486 agrees with the English; only the mark removed [q200] |
+| 490 | `"3-4-79" [?])` → `"3-4-97")` | SECOND-PASS Q1: Kannada p. 490 reads the form put here [q201] |
+| 497 | `ibhā. 35" [?]), so it d` → `ibhā. 35"), so it d` | SECOND-PASS Q2: Kannada p. 497 agrees with the English; only the mark removed [q202] |
+| 497 | `. "2-266" [?]; the bhāṣ` → `. "2-266"; the bhāṣ` | SECOND-PASS Q2: Kannada p. 497 agrees with the English; only the mark removed [q203] |
+| 504 | `6-1-1 [?];` → `7-1-1;` | SECOND-PASS Q1: Kannada p. 504 reads the form put here [q204] |
+| 506 | `"2-215" [?];` → `"2-218";` | SECOND-PASS Q1: Kannada p. 506 reads the form put here [q205] |
+| 511 | `. "2-265" [?]; the bhāṣ` → `. "2-265"; the bhāṣ` | SECOND-PASS Q2: Kannada p. 511 agrees with the English; only the mark removed [q206] |
+| 512 | `आह्वाने चाप [?]` → `आह्वानेच्छा` | SECOND-PASS Q1: Kannada p. 512 reads the form put here [q207] |
+| 512 | `āhvāne cāpa [?]` → `āhvānecchā` | SECOND-PASS Q1: Kannada p. 512 reads the form put here [q208] |
+| 517 | `"7-4-69" [?]` → `"7-469"` | SECOND-PASS Q1: Kannada p. 517 reads the form put here [q209] |
+| 521 | `ibhā. 96" [?]) a rule p` → `ibhā. 96") a rule p` | SECOND-PASS Q2: Kannada p. 521 agrees with the English; only the mark removed [q210] |
+| 522 | ` "6-3-45" [?] [sic]; th` → ` "6-3-45" [sic]; th` | SECOND-PASS Q2: Kannada p. 522 agrees with the English; only the mark removed [q211] |
+| 530 | ` "2-1-52" [?]), "karmad` → ` "2-1-52"), "karmad` | SECOND-PASS Q2: Kannada p. 530 agrees with the English; only the mark removed [q214] |
+| 541 | `ित्यादेशः [?] । तस्य रु` → `ित्यादेशः । तस्य रु` | SECOND-PASS Q2: Kannada p. 541 agrees with the English; only the mark removed [q216] |
+| 541 | `ityādeśaḥ [?] | tasya r` → `ityādeśaḥ | tasya r` | SECOND-PASS Q2: Kannada p. 541 agrees with the English; only the mark removed [q217] |
+| 544 | `. "2-159" [?]; the bhāṣ` → `. "2-159"; the bhāṣ` | SECOND-PASS Q2: Kannada p. 544 agrees with the English; only the mark removed [q219] |
+| 544 | `"6-4-32" [?]` → `"6-4-37"` | SECOND-PASS Q1: Kannada p. 544 reads the form put here [q220] |
+| 544 | `"6-7-193" [?] [sic]` → `"6-1-193" [sic]` | SECOND-PASS Q1: Kannada p. 544 reads the form put here [q221] |
+| 560 | `st member [?]; in the S` → `st member; in the S` | SECOND-PASS Q2: Kannada p. 560 agrees with the English; only the mark removed [q222] |
+| 561 | `"10-110-7" [?]` → `"18-110-7"` | SECOND-PASS Q1: Kannada p. 561 reads the form put here [q223] |
+| 562 | `. "7-2-7" [?] they are ` → `. "7-2-7" they are ` | SECOND-PASS Q2: Kannada p. 562 agrees with the English; only the mark removed [q224] |
+| 562 | `"10-70-7" [?] *purohita` → `"10-70-7" *purohita` | SECOND-PASS Q2: Kannada p. 562 agrees with the English; only the mark removed [q225] |
+| 563 | `"8-3-5?" [?]` → `"8-3-51"` | SECOND-PASS Q1: Kannada p. 563 reads the form put here [q226] |
+| 564 | `६-१-१०४ [?]` → `६-१-१०५` | SECOND-PASS Q1: Kannada p. 564 reads the form put here [q227] |
+| 564 | `pā. sū. 6-1-104 [?]` → `pā. sū. 6-1-105` | SECOND-PASS Q1: Kannada p. 564 reads the form put here [q228] |
+| 564 | `"6-1-104" [?]` → `"6-1-105"` | SECOND-PASS Q1: Kannada p. 564 reads the form put here [q229] |
+| 565 | `च सकर्माण [?] आसीदन्तु ` → `च सकर्माण आसीदन्तु ` | SECOND-PASS Q2: Kannada p. 565 agrees with the English; only the mark removed [q230] |
+| 565 | `sakarmāṇa [?] āsīdantu ` → `sakarmāṇa āsīdantu ` | SECOND-PASS Q2: Kannada p. 565 agrees with the English; only the mark removed [q231] |
+| 566 | `s "74–75" [?].)` → `s "74–75".)` | SECOND-PASS Q2: Kannada p. 566 agrees with the English; only the mark removed [q232] |
+| 567 | ` "2-4-82" [?]): Bhāguri` → ` "2-4-82"): Bhāguri` | SECOND-PASS Q2: Kannada p. 567 agrees with the English; only the mark removed [q233] |
+| 567 | `. "4-628" [?]), *guṇa*,` → `. "4-628"), *guṇa*,` | SECOND-PASS Q2: Kannada p. 567 agrees with the English; only the mark removed [q234] |
+| 567 | ` "6-3-45" [?]); *matup*` → ` "6-3-45"); *matup*` | SECOND-PASS Q2: Kannada p. 567 agrees with the English; only the mark removed [q235] |
+| 568 | `"7-1-166" [?]), making ` → `"7-1-166"), making ` | SECOND-PASS Q2: Kannada p. 568 agrees with the English; only the mark removed [q236] |
+| 568 | `"6-?-104" [?]` → `"6-1-105"` | SECOND-PASS Q1: Kannada p. 568 reads the form put here [q237] |
+| 568 | `. "4-628" [?]), *guṇa*,` → `. "4-628"), *guṇa*,` | SECOND-PASS Q2: Kannada p. 568 agrees with the English; only the mark removed [q238] |
+| 569 | `. "2-266" [?]); *laghūp` → `. "2-266"); *laghūp` | SECOND-PASS Q2: Kannada p. 569 agrees with the English; only the mark removed [q239] |
+| 569 | `-3-108-9" [?]); "na vid` → `-3-108-9"); "na vid` | SECOND-PASS Q2: Kannada p. 569 agrees with the English; only the mark removed [q240] |
+| 570 | `. ४-४-११७ [?] । इति घच्` → `. ४-४-११७ । इति घच्` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q241] |
+| 570 | `. ६-१-८-५ [?] । इति श्र` → `. ६-१-८-५ । इति श्र` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q243] |
+| 570 | `सू. १-१३८ [?] । प्रत्यय` → `सू. १-१३८ । प्रत्यय` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q244] |
+| 570 | `. 4-4-117 [?] | iti gha` → `. 4-4-117 | iti gha` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q245] |
+| 570 | `yudāttatvā[?]dghacaścit` → `yudāttatvādghacaścit` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q246] |
+| 570 | `. 6-1-8-5 [?] | iti śru` → `. 6-1-8-5 | iti śru` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q247] |
+| 570 | `sū. 1-138 [?] | pratyay` → `sū. 1-138 | pratyay` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q248] |
+| 570 | `"4-4-117" [?]), *iya* f` → `"4-4-117"), *iya* f` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q249] |
+| 570 | `"6-1-8-5" [?]; *asmākam` → `"6-1-8-5"; *asmākam` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q250] |
+| 570 | `. "1-138" [?]), *ākam* ` → `. "1-138"), *ākam* ` | SECOND-PASS Q2: Kannada p. 570 agrees with the English; only the mark removed [q251] |
+| 571 | `"6-1-8-5" [?]; "Tvaṣṭṛ ` → `"6-1-8-5"; "Tvaṣṭṛ ` | SECOND-PASS Q2: Kannada p. 571 agrees with the English; only the mark removed [q252] |
+| 572 | `"4-4-117" [?]) with *ag` → `"4-4-117") with *ag` | SECOND-PASS Q2: Kannada p. 572 agrees with the English; only the mark removed [q253] |
+| 574 | `"6-1-8-5" [?]) shows th` → `"6-1-8-5") shows th` | SECOND-PASS Q2: Kannada p. 574 agrees with the English; only the mark removed [q254] |
+
+### 2026-12-07 second pass, batch e128-254_2.tsv
+| page | old → new | why |
+|---|---|---|
+| 570 | `pratyayādyudāttatvādghacaścittvād` → `pratyayādyudāttatvā[?]dghacaścittvād` | SECOND-PASS Q2: reverted: the Devanagari twin (q242) cannot be applied because the Kannada has non-words there (patyaya, tattā, dvacaś); twin edits go together or not at all [q |
+
+### 2026-12-07 second pass, batch e255-381.tsv
+| page | old → new | why |
+|---|---|---|
+| 574 | `"1-136" [?]` → `"1-136"` | SECOND-PASS Q2: Kannada p. 574 agrees with the English; only the mark removed [q255] |
+| 575 | `"38" [?]` → `"38"` | SECOND-PASS Q2: Kannada p. 575 agrees with the English; only the mark removed [q256] |
+| 577 | `"10-70-10" [?]` → `"10-70-10"` | SECOND-PASS Q2: Kannada p. 577 agrees with the English; only the mark removed [q257] |
+| 578 | `"2-266" [?]` → `"2-266"` | SECOND-PASS Q2: Kannada p. 578 agrees with the English; only the mark removed [q258] |
+| 583 | `आ. ८-९१ [?]` → `आ. ८-९१` | SECOND-PASS Q2: Kannada p. 583 agrees with the English; only the mark removed [q259] |
+| 583 | `ā. 8-91 [?]` → `ā. 8-91` | SECOND-PASS Q2: Kannada p. 583 agrees with the English; only the mark removed [q260] |
+| 583 | `"8-91" [?]` → `"8-91"` | SECOND-PASS Q2: Kannada p. 583 agrees with the English; only the mark removed [q261] |
+| 598 | `"3-73" [?]` → `"3-353"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q262] |
+| 599 | `"1-81" [?]` → `"1-81"` | SECOND-PASS Q2: Kannada p. 599 agrees with the English; only the mark removed [q263] |
+| 601 | `"25" [?]` → `"28"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q264] |
+| 601 | `"677" [?]` → `"677"` | SECOND-PASS Q2: Kannada p. 601 agrees with the English; only the mark removed [q265] |
+| 602 | `"7-4-2?" [?]` → `"7-8-2"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q266] |
+| 602 | `"12" [?]` → `"12"` | SECOND-PASS Q2: Kannada p. 602 agrees with the English; only the mark removed [q267] |
+| 606 | `"4-51" [?]` → `"4-491"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q268] |
+| 609 | `"3-385" [?]` → `"3-385"` | SECOND-PASS Q2: Kannada p. 609 agrees with the English; only the mark removed [q269] |
+| 610 | `"7-3-37" [?]` → `"7-3-37"` | SECOND-PASS Q2: Kannada p. 610 agrees with the English; only the mark removed [q270] |
+| 610 | `"83" [?]` → `"93"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q271] |
+| 612 | `"3-1-124" [?]` → `"3-1-124"` | SECOND-PASS Q2: Kannada p. 612 agrees with the English; only the mark removed [q272] |
+| 612 | `"6-1-185" [?]` → `"6-1-185"` | SECOND-PASS Q2: Kannada p. 612 agrees with the English; only the mark removed [q273] |
+| 619 | `उ. सू. २-१२२ [?]` → `उ. सू. २-१२२` | SECOND-PASS Q2: Kannada p. 619 agrees with the English; only the mark removed [q274] |
+| 619 | `u. sū. 2-122 [?]` → `u. sū. 2-122` | SECOND-PASS Q2: Kannada p. 619 agrees with the English; only the mark removed [q275] |
+| 620 | `"2-122" [?]` → `"2-122"` | SECOND-PASS Q2: Kannada p. 620 agrees with the English; only the mark removed [q276] |
+| 621 | `"2-2-64" [?]` → `"2-2-64"` | SECOND-PASS Q2: Kannada p. 621 agrees with the English; only the mark removed [q277] |
+| 621 | `"2-128" [?]` → `"2-278"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q278] |
+| 625 | `"4-473" [?]` → `"4-513"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q279] |
+| 625 | `"2-159" [?]` → `"2-159"` | SECOND-PASS Q2: Kannada p. 625 agrees with the English; only the mark removed [q280] |
+| 625 | `"1-96" [?]` → `"1-96"` | SECOND-PASS Q2: Kannada p. 625 agrees with the English; only the mark removed [q281] |
+| 625 | `"1-97" [?]` → `"1-87"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q282] |
+| 628 | `ऋ. सं. १-१४-४ [?]` → `ऋ. सं. १-१४-४` | SECOND-PASS Q2: Kannada p. 628 agrees with the English; only the mark removed [q283] |
+| 628 | `ṛ. saṃ. 1-14-4 [?]` → `ṛ. saṃ. 1-14-4` | SECOND-PASS Q2: Kannada p. 628 agrees with the English; only the mark removed [q284] |
+| 628 | `"1-14-4" [?]` → `"1-14-4"` | SECOND-PASS Q2: Kannada p. 628 agrees with the English; only the mark removed [q285] |
+| 634 | `"7-1-25" [?]` → `"7-1-28"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q286] |
+| 641 | `"4-491" [?]` → `"4-491"` | SECOND-PASS Q2: Kannada p. 641 agrees with the English; only the mark removed [q289] |
+| 644 | `"4-628" [?]` → `"4-628"` | SECOND-PASS Q2: Kannada p. 644 agrees with the English; only the mark removed [q290] |
+| 646 | `"8-2-77" [?]` → `"8-2-77"` | SECOND-PASS Q2: Kannada p. 646 agrees with the English; only the mark removed [q291] |
+| 648 | `7-46-4 [?]` → `7-46-4` | SECOND-PASS Q2: Kannada p. 648 agrees with the English; only the mark removed [q292] |
+| 648 | `3-56-8 [?]` → `3-56-8` | SECOND-PASS Q2: Kannada p. 648 agrees with the English; only the mark removed [q293] |
+| 650 | `paribhāṣā 96 [?]` → `paribhāṣā 49` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q294] |
+| 650 | `उ. सू. २-५० [?]` → `उ. सू. २-५०` | SECOND-PASS Q2: Kannada p. 650 agrees with the English; only the mark removed [q295] |
+| 650 | `u. sū. 2-50 [?]` → `u. sū. 2-50` | SECOND-PASS Q2: Kannada p. 650 agrees with the English; only the mark removed [q296] |
+| 651 | `"2-50" [?]` → `"2-50"` | SECOND-PASS Q2: Kannada p. 651 agrees with the English; only the mark removed [q297] |
+| 658 | `"1-10" [?]` → `"1-10"` | SECOND-PASS Q2: Kannada p. 658 agrees with the English; only the mark removed [q301] |
+| 662 | `"6-1-6" [?]` → `"6-1-16"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q302] |
+| 662 | `"6-1-5" [?]` → `"6-1-5"` | SECOND-PASS Q2: Kannada p. 662 agrees with the English; only the mark removed [q303] |
+| 669 | `"93-1" [?]), when an` → `"93-1"), when an` | SECOND-PASS Q2: Kannada p. 669 agrees with the English; only the mark removed [q304] |
+| 669 | `"93-1" [?]) the *guṇa*` → `"93-1") the *guṇa*` | SECOND-PASS Q2: Kannada p. 669 agrees with the English; only the mark removed [q305] |
+| 670 | `"4-660" [?]` → `"4-660"` | SECOND-PASS Q2: Kannada p. 670 agrees with the English; only the mark removed [q306] |
+| 670 | `"4-666" [?]` → `"4-666"` | SECOND-PASS Q2: Kannada p. 670 agrees with the English; only the mark removed [q307] |
+| 674 | `"6-4-45" [?]` → `"6-4-45"` | SECOND-PASS Q2: Kannada p. 674 agrees with the English; only the mark removed [q308] |
+| 678 | `"4-552" [?]` → `"4-557"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q309] |
+| 679 | `"4-628" [?]` → `"4-628"` | SECOND-PASS Q2: Kannada p. 679 agrees with the English; only the mark removed [q310] |
+| 679 | `"2-4-54-9" [?]` → `"2-4-54-19"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q311] |
+| 679 | `"2-173" [?]` → `"2-182"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q312] |
+| 681 | `"3-296" [?]` → `"3-256"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q313] |
+| 682 | `"4-5-552" [?]` → `"4-5-557"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q314] |
+| 689 | `"5-2-11" [?]` → `"5-7-11"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q315] |
+| 690 | `सप्तम्याः [?] सुपां` → `सप्तम्याः सुपां` | SECOND-PASS Q2: Kannada p. 690 agrees with the English; only the mark removed [q316] |
+| 690 | `saptamyāḥ [?] supāṃ` → `saptamyāḥ supāṃ` | SECOND-PASS Q2: Kannada p. 690 agrees with the English; only the mark removed [q317] |
+| 692 | `[as read; for 2-3-2] [?]` → `[as read; for 2-3-2]` | SECOND-PASS Q2: Kannada p. 692 agrees with the English; only the mark removed [q318] |
+| 694 | `"1-13[?]" [?]` → `"1-137"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q319,q320] |
+| 694 | `"8-2-6[?]" [?]` → `"8-2-69"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q321,q322] |
+| 694 | `"2-[?]" [?]` → `"2-266"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q323,q324] |
+| 694 | `"8-3-5[?]" [?]` → `"8-3-51"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q325,q326] |
+| 695 | `"4-[?]" [?]` → `"4-628"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q327,q328] |
+| 702 | `[as read; for 6-2-139] [?]` → `[as read; for 6-2-139]` | SECOND-PASS Q2: Kannada p. 702 agrees with the English; only the mark removed [q329] |
+| 709 | `समो[?] मो` → `समो मो` | SECOND-PASS Q2: Kannada p. 709 agrees with the English; only the mark removed [q330] |
+| 709 | `samo[?] mo` → `samo mo` | SECOND-PASS Q2: Kannada p. 709 agrees with the English; only the mark removed [q331] |
+| 712 | `"4-628" [?]` → `"4-628"` | SECOND-PASS Q2: Kannada p. 712 agrees with the English; only the mark removed [q332] |
+| 717 | `"2-26" [?]` → `"2-26"` | SECOND-PASS Q2: Kannada p. 717 agrees with the English; only the mark removed [q336] |
+| 721 | `"3-1-26" [?]` → `"2-1-26"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q337] |
+| 724 | `3-77 [?]` → `3-77` | SECOND-PASS Q2: Kannada p. 724 agrees with the English; only the mark removed [q338] |
+| 726 | `"12-27" [?]` → `"12-27"` | SECOND-PASS Q2: Kannada p. 726 agrees with the English; only the mark removed [q340] |
+| 726 | `"3-362" [?]` → `"3-357"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q341] |
+| 729 | `"3-53" [?]` → `"3-33"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q342] |
+| 730 | `"1-77" [?]` → `"1-77"` | SECOND-PASS Q2: Kannada p. 730 agrees with the English; only the mark removed [q343] |
+| 733 | `"4-628" [?]` → `"4-628"` | SECOND-PASS Q2: Kannada p. 733 agrees with the English; only the mark removed [q344] |
+| 735 | `"4-83" [?]` → `"4-82"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q345] |
+| 735 | `"1-3-7" [?]` → `"1-3-7"` | SECOND-PASS Q2: Kannada p. 735 agrees with the English; only the mark removed [q346] |
+| 738 | `"114" [?]` → `"115"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q347] |
+| 738 | `"4-628" [?]` → `"4-628"` | SECOND-PASS Q2: Kannada p. 738 agrees with the English; only the mark removed [q348] |
+| 746 | `"4-83" [?]` → `"4-82"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q349] |
+| 758 | `"2-2-1-5" [?]` → `"2-2-1-5"` | SECOND-PASS Q2: Kannada p. 758 agrees with the English; only the mark removed [q350] |
+| 759 | `"1-153" [?]` → `"1-152"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q351] |
+| 760 | `4-79 [?]` → `4-79` | SECOND-PASS Q2: Kannada p. 760 agrees with the English; only the mark removed [q353] |
+| 760 | `3-86 [?]` → `3-86` | SECOND-PASS Q2: Kannada p. 760 agrees with the English; only the mark removed [q354] |
+| 761 | `"4-5[?]" [?]` → `"4-519"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q355,q356] |
+| 762 | `"1-2-5" [?]` → `"1-2-5"` | SECOND-PASS Q2: Kannada p. 762 agrees with the English; only the mark removed [q357] |
+| 764 | `"3-366" [?]` → `"3-366"` | SECOND-PASS Q2: Kannada p. 764 agrees with the English; only the mark removed [q358] |
+| 768 | `"1-7" [?]` → `"1-7"` | SECOND-PASS Q2: Kannada p. 768 agrees with the English; only the mark removed [q359] |
+| 769 | `"2-208" [?]` → `"2-208"` | SECOND-PASS Q2: Kannada p. 769 agrees with the English; only the mark removed [q360] |
+| 772 | `"4-57" [?]` → `"4-497"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q361] |
+| 773 | `"4-139" [?]` → `"4-579"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q362] |
+| 773 | `"4-138" [?]` → `"4-578"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q363] |
+| 776 | `4-167 [?]` → `4-167` | SECOND-PASS Q2: Kannada p. 776 agrees with the English; only the mark removed [q366] |
+| 777 | `"4-11" [?]` → `"4-11"` | SECOND-PASS Q2: Kannada p. 777 agrees with the English; only the mark removed [q367] |
+| 777 | `(Ni. [?])` → `(Ni. "2-23")` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q368] |
+| 778 | `"4-602" [?]` → `"4-607"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q369] |
+| 786 | `"2-166" [?]` → `"2-166"` | SECOND-PASS Q2: Kannada p. 786 agrees with the English; only the mark removed [q370] |
+| 787 | `1-78 [?]` → `1-78` | SECOND-PASS Q2: Kannada p. 787 agrees with the English; only the mark removed [q371] |
+| 787 | `"3-2" [?]` → `"3-2"` | SECOND-PASS Q2: Kannada p. 787 agrees with the English; only the mark removed [q372] |
+| 787 | `"3-13" [?]` → `"3-13"` | SECOND-PASS Q2: Kannada p. 787 agrees with the English; only the mark removed [q373] |
+| 788 | `"2-241" [?]` → `"2-242"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q374] |
+| 788 | `(U. Sū. "1-77" [?])` → `(U. Sū. "1-77")` | SECOND-PASS Q2: Kannada p. 788 agrees with the English; only the mark removed [q375] |
+| 790 | `"2-26" [?]` → `"2-26"` | SECOND-PASS Q2: Kannada p. 790 agrees with the English; only the mark removed [q376] |
+| 793 | `"384" [?]` → `"384"` | SECOND-PASS Q2: Kannada p. 793 agrees with the English; only the mark removed [q377] |
+| 795 | `"4-631" [?]` → `"4-6-31"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q378] |
+| 797 | `"2-170" [?]` → `"2-170"` | SECOND-PASS Q2: Kannada p. 797 agrees with the English; only the mark removed [q379] |
+| 797 | `"4-640" [?]` → `"4-640"` | SECOND-PASS Q2: Kannada p. 797 agrees with the English; only the mark removed [q380] |
+| 805 | `"2-170" [?]` → `"2-160"` | SECOND-PASS Q1: Kannada reads the form put here (neighbouring page searched) [q381] |
+
+### 2026-12-07 second pass, batch e255-381_2.tsv
+| page | old → new | why |
+|---|---|---|
+| 654 | `"2-50" [?]` → `"2-208"` | SECOND-PASS Q1: Kannada p. 654 reads 2-208 [q300] |
+- Vol 2 line 5361: label '॥ Anuvāda (Kannada rendering of the above) ॥' set to the form of the other Anuvāda labels; no other word touched (Dec 7 2026).
