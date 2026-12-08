@@ -4646,4 +4646,119 @@ Since all things come to be from it, it is bhuvana. Example: य इमा व�
 <!-- P3401490 -->
 (61) गभीरम् (*gabhīram*) (gabhira). To the root gam, in the sense of going, by the rule गभीरगंभीरौ (*gabhīragambhīrau*) (Unadi 4-24) (gabhira and gambhira) the augment num, the suffix iran, and the dropping of the letter ma come, and it is irregularly formed as gabhira. The meaning is that it goes in the sacrifice, and the like. Example:
 
-**Progress note:** Done through PDF page 278
+<!-- done W0060 (PDF pp. 278-282) -->
+<!-- P3401491 -->
+पर्षि दीने गभीरा आ (*parṣi dīne gabhīrā ā*) (Rigveda Samhita 6-4-53-1) (you carry across the weak, the deep ones). नतंहंति स्रवतो गभीराः (*nataṃhanti sravato gabhīrāḥ*) (Rigveda Samhita 8-6-5-4) (the deep flowing ones).
+
+<!-- P3401492 -->
+(62) गंभरम् (*gambharam*) (gambhara). By the rule कृदरादयश्च (*kṛdarādayaśca*) (Unadi 5-32) (and kridara and the rest) it is irregularly formed as ending in the suffix ara. By that irregular formation itself the root gam receives an and the augment bha. The meaning explained earlier appears here. Or to the root graha, in the sense of taking, the suffix aran by the preceding rule. By the statement हृगृहोर्भश्छंदसि (*hṛgṛhorbhaśchandasi*) (bha for ha in hri and grih in the Veda) the ha of the root is replaced by bha. By the rule of variety ma for the r. It also comes after the letter a. The meaning is that which is received. Example:
+
+<!-- P3401493 -->
+गंभीरेषु प्रतिष्ठाम् (*gambhīreṣu pratiṣṭhām*) (Rigveda Samhita 8-6-2-4) (a foothold in the deep ones).
+
+<!-- P3401494 -->
+(63) ईम् (*īm*) (im). This is an indeclinable. In many readings it is read as kam through a confusion of the script. Example:
+
+<!-- P3401495 -->
+वि यदज्रान् अजथनावकीं यथा (*vi yadajrān ajathanāvakīṃ yathā*) (Rigveda Samhita 4-3-14-4) (when you drove apart the plains, as if the lowly one).
+
+<!-- P3401496 -->
+(64) अन्नम् (*annam*) (anna). To the root ana, in the sense of breathing (living), by the rule क्याव्याज्यासि (*kyāvyājyāsi*) (Unadi 3-9) the suffix na. Ana plus na gives anna. As Vagbhata says, अस्य तोषादयो दोषाः भवंति यवलाभतः (*asya toṣādayo doṣāḥ bhavanti yavalābhataḥ*) (its faults, such as satisfaction, arise from obtaining barley) न हि तोयाद् विना तृप्तिः स्वस्थस्यात्यातुरस्य च (*na hi toyād vinā tṛptiḥ svasthasyātyāturasya ca*) (there is no satisfaction without water, for the healthy or for the very sick), without water living beings could never live. The meaning is that through it living beings have lived. Or to the root ad, in the sense of eating, the participial ta (suffix kta). When it stands as ad plus na, by the rule रदाभ्यां निष्ठातः (*radābhyāṃ niṣṭhātaḥ*) (after r and d, the participial ta) it becomes na. Precisely because it is stated as anna, the substitute jagdhi does not come to the root ad. It is eaten; or, being the cause of food, water is anna. Example:
+
+<!-- P3401497 -->
+हिरण्यदा ददत्यन्नमुस्मै (*hiraṇyadā dadatyannamusmai*) (Rigveda Samhita 2-7-23-5) (the giver of gold gives food to him).
+
+<!-- P3401498 -->
+(65) हविः (*haviḥ*) (havis). To the root hu, which gives the senses of giving and eating, by the rule अर्चि शुचि हु सृभि (*arci śuci hu sṛbhi*) (Unadi 2-101) the suffix isi. Guna for the u of the root and the substitute ava. Havis becomes a word ending in s. It is given to the thirsty. It is obtained by living beings, it is offered in the fire for the deity, and it is put into the fire with mantras such as जुहोमि (*juhomi*) (I offer); such are the meanings. Example:
+
+<!-- P3401499 -->
+विश्वकर्मन् हविषा वावृधानः (*viśvakarman haviṣā vāvṛdhānaḥ*) (Rigveda Samhita 8-3-16-26) (O Vishvakarman, growing strong with the oblation).
+
+<!-- P3401500 -->
+(66) सद्म (*sadma*) (sadma). (67) सदनम् (*sadanam*) (sadana). The root sad-ri, in the senses of spreading, going and sinking. If the suffix manin comes, sadman becomes a word ending in n. By the rule युच् बहुलम् (*yuc bahulam*) (Unadi 2-84) (yuch, variously), if yuch comes, the substitute ana for it. Sadana. Falling on stones and the like, it becomes particles; by it walls and the like are destroyed; it goes to low ground; it is obtained by living beings; it destroys thirst. Such meanings appear by following the sense of the root. Example:
+
+<!-- P3401501 -->
+हविर्हविष्मो महि सद्म दैव्यम् (*havirhaviṣmo mahi sadma daivyam*) (Rigveda Samhita 7-3-8-5) (the oblation of the possessor of oblations, the great divine abode).
+
+<!-- P3401502 -->
+(68) ऋतम् (*ṛtam*) (rita). To the root ri, in the sense of going, the suffix kta. Since it is marked with k, guna does not come. Rita is that which has the nature of going.
+
+<!-- P3401503 -->
+(69) योनिः (*yoniḥ*) (yoni). The root yu, in the senses of मिश्रणामिश्रणयोः (*miśraṇāmiśraṇayoḥ*) (mixing and not mixing). By the rule वहिश्रियुद्रुग्लाहात्वरिभो निः (*vahiśriyudruglāhātvaribho niḥ*) (Unadi 4-53) the suffix ni. Making it the cause, guna for the u of the root. Yoni. That which is joined with all things. Or the suffix ni comes to the root vi, and by the rule of variety u and the rest come, and the stated form results. That which is surrounded by wind, or that which has banks. Since Manu has said वृष्टेरन्नं ततः प्रजाः (*vṛṣṭerannaṃ tataḥ prajāḥ*) (from rain, food; from that, creatures), water is yoni because it is the cause of food. Example:
+
+<!-- P3401504 -->
+चरत् प्रियस्य योनिषु प्रियः सन् (*carat priyasya yoniṣu priyaḥ san*) (Rigveda Samhita 8-2-2-5) (he moves, being dear, in the wombs of the dear one). त्वचं पृंचत्युपरस्य योनौ (*tvacaṃ pṛñcatyuparasya yonau*) (Rigveda Samhita 1-5-22-3) (they mix the skin in the womb of the lower one).
+
+<!-- P3401505 -->
+(70) ऋतस्य योनिः (*ṛtasya yoniḥ*) (the source of rita). That which is the cause of the sacrifice. Without water no one is able to perform a sacrifice. Or rita means the rain that will come later. The meaning is that this is its cause. Kalidasa says सहस्रगुणमुत्स्रष्टमादत्तेहि रसं रविः (*sahasraguṇamutsraṣṭamādattehi rasaṃ raviḥ*) (the sun draws up the moisture, to give it back a thousandfold). It is said that the sun draws the moisture from the earth through his rays and pours it down again in the rainy season. Example:
+
+<!-- P3401506 -->
+ऋतस्य योनिमासदः (*ṛtasya yonimāsadaḥ*) (Rigveda Samhita 4-1-13-4) (you sat in the source of rita). ऋतस्य योनागर्भे सुजातम् (*ṛtasya yonāgarbhe sujātam*) (Rigveda Samhita 1-5-9-2) (well born in the womb of rita).
+
+<!-- P3401507 -->
+(71) सत्यम् (*satyam*) (satya). In the sense of सत्सु भवम् (*satsu bhavam*) (existing among the good), that which is in mantras and the like, the suffix yat by the rule भवे छंदसि (*bhave chandasi*) (in the sense of being, in the Veda). Or in the sense of good, by the rule तत्रसाधुः (*tatrasādhuḥ*) (Panini sutra 4-4-98) (good in that), yat. Or in the sense of सतः अर्हम् (*sataḥ arham*) (worthy of the good), that which is excellent, the suffix ya by the rule छंदसि च (*chandasi ca*) (and in the Veda). Example:
+
+<!-- P3401508 -->
+विद्युदसि विद्यामयाध्यास भृतास्सत्यमुपैति (*vidyudasi vidyāmayādhyāsa bhṛtāssatyamupaiti*) (you are lightning; truth comes near). ऋतात् सत्यमुपागात् (*ṛtāt satyamupāgāt*) (from rita he came to satya).
+
+<!-- P3401509 -->
+(72) नीरम् (*nīram*) (nira). To the root ni (nin), in the sense of leading, by the rule स्थायितंचिपंचिशकि (*sthāyitañcipañciśaki*) (Unadi 2-11) the suffix ran. Since the extension of the marker k applies, guna does not come. The meaning is that it makes pure, and is carried by people to the place they wish. A Vedic text must be sought.
+
+<!-- P3401510 -->
+(73) रयिः (*rayiḥ*) (rayi). The root ri, in the sense of going. To it, by the rule अच इः (*aca iḥ*) (Unadi 4-134) (i after a vowel), the suffix i. Making it the cause, guna for the i of the root and the substitute aya. रीयते=गच्छति इति रहिः (*rīyate=gacchati iti rahiḥ*) (it goes, thus rahi). That which has the nature of going. Or to the root ra, in the sense of taking, by the rule of variety the suffix i, the augment yuk, and shortening of the root. That which is received by the thirsty. A Vedic text must be sought.
+
+<!-- P3401511 -->
+(74) सत् (*sat*) (sat). The root as, in the sense of being. When lat comes to it, the substitute shatri. Since the extension of the marker j applies, when it stands as as plus at, by the rule श्नसोरल्लोपः (*śnasorallopaḥ*) (Panini sutra 6-4-111) (loss of a in shna and as) the a of the root is dropped. Sat. The meaning is that, since it is not destroyed even at the time of dissolution, it is always present. Example: सदसि भूयाः (*sadasi bhūyāḥ*) (you are existing; may you be).
+
+<!-- P3401512 -->
+(75) पूर्णम् (*pūrṇam*) (purna). The root pri, in the senses of पालनपूरणयोः (*pālanapūraṇayoḥ*) (protecting and filling). To it the participial ta (suffix kta); when it stands as pri plus ta, by the rule उदोष्ठ्यपूर्वस्य (*udoṣṭhyapūrvasya*) (u for the vowel ri after a non-labial) the ri becomes u. When r follows, by the rule हलिच (*halica*) (Panini sutra 8-2-77) (and before a consonant) there is lengthening of the penultimate of a root ending in r. Pur plus ta. Since the participial ta comes after r, by the rule रदाभ्यां निष्ठातो नः पूर्वस्य च दः (*radābhyāṃ niṣṭhāto naḥ pūrvasya ca daḥ*) (after r and d, the participial ta becomes na, and the preceding d as well) it becomes na. Since na comes after r, by the rule रदाभ्यां-नोणः (*radābhyāṃ-noṇaḥ*) (na becomes retroflex after r and d) there is the retroflex n. Purna. The meaning is that which is guarded by dams and the like, and that which is drawn into vessels by those who want water. Or the root puri, in the sense of satisfying. By the rule वा दांत शांत पूर्णदस्त (*vā dānta śānta pūrṇadasta*) (Panini sutra 7-2-27) it is irregularly formed by being passed over. The meaning is that it gladdens, and that it is diminished by use. Example:
+
+<!-- P3401513 -->
+पूर्णं पर्णेन सिच्यते (*pūrṇaṃ parṇena sicyate*) (Atharvaveda Samhita 10-8-29) (the full is poured out with a leaf).
+
+<!-- P3401514 -->
+(76) सर्वम् (*sarvam*) (sarva). To the root sri, in the sense of going, by the rule सर्वनिघृष्वरिष्व ल्वशिव (*sarvanighṛṣvariṣva lvaśiva*) (Unadi 1-151) the intended suffix comes and it is irregularly formed. By the statement अतंत्रे (*atantre*) it does not come in the sense of the agent. But since the extension of variety is present, that prohibition too is absent. By it, it is driven away. Or the meaning is that it destroys thirst and heat. Example:
+
+<!-- P3401515 -->
+सर्वमसि सर्वं मे भूयाः (*sarvamasi sarvaṃ me bhūyāḥ*) (you are everything; may you be everything to me).
+
+<!-- P3401516 -->
+(77) अक्षितम् (*akṣitam*) (akshita). To the root kshi, in the sense of decay, the suffix kta in the abstract sense. Since it is marked with k, guna does not come. Precisely because the suffix comes in the abstract sense, there is no lengthening. Since lengthening does not come, by the rule क्षियो दीर्घात् (*kṣiyo dīrghāt*) (after kshi with a long vowel) there is no na either. Kshaya like kshita. That which is without it is akshita. It is that which, though always used by all, is not destroyed, and is not destroyed because rain comes again and again. Example:
+
+<!-- P3401517 -->
+उत्समक्षितं व्यचंति (*utsamakṣitaṃ vyacanti*) (Rigveda Samhita 4-12-1) (they draw out the undiminished spring). समानमर्थमक्षितम् (*samānamarthamakṣitam*) (Rigveda Samhita 2-1-18-3) (the common, undiminished object). अक्षितमत्यै जुहोमि स्वाहा (*akṣitamatyai juhomi svāhā*) (I offer to the undiminished one, svaha).
+
+<!-- P3401518 -->
+(78) बर्हिः (*barhiḥ*) (barhis). By the rule बृंहेर्नलोपश्च (*bṛṃhernalopaśca*) (Unadi 2-102) (and loss of na after brimh) the suffix isi. The letter na of the root is dropped. When it stands as brih plus is, guna for the short penultimate. Barhis becomes a word ending in s. A Vedic text must be sought for this.
+
+<!-- P3401519 -->
+(79) नाम (*nāma*) (nama). The root णम-प्रह्वत्वे शब्देच (*ṇama-prahvatve śabdeca*) (nama, in bowing and sound). To it the suffix manin comes and it is irregularly formed as नामन् (*nāman*) (naman). Being a deity, it is bowed to by men. Or manin comes after the causative form and is irregularly formed. The meaning is that it bends the reeds, grass and the like on the river bank. Or, to the root ama, giving the senses of going and the like, or to the root amu, read in the churadi group and giving the sense of disease, with na before it, manin comes and it is irregularly formed. न अमंति=गच्छंति अनेन (*na amanti=gacchanti anena*) (they do not go by this): since there is water fit for bathing and drinking, living beings do not go elsewhere. न आमयत्यनेन रोगः (*na āmayatyanena rogaḥ*) (disease does not afflict by this): the meaning is that no disease comes from it. This meaning is stated in the Veda also: आपो अमीव चातनीः (*āpo amīva cātanīḥ*) (the waters, destroyers of disease). Example:
+
+<!-- P3401520 -->
+नामानि यह्वो अधि येषु वर्धते (*nāmāni yahvo adhi yeṣu vardhate*) (Rigveda Samhita 7-2-33-1) (the names of the great one, in which he grows). दधाना नाम यज्ञियम् (*dadhānā nāma yajñiyam*) (Rigveda Samhita 1-1-11-4) (bearing the sacrificial name).
+
+<!-- P3401521 -->
+(80) सर्पिः (*sarpiḥ*) (sarpis). To the root srip (sri), in the sense of going, by the rule अर्चिशुचिहुसृपि (*arciśucihusṛpi*) (Unadi sutra 2-108) the suffix isi; making it the cause, guna for the short penultimate of the root. Sarpis becomes a word ending in s. Since it is a liquid substance, the meaning is that which has the nature of moving. An example in the sense of water must be sought.
+
+<!-- P3401522 -->
+(81) आपः (*āpaḥ*) (apas). To the root ap (sri), in the sense of pervading, by the rule आपः कर्माख्यायां ह्रस्वो नुट् च वा (*āpaḥ karmākhyāyāṃ hrasvo nuṭ ca vā*) (Unadi 4-202) (shortening and optionally the augment nut, for ap in the name of work) the suffix asun, and shortening for the root. Although it is stated in the sense of work, by the rule of variety it comes in the sense of water also. Apas becomes a word ending in s. The meaning of the word apah must be understood for this word too. Example:
+
+<!-- P3401523 -->
+बह्वीनां गर्भो अपसामुपस्थात् (*bahvīnāṃ garbho apasāmupasthāt*) (Rigveda Samhita 1-7-1-4) (the child of the many waters, from the lap). जामीनामग्निरपसि स्वसृणाम् (*jāmīnāmagnirapasi svasṛṇām*) (Rigveda Samhita 2-8-14-1) (Agni in the waters of the sisters).
+
+<!-- P3401524 -->
+(82) पवित्रम् (*pavitram*) (pavitra). The root पूञ्-पवने (*pūñ-pavane*) (pu, in purifying). When it shows a name, by the rule पुवः संज्ञायाम् (*puvaḥ sañjñāyām*) (Panini sutra 3-2-185) (after pu, in a name) the suffix itra in the sense of the instrument. Making it the cause, guna for the u of the root, and the substitute ava. Pavitra. The meaning is that, having bathed, one becomes pure by this. Or, since water is also a deity, by the rule कर्तरि चर्षिदेवतयोः (*kartari carṣidevatayoḥ*) (Panini sutra 3-2-186) (and in the agent, for a sage or a deity) the suffix itra in the sense of the agent itself. The meaning is that it purifies those who have done wrong. Manu has stated the means of purification: ज्ञानं तपोऽग्निराहारोमृन्मनो वायुरुपांजनम् (*jñānaṃ tapo 'gnirāhāromṛnmano vāyurupāñjanam*) (knowledge, austerity, fire, food, earth, mind, water, smearing, wind) वायुः कर्मार्ककालौ च शुद्धेः कर्तॄणि देहिनाम् (*vāyuḥ karmārkakālau ca śuddheḥ kartṝṇi dehinām*) (wind, rites, the sun and time are the agents of purification for embodied beings). Example: शतपवित्राः स्वधया मदंतीः (*śatapavitrāḥ svadhayā madantīḥ*) (Rigveda Samhita 9-4-14-3) (the hundred-fold purifying ones, rejoicing in their own power).
+
+<!-- P3401525 -->
+(83) अमृतम् (*amṛtam*) (amrita). The root mrij, in the sense of प्राणत्यागे (*prāṇatyāge*) (giving up life). With the negative before it, by the rule तनिमृज्भ्यां किच्च (*tanimṛjbhyāṃ kicca*) (Unadi 3-87) (tan after tani and mrij, and it is marked with k) the suffix tan. Since it is stated as marked with k, guna does not come. By the rule नलोपो (*nalopo*) (loss of na) the n of the negative is dropped. Amrita. The meaning is that living beings who drink it do not die by it. Since there is the Vedic text अमृतो व्यापः (*amṛto vyāpaḥ*) (the waters are immortal), water too is amrita because it is relished like nectar. Example:
+
+<!-- P3401526 -->
+यत्रा सुपर्णा अमृतस्य भागम् (*yatrā suparṇā amṛtasya bhāgam*) (Rigveda Samhita 2-3-14-1) (where the eagles, the share of the immortal).
+
+<!-- P3401527 -->
+(84) इंदुः (*induḥ*) (indu). The root इन्धी दीप्तौ (*indhī dīptau*) (indhi, in shining). The suffix u, laid down by the rule उन्देरिच्चादेः (*undericcādeḥ*) (Unadi 1-12) (u after und, and i for the initial), comes to it too by the rule of variety, and da is substituted for dha. इंधे+दीप्यते इति इंदुः (*indhe+dīpyate iti induḥ*) (it kindles, it shines, thus indu). The meaning is that, being a deity, it shines by its own brilliance. Or to the root und, in the sense of wetting, the suffix u, and i is substituted for the initial u. उनत्ति भूमिम् (*unatti bhūmim*) (it wets the earth): the meaning is that it wets the earth. Or the root इदि-परमैश्वर्ये (*idi-paramaiśvarye*) (idi, in supreme lordship). To it the suffix u. Since it is marked with i, the augment num comes to the root. Water itself is lord. Since the life of living beings depends on water, supremacy over all belongs to water. An example in the sense of water must be sought.
+
+<!-- P3401528 -->
+(85) हेमु (*hemu*) (hema). This has been explained among the names of gold (2-1). The meaning is that it goes to low ground, is obtained by living beings, and increases in the rainy season. A Vedic text in the sense of water must be sought.
+
+**Progress note:** Done through PDF page 282
