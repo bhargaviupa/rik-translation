@@ -26,3 +26,5 @@ Every id of kn.md, once, in the same order, each alone on its line in square bra
 8. **A Sanskrit quotation that is cut off** at the end of a paragraph (page break) is copied as far as it stands inside ⟦ ⟧, followed by the English of what is there. **A verse reference such as ॥೧॥ or (ಋ. ಸಂ. 1-2-3)** is written in Western digits as printed: (1) or (Rigveda Samhita 1-2-3).
 9. **Numbers:** if the Kannada has lost a digit or shows a number you cannot read, do not invent it: write the number words without digits ("the number") and add `**NOTE**{…}`.
 10. In an English that quotes a Sanskrit word as a name or term without ⟦ ⟧, write it plainly without diacritics (Vayu, Surya, kanda).
+11. **A paragraph that is only Sanskrit** (a Nirukta sentence, a sutra, a verse) is not left as bare ⟦ ⟧ copies: after each copy give the English rendering of its meaning (as the commentary after it explains it), so that every paragraph reads in English. The gate refuses a long paragraph with almost no English.
+12. A danda ।/॥ or a line-break hyphen inside ⟦ ⟧ may be kept or dropped; split a copy at a danda if you like.

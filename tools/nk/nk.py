@@ -103,6 +103,8 @@ def gates(n, wd, k=None):
         if re.search(r'(?i)as supplied|as printed|\bsic\b|\[\?\]|translator\x27?s? note|note by the translator|in the print', outside): prob.append(f'{i}: remark')
         bad = numbers(re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*\{[^}]*\}', '', t)) - numbers(p['kn'])
         if bad: prob.append(f'{i}: number(s) {sorted(bad)[:4]} not in the Kannada')
+        eng = re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*', '', t)
+        if len(re.findall('[' + KN + ']', p['kn'])) > 60 and len(re.findall(r'[A-Za-z]', eng)) < 25: prob.append(f'{i}: no English rendering (only Sanskrit copies); give the sense in English')
         r = len(t) / max(1, len(re.findall('[' + KN + ']', p['kn'])))
         if len(p['kn']) > 150 and r < 0.25: prob.append(f'{i}: English very short for its Kannada ({len(t)} vs {len(p["kn"])})')
     return w, got, prob
