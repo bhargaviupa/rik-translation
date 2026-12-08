@@ -4140,4 +4140,113 @@ When it is vani + anch, the a of the root is dropped by the sutra ‘अचः�
 <!-- P3401323 -->
 स्वरश्च मे श्लोकश्च मे (*svaraśca me ślokaśca me*) (Yajurveda Samhita 18-1)
 
-**Progress note:** Done through PDF page 255
+<!-- done W0055 (PDF pp. 255-259) -->
+<!-- P3401324 -->
+(32) शब्दः (*śabdaḥ*) Shabda. To the root shap, meaning cursing, by the sutra शाशपिभ्यां दना (*śāśapibhyāṃ danā*) (Unadi 4-97) the suffix dan. The meaning is that by this one curses. Speech endowed with refinement is called shabda. By the division of the rule, the p is replaced by b. It is understood also that it makes sound in the atmosphere. Example:
+
+<!-- P3401325 -->
+शब्दो रोगिणो मीमांसा च (*śabdo rogiṇo mīmāṃsā ca*) (Shabda, of the sick, and Mimamsa.)
+
+<!-- P3401326 -->
+(33) स्वनः (*svanaḥ*) Svana. To the root svan, meaning sound, by the sutra स्वनहसोर्वा (*svanahasorvā*) (Panini sutra 3-3-62) the suffix ap. That which makes sound is svana. Example:
+
+<!-- P3401327 -->
+सिंधोरूर्मेरिव स्वनः (*sindhorūrmeriva svanaḥ*) (Rigveda Samhita 7-1-3-2) (like the sound of the wave of the river).
+
+<!-- P3401328 -->
+(34) ऋक् (*ṛk*) Rik. To the root richa, meaning praise, since it is read in the sampad group, the suffix kvip. By this one praises; or, since it is itself a deity, that which is praised is rik. At the end of the word the change to k has come. Example:
+
+<!-- P3401329 -->
+ऋचा वने मानृचः (*ṛcā vane mānṛcaḥ*) (Rigveda Samhita 6-3-12-3) (with the rik in the forest).
+
+<!-- P3401330 -->
+(35) होत्रा (*hotrā*) Hotra. To the root hu, meaning giving and taking, by the sutra हुयामाश्रुभासिभ्यस्त्रन् (*huyāmāśrubhāsibhyastran*) (Unadi 4-169) the suffix tran. With that as cause, guna for the u of the root. In the feminine, tap. The meaning is that by this, being of the form of a mantra, oblation is made; or that in this the breath is offered. In the Aitareya Upanishad it is said: 'we offer the breath in speech and speech in the breath'. Or, since the Nirukta says that hotra is a name of the sacrifice, the meaning is 'that in which the oblation is offered', and so the sacrifice also becomes speech. The sense is that it is accomplished by speech. The Brahmana says वाग्वै यज्ञः (*vāgvai yajñaḥ*) (speech indeed is the sacrifice). Example:
+
+<!-- P3401331 -->
+वनेम तद्धोत्रया चिंतंत्या (*vanema taddhotrayā cintantyā*) (Rigveda Samhita 2-1-12-2) (may we win that with the hotra, with thoughtful prayer); वीतिहोत्रं त्वा कवे (*vītihotraṃ tvā kave*) (Rigveda Samhita 4-1-19-3) (O poet, we kindle you whose offering is welcome)
+
+<!-- P3401332 -->
+(36) गीः (*gīḥ*) Gir. To the root gri, giving the sense of worship, the Unadi suffix kvip. By the sutra ऋत इद्धातोः (*ṛta iddhātoḥ*) the ri becomes i. When it comes with r following, it becomes gir. By the sutra होरुपधाया दीर्घ इकः (*horupadhāyā dīrgha ikaḥ*) the penultimate vowel of the word ending in r is lengthened. gir + s. The su after a final consonant is dropped, and the r at the end of the word becomes visarga. Gih. The meaning is that by this one is worshipped. Example:
+
+<!-- P3401333 -->
+तमिन्वर्धंतु नो गिरः (*taminvardhantu no giraḥ*) (Rigveda Samhita 6-1-10-2) (may our songs increase him).
+
+<!-- P3401334 -->
+(37) गाथा (*gāthā*) Gatha. The root is gai, to sound. The sense of worship is also stated in the Nighantu. To it, by the sutra उषिकुषिगार्तिभ्यस्थन् (*uṣikuṣigārtibhyasthan*) (Unadi 2-3) the suffix than. By the sutra आदेच उपदेशेऽशिति (*ādeca upadeśe 'śiti*) the root takes a. Since it ends in a, tap in the feminine. Gatha. The meaning is that these sing the deities, or that one sings these. Example:
+
+<!-- P3401335 -->
+तं गाथया पुरुण्या (*taṃ gāthayā puruṇyā*) (Rigveda Samhita 7-4-25-4) (him with a many-sided song); युंजंति हरी इषिरस्य गाथया (*yuñjanti harī iṣirasya gāthayā*) (Rigveda Samhita 6-2-1-3) (they yoke the two bay horses with the song of the quick one)
+
+<!-- P3401336 -->
+(38) गणः (*gaṇaḥ*) Gana. To the root gana, meaning counting, by the sutra अकर्तरि च कारके संज्ञायाम् (*akartari ca kārake sañjñāyām*) the suffix ghan. Since the root ends in a, by the sutra अतो लोपः (*ato lopaḥ*) the final a of the root is dropped. By the sutra अचः परस्मिन् (*acaḥ parasmin*) the sthanivad treatment comes for it, so with ghan as the cause vriddhi of the penultimate vowel of the root does not come. That which is counted is gana. For the word gana in the sense of speech, a Vedic text must be sought.
+
+<!-- P3401337 -->
+(39) धेना (*dhenā*) Dhena. To the root dha, meaning holding, when lat comes, the suffix shanach is added to it. When it is dadha + ana, by a reversal there is e, and loss of the reduplication. Dhena. That which holds its own meaning; that which nourishes the world by pouring rain. Or to the root dhet, meaning drinking, by the sutra धेट इच्च (*dheṭa icca*) (Unadi 3-10) the suffix na and the e of the root is replaced by i. When it is dhi + na, by the sutra सार्वधा (*sārvadhā*) guna, tap. One drinks it. Drinking means taking, or tasting. By धीयते अनेन (*dhīyate anena*) (it is drunk by this), one obtains taste, or one possesses breath; this is the meaning. Or the root is dhivi, meaning pleasing. To it, by the rule of variation, the suffix na. The n and v of the root are dropped. Guna for the i of the root. Dhena. The meaning is that well-used speech gives delight. Madhava says that speech is denoted by the word dhena because it gives pleasure. Example:
+
+<!-- P3401338 -->
+धेना जिगाति दाशुषे (*dhenā jigāti dāśuṣe*) (Rigveda Samhita 1-1-3-3) (the speech goes to the giver); जनानां धेना अवचाकशद्वृषा (*janānāṃ dhenā avacākaśadvṛṣā*) (Rigveda Samhita 7-4-25-1) (the bull looked on the speeches of men).
+
+<!-- P3401339 -->
+(40) गाक्षि (*gākṣi*) Gnak. To the root gam, meaning motion, the suffix na prescribed by the sutra धास्यावस्यज्यतिभ्यो नः (*dhāsyāvasyajyatibhyo naḥ*) (Unadi 3-6) comes by the rule of variation. The ti of the root (am) is dropped. Since it ends in a, tap in the feminine. Gna. Since the roots of motion are said to have the sense of knowing, one knows it at will. Or the meaning is that it goes to sacrifices. Example:
+
+<!-- P3401340 -->
+अभि यज्ञं गृणीहि नो ग्नावः (*abhi yajñaṃ gṛṇīhi no gnāvaḥ*) (Rigveda Samhita 1-1-24-3) (speak to our sacrifice, O Gnavas). Here the Brahmana says that gna means metres. The opinion of Madhava is that the metres such as Gayatri, being forms of speech, are denoted by the word gna
+
+<!-- P3401341 -->
+(41) विपा (*vipā*) Vipa. To the root vip, meaning impelling, since it is read in the sampad group, kvip. It becomes vip. Vipa is the instrumental singular. The Brahmana says that impelled by the mind one speaks. Example:
+
+<!-- P3401342 -->
+वरुणाय विपा गिरा (*varuṇāya vipā girā*) (Rigveda Samhita 4-4-6-1) (to Varuna with inspired speech).
+
+<!-- P3401343 -->
+(42) नग्ना (*nagnā*) Nagna. It is understood that, being a child, she does not go from her father's house and, though unclothed, feels no shame. Amara says नग्निका स्यादगतार्तवा (*nagnikā syādagatārtavā*) (a nagnika is one who has not reached maturity). Nagna means a maiden. The word gna was stated before; here na precedes it. Na is the nan particle, an indeclinable of negation. Therefore by the sutra नलोपो नञः (*nalopo nañaḥ*) the loss of n did not come. Some read nana. Then to the root nam, by the rule of variation, the suffix na, and the m of the root is dropped. The meaning is that by these one makes one bow. An example must be sought.
+
+<!-- P3401344 -->
+(43) कशा (*kaśā*) Kasha. To the root kash, meaning shining, since it is read in the pacha group, the suffix ach. By Vedic usage the a of the root is shortened. Since it ends in a, tap in the feminine. Here it should be understood that the causative sense is included in the meaning of the root. The meaning is that it makes meanings shine. Or to the root kasha, meaning sound, the suffix ach. That which makes sound is kasha. Or to the root kasha, meaning motion, the suffix ach; the meaning is that it reaches what is to be reached. Example:
+
+<!-- P3401345 -->
+या वां कशा मधुमती (*yā vāṃ kaśā madhumatī*) (Rigveda Samhita 1-2-4-3) (your whip that is full of honey).
+
+<!-- P3401346 -->
+(44) धिषणा (*dhiṣaṇā*) Dhishana. That which arises so as to hold the meaning is dhi, that is, intellect. Or, because it gives fruit, that which holds the doer. Intellect concerned with ritual, or the ritual. In the sense 'that which has (sanoti) this dhi', to the root san (shana), meaning enjoying, since it is read in the pacha group, the suffix ach. Since it is read in the prishodara group, the word preceding, dhi, is shortened; dhisana, the change to sh, tap: dhishana. Or the root is idhrisha, meaning boldness; to it by the sutra धृषेर्दिष् च संज्ञायाम् (*dhṛṣerdiṣ ca sañjñāyām*) (Unadi 2-80) the suffix kya, and the root becomes dhisha. By the sutra युवोरनाकौ (*yuvoranākau*) the suffix is replaced by ana. The meaning is that it is able to protect the world by rain and the like. Or the root dhishi, meaning holding, as Skandasvamin states; or the root dhisha, meaning sound, read in the juhotyadi group; to it, by the rule of variation, the suffix kya, with ana as before. Dhishana. It holds within itself its own denotation (meaning). Word and meaning are always eternally related. It is understood that, being in the cloud, it makes sound. Example:
+
+<!-- P3401347 -->
+मिमाति मायुं धिषणावधिश्रिता (*mimāti māyuṃ dhiṣaṇāvadhiśritā*) (Rigveda Samhita 2-6-19-3); आपश्च मित्रं धिषणा च साधन् (*āpaśca mitraṃ dhiṣaṇā ca sādhan*) (Rigveda Samhita 1-7-30)
+
+<!-- P3401348 -->
+(45) नौः (*nauḥ*) Nau. णुद प्रेरणे (*ṇuda preraṇe*) (nuda, to impel) (of the tu group), by the sutra ग्लासुविभ्यां डौ (*glāsuvibhyāṃ ḍau*) (Unadi 2-60) the suffix dau: नुद्यते प्रेर्यते मूलाधारादिस्थानेभ्यः प्राणेन (*nudyate preryate mūlādhārādisthānebhyaḥ prāṇena*) (it is impelled, urged by the breath from places such as the muladhara).
+
+<!-- P3401349 -->
+To the root nuda, meaning impelling, the Unadi suffix dau. Since it has the marker d, the ti of the root (ud) is dropped. Nau becomes a word ending in o. The meaning is that it is impelled by the vital air from places such as the muladhara. Or to the root nam, by the rule of variation, the suffix dau. Loss of ti. Since it is itself a deity, it is bowed to. The Brahmana says वाग्वै सुतर्मा नौः (*vāgvai sutarmā nauḥ*) (speech indeed is the well-protecting boat). Example:
+
+<!-- P3401350 -->
+समितो नाव्याहितम् (*samito nāvyāhitam*) (Rigveda Samhita 8-7-23-4) (set in the boat)
+
+<!-- P3401351 -->
+(46) अक्षरम् (*akṣaram*) Akshara. The root ashu, meaning pervading, and the root asha, meaning eating. To it, by the sutra अशीः सरन् (*aśīḥ saran*) (Unadi 3-77) the suffix saran. When it is ash + sara, by the sutra व्रश्चभ्रस्जसृज (*vraścabhrasjasṛja*) the sh is replaced by sh (retroflex). Since s follows it, by the sutra षढोः कः सि (*ṣaḍhoḥ kaḥ si*) the change to k. By आदेशप्रत्ययोः (*ādeśapratyayoḥ*) the s becomes retroflex. When k and sh are joined, it becomes ksha. The meaning is that it has its denotation to be heard, pervades the oblation, and eats. Or to the root anchu, meaning motion and worship, by the rule of variation the suffix saran, and by the sutra असिदितां (*asiditāṃ*) loss of n. When it is ach + sara, by the sutra चोः कुः (*coḥ kuḥ*) the ch is replaced by k. Retroflexion and so on. That which is worshipped. If the root is anju, the meaning is that it wets the earth with rain. Or to the root kshar preceded by nan, since it is read in the pacha group, the suffix ach. That which does not perish (na ksharati) is akshara, that which, though always used by all, is not destroyed. The Brahmana says: 'Speech is the ocean. This speech never wastes away.' Example:
+
+<!-- P3401352 -->
+अक्षरेण प्रति मिमीते वाकम् (*akṣareṇa prati mimīte vākam*) (Rigveda Samhita 7-6-13-3) (with the syllable he measures out the utterance); उपाक्षरा सहस्रिणी (*upākṣarā sahasriṇī*) (Rigveda Samhita 5-2-19-4) (the thousandfold akshara)
+
+<!-- P3401353 -->
+(47) मही (*mahī*) Mahi. It is explained under the name Prithivi (1-12). By this the deity is worshipped. Example: अमास्त्वा धिषणा तित्विषे मही (*amāstvā dhiṣaṇā titviṣe mahī*) (Rigveda Samhita 1-7-15-1) (the great Dhishana shone with you)
+
+<!-- P3401354 -->
+(48) अदितिः (*aditiḥ*) Aditi. This too is stated under the name Prithivi (1-14). That which is not poor; that which, though used by all, is not destroyed. Example: अनागमो अदितये स्याम (*anāgamo aditaye syāma*) (Rigveda Samhita 1-2-15-5) (may we be sinless toward Aditi)
+
+<!-- P3401355 -->
+(49) शची (*śacī*) Shachi. Kshirasvamin has stated the root shacha in the sense of motion. But in the list of roots the sense of motion is not stated. It says शच-व्यक्तायां वाचि (*śaca-vyaktāyāṃ vāci*) (shacha, in distinct speech). To it, by the sutra इन् सर्वधातुभ्यः (*in sarvadhātubhyaḥ*) the suffix in. Since shachi is a krit-word ending in i, by the vartika कृदिकारा (*kṛdikārā*) the suffix nish. Such meanings result as: that which goes toward the sacrifice; that by which the meaning is known; distinct utterance. Example:
+
+<!-- P3401356 -->
+शचीर्मदंत उत दक्षिणाभिर्नेज्जिह्वायंत्यो नरकं पताम (*śacīrmadanta uta dakṣiṇābhirnejjihvāyantyo narakaṃ patāma*) (Nirukta 1-11) (rejoicing in the shachis and the gifts, may we not fall into hell, becoming crooked).
+
+<!-- P3401357 -->
+(50) वाक् (*vāk*) Vak. This was explained earlier. The meaning is that which is spoken. Example: यद्वाग् वदंत्यविचेतनानि (*yadvāg vadantyavicetanāni*) (Rigveda Samhita 8-2-33-4) (when speech utters unconscious things).
+
+<!-- P3401358 -->
+(51) अनुष्टुप् (*anuṣṭup*) Anushtup. To the root stubha, meaning growth, the suffix kvip. When it is anu + stubh, by the sutra उपसर्गात् सुनोति (*upasargāt sunoti*) retroflexion. At the end of the word, the change to the hard consonant. The meaning is: that which grows in order, beginning with the letter a and proceeding through the stops beginning with k. The Upanishads say: 'The letter a is all speech; that same, grown by the stops (beginning with k) and the sibilants (sh, sh, s, h), becoming many-formed, becomes famous as para, pashyanti, madhyama and vaikhari.' Speech is fourfold: sound, letter, word, sentence. Bhojadeva says: 'I serve the goddess of speech, spread out in subtle and other forms.' The Nirukta says that speech is limited in four ways. Or the meaning is that it is spread, first by fifty letters, then in the form of prose. Ashvalayana also says that the limited letters reach an unlimited course of speech. Or, since the Nirukta states the sense of worship for the root stubha, the meaning is that by this the deities are praised in order. Example:
+
+<!-- P3401359 -->
+अनुष्टुभमनु चर्य्यमाणमिंद्रम् (*anuṣṭubhamanu caryyamāṇamindram*) (Rigveda Samhita 8-2-10-4) (Indra, who goes along following the Anushtubh).
+
+**Progress note:** Done through PDF page 259
