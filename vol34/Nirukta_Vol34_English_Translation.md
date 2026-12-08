@@ -6874,4 +6874,173 @@ the ti of the root is lost (ad); as before, a becomes i. The end of a cloud or t
 <!-- P3402220 -->
 (17) Sayaka. षोऽन्तकर्मणि (*ṣo 'ntakarmaṇi*) (Divadi, parasmaipada). The suffix nvul; it is replaced by aka. Because it has an n marker, vriddhi. By the sutra आतोयुक् चिण्कृतोः (*ātoyuk ciṇkṛtoḥ*) (Panini sutra 7-3-33) the augment yuk comes. That which brings an end to enemies (a destroyer); or nvul after the root shin, meaning to bind. Vriddhi; replacement by ay. It makes wealth and the like firm, as if tied. Example: “पुरीषिणं सायकेना हिरण्ययुम् (*purīṣiṇaṃ sāyakenā hiraṇyayum*)” (Rigveda Samhita 8-1-5-5)
 
-**Progress note:** Done through PDF page 422
+<!-- done W0090 (PDF pp. 422-427) -->
+<!-- P3402221 -->
+(18) परशुः (*paraśuḥ*) Parashu. The root shri, meaning to injure (Kryadi, parasmaipada). By the sutra खनिश्वभ्यां ड्हट्च (*khaniśvabhyāṃ ḍhaṭca*) (Unadi 1-32), when the word para is the first member, the suffix ku. Because it has a d marker, the ti is lost (the vowel ri). It injures enemies. Kshirasvamin's view: परान् शृति इति परशुः (*parān śṛti iti paraśuḥ*) it makes others waste away; this is the meaning. In that case, since it belongs to the magayvadi group, the suffix ku is to be stated. Examples: शिशीते ननं परशु स्वायसम् (*śiśīte nanaṃ paraśu svāyasam*) (Rigveda Samhita 8-1-14-3); अभीदुशक्रः परशुर्यथावनम् (*abhīduśakraḥ paraśuryathāvanam*) (Rigveda Samhita 5-7-6-1-4).
+
+<!-- P3402222 -->
+Thus there are eighteen names of the thunderbolt (20).
+
+<!-- P3402223 -->
+Separator.
+
+<!-- P3402224 -->
+वज्रनामान्युत्तराण्यष्टादश (*vajranāmānyuttarāṇyaṣṭādaśa*) The following eighteen are names of the thunderbolt (3). वज्रः कस्मात् वर्जयतीति सतः (*vajraḥ kasmāt varjayatīti sataḥ*) Why is it vajra? Because it keeps away (varjayati) (4).
+
+<!-- P3402225 -->
+Why did the name vajra, the thunderbolt weapon, arise? Because this weapon separates living beings and others from their lives, that is, destroys them (varjana), the weapon has received the name vajra.
+
+<!-- P3402226 -->
+तत्र कुत्स इत्येतत् कृंततेः (*tatra kutsa ityetat kṛntateḥ*) Among these, the word kutsa is from the root krit (to cut). ऋषिः कुत्सो भवति कर्त्ता स्तोमानामित्यौपमन्यवः (*ṛṣiḥ kutso bhavati karttā stomānāmityaupamanyavaḥ*) Aupamanyava says that Kutsa is a sage, a maker of hymns of praise. अत्राप्यस्य वधकर्मैव भवति, तत्सखि इंद्रः शुष्णं जघानेति (*atrāpyasya vadhakarmaiva bhavati, tatsakhi indraḥ śuṣṇaṃ jaghāneti*) Here too the sense of killing belongs to it: his friend Indra slew Shushna (5).
+
+<!-- P3402227 -->
+The name kutsa is included among these names of the thunderbolt. The word kutsa is derived from the root krit, meaning to cut. Besides this, there is also a sage named Kutsa. According to the view of the teacher Aupamanyava, kutsa here is to be understood as stomu, that is, the maker (composer) of hymns of praise. Here too the word kutsa is used in the sense of destroying. Indra, the friend of the sage Kutsa, destroyed the demon Shushna, the enemy of this sage who was his friend; therefore the word kutsa is used here also in the sense of killing.
+
+<!-- P3402228 -->
+(1) इरज्यति (*irajyati*) (2) पत्यते (*patyate*) (3) क्षयति (*kṣayati*) (4) राजति इति चत्वार ऐश्वर्यकर्माणः (*rājati iti catvāra aiśvaryakarmāṇaḥ*) These four, irajyati, patyate, kshayati and rajati, are verbs of lordship (20).
+
+<!-- P3402229 -->
+(1) इरज्यति (*irajyati*) Irajyati. He speaks of the roots that denote the act of lordship. This is a root of the kandvadi group. By the sutra कंड्वादिभ्यो यक् (*kaṇḍvādibhyo yak*) yak comes; present tense. Examples: य एकश्चर्षणीनां वसूनामिरज्यति (*ya ekaścarṣaṇīnāṃ vasūnāmirajyati*) (Rigveda Samhita 1-1-14-4); महो नृम्णस्य धर्मणामिरज्यसि (*maho nṛmṇasya dharmaṇāmirajyasi*) (Rigveda Samhita 1-4-19-3).
+
+<!-- P3402230 -->
+(2) पत्यते (*patyate*) Patyate. This is a root read only in the Nirukta. In the Divadi group, where it reads the root tap in the sense of lordship, some read instead the root pat in the sense of lordship. Then shyan comes as the vikarana and this form results. Examples: उग्रं शवः पत्यते धृष्ण्वोजः (*ugraṃ śavaḥ patyate dhṛṣṇvojaḥ*) (Rigveda Samhita 3-2-19-4); द्युशद्यामानियुतः पत्यमानः (*dyuśadyāmāniyutaḥ patyamānaḥ*) (Rigveda Samhita 4-8-3-4).
+
+<!-- P3402231 -->
+(3) क्षयति (*kṣayati*) Kshayati. Because roots are said to have many meanings, here the meaning is lordship. Example: सेदु राजा क्षयति चर्षणीनाम् (*sedu rājā kṣayati carṣaṇīnām*) (Rigveda Samhita 1-2-38-5).
+
+<!-- P3402232 -->
+(4) राजति (*rājati*) Rajati. The root raj means to shine. Because it has a svarita marker, it takes both padas. धियो विश्वा विराजति (*dhiyo viśvā virājati*) (Rigveda Samhita 1-1-6-3); राजंतामध्वराणाम् (*rājantāmadhvarāṇām*) (Rigveda Samhita 1-1-2-3).
+
+<!-- P3402233 -->
+Thus these are four roots denoting the act of lordship (21).
+
+<!-- P3402234 -->
+Separator.
+
+<!-- P3402235 -->
+(1) राष्ट्री (*rāṣṭrī*) (2) अर्य्यः (*aryyaḥ*) (3) नियुत्वान् (*niyutvān*) (4) इन इन इति चत्वारीश्वरनामानि (*ina ina iti catvārīśvaranāmāni*) Rashtri, arya, niyutvan, and ina, ina: these are four names of the lord.
+
+<!-- P3402236 -->
+(1) राष्ट्री (*rāṣṭrī*) Rashtri. He speaks of the name of one endowed with lordship. The root raj means to shine. By the sutra ष्ट्रन् सर्वधातुभ्यः (*ṣṭran sarvadhātubhyaḥ*) (Unadi 4-154) the suffix shtran. The Nirukta also says the same: राजतेरैश्वर्यकर्मणः (*rājateraiśvaryakarmaṇaḥ*) from raj, a verb of lordship. By the sutra beginning vrashcha-bhrasja the root takes sha in place of its final consonant. Because it has a sh marker, in the feminine by the sutra षिद्गौरादिभ्यश्च (*ṣidgaurādibhyaśca*) (Panini sutra 4-1-41) the suffix jish. Example: राष्ट्री देवानां निषसाद मन्द्रा (*rāṣṭrī devānāṃ niṣasāda mandrā*) (Rigveda Samhita 6-2-5-5).
+
+<!-- P3402237 -->
+(2) अर्य्यः (*aryyaḥ*) Arya. The root ri means to go (Bhvadi, parasmaipada). When the suffix nyat is available by the sutra ऋहलोर्ण्यत् (*ṛhalorṇyat*), setting that aside, by the sutra अर्यः स्वामिवैश्ययोः (*aryaḥ svāmivaiśyayoḥ*) (Panini sutra 3-1-103) the suffix yat comes and the word is irregularly formed.
+
+<!-- P3402238 -->
+He who is approached by all is the lord. Examples: समुर्यो गा अजति यस्य वष्टि (*samuryo gā ajati yasya vaṣṭi*) (Rigveda Samhita 1-3-1-1); मंहिष्ठो अर्यः सत्पतिः (*maṃhiṣṭho aryaḥ satpatiḥ*) (Rigveda Samhita 6-1-25-6).
+
+<!-- P3402239 -->
+(3) नियुत्वान् (*niyutvān*) Niyutvan. The word niyut has been explained before (1-15-10). Horses are called niyutah; he who has them is niyutvan. The suffix matup. Because by the sutra तसौ मत्वर्थे (*tasau matvarthe*) (Panini sutra 1-4-19) the designation bha applies, the change to a voiced letter that depends on the designation pada does not occur. Example: अशो नो यज्ञमवसे नियुत्वान् (*aśo no yajñamavase niyutvān*) (Rigveda Samhita 4-2-12-5).
+
+<!-- P3402240 -->
+In place of this word some read पतिः (*patiḥ*) pati. Then the root pa, meaning to protect (Adadi, parasmaipada), by the sutra पातेर्डतिः (*pāterḍatiḥ*) (Unadi 4-52) takes the suffix dati. Because it has a d marker, the ti of the root is lost. He who protects is the lord. In the Nirukta (4-21), पिता पातावा पालयिता वा (*pitā pātāvā pālayitā vā*) (the father, either the protector or the nourisher), Skandasvamin says in the commentary that the suffix dati comes after the causative of the root pa by the rule of manifoldness, and the form is established. Example: शिप्रिन् वाजानां पत्ने (*śiprin vājānāṃ patne*) (Rigveda Samhita 1-2-22-2).
+
+<!-- P3402241 -->
+(4) इनः (*inaḥ*) Ina. From the root in, which gives the sense of honour (respect), or which has no special sense with the prefix sam, by the Unadi sutra the suffix nak. Its meaning is explained at length by Skandasvamin in the Nirukta commentary on तत्रेन इत्येत्सनितः (*tatrena ityetsanitaḥ*) (Nirukta 3-11). He who is approached by all is the lord. The repetition is stated for the end of the chapter. Example: इनोविश्वस्य भुवनस्य गोपाः (*inoviśvasya bhuvanasya gopāḥ*) (Rigveda Samhita 2-3-18-1).
+
+<!-- P3402242 -->
+Thus there are four names of the lord (21).
+
+<!-- P3402243 -->
+Separator.
+
+<!-- P3402244 -->
+तत्रेन इत्येतत् सनित ऐश्वर्यणोति वा सनितमने (*tatrena ityetat sanita aiśvaryaṇoti vā sanitamane*)—नैश्वर्यमिति वा (*naiśvaryamiti vā*) Among these, ina is so called either because it is obtained through lordship, or because lordship is obtained through him.
+
+<!-- P3402245 -->
+Among these names of lordship there is the word ina. If the prefix sam is added to it, it becomes सनितः (*sanitaḥ*) sanita. Sanita means one who divides or distributes the lordship and the like that he has to others. No one gives lordship or wealth for nothing. Having others do work, they give the wealth they have to others as the reward for it. The man who makes such a division or distribution is called sanita.
+
+<!-- P3402246 -->
+Thus the eleventh section.
+
+<!-- P3402247 -->
+Here the eleventh section is concluded.
+
+<!-- P3402248 -->
+Now the twelfth section.
+
+<!-- P3402249 -->
+The twelfth section.
+
+<!-- P3402250 -->
+यत्रा सुपर्णा अमृतस्य भागमनिमेषं विदथाभिस्वरन्ति (*yatrā suparṇā amṛtasya bhāgamanimeṣaṃ vidathābhisvaranti*) Where the fair-winged ones unceasingly sing out at the sacrifices to the share of immortality. इनो विश्वस्य भुवनस्य गोपाः स मा धीरः पाकमत्राविवेश (*ino viśvasya bhuvanasya gopāḥ sa mā dhīraḥ pākamatrāviveśa*) The lord, protector of the whole world, the wise one, has entered me, the immature, here. यत्र सुपर्णाः सुपतना आदित्यरश्मयोऽमृतस्य भागमुदकस्यानिमिषंतो वेदनेनाभिस्वरंतीति वाभिप्रयंतीति (*yatra suparṇāḥ supatanā ādityaraśmayo 'mṛtasya bhāgamudakasyānimiṣanto vedanenābhisvarantīti vābhiprayantīti*) Where the supar nas, the beautifully flying rays of the sun, unceasingly, by knowing, sing out to the share of immortality, that is of water, or approach it; वेश्वरः सर्वेषां भूतानां गोपायितादित्यः (*veśvaraḥ sarveṣāṃ bhūtānāṃ gopāyitādityaḥ*) or rather the lord, the sun, the protector of all beings; स मा धीरः पाकमत्राविवेशेति धीरो धीमान् पाकः पक्तव्यो भवति विपक्वप्रज्ञ आदित्य इत्युपनिषद्वर्णो भवतीत्यधिदैवतमथाध्यात्मं (*sa mā dhīraḥ pākamatrāviveśeti dhīro dhīmān pākaḥ paktavyo bhavati vipakvaprajña āditya ityupaniṣadvarṇo bhavatītyadhidaivatamathādhyātmaṃ*) he, the wise, has entered me, the immature, here: dhira is wise; paka is one who is to be ripened; the sun is of fully ripened understanding, as the Upanishadic description has it. So much for the divine aspect; now the aspect of the self. यत्र सुपर्णाः सुपतनानींद्रियाण्यमृतस्य भागं ज्ञानस्यानिमिषन्तो वेदनेनाभिस्वरंतीति वाभिप्रयन्तीति (*yatra suparṇāḥ supatanānīndriyāṇyamṛtasya bhāgaṃ jñānasyānimiṣanto vedanenābhisvarantīti vābhiprayantīti*) Where the supar nas, the well-moving senses, unceasingly, by knowing, sing out to the share of immortality, that is of knowledge, or approach it; वेश्वरः सर्वेषामिंद्रियाणां गोपायितात्मा (*veśvaraḥ sarveṣāmindriyāṇāṃ gopāyitātmā*) or rather the lord, the self, the protector of all the senses; स मा धीरः पाकमत्राविवेशेति धीरो धीमान् पाकः पक्तव्यो भवति विपक्वप्रज्ञ आत्मेत्यात्मगतिमाचष्टे (*sa mā dhīraḥ pākamatrāviveśeti dhīro dhīmān pākaḥ paktavyo bhavati vipakvaprajña ātmetyātmagatimācaṣṭe*) he, the wise, has entered me, the immature, here: dhira is wise; paka is one who is to be ripened; the self is of fully ripened understanding; thus he describes the course of the self (12).
+
+<!-- P3402251 -->
+The meaning of the Rik यत्रा सुपर्णा (*yatrā suparṇā*) is:
+
+<!-- P3402252 -->
+यत्रा सुपर्णा अमृतस्य भागमनिमेषं विदथा भिस्वरंति (*yatrā suparṇā amṛtasya bhāgamanimeṣaṃ vidathā bhisvaranti*) Where the fair-winged ones unceasingly sing out to the share of immortality. इनो विश्वस्य भुवनस्य गोपा स मा धीरः पाकमत्राविवेश (*ino viśvasya bhuvanasya gopā sa mā dhīraḥ pākamatrāviveśa*) The lord, protector of the whole world, the wise one, has entered me, the immature, here.
+
+<!-- P3402253 -->
+(Rigveda Samhita 1-164-21)
+
+<!-- P3402254 -->
+The meaning: In the orb of the sun, where the rays of excellent spread, by their knowledge of duty, cause the portion of water to flow ever onward, and he who is lord and protector of the entire universe, that supreme lord in the form of the sun, being of gracious mind, causes me also, though I am endowed with immature knowledge, to enter this his orb.
+
+<!-- P3402255 -->
+यत्र सुपर्णाः सुपतना आदित्यरश्मयः अमृतस्य भागं उदकस्य अनिमिषंतो वेदनेनाभिस्वरंतीति वाभिप्रयंतीति वा (*yatra suparṇāḥ supatanā ādityaraśmayaḥ amṛtasya bhāgaṃ udakasya animiṣanto vedanenābhisvarantīti vābhiprayantīti vā*) Where the supar nas, the beautifully flying rays of the sun, unceasingly, by knowing, sing out to the share of immortality, that is of water, or approach it. ईश्वरः सर्वेषां भूतानां गोपायितादित्यः (*īśvaraḥ sarveṣāṃ bhūtānāṃ gopāyitādityaḥ*) The lord is the sun, protector of all beings. ‘स मा धीरः पाकमत्राविवेश (*sa mā dhīraḥ pākamatrāviveśa*)’ He, the wise, has entered me, the immature, here. धीरो धीमान् पाकः पक्तव्यो भवति (*dhīro dhīmān pākaḥ paktavyo bhavati*) Dhira is wise; paka is one who is to be ripened. “विपक्वप्रज्ञ आदित्यः (*vipakvaprajña ādityaḥ*)” The sun is of fully ripened understanding; इत्युपनिषद्वर्णो भवतीत्यधिदैवतं (*ityupaniṣadvarṇo bhavatītyadhidaivataṃ*) so there is an Upanishadic description; this is the divine aspect.
+
+<!-- P3402256 -->
+The rays of the sun, of most attractive descent, extend toward the water with full knowledge, and perform their duties in the sun, who is the protector of the whole world and is of fully ripened understanding. That sun has approached me, who have immature knowledge, with a gracious mind. This is the explanation of the divine aspect.
+
+<!-- P3402257 -->
+अथाध्यात्मं (*athādhyātmaṃ*) Now the aspect of the self. यत्र सुपर्णाः सुपतनानींद्रियाण्यमृतस्य भागं ज्ञानस्यानिमिषंतो वेदनेनाभिस्वरंतीति वाभिप्रयंतीति वा (*yatra suparṇāḥ supatanānīndriyāṇyamṛtasya bhāgaṃ jñānasyānimiṣanto vedanenābhisvarantīti vābhiprayantīti vā*) Where the supar nas, the well-moving senses, unceasingly, by knowing, sing out to the share of immortality, that is of knowledge, or approach it. ईश्वरः सर्वेषामिंद्रियाणां गोपायितात्मा स मा धीरः पाकमत्राविवेशेति धीरो धीमान् पाकः पक्तव्यो भवति विपक्वप्रज्ञ आत्मेत्यात्मगतिमाचष्टे (*īśvaraḥ sarveṣāmindriyāṇāṃ gopāyitātmā sa mā dhīraḥ pākamatrāviveśeti dhīro dhīmān pākaḥ paktavyo bhavati vipakvaprajña ātmetyātmagatimācaṣṭe*) The lord is the self, protector of all the senses; he, the wise, has entered me, the immature, here; dhira is wise; paka is one who is to be ripened; the self is of fully ripened understanding; thus he describes the course of the self.
+
+<!-- P3402258 -->
+The explanation relating to the self is as follows. In the body in which the senses, which spread easily toward the objects that attract them, know their own nature and move toward the knowledge that is the means of immortality, in such a body the self (the supreme self), who is lord of all the senses and fully wise, has approached me, who have immature knowledge, with a gracious mind. Having explained in these two ways, the etymology of the words suparna and dhira is also given incidentally.
+
+<!-- P3402259 -->
+धीरो धीमान् (*dhīro dhīmān*) Dhira is wise; that is, one who has understanding. This word is read among the names of the intelligent (Nighantu 3-9). In present usage the word dhira means one who has courage. In the Vedas and the Upanishads too, this word is used in the sense of one who is wise and discerning. There also, since the dhira is wise, and has qualities such as conquering fear and being fearless, and remaining calm of mind even in times of danger, the sense of one who has courage follows.
+
+<!-- P3402260 -->
+युवा सुवासाः परिवीत आगात्स उ श्रेयान्भवति जायमानः (*yuvā suvāsāḥ parivīta āgātsa u śreyānbhavati jāyamānaḥ*) The youth, well clothed, wrapped about, has come; he becomes more excellent as he is born. तं धीरासः कवयः उन्नयंति स्वाध्योऽ मनसा देवयंतः (*taṃ dhīrāsaḥ kavayaḥ unnayanti svādhyo ' manasā devayantaḥ*) The wise poets raise him up, with good thoughts and mind, desiring the gods.
+
+<!-- P3402261 -->
+(Rigveda Samhita 3-8-4)
+
+<!-- P3402262 -->
+In Riks such as this, and in
+
+<!-- P3402263 -->
+श्रेयश्च प्रेयश्च मनुष्य मेतस्तौ संपरीत्य विविनक्ति धीरः (*śreyaśca preyaśca manuṣya metastau samparītya vivinakti dhīraḥ*) The good and the pleasant approach a man; the wise one, having considered both, distinguishes them. श्रेयो हि धीरोऽभिप्रेयसो वृणीते प्रेयो मंदो (*śreyo hi dhīro 'bhipreyaso vṛṇīte preyo mando*) The wise man chooses the good rather than the pleasant; the dull one chooses the pleasant for the sake of acquiring and keeping things.
+
+<!-- P3402264 -->
+(Katha 2-2)
+
+<!-- P3402265 -->
+and in such Upanishadic sentences too, the word dhira means wise, discerning.
+
+<!-- P3402266 -->
+Suparna: the word suparna is read among the names of rays (Nighantu 2-15) and among the names of horses (Nighantu 2-22), and is also used in the senses of bird, arrow and so on. Whichever meaning is given, it conveys the idea of beautiful flight, that is, of moving about charmingly. For example,
+
+<!-- P3402267 -->
+वि सुपर्णो अंतरिक्षाण्यख्यद्गभीरवेपा असुरः सुनीथः (*vi suparṇo antarikṣāṇyakhyadgabhīravepā asuraḥ sunīthaḥ*) The fair-winged one has surveyed the spaces of the air, the lord of deep vibration, of good guidance. दानीं सूर्यः कश्चिकेत कतमां द्यां रश्मिरस्या ततान (*dānīṃ sūryaḥ kaściketa katamāṃ dyāṃ raśmirasyā tatāna*) Where now is the sun? Who knows? To which heaven has its ray extended?
+
+<!-- P3402268 -->
+(Rigveda Samhita 1-35-7)
+
+<!-- P3402269 -->
+In this Rik the ray is described as having deep vibration, pervading all the sky, and attracting the mind. The word suparna here refers to a ray. शोभनपतना रश्मयः (*śobhanapatanā raśmayaḥ*) The rays are of beautiful flight: this shows the special quality of the ray. Similarly,
+
+<!-- P3402270 -->
+इंद्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान् (*indraṃ mitraṃ varuṇamagnimāhuratho divyaḥ sa suparṇo garutmān*) They call him Indra, Mitra, Varuna, Agni; he is also the heavenly fair-winged Garutman. एकं सद्विप्रा बहुधा वदंत्यग्निं यमं मातरिश्वानमाहुः (*ekaṃ sadviprā bahudhā vadantyagniṃ yamaṃ mātariśvānamāhuḥ*) That which is one the wise speak of in many ways; they call it Agni, Yama, Matarishvan.
+
+<!-- P3402271 -->
+(Rigveda Samhita 1-164-46)
+
+<!-- P3402272 -->
+In this same hymn, in the forty-sixth Rik, सुपर्णः गरुत्मान् (*suparṇaḥ garutmān*) refers to a bird: Garuda, who has an attractive course through the sky. And in the Rik explained earlier (164-20) also, it is stated that the special quality of an ordinary bird is described. Likewise,
+
+<!-- P3402273 -->
+उक्षा समुद्रो अरुषः सुपर्णः पूर्वस्य योनिं पितुरा विवेश (*ukṣā samudro aruṣaḥ suparṇaḥ pūrvasya yoniṃ piturā viveśa*) The bull, the ocean, the ruddy fair-winged one, has entered the womb of the first father. मध्ये दिवो निहितः पृश्निरश्मा वि चक्रमे रजसस्पात्यंतौ (*madhye divo nihitaḥ pṛśniraśmā vi cakrame rajasaspātyantau*) In the middle of heaven is placed the speckled stone; he has strode out to the ends of the realms of space.
+
+<!-- P3402274 -->
+(Rigveda Samhita 3-42-3)
+
+<!-- P3402275 -->
+Here the ocean (the sky) is said to be one of good motion,
+
+<!-- P3402276 -->
+सुपर्णं वस्ते मृगो अस्या दंतो गोभिः सन्नद्धा पतति प्रसूता (*suparṇaṃ vaste mṛgo asyā danto gobhiḥ sannaddhā patati prasūtā*) The deer wears the fair-winged one; its tooth is bound with cows, it flies, sent forth. (Rigveda Samhita 6-75-11)
+
+**Progress note:** Done through PDF page 427
