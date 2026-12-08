@@ -92,7 +92,7 @@ def gates(n, wd):
         if re.search(r'[ऀ-ॿ]', outside): prob.append(f'{i}: Devanagari typed')
         if re.search(r'[' + KN + ']', outside): prob.append(f'{i}: Kannada letters outside ⟦ ⟧')
         if re.search(r'[āīūṛṝḷṅñṭḍṇśṣḥṃ]', outside.replace('**NOTE**','')): prob.append(f'{i}: IAST typed')
-        if re.search(r'(?i)as supplied|as printed|\bsic\b|\[\?\]|translator'?s? note|note by the translator|in the print', outside): prob.append(f'{i}: remark')
+        if re.search(r'(?i)as supplied|as printed|\bsic\b|\[\?\]|translator\x27?s? note|note by the translator|in the print', outside): prob.append(f'{i}: remark')
         bad = numbers(re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*\{[^}]*\}', '', t)) - numbers(p['kn'])
         if bad: prob.append(f'{i}: number(s) {sorted(bad)[:4]} not in the Kannada')
         r = len(t) / max(1, len(re.findall('[' + KN + ']', p['kn'])))
