@@ -417,4 +417,98 @@ The word सीं (*sīṃ*) is used in the sense of comprehension (in the sens
 <!-- P3400120 -->
 प्र सीमादित्यो असृजत् प्रासृजदिति (*pra sīmādityo asṛjat prāsṛjaditi*) वा प्रासृजत्सर्वत इति वा (*vā prāsṛjatsarvata iti vā*) विसीमतः सुरुचो वेन आवः (*visīmataḥ suruco vena āvaḥ*) इति च (*iti ca*) व्यवृणोत् सर्वत आदित्यः सुरुच (*vyavṛṇot sarvata ādityaḥ suruca*) आदित्यरश्मयः सुरोचनात् (*ādityaraśmayaḥ surocanāt*) अपि वा सीमेत्येतदनर्थकमुपबंधमाददीत पंचमीकर्माणं (*api vā sīmetyetadanarthakamupabandhamādadīta pañcamīkarmāṇaṃ*) सीम्नः सीमतः सीमातो मर्यादातः (*sīmnaḥ sīmataḥ sīmāto maryādātaḥ*) सीमा मर्यादा विसीव्यति देशाविति (*sīmā maryādā visīvyati deśāviti*)
 
-**Progress note:** Done through PDF page 53
+<!-- done W0012 (PDF pp. 53-59) -->
+<!-- P3400121 -->
+प्र सीमादित्यो असृजत् विधर्ता (*pra sīmādityo asṛjat vidhartā*) ऋतं सिंधवो वरुणस्ययंति (*ṛtaṃ sindhavo varuṇasyayanti*) न श्राम्यंति न विमुंचंत्येते (*na śrāmyanti na vimuñcantyete*) वयो न पप्तू रघुया (*vayo na paptū raghuyā*) परिज्मन् (*parijman*) (Rigveda Samhita 2-28-4) and ब्रह्म जज्ञानं प्रथमं पुरस्ताद्वि (*brahma jajñānaṃ prathamaṃ purastādvi*) सीमतः सुरुचो वेन आवः (*sīmataḥ suruco vena āvaḥ*) स बुध्न्या उपमा अस्य (*sa budhnyā upamā asya*) विष्ठाः सतश्च योनिमसतश्च विवः (*viṣṭhāḥ sataśca yonimasataśca vivaḥ*) (Vajasaneyi Samhita 13-3). These two verses are the two examples. For the words सीं (*sīṃ*) and सीमतः (*sīmataḥ*) found in them one may give the meaning सर्वतः (*sarvataḥ*), on all sides, in all directions, or one may consider that they have no special meaning. Here, for the sentence प्र सीमादित्यो असृजत् (*pra sīmādityo asṛjat*) one meaning is: Aditya created his rays, or spread them out widely. Here the word सीं (*sīṃ*) has no meaning; it is used merely for completing the word. And प्रासृजत् सर्वत इति वा (*prāsṛjat sarvata iti vā*): if it is explained that Aditya spread his rays सर्वतः (*sarvataḥ*), in all places, then the word सीं (*sīṃ*) has the meaning "in all places". In the second example, in the verse ब्रह्म जज्ञानं (*brahma jajñānaṃ*), in the sentence विसीमतः सुरुचो वेन आवः (*visīmataḥ suruco vena āvaḥ*), the meaning is stated clearly by व्यवृणोत् सर्वत आदित्यः सुरुचः (*vyavṛṇot sarvata ādityaḥ surucaḥ*): Aditya spread his rays सीमतः (*sīmataḥ*), that is, सर्वतः (*sarvataḥ*), in all places. Here there is no question of word-completion; the meaning itself is clear. सुरुचः (*surucaḥ*) means the rays of Aditya shining brilliantly. And the words in the fifth case-form, सीम्नः सीमतः सीमातः मर्या-दातः (*sīmnaḥ sīmataḥ sīmātaḥ maryā-dātaḥ*), are in many contexts used without any special meaning. सीमा (*sīmā*) means limit, boundary, the border that separates two countries.
+
+<!-- P3400122 -->
+त्व इति विनिग्रहार्थीयं सर्वनामानुदात्तं (*tva iti vinigrahārthīyaṃ sarvanāmānudāttaṃ*)
+
+<!-- P3400123 -->
+The word त्वः (*tvaḥ*) is used as a pronoun in the sense of distinction. Some say that it is a particle. This word has the anudatta accent.
+
+<!-- P3400124 -->
+अर्थनामेत्येके (*arthanāmetyeke*)
+
+<!-- P3400125 -->
+Some say that the word त्वः (*tvaḥ*) has the meaning "half".
+
+<!-- P3400126 -->
+Thus the seventh section in the first chapter
+
+<!-- P3400127 -->
+Here the seventh section is concluded.
+
+<!-- P3400128 -->
+Now the eighth section (khanda) in the first chapter
+
+<!-- P3400129 -->
+The eighth section.
+
+<!-- P3400130 -->
+ऋचां त्वः पोषमास्ते पुपुष्वान्गायत्रं (*ṛcāṃ tvaḥ poṣamāste pupuṣvāngāyatraṃ*) त्वो गायति शक्वरीषु (*tvo gāyati śakvarīṣu*) ब्रह्मा त्वो वदति जातविद्यां (*brahmā tvo vadati jātavidyāṃ*) यज्ञस्य मात्रां वि मिमीत (*yajñasya mātrāṃ vi mimīta*) उत्वः (*utvaḥ*) (Rigveda Samhita 10-71-11) इत्यृत्विक्कर्मणां विनियोगमाचष्ट ऋचामेकः पोषमास्ते (*ityṛtvikkarmaṇāṃ viniyogamācaṣṭa ṛcāmekaḥ poṣamāste*) पुपुष्वान् होतर्गर्चनी गायत्रमेको गायति (*pupuṣvān hotargarcanī gāyatrameko gāyati*) शक्वरीषूद्गाता गायत्रं गायतेः स्तुतिकर्मणः (*śakvarīṣūdgātā gāyatraṃ gāyateḥ stutikarmaṇaḥ*) शक्वर्य ऋचः शक्नोतेस्तद्यदाभिर्वृत्रमशकद्धंतुं तच्छक्वरीणां (*śakvarya ṛcaḥ śaknotestadyadābhirvṛtramaśakaddhantuṃ tacchakvarīṇāṃ*) शक्वरीत्वमिति विजायते ब्रह्मैको जाते (*śakvarītvamiti vijāyate brahmaiko jāte*) जाते विद्यां वदति ब्रह्मा (*jāte vidyāṃ vadati brahmā*) सर्वविद्यः सर्वं वेदितुमर्हति ब्रह्मा (*sarvavidyaḥ sarvaṃ veditumarhati brahmā*) परिवृढः श्रुततो ब्रह्म परिवृंहषु (*parivṛḍhaḥ śrutato brahma parivṛṃhaṣu*) सर्वतो यज्ञस्य मात्रां विमिमीत (*sarvato yajñasya mātrāṃ vimimīta*) एकोऽध्वर्युरध्वर्युरध्वरयुरध्वरं युनक्त्यध्वरस्य नेताध्वरं कामयत (*eko 'dhvaryuradhvaryuradhvarayuradhvaraṃ yunaktyadhvarasya netādhvaraṃ kāmayata*) इति वापि पाधीयाने पुरुषबंधोऽध्वर (*iti vāpi pādhīyāne puruṣabandho 'dhvara*) इति यज्ञनाम ध्वरतिर्हिंसा कर्मा (*iti yajñanāma dhvaratirhiṃsā karmā*) तत्प्रतिषेधो निपात इत्येके तत्कथमनुपात्त (*tatpratiṣedho nipāta ityeke tatkathamanupātta*) प्रकृति नाम स्याद्दृष्टव्ययं तु (*prakṛti nāma syāddṛṣṭavyayaṃ tu*) भवत्युत त्वं सख्ये स्थिरपीतमाहुरिति (*bhavatyuta tvaṃ sakhye sthirapītamāhuriti*) द्वितीयायामुतो त्वस्मै तन्वं विसस्र (*dvitīyāyāmuto tvasmai tanvaṃ visasra*) इति चतुर्थ्यामथापि प्रथमाबहुवचने (*iti caturthyāmathāpi prathamābahuvacane*)
+
+<!-- P3400131 -->
+In the verse ऋचां त्वः (*ṛcāṃ tvaḥ*) the duty to be performed by the priests (rtvij) in the sacrifice is indicated.
+
+<!-- P3400132 -->
+ऋचां त्वः पोषमास्ते पुपुष्वान् (*ṛcāṃ tvaḥ poṣamāste pupuṣvān*) गायत्रं त्वो गायति शक्वरीषु (*gāyatraṃ tvo gāyati śakvarīṣu*) ब्रह्मा त्वो वदति जातविद्यां (*brahmā tvo vadati jātavidyāṃ*) यज्ञस्य मात्रां विमिमीत उ (*yajñasya mātrāṃ vimimīta u*) त्वः (*tvaḥ*) (Rigveda Samhita 10-71-11)
+
+<!-- P3400133 -->
+In the four feet of this verse the duties of four priests are indicated. That is: in the first foot the duty of the hotr, in the second foot the duty of the udgatr, in the third foot the duty of the priest called brahman, and in the fourth foot the duty of the priest called adhvaryu are stated. Now they are explained one by one: इत्यृत्विक्कर्मणां विनियोगमाचष्टे (*ityṛtvikkarmaṇāṃ viniyogamācaṣṭe*).
+
+<!-- P3400134 -->
+As said above, the duties and acts to be performed by the four priests are explained, namely the hotr (the Rigveda), the udgatr (the Samaveda), the brahman (all the Vedas) and the adhvaryu (the Yajurveda).
+
+<!-- P3400135 -->
+ऋचां त्वः पोषमास्ते (*ṛcāṃ tvaḥ poṣamāste*) - ऋचामेकः पोषमास्ते पुपुष्वान् होतर्गर्चतर्णी (*ṛcāmekaḥ poṣamāste pupuṣvān hotargarcatarṇī*)
+
+<!-- P3400136 -->
+Here त्वः (*tvaḥ*) means one person (the hotr). While the sacrificial act is being performed, one priest (called the hotr) nourishes the verses; that is, he recites the verse-mantras appropriate to the several acts and so makes the sacrificial act go forward. The verse-mantras must be used when sacrifices and the like are performed; that is, whether gods are being invoked or praised or other acts are being done, the verses of the Rigveda alone must always be recited. To recite these verses is the duty of the priest called hotr. He must have studied the Rigveda fully, and must know well the meaning of those mantras, their application, and when and how those mantras are to be used in the various acts of the sacrifice. This is the duty of the hotr. This is what is stated here.
+
+<!-- P3400137 -->
+गायत्रं त्वो गायति शक्वरीषु (*gāyatraṃ tvo gāyati śakvarīṣu*) गायत्रमेको गायति शक्वरीषूद्गाता (*gāyatrameko gāyati śakvarīṣūdgātā*) गायत्रं गायतेस्त्रुतिकर्मणः (*gāyatraṃ gāyatestrutikarmaṇaḥ*) शक्वर्य ऋचः शक्नोतेः (*śakvarya ṛcaḥ śaknoteḥ*) तद्यदाभिर्वृत्रमशकद्धंतुं तच्छक्वरीणां शक्वरीत्वमिति विज्ञायते (*tadyadābhirvṛtramaśakaddhantuṃ tacchakvarīṇāṃ śakvarītvamiti vijñāyate*)
+
+<!-- P3400138 -->
+Another priest sings the Gayatra, a saman mantra, with the mantras of the Shakvari metre. The priest who sings saman mantras in this way is called udgatr. He must have studied the Samaveda well and know well the nature of the stomas such as the trivrt. To sing saman in the sacrifice for the pleasure of the gods is the duty of this priest called udgatr. Here the word गायत्रं (*gāyatraṃ*) is formed from the root गै (*gai*), which has the meaning "praise, sing". शक्वर्यः (*śakvaryaḥ*) means the verses of the Shakvari metre. The word शक्वरी (*śakvarī*) is formed from the root शक्नोति (*śaknoti*), meaning "be able, be capable". Praised with the verses of this Shakvari metre, Indra became able to slay Vritra; therefore the verses of this metre came to be called Shakvari metres. This is known from a sentence of the Shruti.
+
+<!-- P3400139 -->
+ब्रह्मात्वो वदति जातविद्यां) ब्रह्मैको (*brahmātvo vadati jātavidyāṃ) brahmaiko*) जाते जाते विद्यां वदति (*jāte jāte vidyāṃ vadati*) ब्रह्मा सर्वविद्यः सर्वं वेदितुमर्हति (*brahmā sarvavidyaḥ sarvaṃ veditumarhati*) ब्रह्मा परिवृढ्हः श्रुततो ब्रह्म (*brahmā parivṛḍhhaḥ śrutato brahma*) परिवृढ्हं सर्वतः (*parivṛḍhhaṃ sarvataḥ*)
+
+<!-- P3400140 -->
+While the sacrifice is going on, another (त्वः (*tvaḥ*)) priest, the one called brahman, watches whether the sacrificial act is proceeding correctly or not, and if any deviation or omission or fault occurs in the subsidiary acts of the sacrifice, he prescribes the proper expiation and the like and so brings the sacrificial act to a complete conclusion. To supervise the sacrifice is the duty of the priest called brahman. He must have studied the three Vedas and be versed in all learning. It is not enough for him to be learned in the sciences alone; he must have all-round experience in the subsidiary acts of the sacrifice and in their performance. The priest called brahman, who has such capacity and is versed in all learning, tells (वदति (*vadati*)) the priests such as the hotr that on such and such occasions such and such mantras are to be recited, tells the udgatr that such and such a saman mantra is to be sung, and tells the priests such as the adhvaryu how to proceed in the activities of the sacrifice.
+
+<!-- P3400141 -->
+यज्ञस्य मात्रां वि मिमीत (*yajñasya mātrāṃ vi mimīta*) उ त्वः (*u tvaḥ*) यज्ञस्य मात्रां वि मिमीत (*yajñasya mātrāṃ vi mimīta*) एकोऽध्वर्युः (*eko 'dhvaryuḥ*) अध्वर्युरध्वरयुरध्वरं युनक्त्यध्वरस्य नेताध्वरं कामयत (*adhvaryuradhvarayuradhvaraṃ yunaktyadhvarasya netādhvaraṃ kāmayata*) इति वा (*iti vā*) अपि वाधीयाने पुरुषबंधः (*api vādhīyāne puruṣabandhaḥ*) अध्वर इति यज्ञनाम (*adhvara iti yajñanāma*) ध्वरतिर्हिंसाकर्मा तत्प्रतिषेधः (*dhvaratirhiṃsākarmā tatpratiṣedhaḥ*)
+
+<!-- P3400142 -->
+Another priest, called the adhvaryu, engages in the various activities of the sacrifice, gives the sacrifice a form, and makes it proceed in an order. That is, after one act of the sacrifice, which act is to be done next, by whom, how and at what time: taking an interest in all these activities, he must have the several priests perform their respective acts, and must himself perform the duties that are his own. All this, that is, all the duties connected with the conduct of the work, belongs to the adhvaryu. He must have studied the Yajurveda fully and have gained knowledge of the nature of sacrificial acts and experience in how they are to be done. Thus the priest called adhvaryu, carrying out and having the other priests carry out the small acts and the large acts to be done in the sacrifice, one following the other in order, gives the sacrifice a definite form and makes it proceed in due order. This is his duty. अध्वर्युः (*adhvaryuḥ*) means अध्वरयुः (*adhvarayuḥ*). अध्वरयु (*adhvarayu*) means one who desires the sacrifice, or अध्वरस्य नेता (*adhvarasya netā*), one who directs how the sacrifice is to proceed, the guide (Leader) of the sacrifice. The word अध्वर (*adhvara*) means sacrifice. ध्वरतिः हिंसाकर्मा तत्प्रतिषेधः (*dhvaratiḥ hiṃsākarmā tatpratiṣedhaḥ*): dhvara means violence; the act in which there is no such violence is called adhvara (sacrifice). Thus the formation of the word अध्वर (*adhvara*) is stated.
+
+<!-- P3400143 -->
+निपात इत्येके (*nipāta ityeke*)
+
+<!-- P3400144 -->
+Some say that this word त्वः (*tvaḥ*) is a particle (indeclinable).
+
+<!-- P3400145 -->
+तत्कथमनुदात्तप्रकृति नाम स्यात् (*tatkathamanudāttaprakṛti nāma syāt*) दृष्टव्ययं तु भवति (*dṛṣṭavyayaṃ tu bhavati*) उत त्वं सख्ये स्थिरपीतमाहुः (*uta tvaṃ sakhye sthirapītamāhuḥ*) इति द्वितीयां उतोत्वस्मै तन्वं (*iti dvitīyāṃ utotvasmai tanvaṃ*) विसस्रे इति चतुर्थ्यां (*visasre iti caturthyāṃ*) अथापि प्रथमाबहुवचने (*athāpi prathamābahuvacane*) **NOTE**
+
+<!-- P3400146 -->
+That is not right. For how can a word that is wholly anudatta be so? Like a noun, case-endings are added to it in the case-numbers. For example, in the sentence उत त्वं सख्ये स्थिरपीतमाहुः (*uta tvaṃ sakhye sthirapītamāhuḥ*) (Rigveda Samhita 10-71-5) the second case-form त्वं (*tvaṃ*) is used. And in the sentence उतो त्वस्मै तन्वं (*uto tvasmai tanvaṃ*) विसस्रे (*visasre*) (Rigveda Samhita 10-71-4) the fourth case-form त्वस्मै (*tvasmai*) is used. And in the sentence आदघ्नास उपकक्षास उ त्वे (*ādaghnāsa upakakṣāsa u tve*) (Rigveda Samhita 10-71-7) this word is used as त्वे (*tve*) in the nominative plural. **NOTE**
+
+<!-- P3400147 -->
+Thus the eighth section in the first chapter
+
+<!-- P3400148 -->
+Here the eighth section is concluded
+
+<!-- P3400149 -->
+Now the ninth section (khanda)
+
+<!-- P3400150 -->
+The ninth section.
+
+<!-- P3400151 -->
+अक्षण्वंतः कर्णवंतः सखायो मनोजवेष्वसमाबभूवुः (*akṣaṇvantaḥ karṇavantaḥ sakhāyo manojaveṣvasamābabhūvuḥ*) आदघ्नास उपकक्षास उ त्वे (*ādaghnāsa upakakṣāsa u tve*) ह्रदा इव स्नात्वा उ (*hradā iva snātvā u*) त्वे ददृश्रे (*tve dadṛśre*) (Rigveda Samhita 10-71-7) अक्षिमंतः कर्णवंतः सखायोऽक्षि चष्टेरनक्तेरित्याग्रायणस्तस्मादेते (*akṣimantaḥ karṇavantaḥ sakhāyo 'kṣi caṣṭeranakterityāgrāyaṇastasmādete*) व्यक्ततरे इव भवत इति (*vyaktatare iva bhavata iti*) ह विज्ञायते कर्णः कृंततेर्निकृत्तद्वारो (*ha vijñāyate karṇaḥ kṛntaternikṛttadvāro*) भवत्यृच्छतेरित्याग्रायण ऋच्छंतीव खे उदगंतामिति (*bhavatyṛcchaterityāgrāyaṇa ṛcchantīva khe udagantāmiti*) ह विज्ञायते मनसां प्रजवेष्वसमा (*ha vijñāyate manasāṃ prajaveṣvasamā*) बभूवुः (*babhūvuḥ*) आस्यदघ्ना अपरे उपकक्षदघ्ना अपरे (*āsyadaghnā apare upakakṣadaghnā apare*) आस्यमस्कतेः (*āsyamaskateḥ*) आस्यंदत पतदन्नमिति वा (*āsyandata patadannamiti vā*) दघ्नं दस्यतेः प्रवतिकर्मणः (*daghnaṃ dasyateḥ pravatikarmaṇaḥ*) दस्यतेर्वा स्याद्विदस्ततरं भवति (*dasyatervā syādvidastataraṃ bhavati*) प्रस्नेया ह्रदा इवैके (*prasneyā hradā ivaike*) प्रस्नेया ददृशिरे स्नानार्हाः ह्रदो (*prasneyā dadṛśire snānārhāḥ hrado*) ह्रादतेः शब्दकर्मणः ह्लादतेर्वा स्याच्छीतीभावकर्मणोऽपि (*hrādateḥ śabdakarmaṇaḥ hlādatervā syācchītībhāvakarmaṇo 'pi*) समुच्चयार्थे भवति पर्याया इव (*samuccayārthe bhavati paryāyā iva*) त्वदाश्विनमाह्नीनं च पर्यायाश्चेत्यथ यः (*tvadāśvinamāhnīnaṃ ca paryāyāścetyatha yaḥ*) प्रवृत्तोऽर्थोऽमिताक्षरेषु ग्रंथेषु वाक्यपूरणा आगच्छंति (*pravṛtto 'rtho 'mitākṣareṣu grantheṣu vākyapūraṇā āgacchanti*) पदपूरणास्तेऽमिताक्षरेष्वनर्थकाः कमीमिद्ध्यति (*padapūraṇāste 'mitākṣareṣvanarthakāḥ kamīmiddhyati*) (9)
+
+**Progress note:** Done through PDF page 59
