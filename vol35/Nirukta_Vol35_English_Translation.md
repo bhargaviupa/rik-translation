@@ -2788,4 +2788,122 @@ By the sentence वां वीर्यं तत् व्र (*vāṃ vīrya
 <!-- P3500921 -->
 इंद्रानु पूषणा वयं सख्याय स्वस्तये (*indrānu pūṣaṇā vayaṃ sakhyāya svastaye*) Now, Indra and Pusan, we for friendship and welfare, हुवेम वाजसातये (*huvema vājasātaye*) would call for the winning of food. (Rigveda Samhita 6-57-1) Its meaning: now we pray to and call Indra and the deity Pusan, for our welfare, for the gaining of friendship with them, and for the gain of food. इदं वामस्ये हविः प्रियमिंद्राबृहस्पती (*idaṃ vāmasye haviḥ priyamindrābṛhaspatī*) This dear oblation is for the two of you, O Indra and Brhaspati. उक्थं मदश्च शस्यते (*ukthaṃ madaśca śasyate*) The hymn and the exhilarating draught are recited. (Rigveda Samhita 4-49-1) Its meaning: O Indra and Brhaspati, I offer in your mouth the oblation in the form of soma, which is well known here and most dear to you. And I recite and offer to you the shastra mantra that gives joy. विश्वं सत्यं मघवाना युवोरिदापश्चन प्रमिनंति व्रतं वा (*viśvaṃ satyaṃ maghavānā yuvoridāpaścana praminanti vrataṃ vā*) All is truly yours, O lords of wealth; and the waters do not transgress your ordinance. अच्छेंद्रा ब्रह्मणस्पती हविर्नोऽन्नं युजेव वाजिनां जिगतं (*acchendrā brahmaṇaspatī havirno 'nnaṃ yujeva vājināṃ jigataṃ*) O Indra and Brahmanaspati, come to our oblation and food, like two swift horses yoked together. Its meaning: O deities Indra and Brahmanaspati, lords of wealth, all praise is truly yours alone. All beings that dwell in the water do not go beyond the work of the two of you. As horses yoked to a chariot go toward grass, so come to our oblation. The meaning of this verse is clear. O deities Soma and Pusan, you two are lords of wealth, that is, you produce wealth and riches in cattle. You produced the world of heaven, that is, heaven, and the earth; heaven and earth came into being from you. Moreover, from your very birth you have been protectors of the whole world. Therefore the gods made you the chief cause of the state free of death, or made you the very cause of the state free of death; that is, through you all came to obtain the state of immortality (freedom from death). This is the main sense.
 
-**Progress note:** Done through PDF page 121
+<!-- done W0026 (PDF pp. 122-127) -->
+<!-- P3500922 -->
+अमृतस्य (*amṛtasya*) - Mrita means dying; amrita means the state without it, immortality. There is a tradition that the gods, not subject to death, live for all time. Amrita has various meanings: the Soma juice, water, and the best food of the gods. इंद्रापर्वता बृहता रथेन वामिमिदिष आ वहतं सुवीराः । (*indrāparvatā bṛhatā rathena vāmimidiṣa ā vahataṃ suvīrāḥ |*) वीतं हव्यान्यध्वरेषु देवा वर्धेथां गीर्भिरिळया मदंता ॥ (*vītaṃ havyānyadhvareṣu devā vardhethāṃ gīrbhiriḷayā madantā ‖*) Its meaning is this: O Indra and Parvata, in your great chariot bring praiseworthy food together with excellent sons. You, the shining ones, partake in the sacrifices of the offerings fit for worship such as the purodasa cakes, and, satisfied by the oblation, gain prosperity through our words of praise. इंद्रापर्वता (*indrāparvatā*) - By this word Indra is addressed, and the cloud or the deity presiding over the cloud, that is Parjanya. This word is read in the Rigveda only in the present verse and in the verses Rigveda Samhita 1-122-3 and 11 37-6, and nowhere else. **NOTE** When explaining the meaning of the word Indraparvata in these verses the commentator says: इंद्रापर्वता । इंद्रः प्रसिद्धः । पर्वतः पर्ववान् वृष्ट्यादिपूरणवान् पर्जन्यः ॥ (*indrāparvatā | indraḥ prasiddhaḥ | parvataḥ parvavān vṛṣṭyādipūraṇavān parjanyaḥ ‖*) that is, Indra is the well-known deity; Parvata is the deity Parjanya, presiding over rain, who fills the earth with rain and the like. पर्वतःसंवत्सरः (*parvataḥsaṃvatsaraḥ*) - Bhatta Bhaskara has said that the word parvata also has the meaning year. Whatever meaning is given to the word parvata, it is clear that here the word is a synonym for a deity to be worshipped. This word is also used as a synonym of enemy, and in many places it is said that by the splitting of the parvata (the word parvata is read among the names of cloud, Ni. 2-11) Indra made the rain fall; therefore an inquiry into the use of this word is proper. The use of the word parvata is most frequent in the hymns of Indra and the Maruts. Its ordinary meaning is mountain, hill, yet it is customary to use it as a synonym of cloud. The author of the Nirukta says: पर्ववान् पर्वतः । पर्व पुनः पृणातेः प्रीणातेर्वा मेघोऽपि गिरिरीतेस्मादेव। (*parvavān parvataḥ | parva punaḥ pṛṇāteḥ prīṇātervā megho 'pi girirītesmādeva|*) (Ni. 1-20) That is, parvata is that which has joints (parva); and parva is from the root pri meaning to fill, or from the root pri meaning to please; the cloud also is called giri from the same. He shows that the word parva, formed from the root pri meaning to fill or from the root pri meaning to worship or satisfy, gives parvata, and explains that it means a hill or a cloud. This derivation gives the idea of filling a region that is dry, or of satisfying beings (by rain and the like). One must note which parvata is the obstructing one and which the helpful one. Generally the fight of Indra with the asuras and with the mountains may be called the fight of darkness and light. वि चिद्वृतस्य दोधतो वज्रेण शतपर्वणा । शिरो बिभेद वृष्णिना ॥ (*vi cidvṛtasya dodhato vajreṇa śataparvaṇā | śiro bibheda vṛṣṇinā ‖*) (Rigveda Samhita 8-6-6) In this verse it is said that with the thunderbolt that has a hundred joints, of the nature of rays, he destroyed the asura who is of the nature of darkness and is a covering. From such examples, just as words like Vritra show the formless shape of the darkness that covers the world, so the word parvata too may be said to indicate darkness in the form of a mountain. Besides, if only the ordinary meaning hill or cloud is taken, it does not give the full sense suited to the context. For the accomplishment of four kinds of deeds is described: releasing the cows and the waters hidden away by the killing of the parvata, and also making the dawn appear; therefore to take the word parvata as only cloud is not in keeping with the context. In the verse आदर्दरुत्समसृजो वि खानि त्वमर्णवान्बद्बधाना अरम्णाः । महांतमिंद्र पर्वतं वि यद्वः सृजो वि धारा अव दानवं हन् । (*ādardarutsamasṛjo vi khāni tvamarṇavānbadbadhānā aramṇāḥ | mahāntamindra parvataṃ vi yadvaḥ sṛjo vi dhārā ava dānavaṃ han |*) (Rigveda Samhita 5-32-1), and likewise in the Brahmana sentence शिशुं नदीनां हरिमब्रबुध्नमिति गिरिर्वा अद्रिर्गिरिबुध्ना ॥ (*śiśuṃ nadīnāṃ harimabrabudhnamiti girirvā adrirgiribudhnā ‖*) (Sha. Bra. 7-5-2-18), it is understood that the words parvata and megha have an extraordinary, supernatural meaning. It is described as a mass of darkness in the form of a mountain, situated in the heavenly region, concealing the water and the cows. Piercing this darkness, Indra and the Maruts cause the water and the light to spread. अहन्नहिं पर्वते शिश्रियाणं त्वष्टास्मै वज्रं स्वर्यं ततक्ष । (*ahannahiṃ parvate śiśriyāṇaṃ tvaṣṭāsmai vajraṃ svaryaṃ tatakṣa |*) (Rigveda Samhita 1-32-2)
+
+<!-- P3500923 -->
+In such verses it is said that Indra, who destroys the asuras Ahi, Sambara, Vritra and others, who hide in this mass of darkness in the form of a mountain and hold back the flowing water, is worthy of praise. In the same way in many places the word parvata is described as a synonym of enemies, or as a refuge of enemies. Therefore in verses such as अरस्तं सर्वतश्चित्सरिष्यन् (*arastaṃ sarvataścitsariṣyan*) (Rigveda Samhita 2-11-7) and रुष्माचिदस्य पर्वता भयंते (*ruṣmācidasya parvatā bhayante*) (Rigveda Samhita 2-12-13) it is said that as soon as Indra, of the nature of light, appeared, the masses of darkness in the form of mountains trembled with fear, and that Indra hid himself in the netherworld.
+
+<!-- P3500924 -->
+In contrast to these descriptions, in many places it is also said that parvata is the thunderbolt of the nature of light, and is Parjanya, the presiding deity of rain, water and the like.
+
+<!-- P3500925 -->
+प्राक्तादपाक्तापधरादुदक्तादभि जहि रक्षसः पर्वतेन । (*prāktādapāktāpadharādudaktādabhi jahi rakṣasaḥ parvatena |*) Strike the demons with the parvata.
+
+<!-- P3500926 -->
+(Rigveda Samhita 7-104-19)
+
+<!-- P3500927 -->
+अस्मेरुद्रा मेहना पर्वतासो वृत्रहत्येभरहूतौ सजोषाः । (*asmerudrā mehanā parvatāso vṛtrahatyebharahūtau sajoṣāḥ |*) Among us may Rudra, the mountains, and the generous ones be united in the killing of Vritra and in the calling of battle.
+
+<!-- P3500928 -->
+(Rigveda Samhita 8-63-12)
+
+<!-- P3500929 -->
+In such verses the mountains are helpful instruments to Indra in the work of destroying enemies.
+
+<!-- P3500930 -->
+प्र पूषणं विष्णुमग्निं पुरंधिं सवितारमोषधीः पर्वतांश्च । (*pra pūṣaṇaṃ viṣṇumagniṃ purandhiṃ savitāramoṣadhīḥ parvatāṃśca |*) Praise Pushan, Vishnu, Agni, Purandhi, Savitri, the herbs and the mountains.
+
+<!-- P3500931 -->
+(Rigveda Samhita 6-2-18)
+
+<!-- P3500932 -->
+शं नः पर्वता ध्रुवयो भवंतु शं नः सिंधवः शमु सन्त्वापः । (*śaṃ naḥ parvatā dhruvayo bhavantu śaṃ naḥ sindhavaḥ śamu santvāpaḥ |*) May the firm mountains be auspicious to us, may the rivers be auspicious, and may the waters be auspicious.
+
+<!-- P3500933 -->
+(Rigveda Samhita 7-35-8)
+
+<!-- P3500934 -->
+In such verses the parvata is invoked together with deities such as Mitra, Varuna and Pusha.
+
+<!-- P3500935 -->
+युवं तमिंद्रापर्वता पुरोयुधा यो नः पृतन्यादप तंतमिद्धतं वज्रेण तंतपिद्धते । (*yuvaṃ tamindrāparvatā puroyudhā yo naḥ pṛtanyādapa tantamiddhataṃ vajreṇa tantapiddhate |*) You two, Indra and Parvata, fighting in front, strike down with the thunderbolt whoever attacks us with an army.
+
+<!-- P3500936 -->
+(Rigveda Samhita 1-132-6)
+
+<!-- P3500937 -->
+इंद्रापर्वता बृहता रथेन वामीरिष आ वहतं सुवीराः । (*indrāparvatā bṛhatā rathena vāmīriṣa ā vahataṃ suvīrāḥ |*) O Indra and Parvata, in a great chariot bring desirable food with excellent sons.
+
+<!-- P3500938 -->
+(Rigveda Samhita 3-53-1)
+
+<!-- P3500939 -->
+In these places, and in the present verse too, Indra and Parvata are invoked and praised together. Sayana has said that here parvata means Parjanya. Here the parvata is a deity to be worshipped.
+
+<!-- P3500940 -->
+8 **NOTE** वामीः सुवीराः इषः (*vāmīḥ suvīrāḥ iṣaḥ*) - The word isa is read among the names of food (Ni. 2-7). Here the words वामीः सुवीराः (*vāmīḥ suvīrāḥ*) are adjectives of the word isah. The meaning is: bring food that is to be obtained, together with heroic sons; that is, bring the heroic sons and the food that may come to us by your favour.
+
+<!-- P3500941 -->
+आ नो मित्रावरुणा घृतैर्गव्यूतिमुक्षतं । मध्वा रजांसि सुक्रतू ॥ (*ā no mitrāvaruṇā ghṛtairgavyūtimukṣataṃ | madhvā rajāṃsi sukratū ‖*) O Mitra and Varuna, doers of excellent works, sprinkle our pastureland with ghee, and the worlds with sweetness.
+
+<!-- P3500942 -->
+Its meaning is this.
+
+<!-- P3500943 -->
+O Mitra and Varuna, doers of excellent deeds, fill the dwelling-place of our cows completely with milk and the like. Fill all the worlds with sweet juice.
+
+<!-- P3500944 -->
+In the morning pressing of the Agnishtoma sacrifice, when the priest called Maitravaruna recites the shastra mantras, the three verses beginning आ नो मित्रावरुण (*ā no mitrāvaruṇa*) (verses 15-16 of this hymn) are to be recited as the triplet of the stotriya; this is explained by the Ashvalayana Shrauta Sutra rule आ नो वरुणा नो गंतं रिषादसा (*ā no varuṇā no gantaṃ riṣādasā*) (A. 5-10). On the twenty-fourth day, at the time of the morning pressing, when the priest called Maitravaruna recites the shastra mantra, these three verses beginning आ नो मित्रावरुणा (*ā no mitrāvaruṇā*) are to be recited as the triplet named padahastrotriya; this is explained by the Ashvalayana Shrauta Sutra rule आ नो मित्रावरुणो मित्रं वयं हवामहे (*ā no mitrāvaruṇo mitraṃ vayaṃ havāmahe*) (A. 7-2). The use of this triplet is also for the avapa mantras to be recited for the increase of the stoma; this is explained by the Ashvalayana Shrauta Sutra rule आ नो वरुणो त्रिचौ (*ā no varuṇo tricau*) (A. 7-3). The sacrifice called Dakshayana is to be performed on two new moon days. On that occasion, on the second new moon day, this verse आ नो मित्रावरुणा (*ā no mitrāvaruṇā*) is to be used as the purovakya mantra addressed to Mitra and Varuna on the second day; this is explained by the Ashvalayana Shrauta Sutra rule आ नो मित्रावरुणा यद्वपिष्ठं (*ā no mitrāvaruṇā yadvapiṣṭhaṃ*)
+
+<!-- P3500945 -->
+सोमापूषणा जनना रयूणां जनना दिवो जनना पृथिव्याः । जातौ विश्वस्य भुवनस्य गोपौ देवा अकृण्वन्नमृतस्य नाभिं ॥ (*somāpūṣaṇā jananā rayūṇāṃ jananā divo jananā pṛthivyāḥ | jātau viśvasya bhuvanasya gopau devā akṛṇvannamṛtasya nābhiṃ ‖*) O Soma and Pusha, you are the begetters of wealth, begetters of heaven, begetters of earth; born, you are the guardians of the whole world; the gods made you the navel of immortality.
+
+<!-- P3500946 -->
+Its meaning is this: O Soma and Pusha, you both are makers of wealth, of the heavenly world and of the earth. As soon as you were born you became the protectors of all worlds; the gods made you the cause of immortality.
+
+<!-- P3500947 -->
+In this verse the meaning is clear. O Soma and Pushan, you both are lords of wealth, that is, you produce wealth (wealth of cattle). You produce the heavenly world, that is heaven, and the earth; by you heaven and earth came to be. Moreover, from birth you are protectors of the whole world. Therefore the gods made you the chief cause of the deathless state, or made you yourselves the cause of the deathless state; the chief meaning is that by you all attain the immortal state (freedom from death).
+
+<!-- P3500948 -->
+अमृतस्य (*amṛtasya*) - Mrita means dying. Amrita means the state without it, immortality. There is a tradition that the gods, not subject to death, live for all time. Amrita has various meanings: the Soma juice, water, and the best food of the gods.
+
+<!-- P3500949 -->
+सोमारुद्रा युवमेतान्यस्मे विश्वा तनूषु भेष- जानि धत्तं । अव स्यतं मुंचतं यन्नो अस्ति तनूषु बद्धं कृतमे नो अस्मत् ॥ (*somārudrā yuvametānyasme viśvā tanūṣu bheṣa- jāni dhattaṃ | ava syataṃ muñcataṃ yanno asti tanūṣu baddhaṃ kṛtame no asmat ‖*) O Soma and Rudra, place all these remedies in our bodies; release and let go whatever is bound in our bodies and done by us.
+
+<!-- P3500950 -->
+(Rigveda Samhita 6-74-3)
+
+<!-- P3500951 -->
+Its meaning is this: O Soma and Rudra, both of you place in our bodies all the well-known remedies against disease. Destroy completely whatever sin there is in our limbs, self-acquired or attached by outside contact. Free it completely from us.
+
+<!-- P3500952 -->
+धर्तारो दिव ऋभवः सुहस्ता वातापर्जन्या महिषस्य तन्यतोः । आप ओषधीः प्र तिरंतु नो गिरो भगो रातिर्वाजि- नो यंतु मे हवं॥ (*dhartāro diva ṛbhavaḥ suhastā vātāparjanyā mahiṣasya tanyatoḥ | āpa oṣadhīḥ pra tirantu no giro bhago rātirvāji- no yantu me havaṃ‖*) Supporters of heaven, the Ribhus with fine hands, Vata and Parjanya of the great thunder: may the waters and herbs advance our songs; may Bhaga, the gift, and the swift ones come to my call.
+
+<!-- P3500953 -->
+(Rig. 8-2-13)
+
+<!-- P3500954 -->
+Its meaning is this.
+
+<!-- P3500955 -->
+May Vayu and Parjanya, supporters of heaven, of true nature, shining, with excellent hands, makers of the great sound, cause the waters, the herbs and our praises to increase. May the generous god Bhaga, and Agni, Vayu and Surya, regarding my call, come.
+
+<!-- P3500956 -->
+Thus in the Nirukta commentary composed by the sage Yaska, the tenth section in the seventh chapter is concluded.
+
+<!-- P3500957 -->
+Now the eleventh section (khanda)
+
+<!-- P3500958 -->
+The eleventh section
+
+<!-- P3500959 -->
+अथैतान्यादित्यभक्तीन्यसौ लोकस्तृतीयसवनं वर्षा जगती सप्तदशस्तोमो वैरूपं सामु (*athaitānyādityabhaktīnyasau lokastṛtīyasavanaṃ varṣā jagatī saptadaśastomo vairūpaṃ sāmu*) Now these are the shares of the sun: that world, the third pressing, the rainy season, the Jagati metre, the seventeenfold stoma, the Vairupa saman; ये च देवगणाः समूम्नाता उत्तमे स्थाने (*ye ca devagaṇāḥ samūmnātā uttame sthāne*) and the groups of gods who are listed together in the highest place; याश्च स्त्रियोथास्य कर्म रसादानं रश्मिभिश्च रसधारणं (*yāśca striyothāsya karma rasādānaṃ raśmibhiśca rasadhāraṇaṃ*) and the women; and now his work is the taking up of the sap and the holding of the sap by the rays; यच्च किंचित्प्रवह्लितमादित्यकर्मैव तच्चंद्रमसा वायुना संवत्सरेणेति संस्तवं (*yacca kiñcitpravahlitamādityakarmaiva taccandramasā vāyunā saṃvatsareṇeti saṃstavaṃ*) and whatever is perplexing, that is the work of the sun alone, through the moon, the wind and the year, thus is the joint praise. एतेष्वेव स्थानव्यूहेष्वृतुच्छंदः स्तोमस्यास्य भक्तिशेषमनु- कल्पयीत (*eteṣveva sthānavyūheṣvṛtucchandaḥ stomasyāsya bhaktiśeṣamanu- kalpayīta*) In these same arrangements of places one should assign the remaining share of the season, metre and stoma. शरदनुष्टुबेकविंशः स्तोमो वैराजं सामेति पृथिव्यायत- नानि (*śaradanuṣṭubekaviṃśaḥ stomo vairājaṃ sāmeti pṛthivyāyata- nāni*) Autumn, the Anushtubh, the twenty-one-fold stoma and the Vairaja saman: these are the abodes of the earth. हेमंतः पंक्तिस्त्रिणवः स्तोमः शाक्वरं सामेत्यंतरिक्षायतनानि (*hemantaḥ paṅktistriṇavaḥ stomaḥ śākvaraṃ sāmetyantarikṣāyatanāni*) Winter, the Pankti, the twenty-seven-fold stoma and the Shakvara saman: these are the abodes of the atmosphere. तिशिरोतिच्छंदास्त्रयस्त्रिंशः स्तोमो रैवतं सामेति द्युभक्तीनि (*tiśiroticchandāstrayastriṃśaḥ stomo raivataṃ sāmeti dyubhaktīni*) The cool season, the Atichchandas, the thirty-three-fold stoma and the Raivata saman: these are the shares of heaven. (11)
+
+<!-- P3500960 -->
+अथैतान्यादित्यभक्तीनि ॥ (*athaitānyādityabhaktīni ‖*) Now these are the shares of the sun.
+
+**Progress note:** Done through PDF page 127
