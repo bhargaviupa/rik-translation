@@ -4337,4 +4337,110 @@ To the root ri, meaning motion, in the sense of water, the suffix asun and the a
 <!-- P3401388 -->
 (4) नभः (*nabhaḥ*) Nabhas. The root is naha, to bind. The initial n of the root. Although the sutra नहेर्दिविभश्च (*naherdivibhaśca*) is stated for the meaning sky, by the rule of variation the suffix asun comes to this root also in the sense of water, and the h is replaced by bh. Nabhas becomes a word ending in s. In the sky it is bound (collected) by clouds; on earth it is resorted to by sprinkling and the like. Or it draws the minds of living beings; living beings always make up their minds to dwell where water is abundant. Or न न भाति (*na na bhāti*) (it does not not shine): they do not fail to shine; the meaning is that, being divine, they shine with their own light. Loss comes to one n and non-loss to the n of the other. The suffix asun has come to the root bha. Or नभः इव नभः (*nabhaḥ iva nabhaḥ*) (nabhas is like nabhas): since it is like the sky, water too is nabhas. Since likeness is mutual, the sky is like water and water like the sky. Because it is like the sky, nabhas is water. Example: मदच्युतमिशानां नभोजाम् (*madacyutamiśānāṃ nabhojām*) (Rigveda Samhita 7-7-25-4); नभोवसा नः परियास्य ध्वरम् (*nabhovasā naḥ pariyāsya dhvaram*) (Rigveda Samhita 7-3-8-5).
 
-**Progress note:** Done through PDF page 265
+<!-- done W0057 (PDF pp. 265-269) -->
+<!-- P3401389 -->
+(5) अंभः (*ambhaḥ*) Ambhas. To the root ap, meaning pervading, by the sutra उदकेनुम्भौ च (*udakenumbhau ca*) (Unadi 4-208) the suffix asun. By आपो ह्रस्वः असुनि (*āpo hrasvaḥ asuni*) the root is shortened when this suffix follows. The p is replaced by bh. The augment num. It becomes ambhas, a word ending in s. The meaning is that which pervades everything. The Atharvana Brahmana says that all is water, and the Upanishad says that all this is water. On the earth the part of water is the greater. Example:
+
+<!-- P3401390 -->
+अंभः किमासीद् गहनं गभीरम् (*ambhaḥ kimāsīd gahanaṃ gabhīram*) (Rigveda Samhita 8-2-12-1) (what was the water, deep and unfathomable).
+
+<!-- P3401391 -->
+(6) कबंधम् (*kabandham*) बंधिरनिभृपत्वे (*bandhiranibhṛpatve*) (Nirukta 10-4) (the root bandhi in the sense of non-fickleness).
+
+<!-- P3401392 -->
+The Nirukta says that for the root bandhi the sense of being not unsteady must be stated. Nibhrita means fickle; not being that means unfickle. In kabandha there are two words: कमनीयं च तत्बंधं च क बंधम् (*kamanīyaṃ ca tatbandhaṃ ca ka bandham*) (lovely and that a bond, hence ka-bandha). To the root kama, meaning to shine, the suffix da gives ka. Since it has the marker d, loss of ti comes. To the root bandha, since it is read in the pacha group, the suffix ach. The meaning is that it stays charmingly steady. Or ka means happiness, and it binds (badhnati), that is, gives. The sense is that it gives joy to living beings by bathing, drinking and the like. When the object ka is the upapada, the suffix an after the root bandha. Example:
+
+<!-- P3401393 -->
+नीचीनबारं वरुणः कंबंधम् (*nīcīnabāraṃ varuṇaḥ kambandham*) (Rigveda Samhita 4-4-30-3) (Varuna, the kabandha with its mouth turned downward); अयर्मणो न मरुतः क बंधिनः (*ayarmaṇo na marutaḥ ka bandhinaḥ*) (Rigveda Samhita 4-3-15-3) (like Aryaman, the Maruts, the kabandhins).
+
+<!-- P3401394 -->
+(7) सलिलम् (*salilam*) Salila. To the root sala, giving the sense of going, by the sutra सलकल्यनिमहिभडि (*salakalyanimahibhaḍi*) (Unadi 1-54) the suffix ilach. The meaning is that which goes toward the lower region and is reached by living beings. Example:
+
+<!-- P3401395 -->
+गौरीर्मिमाय सलिलानि तक्षति (*gaurīrmimāya salilāni takṣati*) (Rigveda Samhita 2-3-22-1) (the Gauri has made sound and fashions the waters).
+
+<!-- P3401396 -->
+(8) वाः (*vāḥ*) Var. To the root vri, meaning choosing, by Vedic usage in its own sense the suffix an. With this as cause the a of an is dropped. It becomes the word var. When su follows, by the sutra हल्ङ्याभ्यो (*halṅyābhyo*) it is dropped. The r becomes visarga. Vah. That which is prayed for by Indra. This meaning is stated in the Vedic text: अपकामं स्यंदमाना अवीवरत वाहिकम् (*apakāmaṃ syandamānā avīvarata vāhikam*) (the flowing ones, against their will, he enclosed). Example:
+
+<!-- P3401397 -->
+वार्ण पथा रथ्येव खानीत् (*vārṇa pathā rathyeva khānīt*) (Rigveda Samhita 2-3-25-1) (like a charioteer along the road, he dug the waters).
+
+<!-- P3401398 -->
+(9) वनम् (*vanam*) Vana. The root is vana, in the sense of resorting. To it, in the masculine, by the sutra संज्ञायांघः प्रायेण (*sañjñāyāṅghaḥ prāyeṇa*) the suffix gha. वन्यते इति वनम् (*vanyate iti vanam*) (it is resorted to, hence vana). The meaning is that which is served by all. Example:
+
+<!-- P3401399 -->
+यथा वातो यथा वनम् (*yathā vāto yathā vanam*) (Rigveda Samhita 4-4-20) (as the wind, as the forest); सोमो विश्वान्यतसा वनानि (*somo viśvānyatasā vanāni*) (Rigveda Samhita 8-4-14-5) (Soma, all the woods with his own).
+
+<!-- P3401400 -->
+(10) घृतम् (*ghṛtam*) Ghrita. To the root ghri, meaning sprinkling, by the sutra अंजिघृसिभ्यःक्तेः (*añjighṛsibhyaḥkteḥ*) (Unadi 3-83) the suffix kta; since it has the marker k, guna does not come to the root. The meaning is that Varuna sprinkles the earth with it, or that people sprinkle with it. The Nighantu says that ghrita is a name of water. The commentary says जिघर्तेः सिंचतिकर्मणः (*jigharteḥ siñcatikarmaṇaḥ*) (Nirukta 7-24) (from jigharti, of the action of sprinkling). Or to the root ghri, meaning flowing and shining, since by the sutra गत्यर्था–कर्मक (*gatyarthā–karmaka*) it becomes intransitive, the suffix kta comes in the agent sense. The meaning is that it pours down from the cloud or from the mountain and shines with its own brightness. Example:
+
+<!-- P3401401 -->
+आदिद्घृतेन पृथिवी व्युद्यते (*ādidghṛtena pṛthivī vyudyate*) (Rigveda Samhita 2-3-33-1) (then the earth is wetted with ghrita).
+
+<!-- P3401402 -->
+(11) मधु (*madhu*) Madhu. The water in the middle of the cloud is called madhu. There, burning in the form of lightning and turned by the wind, it sounds. The word madha is from the root dhma in the sense of motion. Or the causal sense must be stated, and the meaning is that which is thrown out from it. Or to the root mada, meaning satisfying, by the rule of variation the suffix u, and the ending in dha. The meaning is that, being drunk, living beings are gladdened by it. Or, being as relishable as honey (madhu), water too becomes madhu. These are the explanations made by Skandasvamin. In the opinion of the grammarians, to the root mana, meaning knowing, in the present sense, by the sutra फलिपाटिनमिमनिजनां गुक्‌पाटिनाकिघतश्च (*phalipāṭinamimanijanāṃ gukpāṭinākighataśca*) (Unadi sutra 1-18) the suffix u and the ending in dha. That which is well known to people is madhu. Bhattabhaskaramishra has said मननीयं मधु (*mananīyaṃ madhu*) (madhu is that which is to be thought upon). Example:
+
+<!-- P3401403 -->
+विद्वान् मध्व उज्जभारा दृशेकम् (*vidvān madhva ujjabhārā dṛśekam*) (Rigveda Samhita 7-5-33-5) (the knowing one drew up the sweet, for sight).
+
+<!-- P3401404 -->
+(12) पुरीषम् (*purīṣam*) Purisha. To the root pri, giving the sense of protecting and filling, by the sutra कृष्यब्यांकिच्च (*kṛṣyabyāṅkicca*) (Unadi 4-22) the suffix ishan. Since the marker k is stated for it, there is no guna. By the sutra उदोष्ठ्यपूर्वस्य (*udoṣṭhyapūrvasya*) the u comes with r following. Purisha. The meaning is that it fills the world at the time of dissolution, tanks and the like are filled by it, and it is the protector of the world by making plants and the like flourish. Or to the root prin, by the rule of variation the suffix kishan, the i replaced by u, and it comes after p. Since it has the marker k, there is no guna. That which gladdens the world is purisha. Example:
+
+<!-- P3401405 -->
+उब्यन्‌स्समुद्रादुत वा पुरीषात् (*ubyanssamudrāduta vā purīṣāt*) (Rigveda Samhita 2-3-11-1) (both from the sea and from the purisha). (13) पिप्पलवम् (*pippalavam*) Pippala. The root is pri, in protecting and filling. To it, by कलप्यत्पादिभ्यः (*kalapyatpādibhyaḥ*) the suffix kala. By the sutra बहुलं छंदसि (*bahulaṃ chandasi*) the change to u does not come. Reduplication of the root. By the sutra उरत् (*urat*) the ri of the reduplicative syllable becomes a. By अर्तिपिपत्योर्च (*artipipatyorca*) and बहुलं छंदसि (*bahulaṃ chandasi*) (Panini sutra 7-4-77, 78) it is replaced by i. When it is pipri + ala, by Vedic usage the p of the root is doubled and the ri dropped. पिपर्ति इति पिप्पलम् (*piparti iti pippalam*) (it fills, hence pippala). It is to be understood like the meaning of the word purisha: that which fills the world, and so on. In the manner of the Nirukta, the word is made from the root plu, meaning motion, preceded by the prefix api. Water goes to the lower region as a flood in rivers, and in reservoirs it stands checked because of the dam. By the sense of the root it goes, and by the word api it is understood to stand. Since it is read in the prishodara group, from api + plu + da it has become pippala. Example:
+
+<!-- P3401406 -->
+तस्येदाहुः पिप्पलं स्वाद्वग्रे (*tasyedāhuḥ pippalaṃ svādvagre*) (Rigveda Samhita 2-3-14-2) (of it they say the fruit is sweet in the beginning).
+
+<!-- P3401407 -->
+(14) क्षीरम् (*kṣīram*) Kshira. The root is ghasri, to eat. By the sutra घसेश्चिच्च (*ghaseścicca*) (Unadi 4-32) the suffix iran. By the cha, किच्च (*kicca*) is carried on from the preceding sutra. Since it has the marker k, by the sutra गमहनजन (*gamahanajana*) (Panini sutra 6-4-98) the penultimate (a) of the root is dropped. When it is gh + s + ira, by the sutra खरिच (*kharica*) the gh becomes k. By शासिवसिघसीनांच (*śāsivasighasīnāñca*) the s is replaced by sh. By the junction of k and sh, ksha. Kshira. The meaning is that all eat it. Or to the root kshara, meaning moving, by the rule of variation the suffix diran. Since it has the marker d, the ti of the root (ar) is dropped. The meaning is that it moves and falls from the cloud. Example:
+
+<!-- P3401408 -->
+क्षीरेण स्नातः कुयवस्य योषा (*kṣīreṇa snātaḥ kuyavasya yoṣā*) (Rigveda Samhita 1-7-18-3) (the wife of the bad-grain eater, bathed in milk).
+
+<!-- P3401409 -->
+(15) विषम् (*viṣam*) Visha. To the root vishlri, meaning pervading, by the sutra विषेर्व्याप्तिकर्मणि (*viṣervyāptikarmaṇi*) the suffix ka. Since it has the marker k, guna of the light penultimate vowel does not come. वेवेष्टि सर्वम् (*veveṣṭi sarvam*) (it pervades all). That which pervades the whole world is visha. Or to the root shna, meaning purifying, with the prefix vi, by the rule of variation the suffix da, and the n is dropped. Since it has the marker d, the ti (a) is dropped. vi + s + a. Retroflexion. The meaning is that people bathe specially with it. Water is the first means of purification. Or the root is sacha, meaning sprinkling and serving; with vi before it the suffix da; after it the loss of ti, the d, and so on. The meaning is that it is served by those who desire bathing, drinking and the like. Example:
+
+<!-- P3401410 -->
+जातं विध्वाचो अपतं विषेण (*jātaṃ vidhvāco apataṃ viṣeṇa*) (Rigveda Samhita 1-8-17-1) (you two cut the speech of the born with visha); केश्यग्निं केशो विषम् (*keśyagniṃ keśo viṣam*) (Rigveda Samhita 8-7-24-1) (the long-haired one bears fire, the long-haired one bears water).
+
+<!-- P3401411 -->
+(16) रेतः (*retaḥ*) Retas. To the root ri, meaning flowing, by the sutra स्तुरिभ्यां तुट् च (*sturibhyāṃ tuṭ ca*) (Unadi 4-192) the suffix asun and the augment tut. With the suffix as cause, guna for the i of the root. Retas becomes a word ending in s.
+
+<!-- P3401412 -->
+रीयते इति रेतः (*rīyate iti retaḥ*) (it flows, hence retas). The meaning is that which flows, which runs. Or, since the Upanishad says देवानां रेतो वर्षम् (*devānāṃ reto varṣam*) (the seed of the gods is rain), rain water is the seed of the gods, so retas means water. Example:
+
+<!-- P3401413 -->
+अस्मे रेतः सिंचतं यन्मनुर्हितम् (*asme retaḥ siñcataṃ yanmanurhitam*) (Rigveda Samhita 5-1-14-2) (pour on us the seed which Manu placed); सप्तार्धगर्भा भुवनस्य रेतः (*saptārdhagarbhā bhuvanasya retaḥ*) (Rigveda Samhita 2-3-10-1) (the seven half-wombs, the seed of the world).
+
+<!-- P3401414 -->
+(17) कशः (*kaśaḥ*) Kasha. To the root kasha, giving the sense of motion and sound, the Unadi suffix asun. Kashas becomes a word ending in s. The meaning is that it goes to the low region and makes sound as it falls from the cloud. Example:
+
+<!-- P3401415 -->
+याभिर्महामतिथिग्वं कशो जुवम् (*yābhirmahāmatithigvaṃ kaśo juvam*) (Rigveda Samhita 1-2-35-4) (with which you urged the great Atithigva Kasha).
+
+<!-- P3401416 -->
+(18) जन्म (*janma*) Janma. The root is jani, in the sense of coming into being. By the sutra अन्येभ्योऽपि दृश्यंते (*anyebhyo 'pi dṛśyante*) the suffix manin. Janman becomes a word ending in n. As in the Upanishadic sentence अग्नेरापः (*agnerāpaḥ*) (from Agni, the waters) (Taittiriya Upanishad), the meaning is that in the beginning of creation it is born from its cause. Or, since the meaning is that in it fish and other aquatic creatures are born, the suffix is in the locative sense. A Vedic text as an example for this must be sought.
+
+<!-- P3401417 -->
+(19) बृबूकम् (*bṛbūkam*) Bribuka. The root bru, meaning sound, and the root bhramsha, meaning falling down: upon the union of these two roots, by the sutra उलूकादयश्च (*ulūkādayaśca*) it is irregularly formed ending in the suffix uka. By the irregular formation itself the form is established. Shrinivasa's opinion is that when the suffix uka follows, bribu is the substitute for the two roots. In order, the meaning is: it falls and sounds; it falls from the uncovered sky; it falls from the cloud. Example:
+
+<!-- P3401418 -->
+द्वा बृबूकं वहतः पुरीषम् (*dvā bṛbūkaṃ vahataḥ purīṣam*) (Rigveda Samhita 7-2-19-3) (two carry the bribuka, the purisha).
+
+<!-- P3401419 -->
+(20) बुसम् (*busam*) Busa. The root is shna, in purifying. With the prefix vi before it, by the sutra आतश्चोपसर्गे (*ātaścopasarge*) (Panini sutra 3-3-106) the suffix ka. The initial of the root becomes s. By the rule of variation the i of the prefix is replaced by u and the n of the root is dropped. Since the suffix has the marker k, the a of the root is dropped. No difference between v and b. Since it is the first means of purification, the meaning is that people bathe specially with it. Or, to the root bhramsha, since it is read in the pacha group, ach comes, and by inclusion in the prishodara group the desired form results. Or the root is busa, in the sense of release. To it, by the rule of variation, the suffix ka prescribed by the sutra गे हे कः (*ge he kaḥ*) comes, and it becomes busa. बुस्यते (*busyate*) (it is released): the meaning is that it is released by clouds. Example:
+
+<!-- P3401420 -->
+आविः स्वः कृणुते गूहते बुसम् (*āviḥ svaḥ kṛṇute gūhate busam*) (Rigveda Samhita 7-2-19-4) (he makes the light manifest, he hides the busa).
+
+<!-- P3401421 -->
+(21) तुग्र्यः (*tugryaḥ*) Tugrya. To the root tuja, meaning injuring, by the sutra क्विप्च (*kvipca*) (Panini sutra 3-2-78) the suffix kvip. तुजंति हिंसंति तमः (*tujanti hiṃsanti tamaḥ*) (they afflict, they harm the darkness): that which with heat afflicts the darkness or the people is tuja, that is,
+
+<!-- P3401422 -->
+17 rays. He who has them is tugra. The suffix ra has come in the possessive sense. The meaning is the sun. That which arises there is tugrya. By the sutra भवे छंदसि (*bhave chandasi*) (Panini sutra 4-4-110) the suffix yat in the sense of arising. By यस्येति च (*yasyeti ca*) the a is dropped. Manu has said that from the sun comes rain, from rain food, and from that creatures.
+
+<!-- P3401423 -->
+Or tugra means the hot season; this has intense heat of the sun. By the sutra तत्र साधुः (*tatra sādhuḥ*) the suffix yat comes to it. The commentators say that the word tugra has the meanings fire, sky, sacrifice, and best. Although by the sutra तुग्राद् घन् (*tugrād ghan*) (Panini sutra 4-4-115) the suffix ghan is obtained in the sense of arising, by a reversal the suffix yat itself comes by the sutra भवे छंदसि (*bhave chandasi*). The usage tugryah in the feminine and tugryam in the neuter is well known. By अग्नेरापः (*agnerāpaḥ*) (Taittiriya Upanishad) it is said that fire is the cause of water. The Mundaka says that from fire comes smoke, from smoke the cloud, and from that rain. The Manusmriti says that the oblation offered in fire reaches the sun, and from the sun comes rain. All these should be understood as remote causes of rain. Varishtha means the best. Indra, endowed with all lordship, is the best; he is the giver of rain. It can be said that rain arises in him. Example:
+
+**Progress note:** Done through PDF page 269
