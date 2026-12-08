@@ -11792,4 +11792,194 @@ Sacha means saha (together), is the meaning.
 <!-- P3403844 -->
 The Rik of the example:
 
-**Progress note:** Done through PDF page 669
+<!-- done W0136 (PDF pp. 669-675) -->
+<!-- P3403845 -->
+अग्निनेंद्रेण वरुणेन विष्णुनादित्यै रुद्रैर्वसुभिः सचा भुवा (*agninendreṇa varuṇena viṣṇunādityai rudrairvasubhiḥ sacā bhuvā*) Together with Agni, with Indra, with Varuna, with Vishnu, with the Adityas, with the Rudras, with the Vasus, being together; सजोषसा उषसा सूर्येण च सोमं पिबतमश्विना (*sajoṣasā uṣasā sūryeṇa ca somaṃ pibatamaśvinā*) in concord with Ushas and with Surya, O Ashvins, drink the Soma.
+
+<!-- P3403846 -->
+(Rigveda Samhita 8-35-1)
+
+<!-- P3403847 -->
+Its meaning:
+
+<!-- P3403848 -->
+O Ashvin deities, joined together with Agni and with Indra, with Varuna, with Vishnu, with the Adityas, with the Rudras and with the Vasus, and united with Ushas and with Surya, of one and the same affection, drink the Soma today.
+
+<!-- P3403849 -->
+चित् (*cit*) (31)
+
+<!-- P3403850 -->
+चिदिति निपातोऽनुदात्तः पुरस्तादेव व्याख्यातः (*ciditi nipāto 'nudāttaḥ purastādeva vyākhyātaḥ*) Chit is a particle, unaccented, and has been explained before. अथापि पशुनामेह भवत्युदात्तः (*athāpi paśunāmeha bhavatyudāttaḥ*) Further, here it is accented and is a name for animals. "चिदसि मनासि धीरसि (*cidasi manāsi dhīrasi*)" "You are chit, you are mind, you are wise." चितास्त्वयि भोगाश्चेतयस इति वा (*citāstvayi bhogāścetayasa iti vā*) Or: in you are enjoyments that are thought out, as thinking. (7)
+
+<!-- P3403851 -->
+The particle चित् (*cit*) (indeclinable) has many meanings. When the word चित् (*cit*) has the first syllable unaccented, it was explained before. (Nirukta chapter 3. section 4) When this word has the first syllable accented, it means an animal.
+
+<!-- P3403852 -->
+An example of the word चित् (*cit*) with the first syllable unaccented:
+
+<!-- P3403853 -->
+सद्यश्चिद्यः शवसा पंच कृष्टीः सूर्य इवज्योतिषापस्ततान (*sadyaścidyaḥ śavasā pañca kṛṣṭīḥ sūrya ivajyotiṣāpastatāna*) He who at once, by his might, spread out the five peoples with light, as the sun spreads the waters; सहस्रसे शतसा अस्य रंहिर्न स्मा वरंते युवतिं न शर्यां (*sahasrase śatasā asya raṃhirna smā varante yuvatiṃ na śaryāṃ*) his swift gift, bestowing hundreds and thousands, they do not hold back, as one does not hold back an arrow shot from a young woman's hand.
+
+<!-- P3403854 -->
+(Rigveda Samhita 10-178-3)
+
+<!-- P3403855 -->
+Its meaning:
+
+<!-- P3403856 -->
+Just as the sun, with his brilliance, spreads the waters over the earth in the form of rain, so the god Tarkshya, by his own power, extends and spreads the waters over the earth for the benefit of the fivefold peoples. The coming of such a god Tarkshya will give us wealth in hundreds and thousands of shares. As an arrow that has left the bow cannot be stopped from reaching its mark, so no one can prevent the gift that Tarkshya is to give us. (No one can hinder it.)
+
+<!-- P3403857 -->
+An example of the word चित् (*cit*) with the first syllable accented:
+
+<!-- P3403858 -->
+चिदसि मनासि धीरसि (*cidasi manāsi dhīrasi*) You are chit, you are mind, you are wise. (Maitrayaniya Samhita 1-2-4) This mantra is used at the time of buying the Soma.
+
+<!-- P3403859 -->
+चिदसीति यद्वाव चिकिस्सते (*cidasīti yadvāva cikissate*) "You are chit": thus, because he wishes to think. (Maitra Samhita 3-7-5) This is a Brahmana sentence too.
+
+<!-- P3403860 -->
+आ (*ā*) (32)
+
+<!-- P3403861 -->
+आ इत्याकार उपसर्गः पुरस्तादेव व्याख्यातः (*ā ityākāra upasargaḥ purastādeva vyākhyātaḥ*) The letter a is a prefix and has been explained before. अथाप्यर्थे दृश्यते (*athāpyarthe dṛśyate*) It is also seen in a further sense. "अभ्र आ अपः (*abhra ā apaḥ*)" "In the cloud, the waters": अभ्रे आ आपोऽपोऽभ्रेऽधीति (*abhre ā āpo 'po 'bhre 'dhīti*) in the cloud, the waters, the waters over the cloud. (8)
+
+<!-- P3403862 -->
+The prefix आ (*ā*) has been explained before. (Nirukta chapter 1 section 3 and chapter 3 section 17)
+
+<!-- P3403863 -->
+The prefix आ (*ā*) has yet another meaning, "above" or "forward".
+
+<!-- P3403864 -->
+The Rik of the example:
+
+<!-- P3403865 -->
+कदु प्रियाय धाम्ने मनामहे स्वक्षत्राय स्वयशसे महेवयं (*kadu priyāya dhāmne manāmahe svakṣatrāya svayaśase mahevayaṃ*) When shall we offer praise to the dear abode, of self-ruling power and self-won fame, to be honoured by us? आमेन्यस्य रजसो यदभ्र आ आपो वृणाना वितनोति मायिनी (*āmenyasya rajaso yadabhra ā āpo vṛṇānā vitanoti māyinī*) When, in the measured region, above the cloud, the wise one, choosing the waters, spreads them out.
+
+<!-- P3403866 -->
+(Rigveda Samhita 5-48-1)
+
+<!-- P3403867 -->
+Its meaning:
+
+<!-- P3403868 -->
+When shall we offer praise to the brilliance in the form of lightning, which is beneficial to all, of self-owned power, with food self-acquired, and worthy of worship? This light, endowed with the power of wisdom, spreads the waters widely, pervading the atmosphere, in the upper region of the cloud, in the atmosphere that is both immeasurable and defined by measure.
+
+<!-- P3403869 -->
+द्युम्नम् (*dyumnam*) (22) **NOTE**
+
+<!-- P3403870 -->
+द्युम्नं द्योततेर्यशो वा अन्नं वा (*dyumnaṃ dyotateryaśo vā annaṃ vā*) Dyumna is from the root dyut: fame, or food. "अस्मे द्युम्नमधि रत्नं च धेहि (*asme dyumnamadhi ratnaṃ ca dhehi*)" "Place in us glory and treasure." अस्मासु द्युम्नं च रत्नं च धेहि (*asmāsu dyumnaṃ ca ratnaṃ ca dhehi*) Place in us glory and treasure. (6) (5)
+
+<!-- P3403871 -->
+The word द्युम्नं (*dyumnaṃ*) is formed from the root द्योतति (*dyotati*), meaning to shine. द्युम्नं (*dyumnaṃ*) means fame or food.
+
+<!-- P3403872 -->
+The Rik of the example:
+
+<!-- P3403873 -->
+शतं ते शिप्रिन्नूतयः सुवासे सहस्रं शंसा उतरातिरस्तु (*śataṃ te śiprinnūtayaḥ suvāse sahasraṃ śaṃsā utarātirastu*) A hundred are your aids, O lord of the fine jaws; may a thousand be your praises and your gift; जहि वधर्वनुषो मर्त्यः स्यास्मे द्युम्नवाधि रत्नं च धेहि (*jahi vadharvanuṣo martyaḥ syāsme dyumnavādhi ratnaṃ ca dhehi*) smite the weapon of the violent mortal; place in us glory and treasure.
+
+<!-- P3403874 -->
+(Rigveda Samhita 7-25-3)
+
+<!-- P3403875 -->
+Its meaning:
+
+<!-- P3403876 -->
+O Indra, of fine cheeks, may the hundredfold protections be set before me, who give generously. May your blessings be a thousand over me, and may your wealth be for me alone. Destroy the weapon, the instrument of killing, of the man who harms us. Fill us with radiant treasure. **NOTE**
+
+<!-- P3403877 -->
+Thus the fifth section (khanda)
+
+<!-- P3403878 -->
+Here the fifth section is concluded.
+
+<!-- P3403879 -->
+Now the sixth section (khanda)
+
+<!-- P3403880 -->
+The sixth section.
+
+<!-- P3403881 -->
+पवित्रं पुनातेर्मंत्रः पवित्रमुच्यते (*pavitraṃ punātermantraḥ pavitramucyate*) Pavitra is from the root pu, to purify; a mantra is called pavitra. येन देवाः पवित्रेणात्मानं पुनते सदेत्यपि निगमो भवति (*yena devāḥ pavitreṇātmānaṃ punate sadetyapi nigamo bhavati*) "By which pavitra the gods always purify themselves": thus there is also a Vedic passage. रश्मयः पवित्रमुच्यंते (*raśmayaḥ pavitramucyante*) Rays are called pavitra. गभस्तिपूतः गभस्तिपूतो नृभिरद्रिभिः सुतः इत्यपि निगमौ भवतः (*gabhastipūtaḥ gabhastipūto nṛbhiradribhiḥ sutaḥ ityapi nigamau bhavataḥ*) "Purified by the rays; purified by the rays, pressed by men with stones": thus there are also two Vedic passages. आपः पवित्रमुच्यंते (*āpaḥ pavitramucyante*) Waters are called pavitra. शतपवित्राः स्वधया मदंतीः बहूदकाः (*śatapavitrāḥ svadhayā madantīḥ bahūdakāḥ*) "Of a hundred purifications, rejoicing in their own food", with abundant water. अग्निः पवित्रमुच्यते वायुः पवित्रमुच्यते सोमः पवित्रमुवच्यते सूर्यः पवित्रमुच्यते इन्द्रः पवित्रमुच्यते (*agniḥ pavitramucyate vāyuḥ pavitramucyate somaḥ pavitramuvacyate sūryaḥ pavitramucyate indraḥ pavitramucyate*) Agni is called pavitra, Vayu is called pavitra, Soma is called pavitra, Surya is called pavitra, Indra is called pavitra. अग्निः पवित्रं स मा पुनातु वायुः सोमः सूर्यः इंद्रः पवित्रं ते मा पुनंतु इत्यपिनिगमो भवति (*agniḥ pavitraṃ sa mā punātu vāyuḥ somaḥ sūryaḥ indraḥ pavitraṃ te mā punantu ityapinigamo bhavati*) "Agni is the purifier; may he purify me; Vayu, Soma, Surya, Indra are purifiers; may they purify me": thus there is also a Vedic passage. तोदस्तु द्यतेः (*todastu dyateḥ*) Toda is from the root dyut (to strike?). (5) (6) **NOTE**
+
+<!-- P3403882 -->
+पवित्रम् (*pavitram*) (34)
+
+<!-- P3403883 -->
+पवित्रं पुनातेः (*pavitraṃ punāteḥ*) Pavitra is from the root pu. मंत्रः पवित्रमुच्यते (*mantraḥ pavitramucyate*) A mantra is called pavitra. "येन देवाः पवित्रेणात्मानं पुनते सदा (*yena devāḥ pavitreṇātmānaṃ punate sadā*)" "By which pavitra the gods always purify themselves": इत्यपि निगमो भवति (*ityapi nigamo bhavati*) thus there is also a Vedic passage. (1)
+
+<!-- P3403884 -->
+The word pavitra has many meanings.
+
+<!-- P3403885 -->
+The word पवित्रं (*pavitraṃ*) is formed from the root पुनाति (*punāti*), meaning to purify. पवित्र (*pavitra*) is understood also as a mantra.
+
+<!-- P3403886 -->
+The Rik of the example:
+
+<!-- P3403887 -->
+येन देवाः पवित्रेणात्मानं पुनते सदा (*yena devāḥ pavitreṇātmānaṃ punate sadā*) By which pavitra the gods always purify themselves; तेन सहस्रधारेण पावमान्यः पुनंतु मां (*tena sahasradhāreṇa pāvamānyaḥ punantu māṃ*) by that, thousand-streamed, may the Pavamani verses purify me.
+
+<!-- P3403888 -->
+(Pavamana Parishishta)
+
+<!-- P3403889 -->
+May those Pavamani Riks (mantras), by which the gods praised the deity named Pavamana Soma and became pure, make me a thousandfold pure (cleansed).
+
+<!-- P3403890 -->
+रश्मयः पवित्रमुच्यते (*raśmayaḥ pavitramucyate*) Rays are called pavitra. "गभस्तिपूतः (*gabhastipūtaḥ*)" "Purified by the rays", "गभस्तिपूतो नृभिरद्रिभिः सुतः (*gabhastipūto nṛbhiradribhiḥ sutaḥ*)" "purified by the rays, pressed by men with stones": इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) thus there are also two Vedic passages. (2)
+
+<!-- P3403891 -->
+The word pavitra means rays also. These rays purify everything by mere touch.
+
+<!-- P3403892 -->
+Two examples are given in this matter. The first example:
+
+<!-- P3403893 -->
+वाचस्पतये पवस्व वृष्णो अग्ंशुभ्यां गभस्तिपूतः (*vācaspataye pavasva vṛṣṇo agṃśubhyāṃ gabhastipūtaḥ*) Flow for the lord of speech, O mighty one, purified by the rays with the two stalks; देवो देवानां पवित्रमसि येषां भागोऽसि (*devo devānāṃ pavitramasi yeṣāṃ bhāgo 'si*) you are a god, the purifier of the gods, whose share you are.
+
+<!-- P3403894 -->
+(Vaitrayaniya Samhita 1-3-4)
+
+<!-- P3403895 -->
+The second example:
+
+<!-- P3403896 -->
+पवमान मह्यर्णो विधावसि सूरो न चित्रो अव्ययानि पव्यया (*pavamāna mahyarṇo vidhāvasi sūro na citro avyayāni pavyayā*) O Pavamana, you run abundantly like a wonderful sun, through the woollen strainer; गभस्तिपूतो नृभिरद्रिभिः सुतो महे वाजाय धन्याय धन्वसि (*gabhastipūto nṛbhiradribhiḥ suto mahe vājāya dhanyāya dhanvasi*) purified by the arms, pressed by men with stones, you go to the great contest for wealth.
+
+<!-- P3403897 -->
+(Rigveda Samhita 9-86-34)
+
+<!-- P3403898 -->
+Its meaning:
+
+<!-- P3403899 -->
+O Soma, you pour out abundant water. Drawn like the sun, you go to the straining vessel made of wool. Purified by the arms and pressed by the priests (by the stones), you go to the great battle for wealth.
+
+<!-- P3403900 -->
+आपः पवित्रमुच्यंते (*āpaḥ pavitramucyante*) Waters are called pavitra. "शतपवित्राः स्वधया मदंतिः (*śatapavitrāḥ svadhayā madantiḥ*)" "Of a hundred purifications, rejoicing in their own food", बहूदकाः (*bahūdakāḥ*) with abundant water. (3)
+
+<!-- P3403901 -->
+Waters (rivers) are also called by the word pavitra. For waters have the nature of purifying all things.
+
+<!-- P3403902 -->
+The Rik that is an example of this:
+
+<!-- P3403903 -->
+शतपवित्राः स्वधया मदंतीर्देवो देवानामपि यंति पाथः (*śatapavitrāḥ svadhayā madantīrdevo devānāmapi yanti pāthaḥ*) The waters of a hundred purifications, rejoicing in their own food, go to the very path of the gods; ता इंद्रस्य न मिनंति व्रतानि सिंधुभ्यो हव्यं घृतवज्जुहोत (*tā indrasya na minanti vratāni sindhubhyo havyaṃ ghṛtavajjuhota*) they do not violate the ordinances of Indra; to the rivers offer an oblation rich with ghee.
+
+<!-- P3403904 -->
+(Rigveda Samhita 7-47-3)
+
+<!-- P3403905 -->
+Its meaning:
+
+<!-- P3403906 -->
+The waters, which purify, have many forms, rejoice in food produced from themselves, and are radiant, enter the abode of Indra and the other deities. The same waters do not harm the sacrificial rites that are pleasing to Indra. O adhvaryus, offer to those same flowing waters, as an oblation, the offering filled with ghee.
+
+<!-- P3403907 -->
+देवानामपि यंति पाथः (*devānāmapi yanti pāthaḥ*) They go to the path of the gods: these waters enter the path along which the gods travel, that is, the atmosphere. An explanation is needed on the matter of what it is for waters to enter the atmosphere. The seas and other reservoirs of water, heated by the fierce rays of the sun, are transformed into clouds in the form of vapour. The place of these clouds is the atmosphere itself. Therefore, "the waters entered the atmosphere" means that the waters in the form of clouds pervade the atmosphere. In this very matter it is supported in the next Rik by the sentence याः सूर्यः रश्मिभिः ततान (*yāḥ sūryaḥ raśmibhiḥ tatāna*), "those which the sun spread out with rays." याः सूर्यो रश्मिभिराततान याभ्य इंद्रो अरदद्गातु मूर्मिं (*yāḥ sūryo raśmibhirātatāna yābhya indro aradadgātu mūrmiṃ*) Those which the sun has spread out with his rays, for which Indra dug the path, the wave; ते सिंधवो वरिवो धातना नो यूयं पात स्वस्तिभिः सदा नः (*te sindhavo varivo dhātanā no yūyaṃ pāta svastibhiḥ sadā naḥ*) those rivers, give us wide room; may you protect us always with blessings. (Rigveda Samhita 7-47-4) Its meaning: O waters, which are of the nature of flowing streams, you whom the sun caused to spread out with his rays, and through whom Indra, with the help of the thunderbolt, made a way that is a means of going and is suited to help the clouds, such as you, give us wealth. O gods, protect us always with blessings. अग्निः पवित्रमुच्यते वायुः पवित्रमुच्यते सोमः पवित्रमुच्यते सूर्यः पवित्रमुच्यते इंद्रः पवित्रमुच्यते (*agniḥ pavitramucyate vāyuḥ pavitramucyate somaḥ pavitramucyate sūryaḥ pavitramucyate indraḥ pavitramucyate*) Agni is called pavitra, Vayu is called pavitra, Soma is called pavitra, Surya is called pavitra, Indra is called pavitra. "अग्निः पवित्रं स मा पुनातु वायुः सोमः सूर्य इंद्रः पवित्रं ते मा पुनंतु (*agniḥ pavitraṃ sa mā punātu vāyuḥ somaḥ sūrya indraḥ pavitraṃ te mā punantu*)" "Agni is the purifier; may he purify me; Vayu, Soma, Surya, Indra are purifiers; may they purify me": इत्यपि निगमो भवति (*ityapi nigamo bhavati*) thus there is also a Vedic passage. (4) It is the custom to call any thing or deity that purifies by the word pavitra. In this sense the deities Agni, Vayu, Soma, Surya and Indra are also denoted by the word pavitra. In this matter there is also the Vedic sentence: अग्निः पवित्रं स मा पुनातु (*agniḥ pavitraṃ sa mā punātu*) may Agni, the purifier, purify me; सोमः सूर्यः इंद्रः पवित्रं ते मा पुनंतु (*somaḥ sūryaḥ indraḥ pavitraṃ te mā punantu*) may Soma, Surya, Indra, the purifiers, purify me. तोदः (*todaḥ*) Toda (35) तोदस्त्रुद्यतेः (*todastrudyateḥ*) Toda is from the root trud (tud). The word तोदः (*todaḥ*) is formed from the root तुद्यती (*tudyatī*), meaning to cause pain. तोदः (*todaḥ*) means pain; it is also the name of a hole (burrow) in the earth. Thus the sixth section (khanda). Here the sixth section is concluded. The seventh section (khanda). The seventh section. पुरु त्वा दाश्वान्वोचेरिरग्ने तव स्विदा (*puru tvā dāśvānvoceriragne tava svidā*) O Agni, the giver has spoken to you much, of your own; तोदस्येव शरण आ महस्य (*todasyeva śaraṇa ā mahasya*) like the refuge of a toda, to a great one. बहुदाश्वांस्त्वमेवाभिह्वयामि (*bahudāśvāṃstvamevābhihvayāmi*) I call upon you alone, the one with many givers. अरिरमित्र ऋच्छतेरीश्वरोऽप्यरिरेतस्मादेव (*ariramitra ṛcchaterīśvaro 'pyariretasmādeva*) Ari means enemy, from the root rcch (to go); the lord also is ari, from this very root. यदन्यदेवत्या आग्नावाहुतयो हूयंत इत्येतद् दृष्ट्वैवमवक्षत् (*yadanyadevatyā āgnāvāhutayo hūyanta ityetad dṛṣṭvaivamavakṣat*) Since offerings meant for other deities are offered in Agni, seeing this he spoke thus. तोदस्येव शरण आ महस्य (*todasyeva śaraṇa ā mahasya*) Like the refuge of a toda, to a great one. तुदस्येव शरणोऽधि महतः (*tudasyeva śaraṇo 'dhi mahataḥ*) Like the refuge of a tuda, over a great one. स्वइज्ञाः सु अज्ञानः (*svaijñāḥ su ajñānaḥ*) Svijnah means su ajnanah (well anointing). आजुह्वानो घृतपृष्ठः स्वइज्ञा इत्यपि निगमो भवति (*ājuhvāno ghṛtapṛṣṭhaḥ svaijñā ityapi nigamo bhavati*) "Calling, ghee-backed, the svijnas": thus there is also a Vedic passage. शिपिविष्टो विष्णुरिति विष्णोर्द्वे नामानी भवतः कुत्सितार्थीयं पूर्वं भवतीत्यौपमन्यवः (*śipiviṣṭo viṣṇuriti viṣṇordve nāmānī bhavataḥ kutsitārthīyaṃ pūrvaṃ bhavatītyaupamanyavaḥ*) Shipivishta and Vishnu are two names of Vishnu; the former has a derogatory sense, says Aupamanyava. (5) (7) "पुरु त्वा दाश्वान्वोचेरिरग्ने तव स्विदा (*puru tvā dāśvānvoceriragne tava svidā*) O Agni, the giver has spoken to you much, of your own; तोदस्येव शरण आ महस्य (*todasyeva śaraṇa ā mahasya*) like the refuge of a toda, to a great one." बहुदाश्वांस्त्वमेवाभिह्वयामि (*bahudāśvāṃstvamevābhihvayāmi*) I call upon you alone, the one with many givers. अरिरमित्र ऋच्छतेः (*ariramitra ṛcchateḥ*) Ari means enemy, from the root rcch. ईश्वरोऽप्यरिरेतस्मादेव (*īśvaro 'pyariretasmādeva*) The lord also is ari, from this very root. यदन्यदेवत्या आग्नावाहुतयो हूयंत इत्येतद् दृष्ट्वैवमवक्ष्यत् (*yadanyadevatyā āgnāvāhutayo hūyanta ityetad dṛṣṭvaivamavakṣyat*) Since offerings meant for other deities are offered in Agni, seeing this he would speak thus. "तोदस्येव शरण आ महस्य (*todasyeva śaraṇa ā mahasya*)" "Like the refuge of a toda, to a great one." तुदस्येव शरणोऽधि महतः (*tudasyeva śaraṇo 'dhi mahataḥ*) Like the refuge of a tuda, over a great one. (0) **NOTE** The Rik of the example: पुरु त्वा दाश्वान्वोचेरिरग्ने तव स्विदा (*puru tvā dāśvānvoceriragne tava svidā*) O Agni, the giver has spoken to you much, of your own; तोदस्येव शरण आ महस्य (*todasyeva śaraṇa ā mahasya*) like the refuge of a toda, to a great one. Its meaning: O Agni, just as one who has been a servant in the house of a master of high station since his birth begs humbly before him, so I too, your servant, standing facing you and offering you oblations, beg you to give sons and other wealth.
+
+**Progress note:** Done through PDF page 675
