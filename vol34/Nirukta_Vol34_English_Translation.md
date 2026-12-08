@@ -13368,4 +13368,158 @@ Agni has three places. The action of Agni extends over the three places, the atm
 <!-- P3404356 -->
 Since in the sacrifices, that is, among the duties that must be performed, no rite takes place before the leading forth of Agni, the second explanation यज्ञेषु अग्रं प्रणीयते (*yajñeṣu agraṃ praṇīyate*) is appropriate (he is prepared before everything else in the sacrifices; अग्रं (*agraṃ*), first; प्रणयनात् (*praṇayanāt*), from being prepared and carried forward; अग्निः (*agniḥ*), the one denoted by the word Agni).
 
-**Progress note:** Done through PDF page 857
+<!-- done W0176 (PDF pp. 857-862) -->
+<!-- P3404357 -->
+The explanation of the word Agni as अंगं नयतीत्यग्निः (*aṅgaṃ nayatītyagniḥ*) is अंगं नयति संगमयमानः (*aṅgaṃ nayati saṅgamayamānaḥ*), leading the limb, bringing it together: this god is chief in all rites, whether worldly or enjoined by the Veda, and makes everything other than himself (everything more distant than himself) subordinate to himself; or, when he takes hold of grass or wood, he keeps it in subjection to himself. Therefore he is called Agni.
+
+<!-- P3404358 -->
+Yaska has explained the derivation of the word Agni in three ways: अग्रं नयतीत्यग्निः (*agraṃ nayatītyagniḥ*), अग्रं नीयत इत्यग्निः (*agraṃ nīyata ityagniḥ*), अंगं नयतीत्यग्निः (*aṅgaṃ nayatītyagniḥ*). The teacher Sthaulashthivi has described the nature of Agni thus: he makes every substance that he reaches deformed (burns it and makes it black). The teacher Shakapuni has explained the derivation of the word Agni: त्रिभ्य आख्यातेभ्यो जायते (*tribhya ākhyātebhyo jāyate*) he is born from three verbs; इतादक्ताद्दग्धाद्वा नीतात् (*itādaktāddagdhādvā nītāt*) from gone, anointed or burnt, or led; स खल्वेतेरकारमूदत्ते गकारमनक्तेर्वा दहतेर्वा नीः परः (*sa khalveterakāramūdatte gakāramanaktervā dahatervā nīḥ paraḥ*) he takes the letter a from the root i, the letter g from the root anj or from the root dah, and ni comes after.
+
+<!-- P3404359 -->
+(Ni. 7-14)
+
+<!-- P3404360 -->
+Durgacharya says एति च नयति च हवींषि दहति च (*eti ca nayati ca havīṃṣi dahati ca*), he comes, and carries the oblations, and burns; or the sense of the verbs एति (*eti*) and वन्यक्ति (*vanyakti*) is what he carries out. Eti: he comes. नयति (*nayati*): he carries the oblations. दहति (*dahati*): he burns. व्यनक्ति (*vyanakti*): he brings about a change of form. Thus he has described the nature of Agni through his action. Sayana has explained the word Agni as the leader of the army of the gods, or the one who is chief in the sacrifices, describing only two kinds of meaning.
+
+<!-- P3404361 -->
+होतारं (*hotāraṃ*) अस्मद्यागं प्रति देवानामाह्वातारं यद्वा होमनिष्पादकं होतारं (*asmadyāgaṃ prati devānāmāhvātāraṃ yadvā homaniṣpādakaṃ hotāraṃ*) He is the Hota who calls and brings the gods to our sacrifices, or who performs the offering (and recites the mantra). Thus two kinds of meaning are explained. The derivation of the word hotr is from the root हु दानादानयोः (*hu dānādānayoḥ*). The Vedic text अग्निमद्य होतारमवृणीत (*agnimadya hotāramavṛṇīta*) (Taittiriya Brahmana 3-65-1) teaches that Agni is to be chosen as the Hota in the sacrifice. The Vedic text अग्निमग्र आवह (*agnimagra āvaha*) (Taittiriya Brahmana 3-5-3-2) teaches that in order to invoke the gods, Agni is to be invoked first. By this both meanings are established. Therefore here also, in अग्निं होतारं मन्ये (*agniṃ hotāraṃ manye*), I regard Agni as the Hota, the word Hota is used as a qualifier of the word Agni. In the same way the other words in the accusative in this verse are qualifiers of the word Agni: this is one meaning. Or: यद्वा यागनिष्पत्तेरेवापेक्षितत्वात् एतदेवविधेयविशेषणं इतराणि तु वक्ष्यमाणविशेषणानि स्तुतिपराणि (*yadvā yāganiṣpatterevāpekṣitatvāt etadevavidheyaviśeṣaṇaṃ itarāṇi tu vakṣyamāṇaviśeṣaṇāni stutiparāṇi*) since the sacrifice must necessarily be performed, the word होतारं (*hotāraṃ*) is the qualifier that states the injunction, while the other qualifying words are in praise of Agni: this is the second explanation. By this it is understood that Agni himself is what the word Hota denotes. In this Nirukta Yaska,
+
+<!-- P3404362 -->
+अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजं (*agnimīḷe purohitaṃ yajñasya devamṛtvijaṃ*) होतारं रत्नधातमम् (*hotāraṃ ratnadhātamam*) I praise Agni, the household priest, the god who is the priest of the sacrifice, the Hota, the best bestower of treasures.
+
+<!-- P3404363 -->
+(Rigveda Samhita 1-1-1)
+
+<!-- P3404364 -->
+having quoted this verse, explains होतारं ह्वातारं जुहोतेर्होता इत्यौर्णवाभः (*hotāraṃ hvātāraṃ juhoterhotā ityaurṇavābhaḥ*) (Ni. 7-15): hotr is the caller, from the root hu; hota is so, says Aurnavabha. He has explained the view of Aurnavabha that the word होता (*hotā*), formed from the root hu, means one who invites the gods to the sacrifice and brings them.
+
+<!-- P3404365 -->
+दास्वन्तं (*dāsvantaṃ*) अतिशयेन दानवंतं (*atiśayena dānavantaṃ*) The meaning is: Agni is the one who gives wealth and the like abundantly to the sacrificers who perform the sacrifice.
+
+<!-- P3404366 -->
+वसुं (*vasuṃ*) सर्वेषां निवासहेतुं (*sarveṣāṃ nivāsahetuṃ*) The meaning is that Agni is the cause of all dwelling in comfort. The word vasu is read among the names of rays (Ni. 1-5) and among the names of wealth (Ni. 3-9). Moreover,
+
+<!-- P3404367 -->
+सुगुरसत्सुहिरण्यः स्वश्वो बृहदस्मै वय इंद्रो दधाति (*sugurasatsuhiraṇyaḥ svaśvo bṛhadasmai vaya indro dadhāti*) यस्त्वायंतं वसुना प्रातरित्वो मुक्षीजयेव पदिमुत्सिनाति (*yastvāyantaṃ vasunā prātaritvo mukṣījayeva padimutsināti*) He who has good cattle, good gold, good horses: Indra grants him great vigour; he who, coming early, as you come with wealth, binds like one freed the foot.
+
+<!-- P3404368 -->
+(Rigveda Samhita 1-125-2)
+
+<!-- P3404369 -->
+In this verse the meaning वसुना (*vasunā*) is explained as अन्नेन (*annena*), with food, so that the meaning food is also understood.
+
+<!-- P3404370 -->
+ज्मया अत्र वसवो रंत देवा उरावंतरिक्षे मर्जयंत शुभ्राः (*jmayā atra vasavo ranta devā urāvantarikṣe marjayanta śubhrāḥ*) अर्वाक्पथ उरुज्रयः कृणुध्वं श्रोता दूतस्य जग्मुषो नो अस्य (*arvākpatha urujrayaḥ kṛṇudhvaṃ śrotā dūtasya jagmuṣo no asya*) Here on earth the Vasus, the gods, rejoice; in the wide atmosphere the bright ones purify themselves; make your paths toward us, wide-moving ones; hear the messenger who has come to us.
+
+<!-- P3404371 -->
+(Rigveda Samhita 7-39-3)
+
+<!-- P3404372 -->
+Here the word वसवः (*vasavaḥ*) is explained as gods. But Sayana has explained the word वसु (*vasu*) as the cause of dwelling.
+
+<!-- P3404373 -->
+सहसः सूनुं (*sahasaḥ sūnuṃ*) बलस्य पुत्रं (*balasya putraṃ*) The son of strength. When the sacrifice is performed, they produce Agni by churning in the fire-sticks with force, with strength. Therefore, since Agni is born from strength, the word son of strength is used here in a figurative sense.
+
+<!-- P3404374 -->
+The word सहः (*sahaḥ*) is read among the hundred and one names of water (Ni. 1-14) and among the twenty-eight names of strength (Ni. 2-9).
+
+<!-- P3404375 -->
+एता विश्वा सवना तूतुमा कृषे स्वयं सूनो सहसो यानि दधिषे (*etā viśvā savanā tūtumā kṛṣe svayaṃ sūno sahaso yāni dadhiṣe*) वराय ते पात्रं धर्मणे तना यज्ञो मंत्रो ब्रह्मोद्यतं वचः (*varāya te pātraṃ dharmaṇe tanā yajño mantro brahmodyataṃ vacaḥ*) All these pressings you quickly make, O son of strength, which you yourself hold; for the best one, for your support, the vessel, the sacrifice, the mantra and the raised prayer.
+
+<!-- P3404376 -->
+(Rigveda Samhita 10-30-6)
+
+<!-- P3404377 -->
+Durgacharya has described that, in the opinion of some, in this verse Agni is addressed as सहसः सूनो (*sahasaḥ sūno*), O son of strength.
+
+<!-- P3404378 -->
+जातवेदसं (*jātavedasaṃ*) जातानां वेदितारं जातप्रज्ञं जातबलं वा (*jātānāṃ veditāraṃ jātaprajñaṃ jātabalaṃ vā*) Sayana has explained three kinds of meaning of the word jatavedas, which shows the nature of Agni: one who knows all that is born; one who has the power of intelligence to know everything natural; one who possesses abundant strength. Yaska in the Nirukta,
+
+<!-- P3404379 -->
+जातानि वेद (*jātāni veda*) जातानि वैनं विदुः (*jātāni vainaṃ viduḥ*) जाते जाते विद्यत इति वा (*jāte jāte vidyata iti vā*) जातवित्तो वा जातधनः (*jātavitto vā jātadhanaḥ*) जातविद्यो वा जातप्रज्ञानः (*jātavidyo vā jātaprajñānaḥ*) He knows what is born; or the born know him; or he is found in everything born; or he is one whose wealth is acquired, one whose possessions are born; or one whose knowledge is born, whose wisdom is born.
+
+<!-- P3404380 -->
+(Ni. 7-20)
+
+<!-- P3404381 -->
+has said so. In this world nothing that is born is unknown to him. Therefore Agni is all-knowing. All born creatures know Agni. Therefore he is worthy of being known by all.
+
+<!-- P3404382 -->
+यत्तज्ज्ञाः पशूनविंदतेति तज्जातवेदसो जातवेदस्त्वमिति ब्राह्मणं तस्मात् सर्वानृतून् पशवोऽग्निमभि सर्पंतीति च (*yattajjñāḥ paśūnavindateti tajjātavedaso jātavedastvamiti brāhmaṇaṃ tasmāt sarvānṛtūn paśavo 'gnimabhi sarpantīti ca*) Since he found the animals thence, hence the name Jatavedas; and the Brahmana says, you are Jatavedas; and therefore in all seasons the animals go toward Agni.
+
+<!-- P3404383 -->
+This Vedic sentence states clearly the meaning that Agni pervades everything that is born.
+
+<!-- P3404384 -->
+Agni possesses wealth. And Agni is by nature endowed with wisdom. Having thus explained the form and nature of Agni,
+
+<!-- P3404385 -->
+जातवेदसे सुनवाम सोममरातीयतो नि दहाति वेदः (*jātavedase sunavāma somamarātīyato ni dahāti vedaḥ*) स नः पर्षदति दुर्गाणि विश्वा नावेव सिंधुं दुरितात्यग्निः (*sa naḥ parṣadati durgāṇi viśvā nāveva sindhuṃ duritātyagniḥ*) (Rigveda Samhita 1-99-1) For Jatavedas let us press the Soma; may he burn down the wealth of the one who is hostile; may he carry us across all difficulties, as a ship across a river, may Agni carry us beyond evil.
+
+<!-- P3404386 -->
+And: प्र नूनं जातवेदसमश्वं हिनोत वाजिनं (*pra nūnaṃ jātavedasamaśvaṃ hinota vājinaṃ*) इदं नो बर्हिरासदे (*idaṃ no barhirāsade*) (Rigveda Samhita 10-188-1) Now send forth Jatavedas, the swift horse, to sit on this our sacred grass.
+
+<!-- P3404387 -->
+By these verses he has also shown that Agni called Jatavedas is praised. And:
+
+<!-- P3404388 -->
+तदेतदेकमेव जातवेदस्यं गायत्रं तृचं दशततीषु विद्यते (*tadetadekameva jātavedasyaṃ gāyatraṃ tṛcaṃ daśatatīṣu vidyate*) यत्तु किंचिदाग्नेयं तज्जातवेदसानां स्थाने युज्यते (*yattu kiñcidāgneyaṃ tajjātavedasānāṃ sthāne yujyate*) (Ni. 7-20) That one triplet in the gayatri metre belonging to Jatavedas is found in the decades; whatever else is addressed to Agni is used in the place of the Jatavedas verses.
+
+<!-- P3404389 -->
+The gayatri verse concerning Jatavedas beginning with प्रनूनं (*pranūnaṃ*) is only one. Other gayatri verses that denote Agni Jatavedas have no application in the rite. Therefore Agni himself is designated by the word जातवेदाः (*jātavedāḥ*).
+
+<!-- P3404390 -->
+स न मन्येतायमेवाग्निरित्यस्येते उत्तरे ज्योतिषी जातवेदसी उच्येते तशोनु मध्यमः (*sa na manyetāyamevāgnirityasyete uttare jyotiṣī jātavedasī ucyete taśonu madhyamaḥ*) **NOTE** One should not think: this alone is Agni; the two higher lights of this one are called Jatavedas, and the middle one then. अभि प्रवंतु समनेव योषा इति तत् पुरस्ताद्व्याख्यातं (*abhi pravantu samaneva yoṣā iti tat purastādvyākhyātaṃ*) The verse beginning abhi pravantu samaneva yosha has been explained before. अथासावादित्यं उदुत्यं जातवेदसमिति तदुपरिष्टाद्व्याख्यास्यामः (*athāsāvādityaṃ udutyaṃ jātavedasamiti tadupariṣṭādvyākhyāsyāmaḥ*) Now that one, the sun, in the verse ud u tyam jatavedasam, we shall explain later.
+
+<!-- P3404391 -->
+Although the nature of Agni is described also by the mantra अभि प्रवंत समनेव योषा (*abhi pravanta samaneva yoṣā*), when the meaning of the word jatavedas is examined, the word Agni (the word said in the mantra abhi pravanta) serves as a qualifier of the meaning of the word jatavedas. The meaning is that by the mantra उदत्यं जातवेदसं (*udatyaṃ jātavedasaṃ*) the sun also is denoted by the word jatavedas. Durgacharya, 54 **NOTE** जातवेदसं सूर्यमुद्वहंतीति तु विशेषणविशेष्यसामानाधिकरण्यैकवाक्य प्रसिद्ध्या स्वनिगमसिद्धमस्मिन् मंत्रे जातवेदाः सूर्य इति (*jātavedasaṃ sūryamudvahantīti tu viśeṣaṇaviśeṣyasāmānādhikaraṇyaikavākya prasiddhyā svanigamasiddhamasmin mantre jātavedāḥ sūrya iti*) They carry Jatavedas the sun upward: by the single sentence in which qualifier and qualified stand in apposition, established from its own Vedic text, in this mantra Jatavedas is the sun.
+
+<!-- P3404392 -->
+In the mantra उदुत्यं जातवेदसं (*udutyaṃ jātavedasaṃ*), in order to teach the identity of the sun with Agni called Jatavedas, he accepts a single sentence in the relation of qualifier and qualified, and, examining the meaning, has explained that the sun also is Jatavedas. And:
+
+<!-- P3404393 -->
+यस्तु सूक्तं भजते यस्मै हविर्निरूप्यते अयमेव सोऽग्निर्जातवेदा निपातमेवैते उत्तरे ज्योतिषी वितेन नामधेयेन भजेते (*yastu sūktaṃ bhajate yasmai havirnirūpyate ayameva so 'gnirjātavedā nipātamevaite uttare jyotiṣī vitena nāmadheyena bhajete*) (Ni. 7-20) He who shares the hymn, for whom the oblation is designated, this is that Agni Jatavedas; these two higher lights share the name only by transference.
+
+<!-- P3404394 -->
+He has explained that Agni, denoted by the word jatavedas in the form of the terrestrial Agni, is invoked in the sacrifices by the respective hymn-mantras and receives the oblations. Although lightning Agni, Vaishvanara Agni and the sun are varieties of Agni and are also denoted by the word jatavedas, the word jatavedas by usage denotes the terrestrial Agni.
+
+<!-- P3404395 -->
+विप्रं न जातवेदसं (*vipraṃ na jātavedasaṃ*) जातविद्यं मेधाविनं ब्राह्मणमिव (*jātavidyaṃ medhāvinaṃ brāhmaṇamiva*) Like a Brahmana of born knowledge, wise. Yaska,
+
+<!-- P3404396 -->
+नेति प्रतिषेधार्थीयो भाषायां (*neti pratiṣedhārthīyo bhāṣāyāṃ*) उभयमन्वध्यायं (*ubhayamanvadhyāyaṃ*) (Ni. 1-4) the word na is well known in the sense of negation in the spoken language; in the Veda it is used in both senses, negation and comparison (likeness), as he has explained. Therefore, since in विप्रं न (*vipraṃ na*) the word na is used in the sense of comparison, Sayana gives the meaning ब्राह्मणमिव (*brāhmaṇamiva*), like a Brahmana.
+
+<!-- P3404397 -->
+The meaning is that the seer of the mantra says: as one honours and worships a learned Brahmana with respect, so I praise Agni also with respect and reverence.
+
+<!-- P3404398 -->
+ऊर्ध्वया देवाच्या कृपा (*ūrdhvayā devācyā kṛpā*) उत्पन्नया उत्कृष्टया देवान् पूजयंत्या देवान् प्रत्यक्तया वा कृपया सामर्थ्यलक्षणया (*utpannayā utkṛṣṭayā devān pūjayantyā devān pratyaktayā vā kṛpayā sāmarthyalakṣaṇayā*) By the grace that is upward, born, excellent, worshipping the gods, or directed to the gods, characterised by power. The word urdhva is customarily taken to mean high. Used here as a qualifier of the word krpa, it means excellent or exceeding. The grace that Agni has toward the gods consists in bringing to each of the gods the oblations offered in the sacrifice and in honouring the gods.
+
+<!-- P3404399 -->
+Yaska has explained in the Nirukta देवो देवाच्या कृपा (*devo devācyā kṛpā*) (Ni. 6-8), देवो देवान् प्रत्यक्तया कृपा कृप् कृपतेर्वा कल्पतेर्वा (*devo devān pratyaktayā kṛpā kṛp kṛpatervā kalpatervā*). Durgacharya, quoting this very verse अग्निं होतारं मन्ये (*agniṃ hotāraṃ manye*) (Rigveda Samhita 2-1-12-1), has explained that since the word krpa is formed either from the root कृपू सामर्थ्ये (*kṛpū sāmarthye*) or from the root klp, Agni by his power is directed toward the gods.
+
+<!-- P3404400 -->
+शोचिषा वष्टि (*śociṣā vaṣṭi*) ज्वालया कामयते स्वीकरोतीत्यर्थः (*jvālayā kāmayate svīkarotītyarthaḥ*) He desires with the flame, that is, he receives. It is described that Agni, following the spread of the ghee that is increasingly offered around him, shining himself, receives the blazing ghee with his flames. The words शोचति (*śocati*) and शोचिः (*śociḥ*) are read among the verbs of burning and the names of what burns (Ni. 2-24). The meaning is flames.
+
+<!-- P3404401 -->
+Thus the eighth section.
+
+<!-- P3404402 -->
+Here the eighth section is completed.
+
+<!-- P3404403 -->
+Divider.
+
+<!-- P3404404 -->
+The ninth section.
+
+<!-- P3404405 -->
+The ninth section.
+
+<!-- P3404406 -->
+अश्रवं हि भूरिदावत्तरा वां विजामातुरुत वा घा स्यालात् (*aśravaṃ hi bhūridāvattarā vāṃ vijāmāturuta vā ghā syālāt*) अथा सोमस्य प्रयती युवभ्यामिन्द्राग्नी स्तोमं जनयामि नव्यं (*athā somasya prayatī yuvabhyāmindrāgnī stomaṃ janayāmi navyaṃ*) I have heard that you two are more bountiful than a vijamatr, or even than a wife's brother; then, with the offering of Soma, O Indra and Agni, I produce for you a new hymn. अश्रौषं हि बहुदातृतरा वां (*aśrauṣaṃ hi bahudātṛtarā vāṃ*) I have heard that you two are more generous givers. विजामातुरसुसमाप्ताज्जामातुर्विजामातेति (*vijāmāturasusamāptājjāmāturvijāmāteti*) Vijamatr means a jamatr who is not fully finished; शश्वद्दाक्षिणाजाः क्रीतापतिमाचक्षतेऽसुसमाप्त इव वरोऽभिप्रेतो (*śaśvaddākṣiṇājāḥ krītāpatimācakṣate 'susamāpta iva varo 'bhipreto*) **NOTE** those born in the south always call him a bought husband; the bridegroom is regarded as if not fully finished; जामाता जा अपत्यं तन्निर्मातोत वा घा स्यालादपि च स्यालात् स्याल आसन्नः संयोगेनेति नैदानाः (*jāmātā jā apatyaṃ tannirmātota vā ghā syālādapi ca syālāt syāla āsannaḥ saṃyogeneti naidānāḥ*) the jamatr is the maker of ja, offspring; and even than the wife's brother; the syala is one who is near by connection, say the etymologists; स्याल्लाजानावपतीति वा (*syāllājānāvapatīti vā*) or the syala is one who scatters parched grain; लाजा लाजतेः (*lājā lājateḥ*) laja, parched grain, is from the root laj; स्यं शूर्पं स्यतेः (*syaṃ śūrpaṃ syateḥ*) sya, the winnowing basket, is from the root sya; शूर्पमशनपवनं शॄणातेर्वाथ सोमस्य प्रदानेन युवाभ्यामिन्द्राग्नी स्तोमं जनयामि नव्यं नवतरमोमास इत्युपरिष्टाद्व्याख्यास्यामः (*śūrpamaśanapavanaṃ śṝṇātervātha somasya pradānena yuvābhyāmindrāgnī stomaṃ janayāmi navyaṃ navataramomāsa ityupariṣṭādvyākhyāsyāmaḥ*) the surpa, the winnowing basket, is that which cleans the food, from the root shr; then, with the giving of Soma, for you two, O Indra and Agni, I produce a new hymn, a newer one; omasah we shall explain later. (9)
+
+<!-- P3404407 -->
+Divider.
+
+**Progress note:** Done through PDF page 862
