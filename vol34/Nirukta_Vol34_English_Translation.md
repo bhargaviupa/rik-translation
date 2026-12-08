@@ -7185,4 +7185,113 @@ Because the word bahu exerts influence, these are called bahu. Likewise uru mean
 <!-- P3402323 -->
 इत्येकादश ह्रस्वनामानि (*ityekādaśa hrasvanāmāni*) Thus eleven names for small (2).
 
-**Progress note:** Done through PDF page 433
+<!-- done W0092 (PDF pp. 433-438) -->
+<!-- P3402324 -->
+(1) ऋहन् (*ṛhan*) Rihan. He states the eleven names for small (little). For these two roots, the root ruh in the sense of seed, birth and appearing (Bhvadi, parasmaipada) and the other, by the sutra संश्चत्र्यंप्वेहत् (*saṃścatryampvehat*) (Unadi 2-29) **NOTE** the letter r takes samprasarana (ri). The shatri-like form is irregularly established. The meaning is that small things such as trees are climbed, and are left by those who desire the tall. Example: “बृहन्तं चिद्वृहतॆ, रंधयानि (*bṛhantaṃ cidvṛhatè, randhayāni*)” (Rigveda Samhita 7-7-21-3).
+
+<!-- P3402325 -->
+(2) ह्रस्वः (*hrasvaḥ*) Hrasva. The root hras is stated in the sense of sound. Because roots have many meanings, here, in the sense of less, it is irregularly formed by the sutra beginning सर्व निष्पृष्ट ह्रस्व (*sarva niṣpṛṣṭa hrasva*). Example: “नमो ह्रस्वाय च वामनाय च (*namo hrasvāya ca vāmanāya ca*)” (Yajurveda Vajasaneyi Samhita 16-30).
+
+<!-- P3402326 -->
+(3) निष्टृष्ट (*niṣṭṛṣṭa*) Nishtrishta. The root ghrish means rubbing. Here the sense is less. By the sutra इगुपधज्ञाप्रीकिरः कः (*igupadhajñāprīkiraḥ kaḥ*) the suffix ka when the prefix ni precedes. Because it is Vedic, and the root's u is not a marker, there is yan. An example is to be sought.
+
+<!-- P3402327 -->
+(4) मायुकः (*māyukaḥ*) Mayuka. The root mi, in the sense of throwing, has a marker du. By the sutra कृवापा (*kṛvāpā*) (Unadi 1-1) the suffix un. Because it has an n marker, vriddhi of the vowel i, replacement by ay. When it becomes मायु (*māyu*) mayu, the suffix ka is added in its own sense. Being small without effort, it is thrown away. A nigama is to be sought.
+
+<!-- P3402328 -->
+(5) प्रतिष्ठा (*pratiṣṭhā*) Pratishtha. The prefix prati. To the root stha, which gives the sense of less, the suffix ka in the sense of the abstract; here by the rule of manifoldness it has come in the sense of the agent. The meaning is that which is less. A nigama is to be sought for this too.
+
+<!-- P3402329 -->
+(6) कृथु (*kṛthu*) Krithu. The root krit means to cut. The suffix ku prescribed by the sutra प्याभिविव्यधिगृधिदृषिभ्यः (*pyābhivivyadhigṛdhidṛṣibhyaḥ*) (Unadi 1-22) comes to it also by the rule of manifoldness, and the letter t is replaced by dh. Because it is small, it is as if cut off: this is the commentary of Skandasvamin. Example: “यो अस्कृधोयुरजरः सर्वान् (*yo askṛdhoyurajaraḥ sarvān*)” (Rigveda Samhita 4-6-13-3).
+
+<!-- P3402330 -->
+(7) वम्रकः (*vamrakaḥ*) Vamraka. The root vam means to vomit; it has a marker tu. Here the sense of less is to be stated. By the sutra तंचिवंचि (*tañcivañci*) (Unadi 3-12) **NOTE** the suffix rak; to the word vamra the suffix ka in its own sense (Panini sutra 5-3-98). Examples: वम्रकः पद्भिरुपसर्पदिंद्रम् (*vamrakaḥ padbhirupasarpadindram*) (Rigveda Samhita 8-5-15-6); स्तवानो वम्रो विजघानमंदिहः (*stavāno vamro vijaghānamandihaḥ*) (Rigveda Samhita 1-4-10-4). The commentary of Skandasvamin says that with the suffix ka in its own sense it is called vamraka, and is read in the middle of the names for small.
+
+<!-- P3402331 -->
+(8) दभ्रम् (*dabhram*) Dabhram. To the root dabh, which has the sense of less, by the sutra स्थायितंचिवंचि (*sthāyitañcivañci*) (Unadi 2-22) the suffix rak; by the sutra नेड्वशिकृति (*neḍvaśikṛti*) (Panini sutra 7-2-8), because it is a krit suffix beginning with a consonant other than va and sha, the augment ida does not come. Example: ‘दभ्रं पश्यद्भ्य उर्विया विचक्ष (*dabhraṃ paśyadbhya urviyā vicakṣa*)’ (Rigveda Samhita 1-8-1-5).
+
+<!-- P3402332 -->
+(9) अभ्रकः (*abhrakaḥ*) Abhraka. He will explain it later.
+
+<!-- P3402333 -->
+(10) क्षुल्लकः (*kṣullakaḥ*) Kshullaka. क्षुदंलाति इति (*kṣudaṃlāti iti*) it takes (brings) hunger, thus. When the word kshut is the first member, to the root la by the sutra आतोऽ (*āto '*) नुपसर्गे कः (*nupasarge kaḥ*) (Panini sutra 3-2-3) the suffix ka. Because it has a k marker, the a of the root is lost. When it stands as kshut and la, by the sutra तोर्लि (*torli*) the letter t becomes l. To the word क्षुल्ल (*kṣulla*) the suffix ka in its own sense. Because it is small, it causes hunger. Examples: ‘नमो महद्भ्यः क्षुल्लकेभ्यश्च (*namo mahadbhyaḥ kṣullakebhyaśca*)’ ‘क्षुल्लका शिपिविष्टका (*kṣullakā śipiviṣṭakā*)’.
+
+<!-- P3402334 -->
+(11) अल्पः (*alpaḥ*) Alpa. To the root alam, which has the senses of ornament, sufficiency and warding off, by a sutra the suffix pa. Example: ‘अल्पा एनं पशवो मूञ्जस्त उपतिष्ठेरन् (*alpā enaṃ paśavo mūñjasta upatiṣṭheran*)’.
+
+<!-- P3402335 -->
+Thus there are eleven names for small (2).
+
+<!-- P3402336 -->
+ह्रस्वो ह्रसतेः (*hrasvo hrasateḥ*) Hrasva is from the root hras (4).
+
+<!-- P3402337 -->
+The word ह्रस्व (*hrasva*) hrasva is derived from the root ह्रसति (*hrasati*) hrasati, meaning to become smaller, to become little.
+
+<!-- P3402338 -->
+महन्नामान्युत्तराणि पंचविंशतिः (*mahannāmānyuttarāṇi pañcaviṃśatiḥ*) The following twenty-five are names for great (3).
+
+<!-- P3402339 -->
+(1) महत् (*mahat*) (2) ब्रध्नः (*bradhnaḥ*) (3) ऋष्वः (*ṛṣvaḥ*) (4) बृहत् (*bṛhat*) (5) उक्षितः (*ukṣitaḥ*) (6) तवसः (*tavasaḥ*) (7) तविषः (*taviṣaḥ*) (8) महिषः (*mahiṣaḥ*) (9) अभ्वः (*abhvaḥ*) (10) ऋभुक्षाः (*ṛbhukṣāḥ*) (11) उक्षाः (*ukṣāḥ*) (12) विहायाः (*vihāyāḥ*) (13) यह्वः (*yahvaḥ*) (14) ववक्षिथः (*vavakṣithaḥ*) (15) विवक्षणे (*vivakṣaṇe*) (16) अम्भृणः (*ambhṛṇaḥ*) (17) माहिनः (*māhinaḥ*) (18) गभीरः (*gabhīraḥ*) (19) ककुहः (*kakuhaḥ*) (20) रभसः (*rabhasaḥ*) (21) व्राधन् (*vrādhan*) (22) विरप्शी (*virapśī*) (23) अद्भुतम् (*adbhutam*) (24) बुंहिष्ठः (*buṃhiṣṭhaḥ*) (25) बर्हिषत् (*barhiṣat*) These twenty-five words all denote great, large, abundant.
+
+<!-- P3402340 -->
+इति पंचविंशतिर्महन्नामानि (*iti pañcaviṃśatirmahannāmāni*) Thus twenty-five names for great (3).
+
+<!-- P3402341 -->
+(1) महत् (*mahat*) Mahat. He shows the twenty-five names that give the sense of large. According to Shakapuni, this word is from the roots mana and ha, because it shows the sense that by measure, by standard, it leaves others that are small. In Yaska's view, मंहनीयः महत् (*maṃhanīyaḥ mahat*) (mahat is that which is to be honoured), so the commentary of Skandasvamin says that it is derived from the root mah, in the sense of worship. In both views the form irregularly established by the sutra वर्तमाने पृषत् (*vartamāne pṛṣat*) and mahat (Unadi 2-98) is to be accepted. Example: ‘महत्तदुल्बं स्थविरं तदासीत् (*mahattadulbaṃ sthaviraṃ tadāsīt*)’ (Rigveda Samhita 8-1-10-1)
+
+<!-- P3402342 -->
+(2) ब्रध्नः (*bradhnaḥ*) Bradhna. This has been explained among the names of the horse (1-14-13). It binds (brings under control) all servants and others by giving wages; this is the meaning. “यज्ञन्ति ब्रध्नमरुषं जरन्तम् (*yajñanti bradhnamaruṣaṃ jarantam*)” (Rigveda Samhita 1-1-11-1).
+
+<!-- P3402343 -->
+(3) ऋष्व (*ṛṣva*) Rishva. The root rish means going (Tudadi, parasmaipada). By the sutra सर्वनिघृष्व (*sarvanighṛṣva*) (Unadi 1-151) the suffix van comes and the absence of guna is irregularly established. The great is approached by all; in the sense of going, the meaning is that which has reached the earth. Since the commentary ऋषिर्दर्शनात् (*ṛṣirdarśanāt*) (Nirukta 4-11) also gives the sense of seeing, it is understood that what is great is to be seen by all. Example: ‘यष्टात इंद्र स्थविरस्य बाहू (*yaṣṭāta indra sthavirasya bāhū*)’ (Rigveda Samhita 4-7-30-3).
+
+<!-- P3402344 -->
+(4) बृहत् (*bṛhat*) Brihat. The root brih means growth (Bhvadi, parasmaipada). By the sutra वर्तमाने पृषत् (*vartamāne pṛṣat*) and brihat (Unadi 2-98), it is irregularly formed as ending in the suffix shatri. The great is always increased. When it is present, wealth and the like increase; by it the one who has taken refuge grows; so the meaning is in the sense of growth. Examples: बृहद्वदेम विदथे सुवीराः (*bṛhadvadema vidathe suvīrāḥ*) (Rigveda Samhita 2-3-19-6); उरोऋष्वस्य बृहतः (*uroṛṣvasya bṛhataḥ*) (Rigveda Samhita 1-2-17-4). The word ऋष्व (*ṛṣva*) rishva is also a name for great, yet it becomes great through strength, while बृहतः (*bṛhataḥ*) brihatah becomes a name for great through speed; thus the difference is to be understood.
+
+<!-- P3402345 -->
+(5) उक्षितः (*ukṣitaḥ*) Ukshita. To the root uksh, which means growth, the suffix kta; because of the following ardhadhatuka suffix, the augment ida. A nigama is to be sought for this.
+
+<!-- P3402346 -->
+(6) तवसः (*tavasaḥ*) Tavasa. To the root tav, which means growth, by the sutra अत्यविचमितमिन (*atyavicamitamina*) (Unadi 3-113) the suffix asach. Example: “तस्मा गृणामि तवस मतव्यान् (*tasmā gṛṇāmi tavasa matavyān*)” (Rigveda Samhita 5-6-25-5).
+
+<!-- P3402347 -->
+(7) तविषः (*taviṣaḥ*) Tavisha. To the same root, by the sutra तवेणिद्वा (*taveṇidvā*) (Unadi 1-48) the suffix tishach; the letter t is a marker. Example: “सानु गिरीणां तविषेभिरूर्मिभिः (*sānu girīṇāṃ taviṣebhirūrmibhiḥ*)” (Rigveda Samhita 4-8-30-2).
+
+<!-- P3402348 -->
+(8) महिषः (*mahiṣaḥ*) Mahisha. The root mah means worship. By the sutra अविमह्योष्टिषच् (*avimahyoṣṭiṣac*) (Unadi 1-45) the suffix nishach. Its meaning is to be understood as for the word mahat. Or, if kvip comes to the root mah, it becomes mah. In the locative singular the form is mahi. When this is the first member, to the root sad by the sutra अन्येष्वपि दृश्यते (*anyeṣvapi dṛśyate*) the suffix da. Because it has a d marker, the ti of the root is lost. By the sutra तत्पुरुषे कृति बहुलम् (*tatpuruṣe kṛti bahulam*) (Panini sutra 6-3-14) the aluk comes when a word ending in a krit suffix follows (the locative is not lost). Because it is read in the sushamadi group, there is sha. Mahi means in a great place, and sidan means sitting; so the meaning is that which is in a great place. Example: “महिषासो मायिनश्चित्रभानवः (*mahiṣāso māyinaścitrabhānavaḥ*)” (Rigveda Samhita 1-5-7-2).
+
+<!-- P3402349 -->
+(9) अभ्वः (*abhvaḥ*) Abhva. This has been explained among the names of water (1-12-9). It is that which exists all around, since it is famous; the meaning is that which is round about. Or, when the negative particle precedes, to the root bhu, which has the senses of being and obtaining, by the sutra नञि भुवो डित् (*nañi bhuvo ḍit*) the suffix kvan. Because it has a k marker, there is no guna. The meaning is that when it is present no harm comes, and it is not obtained. Example: “न ये वातस्य प्रमिनन्त्यभ्वम् आ यो नौ अभ्वॆ ईशते (*na ye vātasya praminantyabhvam ā yo nau abhvè īśate*)” (Rigveda Samhita 1-3-19-3).
+
+<!-- P3402350 -->
+(10) ऋभुक्षाः (*ṛbhukṣāḥ*) Ribhukshah. The root ri means going (Bhvadi, parasmaipada). By the sutra अर्तेर्भुक्षिनक् (*arterbhukṣinak*) the suffix bhukshinak. Because it has a k marker, guna does not come. It becomes the word ribhukshin, ending in n. In the nominative singular, by the sutra पथिमथ्यृभुक्षामात् (*pathimathyṛbhukṣāmāt*) (Panini sutra 7-1-85) there is replacement by a. By the sutra इतोऽत्सर्वनाम- स्थाने (*ito 'tsarvanāma- sthāne*) (Panini sutra 7-1-86) the vowel i becomes a. The letter s becomes ru, and visarga. Uru, abundantly, bhati, shines; ritena, by truth, by sacrifice, he who shines is ribha; the meaning is wise, or the great place. Or, when the word uru is the first member, to the root bha or the root bhu, by the sutra मृगय्वादयश्च (*mṛgayvādayaśca*) the suffix ku. Before it, the vowel u, the loss of ti, samprasarana and the like are irregularly established. To the root kshi, meaning lordship, the suffix ini prescribed by the sutra वृतेश्छंदसि (*vṛteśchandasi*) (Unadi 4-136) comes by the rule of manifoldness, and the loss of ti is irregularly established. “ऋभूणां क्षयति (*ṛbhūṇāṃ kṣayati*) he rules over the ribhus, ईष्टे (*īṣṭe*) he is lord, ऋभौ महति स्थाने निवसति वा (*ṛbhau mahati sthāne nivasati vā*) or he dwells in the great place of the ribhus.” Example: ‘त्वमृभुक्षानर्यस्त्वं षाट् (*tvamṛbhukṣānaryastvaṃ ṣāṭ*)’ (Rigveda Samhita 1-5-4-3).
+
+<!-- P3402351 -->
+(11) उक्षा (*ukṣā*) Uksha. To the root uksh, which means growth, by the sutra श्वन्नुन् क्षपूषन् (*śvannun kṣapūṣan*) (Unadi 1-155) the suffix kan comes and the word is irregularly formed. The meaning is that which has grown greatly. An example is to be sought.
+
+<!-- P3402352 -->
+(12) विहायः (*vihāyaḥ*) Vihaya. The root ohak means leaving. By the sutra वहिहाधाञिभ्यश्छंदसि (*vahihādhāñibhyaśchandasi*) (Unadi 3-215), when the prefix vi precedes, the augment yuk comes and the word is irregularly formed. The meaning is that which leaves the small: ‘कृष्णा चुदस्थादयोर्ा (*kṛṣṇā cudasthādayorā*) 3 **NOTE** विहायाः (*vihāyāḥ*)’ (Rigveda Samhita 2-1-4-1).
+
+<!-- P3402353 -->
+(13) यह्वः (*yahvaḥ*) Yahva. The root yaj means worship. By the sutra शीवयह्वजिह्वाग्रीवा (*śīvayahvajihvāgrīvā*) (Unadi 1-157) it is irregularly formed as ending in the suffix van. The letter j also becomes h. It performs worship of the gods and the like. Or the root yas, meaning effort (Divadi, parasmaipada), takes the suffix kvan by the sutra यसोश्च (*yasośca*), according to the Bhoja sutra: one who strives in sacrifice and the like. In the commentary यह्व इति महतो नामधेयम् यातश्च हूतश्च भवति (*yahva iti mahato nāmadheyam yātaśca hūtaśca bhavati*) (Si. 8-8), it is said that this form is made from two roots. To the two roots ya and hve **NOTE** the suffix ka prescribed by the sutra गे हे कः (*ge he kaḥ*) (Panini sutra 3-1-144) comes in the past sense by the rule of manifoldness, and the absence of samprasarana is irregularly established. Example: ‘प्रवो यह्वं पुरूणाम् (*pravo yahvaṃ purūṇām*)’ (Rigveda Samhita 1-3-8-1)
+
+<!-- P3402354 -->
+(14) ववक्षिथ (*vavakṣitha*) (15) विवक्षसे (*vivakṣase*) In the commentary तत्र ववक्षिथ विवक्षस इत्येते सन्यत (*tatra vavakṣitha vivakṣasa ityete sanyata*) (Nirukta 3-13) Skandasvamin says that since these two words are stated among the names for great, they are words denoting great. In vavakshitha, the i that should come in the reduplicative syllable by the sutra सन्यतः (*sanyataḥ*) (Panini sutra 8-4-29) has not come. The plural in place of the singular, and i in place of a, come by vyatyaya (interchange). Examples: ‘अतिविश्वं ववक्षिथ (*ativiśvaṃ vavakṣitha*)’ (Rigveda Samhita 1-6-1-5); ‘शीरं पावकशोषं विवक्षसे (*śīraṃ pāvakaśoṣaṃ vivakṣase*)’ (Rigveda Samhita 7-7-4-1).
+
+<!-- P3402355 -->
+(16) अम्फृणः (*amphṛṇaḥ*) Ambhrina. If kvip comes to the root am, it becomes am. To the root bhri, meaning bearing, the suffix nak prescribed by the sutra इण् सिज्जिदि (*iṇ sijjidi*) (Unadi 3-2) comes by the rule of manifoldness. Because the vowel ri precedes, there is na. It is the cause of a great fruit: the commentary of Skandasvamin. Example: ‘पिशंगभृषिटमम्फृणम् (*piśaṅgabhṛṣiṭamamphṛṇam*)’ (Rigveda Samhita 2-1-22-5)
+
+<!-- P3402356 -->
+(17) माहिनः (*māhinaḥ*) Mahina. To the root mah, meaning worship, by the sutra महेरिनण्च (*maherinaṇca*) (2-53) the suffix inan. Because it has an n marker, vriddhi of the penultimate vowel. Example: “प्रयो स हर्मि स्तोमं माहिनाय (*prayo sa harmi stomaṃ māhināya*)” (Rigveda Samhita 1-4-22-1).
+
+<!-- P3402357 -->
+(18) गभीरः (*gabhīraḥ*) Gabhira. This has been explained among the words for water (1-11-7). It is established in a great place. Example: उरुव्यचा वरिमता गभीरम् (*uruvyacā varimatā gabhīram*) (Rigveda Samhita 1-7-26-2).
+
+<!-- P3402358 -->
+(19) ककुहः (*kakuhaḥ*) Kakuha. To the root kaku, meaning to bear, by the sutra ककेरुहः (*kakeruhaḥ*) the suffix uha. It means one who despises enemies and forgives offences. Example: ‘वच्यंते वा ककुहासिसः (*vacyante vā kakuhāsisaḥ*)’ (Rigveda Samhita 1-3-33-3). Skandasvamin's commentary says that इसु (*isu*) isu is a name for great.
+
+<!-- P3402359 -->
+(20) रभसः (*rabhasaḥ*) Rabhasa. The root rabh means rashness. By the sutra अत्यविचमितमिन (*atyavicamitamina*) (Unadi 3-113) the suffix asach. The meaning is one who begins great undertakings and checks enemies. Example: ‘अद्यैनं वृका रभसासो अद्युः (*adyainaṃ vṛkā rabhasāso adyuḥ*)’ (Rigveda Samhita 8-5-3-4).
+
+**Progress note:** Done through PDF page 438

@@ -98,3 +98,7 @@ P3402292	the source has dotted gaps here and the sentence is cut short
 P3402301	the source has dotted gaps here; the text of the quotation is incomplete
 P3402301	second gap in the source
 P3402311	the sutra words and the Unadi number 2-29 are garbled in the source
+P3402324	the sutra words and the word 'ಸೂತ್ರದಿಂಪ' are garbled in the source
+P3402330	the sutra's first word is garbled in the source
+P3402352	a numeral 3 and a garbled letter stand inside the verse
+P3402353	the second root is garbled in the source
