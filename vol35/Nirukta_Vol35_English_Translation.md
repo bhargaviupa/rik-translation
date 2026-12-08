@@ -848,4 +848,74 @@ The slaying of the demon Namuchi by Indra
 <!-- P3500280 -->
 After giving a brief introduction to this Namuchi, we shall explain how Indra killed him.
 
-**Progress note:** Done through PDF page 41
+<!-- done W0009 (PDF pp. 41-45) -->
+<!-- P3500281 -->
+The name Namuchi occurs in the Rigveda nine times, and also in other places such as the Vajasaneyi Samhita, the Taittiriya Brahmana (Taittiriya Brahmana 1-2-1-6, 7) and the Shatapatha Brahmana (Shatapatha Brahmana 12-2-1-10). He is described as being of Asura nature, and in the Rigveda he is called Dasa (Rigveda Samhita 5-30-7, 9). In one place (Rigveda Samhita 1-57-7) he is described as a magician. It is said in the Rigveda that when Indra defeated Namuchi, the friendship or support of Nami and Sayya was with him (Rigveda Samhita 1-53-7; 6-20-6). Like the other Asuras, Namuchi too is slain by Indra (Rigveda Samhita 2-14-3; 7-19-5) or struck down. (1-53-7) Indra destroyed the hundred forts of the Asura Vritra Namuchi. (Rigveda Samhita 7-19-5) Namuchi's head is not cut off as Vritra's head was cut off. Rather, he kills him by crushing (pounding). (Rigveda Samhita 5-30-7, 9-20-6) Or he kills him by twisting his head. (Rigveda Samhita 5-30-7) Or he kills him by twisting (wringing) his head with the foam of the water (of the sea). (Rigveda Samhita 8-14-3) In some places it is also said that he cut off the head. (Taittiriya Brahmana 1-2-1-6, 7) In one place (Rigveda Samhita 10-131-4, 5) Indra sat beside Namuchi and drank liquor; then Sarasvati cured him with the help of the Ashvin deities. These are all the accounts given in the Rigveda. **NOTE**
+
+<!-- P3500282 -->
+Now we shall explain how Indra killed Namuchi, as told in the Taittiriya Brahmana of the Yajurveda. नमुचिः (*namuciḥ*) इंद्रेण सह युद्धं नमुंचतीति नमुचिः (*indreṇa saha yuddhaṃ namuñcatīti namuciḥ*) Some commentators have explained the formation of the word Namuchi as: "he who does not leave off fighting with Indra is Namuchi", that is, he is named Namuchi because he does not give up fighting with Indra. Since this Asura was of great strength, it was very difficult for Indra to fight and conquer him. Therefore Indra had to kill him by a stratagem. In this matter there is a story in the Taittiriya Brahmana.
+
+<!-- P3500283 -->
+इंद्रो वृत्रग्ं हत्वा (*indro vṛtragṃ hatvā*) Indra, having slain Vritra, असुरान् पराभाव्य (*asurān parābhāvya*) having overcome the Asuras, नमुचिमासुरं नालभत (*namucimāsuraṃ nālabhata*) did not lay hold of the Asura Namuchi. तग्ं शच्यागृह्णात् (*tagṃ śacyāgṛhṇāt*) Namuchi seized him with his power. तौ समलभेतां (*tau samalabhetāṃ*) The two grappled together. सोऽस्मादभिशुनतरोऽभवत् (*so 'smādabhiśunataro 'bhavat*) He became stronger than Indra. सोऽबव्रीत् (*so 'bavrīt*) He said:
+
+<!-- P3500284 -->
+संधाग्ं संदधावहै (*sandhāgṃ sandadhāvahai*) "Let us make a compact. अथ त्वावसृक्षामि (*atha tvāvasṛkṣāmi*) Then I shall release you. न मा शुष्केण नार्द्रेण हनः (*na mā śuṣkeṇa nārdreṇa hanaḥ*) Do not kill me with the dry or with the wet, न दिवा न नक्तमिति (*na divā na naktamiti*) neither by day nor by night." स एतमपां फेनमसिंचत् (*sa etamapāṃ phenamasiñcat*) Indra poured out this foam of the waters. न वा एष शुष्को नार्द्रो व्युष्टासीत् (*na vā eṣa śuṣko nārdro vyuṣṭāsīt*) That was neither dry nor wet, the dawn had broken; अनुदितः सूर्यः (*anuditaḥ sūryaḥ*) the sun had not risen; न वा एतद्दिवा न नक्तं (*na vā etaddivā na naktaṃ*) it was neither day nor night. तस्यैतस्मिन् लोके (*tasyaitasmin loke*) In that world of his, अपां फेनेन शिर उदवर्तयत् (*apāṃ phenena śira udavartayat*) he twisted off his head with the foam of the waters. तदेनमन्ववर्तत (*tadenamanvavartata*) Then it followed him, मित्रद्रुगिति (*mitradrugiti*) saying "Traitor to a friend!" स एतान पामार्गानजनयत् (*sa etāna pāmārgānajanayat*) He produced these apamarga plants. तानजुहोत् (*tānajuhot*) He offered them in the fire. तैर्वै स रक्षाग्ंस्यपाहत (*tairvai sa rakṣāgṃsyapāhata*) With them he drove away the demons. यदपमार्ग होमो भवति (*yadapamārga homo bhavati*) That there is an apamarga offering, रक्षसामपहत्यै (*rakṣasāmapahatyai*) is for the driving away of the demons.
+
+<!-- P3500285 -->
+(Taittiriya Brahmana 1-2-1-6, 7)
+
+<!-- P3500286 -->
+After slaying the Asura Vritra, Indra also slew other Asuras. But the Asura called Namuchi could not be conquered. He was of great strength. No kind of weapons made him yield. Therefore Indra wished to win over him by his own bodily strength, and began a wrestling fight with him. Yet as they fought, Namuchi's strength only grew. Indra could not free himself from his grip. Then, when Indra asked Namuchi to let him go, the Asura said to Indra, "O Indra, if I am to release you, you must do as I say. Let us now make a compact (an agreement) with each other. You may again wish to fight me by some device and kill me. On such an occasion the weapon you use to kill me must not be wet, nor dry; you must not kill me by day, nor kill me at night. If you agree to these conditions, I shall release you." Indra agreed, saying "So be it", freed himself from his grip, and began to think how he might conquer him. After some time Indra thought of a means. While he was walking on the seashore, the foam of the sea fell under his eye. This foam is neither wet nor dry. "Therefore I shall make this my weapon and kill Namuchi. After the night has passed and the dawn has begun, before the sun rises, there is good light. That time is not night since it is not dark, and not day since the sun has not risen. If at such a time I fight with Namuchi and kill him with a weapon made of the foam of water, I shall not have broken the word I gave." Having decided so, he fought with Namuchi accordingly and cut off his head with that foam. Yet the Asura did not die but pursued Indra to kill him, saying, "O Indra, traitor to your friend, stop, stop! You promised earlier that you would not kill me, and now you have done such a treacherous deed. Even now I shall not let you go without killing you." Then Indra, frightened, created the plant called apamarga and with its sacrificial sticks made an offering in the fire for the increase of his vigour; by that Indra's strength increased and he killed Namuchi. Therefore those who wish to escape the harm of the demons should make an offering in the fire with apamarga sticks for the increase of vigour. By this offering their strength increases and it becomes possible to conquer the demons: so the story goes. This name Namuchi occurs in the Rigveda in--नम्या यदिंद्र सख्या परावति निबर्हयो नमुचिं नाम मायिनं (*namyā yadindra sakhyā parāvati nibarhayo namuciṃ nāma māyinaṃ*) "When, O Indra, with your friend Nami you struck down far away the magician named Namuchi." (Rigveda Samhita 1-53-7)
+
+<!-- P3500287 -->
+यः पिप्रुं नमुचिं यो रुधिक्रां तस्मा इंद्रायोंधसो जुहोत (*yaḥ pipruṃ namuciṃ yo rudhikrāṃ tasmā indrāyondhaso juhota*) Offer the soma juices to that Indra who (subdued) Pipru, Namuchi and Rudhikra. (Rigveda Samhita 3-14-5)
+
+<!-- P3500288 -->
+निवेशने शततमाविवेषीरहञ्च वृत्रं नमुचिमुताहन् (*niveśane śatatamāviveṣīrahañca vṛtraṃ namucimutāhan*) You entered the hundredth of the dwellings, and I slew Vritra and also Namuchi. (Rigveda Samhita 7 19-5) **NOTE**
+
+<!-- P3500289 -->
+त्वं जघंथ नमुचिं मखस्युं दासं कृष्णान ऋषये विमायं (*tvaṃ jaghantha namuciṃ makhasyuṃ dāsaṃ kṛṣṇāna ṛṣaye vimāyaṃ*) You slew Namuchi, the eager Dasa, the dark ones, deprived of his magic, for the sage. (Rigveda Samhita 10-73-7)
+
+<!-- P3500290 -->
+अत्रा दासस्य नमुचेः शिरो यदवर्तयो मनवे गातुमिच्छन् (*atrā dāsasya namuceḥ śiro yadavartayo manave gātumicchan*) Here, when you twisted off the head of the Dasa Namuchi, seeking a path for Manu. (Rigveda Samhita 5-30-7)
+
+<!-- P3500291 -->
+युजं हि मामकृथा आदिदिंद्र शिरो दासस्य नमुचेर्मथायन् (*yujaṃ hi māmakṛthā ādidindra śiro dāsasya namucermathāyan*) You made me your companion, O Indra, when you were crushing the head of the Dasa Namuchi. (Rigveda Samhita 5-30-8)
+
+<!-- P3500292 -->
+प्र श्येनो न मदिरमंशुमस्मै शिरो दासस्य नमुचेर्मथायन् (*pra śyeno na madiramaṃśumasmai śiro dāsasya namucermathāyan*) Like a falcon, to him (he brought) the intoxicating stalk, crushing the head of the Dasa Namuchi. (Rigveda Samhita 6-20-6)
+
+<!-- P3500293 -->
+अपां फेनेन नमुचेः शिर इंद्रोदवर्तयः (*apāṃ phenena namuceḥ śira indrodavartayaḥ*) With the foam of the waters, O Indra, you twisted off the head of Namuchi. (Rigveda Samhita 8-14-13)
+
+<!-- P3500294 -->
+युवं सुराममश्विना नमुचावासरे सचा (*yuvaṃ surāmamaśvinā namucāvāsare sacā*) You two, O Ashvins, together (cured) the sura-drinker Namuchi on the day of the drinking. (Rigveda Samhita 10-131-4)
+
+<!-- P3500295 -->
+It occurs in these verses. It is nowhere else.
+
+<!-- P3500296 -->
+The reason why Indra got the name Rijishi
+
+<!-- P3500297 -->
+Yaska gives the following explanation of the word ऋजीषी (*ṛjīṣī*)--
+
+<!-- P3500298 -->
+ऋजीषी सोमो यत्सोमस्य पूयमानस्यातिरिच्यते तदृजीषमुपार्जितं भवति तेनर्जीषी सोमः (*ṛjīṣī somo yatsomasya pūyamānasyātiricyate tadṛjīṣamupārjitaṃ bhavati tenarjīṣī somaḥ*) Rijishi is Soma: what is left over of Soma as it is being purified is rijisha, what has been gathered up; by that, Soma is rijishi. अथाप्यैंद्रो निगमो भवति ऋजीषी वज्री इति (*athāpyaindro nigamo bhavati ṛjīṣī vajrī iti*) And there is also a Vedic passage addressed to Indra: "Rijishi, wielder of the thunderbolt." (Ni. 5-12)
+
+<!-- P3500299 -->
+The sapless substance like husk that remains after the soma plant has been crushed with stones and the soma juice taken out is called ऋजीष (*ṛjīṣa*). This rijisha is thrown away as useless. On some occasions such rijisha is soaked in water and a little more juice is squeezed out. Such soma juice is called ऋजीषि सोमः (*ṛjīṣi somaḥ*). At the time of the third pressing, flour and other mixing substances are mixed with such rijisha soma and offered to Indra. Because Indra drinks this rijisha soma, it is the custom to call Indra by the very word rijishi. Besides, it is well known that Indra's horses, called हरी (*harī*), eat the husk of these soma plants called rijisha. In this matter Yaska gives as an example the sacred text sentence बद्धांते हरीधाना उप ऋजीषं जिघ्रतां (*baddhānte harīdhānā upa ṛjīṣaṃ jighratāṃ*). The meaning of that sentence is: "O Indra, let your horses eat grain and then sniff at this rijisha."
+
+<!-- P3500300 -->
+What is rijisha? What is the reason that it has this name? What is its use in the sacrifice? These and the like are matters stated in the Aitareya Brahmana and the Taittiriya Samhita, and we shall examine them closely here--
+
+<!-- P3500301 -->
+सोमो वै राजामुष्मिंल्लोक आसीत्तं देवाश्च ऋषयश्चाभ्यध्यायन् कथमयमस्मात्सोमो राजागच्छेदिति (*somo vai rājāmuṣmiṃlloka āsīttaṃ devāśca ṛṣayaścābhyadhyāyan kathamayamasmātsomo rājāgacchediti*) King Soma was in yonder world; the gods and the sages thought of him: "How might this King Soma come to us from there?" तेऽब्रुवंश्छंदांसि यूयं न इमं सोमं राजानमाहरतेति (*te 'bruvaṃśchandāṃsi yūyaṃ na imaṃ somaṃ rājānamāharateti*) They said to the metres, "Bring us this King Soma." तथेति ते सुपर्णा भूत्वोपपतन् (*tatheti te suparṇā bhūtvopapatan*) "So be it," they said, and becoming birds they flew up. (Aitareya Brahmana 13-25)
+
+<!-- P3500302 -->
+Formerly King Soma (the soma plant; it is the custom to call the soma plant King Soma as a mark of respect), that is, the soma plant, was in heaven and not in this world. Knowing this, the gods and the sages considered how to bring this Soma here. Then, having deliberated on the matter and knowing that the metres had the power to bring Soma from heaven to the earth, they addressed the metres: "O metres, bring for us, that is, for use in our sacrifice, the soma that is in heaven to the earth," they prayed. Accepting their prayer, the metres took on the forms of certain birds well known in the world and flew to the world of heaven. First the metre Jagati took the form of a bird and flew towards heaven. But before it had gone far it grew tired, could not go as far as heaven, and turned back. Then the metre Trishtubh said that it would bring Soma and leapt into the intermediate region. But before it had gone a little beyond half the way it was worn out with fatigue and turned back. When the gods saw that the metres Jagati and Trishtubh had come back unable to bring Soma, they went to the metre Gayatri and prayed, "O Gayatri, bring Soma for us from heaven." Gayatri agreed, saying "So be it," took the form of a falcon, flew to heaven, frightened the guardians of Soma there, Svana, Bhraja and others, carried off the soma and brought it to the earth. Because she brought the soma plant, Gayatri obtained the foremost place among the metres.
+
+<!-- P3500303 -->
+सा यद्दक्षिणेन पदा समुगृभ्णात्तत्प्रातःसवनमभवत्तद्गायत्री स्वमायतनमकुरुत (*sā yaddakṣiṇena padā samugṛbhṇāttatprātaḥsavanamabhavattadgāyatrī svamāyatanamakuruta*) What she seized with the right foot became the morning pressing; Gayatri made that her own abode. तस्मात्तत्समृद्धतमं मन्यंते सर्वेषां सवनानामग्रियो मुख्यो भवति श्रेष्ठः सामुष्मके य एवं वेदाथ यत्सव्येन पदा समुगृभ्णात्तन्माध्यंदिनं सवन-मभवत्तद्द्विस्रंसते सद्विस्रस्तं नान्वाप्नोत्पूर्वं सवनं (*tasmāttatsamṛddhatamaṃ manyante sarveṣāṃ savanānāmagriyo mukhyo bhavati śreṣṭhaḥ sāmuṣmake ya evaṃ vedātha yatsavyena padā samugṛbhṇāttanmādhyandinaṃ savana-mabhavattaddvisraṃsate sadvisrastaṃ nānvāpnotpūrvaṃ savanaṃ*) Therefore people consider that the most prosperous; it is the first, the chief and the best of all the pressings for him in yonder world who knows thus. What she seized with the left foot became the midday pressing; it was loosened, and being loosened it did not reach the earlier pressing. ते देवाः प्राजिज्ञासंत तस्मिंस्त्रिष्टुभं छंदसामदधुरिंद्रं देवतानां तेन तत्समावद्वीर्यमभवत्पू-र्वेण सवनेनोभाभ्यां सवनाभ्यां समावद्वीर्याभ्यां समावज्ञामिभ्यां राध्नोति य एवं वेदाथ यस्तृषेण समुगृभ्णात्तत्तृतीयसवनमभवत् (*te devāḥ prājijñāsanta tasmiṃstriṣṭubhaṃ chandasāmadadhurindraṃ devatānāṃ tena tatsamāvadvīryamabhavatpū-rveṇa savanenobhābhyāṃ savanābhyāṃ samāvadvīryābhyāṃ samāvajñāmibhyāṃ rādhnoti ya evaṃ vedātha yastṛṣeṇa samugṛbhṇāttattṛtīyasavanamabhavat*) The gods made inquiry about it; in it they placed the Trishtubh among the metres and Indra among the deities; by that it became equal in vigour to the earlier pressing; with both pressings, equal in vigour, he prospers who knows thus. What she seized with the third (foot) became the third pressing. (Aitareya Brahmana 13-36)
+
+**Progress note:** Done through PDF page 45
