@@ -13220,4 +13220,152 @@ Ojas means strength or vigour. This word may be formed either from the root mean
 <!-- P3404307 -->
 The example verse: इंद्राय गाव आशिरं दुदुह्रे वज्रिणे मधु (*indrāya gāva āśiraṃ duduhre vajriṇe madhu*) यत्सीमुपह्वरति विदत् (*yatsīmupahvarati vidat*) (Rigveda Samhita 8-69-6). Its meaning: when Indra obtains everywhere the Soma juice that is near, then the cows yield for Indra, the bearer of the thunderbolt, the satisfying milk and other substance of resort. Examples of ashir substances: दध्याशिरः (*dadhyāśiraḥ*); for this word the commentator has explained अवनीयमानं दध्याशीर्दोषघातकं येषां सोमानां ते दध्याशिरः (*avanīyamānaṃ dadhyāśīrdoṣaghātakaṃ yeṣāṃ somānāṃ te dadhyāśiraḥ*), that is, because curds are mixed with the Soma juice to remove its defect, it is called by the name dadhyashir. It was customary to use the Soma juice mixed (for taste) not only with curds but also with other substances such as milk and flour. We have written about this in part 1, page 676 of this Rigveda Samhita. The word दध्याशिरः (*dadhyāśiraḥ*) occurs at 1-187-9 and also in the other verses given below: (1) इमु अयातमिंदवः सोमासो दध्याशिरः सतासो दध्याशिरः (*imu ayātamindavaḥ somāso dadhyāśiraḥ satāso dadhyāśiraḥ*) (Rigveda Samhita 1-137-2) (2) सुता इंद्राय वायवे सोमासो दध्याशिरः (*sutā indrāya vāyave somāso dadhyāśiraḥ*) (Rigveda Samhita 3-51-7) (3) इम इंद्राय सुन्विरे सोमासो दध्याशिरः (*ima indrāya sunvire somāso dadhyāśiraḥ*) (Rigveda Samhita 7-32-4) (4) एते पूता विपश्चितः सोमासो दध्याशिरः (*ete pūtā vipaścitaḥ somāso dadhyāśiraḥ*) (Rigveda Samhita 9-22-3) (5) सुता इंद्राय वज्रिणे सोमासो दध्याशिरः (*sutā indrāya vajriṇe somāso dadhyāśiraḥ*) (Rigveda Samhita 9-63-15) (6) एते पूता विपश्चितः सोमासो दध्याशिरः (*ete pūtā vipaścitaḥ somāso dadhyāśiraḥ*) (Rigveda Samhita 9-101-12). Besides this word dadhyashir, Soma juices mixed with other substances, such as गवाशिर (*gavāśira*) and यवाशिर (*yavāśira*), are read in these verses: (1) तीव्राः सोमास आ गव्याशीर्वंतः सुता इमे (*tīvrāḥ somāsa ā gavyāśīrvantaḥ sutā ime*) (1-23-1). Since this verse has आशीर्वंतः सोमासः (*āśīrvantaḥ somāsaḥ*), it is stated in general that Soma juice is mixed with some kind of ashir substance, such as milk or curds.
 
-**Progress note:** Done through PDF page 851
+<!-- done W0175 (PDF pp. 852-857) -->
+<!-- P3404308 -->
+(2) शतं वा यः शुचीनां सहस्रं वा समाशिरां (*śataṃ vā yaḥ śucīnāṃ sahasraṃ vā samāśirāṃ*) (Rigveda Samhita 1-30-2) Here समाशिरां (*samāśirāṃ*) means that the ashira substances are well mixed with the Soma juice, stated in general; no particular substance is named. सुषुवा यातमद्रिभिर्गोश्रिता मत्सरा इमे सोमासो मत्सरा इमे (*suṣuvā yātamadribhirgośritā matsarā ime somāso matsarā ime*) आ राजानाना दिविस्पृशास्मत्रा गंतमुप नः (*ā rājānānā divispṛśāsmatrā gantamupa naḥ*) इमे वां मित्रावरुणा गवाशिरं सोमाः शुक्रा गवाशिरः (*ime vāṃ mitrāvaruṇā gavāśiraṃ somāḥ śukrā gavāśiraḥ*) (Rigveda Samhita 1-132-1) Come, both of you, to the pressed Soma with the stones; these exhilarating Soma juices mixed with milk are exhilarating; come to us, O two kings who touch the sky. O Mitra and Varuna, these bright Soma juices are mixed with milk. Here गोश्रिता (*gośritā*) means mixed with the milk of cows, that is, mixed with cow's milk; the word गवाशिरः (*gavāśiraḥ*) in the last line of the same verse also means Soma mixed with cow's milk. (4) **NOTE** शुचिरसि पुरुनिष्ठाः क्षीरैर्मध्यतः आशीर्तः (*śucirasi puruniṣṭhāḥ kṣīrairmadhyataḥ āśīrtaḥ*) दध्ना मंदिष्ठः शूरस्य (*dadhnā mandiṣṭhaḥ śūrasya*) (Rigveda Samhita 9-2-9) You are pure, much praised, mixed in the middle with milk; most exhilarating with curds is the hero's drink. Here it is said that there are two separate juices, one mixed with milk and one mixed with curds; that is, it is to be understood that there are two kinds of Soma juice, one mixed with milk and one mixed with curds. (5) सं शुक्रासः शुचयः सं गवाशिरः सोमा इंद्रमुमंदिषुः (*saṃ śukrāsaḥ śucayaḥ saṃ gavāśiraḥ somā indramumandiṣuḥ*) (Rigveda Samhita 9-52-10) The bright, pure Soma juices mixed with milk have together gladdened Indra. Here गवाशिर (*gavāśira*) means Soma mixed with milk. (6) अथा नियुत्व उभयस्य नः पिब शुचिं सोमं गवाशिरं (*athā niyutva ubhayasya naḥ piba śuciṃ somaṃ gavāśiraṃ*) (Rigveda Samhita 9-101-10) Then, O Vayu with your team, drink of both our pure Soma mixed with milk. Here too Soma mixed with milk, called gavashira, is meant. (7) यत्ते सोम गवाशिरो भजामहे (*yatte soma gavāśiro bhajāmahe*) (Rigveda Samhita 1-197-9) O Soma, that milk-mixed portion of yours which we share. (8) इवमिंद्र गवाशिरं च नः पिब (*ivamindra gavāśiraṃ ca naḥ piba*) (Rigveda Samhita 3-42-7) O Indra, drink of our milk-mixed Soma. Here two kinds of Soma juice are named, gavashira and yavashira. (9) इंदोरिंद्रो यवाशिरः (*indorindro yavāśiraḥ*) (Rigveda Samhita 9-92-4) Indra drinks the drop mixed with barley. (10) त्रिकद्रुकेषु महिषो यवाशिरं तुविशुष्मस्तृपत्सोममपिबद्विष्णुना सुतं यथावशत् (*trikadrukeṣu mahiṣo yavāśiraṃ tuviśuṣmastṛpatsomamapibadviṣṇunā sutaṃ yathāvaśat*) (Rigveda Samhita 2-22-1) At the Trikadrukas the mighty one, strong, satisfied, drank the Soma mixed with barley, pressed with Vishnu, as he wished.
+
+<!-- P3404309 -->
+Here यवाशिर (*yavāśira*) means Soma juice mixed with flour. (11) अश्वमेधस्य दानाः सोमा इव त्र्याशिरः (*aśvamedhasya dānāḥ somā iva tryāśiraḥ*) (Rigveda Samhita 5-27-5) The gifts of Ashvamedha are like Soma juices mixed with three things. Here it is said that three kinds of substances, milk, curds and barley, are mixed with the Soma juice. (12) साधोः पिब प्रतिकामं यथा ते रसाशिरः प्रथमं सोमस्य (*sādhoḥ piba pratikāmaṃ yathā te rasāśiraḥ prathamaṃ somasya*) (Rigveda Samhita 3-44-1) Drink as you wish of the good one, as the first mixed juice of the Soma is yours. Since रसाशिर (*rasāśira*) is said here, the meaning is Soma mixed with either milk or curds. अजीगः (*ajīgaḥ*) (36) यदा ते मर्त्यो अनु भोगमानळादिद्ध्रसिष्ठ ओषधीरजीगः (*yadā te martyo anu bhogamānaḷādiddhrasiṣṭha oṣadhīrajīgaḥ*) When the mortal followed your enjoyment, then the greatest devourer swallowed the herbs. यदा ते मर्त्यो भोगमन्वावदथ ग्रसितृतम ओषधीरगारीः (*yadā te martyo bhogamanvāvadatha grasitṛtama oṣadhīragārīḥ*) When the mortal reached your enjoyment, the greatest devourer swallowed the herbs. जिगर्त्तिर्गिरतिकर्मा वा गृणातिकर्मा वा गृह्णातिकर्मा वा (*jigarttirgiratikarmā vā gṛṇātikarmā vā gṛhṇātikarmā vā*) The verb jigarti has the sense of swallowing, or of praising, or of seizing. (3) The word अजीगः (*ajīgaḥ*) is formed from the root jigarti. Jigarti may be formed either from the root गृणाति (*gṛṇāti*), meaning to praise, or from the root गिरति (*girati*), meaning to call, or from the root गृह्णाति (*gṛhṇāti*), meaning to seize. अत्रा ते रूपमुत्तममपश्यं जिगीषमाणमिष आ पदे गोः (*atrā te rūpamuttamamapaśyaṃ jigīṣamāṇamiṣa ā pade goḥ*) यदा ते मर्त्यो अनुभोगमानळादिद्ध्रसिष्ठ ओषधीरजीगः (*yadā te martyo anubhogamānaḷādiddhrasiṣṭha oṣadhīrajīgaḥ*) (Rigveda Samhita 1-163-3). Its meaning: O horse, around the sacrificial ground of the earth I see here, in this place of sacrifice, your excellent form, desiring to obtain food. And when your attendant brings and offers you in due order the food fit for you to enjoy, at once, in your eagerness to eat, you devour that food. उत्तमं रूपं अपश्यं (*uttamaṃ rūpaṃ apaśyaṃ*) is a mantra to be recited at the time of the first offering. In the first offering there is the form of the horse, and the offering suited to it must be made. Therefore he declares that he sees your excellent form; since it is established that the sacrifice is not complete unless the offering suited to this form of the horse is made, this first offering is a duty enjoined by rule. First the nature of this offering is explained, and afterwards the form of the horse that is fit to receive this offering is examined.
+
+<!-- P3404310 -->
+यथा वै हविषोऽहुतस्य स्कंदेत् (*yathā vai haviṣo 'hutasya skandet*) If some of an offering not yet offered should fall, एवमेतत्पशोः स्कंदति यं प्रोक्षितमनालब्धमुत्सृजंति यद्रूपाणि जुहोति सर्वहुतमेवैनं (*evametatpaśoḥ skandati yaṃ prokṣitamanālabdhamutsṛjanti yadrūpāṇi juhoti sarvahutamevainaṃ*) so it falls from the animal which they let go sprinkled but not slain; when he offers the forms, he offers it entire, so that nothing falls. **NOTE**. एतानि वा अश्वस्य रूपाणि तान्येवावरुंधे (*etāni vā aśvasya rūpāṇi tānyevāvarundhe*) These indeed are the forms of the horse; those very forms he wins.
+
+<!-- P3404311 -->
+(Shatapatha Brahmana 13-1-3-5)
+
+<!-- P3404312 -->
+If during the time of the offering some part falls outside the altar, the offering made is not complete. Then by this offering of the forms that deficiency is set right. The offering is to be made with the words हिंकाराय स्वाहा (*hiṅkārāya svāhā*) हिंकृताय स्वाहा (*hiṅkṛtāya svāhā*) and so on. These are the forms of the horse. There is also a discussion on this matter.
+
+<!-- P3404313 -->
+तदाहुः (*tadāhuḥ*) On this they say: अनाहुतिर्वै रूपाणि नैना होतव्या इत्यथो खल्वाहुरत्र वा अश्वमेधः संतिष्ठते यद्रूपाणि जुहोति (*anāhutirvai rūpāṇi nainā hotavyā ityatho khalvāhuratra vā aśvamedhaḥ santiṣṭhate yadrūpāṇi juhoti*) the forms are no offering, they are not to be offered; but they also say that here indeed the horse sacrifice is completed, in that he offers the forms.
+
+<!-- P3404314 -->
+(Shatapatha Brahmana 13-1-3-6)
+
+<!-- P3404315 -->
+Even those who say that this offering of forms is not needed at all, after knowing its importance, admit that only by performing it is the horse sacrifice completed. But what is this form of the horse? Its description is as follows. This form of the horse, which belongs to the later part, was described earlier,
+
+<!-- P3404316 -->
+असि यमो अस्यादित्यो अर्वन्नसि त्रितो गुह्येन व्रतेन (*asi yamo asyādityo arvannasi trito guhyena vratena*) असि सोमेन समया विपृक्त आहुस्ते त्रीणि दिवि बंधनानि (*asi somena samayā vipṛkta āhuste trīṇi divi bandhanāni*) You are Yama, you are Aditya, O horse; you are Trita by a secret rule; you are joined with Soma; they say you have three bonds in heaven.
+
+<!-- P3404317 -->
+(Rigveda Samhita 1-163-3)
+
+<!-- P3404318 -->
+and so on; it is shown that he has a form that pervades the three worlds in the shape of Agni and the others. Moreover, later also,
+
+<!-- P3404319 -->
+तव शरीरं पतयिष्ण्वर्वन्तव चित्तं वात इव ध्रजीमान् (*tava śarīraṃ patayiṣṇvarvantava cittaṃ vāta iva dhrajīmān*) तव शृंगाणि विष्ठिता पुरुत्रारण्येषु जर्भुराणा चरंति (*tava śṛṅgāṇi viṣṭhitā purutrāraṇyeṣu jarbhurāṇā caranti*) Your body is swift, O horse; your mind rushes like the wind; your horns are spread in many places and move trembling in the forests.
+
+<!-- P3404320 -->
+(Rigveda Samhita 1-163-11)
+
+<!-- P3404321 -->
+Here the body, the mind and the hairs that stand in the place of horns of the horse are described and its form is praised. The nature of this description will be explained later.
+
+<!-- P3404322 -->
+यदा ते मर्तः अनु भोगमानट् (*yadā te martaḥ anu bhogamānaṭ*) When the human attendant places before you the food fit for you to enjoy: the order of this,
+
+<!-- P3404323 -->
+प्राजापत्योऽश्च स्वैश्वैवनं देवतया समर्धयंति लाजीण्णां चे (*prājāpatyo 'śca svaiśvaivanaṃ devatayā samardhayanti lājīṇṇāṃ ce*) 3 **NOTE** न्यै वेगम्य इत्यतिरिक्तमन्नमश्वायोपावहरति (*nyai vegamya ityatiriktamannamaśvāyopāvaharati*) they make him prosper with the deity of Prajapati; the extra food he brings to the horse.
+
+<!-- P3404324 -->
+In sentences such as these, the food to be offered to the horse is described.
+
+<!-- P3404325 -->
+जिगीषमाणं (*jigīṣamāṇaṃ*) For this word the usual meaning is जेतुमिच्छा (*jetumicchā*), desirous of conquering. But that meaning is not here. Whenever this word occurs in the Rigveda Samhita it has the meaning desirous of obtaining, or worthy. For example,
+
+<!-- P3404326 -->
+स्तुतासो नो मरुतो मृळयंतूत सुतो नुघवा शंभविष्ठः (*stutāso no maruto mṛḷayantūta suto nughavā śambhaviṣṭhaḥ*) ऊर्ध्वा नः संतु कोम्या वनान्यहानि विश्वा मरुतो जिगीषा (*ūrdhvā naḥ santu komyā vanānyahāni viśvā maruto jigīṣā*) May the praised Maruts be gracious to us, and the pressed Soma of the wealthy one, the most beneficent; may our pleasant offerings rise up, and all our days, O Maruts, be for obtaining.
+
+<!-- P3404327 -->
+(Rigveda Samhita 1-171-3)
+
+<!-- P3404328 -->
+Here the favour of the Maruts is sought. Here the word जिगीष (*jigīṣa*) is explained as जिगीषितव्यानि प्राप्तव्यानि उत्तरत्रानुभूमनानि (*jigīṣitavyāni prāptavyāni uttaratrānubhūmanāni*), that is, give us all the desired things that we are to obtain and to enjoy. In the same way in the present verse also जिगीषमाणं गंतुमिच्छंतं (*jigīṣamāṇaṃ gantumicchantaṃ*) comes to mean desirous of obtaining.
+
+<!-- P3404329 -->
+अमूरः (*amūraḥ*) (27)
+
+<!-- P3404330 -->
+मूरा अमूर न वयं चिकित्वो महित्वमग्ने त्वमंग वित्से (*mūrā amūra na vayaṃ cikitvo mahitvamagne tvamaṅga vitse*) मूढा वयं स्मोऽमूढस्त्वमसि न वयं विद्मो महत्त्वमग्ने त्वं तु वेत्थ (*mūḍhā vayaṃ smo 'mūḍhastvamasi na vayaṃ vidmo mahattvamagne tvaṃ tu vettha*) (4) We are foolish, you are not foolish; we do not know your greatness, O Agni, but you know it.
+
+<!-- P3404331 -->
+The example verse:
+
+<!-- P3404332 -->
+मूरा अमूर न वयं चिकित्वो नुहित्वमग्ने त्वमंगवित्से (*mūrā amūra na vayaṃ cikitvo nuhitvamagne tvamaṅgavitse*) शयो वप्रिश्चरति जिह्वयादन्रेरिह्यते युवतिं विश्पतिः सन् (*śayo vapriścarati jihvayādanrerihyate yuvatiṃ viśpatiḥ san*) We who are foolish, O wise one, do not know your greatness, O Agni; you know it. He moves lying and devouring with his tongue; being lord of the people he licks the young woman.
+
+<!-- P3404333 -->
+(Rigveda Samhita 10-4-4)
+
+<!-- P3404334 -->
+Its meaning:
+
+<!-- P3404335 -->
+O Agni, free from folly and endowed with excellent knowledge, we who are foolish cannot know your greatness; you alone know it. Agni moves about devouring the oblation with his tongue. Being the protector of the people, he licks and tastes the offering that joins him.
+
+<!-- P3404336 -->
+Amura means one who is not foolish, one who is discerning, wise. Mura means a fool. In the present sentence the meaning is: O discerning Agni who are not foolish, we who are foolish, that is, without the power of discernment, cannot know your greatness, but you alone know it.
+
+<!-- P3404337 -->
+शशमानः (*śaśamānaḥ*) (28)
+
+<!-- P3404338 -->
+शशमानः शंसमानः (*śaśamānaḥ śaṃsamānaḥ*) Shashamana means praising. यो वां यज्ञैः शशमानो ह दाशति (*yo vāṃ yajñaiḥ śaśamāno ha dāśati*) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) (5) There is also the Vedic passage: he who, praising with sacrifices, gives to you both.
+
+<!-- P3404339 -->
+शशमानः (*śaśamānaḥ*) means शंसमानः (*śaṃsamānaḥ*): the one who is praised, who is extolled, who is hymned.
+
+<!-- P3404340 -->
+The example verse:
+
+<!-- P3404341 -->
+यो वां यज्ञैः शशमानो ह दाशति कविर्होता यजति मन्मसाधनः (*yo vāṃ yajñaiḥ śaśamāno ha dāśati kavirhotā yajati manmasādhanaḥ*) उपाह तं गच्छथो वीथो अध्वरमच्छा गिरः सुषुतिं गंतमस्मयू (*upāha taṃ gacchatho vītho adhvaramacchā giraḥ suṣutiṃ gantamasmayū*) He who, praising with sacrifices, gives to you both, the wise Hota who sacrifices, the accomplisher of prayers: to him you go and enjoy the rite; come to our songs and fair praise, wishing us well.
+
+<!-- P3404342 -->
+(Rigveda Samhita 1-151-7)
+
+<!-- P3404343 -->
+Its meaning:
+
+<!-- P3404344 -->
+Whichever sacrificer offers the oblation to you both, praising you with sacrifices, and whichever wise sacrificer, the procurer of the offering, performs the sacrifice with pleasing means such as the sacrificial fee: go to that excellent, intelligent sacrificer and accept his sacrifice. In the same way favour us and accept our hymns also.
+
+<!-- P3404345 -->
+देवो देवाच्या कृपा (*devo devācyā kṛpā*) (29)
+
+<!-- P3404346 -->
+देवो देवाच्या कृपा (*devo devācyā kṛpā*) The god with grace directed to the gods. देवो देवान् प्रत्यक्तया कृपा (*devo devān pratyaktayā kṛpā*) The god, with grace directed toward the gods. कृप् कृपतेर्वा कल्पतेर्वा (*kṛp kṛpatervā kalpatervā*) Krp is from the root krp or from the root klp. (6) (8)
+
+<!-- P3404347 -->
+The example verse: अग्निं होतारं मन्ये दास्वंतं वसुं सूनुं सहसो जातवेदसं विप्रं न जातवेदसं (*agniṃ hotāraṃ manye dāsvantaṃ vasuṃ sūnuṃ sahaso jātavedasaṃ vipraṃ na jātavedasaṃ*) I regard Agni as the Hota, the giver, the dweller, the son of strength, Jatavedas, like a wise priest, Jatavedas.
+
+<!-- P3404348 -->
+य ऊर्ध्वया स्वध्वरो देवो देवाच्या कृपा (*ya ūrdhvayā svadhvaro devo devācyā kṛpā*) घृतस्य विभ्राष्टिमनु वष्टि शोचिषाजुह्वानस्य सर्पिषः (*ghṛtasya vibhrāṣṭimanu vaṣṭi śociṣājuhvānasya sarpiṣaḥ*) He who, the good sacrificer, the god, with his upward grace directed to the gods, desires with his flame the brilliance of the ghee, of the melted butter that is offered.
+
+<!-- P3404349 -->
+(Rigveda Samhita 1-127-1)
+
+<!-- P3404350 -->
+Its meaning:
+
+<!-- P3404351 -->
+Agni adorns our sacrifice and, with his excellent power of worshipping the gods (his power of carrying the oblation), takes with his flames the melted ghee offered by the sacrificer, who thereby invites the gods. I regard (I praise) such an Agni as the Hota who calls the gods to our sacrifice, as the giver, as the cause of dwelling for all, and as all-knowing like a wise priest.
+
+<!-- P3404352 -->
+अग्निं (*agniṃ*) सर्वासां देवसेनानामग्रण्यं यज्ञेष्वग्रं नीयमानं वा (*sarvāsāṃ devasenānāmagraṇyaṃ yajñeṣvagraṃ nīyamānaṃ vā*) The word Agni is used in two kinds of meaning. In the first meaning it is explained as the one who is at the head of the armies of the gods; in the second as the one who is brought first of all (being invoked) in the sacrifices. In this matter Yaska has said,
+
+<!-- P3404353 -->
+अग्निः पृथिवीस्थानः तं प्रथमं व्याख्यास्यामः अग्रणीर्भवति (*agniḥ pṛthivīsthānaḥ taṃ prathamaṃ vyākhyāsyāmaḥ agraṇīrbhavati*) अग्रं यज्ञेषु प्रणीयते (*agraṃ yajñeṣu praṇīyate*) अङ्गं नयति सन्नममानः (*aṅgaṃ nayati sannamamānaḥ*) Agni has the earth as his place; we shall explain him first. He is the leader; he is led first in the sacrifices; he leads the limb, bowing together.
+
+<!-- P3404354 -->
+(Ni. 7-14)
+
+<!-- P3404355 -->
+Agni has three places. The action of Agni extends over the three places, the atmosphere, the heavenly world and the earth. Since he pervades the place of the earth most, he began by explaining the terrestrial Agni first, and gave the derivation of the word Agni in three ways. For the first explanation, अग्रणीर्भवति (*agraṇīrbhavati*), Durgacharya says सर्वेष्वर्थेषु असावात्मानमग्रं नयति (*sarveṣvartheṣu asāvātmānamagraṃ nayati*) सर्वत्र तथोपकरोति यथा अग्रं संपद्यते (*sarvatra tathopakaroti yathā agraṃ sampadyate*) that he leads himself foremost in all matters, and everywhere so assists that pre-eminence is attained: he who is principal in both Vedic and worldly acts. Therefore he is अग्रणीः (*agraṇīḥ*); or, since there is the statement अग्निर्वै देवानां सेनानीः (*agnirvai devānāṃ senānīḥ*), Agni is the leader of the armies of the gods, because Agni himself goes first and brings the gods to the sacrifices and the like, he is agranih; and also because he makes the one who serves him attain prominence, the meaning agranih is explained by the derivation अग्रं नयति इति अग्रणीः (*agraṃ nayati iti agraṇīḥ*).
+
+<!-- P3404356 -->
+Since in the sacrifices, that is, among the duties that must be performed, no rite takes place before the leading forth of Agni, the second explanation यज्ञेषु अग्रं प्रणीयते (*yajñeṣu agraṃ praṇīyate*) is appropriate (he is prepared before everything else in the sacrifices; अग्रं (*agraṃ*), first; प्रणयनात् (*praṇayanāt*), from being prepared and carried forward; अग्निः (*agniḥ*), the one denoted by the word Agni).
+
+**Progress note:** Done through PDF page 857
