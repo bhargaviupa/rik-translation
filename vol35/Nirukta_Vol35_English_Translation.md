@@ -2610,4 +2610,182 @@ It is to be understood that women such as Aditi are connected with Indra.
 <!-- P3500862 -->
 अथास्य कर्म (*athāsya karma*) Now his action: रसानुप्रदानं (*rasānupradānaṃ*) the giving of juices, वृत्रवधः (*vṛtravadhaḥ*) the slaying of Vrtra, या च का च बलकृतिरिंद्रकर्मैव तत् (*yā ca kā ca balakṛtirindrakarmaiva tat*) and whatever deed of strength there is, that is the action of Indra.
 
-**Progress note:** Done through PDF page 117
+<!-- done W0025 (PDF pp. 117-121) -->
+<!-- P3500863 -->
+He explains the action of the god Indra. The giving of juices means pouring rain. Vrtra means cloud: the breaking in pieces and destruction of the clouds that do not pour rain. Or it is the destruction of the demon named Vrtra. In the same way, whatever other deeds of strength remain unstated, all of them are the deeds of Indra. To show the excess of regard it is said again इंद्रकर्मैव तत् (*indrakarmaiva tat*), that is the action of Indra. It is to be understood that whatever work is done by strength even among insects, ants and the like is done only through the presence of Indra.
+
+<!-- P3500864 -->
+अथास्य संस्तविका देवाः (*athāsya saṃstavikā devāḥ*) Now the deities praised together with him.
+
+<!-- P3500865 -->
+He will next explain those deities together with whom this Indra is joined and praised.
+
+<!-- P3500866 -->
+अग्निः सोमो वरुणः पूषा बृहस्पतिः बृह्मणस्पतिः पर्वतः कुत्सो विष्णुः वायुः (*agniḥ somo varuṇaḥ pūṣā bṛhaspatiḥ bṛhmaṇaspatiḥ parvataḥ kutso viṣṇuḥ vāyuḥ*) Agni, Soma, Varuna, Pusan, Brhaspati, Brahmanaspati, Parvata, Kutsa, Visnu, Vayu.
+
+<!-- P3500867 -->
+Since Indra is praised together with deities such as Agni, they become the deities praised together with Indra. An example of joint praise with Agni.
+
+<!-- P3500868 -->
+इंद्राग्नी रोचना दिवः परि वाजेषु भूषथः (*indrāgnī rocanā divaḥ pari vājeṣu bhūṣathaḥ*) O Indra and Agni, you shine in the lights of heaven and are adorned in battles. तद्वां चेति प्रवीर्यम् (*tadvāṃ ceti pravīryam*) That heroic power of yours is made known.
+
+<!-- P3500869 -->
+An example of praise together with Soma.
+
+<!-- P3500870 -->
+इंद्रासोमा समघशंसम् (*indrāsomā samaghaśaṃsam*) O Indra and Soma, the evil speaker.
+
+<!-- P3500871 -->
+(Rigveda Samhita 8-7-7)
+
+<!-- P3500872 -->
+An example of praise together with Varuna.
+
+<!-- P3500873 -->
+इंद्रावरुणा युवमध्वराय नः (*indrāvaruṇā yuvamadhvarāya naḥ*) O Indra and Varuna, you two for our sacrifice.
+
+<!-- P3500874 -->
+An example of praise together with Pusan.
+
+<!-- P3500875 -->
+इंद्रा पूषणा वयं सख्याय स्वस्तये (*indrā pūṣaṇā vayaṃ sakhyāya svastaye*) We call Indra and Pusan for friendship and for welfare, हुवेम वाजसातये (*huvema vājasātaye*) we call them for the winning of food.
+
+<!-- P3500876 -->
+(Rigveda Samhita 6-57-1)
+
+<!-- P3500877 -->
+An example of joint praise with Brhaspati.
+
+<!-- P3500878 -->
+इदं वामास्ये हविः प्रियमिंद्रा बृहस्पती (*idaṃ vāmāsye haviḥ priyamindrā bṛhaspatī*) This dear oblation is placed in your mouth, O Indra and Brhaspati. उक्थं मदश्च शस्यते (*ukthaṃ madaśca śasyate*) The hymn and the exhilarating draught are recited.
+
+<!-- P3500879 -->
+(Rigveda Samhita 3-2-25)
+
+<!-- P3500880 -->
+An example of praise together with Brahmanaspati.
+
+<!-- P3500881 -->
+विश्वं सत्यं मघवाना युवोरिदापश्च न प्रमिनंति व्रतं वां (*viśvaṃ satyaṃ maghavānā yuvoridāpaśca na praminanti vrataṃ vāṃ*) All is truly yours, O lords of wealth; and the waters do not transgress your ordinance. अच्छेंद्राब्रह्मणस्पती हविर्नोन्नं युजेव वाजिना जिगातम् (*acchendrābrahmaṇaspatī havirnonnaṃ yujeva vājinā jigātam*) O Indra and Brahmanaspati, come to our oblation and food, like two swift horses yoked together.
+
+<!-- P3500882 -->
+An example of joint praise with Parvata.
+
+<!-- P3500883 -->
+इंद्रापर्वता बृहता रथेन वामीरिष आवहतं सुवीराः (*indrāparvatā bṛhatā rathena vāmīriṣa āvahataṃ suvīrāḥ*) O Indra and Parvata, with your great chariot bring fine nourishment with good heroes. वीतं हव्यान्यध्वरेषु देवा वर्धेथां गीर्भिरिळया मदंता (*vītaṃ havyānyadhvareṣu devā vardhethāṃ gīrbhiriḷayā madantā*) O gods, enjoy the offerings at the sacrifices, and grow, rejoicing in songs and in food.
+
+<!-- P3500884 -->
+An example of praise together with Kutsa.
+
+<!-- P3500885 -->
+इंद्राकुत्सा वहमाना रथेना वामत्या अपि कर्णे वहंतु (*indrākutsā vahamānā rathenā vāmatyā api karṇe vahantu*) O Indra and Kutsa, riding on your chariot, let your horses bear you even to the ear. निःषमद्भ्यो थमथो निःषधस्थान्मघोनो हृदो वरथस्तमांसि (*niḥṣamadbhyo thamatho niḥṣadhasthānmaghono hṛdo varathastamāṃsi*) Drive out from those who sit together and from those who stand, from the hearts of the wealthy, the darknesses.
+
+<!-- P3500886 -->
+(Rigveda Samhita 4-1-30)
+
+<!-- P3500887 -->
+An example of praise together with Visnu.
+
+<!-- P3500888 -->
+इंद्राविष्णू दृंहिताः शंबरस्य नव पुरो नवतिं च श्नथिष्टम् (*indrāviṣṇū dṛṃhitāḥ śambarasya nava puro navatiṃ ca śnathiṣṭam*) O Indra and Visnu, you shattered the nine and ninety strongholds of Sambara. शतं वर्चिनः सहस्रं च साकं हथो अप्रत्यसुरस्य वीरान् (*śataṃ varcinaḥ sahasraṃ ca sākaṃ hatho apratyasurasya vīrān*) Together you slew a hundred and a thousand warriors of Varcin, the irresistible demon.
+
+<!-- P3500889 -->
+An example of joint praise with Vayu.
+
+<!-- P3500890 -->
+इंद्रवायू इमे सुता उप प्रयोभिरागतम् (*indravāyū ime sutā upa prayobhirāgatam*) O Indra and Vayu, these soma drinks are pressed; come with your offerings. इंदवो वामुशंति हि (*indavo vāmuśanti hi*) For the drops desire you.
+
+<!-- P3500891 -->
+(Rigveda Samhita 1-1-3)
+
+<!-- P3500892 -->
+अथापि मित्रो वरुणेन संस्तूयते (*athāpi mitro varuṇena saṃstūyate*) Moreover, Mitra is praised with Varuna.
+
+<!-- P3500893 -->
+It has been explained that, since Indra is praised together with Agni and the rest, they are the deities praised together with Indra. Now he explains that Mitra and the others are praised not only with Agni, Indra and the Adityas but also with deities other than these. Here it is to be understood that the one named in the nominative has the principal praise, and the one named in the instrumental has the secondary praise. An example of Mitra praised together with Varuna.
+
+<!-- P3500894 -->
+आ नो मित्रावरुणा घृतैर्गव्यूतिमुक्षतम् (*ā no mitrāvaruṇā ghṛtairgavyūtimukṣatam*) O Mitra and Varuna, sprinkle our pasture with ghee. मध्वा रजांसि सुक्रतू (*madhvā rajāṃsi sukratū*) O wise ones, sprinkle the regions with sweetness.
+
+<!-- P3500895 -->
+(Rigveda Samhita 3-4-11)
+
+<!-- P3500896 -->
+पूष्णा रुद्रेण च सोमः (*pūṣṇā rudreṇa ca somaḥ*) Soma with Pusan and with Rudra.
+
+<!-- P3500897 -->
+Soma is praised with Pusan and with Rudra. An example of the joint praise of Soma with Pusan.
+
+<!-- P3500898 -->
+सोमपूषणा जनना रयीणां जनना दिवो जनना पृथिव्याः (*somapūṣaṇā jananā rayīṇāṃ jananā divo jananā pṛthivyāḥ*) Soma and Pusan, begetters of riches, begetters of heaven, begetters of earth. जातौ विश्वस्य भुवनस्य गोपौ देवा अकृण्वन्मृतस्य नाभिम् (*jātau viśvasya bhuvanasya gopau devā akṛṇvanmṛtasya nābhim*) Born as the two guardians of all the world, the gods made them the navel of immortality.
+
+<!-- P3500899 -->
+An example of the joint praise of Soma with Rudra.
+
+<!-- P3500900 -->
+सोमारुद्रा युवमेतान्यस्मे विश्वा तनूषु भेषजानि धत्तम् (*somārudrā yuvametānyasme viśvā tanūṣu bheṣajāni dhattam*) O Soma and Rudra, place all these remedies in our bodies. अवस्यतं मुंचतं यन्नो अस्ति तनूषु बद्धं कृतमेनो अस्मत् (*avasyataṃ muñcataṃ yanno asti tanūṣu baddhaṃ kṛtameno asmat*) Release and free whatever sin done by us is bound in our bodies.
+
+<!-- P3500901 -->
+अग्निना च पूषा (*agninā ca pūṣā*) And Pusan with Agni.
+
+<!-- P3500902 -->
+Pusan is praised together with Agni. Although Agni, the earth deity, has joint praise with the deities of the heavenly and atmospheric places, since there is a prohibition on joining them with the earthly one, the commentators have not shown an example of this. Some hold that an example should be sought.
+
+<!-- P3500903 -->
+वातेन च पर्जन्यः (*vātena ca parjanyaḥ*) And Parjanya with Vata. 10
+
+<!-- P3500904 -->
+Parjanya is praised together with the deity Vata. An example of that.
+
+<!-- P3500905 -->
+धर्तारो दिव ऋभवः सुहस्ता वातापर्जन्या महिषस्य तन्यतोः (*dhartāro diva ṛbhavaḥ suhastā vātāparjanyā mahiṣasya tanyatoḥ*) The supporters of heaven, the skilful-handed Rbhus, Vata and Parjanya, of the mighty thundering one.
+
+<!-- P3500906 -->
+आप औषधीः प्रतिरंतु नो गिरो भगो रातिर्वाजिसो यंतु मे हवम् (*āpa auṣadhīḥ pratirantu no giro bhago rātirvājiso yantu me havam*) May the waters and plants carry our songs forward; may Bhaga, Rati and the strong ones come to my call.
+
+<!-- P3500907 -->
+(Rigveda Samhita 8-2-13)
+
+<!-- P3500908 -->
+इंद्राग्नी रोचना दिवः परि वाजेषु भूषथः (*indrāgnī rocanā divaḥ pari vājeṣu bhūṣathaḥ*) O Indra and Agni, you shine in the lights of heaven and are adorned in battles. तद्वां चेति प्रवीर्यं (*tadvāṃ ceti pravīryaṃ*) That heroic power of yours is made known.
+
+<!-- P3500909 -->
+(Rigveda Samhita 3-42-9)
+
+<!-- P3500910 -->
+Its meaning:
+
+<!-- P3500911 -->
+O Indra and Agni, you two, who give light to the world of the gods, become victorious in battles. Your ability makes known that you become victorious.
+
+<!-- P3500912 -->
+दिवः रोचना (*divaḥ rocanā*) स्वर्गस्य प्रकाशकौ (*svargasya prakāśakau*) the two who give light to heaven! Yaska, having said द्युरित्यह्नो नामधेयं द्योतत इति सतः (*dyurityahno nāmadheyaṃ dyotata iti sataḥ*) "dyu is a name of day, because it shines" (Ni. 1-7), has read it among the names of day (Ni. 2-21).
+
+<!-- P3500913 -->
+मित्रो जनान् यातयतिब्रुवाणो मित्रो दाधार पृथिवीमुत द्यां (*mitro janān yātayatibruvāṇo mitro dādhāra pṛthivīmuta dyāṃ*) Mitra, speaking, sets people to their tasks; Mitra upholds the earth and the heaven. मित्रः कृष्टीरनिमिषाभि चष्टे मित्राय हव्यं घृतवज्जुहोत (*mitraḥ kṛṣṭīranimiṣābhi caṣṭe mitrāya havyaṃ ghṛtavajjuhota*) Mitra watches the peoples with unwinking eye; offer to Mitra the oblation with ghee.
+
+<!-- P3500914 -->
+(Rigveda Samhita 3-59-1)
+
+<!-- P3500915 -->
+And-
+
+<!-- P3500916 -->
+विश्वकर्मन् हविषा वावृधानः स्वयं यजस्व पृथिवीमुत द्यां (*viśvakarman haviṣā vāvṛdhānaḥ svayaṃ yajasva pṛthivīmuta dyāṃ*) O Visvakarman, growing strong by the oblation, yourself sacrifice to earth and heaven. मुह्यंत्वने अभितो जनास इहास्माकं मघवा सूरिरस्तु (*muhyantvane abhito janāsa ihāsmākaṃ maghavā sūrirastu*) Let other people all around be bewildered; here let our wealthy patron be the leader.
+
+<!-- P3500917 -->
+(Rigveda Samhita 10-81-6)
+
+<!-- P3500918 -->
+Here too the meaning atmosphere or heaven has been explained for the word dyu. Taking it here as heaven, it is described that Indra and Agni make heaven shine.
+
+<!-- P3500919 -->
+वाजेषु परि भूषितः (*vājeṣu pari bhūṣitaḥ*) The word वाज (*vāja*) is stated among the names of battle (Ni. 2-9). Although this word has many meanings, here it is used in the sense of battle, war. It is also said: युवां परिथः सर्वतः अलंकृतौ भवतः (*yuvāṃ parithaḥ sarvataḥ alaṅkṛtau bhavataḥ*) you two are adorned on all sides; शत्रून् पराजित्य सर्वतो विजयमानौ वर्तेथे (*śatrūn parājitya sarvato vijayamānau vartethe*) having defeated the enemies you two remain victorious on every side. Addressing Indra and Agni, it is described that both of them are adorned in battles, and that, having conquered enemies, they are victorious in every way. And it is also said: वाजेषु संग्रामेषु शत्रून् परि भूषतः परिभवतः (*vājeṣu saṅgrāmeṣu śatrūn pari bhūṣataḥ paribhavataḥ*) in the battles, in the wars, you two overcome the enemies; that is, they are always conquerors of enemies.
+
+<!-- P3500920 -->
+By the sentence वां वीर्यं तत् व्र (*vāṃ vīryaṃ tat vra*) **NOTE** it is described that the ability of the two of you makes known to all the victory in the battle you have waged in your unique manner, and so the glory of the great heroic power of Indra and Agni is explained.
+
+<!-- P3500921 -->
+इंद्रानु पूषणा वयं सख्याय स्वस्तये (*indrānu pūṣaṇā vayaṃ sakhyāya svastaye*) Now, Indra and Pusan, we for friendship and welfare, हुवेम वाजसातये (*huvema vājasātaye*) would call for the winning of food. (Rigveda Samhita 6-57-1) Its meaning: now we pray to and call Indra and the deity Pusan, for our welfare, for the gaining of friendship with them, and for the gain of food. इदं वामस्ये हविः प्रियमिंद्राबृहस्पती (*idaṃ vāmasye haviḥ priyamindrābṛhaspatī*) This dear oblation is for the two of you, O Indra and Brhaspati. उक्थं मदश्च शस्यते (*ukthaṃ madaśca śasyate*) The hymn and the exhilarating draught are recited. (Rigveda Samhita 4-49-1) Its meaning: O Indra and Brhaspati, I offer in your mouth the oblation in the form of soma, which is well known here and most dear to you. And I recite and offer to you the shastra mantra that gives joy. विश्वं सत्यं मघवाना युवोरिदापश्चन प्रमिनंति व्रतं वा (*viśvaṃ satyaṃ maghavānā yuvoridāpaścana praminanti vrataṃ vā*) All is truly yours, O lords of wealth; and the waters do not transgress your ordinance. अच्छेंद्रा ब्रह्मणस्पती हविर्नोऽन्नं युजेव वाजिनां जिगतं (*acchendrā brahmaṇaspatī havirno 'nnaṃ yujeva vājināṃ jigataṃ*) O Indra and Brahmanaspati, come to our oblation and food, like two swift horses yoked together. Its meaning: O deities Indra and Brahmanaspati, lords of wealth, all praise is truly yours alone. All beings that dwell in the water do not go beyond the work of the two of you. As horses yoked to a chariot go toward grass, so come to our oblation. The meaning of this verse is clear. O deities Soma and Pusan, you two are lords of wealth, that is, you produce wealth and riches in cattle. You produced the world of heaven, that is, heaven, and the earth; heaven and earth came into being from you. Moreover, from your very birth you have been protectors of the whole world. Therefore the gods made you the chief cause of the state free of death, or made you the very cause of the state free of death; that is, through you all came to obtain the state of immortality (freedom from death). This is the main sense.
+
+**Progress note:** Done through PDF page 121
