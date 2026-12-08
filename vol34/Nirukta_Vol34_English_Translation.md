@@ -298,4 +298,95 @@ Having stated the characteristics of nouns, verbs and prepositions, the particle
 
 चिदित्येषोऽनेककर्मा (*cidityeṣo 'nekakarmā*): चित् (*cit*) has various meanings, but since it is read together with इव (*iva*), न (*na*), चित् (*cit*), नु (*nu*), which are comparative, its explanation is given here. आचार्यश्चिदिदं ब्रूयादिति पूजायामाचार्यः कस्मादा-चार्य आचारं ग्राहयत्याचिनोत्यर्थानाचिनोति बुद्धिमिति वा (*ācāryaścididaṃ brūyāditi pūjāyāmācāryaḥ kasmādā-cārya ācāraṃ grāhayatyācinotyarthānācinoti buddhimiti vā*): आचार्यश्चिदिदं ब्रूयात् (*ācāryaścididaṃ brūyāt*): "Would a teacher say this?", said by one who respects the teacher's capacity. Thus चित् (*cit*) can be used to express respect. Incidentally the derivation of the word acharya is given. आचारं ग्राहयति (*ācāraṃ grāhayati*): he who causes the traditional conduct to be grasped is an acharya; आचिनोति अर्थान् (*ācinoti arthān*): he who arranges well, in order, the meanings that are the objects of knowledge is an acharya; आचिनोति बुद्धिं (*ācinoti buddhiṃ*): he who develops the power of understanding in order is an acharya. Thus the word acharya can be derived in three ways. दधिचिदित्युपमार्थे (*dadhicidityupamārthe*): दधिचित् तक्रं (*dadhicit takraṃ*): buttermilk that is like curds; here चित् (*cit*) is comparative. कुल्माषांश्चिदाहरेत्यवकुत्सिते कुल्माषाः कुलेषु सीदन्ति (*kulmāṣāṃścidāharetyavakutsite kulmāṣāḥ kuleṣu sīdanti*): कुल्माषाः (*kulmāṣāḥ*): the things called kulmasha; कुलेषु सीदन्ति (*kuleṣu sīdanti*): are wasted in houses. Generally stale things are thrown out; they may be called kulmashas. A man who has come very hungry cannot wait until hot food is prepared. Such a man says, "I cannot bear the hunger; even if it is stale it does not matter, bring that." The words he may then use are कुल्माषांश्चित् आहर (*kulmāṣāṃścit āhara*); from the word चित् (*cit*) the sense of lowly, despicable comes. नु इत्येषोऽनेककर्मा (*nu ityeṣo 'nekakarmā*): नु (*nu*) also is a word of many meanings. इदं नु करिष्यतीति हेत्वपदेशे (*idaṃ nu kariṣyatīti hetvapadeśe*): नु (*nu*) indicates a reason, a cause. "Why does Devadatta eat so early in the morning today?" The answer may be ग्रामं नु गमिष्यति (*grāmaṃ nu gamiṣyati*): because he is going to the village. Here नु (*nu*) states the reason for Devadatta's morning meal. कथं नु करिष्यतीत्यनुपृष्टे नन्वेतदकार्षीदिति च (*kathaṃ nu kariṣyatītyanupṛṣṭe nanvetadakārṣīditi ca*): नु (*nu*) indicates a question. कथंनुकरिष्यति (*kathaṃnukariṣyati*): the occasion may be as follows. It is the time of setting out for the village, and there is doubt whether he will set out or not. The question then asked is, "How will he do it?" This sense of question comes from नु (*nu*). Another example: न नु एतदकार्षीत् (*na nu etadakārṣīt*): there is news that a man has gone to the village; on meeting him earlier than expected one may ask, "Did he not do this?", that is, did he not go to the village? Here too the sense of question is from नु (*nu*).
 
-**Progress note:** Done through PDF page 42
+<!-- done W0010 (PDF pp. 43-47) -->
+<!-- P3400082 -->
+अथाप्युपमार्थे भवति (*athāpyupamārthe bhavati*): नु (*nu*) is also fit for use in the sense of comparison. वृक्षस्य नु ते पुरुहूत (*vṛkṣasya nu te puruhūta*) वयाः वृक्षस्येव ते पुरुहूत (*vayāḥ vṛkṣasyeva te puruhūta*) शाखाः (*śākhāḥ*). वृक्षस्य वयाः नु (*vṛkṣasya vayāḥ nu*): like the branches of a tree; पूर्वीः ते ऊतयः (*pūrvīḥ te ūtayaḥ*), your former paths (which you used to follow when coming to our sacrifice); विरुरुहुः (*viruruhuḥ*): are covered (with grass and the like). Here नु (*nu*) is comparative. वयाः शाखा वेतेर्वातायना भवन्ति (*vayāḥ śākhā vetervātāyanā bhavanti*) शाखाः खशयाः शक्नोतेर्वा (*śākhāḥ khaśayāḥ śaknotervā*): शाखाः (*śākhāḥ*), branches, वेतेः (*veteḥ*): starting from the trunks of the tree they go (वियन्ति (*viyanti*)) in various directions in the sky, they spread out, and move only in the wind (वातायनाः (*vātāyanāḥ*), vata plus ayana); therefore they are called वयाः (*vayāḥ*); and खशयाः (*khaśayāḥ*) (खे शेरते (*khe śerate*)): they stay in the sky only (they rest on the sky); or, from शक्नोतेः (*śaknoteḥ*), birds, and because they are able to bear their fruits and flowers they are called शाखाः (*śākhāḥ*). This is, by the way, the derivation of वयाः (*vayāḥ*) and शाखाः (*śākhāḥ*). Here the explanation of the comparative इव (*iva*), नु (*nu*), न (*na*) and चित् (*cit*) is finished. अथयस्यागमादर्थपृथक्त्वमिह विज्ञायते न त्वौद्देशिकमिव (*athayasyāgamādarthapṛthaktvamiha vijñāyate na tvauddeśikamiva*) विग्रहेण पृथक्त्वात्स कर्मोपसंग्रहः (*vigraheṇa pṛthaktvātsa karmopasaṅgrahaḥ*): From here on the characteristics and exposition of the karmopasangraha indeclinables (conjunctions). Let us consider what meaning the conjunctions convey when they are used in a sentence. देवदत्तयज्ञदत्तौ पचेते (*devadattayajñadattau pacete*): Devadatta and Yajnadatta cook. देवदत्तयज्ञदत्तौ (*devadattayajñadattau*) – देवदत्तश्च यज्ञदत्तश्च (*devadattaśca yajñadattaśca*): here in the first the indeclinable giving the sense of combination is understood, and in the second the conjunction च (*ca*) is used. In both these expressions, although we say that the two persons Devadatta and Yajnadatta have joined together and are engaged in the work of cooking, the idea arises in our mind that both are engaged in the work separately. Persons who are separate in their own nature are engaged in one action. Even if the speaker has no intention of showing the separateness of those engaged in the action, because a conjunction has been used we grasp the separateness all the same. In the sentence गाः (*gāḥ*) (cows), अश्वान् (*aśvān*) (horses), पुरुषान् (*puruṣān*) (men), आनय (*ānaya*) (bring), separate knowledge of those things is unnecessary in the action of bringing. The word which, when used, makes the separateness of those engaged in the action indicated by the verb known of itself, even if the speaker did not intend it, is called karmopasangraha, samuccaya, conjunction, indeclinable. चेति समुच्चयार्थ उभाभ्यां संप्रयुज्यतेऽहं (*ceti samuccayārtha ubhābhyāṃ samprayujyate 'haṃ*) च त्वं च वृत्रहन्निति (*ca tvaṃ ca vṛtrahanniti*): च (*ca*) is of the sense of combination; that is, it shows that persons who are separate are engaged in one action; it joins two words together. अहं च त्वंच वृत्रहन् (*ahaṃ ca tvañca vṛtrahan*) (Rigveda Samhita 9-62-11): O slayer of Vritra, both I and you. Here the word च (*ca*) is used with both words (उभाभ्यां (*ubhābhyāṃ*)). एतस्मिन्नेवार्थे देवेभ्यश्च पितृभ्य आ (*etasminnevārthe devebhyaśca pitṛbhya ā*) इत्याकारः (*ityākāraḥ*): Like the letter च (*ca*), the letter आ (*ā*) also becomes a karmopasangraha indeclinable. In the following mantra, यो अग्निः कव्यवाहनः पितृन्यक्षदृतावृधः (*yo agniḥ kavyavāhanaḥ pitṛnyakṣadṛtāvṛdhaḥ*) प्रेदु हव्यानि वोचति देवेभ्यश्च (*predu havyāni vocati devebhyaśca*) पितृभ्य आ (*pitṛbhya ā*) (Rigveda Samhita 10-16-11): in place of देवेभ्यश्च पितृभ्यश्च (*devebhyaśca pitṛbhyaśca*) the usage is देवेभ्यश्च पितृभ्य आ (*devebhyaśca pitṛbhya ā*). For the letter आ (*ā*) the sense of च (*ca*) must be stated. वेति विचारणार्थे हन्ताहं पृथिवीमिमां (*veti vicāraṇārthe hantāhaṃ pṛthivīmimāṃ*) निदधा- नीह वेहवेति (*nidadhā- nīha vehaveti*): वा (*vā*) is of the sense of deliberation. हन्ताहं पृथिवीमिमां निदधानीह वेहवा (*hantāhaṃ pṛthivīmimāṃ nidadhānīha vehavā*): Having drunk soma, Indra has obtained immense power. He seems to have the power, and the mind too, to pluck up the earth and put it elsewhere. Then a deliberation arose in his mind: इहवा (*ihavā*), here or there, where shall I put it? The sense of this deliberation is from the word वा (*vā*). Thus the fourth section in the first chapter. Here the fourth section is concluded. 3 **NOTE**
+
+<!-- P3400083 -->
+Now the fifth section (khanda) in the first chapter
+
+<!-- P3400084 -->
+The fifth section in the first chapter.
+
+<!-- P3400085 -->
+———
+
+<!-- P3400086 -->
+वायुर्वा त्वा मनुर्वात्वेति अह (*vāyurvā tvā manurvātveti aha*) इति च ह इति (*iti ca ha iti*) च विनिग्रहार्थीयौ पूर्वेण संप्रयुज्येते (*ca vinigrahārthīyau pūrveṇa samprayujyete*) अयमहेदं करोत्वयमिदमिदं ह करिष्यतीदं (*ayamahedaṃ karotvayamidamidaṃ ha kariṣyatīdaṃ*) न करिष्यतीत्यथाप्युकार एतस्मिन्नेवार्थ उत्तरेण (*na kariṣyatītyathāpyukāra etasminnevārtha uttareṇa*) मृषे-मे वदंति सत्यमु ते (*mṛṣe-me vadanti satyamu te*) वदंतीत्यथापि पदपूरण इदमु तदु (*vadantītyathāpi padapūraṇa idamu tadu*) हीत्येषोऽनेककर्मेदं हि करिष्यतीति हेत्वपदेशे (*hītyeṣo 'nekakarmedaṃ hi kariṣyatīti hetvapadeśe*) कथं हि करिष्यतीत्यनुपृष्टे कथं (*kathaṃ hi kariṣyatītyanupṛṣṭe kathaṃ*) हि व्याकरिष्यतीत्यसूयायां किलेति विद्याप्रकर्ष (*hi vyākariṣyatītyasūyāyāṃ kileti vidyāprakarṣa*) एवं किलेत्यथापि न ननु (*evaṃ kiletyathāpi na nanu*) इत्येताभ्यां संप्रयुज्यतेऽनुपृष्टे न किलैवं (*ityetābhyāṃ samprayujyate 'nupṛṣṭe na kilaivaṃ*) ननु किलैवं मेति प्रतिषेधे (*nanu kilaivaṃ meti pratiṣedhe*) मा कार्षी-र्मा हार्षीरिति च (*mā kārṣī-rmā hārṣīriti ca*) खल्विति च खलु कृत्वा (*khalviti ca khalu kṛtvā*) खलु कृतमथापि पदपूरण एवं (*khalu kṛtamathāpi padapūraṇa evaṃ*) खलु तद्बभूवेति शश्वदिति विचिकित्सार्थीयो (*khalu tadbabhūveti śaśvaditi vicikitsārthīyo*) भाषायां शश्वदेवमित्यनुपृष्ट एवं शश्वदित्यस्वयंपृष्टे (*bhāṣāyāṃ śaśvadevamityanupṛṣṭa evaṃ śaśvadityasvayampṛṣṭe*) नूनमिति विचिकित्सार्थीयो भाषायामुभयमन्वध्यायं विचिकित्सार्थीयश्च (*nūnamiti vicikitsārthīyo bhāṣāyāmubhayamanvadhyāyaṃ vicikitsārthīyaśca*) पदपूरणश्चागस्त्य इंद्राय हविर्निरुप्य मरुद्भ्यः (*padapūraṇaścāgastya indrāya havirnirupya marudbhyaḥ*) संप्रदित्सांचकार (*sampraditsāñcakāra*) स इंद्र एत्य परिदेवयां (*sa indra etya paridevayāṃ*) चक्रे (*cakre*) (5)
+
+<!-- P3400087 -->
+———
+
+<!-- P3400088 -->
+अथापि समुच्चयार्थे भवति—वायुर्वा त्वा (*athāpi samuccayārthe bhavati—vāyurvā tvā*) मनुर्वा त्वेति (*manurvā tveti*)
+
+<!-- P3400089 -->
+In the previous section the discussion of the particle वा (*vā*) was begun, and it is continued at the beginning of this section. Here an example is given in which the particle वा (*vā*) is used: वायुर्वा त्वा मनुर्वा त्वा (*vāyurvā tvā manurvā tvā*) गंधर्वाः सप्तविंशतिः (*gandharvāḥ saptaviṃśatiḥ*) ते अग्ने अश्वमयुजंस्ते अस्मिंज्जवमादधुः (*te agne aśvamayujaṃste asmiñjjavamādadhuḥ*)
+
+<!-- P3400090 -->
+(Taittiriya Samhita 1-2-2; Kathaka 13-14; Maitrayani Samhita 1-11-1.)
+
+<!-- P3400091 -->
+In the mantra above, the particle वा (*vā*) in वायुर्वा त्वा मनुर्वा त्वा (*vāyurvā tvā manurvā tvā*) गंधर्वाः (*gandharvāḥ*) indicates the sense of the word अपि (*api*), that is, "and". The meaning of this sentence is: Vayu and the Gandharvas.
+
+<!-- P3400092 -->
+अह इति च ह (*aha iti ca ha*) इति च विनिग्रहार्थीयौ पूर्वेण (*iti ca vinigrahārthīyau pūrveṇa*) सं प्रयुज्येते अयमहेदं करोत्वयमिदमिदं (*saṃ prayujyete ayamahedaṃ karotvayamidamidaṃ*) ह करिष्यतीदं न करिष्यतीति (*ha kariṣyatīdaṃ na kariṣyatīti*)
+
+<!-- P3400093 -->
+The two particles अह (*aha*) and ह (*ha*) indicate mutual opposition in a sentence. For example, in the sentence अयमहेदं करोत्वयमिदं (*ayamahedaṃ karotvayamidaṃ*) the meaning is: let this one (Yajnadatta) do this work, let that one (Devadatta) do this (or that) work. When one says "this work, that work", it is clear that the two works are different. Therefore when two works that are opposed to each other, that is, not of one kind, are indicated, the particle अह (*aha*) is used. In the same way in इदं ह करिष्यतीदं न (*idaṃ ha kariṣyatīdaṃ na*) करिष्यतीति (*kariṣyatīti*), he will do this work, he will not do that work, the particle ह (*ha*) also indicates separate works that differ from each other.
+
+<!-- P3400094 -->
+अथाप्युकार एतस्मिन्नेवार्थ उत्तरेण मृषेमे (*athāpyukāra etasminnevārtha uttareṇa mṛṣeme*) वदंति सत्यमुते वदंतीति (*vadanti satyamute vadantīti*)
+
+<!-- P3400095 -->
+The particle उ (*u*) also is used in the same sense of opposition mentioned above. This particle उ (*u*) is used where the second sentence is opposed to the meaning of the first. For example: मृषेमे वदंति सत्यमु ते (*mṛṣeme vadanti satyamu te*) वदंति (*vadanti*): these say what is false, those say only the truth.
+
+<!-- P3400096 -->
+अथापि पदपूरण इदमु तदु (*athāpi padapūraṇa idamu tadu*)
+
+<!-- P3400097 -->
+Not in the sense stated above, the particle उ (*u*) is used for completing the word, that is, in metrical verses, when a syllable is short, this उ (*u*) is added to complete the foot. Therefore in such contexts this particle उ (*u*) has no special meaning. For example: इदमु त्यत्पुरुतमं पुरस्ताज्ज्योतिस्तमसो वयुनावदस्थात् (*idamu tyatpurutamaṃ purastājjyotistamaso vayunāvadasthāt*) नूनं दिवो दुहितरोविभातीर्गातुं कृणवन्नुषसो (*nūnaṃ divo duhitarovibhātīrgātuṃ kṛṇavannuṣaso*) जनाय (*janāya*)
+
+<!-- P3400098 -->
+(Rigveda Samhita 4-51-1)
+
+<!-- P3400099 -->
+तदु प्रयक्षतममस्य कर्म दस्मस्य (*tadu prayakṣatamamasya karma dasmasya*) चारुतममस्ति दंसः (*cārutamamasti daṃsaḥ*) उपह्वरे यदुपरा अपिन्वन्मध्वर्णसो (*upahvare yaduparā apinvanmadhvarṇaso*) **NOTE**
+
+<!-- P3400100 -->
+(Rigveda Samhita 1-62-6)
+
+<!-- P3400101 -->
+The particle उ (*u*) in these two verses has no special meaning.
+
+<!-- P3400102 -->
+हीत्येषोऽनेककर्मेदं हि करिष्यतीति हेत्वपदेशे (*hītyeṣo 'nekakarmedaṃ hi kariṣyatīti hetvapadeśe*) कथं हि करिष्यतीत्यनुपृष्टे कथं (*kathaṃ hi kariṣyatītyanupṛṣṭe kathaṃ*) हि व्याकरिष्यतीत्यसूयायां (*hi vyākariṣyatītyasūyāyāṃ*)
+
+<!-- P3400103 -->
+The particle हि (*hi*) is used when many kinds of action are spoken of. In इदं हि करिष्यति (*idaṃ hi kariṣyati*), he will do it, हि (*hi*) is used to indicate a reason. कथं हि व्याकरिष्यतीत्यनुपृष्टे (*kathaṃ hi vyākariṣyatītyanupṛṣṭe*): हि (*hi*) is used also when the question is asked, "How will he do it?"; and कथं हि व्याकरिष्यतीत्यसूयायां (*kathaṃ hi vyākariṣyatītyasūyāyāṃ*) when one asks with envy how he can explain (give the meaning of) it. Envy (asuya) means censure, intolerance of the good qualities of others.
+
+<!-- P3400104 -->
+किलेति विद्याप्रकर्ष एवं किलेति (*kileti vidyāprakarṣa evaṃ kileti*)
+
+<!-- P3400105 -->
+The particle किल (*kila*) is used when great understanding or knowledge is indicated. If after a sentence one says एवं किल (*evaṃ kila*), the sense appears: "Did he not say it well?" and the like.
+
+<!-- P3400106 -->
+अथापि न ननु इत्येताभ्यां (*athāpi na nanu ityetābhyāṃ*) संप्रयुज्यतेऽनुपृष्टे न किलैवं ननु (*samprayujyate 'nupṛṣṭe na kilaivaṃ nanu*) किलैवं (*kilaivaṃ*)
+
+<!-- P3400107 -->
+Besides, the word किल (*kila*) is used together with the words न (*na*) and ननु (*nanu*). न किलैवं (*na kilaivaṃ*): "Is it not so?" ननु किलैवं (*nanu kilaivaṃ*): "Very well, it is so indeed, is it not?" It is used in these senses.
+
+<!-- P3400108 -->
+मेति प्रतिषेधे मा कार्षीर्मा (*meti pratiṣedhe mā kārṣīrmā*) हार्षीरिति च (*hārṣīriti ca*)
+
+<!-- P3400109 -->
+The particle मा (*mā*) indicates the sense of negation, "do not", "must not". माकार्षीः (*mākārṣīḥ*): do not do it; मा हार्षीः (*mā hārṣīḥ*): you must not carry it off; and so on.
+
+<!-- P3400110 -->
+खल्विति च खलु कृत्वा (*khalviti ca khalu kṛtvā*) खलु कृतं (*khalu kṛtaṃ*)
+
+<!-- P3400111 -->
+The particle खलु (*khalu*) also, like the word मा (*mā*) mentioned above, expresses negation. खलु कृत्वा (*khalu kṛtvā*): enough of what was done; खलु कृतं (*khalu kṛtaṃ*): it is done, no more; it indicates senses such as these.
+
+**Progress note:** Done through PDF page 47
