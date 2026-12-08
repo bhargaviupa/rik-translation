@@ -9482,4 +9482,125 @@ He quotes the mantra that sets forth the praise of Mrityu. O Mrityu, go by anoth
 <!-- P3503129 -->
 इति वा निगदव्याख्याता ॥ (*iti vā nigadavyākhyātā ‖*) "Or thus: that verse has been explained by its mere recital."
 
-**Progress note:** Done through PDF page 484
+<!-- done W0095 (PDF pp. 484-489) -->
+<!-- P3503130 -->
+Since this is an interpolated quarter-verse, the commentators beginning with Durga did not explain it. In this hymn the praise of the deity Mrityu and the mantras used in the rites for the fathers are stated. In the Brihaddevata, the work stated by Shaunaka, the following is said about this hymn.
+
+<!-- P3503131 -->
+चतस्रस्ता स्तुतिर्मृत्योरंत्ये क्लृप्ताश्च कर्मणि (*catasrastā stutirmṛtyorantye klṛptāśca karmaṇi*) "Those four are the praise of Mrityu, and they are prescribed for the final rite." (10)
+
+<!-- P3503132 -->
+मृतशिष्येभ्य आशास्ते इमे ज्योग्जीवनं पुनः । (*mṛtaśiṣyebhya āśāste ime jyogjīvanaṃ punaḥ |*) "For the dead he prays; with the verse Ime, again a long life;" इमं जीवेभ्य आशास्ते तेभ्यः परिधिकर्मणि (*imaṃ jīvebhya āśāste tebhyaḥ paridhikarmaṇi*) "with the verse Imam he prays for the living, for them, in the rite of the boundary stone." (11)
+
+<!-- P3503133 -->
+The first four verses of this hymn praise the deity Mrityu. These mantras are used in the funeral rites. In the third verse, beginning Ime jiva, a prayer for a long life is stated for those who belong to the household of the dead and are still living. The fourth verse, beginning Imam jivebhyah, is used in the rite of setting up a stone around those who are living, so that they may escape from death.
+
+<!-- P3503134 -->
+यथा धातृत्वष्ट्रे ततो यान्या इमास्त्रिति । (*yathā dhātṛtvaṣṭre tato yānyā imāstriti |*) "As for Dhatri and Tvashtri, then the verses beginning Ima nari;" स्त्रीणामाशिषमाशास्ते तय्यैवांजनकर्मणि (*strīṇāmāśiṣamāśāste tayyaivāñjanakarmaṇi*) "he prays the blessing of the women, in that same rite of anointing." (12)
+
+<!-- P3503135 -->
+The 5th, 6th and 7th verses of this hymn, beginning Yathahani arohata and Ima narih, are to be recited by the women of the dead man's household when they anoint their eyes with ghee or with collyrium (black). In these verses the assurance is given that those women will obtain a long life. Of these verses, Dhatri is the deity of the fifth verse and Tvashtri of the sixth.
+
+<!-- P3503136 -->
+उद्दीर्ष्व नारीत्यनया मृतं पत्न्यनुहोहति । (*uddīrṣva nārītyanayā mṛtaṃ patnyanuhohati |*) "With the verse Uddirshva nari the wife lies down beside the dead man;" भ्राता कनीयास्प्रेतस्य सिगद्य प्रतिषेधति (*bhrātā kanīyāspretasya sigadya pratiṣedhati*) "the younger brother of the dead man forbids her." (13)
+
+<!-- P3503137 -->
+कुर्यादेतत्कर्म होता देवरो न भवेद्यदि । (*kuryādetatkarma hotā devaro na bhavedyadi |*) "The hotri priest should perform this rite if there is no brother-in-law;" प्रेतानुगमनं न स्यादिति ब्राह्मणशासनात् (*pretānugamanaṃ na syāditi brāhmaṇaśāsanāt*) "there should be no following of the dead, by the command of the Brahmana." (14)
+
+<!-- P3503138 -->
+वर्णानामितरेषां च स्त्रीधर्मोऽयं भवेन्न वा ॥ (*varṇānāmitareṣāṃ ca strīdharmo 'yaṃ bhavenna vā ‖*) "For the other classes this rule for women may hold or not."
+
+<!-- P3503139 -->
+Reciting the verse beginning Udirshva nari, the wife of the dead man would climb on the pyre, ready to go with her husband. Then the younger brother of the husband, the brother-in-law of the wife, forbids that woman to go with him. If the dead man has no younger brother, the priest himself does that work. There is a command of the Brahmanas that one should not go with the body of the dead. For Brahmanas and for the other classes, in the matter of the wives of the dead, this rule may be followed if one wishes; otherwise it may be left aside.
+
+<!-- P3503140 -->
+शांत्यर्थं धनुरादाने प्रेतस्यर्चं धनुर्जपेत् । (*śāntyarthaṃ dhanurādāne pretasyarcaṃ dhanurjapet |*) "For peace, when taking up the bow of the dead man, he should recite the verse about the bow;" यस्मादेताः प्रयुज्यंते श्मशाने चांत्यकर्मणि (*yasmādetāḥ prayujyante śmaśāne cāntyakarmaṇi*) "because these verses are used at the burning ground and in the final rite," (15) तस्माद्वदेत्र्ऋचस्यास्य देवतां मृत्युमेव तु । (*tasmādvadetrṛcasyāsya devatāṃ mṛtyumeva tu |*) "therefore one should say that the deity of this verse is Mrityu alone."
+
+<!-- P3503141 -->
+If the dead man was a Kshatriya, then, for peace, when taking in the hand the bow that he used, to place it beside the dead body, this verse beginning Dhanurhastat is to be recited. Since this verse and the verses that follow are recited when the funeral rites are performed at the burning ground, Mrityu is said to be the deity of these verses.
+
+<!-- P3503142 -->
+मंत्रेषु ह्यनिरुक्तेषु देवतां कर्मतो वदेत् (*mantreṣu hyanirukteṣu devatāṃ karmato vadet*) "In mantras whose deity is not stated, one should name the deity from the rite;" (16) मंत्रतः कर्मतश्चैव प्रजापतिरसंभवे । (*mantrataḥ karmataścaiva prajāpatirasambhave |*) "from the mantra and from the rite; where neither is possible, Prajapati."
+
+<!-- P3503143 -->
+In the mantras of this hymn, where the use or the deity is not stated, the deity and the use of each mantra should be stated according to the rite that is performed. Where nothing is clear, one may say that Prajapati is the deity of those mantras, according to the sense of the mantra and the rite performed.
+
+<!-- P3503144 -->
+पराश्चतस्रो यास्त्वत्र उप सर्पेति पार्थिवी (*parāścatasro yāstvatra upa sarpeti pārthivī*) "The further four verses here, beginning Upa sarpa, are addressed to the Earth;" (17) तासां प्रयोगः प्रेतस्य अस्थिसंचयकर्मणि ॥ (*tāsāṃ prayogaḥ pretasya asthisañcayakarmaṇi ‖*) "their use is in the rite of gathering the bones of the dead."
+
+<!-- P3503145 -->
+The next four verses, that is, the four verses from the verse Upa sarpa onward (10-13), are used in the rite called gathering of the bones, which is a part of the funeral rites. (After the dead body has been burnt, the rite of collecting the bones in one place, to throw them into a river and the like, is called gathering of the bones.)
+
+<!-- P3503146 -->
+प्रतीचीने यथाहानि अपहृत्येतराणि तु (*pratīcīne yathāhāni apahṛtyetarāṇi tu*) "In the verse Pratichine, as in the verse Yathahani, having removed the others;" (18) अहस्सु पितरो दधुरित्याशास्तेऽन्त्ययाशिषः । (*ahassu pitaro dadhurityāśāste 'ntyayāśiṣaḥ |*) "with the verse Ahassu pitaro dadhuh he prays the blessings, with the last verse;" अहःस्वागामिषु च मां प्रयतं समजीवयन् (*ahaḥsvāgāmiṣu ca māṃ prayataṃ samajīvayan*) "and in the coming days they brought me, restrained, to life." (19)
+
+<!-- P3503147 -->
+(Brih. De. 7-10 to 19)
+
+<!-- P3503148 -->
+In the last verse, beginning Pratirchine, it is stated that the deities of the fathers have given the blessing that the performer of the rite may have increase of life even on the days when he performs the rite.
+
+<!-- P3503149 -->
+In the work called Rigvidhana, stated by Shaunaka, the following is said about this hymn.
+
+<!-- P3503150 -->
+मृत्युमेव प्रपद्येत परं मृत्यो जपन् द्विजः । (*mṛtyumeva prapadyeta paraṃ mṛtyo japan dvijaḥ |*) "The twice-born should approach Mrityu alone, reciting Param mrityo;"
+
+<!-- P3503151 -->
+नक्तभोजी मिताहारः परिसंवत्सरं सदा (*naktabhojī mitāhāraḥ parisaṃvatsaraṃ sadā*) "eating at night, of measured food, always for a full year;" (40) नैनं पुरायुषो मृत्युर्नयते ससुतप्रजं । (*nainaṃ purāyuṣo mṛtyurnayate sasutaprajaṃ |*) "Mrityu does not take him, with his sons and offspring, before his full age."
+
+<!-- P3503152 -->
+If a twice-born man recites this hymn beginning Param mrityo, the deity Mrityu becomes kind and pleased with him. At the time of reciting in this way, he should fast by day while reciting and eat measured food only at night. If he recites in this way for one year, the deity Mrityu does not carry him off, nor his sons and others, before his fixed span of life is complete.
+
+<!-- P3503153 -->
+फलाहारो जयेन्मृत्युं त्रिभिर्वर्षैर्मिताशनः । (*phalāhāro jayenmṛtyuṃ tribhirvarṣairmitāśanaḥ |*) "Living on fruit, of measured food, for three years he conquers death;" षष्ठे काले तु भुंजीत फलं मूलमथापि वा ॥ (*ṣaṣṭhe kāle tu bhuñjīta phalaṃ mūlamathāpi vā ‖*) "at the sixth time he should eat fruit or else a root."
+
+<!-- P3503154 -->
+Certain rules are to be followed at the time of reciting in honour of this deity Mrityu. Every day, fasting by day, he should eat only roots, fruits and the like in the sixth watch, that is, in the second watch after sunset. The man who recites in this way, with measured food, for three years has no fear of death.
+
+<!-- P3503155 -->
+स्थानासनभ्यां विहरेदुदके शिशिरे वसेत् (*sthānāsanabhyāṃ viharedudake śiśire vaset*) "He should pass the time standing and sitting, and in the cold season dwell in water;" (42) ग्रीष्मे पंचतपास्तु स्याद्वर्षास्वभ्रावकाशकः । (*grīṣme pañcatapāstu syādvarṣāsvabhrāvakāśakaḥ |*) "in summer he should practise the five fires, in the rains be under the open sky;" एवं युक्तो जयेन्मृत्युं रोगेभ्यश्च प्रमुच्यते (*evaṃ yukto jayenmṛtyuṃ rogebhyaśca pramucyate*) "so engaged, he conquers death and is freed from diseases." (43)
+
+<!-- P3503156 -->
+At the time of reciting, in the cold season, that is in winter, he should stand in the middle of water and recite. In summer he should stand in the middle of the five fires and recite. In the rainy season he should stand outside the house, getting wet in the rain, and recite. The man who recites in this way removes the fear of death and lives free from disease.
+
+<!-- P3503157 -->
+भ्रातुर्भार्यामपुत्रस्य संतानार्थं मृते पतौ । (*bhrāturbhāryāmaputrasya santānārthaṃ mṛte patau |*) "The wife of a childless brother, when her husband is dead, for the sake of offspring," देवरोन्वारुरुक्षंतीमुदीष्वेर्ति निवर्तयेत् (*devaronvārurukṣantīmudīṣverti nivartayet*) "as she wishes to ascend the pyre, the brother-in-law should turn her back with the verse Udirshva." (44) ऋतुकाले तु संप्राप्ते घृताभ्यक्तोऽथ वाग्यतः । (*ṛtukāle tu samprāpte ghṛtābhyakto 'tha vāgyataḥ |*) "When the season has come, anointed with ghee and restrained in speech," एकमुत्पादयेत्पुत्रं न द्वितीयं कथंचन (*ekamutpādayetputraṃ na dvitīyaṃ kathañcana*) "he should beget one son, never a second." (45) (Rigvidhana, chapter 3)
+
+<!-- P3503158 -->
+When an elder brother has died without offspring, and his wife is ready to go with the dead body on the pyre, the younger brother of the dead man should stop his elder brother's wife, his sister-in-law, from going, and bring her back home. Then, after that woman has bathed after her season, he should purify himself with ghee-anointing and the like, unite with that woman and beget one son only. He should never again, in any circumstances, have union with that woman in order to have another son.
+
+<!-- P3503159 -->
+In the Shatapatha Brahmana there is a story concerning Mrityu, the deity of this hymn. In former times the gods and men performed sacrifices and the like and, as the fruit of it, went to the heavenly worlds with their bodies. While this was so,
+
+<!-- P3503160 -->
+स मृत्युर्देवानब्रवीत् । (*sa mṛtyurdevānabravīt |*) "Mrityu said to the gods:" अथैव सर्वे मनुष्या अमृता भविष्यंत्यथ को मह्यं भागो भविष्यतीति । (*athaiva sarve manuṣyā amṛtā bhaviṣyantyatha ko mahyaṃ bhāgo bhaviṣyatīti |*) "If now all men will become immortal, what share will be mine?" ते होचुर्नातोः परः कश्चन सह शरीरेणामृतोऽसद्यदैव त्वमेतं भागं हरासै । (*te hocurnātoḥ paraḥ kaścana saha śarīreṇāmṛto 'sadyadaiva tvametaṃ bhāgaṃ harāsai |*) "They said: henceforth no one will be immortal with the body; you shall take this share." अथ व्यावृत्य शरीरेणामृतोऽसद्विद्यया वा कर्मणा वेति । (*atha vyāvṛtya śarīreṇāmṛto 'sadvidyayā vā karmaṇā veti |*) "Then, having left the body, he will be immortal, whether by knowledge or by rite." यद्वै तदब्रुवन् विद्यया वा कर्मणा वेति । (*yadvai tadabruvan vidyayā vā karmaṇā veti |*) "What they said, by knowledge or by rite," एष हैव सा विद्या यदग्निरेतदु हैव तत्कर्म यदग्निः । (*eṣa haiva sā vidyā yadagniretadu haiva tatkarma yadagniḥ |*) "this is that knowledge, namely Agni; this is that rite, namely Agni." ते ये एवमेतद्विदुर्येवैतत्कर्म कुर्वते मृत्वा पुनस्संभवंति । (*te ye evametadviduryevaitatkarma kurvate mṛtvā punassambhavanti |*) "Those who know this thus and those who perform this rite are born again after dying;" ते ते संभवंत एव अमृतत्वमभिसंभवति । (*te te sambhavanta eva amṛtatvamabhisambhavati |*) "being born, they attain immortality." अथ ये एवं न विदुर्येवैतत्कर्म न कुर्वते मृत्वा पुनस्संभ- वंति ते एतस्यैवान्नं पुनःपुनर्भवंति ॥ (*atha ye evaṃ na viduryevaitatkarma na kurvate mṛtvā punassambha- vanti te etasyaivānnaṃ punaḥpunarbhavanti ‖*) "But those who do not know this thus and do not perform this rite, are born again after dying and become again and again the food of this one."
+
+<!-- P3503161 -->
+(Sha. Bra. 10-4-3-9, 10)
+
+<!-- P3503162 -->
+Once upon a time Mrityu spoke to the gods thus: O gods, by performing good works such as sacrifice you have obtained freedom from death (immortality, living always without dying). In the same way all men, performing sacrifices and the like, will obtain immortality (eternal happiness in heaven). What then is my work? What am I to do? Nobody will die at all. The gods then said: Very well, then from now on, though men may have done good deeds and become fit for immortality or the happiness of heaven, let them not go to heaven with their bodies; you take possession of their bodies. Thereby let them come under the power of death, leave their breath and their body here, and go to heaven with another body. Therefore from that time on, men who have become fit for immortality, whether by knowledge or by the performance of good works, leave the body here and obtain immortality (the eternal happiness of heaven) only after they have died. Here the words vidyaya karmana va mean knowledge or rite connected with Agni. Those who, knowing this, perform the rite obtain immortality after death. Those who do not know this, however many rites they perform, are born again and again after death and come under the power of death in every birth: so it is said.
+
+<!-- P3503163 -->
+In the Aitareya Brahmana a wonderful situation is stated.
+
+<!-- P3503164 -->
+स वा एष न कदाचनास्तमेति नोदेति । (*sa vā eṣa na kadācanāstameti nodeti |*) "This one never sets and never rises." तं यदस्तमेतीति मन्यंतेऽह एव तदंतमित्वाथात्मानं विपर्यस्यते रात्रीमेवास्तात्कुरुतेऽहः परस्तात् । (*taṃ yadastametīti manyante 'ha eva tadantamitvāthātmānaṃ viparyasyate rātrīmevāstātkurute 'haḥ parastāt |*) "When they think that he sets, it is that, having reached the end of the day, he reverses himself, making night below and day beyond." अथ यदेनं प्रातरुदेतीति मन्यंते रात्रेरेव तदंतमित्वाथात्मानं विपर्यस्यतेऽहरेवाधस्तात्कुरुते रात्रिं परस्तात् । (*atha yadenaṃ prātarudetīti manyante rātrereva tadantamitvāthātmānaṃ viparyasyate 'harevādhastātkurute rātriṃ parastāt |*) "And when they think that he rises in the morning, it is that, having reached the end of the night, he reverses himself, making day below and night beyond." स वा एष न कदाचन निम्रोचति । (*sa vā eṣa na kadācana nimrocati |*) "This one never sets." न ह वै कदाचन निम्रोचत्येतस्य ह सायुज्यं सरूपतां सलोकतामश्नुते य एवं वेद य एवं वेद ॥ (*na ha vai kadācana nimrocatyetasya ha sāyujyaṃ sarūpatāṃ salokatāmaśnute ya evaṃ veda ya evaṃ veda ‖*) "He never sets; he who knows this thus attains union with him, likeness of form and a common world with him, he who knows this thus."
+
+<!-- P3503165 -->
+(Ai. Bra. 14-44)
+
+<!-- P3503166 -->
+In the usage of the world we say that the sun rises and sets. But the sun remains where he is; he neither rises nor sets. When people think that the sun sets, in reality the sun does not set. At the end of the day, night and day arise at the same time in the regions on the two sides of the sun. That is, when it is day on the side facing the sun, it is night on another side,
+
+<!-- P3503167 -->
+and likewise, when it is said that the sun rises in the morning, that too is not the real fact: at the very time when it is dark, that is night, on one side of the sun, it becomes day on another side. Even then, on two sides of the sun, night on one side and day on the other are seen at the same time; and in the region where it was night before it is now day, and in the region where it was day it is now night. This is seen by the order of change, but the sun never goes to rest, that is, he never sets. When we think that he has set, he has made day in another region and goes on shining there. The man who knows this course of the sun reaches the world of the sun and obtains union with the sun; for him there is no old age, death and the like, no rebirth and no sorrow. He is always immersed in eternal bliss. Thus the description of the excellent state of life after death is stated.
+
+<!-- P3503168 -->
+The conversation and the inquiry into the truth between Nachiketas, son of a sage of the Gautama family, and the deity Mrityu, concerning the state reached after death, is briefly told in the eighth anuvaka of the eleventh section of the third book of the Taittiriya Brahmana (3-11-8); the same is described at length and with discussion in the Kathopanishad. Since in that whole Upanishad their dialogue is long, we state here only its summary.
+
+<!-- P3503169 -->
+The brief explanation of the Kathopanishad.
+
+**Progress note:** Done through PDF page 489
