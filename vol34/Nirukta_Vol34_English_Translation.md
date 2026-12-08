@@ -12989,4 +12989,113 @@ We pray and call upon Indra, who has stretched out his arms upward for the prote
 <!-- P3404232 -->
 When Yaska gives the explanation of the word सृप्रः (*sṛpraḥ*), he has also given the explanation of the word सृप्रकरस्नं (*sṛprakarasnaṃ*) which occurs in this Rik.
 
-**Progress note:** Done through PDF page 820
+<!-- done W0169 (PDF pp. 821-826) -->
+<!-- P3404233 -->
+सृप्रः सर्पणात् (*sṛpraḥ sarpaṇāt*) Srapra is so called from sarpana, creeping. इदमपीतरत् सृप्रमेतस्मादेव सर्पिर्वा तैलं वा (*idamapītarat sṛprametasmādeva sarpirvā tailaṃ vā*) This other srapra too, namely ghee or oil, comes from this same root. सृप्रकरस्यमूतये इत्यपि निगमो भवति (*sṛprakarasyamūtaye ityapi nigamo bhavati*) There is also a Vedic passage: srapra-karasnam-utaye. करस्नौ बाहू कर्मणां प्रस्नातारौ (*karasnau bāhū karmaṇāṃ prasnātārau*) The two karasna are the two arms, which accomplish (prasnatarau) works (Ni. 6-12). That is to say, the word srapra is formed from the root सृप् (*sṛp*), which means to slip away, to glide off. Even when the word srapra has the sense of ghee or oil (taila), it is formed from this same root. सृप्रकरस्नमूतये (*sṛprakarasnamūtaye*) is the example from the Vedic text. करस्नौ (*karasnau*) means the two hands that are stretched out and extended. In the present Rik the meaning is that Indra has stretched out his two hands upward in order to protect the people. बृबदुक्थं (*bṛbadukthaṃ*): in order to explain this word also, Yaska has given the etymology of the word: बृबदुक्थं । बृबदुक्थो महदुक्थो वक्तव्यमस्मा उक्थमिति बृबदुक्थो वा । बृबदुक्थं हवामहे इत्यपि निगमो भवति (*bṛbadukthaṃ | bṛbaduktho mahaduktho vaktavyamasmā ukthamiti bṛbaduktho vā | bṛbadukthaṃ havāmahe ityapi nigamo bhavati*) Brihaduktha is one of great uktha (hymn); or one for whom an uktha is to be spoken; or Brihaduktha otherwise. There is also the Vedic passage: brihaduktham havamahe (Ni. 6-4). Brihaduktha means a great hymn composed in an excellent manner; the sense of the word is Indra, who is praised with such excellent praises. Taking, as the example, the very sentence बृबदुक्थं हवामहे (*bṛbadukthaṃ havāmahe*) in the present Rik, he has given the explanation of the meaning. ऋदूदरः (*ṛdūdaraḥ*) (14) ऋदूदरः सोमो मृदूदरो मृदुरुदरेष्विति वा (*ṛdūdaraḥ somo mṛdūdaro mṛdurudareṣviti vā*) Ridudara is Soma, that is, one whose belly is soft; or one that is soft in the bellies. ऋदूदरेण सख्या सचेय (*ṛdūdareṇa sakhyā saceya*) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) There is also the Vedic passage: may I be joined in friendship with Ridudara (3). The example Rik: ऋदूदरेण सख्या सचेय यो मा न रिष्येद्धर्यश्व पीतः । अयं यः सोमो न्यधाय्यस्मे तस्मा इंद्रं प्रतिरमेव्यायुः (*ṛdūdareṇa sakhyā saceya yo mā na riṣyeddharyaśva pītaḥ | ayaṃ yaḥ somo nyadhāyyasme tasmā indraṃ pratiramevyāyuḥ*) (Rigveda Samhita 8-48-10). Its meaning: I shall gain friendship with that Soma, filling the belly, which does not harm me when it is drunk. O Indra, lord of the bay horses, I pray to you, the Lord, that the Soma I have drunk may remain in my belly for a long time. ऋदूदरेण (*ṛdūdareṇa*): the etymology is given thus: ऋदूदरः सोमो मृदूदरो मृदुरुवरेष्विति वा (*ṛdūdaraḥ somo mṛdūdaro mṛduruvareṣviti vā*) ऋदूदरेण सख्या सचेय इत्यपि निगमो भवति (*ṛdūdareṇa sakhyā saceya ityapi nigamo bhavati*) Ridudara means Soma, or the Soma juice. Because the inside of this Soma is soft, or because it is soft in the belly of the one who drinks it (soft meaning gentle, without distress or harm), Soma is called Ridudara. In this matter the present Rik, ऋदूदरेण सख्या सचेय (*ṛdūdareṇa sakhyā saceya*), is itself the example. The chief sense is that the drinking of Soma causes no distress whatever to the belly and remains a source of joy. ऋदूपे (*ṛdūpe*) (15) ऋदूपे इत्युपरिष्टात् व्याख्यास्यामः (*ṛdūpe ityupariṣṭāt vyākhyāsyāmaḥ*) We shall explain ridupe further on (4). The explanation of the word ऋदूपे (*ṛdūpe*) will be given later (Ni. chapter 6 section 33). पुलुकामः पुरुकामः (*pulukāmaḥ purukāmaḥ*) Pulukama is Purukama (16). पुलुकामः (*pulukāmaḥ*) पुलुकामो हि मर्त्यः (*pulukāmo hi martyaḥ*) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) There is also the Vedic passage: man is indeed of many desires (3). The example Rik: इमं नु सोममंतितो हृत्सु पीतमुपब्रुवे । यत्सीमागश्चकृमा तत्सु मृळतु पुलुकामो हि मर्त्यः (*imaṃ nu somamantito hṛtsu pītamupabruve | yatsīmāgaścakṛmā tatsu mṛḷatu pulukāmo hi martyaḥ*) (Rigveda Samhita 1-179-5). Its meaning: Men are of many desires; therefore, approaching this Soma, drunk in the heart through the mind, I pray that the fault committed by us, the disciple (the sin of hearing the amorous talk of the teacher and his wife), be removed. (I ask the moon, the presiding deity of the mind, to remove the sin.) Pulukama means Purukama, one who has much desire. This Rik has been explained in two or three ways. Here the disciple of Agastya expresses repentance for his sinful act. That repentance may be for the sin arising from hearing the conversation of Agastya and Lopamudra about their amorous desire. Or, since the natural faults of man are many and violent desire is one of them, he may have expressed repentance for such a fault. And the means by which this sin is to be removed is prayer addressed to Soma. But here there is room for dispute also as to whether Soma means the Soma juice or the moon. Therefore even Sayana was not able to give an exact meaning for this Rik. First: गुर्वोः कामप्रलापश्रवणविषयं पापं कृतवंतः तस्मादागस्य सुखयतु (*gurvoḥ kāmapralāpaśravaṇaviṣayaṃ pāpaṃ kṛtavantaḥ tasmādāgasya sukhayatu*) May there be removal of the sin arising from our having heard the amorous talk of our teachers (the couple). And second: पुरुकामो हि मर्त्यः कामहतःसन् कामेन निरुद्ध इव वर्तते (*purukāmo hi martyaḥ kāmahataḥsan kāmena niruddha iva vartate*) Man, afflicted by various desires, is as if restrained by the desire for objects, and so incurs sin; may this sin be removed. This is how he has prayed. But how is this sin to be removed? Through prayer addressed to Soma. What does the word Soma mean? It may be the Soma juice or the moon. In the Rigveda nowhere is the word Soma explained as the moon. But if it is said to be the deity Soma, it applies to both meanings. Since the identity of the deity Soma with the moon is stated in many places, and since in many places prayer is addressed to this deity Soma for the removal of sin, there is room here for both meanings. सोमेनादित्या बलिनः सोमेन पृथिवी मही । अथो नक्षत्राणामेषामुपस्थे सोम आहितः (*somenādityā balinaḥ somena pṛthivī mahī | atho nakṣatrāṇāmeṣāmupasthe soma āhitaḥ*) (Rigveda Samhita 10-85-2). Where Indra and the other gods, and the worlds such as the earth, are described as gaining growth through Soma alone, the meaning fits here even if Soma is taken in the sense of the juice. Since the moon is the cause of the nourishment of all worlds, the meaning is natural even if the moon is meant. And in the Shatapatha Brahmana: एष वै सोमो राजा देवानामन्नं यच्चंद्रमाः (*eṣa vai somo rājā devānāmannaṃ yaccandramāḥ*) This is Soma the king, the food of the gods, namely the moon (Shatapatha Brahmana 1-6-4-5). Thus the identity of the moon and Soma is described. Likewise in the following sentences also there is this kind of description. चंद्रमा वै ब्रह्मा सोमो वै चंद्रमाः (*candramā vai brahmā somo vai candramāḥ*) The moon is Brahma; Soma is the moon (Shatapatha Brahmana 12-1-1-2). सूर्य एवाग्नेयः (*sūrya evāgneyaḥ*) The sun alone belongs to Agni. चंद्रमाः सौम्यः (*candramāḥ saumyaḥ*) The moon belongs to Soma (Shatapatha Brahmana 1-6-3-24). Thus in various places the moon is called Saumya. Therefore in the present Rik the words हृत्सु पीतं इमं सोमं (*hṛtsu pītaṃ imaṃ somaṃ*) have as the second meaning this moon, who dwells in the heart, that is, who is the presiding deity of the mind. And for the removal of sin: उरुष्या णो अभिशस्तेः सोम नि पाह्यंहतः । सखा सुशेव एधि नः (*uruṣyā ṇo abhiśasteḥ soma ni pāhyaṃhataḥ | sakhā suśeva edhi naḥ*) (Rigveda Samhita 1-91-15)
+
+<!-- P3404234 -->
+In such Riks as this, the prayer is made: "O Soma, protect us from the stain of slander; protect us fully from the sin that we have done or may do." In the same way here also the disciple prays for the removal of his sin. In the Atharvaveda:
+
+<!-- P3404235 -->
+सोमो मा देवो मुंचतु यमाहुश्चंद्रमा इति (*somo mā devo muñcatu yamāhuścandramā iti*) May the god Soma, whom they call the moon, release me.
+
+<!-- P3404236 -->
+(Atharvaveda 11-6-2)
+
+<!-- P3404237 -->
+In this prayer, that the god whom all call the moon, that very god Soma, may release me from sin, the identity of Soma and the moon is quite clear.
+
+<!-- P3404238 -->
+पुलुकामः (*pulukāmaḥ*): पुलुकामः पुरुकामः पुलुकामो हि मर्त्यः इत्यपि निगमो भवति (*pulukāmaḥ purukāmaḥ pulukāmo hi martyaḥ ityapi nigamo bhavati*) (Ni. 6-4). Pulukama is Purukama; there is also the Vedic passage: man is indeed of many desires. It declares the nature of man as one who has many kinds of desire. Because of this many-sided desire, aga, that is, sin, is natural to man; therefore the prayer is made: save me from this sin.
+
+<!-- P3404239 -->
+आगः (*āgaḥ*): आज्पूर्वाद्गमेः (*ājpūrvādgameḥ*) From the root gam preceded by a (Ni. 11-24). The root गम् (*gam*) joined with the prefix आज् (*āj*) gives the form आगः (*āgaḥ*). That is, as the result of committing sinful acts, this impression of sin, and its fruit, comes to a man without fail; since it shows this meaning, the name aga is well known, as the author of the Nirukta has explained.
+
+<!-- P3404240 -->
+असिन्वती (*asinvatī*) (17)
+
+<!-- P3404241 -->
+असिन्वती असज्वादन्यौ (*asinvatī asajvādanyau*) Asinvati: the two that do not eat sparingly. असिन्वती बप्सती भूर्यत्तः (*asinvatī bapsatī bhūryattaḥ*) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) There is also the Vedic passage: the two cheeks, not sating themselves, devouring, eat much (6).
+
+<!-- P3404242 -->
+The example Rik: अवपश्यमस्य महतो महित्वमवर्त्यस्य मर्त्यासु विक्षु । नाना हनू बिभृते सं भरेते असिन्वती बप्सती भूर्यत्तः (*avapaśyamasya mahato mahitvamavartyasya martyāsu vikṣu | nānā hanū bibhṛte saṃ bharete asinvatī bapsatī bhūryattaḥ*) I have seen the greatness of this great, immortal one among the mortal peoples; the two jaws, differing, are borne, and the two, not sating themselves and devouring, consume much.
+
+<!-- P3404243 -->
+(Rigveda Samhita 10-29-3)
+
+<!-- P3404244 -->
+Its meaning: I behold the greatness of Agni, who dwells in the heart of the human people, who is worthy of worship and free from death. The two jaws of Agni, differing in many ways, are borne by the teeth. Without harming the praiser, and consuming the oblation, they devour abundant fuel.
+
+<!-- P3404245 -->
+असिन्वती (*asinvatī*): असंखादंत्यौ (*asaṅkhādantyau*) Yaska has given the etymology of this word thus: असिन्वती असंखादंत्यौ । असिन्वती बप्सती भूर्यत्तः इत्यपि निगमो भवति (*asinvatī asaṅkhādantyau | asinvatī bapsatī bhūryattaḥ ityapi nigamo bhavati*) (Ni. 6-4). That is, they eat more and more, hurriedly, quickly and without chewing well. The sense is that they do not chew slowly and eat, but swallow quickly and idly. In the next Rik also the words असिन्स्वन् अत्ति (*asinsvan atti*) are used; there also the meaning is the same.
+
+<!-- P3404246 -->
+कपनाः (*kapanāḥ*) (18)
+
+<!-- P3404247 -->
+कपनाः कम्पनाः क्रिमयो भवन्ति (*kapanāḥ kampanāḥ krimayo bhavanti*) Kapana are the trembling ones, the worms. मोषथा वृक्षं कपनेव वेधसः (*moṣathā vṛkṣaṃ kapaneva vedhasaḥ*) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) There is also the Vedic passage: you strip the tree, O wise ones, as the worms do (7).
+
+<!-- P3404248 -->
+कपनाः (*kapanāḥ*): crawling worms, insects and the like. They are also called कंपनाः (*kampanāḥ*).
+
+<!-- P3404249 -->
+The example Rik: अभ्राजि शर्धो मरतो यदर्णसं मोषथा वृक्षं कपनेव वेधसः । अध स्मा नो अरमतिं सजोषसश्चक्षुरिव यंतमनु नेषथा सुगं (*abhrāji śardho marato yadarṇasaṃ moṣathā vṛkṣaṃ kapaneva vedhasaḥ | adha smā no aramatiṃ sajoṣasaścakṣuriva yantamanu neṣathā sugaṃ*) O Maruts, when your force shines forth as you strike the waters, you strip the tree like worms; then, united in love, lead us, like the eye leading one who goes, to the good path to the place of wealth.
+
+<!-- P3404250 -->
+(Rigveda Samhita 5-54-6)
+
+<!-- P3404251 -->
+Its meaning: O Maruts, givers of rain, when you strike the water-laden clouds, making them tremble like worms, then the power of your host shines forth manifest. You who rejoice among yourselves with equal affection, lead us, as the eye leads its master to the place he desires, to the excellent path that goes and reaches the place of wealth.
+
+<!-- P3404252 -->
+भामजीकः (*bhāmajīkaḥ*) (19)
+
+<!-- P3404253 -->
+भामजीकः प्रसिद्धभाः (*bhāmajīkaḥ prasiddhabhāḥ*) Bhamajika is one of well-known radiance. धूमकेतुः समिधा भामजीकः (*dhūmaketuḥ samidhā bhāmajīkaḥ*) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) There is also the Vedic passage: the smoke-bannered one, by the fuel Bhamajika (8).
+
+<!-- P3404254 -->
+भामजीकः (*bhāmajīkaḥ*): it means one who has well-known splendour.
+
+<!-- P3404255 -->
+The example Rik: देवो देवान्परिभूर्यतेन वहा नो हव्यं प्रथमुश्चिकित्वान् । धूमकेतुः समिधा भामजीको मंद्रो होता नित्यो वाचा यजीयान् (*devo devānparibhūryatena vahā no havyaṃ prathamuścikitvān | dhūmaketuḥ samidhā bhāmajīko mandro hotā nityo vācā yajīyān*) The god, surpassing the gods, wise and first, carries our oblation; smoke-bannered, radiant with the fuel, joyful, the constant priest, the best sacrificer by speech.
+
+<!-- P3404256 -->
+(Rigveda Samhita 10-12-6)
+
+<!-- P3404257 -->
+Its meaning: O Agni, foremost among the gods, knower of all, having smoke for your banner, with upward-rising flame from the kindling act, praiseworthy and radiant, you encircle Indra and the other gods and, through sacrifice, carry our oblation to them.
+
+<!-- P3404258 -->
+रुजानाः (*rujānāḥ*) (20)
+
+<!-- P3404259 -->
+रुजाना नद्यो भवन्ति रुजन्ति कूलानि (*rujānā nadyo bhavanti rujanti kūlāni*) Rujana are rivers; they break their banks. संरुजानाः पिपिष इन्द्रशत्रुः इत्यपि निगमो भवति (*saṃrujānāḥ pipiṣa indraśatruḥ ityapi nigamo bhavati*) There is also the Vedic passage: the enemy of Indra crushed the breaking rivers (9).
+
+<!-- P3404260 -->
+रुजानाः (*rujānāḥ*) means rivers. रुजंति कूलानि इति (*rujanti kūlāni iti*) Because they break their banks, this name has come.
+
+<!-- P3404261 -->
+The example Rik: अयोद्धेव दुर्मद आ हि जुह्वे महावीरं तुविबाधमृजीषं । नातारीदस्य समृतिं वधानां सं रुजानाः पिपिष इंद्रशत्रुः (*ayoddheva durmada ā hi juhve mahāvīraṃ tuvibādhamṛjīṣaṃ | nātārīdasya samṛtiṃ vadhānāṃ saṃ rujānāḥ pipiṣa indraśatruḥ*) Vritra, like a warrior full of arrogance, called the great hero, strong in defeating, the Indra; he could not escape the meeting with his weapons; Indra, enemy of the rivers, crushed the breaking ones.
+
+<!-- P3404262 -->
+(Rigveda Samhita 1-32-6)
+
+<!-- P3404263 -->
+Its meaning: Vritra, full of arrogant pride, with the conceit that there was no warrior to face him, called Indra to battle, the excellent, valiant one, who had struck down many enemies and drives enemies out. Then Vritra could not escape that slaying by which the other enemies were killed by Indra. When Vritra, slain by Indra, fell into the river, with that force he crushed all the stones and trees on the bank; that is, as he fell down, by the weight of his body all the trees, rocks and the like on the banks of the rivers were crushed to powder.
+
+<!-- P3404264 -->
+जूर्णिः (*jūrṇiḥ*) (21)
+
+<!-- P3404265 -->
+जूर्णिर्जवतेर्वा द्रवतेर्वा दूनोतेर्वाः (*jūrṇirjavatervā dravatervā dūnotervāḥ*) Jurni is from the root to speed, or to run, or to burn. क्षिप्रा जूर्णिर्न वक्षति (*kṣiprā jūrṇirna vakṣati*) इत्यपि निगमो भवति (*ityapi nigamo bhavati*) There is also the Vedic passage: swift as a jurni it carries (10).
+
+<!-- P3404266 -->
+जूर्णिः (*jūrṇiḥ*) means power or an army;
+
+<!-- P3404267 -->
+The example Rik: प्रप्रा वो अस्मे स्वयशोभिरूती परिवर्ग इंद्रो दुर्मतीनां दरीमन्तु- र्मतीनां । स्वयं सारिषयभ्ये या न उपेष आत्रैः । हतेमसन्न वक्षतिक्षिप्ता जूर्णिर्नवक्षति (*praprā vo asme svayaśobhirūtī parivarga indro durmatīnāṃ darīmantu- rmatīnāṃ | svayaṃ sāriṣayabhye yā na upeṣa ātraiḥ | hatemasanna vakṣatikṣiptā jūrṇirnavakṣati*) May Indra, with his own glorious aids, protect us from the wicked thoughts of the hostile; the passage is hard to read and the swift jurni carries.
+
+<!-- P3404268 -->
+(Rigveda Samhita 1-134-8)
+
+**Progress note:** Done through PDF page 826
