@@ -422,7 +422,7 @@ def audit(cfg,expect_clean=True):
         miss=len(rk_headings(en)[1])
         a_,b_=kn.count('*ಸಂಹಿತಾಪಾಠಃ*'),len(re.findall(r'(?m)^##### ॥ संहितापाठः ॥',en))
         if a_!=b_: pr.append(f'{a_} Saṃhitā labels in the Kannada file but {b_} Saṃhitā sub-headings in the English file (a verse placed without its labels?)')
-        odd=[h for h in re.findall(r'(?m)^## .*',en) if not h.startswith(('## Sūkta','## Maṇḍala','## Preface'))]
+        odd=[h for h in re.findall(r'(?m)^## .*',en) if not h.startswith(('## Sūkta','## Maṇḍala','## Preface','## Table of Contents'))]
         if odd: pr.append('chapter-level heading that is neither a sūkta, a maṇḍala nor the preface: '+'; '.join(odd[:4]))
         if miss: pr.append(f'{miss} Ṛk headings missing, misplaced, unnumbered or repeated (python3 tools/rv/batch.py rkheads {cfg.vol})')
     st=sh('git status -sb').stdout.split('\n'); dirty=[l for l in st[1:] if l.strip() and f'vol{cfg.vol}/' in l and '/work/' not in l]
