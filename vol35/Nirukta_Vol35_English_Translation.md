@@ -8031,4 +8031,98 @@ He explains the meaning of the mantra. If jara and bodha in the mantra are accep
 <!-- P3502653 -->
 इंद्र इरां दृणातीति वा, (*indra irāṃ dṛṇātīti vā,*) Indra is so called because he splits the ira (food), or इरां ददातीति वा इरां दधातीति वा, (*irāṃ dadātīti vā irāṃ dadhātīti vā,*) because he gives ira, or because he holds ira, or इरां दारयत इति वा, (*irāṃ dārayata iti vā,*) because he causes ira to be split, or इरां धारयत इति वा (*irāṃ dhārayata iti vā*) because he causes ira to be held.
 
-**Progress note:** Done through PDF page 372
+<!-- done W0072 (PDF pp. 372-377) -->
+<!-- P3502654 -->
+He now shows the derivation of the word Indra, which comes next in order, in various ways. Ira means food (Nigha 2-7-12). He makes grain and the like open out by the sprouting of the shoots; or he gives; or he bears. When the word ira stands as the first member, the suffix rak is added, by the sutra beginning with rijra and indra, to the root meaning to split, or to the root da meaning to give, or to the root meaning to hold; the form Indra is established by the rule of irregular words. He says in an indirect way that Indra is the one who gives ira or holds ira. It is well known that the gods love what is indirect. Through rain he gives food. It should be understood that ira is the first member and that drinati and the like are the latter member.
+
+<!-- P3502655 -->
+इंद वेद्रवतीति वा, (*inda vedravatīti vā,*) Or he runs to the drop. इंदौरमत इतिवा (*indauramata itivā*) Or he delights in the drop.
+
+<!-- P3502656 -->
+Or the word indu is the first member, and dravati or ramate is the latter member. Indu means soma. He goes to drink it. Indudrava becomes Indra. Or, because it is most dear to him, he delights in the indu, that is, in soma. Indurama becomes Indra.
+
+<!-- P3502657 -->
+इंधे भूतानीति वा (*indhe bhūtānīti vā*) Or he kindles beings. इति विज्ञायते (*iti vijñāyate*) So it is known, in the words: because the living beings kindled him, that is the Indra-hood of Indra.
+
+<!-- P3502658 -->
+Or Indra is the one who illumines all beings. The root is indh, to shine. The suffix rak is added to it. By producing food, being present in the divine sphere and in the self, he feeds living beings and makes them shine. Indhra becomes Indra. The Brahmana also says that the presiding deities of the vital breaths, taking the form of the vital breaths, surrounded him who is in the middle of the body and made him shine. Here the suffix rak is used in the passive sense; in the earlier derivation the suffix rak is used in the active sense.
+
+<!-- P3502659 -->
+इदं करुणा दित्याग्रायणः (*idaṃ karuṇā dityāgrāyaṇaḥ*) Agrayana says he is so called from doing this.
+
+<!-- P3502660 -->
+Acarya Agrayana has given the derivation that, because he has done everything, idamkara becomes Indra. The word idam is the first member. The root kri is the latter member.
+
+<!-- P3502661 -->
+इदंदर्शनादित्यौपमन्यवः (*idandarśanādityaupamanyavaḥ*) Aupamanyava says he is so called from seeing this.
+
+<!-- P3502662 -->
+The sages who were sons of Upamanyu say that, by the derivation that he has seen everything, idamdarshi becomes Indra.
+
+<!-- P3502663 -->
+इंदते र्वा ऐश्वर्यकर्मणः (*indate rvā aiśvaryakarmaṇaḥ*) Or from the root indati, which has the sense of lordship. इंदञ्भूत्रूणांदारयितावा, (*indañbhūtrūṇāndārayitāvā,*) Or he is the splitter of enemies, द्रावयिता वा आदरयिता च यज्वनां (*drāvayitā vā ādarayitā ca yajvanāṃ*) or the one who makes them run, and the one who honours those who sacrifice. तस्यैषा भवति (*tasyaiṣā bhavati*) Concerning him there is this verse (8).
+
+<!-- P3502664 -->
+The root is idi, in the sense of supreme lordship. When the suffix shatri is added to it, it becomes ind. The meaning is lord. As lord he is the one who splits enemies, or drives them away, or shows great regard to those who perform sacrifice. इंददादर (*indadādara*) Indadadara becomes Indra. In this way the various sages have explained the derivation of the word Indra in many ways. The mantra to be given next speaks of the praise of Indra, that is, of his greatness such as the chief place in the juices and the slaying of Vritra.
+
+<!-- P3502665 -->
+जराबोध तद्विविड्ढि विशेविशे यज्ञियाय (*jarābodha tadviviḍḍhi viśeviśe yajñiyāya*) Jara, understand that; do that for the one worthy of sacrifice, in every dwelling. स्तोमं रुद्रायदृशीकं (*stomaṃ rudrāyadṛśīkaṃ*) A praise for Rudra, the beautiful to see (10).
+
+<!-- P3502666 -->
+O Agni, who are to be known by praise, enter the sacrificial place of the gods for the accomplishment of the sacrifice of every man who is a sacrificer. That sacrificer too offers a delightful hymn to you, who have a terrible form.
+
+<!-- P3502667 -->
+In the Soma sacrifice called Aptoryama, the Hotri priest is to recite the three verses beginning with jarabodha at the time of reciting the shastra mantra called atiriktokthya; this is explained in the section of the Ashvalayana Shrauta Sutra beginning with the words yasya pashavo noparadheran, by the sutra atiriktokthani jarabodha tadvividdhi (A. 9-10).
+
+<!-- P3502668 -->
+Jarabodha: जरया स्तुत्या बोधमान (*jarayā stutyā bodhamāna*) one who is awakened by praise. He who is awakened by hymns. At the sacrificial ground, in order to carry out the sacrifice, hymns are recited to rouse Agni at dawn. At that time the three verses beginning with jarabodha are to be recited for the awakening of Agni.
+
+<!-- P3502669 -->
+Vividdhi: प्रविश (*praviśa*) enter. Make an entry.
+
+<!-- P3502670 -->
+Vishevishe: for every subject, that is, for every sacrificer who is a subject or has the form of a subject.
+
+<!-- P3502671 -->
+Yajniyaya: for the accomplishment of the performance of the sacrifice, so that the sacrifice may be carried out completely.
+
+<!-- P3502672 -->
+Rudraya: to the cruel Agni, to the Agni of cruel nature; since Agni has the nature of burning everything, the word rudraya is used. Because the word rudra is read among the thirteen names of praisers beginning with रेभ्ण जरिता (*rebhṇa jaritā*) rebhna jarita (Ni. 3-19), rudraya may be given the meaning as one who praises. Here the meaning may be given as for Agni who is fond of hymns, or who is praised by hymns.
+
+<!-- P3502673 -->
+Drishikam: दर्शनीयं, समीचीनं (*darśanīyaṃ, samīcīnaṃ*) beautiful, excellent. A beautiful and excellent hymn; the words the sacrificer makes it must also be supplied.
+
+<!-- P3502674 -->
+Thus the eighth section in the tenth adhyaya of the Nirukta commentary composed by the sage Sri Yaska is concluded.
+
+<!-- P3502675 -->
+Now the ninth section (khanda)
+
+<!-- P3502676 -->
+The ninth section.
+
+<!-- P3502677 -->
+अदर्दरुत्समुसृजो वि खानि त्वमर्णवा न्बद्धाना अरम्णाः (*adardarutsamusṛjo vi khāni tvamarṇavā nbaddhānā aramṇāḥ*) You tore the spring, you opened the channels; you set free the waters that were held back. महांतमिंद्र पर्वतं वि यद्वः सृजो वि धारा अव दानवं हन् (*mahāntamindra parvataṃ vi yadvaḥ sṛjo vi dhārā ava dānavaṃ han*) O Indra, when you split the great mountain and let the streams flow, you struck down the Danava. (Rigveda Samhita 5-32-1) अदृणः फलुत्समुत्स (*adṛṇaḥ phalutsamutsa*) Adrinah, you split the cloud, the spring; utsa is so called from flowing out, or from welling up, or from wetting. व्यसृजोऽस्य खानि त्वमर्णवानर्णस्वत (*vyasṛjo 'sya khāni tvamarṇavānarṇasvata*) You opened its channels, you who have waters, of those that have waters; these middle-region waters that were held back were restrained. संयमनकर्मा विसर्जनकर्मा वा (*saṃyamanakarmā visarjanakarmā vā*) The root ramnati has the sense of restraining, or the sense of letting go. महांतमिंद्र पर्वतं मेघं यद्व्यवृषोर्व्यसृजोऽस्य धारा (*mahāntamindra parvataṃ meghaṃ yadvyavṛṣorvyasṛjo 'sya dhārā*) O Indra, the great mountain is the cloud; when you caused it to rain, you let loose its streams. अवहन्नेनं दानवं दानकर्माणं (*avahannenaṃ dānavaṃ dānakarmāṇaṃ*) You struck down this Danava, the one who is a giver of gifts. तस्यैषापरा भवति (*tasyaiṣāparā bhavati*) Concerning him there is this other verse (9).
+
+<!-- P3502678 -->
+अदर्दरुत्समुसृजो विखानि त्वमर्णवान्बद्धाना अरम्णाः (*adardarutsamusṛjo vikhāni tvamarṇavānbaddhānā aramṇāḥ*) You tore the spring, you opened the channels; you set free the waters that were held back. महांतमिंद्र पर्वतंवियद्वः सृजोविधारा अव (*mahāntamindra parvataṃviyadvaḥ sṛjovidhārā ava*) O Indra, when you split the great mountain and let the streams flow, you struck down the Danava.
+
+<!-- P3502679 -->
+(Rigveda Samhita 4-192) (Sa. Sam. A. A. 4-1-3-3) **NOTE**
+
+<!-- P3502680 -->
+He cites the mantra that expresses the praise of Indra. O Indra, you have split the cloud that pours down. Having split it, you have made openings in it. Thus you have made the clouds that hold water pour down their water at the proper time. Having increased the clouds, you have created streams of water from them. You have struck the Vritra or the cloud.
+
+<!-- P3502681 -->
+अदृणा उत्समुत्स उत्सरणाद्वोत्सदनाद्वोत्स्यं दनाद्वोन त्तेर्वा, (*adṛṇā utsamutsa utsaraṇādvotsadanādvotsyaṃ danādvona ttervā,*) Adrina, the spring, utsa, from flowing out, or from welling up, or from wetting. व्यसृजोऽस्य खानि, (*vyasṛjo 'sya khāni,*) You opened its channels. त्वमर्णवानर्णस्वत एतान्माध्यमि कान् संस्त्यायान् बाबध्यमानानरम्णाः (*tvamarṇavānarṇasvata etānmādhyami kān saṃstyāyān bābadhyamānānaramṇāḥ*) You, lord of waters, set free these waters of the middle region that were gathered together and held back. रम्णातिः संय (*ramṇātiḥ saṃya*) The root ramnati has the sense of restraint, and the root विसर्जनकर्मा वा (*visarjanakarmā vā*) is also of the sense of letting go. महांतमिंद्र पर्वतं मेघंयद्व्यवृणोर्व्यसृजोऽस्य धाराः (*mahāntamindra parvataṃ meghaṃyadvyavṛṇorvyasṛjo 'sya dhārāḥ*) O Indra, the great mountain is the cloud; when you caused it to rain, you let loose its streams. You struck down this Danava, दानकर्माणं, (*dānakarmāṇaṃ,*) the one who is a giver of gifts. तस्यैषाऽपरा भवति (*tasyaiṣā 'parā bhavati*) Concerning him there is this other verse (9).
+
+<!-- P3502682 -->
+He explains the meaning of the mantra. In adrinah the sense of bhrisha, that is, intensity, is included. The meaning is that you have split most thoroughly. Utsam is the quotation of the word. He shows the derivation of the word utsa in various ways. When the prefix ut precedes, from the root sri, to go, or from the root syand, to flow, the suffix da is added; ti is dropped; the y of the root syand is dropped. Through this the water flows away. Or it goes upward and comes to an end. The cloud stays in the sky at a height of limited measure. It does not move above or below that. For this very reason poets such as Kalidasa describe the movement of clouds as only up to the middle of the Himalaya. Or the form utsa arises from the root undi, to wet. The suffix sa is added on account of the rule of manifold taking. The cloud has the nature of wetting. Aramnah: the root is ramu, to play. Although well known in the world in the sense of play, here the sense of restraint, that is, control, appears. Although it is read in the sense of killing (Nigha. 2-10-64), because killing happens with restraint, the sense of control is stated by similarity. In the mantra, through its connection with the cloud, the meaning of the action of letting go is understood. In the list of synonyms for cloud, parvata is stated (Nigha. 1-10-9)
+
+<!-- P3502683 -->
+It is stated. Because the work of strength is Indra's deed, another mantra to be stated next is given in order to establish it: अदर्दरुत्समसृजो वि खानि त्वमर्णवान्बद्बधाना अरम्णाः (*adardarutsamasṛjo vi khāni tvamarṇavānbadbadhānā aramṇāḥ*) You tore the spring, you opened the channels; you set free the waters that were held back. महांतमिंद्र पर्वतं वि युद्वः सृजो वि धारा अवदानवं हन् (*mahāntamindra parvataṃ vi yudvaḥ sṛjo vi dhārā avadānavaṃ han*) O Indra, when you split the great mountain and let the streams flow, you struck down the Danava (1). O Indra, you have split the cloud that sheds water. You have opened doors for the waters within the cloud. You have made the restrained waters flow. When you split the abundant cloud and released the streams of water to flow, then you killed the demon Vritra, the son of Danu. Thus the ninth section in the tenth adhyaya of the Nirukta commentary composed by the sage Sri Yaska is concluded. Now the tenth section (khanda). The tenth section. यो जात एव प्रथमो मनस्वान्देवो देवान्क्रतुना (*yo jāta eva prathamo manasvāndevo devānkratunā*) He who, as soon as born, was the first, wise, a god, who surpassed the gods by his power, यस्य शुष्माद्रोदसी अभ्यसेतां नृम्णस्य मह्ना स जनास इंद्रः (*yasya śuṣmādrodasī abhyasetāṃ nṛmṇasya mahnā sa janāsa indraḥ*) from whose strength the two worlds trembled, through the greatness of his might: he, O people, is Indra. (Rigveda Samhita 2-12-1) यो जायमान एव प्रथमो मनस्वी देवो देवान् क्रतुना कर्मणा पर्यभवत्पर्यगृह्णात् (*yo jāyamāna eva prathamo manasvī devo devān kratunā karmaṇā paryabhavatparyagṛhṇāt*) He who, as soon as being born, was the first, wise, a god, surpassed the gods by his power, that is, by his deed; he took hold of them; or he protected them; or he overcame them. यस्य बलात् द्यावापृथिव्यावस्यबिभीतां नृम्णस्य मह्ना बलस्य महत्त्वेन स जनास इंद्र इत्यृषेर्दृष्टार्थस्य (*yasya balāt dyāvāpṛthivyāvasyabibhītāṃ nṛmṇasya mahnā balasya mahattvena sa janāsa indra ityṛṣerdṛṣṭārthasya*) From whose strength heaven and earth were afraid, through the greatness of his might, that is, the greatness of strength: he, O people, is Indra; thus it is of the seer who has seen the matter. **NOTE** पर्जन्यस्तृषे राद्यंतविपरीतस्य तर्पयिता जन्यः (*parjanyastṛṣe rādyantaviparītasya tarpayitā janyaḥ*) Parjanya is the one who satisfies, from the root trip, with its beginning and end reversed; janya is the winner of the other, वा जनयिता वा प्रार्जयिता वा रसानां (*vā janayitā vā prārjayitā vā rasānāṃ*) or the begetter, or the one who brings forth the juices. तस्यैषा भवति (*tasyaiṣā bhavati*) Concerning him there is this verse (10).
+
+<!-- P3502684 -->
+यो जात एव प्रथमो मनस्वान्देवो देवान्क्रतुना (*yo jāta eva prathamo manasvāndevo devānkratunā*) He who, as soon as born, was the first, wise, a god, who surpassed the gods by his power, यस्य शुष्माद्रोदसी अभ्यसेतां नृम्णस्य मह्ना सजनास इंद्रः (*yasya śuṣmādrodasī abhyasetāṃ nṛmṇasya mahnā sajanāsa indraḥ*) from whose strength the two worlds trembled, through the greatness of his might: he, O people, is Indra. (Rigveda Samhita 2-6-7) He cites the mantra that praises the might of Indra. O demons, he who, as soon as born, shining as the first among the gods and as one of great intelligence, brought the other sacrificial deities under his control by actions such as the slaying of Vritra, and from whose bodily strength heaven and earth trembled, he who possesses such strength is Indra. यो जायमान एव प्रथमो मनस्वी देवो देवान क्रतुना कर्मणा पर्यभवत् पर्यगृह्णात् पर्यरक्षत् (*yo jāyamāna eva prathamo manasvī devo devāna kratunā karmaṇā paryabhavat paryagṛhṇāt paryarakṣat*) He who, as soon as being born, was the first, wise, a god, surpassed the gods by his deed; he took hold of them; he protected them; or he went beyond them. यस्य बलाद्यावापृथिव्यावस्यविभीतां नृम्णस्य मह्ना बलस्य महत्त्वेन (*yasya balādyāvāpṛthivyāvasyavibhītāṃ nṛmṇasya mahnā balasya mahattvena*) From whose strength heaven and earth were afraid, through the greatness of might, that is, the greatness of strength. स जनास इंद्र इति (*sa janāsa indra iti*) He, O people, is Indra. He explains the meaning of the mantra. By his deeds such as the slaying of Vritra, Indra brought all the gods under his control and became their lord; or he protected them; or by excess of strength he surpassed them. Kratu is stated among the synonyms for action (Nigha. 2-1-11). Nrimna is stated among the names of strength (Nigha. 2-9-9). ऋषेर्दृष्टार्थस्य प्रीतिर्भवत्याख्यानसंयुक्ता (*ṛṣerdṛṣṭārthasya prītirbhavatyākhyānasaṃyuktā*) The joy of the seer who has seen the matter is joined with a narrative. This is the praise by the great seer Gritsamada, who obtained the friendship of Indra and became his friend. Its connection with history is also well known. He explains later, in the words that the historical meaning of mantras too is not to be neglected, for that also is their subject. This mantra expresses the joyful words of a great seer whose mind has been made ready by uninterrupted meditation to obtain direct vision of the deity. Mantras too have a connection with history. Seeing Indra come alone to the sacrifice of the great seer Gritsamada, the demons besieged it. Then Indra, in the form of Gritsamada, went out of the sacrificial hall and went to heaven. Thinking that Indra had delayed, the demons rushed inside. Seeing Gritsamada there, they said that the other had already gone out, that this was Indra himself, and that he had taken this form out of fear of them, and they went to seize him. Then the seer Gritsamada said that he was not Indra, and he described the nature of Indra as follows. This very thing this mantra explains.
+
+**Progress note:** Done through PDF page 377
