@@ -6083,4 +6083,137 @@ The first section follows
 <!-- P3502009 -->
 अथ यानि पृथिव्यायतनानि सत्वानि स्तुतिं लभंते तान्यतोऽनुक्रमिष्यामः ॥ (*atha yāni pṛthivyāyatanāni satvāni stutiṃ labhante tānyato 'nukramiṣyāmaḥ ‖*) Now we shall enumerate those beings who have the earth as their abode and receive praise.
 
-**Progress note:** Done through PDF page 283
+<!-- done W0057 (PDF pp. 283-288) -->
+<!-- P3502010 -->
+By the word atha he indicates the following topic. Next, since horses and other creatures that dwell on the earth receive praise in the mantras, we shall explain them in order. Because these differ in character from the deities of the Apri hymns, a separate topic is begun. The word sattva (being) is indicative, so serpents, the langala, the kusumbhaka and others are included in it; since they too dwell on the earth, they are also praised. These horses and the others are deities of the terrestrial region.
+
+<!-- P3502011 -->
+तेषामश्वः पृथमुगामी भवति ॥ (*teṣāmaśvaḥ pṛthamugāmī bhavati ‖*) Among them the horse comes first.
+
+<!-- P3502012 -->
+Since it is impossible to say everything at once, it must be said in order. Even in the order, what has primacy comes first to hand, so he shows the principal one. Among the thirty-six terms that depend on the earth, the horse is the chief. तस्मा आहुत्याः पुरुषोऽजायत (*tasmā āhutyāḥ puruṣo 'jāyata*) From that offering man was born; द्वितीयां युज्जुहोति ततोऽश्वोऽजायत (*dvitīyāṃ yujjuhoti tato 'śvo 'jāyata*) he offers the second, and from it the horse was born. Since the creation of the horse is stated after the creation of man, the primacy of the horse is to be understood. Because the horse also has a distinctive place as a part of the special rite characterized by the horse sacrifice, its importance is established.
+
+<!-- P3502013 -->
+अश्वो व्याख्यातस्तस्यैषा भवति ॥ (*aśvo vyākhyātastasyaiṣā bhavati ‖*) The horse has been explained; of him there is this verse.
+
+<!-- P3502014 -->
+He explains that the etymology of the word ashva was given before. अश्नुतेऽध्वानं महाशनो भवतीतिवा (*aśnute 'dhvānaṃ mahāśano bhavatītivā*) It pervades the road, or it eats much (Nigha. 226); thus it was set out earlier. The mantra that is to follow tells of the praise of that horse in its primacy.
+
+<!-- P3502015 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni
+
+<!-- P3502016 -->
+the first khanda is concluded.
+
+<!-- P3502017 -->
+Now the second khanda
+
+<!-- P3502018 -->
+The second section follows
+
+<!-- P3502019 -->
+अश्वो वोळ्हा सुखं रथं हसनामुपमंत्रिणः । (*aśvo voḷhā sukhaṃ rathaṃ hasanāmupamantriṇaḥ |*) The horse is the bearer, the chariot is easy, the jesters are the companions in mirth. शेपो रोमण्वंतौ भेदौ वारिन्मंडूक इच्छतींद्रायेंदो परि स्रव (*śepo romaṇvantau bhedau vārinmaṇḍūka icchatīndrāyendo pari srava*) The hairy cleft pair desires the organ, the frog desires water; O Indu, flow around for Indra. (Rigveda Samhita 9-112-4) अश्वो वोळ्हा रथं वोळ्हा सुखमिति कल्याणनाम (*aśvo voḷhā rathaṃ voḷhā sukhamiti kalyāṇanāma*) The horse is the bearer, the bearer of the chariot; sukha is a name for the auspicious. कल्याणं पुण्यं सुहितं भवति सुहितं गम्यतीति वा (*kalyāṇaṃ puṇyaṃ suhitaṃ bhavati suhitaṃ gamyatīti vā*) The auspicious is the meritorious, the well-placed; or the well-placed is that which is approached. हस्येता वा पाता वा पालयिता वा शेपमृच्छतीति वारि वारयति मा नो (*hasyetā vā pātā vā pālayitā vā śepamṛcchatīti vāri vārayati mā no*) He who laughs, or the drinker, or the protector; the one who goes to the shepa; vari is water, it keeps off; and the word ma no. व्याख्यातस्तस्यैषा भवति ॥ (*vyākhyātastasyaiṣā bhavati ‖*) It has been explained; of him there is this verse. (2)
+
+<!-- P3502020 -->
+अश्वो वोळ्हा सुखं रथं हसनामुपमंत्रिणः । (*aśvo voḷhā sukhaṃ rathaṃ hasanāmupamantriṇaḥ |*) The horse is the bearer, the chariot is easy, the jesters are the companions in mirth. शेपो रोमण्वंतौ भेदौ वारिन्मंडूक इच्छतींद्रायेंदो परिस्रव ॥ (*śepo romaṇvantau bhedau vārinmaṇḍūka icchatīndrāyendo parisrava ‖*) The hairy cleft pair desires the organ, the frog desires water; O Indu, flow around for Indra.
+
+<!-- P3502021 -->
+(Rigveda Samhita 9-3-23)
+
+<!-- P3502022 -->
+This tells of the praise of Soma. O Soma, as a horse able to carry desires an easy chariot to bring it to its goal, as jesting companions desire talk full of mockery, as the male organ desires the hairy cleft pair, and as the frog desires water alone, so I desire your flowing juice. Therefore pour out the juice for Indra through the ten-fold filter.
+
+<!-- P3502023 -->
+अश्वो वोळ्हा (*aśvo voḷhā*) The horse is the bearer; सुखं वोळ्हा रथं वोळ्हा । (*sukhaṃ voḷhā rathaṃ voḷhā |*) the bearer of ease, the bearer of the chariot. सुख- मिति कल्याणनाम । (*sukha- miti kalyāṇanāma |*) Sukha is a name for the auspicious. कल्याणं पुण्यं सुहितं भवति (*kalyāṇaṃ puṇyaṃ suhitaṃ bhavati*) The auspicious is the meritorious, the well-placed; (सुहितं गम्यतीति वा । (*(suhitaṃ gamyatīti vā |*) or the well-placed is that which is approached. हस्येता वा पाता वा (*hasyetā vā pātā vā*) He who laughs, or the drinker, or the protector (palayita, continued in the next paragraph)
+
+<!-- P3502024 -->
+18 **NOTE** यिता वा शेपमृच्छतीति वारि वारयति (*yitā vā śepamṛcchatīti vāri vārayati*) or the one who goes to the shepa; vari is water, because it keeps off; मा नो व्याख्यातस्तस्यैषा भवति) (*mā no vyākhyātastasyaiṣā bhavati)*) it has been explained; of him there is this verse. (2)
+
+<!-- P3502025 -->
+He explains the meaning of the mantra. The beginning words of the mantra, ashvo voLha, are taken. In the word voDha the suffix trich is added to the root vah. He himself puts a question as to what it is that is drawn, and shows the answer. It desires to carry easily, or to carry an easy chariot. The explanation beginning with kalyanam punyam appears out of place; some hold that it is an interpolated reading.
+
+<!-- P3502026 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni
+
+<!-- P3502027 -->
+the second khanda is concluded.
+
+<!-- P3502028 -->
+Now the third khanda
+
+<!-- P3502029 -->
+The third section follows
+
+<!-- P3502030 -->
+मा नो मित्रो वरुणो अर्यमायुरिंद्र ऋभुक्षा मरुतः परिख्यन् । (*mā no mitro varuṇo aryamāyurindra ṛbhukṣā marutaḥ parikhyan |*) Let not Mitra, Varuna, Aryaman, Ayu, Indra, Ribhukshan and the Maruts censure us. यद्वाजिनो देवजातस्य सप्तेः प्रवक्ष्यामो विदथे वीर्याणि ॥ (*yadvājino devajātasya sapteḥ pravakṣyāmo vidathe vīryāṇi ‖*) For we shall proclaim at the sacrifice the heroic deeds of the swift horse born of the gods. (Rigveda Samhita 1-162-1) यद्वाजिनो देवैर्जातस्य सप्तेः सरणस्य प्रवक्ष्यामो यज्ञे विदथे वीर्याणि (*yadvājino devairjātasya sapteḥ saraṇasya pravakṣyāmo yajñe vidathe vīryāṇi*) Because we shall proclaim in the sacrifice the heroic deeds of the swift horse, born of the gods, the runner, मा नस्तं मित्रश्च वरुणश्चार्यमा चायुश्च वायुरायुः (*mā nastaṃ mitraśca varuṇaścāryamā cāyuśca vāyurāyuḥ*) let not Mitra, Varuna, Aryaman, nor Ayu, that is Vayu, the mover, इंद्रश्चोरुक्षयः ऋभूणां राजेति वा (*indraścorukṣayaḥ ṛbhūṇāṃ rājeti vā*) nor Indra, who dwells widely, or the king of the Ribhus, मरुतश्च परिख्या इति (*marutaśca parikhyā iti*) nor the Maruts, censure us. शकुनिः शक्नोत्यन्नेतुमात्मानं शक्नोति नदितुमिति वा (*śakuniḥ śaknotyannetumātmānaṃ śaknoti naditumiti vā*) The shakuni (bird) is so called because it is able to raise itself up, or because it is able to cry out; शक्नोति तकितुमिति वा सर्वतः शंकरोऽस्त्विति वा शक्नोतेर्वा तस्यैषा भवति ॥ (*śaknoti takitumiti vā sarvataḥ śaṅkaro 'stviti vā śaknotervā tasyaiṣā bhavati ‖*) or because it is able to go; or because it is said, let it be auspicious on all sides; or from the root shak; of it there is this verse. (3)
+
+<!-- P3502031 -->
+He cites the mantra that praises the horse. May Mitra, the deity presiding over the day, Varuna, the deity presiding over the night, Aryaman, the deity presiding over the intermediate region, Vayu, Indra of great power, and the Marut deities not censure us who are engaged in the praise of the horse. For we praise in this sacrifice the heroic deeds and the qualities of the horse, which is swift or rich in food, produced from things, or born in the family of the gandharvas. Therefore the meaning is: let them favor us without censuring.
+
+<!-- P3502032 -->
+यद्वाजिनो देवैर्जातस्य सप्तेः सरणस्य प्रवक्ष्यावो यज्ञे विदथे वीर्याणि मा नस्त्वं मित्रश्च वरुण श्चार्यमा चायुश्च वायुरयुन इंद्र ऋभुक्षा क्षयण ऋभूणां राजेति वा मरुतश्च परिख्यन् ॥ (*yadvājino devairjātasya sapteḥ saraṇasya pravakṣyāvo yajñe vidathe vīryāṇi mā nastvaṃ mitraśca varuṇa ścāryamā cāyuśca vāyurayuna indra ṛbhukṣā kṣayaṇa ṛbhūṇāṃ rājeti vā marutaśca parikhyan ‖*) Because we two shall proclaim in the sacrifice the heroic deeds of the swift horse, born of the gods, the runner, let not Mitra, Varuna, Aryaman, Ayu, Vayu, Indra, Ribhukshan the dweller, the king of the Ribhus, or the Maruts censure us.
+
+<!-- P3502033 -->
+He explains the meaning of the mantra. For the word ribhukshah he makes up the meaning in two ways: one who has exceeding wealth, or one who stands in a great place; or, by the derivation that he rules the Ribhus, the king of the Ribhus.
+
+<!-- P3502034 -->
+शकुनिः शक्नोत्युन्नेतुमात्मानं (*śakuniḥ śaknotyunnetumātmānaṃ*) The shakuni is so called because it is able to raise itself up, शक्नोतिनदितुमिति वा ॥ (*śaknotinaditumiti vā ‖*) or because it is able to cry out; शक्नोति तकितुमितिवा । (*śaknoti takitumitivā |*) or because it is able to go; सर्वतः शंकरो विस्त्वतिवा । (*sarvataḥ śaṅkaro vistvativā |*) or because it is said, let it be auspicious on all sides; शक्नोतेर्वा (*śaknotervā*) or from the root shak; तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) of it there is this verse. (3)
+
+<!-- P3502035 -->
+He shows the etymology of the word shakuni. The one that is able to raise itself is shakuni. Because the bird is very light, it rises by itself upward and flies. The root shak is the prior member. The root ni with the prefix ut is the latter member. When the suffix kvip comes to shak, it becomes shak. The suffix ini is added to the root ni with the prefix ut, and shakuni results. Or the root nad, or the root stya, as the latter member gives this form; the meaning is one able to make a sound. Or, when the root tak, meaning to go, is the latter member, the letter t is replaced by k; the meaning is one able to go without hindrance. Or the word is formed in the sense of: let it make for us auspiciousness in every way. Then sham, a name for happiness, is the prior member and the root kri is the latter member; since the word is read in the list beginning with prishodara, the desired form results. Some others derive the form from the root shak in the sense of doubt: that which is fit to be doubted is shakuni. Thus for the shakuni, formed in various ways, the mantra that follows is the principal praise.
+
+<!-- P3502036 -->
+मा नो मित्रो वरुणो अर्यमायुरिंद्र ऋभुक्षामरुतः परिख्यन् । (*mā no mitro varuṇo aryamāyurindra ṛbhukṣāmarutaḥ parikhyan |*) Let not Mitra, Varuna, Aryaman, Ayu, Indra, Ribhukshan and the Maruts censure us. यद्वाजिनो देवाजातस्य सप्तेः प्रवक्ष्यामो विदथे वीर्याणि ॥ (*yadvājino devājātasya sapteḥ pravakṣyāmo vidathe vīryāṇi ‖*) For we shall proclaim at the sacrifice the heroic deeds of the swift horse born of the gods. (1)
+
+<!-- P3502037 -->
+Since we proclaim and praise in this sacrifice the heroic deeds of this sacrificial horse, which is swift, born of the gods, or in the form of various deities, let Mitra, Varuna, Aryaman, Vayu who moves constantly, Indra, Ribhukshan together with the Maruts not neglect us (not censure us).
+
+<!-- P3502038 -->
+(किमार्भवं) परी मा नो मेध्यस्याश्वस्य संस्त्रपः । (*(kimārbhavaṃ) parī mā no medhyasyāśvasya saṃstrapaḥ |*) Let there be no censure of us, of the sacrificial horse, in its assemblage. ईर्मांतास इति त्वस्यां नीयमानं प्रशंसति ॥ (*īrmāntāsa iti tvasyāṃ nīyamānaṃ praśaṃsati ‖*) In the verse beginning irmantasa the hymn praises the horse as it is being led. (Brihaddevata. 4-27)
+
+<!-- P3502039 -->
+The hymn that begins with the verse मा नो मित्रो वरुणो (*mā no mitro varuṇo*) (1-162-1) and the hymn that begins with the verse यदक्रंदः प्रथमं जायमानः (*yadakrandaḥ prathamaṃ jāyamānaḥ*) (1-163-1) are compositions in the form of praise of the sacrificial horse. In verses such as ईर्मांतासः सिलिकमध्यमासः (*īrmāntāsaḥ silikamadhyamāsaḥ*) (1-163-10) there is a description of the well-grown sacrificial horse.
+
+<!-- P3502040 -->
+स्वयूथ्यास्तस्य चैवात्र बहवः संस्तुता हयाः । (*svayūthyāstasya caivātra bahavaḥ saṃstutā hayāḥ |*) Here many horses of its own herd are also praised along with it, नियुक्ताश्चानियुक्ताश्च प्रसंगादनुकीर्तिताः ॥ (*niyuktāścāniyuktāśca prasaṅgādanukīrtitāḥ ‖*) both the appointed and the unappointed, mentioned by the way. (Bri. De. 4-28)
+
+<!-- P3502041 -->
+Other horses too that are with this sacrificial horse, whether for help or for adornment, whether appointed or not appointed, are also praised incidentally.
+
+<!-- P3502042 -->
+संज्ञाप्रवदसंज्ञाप्तं भविष्यं चाह भूतवत् । (*sañjñāpravadasañjñāptaṃ bhaviṣyaṃ cāha bhūtavat |*) The hymn speaks of what is yet to be slaughtered as already slaughtered, the future as if it were past. तस्य मांसस्य सूनस्य चरूणां हविषस्तथा (*tasya māṃsasya sūnasya carūṇāṃ haviṣastathā*) Of its flesh, of the slaughter-place, of the cooked offerings and the oblation likewise, वासोऽधिवाससोश्चात्र यद्विशस्यं च कीर्तितं । (*vāso 'dhivāsasoścātra yadviśasyaṃ ca kīrtitaṃ |*) the cloth and the covering are mentioned here, and what is to be cut up, गात्रस्य शूलस्थूणानां स्वधितेश्च प्रकीर्तनं ॥ (*gātrasya śūlasthūṇānāṃ svadhiteśca prakīrtanaṃ ‖*) and there is mention of the limbs, of the spits and the posts, and of the knife. छागस्य कीर्तनं चात्र इंद्रापूष्णोः सह स्तुतिः । (*chāgasya kīrtanaṃ cātra indrāpūṣṇoḥ saha stutiḥ |*) The goat is also mentioned here, and the joint praise of Indra and Pushan. (Bri. De. 4-29-31)
+
+<!-- P3502043 -->
+The horse that is yet to be sacrificed is described as though it had already been offered as an oblation of the sacrifice. Its flesh, the slaughter-place, the cooked offering, the cloth and covering, the body, the spit and the post, the knife and other particulars are praised. The goat (he-goat) connected with this sacrifice is also indicated. The authors of the Brihaddevata have given an account of hymns 1-162 and 1-163, saying that the praise of Indra and the praise of Pushan are included. In the first verse under discussion too,
+
+<!-- P3502044 -->
+यद्वाजिनो देवजातस्य सप्तेः प्रवक्ष्यामो विदथे वीर्याणि । (*yadvājino devajātasya sapteḥ pravakṣyāmo vidathe vīryāṇi |*) We shall proclaim at the sacrifice the heroic deeds of the swift horse born of the gods.
+
+<!-- P3502045 -->
+It is resolved that in this sacrifice the heroic deeds of the horse born of the gods will be praised. What is the nature of this sacrifice, what is the greatness of the horse appointed for it, and what is the distinction of this sacrifice beyond other sacrifices, these are to be understood first.
+
+<!-- P3502046 -->
+राष्ट्रं वा अश्वमेधः । (*rāṣṭraṃ vā aśvamedhaḥ |*) The horse sacrifice is indeed the kingdom. राष्ट्रे खलु वा एते व्यायच्छंते । (*rāṣṭre khalu vā ete vyāyacchante |*) In the kingdom indeed these exert themselves. (Tai. Bra. 3-8-9-4)
+
+<!-- P3502047 -->
+The horse sacrifice is a very ancient and famous sacrifice. This sacrifice, to be performed by a king who alone is fit for the rank of emperor, for the extension of his dominion, has a national importance.
+
+<!-- P3502048 -->
+Unlike the rites performed at the time of consecration, or the Rajasuya sacrifice, it is not merely a personal display. It cannot be carried out by petty kings; it is performed only by an emperor who displays his sovereign authority over many kings of kings and who is defeated by no king. This great sacrifice is a rite requiring much labor.
+
+<!-- P3502049 -->
+परा वा एष सिच्यते । (*parā vā eṣa sicyate |*) He is indeed poured away, योऽबलोऽश्वमेधेन यजते । (*yo 'balo 'śvamedhena yajate |*) who, being weak, sacrifices with the horse sacrifice. (Tai. Bra. 3-8-9-5)
+
+<!-- P3502050 -->
+If any weak king tries to perform the horse sacrifice himself, his expulsion from his position is certain.
+
+<!-- P3502051 -->
+यदमित्रा अश्वं विंदेरन् । (*yadamitrā aśvaṃ vinderan |*) If enemies should find the horse, हन्येतास्य यज्ञः । (*hanyetāsya yajñaḥ |*) his sacrifice would be destroyed. (Tai. Bra. 3-8-9-5)
+
+<!-- P3502052 -->
+Enemies seize his horse and bring obstruction to his sacrifice. In this way the qualification of the one who performs this sacrifice is settled, and its political significance and national importance are shown. The horse fit for such a great undertaking must itself have great qualities.
+
+<!-- P3502053 -->
+This horse must be swift. Its special qualities are a black color in front, a white color behind, and one black spot. These proceedings begin on the eighth or ninth day of the month of Phalguna. The king spends that night in the house of the Garhapatya fire. The next day the horse is made ready. They have it bathed and so on. Then they cut up a four-eyed dog and let it be rolled under the horse. Then the sacrificer writes, "One who opposes this horse opposes Varuna," and fastens it upon the horse. After that the horse comes near the altar of the fire. After offerings have been made to Savitri for three days, it is released to roam freely. For its protection a hundred other horses, hundreds of young men and many warriors follow it. If the subordinate kings of the one who is emperor are victorious in guarding it, their own lordship is secured to them. While the horse wanders, the sacrificer and his priest sit on a golden seat. The hotri recites the narratives and the like. The adhvaryu performs certain rites for the success of the horse; after it returns, the sacrifice is performed.
+
+**Progress note:** Done through PDF page 288
