@@ -1846,4 +1846,149 @@ Thus the fifth section in the seventh chapter of the Nirukta commentary composed
 <!-- P3500609 -->
 अथाकारचिंतनं देवतानाम् (*athākāracintanaṃ devatānām*) Now the consideration of the forms of the deities.
 
-**Progress note:** Done through PDF page 90
+<!-- done W0020 (PDF pp. 90-95) -->
+<!-- P3500610 -->
+Having explained the plurality of the deities according to the opinion of the ritualists, he now explains the forms of those deities. He inquires and decides whether the forms of the deities are natural or whether formlessness is their nature. The ritualists have stated many names for the deities. Among them, some names such as Agni, Vayu and Surya have a direct connection with what they name. Names such as Rudra, Indra and Parjanya give an indirect meaning. Therefore the question arises whether they convey a meaning having form, like men and the like, or a meaning without form, like space and the like. And even if there is form, the question arises whether they are endowed with consciousness like men and the like, or unconscious like stones and the like.
+
+<!-- P3500611 -->
+पुरुषविधाः स्युरित्येकम् (*puruṣavidhāḥ syurityekam*) One view is that they are of human form.
+
+<!-- P3500612 -->
+Taking up the first view, he rejects the view that they are unconscious. The existence of the deities is established by the hymns. If there were no deity, the hymn addressed to that deity could not be established. And from the hymn itself it is evident that the deity has a form. Therefore, on the evidence of certain hymns, it is the opinion of one party that the deities have human form.
+
+<!-- P3500613 -->
+चेतनावद्धि स्तुतयो भवंति (*cetanāvaddhi stutayo bhavanti*) For praises are as of conscious beings.
+
+<!-- P3500614 -->
+He shows the reason for the deities being of human form. In the world only those who have a special consciousness are praised. In the same way, since the hymns praise the deities, they must be like conscious persons. Animals also have consciousness. But since animals do not have the capacity to obtain what is good and avoid what is harmful, they are unconscious; they have no knowledge of the morrow. Since the consciousness meant here is that characterised by the discrimination of good and harm, and that belongs to men alone, it is made evident by the hymns that prescribe praise that the deities are of human form.
+
+<!-- P3500615 -->
+तथाभिधानानि (*tathābhidhānāni*) So also the names.
+
+<!-- P3500616 -->
+As praise is a reason for the deities being of human form, so in dialogue hymns such as the Kayashubhiya, names such as Indra are also a reason. That persons address one another by name in question and answer is seen among conscious human beings. In the same way, since they converse with names such as कुतस्त्वमिंद्र (*kutastvamindra*) "whence are you, Indra?", the deities have bodies like men.
+
+<!-- P3500617 -->
+अथापि पौरुषविधिकैरंगैः संस्तूयंते (*athāpi pauruṣavidhikairaṅgaiḥ saṃstūyante*) Also they are praised with limbs of human form.
+
+<!-- P3500618 -->
+He shows another reason for their being like men. Since the deities are praised by dividing their limbs, that is, by praising them one by one, as having limbs like men, it is established that they have the body of a man. He gives an example of praise of limbs.
+
+<!-- P3500619 -->
+ऋष्वात इंद्र स्थविरस्य बाहू (*ṛṣvāta indra sthavirasya bāhū*) Lofty, O Indra, are the arms of you, the mighty. (Rigveda Samhita 4-2-31) यत्संगृभ्णा मघवन्काशिरित्ते (*yatsaṅgṛbhṇā maghavankāśiritte*) When you, bountiful one, seize with your fist. (Rigveda Samhita 3-5-1) अपाः सोनुमस्तॆविंद्र (*apāḥ sonumastèvindra*) You have drunk the soma, Indra. (Rigveda Samhita 3-35-6)
+
+<!-- P3500620 -->
+O Indra, we resort for protection to your beautiful, great arms that protect all. In both these hymns, since arms and a fist are shown for Indra, a human form is made evident. If a human body were not accepted, the hymns would convey a false meaning and would become pointless. Therefore it must be accepted that the deities have limbs like men.
+
+<!-- P3500621 -->
+अथापि पौरुषेयविधिकैर्द्रव्यसंयोगैः (*athāpi pauruṣeyavidhikairdravyasaṃyogaiḥ*) Also with possessions of human kind.
+
+<!-- P3500622 -->
+He shows another reason for their being of human form. Since the deities are praised by connection with objects that indicate the dealings of men, they are of human form. He gives an example of this.
+
+<!-- P3500623 -->
+आ द्वाभ्यां हरिभ्यामिंद्र याहि (*ā dvābhyāṃ haribhyāmindra yāhi*) Come, Indra, with the two bay horses. (Rigveda Samhita 3-6-11) कल्याणी जाया सुरणं गृहे ते (*kalyāṇī jāyā suraṇaṃ gṛhe te*) A fair wife and joy are in your house. (Rigveda Samhita 3-35-10)
+
+<!-- P3500624 -->
+For the work of drinking the soma, O Indra, come with a chariot drawn by two horses. O Indra, in your house is a wife of auspicious qualities, Shachi. Whatever is beautiful is all in your house. Thus, since in these two hymns a father **NOTE**, a house, a wife, a chariot and the like are mentioned for Indra, a human form is established. If he were not like men, the connection with a wife and the like would not be fitting.
+
+<!-- P3500625 -->
+अथापि पौरुषविधिकैः कर्मभिः (*athāpi pauruṣavidhikaiḥ karmabhiḥ*) Also with actions of human kind.
+
+<!-- P3500626 -->
+He shows another reason for the deities having human form. Since they are praised by attributing to the deities connection with works that men do, it is established that they have human forms.
+
+<!-- P3500627 -->
+अद्धींद्र पिब च प्रस्थितस्य (*addhīndra piba ca prasthitasya*) Eat, Indra, and drink of what is set out. (Rigveda Samhita 8-6-11) आश्रुत्कर्ण श्रुधी हवम् (*āśrutkarṇa śrudhī havam*) You of the listening ear, hear our call. (Rigveda Samhita 1-1-21)
+
+<!-- P3500628 -->
+Since in both these hymns the applications "eat, drink, hear, arise" are stated with an invitation, it is established that the deities are of human form. In the world no one speaks thus to animals and the like. In this way, by the circumstance of action and cause, the hymns clearly state that the deities have a nature like that of men.
+
+<!-- P3500629 -->
+उरुं नो लोकमनु नेषि विद्वान्स्वर्ज्योतिरभयं स्वस्ति (*uruṃ no lokamanu neṣi vidvānsvarjyotirabhayaṃ svasti*) Knowing, you lead us to a wide world, to light, fearlessness and well-being. ऋष्वा त इंद्र स्थविरस्य बाहू उपस्थेयाम शरणा बहंता (*ṛṣvā ta indra sthavirasya bāhū upastheyāma śaraṇā bahantā*) Lofty, O Indra, are the arms of you, the mighty; may we approach them as great refuges. (Rigveda Samhita 6-47-8)
+
+<!-- P3500630 -->
+Its meaning is: O Indra, you who know all, lead us and place us in a place that is happy, free from fear, peaceful and wide, so that welfare may come to us. O Indra, of firm body, may we, resorting to your attractive and long arms as our protectors, be happy.
+
+<!-- P3500631 -->
+Although there is difference of opinion on the question whether the deities have hands, feet and other limbs as men have, it is seen that in the Rigveda the seers have praised Indra and the other deities thinking of them as having hands, feet and other limbs. In this matter Yaska,
+
+<!-- P3500632 -->
+अथाकारचिंतनं देवतानां (*athākāracintanaṃ devatānāṃ*) Now the consideration of the forms of the deities. पुरुषविधाः स्युरित्येकं चेतनावद्धि स्तुतयो भवंति (*puruṣavidhāḥ syurityekaṃ cetanāvaddhi stutayo bhavanti*) One view is that they are of human form, for praises are as of conscious beings. तथाभिधानानि (*tathābhidhānāni*) So also the names. अथापि पौरुषविधिकैरंगैः संस्तूयते (*athāpi pauruṣavidhikairaṅgaiḥ saṃstūyate*) Also they are praised with limbs of human form. ऋष्वास्त इंद्र स्थविरस्य बाहू (*ṛṣvāsta indra sthavirasya bāhū*) Lofty, O Indra, are the arms of you, the mighty. यत्संगृभ्णा मघवन् काशिरित्ते (*yatsaṅgṛbhṇā maghavan kāśiritte*) When you, bountiful one, seize with your fist. (Ni. 7-6)
+
+<!-- P3500633 -->
+has given the explanation. Now let us examine the form, shape and so on of the deities. It is the opinion of some that the deities have hands and other limbs as men have; thinking that as men have consciousness, so the deities also have consciousness, intelligence and so on, and since the deities too have hands and other limbs and form as men have, they are regarded as endowed with consciousness and are praised accordingly. For this very reason it is the custom, when describing Indra and the other deities, to describe their hands and the like. In the third quarter of the verse under discussion, ऋष्वात इंद्र स्थविरस्य बाहू (*ṛṣvāta indra sthavirasya bāhū*) "lofty, O Indra, are the arms of you, the mighty", there is a description of the arms of Indra. In the same way,
+
+<!-- P3500634 -->
+6 **NOTE** उताभये पुरुहूत श्रवोभिरेको दृळ्हमवदो वृत्रहा सन् (*utābhaye puruhūta śravobhireko dṛḷhamavado vṛtrahā san*) And, O much-invoked one, with your glories, being alone, the slayer of Vritra, you broke the strong. इमे चिदिंद्र रोदसी अपारे यत्संगृभ्णा मघवन् काशिरित्ते (*ime cidindra rodasī apāre yatsaṅgṛbhṇā maghavan kāśiritte*) These two boundless worlds, O Indra, when you, bountiful one, seize them with your fist. (Rigveda Samhita 3-30-5)
+
+<!-- P3500635 -->
+The etymologist has cited this verse as well, in which there is a description of the limbs of Indra.
+
+<!-- P3500636 -->
+There are many descriptions that the deities, besides human forms, also have connection with various objects as men have:
+
+<!-- P3500637 -->
+अथापि पौरुषविधिकैर्द्रव्यसंयोगैः (*athāpi pauruṣavidhikairdravyasaṃyogaiḥ*) Also with possessions of human kind. (Ni. 7-6) In this matter,
+
+<!-- P3500638 -->
+आ द्वाभ्यां हरिभ्यामिंद्र याह्या चतुर्भिरा षड्भिर्हूयमानः (*ā dvābhyāṃ haribhyāmindra yāhyā caturbhirā ṣaḍbhirhūyamānaḥ*) Come, Indra, with two bay horses, with four, with six, when invoked. आष्टाभिर्दशभिः सोमपेयमयं सुतः सुमुख मा वृधस्कः (*āṣṭābhirdaśabhiḥ somapeyamayaṃ sutaḥ sumukha mā vṛdhaskaḥ*) With eight, with ten, for the drinking of soma; this is pressed, O fair-faced one; do not delay. (Rigveda Samhita 2-15-4)
+
+<!-- P3500639 -->
+Having given the example of this verse, it explains clearly in this verse that, as men have cows, horses and the like, the deities beginning with Indra also have them. O Indra, come to our sacrifice together with your two horses called Hari (seated in the chariot). Or come here for the drinking of soma with four, six, eight or ten horses; since this is said, the purport becomes evident that, as in worldly dealings men have possessions, so the deities also have horses and the like. And,
+
+<!-- P3500640 -->
+अपाः सोममस्तमिंद्र प्र याहि कल्याणीर्जाया सुरणं गृहे ते (*apāḥ somamastamindra pra yāhi kalyāṇīrjāyā suraṇaṃ gṛhe te*) You have drunk the soma; go home, Indra; a fair wife and joy are in your house. यत्रा रथस्य बृहतो निधानं विमोचनं वाजिनो दक्षिणावत् (*yatrā rathasya bṛhato nidhānaṃ vimocanaṃ vājino dakṣiṇāvat*) Where there is a place to set down the great chariot and a releasing of the swift horses, with gifts. (Rigveda Samhita 3-35-6)
+
+<!-- P3500641 -->
+In this verse there is mention that Indra, like men, has a wife in the house, and a chariot and horses.
+
+<!-- P3500642 -->
+Further, on the point that the deities have actions like the actions of men, he has given some examples in support:
+
+<!-- P3500643 -->
+अथापि पौरुषविधिकैः कर्मभिः (*athāpi pauruṣavidhikaiḥ karmabhiḥ*) Also with actions of human kind. (Ni. 7-6) इदं हविर्मघवन् तुभ्यं रातं प्रति सम्राळहृणानो गृभाय (*idaṃ havirmaghavan tubhyaṃ rātaṃ prati samrāḷahṛṇāno gṛbhāya*) This oblation, bountiful one, is given to you; accept it, sovereign, without anger. तुभ्यं सुतो मघवन् तुभ्यं पक्वोऽद्धींद्र पिब च प्रस्थितस्य (*tubhyaṃ suto maghavan tubhyaṃ pakvo 'ddhīndra piba ca prasthitasya*) For you the soma is pressed, bountiful one, for you it is cooked; eat, Indra, and drink of what is set out. (Rigveda Samhita 10-103-2)
+
+<!-- P3500644 -->
+आश्रुत्कर्ण श्रुधी हवं नू चिद्धिष्ण मे गिरः (*āśrutkarṇa śrudhī havaṃ nū ciddhiṣṇa me giraḥ*) You of the listening ear, hear my call; quickly attend to my songs. इंद्र स्तोममिमं मम कृष्वा यजक्षिदंतरं (*indra stomamimaṃ mama kṛṣvā yajakṣidantaraṃ*) Indra, make this my praise-song your own, and offer sacrifice nearer to us.
+
+<!-- P3500645 -->
+These verses are given as examples. In the first verse it is said that the oblation and soma are offered for Indra and that it is prayed that Indra should drink it. In the second verse there is the prayer that he should hear our invocation and praise. That is, actions suitable to men, like the actions of men, such as eating the oblation, drinking the soma juice and listening to the invocation and the praise, are attributed to Indra and the other deities and they are praised. In this way it is the contention of some that, like a man, the deities have form, hands and other limbs, and actions such as eating. Others hold that the deities do not have forms and the like as men have, and that their actions too are different from the actions men perform, and that they are so described by exaggeration in order to describe the greatness of the deities:
+
+<!-- P3500646 -->
+आपुरुषविधः स्युरित्यपरं (*āpuruṣavidhaḥ syurityaparaṃ*) The other view is that they are not of human form.
+
+<!-- P3500647 -->
+(Ni. 7-2)
+
+<!-- P3500648 -->
+Still others hold that the deities do not have form, shape, action and the like as men have, and that their distinction is of another kind altogether. How?
+
+<!-- P3500649 -->
+आपितु यद्दृश्यतेऽपुरुषविधं तद्यथाग्निर्वायुरादित्यः पृथिवी चंद्रमाश इति (*āpitu yaddṛśyate 'puruṣavidhaṃ tadyathāgnirvāyurādityaḥ pṛthivī candramāśa iti*) But what is seen that is not of human form, as Agni, Vayu, Aditya, the earth and the moon.
+
+<!-- P3500650 -->
+(Ni. 7-2)
+
+<!-- P3500651 -->
+Although the forms and actions of some deities appear as they do to men, they are not so. Although the form and actions of the deities such as Agni, Vayu, Aditya, the earth and the moon appear like the actions of men, their manner is quite different. There is a special difference between those actions and the actions of men.
+
+<!-- P3500652 -->
+यथो एतच्चेतनावद्वद्दि स्तुतयो भवंतीत्यचेतनान्यप्येषं स्तूयंते यथाक्षप्रभृतीन्योषधिपर्यंतानि (*yatho etaccetanāvadvaddi stutayo bhavantītyacetanānyapyeṣaṃ stūyante yathākṣaprabhṛtīnyoṣadhiparyantāni*) As for the saying that praises are as of conscious beings, unconscious things also are praised, such as those from the dice up to the plants.
+
+<!-- P3500653 -->
+(Ni. 7-2)
+
+<!-- P3500654 -->
+How? When the deities Agni and the rest are praised, they are praised as if they had consciousness; when gambling, men address the dice. Although the dice are without consciousness, they address them like conscious living beings. They also address the plants, that is, shrubs, trees and creepers, as if they had consciousness.
+
+<!-- P3500655 -->
+यथो एतत्पारुषविधिकैरंगैः संस्तूयंते इत्यचेतनेष्वप्येतद्भवत्यभिक्रदंति हरितेभिरासभिरिति ग्रावस्तुतिः (*yatho etatpāruṣavidhikairaṅgaiḥ saṃstūyante ityacetaneṣvapyetadbhavatyabhikradanti haritebhirāsabhiriti grāvastutiḥ*) As for the saying that they are praised with limbs of human kind, this holds even for unconscious things: "they cry out with their green mouths", the praise of the pressing stones.
+
+<!-- P3500656 -->
+(Ni. 7-2)
+
+<!-- P3500657 -->
+In the same way unconscious things are praised thinking of them as having limbs of human kind. Plants and the stone that crushes the soma are unconscious. Even so, the sound made when the soma plants are crushed with stones is described as "those stones cry out with their green mouths". Since the stones are unconscious, they have no mouth as living beings have. Even so, the seer has described poetically that the sound made when a creeper is placed on the stone and crushed is made by the stones themselves with their mouths. When the soma creeper is crushed, the green colour of the creeper sticks to the stones, and to indicate that the mouths of the stones are green, a description with exaggeration has been made that the mouths of the stones are green.
+
+**Progress note:** Done through PDF page 95
