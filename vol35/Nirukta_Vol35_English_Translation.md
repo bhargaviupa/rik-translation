@@ -3108,4 +3108,170 @@ The derivation of the Anushtubh metre is shown. Because it praises following, it
 <!-- P3501027 -->
 The Brahmana's view is that, following the very Gayatri metre of three feet with eight syllables each, and being furnished with a fourth foot, it praises, and so becomes anushtubh. By the particle ca the author's own view is also shown. With only one foot more, in the remaining part, that is, since each foot has eight syllables, there is conformity with the Gayatri. That which has thirty-two syllables is Anushtubh.
 
-**Progress note:** Done through PDF page 133
+<!-- done W0028 (PDF pp. 133-139) -->
+<!-- P3501028 -->
+बृहती परिबर्हणात् ॥ (*bṛhatī paribarhaṇāt ‖*) The Brihati is from enlarging.
+
+<!-- P3501029 -->
+The derivation of the word Brihati is shown. That which has attained great growth becomes Brihati. It has four syllables more than the Anushtubh metre. That which has thirty-six syllables in all is Brihati.
+
+<!-- P3501030 -->
+पंक्तिः पंचपदा ॥ (*paṅktiḥ pañcapadā ‖*) The Pankti has five feet.
+
+<!-- P3501031 -->
+The details of the word Pankti are shown. That which consists of five feet becomes Pankti. The authors of the Kashika say that Pankti is that which has the measure of five feet. Pada means foot. After the word pancan the affix ti comes in the sense of having that measure. The final part of the word is dropped, and the letter c becomes k, so that it becomes pankti.
+
+<!-- P3501032 -->
+त्रिष्टुप् स्तोभत्युत्तरपदा ॥ (*triṣṭup stobhatyuttarapadā ‖*) The Trishtubh has the later foot that stubs.
+
+<!-- P3501033 -->
+The derivation of the Trishtubh metre is shown. Although this should be stated after showing the derivation of the word Virat, in the order of the metres Trishtubh is named after Virat. But because its use in the sacrifice is the most frequent, it is stated before the Virat metre. It is also stated first out of respect. Trishtubh is that of which the root stubh is the later member. In the word स्तोभति (*stobhati*) the root is indicated with the affix shap dropped. **NOTE**
+
+<!-- P3501034 -->
+का तु त्रिता स्यात् (*kā tu tritā syāt*) What, then, would be the threeness?
+
+<!-- P3501035 -->
+Having shown the sense of the later member in tri-stubh, he now shows the sense of the earlier member. The particle tu indicates a difference from the sense of the later member. He asks: what is the threeness of the earlier member? The purport is: the threeness of what is seen here?
+
+<!-- P3501036 -->
+तीर्णतमं छंदः ॥ (*tīrṇatamaṃ chandaḥ ‖*) The most crossing metre.
+
+<!-- P3501037 -->
+The determination of the threeness is shown. The number three indicates the plural. The meaning is that it is praised more than the metres such as the Gayatri. The metre that is used most in sacrifices and the like has the name Trishtubh.
+
+<!-- P3501038 -->
+त्रिवृद्वज्रस्तस्य स्तोभतीति वा ॥ (*trivṛdvajrastasya stobhatīti vā ‖*) Or the threefold thunderbolt, he stubs it.
+
+<!-- P3501039 -->
+A derivation in another way is shown. Trivrit means the thunderbolt, which consists of three parts. Because the sage praises this thunderbolt by it (by the metre), it becomes Trishtubh. The root stubh conveys the sense of worship and praise.
+
+<!-- P3501040 -->
+यत्रिरस्तोभत् तत्रिष्टुभस्त्रिष्टुप्त्वं (*yatrirastobhat tatriṣṭubhastriṣṭuptvaṃ*) Because it stubbed across, there is the Trishtubh-ness of the Trishtubh; इति विज्ञायते ॥ (*iti vijñāyate ‖*) thus it is known.
+
+<!-- P3501041 -->
+Or, since the thunderbolt belongs to Indra, this word indicates Indra himself. Because Indra has been praised three times with this metre, it has received the name Trishtubh.
+
+<!-- P3501042 -->
+Thus in the Nirukta commentary composed by the sage Yaska, the twelfth section in the seventh chapter is finished.
+
+<!-- P3501043 -->
+Now the thirteenth section (khanda)
+
+<!-- P3501044 -->
+The thirteenth section
+
+<!-- P3501045 -->
+जगती गततमं छंदो जलचरगतिर्वा जल्गुल्यमानोऽसृजदिति च ब्राह्मणं (*jagatī gatatamaṃ chando jalacaragatirvā jalgulyamāno 'sṛjaditi ca brāhmaṇaṃ*) The Jagati is the most gone metre, or has the movement of water-dwellers; and the Brahmana says: he created it while glittering. विराड्विराजनाद्वा विराधनाद्वा विप्रापणाद्वा (*virāḍvirājanādvā virādhanādvā viprāpaṇādvā*) The Virat is from shining, or from failing, or from reaching widely; विराजनात्संपूर्णाक्षरा विराधनादूनाक्षरा विप्रापणादधिकाक्षरा (*virājanātsampūrṇākṣarā virādhanādūnākṣarā viprāpaṇādadhikākṣarā*) from shining, it has complete syllables; from failing, it has deficient syllables; from reaching widely, it has excess syllables. सिपीलिकामध्येत्यौपमिकं सिपीलिका पेलतेर्गतिकर्मण (*sipīlikāmadhyetyaupamikaṃ sipīlikā pelatergatikarmaṇa*) Ant-waisted, which is a comparison; the ant is from the root pel, which means motion; इतीमा देवता अनुक्रांताः सूक्तभाजो हविर्भाज ऋग्भाजश्च भूयिष्ठाः काश्चिन्निपातभाजोऽथोताभिधानैः संयुज्य हविश्चोदयतींद्राय वृत्रघ्न इंद्राय वृत्रतुर इंद्रायांहोमुच इति (*itīmā devatā anukrāntāḥ sūktabhājo havirbhāja ṛgbhājaśca bhūyiṣṭhāḥ kāścinnipātabhājo 'thotābhidhānaiḥ saṃyujya haviścodayatīndrāya vṛtraghna indrāya vṛtratura indrāyāṃhomuca iti*) thus these deities have been listed: those that share a hymn, those that share an oblation, and for the most part those that share a verse, some that share only as particles; and now, joining them with epithets, the oblation is urged, as in: to Indra the Vritra-slayer, to Indra the Vritra-crusher, to Indra the freer from distress. त्यान्यप्येके समामनंति भूयांसि तु समाम्नानाद्युत्त संदिज्ञानभूतं स्यात्प्राथान्यस्तुति तत्समामनेऽथोत कर्मभिर्ऋषिर्देवताः स्तौति वृत्रहा पुरंदर इति (*tyānyapyeke samāmananti bhūyāṃsi tu samāmnānādyutta sandijñānabhūtaṃ syātprāthānyastuti tatsamāmane 'thota karmabhirṛṣirdevatāḥ stauti vṛtrahā purandara iti*) Some read these also; but more are read in the tradition; what is a clear designation is praise of the principal one, in the reading of it; and now the sage praises the deities by their deeds: Vritra-slayer, Purandara, thus. तान्यप्येके समामनंति भूयांसि तु समाम्नानाद् व्यंजनमात्रं तु तत्तस्याभिधानस्य भवति यथा ब्राह्मणाय बुभुक्षितायौदनं देहि स्नातायानुलेपनं पिपासते पानीयमिति ॥ (*tānyapyeke samāmananti bhūyāṃsi tu samāmnānād vyañjanamātraṃ tu tattasyābhidhānasya bhavati yathā brāhmaṇāya bubhukṣitāyaudanaṃ dehi snātāyānulepanaṃ pipāsate pānīyamiti ‖*) Some read these too; but more are read in the tradition; that is only the expression of that designation, as: give boiled rice to a hungry Brahmana, ointment to one who has bathed, water to one who is thirsty. (13)
+
+<!-- P3501046 -->
+जगती गततमं छंदः ॥ (*jagatī gatatamaṃ chandaḥ ‖*) The Jagati is the most gone metre.
+
+<!-- P3501047 -->
+Jagati is also the gatatama, that is, the last metre. Those that come after it are over-metres, meaning that they go beyond the rule of metre. Among the metres, the Jagati metre is the final metre.
+
+<!-- P3501048 -->
+जलचरगतिर्वा ॥ (*jalacaragatirvā ‖*) Or it has the movement of water-dwellers.
+
+<!-- P3501049 -->
+Another derivation is shown; the meaning is that it has a movement like the waves of water. The extensions of this Jagati metre spread out like the waves of water. Because it belongs to the Prishodara group, in the word jagati the letter l is dropped and the affix comes. **NOTE**
+
+<!-- P3501050 -->
+जल्गुल्यमानोऽसृजदिति च ब्राह्मणम् ॥ (*jalgulyamāno 'sṛjaditi ca brāhmaṇam ‖*) And the Brahmana says: he created it while glittering.
+
+<!-- P3501051 -->
+The way the derivation was made in the Brahmana is explained. The root ग्लै (*glai*) means हर्षक्षये (*harṣakṣaye*), decay of joy. Because Brahma discovered this as if he were one whose joy had waned, the name Jagati arose; the metre is eternal, and so it is not made. The meaning is that it was seen by divine knowledge. The Brahmana's view is that this word arises from the root gla.
+
+<!-- P3501052 -->
+विराट् (*virāṭ*)—विराजनाद् वा (*virājanād vā*)—विराधनाद्वा (*virādhanādvā*)—विप्रापणाद्वा ॥ (*viprāpaṇādvā ‖*) The Virat, or from shining, or from failing, or from reaching widely.
+
+<!-- P3501053 -->
+The reason for stating it here, when it should have been stated right after the Trishtubh, was explained earlier. The word is derived in three ways. They are explained in order next.
+
+<!-- P3501054 -->
+विराजनात्संपूर्णाक्षरा ॥ (*virājanātsampūrṇākṣarā ‖*) From shining, it has complete syllables.
+
+<!-- P3501055 -->
+साकल्याद्विराजते इति विराट् (*sākalyādvirājate iti virāṭ*) Because of completeness it shines, thus Virat. Because it shines with a wealth of syllables, it becomes Virat. The prefix vi, and to the root राजृ-दीप्तौ (*rājṛ-dīptau*), meaning shining, the affix kvip. विराट् (*virāṭ*)
+
+<!-- P3501056 -->
+विराधनादूनाक्षरा ॥ (*virādhanādūnākṣarā ‖*) From failing, it has deficient syllables.
+
+<!-- P3501057 -->
+Viradhana means deficiency. विराध्नुंतीव इति विराट् (*virādhnuntīva iti virāṭ*) Because it as it were fails, thus Virat; the meaning is that it is deficient through a shortage of syllables in some feet. In the archaic way, the letter dh has changed to t by an alteration of the letters.
+
+<!-- P3501058 -->
+विप्रापणादधिकाक्षरा ॥ (*viprāpaṇādadhikākṣarā ‖*) From reaching widely, it has excess syllables.
+
+<!-- P3501059 -->
+Vipranana means attaining excess. Because it has excess syllables in some feet, it becomes Virat; here too, because it is archaic, alteration of letters and dropping have occurred. From this threefold derivation it is clear that the Virat metre is of three kinds. In some feet there are complete syllables, in some feet deficient syllables, and in some feet excess syllables. The purport is that it has unequal feet.
+
+<!-- P3501060 -->
+पिपीलिकमध्या इत्यौपमिकम् ॥ (*pipīlikamadhyā ityaupamikam ‖*) Ant-waisted, which is a comparison.
+
+<!-- P3501061 -->
+If a name-derivation is to be made for it by a comparison, it may be called पिपीलिकमध्या (*pipīlikamadhyā*). Pipilika means ant. Just as the middle of the body of an ant is thin, the middle foot of this Virat metre has few syllables. Because it has the form of an ant in this way, the name ant-waisted is fitting for it.
+
+<!-- P3501062 -->
+पिपीलिका पेलतेर्गतिकर्मणः ॥ (*pipīlikā pelatergatikarmaṇaḥ ‖*) The ant is from the root pel, which means motion.
+
+<!-- P3501063 -->
+The derivation of the word pipilika, taken up for the sake of the comparison, is shown. To the root pel, meaning going, the affix ki is added; since a perfect-like treatment is stated for it, there is doubling and the like of the root, and the vowel e of the penultimate becomes i. The affix ka comes in its own sense, and after it the feminine affix tap. It goes about again and again, here and there; to wander always is the nature of ants.
+
+<!-- P3501064 -->
+इतीमा देवता अनुक्रांताः ॥ (*itīmā devatā anukrāntāḥ ‖*) Thus these deities have been listed.
+
+<!-- P3501065 -->
+The word iti indicates the end of the topic. In this way, beginning with यत्काम ऋषिः (*yatkāma ṛṣiḥ*), the deities such as अग्नि जातवेदाः वैश्वानरः (*agni jātavedāḥ vaiśvānaraḥ*) have been determined in brief. Each will be explained separately next.
+
+<!-- P3501066 -->
+सूक्तभाजो हविर्भाजः ॥ (*sūktabhājo havirbhājaḥ ‖*) Those that share a hymn, those that share an oblation.
+
+<!-- P3501067 -->
+Among the deities spoken of earlier, some have only a hymn. They are praised only in a hymn. They do not receive an oblation. Others receive only an oblation and are not praised as the subject of a hymn. This is stated next: इतीमानि सप्तविंशतिर्देवतानामधेयानि अनुक्रांतानि सूक्त भांजि (*itīmāni saptaviṃśatirdevatānāmadheyāni anukrāntāni sūkta bhāñji*) thus these twenty-seven names of deities have been listed, sharing a hymn; तेषामेतान्यहविर्भांजि ॥ (*teṣāmetānyahavirbhāñji ‖*) of these, these do not share an oblation.
+
+<!-- P3501068 -->
+ऋग्भाजश्च भूयिष्ठाः ॥ (*ṛgbhājaśca bhūyiṣṭhāḥ ‖*) And for the most part those that share a verse.
+
+<!-- P3501069 -->
+Generally the deities are for the most part sharers of verses; the meaning is that they are praised in verses. By differences of definition and the like, the one verse that each has in the Apri hymn should be understood as an example. There are also some deities who have a half-verse. यत्रा चक्र (*yatrā cakra*) (Rigveda Samhita 5-5-5): the first half-verse of this verse belongs to Shaunaka, and the later half-verse to Vaitravaruna. Some others have a connection with only a single foot. In नवो नवो भवति जायमान (*navo navo bhavati jāyamāna*) (Rigveda Samhita 9-3-23) the second foot is connected with Aditya. By the word bhuyishtha it is indicated that some deities are also not named in the mantra. Although names such as Parameshthi, Graha, Nakshatra, Sarpa, Langala and Kusumbhaka are not given, by looking at the definition they should be included among the deities of the earth region, the atmospheric region and the heavenly region.
+
+<!-- P3501070 -->
+काश्चिन्निपातभाजः ॥ (*kāścinnipātabhājaḥ ‖*) Some that share as particles.
+
+<!-- P3501071 -->
+Nipata means non-principal status. Some deities have non-principal status. Non-principal status is of two kinds: praise together with other deities in common, and mention in the Nighantu manner. An example of common praise is the mention of Vidhatri along with Dhatri: सोमस्य राज्ञः (*somasya rājñaḥ*) (Rigveda Samhita 9-9-25); in this verse, which has many deities, Soma and others are mentioned non-principally together with them. As for the Nighantu manner, it was said earlier: पृथिवी व्याख्याता (*pṛthivī vyākhyātā*), the earth has been explained. In this verse addressed to Indra and Agni, the earth is mentioned non-principally: यदिंद्राग्नी परमस्यां पृथिव्यां (*yadindrāgnī paramasyāṃ pṛthivyāṃ*) (Rigveda Samhita 1-7-27). Here there is no common praise of the earth with Indra and Agni. By the definition it is determined to be a praise of Indra and Agni. Non-principal status should also be understood in another way. The naming of a deity is of two kinds: entirely Nighantuka and not entirely Nighantuka. If Aditya is praised through his own rays and the like, it is entirely Nighantuka; the meaning is a praise of itself as principal that is utterly unseen. Not entirely Nighantuka means that a deity word that has a principal praise, where by examining the sense of the sentence it is non-principal and of the nature of a comparison, hands over its own sense to another deity word. In अग्निरिव मन्यो (*agniriva manyo*) (Rigveda Samhita 9-3-19), the word अग्निरिव (*agniriva*) conveys a comparison and non-principally brings its own likeness to the deity Manyu.
+
+<!-- P3501072 -->
+अथोताभिधानैः संयुज्य हविश्चोदयति ॥ (*athotābhidhānaiḥ saṃyujya haviścodayati ‖*) And now, joining them with epithets, he urges the oblation.
+
+<!-- P3501073 -->
+The word atha indicates a particular topic. Abhidhana means epithet. It is conceived by looking to each epithet; that is, the same subject is stated again and again with many epithets, and the oblation is enjoined.
+
+<!-- P3501074 -->
+इंद्राय वृत्रघ्ने । (*indrāya vṛtraghne |*) To Indra the Vritra-slayer; इंद्राय वृत्रतुरे । (*indrāya vṛtrature |*) to Indra the Vritra-crusher; इंद्रायांहोमुचे । (*indrāyāṃhomuce |*) to Indra the freer from distress; इति ॥ (*iti ‖*) thus.
+
+<!-- P3501075 -->
+An example of mention again and again with epithets is shown. Here, separately, one should supply the remainder of the sentence एकादशकपालं निर्वपेत् (*ekādaśakapālaṃ nirvapet*), one should offer an eleven-potsherd cake, and understand it as the injunction of the oblation.
+
+<!-- P3501076 -->
+तान्यप्येके समामनंति ॥ (*tānyapyeke samāmananti ‖*) Some read these also.
+
+<!-- P3501077 -->
+Eke means some Nirukta authors, who state the epithet words such as Vritra and Amhomuk by supposing a connection with the words of the deities such as Agni, each separately. Their view is that different deities have different epithets. The commentator does not hold this view. He holds that one and the same deity has many epithets. He explains this next.
+
+<!-- P3501078 -->
+भूयांसि तु समाम्नात् ॥ (*bhūyāṃsi tu samāmnāt ‖*) But more are read in the tradition.
+
+<!-- P3501079 -->
+It is not that many epithets cannot occur for one deity. What some said earlier, that they are epithets of the respective deities because they do not occur for one, is not right. For besides the epithets stated in the Samamnaya (the Veda), there are more that are not stated. Through greatness it is impossible to determine how many epithets one deity has. If it were said that all the epithets are stated in the Veda, it would have to be called incomplete. Therefore there is no impropriety whatever in many epithets occurring.
+
+<!-- P3501080 -->
+यत्तु संविज्ञानभूतं स्यात् प्राधान्यस्तुति (*yattu saṃvijñānabhūtaṃ syāt prādhānyastuti*) But what is a clear designation, praise of the principal one, तत्समामने ॥ (*tatsamāmane ‖*) is in the reading of it.
+
+<!-- P3501081 -->
+If there is a deity word such as Agni that is well established, not secondary, without epithet, and accompanied by principal praise, then secondary words such as Vritrabhrit do not name it.
+
+<!-- P3501082 -->
+अथोत कर्मभिर्देवताः स्तौति । वृत्रहा पुरंदर इति ॥ (*athota karmabhirdevatāḥ stauti | vṛtrahā purandara iti ‖*) And now he praises the deities by their deeds: Vritra-slayer, Purandara, thus.
+
+**Progress note:** Done through PDF page 139
