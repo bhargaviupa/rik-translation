@@ -6216,4 +6216,155 @@ Enemies seize his horse and bring obstruction to his sacrifice. In this way the 
 <!-- P3502053 -->
 This horse must be swift. Its special qualities are a black color in front, a white color behind, and one black spot. These proceedings begin on the eighth or ninth day of the month of Phalguna. The king spends that night in the house of the Garhapatya fire. The next day the horse is made ready. They have it bathed and so on. Then they cut up a four-eyed dog and let it be rolled under the horse. Then the sacrificer writes, "One who opposes this horse opposes Varuna," and fastens it upon the horse. After that the horse comes near the altar of the fire. After offerings have been made to Savitri for three days, it is released to roam freely. For its protection a hundred other horses, hundreds of young men and many warriors follow it. If the subordinate kings of the one who is emperor are victorious in guarding it, their own lordship is secured to them. While the horse wanders, the sacrificer and his priest sit on a golden seat. The hotri recites the narratives and the like. The adhvaryu performs certain rites for the success of the horse; after it returns, the sacrifice is performed.
 
-**Progress note:** Done through PDF page 288
+<!-- done W0058 (PDF pp. 288-294) -->
+<!-- P3502054 -->
+In the Shatapatha and other works the greatness of this horse sacrifice is praised much. ऋषभ एष यज्ञानां (*ṛṣabha eṣa yajñānāṃ*) This is the bull among sacrifices (Sha. Bra. 13-1-2-2): among all sacrifices this is the best, like a powerful bull; and राजा वा एष यज्ञानां यदश्वमेधः (*rājā vā eṣa yajñānāṃ yadaśvamedhaḥ*) this horse sacrifice is indeed the king of sacrifices (Sha. Bra. 13-2-2-1): it is the king of all sacrifices.
+
+<!-- P3502055 -->
+एष वै (*eṣa vai*) This indeed is प्रभूर्नाम यज्ञः (*prabhūrnāma yajñaḥ*) the sacrifice named Prabhu, the mighty. एष वै विभूर्नाम यज्ञः (*eṣa vai vibhūrnāma yajñaḥ*) This indeed is the sacrifice named Vibhu, the all-pervading. एष वै विधृतिर्नाम यज्ञः । (*eṣa vai vidhṛtirnāma yajñaḥ |*) This indeed is the sacrifice named Vidhriti, the support. एष वै प्रतिष्ठा नाम यज्ञः (*eṣa vai pratiṣṭhā nāma yajñaḥ*) This indeed is the sacrifice named Pratishtha, the foundation.
+
+<!-- P3502056 -->
+(Sha. Bra. 13-3-2)
+
+<!-- P3502057 -->
+In this way the distinction of this sacrifice is praised in many ways. In the present passage there is praise of the horse, which is the means of this great sacrifice. It is prayed that if there is any defect when this horse is praised, Mitra and the other deities may not take it to heart and blame us.
+
+<!-- P3502058 -->
+Sapteh: the word sapti is read among the names of the horse (Ni. 3-12). The word sapteh is explained as saranasya, of the runner. Although the word means merely moving, it also indicates speed and strength in the motion.
+
+<!-- P3502059 -->
+Vajinah: for this word too the above meaning is current. But since both words occur here, it must have a different meaning. Because vaja is read among the names of food, the word is explained as food, and the horse is taken to be one that has much food, abundant food. But since the root ओविजी भये चलनयोः (*ovijī bhaye calanayoḥ*) (oviji) has the two meanings of fear and motion, one might also say here that it means one who causes fear. The author of the Nirukta cited the verse उत्त्रस्य वाजी क्षिपणिं तरुण्यति (*uttrasya vājī kṣipaṇiṃ taruṇyati*) (Rigveda Samhita 4-40-4) and explained vaji as one possessing speed; on this Durgacharya says: भयवान् परेभ्यो भयधाता परेषां हि तं दृष्ट्वा भयमुत्पद्यते (*bhayavān parebhyo bhayadhātā pareṣāṃ hi taṃ dṛṣṭvā bhayamutpadyate*) that is, on seeing the power of this horse's speed, fear arises in others; the purport is a horse that causes fear. The two words sapti and vaji are also used together in the Taittiriya Samhita,
+
+<!-- P3502060 -->
+अर्वासि सप्तिरसि वाज्यसि (*arvāsi saptirasi vājyasi*) You are arva, you are sapti, you are vaji (Tai. Sam. 1-2-9). When describing the nature of the horse, the word sapti is explained as संग्रामेषु सहसा समुवैति (*saṅgrāmeṣu sahasā samuvaiti*) one that suddenly goes into battles **NOTE** and so one having the power to reach the field of battle in an instant; and vaji is explained as one possessing speed, or अन्नवान् वा (*annavān vā*) one possessing food. In the same way the present verse can be understood.
+
+<!-- P3502061 -->
+Devajatasya: two meanings are given for this word. The first is बहुदेवता स्वरू पेणोत्पन्नस्य । (*bahudevatā svarū peṇotpannasya |*) born in the form of many deities. उषादीनामस्य शिर आद्यवयवत्वादिति भावः । (*uṣādīnāmasya śira ādyavayavatvāditi bhāvaḥ |*) The idea is that Ushas and the others are its head and other parts. Since deities such as Ushas and Surya are said to be the limbs of this horse, this meaning holds; or, secondly, देवेभ्यो जातस्य गंधर्वकुले उत्पन्नत्वात् । (*devebhyo jātasya gandharvakule utpannatvāt |*) born from the gods, because it was born in the family of the gandharvas. Thus it is explained that this epithet arises because it was born from the gods in the gandharva family. There is full room for both explanations.
+
+<!-- P3502062 -->
+उषा वा अस्य मेधस्य शिरः । (*uṣā vā asya medhasya śiraḥ |*) Dawn is the head of this sacrificial horse. सूर्यश्चक्षुर्वातः प्राणो व्यात्तमग्निर्वैश्वानरः संवत्सर आत्माश्वस्य मेध्यस्य । (*sūryaścakṣurvātaḥ prāṇo vyāttamagnirvaiśvānaraḥ saṃvatsara ātmāśvasya medhyasya |*) The sun is the eye, wind the breath, the open mouth is the Vaishvanara fire, the year is the body of the sacrificial horse. द्यौः पृष्ठमंतरिक्षमुदरं पृथिवी पाजस्यं दिशः पार्श्वे अवांतरदिशः पर्शव ऋतवोऽंगानि मासाश्चार्धमासाश्च पर्वाण्यहो (*dyauḥ pṛṣṭhamantarikṣamudaraṃ pṛthivī pājasyaṃ diśaḥ pārśve avāntaradiśaḥ parśava ṛtavo 'ṅgāni māsāścārdhamāsāśca parvāṇyaho*) Heaven is the back, the atmosphere the belly, the earth the underpart, the directions the two sides, the intermediate directions the ribs, the seasons the limbs, the months and half-months the joints, days रात्राणि प्रतिष्ठा नक्षत्राण्यस्थीनि नभो मांसानि ॥ (*rātrāṇi pratiṣṭhā nakṣatrāṇyasthīni nabho māṃsāni ‖*) and nights the supports, the stars the bones, the sky the flesh.
+
+<!-- P3502063 -->
+(Sha. Bra. 10-6-4), (Bri. U. 1-1-1)
+
+<!-- P3502064 -->
+Ushas is the head of this sacrificial horse, the sun the eye, the wind the breath, the Vaishvanara fire the open mouth, the year the body (atman), the heavenly world the back, the atmosphere the belly, the earth the underpart, the directions the sides; in this way the nature of this sacrificial horse is described.
+
+<!-- P3502065 -->
+देवेभ्यो जातस्य गंधर्वकुल उत्पन्नत्वात् । (*devebhyo jātasya gandharvakula utpannatvāt |*) Born from the gods, because it arose in the family of the gandharvas. This is another meaning. In this meaning the horse has an indirect connection with the gods. Since a direct connection with the gods is also stated in many places, devajatasya can also be said to mean directly born of the deity. Prajapati, obtained in the form of an animal, at once became the all-pervading horse. On that very day that horse became the sacrifice in the form of medha. Therefore the name ashvamedha is famous. Moreover,
+
+<!-- P3502066 -->
+यत्प्रजापतिरारब्धोऽश्वोऽभवत् । (*yatprajāpatirārabdho 'śvo 'bhavat |*) Because Prajapati, once begun, became the horse, तस्मादश्वः । (*tasmādaśvaḥ |*) therefore it is the horse. यत्सद्यो मेधोऽभवत् । (*yatsadyo medho 'bhavat |*) Because at once it became the sacrificial offering, तस्मादश्वमेधः । (*tasmādaśvamedhaḥ |*) therefore it is the horse sacrifice.
+
+<!-- P3502067 -->
+(Tai. Bra. 3-9-22-1)
+
+<!-- P3502068 -->
+Prajapati, obtained in the form of an animal, at once became the all-pervading horse. On that very day that horse became the sacrifice in the form of medha. यज्ञवायितु. । (*yajñavāyitu. |*) **NOTE** Therefore the name ashvamedha is famous. Moreover,
+
+<!-- P3502069 -->
+हयो भूत्वा देवानवहद्वाजी गंधर्वानर्वासुरानश्वो मनुष्यान् समुद्र विवास्य बंधुः समुद्रो योनिः ॥ (*hayo bhūtvā devānavahadvājī gandharvānarvāsurānaśvo manuṣyān samudra vivāsya bandhuḥ samudro yoniḥ ‖*) Becoming the haya it carried the gods, as vaji the gandharvas, as arva the asuras, as ashva men; the sea is its kin, the sea is its womb.
+
+<!-- P3502070 -->
+(Bri. U. 1-1-2)
+
+<!-- P3502071 -->
+This all-pervading sacrificial horse carries the gods in the form of the haya, the gandharvas in the form of the vaji, the asuras in the form of the arva, and humans in the form of the ashva. The atmosphere, the dwelling place of the gandharvas, is the kin and the birthplace of this horse. On the basis of such descriptions the second meaning stated above is also possible for the epithet devajatasya.
+
+<!-- P3502072 -->
+Ribhukshah: for this word the author of the Nirukta himself gives two meanings. He gives one meaning, उरुक्षयणः इंद्रः (*urukṣayaṇaḥ indraḥ*) Indra who dwells widely, and another, ऋभूनां राजा (*ṛbhūnāṃ rājā*) the king of the Ribhus. It means either one who dwells in the vast atmosphere, as an epithet of Indra, or the king of the Ribhus, that is of the luminous deities. Or, as Sayana explains, since the word is read among the names meaning great (Ni. 3-13), it may mean Indra the great one.
+
+<!-- P3502073 -->
+Ma parikhyan: the prayer is that they may not show contempt. The meaning is that Mitra and the other deities should not reject the praise of this horse, which is of the nature of deity, by lowly humans on the ground that it is unfitting.
+
+<!-- P3502074 -->
+Vidathe: वेदनसाधने यज्ञे । (*vedanasādhane yajñe |*) in the sacrifice that is the means of knowing. Sayana explains it as in the sacrifice that is the means of understanding. Therefore it is understood that this sacrifice is also a means of acquiring spiritual knowledge. During this sacrifice a Brahmodya assembly is held among the adhvaryu, the hotri and the other priests, and in it a discussion takes place on the principles of the universe.
+
+<!-- P3502075 -->
+अप वा एतस्मात् । (*apa vā etasmāt |*) From him, indeed, तेजो ब्रह्मवर्चसं क्रामति योऽश्वमेधेन यजते (*tejo brahmavarcasaṃ krāmati yo 'śvamedhena yajate*) radiance and brahmanical splendor depart, who sacrifices with the horse sacrifice. होता च ब्रह्मा च ब्रह्मोद्यं वदत (*hotā ca brahmā ca brahmodyaṃ vadata*) The hotri and the brahman speak the Brahmodya. आग्नेयो वै होता बार्हस्पत्यो ब्रह्मा ब्रह्मा बृहस्पतिस्तेजश्चैवास्मिन्ब्रह्मवर्चसं च समीची धत्तो (*āgneyo vai hotā bārhaspatyo brahmā brahmā bṛhaspatistejaścaivāsminbrahmavarcasaṃ ca samīcī dhatto*) The hotri belongs to Agni, the brahman to Brihaspati, and the brahman is Brihaspati; the two together place in him both radiance and brahmanical splendor. यूप-मभितो वदतो यजमानो वै यूपो (*yūpa-mabhito vadato yajamāno vai yūpo*) They speak on both sides of the sacrificial post, and the sacrificer is the post. यजमानमेवैतत्तेजसा च ब्रह्मवर्चसेन चोभयतः परिधत्तः॥ (*yajamānamevaitattejasā ca brahmavarcasena cobhayataḥ paridhattaḥ‖*) Thus they surround the sacrificer on both sides with radiance and brahmanical splendor.
+
+<!-- P3502076 -->
+(Sha. Bra. 13-2-6-9)
+
+<!-- P3502077 -->
+तेजसा वा एष (*tejasā vā eṣa*) By radiance indeed he ब्रह्मवर्चसेनोवावरुंधे । (*brahmavarcasenovāvarundhe |*) wins also brahmanical splendor. (Tai. Bra. 3-9-5)
+
+<!-- P3502078 -->
+In sentences of this kind a discussion on principles takes place among the priests, and since it is a means of knowledge, the place where this horse sacrifice is performed is called vidatha; so Sayana explains. This subject will be set out in the conclusion of this hymn and of the next hymn, when the nature of the horse sacrifice is explained from the standpoint of both ritual and knowledge. But since the word vidatha is here explained as the sacrifice that is the means of knowledge, one can gain a subtle acquaintance with the discussion on that knowledge. The Brahmodya discussion that takes place between the hotri and the brahman is as follows.
+
+<!-- P3502079 -->
+कः स्विदेकाकी चरतीति। (*kaḥ svidekākī caratīti|*) Who moves alone? असौ वा आदित्य एकाकी चरत्येष ब्रह्मवर्चसं ब्रह्म-वर्चसमेवास्मिन्धत्तः। (*asau vā āditya ekākī caratyeṣa brahmavarcasaṃ brahma-varcasamevāsmindhattaḥ|*) The sun yonder moves alone; he is brahmanical splendor; they place brahmanical splendor in him.
+
+<!-- P3502080 -->
+(Sha. Bra. 13-2-6-10)
+
+<!-- P3502081 -->
+In answer to the question who is the one that moves alone, the distant sun is the one who moves alone. He is the brahmanical splendor.
+
+<!-- P3502082 -->
+किग्ंस्विदासीद्बृहद्वय इति। (*kigṃsvidāsīdbṛhadvaya iti|*) What was the great bird? अश्वो वै बृहद्वय आयुरेवावरुंधे। (*aśvo vai bṛhadvaya āyurevāvarundhe|*) The horse is the great bird; he wins long life.
+
+<!-- P3502083 -->
+(Sha. Bra. 13-2-6-15)
+
+<!-- P3502084 -->
+In answer to the question which is that great bird, the sacrificial horse is that great bird. It obtains the power of life. In this way the discussion on principles shows the nature of the Brahmodya. Because of such discussion the horse sacrifice is a means of knowledge, and so it has the name vidatha. The same matter is stated in the Brihadaranyaka: एष ह वा अश्वमेधो य एष तपति तस्य संवत्सर आत्मायमग्निरर्कस्तस्येमे- लोका आत्मानस्तावेतावर्काश्वमेधा॥ (*eṣa ha vā aśvamedho ya eṣa tapati tasya saṃvatsara ātmāyamagnirarkastasyeme- lokā ātmānastāvetāvarkāśvamedhā‖*) This one that gives heat is indeed the horse sacrifice; its body is the year, this fire is the arka, and these worlds are its bodies; these two are the arka and the horse sacrifice.
+
+<!-- P3502085 -->
+(Bri. U. 1-2-7)
+
+<!-- P3502086 -->
+Thus the universal-self nature of the horse sacrifice is told. In the Brahmodya there is a discussion that explains this nature of the universal self. Therefore the horse sacrifice, which has the Brahmodya discussion, is called vidatha, the means of knowledge.
+
+<!-- P3502087 -->
+Thus in the ninth chapter of the commentary on the Nirukta the third khanda is concluded here.
+
+<!-- P3502088 -->
+Now the fourth khanda
+
+<!-- P3502089 -->
+The fourth section follows.
+
+<!-- P3502090 -->
+कनिक्रदज्जनुषं प्रब्रुवाणा इयर्ति वाचमरितेव नावं । (*kanikradajjanuṣaṃ prabruvāṇā iyarti vācamariteva nāvaṃ |*) Crying out again and again, proclaiming its birth, it sends forth its voice like a rower his boat. सुमुंगलश्च शकुने भवासि मा त्वा काचिदभिभा विश्व्य विदत् । (*sumuṅgalaśca śakune bhavāsi mā tvā kācidabhibhā viśvya vidat |*) O bird, be very auspicious; let no harm from any side find you. (Rigveda Samhita 2-42-1) न्यक्रंदीज्जन्म प्रब्रुवाणो यथास्य शब्दस्तथा नामेरयति वाचमीरयितेव नावं (*nyakrandījjanma prabruvāṇo yathāsya śabdastathā nāmerayati vācamīrayiteva nāvaṃ*) It cried out, proclaiming its birth; as its sound is, so it sends forth speech like a rower his boat. सुमंगलश्च शकुने भव कल्याणमंगलो (*sumaṅgalaśca śakune bhava kalyāṇamaṅgalo*) O bird, be very auspicious, of auspicious fortune. मंगलं गिरतेर्गुणात्यर्थे गिरत्यनर्थानिति (*maṅgalaṃ giraterguṇātyarthe giratyanarthāniti*) Mangala is from the root gir in the sense of praising, or because it swallows evils; वाङ्मलमङ्गवन्मज्जयति पापकमिति नैरुक्ता (*vāṅmalamaṅgavanmajjayati pāpakamiti nairuktā*) or it is angala with an added letter, and it cleanses away sin, say the etymologists. मां गच्छत्विति वा (*māṃ gacchatviti vā*) Or, let it come to me. मा च त्वा काचिदभिभूतिः सर्वतो विदद्गृत्समदमर्थमभ्युत्थितं कपिंजलोऽभिवाशे तदभिवादिन्येषर्ग्भवति ॥ (*mā ca tvā kācidabhibhūtiḥ sarvato vidadgṛtsamadamarthamabhyutthitaṃ kapiñjalo 'bhivāśe tadabhivādinyeṣargbhavati ‖*) And let no calamity find you on any side. Gritsamada, seeing the occasion arisen, the kapinjala bird cries out; this verse tells of that. (4)
+
+<!-- P3502091 -->
+कनिक्रदज्जनुषं प्रब्रुवाण इयर्ति वाचमरितेव नावम् । (*kanikradajjanuṣaṃ prabruvāṇa iyarti vācamariteva nāvam |*) Crying out again and again, proclaiming its birth, it sends forth its voice like a rower his boat. सुमंगलश्च शकुने भवासि मा त्वा काचिदभिभा विश्व्य विदत् ॥ (*sumaṅgalaśca śakune bhavāsi mā tvā kācidabhibhā viśvya vidat ‖*) O bird, be very auspicious; let no harm from any side find you.
+
+<!-- P3502092 -->
+(Rigveda Samhita 2-4-11)
+
+<!-- P3502093 -->
+He cites the mantra that conveys the principal praise of the shakuni. The bird called kapinjala, crying out again and again, seems to declare its excellent birth, or seems to tell what is to come; it urges speech forward as a helmsman urges a boat. O kapinjala, be auspicious to us. We too wish you well. Let no harm come to me from any side.
+
+<!-- P3502094 -->
+न्यक्रंदीज्जन्म प्रब्रुवाणो यथास्य शब्दस्तथा नामेर- यति वाचमीरयतेव नावम् । (*nyakrandījjanma prabruvāṇo yathāsya śabdastathā nāmera- yati vācamīrayateva nāvam |*) It cried out, proclaiming its birth; as its sound is, so it sends forth speech like a rower his boat. सुमुंगलश्च शकुने भव कल्याणमंगलः ॥ (*sumuṅgalaśca śakune bhava kalyāṇamaṅgalaḥ ‖*) O bird, be very auspicious, of auspicious fortune.
+
+<!-- P3502095 -->
+He explains the meaning of the mantra. The syllable su conveys the meaning of auspiciousness. As the boatman urges the boat forward again and again to carry it to the shore, so the bird cries out again and again to make known what lies ahead.
+
+<!-- P3502096 -->
+मंगलं गिरतेर्गुणात्यर्थे (*maṅgalaṃ giraterguṇātyarthe*) Mangala is from the root gir in the sense of praising, गिरत्यनर्थानितिवा ॥ (*giratyanarthānitivā ‖*) or because it swallows evils.
+
+<!-- P3502097 -->
+He shows the derivation of the word mangala. The root is gri, in the sense of sound. Here sound should be taken to mean a sound of praise. The auspicious is praiseworthy. Or it is formed from the same root in the sense of swallowing, nigarana; at its very arising it swallows evils and the like. Since the root belongs to the pacha group, the suffix ach is added. The letter r of the root becomes l. The augment mut comes, and because it has the mark t it comes at the beginning. In the opinion of Shakatayana and Panini, the suffix alach is added to the root mag, in the sense of going. It makes happiness, mangayati sukham, hence mangala. That which brings happiness is mangala.
+
+<!-- P3502098 -->
+अंगलमंगवत् । (*aṅgalamaṅgavat |*) Angala is like a limb. मज्जयति पापकम् । (*majjayati pāpakam |*) It cleanses away sin. इति नैरुक्ताः ॥ (*iti nairuktāḥ ‖*) So say the etymologists.
+
+<!-- P3502099 -->
+Or the word angala becomes mangalam by the addition of the letter m. It is that which is like the limbs, curds, honey, unbroken rice grains and the like. By the sense of possession the letter r comes in, and by interchange it becomes l. Or it is formed from the root tumasjo, in the sense of purification. It cleanses away sin: at its very arising it destroys the sins and the like of whatever man it has taken refuge in. The suffix nich is added to the root masj, and on it the suffix galach. This is to be understood as the opinion of the authors of the Nirukta.
+
+<!-- P3502100 -->
+मां गच्छत्वितिवा ॥ (*māṃ gacchatvitivā ‖*) Or, let it come to me.
+
+<!-- P3502101 -->
+Everyone wishes, let this come to me. Then when the word mam is a prefixed word, the suffix dalach is added to the root gam. Because of the mark d, the letters am of gam are dropped. The word mam is shortened. It becomes mangalam.
+
+<!-- P3502102 -->
+मा च त्वा काचदभिभूतिः सर्वतो विदत् ॥ (*mā ca tvā kācadabhibhūtiḥ sarvato vidat ‖*) And let no calamity find you on any side.
+
+<!-- P3502103 -->
+He explains in the form of its meaning the remaining fourth quarter. The root vid should be taken here in the sense of obtaining. The meaning is: let no contempt of any kind come to you from any side.
+
+**Progress note:** Done through PDF page 294
