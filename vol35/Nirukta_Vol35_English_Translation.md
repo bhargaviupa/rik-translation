@@ -1134,4 +1134,131 @@ Concerning the sage named सप्तगु (*saptagu*) Saptagu, the seer of th
 <!-- P3500374 -->
 In former times there was an asura woman, a daughter of Prajapati. Her name was Vikuntha. Once she conceived the desire that a son equal to Indra in valour, prowess and the like should be born to her. Therefore she performed very severe austerity and obtained from Prajapati the boons she wanted. Indra, wishing to slay the Daityas and Danavas, was born as her son, in that woman Vikuntha.
 
-**Progress note:** Done through PDF page 57
+<!-- done W0013 (PDF pp. 57-62) -->
+<!-- P3500375 -->
+एकदा दानवैः सार्धं समरे समसज्यत (*ekadā dānavaiḥ sārdhaṃ samare samasajyata*) Once he joined battle with the Danavas. जघान तेषां नवतीर्नव सप्त च सप्तकान् (*jaghāna teṣāṃ navatīrnava sapta ca saptakān*) He slew of them nine nineties and seven sevens. भित्वा स्वबाहुवीर्येण हैमरौप्यायसीः पुरीः (*bhitvā svabāhuvīryeṇa haimaraupyāyasīḥ purīḥ*) By the strength of his own arms he broke their cities of gold, silver and iron. हत्वा सर्वान्यथास्थानं पृथिव्यादिव्यवस्थितान् (*hatvā sarvānyathāsthānaṃ pṛthivyādivyavasthitān*) He killed all of them, each in his place, those established on the earth and in the other worlds. पृथिव्यां कालकेयांश्च पौलोमांश्चैव धन्विनः (*pṛthivyāṃ kālakeyāṃśca paulomāṃścaiva dhanvinaḥ*) On the earth, the Kalakeyas and the Paulomas, who were archers; तांश्च व्युत्सादयामास प्रह्लादतनयान्दिवि (*tāṃśca vyutsādayāmāsa prahlādatanayāndivi*) and in heaven he uprooted those, the sons of Prahlada.
+
+<!-- P3500376 -->
+Once, while Indra was fighting with the Danavas, he killed 9 and 77 of their leaders. **NOTE** They lived in the earth, the atmosphere and heaven in strong fortresses built of gold, of silver and of iron. Indra, by his own strength alone, destroyed all of them, and destroyed the Kalakeyas who were on the earth, the people of the line of Puloman, the asuras of the family of Prahlada, and others.
+
+<!-- P3500377 -->
+राज्यं प्राप्य स दैत्येषु स्वेन वीर्येण दर्पितः (*rājyaṃ prāpya sa daityeṣu svena vīryeṇa darpitaḥ*) Having obtained kingship among the Daityas, he became proud of his own prowess. देवान्बाधितुमारेभे मोहितोऽसुरमायया (*devānbādhitumārebhe mohito 'suramāyayā*) Deluded by the magic of the asuras, he began to oppress the gods. बाध्यमानास्तु तेनापि असुरेणामितौजसा (*bādhyamānāstu tenāpi asureṇāmitaujasā*) Oppressed by him, the asura of boundless energy, उपाधावन्नृषिश्रेष्ठं तत्त्वबोधाय सप्तगुं (*upādhāvannṛṣiśreṣṭhaṃ tattvabodhāya saptaguṃ*) they ran to the best of sages, Saptagu, for the awakening of knowledge. ऋषिस्तु सप्तगुर्नाम तस्यासीत्सप्रियः सखा (*ṛṣistu saptagurnāma tasyāsītsapriyaḥ sakhā*) The sage named Saptagu was his dear friend. न चैनमभितुष्टाव जगृभ्मेति करे स्पृशन् (*na cainamabhituṣṭāva jagṛbhmeti kare spṛśan*) And he praised him, touching his hand, with the hymn beginning "I have grasped".
+
+<!-- P3500378 -->
+Indra, the son of Vikuntha, who had thus slain the Daityas, being born of an asura woman, became overcome by delusion; having gained a kingdom by his own strength and power, he became full of pride and began to oppress the gods. While Indra, of the nature of the Daityas, swelled with his boundless prowess and oppressed the gods, the gods, unable to bear his oppression, came to the sage named Saptagu and took refuge in him. That sage was Indra's dearest friend. Then the sage Saptagu took Indra's hand in his own hand and praised Indra with the hymn जगृभ्रा ते (*jagṛbhrā te*) (the 47th hymn).
+
+<!-- P3500379 -->
+ततः स बुध्वा चात्मानं सप्तगुस्तुतिहर्षितः (*tataḥ sa budhvā cātmānaṃ saptagustutiharṣitaḥ*) Then he, becoming aware of himself and delighted by the praise of Saptagu, आत्मानमेव तुष्टाव अहं भुवमिति त्रिभिः (*ātmānameva tuṣṭāva ahaṃ bhuvamiti tribhiḥ*) praised himself alone with three hymns beginning "I have become".
+
+<!-- P3500380 -->
+कीर्तयन् स्वानि कर्माणि यूनि स्म कृतवान्पुरा (*kīrtayan svāni karmāṇi yūni sma kṛtavānpurā*) Proclaiming his own deeds, such as he had done in former times, यथाकरोच्च वैदेहं व्यंसं सोमवतिं नृपं (*yathākarocca vaidehaṃ vyaṃsaṃ somavatiṃ nṛpaṃ*) and how he made Vyamsa, the king of Videha, a possessor of soma.
+
+<!-- P3500381 -->
+वसिष्ठ शापादभवद्वैदेहो नृपतिः पुरा (*vasiṣṭha śāpādabhavadvaideho nṛpatiḥ purā*) By the curse of Vasishtha the king of Videha had formerly become so; इंद्रप्रसादादेजे च सत्रैः सारस्वतादिभिः (*indraprasādādeje ca satraiḥ sārasvatādibhiḥ*) and by the grace of Indra he prospered with sacrificial sessions on the Sarasvati and elsewhere.
+
+<!-- P3500382 -->
+प्रभूतां शक्तिमत्तां च शत्रूणामुस्याक्रियां (*prabhūtāṃ śaktimattāṃ ca śatrūṇāmusyākriyāṃ*) His abundant power and the undoing of his enemies, नृषु सर्वेषु चैश्वर्यं प्रभुत्वं भुवनेषु च (*nṛṣu sarveṣu caiśvaryaṃ prabhutvaṃ bhuvaneṣu ca*) his lordship among all men and his sovereignty in the worlds.
+
+<!-- P3500383 -->
+Indra Vaikuntha, praised by the sage Saptagu, recalled his former existence and came to know who he was. After that, Indra Vaikuntha praised himself for the many daring deeds he had done in the past, in three hymns (48-50) beginning अहं भुवं (*ahaṃ bhuvaṃ*) "I have become". It is also told how the sages Vasishtha freed Vyamsena, the king of the Videha country, from a curse, and how that king, by Indra's favour, performed a sacrificial session on the bank of the river Sarasvati, conquered his enemies, and established universal sovereignty.
+
+<!-- P3500384 -->
+अहं रुद्रेभिर्वसुभिश्चराम्यहमादित्यैरुत विश्वदेवैः (*ahaṃ rudrebhirvasubhiścarāmyahamādityairuta viśvadevaiḥ*) I move with the Rudras and the Vasus, I with the Adityas and with the Vishvedevas; अहं मित्रावरुणोभाबिभर्म्यहमिंद्राग्नी अहमश्वि- नोभा (*ahaṃ mitrāvaruṇobhābibharmyahamindrāgnī ahamaśvi- nobhā*) I uphold both Mitra and Varuna, I Indra and Agni, I both the Ashvins. (1)
+
+<!-- P3500385 -->
+(Rigveda Samhita 10-125-1)
+
+<!-- P3500386 -->
+This is the third example. Its meaning is--
+
+<!-- P3500387 -->
+(I, the seer of this hymn, the daughter of the sage Ambhrina, who have attained identity with the Supreme Brahman, whose nature is being, consciousness and bliss,) move together with the form of the eleven Rudras, with the eight Vasus, with the form of the twelve Adityas, and with the form of all the other deities; that is, I myself, being in the form of these deities, carry out their appointed duties. Besides this, I myself uphold and nourish the two-by-two deities called Mitra and Varuna, Indra and Agni, and the two Ashvin deities. It is by my support that all these deities, depending on me alone, become able to perform their duties.
+
+<!-- P3500388 -->
+Thus ends the second section (khanda) in the seventh chapter (adhyaya)
+
+<!-- P3500389 -->
+Here the second section (khanda) in the seventh chapter is concluded.
+
+<!-- P3500390 -->
+Now the third section (khanda)
+
+<!-- P3500391 -->
+The third section.
+
+<!-- P3500392 -->
+परोक्षकृताः प्रत्यक्षकृताश्च मंत्रा भूयिष्ठा अल्पश आध्यात्मिका (*parokṣakṛtāḥ pratyakṣakṛtāśca mantrā bhūyiṣṭhā alpaśa ādhyātmikā*) Mantras addressed in the third person and mantras addressed in the second person are the most numerous; the mantras of the self are few. अथाप स्तुतिरेव भवति नाशीर्वाद इंद्रस्य नु वीर्याणि प्र वोच मिति यथैतस्मिन्सूक्तेऽथाप्याशीरेव न स्तुतिः सुचक्षा अहमक्षी- भ्यां भूयासं सुवर्चा मुखेन सुश्रुत्कर्णाभ्यां भूयासमित्यि (*athāpa stutireva bhavati nāśīrvāda indrasya nu vīryāṇi pra voca miti yathaitasminsūkte 'thāpyāśīreva na stutiḥ sucakṣā ahamakṣī- bhyāṃ bhūyāsaṃ suvarcā mukhena suśrutkarṇābhyāṃ bhūyāsamityi*) There is praise only and no blessing, as in this hymn: "Now I shall proclaim the heroic deeds of Indra." Again, there is blessing only and no praise: "May I be keen of sight with my eyes, bright of face with my mouth, quick of hearing with my ears." (Manava Grihya 1-9-25) तदेतद्बहुलमाध्वर्यवे याज्ञेषु च मंत्रेषु थापि शपथाभिशापौ (*tadetadbahulamādhvaryave yājñeṣu ca mantreṣu thāpi śapathābhiśāpau*) This is found mostly in the Adhvaryu (Yajurveda) and in sacrificial mantras. Again, an oath and a curse: अद्या मुरीय यदि यातुधानो अस्मि (*adyā murīya yadi yātudhāno asmi*) "May I die this very day if I am a sorcerer;" अथा स वीरैर्दशभिर्वियूया इत्यथापि कस्यचिद्भावस्याचि ख्यासा (*athā sa vīrairdaśabhirviyūyā ityathāpi kasyacidbhāvasyāci khyāsā*) "then may he be parted from ten sons, who has called me a sorcerer without cause". Again, the wish to describe some state of being: न मृत्युरासीदमृतं न तर्हि (*na mṛtyurāsīdamṛtaṃ na tarhi*) "There was neither death nor immortality then; तम आसीत्तमसा गूह्यमग्रे (*tama āsīttamasā gūhyamagre*) there was darkness, hidden by darkness, in the beginning." अथापि परिदेवना कस्माच्चैद्भावात् (*athāpi paridevanā kasmāccaidbhāvāt*) Again, a lament arising from some state of being: सु दे वो अद्य प्रपतेदनावृत् (*su de vo adya prapatedanāvṛt*) "Today may the god fall forth, unobstructed." न पिजानामि यदि वेदमस्मीत्यथापि निंदाप्रशंसे (*na pijānāmi yadi vedamasmītyathāpi nindāpraśaṃse*) "I do not know whether I am this or that." Again, blame and praise: केवलाघो भवति केवलादी (*kevalāgho bhavati kevalādī*) "He who eats alone is wholly sin"; भोजस्येदं पुष्करिणीव वेश्मेत्येवमक्षसूक्ते द्यूतनिंदा च कृषिप्रशंसा चैवमुच्चावचैरभिप्रायैर्ऋहीणां मंत्रदृष्टयो भवंति (*bhojasyedaṃ puṣkariṇīva veśmetyevamakṣasūkte dyūtanindā ca kṛṣipraśaṃsā caivamuccāvacairabhiprāyairṛhīṇāṃ mantradṛṣṭayo bhavanti*) "this house of the generous giver is like a lotus pond"; thus in the dice hymn there are blame of gambling and praise of farming; in this way the visions of the mantras of the seers arise from various and differing intentions. (2) **NOTE**
+
+<!-- P3500393 -->
+The two kinds of mantras called परोक्षकृताः (*parokṣakṛtāḥ*) and प्रत्यक्षकृताः (*pratyakṣakṛtāḥ*) are the most numerous in the Rigveda and in the other recensions (branches); the mantras called आध्यात्मिक (*ādhyātmika*) are very few. **NOTE**
+
+<!-- P3500394 -->
+अथापि स्तुतिरेव भवति नाशीर्वादः (*athāpi stutireva bhavati nāśīrvādaḥ*) Again, there is praise only and no blessing. इंद्रस्यनु वीर्याणि प्रवोचं इति यथैतस्मन्सूक्ते (*indrasyanu vīryāṇi pravocaṃ iti yathaitasmansūkte*) "I shall proclaim the heroic deeds of Indra", as in this hymn.
+
+<!-- P3500395 -->
+In some mantras there is only praise of the gods; there is no blessing. But praise is also used in the matter of blessing. In the hymn इंद्रस्य नु वीर्याणि प्र वोचं (*indrasya nu vīryāṇi pra vocaṃ*) "I shall proclaim the heroic deeds of Indra" (Rigveda Samhita 1-32-1) there is only praise. Even so, it is sometimes used also in a blessing.
+
+<!-- P3500396 -->
+अथाप्याशीरेव न स्तुतिः सुचक्षा अहमक्षीभ्यां सुवर्चा मुखेन सुश्रुत्कर्णाभ्यां भूयासमिति (*athāpyāśīreva na stutiḥ sucakṣā ahamakṣībhyāṃ suvarcā mukhena suśrutkarṇābhyāṃ bhūyāsamiti*) Again, there is blessing only and no praise: "May I be keen of sight with my eyes, bright of face with my mouth, quick of hearing with my ears." तदेतद्बहुलमाध्वर्यवे याज्ञेषु च मंत्रेषु (*tadetadbahulamādhvaryave yājñeṣu ca mantreṣu*) This is found mostly in the Adhvaryu texts and in sacrificial mantras.
+
+<!-- P3500397 -->
+In some mantras there is only blessing; there is no praise. Mantras of this kind are especially numerous among the Yajurveda mantras recited by the Adhvaryu priest. The example is--
+
+<!-- P3500398 -->
+सुचक्षा अहमक्षीभ्यां सुवर्चा मुखेन सुश्रुत्क- र्णाभ्यां भूयासमिति (*sucakṣā ahamakṣībhyāṃ suvarcā mukhena suśrutka- rṇābhyāṃ bhūyāsamiti*) May I be keen of sight with my eyes, bright of face with my mouth, quick of hearing with my ears.
+
+<!-- P3500399 -->
+This is generally used in mantras connected with sacrifice. Its meaning is: May I see well with my eyes, may my face be full of radiance, may I hear well with my ears.
+
+<!-- P3500400 -->
+अथापि शपशाभिशापौ (*athāpi śapaśābhiśāpau*) Again, an oath and a curse.
+
+<!-- P3500401 -->
+अथा मुरीय यदि यातुधानो अस्मि यदिवायु- स्ततपूरुषस्य (*athā murīya yadi yātudhāno asmi yadivāyu- statapūruṣasya*) May I die, if I am a sorcerer, or if I have harmed the life of another man.
+
+<!-- P3500402 -->
+अथा स वीरैर्दशभिर्वियूया यो मा मोघं यातुधानेत्याह (*athā sa vīrairdaśabhirviyūyā yo mā moghaṃ yātudhānetyāha*) May he be parted from ten sons, who has called me in vain a sorcerer.
+
+<!-- P3500403 -->
+Shapatha and abhishapa: a vow (promise), and giving a curse wishing evil to another. An example is the verse.
+
+<!-- P3500404 -->
+अद्या मुरीय यदि यातुधानो अस्मि यदि वायु- स्ततपूरुषस्य (*adyā murīya yadi yātudhāno asmi yadi vāyu- statapūruṣasya*) May I die this very day, if I am a sorcerer, or if I have harmed the life of another man.
+
+<!-- P3500405 -->
+अथा सवीरैर्दशभिर्वि यूया यो मा मोघं यातुधानेत्याह (*athā savīrairdaśabhirvi yūyā yo mā moghaṃ yātudhānetyāha*) Then may he be parted from ten sons, who has called me in vain a sorcerer.
+
+<!-- P3500406 -->
+(Rigveda Samhita 7-104-15)
+
+<!-- P3500407 -->
+4 Its meaning is: O demon, if I myself am a demon, may I meet death this very day; and further, even if I have harmed the life of another human being, may death come to me at once. And further, if in truth I am Vasishtha and you are the asura, then, for the deceit by which you addressed me and called me "O demon", lose your ten heroic sons. May they all die and may you suffer sorrow. **NOTE**
+
+<!-- P3500408 -->
+(These are the words that the sage Vasishtha spoke in anger and grief when the sons of Sudas killed his hundred sons.
+
+<!-- P3500409 -->
+अथापि कस्यचिद्भावस्याचिख्यासा (*athāpi kasyacidbhāvasyācikhyāsā*) Again, the wish to describe some state of being.
+
+<!-- P3500410 -->
+न मृत्युरासीदमृतं न तर्हि (*na mṛtyurāsīdamṛtaṃ na tarhi*) There was neither death nor immortality then; तम आसीत्तमसा गूळ्हमग्रे (*tama āsīttamasā gūḷhamagre*) there was darkness, hidden by darkness, in the beginning.
+
+<!-- P3500411 -->
+कस्यचिद्भाव (*kasyacidbhāva*) Some state of being: there is a description or mention of some matter. The example verse is--
+
+<!-- P3500412 -->
+न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः (*na mṛtyurāsīdamṛtaṃ na tarhi na rātryā ahna āsītpraketaḥ*) There was neither death nor immortality then, nor was there any sign of night or day; आनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किंचनासः (*ānīdavātaṃ svadhayā tadekaṃ tasmāddhānyanna paraḥ kiñcanāsaḥ*) that One breathed without wind by its own power; other than that there was nothing whatever.
+
+<!-- P3500413 -->
+(Rigveda Samhita 10-129-2)
+
+<!-- P3500414 -->
+Its meaning is: In this verse and in the next, the state of the universe that existed before the creation of the world is described.
+
+<!-- P3500415 -->
+In the state of dissolution before creation there was neither death nor freedom from death; nothing at all. There was no knowledge of what was night and what was day. The one Brahman principle, famed in the whole Vedanta and without a second, alone existed, and by its own power called maya it made the inert thing, lifeless and without breath, into a thing with consciousness. Other than that Brahman, possessing that power, there was no other thing at all. After that, this manifest world did not then exist.
+
+<!-- P3500416 -->
+न मृत्युः आसीत् अमृतं न तर्हि (*na mṛtyuḥ āsīt amṛtaṃ na tarhi*) There was neither death nor immortality then: at that time there was neither death nor freedom from death; this is what is said here. Death means the separation of the body, which may happen after some time to the bodies of living beings; the loss of the connection between the body and the life breath; or here death may be understood as destruction, meaning the destruction of the world and the like. सर्वेषां प्राणिनां परिपक्वं भोग हेतुभूतं सर्वं कर्म यदोपभुक्तमासीत्तदा भोगभावान्निष्प्रयोजनमिदं जगदिति परमेश्वरस्य मनसि सर्जिहीर्षा जायते (*sarveṣāṃ prāṇināṃ paripakvaṃ bhoga hetubhūtaṃ sarvaṃ karma yadopabhuktamāsīttadā bhogabhāvānniṣprayojanamidaṃ jagaditi parameśvarasya manasi sarjihīrṣā jāyate*) When all the ripened action of all living beings, which is the cause of enjoyment, has been enjoyed, then, because there is no more enjoyment, this world is without purpose, and in the mind of the Supreme Lord the desire to withdraw it arises. तस्यैव स मृत्युः सर्वे जगत् संहरत इति किमनेन मृत्युना संहर्त्रा तदभावकृतं वा कथममरणं स्यादिति (*tasyaiva sa mṛtyuḥ sarve jagat saṃharata iti kimanena mṛtyunā saṃhartrā tadabhāvakṛtaṃ vā kathamamaraṇaṃ syāditi*) He himself is that death, who withdraws the whole world; so what is the use of this death as a withdrawer, or how could there be deathlessness brought about by its absence? The Supreme Lord has created the world, created in it many kinds of beings, and made them experience their pleasures and pains. After those beings have fully experienced their pleasures, pains and the like, disgust arises in the mind that this world is purposeless. Then the Supreme Lord himself destroys it in the form of death (the destroyer). Such destruction may be called death. If it is said that such death did not exist then, it means: after the destruction, does this world remain immortal, that is, without destruction and permanent for ever? It is not possible for it to be so either. When there is neither the world nor the beings in it, the question of a death that might befall it does not arise. In the same way there is also no immortality or freedom from death (destruction). Only if there were some thing could it be destroyed. When there is no thing at all, what is there to destroy? Nothing. Therefore at that time there was no work for death or for deathlessness to do; that is, there was no need for them at all. Therefore the meaning is that they did not exist.
+
+**Progress note:** Done through PDF page 62
