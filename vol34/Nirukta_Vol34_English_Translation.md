@@ -2714,4 +2714,113 @@ To the root bhas, meaning to shine, when the word go stands as the prior member,
 <!-- P3400852 -->
 Or the meaning "eating" must be given to the root bhas (Nirukta 2-80). The meaning is that it eats up (draws up) the water in the form of the earth's juice.
 
-**Progress note:** Done through PDF page 194
+<!-- done W0042 (PDF pp. 194-199) -->
+<!-- P3400853 -->
+By the Bhoja sutra भसेर्गट् च (*bhasergaṭ ca*) "and gat for bhas", the suffix ti is added to the root bhas, and the root takes the augment gat. Because it has the it-letter t, when it comes as the first part, it becomes gabhasti. The shining ones are the rays. Madhava says that the word gabhasti comes from the root grah. By the very sutra stated before, the suffix kti. The root takes the augment as. Because it has the it-letter k, it comes as the final part. By हृग्रहोर्भश्छंदसि (*hṛgrahorbhaśchandasi*) "bha for ha of hri and grah in the Veda" the h of the root is replaced by bh. Gah + as + ti. The form is as before. The meaning is that it takes up the juice of the earth. Example:
+
+<!-- P3400854 -->
+गभस्तिपूतो नृभिरद्रिभिः सुतः (*gabhastipūto nṛbhiradribhiḥ sutaḥ*) "gabhastipuuto nribhiradribhih sutah" (Rigveda Samhita 7-3-18-4); वृष्णो अंशुभ्यां गभस्तिपूतः (*vṛṣṇo aṃśubhyāṃ gabhastipūtaḥ*) "vrishno amshubhyam gabhastipuutah" (Yajurveda Vajasaneyi Samhita 7-1).
+
+<!-- P3400855 -->
+(8) वनम् ॥ (*vanam ‖*) Vanam: वन, षण-संभक्तौ (*vana, ṣaṇa-sambhaktau*) the root vana (or shana) in the sense of serving, of the bhuvadi class, parasmaipada. पुंसि संज्ञायां घः (*puṃsi sañjñāyāṃ ghaḥ*) "in the masculine, in a name, gha" (Panini sutra 3-3-118). वनते सेव्यते शीतादिनिवारणाय ॥ (*vanate sevyate śītādinivāraṇāya ‖*) It is served for warding off cold and the like. अथवा वनतिर्हिंसार्थः (*athavā vanatirhiṃsārthaḥ*) Or the root vanati has the sense of injuring (bhuvadi, parasmaipada).
+
+<!-- P3400856 -->
+To the root vana, meaning to serve, when a name appears, the suffix gha is added. The a remains. Vanam. It is served by people for the removal of cold. If the sense of injuring is stated, the meaning is that darkness is injured (destroyed) by it. The root vana in the sense of asking is stated in the tanadi class as atmanepadi. To it the suffix gha in the passive sense. The meaning is that it is prayed to for sending rain. Or the root vana in the sense of sound is stated in the bhvadi class. If the suffix comes to it as before, the meaning is that it is praised by devotees. Example:
+
+<!-- P3400857 -->
+अबुध्ने राजा वरुणो वनस्य (*abudhne rājā varuṇo vanasya*) "abudhne raja varuno vanasya" (Rigveda Samhita 1-2-14-2). Madhava has explained it as "a ray that is prayed to".
+
+<!-- P3400858 -->
+(9) उस्राः ॥ (*usrāḥ ‖*) Usrah: वस-निवासे (*vasa-nivāse*) the root vas in the sense of dwelling (bhvadi, parasmaipada); इत्यादिना रक् यजादित्वात् संप्रसारणं बाहुलकात् (*ityādinā rak yajāditvāt samprasāraṇaṃ bāhulakāt*) by this and so on, the suffix rak; because vas is of the yaj and similar group, samprasarana; by the rule of variety; शासिवसिघसीनां च (*śāsivasighasīnāṃ ca*) "and of shas, vas, ghas" (Panini sutra 8-3-60), इति षत्वाभावः ॥ (*iti ṣatvābhāvaḥ ‖*) so there is no change to sh.
+
+<!-- P3400859 -->
+To the root vas, meaning to dwell, the Unadi suffix rak. Because it has the it-letter k, by the sutra "vachisvapiyajadinam kiti" the va of the root undergoes samprasarana (becomes u), and the earlier form follows samprasarana. Us + ra. In the plural it becomes usrah. Although by the sutra "shasivasi" the s after u would become sh, by the rule of variety it does not here. The meaning is that the other lights dwell in it (all lights are contained in it); or that juices and the like dwell in it.
+
+<!-- P3400860 -->
+Or the root sru, meaning to go, preceded by the prefix ut: the suffix da, which by the sutra उपसर्गे च संज्ञायां (*upasarge ca sañjñāyāṃ*) "and with a prefix, in a name" (Panini sutra 3-2-99) is stated for the root jan, comes by the rule of variety. Ut + sru + a. The final t of the prefix ut is elided. Because the suffix has the it-letter d, the ti part of the root (the u) is elided. It becomes usra. The meaning is that juices and the like pour down from them. Example: उस्रा इव स्वसराणि (*usrā iva svasarāṇi*) "usra iva svasarani" (Rigveda Samhita 1-1-6-2). (10) वसवः ॥ (*vasavaḥ ‖*) Vasavah: वस-निवासे (*vasa-nivāse*) the root vas in the sense of dwelling (bhvadi, parasmaipada), वस आच्छादने (*vasa ācchādane*) the root vas in the sense of covering (adadi, atmanepada), शृस्वृस्निहित्रपैसिवसि हनिक्ष्वादिबंधिमनिभ्यश्च (*śṛsvṛsnihitrapaisivasi hanikṣvādibandhimanibhyaśca*) the sutra of Unadi 1-10, इति उ प्रत्ययः । वसंति लोकेषु, वसंत्यत्र रसाः इत्यादि ॥ (*iti u pratyayaḥ | vasanti lokeṣu, vasantyatra rasāḥ ityādi ‖*) thus the suffix u. They dwell in the worlds; the juices dwell in it, and so on.
+
+<!-- P3400861 -->
+To the root vas, meaning to dwell, or meaning to cover (to close), the Unadi suffix u. Vas + u. Vasu is a word ending in u. In the jas case, guna and the substitution av. They dwell in the world; juice resides in it; other lights are contained in it; it covers the world with rain. Or the meaning is that it removes darkness. Then the suffix nich is added, and it should be understood that it is elided by the varttika बहुलमन्यत्रापि संज्ञाछंदसोः (*bahulamanyatrāpi sañjñāchandasoḥ*) "variously elsewhere also in names and in the Veda" (Panini sutra 6-4-93, varttika). In the causative sense the meaning is that, because it gives rain and the like, it makes the world dwell (it is the support of living beings). Example:
+
+<!-- P3400862 -->
+ज्मया अत्र वसवो रंत देवाः (*jmayā atra vasavo ranta devāḥ*) "jmaya atra vasavo ranta devah" (Rigveda Samhita 5-4-6-3); सुगावो देवाः सदना अकर्मय आ जग्मुः सवनमिदं जुषाणाः । (*sugāvo devāḥ sadanā akarmaya ā jagmuḥ savanamidaṃ juṣāṇāḥ |*) "The gods, with good cattle, came to their seats, to this pressing, enjoying it"; जक्षिवांसः पपिवांसश्च विश्वस्मैधत्त वसवो वसूनि (*jakṣivāṃsaḥ papivāṃsaśca viśvasmaidhatta vasavo vasūni*) "Having eaten and drunk, O Vasus, bestow wealth on all" (Yajurveda Vajasaneyi Samhita 8-18); हिंकृण्वती वस्तुपत्नी वसूनाम् (*hiṅkṛṇvatī vastupatnī vasūnām*) "making the sound him, the wife of the Vasus" (Rigveda Samhita 2-3-192). (11) मरीचयः ॥ (*marīcayaḥ ‖*) Marichayah: मृज्-प्राणत्यागे (*mṛj-prāṇatyāge*) the root mrij in the sense of giving up life (tudadi, atmanepada), मृकणिभ्यामीचिः (*mṛkaṇibhyāmīciḥ*) "ichi after mri and kan" (Unadi 4-20), इति ईचिः प्रत्ययः । (*iti īciḥ pratyayaḥ |*) thus the suffix ichi. म्रियते तमोऽस्मिन्निति मरीचिः रश्मिः ॥ (*mriyate tamo 'sminniti marīciḥ raśmiḥ ‖*) Darkness dies in it, therefore marichi, a ray.
+
+<!-- P3400863 -->
+To the root mri, meaning to perish, by the Unadi sutra the suffix ichi. When it is mri + ichi, guna by the sutra "sarvadhatuka" (ar). Marichih. Because darkness perishes in them,
+
+<!-- P3400864 -->
+देवेभ्यस्त्वा मरीचिपेभ्य (*devebhyastvā marīcipebhya*) "To the gods, you, to the marichipas" [Yajurveda Vajasaneyi Samhita 7-3]
+
+<!-- P3400865 -->
+(12) मयूखाः ॥ (*mayūkhāḥ ‖*) Mayukhah: डुमिञ् (*ḍumiñ*) the root dumi, प्रक्षेपणे॥ (*prakṣepaṇe‖*) in the sense of throwing (svadi, ubhayapadi); from this, मुहे खो डयूट् (*muhe kho ḍayūṭ*) "kha for muh, with the augment dayut" (Unadi 4-22), इति विधीयमानः ख प्रत्ययो बाहुलकाद् भवति, डयूडागमश्च प्रत्ययस्य बाहुलकादेव (*iti vidhīyamānaḥ kha pratyayo bāhulakād bhavati, ḍayūḍāgamaśca pratyayasya bāhulakādeva*) the suffix kha, thus enjoined, comes by the rule of variety, and the augment dayud for the suffix, by the rule of variety itself. मिन्वंति तमः मयूखाः ॥ (*minvanti tamaḥ mayūkhāḥ ‖*) They throw down darkness: mayukhah.
+
+<!-- P3400866 -->
+The root dumi means throwing. By the sutra आदिर्ञिटुडवः (*ādirñiṭuḍavaḥ*) "the initial ni, ti, du" the initial du becomes an it-letter. To it, by the rule of variety, the suffix kha prescribed for the root muh comes. The suffix takes the augment dayut. In this ayu remains. Because it has the it-letter t, when it comes as the first part, it becomes ayukha. When this follows, guna of the i of the root, and the substitution ay. In the plural it becomes mayukhah. The meaning is that they drive away darkness. The Bhoja sutra says मयेरूट् च (*mayerūṭ ca*) "and ut for may". To the root may, meaning to go, the suffix kha. It takes the augment ut. May + ukha. The meaning is that they go in all the worlds. Example:
+
+<!-- P3400867 -->
+दादर्थ पृथिवीमभितो मयूखैः (*dādartha pṛthivīmabhito mayūkhaiḥ*) "dadartha prithivim abhito mayukhaih" (Rigveda Samhita 5-6-24-3); इमे मयूखा उप सेदुरुसदः (*ime mayūkhā upa sedurusadaḥ*) "ime mayukha upa sedurusadah" (Rigveda Samhita 8-7-18-2).
+
+<!-- P3400868 -->
+सप्तर्षयः ॥ (*saptarṣayaḥ ‖*) Saptarshayah: सृप्तासंख्या (*sṛptāsaṅkhyā*) "sapta is a number that has moved on" (Nirukta 4-26); इत्युक्तेः सृपेर्गत्यर्थात् (*ityukteḥ sṛpergatyarthāt*) because of this statement, from the root srip in the sense of going; सष्यकूभ्यां तुट् च (*saṣyakūbhyāṃ tuṭ ca*) "and tut after sap and ..." (Unadi 1-155), इति सपेर्विधीयमानः कनिन्‌प्रत्ययस्तुडागमश्च बाहुलकाद् भवति। (*iti sapervidhīyamānaḥ kaninpratyayastuḍāgamaśca bāhulakād bhavati|*) the suffix kanin and the augment tut, thus enjoined for the root sap, come by the rule of variety. ऋकारस्याकारश्च। (*ṛkārasyākāraśca|*) And the vowel ri becomes a. षड्भ्यः सकाशात् सृप्ता संख्या सप्त॥ (*ṣaḍbhyaḥ sakāśāt sṛptā saṅkhyā sapta‖*) The number that has moved on from six is sapta. ऋष-गतौ (*ṛṣa-gatau*) The root rish in the sense of going (tudadi, parasmaipada); अनेकार्थत्वाद्धातूनां दर्शनार्थः। (*anekārthatvāddhātūnāṃ darśanārthaḥ|*) because roots have many meanings, it has the sense of seeing. इगुपधात् (*igupadhāt*) "after a root with a short vowel i, u, ri as penultimate" (Unadi 4-116), इति इन्‌प्रत्ययः। (*iti inpratyayaḥ|*) thus the suffix in. ऋषयः द्रष्टारः ॥ (*ṛṣayaḥ draṣṭāraḥ ‖*) Rishis are seers. सप्तसंख्याकाश्च ते ऋषयो द्रष्टारश्च त्रैलोक्यस्येति सप्तऋषयः॥ (*saptasaṅkhyākāśca te ṛṣayo draṣṭāraśca trailokyasyeti saptaṛṣayaḥ‖*) They are seven in number, and they are seers of the three worlds: thus saptarishayah.
+
+<!-- P3400869 -->
+Here a compound is made of two words. According to the Nirukta, sapta arises from the root srip, meaning to go. By the rule of variety, the suffix kanin and the augment tut stated for the root sap come to it also; the ri of the root takes the substitution a. Because tut has the it-letter t, when it comes at the beginning of kanin, it becomes t + an = tan. Sap + tan. It becomes a word ending in n. The number that goes on from six is sapta = seven. Because roots have many meanings, to the root rish, meaning to go, here in the sense of seeing the suffix in by the Unadi sutra "igupadhat". Rish + i. Because the extension of the it-letter k applies, guna of the short penultimate does not occur. The meaning is "seers". सप्त च ते ऋषयश्च. (*sapta ca te ṛṣayaśca.*) They are seven and they are rishis. A dvigu compound. When it is sapta + rishi, by the sutra ऋत्यकः (*ṛtyakaḥ*) "ak before ri" (Panini sutra 6-1-128) the natural form occurs, so guna does not come. In the plural the form saptarishayah. They are the seven rays that see the three worlds. The authors of the Nirukta say that the sun's rays are seven. [4-26]
+
+<!-- P3400870 -->
+Or the root sap in the sense of coming together. धात्वादेः षः सः (*dhātvādeḥ ṣaḥ saḥ*) "s for sh at the beginning of a root": s at the beginning. To it, by the Unadi sutra सप्यशूभ्यां तुट् च (*sapyaśūbhyāṃ tuṭ ca*) "and tut after sap and ash", the suffix kanin and the augment tut. The process is as before. Sapta means those that are united, those that are joined together. To the root rish, in the sense of going itself, the suffix in. Then the word saptarishi means those that always go together to various directions. Example:
+
+<!-- P3400871 -->
+यत्रा सप्तऋषीन् पर एकमाहुः (*yatrā saptaṛṣīn para ekamāhuḥ*) "yatra saptarishin para ekamahuh" [Rigveda Samhita 8-3 17-2]; सप्त ऋषयः प्रतिहिता शरीरे (*sapta ṛṣayaḥ pratihitā śarīre*) "sapta rishayah pratihita sharire" [Yajurveda Vajasaneyi Samhita 34-55]; अत्रासतॆ ऋषयः सप्त साकम् (*atrāsatè ṛṣayaḥ sapta sākam*) "atrasate rishayah sapta sakam" [Atharvaveda Samhita 10-26-9].
+
+<!-- P3400872 -->
+[14] साध्याः॥ (*sādhyāḥ‖*) Sadhyah: राधा साधा संसिद्धौ (*rādhā sādhā saṃsiddhau*) the roots radha and sadha in the sense of accomplishing (svadi, parasmaipada); ऋहलोर्ण्यत् (*ṛhalorṇyat*) "nyat after a root ending in ri or in a consonant" (Panini sutra 3-1-124), इति ण्यत् प्रत्ययः । (*iti ṇyat pratyayaḥ |*) thus the suffix nyat. कृत्यल्युटो बहुलम् (*kṛtyalyuṭo bahulam*) "krit-suffixes of the kind ya and lyut variously" (Panini sutra 3-4-113), इति कर्तरि भवति ॥ (*iti kartari bhavati ‖*) thus it occurs in the agent sense.
+
+<!-- P3400873 -->
+The root sadh, meaning to accomplish, ends in a consonant, so the suffix nyat remains. By the rule of variety it should be understood that this suffix comes here in the agent sense. Sadh + ya: sadhyah. The word is in the plural. The meaning of Skandasvamin is that they accomplish their work, such as taking up juices, and attain success. The view of Kshirasvamin is that they are worshipped by devotees. Both meanings suit the ray. Example:
+
+<!-- P3400874 -->
+यत्र पूर्वे साध्याः संति देवाः (*yatra pūrve sādhyāḥ santi devāḥ*) "yatra purve sadhyah santi devah" (Rigveda Samhita 2-3-23-4)
+
+<!-- P3400875 -->
+(15) सुपर्णाः ॥ (*suparṇāḥ ‖*) Suparnah: सूपसृष्टात् प्या-पालनपूरणयोः (*sūpasṛṣṭāt pyā-pālanapūraṇayoḥ*) from the root pya, in the senses of protecting and filling, preceded by su, धाप्यावस्यस्यज्यतिभ्यो नः (*dhāpyāvasyasyajyatibhyo naḥ*) "na after dha, pya, vas, saj, ji and ti" (Unadi 3-6), इति न प्रत्ययः । (*iti na pratyayaḥ |*) thus the suffix na. पर्णं पततेः प्रीणातेः वा (*parṇaṃ patateḥ prīṇāteḥ vā*) "parna is from the root pat, or from pri" (Nirukta, eighteenth chapter) इत्यष्टादशाध्यायानुवृत्तत्वात् पत्-धातोः बाहुलकाद् न प्रत्ययः तकारश्च रेफादेशश्च । (*ityaṣṭādaśādhyāyānuvṛttatvāt pat-dhātoḥ bāhulakād na pratyayaḥ takāraśca rephādeśaśca |*) because this carries over from the eighteenth chapter, for the root pat the suffix na by the rule of variety, and the letter t takes the substitution r. प्रीणातेरिकारस्य अकारादेशः स च पकारात् परः ॥ (*prīṇāterikārasya akārādeśaḥ sa ca pakārāt paraḥ ‖*) For pri the vowel i takes the substitution a, and it follows the p.
+
+<!-- P3400876 -->
+To the root pya preceded by the prefix su, the Unadi suffix na. When it is su + pya + na, because of the suffix, guna of the ri of the root. Because n comes after r, n becomes retroflex. Since it is said in the eighteenth chapter that parna comes from the roots pat, pya, pri, if the suffix na comes to the root pat by the rule of variety, then the t of the root should be said to take the substitution r. If it is the form of the root pri, then it should be understood that the augment a has come between p and r. Because it is a substitute for i, it becomes parna. The meaning is: because it removes cold and the like, it protects the world well; it fills the world with rain; it has a beautiful going; by giving rain it satisfies the world.
+
+<!-- P3400877 -->
+In mantras such as बृहस्वदेम विदथे सुवीराः (*bṛhasvadema vidathe suvīrāḥ*) "brihat vadema vidathe suviraah", since the Nirukta explains the word suvira as "those who have heroes", su expresses the sense of possession. To the root pat the suffix na in the abstract sense. As before, r for t. Parna means falling. The meaning is: that which has a beautiful fall. In mantras such as सुपर्णं विस्राः (*suparṇaṃ visrāḥ*) "suparnam visrah", suparna is said to be that which has wings (parna). Example:
+
+<!-- P3400878 -->
+यत्रा सुपर्णा अमृतस्य भागम् (*yatrā suparṇā amṛtasya bhāgam*) "yatra suparna amritasya bhagam" [Rigveda Samhita 2-3-141]; वयः सुपर्णा उपसेदुरिंद्रम् (*vayaḥ suparṇā upasedurindram*) "vayah suparna upasedurindram" [Rigveda Samhita 3-3-4-6].
+
+<!-- P3400879 -->
+Because all the words denoting rays are found only in the plural, they are stated in the plural. In the same way the names of the directions that follow should be understood. The fifteen names of the rays are finished.
+
+<!-- P3400880 -->
+Now the names of rays.
+
+<!-- P3400881 -->
+Of the fifteen names of rays beginning with khedayah, five names are common to the rays of the sun and the reins of a horse, because they also give the names of the sun's horses.
+
+<!-- P3400882 -->
+रश्मि नामान्युत्तराणि पंचदश । (*raśmi nāmānyuttarāṇi pañcadaśa |*) The following are fifteen names of rays. रश्मिर्यमनात् ॥ (*raśmiryamanāt ‖*) A ray (rashmi) is so called from restraining. तेषामादितः साधारणानि पंचाश्वरश्मि भिः ॥ (*teṣāmāditaḥ sādhāraṇāni pañcāśvaraśmi bhiḥ ‖*) Of these the first five are common with the reins of a horse.
+
+<!-- P3400883 -->
+By these three sentences the names of three things are made clear: the sun's rays, waters, and the sun's horses. Kirana means scattering. They are spread everywhere in the atmosphere. Because the sense of the verb is present in these three things, the names are common to these three words.
+
+<!-- P3400884 -->
+When the word Aditya has the meaning "deity", then it is a ray or beam; when the meaning "cloud" is stated, the word rashmi means water; when the meaning "one who always moves about seated in a chariot" is stated, it means horse. Thus three kinds of meaning, adhidevata, adhibhuta and adhiyajna, are indicated here.
+
+<!-- P3400885 -->
+Now the names of directions.
+
+<!-- P3400886 -->
+आताः (*ātāḥ*) (1) atah आशाः (*āśāḥ*) (2) ashah उपराः (*uparāḥ*) (3) uparah आष्ठाः (*āṣṭhāḥ*) (4) ashthah काष्ठाः (*kāṣṭhāḥ*) (5) kashthah व्योम (*vyoma*) (6) vyoma ककुभः (*kakubhaḥ*) (7) kakubhah हरितः (*haritaḥ*) (8) haritah. इत्यष्टौ दिज्नामानि ॥ (*ityaṣṭau dijnāmāni ‖*) Thus these are eight names of directions.
+
+<!-- P3400887 -->
+Thus these are the eight names of the directions.
+
+<!-- P3400888 -->
+[1] आताः (*ātāḥ*) Atah: आज्पूर्वादततेर्गतिकर्मणः (*ājpūrvādatatergatikarmaṇaḥ*) from the root atat in the sense of going, preceded by a (bhvadi, parasmaipada), अकर्तरि च कारके (*akartari ca kārake*) "and in a non-agent relation" [Panini sutra 3-3-18], इति घञ् । (*iti ghañ |*) thus the suffix ghan. आभिमुख्येन गम्यंते पाणिभिस्तं तं कार्यं प्रति॥ (*ābhimukhyena gamyante pāṇibhistaṃ taṃ kāryaṃ prati‖*) They are approached, face to face, with the hands, each for its own task.
+
+**Progress note:** Done through PDF page 199
