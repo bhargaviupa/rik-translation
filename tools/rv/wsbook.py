@@ -341,6 +341,9 @@ def cmd_gists_pdf(vol, pdf=None):
             if PDF_STOP.match(t) or t.startswith('Gist of the Bh'): break
             if not PDF_FURN.match(t): body.append(t)
         st = next((x for x, t in enumerate(body) if PDF_START.match(t) and not re.search(r'[\u0900-\u097F]', t)), None)
+        if st is None:   # Vols 22+: the English follows the heading directly, without a label
+            st = next((x for x, tt in enumerate(body) if tt.strip()), None)
+            if st is not None and re.search(r'[\u0900-\u097F]', body[st]) and not re.search(r'[A-Za-z]{4}', body[st]): st = None
         if st is None or key is None: skipped += 1; continue
         k2 = key if (cur is None or cur == key[:2]) else (cur[0], cur[1], 0)   # the sūkta's introduction precedes its first Ṛk heading
         txt = ''
@@ -473,6 +476,7 @@ def main(a):
     if not a: sys.exit(__doc__)
     if a[0] == 'queue': return cmd_queue(*(int(x) for x in a[1:3]))
     if len(a) < 2: sys.exit(__doc__)
+    if a[0] == 'gists-pdf': return cmd_gists_pdf(int(a[1]), a[2] if len(a) > 2 else None)
     if a[0] == 'gists': return cmd_gists(int(a[1])) if int(a[1]) >= 11 else cmd_gists_pdf(int(a[1]), a[2] if len(a) > 2 else None)
     if a[0] == 'build':
         opt = {'english': True, 'gist': True, 'out': None}
