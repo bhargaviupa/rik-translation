@@ -6179,4 +6179,104 @@ The reading अथर्यवः (*atharyavaḥ*) is also seen in some places. 
 <!-- P3401995 -->
 (10) कक्ष्याः (*kakṣyāḥ*) In the mantra दशावनिभ्यः (*daśāvanibhyaḥ*) the Nirukta says कक्ष्याः प्रकाशयंति कर्माणि (*kakṣyāḥ prakāśayanti karmāṇi*) (Nirukta 3-9): the kakshyas illuminate actions. The meaning is that by the fruit in the form of performance, by giving fruit, they make actions bright. Skandasvamin's commentary says that the word kakshya comes from the root ख्या (*khyā*) in the sense of प्रकथने (*prakathane*) (declaring). When the suffix ksa comes to the root khya, since it is read in the group beginning with prsodara, the desired form results. The word prakathana means light. Or the underside of the arm is called kakshya. Since the fingers are always hidden there, the meaning is that they are made to appear by men at the time of work. Fire is born in the aranis and makes the aranis shine; there is also the usage that fire is born from the arani. In the same way, since it is made to appear by the kakshya, it may also be said to be born from it. Then, by the sutra तत्र भवः (*tatra bhavaḥ*) the suffix yat after the word kakshya, and it becomes kakshyah. Example: परिष्वजध्वं दश कक्ष्यभिः (*pariṣvajadhvaṃ daśa kakṣyabhiḥ*) (Rigveda Samhita 8-5-19-4) दशावनिभ्यो दश कक्ष्येभ्यः (*daśāvanibhyo daśa kakṣyebhyaḥ*) (Rigveda Samhita 8-4-30-2)
 
-**Progress note:** Done through PDF page 355
+<!-- done W0076 (PDF pp. 355-360) -->
+<!-- P3401996 -->
+(11) अवनयः (*avanayaḥ*) This is explained among the names of earth (1-1). It protects actions; they are those that are protected. Example: सनात् सनीला अवनीरवाताः (*sanāt sanīlā avanīravātāḥ*) (Rigveda Samhita 1-5-2(5) दशावनिभ्यः (*daśāvanibhyaḥ*) (Rigveda Samhita 8-4-30-2)
+
+<!-- P3401997 -->
+(12) हरितः (*haritaḥ*) This is explained among the names of rivers (1-13-12). With these people carry things away. In carrying off things the fingers are the means. Example: एतं त्वं हरितो दश (*etaṃ tvaṃ harito daśa*) (Rigveda Samhita 6-8-28-3)
+
+<!-- P3401998 -->
+(13) स्वसारः (*svasāraḥ*) When the word sva is the upapada, to the root असु (*asu*) in the sense of क्षेपणे (*kṣepaṇe*) (throwing), by the sutra सावसे ऋन् (*sāvase ṛn*) (Unadi 2-9) the suffix rn. The latter form remains. The word svasr. By these things are thrown; they are those that are employed in work. Or, when the word sva is the upapada, to the root sad (with the mark l), which gives the sense of going and the like, the suffix rn by the rule of "variously". The t of the root (ad) is dropped. In the plural, by the sutra अप्तृन् (*aptṛn*) lengthening. The meaning is: they attain their own function, they pervade, or they are hidden each in its own hand. Or they appear to one another like elder and younger sisters. Since they are born in one hand and are like sisters, the fingers are denoted by the word svasr. Though it ends in r, the prohibition of jip comes by the sutra नषट् स्वस्रादिभ्यः (*naṣaṭ svasrādibhyaḥ*). Example: द्रवस्यंति स्वसारो अर्हयोणवम् (*dravasyanti svasāro arhayoṇavam*) (Rigveda Samhita 1-5-2-5)
+
+<!-- P3401999 -->
+(14) जामयः (*jāmayaḥ*) To the root jam, stated in the Nighantu in the sense of going, the suffix in prescribed by the sutra जनिघसिभ्यामिन् (*janighasibhyāmin*) comes by the rule of "variously". Since the suffix has the mark n, by the sutra अत उपधायाः (*ata upadhāyāḥ*) vrddhi of the penultimate. Shri Bhojadeva has himself stated the suffix in by the sutra अलिशलिपलि (*aliśalipali*). They go towards action; the meaning is that with these people eat food and the like. The root is जनी (*janī*) in the sense of प्रादुर्भावे (*prādurbhāve*) (coming into being). By the rule of "variously" the substitute m for n. Those that are born from their own cause. Example: त्वं सानावधि जामयः (*tvaṃ sānāvadhi jāmayaḥ*) (Rigveda Samhita 6-8-16-5)
+
+<!-- P3402000 -->
+(15) सनाभयः (*sanābhayaḥ*) The root is णह (*ṇaha*) in the sense of बंधने (*bandhane*) (binding). The initial becomes n; by the sutra नहोभश्च (*nahobhaśca*) (Unadi 4-122) the suffix in, and the substitute bh for the h of the root. नहते अनया गर्भ इति नाभिः (*nahate anayā garbha iti nābhiḥ*) (with this the embryo is bound, therefore nabhi): that which bears the embryo is the womb. समाना नाभिरासामिति सनाभयः (*samānā nābhirāsāmiti sanābhayaḥ*) (those that have a common nabhi are sanabhayah). By the sutra ज्योतिर्जनपद (*jyotirjanapada*) the substitute sa for samana. Those that have one place of origin. The hand alone is the place of origin of the fingers. Example: सनाभयो वाजिनमूर्जयंति (*sanābhayo vājinamūrjayanti*) (Rigveda Samhita 7-3-25-4)
+
+<!-- P3402001 -->
+(16) योक्त्राणि (*yoktrāṇi*) (17) योजनानि (*yojanāni*) The root is युजिर् (*yujir*) in the sense of योगे (*yoge*) (joining). By the sutra दाम्नीशसयुयुजस्तु (*dāmnīśasayuyujastu*) (Panini sutra 3-2-183) the suffix stran. The tra remains. Guna to the light penultimate of the root. Substitution of k and t. Yoktrani. By the sutra युच् बहुलम् (*yuc bahulam*) the suffix yuch in the second word; the substitute ana for it; guna of the light penultimate. In the plural the form yojanani results. With these people join things; they are joined by the hand; the meaning is that with these the hair of the head and the like are bound. By the nature of the word both are neuter. Example: दशयोक्त्रेभ्यो दशयोजनेभ्यः (*daśayoktrebhyo daśayojanebhyaḥ*) (Rigveda Samhita 8-4-30-2)
+
+<!-- P3402002 -->
+(18) धुरः (*dhuraḥ*) To the root धुर्वी (*dhurvī*) in the sense of killing, the suffix kvip in the sense of the agent. By the sutra राल्लोपः (*rāllopaḥ*) (Panini sutra 6-4-21) the v is dropped. The word dhur. In the plural the form is dhurah. By ending actions it destroys; the meaning is that it injures others. Or, to the root dhu, after the causative form, the Unadi suffix kvip, and by the rule of "variously" u for a. They wear on the fingers gold and the like, which are fit to be worn. Example: दश धुरो दशयुक्त वहद्भ्यः (*daśa dhuro daśayukta vahadbhyaḥ*) (Rigveda Samhita 8-4-30-2)
+
+<!-- P3402003 -->
+(19) शाखाः (*śākhāḥ*) The root is अशू (*aśū*) in the sense of व्याप्तौ (*vyāptau*) (pervading). When the suffix kha is added to it, King Bhoja has stated the derivation of the word shakha by doubling it. The meaning is: that which pervades everything. Or the root is शीङ् (*śīṅ*) in the sense of स्वप्ने (*svapne*) (sleeping); when the word kha, denoting a locus, is the upapada, to it by the sutra अधिकरणे शेतेः (*adhikaraṇe śeteḥ*) (Panini sutra 3-2-15) the suffix ac. Khashayuh. Since they are at the tip of the hand, the fingers are in the sky. Since it is read in the group beginning with prsodara, the y is dropped, and if lengthening to the homogeneous vowel comes to sh and a, it becomes खाशा (*khāśā*). Then the two letters exchange places. In the feminine tap. It becomes shakha.
+
+<!-- P3402004 -->
+Or to the root शकलृ (*śakalṛ*) in the sense of power, since it is read in the group beginning with paca, the suffix ac. Lengthening of the penultimate, and the substitute kh for k. They become able to hold books and the like, or to do work. Or the root is शाखृ (*śākhṛ*) in the sense of pervading, with the suffix ac. Those that pervade actions. Or to the root shi, in the sense of sleeping, the suffix kha prescribed by the sutra वृक्षावयवाच्च (*vṛkṣāvayavācca*) comes also in the sense of a part of the hand. The meaning is that on it there are nails and the like. Amara says: अंगुल्यः करशाखाः स्युः (*aṅgulyaḥ karaśākhāḥ syuḥ*) (the fingers are the branches of the hand). Being like the branches of a tree, the fingers too are denoted by the word shakha. Example: हस्ताभ्यांदशशाखाभ्यां (*hastābhyāndaśaśākhābhyāṃ*) (Rigveda Samhita 8-7-25-7)
+
+<!-- P3402005 -->
+(20) अभीशवः (*abhīśavaḥ*) This is explained among the names of ray (1-5-5). They pervade actions and become able to do work. Example: दशाभीशुभ्यो अर्चता जरेभ्यः (*daśābhīśubhyo arcatā jarebhyaḥ*) (Rigveda Samhita 8-4-30-2)
+
+<!-- P3402006 -->
+(21) दीधितयः (*dīdhitayaḥ*) This too is explained among the names of ray (1-5-6). Since they bear rings and the like, they shine. People play with the fingers or hold things with them. Example: अग्निं नरो दीधितिभिररण्योः (*agniṃ naro dīdhitibhiraraṇyoḥ*) (Rigveda Samhita 3-1-23-1)
+
+<!-- P3402007 -->
+(22) गभस्तयः (*gabhastayaḥ*) This is explained among the names of ray (1-5-7). The meaning is that with these people hold things. Example: दीष्यते मधोरंशुकु गभस्तिभिः (*dīṣyate madhoraṃśuku gabhastibhiḥ*)
+
+<!-- P3402008 -->
+Some read सुहस्त्या (*suhastyā*). Others say सस्रुतः (*sasrutaḥ*). All these are explained among the names of rivers. The Vedic passage must be sought and the reading decided.
+
+<!-- P3402009 -->
+Thus the twenty-two names of fingers.
+
+<!-- P3402010 -->
+These twenty-two words are all names of finger (anguli).
+
+<!-- P3402011 -->
+अंगुलयः कस्मादग्रगामिन्यो भवंतीति वाग्रगालिन्योः भवंतीति वाग्रकारिण्यो भवंतीति वाग्रसारिण्योः भवंतीति वांकना भवंतीति वांचना भवंतीति वापि वाभ्यंजनादेव स्युः (*aṅgulayaḥ kasmādagragāminyo bhavantīti vāgragālinyoḥ bhavantīti vāgrakāriṇyo bhavantīti vāgrasāriṇyoḥ bhavantīti vāṅkanā bhavantīti vāñcanā bhavantīti vāpi vābhyañjanādeva syuḥ*): why are the fingers called anguli? Because they go to the front, or move to the front, or act in front, or mark, or anoint, or from drawing near.
+
+<!-- P3402012 -->
+As to the derivation of the word अंगुलयः (*aṅgulayaḥ*) (fingers): अग्रगामिन्यो भवंतीति वा (*agragāminyo bhavantīti vā*) means that they are at the tip of the arms or hands; therefore they have the name anguli. अग्रगालिन्यो भवंतीति वा (*agragālinyo bhavantīti vā*) means that when the hand is dipped in water, water drips from the tips of these fingers. अग्रकारिण्यो भवंतीति वा (*agrakāriṇyo bhavantīti vā*) means that when work is done with the hands these fingers come foremost and help in doing the work. अग्रसारिण्यो भवंतीति वा (*agrasāriṇyo bhavantīti vā*) means that these move forward before everything else. अंकना भवंतीति वा (*aṅkanā bhavantīti vā*) means that in working they seize things and press them. अंजना भवंतीति वा (*añjanā bhavantīti vā*) means that they bend well, or bend things, and work. अभ्यंजनादेव स्युः (*abhyañjanādeva syuḥ*) means that they go towards and work. The next verse is given as an example.
+
+<!-- P3402013 -->
+Thus the eighth section (khanda)
+
+<!-- P3402014 -->
+Here the eighth section is completed.
+
+<!-- P3402015 -->
+Now the ninth section (khanda)
+
+<!-- P3402016 -->
+The ninth section.
+
+<!-- P3402017 -->
+दशावनिभ्यो दशकक्ष्येभ्यो दशयोक्त्रेभ्यो दश- योजनेभ्यः (*daśāvanibhyo daśakakṣyebhyo daśayoktrebhyo daśa- yojanebhyaḥ*) (for ten with the protections, ten with the arm-hollows, ten with the girdle-bands, ten with the yokings) दशाभीशुभ्यो अर्चताजरेभ्यो दश धुरो दश युक्तावहद्भ्यः (*daśābhīśubhyo arcatājarebhyo daśa dhuro daśa yuktāvahadbhyaḥ*) (ten with the rays, honour the old ones, ten with the yoke-parts, ten with the yoked) (Rigveda Samhita 10-94-2). अवनयोऽङ्गु- लयो भवंत्यवंति कर्माणि कक्ष्याः प्रकाशयंति कर्माणि योक्त्राणि योजनानीति व्याख्यातमभीशवोऽभ्यश्नुवते कर्माणि (*avanayo 'ṅgu- layo bhavantyavanti karmāṇi kakṣyāḥ prakāśayanti karmāṇi yoktrāṇi yojanānīti vyākhyātamabhīśavo 'bhyaśnuvate karmāṇi*): the avanis are the fingers, they protect actions; the kakshyas illuminate actions; yoktrani and yojanani have been explained; the abhishus pervade actions. दश धुरो दश युक्ता वहद्भ्यः (*daśa dhuro daśa yuktā vahadbhyaḥ*): ten yoke-parts, ten yoked ones for the carrying. धूर्धू- र्वतेर्वधकर्मण इयमपीतरा धूरेतस्मादेव विहंति वहं धारयतेर्वा (*dhūrdhū- rvatervadhakarmaṇa iyamapītarā dhūretasmādeva vihanti vahaṃ dhārayatervā*): dhur is from the root dhurv in the sense of killing; this other dhur too comes from the same; it kills the carrying, or it holds. कांतिकर्माण उत्तरे धातवोऽष्टा- दशान्ननामान्युत्तराण्यष्टाविंशतिरन्नं कस्मादानतं सूते- र्भ्योऽत्तेर्वात्तिकर्माण उत्तरे धातवो दश बलनामा- न्युत्तराण्यष्टा विंशतिर्बलं कस्माद्बलं भरं भवति बिभर्ते- र्धननामान्युत्तराण्यष्टा विंशतिरेव धनं कस्माद्धिनोतीति सतो गोनामान्युत्तराणि नव क्रुध्यतिकर्माण उत्तरे धातवो दश क्रोधनामान्युत्तराण्येकादश गतिकर्माण उत्तरे धातवो द्वाविंशशतं क्षिप्रनामान्युत्तराणि ष्ट्विंशतिः क्षिप्रं कस्मात्संक्षिप्तो विकर्षोऽस्तिकनामान्युत्तराण्येकाद- शांतिकं कस्मादानीतं भवति संग्रामनामान्युत्तराणि षट्चत्वारिंशत्संग्रामः कस्मात्संगमनाद्वा संगरणाद्वा संगतौ ग्रामाविति वा तत्र खल इत्येतस्य निगमा भवंति (*kāntikarmāṇa uttare dhātavo 'ṣṭā- daśānnanāmānyuttarāṇyaṣṭāviṃśatirannaṃ kasmādānataṃ sūte- rbhyo 'ttervāttikarmāṇa uttare dhātavo daśa balanāmā- nyuttarāṇyaṣṭā viṃśatirbalaṃ kasmādbalaṃ bharaṃ bhavati bibharte- rdhananāmānyuttarāṇyaṣṭā viṃśatireva dhanaṃ kasmāddhinotīti sato gonāmānyuttarāṇi nava krudhyatikarmāṇa uttare dhātavo daśa krodhanāmānyuttarāṇyekādaśa gatikarmāṇa uttare dhātavo dvāviṃśaśataṃ kṣipranāmānyuttarāṇi ṣṭviṃśatiḥ kṣipraṃ kasmātsaṅkṣipto vikarṣo 'stikanāmānyuttarāṇyekāda- śāntikaṃ kasmādānītaṃ bhavati saṅgrāmanāmānyuttarāṇi ṣaṭcatvāriṃśatsaṅgrāmaḥ kasmātsaṅgamanādvā saṅgaraṇādvā saṅgatau grāmāviti vā tatra khala ityetasya nigamā bhavanti*): the following eighteen roots are of the sense of desire; the following twenty-eight are names of food; why is food called anna, from the root of eating or of motion; the next ten roots are of the sense of eating; the next twenty-eight are names of strength, why is strength called bala, it bears, from the root of bearing; the next twenty-eight are names of wealth, why is wealth called dhana, from the root meaning to please; the next nine are names of cow; the next ten roots are of the sense of being angry; the next eleven are names of anger; the next roots are of the sense of going, one hundred and twenty-two; the next twenty-six are names of the quick, why is the quick called kshipra, it is contracted, it is drawn along; the next eleven are names of near, why is the near called antika, it is brought; the next forty-six are names of battle, why is battle called sangrama, from meeting, or from encountering, or because two villages meet; here there are Vedic passages for the word khala. (8)
+
+<!-- P3402018 -->
+अवनयोऽङ्गुलयो भवंत्यवंति कर्माणि (*avanayo 'ṅgulayo bhavantyavanti karmāṇi*): the avanis are the fingers, they protect actions. कक्ष्यः प्रकाशयंति कर्माणि (*kakṣyaḥ prakāśayanti karmāṇi*): the kakshyas illuminate actions. योक्त्राणि योजनानीति व्याख्यातं (*yoktrāṇi yojanānīti vyākhyātaṃ*): yoktrani and yojanani have been explained. अभीशवोऽभ्यश्नुवते कर्माणि (*abhīśavo 'bhyaśnuvate karmāṇi*): the abhishus pervade actions. दश धुरो दश युक्ता वहद्भ्यः (*daśa dhuro daśa yuktā vahadbhyaḥ*): ten yoke-parts, ten yoked ones for the carrying. दूर्धूर्वर्तेर्वधकर्मणः (*dūrdhūrvartervadhakarmaṇaḥ*): dhur is from the root dhurv in the sense of killing.
+
+<!-- P3402019 -->
+अवनयः (*avanayaḥ*) is also a name of fingers, because they protect the work done by these fingers from going wrong; कक्ष्यः (*kakṣyaḥ*) they make actions shine well and appear clearly. योक्त्राणि (*yoktrāṇi*) means the belt of darbha grass tied round the waist (of women). Since making it and tying it is done by the fingers alone, the fingers have the name yoktrani. अभीशवोऽभ्यश्नुवते कर्माणि (*abhīśavo 'bhyaśnuvate karmāṇi*): the word अभीशवः (*abhīśavaḥ*) too is a name of finger, because actions such as eating, partaking and dining are done with the help of these fingers, the fingers have also the name abhishavah; or, when work and tasks are done, these fingers pervade those works; from this meaning also the fingers have the name abhishavah.
+
+<!-- P3402020 -->
+दश धुरो दश युक्ता वहद्भ्यः (*daśa dhuro daśa yuktā vahadbhyaḥ*): ten yoke-parts, ten yoked ones for the carrying. दूर्धूर्वर्तेर्वधकर्मणः (*dūrdhūrvartervadhakarmaṇaḥ*): dhur is from the root dhurv in the sense of killing. इयमपीतरा धूरेतस्मादेव विहंति वहं (*iyamapītarā dhūretasmādeva vihanti vahaṃ*): this other dhur too, from the same, kills the carrying. धारयतेर्वा (*dhārayatervā*): or from the root to hold.
+
+<!-- P3402021 -->
+दश धुरो दश युक्ता वहद्भ्यः (*daśa dhuro daśa yuktā vahadbhyaḥ*): the saddles and the like carried by horses or oxen are called धुरः (*dhuraḥ*). When these are tied on horses and the like, these fingers are employed; that is, with the help of the fingers these works are accomplished. दूर्धूर्वर्तेर्वधकर्मणः (*dūrdhūrvartervadhakarmaṇaḥ*): the word धुरः (*dhuraḥ*) is a name of fingers. Dhurah means saddles and reins. Since the horse bears these, they have the name धूः (*dhūḥ*); since fingers are used in tying them, the fingers have the name dhurah. The word dhurah has another meaning also. The word dhuh is derived from the root धूर्वति (*dhūrvati*) meaning "to kill". Since this work of killing is done with the help of the fingers (the hand), the word dhurah also has the meaning fingers.
+
+<!-- P3402022 -->
+कांतिकर्माण उत्तरे धातवोऽष्टादश (*kāntikarmāṇa uttare dhātavo 'ṣṭādaśa*): the following eighteen roots are of the sense of desire.
+
+<!-- P3402023 -->
+These eighteen roots stated below are roots denoting the action of desire (wishing).
+
+<!-- P3402024 -->
+(1) वश्मि (*vaśmi*) (2) उश्मसि (*uśmasi*) (3) वेति (*veti*) (4) वेनति (*venati*) (5) वेसति (*vesati*) (6) वाञ्छति (*vāñchati*) (7) वष्टि (*vaṣṭi*) (8) वनोति (*vanoti*) (9) जुषते (*juṣate*) (10) हर्यति (*haryati*) (11) आचके (*ācake*) (12) उशिक् (*uśik*) (13) मन्यते (*manyate*) (14) छनस्यत् (*chanasyat*) (15) चाकसत् (*cākasat*) (16) चकमानः (*cakamānaḥ*) (17) कनति (*kanati*) (18) कानिषत् (*kāniṣat*): these are the eighteen words of the sense of desire.
+
+<!-- P3402025 -->
+इत्यष्टादश कांति कर्माणः (*ityaṣṭādaśa kānti karmāṇaḥ*): thus the eighteen of the sense of desire.
+
+<!-- P3402026 -->
+कांतिकर्माणि (*kāntikarmāṇi*) (Nirukta 2-8): kanti means wish. They are roots that denote the action of wishing.
+
+<!-- P3402027 -->
+(1) वश्मि (*vaśmi*) The root is वश (*vaśa*) in the sense of कांतौ (*kāntau*) (desiring). It belongs to the adadi class, parasmaipada. Lat. It is a form ending in the first person singular. Example: पवहं वश्मि पवमान सोम (*pavahaṃ vaśmi pavamāna soma*) (Rigveda Samhita 7-4-6-4)
+
+<!-- P3402028 -->
+(2) उश्मसि (*uśmasi*) To the root vash stated before, in the first person plural of lat the suffix mas. Since it belongs to the adadi class, luk for the vikarana. By the sutra सार्वधातुकमपित् (*sārvadhātukamapit*) (Panini sutra 1-2-4), since it is a sarvadhatuka without the mark p, the state of having the mark n comes to it, and by the sutra ग्रहिज्यावयि (*grahijyāvayi*) (Panini sutra 6-1-16) samprasarana (u) for the v of the root; by the sutra संप्रसारणाच्च (*samprasāraṇācca*) the former form. When it is ush + mas, by the sutra इदंतो मसिः (*idanto masiḥ*) (Panini sutra 7-1-46) the suffix gets the letter i. Ushmasi. The meaning is: we desire. Example: तां वा वास्तून्युश्मसि गमध्यै (*tāṃ vā vāstūnyuśmasi gamadhyai*) (Rigveda Samhita 1-2-24-6)
+
+**Progress note:** Done through PDF page 360
