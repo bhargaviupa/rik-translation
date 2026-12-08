@@ -4949,4 +4949,104 @@ In some glossaries it is read also as यव्याः (*yavyāḥ*) (yavyah).
 <!-- P3401590 -->
 (18) रोहितः (*rohitaḥ*) (rohitah). The root ruha, in the senses of बीजजन्मनिप्रादुर्भावेच (*bījajanmaniprādurbhāveca*) (the birth of seed and coming forth). By the rule हस्वरुहियुपिभ्य इतिः (*hasvaruhiyupibhya itiḥ*) (Unadi 1-94) the suffix iti. Guna for the short penultimate of the root. Rohit becomes a word ending in t. The plural form. The meaning is that by them, or by its sira, seeds and the like sprout **NOTE**. रोहंति आभिः बीजानि (*rohanti ābhiḥ bījāni*) (seeds sprout by these). A Vedic text for this in the sense of river must be sought.
 
-**Progress note:** Done through PDF page 291
+<!-- done W0063 (PDF pp. 291-295) -->
+<!-- P3401591 -->
+(19) सस्रुतः (*sasrutaḥ*) (sasrutah). To the root sru, in the sense of going, preceded by the prefix sam, by the rule क्विप् च (*kvip ca*) (Panini sutra 3-2-76) (and kvip) the suffix kvip. By Vedic usage the m of sam is dropped. Since it is a krit marked with p, the augment tuk after the short vowel. Sasrut. The plural form. Small rivers and great rivers join one another and flow. संगताः सस्रुतः (*saṅgatāḥ sasrutaḥ*) (joined, sasrutah). Or to the root sru, in the sense of flowing, since it is read in the sampad group, kvip. The augment tuk as before. Srutah means currents of water. स्रुता सह वर्तंते इति सस्रुतः (*srutā saha vartante iti sasrutaḥ*) (they exist together with the current, thus sasrutah): those that are accompanied by a current; by the rule सहस्य सः संज्ञायाम् (*sahasya saḥ sañjñāyām*) (Panini sutra 3-6-78) (sa for saha, in a name) the substitute sa for saha. सस्रुतः स्रोतसा युक्ताः (*sasrutaḥ srotasā yuktāḥ*) (sasrutah, joined with a stream), says Madhava's commentary. Example: ऋतस्य धेना अयुनंत सस्रुतः (*ṛtasya dhenā ayunanta sasrutaḥ*) (Rigveda Samhita 2-2-8-1) (the streams of rita, flowing together, joined).
+
+<!-- P3401592 -->
+(20) अर्णाः (*arṇāḥ*) (arnah). The root ri-n, in the sense of गतौ (*gatau*) (going). Since it is read in the pacha group, by the rule नंदिग्रह (*nandigraha*) (nandi, graha and the rest) the suffix ach. Guna for the short penultimate of the root. Tap in the feminine. अर्णंति इति अर्णाः (*arṇanti iti arṇāḥ*) (they go, thus arnah): the meaning is those that have the nature of going. Or the word arna, ending in a, has been explained among the names of water. Those that have arna are also arna. Since it belongs to the arsha group, the suffix ach in the sense of possession. Rivers are always filled with water. According to Madhava's view अर्तेरर्णांस्युपगाः (*arterarṇāṃsyupagāḥ*) (from ri, the arnas that go to the waters), it is formed from the root ri. To the root ri, in the sense of going, by the rule धाप्यावस्य (*dhāpyāvasya*) the suffix nas. Guna for the root. When r precedes, the na of the suffix becomes retroflex n. Or, if ach comes from those included with the pacha group **NOTE**, guna for the root. By the rule of variety, the augment nud, stated when asun follows, comes. The meaning is those that are of a moving nature. Example:
+
+<!-- P3401593 -->
+ऋणोरपो अनवद्यार्णाः (*ṛṇorapo anavadyārṇāḥ*) [Rigveda Samhita 2-4-16-2] (you set the waters flowing, the faultless streams).
+
+<!-- P3401594 -->
+[21] सिंधवः (*sindhavaḥ*) (sindhavah). The root sy-and, in the sense of प्रस्रवणे (*prasravaṇe*) (flowing forth). By the rule स्यंदेः संप्रसारणं धश्च (*syandeḥ samprasāraṇaṃ dhaśca*) (Unadi 8-11) (samprasarana and dha for syand) the suffix u to it, and dha is substituted for the d of the root. Since samprasarana is stated, i for the y. The prior form. Sindhu becomes a word ending in u. The plural form. Those that have the nature of flowing. Example:
+
+<!-- P3401595 -->
+अधो अक्नाः सिंधवः स्रोत्याभिः (*adho aknāḥ sindhavaḥ srotyābhiḥ*) (Rigveda Samhita 3-2-13-2) (then the rivers with their streams). यस्य ते सप्त सिंधवः (*yasya te sapta sindhavaḥ*) (Rigveda Samhita 6-5-7-2) (you whose seven rivers).
+
+<!-- P3401596 -->
+(22) कुल्याः (*kulyāḥ*) (kulyah). The root संस्त्याने (*saṃstyāne*) (kula, in collecting). कोलंति अस्मिन् शिलादयः इति कुलं पर्वतः (*kolanti asmin śilādayaḥ iti kulaṃ parvataḥ*) (stones and the like are heaped in it, thus kula, a mountain): the mountain where stones and the like exist as a mass becomes kula. In the sense of arising, those that are born in the kula, that is, in the principal mountain, by the rule भवे छंदसि (*bhave chandasi*) (in the sense of being, in the Veda) the suffix yat. Kula plus ya. By the rule यस्येतिच (*yasyetica*) (and the a before ya) the a is dropped. In the plural it becomes kulyah. The high region of a cloud or a mountain is called kula. What arises from there is kulya. Amara says कुल्याल्पाकृत्रिमा सरित् (*kulyālpākṛtrimā sarit*) (a kulya is a small, artificial river). The meaning is a channel made to bring water to fields. Example:
+
+<!-- P3401597 -->
+स्यंदतां कुल्या विषिताः पुरस्तात् (*syandatāṃ kulyā viṣitāḥ purastāt*) (Rigveda Samhita 4-4-29-3) (let the released channels flow before). ह्रदं कुल्या इवाऽशत (*hradaṃ kulyā ivā 'śata*) (Rigveda Samhita 3-3-9-3) (like channels they reached the pool).
+
+<!-- P3401598 -->
+(23) वर्यः (*varyaḥ*) (vayyah). To the root vri, which has the two meanings of choosing and sharing, by the rule अच इः (*aca iḥ*) (Unadi 4-134) the suffix i. Making it the cause, guna for the ri of the root. After the word pari, ending in i, in the feminine, by the rule कृदिकारात् (*kṛdikārāt*) (after a krit ending in i) jish is optional. In the plural it becomes vayyah. The meaning is that which is prayed for by all. A Vedic text in the sense of river must be sought.
+
+<!-- P3401599 -->
+Madhava reads this name as ऋतावर्यः (*ṛtāvaryaḥ*) (ritavaryah). Rita has been explained as a name of water. In the sense of possessing it, by the statement छंदसी वनिपौ (*chandasī vanipau*) (in the Veda, vanip) the suffix vanip. By the rule वनोरच (*vanoraca*) (ra for va) jip, and the change of the n to r. By the rule अन्येषामपि दृश्यते (*anyeṣāmapi dṛśyate*) (it is seen for others also) lengthening of the word rita. ऋतावरी (*ṛtāvarī*) (ritavari). In the plural it becomes ritavaryah. Only Skandasvamin does not accept this as a name of a river. Scholars should consider it. Example: ऋतावरीरुप मुहूर्तमेष्यैः (*ṛtāvarīrupa muhūrtameṣyaiḥ*) (Rigveda Samhita 3-2-12-3) (to the ritavaris for a moment, with the going ones).
+
+<!-- P3401600 -->
+[24] उर्व्यः (*urvyaḥ*) (urvyah). It has been explained among the names of the earth that it is formed from the root urnu, in the sense of covering, and from the root vri [1-10]. The meaning is those that are great, and those that cover the earth with their water. For this word and for the following words in general, a Vedic text that gives an example in the sense of river must be sought.
+
+<!-- P3401601 -->
+(25) इरावत्यः (*irāvatyaḥ*) (iravatyah). To the root in, in the sense of going, by the rule ऋज्रेंद्राग्रवज्र (*ṛjrendrāgravajra*) the suffix ra, with absence of guna and the like, it is irregularly formed as ira. It means strength. इरा आसामस्ति इति इरावत्यः (*irā āsāmasti iti irāvatyaḥ*) (they have ira, thus iravatyah): rivers are those that have strength. The suffix matup. Since it stands after a, the m becomes v. By the rule उगितश्च (*ugitaśca*) (and after what is marked with u, g or k) jip has come.
+
+<!-- P3401602 -->
+(26) पार्वत्यः (*pārvatyaḥ*) (parvatyah). The word parvata has been explained among the names of the cloud (1-10-9). पर्वतस्य अपत्यं (*parvatasya apatyaṃ*) (the offspring of the parvata): in the sense of that which arises from the cloud, by the rule तस्यापत्यम् (*tasyāpatyam*) [Panini sutra 4-1-92] (his offspring) the suffix an. Since it is marked with n, vriddhi of the initial. By the rule टिड्ढाणञ् (*ṭiḍḍhāṇañ*) (tid, dhana, anch) jip, because it ends in an. In the plural it becomes parvatyah.
+
+<!-- P3401603 -->
+(27) स्रवन्यः (*sravanyaḥ*) (sravanyah). To the root sru, in the sense of going, when lat comes, the substitute shatri. Making it the cause, guna and the substitute av. Since it is marked with u, g or k, the augment num; jip in the feminine. The plural form. Those that always have the nature of going. Example: नवतिं स्रोत्या न व च स्रवंतीः (*navatiṃ srotyā na va ca sravantīḥ*) (Rigveda Samhita 9-3-23-3) (ninety streams and nine flowing ones); here srotya is an adjective of the river. In some glossaries the reading रेवत्यः (*revatyaḥ*) (revatyah) is seen here. Then, as was said before, rayi is a name of water (12-23). Rivers are those that have it. By the vartika रयेर्मतौ बहुलम् (*rayermatau bahulam*) (for rayi before matup, variously) samprasarana for the y. Prior form and guna. The m of matup becomes v. Nip in the feminine. रेवती (*revatī*) (revati). Example:
+
+<!-- P3401604 -->
+पतिः सिंधूनामसि रेवतीनाम् (*patiḥ sindhūnāmasi revatīnām*) [Rigveda Samhita 8-8-38] (you are the lord of the rivers, of the wealthy ones). Here the word sindhu is an adjective.
+
+<!-- P3401605 -->
+(28) ऊर्जस्वत्यः (*ūrjasvatyaḥ*) (urjasvatyah). The root बलप्राणनयोः (*balaprāṇanayoḥ*) (urj, in strength and living). If the suffix asun comes to it, urjas becomes a word ending in s. It means strength. Rivers are those that have urjas. In the sense of possession, since it ends in as, although the suffix vin would be obtained, by the rule बहुलं छंदसि (*bahulaṃ chandasi*) (variously in the Veda) it is overruled and matup comes. Since the suffix beginning with m stands after it, the m becomes v. By the rule तसौ मत्वर्थे (*tasau matvarthe*) (ta and s in the sense of matup) the name bha applies, so the change to ru and the like does not come. Nip in the feminine. Rivers of great strength break down even firm trees and the like. This is stated in the Veda also: ओजसा वा एता वहंतीरिपोहतीरिव आकूलंतीरिव धावंतीरिव (*ojasā vā etā vahantīripohatīriva ākūlantīriva dhāvantīriva*) (by strength indeed they flow, as if sweeping away, as if overflowing the banks, as if running).
+
+<!-- P3401606 -->
+(29) पयस्वत्यः (*payasvatyaḥ*) (payasvatyah). The root pa, in the sense of पाने (*pāne*) (drinking). By the rule पिबतेरी चासुन् (*pibaterī cāsun*) (and i for the root pib, with asun) the suffix asun, and i is substituted for the a. When it stands as pi plus as, guna and the substitute aya. Payas becomes a word ending in s. Or the suffix asun to the root pyayi, in the sense of growth. By the rule of variety the change to pi, laid down by the rule प्यायः पी (*pyāyaḥ pī*) (pi for pyay), comes. After the word payas the suffixes beginning with matup come as before. Because of drinking it, living beings grow; water is payas. Rivers are those that have it.
+
+<!-- P3401607 -->
+(30) सरस्वत्यः (*sarasvatyaḥ*) (sarasvatyah). The word saras has been explained among the names of water (12-34). Rivers are those that have saras. The suffixes beginning with matup come as before.
+
+<!-- P3401608 -->
+(31) तरस्वत्यः (*tarasvatyaḥ*) (tarasvatyah). The root प्लवनतरणयोः (*plavanataraṇayoḥ*) (tra, in floating and crossing). The suffix asun. Making it the cause, guna for the ri of the root. Taras becomes a word ending in s. The meaning is that by it one crosses distress. It becomes strength. Rivers are those that have strength and speed. Matup and the rest.
+
+<!-- P3401609 -->
+(32) हरस्वत्यः (*harasvatyaḥ*) (harasvatyah). To the root hri, in the sense of taking away, the suffix asun. Guna for the ri of the root. The Nirukta says उदकं हर उच्यते (*udakaṃ hara ucyate*) (water is called hara). Harah means water. The meaning is that it is received by all. Rivers are those that have it.
+
+<!-- P3401610 -->
+(33) रोधस्वत्यः (*rodhasvatyaḥ*) (rodhasvatyah). It was said before that rodha means bank. A river is that which is provided with a bank. Matup and the rest. Example: चित्रा रोधस्वती रनु (*citrā rodhasvatī ranu*) [Rigveda Samhita 1-3-17-1] (the bright ones, with banks, along).
+
+<!-- P3401611 -->
+[34] भास्वत्यः (*bhāsvatyaḥ*) (bhasvatyah). To the root bha, in the sense of shining, the suffix asun. Bhah is brightness. A river is that which has it: rivers are those that have brightness. Matup and the rest.
+
+<!-- P3401612 -->
+(35) अजिराः (*ajirāḥ*) (ajirah). The root गतिक्षेपणयोः (*gatikṣepaṇayoḥ*) (aji, in going and throwing). By the rule अजिरशिशिर शिथिल स्थिर स्फिर स्थविर खदिराः (*ajiraśiśira śithila sthira sphira sthavira khadirāḥ*) [Unadi 1-33] (ajira, shishira, shithila, sthira, sphira, sthavira, khadira) the suffix kirach. Since it is irregularly formed when this follows, the change to vi does not come to the root. Tap in the feminine. The meaning is those that have the nature of going, and in which mani and the like are driven along **NOTE**. Or, since ajira is stated in the Nighantu as a name of swift, those that have speed are also ajira. The meaning is those that go with speed.
+
+<!-- P3401613 -->
+(36) मातरः (*mātaraḥ*) (matarah). The root माने (*māne*) (maj, in measuring). By the statement शंसिक्षदादिभ्यः संज्ञायाम् (*śaṃsikṣadādibhyaḥ sañjñāyām*) (after shams, kshad and the rest, in a name, trin and trich), since the name of a river appears, the suffixes trin and trich come. By the rule न षट्स्वस्रादिभ्यः (*na ṣaṭsvasrādibhyaḥ*) (not after shat, svasri and the rest) the prohibition of nip comes. The meaning is that which was made by Brahma, that in which water is held, and that which protects the world like a mother. It is well known that a region where plants and the like grow only from rivers is called one that has rivers for its mother. Example:
+
+<!-- P3401614 -->
+जज्ञासं सप्तमातरः (*jajñāsaṃ saptamātaraḥ*) [Rigveda Samhita 7-3-4-4] (the seven mothers were born). द्वितीयमा सप्तशिवासु मातृषु (*dvitīyamā saptaśivāsu mātṛṣu*) [Rigveda Samhita 2-2-8-2] (the second, among the seven kindly mothers).
+
+<!-- P3401615 -->
+[37] नद्यः (*nadyaḥ*) (nadyah). The root nad, in the sense of अव्यक्ते शब्दे (*avyakte śabde*) (indistinct sound). By the rule णो नः (*ṇo naḥ*) (na for the initial n) the initial becomes na. Since it is read in the pacha group, the suffix ach. Since it is read in the Bhashya as नदट् (*nadaṭ*) (nadat), marked with t, in the feminine, because it is marked with t, by the rule टिड्ढाणञ् (*ṭiḍḍhāṇañ*) nip. नदंति इति-नद्यः (*nadanti iti-nadyaḥ*) (they sound, thus nadyah). The meaning is that they flow making sound. Example:
+
+<!-- P3401616 -->
+अर्णवो न नद्यः समुद्रियः (*arṇavo na nadyaḥ samudriyaḥ*) (Rigveda Samhita 1-4-19-2) (like a flood, the rivers of the ocean). प्रतीपं शापं नद्यो वहन्ति (*pratīpaṃ śāpaṃ nadyo vahanti*) (Rigveda Samhita 7-2-20-4) (the rivers carry the water against the current).
+
+<!-- P3401617 -->
+Thus the thirty-seven names of rivers.
+
+<!-- P3401618 -->
+———
+
+<!-- P3401619 -->
+These thirty-seven names of rivers are words that indicate the meaning river.
+
+<!-- P3401620 -->
+नद्यः कस्मान्नदना इमा भवंति शब्दवत्यः (*nadyaḥ kasmānnadanā imā bhavanti śabdavatyaḥ*) (why are these called nadyah? Because they are nadana, sounding).
+
+<!-- P3401621 -->
+Since the river flows making sound (nadana), or roaring, the name nadi, like the word नदन (*nadana*) (nadana), is a name that fits its meaning.
+
+<!-- P3401622 -->
+बहुलमासां नैघंटुकं वृत्तमाश्चर्यमिव प्राधान्येन तत्रेतिहासमाचक्षते (*bahulamāsāṃ naighaṇṭukaṃ vṛttamāścaryamiva prādhānyena tatretihāsamācakṣate*) (the Nighantuka matter about these is abundant, mainly as if wonderful; there they relate an old story). विश्वामित्र ऋषिः सुदासः पैजवनस्य पुरोहितो बभूव (*viśvāmitra ṛṣiḥ sudāsaḥ paijavanasya purohito babhūva*) (the sage Vishvamitra became the priest of Sudas, the son of Pijavana). विश्वामित्रः सर्वमित्रः (*viśvāmitraḥ sarvamitraḥ*) (Vishvamitra is the friend of all). सर्वं संसृतं (*sarvaṃ saṃsṛtaṃ*) (all is gathered). सुदाः कल्याणदानः (*sudāḥ kalyāṇadānaḥ*) (Sudas is of auspicious gifts). पैजवनः पिजवनस्य (*paijavanaḥ pijavanasya*) (Paijavana is of Pijavana). पुत्रः पिजवनः पुनः स्पर्धनीयजवो वामिश्रीभावगतिर्वा (*putraḥ pijavanaḥ punaḥ spardhanīyajavo vāmiśrībhāvagatirvā*) (the son; Pijavana again is one of enviable speed, or one whose going is of mixed state). स वित्तं गृहीत्वा (*sa vittaṃ gṛhītvā*) (having taken wealth, he) came to the confluence of the Vipas and the Shutudri: संभेदमाययौ (*sambhedamāyayau*) (he came to the confluence). अनुययुरितरे (*anuyayuritare*) (the others followed). स विश्वामित्रो नदीस्तुष्टाव (*sa viśvāmitro nadīstuṣṭāva*) (that Vishvamitra praised the rivers). गाधा भवत इति (*gādhā bhavata iti*) (be fordable, thus). अपि द्विवदपि बहुवत् तद्यद्द्विवदुपरिष्टात् व्याख्यास्यामः (*api dvivadapi bahuvat tadyaddvivadupariṣṭāt vyākhyāsyāmaḥ*) (it is also like the dual and also like the plural; the part that is like the dual we shall explain later).
+
+<!-- P3401623 -->
+The works of these rivers are always ordinary, that is, they go on evenly, with nothing more or less. In the works and the like of these rivers no wonderful matters are generally ordinary. But in some circumstances such happenings occur. To make this clear, an earlier story is told here:
+
+**Progress note:** Done through PDF page 295
