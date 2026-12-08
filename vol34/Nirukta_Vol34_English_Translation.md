@@ -2575,4 +2575,143 @@ The meaning is stated that all the givers of light, the planets, stars and moon,
 <!-- P3400806 -->
 For the word naka the meaning is given: Aditya is the one who distributes the juices, that is, the waters, and the light around, so that they come uniformly to all directions. Because the radiance of this god's rays, connected with the circles of lights, pervades nearly everywhere, it is said of Aditya ज्योतिषां प्रणयः (*jyotiṣāṃ praṇayaḥ*) "the guide of the luminaries".
 
-**Progress note:** Done through PDF page 189
+<!-- done W0041 (PDF pp. 189-194) -->
+<!-- P3400807 -->
+"Kam" means happiness. That which destroys happiness is called "akam". That which destroys it is called naka. Hence the meaning "happiness" arises from the word naka. The word that denotes this happiness is the word dyu (sky).
+
+<!-- P3400808 -->
+For one who has attained this world, happiness alone always arises. Those who have done meritorious deeds come and join here. The region that produces happiness for them is called heaven, and is the meaning of the word naka. By the word naka both meanings, Aditya and the atmosphere, are stated here.
+
+<!-- P3400809 -->
+गौरादित्यो भवति—गमयति रसान् ॥ (*gaurādityo bhavati—gamayati rasān ‖*) Gau is the sun: he makes the juices go. गच्छत्यंतरिक्षे (*gacchatyantarikṣe*) He goes in the atmosphere. अथ द्यौर्यत् पृथिव्या अधि दूरं गता भवति यच्चास्यां ज्योतींषि गच्छंति ॥ (*atha dyauryat pṛthivyā adhi dūraṃ gatā bhavati yaccāsyāṃ jyotīṃṣi gacchanti ‖*) Then the sky: it is far gone above the earth, and in it the lights go.
+
+<!-- P3400810 -->
+The word go denotes Aditya. By the meaning "that which brings water to the earth", or "that which draws water from the earth", or "that which carries it to the atmosphere", the word go speaks of Aditya. By the meaning that the atmosphere is far from the earth, and because the givers of light such as planets and stars are contained in it, the meaning of the word go is explained as "gauh". Thus two meanings of the word go, Aditya and the atmosphere, are stated.
+
+<!-- P3400811 -->
+विष्टबादित्यो भवति—आविष्टो रसान् । (*viṣṭabādityo bhavati—āviṣṭo rasān |*) Vishtap is the sun: he enters the juices. आविष्टो भासं ज्योतिषाम् (*āviṣṭo bhāsaṃ jyotiṣām*) He enters the radiance of the luminaries, आविष्टो भासेति वा ॥ (*āviṣṭo bhāseti vā ‖*) or he enters by radiance. अथ द्यौराविष्टा ज्योतिर्भिः पुण्यकृद्भिश्च ॥ (*atha dyaurāviṣṭā jyotirbhiḥ puṇyakṛdbhiśca ‖*) Then the sky is entered by the lights and by the doers of good deeds.
+
+<!-- P3400812 -->
+Because he pervades, with his rays, the earth and the atmosphere in order to take up the water, Aditya is denoted by the word vishtap. In the same way he pervades with his rays the radiance of planets and the rest. Or he shines everywhere with great brilliance. Therefore Aditya is the meaning of the word vishtap. In the same way the atmosphere, because it is pervaded by planets, stars and the rest, and by those who have done well in merit, is the meaning of the word vishtap. Thus the meaning common to both is stated here for the word vishtap.
+
+<!-- P3400813 -->
+नभ आदित्यो भवति—नेता भासां ज्योतिषां प्रणयोऽपि वा भन एव स्याद्विपरीतो न स भातीति । (*nabha ādityo bhavati—netā bhāsāṃ jyotiṣāṃ praṇayo 'pi vā bhana eva syādviparīto na sa bhātīti |*) Nabhas is the sun: the leader of the radiances of the luminaries, the guide; or it may be bhana itself reversed, because he does not fail to shine. तेन द्यौर्व्याख्याता ॥ (*tena dyaurvyākhyātā ‖*) By this the sky has been explained.
+
+<!-- P3400814 -->
+One who spreads light everywhere is Aditya. The word "bhana" is the word "nabha" with a change of letters. In this, one who arranges the rays uniformly is called nabha. Or it is said that he is no other than one who does not fail to give radiance, and the meaning is given as one who produces great brilliance. When the meaning "atmosphere" is stated, the meaning of the word dyu is explained in the same way, and it is explained as a term common to both Aditya and the atmosphere.
+
+<!-- P3400815 -->
+Thus the fourteenth section (khanda).
+
+<!-- P3400816 -->
+Here the fourteenth section is completed.
+
+<!-- P3400817 -->
+Separator.
+
+<!-- P3400818 -->
+Now the fifteenth section (khanda).
+
+<!-- P3400819 -->
+The fifteenth section.
+
+<!-- P3400820 -->
+Separator.
+
+<!-- P3400821 -->
+रश्मिनामान्युत्तराणि पंचदश (*raśmināmānyuttarāṇi pañcadaśa*) The following are names of rays, fifteen. रश्मिर्यमनात्तेषा (*raśmiryamanātteṣā*) A ray (rashmi) is so called from restraining (yamana). मादितः साधारणानि पंचाश्वरश्मिभिर्दिज्ञामान्युत्तराण्यष्टौ (*māditaḥ sādhāraṇāni pañcāśvaraśmibhirdijñāmānyuttarāṇyaṣṭau*) Of these, the first five are common with the reins of a horse; the following eight are names of the directions. दिशः कस्माद्दिशतेरासदनादपि वाभ्यशनात् (*diśaḥ kasmāddiśaterāsadanādapi vābhyaśanāt*) Why are the directions (dishah) so called? From the root dish (to point), or from settling near, or from pervading. तत्र काष्ठा इत्येतदनेकस्यापि सत्त्वस्य नाम भवति (*tatra kāṣṭhā ityetadanekasyāpi sattvasya nāma bhavati*) Of these, kashtha is a name of more than one thing. काष्ठा दिशो भवंति क्रांत्वा स्थिता भवंति (*kāṣṭhā diśo bhavanti krāntvā sthitā bhavanti*) The directions are kashtha: having gone forth, they stand. काष्ठा उपदिशो भवंतीतरेतरं त्रांत्वा स्थिता भवंत्यादित्योऽपि काष्ठोच्यते क्रांत्वा स्थितो भवत्याज्यंतोऽपि काष्ठोच्यते क्रांत्वा स्थितो भवत्यापोऽपि काष्ठा उच्यंते क्रांत्वा स्थिता भवंतीति स्थावराणां ॥ (*kāṣṭhā upadiśo bhavantītaretaraṃ trāntvā sthitā bhavantyādityo 'pi kāṣṭhocyate krāntvā sthito bhavatyājyanto 'pi kāṣṭhocyate krāntvā sthito bhavatyāpo 'pi kāṣṭhā ucyante krāntvā sthitā bhavantīti sthāvarāṇāṃ ‖*) The intermediate directions are kashtha: having gone beyond one another, they stand. The sun too is called kashtha: having gone forth, he stands. The goal of a race too is called kashtha: having gone forth, one stands. The waters too are called kashtha: having gone forth, they stand; so of the stationary things. (15)
+
+<!-- P3400822 -->
+Separator.
+
+<!-- P3400823 -->
+Now the names of rays.
+
+<!-- P3400824 -->
+Separator.
+
+<!-- P3400825 -->
+(1) खेदयः (*khedayaḥ*) khedayah (2) किरणाः (*kiraṇāḥ*) kiranah (3) गावः (*gāvaḥ*) gavah (4) रश्मयः (*raśmayaḥ*) rashmayah (5) अभीशवः (*abhīśavaḥ*) abhishavah (6) दीधितयः (*dīdhitayaḥ*) didhitayah (7) गभस्तयः (*gabhastayaḥ*) gabhastayah (8) वनम् (*vanam*) vanam (9) उस्राः (*usrāḥ*) usrah (10) वसवः (*vasavaḥ*) vasavah (11) मरीचिपाः (*marīcipāḥ*) marichipah (12) मयूखाः (*mayūkhāḥ*) mayukhah (13) सप्तऋषयः (*saptaṛṣayaḥ*) saptarishayah (14) साध्याः (*sādhyāḥ*) sadhyah (15) सुपर्णाः ॥ (*suparṇāḥ ‖*) suparnah.
+
+<!-- P3400826 -->
+इति पंचदश रश्मिनामानि ॥ (*iti pañcadaśa raśmināmāni ‖*) Thus fifteen names of rays. (5)
+
+<!-- P3400827 -->
+These are the names of the fifteen rays.
+
+<!-- P3400828 -->
+(1) खेदयः ॥ (*khedayaḥ ‖*) Khedayah: तेषामादितः साधारणानि पंचाश्वरश्मिभिः (*teṣāmāditaḥ sādhāraṇāni pañcāśvaraśmibhiḥ*) "Of these the first five are common with the reins of a horse" (Nighantu 2-15); because it is so stated, first the explanation of the names of the sun's rays, and afterwards of the horse's reins, is shown. खिद-दैन्ये (*khida-dainye*) The root khid in the sense of distress; खिद-परिघाते (*khida-parighāte*) khid in the sense of striking down, of the tudadi or muchadi class, parasmaipada. अकर्तरि च कारके संज्ञायाम् (*akartari ca kārake sañjñāyām*) "And in a non-agent relation, in a name" (Panini sutra 3-3-18), इति घञ् ॥ (*iti ghañ ‖*) thus the suffix ghan.
+
+<!-- P3400829 -->
+Of these, because it is said in the Nirukta that the first five words are common names for the sun's ray and for the horse's bridle rope, the explanation is shown first with reference to the sun's rays and afterwards with reference to the horse's reins. It is the root khid meaning distress, or the root khid meaning striking down; to it, when a name appears in the sense of a non-agent relation, the suffix gha is added. Guna for the short penultimate vowel of the root. In the hot season people are distressed by it (the sun's ray). The horse is distressed by it (the rope) at the time of tying. Or the world is struck (parighata) by the sun's ray. The meaning is that the horse is struck at the time of tying.
+
+<!-- P3400830 -->
+Because roots are admitted to have several meanings, the root khid has the meaning khedana. Khedana means chedana (cutting), as Madhava has explained. Because it is read in the pacadi group, the suffix ach. Guna as before. खेदति तमः (*khedati tamaḥ*) "It cuts the darkness": the sun's ray destroys darkness. When ghin comes, the meaning is that the horse suffers by it. Then it is a word ending in a, kheda. It is quoted in the instrumental case.
+
+<!-- P3400831 -->
+खेवया त्रिवृता दिवः (*khevayā trivṛtā divaḥ*) "kheyaya trivrita divah" (Rigveda Samhita 6-5-15-3). For the meaning "sun's ray" the Vedic passage should be sought.
+
+<!-- P3400832 -->
+(2) किरणाः (*kiraṇāḥ*) Kiranah: the root kri in the sense of scattering, of the tudadi class; the root kri in the sense of injuring, of the kryadi class; **NOTE** the suffix kyu, इति क्यु प्रत्ययः । (*iti kyu pratyayaḥ |*) thus the suffix kyu. किरंति तापनित्यादि (*kiranti tāpanityādi*) "They scatter, they heat", and so on. For the sun's ray, for example:
+
+<!-- P3400833 -->
+In the sense of scattering the root kri is stated in the tudadi class, and in the sense of injuring in the kryadi class. To these the suffix kyu is added by the sutra. When the letter k remains as an it-letter, the substitution ana comes by the sutra "yuvoranakau". By the sutra "rita iddhatoh" the vowel ri of the root becomes i. Na becomes retroflex. It becomes kirana. In the sun's ray the meaning is that which gives heat by warmth, and in the horse's reins that which gives pain by binding. Or it is spread in all directions by the sun. It is tied on the horse's neck; or it destroys darkness; or the rope is bitten by the horse. Example for the sun's ray:
+
+<!-- P3400834 -->
+"bhiya drilhasah kirana naijan" (Rigveda Samhita 1-5-4-1); for the horse's rein: "renum rerihat kiranam dadashvan" (Rigveda Samhita 3-7-12-1)
+
+<!-- P3400835 -->
+(3) गावः ॥ व्याख्यातः पृथिवीनामसु ॥ (*gāvaḥ ‖ vyākhyātaḥ pṛthivīnāmasu ‖*) Gavah: it has been explained among the names of the earth. (1-1) गच्छंति सर्वतस्तमो विहंतुं, (*gacchanti sarvatastamo vihantuṃ,*) They go everywhere to destroy darkness; गीयंते स्तूयंते स्वाभिमतसाधनात् यजमानैरश्वपालैश्च ॥ (*gīyante stūyante svābhimatasādhanāt yajamānairaśvapālaiśca ‖*) they are sung, praised, for accomplishing what is desired, by sacrificers and by horse-keepers.
+
+<!-- P3400836 -->
+This has been explained among the names of the earth. In the meaning "sun's ray": it goes everywhere to drive away darkness, or it goes to draw up the juicy portion of the earth. In the horse's rein: because it has fulfilled their desired aim, it is praised by the master or the horse-keeper. Example for the sun's ray:
+
+<!-- P3400837 -->
+"yatra gavo bhurishringa ayasah" (Rigveda Samhita 2-2-24-6); "ko adya yunkte dhuriga ritasya" (Rigveda Samhita 1-6-8-1). For the horse's rein the Vedic passage should be sought.
+
+<!-- P3400838 -->
+(4) रश्मयः ॥ (*raśmayaḥ ‖*) Rashmayah: रशिर्यमनार्थो धातुः (*raśiryamanārtho dhātuḥ*) the root rash in the sense of restraining; नियोमिः (*niyomiḥ*) "ni and the suffix mi" (Unadi 4-43), इति विधीयमानो मिप्रत्ययो बाहुलकाद् भवति । (*iti vidhīyamāno mipratyayo bāhulakād bhavati |*) the suffix mi, thus enjoined, comes by the rule of variety. रशना, रश्मिरिति कतिपय प्रयोग विषय विवायं रशिः भरत्यादिवत्, न सर्वत्र बंधन प्रतीतिः ॥ (*raśanā, raśmiriti katipaya prayoga viṣaya vivāyaṃ raśiḥ bharatyādivat, na sarvatra bandhana pratītiḥ ‖*) **NOTE** बध्नंत्युदकमथवा बध्यते तैरुद कमश्वो वा ॥ (*badhnantyudakamathavā badhyate tairuda kamaśvo vā ‖*) They bind water; or by them water or a horse is bound.
+
+<!-- P3400839 -->
+In the sense of binding, rashi is a root named in the sutra. By the rule of variety the suffix mi stated for the root ni comes to it as well. Rash + mi. In the plural it becomes rashmayah. Only in some places does the sense of binding appear from the words rashana and rashmi. It does not have the sense of binding everywhere. In the sun's ray the meaning is that it gathers water in one place, or that water is bound by the rays. In the horse's rein the meaning is that the horse is tied by them.
+
+<!-- P3400840 -->
+Or the root ash in the sense of pervading. To it the suffix mi by the sutra "artirashacha" (Unadi 4-46); the base takes the substitution rash. Rashmih. It pervades the whole world. It pervades the horse's neck. Example for the sun's ray:
+
+<!-- P3400841 -->
+सूर्यस्येव रश्मयो द्रावयित्नवः (*sūryasyeva raśmayo drāvayitnavaḥ*) "suryasyeva rashmayo dravayitnavah" (Rigveda Samhita 7-2-22-1); "vi rashmayo jana asu" (Rigveda Samhita 1-4-7-3). Example for the horse's rein: मनः पश्चादनु यच्छंति रश्मयः ॥ (*manaḥ paścādanu yacchanti raśmayaḥ ‖*) "manah pashchadanu yachchhanti rashmayah" (Rigveda Samhita 3-1-20-1); "te rashmibhistyakshabhih sukhadayah" (Rigveda Samhita 1-6-14-6)
+
+<!-- P3400842 -->
+(5) अभीशवः ॥ (*abhīśavaḥ ‖*) Abhishavah: अभिपूर्वात् (*abhipūrvāt*) अशू व्याप्तौ (*aśū vyāptau*) from the root ashu, to pervade, preceded by abhi, इत्यस्मात् (*ityasmāt*) from this; भृवृशीतृचरित्सरि (*bhṛvṛśītṛcaritsari*) **NOTE** the suffix u, which by the rule of variety comes धात्ववयवस्याकरस्यो कारश्च । (*dhātvavayavasyākarasyo kāraśca |*) and the part of the root takes u. जस् । (*jas |*) jas. अभि व्याप्नुवंति जगवस्य्रीवां वा ॥ (*abhi vyāpnuvanti jagavasyrīvāṃ vā ‖*) **NOTE** They pervade all round the world, or the neck.
+
+<!-- P3400843 -->
+When the root ash, meaning to pervade, is preceded by the prefix abhi, the suffix u prescribed for roots such as bhri comes by the rule of variety. When it is abhi + ash + u, the root vowel a becomes i. Savarna lengthening. Abhishu becomes a word ending in u. In the plural, when jas comes, guna and the substitution av. The meaning is: they pervade the world all round; they pervade all round the horse's neck.
+
+<!-- P3400844 -->
+Or the root ish in the sense of lordship, preceded by the prefix abhi, takes the suffix u as before by the rule of variety. Abhi + ish + u. In the plural it becomes abhishavah. By these the sun becomes able to drive away darkness. The meaning is that the horse-keeper wishes to tie the horse with this rope. Example for the horse's rein:
+
+<!-- P3400845 -->
+"abhishunam mahimanam panayata" (Rigveda Samhita 5-1-20-1). For the sun's ray the Vedic passage should be sought.
+
+<!-- P3400846 -->
+(6) दीधितयः ॥ (*dīdhitayaḥ ‖*) Didhitayah: एतदादीन्यादित्यरश्मि नामान्येव ॥ (*etadādīnyādityaraśmi nāmānyeva ‖*) From this one on, they are names of the sun's rays only. दीधिज् दीप्तिदेवनयोः (*dīdhij dīptidevanayoḥ*) The root didhi in the sense of shining and playing; किच् क्तौच संज्ञायाम् (*kic ktauca sañjñāyām*) "kich and kti in a name" (Panini sutra 6-3-124), इति क्तिचि पृषोदरादित्वादेव (*iti ktici pṛṣodarāditvādeva*) thus with kti, and by belonging to the prishodara group, यथाकथंचिद्रूपसिद्धिरुन्नेया (*yathākathañcidrūpasiddhirunneyā*) the formation of the form is to be inferred somehow. धीयंते विधीयंते प्रेष्यंते रसाह (*dhīyante vidhīyante preṣyante rasāha*) They are held, directed, sent, to take up the juices, रणादि कर्मस्यादित्येन ॥ (*raṇādi karmasyādityena ‖*) by the sun, in the work of drawing up and so on.
+
+<!-- P3400847 -->
+All the names stated from now on we state as meaning only the sun's rays. To the root didhi, meaning to shine, the suffix kti in the sense of a name. Didhi + ti. Because it belongs to the prishodara group, the desired operation must be performed. The root is shortened. Because the suffix has the it-letter k, guna does not occur. The word didhiti. In the plural, guna and the substitution ay. Didhitayah. The meaning is: in the work of attracting juices such as water they are impelled and sent by the sun; or water is held by the sun through them for rain. That the sun's work is the taking up of juices and the holding of juices by the rays is said in the Nirukta (5-10). न वा स धृतं गर्भं भास्करस्य गभस्तिभिः। (*na vā sa dhṛtaṃ garbhaṃ bhāskarasya gabhastibhiḥ|*) **NOTE** पीत्वा रसं समुद्राणां द्यौः प्रसूते रसायनम् । (*pītvā rasaṃ samudrāṇāṃ dyauḥ prasūte rasāyanam |*) Having drunk the juice of the oceans, the sky brings forth the elixir. This is said in the Ramayana also. Example:
+
+<!-- P3400848 -->
+"shuchidayan didhiti mukshashasah" (Rigveda Samhita 3-4-19-1)
+
+<!-- P3400849 -->
+For "didhitim" the meaning "by the rays" has been stated by Uvata, the commentator of the Vajasaneyi (Samhita).
+
+<!-- P3400850 -->
+(7) गभस्तयः ॥ (*gabhastayaḥ ‖*) Gabhastayah: गो शब्द पूर्वादंतर्णीतण्यर्थात् भस. (*go śabda pūrvādantarṇītaṇyarthāt bhasa.*) from the root bhas, with the causative sense included, preceded by the word go; भर्ज्जणदीप्त्योः (*bharjjaṇadīptyoḥ*) in the senses of roasting and shining; इत्यस्मात् पूर्ववत् क्तिचीडभावे च पृषोदरादित्वात् गोशब्दस्याकारांतादेशः । (*ityasmāt pūrvavat kticīḍabhāve ca pṛṣodarāditvāt gośabdasyākārāntādeśaḥ |*) from this, as before, kti, absence of the augment i, and, by belonging to the prishodara group, the substitution of a final a for the word go. गां भूमिंच भासयंति दीपयंति॥ (*gāṃ bhūmiñca bhāsayanti dīpayanti‖*) They make the sky (or ray) and the earth shine, they light them.
+
+<!-- P3400851 -->
+To the root bhas, meaning to shine, when the word go stands as the prior member, the suffix kti as before. Here the causative meaning (making shine) must be stated. Because it belongs to the prishodara group, the absence of the augment i for ti, and the substitution of a final a for the word go, occur. Ga + bhas + ti. In the plural it becomes gabhastayah. They make heaven and earth shine. Or the meaning is that it becomes bright in connection with the earth.
+
+<!-- P3400852 -->
+Or the meaning "eating" must be given to the root bhas (Nirukta 2-80). The meaning is that it eats up (draws up) the water in the form of the earth's juice.
+
+**Progress note:** Done through PDF page 194
