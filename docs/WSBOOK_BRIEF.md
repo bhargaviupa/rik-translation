@@ -32,3 +32,6 @@ Read `tools/rv/BHASHYA_BRIEF.md` rules 1, 2, 4, 5, 6 and 8 (everything in Sāya�
 
 ## Gist for Volumes 2–10 (Dec 8 2026)
 Read from the review PDFs (`volN/review/volN_full_Eng.pdf`, on `main`): `python3 tools/rv/wsbook.py gists N path/to/volN_full_Eng.pdf` writes `sayana_book/gist/volN.jsonl`. Only Ṛks that have a `Gist of the Bhāṣya` heading get a gist (about 70–90 % of the Ṛks; none for Vol 1, skipped by the user). Not yet wired into `build` (the older volumes' English files lack the headings `build` reads). Known: the review PDF's running heads for some sūktas of Vol 6 are wrong (70–72, 75, 79 read as 20, 21, 22, 25, 29); the extractor does not use them.
+
+## Gist-only books (Dec 8 2026)
+`python3 tools/rv/wsbook.py build N --english off` now works for every volume that has `sayana_book/gist/volN.jsonl`, also those without a labelled volume text (2–10, 22–30): the sūktas are those between the first and last sūkta with a gist, the volume page shows `?`. Output: `volN/Rigveda_Samhita_VolN_Sayana_Bhashya.md` if the volume folder exists, else `sayana_book/book/`. Built so far (gist only): Vols 2–10, 13, 15, 22–30; Vol 11 (with English) unchanged. Vol 22's 10 gist records filed under 2.38 are left out of its book (another session owns Vol 22's numbering).

@@ -31,7 +31,7 @@ THE ENGLISH FILE has one section per unit, `## SBh M.S.R.U`, nothing else. Sansk
 the unit (checked letter for letter, as in tools/rv/BHASHYA_BRIEF.md rule 4); the script adds the transliteration.
 A doubt is marked `**NOTE**{question}`; the question goes to vol<N>/review/ws_notes.tsv.
 """
-import json, os, pathlib, re, sys
+import collections, json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'publish'))
@@ -368,9 +368,15 @@ def load_gists(vol):
 
 
 def cmd_build(vol, english=True, gist=True, out_path=None):
-    c = json.loads((ROOT / f'vol{vol}' / 'volcfg.json').read_text(encoding='utf-8'))
-    pg, spg = volume_pages(vol)
     gists = load_gists(vol) if gist else {}
+    pg, spg = volume_pages(vol) if (ROOT / f'vol{vol}' / 'volcfg.json').exists() else ({}, {})
+    if not spg:      # Vols 2-10, 22-30: no labelled volume text; the sūktas are those between the first and last sūkta that have a gist, pages unknown
+        pg, spg = {}, {}
+        recs = [json.loads(l) for l in (GIST_DIR / f'vol{vol}.jsonl').read_text(encoding='utf-8').split('\n') if l.strip()]
+        major = collections.Counter(x['m'] for x in recs).most_common(1)[0][0]
+        ks = sorted({(x['m'], x['s']) for x in recs if abs(x['m'] - major) <= 1 and (x['m'], x['s']) >= (major, 0)} or {(x['m'], x['s']) for x in recs})
+        import sqlite3
+        spg = {(m, s): '?' for m, s in sqlite3.connect(DB).execute('select m, s from sukta order by m, s').fetchall() if ks[0] <= (m, s) <= ks[-1]}
     keys = sorted(spg)
     mands = sorted({m for m, _ in keys})
     notes, moved_all, cover, body = [], [], [], []
@@ -430,9 +436,11 @@ def cmd_build(vol, english=True, gist=True, out_path=None):
         for n in sorted(byn):
             a, b = byn[n][0], byn[n][-1]
             head.append(f'| {m}.{s} | {"intro" if n == 0 else n} | [{a}](#SBh-{m}.{s}.{n}) – {b.rsplit(".", 1)[1]} | {"—" if n == 0 else pg.get((m, s, n), "?")} |')
-    doc = pathlib.Path(out_path) if out_path else ROOT / f'vol{vol}' / f'Rigveda_Samhita_Vol{vol}_Sayana_Bhashya.md'
+    vd = ROOT / f'vol{vol}'
+    doc = pathlib.Path(out_path) if out_path else (vd / f'Rigveda_Samhita_Vol{vol}_Sayana_Bhashya.md' if vd.exists() else SB / 'book' / f'Rigveda_Samhita_Vol{vol}_Sayana_Bhashya.md')
+    doc.parent.mkdir(parents=True, exist_ok=True)
     doc.write_text('\n'.join(head + body) + '\n', encoding='utf-8')
-    rv = ROOT / f'vol{vol}' / 'review'; rv.mkdir(exist_ok=True)
+    rv = doc.parent / ('review' if vd.exists() else 'review_v%d' % vol); rv.mkdir(exist_ok=True)
     (rv / 'ws_structure.tsv').write_text('sūkta\tparagraph at end of Ṛk\tmoved to the front of Ṛk\tbeginning of the paragraph\n' +
                                          ''.join('\t'.join(map(str, x)) + '\n' for x in moved_all), encoding='utf-8')
     if english: (rv / 'ws_notes.tsv').write_text('unit\tquestion\tbefore\n' + ''.join('\t'.join(x) + '\n' for x in notes), encoding='utf-8')
