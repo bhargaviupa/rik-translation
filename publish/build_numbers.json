@@ -1,7 +1,7 @@
 {
- "vol10_eng": 4,
+ "vol10_eng": 5,
  "vol10_kan": 6,
- "vol11_eng": 2,
+ "vol11_eng": 3,
  "vol11_kan": 2,
  "vol12_eng": 18,
  "vol12_kan": 3,
@@ -13,7 +13,7 @@
  "vol15_kan": 1,
  "vol16_eng": 3,
  "vol16_kan": 3,
- "vol17_eng": 2,
+ "vol17_eng": 3,
  "vol17_kan": 3,
  "vol18_eng": 1,
  "vol18_kan": 2,
@@ -21,7 +21,7 @@
  "vol19_kan": 2,
  "vol1_eng": 11,
  "vol1_kan": 17,
- "vol20_eng": 2,
+ "vol20_eng": 3,
  "vol20_kan": 2,
  "vol21_eng": 1,
  "vol21_kan": 2,
@@ -55,8 +55,8 @@
  "vol6_kan": 3,
  "vol7_eng": 17,
  "vol7_kan": 7,
- "vol8_eng": 2,
+ "vol8_eng": 3,
  "vol8_kan": 4,
- "vol9_eng": 2,
+ "vol9_eng": 3,
  "vol9_kan": 3
 }
