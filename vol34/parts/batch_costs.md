@@ -60,3 +60,5 @@
 | windows 174-178 | agent sonnet | (pending) | |
 | windows 174-178 | agent sonnet | 273,150 tokens | |
 | windows 179-183 | agent sonnet | (pending) | |
+| windows 179-183 | agent sonnet | 228,088 tokens | |
+| windows 184-188 | agent sonnet | (pending) | |
