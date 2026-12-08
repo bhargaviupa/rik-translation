@@ -7922,4 +7922,113 @@ He explains the meaning of the mantra. I praise Varuna with praise and with the 
 <!-- P3502617 -->
 इमा रुद्राय स्थिरधन्वने गिरः क्षिप्रेषवे देवाय स्वधाव्ने (*imā rudrāya sthiradhanvane giraḥ kṣipreṣave devāya svadhāvne*) These hymns for Rudra of the firm bow, of the swift arrows, the god possessed of his own power; अषाळ्हाय सहमानाय वेधसे तिग्मा-युधाय भरता शृणोतु नः (*aṣāḷhāya sahamānāya vedhase tigmā-yudhāya bharatā śṛṇotu naḥ*) for the unconquered, the overpowering, the creator, of sharp weapons, offer them; may he hear us. (Ya. Sam. 2-4-13) He cites the mantra that sets forth the praise of Rudra. O our singers of praise, bear these praises for the god called Rudra, who has a firm bow, swift arrows, who is endowed with qualities such as generosity, who has food, who is never overcome by anyone, who ever overcomes enemies, the creator, who has sharp weapons. We pray that Rudra may hear our praises. इमा रुद्राय दृढधन्वने गिरः क्षिप्रेषवे देवायान्न-वतेऽषाढायान्यैः सहमानाय विधात्रे तिग्मा-युधाय भरत शृणोतु नः (*imā rudrāya dṛḍhadhanvane giraḥ kṣipreṣave devāyānna-vate 'ṣāḍhāyānyaiḥ sahamānāya vidhātre tigmā-yudhāya bharata śṛṇotu naḥ*) These hymns for Rudra of the strong bow, of swift arrows, for the god possessed of food, for the unconquered, the one who overpowers others, the ordainer, of sharp weapons, offer them; may he hear us. He explains the meaning of the mantra. Svadha is said among the synonyms of food (Nigha. 2-7-16). The root is sah, in the sense of bearing; the affix is shanach. Since the sense of bearing in sahamana includes both endurance and overcoming, here the meaning given is one who overcomes enemies. तिग्मं तेजतेरुत्साह कर्मणः (*tigmaṃ tejaterutsāha karmaṇaḥ*) Sharp is from the root tej, which has the sense of vigour. In the mantra tigmayudhaya is said; he shows the derivation of the word tigma there. The root is tij, in the sense of sharpening; by the sutra Yujirujitijam kuk cha the affix mak is added; because of the marker k, the strengthening does not come. Here the sense of vigour is accepted for the root. A sharp weapon gives vigour to those who fight. आयुध मायोधनात् (*āyudha māyodhanāt*) A weapon is so called from fighting. Having made known the derivation of the word tigma, he explains the meaning of the latter word ayudha. Ayudhyate anena, thus ayudha: that which is the means of battle. The root is yudh, in the sense of striking together. By the rule Ghanarthe kavidhanam, the affix ka is added in the sense of the instrument; because of the marker k, the strengthening does not come. The prefix is an. Or in the sense of the agent, by the sutra Igupadajnaprikirah kah, the affix ka is added. That which strikes enemies is an ayudha. तस्यैषाऽपरा भवति (*tasyaiṣā 'parā bhavati*) Of him there is this other mantra. The mantra to be stated next tells the praise of Rudra. In the mantra stated before, sahamana was said. Since the overcoming of enemies is possible only for the strong, and it is clear that the strong one is Indra of the middle region, the doubt arises: what is the purpose of giving an example again? But since vidhatre, to the creator, is also said there, it is to be understood that, because it is asked what he has created, the second mantra is stated to make that known.
 
-**Progress note:** Done through PDF page 367
+<!-- done W0071 (PDF pp. 367-372) -->
+<!-- P3502618 -->
+इमा रुद्राय स्थिरधन्वने गिरः क्षिप्रेषवे देवाय स्वधान्ने (*imā rudrāya sthiradhanvane giraḥ kṣipreṣave devāya svadhānne*) These praises are for Rudra of the firm bow, of the swift arrow, the god possessed of food. अषाळ्हाय सहमानाय वेधसे तिग्मायुधाय भरता (*aṣāḷhāya sahamānāya vedhase tigmāyudhāya bharatā*) Offer them to the unconquered, the overpowering, the maker, the one of sharp weapons; and may he hear us (1).
+
+<!-- P3502619 -->
+O praisers, make and offer these praises to Rudra, who has a firm bow, whose arrow goes swiftly, who possesses food, who is unopposed, who has the power to defeat enemies, who is the maker of the world, who has sharp weapons, and who is divine in nature. May that same Rudra hear our praises. Yaska explains the derivation of the word Rudra in this way:
+
+<!-- P3502620 -->
+रुद्रो रौतीति सतः (*rudro rautīti sataḥ*) Rudra is so called from the root rauti, he being one who roars. रोरूयमाणो द्रवतीति वा रोदयतेर्वा (*rorūyamāṇo dravatīti vā rodayatervā*) Or he runs while roaring loudly, or the word is from the root rodayati (to make weep). यदरुदत्तद्रुद्रस्य रुद्रत्वं इति काठकं (*yadarudattadrudrasya rudratvaṃ iti kāṭhakaṃ*) Because he wept, that is the Rudra-hood of Rudra: so says the Kathaka. यदरोदीत्तद्रुद्रस्य रुद्रत्वं इति हारिद्र विकॆं (*yadarodīttadrudrasya rudratvaṃ iti hāridra vikèṃ*) Because he wept, that is the Rudra-hood of Rudra: so says the Haridravika. तस्यैषा भवति (*tasyaiṣā bhavati*) Concerning him there is this verse.
+
+<!-- P3502621 -->
+(Ni. 10-6)
+
+<!-- P3502622 -->
+The word Rudra may be derived from the root rauti, meaning to shout loudly and cry; or from the root dravati preceded by ru, meaning to run while shrieking; or from the root rud, meaning to thunder. In this matter the Kathaka scripture text, which says that because this god roared loudly he received the name Rudra, is an example. Further, the Haridravika scripture sentence, which says that because he roared this god received the name Rudra and that roaring is his natural quality, may also be cited as authority in this matter. A verse of the Rigveda that tells of this god Rudra is given here as an example:
+
+<!-- P3502623 -->
+इमा रुद्राय स्थिरधन्वने गिरः क्षिप्रेषवे देवाय स्वधान्ने (*imā rudrāya sthiradhanvane giraḥ kṣipreṣave devāya svadhānne*) These praises are for Rudra of the firm bow, of the swift arrow, the god possessed of food. आषाळ्हाय सहमानाय वेधसे तिग्मायुधाय भरता कृणोतु नः (*āṣāḷhāya sahamānāya vedhase tigmāyudhāya bharatā kṛṇotu naḥ*) Offer them to the unconquered, the overpowering, the maker, the one of sharp weapons; may he hear us. (Rigveda Samhita 7-46-1)
+
+<!-- P3502624 -->
+इमा रुद्राय दृढधन्वने गिरः क्षिप्रेषवे देवायान्नवतेऽषाढायान्नैः सहमा नाय विधात्रे तिग्मायुधाय भरत शृणोतु नः (*imā rudrāya dṛḍhadhanvane giraḥ kṣipreṣave devāyānnavate 'ṣāḍhāyānnaiḥ sahamā nāya vidhātre tigmāyudhāya bharata śṛṇotu naḥ*) These praises are for Rudra of the firm bow, of the swift arrow, for the god possessed of food, the unconquered, with food the overpowering one, the maker, the one of sharp weapons; offer them, and may he hear us. तिग्मं तेजतेरुत्साहकर्मणः (*tigmaṃ tejaterutsāhakarmaṇaḥ*) Tigma (sharp) is from the root tejati, which has the sense of exertion. आयुधमायोधनात् (*āyudhamāyodhanāt*) Ayudha (weapon) is so called from fighting. तस्यैषा पराभवति (*tasyaiṣā parābhavati*) Concerning him there is this other verse. (Ni. 10-6)
+
+<!-- P3502625 -->
+Offer these praises to the god Rudra. The bow of this god is firm. The arrows that issue from his bow move very swiftly. This god is rich in food, that is, he has abundant food and the like to give to those who praise him. This god harms his enemies, but he himself is unopposed. He is the controller of the actions done by people. His weapon is very sharp (keen). May such a god listen to and hear our praises: this is the purport of the derivation.
+
+<!-- P3502626 -->
+The word tigma is formed from the root tij, to sharpen, and has the meaning very sharp. Ayudha means the instrument by which one fights and kills enemies. Another example will be given concerning this god Rudra. (See the special points on the third verse of this hymn).
+
+<!-- P3502627 -->
+Thus the sixth section in the tenth adhyaya, composed by the sage Sri Yaska, is concluded.
+
+<!-- P3502628 -->
+Now the seventh section (khanda)
+
+<!-- P3502629 -->
+The seventh section
+
+<!-- P3502630 -->
+या ते दिद्युदवसृष्टा दिवस्परि क्ष्मया चरति परि सा वृणक्तु नः (*yā te didyudavasṛṣṭā divaspari kṣmayā carati pari sā vṛṇaktu naḥ*) The lightning of yours that is hurled down from heaven and moves over the earth, may it pass us by. सहस्रं ते स्वपिवात भेषजा मा नस्तोकेषु तनयेषु रीरिषः (*sahasraṃ te svapivāta bheṣajā mā nastokeṣu tanayeṣu rīriṣaḥ*) You of good protection have a thousand remedies; do not harm our children and grandchildren. (Rigveda Samhita 7-33-3) या ते दिद्युदवसृष्टा दिवस्परि दिवोऽधि (*yā te didyudavasṛṣṭā divaspari divo 'dhi*) Divah pari means from above heaven. दिद्युद्द्येव्यतेर्वा द्युतेर्वा द्योततेर्वा (*didyuddyevyatervā dyutervā dyotatervā*) Didyut is from the root dyevyati, or from dyuti, or from dyotate. क्ष्मया चरति क्ष्मा पृथिवी तस्यां चरति तया चरति विक्ष्मापयंती चरतीति वा (*kṣmayā carati kṣmā pṛthivī tasyāṃ carati tayā carati vikṣmāpayantī caratīti vā*) Kshma is the earth; it moves on it, or moves with it, or it moves causing shaking. परिवृणक्तु नः सा (*parivṛṇaktu naḥ sā*) May it pass us by. सहस्रं ते स्वाप्तवचन भैषज्यानि (*sahasraṃ te svāptavacana bhaiṣajyāni*) O you of good speech, you have a thousand remedies. मा नस्त्वं पुत्रेषु च पौत्रेषु च (*mā nastvaṃ putreṣu ca pautreṣu ca*) Do not you among our sons and grandsons रीरिषस्तोकं तुद्यते स्तनयं (*rīriṣastokaṃ tudyate stanayaṃ*) do harm; toka is from the root tudyate, and tanaya तनोतेरग्निरपि रुद्र उच्यते तस्यैषा भवति (*tanoteragnirapi rudra ucyate tasyaiṣā bhavati*) from the root tanoti. Agni also is called Rudra; concerning him there is this verse (7).
+
+<!-- P3502631 -->
+या ते दिद्युदवसृष्टा दिवस्परि क्ष्मया चरति परिसा वृणक्तु नः (*yā te didyudavasṛṣṭā divaspari kṣmayā carati parisā vṛṇaktu naḥ*) The lightning of yours that is hurled down from heaven and moves over the earth, may it pass us by. सहस्रं ते स्वपिवात भेषजा (*sahasraṃ te svapivāta bheṣajā*) You of good protection have a thousand remedies; do not harm तनयेषु रीरिषः (*tanayeṣu rīriṣaḥ*) our offspring. (Rigveda Samhita 3-4-13)
+
+<!-- P3502632 -->
+He cites the mantra that expresses the praise of Rudra, who is endowed with the quality of being the ordainer. O venerable Rudra, may your weapon in the form of diseases such as fever and dysentery, let loose from the heavenly world, taking the form of food, drink and the like on the earth, spreading everywhere and destroying living beings, leave us alone. O you whose command is unobstructed, give us your countless medicines. Do not do violence to our children and young ones.
+
+<!-- P3502633 -->
+या ते दिद्युदवसृष्टा (*yā te didyudavasṛṣṭā*) The lightning of yours that is hurled down; the words divah pari mean from above heaven. दिद्युत्द्येतेर्वा द्युतेर्वा द्योतते वार्वा (*didyutdyetervā dyutervā dyotate vārvā*) Didyut is from the root dyeti, or from dyuti, or from dyotate.
+
+<!-- P3502634 -->
+He explains the meaning of the mantra. First he shows the derivation of the word didyut. The root is do, to cut off. When the suffix kvip is added to it, the form is valid because it is read in the group beginning with prishodara. The meaning is: that which cuts down enemies. Or the root dyu, to approach; kvip; doubling; samprasarana and so on for the reduplicated syllable. The meaning is: that which goes toward living beings. Or the root dyut, to shine; as before, kvip and the rest. The meaning is: that which shines.
+
+<!-- P3502635 -->
+क्ष्मया (*kṣmayā*) Kshmaya chara-ti: kshma is the earth. पृथिवी तस्यां चरति (*pṛthivī tasyāṃ carati*) It moves on that earth. विक्ष्मापयंती चरतीति वा (*vikṣmāpayantī caratīti vā*) Or it moves causing shaking. परिवृणक्तु नः सा (*parivṛṇaktu naḥ sā*) May it pass us by. सहस्रं ते स्वाप्तवचन भेषज्यानि (*sahasraṃ te svāptavacana bheṣajyāni*) O you of good speech, you have a thousand remedies. मा नस्त्वं पुत्रेषु च पौत्रेषु च रीरिषः (*mā nastvaṃ putreṣu ca pautreṣu ca rīriṣaḥ*) Do not you harm us among our sons and grandsons. तोकं तुद्यतेः (*tokaṃ tudyateḥ*) Toka is from the root tud. तनयं तनोतेः (*tanayaṃ tanoteḥ*) Tanaya is from the root tan.
+
+<!-- P3502636 -->
+In kshmaya the instrumental case is used in the sense of accompaniment: it means mingled with food, drink and the like. If the sense of the locative is taken, it means on the earth. Or the connection is that it moves causing shaking. Although the prefix vi is not in the mantra, it is stated to show intensity in the meaning of the root. The root is kshmayi, to shake. After the causative form, when kvip comes, the letter y of the root is dropped. Because the rule on augments is not constant, the augment puk did not come. The Amara verse says that toka is offspring, the same as tanaya. The word toka is neuter and denotes sons and daughters. The root is tud, to pain. When the suffix gha is added to a root used as a name, because it is read in the prishodara group the letter d becomes k, and guna occurs in the light syllable. A son is pained, because he is constantly instructed by a father who trains him in good conduct to do this and not to do that. The word tanaya is a word in the accusative; the root is tan, to spread. The suffix kayan comes by the sutra beginning with vali, mali, tani. The son is the one who extends the family. Although the son is already included by the word toka, it is said again in order to convey a special meaning. In the same way, later too, when two words of the same meaning occur together, a special meaning must be assigned to one of them.
+
+<!-- P3502637 -->
+अग्निरपि रुद्रउच्यते तस्यैषा भवति (*agnirapi rudraucyate tasyaiṣā bhavati*) Agni also is called Rudra; concerning him there is this verse.
+
+<!-- P3502638 -->
+Agni too is called by the word Rudra in some places. Therefore, since the usage is mixed, the author speaks of it in the various places. The mantra to be given next conveys the praise of Agni through the word Rudra.
+
+<!-- P3502639 -->
+या ते दिद्युदवसृष्टा दिवस्परि क्ष्मया चरति परि सा वृणक्तु नः (*yā te didyudavasṛṣṭā divaspari kṣmayā carati pari sā vṛṇaktu naḥ*) The lightning of yours that is hurled down from heaven and moves over the earth, may it pass us by. सहस्रं ते स्वपिवात भेषजा मानस्तोकेषु तनयेषु रीरिषः (*sahasraṃ te svapivāta bheṣajā mānastokeṣu tanayeṣu rīriṣaḥ*) You of good protection have a thousand remedies; do not harm our children and grandchildren.
+
+<!-- P3502640 -->
+O god Rudra, may that weapon of yours in the form of lightning, belonging to you and let loose from the sky, which moves over the earth, that very weapon in the form of power, leave us alone. O Rudra, whose conduct brings welfare, in you there are many kinds of medicines. Do not cause harm to our sons and to their sons.
+
+<!-- P3502641 -->
+In explaining the derivation and meaning of the word Rudra, Yaska has taken this verse as an example and has given the explanation of it too:
+
+<!-- P3502642 -->
+या ते दिद्युदवसृष्टा दिवस्परि दिवोऽधि (*yā te didyudavasṛṣṭā divaspari divo 'dhi*) The lightning of yours that is hurled down; divah pari means from above heaven. दिद्युत् द्यतेर्वा, द्युतेर्वा, द्योततेर्वा (*didyut dyatervā, dyutervā, dyotatervā*) Didyut is from dyati, or from dyuti, or from dyotate. क्ष्मया चरति क्ष्मा पृथिवी तस्यां चरति तया चरति (*kṣmayā carati kṣmā pṛthivī tasyāṃ carati tayā carati*) It moves with kshma; kshma is the earth; it moves on it, it moves with it. चरतीति वा (*caratīti vā*) Or it moves, the word vikshmapayanti being taken as causing shaking. परिवृणक्तु नः सा (*parivṛṇaktu naḥ sā*) May it pass us by. सहस्रं ते स्वाप्तवचन भैषज्यानि (*sahasraṃ te svāptavacana bhaiṣajyāni*) O you of good speech, you have a thousand remedies. मा नस्तोकं पुत्रेषु च पौत्रेषु च रीरिषः (*mā nastokaṃ putreṣu ca pautreṣu ca rīriṣaḥ*) Do not harm our offspring among our sons and grandsons. तोकं तुद्यतेः (*tokaṃ tudyateḥ*) Toka is from the root tud. तनयं तनोतेः (*tanayaṃ tanoteḥ*) Tanaya is from the root tan. अग्निरपि रुद्र उच्यते (*agnirapi rudra ucyate*) Agni also is called Rudra. तस्बैषा भवति (*tasbaiṣā bhavati*) Concerning him there is this verse. जराबोध तद्विविड्ढि विशेविशे यज्ञियाय (*jarābodha tadviviḍḍhi viśeviśe yajñiyāya*) Jara, understand that; do that for the one worthy of sacrifice, in every dwelling. स्तोमं रुद्राय दृशीकं (*stomaṃ rudrāya dṛśīkaṃ*) A praise for Rudra, the beautiful to see. जरा (*jarā*) Jara is praise, and the pattern continues to darshaniya, beautiful to see. **NOTE**
+
+<!-- P3502643 -->
+(Ni. 10-7)
+
+<!-- P3502644 -->
+O god Rudra, may your shining weapon, hurled from above the heavenly world, not touch us. The word didyut may be derived from the root dyati, meaning to cut, or from the root dyuti, meaning to employ or to injure, or from the root dyut (dyotate), meaning to shine. The word has the meaning shining. क्ष्मयाचरति (*kṣmayācarati*) Kshma means the earth. Kshmayacharati means that it moves on the earth or together with the earth. Or it also means that while moving it causes destruction. May such a destructive weapon of the god Rudra not cause us harm, not touch us, but pass over us. (Svapivata means svaptavachana.) O Rudra, of beneficial words, with you there are thousands of medicines. Do not harm our sons and our grandsons. The word toka is formed from the root tud (to push, to thrust, to urge), which means to do this, to urge, and has the meaning son. It means the son who is urged by his father to do such and such work. The word tanaya is formed from the root tan, to spread, meaning to increase, and has the meaning grandson. The intention is: he who extends the family and causes it to prosper.
+
+<!-- P3502645 -->
+Agni too is called Rudra on certain occasions. In this matter the verse तद्विविड्ढि विशेविशे यज्ञियाय (*tadviviḍḍhi viśeviśe yajñiyāya*) Jarabodha, do that for the one worthy of sacrifice in every dwelling, स्तोमं रुद्राय दृशीकं (*stomaṃ rudrāya dṛśīkaṃ*) a praise for Rudra, the beautiful, is itself the example: this is the main purport of the Nirukta.
+
+<!-- P3502646 -->
+Thus the seventh section in the tenth adhyaya of the Nirukta composed by the sage Sri Yaska is concluded.
+
+<!-- P3502647 -->
+Now the eighth section (khanda); the eighth section
+
+<!-- P3502648 -->
+जराबोध तद्विविड्ढि विशेविशे यज्ञियाय (*jarābodha tadviviḍḍhi viśeviśe yajñiyāya*) Jara, understand that; do that for the one worthy of sacrifice, in every dwelling. स्तोमं रुद्राय दृशीकव् (*stomaṃ rudrāya dṛśīkav*) A praise for Rudra, the beautiful to see. (Rigveda Samhita 1-27-10) जरा स्तुतिर्जरतेः स्तुतिकर्मणः (*jarā stutirjarateḥ stutikarmaṇaḥ*) Jara is praise, from the root jarati, which has the sense of praising. त्वां बोधि तया बोधयितिरिति वा (*tvāṃ bodhi tayā bodhayitiriti vā*) Understand you that praise, or he who makes understood by it. तद्विविड्ढि तत्कुरु (*tadviviḍḍhi tatkuru*) Tad vividdhi means do that. मनुष्यस्य यजमानाय स्तोमं रुद्राय (*manuṣyasya yajamānāya stomaṃ rudrāya*) For the sacrificer, a man, a praise for Rudra, दर्शनीयमिंद्र इरां दृणातीति वेरां ददातीति वेरां दधातीति वेरां दारयुत इति वेरां धारयुत इति (*darśanīyamindra irāṃ dṛṇātīti verāṃ dadātīti verāṃ dadhātīti verāṃ dārayuta iti verāṃ dhārayuta iti*) beautiful to see. Indra is so called because he splits the ira (food), or gives ira, or holds ira, or causes ira to be split, or causes ira to be held. वेंदवे द्रवतीति वेदां ददातीति वेंदौ रमत इति वेस्वे भूतानीति वा (*vendave dravatīti vedāṃ dadātīti vendau ramata iti vesve bhūtānīti vā*) Or he runs to the drop (indu), or gives the drop, or delights in the drop, or beings are in his power. तद्यदेनं प्राण्यै सम्येंधत तदिंद्रस्येंद्रत्वमिति विज्ञायत (*tadyadenaṃ prāṇyai samyendhata tadindrasyendratvamiti vijñāyata*) Because the living beings kindled him, that is the Indra-hood of Indra: so it is known. इदं करणादित्याग्रायण (*idaṃ karaṇādityāgrāyaṇa*) Agrayana says that he is so called from doing this. इदं दर्शनादित्यौपमन्यव (*idaṃ darśanādityaupamanyava*) Aupamanyava says that he is so called from seeing this. इंद्रतेर्वैश्वर्यकर्मण इभ्फत्रूणां दारयिता वा द्रावयितावादरयिता च यज्ञानां (*indratervaiśvaryakarmaṇa ibhphatrūṇāṃ dārayitā vā drāvayitāvādarayitā ca yajñānāṃ*) Or from the root indati, which has the sense of lordship; or he is the splitter of enemies, the one who makes them run, and the one who honours the sacrifices. तस्यैषा भवति (*tasyaiṣā bhavati*) Concerning him there is this verse (8).
+
+<!-- P3502649 -->
+जरा बोधि तद्विविड्ढि विशेविशे यज्ञियाय (*jarā bodhi tadviviḍḍhi viśeviśe yajñiyāya*) Jara, understand that; do that for the one worthy of sacrifice, in every dwelling. स्तोमं रुद्राय दृशीकव् (*stomaṃ rudrāya dṛśīkav*) A praise for Rudra, the beautiful to see.
+
+<!-- P3502650 -->
+He cites the mantra that praises Agni, who is to be understood by the word Rudra. O venerable Agni, understand our praise; or convey our praise to the gods. Do your duty for the sake of men who accomplish sacrifice. The man (the sacrificer) recites an audible hymn of praise to Agni, who praises the gods.
+
+<!-- P3502651 -->
+जरा स्तुतिर्जरतेः स्तुतिकर्मणः (*jarā stutirjarateḥ stutikarmaṇaḥ*) Jara is praise, from the root jarati, which has the sense of praising. तां बोध (*tāṃ bodha*) Understand it. तया बोधयितरिति वा (*tayā bodhayitariti vā*) Or, O one who makes understood by it. Tad vividdhi means do that. मनुष्यस्य (*manuṣyasya*) For the man, मानाय स्तोमं रुद्राय दर्शनीयम् (*mānāya stomaṃ rudrāya darśanīyam*) the sacrificer, a praise for Rudra, beautiful to see.
+
+<!-- P3502652 -->
+He explains the meaning of the mantra. If jara and bodha in the mantra are accepted as two words, then the word jara means praise. The root is jrish, in the sense of loss of age. Since several meanings are accepted for roots, the sense of praising is intended here. When the suffix aj is added to it, guna occurs; in the feminine, tap. The meaning is: understand our praise. If it is accepted as one word, the meaning is: he who makes our praise known to the gods. In manushyasya the genitive is used in the sense of the dative.
+
+<!-- P3502653 -->
+इंद्र इरां दृणातीति वा, (*indra irāṃ dṛṇātīti vā,*) Indra is so called because he splits the ira (food), or इरां ददातीति वा इरां दधातीति वा, (*irāṃ dadātīti vā irāṃ dadhātīti vā,*) because he gives ira, or because he holds ira, or इरां दारयत इति वा, (*irāṃ dārayata iti vā,*) because he causes ira to be split, or इरां धारयत इति वा (*irāṃ dhārayata iti vā*) because he causes ira to be held.
+
+**Progress note:** Done through PDF page 372
