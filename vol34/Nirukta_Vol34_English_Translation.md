@@ -9195,4 +9195,137 @@ Here the verse वयः सुपर्णा (*vayaḥ suparṇā*), in which 
 <!-- P3402988 -->
 The word वयः (*vayaḥ*) is the plural of the word विः (*viḥ*); the word विः (*viḥ*) is formed from the root वि (*vi*) गतौ (*gatau*), in the sense of motion. Vayah means birds. सुपर्णाः (*suparṇāḥ*) = सुपतनाः (*supatanāḥ*), the rays of the sun that fall down (from the sun). उपसेदुरिंद्र याचमानाः (*upasedurindra yācamānāḥ*) = praying, they approached Indra.
 
-**Progress note:** Done through PDF page 522
+<!-- done W0107 (PDF pp. 522-528) -->
+<!-- P3402989 -->
+अपोर्णुह्यध्वस्तं चक्षुः (*aporṇuhyadhvastaṃ cakṣuḥ*) (uncover the darkened eye): separate our eye, which is covered by darkness, from the darkness. Make it so that there is no darkness for the eyes. The word चक्षुः (*cakṣuḥ*) is not formed from the root ख्या (*khyā*) (to know), because we see with the eye and so know. Or it may be formed from the root चक्षति (*cakṣati*), meaning to see. पूर्धि पूरय देहीति वा (*pūrdhi pūraya dehīti vā*) (purdhi: fill, or give): पूर्धि (*pūrdhi*) means fill, make full, or give.
+
+<!-- P3402990 -->
+मुंचास्मान् पाशैरिव बद्धान् (*muñcāsmān pāśairiva baddhān*) (free us as if bound with nooses): here the meaning of the word निधयेव (*nidhayeva*) is given as पाशैरिव (*pāśairiva*). That is, just as when we are bound with nooses we are not able to do any work, so, because the eyes are bound by the nooses called darkness and we see nothing, our eyes, helpless like those bound with nooses, cannot see anything through the noose of darkness. Therefore the seer prays: remove the nooses of darkness and give our eyes the power to see.
+
+<!-- P3402991 -->
+शितामु (*śitāmu*) (shitamu) (3).
+
+<!-- P3402992 -->
+पार्श्वतः श्रोणितः शितामतः (*pārśvataḥ śroṇitaḥ śitāmataḥ*) (from the side, from the hip, from the shitama). पार्श्वं पर्शुमयमंगं भवति (*pārśvaṃ parśumayamaṅgaṃ bhavati*) (the side is a part made of ribs). पर्शुः स्पृशतेः संस्पृष्टा पृष्ठदेशं (*parśuḥ spṛśateḥ saṃspṛṣṭā pṛṣṭhadeśaṃ*) (parshu is from sprsh, touching together, the region of the back). पृष्ठं स्पृशतेः संस्पृष्टमंगैः (*pṛṣṭhaṃ spṛśateḥ saṃspṛṣṭamaṅgaiḥ*) (prshtha is from sprsh, touched together by the limbs). अंगमंगनादंचनाद्वा (*aṅgamaṅganādañcanādvā*) (anga is from angana or from anchana). श्रोणिः श्रोणतेर्गतिचलाकर्मणः (*śroṇiḥ śroṇatergaticalākarmaṇaḥ*) (shroni is from shronati, a verb of motion and movement). श्रोणिश्चलतीव गच्छतः (*śroṇiścalatīva gacchataḥ*) (the hip moves as it were when one goes). दोः शितामु भवति (*doḥ śitāmu bhavati*) (the arm is shitamu). श्यामतो यकृत्त इति तैटीकिः (*śyāmato yakṛtta iti taiṭīkiḥ*) (from the dark one, from the liver, says Taitiki). श्यामं शायतेः (*śyāmaṃ śāyateḥ*) (shyama is from shayati). यकृत् यथा कथा च कृत्यते (*yakṛt yathā kathā ca kṛtyate*) (the liver is cut out in whatever way). शितिमांसतो मेदस्त इति गालवः (*śitimāṃsato medasta iti gālavaḥ*) (from the white flesh, from the fat, says Galava). शितिः श्यतेः (*śitiḥ śyateḥ*) (shiti is from shyati).
+
+<!-- P3402993 -->
+शितामु (*śitāmu*) (shitamu) (3).
+
+<!-- P3402994 -->
+पार्श्वतः श्रोणितः शितामतः (*pārśvataḥ śroṇitaḥ śitāmataḥ*) (from the side, from the hip, from the shitama). The place in the body where bones join together is given the name shitamu. They are the ribs, that is, the bones of the framework of the heart, and the joint places where bones meet in the region of the hip.
+
+<!-- P3402995 -->
+पार्श्वं पर्शुमयमंगं भवति (*pārśvaṃ parśumayamaṅgaṃ bhavati*) (the side is a part made of ribs). पर्शुः स्पृशतेः संस्पृष्टा पृष्ठदेशं (*parśuḥ spṛśateḥ saṃspṛṣṭā pṛṣṭhadeśaṃ*) (parshu is from sprsh, touching together, the region of the back): the bones of the body seem joined to other bones at the sides. पर्शुः (*parśuḥ*) means a joint place, the place where bones meet one another. The word parshu is formed from the root स्पृशति (*spṛśati*) (to touch). This joint region seems to touch the back part of the body, that is, the back or the joint region of the hip.
+
+<!-- P3402996 -->
+पृष्ठं स्पृशतेः संस्पृष्टमंगैः (*pṛṣṭhaṃ spṛśateḥ saṃspṛṣṭamaṅgaiḥ*) (prshtha is from sprsh, touched together by the limbs): पृष्ठं (*pṛṣṭhaṃ*) means the back or the middle part of the body. The other members, that is, hands, feet and the rest, have joined or stuck to this part of the body. Therefore this part has the name prshtha or संस्पृष्ट (*saṃspṛṣṭa*).
+
+<!-- P3402997 -->
+अंगमुंगनादंचनाद्वा (*aṅgamuṅganādañcanādvā*) (anga is from angana or from anchana): anga means a limb. Because, though belonging to the body, it is marked out separately, or because it has the power to bend, a limb has the name anga. Though hands and feet are attached to the body, they are spoken of as limbs like other parts, and when they are engaged in work they bend or are bent (folded) and work. For these reasons the hands, feet and other members have the name limbs.
+
+<!-- P3402998 -->
+श्रोणिः श्रोणतेर्गतिचलाकर्मणः (*śroṇiḥ śroṇatergaticalākarmaṇaḥ*) (shroni is from shronati, a verb of motion and movement). श्रोणिश्चलतीव गच्छतः (*śroṇiścalatīva gacchataḥ*) (the hip moves as it were when one goes). The word श्रोणिः (*śroṇiḥ*) is formed from the root श्रोणति (*śroṇati*), meaning to go forward. It means the thigh (the back part of the waist). For when a man walks, it appears to be moving.
+
+<!-- P3402999 -->
+ओः शितामु भवति (*oḥ śitāmu bhavati*) (the arm is shitamu). दोर्द्रवतेः (*dordravateḥ*) (the arm is from running). योनिः शितामेति शाकपूणिर्विषितो भवति (*yoniḥ śitāmeti śākapūṇirviṣito bhavati*) (the source is shitama, so says Shakapuni; it is what is loosened): शितामु (*śitāmu*) means the calf, the knee. This word is formed from the root द्रु (*dru*), meaning to run. According to Shakapuni, shitamu means the region of the womb or the region of the anus. This region is covered thickly with flesh and the like, and because it is filled with flesh it has got the name shitama; this is the meaning.
+
+<!-- P3403000 -->
+श्यामुतो यकृत्त इति तैटेकिः (*śyāmuto yakṛtta iti taiṭekiḥ*) (from the dark one, from the liver, says Taitiki). श्यामं श्यायतेः (*śyāmaṃ śyāyateḥ*) (shyama is from shyayate). यकृद्यथा कथा च कृक्यते (*yakṛdyathā kathā ca kṛkyate*) (the liver is cut out in whatever way): the teacher called Taitiki says that this is a special organ, the यकृत्तु (*yakṛttu*) (the liver, gall-bladder). For this liver is dusky red, or red mixed with black. The word श्याम (*śyāma*) is formed from the root श्यै (*śyai*), meaning to congeal. As to yakrt: because it is hard to cut out and take from the body, it (the gall-bladder) has the name यकृत्तु (*yakṛttu*).
+
+<!-- P3403001 -->
+शितिमांसतो मेदस्त इति गालवः (*śitimāṃsato medasta iti gālavaḥ*) (from the white flesh, from the fat, says Galava). शितिः श्यतेः (*śitiḥ śyateḥ*) (shiti is from shyati): Galava says that शिताम (*śitāma*) means flesh joined with fat (medas). The word शिति (*śiti*) is formed from the root श्यति (*śyati*).
+
+<!-- P3403002 -->
+मांसं माननं वा मानसं वा मनोऽस्मिन् सीदतीति वा (*māṃsaṃ mānanaṃ vā mānasaṃ vā mano 'smin sīdatīti vā*) (flesh is from honouring, or relating to the mind, or because the mind settles in it). मेदो मेद्यतेः (*medo medyateḥ*) (medas is from medyati): the word for flesh suggests the meaning of respect. Or it is very tasty. Or in it (in flesh) the mind of people, the mind to eat, is attached. The word मेदश् (*medaś*) is formed from the root मेद्यति (*medyati*), meaning to stick through oil (prava) **NOTE** or fat. Medas means fat.
+
+<!-- P3403003 -->
+Thus the third section.
+
+<!-- P3403004 -->
+Here the third section comes to its end.
+
+<!-- P3403005 -->
+Separator line, 33 **NOTE**
+
+<!-- P3403006 -->
+अथ चतुर्थः खंडः (*atha caturthaḥ khaṇḍaḥ*) (now the fourth section).
+
+<!-- P3403007 -->
+The fourth section.
+
+<!-- P3403008 -->
+यदिंद्र चित्र मेहनास्ति त्वादातमद्रिवः (*yadindra citra mehanāsti tvādātamadrivaḥ*) (O Indra, bright one, whatever wealth is yours, O holder of the stone) राध-स्तन्नो विदद्वस उभयाहस्त्याभर (*rādha-stanno vidadvasa ubhayāhastyābhara*) (that wealth, O finder of riches, bring to us with both hands) (Rigveda Samhita 5-39-1). यदिंद्र चित्र चायनीयं मंहनीयं धनमस्ति (*yadindra citra cāyanīyaṃ maṃhanīyaṃ dhanamasti*) (O Indra, the wonderful wealth, worthy of honour, worthy of giving, that you have) यन्म इह नास्तीति वा (*yanma iha nāstīti vā*) (or: what I have not here) त्रीणि मध्यमानि पदानि त्वया नस्द्दातव्यमद्रिवन्नद्रिरादृणात्येतेनापि वात्रेः स्यात्रे सोमाद इति ह विज्ञायते (*trīṇi madhyamāni padāni tvayā nasddātavyamadrivannadrirādṛṇātyetenāpi vātreḥ syātre somāda iti ha vijñāyate*) (the three middle words: by you it is to be given to us; O adrivan, adri breaks by this; or it may be from at; they who eat soma, so it is known) राध इति धननाम राध्नुवंत्येनेन (*rādha iti dhananāma rādhnuvantyenena*) (radhas is a name of wealth; by it they please) तन्नस्त्वं वित्तधनोभाभ्यां हस्ताभ्यामा-हरोभौ समुब्धौ भवतो (*tannastvaṃ vittadhanobhābhyāṃ hastābhyāmā-harobhau samubdhau bhavato*) (that wealth, you, finder of wealth, bring to us with both hands; the two are filled) दमूना दममाना वा दानमना वा दांतमना वापि वा दम इति गृहनाम तन्मनाः स्यान्म सो मनोतेः (*damūnā damamānā vā dānamanā vā dāntamanā vāpi vā dama iti gṛhanāma tanmanāḥ syānma so manoteḥ*) (damunah: one who tames, or whose mind is for giving, or whose mind is self-controlled; or dama is a name of the house, so he may be one whose mind is there; mind is from the root manoti) (4).
+
+<!-- P3403009 -->
+Separator.
+
+<!-- P3403010 -->
+मोहना (*mohanā*) (mohana) (3).
+
+<!-- P3403011 -->
+यदिंद्र चित्र मेहनास्ति त्वादातमद्रिवः (*yadindra citra mehanāsti tvādātamadrivaḥ*) (O Indra, bright one, whatever wealth is yours, O holder of the stone) राध-स्तन्नो विदद्वस उभया हस्त्याभर (*rādha-stanno vidadvasa ubhayā hastyābhara*) (that wealth, O finder of riches, bring to us with both hands). यदिंद्र चित्रं चायनीयं मंहनीयं धनमस्ति (*yadindra citraṃ cāyanīyaṃ maṃhanīyaṃ dhanamasti*) (O Indra, the wonderful wealth, worthy of honour, worthy of giving, that you have), यन्म इह नास्तीति वा (*yanma iha nāstīti vā*) (or: what I have not here). त्रीणि मध्यमानि पदानि (*trīṇi madhyamāni padāni*) (the three middle words) त्वया नस्द्दातव्यं (*tvayā nasddātavyaṃ*) (by you it is to be given to us). अद्रिवन् (*adrivan*) (O adrivan), अद्रिरादृणात्येतेन (*adrirādṛṇātyetena*) (adri breaks by this). अपि वात्रेः स्यात् ते सोमाद इति ह विज्ञायते (*api vātreḥ syāt te somāda iti ha vijñāyate*) (or it may be from at; they are soma-eaters, so it is known). राध इति धननाम राध्नुवंत्येनेन (*rādha iti dhananāma rādhnuvantyenena*) (radhas is a name of wealth; by it they please). तन्नस्त्वं वित्तधनोभाभ्यां हस्ताभ्यामाहर (*tannastvaṃ vittadhanobhābhyāṃ hastābhyāmāhara*) (that wealth, you, finder of wealth, bring to us with both hands). उभौ समुब्धौ भवतः (*ubhau samubdhau bhavataḥ*) (the two are filled).
+
+<!-- P3403012 -->
+The meaning of the verse यदिंद्र चित्र (*yadindra citra*) is: O Indra, of attractive form, worthy of honour and lord of wealth, whatever wealth there is that is worthy of honour and to be given by you, fill both hands with that wealth and give it to us.
+
+<!-- P3403013 -->
+The word मोहना (*mohanā*) is made up of three different words, मे (*me*) + इह (*iha*) + न (*na*). That is, in the sentence of five words यत् मे इह नास्ति (*yat me iha nāsti*), the form of the word मेहना (*mehanā*) is derived from the words मे इह न (*me iha na*). Indra is prayed to give me what I do not have. By the rule that those who do not have a thing ask it of another, the word मेहना (*mehanā*) is given the meaning of wealth.
+
+<!-- P3403014 -->
+The main purport is: O Indra, whatever wonderful and excellent wealth is with you and whatever wealth I do not have, such wealth, O Indra, bearer of the thunderbolt, bring filled in both your hands and give to me.
+
+<!-- P3403015 -->
+The word अद्रि (*adri*) is formed from the root आदृणाति (*ādṛṇāti*), meaning to split. Because Indra splits mountains and the like, or enemies, with his thunderbolt, the thunderbolt has the name adri. Indra, who holds that thunderbolt in his hand, is here addressed by the vocative अद्रिवन् (*adrivan*). Or the word adri may be formed from the root अद् (*ad*), to eat. The stones that crush the soma plant are called adri. Because they crush the soma plant as if chewing and eating it, that stone also has the name adri. In the sentence ते सोमादः (*te somādaḥ*) this same meaning is indicated.
+
+<!-- P3403016 -->
+The word राधः (*rādhaḥ*) is formed from the root राध्नुवंति (*rādhnuvanti*), meaning to pacify, to please, and denotes wealth; for with this wealth others can be pacified or pleased; therefore for such a thing the meaning राधः (*rādhaḥ*), wealth, is explained.
+
+<!-- P3403017 -->
+दमूनाः (*damūnāḥ*) (damunah) (5).
+
+<!-- P3403018 -->
+दमूना दमुना वा दानमना वा दांतमना वा अपि वा दम इति गृहनाम तन्मनाः स्यात् (*damūnā damunā vā dānamanā vā dāntamanā vā api vā dama iti gṛhanāma tanmanāḥ syāt*) (damuna is one who is not cruel, or whose mind is for giving, or whose mind is self-controlled; or dama is a name of the house, so he may be one whose mind is there). मनो मनोतेः (*mano manoteḥ*) (mind is from the root manoti).
+
+<!-- P3403019 -->
+दमुना (*damunā*) means one who is not cruel, or one who is kind, or one whose mind is set on giving. Or one who keeps his own mind under his own control or rule. Thus there are three kinds of meaning. Or, since the word दम (*dama*) means a house, दमूनाः (*damūnāḥ*) may also mean one who is eager to dwell in the house. The word मन (*mana*) is formed from the root man, meaning to think.
+
+<!-- P3403020 -->
+इति चतुर्थः खंडः (*iti caturthaḥ khaṇḍaḥ*) (thus the fourth section).
+
+<!-- P3403021 -->
+Here the fourth section comes to its end.
+
+<!-- P3403022 -->
+अथ पंचमः खंडः (*atha pañcamaḥ khaṇḍaḥ*) (now the fifth section). The fifth section. जुष्टो दमूना अतिथिर्दुरोण इमं नो यज्ञ- मुप याहि विद्वान् (*juṣṭo damūnā atithirduroṇa imaṃ no yajña- mupa yāhi vidvān*) (pleased, kind, a guest in the house, come, knowing, to this our sacrifice) विश्वा अग्ने अभियुजो विहत्या शत्रूयतामा भरा भोजनानि (*viśvā agne abhiyujo vihatyā śatrūyatāmā bharā bhojanāni*) (O Agni, having struck down all attackers, bring the foods of those who act as enemies) (Rigveda Samhita 5-4-5). अतिथि रभ्यतितो गृहान् भवत्यभ्येति तिथिषु परकुलानीति वा परगृहाणीति वा (*atithi rabhyatito gṛhān bhavatyabhyeti tithiṣu parakulānīti vā paragṛhāṇīti vā*) (a guest is one who goes to houses; he goes to the houses of others on the days, or to the families of others, or to the houses of others) दुरोण इति गृहनाम दुरवा भवंति दुस्तर्पा (*duroṇa iti gṛhanāma duravā bhavanti dustarpā*) (duronah is a name of the house; they are hard to guard, hard to satisfy) इमं नो यज्ञमुपयाहि विद्वान्सर्वा अग्ने अभियुजो विहत्य शत्रूयतामाभर भोजनानि (*imaṃ no yajñamupayāhi vidvānsarvā agne abhiyujo vihatya śatrūyatāmābhara bhojanāni*) (come, knowing, to this our sacrifice; O Agni, having struck down all attackers, bring the foods of those who act as enemies) निहत्यान्येषां बलानि शत्रूणां भवनादाहर भोजनानीति वा धनानीति वा (*nihatyānyeṣāṃ balāni śatrūṇāṃ bhavanādāhara bhojanānīti vā dhanānīti vā*) (having struck down the strengths of these others, bring from the house of the enemies the foods, or the riches) मूषो मूषिका इत्यर्थो मूषिकाः पुनर्मुष्णातेर्मूषोऽप्येतस्मादेव (*mūṣo mūṣikā ityartho mūṣikāḥ punarmuṣṇātermūṣo 'pyetasmādeva*) (mushah means mice; mice are again from the root mushnati; mushah too is from this same root) (5).
+
+<!-- P3403023 -->
+जुष्टो दमूना अतिथिर्दुरोण इमं नो यज्ञमुप- याहि विद्वान् विश्वा अग्ने अभियुजो विहत्या शत्रूयता- माभरा भोजनानि (*juṣṭo damūnā atithirduroṇa imaṃ no yajñamupa- yāhi vidvān viśvā agne abhiyujo vihatyā śatrūyatā- mābharā bhojanāni*) (pleased, kind, a guest in the house, come, knowing, to this our sacrifice; O Agni, having struck down all attackers, bring the foods of those who act as enemies). अतिथिरभ्यतितो गृहान् भवति (*atithirabhyatito gṛhān bhavati*) (a guest is one who goes to houses). अभ्येति तिथिषु परकुलानीति वा पर गृहाणीति वा (*abhyeti tithiṣu parakulānīti vā para gṛhāṇīti vā*) (he goes to the houses of others on the days, or to the families of others, or to the houses of others) (अयमु- पेतरोतिथिरेतस्मादेव (*ayamu- petarotithiretasmādeva*): this other approacher also is a guest, from this same). दुरोण इति गृहनाम दुरवा भवंति दुस्तर्पाः (*duroṇa iti gṛhanāma duravā bhavanti dustarpāḥ*) (duronah is a name of the house; they are hard to guard, hard to satisfy). इमं नो यज्ञमुपयाहि विद्वान् सर्वा अग्ने अभियुजो विहत्य शत्रूयतामाभर भोजनानि (*imaṃ no yajñamupayāhi vidvān sarvā agne abhiyujo vihatya śatrūyatāmābhara bhojanāni*) (come, knowing, to this our sacrifice; O Agni, having struck down all attackers, bring the foods of those who act as enemies) विहत्यान्येषां बलानि शत्रूणां भवनादाहर भोजनानीति वा (*vihatyānyeṣāṃ balāni śatrūṇāṃ bhavanādāhara bhojanānīti vā*) (having struck down the strengths of these others, bring from the house of the enemies the foods) धनानीति वा (*dhanānīti vā*) (or the riches).
+
+<!-- P3403024 -->
+The meaning of the verse जुष्टो दमूना (*juṣṭo damūnā*) is: O Agni, you who are satisfied by our worship, kind and with a mind to give, honoured like a guest in our house of sacrifice, graciously come to this sacrifice of ours, resorting to it. O Agni, destroy all enemies and bring, to give to us, all the food (provisions) and riches belonging to those enemies.
+
+<!-- P3403025 -->
+अतिथिः (*atithiḥ*) A guest is one who goes to the house of another, or one who, called to the house of a householder, goes there for some purpose. One who comes, not called, for some other reason, has the name abhyagata (अभ्यागत (*abhyāgata*)). Duronah means a house. The word दुरोण (*duroṇa*) is formed from the root दुर् (*dur*) + आव् (*āv*). Because it is hard to satisfy (to protect) the house or the people of the house, it has got the name duronah.
+
+<!-- P3403026 -->
+इमं नो यज्ञमुप याहि विद्वान् (*imaṃ no yajñamupa yāhi vidvān*): O Agni, you who are learned and know everything, graciously come to our sacrifice.
+
+<!-- P3403027 -->
+विश्वा अग्ने अभियजो विहत्य शत्रूयतामा भरा भोजनानि (*viśvā agne abhiyajo vihatya śatrūyatāmā bharā bhojanāni*): O Agni, destroy our enemies who surround us and bring to us the food and other provisions that are with them. भोजनानि (*bhojanāni*) means materials of food, things used for food, or riches that are necessary for a meal.
+
+<!-- P3403028 -->
+मूषः (*mūṣaḥ*) (mushah) (6).
+
+<!-- P3403029 -->
+मूषो मूषिका इत्यर्थः (*mūṣo mūṣikā ityarthaḥ*) (mushah: the meaning is mice). मूषिकाः पुनर्मुष्णातेः (*mūṣikāḥ punarmuṣṇāteḥ*) (mice are again from the root mushnati). मूषोऽप्येतस्मादेव (*mūṣo 'pyetasmādeva*) (mushah too is from this same root).
+
+<!-- P3403030 -->
+मूषः (*mūṣaḥ*): this is a word in the plural. मूट् मूषौ मूषः (*mūṭ mūṣau mūṣaḥ*) is the nominative case: mush, mushau, mushah. Mushah means मूषिकाः (*mūṣikāḥ*), mice. The word मूषिकाः (*mūṣikāḥ*) is formed from the root मुष (*muṣa*) स्तेये (*steye*), meaning to steal, and it is well known that mice eat food, grain and the like by stealth. The word मूषः (*mūṣaḥ*) too is formed from the same root.
+
+<!-- P3403031 -->
+Thus the fifth section.
+
+<!-- P3403032 -->
+Here the fifth section comes to its end.
+
+**Progress note:** Done through PDF page 528
