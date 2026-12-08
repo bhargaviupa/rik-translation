@@ -5935,4 +5935,152 @@ Now the twenty-second section (khanda).
 <!-- P3501960 -->
 This is the twenty-second khanda.
 
-**Progress note:** Done through PDF page 277
+<!-- done W0056 (PDF pp. 277-283) -->
+<!-- P3501961 -->
+प्रयाजान्मे अनुयाजांश्च केवलानूर्जस्वंतं हविषो दत्त भागवम् ॥ (*prayājānme anuyājāṃśca kevalānūrjasvantaṃ haviṣo datta bhāgavam ‖*) Give me the prayajas and the anuyajas alone, the vigorous portion of the oblation. घृतं चापां पुरुषं चौषधीनामग्नेश्च दीर्घमायुरस्तु देवाः ॥ (*ghṛtaṃ cāpāṃ puruṣaṃ cauṣadhīnāmagneśca dīrghamāyurastu devāḥ ‖*) Give the ghee of the waters and the essence of the plants; O gods, let Agni have long life. (Rigveda Samhita 10-51-2) तव प्रयाजा अनूयाजाश्च केवल ऊर्जस्वंतो हविषः संतु भागाः ॥ (*tava prayājā anūyājāśca kevala ūrjasvanto haviṣaḥ santu bhāgāḥ ‖*) May the prayajas and anuyajas, the vigorous portions of the oblation, be yours alone. तवाग्ने यज्ञोयमस्तु सर्वस्तुभ्यं नमंतां प्रदिशश्चतस्रः (*tavāgne yajñoyamastu sarvastubhyaṃ namantāṃ pradiśaścatasraḥ*) O Agni, let this whole sacrifice be yours; let the four directions bow to you. (Rigveda Samhita 10-51-9) आग्नेया वै प्रयाजा आग्नेया अनुयाजा इति च ब्राह्मणं (*āgneyā vai prayājā āgneyā anuyājā iti ca brāhmaṇaṃ*) The Brahmana says that the prayajas belong to Agni and the anuyajas belong to Agni. छंदोदेवता इत्यपरं (*chandodevatā ityaparaṃ*) Another view is that their deity is the metres; छंदांसि वै प्रयाजाश्छंदांस्यनुयाजा इति च ब्राह्मण (*chandāṃsi vai prayājāśchandāṃsyanuyājā iti ca brāhmaṇa*) the Brahmana says that the prayajas are metres and the anuyajas are metres. मृतुदेवता (*mṛtudevatā*) Another view is that their deity is the seasons; the Brahmana says that the prayajas are the seasons and the anuyajas are the animals. प्राणदेवता इत्यपरं (*prāṇadevatā ityaparaṃ*) Another view is that their deity is the vital breath; प्राणा वै प्रयाजा अपाना अनुयाजाः (*prāṇā vai prayājā apānā anuyājāḥ*) the prayajas are the prana breaths and the anuyajas the apana breaths (Shat. Bra. 11-2-6-17) (Kaushi. Bra. 7-1). इति च ब्राह्मण (*iti ca brāhmaṇa*) So says the Brahmana. मात्मदेवता (*mātmadevatā*) Another view is that their deity is the self; the prayajas are the self and the anuyajas are the offspring (Traitti. Sam. 6-9-5). इति च ब्राह्मणं (*iti ca brāhmaṇaṃ*) So says the Brahmana. But the settled view is that they belong to Agni; the rest is only figurative; why then is this stated again? पुनरिदमुच्यते (*punaridamucyate*) This is stated again. यस्यै देवतायै हविर्गृहीतं स्यात्तां मनसा ध्यायेद्वषट्करिष्यन्निति ह विज्ञायते (*yasyai devatāyai havirgṛhītaṃ syāttāṃ manasā dhyāyedvaṣaṭkariṣyanniti ha vijñāyate*) Because it is known that one about to utter the vashat call should meditate in mind on the deity for whom the oblation has been taken (Ai. Bra. 11-8). तान्ये तान्येकादशाप्रीसूक्तानि (*tānye tānyekādaśāprīsūktāni*) These are the eleven Apri hymns. तेषां वासिष्ठमात्रेयं वाध्र्यश्वं गार्त्समदमिति नाराशंसवंति (*teṣāṃ vāsiṣṭhamātreyaṃ vādhryaśvaṃ gārtsamadamiti nārāśaṃsavanti*) Of them the hymns of Vasishtha, Atri, Vadhryashva and Gritsamada contain the Narashamsa. वैधातिथं दैर्घतमसं प्रैषिक (*vaidhātithaṃ dairghatamasaṃ praiṣika*) Those of Medhatithi and Dirghatamas, with the Praisha, contain both. The others beyond these contain तनूनपात्वंति तनूनपात्वंति (*tanūnapātvanti tanūnapātvanti*) Tanunapat; the repetition marks the end of the chapter. (22)
+
+<!-- P3501962 -->
+प्रयाजान्मे अनुयाजांश्च केवलानूर्जस्वंतं हविषो दत्त भागं ॥ (*prayājānme anuyājāṃśca kevalānūrjasvantaṃ haviṣo datta bhāgaṃ ‖*) Give me the prayajas and the anuyajas alone, the vigorous portion of the oblation. घृतं चापां पुरुषं चौषधीनामग्नेश्च दीर्घमायुरस्तु देवाः ॥ (*ghṛtaṃ cāpāṃ puruṣaṃ cauṣadhīnāmagneśca dīrghamāyurastu devāḥ ‖*) Give the ghee of the waters and the essence of the plants; O gods, let Agni have long life.
+
+<!-- P3501963 -->
+(Rigveda Samhita 8-1-11)
+
+<!-- P3501964 -->
+He shows an example of the Agni-prayaja. O Vishvedevas, give in the sacrifice the portions of oblation called prayaja, which have no connection with other deities, and the anuyajas also. Give the part of the cooked offering and the cake, the svishtakrit portion, made rich by the pouring of ghee. Give the clarified butter, the means of the share, which is the essence of these. Give also the portion of cake produced from plants. Let me, Agni, have long life. Let there be no fear of death by the vashat call.
+
+<!-- P3501965 -->
+तव प्रयाजा अनुयाजाश्च केवला ऊर्जस्वंतो हविषः संतु भागाः ॥ (*tava prayājā anuyājāśca kevalā ūrjasvanto haviṣaḥ santu bhāgāḥ ‖*) May the prayajas and anuyajas, the vigorous portions of the oblation, be yours alone. तवाग्ने यज्ञोयमस्तु सर्वस्तुभ्यं नमंतां प्रदिशश्चतस्रः ॥ (*tavāgne yajñoyamastu sarvastubhyaṃ namantāṃ pradiśaścatasraḥ ‖*) O Agni, let this whole sacrifice be yours; let the four directions bow to you.
+
+<!-- P3501966 -->
+(Rigveda Samhita 8-1-11)
+
+<!-- P3501967 -->
+He cites the mantra that gives the sense of the Vishvedevas granting their consent after Agni has made his request in the manner stated. The Vishvedevas say: O Agni, let the prayajas and anuyajas, the portions of oblation of unequalled strength, be appointed for you. Let all this sacrifice be for you alone. Let the four directions bow to you. The meaning is that all beings in the four directions are your objects of enjoyment.
+
+<!-- P3501968 -->
+आग्नेया वै प्रयाजाः आग्नेया अनुयाजाः (*āgneyā vai prayājāḥ āgneyā anuyājāḥ*) The prayajas belong to Agni and the anuyajas belong to Agni. इति च ब्राह्मणम् ॥ (*iti ca brāhmaṇam ‖*) So says the Brahmana.
+
+<!-- P3501969 -->
+He shows a Brahmana sentence as the authority that the prayajas and anuyajas have Agni as their deity.
+
+<!-- P3501970 -->
+छंदो देवता इत्यपरम् । (*chando devatā ityaparam |*) Another view is that their deity is the metres. छंदांसि प्रयाजाः छंदास्यनुयाजाः (*chandāṃsi prayājāḥ chandāsyanuyājāḥ*) The prayajas are metres, the anuyajas are metres. इति च ब्राह्मणम् ॥ (*iti ca brāhmaṇam ‖*) So says the Brahmana. ऋतुदेवता इत्यपरम् । (*ṛtudevatā ityaparam |*) Another view is that their deity is the seasons. ऋतवो वै प्रयाजाः पशवोऽनुयाजाः (*ṛtavo vai prayājāḥ paśavo 'nuyājāḥ*) The prayajas are the seasons, the anuyajas are the animals. इति च ब्राह्मणम् । (*iti ca brāhmaṇam |*) So says the Brahmana. प्राणदेवता इत्यपरं (*prāṇadevatā ityaparaṃ*) Another view is that their deity is the vital breath. प्राणा वै प्रयाजा अपाना अनुयाजाः (*prāṇā vai prayājā apānā anuyājāḥ*) The prayajas are the prana breaths, the anuyajas the apana breaths. इति च ब्राह्मणं । (*iti ca brāhmaṇaṃ |*) So says the Brahmana. आत्मदेवता इत्यपरं । (*ātmadevatā ityaparaṃ |*) Another view is that their deity is the self. आत्मा वै प्रयाजा आत्मा वा अनुयाजाः (*ātmā vai prayājā ātmā vā anuyājāḥ*) The prayajas are the self, the anuyajas are the self. इति च ब्राह्मणम् ॥ (*iti ca brāhmaṇam ‖*) So says the Brahmana.
+
+<!-- P3501971 -->
+Since it was said before that there are various doctrines about the deity, he explains that too. Some say the metres are the deities, others the seasons, others the vital breath, others the self. For all these doctrines there are Brahmana sentences as authority.
+
+<!-- P3501972 -->
+आग्नेया इति तु स्थितिः ॥ (*āgneyā iti tu sthitiḥ ‖*) But the settled view is that they belong to Agni.
+
+<!-- P3501973 -->
+If it is asked how a decision is reached when there are various doctrines, he gives the answer. The word tu excludes the other views. Since there are two authorities, the Brahmana sentence and the mantra, they must be understood as having Agni as deity. The other view has only the Brahmana as authority and so is not acceptable.
+
+<!-- P3501974 -->
+भक्तिमात्रमितरत् ॥ (*bhaktimātramitarat ‖*) The rest is only figurative.
+
+<!-- P3501975 -->
+He explains the purport of the other view. The doctrines such as that the metres are the deities are to be understood as secondary; the various Brahmana sentences have begun from a figurative way of speaking.
+
+<!-- P3501976 -->
+किमर्थं पुनरिदमुच्यते ? ॥ (*kimarthaṃ punaridamucyate ? ‖*) Why then is this stated again?
+
+<!-- P3501977 -->
+He asks what the use of all this discussion is.
+
+<!-- P3501978 -->
+यस्यै देवतायै हविर्गृहीतं स्यात् । (*yasyai devatāyai havirgṛhītaṃ syāt |*) For whatever deity the oblation has been taken, तां मनसा ध्यायेद्वषट्करिष्यन् (*tāṃ manasā dhyāyedvaṣaṭkariṣyan*) on that deity one about to utter the vashat call should meditate in mind; इति ह विज्ञायते ॥ (*iti ha vijñāyate ‖*) so it is known.
+
+<!-- P3501979 -->
+It has been explained before that the deity praised by the hymn, and for whom the oblation is offered, is the principal one. Since the oblation must be given to that very deity, the inquiry into the deity has a purpose; this is the meaning.
+
+<!-- P3501980 -->
+तान्येतान्येकादशाप्रीसूक्तानि ॥ (*tānyetānyekādaśāprīsūktāni ‖*) These are the eleven Apri hymns.
+
+<!-- P3501981 -->
+Thus there are to be understood eleven Apri hymns. Of these, ten are hymns of the Rigveda, and the eleventh hymn is a Praishaka.
+
+<!-- P3501982 -->
+तेषां वासिष्ठमात्रेयं वाध्र्यश्वं गार्त्समदमिति नाराशंसवंति । (*teṣāṃ vāsiṣṭhamātreyaṃ vādhryaśvaṃ gārtsamadamiti nārāśaṃsavanti |*) Of them the hymns of Vasishtha, Atri, Vadhryashva and Gritsamada contain the Narashamsa. वैधातिथं दैर्घतमसं प्रैषिकमित्युभयवंति । (*vaidhātithaṃ dairghatamasaṃ praiṣikamityubhayavanti |*) The hymns of Medhatithi and Dirghatamas, with the Praisha, contain both. अतोऽन्यानि तनूनपात्वंति तनूनपात्वंति ॥ (*ato 'nyāni tanūnapātvanti tanūnapātvanti ‖*) The others beyond these contain Tanunapat; they contain Tanunapat. (22)
+
+<!-- P3501983 -->
+He explains some particulars of the Apri hymns. Among them, the hymn seen by Vasishtha is Vasishtha, the hymn seen by the great sage Atri is Atreya, the hymn seen by the sage Vadhryashva is Vadhryashva, and the hymn seen by the sage Gritsamada is Gartsamada; these four are accompanied by the Narashamsa. The two hymns Maidhatithi and Dairghatamasa, seen by Medhatithi and Dirghatamas, are Praishikas. Praisha means a text; they are those that contain it. These are accompanied by both. The remaining four hymns are marked by Tanunapat. For the close of the chapter the words Tanunapatvanti are said twice. Among these, Vasishtha and the others use the Narashamsa; the rest use Tanunapat. This is made clear by the division stated before.
+
+<!-- P3501984 -->
+प्रयोजान्मे अनुयोजांश्च केवलानूर्जस्वंतं हविषो दत्तभागं घृतं चापां पुरुषं चौषधीनामग्नेश्च दीर्घमायुरस्तु देवाः ॥ (*prayojānme anuyojāṃśca kevalānūrjasvantaṃ haviṣo dattabhāgaṃ ghṛtaṃ cāpāṃ puruṣaṃ cauṣadhīnāmagneśca dīrghamāyurastu devāḥ ‖*) Give me the prayojas and anuyojas alone, the vigorous portion of the oblation; give the ghee of the waters and the essence of the plants; O gods, let Agni have long life. (8)
+
+<!-- P3501985 -->
+ऎलै देवतॆगळे । (*èlai devatègaḷe |*) Agni: O gods, offer the oblations called prayoja and those called anuyoja so that they reach me alone. Give me the vigorous portion of the oblation. Give the ghee, the essence of the waters, and the portion of man (food), the essence of the plants. Let me have the power to live long.
+
+<!-- P3501986 -->
+In the present verse too the words prayojah and anuyojah are used. As to what these words mean, Yaska gives the explanation in this way.
+
+<!-- P3501987 -->
+अथ किं प्रयोजानुयोजा । (*atha kiṃ prayojānuyojā |*) Now what are the prayojas and anuyojas? आग्नेयो इत्येके । (*āgneyo ityeke |*) They belong to Agni, say some. प्रयोजान्मे अनुयोजांश्च केवलानूर्जस्वंतं हविषो दत्तभागं । (*prayojānme anuyojāṃśca kevalānūrjasvantaṃ haviṣo dattabhāgaṃ |*) Give me the prayojas and anuyojas alone, the vigorous portion of the oblation. घृतं चासां पुरुषं चौषधीनामग्नेश्च दीर्घमायुरस्तु देवाः । (*ghṛtaṃ cāsāṃ puruṣaṃ cauṣadhīnāmagneśca dīrghamāyurastu devāḥ |*) Give the ghee of these and the essence of the plants; O gods, let Agni have long life. तव प्रयोजा अनुयोजाश्च केवल ऊर्जस्वंतो हविसः संतु भागाः । (*tava prayojā anuyojāśca kevala ūrjasvanto havisaḥ santu bhāgāḥ |*) May the prayojas and anuyojas, the vigorous portions of the oblation, be yours alone. तवाग्ने (*tavāgne*) O Agni, yours, followed by the word yajno with the number 3 attached **NOTE** यमस्तु सर्वस्तुभ्यं नमंतां प्रदिशश्चतस्रः ॥ (*yamastu sarvastubhyaṃ namantāṃ pradiśaścatasraḥ ‖*) let this sacrifice be, all, for you; let the four directions bow to you. आग्नेयो वै प्रयोजा आग्नेयो अनुयोजा इति च ब्राह्मणं ॥ (*āgneyo vai prayojā āgneyo anuyojā iti ca brāhmaṇaṃ ‖*) The prayojas belong to Agni and the anuyojas belong to Agni, so says the Brahmana.
+
+<!-- P3501988 -->
+(Ni. 8-22)
+
+<!-- P3501989 -->
+Having asked which deities the prayojas and anuyojas are, he answers that some say they belong to Agni, that is, Agni is the deity of those mantras. A little explanation is necessary here. In sacrificial rites it is proper that oblations are offered into the fire and homa is made, addressed to deities not directly seen.
+
+<!-- P3501990 -->
+The oblations made to the deities named and invited are called principal oblations. It is the custom to make some subsidiary offerings both before and after these principal oblations. So the subsidiary offerings made before the principal oblations are called prayojas, and those made after the principal oblation are called anuyojas. In the two verses cited above, in the way that Agni obtained a boon from the gods that the oblations called prayoja and anuyoja be offered addressed to himself and that he himself be the deity of those oblations, the gods granted the boon that it be so. Therefore Yaska explains here that some hold that Agni is the deity of these prayoja and anuyoja mantras and oblations. On this point he has also cited the Brahmana sentence that the prayojas belong to Agni and the anuyojas belong to Agni. In the same way he states the opinions of other schools as follows.
+
+<!-- P3501991 -->
+छंदोदेवता इत्यपरं । (*chandodevatā ityaparaṃ |*) Another view is that their deity is the metres. छंदांसि वै प्रयोजाश्छंदांस्यनुयोजा इति च ब्राह्मणं ॥ (*chandāṃsi vai prayojāśchandāṃsyanuyojā iti ca brāhmaṇaṃ ‖*) The prayojas are metres and the anuyojas are metres, so says the Brahmana.
+
+<!-- P3501992 -->
+ऋतुदेवता इत्यपरं । (*ṛtudevatā ityaparaṃ |*) Another view is that their deity is the seasons. ऋतवो वै प्रयोजा ऋतवोऽनुयोजा इति च ब्राह्मणं ॥ (*ṛtavo vai prayojā ṛtavo 'nuyojā iti ca brāhmaṇaṃ ‖*) The prayojas are the seasons and the anuyojas are the seasons, so says the Brahmana.
+
+<!-- P3501993 -->
+पशुदेवता इत्यपरं । (*paśudevatā ityaparaṃ |*) Another view is that their deity is the animals. पशवो वै प्रयोजा पशवोऽनुयोजा इति च ब्राह्मणं ॥ (*paśavo vai prayojā paśavo 'nuyojā iti ca brāhmaṇaṃ ‖*) The prayojas are animals and the anuyojas are animals, so says the Brahmana. प्राणदेवता इत्यपरं । (*prāṇadevatā ityaparaṃ |*) Another view is that their deity is the vital breath. प्राणा वै प्रयोजाः प्राणा वा अनुयोजा इति च ब्राह्मणं ॥ (*prāṇā vai prayojāḥ prāṇā vā anuyojā iti ca brāhmaṇaṃ ‖*) The prayojas are the breaths and the anuyojas are the breaths, so says the Brahmana.
+
+<!-- P3501994 -->
+आत्मदेवता इत्यपरं । (*ātmadevatā ityaparaṃ |*) Another view is that their deity is the self. आत्मा वै प्रयोजा आत्मा वा अनुयोजा इति च ब्राह्मणं ॥ (*ātmā vai prayojā ātmā vā anuyojā iti ca brāhmaṇaṃ ‖*) The prayojas are the self and the anuyojas are the self, so says the Brahmana.
+
+<!-- P3501995 -->
+Some say that the metre itself is the deity of the prayoja and anuyoja mantras. On this point there is the Brahmana sentence that the prayojas are metres and the anuyojas are metres. Again, some say that the seasons (spring and the others) are the deities of these mantras. The Brahmana sentence that the prayojas are seasons and the anuyojas are seasons supports this. Again, some say that animals such as cows are the deity of these. For this the Brahmana sentence that the prayojas are animals and the anuyojas are animals is the basis. Again, some say that the vital breath is the deity of these mantras, and argue that the Brahmana sentence that the prayojas are breaths and the anuyojas are breaths is the authority.
+
+<!-- P3501996 -->
+आग्नेयो इति तु स्थितिः । (*āgneyo iti tu sthitiḥ |*) But the settled view is that they belong to Agni. भक्तिमात्रमितरत् । (*bhaktimātramitarat |*) The rest is only figurative. किमर्थं पुनरिदमुच्यते । (*kimarthaṃ punaridamucyate |*) Why then is this stated again? यस्यै देवतायै हविर्गृहीतं स्यात्तां मनसा ध्यायेद्वषट्करिष्यन्निति ह विज्ञायते ॥ (*yasyai devatāyai havirgṛhītaṃ syāttāṃ manasā dhyāyedvaṣaṭkariṣyanniti ha vijñāyate ‖*) Because it is known that one about to utter the vashat call should meditate in mind on the deity for whom the oblation has been taken.
+
+<!-- P3501997 -->
+(Ni. 8-22)
+
+<!-- P3501998 -->
+Although there are all these differences of doctrine and opinion, it is determined that the doctrine that Agni is the deity of these mantras is the one worthy of authority. Even so, why are the various differing doctrines stated? What is the use of this? Because there is a rule and a tradition that the prayoja and anuyoja mantras are to be offered into the fire with the vashat call, all this had to be set out clearly here.
+
+<!-- P3501999 -->
+तव प्रयोजा अनुयोजाश्च केवल ऊर्जस्वंतो हविषः संतु भागाः । (*tava prayojā anuyojāśca kevala ūrjasvanto haviṣaḥ santu bhāgāḥ |*) May the prayojas and anuyojas, the vigorous portions of the oblation, be yours alone. तवाग्ने यज्ञोऽयमस्तु सर्वस्तुभ्यं नमंतां प्रदि- शश्चतस्रः ॥ (*tavāgne yajño 'yamastu sarvastubhyaṃ namantāṃ pradi- śaścatasraḥ ‖*) O Agni, let this whole sacrifice be yours; let the four directions bow to you. (6)
+
+<!-- P3502000 -->
+The gods: O Agni, the oblations in the form of prayoja and the oblations called anuyoja are appointed for you alone. The vigorous portions of the oblations are for you alone. Let the whole sacrifice be offered addressed to you alone. Let the four principal directions bow to you.
+
+<!-- P3502001 -->
+Thus the twenty-second section in the eighth chapter of the Nirukta commentary composed by Sri Yaskamuni is concluded.
+
+<!-- P3502002 -->
+द्रविणोदाः कस्माद्द्रविणोदाद्रविणसो मेद्यंतुत्वेथात आप्रियः समिद्धो अद्यतनूनपान्नराशंसस्योजुह्वानः प्राचीनं व्यचस्वती रासुष्वयंती दैव्या होतारानो यज्ञं य इमे आविष्ठ्यो वनस्पतिरुपावसृजांजंति देवेभ्यो वनस्पते वनस्पते रशनयासद्यो जातः प्रयोजान्मेद्वाविंशतिः ॥ (*draviṇodāḥ kasmāddraviṇodādraviṇaso medyantutvethāta āpriyaḥ samiddho adyatanūnapānnarāśaṃsasyojuhvānaḥ prācīnaṃ vyacasvatī rāsuṣvayantī daivyā hotārāno yajñaṃ ya ime āviṣṭhyo vanaspatirupāvasṛjāñjanti devebhyo vanaspate vanaspate raśanayāsadyo jātaḥ prayojānmedvāviṃśatiḥ ‖*) This is the summary list of catchwords of the twenty-two sections of the chapter, beginning with Dravinoda and ending with Prayoja; twenty-two in number.
+
+<!-- P3502003 -->
+इति निरुक्त उत्तरषट्के द्वितीयोध्यायः ॥ (*iti nirukta uttaraṣaṭke dvitīyodhyāyaḥ ‖*) Thus ends the second chapter of the latter six chapters of the Nirukta.
+
+<!-- P3502004 -->
+Nirukta
+
+<!-- P3502005 -->
+Now of the ninth chapter
+
+<!-- P3502006 -->
+The first khanda
+
+<!-- P3502007 -->
+The first section follows
+
+<!-- P3502008 -->
+ओं । (*oṃ |*) Om. अथ यानि पृथिव्यायतनानि सत्वानि स्तुतिं लभंते तान्यतोऽनुक्रमिष्यामस्तेषामश्वः पृथमागामी भवत्यश्वो व्याख्यातस्तस्यैषा भवति ॥ (*atha yāni pṛthivyāyatanāni satvāni stutiṃ labhante tānyato 'nukramiṣyāmasteṣāmaśvaḥ pṛthamāgāmī bhavatyaśvo vyākhyātastasyaiṣā bhavati ‖*) Now we shall enumerate those beings who have the earth as their abode and receive praise; among them the horse comes first; the horse has been explained; of him there is this verse. (1)
+
+<!-- P3502009 -->
+अथ यानि पृथिव्यायतनानि सत्वानि स्तुतिं लभंते तान्यतोऽनुक्रमिष्यामः ॥ (*atha yāni pṛthivyāyatanāni satvāni stutiṃ labhante tānyato 'nukramiṣyāmaḥ ‖*) Now we shall enumerate those beings who have the earth as their abode and receive praise.
+
+**Progress note:** Done through PDF page 283
