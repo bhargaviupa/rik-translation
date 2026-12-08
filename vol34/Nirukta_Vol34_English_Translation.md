@@ -10815,4 +10815,182 @@ In the sentence 2-4-4-2 of the Shatapatha Brahmana identity is shown between Dak
 <!-- P3403524 -->
 If we examine how the matter of Daksha is described in the Vishnu Purana, which has expanded the story relying on the basis of these Vedic sentences, they may for the present be examined one by one--
 
-**Progress note:** Done through PDF page 591
+<!-- done W0119 (PDF pp. 591-597) -->
+<!-- P3403525 -->
+1 In the first version the account of the story runs thus: Daksha, one of the mind-born sons of Brahma, marries one called Prasuti. By her he gets twenty-four daughters. But that Aditi is one of these is not added.
+
+<!-- P3403526 -->
+2 In the second reading it is stated that Aditi is one of the sixty daughters of Daksha, that he gave her in marriage to Kashyapa together with Diti, Danu and ten others, and that then the twelve Adityas were born to Kashyapa from Aditi.
+
+<!-- P3403527 -->
+(3) In the manner of the third narration it is understood that Aditi is the daughter of Daksha and the mother of Vivasvat (the Sun). [In a certain passage of the Ramayana (here too there are variant readings) it is understood that this same Aditi is the wife of Kashyapa and the mother of Vishnu who took the Vamana incarnation.] In the Vajasaneya Samhita (5-60) and in the Taittiriya Samhita (7-5-14-1) Aditi is declared to be the wife of Vishnu. (अदित्यै विष्णुपत्न्यै चरुः (*adityai viṣṇupatnyai caruḥ*) A cooked offering to Aditi, the wife of Vishnu.) In the mantra below, quoted from the Taittiriya Samhita, the description of the nature of Aditi is as follows.
+
+<!-- P3403528 -->
+विष्टंभो दिवो धरुणः पृथिव्या अस्येशाना जगतो विष्णुपत्नी (*viṣṭambho divo dharuṇaḥ pṛthivyā asyeśānā jagato viṣṇupatnī*) The prop of heaven, the supporter of the earth, ruler of this world, the wife of Vishnu, विश्वव्यचा इषयंती सुभूतिः शिवा नो अस्तु अदितिरुपस्थे (*viśvavyacā iṣayantī subhūtiḥ śivā no astu aditirupasthe*) all-pervading, urging on, of good fortune, may Aditi be kind to us in her lap.
+
+<!-- P3403529 -->
+May Aditi, who is as it were the support of the heavenly world, the sustainer of the earth, the mistress of the whole universe, the wife of Vishnu, all-pervading and full of power, bring welfare to us who take refuge in her very lap.
+
+<!-- P3403530 -->
+In all these passages it is clear that Aditi is the chief cause of the creation of the world and of its nourishment.
+
+<!-- P3403531 -->
+ईरिरे (*īrire*) (the word irire), 50.
+
+<!-- P3403532 -->
+यमेरिरे भृगवः (*yamerire bhṛgavaḥ*) Whom the Bhrigus established. परिर इतीर्तिरुपसृष्टोऽभ्यस्तः (*parira itīrtirupasṛṣṭo 'bhyastaḥ*) The form is the root irti combined with a prefix and reduplicated.
+
+<!-- P3403533 -->
+This Rik is given as the example--
+
+<!-- P3403534 -->
+यमेरिरे भृगवो विश्ववेदसं नाभा पृथिव्या भुवनस्य मज्मना (*yamerire bhṛgavo viśvavedasaṃ nābhā pṛthivyā bhuvanasya majmanā*) Him, the all-knowing, whom the Bhrigus established at the navel of the earth, by the greatness of the world, अग्निं तं गीर्भिर्हुनुहि स्व आ दमेय एको वस्वो वरुणो न राजसि (*agniṃ taṃ gīrbhirhunuhi sva ā dameya eko vasvo varuṇo na rājasi*) that Agni, bring with songs of praise into your own house, you who alone rule over wealth like Varuna.
+
+<!-- P3403535 -->
+(Rigveda Samhita 1-143-4)
+
+<!-- P3403536 -->
+Its meaning--
+
+<!-- P3403537 -->
+Agni, who being the sole lord like the Aditya is master of all wealth including that of hosts, and whom, as possessor of all wealth, the sages born in the family of Bhrigu established with all their strength in the northern part of the altar, that Agni bring with praises and establish in the northern altar of your own house.
+
+<!-- P3403538 -->
+In this Rik, after praising Agni as the sole lord and as master of all wealth, the sacrificer is told to bring such an Agni, who is all-knowing (Vishvavedas) and established in the northern part of the altar.
+
+<!-- P3403539 -->
+वरुणो न (*varuṇo na*)--here the word Varuna is interpreted as the Aditya, the restrainer. The lordship of Agni is compared with the sole lordship of the Aditya.
+
+<!-- P3403540 -->
+राजति (*rājati*)--क्षियति, राजति (*kṣiyati, rājati*) and so on are read among the names of actions of lordship (Nighantu 2-21). ईश्वरः भवति (*īśvaraḥ bhavati*) he is lord, he is the lord of all wealth.
+
+<!-- P3403541 -->
+सप्तक्षरंति शिशवे मरुष्वते पित्रे पुत्रासो अप्यवीदतन्नृतं (*saptakṣaranti śiśave maruṣvate pitre putrāso apyavīdatannṛtaṃ*) Seven (streams) flow for the child accompanied by the Maruts; the sons proclaimed the truth to the father; उभे इदस्योभयस्य राजत उभे यतेते उभयस्य पुष्यतः (*ubhe idasyobhayasya rājata ubhe yatete ubhayasya puṣyataḥ*) both rule over both of him, both strive, both nourish both.
+
+<!-- P3403542 -->
+(Rigveda Samhita 10-13-5)
+
+<!-- P3403543 -->
+In this Rik, as the author of the Nirukta has shown by way of example that the word राजतः (*rājataḥ*) gives the sense ईशाते (*īśāte*) (they two rule), so here too it has the same meaning.
+
+<!-- P3403544 -->
+भृगवः ईरिरे (*bhṛgavaḥ īrire*)--भृगुगोत्रोत्पन्नाः स्थापितवंतः (*bhṛgugotrotpannāḥ sthāpitavantaḥ*) those born in the family of Bhrigu established. This points to the earlier story that the sages born in the Bhrigu line first established Agni in the sacrificial house.
+
+<!-- P3403545 -->
+अयमिह प्रथमो धायि धातृभिर्होता यजिष्ठो अध्वरेष्वीड्यः (*ayamiha prathamo dhāyi dhātṛbhirhotā yajiṣṭho adhvareṣvīḍyaḥ*) Here this one was first established by the establishers, the Hotr, the best sacrificer, to be praised in the sacrifices, यमप्नवानो भृगवो विरुरुचुर्वनेषु चित्रे विभुवं विशेविशे (*yamapnavāno bhṛgavo virurucurvaneṣu citre vibhuvaṃ viśeviśe*) whom the Bhrigus, the Apnavana, made to shine in the woods, the wonderful, all-pervading, for every people.
+
+<!-- P3403546 -->
+(Taittiriya Samhita 1-3-3-1)
+
+<!-- P3403547 -->
+In such sentences of the Taittiriya Samhita the fact that the Bhrigus first established Agni as the Hotr priest is stated. In the Rik Samhita too,
+
+<!-- P3403548 -->
+ददुष्ट्वा भृगवः मानुषेष्वा रयिं न चारु सुहवः जनेभ्यः (*daduṣṭvā bhṛgavaḥ mānuṣeṣvā rayiṃ na cāru suhavaḥ janebhyaḥ*) The Bhrigus, easy to invoke, who gave among men to the people like beautiful wealth, होतारमग्ने अतिथिं वरेण्यं मित्रं न शेवं दिव्याय जन्मने (*hotāramagne atithiṃ vareṇyaṃ mitraṃ na śevaṃ divyāya janmane*) Agni, the Hotr, the guest, the choicest, like a dear friend, for divine birth. (Rigveda Samhita 1-58-6)
+
+<!-- P3403549 -->
+द्विता यदीं कीस्तासो अभिद्यवो नमस्यंत उपवोचंत भृगवो मथ्नंतो दाशा भृगवः (*dvitā yadīṃ kīstāso abhidyavo namasyanta upavocanta bhṛgavo mathnanto dāśā bhṛgavaḥ*) When the praisers, shining on all sides, worshipping, the Bhrigus, churning, the Bhrigus gave and spoke, अग्निरीशे वसूनां शुचिर्यो दर्णरेषां (*agnirīśe vasūnāṃ śuciryo darṇareṣāṃ*) Agni, who is pure, rules over riches, प्रियां अपिधींर्वनिष्ठ मेधिर आ वनिषीष्ट मेधिरः (*priyāṃ apidhīṃrvaniṣṭha medhira ā vaniṣīṣṭa medhiraḥ*) the wise one desired the dear ones; may the wise one obtain. (Rigveda Samhita 1-127-7)
+
+<!-- P3403550 -->
+In such Riks it is praised in many places that the Bhrigus, by churning, established Agni in the sacrificial house, and that Matarishvan brought Agni from a distant place for these Bhrigus. That circumstance is indicated in the present Rik also.
+
+<!-- P3403551 -->
+भृगवः (*bhṛgavaḥ*)--भ्रस्जारो हविषां पापानां भर्जका वा (*bhrasjāro haviṣāṃ pāpānāṃ bharjakā vā*) the offerers of oblations, or those who destroy sins. Sayana has explained that they have this name because it means either those who offer oblations or those who destroy sin, and because these sages had both kinds of power. The author of the Nirukta,
+
+<!-- P3403552 -->
+‘अर्चिषि भृगुः संबभूव भृगुर्भ्रज्यमानो न देहे (*arciṣi bhṛguḥ sambabhūva bhṛgurbhrajyamāno na dehe*)’ Bhrigu came into being in the flame; Bhrigu, though being roasted, was not (burnt) in the body. (Nirukta 3-17)
+
+<!-- P3403553 -->
+Bhrigu, born of the flame, though he was inside Agni, was not burnt. Therefore this name: thus the explanation of the word Bhrigu is shown. This wonderful power helps in great sacrificial work and likewise helps in the destruction of sin. In the Shatapatha Brahmana,
+
+<!-- P3403554 -->
+अथांगारैरभ्यूहति (*athāṅgārairabhyūhati*) Then he covers it over with coals. भृगूणामंगिरसां तपसा तस्यध्वमित्येतद्वै तेजिष्ठं तेजो यद्भृग्ंगिरसाग्ं सुतप्तान्यसन्निति तस्मादेनमभ्यूहति (*bhṛgūṇāmaṅgirasāṃ tapasā tasyadhvamityetadvai tejiṣṭhaṃ tejo yadbhṛgṅgirasāgṃ sutaptānyasanniti tasmādenamabhyūhati*) By the austerity of the Bhrigus and Angirases be you made firm; this is the most brilliant brilliance, namely that the Bhrigus and Angirases were well heated; therefore he covers it over. (Shatapatha Brahmana 1-2-1-13)
+
+<!-- P3403555 -->
+In such sentences it is said that those born in the family of Bhrigu, being direct associates of Agni, have extremely radiant splendour, and further,
+
+<!-- P3403556 -->
+अयमिह प्रथमो धायि धातृभिर्होता यजिष्ठो अध्वरेष्वीड्यः (*ayamiha prathamo dhāyi dhātṛbhirhotā yajiṣṭho adhvareṣvīḍyaḥ*) Here this one was first established by the establishers, the Hotr, the best sacrificer, to be praised in the sacrifices; and so on, quoting such sentences of the Taittiriya Samhita (Shatapatha Brahmana 2-3-4-14) and Taittiriya Samhita (1-5-5-31)
+
+<!-- P3403557 -->
+द्वे अग्नेर्जुहोति (*dve agnerjuhoti*) He offers two to Agni. द्विषाद्यजमानो यजमानोऽग्निर्यावानग्निर्या– वत्यस्य मात्रा तावत्यैवैतद्यज्ञाग्ं सग्ंस्थापयतीष्टो यज्ञो भृगु– भिरिष्टोऽग्निराहुतः पिपिर्षु न इति (*dviṣādyajamāno yajamāno 'gniryāvānagniryā– vatyasya mātrā tāvatyaivaitadyajñāgṃ sagṃsthāpayatīṣṭo yajño bhṛgu– bhiriṣṭo 'gnirāhutaḥ pipirṣu na iti*) The sacrificer is twofold; the sacrificer is Agni; as great as is his measure, with just so much he completes this sacrifice; the sacrifice has been performed with the Bhrigus; Agni has been invoked, may he bring us across. (Shatapatha Brahmana 9-5-1-31)
+
+<!-- P3403558 -->
+By such sentences the manner in which the Bhrigus worshipped Agni and performed the sacrifice is also described.
+
+<!-- P3403559 -->
+By the mantra पृथिव्या नाभा भुवनस्य मज्मना ईरिरे (*pṛthivyā nābhā bhuvanasya majmanā īrire*) the manner in which the Bhrigus established Agni is told. Here the phrase पृथिव्या नाभा (*pṛthivyā nābhā*) has been interpreted as the northern altar.
+
+<!-- P3403560 -->
+उत्तरं परिग्राहं परि गृह्णात्येतावती वै पृथिवी यावती वेदिस्तस्या एतावत एव (*uttaraṃ parigrāhaṃ pari gṛhṇātyetāvatī vai pṛthivī yāvatī vedistasyā etāvata eva*) He takes the northern enclosure; as great as the earth is, so great is the altar; just so much of it. (Taittiriya Samhita 2-6-4-3)
+
+<!-- P3403561 -->
+Just as in such sentences of the Samhita the earth is declared to be the altar, so here too it is interpreted in the same way. On such an altar, which is the form of the earth, the Bhrigus gathered the power of all beings and established Agni.
+
+<!-- P3403562 -->
+यद्वेवैतमुत्राहरंति (*yadvevaitamutrāharanti*) And as to their bringing him from yonder: यास्स्तै तान्स्सप्त पुरुषानेकं पुरुषकुर्वन्नयु– मेव स योऽयमग्निश्चीयतेऽथ यामेषां तामूर्ध्वाग्स् श्रियग्ं रसग्ं समुदौहन्नेष स यमेतमुत्राग्निमाहरंति तद्यदेतमुत्राहरंति यैवैशेषाग्ं सप्तानां पुरुषाणां श्रीर्यो रसस्तमेतदूर्ध्वाग्ं समुद्वहंति तनस्यैतच्छिर आत्मायमग्निश्चित आत्मानमेवास्यैतत्संस्कृत्य शिरः प्रति दाति (*yāsstai tānssapta puruṣānekaṃ puruṣakurvannayu– meva sa yo 'yamagniścīyate 'tha yāmeṣāṃ tāmūrdhvāgs śriyagṃ rasagṃ samudauhanneṣa sa yametamutrāgnimāharanti tadyadetamutrāharanti yaivaiśeṣāgṃ saptānāṃ puruṣāṇāṃ śrīryo rasastametadūrdhvāgṃ samudvahanti tanasyaitacchira ātmāyamagniścita ātmānamevāsyaitatsaṃskṛtya śiraḥ prati dāti*) And as to their bringing him from yonder: those seven persons they made into one person; this is that Agni who is piled up; then that splendour and essence of theirs they drew upward together; this is he whom they bring from yonder as Agni; in that they bring him from yonder, the splendour and essence of those seven persons they carry upward together; that is the head of it; the piled Agni is the self; having prepared its self, he places the head upon it. (Shatapatha Brahmana 9-2-3-35)
+
+<!-- P3403563 -->
+By such mantras it is indicated here also that Agni, established on the altar, is explained as the essence of the seven persons who reflect all beings.
+
+<!-- P3403564 -->
+Thus the twenty-third section (khanda).
+
+<!-- P3403565 -->
+Here the twenty-third section is concluded.
+
+<!-- P3403566 -->
+Divider.
+
+<!-- P3403567 -->
+Now the twenty-fourth section (khanda).
+
+<!-- P3403568 -->
+The twenty-fourth section.
+
+<!-- P3403569 -->
+उत स्मैनं वस्त्रमर्थि न तायुमनुक्रोशंति क्षितयो भरेषु (*uta smainaṃ vastramarthi na tāyumanukrośanti kṣitayo bhareṣu*) And men cry out to him in the battles as to a thief seeking a garment, नीचायमानं जसुरिं न श्येनं श्रवश्चाच्छा पशुमं च यूथं (*nīcāyamānaṃ jasuriṃ na śyenaṃ śravaścācchā paśumaṃ ca yūthaṃ*) him who swoops down like a falcon, fame and a herd rich in cattle. (Rigveda Samhita 4-38-5) अपि स्मैनं वस्त्रमथिमिव वस्त्रं वस्तेस्तायुरिति स्तेननाम संस्त्यान– मस्मिन्पापकमिति नैरुक्तास्तस्यतेर्वा स्यादनुक्रोशंति क्षितयः संग्रामेषु भर इति संग्रामनाम भरतेर्वा हरतेर्वा नीचायमानं नीचैरयमाणं नीचैर्निचितं भवत्युच्चैरुच्चितं भवति जस्तमिव श्येनं श्येनः शंसनीयं गच्छति (*api smainaṃ vastramathimiva vastraṃ vastestāyuriti stenanāma saṃstyāna– masminpāpakamiti nairuktāstasyatervā syādanukrośanti kṣitayaḥ saṅgrāmeṣu bhara iti saṅgrāmanāma bharatervā haratervā nīcāyamānaṃ nīcairayamāṇaṃ nīcairnicitaṃ bhavatyuccairuccitaṃ bhavati jastamiva śyenaṃ śyenaḥ śaṃsanīyaṃ gacchati*) Also: "like one who covets a garment"; garment is from the root vas; tayu is a name of a thief, since in him evil is concentrated, so say the etymologists, or it may be from the root tasyati; "the people cry out in the battles"; bhara is a name of battle, from bharati or from harati; "swooping down" means going down low; what is gathered low is gathered, what is gathered high is gathered; "like a falcon that is spent"; the falcon goes to what is praiseworthy. श्रवश्चाच्छा पशुमच्च यूथं (*śravaścācchā paśumacca yūthaṃ*) Fame and a herd rich in cattle. श्रवश्चापि पशुमच्च यूथं प्रशंसां च यूथं च धनं च यूथं चेति वा यूथं यौतेः समायुतं भवति (*śravaścāpi paśumacca yūthaṃ praśaṃsāṃ ca yūthaṃ ca dhanaṃ ca yūthaṃ ceti vā yūthaṃ yauteḥ samāyutaṃ bhavati*) Fame and a herd with cattle, or praise and a herd, or wealth and a herd; yutha (herd) is from the root yu, it is a joined multitude. इंधान एनं जरते साधीः (*indhāna enaṃ jarate sādhīḥ*) Kindling him, the wise one praises. गृणाति (*gṛṇāti*) He praises. मंदी मदंतेः स्तुतिकर्मणः (*mandī madanteḥ stutikarmaṇaḥ*) Mandin is from the root mad, an action of praise. प्रमं– दिने पितुमदर्चता वचः (*pramaṃ– dine pitumadarcatā vacaḥ*) To the praiseworthy one offer praise rich in food. प्रार्चत मंदिने पितुम द्वचो गौर्व्याख्यातः (*prārcata mandine pituma dvaco gaurvyākhyātaḥ*) Offer to the praiseworthy one speech rich in food; gau is explained. 24
+
+<!-- P3403570 -->
+Divider.
+
+<!-- P3403571 -->
+जसुरिः (*jasuriḥ*) (the word jasuri), 51.
+
+<!-- P3403572 -->
+उत स्मैनं वस्त्रमथिं न तायुमनुक्रोशंति क्षितयो भरेषु (*uta smainaṃ vastramathiṃ na tāyumanukrośanti kṣitayo bhareṣu*) And men cry out to him in the battles as to a thief seeking a garment, नीचायमानं जसुरिं न श्येनं श्रवश्चाच्छा पशुमच्च यूथं (*nīcāyamānaṃ jasuriṃ na śyenaṃ śravaścācchā paśumacca yūthaṃ*) him who swoops down like a spent falcon, fame and a herd rich in cattle. (Rigveda Samhita 4-38-5)
+
+<!-- P3403573 -->
+अपि स्मैनं वस्त्रमथिमिव वस्त्रमाथिनं (*api smainaṃ vastramathimiva vastramāthinaṃ*) "Also him, like one who covets a garment", that is, one who seeks a garment. वस्त्रं वस्तेः (*vastraṃ vasteḥ*) Garment is from the root vas. तायुरिति स्तेननाम संस्त्यानमस्मिन् पापकमिति नैरुक्ताः (*tāyuriti stenanāma saṃstyānamasmin pāpakamiti nairuktāḥ*) Tayu is a name of a thief, since in him evil is concentrated, so say the etymologists. तस्यतेर्वा स्यात् (*tasyatervā syāt*) Or it may be from the root tasyati. अनुक्रोशंति क्षितयः संग्रामेषु (*anukrośanti kṣitayaḥ saṅgrāmeṣu*) The people cry out in the battles. भर इति संग्रामनाम भरतेर्वा हरतेर्वा (*bhara iti saṅgrāmanāma bharatervā haratervā*) Bhara is a name of battle, from bharati or from harati. नीचायमानं नीचैरयमाणं नीचैर्निचितं भवत्युच्चैरुच्चितं भवति जस्तमिव श्येनं (*nīcāyamānaṃ nīcairayamāṇaṃ nīcairnicitaṃ bhavatyuccairuccitaṃ bhavati jastamiva śyenaṃ*) Swooping down means going down low; what is gathered low is gathered, what is gathered high is gathered; like a falcon that is spent. श्येनः शंसनीयं गच्छति (*śyenaḥ śaṃsanīyaṃ gacchati*) The falcon goes to what is praiseworthy. श्रवश्चाच्छा पशु– मच्च यूथं (*śravaścācchā paśu– macca yūthaṃ*) Fame and a herd rich in cattle. श्रवश्चापि पशुमच्च यूथं प्रशंसां च यूथं च धनं च यूथं चेति वा (*śravaścāpi paśumacca yūthaṃ praśaṃsāṃ ca yūthaṃ ca dhanaṃ ca yūthaṃ ceti vā*) Fame and a herd with cattle, or praise and a herd, or wealth and a herd. यूथं यौतेः (*yūthaṃ yauteḥ*) Yutha (herd) is from the root yu. समायुतं भवति (*samāyutaṃ bhavati*) It is a joined multitude.
+
+<!-- P3403574 -->
+The meaning of the Rik उत स्मैनं (*uta smainaṃ*) is--
+
+<!-- P3403575 -->
+When a thief steals and carries off the garments of a man, the man who owns the garments, unable to face the thief and in his helpless state, cries out in a voice of distress that he should be rescued in this matter; in the same way people call upon Indra **NOTE** with cries for victory in battle, and so on. The word garment (vastra) is formed from the root वस् (*vas*), meaning to cover, to clothe. तायुः (*tāyuḥ*) means stena, that is, the name of a thief. संस्त्यायनमस्मिन् पापकमिति नैरुक्ताः (*saṃstyāyanamasmin pāpakamiti nairuktāḥ*) the etymologists say that because the evil deeds or sins that a thief commits are settled in him, he is the most sinful. Or the word stena may be formed from the root तस्यति (*tasyati*), meaning to destroy, to ruin; that is, the sense of righteousness may wane in him, and he does not do any good deed out of desire for a better world. क्षितयः (*kṣitayaḥ*) means men. भर (*bhara*) means battle or war. For in this (in war) the warriors take the chief part (bear it, from the root dhr), or ह्रियंते अस्मिन्निति (*hriyante asminniti*) in this battle people's lives are taken away from one another. Therefore battle is also called bhara. श्येनः शंसनीयं गच्छति शीघ्रत्वात् (*śyenaḥ śaṃsanīyaṃ gacchati śīghratvāt*) the falcon goes to what is praiseworthy because of its swiftness; the falcon bird flies swiftly and with dignity, hence it has come to be called shyena. Yutha means a crowd, a herd. A crowd means children, youths, old people, women, men and so on, all mixed together, that is, a gathered mass of people joined together. Or a group of animals, small and large, is also called a herd. Why the example of the falcon is given here: because, not subject to anyone's control (not tied), when it flies from above downward or from below upward, it flies very beautifully with its wings spread out.
+
+<!-- P3403576 -->
+जरते (*jarate*) (the word jarate), 52.
+
+<!-- P3403577 -->
+इंधान एनं जरते स्वाधीः (*indhāna enaṃ jarate svādhīḥ*) Kindling him, the wise one praises. गृणाति (*gṛṇāti*) He praises.
+
+<!-- P3403578 -->
+Here the word जरते (*jarate*) means गृणाति (*gṛṇāti*), that is, he praises.
+
+<!-- P3403579 -->
+दिवस्परि प्रथमं जज्ञे अग्निरस्मद्द्वितीयं परि जातवेदाः (*divaspari prathamaṃ jajñe agnirasmaddvitīyaṃ pari jātavedāḥ*) First Agni was born above the sky; second, from us, as Jatavedas, तृतीयमुप्सु नृमणा अजस्रमिंधान एनं जरते स्वाधीः (*tṛtīyamupsu nṛmaṇā ajasramindhāna enaṃ jarate svādhīḥ*) third in the waters, friendly to men, unceasing; kindling him, the wise one praises.
+
+<!-- P3403580 -->
+(Rigveda Samhita 10-45-1)
+
+<!-- P3403581 -->
+Its meaning is--Agni was born the first time in the heavenly worlds. The second time he was born on the earth in the form of Jatavedas. That same Agni, beneficial to men, was born the third time in the atmosphere, in the forms of lightning and so on. The sage of excellent understanding always praises Agni, causing him to blaze.
+
+<!-- P3403582 -->
+मंदिने (*mandine*) 53 मंदी मंदतेः सुतिकर्मणः (*mandī mandateḥ sutikarmaṇaḥ*) Mandin is from the root mand, an action of praise. प्रमंदने पितुमद- र्चता वचः (*pramandane pitumada- rcatā vacaḥ*) To the one who gladdens offer speech rich in food. प्रार्चत मंदिने पितुमद्वचः (*prārcata mandine pitumadvacaḥ*) Offer to the praiseworthy one speech rich in food.
+
+<!-- P3403583 -->
+मंदिने (*mandine*), that is, स्तुतिकर्मणः (*stutikarmaṇaḥ*) of the action of praise; it means worthy of praise or of being praised.
+
+**Progress note:** Done through PDF page 597
