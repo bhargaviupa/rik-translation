@@ -207,15 +207,7 @@ Derivation (nirvacana) of the passage ⟦ಸುವಾಸ್ತ್ವಾ ಅಧ�
 
 ### Printed p. 1
 
-Om. Śrī 9.
-
 Obeisance to the Great Lord of the Hosts (Gaṇādhipati).
-
-I bow to the elephant-faced one, whom the gods led by Vāgīśa (the Lord of Speech) bow to at the start of every undertaking, and so become successful.
-
-I revere Vidyātīrtha-Maheśvara, whose breath the Vedas are, and who made the whole world out of the Vedas.
-
-The Veda is Śiva and Śiva is the Veda; one who studies the Veda is Sadāśiva. Therefore one should always, with every effort, recite the Veda alone.
 
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 23.
 
@@ -4123,7 +4115,6 @@ In the second Chandoma day, in the Prauga-śastra, of the Vāyavya tṛca, this 
 
 ### Printed p. 96
 
-*(The Pratipadārtha of Ṛk 4 continues:)*
 - the Aṅgirases
 - दीध्यानाः (*dīdhyānāḥ*)—shining
 - उरु (*uru*)—vast

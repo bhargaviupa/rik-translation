@@ -1,36 +1,238 @@
 # Volume 5 cleaning audit
 
 - **removed (draft header / contents table)** (draft line 1): # Rigveda Samhita — Volume 5 (English Translation)
-- **removed (draft header / contents table)** (draft line 3): **Source:** `Rig_Vol5.pdf` (724 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 5** (the Kannada numeral on the title page, PDF p. 1 of the contents block, reads "೫"), "the Fourth Adhyāya o…
-- **removed (draft header / contents table)** (draft line 5): **Relation to earlier volumes:** a direct continuation of Volume 4 (`Rigveda_Samhita_Vol4_English_Translation.md`, Sūktas 33–46, Third Adhyāya, complete). All conventions of Volumes 1–4 carry over unchanged (see `CLAUDE.md`): every Sanskrit…
-- **removed (draft header / contents table)** (draft line 7): **Page numbering:** printed page 1 = PDF page 17 (title page of the Fourth Adhyāya and Sāyaṇa's introduction to Sūkta 47), i.e. **printed page = PDF page − 16** (checked on PDF 18 = printed 2, where the heading of Sūkta 47 stands, and PDF 1…
-- **removed (draft header / contents table)** (draft line 9): **Table of contents (as read from PDF pp. 10–15; page numbers are the printed Kannada numerals, read at 100 dpi — treat as approximate; in Volume 4 they were off by 1–2 pages for some sūktas):**
-- **removed (draft header / contents table)** (draft line 11): | Sūkta | Opening words (as printed) | First printed page | |---|---|---| | 47 | *ayaṃ vāṃ madhumattamaḥ* | 1 | | 48 | *saha vāmena* | 30 | | 49 | *uṣo bhadrebhiḥ* | 91 | | 50 | *ud u tyam* | 106 | | 51 | *abhi tyaṃ meṣam* | 147 | | 52 | *t…
-- **removed (draft header / contents table)** (draft line 30): *(Sūkta numbers were read from small Kannada numerals; 47–61 is fifteen sūktas and follows on from Sūkta 46 of Volume 4. The first words of Sūkta 52 are as read at low resolution — the print reads "ತ್ವಂ ಸುಮೇಷಂ"; to be checked on its page. T…
-- **removed (draft header / contents table)** (draft line 32): **Contents of the Pariśiṣṭa (headings only, as read):** 1. deities of the heavenly region (Dyaus, Varuṇa, Mitra, Sūrya, Savitṛ, Pūṣan, Viṣṇu, Vivasvān, the Ādityas, Uṣas, the Aśvins); 2. deities of the atmosphere (Indra, Trita Āptya, Apāṃ n…
-- **removed (draft header / contents table)** (draft line 34): **Key to abbreviations (PDF 16, as read; the Kannada-script abbreviations are given in IAST with the work's name):**
-- **removed (draft header / contents table)** (draft line 36): | Abbreviation | Work (Sanskrit as printed; Devanagari / IAST / English) | |---|---| | Atha. Saṃ. / Atha. Ve. | अथर्ववेदसंहिता / *atharvavedasaṃhitā* — the Atharvaveda Saṃhitā | | Āpa. Sū. | आपस्तम्बश्रौतसूत्र / *āpastambaśrautasūtra* — Āpa…
-- **removed (draft header / contents table)** (draft line 71): *(The abbreviation letters were read in Kannada script at 100 dpi; the full Kannada names are printed beside them and are the basis of the Sanskrit forms given here. In the Volume 4 text, references to these works were left as "as read [?]"…
-- **removed (draft header / contents table)** (draft line 73): **Changes in print noted at the start of Volume 5:** (a) the title page now reads "Bhāga 5, the Fourth Adhyāya of the First Aṣṭaka"; (b) the heading block of each sūkta (read on printed p. 2) has the same form as in Volume 4 — "Maṇḍala 1 · …
-- **removed (draft header / contents table)** (draft line 75): ---
-- **removed (next-sūkta / next-batch working remark)** (draft line 679): **Beginning of Sūkta 48 (identification only, not translated here; superseded by the Sūkta 48 introduction below, which was re-read from the better scan).** Sāyaṇa's introduction (Kannada script) reads, as I see it: "*saha vāmeneti ṣoḍaśarc…
-- **removed (next-sūkta / next-batch working remark)** (draft line 1026): *(The Sāyaṇa-bhāṣya of Rik 6 begins at the foot of p. 49 and runs on to p. 50; it is written in full with the next batch, from the print, so that no word is given twice from a partial view.)*
-- **removed (next-sūkta / next-batch working remark)** (draft line 1716): **Beginning of Sūkta 49 (identification only, not translated here; superseded by the Sūkta 49 introduction below, re-read from the better scan).** Sāyaṇa's introduction (Kannada script) reads, as I see it: "*uṣo bhadrebhir iti caturṛcaṃ ṣaṣ…
-- **removed (next-sūkta / next-batch working remark)** (draft line 1981): **Beginning of Sūkta 50 (identification only; superseded by the Sūkta 50 section below).** Sāyaṇa's introduction (Kannada script) reads, as I see it: "*udu tyam iti trayodaśarcaṃ saptamaṃ sūktaṃ praskaṇvasyārṣaṃ sūryadevatyaṃ | ādau nava gā…
-- **removed (next-sūkta / next-batch working remark)** (draft line 2878): **Beginning of Sūkta 51 (identification only; superseded by the Sūkta 51 section below).** Sāyaṇa's introduction (Kannada script) reads, as I see it: "*daśame 'nuvāke sapta sūktāni | tatrābhi tyam iti pañcadaśarcaṃ prathamaṃ sūktaṃ | āṅgira…
-- **removed (next-sūkta / next-batch working remark)** (draft line 3270): *(The Pada is on p. 172 and is given with the next batch.)*
-- **removed (next-sūkta / next-batch working remark)** (draft line 3655): *(Reading notes:* evam asyāpi *is clear in the print. The Kauṣītaki legend is read clearly. The grammatical tail begins at the foot of p. 195 with* sma *(lengthened by* nipātasya ca*) and continues on p. 196 — given in the next batch.)*
-- **removed (next-sūkta / next-batch working remark)** (draft line 3944): *(The Pada, on p. 213, is given with the next batch. The print reads "ರಥಮೇಂದ್ರಂ",* ratham endraṃ*.)*
-- **removed (next-sūkta / next-batch working remark)** (draft line 5097): *(Reading note: the print reads "*paśubhir aśvinā aśvayuktena dhanena*", "*aśvinā*: with wealth joined with horses". The grammatical tail, pp. 276–277, begins:* sumanāḥ *(*sormanasī alomoṣasī*, the accent of the last member),* nirundhānaḥ *…
-- **removed (next-sūkta / next-batch working remark)** (draft line 5499): *(The Pada is on p. 298 and is given with the next batch.)*
-- **removed (next-sūkta / next-batch working remark)** (draft line 5938): *(Reading notes: re-read from the print: "*aparāṅmukhena*" ("not turned away") and the last sentence "*tvāṃ pary upari ko vartate na ko 'pīty arthaḥ*" ("who stands above you? no one, is the sense"); "*bhaumā*" is printed "ಭೌಮಾರ್" before "*r…
-- **removed (next-sūkta / next-batch working remark)** (draft line 6009): *(The tail, p. 321 foot: on* etaśam *(*iṇ gatau*, Uṇādi* kaśa* / *iṇas taśan-kaśasunau*, printed "ಉ. ಸೂ. ೩-೧೪೯" (Uṇ. sū. 3-149), with the suffix *taśan*; *guṇa*),* kṛtvye *(*kartavye*, a Vedic letter-change of *kṛtya*; *pṛṣodarādi*) — is ch…
-- **removed (working marker)** (draft line 6346): ## END OF THE USER'S REQUESTED RANGE (Sūktas 51–54)
-- **removed (inside working section)** (draft line 6348): *(Sūkta 55 begins at the head of printed p. 341 = PDF 357; it is not translated in this session.)*
-- **removed (working marker)** (draft line 7563): ## END OF THE USER'S REQUESTED RANGE (Sūktas 55–57)
-- **removed (inside working section)** (draft line 7565): *(On p. 411, just below the closing line, the print begins Sūkta 58, "ಐವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು" — *nū cit sahojāḥ* — with Sāyaṇa's introduction (seven sūktas in the eleventh anuvāka; Sūkta 58 has nine Riks, ṛṣi Nodhas Gautama, deity Agni; the fi…
-- **removed (next-sūkta / next-batch working remark)** (draft line 8130): *(The Pada, on p. 440, is given with the next batch.)*
-- **converted to part heading** (draft line 9472): ## PARIŚIṢṬA (appendix) — printed pp. 531–707, PDF 547–723
-- **removed (closing summary / progress / open flags)** (draft line 11498): **Progress note — Volume 5 is COMPLETE, including the Pariśiṣṭa (Sūktas 47–61 = printed pp. 1–529 = PDF 17–545; Pariśiṣṭa = printed pp. 531–708 = PDF 547–724, all translated at the user's request on 2026-10-06). The header of this file stil…
-- **removed (closing summary / progress / open flags)** (draft line 11500): **Next task (only when the user asks):** rebuild the Volume 5 .docx (pandoc command in CLAUDE.md; check the Devanagari count) and push; update CLAUDE.md "Current position"; then the Volume 6 set-up (`Rig_Vol6.pdf`, 638 pp): confirm basics, …
-- **removed (closing summary / progress / open flags)** (draft line 11502): **Flags (not blockers):** numerals of Brāhmaṇa/Nirukta/Ṛg/Uṇādi/Pāṇini references are [?] throughout Sūktas 58–61; most reference numerals in the Pariśiṣṭa (Kannada small digits) are shown as "?" or as read and are unverified; the missing "…
+- **removed (draft header / contents table)** (draft line 3): ## Preface (Pīṭhike)
+- **removed (draft header / contents table)** (draft line 5): ### Printed p. i
+- **removed (draft header / contents table)** (draft line 7): This part of the Ṛgveda Saṃhitā, which contains the fourth adhyāya of the first aṣṭaka, comprises Sūktas 47–61 of the first Maṇḍala. Of these, the seer of Sūktas 47–50 is the ṛṣi Praskaṇva Kāṇva; of Sūktas 51–57, the ṛṣi Savya Āṅgirasa; and…
+- **removed (draft header / contents table)** (draft line 9): Praskaṇva is the son of the famous ṛṣi Kaṇva. In the Nirukta Yāska says प्रस्कण्वः कण्वस्य पुत्रः कण्वप्रभवो यथा प्राग्रं (*praskaṇvaḥ kaṇvasya putraḥ kaṇvaprabhavo yathā prāgraṃ*) (Ni. 3-17): Praskaṇva is the son of the ṛṣi Kaṇva; he says …
+- **removed (draft header / contents table)** (draft line 11): Little is clear about the ṛṣi Savya, born in the Aṅgiras gotra. The Sūktas seen by this ṛṣi are only Sūktas 51–57 of the first Maṇḍala of the Ṛgveda (72 Ṛks).
+- **removed (draft header / contents table)** (draft line 13): Concerning the ṛṣi Nodhā Gautama, Yāska in his Nirukta, explaining the expression, says नोधा ऋषिर्भवति । नवनं दधाति । स यथा स्तुत्या कामानाविष्णुरुते (*nodhā ṛṣirbhavati | navanaṃ dadhāti | sa yathā stutyā kāmānāviṣṇurute*) (Ni. 4-16). The …
+- **removed (draft header / contents table)** (draft line 15): उपो आदर्शि शुंध्युवो न वक्षो नोधा इवाविरकृत प्रियाणि । अद्मसन्न ससतो बोधयंती शश्वत्तमागात्पुनरेयुषीणां ॥ (*upo ādarśi śuṃdhyuvo na vakṣo nodhā ivāvirakṛta priyāṇi | admasanna sasato bodhayaṃtī śaśvattamāgātpunareyuṣīṇāṃ ‖*) (Ṛ. Saṃ. 1-124-4…
+- **removed (draft header / contents table)** (draft line 18): —so he says, in explaining this reasoning.
+- **removed (draft header / contents table)** (draft line 20): The ṛṣi Nodhā is a son of the ṛṣi Gotama, or a descendant of Gotama. This ṛṣi is famed as the seer of Sūktas 58–64 of the first Maṇḍala of the Ṛksaṃhitā (74 Ṛks), of the 88th Sūkta of the eighth Maṇḍala (6 Ṛks), and of the 93rd Sūkta of the…
+- **removed (draft header / contents table)** (draft line 22): ### Printed p. ii
+- **removed (draft header / contents table)** (draft line 24): तंत्वा वयं पतिमग्ने रयीणां प्रशंसामो मतिभिर्गोतमासः । अशुं न वाजंभरं मर्जयंतः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*taṃtvā vayaṃ patimagne rayīṇāṃ praśaṃsāmo matibhirgotamāsaḥ | aśuṃ na vājaṃbharaṃ marjayaṃtaḥ prātarmakṣū dhiyāvasurjagamyāt ‖*…
+- **removed (draft header / contents table)** (draft line 27): In this and similar Ṛks it is said that they are sons of Gotama and that they praise Agni, the lord of wealth.
+- **removed (draft header / contents table)** (draft line 29): एवा ते हारियोजना सुवृक्तींद्र ब्रह्माणि गोतमासो अक्रन् । ऐषु विश्वपेशसं धियं धाः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*evā te hāriyojanā suvṛktīṃdra brahmāṇi gotamāso akran | aiṣu viśvapeśasaṃ dhiyaṃ dhāḥ prātarmakṣū dhiyāvasurjagamyāt ‖*) (Ṛ.…
+- **removed (draft header / contents table)** (draft line 32): Here it is recited that the Nodhases, sons of Gotama, composed praise addressed to Indra.
+- **removed (draft header / contents table)** (draft line 34): The name of this ṛṣi is indicated in the Ṛgveda Saṃhitā at 1-61-14; 1-62-13; 1-64-1; 1-124-4; in Nirukta 4-16; in the Aitateya Brāhmaṇa 6-18 and other places. In the Pañcaviṃśa Brāhmaṇa (7-10-10; 21-9-12) he is called Kakṣīvata, a descendan…
+- **removed (draft header / contents table)** (draft line 36): Of the Śatarcins, only the three ṛṣis connected with this part are mentioned here. The account of all the seers of this Maṇḍala will be given in detail at the end of this Maṇḍala, that is, in the 14th part of the Ṛ. Saṃ.
+- **removed (draft header / contents table)** (draft line 38): To publish the Ṛgveda Saṃhitā—extremely ancient, extremely profound, extremely vast, and the foundation of all the śāstras—in simple Kannada together with a critical translation is no easy task. Yet with the weighty purpose that all people,…
+- **removed (draft header / contents table)** (draft line 40): Mysore Vikṛti year, Saṃ. A. Āṣāḍha Śu. Ekādaśī (the eleventh day of the bright fortnight of Āṣāḍha) Monday, dated 26-6-50
+- **removed (draft header / contents table)** (draft line 44): Āsthāna Mahāvidvān H. P. Venkata Rao Translator & Editor
+- **removed (draft header / contents table)** (draft line 49): **Source:** `Rig_Vol5.pdf` (724 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 5** (the Kannada numeral on the title page, PDF p. 1 of the contents block, reads "೫"), "the Fourth Adhyāya o…
+- **removed (draft header / contents table)** (draft line 51): **Relation to earlier volumes:** a direct continuation of Volume 4 (`Rigveda_Samhita_Vol4_English_Translation.md`, Sūktas 33–46, Third Adhyāya, complete). All conventions of Volumes 1–4 carry over unchanged (see `CLAUDE.md`): every Sanskrit…
+- **removed (draft header / contents table)** (draft line 53): **Page numbering:** printed page 1 = PDF page 17 (title page of the Fourth Adhyāya and Sāyaṇa's introduction to Sūkta 47), i.e. **printed page = PDF page − 16** (checked on PDF 18 = printed 2, where the heading of Sūkta 47 stands, and PDF 1…
+- **removed (draft header / contents table)** (draft line 55): **Table of contents (as read from PDF pp. 10–15; page numbers are the printed Kannada numerals, read at 100 dpi — treat as approximate; in Volume 4 they were off by 1–2 pages for some sūktas):**
+- **removed (draft header / contents table)** (draft line 57): | Sūkta | Opening words (as printed) | First printed page | |---|---|---| | 47 | *ayaṃ vāṃ madhumattamaḥ* | 1 | | 48 | *saha vāmena* | 30 | | 49 | *uṣo bhadrebhiḥ* | 91 | | 50 | *ud u tyam* | 106 | | 51 | *abhi tyaṃ meṣam* | 147 | | 52 | *t…
+- **removed (draft header / contents table)** (draft line 76): *(Sūkta numbers were read from small Kannada numerals; 47–61 is fifteen sūktas and follows on from Sūkta 46 of Volume 4. The first words of Sūkta 52 are as read at low resolution — the print reads "ತ್ವಂ ಸುಮೇಷಂ"; to be checked on its page. T…
+- **removed (draft header / contents table)** (draft line 78): **Contents of the Pariśiṣṭa (headings only, as read):** 1. deities of the heavenly region (Dyaus, Varuṇa, Mitra, Sūrya, Savitṛ, Pūṣan, Viṣṇu, Vivasvān, the Ādityas, Uṣas, the Aśvins); 2. deities of the atmosphere (Indra, Trita Āptya, Apāṃ n…
+- **removed (draft header / contents table)** (draft line 80): **Key to abbreviations (PDF 16, as read; the Kannada-script abbreviations are given in IAST with the work's name):**
+- **removed (draft header / contents table)** (draft line 82): | Abbreviation | Work (Sanskrit as printed; Devanagari / IAST / English) | |---|---| | Atha. Saṃ. / Atha. Ve. | अथर्ववेदसंहिता / *atharvavedasaṃhitā* — the Atharvaveda Saṃhitā | | Āpa. Sū. | आपस्तम्बश्रौतसूत्र / *āpastambaśrautasūtra* — Āpa…
+- **removed (draft header / contents table)** (draft line 117): *(The abbreviation letters were read in Kannada script at 100 dpi; the full Kannada names are printed beside them and are the basis of the Sanskrit forms given here. In the Volume 4 text, references to these works were left as "as read [?]"…
+- **removed (draft header / contents table)** (draft line 119): **Changes in print noted at the start of Volume 5:** (a) the title page now reads "Bhāga 5, the Fourth Adhyāya of the First Aṣṭaka"; (b) the heading block of each sūkta (read on printed p. 2) has the same form as in Volume 4 — "Maṇḍala 1 · …
+- **removed (draft header / contents table)** (draft line 121): ## Table of Contents
+- **removed (draft header / contents table)** (draft line 123): **47 — The forty-seventh sūkta, beginning ⟦ಆಯಂ ವಾಂ ಮಧುಮತ್ತಮಃ⟧** — p. 1
+- **removed (draft header / contents table)** (draft line 125): The application (viniyoga) of the sūkta — p. 1
+- **removed (draft header / contents table)** (draft line 127): The ṛṣis, deities and metres — p. 2
+- **removed (draft header / contents table)** (draft line 129): The form of the chariot of the Aśvin deities, etc. — p. 7
+- **removed (draft header / contents table)** (draft line 131): **48 — The forty-eighth sūkta, beginning ⟦ಸಹ ವಾಮೇನ⟧** — p. 30
+- **removed (draft header / contents table)** (draft line 133): The application of the sūkta, and the ṛṣis, deities and metres — p. 30
+- **removed (draft header / contents table)** (draft line 135): The nature of the deity Uṣas; the meaning and derivation of the word Uṣas, etc. — p. 32
+- **removed (draft header / contents table)** (draft line 137): Explanation of the meanings of words such as ⟦ಸೂನರೀ⟧, ⟦ಪ್ರಭುಂಜತೀ⟧ and ⟦ಜರಯಂತೀ⟧ — p. 46
+- **removed (draft header / contents table)** (draft line 139): Explanation of the meaning of the word ⟦ಓದತೀ⟧, etc. — p. 51
+- **removed (draft header / contents table)** (draft line 141): Explanation of the words ⟦ಭಾನು⟧ and ⟦ದಿವಿಷ್ಟಿಸು⟧ — p. 61
+- **removed (draft header / contents table)** (draft line 143): Explanation of the word ⟦ವಿಶ್ವವಾರಂ⟧, etc. — p. 77
+- **removed (draft header / contents table)** (draft line 145): **49 — The forty-ninth sūkta, beginning ⟦ಉಷೋ ಭದ್ರೇಭಿಃ⟧** — p. 91
+- **removed (draft header / contents table)** (draft line 147): The application of the sūkta, and the ṛṣis, deities and metres — p. 91
+- **removed (draft header / contents table)** (draft line 149): Explanation of the meaning of the word ⟦ಅರುಣಪ್ಸವಃ⟧ — p. 93
+- **removed (draft header / contents table)** (draft line 151): **50 — The fiftieth sūkta, beginning ⟦ಉದುತ್ಯಂ⟧** — p. 106
+- **removed (draft header / contents table)** (draft line 153): The application of the sūkta, and the ṛṣis, deities and metres — p. 106
+- **removed (draft header / contents table)** (draft line 155): The derivation of the word ⟦ಸೂರ್ಯ⟧, etc. — p. 108
+- **removed (draft header / contents table)** (draft line 157): Explanation of the word ⟦ನಕ್ಷತ್ರ⟧ — p. 111
+- **removed (draft header / contents table)** (draft line 159): Explanation of words such as ⟦ತರಣಿಃ⟧ and ⟦ವಿಶ್ವದರ್ಶತಃ⟧ — p. 118
+- **removed (draft header / contents table)** (draft line 161): Explanation of the word ⟦ಭುರಣ್ಯಂತಂ⟧ — p. 124
+- **removed (draft header / contents table)** (draft line 163): The special application of the ṛk ⟦ಉದ್ವಯಂ ತಮಸಃ⟧, etc. — p. 136
+- **removed (draft header / contents table)** (draft line 165): **51 — The fifty-first sūkta, beginning ⟦ಅಭಿತ್ಯಂ ಮೇಷಂ⟧** — p. 147
+- **removed (draft header / contents table)** (draft line 167): The application of the sūkta — p. 147
+- **removed (draft header / contents table)** (draft line 169): The ṛṣis, deities and metres — p. 148
+- **removed (draft header / contents table)** (draft line 171): The derivation of the form, and the explanation of the meaning, of the word ⟦ಋಭು⟧ — p. 156
+- **removed (draft header / contents table)** (draft line 173): Explanation of the word ⟦ಆದ್ರಿ⟧ — p. 161
+- **removed (draft header / contents table)** (draft line 175): The account of Sipu — p. 168
+- **removed (draft header / contents table)** (draft line 177): The matter of Ṛjiśvan — p. 169
+- **removed (draft header / contents table)** (draft line 179): The matter of Kutsa and Atithigva — p. 173
+- **removed (draft header / contents table)** (draft line 181): The discussion of Śambara — p. 174
+- **removed (draft header / contents table)** (draft line 183): Explanation of the word ⟦ಆರ್ಯ⟧, etc. — p. 183
+- **removed (draft header / contents table)** (draft line 185): The account of the ṛṣi named Uśanāḥ — p. 190
+- **removed (draft header / contents table)** (draft line 187): The matter of Śāryāta, etc. — p. 197
+- **removed (draft header / contents table)** (draft line 189): The account of the woman Vyacayā and of the king Vṛṣaṇaśva — p. 201
+- **removed (draft header / contents table)** (draft line 191): The account of the ṛṣi Kakṣīvān — p. 202
+- **removed (draft header / contents table)** (draft line 193): **52 — The fifty-second sūkta, beginning ⟦ತ್ಯಂ ಸುಮೇಷಂ⟧** — p. 212
+- **removed (draft header / contents table)** (draft line 195): The application of the sūkta, and the ṛṣis, deities and metres — p. 212
+- **removed (draft header / contents table)** (draft line 197): The account of Ekata, Dvita, Trita and Traita — p. 230
+- **removed (draft header / contents table)** (draft line 199): The discussion of Vala — p. 232
+- **removed (draft header / contents table)** (draft line 201): The discussion of how heaven and earth trembled in fear of Indra, etc. — p. 247
+- **removed (draft header / contents table)** (draft line 203): The special application of the ṛk ⟦ತ್ವಂ ಭುವಃ⟧ — p. 257
+- **removed (draft header / contents table)** (draft line 205): **53 — The fifty-third sūkta, beginning ⟦ನ್ಯೂ ೩ ಷು ವಾಚಂ⟧** — p. 264
+- **removed (draft header / contents table)** (draft line 207): The application of the sūkta — p. 264
+- **removed (draft header / contents table)** (draft line 209): The ṛṣis, deities and metres — p. 265
+- **removed (draft header / contents table)** (draft line 211): Explanation of the meanings of the words ⟦ಪುರುಶ್ಚಂದ್ರ⟧ and ⟦ಗೋಅಗ್ರ⟧ — p. 281
+- **removed (draft header / contents table)** (draft line 213): The account of Indra's slaying of the asura named Namuci — p. 287
+- **removed (draft header / contents table)** (draft line 215): Explanation of words such as ⟦ಕರಂಜ⟧, ⟦ಪರ್ಣಯ⟧ and ⟦ಅನನುದ⟧ — p. 292
+- **removed (draft header / contents table)** (draft line 217): The matter of the king Suśravas — p. 295
+- **removed (draft header / contents table)** (draft line 219): The matter of the king Tūrvayāṇa — p. 299
+- **removed (draft header / contents table)** (draft line 221): **54 — The fifty-fourth sūkta, beginning ⟦ಮಾ ನೋ ಅಸ್ಮಿನ್⟧** — p. 303
+- **removed (draft header / contents table)** (draft line 223): The application of the sūkta — p. 303
+- **removed (draft header / contents table)** (draft line 225): The ṛṣis, deities and metres — p. 304
+- **removed (draft header / contents table)** (draft line 227): The details of Indra's battle with the asura Śambara — p. 315
+- **removed (draft header / contents table)** (draft line 229): The matter of Indra's battle with the asura Śuṣṭa — p. 319
+- **removed (draft header / contents table)** (draft line 231): The discussion of Turvaśa, Yadu, Vayya and Turviti — p. 322
+- **removed (draft header / contents table)** (draft line 233): **55 — The fifty-fifth sūkta, beginning ⟦ದಿವಶ್ಚಿತಸ್ಯ⟧** — p. 341
+- **removed (draft header / contents table)** (draft line 235): The application of the sūkta, and the ṛṣis, deities and metres — p. 341
+- **removed (draft header / contents table)** (draft line 237): The word-by-word meaning of the ṛks — p. 343
+- **removed (draft header / contents table)** (draft line 239): **56 — The fifty-sixth sūkta, beginning ⟦ಏಷ ಪ್ರ ಪೂರ್ವೀಃ⟧** — p. 371
+- **removed (draft header / contents table)** (draft line 241): The application of the sūkta — p. 371
+- **removed (draft header / contents table)** (draft line 243): The ṛṣis, deities and metres — p. 372
+- **removed (draft header / contents table)** (draft line 245): **57 — The fifty-seventh sūkta, beginning ⟦ಪ್ರ ಮಂಹಿಷ್ಠಾಯ⟧** — p. 392
+- **removed (draft header / contents table)** (draft line 247): The application of the sūkta — p. 392
+- **removed (draft header / contents table)** (draft line 249): The ṛṣis, deities and metres — p. 393
+- **removed (draft header / contents table)** (draft line 251): Explanation of the time of dawn (Uṣas), etc. — p. 401
+- **removed (draft header / contents table)** (draft line 253): **58 — The fifty-eighth sūkta, beginning ⟦ನೂಚಿತ್ಸಹೋಜಾಃ⟧** — p. 411
+- **removed (draft header / contents table)** (draft line 255): The application of the sūkta — p. 411
+- **removed (draft header / contents table)** (draft line 257): The ṛṣis, deities and metres — p. 412
+- **removed (draft header / contents table)** (draft line 259): The word-by-word meaning, the general meaning, etc. — p. 413
+- **removed (draft header / contents table)** (draft line 261): **59 — The fifty-ninth sūkta, beginning ⟦ವಯಾ ಇದಗ್ನೇ⟧** — p. 439
+- **removed (draft header / contents table)** (draft line 263): Application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 439
+- **removed (draft header / contents table)** (draft line 265): Special application (viniyoga) of the ṛk beginning ⟦ಮೂರ್ಧಾ ದಿವೋ⟧ — p. 443
+- **removed (draft header / contents table)** (draft line 267): Derivation of the form of the word ⟦ವೈಶ್ವಾನರ⟧ — p. 455
+- **removed (draft header / contents table)** (draft line 269): **60 — The sixtieth sūkta, beginning ⟦ವಹ್ನಿಂ ಯಶಸಂ⟧** — p. 461
+- **removed (draft header / contents table)** (draft line 271): Application (viniyoga) of the sūkta — p. 461
+- **removed (draft header / contents table)** (draft line 273): Ṛṣi, deities and metres — p. 462
+- **removed (draft header / contents table)** (draft line 275): Word-by-word meanings, etc. — p. 463
+- **removed (draft header / contents table)** (draft line 277): **61 — The sixty-first sūkta, beginning ⟦ಆಸ್ಮಾ ಇದು⟧** — p. 478
+- **removed (draft header / contents table)** (draft line 279): Application (viniyoga) of the sūkta — p. 478
+- **removed (draft header / contents table)** (draft line 281): Ṛṣi, deities and metres — p. 479
+- **removed (draft header / contents table)** (draft line 283): Explanation of the word ⟦ಕಿಯೇಧಾಃ⟧, etc. — p. 497
+- **removed (draft header / contents table)** (draft line 285): Derivation of the form, meaning, etc. of the word ⟦ವರಾಹ⟧ — p. 501
+- **removed (draft header / contents table)** (draft line 287): Explanation of the meaning of the word ⟦ನೋಧಾ⟧ — p. 522
+- **removed (draft header / contents table)** (draft line 289): About the king named Svatva — p. 525
+- **removed (draft header / contents table)** (draft line 291): ### Appendix (Pariśiṣṭa)
+- **removed (draft header / contents table)** (draft line 293): 1. Deities of the heavenly region — Dyaus — p. 531
+- **removed (draft header / contents table)** (draft line 295): Varuṇa — p. 532
+- **removed (draft header / contents table)** (draft line 297): Mitra — p. 539
+- **removed (draft header / contents table)** (draft line 299): Sūrya — p. 540
+- **removed (draft header / contents table)** (draft line 301): Savitṛ — p. 542
+- **removed (draft header / contents table)** (draft line 303): 6. Pūṣaṇi — p. 547
+- **removed (draft header / contents table)** (draft line 305): Viṣṇu — p. 550
+- **removed (draft header / contents table)** (draft line 307): Vivasvān — p. 555
+- **removed (draft header / contents table)** (draft line 309): The Ādityas — p. 557
+- **removed (draft header / contents table)** (draft line 311): Uṣas — p. 560
+- **removed (draft header / contents table)** (draft line 313): The Aśvin deities — p. 563
+- **removed (draft header / contents table)** (draft line 315): 2. Deities of the atmospheric region — Indra — p. 569
+- **removed (draft header / contents table)** (draft line 317): Trita Āptya — p. 582
+- **removed (draft header / contents table)** (draft line 319): Apāṃ Napāt — p. 585
+- **removed (draft header / contents table)** (draft line 321): Mātariśvan — p. 586
+- **removed (draft header / contents table)** (draft line 323): Ahirbudhnya — p. 588
+- **removed (draft header / contents table)** (draft line 325): Aja Ekapād — p. 588
+- **removed (draft header / contents table)** (draft line 327): Rudra — p. 589
+- **removed (draft header / contents table)** (draft line 329): The Marut deities — p. 593
+- **removed (draft header / contents table)** (draft line 331): Vāyu–Vāta — p. 598
+- **removed (draft header / contents table)** (draft line 333): Parjanya — p. 606
+- **removed (draft header / contents table)** (draft line 335): 3. Deities of the earth — the Rivers — p. 603
+- **removed (draft header / contents table)** (draft line 337): Pṛthivī — p. 605
+- **removed (draft header / contents table)** (draft line 339): Agni — p. 606
+- **removed (draft header / contents table)** (draft line 341): Bṛhaspati — p. 622
+- **removed (draft header / contents table)** (draft line 343): Soma — p. 626
+- **removed (draft header / contents table)** (draft line 345): 4. Deities of abstract (conceptual) form — Tvaṣṭṛ — p. 639
+- **removed (draft header / contents table)** (draft line 347): Viśvakarman–Prajāpati — p. 642
+- **removed (draft header / contents table)** (draft line 349): Manyu, Śraddhā, etc. — p. 644
+- **removed (draft header / contents table)** (draft line 351): Aditi — p. 645
+- **removed (draft header / contents table)** (draft line 353): Diti — p. 648
+- **removed (draft header / contents table)** (draft line 355): 5. Of the female deities — p. 649
+- **removed (draft header / contents table)** (draft line 357): 6. Pairs of deities — p. 651
+- **removed (draft header / contents table)** (draft line 359): 7. Groups of deities — p. 657
+- **removed (draft header / contents table)** (draft line 361): 8. Lower deities — the Ṛbhus — p. 658
+- **removed (draft header / contents table)** (draft line 363): 9. Apsaras women — p. 662
+- **removed (draft header / contents table)** (draft line 365): 10. The Gandharvas — p. 665
+- **removed (draft header / contents table)** (draft line 367): 11. Protective deities — p. 667
+- **removed (draft header / contents table)** (draft line 369): 12. Historical persons — Manu — p. 568
+- **removed (draft header / contents table)** (draft line 371): The Bhṛgus — p. 669
+- **removed (draft header / contents table)** (draft line 373): Atharvan — p. 671
+- **removed (draft header / contents table)** (draft line 375): Dadhyañc — p. 671
+- **removed (draft header / contents table)** (draft line 377): The Aṅgirases — p. 672
+- **removed (draft header / contents table)** (draft line 379): The Virūpas — p. 674
+- **removed (draft header / contents table)** (draft line 381): The Navagvas, the Daśagvas, the Saptarṣis — p. 675
+- **removed (draft header / contents table)** (draft line 383): Atri — p. 676
+- **removed (draft header / contents table)** (draft line 385): Kaṇva, Medhyātithi — p. 677
+- **removed (draft header / contents table)** (draft line 387): Kutsa — p. 678
+- **removed (draft header / contents table)** (draft line 389): Kāvya Uśanā — p. 679
+- **removed (draft header / contents table)** (draft line 391): 13. Animals and inanimate objects — — p. 679
+- **removed (draft header / contents table)** (draft line 393): The horse Dadhikrā — p. 680
+- **removed (draft header / contents table)** (draft line 395): Tārkṣya, Vaidya — p. 681
+- **removed (draft header / contents table)** (draft line 397): Etaśa — p. 682
+- **removed (draft header / contents table)** (draft line 399): The bull — p. 682
+- **removed (draft header / contents table)** (draft line 401): The cow, the goat, the donkey, Saramā — p. 683
+- **removed (draft header / contents table)** (draft line 403): Boar, tortoise, monkey, frog, birds, beasts of prey — p. 684
+- **removed (draft header / contents table)** (draft line 405): Ahi (the serpent) — p. 685
+- **removed (draft header / contents table)** (draft line 407): 14. Physical objects — p. 685
+- **removed (draft header / contents table)** (draft line 409): Herbs and trees — p. 686
+- **removed (draft header / contents table)** (draft line 411): Implements — p. 686
+- **removed (draft header / contents table)** (draft line 413): Weapons, emblems — p. 687
+- **removed (draft header / contents table)** (draft line 415): 15. Deities of sin and piśācīs— — p. 688
+- **removed (draft header / contents table)** (draft line 417): Asuras — p. 688
+- **removed (draft header / contents table)** (draft line 419): Paṇis, Dāsa or Dasyu — p. 689
+- **removed (draft header / contents table)** (draft line 421): Vṛtra — p. 691
+- **removed (draft header / contents table)** (draft line 423): 8 Vala — p. 692
+- **removed (draft header / contents table)** (draft line 425): Arbuda, Viśvarūpa, Svarbhānu, Uraṇa, Śuṣṇa — p. 693
+- **removed (draft header / contents table)** (draft line 427): Śambara, Pipru — p. 694
+- **removed (draft header / contents table)** (draft line 429): Namuci, Dhuni, Cumuri — p. 695
+- **removed (draft header / contents table)** (draft line 431): ⟦ವರ್ಚಿಃ ರಕ್ಷಸಃ⟧ (Varcin and the rakṣasas) — p. 696
+- **removed (draft header / contents table)** (draft line 433): Piśāca, Arāti, Kimidī — p. 698
+- **removed (draft header / contents table)** (draft line 435): 16. Funeral rites— — p. 699
+- **removed (draft header / contents table)** (draft line 437): Ātman (the soul) — p. 700
+- **removed (draft header / contents table)** (draft line 439): Svarga (heaven) — p. 701
+- **removed (draft header / contents table)** (draft line 441): Naraka (hell) — p. 704
+- **removed (draft header / contents table)** (draft line 443): Pitṛs (the Fathers) — p. 705
+- **removed (draft header / contents table)** (draft line 445): Yama — p. 706
+- **removed (draft header / contents table)** (draft line 447): Mṛtyu, Vivasvat, etc. — p. 707
+- **removed (draft header / contents table)** (draft line 449): ---
+- **removed (draft header / contents table)** (draft line 451): ## Preface (Pīṭhike)
+- **removed (draft header / contents table)** (draft line 453): ### Printed p. i
+- **removed (draft header / contents table)** (draft line 455): This part of the Ṛgveda Saṃhitā, which contains the fourth adhyāya of the first aṣṭaka, comprises Sūktas 47–61 of the first Maṇḍala. Of these, the seer of Sūktas 47–50 is the ṛṣi Praskaṇva Kāṇva; of Sūktas 51–57, the ṛṣi Savya Āṅgirasa; and…
+- **removed (draft header / contents table)** (draft line 457): Praskaṇva is the son of the famous ṛṣi Kaṇva. In the Nirukta Yāska says प्रस्कण्वः कण्वस्य पुत्रः कण्वप्रभवो यथा प्राग्रं (*praskaṇvaḥ kaṇvasya putraḥ kaṇvaprabhavo yathā prāgraṃ*) (Ni. 3-17): Praskaṇva is the son of the ṛṣi Kaṇva; he says …
+- **removed (draft header / contents table)** (draft line 459): Little is clear about the ṛṣi Savya, born in the Aṅgiras gotra. The Sūktas seen by this ṛṣi are only Sūktas 51–57 of the first Maṇḍala of the Ṛgveda (72 Ṛks).
+- **removed (draft header / contents table)** (draft line 461): Concerning the ṛṣi Nodhā Gautama, Yāska in his Nirukta, explaining the expression, says नोधा ऋषिर्भवति । नवनं दधाति । स यथा स्तुत्या कामानाविष्णुरुते (*nodhā ṛṣirbhavati | navanaṃ dadhāti | sa yathā stutyā kāmānāviṣṇurute*) (Ni. 4-16). The …
+- **removed (draft header / contents table)** (draft line 463): उपो आदर्शि शुंध्युवो न वक्षो नोधा इवाविरकृत प्रियाणि । अद्मसन्न ससतो बोधयंती शश्वत्तमागात्पुनरेयुषीणां ॥ (*upo ādarśi śuṃdhyuvo na vakṣo nodhā ivāvirakṛta priyāṇi | admasanna sasato bodhayaṃtī śaśvattamāgātpunareyuṣīṇāṃ ‖*) (Ṛ. Saṃ. 1-124-4…
+- **removed (draft header / contents table)** (draft line 466): —so he says, in explaining this reasoning.
+- **removed (draft header / contents table)** (draft line 468): The ṛṣi Nodhā is a son of the ṛṣi Gotama, or a descendant of Gotama. This ṛṣi is famed as the seer of Sūktas 58–64 of the first Maṇḍala of the Ṛksaṃhitā (74 Ṛks), of the 88th Sūkta of the eighth Maṇḍala (6 Ṛks), and of the 93rd Sūkta of the…
+- **removed (draft header / contents table)** (draft line 470): ### Printed p. ii
+- **removed (draft header / contents table)** (draft line 472): तंत्वा वयं पतिमग्ने रयीणां प्रशंसामो मतिभिर्गोतमासः । अशुं न वाजंभरं मर्जयंतः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*taṃtvā vayaṃ patimagne rayīṇāṃ praśaṃsāmo matibhirgotamāsaḥ | aśuṃ na vājaṃbharaṃ marjayaṃtaḥ prātarmakṣū dhiyāvasurjagamyāt ‖*…
+- **removed (draft header / contents table)** (draft line 475): In this and similar Ṛks it is said that they are sons of Gotama and that they praise Agni, the lord of wealth.
+- **removed (draft header / contents table)** (draft line 477): एवा ते हारियोजना सुवृक्तींद्र ब्रह्माणि गोतमासो अक्रन् । ऐषु विश्वपेशसं धियं धाः प्रातर्मक्षू धियावसुर्जगम्यात् ॥ (*evā te hāriyojanā suvṛktīṃdra brahmāṇi gotamāso akran | aiṣu viśvapeśasaṃ dhiyaṃ dhāḥ prātarmakṣū dhiyāvasurjagamyāt ‖*) (Ṛ.…
+- **removed (draft header / contents table)** (draft line 480): Here it is recited that the Nodhases, sons of Gotama, composed praise addressed to Indra.
+- **removed (draft header / contents table)** (draft line 482): The name of this ṛṣi is indicated in the Ṛgveda Saṃhitā at 1-61-14; 1-62-13; 1-64-1; 1-124-4; in Nirukta 4-16; in the Aitateya Brāhmaṇa 6-18 and other places. In the Pañcaviṃśa Brāhmaṇa (7-10-10; 21-9-12) he is called Kakṣīvata, a descendan…
+- **removed (draft header / contents table)** (draft line 484): Of the Śatarcins, only the three ṛṣis connected with this part are mentioned here. The account of all the seers of this Maṇḍala will be given in detail at the end of this Maṇḍala, that is, in the 14th part of the Ṛ. Saṃ.
+- **removed (draft header / contents table)** (draft line 486): To publish the Ṛgveda Saṃhitā—extremely ancient, extremely profound, extremely vast, and the foundation of all the śāstras—in simple Kannada together with a critical translation is no easy task. Yet with the weighty purpose that all people,…
+- **removed (draft header / contents table)** (draft line 488): Mysore Vikṛti year, Saṃ. A. Āṣāḍha Śu. Ekādaśī (the eleventh day of the bright fortnight of Āṣāḍha) Monday, dated 26-6-50
+- **removed (draft header / contents table)** (draft line 492): Āsthāna Mahāvidvān H. P. Venkata Rao Translator & Editor
+- **removed (next-sūkta / next-batch working remark)** (draft line 1098): **Beginning of Sūkta 48 (identification only, not translated here; superseded by the Sūkta 48 introduction below, which was re-read from the better scan).** Sāyaṇa's introduction (Kannada script) reads, as I see it: "*saha vāmeneti ṣoḍaśarc…
+- **removed (next-sūkta / next-batch working remark)** (draft line 1445): *(The Sāyaṇa-bhāṣya of Rik 6 begins at the foot of p. 49 and runs on to p. 50; it is written in full with the next batch, from the print, so that no word is given twice from a partial view.)*
+- **removed (next-sūkta / next-batch working remark)** (draft line 2135): **Beginning of Sūkta 49 (identification only, not translated here; superseded by the Sūkta 49 introduction below, re-read from the better scan).** Sāyaṇa's introduction (Kannada script) reads, as I see it: "*uṣo bhadrebhir iti caturṛcaṃ ṣaṣ…
+- **removed (next-sūkta / next-batch working remark)** (draft line 2400): **Beginning of Sūkta 50 (identification only; superseded by the Sūkta 50 section below).** Sāyaṇa's introduction (Kannada script) reads, as I see it: "*udu tyam iti trayodaśarcaṃ saptamaṃ sūktaṃ praskaṇvasyārṣaṃ sūryadevatyaṃ | ādau nava gā…
+- **removed (next-sūkta / next-batch working remark)** (draft line 3297): **Beginning of Sūkta 51 (identification only; superseded by the Sūkta 51 section below).** Sāyaṇa's introduction (Kannada script) reads, as I see it: "*daśame 'nuvāke sapta sūktāni | tatrābhi tyam iti pañcadaśarcaṃ prathamaṃ sūktaṃ | āṅgira…
+- **removed (next-sūkta / next-batch working remark)** (draft line 3689): *(The Pada is on p. 172 and is given with the next batch.)*
+- **removed (next-sūkta / next-batch working remark)** (draft line 4074): *(Reading notes:* evam asyāpi *is clear in the print. The Kauṣītaki legend is read clearly. The grammatical tail begins at the foot of p. 195 with* sma *(lengthened by* nipātasya ca*) and continues on p. 196 — given in the next batch.)*
+- **removed (next-sūkta / next-batch working remark)** (draft line 4363): *(The Pada, on p. 213, is given with the next batch. The print reads "ರಥಮೇಂದ್ರಂ",* ratham endraṃ*.)*
+- **removed (next-sūkta / next-batch working remark)** (draft line 5516): *(Reading note: the print reads "*paśubhir aśvinā aśvayuktena dhanena*", "*aśvinā*: with wealth joined with horses". The grammatical tail, pp. 276–277, begins:* sumanāḥ *(*sormanasī alomoṣasī*, the accent of the last member),* nirundhānaḥ *…
+- **removed (next-sūkta / next-batch working remark)** (draft line 5918): *(The Pada is on p. 298 and is given with the next batch.)*
+- **removed (next-sūkta / next-batch working remark)** (draft line 6357): *(Reading notes: re-read from the print: "*aparāṅmukhena*" ("not turned away") and the last sentence "*tvāṃ pary upari ko vartate na ko 'pīty arthaḥ*" ("who stands above you? no one, is the sense"); "*bhaumā*" is printed "ಭೌಮಾರ್" before "*r…
+- **removed (next-sūkta / next-batch working remark)** (draft line 6428): *(The tail, p. 321 foot: on* etaśam *(*iṇ gatau*, Uṇādi* kaśa* / *iṇas taśan-kaśasunau*, printed "ಉ. ಸೂ. ೩-೧೪೯" (U. Sū. 3-149), with the suffix *taśan*; *guṇa*),* kṛtvye *(*kartavye*, a Vedic letter-change of *kṛtya*; *pṛṣodarādi*) — is cha…
+- **removed (working marker)** (draft line 6765): ## END OF THE USER'S REQUESTED RANGE (Sūktas 51–54)
+- **removed (inside working section)** (draft line 6767): *(Sūkta 55 begins at the head of printed p. 341 = PDF 357; it is not translated in this session.)*
+- **removed (working marker)** (draft line 7982): ## END OF THE USER'S REQUESTED RANGE (Sūktas 55–57)
+- **removed (inside working section)** (draft line 7984): *(On p. 411, just below the closing line, the print begins Sūkta 58, "ಐವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು" — *nū cit sahojāḥ* — with Sāyaṇa's introduction (seven sūktas in the eleventh anuvāka; Sūkta 58 has nine Riks, ṛṣi Nodhas Gautama, deity Agni; the fi…
+- **removed (next-sūkta / next-batch working remark)** (draft line 8549): *(The Pada, on p. 440, is given with the next batch.)*
+- **converted to part heading** (draft line 9891): ## PARIŚIṢṬA (appendix) — printed pp. 531–707, PDF 547–723
+- **removed (closing summary / progress / open flags)** (draft line 11917): **Progress note — Volume 5 is COMPLETE, including the Pariśiṣṭa (Sūktas 47–61 = printed pp. 1–529 = PDF 17–545; Pariśiṣṭa = printed pp. 531–708 = PDF 547–724, all translated at the user's request on 2026-10-06). The header of this file stil…
+- **removed (closing summary / progress / open flags)** (draft line 11919): **Next task (only when the user asks):** rebuild the Volume 5 .docx (pandoc command in CLAUDE.md; check the Devanagari count) and push; update CLAUDE.md "Current position"; then the Volume 6 set-up (`Rig_Vol6.pdf`, 638 pp): confirm basics, …
+- **removed (closing summary / progress / open flags)** (draft line 11921): **Flags (not blockers):** numerals of Brāhmaṇa/Nirukta/Ṛg/Uṇādi/Pāṇini references are [?] throughout Sūktas 58–61; most reference numerals in the Pariśiṣṭa (Kannada small digits) are shown as "?" or as read and are unverified; the missing "…

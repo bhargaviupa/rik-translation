@@ -4,7 +4,7 @@
 
 *(Translated at the user's request and placed here at the head of the file (in the book it stands between the contents and the Sixth Adhyāya). Kannada prose, rendered in plain English. Printed folios: PDF 7 = i, PDF 8 = ii, PDF 9 = iv, PDF 10 = v, PDF 11 = vi — the folio iii, which was missing from the earlier scan, was added on Nov 28 2026 from the user's own scan of that page (two independent readings; the table of the numbers of Ṛks in each metre, to which p. iv refers as "the table above"). Kannada numerals read from enlarged slices are marked [?] where uncertain.)*
 
-### Page i (PDF 7)
+### Printed p. i
 
 **Pīṭhike.**
 
@@ -16,7 +16,7 @@ In putting the metres in order, only the number of syllables in them is counted.
 
 *yad akṣaraparimāṇaṃ tac chandaḥ* — "That which is a measure of syllables is the metre." *(as printed; the Sanskrit sentence is short and legible; the source it is quoted from is not named on the page).*
 
-### Page ii (PDF 8)
+### Printed p. ii
 
 "Although the chief metres are seven, according to the number of syllables there can be counted fourteen chief metres. The other metres are sub-divisions of these chief metres. The names of the chief metres and the number of syllables in them are given below:
 
@@ -38,7 +38,7 @@ In the metres beginning with Uṣṇik there are four pādas. Two pādas make on
 
 In the Ṛgveda the greater part consists of Ṛks in the Gāyatrī, Triṣṭup and Jagatī [metres]. As stated in the *Chandonukramaṇī* composed by the sage Śaunaka, the number of the different metres and Ṛks in the Ṛgveda (the Śākala recension) is as follows —"
 
-### Page iii (added from the user's scan)
+### Printed p. iii
 
 | Metre | Total number of Ṛks |
 |---|---|
@@ -71,7 +71,7 @@ Some say that in the metre called Dvipadā Virāṭ, which has two pādas, there
 
 It cannot be said that the Ṛks of the Ṛgveda, seen by the sages, have the prescribed number of syllables without any variation at all. In many cases there may be one syllable more or less than the prescribed number. On this subject the sage Kātyāyana has said: ऊनाधिकेनैकेन निचृद्भू-रिजौ । द्वाभ्यां विराट्स्वराजौ ॥ (*ūnādhikenaikena nicṛdbhū-rijau | dvābhyāṃ virāṭsvarājau ‖*) That is, of a Ṛk
 
-### Page iv (PDF 9)
+### Printed p. iv
 
 *(Resuming mid-sentence.)* "…in a pāda, if one syllable is short, it is called *nicṛt*; if it is in excess, *bhurik*. Likewise, if two syllables are short it is called *virāṭ*, if in excess *svarāṭ*. In some contexts a conjunct is counted as two syllables according to the order of pronunciation. In the first pāda of the famous Gāyatrī mantra, which is a Ṛk of the Gāyatrī metre, *tat savitur vareṇyam*, there are only seven syllables, instead of eight. In order to make this good, some think that the conjunct *ṇyaṃ* at the end of the pāda contains two syllables, *ṇi + aṃ* [i.e. *vareṇiyam*]. Since such elisions are needed, the order of the number of syllables is not seen to be observed so strictly. Therefore, since the Gāyatrī mantra has only [23 [?]] syllables, it is called a Ṛk of the *nicṛd-gāyatrī* metre. Likewise, if a Ṛk of the Gāyatrī metre has one syllable in excess, it is called *bhurig-gāyatrī*. And in the Paṅkti metre, by rule there are forty syllables. If two syllables are short — that is, if a Ṛk of the Paṅkti metre has only [38 [?]] syllables — it is called *virāṭ-paṅkti*; and if two syllables are in excess — that is, if there are [42 [?]] syllables — it is called *svarāṭ-paṅkti*. As we have said before, the detailed account of the metres was given in the [twelfth [?]] chapter of the Pūrvapīṭhikā of Ṛg. Saṃ. Part [1 [?]].
 
@@ -83,7 +83,7 @@ The Gāyatrī and other metres described above are very ancient. Even in the Ṛ
 
 *(Digits read from a 230-dpi enlargement: the syllable-counts "23", "38", "42" and the Triṣṭup total "4253" and the chapter/part numbers are small Kannada numerals read with doubt; none is confirmed. The Triṣṭup total is as the Kannada digits seem to read, i.e. four thousand, two hundred and fifty-three, and is quoted from the missing table's context.)*
 
-### Page v (PDF 10)
+### Printed p. v
 
 > अग्नेर्गायत्र्यभवत्सयुग्वोष्णिहया सविता सं बभूव ।
 > अनुष्टुभा सोम उक्थैर्महस्वान् बृहस्पतेर्बृहती वाचमावत् ॥
@@ -110,7 +110,7 @@ The Gāyatrī and other metres described above are very ancient. Even in the Ṛ
 
 To publish in simple Kannada language, with explanation, this Ṛgveda Saṃhitā — most ancient, most profound, most extensive, the root of all the sciences — is not an easy task. Yet with the high aim that learned people and common folk alike may gain growth of knowledge through such a great work and become worthy of the grace of God, the lord of the Karnāṭaka throne, patron of Vedic learning, himself a scholar, beloved of his subjects, devoted to God, Śrī Jayacāmarājendra Wodeyar Bahadur, G.C.B., G.C.S.I., the great ruler, supports this publication, which requires much wealth, by his generous patronage — this must be said to be the merit of the Karnāṭaka people. To such a noble-minded ruler of ours, and to his family, and to the royal prince-daughter [*rājakumārī*] (named with the Gāyatrī, which is counted as most important among the Vedic mantras) — *(the sentence runs on to p. vi)*
 
-### Page vi (PDF 11)
+### Printed p. vi
 
 "…and to all the multitude of the subjects, may the Lord of all, the Vedapuruṣa, grant, in the highest degree, all this-worldly fruits — long life, health, prosperity and every wealth — and the spiritual knowledge that is the highest truth: so I pray.
 
@@ -375,31 +375,7 @@ Discussion of the view that Agni is the friend of the gods — p. 554
 
 ## ॥ षष्ठोऽध्यायः ॥ — THE SIXTH ADHYĀYA OF THE FIRST AṢṬAKA
 
-### Page 1 (PDF 16)
-
-*(Title page of the Sixth Adhyāya; no running head.)*
-
-॥ ॐ ॥ ॥ श्रीः ॥ ॥ श्री महागणाधिपतये नमः ॥ — *Oṃ. Śrīḥ. Śrī mahāgaṇādhipataye namaḥ.* — "Oṃ. Prosperity. Salutation to the glorious Lord of the Gaṇas." *(An Oṃ-emblem stands above.)*
-
-Invocation verses (six lines, printed in a small face and not legible enough at 150 dpi to transcribe letter by letter; they are the same invocation as at the head of the earlier adhyāyas: the verse beginning "*yasya niḥśvasitaṃ vedāḥ…*" is quoted again below). Title block:
-
-> सायणभाष्यसहिता — *sāyaṇabhāṣyasahitā* — "With Sāyaṇa's commentary"
-> ऋग्वेद संहिता — *ṛgveda saṃhitā* — "Ṛgveda Saṃhitā"
-> भाग—७ — *bhāga 7* — "Part 7"
-> ॥ प्रथमाष्टके षष्ठोऽध्यायः ॥ — *prathamāṣṭake ṣaṣṭho 'dhyāyaḥ* — "In the first aṣṭaka, the sixth adhyāya"
-> ॥ ಮೊದಲನೆಯ ಅಷ್ಟಕದಲ್ಲಿ ಆರನೆಯ ಅಧ್ಯಾಯವು ॥ — *modalaneya aṣṭakadalli āraneya adhyāyavu* — "In the first aṣṭaka, the sixth adhyāya."
-
-> यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् ।
-> निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥
-> दशतय्यः पञ्चमोऽयमध्यायो व्याकृतः पुरा ।
-> धीमता सायणार्येण षष्ठोऽध्यायोऽथ वर्ण्यते ॥
-
-*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat |
-nirmame tam ahaṃ vande vidyātīrthamaheśvaram ||
-daśatayyaḥ pañcamo 'yam adhyāyo vyākṛtaḥ purā |
-dhīmatā sāyaṇāryeṇa ṣaṣṭho 'dhyāyo 'tha varṇyate ||*
-
-*Translation:* "Him whose breath the Vedas are, who out of the Vedas fashioned the whole world — to him, Maheśvara, the holy ford of learning, I bow. (Of the *daśatayī*, the ten-fold division) the fifth adhyāya has been explained before; now the sixth adhyāya is described by the wise Sāyaṇa-ārya." *(Reading of the third line, *daśatayyaḥ*, is doubtful [?]; the verse is read as printed.)*
+### Printed p. 1
 
 **Sāyaṇa's introduction to Sūkta 81 (Sanskrit in Kannada script; the first lines on this page; doubtful places [?]):**
 
@@ -407,7 +383,7 @@ dhīmatā sāyaṇāryeṇa ṣaṣṭho 'dhyāyo 'tha varṇyate ||*
 
 *prathame maṇḍale trayodaśānuvāke sapta sūktāni vyākṛtāni | indro madāyeti navarcam aṣṭamaṃ sūktam | atrānukramyate | indro naveti | ṛṣiś cāsya (anu. 12-2) iti paribhāṣayā rahūgaṇaputrasya gotamasyānuvṛtter asya sūktasya sa ṛṣiḥ | pūrvasūkte pāṅktaṃ hīty uktatvāt tuhyādiparibhāṣayedam uttaraṃ ca sūktaṃ* *(the sentence continues on p. 2)*
 
-### Page 2 (PDF 17)
+### Printed p. 2
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -423,15 +399,19 @@ dhīmatā sāyaṇāryeṇa ṣaṣṭho 'dhyāyo 'tha varṇyate ||*
 
 **॥ ओं ॥ — *Oṃ.***
 
+## Sūkta 81 (Maṇḍala 1)
+
 **सूक्त — ८१ (Sūkta 81)**
 
 ॥ मण्डल—१ ॥ अनुवाक—१३ ॥ सूक्त—८१ ॥ — *Maṇḍala 1; Anuvāka 13; Sūkta 81.*
 ॥ अष्टक—१ ॥ अध्याय—६ ॥ वर्ग—१, २, ३ ॥ — *Aṣṭaka 1; Adhyāya 6; Varga 1, 2, 3 (reading confirmed by the user, Nov 4 2026).*
 *Number of Ṛks in the sūkta:* 9. *Ṛṣi:* Gotama Rāhūgaṇa. *Devatā:* Indra. *Chandas:* Paṅkti.
 
-### Page 3 (PDF 18)
+### Printed p. 3
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā".)*
+
+#### Ṛk 1
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.1**
 
@@ -459,7 +439,7 @@ tam in mahatsv ājiṣūtemarbhe havāmahe sa vājeṣu pra no 'viṣat ||1||*
 
 ---
 
-### Page 4 (PDF 19)
+### Printed p. 4
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -497,7 +477,7 @@ tam in mahatsv ājiṣūtemarbhe havāmahe sa vājeṣu pra no 'viṣat ||1||*
 - **मदाय हर्षार्थम्** — "so that Indra may be gladdened; the meaning is that Indra is pleased by our prayer or praises."
 - **शवसे** — "for the increase of Indra's strength. Among the twenty-eight names of strength beginning *ojaḥ, pājaḥ* the word *śavaḥ* is read; so *śavase* means 'for strength'. The form *śavase* is the fourth-case singular of the *s*-ending word *śavas*."
 
-### Page 5 (PDF 20)
+### Printed p. 5
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā".)*
 
@@ -512,7 +492,7 @@ tam in mahatsv ājiṣūtemarbhe havāmahe sa vājeṣu pra no 'viṣat ||1||*
 - **नृभिः** — the third-case plural of the stem *nṛ*; by "sāvekācas tṛtīyādir vibhaktiḥ" (Pā. Sū. 6-1-1) the case-ending would take the udātta, but "na ca anyatarasyām" (Pā. Sū. 6-1-184) makes that optional for *nṛ*-stems before *jhal*-initial endings, so the udātta does not arise.
 - **हवामहे** — the root *hvedh spardhāyāṃ śabde ca* (ह्वेञ्), *bhvādi*; *laṭ*, first person plural; with the preposition *ni, abhi, upa, vi* the *saṃprasāraṇa* of the root would come by "hvaḥ saṃprasāraṇaṃ ca nyabhyupavipu" (Pā. Sū. 3-3-72); here, "hva" being continued, by "bahulaṃ chandasi" the *saṃprasāraṇa* comes even without the preposition; the *v* → *u*, "saṃprasāraṇāc ca" (Pā. Sū. 6-1-184) gives the single prior form; *hu+mahe*; *śap* by "kartari śap"; guṇa by "sārvadhātukārdhadhātukayoḥ" (Pā. Sū. 7-3-84) *o*, then *av* for *o* before the *a* of *śap*: *hava+mahe*; by "ato dīrgho yañi" the lengthening (*havā-mahe*).
 
-### Page 6 (PDF 21)
+### Printed p. 6
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -521,6 +501,8 @@ tam in mahatsv ājiṣūtemarbhe havāmahe sa vājeṣu pra no 'viṣat ||1||*
 - **अविषत्** — the root *ava rakṣaṇe*, *bhvādi*; the *leṭ* (used only in the Veda, in the sense of *vidhi* and the like), the sūtra "liṅarthe leṭ" (लिङर्थे लेट्, Pā. Sū. 3-4-7); by "leṭo 'ḍāṭau" (Pā. Sū. 3-4-94) the augment *aṭ*; by "itaś ca lopaḥ parasmaipadeṣu" (Pā. Sū. 3-4-97) the *i* of the *leṭ* ending *tip* is dropped; by "sib bahulaṃ leṭi" (Pā. Sū. 3-1-68) the *sip* affix of the stem; as *sip* has *p*-mark and *ś*-mark it takes *ārdhadhātuka* designation, so by "ārdhadhātukasyeḍ valādeḥ" (Pā. Sū. 7-3-84) the augment *iṭ*; *av+iṣ+at*, the *s* → *ṣ* after *i*. ||1||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 2
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.2**
 
@@ -540,7 +522,7 @@ asi dabhrasya cid vṛdho yajamānāya śikṣasi sunvate bhūri te vasu ||2||*
 
 ---
 
-### Page 7 (PDF 22)
+### Printed p. 7
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā".)*
 
@@ -578,7 +560,7 @@ asi dabhrasya cid vṛdho yajamānāya śikṣasi sunvate bhūri te vasu ||2||*
 
 "O Indra, you are a hero, you have the strength of an army ; you are the giver of much booty ; though your worshipper is humble you make him great and you bestow riches upon the sacrificer who offers you Soma-libations ; for your wealth is abundant." — as printed.
 
-### Page 8 (PDF 23)
+### Printed p. 8
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -595,7 +577,7 @@ asi dabhrasya cid vṛdho yajamānāya śikṣasi sunvate bhūri te vasu ||2||*
 - **पराददिः** — the root *ḍudāñ dāne*, *juhotyādi*, *ubhayapadī*; *parā* is a preposition; by "ādgamahanajanaḥ kikinau liṭ ca" (आदृगमहनजनः किकिनौ लिट् च, Pā. Sū. 3-2-171) the affixes *ki* and *kin* come after *ā*-ending roots, *ṛ*-ending roots, and *gam, han, jan* in the Veda, and they have the properties of *liṭ*; here, because the root *dā* ends in *ā*, *ki* comes; the *k* of *ki* is dropped as a mark ("lakṣaṇa…"); since it has the *liṭ* property, reduplication of the root; "hrasvaḥ" (Pā. Sū. 7-4-59) shortens the reduplicative; with *dadā + i*, by "āto lopa iṭi ca" (Pā. Sū. 6-4-64) the *ā* is dropped before an *ārdhadhātuka* vowel-initial *kit/ṅit*; being *kṛdanta*, it has the designation *prātipadika*; first-case singular.
 - **वृधः** — the root *vṛdhu vṛddhau*, *bhvādi*; some roots contain the causative sense within themselves though they have no *ṇic* — they are called *antarbhāvitaṇyartha* roots; the root *vṛdh* is also to be taken thus here, according to the context, as 'the one who makes increase'. By "igupadhajñāprīkiraḥ kaḥ" (इगुपधज्ञाप्रीकिरः कः, Pā. Sū. 3-1-134) the affix *ka* after a root with an *ik* penultimate, and after *jñā, prī, kir* *(continued on p. 9)*
 
-### Page 9 (PDF 24)
+### Printed p. 9
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā".)*
 
@@ -605,6 +587,8 @@ asi dabhrasya cid vṛdho yajamānāya śikṣasi sunvate bhūri te vasu ||2||*
 - **सुन्वते** — the root *suñ abhiṣave*, *svādi*; after it, *śatṛ* by "laṭaḥ śatṛśānacāv aprathamāsamānādhikaraṇe" (Pā. Sū. 3-2-124); since *ś* is a mark, *śnu* (the stem-marker) comes; for the *svādi* group *śnu*; as *kṛdanta* it has the *prātipadika* designation. Placed before *sunvat*, fourth-case singular. Here, by "anudāttau suppitau" (Pā. Sū. 3-1-4) the case-ending would be anudātta, but the exception "śatur anumo nadyajādī" (शतुरनुमो नद्यजादी, Pā. Sū. 6-1-173) says that after a *śatṛ* without *num* (here there is no *num*) the case-endings beginning with a vowel after the final-udātta word, such as *śas* and the rest, are udātta; since here *num* is absent, by the affix-accent the final is udātta; hence the fourth-case singular (*ṅe*), being vowel-initial, is udātta. ||2||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 3
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.3**
 
@@ -624,7 +608,7 @@ yukṣvā madacyutā harī kaṃ hanaḥ kaṃ vasau dadho 'smāṁ indra vasau 
 
 ---
 
-### Page 10 (PDF 25)
+### Printed p. 10
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -662,7 +646,7 @@ yukṣvā madacyutā harī kaṃ hanaḥ kaṃ vasau dadho 'smāṁ indra vasau 
 
 "When battles arise, wealth is obtained by the bold one who overcomes the enemies. Therefore, O Indra, destroyer of enemies, yoke to the chariot your horses that subdue the pride of enemies. Destroy the kings who do not worship you, and make the kings who worship you prosperous. Give us abundant wealth."
 
-### Page 11 (PDF 26)
+### Printed p. 11
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā".)*
 
@@ -689,7 +673,7 @@ yukṣvā madacyutā harī kaṃ hanaḥ kaṃ vasau dadho 'smāṁ indra vasau 
 - **युक्ष्व** — the root *yujir yoge*, *rudhādi*, *ubhayapadī*; it contains the causative sense of *ṇic* (the sense of *ṇic* is to be added to the root); *loṭ* in the passive/benedictive sense; *śnam* is the stem-marker for the *rudhādi*, but by "bahulaṃ chandasi" its *luk* arises; by "savābhyāṃ vāmau" (Pā. Sū. 3-491) the *e* of the *se* ending of the middle second person with *ṅit* becomes *va*; the *j* of the root becomes *k* by "coḥ kuḥ" (Pā. Sū. 8-2-30), and *s* after the *k* becomes *ṣ*; *k* + *ṣ* = *kṣ*; *kṣ* is not a separate letter; by "dvyaco 'tastiṅaḥ" (Pā. Sū. 6-3-135) the final *a* of a two-syllabled *tiṅanta* is lengthened in mantras, so here *yukṣvā* is heard long.
 - **हनः** — the root *han hiṃsāgatyoḥ*, *adādi*, *parasmaipadī*; the *leṭ* appears in the sense of *loṭ*; when *sip* arises for the second person singular, as said before (3-1-34), the *aṭ* augment comes for *sip*; with *hanas*, as a *hal* follows, the *s* is dropped and *ru* and visarga arise (the print's reasoning is compressed); the accent of the *tiṅ*: since *ca, vā, hā, aha* …
 
-### Page 12 (PDF 27)
+### Printed p. 12
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -702,13 +686,15 @@ yukṣvā madacyutā harī kaṃ hanaḥ kaṃ vasau dadho 'smāṁ indra vasau 
 
 ---
 
-### Page 13 (PDF 28)
+### Printed p. 13
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā".)*
 
 *Grammar of Rik 81.3, concluded (grammar page, noted briefly):*
 
 - **दधः** — the root *dadha dhāraṇe*, *bhvādi*, *ātmanepadī*; the form is the second person singular of the *leṭ*. In the *ātmanepada* the form would have to be *dadhasva*; but, as said before, by "vyatyayo bahulam" a *parasmaipada* ending has come here instead of the *ātmanepada*; the stem-marker *śap* arrives; the *s* of *sip* becomes *ru* and visarga. ||3||
+
+#### Ṛk 4
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.4**
 
@@ -736,7 +722,7 @@ yukṣvā madacyutā harī kaṃ hanaḥ kaṃ vasau dadho 'smāṁ indra vasau 
 
 *(The bhāṣya runs on to p. 14; the final bracketed word at the page foot is my reconstruction and is uncertain [?].)*
 
-### Page 14 (PDF 29)
+### Printed p. 14
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -778,7 +764,7 @@ yukṣvā madacyutā harī kaṃ hanaḥ kaṃ vasau dadho 'smāṁ indra vasau 
 
 - **क्रत्वा** — *karmaṇā* — "among the twenty-six names of action beginning *apaḥ, apnaḥ* the word *kratu* is read (Ni. 3-9); *kratvā* therefore means 'by action', by the acts such as sacrifices; they say that the power of the gods increases through the oblations offered in the sacrificial acts that men perform."
 
-### Page 15 (PDF 30)
+### Printed p. 15
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā". This page is printed darker and less clear than its neighbours; passages below are read with extra care and flagged where doubtful.)*
 
@@ -796,7 +782,7 @@ yukṣvā madacyutā harī kaṃ hanaḥ kaṃ vasau dadho 'smāṁ indra vasau 
 
 ---
 
-### Page 16 (PDF 31)
+### Printed p. 16
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -806,6 +792,8 @@ yukṣvā madacyutā harī kaṃ hanaḥ kaṃ vasau dadho 'smāṁ indra vasau 
 - **अनुष्वधम्** — *svadhāyām anu* = *anusvadham*: by "avyayaṃ vibhaktisamīpa…" (Pā. Sū. 5-16) the *avyayībhāva* compound in the sense of the case-ending; by "samāsasya" (Pā. Sū. 6-1-253) the compound takes the final-udātta, so it is final-udātta here. ||4||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 5
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.5**
 
@@ -825,7 +813,7 @@ na tvāvāṁ indra kaś cana na jāto na janiṣyate 'ti viśvaṃ vavakṣitha
 
 *ā | paprau | pārthivam | rajaḥ | badbadhe | rocanā | divi | na | tvā-vān | indra | kaḥ | cana | na | jātaḥ | na | janiṣyate | ati | viśvam | vavakṣitha ||5||*
 
-### Page 17 (PDF 32)
+### Printed p. 17
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā". A printer's mark "2 … VOLUME 7" at the foot.)*
 
@@ -862,7 +850,7 @@ na tvāvāṁ indra kaś cana na jāto na janiṣyate 'ti viśvaṃ vavakṣitha
 
 "Indra has filled the Surface of the earth and the firmament with his glory ; he has established the constellations in the sky ; O Indra, no one like you (having such powers as you have) has ever been born or nor will be born. You have sustained the entire Universe." — as printed ("or nor will be born" as printed [sic]).
 
-### Page 18 (PDF 33)
+### Printed p. 18
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -880,7 +868,7 @@ na tvāvāṁ indra kaś cana na jāto na janiṣyate 'ti viśvaṃ vavakṣitha
 
 ---
 
-### Page 19 (PDF 34)
+### Printed p. 19
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 1"; right: "Ṛgvedasaṃhitā".)*
 
@@ -889,7 +877,7 @@ na tvāvāṁ indra kaś cana na jāto na janiṣyate 'ti viśvaṃ vavakṣitha
 - **बद्बधे** — the root *badha bandhane*, *bhvādi*; *liṭ*, ātmanepada, third person singular; when *liṭ* follows, reduplication of the root: *badh+badh+e*; by "halādiḥ śeṣaḥ" (Pā. Sū. 7-4-60) of the reduplicative only the initial consonant should remain; but since by "vyatyayo bahulam" (Pā. Sū. 3-1-84) *vyatyaya* is accepted in the Veda — and as said before, all operations being optional by *yogavibhāga* — the remnant-rule did not operate here; for the *dh* of the reduplicative, by "jhalāṃ jaś jhaśi" (Pā. Sū. 8-4-53) *jastva* gives *d*. By "ata ekahalmadhye 'nādeśāder liṭi" (अत एकहल्मध्येऽनादेशादेर्लिटि, Pā. Sū. 6-4-120), when *liṭ* is the cause, and no substitution has operated at the beginning, a root-vowel *a* between a single consonant on each side takes *e* and the reduplicative is dropped; since here the *a* of the root stands between a conjunct (*dh*-groups), the *e* and the loss of the reduplicative are not to be had. By "anudāttaṃ sarvam apādādau" (Pā. Sū. 8-1-18), since the word stands at the beginning of the pāda, the nighāta arises not; the print mentions that the prohibition of nighāta is there.
 - **त्वावान्** — by "tad asyāsty asmin" (Pā. Sū. 5-1-94) the affix *matup* in the sense 'this has it' or 'it is in this'; but by the *vārttika* "matup-prakaraṇe yuṣmadasmadbhyāṃ chandasi sādṛśya upasaṅkhyānam" the affix *matup* comes in the Veda after *yuṣmad*, *asmad* in the sense of likeness also. When *matup* is added to *yuṣmad* here, the word *yuṣmad* up to *m* [*ma-paryanta*] is replaced by *tva*, by "pratyayottarapadayoś ca" (Pā. Sū. 7-2-98); *tva+ad+mat*; by "śeṣe lopaḥ" (Pā. Sū. 7-2-90) the remainder after *tva* is dropped; by "mādupadhāyāś ca matorvo 'yavādibhyaḥ" (Pā. Sū. 8-2-9) the *m* of *matup* becomes *v* after a stem with *m* or *a* penultimate that is not *yava* etc.; by "ā sarvanāmnaḥ" (Pā. Sū. 6-3-91) the final of a pronoun before *dṛk, dṛś, vatup* is lengthened to *ā*, so *tvā* here; with *u* in the affix, the augment *num* arises for the case-ending of the *sarvanāmasthāna*; by "atvasantasya cādhātoḥ" (Pā. Sū. 6-4-14) the penultimate is lengthened; *tvāvān+t+s*: by "hal-ṅyābbhyo…" (Pā. Sū. 6-1-61) the *su* is dropped, then the final *t* by *saṃyogāntalopa* (which is *asiddha* in the *kāṇḍa*, so *nalopa* by "nalopaḥ prātipadikāntasya", Pā. Sū. 8-2-7, does not arise).
 
-### Page 20 (PDF 35)
+### Printed p. 20
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -899,6 +887,8 @@ na tvāvāṁ indra kaś cana na jāto na janiṣyate 'ti viśvaṃ vavakṣitha
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
+#### Ṛk 6
+
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.6**
 
 > यो अर्यो मर्तभोजनं पराददाति दाशुषे ।
@@ -907,7 +897,7 @@ na tvāvāṁ indra kaś cana na jāto na janiṣyate 'ti viśvaṃ vavakṣitha
 *yo aryo martabhojanaṃ parādadāti dāśuṣe |
 indro asmabhyaṃ śikṣatu vi bhajā bhūri te vasu bhakṣīya tava rādhasaḥ ||6||*
 
-### Page 21 (PDF 36)
+### Printed p. 21
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 2"; right: "Ṛgvedasaṃhitā".)*
 
@@ -948,7 +938,7 @@ indro asmabhyaṃ śikṣatu vi bhajā bhūri te vasu bhakṣīya tava rādhasa�
 
 ---
 
-### Page 22 (PDF 37)
+### Printed p. 22
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -987,7 +977,7 @@ indro asmabhyaṃ śikṣatu vi bhajā bhūri te vasu bhakṣīya tava rādhasa�
 - **शिक्षतु** — "*śikṣatir dānakarmā* (Ni. 3-20): *śikṣatu* means 'let (him) give'."
 - **राधसः** — "*dhana*, wealth. Among the twenty-eight names of wealth beginning *maghaṃ reṇkaḥ* the word *rādhaḥ* is read (Ni. 3-9)."
 
-### Page 23 (PDF 38)
+### Printed p. 23
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 2"; right: "Ṛgvedasaṃhitā".)*
 
@@ -997,7 +987,7 @@ indro asmabhyaṃ śikṣatu vi bhajā bhūri te vasu bhakṣīya tava rādhasa�
 - **दाशुषे** — the root *dāśṛ dāne*, *bhvādi*. By "dāśvān sāhvān mīḍhvāṃś ca" (दाश्वान्साह्वान्मीढ्वाँश्च, Pā. Sū. 6-1-12) these three words are irregular forms (*nipātana*). The *kvasu* affix is prescribed for the root *dāś*; the prohibition of *iṭ* (the augment prescribed for *val*-initial) and the prohibition of reduplication for the root come from the *nipātana* itself. When the fourth-case singular is added to the word *dāśvas*, by "vasoḥ saṃprasāraṇam" (Pā. Sū. 6-4-73) a *saṃprasāraṇa* is effected on the *aṅga* ending in *vasu*, which is called *bha*, since the vowel-initial affix *ṅe* (of the *ac*-initial kind) follows; this *saṃprasāraṇa* is the *ik* letter that takes the place of the *yaṇ*; here the *u* substituted for *v*; before it the *a*, being an *aṭ*, by "saṃprasāraṇāc ca" (Pā. Sū. 6-1-108) takes the single prior form. In *dāśus+e*, by "śāsivasighasīnāṃ ca" (Pā. Sū. 83-60) the *s* in the *i/ku*-group context of *śās, vas, ghas* gets *ṣ*; so here the *s* of *vas* after the *saṃprasāraṇa* becomes *ṣ*; the form *dāśuṣe*.
 - **भक्षीय** — the root *bhaja sevāyām*, *bhvādi*; by "vidhinimantraṇāmantraṇādhīṣṭasaṃpraśnaprārthaneṣu liṅ" (Pā. Sū. 3-3-161) the *liṅ* in the sense of prayer. The benedictive (*āśīrliṅ*) is given the *ārdhadhātuka* designation, but the potential (*vidhiliṅ*) is not, in the world; however, by "chandasy ubhayathā" the affixes prescribed in the section of roots obtain both designations in the Veda; so here the *vidhiliṅ* too has the *ārdhadhātuka* designation; the stem-marker *śap* that is prescribed for the *sārvadhātuka* does not come; for the first person singular, by "iṭo 't" (Pā. Sū. 3-4-106) *at*; by "liṅaḥ sīyuṭ" (Pā. Sū. 4-102) the augment *sīyuṭ* for the *liṅ*; with *bhaj+sīy+a*, by "coḥ kuḥ" (Pā. Sū. 8-2-30) *kutva*, so the *j* becomes *g*; the *g* by *carva* becomes *k*; then *bhak+sīya* *(continues on p. 24)*
 
-### Page 24 (PDF 39)
+### Printed p. 24
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81". This page is printed in a different, blurred type; it is legible but fuzzy.)*
 
@@ -1006,6 +996,8 @@ indro asmabhyaṃ śikṣatu vi bhajā bhūri te vasu bhakṣīya tava rādhasa�
 - **भक्षीय** (continued) — "…by 'khari ca' the *k* of *bhak*, together with the *s*, becomes *kṣ* (the sibilant after a *k*-class letter becomes *ṣ* by the rule of *ṣatva* because *sīyuṭ* is an augment (*āgama*) and takes the properties of the affix by the *āgama* maxim; so "ṣatva" comes after the *kavarga* as said before). The *kṣ* arises from *k* and *ṣ*, so the form *bhakṣīya* is complete. Because the affix is called *ārdhadhātuka*, the loss of the *s* of the *liṅ*, which would have to occur, does not occur. After the augment *sīyuṭ*, the *liṅ* is *valādi* *ārdhadhātuka*; but "ekāca upadeśe 'nudāttāt" (Pā. Sū. 7-2-10) prohibits *iṭ*: the sūtra means that an *ārdhadhātuka* beginning with a *val* consonant does not take *iṭ* after a root that is monosyllabic and *anudātta* by teaching; here the root *bhaj* is both, so *iṭ* does not come. By "āgamā anudāttāḥ", the augment *sīyuṭ* is anudātta, so the affix-accent (*pratyayasvara*), through the *śiti*-rule, remains as the udātta. By "samānavākye nighātayuṣmadasmadādeśā vaktavyāḥ" (the *vārttika* on Pā. Sū. 4-7-14) — the anudātta substitutes of *yuṣmad*/*asmad* occur in the same sentence — here, since the preceding word is not in the same sentence, no anudātta arises. ||6||
 
 *Grammar page, noted briefly.*
+
+#### Ṛk 7
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.7**
 
@@ -1025,7 +1017,7 @@ saṃ gṛbhāya purū śatobhayāhastyā vasu śiśīhi rāya ā bhara ||7||*
 
 ---
 
-### Page 25 (PDF 40)
+### Printed p. 25
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 2"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1061,7 +1053,7 @@ saṃ gṛbhāya purū śatobhayāhastyā vasu śiśīhi rāya ā bhara ||7||*
 
 "Indra, filled with exceeding delight at every draught of Soma juice, and of honest sacrificial acts, will give us herds of cows. O Indra,
 
-### Page 26 (PDF 41)
+### Printed p. 26
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -1085,7 +1077,7 @@ saṃ gṛbhāya purū śatobhayāhastyā vasu śiśīhi rāya ā bhara ||7||*
 - **यूथा** — second-case plural. By "jaśśasoḥ śiḥ" (Pā. Sū. 7-1-20) *śi* arises in place of the first/second plural endings as a whole-substitute; by "śeś chandasi bahulam" (Pā. Sū. 6-1-60) the *śi* is optionally dropped in the Veda.
 - **गवाम्** — by "sāvekācas tṛtīyādir vibhaktiḥ" (Pā. Sū. 61-168) the sixth-case ending would take the udātta; but as an exception the sūtra "nagośvan-sāvavarṇarāḍaṅkruṅkṛdbhyaḥ" [as read: "nagośvansāvavarṇarāḍaṅkruṅkṛdbhyaḥ", Pā. Sū. 6-1-182] is begun: the actions stated before do not occur for these words. So it did not become final-udātta.
 
-### Page 27 (PDF 42)
+### Printed p. 27
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 2"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1100,7 +1092,7 @@ saṃ gṛbhāya purū śatobhayāhastyā vasu śiśīhi rāya ā bhara ||7||*
 
 ---
 
-### Page 28 (PDF 43)
+### Printed p. 28
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -1110,6 +1102,8 @@ saṃ gṛbhāya purū śatobhayāhastyā vasu śiśīhi rāya ā bhara ||7||*
 - **रायः** — the second-case plural of the word *rai*; by "ūḍidaṃ padādyap-pum-rai-dyubhyaḥ" (Pā. Sū. 6-1-176), after those words that are monosyllabic and final-udātta, a case-ending without the *sarvanāmasthāna* designation is udātta; so here *śas* gets the udātta; the rest is anudātta, since the *śit* [affix-accent] rule applies. ||7||
 
 *Grammar page, noted briefly.*
+
+#### Ṛk 8
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.8**
 
@@ -1127,7 +1121,7 @@ vidmā hi tvā purūvasum upa kāmān sasṛjmahe 'thā no 'vitā bhava ||8||*
 
 *mādayasva | sute | sacā | śavase | śūra | rādhase | vidma | hi | tvā | puru-vasum | upa | kāmān | sasṛjmahe | atha | naḥ | avitā | bhava ||8||*
 
-### Page 29 (PDF 44)
+### Printed p. 29
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 2"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1169,7 +1163,7 @@ vidmā hi tvā purūvasum upa kāmān sasṛjmahe 'thā no 'vitā bhava ||8||*
 
 - **सचा** — "*sace sahety arthaḥ* (Ni. 5-6): *sacā* means 'together with'."
 
-### Page 30 (PDF 45)
+### Printed p. 30
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -1190,9 +1184,11 @@ vidmā hi tvā purūvasum upa kāmān sasṛjmahe 'thā no 'vitā bhava ||8||*
 
 ---
 
-### Page 31 (PDF 46)
+### Printed p. 31
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 2"; right: "Ṛgvedasaṃhitā".)*
+
+#### Ṛk 9
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 81.9** *(the last Ṛk of the sūkta)*
 
@@ -1227,7 +1223,7 @@ antar hi khyo janānām aryo vedo adāśuṣāṃ teṣāṃ no veda ā bhara ||
 - **वार्यम्** — "the oblation that all desire"
 - **पुष्यन्ति** —
 
-### Page 32 (PDF 47)
+### Printed p. 32
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 81".)*
 
@@ -1264,7 +1260,7 @@ antar hi khyo janānām aryo vedo adāśuṣāṃ teṣāṃ no veda ā bhara ||
 
 - **ख्यः** — the root *khyā prakathane*, *adādi*; it is also in the sense of seeing. In the Veda the *luṅ*; by "luṅlaṅlṛṅkṣv aḍudāttaḥ" … "luṅlaṅliṭaḥ" (Pā. Sū. 3-4-6) the three *lakāras* come in the Veda in every tense because the sense of the root is connected, so the *luṅ* here is in the sense of the present; when the second person singular is meant, the affix *sip* arises; by "cli luṅi" (Pā. Sū. 2-01-83) *cli* in the *luṅ*; *(continued on p. 33)*
 
-### Page 33 (PDF 48)
+### Printed p. 33
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā". A printer's mark "3 … VOLUME 7" at the foot.)*
 
@@ -1276,7 +1272,7 @@ antar hi khyo janānām aryo vedo adāśuṣāṃ teṣāṃ no veda ā bhara ||
 
 *(There is no closing line "…sūktavu samāptavu" for Sūkta 81 in the print; the next sūkta's title follows directly on this page.)*
 
-## Sūkta 82
+## Sūkta 82 (Maṇḍala 1)
 
 **ಎಂಭತ್ತೆರಡನೆಯ ಸೂಕ್ತವು** — *eṃbhatteraḍaneya sūktavu* — "The eighty-second sūkta."
 
@@ -1292,7 +1288,7 @@ antar hi khyo janānām aryo vedo adāśuṣāṃ teṣāṃ no veda ā bhara ||
 
 ---
 
-### Page 34 (PDF 49)
+### Printed p. 34
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1303,6 +1299,8 @@ antar hi khyo janānām aryo vedo adāśuṣāṃ teṣāṃ no veda ā bhara ||
 ॥ मण्डल—१ ॥ अनुवाक—१३ ॥ सूक्त—८२ ॥ — *Maṇḍala 1; Anuvāka 13; Sūkta 82.*
 ॥ अष्टक—१ ॥ अध्याय—६ ॥ वर्ग—३ ॥ — *Aṣṭaka 1; Adhyāya 6; Varga 3.*
 *Number of Ṛks in the sūkta:* 6. *Ṛṣi:* Gotama Rāhūgaṇa. *Devatā:* Indra. *Chandas:* 1–5 Paṅkti; 6 Jagatī.
+
+#### Ṛk 1
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 82.1**
 
@@ -1322,7 +1320,7 @@ yadā naḥ sūnṛtāvataḥ kara ād arthayāsa id yojā nv indra te harī ||1
 
 *upo iti | su | śṛṇuhi | giraḥ | magha-van | mā | atathā-iva | yadā | naḥ | sūnṛtā-vataḥ | karaḥ | āt | arthayāse | it | yoja | nu | indra | te | harī iti ||1||*
 
-### Page 35 (PDF 50)
+### Printed p. 35
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1354,7 +1352,7 @@ yadā naḥ sūnṛtāvataḥ kara ād arthayāsa id yojā nv indra te harī ||1
 - **हरी** — "horses"
 - **नु योज** — "quickly yoke (to the chariot)."
 
-### Page 36 (PDF 51)
+### Printed p. 36
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1379,7 +1377,7 @@ yadā naḥ sūnṛtāvataḥ kara ād arthayāsa id yojā nv indra te harī ||1
 
 ---
 
-### Page 37 (PDF 52)
+### Printed p. 37
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1389,7 +1387,7 @@ yadā naḥ sūnṛtāvataḥ kara ād arthayāsa id yojā nv indra te harī ||1
 - **अतथा इव** — *tathaiva ācarati, anantaram ācarati* ("he acts just so") — in this sense the verb *tathāti* is formed; "sarvaprātipadikebhyaḥ kvib vā vaktavyaḥ" (the *vārttika*, Kā. 3-1-64) — *kvip* comes after all stems in the sense 'acts like it'; since *kvip* is added in the *sanādi* group, the stem takes the root-designation; *strīyāṃ ktin* — under this heading, by "apratyayāt" (Pā. Sū. 5-3-102) the affix *a* (a *kṛt* affix) comes after a root ending in a *pratyaya*; it ends in *a*, so *ṭāp*; *na tathā iva atathā iva* ("not acting so"); by "tatpuruṣe tulyārtha…" (Pā. Sū. 6-2-2) the accent of the first member remains for the indeclinable-first-member compound.
 - **करः** — the root *ḍukṛñ karaṇe*; *luṅ*, second person singular; *cli* after *luṅ*, for which *sic* would be the substitute; here, by "kṛmṛdṛruhibhyaś chandasi" (Pā. Sū. 3-179) the substitute *aṅ* for *cli*; by "vyatyayo bahulam" the guṇa to the root, though *aṅ* is *ñit*; by "bahulaṃ chandasy amāṅyoge 'pi" (Pā. Sū. 6-4-75) the augment *aṭ* does not come even without *mā*; *kar+a+s* — *ru* and visarga: *karaḥ*. Here one may doubt that the final should be udātta because *aṅ* replaces *cli* … (the print's scholastic discussion is long: it asks whether the root *kṛ*'s *śap*-form is by *vyatyaya* in the *laṅ*, whether "*ḍukṛñ karaṇe*" is read in the *bhvādi* class, and answers that the form *karat, karati* in Pāṇini's sūtra "kaḥ karat karatikṛdhikṛtapeṣu sadite" (Pā. Sū. 8-3-50) shows the root is only in the Veda; the discussion is characterized, not transcribed.) *(continues on p. 38)*
 
-### Page 38 (PDF 53)
+### Printed p. 38
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1401,6 +1399,8 @@ yadā naḥ sūnṛtāvataḥ kara ād arthayāsa id yojā nv indra te harī ||1
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
+#### Ṛk 2
+
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 82.2**
 
 > अक्षन्नमीमदन्त ह्यव प्रिया अधूषत ।
@@ -1409,7 +1409,7 @@ yadā naḥ sūnṛtāvataḥ kara ād arthayāsa id yojā nv indra te harī ||1
 *akṣann amīmadanta hy ava priyā adhūṣata |
 astoṣata svabhānavo viprā naviṣṭhayā matī yojā nv indra te harī ||2||*
 
-### Page 39 (PDF 54)
+### Printed p. 39
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1431,7 +1431,7 @@ astoṣata svabhānavo viprā naviṣṭhayā matī yojā nv indra te harī ||2|
 
 ---
 
-### Page 40 (PDF 55)
+### Printed p. 40
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1474,7 +1474,7 @@ astoṣata svabhānavo viprā naviṣṭhayā matī yojā nv indra te harī ||2|
 - **अक्षन्** — *ada bhakṣaṇe* — "having eaten."
 - **अधूषत** — *atiśayitarasāsvādanena vaktum aśaknuvantaḥ śarīrāṇi akaṃpayan* — "'unable to speak because of the excess of the savour, they made their bodies shake'. Since the food that Indra gave is very tasty, the sense is that they shook their bodies, or their heads, to show their delight and satisfaction on eating it. In the practice of the world, when we are listening to music and the like, the delight that arises in our minds, which we express in words…" *(the sentence runs on to p. 41; split where the print splits it)*
 
-### Page 41 (PDF 56)
+### Printed p. 41
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1490,7 +1490,7 @@ astoṣata svabhānavo viprā naviṣṭhayā matī yojā nv indra te harī ||2|
 - **अक्षन्** — the root *ada bhakṣaṇe*, *adādi*; *luṅ*, third person plural; when *luṅ* or *san* follows, by "luṅsanor ghasl̥" (Pā. Sū. 2-4-33) the root *ad* is replaced by *ghasl̥*; the *l̥* is a mark; by "cli luṅi" (Pā. Sū. 3-1-43) the stem-marker *cli* comes in the *luṅ*, for which, by "mantre ghasa-hvara-ṇaśa-vṛda-…" (Pā. Sū. 2-4-80) the *luk* in the mantra; for the *luṅ* plural ending *jhi*, by "jher jantaḥ" (Pā. Sū. 7-1-3) the substitute *ant*; by "itaś ca" (Pā. Sū. 3-4-100) the final *i* is dropped, leaving *an*; by "sārvadhātukam apit" it is *ñit*; *ghas+an*: by "gamahanajanakhanaghasāṃ lopaḥ kṅity anaṅi" (Pā. Sū. 6-4-98) the penultimate of the root is dropped before the vowel-initial *kit/ṅit* affix; for the *gh* of *ghas*, by *cartva* (the *khar* following) *k* arises, and by "śāsivasighasīnāṃ ca" (Pā. Sū. 8-3-60) the *s* after that *k*-class letter (of these roots) becomes *ṣ*, so *k+ṣ* = *kṣ*; the augment *aṭ* comes because *luṅ* follows; being an augment, it is udātta: *akṣan*, initial-udātta.
 - **अमीमदन्त** — the root *mada tṛptiyoge*, *curādi*; since it is read in the *ākusmīya* group it is regularly *ātmanepadī*; *ṇic* in its own sense; *luṅ*, third person plural, the affix *jha* whose *jh* is replaced by *ant*; *mad+i+ant*: with *luṅ* following, the stem-marker *cli* that would arise generally is replaced by *caṅ* by "ṇiśridrusrubhyaḥ kartari caṅ" (Pā. Sū. 3-1-48); *madi+i+a+nta*: by the *ṇic* as cause, lengthening of the penultimate of the root; by "ṇer aniṭi" (Pā. Sū. 6-4-51) the *ṇi* dropped before *caṅ*; *māda+a+anta*; by "ṇau caṅy upadhāyā hrasvaḥ" (Pā. Sū. 7-4-1) the penultimate of the *aṅga* is shortened; since *caṅ* follows, by "caṅi" (Pā. Sū. 6-1-11) doubling of the root; with the remnant of the *hal*-initial, *mumad+a+anta*; by "sanvallaghuni caṅpare 'nagloṕe" (Pā. Sū. 7-4-93) … *(continues on p. 42)*
 
-### Page 42 (PDF 57)
+### Printed p. 42
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1505,7 +1505,7 @@ astoṣata svabhānavo viprā naviṣṭhayā matī yojā nv indra te harī ||2|
 
 ---
 
-### Page 43 (PDF 58)
+### Printed p. 43
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1514,6 +1514,8 @@ astoṣata svabhānavo viprā naviṣṭhayā matī yojā nv indra te harī ||2|
 - **मती** (concluded) — "the root *man*… takes *ktin* by "striyāṃ ktin" (Pā. Sū. 3-3-94); the nasal is dropped by "anudāttopadeśavanatitanotyādīnām anunāsikalopo jhali kṅiti" (Pā. Sū. 6-4-37), giving the word *mati*; by "ñnityādir nityam" (Pā. Sū. 6-1-197) it would be initial-udātta, being *n*-ending; but in the mantra, by "mantre vṛṣeṣapacamanavidabhūvīrā udāttaḥ" (Pā. Sū. 3-3-96) the affix *ktin* is udātta for these (roots); so the accent of *ktin* is udātta; because of the *śiti*-rule it is final-udātta." ||2||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 3
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 82.3**
 
@@ -1539,7 +1541,7 @@ pra nūnaṃ pūrṇabandhuraḥ stuto yāhi vaśāṁ anu yojā nv indra te har
 
 *Sense:* "In the *Mahāpitṛyajña* this Ṛk, *susandṛśam*, is applied in the worship (*upasthāna*) of the *Āhavanīya* fire; so it is stated in the sūtra: '(he worships) the Āhavanīya with the paṅkti *susandṛśaṃ tvā*' (Ā. Sū. 2-19)."
 
-### Page 44 (PDF 59)
+### Printed p. 44
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1580,7 +1582,7 @@ pra nūnaṃ pūrṇabandhuraḥ stuto yāhi vaśāṁ anu yojā nv indra te har
 
 - *(application)* — "In the *Mahāpitṛyajña* this Ṛk *susandṛśam* has to be used in worshipping the *Āhavanīya* fire; this is explained in the Āśvalāyana Śrauta-sūtra in the sūtra '*āhavanīyaṃ susandṛśaṃ tveti paṅktyā*' (Ā. Sū. 2-19)."
 
-### Page 45 (PDF 60)
+### Printed p. 45
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1599,9 +1601,11 @@ pra nūnaṃ pūrṇabandhuraḥ stuto yāhi vaśāṁ anu yojā nv indra te har
 
 ---
 
-### Page 46 (PDF 61)
+### Printed p. 46
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
+
+#### Ṛk 4
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 82.4**
 
@@ -1638,7 +1642,7 @@ yaḥ pātraṃ hāriyojanaṃ pūrṇam indra ciketati yojā nv indra te harī 
 - **वृषणम्** — "showerer (of desired objects)"
 - **गोविदम्** — "…
 
-### Page 47 (PDF 62)
+### Printed p. 47
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga [?]"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1676,7 +1680,7 @@ and nowhere else. There the bhāṣyakāra explains this word as '*haryor aśvay
 
 *harir asi hāriyojano haryoḥ sthātā vajrasya bhartā pṛśneḥ pretā tasya te deva someṣṭayajuṣaḥ stutastomasya śastrokthasya harivantaṃ grahaṃ gṛhṇāmi harīstha haryor dhānāḥ sahasomā indrāya svāhā ||* (Tai. Saṃ. 1-4-28) — **GLOSS** *(The Taittirīya passage is read with doubt in several words.)*
 
-### Page 48 (PDF 63)
+### Printed p. 48
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1701,7 +1705,7 @@ and nowhere else. There the bhāṣyakāra explains this word as '*haryor aśvay
 
 ---
 
-### Page 49 (PDF 64)
+### Printed p. 49
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā". A printer's mark "4 … VOLUME 7" at the foot.)*
 
@@ -1710,6 +1714,8 @@ and nowhere else. There the bhāṣyakāra explains this word as '*haryor aśvay
 - **चिकेतति** (concluded) — "…the augment *aṭ* comes to the *tiṅ*. For the reduplicative of the first part, by "kuhoś cuḥ" (Pā. Sū. 6-4-62) a *cavarga* letter would arise for the *k*; by the *antaryā* [nearness] principle the *c* arises: *ci-*. By "pugantalaghūpadhasya ca" (Pā. Sū. 7-3-86) the guṇa for the *i* before the *t* — the light penultimate of the *aṅga* — arises. Although "nābhyastasyāci piti sārvadhātuke" (Pā. Sū. 7-3-87) prohibits guṇa of a light penultimate for an *abhyasta* stem when a *pit* *sārvadhātuka* beginning with a vowel follows, here the *vārttika* "bahulaṃ chandasīti vaktavyam" (Pā. Sū. 7-3-87, vārttika 1) means that the prohibition of the light-penultimate guṇa does not arise." ||4||
 
 *Grammar page, noted briefly.*
+
+#### Ṛk 5
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 82.5**
 
@@ -1727,7 +1733,7 @@ tena jāyām upa priyāṃ mandāno yāhy andhaso yojā nv indra te harī ||5||*
 
 *yuktaḥ | te | astu | dakṣiṇaḥ | uta | savyaḥ | śatakrato iti śata-krato | tena | jāyām | upa | priyām | mandānaḥ | yāhi | andhasaḥ | yoja | nu | indra | te | harī iti ||5||*
 
-### Page 50 (PDF 65)
+### Printed p. 50
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1771,7 +1777,7 @@ tena jāyām upa priyāṃ mandāno yāhy andhaso yojā nv indra te harī ||5||*
 - *(application)* — "This Ṛk is recited, with the next Ṛk *yunajmi te*, in the *prasthāna* (sending off) of Indra to his own house — as a *pāgaka-…* (as read, garbled [?])."
 - **दक्षिणः, सव्यः** — "the horses that need to be yoked at the right and left sides of the chariot."
 
-### Page 51 (PDF 66)
+### Printed p. 51
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1790,9 +1796,11 @@ tena jāyām upa priyāṃ mandāno yāhy andhaso yojā nv indra te harī ||5||*
 
 ---
 
-### Page 52 (PDF 67)
+### Printed p. 52
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
+
+#### Ṛk 6
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 82.6** *(the last Ṛk of the sūkta; in the Jagatī metre; it is a Ṛk of six pādas as printed, the refrain "yojā nv indra te harī" being absent)*
 
@@ -1823,7 +1831,7 @@ ut tvā sutāso rabhasā amandiṣuḥ pūṣaṇvān vajrin sam u patny āmada�
 
 *he indra keśinā keśayuktau śikhāvantau te harī tvadīyāv aśvau brahmaṇā stotrarūpeṇa mantreṇa yunajmi | rathe saṃyojayāmi | tena rathenopa pra yāhi | tvadgṛham upagaccha | gabhastyoḥ bāhvor ity arthaḥ | bāhunāmaitat | bāhvor aśvabandhakān raśmīn dadhiṣe | dhārayasva | tvā tvāṃ sutāso yajñe 'bhiṣutāḥ somā rabhasā vegavantaḥ tīvrāḥ kṣipraṃ madakāriṇa ity arthaḥ | udamandiṣuḥ | utkṛṣṭam utkṛṣṭaṃ madayuktam akārṣuḥ | he vajrin atas tvaṃ svagṛhaṃ gatvā pūṣaṇvān | atra pūṣaśabdaḥ puṣṭau vartate | puṣṭir vai pūṣā puṣṭim evāvarunddha iti śruteḥ | somapānajanitayā puṣṭyā yuktaḥ san patnyā*
 
-### Page 53 (PDF 68)
+### Printed p. 53
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 3"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1867,7 +1875,7 @@ ut tvā sutāso rabhasā amandiṣuḥ pūṣaṇvān vajrin sam u patny āmada�
 - **केशिना** — *śikhāvantau* — "(horses) having manes."
 - **गभस्त्योः** — *hastayoḥ* — "in the hands. Among the twelve names of the arms beginning *ayātī, cyavānā*, the word *gabhasti* is read; hence *gabhastyoḥ* means 'in the hands, in the arms'" *(the print's word runs onto p. 54).*
 
-### Page 54 (PDF 69)
+### Printed p. 54
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 82".)*
 
@@ -1882,7 +1890,7 @@ ut tvā sutāso rabhasā amandiṣuḥ pūṣaṇvān vajrin sam u patny āmada�
 - **आमन्दिषुः** — the root *madi stutimodamadasvapnakāntigatiṣu*, *bhvādi*, *ātmanepadī*; by "vyatyayo bahulam" (Pā. Sū. 3-1-85) here the *parasmaipada* affix arises by *vyatyaya*. (The *kārikā* adds: '*supāṃ tiṅ-upagraha-liṅga-nara-…*' — 'by the *vārttika* of *vyatyaya*, the exchange of *upagraha* (voice) is also taken'.) For the plural *jhi*, by "sicaś ca" … "sijabhyastavidibhyaś ca" (Pā. Sū. 3-4-109) the substitute *jus*; of the *jus* only *us* remains; in the *luṅ*, *sic* comes in place of *cli*, and *sic* gets the *valādi*-*iṭ* augment; the *s* of *sic* after the *iṇ* becomes *ṣ*; the augment *aṭ* comes to the root; with *num* for *amad*+*iṣ*+*us*, *ru* and visarga result.
 - **पूषण्वान्** — the root *puṣa puṣṭau*; by "śvannukṣanpūṣaṇ…" (Uṇ. Sū. 2-16) the affix *kanin* is added and the form *pūṣan* is *nipātita* ('irregular'): *nipāta* is that by which, after the later (separate) operation, the formation is accepted in the pronounced form only; in this word the *kanin* affix must be taken in the *bhāva* sense. *Pūṣā asya asti* — 'he who has nourishment (strength)': in the sense of 'this has it' the *matup* by "tad asyāsty asminn iti matup" (Pā. Sū. 5-2-94); *pūṣan+mat* *(continues on p. 55)*
 
-### Page 55 (PDF 70)
+### Printed p. 55
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1895,7 +1903,7 @@ ut tvā sutāso rabhasā amandiṣuḥ pūṣaṇvān vajrin sam u patny āmada�
 
 *(No separate "…sūktavu samāptavu" closing line is printed for Sūkta 82; the title of Sūkta 83 follows directly.)*
 
-## Sūkta 83
+## Sūkta 83 (Maṇḍala 1)
 
 **ಎಂಭತ್ತಮೂರನೆಯ ಸೂಕ್ತವು** — *eṃbhattamūraneya sūktavu* — "The eighty-third sūkta."
 
@@ -1911,7 +1919,7 @@ ut tvā sutāso rabhasā amandiṣuḥ pūṣaṇvān vajrin sam u patny āmada�
 
 ---
 
-### Page 56 (PDF 71)
+### Printed p. 56
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -1923,6 +1931,8 @@ ut tvā sutāso rabhasā amandiṣuḥ pūṣaṇvān vajrin sam u patny āmada�
 अष्टक—१ ॥ अध्याय—६ — *Aṣṭaka 1; Adhyāya 6.*
 *Number of Ṛks in the sūkta:* 6. *Ṛṣi:* Gotama Rāhūgaṇa. *Devatā:* Indra. *Chandas:* Jagatī.
 
+#### Ṛk 1
+
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 83.1**
 
 > अश्वावति प्रथमो गोषु गच्छति सुप्रावीरिन्द्र मर्त्यस्तवोतिभिः ।
@@ -1931,7 +1941,7 @@ ut tvā sutāso rabhasā amandiṣuḥ pūṣaṇvān vajrin sam u patny āmada�
 *aśvāvati prathamo goṣu gacchati suprāvīr indra martyas tavotibhiḥ |
 tam it pṛṇakṣi vasunā bhavīyasā sindhum āpo yathābhito vicetasaḥ ||1||*
 
-### Page 57 (PDF 72)
+### Printed p. 57
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -1971,7 +1981,7 @@ tam it pṛṇakṣi vasunā bhavīyasā sindhum āpo yathābhito vicetasaḥ ||
 - **वसुना** — "with wealth"
 - **पृणक्षि** — "you make filled."
 
-### Page 58 (PDF 73)
+### Printed p. 58
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -1994,7 +2004,7 @@ tam it pṛṇakṣi vasunā bhavīyasā sindhum āpo yathābhito vicetasaḥ ||
 
 ---
 
-### Page 59 (PDF 74)
+### Printed p. 59
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2010,7 +2020,7 @@ tam it pṛṇakṣi vasunā bhavīyasā sindhum āpo yathābhito vicetasaḥ ||
 - **ऊतिभिः** — *ava rakṣaṇe*; "ūtiyūtijūtisātihetikīrtayaś ca" (Pā. Sū. 3-3-97) — the affix *ktin* is *nipātita* in these; after *ava* *ktin* is added to give *ūti*; "jvaratvarasrivyaviyamivamām upadhāyāś ca" (Pā. Sū. 6-4-20) turns the *v* into *ūṭh*; the form is accounted for by the sūtra, but by "ūtiyūtijūti…" it is stated as a *nipātana* for the sake of accent; since *ktin* is *n*-marked it would be initial-udātta by "ñnityādir nityam", but the *nipātana* sets the udātta of the affix aside, so it is final-udātta.
 - **पृणक्षि** — the root *pṛcī saṃparke*, *rudhādi*; *śnam* as the stem-marker; in *pṛnac+si* by the *vārttika* "ṛvarṇānnasya ṇatvaṃ vācyaṃ" the *śnam*'s *n* …; by "coḥ kuḥ" (Pā. Sū. 8-2-30) the *c* becomes *k* *(continues on p. 60)*
 
-### Page 60 (PDF 75)
+### Printed p. 60
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2021,9 +2031,11 @@ tam it pṛṇakṣi vasunā bhavīyasā sindhum āpo yathābhito vicetasaḥ ||
 
 *Grammar page, noted briefly.*
 
-### Page 61 (PDF 76)
+### Printed p. 61
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
+
+#### Ṛk 2
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 83.2**
 
@@ -2050,7 +2062,7 @@ prācair devāsaḥ pra ṇayanti devayuṃ brahmapriyaṃ joṣayante varā iva
 
 ---
 
-### Page 62 (PDF 77)
+### Printed p. 62
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83". The print of this page is rough and in places broken at the right margin; passages affected are marked.)*
 
@@ -2083,7 +2095,7 @@ prācair devāsaḥ pra ṇayanti devayuṃ brahmapriyaṃ joṣayante varā iva
 
 *The Kannada then gives an alternative (*athavā*) construing the Ṛk as addressed to Indra:* "(O Indra) **देवीः** — shining; **आपः न** — like holy waters, flowing into the low places; **होत्रियम्** — the *hotṛ*'s *dhiṣṇya* place; **उप यन्ति** — the deities come (wishing to hear your stotra); and **विततम्** — spread; **रजः यथा** — like the light; **अवः** — downward; **पश्यन्ति** — they look…" *(the end of the entry is cut off at the page foot and completed on p. 63)*.
 
-### Page 63 (PDF 78)
+### Printed p. 63
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā". The print is dark and partly clotted at the right edge.)*
 
@@ -2109,7 +2121,7 @@ prācair devāsaḥ pra ṇayanti devayuṃ brahmapriyaṃ joṣayante varā iva
 - **होत्रियम्** — "(what) belongs to the *hotṛ*: a *camasa* vessel. *Camasa* is the wooden vessel that the priests use in the sacrifice for drinking Soma. For fuller detail see Ṛg. Saṃ. Part 2, p. 412. Although in the Ṛk there is merely *hotriyam* — 'belonging to the *hotṛ*' — without the word *camasa*, the bhāṣyakāra has supplied the word *camasa*."
 - **आपो न देवीरुप यन्ति होत्रियमवः पश्यन्ति** — "In this sentence the word *devāḥ* ('gods') has been supplied. Just as water, in the form of the Soma-juice, comes and joins the *hotṛ*'s *camasa*, so the gaze of the gods, eagerly for the drinking of Soma, falls on the *camasa* filled with Soma-juice — this is the sense."
 
-### Page 64 (PDF 79)
+### Printed p. 64
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2126,7 +2138,7 @@ prācair devāsaḥ pra ṇayanti devayuṃ brahmapriyaṃ joṣayante varā iva
 
 ---
 
-### Page 65 (PDF 80)
+### Printed p. 65
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā". A printer's mark "VOLUME 7" at the foot.)*
 
@@ -2137,9 +2149,11 @@ prācair devāsaḥ pra ṇayanti devayuṃ brahmapriyaṃ joṣayante varā iva
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
-### Page 66 (PDF 81)
+### Printed p. 66
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
+
+#### Ṛk 3
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 83.3**
 
@@ -2168,7 +2182,7 @@ asaṃyatto vrate te kṣeti puṣyati bhadrā śaktir yajamānāya sunvate ||3|
 
 *Sense:* "In the *Pravargya* (rite) at the *abhiṣpa* (…) this Ṛk *adhi dvayoḥ* is used; it is stated in the section *spṛṣṭvodakam*: '*adhi dvayor adadhā ukthyaṃ vacaḥ; śukraṃ te anyad yajataṃ te anyat*' (Ā. Sū. 4-61). This Ṛk is also used at the moving forward of the *havirdhāna* (the two oblation-carts): it is stated: '*yamo iva yatamāne…*; at the time of coming (*yadā etam*) he should begin the half-Ṛk *adhi dvayor adadhā ukthyaṃ vacaḥ*' (Ā. Sū. 4-9). — O Indra, upon the two *havirdhānas* (carts bearing the oblations), you have placed (*adadhāḥ*) an *ukthya*, a śastra-fitting speech (*vacaḥ*), a statement of the form of the mantra *yuñje vām…* and so on. Objection: how can one speech be placed over two *havirdhānas*? The Brāhmaṇa has explained: '*adhi dvayor adadhā ukthyaṃ vacaḥ* — of the two, this third is to be "placed over": the *ukthya* speech; for it is said, "the *ukthya* speech is a rite connected with the sacrifice; by it he prospers the sacrifice"' (Ai. Brā. 1-29). As in the pair of *havirdhānas* one third (cover-piece of *khadira* wood) is placed over both, so one *stotra* is proper for the two. *Uktha* is the śastra related to the sacrifice; a speech suited to it is also sacrificial. Because by that placing the two *havirdhānas*, which are of the nature of the sacrifice, are made into the sacrifice, the sacrifice too is prospered. Of what kind are the two *havirdhānas*? *Yatasrucā* — those in which the *srucs*, the cups (*graha*, *camasa*) and the other vessels are bound together (*yata*). *Mithunā* — existing as a pair, those two pure *havirdhānas* that worship (*saparyataḥ*) you. And further, the sacrificer who has such *havirdhānas*, *asaṃyattaḥ* — not having gone to fight with enemies — dwells (*kṣeti*) in your (*te*) rite (*vrate*); he flourishes (*puṣyati*), is nourished with children and cattle; and for the sacrificer who presses Soma (*sunvate*) in the sacrifice dedicated to you there is *bhadrā śaktiḥ* — auspicious, excellent strength. All this you have done by placing the *ukthya* speech on the two *havirdhānas*." *The grammatical tail* (characterized): *yatasrucā* — root *yamu uparame*, the nasal dropped in the *niṣṭhā*; a *bahuvrīhi* with the first member's accent; in the three words *idam…* the case-ending is *ā* by "supāṃ suluk…"; *saparyataḥ* — *sapara pūjāyām*, *yak* of the *kaṇḍvādi* group; *kṣeti* — *kṣi nivāsagatyoḥ*, *luk* of the stem-marker; *sunvate* — the fourth case in the sense of the sixth, by the statement; the case-ending udātta by "śatur anumaḥ"."
 
-### Page 67 (PDF 82)
+### Printed p. 67
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2197,7 +2211,7 @@ asaṃyatto vrate te kṣeti puṣyati bhadrā śaktir yajamānāya sunvate ||3|
 
 ---
 
-### Page 68 (PDF 83)
+### Printed p. 68
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2214,7 +2228,7 @@ asaṃyatto vrate te kṣeti puṣyati bhadrā śaktir yajamānāya sunvate ||3|
 - **द्वयोः** — *havirdhānayoḥ* — "In the Ṛk there is only the word *dvayoḥ*; the bhāṣyakāra has explained it as *havirdhānayoḥ*, 'of the two *havirdhānas*'. Yāska has given the etymology of the word *havirdhāna*: '*havirdhāne havīṃṣāṃ nidhāne*' — that is, 'the vessel or place in which the oblations — the Soma — are placed: *havirdhāna*'. The word *havirdhāna* is not found anywhere in the Ṛgveda. In the Yajurveda it occurs in mantras in the Taittirīya Saṃhitā (3-1-3.1; 6-2-9-1; 6-2-9-4; 6-2-11-1-4) and so on. There this word conveys the sense of a cart for carrying a load of Soma, or a hut in which the Soma is placed, or a vessel in which the Soma is placed. Soma is loaded into two carts called *havirdhāna*, and a single covering, of *khadira* wood (*bhadi*), is spread over both, and taken from the eastern portion (*prācīnavaṃśa*) to the northern altar. The *bhadi* is made of *darbha* grass. The related sacrificial procedure, being lengthy, and its explanation being unnecessary here, I have not given. See the discussion in the Aitareya Brāhmaṇa (1-29) for the rest."
 - **उक्थ्यं वचः** — "When the covering called *khadira* [*bhadi*, as printed] is placed over the two vessels called *havirdhāna* in which the oblation is kept, the mantra of the form of a śastra that is said. For this the former half of the present Ṛk — *adhi dvayor adadhā ukthyaṃ vaco yatasrucā mithunā yā saparyataḥ* — is recited. One covering is used for covering the two *havirdhānas*; and since the covering is used to join them together, no separate mantras for each of the two *havirdhānas* are used; only one mantra is said. For that reason the expression *ukthyaṃ vacaḥ* — 'a speech in the form of a śastra mantra' — is in the singular. While joining these *havirdhānas*, they recite the mantra *yuje vāṃ brahma pūrvyaṃ namobhir viśloka etu pathyeva sūreḥ | śṛṇvantu viśve amṛtasya putrā āye dhāmāni divyāni tasthuḥ ||* (Ṛ. Saṃ. 10-13-1)" — **GLOSS** *(the gloss is tentative; the verse is garbled in the print at the second pāda).*
 
-### Page 69 (PDF 84)
+### Printed p. 69
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2239,7 +2253,7 @@ asaṃyatto vrate te kṣeti puṣyati bhadrā śaktir yajamānāya sunvate ||3|
 
 - **यतस्रुचा** — *yatāḥ srucau yayos te* ("those two in which the ladles are bound"). The root *yamu uparame*; with the affix *kta*, *yam+ta*; by "anudāttopadeśavanatitanotyādīnām anunāsikalopo jhali kṅiti" (Pā. Sū. 6-4-37) the nasal at the end of the root is dropped, since a *jhal*-initial *kit* affix follows; from the word *yata*, a *bahuvrīhi* compound with *sruc*.
 
-### Page 70 (PDF 85)
+### Printed p. 70
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2255,9 +2269,11 @@ asaṃyatto vrate te kṣeti puṣyati bhadrā śaktir yajamānāya sunvate ||3|
 
 ---
 
-### Page 71 (PDF 86)
+### Printed p. 71
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
+
+#### Ṛk 4
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 83.4**
 
@@ -2283,7 +2299,7 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 
 *Sense:* "When the cows had been carried off by the Paṇis, then the Aṅgirasas — the descendants of Aṅgiras — first of all (*prathamam*), in the beginning, prepared (*dadhire*) *vayas*, food in the form of oblation, for Indra. Afterwards those Aṅgirasas, with their fires kindled (*iddhāgnayaḥ*), offered sacrifice to Indra with *śamyā* — rite, with a good sacrifice — *sukṛtyayā*, with good performance. Those *naraḥ*, leaders of the sacrifice, the Aṅgirasas, obtained (*samavindanta*) all the *bhojana*, wealth, belonging to the Paṇi, an asura of that name — wealth *aśvāvantam* (with horses), *gomantam* (with cows); the word *ā* is in the sense 'and' — and also other kinds of animals besides cows and horses." *The grammatical tail* (characterized): *aṅgirāḥ* — *su* for *jas* by "supāṃ suluk…"; *śamyā* — *śamī* is a name of 'rite' (*karman*): the instrument by which faults are quieted; the root *śama upaśame*, *ghañ* in the sense of instrument, with vṛddhi prohibited (Pā. Sū. 7-3-34); *ṅīṣ* as the word is in the *gaurādi* group; *sukṛtyayā* — a *bahuvrīhi*, with final-udātta by "nañsubhyām"."
 
-### Page 72 (PDF 87)
+### Printed p. 72
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2319,7 +2335,7 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 - **अङ्गिराः** — "the ṛṣis called Aṅgirasas: those descended from the famous ṛṣi named Aṅgiras. They are known as expert in sacrifices. Concerning them we have written many times before; see Ṛgveda Saṃhitā Part 1, p. 640."
 - **शम्या** — *karmaṇā* — "by rites such as sacrifice. Among the twenty-six names of action beginning *apaḥ, apnaḥ* the word *śamī* is read (Ni. 3-1)."
 
-### Page 73 (PDF 88)
+### Printed p. 73
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2340,7 +2356,7 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 
 ---
 
-### Page 74 (PDF 89)
+### Printed p. 74
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2350,6 +2366,8 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 - **सुकृत्यया** — *śobhanaṃ kṛtyaṃ karaṇaṃ yasyāṃ sā sukṛtyā* ("that in which the performance is good"; the act in which the means is good). By "nañsubhyām" (Pā. Sū. 6-2-172) in a *bahuvrīhi* the final member of the compound after *nañ* and *su* is final-udātta, so the word *sukṛtyā* is final-udātta. When the third-case singular *ṭā* is added, by "ājaḥ ṭāpaḥ" [as read: "āṇ nadyāḥ… / ṭāṅasiṅasām inātsyāḥ", Pā. Sū. 7-3-105 the *ā*-ending stem takes *ina* … the substitute *ā* for the *ṭā*, the *ai*… the *ya* replacement; since it precedes an udātta, the case-ending takes svarita on the anudātta." ||4||
 
 *Grammar page, noted briefly; the last entry is read with some doubt; sūtra numerals tentative [?].*
+
+#### Ṛk 5
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 83.5**
 
@@ -2368,7 +2386,7 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 
 *yajñaiḥ | atharvā | prathamaḥ | tate | tataḥ | sūryaḥ | vrata-pāḥ | venaḥ | ā | ajani | ā | gāḥ | ājat | uśanā | kāvyaḥ | sacā | yamasya | jātam | amṛtam | yajāmahe ||5||*
 
-### Page 75 (PDF 90)
+### Printed p. 75
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2407,7 +2425,7 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 
 "When the Paṇi carried off the cows, the ṛṣi named Atharvan, addressing Indra, made sacrifices; by the help of that sacrifice he discovered, before anyone else, the path by which the cows had been carried off. Thereafter Indra, the protector of the rites and radiant, appeared in the form of the Sun to show that path. Atharvan, by this help, got the cows back. At that time Bhṛgu, the son of Kavi, became Indra's helper for destroying the asuras. We worship with sacrifices such a deathless Indra, born to restrain the Rākṣasas."
 
-### Page 76 (PDF 91)
+### Printed p. 76
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2430,7 +2448,7 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 
 ---
 
-### Page 77 (PDF 92)
+### Printed p. 77
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2442,6 +2460,8 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
+#### Ṛk 6
+
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 83.6** *(the last Ṛk of the sūkta)*
 
 > बर्हिर्वा यत्स्वपत्याय वृज्यतेऽर्को वा श्लोकमाघोषते दिवि ।
@@ -2450,7 +2470,7 @@ sarvaṃ paṇeḥ sam avindanta bhojanam aśvāvantaṃ gomantam ā paśuṃ na
 *barhir vā yat svapatyāya vṛjyate 'rko vā ślokam āghoṣate divi |
 grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 
-### Page 78 (PDF 93)
+### Printed p. 78
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2488,7 +2508,7 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 - **इन्द्रः** — "Indra"
 - **रण्यति** — "is gladdened, or makes a sound indicating joy."
 
-### Page 79 (PDF 94)
+### Printed p. 79
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 4"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2510,7 +2530,7 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 - **दिवि** — "for this word the bhāṣyakāra has given the explanation 'in the shining sacrifice'."
 - **ग्रावा** — "the stone used for crushing the Soma plant to extract the juice. *Yatra grāvā vadati* means: the sound that arises as the Soma plant is crushed is pleasing to Indra. The convention of describing the sound of crushing the Soma plant with the stone by the words *grāvā vadati* is seen to be old. In *yatra grāvā vadati tatra gacchataṃ* (Ṛ. Saṃ. 1-135-7) and in other places there are examples."
 
-### Page 80 (PDF 95)
+### Printed p. 80
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 83".)*
 
@@ -2529,7 +2549,7 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 
 ---
 
-### Page 81 (PDF 96)
+### Printed p. 81
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 5"; right: "Ṛgvedasaṃhitā". A printer's mark "6 … VOLUME 7" at the foot.)*
 
@@ -2541,7 +2561,7 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 
 *(No separate closing line "…sūktavu samāptavu" is printed for Sūkta 83; the title of Sūkta 84 follows directly.)*
 
-## Sūkta 84
+## Sūkta 84 (Maṇḍala 1)
 
 **ಎಂಭತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು** — *eṃbhattanālkaneya sūktavu* — "The eighty-fourth sūkta."
 
@@ -2555,7 +2575,7 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 
 **Anuvāda (Kannada):** "*Asāvi soma* — this sūkta is the eleventh in the thirteenth anuvāka. There are twenty Ṛks in it. The Anukramaṇikā says '*asāvi viṃśatiḥ ṣaḷanuṣṭubha uṣṇihaḥ paṅktigāyatrītriṣṭubhas tṛcāḥ prāgātha*'. That is: the first six Ṛks of this sūkta are in the *anuṣṭubh* metre; from seven, three Ṛks are in *uṣṇik*; from ten, three Ṛks in *paṅkti*; from thirteen, three Ṛks in *gāyatrī*; from sixteen, three Ṛks in *triṣṭubh*; the nineteenth Ṛk is in *bṛhatī* and the twentieth in *satobṛhatī*. The ṛṣi of this sūkta is Gotama; the deity is Indra; the application of the sūkta follows from the sense. In the *Ṣoḍaśin-śastra* mantras (*avihṛta*) the first six Ṛks (two triads) are to be recited as *stotriya* mantras, as explained in the Āśvalāyana Śrauta-sūtra by the sūtra '*atha ṣoḍaśi: asāvi soma indra te iti stotriyānurūpau*'; and also in the *Abhiplava* and *Ṣaḍaha* sacrifices the sage called *Acchāvāka*, in the third-pressing rite, may optionally recite these two triads — the first six Ṛks — as *stotriya* mantras in the *ukthya-śastra*; this is indicated in the section *ayūṣu* of the Āśvalāyana Śrauta-sūtra by the sūtra '*asāvi soma indra te imam indra sutaṃ piba*'." *(the Sanskrit and Kannada differ slightly in the sūtra citations; recorded as printed)*
 
-### Page 82 (PDF 97)
+### Printed p. 82
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -2567,6 +2587,8 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 ॥ अष्टक—१ ॥ अध्याय—६ ॥ वर्ग—५, ६, ७, ८ ॥ — *Aṣṭaka 1; Adhyāya 6; Varga 5, 6, 7, 8.*
 *Number of Ṛks in the sūkta:* 20. *Ṛṣi:* Gotama Rāhūgaṇa. *Devatā:* Indra. *Chandas:* 1–6 Anuṣṭubh; 7–9 Uṣṇih; 10–12 Paṅkti; 13–15 Gāyatrī; 16–18 Triṣṭubh; 19 Bṛhatī; 20 Satobṛhatī.
 
+#### Ṛk 1
+
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.1**
 
 > असावि सोम इन्द्र ते शविष्ठ धृष्णवा गहि ।
@@ -2575,7 +2597,7 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 *asāvi soma indra te śaviṣṭha dhṛṣṇav ā gahi |
 ā tvā pṛṇaktv indriyaṃ rajaḥ sūryo na raśmibhiḥ ||1||*
 
-### Page 83 (PDF 98)
+### Printed p. 83
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 5"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2620,7 +2642,7 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 
 ---
 
-### Page 84 (PDF 99)
+### Printed p. 84
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -2639,11 +2661,13 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
-### Page 85 (PDF 100)
+### Printed p. 85
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 5"; right: "Ṛgvedasaṃhitā".)*
 
 *Grammar of Rik 84.1, concluded:* "…the *m* [being] in the position of a *siddha* (as if existing), since it is not preceded by *a*, no loss of *hi* arises." ||1||
+
+#### Ṛk 2
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.2**
 
@@ -2680,7 +2704,7 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 - **हरी** — "(his) horses"
 - **उप वहतः** — "bring (carrying him)."
 
-### Page 86 (PDF 101)
+### Printed p. 86
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -2704,9 +2728,11 @@ grāvā yatra vadati kārur ukthyas tasyed indro abhipitveṣu raṇyati ||6||*
 
 ---
 
-### Page 87 (PDF 102)
+### Printed p. 87
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 5"; right: "Ṛgvedasaṃhitā".)*
+
+#### Ṛk 3
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.3**
 
@@ -2751,7 +2777,7 @@ arvācīnaṃ su te mano grāvā kṛṇotu vagnunā ||3||*
 
 "O Indra, slayer of Vṛtra, we have yoked your horses to your chariot with mantras. Mount that chariot. May the stone that presses the Soma juice, by the pleasing sound it makes in pressing the juice, turn your mind completely towards us."
 
-### Page 88 (PDF 103)
+### Printed p. 88
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -2772,9 +2798,11 @@ arvācīnaṃ su te mano grāvā kṛṇotu vagnunā ||3||*
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
-### Page 89 (PDF 104)
+### Printed p. 89
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 5"; right: "Ṛgvedasaṃhitā".)*
+
+#### Ṛk 4
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 4.6**
 
@@ -2822,7 +2850,7 @@ arvācīnaṃ su te mano grāvā kṛṇotu vagnunā ||3||*
 
 ---
 
-### Page 90 (PDF 105)
+### Printed p. 90
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -2843,7 +2871,7 @@ arvācīnaṃ su te mano grāvā kṛṇotu vagnunā ||3||*
 
 - **ज्येष्ठम्** — after the word *praśasya*, in the sense of excess, the affix *iṣṭhan* by "atiśāyane tamabiṣṭhanau" (Pā. Sū. 5-3-55). "Praśasyasya śraḥ" (Pā. Sū. 5-3-60) — the continuing sense of "ajādī guṇavacanād eva" — the sense 'beginning with a vowel' continues; when an affix beginning with a vowel follows, *śra* is the substitute for *praśasya*. By "jyaś ca" (Pā. Sū. 5-3-61) when *iṣṭhan* or *īyasun* follows, *jya* is the substitute for *praśasya*: *jya+iṣṭha*; by "yasyeti ca" (Pā. Sū. 6-4-148) the dropping of *a* would be obtained, but by "prakṛtyaikāc" (Pā. Sū. 6-4-163) a monosyllabic stem keeps its natural form before *iṣṭhan*, etc.; thus no alteration occurs. This *prakṛtibhāva*, it is stated in the bhāṣya, is enjoined to override all the elisions in the *taddhita* section. When guṇa (of *jya*+*iṣṭha*) is made, *jyeṣṭha* results.
 
-### Page 91 (PDF 106)
+### Printed p. 91
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 5"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2855,6 +2883,8 @@ arvācīnaṃ su te mano grāvā kṛṇotu vagnunā ||3||*
 - **त्वा** — *tvām*: by "dvitīyāyāṃ ca" (Pā. Sū. 8-1-23) the substitutes *tvā* and *mā* come for *yuṣmad* and *asmad* in the second case; so here for *yuṣmad* in the second case the substitute *tvā*. ||4||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 5
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.5**
 
@@ -2873,7 +2903,7 @@ sutā amatsur indavo jyeṣṭhaṃ namasyatā sahaḥ ||5||*
 
 *(The print joins* namasyata *and* sahaḥ *as* namasyatā *in the Saṃhitā by the lengthening of the final.)*
 
-### Page 92 (PDF 107)
+### Printed p. 92
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84". **This page is badly degraded in the source: the print is blurred and clotted, as if reproduced from a poor copy. The Sanskrit of the bhāṣya below is therefore given only where I could read it, with [?] throughout; the Kannada parts (Pratipadārtha, Bhāvārtha, Special Topics) are legible enough to give in sense.**)*
 
@@ -2916,7 +2946,7 @@ sutā amatsur indavo jyeṣṭhaṃ namasyatā sahaḥ ||5||*
 
 ---
 
-### Page 93 (PDF 108)
+### Printed p. 93
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 5"; right: "Ṛgvedasaṃhitā".)*
 
@@ -2927,13 +2957,15 @@ sutā amatsur indavo jyeṣṭhaṃ namasyatā sahaḥ ||5||*
 - **नमस्यत** — a denominative; by "namovarivaścitraṅaḥ kyac" (Pā. Sū. 3-1-19) — the word *karaṇa* ('doing') continues — the affix *kyac* comes after *namas*, *varivas*, *citraṅ* in the senses of worship, service, wonder respectively; since *kyac* is of the *sanādi* group, the *kyac*-ending *namasya* gets the root-designation; the *loṭ* second person plural, *tha* replaced by *ta*, as before.
 - **सहः** — "the word *sahas* occurs in the sense of strength. Here it is used in the sense 'one who has that'. In the sūtra "matvarthe māsatannoḥ" (Pā. Sū. 4-4-126) the *vārttika* "lugakāreṇa… vaktavyāḥ" is read: the affix enjoined in the *matup* sense is dropped; here, since the stem ends in *as*, *vin* would be obtained in the *matup* sense; by this *vārttika* *luk* of the *matup*-sense affix arises, though the sense is shown. *Yaḥ śiṣyate saḥ*… *(the remainder of the sentence is on p. 94)*
 
-### Page 94 (PDF 109)
+### Printed p. 94
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
 *Grammar of Rik 84.5, concluded:* "…by the maxim '*lupyamānārthābhidhāyī*' (the sense of a dropped affix is still understood), even though the *matup*-sense affix is dropped here, the sense is shown by the stem." ||5||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 6
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.6**
 
@@ -2967,7 +2999,7 @@ nakiṣ ṭvānu majmanā nakiḥ svaśva ānaśe ||6||*
 - **रथीतरः** — "a charioteer superior to you"
 - **नकिः** — "there is none (not)…"
 
-### Page 95 (PDF 110)
+### Printed p. 95
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 6"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3002,7 +3034,7 @@ nakiṣ ṭvānu majmanā nakiḥ svaśva ānaśe ||6||*
 
 ---
 
-### Page 96 (PDF 111)
+### Printed p. 96
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3013,7 +3045,7 @@ nakiṣ ṭvānu majmanā nakiḥ svaśva ānaśe ||6||*
 - **स्वश्वः** — *śobhanau aśvau yasya saḥ svaśvaḥ* ('one who has two good horses'): a *bahuvrīhi* compound. By "nañsubhyām" (Pā. Sū. 6-2-172) the final-udātta of the word *aśva* following *su* would be obtained; but "ādyudāttaṃ dvyacchandasi" (Pā. Sū. 6-1-119) — a two-syllabled word with initial udātta remains initial-udātta in the Veda after *su* — so here the accent of the final member (initial-udātta) is retained. By "aśūprūṣiśliṣikaṇikhaṭikaṭipaṭibhyaḥ kvan" [as read: "āśūpruṣi…", Uṇ. Sū. 1-449] the word *aśva*, being *kvan*-ending, has initial-udātta by *nit*-accent; being two-syllabled, and *su* being the preceding member, the initial-udātta is heard.
 - **आनशे** — the root *aśū vyāptau*, *svādi*, *anudātteṭ*; *liṭ*, third person singular; when *vivakṣā* is made for the *ātmanepada*, the affix *ta*; by "liṭas tajhayor eśirec" (Pā. Sū. 3-4-81) the substitute *eś* for *ta* … *(continues on p. 97)*
 
-### Page 97 (PDF 112)
+### Printed p. 97
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 6"; right: "Ṛgvedasaṃhitā". A printer's mark "7 … VOLUME 7" at the foot.)*
 
@@ -3022,6 +3054,8 @@ nakiṣ ṭvānu majmanā nakiḥ svaśva ānaśe ||6||*
 - **आनशे** (concluded) — "…*eś* arises; with *liṭ* as the cause, doubling of the root; with a *hal*-remnant: *a+aś+e*. By "ata ādeḥ" (Pā. Sū. 7-4-70) the initial *a* of the reduplicative is lengthened; where "ato guṇe" would obtain the single following form, this sūtra is begun as an exception to it. When the reduplicative is lengthened, by "aśnoteś ca" [as read: "aśnoter…", Pā. Sū. 7-4-72] the root *aś*, with a long-vowel reduplicative, takes the augment *nuṭ*; with the augment at the beginning of the root, the form *ānaśe* arises." ||6||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 7
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.7** *(the first of the three Uṣṇih Ṛks, 7–9)*
 
@@ -3046,7 +3080,7 @@ nakiṣ ṭvānu majmanā nakiḥ svaśva ānaśe ||6||*
 
 *Sense:* "In the *Abhiplava* *ukthya* rites, at the third pressing, the triad beginning *ya eka id vidayate* is an optional *stotriya* of the *Brāhmaṇācchaṃsin*; in the section *aihyūṣu* it is stated: '*sakhāya āśiṣāmahi ya eka id vidayate*' (Ā. Sū. 7-8). In the *Mahāvrata* too, in the *Niṣkevalya*, this triad in the Uṣṇih metre (…) is applied; likewise in the fifth Āraṇyaka it is stated: '*ya eka id vidayata ā yoh…*' (…)" *(the last words are read with doubt [?])*.
 
-### Page 98 (PDF 113)
+### Printed p. 98
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3086,7 +3120,7 @@ nakiṣ ṭvānu majmanā nakiḥ svaśva ānaśe ||6||*
 
 ---
 
-### Page 99 (PDF 114)
+### Printed p. 99
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 6"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3100,7 +3134,7 @@ nakiṣ ṭvānu majmanā nakiḥ svaśva ānaśe ||6||*
 - **विदयते** — *vi* is a preposition; the root *daya dānagatirakṣaṇahiṃsādāneṣu*, *bhvādi*, *ātmanepadī*; had the stem-marker *śap* been made, *dayate* would result; since *śap* is *pit*, by "anudāttau suppitau" (Pā. Sū. 3-1-4) it is anudātta; if the accent of the affix *ta* were udātta, then by "tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam" (Pā. Sū. 6-1-186) it would be anudātta, being *lasārvadhātuka*; then the root-accent alone remains, and, by "dhātoḥ" (Pā. Sū. 6-1-162), the root's final vowel is udātta; when the *a*-vowel of *ya* is udātta, the *y* [*ya*] before an udātta syllable is svarita, and the anudātta syllables after the svarita become *pracaya*. By "tiṅ atiṅaḥ" the total anudātta would arise; but "nipātair yadyadihantakuvit…" (Pā. Sū. 8-1-30) bars the nighāta, since *yaḥ* in the previous pāda is connected.
 - **अप्रतिष्कुतः** — *na pratiṣkutaḥ apratiṣkutaḥ*; *prati* is a preposition; the root *ku śabde*, *adādi*; the affix *kta* in the passive; because it is *k*-marked no guṇa for the root; "what is made to sound (*kūyate*) against" is *pratiṣkuta*, one 'spoken against'; the word *apratiṣkuta* is made in the sense 'one who is not (spoken against)'. By "pāraskaraprabhṛtīni ca saṃjñāyām" (Pā. Sū. 6-1-157) the words listed in this gaṇa take *suṭ* and are *nipātita* when they are names. This is an *ākṛtigaṇa*: that is, words that are likewise *suṭ*-bearing by other śāstras may be understood to be included in this gaṇa. Thus *pratiṣkuta* is found with *suṭ*; for this there is no other rule, so one must understand that it is read in the *pāraskara* gaṇa. *Suṭ* …
 
-### Page 100 (PDF 115)
+### Printed p. 100
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3109,6 +3143,8 @@ nakiṣ ṭvānu majmanā nakiḥ svaśva ānaśe ||6||*
 - **अप्रतिष्कुतः** (concluded) — "…since *suṭ* is neither a substitute nor an affix, *ṣatva* does not come by "ādeśapratyayayoḥ" (Pā. Sū. 8-3-59); hence, since *suṣāmādi* words are read in the *suṣāmādi* group, "suṣāmādiṣu ca" (Pā. Sū. 83-98) gives *ṣatva*. *Na pratiṣkutaḥ apratiṣkutaḥ*: a *nañ*-compound; the *n* of *nañ* is dropped by "nalopo nañaḥ" (Pā. Sū. 6-3-73) before a following member that begins with a vowel [*a*-initial?]; only *a* remains. By "avyaye nañ kunipātānām" the first member, an indeclinable, keeps its natural accent: *a* is udātta; since it precedes an udātta, the *a* of *pra* in *prati* becomes svarita; the remaining anudāttas after the svarita become *pracaya*." ||7||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 8
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.8**
 
@@ -3148,7 +3184,7 @@ kadā naḥ śuśravad gira indro aṅga ||8||*
 - **अङ्ग** — "quickly"
 - **शुश्रवत्** — "will he hear?"
 
-### Page 101 (PDF 116)
+### Printed p. 101
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 6"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3166,7 +3202,7 @@ kadā naḥ śuśravad gira indro aṅga ||8||*
 
 ---
 
-### Page 102 (PDF 117)
+### Printed p. 102
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3184,9 +3220,11 @@ kadā naḥ śuśravad gira indro aṅga ||8||*
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
-### Page 103 (PDF 118)
+### Printed p. 103
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 6"; right: "Ṛgvedasaṃhitā".)*
+
+#### Ṛk 9
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.9**
 
@@ -3232,7 +3270,7 @@ ugraṃ tat patyate śava indro aṅga ||9||*
 
 "Indra grants formidable strength to him who worships him with prepared Soma-libations." — as printed.
 
-### Page 104 (PDF 119)
+### Printed p. 104
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3254,9 +3292,11 @@ ugraṃ tat patyate śava indro aṅga ||9||*
 
 ---
 
-### Page 105 (PDF 120)
+### Printed p. 105
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 6"; right: "Ṛgvedasaṃhitā".)*
+
+#### Ṛk 10
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.10** *(the first of the three Paṅkti Ṛks, 10–12)*
 
@@ -3286,7 +3326,7 @@ yā indreṇa sayāvarīr vṛṣṇā madanti śobhase vasvīr anu svarājyam |
 
 *Sense:* "On the twenty-fourth day, at the midday pressing, the triad beginning *svādor itthā viṣūvataḥ* is an optional *stotriya* of the *Acchāvāka*: stated in the section *hotrakāṇām* — '*yaḥ satrāhā vicarṣaṇiḥ svādor itthā viṣūvataḥ*' (Ā. Sū. 7-4). On the fifth day of the *Pṛṣṭhya* (ṣaḍaha), in the *Niṣkevalya*, this triad is the *anurūpa*; stated in the section *stome vardhamāne*: '*svādor itthā viṣūvata upa no haribhiḥ sutam*' (Ā. Sū. 7-12). — *Svādoḥ* — of the sweet, flavourful *madhu*, the sweet-juiced Soma, *viṣūvataḥ* — that in this way pervades all sacrifices (*itthā*): of such Soma the white (*gauryaḥ*) cows drink (*pibanti*). (The genitive stands in the sense of the fourth case, because 'the object is the *sampradāna*', by the statement 'the verb must be taken'.) Those cows that, for splendour (*śobhase*), go (*sayāvarīḥ*) together with the showerer of desires (*vṛṣṇā*) Indra, become glad (*madanti*): they drink the remainder of the Soma drunk by Indra. *Vasvīḥ* — those cows that, by giving milk, give dwelling; *svarājyam anu* — following (heeding) the sovereignty (*rājya*) of their own Indra." *The grammatical tail* (characterized): *viṣūvataḥ* — the root *viṣḷ vyāptau* with an Uṇādi *ku*-affix, then *matup* (udātta), the lengthening in the Saṃhitā, *va* for *ma* by *vyatyaya*; *madhvaḥ* — *yaṇ* in place of *u* when no guṇa; *gauryaḥ* — *ṅīṣ* in the *gaurādi* group; *sayāvarīḥ* — *vanip* after *yā*, *ṅīp* and *r*; *madanti* — *śap* for *śyan* by *vyatyaya*; *vasvīḥ* — from *vasa nivāse* with the *u*-affix; the discussion of the *ṅīṣ* after *u*-ending adjectives (Kā. 4-1-44, vārttika 1); *svarājyam* — final-udātta of the compound's last member."
 
-### Page 106 (PDF 121)
+### Printed p. 106
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3314,7 +3354,7 @@ yā indreṇa sayāvarīr vṛṣṇā madanti śobhase vasvīr anu svarājyam |
 
 "The white cows drink of the sweet Soma-juice prepared in every sacrifice ; the cows that go with bountiful Indra appear beautiful and are beneficient [sic] in accordance with his sovereignty." — as printed ("beneficient" as printed [sic]).
 
-### Page 107 (PDF 122)
+### Printed p. 107
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 6"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3332,7 +3372,7 @@ yā indreṇa sayāvarīr vṛṣṇā madanti śobhase vasvīr anu svarājyam |
 
 ---
 
-### Page 108 (PDF 123)
+### Printed p. 108
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3345,7 +3385,7 @@ yā indreṇa sayāvarīr vṛṣṇā madanti śobhase vasvīr anu svarājyam |
 - **सयावरीः** — the root *yā prāpaṇe*; by "āto maninkvanipvanipaś ca" (Pā. Sū. 3-2-74) the affix *vanip*; in the feminine by "vano ra ca" (Pā. Sū. 4-1-7) *ṅīp* and *r* for the *n*; *saha yāntyaḥ sayāvaryaḥ*; with *jas*, by "supāṃ suluk-pūrvasavarṇa…" the lengthening; *vanip* is *pit* so it is anudātta; the root-accent remains; by "gatikārakopapadāt kṛt" (Pā. Sū. 6-2-139) the first member keeps its natural accent in the compound.
 - **मदन्ति** — the root *madī harṣe*, *divādi*; *laṭ*, third person plural; *śyan* is to arise, but by "vyatyayo bahulam" *śap*; since *yaḥ* [*yāḥ*] was in the previous pāda by connection, by "yad dhṛttān nityam" (Pā. Sū. 8-1-66) the nighāta is barred, so by the root-accent it is initial-udātta.
 
-### Page 109 (PDF 124)
+### Printed p. 109
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 7"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3356,6 +3396,8 @@ yā indreṇa sayāvarīr vṛṣṇā madanti śobhase vasvīr anu svarājyam |
 - **स्वराज्यम्** — *svasya rājyaṃ svarājyam*; by "akarmadhāraye rājyam" (Pā. Sū. 6-2-130) the final member is initial-udātta. ||10||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 11
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.11**
 
@@ -3373,7 +3415,7 @@ priyā indrasya dhenavo vajraṃ hinvanti sāyakaṃ vasvīr anu svarājyam ||11
 
 *tāḥ | asya | pṛśana-yuvaḥ | somam | śrīṇanti | pṛśnayaḥ | priyāḥ | indrasya | dhenavaḥ | vajram | hinvanti | sāyakam | vasvīḥ | anu | sva-rājyam ||11||*
 
-### Page 110 (PDF 125)
+### Printed p. 110
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3416,7 +3458,7 @@ priyā indrasya dhenavo vajraṃ hinvanti sāyakaṃ vasvīr anu svarājyam ||11
 
 ---
 
-### Page 111 (PDF 126)
+### Printed p. 111
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 7"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3436,9 +3478,11 @@ priyā indrasya dhenavo vajraṃ hinvanti sāyakaṃ vasvīr anu svarājyam ||11
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
-### Page 112 (PDF 127)
+### Printed p. 112
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
+
+#### Ṛk 12
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.12** *(the last of the three Paṅkti Ṛks)*
 
@@ -3480,7 +3524,7 @@ vratāny asya saścire purūṇi pūrvacittaye vasvīr anu svarājyam ||12||*
 - **वस्वीः** — "(dwelling in cow-sheds)"
 - **स्वराज्यम् अनु** — "heeding (Indra's) sovereignty."
 
-### Page 113 (PDF 128)
+### Printed p. 113
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 7"; right: "Ṛgvedasaṃhitā". A printer's mark "8 … VOLUME 7" at the foot.)*
 
@@ -3509,9 +3553,11 @@ vratāny asya saścire purūṇi pūrvacittaye vasvīr anu svarājyam ||12||*
 
 ---
 
-### Page 114 (PDF 129)
+### Printed p. 114
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84". The heading above the Saṃhitā is misprinted in the source as "Sāyaṇabhāṣyam".)*
+
+#### Ṛk 13
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.13** *(the first of the three Gāyatrī Ṛks, 13–15)*
 
@@ -3545,7 +3591,7 @@ jaghāna navatīr nava ||13||*
 
 *Sense:* "On the twenty-fourth day, at the morning pressing, in the śastra of the *Brāhmaṇācchaṃsin* the triad *indro dadhīcaḥ* is called the *padagaha*-stotriya; it is stated in the sūtra: '*ādaha svadhām anu punargarbhatvam erire* — one (Ṛk), and the two *indro dadhīco asthabhiḥ*' (Ā. Sū. 7-2). — Here the Śāṭyāyanins tell this legend: 'When Dadhyañc, son of Atharvan, was alive, the asuras were defeated by the very sight of him. Then, when he had gone to heaven, the earth was filled with the asuras. Indra, unable to fight them, heard that the ṛṣi had gone to heaven, and asked those there whether anything of him remained. They told him: "There is this horse's head, with which head he taught the Aśvins the *madhuvidyā*; but we do not know where it is." Indra said, "Seek it." They sought it and found it at *Śaryaṇāvat* — a lake that lies in the rear half of Kurukṣetra. With the bones of that head Indra slew the asuras.' — *Apratiṣkutaḥ* — undisputed by anyone. *Indra*, with *the bones* (*asthabhiḥ*) of the ṛṣi Dadhyañc, son of Atharvan — bones belonging to the horse's head — slew (*jaghāna*) *navatīr nava*, 'nine times ninety' — eight hundred and ten of the *vṛtras*, the enveloping asura-born things. The reckoning: to conquer the gods who see the three worlds, the asuras' *māyā* is at first threefold — according to past, future and present; then each of these is trebled for each of the three times; thus nine; again, by trebling according to the three powers (of earth and so on), twenty-seven; again, by trebling according to the three *guṇas* beginning with *sattva*, eighty-one; and then, the *māyā* thus multiplied by four threes, being present in each of the ten directions, makes nine times ninety. Indra slew the *vṛtras* in the form of such *māyā*." *The grammatical tail* (outlined): *dadhīcaḥ* — from *dadhyañc*, *kvin* after *añc*; *asthabhiḥ* — *anaṅ* as the substitute of *asthi* even before a non-vowel-initial case-ending in the Veda (Pā. Sū. 7-1-76), udātta."
 
-### Page 115 (PDF 130)
+### Printed p. 115
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 7"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3573,7 +3619,7 @@ jaghāna navatīr nava ||13||*
 
 - **दधीचः** — "*dadhyañc*, or the ṛṣi named *dadhīci*, known in the Purāṇas and elsewhere. The bhāṣyakāra tells an *upākhyāna* here: when the ṛṣi named Dadhyañc, the son of Atharvan, was alive, the asuras fled in fear at the mere sight of him. After he died and went to heaven, the asuras spread fearlessly over the whole earth. Then Indra, desiring to fight these asuras, searched for that ṛṣi, and learned that the ṛṣi had gone to heaven. Then Indra asked those nearby whether any part of the ṛṣi's limbs remained; they said: 'The ṛṣi Dadhīci had once taught the Aśvin deities the *madhuvidyā* with the head of a horse; only that horse's head remains, and we do not know where it is.' Then Indra told them to search for it; they found it lying in the lake called *Śaryaṇāvat*, near Kurukṣetra, and brought it."
 
-### Page 116 (PDF 131)
+### Printed p. 116
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3593,7 +3639,7 @@ jaghāna navatīr nava ||13||*
 
 ---
 
-### Page 117 (PDF 132)
+### Printed p. 117
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 7"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3605,6 +3651,8 @@ jaghāna navatīr nava ||13||*
 - **जघान** — the root *han hiṃsāgatyoḥ*, *adādi*; *liṭ*, third person singular, with *ṇal*; by "abhyāsāc ca" (Pā. Sū. 7-3-55) the *h* of the root after the reduplicative becomes *kutva* (*gh*); since at the beginning of a pāda there is no nighāta; by "liti" (Pā. Sū. 6-1-193) the syllable before the affix is udātta. ||13||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 14
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.14**
 
@@ -3621,7 +3669,7 @@ tad vidac charyaṇāvati ||14||*
 
 *icchan | aśvasya | yat | śiraḥ | parvateṣu | apa-śritam | tat | vidat | śaryaṇā-vati ||14||*
 
-### Page 118 (PDF 133)
+### Printed p. 118
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3657,7 +3705,7 @@ tad vidac charyaṇāvati ||14||*
 - **अश्वस्य शिरः** — "the horse's head: it is believed that the head of the ṛṣi Dadhīci became a horse's head, and that it was given to him by the Aśvin deities. After Dadhīci's death Indra searched for the horse's head with which he had been furnished, and found it. In this Ṛk it is described that it was found hidden behind a mountain, in a lake called Śaryaṇāvatī."
 - *(the question of how the horse's head came to Dadhīci — Skandasvāmin's story)* — "On the question how the horse's head came to the ṛṣi Dadhīci, Skandasvāmin tells a story: Indra taught to Dadhīci, the son of Atharvan, the nature of the supreme Brahman called *Madhu*," *(the sentence runs on to p. 119)*
 
-### Page 119 (PDF 134)
+### Printed p. 119
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 7"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3676,7 +3724,7 @@ tad vidac charyaṇāvati ||14||*
 
 ---
 
-### Page 120 (PDF 135)
+### Printed p. 120
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3685,6 +3733,8 @@ tad vidac charyaṇāvati ||14||*
 - **शर्यणावति** — "*Śaryaṇā* is the name of a region. The lake not far from the *śaryaṇās* is *śaryaṇāvat*. Since the word *śaryaṇa* is read in the *madhvādi* group, by "madhvādibhyaś ca" (Pā. Sū. 4-2-86) the affix *matup* arises in the fourth (*cāturarthika*) sense as an exception to *aṇ*. Since it is a name (*saṃjñā*), by "saṃjñāyām" (Pā. Sū. 8-2-11) *va* is the substitute for the *m* of *matup*; with *śaryaṇāvat* standing, by "matau bahvaco 'nacirādīnām" (Pā. Sū. 6-3-119) the first member is lengthened when *matup* follows. In the seventh-case singular of the word *śaryaṇāvat* the form *śaryaṇāvati* arises." ||14||
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
+
+#### Ṛk 15
 
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.15** *(the last of the three Gāyatrī Ṛks)*
 
@@ -3707,7 +3757,7 @@ itthā candramaso gṛhe ||15||*
 
 *atimūrtināmny ekāhe kartavye pūrvam evaikaṃ māsaṃ sauryācāndramasībhyām iṣṭibhyāṃ yaṣṭavyam | tatra pūrvapakṣe cāndramaseṣṭiḥ | atrāha gor iti tasyāṃ* *(the sentence continues on p. 121)*
 
-### Page 121 (PDF 136)
+### Printed p. 121
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 7"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3736,7 +3786,7 @@ itthā candramaso gṛhe ||15||*
 - **इत्था** — "in this manner"
 - **अमन्वत** — "(they) perceived (the rays of the sun)."
 
-### Page 122 (PDF 137)
+### Printed p. 122
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3765,7 +3815,7 @@ Here Yāska explains the word *āpīcyam* as *apacitam, apagatam, apihitam, anta
 
 ---
 
-### Page 123 (PDF 138)
+### Printed p. 123
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 7"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3786,7 +3836,7 @@ Here Yāska explains the word *āpīcyam* as *apacitam, apagatam, apihitam, anta
 - **अमन्वत** — the root *manu avabodhane*, *divādi*; *laṅ* [*luṅ*-like], third person plural, *ātmanepada*; by "ātmanepadeṣv anataḥ" (Pā. Sū. 7-1-5) the substitute *at* for the affix *jha*; the form *amanvata*; nighāta accent of the *tiṅanta*.
 - **आपीच्यम्** — the root *ciñ cayane*; with the preposition *api* preceding, by "āśvāghasyā…" [as read: "āśvāghyādayaś ca", Uṇ. Sū. 4-251] the affix *yat* by *nipātana*; the desired form is accomplished by the *nipātana* itself. Or, for the root *añcu* preceded by *api*, the affix *kvin* by "ṛtvigdadhṛk…"; by "aniditāṃ hala upadhāyāḥ…" the loss of the nasal; *api-gate ni-gate bhavam* = *āpīcyam*: by "bhave chandasi" (Pā. Sū. 4-4-110) the affix *yat*; by "acaḥ" (Pā. Sū. 6-4-138) the *a* of the root is dropped; then, by "cau" (Pā. Sū. 6-3-138) the preceding member is lengthened; by "tit svaritam" (Pā. Sū. 6-1-185) the *svarita* accent. *Āpīcyo 'prakāśaḥ* — 'the *āpīcya* is "without brilliance"' — says Bhaṭṭabhāskaramiśra.
 
-### Page 124 (PDF 139)
+### Printed p. 124
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3797,6 +3847,8 @@ Here Yāska explains the word *āpīcyam* as *apacitam, apagatam, apihitam, anta
 
 *Grammar page, noted briefly; sūtra numerals tentative [?].*
 
+#### Ṛk 16
+
 **॥ संहिताखण्डः ॥ — Saṃhitā text of Rik 84.16** *(the first of the three Triṣṭubh Ṛks, 16–18)*
 
 > को अद्य युङ्क्ते धुरि गा ऋतस्य शिमीवतो भामिनो दुर्हृणायून् ।
@@ -3805,7 +3857,7 @@ Here Yāska explains the word *āpīcyam* as *apacitam, apagatam, apihitam, anta
 *ko adya yuṅkte dhuri gā ṛtasya śimīvato bhāmino durhṛṇāyūn |
 āsanniṣūn hṛtsvaso mayobhūn ya eṣāṃ bhṛtyām ṛṇadhat sa jīvāt ||16||*
 
-### Page 125 (PDF 140)
+### Printed p. 125
 
 *(Running head left: "Aṣṭaka 1, Adhyāya 6, Varga 8"; right: "Ṛgvedasaṃhitā".)*
 
@@ -3832,7 +3884,7 @@ Here Yāska explains the word *āpīcyam* as *apacitam, apagatam, apihitam, anta
 
 ---
 
-### Page 126 (PDF 141)
+### Printed p. 126
 
 *(Running head: "126 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -3854,7 +3906,7 @@ Here Yāska explains the word *āpīcyam* as *apacitam, apagatam, apihitam, anta
 
 ---
 
-### Page 127 (PDF 142)
+### Printed p. 127
 
 *(Running head left: "A. 1 A. 6 Va. 8"; centre: "Ṛgvedasaṃhitā"; right: page number 127.)*
 
@@ -3887,7 +3939,7 @@ Here Yāska explains the word *āpīcyam* as *apacitam, apagatam, apihitam, anta
 
 ---
 
-### Page 128 (PDF 143)
+### Printed p. 128
 
 *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84". No page number is legible at the head.)*
 
@@ -3909,7 +3961,7 @@ Here Yāska explains the word *āpīcyam* as *apacitam, apagatam, apihitam, anta
 
 ---
 
-### Page 129 (PDF 144)
+### Printed p. 129
 
 *(Running head left: "A. 1 A. 6 Va. 8"; centre: "Ṛgvedasaṃhitā"; right: 129. Foot: printer's signature "9 … Volume 7".)*
 
@@ -3926,9 +3978,11 @@ Closing of Rik 84.16: "॥ १६ ॥" (16), followed by a printer's ornament.
 
 ---
 
-### Page 130 (PDF 145)
+### Printed p. 130
 
 *(Running head: "130 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
+
+#### Ṛk 17
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 84.17)** *(Triṣṭubh; Indra; Kannada script converted letter by letter; accents not reproduced)*
 
@@ -3957,7 +4011,7 @@ Closing of Rik 84.16: "॥ १६ ॥" (16), followed by a printer's ornament.
 
 ---
 
-### Page 131 (PDF 146)
+### Printed p. 131
 
 *(Running head left: "A. 1 A. 6 Va. 8"; centre: "Ṛgvedasaṃhitā"; right: 131.)*
 
@@ -3987,7 +4041,7 @@ Closing of Rik 84.16: "॥ १६ ॥" (16), followed by a printer's ornament.
 
 ---
 
-### Page 132 (PDF 147)
+### Printed p. 132
 
 *(Running head: "132 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -4011,7 +4065,7 @@ Closing of Rik 84.16: "॥ १६ ॥" (16), followed by a printer's ornament.
 
 ---
 
-### Page 133 (PDF 148)
+### Printed p. 133
 
 *(Running head left: "A. 1 A. 6 Va. 8"; centre: "Ṛgvedasaṃhitā"; right: 133.)*
 
@@ -4026,6 +4080,8 @@ Closing of Rik 84.16: "॥ १६ ॥" (16), followed by a printer's ornament.
 
 Closing of Rik 84.17: "॥ १७ ॥" (17), followed by a printer's ornament.
 
+#### Ṛk 18
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 84.18)** *(Triṣṭubh; Indra; accents not reproduced)*
 
 > को अ॒ग्निमी॑ट्टे ह॒विषा॑ घृ॒तेन॑ स्रु॒चा य॑जाता ऋ॒तुभि॑र्ध्रु॒वेभिः॑ ।
@@ -4037,7 +4093,7 @@ Closing of Rik 84.17: "॥ १७ ॥" (17), followed by a printer's ornament.
 
 ---
 
-### Page 134 (PDF 149)
+### Printed p. 134
 
 *(Running head: "134 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -4060,7 +4116,7 @@ Closing of Rik 84.17: "॥ १७ ॥" (17), followed by a printer's ornament.
 
 ---
 
-### Page 135 (PDF 150)
+### Printed p. 135
 
 *(Running head left: "A. 1 A. 6 Va. 8"; centre: "Ṛgvedasaṃhitā"; right: 135.)*
 
@@ -4082,7 +4138,7 @@ The same words, with *dhruvebhiḥ* — "immovable" and *ṛtubhiḥ* — "toget
 
 ---
 
-### Page 136 (PDF 151)
+### Printed p. 136
 
 *(Running head: "136 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -4103,7 +4159,7 @@ The same words, with *dhruvebhiḥ* — "immovable" and *ṛtubhiḥ* — "toget
 
 ---
 
-### Page 137 (PDF 152)
+### Printed p. 137
 
 *(Running head left: "A. 1 A. 6 Va. 8"; centre: "Ṛgvedasaṃhitā"; right: 137.)*
 
@@ -4116,6 +4172,8 @@ The same words, with *dhruvebhiḥ* — "immovable" and *ṛtubhiḥ* — "toget
 
 Closing of Rik 84.18: "॥ १८ ॥" (18), followed by a printer's ornament.
 
+#### Ṛk 19
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 84.19)** *(Bṛhatī; Indra; accents not reproduced)*
 
 > त्वम॒ङ्ग प्र शं॑सिषो दे॒वः श॑विष्ठ॒ मर्त्य॑म् ।
@@ -4127,7 +4185,7 @@ Closing of Rik 84.18: "॥ १८ ॥" (18), followed by a printer's ornament.
 
 ---
 
-### Page 138 (PDF 153)
+### Printed p. 138
 
 *(Running head: "138 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -4160,7 +4218,7 @@ Closing of Rik 84.18: "॥ १८ ॥" (18), followed by a printer's ornament.
 
 ---
 
-### Page 139 (PDF 154)
+### Printed p. 139
 
 *(Running head left: "A. 1 A. 6 Va. 8"; centre: "Ṛgvedasaṃhitā"; right: 139.)*
 
@@ -4180,7 +4238,7 @@ Closing of Rik 84.18: "॥ १८ ॥" (18), followed by a printer's ornament.
 
 ---
 
-### Page 140 (PDF 155)
+### Printed p. 140
 
 *(Running head: "140 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -4190,6 +4248,8 @@ Closing of Rik 84.18: "॥ १८ ॥" (18), followed by a printer's ornament.
 - **वचः** — the root *vaca paribhāṣaṇe*; by "सर्वधातुभ्योऽसुन्" (*sarvadhātubhyo 'sun*) the affix *asun*; being *nit*, it takes the acute on the first syllable.
 
 Closing of Rik 84.19: "॥ १९ ॥" (19), followed by a printer's ornament.
+
+#### Ṛk 20
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 84.20)** *(Satobṛhatī; Indra; accents not reproduced)*
 
@@ -4209,7 +4269,7 @@ Closing of Rik 84.19: "॥ १९ ॥" (19), followed by a printer's ornament.
 
 ---
 
-### Page 141 (PDF 156)
+### Printed p. 141
 
 *(Running head left: "A. 1 A. 6 Va. 8"; centre: "Ṛgvedasaṃhitā"; right: 141.)*
 
@@ -4242,7 +4302,7 @@ Closing of Rik 84.19: "॥ १९ ॥" (19), followed by a printer's ornament.
 
 ---
 
-### Page 142 (PDF 157)
+### Printed p. 142
 
 *(Running head: "142 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 84".)*
 
@@ -4263,7 +4323,7 @@ Closing of Rik 84.19: "॥ १९ ॥" (19), followed by a printer's ornament.
 
 ---
 
-### Page 143 (PDF 158)
+### Printed p. 143
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 143.)*
 
@@ -4276,7 +4336,7 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 ---
 
-## Sūkta 85 (Maṇḍala 1, Sūkta 85) — "एंभत्तैदनेय सूक्तवु" (*embhattaidaneya sūktavu*, "the eighty-fifth Sūkta")
+## Sūkta 85 (Maṇḍala 1)
 
 *(Heading printed large, in Kannada: "ಎಂಭತ್ತೈದನೆಯ ಸೂಕ್ತವು". Printed p. 143, lower half.)*
 
@@ -4294,7 +4354,7 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 ---
 
-### Page 144 (PDF 159)
+### Printed p. 144
 
 *(Running head: "144 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4313,6 +4373,8 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 - देवता — मरुतः — *deity: the Maruts*
 - छन्दः — १–४, ६–११ जगती; ५, १२ त्रिष्टुप् — *metre: Ṛks 1–4 and 6–11 Jagatī; 5 and 12 Triṣṭubh*
 
+#### Ṛk 1
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 5.12)** *(Jagatī; Maruts; accents not reproduced)*
 
 > प्र ये शुम्भ॑न्ते॒ जन॑यो॒ न सप्त॑यो॒ याम॑न्रु॒द्रस्य॑ सू॒नवः॑ सु॒दंस॑सः ।
@@ -4324,7 +4386,7 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 ---
 
-### Page 145 (PDF 160)
+### Printed p. 145
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 145. Foot: printer's signature "10 … Volume 7".)*
 
@@ -4351,7 +4413,7 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 ---
 
-### Page 146 (PDF 161)
+### Printed p. 146
 
 *(Running head: "146 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4385,7 +4447,7 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 ---
 
-### Page 147 (PDF 162)
+### Printed p. 147
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 147.)*
 
@@ -4401,7 +4463,7 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 ---
 
-### Page 148 (PDF 163)
+### Printed p. 148
 
 *(Running head: "148 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4421,7 +4483,7 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 ---
 
-### Page 149 (PDF 164)
+### Printed p. 149
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 149.)*
 
@@ -4446,7 +4508,7 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 ---
 
-### Page 150 (PDF 165)
+### Printed p. 150
 
 *(Running head: "150 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4460,6 +4522,8 @@ Closing of Rik 84.20: "॥ २० ॥" (20), followed by a printer's ornament. *
 
 Closing of Rik 85.1: "॥ १ ॥" (1).
 
+#### Ṛk 2
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.2)** *(Jagatī; Maruts; accents not reproduced)*
 
 > त उ॑क्षि॒तासो॑ महि॒मान॑माशत दि॒वि रु॒द्रासो॒ अधि॑ चक्रिरे॒ सदः॑ ।
@@ -4471,7 +4535,7 @@ Closing of Rik 85.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 151 (PDF 166)
+### Printed p. 151
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 151.)*
 
@@ -4498,7 +4562,7 @@ Closing of Rik 85.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 152 (PDF 167)
+### Printed p. 152
 
 *(Running head: "152 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4528,7 +4592,7 @@ Closing of Rik 85.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 153 (PDF 168)
+### Printed p. 153
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 153.)*
 
@@ -4554,7 +4618,7 @@ Closing of Rik 85.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 154 (PDF 169)
+### Printed p. 154
 
 *(Running head: "154 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4606,7 +4670,7 @@ Closing of Rik 85.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 155 (PDF 170)
+### Printed p. 155
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 155.)*
 
@@ -4626,7 +4690,7 @@ Closing of Rik 85.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 156 (PDF 171)
+### Printed p. 156
 
 *(Running head: "156 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4635,6 +4699,8 @@ Closing of Rik 85.1: "॥ १ ॥" (1).
 - **जनयन्तः** — the root *janī prādurbhāve*; the affix *śatṛ* after the *ṇijanta* (causative); *śap* as the *vikaraṇa*; on account of *śap* the *guṇa* of the *ṇic*, and *ay*-substitution; since *śap* is *pit*, unaccented; as the *lasārvadhātuka* (*śatṛ*) is unaccented by "तास्यनुदात्तेत्" (*tāsyanudāttet*), by the accent of *ṇic* the *a* after *n* is acute; in the nominative plural, since it is *ugit*, the augment *num* comes.
 
 Closing of Rik 85.2: "॥ २ ॥" (2), followed by a printer's ornament. *(So the grammar page of 85.2 does not continue past* janayantaḥ*; the earlier words* dadhire *and* śriyaḥ *are treated on p. 155.)*
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.3)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -4660,7 +4726,7 @@ Closing of Rik 85.2: "॥ २ ॥" (2), followed by a printer's ornament. *(So t
 
 ---
 
-### Page 157 (PDF 172)
+### Printed p. 157
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 157.)*
 
@@ -4692,7 +4758,7 @@ Closing of Rik 85.2: "॥ २ ॥" (2), followed by a printer's ornament. *(So t
 
 ---
 
-### Page 158 (PDF 173)
+### Printed p. 158
 
 *(Running head: "158 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4713,7 +4779,7 @@ Closing of Rik 85.2: "॥ २ ॥" (2), followed by a printer's ornament. *(So t
 
 ---
 
-### Page 159 (PDF 174)
+### Printed p. 159
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 159.)*
 
@@ -4723,6 +4789,8 @@ Closing of Rik 85.2: "॥ २ ॥" (2), followed by a printer's ornament. *(So t
 - **रीयते** — the root *rīṅ sravaṇe*, Divādi; *laṭ*, third person singular; by "टित आत्मनेपदानां टेरे" (*ṭita ātmanepadānāṃ ṭer e*) the *e*; by "दिवादिभ्यः श्यन्" (*divādibhyaḥ śyan*) the *vikaraṇa* *śyan*; since it follows an *atiṅanta*, the *nighāta* accent.
 
 Closing of Rik 85.3: "॥ ३ ॥" (3), followed by a printer's ornament.
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.4)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -4742,7 +4810,7 @@ Closing of Rik 85.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 160 (PDF 175)
+### Printed p. 160
 
 *(Running head: "160 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4766,7 +4834,7 @@ Closing of Rik 85.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 161 (PDF 176)
+### Printed p. 161
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 161. Foot: printer's signature "11 … Volume 7".)*
 
@@ -4797,7 +4865,7 @@ Closing of Rik 85.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 162 (PDF 177)
+### Printed p. 162
 
 *(Running head: "162 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4814,9 +4882,11 @@ Closing of Rik 85.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 163 (PDF 178)
+### Printed p. 163
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 163.)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 5.1)** *(Triṣṭubh — the fifth Ṛk, per the Anukramaṇī; Maruts; accents not reproduced)*
 
@@ -4846,7 +4916,7 @@ Closing of Rik 85.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 164 (PDF 179)
+### Printed p. 164
 
 *(Running head: "164 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4871,7 +4941,7 @@ Closing of Rik 85.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 165 (PDF 180)
+### Printed p. 165
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 165.)*
 
@@ -4907,7 +4977,7 @@ Closing of Rik 85.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 166 (PDF 181)
+### Printed p. 166
 
 *(Running head: "166 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4920,6 +4990,8 @@ Closing of Rik 85.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 Closing of Rik 85.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
+#### Ṛk 6
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.6)** *(Jagatī; Maruts; accents not reproduced)*
 
 > आ वो॑ वहन्तु॒ सप्त॑यो रघु॒ष्यदो॑ रघु॒पत्वा॑नः॒ प्र जि॑गात बा॒हुभिः॑ ।
@@ -4931,7 +5003,7 @@ Closing of Rik 85.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 167 (PDF 182)
+### Printed p. 167
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 167.)*
 
@@ -4966,7 +5038,7 @@ Closing of Rik 85.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 168 (PDF 183)
+### Printed p. 168
 
 *(Running head: "168 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -4993,7 +5065,7 @@ Closing of Rik 85.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 169 (PDF 184)
+### Printed p. 169
 
 *(Running head left: "A. 1 A. 6 Va. 9"; centre: "Ṛgvedasaṃhitā"; right: 169.)*
 
@@ -5014,7 +5086,7 @@ Closing of Rik 85.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 170 (PDF 185)
+### Printed p. 170
 
 *(Running head: "170 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5023,6 +5095,8 @@ Closing of Rik 85.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 - **मादयध्वम्** — the root *mada tṛptiyoge*, Curādi, *ātmanepada*; by "सत्यापपाश…" (*satyāpapāśa…*, Pā. Sū. 3-1-25) the affix *ṇic* in its own sense; by "अत उपधायाः" (*ata upadhāyāḥ*) *vṛddhi* (lengthening) for the penultimate of the root; *loṭ*, second person plural, the affix *dhvam*; *śap* as *vikaraṇa*; on its account *guṇa* of the *ṇic*, and *ay*-substitution; since the verb stands at the beginning of a *pāda*, no *nighāta*; by the accent of *ṇic*, the *ā* after *d* is acute.
 
 Closing of Rik 85.6: "॥ ६ ॥" (6), followed by a printer's ornament.
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.7)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -5042,7 +5116,7 @@ Closing of Rik 85.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 171 (PDF 186)
+### Printed p. 171
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 171.)*
 
@@ -5066,7 +5140,7 @@ Closing of Rik 85.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 172 (PDF 187)
+### Printed p. 172
 
 *(Running head: "172 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5091,7 +5165,7 @@ Closing of Rik 85.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 173 (PDF 188)
+### Printed p. 173
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 173.)*
 
@@ -5119,7 +5193,7 @@ Closing of Rik 85.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 174 (PDF 189)
+### Printed p. 174
 
 *(Running head: "174 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5136,9 +5210,11 @@ Closing of Rik 85.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 175 (PDF 190)
+### Printed p. 175
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 175.)*
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.8)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -5167,7 +5243,7 @@ Closing of Rik 85.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 176 (PDF 191)
+### Printed p. 176
 
 *(Running head: "176 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5201,7 +5277,7 @@ Closing of Rik 85.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 177 (PDF 192)
+### Printed p. 177
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 177. Foot: printer's signature "12 … Volume 7".)*
 
@@ -5222,7 +5298,7 @@ Closing of Rik 85.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 178 (PDF 193)
+### Printed p. 178
 
 *(Running head: "178 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5231,6 +5307,8 @@ Closing of Rik 85.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 - **त्वेषसंदृशः** — the root *tviṣa dīptau*; since it is read in the *pacādi* class, by "नन्दिग्रहिपचादिभ्यो ल्युणिन्यचः" (*nandigrahipacādibhyo lyuṇinyacaḥ*, Pā. Sū. 3-1-134) the affix *ac*; when the affix follows, by "पुगन्तलघूपधस्य च" (*pugantalaghūpadhasya ca*) the *guṇa* of the *laghūpadha*: *tveṣa*; the root *dṛśir prekṣaṇe*, preceded by *sam*; by the statement "सम्पदादिभ्यः क्विप्" the *kvip* in the abstract sense; in the *bahuvrīhi*, by "बहुव्रीहौ प्रकृत्या पूर्वपदम्" the first member keeps its base accent.
 
 Closing of Rik 85.8: "॥ ८ ॥" (8), followed by a printer's ornament.
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.9)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -5250,7 +5328,7 @@ Closing of Rik 85.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 179 (PDF 194)
+### Printed p. 179
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 179.)*
 
@@ -5274,7 +5352,7 @@ Closing of Rik 85.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 180 (PDF 195)
+### Printed p. 180
 
 *(Running head: "180 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5300,7 +5378,7 @@ Closing of Rik 85.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 181 (PDF 196)
+### Printed p. 181
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 181.)*
 
@@ -5315,6 +5393,8 @@ Closing of Rik 85.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 Closing of Rik 85.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
+#### Ṛk 10
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.10)** *(Jagatī; Maruts; accents not reproduced; the verse is continued on p. 182)*
 
 > ऊ॒र्ध्वं नु॑नुद्रेऽव॒तं त ओज॑सा दादृहा॒णं चि॑द्बिभिदु॒र्वि पर्व॑तम् ।
@@ -5326,7 +5406,7 @@ Closing of Rik 85.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
 ---
 
-### Page 182 (PDF 197)
+### Printed p. 182
 
 *(Running head: "182 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5349,7 +5429,7 @@ Closing of Rik 85.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
 ---
 
-### Page 183 (PDF 198)
+### Printed p. 183
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 183.)*
 
@@ -5374,7 +5454,7 @@ Closing of Rik 85.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
 ---
 
-### Page 184 (PDF 199)
+### Printed p. 184
 
 *(Running head: "184 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5394,7 +5474,7 @@ Closing of Rik 85.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
 ---
 
-### Page 185 (PDF 200)
+### Printed p. 185
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 185.)*
 
@@ -5404,6 +5484,8 @@ Closing of Rik 85.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 - **चक्रिरे** — the root *ḍukṛñ karaṇe*; *liṭ*, third person plural; the *nighāta* of the *tiṅanta*.
 
 Closing of Rik 85.10: "॥ १० ॥" (10), followed by a printer's ornament.
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 85.11)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -5423,7 +5505,7 @@ Closing of Rik 85.10: "॥ १० ॥" (10), followed by a printer's ornament.
 
 ---
 
-### Page 186 (PDF 201)
+### Printed p. 186
 
 *(Running head: "186 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5447,7 +5529,7 @@ Closing of Rik 85.10: "॥ १० ॥" (10), followed by a printer's ornament.
 
 ---
 
-### Page 187 (PDF 202)
+### Printed p. 187
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 187.)*
 
@@ -5472,7 +5554,7 @@ Closing of Rik 85.10: "॥ १० ॥" (10), followed by a printer's ornament.
 
 ---
 
-### Page 188 (PDF 203)
+### Printed p. 188
 
 *(Running head: "188 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5486,6 +5568,8 @@ Closing of Rik 85.10: "॥ १० ॥" (10), followed by a printer's ornament.
 
 Closing of Rik 85.11: "॥ ११ ॥" (11), followed by a printer's ornament.
 
+#### Ṛk 12
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 5.1)** *(Triṣṭubh — the last Ṛk of the sūkta; Maruts; accents not reproduced)*
 
 > या वः॒ शर्म॑ शशमा॒नाय॒ सन्ति॑ त्रि॒धातू॑नि दा॒शुषे॑ यच्छ॒ताधि॑ ।
@@ -5497,7 +5581,7 @@ Closing of Rik 85.11: "॥ ११ ॥" (11), followed by a printer's ornament.
 
 ---
 
-### Page 189 (PDF 204)
+### Printed p. 189
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 189.)*
 
@@ -5532,7 +5616,7 @@ Closing of Rik 85.11: "॥ ११ ॥" (11), followed by a printer's ornament.
 
 ---
 
-### Page 190 (PDF 205)
+### Printed p. 190
 
 *(Running head: "190 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 85".)*
 
@@ -5559,7 +5643,7 @@ Closing of Rik 85.11: "॥ ११ ॥" (11), followed by a printer's ornament.
 
 ---
 
-### Page 191 (PDF 206)
+### Printed p. 191
 
 *(Running head left: "A. 1 A. 6 Va. 10"; centre: "Ṛgvedasaṃhitā"; right: 191.)*
 
@@ -5580,9 +5664,9 @@ Closing of Rik 85.12: "॥ १२ ॥" (12). *(The print has no separate closing
 
 ---
 
-## Sūkta 86 (Maṇḍala 1, Sūkta 86) — "एंभत्तारनेय सूक्तवु" (*embhattāraneya sūktavu*, "the eighty-sixth Sūkta")
+## Sūkta 86 (Maṇḍala 1)
 
-### Page 192 (PDF 207)
+### Printed p. 192
 
 *(Running head: "192 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86". Heading printed large, in Kannada: "ಎಂಭತ್ತಾರನೆಯ ಸೂಕ್ತವು".)*
 
@@ -5602,7 +5686,7 @@ Closing of Rik 85.12: "॥ १२ ॥" (12). *(The print has no separate closing
 
 ---
 
-### Page 193 (PDF 208)
+### Printed p. 193
 
 *(Running head left: "A. 1 A. 6 Va. 11"; centre: "Ṛgvedasaṃhitā"; right: 193. Foot: printer's signature "13 … Volume 7".)*
 
@@ -5616,6 +5700,8 @@ Closing of Rik 85.12: "॥ १२ ॥" (12). *(The print has no separate closing
 - ऋषिः — गोतमो राहूगणः — *ṛṣi: Gotama Rāhūgaṇa*
 - देवता — मरुतः — *deity: the Maruts*
 - छन्दः — गायत्री — *metre: Gāyatrī*
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 5.5)** *(Gāyatrī; Maruts; accents not reproduced)*
 
@@ -5643,7 +5729,7 @@ Closing of Rik 85.12: "॥ १२ ॥" (12). *(The print has no separate closing
 
 ---
 
-### Page 194 (PDF 209)
+### Printed p. 194
 
 *(Running head: "194 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
 
@@ -5675,7 +5761,7 @@ Closing of Rik 85.12: "॥ १२ ॥" (12). *(The print has no separate closing
 
 ---
 
-### Page 195 (PDF 210)
+### Printed p. 195
 
 *(Running head left: "A. 1 A. 6 Va. 11"; centre: "Ṛgvedasaṃhitā"; right: 195.)*
 
@@ -5685,6 +5771,8 @@ Closing of Rik 85.12: "॥ १२ ॥" (12). *(The print has no separate closing
 - **सुगोपातमः** — *śobhano gopā rakṣako yasya saḥ sugopāḥ* (one who has capable protection); *atiśayena sugopāḥ sugopātamaḥ*: by "अतिशायने तमबिष्ठनौ" (*atiśāyane tamabiṣṭhanau*) the affix *tamap*; since it is *pit*, by "अनुदात्तौ सुप्पितौ" (*anudāttau suppitau*) it is unaccented; when *sugopāḥ* is a *bahuvrīhi* compound, by "नञ्सुभ्याम्" (Pā. Sū. 6-2-[172]) the final-syllable accent of the latter member alone remains; the *ā* after *p* is acute.
 
 Closing of Rik 86.1: "॥ १ ॥" (1), followed by a printer's ornament.
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.2)** *(Gāyatrī; Maruts; accents not reproduced)*
 
@@ -5710,7 +5798,7 @@ Closing of Rik 86.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 196 (PDF 211)
+### Printed p. 196
 
 *(Running head: "196 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
 
@@ -5748,7 +5836,7 @@ Closing of Rik 86.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 197 (PDF 212)
+### Printed p. 197
 
 *(Running head left: "A. 1 A. 6 Va. 11"; centre: "Ṛgvedasaṃhitā"; right: 197.)*
 
@@ -5763,9 +5851,11 @@ Closing of Rik 86.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
 ---
 
-### Page 198 (PDF 213)
+### Printed p. 198
 
 *(Running head: "198 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.3)** *(Gāyatrī; Maruts; accents not reproduced)*
 
@@ -5801,7 +5891,7 @@ Closing of Rik 86.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
 ---
 
-### Page 199 (PDF 214)
+### Printed p. 199
 
 *(Running head left: "A. 1 A. 6 Va. 11"; centre: "Ṛgvedasaṃhitā"; right: 199.)*
 
@@ -5825,9 +5915,11 @@ Closing of Rik 86.3: "॥ ३ ॥" (3), followed by a rule.
 
 ---
 
-### Page 200 (PDF 215)
+### Printed p. 200
 
 *(Running head: "200 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.4)** *(Gāyatrī; Maruts; accents not reproduced)*
 
@@ -5865,7 +5957,7 @@ Closing of Rik 86.3: "॥ ३ ॥" (3), followed by a rule.
 
 ---
 
-### Page 201 (PDF 216)
+### Printed p. 201
 
 *(Running head left: "A. 1 A. 6 Va. 11"; centre: "Ṛgvedasaṃhitā"; right: 201.)*
 
@@ -5890,9 +5982,11 @@ Closing of Rik 86.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 202 (PDF 217)
+### Printed p. 202
 
 *(Running head: "202 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.5)** *(Gāyatrī; Maruts; accents not reproduced)*
 
@@ -5929,7 +6023,7 @@ Closing of Rik 86.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 203 (PDF 218)
+### Printed p. 203
 
 *(Running head left: "A. 1 A. 6 Va. 11"; centre: "Ṛgvedasaṃhitā"; right: 203.)*
 
@@ -5955,7 +6049,7 @@ Closing of Rik 86.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 204 (PDF 219)
+### Printed p. 204
 
 *(Running head: "204 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
 
@@ -5964,6 +6058,8 @@ Closing of Rik 86.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 - **सस्रुषीः** (cont.) — "…when the feminine is intended, by "उगितश्च" (*ugitaś ca*) the affix *ṅīp*; since an affix beginning with a vowel (*ajādi*) follows, the *bha* designation arises, so by "वसोः सम्प्रसारणम्" (*vasoḥ saṃprasāraṇam*) the *saṃprasāraṇa* of the *v* of *vasu* (*u*-substitution); by "सम्प्रसारणाच्च" the earlier form for the *a* of *vas*; by "शासिवसिघसीनां च" (Pā. Sū. 8-3-[60]) the *ṣatva* for the *s* of *vas*; the form *sasruṣī*; in the nominative plural, with *jas* following, by "वा छन्दसि" (Pā. Sū. 6-1-[106]) the lengthening to the homorganic vowel; the form *sasruṣīḥ*."
 
 Closing of Rik 86.5: "॥ ५ ॥" (5), followed by a printer's ornament.
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.6)** *(Gāyatrī; Maruts; accents not reproduced)*
 
@@ -5993,7 +6089,7 @@ Closing of Rik 86.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 205 (PDF 220)
+### Printed p. 205
 
 *(Running head left: "A. 1 A. 6 Va. 12"; centre: "Ṛgvedasaṃhitā"; right: 205.)*
 
@@ -6027,7 +6123,7 @@ Closing of Rik 86.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 206 (PDF 221)
+### Printed p. 206
 
 *(Running head: "206 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
 
@@ -6044,6 +6140,8 @@ Closing of Rik 86.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 Closing of Rik 86.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
+#### Ṛk 7
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.7)** *(Gāyatrī; Maruts; accents not reproduced)*
 
 > सु॒भगः॒ स प्र॑यज्यवो॒ मरु॑तो अस्तु॒ मर्त्यः॑ ।
@@ -6055,7 +6153,7 @@ Closing of Rik 86.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 207 (PDF 222)
+### Printed p. 207
 
 *(Running head left: "A. 1 A. 6 Va. 12"; centre: "Ṛgvedasaṃhitā"; right: 207. )*
 
@@ -6094,7 +6192,7 @@ Closing of Rik 86.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 208 (PDF 223)
+### Printed p. 208
 
 *(Running head: "208 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
 
@@ -6113,6 +6211,8 @@ Closing of Rik 86.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 Closing of Rik 86.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
+#### Ṛk 8
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.8)** *(Gāyatrī; Maruts; accents not reproduced)*
 
 > श॒श॒मा॒नस्य॑ वा नरः॒ स्वेद॑स्य सत्यशवसः ।
@@ -6124,7 +6224,7 @@ Closing of Rik 86.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 209 (PDF 224)
+### Printed p. 209
 
 *(Running head left: "A. 1 A. 6 Va. 12"; centre: "Ṛgvedasaṃhitā"; right: 209. Foot: printer's signature "14 … Volume 7".)*
 
@@ -6161,7 +6261,7 @@ Closing of Rik 86.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 210 (PDF 225)
+### Printed p. 210
 
 *(Running head: "210 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
 
@@ -6182,7 +6282,7 @@ Closing of Rik 86.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 211 (PDF 226)
+### Printed p. 211
 
 *(Running head left: "A. 1 A. 6 Va. 12"; centre: "Ṛgvedasaṃhitā"; right: 211.)*
 
@@ -6191,6 +6291,8 @@ Closing of Rik 86.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 - **कामस्य** — genitive singular; since it is read in the *vṛṣādi* list, by "वृषादीनां च" (Pā. Sū. 6-1-[203]) the first syllable acute; by the statement "क्रियाग्रहणं कर्तव्यम्" in the sūtra that gives the rule for the *sampradāna*, the object receives the designation *sampradāna*; so the genitive (*ṣaṣṭhī*) comes in the sense of the dative.
 
 Closing of Rik 86.8: "॥ ८ ॥" (8), followed by a printer's ornament.
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.9)** *(Gāyatrī; Maruts; accents not reproduced)*
 
@@ -6222,7 +6324,7 @@ Closing of Rik 86.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 212 (PDF 227)
+### Printed p. 212
 
 *(Running head: "212 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
 
@@ -6254,7 +6356,7 @@ Closing of Rik 86.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 213 (PDF 228)
+### Printed p. 213
 
 *(Running head left: "A. 1 A. 6 Va. 12"; centre: "Ṛgvedasaṃhitā"; right: 213.)*
 
@@ -6265,6 +6367,8 @@ Closing of Rik 86.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 - **विध्यता** — the root *vyadha tāḍane*; *loṭ*, second person plural; by "तस्थस्थमिपां तान्तन्तामः" the substitute *ta*; by "दिवादिभ्यः श्यन्" the *vikaraṇa* *śyan*; since the affix is *pit*-less (*sārvadhātukam apit*) it is *ṅit*, and by "ग्रहिज्यावयिव्यधिवष्टिविचतिवृश्चतिपृच्छतिभृज्जतीनां ङिति च" (Pā. Sū. 6-1-[16]) the *saṃprasāraṇa* of the root (the *y*); by "सम्प्रसारणाच्च" the earlier form; the form *vidhyata*; since the affix is *ṅit*, by "ऋचि तुनुघमक्षुतङ्कुत्रोरुष्याणाम्" (Pā. Sū. 6-3-[133]) the lengthening in the Saṃhitā; since the verb stands at the beginning of a *pāda*, no *nighāta*; since the unaccented *upadeśa* follows, the affix is unaccented, and the root's accent remains.
 
 Closing of Rik 86.9: "॥ ९ ॥" (9), followed by a rule.
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 86.10)** *(Gāyatrī — the last Ṛk; Maruts; accents not reproduced)*
 
@@ -6286,7 +6390,7 @@ Closing of Rik 86.9: "॥ ९ ॥" (9), followed by a rule.
 
 ---
 
-### Page 214 (PDF 229)
+### Printed p. 214
 
 *(Running head: "214 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86".)*
 
@@ -6312,7 +6416,7 @@ Closing of Rik 86.9: "॥ ९ ॥" (9), followed by a rule.
 
 ---
 
-### Page 215 (PDF 230)
+### Printed p. 215
 
 *(Running head left: "A. 1 A. 6 Va. 12"; centre: "Ṛgvedasaṃhitā"; right: 215.)*
 
@@ -6337,7 +6441,7 @@ Closing of Rik 86.9: "॥ ९ ॥" (9), followed by a rule.
 
 ---
 
-### Page 216 (PDF 231)
+### Printed p. 216
 
 *(Running head: "216 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 86 [print: 87?]".)*
 
@@ -6349,7 +6453,7 @@ Closing of Rik 86.10: "॥ १० ॥" (10). *(The print has no separate closing
 
 ---
 
-## Sūkta 87 (Maṇḍala 1, Sūkta 87) — "एंभत्तेळनेय सूक्तवु" (*embhattēḷaneya sūktavu*, "the eighty-seventh Sūkta")
+## Sūkta 87 (Maṇḍala 1)
 
 *(Heading printed large, in Kannada: "ಎಂಭತ್ತೇಳನೆಯ ಸೂಕ್ತವು". The contents table of the volume gives p. 215 for this sūkta; in the print it begins on p. 216.)*
 
@@ -6378,9 +6482,11 @@ Closing of Rik 86.10: "॥ १० ॥" (10). *(The print has no separate closing
 
 ---
 
-### Page 217 (PDF 232)
+### Printed p. 217
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 217.)*
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 87.1)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -6412,7 +6518,7 @@ Closing of Rik 86.10: "॥ १० ॥" (10). *(The print has no separate closing
 
 ---
 
-### Page 218 (PDF 233)
+### Printed p. 218
 
 *(Running head: "218 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6426,7 +6532,7 @@ Closing of Rik 86.10: "॥ १० ॥" (10). *(The print has no separate closing
 
 ---
 
-### Page 219 (PDF 234)
+### Printed p. 219
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 219.)*
 
@@ -6451,7 +6557,7 @@ Closing of Rik 86.10: "॥ १० ॥" (10). *(The print has no separate closing
 
 ---
 
-### Page 220 (PDF 235)
+### Printed p. 220
 
 *(Running head: "220 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6474,7 +6580,7 @@ Closing of Rik 86.10: "॥ १० ॥" (10). *(The print has no separate closing
 
 ---
 
-### Page 221 (PDF 236)
+### Printed p. 221
 
 *(Running head left: "A. 1 A. 6 Va. 13 [?]"; centre: "Ṛgvedasaṃhitā"; right: 221.)*
 
@@ -6490,9 +6596,11 @@ Closing of Rik 87.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 222 (PDF 237)
+### Printed p. 222
 
 *(Running head: "222 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 87.2)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -6524,7 +6632,7 @@ Closing of Rik 87.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 223 (PDF 238)
+### Printed p. 223
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 223.)*
 
@@ -6554,7 +6662,7 @@ Closing of Rik 87.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 224 (PDF 239)
+### Printed p. 224
 
 *(Running head: "224 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6577,7 +6685,7 @@ Closing of Rik 87.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 225 (PDF 240)
+### Printed p. 225
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 225. Foot: printer's signature "15 … Volume 7".)*
 
@@ -6590,6 +6698,8 @@ Closing of Rik 87.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 Closing of Rik 87.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
+#### Ṛk 3
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 87.3)** *(Jagatī; Maruts; accents not reproduced)*
 
 > प्रैषा॒मज्मे॑षु विथु॒रेव॑ रेजते॒ भूमि॒र्यामे॑षु॒ यद्ध॑ यु॒ञ्जते॑ शु॒भे ।
@@ -6601,7 +6711,7 @@ Closing of Rik 87.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
 ---
 
-### Page 226 (PDF 241)
+### Printed p. 226
 
 *(Running head: "226 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6624,7 +6734,7 @@ Closing of Rik 87.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
 ---
 
-### Page 227 (PDF 242)
+### Printed p. 227
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 227.)*
 
@@ -6653,7 +6763,7 @@ Closing of Rik 87.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
 ---
 
-### Page 228 (PDF 243)
+### Printed p. 228
 
 *(Running head: "228 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6672,7 +6782,7 @@ Closing of Rik 87.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
 ---
 
-### Page 229 (PDF 244)
+### Printed p. 229
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 229.)*
 
@@ -6683,6 +6793,8 @@ Closing of Rik 87.2: "॥ २ ॥" (2), followed by a printer's ornament.
 - **पनयन्त** — the root *pana vyavahāre*; by "गुपूधूपविच्छिपणिपनिभ्य आयः" (*gupūdhūpavicchipaṇipanibhya āyaḥ*, Pā. Sū. 3-1-28) the affix *āya* in its own sense; by "सनाद्यन्ता धातवः" the root-status for what ends in *āya*; in the present sense, by "छन्दसि लुङ्लङ्लिटः" *laṅ*; by "व्यत्ययो बहुलम्" the shortening in *panāya*; in the third person plural, by "झोऽन्तः" the substitute *ant*; *śap*; by "अतो गुणे" the *pararūpa*; by "बहुलं छन्दस्यमाङ्योगेऽपि" the augment *aṭ* does not come; since it follows an *atiṅanta*, the *nighāta* accent.
 
 Closing of Rik 87.3: "॥ ३ ॥" (3), followed by a printer's ornament.
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 87.4)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -6695,7 +6807,7 @@ Closing of Rik 87.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 230 (PDF 245)
+### Printed p. 230
 
 *(Running head: "230 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6722,7 +6834,7 @@ Closing of Rik 87.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 231 (PDF 246)
+### Printed p. 231
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 231.)*
 
@@ -6751,7 +6863,7 @@ Closing of Rik 87.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 232 (PDF 247)
+### Printed p. 232
 
 *(Running head: "232 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6767,7 +6879,7 @@ Closing of Rik 87.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 233 (PDF 248)
+### Printed p. 233
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 233.)*
 
@@ -6777,6 +6889,8 @@ Closing of Rik 87.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 - **वृषा** — the word *vṛṣan* ends in the affix *kanin* and so is acute on its first syllable; the nominative singular.
 
 Closing of Rik 87.4: "॥ ४ ॥" (4), followed by a printer's ornament.
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 87.5)** *(Jagatī; Maruts; accents not reproduced)*
 
@@ -6802,7 +6916,7 @@ Closing of Rik 87.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 234 (PDF 249)
+### Printed p. 234
 
 *(Running head: "234 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6824,7 +6938,7 @@ Closing of Rik 87.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 235 (PDF 250)
+### Printed p. 235
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 235.)*
 
@@ -6849,7 +6963,7 @@ Closing of Rik 87.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 236 (PDF 251)
+### Printed p. 236
 
 *(Running head: "236 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6864,9 +6978,11 @@ Closing of Rik 87.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 237 (PDF 252)
+### Printed p. 237
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 237.)*
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 87.6)** *(Jagatī — the last Ṛk; Maruts; accents not reproduced)*
 
@@ -6896,7 +7012,7 @@ Closing of Rik 87.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 238 (PDF 253)
+### Printed p. 238
 
 *(Running head: "238 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6925,7 +7041,7 @@ Closing of Rik 87.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 239 (PDF 254)
+### Printed p. 239
 
 *(Running head left: "A. 1 A. 6 Va. 13"; centre: "Ṛgvedasaṃhitā"; right: 239.)*
 
@@ -6960,7 +7076,7 @@ Closing of Rik 87.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 240 (PDF 255)
+### Printed p. 240
 
 *(Running head: "240 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 87".)*
 
@@ -6977,9 +7093,9 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 
 ---
 
-## Sūkta 88 (Maṇḍala 1, Sūkta 88) — "एंभत्तेंटनेय सूक्तवु" (*embhatteṇṭaneya sūktavu*, "the eighty-eighth Sūkta")
+## Sūkta 88 (Maṇḍala 1)
 
-### Page 241 (PDF 256)
+### Printed p. 241
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 241. Foot: printer's signature "16 … Volume 7". Heading printed large, in Kannada: "ಎಂಭತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು".)*
 
@@ -6999,7 +7115,7 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 
 ---
 
-### Page 242 (PDF 257)
+### Printed p. 242
 
 *(Running head: "242 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7013,6 +7129,8 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 - ऋषिः — गोतमो राहूगणः — *ṛṣi: Gotama Rāhūgaṇa*
 - देवता — मरुतः — *deity: the Maruts*
 - छन्दः — १, ६ प्रस्तारपङ्क्तिः; २–४ त्रिष्टुप्; ५ विराडूपा — *metre: Ṛks 1 and 6 Prastārapaṅkti; 2–4 Triṣṭubh; 5 Virāḍrūpā*
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 88.1)** *(Prastārapaṅkti; Maruts; accents not reproduced)*
 
@@ -7034,7 +7152,7 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 
 ---
 
-### Page 243 (PDF 258)
+### Printed p. 243
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 243.)*
 
@@ -7050,7 +7168,7 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 
 ---
 
-### Page 244 (PDF 259)
+### Printed p. 244
 
 *(Running head: "244 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7078,7 +7196,7 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 
 ---
 
-### Page 245 (PDF 260)
+### Printed p. 245
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 245.)*
 
@@ -7105,7 +7223,7 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 
 ---
 
-### Page 246 (PDF 261)
+### Printed p. 246
 
 *(Running head: "246 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7129,7 +7247,7 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 
 ---
 
-### Page 247 (PDF 262)
+### Printed p. 247
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 247.)*
 
@@ -7138,6 +7256,8 @@ Closing of Rik 8.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The p
 - **सुमायाः** — *śobhanāḥ māyāḥ (karmāṇi) yeṣāṃ te sumāyāḥ*; vocative plural; by "आमन्त्रितस्य च" the *nighāta* accent.
 
 Closing of Rik 88.1: "॥ १ ॥" (1), followed by a printer's ornament.
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 88.2)** *(Triṣṭubh; Maruts; accents not reproduced)*
 
@@ -7157,7 +7277,7 @@ Closing of Rik 88.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 248 (PDF 263)
+### Printed p. 248
 
 *(Running head: "248 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7173,7 +7293,7 @@ Closing of Rik 88.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 249 (PDF 264)
+### Printed p. 249
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 249.)*
 
@@ -7206,7 +7326,7 @@ Closing of Rik 88.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 250 (PDF 265)
+### Printed p. 250
 
 *(Running head: "250 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7224,9 +7344,11 @@ Closing of Rik 88.2: "॥ २ ॥" (2).
 
 ---
 
-### Page 251 (PDF 266)
+### Printed p. 251
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 251.)*
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 88.3)** *(Triṣṭubh; Maruts; accents not reproduced)*
 
@@ -7252,7 +7374,7 @@ Closing of Rik 88.2: "॥ २ ॥" (2).
 
 ---
 
-### Page 252 (PDF 267)
+### Printed p. 252
 
 *(Running head: "252 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7284,7 +7406,7 @@ Closing of Rik 88.2: "॥ २ ॥" (2).
 
 ---
 
-### Page 253 (PDF 268)
+### Printed p. 253
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 253.)*
 
@@ -7304,7 +7426,7 @@ Closing of Rik 88.2: "॥ २ ॥" (2).
 
 ---
 
-### Page 254 (PDF 269)
+### Printed p. 254
 
 *(Running head: "254 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7315,6 +7437,8 @@ Closing of Rik 88.2: "॥ २ ॥" (2).
 - **धनयन्ते** — *dhanaṃ kurvanti dhanayante*; by "तत्करोति तदाचष्टे" the affix *ṇic* in the sense of the root's meaning after a nominal stem; by "इष्ठवत्…" (as read: *iṣṭhavat*) the extension that *iṣṭha* gives, so that, with *ṇic* following, the *ṭi*-loss occurs; by "सनाद्यन्ता धातवः" it gets the designation of a root; *laṭ*, third person plural, the substitute *ant*; *śap* the *vikaraṇa*; because of *śap* the *guṇa* of *ṇic*, and *ay*-substitution; since it follows an *atiṅanta*, the *nighāta*.
 
 Closing of Rik 88.3: "॥ ३ ॥" (3), followed by a printer's ornament.
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 88.4)** *(Triṣṭubh; Maruts; accents not reproduced)*
 
@@ -7335,7 +7459,7 @@ Closing of Rik 88.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 255 (PDF 270)
+### Printed p. 255
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 255.)*
 
@@ -7354,7 +7478,7 @@ Closing of Rik 88.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 256 (PDF 271)
+### Printed p. 256
 
 *(Running head: "256 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7380,7 +7504,7 @@ Closing of Rik 88.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 257 (PDF 272)
+### Printed p. 257
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 257. Foot: printer's signature "17 … Volume 7".)*
 
@@ -7403,7 +7527,7 @@ Closing of Rik 88.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 258 (PDF 273)
+### Printed p. 258
 
 *(Running head: "258 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7414,6 +7538,8 @@ Closing of Rik 88.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 - **पिबध्यै** — the root *pā pāne*; in the sense of *tumun*, by "तुमर्थे सेसेनसेअसेन्…" (Pā. Sū. 3-4-[9]) the affix *śadhyai*; since it is *śit*, by "पाघ्राध्मास्थाम्नादाण्…" (Pā. Sū. 7-3-[78]) the substitute *piba* for the root; since the affix is *nit*, the first syllable is acute.
 
 Closing of Rik 88.4: "॥ ४ ॥" (4), followed by a printer's ornament.
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 88.5)** *(Virāḍrūpā — eleven + eleven + eleven + eight; Maruts; accents not reproduced)*
 
@@ -7433,7 +7559,7 @@ Closing of Rik 88.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 259 (PDF 274)
+### Printed p. 259
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 259.)*
 
@@ -7457,7 +7583,7 @@ Closing of Rik 88.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 260 (PDF 275)
+### Printed p. 260
 
 *(Running head: "260 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7478,7 +7604,7 @@ Closing of Rik 88.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 261 (PDF 276)
+### Printed p. 261
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 261.)*
 
@@ -7502,9 +7628,11 @@ Closing of Rik 88.5: "॥ ५ ॥" (5).
 
 ---
 
-### Page 262 (PDF 277)
+### Printed p. 262
 
 *(Running head: "262 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 88.6)** *(Prastārapaṅkti — the last Ṛk; Maruts; accents not reproduced)*
 
@@ -7540,7 +7668,7 @@ Closing of Rik 88.5: "॥ ५ ॥" (5).
 
 ---
 
-### Page 263 (PDF 278)
+### Printed p. 263
 
 *(Running head left: "A. 1 A. 6 Va. 14"; centre: "Ṛgvedasaṃhitā"; right: 263.)*
 
@@ -7567,7 +7695,7 @@ Closing of Rik 88.5: "॥ ५ ॥" (5).
 
 ---
 
-### Page 264 (PDF 279)
+### Printed p. 264
 
 *(Running head: "264 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 88".)*
 
@@ -7582,7 +7710,7 @@ Closing of Rik 88.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The 
 
 ---
 
-## Sūkta 89 (Maṇḍala 1, Sūkta 89) — "एंभत्तोंभत्तनेय सूक्तवु" (*embhattombhattaneya sūktavu*, "the eighty-ninth Sūkta")
+## Sūkta 89 (Maṇḍala 1)
 
 *(Heading printed large, in Kannada: "ಎಂಭತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು". Printed p. 264, lower half; the contents table gives p. 264.)*
 
@@ -7596,7 +7724,7 @@ Closing of Rik 88.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 265 (PDF 280)
+### Printed p. 265
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 265.)*
 
@@ -7619,9 +7747,11 @@ Closing of Rik 88.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 266 (PDF 281)
+### Printed p. 266
 
 *(Running head: "266 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.1)** *(Jagatī; Viśvedevas; accents not reproduced)*
 
@@ -7649,7 +7779,7 @@ Closing of Rik 88.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 267 (PDF 282)
+### Printed p. 267
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 267.)*
 
@@ -7679,7 +7809,7 @@ Closing of Rik 88.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 268 (PDF 283)
+### Printed p. 268
 
 *(Running head: "268 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -7700,7 +7830,7 @@ Closing of Rik 88.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 269 (PDF 284)
+### Printed p. 269
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 269.)*
 
@@ -7713,6 +7843,8 @@ Closing of Rik 88.6: "॥ ६ ॥" (6), followed by a printer's ornament. *(The 
 
 Closing of Rik 89.1: "॥ १ ॥" (1).
 
+#### Ṛk 2
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.2)** *(Jagatī; Viśvedevas; accents not reproduced)*
 
 > दे॒वानां॑ भ॒द्रा सु॑म॒तिर्ऋ॑जूय॒तां दे॒वानां॑ रा॒तिर॒भि नो॒ नि व॑र्तताम् ।
@@ -7724,7 +7856,7 @@ Closing of Rik 89.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 270 (PDF 285)
+### Printed p. 270
 
 *(Running head: "270 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -7751,7 +7883,7 @@ Closing of Rik 89.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 271 (PDF 286)
+### Printed p. 271
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 271.)*
 
@@ -7781,7 +7913,7 @@ Closing of Rik 89.1: "॥ १ ॥" (1).
 
 ---
 
-### Page 272 (PDF 287)
+### Printed p. 272
 
 *(Running head: "272 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -7799,9 +7931,11 @@ Closing of Rik 89.2: "॥ २ ॥" (2).
 
 ---
 
-### Page 273 (PDF 288)
+### Printed p. 273
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 273. Foot: printer's signature "18 … Volume 7".)*
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.3)** *(Jagatī; Viśvedevas; accents not reproduced)*
 
@@ -7832,7 +7966,7 @@ Closing of Rik 89.2: "॥ २ ॥" (2).
 
 ---
 
-### Page 274 (PDF 289)
+### Printed p. 274
 
 *(Running head: "274 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -7852,7 +7986,7 @@ Closing of Rik 89.2: "॥ २ ॥" (2).
 
 ---
 
-### Page 275 (PDF 290)
+### Printed p. 275
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 275.)*
 
@@ -7882,7 +8016,7 @@ That is, of the female deities of the middle region (the atmospheric deities), A
 
 ---
 
-### Page 276 (PDF 291)
+### Printed p. 276
 
 *(Running head: "276 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -7920,7 +8054,7 @@ That is, since the Aśvin deities pervade all with water, they are called Aśvin
 
 ---
 
-### Page 277 (PDF 292)
+### Printed p. 277
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 277.)*
 
@@ -7932,7 +8066,7 @@ That is, since the Aśvin deities pervade all with water, they are called Aśvin
 
 ---
 
-### Page 278 (PDF 293)
+### Printed p. 278
 
 *(Running head: "278 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -7941,6 +8075,8 @@ That is, since the Aśvin deities pervade all with water, they are called Aśvin
 - **मयस्करत्** (cont.) — "…it comes; but by "अतः कृकमिकंसकुम्भपात्रकुशाकर्णीष्वनव्ययस्य" (Pā. Sū. 83-46) since *a* precedes, the *s* for the visarga; in *mayaskarat* by "तिङ्ङतिङः" the *nighāta* accent for the *tiṅanta*."
 
 Closing of Rik 89.3: "॥ ३ ॥" (3), followed by a printer's ornament.
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.4)** *(Jagatī; Viśvedevas; accents not reproduced)*
 
@@ -7966,7 +8102,7 @@ Closing of Rik 89.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 279 (PDF 294)
+### Printed p. 279
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 279.)*
 
@@ -7997,7 +8133,7 @@ Closing of Rik 89.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 280 (PDF 295)
+### Printed p. 280
 
 *(Running head: "280 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8016,7 +8152,7 @@ Closing of Rik 89.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 
 ---
 
-### Page 281 (PDF 296)
+### Printed p. 281
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 281.)*
 
@@ -8026,6 +8162,8 @@ Closing of Rik 89.3: "॥ ३ ॥" (3), followed by a printer's ornament.
 - **युवम्** — the word *yuṣmad*; after it, since the nominative dual follows, by "जसः प्रथमयोरम्" (Pā. Sū. 7-1-[28]) the substitute *am*; by "युवावौ द्विवचने" the substitutes *yuvā* for the portion of the base up to *m*; by "प्रथमायाश्च द्विवचने भाषायाम्" (Pā. Sū. 6-2-88) the *ātva* [= long *ā*] is stated for the spoken language, so it does not come in the Chandas; by "शेषे लोपः" the loss of the portion after *m*.
 
 Closing of Rik 89.4: "॥ ४ ॥" (4), followed by a printer's ornament.
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.5)** *(Jagatī; Viśvedevas — here addressed to Pūṣan; accents not reproduced)*
 
@@ -8046,7 +8184,7 @@ Closing of Rik 89.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 282 (PDF 297)
+### Printed p. 282
 
 *(Running head: "282 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8072,7 +8210,7 @@ Closing of Rik 89.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 283 (PDF 298)
+### Printed p. 283
 
 *(Running head left: "A. 1 A. 6 Va. 15"; centre: "Ṛgvedasaṃhitā"; right: 283.)*
 
@@ -8096,7 +8234,7 @@ Closing of Rik 89.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 ---
 
-### Page 284 (PDF 299)
+### Printed p. 284
 
 *(Running head: "284 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8112,6 +8250,8 @@ Closing of Rik 89.4: "॥ ४ ॥" (4), followed by a printer's ornament.
 
 Closing of Rik 89.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
+#### Ṛk 6
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.6)** *(Virāṭsthānā; Viśvedevas; accents not reproduced; the verse begins at the foot of p. 284 and runs on p. 285)*
 
 > स्व॒स्ति न॒ इन्द्रो॑ वृ॒द्धश्र॑वाः स्व॒स्ति नः॑ पू॒षा वि॒श्ववे॑दाः ।
@@ -8121,7 +8261,7 @@ Closing of Rik 89.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 285 (PDF 300)
+### Printed p. 285
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 285.)*
 
@@ -8157,7 +8297,7 @@ Closing of Rik 89.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 286 (PDF 301)
+### Printed p. 286
 
 *(Running head: "286 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8181,7 +8321,7 @@ Closing of Rik 89.5: "॥ ५ ॥" (5), followed by a printer's ornament.
 
 ---
 
-### Page 287 (PDF 302)
+### Printed p. 287
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 287.)*
 
@@ -8202,9 +8342,11 @@ Closing of Rik 89.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 288 (PDF 303)
+### Printed p. 288
 
 *(Running head: "288 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.7)** *(Jagatī; Viśvedevas; accents not reproduced)*
 
@@ -8232,7 +8374,7 @@ Closing of Rik 89.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 289 (PDF 304)
+### Printed p. 289
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 289. Foot: printer's signature "19 … Volume 7".)*
 
@@ -8256,7 +8398,7 @@ Closing of Rik 89.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 290 (PDF 305)
+### Printed p. 290
 
 *(Running head: "290 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8305,7 +8447,7 @@ Closing of Rik 89.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 ---
 
-### Page 291 (PDF 306)
+### Printed p. 291
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 291.)*
 
@@ -8318,6 +8460,8 @@ Closing of Rik 89.6: "॥ ६ ॥" (6), followed by a printer's ornament.
 
 Closing of Rik 89.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
+#### Ṛk 8
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.8)** *(Triṣṭubh; Viśvedevas; accents not reproduced)*
 
 > भ॒द्रं कर्णे॑भिः शृणुयाम देवा भ॒द्रं प॑श्येमा॒क्षभि॑र्यजत्राः ।
@@ -8329,7 +8473,7 @@ Closing of Rik 89.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 292 (PDF 307)
+### Printed p. 292
 
 *(Running head: "292 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8362,7 +8506,7 @@ Closing of Rik 89.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 293 (PDF 308)
+### Printed p. 293
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 293.)*
 
@@ -8384,7 +8528,7 @@ Closing of Rik 89.7: "॥ ७ ॥" (7), followed by a printer's ornament.
 
 ---
 
-### Page 294 (PDF 309)
+### Printed p. 294
 
 *(Running head: "294 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8409,9 +8553,11 @@ Closing of Rik 89.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 295 (PDF 310)
+### Printed p. 295
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 295.)*
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.9)** *(Triṣṭubh; Viśvedevas; accents not reproduced)*
 
@@ -8433,7 +8579,7 @@ Closing of Rik 89.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 296 (PDF 311)
+### Printed p. 296
 
 *(Running head: "296 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8457,7 +8603,7 @@ Closing of Rik 89.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 297 (PDF 312)
+### Printed p. 297
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 297.)*
 
@@ -8485,7 +8631,7 @@ Closing of Rik 89.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 298 (PDF 313)
+### Printed p. 298
 
 *(Running head: "298 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8500,9 +8646,11 @@ Closing of Rik 89.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
 ---
 
-### Page 299 (PDF 314)
+### Printed p. 299
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 299.)*
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 89.10)** *(Triṣṭubh — the last Ṛk; Viśvedevas; accents not reproduced)*
 
@@ -8539,7 +8687,7 @@ Closing of Rik 89.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
 ---
 
-### Page 300 (PDF 315)
+### Printed p. 300
 
 *(Running head: "300 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8564,7 +8712,7 @@ Closing of Rik 89.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
 ---
 
-### Page 301 (PDF 316)
+### Printed p. 301
 
 *(Running head left: "A. 1 A. 6 Va. 16"; centre: "Ṛgvedasaṃhitā"; right: 301.)*
 
@@ -8594,7 +8742,7 @@ Closing of Rik 89.9: "॥ ९ ॥" (9), followed by a printer's ornament.
 
 ---
 
-### Page 302 (PDF 317)
+### Printed p. 302
 
 *(Running head: "302 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 89".)*
 
@@ -8614,9 +8762,9 @@ Closing of Rik 89.10: "॥ १० ॥" (10), followed by a printer's ornament. *
 
 ---
 
-## Sūkta 90 (Maṇḍala 1, Sūkta 90) — "तोंभत्तनेय सूक्तवु" (*tombhattaneya sūktavu*, "the ninetieth Sūkta")
+## Sūkta 90 (Maṇḍala 1)
 
-### Page 303 (PDF 318)
+### Printed p. 303
 
 *(Running head left: "A. 1 A. 6 Va. 17"; centre: "Ṛgvedasaṃhitā"; right: 303. Heading printed large, in Kannada: "ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು". The contents table gives p. 303.)*
 
@@ -8647,9 +8795,11 @@ Closing of Rik 89.10: "॥ १० ॥" (10), followed by a printer's ornament. *
 
 ---
 
-### Page 304 (PDF 319)
+### Printed p. 304
 
 *(Running head: "304 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 90.1)** *(Gāyatrī; accents not reproduced)*
 
@@ -8685,7 +8835,7 @@ Closing of Rik 89.10: "॥ १० ॥" (10), followed by a printer's ornament. *
 
 ---
 
-### Page 305 (PDF 320)
+### Printed p. 305
 
 *(Running head left: "A. 1 A. 6 Va. 17"; centre: "Ṛgvedasaṃhitā"; right: 305. Foot: printer's signature "20 … Volume 7".)*
 
@@ -8710,7 +8860,7 @@ Closing of Rik 89.10: "॥ १० ॥" (10), followed by a printer's ornament. *
 
 ---
 
-### Page 306 (PDF 321)
+### Printed p. 306
 
 *(Running head: "306 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -8719,6 +8869,8 @@ Closing of Rik 89.10: "॥ १० ॥" (10), followed by a printer's ornament. *
 - **सजोषाः** (cont.) — "…*prītiḥ yasya saḥ sajoṣāḥ*; by "गतिकारकोपपदात्कृत्" the base accent of the *kṛdutarapada*."
 
 Closing of Rik 90.1: "॥ १ ॥" (1), followed by a printer's ornament.
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 90.2)** *(Gāyatrī; accents not reproduced)*
 
@@ -8748,7 +8900,7 @@ Closing of Rik 90.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 307 (PDF 322)
+### Printed p. 307
 
 *(Running head left: "A. 1 A. 6 Va. 17"; centre: "Ṛgvedasaṃhitā"; right: 307.)*
 
@@ -8779,7 +8931,7 @@ Closing of Rik 90.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 ---
 
-### Page 308 (PDF 323)
+### Printed p. 308
 
 *(Running head: "308 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -8793,6 +8945,8 @@ Closing of Rik 90.1: "॥ १ ॥" (1), followed by a printer's ornament.
 
 Closing of Rik 90.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
+#### Ṛk 3
+
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 90.3)** *(Gāyatrī; accents not reproduced)*
 
 > ते अ॒स्मभ्यं॒ शर्म॑ यंसन्न॒मृता॒ मर्त्ये॑भ्यः ।
@@ -8804,7 +8958,7 @@ Closing of Rik 90.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
 ---
 
-### Page 309 (PDF 324)
+### Printed p. 309
 
 *(Running head left: "A. 1 A. 6 Va. 17"; centre: "Ṛgvedasaṃhitā"; right: 309.)*
 
@@ -8844,7 +8998,7 @@ Closing of Rik 90.2: "॥ २ ॥" (2), followed by a printer's ornament.
 
 ---
 
-### Page 310 (PDF 325)
+### Printed p. 310
 
 *(Running head: "310 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -8860,6 +9014,8 @@ Closing of Rik 90.2: "॥ २ ॥" (2), followed by a printer's ornament.
 - **द्विषः** — the root *dviṣa aprītau*; by "सत्सूद्विष…" (Pā. Sū. 3-2-61) the affix *kvip*; accusative plural.
 
 Closing of Rik 90.3: "॥ ३ ॥" (3). *(A separator "— :o: —" follows in the print.)*
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 90.4)** *(Gāyatrī; accents not reproduced)*
 
@@ -8879,7 +9035,7 @@ Closing of Rik 90.3: "॥ ३ ॥" (3). *(A separator "— :o: —" follows in t
 
 ---
 
-### Page 311 (PDF 326)
+### Printed p. 311
 
 *(Running head left: "A. 1 A. 6 Va. 17"; centre: "Ṛgvedasaṃhitā"; right: 311.)*
 
@@ -8917,7 +9073,7 @@ Closing of Rik 90.3: "॥ ३ ॥" (3). *(A separator "— :o: —" follows in t
 
 ---
 
-### Page 312 (PDF 327)
+### Printed p. 312
 
 *(Running head: "312 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -8929,6 +9085,8 @@ Closing of Rik 90.3: "॥ ३ ॥" (3). *(A separator "— :o: —" follows in t
 - **वन्द्यासः** — the root *vadi abhivādanastutyoḥ*; by "ऋहलोर्ण्यत्" the affix *ṇyat*; by "इदितो नुम् धातोः" the augment *num* for the root; the form *vandya*; by "ईडवन्दवृशंसदुहां ण्यतः" (Pā. Sū. 6-1-114) the first syllable acute as an exception to the *svarita*; in the nominative plural, with *jas* following, by "आज्जसेरसुक्" the augment *asuk*; *ru*-*visarga* for the *s*: *vandyāsaḥ*.
 
 Closing of Rik 90.4: "॥ ४ ॥" (4). *(A separator "— :o: —" follows in the print.)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 90.5)** *(Gāyatrī; accents not reproduced)*
 
@@ -8950,7 +9108,7 @@ Closing of Rik 90.4: "॥ ४ ॥" (4). *(A separator "— :o: —" follows in t
 
 ---
 
-### Page 313 (PDF 328)
+### Printed p. 313
 
 *(Running head left: "A. 1 A. 6 Va. 17"; centre: "Ṛgvedasaṃhitā"; right: 313.)*
 
@@ -8989,7 +9147,7 @@ Closing of Rik 90.4: "॥ ४ ॥" (4). *(A separator "— :o: —" follows in t
 
 ---
 
-### Page 314 (PDF 329)
+### Printed p. 314
 
 *(Running head: "314 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -9008,7 +9166,7 @@ Closing of Rik 90.4: "॥ ४ ॥" (4). *(A separator "— :o: —" follows in t
 
 ---
 
-### Page 315 (PDF 330)
+### Printed p. 315
 
 *(Running head left: "A. 1 A. 6 Va. 18"; centre: "Ṛgvedasaṃhitā"; right: 315.)*
 
@@ -9017,6 +9175,8 @@ Closing of Rik 90.4: "॥ ४ ॥" (4). *(A separator "— :o: —" follows in t
 - **कर्ता** — [as printed, the Pada's *karta*; the grammar treats the Saṃhitā form *kartā*] the root *ḍukṛñ karaṇe*; in the agent sense the affix *tṛn*; because of it the *guṇa* of the root; since *tṛn* is *nit*, the first syllable is acute; nominative singular. *(The page's grammar note, as printed, treats this single word and then closes the Ṛk.)*
 
 Closing of Rik 90.5: "॥ ५ ॥" (5).
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 5.6)** *(Gāyatrī; accents not reproduced)*
 
@@ -9054,7 +9214,7 @@ Closing of Rik 90.5: "॥ ५ ॥" (5).
 
 ---
 
-### Page 316 (PDF 331)
+### Printed p. 316
 
 *(Running head: "316 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -9079,7 +9239,7 @@ Closing of Rik 90.5: "॥ ५ ॥" (5).
 
 ---
 
-### Page 317 (PDF 332)
+### Printed p. 317
 
 *(Running head left: "A. 1 A. 6 Va. 18"; centre: "Ṛgvedasaṃhitā"; right: 317.)*
 
@@ -9101,7 +9261,7 @@ Closing of Rik 90.5: "॥ ५ ॥" (5).
 
 ---
 
-### Page 318 (PDF 333)
+### Printed p. 318
 
 *(Running head: "318 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -9110,6 +9270,8 @@ Closing of Rik 90.5: "॥ ५ ॥" (5).
 - **ओषधीः** (cont.) — "…by "आतो लोप इटि च" the loss of the *ā* of the root, since an affix beginning with *i* follows [*ki* being *kit*]; the word *oṣadhi*; in the feminine, by "कृदिकारादक्तिनः" (Pā. Sū. 4-1-[45]) the affix *ṅīp*; with *jas* following, as before, by "वा छन्दसि" the lengthening of the preceding homorganic vowel; since it is read in the *dāsībhārādi* list, the first member keeps its base accent; since the word *dāsībhāra* ends in *gha* [*ghañ*], and is acute on the first syllable, this word too is acute on the first syllable."
 
 Closing of Rik 90.6: "॥ ६ ॥" (6).
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 90.7)** *(Gāyatrī; accents not reproduced)*
 
@@ -9139,7 +9301,7 @@ Closing of Rik 90.6: "॥ ६ ॥" (6).
 
 ---
 
-### Page 319 (PDF 334)
+### Printed p. 319
 
 *(Running head left: "A. 1 A. 6 Va. 18"; centre: "Ṛgvedasaṃhitā"; right: 319.)*
 
@@ -9167,7 +9329,7 @@ Closing of Rik 90.6: "॥ ६ ॥" (6).
 
 ---
 
-### Page 320 (PDF 335)
+### Printed p. 320
 
 *(Running head: "320 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -9177,6 +9339,8 @@ Closing of Rik 90.6: "॥ ६ ॥" (6).
 - **रजः** — *rajas* here denotes the meaning 'world': '*lokā rajāṃsy ucyante*' (Ni. 4-19), Yāska says: *rajanty asmin janāḥ iti rajaḥ*; the root *ranja rāge*; the affix *asun*; by the statement "रजकरजनरजःसूपसंख्यानम्" (Kā. 6-4-24-4) the *asun* following, the nasal of the root *ranj* is lost; since the affix is *nit*, the first syllable is acute.
 
 Closing of Rik 90.7: "॥ ७ ॥" (7).
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 90.8)** *(Gāyatrī; accents not reproduced)*
 
@@ -9204,7 +9368,7 @@ Closing of Rik 90.7: "॥ ७ ॥" (7).
 
 ---
 
-### Page 321 (PDF 336)
+### Printed p. 321
 
 *(Running head left: "A. 1 A. 6 Va. 18"; centre: "Ṛgvedasaṃhitā"; right: 321. Foot: printer's signature "21 … Volume 7".)*
 
@@ -9232,7 +9396,7 @@ Closing of Rik 90.7: "॥ ७ ॥" (7).
 
 ---
 
-### Page 322 (PDF 337)
+### Printed p. 322
 
 *(Running head: "322 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -9241,6 +9405,8 @@ Closing of Rik 90.7: "॥ ७ ॥" (7).
 - **सूर्यः** — *sarati ākāśe iti sūryaḥ*; the root *sṛ gatau*; by "राजसूयसूर्यमृषोद्यरुच्यकुप्यकृष्टपच्याव्यथ्याः" (Pā. Sū. 3-1-[114]) the form is fixed by *nipātana* as ending in *kyap*.
 
 Closing of Rik 90.8: "॥ ८ ॥" (8), followed by a printer's ornament.
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā (Rik 90.9)** *(Anuṣṭubh — the last Ṛk; accents not reproduced)*
 
@@ -9272,7 +9438,7 @@ Closing of Rik 90.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 323 (PDF 338)
+### Printed p. 323
 
 *(Running head left: "A. 1 A. 6 Va. 18"; centre: "Ṛgvedasaṃhitā"; right: 323.)*
 
@@ -9308,7 +9474,7 @@ Closing of Rik 90.8: "॥ ८ ॥" (8), followed by a printer's ornament.
 
 ---
 
-### Page 324 (PDF 339)
+### Printed p. 324
 
 *(Running head: "324 · Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 14 Sū. 90".)*
 
@@ -9346,9 +9512,9 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-## Sūkta 91 (Maṇḍala 1, Sūkta 91) — "तोंभत्तोंदनेय सूक्तवु" (*tombhattondaneya sūktavu*, "the ninety-first Sūkta")
+## Sūkta 91 (Maṇḍala 1)
 
-### Page 325 (PDF 340)
+### Printed p. 325
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 325. Heading printed large, in Kannada: "ತೊಂಭತ್ತೊಂದನೆಯ ಸೂಕ್ತವು". The contents table gives p. 325, which agrees.)*
 
@@ -9368,7 +9534,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 326 (PDF 341)
+### Printed p. 326
 
 *(Running head: left "326", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91" in small Kannada numerals.)*
 
@@ -9379,6 +9545,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *Number of Ṛks in the Sūkta: 23. ‖ Ṛṣi: Gotama Rāhūgaṇa ‖ Devatā: Soma ‖ Chandas: Ṛks 1–4 and 18–23 Triṣṭubh; 5–6 Gāyatrī; 17 Uṣṇih.*
 
 > ॥ ऋषिः — गोतमो राहूगणः ॥ देवता — सोमः ॥ छन्दः — १–४, १८–२३ त्रिष्टुप् । ५–६ गायत्री । १७ उष्णिक् ॥
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.1)**
 
@@ -9398,7 +9566,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 327 (PDF 342)
+### Printed p. 327
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 327.)*
 
@@ -9422,7 +9590,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 328 (PDF 343)
+### Printed p. 328
 
 *(Running head left: "328", centre: "Sāyaṇabhāṣyasahitā", right: "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9447,7 +9615,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 329 (PDF 344)
+### Printed p. 329
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 329.)*
 
@@ -9472,7 +9640,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 330 (PDF 345)
+### Printed p. 330
 
 *(Running head left: "330", centre: "Sāyaṇabhāṣyasahitā", right: "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9481,6 +9649,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *paṃthām* — stem *pathin*; since *am* follows, by *pathimathyṛbhukṣām āt* (पथिमथ्यृभुक्षामात्, Pā. Sū. 7-1-85) there is the *ā* even though the *su* is absent; *tho nthaḥ* (थो न्थः) — the *tha* is replaced by *nth*; *pathimathoḥ sarvanāmasthāne* (पथिमथोः सर्वनामस्थाने, Pā. Sū. 6-1-199) — initial-acute accent.
 *praṇītī* — root *nīñ prāpaṇe*; *striyāṃ ktin* — the *ktin* in the sense of the action; *tādau ca niti* (ताडौ च निति, Pā. Sū. 6-2-50) — because a suffix beginning with *t* and *nit* follows, the preverb *pra* keeps its natural accent; the stem followed by the instrumental singular, from *supāṃ sulug*, the preceding-similar long vowel becomes the single replacement.
 *abhajanta* — root *bhaja sevāyām*; *laṅ*, third person plural; *nighāta* accent, since it follows the preverb. ‖ 1 ‖
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.2)**
 
@@ -9500,7 +9670,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 331 (PDF 346)
+### Printed p. 331
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 331.)*
 
@@ -9527,7 +9697,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 332 (PDF 347)
+### Printed p. 332
 
 *(Running head: left "332", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9565,7 +9735,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 333 (PDF 348)
+### Printed p. 333
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 333.)*
 
@@ -9601,7 +9771,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 334 (PDF 349)
+### Printed p. 334
 
 *(Running head: left "334", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9614,6 +9784,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *dyumnebhiḥ* — as before; *bahulaṃ chandasi*, no *ais*.
 *nṛcakṣāḥ* — root *cakṣiṅ vyaktāyāṃ vāci*; the Uṇādi suffix *asun*, the stem *cakṣas*; since *nit*, initial-acute; *nṝṇāṃ cakṣāḥ*; *gatikārakopapadāt kṛt* (गतिकारकोपपदात्कृत्) — the *kṛdanta* final member keeps its own accent. ‖ 2 ‖
 
+#### Ṛk 3
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.3)**
 
 > राज्ञो॒ नु ते॒ वरु॑णस्य व्र॒तानि॑ बृ॒हद्ग॑भी॒रं तव॑ सोम॒ धाम॑ ।
@@ -9625,7 +9797,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 335 (PDF 350)
+### Printed p. 335
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 335.)*
 
@@ -9654,7 +9826,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 336 (PDF 351)
+### Printed p. 336
 
 *(Running head: left "336", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9690,7 +9862,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 337 (PDF 352)
+### Printed p. 337
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 337. Foot: printer's signature "22 … Volume 7".)*
 
@@ -9726,7 +9898,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 338 (PDF 353)
+### Printed p. 338
 
 *(Running head: left "338", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9737,6 +9909,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *śuciṣṭvam* — *śuciḥ + tvam*: since *yuṣmad* follows, by *yuṣmattattakṣuḥṣvantaḥpādam* (युष्मत्तत्तक्षुःष्वन्तःपादम्, Pā. Sū. 8-2-103, numerals as read) the visarga becomes *ṣ*.
 *asi* — root *as bhuvi*; *laṭ*, second person singular, *siP*; by *tāsasty or lopaḥ* (तासस्त्योर्लोपः, Pā. Sū. 7-4-50) the *s* of the root is elided before a *sārvadhātuka* beginning with *s*; the *tiṅ*-*nighāta* accent.
 *dakṣāyyaḥ* — root *dakṣa vṛddhau*; *śṛdakṣispṛhigrahibhya āyyaḥ* (शृदक्षिस्पृहिग्रहिभ्य आय्यः, U. 3-376); by the suffix accent the *ā* is acute. ‖ 3 ‖
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.4)**
 
@@ -9749,7 +9923,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 339 (PDF 354)
+### Printed p. 339
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 339.)*
 
@@ -9777,7 +9951,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 340 (PDF 355)
+### Printed p. 340
 
 *(Running head: left "340", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9799,7 +9973,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 341 (PDF 356)
+### Printed p. 341
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 341.)*
 
@@ -9849,7 +10023,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 342 (PDF 357)
+### Printed p. 342
 
 *(Running head: left "342", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9885,7 +10059,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 343 (PDF 358)
+### Printed p. 343
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 343.)*
 
@@ -9901,6 +10075,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *gṛbhāya* — root *grah upādāne*; *loṭ*, second person singular, *sip* → *hi*; *kryādibhyaḥ śnā* (क्र्यादिभ्यः श्ना) gives the *śnā* suffix; on that *hi* following, *śānac* would be the replacement, but *chandasi śāyajapi* (छन्दसि शायजपि, Pā. Sū. 3-1-84) gives *śāyac*; *ato heḥ* (अतो हेः, Pā. Sū. 6-41-1) — *luk* of *hi*; *gṛhāya*: *hṛgrahor bhaś chandasi* (हृग्रहोर्भश्छन्दसि, Vārttika 4823) — *ha* replaced by *bha*; the *nighāta* accent following the preverb. ‖ 4 ‖
 *(The sūtra-name in the grammar tail on p. 339, which I there read "śāyajapīti" with a query, is clearer here: *chandasi śāyajapi*.)*
 
+#### Ṛk 5
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.5)**
 
 > त्वं सो॑मासि॒ सत्प॑ति॒स्त्वं राजो॒त वृ॑त्र॒हा ।
@@ -9912,7 +10088,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 344 (PDF 359)
+### Printed p. 344
 
 *(Running head: left "344", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -9944,7 +10120,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 345 (PDF 360)
+### Printed p. 345
 
 *(Running head left: "A. 1 A. 6 Va. 19"; centre: "Ṛgvedasaṃhitā"; right: 345.)*
 
@@ -9988,7 +10164,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 346 (PDF 361)
+### Printed p. 346
 
 *(Running head: left "346", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10031,11 +10207,13 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 347 (PDF 362)
+### Printed p. 347
 
 *(Running head left: "A. 1 A. 6 Va. 20"; centre: "Ṛgvedasaṃhitā"; right: 347.)*
 
 *Vyākaraṇa-prakriyā of Rik 91.5, concluded (grammar page, noted briefly):* *vṛtrahā* — the final member's own accent is kept. *bhadraḥ* — root *bhadi kalyāṇe sukhe ca*; the Uṇādi suffix *rak*; by the suffix accent the final syllable is acute. ‖ 5 ‖
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 85.6)**
 
@@ -10064,7 +10242,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 348 (PDF 363)
+### Printed p. 348
 
 *(Running head: left "348", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10104,7 +10282,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 349 (PDF 364)
+### Printed p. 349
 
 *(Running head left: "A. 1 A. 6 Va. 20"; centre: "Ṛgvedasaṃhitā"; right: 349.)*
 
@@ -10140,13 +10318,15 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 350 (PDF 365)
+### Printed p. 350
 
 *(Running head: left "350", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
 *Vyākaraṇa-prakriyā of Rik 91.6, continued from p. 349 (grammar page, noted briefly):* *marāmahe* — (*śap* by *vyatyaya*, as at the foot of p. 349); by *ato dīrgho yañi* (अतो दीर्घो यञि) the stem-final *a* is lengthened; the *nighāta* accent, as the verb follows a word.
 *priyastotraḥ* — *priyāṇi stotrāṇi yasya saḥ*; *bahuvrīhau prakṛtyā pūrvapadam* (बहुव्रीहौ प्रकृत्या पूर्वपदम्) — the first member keeps its natural accent.
 *vanaspatiḥ* — by *ubhe vanaspatyādiṣu* (उभे वनस्पत्यादिषु, Pā. Sū. 6-2-140) both the first and the final members keep their natural accent at once. *vanānāṃ patiḥ vanaspatiḥ*: since it belongs to the *pāraskarādi* group, the augment *suṭ* comes. ‖ 6 ‖
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.7)**
 
@@ -10170,7 +10350,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 351 (PDF 366)
+### Printed p. 351
 
 *(Running head left: "A. 1 A. 6 Va. 20"; centre: "Ṛgvedasaṃhitā"; right: 351.)*
 
@@ -10202,7 +10382,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 352 (PDF 367)
+### Printed p. 352
 
 *(Running head: left "352", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10220,9 +10400,11 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 353 (PDF 368)
+### Printed p. 353
 
 *(Running head left: "A. 1 A. 6 Va. 20"; centre: "Ṛgvedasaṃhitā"; right: 353. Foot: printer's signature "23 … Volume 7".)*
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.8)**
 
@@ -10257,7 +10439,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 354 (PDF 369)
+### Printed p. 354
 
 *(Running head: left "354", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10295,7 +10477,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 355 (PDF 370)
+### Printed p. 355
 
 *(Running head left: "A. 1 A. 6 Va. 20"; centre: "Ṛgvedasaṃhitā"; right: 355.)*
 
@@ -10303,6 +10485,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *aghāyataḥ* — "he who wishes *agha*, evil, for others", *aghāyan*; by *chandasi parecchāyām api* (the sūtra as printed) the suffix *kyac* after the noun *agha*; by *kyaci ca* (क्यचि च) the *ī* would be obtained, but it is forbidden by *na chandasy aputrasya* (न छन्दस्यपुत्रस्य); by *aśvāghasyāt* (अश्वाघस्यात्, Pā. Sū. 7-4-37) *ātva* of the word *agha*: hence *aghāyat*; the ablative singular; after *śatṛ*, by *śatur anumo nadyajādī* (शतुरनुमो नद्यजादी, Pā. Sū. 6-1-173) the case-ending beginning with a vowel (*as*) takes the acute.
 *riṣyet* — root *ruṣa riṣa hiṃsāyām*; *vidhiliṅ*, third person singular; by *iteś ca* (इतेश्च) the *i* of *tip* is elided; the augment *yāsuṭ*; *śyan*; by *ato yeyaḥ* (अतो येयः) the *iyā*-replacement; since a finite verb follows [a word], the *nighāta*.
 *tvāvataḥ* — *tvat sadṛśaḥ tvāvān*; by the *vārttika* "*vatup-prakaraṇe yuṣmadasmadbhyāṃ chandasi sādṛśya upasaṃkhyānam*" the *matup* [*vatup*] suffix in the sense of similarity; with *yuṣmad + vatup*, by *pratyayottarapadayoś ca* (प्रत्ययोत्तरपदयोश्च, Pā. Sū. 7-2-98) the replacement *tva* for the stem up to *ma*; *ā sarvanāmnaḥ* (आ सर्वनाम्नः, Pā. Sū. 6-3-91) — *ātva* before *vatup*, which follows the pronoun: *tvāvat*; the genitive singular form; as *vatup* is *pit*, unaccented. ‖ 8 ‖
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.9)**
 
@@ -10320,7 +10504,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 356 (PDF 371)
+### Printed p. 356
 
 *(Running head: left "356", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10353,7 +10537,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 357 (PDF 372)
+### Printed p. 357
 
 *(Running head left: "A. 1 A. 6 Va. 20"; centre: "Ṛgvedasaṃhitā"; right: 357.)*
 
@@ -10394,7 +10578,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 358 (PDF 373)
+### Printed p. 358
 
 *(Running head: left "358", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10404,6 +10588,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *santi* — root *as bhuvi*; *laṭ*, third person plural; by *śnasor allopaḥ* (श्नसोरल्लोपः) the *a* of the root *as* is elided; since *yāḥ* ("which") in the earlier part is related, the *nighāta* of the finite verb does not occur; by the suffix accent the initial acute.
 *dāśuṣe* — root *ḍudāñ dāne*; *kvasu*, as an irregular formation, by *dāśvān sāhvān mīḍhvāṃś ca* (दाश्वान्साह्वान्मीढ्वांश्च, Pā. Sū. 6-1-12); in the dative singular, by *vasoḥ saṃprasāraṇam* (वसोः संप्रसारणम्) *saṃprasāraṇa*; by *saṃprasāraṇāc ca* (संप्रसारणाच्च) the preceding form; by *śāsivasighasīnāṃ ca* (शासिवसिघसीनां च) the *ṣatva* of the *s* of *vasu*: *dāśuṣe*.
 *avitā* — root *av rakṣaṇe*; *tṛc* in the agent sense; by *ārdhadhātukasyeḍ valādeḥ* (आर्धधातुकस्येड्वलादेः) the augment *iṭ*: *avitṛ*; the nominative singular, *su* following: an *-an-* replacement [the print names it *anaṅ*/*ānaṅ*, read doubtfully [?]]; by *aptṛntṛcsvasṛ…* (अप्तृन्तृच्स्वसृ…) the lengthening of the penultimate; *su*-elision; *n*-elision; by *cit* (चितः) the final syllable takes the acute. ‖ 9 ‖
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.10)**
 
@@ -10421,7 +10607,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 359 (PDF 374)
+### Printed p. 359
 
 *(Running head left: "A. 1 A. 6 Va. 20"; centre: "Ṛgvedasaṃhitā"; right: 359.)*
 
@@ -10462,7 +10648,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 360 (PDF 375)
+### Printed p. 360
 
 *(Running head: left "360", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10474,6 +10660,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *upāgahi* — *upa* + *ā*, the preverbs (*gatiś ca*); root *gam gatau*; *loṭ*, second person singular, *sip*; by *serhy apicca* (सेर्ह्यपिच्च) *hi* is the replacement; by *bahulaṃ chandasi* the *luk* of *śap*; since by the prescription of non-*pit* the *hi* is *ṅit*, by *anudāttopadeśa…* (अनुदात्तोपदेश…, Pā. Sū. 6-4-37) the nasal *m* of the root is elided; by *asiddhavad atrābhāt* (असिद्धवदत्राभात्, Pā. Sū. 6-4-22) the *m*-elision counts as not having occurred, so the elision of *hi* by *ato heḥ* (अतो हेः) does not come; since *upa* is a *gati* and *ā* [a preverb with the same name] follows, by *gatir gatau* (Pā. Sū. 8-1-70) the preceding preverb (*upa*) takes the *nighāta* accent.
 *vṛdhe* — root *vṛdhu vṛddhau*; after the suffix *kvip* the word is *vṛdh*; the dative singular; by *sāvekācas tṛtīyādir vibhaktiḥ* (सावेकाचस्तृतीयादिर्विभक्तिः, Pā. Sū. 6-1-168) the case-ending takes the acute. ‖ 10 ‖
 
+#### Ṛk 11
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.11)**
 
 > सोम॑ गी॒र्भिष्ट्वा॑ व॒यं व॒र्धया॑मो वचो॒विदः॑ ।
@@ -10483,7 +10671,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 361 (PDF 376)
+### Printed p. 361
 
 *(Running head left: "A. 1 A. 6 Va. 20 [?]"; centre: "Ṛgvedasaṃhitā"; right: 361.)*
 
@@ -10523,7 +10711,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 362 (PDF 377)
+### Printed p. 362
 
 *(Running head: left "362", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10544,7 +10732,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 363 (PDF 378)
+### Printed p. 363
 
 *(Running head left: "A. 1 A. 6 Va. 21"; centre: "Ṛgvedasaṃhitā"; right: 363.)*
 
@@ -10553,6 +10741,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *vacovidaḥ* — *vacāṃsi vidanti iti vacovidaḥ*; root *vida jñāne*; the suffix *kvip*; the nominative plural; by *gatikārakopapadāt kṛt* (गतिकारकोपपदात्कृत्) the *kṛdanta* final member keeps its natural accent.
 *sumṛḷīkaḥ* — root *mṛḍa sukhane*; by *mṛḍeḥ kīkankakanau* (मृडेः कीकन्ककनौ, U. Sū. 4-464) the suffix *kīkan* in the abstract sense; the stem *mṛḍīka*; *śobhanaṃ mṛḍīkaṃ yasya sa sumṛḷīkaḥ* — in the *bahuvrīhi* compound, by *nañsubhyām* (नञ्सुभ्याम्, Pā. Sū. 6-2-172) the final syllable of the final member is acute.
 *viśa* — root *viśa praveśane*; *loṭ*, second person singular; by the *nighāta* of a finite verb following. ‖ 11 ‖
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.12)**
 
@@ -10576,7 +10766,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 364 (PDF 379)
+### Printed p. 364
 
 *(Running head: left "364", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10608,7 +10798,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 365 (PDF 380)
+### Printed p. 365
 
 *(Running head left: "A. 1 A. 6 Va. 21"; centre: "Ṛgvedasaṃhitā"; right: 365.)*
 
@@ -10650,7 +10840,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 366 (PDF 381)
+### Printed p. 366
 
 *(Running head: left "366", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10666,6 +10856,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *puṣṭivardhanaḥ* — *puṣṭeḥ vardhayitā*; root *vṛdhu vṛddhau*; the sense of the causative included; then *lyuṭ*; by *yuvor anākau* (युवोरनाकौ, Pā. Sū. 7-1-1) *ana* for *yu*.
 *sumitraḥ* — *śobhanāni mitrāṇi yasya saḥ*; by *nañsubhyām* (नञ्सुभ्याम्, Pā. Sū. 62-172) the final syllable of the final member is acute. ‖ 12 ‖
 
+#### Ṛk 13
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.13)**
 
 > सोम॑ रार॒न्धि नो॑ हृ॒दि गावो॒ न यव॑से॒ष्वा ।
@@ -10675,7 +10867,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 367 (PDF 382)
+### Printed p. 367
 
 *(Running head left: "A. 1 A. 6 Va. 21"; centre: "Ṛgvedasaṃhitā"; right: 367.)*
 
@@ -10710,7 +10902,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 368 (PDF 383)
+### Printed p. 368
 
 *(Running head: left "368", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10732,7 +10924,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 369 (PDF 384)
+### Printed p. 369
 
 *(Running head left: "A. 1 A. 6 Va. 21"; centre: "Ṛgvedasaṃhitā"; right: 369.)*
 
@@ -10741,6 +10933,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *hṛdi* — the word *hṛdaya*; the locative singular follows; by *padd annomās hṛn…* (पद्दन्नोमास्हृन्…) the replacement *hṛd*; by *ūḍidaṃ padādi* (Pā. Sū. 6-1-171, numerals read "६-१-१७१" in the print) the case-ending takes the acute. *(This clears the doubt recorded on p. 343 over the number of the same sūtra.)*
 *marya iva* — by *chandasi niṣkarkyadeva…* (as printed, Pā. Sū. 3-1-123) the word *marya* is formed irregularly, ending in the suffix *yat*; by *yato 'nāvaḥ* (यतोऽनावः, Pā. Sū. 6-1-213) the *svarita* is set aside and the initial-acute accent comes.
 *okye* — root *uca samavāye*; "*ucyate samaveyate prāpyate iti okyaṃ gṛham*" (the house, a dwelling-place); by *ṛhaloṇ yat* (ऋहलोर्ण्यत्, Pā. Sū. 3-1-124) the suffix *ṇyat*; by *pugantalaghūpadhasya ca* the guṇa of the light penultimate before the suffix; by *cajoḥ ku ghiṇyatoḥ* (चजोः कु घिण्यतोः, Pā. Sū. 7-3-22) the *ku* substitution of the root's *c*, caused by the *ṇit* suffix: hence *okya*. As the suffix is *tit*, by *tit svaritam* (तित्स्वरितम्, Pā. Sū. 6-1-185) the *svarita* accent. The locative singular. ‖ 13 ‖
+
+#### Ṛk 14
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.14)**
 
@@ -10766,7 +10960,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 370 (PDF 385)
+### Printed p. 370
 
 *(Running head: left "370", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10802,7 +10996,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 371 (PDF 386)
+### Printed p. 371
 
 *(Running head left: "A. 1 A. 6 Va. 21"; centre: "Ṛgvedasaṃhitā"; right: 371.)*
 
@@ -10822,11 +11016,13 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *raraṇat* — root *raṇa śabde*; *leṭ*, third person singular, *tip*; by *itaś ca lopaḥ parasmaipadeṣu* (Pā. Sū. 3-4-97) the *i* is elided; by *bahulaṃ chandasi* *ślu* for *śap*; by *ślau* the doubling of the root; the reduplicative keeps its first consonant and vowel (*ādir halaḥ śeṣaḥ*); by *leṭo 'ḍāṭau* the augment *aṭ* for the suffix. Since *yaḥ* ("who") precedes and is related, by *yadvṛttān nityam* (यद्वृत्तान्नित्यम्) the *nighāta* is prohibited; by *chandasy ubhayathā* the suffix has the name *ārdhadhātuka*, so that for the non-*iṭ* *sārvadhātuka* beginning with a vowel the initial-acute that *abhyastānām ādiḥ* (Pā. Sū. 6-1-189) would give does not come; the accent of the root remains; the reduplicative is short in the Pada by Vedic usage [the Saṃhitā prints it long].
 *sacate* — root *ṣaca samavāye*; by *dhātvādeḥ ṣaḥ saḥ* the initial *ṣ* becomes *s*; by *vyatyayo bahulam* the third-person singular suffix replaces the second-person singular; by *ṭita ātmanepadānāṃ ṭer e* the final *e*; by *kartari śap* the *śap*; the *nighāta* since a finite verb follows a word. ‖ 14 ‖
 
+#### Ṛk 15
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.15)** *(printed on p. 372)*
 
 ---
 
-### Page 372 (PDF 387)
+### Printed p. 372
 
 *(Running head: left "372", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10866,7 +11062,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 373 (PDF 388)
+### Printed p. 373
 
 *(Running head left: "A. 1 A. 6 Va. 21"; centre: "Ṛgvedasaṃhitā"; right: 373.)*
 
@@ -10893,11 +11089,13 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 374 (PDF 389)
+### Printed p. 374
 
 *(Running head: left "374", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
 *Vyākaraṇa-prakriyā of Rik 91.15, concluded (grammar page, noted briefly):* [*edhi*, continued —] "…so that the *s* comes as if it had not been lost; and, by *hujhalbhyo her dhiḥ* (हुझल्भ्यो हेर्धिः, Pā. Sū. 4-101), because it follows a *jhal*-ending stem, *hi* becomes *dhi*; the form is *edhi*. As a finite verb following a word, the *nighāta* accent." ‖ 15 ‖
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.16)**
 
@@ -10928,7 +11126,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 375 (PDF 390)
+### Printed p. 375
 
 *(Running head left: "A. 1 A. 6 Va. 22"; centre: "Ṛgvedasaṃhitā"; right: 375.)*
 
@@ -10956,7 +11154,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 376 (PDF 391)
+### Printed p. 376
 
 *(Running head: left "376", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -10968,6 +11166,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *bhava* — root *bhū sattāyām*; *loṭ*, second person singular; since it has two vowels, by *dvyaco 'tastiṅaḥ* (द्व्यचोऽतस्तिङः, Pā. Sū. 6-3-135) the lengthening in the Saṃhitā.
 *saṃgathe* — root *gam gatau*; the suffix *thak* prescribed in the Uṇādi by *pātṛtudivaci…* (पात्कृतुदिवचि…, U. Sū. 2-164, as printed) — by *bahulam* it comes after the root *gam* as well; because it is *kit*, by *anudāttopadeśa…* (Pā. Sū. 6-4-37) the nasal *m* of the root is elided; by *thāthaghañ…* (थाथघञ्…, Pā. Sū. 6-2-144) in the compound with *sam* the final syllable of the final member is acute; the locative singular. ‖ 16 ‖
 
+#### Ṛk 17
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.17)** *(Uṣṇih)*
 
 > आ प्या॑यस्व मदिन्तम॒ सोम॒ विश्वे॑भिरं॒शुभिः॑ ।
@@ -10977,7 +11177,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 377 (PDF 392)
+### Printed p. 377
 
 *(Running head left: "A. 1 A. 6 Va. 22"; centre: "Ṛgvedasaṃhitā"; right: 377.)*
 
@@ -11012,7 +11212,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 378 (PDF 393)
+### Printed p. 378
 
 *(Running head: left "378", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11039,11 +11239,13 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 379 (PDF 394)
+### Printed p. 379
 
 *(Running head left: "A. 1 A. 6 Va. 22"; centre: "Ṛgvedasaṃhitā"; right: 379.)*
 
 *Vyākaraṇa-prakriyā of Rik 91.17, concluded (grammar page, noted briefly):* [*suśravastamaḥ*, continued —] "since *tamap* is *pit*, it is unaccented by *anudāttau suppitau* (अनुदात्तौ सुप्पितौ). Then, by *sor manasī alomoṣasī* the final-member initial-acute: as *śravas* ends in *as*, the initial-acute accent already obtained for the final member remains." ‖ 17 ‖
+
+#### Ṛk 18
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.18)**
 
@@ -11067,7 +11269,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 380 (PDF 395)
+### Printed p. 380
 
 *(Running head: left "380", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11096,7 +11298,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 381 (PDF 396)
+### Printed p. 381
 
 *(Running head left: "A. 1 A. 6 Va. 22"; centre: "Ṛgvedasaṃhitā"; right: 381.)*
 
@@ -11127,7 +11329,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 382 (PDF 397)
+### Printed p. 382
 
 *(Running head: left "382", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11138,6 +11340,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *divi* — by *ūḍidaṃ padādi* (Pā. Sū. 6-1-171) the locative singular takes the acute.
 *uttamāni* — *ut* is a word expressing the means of an action; after it, in the superlative sense, the suffix *tamap*; with *tamap* unaccented, the accent would be unobtained, but by *uttamaśaśvattamau sarvatra* (Pā. Sū. 6-1-160), since it is listed in the *uñchādi* group, the final syllable takes the acute; the accusative plural.
 *dhiṣva* — root *ḍudhāñ dhāraṇapoṣaṇayoḥ*; *loṭ*, second person singular; by *sudhita vasudhita nemadhita dhiṣva dhiṣīya ca* (Pā. Sū. 7-4-45) the *dhi* formation is irregular; since it follows a word, the *nighāta* accent. ‖ 18 ‖
+
+#### Ṛk 19
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.19)**
 
@@ -11150,7 +11354,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 383 (PDF 398)
+### Printed p. 383
 
 *(Running head left: "A. 1 A. 6 Va. 22"; centre: "Ṛgvedasaṃhitā"; right: 383.)*
 
@@ -11180,7 +11384,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 384 (PDF 399)
+### Printed p. 384
 
 *(Running head: left "384", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11204,7 +11408,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 385 (PDF 400)
+### Printed p. 385
 
 *(Running head left: "A. 1 A. 6 Va. 22"; centre: "Ṛgvedasaṃhitā"; right: 385. Foot: printer's signature "25 … Volume 7".)*
 
@@ -11235,7 +11439,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 386 (PDF 401)
+### Printed p. 386
 
 *(Running head: left "386", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11248,6 +11452,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *avīrahā* — *vīrāṇāṃ hantā vīrahā*; when *vīra* is the *upapada*, *kvip* after *han*; *na vīrahā avīrahā*; by *tatpuruṣe tulyārthatṛtīyā…* (तत्पुरुषे तुल्यार्थ…, Pā. Sū. 6-2-2) the first member (*nañ*) keeps its natural accent.
 *cara* — root *cara gatibhakṣaṇayoḥ*; *loṭ*, second person singular; the *tiṅ*-*nighāta*. ‖ 19 ‖
 
+#### Ṛk 20
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.20)**
 
 > सोमो॑ धे॒नुं सोमो॒ अर्व॑न्तमा॒शुं सोमो॑ वी॒रं क॑र्म॒ण्यं॑ ददाति ।
@@ -11257,7 +11463,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 387 (PDF 402)
+### Printed p. 387
 
 *(Running head left: "A. 1 A. 6 Va. 22"; centre: "Ṛgvedasaṃhitā"; right: 387.)*
 
@@ -11287,7 +11493,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 388 (PDF 403)
+### Printed p. 388
 
 *(Running head: left "388", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11313,7 +11519,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 389 (PDF 404)
+### Printed p. 389
 
 *(Running head left: "A. 1 A. 6 Va. 22"; centre: "Ṛgvedasaṃhitā"; right: 389.)*
 
@@ -11333,9 +11539,11 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 390 (PDF 405)
+### Printed p. 390
 
 *(Running head: left "390", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
+
+#### Ṛk 21
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.21)**
 
@@ -11362,7 +11570,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 391 (PDF 406)
+### Printed p. 391
 
 *(Running head left: "A. 1 A. 6 Va. 23"; centre: "Ṛgvedasaṃhitā"; right: 391.)*
 
@@ -11390,7 +11598,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 392 (PDF 407)
+### Printed p. 392
 
 *(Running head: left "392", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11412,7 +11620,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 393 (PDF 408)
+### Printed p. 393
 
 *(Running head left: "A. 1 A. 6 Va. 23"; centre: "Ṛgvedasaṃhitā"; right: 393.)*
 
@@ -11429,7 +11637,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 394 (PDF 409)
+### Printed p. 394
 
 *(Running head: left "394", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11437,6 +11645,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 *madema* — root *madī harṣe*, of the *divādi* class; *vidhiliṅ*, first person plural, *mas*; by *nityaṃ ṅitaḥ* (नित्यं ङितः) the elision of the *s*; by *vyatyayo bahulam* *śap* in place of *śyan*; the augment *yāsuṭ*; by *ato yeyaḥ* the replacement *iyā*; by *lopo vyor vali* (लोपो व्योर्वलि) the elision of the *y*; the *nighāta* accent following a word.
 *soma* — by *āmantritasya ca* the *nighāta* accent. ‖ 21 ‖
+
+#### Ṛk 22
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.22)**
 
@@ -11460,7 +11670,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 395 (PDF 410)
+### Printed p. 395
 
 *(Running head left: "A. 1 A. 6 Va. 23"; centre: "Ṛgvedasaṃhitā"; right: 395.)*
 
@@ -11490,7 +11700,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 396 (PDF 411)
+### Printed p. 396
 
 *(Running head: left "396", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11534,7 +11744,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 397 (PDF 412)
+### Printed p. 397
 
 *(Running head left: "A. 1 A. 6 Va. 23"; centre: "Ṛgvedasaṃhitā"; right: 397.)*
 
@@ -11558,6 +11768,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *tatantha* — root *tanu vistāre*; *liṭ*, second person singular, with the replacement *thal*; the absence of *iṭ* by Vedic usage; since *liṭ* is the cause, the root is doubled; the reduplicative keeps *ādir halaḥ śeṣaḥ*; the nasal of the root becomes anusvāra by *parasavarṇa*; the finite-verb *nighāta*. This is also accomplished by the *nipāta* spoken of below.
 *vavartha* — root *vṛñ varaṇe*; when the *thal* of the *liṭ* is the replacement, by *babhūthātatanthajagṛmbhavavartheti nigame* (Pā. Sū. 7-2-64) the form is irregularly set. ‖ 22 ‖
 
+#### Ṛk 23
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 91.23)**
 
 > दे॒वेन॑ नो॒ मन॑सा देव सोम रा॒यो भा॒गं स॑हसावन्न॒भि यु॑ध्य ।
@@ -11568,7 +11780,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 398 (PDF 413)
+### Printed p. 398
 
 *(Running head: left "398", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11604,7 +11816,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 399 (PDF 414)
+### Printed p. 399
 
 *(Running head left: "A. 1 A. 6 Va. 23"; centre: "Ṛgvedasaṃhitā"; right: 399.)*
 
@@ -11628,7 +11840,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 400 (PDF 415)
+### Printed p. 400
 
 *(Running head: left "400", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 91".)*
 
@@ -11662,7 +11874,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 401 (PDF 416)
+### Printed p. 401
 
 *(Running head left: "A. 1 A. 6 Va. 23"; centre: "Ṛgvedasaṃhitā"; right: 401. Foot: printer's signature "26 … Volume 7".)*
 
@@ -11681,7 +11893,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 402 (PDF 417)
+### Printed p. 402
 
 *(Running head: left "402", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92" in small Kannada numerals.)*
 
@@ -11695,7 +11907,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-## Sūkta 92 (Maṇḍala 1, Sūkta 92) — "ತೊಂಭತ್ತೆರಡನೆಯ ಸೂಕ್ತವು" (*tombhatteraḍaneya sūktavu*, "the ninety-second Sūkta")
+## Sūkta 92 (Maṇḍala 1)
 
 **॥ ए॒ता उ॒ त्या इत्यष्टादशर्चमष्टमं सूक्तं ॥ — Sāyaṇa's introduction (Sanskrit, printed on p. 402)**
 
@@ -11711,7 +11923,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 403 (PDF 418)
+### Printed p. 403
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 403.)*
 
@@ -11728,6 +11940,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 > ॥ ऋषिः — गोतमो राहूगणः ॥ देवता — १–१५ उषाः । १६–१८ अश्विनौ ॥ छन्दः — १–४ जगती । ५–१२ त्रिष्टुप् । १३–१८ उष्णिक् ॥
 
 *(The deity list is read from the print as "1–15 Uṣas; 16–18 Aśvinau", agreeing with the Anuvāda: the last three Ṛks are addressed to the Aśvins.)*
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.1)** *(Jagatī)*
 
@@ -11746,7 +11960,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 404 (PDF 419)
+### Printed p. 404
 
 *(Running head: left "404", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -11772,7 +11986,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 405 (PDF 420)
+### Printed p. 405
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 405.)*
 
@@ -11796,7 +12010,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 406 (PDF 421)
+### Printed p. 406
 
 *(Running head: left "406", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -11825,7 +12039,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 407 (PDF 422)
+### Printed p. 407
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 407.)*
 
@@ -11833,6 +12047,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 [*niṣkṛṇvānāḥ*, continued —] "…since it is *it*, by *idito num dhātoḥ* (इदितो नुम् धातोः, Pā. Sū. 6-4-81) the augment *num*; *u* is replaced by *v* (*yaṇ*): *kṛṇvāna*. The visarga of *niḥ* before the *k* of the next word takes *ṣatva* by *idudupadhasya cāpratyayasya* (Pā. Sū. 8-3-41). Since *cānaś* is *cit*, by *cit* (चितः) the word *kṛṇvāna* takes the final-acute. Since it forms a *gati*-compound with *nir*, by *gatikārakopapadāt kṛt* the *kṛdanta* final member keeps its natural accent."
 *yanti* — root *iṇ gatau*; *laṭ*, third person plural; *anta* for *jhi*; by *adiprabhṛtibhyaḥ śapaḥ* (Pā. Sū. 6-4-81) the *luk* of *śap*; by *iṇo yaṇ* (इणो यण्, Pā. Sū. 6-4-81) the *yaṇ* for the *i* of the root; since a finite verb follows a word, the *nighāta* accent. ‖ 1 ‖
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.2)** *(Jagatī)*
 
@@ -11852,7 +12068,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 408 (PDF 423)
+### Printed p. 408
 
 *(Running head: left "408", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -11876,7 +12092,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 409 (PDF 424)
+### Printed p. 409
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 409.)*
 
@@ -11906,7 +12122,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 410 (PDF 425)
+### Printed p. 410
 
 *(Running head: left "410", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -11918,6 +12134,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *pūrvathā* — *pūrveṣu iva pūrvathā*; by *pratnapūrvaviśvemāt thāl chandasi* (Pā. Sū. 5-3-111) the suffix *thāl* in the sense of 'as'; by *liti* (लिति, Pā. Sū. 6-1-193) the syllable before the suffix takes the acute.
 *aśiśrayuḥ* — root *śriñ sevāyām*; by *bahulaṃ chandasi* *ślu* for *śap*; by *ślau* the root is doubled; in the plural *jhi* is obtained; by *sijabhyastavidibhyaś ca* (Pā. Sū. 3-4-109) *jus*, since it follows a reduplicated stem; by *jusi ca* (Pā. Sū. 7-3-93) the guṇa of the stem ending in *ik*; the augment *aṭ*; the *nighāta*. ‖ 2 ‖
 
+#### Ṛk 3
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.3)** *(Jagatī; the second line is on p. 411)*
 
 > अर्च॑न्ति॒ नारी॑र॒पसो॒ न वि॒ष्टिभिः॑ समा॒नेन॒ योज॑ने॒ना प॑रा॒वतः॑ ।
@@ -11926,7 +12144,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 411 (PDF 426)
+### Printed p. 411
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 411.)*
 
@@ -11959,7 +12177,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 412 (PDF 427)
+### Printed p. 412
 
 *(Running head: left "412", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -11983,15 +12201,17 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 413 (PDF 428) — **SOURCE PAGE MISSING: the scan carries printed p. 513 in this place**
+### Printed p. 413
 
 *(The page occupying PDF 428 is headed "A. 1 A. 6 Va. 30" on the left, "Ṛgvedasaṃhitā" in the centre and **"513"** on the right, with the printer's signature "33 … Volume 7" at the foot. It is a stray page of the commentary on a later Sūkta (the Agni-Sūkta 94: Bṛhaddevatā quotations on *jātavedas*, the line *imaṃ stomaṃ rathām iva saṃ mahema*, and *tava sakhye vayaṃ mā riṣāma*), and the same page appears again at its proper place, PDF 528 = printed p. 513. Printed p. 413 itself — which, by the sequence of the text, should hold the end of the Special Topics of Rik 92.3 and the Vyākaraṇa-prakriyā of 92.3 — is **not in the scan**. The signature number confirms the intrusion (signature 33 belongs to printed pp. 513–528, whereas p. 413 would be in signature 27). Nothing of Rik 92.3's remaining commentary can therefore be translated; the page is to be translated at its own place (printed p. 513) when that is reached, and the missing p. 413 is noted as a gap in the source, to be supplied from another copy if the user can provide one.)*
 
 ---
 
-### Page 414 (PDF 429)
+### Printed p. 414
 
 *(Running head: left "414", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.4)** *(Jagatī)*
 
@@ -12021,7 +12241,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 415 (PDF 430)
+### Printed p. 415
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 415.)*
 
@@ -12049,7 +12269,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 416 (PDF 431)
+### Printed p. 416
 
 *(Running head: left "416", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12075,7 +12295,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 417 (PDF 432)
+### Printed p. 417
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 417. Foot: printer's signature "27 … Volume 7".)*
 
@@ -12095,9 +12315,11 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 418 (PDF 433)
+### Printed p. 418
 
 *(Running head: left "418", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.5)** *(Triṣṭubh)*
 
@@ -12126,7 +12348,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 419 (PDF 434)
+### Printed p. 419
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 419.)*
 
@@ -12158,7 +12380,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 420 (PDF 435)
+### Printed p. 420
 
 *(Running head: left "420", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12206,7 +12428,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 421 (PDF 436)
+### Printed p. 421
 
 *(Running head left: "A. 1 A. 6 Va. 24"; centre: "Ṛgvedasaṃhitā"; right: 421.)*
 
@@ -12244,7 +12466,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 422 (PDF 437)
+### Printed p. 422
 
 *(Running head: left "422", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12252,6 +12474,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 *divaḥ* — by *ūḍidaṃ padādi* (Pā. Sū. 6-1-171) the case-ending takes the acute.
 *aśret* — root *śriñ sevāyām*; *laṅ*, third person singular, *tip*, the elision of its *i* [by *itaś ca lopaḥ*]; by *bahulaṃ chandasi* the *luk* of *śap*; by *sārvadhātukārdhadhātukayoḥ* the guṇa of the *ik* vowel of the root because of the suffix; the augment *aṭ* for the stem: *aśret*; since it follows a word, the *nighāta* accent. ‖ 5 ‖
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.6)** *(Triṣṭubh)*
 
@@ -12277,7 +12501,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 423 (PDF 438)
+### Printed p. 423
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 423.)*
 
@@ -12303,7 +12527,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 424 (PDF 439)
+### Printed p. 424
 
 *(Running head: left "424", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12333,7 +12557,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 425 (PDF 440)
+### Printed p. 425
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 425.)*
 
@@ -12350,11 +12574,13 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 426 (PDF 441)
+### Printed p. 426
 
 *(Running head: left "426", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
 *Vyākaraṇa-prakriyā of Rik 92.6, concluded:* [*ajīgaḥ*, continued —] "since it is listed among the *tujādi* words, by *tujādīnāṃ dīrgho 'bhyāsasya* (Pā. Sū. 6-1-7) the reduplicative is lengthened; the augment *aṭ* for the stem; since it follows a word, the *nighāta* accent." ‖ 6 ‖
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.7)** *(Triṣṭubh)*
 
@@ -12379,7 +12605,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 427 (PDF 442)
+### Printed p. 427
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 427.)*
 
@@ -12409,7 +12635,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 428 (PDF 443)
+### Printed p. 428
 
 *(Running head: left "428", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12438,7 +12664,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 429 (PDF 444)
+### Printed p. 429
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 429.)*
 
@@ -12449,6 +12675,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *gotamebhiḥ* — the word *gotama*; the instrumental plural, *bhis* following; by *bahulaṃ chandasi* there is no *ais*; by *bahuvacane jhaly et* the *e*.
 *nṛvataḥ* — in the sense 'he has *nṛ*', the suffix *matup* after the word *nṛ*; though there is no cause, by *vyatyaya* the *m* of *matup* becomes *v*; the accusative plural; by *hrasvanuḍbhyāṃ matup* (Pā. Sū. 6-1-176) the *matup* takes the acute.
 *māsi* — root *mā māne*, of the *adādi* class; *laṭ*, second person singular; the *luk* of *śap*; the *tiṅ*-*nighāta*. ‖ 7 ‖
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.8)** *(Triṣṭubh)*
 
@@ -12461,7 +12689,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 430 (PDF 445)
+### Printed p. 430
 
 *(Running head: left "430", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12488,7 +12716,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 431 (PDF 446)
+### Printed p. 431
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 431.)*
 
@@ -12514,7 +12742,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 432 (PDF 447)
+### Printed p. 432
 
 *(Running head: left "432", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12542,7 +12770,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 433 (PDF 448)
+### Printed p. 433
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 433. Foot: printer's signature "28 … Volume 7".)*
 
@@ -12555,6 +12783,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *yā* — the word *yad*; the accusative singular *am* following, by *supāṃ sulug* the replacement *ḍā*; the *a* of the stem and the preceding [*ā*] by *pararūpa*.
 *vibhāsi* — root *bhā dīptau*; *laṭ*, second person singular; since *yā* ("which") is connected, the *nighāta* does not occur; the accent of the root remains; since the *gati* *vi*, preceded by an acute-containing finite verb [read: standing before the finite verb], takes the *nighāta*. ‖ 8 ‖
 
+#### Ṛk 9
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.9)** *(Triṣṭubh)*
 
 > विश्वा॑नि दे॒वी भुव॑नाभि॒चक्ष्या॑ प्रती॒ची चक्षु॑रुर्वि॒या वि भा॑ति ।
@@ -12566,7 +12796,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 434 (PDF 449)
+### Printed p. 434
 
 *(Running head: left "434", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12595,7 +12825,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 435 (PDF 450)
+### Printed p. 435
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 435.)*
 
@@ -12629,7 +12859,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 436 (PDF 451)
+### Printed p. 436
 
 *(Running head: left "436" [blotted], centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92". The scan of this page is poor: the running head and several lines are blotted.)*
 
@@ -12673,7 +12903,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 437 (PDF 452)
+### Printed p. 437
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 437.)*
 
@@ -12700,7 +12930,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 438 (PDF 453)
+### Printed p. 438
 
 *(Running head: left "438", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12711,6 +12941,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *avidat* — root *viḷ lābhe*; *luṅ*, third person singular, *tip*; by *itaś ca* the *i* is elided; since the root is *ḷdit*, by *puṣādidyutādyḷditaḥ parasmaipadeṣu* (Pā. Sū. 3-1-55) the replacement *aṅ* for *cli*; the augment *aṭ* for the stem; the *nighāta* accent.
 *manāyoḥ* — "*manaḥ ātmana icchati manasyati*": in the sense of wishing, by *supa ātmanaḥ kyac* (Pā. Sū. 3-1-8) the suffix *kyac* after the noun *manas*; after this *kyac*-ending stem, by *kyāc chandasi* (Pā. Sū. 3-2-170) the suffix *u*; since *u* follows, the *s* becomes *ā* by a change of letter. Or by *kartuḥ kyaṅ salopaś ca* (Pā. Sū. 3-1-11) the suffix *kyaṅ* with the elision of *s* by its connexion; when *man + ya* stands, by *akṛtsārvadhātukayor dīrghaḥ* (Pā. Sū. 7-4-25) the *a* is lengthened because of *ya*; then, as before, the suffix *u*: *manāyu*; by the suffix accent the final-acute; the genitive singular. ‖ 9 ‖
 
+#### Ṛk 10
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.10)** *(Triṣṭubh)*
 
 > पुनः॑पुन॒र्जाय॑माना पुरा॒णी स॑मा॒नं वर्ण॑म॒भि शुम्भ॑माना ।
@@ -12720,7 +12952,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 439 (PDF 454)
+### Printed p. 439
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 439.)*
 
@@ -12747,7 +12979,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 440 (PDF 455)
+### Printed p. 440
 
 *(Running head: left "440", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12771,7 +13003,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 441 (PDF 456)
+### Printed p. 441
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 441.)*
 
@@ -12803,7 +13035,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 442 (PDF 457)
+### Printed p. 442
 
 *(Running head: left "442", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12837,7 +13069,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 443 (PDF 458)
+### Printed p. 443
 
 *(Running head left: "A. 1 A. 6 Va. 25"; centre: "Ṛgvedasaṃhitā"; right: 443.)*
 
@@ -12863,7 +13095,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 444 (PDF 459)
+### Printed p. 444
 
 *(Running head: left "444", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12873,6 +13105,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *kṛtnuḥ* — root *kṛtī chedane*; the Uṇādi suffix *knu*; since it is *kit*, the guṇa of the light penultimate does not occur; by the suffix accent the final-acute.
 *vijaḥ* — root *oviji bhayacalanayoḥ*; "*vijanti calanti iti vijaḥ*", birds; by *kvip ca* the suffix *kvip*; the nominative plural.
 *āminānā* — root *mīñ hiṃsāyām*, of the *kryādi* class; since it is in the *sthādi* list, by *sthādīnāṃ hrasvaḥ* (Pā. Sū. 7-3-80, printed 'prasva') the shortening; in the present sense *śānac*; *śnā* as the stem-suffix by *kryādibhyaḥ śnā*; *āṅ* the preverb: *āminānā*; since *śānac* is *cit*, by *cit* the final-acute. ‖ 10 ‖
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.11)** *(Triṣṭubh)*
 
@@ -12885,7 +13119,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 445 (PDF 460)
+### Printed p. 445
 
 *(Running head left: "A. 1 A. 6 Va. 26"; centre: "Ṛgvedasaṃhitā"; right: 445.)*
 
@@ -12912,7 +13146,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 446 (PDF 461)
+### Printed p. 446
 
 *(Running head: left "446", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -12942,7 +13176,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 447 (PDF 462)
+### Printed p. 447
 
 *(Running head left: "A. 1 A. 6 Va. 26"; centre: "Ṛgvedasaṃhitā"; right: 447.)*
 
@@ -12981,7 +13215,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 448 (PDF 463)
+### Printed p. 448
 
 *(Running head: left "448", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13023,7 +13257,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 449 (PDF 464)
+### Printed p. 449
 
 *(Running head left: "A. 1 A. 6 Va. 26"; centre: "Ṛgvedasaṃhitā"; right: 449. Foot: printer's signature "29 … Volume 7".)*
 
@@ -13037,6 +13271,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *yugāni* — root *yujir yoge*; the suffix *ghañ* in the instrumental sense or the passive; by *cajoḥ ku ghiṇyatoḥ* (Pā. Sū. 7-3-52), since it is *ñit*, the *ku* replaces the *j*; the guṇa of the light penultimate would be obtained, but since the word *yuga* in the sense of a particular time is read in the *umbhādi* group, no guṇa; by *umbhādīnāṃ ca* the final-acute.
 *jārasya* — *dāra* and *jāra*, by *dārajārau kartari ṇiluk ca* (Pā. Sū. 3-3-20-4), are formed irregularly ending in *ghañ*. ‖ 11 ‖
 
+#### Ṛk 12
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.12)** *(Triṣṭubh; the second line is on p. 450)*
 
 > प॒शून्न चि॒त्रा सु॒भगा॑ पृथा॒ना सिन्धु॒र्न क्षोद॑ उर्वि॒या व्य॑श्वैत् ।
@@ -13045,7 +13281,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 450 (PDF 465)
+### Printed p. 450
 
 *(Running head: left "450", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13072,7 +13308,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 451 (PDF 466)
+### Printed p. 451
 
 *(Running head left: "A. 1 A. 6 Va. 26"; centre: "Ṛgvedasaṃhitā"; right: 451.)*
 
@@ -13096,7 +13332,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 452 (PDF 467)
+### Printed p. 452
 
 *(Running head: left "452", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13134,7 +13370,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 453 (PDF 468)
+### Printed p. 453
 
 *(Running head left: "A. 1 A. 6 Va. 26"; centre: "Ṛgvedasaṃhitā"; right: 453.)*
 
@@ -13147,13 +13383,15 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *ceti* — root *citī saṃjñāne*; in the passive *luṅ*, third person singular, *ta*; for the *cli*, *ciṇ*; because of it, the guṇa of the light penultimate; by *ciṇo luk* the elision of the *ta*; by *bahulaṃ chandasy amāṅyoge 'pi* the *aṭ* does not come to the stem; the *nighāta*.
 *dṛśānā* — root *dṛśir prekṣaṇe*; in the passive, in the present sense, *śānac*; by *bahulaṃ chandasi* the *luk* of the stem-suffix (*śap*); in the feminine, since it ends in *a*, *ṭāp*; by *cit* the final-acute. ‖ 12 ‖
 
+#### Ṛk 13
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.13)** *(Uṣṇih; the first of the six Uṣṇih Ṛks)*
 
 *(Printed on p. 454.)*
 
 ---
 
-### Page 454 (PDF 469)
+### Printed p. 454
 
 *(Running head: left "454", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13186,7 +13424,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 455 (PDF 470)
+### Printed p. 455
 
 *(Running head left: "A. 1 A. 6 Va. 26"; centre: "Ṛgvedasaṃhitā"; right: 455.)*
 
@@ -13212,7 +13450,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 456 (PDF 471)
+### Printed p. 456
 
 *(Running head: left "456", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13227,6 +13465,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *bhara* — root *hṛñ haraṇe* [the root is *bhṛñ bharaṇe*; the print gives *hṛñ*, as read]; *loṭ*, second person singular, *sip*; by *ser hy apic ca* the replacement *hi*; the stem-suffix *śap*; by *ato heḥ* the *luk* of *hi*. [By *hṛgrahor bhaś chandasi* (Vārttika) the *h* is replaced by *bh* — *printed*: the rule is cited for *hṛ*, hence the root's form here.] The *tiṅ*-*nighāta*.
 *vājinīvati* — as a vocative, by *āmantritasya ca* (Pā. Sū. 8-1-19) the *nighāta* accent.
 *dhāmahe* — root *ḍudhāñ dhāraṇapoṣaṇayoḥ*; *laṭ*, first person plural, with the suffix *mahiṅ*; by *ṭita ātmanepadānāṃ ṭer e* the final *e*; by *bahulaṃ chandasi* the *luk* of *śap*. Or, in the *loṭ*, by *āḍuttamasya picca* (Pā. Sū. 3-4-92) the augment *āṭ* for the suffix; the suffix is treated as *pit*; hence by *anudāttau suppitau* the suffix is unaccented, and the accent of the root remains. If we take it to be a *loṭ* form, then by *eta ai* (Pā. Sū. 3-4-93) the *ai*-substitution is to be understood as not occurring, by *vyatyaya*. Since *yena* ("by which") precedes and is connected, by *yadvṛttānnityam* the *nighāta* does not occur. ‖ 13 ‖
+
+#### Ṛk 14
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.14)** *(Uṣṇih)*
 
@@ -13244,7 +13484,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 457 (PDF 472)
+### Printed p. 457
 
 *(Running head left: "A. 1 A. 6 Va. 26"; centre: "Ṛgvedasaṃhitā"; right: 457.)*
 
@@ -13274,7 +13514,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 458 (PDF 473)
+### Printed p. 458
 
 *(Running head: left "458", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13290,6 +13530,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *revat* — in the sense "*rayiḥ asyāḥ asti*" the suffix *matup* as before; by *rayer mato bahulam* (Pā. Sū. 61-37-6) the *saṃprasāraṇa* before *matup*; by *saṃprasāraṇāc ca* the preceding form; when *r + i + mat* stands, the guṇa; by *chandasīraḥ* (Pā. Sū. 8-2-15) the *m* of *matup* becomes *v*: the word *revat*; by *reśabdāc ca matupa udāttatvaṃ vaktavyam* (Kā. 6-1-176-1) even though *matup* is *pit*, the acute comes on *matup*.
 *uccha* — root *uchī vivāse*; *vivāsa* means 'removing'; *loṭ*, second person singular, *sip*, with *hi* as the replacement; the stem-suffix *śap*; by *ato heḥ* the *luk* of *hi*; by *chaty* [*chaty-aco*…, as read [?]] the augment *tuk* for the short *u*; since it follows a word, the *nighāta*. ‖ 14 ‖
 
+#### Ṛk 15
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 2.18)** *(Uṣṇih)*
 
 > यु॒क्ष्वा हि वा॑जिनीव॒त्यश्वाँ॑ अ॒द्यारु॒णाँ उ॑षः ।
@@ -13299,7 +13541,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 459 (PDF 474)
+### Printed p. 459
 
 *(Running head left: "A. 1 A. 6 Va. 26"; centre: "Ṛgvedasaṃhitā"; right: 459.)*
 
@@ -13338,7 +13580,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 460 (PDF 475)
+### Printed p. 460
 
 *(Running head: left "460", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13374,7 +13616,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 461 (PDF 476)
+### Printed p. 461
 
 *(Running head left: "A. 1 A. 6 Va. 27"; centre: "Ṛgvedasaṃhitā"; right: 461.)*
 
@@ -13382,6 +13624,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 [*saubhagāni*, continued —] "…since both are *uttarapada* [*bhaga*-ending words], the vṛddhi of both members would be obtained, but by the statement *sarve vidhayaś chandasi vikalpyante* (Kā. 7-3-19) — 'all rules are optional in Chandas' — the vṛddhi of the final member does not occur."
 *vaha* — root *vaha prāpaṇe*; *loṭ*, second person singular; the *tiṅ*-*nighāta*. ‖ 15 ‖
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.16)** *(Uṣṇih; the first of the three Ṛks addressed to the Aśvins)*
 
@@ -13412,7 +13656,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 462 (PDF 477)
+### Printed p. 462
 
 *(Running head: left "462", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13440,7 +13684,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 463 (PDF 478)
+### Printed p. 463
 
 *(Running head left: "A. 1 A. 6 Va. 27"; centre: "Ṛgvedasaṃhitā"; right: 463.)*
 
@@ -13470,13 +13714,15 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 464 (PDF 479)
+### Printed p. 464
 
 *(Running head: left "464", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
 *Vyākaraṇa-prakriyā of Rik 92.16, concluded (grammar page, noted briefly):*
 
 *yacchatam* — root *dāṇ dāne*; *loṭ*, second person dual, *thas*; since *thas* has no *lakāra*-*ḍit*, by *tas thas thatha…* the replacement *tam*; by *pāghrādhmā…* the replacement *yaccha* for the root; the *tiṅ*-*nighāta*. ‖ 16 ‖
+
+#### Ṛk 17
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.17)** *(Uṣṇih)*
 
@@ -13510,7 +13756,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 465 (PDF 480)
+### Printed p. 465
 
 *(Running head left: "A. 1 A. 6 Va. 27"; centre: "Ṛgvedasaṃhitā"; right: 465. Foot: printer's signature "30 … Volume 7".)*
 
@@ -13551,7 +13797,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 466 (PDF 481)
+### Printed p. 466
 
 *(Running head: left "466" [blotted], centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13560,6 +13806,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *vahatam* — root *vaha prāpaṇe*; *loṭ*, second person dual; since it follows a finite verb [read: a word], the *nighāta* accent.
 *aśvinā* — by *supāṃ sulug* the ending *au* is replaced by *ā*.
 *yuvam* — the word *yuṣmad*, in the dual; by *prathamayoś ca dvivacane bhāṣāyām* (Pā. Sū. 7-2-88) the *ā* is said to occur in the common language only, so it does not occur in Chandas; by a rule printed as '*jī prathamayor am*' the replacement *am* for the ending; by *yuvāvau dvivacane* the replacement *yuva* for the stem; by *śeṣe lopaḥ* the elision of the part (*ad*) after the *m*. ‖ 17 ‖
+
+#### Ṛk 18
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 92.18)** *(Uṣṇih; the last Ṛk of the sūkta)*
 
@@ -13579,7 +13827,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 467 (PDF 482)
+### Printed p. 467
 
 *(Running head left: "A. 1 A. 6 Va. 27"; centre: "Ṛgvedasaṃhitā"; right: 467.)*
 
@@ -13613,7 +13861,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 468 (PDF 483)
+### Printed p. 468
 
 *(Running head: left "468", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 92".)*
 
@@ -13655,7 +13903,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 469 (PDF 484)
+### Printed p. 469
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 469.)*
 
@@ -13668,7 +13916,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-## Sūkta 93 (Maṇḍala 1, Sūkta 93) — "ತೊಂಭತ್ತಮೂರನೆಯ ಸೂಕ್ತವು" (*tombhattamūraneya sūktavu*, "the ninety-third Sūkta")
+## Sūkta 93 (Maṇḍala 1)
 
 **॥ अग्नीषोमाविति द्वादशर्चं नवमं सूक्तं ॥ — Sāyaṇa's introduction (Sanskrit, printed on p. 469)**
 
@@ -13686,7 +13934,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 470 (PDF 485)
+### Printed p. 470
 
 *(Running head: left "470", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93" in small Kannada numerals.)*
 
@@ -13697,6 +13945,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *Number of Ṛks in the Sūkta: 12. ‖ Ṛṣi: Gotama Rāhūgaṇa ‖ Devatā: Agnīṣomau ‖ Chandas: Ṛks 18–6 Anuṣṭubh; 4–7 and 12 Triṣṭubh; 8 Jagatī or Triṣṭubh; 9–11 Gāyatrī.*
 
 > ॥ ऋषिः — गोतमो राहूगणः ॥ देवता — अग्नीषोमौ ॥ छन्दः — १८–६ अनुष्टुप् । ४–७, १२ त्रिष्टुप् । ८ जगती त्रिष्टुब्वा । ९–११ गायत्री ॥
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.1)** *(Anuṣṭubh)*
 
@@ -13722,7 +13972,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 471 (PDF 486)
+### Printed p. 471
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 471.)*
 
@@ -13756,7 +14006,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 472 (PDF 487)
+### Printed p. 472
 
 *(Running head: left "472", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -13785,7 +14035,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 473 (PDF 488)
+### Printed p. 473
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 473.)*
 
@@ -13794,6 +14044,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 [*havam*, continued —] "…*sūktāni* — root *vaca paribhāṣaṇe*; when *su* precedes, the participle suffix *kta*; since it is *kit*, by *vacisvapiyajādīnāṃ kiti* (Pā. Sū. 6-1-15) the *saṃprasāraṇa*; the preceding form; the word *sūkta*. By *sūpamānāt ktaḥ* the final-member final-acute accent."
 *haryatam* — root *harya gatikāntyoḥ*, of the *bhvādi* class; *kānti* means 'wish'; *loṭ*, second person dual; since it follows a word, the *nighāta* accent.
 *bhavatam* — as before, *loṭ*, second person dual; since it follows a word, the *nighāta* accent does not occur [in the print: since the finite verb stands before a word [?]]; since *śap* is *pit*, it is unaccented; since the *lasārvadhātuka* (*tam*) comes after an *udāttopadeśa* root, by *tāsyanudāttetṅ…* (Pā. Sū. 6-1-189) it is unaccented; then the accent of the root remains. ‖ 1 ‖
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.2)** *(Anuṣṭubh)*
 
@@ -13820,7 +14072,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 474 (PDF 489)
+### Printed p. 474
 
 *(Running head: left "474", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -13850,7 +14102,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 475 (PDF 490)
+### Printed p. 475
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 475.)*
 
@@ -13881,13 +14133,15 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 476 (PDF 491)
+### Printed p. 476
 
 *(Running head: left "476", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
 *Vyākaraṇa-prakriyā of Rik 93.2, concluded (grammar page, noted briefly):*
 
 *gavām* — the word *go*, in the genitive plural; by *sāvekācas tṛtīyādir vibhaktiḥ* (Pā. Sū. 6-1-168) the acute on the case-ending would be obtained; since the prohibition *na goṣvansāvavarṇarāḍaṅkrutkṛdbhyaḥ* (Pā. Sū. 6-1-182) applies, the natural accent of the stem remains. ‖ 2 ‖
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.3)** *(Anuṣṭubh)*
 
@@ -13915,7 +14169,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 477 (PDF 492)
+### Printed p. 477
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 477.)*
 
@@ -13955,7 +14209,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 478 (PDF 493)
+### Printed p. 478
 
 *(Running head: left "478", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -13987,13 +14241,15 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 479 (PDF 494)
+### Printed p. 479
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 479.)*
 
 *Vyākaraṇa-prakriyā of Rik 93.3, concluded (grammar page, noted briefly):*
 
 *aśnavat* — root *aśū vyāptau*; by *vyatyayo bahulam* the *parasmaipada*; *leṭ*, third person singular, *tip*; the *i* is elided; by *leṭo 'ḍāṭau* the augment *aṭ*; by *svādibhyaḥ śnuḥ* the stem-suffix *śnu*; because of the suffix, the guṇa of its *u*; the replacement *av*; since it follows a word, the *nighāta* accent. ‖ 3 ‖
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.4)** *(Triṣṭubh)*
 
@@ -14019,7 +14275,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 480 (PDF 495)
+### Printed p. 480
 
 *(Running head: left "480", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14047,7 +14303,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 481 (PDF 496)
+### Printed p. 481
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 481. Foot: printer's signature "31 … Volume 7".)*
 
@@ -14078,7 +14334,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 482 (PDF 497)
+### Printed p. 482
 
 *(Running head: left "482", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14141,7 +14397,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 483 (PDF 498)
+### Printed p. 483
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 483.)*
 
@@ -14160,13 +14416,15 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 484 (PDF 499)
+### Printed p. 484
 
 *(Running head: left "484", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
 *Vyākaraṇa-prakriyā of Rik 93.4, concluded (grammar page, noted briefly):*
 
 *ekam* — root *iṇ gatau*; by *iṇśīṅspāśalyatimarcibhyaḥ kan* (Uṇādi 3-323, as read) the suffix *kan*; because of it, the guṇa of the root; by *ñnityādir nityam* the suffix being *nit*, the initial-acute accent. ‖ 4 ‖
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.5)** *(Triṣṭubh)*
 
@@ -14192,7 +14450,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 485 (PDF 500)
+### Printed p. 485
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 485.)*
 
@@ -14216,7 +14474,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 486 (PDF 501)
+### Printed p. 486
 
 *(Running head: left "486", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14248,7 +14506,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 487 (PDF 502)
+### Printed p. 487
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 487.)*
 
@@ -14277,7 +14535,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 488 (PDF 503)
+### Printed p. 488
 
 *(Running head: left "488", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14286,6 +14544,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 [*adhattam*, continued —] "…second person dual, the replacement *tam*; *ślu* for the stem-suffix; by *ślau* the root is doubled; by *śnābhyastayor ātaḥ* the *ā* of the root is elided; since it follows a word, the *nighāta* accent."
 *sindhūn* — since *aṭ* [*a*-beginning word] follows, by *dīrghād aṭi samānapāde* (Pā. Sū. 8-3-94) the *n* becomes *ru*; by *atrānunāsikaḥ pūrvasya tu vā* the vowel before the *ru* is nasalized.
 *gṛbhītān* — root *graha upādāne*; to it the suffix *kta*; since it is *ārdhadhātuka*, by *ārdhadhātukasyeḍ valāder* the augment *iṭ*; by *graho 'liṭi dīrghaḥ* (Pā. Sū. 7-2-37) its lengthening; by *grahijyāvayi…* *saṃprasāraṇa*; by *hṛgrahor bhaś chandasi* [vārttika] the replacement *bha* for *ha*; by the suffix accent the final-acute; the accusative plural. ‖ 5 ‖
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.6)** *(Triṣṭubh)*
 
@@ -14305,7 +14565,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 489 (PDF 504)
+### Printed p. 489
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 489.)*
 
@@ -14328,7 +14588,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 490 (PDF 505)
+### Printed p. 490
 
 *(Running head: left "490", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14360,7 +14620,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 491 (PDF 506)
+### Printed p. 491
 
 *(Running head left: "A. 1 A. 6 Va. 28"; centre: "Ṛgvedasaṃhitā"; right: 491.)*
 
@@ -14408,7 +14668,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 492 (PDF 507)
+### Printed p. 492
 
 *(Running head: left "492", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14424,7 +14684,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 493 (PDF 508)
+### Printed p. 493
 
 *(Running head left: "A. 1 A. 6 Va. 29"; centre: "Ṛgvedasaṃhitā"; right: 493.)*
 
@@ -14433,6 +14693,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *jabhāra* — root *hṛñ haraṇe* ; *liṭ*, third person singular, *tip*; by *parasmaipadānāṃ ṇalatusus…* the replacement *ṇal*; the root is doubled; the reduplicative takes *ur at*; *cutva*; by *ata upadhāyāḥ* the vṛddhi of the penultimate; by *hṛgrahor bhaś chandasi* [vārttika] the replacement *bha* for *ha*; since it follows a word, the *nighāta* accent.
 *amathnāt* — root *mantha viloḍane*; *laṅ*, third person singular; by *itaś ca* the *i* is elided; by *kryādibhyaḥ śnā* the stem-suffix *śnā*; by *sārvadhātukam apit* it is treated as *ṅit*; by *aniditāṃ hala upadhāyāḥ kṅiti* the nasal of the penultimate is elided; the augment *aṭ*; since it follows a word, the *nighāta*; since the augment is acute, the word is initial-acute.
 *vavṛdhānā* — root *vṛdhu vṛddhau*; in it, *liṭ*; by *liṭaḥ kānajvā* (Pā. Sū. 3-2-106) the suffix *kānac*; the root is doubled because of it; in the reduplicative *halādiḥ śeṣaḥ*; *ur at*; again *halādiḥ śeṣaḥ*; since *kānac* is *kit*, the guṇa of the light penultimate of the root does not occur; by the Vedic usage the reduplicative is lengthened; the dual ending *au* follows, and by *supāṃ sulug* it is replaced by *ā*. ‖ 6 ‖
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.7)** *(Triṣṭubh)*
 
@@ -14445,7 +14707,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 494 (PDF 509)
+### Printed p. 494
 
 *(Running head: left "494", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14472,7 +14734,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 495 (PDF 510)
+### Printed p. 495
 
 *(Running head left: "A. 1 A. 6 Va. 29"; centre: "Ṛgvedasaṃhitā"; right: 495.)*
 
@@ -14501,7 +14763,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 496 (PDF 511)
+### Printed p. 496
 
 *(Running head: left "496", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14513,6 +14775,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *suśarmāṇā, svavasā* — both are *bahuvrīhis*, ending in *man* and *as*; by *sor manasī alomoṣasī* the final member's initial-acute.
 *bhūtam* — root *bhū sattāyām*; *loṭ*, second person dual; the replacement *tam*; by *bahulaṃ chandasi* the *luk* of *śap*; since *tam* is *pit* by the rule *sārvadhātukam apit*, the *guṇa* of the root vowel does not occur; since *hi* ("for") is connected, by *hicca* (Pā. Sū. 8-1-34) the *nighāta* is prohibited, and by the suffix accent the final-acute. ‖ 7 ‖
 
+#### Ṛk 8
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.8)** *(Jagatī or Triṣṭubh; the first line is on p. 496)*
 
 > यो अ॒ग्नीषोमा॑ ह॒विषा॑ सप॒र्याद्दे॑व॒द्रीचा॒ मन॑सा॒ यो घृ॒तेन॑ ।
@@ -14521,7 +14785,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 497 (PDF 512)
+### Printed p. 497
 
 *(Running head left: "A. 1 A. 6 Va. 29"; centre: "Ṛgvedasaṃhitā"; right: 497. Foot: printer's signature "32 … Volume 7".)*
 
@@ -14555,7 +14819,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 498 (PDF 513)
+### Printed p. 498
 
 *(Running head: left "498", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14586,7 +14850,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 499 (PDF 514)
+### Printed p. 499
 
 *(Running head left: "A. 1 A. 6 Va. 29"; centre: "Ṛgvedasaṃhitā"; right: 499.)*
 
@@ -14608,7 +14872,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 500 (PDF 515)
+### Printed p. 500
 
 *(Running head: left "500", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14617,6 +14881,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *pātam* — root *pā rakṣaṇe*, *adādi*; *loṭ*, second person dual; since it follows a word, no *nighāta*; the final-acute by the suffix accent.
 *viśe* — root *viśa praveśane*; the suffix *kvip*; the dative singular; by *sāvekācas tṛtīyādiḥ* (Pā. Sū. 6-1-168) the case-ending takes the acute.
 *yacchatam* — root *dāṇ dāne*; *loṭ*, second person dual; by *pāghrādhmā…* (Pā. Sū. 7-3-78) the replacement *yaccha*; the *nighāta* following a word. ‖ 8 ‖
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.9)** *(Gāyatrī)*
 
@@ -14641,7 +14907,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 501 (PDF 516)
+### Printed p. 501
 
 *(Running head left: "A. 1 A. 6 Va. 29"; centre: "Ṛgvedasaṃhitā"; right: 501.)*
 
@@ -14679,7 +14945,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 502 (PDF 517)
+### Printed p. 502
 
 *(Running head: left "502", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14689,6 +14955,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *sahūtī* — "*samānā hūtir yayos tau*"; as before the replacement *sa*; a dual.
 *vanatam* — root *vana ṣaṇa saṃbhaktau*; *loṭ*, second person dual; since it follows a word, the *nighāta* accent.
 *devatrā* — after the word *deva*, in the sense of the locative, by *devamanuṣyapuruṣapurumartyebhyo dvitīyāsaptamyor bahulam* (Pā. Sū. 5-4-56) the suffix *trā*; by the suffix accent the final-acute. ‖ 9 ‖
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.10)** *(Gāyatrī)*
 
@@ -14706,7 +14974,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 503 (PDF 518)
+### Printed p. 503
 
 *(Running head left: "A. 1 A. 6 Va. 29"; centre: "Ṛgvedasaṃhitā"; right: 503.)*
 
@@ -14745,9 +15013,11 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 504 (PDF 519)
+### Printed p. 504
 
 *(Running head: left "504", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.11)** *(Gāyatrī)*
 
@@ -14787,7 +15057,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 505 (PDF 520)
+### Printed p. 505
 
 *(Running head left: "A. 1 A. 6 Va. 29"; centre: "Ṛgvedasaṃhitā"; right: 505.)*
 
@@ -14803,6 +15073,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *jujoṣatam* — root *juṣī prītisevanayoḥ*; *loṭ*, second person dual; the replacement *tam*; by *vyatyayo bahulam* *śap* is the stem-suffix, with Vedic doubling and *halādiḥ śeṣaḥ* in the reduplicative; because of *śap*, the guṇa of the light penultimate. Or, by *bahulaṃ chandasi* the stem-suffix is *ślu*, then by *vyatyaya* *śap*; though the root is doubled and so *abhyasta*, by the saying *bahulaṃ chandasīti vaktavyam* the prohibition of guṇa by *nābhyastasyāci piti sārvadhātuke* (Pā. Sū. 7-3-87) does not apply; since it follows a word, the *nighāta*.
 *yātam* — root *yā prāpaṇe*; *loṭ*, second person dual; the *tiṅ*-*nighāta*. ‖ 11 ‖
 
+#### Ṛk 12
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 93.12)** *(Triṣṭubh; the last Ṛk)*
 
 > अग्नी॑षोमा पिपृ॒तमर्व॑तो न॒ आ प्या॑यन्तामु॒स्रिया॑ हव्य॒सूदः॑ ।
@@ -14812,7 +15084,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 506 (PDF 521)
+### Printed p. 506
 
 *(Running head: left "506", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14843,7 +15115,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 507 (PDF 522)
+### Printed p. 507
 
 *(Running head left: "A. 1 A. 6 Va. 29"; centre: "Ṛgvedasaṃhitā"; right: 507.)*
 
@@ -14869,7 +15141,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 508 (PDF 523)
+### Printed p. 508
 
 *(Running head: left "508", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 14 Sū. 93".)*
 
@@ -14888,7 +15160,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 509 (PDF 524)
+### Printed p. 509
 
 *(Running head: left "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 509.)*
 
@@ -14908,13 +15180,15 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 510 (PDF 525)
+### Printed p. 510
 
 *(Running head: left "510", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
 *(the Anuvāda, concluded:)* "— the Āśvalāyana Śrauta-sūtra indicates, in the sūtra '*imaṃ stomam arhate jātavedasa iti tārtīyasavanikyaḥ*' (Ā. 5-5)."
 
 *(printer's rule)*
+
+## Sūkta 94 (Maṇḍala 1)
 
 **॥ सूक्त — ९४ ॥ — Sūkta 94**
 
@@ -14923,6 +15197,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *Number of Ṛks in the Sūkta: 16. ‖ Ṛṣi: Kutsa Āṅgirasa. ‖ Devatā: Ṛks 1–7, the fourth pāda of Ṛk 8, Ṛks 9–15, and the first and second pādas of Ṛk 16 …Agni; the first, second and third pādas of Ṛk 8 …the gods (Devāḥ); the third and fourth pādas of Ṛk 16 …Mitra, Varuṇa, Aditi, Sindhu, Pṛthivī and Dyaus, or Agni. ‖ Chandas: Ṛks 1–14 Jagatī; 15–16 Triṣṭubh.*
 
 > ॥ ऋषिः — कुत्स आङ्गिरसः ॥ देवता — अग्निः (विशेषाः अनुवादे) ॥ छन्दः — १–१४ जगती । १५–१६ त्रिष्टुप् ॥
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.1)** *(Jagatī)*
 
@@ -14933,7 +15209,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 511 (PDF 526)
+### Printed p. 511
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 511.)*
 
@@ -14960,7 +15236,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 512 (PDF 527)
+### Printed p. 512
 
 *(Running head: left "512", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
@@ -14998,7 +15274,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 513 (PDF 528) — *(this page also stands, mis-placed, at PDF 428; see the note at p. 413)*
+### Printed p. 513
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 513. Foot: printer's signature "33 … Volume 7".)*
 
@@ -15041,7 +15317,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 514 (PDF 529)
+### Printed p. 514
 
 *(Running head: left "514", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
@@ -15070,9 +15346,11 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 515 (PDF 530)
+### Printed p. 515
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 515.)*
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.2)** *(Jagatī)*
 
@@ -15100,7 +15378,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 516 (PDF 531)
+### Printed p. 516
 
 *(Running head: left "516", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
@@ -15122,7 +15400,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 517 (PDF 532)
+### Printed p. 517
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 517.)*
 
@@ -15143,7 +15421,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 518 (PDF 533)
+### Printed p. 518
 
 *(Running head: left "518", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
@@ -15154,6 +15432,8 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *aśnoti* — root *aśū vyāptau*; by *vyatyayo bahulam* the *parasmaipada*; *laṭ*, third person singular; the *tiṅ*-*nighāta*.
 *aṃhatiḥ* — root *hana hiṃsāgatyoḥ*; by *hanter aṃha ca* (U. 4-502) the suffix *ati*; because of it the root is replaced by *aṃha*; by *vahiśriyuśvidrū…* [as read, partly clotted [?]] *cit* continues, so by *citaḥ* the final-acute.
 
+#### Ṛk 3
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.3)** *(Jagatī)*
 
 > श॒केम॑ त्वा स॒मिधं॑ सा॒धया॒ धिय॒स्त्वे दे॒वा ह॒विर॑द॒न्त्याहु॑तम् ।
@@ -15163,7 +15443,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 519 (PDF 534)
+### Printed p. 519
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 519.)*
 
@@ -15191,7 +15471,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 520 (PDF 535)
+### Printed p. 520
 
 *(Running head: left "520", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
@@ -15213,7 +15493,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 521 (PDF 536)
+### Printed p. 521
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 521.)*
 
@@ -15251,11 +15531,13 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 522 (PDF 537)
+### Printed p. 522
 
 *(Running head: left "522", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
 *Vyākaraṇa-prakriyā of Rik 94.3, concluded:* "[*uśmasi*, continued —] the augment *i* [read: the *i*-ending of *masi*] for *masi*. Since *hi* [*hi*] precedes, by *hica* (Pā. Sū. 8-1-34) the *nighāta* is prohibited; by the suffix accent the middle syllable is acute." ‖ 3 ‖
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.4)** *(Jagatī)*
 
@@ -15291,7 +15573,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 523 (PDF 538)
+### Printed p. 523
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 523.)*
 
@@ -15307,7 +15589,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 524 (PDF 539)
+### Printed p. 524
 
 *(Running head: left "524", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
@@ -15325,11 +15607,13 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 *prataram* — *tarap* after *pra*, showing excellence of action; by *amu ca chandasi* (Pā. Sū. 5-4-12) the suffix *amu* after the *tarap*-ending word in the Saṃhitā.
 *sādhaya* — root *ṣidhu saṃrāddhau*; since the instigator's action is shown, *ṇic*; by *siddhyater apāralaukike* (Pā. Sū. 6-1-49) the *ā* in the root because of *ṇic*; *loṭ*, second person singular; since it follows a word, the *nighāta*. ‖ 4 ‖
 
+#### Ṛk 5
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.5)** *(on p. 525)*
 
 ---
 
-### Page 525 (PDF 540)
+### Printed p. 525
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 525.)*
 
@@ -15363,7 +15647,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 526 (PDF 541)
+### Printed p. 526
 
 *(Running head: left "526", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
@@ -15385,7 +15669,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 527 (PDF 542)
+### Printed p. 527
 
 *(Running head left: "A. 1 A. 6 Va. 30"; centre: "Ṛgvedasaṃhitā"; right: 527.)*
 
@@ -15403,7 +15687,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 528 (PDF 543)
+### Printed p. 528
 
 *(Running head: left "528", centre "Sāyaṇabhāṣyasahitā", right "Ma. 1 A. 15 Sū. 94".)*
 
@@ -15419,9 +15703,11 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 529 (PDF 544)
+### Printed p. 529
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 529. Foot: printer's signature "34 … Volume 7".)*
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.6)** *(Jagatī)*
 
@@ -15448,7 +15734,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 ---
 
-### Page 530 (PDF 545)
+### Printed p. 530
 
 *(Running head left: "530"; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15472,7 +15758,7 @@ Closing of Rik 90.9: "॥ ९ ॥" (9), followed by a printer's ornament. *(The 
 
 > You are the sacrificing or the invoking priest, you are the principal (presenter of the offering) the director ( of the ceremonies ), their performer *(continues on p. 531)*
 
-### Page 531 (PDF 546)
+### Printed p. 531
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 531.)*
 
@@ -15520,7 +15806,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ***praśāstā*** — "*prakarṣeṇa śāstā, śikṣakaḥ*: 'you are the instructor' — one who gives the best instruction to the priests and to the sacrificers. Or, *praśāstṛ* is the priest in the Maitrāvaruṇa station, the assistant of the Hotṛ." *(continues on p. 532)*
 
-### Page 532 (PDF 547)
+### Printed p. 532
 
 *(Running head left: "532"; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15532,7 +15818,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 533 (PDF 548)
+### Printed p. 533
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 533.)*
 
@@ -15541,6 +15827,8 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 ---
 
 ### Sūkta 94, Rik 7 (continued; printed pp. 533–535)
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.7)** *(Jagatī; accent marks printed here, not reproduced)*
 
@@ -15565,7 +15853,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *Gloss (mine, from the Kannada and the bhāṣya as printed):* "O Agni, you who, being of fair limbs (*supratīka*), are *sadṛk* from every side — equal, not inferior — though you are far off, you shine surpassingly as if near (*taḷit* is a word for 'near'). This was said by Yāska: 'Though far off, you are seen as if near' (Nirukta 3-11). *rātryāś cit* — even of the night, you see (*paśyasi*) even the great darkness belonging to the night, O shining god, and shine beyond it. The rest as before." Grammatical tail: *supratīka* — fair limbs; the first member of the compound gets the acute on its first syllable by *kratvādayaś ca*; *sadṛk* — *dṛś* with *samāna* in the preceding position, *kvin*, *sa*-substitution for *samāna*, *num* augment in the Veda, loss of the conjunct final, *ku*-substitution for the *kvin* suffix; accent of the earlier member in a *kṛdanta* compound; *rātryāḥ* — *ṅīp* by the rule on *rātri*. *(The sūtra numbers of this bhāṣya, read from small figures, are doubtful [?]; the print's* nuṃ *is read from the Kannada note on p. 535, the bhāṣya's own letter being* suṃ*-like.)*
 
-### Page 534 (PDF 549)
+### Printed p. 534
 
 *(Running head left: "534"; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15587,7 +15875,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ***supratīkaḥ*** — *śobhanamukhaḥ*: "*śobhanamukhaḥ*, 'one of lovely face'. 'One with a charming face'; this epithet is used very commonly of Agni, Sūrya, Uṣas, and in the main in connection with them; they are said to be those whose form is endowed with lustre, *(continues on p. 535)*"
 
-### Page 535 (PDF 550)
+### Printed p. 535
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 535.)*
 
@@ -15608,11 +15896,12 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 536 (PDF 551)
+### Printed p. 536
 
 *(Running head left: "536"; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
-### Sūkta 94, Rik 8 (printed pp. 536–538)
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.8)** *(Jagatī; accent marks printed here, not reproduced)*
 
@@ -15638,7 +15927,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *Gloss (mine, from the Kannada and the bhāṣya as printed):* "O gods, all you who are the members of Agni: let the chariot of the sacrificer who presses the Soma be foremost, chief above the chariots of the other, non-sacrificing, men. And let our *śaṃsa* — the praiseworthy (that is, curse-like) 'sin' — overwhelm our enemies, who are evil-minded and bent on doing us harm. Understand this word of mine, O gods; apprehend it as it faces you; and make this speech of mine thrive by acting in accord with it. O Agni, who are the self of all gods — as before." Grammatical tail: *sunvataḥ* (the case-ending acute by the rule on *śatṛ* without *num*, Pā. Sū. 6-1-176); *śaṃsaḥ* — *ghañ* in the passive of *śaṃsu*, first-syllable acute by the *ñ*; *dūḍhyaḥ* — *durdhiyaḥ*, *kvip* after *dhyai*, *saṃprasāraṇa*; by the *pṛṣodarādi* group the *r* of *dur* is lengthened with *u* and the initial *dh* of the second member becomes *ḍh* (as read, doubtful).
 
-### Page 537 (PDF 552)
+### Printed p. 537
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 537.)*
 
@@ -15668,7 +15957,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *sunvataḥ* — root *ṣuñ* (pressing), *śatṛ* in the present sense; *śnu* as the *vikaraṇa* by *svādibhyaḥ śnuḥ* (as read); *ṣ* → *s* for the root's initial; *sārvadhātukam apit* makes the suffix *ṅit*-like so that *guṇa* does not arise…
 
-### Page 538 (PDF 553)
+### Printed p. 538
 
 *(Running head left: 538; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15676,7 +15965,8 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Sūkta 94, Rik 9 (printed pp. 538–?)
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.9)** *(Jagatī; first line only on this page; the second line is on p. 539)*
 
@@ -15686,7 +15976,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 539 (PDF 554)
+### Printed p. 539
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 539.)*
 
@@ -15715,7 +16005,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *Gloss (mine, from the Kannada and the bhāṣya as printed):* "O Agni, with your death-dealing weapons strike the evil-speaking ones (those who are hard to speak of), the evil-minded: bring them to death. Whichever eaters (*atriṇaḥ* — ogres and the like) there are, far off or near at hand, strike those as well. Then, for the sacrificer who praises you, the master of the sacrifice, make a fair path. The rest as before." Grammatical tail: *vadhaiḥ* — from *han* in the instrumental sense with *ap* and substitution of *vadha*, ending in *a*, final-acute; *duḥśaṃsān* — *khal* in the passive; *jahi* — *loṭ*, *hi*, *ja* for *han*, with no loss of the *hi* (*lugabhāva*), the substitute being treated as non-operating; *anti* — from *antika* by loss of *ka*; *atriṇaḥ* — the suffix *trin*, whose *i* is for the preservation of the *n*; *gṛṇate* — case-ending acute; *sugam* — *gam* with *ḍa* after *su*/*dur* in a locative sense; *kṛdhi* — *hi* → *dhi* in the Veda after *kṛ* (the rule on *śru, śṛṇu, pṛ, kṛ, vṛ*), with elision of the *vikaraṇa* (*u*) by *bahulaṃ chandasi*.
 
-### Page 540 (PDF 555)
+### Printed p. 540
 
 *(Running head left: 540; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15749,7 +16039,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 "Likewise in 1-133-6; 2-28-7; 6-20-4 and other Ṛks, the word *vadhaiḥ* is used throughout in the sense of 'means of killing'."
 
-### Page 541 (PDF 556)
+### Printed p. 541
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 541.)*
 
@@ -15793,7 +16083,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 542 (PDF 557)
+### Printed p. 542
 
 *(Running head left: 542; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15801,7 +16091,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *vadhaiḥ*, concluded: the suffix *ap* being *pit* is unaccented, and with the unaccented suffix's acute vowel dropped, *anudāttasya ca yatrodāttalopaḥ* (Pā. Sū. 6-1-161) gives the acute to the suffix. — *duḥśaṃsān* — root *śaṃsu* (praise); with the word *duḥ* as upapada (in the sense of 'with difficulty'), *khal* in the passive by *īṣaddussuṣu* (Pā. Sū. 3-3-126); stem *duḥśaṃsa*; *liti* (Pā. Sū. 6-1-193): the syllable before the suffix, being *lit*, takes the acute; accusative plural *duḥśaṃsān*; with *āṭ*-type vowel following, *dīrghād aṭi samānapāde* (as read) gives *ru* for the *n*, and *āto 'ṭi nityam* (as read) gives nasalization of the preceding *ā*. — *jahi* — root *han* (striking, going); *loṭ*, second person singular, *sip* → *hi*; *hanter jaḥ* (Pā. Sū. 6-4-36) gives *ja*; because of *asiddhavad atrābhāt* (Pā. Sū. 6-4-22) the substitute is treated as not effected, so the elision of *hi* by *ato heḥ* does not take place; *nighāta* accent (following a tiṅanta, the verb as read). — *anti* — the word *antika*, with loss of the final *ka* by *kādilopo bahulam*. — *atriṇaḥ* — root *ad* (eating); *trin* by *ādeś ca ni ca* (Uṇ. 4-508); the *i* after *n* is read in the suffix to prevent loss of the *n* (it would be elided as final by *halantyam* [as read]), so the stem *atrin*; nominative plural *atriṇaḥ*; the *i* acute by the suffix accent. — *gṛṇate* — root *gṝ* here in the sense of praise; *śatṛ* in the present sense; *śnā* by *kryādibhyaḥ śnā*; *sārvadhātukam apit* makes the suffix *ṅit*-like; *śnābhyastayor ātaḥ* (Pā. Sū. 6-4-112) elides the *ā* of *śnā*; *gṛṇat*; dative singular; with no *num*, the case-ending is acute by *śatur anumo nadyajādī*. — *sugam* — root *gam* (going), with *su* as upapada, *ḍa* in the locative-type sense by *sudurorādhikaraṇe* (Pā. Sū. 3-2-48); *ḍit*-ness elides the *ṭi* of the root; stem *suga*; suffix accent; accusative singular. — *kṛdhi* — root *ḍukṛñ* (making); *loṭ* second person singular, *sip* → *hi*; *dhi* by *śruśṛṇupṛkṛvṛbhyaś chandasi* (Pā. Sū. 6-4-102); the *vikaraṇa* elided by *bahulaṃ chandasi*; *nighāta* accent. ‖ 9 ‖ *(Grammar page, noted briefly.)*
 
-### Page 543 (PDF 558)
+### Printed p. 543
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 543.)*
 
@@ -15809,7 +16099,8 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Sūkta 94, Rik 10 (printed pp. 543–?)
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.10)** *(Jagatī; accent marks printed here, not reproduced)*
 
@@ -15827,7 +16118,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *(Reading note: the Pada, as printed, has* ād invasi *as* āt | invasi*, and the Saṃhitā* ayukthā *for the Pada's* ayukthāḥ *by sandhi, and* aruṣā rohitā *as printed in the dual.)*
 
-### Page 544 (PDF 559)
+### Printed p. 544
 
 *(Running head left: 544; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15853,7 +16144,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 545 (PDF 560)
+### Printed p. 545
 
 *(Running head left: "A. 1 A. 6 Va. 31"; centre: "Ṛgvedasaṃhitā"; right: 545; foot: printer's signature "35 … Volume 7".)*
 
@@ -15887,7 +16178,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *ayukthāḥ* — root *yujir* (joining), *luṅ* second person singular, *thās*; *cleḥ siṅ/sic* in place of *cli*; *jhalo jhali* (Pā. Sū. 8-2-26) elides the *s*; *co kuḥ* turns *j* to *g* by *kutva*; *khari ca* turns *g* to *k* …
 
-### Page 546 (PDF 561)
+### Printed p. 546
 
 *(Running head left: 546; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15895,7 +16186,8 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Sūkta 94, Rik 11 (printed pp. 546–?)
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.11)** *(Jagatī; accent marks printed here, not reproduced)*
 
@@ -15904,7 +16196,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *adha svanād uta bibhyuḥ patatriṇo drapsā yat te yavasādo vy asthiran | sugaṃ tat te tāvakebhyo rathebhyo 'gne sakhye mā riṣāmā vayaṃ tava ‖ 11 ‖*
 
-### Page 547 (PDF 562)
+### Printed p. 547
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 547.)*
 
@@ -15931,7 +16223,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 548 (PDF 563)
+### Printed p. 548
 
 *(Running head left: 548; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -15957,7 +16249,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *adha* — in the word *atha* the *tha* becomes *dha* by Vedic variation. — *bibhyuḥ* — root *ñibhī* (fear); in the present sense, *liṭ* by *chandasi luṅlaṅliṭaḥ*; reduplication of the root; the reduplicate takes *jaś* (the *bh* → *b*); third person plural *jhi* → *us*; *asaṃyogāl liṭ kit*… *(continues on p. 549)*
 
-### Page 549 (PDF 564)
+### Printed p. 549
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 549.)*
 
@@ -15965,7 +16257,8 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Sūkta 94, Rik 12 (printed pp. 549–?)
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.12)** *(Jagatī; accent marks printed here, not reproduced)*
 
@@ -15974,7 +16267,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *ayaṃ mitrasya varuṇasya dhāyase 'vayātāṃ marutāṃ heḷo adbhutaḥ | mṛḷā su no bhūtv eṣāṃ manaḥ punar agne sakhye mā riṣāmā vayaṃ tava ‖ 12 ‖*
 
-### Page 550 (PDF 565)
+### Printed p. 550
 
 *(Running head left: 550; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -16002,7 +16295,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 551 (PDF 566)
+### Printed p. 551
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 551.)*
 
@@ -16027,7 +16320,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *(**GLOSS**.)*
 
-### Page 552 (PDF 567)
+### Printed p. 552
 
 *(Running head left: 552; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -16043,11 +16336,12 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *dhāyase* — root *dhāñ* (holding, nourishing); the suffix *asun* in the sense of the action by *vahihāhādhāñbhyaś chandasi* (Uṇ. 4-660); *ṇit* by *vaser ṇit* (Uṇ. 4-687) carried forward, so that *yuk* is added to the root by *āto yuk ciṇkṛtoḥ* (Pā. Sū. 7-3-33); the stem *dhāyas*, a word ending in a consonant; dative singular; the suffix being *ṇit*, the first syllable is acute by *ñnityādir nityam*. — *avayātām* — root *yā* (reaching), *adādi* class; the prefix *ava* before it; *śatṛ* in the present sense; *avayāt*; genitive plural; for the *num*-less *śatṛ* the case-ending takes the acute by *śatur anumo nadyajādī* (Pā. Sū. 6-1-173). — *mṛḷa* — root *mṛḍa* (pleasing); *ṇic* by *hetumati ca* since the causer's action is shown; after the *ṇijanta*, *loṭ* second person singular *sip*; *hi* by *serhy apicca*; *śap* as *vikaraṇa*; by *chandasy ubhayathā* *śap* is treated as *ārdhadhātuka*, so by *ṇer aniṭi* (Pā. Sū. 6-4-51) the *ṇi* is elided; *ato heḥ* elides *hi*; in the Saṃhitā the vowel is lengthened by *dvyaco 'tas tiṅaḥ* (Pā. Sū. 6-3-135), the word remaining of two syllables. — *bhūtu* — root *bhū* (being); *loṭ* third person singular; *u* for the ending by *eruḥ*; *śap* elided by *bahulaṃ chandasi*; guṇa blocked by *bhūsuvos tiṅi*; form *bhūtu*. ‖ 12 ‖ *(Grammar page, noted briefly.)*
 
-### Page 553 (PDF 568)
+### Printed p. 553
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 553.)*
 
-### Sūkta 94, Rik 13 (printed pp. 553–?)
+
+#### Ṛk 13
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.13)** *(Jagatī; accent marks printed here, not reproduced)*
 
@@ -16077,7 +16371,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 554 (PDF 569)
+### Printed p. 554
 
 *(Running head left: 554; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -16111,7 +16405,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 "In many such contexts, which show the close relationship between Agni and the gods, and that the satisfaction of all the gods is effected through Agni alone, Agni is said to be the friend of all."
 
-### Page 555 (PDF 570)
+### Printed p. 555
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 555.)*
 
@@ -16137,7 +16431,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *asi* — root *as* (being), *laṭ* second person singular *sip* following; *tāsasty or lopaḥ* elides the *s* of the root; *nighāta* accent, since it follows a tiṅanta (the print's *atijanta*). — *śarman* — a stem in *n*; the seventh-case ending *ṅi* following, *supāṃ suluk* elides it. — *syāma* — root *as* (being), *adādi*; *vidhiliṅ*, first person plural *mas*; *nityaṃ ṅitaḥ* (Pā. Sū. 3-4-99) elides the *s* of *mas*; *yāsuṭ parasmaipadeṣūdātto ṅicca* (Pā. Sū. 3-4-103) gives the augment *yāsuṭ*; since *ṅit*-ness is prescribed for it, *(continues on p. 556)*
 
-### Page 556 (PDF 571)
+### Printed p. 556
 
 *(Running head left: 556; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -16145,7 +16439,8 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Sūkta 94, Rik 14 (printed pp. 556–?)
+
+#### Ṛk 14
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.14)** *(Jagatī; accent marks printed here, not reproduced)*
 
@@ -16171,7 +16466,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 557 (PDF 572)
+### Printed p. 557
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 557.)*
 
@@ -16195,7 +16490,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 > It is pleasant to you when you are lighted in your own abode and propitiated by libations are praised (by the priests) ; then, much delighted, you give rewards and riches to the worshipper ; Agni, let us not suffer injury through your friendship.
 
-### Page 558 (PDF 573)
+### Printed p. 558
 
 *(Running head left: 558; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -16231,7 +16526,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *samiddhaḥ* — root *ñi indhī* (shining); *kta* in the passive; since the root is *ī*-marked, the *iṭ* augment is not added, by *śvīdito niṣṭhāyām* (Pā. Sū. 8-2-14); the suffix being *kit*, the *n* of the root's penultimate is elided by *aniditāṃ hala upadhāyāḥ kṅiti*; by *jhaṣas tathor dho 'dhaḥ* (Pā. Sū. 8-2-41) the *t* of the suffix becomes *dh*, and by *jhalāṃ jaś jhaśi* the preceding *dh* becomes *d*; the *gati* (*sam*) keeps its natural accent by *gatir anantaraḥ* (Pā. Sū. 6-2-49). — *somāhutaḥ* — *somena āhutaḥ*, a third-case tatpuruṣa; the first member keeps its natural accent by *tṛtīyā karmaṇi* (Pā. Sū. 6-2-48). *(continues on p. 559)*
 
-### Page 559 (PDF 574)
+### Printed p. 559
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 559.)*
 
@@ -16239,7 +16534,8 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Sūkta 94, Rik 15 (printed pp. 559–?)
+
+#### Ṛk 15
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.15)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -16252,7 +16548,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 560 (PDF 575)
+### Printed p. 560
 
 *(Running head left: 560; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -16277,7 +16573,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 "*sudraviṇaḥ* — O one with lovely wealth; *adite* — O indivisible [Agni]; *sarvatātā* — in the multitude of all rites, or (in faith) in all sacrifices, [him] who abides in faith; *yasmai* — to which sacrificer; *anāgāstvaṃ* — the fitness for rites that is free of sin; *tvaṃ* — you; *dadāśaḥ* — you who give (and); *yaṃ* — whom; *bhadreṇa* — with the benevolent; *śavasā* — strength; *codayāsi* — you join [with] (he prospers, that is certain; may we too); *prajāvatā* — full of sons, grandsons and the like; *te rādhasā* — with the wealth given by you; *syāma* — may we be (united)."
 
-### Page 561 (PDF 576)
+### Printed p. 561
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 561; foot: printer's signature "37 … Volume 7".)*
 
@@ -16305,7 +16601,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 **GLOSS** "In many such contexts Agni is called deathless; so he may be called *aditi*. In the second sense, *aditi* is *devamātā* (Ni. 4-23), the 'mother of the gods', so Agni too is a son of Aditi; therefore, by *adite* is to be understood 'O son of Aditi', Skandasvāmin says. Or, since the Nirukta-author says *agnir asyāditir ucyate* (Ni. 11-24), *aditi* is a synonym (*paryāya*) of Agni;" *(continues on p. 562)*
 
-### Page 562 (PDF 577)
+### Printed p. 562
 
 *(Running head left: 562; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -16347,7 +16643,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 563 (PDF 578)
+### Printed p. 563
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 563.)*
 
@@ -16357,11 +16653,12 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 564 (PDF 579)
+### Printed p. 564
 
 *(Running head left: 564; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
-### Sūkta 94, Rik 16 (printed pp. 564–?)
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Rik 94.16)** *(Triṣṭubh; accent marks printed here, not reproduced)*
 
@@ -16387,7 +16684,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *Gloss (mine, from the Kannada and the bhāṣya as printed):* "O god Agni, endowed with qualities such as generosity, you of the qualities named before, knowing the nature of good fortune (*saubhagatva*), prolong (*pra tira*, 'increase': the root *tir* with *pra* has the sense of growth) our life in this rite. That life of ours, increased by you, may the six deities, Mitra and the rest, honour (*māmahantām*) — that is, protect. Mitra is the protector from death; Varuṇa the averter of ills; Aditi the not-poor, the indivisible, the mother of the gods; Sindhu the flowing, of the nature of open space [?], a goddess; Pṛthivī the widely spread, the earth-goddess; *uta* ('and') is in the sense of joining; Dyaus the shining, the goddess who is the heavenly world. All these are to be construed with 'may they honour the life increased by Agni' in the preceding." Grammatical tail: *saubhagatvasya* — from *subhaga*; the printed derivation is clotted and not reproduced [?]; *māmahantām* — *mah* (honour), *bhvādi*; in the imperative *śap* is elided by *bahulaṃ chandasi*, and the reduplicate's vowel is lengthened because the root belongs to the *tuj*-type group. *(The tail of the bhāṣya on* saubhagatvasya *is clotted at several words, marked [?].)*
 
-### Page 565 (PDF 580)
+### Printed p. 565
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 565.)*
 
@@ -16421,7 +16718,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 ---
 
-### Page 566 (PDF 581)
+### Printed p. 566
 
 *(Running head left: 566; centre: "Sāyaṇabhāṣyasahitā"; right: "Maṇḍala 1, Anuvāka 15, Sūkta 94".)*
 
@@ -16457,7 +16754,7 @@ Citations of the Ṛgveda (Kannada script, read letter by letter):
 
 *(The three stanzas are transcribed from the Kannada script of the print; several words are clotted and are read as given, doubtful [?]: especially* ṣoḷaśarcam*,* sto 'rdham*,* vātra ṣaḍbhiḥ prakṛtābhyaḥ*,* nodhasy agastye *and* nodarkā*. The source gives no translation of the stanzas; the Kannada that follows on p. 567 explains their sense.)*
 
-### Page 567 (PDF 582)
+### Printed p. 567
 
 *(Running head left: "A. 1 A. 6 Va. 32"; centre: "Ṛgvedasaṃhitā"; right: 567. This is the last page of the volume's scan: the PDF ends here, 582 pages.)*
 

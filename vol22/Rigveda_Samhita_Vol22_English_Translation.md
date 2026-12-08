@@ -578,19 +578,7 @@ Discussion of the kinship between the seer Vasiṣṭha and the Aśvin deities. 
 
 ### Printed p. 1
 
-श्रीः (*śrīḥ*)
-
-श्री गणाधिपतये नमः (*śrī gaṇādhipataye namaḥ*)
-
-वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*) **GLOSS**
-
-यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*) **GLOSS**
-
-वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*) **GLOSS**
-
-**Ṛgveda Saṃhitā with the Bhāṣya of Sāyaṇa (with the Kannada translation and explanation)**
-
-**Part 22**
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 22.
 
 **Fifth Aṣṭaka, Third Adhyāya**
 
@@ -9765,7 +9753,7 @@ May riches worthy of laudation come, Savitri to us : riches that are in the best
 
 In this Ṛk there are praises of Savitṛ, of Indra, and of a deity called Parvata, said to be Indra's friend.
 
-## Sūkta 38 (Maṇḍala 2)
+## Sūkta 38 (Maṇḍala 7)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 

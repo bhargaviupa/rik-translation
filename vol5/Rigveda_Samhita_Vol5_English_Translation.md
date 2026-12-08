@@ -497,23 +497,11 @@ Translator & Editor
 
 ---
 
-## SŪKTA 47 *(printed p. 1 = PDF 17; fourth sūkta of the Ninth Anuvāka; first of the Fourth Adhyāya)*
+## Sūkta 47 (Maṇḍala 1)
 
 **Forty-seventh Sūkta** *(no separate title line is printed at the head of p. 1: the sūkta begins directly under the Adhyāya title; the heading block with "Sūkta — 47" is on p. 2)*
 
-### Page 1 (PDF 17) — title of the Fourth Adhyāya, Sāyaṇa's introduction, and the beginning of the Kannada anuvāda
-
-**Printed on the page:** the *Om* emblem; *śrī mahāgaṇādhipataye namaḥ*; the series title *Sāyaṇabhāṣyasahitā Ṛgveda-saṃhitā, Bhāga 5* (the Kannada numeral reads "೫"); the heading *prathamāṣṭake caturtho 'dhyāyaḥ* with its Kannada rendering "*modalaneya aṣṭakadalli nālkaneya adhyāyavu*" ("the fourth adhyāya in the first aṣṭaka"); and the same six verses of homage as in the earlier volumes.
-
-> **वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननम् ॥**
-> **यस्य निःश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वन्दे विद्यातीर्थमहेश्वरम् ॥**
-> **वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥**
-
-*vāgīśādyāḥ sumanasaḥ sarvārthānām upakrame | yaṃ natvā kṛtakṛtyāḥ syus taṃ namāmi gajānanam ||*
-*yasya niḥśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tam ahaṃ vande vidyātīrthamaheśvaram ||*
-*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmāt sarvaprayatnena vedam eva sadā japet ||*
-
-**Translation** *(the same verses as in Volume 4, mine and tentative)*: "May the gods headed by Vāgīśa (Brahmā), by bowing to whom, at the start of all undertakings, men have their aims accomplished — to that elephant-faced one I bow. I salute Vidyātīrtha-Maheśvara, whose breath is the Vedas and who created the whole world from the Vedas. The Veda is Śiva and Śiva is the Veda; the reciter of the Veda is Sadāśiva. Therefore with every effort one should always repeat the Veda alone."
+### Printed p. 1
 
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image; the doubtful words were repaired from the HTML text)*
 
@@ -527,8 +515,6 @@ Translator & Editor
 
 **Anuvāda (Kannada), pp. 1–2** — "*Ayaṃ vām* is the fourth sūkta in the ninth anuvāka. It has ten ṛks. In the Anukramaṇikā it is stated that the ten ṛks of this sūkta are in the Prāgātha metre. The ṛṣi of this sūkta is Praskaṇva, the son of Kaṇva. The Aśvin gods are the deities of this sūkta. '*Prāgātham bārhatam*' as a metre means, according to the *paribhāṣā* sūtra, [that] the first, third, fifth, seventh and ninth ṛks are in the Bṛhatī metre; the second, fourth, sixth, eighth and tenth ṛks are in the Satobṛhatī metre. When the mantras of the Bṛhatī-metre in the mantras that have the Aśvin gods as deity in the Āśvina-kratu are recited at the time of reciting the mantras of the Prātaranuvāka, this sūkta is recited. This matter is stated in the Āśvalāyana Śrauta-sūtra in the section '*athāśvina*' by the sūtra '*imā u vām ayaṃ vām*' (Ā. 4-15); and in the same Śrauta-sūtra it is said that at the time of reciting the Śastra mantras of the Aśvin gods this sūkta is to be used as Prātaranuvāka mantras (Ā. 6-5)."
 
-**॥ ॐ ॥**
-
 > **सूक्त — ४७**
 > ॥ मण्डल — १ ॥ अनुवाक — ९ ॥ सूक्त — ४७ ॥
 > ॥ अष्टक — १ ॥ अध्याय — ४ ॥ वर्ग — १, २ ॥
@@ -541,7 +527,8 @@ Translator & Editor
 
 *(Varga numerals "೧, ೨" and the ṛk count "೧–೧೦" read at 350 dpi.)*
 
-### Rik 47.1 (pp. 2–6, PDF 18–22)
+### Printed p. 2
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 2; accents as printed)*
 
@@ -594,7 +581,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.2 (pp. 6–, PDF 22–)
+### Printed p. 6
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 6; accents as printed)*
 
@@ -665,7 +653,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.3 (pp. 9–, PDF 25–)
+### Printed p. 9
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 9; accents as printed)*
 
@@ -716,7 +705,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.4 (pp. 11–13, PDF 27–29)
+### Printed p. 11
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 11; accents as printed; the last word is printed* ಅಶ್ವಿನಾ *on a line of its own, without elision)*
 
@@ -776,7 +766,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.5 (pp. 15–17, PDF 31–33)
+### Printed p. 15
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 15; accents as printed; the print marks the independent svarita of* ṣv asmām̐ *with the numeral "೧" (१) carrying the anudātta stroke)*
 
@@ -823,7 +814,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.6 (pp. 17–, PDF 33–)
+### Printed p. 17
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 17; accents as printed)*
 
@@ -878,7 +870,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.7 (pp. 19–20, PDF 35–36)
+### Printed p. 19
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 19; accents as printed)*
 
@@ -934,7 +927,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.8 (pp. 21–25, PDF 37–41)
+### Printed p. 21
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 21; accents as printed)*
 
@@ -990,7 +984,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.9 (pp. 25–, PDF 41–)
+### Printed p. 25
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 25; accents as printed)*
 
@@ -1043,7 +1038,8 @@ Translator & Editor
 
 ---
 
-### Rik 47.10 (pp. 27–29, PDF 43–45)
+### Printed p. 27
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 27; accents as printed)*
 
@@ -1103,11 +1099,11 @@ Translator & Editor
 
 ---
 
-## SŪKTA 48 *(printed p. 30 = PDF 46; fifth sūkta of the Ninth Anuvāka)*
+## Sūkta 48 (Maṇḍala 1)
 
 **Forty-eighth Sūkta** *(large Kannada title line at the head of p. 30: "nalavatteṃṭaneya sūktavu")*
 
-### Pages 30–31 (PDF 46–47) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 30
 
 **Sāyaṇa's introduction** *(printed in Kannada script; re-read from the better scan at 350–400 dpi)*
 
@@ -1133,7 +1129,7 @@ Translator & Editor
 
 *(Varga "೩, ೪, ೫" and the ṛk count "೧–೧೬" read at 350–400 dpi; the anuvāda prints the second group "೨, ೪, ೬".)*
 
-### Rik 48.1 (pp. 30–34, PDF 46–50)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 30; accents as printed)*
 
@@ -1201,7 +1197,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.2 (pp. 35–, PDF 51–)
+### Printed p. 35
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 35; accents as printed)*
 
@@ -1263,7 +1260,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.3 (pp. 38–42, PDF 54–58)
+### Printed p. 38
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 38; accents as printed)*
 
@@ -1314,7 +1312,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.4 (pp. 43–, PDF 59–)
+### Printed p. 43
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 43; accents as printed)*
 
@@ -1365,7 +1364,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.5 (pp. 45–49, PDF 61–65)
+### Printed p. 45
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 45; accents as printed)*
 
@@ -1420,7 +1420,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.6 (pp. 49–, PDF 65–)
+### Printed p. 49
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 49; accents as printed; the independent svarita of* vy arthinaḥ *is marked by the numeral "೧" (१))*
 
@@ -1484,7 +1485,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.7 (pp. 54–56, PDF 70–72)
+### Printed p. 54
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 54; accents as printed)*
 
@@ -1534,7 +1536,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.8 (p. 56 foot, PDF 72–)
+### Printed p. 56
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 56; accents as printed)*
 
@@ -1600,7 +1603,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.9 (pp. 60–62, PDF 76–78)
+### Printed p. 60
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 60; accents as printed)*
 
@@ -1670,7 +1674,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.10 (pp. 64–68, PDF 80–84)
+### Printed p. 64
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 64; accents as printed)*
 
@@ -1727,7 +1732,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.11 (pp. 68–, PDF 84–)
+### Printed p. 68
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 68; accents as printed)*
 
@@ -1791,7 +1797,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.12 (pp. 73–75, PDF 89–91)
+### Printed p. 73
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 73; accents as printed; the independent svarita of* ukthyam *before* uṣo *is marked by the numeral "೧" (१))*
 
@@ -1842,7 +1849,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.13 (pp. 75–78, PDF 91–94)
+### Printed p. 75
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 75; accents as printed)*
 
@@ -1928,7 +1936,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.14 (pp. 79–, PDF 95–)
+### Printed p. 79
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 79; accents as printed)*
 
@@ -1999,7 +2008,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.15 (pp. 83–86, PDF 99–102)
+### Printed p. 83
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 83; accents as printed)*
 
@@ -2054,7 +2064,8 @@ Translator & Editor
 
 ---
 
-### Rik 48.16 (pp. 87–, PDF 103–)
+### Printed p. 87
+#### Ṛk 16
 
 **Saṃhitā-pāṭha** *(p. 87; accents as printed)*
 
@@ -2140,11 +2151,11 @@ Translator & Editor
 
 ---
 
-## SŪKTA 49 *(printed p. 91 = PDF 107; sixth sūkta of the Ninth Anuvāka)*
+## Sūkta 49 (Maṇḍala 1)
 
 **Forty-ninth Sūkta** *(large Kannada title line at the head of p. 91: "nalavattombhattaneya sūktavu")*
 
-### Pages 91–92 (PDF 107–108) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 91
 
 **Sāyaṇa's introduction** *(printed in Kannada script; re-read from the better scan at 380–400 dpi)*
 
@@ -2168,7 +2179,7 @@ Translator & Editor
 
 *sūkta 49 | maṇḍala 1 | anuvāka 9 | aṣṭaka 1 | adhyāya 4 | varga 6 | ṛks 4 | ṛṣi: Praskaṇva Kāṇva | devatā: Uṣas | chandas: Anuṣṭubh.*
 
-### Rik 49.1 (pp. 91–94, PDF 107–110)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 91; accents as printed)*
 
@@ -2220,7 +2231,8 @@ Translator & Editor
 
 ---
 
-### Rik 49.2 (pp. 95–98, PDF 111–114)
+### Printed p. 95
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 95; accents as printed)*
 
@@ -2272,7 +2284,8 @@ Translator & Editor
 
 ---
 
-### Rik 49.3 (pp. 98–, PDF 114–)
+### Printed p. 98
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 98; accents as printed)*
 
@@ -2343,7 +2356,8 @@ Translator & Editor
 
 ---
 
-### Rik 49.4 (pp. 102–105, PDF 118–121)
+### Printed p. 102
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 102; accents as printed)*
 
@@ -2405,11 +2419,11 @@ Translator & Editor
 
 ---
 
-## SŪKTA 50 *(printed p. 106 = PDF 122; seventh and last sūkta of the Ninth Anuvāka)*
+## Sūkta 50 (Maṇḍala 1)
 
 **Fiftieth Sūkta** *(large Kannada title line at the head of p. 106: "aivattaneya sūktavu")*
 
-### Pages 106–107 (PDF 122–123) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 106
 
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image; words marked [?] are crowded)*
 
@@ -2435,7 +2449,7 @@ Translator & Editor
 
 *(Varga numerals 7, 8 re-read from the print.)*
 
-### Rik 50.1 (pp. 106–109, PDF 122–125)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 106; accents as printed)*
 
@@ -2497,7 +2511,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.2 (pp. 110–113, PDF 126–129)
+### Printed p. 110
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 110; accents as printed)*
 
@@ -2566,7 +2581,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.3 (pp. 113–, PDF 129–)
+### Printed p. 113
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 113; accents as printed)*
 
@@ -2622,7 +2638,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.4 (pp. 116–120, PDF 132–136)
+### Printed p. 116
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 116; accents as printed)*
 
@@ -2703,7 +2720,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.5 (pp. 120–122, PDF 136–138)
+### Printed p. 120
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 120; accents as printed)*
 
@@ -2780,7 +2798,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.6 (pp. 123–126, PDF 139–142)
+### Printed p. 123
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 123; accents as printed)*
 
@@ -2840,7 +2859,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.7 (pp. 126–129, PDF 142–145)
+### Printed p. 126
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 126; accents as printed)*
 
@@ -2908,7 +2928,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.8 (pp. 129–130, PDF 145–146)
+### Printed p. 129
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 129; accents as printed)*
 
@@ -2960,7 +2981,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.9 (pp. 131–134, PDF 147–150)
+### Printed p. 131
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 131; accents as printed)*
 
@@ -3027,7 +3049,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.10 (pp. 134–137, PDF 150–153)
+### Printed p. 134
+#### Ṛk 10
 
 *(From Rik 10 the metre is Anuṣṭubh, as the heading states.)*
 
@@ -3096,7 +3119,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.11 (pp. 137–, PDF 153–)
+### Printed p. 137
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 137; accents as printed)*
 
@@ -3173,7 +3197,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.12 (pp. 142–144, PDF 158–160)
+### Printed p. 142
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 142; accents as printed)*
 
@@ -3232,7 +3257,8 @@ Translator & Editor
 
 ---
 
-### Rik 50.13 (pp. 144–147, PDF 160–163)
+### Printed p. 144
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 144; accents as printed)*
 
@@ -3302,11 +3328,11 @@ Translator & Editor
 
 ---
 
-## SŪKTA 51 *(printed p. 147 lower half = PDF 163; first sūkta of the Tenth Anuvāka)*
+## Sūkta 51 (Maṇḍala 1)
 
 **Fifty-first Sūkta** *(large Kannada title line on p. 147: "aivattomdaneya sūktavu")*
 
-### Pages 147–148 (PDF 163–164) — Sāyaṇa's introduction, the Kannada anuvāda, and the heading
+### Printed p. 147
 
 **Sāyaṇa's introduction** *(printed in Kannada script; read from the 150-dpi image; words marked [?] are crowded)*
 
@@ -3334,7 +3360,8 @@ Translator & Editor
 
 *(The ṛṣi is thus Savya Āṅgirasa, in the heading and in the Anukramaṇī; the "Nodhas" of the preface and of my earlier flag does not occur on these pages. The varga numerals 9, 10, 11 re-read from the print.)*
 
-### Rik 51.1 (pp. 148–153, PDF 164–169)
+### Printed p. 148
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 148; accents as printed)*
 
@@ -3398,7 +3425,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.2 (pp. 154–158, PDF 170–174)
+### Printed p. 154
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 154; accents as printed)*
 
@@ -3474,7 +3502,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.3 (pp. 159–163, PDF 175–179)
+### Printed p. 159
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 159; accents as printed)*
 
@@ -3549,7 +3578,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.4 (pp. 163–166, PDF 179–182)
+### Printed p. 163
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 163; accents as printed)*
 
@@ -3609,7 +3639,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.5 (pp. 166–171, PDF 182–187)
+### Printed p. 166
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 166; accents as printed)*
 
@@ -3674,7 +3705,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.6 (pp. 171–176, PDF 187–192)
+### Printed p. 171
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 171; accents as printed)*
 
@@ -3737,7 +3769,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.7 (pp. 176–179, PDF 192–195)
+### Printed p. 176
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 176; accents as printed)*
 
@@ -3804,7 +3837,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.8 (pp. 180–184, PDF 196–200)
+### Printed p. 180
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 180; accents as printed)*
 
@@ -3872,7 +3906,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.9 (pp. 185–188, PDF 201–204)
+### Printed p. 185
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 185; accents as printed)*
 
@@ -3929,7 +3964,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.10 (pp. 188–191, PDF 204–207)
+### Printed p. 188
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 188; accents as printed)*
 
@@ -3990,7 +4026,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.11 (pp. 191–194, PDF 207–210)
+### Printed p. 191
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 191; accents as printed)*
 
@@ -4045,7 +4082,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.12 (pp. 195–199, PDF 211–215)
+### Printed p. 195
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 195; accents as printed)*
 
@@ -4113,7 +4151,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.13 (pp. 199–204, PDF 215–220)
+### Printed p. 199
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 199; accents as printed)*
 
@@ -4184,7 +4223,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.14 (pp. 204–208, PDF 220–224)
+### Printed p. 204
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 204; accents as printed; metre Triṣṭubh)*
 
@@ -4255,7 +4295,8 @@ Translator & Editor
 
 ---
 
-### Rik 51.15 (pp. 209–211, PDF 225–227)
+### Printed p. 209
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 209; accents as printed; metre Triṣṭubh)*
 
@@ -4312,7 +4353,6 @@ Translator & Editor
 
 ---
 
-### Close of Sūkta 51
 
 *(The print gives no closing sentence for Sūkta 51: the last grammar paragraph — on* syāma *and the* dhuḍ*-āgama in* śarmant syāma *— ends at the foot of p. 211 with a small ornament, and the next sūkta begins at the head of p. 212 (PDF 228). My own summary, not the source's:)*
 
@@ -4320,9 +4360,9 @@ Translator & Editor
 
 ---
 
-## SŪKTA 52 (printed p. 212 –, PDF 228 –)
+## Sūkta 52 (Maṇḍala 1)
 
-### Title and Sāyaṇa's introduction *(p. 212)*
+### Printed p. 212
 
 **ಐವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the fifty-second sūkta")*
 
@@ -4348,7 +4388,7 @@ Translator & Editor
 
 ---
 
-### Rik 52.1 (pp. 212–, PDF 228–)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 212; accents as printed)*
 
@@ -4425,7 +4465,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.2 (pp. 217–, PDF 233–)
+### Printed p. 217
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 217; accents as printed)*
 
@@ -4483,7 +4524,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.3 (pp. 220–224, PDF 236–240)
+### Printed p. 220
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 220; accents as printed)*
 
@@ -4541,7 +4583,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.4 (pp. 225–, PDF 241–)
+### Printed p. 225
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 225; accents as printed)*
 
@@ -4606,7 +4649,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.5 (pp. 228–232, PDF 244–248)
+### Printed p. 228
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 228; accents as printed)*
 
@@ -4682,7 +4726,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.6 (pp. 233–, PDF 249–)
+### Printed p. 233
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 233, read from the old scan — the better scan lacks pp. 232–233; accents as printed)*
 
@@ -4741,7 +4786,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.7 (pp. 237–239, PDF 253–255)
+### Printed p. 237
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 237; accents as printed)*
 
@@ -4792,7 +4838,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.8 (pp. 239–, PDF 255–)
+### Printed p. 239
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 239; accents as printed)*
 
@@ -4853,7 +4900,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.9 (pp. 242–246, PDF 258–262)
+### Printed p. 242
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 242; accents as printed)*
 
@@ -4915,7 +4963,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.10 (pp. 246–, PDF 262–)
+### Printed p. 246
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 246; accents as printed)*
 
@@ -4976,7 +5025,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.11 (pp. 249–252, PDF 265–268)
+### Printed p. 249
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 249; accents as printed)*
 
@@ -5031,7 +5081,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.12 (pp. 252–, PDF 268–)
+### Printed p. 252
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 252; accents as printed)*
 
@@ -5094,7 +5145,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.13 (pp. 255–258, PDF 271–274; metre Triṣṭubh)
+### Printed p. 255
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 255; accents as printed)*
 
@@ -5148,7 +5200,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.14 (pp. 258–, PDF 274–)
+### Printed p. 258
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 258; accents as printed; metre Jagatī)*
 
@@ -5212,7 +5265,8 @@ Translator & Editor
 
 ---
 
-### Rik 52.15 (pp. 261–264, PDF 277–280; metre Triṣṭubh)
+### Printed p. 261
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 261; accents as printed)*
 
@@ -5268,7 +5322,6 @@ Translator & Editor
 
 ---
 
-### Close of Sūkta 52
 
 *(The print gives no closing sentence for Sūkta 52: the last grammar paragraph, on* jaghantha*, ends the Rik at p. 264, and a small ornament separates it from the title of the next sūkta. My own summary, not the source's:)*
 
@@ -5276,9 +5329,9 @@ Translator & Editor
 
 ---
 
-## SŪKTA 53 (printed p. 264 –, PDF 280 –)
+## Sūkta 53 (Maṇḍala 1)
 
-### Title and Sāyaṇa's introduction *(p. 264)*
+### Printed p. 264
 
 **ಐವತ್ತಮೂರನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the fifty-third sūkta")*
 
@@ -5300,7 +5353,7 @@ Translator & Editor
 
 ---
 
-### Heading block of Sūkta 53 *(p. 265, PDF 281)*
+### Printed p. 265
 
 - Maṇḍala 1 · Anuvāka 10 · Sūkta 53
 - Aṣṭaka 1 · Adhyāya 4 · Varga 15, 16 *(pass: printed "೧೫, ೧೬"; the page header of p. 265 also reads ವ. ೧೫)*
@@ -5311,7 +5364,7 @@ Translator & Editor
 
 ---
 
-### Rik 53.1 (pp. 265–269, PDF 281–285)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 265; accents as printed)*
 
@@ -5370,7 +5423,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.2 (pp. 269–, PDF 285–)
+### Printed p. 269
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 269; accents as printed)*
 
@@ -5431,7 +5485,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.3 (pp. 272–276, PDF 288–292)
+### Printed p. 272
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 272; accents as printed)*
 
@@ -5487,7 +5542,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.4 (pp. 276–, PDF 292–)
+### Printed p. 276
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 276; accents as printed)*
 
@@ -5553,7 +5609,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.5 (pp. 279–282, PDF 295–298)
+### Printed p. 279
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 279; accents as printed)*
 
@@ -5607,7 +5664,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.6 (pp. 282–, PDF 298–)
+### Printed p. 282
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 282; accents as printed)*
 
@@ -5678,7 +5736,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.7 (pp. 285–, PDF 301–)
+### Printed p. 285
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 285; accents as printed)*
 
@@ -5781,7 +5840,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.8 (pp. 290–294, PDF 306–310)
+### Printed p. 290
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 290; accents as printed)*
 
@@ -5848,7 +5908,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.9 (pp. 294–297, PDF 310–313)
+### Printed p. 294
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 294; accents as printed)*
 
@@ -5903,7 +5964,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.10 (pp. 297–300, PDF 313–316; metre Triṣṭubh)
+### Printed p. 297
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 297; accents as printed)*
 
@@ -5970,7 +6032,8 @@ Translator & Editor
 
 ---
 
-### Rik 53.11 (pp. 300–303, PDF 316–319; metre Triṣṭubh)
+### Printed p. 300
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 300; accents as printed)*
 
@@ -6032,7 +6095,6 @@ Translator & Editor
 
 ---
 
-### Close of Sūkta 53
 
 *(The print gives no closing sentence for Sūkta 53: the last grammar paragraph, on* dadhānāḥ*, ends the Rik on p. 303 and a short rule separates it from the title of the next sūkta, which begins on the same page. My own summary, not the source's:)*
 
@@ -6040,9 +6102,9 @@ Translator & Editor
 
 ---
 
-## SŪKTA 54 (printed p. 303 –, PDF 319 –)
+## Sūkta 54 (Maṇḍala 1)
 
-### Title and Sāyaṇa's introduction *(p. 303)*
+### Printed p. 303
 
 **ಐವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the fifty-fourth sūkta")*
 
@@ -6064,7 +6126,7 @@ Translator & Editor
 
 ---
 
-### Heading block of Sūkta 54 *(p. 304, PDF 320)*
+### Printed p. 304
 
 - Maṇḍala 1 · Anuvāka 10 · Sūkta 54
 - Aṣṭaka 1 · Adhyāya 4 · Varga 17, 18 (as printed, "ವರ್ಗ-೧೭, ೧೮")
@@ -6075,7 +6137,7 @@ Translator & Editor
 
 ---
 
-### Rik 54.1 (pp. 304–306, PDF 320–322)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 304; accents as printed; [accent ?]: an anudātta under* pṛ *of* pṛtsv *is not clear in the print)*
 
@@ -6139,7 +6201,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.2 (pp. 307–310, PDF 323–326)
+### Printed p. 307
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 307; accents as printed)*
 
@@ -6199,7 +6262,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.3 (pp. 311–, PDF 327–)
+### Printed p. 311
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 311; accents as printed)*
 
@@ -6262,7 +6326,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.4 (pp. 313–, PDF 329–; metre Triṣṭubh? — the heading marks Riks 6, 8, 9, 11 as Triṣṭubh, so Rik 4 is Jagatī)
+### Printed p. 313
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 313; accents as printed)*
 
@@ -6330,7 +6395,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.5 (pp. 317–, PDF 333–)
+### Printed p. 317
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 317; accents as printed; [accent ?]: no anudātta mark is visible under* prā *of* prācīnena*)*
 
@@ -6401,7 +6467,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.6 (pp. 321–, PDF 337–; metre Triṣṭubh)
+### Printed p. 321
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 321; accents as printed; [accent ?]: the svarita marks over* ratham *and* dambhayaḥ *stand between two syllables; set on* tha *and* bha*)*
 
@@ -6461,7 +6528,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.7 (pp. 324–327, PDF 340–343)
+### Printed p. 324
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 324; accents as printed)*
 
@@ -6530,7 +6598,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.8 (pp. 328–330, PDF 344–346; metre Triṣṭubh)
+### Printed p. 328
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 328; accents as printed; [accent ?]: the anudātta under* kṣa *of* kṣatram *stands low between the lines)*
 
@@ -6583,7 +6652,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.9 (pp. 331–333, PDF 347–349; metre Triṣṭubh)
+### Printed p. 331
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 331; accents as printed)*
 
@@ -6639,7 +6709,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.10 (pp. 334–338, PDF 350–354; metre Jagatī)
+### Printed p. 334
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 334; accents as printed)*
 
@@ -6701,7 +6772,8 @@ Translator & Editor
 
 ---
 
-### Rik 54.11 (pp. 337–340, PDF 353–356; metre Triṣṭubh — the last Rik)
+### Printed p. 337
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 337; accents as printed; [accent ?]: the svarita stroke of* rakṣā *stands over ರ; set on* kṣā*)*
 
@@ -6756,7 +6828,6 @@ Translator & Editor
 
 ---
 
-### Close of Sūkta 54
 
 **Sūkta 54 (Maṇḍala 1, Tenth Anuvāka, 11 Riks; ṛṣi Savya Āṅgirasa; deity Indra; Jagatī in Riks 1–5, 7, 10; Triṣṭubh in Riks 6, 8, 9, 11 by the introduction) — printed pp. 303–340, PDF 319–356.** The Riks are a petition and praise addressed to Indra: do not cast us into sin and sinful battles, for the limit of your strength cannot be measured and even the earth is afraid (1); worship the listening, powerful Indra who adorns heaven and earth and sends rain (2); offer him a delight-giving hymn, for he is great-renowned and breaks enemies (3); he shook the summit of heaven and killed Śambara by his own strength and hurled the sharp bolt at the Asuras (4); he pours water on the head of the wind and the sun, and who is above him (5); he protected Narya, Turvaśa, Yadu and Turvīti and broke the ninety-nine cities of Śambara (6); the sacrificer who praises him becomes a king and Indra brings rain from heaven for him (7); his strength and wisdom are peerless and the sacrificers grow by their rites (8); here are the pressed soma juices, drink and then turn your mind to giving us wealth (9); he released the waters from the darkness-covered belly of Vṛtra (10); and a final prayer for fame, strength, wealth, protection of the wise, offspring and food (11). The Special Topics carry little reference-matter: the Bhāgavata note on Savya's fear (Rik 1), the Śambara and Turvīti accounts by cross-reference (Riks 4, 6), and the Nirukta glosses on *upara* and *vṛndin*.
 
@@ -6770,11 +6841,11 @@ Translator & Editor
 
 ---
 
-## SŪKTA 55 (printed p. 341 –, PDF 357 –)
+## Sūkta 55 (Maṇḍala 1)
 
 **ಐವತ್ತೈದನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the fifty-fifth sūkta")*
 
-### Sāyaṇa's introduction *(p. 341)*
+### Printed p. 341
 
 > **दिवश्चिदस्येत्यष्टर्चं पञ्चमं सूक्तं सव्यस्यार्षमैन्द्रं जागतम् । तथा चानुक्रान्तं । दिवश्चिदष्टौ जागतं हीत्यभिधानात्तत्र ह्यादिपरिभाषयोत्तरे द्वे च सूक्ते जागते । अतिरात्रे प्रथमे पर्याये मैत्रावरुणशस्त्र इदं सूक्तम् । सूत्रितं च । दिवश्चिदस्येति पर्यासः स नो नव्येभिरिति च । आ. सू. ६-४ इति । विषुवति निष्केवल्येऽप्येतत्सूक्तम् । सूत्रितं च । शंसेदेवोत्तराणि षट् दिवश्चिदस्य । आ. सू. ८-६ इति । समूळ्हस्य दशरात्रस्य द्वितीये छन्दोमेऽपि निष्केवल्य एतत्सूक्तम् । त्वं महाँ इन्द्र यो ह दिवश्चिदस्य त्वं महाँ इन्द्र तुभ्यमिति निष्केवल्यम् । आ. सू. ८-७ इति ॥**
 
@@ -6790,7 +6861,7 @@ Translator & Editor
 
 ---
 
-### Rik 55.1 (pp. 341–344, PDF 357–360)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 341; accents as printed; [accent ?]: the svarita strokes of* tuvíṣmāñ *and* váṃsagaḥ *stand over the preceding syllable; set by the reading)*
 
@@ -6856,7 +6927,8 @@ Translator & Editor
 
 ---
 
-### Rik 55.2 (pp. 345–, PDF 361–)
+### Printed p. 345
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 345; accents as printed; the svarita stroke of* ójasā *stands over ಓ, as also in the Pada: set on* ja*)*
 
@@ -6920,7 +6992,8 @@ Translator & Editor
 
 ---
 
-### Rik 55.3 (pp. 349–353, PDF 365–369)
+### Printed p. 349
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 349; accents as printed; [accent ?]: no anudātta is visible under* nṛ *and no svarita over* śva *of* viśvasmā*; the svarita of* vīryeṇa *stands over* ṇa*)*
 
@@ -6977,7 +7050,8 @@ Translator & Editor
 
 ---
 
-### Rik 55.4 (pp. 353–356, PDF 369–372)
+### Printed p. 353
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 353; accents as printed; [accent ?]: the anudātta in* namasyubhiḥ *is under* ma*, none visible under* na*; the svarita of* chandur *is set where printed, over* du*)*
 
@@ -7028,7 +7102,8 @@ Translator & Editor
 
 ---
 
-### Rik 55.5 (pp. 357–360, PDF 373–376)
+### Printed p. 357
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 357; accents as printed)*
 
@@ -7086,7 +7161,8 @@ Translator & Editor
 
 ---
 
-### Rik 55.6 (pp. 360–363, PDF 376–379)
+### Printed p. 360
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 360; accents as printed; [accent ?]: a svarita stroke stands over* śa *of* vināśayan *after the anudātta under* nā*; the anudātta lines under* ṇi *(avṛkāṇi),* jya *(yajyave),* tu *(sukratuḥ) and* ta *(sartavā) fall between letters and are set where they seem to stand; IAST acutes left off the words in doubt)*
 
@@ -7142,7 +7218,8 @@ Translator & Editor
 
 ---
 
-### Rik 55.7 (pp. 364–367, PDF 380–383)
+### Printed p. 364
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 364; accents as printed; [accent ?]: the svarita of* harī *stands between* ha *and* rī*, set on* rī*)*
 
@@ -7200,7 +7277,8 @@ Translator & Editor
 
 ---
 
-### Rik 55.8 (pp. 368–371, PDF 384–387)
+### Printed p. 368
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 368; accents as printed; the svarita over* nvi *of* tanvi *follows an anudātta: an independent svarita, grave in the IAST)*
 
@@ -7252,7 +7330,6 @@ Translator & Editor
 
 ---
 
-### Close of Sūkta 55
 
 **Closing note** *(p. 371, printed large)* — "**ಐವತ್ತ ಐದನೆಯ ಸೂಕ್ತವು ಸಮಾಪ್ತವು**" — "The fifty-fifth sūkta is ended."
 
@@ -7260,11 +7337,11 @@ Translator & Editor
 
 ---
 
-## SŪKTA 56 (printed p. 371 –, PDF 387 –)
+## Sūkta 56 (Maṇḍala 1)
 
 **ಐವತ್ತಾರನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the fifty-sixth sūkta")*
 
-### Sāyaṇa's introduction *(p. 371)*
+### Printed p. 371
 
 > **एष प्र पूर्वीरिति षडृचं षष्ठं सूक्तं सव्यस्यार्षमैन्द्रं जागतमित्युक्तं । अनुक्रान्तं च । एष प्र षडिति ॥ विषुवति निष्केवल्य एतत्सूक्तं शंसनीयं । विषुवान्दिवाकीर्त्य इति खण्डे सूत्रितं । एष प्र पूर्वीर्वृषामदः प्र मंहिष्ठाय । आ. ८-६ इति ॥**
 
@@ -7280,13 +7357,13 @@ Translator & Editor
 
 ---
 
-### Heading block of Sūkta 56 *(p. 372, PDF 388)*
+### Printed p. 372
 
 Maṇḍala 1 · Anuvāka 10 · Sūkta 56 · Aṣṭaka 1 · Adhyāya 4 · Varga 21 · Riks: 6 · Ṛṣi: Savya Āṅgirasa · Deity: Indra · Metre: Jagatī.
 
 ---
 
-### Rik 56.1 (pp. 372–375, PDF 388–391)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 372; accents as printed; no svarita mark is printed on* tha *of* ratham *[accent ?])*
 
@@ -7340,7 +7417,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 56 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 56.2 (pp. 375–378, PDF 391–394)
+### Printed p. 375
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 375; accents as printed)*
 
@@ -7399,7 +7477,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 56 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 56.3 (pp. 379–383, PDF 395–399)
+### Printed p. 379
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 379; accents as printed; no svarita mark is printed on* ṣu *of* ābhūṣu *[accent ?])*
 
@@ -7454,7 +7533,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 56 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 56.4 (pp. 382–385, PDF 398–401)
+### Printed p. 382
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 382; accents as printed)*
 
@@ -7510,7 +7590,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 56 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 56.5 (pp. 386–388, PDF 402–404)
+### Printed p. 386
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 386; accents as printed; the print writes the elided* a *of* 'rṇavam *as a separate letter and underlines it: the anudātta is set on* jo*)*
 
@@ -7555,7 +7636,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 56 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 56.6 (pp. 389–392, PDF 405–408)
+### Printed p. 389
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 389; accents as printed)*
 
@@ -7603,17 +7685,16 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 56 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Close of Sūkta 56
 
 **Sūkta 56 (Maṇḍala 1, Tenth Anuvāka, 6 Riks; ṛṣi Savya Āṅgirasa; deity Indra; Jagatī) — printed pp. 371–392, PDF 387–408.** Indra, like a stallion going to a mare, eagerly takes the soma of the sacrificer and mounts his golden chariot (1); the praisers throng to him as merchants to the ocean (2); his strength shines like a mountain peak; he bound Śuṣṇa in prison (3); the divine power attends him as the sun attends the dawn (4); he released and spread the hidden waters and slew Vṛtra, sending down an ocean of rain (5); and he sends rain from heaven to the earth and crushes Vṛtra with a rock (6).
 
 ---
 
-## SŪKTA 57 (printed p. 392 –, PDF 408 –)
+## Sūkta 57 (Maṇḍala 1)
 
 **ಐವತ್ತೇಳನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the fifty-seventh sūkta")*
 
-### Sāyaṇa's introduction *(p. 392)*
+### Printed p. 392
 
 > **प्र मंहिष्ठायेति षडृचं सप्तमं सूक्तं सव्यस्यार्षमैन्द्रं जागतं । तथा चानुक्रान्तं । प्र मंहिष्ठायेति । विषुवति निष्केवल्य इदं सूक्तं शंसनीयं । सूत्रितं च । प्र मंहिष्ठाय त्यमू षु इतीह तार्क्ष्यमन्ततः ॥ आ. ८-६ इति ॥ उक्थ्यसंस्थे क्रतौ तृतीयसवने ब्राह्मणाच्छंसिनः शस्त्रेऽप्येतत्सूक्तं । सूत्रितं च । सर्वाः ककुभः प्र मंहिष्ठायोदप्रुतः । आ. ६-१ । इति ॥**
 
@@ -7631,13 +7712,13 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 56 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Heading block of Sūkta 57 *(p. 393, PDF 409)*
+### Printed p. 393
 
 Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga 22 · Riks: 6 · Ṛṣi: Savya Āṅgirasa · Deity: Indra · Metre: Jagatī.
 
 ---
 
-### Rik 57.1 (pp. 393–396, PDF 409–412)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(accents as printed)*
 
@@ -7691,7 +7772,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 57.2 (pp. 396–398, PDF 412–414)
+### Printed p. 396
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 396; accents as printed)*
 
@@ -7750,7 +7832,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 57.3 (pp. 399–402, PDF 415–418)
+### Printed p. 399
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 399; accents as printed)*
 
@@ -7809,7 +7892,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 57.4 (pp. 402–405, PDF 418–421)
+### Printed p. 402
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 402; accents as printed)*
 
@@ -7866,7 +7950,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 57.5 (pp. 405–408, PDF 421–424)
+### Printed p. 405
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 405; accents as printed)*
 
@@ -7917,7 +8002,8 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 57.6 (pp. 408–411, PDF 424–427)
+### Printed p. 408
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 408; accents as printed)*
 
@@ -7971,7 +8057,6 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Close of Sūkta 57
 
 **Sūkta 57 (Maṇḍala 1, Tenth Anuvāka, 6 Riks; ṛṣi Savya Āṅgirasa; deity Indra; Jagatī) — printed pp. 392–411, PDF 408–427.** The Riks offer a hymn to the most generous Indra whose strength no one can withstand, as no one can hold back water rushing to a hollow (1); the whole world became ready for his sacrifice when his golden bolt killed Vṛtra (2); Uṣas is bidden to bring the oblation to the terrible and praiseworthy Indra, whose radiance goes out like a charioteer driving horses (3); the praisers who are Indra's own pray that he accept their praise as the earth cherishes her creatures (4); his prowess is great and heaven and earth bow before it (5); and he cut the vast cloud joint by joint and loosed the waters, so that he alone possesses all power (6). There are no long narratives in the Special Topics.
 
@@ -7987,11 +8072,11 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-## SŪKTA 58 (printed p. 411 –, PDF 427 –) — first sūkta of the Eleventh Anuvāka
+## Sūkta 58 (Maṇḍala 1)
 
 **ಐವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the fifty-eighth sūkta")*
 
-### Sāyaṇa's introduction *(p. 411)*
+### Printed p. 411
 
 > **एकादशानुवाके सप्त सूक्तानि । तत्र नू चिदिति नवर्चं प्रथमं सूक्तं गौतमस्य नोधस आर्षमाग्नेयम् । आद्याः पञ्च जगत्यः । शिष्टाश्चतस्रस्त्रिष्टुभः । तथा चानुक्रान्तम् । नू चिन्नव नोधा गौतम आग्नेयं हि चतुस्त्रिष्टुबन्तमिति । हीति वचनादुत्तरे च द्वे सूक्ते अग्निदेवताके ॥ अभिप्लवषडहस्य पञ्चमेऽहन्यग्निमारुते इदं जातवेदस्यं निविद्धानं । तृतीयस्येति खण्डे सूत्रितं । पृक्षस्य वृष्णो वृष्णे शर्धाय नू चित्सहोजा इत्यग्निमारुतं । आ. ७-७ । इति ॥ प्रातरनुवाकस्याग्नेये क्रतावाश्विनशस्त्रे च जागते छन्दस्यादितः पञ्चर्चः । सूत्रितं च । त्वमग्ने प्रथमो अङ्गिरा नू चित्सहोजा अमृतो नि तुन्दत इति पञ्च । आ. ४-१३ । इति ॥**
 
@@ -8003,13 +8088,13 @@ Maṇḍala 1 · Anuvāka 10 · Sūkta 57 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 **Anuvāda (Kannada, p. 411)** — "From this sūkta the eleventh anuvāka of the first maṇḍala begins. This anuvāka has seven sūktas. Of them, '*nū cit*' is the first. It has nine Riks. The seer is Nodhas, son of Gotama; the deity is Agni. The first five Riks are Jagatī, the remaining four Triṣṭubh. In the Anukramaṇikā: '*nū cinnava nodhā gautama āgneyaṃ hi catustriṣṭubantam*'; by the word *hi*, the next two sūktas also have Agni as deity. On the fifth day of the sacrifice called *Abhiplavaṣaḍaha*, in the Agni–Māruta mantras this sūkta serves the *jātavedasya nivid*-mantras, in Āśvalāyana Śrauta Sūtra's section '*tṛtīyasya*' (Ā. Sū. 7-7); and, at the time of reciting the Prātaranuvāka mantras, in the Āgneya-kratu and the Aśvin-śastra, the first five Jagatī Riks are used (Ā. Sū. 4-13)."
 
-### Heading block of Sūkta 58 *(p. 412, PDF 428)*
+### Printed p. 412
 
 Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga 23, 24 · Riks: 9 · Ṛṣi: Nodhas Gautama · Deity: Agni · Metre: Riks 1–5 Jagatī, Riks 6–9 Triṣṭubh.
 
 ---
 
-### Rik 58.1 (pp. 412–414, PDF 428–430)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(accents as printed)*
 
@@ -8063,7 +8148,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 58.2 (pp. 415–417, PDF 431–433)
+### Printed p. 415
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 415; accents as printed)*
 
@@ -8115,7 +8201,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 58.3 (pp. 418–421, PDF 434–437)
+### Printed p. 418
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 418; accents as printed)*
 
@@ -8178,7 +8265,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 58.4 (pp. 421–424, PDF 437–440)
+### Printed p. 421
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 421; accents as printed)*
 
@@ -8233,7 +8321,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 58.5 (pp. 424–427, PDF 440–443)
+### Printed p. 424
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 424; accents as printed)*
 
@@ -8292,7 +8381,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 58.6 (pp. 427–430, PDF 443–446; metre Triṣṭubh)
+### Printed p. 427
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 427; accents as printed)*
 
@@ -8341,7 +8431,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 58.7 (pp. 430–433, PDF 446–449; metre Triṣṭubh)
+### Printed p. 430
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 430; accents as printed)*
 
@@ -8402,7 +8493,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 58.8 (pp. 433–435, PDF 449–451; metre Triṣṭubh)
+### Printed p. 433
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 433; accents as printed)*
 
@@ -8455,7 +8547,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 58.9 (pp. 435–439, PDF 451–455; metre Triṣṭubh — the last Rik)
+### Printed p. 435
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 435; accents as printed)*
 
@@ -8512,17 +8605,16 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Close of Sūkta 58
 
 **Sūkta 58 (Maṇḍala 1, Eleventh Anuvāka, 9 Riks; ṛṣi Nodhas Gautama; deity Agni; Jagatī in Riks 1–5, Triṣṭubh in Riks 6–9) — printed pp. 411–439, PDF 427–455.** The Riks celebrate Agni: born of force, deathless, he becomes the messenger of the sacrificer and creates the atmosphere (1); undecaying, he mounts the dry wood and roars like a cloud (2); honoured by Rudras and Vasus, he takes the first seat and receives the oblations (3); urged on by the wind he burns the forest, blackening his path (4); flame-weaponed, like a bull he rushes through the forest, and all that stands and moves is afraid (5); the Bhṛgus placed him among men to gain divine birth (6); the seven priests choose him as most worshipful, and the poet asks him for wealth (7); a prayer to the son of strength and of food for uninterrupted happiness and protection from sin (8); and a final prayer that he be a house for the praiser and come quickly in the morning (9). No long narratives; the Special Topics are word-studies.
 
 ---
 
-## SŪKTA 59 (printed p. 439 –, PDF 455 –)
+## Sūkta 59 (Maṇḍala 1)
 
 **ಐವತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the fifty-ninth sūkta")*
 
-### Sāyaṇa's introduction *(p. 439)*
+### Printed p. 439
 
 > **वया इदिति सप्तर्चं द्वितीयं सूक्तं नोधस आर्षं त्रैष्टुभं । वैश्वानरगुणकोऽग्निर्देवता । तथा चानुक्रान्तं । वया इत्सप्त वैश्वानरीयमिति ॥ सूक्तविनियोगो लिङ्गादवगन्तव्यः ॥**
 
@@ -8536,7 +8628,7 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 59.1 (p. 439 –, PDF 455 –)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 439; accents as printed)*
 
@@ -8598,7 +8690,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 59.2 (pp. 443–445, PDF 459–461)
+### Printed p. 443
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 443; accents as printed)*
 
@@ -8649,7 +8742,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 59.3 (pp. 445–, PDF 461–)
+### Printed p. 445
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 445; accents as printed)*
 
@@ -8697,7 +8791,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 59.4 (pp. 448–450, PDF 464–466)
+### Printed p. 448
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 448; accents as printed)*
 
@@ -8750,7 +8845,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 59.5 (pp. 450–453, PDF 466–469)
+### Printed p. 450
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 450; accents as printed)*
 
@@ -8792,7 +8888,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 59.6 (pp. 453–, PDF 469–)
+### Printed p. 453
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 453; accents as printed)*
 
@@ -8848,7 +8945,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 59.7 (pp. 458–461, PDF 474–477; the last Rik)
+### Printed p. 458
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 458; accents as printed)*
 
@@ -8890,7 +8988,6 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Close of Sūkta 59
 
 *(The print gives no closing sentence for Sūkta 59: the last grammar paragraph ends on p. 461 and a small ornament separates it from the next title. My own summary, not the source's:)*
 
@@ -8898,11 +8995,11 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-## SŪKTA 60 (printed p. 461 –, PDF 477 –)
+## Sūkta 60 (Maṇḍala 1)
 
 **ಅರವತ್ತನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the sixtieth sūkta")*
 
-### Sāyaṇa's introduction *(p. 461)*
+### Printed p. 461
 
 > **वह्निमिति पञ्चर्चं तृतीयं सूक्तं नोधस आर्षं त्रैष्टुभमाग्नेयं । अनुक्रान्तं च । वह्निं पञ्चेति ॥ प्रातरनुवाकस्याग्नेये क्रतौ त्रैष्टुभे छन्दसीदं सूक्तमाश्विने शस्त्रे च । तथा च सूत्रितं । वह्निं यशसमुप प्र जिन्वन्निति त्रीणि । आ. ४-१३ । इति ॥**
 
@@ -8918,13 +9015,13 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 58 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Heading block of Sūkta 60 *(p. 462, PDF 478)*
+### Printed p. 462
 
 Maṇḍala 1 · Anuvāka 11 · Sūkta 60 · Aṣṭaka 1 · Adhyāya 4 · Varga 26 · Riks: 5 · Ṛṣi: Nodhas Gautama · Deity: Agni · Metre: Triṣṭubh.
 
 ---
 
-### Rik 60.1 (pp. 462–465, PDF 478–481)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 462; accents as printed. The svarita of सद्योअर्थम् stands over the subscript र of र्थ; placed on अ [accent ?])*
 
@@ -8968,7 +9065,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 60 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 60.2 (pp. 466–468, PDF 482–484)
+### Printed p. 466
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 466; accents as printed. In सचन्ते the anudātta stroke stands under च [accent ?])*
 
@@ -9008,7 +9106,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 60 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 60.3 (pp. 469–472, PDF 485–488)
+### Printed p. 469
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 469; accents as printed. An anudātta stroke stands between* da *and* ā *(set on* ā *[accent ?]); a second short stroke printed lower, between the lines above* śyā *of* aśyāḥ*, is not reproduced [accent ?])*
 
@@ -9046,7 +9145,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 60 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 60.4 (pp. 472–475, PDF 488–491)
+### Printed p. 472
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 472; accents as printed. No anudātta is printed under* va *of* vareṇyo *nor any mark over* pa *of* rayipatī*; the svarita over* re *is printed [accent ?]. The print has no avagraha in* pāvako vasur*: earlier "पावकोऽवसुर्" corrected)*
 
@@ -9088,11 +9188,11 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 60 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 60.4, grammar (end) *(p. 474, PDF 490 — Vyākaraṇa-prakriyā, noted briefly)*
+### Printed p. 474
 
 *Grammar page, noted briefly.* **adhāyi**: root *ḍudhāñ dhāraṇapoṣaṇayoḥ* (*dhā*); Vedic *luṅ* in the passive sense, *ta*; *ciṇ bhāvakarmaṇoḥ*: *ciṇ* replaces *ta*; *āto yuk ciṇkṛtoḥ* (Pā. Sū. 7-3-33): augment *yuk*; *ciṇo luk*: loss of what follows *ciṇ*; the augment *aṭ* on the base; the accent is *nighāta* because the word follows a non-verb (*atiṅanta*). **vikṣu**: *viś*, locative plural; *sāvekācas tṛtīyādiḥ*: acute on the ending. **damūnāḥ**: *dama upaśame*; *dameḥ ūnasiḥ* (U. Sū. 4-674; the tail on p. 472 prints 4-234): suffix *ūnasi*, giving *damūnas*. The print cites Yāska (Ni. 4-4) as in the Special Topics: "*damūnā damanā vā dānamanā vā dāntamanā vāpi vā dama iti gṛhanāma tanmanāḥ syāt*" — "one who becomes calm, whose mind is on giving, or whose mind is restrained; or *dama* is a name for 'house', so 'whose mind is on it'." **dama ā agniḥ**: *ā ṅo 'nunāsikaś chandasi* (Pā. Sū. 6-1-126): the *ā* is nasalized and keeps its own form (*prakṛtibhāva*). **bhuvat**: *bhū sattāyām*; *leṭ*, *tip*; *itaś ca lopaḥ parasmaipadeṣu*: loss of *i*; *leṭo 'ṭāṭau*: *aṭ*; *bahulaṃ chandasi*: loss of *śap*; *tiṅanta nighāta*. **rayipatiḥ**: genitive *tatpuruṣa*; *parādiś chandasi bahulam* (Pā. Sū. 6-2-199): initial-acute on the last member. **rayīṇām**: genitive plural; *hrasvanadyāpo nuṭ*: *nuṭ*; *nāmi*: lengthening; *nāmanyatarasyām* (Pā. Sū. 6-1-177): acute on *nām*.
 
-### Rik 60.5 (pp. 474–478, PDF 490–494; the last Rik)
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 474, foot; accents as printed. The svarita stroke of* vā *stands at the join of* na *and* vā *[accent ?]; a short horizontal stroke printed between the lines above* myā *of* jagamyāt *is not reproduced [accent ?])*
 
@@ -9138,7 +9238,6 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 60 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 **Vyākaraṇa-prakriyā** *(p. 477, PDF 493, and the top of p. 478 — noted briefly)* — *Grammar page, noted briefly.* **śaṃsāmaḥ**: *śaṃsu stutau*; *laṭ*, first person plural; *nighāta* accent, since it follows a non-verb. **matibhiḥ**: *mana jñāne*; *ktin* in the passive; *anudāttopadeśa…*: loss of the nasal *n* of the root; as the base would take initial-acute, *mantre vṛṣeṣa…* (Pā. Sū. 3-3-96) puts the acute on the suffix. **gotamāsaḥ**: nominative plural: *ājjaser asuk*: augment *asuk*. **vājaṃbharam**: "a Vedic name of Agni"; *ḍubhṛñ bharaṇe*; with *vāja* as the object-word, *saṃjñāyāṃ bhṛtṛvṛji…* (Pā. Sū. 3-2-46): *khac*; *sārvadhātukārdhadhātukayoḥ*: *guṇa* of the root, its own letter being a mark; *ārurdviṣad ajantasya mum* (Pā. Sū. 6-3-67): *mum* after the *a*-ending *vāja*; *mid aco 'ntyāt paraḥ*: placed after the last vowel; *khac* has *c* as mark: *citaḥ*: end-acute. **marjayantaḥ**: *mṛjū śuddhau*; *hetumati ca*: *ṇic*; because the rule is "not constant where a technical name is part of the rule", *mṛjer vṛddhiḥ* (Pā. Sū. 7-2-114) does not apply here; then *śatṛ*, *śap*; *guṇa* of the *ṇic*, *ay*; as it is after an *a*-ending base, the *lasārvadhātuka* is made *anudātta*, the *ṇic* accent remains; nominative plural, *ugit*: *nuṃ* (the sūtra *ugidacām*), *n* → anusvāra by *parasavarṇa*; the *s* of *jas*: *ruttva* and *visarga*. **makṣū**: lengthening in the Saṃhitā by a rule beginning *ṛcitunugha…*. **jagamyāt**: *gamḷ gatau*; *liṅ*, third singular *tip*; *itaś ca lopaḥ*: loss of *i*; *bahulaṃ chandasi*: *śap* replaced by *śluḥ*; *ślau*: reduplication; for the reduplicative syllable *halādiśeṣa*; *kuhoś cuḥ*: *g* → *j*; *yāsuṭ parasmaipadeṣūdātto ṅic ca*: *yāsuṭ*; *suṭ tithoḥ*: *suṭ*; *liṅaḥ salopo 'nantyasya*: both *s* lost (the last piece, on p. 478, partly clipped at the top of the page); *tiṅ atiṅaḥ* (as read [?]): *nighāta*.
 
-### Close of Sūkta 60
 
 The print closes with a single line (p. 478): "ಅರವತ್ತನೆಯ ಸೂಕ್ತವು ಸಮಾಪ್ತವು" — *aravattaneya sūktavu samāptavu* — "The sixtieth sūkta is complete."
 
@@ -9148,11 +9247,11 @@ The print closes with a single line (p. 478): "ಅರವತ್ತನೆಯ ಸ�
 
 ---
 
-## SŪKTA 61 (printed p. 478 –, PDF 494 –) — fourth sūkta of the Eleventh Anuvāka
+## Sūkta 61 (Maṇḍala 1)
 
 **ಅರವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು** — *(Kannada heading: "the sixty-first sūkta")*
 
-### Sāyaṇa's introduction *(p. 478)*
+### Printed p. 478
 
 > **अस्मा इदु प्र तवस इति षोडशर्चं चतुर्थं सूक्तं । नोधस आर्षमैन्द्रं त्रैष्टुभं । अनुक्रान्तं च । अस्मा इदु षोळशेति । अस्य सूक्तस्य नोधा दृष्टेत्येतद्ब्राह्मणे समाम्नायते । अस्मा इदु प्र तवसे तुरायेति नोधास्त एते प्रातःसवने । ऐ. ब्रा. ६-१८ । इति ॥ षळहस्तोत्रियावापवत्सु चतुर्विंशमहाव्रतादिष्वहःसु माध्यंदिने सवने ब्राह्मणाच्छंसिनः शस्त्रे ब्रह्मा ते ब्रह्मयुजेत्यस्या आरम्भणीयाया ऊर्ध्वमहीनसूक्तसंज्ञमेतच्छंसनीयं । तथा च सूत्रितं । अस्मा इदु प्र तवसे शासद्वह्निरितीतरावहीनसूक्ते । आ. ७-४ । इति । ब्राह्मणं च भवति । त एते प्रातःसवने षळहस्तोत्रियीयाञ्छस्त्वा माध्यंदिनेऽहीनसूक्तानि शंसन्तीति ॥**
 
@@ -9162,13 +9261,13 @@ The print closes with a single line (p. 478): "ಅರವತ್ತನೆಯ ಸ�
 
 **Anuvāda (Kannada, p. 478)** — "This sūkta, *asmā id u pra tavase*, is the fourth in the eleventh anuvāka. It has sixteen Riks. The seer of the sūkta is Nodhas; the deity Indra; the metre Triṣṭubh. The Anukramaṇikā says: '*asmā id u ṣoḷaśa*'. That Nodhas saw this sūkta is stated in the Aitareya Brāhmaṇa: '*asmā id u pra tavase turāya … nodhās ta ete prātaḥsavane*' (Ai. Brā. 6-18). In sacrifices such as the Caturviṃśa and Mahāvrata (those having the *ṣaḷaha* hymns), the *brāhmaṇācchaṃsin* priest is to recite at the midday pressing, in the *śastra* mantras that he must recite, this sūkta, called the *ūrdhvam-ahīna-sūkta*, after beginning with the Rik '*brahmā te brahmayujā*'; this is explained by the Āśvalāyana Śrauta Sūtra in the sūtra '*asmā id u pra tavase śāsad vahnir itītarāv ahīnasūkte*' (Ā. Sū. 7-4). On this point there is a Brāhmaṇa sentence: '*ta ete prātaḥsavane ṣaḷahastotriyīyāñ chastvā mādhyaṃdine 'hīnasūktāni śaṃsanti*.'" *(The numerals of the Brāhmaṇa and sūtra references are small and unclear in the print: all marked [?].)*
 
-### Heading block of Sūkta 61 *(p. 479, PDF 495)*
+### Printed p. 479
 
 Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Vargas 27, 28, 29 · Riks in the sūkta: 16 · Ṛṣi: Nodhas Gautama · Deity: Indra · Metre: Triṣṭubh.
 
 ---
 
-### Rik 61.1 (pp. 479–482, PDF 495–498)
+#### Ṛk 1
 
 **Saṃhitā-pāṭha** *(p. 479; accents as printed)*
 
@@ -9212,7 +9311,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.2 (pp. 483–485, PDF 499–501)
+### Printed p. 483
+#### Ṛk 2
 
 **Saṃhitā-pāṭha** *(p. 483; accents as printed)*
 
@@ -9254,7 +9354,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.3 (pp. 486–488, PDF 502–504)
+### Printed p. 486
+#### Ṛk 3
 
 **Saṃhitā-pāṭha** *(p. 486; accents as printed)*
 
@@ -9298,7 +9399,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.4 (pp. 489–492, PDF 505–508)
+### Printed p. 489
+#### Ṛk 4
 
 **Saṃhitā-pāṭha** *(p. 489; accents as printed)*
 
@@ -9342,7 +9444,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.5 (pp. 492–495, PDF 508–511)
+### Printed p. 492
+#### Ṛk 5
 
 **Saṃhitā-pāṭha** *(p. 492; accents as printed. The print has a pluti numeral ೩ after* juhvā*, carrying a stroke above and one below; the stroke over* sa *and the anudātta under* dā *(before the svarita* nau*) are set as printed [accent ?])*
 
@@ -9386,7 +9489,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.6 (pp. 496–498, PDF 512–514)
+### Printed p. 496
+#### Ṛk 6
 
 **Saṃhitā-pāṭha** *(p. 496; accents as printed. The anudātta under* vi *of* vidad *may stand under* ci*, the one under* stu *of* tujatā *may stand under* ja*, and* ki *of* kiyedhāḥ *has a mark below and a stroke above its left edge [accent ?])*
 
@@ -9430,7 +9534,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.7 (pp. 499–503, PDF 515–519)
+### Printed p. 499
+#### Ṛk 7
 
 **Saṃhitā-pāṭha** *(p. 499; accents as printed. The print has a small curved mark above* ṣṇuḥ *of* viṣṇuḥ *besides the svarita, and a short dash above* ṣu *of* savaneṣu*, not reproduced [accent ?])*
 
@@ -9472,7 +9577,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.8 (pp. 503–506, PDF 519–522)
+### Printed p. 503
+#### Ṛk 8
 
 **Saṃhitā-pāṭha** *(p. 503; accents as printed)*
 
@@ -9512,7 +9618,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.9 (pp. 506–509, PDF 522–525)
+### Printed p. 506
+#### Ṛk 9
 
 **Saṃhitā-pāṭha** *(p. 506; accents as printed; the anudātta under* dro *of* indro *(before* da̱ma*) is as printed [accent ?])*
 
@@ -9554,7 +9661,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.10 (pp. 510–512, PDF 526–528)
+### Printed p. 510
+#### Ṛk 10
 
 **Saṃhitā-pāṭha** *(p. 510; accents as printed; the anudātta under* vṛ *of* vṛtram *stands between* vṛ *and* tra *[accent ?])*
 
@@ -9596,7 +9704,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.11 (pp. 512–514, PDF 528–530)
+### Printed p. 512
+#### Ṛk 11
 
 **Saṃhitā-pāṭha** *(p. 512; accents as printed; the svarita of* ayacchat *stands between* ya *and* ccha *[accent ?])*
 
@@ -9638,7 +9747,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.12 (pp. 515–518, PDF 531–534)
+### Printed p. 515
+#### Ṛk 12
 
 **Saṃhitā-pāṭha** *(p. 515; accents as printed;* kiyedhāḥ *stands on a line of its own, with an anudātta between* ki *and* ye *[accent ?])*
 
@@ -9682,7 +9792,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.13 (pp. 518–520, PDF 534–536)
+### Printed p. 518
+#### Ṛk 13
 
 **Saṃhitā-pāṭha** *(p. 518; accents as printed; no svarita is printed on* trūn *of* śatrūn *[accent ?])*
 
@@ -9724,7 +9835,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.14 (pp. 521–523, PDF 537–539)
+### Printed p. 521
+#### Ṛk 14
 
 **Saṃhitā-pāṭha** *(p. 521; accents as printed; the anudātta stroke under* sya *of* venasya *sits low, between* sya *and the* dhā *of* nodhāḥ *on the next line; taken as under* sya *[accent ?])*
 
@@ -9768,7 +9880,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.15 (pp. 523–526, PDF 539–542)
+### Printed p. 523
+#### Ṛk 15
 
 **Saṃhitā-pāṭha** *(p. 523; accents as printed; the print joins* दाय्येषामेको *(was given as* दायि एषामेको*); the anudātta under* śvye *of* sauvaśvye *sits under the* va *[accent ?])*
 
@@ -9814,7 +9927,8 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Rik 61.16 (pp. 526–529, PDF 542–545; the last Rik)
+### Printed p. 526
+#### Ṛk 16
 
 **Saṃhitā-pāṭha** *(p. 526; accents as printed)*
 
@@ -9854,7 +9968,7 @@ Maṇḍala 1 · Anuvāka 11 · Sūkta 61 · Aṣṭaka 1 · Adhyāya 4 · Varga
 
 ---
 
-### Close of Sūkta 61 and of the Fourth Adhyāya *(p. 529, PDF 545)*
+### Printed p. 529
 
 The print closes the sūkta with the line "ಅರವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು ಸಮಾಪ್ತವು" — *aravattondaneya sūktavu samāptavu* — "The sixty-first sūkta is complete."
 

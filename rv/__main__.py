@@ -4,6 +4,7 @@
   import VOL                      lay the volume's existing English into the units; alignment report
   refs VOL                        abbreviations of the volume against the one list (rv/references.tsv); prints docs/REFERENCES.md
   print VOL [--pdf] [--kannada]   working copy (.md) and review copy printed from the units, in the final format; --kannada: the Kannada book
+  renumber VOL [--write]          carry the editor's decisions over after the NOTE marks were renumbered (decisions.tsv, import_fixes.json)
   dataset VOL [VOL …]             the searchable dataset of these volumes (SQLite + one HTML page per volume) in dataset/out/; docs/DATASET.md
   dataset-check VOL [VOL …]       each volume in the database against the reference text: Ṛks, parts, English, words, contents, search
 Built so far: Phase A of DESIGN §12 (these three verbs).  Nothing here changes a volume's existing files."""
@@ -12,6 +13,8 @@ def main():
     a = sys.argv[1:]
     if len(a) < 2: sys.exit(__doc__)
     verb, vol = a[0], int(a[1]); opt = lambda k, d=None: a[a.index(k) + 1] if k in a else d
+    if verb == 'renumber':
+        from . import renumber; renumber.run(vol, '--write' in a); return
     if verb == 'dataset':
         from . import dataset; dataset.build([int(x) for x in a[1:] if x.isdigit()]); return
     if verb == 'dataset-check':

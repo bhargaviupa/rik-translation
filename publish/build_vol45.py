@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Volume 4 / 5 print build.  python3 build_vol45.py 4|5 [pilot|full]"""
-import re, sys, html, pathlib
+import json, re, sys, html, pathlib
 from weasyprint import HTML
 import build as B
 import vol45_clean, vol67_clean, voice, contents_md
@@ -75,6 +75,7 @@ def build(vol, mode='full'):
     (vol67_clean if vol >= 6 else vol45_clean).clean(vol)
     md = (PUB / 'work' / f'vol{vol}_clean.md').read_text(encoding='utf-8')
     csec = contents_md.section(vol)          # the English contents written into the md (docs/prompts/CONTENTS_EN_TO_MD_PROMPT.md); set aside here, its headings are not chapters
+    if csec: md = contents_md.strip(md)          # the contents are printed once (front pages), not again as a chapter of the text
     if mode == 'pilot': md = md[:50000]
     B.FN_STORE.clear()
     body_md, notes = transform(md)
@@ -107,7 +108,10 @@ def build(vol, mode='full'):
             got.add(r); items[-1][4].append((hid, f'Rik {r[1]}'))
         return f'<h3 id="{hid}">{inner}</h3>'
     body_html = re.sub(r'<(h1|h2|h3)[^>]*>(.*?)</\1>', tag, body_html, flags=re.S)
-    if csec: body_html = B.resolve_refs(B.pandoc_html(transform(csec)[0])) + '\n' + body_html
+    if csec:          # the contents stands after the preface of the original (if the text has one) and before the first part of the volume; section.econtents is what printfix.mark_slots takes for the front pages
+        ch = '<section class="econtents">' + B.resolve_refs(B.pandoc_html(transform(csec)[0])) + '</section>\n'
+        h1s = [m.start() for m in re.finditer(r'<h1\b', body_html)]
+        body_html = (body_html[:h1s[1]] + ch + body_html[h1s[1]:]) if len(h1s) > 1 and re.match(r'\s*<h1[^>]*>[^<]*P[īi][ṭt]hike', body_html) else ch + body_html
 
     suk = [it for p in parts for it in p[2] if it[0] == 's']
     bad = [(s[3], len(s[4]), cfg['expected'].get(s[3])) for s in suk if len(s[4]) != cfg['expected'].get(s[3])]
@@ -125,6 +129,13 @@ def build(vol, mode='full'):
                     toc.append('<li class="rl"><ul class="riks">' + ''.join(f'<li><a href="#{r}">{html.escape(l)}</a></li>' for r, l in it[4]) + '</ul></li>')
     toc.append('<li class="su"><a href="#notes">Collected Notes</a></li></ul></section>')
 
+    cen = PUB.parent / f'vol{vol}' / 'contents_en.json'                       # the printed contents translated from the user's scan (volN/contents_src): it replaces the generated list
+    if cen.exists() and (PUB.parent / f'vol{vol}' / 'pubcfg.json').exists():
+        import volbook as VB
+        vcfg = json.loads((PUB.parent / f'vol{vol}' / 'pubcfg.json').read_text(encoding='utf8'))
+        fe = {'contents': {'heading': ['॥ Śrīḥ ॥', 'Contents of the Volume of the Ṛgveda-saṃhitā']}}
+        toc = [VB.contents_en_html(vcfg, fe, [it[1] for it in suk], anchors=set())]
+        print(f'contents: the translated printed contents of the edition ({len(toc[0])} chars) replaces the generated list')
     res = [x for _, b in notes for x in voice.residual(b)]
     if res: print('FIRST-PERSON RESIDUAL:', len(res), res[:5])
     doc = f'''<!doctype html><html lang="en"><head><meta charset="utf-8">

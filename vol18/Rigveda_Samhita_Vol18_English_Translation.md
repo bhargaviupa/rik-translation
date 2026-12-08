@@ -746,17 +746,7 @@ The matter that the gods made Agni their messenger: in this connection, the thre
 
 ### Printed p. 1
 
-Śrī. Salutation to Gaṇādhipati.
-
-Invocation verses:
-
-वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*)
-
-यस्य निश्वसितं वेदा यो वेदेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśvasitaṃ vedā yo vedebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*)
-
-वेदः शिवः शिवो वेदो वेदाध्यायी सदाशिवः । तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyī sadāśivaḥ | tasmātsarvaprayatnena vedameva sadā japet ‖*)
-
-Ṛgveda Saṃhitā with Sāyaṇa's commentary (with the Kannada translation of the meaning and explanation). Part 18.
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 18.
 
 Third Aṣṭaka, sixth Adhyāya.
 

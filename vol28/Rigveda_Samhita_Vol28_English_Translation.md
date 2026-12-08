@@ -288,23 +288,7 @@ The Nirukta of the Ṛk ⟦ಋಚಾಂ ತ್ವಃ ಪೋಷಮಾಸ್ತೇ
 
 ### Printed p. 1
 
-Om.
-
-Śrī Gaṇādhipataye namaḥ.
-
-वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । यं नत्वा कृतकृत्याः सुस्तं नमामि गजाननं ॥ (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame | yaṃ natvā kṛtakṛtyāḥ sustaṃ namāmi gajānanaṃ ‖*)
-
-यस्य निश्यसितं वेदा यो वेवेभ्योऽखिलं जगत् । निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*yasya niśyasitaṃ vedā yo vevebhyo 'khilaṃ jagat | nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*)
-
-वेदः शिवः शिवो वेदो वेदाध्याया सदाशिवः । तस्मात्पर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*vedaḥ śivaḥ śivo vedo vedādhyāyā sadāśivaḥ | tasmātparvaprayatnena vedameva sadā japet ‖*)
-
-व्याख्याय निगमाभिज्ञः सप्तमं सप्तमाष्टके । अध्यायं सायणाचार्यः अष्टमं व्याकरोत्यथ ॥ (*vyākhyāya nigamābhijñaḥ saptamaṃ saptamāṣṭake | adhyāyaṃ sāyaṇācāryaḥ aṣṭamaṃ vyākarotyatha ‖*)
-
-With Sāyaṇa's Bhāṣya
-
-Ṛgveda Saṃhitā (with explanation in Kannada translation)
-
-Part 28
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 28.
 
 The eighth adhyāya in the seventh aṣṭaka
 

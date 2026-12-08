@@ -232,9 +232,9 @@ def quoted_iast_to_segments(en, kn):
     import unicodedata, collections
     sys.path.insert(0, os.path.join(ROOT, 'publish', 'tools', 'translit'))
     from kannada_to_deva import kn2deva
-    from add_iast import deva_to_iast
+    from add_iast import deva_to_iast, nasal_class
     def key(s):
-        s = unicodedata.normalize('NFC', s.lower()).replace('ḥ', '').replace('ṃ', 'm').replace('ṁ', 'm')      # before the accents are taken off
+        s = nasal_class(unicodedata.normalize('NFC', s.lower())).replace('ḥ', '').replace('ṃ', 'm').replace('ṁ', 'm')      # before the accents are taken off
         s = unicodedata.normalize('NFD', s); s = ''.join(c for c in s if not unicodedata.combining(c))
         return re.sub(r'[^a-z]', '', s)
     toks = [x for x in re.findall(r'[\u0C80-\u0CFF\u200c\u200d]+', kn)]

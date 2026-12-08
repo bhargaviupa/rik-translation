@@ -1,0 +1,59 @@
+page	target	old	new	kind	basis
+114	en	Phiṭ-sūtra [number as printed "4-1[?]"])	Phiṭ-sūtra 82)	Q1	Kannada p. 114 reads ēvādīnām antaḥ (phi. sū. 82)
+133	en	(उ. सू. २-२२५ [?])	(उ. सू. २-२२५)	Q2	Kannada p. 133 reads rāteḍaiḥ (u. sū. 2-225)
+139	en	(*pratiṣṭutiḥ* [?]), (4)	(*pratiṣṭutiḥ*), (4)	Q2	Kannada p. 139 reads (3) pratiṣṭutiḥ
+155	en	प्रणेतन [?] गच्छेतां	प्रणेतन गच्छतां	Q1	Kannada p. 155 reads saṃtevātaḥ praṇetana gacchatāṃ-samaṅgāniyajatraiḥ (word divided at a line end); Devanagari made with sp_sanskrit.py
+155	en	praṇetana [?] gacchetāṃ	praṇetana gacchatāṃ	Q1	IAST twin of q67; made with sp_sanskrit.py from Kannada gacchatāṃ
+164	en	३-१-३-७ [?];	३-१-३-७;	Q2	Kannada p. 164 reads āgamā anudāttāḥ (pā. sū. 3-1-3-7)
+166	en	[?]-12-3;	2-12-3;	Q1	Kannada p. 166 reads 2-12-3 ; 3-30-22 ; …
+168	en	(पा. सू. ६-१-९७; printed "6-1-62" [?])	(पा. सू. ६-१-६७)	Q1	Kannada p. 169 (the same quotation) reads atoguṇe (pā. sū. 6-1-67); 6-1-97 and 6-1-62 are not in the Kannada
+184	en	(उ. सू. ४-१८८; printed here "14-628" [?])	(उ. सू. १४-६२८)	Q1	Kannada p. 185 reads sarvadhātubhyo'sun (u. sū. 14-628); applied as printed, listed in open.tsv
+200	en	(फि. सू. ८२ [?];	(फि. सू. ८२;	Q2	Kannada p. 200 reads ēvādīnām antaḥ (phi. sū. 82)
+202	en	"ata parī[?] gahi"-ending	"ataḥ pari jmannā gahi"-ending	Q1	Kannada p. 202 reads atahparijmannāgahi ṛkkinavaregū; made with sp_sanskrit.py
+202	en	(Ā. Sū. 6-4 [?]).	(Ā. Sū. 6-4).	Q2	Kannada p. 202 reads ā. 6-4
+209	en	(Ni. 2-27 [?])	(Ni. 2-27)	Q2	Kannada p. 209 reads (ni. 2-27)
+218	en	पा. सू. ८-१-१९; printed "8-1-18" [?])	पा. सू. ८-१-१९)	Q1	Kannada p. 218 prints pā. sū. 8-1-19 (āmantritasya); no 8-1-18 in the Kannada
+233	en	परि. २३ [?], the first digit unclear)	परि. २३)	Q2	Kannada p. 233 reads (pari. 23)
+237	en	उ. सू. १-३७** [?] (the last digit unclear)	उ. सू. १-३७**	Q2	Kannada p. 237 reads u. sū. 1-37
+240	en	पा. सू. १-१-५२ [?], the last digits unclear)	पा. सू. १-१-५३)	Q1	Kannada p. 241 reads alontyasya (pā. sū. 1-1-53)
+240	en	पा. सू. ८-३-५९ [?], the print is blurred)	पा. सू. ८-५-५१)	Q1	Kannada p. 241 reads ādeśapratyayayoḥ (pā. sū. 8-5-51) at abibhyuṣā; applied as printed, listed in open.tsv
+240	en	उ. सू. १-३७ [?], the last digit unclear)	उ. सू. १-३७)	Q2	Kannada p. 242 reads mṛgayyādayaś ca (u. sū. 1-37)
+243	en	धा. १९, … [?], the numbers unclear)	धा. १९, ६३-६७)	Q1	Kannada p. 243 reads janī jṛṣ … (dhā 19, 63-67)
+243	en	(धा. १९-६९ [?])	(धा. १९-६९)	Q2	Kannada p. 243 reads dhā. 19-69
+243	en	पा. सू. ३-१-९७ [?], the last digit unclear)	पा. सू. ३-१-९७)	Q2	Kannada p. 243 reads ṇyantādaco yat (pā. sū. 3-1-97)
+246	en	नि. ७-१ [?] ।	नि. ७-१ ।	Q2	Kannada p. 246 reads ni. 7-1
+246	en	ni. 7-1 [?] |	ni. 7-1 |	Q2	Kannada p. 246 reads ni. 7-1
+246	en	(Nirukta 7-1 [?])	(Nirukta 7-1)	Q2	Kannada p. 246 reads ni. 7-1
+248	en	(printed "५-७-३" [?], the	(printed "५-७-३", the	Q2	Kannada p. 248 prose reads (5-7-3); p. 246 block reads 5-3-7
+252	en	पा. सू. ६-१-१८२ [?] ।	पा. सू. ६-१-१२२ ।	Q1	Kannada p. 252 reads pā. sū. 6-1-122
+252	en	pā. sū. 6-1-182 [?] |	pā. sū. 6-1-122 |	Q1	IAST twin of q96; Kannada p. 252 reads 6-1-122
+257	en	आ. ७-२ [?] ।	आ. ७-२ ।	Q2	Kannada p. 257 reads ā. 7-2
+257	en	ā. 7-2 [?] |	ā. 7-2 |	Q2	Kannada p. 257 reads ā. 7-2
+257	en	ref. "7-2" [?], the first digit unclear)	ref. "7-2")	Q2	Kannada p. 258 reads (ā. sū. 7-2)
+257	en	(Ā. Sū. 7-2 [?])	(Ā. Sū. 7-2)	Q2	Kannada p. 258 reads (ā. sū. 7-2)
+261	en	**7-2-6 [?]** (the first digit unclear)	**7-2-6**	Q2	Kannada p. 261 reads maitrāyaṇīya saṃhitā 7-2-6
+261	en	(Ni. 2-23 [?], the numerals unclear)	(Ni. 2-23)	Q2	Kannada p. 261 reads (ni. 2-23)
+261	en	(उ. सू. २-२४१ [?], the bhāṣya	(उ. सू. २-२४१, the bhāṣya	Q2	Kannada p. 262 reads (u. sū. 2-241)
+266	en	उ. सू. ४-[?], the printed figures look like "५५८")	उ. सू. ४-५५८)	Q1	Kannada p. 266 reads (u. sū. 4-558)
+266	en	उ. सू. ५-[?], the figures unclear)	उ. सू. ५-७२२)	Q1	Kannada p. 267 reads (u. sū. 5-722)
+271	en	उ. सू. ४-६७ [?])	उ. सू. ४-६२८)	Q1	Kannada p. 271 reads (u. sū. 4-628)
+271	en	उ. सू. ४-६८ [?])	उ. सू. ४-६-७२)	Q1	Kannada p. 271 reads (u. sū. 4-6-72); applied as printed, listed in open.tsv
+271	en	उ. सू. ४-५०३ as printed [?])	उ. सू. ४-५०५)	Q1	Kannada p. 272 reads (u. sū. 4-505)
+274	en	"Ni. 3-9" as printed [?];	"Ni. 3-9" as printed;	Q2	Kannada p. 273 reads ni. 3-9
+274	en	फि. सू. ५९ [?])	फि. सू. ५९)	Q2	Kannada p. 275 reads (phi. sū. 59)
+276	en	उ. सू. ३-१५२ [?])	उ. सू. ३-१५२)	Q2	Kannada p. 276 Bhāṣya block reads u. sū. 3-152
+277	en	उ. सू. ३-४०२ [?];	उ. सू. ३-४०२;	Q2	Kannada p. 277 reads (u. sū. 3-402)
+279	en	उ. सू. २-१७० [?];	उ. सू. २-१७०;	Q2	Kannada p. 279 reads (u. sū. 2-170)
+281	en	(Ni. 2-21 [?], the first digit unclear)	(Ni. 2-21)	Q2	Kannada p. 281 reads (ni. 2-21)
+284	en	ऋ. सं. ८-६४-६ [?])	ऋ. सं. ८-७५-६)	Q1	Kannada p. 284 reads ṛ. saṃ. 8-75-6 (vṛṣṇe codasva suṣṭutiṃ)
+287	en	उ. सू. १-१४२ [?], the figures unclear)	उ. सू. १-१३७)	Q1	Kannada p. 287 reads artistusu (u. sū. 1-137)
+288	en	ऋ. सं. ८-६४-६ [?], the middle figures unclear)	ऋ. सं. ८-७५-६)	Q1	Kannada p. 288 reads (ṛ. saṃ. 8-75-6)
+293	en	उ. सू. १-१५४ [?], the last digit unclear;	उ. सू. १-१५४;	Q2	Kannada p. 293 reads (u. sū. 1-154)
+293	en	उ. सू. ४-६९१ [?];	उ. सू. ४-६३१;	Q1	Kannada p. 294 reads (u. sū. 4-631)
+296	en	(Ni. "3-7" as read [?], the digits small)	(Ni. 3-7)	Q2	Kannada p. 296 reads (ni. 3-7)
+305	en	उ. सू. ४-५४७ [?];	उ. सू. ४-५४७;	Q2	Kannada p. 305 reads (u. sū. 4-547)
+316	en	उ. सू. २-१२[?], the last digit unclear;	उ. सू. २-१८३;	Q1	Kannada p. 316 reads (u. sū. 2-183)
+316	en	उ. सू. २-३३[?])	उ. सू. २-२५१)	Q1	Kannada p. 317 reads (u. sū. 2-251)
+316	en	उ. सू. १-१३६[?], the figures unclear;	उ. सू. १-१३६;	Q2	Kannada p. 317 prints (u. sū. 1.1-36): the digits 1-136 agree with the English, separators as the English has them
+322	en	(Ni. "2-24" as read [?])	(Ni. 2-24)	Q2	Kannada p. 322 reads (ni. 2-24)
+322	en	(Ni. "3-9" as read [?])	(Ni. 3-9)	Q2	Kannada p. 322 reads (ni. 3-9)

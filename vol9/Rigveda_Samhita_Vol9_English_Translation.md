@@ -449,7 +449,7 @@ Explanation of the words ⟦ನಾಜಪ್ರಮಹಃ⟧, ⟦ಸಧಮಾದ�
 **सायणभाष्यसहिता ऋग्वेदसंहिता** — *Sāyaṇabhāṣyasahitā Ṛgvedasaṃhitā* — "The Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya." **भाग—९** (Part 9).
 **॥ प्रथमाष्टकेऽष्टमोऽध्यायः ॥** — *Prathamāṣṭake 'ṣṭamo 'dhyāyaḥ* — "In the first Aṣṭaka the eighth Adhyāya." Kannada: "The eighth Adhyāya in the first Aṣṭaka. In the first Maṇḍala, the hundred-and-thirteenth Sūkta."
 
-**॥ सायणभाष्यम् ॥ — Sāyaṇa-bhāṣya (introduction to Sūkta 113)**
+**Sāyaṇa's introduction to Sūkta 113**
 
 > इत्थं सप्तममध्यायं व्याख्यायाष्टमोऽध्यायो व्याख्यातुमारभ्यते । प्रथमे मण्डले षोडशेऽनुवाके सप्त सूक्तानि गतानि । इदमिति विंशत्यृचमष्टमं सूक्तमत्रानुक्रम्यते । इदं विंशतिरुषस्यं द्वितीयोऽर्धर्चो रात्रेरिति । ऋषिश्चास्यादिति परिभाषयानुवृत्तेरांगिरसः कुत्स ऋषिः । अनादेशपरिभाषया त्रिष्टुप् छन्दः । उषा देवता द्वितीयस्यार्धर्चस्य रात्रिरपि ॥ प्रातरनुवाक उषस्ये क्रतौ त्रैष्टुभे छन्दस्येतत्सूक्तम् । सूत्रितं च । इदं श्रेष्ठं पृथू रथ इति सूक्ते । आ. सू. ४-१४ । इति । आश्विनशस्त्रे चेदं सूक्तं प्रातरनुवाकातिदेशात् ॥
 
@@ -457,7 +457,7 @@ Explanation of the words ⟦ನಾಜಪ್ರಮಹಃ⟧, ⟦ಸಧಮಾದ�
 
 Sense: "Having thus explained the seventh Adhyāya, the explanation of the eighth Adhyāya is begun. In the sixteenth anuvāka of the first maṇḍala seven sūktas have been gone through. Here the eighth sūkta, *idam*, of twenty Ṛks, is listed (in the Anukramaṇī): '*idaṃ viṃśatir uṣasyaṃ dvitīyo 'rdharco rātreḥ*' (twenty Ṛks, addressed to Uṣas; the second half-Ṛk to Night). By the rule 'and the ṛṣi …' (read *ṛṣiś cāsyād* [?]) the ṛṣi is, by continuation, Kutsa Āṅgirasa. By the rule of 'no assignment' the metre is Triṣṭubh. The deity is Uṣas; of the second half-Ṛk, Night also. This sūkta is used in the Uṣasya [hymns] of the Prātaranuvāka in the Triṣṭubh metre; and it is prescribed in the Sūtra: '*idaṃ śreṣṭhaṃ pṛthū ratha iti sūkte*' (Ā. Sū. 4-14); and in the Aśvina-śastra this sūkta is used by extension from the Prātaranuvāka." *(Reading doubtful in places: *ṛṣiś cāsyād* and *uṣasye kratau* [?].)*
 
-## Sūkta 113 — *idaṃ śreṣṭhaṃ jyotiṣām* (printed pp. 2–?)
+## Sūkta 113 (Maṇḍala 1)
 
 ### Printed p. 2  (PDF 22; header "Maṃ. 1 A. 16 Sū. 113")
 
@@ -468,7 +468,8 @@ Sense: "Having thus explained the seventh Adhyāya, the explanation of the eight
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—१, २, ३, ४ ॥ — *Aṣṭaka 1; Adhyāya 8; Varga 1, 2, 3, 4.*
 *Number of Ṛks in the sūkta:* 20. *Ṛṣi:* Kutsa Āṅgirasa. *Devatā (as printed, small numerals, partly unclear [?]):* the Ṛks 2–20 Uṣas; Ṛk 1 and the second half of the Ṛks given as "Uṣas and Rātri". *Chandas:* Triṣṭubh *(printed "paṅkti"; the bhāṣya says Triṣṭubh)*.
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.1)**
 
@@ -561,9 +562,10 @@ Grammar page, Kannada, on the words *śreṣṭham* (suffix *iṣṭhan*, the su
 
 *Grammar page continued (Vyākaraṇa-prakriyā of Ṛk 1, noted briefly):* *vibhvā* concluded (*bhū* with the suffix *ḍu*; accent from *jñityādir nityam*); *prasūtā* (*sū* "to give birth", *niṣṭhā* — *kta*; *ṣatva* by *dhātvādeḥ ṣaḥ saḥ* reversed; no guṇa as the suffix is *kit*; feminine *ṭāp*; the prefix accent by *gatir anantaraḥ*); *savāya* (*sū* with *aṭ* by "*chandasi jana-sanavā vaktavyau*", Pā. Sū. 3-3-56-4; accent by *citaḥ*; dative singular); *eva* (a *nipāta* by *cādayo 'sattve*; lengthened in the Saṃhitā by *nipātasya ca*); *rātrī* (*ṅīp*; *rātreś cājasau*; elision of *i* by *yasyeti ca*; the *su* elided by *hal-ṅyābbhyo…*); *āraik* (*ric* "to empty", aorist, *tip*; *itaś ca* elision of *i*; *bahulaṃ chandasi*, *śnam* elided; guṇa of the penultimate by *pugantalaghūpadhasya ca*; *tip* dropped by *hal-ṅyābbhyo…*; *c* becomes *k* by *co ḥ kuḥ*; the vowel change by Vedic letter-substitution; *tiṅ atiṅaḥ* nighāta accent). ‖ 1 ‖ *(Sūtra numbers partly legible only; none given.)*
 
-### Ṛk 2
 
 ### Printed p. 9  (PDF 29; header "Aṣṭaka 1, Adhyāya 8, Varga 1")
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.2)**
 
@@ -744,7 +746,8 @@ Grammar page on the words *ruśadvatsā* (a *bahuvrīhi*, the first member keeps
 
 *(Printer's ornament.)*
 
-### Ṛk 3
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.3)**
 
@@ -848,7 +851,8 @@ Grammar page on *anantaḥ* (a *nañ*-bahuvrīhi, accent on the last syllable of
 
 *(Printer's ornament.)*
 
-### Ṛk 4
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.4)**
 
@@ -938,7 +942,8 @@ Grammar page on *bhāsvatī* (*bhās* + *matup*, *ma* → *va* by *mādupadhāy�
 
 *(Printer's ornament.)*
 
-### Ṛk 5
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.5)**
 
@@ -1032,7 +1037,8 @@ Grammar page on *jihmaśye* (*śīṅ* "to lie"; *jihmaṃ śete* → *jihmaśī
 
 *(Printer's ornament.)*
 
-### Ṛk 6
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 1.66)**
 
@@ -1144,7 +1150,8 @@ Grammar page, begun: *kṣatrāya* (an underived stem, the name of wealth; accen
 
 *(Printer's ornament.)*
 
-### Ṛk 7
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.7)**
 
@@ -1246,7 +1253,8 @@ Grammar page on *divaḥ* (accent of the ending by *ūḍidaṃpadādi…*), *ad
 
 *(Printer's ornament.)*
 
-### Ṛk 8
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.8)**
 
@@ -1355,7 +1363,8 @@ Grammar page on *parāyatīnām* (*parā* a prefix; *iṇ* "to go"; *śatṛ* in
 
 *(Printer's ornament.)*
 
-### Ṛk 9
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.9)**
 
@@ -1451,7 +1460,8 @@ Grammar page begun: *uṣaḥ* (vocative; since it stands at the beginning of th
 
 *(Printer's ornament.)*
 
-### Ṛk 10
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.10)**
 
@@ -1545,11 +1555,12 @@ Grammar page on the words of Ṛk 10: *kiyāti* (*kiyān*: "*kim* of this measur
 
 ---
 
-### Ṛk 11
 
 *Reference numbers printed on this page, taken from the reader's Google-Docs OCR (the words are a mechanical transliteration of the OCR text and may be garbled):* Pā. Sū. 8-1-66 — *sāyaṇabhāṣyasahitā*; Pā. Sū. 8-4-96 — *èṃbudariṃda aṃtādeśa itaścalopaḥ para*; Pā. Sū. 3-4-94 — *ṃbudariṃda aṃtādeśa itaścalopaḥ para*; Pā. Sū. 3-1-77 — *takārakkè lopa tudādibhyaḥ śaḥ*; Pā. Sū. 3-1-85 — *ṭigè etya vyatyayo bahulaṃ*; Pā. Sū. 2-4-74 — *śṛtārthadalli yaj baṃdāga yacica*; Pā. Sū. 3-2-129; Pā. Sū. 6-1-163 — *ṭāp pratyaya cittādudariṃda citaḥ*; Pā. Sū. 2-4-72 — *pratyaya kappigè ādiprakṛtijña kahaḥ*; Pā. Sū. 6-1-6 — *dhātuvu seriruvudariṃda bakṣityādayaḥ ṣaṭ*; Pā. Sū. 6-1-189 — *ṣityādayaḥ ṣaṭ*; Pā. Sū. 6-2-139 — *gatiyòḍanè samāsavādāga gatikārakopapadāt kṛt*
 
 ### Printed p. 53  (PDF 73; header "Aṣṭaka 1, Adhyāya 8, Varga 3" [small numeral as printed])
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.11)**
 
@@ -1623,7 +1634,8 @@ Grammar page on: *īyuḥ* (*iṇ* "to go", adādi; *liṭ* 3rd plural; *jhi* �
 
 *(Printer's ornament.)*
 
-### Ṛk 12
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.12)**
 
@@ -1790,7 +1802,8 @@ Grammar page, begun: *yāvayaddveṣāḥ* (*yu* "to mix, to separate", adādi; 
 
 *(Printer's ornament.)*
 
-### Ṛk 13
+
+#### Ṛk 13
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.13)**
 
@@ -1957,7 +1970,8 @@ Grammar page on *uvāsa* (*vas* "to dwell", *liṭ* 3rd singular; *ṇal* for *t
 
 *(Printer's ornament.)*
 
-### Ṛk 14
+
+#### Ṛk 14
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.14)**
 
@@ -2030,7 +2044,8 @@ Grammar page on *añjibhiḥ* (*añjū* "to anoint, to shine, to go"; the suffix
 
 *(Printer's ornament.)*
 
-### Ṛk 15
+
+#### Ṛk 15
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.15)**
 
@@ -2160,7 +2175,8 @@ Grammar page on *āvahantī* (*vah* "to carry"; *śatṛ* in the *laṭ* sense; 
 
 *(Printer's ornament.)*
 
-### Ṛk 16
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.16)**
 
@@ -2274,7 +2290,8 @@ Grammar page on *ūrdhvam* (*īr* "to go", adādi, *anudāttet*; *loṭ* 2nd plu
 
 *(Printer's ornament.)*
 
-### Ṛk 17
+
+#### Ṛk 17
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.17)**
 
@@ -2471,9 +2488,10 @@ Grammar page on *syūmanā* (*sivu* "to sew", in the sense of continuation; the 
 
 *(Printer's ornament.)*
 
-### Ṛk 18
 
 ### Printed p. 86  (PDF 106; header "Maṃ. 1 A. 16 Sū. 113")
+
+#### Ṛk 18
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.18)**
 
@@ -2557,9 +2575,10 @@ Grammar page begun: *gomatīḥ* (*gāvaḥ āsāṃ santi* — *matup* by *tad 
 
 *(Printer's ornament.)*
 
-### Ṛk 19
 
 ### Printed p. 90  (PDF 110; header "Maṃ. 1 A. 16 Sū. 113")
+
+#### Ṛk 19
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.19)**
 
@@ -2649,7 +2668,8 @@ Grammar page on *yajñasya* (*yaj* "to worship, to unite, to give"; the suffix *
 
 *(Printer's ornament.)*
 
-### Ṛk 20
+
+#### Ṛk 20
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 113.20)**
 
@@ -2737,7 +2757,7 @@ Grammar page on *apnaḥ* (*āp(ḷ)* "to obtain", with the sense of action give
 
 ---
 
-## Sūkta 114 — *imā rudrāya* (printed pp. 97–?)
+## Sūkta 114 (Maṇḍala 1)
 
 ### Printed p. 97, lower half  (PDF 117) — introduction
 
@@ -2762,7 +2782,8 @@ Sense: "'*imā rudrāya*' — the ninth sūkta (of this anuvāka), of eleven Ṛ
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—५, ६ ॥ *(small numerals; read as printed)*
 *Number of Ṛks:* 11. *Ṛṣi:* Kutsa Āṅgirasa. *Devatā:* Rudra. *Chandas:* Ṛks 1–9 Jagatī; 10–11 Triṣṭubh.
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.1)**
 
@@ -2858,7 +2879,8 @@ Grammar page on *rudrāya* (*rudir* "to shed tears"; the suffix *rak* by *roder 
 
 *Grammar page, concluded:* *catuṣpade* (*catvāraḥ pādā asya*; as before; the first-member accent by *bahuvrīhau prakṛtyā pūrvapadam*, Pā. Sū. 3-2-102; since *catur* ends in *r*, the first syllable is accented by *kṛṣṇasaṃkhyāyoḥ* [as printed "*phiṣ saṃkhyāyoḥ*, Phi. 2-179"]); *puṣṭam* (*puṣ* "to nourish", *niṣṭhā* — *kta*; *ṭatva* of the *t* after *ṣ*; final accent from the suffix; accusative singular); *anāturam* (*na vidyate āturaḥ yasya*; *nañsubhyām* — Pā. Sū. 6-2-172, the later member's first-syllable accent); *asmin* (*ūḍidaṃpadādi*, Pā. Sū. 6-1-171, the accent of the ending). ‖ 1 ‖
 
-### Ṛk 2
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.2)**
 
@@ -2974,7 +2996,8 @@ as an example of this Ṛk" —
 
 *(Printer's ornament.)*
 
-### Ṛk 3
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.3)**
 
@@ -3082,9 +3105,10 @@ as an example of this Ṛk" —
 
 ---
 
-### Ṛk 4
 
 ### Printed p. 114  (PDF 134; header "Maṃ. 1 A. 16 Sū. 114")
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.4)**
 
@@ -3170,9 +3194,10 @@ as an example of this Ṛk" —
 
 *(Printer's ornament.)*
 
-### Ṛk 5
 
 ### Printed p. 118  (PDF 138; header "Maṃ. 1 A. 16 Sū. 114")
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 1.4)**
 
@@ -3344,7 +3369,8 @@ and other mantras."
 
 *(Printer's ornament.)*
 
-### Ṛk 6
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.6)**
 
@@ -3464,7 +3490,8 @@ so a speech addressed to a deity, or a speech uttered with devotion to win the d
 
 *(Printer's ornament.)*
 
-### Ṛk 7
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.7)**
 
@@ -3530,9 +3557,10 @@ so a speech addressed to a deity, or a speech uttered with devotion to win the d
 
 *(Printer's ornament.)*
 
-### Ṛk 8
 
 ### Printed p. 133  (PDF 153; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.8)**
 
@@ -3658,9 +3686,10 @@ so a speech addressed to a deity, or a speech uttered with devotion to win the d
 
 *(Printer's ornament.)*
 
-### Ṛk 9
 
 ### Printed p. 137  (PDF 157; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.9)**
 
@@ -3770,7 +3799,8 @@ so a speech addressed to a deity, or a speech uttered with devotion to win the d
 
 *(Printer's ornament.)*
 
-### Ṛk 10  (Triṣṭubh)
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.10)**
 
@@ -3848,7 +3878,8 @@ In this Ṛk, since weapons that kill cows and kill men are to be kept far away,
 
 *(Printer's ornament.)*
 
-### Ṛk 11  (Triṣṭubh)
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 114.11)**
 
@@ -3924,7 +3955,7 @@ In this Ṛk, since weapons that kill cows and kill men are to be kept far away,
 
 ---
 
-## Sūkta 115 — *citraṃ devānām* (printed pp. 149–?)
+## Sūkta 115 (Maṇḍala 1)
 
 ### Printed p. 149  (PDF 169; header "Aṣṭaka 1, Adhyāya 8, Varga …" "Ṛgvedasaṃhitā")
 
@@ -3949,7 +3980,8 @@ Sense: "*citram* — the sixth-Ṛk, tenth sūkta (of this anuvāka), of Kutsa; 
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—६ *(small numeral; as printed)* ॥
 *Number of Ṛks:* 6. *Ṛṣi:* Kutsa Āṅgirasa. *Devatā:* Sūrya. *Chandas:* Triṣṭubh.
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 115.1)**
 
@@ -4039,7 +4071,8 @@ where *anīka* means 'rival' [*pratispardhi*] and 'face' [*mukha*]. In this Ṛk
 
 *(Printer's ornament.)*
 
-### Ṛk 2
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 115.2)**
 
@@ -4121,7 +4154,8 @@ where *anīka* means 'rival' [*pratispardhi*] and 'face' [*mukha*]. In this Ṛk
 
 *(Printer's ornament.)*
 
-### Ṛk 3
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 115.3)**
 
@@ -4195,7 +4229,8 @@ where *anīka* means 'rival' [*pratispardhi*] and 'face' [*mukha*]. In this Ṛk
 
 *(Printer's ornament.)*
 
-### Ṛk 4
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 115.4)**
 
@@ -4291,9 +4326,10 @@ where *anīka* means 'rival' [*pratispardhi*] and 'face' [*mukha*]. In this Ṛk
 
 *(Printer's ornament.)*
 
-### Ṛk 5
 
 ### Printed p. 169  (PDF 189; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 115.5)**
 
@@ -4411,9 +4447,10 @@ where *anīka* means 'rival' [*pratispardhi*] and 'face' [*mukha*]. In this Ṛk
 
 *(Printer's ornament.)*
 
-### Ṛk 6
 
 ### Printed p. 174  (PDF 194; header "Maṃ. 1 A. 16 Sū. 115")
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 115.6)**
 
@@ -4481,7 +4518,7 @@ the earth, and the atmosphere too — praising the Sun in this way, may they pro
 
 ---
 
-## Sūkta 116 — *nāsatyābhyām* (printed pp. 177–?)
+## Sūkta 116 (Maṇḍala 1)
 
 ### Printed p. 177  (PDF 197; header "Aṣṭaka 1, Adhyāya 8, Varga …"; footer signature mark "IX 12")
 
@@ -4504,7 +4541,8 @@ Sense: "In the seventeenth anuvāka there are five sūktas. The first of these, 
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—८, ९, १०, ११, १२ ॥
 *Number of Ṛks:* 25. *Ṛṣi:* Kakṣīvān Dairghatamasa Auśija. *Devatā:* the two Aśvins. *Chandas:* Triṣṭubh.
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.1)**
 
@@ -4664,7 +4702,8 @@ the ṛṣi of the Ṛgveda, Maṇḍala 1, Sūktas 116–125 (altogether 146 �
 
 *(Printer's ornament.)*
 
-### Ṛk 2
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.2)**
 
@@ -4794,7 +4833,8 @@ the ṛṣi of the Ṛgveda, Maṇḍala 1, Sūktas 116–125 (altogether 146 �
 
 *(Printer's ornament.)*
 
-### Ṛk 3
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.3)**
 
@@ -4988,7 +5028,8 @@ he cited these Ṛks as examples.
 
 *(Printer's ornament.)*
 
-### Ṛk 4
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.4)**
 
@@ -5125,9 +5166,10 @@ as an example."
 
 ---
 
-### Ṛk 5
 
 ### Printed p. 204  (PDF 224; header "Maṃ. 1 A. 17 Sū. 116")
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.5)**
 
@@ -5191,7 +5233,8 @@ as an example."
 
 *(Printer's ornament.)*
 
-### Ṛk 6
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.6)**
 
@@ -5325,9 +5368,10 @@ he gives these Ṛks."
 
 *(Printer's ornament.)*
 
-### Ṛk 7
 
 ### Printed p. 213  (PDF 233; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.7)**
 
@@ -5491,7 +5535,8 @@ and says (Ni. 6-13) '*purandhiḥ bahudhīḥ*'. From this Sāyaṇa explains: u
 
 *(Printer's ornament.)*
 
-### Ṛk 8
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.8)**
 
@@ -5667,7 +5712,8 @@ he cites this Ṛk, and
 
 *(Printer's ornament.)*
 
-### Ṛk 9
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.9)**
 
@@ -5739,9 +5785,10 @@ he cites this Ṛk, and
 
 *(Printer's ornament.)*
 
-### Ṛk 10
 
 ### Printed p. 232  (PDF 252; header "Maṃ. 1 A. 17 Sū. 116")
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.10)**
 
@@ -5885,7 +5932,8 @@ in this Ṛk the word *dasrā* is used in the sense of the Aśvin deities. *Dasr
 
 *(Printer's ornament.)*
 
-### Ṛk 11
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.11)**
 
@@ -6007,7 +6055,8 @@ and in a few other Ṛks —
 
 *(Printer's ornament.)*
 
-### Ṛk 12
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.12)**
 
@@ -6166,7 +6215,8 @@ and others. There is a sūkta in the tenth maṇḍala of the Ṛgveda (Ṛ. Sa�
 
 *(Printer's ornament.)*
 
-### Ṛk 13
+
+#### Ṛk 13
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.13)**
 
@@ -6248,9 +6298,10 @@ and others. There is a sūkta in the tenth maṇḍala of the Ṛgveda (Ṛ. Sa�
 
 *(Printer's ornament.)*
 
-### Ṛk 14
 
 ### Printed p. 255  (PDF 275; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 14
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.14)**
 
@@ -6424,7 +6475,8 @@ these Ṛks are cited."
 
 *(Printer's ornament.)*
 
-### Ṛk 15
+
+#### Ṛk 15
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.15)**
 
@@ -6516,7 +6568,8 @@ these Ṛks are cited."
 
 *(Printer's ornament.)*
 
-### Ṛk 16
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.16)**
 
@@ -6648,9 +6701,10 @@ In this Ṛk the word *anarvan* is used in the sense of 'one who is not under an
 
 *(Printer's ornament.)*
 
-### Ṛk 17
 
 ### Printed p. 270  (PDF 290; header "Maṃ. 1 A. 17 Sū. 116")
+
+#### Ṛk 17
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.17)**
 
@@ -6728,7 +6782,8 @@ In this Ṛk the word *anarvan* is used in the sense of 'one who is not under an
 
 *(Printer's ornament.)*
 
-### Ṛk 18
+
+#### Ṛk 18
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.18)**
 
@@ -6812,9 +6867,10 @@ In this Ṛk the word *anarvan* is used in the sense of 'one who is not under an
 
 *(Printer's ornament.)*
 
-### Ṛk 19
 
 ### Printed p. 279  (PDF 299; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 19
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.19)**
 
@@ -6900,9 +6956,10 @@ In this Ṛk the word *anarvan* is used in the sense of 'one who is not under an
 
 ---
 
-### Ṛk 20
 
 ### Printed p. 283  (PDF 303; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 20
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.20)**
 
@@ -6998,9 +7055,10 @@ and explains the word *pariviṣṭam*: by 'surrounded on all sides' (*viśvata�
 
 *(Printer's ornament.)*
 
-### Ṛk 21
 
 ### Printed p. 287  (PDF 307; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 21
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.21)**
 
@@ -7129,9 +7187,10 @@ In the second example this word *vastoḥ* is used in the sense of 'covering'. F
 
 ---
 
-### Ṛk 22
 
 ### Printed p. 292  (PDF 312; header "Maṃ. 1 A. 17 Sū. 116")
+
+#### Ṛk 22
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.22)**
 
@@ -7256,7 +7315,8 @@ and explains *jasuriṃ* as '*jastaṃ baddhaṃ kaṭṭalpaṭṭa*' [= bound,
 
 *(Printer's ornament.)*
 
-### Ṛk 23
+
+#### Ṛk 23
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.23)**
 
@@ -7324,9 +7384,10 @@ and explains *jasuriṃ* as '*jastaṃ baddhaṃ kaṭṭalpaṭṭa*' [= bound,
 
 *(Printer's ornament.)*
 
-### Ṛk 24
 
 ### Printed p. 300  (PDF 320; header "Maṃ. 1 A. 17 Sū. 116")
+
+#### Ṛk 24
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.24)**
 
@@ -7438,7 +7499,8 @@ the followers of the Kaṭha branch, those who study the Yajurveda — *kaṭha�
 
 *(Printer's ornament.)*
 
-### Ṛk 25  (the last Ṛk of Sūkta 116)
+
+#### Ṛk 25
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 116.25)**
 
@@ -7514,7 +7576,7 @@ the followers of the Kaṭha branch, those who study the Yajurveda — *kaṭha�
 
 ---
 
-## Sūkta 117 — *madhvaḥ somasya* (printed pp. 308–?)
+## Sūkta 117 (Maṇḍala 1)
 
 ### Printed p. 308 lower half  (PDF 328) — heading and introduction
 
@@ -7537,7 +7599,8 @@ Sense: "*madhvaḥ* — the second sūkta (of this anuvāka), of twenty-five Ṛ
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—१३, १४, १५, १६, १७ ॥
 *Number of Ṛks in the sūkta:* 25. *Ṛṣi:* Kakṣīvān Dairghatamasa Auśija. *Devatā:* the Aśvins. *Chandas:* Triṣṭubh.
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.1)**
 
@@ -7641,7 +7704,8 @@ in this Ṛk Yāska explains *pratna* as 'ancient', so Sāyaṇa explains it as 
 
 *(Printer's ornament.)*
 
-### Ṛk 2
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.2)**
 
@@ -7809,7 +7873,8 @@ in this Ṛk Yāska explains *pratna* as 'ancient', so Sāyaṇa explains it as 
 
 *(Printer's ornament.)*
 
-### Ṛk 3
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.3)**
 
@@ -7953,7 +8018,8 @@ cites this Ṛk. In it he gives the meaning: those who perform sacrifices or obs
 
 *(Printer's ornament.)*
 
-### Ṛk 4
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.4)**
 
@@ -8027,9 +8093,10 @@ cites this Ṛk. In it he gives the meaning: those who perform sacrifices or obs
 
 *(Printer's ornament.)*
 
-### Ṛk 5
 
 ### Printed p. 328  (PDF 348; header "Maṃ. 1 A. 17 Sū. 117")
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.5)**
 
@@ -8135,6 +8202,8 @@ cites this Ṛk. In it he gives the meaning: those who perform sacrifices or obs
 
 *Grammar page of Ṛk 5, concluded (noted briefly):* *ūpathuḥ* (printed "*ṭuvap bījasantāne*"; *bhvādi* root; *liṭ*, second person dual; *parasmaipadānām* … *athus* substituted; *vacisvapiyajādīnāṃ kiti*, Pā. Sū. 6-1-15, *saṃprasāraṇa* of the root; doubling; *ādir halśeṣaḥ*; *savarṇadīrgha*; *nighāta* accent because it stands after an *ajanta* word); *vandanāya* (by the vārttika *kriyāgrahaṇaṃ kartavyam* the object gets the *sampradāna* name, hence the dative; root *vadi* "to salute, to praise"; *lyuṭ* suffix; *yuvoranākau*, Pā. Sū. 7-1-1 as read, *ana* substituted; *idito num dhātoḥ*, *num* added to the root; *lititi*, Pā. Sū. 6-1-193 as read, acute on the syllable before the suffix). ‖ 5 ‖
 
+#### Ṛk 6
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.6)**
 
 > तद्वां॑ नरा॒ शंस्यं॑ पज्रि॒येण॑ क॒क्षीव॑ता नासत्या॒ परि॑ज्मन् ।
@@ -8220,6 +8289,8 @@ Kannada: "From the root *vaś kāntau* ('to wish', *kāntir icchā*) the word *u
 **॥ व्याकरणप्रक्रिया ॥ — Vyākaraṇa-prakriyā (Ṛk 6; grammar page, noted briefly)**
 
 *śaṃsyam* (root *śaṃsu stutau*; since the agent's action of a causer is shown, *hetumati ca*, Pā. Sū. 3-1-26 (as the numeral list reads it), *ṇic*; after the *ṇijanta* *acoyat*, Pā. Sū. 3-1-99, suffix *yat*; *ṇer aniṭi*, Pā. Sū. 6-4-51, elision of *ṇic*; *yatonāvaḥ*, Pā. Sū. 6-1-213, initial acute accent). *Pajriyeṇa* (*pajrasya ayaṃ pajriyaḥ*; suffix *ghac* in the sense "belonging to"; *āyaneyīnīyiyaḥ phaḍhakhachaghām*…, Pā. Sū. 7-1-2, *a* of the suffix elided as read; *ciṭaḥ* (Pā. Sū. 6-1-167 (as the numeral list reads it)) *iy* substituted; *yasyeti ca*, elision of the *a*; *ciṭaḥ*, final acute). *Kakṣīvatā* (*āsandīvadaṣṭhīvat*, Pā. Sū. 8-2-12, is an irregular formation; third singular). *Parijman* (*śvanśnukṣan* … printed *uṇ. sū.* 1-157 [as read], formed with the suffix *kanin*, irregular; *supāṃ sulug*, Pā. Sū. 3-1-39 (as the numeral list reads it), *luk* of the locative). *Asiñcatam* (root *ṣica kṣaraṇe*; *dhātvādeḥ ṣaḥ saḥ*, Pā. Sū. 6-1-64, *s* for *ṣ*; *laṅ*, second person dual, *tam* substituted; *tudādibhyaḥ śaḥ*, Pā. Sū. 3-1-77, *śa* suffix; *śemucādīnām*, Pā. Sū. 7-1-59, *num*; the augment *aṭ*; *nighāta* accent as it stands after an *ajanta* word). ‖ 6 ‖
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.7)**
 
@@ -8316,6 +8387,8 @@ On this matter:
 ### Printed p. 339  (PDF 359; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
 *Pitṛṣade* — root *ṣadḷ viśaraṇagatyavasādaneṣu*; when the word *pitṛ* is the *upapada*, *kvip ca* (Pā. Sū. 3-2-76), suffix *kvip*; *gatikārakopapadāt kṛt* (Pā. Sū. 6-2-139 [number partly cut off]), the accent of the *kṛdanta* hindpart is the nature-accent of the base; dative singular form. *Jūryantyai* — root *jṛṣ vayohānau*; suffix *śatṛ* in the sense of *laṭ*; *divādibhyaḥ śyan* (Pā. Sū. 3-1-69), *śyan* as the vikaraṇa; *bahulaṃ chandasi*, the root gets *ut* followed by *r*; *hali ca* (Pā. Sū. 8-2-4), lengthening of the penultimate with final *r*; since the affix *lasārvadhātuka* follows (*ā upadeśāt*), *tāsyanudāttenṅidadupadeśāl lasārvadhātukam anudāttam* (Pā. Sū. 6-1-86) makes it unaccented; because *śyan* has an indicatory *ś*, *ñnityādir nityam* (Pā. Sū. 6-1-197) gives the initial acute; when the feminine is intended, *ugitaś ca* (Pā. Sū. 4-1-6), *ṅīp*; since *ugit*, *num*; dative singular form. *Adattam* — root *dudāñ dāne*; *laṅ*, second person dual; *tiṅanta*, accent *nighāta*. ‖ 7 ‖
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.8)**
 
@@ -8441,6 +8514,8 @@ By the sentence *pravācyaṃ tad vṛṣaṇā kṛtaṃ vām* it is described 
 
 *Adhattam* — root *dudhāñ dhāraṇapoṣaṇayoḥ*; *laṅ*, second person dual; since there is a *yuṣmad*-connection [as read], *nipātair yad yadi…*, Pā. Sū. 8-1-30 [as read], prohibition of *nighāta*; the augment *aṭ* being *udātta*, the initial acute; *tiṅ cododāttavati*, Pā. Sū. 8-1-71, the *gati* (*adhi*) gets *nighāta* accent. ‖ 8 ‖
 
+#### Ṛk 9
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.9)**
 
 > पु॒रू वर्पां॑स्यश्विना॒ दधा॑ना॒ नि पे॒दव॑ ऊहथुरा॒शुमश्व॑म् ।
@@ -8548,6 +8623,8 @@ And for the word *ahihanam*, he explains [from the strength-pride of the horse, 
 ---
 
 ### Printed p. 349  (PDF 369; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.10)**
 
@@ -8661,6 +8738,8 @@ And for the word *ahihanam*, he explains [from the strength-pride of the horse, 
 
 *Pajrāsaḥ* — *pajra* + *jas*; *āj jaser asuk* (Pā. Sū. 7-1-50), *asuk* as the augment for *jas*; the final *s* becomes *ru*, *visarga*. *Havante* — root *hvel spardhāyāṃ śabde ca*; *laṭ*, third person plural, *jha* replaced by *anta*; *śap* vikaraṇa; *bahulaṃ chandasi*, *saṃprasāraṇa* of the root; *saṃprasāraṇāc ca*, *pūrvarūpa*; *sārvadhātukārdhadhātukayoḥ*, *guṇa*; *av* substituted; *ato guṇe*, *pararūpa*; because the preceding *yat* is there, *nipātair yad yadi…* (Pā. Sū. 8-1-30) prohibits *nighāta*; since the *lasārvadhātuka* is *anudātta* by the *upadeśa* after the verbal ending, *tāsyanudāttetṅidadupadeśāl lasārvadhātukam anudāttam* (Pā. Sū. 6-1-186), the root's accent remains. *Yātam* — root *yā prāpaṇe*, *adādi*; *loṭ* second person dual; by *cavāyoge prathamā* the *nighāta* is prohibited; by the suffix's accent, the final acute. *Iṣā* — instrumental singular form; *sāvekācas tṛtīyādir viḥ* (Pā. Sū. 6-1-18), acute on the case ending. *Viduṣe* — root *vida jñāne*; in the sense of *laṭ*, suffix *śatṛ*; *vider śatur vasuḥ* (Pā. Sū. 7-1-36), *vasu* substituted; the word *vidvas*; dative singular, with a following case ending, *vasoḥ saṃprasāraṇam* (Pā. Sū. 6-4-131), *saṃprasāraṇa* of the *v*; *saṃprasāraṇāc ca*, *pūrvarūpa*; *śāsivasighasīnāṃ ca* (Pā. Sū. 8-3-60), *ṣatva* of the *s*; by the suffix's accent the vowel *u* is acute. ‖ 10 ‖
 
+#### Ṛk 11
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.11)**
 
 > सू॒नोर्माने॑नाश्विना गृणा॒ना वाजं॒ विप्रा॑य भुरणा॒ रद॑न्ता ।
@@ -8770,6 +8849,8 @@ Skandasvāmin:
 ---
 
 ### Printed p. 358  (PDF 378; header "Maṃ. 1 A. 17 Sū. 117")
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.12)**
 
@@ -8895,6 +8976,8 @@ Kannada: "Formerly, the Aśvins, going to hear the praise of Śukrācārya, saw 
 
 *Nikhātam* — root *khanu avadhāraṇe*; *niṣṭhā* (Pā. Sū. 3-2-102), suffix *kta*; *udito vā* (Pā. Sū. 7-2-56), *iṭ* is optional with *ktvā* following, so *yasya vibhāṣā* (Pā. Sū. 7-2-15) prohibits *iṭ*; *janasanakhanāṃ sanjhaloḥ* (Pā. Sū. 6-4-42), *ā* for the root-vowel; *gatir anantaraḥ* (Pā. Sū. 6-2-49), in the compound the *gati* (*ni*) keeps its natural accent. *Ūpathuḥ* — root *ḍuvap bījasantāne* [as read]; *liṭ*, second person dual; since it stands after an *ajanta*, the *tiṅanta* accent *nighāta*. *Daśame* — the word *daśan*; *nāntād asaṅkhyādermaṭ* (Pā. Sū. 5-2-49), the suffix *maṭ* in the sense of the ordinal; by the suffix's accent the final acute; locative singular form. *Ahan* — with the seventh-case singular following, *supāṃ sulug* (Pā. Sū. 3-1-39), *luk* for it; *na jasambuddhyoḥ* (Pā. Sū. 8-2-8), the elision of the *n* does not occur. ‖ 12 ‖
 
+#### Ṛk 13
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.13)**
 
 > यु॒वं च्यवा॑नमश्विना॒ जर॑न्तं॒ पुन॒र्युवा॑नं चक्रथुः॒ शची॑भिः ।
@@ -9005,6 +9088,8 @@ Kannada: "Formerly, the Aśvins, going to hear the praise of Śukrācārya, saw 
 
 *Śriyā* — *sāvekācas tṛtīyādir viḥ* (Pā. Sū. 6-1-18), the acute on the case ending. *Āvṛṇīta* — root *vṛñ sambhaktau*; *kryādi*; *laṅ*, third person singular, the suffix *ta*; *kryādibhyaḥ śnā*, *śnā* vikaraṇa; since *sārvadhātukam apit* makes the suffix *ṅit*, and it begins with a consonant, *ī halyaghoḥ* (Pā. Sū. 6-4-113), *ī* for the vikaraṇa; because it stands after an *ṛ*-sound, *ṇatva* for the *n*; the augment *aṭ*; and since it stands after an *ajanta*, the *nighāta* accent. ‖ 13 ‖
 
+#### Ṛk 14
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.14)**
 
 > यु॒वं तुग्रा॑य पू॒र्व्येभि॒रेवैः॑ पुनर्म॒न्याव॑भवतं युवाना ।
@@ -9097,6 +9182,8 @@ Kannada: "From it, the waters rise upward; or the waters of rivers and the like 
 
 *Vibhiḥ* — since it is *nit*, [the accent of the] case ending after it is *udātta* (as expected), though by the statement *sarve vidhayaś chandasi vikalpyante* here *bhis* does not get the *udātta* accent. *Ūhathuḥ* — root *vaha prāpaṇe*; *liṭ*, second person dual; since it stands after an *ajanta*, the *nighāta* accent. *Ṛjrebhiḥ* — root *ṛja gatisthānārjanopārjaneṣu*; *ṛjrendrāgravajra…* (U. Sū. 2-186), irregularly formed with the suffix *ran*; since it is *nit*, *jñityādir nityam* (Pā. Sū. 6-1-197), the initial acute; in the instrumental plural with *bhis* following, *bahulaṃ chandasi*, the substitution *ais* does not occur; *bahuvacane jhalyet*, *et*. ‖ 14 ‖
 
+#### Ṛk 15
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.15)**
 
 > अजो॑हवीदश्विना तौ॒ग्र्यो वां॒ प्रोळ्हः॑ समु॒द्रम॑व्य॒थिर्ज॑ग॒न्वान् ।
@@ -9188,6 +9275,8 @@ The Nirukta author, explaining *pathyā svastiḥ*:
 ---
 
 ### Printed p. 375  (PDF 395; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 16
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.16)**
 
@@ -9311,6 +9400,8 @@ The Nirukta author, explaining *pathyā svastiḥ*:
 
 *Grammar of Ṛk 16, concluded (noted briefly):* *Ahatam* — root *han hiṃsāgatyoḥ*; *adādi*; *laṅ*, second person dual; *tasthasthamipāṃ tāṃtamtāmaḥ*, *tam* substituted; *adiprabhṛtibhyaḥ śapaḥ* (Pā. Sū. 2-4 [list]), *luk* for *śap*; since the suffix has *jidvadbhāva*, *anudāttopadeśavanatitanotyādīnām* (Pā. Sū. 6-4-37 [list]), elision of the nasal *n* of the root; the augment *aṭ*; because it stands after an *ajanta*, *tiṅ atiṅaḥ* [as read], the *nighāta* accent. ‖ 16 ‖
 
+#### Ṛk 17
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.17)**
 
 > श॒तं मे॒षान्वृ॒क्ये॑ ममहा॒नं तमः॒ प्रणी॑त॒मशि॑वेन पि॒त्रा ।
@@ -9393,6 +9484,8 @@ In explaining this Ṛk, Sāyaṇa quotes:
 
 *Grammar of Ṛk 17, concluded (noted briefly):* *Vicakṣe* (continued) — [the infinitive suffix] *se* (*tumarthe se-sen-ase-asen-kase-kasen-adhyai-…*, Pā. Sū. 3-4-9 as read); *skoḥ saṃyogādyor ante ca* (Pā. Sū. 8-2-29 as read), elision of the conjunct's *k* [of the root]; *ṣaḍhoḥ kaḥ si* (Pā. Sū. 8-2-41 as read), the *ṣ* → *k* [for] *h*; *kaṣa*-… — the *k* and then, since a *k* follows, the suffix's *s* becomes *ṣ*; the form *cakṣe*. Since the suffix is *nit*, *jñityādir nityam* (Pā. Sū. 6-1-197 as read), the initial acute. Together with *vi*, as a *gati*-compound, *gatikārakopapadāt kṛt*, the *kṛdanta* hind-part keeps its natural accent. ‖ 17 ‖
 
+#### Ṛk 18
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.18)**
 
 > शु॒नम॒न्धाय॒ भर॑मह्वय॒त्सा वृ॒कीर॑श्विना वृषणा॒ नरेति॑ ।
@@ -9462,6 +9555,8 @@ In explaining this Ṛk, Sāyaṇa quotes:
 **॥ व्याकरणप्रक्रिया ॥ — Vyākaraṇa-prakriyā (Ṛk 18; grammar page, noted briefly; sūtra numbers as read — no list entry)**
 
 *Ahvayat* — root *hveñ spardhāyāṃ śabde ca*, *bhvādi*; *laṅ*, third person singular, suffix *tip*; *iteś ca*, elision of the *ī*; *śap* as the vikaraṇa; *ecoyavāyāvaḥ*, *ay* substituted; the augment *aṭ*; since it stands after an *ajanta*, the *nighāta* accent. *Narā* — root *nṛ nayane*; *ṛdor ap* (Pā. Sū. 3-3-57 as read), suffix *ap*; on that account *guṇa* for the root-vowel; becomes *r*-final; since the suffix is *pit*, the root accent remains; with the dual *au* following, *supāṃ sulug* (Pā. Sū. 3-1-39), *ā* substituted. *Kanīnaḥ* — the word *yuvan*; "very young" is *kanīnaḥ*: *atiśayane tamabiṣṭhanau* (Pā. Sū. 5-3-55 as read), the suffix *iṣṭhan*; it following, *yuvālpayoḥ kan anyatarasyām* (Pā. Sū. 5-3-64 as read), *kan* for the word *yuvan*; *vyatyayo bahulam* (Pā. Sū. 3-1-85), the suffix's *iṣṭhan* gets *ī*-substitution [?]; *āyaneyīnīyiyaḥ phaḍhakhachaghām* (Pā. Sū. 7-1-2), *īn* substituted for it; the form *kanīna*. Or the root *kana dīptikāntigatiṣu*, with the *auṇādika* suffix *īna*; by the suffix's initial acute, the middle acute accent. *Cakṣadānaḥ* — here the root *kṣad* [as read; cf. *khad*] is used in the sense of cutting into pieces; in the sense of *laṭ*, *liṭaḥ kānaj vā* (Pā. Sū. 3-2-106 as read), suffix *kānac*; on that account the root is doubled; *halādiśeṣa* for the reduplicative syllable, *kuhoś cuḥ* (Pā. Sū. 7-4-62), *c*; since the suffix is *cit*, *ciṭaḥ* (Pā. Sū. 6-1-163), the final acute. ‖ 18 ‖
+
+#### Ṛk 19
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 1.1)**
 
@@ -9581,6 +9676,8 @@ In explaining this Ṛk, Sāyaṇa quotes:
 
 ### Printed p. 392  (PDF 412; header "Maṃ. 1 A. 17 Sū. 117")
 
+#### Ṛk 20
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.20)**
 
 > अधे॑नुं दस्रा स्त॒र्यं१॒॑ विष॑क्ता॒मपि॑न्वतं श॒यवे॑ अश्विना॒ गाम् ।
@@ -9674,6 +9771,8 @@ in which, as the Nirukta author has quoted it, *śacībhiḥ* is explained as *k
 ### Printed p. 395  (PDF 415; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
 *Viṣaktām* — root *ṣañja saṅge*; in the passive sense *niṣṭhā* (Pā. Sū. 3-2-102 as read), suffix *kta*; *anidītāṃ hala upadhāyāḥ kṅiti* (Pā. Sū. 6-4-24 as read), elision of the penultimate nasal; *coḥ kuḥ* (Pā. Sū. 8-2-30 as read), *ku* for the *j* when *kta* follows; *khari ca* (Pā. Sū. 8-4-55 as read), *k*; *gatir anantaraḥ* (Pā. Sū. 6-2-49), the *gati* (*vi*) keeps its natural accent; in the feminine *ṭāp*, since it ends in *a*. *Apinvatam* — root *pivi secane*; *idito num dhātoḥ* (Pā. Sū. 7-1-58 as read), *num*; since it belongs to the *bhvādi* group [and is *pit*], *laṅ*, second person dual; *śap* vikaraṇa; the augment *aṭ*; because it stands at the beginning of a pāda the *nighāta* does not occur; because *aṭ* is *udātta*, the initial acute. *Vimadāya* — root *madī harṣaglepanayoḥ*; since it belongs to the *pacādi* group, suffix *ac*; in the compound the *kṛdanta* hind-part keeps its natural accent; dative singular form. *Purumitrasya* — *puruṇi (bahūni) mitrāṇi yasya saḥ purumitraḥ*; *saṃjñāyāṃ mitrājinayoḥ* (Pā. Sū. 6-2-165 as read), in the *bahuvrīhi* compound the last member gets the final acute. *Ūhathuḥ* — root *vaha prāpaṇe*; *liṭ*, second person dual; *tiṅanta nighāta* accent. ‖ 20 ‖
+
+#### Ṛk 21
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.21)**
 
@@ -9772,6 +9871,8 @@ and, having quoted this Ṛk: *manuṣaśabdo 'tra manoḥ paryāyaḥ | manunā
 ---
 
 ### Printed p. 400  (PDF 420; header "Maṃ. 1 A. 17 Sū. 117")
+
+#### Ṛk 22
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.22)**
 
@@ -9877,6 +9978,8 @@ and, having quoted this Ṛk: *manuṣaśabdo 'tra manoḥ paryāyaḥ | manunā
 
 *Grammar of Ṛk 22, concluded (noted briefly; sūtra numbers as read):* *Vocat* (continued) — *guṇa*; *bahulaṃ chandasy amāṅyoge 'pi* (Pā. Sū. 6-4-75 as read), the augment *aṭ* does not occur; the *nighāta* accent. *Ṛtāyan* — *ṛtaṃ satyam ātmana icchatīti ṛtāyati*; *supa ātmanaḥ kyac* (Pā. Sū. 3-1-8 as read), the suffix *kyac* in the sense of wishing; *akṛtsārvadhātukayor dīrghaḥ* (Pā. Sū. 7-4-25 as read), lengthening of the preceding because of *kyac*; after the *kyajanta*, in the sense of *laṭ*, the suffix *śatṛ*; by *kyac*'s accent, the final acute. *Tvāṣṭram* — *tvaṣṭuḥ labdham tvāṣṭram*; *tasyedam* (Pā. Sū. 4-3-120 as read), the suffix *aṇ*; *taddhiteṣv acām ādeḥ* (Pā. Sū. 6-1-117 as read), *vṛddhi* of the initial; *yaṇ* substituted; by the suffix's accent the final acute. *Dasrau* — *āmantritasya ca* (Pā. Sū. 6-1-198 as read), the *nighāta* accent. ‖ 22 ‖
 
+#### Ṛk 23
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.23)**
 
 > सदा॑ कवी सुम॒तिमा च॑के वां॒ विश्वा॒ धियो॑ अश्विना॒ प्राव॑तं मे ।
@@ -9958,6 +10061,8 @@ in this Ṛk the Nirukta author, [explaining] *medhāvī kaviḥ krāntadarśano
 ---
 
 ### Printed p. 408  (PDF 428; header "Maṃ. 1 A. 17 Sū. 117")
+
+#### Ṛk 24
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.24)**
 
@@ -10059,6 +10164,8 @@ and this Ṛk:
 
 *Vadhrimatyāḥ* — since the sense of the fourth case is meant, *bahulaṃ chandasi*, the sixth case has come; in the place of the *udātta*, *yaṇ* substituted, after which a case ending has come, *udāttayaṇo hal pūrvāt* (Pā. Sū. 6-1-174 as read), the acute on the case ending. *Adattam* — root *dudāñ dāne*; *laṅ*, second person dual; *tiṅanta nighāta* accent. *Tridhā* — *saṅkhyāyā vidhārthe dhā* (Pā. Sū. 5-3-42 as read), the suffix *dhā* in the sense of "kind, manner". *Vikastam* — root *kasa gatau*; in the passive sense *niṣṭhā* (Pā. Sū. 3-2-102 as read), the suffix *kta*; *gatir anantaraḥ*, the *gati* keeps its natural accent. *Jīvase* — root *jīva prāṇadhāraṇe*; since the sense of the infinitive is meant, *tumarthe se-sen-ase…* (Pā. Sū. 3-49 as read), the suffix *ase*; *kṛn mejantaḥ* (Pā. Sū. 1-1-39 as read), because it is a *kṛdanta* ending in *e* [?], it is indeclinable; by the suffix's initial acute, the middle-acute form arises. ‖ 24 ‖
 
+#### Ṛk 25
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 117.25)**
 
 > ए॒तानि॑ वामश्विना वी॒र्या॑णि॒ प्र पू॒र्व्याण्या॒यवो॑ वोचन् ।
@@ -10133,7 +10240,7 @@ and this Ṛk:
 
 ---
 
-## Sūkta 118 — *ā vāṃ ratho aśvinā śyenapatvā* (printed pp. 415–?)
+## Sūkta 118 (Maṇḍala 1)
 
 ### Printed p. 415  (PDF 435; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
@@ -10154,7 +10261,8 @@ and this Ṛk:
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—१८, १९ ॥
 *Number of Ṛks in the sūkta:* 11. *Ṛṣi:* Kakṣīvān Dairghatamasa Auśija. *Devatā:* the Aśvins. *Chandas:* Triṣṭubh.
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.1)**
 
@@ -10252,6 +10360,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 
 *Javīyān* — *javo 'syāsty iti javavān*, suffix *matup*; "very speedy" is *javīyān*: *atiśāyane tamabiṣṭhanau* (Pā. Sū. 5-3-55 as read) continuing, and in the dual-and-plural [rule] *dvivacanavibhajyopapade tarabīyasunau* (Pā. Sū. 5-3-57 as read), the suffix *īyasun* in the sense of exceeding; with it following, *vinmator luk* (Pā. Sū. 5-3-65 as read), *luk* for the *matup*; *ṭer* (Pā. Sū. 6-4-143 as read), elision of the *ṭi*; when *su* follows, and since it is *ugit*, *num*; since it is *nit*, *jñityādir nityam*, the initial acute. *Vātaraṃhāḥ* — *vātasya raṃha iva raṃho yasya saḥ vātaraṃhāḥ*; *bahuvrīhau prakṛtyā pūrvapadam* (Pā. Sū. 6-2-1), the former member keeps its natural accent. ‖ 1 ‖
 
+#### Ṛk 2
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.2)**
 
 > त्रि॒ब॒न्धु॒रेण॑ त्रि॒वृता॒ रथे॑न त्रिच॒क्रेण॑ सु॒वृता या॑तम॒र्वाक् ।
@@ -10319,6 +10429,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 ### Printed p. 422  (PDF 442; header "Maṃ. 1 A. 17 Sū. 118")
 
 *Grammar of Ṛk 2, concluded (noted briefly; sūtra numbers as read):* *Vardhayatam* — root *vṛdhu vṛddhau*; since it shows the action of a causer, *hetumati ca* (Pā. Sū. 3-1-26 as read), *ṇic*; on that account *guṇa* of the root's light penultimate, becomes *r*-final; after the *ṇijanta*, *loṭ*, second person dual. *Asme* — the word *asmad*; with the plural of the sixth case following, *supāṃ sulug* (Pā. Sū. 3-1-69 as read), *śe* substituted; *śeṣe lopaḥ*, elision of the initial. ‖ 2 ‖
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.3)**
 
@@ -10398,6 +10510,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 
 ### Printed p. 426  (PDF 446; header "Maṃ. 1 A. 17 Sū. 118")
 
+#### Ṛk 4
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.4)**
 
 > आ वां॑ श्ये॒नासो॑ अश्विना वहन्तु॒ रथे॑ यु॒क्तास॑ आ॒शवः॑ पतङ्॒गाः ।
@@ -10465,6 +10579,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 **॥ व्याकरणप्रक्रिया ॥ — Vyākaraṇa-prakriyā (Ṛk 4; grammar page, noted briefly; sūtra numbers as read)**
 
 *Śyenāsaḥ* — with *jas* following, *āj jaser asuk* (Pā. Sū. 7-1-50 as read), the augment *asuk*; likewise the *asuk* comes in these two words of the mantra [*yuktāsaḥ*, *śyenāsaḥ*]. *Vahantu* — root *vaha prāpaṇe*; *loṭ*, third person plural; *tiṅanta nighāta* accent. *Āśavaḥ* — the prefix *āṅ*; root *aśū vyāptau*; the *auṇādika* suffix *u*; by the suffix's accent, the final acute; nominative plural form. *Pataṅgāḥ* — root *gam̐ḷ gatau*; *gameḥ supi vācyam* (as read) [*gamer ḍaḥ supi*?], the suffix *khac*; *khac ḍit* [as read], since it is *ḍit*, the *ṭi* of the root is elided; the augment *mum* for the preceding. *Apturaḥ* — root *tura tvaraṇe*; when *ap* is the *upapada*, *kvip ca* (Pā. Sū. 3-2-76 as read), the suffix *kvip*; the word *aptur*; *gatikārakopapadāt kṛt*, the *kṛdanta* hind-part keeps its natural accent; nominative plural form. ‖ 4 ‖
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.5)**
 
@@ -10550,6 +10666,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 
 ### Printed p. 432  (PDF 452; header "Maṃ. 1 A. 17 Sū. 118")
 
+#### Ṛk 6
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.6)**
 
 > उद्वन्द॑नमैरतं दं॒सना॑भि॒रुद्रे॒भं द॑स्रा वृषणा॒ शची॑भिः ।
@@ -10607,6 +10725,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 **॥ व्याकरणप्रक्रिया ॥ — Vyākaraṇa-prakriyā (Ṛk 6; grammar page, noted briefly; sūtra numbers as read)**
 
 *Vandanam* — root *vadi abhivādanastutyoḥ*; suffix *lyuṭ*; *yuvoranākau* (Pā. Sū. 6-1-1 as read), *ana* substituted; since the root is *it*, *num*; *liti* (Pā. Sū. 6-1-193 as read), the acute on the syllable before the suffix. *Airatam* — root *īra gatau kampane ca*; here the causative sense is included; *laṅ*, second person dual; *tiṅanta nighāta* accent; or, since it shows the action of a causer, *ṇic*; after the *ṇijanta*, *laṅ* as before; *chandasy ubhayathā* (Pā. Sū. 3-4-117 as read), because of the *ārdhadhātuka* name for *śap*, *ṇer aniṭi* (Pā. Sū. 6-4-51 as read), elision of *ṇi*. *Pārayathaḥ* — root *pāra tīrakarmasamāptau*; *laṭ*, second person dual; *tiṅanta nighāta* accent. *Yuvānam* — root *yu miśraṇāmiśraṇayoḥ*; *kanin yuvṛṣi…* (U. Sū. 1-156 as read), the suffix *kanin*; *uvaṅ* [*uv*] substituted for the root; since it is *nit*, *jñityādir nityam*, the initial acute; with the dual following, *sarvanāmasthāne cāsambuddhau* (Pā. Sū. 6-4-8 as read), lengthening of the penultimate. ‖ 6 ‖
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.7)**
 
@@ -10690,6 +10810,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 
 *Grammar of Ṛk 7, concluded (noted briefly; sūtra numbers as read):* *Jujuṣāṇā* — root *juṣī prītisevanayoḥ*; since the sense of the present is shown, *chandasi luṅlaṅliṭaḥ* (Pā. Sū. 3-4-6 as read), *liṭ*; *liṭaḥ kānaj vā* (Pā. Sū. 6-2-172 as read), *kānac* substituted; on that account doubling of the root; *āṭ kuppvāṅnuṃvyavāye 'pi* [as read], *ṇatva* of the suffix's *n* because of the *ṛ*-sound; with the dual *au*, since the case ending follows, *supāṃ sulug* (Pā. Sū. 7-1-39 as read), *ā* substituted for it. ‖ 7 ‖
 
+#### Ṛk 8
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.8)**
 
 > यु॒वं धे॒नुं श॒यवे॑ नाधि॒तायापि॑न्वतमश्विना पू॒र्व्याय॑ ।
@@ -10755,6 +10877,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 ### Printed p. 441  (PDF 461; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
 *Apinvatam* — root *pivi secane*, *bhvādi*; *idito num dhātoḥ* (Pā. Sū. 7-1-58 as read), *num* for the root; *laṅ*, second person dual; *tasthasthamipāṃ tāṃtamtāmaḥ* (Pā. Sū. 3-4-101 as read), *tam* substituted; *śap* vikaraṇa; the augment *aṭ*; since it is *udātta*, [the word has] the initial acute; since it stands at the beginning of a pāda, *nighāta* does not occur. *Amuñcatam* — root *mucḷ mokṣaṇe*, *tudādi*; *laṅ*, second person dual; *śemucādīnām* (Pā. Sū. 7-1-59), since the vikaraṇa *śa* follows, *num* for the root; as before, since it stands at the beginning of a pāda, *nighāta* does not occur; the initial acute. ‖ 8 ‖
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.9)**
 
@@ -10840,6 +10964,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 
 *Sahasrasām* — root *ṣaṇu dāne*, or *ṣaṇa sambhaktau*; *janasanakhanāṃ sañjhaloḥ* (Pā. Sū. 3-2-67 as read), the suffix *viṭ*; since the root ends in a nasal, *viḍvanorānunāsikasyāt* (Pā. Sū. 6-4-41 as read), *ā* is substituted as the final; in the compound, *gatikārakopapadāt kṛt* (Pā. Sū. 6-2-139 as read), the *kṛdanta* hind-part keeps its natural accent. *Vīḍvaṅgam* — *vīḷūni aṅgāni yasya saḥ vīḍvaṅgaḥ, tam*; *bahuvrīhau prakṛtyā pūrvapadam* (Pā. Sū. 6-2-1 as read), the former member keeps its natural accent; since the vowel *u* was *udātta*, *yaṇ* substituted in its place, and a case ending that is *anudātta* follows, *udāttasvaritayor yaṇaḥ svaritoʼnudāttasya* (Pā. Sū. 8-2-4 as read), the *svarita* accent. ‖ 9 ‖
 
+#### Ṛk 10
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.10)**
 
 > ता वां॑ नरा॒ स्वव॑से सुजा॒ता हवा॑महे अश्विना॒ नाध॑मानाः ।
@@ -10905,6 +11031,8 @@ In this Ṛk the word *śyena* means 'a bird (hawk)': *śyenaḥ śaṃsanīya�
 ### Printed p. 448  (PDF 468; header "Maṃ. 1 A. 17 Sū. 118")
 
 *Grammar of Ṛk 10, concluded (noted briefly; sūtra numbers as read):* *Nādhamānāḥ* — root *nādha yācñāyām*; in the sense of *laṭ*, *śānac*; *śap* vikaraṇa; *ānemukh* [as read; *ānenmuk*?] (Pā. Sū. 7-2-82 as read), the augment *muk* for the *a*-final of the base; as before, since the *lasārvadhātuka* (*āna*) follows after *upadeśa*, it becomes *anudātta*, so the root's accent remains; nominative plural form. *Vasumatā* — *vasu asmin asti iti vasumān*, with it, *vasumatā*; *tad asyāsty asmin* (Pā. Sū. 5-2-94 as read), the suffix *matup*; since it is *pit*, it is *anudātta*; instrumental singular. *Giraḥ* — root *gṝ nigaraṇe*; the suffix *kvip*; *ṛta id dhātoḥ* (Pā. Sū. 7-1-100 as read), *i* [for *ṛ*]; becomes *r*-final; the word *gir*; accusative plural form. *Juṣāṇā* — root *juṣī prītisevanayoḥ*; *tācchīlyavayovacanaśaktiṣu cānaś* (Pā. Sū. 3-2-129 as read), since a habit-sense is meant, the suffix *cānaś*; *tudādibhyaḥ śaḥ* (Pā. Sū. 3-1-77 as read), *śa* vikaraṇa; because it is a *lasārvadhātuka*, *anudātta* accent does not occur; since it is *cit*, *ciṭaḥ* (Pā. Sū. 6-1-163 as read), the final acute; *supāṃ sulug*, *ā* for the dual case ending. *Suvitāya* — the prefix *su*; root *iṇ gatau*; in the passive sense *niṣṭhā* (Pā. Sū. 3-2-102 as read), the suffix *kta*; the form *ita*; with *su* + *ita*, by the statement *tanvādīnām upasaṅkhyānam* (as read), since it belongs to the *tanvādi* group, *uvaṅ* [*uv*] substitution; *sūpamānāt ktaḥ* (Pā. Sū. 6-2-145 as read), the final acute of the latter member; dative singular form. *Yātam* — root *yā prāpaṇe*; *loṭ*, second person dual; since it stands after an *ajanta*, the *nighāta* accent. ‖ 10 ‖
+
+#### Ṛk 11
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 118.11)**
 
@@ -10992,7 +11120,7 @@ In this Ṛk, *vasubhiḥ sajoṣāḥ* means *saha joṣaṇaḥ samānaprīti�
 
 ---
 
-## Sūkta 119 — *ā vāṃ rathaṃ purumāyam* (printed pp. 452–?)
+## Sūkta 119 (Maṇḍala 1)
 
 ### Printed p. 452  (PDF 472; header "Maṃ. 1 A. 17 Sū. 119")
 
@@ -11013,7 +11141,8 @@ In this Ṛk, *vasubhiḥ sajoṣāḥ* means *saha joṣaṇaḥ samānaprīti�
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—२०, २१ ॥
 *Number of Ṛks in the sūkta:* 10. *Ṛṣi:* Kakṣīvān Dairghatamasa Auśija. *Devatā:* the Aśvins. *Chandas:* Jagatī.
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.1)**
 
@@ -11092,6 +11221,8 @@ In this Ṛk, *vasubhiḥ sajoṣāḥ* means *saha joṣaṇaḥ samānaprīti�
 ### Printed p. 456  (PDF 476; header "Maṃ. 1 A. 17 Sū. 119")
 
 *Grammar of Ṛk 1, concluded (noted briefly; sūtra numbers as read):* *Vaninam* — *vanam udakam asyāsti iti vanī*; *ata iniṭhanau* (Pā. Sū. 5-2-115 as read), the suffix *ini* in the sense of *matup*; by the suffix's accent the *i* becomes acute; accusative singular form. *Śatadvasum* — *śataṃ vasu yasya saḥ śatavasuḥ, tam*; by Vedic usage the augment *t* comes; *bahuvrīhau prakṛtyā pūrvapadam* (Pā. Sū. 6-2-1 as read), the former member keeps its natural accent. *Varivodhām* — *varivasaḥ dātā*; root *dudhāñ dhāraṇapoṣaṇayoḥ*; the suffix *viṭ*; *gatikārakopapadāt kṛt* (Pā. Sū. 6-2-139 as read), the *kṛdanta* hind-part keeps its natural accent. ‖ 1 ‖
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.2)**
 
@@ -11224,6 +11355,8 @@ In this Ṛk the word *gharma* is explained as *gharmadhug iti yājñikāḥ* �
 
 ### Printed p. 461  (PDF 481; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
+#### Ṛk 3
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.3)**
 
 > सं यन्मि॒थः प॑स्पृधा॒नासो॒ अग्म॑त शु॒भे म॒खा अमि॑ता जा॒यवो॒ रणे॑ ।
@@ -11317,6 +11450,8 @@ In this Ṛk the word *gharma* is explained as *gharmadhug iti yājñikāḥ* �
 ### Printed p. 465  (PDF 485; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
 *Jāyavaḥ* — root *ji jaye*; *kṛvāpājimisvidisādhyaśūbhya uṇ* (U. Sū. 1-1 as read), the suffix *uṇ*; since it is *ñit*, *ājoñiti* [read *aco ñṇiti*] (Pā. Sū. 7-2-115 as read), *vṛddhi* for the *i*; *āy* substituted; the word *jāyu*; by the suffix's accent the final acute; nominative plural. *Yuvoḥ* — the word *yuṣmad*; with the genitive dual following, *sarve vidhayaś chandasi vikalpyante*, so *oṣi ca* [*yuvāvau dvivacane*; compare *yuṣmado yuvādeśa*] — *etva* does not come; the *yatva* does not occur; *pararūpa* by Vedic usage. *Cekite* — root *kita jñāne*; *dhātor ekāco halādeḥ kriyāsamabhihāre yaṅ* (Pā. Sū. 3-1-22 as read), *yaṅ* [as read: *yaj*]; since the sense of the present is meant, *chandasi luṅlaṅliṭaḥ* (Pā. Sū. 3-4-6 as read), after the *yaṅanta*, *liṭ*; since *yaṅ* is *ñit*, the middle-voice suffix comes; *liṭasthaḥ* [*litaḥ taṅo*…] (Pā. Sū. 3-4-81 as read), *iś* substituted for *ta*; *ātaś ca*…, *tiṅ* gets the *ārdhadhātuka* name; *sanyaṅoḥ* (Pā. Sū. 6-1-9 as read), doubling of the first single-vowel part of the *yaṅanta*; for the reduplicative syllable, *halādiśeṣa*; *guṇo yaṅluk oḥ* (Pā. Sū. 7-4-82 as read), *guṇa* for the reduplicative syllable; *cutva*; then, in the *liṭ*, first person singular [on the stem *cekitya*], *liṭas tajhayor eśirec* (Pā. Sū. 3-4-81 as read), *eśa*-substitution; since *anabhyāsasya* is stated, [with] prohibition of doubling in *liṭ*, doubling does not occur again; for the sake of that, *ato lopaḥ* (Pā. Sū. 6-4-48 as read), elision of the *a* of *yaṅ*; *yasya halaḥ* (Pā. Sū. 6-4-49 as read), elision of the *y*; the form *cekite*; *tiṅanta nighāta* accent. *Yat* — the word *yad*; with the third case singular following, *supāṃ sulug* (Pā. Sū. 7-1-39 as read), *luk* for it. *Vahathaḥ* — root *vaha prāpaṇe*; *laṭ*, second person dual; since the word *yat* is connected, *nighāta* does not occur; as the *lasārvadhātuka* follows after *upadeśa*, it is *anudātta*, so the root's accent remains. ‖ 3 ‖
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.4)** *(the Saṃhitā begins at the foot of this page and is concluded on p. 466)*
 
@@ -11412,6 +11547,8 @@ In this Ṛk the word *gharma* is explained as *gharmadhug iti yājñikāḥ* �
 
 *Yāsiṣṭam* — root *yā prāpaṇe*; *laṅ*? [as printed *luṅ*], second person dual; *tasthasthamipāṃ tāṃtamtāmaḥ*, *tam* substituted; *yamaramanamātāṃ sak ca* (Pā. Sū. 6-2-53 as read), the augment *sak* for the root; in the *luṅ*, for the *cli* that has come the *sic*, *iṭ* [augment]; *ādeśapratyayayoḥ* (Pā. Sū. 8-3-59 as read), *ṣatva* of the *s* of *sic*; on that account the *ṭ* of the suffix becomes *ṭh*; *bahulaṃ chandasy amāṅyoge 'pi* (Pā. Sū. 6-4-75 as read), the augment *aṭ* does not occur; the form *yāsiṣṭam*; because it stands at the beginning of a pāda, no *nighāta*; by the suffix's accent the final acute. *Vijenyam* — *vijana* is a distant place; "what exists in *vijana*" is *vijenyam*; *bhave chandasi* (Pā. Sū. 4-4-110 as read), the suffix *yat*; by Vedic usage *eṇ* [for *a*]; since the suffix is *tit*, *tit svaritam* (Pā. Sū. 6-1-185 as read), the *svarita* accent. *Divodāsāya* — *divodāsādīnāṃ chandasy upasaṅkhyānam* (Pā. Sū. 6-2-21-1), the former member's initial acute. ‖ 4 ‖
 
+#### Ṛk 5
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.5)**
 
 > यु॒वोर॑श्विना॒ वपु॑षे युवा॒युजं॒ रथं॒ वाणी॑ येमतुरस्य॒ शर्ध्य॑म् ।
@@ -11503,6 +11640,8 @@ In this Ṛk the word *gharma* is explained as *gharmadhug iti yājñikāḥ* �
 ---
 
 ### Printed p. 474  (PDF 494; header "Maṃ. 1 A. 17 Sū. 119")
+
+#### Ṛk 6
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.6)**
 
@@ -11608,6 +11747,8 @@ In this Ṛk the word *gharma* is explained as *gharmadhug iti yājñikāḥ* �
 
 ### Printed p. 478  (PDF 498; header "Maṃ. 1 A. 17 Sū. 119")
 
+#### Ṛk 7
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.7)**
 
 > यु॒वं वन्द॑नं॒ निरृ॑तं जर॒ण्यया॒ रथं॒ न द॑स्रा कर॒णा समि॑न्वथः ।
@@ -11700,6 +11841,8 @@ In this Ṛk too the word *vipra* is used in the sense of 'wise'."
 
 *Grammar of Ṛk 7, concluded (noted briefly; sūtra numbers as read):* *Vipanyayā* — root *pana stutau*; *aśvāghasyāt* [as read; *āghasya*] (U. Sū. 4-551 [as read: 'ಉ. ಸೂ. ೪-೧೩೫']) — in the abstract sense the suffix *yat*; *yato 'nāvaḥ* (Pā. Sū. 6-1-213 as read), the initial acute is obtained, but by *vyatyaya* the final acute occurs; in the compound the *kṛdanta* hind-part keeps its natural accent; in the feminine, *ṭāp*; instrumental singular form. *Vidhate* — root *vidha vidhāne*; *tudādi*; in the sense of *laṭ*, *śatṛ*; *tudādibhyaḥ śaḥ* (Pā. Sū. 3-1-75 as read), *śa* vikaraṇa; since it is *ñit*, *guṇa* of the root's light penultimate does not occur; dative singular form; because *śatṛ* is *numrahita* [without *num*] and the case ending follows it, *śaturanumo nadyajādī* (Pā. Sū. 6-1-173 as read), the acute on the case ending. *Bhuvat* — root *bhū sattāyām*; *leṭ*, third person singular, the suffix *tip*; *iteś ca lopaḥ pare* [*ita ś ca lopaḥ parasmaipadeṣu*] (Pā. Sū. 3-4-97 as read), elision of the *i*; *leṭo 'ṭāṭau* (Pā. Sū. 3-4-94 as read), the augment *aṭ*; *bahulaṃ chandasi*, *luk* for *śap*; *bhūsuvos tiṅi* (Pā. Sū. 7-3-88 as read), since the prohibition of *guṇa* of the root's *u* occurs, *ajiknudhātubhruvām* (Pā. Sū. 6-4-77 as read), *uvaṅ* substituted; *tiṅanta nighāta* accent. ‖ 7 ‖
 
+#### Ṛk 8
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 98.8)**
 
 > अग॑च्छतं॒ कृप॑माणं परा॒वति॑ पि॒तुः स्वस्य॒ त्यज॑सा॒ निबा॑धितम् ।
@@ -11785,6 +11928,8 @@ In this Ṛk too the word *vipra* is used in the sense of 'wise'."
 ### Printed p. 486  (PDF 506; header "Maṃ. 1 A. 17 Sū. 119")
 
 *Grammar of Ṛk 8, concluded (noted briefly; sūtra numbers as read):* *Svarvatīḥ* (continued) — becomes *r*-final; when "*svar asya asti*" is intended, *tad asyāsty asmin* (Pā. Sū. 5-2-94 as read), the suffix *matup*; *chandasīraḥ* (Pā. Sū. 8-2-15 as read), *v* for the *m* of *matup*; in the feminine, since it is *ugit*, *ugitaś ca* (Pā. Sū. 4-1-6 as read), *ṅīp*. *Ūtīḥ* — root *ava rakṣaṇe*; in the abstract sense, *ktic ktau ca saṃjñāyām* (Pā. Sū. 3-3-174 as read), the suffix *ktic*; *jvaratvarasrivyaviramavām* (Pā. Sū. 6-4-20 as read), *ūṭ* for the *v* and the penultimate; the form *ūti*; the final acute. *Abhiṣṭayaḥ* — the prefix *abhi*; root *iṣu icchāyām*, *tudādi*; in the abstract sense, *striyāṃ ktin* (Pā. Sū. 3-3-94 as read), the suffix *ktin*; since it is *kit*, *guṇa* of the root's light penultimate does not occur; by *ṣṭutva*, *ṭa* for the *t* of the suffix; *abhi* + *iṣṭi*, since it is read in the *śakandhvādi* group, *śakandhvādiṣu pararūpaṃ vācyam* [as read], *pararūpa*; nominative plural form. ‖ 8 ‖
+
+#### Ṛk 9
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.9)**
 
@@ -11925,6 +12070,8 @@ and (Sanskrit as printed, small type, continuing on p. 489):
 
 ### Printed p. 492  (PDF 512; header "Maṃ. 1 A. 17 Sū. 119")
 
+#### Ṛk 10
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 119.10)**
 
 > यु॒वं पे॒दवे॑ पुरु॒वार॑मश्विना स्पृ॒धां श्वे॒तं त॑रु॒तारं॑ दुवस्यथः ।
@@ -12005,7 +12152,7 @@ and (Sanskrit as printed, small type, continuing on p. 489):
 
 ---
 
-## Sūkta 120 — *kā rādhaddhotrāśvinā* (printed pp. 495–?)
+## Sūkta 120 (Maṇḍala 1)
 
 **Heading (Kannada):** "nūra ippattaneya sūktavu" — "the hundred-and-twentieth Sūkta."
 
@@ -12038,7 +12185,8 @@ and (Sanskrit as printed, small type, continuing on p. 489):
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—२२, २३ ॥
 *Number of Ṛks in the sūkta:* 12. *Ṛṣi:* Kakṣīvān Dairghatamasa Auśija. *Devatā:* Ṛks 1–11 the Aśvins; Ṛk 12 Duḥsvapnanāśana (destruction of bad dreams). *Chandas:* 1 Gāyatrī; 2 Kakubh; 3 Kāvirāṭ; 4 Naṣṭarūpī; 5 Tanuśirā; 6 (by syllables) Uṣṇik; 7 Viṣṭārabṛhatī; 8 Kṛti; 9 Virāṭ; 10–12 Gāyatrī. *(The numerals of the head-table were read as printed; those of the chandas list are the ones that match the Anuvāda of p. 496–497.)*
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.1)**
 
@@ -12130,6 +12278,8 @@ In this Ṛk, *pracetasaḥ* is explained, since it conveys *pravṛddhacetasa�
 
 *Joṣe* — root *juṣī prītisevanayoḥ*; in the abstract sense the suffix *ghañ*; on account of the suffix, *puganta-laghūpadhasya ca* (Pā. Sū. 7-3-86 as read), *guṇa* of the root's light penultimate; the form *joṣa*; since the suffix is *ñit*, *ñnityādir nityam* (Pā. Sū. 6-1-197 as read), the initial acute; locative singular form. *Kathā* — the word *kim*; *thā hetau ca chandasi* (Pā. Sū. 53-3-26 as read), the suffix *thā* in the sense of manner; *prāg diśo vibhaktiḥ* (Pā. Sū. 5-3-1 as read), the name *vibhakti* is obtained for it; *kimaḥ kaḥ* (Pā. Sū. 7-2-103 as read), *ka* substituted for *kim*; by the suffix's accent the final acute. *Vidhāti* — root *vidha vidhāne*; *tudādi*; *leṭ*, third person singular, the suffix *tip*; *leṭo 'ṭāṭau* (Pā. Sū. 3-4-94 as read), the augment *aṭ* for it; *tudādibhyaḥ śaḥ* (Pā. Sū. 3-1-77 as read), *śa* vikaraṇa; since *sārvadhātukam apit* makes the suffix *ṅit*, *guṇa* of the root's light penultimate does not occur; because it stands after an *ajanta*, *tiṅ atiṅaḥ* (Pā. Sū. 8-1-28 as read), the *nighāta* accent. *Aprācetāḥ* — *prakṛṣṭaṃ ceto yasya asau pracetāḥ*; root *citī saṃjñāne*; the *auṇādika* suffix *asun*; *na pracetāḥ aprācetāḥ*; *tatpuruṣe tulyārthatṛtīyā…* (Pā. Sū. 6-2-2 as read), the *avyaya* former member keeps its natural accent. ‖ 1 ‖
 
+#### Ṛk 2
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.2)**
 
 > वि॒द्वांसा॒विद्दुरः॑ पृच्छे॒दवि॑द्वानि॒त्थाप॑रो अचे॒ताः ।
@@ -12213,6 +12363,8 @@ he explains. Durgācārya (the commentator on the Nirukta) explains it as *ākra
 ---
 
 ### Printed p. 505  (PDF 525; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 3
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.3)**
 
@@ -12302,6 +12454,8 @@ and the author of the *vṛtti* explains *manma* as *mananīyam arthajātam*. In
 
 *Grammar of Ṛk 3, concluded (noted briefly; sūtra numbers as read):* *Dayamānaḥ* (continued) — since *śap* is *pit*, it is *anudātta*; since the *lasārvadhātuka* (*śānac*) stands after *upadeśa*, *tāsyanudāttetṅidadupadeśāl lasārvadhātukam anudāttam* (Pā. Sū. 6-1-186 as read) makes it *anudātta*, so the root's accent remains. *Yuvākuḥ* — *yuvāṃ kāmayate iti yuvākuḥ*; by the statement *mitadrvādibhya upasaṅkhyānam* (Pā. Sū. 32-180-1 vārttika as read), the suffix *ḍu*; when *kam* + *u* [is formed], by the strength of *ḍit*, elision of the *ṭi* [of the base]; though a case ending follows, by *vyatyaya*, *yuvāvau dvivacane* (Pā. Sū. 7-2-92 as read), *yuva* substituted up to *ma*, and *ā*. Or: root *yu miśraṇāmiśraṇayoḥ*; the *auṇādika* suffix *kāku*; since it is *kit*, *guṇa* does not occur; *uvaṅ* substituted; by the suffix's initial acute the *ā* of the suffix gets the acute. ‖ 3 ‖
 
+#### Ṛk 4
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.4)**
 
 > वि पृ॑च्छामि पा॒क्या॒३॒॑ न दे॒वान्वष॑ट्कृतस्याद्भु॒तस्य॑ दस्रा ।
@@ -12373,6 +12527,8 @@ and the author of the *vṛtti* explains *manma* as *mananīyam arthajātam*. In
 ### Printed p. 511  (PDF 531; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
 *Vaṣaṭkṛtasya* — root *ḍukṛñ karaṇe*; the suffix *kta*; since *vaṣaṭ* is read in the *ūry-ādi* group, *ūryādicviḍācaś ca* (Pā. Sū. 1-4-61 as read), it gets the *gati* name; *gatir anantaraḥ* (Pā. Sū. 62-49 as read), the *gati* keeps its natural accent; the *udātta* [of the *gati*] is the initial acute. *Pātam* — root *pā pāne*; *loṭ*, second person dual; *bahulaṃ chandasi*, *luk* for *śap*, so [the substitution] *piba* does not occur; because it stands at the beginning of a pāda, no *nighāta*; by the suffix's accent the final acute. *Sahyasaḥ* — *sahate abhibhavati anena iti sahaḥ balam*; root *ṣaha marṣaṇe*; *sarvadhātubhya asun* (U. Sū. 4-189 as read), the suffix *asun*; "*sahaḥ asya asti iti sahasvī*": *asmāyāmedhāsrajo viniḥ* (Pā. Sū. 5-2-121 as read), the suffix *vin* in the sense of *matup*; when "one who has it in excess, *sahasvī*" is intended, *dvivacanavibhajyopapade tarabīyasunau* (Pā. Sū. 5-3-57 as read) [with *atiśāyane tamabiṣṭhanau*], the suffix *īyasun*; *vinmator luk* (Pā. Sū. 5-3-65 as read), *luk* for *vin* when *īyasun* follows; by Vedic usage elision of the *ī*. *Rabhyasaḥ* — root *rabha rābhasye*; *rābhasya* means readiness to start a work (the start of a task); as before, the suffix *asun*; by Vedic usage, *vṛddhi* of the initial; elision of the *vin* in the sense of *matup*; elision of the *ṭi*; elision of the *ī* of *īyasun*; since it is *nit*, the initial acute. ‖ 4 ‖
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.5)**
 
@@ -12454,6 +12610,8 @@ and the author of the *vṛtti* explains *manma* as *mananīyam arthajātam*. In
 
 *(…concluded)* "… *guṇa* [of the light penultimate]; *lopas ta ātmanepadeṣu* (Pā. Sū. 7-1-49 as read), elision of the *t* of the suffix; since the word *yat* is connected, no *nighāta*; since the *lasārvadhātuka* is *anudātta*, the root's accent remains. *Vācā* — *sāvekācas tṛtīyādir viḥ* (Pā. Sū. 6-1-168 as read), the acute on the case ending. *Iṣayuḥ* — root *iṣa gatau*; "*iṣyati gacchati iti iṣam annam*"; the root has *ik* as a penultimate, so *igupadhajñāprīkiraḥ kaḥ* (Pā. Sū. 3-1-135 as read), the suffix *ka*; since it is *kit*, *guṇa* does not occur. Or: root *iṣu icchāyām*; "*iṣyate sarvaiḥ prāṇibhiḥ iti iṣam annam*"; by *vyatyaya*, the agent suffix in the passive sense; "*iṣam ātmana icchati*" — *iṣayati*: *supa ātmanaḥ kyac* (Pā. Sū. 3-1-8 as read), the suffix *kyac*; *na cchandasy aputrasya* (Pā. Sū. 7-4-35 as read), the lengthening etc. do not come; after the *kyajanta*, in the agent sense, *kyāc chandasi* (Pā. Sū. 3-2-170 as read), the suffix *u*; *ato lopaḥ*, elision of the *a* of *kyac*; by the suffix's accent the final acute; when *pra* + *iṣayuḥ*, in the Saṃhitā, *prādūhoḍhodhyeṣaiṣyeṣu vṛddhir vaktavyā* (Pā. Sū. 6-1-89 vārttika as read), *vṛddhi* arises. ‖ 5 ‖
 
+#### Ṛk 6
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.6)**
 
 > श्रु॒तं गा॑य॒त्रं तक॑वानस्या॒हं चि॒द्धि रि॒रेभा॑श्विना वाम् ।
@@ -12523,6 +12681,8 @@ and the author of the *vṛtti* explains *manma* as *mananīyam arthajātam*. In
 ---
 
 ### Printed p. 519  (PDF 539; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.7)**
 
@@ -12599,6 +12759,8 @@ and the author of the *vṛtti* explains *manma* as *mananīyam arthajātam*. In
 ### Printed p. 522  (PDF 542; header "Maṃ. 1 A. 17 Sū. 120")
 
 *Grammar of Ṛk 7, concluded (noted briefly; sūtra numbers as read):* *Nirataṃsatam* (continued) — since it is *udātta* [the augment *aṭ*], it has the initial acute; since it stands after *udātta* at the end of a finite verb, *tiṅo gotrādīni* … [as read: *tiṅ ca udāttavati* (Pā. Sū. 8-1-71 as read)], the *nighāta* accent for the *gati* (*nir*). *Tā* — *supāṃ sulug* (Pā. Sū. 3-1-39 as read), *ā* for the case ending. *Sugopā* — root *gupū rakṣaṇe*; since it is in the *pacādi* group, the suffix *ac*; *pugantalaghūpadhasya ca*, *guṇa* of the root's light penultimate; as before, *ā* for the case ending; the final acute. *Syātam* — root *asa bhuvi*; *vidhiliṅ*, second person dual, *tam* substituted; *śnasor allopaḥ* (Pā. Sū. 6-4-111 as read), elision of the *a* of the root; *nighāta* accent. *Pātam* — root *pā rakṣaṇe*, *adādi*; *loṭ*, second person dual; since *tiṅ atiṅaḥ* (Pā. Sū. 8-1-28 as read), the [rule says] *atiṅaḥ* is a prohibition [? as printed], and since it comes after a finite verb, the *nighāta* does not occur; by the suffix's accent the final acute. *Aghāyoḥ* — when "*agham pareṣām icchati*" is meant, by the statement *chandasi pareccāyām api* [as read], the suffix *kyac* also in the sense of "wishing for others"; *aśvāghasyāt* (Pā. Sū. 7-4-37 as read), *ā* for the *a* before *kyac*; the *kyac*-final *aghāya* gets the *dhātu* name; *kyāc chandasi* (Pā. Sū. 7-2-170 as read), the suffix *u* after it; *ato lopaḥ* (Pā. Sū. 6-4-48 as read), elision of the *a* of *kyac*; by the suffix's accent the final acute; fifth singular form. ‖ 7 ‖
+
+#### Ṛk 8
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.8)**
 
@@ -12680,6 +12842,8 @@ Skandasvāmin gives a meaning somewhat different from what Sāyaṇa says:
 
 *Grammar of Ṛk 8, concluded (noted briefly; sūtra numbers as read):* *Aśiśvīḥ* (continued) — Or: root *śīṅ svapne*; *utsargaś chandasi* (Pā. Sū. 3-2-171-1), the suffix *kvi* (*kvin*); on that account doubling of the root; *hrasvaḥ* (Pā. Sū. 7-4-59 as read), shortening of the reduplicative syllable; *erānekācaḥ asaṃyogapūrvasya* (Pā. Sū. 6-2-2 as read), *yaṇ* substituted; by Vedic usage *vatva* [for the *anekāc* …]; as before, since it is a *nañ*-compound, the *nañ*-compound accent. ‖ 8 ‖
 
+#### Ṛk 9
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.9)**
 
 > दु॒ही॒यन्मि॒त्रधि॑तये यु॒वाकु॑ रा॒ये च॑ नो मिमी॒तं वाज॑वत्यै ।
@@ -12751,6 +12915,8 @@ Skandasvāmin gives a meaning somewhat different from what Sāyaṇa says:
 ### Printed p. 529  (PDF 549; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
 *(…concluded)* "… the variety of formations, because of their not being determined, the *avagraha* was not made at the time of the Pada-text; because it stands at the beginning of a pāda, no *nighāta*; by the suffix's accent the final acute. *Yuvākuḥ* — "*yuvāṃ kāmayante iti yuvākavaḥ*", root *kamu kāntau*; *mitadrvādibhya upasaṅkhyānam* (Pā. Sū. 32-180-1 vārttika as read), the suffix *ḍu*; since it is *ḍit*, elision of the *ṭi* of the root; though a case ending follows, by *vyatyaya*, *yuva* for *yuṣmad* up to *ma*; *ā* for the *a*; or: root *yu miśraṇāmiśraṇayoḥ*, the *auṇādika* suffix *kāku*; *uvaṅ* substituted; with *jas* following, *supāṃ sulug* (Pā. Sū. 3-1-39 as read), *luk* for it. *Rāye* — the word *rai*; with the dative singular following, *ā* for it (*rāyo halyam* — *āy*); *ūḍidaṃpadādyappumraidyubhyaḥ* (Pā. Sū. 6-1-171 as read), the acute on the case ending. *Mimītam* — root *māṅ māne śabde ca*; *juhotyādi*; *vyatyayo bahulam* (Pā. Sū. 3-1-85 as read), the *parasmaipada*; *loṭ*, second person dual, since *laṅ* … *tam* is substituted; *ślu* vikaraṇa; *ślau* (Pā. Sū. 6-1-10 as read), doubling of the root; *bhṛñām it* (Pā. Sū. 7-4-76 as read), *i* for the reduplicative syllable; *īhalyaghoḥ* (Pā. Sū. 6-4-113 as read), *ī* for the root's *ā*; *cavāyoge prathamā* (Pā. Sū. 8-1-59 as read), prohibition of *nighāta*, so by the suffix's accent the final acute. *Iṣe* — *sāvekācas tṛtīyādiḥ* (Pā. Sū. 6-1-168 as read), the acute on the case ending. ‖ 9 ‖
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.10)**
 
@@ -12832,6 +12998,8 @@ In these [passages] he explains the word *vāja* as 'food' and the word *vājin�
 
 ### Printed p. 532  (PDF 552; header "Maṃ. 1 A. 17 Sū. 120")
 
+#### Ṛk 11
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.11)**
 
 > अ॒यं स॑मह मा तनू॒ह्यते॒ जनाँ॒ अनु॑ ।
@@ -12898,6 +13066,8 @@ In these [passages] he explains the word *vāja* as 'food' and the word *vājin�
 
 ### Printed p. 535  (PDF 555; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
+#### Ṛk 12
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 120.12)**
 
 > अध॒ स्वप्न॑स्य॒ निर्वि॒देऽभु॑ञ्जतश्च रे॒वतः॑ ।
@@ -12954,7 +13124,7 @@ In these [passages] he explains the word *vāja* as 'food' and the word *vājin�
 
 ---
 
-## Sūkta 121 — *kad itthā nṝḥ pātram* (printed pp. 537–?)
+## Sūkta 121 (Maṇḍala 1)
 
 ### Printed p. 537  (PDF 557; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
@@ -12975,7 +13145,8 @@ In these [passages] he explains the word *vāja* as 'food' and the word *vājin�
 ॥ अष्टक—१ ॥ अध्याय ८ ॥ वर्ग—२४, २५, २६ ॥
 *Number of Ṛks in the sūkta:* 15 *(printed "१५")*. *Ṛṣi:* Kakṣīvān Dairghatamasa Auśija. *Devatā:* the Viśvedevas or Indra. *Chandas:* Triṣṭubh.
 
-### Ṛk 1
+
+#### Ṛk 1
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.1)**
 
@@ -13066,6 +13237,8 @@ the word *kat* conveys 'when'. *Nṝn* = *manuṣyāṇām asmākaṃ manuṣyā
 ### Printed p. 542  (PDF 562; header "Maṃ. 1 A. 18 Sū. 121")
 
 *Grammar of Ṛk 1, concluded (noted briefly; sūtra numbers as read):* *Kraṃsate* — root *kramu pādavikṣepe*; *vṛttisargatāyaneṣu kramaḥ* (Pā. Sū. 1-3-38 as read), here, since the sense is exertion, the middle voice; *leṭ*, third person singular; *leṭo 'ṭāṭau* (Pā. Sū. 3-4-94 as read), *aṭ*; *sib bahulaṃ leṭi* (Pā. Sū. 3-1-34 as read), *sip*; *naśchā…* *anusvāra* for the *m*; since it stands after an *ajanta*, the *nighāta* accent. *Yajatraḥ* — root *yaja devapūjāsaṅgatikaraṇadāneṣu*; *aminakṣiyajidhi…* (U. Sū. 3-385), the suffix *atra*; since it is *nit*, the initial acute. ‖ 1 ‖
+
+#### Ṛk 2
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.2)**
 
@@ -13177,6 +13350,8 @@ Skandasvāmin: "*vrāṃ varaṇīyāṃ menāṃ striyaṃ bhāryām aśvasya v
 
 *Dharuṇam* — root *dhṛñ avasthāne*; *dhārer ṇiluk ca*, the suffix *unan* after the *ṇijanta*; the *n* arising when *r* follows, *āṭ kuppvāṅnumvyavāye 'pi* (Pā. Sū. 8-4-2 as read), *ṇatva*; by the suffix's accent the *u* is acute. *Pruṣāyat* — root *pruṣa pluṣa snehanasecanapūraṇeṣu*, *kryādi*; *leṭ*, third person singular, *tip*; *itaś ca lopaḥ* (Pā. Sū. 3-4-97 as read), elision of the *i*; *leṭo 'ṭāṭau* (Pā. Sū. 3-4-94 as read), *aṭ*; *chandasi śāyajapi* [as read; Pā. Sū. 3-1-84], though *hi* does not follow, *śāyaj* [for *śnā*]; the form *pruṣāyat*; since it stands after an *ajanta*, *tiṅ atiṅaḥ* (Pā. Sū. 8-1-28 as read), the *nighāta* accent. *Naraḥ* — root *nṛ nayane*; *ṛdor ap* (Pā. Sū. 3-3-57 as read), the suffix *ap*; since it is from the word *bahula*, this occurs in the agent sense; *guṇa* of the *ṛ*, becomes *r*-final; since it is *pit*, anudātta, so the root's accent remains. *Svajām* — "*svasmāt jātā svajā*, [accusative] *tām*"; root *janī prādurbhāve*; the suffix *ḍa*; since it is *ḍit*, elision of the *ṭi* of the root; *gatikārakopapadāt kṛt*, the *kṛdanta* hind-part keeps its natural accent. *Cakṣata* — root *cakṣiṅ vyaktāyāṃ vāci*, *adādi*; *chandasi luṅlaṅliṭaḥ* (Pā. Sū. 3-426 as read), *laṅ* in the sense of the present; third person singular, *ta*; *bahulaṃ chandasi* (Pā. Sū. 2-4-73 as read), *luk* for *śap* does not occur; *bahulaṃ chandasy amāṅyoge 'pi* (Pā. Sū. 6-4-75 as read), the augment *aṭ* does not occur; the roots have many senses, so here it is used in the sense of seeing; since it stands after an *ajanta*, the *nighāta* accent. ‖ 2 ‖
 
+#### Ṛk 3
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.3)** *(begins at the foot of p. 547, concluded on p. 548)*
 
 > नक्ष॒द्धव॑मरु॒णीः पू॒र्व्यं राट् तु॒रो वि॒शामङ्गि॑रसा॒मनु॒ द्यून् ।
@@ -13260,6 +13435,8 @@ Skandasvāmin: "*vrāṃ varaṇīyāṃ menāṃ striyaṃ bhāryām aśvasya v
 *(Grammar of Ṛk 3, continued and concluded)* On this page the grammar of *rāṭ* (the causative sense is included), *turaḥ*, *viśām*, *takṣat*, *tastambhat*, *catuṣpade*, *naryāya* is completed as above, with the accent noted for each: *tastambhat* — *cañ* + doubling, *ṇeraniṭi* (Pā. Sū. 6-4-51) elision of *ṇi*, *cajoḥ…*; *dvipāde* — as *catuṣpade*, with *dvitribhyāṃ pāddanmūrdhasu bahuvrīhau* (Pā. Sū. 6-2-197 as read), the final acute (printed p. 552). ‖ 3 ‖
 
 ### Printed p. 552  (PDF 572; header "Maṃ. 1 A. 18 Sū. 121")
+
+#### Ṛk 4
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.4)**
 
@@ -13358,6 +13535,8 @@ Since *satyaṃ vā yajñaṃ vā* is explained (Ni. 4-19 [as read]), the word *
 ### Printed p. 556  (PDF 576; header "Maṃ. 1 A. 18 Sū. 121")
 
 *(The rest of the grammar of *nivartat* and *vaḥ* — *leṭ*, the augment *aṭ*, *guṇa*, *luk* of *cli*, *nighāta* — is completed on this page; no further word is treated.)*
+
+#### Ṛk 5
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.5)**
 
@@ -13463,6 +13642,8 @@ Since *satyaṃ vā yajñaṃ vā* is explained (Ni. 4-19 [as read]), the word *
 
 ### Printed p. 561  (PDF 581; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
+#### Ṛk 6
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.6)**
 
 > अध॒ प्र ज॑ज्ञे त॒रणि॑र्ममत्तु॒ प्र रो॑च्य॒स्या उ॒षसो॒ न सूरः॑ ।
@@ -13548,6 +13729,8 @@ Since *satyaṃ vā yajñaṃ vā* is explained (Ni. 4-19 [as read]), the word *
 ---
 
 ### Printed p. 566  (PDF 586; header "Maṃ. 1 A. 18 Sū. 121")
+
+#### Ṛk 7
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.7)**
 
@@ -13641,6 +13824,8 @@ Since *satyaṃ vā yajñaṃ vā* is explained (Ni. 4-19 [as read]), the word *
 
 *Grammar of Ṛk 7, concluded (noted briefly):* *rodhanā* (*rudhir āvaraṇe*, *lyuṭ ca*, Pā. Sū. 3-3-115; *yuvoranākau*, Pā. Sū. 7-1-1; neuter plural, *śer lopaḥ* by Pā. Sū. 61-70 as read) · *prabhāsi* (*bhā dīptau*, *laṭ*, *sip*; no *nighāta* because *yat* is connected) · *anarviśe* (*anasā viśati prāpnoti iti anarviṭ*; *viśa praveśane*, *kvip ca*, Pā. Sū. 3-2-76; *aharādīnāṃ patyādiṣūpasaṅkhyānam*, the *s* of *anas* becomes *r*; or *ṛ gatau*, *vic* in the passive; *na arviṭ*; *tatpuruṣe tulyārthatṛtīyā…*, Pā. Sū. 6-2-2, the *avyaya* former member keeps its accent; no *avagraha* in the Pada because the derivation is not clear) · *paśviṣe* (*iṣa gatau*, with the causative included; *kvip ca*; the *kṛdanta* hind-part keeps its natural accent) — sūtra numbers as read. ‖ 7 ‖
 
+#### Ṛk 8
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.8)**
 
 > अ॒ष्टा म॒हो दि॒व आदो॒ हरी॑ इ॒ह द्यु॑म्ना॒साह॑म॒भि यो॑धा॒न उत्स॑म् ।
@@ -13725,6 +13910,8 @@ Since *satyaṃ vā yajñaṃ vā* is explained (Ni. 4-19 [as read]), the word *
 
 *Grammar of Ṛk 8, concluded (noted briefly; sūtra numbers as read):* *yodhānaḥ* (*yudha saṃprahāre*; habit-sense, *tācchīlyavayovacanaśaktiṣu cānaś*, Pā. Sū. 3-2-129, *cānaś*; *śap*; *guṇa*; *citaḥ*, Pā. Sū. 6-1-163, final acute) · *mandinam* (*madi harṣe*; *idito num dhātoḥ*, Pā. Sū. 7-1-58; *ṇini* in the habit-sense; *mandin*; accusative singular) · *dukṣan* (*duha prapūraṇe*; *chandasi luṅlaṅliṭaḥ*, Pā. Sū. 3-4-6, *laṅ*; *jhi* → *ant*; *śala igupadhād aniṭaḥ ksaḥ*, Pā. Sū. 8-2-41, *ksa* for *cli*; *hodhaḥ*, *gha* for *h*; *ṣatva*; no augment) · *ādaḥ* (*ada bhakṣaṇe*, causative included; *laṅ*, *sip*, *itaś ca lopaḥ*; *ado jagdhiḥ* … [as read]; *āḍ ajādīnām*; *ru*, *visarga*). ‖ 8 ‖
 
+#### Ṛk 9
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.9)**
 
 > त्वमा॑य॒सं प्रति॑ वर्तयो॒ गोर्दि॒वो अश्मा॑न॒मुप॑नीत॒मृभ्वा॑ ।
@@ -13800,6 +13987,8 @@ Since *satyaṃ vā yajñaṃ vā* is explained (Ni. 4-19 [as read]), the word *
 ### Printed p. 578  (PDF 598; header "Maṃ. 1 A. 18 Sū. 121")
 
 *Grammar of Ṛk 9, concluded (noted briefly):* *anantaiḥ* (*na vidyate antaḥ yeṣāṃ*; *nañsubhyām*, Pā. Sū. 6-2-172, final acute) · *pariyāsi* (*yā prāpaṇe*, *laṭ*, second singular; no *nighāta* because *yatra* is connected, Pā. Sū. 8-1-30; *tiṅ ca udāttavati*, Pā. Sū. 8-1-71, the *gati* *pari* is wholly *anudātta*) · *vadhaiḥ* (*hana hiṃsāgatyoḥ*; *hanaś ca vadhaḥ*, Pā. Sū. 3-76, *ap* in the instrument sense with *vadha* substituted; *ato lopaḥ*; *anudāttasya ca yatrodāttalopaḥ*, Pā. Sū. 6-1-161; instrumental plural). ‖ 9 ‖
+
+#### Ṛk 10
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.10)**
 
@@ -13911,6 +14100,8 @@ In this Ṛk the word *śuṣṇa* means 'cloud' (Ni. 6-20 [as read]).
 
 *(Grammar page of Ṛk 10 completed above.)*
 
+#### Ṛk 11
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.11)**
 
 > अनु॑ त्वा म॒ही पाज॑सी अच॒क्रे द्यावा॒क्षामा॑ मदताामिन्द्र॒ कर्म॑न् ।
@@ -13996,6 +14187,8 @@ In this Ṛk the word *śuṣṇa* means 'cloud' (Ni. 6-20 [as read]).
 ---
 
 ### Printed p. 587  (PDF 607; header "Aṣṭaka 1, Adhyāya 8, Varga …")
+
+#### Ṛk 12
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.12)**
 
@@ -14086,6 +14279,8 @@ In this Ṛk the word *śuṣṇa* means 'cloud' (Ni. 6-20 [as read]).
 *(Grammar of Ṛk 12, continued, noted briefly)* *vahiṣṭhān* (*vaha prāpaṇe*, suffix *tṛc*; *hoḍhaḥ*, Pā. Sū. 8-2-31, *ḍha*; *ṣṭutva*, *lopa*; *sahivahor odavarṇasya*, Pā. Sū. 6-3-135, *o* for the root's *a*; *ḍho ḍhe lopaḥ*, Pā. Sū. 8-3-13, the former *ḍh* dropped; the word *voḍhṛ*; with the sense of exceeding, *tuśchandasi*, Pā. Sū. 5-3-59, *iṣṭhan*; *turiṣṭhemeyaḥsu*, Pā. Sū. 6-4-154, *tṛ* elided; the form *vahiṣṭha*; *ñnityādir nityam*, Pā. Sū. 6-1-197, initial acute) · *mandinam* (*madi harṣe*; *idito num dhātoḥ*, Pā. Sū. 7-1-58; *ṇini* in the habit-sense; accent on *i*) · *dāt* (*dudāñ dāne*, *luṅ*, *tip*; *itaś ca lopaḥ*; *gātisthāghupābhūbhyaḥ sicaḥ parasmaipadeṣu*, Pā. Sū. 2-4-77, *luk* of *sic*; no augment by Pā. Sū. 6-4-75; no *nighāta* because *yat* is connected) · *vṛtrahaṇam* (*hana hiṃsāgatyoḥ*; *brahmabhrūṇavṛtreṣu kvip*, Pā. Sū. 3-2-87, *kvip*; *iṇ-han-…*, Pā. Sū. 6-4-12 as read, no lengthening) · *pāryam* (*pāra tīra karmasamāptau*; *hetumati ca*, *ṇic*; *aco yat*, Pā. Sū. 3-1-97; *yato 'nāvaḥ*, Pā. Sū. 6-1-213) · *tataksa* (*takṣū tvakṣū tanūkaraṇe*; by *vyatyaya* a *liṭ* [first-person] ending *tha* in the second-person sense; *tiṅanta nighāta*). ‖ 12 ‖
 
 ### Printed p. 592  (PDF 612; header "Maṃ. 1 A. 18 Sū. 121")
+
+#### Ṛk 13
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.13)**
 
@@ -14179,6 +14374,8 @@ In this Ṛk the word *śuṣṇa* means 'cloud' (Ni. 6-20 [as read]).
 
 *(Grammar of Ṛk 13, concluded)* *prāsya* (*pra* + *asu kṣepaṇe*; *ktvā* → *lyap* by *samāse 'nañpūrve ktvo lyap*, Pā. Sū. 7-1-37; root accent remains) · *nāvyānām* (*nāvā tāryam nāvyam*; *naudvayodharmavisamūlamūlasīta…*, Pā. Sū. 4-491, *yat* in the sense 'to be crossed'; *vānto yi pratyaye*, Pā. Sū. 6-1-79, *āv*; *tit svaritam*, Pā. Sū. 6-1-155; genitive plural) · *avartayaḥ* (*vṛtu vartane*; *hetumati ca*, *ṇic*; *puganta-laghūpadhasya ca*, Pā. Sū. 7-3-86, *guṇa*; *laṅ*, *sip*; augment *aṭ*; *nighāta*) · *ayajyūn* (*yaja devapūjāsaṅgatikaraṇadāneṣu*; *auṇādika* suffix *yus*; *na yajyuḥ ayajyuḥ*; *tatpuruṣe tulyārthatṛtīyā…*, Pā. Sū. 6-2-2, the *avyaya* former member keeps its accent). ‖ 13 ‖
 
+#### Ṛk 14
+
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.14)**
 
 > त्वं नो॑ अ॒स्या इ॑न्द्र दु॒र्हणा॑याः पा॒हि व॑ज्रिवो दुरि॒ताद्॒भीके॑ ।
@@ -14270,6 +14467,8 @@ In this Ṛk the word *śuṣṇa* means 'cloud' (Ni. 6-20 [as read]).
 ### Printed p. 599  (PDF 619; header "Aṣṭaka 1, Adhyāya 8, Varga …")
 
 *(Grammar of Ṛk 14, concluded)* *durītāt* (*dus* + *iṇ gatau*; *niṣṭhā*, *kta*; final acute; fifth singular; *kṛdanta* hind-part keeps its natural accent in the compound) · *rathyaḥ* (*rathaḥ asya asti iti rathī*; *chandasīvanipau*, Pā. Sū. 5-2-109, *ī* in the sense of *matup*; *yaṇ* in the plural; the case ending *ā* following, *udāttasvaritayor yaṇaḥ svaritoʼnudāttasya*, Pā. Sū. 8-2-4, *svarita*) · *iṣe* (*sāvekācas tṛtīyādiḥ*, Pā. Sū. 6-1-168) · *yandhi* (*yama uparame*; *loṭ*, second singular, *sip*; *serhyapicca*, Pā. Sū. 3-4-87, *hi* for *sip*; *bahulaṃ chandasi*, *luk* of the vikaraṇa; *vā chandasi*, Pā. Sū. 6-4-88? as read, *hi* not *apit*; since it is *pit*, *sārvadhātukam apit* does not make it *ṅit*, and *ajiknuṃ* … by *anusvāra* and *parasavarṇa* the *m* becomes *n*; *nighāta*) · *śravase* (*śru śravaṇe*; *sarvadhātubhya asun*; *ñnityādir nityam*, Pā. Sū. 6-4-103; dative singular). ‖ 14 ‖
+
+#### Ṛk 15
 
 **॥ संहितापाठः ॥ — Saṃhitā-pāṭha (Ṛk 121.15 — the last Ṛk of the sūkta)**
 

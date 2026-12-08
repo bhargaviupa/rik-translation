@@ -432,8 +432,6 @@ The account of how the Aśvin deities made the husband of Sukanyā a youth, etc.
 
 ## Sūkta 137 (Maṇḍala 1)
 
-Om. Śrī. Homage to the Lord of the Gaṇas, Mahāgaṇādhipati. The prefatory verses salute Gajāsana (Gaṇeśa), at whose worship Vāgīśa (Brahmā) and the other gods become successful in all undertakings. They salute Vidyātīrtha-Maheśvara, whose breath is the Vedas and who from the Vedas made the whole world. They state that the Veda is Śiva and Śiva is the Veda, that Sadāśiva is the student of the Veda, and that therefore one should always recite the Veda itself with all effort.
-
 Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 11. The Second Adhyāya in the Second Aṣṭaka. The 137th Sūkta in the First Maṇḍala.
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)

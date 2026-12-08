@@ -1,10 +1,11 @@
 # Vol 17: structure report (rv structure)
 
-Units: 2946 (bhashya 441, bhavartha 440, english 441, grammar 1, intro 41, pada 441, pratipada 441, preface 1, samhita 441, vishesha 258)
+Units: 2947 (bhashya 441, bhavartha 440, english 441, grammar 1, intro 41, mandala 1, pada 441, pratipada 441, preface 1, samhita 441, vishesha 258)
 
 ## Read from the Kannada file
 - Sanskrit blocks: 1550
 - bracketed lines of the Kannada file (not original text): 448
+- introductions to a Maṇḍala inside the volume (one unit each): 1
 - label bhashya: 483
 - label bhavartha: 440
 - label english: 441
@@ -14,7 +15,7 @@ Units: 2946 (bhashya 441, bhavartha 440, english 441, grammar 1, intro 41, pada 
 - label samhita: 441
 - label vishesha: 258
 - labels restored from the corrections list (data/source_fixes.tsv): 2
-- pages: 1007
+- pages: 1008
 - parts before the first sūkta heading joined to its introduction: 1
 - running heads: 997
 - stray lines removed (record: review/stray_lines_removed.tsv): 42

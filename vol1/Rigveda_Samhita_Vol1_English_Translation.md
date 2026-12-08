@@ -2,7 +2,7 @@
 
 ## Preface (ಮುನ್ನುಡಿ) — Pages i–iii (PDF pages 6–8)
 
-### Page i
+### Printed p. i
 
 There is no doubt that, in any country, the development of language and literature, and the composition of excellent, mature-class texts, produce a significant impact on the conduct and civilization of that country's people. The advancement of language itself is a hallmark of the progress of a nation's civic life. No other language has as many advanced treatises as Sanskrit does in poetry, drama, Vedanta, grammar, the arts, music, logic, and Mimamsa. Moreover, a large portion of Sanskrit texts are independent works — composed on their own without depending on another text — not translations from other languages. In earlier times such texts were in circulation, and the country had many traditional scholars devoted to them.
 
@@ -12,7 +12,7 @@ About a hundred years ago, after India came under English rule, peace was establ
 
 It was at such a time — when our own people, unable to understand our own texts, viewed them with indifference — that many German, French, and English scholars, with great effort, studied Sanskrit (a foreign language to them) systematically and revealed the greatness of Sanskrit texts to the world. Our people, who until then had been in a state of slumber, were awakened by the publications and research of these Western scholars, grew curious to know the importance of their own texts, and began to study Sanskrit in a new way. From then on, Sanskrit study received special recognition, and many texts that had lain tarnished in obscurity got the opportunity to come to light. The art of printing, which was just then developing and advancing
 
-### Page ii
+### Printed p. ii
 
 proved to be of great help to the publication of texts. Amid the study and research of Sanskrit texts, many German scholars — who took upon themselves the foundational and reverent task of researching Sanskrit texts of all kinds, going back to their most original and ancient forms — began, above all, to critically research and print the Vedas. Several Veda-related texts were first printed in Germany itself. Many scholars devoted their entire lives to the research and publication of just one or two texts. Foremost among such scholars was the German scholar Max Müller. He is said to have spent the greater part of his life — some 50 years — researching and printing the Rigveda. Government support for Vedic studies was minimal; even so, many Western scholars, out of pure scholarly enthusiasm, undertook new research and rendered great service to their own countries through new publications. That a single text's research should take some 50 years to complete shows how immense the scale of such work can be. For this reason, it is a welcome sign that scholars of this country devoted to Sanskrit studies, Vedic studies, and research work are increasing in number.
 
@@ -20,13 +20,13 @@ Examining the state of the country closely in the present context, Sanskrit know
 
 It was Max Müller who first printed the Rigveda together with Sayana's commentary; in this first printing and research effort he received the generous support of the East India Company. This first printing and research took 24 years, as the scholar himself has said. Building on this, further corrections and research were undertaken, and — having gathered materials thoroughly — a second edition, supported by the Maharaja [of Vijayanagara/a royal patron], brought together all available manuscript copies and, printing the complete text handsomely, made it available equally to all people as a public service.
 
-### Page iii
+### Printed p. iii
 
 Considering this earlier printing, it is well known that Max Müller and the Maharaja patron of that time together bore responsibility for this undertaking on behalf of the people. With the help of these two figures, Vedic scholarship progressed considerably beyond its earlier state — yet the present extent of that progress still leaves room for concern, which is a source of some regret. Working diligently and selflessly, only those scholars fortunate enough to receive royal or patron support were able to accomplish such significant work. In just this way, the great scholar and Vedic authority Sri Madhvacharya, together with his brother Sayanacharya, under royal patronage, composed a commentary covering the meaning of the Vedas for the benefit of scholars. Sayanacharya in particular, being versed from childhood in the Veda, grammar, Mimamsa, Shrauta, Vedanta, and related disciplines, undertook — with the assistance of several eminent scholars — the great task of composing commentaries on all four Vedas, rendering them in clear, accessible language for all, a work of great public service. The texts he composed remain, to this day, proof of his scholarly dedication to public benefit. Even where his commentary is unavailable elsewhere, there has been little difficulty in grasping the Veda's meaning — a measure of how far-reaching his contribution has been.
 
 Even so, not everyone well-versed in Sanskrit can readily grasp the Veda's meaning unaided; and given that, only a fortunate few in the Kannada-speaking land who sought Vedic knowledge — grounded in the eternal foundation of dharma, inclined toward learning, and devoted to divinity — could turn to Sri Jayachamarajendra Wodeyar Bahadur (K.C.B., K.C.S.I.), the most eminent Maharaja, who, with the outlook of a great benefactor, undertook the foremost task of publishing Vedic texts — including the ancient, foundational Rigveda — together with Sayana's commentary, the meaning of the shruti texts, grammatical notes, and detailed annotations for scholarly review, rendered in clear style for ordinary readers, and handsomely printed, bringing to the people a trustworthy work of scholarship. Such a vast and beneficial undertaking would not have been possible for an ordinary person; it is known to all that only a great king devoted to dharma could accomplish it. Though many points of scholarly debate and deep philosophical matters remain, no other language has, until now, undertaken and completed such an unprecedented endeavor. Partial renderings of the Veda's meaning — brief or elaborate — have appeared in Marathi, Bengali, Hindi, and other languages, but printing several complete parts together in this manner has remained incomplete elsewhere, whether for lack of financial resources, lack of public encouragement, or other reasons — which is regrettable. Whichever language achieves such an unprecedented, complete undertaking in its own tongue should count it as great fortune — and no other language has yet achieved as complete a rendering of the Veda's meaning with such thoroughness. For this good fortune, and for making Kannada literature flourish and advance in every direction before the world, nothing more needs to be said in praise of the noble endeavor of our great benefactor, the Maharaja.
 
-### Page iv
+### Printed p. iv
 
 In Sanskrit texts, no other works hold a place as foremost as the Vedas. Whether one considers grammar, Mimamsa, literature, Vedanta, or any such discipline, all of them are ultimately grounded in the Vedas. As for why the Vedas are spoken of as four: examined from a discerning standpoint, all the Vedas together form essentially one body of work; even so, it is proper to treat them as four separate divisions of that one work, under the names Rigveda, Yajurveda, Samaveda, and Atharvaveda — much as a single text may rightly contain many chapters on different subjects.
 
@@ -34,7 +34,7 @@ Considered this way, the Rigveda's core mantras form the foundational verses of 
 
 From this description, the compilation collectively called "the Vedas" may be understood as one body of work discussing four distinct subject-divisions. But since each of these four divisions is, in its own right, an independent subject, it has become customary to speak of them as four separate Vedas. According to the proper method of Vedic study, one should ideally study all four Vedas. Where that is not feasible, one should at least begin self-study and, within the time available, study the Vedas in due proportion — for studying only one Veda does not allow full knowledge of the subjects discussed across all of them. Since a human lifespan is ordinarily not more than 100 years, and in these times formal education is not organized so that students can undertake the study of the four Vedas, the Vedangas, and the Dharmashastra texts systematically from childhood, it has become common for followers of a given branch (shakha) merely to study their own single branch superficially, for form's sake rather than genuine mastery. In this way, the tradition of Vedic learning, as originally ordered by the sages, has been steadily declining generation after generation — and that decline continues even today.
 
-### Page v
+### Printed p. v
 
 For general/public benefit, among those who directly undertook to explain the Rigveda's meaning, the sage Yaska was foremost. As he belonged to a very ancient period, his exact date cannot be fixed with certainty, but by any reckoning his work is reckoned to be no less than roughly three thousand years old. This suggests that even in his time, the Veda's meaning was evidently not easily accessible to people in general — which is itself telling, given the antiquity involved. It appears from his own text that several sages had directly engaged in explaining Vedic meaning even before him, though since the names of those earlier works are not known to us, nothing definite can be said about them.
 
@@ -44,7 +44,7 @@ I have already discussed, in the introductory section (Peetika-prakarana) of 25 
 
 Venkatamadhava's commentary, by contrast, is quite detailed, offering word-by-word (pratipada) explanations and addressing grammar and Mimamsa matters as needed, rather than giving only a terse gloss. Because of this thoroughness, Vedic study has been made considerably easier with the help of this one commentary; its style is close in spirit to Sayana's. Having carefully examined, compared, and corrected this text — with extensive notes and explanations — a scholar (Dr. Swaroop) printed and published it in four parts.
 
-### Page vi
+### Printed p. vi
 
 Among the commentaries currently in use, Sayana's commentary is by far the foremost. In it, with the aid of etymological analysis, ancillary sciences, ancient historical context, Nirukta, grammar, Chandas, the Shrauta-sutras, and Mimamsa, each mantra is explained with detailed critical discussion, together with its ritual application (viniyoga) and its connection to sacrificial procedure — all treated at great length, though the language itself is somewhat difficult. Following context, he supports his interpretations with authoritative citations drawn from the four Vedas, the Brahmanas, the Upanishads, the Nirukta, the Shrauta-sutras, Panini's grammar, Jaimini's Purva-Mimamsa, and similar texts, arguing consistently and reasonably throughout.
 
@@ -56,7 +56,7 @@ For this reason, in undertaking this Kannada rendering of the Rigveda, I have ma
 
 **(1)** At the beginning of the book, in the introductory section (Peetika), I have gathered and discussed, in the 25 chapters of the introduction called Purva-peetika, many subjects that a reader ought to know beforehand for the sake of Vedic understanding, compiled from numerous rare texts and their research, along with a general overview. Reading this introduction should leave no doubt or uncertainty about fully and correctly understanding matters relating to Vedic discussion.
 
-### Page vii
+### Printed p. vii
 
 **(2)** *The Bhashya-bhumika of Sayana's Rigveda commentary* — this introduction, written by Sayanacharya himself at the start of his commentary, establishes, with the help of Jaimini's Purva-Mimamsa, many deep points of Vedic discussion through logical reasoning and proof, and is essential reading for any serious student of the Veda. Through it, one comes to understand clearly the proper method of interpreting Vedartha, and where there is no room for misinterpretation — resolving doubtful and unclear points with precision.
 
@@ -76,7 +76,7 @@ For this reason, in undertaking this Kannada rendering of the Rigveda, I have ma
 
 **(10)** Explanations of special or particular meanings (Visheshartha) are given only where relevant, in the notes for that specific context.
 
-### Page viii
+### Printed p. viii
 
 **(11)** As for further special topics — in the notes section for each mantra, I have included: the general meaning, the emotional/sentiment meaning, the specific meaning, differences from earlier commentaries, differences in the meaning of the same words as they occur in other mantras (read in context), matters relating to the deities, details connected with ritual (yajna) procedure, supporting citations from other Vedic or related texts, variant readings found in other commentaries, the views of other commentators, and the research and opinions of modern Western scholars, among other useful points, all discussed at length. This section also includes a good number of points that are the result of my own independent research.
 
@@ -95,7 +95,7 @@ Every mantra, then, carries the nine components described above. Anyone reading 
 5. Taittiriya Samhita — with Bhatta Bhaskara's commentary
 6. Maitrayani Samhita
 
-### Page xi (bibliography, continued)
+### Printed p. xi
 
 7. Rigveda Samhita Parishishta
 8. Rigveda Samhita Anukramani
@@ -158,7 +158,7 @@ Every mantra, then, carries the nine components described above. Anyone reading 
 
 In carrying out this work of composition, it is my duty to gratefully and dutifully acknowledge the help received from the many scholars and learned persons named above.
 
-### Page x
+### Printed p. x
 
 At the unified pitha (Ekapeetha) of Karnataka, in the great and momentous cause of propagating dharma, presides the illustrious Jagadguru of the Shilpasiddhanta [sculptor-tradition] lineage — an embodiment of great learning — who occupies the throne of the Sri Sri Siddalingaswamigalu matha [names approximate from the scan; this appears to be the same pontiff pictured in the frontispiece]. His Holiness has made the whole of Bharata the field of his good works, and stands as the very foundation of true dharma (sanmarga) and scriptural authority. Holding that the eternal dharmas must be upheld and the Veda treated as the foremost, foundational authority — and that right conduct must be determined according to scriptural injunction, with the fruit of one's actions depending on rightly grasping that meaning — His Holiness, moved by deep compassion for people everywhere and by concern that the Veda, being difficult of access, should be made easy for all to understand, undertook this sacred task after long deliberation.
 
@@ -166,7 +166,7 @@ In accomplishing this, he received the support of many eminent teachers, statesm
 
 This work, now begun, will be published in about 25 parts of 1000 pages. The present part contains the introductory section (Purva-peethika); the parts that follow will present the essential meaning of the mantras of the four Vedas, keeping the treatment focused and free of excessive elaboration.
 
-### Page xi (closing of the Preface)
+### Printed p. xi
 
 Having carried through this work of translation and publication for the all-round advancement of the Kannada language — with the encouragement of scholars devoted to Vedic learning, the general public, and Karnataka's own enthroned ruler, our benefactor Sri Jayachamarajendra Wodeyar Bahadur (K.C.B., K.C.S.I.) — we offer this prayer, with singular devotion, to the merciful and compassionate Lord, the very embodiment of the Veda (Vedapurusha): that He may graciously protect and preserve the health, prosperity, and lineage of the Maharaja, his royal family, and all his subjects.
 
@@ -234,7 +234,7 @@ The defining characteristics of the meters, with examples; the specific features
 **Chapter 13 — The Commentators on the Rigveda**
 Skandaswami, Narayana, Udgeetha, Haskyamalaka, Venkatamadhava — the distinguishing features and style of Venkatamadhava's commentary — other Rigveda commentators including Jayatirtha, Narasimha's commentary, Raghavendra Yati's *Mantrartha Manjari*, Atmananda, and Sayana — Sayanacharya's own works, his Veda-commentaries and their introductions (bhashya-bhumikas) — an account of Sayanacharya's commentary — Ravana, Mudgala, Chaturvedaswami, Devaswami, Bhatta Bhaskara, Uvata, Haradatta. — p. 232
 
-### Page xvi
+### Printed p. xvi
 
 **Chapter 14 — The Commentators on the Yajurveda**
 The commentators of the Madhyandina branch — Shaunaka, Harisvamin, Uvata, Gauridhara Ravana, Mahidhara; the commentators on the Kanva Samhita — Sayanacharya, Anandabodha, Anantacharya, Kalanatha, Murarimishra, Halayudha, Adityadarshana, Devapala, and the son of Somananda; the commentators on the Taittiriya Samhita — Bhavaswami, Guhadeva, Bhatta Bhaskara Mishra, Kshura, Sayanacharya, Venkateshvara, Balakrishna, Haradatta Mishra, Shatrughna. — p. 261
@@ -257,7 +257,7 @@ The efforts of Western scholars toward interpreting Vedic meaning, and their res
 **Chapter 20 — The Method of Undertaking Vedic Study**
 The traditional (purvacharya) and modern Western (pashchatya) approaches followed in Vedic study. — p. 314
 
-### Page xvii
+### Printed p. xvii
 
 **Chapter 21 — Various Topics Discussed in the Veda**
 Vedic viewpoints (Vaidika-mata); differences of opinion among scholars; and related matters. — p. 317
@@ -294,7 +294,7 @@ A critical examination of whether "the Veda" refers to one single, agreed text; 
 
 Concerning the question of whether some Vedic mantras carry no valid meaning at all, whether some carry doubtful or ambiguous meaning, and whether some refer to non-existent things — and the defense of the conclusions (siddhanta) reached on these points. — p. 369
 
-### Page xviii
+### Printed p. xviii
 
 A discussion of the defining characteristics of mantras; an examination of the relevant Mimamsa-sutras on this subject; the opposing position (purva-paksha) and the established conclusions (siddhanta). — p. 374
 
@@ -322,7 +322,7 @@ An examination of the "four connected topics" (anubandha-chatushtaya) needed to 
 
 A discussion of what use the Vedangas (auxiliary limbs of the Veda) serve for those without extraordinary aptitude, and whether and how they ought to be studied. — p. 546
 
-### Page xix
+### Printed p. xix
 
 Among the Vedangas, an examination of the definition, purpose, and related matters concerning the discipline of Shiksha (phonetics). — p. 547
 
@@ -364,7 +364,7 @@ Alphabetical index of the Rigveda mantras. — p. 717
 
 ---
 
-### Page xx — Key to Abbreviations
+### Printed p. xx
 
 The book's footnotes/citations use these standard abbreviations for the texts it cites:
 
@@ -413,19 +413,19 @@ The book's footnotes/citations use these standard abbreviations for the texts it
 
 > *That syllable (Om) which is declared at the very start of the Veda, and which stands established at the end of the Vedanta — that which, dissolving into its own source, remains supreme — that is Maheshvara (Shiva). The Veda is Shiva, and Shiva is the Veda; one devoted to the study of the Veda is Sadashiva himself. Therefore, with every effort, one should always recite the Veda.*
 
-### Page 1
+### Printed p. 1
 
 There is little need to dwell at length on just how essential it is to study the Vedas together with their meaning. For Indians — indeed, why single out Indians? — for anyone anywhere in the world who considers themselves civilized, studying the Veda with an understanding of its meaning is a foremost duty. However learned a person may be, however accomplished in the arts, if he has not understood the Veda even to some extent, his scholarship cannot be regarded as complete. This is because the Veda has served as the very foundation for the conduct, customs, and branches of learning such as music and literature, of civilized peoples down to the present day. It is true that there is a great difference between the ways of life of people who lived thousands of years ago and those of today's more refined societies. But even as people's conduct has gradually diversified over time, the Vedas — and the branches of learning that are their limbs and sub-limbs — have never failed to exert their influence on both ancient and modern human life. Understanding, through careful examination, how society and human life were in Vedic times, and how they gradually arrived at their present state, therefore requires that every human being undertake the study of the Veda together with its meaning.
 
 Gaining knowledge of historical matters, however, is not the only benefit of such study of these most ancient subjects. The Veda's important contents also hold a singular place with respect to both worldly and spiritual/transcendental matters, and in relation to the many ancient and modern schools of thought. Moreover, since Vedic Sanskrit holds a unique place among the world's languages, there exists no language older than it. It is far more ancient even than Greek, Latin, and other languages themselves considered ancient. Many of the words used in the Vedas are still found today — with only slight variation — in those languages, as well as in various European languages such as German, and in ancient Persian. Being proficient in every discipline, the Veda stands as a veritable treasury of knowledge; no other language possesses a text of comparable antiquity. The Rigveda is the most ancient text in the entire world — a distinction no other text can claim.
 
-### Page 2
+### Printed p. 2
 
 The Rigveda holds this distinction for a further reason as well. Ordinarily, over the course of several centuries, even a single text tends to undergo gradual alteration, absorbing differences through interpolation, and it is common for material from later texts to become mixed into it, both in content and in literary style — in many instances even a poet's personal opinion creeps in unnoticed, quietly shifting the very purpose for which the text was composed. With the Veda, this has simply not happened. Even in that most ancient era, before any written script existed, the Veda was transmitted — strictly according to tradition — orally from father to son, from teacher to disciple, without corruption of any kind. In every generation, whether the one doing the teaching or the one doing the learning, it has been the practice, out of great vigilance, to preserve the pronunciation with a precision as unyielding as if fixed in stone, so that not even the smallest deviation could creep into the recitation. Because this discipline has been followed so meticulously across generations, the Vedic mantras stand today exactly as they were when the ancient sages first composed and recited them, subject to no change whatever. Not even a single syllable of this Veda has ever been changed — nothing added to restore a supposed loss, nothing removed, nothing combined in from elsewhere. It has been considered improper, even in this modern age, to rearrange or reinterpret it for convenience, deriving whatever meaning one wishes according to context. Even where the opinions of ancient sages differed from one another regarding the Veda, both the wording and the pronunciation received from the ancients have been recorded without distortion. Even where a word's meaning was doubtful, or a different meaning seemed more fitting to a particular scholar, no one altered the received wording to suit personal judgment. No reciter, merely on the strength of private opinion, carelessly altered even a single word and thereby broke with tradition. Because of this, it has remained possible for us to know with precision exactly what the ancient sages themselves intended. Both in ancient times and today, countless eminent scholars, pandits, and learned families have devoted their considerable intellectual powers to Vedic scholarship, putting this to use across innumerable texts.
 
 However, owing to the sheer difficulty of the subject, Sanskrit education — and serious engagement with Vedic study in particular — has not received the attention it deserves from Indians. Because many mistakenly regard Sanskrit as a "dead language," it is often dismissed without a second thought, and many say carelessly, "What is there in it?". Yet no other language possesses a literary treasury as rich as that of Sanskrit. Disciplines such as drama, literature, Vedanta, history, and the arts exist in Sanskrit in a way unmatched by any other tongue. For many thousands of years, great scholars, expending extraordinary intellectual effort, have composed innumerable unrivaled works in this language. All of these texts are original and of the highest excellence — and, ancient as they are, none surpasses the Vedic scriptures themselves in antiquity. For this reason, scholars from Western countries such as Germany, England, and America have, for many years, applied themselves with dedication to studying this language — foreign to them — in a rigorous, scholarly manner
 
-### Page 3
+### Printed p. 3
 
 and have come to know the greatness of these texts, and have brought it before the world with genuine enthusiasm. Many Western scholars have devoted a large share of their own lives to Vedic scholarship, publishing numerous works and helping the world understand just how useful and important Vedic learning truly is.
 
@@ -459,7 +459,7 @@ There is no end to the difficulty involved in a genuine critical study of Vedic 
 
 ---
 
-### Page 4
+### Printed p. 4
 
 Case-endings, gender-forms, and similar features found in the mantras are not always strictly bound by grammatical rule. Because of these and other complicating factors, arriving at a critical interpretation of the Vedic mantras is not an easy task.
 
@@ -497,7 +497,7 @@ The Taittiriya Brahmana states the same. Words appearing in its authoritative pa
 
 That is: longevity resides within it, or one obtains longevity by means of it — hence it is called Ayurveda. Dallana, the well-known commentator [on Sushruta], expresses the same view.
 
-### Page 6
+### Printed p. 6
 
 A certain consistency emerges from this. According to Sushruta and his commentator Dallana, the word is formed with the suffix *ghañ*, used both in an instrumental sense and in a locative sense. Dallana notes that the root *vid* carries four meanings: "to exist," "to know," "to gain," and "to deliberate" — and it is from these that Sushruta's commentators derive the etymology of "Veda." The Charaka Samhita similarly holds that because one comes to know longevity through it, it is Ayurveda; its commentator Chakrapani explains *āyu vindati* ("obtains longevity") as "reveals longevity" — hence Ayurveda. In short: *vid* means "to know," and "Veda" derives from this root.
 
@@ -505,7 +505,7 @@ In the Nāṭyaveda too, Abhinavaguptācārya writes: नाट्यस्य �
 
 Medhatithi, commenting on the Manu-smriti, explains along similar lines: that the meaning of dharma, unknowable by any other means, is known through this text — hence it is called "Veda." In the commentary on the Apastamba-paribhasha, Kapardisvami explains that the Vedas are so called because they make known the rites that give the bliss of liberation (moksha-sukha); and Haradatta likewise glosses it simply as *vedayati iti vedaḥ* — "that which makes known is called Veda."
 
-### Page 7
+### Printed p. 7
 
 In the introduction to his own Rigveda commentary, Dayananda Sarasvati writes as follows:
 
@@ -529,7 +529,7 @@ That is: whatever rites are not established by perception and the other means of
 
 It is, in truth, impossible to give a fully satisfactory single definition of "Veda." Even Sayanacharya, in the introduction to his own great commentary, acknowledges the difficulty of stating the Veda's defining characteristic with precision, concluding in the end that "Veda" means the collective totality of mantra and Brahmana together
 
-### Page 8
+### Printed p. 8
 
 as he states. But then — what exactly is "mantra"? What is "Brahmana"? Or, within the Veda, what portion actually counts as "mantra"? This too has long been debated and is not free of controversy; defining "mantra" is no easy matter. Sayanacharya determined that the statements used to direct the various priests in performing the acts of a yajna, together with sentences that take the form of praise addressed to deities, constitute the correct defining mark of "mantra" — everything else is termed "Brahmana." Two Mimamsa-sutras support this position, to the effect that such statements are called "mantra" in the Veda, and the remainder is called by the term "Brahmana."
 
@@ -537,7 +537,7 @@ Though mantra (Samhita) and Brahmana differ considerably in style, meter, and su
 
 In the most ancient period, only the Rigveda existed; the Yajurveda and other Vedas did not yet exist in their present form. In that era, Rigveda mantras alone were used both to invoke the gods and to make fire-offerings to them. To invoke a deity, a mantra called the *purōnuvākya* was recited; to direct the actual offering, a mantra called the *yājyā* was recited — both had to be Rigveda mantras; mantras from any other Veda would not do. Even the chants used in the Samagana — later designated as "Samaveda" mantras — were originally Rigveda verses, simply set to Samavedic musical notation for singing. Thus, in the Rigvedic era, Yajurveda mantras were not yet in use. As the procedure for yajnas gradually became more refined and rule-bound, the statements recited alongside the mantras as context required — injunctions ("this act must be done thus"), explanations, and other such utterances — for each yajna
 
-### Page 9
+### Printed p. 9
 
 were at first recited independently on each occasion rather than existing in a fixed form. Over time, these statements became systematized into what we now know as Yajurveda mantras — this is the most plausible account of its origin. Apart from one or two places, the word yajus is not used anywhere in the Rigveda, and the same is true of the word sama. But there are many proofs that the Samaveda is earlier than the Yajurveda: the names of the Rigveda and the Samaveda are mentioned in many places in the Yajurveda itself. Sentences such as *"ṛksāme vai devebhyaḥ"* and *"ayajño vā eṣa yo 'sāma"* make clear that the Samaveda is earlier than the Yajurveda. This is also why the Yajurveda's literary style is markedly less refined than the Rigveda's.
 
@@ -549,7 +549,7 @@ The Rigveda, Yajurveda, and Samaveda are called "Vedas" in connection with these
 
 ---
 
-### Page 10
+### Printed p. 10
 
 Because mantra and Brahmana are held to have no human author, texts belonging to the Veda are called "Shruti," while texts that depend on the Veda are called "Smriti." The Vedas are called "Shruti" ("the heard") precisely because, in ancient times, people preserved them solely by oral transmission — hearing and reciting — never by writing. In that era, committing the Veda to writing was not customary at all; indeed, it was considered a transgression, out of concern for corrupting the purity of transmission, to render the Veda into a written or book form for general use. Only Brahmins, Kshatriyas, and Vaishyas held the authority (adhikara) to study it, and it was preserved only within specific family lineages — never written down anywhere. Even great poets such as Kalidasa never rendered these mantra-and-Brahmana texts into written form. The Veda has no named human author: sages such as Vishvamitra, Vasishtha, and Vamadeva are called the "rishis" of particular mantras only in the sense that those mantras became manifest to them — they are the "seers," not the authors, of the mantras, which they then taught to their disciples, from whom the tradition spread further. For this reason, the Veda is called *apaurusheya* (authorless), and, for these reasons, it bears the name "Shruti." The four Vedas are divided as follows:
 
@@ -593,7 +593,7 @@ Each of the Vedas named above has four portions: Samhita, Brahmana, Aranyaka, an
 
 The Samhita portion of the Rigveda is the most ancient portion of any of the Vedas. "Samhita" means the section formed by gathering the mantras — the suktas — composed by various rishis and arranging them in a fixed order in one place, with the rules of euphonic combination (sandhi) applied consistently throughout, as prescribed by the Pratishakhya and related sutras.
 
-### Page 12
+### Printed p. 12
 
 Joining words and syllables in sequence — this is what is meant by the "Samhita" of Vedic mantras. Each of the four Vedas has its own separate Samhita, Brahmana, Aranyaka, and Upanishad portions, as well as its own distinct Shrauta-sutras and other Sutra-texts. Let us examine the key points here.
 
@@ -617,7 +617,7 @@ Mandalas 2 through 8 are attributed respectively to the rishis Gritsamada, Vishv
 
 In total, the Rigveda contains 10,552 mantras. In Max Müller's printed edition of the Rigveda Samhita, the total given is 10,520. The reason for this discrepancy: suktas 65, 66, 67, 68, 69 and 70 of Mandala 1 have 10 mantras each, and sukta 24 of Mandala 5 has 4 mantras; their meter is Dvipada ("two-foot"), where two padas (half-lines) together form one complete unit of sense, and by rule should be counted as a single mantra.
 
-### Page 13
+### Printed p. 13
 
 Counted this way, the suktas mentioned above have 64 mantras. Max Müller, however, taking "Dvipada" to be only the name of a meter, joined 2 half-mantras into one mantra so as to have 4 padas, and so reduced the 64 mantras to 32. This is not right, and he must later have realised that his method was not right: further on, the 10 mantras of sukta 29 of the eighth Mandala and the 4 mantras of sukta 172 of the tenth Mandala he printed correctly, not as before, treating each half-mantra as one mantra. Combining single mantras of one meter under a different classification (or the reverse) is not something traditional scholarship readily accepts. For this reason, the more defensible count is that the Rigveda contains 10,052 mantras, as given above.
 
@@ -627,7 +627,7 @@ In Mandala 1, mantras are mostly attributed to roughly a hundred different rishi
 
 A fixed order governs how the suktas are arranged: within a Mandala, among the suktas of a given rishi, those addressed to Agni come first; among the Agni-suktas, those in the Gayatri meter come first, followed by Trishtubh, Jagati, and the remaining meters in turn. Once the Agni-suktas conclude, the Indra-suktas follow next, and after these, suktas connected to other deities — the Vishvedevas, Ushas, and so on. A single sukta may occasionally combine several rishis, deities, and meters together; such cases occur in a few places, still following the ordering conventions of the
 
-### Page 14
+### Printed p. 14
 
 family/lineage in question. In Mandala 9 alone, since every sukta shares the single deity Soma-Pavamana, the usual practice of ordering by meter (Gayatri first, etc.) and grouping by sukta size is not followed.
 
@@ -645,7 +645,7 @@ As already noted, the Rigveda has 1,017 suktas. Beyond these, there are also 11 
 
 That is: a sukta originally belonging to another recension, later incorporated into a given one, is called a Khila-sukta or Parishishta ("appendix/supplement"). This category includes well-known suktas such as the Shri-sukta and the Ratri-sukta.
 
-### Page 15–16 — The Khila (Supplementary) Suktas
+### Printed p. 15
 
 The book lists the Khila-suktas by their opening words (pratika), each with its mantra-count and where it is placed (typically appended just after a specific Mandala or sukta):
 
@@ -714,7 +714,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 
 > **✅ Gap filled:** printed pages 17–24, originally missing from the source scan, were supplied from a second, more complete scan of this same edition and are translated below.
 
-### Page 17
+### Printed p. 17
 
 **The Vargas, when classified according to how many Riks each contains, break down across the Rigveda as follows:**
 
@@ -751,7 +751,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 
 **Such scriptural statements make clear that the Yajurveda, unlike the Rik-mantras, is not fixedly bound to meter (chandas).**
 
-### Page 18
+### Printed p. 18
 
 **The Yajurveda is divided into two parts: the Shukla Yajurveda and the Krishna Yajurveda.** On this matter, the authority of Smriti runs as follows —
 
@@ -785,7 +785,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 
 **It has already been said above that the Yajurveda has these two parts — Shukla and Krishna. On this point, there is a curious traditional story. Krishnadvaipayana [Vyasa]**
 
-### Page 19
+### Printed p. 19
 
 **divided the mass of the Vedas into four — Rigveda, Yajurveda, Samaveda, and Atharvaveda — and taught them in turn to his four disciples, Paila, Vaishampayana, Jaimini, and Sumantu respectively.** Vaishampayana taught the Yajurveda to his own disciples, among them Yajnavalkya. On one occasion, Vaishampayana became angry with Yajnavalkya and commanded him to return all the Vedic learning he had acquired. **Yajnavalkya, through his yogic power, vomited up the Veda he had learned.** At the teacher's bidding, the other disciples took the form of *tittiri* (partridge) birds and ate that vomited Veda — that is, took possession of it. **For this reason, the Krishna Yajurveda came to be called the "Taittirīya Saṃhitā."** Afterward, Yajnavalkya, still smarting with anger, worshipped the Sun and won his grace. The Sun, taking the form of a horse (*vāji*/*aśva*), came and taught him the Yajurveda anew. **Since it was taught by the resplendent Sun, it came to be called the "Śukla Yajurveda"; and since it was taught through a horse (vāji), it came to be called the "Vājasaneyi Saṃhitā."**
 
@@ -817,7 +817,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 
 **The Vājasaneya Saṃhitā comprises 40 Adhyāyas. Within each Adhyāya there are small portions called "Kaṇḍikās." Across all 40 Adhyāyas together, there are 1,971 such Kaṇḍikās in total. Within the 40 Adhyāyas**
 
-### Page 20
+### Printed p. 20
 
 **the first 25 Adhyayas discuss the Darśapūrṇamāsa, Soma, Vājapeya, Aśvamedha, Rājasūya and other yajnas, together with the sequence for building the fire-pit and other structures required in the sacrificial hall.** The next 15 Adhyayas — called the "Khila-bhāga" (supplementary section) — describe further rites connected with the Shrauta-karmas already discussed, along with newer rites such as the Puruṣamedha and Pravargya. **The final Adhyāya is unrelated to yajna at all — this is itself the Īśāvāsyopaniṣad.**
 
@@ -844,7 +844,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 7. Śyāmāyana-śākhā
 8. Kaṭha or Kāṭhaka-śākhā
 
-### Page 21
+### Printed p. 21
 
 9. Kālāpa-śākhā — Vārāha-śākhā
 10. Hāridravīya-śākhā — Dundubha-śākhā
@@ -883,7 +883,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 8. Gautamāḥ — 17. Tāṇḍyāḥ
 9. Bhallavinaḥ
 
-### Page 22
+### Printed p. 22
 
 **This Veda [Samaveda] is divided into two parts: Ārcika and Uttarārcika.** The earlier part, the Ārcika, contains 585 mantras, and the Uttarārcika 964, 1,549 in all. Of these 1,549 mantras, apart from 75, all the rest are also found within the Rigveda Samhita itself. These mantras are generally composed in meters suited for chanting — chiefly Gāyatrī and the Pragātha-type meters. Among the Rigveda's own mantras, [the Samaveda's borrowings] are generally found in Maṇḍalas 8 and 9; the remaining 75 mantras belong to other Samhitas.
 
@@ -913,7 +913,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 
 **The Atharvaveda Saṃhitā has 20 sections (kāṇḍas).** Across these 20 sections there are, in total, 731 suktas and roughly 12,000 mantras. **Many of its portions — the 20th section entirely — consist of mantras drawn directly from the Rigveda, with only minor variations here and there.** The first section has small suktas of four verses each; the second, suktas of five verses; the third, suktas of six verses; the fourth, suktas of seven verses. The fifth section has suktas ranging from eight to eighteen verses. The sixth section has 142 suktas, generally small suktas of three verses each. The seventh section has 118 suktas, some containing only one or two mantras. The eighth, ninth, tenth, eleventh, twelfth, thirteenth, fourteenth, seventeenth and eighteenth sections have large suktas of more than 21
 
-### Page 23
+### Printed p. 23
 
 **verses each.** In the fifteenth and sixteenth sections, much of the content is in prose form. The nineteenth and twentieth sections generally consist of Rigveda mantras.
 
@@ -933,7 +933,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 
 **This Brāhmaṇa is divided into 8 Pañcikās, each containing 5 Adhyāyas** *(cf. the 40-Adhyaya total already given above)*. The first fourteen Adhyāyas concern the Agniṣṭoma-yāga; Adhyāyas 15, 17 cover the Ukthya, Ṣoḍaśī, and Atirātra sacrifices, and so on. Other Adhyāyas describe the duties of the Hotṛ, the Yajamāna, the Grāvastut, the Subrahmaṇya, and six further officiants. **The final ten Adhyāyas describe the yajnas a Kṣatriya may perform, and explain the mutual relationship between Brāhmaṇas and Kṣatriyas.**
 
-### Page 24
+### Printed p. 24
 
 **Yajurveda Brahmanas** — for the Shukla Yajurveda, there is the **Śatapatha Brāhmaṇa**. Just as this Veda's Samhita has the Kāṇva and Mādhyandina shakhas, so too does this Brāhmaṇa. It comprises 14 Kāṇḍas and 100 Adhyāyas — and, having 100 Adhyāyas, bears the name "Śatapatha" ("Hundred-Path") Brāhmaṇa. **Its final portion is known as the Bṛhadāraṇyakopaniṣad.**
 
@@ -957,7 +957,7 @@ As for how the Vargas are divided: suktas of 1 to 8 mantras are generally counte
 
 **This verse is stated in connection with the subject matter of the Taittirīya Āraṇyaka.** Because these portions exist [in a form requiring careful guidance], and because they must be studied specifically in the forest, and since they contain much deeply secret Vedāntic material,
 
-### Page 25 *(resuming mid-paragraph)*
+### Printed p. 25
 
 and because it was considered improper for these to be known to those not properly authorized, they were taught to disciples in the forest — for this reason, these texts came to be called "Aranyakas" (forest texts). Not all the subjects touched on within the Aranyakas have been explained in dedicated reference works, and even the scope of what they cover is a matter of some disagreement among scholars.
 
@@ -977,7 +977,7 @@ The point: sacred knowledge should be imparted to a humble, deserving son or dis
 
 Each branch of the Veda has an Upanishad. Among those now extant, the Aitareya and Kaushitaki Upanishads belong to the Rigveda; the Chandogya to the Samaveda; the Taittiriya, Katha and Shvetashvatara Upanishads to the Krishna Yajurveda; and to the Shukla Yajurveda, the
 
-### Page 26
+### Printed p. 26
 
 Brihadaranyaka and Isha Upanishads; and to the Atharvaveda's Mundaka, Mandukya, and Prashna Upanishads. Thus the Brihadaranyaka, Aitareya, Chandogya, Taittiriya, Isha, Kena, Katha, Prashna, Mundaka, and Mandukya — these ten Upanishads — are the celebrated ones. They are not easy to understand: "What is this world? Who am I? What is the nature of the self? Where does ultimate truth reside?" — such questions are addressed across their various sections. Schools of thought such as Sankhya, Yoga, Vaisheshika, and Nyaya have all, in their own ways, drawn on and interpreted the Upanishads to support their own doctrines — worth noting, since each school's interpretation often stands opposed to another's, with authors frequently writing against rival schools. What truth is to be learned from the Upanishads is itself a matter of dispute.
 
@@ -995,7 +995,7 @@ Brihadaranyaka and Isha Upanishads; and to the Atharvaveda's Mundaka, Mandukya, 
 
 These are the principal Aranyakas and Upanishads. Given their difficulty of language and philosophical depth, they are generally regarded as belonging to the very latest portion of the Vedas. Many ancient scholars and teachers have written numerous commentaries on them from many different viewpoints, and they have since been translated into languages around the world.
 
-### Page 27
+### Printed p. 27
 
 Beyond these [ten], many further Upanishads exist — tradition holds there are 108 in all, though manuscript copies of some 200 are actually available today. Many of these cannot be confidently assigned to a particular Vedic branch, and modern Western scholars differ on how to classify them; even so, since some display real literary depth, their importance cannot be dismissed outright. These can be broadly grouped into six categories:
 
@@ -1026,7 +1026,7 @@ Shiksha is the discipline teaching the correct pronunciation, accent, and clarit
 
 At the start of the first chapter of the Taittiriya Upanishad (of the Krishna Yajurveda), there is a section beginning "śikṣāṃ vyākhyāsyāmaḥ" ("We shall now explain Shiksha"), concerning the [correct pronunciation of] Vedic mantras
 
-### Page 28
+### Printed p. 28
 
 and the associated rules that assist correct recitation are set out in Pratishakhya texts specific to each shakha (recension) — one Pratishakhya per shakha of a Veda. The Rigveda has two principal shakhas: Shakala and Bashkala, with no essential difference between them beyond arrangement and ritual custom. Among the authors of Shiksha-texts, the principal ones are Bharadvaja, Vyasa, Yajnavalkya, Narada, Panini, Vasishtha, Shaunaka, Shambhu, and Vararuchi; each shakha's Shiksha corresponds to its own Sutra-text, called a Pratishakhya.
 
@@ -1039,7 +1039,7 @@ For Shukla Yajurveda, the Vajasaneyi Pratishakhya (8 chapters) was composed by t
 The grammar tradition specifically tied to the Veda survives today only in scattered fragments. Among the earliest grammarians, Shakatayana, Gargya, Shakalya, and Yaska are the principal figures; Panini came after them. According to Shakatayana, all words ultimately derive from verbal roots (dhatus) denoting action. Panini composed his own grammar largely building on the views of these earlier authorities, addressing, among the Vedic material then in current use, the part
 
 
-### Page 29
+### Printed p. 29
 
 tied to Vedic word-forms and their derivation. Since Paninian grammar became especially renowned, and no other principal grammar text exists apart from it, this is the one in current use today.
 
@@ -1057,7 +1057,7 @@ The Nirukta-shastra was composed by the sage Yaska, in two parts: the Nighantu a
 
 The Nighantu (also called "Samamnaya") has three sections. The first section has three chapters; each of the remaining two sections has one chapter. The first section, the "Naighantuka-kanda," lists the names of objects and words of several meanings in its first chapter; living beings and their limbs in its second; and the qualities of the things and living beings of the first two chapters in its third.
 
-### Page 30
+### Printed p. 30
 
 The next section is the "Naigama-kanda": words that, though found only in the Veda, share their form with ordinary words but carry a different meaning there — these are gathered here. The final section is the "Daivata-kanda," listing the names of the various deities.
 
@@ -1069,7 +1069,7 @@ At the very outset, Yaska defines nouns, verbs, prepositions, and particles. Som
 
 Yaska then states the Nirukta's purpose: to help ascertain the Veda's meaning. This raises an objection: if the mantras have no meaning, explaining their meaning is a senseless thing. Yaska answers that the objects are there before us; a blind man not seeing them is no reason to say the objects do not exist, and such talk is the talk of the ignorant. Ascertaining the Veda's true meaning is genuinely difficult, and only through sustained effort can one hope to grasp it
 
-### Page 31
+### Printed p. 31
 
 properly. One who knows the Veda's meaning is blessed — with this, Yaska closes his first chapter. From the second chapter onward, wherever a word in the mantras admits multiple possible senses, he lays out the principles for settling on the correct one: chiefly, rules concerning pronunciation and rules concerning word-form. Where a word is regular in grammar and its meaning bears a direct relation to its root, the derivation should be made directly; where the meaning cannot be found so easily, the derivation should be made on the basis of a similar meaning or similar letters. Everyone who wishes to read and understand the Veda must read the Nirukta; no one can forget the service done by Yaska. That the Nirukta's whole purpose is to aid correct understanding of the Veda is thus firmly established.
 
@@ -1079,7 +1079,7 @@ Many works must have existed as the basis of the Nirukta, but none of them is av
 
 Jyotisha does not much go into explaining the science of astronomy. These sutras are of no use to those who wish to learn the motions of the planets and from them to fix the good and bad results in a person's life; their aim is to state the planetary motions only so far as is needed to fix the time for performing yajnas and the like and the muhurta at which to begin them. References to such matters appear scattered through the Brahmanas and Aranyakas, including the idea that time can be reckoned by the moon's motion through the lunar constellations. A compact treatise, the Jyotisha-Vedanga, exists for this purpose: 36 verses for the Rigveda tradition and 43 for the Yajurveda tradition, treating the sun, moon, constellations, and the twelvefold zodiacal division in careful detail — a discipline that helps determine the correct, auspicious timing for yajnas and similar rites.
 
-### Page 32 — 6. Kalpa-sutras
+### Printed p. 32
 
 These are texts composed to set out the practical rules and procedures governing mantras, yajnas, and related rites. Authorship of these texts varies by shakha — for instance, Ashvalayana's Shrauta-sutra is named for its author. They fall into four principal types: **Shrautasutra, Grihyasutra, Dharmasutra,** and **Shulbasutra**.
 
@@ -1100,7 +1100,7 @@ Many Kalpa-sutras exist, one per shakha. For the Rigveda: the Ashvalayana and Sh
 It was through these Kalpa-sutras that a new era began among those who study the Veda. From the time they were composed and came into use, the importance of the Veda itself kept diminishing, until finally
 
 
-### Page 33
+### Printed p. 33
 
 the Kalpa-sutra itself became the chief basis. The Vedas were neglected. It also became the custom to say that a part of the Veda belongs to such-and-such a charana or shakha. Even now, when reciting the gotra and pravara after the sandhya-vandana and the like, people follow these sutras and name schools such as the Ashvalayana, Baudhayana and Apastamba.
 
@@ -1114,7 +1114,7 @@ Among yajnas, the Agnihotra, Darsha-Purnamasa, Soma, Chaturmasya, and Agnishtoma
 
 Central to the Soma-yaga is the construction of the fire-altar (vedi) itself — the Agnishtoma rite requires it as an essential preliminary. The required number and type of bricks, their composition, and the exact sequence for laying them are described in painstaking detail, down to precisely when and with which mantras each brick is consecrated. In this Agnicayana as many as 10800 bricks are used, and 16 officiating priests carry it all out by rule, working to strict procedure — none of it left to improvisation. It is precisely this demand for exactness that makes these Sutra-texts so indispensable.
 
-### Page 34
+### Printed p. 34
 
 **For the Rigveda:** two Shrautasutras exist — the Ashvalayana and the Sankhyayana. The Sankhyayana Shrautasutra is especially current in Gujarat and northern regions, while the Ashvalayana is current especially in the regions south of the Godavari river. There is no especially significant difference in subject matter between the two, though the Sankhyayana treats rites such as the Ashvamedha and Rajasuya in greater detail. The Sankhyayana Sutra generally follows the Kaushitaki Brahmana; it has 18 parts, and its last two parts appear to be later additions, following material from the Kaushitaki Aranyaka specifically.
 
@@ -1140,7 +1140,7 @@ The Ashvalayana Grihyasutra has four chapters, each divided into further section
 
 **For Krishna Yajurveda:** seven Grihyasutras, of which only 3–4 are printed. The Apastamba and Baudhayana Grihyasutras are especially popular in South India; the Hiranyakeshiya Kalpasutra closely follows Apastamba. The Bharadvaja Grihyasutra is not widely used. The Manava Grihyasutra mainly expounds subjects from its corresponding Shrautasutra and uniquely describes the Vinayaka-puja procedure, absent from other sutras. The later Kathaka-Grihyasutra follows the Manava Grihyasutra, quoting many of its passages directly.
 
-### Page 36
+### Printed p. 36
 
 The Vaikhanasa Grihyasutra, though not especially ancient, sets out many new subjects.
 
@@ -1160,7 +1160,7 @@ From birth to death, a twice-born person undergoes numerous prescribed rites —
 
 **Upanayana:** among the most important rites for a twice-born person — it is from this rite that one gains the authority (adhikara) to study the Vedas. The boy is dressed appropriately, invested with the sacred thread (yajnopavita), and taught the sacred Gayatri (Savitri) mantra by his guru. This rite is also called a "second birth" — hence Brahmins, Kshatriyas, and Vaishyas, once they undergo it, are called "dvija" (twice-born).
 
-### Page 37
+### Printed p. 37
 
 This rite is prescribed for a Brahmin boy in his eighth year, a Kshatriya boy in his eleventh, and a Vaishya boy in his twelfth. Afterward, the boy, or brahmachari, serves his guru, subsisting by begging alms and devoting himself continuously to Vedic study — performing the morning and evening twilight (sandhya) rites daily, living on alms alone, sleeping on the ground, not sleeping by day, and acting according to the guru's instruction at all times. This entire way of life is called the Brahmacharya-ashrama, the first of the four ashramas; one may not pass to the later ashramas without keeping its rules. Having studied the Veda in it for twelve years, finishing other studies, and, upon completing the Samavartana rite (marking the end of studentship) and proving themselves worthy, becoming eligible for marriage (vivaha).
 
@@ -1175,7 +1175,7 @@ Beyond these life-cycle rites, a householder has ongoing daily duties, among whi
 > "These five great sacrifices are continuously extended and continuously maintained: the sacrifice to the gods, the sacrifice to the ancestors, the sacrifice to [all] beings, the sacrifice to humankind, and the sacrifice of sacred study."
 
 
-### Page 38
+### Printed p. 38
 
 That is: Devayajna, Pitriyajna, Bhutayajna, Manushyayajna, and Brahmayajna together make up the Panchamahayajna. These must be performed daily, begun and completed within the same day. The Taittiriya Aranyaka details each:
 
@@ -1197,7 +1197,7 @@ Those devoted to their duties perform these five great sacrifices daily even now
 
 Turning to practical customs: **Garbhadhana** is the rite performed to properly solemnize conception after a wife reaches fertility (also called "Nishekaprashasti"). Simanta is the rite to be performed for the wife in the sixth or eighth month of her first pregnancy.
 
-### Page 39
+### Printed p. 39
 
 Besides the Panchamahayajnas described above, the householder must perform yajnas such as the Darsha-Purnamasa on the parva-days, the new-moon and full-moon days. Optional (kamya) rites and other yajnas such as the Soma may be undertaken when opportunity offers; there is no rule that they must be done.
 
@@ -1211,7 +1211,7 @@ The reason for this name should already be clear; these texts are also called Sa
 
 Tradition holds each Veda or shakha once had its own Dharmasutra, though only three survive today, all from the Taittiriya branch of Krishna Yajurveda. The **Apastamba Dharmasutra** is the most important, covering varna-ashrama customs, marriage, inheritance, and punishment for wrongdoing in detail; it predates even the Paninian era and remains current in South India. The **Hiranyakeshiya Dharmasutra**, though later, closely follows Apastamba with only minor wording differences, and is followed along the western (Konkan) coast. Third is the **Baudhayana Dharmasutra**, considered quite ancient — good evidence suggests Apastamba drew on Baudhayana rather than the reverse — and equally thorough
 
-### Page 40
+### Printed p. 40
 
 in its treatment of subject matter; it too remains current in South India. Sayanacharya himself, the celebrated Veda-commentator, belonged to the Baudhayana tradition. The sutra's later portion is thought to be a later addition rather than part of the original text.
 
@@ -1221,7 +1221,7 @@ The **Vasishtha-Dharmashastra**, in 30 chapters, survives in error-ridden manusc
 
 Beyond these, several other Dharmasutras are known only by citation in other texts. The **Manava-sutra** is notable among these, mixing prose and verse; some of its sentences are quoted elsewhere. A prose-verse Dharmashastra by the brothers Shankha and Likhita survives similarly only in scattered citations, evidently once a substantial work, since it treated many subjects — later authors such as Parashara
 
-### Page 41
+### Printed p. 41
 
 cited many of its statements as authoritative. This text belongs to the Vajasaneya Samhita of Shukla Yajurveda, as Kumarila Bhatta (c. 700 CE) says; this is confirmed by many sentences in it.
 
@@ -1237,7 +1237,7 @@ A few further Veda-related texts from this same era belong here: the Parishishta
 
 The Parishishta-sutras are generally not as compact as the earlier Sutra-texts; they are written in the Anushtubh meter, on Vedic subjects, though in a comparatively later style of composition. They fill in matters left incomplete in the Vedanga-related Kalpa-sutras — 
 
-### Page 42
+### Printed p. 42
 
 which, being composed concisely, left many such points untreated or barely touched on. Later generations, wanting fuller, more convenient guidance for performing yajna-related rites, compiled these more detailed supplementary works — hence "Parishishta": that which comprehensively completes what was left unaddressed.
 
@@ -1251,7 +1251,7 @@ An "Anukramanika" is a systematic index of the mantras, words, and other element
 
 There is also, for the Rigveda, the **Arsha-Anukramani** (about 300 shlokas), listing which rishi composed which mantra. Similarly, the **Chandonukramani**
 
-### Page 43
+### Printed p. 43
 
 (about 300 shlokas) gives the names of the meters of the Rigveda, how many mantras of each meter there are in each Mandala, and how many in the whole Samhita; of the Chandonukramanis only 5 texts are now available. The Anuvakanukramani has only about 40 shlokas. It gives the opening words of the Rigveda's 85 Anuvakas and the number of suktas in those Anuvakas, and states the Rigveda's total as 1,017 suktas, or 1,025 suktas according to the Bashkala shakha, 10580 mantras (the mantra count given here is not correct), 153826 words and 432000 syllables, along with some other details.
 
@@ -1263,7 +1263,7 @@ For Krishna Yajurveda, two Anukramanikas exist. The Atreyanukramani has two part
 
 For the Samaveda, the **Arsha** and **Daivata** Anukramanikas list rishis and deities respectively, following the Samaveda's
 
-### Page 44
+### Printed p. 44
 
 Naigeya-shakha tradition. Across these various indices, the names of Yaska, Shaunaka, Ashvalayana, and other sages, along with citations from their works, appear at many points.
 
@@ -1292,7 +1292,7 @@ The previous chapter raised the question of how the Veda came to be divided into
 That is: Vyasa, having mastered the whole Veda himself, divided it and taught its parts separately to different disciples, who carried their respective portions forward within their own family traditions — whatever one makes of this account, dividing the Veda clearly became a practical necessity. This explains why the Veda was first split into its four parts. But this alone doesn't fully capture what "shakha" means: a shakha is not a distinct portion of content so much as a distinct line of oral transmission — since different gurus took on the task of teaching disciples, each taught according to his own particular tradition, and although it was one and the same Veda, small variations crept in simply because the teaching lineages differed. That is: even within a single shakha, mantras handed down in different manuscript lines occasionally differ slightly from one another
 
 
-### Page 45
+### Printed p. 45
 
 and even the sequence of pronunciation could vary from teacher to teacher — though no substantial difference of principle exists between shakhas. This is why some are said to follow the "Shakala reading" and others the "Bashkala reading" when studying the Rigveda — both traditions remain current today.
 
@@ -1313,7 +1313,7 @@ The text here gives the "Sankhyayana Samhita Krama" (सांख्यायन
 
 This is the Sankhyayana Samhita-krama. In this Samhita the Valakhilya suktas are included. The Parishishta-sukta of 15 mantras which in the Shakala Samhita begins "saṃjñānam uśanā" is, in this Sankhyayana Samhita, included in the Samhita as its final portion; it is not regarded as a Parishishta, but is counted as a final sukta of 4 Vargas.
 
-### Pages 46–47 — The Bashkala Samhita Krama, and a Supplementary Hymn (Parishishta 37)
+### Printed p. 46
 
 The "Bashkala Samhita Krama" (बाष्कलसंहिताक्रमः) table lists, by rishi, where each major section of the Bashkala sequence begins and ends:
 
@@ -1383,7 +1383,7 @@ There is further debate concerning Indrapramati: some sources make him the son o
 
 This chart illustrates the tradition by which the Rigveda's shakhas trace back to these sages as their common source — a matter now to be examined in detail.
 
-### Page 49 — The Twenty-One Rig-Shakhas
+### Printed p. 49
 
 Patanjali, in the Paspashahnika section of his Mahabhashya, writes:
 
@@ -1412,7 +1412,7 @@ A further, more granular breakdown of Rigveda sub-branches appears in a citation
 (10 + 8 + 7 = 25; the printed text is very corrupt, and the ancient reading must have had twenty-one — Kannada p. 50.)
 
 
-### Page 50
+### Printed p. 50
 
 The Rigveda's shakhas fall into three broad groups — Shakala, Bashkala, and Mandavya — with the Shakala group having 10 divisions, Bashkala 8, and Mandavya 7, twenty-five in all.
 
@@ -1426,7 +1426,7 @@ The Charanavyuha, among the Atharvaveda's Parishishtas, states:
 
 — though who exactly "Sadhyayana" and "Audumbara" refer to is difficult to establish. A citation from the Skanda Purana (via the Anubhashya, 1-1-1) describes Vyasa's successive divisions of the text — fourfold, then twenty-four-fold, then hundred-fold and thousand-fold, and finally, with an eye to conveying its meaning, twelve-fold, at which point he composed the Brahma-sutras. In short, this source holds that the Rigveda had twenty-four shakhas.
 
-### Page 51 — The Five Main Groupings of the Rigveda's Shakhas
+### Printed p. 51
 
 Among the Rigveda's 21 shakhas, the significant ones can be grouped into five:
 
@@ -1454,7 +1454,7 @@ Much confusion surrounds the name "Shakala" — whether it refers to a founding 
 
 A parallel passage in the Brahmanda Purana (ch. 35) gives nearly the same account with the father's name as "Vedamitra" and slightly different disciple names — Mudgala, Gokhala, Khaliyan, Vatsa, and Shaishireya — the last name here matching Max Müller's "Saisira."
 
-### Page 53
+### Printed p. 53
 
 Further support appears in the Vishnu Purana (ch. 3-4):
 
@@ -1477,7 +1477,7 @@ A further, related tradition appears at the start of the *Shaishira Shiksha* tex
 That is: Mudgala, Galava, Gargya, Shakalya, and Shaishiri were the five disciples of the sage Shaunaka, and it was they who founded the various shakha-divisions.
 
 
-### Page 54
+### Printed p. 54
 
 The considerable variation among these textual traditions shouldn't surprise us — the author suggests the names should likely be harmonized as: "Gargya" read as "Vatsya"; "Shakalya" (where it appears as a disciple-name) read as "Shaleeya"; and "Shaunaka" read as "Shakalya." A further citation, from Gangadhara's commentary on the *Vikritavalli*, quotes two similar (but even more corrupted) verses, which the author sets aside as unreliable and at odds with the accepted tradition.
 
@@ -1487,14 +1487,14 @@ The considerable variation among these textual traditions shouldn't surprise us 
 
 No Samhita text survives for this shakha, and no clearly identifiable family or sutra-tradition currently claims descent from it. Taking one Rigveda-related passage as a starting point: the name "Mudgala" occurs twice in the Brihaddevata (adhyaya 6, verse 46; adhyaya 9, verses 89–90), each time in close association with Shakapurni (a known Rigveda shakha-founder) and the teacher Shakatayana, suggesting Mudgala was himself either a teacher, a shakha-founder, or at least a contemporary scholar of standing. From this the author concludes that this Mudgala was likely a disciple of Shakalya, and that his father was named Bhrigvashva — a name also found in the Nirukta (9, 23).
 
-### Page 55
+### Printed p. 55
 
 A further anecdote recounts Bhrigvashva's son Mudgala the sage winning a battle fought alongside two companions, Vrishabha and Drughana. Separately, the Rigveda's Mandala 10, Sukta 102 is attributed to a rishi called Bharmyashva-Mudgala ; in some of the mantras of this hymn the word Mudgala occurs. One view holds that this word does not denote any person and that Yaska portrayed an imaginary historical event in order to make the mantras clear; but this cannot stand: it is groundless, mere conjecture. This Mudgala was a contemporary of great sages such as Jaimini and composed mantras, and Jaimini and the other sages themselves said that the mantras composed by Mudgala are eternal. Mudgala is therefore not a fiction but a real person.
 
 For a fuller genealogy, the author draws on a book written in 1927 by Professor Sitanath Pradhan of Calcutta, *Chronology of Ancient India*, who mentions this same Bharmyashva-Mudgala in many places and tries to show his lineage (pp. 11 and 86): **Bhrigvashva → Mudgala (Anupa) → Vadhryashva → Divodasa**. The author accepts this lineage as correct, but a question arises: by it Divodasa falls fourth in line from Bhrigvashva, and whether that is possible is worth considering. In the author's view one of Mudgala's teachers was Shakalya, and Vyasa must have been earlier than this Shakalya. Professor Pradhan shows a description of Divodasa, son of Vadhryashva, in some mantras of the Rigveda; and moreover, as he says, the Rigveda also gives a description of Sudasa, son of Paijavana, who was Divodasa's son or his contemporary. But here one point surprises us.
 
 
-### Page 56
+### Printed p. 56
 
 The point is this: when the sage Vyasa had all his disciples study the Veda, was there a Divodasa at all or not? Why is nothing said about his son, or about Sudasa, son of his contemporary Paijavana? And why does the description of that Sudasa come in the Rigveda? These matters call for thought and cause wonder. Mahabharata and Puranic tradition generally place Mudgala in the Angirasa lineage; the Vana-parva (ch. 261) tells of a Mudgala's renowned charity, told by Vyasa to Yudhishthira, and local Bihar tradition associates him with the town of Monghyr (Munger) on the Ganga — though none of this is firmly evidenced. The author concludes that "Mudgala" was clearly borne by several different sages across different eras — the Bhrigvashva-lineage Mudgala should not be casually equated with the Rigveda shakha-founder Mudgala — and cross-references a Nirukta passage (11-6) naming Shatabalaksha as this Mudgala's son and Vadhryashva as his brother, and two sages of the Ayurvedic Charaka Samhita, Parikshi and Purnaksha (called "Maudgalya"; Sutra-sthana 25-8 and 26-3, 8), contemporaries of the Mahabharata era. Besides these places, Mudgala is mentioned also in the Ashvalayana Shrautasutra (12-12) and at its beginning.
 
@@ -1502,7 +1502,7 @@ The point is this: when the sage Vyasa had all his disciples study the Veda, was
 
 Likewise textless today, this shakha's founder Galava is identified as "Panchala" (of the Panchala country) and alternatively "Babhravya" — credited in the Rik-Pratishakhya, Nirukta, Brihaddevata, and Ashtadhyayi-commentary tradition with establishing the Rigveda's sequential textual order, earning him a prominent place among Vedic scholars. This name, Babhravya or Galava, is found in the Ashvalayana (3-3-5) and Kaushitaki (4-10) and in the Rishi-tarpana section of the Shambavya Grihyasutra (part 15, page 154); it is found also in the work called Prapancha-hridaya. This Babhravya was a Kaushika.
 
-### Page 57
+### Printed p. 57
 
 The Aitareya Aranyaka (5-3) records an actual point of ritual disagreement between two shakha-founding teachers:
 
@@ -1512,7 +1512,7 @@ The Aitareya Aranyaka (5-3) records an actual point of ritual disagreement betwe
 
 — confirming Galava as a genuine shakha-founding teacher of the Shakala tradition. The Charaka Samhita's opening section, describing sages gathered in the Himalayas (itself compiled in the Mahabharata era, when Vedic shakhas and Brahmana texts were actively circulating), names a Galava the author identifies with this same Rigveda teacher; and the Mahabharata's Sabha-parva (ch. 4, verses 15 and 21; and ch. 7, verse 10) lists a Galava among the sages present in Yudhishthira's magical assembly hall, strengthening the identification.
 
-### Page 58 — Babhravya = Galava: A Historical Tangle
+### Printed p. 58
 
 The Skanda Purana's Nagara-khanda (p. 168) shows a Galava meeting Vidura, the minister of the Kaurava kingdom. The Aitareya Brahmana (7-1) and the Ashvalayana Shrautasutra know one Giraja Babhravya, and the Jaiminiya Upanishad Brahmana (3-41-1 and 4-17-1) one Shankha Babhravya. The Matsya Purana (21-30) names a "Babhravya" as minister to Subalaka and to Brahmadatta, king of southern Panchala, credited there with devising the Rigveda's sequential ordering — likely the same tradition, differently named, and the author suggests "Subalaka" may simply have been conflated with "Galava" in transmission. Untangling exactly which Galava/Babhravya is which — sage, minister, or a descendant/lineage bearing the name — remains genuinely unresolved; the Harivamsha (adhyaya 20) describes this Brahmadatta, who was a contemporary of Pratipa, grandfather of Bhishma; the author notes that a similar historical difficulty arises in a Samaveda passage over King Hiranyanabha Kausalya, and that even Pargiter, in his Ancient Indian Historical Tradition (pp. 64, 65), has so far been unable to resolve this difficulty.
 
@@ -1520,7 +1520,7 @@ The Skanda Purana's Nagara-khanda (p. 168) shows a Galava meeting Vidura, the mi
 
 Also textless today, attested only by scattered grammatical citations — e.g., the Kashika-vritti lists "Shaleeya" alongside Ashvalayana, Aitikayana, Aupagava, and Aupamanyava in one place (1-1-1), and alongside Gargiya and Vatsiya in another (4-2-114).
 
-### Page 59 — 4. The Vatsya Shakha
+### Printed p. 59
 
 Its relationship to the Shaleeya shakha is unclear. Patanjali's Mahabhashya (4-2-104), illustrating a grammatical rule for naming schools (gotra-charana), lists example forms including "Vatsakam," confirming Vatsya as a recognized shakha name. Manuscript variants of the Sankhyayana Aranyaka (8-3 and 8-4) and the Aitareya Aranyaka (3-23) waver between the readings "Vatsya" and "Baadhva" at a few points (Sayanacharya's commentary follows "Baadhva"), though the author argues "Vatsya" is likely the correct original reading. The Shukla Yajurveda also mentions a shakha called "Vatsa" or "Paundravatsa"; but since variant readings are already found, there seems no need to add to them by asking whether it should be Vatsa or Vatsya.
 
@@ -1534,7 +1534,7 @@ Likewise without a surviving Samhita or living tradition, but well attested by c
 
 And the Rik-Pratishakhya opens with a similar reference to expounding its subject "in the Shaishiriya [tradition]." A manuscript of the Rik-Sarvanukramani (Calcutta Asiatic Society; p. 83) similarly
 
-### Page 60
+### Printed p. 60
 
 references "Shakalya, in the Shaishiriya [tradition]" (Saṃ. 221, 225) in its closing portion. The Vikrtavalli notes that the sage Vyadi described, within this same Shaishiriya-Samamnaya tradition, the eight types of textual modification (vikriti) beginning with the Jata-patha.
 
@@ -1551,7 +1551,7 @@ The five Shakala sub-shakhas discussed above all trace to a common root text —
 That is: once Shakalya completed his Samhita, the gods heard it and sent rain. Tradition holds that Katyayana's Rik-Sarvanukramani was itself composed following this Samhita, which opens: *"atha ṛgvedāmnāye śākalake..."* ("Now, in the traditionally transmitted Rigveda, in the Shakala [recension]...").
 
 
-### Page 61
+### Printed p. 61
 
 The Vedartha-dipika states plainly: *śākalyoccāraṇaṃ śākalakam* — "what Shakalya recited is called 'Shakalaka.'" This confirms the Sarvanukramani describes all Samhitas belonging to the Shakala tradition collectively. The author notes one specific scholarly disagreement: McDonell's claim that the "Sanjnana-sukta" mentioned at the Sarvanukramani's close belongs to the Shakala Samhita appears doubtful, since several authorities make it the closing sukta of the Bashkala Samhita instead.
 
@@ -1573,7 +1573,7 @@ Establishing who "Bashkala" was requires some care, since a similarly-named figu
 >
 > "Bashkala, foremost of the twice-born, composed four Samhitas and taught them to his devoted disciples: the first shakha Baudhya, the second Agnimatara, the third Parasharya, and the fourth Yajnavalkya."
 
-### Page 62
+### Printed p. 62
 
 A parallel Brahmanda Purana verse gives the same four names with only minor spelling variants (Baudhya, Agnimahara, Parashara, Yajnavalkya). But a separate genealogical passage in the same Purana (ch. 33) names Sandhyasti, Mathara, Yajnavalkya and Parashara, while the Vishnu Purana reads Bauddha, Agnimathara, Jatukarna and Parashara, with **"Jatukarna"** in place of "Yajnavalkya" — and the author, weighing the manuscript evidence (and noting that the Bhagavata Purana's twelfth canto independently names Jatukarnya, not Yajnavalkya, as a Rigveda teacher), concludes that "Jatukarnya" is the correct reading here, not "Yajnavalkya." The four Bashkala sub-shakhas are therefore: **Baudhya, Agnimathara, Parashara,** and **Jatukarnya.**
 
@@ -1582,7 +1582,7 @@ A parallel Brahmanda Purana verse gives the same four names with only minor spel
 Baudhya belongs to the Angirasa gotra. Panini's grammar states: *kapi bodhād āṅgirase* (4-1-107) — "the suffix 'kapi' applies to 'Bodha' within the Angirasa [lineage]," forming "Baudhya." That is: those of the Angirasa gotra descended from Bodha's son are called Baudhya (or, alternately, "Baudhi").
 
 
-### Page 63
+### Printed p. 63
 
 Baudhya's name also appears in Brihaddevata verses (84, 85; 125), though textual corruption is significant here — McDonell's and Rajendralal Mitra's editions diverge substantially, and McDonell himself flags the passage as corrupt in his footnotes. Working through the manuscript variants, the author reconstructs the sense as identifying a teacher named Baudhya, and suggests the adjacent name "matara" in the same verse should be read as "Agnimatara" — the two shakha-founders apparently named together. Separately, the Mahabharata's Adiparva (1-48-6) mentions a "Bodhipingala" serving as Adhvaryu priest at King Janamejaya's snake-sacrifice (Sarpa-yaga); a sage named Bodhya also lived in the time of Yayati, son of Nahusha, and his "Padasanchaya" story begins in the Shantiparva (176-57) — though no Samhita or Brahmana text for this shakha survives.
 
@@ -1590,7 +1590,7 @@ Baudhya's name also appears in Brihaddevata verses (84, 85; 125), though textual
 
 **3. The Parashara Shakha:** no Parasharya Samhita has been located elsewhere, though a related figure, "Aruna Parashara" (a Brahmana text), is named by Kumarila in his Tantravartika (the passage on the Kalpa-form nature of the Aruna-Parashara-shakha-Brahmana, Chowkhamba edition, p. 164) — whether this is the same Parashara shakha is left an open question. The Kashika-vritti grammar commentary (on the Ashtadhyayi sutra 4-2-105) separately names an "Arunaparasharya," again of uncertain connection. The form *pārāśarakalpikaḥ* (cited under 4-2-60) the author takes as confirming a Kalpa-sutra text once existed for this Rigveda Parashara-shakha specifically.
 
-### Page 64 — 4. The Jatukarnya Shakha
+### Printed p. 64
 
 The Sankhyayana Shrautasutra names a teacher Jatukarnya at four points (1-2-17, 3-16-14, 3-20-19, 16-29-6), once as "Jala (= Jada) Jatukarnya," described as family priest (purohita) to the kings of Kashi, Videha, and Kosala, with a son named Shvetaketu. He also appears in the Sankhyayana-Grihyasutra (4-10-3) and the Shambavya-Grihyasutra's genealogical section, strengthening his identification as the Rigveda shakha-founder; further mentions occur in the Kaushitaki-Brahmana tradition and at the opening of the Charaka Samhita, though the author cautions that these scattered references cannot be confirmed with certainty as all referring to one and the same person. Variant name-forms (Jatukarnya, Jatukarna, Jatukarni) appear as cited authorities in Dharmasutra literature as well (Balakrida, part 1, p. 7; Smriti-chandrika, Ahnika-prakasha, p. 302).
 
@@ -1599,7 +1599,7 @@ The Sankhyayana Shrautasutra names a teacher Jatukarnya at four points (1-2-17, 
 Just as the Shakalya line has its root Samhita, the Bashkala line should likewise trace to a common Bashkala Samhita (or at least an independent Bashkala Brahmana), though no copy survives directly — its extent is inferred instead from references within the Shukla Yajurveda's Pratijna-sutra.
 
 
-### Page 65 — The Bashkala Samhita, continued
+### Printed p. 65
 
 The Pratijna-sutra's commentary states that the Bashkala-related Brahmana texts share a single, distinctive accentual quality, and goes on to distinguish the Shakalya and Bashkala traditions specifically by their opening and closing verses. Citing the Ashvalayana Grihyasutra and commentaries by Devasvamin, Haradatta, and Narayana, the author establishes that the Shakala Samhita closes with the verse *"samānī va ākūtiḥ"*; the Bashkala Samhita closes instead with *"tac chaṃyor āvṛṇīmahe"* — which is itself the closing mantra of the "Sanjnana-sukta." This implies the Sanjnana-sukta serves as the Bashkala Samhita's concluding hymn, a position the Sankhyayana-Grihyasutra (4-5) shares — suggesting the Sankhyayana Samhita likewise ends with this same hymn. On this point, the Western scholar Bühler wrote, in his introduction to the Sankhyayana Grihyasutra:
 
@@ -1607,7 +1607,7 @@ The Pratijna-sutra's commentary states that the Bashkala-related Brahmana texts 
 
 The author pushes back on this characterization: the Sankhyayana tradition has its own distinct Samhita rather than simply "adopting" Bashkala's, even though the two traditions do happen to share this same closing hymn — a coincidence of shared ending rather than evidence that one was absorbed into the other.
 
-### Page 66 — Comparing the Shakala and Bashkala Sukta-Sequences
+### Printed p. 66
 
 The Anuvakanukramanike states:
 
@@ -1649,7 +1649,7 @@ In what order the seven Valakhilya suktas stand in the Bashkala shakha, Mahidasa
 
 This is the Bashkala reading. It is not known from where Mahidasa took this order in his Anukramani.
 
-### Page 67
+### Printed p. 67
 
 The eighth mandala of the Bashkala shakha has 99 suktas in all. This concludes the discussion of the Bashkala shakha. A reference work, Kavindracharya's manuscript catalogue (entry no. 27), lists a text titled "Bashkalashakheeya-Samhita and Brahmana," and a short Upanishad called the *Bashkala-mantropanishad* also exists.
 
@@ -1666,17 +1666,17 @@ Tradition traces a teacher called Kaushalya Ashvalayana (so named for hailing fr
 Interestingly, a different Ashvalayana appears centuries later: the Majjhima Nikaya's *Assalayana Sutta* (2-5-3; a Buddhist text) describes a young Brahmin named Ashvalayana encountered by Gautama Buddha during his teaching career, already accomplished in Kalpa, Shiksha, the three Vedas, and history among other disciplines (per Rahul Sankrityayan's translation, p. 386) — evidently a much later individual bearing the same name and professional title, not the Vedic shakha-founder himself.
 
 
-### Page 68 — The Buddha-Era Ashvalayana Was Not the Shakha-Founder
+### Printed p. 68
 
 Some Bengali writers mistakenly conflated the Buddha-era Ashvalayana with the author of the Ashvalayana-Grihyasutra. The author rejects this: since Ashvalayana the shakha-founder belongs to the Vyasa-disciple lineage, his era must predate the Buddha by thousands of years — the Buddha-era figure of the same name and Vedic learning was simply a different, much later person, and the Buddha-era Ashvalayana must have been some Brahmin studying the Ashvalayana shakha, and many such Brahmins are still found in Maharashtra today.
 
 Turning to the shakha itself: the Puranas offer no genealogical account of an "Ashvalayana" shakha-founder comparable to what exists for the other shakhas, and it remains genuinely uncertain whether an independent "Ashvalayana Samhita" (distinct from the standard Shakala text) ever existed, despite the shakha's fame today resting on the well-known Ashvalayana Shrauta- and Grihyasutras. The author gathers several pieces of manuscript evidence bearing on this question: a Kavindracharya catalogue entry (p. 1, no. 29) titled "Ashvalayana-Samhita or Brahmana"; a note that the commentator Mahidasa gives a different word-count for the Ashvalayana text than other authorities; and a Bikaner manuscript (catalogue no. 3, 8. 47, 63) explicitly labeled as belonging to the Ashvalayana shakha, ending with the phrase *"iti aṣṭamāṣṭake aṣṭamo'dhyāyaḥ"* ("thus the eighth chapter in the eighth ashtaka") — but the last mantra stands in the middle of the fifth chapter, and whether the difference is due to the shakha or to a damaged text is disputed; the label "eighth chapter" is in any case wrong.
 
-### Page 69
+### Printed p. 69
 
 Further evidence: a Punjab University (Lahore) manuscript titled "Rik-Samhita's Ashvamashaka" is entered on its first page as "Ashvalayana-Samhita, Ashtamashtaka, 89 leaves"; at the end, after the mantra that closes the 49th varga, stands a varga of five mantras (the first words of all five are cited, the last being the closing mantra of the Sanjnana-sukta), numbered 50 at its end, and after it the words closing the tenth mandala. The concluding Sanjnana-sukta of the Bashkala Samhita has 15 mantras. The manuscript has some Parishishtas, all without accents; the 50th varga has accents, so it is not a Parishishta but, in the author's view, the last varga of the Ashvalayana Samhita. After the closing words of the tenth mandala two further lines hold two mantras of the 15-mantra Sanjnana-sukta, the second only half (a leaf seems to have been lost); these are a Parishishta only of this Samhita, since the mantras have no accents. A Dayananda College library palm-leaf manuscript, in Grantha script, of the Pada-patha of Ashtakas 5-7 of the Rigveda (catalogue no. 4139) similarly ends with "Thus concludes the Ashvalayana-sutra," though without enough context to confirm which shakha's text it actually represents. Raghunandana's *Smriti-tattva* also quotes a passage explicitly attributed to an "Ashvalayana-Brahmana"
 
-### Page 70
+### Printed p. 70
 
 — though this passage is traceable to the Aitareya Brahmana itself (3-1-1), and recent Bengali and Mithila scholars evidently referred to Aitareya Brahmana citations under the name "Ashvalayana Brahmana" as a matter of convention, rather than indicating a genuinely separate text. An Asiatic Society catalogue entry (no. 199) confirms this identity explicitly. The name "Ashvalayana Brahmana" is also mentioned in some places in central India.
 
@@ -1688,7 +1688,7 @@ Since Kalpa-sutras are normally composed as authoritative supports for one speci
 
 **Devatrata** similarly holds that whichever shakha's mantras are traditionally received and Vedic in character are equally treated as valid scriptural authority for this Sutra's purposes — the underlying unity of "the Rigveda" across its shakhas is what actually matters, not adherence to one specific recension.
 
-### Page 71
+### Printed p. 71
 
 **Gargya Narayana** (son of Narasimha) concludes that the Ashvalayana-sutra is "a single sutra common and equal to both the Shakala and Bashkala shakhas," drawing on Nivid, Puronuvakya, and Valakhilya material from both traditions alongside the Aitareya Brahmana.
 
@@ -1701,7 +1701,7 @@ Since Kalpa-sutras are normally composed as authoritative supports for one speci
 All four commentators thus converge on the same essential point: **the Ashvalayana Kalpa-sutra was never tied to a single Samhita** — Devasvamin and Devatrata frame its scope as the whole Rigveda, while Gargya Narayana and Shadguru-shishya specify its dual grounding in both the Shakala and Bashkala traditions together. The author next turns to testing Devasvamin's broader claim against a specific citation within the Ashvalayana Shrautasutra itself (2-10).
 
 
-### Page 72
+### Printed p. 72
 
 Testing this against a specific citation (three mantras beginning "pṛthivīṃ mātaraṃ," found, among the Vedic texts now available, only in the Taittiriya Brahmana [2-4-6-8] and the Ashvalayana Shrautasutra), the author finds a genuine complication: the Brihaddevata, a certainly Rigvedic work connected with the Mandukeya shakha, has a "Brahmajnanam" sukta in its accepted recension, and the "brahma jajñānam" mantra is cited in all readings of the Ashvalayana Shrautasutra [4-6], so that mantras of some Rik shakhas were cited there in all recensions; an Ashvalayana Brahmana must then have existed, somewhat different from the Aitareya Brahmana, since even the pratika of the brahma jajñānam mantra found in the Aitareya Brahmana [1-19] is not found in it; in this way still further differences appear. The conclusion: **no Shrautasutra text can be shown to belong exclusively to one single Rigveda shakha**, and whether a single root-text ultimately underlies both Shakala and Bashkala, or whether an independent Ashvalayana Samhita once existed in its own right, remains genuinely unresolved — reasonable scholars differ, and the question stays open.
 
@@ -1727,7 +1727,7 @@ These are: (1) Sankhyayana proper, (2) Kaushitaki, (3) Mahakaushitaki, and (4) S
 
 Its Brahmana survives in the Anandashrama (Poona) and Lindner editions; its Aranyaka, Shrauta-, and Grihya-sutras survive as well, though these editions contain some errors not worth correcting here.
 
-### Page 74 — An Editorial Error in the Sankhyayana Material
+### Printed p. 74
 
 The Aranyaka portion in particular has been printed with a significant conflation: **Sankhyayana and Kaushitaki — a related but genuinely distinct sub-branch — have been mixed together** where they should have been published as two separate texts. Supporting evidence: Lindner writes on the very first page of his preface that the Sankhyayana Brahmana has 276 khandas and the Kaushitaki Brahmana 260 khandas. He had a manuscript of the Kaushitaki Brahmana written in Malayalam script; some readings in it may be impure, but a difference of 16 khandas is a difference of shakha. Structurally, the Sankhyayana Aranyaka's first two chapters cover the Mahavrata rite, after which the Kaushitaki Upanishad begins from chapter three onward — meaning the Kaushitaki Upanishad is really just one portion within the Sankhyayana Aranyaka as printed, though manuscript evidence (including a Madras Government collection copy) shows real wording differences between the "Kaushitaki" and "Sankhyayana" readings of the same passages (e.g., Kaushitaki Upanishad (1-2)'s "sa iha kīṭo vā" against Sankhyayana's variant, or "pratidhāvanti" vs. "prati yanti") — differences of wording, not of substance, but real nonetheless. Grihyasutra manuscripts show similar variation.
 
@@ -1742,7 +1742,7 @@ An old commentary on the Sankhyayana Sutra has been printed, but who wrote it an
 Vasudeva, author of the Sankhyayana-Grihya-Sangraha, writes at the opening of his own work...
 
 
-### Page 75
+### Printed p. 75
 
 ...that the meaning of the sutra has already been explained by Acharya Agnisvami, Brahmadatta and others. Again, in his explanation of the anuvachana he writes that Acharya Brahmadatta has censured this view (paksha) concerning the rishi, deity and metre of these seven pakshas.
 
@@ -1752,7 +1752,7 @@ A manuscript in the Tanjore library, written in Samvat 1529 and titled *Sankhyay
 
 The name "Shankha" is borne by several sages. The Kapishthala-Katha Samhita (adhyaya 34 and 35-1) names a "Kaushya Shankha" in dialogue with a figure called Shakayanya.
 
-### Page 76
+### Printed p. 76
 
 A Mahabharata passage (Anushasana-parva) tells of King Brahmadatta of Panchala granting a treasure to the sage Shankha and thereby attaining the highest state, liberation (ch. 200, verse 17), as Bhishma tells Yudhishthira in praise of giving. Separately, the Mahabharata (Adiparva 60-25; Shantiparva, adhyaya 23) and the Skanda Purana's Nagara-khanda (11-22, 23) describe two brothers, Shankha and Likhita, sons of Devala (or, per the Nagara-khanda, of Shandilya) — accounts that differ somewhat in detail but may both refer to authors of Dharmashastra texts. The author traces a plausible lineage: a son of Shankha became known as "Shankhya," whose own son became "Sankhyayana" — with a "Shankhya" independently named in the Charaka Samhita's opening section (1-8).
 
@@ -1765,7 +1765,7 @@ The name "Sankhyayana" recurs across the Ashvalayana-Grihya (3-4), Sankhyayana-G
 No independent Samhita is known for this shakha, and what differences exist from the Sankhyayana Samhita appear minor rather than substantial. Two commentaries exist on its Brahmana — one by an author named Vinayaka; the family/gotra of the second commentator remains unknown.
 
 
-### Page 77
+### Printed p. 77
 
 Its commentary, called *Sadartha-vimarshini*, survives in three copies at the Madras Government Oriental Manuscripts Library. The Kaushitaki-Shrautasutra likewise closely resembles the Sankhyayana-Shrautasutra, differing only slightly in its chapter divisions (per a Mysore catalogue note); three copies exist (Mysore, Madras, Lahore), and future editors are advised to take note of this before editing either text.
 
@@ -1775,7 +1775,7 @@ Its commentary, called *Sadartha-vimarshini*, survives in three copies at the Ma
 
 Kaushitaki's father was named **Kushitaka** (cited in the Tandya Brahmana, 17-4-3); Grihyasutra usage elsewhere ("Kahola Kaushitaka") suggests Kushitaka's alternate name was **Kahola** — and a sage Kahola is independently known as the disciple and son-in-law of the great sage Uddalaka. This Kahola's son was none other than the famous **Ashtavakra**, per the Mahabharata's Vana-parva (ch. 134, verse 12): Uddalaka gave his own learned daughter in marriage to his disciple Kahola, and in that generation, two sages stood foremost in sacred learning — Ashtavakra, son of Kahola, and Shvetaketu, son of Uddalaka — making Shvetaketu the maternal uncle of his nephew Ashtavakra.
 
-### Page 78
+### Printed p. 78
 
 That is: Kahola was Uddalaka's son-in-law; his son Ashtavakra and Uddalaka's son Shvetaketu were thus uncle (Shvetaketu) and nephew (Ashtavakra), both masters of the Veda. Whether the shakha-founder "Kaushitaki" is to be identified directly with this same Kahola — father of the famous Ashtavakra — is a claim the author treats as a plausible but not fully certain conjecture, complicated further by manuscript variants distinguishing "Kaushitaki" from "Kaushitakeya" (the latter tied to the Kashyapa gotra) as arguably two different people, per Panini's grammar (4-1-124); the Brihadaranyaka Upanishad (3-4-1) has the reading "Kahola Kaushitakeya".
 
@@ -1784,7 +1784,7 @@ That is: Kahola was Uddalaka's son-in-law; his son Ashtavakra and Uddalaka's son
 Cited in Ashvalayana and other Grihyasutra genealogies. The commentator "Anartiya-Brahmadatta" states directly that the final three chapters of the Sankhyayana Shrautasutra (14–16) were drawn (‖ 14-2-3 ‖, ‖ 14-10-1 ‖) by its author Suyajna from a distinct **Mahakaushitaki** source-text — implying this shakha had its own independent Brahmana. Vinayaka Bhatta's commentary on the Kaushitaki Brahmana cites this Mahakaushitaka Brahmana as an authority at seven separate points (3-4, 3-5, 3-7, 18-14, 24-1, 24-2, 26-1).
 
 
-### Page 79 — 4. The Shambavya Shakha
+### Printed p. 79
 
 No Samhita or Brahmana is confirmed for this shakha, but its Kalpa-sutra survives. The Jaiminiya-Shrautasutra's commentary compares its scale to Ashvalayana's: where Ashvalayana treated the entire yajna-science in 16 chapters (patalas), Shambavya covered the same ground in 24 — though it's unclear how these chapters split between Shrauta and Grihya material (by rough analogy with the Kaushitaki Grihya's six chapters, the Shambavya Shrauta portion would come to 18; the 16 patalas of the Sankhyayana Shrauta together with the two patalas of the Mahavrata make 18 patalas in all). Citations of this text appear in Haradatta Mishra's commentary and in Arunagirinatha's commentary on the *Raghuvamsha* (6-25); the Ashvalayana Grihyasutra (4-10-22) also cites "teacher Shambavya's" view directly, though the name suffers corruption in some printed editions (appearing incorrectly as "Shamvatya" in one). The Shambavya-Grihya-Karika's own opening verse pays homage to "the Kaushitaki-tradition teacher Shambavya, foremost of sutra-composers" before proceeding to comment on his Grihyasutra — though whether the underlying text truly has five chapters, and the exact nature of the Shambavya–Kaushitaki relationship, remain open questions pending further textual discovery.
 
@@ -1800,12 +1800,12 @@ The fifth main division of the Rigveda's shakhas. The Puranas offer no details a
 
 ### The Brihaddevata's Textual Tradition (Amnaya)
 
-### Page 80
+### Printed p. 80
 
 The Brihaddevata's opening verse — "having bowed to the seers of the mantras, [I shall state the deities of the suktas] in the order of the traditional recension" — establishes beyond doubt that this text was composed on the basis of some particular textual tradition (amnaya) distinct from the mainstream ones. As evidence: the Brihaddevata's tradition (10-103) includes a sukta beginning "brahma jajñānaṃ prathamaṃ purastāt..." ("Brahma, first-born, arose in the east...") — a hymn absent from both the Shakala and Bashkala shakhas' texts and from Shakala's Sarvanukramani, though some of its mantras appear across all textual variants of the Ashvalayana Shrautasutra (4-6),
 
 
-### Page 81
+### Printed p. 81
 
 confirming this. Since this "Brahma-jnanam" sukta doesn't appear in the Ashvalayana tradition, and the Sankhyayana Shrautasutra (5-9) cites the same sukta's mantras across all its textual variants, and no other Rigveda shakha attests it at all — the author concludes this hymn must belong specifically and solely to the Mandukeya shakha, firmly anchoring the Brihaddevata text's affiliation there. The Aitareya Brahmana (1-19) and Kaushitaki Brahmana (8-4) both cite only the opening words of this same mantra-group, explicitly noting it belongs to "other shakhas" rather than their own.
 
@@ -1816,7 +1816,7 @@ A further passage from the Brihaddevata's third chapter (verses 118–119) docum
 Mandukeya was so named as "son of Manduka" — called "Shauravira" at the start of the Sankhyayana Aranyaka (7-2) and "Shuravira" in the Aitareya Aranyaka (3-1). One of Manduka's sons was named Dirgha (Sankhyayana Aranyaka 7-2) or Jyeshtha (Aitareya Aranyaka 3-1); the Mandukeya discussed here appears to be that son's brother. This Mandukeya's own son was named **Madhyama**, also attested in both Aranyakas, whose mother's name is given as Pratibodhi (or Pratiyodhi) — rendered "Pratimedhi" in the Brahmanda Purana (1-33-19). The Ashvalayana Grihyasutra's rishi-tarpana (ancestor-offering ritual) section
 
 
-### Page 82
+### Printed p. 82
 
 names her Pratitheyi (3-3-5). Madhyama's residence in Magadha is attested in the Sankhyayana Aranyaka; given some textual corruption in both Aranyakas at this point, exact names should be revisited by future editors, but it appears all three of Manduka's sons — including Madhyama — were connected to Magadha.
 
@@ -1829,7 +1829,7 @@ If the Brihaddevata text is indeed the primary window onto the Mandukeya traditi
 "Bahvricha" ordinarily just means "a Rigvedin" — used generically in the Shatapatha Brahmana (10-5-20) and in the Mahabhashya. Revisiting Patanjali's earlier statement that "the Bahvricha [tradition] is twenty-one-fold": the name may derive from the Rigveda's comparatively larger number of mantras relative to other Vedas, or from the fact that, apart from the Yajurveda, other Vedic material is largely in prose. The author argues that "Bahvricha" does not correspond to a separate, distinct shakha alongside Mandukeya — it's simply a general term, with the Shakala, Bashkala, and (to a slightly greater degree) Sankhyayana lines all having comparatively larger mantra-counts. Nor does anything prevent "Bahvricha" from being a sub-division of the Mandukeya shakha.
 
 
-### Page 83 — Is "Bahvricha" a Distinct Shakha, Separate from Paingi and Kaushitaki?
+### Printed p. 83
 
 The author argues yes — "Bahvricha" is not merely a generic synonym for "Rigveda" but names an actual distinct shakha, with evidence:
 
@@ -1846,7 +1846,7 @@ The Western Vedic scholar Keith writes, regarding this same question:
 > "It is perfectly certain that he meant some definite work which he may have had before him and in all probability all his quotations come from it." (*Journal of the Royal Asiatic Society*, 1945, p. 496)
 
 
-### Page 84
+### Printed p. 84
 
 Keith continues, offering a tentative identification:
 
@@ -1870,7 +1870,7 @@ This means that the Grihyasutra of the Katha shakha is held in regard also by th
 That is: Dharma- and Grihya-texts, like Pratishakhya texts, vary by shakha — Bahvricha-shakha followers use the Vasishtha-sutra, while the Vajasaneyins (a Yajurveda tradition) use the Dharmasutra of Shankha and Likhita instead. This passage from Kumarila makes it clear beyond doubt: **Bahvricha is indeed a distinct, separate shakha** of the Rigveda, not merely a generic synonym for "Rigvedin."
 
 
-### Page 85
+### Printed p. 85
 
 8. The Vyakarana Mahabhashya (5-4-154) discusses teaching Rigveda mantras to a young student "in the Bahvricha branch designation" — again treating it as a specific named shakha.
 
@@ -1889,7 +1889,7 @@ The Brahmanda Purana (earlier section, ch. 34) states:
 > "Shakapurni Rathitara taught three Samhitas, and this foremost of the twice-born further composed a fourth work, the Nirukta. His four disciples were: Paila, Ikshalaka, the wise Shatabalaka, and Gaja, those foremost of the twice-born."
 
 
-### Page 86
+### Printed p. 86
 
 **Summary:** through this teacher-disciple succession, the shakha branching from Shakapurni split into three Samhita-traditions; Shakapurni additionally composed an independent Nirukta text. Four disciples — Paila, Ikshalaka, Shatabalaka, and Gaja — are named as his students in printed sources, though the first two names in particular have become severely corrupted across the manuscript tradition (visible even across the Vayu, Vishnu, and Bhagavata Puranas), likely due to script changes over the centuries compounded by editors "correcting" uncertain readings according to their own judgment.
 
@@ -1923,7 +1923,7 @@ Looking at all these variants, the author settles on three reconstructed name-pa
 A genuine Rigveda-related shakha, as already established from evidence discussed earlier. Its Brahmana and the existence of an associated Kalpa-sutra
 
 
-### Page 87
+### Printed p. 87
 
 were stated at the very beginning of this section. Whether this shakha has its own Samhita remains entirely unknown to this day. The Charaka Samhita's opening names a sage "Paingi," whose son was likely "Paingya" — a person by this name is separately listed among those present at Yudhishthira's assembly hall (Sabha-parva, 4-23). Paingya's own son, **Madhuka**, is cited in the Brihaddevata (1-24) and referenced in passing across the Shatapatha, Aitareya, and Kaushitaki Brahmanas, as well as frequently in the Sankhyayana Shrautasutra — including his view on the Agnyadhana (fire-establishment) rite, which later commentators note as differing only slightly from the Kaushitaki view; on the question of Soma's associated deity, Paingya's view, according to the Kaushitaki Brahmana's statement, turns out to be the same as that of the Bahvricha. The Madhyandina Shatapatha Brahmana (14-9-3-16) further records that Madhuka-Paingya received special teaching from Yajnavalkya connected with the Vajasaneya sacrifice. Evidence for a Paingya-Grihyasutra or Dharmasutra appears in the Smritichandrika (Ashaucha-kanda, p. 14), the Maskari commentary on the Gautama-Dharmasutra (14-6-17), and Haradatta's Anakula commentary on the Apastamba Grihyasutra (8-21-9) — this branch's texts appear to have been more prevalent specifically in South India.
 
@@ -1932,7 +1932,7 @@ were stated at the very beginning of this section. Whether this shakha has its o
 Uddalaka, of the Gautama lineage (son of Aruna, hence also called "Aruni"), was the father of the famous Shvetaketu. Uddalaka Aruni — a resident of Panchala, contemporary with King Janamejaya, and a disciple of Dhaumya-Ayoda — has his story begin in the Adiparva (3-19). Owing to his Gautama lineage, this branch is known in the world as the "Gautama-shakha," though the Vyakarana-Mahabhashya and other texts call it "Aruneya" (a separate discussion of the Aruneya-Brahmana follows elsewhere in this chapter). A teacher named Gautama appears frequently in the Ashvalayana Shrautasutra and must have been a Rigveda teacher.
 
 
-### Page 88
+### Printed p. 88
 
 (A separate Samaveda "Gautama-shakha" also exists and should not be confused with this Rigveda branch — details given elsewhere.)
 
@@ -1949,7 +1949,7 @@ This name appears with several variants across the Brahmanda, Vayu, Vishnu, and 
 Beyond the three disciples who became shakha-founders, Shakapurni had a fourth disciple named (with variant readings) Gaja, Naigama, Niruktakrit, Nirukta, or Viraja — the authentic form cannot be determined with confidence. One associated Kalpa-sutra text is called "Hrasvika." The Shabara-bhashya on the Mimamsa-sutra (1-3-11) lists examples of Kalpa-sutra texts: "Mashaka, Hastika, Kaundinyaka," and similarly named works — raising the natural question, if "Gaja" is indeed the correct disciple-name, of what connection might exist between him and this "Hastika-Kalpa" text.
 
 
-### Page 89 — The Final Puranic Divisions of Shakha-Founders
+### Printed p. 89
 
 ### Bashkali Bharadvaja
 
@@ -1966,7 +1966,7 @@ That is: Bashkali Bharadvaja had three disciples.
 **Disciple 2 — "Pannagari":** variants include Pannagaani, Gaargya, and Bhajya across different Puranic manuscripts — of which the first name seems the more fitting. A possible connection to "Bhujyu Lahyaayani" (named in the Brihadaranyaka Upanishad, 3-3-1) is considered, though this identification has its own complications given the Brihadaranyaka-Kaushitaki tradition's own account,
 
 
-### Page 90
+### Printed p. 90
 
 leaving the third disciple's identity (whether a mere messenger or a genuine shakha-founder) unresolved from the Bhagavata account. Per the Ashtadhyayi (2-4-61), Pannagari was of the eastern (Prachya) country. The Brahmanda Purana instead names this third disciple "Arjava," with further variants:
 
@@ -1999,7 +1999,7 @@ The existence of the well-known Aitareya Brahmana itself confirms a correspondin
 That is: among the Rigveda's 21 shakhas, Ashvalayana, Aitareya, and others are counted — confirming Aitareya's place as one of the recognized 21.
 
 
-### Page 91
+### Printed p. 91
 
 **The Aitareya-Grihya:** though this shakha's Brahmana and Aranyaka are well known, its Grihyasutra is only inferred. Haradatta's commentary on the Ashvalayana Grihyasutra (1-6-20) notes: "And the Aitareyins' statement — [the mantra beginning] 'bhava,' etc., is common everywhere" — suggesting a shared marriage-rite recitation, plausibly drawn from an actual (if now-obscure) Aitareya Grihyasutra.
 
@@ -2016,7 +2016,7 @@ Since this distinctly Aitareya view doesn't appear in known Ashvalayana texts, t
 Bühler edited and published the Vasishtha-Dharmasutra as Rigveda-related, though which specific shakha it belongs to remains unclear. Kumarilabhatta's Tantravartika (1-3-11) writes as follows:
 
 
-### Page 92
+### Printed p. 92
 
 > गैरेव च परिगृह्येते । वासिष्ठं बह्वृचैरेव । शङ्खलिखितोक्तं च वाजसनेयिभिः । आपस्तम्बबोधायनीये तैत्तिरीयैरेव प्रतिपन्ने इत्येवम् ॥
 >
@@ -2035,7 +2035,7 @@ Attested in the Vyakarana-Mahabhashya (4-2-66 and 4-3-105); that Brahmana belong
 The sage Shaunaka was a resident of Naimisharanya; great sacrifices were performed in his hermitage, and for this reason he was called Bahvricha-simha (lion among the Bahvrichas). One of his disciples was Ashvalayana. According to the Mahabharata story, Ugrashravas told this after Janamejaya had performed the snake-sacrifice (Sarpa-satra).
 
 
-### Page 93
+### Printed p. 93
 
 In the Prapancha-hridaya a Rigveda shakha called Shaunaka is written of. In the second and fourth chapters of the Ananda-samhita of the Vaikhanasa tradition a Shaunakiya sutra of the Rigveda, different from Ashvalayana's, is also quoted. Nothing more than this can be said about this shakha.
 
@@ -2075,7 +2075,7 @@ In the Prapancha-hridaya a Rigveda shakha called Shaunaka is written of. In the 
 27. Shaunaka Shakha
 
 
-### Page 94
+### Printed p. 94
 
 The Vyakarana-Mahabhashya states the Rigveda has 21 shakhas, yet the list just compiled runs to 27 names. The author reconciles this by suggesting that some of the additionally-identified names should properly be understood as sub-divisions nested within the main twenty-one, rather than fully independent branches — though confirming exactly which ones is not straightforward given the limited evidence currently available: the six extra shakhas must be included within some of the others, and the first nine names and names 11–13 are settled. The Anubhashya's citation from the Skanda Purana, and a separate account in the Anandasamhita, both give the figure 24 Rigveda shakhas — suggesting either that a few names in the present list are duplicates/overlaps counted separately, or that all these sources made their count on a broadly similar (if not perfectly reconcilable) basis. Neither possibility, the author notes, would be especially surprising.
 
@@ -2094,7 +2094,7 @@ The Vyakarana-Mahabhashya states the Rigveda has 21 shakhas, yet the list just c
 
 ## Chapter Nine — The Brahmanas and Aranyakas of the Rigveda
 
-### Page 168 — Explaining the Meaning of the Word "Brahmana"
+### Printed p. 168
 
 Although "Brahmana" is grammatically a masculine-form word, it is used, when referring to this class of text, in the **neuter** gender. A "Brahmana" text consists of the sentences within the Samhita tradition that explain context, ritual application (viniyoga), and precedent/history (purva-itihasa) — matters necessary for understanding the Samhita's mantras — composed after those mantras themselves were already established and known. This neuter usage is consistent across the Taittiriya Samhita, Brahmana, Sutra, and Nirukta literature; the Taittiriya Brahmana (1-7-1) offers a clear example. The lexicon *Medini* distinguishes the word's senses directly:
 
@@ -2117,7 +2117,7 @@ The final occurrence of "Brahmana" in this verse is genuinely ambiguous — read
 Here "Brahmana" is unambiguously masculine; some scholars simply treat such instances as "Arsha" (archaic, sage-sanctioned irregular forms) without further debate. Turning to the subjects of knowledge contained within the Brahmana texts, the Atharvaveda states:
 
 
-### Page 169
+### Printed p. 169
 
 > तमितिहासश्च पुराणं च गाथाश्च नाराशंसीश्चानुव्यचलन् । (Atharvaveda 15-6-11)
 >
@@ -2150,7 +2150,7 @@ This "Durohana Brahmana" is explained as follows:
 From this, it's clear that the "Durohana-Brahmana" explains the meaning of the word "Durohana" itself. Another example:
 
 
-### Page 170
+### Printed p. 170
 
 > **यद्गौरवीतं तस्योक्तं ब्राह्मणम् ॥** (Aitareya Brahmana 8-2)
 >
@@ -2187,7 +2187,7 @@ Bhatta Bhaskara's introduction to his Taittiriya Samhita commentary (1-8-1) stat
 That is: the **Karma-Brahmana** explains the procedure for rites and the ritual application of mantras, without praising or criticizing the rites themselves; the **Kalpa-Brahmana** contains only the mantra-text itself, without stating its application.
 
 
-### Page 171 — "Anubrahmana"
+### Printed p. 171
 
 Commentators generally gloss this as "brahmana-sadrsham anubrahmanam" — "that which resembles a Brahmana is called Anubrahmana" — i.e., not a Brahmana proper, but a text resembling one. Some apply the term to small individual Brahmana-portions within the Samaveda; the sage Satyavrata and others apply it to the remaining seven Brahmanas other than the Tandya-Brahmana. The Nidana-sutra cites several such passages under this name. Bhatta Bhaskara's Taittiriya-Samhita commentary (1-8-1, on the Brahmana portion 1-6-11-1) glosses a passage:
 
@@ -2222,7 +2222,7 @@ The Rigveda has two Brahmanas: the **Aitareya** and the **Kaushitaki** (also cal
 - **Adhyaya 25:** the Prayashchitta (atonement) rites the Yajamana must perform, the timing of the Agnishtoma, and the duties of the Brahma-priest.
 
 
-### Page 172
+### Printed p. 172
 
 - **Chapters 26–30:** descriptions of the duties of other Ritvij priests.
 - **Chapters 31–40:** the yajnas a Kshatriya must perform, and the royal coronation (Rajyabhisheka) ceremony.
@@ -2252,7 +2252,7 @@ The Brahmana of the Sankhyayana shakha is called the Kaushitaki-Brahmana (some i
 > "In the northern Gujarat region, the Bahvricha Veda is proclaimed; there, the Kaushitaki-Brahmana and the Sankhyayana shakha are established."
 
 
-### Page 173
+### Printed p. 173
 
 According to this verse, the Brahmana belonging to the Sankhyayana shakha shares its name with the "Kaushitaki-Brahmana." Shankaracharya's Vedanta-sutra commentary (1-1-28 and 3-3-10) and Panini's sutra (5-1-62) both cite this Brahmana's name.
 
@@ -2277,7 +2277,7 @@ Among these, the **Aitareya Aranyaka** belongs to the Aitareya Brahmana, and the
 The first Aranyaka describes the **Mahavrata** rite — itself one portion of the Gavamayana described in the Aitareya Brahmana (adhyaya 3 [as read], khanda 1). This is a rite performed within a single day, and this section details the day's required observances: the morning pressing (Pratah-savana), midday pressing (Madhyandina-savana), evening pressing (Sayam-savana), and related matters.
 
 
-### Page 174
+### Printed p. 174
 
 The second Aranyaka has two parts: chapters 1–3 explain ritual meaning, while chapters 4–6 contain the well-known **Aitareya Upanishad**. The third Aranyaka describes the distinctions of accent (svara), articulation (sparsha), and breath (ushma) connected with the Samhita, Pada, and Krama recitation-methods, naming many sages. The fourth Aranyaka collects mantras connected with the Mahanamni verses, also found in the Samaveda's Naigeya shakha. The fifth Aranyaka describes the "Nishkevalya Shastra," recited on the midday-pressing day of the Mahavrata.
 
@@ -2312,7 +2312,7 @@ That is: Shaunaka wrote ten Rigveda-related texts — (1) Arshanukramani, (2) Ch
 Therefore, in Sayana's own view, it was Shaunaka himself who composed the fifth Aranyaka.
 
 
-### Page 175 — On the Aitareya Aranyaka, Scholar Keith Writes
+### Printed p. 175
 
 > "As might be expected they (the verbal coincidences between the Aitareya Brahmana and the Aranyaka) are constant and show unmistakably the connection of the two works."
 
@@ -2345,7 +2345,7 @@ The word "asmābhiḥ" ("by us") here may refer to the many disciples of Gunakhy
 
 ## Chapter Ten — The Rishis of the Rigveda
 
-### Page 176
+### Printed p. 176
 
 Before reciting a sukta's mantra, one must first state that sukta's rishi, meter (chandas), and deity — a tradition inherited from ancient times. It is said that reciting a mantra without knowing these three yields no benefit and constitutes a wrongdoing. Sayanacharya states, in the introduction to his commentary:
 
@@ -2380,7 +2380,7 @@ Mantras are not perceivable through the ordinary senses; whoever it was to whom 
 "Rishi" means "one who knows" — derived from the root *ṛṣ* in the sense of knowledge ("*ṛṣa-jñāne*"). By that logic, any knowledgeable person could be called "rishi." But the word "rishi" [in the specific Vedic sense]
 
 
-### Page 177
+### Printed p. 177
 
 does not carry this generic sense of "anyone who knows anything." Only those who directly perceived the mantras themselves are counted as their rishis — this is the general view; "perceiving" here means the mantras became revealed to them. Anandatirtha's own Rig-bhashya states:
 
@@ -2422,7 +2422,7 @@ The matter of the rishis is described in some detail in the Vāyu, Brahmāṇḍ
 That is: in this and the earlier Manvantaras the rishis practised hard austerity — some with the aim of obtaining mantras, others for reasons such as discontent, fear, sorrow, joy and grief. As the fruit of their austerity the mantras became manifest to them. So, as said before, all who saw the mantras are rishis. The same view is in the Nirukta and the Taittirīya Āraṇyaka.
 
 
-### Page 178
+### Printed p. 178
 
 The rishis of the first Mandala begin with Madhuchchandas and others; those who saw a hundred mantras are called "Shatarchina." The rishis of Mandalas 2–7 — Gritsamada, Vishvamitra, Vamadeva-Gautama, Atri, Bharadvaja, Vasishtha, Pavamanya, and others — are termed "Madhyama," while the 10th Mandala's rishis are called "Kshudrasukta" and "Mahasukta." The Ashvalayana Grihyasutra confirms this:
 
@@ -2461,7 +2461,7 @@ According to Harishchandra, excluding Shrutarshi, there are only these four divi
 Among the rishis, the first rank belongs to the Maharshis. Bhrigu, Marichi, Atri, Angiras, Pulaha, Kratu, Manu, Daksha, Vasishtha, and Pulastya — these ten are the mind-born sons of Brahma, called "Ishvara" (divine lords). Being the foremost among all rishis, they are given the designation "Maharshi."
 
 
-### Page 179 — 2. Rishi
+### Printed p. 179
 
 > ईश्वराणां सुता ह्येते ऋषयस्तान्निबोधत । काव्यो बृहस्पतिश्चैव कश्यपश्च्यवनस्तथा ॥ ९८ ॥ उतथ्यो वामदेवश्च अगस्त्यश्चौशिजस्तथा । कर्दमो विश्रवाश्च शक्तिर्वाखिल्यास्तथार्वतः ॥ ९९ ॥ इत्येते ऋषयः प्रोक्तास्तपसा चर्षितां गताः ।
 >
@@ -2494,7 +2494,7 @@ The Puranas state there are 19 rishis of the Bhrigu lineage, named as follows:
 > (A list of the Bhrigu-lineage rishi-composers: Bhrigu, Kavya, Pracheta, Dadhicha, [and others including] Jamadagni, Chyavana, Vitahavya, Sumedhas, Pṛthu Vainya, Divodasa, Vadhryashva, and Gritsa-Shaunaka — nineteen in total, all reciters of mantras.)
 
 
-### Page 180
+### Printed p. 180
 
 The mantra-seeing rishis of the Bhrigu lineage, numbered in the verse above:
 
@@ -2525,7 +2525,7 @@ The Mahabharata treats this lineage only this briefly before moving to other ris
 Among the Atharvaveda's many names is "Bhrigvangiro-veda" (the Veda of Bhrigu and Angiras) — reflecting the view that rishis of the Bhrigu and Angiras lineages are seers of most of that Veda's mantras. Among the Bhrigu-lineage rishis listed above, Bhrigu, Dadhyaj, and Shaunaka are clearly Atharvaveda-connected rishis; indeed, this same Shaunaka is the founder of the Atharvaveda's own Shaunaka shakha,
 
 
-### Page 181
+### Printed p. 181
 
 which should indeed be called Shaunaka's [tradition]. Many suktas of the Atharvaveda have Bhrigu, Gritsamada, and Shukra as their rishis; several are seen specifically by the rishi Shukra, and several more by Bhrigvangiras-lineage rishis — confirming why the Atharvaveda is called "Bhrigvangiro-veda."
 
@@ -2548,7 +2548,7 @@ These thirty-two, with one further, lost name, make the thirty-three rishis of t
 वसिष्ठ, शक्ति, पराशर, इन्द्रप्रमति, भरद्वसु, मैत्रावरुणि, कुण्डिन — *(Vasishtha, Shakti, Parashara, Indrapramati, Bharadvasu, Maitravaruni, Kundina)*. Among the Vasishthas is the rishi Parashara — father of Krishna-Dvaipayana, i.e., Veda-Vyasa himself, who holds (per the Brahma-sutra and the Mahabharata) that all the Vedas are eternal,
 
 
-### Page 182
+### Printed p. 182
 
 as he writes. Many modern scholars have found themselves unable to reconcile the Vedas with this view of Krishna-Dvaipayana.
 
@@ -2588,7 +2588,7 @@ These thirteen all belong to the Vishvamitra lineage; the Matsya Purana adds two
 *(19 + 33 + 6 + 6 + 7 + 13 + 3 + 2 + 3 = 92.)*
 
 
-### Page 183
+### Printed p. 183
 
 According to the Brahmanda Purana the number of rishis in these lineages comes to 90; according to the Matsya Purana, 92. Most probably the reading of the Brahmanda Purana is corrupt.
 
@@ -2605,7 +2605,7 @@ It was noted at this chapter's outset that the rishis named for a given mantra a
 **4.** The Taittiriya Samhita (5-2-3) and Kathaka Samhita (20-10) state that Rigveda Mandala 3, Sukta 22 was seen by Vishvamitra personally — yet the Sarvanukramani names its rishi as either Gathi or Gadhi.
 
 
-### Page 184
+### Printed p. 184
 
 For this reason, these rishis are not always the first seers of the mantras attributed to them; it may freely be said that the mantras were in use even before these rishis studied them. Rather than seers of the mantras, these rishis may be said to have made the meanings of the mantras manifest, or to have first employed the mantras in sacrifices and the like.
 
@@ -2628,7 +2628,7 @@ From what is known so far, mantras have appeared again and again: the same mantr
 That is: mantras do not become directly perceivable to the ignorant or to those who have not practiced austerity — this must be the intended sense of this statement.
 
 
-### Page 185
+### Printed p. 185
 
 There are as many mantras as are plentiful. But depending on the specific mantra, the power arising from it and who receives that power becomes clear only from context — the same mantra proving useful differently for different purposes. Since the quoted phrase is explained with the locative case (those with vision in the mantras, that is, knowers of the meaning of the mantra), the rishis were not only seers of mantras but also seers of their meaning.
 
@@ -2681,7 +2681,7 @@ Commenting on this, Uvata glosses "rishi" as "*ṛṣir mantrāṇāṃ vyākhy�
 > "The Veda itself is 'rishi.' Because of an exceptional connection through its study, understanding, and practice of its meaning, the word 'rishi' extends to human beings as well."
 
 
-### Page 186
+### Printed p. 186
 
 "Rishi" means Veda; one who studies it, understands its meaning, and practices its accompanying duties is fittingly called "rishi" too — hence both mantra-seers and mantra-meaning-seers share this title.
 
@@ -2704,7 +2704,7 @@ The rishis are the original founders of Arya-dharma (Hindu dharma), having lived
 For this reason alone, rishis have held especially venerable status since ancient times — even great kings worshipped and honored them highly; a king who saw his daughter accepted [in marriage] by a rishi considered it a blessing for his lineage's continuation (Janashruti gave his daughter in marriage to Raikva) — many such examples appear in the Mahabharata and elsewhere, and instances of offering rishis the seat of highest honor (agra-puja) recur across thousands of contexts. When Lord Krishna went as an emissary to the Kaurava assembly in the Mahabharata's Udyoga-parva to negotiate peace, beholding that wondrous assembly hall and gazing into its heights, he spoke thus of the rishis gathered there—
 
 
-### Page 187
+### Printed p. 187
 
 > पार्थिवीं समितिं दृष्ट्व्य ऋषयोऽभ्यागता नृप ॥ ५४ ॥ निमन्त्र्यन्तां मास्नैष्टे सत्कारेण च भूयसा । नैषां सनुपसिष्येषु शक्यं केनचिदासितुम् ॥ ५५ ॥ (Udyoga-parva, ch. 94)
 >
@@ -2745,7 +2745,7 @@ In the Brahmanas the phrase "*taducta-ṛṣikā*" is used in many places meanin
 > "As stated by the Blessed One [Buddha]: 'These, O Ananda, are the ancient great sages, the authors of the Vedas, the promulgators of the mantras.'"
 
 
-### Page 188
+### Printed p. 188
 
 The Blessed Buddha told Ananda that the ancient sages composed the Vedas and propagated them — so even by the Buddha's own account, rishis are credited as composers and propagators of the mantras. This shows that even the Buddha accepted that the rishis composed and propagated the mantras; one may say he had at least some regard for the Veda. But for later Buddhists this is an unacceptable matter.
 
@@ -2766,7 +2766,7 @@ Counting forward from the Mahabharata era's ruling dynasty — Parikshit, Janame
 Rishis existed in this king's era. The Kali Yuga is reckoned to begin from the time King Dharmaraja (Yudhishthira) departed the earth; by this reckoning, rishis can be said to have existed for roughly 400 years after that point.
 
 
-### Page 189
+### Printed p. 189
 
 The Rigveda has 1,028 suktas comprising 10,552 mantras (as already noted, p. 16). These have many rishis: generally all mantras within a sukta share one rishi, though occasionally a single sukta's mantras carry different rishis (a rare occurrence); the same holds for deities and meters — usually uniform within a sukta, though sometimes mixed.
 
@@ -2775,7 +2775,7 @@ Given this structure, the Rigveda's mantras can be classified three ways. First,
 A second classification method groups suktas by their principal deity — "devata-suktas." All Agni-focused suktas form one such group, Indra-focused suktas another, and so on. Mandala 9 follows this same deity-based logic internally: every sukta in it has Pavamana Soma as its sole deity, with the order of meters and rishis the same as in the other Mandalas. Apart from this ninth Mandala, grouping the suktas of the other deities into groups and studying them so is not the custom — though modern scholars, for convenience of study, have printed deity-organized collections (even as separate volumes).
 
 
-### Page 190
+### Printed p. 190
 
 There is no special benefit in arranging by the third (meter-based) method here; the traditional rishi-sequence is given priority. The names of the rishis in the Rigveda, with the Maṇḍala, Sūkta, ṛks and other details of what they saw, are given in the table below in alphabetical order. It is proper to explain how to read it; as examples, 3-4 names are explained here:
 
@@ -2809,7 +2809,7 @@ Here Asita Kāśyapa or Kāśyapa Devala is the rishi's name: of the sūktas fro
 
 ## Chapter Eleven — The Deities of the Rigveda
 
-### Page 205
+### Printed p. 205
 
 Among the mantras, whatever subject a given mantra primarily describes is spoken of as that mantra's deity — as already noted in the previous chapter via the citation "yā tenoktā sā devatā" ("she who is addressed by it is the deity"). If a mantra's essential subject is Agni, its deity is Agni; deities may likewise be Indra, the Ashvin-deities, the Maruts, Savitr, Surya, Rudra, Vishnu, Vayu, and others.
 
@@ -2818,7 +2818,7 @@ A sukta of one or several mantras may share a single deity throughout; or differ
 Agni, Indra, Varuna, the Ashvins, the Maruts, Vayu, Aditya, Ushas, Ratri, Mitra, Vishnu, Rudra, Soma, the Waters, and others are the principal deities — Agni and Indra having by far the most suktas, with other deities considerably fewer. Within each Mandala's sukta-sequence, Agni-deity suktas generally come first, followed by Indra-deity suktas, then other deities in turn — a pattern generally followed across all Mandalas. Mandala 9 alone is an exception: every sukta there shares Pavamana Soma as its sole deity, with no other deities appearing; only the rishis and meters vary within it.
 
 
-### Page 206
+### Printed p. 206
 
 Among the principal deities named above, depending on context, rivers, pressing-stones, knowledge, the arrow, the quiver, the sacrificial altar, the mortar and pestle, and similar objects also appear as deities in certain places. In the Danastuti hymns praising a king or patron's generosity, dialogues between two speakers are likewise treated as deities in several suktas. Mandala 10 in particular contains many such minor deities.
 
@@ -2837,7 +2837,7 @@ The Rigveda is filled, cover to cover, with hopeful aspiration — famously orie
 The rishis appear motivated by experiencing life's fullness rather than any attitude of renunciation (vairagya) toward it — only here and there a single mantra in the whole Rigveda is found expressing that this body is perishable and all life dream-like.
 
 
-### Page 207
+### Printed p. 207
 
 > ददात नो अमृतस्य प्रजायै (VII-57-6)
 >
@@ -2856,7 +2856,7 @@ Even long after deity-worship began, these natural phenomena continued to inspir
 Although embodied deities such as Indra, Varuna and Agni are found in the Vedas, the other deities are not fully embodied deities. Reading about these deities, one can readily recognize their natural origin: which aspect of nature took this particular form. This may be called **"arrested personification"** — attributing form and personality only partially to what is inherently formless. To appreciate that this personification remains incomplete, comparison with other traditions helps: the Greeks similarly conceived natural forces as deities, but over time these became entirely human in behavior. Their chief deity, Zeus — the original cause of everything, support of the whole world — is nonetheless also described (under the name "Jove") as fickle by nature, possessing the very flaws an ordinary person might have — complete humanization, in other words. The Vedic deities, by contrast, remain half in human-like form while the other half stays rooted in their original, foundational natural essence.
 
 
-### Page 208
+### Printed p. 208
 
 The qualities described for these deities generally recur across the Vedic pantheon as a whole. This personification is applied also to wholly lifeless things such as the door, the sacrificial post and the chariot, but not in a special degree; these occur only in some contexts.
 
@@ -2877,7 +2877,7 @@ Three views exist on this: (1) deities have human-like form; (2) they have no fo
 Before examining each deity's individual characteristics, one point should be fixed first: considerable variation exists between the Rigveda's deities and those of the much later Puranic texts — variation that developed gradually. The regard accorded certain deities in ancient Indian thought differs markedly from what later tradition gives their counterparts: some deities holding especially important places in the Vedas have no place at all in the Puranas, or, if they have one, it is of a very low rank.
 
 
-### Page 209
+### Printed p. 209
 
 In this way, deities holding a lesser place in the Vedas gained far greater prominence in the Puranas. Among the Rigveda's principal deities — Indra, Agni, and others — their standing in the Puranas diminished considerably, with Brahma, Vishnu, and Maheshvara (Shiva) becoming foremost instead. Vishnu, who stood far behind in the Rigveda, has great honor in the Puranas. Newer deities like Lakshmi, Parvati, and Kubera came to prominence in the Puranas; meanwhile, famous Vedic names — Aryama, Bhaga, Parjanya, Ukshas, and others — appear nowhere at all in the Puranas, while Savitr, Pushan, Mitra, Surya, and similar deities came to be merged and identified as one.
 
@@ -2893,7 +2893,7 @@ This Agni takes three forms: on earth, as fire; in the mid-region, as lightning;
 As soon as day breaks, one should perform the fire-rite to Agni and begin the day's duties — the day itself begins with fire. He is the eldest among all priests. The instant ghee is offered into the fire, Agni rises up in flame; his "teeth" (the arrangement of flames) are bright and pure, his head a form of radiant energy. He is the master (yajamana) of all — the master of the household. Shuchidan, Tapurmurdha, Vishvati, Grihapati — he alone is the family's own priest (kula-purohita), performing every priestly function himself; he is not merely a priest, but a sage (jnani) too. *(the word "Kavi": VII-15-2)*
 
 
-### Page 210
+### Printed p. 210
 
 Agni acts as a mediating messenger (duta) between gods and humans, performing this duty in yajnas — one prays to Agni to summon the other deities (*viśvasya dūtam amṛtam*, VII-16-1).
 
@@ -2908,7 +2908,7 @@ Following Agni, the next chief deity is **Indra** — with even more hymns dedic
 In the Veda, Indra lacks no admirable quality. Summarized briefly: Indra was born from heaven, or from earth (VII-20-5); as soon as born, he drank Soma (VII-98-3); he is the most ancient of deities, yet ever-youthful; strong, active, a hero, wise, of limitless power, radiant, wearing a fine helmet; golden-armed (*hiraṇyabāhuḥ*, VII-34-4); his horses are yoked
 
 
-### Page 211
+### Printed p. 211
 
 to his golden-horsed chariot; his weapon is the thunderbolt (vajra); none equals him in Soma-drinking, through which he becomes intoxicated and destroys the rakshasas (VII-22-1,2 & VII-29-1) — on one occasion drinking Soma poured from thirty vessels (VII-77-4), among other feats.
 
@@ -2933,7 +2933,7 @@ These traits — ordinary human pride, gluttony, drunken indulgence, blindness, 
 Indra's heroic feats are numerous — the sukta opens by promising to relate the principal ones. A demon named Ahi had obstructed the rivers flowing from the mountains and the waters descending from the atmosphere; Indra killed him with his thunderbolt and released the waters to flow again — the same episode is retold with variation across other mantras.
 
 
-### Page 212
+### Printed p. 212
 
 > अयोद्धेव दुर्मद आ हि जुह्वे महावीरं तुविबाधमृजीषम् । नातारीदस्य समृतिं वधानां सं रुजानाः पिपिष इन्द्रशत्रुः ॥
 > अपादहस्तो अपृतन्यदिन्द्रमास्य वज्रमधि सानौ जघान । वृष्णो वध्रिः प्रतिमानं बुभूषन् पुरुत्रा वृत्रो अशयद्व्यस्तः ॥ (I-32-6 & 7)
@@ -2962,7 +2962,7 @@ Here "parvata" is glossed precisely as "cloud" — the interpretation followed b
 Both theories leave room for objections. If Indra is the rain-deity, what role remains for the deity Parjanya? — this question naturally arises.
 
 
-### Page 213
+### Printed p. 213
 
 A third theory also exists — that of the Western scholar Hillebrandt. Here, Vritra is a demon who freezes and obstructs the waters during winter; Indra, acting like the sun, melts them and sets them flowing again. But this view does not suit a hot country like ours.
 
@@ -2981,7 +2981,7 @@ Bal Gangadhar Tilak, in his *Arctic Home*, offers a different reading: this Indr
 Apart from Agni and Indra, Soma is the Rigveda's most celebrated deity — the entire ninth Mandala is devoted to his praise, and references to Soma recur even while praising other deities elsewhere. When inviting Indra and Agni to a rite, the poet specifically prays they come for Soma-drinking. Tradition variously describes the Soma-vine as originally existing in heaven before coming to earth; on earth, its
 
 
-### Page 214
+### Printed p. 214
 
 abode was atop mountain peaks. The Soma-creeper was pressed by stones (gravana) to extract its juice, described as sweet, honey-like in taste — its drinking bringing mental joy, bodily strength, and vigor, extensively praised by the poets. This Soma-juice itself is described as being like ambrosia (amrita).
 
@@ -3013,7 +3013,7 @@ This mantra, addressing both deities, shows their distinction: "Indra performs t
 He observes people's honesty and dishonesty; his laws cannot be transgressed with impunity. Wrongdoers approach him with great humility, seeking forgiveness or compassion,
 
 
-### Page 215
+### Printed p. 215
 
 offering prayers. Varuna's relationship with his devotee is compared to that of father and son — people who have sinned through ignorance beg his forgiveness as a child calls out to its father.
 
@@ -3040,7 +3040,7 @@ Some Rigveda mantras connect Varuna with the deity Mitra — and since Mitra is 
 > "'[He goes] home, like the sun — thus Varuna is spoken of.' For he, by his own setting, brings the nights into being."
 
 
-### Page 216
+### Printed p. 216
 
 The setting sun is itself called "Varuna" — withdrawing and thereby creating the night. For this reason, Prof. Oldenberg holds that Mitra is identified with the sun and Varuna with the moon.
 
@@ -3059,7 +3059,7 @@ Mandala 7's suktas 67–74 are devoted entirely to the Ashvin deities, with many
 Many stories are told of these deities: they restored youth and long life to the rishi Chyavana, granting him worldly happiness (I-116-10); they rescued Bhujyu, son of Tugra, helplessly drowning in the ocean's depths after he prayed to them, finding him abandoned in a hopeless situation and safely bringing him to shore (I-116-5); they revived the rishi Rebha, who had been bound hand and foot and thrown into the water, and whom people supposed dead after ten days, and drew him out. (I-116-24; I-112-5)
 
 
-### Page 217
+### Printed p. 217
 
 The rishi Atri Saptavadhi, thrown into a fire-pit by a demon, was rescued by the Ashvins, who protect such devotees (I-116-8; VI-50-10). Rijrashva killed a hundred sheep and gave them to a wolf as food; his father, angered, cursed him to blindness; the wolf then prayed to the Ashvins to give Rijrashva sight, and they granted him eyes (I-116-16; I-117-17). Vishpala, whose leg was severed in battle, received an iron leg from them (I-116-15); when the cow of Sayu would not calve or give milk, they made her give milk (I-116-22). Many further such stories exist.
 
@@ -3078,7 +3078,7 @@ Many suktas are devoted to Savitr, who — seated in a golden chariot — destro
 This Gayatri is the tenth mantra of the 62nd sukta in Mandala 3, and recurs in the Samaveda (1462), the Shukla Yajurveda's Vajasaneyi Samhita (3-35; 22-9; 30-2; 36-3), the Krishna Yajurveda's Taittiriya Samhita (1-5-7-4 and 4-1-11-1), and the Taittiriya Aranyaka (1-11-3). In the Rigveda this mantra is nowhere found to be called "Gayatri"; in the Yajurveda, praise of the Gayatri is abundant.
 
 
-### Page 218
+### Printed p. 218
 
 Surya is so called when wholly luminous; he is the son of Dyauh (Heaven) and Aditi; Ushas is his wife. Seven horses draw his chariot; he gives life to the world of the moving and the unmoving, and is witness to the acts of all beings. In later Puranic texts, this deity retains only a small, ordinary place, considered subordinate to the world's greater regulating powers. The ṛks addressed to Surya in the Rigveda are only 60½.
 
@@ -3101,7 +3101,7 @@ Vishnu carries a further name, "Shipivishta," bearing two possible senses — "o
 > "The poet, therefore, asks Vishnu not to be ashamed of this epithet, because says he, the form indicated by the bad name is only temporarily assumed as a dark armour for the purpose of fighting the Asuras, and as it was no longer needed, Vishnu is invoked to reveal his true form to the worshipper."
 
 
-### Page 219
+### Printed p. 219
 
 This unfavorable form was assumed only temporarily, for defeating demons; once that task was accomplished, the form became unnecessary, hence worshippers pray for Vishnu to reveal his true form.
 
@@ -3126,7 +3126,7 @@ Per Tilak's reading, the Ushas so described is not the daily dawn but the dawn o
 In this "sunrise-becoming" period, many days passed, during which Ushas moved like an infatuated young woman heading to meet her beloved — implying both a many-day gap between the horizon's reddening and actual sunrise, and that all those days were counted as belonging to a single extended "Dawn." For the words "ahāni bahulāni" ("many days") here, Sayanacharya and other scholars offer differing interpretations.
 
 
-### Page 220
+### Printed p. 220
 
 The philosophical tradition found in the Rigveda connects to India's much broader philosophical heritage. Our country is renowned as a land of philosophy — from ancient times, people here have fearlessly questioned life's uncertainties and pursued answers relentlessly. From royal sages like Janaka and Ajatashatru, to Yajnavalkya, Nachiketa, and other Brahmin thinkers, to Shankaracharya, Kumarila Bhatta, and various social reformers, our country has deeply engaged with the world's philosophical foundations — so it is only natural that the seeds of this enduring philosophical tendency should already appear in the Rigveda itself.
 
@@ -3145,7 +3145,7 @@ While performing yajnas and similar rites, rishis began attending closely to the
 Questions like "Who am I? Where did I come from? How did this varied universe come into being?" seem to have persistently occupied the rishis' minds. Though the things prayed for in the Veda are largely worldly — wealth, cattle, land, progeny, and similar earthly goods — questions of life, death, and what follows death clearly occupied their thoughts as well. Because the rishis held a strong desire to continue living, they came to believe that life in the world of the deities, after death, would be eternal — giving this the name "amritatva" (deathlessness).
 
 
-### Page 221
+### Printed p. 221
 
 Many speculative accounts exist regarding this world's origin and beginning. In (X-121), Hiranyagarbha is named as the cause of creation; in the Purusha-sukta (X-90), the cosmic Virat-Purusha is described as the world's root cause; in the 82nd sukta (X-82), everything is said to arise from water alone.
 
@@ -3159,14 +3159,13 @@ Whatever the case, the hopeful spirit (asha) so characteristic of the Veda is un
 
 ## Chapter Twelve — Meters (Chandas)
 
-### Page 221 (continued)
 
 Across every language, the most celebrated, elevated texts are composed in meter (chandobaddha). In Sanskrit, the Puranas, Dharmashastras, and Kavyas are all metrical works; the Vedas follow this same pattern, falling under metrical composition. Several reasons likely explain why verse became the norm from the very beginning. First: feelings naturally take the form of rhythm or meter (chandas) more readily than plain prose — meter meaning the patterned arrangement of high and low, long and short sounds. All mantras were composed to please the deities, and verse sung to a tune delights the mind more than dry prose. Above all, in a time without writing materials, the vast mass of the Veda could be preserved over long ages only in verse. Since metrical texts are far easier to memorize and retain than prose — a matter of common experience — the Vedas came to be composed in verse.
 
 The Shiksha texts, discussing the defining characteristics of meter, state—
 
 
-### Page 222 — "छन्दः पादौ तु वेदस्य" ("Chandas is the Veda's feet")
+### Printed p. 222
 
 Just as legs are necessary for a person to stand, meter (chandas) is equally necessary for the Vedas to endure, unaltered, across time.
 
@@ -3200,7 +3199,7 @@ The source opens this section with a versified mnemonic listing meter-openings i
 | " | 25 | 5-5-5-4-6 (वा); चतुर्थश्चतुष्कः पदपङ्क्तिः *(caturthaś catuṣkaḥ padapaṅktiḥ)* — "(or) the fourth of four: Padapaṅkti" | अग्ने तमद्य *(agne tamadya)* | 4-10-1 |
 
 
-### Page 223 — Gayatri Variants (continued)
+### Printed p. 223
 
 | Meter-type | Syllables | Pattern | Sutra (rule) | Example (opening) | Location |
 |---|---|---|---|---|---|
@@ -3232,7 +3231,7 @@ Below the table, the source continues with a further mnemonic verse stringing to
 | उष्णिक् *(Uṣṇik)* | 28 | 7-7-7-7 | चतुःसप्तकोष्णिगेव *(catuḥsaptakoṣṇig eva)* | मंसीमहि त्वा *(maṃsīmahi tvā)* | 10-26-4 |
 
 
-### Page 224
+### Printed p. 224
 
 Mnemonic verse continuing the sequence:
 
@@ -3266,7 +3265,7 @@ Further mnemonic verse:
 | (3) स्कन्धोग्रीवी वा *(Skandhogrīvī vā)* | 36 | " | (३) स्कन्धोग्रीवी वा *((3) skandhogrīvī vā)* | " | " |
 
 
-### Page 225 — Brihati Variants (continued)
+### Printed p. 225
 
 | Meter-type | Syllables | Pattern | Sutra (rule) | Example (opening) | Location |
 |---|---|---|---|---|---|
@@ -3295,7 +3294,7 @@ Further mnemonic verse:
 | विष्टारपङ्क्तिः *(Viṣṭārapaṅktiḥ)* | 40 | 8-12-12-8 | मध्यमौ चेद् विष्टारपङ्क्तिः *(madhyamau ced viṣṭārapaṅktiḥ)* | अतीयाम निद *(atīyāma nida)* | 5-53-14 |
 
 
-### Page 226
+### Printed p. 226
 
 Mnemonic verse:
 
@@ -3318,7 +3317,7 @@ Mnemonic verse:
 | ज्योतिष्मती *(Jyotiṣmatī)* | 44 | 12-12-12-8 | द्वादशिनस्त्रयोऽष्टकश्च ज्योतिष्मती *(dvādaśinas trayo 'ṣṭakaś ca jyotiṣmatī)* | अग्नेन्द्रेण *(agnendreṇa)* | 8-35-1 |
 
 
-### Page 227 — Trishtubh Variants (continued)
+### Printed p. 227
 
 | Meter-type | Syllables | Pattern | Sutra (rule) | Example (opening) | Location |
 |---|---|---|---|---|---|
@@ -3352,7 +3351,7 @@ Mnemonic verse:
 | | | (36+40) 12-8-12-8=40 | | त्रिवन्धुरेण *(trivandhureṇa)* | 1-47-2 |
 
 
-### Page 228 — Pragatha Variants (continued)
+### Printed p. 228
 
 | Meter-type | Syllables | Pattern | Sutra (rule) | Example (opening) | Location |
 |---|---|---|---|---|---|
@@ -3380,7 +3379,7 @@ Mnemonic verse:
 | 4 अष्टिः *(Aṣṭiḥ)* | 64 | 16-16-16-8-8 | अष्टिपादाः षोळशास्त्रयः अष्टकौ च *(aṣṭipādāḥ ṣoḷaśās trayaḥ aṣṭakau ca)* | त्रिकद्रुकेषु *(trikadrukeṣu)* | 2-22-1 |
 
 
-### Page 229 — Sankirna (continued), and the Kriti Family
+### Printed p. 229
 
 | Meter-type | Syllables | Pattern | Sutra (rule) | Example (opening) | Location |
 |---|---|---|---|---|---|
@@ -3409,7 +3408,7 @@ As already noted, apart from total syllable-count, no other rule governs these m
 Whether this variance arose from carelessness on the part of the Vedic poets themselves, or from some discrepancy that crept into the text as it has come down to us, cannot be said with certainty.
 
 
-### Page 230
+### Printed p. 230
 
 Two opinions exist on this subject. Some hold that the Vedas, being non-human in origin (apaurusheya), faultless, and sacred, make it inappropriate to imagine any discrepancy in the received text — such readers take it upon themselves to somehow reconcile any apparent metrical irregularity wherever it appears. Others hold that acknowledging discrepancies in the received text is acceptable. Neither view should be adopted unconditionally in full; a middle path between the two is more appropriate. The view of the learned is to follow a change of reading where one change applies to many mantras, and a change of metre where the metre is accepted as slightly altered and this applies to many mantras.
 
@@ -3450,7 +3449,7 @@ Here, instead of "sūrmyā," it may be read (restored) as "su ūrmi ā."
 > *restored, as printed:* वृष्टिं परिज्मा वातो ददातु (7-40-6) — *vṛṣṭiṃ parijmā vāto dadātu* (the print shows no visible change in this line)
 
 
-### Page 231
+### Printed p. 231
 
 **(5)** Some words are commonly written incorrectly — for example, "pāvaka" is to be read "pavāka," and "suvānaḥ" as "svānaḥ." Many such words exist.
 
@@ -3471,7 +3470,7 @@ Vedic poets were master craftsmen in the art of poetry — later poets do not co
 
 ## Chapter Thirteen — Commentators on the Rigveda
 
-### Page 232
+### Printed p. 232
 
 Many commentators have written Rigveda commentaries (bhashya) since ancient times. Modern scholars too have tried to explain the Vedic meaning in the vernacular languages as it seemed to them. Without taking up the habit of reviewing such vernacular translations by moderns, the commentaries and explanations written in Sanskrit by the ancient scholars, with brief accounts of their lives, will be set out here as the occasion arises.
 
@@ -3487,7 +3486,7 @@ Among these commentators, those who completed a full commentary specifically on 
 As far as currently known, the earliest Rigveda commentator is **Skandasvami**. Well-known later commentators drew on statements from his commentary. At the end of the first Adhyaya of the first Ashtaka a verse about him occurs; the same verse recurs at the end of the fourth Ashtaka.
 
 
-### Page 233
+### Printed p. 233
 
 > वल्लभी विनिवास्ये तावृग्गर्थागमसंश्रुतिं । भर्तृध्रुवसुतश्चैव स्कंदस्वामी यथाश्रुति ॥
 >
@@ -3518,7 +3517,7 @@ Skandasvami did not write a commentary on the entire Rigveda. Among surviving ma
 Skandasvami holds that the Vedas are primarily meant for use in yajnas; at the start of every sukta, he provides a verse or gloss identifying that sukta's rishi and deities. In his view, knowledge of meter (chandas) is unnecessary for understanding the Veda's meaning.
 
 
-### Page 234
+### Printed p. 234
 
 > न छन्दः । अनुपयुज्यमानवचनत्वादिति ।
 > *na chandaḥ | anupayujyamāna-vacanatvād iti |*
@@ -3565,7 +3564,7 @@ Madhava Pandita opens his own commentary with this invocation:
 This same auspicious verse also appears in Banabhatta's *Kadambari*. Since it's implausible that the Samaveda-commentator Madhava Pandita borrowed this verse from Bana, Madhava Pandita must predate Bana, who lived in the first half of the 7th century CE. It follows that Narayana — Skandasvami's associate and Madhava's father — lived around 630 CE, placing Skandasvami himself in this same period, as already established.
 
 
-### Page 235
+### Printed p. 235
 
 ### 3. Udgitha
 *(Approximate period: 630 CE)*
@@ -3597,7 +3596,7 @@ The Nighantu-commentator Devarajayajva (1313 CE) also predates Sayanacharya. In 
 > *(Devarajayajva states that his own work draws on the various Anukramanis and on the Veda-commentaries composed by Skandasvami, Bhavasvami, Guhadeva, Shrinivasa, Madhavadeva, Uvata, Bhatta Bhaskaramishra, Bharatasvami, and others, in the commentarial tradition of Madhava, son of Shri Venkatacharya.)*
 
 
-### Page 236
+### Printed p. 236
 
 Devarajayajva writes that his commentary is made after examining the Namanukramani in the commentary of Madhava, son of Venkatacharya, and the commentaries of other acharyas — confirming Venkata Madhava predates Devarajayajva.
 
@@ -3638,7 +3637,7 @@ Devaraja, in his own Nighantu-commentary (at 1-14-18), cites Venkata Madhava's c
 Devaraja cites Venkata Madhava's commentary at many further points in his own text — but many of these cited statements are not found in the Venkata Madhava commentary currently available. It's possible Venkata Madhava composed **two separate commentaries**.
 
 
-### Page 237 — Manuscript Copies of Venkata Madhava's First Commentary
+### Printed p. 237
 
 1. Travancore Government Library — the first Adhyaya of the first Ashtaka.
 2. In the possession of Pandit Sambashiva Shastri.
@@ -3665,7 +3664,7 @@ That is: he states there is no wordy elaboration in this commentary, though he c
 **(2)** Venkata Madhava made an unusually thorough study of the Brahmana texts, evident throughout his commentary. In his view, the Veda's meaning cannot easily be understood without knowing the Brahmana texts.
 
 
-### Page 238
+### Printed p. 238
 
 Venkata Madhava's own verse on his methodology:
 
@@ -3681,7 +3680,7 @@ This shows that Venkata Madhava studied the Aitareya, Kaushitaka, Shatapatha, Ta
 **(3)** Venkata Madhava's commentary also extensively cites the Katyayana Sarvanukramani, the Nidana-sutra, the Nighantu, the Nirukta, Shaunaka, and the Brihaddevata as supporting examples. At many points he references "Nirukta" or "Yaska" generically without naming a specific passage — and generally cites the shorter/abridged recension of the Nirukta.
 
 
-### Page 239
+### Printed p. 239
 
 Venkata Madhava also cites the Brihaddevata extensively, generally aligning with McDonell's manuscript "A" — and at some points, his readings appear superior to McDonell's own manuscript.
 
@@ -3705,7 +3704,7 @@ Some count the number of ṛks as 10,402; the dvipadas are included in this. If 
 > "In the land called Aryavarta lay a great region known as Meruttara, to the south of which was a village called Matarapujya, home to a thousand Brahmins. There resided Lakshmana, a Brahmin of the Kashyapa lineage."
 
 
-### Page 240
+### Printed p. 240
 
 > त्रिंशता क्रतुभिर्विष्णुं कोशयावास वेदवित् । वेदानां भाष्यमकरोन्न्याव्या यो वेदभूषणम् ॥ ७ ॥
 >
@@ -3740,7 +3739,7 @@ That is: Madhvacharya was born after 4,300 years of the Kali era had elapsed —
 **His commentary:** composed in verse (shloka) form, covering only the Rigveda's first 40 suktas — that is, the first two chapters and a small portion of the third. Shri Raghavendra Yati, a disciple in his lineage, states in his own *Mantrartha-manjari*—
 
 
-### Page 241
+### Printed p. 241
 
 > ऋक्शाखागतैकोत्तरसहस्रसूक्तमध्ये कानिचिच्चत्वारिंशत् सूक्तानि भगवत्पादैः...व्याख्यातानि
 >
@@ -3781,7 +3780,7 @@ That is: this teacher interprets the Veda in three ways — first, addressing de
 **(1)** In his commentary on the very first mantra, since the very first word is "Agni," he interprets it as "the most excellent, the foremost" — a reading he attributes to Badarayana [Vyasa] himself.
 
 
-### Page 242
+### Printed p. 242
 
 > ऋक्संहितायां स्वाध्याये निरुक्ते व्यासनिर्मिते ।
 >
@@ -3812,7 +3811,7 @@ Anandatirtha wrote 37 works in total, including the *Mahabharata-Tatparya-Nirnay
 **Jayatirtha** wrote glosses on Madhvacharya's Rig-Bhashya, Gita-Bhashya, and other works — earning him the renowned title "Tikacharya" (Master of Commentarial Glosses). He lived roughly 20–25 years after Madhvacharya, and may have begun writing his works from the year 1302 CE.
 
 
-### Page 243
+### Printed p. 243
 
 On Rigveda 1-3-10's word "Vajinivati," Jayatirtha notes Madhva used it as an indication without a case-ending. On this, Narasimha's own Vivriti (explanatory sub-commentary on Jayatirtha) states:
 
@@ -3847,7 +3846,7 @@ This suggests Narasimha resided in the border region between Karnataka and Mahar
 In his own commentary, he cites the Shabara-bhashya, Chandrika, Aitareya-bhashya, Sutrakara-kantharava, the Gita, Kanva-shruti, and similar works — the *Mantrartha-manjari* itself standing as good testimony to Raghavendra Yati's scholarly caliber and erudition.
 
 
-### Page 244 — Narayana's Explanatory Commentary on the Jayatirtha Gloss
+### Printed p. 244
 
 Like Narasimha, another scholar named Narayana also wrote an explanatory commentary on Jayatirtha's gloss, titled *Bhāvaratna-prakāśikā*; a copy is held at the Baroda Library. He is recorded as a disciple of Raghavendra.
 
@@ -3867,7 +3866,7 @@ Among these names, **Bhoja, Vijnaneshvara,** and the **Chandrika-author** are es
 Who exactly Atmananda's elder brother Lakshmidharacharya was cannot be determined with certainty — he is not the same Lakshmidharacharya who composed the *Kalpataru* (in 1142 CE),
 
 
-### Page 245
+### Printed p. 245
 
 whose father is named Bhattahridaya, whereas Atmananda's own father is stated as Vishnuprakashaka — confirming these are two distinct individuals. From the above record it is certain that Atmananda was earlier than the year 1217. Among Vedic commentators, Atmananda cites Skanda, Udgitha, Bhaskara, and others, but never cites Sayana's examples — suggesting Atmananda lived somewhat before Sayana, and since no stronger evidence has been found so far, it must be said that his period cannot be later than the **13th century**.
 
@@ -3900,7 +3899,7 @@ Atmananda was an **Advaitin**, following Shankara's philosophy, and the spirit o
 > "They call it Indra, Mitra, Varuna, Agni; and also that divine, well-winged Garutman. That which is One, the wise call by many names — they call it Agni, Yama, Matarishvan."
 
 
-### Page 246
+### Printed p. 246
 
 That all the Vedas' meaning rests in the Supreme Self alone is what this mantra's commentary conveys; when glossing individual words like "Agni," Atmananda selects only those senses through which knowledge of the Supreme Self arises.
 
@@ -3936,7 +3935,7 @@ Among Vedic commentators, **Sayanacharya** holds an especially venerable positio
 His commentaries on the Vedas' Samhitas and Brahmanas are not only exceptionally excellent and clear but also correctly reveal the subtle truths hidden within the vast body of Vedic material
 
 
-### Page 247
+### Printed p. 247
 
 in a fully accessible way — an immense service. Even accounting for all the earlier commentators, their works aren't fully available to us today, with only some names known; where Vedic commentaries do survive, they typically cover only a small, abridged portion. Among all who received honor for composing Veda-commentaries, Sayana's own achievement stands foremost. His own celebrated fellow-commentators were his brothers — ministers to the Vijayanagara kings, who protected the Vedic commentarial tradition and composed many excellent texts, achieving leading positions in scholarship. Owing to circumstance, this great man's biography has not come down to us in full detail — even so, we present here, with what help is available, a summary of the main points of his life.
 
@@ -3954,7 +3953,7 @@ Madhavacharya is credited with many works, though not all attributions are fully
 **(6) Vaiyasika-nyayamala** — a commentary explaining the Vedanta-sutras.
 
 
-### Page 248
+### Printed p. 248
 
 The last two of these works were composed, when Madhavacharya gave up the ministry and took sannyasa under the name Vidyaranya, with the help of his teacher Bharati-tirtha.
 
@@ -3973,7 +3972,7 @@ The third brother, **Bhoganatha**, though less famous than the other two, was ev
 While Sayana and Madhava excelled in the Veda, Vedanta, Mimamsa, and Dharmashastra, **Bhoganatha was a poet of the first rank** — attested by the many works Sayanacharya cites from him in his own *Alankara-sudhanidhi*, and by the verse-form Bitragunta inscription itself. Sayana cites from six of Bhoganatha's works in total.
 
 
-### Page 249 — Bhoganatha's Six Works
+### Printed p. 249
 
 1. **Ramollasa** — a poetic work in praise of the Ramayana.
 2. **Tripuravijaya** — describing Shiva's destruction of Tripura.
@@ -4001,7 +4000,7 @@ Kampana was the second son of Sangama I — younger brother of Harihara, the emp
 That a scholar who composed commentaries on all four Vedas possessed extraordinary learning is only natural — but that this same man was also an exceptional warrior, wielding a sword in battle with real valor, is genuinely astonishing to consider. These were not merely deeply immersed Mimamsakas skilled at explaining difficult Vedic mantras — they were capable administrators of a great kingdom, and mighty warriors who themselves entered the battlefield. Immense scholarship combined with worldly shrewdness and sound judgment.
 
 
-### Page 250
+### Printed p. 250
 
 Mental strength, physical strength, scholarship, and heroism all combined in them. Alongside his lord Sangama, Sayana personally led an army to defeat Kampana, the Chola king, and the chieftain of Garudanagara (*Indian Antiquary*, 1916, p. 23). The *Alankara-sudhanidhi* describes his valor:
 
@@ -4026,7 +4025,7 @@ Sayana passed away in **1387 CE**, during Harihara II's reign — placing him at
 Among his works, the commentaries on the Vedic Samhitas and Brahmanas are by far the most important — sufficient testimony alone to his scholarly depth. But Sayana wrote more than these commentaries; many further texts are attributed to him, or appear scattered across reference catalogues. Many of these attributions cannot be accepted as genuine — on grounds of style and treatment of subject matter, it's clear that ordinary scholars composed some of these and their works simply became attached to Sayana's famous name by reputation. The texts listed below, however, can confidently be called genuinely his on every count, and their own internal colophons support this same conclusion.
 
 
-### Page 251
+### Printed p. 251
 
 From the time he was engaged in politics he must have had the intention of composing works on Dharmashastra, grammar, poetics and the like; therefore, living under the patronage of the Vijayanagara kings, he composed many useful and interesting works on the different sciences. Below, so far as it can be determined, is the list of these texts in their likely order of composition.
 
@@ -4051,7 +4050,7 @@ The next three texts — Prayashchittasudhanidhi, Dhatuvritti, and Alankarasudha
 > "His (Sangama's) crown-jewel among ministers is Sayana, son of Mayana."
 
 
-### Page 252
+### Printed p. 252
 
 > श्रेण मायणपुत्रेण सायणेन मुनीषिणा । ग्रन्थः कर्मविपाकाख्यः क्रियते करुणावता ॥
 >
@@ -4086,7 +4085,7 @@ The next three texts — Prayashchittasudhanidhi, Dhatuvritti, and Alankarasudha
 These commentaries showcase Sayanacharya's unparalleled scholarship — his genius shines through here more than in any of his other works, earning them a permanent place in Sanskrit literature and standing as the foremost of everything he wrote. The opening verses of the Taittiriya Samhita commentary reveal something remarkable: **King Bukka first asked his own guru, Madhavacharya, to compose the Veda-commentaries**. But Madhavacharya, weighed down by his responsibilities, did not personally undertake the task — instead directing his own younger brother Sayanacharya to compose them, while himself remaining a guide and source of encouragement throughout rather than stepping away entirely. In gratitude for his elder brother's guidance, Sayana named the commentaries **"Madhaviya"** (of/belonging to Madhava).
 
 
-### Page 253
+### Printed p. 253
 
 Sayanacharya wrote commentaries for these Samhitas:
 
@@ -4122,7 +4121,7 @@ He also commented on the Brahmana and Aranyaka texts belonging to these Samhitas
 Per this list, Sayanacharya composed his Krishna Yajurveda commentary first, before turning to the other Vedas. Yet the Rigveda is established, on many grounds, as foremost among the four Vedas — the foundation of our culture and the most ancient of the four. If one asks why Sayana did not begin with the Rigveda commentary instead, he answers this himself at the opening of his Rigveda-Bhashya-Bhumika (introduction): the Vedas' primary use is in yajnas, and whatever yajna is performed, its central officiant is the **Adhvaryu priest** — who, taking up a given form of the sacrifice, enacts/describes it (this is the sense of "*yajñasya mātrāṃ vimimīte*," "he measures out the yajna's form"). What he must follow is the Yajus [Yajurveda].
 
 
-### Page 254
+### Printed p. 254
 
 Hence the Veda he must know first is the Yajurveda — so Sayana composed that commentary first, taking up the Rigveda only afterward. His own family tradition was Yajurvedic besides, making this a natural order for him as well.
 
@@ -4141,7 +4140,7 @@ The **Kanva-Samhita (Shukla Yajurveda) bhashya's introduction** briefly discusse
 The **Atharvaveda-bhashya's introduction** covers, on Puranic authority, the Atharvaveda's exceptional usefulness and necessity for the king's priest (rajapurohita) and the Brahma priest; studying the Veda grants knowledge of mantra-meaning, and the introduction also covers the Veda's own authority (pramanya) and the determination of word-meanings.
 
 
-### Page 255
+### Printed p. 255
 
 Across all these introductions, the topics fall into two broad groups: elements common to all the Vedas, and elements specific to a single Veda.
 
@@ -4163,7 +4162,7 @@ The Vedas are extremely ancient texts, and their language differs greatly from t
 Beyond these six, the **Purana, Itihasa, Dharmashastra,** and the **Anukramani texts** are called Upangas (subsidiary limbs) of the Veda, and are likewise essential. For determining the precise meaning of mantras, the **Mimamsa-shastra** is absolutely indispensable — thorough study of all these is required before undertaking Vedic commentary. Mimamsa itself divides into Purva- and Uttara-Mimamsa, both ultimately serving the same goal: properly explaining the Veda's meaning.
 
 
-### Page 256
+### Printed p. 256
 
 > "पूर्वोत्तरमीमांसयोर्वेदार्थोपयोगे गौतिस्स्व एव"
 >
@@ -4182,7 +4181,7 @@ Moreover, it can fairly be said that **no other commentary comprehensively expla
 For modern scholars researching the special elements hidden within the vast body of Vedic material, understanding the traditionally received meaning remains essential — the very foundation-stone for their work. No other text presents this traditional interpretation as clearly and completely as Sayana's commentary. However far modern scholarship advances, it must remain grateful to Sayana — no building stands without a foundation, and Sayana's commentaries occupy exactly that place. It is impossible to imagine what state Vedic scholarship would be in today without them. The Western scholar Prof. Wilson, who translated the Veda into English, expressed this same view, writing as follows—
 
 
-### Page 257
+### Printed p. 257
 
 > "He (Sayana) undoubtedly had a knowledge of his text far beyond the pretensions of any European Scholar, and must have been in possession, either through his own learning, or that of his assistants, of all the interpretations which had been perpetuated by traditional teaching from the early times."
 
@@ -4212,7 +4211,7 @@ Some scholars hold that "Ravana" is simply another name for Sayanacharya himself
 Nothing is reliably known of his background — no solid evidence exists, and he never mentions his own circumstances anywhere in his text. Copies of his commentary exist: one at the India Office,
 
 
-### Page 258
+### Printed p. 258
 
 one at the Mysore Oriental Library and another at Lahore. None is complete: the Mysore copy has the first Ashtaka and the Lahore copy Ashtakas 4–5. The copy in London reads "saṃvat 147…"; the last figure has been erased. On this basis it may be conjectured that this copy was written in about the first quarter of the 15th century.
 
@@ -4234,7 +4233,7 @@ His commentary can fairly be called a summary of Sayana's, closely following it 
 *(Approximate period: end of the 15th century CE)*
 
 
-### Page 259
+### Printed p. 259
 
 > जज्ञान एव व्यबाधत स्पृधः प्रापश्यद्वीरो अभि पौंस्यं रणम् । अवृश्चदद्रिमव सस्यदः सृजदस्तभ्नान्नाकं स्वपस्यया पृथुम् ॥ (ऋ. सं. १०-११३-४)
 > *jajñāna eva vyabādhata spṛdhaḥ prāpaśyad vīro abhi pauṃsyaṃ raṇam | avṛścad adrim ava sasyadaḥ sṛjad astabhnān nākaṃ svapasyayā pṛthum || (ṛ. saṃ. 10-113-4)*
@@ -4268,7 +4267,7 @@ His commentary has not been located anywhere, though he is known to have compose
 In the Nighantu commentary (3-4-11), where the meaning of the word "amātya" is explained, a line by Uvata is quoted — on this basis, it can be conjectured that Uvata too composed a Rigveda commentary. (Dr. Raj's article, read at the Fifth Oriental Conference, p. 261)
 
 
-### Page 260
+### Printed p. 260
 
 But since this same citation also occurs in a Yajurveda commentary, whether Uvata composed a genuine Rigveda commentary remains genuinely ambiguous.
 
@@ -4299,7 +4298,7 @@ The commentators discussed above are the principal ones. It is understood that m
 
 ---
 
-### Page 284 (concluding a prior passage)
+### Printed p. 284
 
 > अथर्ववेदादिमन्त्रोऽयं पिप्पलादादृगुच्यते । वरुणदैवतः । छन्दो गायत्री । अत्र च शं नो भवन्तु इत्यत्र आपो भवन्तु इति पठ्यते ॥
 >
@@ -4347,7 +4346,7 @@ This commentary is understood to survive in complete form at Gwalior.
 
 
 
-### Page 285
+### Printed p. 285
 
 Having now discussed the subtle particulars of many Veda-commentators, let us turn to introducing the authors of the **Padapatha** — the word-by-word (as opposed to continuously euphonically-combined) recitation text of the Vedic Samhitas.
 
@@ -4356,7 +4355,7 @@ The Padapatha of the Vedic Samhitas is extremely ancient. Whether the Padapatha 
 Padapathas exist only for the **Samhitas** — the Brahmana, Aranyaka, and other Vedic portions have none, since no tradition of studying their Padapatha specifically developed. Commentaries themselves differ only slightly from the Padapathas — from a commentary, a mantra's intended meaning becomes known, but understanding that meaning requires word-division (padaccheda) first; and knowing a word's grammatical nature, its suffixes, and its compound-formations likewise requires the Padapatha. Padapathas are thus extremely ancient relative to the Vedas and extremely important — practically an integral part of the Veda itself — and of immense help to commentators.
 
 
-### Page 286
+### Printed p. 286
 
 Anyone wishing to understand the Vedas must study all the Padapathas. In contexts where a single word carries different meanings, differing methods of word-division, shakha-specific variant forms, or meaning-based distinctions all prove useful — all understood through the Padapathas. While one established order governs the sequence of word-division and accent-arrangement, how much intelligence and labour those who arranged them used cannot fail to astonish Vedic researchers.
 
@@ -4383,7 +4382,7 @@ And elsewhere:
 Devamitra Shakalya was deeply learned in the Vedas and founded five Samhitas (or shakhas). He is also known by three further names: **Vidagdha Shakalya, Devamitra Shakalya,** and **Sthavira Shakalya.**
 
 
-### Page 287
+### Printed p. 287
 
 This Shakalya is mentioned in both the Nirukta and the Rik-Pratishakhya. Keith and other Western scholars hold that Shakalya lived roughly 500–600 years BCE — an opinion without solid basis. Taking the Puranic accounts above as the basis instead places his era within the Mahabharata period, roughly **3000 BCE**.
 
@@ -4412,7 +4411,7 @@ The Calcutta Asiatic Society's catalogue describes a Vajasaneya-Samhita-Padapath
 
 ---
 
-### Page 296 (concluding the Padapatha chapter)
+### Printed p. 296
 
 > नावगृष्ठम् । यथा शाकल्येन अधिवासं इति नावगृहीतम् । आत्रेयेण तु अध्यवासं इत्यवगृहीतम् । तस्मादवग्रहोऽनवग्रह इति ॥ (Skandasvami's Nirukta-bhashya, 2-13)
 >
@@ -4433,7 +4432,7 @@ The Pratishakhyas and the **Sarvanukramani**, already known to us, help those wh
 The single most important text aimed specifically at explaining the Veda's meaning is Yaska's Nirukta. No earlier text serving this same purpose has been found to have survived; but this text too
 
 
-### Page 297
+### Printed p. 297
 
 cannot be said to belong to the time of the Vedas themselves. Yaska sometimes glosses words in a specifically Vedic sense, and sometimes in the sense of Sanskrit as then commonly spoken — and occasionally applies both senses to the very same word. For example:
 
@@ -4450,7 +4449,7 @@ This argument settles one important point: **even in Yaska's own time, the Veda 
 Two further considerations from the Nirukta confirm this. If the Veda were already understood by people, what need would there be for a lexicon (shabdakosha) at all? And why would the Nirukta repeatedly perform etymological derivation (rūpa-vṛkṣa-vṛtti — tracing which root a word-form derives from and how) on words, citing other commentators' interpretations before arguing for his own? If the words were already familiar, such effort to establish their meaning would be unnecessary. Yaska appears to lean on grammar as his main aid in proposing meanings — inherited tradition does not seem to have helped him much, suggesting that tradition itself was already fading by his time. **A considerable gap must therefore separate the Veda's own era from Yaska's.**
 
 
-### Page 298
+### Printed p. 298
 
 Considering all these points, we cannot accept everything Yaska says as correct; yet the help the Nirukta has given toward understanding the meaning of the Veda is immense.
 
@@ -4471,7 +4470,7 @@ In the Vedic era, everything proceeded on the strength of faith — one might ev
 Even though the **Purva-Mimamsa-shastra's** stated purpose is to establish the Veda's meaning, examining the text from beginning to end reveals not specific Vedic meanings but rather the *method* by which the Veda should be interpreted — laying out many interpretive rules rather than glossing mantras directly. For example:
 
 
-### Page 299
+### Printed p. 299
 
 > श्रुतिलिङ्ग वाक्यप्रकरणस्थानसमाख्यानां समवाये पारदौर्बल्यमर्थविप्रकर्षादिति ॥
 >
@@ -4488,7 +4487,7 @@ In the *Vedartha-prakashika*, Sayanacharya explains, for every Rigveda mantra: t
 Modern scholars find many shortcomings in Sayanacharya's commentary by their own lights — most importantly, that Sayana never examines the mantras from a critical or historical perspective. For him, the Veda is a body of sacred text in which every statement carries authoritative validity; attempting to critically examine it would itself be a mistake. Since mantras exist for use in yajnas, with each mantra devoted to a specific deity, it is precisely this ritual-application perspective that governs his entire commentary.
 
 
-### Page 300
+### Printed p. 300
 
 Because of this reverence for the Veda, his commentary is seen in many places to be incoherent. Where the meaning is doubtful or unclear, he gives the opinions of four or five persons and leaves the matter there without giving his own decision. In explaining some sentences he is seen fitting the sense of one case-ending of a noun to another case-ending to suit his own view. The principle that roots have many meanings is used by him countless times. For one and the same word he sometimes gives a different meaning in each context. He does not seem to hesitate to supply the word or words needed to complete the sense of a sentence.
 
@@ -4503,7 +4502,7 @@ One example may be given to show that the intent of the Veda had been lost or wa
 That is: since "kasmai" ("to whom") applies to one without a fixed, determinate form, it comes to apply to Prajapati himself — Ka thus becoming, in effect, a name for the Creator.
 
 
-### Page 301
+### Printed p. 301
 
 > युद्वा सृष्ट्यर्थं कानुयते इति कः । कवेर्डप्रत्ययः ।
 >
@@ -4530,7 +4529,7 @@ One side of the picture has been given above; the other cannot be ignored. Consi
 > "........Those who recollect the history of Vedic scholarship........know best that with all its faults and weaknesses Sayana's Commentary has a *Sine qua non* for a scholarlike study of the Rigveda. I do not wonder that others who have more recently entered on that study are inclined to speak disparagingly of the scholastic interpretations of Sayana. They hardly know how much we all owe to his guidance in effecting our first entrance into this"
 
 
-### Page 302
+### Printed p. 302
 
 > "fortress of Vedic language and Vedic religion, and how much even they, without being aware of it, are indebted to that Indian Eustathius.....Who does not know how much assistance may be derived from a first translation, even though it is imperfect, nay, how often the very mistakes of our predecessors help us in finding the right track? If we can now see further than he could, let us not forget that we are standing on his shoulders."
 
@@ -4541,7 +4540,7 @@ As already said, Sayanacharya gives several derivations for a single word, and f
 The names of some other Ṛgveda commentaries also occur: the Ravana-bhashya, the Kaushika-bhashya, the Gudhartharatnamala and others. Devaraja, the commentator on the Nirukta, cites in his commentary the Veda-commentaries of Bhavasvami, Rahadeva, Shrinivasa, Madhavadeva and others. All these seem to be earlier than Sayanacharya, but none of their works can now be found.
 
 
-### Page 303
+### Printed p. 303
 
 The Yajurveda commentaries of Mahidhara and Uvata are very famous, but they are not so helpful for the Ṛgveda commentary; only in understanding the ṛks that are common to the Ṛgveda and the Yajurveda can the two commentaries be compared.
 
@@ -4552,7 +4551,7 @@ On the days other than the non-study days (Pratipad, Ashtami, Chaturdashi, Purni
 Beginning Vedic study required prior **upanayana** (the sacred-thread initiation with the Gayatri mantra) — without it, one had no standing to study the Veda at all. Throughout the period of study, the student had to reside in the guru's own household, serving him with devotion. These regulations are set forth in detail in the Grihyasutra texts.
 
 
-### Page 304
+### Printed p. 304
 
 When the study of one's own shakha is complete, if there is time and capacity, the other shakhas (the other Vedas) may also be studied. After the studies are over, the disciple satisfies the guru with a fitting dakshina, performs the snataka-vrata, marries and may become a householder. This is the ancient tradition.
 
@@ -4585,7 +4584,7 @@ The same verse, divided into its twelve individual words:
 > १ओषधयः २सं ३वदन्ते ४सोमेन ५सह ६राज्ञा । ७यस्मै ८कृणोति ९ब्राह्मणः १०तं ११राजन् १२पारयामसि ॥
 
 
-### Page 305
+### Printed p. 305
 
 Here the words are marked with the numbers 1, 2, 3 (and so on). This mantra has 12 words in total. When performing word-division, the Samhita's euphonic accent-changes are not indicated in the Pratishakhya texts, so they are not detailed here either.
 
@@ -4608,7 +4607,7 @@ That is: each word is paired with the next and recited together, following the S
 Example: Anuloma (forward) 1+2; Viloma (reverse) 2+1; Anuloma (forward) 1+2.
 
 
-### Page 306
+### Printed p. 306
 
 **Second definition of Jata:**
 
@@ -4629,7 +4628,7 @@ Within Jatapatha, five distinct patterns of word-combination occur, named **Kram
 **(2) Utkrama** — a single word repeated twice in a row (1+1, 2+2). Example: *oṣadhaya oṣadhayaḥ || sam sam || vadante vadante ||* etc.
 
 
-### Page 307
+### Printed p. 307
 
 **(3) Vyutkrama** — a word joined with the preceding one (2+1, 3+2). Example: *samoṣadhayaḥ | vadante sam | somena vadante* etc.
 
@@ -4658,7 +4657,7 @@ The second half of the mantra is recited following this same pattern.
 That is: first the Jatapatha recitation of words 1, 2, 3; then their reversal (viloma); then a repeated recitation of the same words again — this method is called **Ghanapatha**.
 
 
-### Page 308
+### Printed p. 308
 
 **Ghanapatha's full combination formula:**
 
@@ -4686,7 +4685,7 @@ That is: mastery of Samhita, Padapatha, Kramapatha, correct pronunciation, accen
 
 ## Chapter Nineteen — Modern Efforts in Vedic Study
 
-### Page 309
+### Printed p. 309
 
 Having clarified in earlier chapters what the Veda and Vedangas are, and explained the Rigveda in specific detail, we now turn to examining the proper method of Vedic study, reviewing both modern and ancient efforts made toward it.
 
@@ -4695,7 +4694,7 @@ As Western scholars came to our country, many took up the study of our literatur
 Let us now briefly examine the modern efforts made toward Vedic study.
 
 
-### Page 310
+### Printed p. 310
 
 In the middle of the eighteenth century the well-known French writer **Voltaire** praised the intellectual power of the Brahmins that is seen in the four Vedas. In 1784 the Asiatic Society of Bengal was founded to study ancient literature. **Wilkins** translated the Bhagavad Gita the next year. In 1805 **Colebrooke** wrote an essay on the subject "The Vedas are the sacred books of the Hindus". It is commendable that he wrote such a valuable essay in the conditions of that time.
 
@@ -4710,7 +4709,7 @@ The German scholar **A. Weber** wrote *Indische Studien*, covering the Vedas, Ve
 **Max Müller**, a man of great intellect, stands foremost among those who studied the Sanskrit language and wrote books; there is no branch he has not touched. He has written on the interpretation of the Veda, the science of language, history, Vedanta, grammar and every other subject. All his writings are in the form of lectures, and his style is very simple; it has been a great help in making the Sanskrit language and learning popular. More than all this, he did not study Sanskrit as a foreigner; with the same attitude as our own countrymen would have,
 
 
-### Page 311
+### Printed p. 311
 
 he studied as one of us. Because he wrote with that same attitude, he generally presented the opinions of the books according to tradition; but when criticising he did not write like one bound to tradition; he gave priority to the subject. In Hindu shastra no other European scholar has written as impartially as he.
 
@@ -4723,7 +4722,7 @@ Among later scholarship, **Muir's** *The Original Sanskrit Texts* (5 volumes) st
 That is: for each topic, he first cites relevant Rigveda material, then the Brahmanas and their appendages, and finally the various Smriti-class texts — covering the Vedangas, Shrautasutras, Grihyasutras, Manu and other Dharmashastras, and the Puranas. From this, our own ancient writers' opinions on various matters, and how these opinions shifted across eras, become clear. Topics covered include the caste order, Brahmin-Kshatriya relations, the relations between the Hindus, Persians, Greeks and Romans, the linguistic evidence for the Vedas' origin and authority, Hindu history, and life in Vedic-era society. This book is immensely useful for any serious student of the Rigveda.
 
 
-### Page 312
+### Printed p. 312
 
 **Dr. Haug** published the Aitareya Brahmana; its introduction is very attractive and contains many useful points.
 
@@ -4738,7 +4737,7 @@ The two German translations by **Ludwig** and **Grassmann** deserve attention; t
 **Geldner** and **Pischel**, two German scholars, jointly produced a Vedic-studies volume clarifying how the Veda's meaning should properly be approached. They re-examined obscure or seemingly contradictory Vedic words, tracing them to their proper forms and offering fresh, previously unclear interpretations; several suktas were re-translated into German with notes on the words and on the formation of the words, showing the method of studying the Vedic mantras.
 
 
-### Page 313
+### Printed p. 313
 
 Their conclusions blend ancient and modern viewpoints, neither fully accepting tradition nor entirely rejecting it without reason — a genuinely balanced approach.
 
@@ -4753,7 +4752,7 @@ Besides the books mentioned above there are countless articles and reviews; thes
 Among **Indian** scholars, **S. P. Pandit** began translating the Rigveda into both English and Marathi, writing clear, concise annotations on difficult passages under the title ***Vedartha-yatna*** — unfortunately, he passed away having completed only through the third Mandala.
 
 
-### Page 314
+### Printed p. 314
 
 **Tilak** wrote two independent works, *The Orion* and *The Arctic Home in the Vedas* — both critical studies of the Veda: the first discusses the date of the Veda (the Ṛgveda is thousands of years older than the date fixed by European scholars), the second the dwelling-place of the Aryans (the Aryans first lived near the North Pole).
 
@@ -4770,7 +4769,7 @@ Having now surveyed the work of ancient and modern scholars toward Vedic study, 
 Every student, in their school years, reads many textbooks across subjects, generally aiming to pass examinations. Is his aim merely to pass the examinations, or to remember what the books contain? What should the teacher's aim be? For neither teacher nor student are these the aim; they should not be. After his schooling is over, according to his age, the grade of his learning, his station in life,
 
 
-### Page 315
+### Printed p. 315
 
 he should gain the power of applying one's own intellectual capacity in any context, and determining how to benefit oneself and others — or grasping the underlying principle of any new subject encountered through experience — is, at minimum, what education should achieve.
 
@@ -4783,7 +4782,7 @@ As already discussed, Sayanacharya's traditionalist approach accepts received op
 Western scholars, by contrast, approached Vedic study critically from the outset. Among them there were some, such as Wilson, who said that to explain the meaning of the Veda only one like Sayanacharya is qualified,
 
 
-### Page 316
+### Printed p. 316
 
 and that the Sayana-bhashya itself shows the right path. But **Roth**, changed the method of Vedic study radically from the root and began the modern critical method — inference and comparison were the main principles of his method, examining the Rigveda historically, gathering every occurrence of a word, comparing its usage alongside related terms, and tracking its meaning's evolution over time. Roth, however, setting out to refute Sayanacharya and the other Vedic scholars, pushed tradition entirely aside; this was his mistake, and because of it his explanations, though they cannot be called wrong, cannot be easily accepted in many places.
 
@@ -4803,7 +4802,7 @@ The word **"Arya"** shows a similar range of meaning:
 > इना विश्वास्यार्य आ द्युम्नानि मानुषाणाम् — (9-61-11)
 
 
-### Page 317
+### Printed p. 317
 
 > मंहिष्ठो अर्यः सख्ये — (8-19-36)
 > वक्ष्वेऽटयो रन्थ्विरस्त्वे — (7-31-5)
@@ -4823,7 +4822,7 @@ In this way, every sentence containing such words must be examined and its meani
 **Astikas**, who accept the Veda's authority, hold that the Vedas are beginningless (anādi) and eternal (nitya) — never originating at any point in time, having existed since beginningless time. Whatever needs to be known in this vast universe is held to be contained, in compressed form, within the Veda — the ultimate authority. The Shatapatha Brahmana states: "Prajapati desired to know all the moving and unmoving beings and the whole mass of things in the world. Then he saw that all this is contained in the Ṛgveda, Yajurveda and Samaveda, which are called the Trayī. All kinds of metres, praises, breath and deities were in it. It is eternal; it has no destruction; it is also called Sat (that which is). This Veda contains everything; therefore he thought: I myself shall become of the form of this Veda." On this same subject the Purusha-sukta says:
 
 
-### Page 318
+### Printed p. 318
 
 > तस्माद्यज्ञात्सर्वहुत ऋचः सामानि जज्ञिरे । छन्दांसि जज्ञिरे तस्माद्यजुस्तस्मादजायत ॥ (Purusha Sukta)
 >
@@ -4854,7 +4853,7 @@ Put simply: the Veda describes rituals granting heaven and worldly/other-worldly
 That is: the Veda teaches a path — distinct from perception and inference — for both attaining desired ends and avoiding undesired ones.
 
 
-### Page 319
+### Printed p. 319
 
 Many texts discuss the Veda's non-human origin (apaurusheyatva) at length, this subject is set out in detail in Sayana's introduction; here it is enough to say that the Veda's being apaurusheya is the Vedic view. Those who hold this view, that is, who believe that the Vedas are apaurusheya, self-authoritative and teach the supreme truth, are known as Astikas.
 
@@ -4879,7 +4878,7 @@ Two things become clear from such statements:
 Supporting this same view are mantras using verb-roots meaning "to take form/be born" (jāta) or "birth" (janya) in connection with the mantras themselves.
 
 
-### Page 320
+### Printed p. 320
 
 > मन्त्रं ये वारं नर्या अतक्षन् (7-7-6) । अवस्यवो न वयुनानि तक्षुः (1-19-8) । विश्वान्यर्यो भुवना जजान (2-35-2) । इन्द्र ब्रह्माणि जनयन्त विप्राः (7-22-9) । तस्मा उक्थं जनये यज्जुजोष (7-26-1) । इन्द्राय ब्रह्म जनयन्त विप्राः (7-31-11) ।
 >
@@ -4904,7 +4903,7 @@ Such genuinely divergent views coexist within the Veda itself, making any single
 One plausible resolution: the rishis originally lacked full confidence in their own poetic power, and so came to believe their own utterances were not truly their own composition, but something that dawned on them through divine grace — lacking the courage to consider this belief mistaken. **This very belief may be the seed from which the later, firmer doctrine of Vedic apaurusheyatva grew**, becoming progressively more entrenched over time.
 
 
-### Page 321
+### Printed p. 321
 
 It has been said above that the Upanishads, which teach spiritual principles, are better than the Saṃhitā. The Mīmāṃsakas too have upheld the same view. Sayanacharya, however, has maintained that the Veda's intended purpose is sacrifice and the like. So much for the view of the ancients; now the moderns.
 
@@ -4917,7 +4916,7 @@ The metre of the ṛks, the many varieties in it and the skill of their composit
 **Another view** holds that the Ṛgveda is not only a book of verse but also history. Some wars are spoken of in the Ṛgveda, and there is a story of Sarama, the Phanis and the Angirases. On this basis some points have been decided: long ago a great war took place between the Aryans and a people called Phoenicians, both of whom had earlier lived in India or near it; in this war the Phoenicians were defeated and had to go to Greece, Rome and other regions. The Phoenicians were the first of the civilised peoples of the world; the civilisation of the ancient countries Assyria, Babylonia, Egypt, Greece and others has its root in the civilisation of these Phoenicians and Aryans. They had first lived in Afghanistan or the western part of India and, for some reason, migrated to the western countries and settled there. At that time there was a strait joining the Red Sea and the Mediterranean, and through it ship-trade with Europe went on; in course of time the strait was closed, and the trade between Europe and the Hindu countries stopped. This seems to be merely a world of conjecture.
 
 
-### Page 322
+### Printed p. 322
 
 The Saṃhitā can be divided more clearly into three kinds: mantras concerned with sacrifices and dharma, spiritual mantras, and worldly (vyavaharika) mantras. The religious mantras are in general addressed to the deities, in the form of praise of them, and of prayer for wealth, sons, cattle and similar things. The spiritual mantras are very few; in them are answers to questions such as who am I, whence did I come, what is the first cause of the world. As for the worldly mantras, it is not easy to separate the religious from the worldly, but a worldly mantra may be taken to be one not addressed directly to the deities.
 
@@ -4934,7 +4933,7 @@ The 18th sukta of the tenth Mandala concerns the funeral rite. This is the rite 
 Next come the suktas that tell history. They are historical only in name; the history to be learned from them is very little. In general these suktas tell of the victory of some kings or royal families and of their praising Indra for the victory. Kings can please the deities only through purohitas; for this they take refuge in great rishis such as Vishvamitra. These rishis, besides satisfying the deities, also sing the praise of the master (the donor). (7-18; 1-7 in 7-33; 7-83, etc.)
 
 
-### Page 323
+### Printed p. 323
 
 **Danastuti** (praise-of-gift) hymns praise the donor's qualities, name the gift itself, and record the donor's lineage, the poet's own name, family, and gotra (22-25 in 7-18 and 12-15 in 5-30, etc.).
 
@@ -4959,7 +4958,7 @@ Finally, **Brahmodyas** are a form of riddle-hymn — describing someone's quali
 
 ## Chapter Twenty-Two — The Rigveda: Its Doctrine
 
-### Page 324
+### Printed p. 324
 
 As discussed earlier, the great majority of Rigveda suktas connect to some doctrine or belief tied to the deities — determining a sukta's context, its divine connection, and its dedicated deity requires real care. Two aspects of the Rigveda's content deserve special note. First: these mantras of praise (stuti) each belonged to a specific rishi — not every rishi's mantra held equal renown, and what survives as "the Rigveda's view" is really a merger of many individual views across a long period, so any general statement about its "intent" necessarily glosses over real historical variation, capturing only shared, common qualities.
 
@@ -4970,7 +4969,7 @@ Even granting limited planning, the rishis clearly composed with real worldly aw
 The Vedic doctrine's most important trait, and its practical value, lies in its embodiment of ritual action (karma) — of great use to practitioners and result-seekers alike. The Rigveda's genuine poetic spirit suggests an era where sacrificial practice was already well-established and mature.
 
 
-### Page 325
+### Printed p. 325
 
 Its verses, used in ritual acts of yajnas — composed with a poet's rhythmic care, or sung with a warrior's rallying spirit — sought longevity, wealth, fame, sons, and cattle for the community through fire-offerings and Soma-libations (see e.g. 7-1-5; 7-1-23).
 
@@ -4991,7 +4990,7 @@ In the Vedic era, deities were **not enshrined in temples** for worship, nor wor
 
 ## Chapter Twenty-Three — Social Life in the Vedic Era
 
-### Page 326
+### Printed p. 326
 
 Modern researchers, using **comparative philology**, have established with reasonable confidence that Indians, Persians, Greeks, Germans, and Italians all once formed a single unified group, living together in one place. The **Avesta**'s language shows close similarity to the Rigveda's language, indicating that, in ancient times, one group split off, another remained, and both continued residing side by side for a long period. Later, the Hindus entered India specifically. It can be determined, with reasonable precision, from the names of rivers appearing in the Rigveda, which places the Aryans first settled. Apart from the Ganga, the names of the other rivers of the northern country occur again and again. The Sindhu and its own tributary rivers — the **Vitasta** (present-day Jhelum), **Asikni** (Chenab), **Parushni** (Ravi), **Vipas** (Beas), and **Shutudri** (Sutlej) — and the names Yamuna and Sarasvati also appear in the Rigveda. The Ganga river's name appears just once, in a single place (10-75-5). This suggests that, when much of the Rigveda was composed, the Aryans had not yet penetrated as far as the Ganga's banks. The **Kubha** (Kabul) and **Suvastu** (the Swat) river-names also occur, confirming that at the time much of the Rigveda was composed, the Aryans were settled across the region spanning Kabul to the Punjab.
 
@@ -5002,7 +5001,7 @@ Among people's chief occupations were **agriculture** and **animal husbandry**. 
 > प्रीहिमत्रं यवमत्रमथो माषमथो तिलम् । (Atharva — 6-140-2)
 
 
-### Page 327
+### Printed p. 327
 
 Parched grains, and flour mixed with curds or ghee (*karambha*), were offered to the deities (3-35-3, 7; 3-52-5, 7). Many trees are named, and there are hymns addressed to them (7-34-23; 7-35-5; 10-97-15). Pieces of meat are mentioned, mostly for the homa (1-161-10). In 5-29-7, 8-12-8 and 8-66-10 it is said that many buffaloes were cooked or eaten; from these it can be known that meat-eating too was in use. Soma-drinking was a common practice: besides offering it to Indra and the other deities, their worshippers too drank soma, and it is said here and there that they were intoxicated by soma (6-47-3; 8-48-3). Surā (liquor) was also drunk (7-86-6; 8-2-12). But it is known from the Dharmashastras of Manu and others that later both soma- and surā-drinking were forbidden.
 
@@ -5021,7 +5020,7 @@ The father was the master of the house. Marriage was regarded as very sacred; no
 That is: exercise authority over your husband's mother, father and brothers, meaning look after their welfare. Elsewhere, further—
 
 
-### Page 328
+### Printed p. 328
 
 > "*bhartuścaiva piturbhrāturhṛdayānaṃdinī sadā*" — that is, be always a delight to the heart of the husband's father, brother and the rest. That is: women held an honoured place in domestic life, and they were themselves the cause of the happiness and joy of the household (10-85).
 
@@ -5046,7 +5045,7 @@ Manu too (9-69-70) says that in some circumstances a widow may marry her husband
 That husbands and wives abandoned their own dharma, and adultery, are known to have existed (10-34-4, 10-40-6, 2-29-1). In one mantra women are said to be unruly and fickle-minded (8-33-17).
 
 
-### Page 329
+### Printed p. 329
 
 Speaking falsehood was held a great offence (4-5-5), and it was believed that the deities punish such people (1-152-1, 7-49-3, 7-84-4).
 
@@ -5071,7 +5070,7 @@ Indeed, through Mandala 9, the Rigveda shows no established basis for caste dist
 > "The Brahmin was his mouth; the Rajanya (Kshatriya) was made his arms; that which became the Vaishya was his thighs; from his feet the Shudra was born."
 
 
-### Page 330
+### Printed p. 330
 
 From the Virat-Purusha's face the Brahmin was born, from his arms the king (Kshatriya), from his thigh-region the Vaishya, and from his feet the Shudra.
 
@@ -5092,7 +5091,7 @@ That is: the four varnas were organized according to their respective qualities 
 
 ## Chapter Twenty-Four — Special Grammatical Features in the Rigveda
 
-### Page 331
+### Printed p. 331
 
 Comparing Vedic Sanskrit with classical Sanskrit reveals considerable differences on both sides — verb-forms and noun-declensions differ significantly, in word-formation there is a certain order and discipline; in the later language the forms are fewer in number and their formation is harder: where the case-forms had two or three forms there is now only one. Some tiṅanta (finite verb) forms have disappeared altogether. The Veda has one verb-form expressing possibility (the subjunctive), which no longer exists at all; of the eight verb-forms that show only the sense of the action, without gender or number, only one is now in use. The Veda also has many varieties of sandhi. Only a few main points are examined here; further grammatical peculiarities will be discussed in detail when they occur in the mantras.
 
@@ -5115,7 +5114,7 @@ Classical grammar holds that there is no sandhi when a vowel follows dual forms 
 > अविनासं रोदसी धिष्ण्येमे — (7-72-3)
 
 
-### Page 332
+### Printed p. 332
 
 Within a single word, an *n* following *ṛ, r* or *ṣ* customarily becomes *ṇ*. In the Veda, however, the *n* becomes *ṇ* even when these sounds stand in different words of one sentence; this applies mostly to the pronoun forms "naḥ" and "ena".
 
@@ -5145,7 +5144,7 @@ In the **plural of Nominative and Vocative cases**, "āsa" often replaces plain 
 In the **neuter plural of a-stem nouns**, both "-ā" and "-āni" occur — the Rigveda favoring "-ā," the Atharvaveda favoring "-āni" more heavily, with both forms occasionally appearing together in the same passage. Examples—
 
 
-### Page 333
+### Printed p. 333
 
 > इनो अग्ने वीततमानि हव्या (7-1-18) । कृषु यदन्ना समवृक्त जंभैः (7-3-4) । पिता नो अग्ने सौभगा दिदीहि (7-3-10) । यो दैव्यानि मानुषा जनूंषि (7-4-1) — इत्यादि ।
 
@@ -5166,7 +5165,7 @@ In the **Locative singular** the *i* becomes *ā* in some places; the locative s
 > त्वं धृष्णो धृषता वीतहव्यम् (7-19-3) । युत्वायर्आ युनजते धियस्काः (7-27-1) — इत्यादि ।
 
 
-### Page 334
+### Printed p. 334
 
 In the **Genitive singular**, the final vowel of the stem takes no guṇa, only the case-suffix being added (e.g., *ari + as = aryaḥ*). For i-stem feminine nouns, the Nominative plural also lengthens — e.g., *bhūmīḥ*.
 
@@ -5199,7 +5198,7 @@ In the third-person singular of the Ātmanepada, "e" sometimes appears in place 
 In the imperative, second-person singular, many varieties of forms are found; mostly "dhi" stands at the end: "śaśādhi," "kṛdhi," "śrudhi" and so on (according to Pāṇini, "dhi" should not be added to the last two). Forms like "śṛṇudhi" and "gahi" also occur.
 
 
-### Page 335
+### Printed p. 335
 
 In the second-person plural the forms "dhana" and "tana" are also used in place of "tha" and "ta". In the imperative second-person singular the ending "si" is also added — examples: kṣeṣi (7-18-2), bhakṣi (7-41-2), yakṣi and veṣi (7-16-5).
 
@@ -5227,7 +5226,7 @@ Here, "ādadīmahi" and "saṃjayema" are the intended verbs — but in the firs
 and so on.
 
 
-### Page 336
+### Printed p. 336
 
 A verb-prefix is sometimes used once joined to its verb, then repeated again alone, detached, later in the same sentence:
 
@@ -5245,14 +5244,13 @@ Only a small selection of special grammatical forms has been illustrated in this
 
 ## Chapter Twenty-Five — The Age of the Vedas
 
-### Page 336 (continued)
 
 No one has definitively settled the question of the Vedas' age. Among scholars who have attempted to date them, no consensus exists, and it cannot be said that any single determination has become firmly established. Whether this question is even worth pursuing further might itself be questioned — but it matters because comparative philology, social/political history, and linguistics all converge on this point: our nation's own culture, and the foundations of ancient Hindu-Aryan civilization, cannot be properly understood without knowing the Veda's era. A complete historical understanding of our own past requires it.
 
 Among surviving texts of our country, the Vedas are held to be the most ancient — a settled matter. But whether the Aryans were already present in our land at that time, or arrived from elsewhere, remains unresolved, and the era of Vedic composition demands careful examination. Among the Vedas, the **Rigveda** is held to be the most ancient, and many scholars have attempted to determine its era.
 
 
-### Page 337
+### Printed p. 337
 
 Scholars attempting to date the Rigveda have offered various bases for their conclusions, but none has proven definitively correct — the Rigveda's true era remains undetermined by anyone. It's worth clarifying at the outset what is and isn't actually known.
 
@@ -5269,7 +5267,7 @@ From the last parts of the Ṛgveda it is known that the Aryans had settled in t
 Brahmanism (Vedic doctrine) was already well established before Buddhism arose. Buddhism arose as a protest against the Brahmanical or Vedic religion, that is, the religion that follows the practices and conduct stated in the Vedas. By the time Buddhism arose, the Vedas and all the books connected with them must have been in full circulation.
 
 
-### Page 338
+### Printed p. 338
 
 Or the Sutra texts, the last of the Vedic texts, may be said to belong to this time or near it; that is, they may be thought to be of about 600 to 200 BC. The Brahmanas precede the Sutras. Among the Brahmanas there are older and newer ones, and for so many Brahmanas to be composed not less than two hundred years would suffice. So: two hundred years for the Brahmanas, and before them two hundred years for the Samhita part. Thus the beginning of the Vedas may be said to be about 1000 BC. When the ṛks were composed they could not have been in book form; so for some years before this the mantras were composed and people used them freely, and afterwards they were all collected and brought into use as books. If two hundred years are added for the composition of these mantras, the beginning of the Veda may be said to be 1200 BC.
 
@@ -5282,7 +5280,7 @@ Even while criticising in a scientific manner, a note of sentiment is seen. Max 
 In ancient Hindu society, before undertaking any ritual action, households would consult auspicious timing and decide on marriage-dates and similar matters before beginning — and the Brahmanas and Sutras contain material related to Jyotisha-shastra (astronomy)
 
 
-### Page 339
+### Printed p. 339
 
 in countless places. Among them the nakshatras have great importance. The time of a sacrifice was fixed according to the movement of the 27 nakshatras and the moon. When the moon leaves one nakshatra and goes to the next, that is reckoned as one day; for the moon to go once round all 27 nakshatras takes 27 days, and these 27 days are reckoned as one month. Twelve such months are called one year. This appears to have been the custom of that time. Here and there in the Veda it is said that such a sacrifice is to be performed in such a nakshatra, that is, when the moon is in such a nakshatra.
 
@@ -5295,7 +5293,7 @@ In the time of the Brahmanas there is an indication that the Mesha-saṅkramaṇ
 Jacobi's conclusion has one more basis. In the Grihya-sutras a practice current at that time is described. When a newly married couple come to their home, they must look at the nakshatras: when the nakshatras begin to be seen, that is, after dark, the bridegroom shows his wife the Dhruva-nakshatra (the pole star) and says, "Like that nakshatra, may you live firmly with me." She addresses the nakshatra and prays, "You are firm; be gracious, that I too may be firm in the same way." From this one point can be known: the Dhruva-nakshatra spoken of must then have been a bright nakshatra appearing fixed near the north pole of the earth. As the earth goes round the sun, its north pole too turns slowly; in this turning
 
 
-### Page 340
+### Printed p. 340
 
 each nakshatra in turn comes near the north pole and is called the Dhruva-nakshatra. For one such circle to be completed takes 26,000 years. Among the nakshatras that become the Dhruva-nakshatra in turn, large nakshatras come only rarely. The present Dhruva-nakshatra is a small nakshatra of the Laghu-saptarshi group (the Little Bear), and it cannot be said that this same nakshatra was the Dhruva-nakshatra then. It is known that in 2780 BC there was another Dhruva-nakshatra. Therefore the time when this practice was current may be said to be the first half of the third millennium BC. This practice is not found anywhere in the Ṛgveda; therefore the Ṛgveda's period can boldly be said to be earlier than 3000 BC.
 
@@ -5306,7 +5304,7 @@ Though it is not possible to accept the views of Jacobi and Tilak, they became o
 If it is accepted that in 700–600 BC Aryan culture was spreading in the south, it is not possible to believe that the Aryans were in the Punjab in 1200 BC. In 500–600 years for the Aryans to conquer
 
 
-### Page 341
+### Printed p. 341
 
 a country as large as this is impossible; and to conquer people who were uncivilized and quarrelling among themselves, to make them cultured and to spread their literature among them is very hard to achieve. Therefore at least twice that time is needed. This is the view of **G. Buhler**.
 
@@ -5323,7 +5321,7 @@ The Vedas have not come to us in book form. Had writing been in use, the growth 
 From all this it is known that, though the Veda developed so far, the Aryans had come only from the Punjab as far as the Gangetic plain. If so much time was needed to occupy so small a region, how many centuries must it have taken to occupy the rest of North India, go on to the south and spread Brahmanism there? Therefore, as Oldenberg said, 700 years is no long span; it may be said not to be enough at all.
 
 
-### Page 342
+### Printed p. 342
 
 Max Müller, taking the spread of Buddhism (502 BC) as an anchor point, held that Vedic religion was already fully developed by then; Oldenberg showed that there must have been a gap of many centuries between the Upanishads and the beginning of Buddhism. There were creeds current before Buddhism which, like Buddhism, did not accept the Vedas as authority; Jainism is one of them, and it is known from reliable evidence that the founder of the Jains lived in about 750 BC. Beginning in this way, **G. Buhler** set out to prove that the Vedas are much earlier than the time now known; unfortunately he died before he could establish his theory.
 
@@ -5336,7 +5334,7 @@ It is quite impossible to say that these deities are others than the deities of 
 **J. Hertel** argues the Veda's birthplace was not India at all, but Persia, dating its composition to the era of Zoroaster (550 BC). **G. Husing**
 
 
-### Page 343
+### Printed p. 343
 
  went a step further and argued that Kānīta Pṛthuśravas, who occurs in the Ṛgveda, and the Scythian king Kānīta are one and the same, and that the Vedas were not yet complete even in the 2nd century BC. There is no proper basis in support of his view.
 
@@ -5353,7 +5351,7 @@ But it is also false that languages stay alike for thousands of years. The concl
 **3.** Figures and points connected with language — the likeness of the Veda and the Avesta, and of the Vedic language and modern languages — do not allow any proper conclusion.
 
 
-### Page 344 — Chapter Conclusion
+### Printed p. 344
 
 **4.** The one result of these linguistic likenesses and differences is that they warn that it is wrong to push the Veda's date back indefinitely.
 
@@ -5394,7 +5392,7 @@ Since the Yajurveda held particular usefulness for yajna-related matters, Sayana
 > "āśīr-namaskriyā vā vastu-nirdeśo vā" — auspicious invocations take one of three forms: a blessing (āśīrvāda), a salutation (namaskāra), or a statement of the subject-matter (vastu-nirdeśa). Since the deity who removes obstacles (Vighneshvara/Ganapati) is especially favored at the start of any undertaking, Sayana composed his opening verse as a hymn of praise to this very deity, so that his own great endeavor might proceed free of obstacles.
 
 
-### Page 346
+### Printed p. 346
 
 **Verse 1:**
 
@@ -5427,7 +5425,7 @@ Having bowed to Ganapati, Sayana next bows to the Blessed Lord Ishvara — ident
 **2.** I worship Him—Vidyatirtha, (my Guru) Who is (identical with) Maheswara, Whose breath the Vedas are, (and) Who from the Vedas created the whole world.
 
 
-### Page 347
+### Printed p. 347
 
 The Supreme Lord whose breath itself takes the form of the Vedas, and who created the whole universe from the Vedas themselves — that Maheshvara, the master of all the vidyas, or our guru named Vidyatirtha, who is the very form of the Lord, I bow to.
 
@@ -5454,7 +5452,7 @@ Scripture holds that protecting the citizenry according to dharma is a king's fo
 > 3. By His (Maheswara's) favourable glance, King Bukka assumed His form, (became king) and bade the (celebrated) teacher Madhava to expound the meaning of the Vedas.
 
 
-### Page 348
+### Printed p. 348
 
 The phrase "*nāviṣṇuḥ pṛthivīpatiḥ*" is a smṛti saying that one without a portion of Vishnu cannot become a king — since protecting the world is Vishnu's own foremost task, a king who protects his citizens must be Vishnu's own portion, and no king can prosper without Ishvara's protection. King Bukka, holding this same divine favor, considered illuminating the Veda's meaning a task worthy of his position, and equal to accomplishing it.
 
@@ -5501,7 +5499,7 @@ The Purva-Mimamsa and Uttara-Mimamsa are the final two of the six orthodox philo
 > 6. Having already expounded, in an extremely concise manner, the Purva and the Uttara Mimamsa, Madhava, the merciful teacher, sets himself to teach the meaning of the Vedas.
 
 
-### Page 349
+### Printed p. 349
 
 The Vedanta-sutra (Brahma-sutra), known by several names, forms the basis of the Uttara-Mimamsa system, its various topics grounded specifically in the Upanishads — and it is on this same foundation that the present Veda-commentary is built. This sutra-text draws together the views of various traditional teachers and interprets other Vedantic works accordingly, and has itself become authoritative among the philosophical schools. Since these Purva- and Uttara-Mimamsa, among the six darshanas, are helpful to the meaning of the Veda, Madhavacharya first wrote commentaries on them and then set about the Veda-commentary; that is, he helped his younger brother Sayanacharya in the great task of composing the Veda-commentary.
 
@@ -5530,7 +5528,7 @@ In yajnas, the **Adhvaryu** priest's role is primary — "*adhvaryurvā ṛtvij�
 *Original title: "Ṛgvedavu vēdagaḷalli agrasthānavannu paḍediddarū Sāyaṇācāryaru Ṛgvedakke modala bhāṣyavannu bareyade Yajurvēdakke bhāṣyavannu barēdudu ucitavē emba vicāradalli pūrvapakṣavu"*
 **Printed pages 350–354 of the source.**
 
-### Page 350
+### Printed p. 350
 
 The Udgatr priest, similarly essential in yajnas, must be well-versed in the Samaveda, reciting its prescribed hymns correctly during the ceremony — "*ayajño vā eṣa yo 'sāmā*" (a yajna without Sāman-singing is no yajna), as the Yajurveda states. The **Brahma** priest must know all four Vedas and be broadly versed in every ritual matter — overseeing the correct, sequential offering of oblations throughout the yajna, a role that stands above all the other three priests.
 
@@ -5564,7 +5562,7 @@ That is: if this Rigveda's first chapter is studied in the traditional way — s
 >
 
 
-### Page 351
+### Printed p. 351
 
 **In the Purusha-sukta, it is proclaimed:**
 
@@ -5605,7 +5603,7 @@ Here, "*tasmād yajñāt*" ("from that yajna") means from the Yajna-Purusha, or 
 > "From that 'yajna' invoked by all, the Riks (hymns) and Samans (chants) were born; the metres were born from it; the Yajus (sacrificial formula in prose) was born from it." (R. V. X. 90. 9).
 
 
-### Page 352
+### Printed p. 352
 
 He is pervasive and omnipotent — this same **यज्ञ-पुरुष** (*yajña-puruṣa*, "the Yajna as Person," i.e. the great **पुरुष** *puruṣa* with a thousand heads described at Rigveda 10-90-1), called **परमेश्वर** (*parameśvara*, "the Supreme Lord"), is worshipped throughout every yajna, by everyone. Here "यज्ञ" (*yajña*) carries the sense of "**यजनीय**" (*yajanīya*) — "that to which sacrifice is offered," i.e., an object of worship — and "**सर्वहुतः**" (*sarvahutaḥ*) means "invoked/offered to by all" — that is, worthy of worship, invoked universally. This describes Parameshvara alone.
 
@@ -5622,7 +5620,7 @@ The followers of the Vajasaneyi (Shukla Yajurveda) tradition state something sim
 > "Yajna" here has the value of "yajaniya"—one to whom sacrifices are to be offered, that is to say, an object of worship. It refers to the great God who is described as the Purusha (Primaeval Man) with thousands of heads etc. (R.V. X. 90.1). He is "Sarvahuta" i.e. invoked by all. Although (it is found that) Indra and other gods are invoked here and there, still there is no contradiction as it is the Great God Himself who exists in the form Indra and others.
 
 
-### Page 353
+### Printed p. 353
 
 > न केवलमृचां पाठप्राथम्येनाभ्यर्हितत्वं किंतु यज्ञाङ्गदार्ढ्यहेतुत्वादपि । तथा च तैत्तिरीया आमनन्ति । यद्वै यज्ञस्य साम्ना यजुषा क्रियते शिथिलं तद्यदृचा तद्दृढमिति । (तै. सं. ६-५-१०-३)
 > *na kevalam ṛcāṃ pāṭha-prāthamyenābhyarhitatvaṃ kiṃtu yajñāṅga-dārḍhya-hetutvād api | tathā ca taittirīyā āmananti | yad vai yajñasya sāmnā yajuṣā kriyate śithilaṃ tad yad ṛcā tad dṛḍham iti | (Taittiriya Samhita 6-5-10-3)*
@@ -5655,7 +5653,7 @@ The followers of the Vajasaneyi (Shukla Yajurveda) tradition state something sim
 >
 
 
-### Page 354
+### Printed p. 354
 
 ...are prescribed in the Rigveda, in the Yajurveda and in the Samaveda. But where the procedure given in the Rigveda and those given in the Yajurveda and Samaveda differ, the Rigveda procedure is the principal one and the authority; the procedures of the Yajurveda and Samaveda are not to be heeded, and the Rigveda procedure holds firm — so the Yajurveda says plainly. Each Veda has its own Brahmana portion explaining the manner of performing yajna-rites — and in supporting their own statements, these Brahmanas cite "thus it is said in the Rigveda," using the Rigveda itself as authority. This confirms that the other Vedas and their Brahmanas rely on the Rigveda. Even in the Yajurveda's own mantra-section, the mantras the Adhvaryu priest must actually recite are often not found in his own Veda at all — the Rigveda's own Riks must be recited instead. As for the Samaveda, it is known to all that all its mantras are found in the Rigveda itself, and a large portion of the Atharvaveda likewise consists of Rigveda verses. Since every Veda relies upon the Rigveda in this way, and all revere it accordingly, the Rigveda's foremost, most venerable position is confirmed.
 
@@ -5698,7 +5696,7 @@ Other Upanishadic traditions similarly prescribe the order of study for the whol
 *Original title: "Yajñānuṣṭhānasaukaryakkāgi Yajurvēdakke modalu bhāṣyavannu racisidudu yuktavendu uttarapakṣasamarthaneyu"*
 **Printed pages 355–361 of the source.**
 
-### Page 355
+### Printed p. 355
 
 The Chandogas first cite Narada's own words to Sanatkumara: "O revered one, I have studied the Rigveda, and also the Yajurveda, the Samaveda, and the Atharvaveda" — even here, listing all four Vedas studied, the Rigveda is named first. The Mundaka Upanishad likewise states: "The Rigveda, Yajurveda, Samaveda, and Atharvaveda — these are the four Vedas." The Tapaniya Upanishad, describing the "feet" of the sovereign mantra and prescribing the order of study, states: "The Riks, the Yajus, the Sama, and the Atharvana — the Vedas are these four; together with their limbs (the Vedangas) and their branches (shakhas), they form the four feet." Many more such examples could be cited. Wherever one looks, the Rigveda holds primacy — so it would only have been proper for this preeminent text to be commented upon first.
 
@@ -5731,7 +5729,7 @@ The Chandogas first cite Narada's own words to Sanatkumara: "O revered one, I ha
 
 ---
 
-### Page 356
+### Printed p. 356
 
 ...regarding the Yajurveda's meaning being essential for yajna-performance, the Yajurveda's commentary needed to be composed first. This same point, Sayana notes, is suitably supported by a verse of the Rigveda itself:
 
@@ -5755,7 +5753,7 @@ Yaska, author of the Nirukta, briefly explains this verse's purport (Nirukta 1-8
 
 ---
 
-### Page 357
+### Printed p. 357
 
 Yaska continues, explaining the verse's first quarter in detail:
 
@@ -5777,7 +5775,7 @@ Yaska continues, explaining the verse's first quarter in detail:
 
 ---
 
-### Page 358
+### Printed p. 358
 
 > शब्दः । शक्वरीशब्दस्य शक्नोतिधातोः...इति ॥ वृत्रं शत्रुं हन्तुं शक्नोत्याभिर्गीर्भिरेषा वृक्वृत्तिः कस्मिंश्चिद्ब्राह्मणे विज्ञायत इति ॥
 >
@@ -5804,7 +5802,7 @@ That is: the priest called Brahma speaks the proper sanction relevant to each sp
 
 ---
 
-### Page 359
+### Printed p. 359
 
 > एष एव यज्ञस्पृष्ट मनश्च वाक् च वर्तनी तयोरन्यतरां मनसा संस्करोति ब्रह्मा, वाचा होताध्वर्युरुद्गाता चान्यतराम् इति ॥ (Chandogya Upanishad 4-16-1)
 >
@@ -5825,7 +5823,7 @@ Even if an error occurs during the yajna, the whole rite need not be considered 
 
 ---
 
-### Page 360
+### Printed p. 360
 
 ...The yajna's mind-form consists in determining in the mind that ritual acts must be performed exactly thus (as prescribed by the shastras) and then acting accordingly; the yajna's speech-form consists in reciting the mantras and performing the corresponding external acts. Of these, the mind-form is the more essential and superior. The Brahma priest determines and rectifies this mind-form himself; the other priests — Hotr, Adhvaryu, and Udgatr — carry out the yajna's speech-form through their mantras. Since the yajna's principal component (its mind-form) is settled and corrected by the Brahma alone, his capability in the yajna exceeds that of all the others.
 
@@ -5847,7 +5845,7 @@ That is: the priest named Adhvaryu specially brings into being the essential for
 
 ---
 
-### Page 361
+### Printed p. 361
 
 > नामनिर्वचनादेव गम्यते । अध्वर्युरित्यत्र भाण्डोस्क्यप्रक्रियाया अलुप्तमुकारं पुनः प्रकृष्याध्वरयुरिति नाम संस्थापनीयम् । अध्वरं युनक्तीत्यवयवार्थः । अध्वरस्य नेतेति तात्पर्यार्थ इति ॥
 >
@@ -5889,7 +5887,7 @@ This is the pivotal conclusion of the entire discussion: since the yajna's essen
 *Original title: "Vēdakke lakṣaṇapramāṇādigaḷu illaddarinda vēdavemba granthavē illavendu pūrvapakṣavu"*
 **Printed pages 362–367 of the source.**
 
-### Page 362
+### Printed p. 362
 
 > द्वैयेन पूर्ग्येके इत्येव जीव्यस्य यजुर्वेदस्य प्रभुगुण व्याख्यानं युक्तम् । तत ऊध्वं साम्नामृगात्मकत्वादुभयोर्मध्ये प्रभुमके ऋग्व्याख्यानं युक्तमिति सिद्धे इदानीं व्याख्यायते ॥
 >
@@ -5921,7 +5919,7 @@ Keeping this reasoning in mind, Yaska Maharshi clarifies the etymology showing t
 
 ---
 
-### Page 363
+### Printed p. 363
 
 ...a distinguishing mark by which something can be pointed out. "Pramana" (proof) means stating separately, "this object bears such-and-such a mark" — the means by which an object's true nature is determined through its own characteristic marks. Logicians hold that a thing's real nature becomes known only through such proofs. Since the Veda has neither a definition nor a proof, how can the entity called "Veda" be established to exist at all?
 
@@ -5961,7 +5959,7 @@ Keeping this reasoning in mind, Yaska Maharshi clarifies the etymology showing t
 
 ---
 
-### Page 364
+### Printed p. 364
 
 Regarding the three proofs of knowledge — perception (**प्रत्यक्ष** *pratyakṣa*), inference (**अनुमान** *anumāna*), and revealed word (**आगम** *āgama*) — even if the last of these, "āgama," is proposed as the Veda's defining mark, this fails: since Manu's and other Smritis also possess this same "āgama" quality, the flaw of over-extension (**अतिव्याप्ति** *ativyāpti*) results, since they too would have to count as "Veda." A sound definition (**लक्षण** *lakṣaṇa*) must avoid three classical flaws:
 
@@ -5991,7 +5989,7 @@ If, finally, you propose that "apauruṣeyatva" (non-human origin) itself simply
 
 ---
 
-### Page 365
+### Printed p. 365
 
 Since it is made by someone, the quality of "personal origin" (pauruṣeyatva) necessarily follows — and countless texts are made by persons, so why should the Veda deserve any special regard on that basis? If the Veda is instead called apauruṣeya because no embodied living being made it — that too fails, since the Veda itself states "sahasraśīrṣā puruṣaḥ" (the thousand-headed Purusha), affirming Ishvara's own possession of a body. And if apauruṣeya means merely "not made by one embodied through karmic result," this too fails: the Veda states it was born from special beings — Agni, Vayu, Aditya — the Rigveda from Agni, the Yajurveda from Vayu, the Samaveda from Aditya — meaning Parameshvara, who impels Agni and the others, is himself the true author of the Shruti. And if "Veda" simply names the collected group of mantras and brahmanas, that too fails, since no one has ever clearly determined what precisely qualifies as a "mantra" or a "brahmana." **The Veda, in short, has no valid defining characteristic whatsoever.**
 
@@ -6021,7 +6019,7 @@ Since it is made by someone, the quality of "personal origin" (pauruṣeyatva) n
 
 ---
 
-### Page 366
+### Printed p. 366
 
 Not only that. We see no proof at all that those Vedas exist. If it's argued that the statement—
 
@@ -6049,7 +6047,7 @@ When examining any subject, pointing out its flaws and objections through carefu
 > It is then clear that since the Veda is not capable of definition or proof, it cannot be admitted that there is such a thing. This is the prima facie case.
 
 
-### Page 367
+### Printed p. 367
 
 This purva-paksha, siddhanta, and related components together form what is called an "adhikarana." Its definition:
 
@@ -6083,7 +6081,7 @@ We now state the resolution (samādhāna) to the objection. Calling the body of 
 *Original title: "Vēdakke lakṣaṇapramāṇādigaḷu iveyendu siddhāntasamarthaneyu"*
 **Printed pages 368–373 of the source.**
 
-### Page 368
+### Printed p. 368
 
 This is accepted. This point will be settled further ahead. Similarly, on the question of "apauruṣeyatva," we shall clarify our stated definition later. The three types of proof — shruti (revealed word), smriti (tradition), and loka-vyavahara (common human practice) — must all be accepted together as establishing the Veda's existence.
 
@@ -6109,7 +6107,7 @@ This being so, proof drawn from Smriti (itself rooted in the Veda), as well as p
 > You will next say, I grant that the thing called Veda exists. Still it is not worth a commentary. It is of no authority, and therefore of no use. The Veda is of no authority. Why? Because you cannot show that the characteristic of evidence resides in it. Some define evidence as the instrument of right knowledge. Others say it is the means of acquiring...
 
 
-### Page 369
+### Printed p. 369
 
 > अनुभवसाधनं प्रमाणमिति केचिल्लक्षणमाहुः । अपरे तृषष्ट्यधिगतार्थगन्तृ प्रमाणमित्याचक्षते । न चैतदुभयं वेदे संभवति । मन्त्रब्राह्मणात्मको हि वेदः । तत्र मन्त्राः केचिदबोधकाः । अम्यक् स त इन्द्र ऋष्टिरेको मन्त्रः । (ऋ. सं. १-१६९-३) यद्रिस्मिन् धायि तमपश्यया विददृक्षः । (ऋ. सं. ५-४४-८) सृण्येव जर्भरी तुर्फरीतु (ऋ. सं. १०-१०६-६) इत्येवंजातीयान्यन्यान्यपि अपान्तमन्युस्त्रिपलप्रभर्मिः इत्यादयः (ऋ. सं. १०-८९-५) उदाहार्याः । न ह्येतैर्मन्त्रैः किंचिज्ज्ञेयार्थोऽवगच्छते । विशेषतः संभव एव यदा नास्ति तदा तस्य ज्ञानकारणसाधनत्वं च दूरास्थितम् ॥
 >
@@ -6128,7 +6126,7 @@ We grant, then, that an entity called "Veda" exists — but what need is there t
 
 ---
 
-### Page 370
+### Printed p. 370
 
 > अधः स्विदासीदुपरि स्विदासीदिति (ऋ. सं. १०-१२९-५) मन्त्रस्य बोधकत्वेऽपि स्थाणुर्वा पुरुषो वेत्यादिवाक्यवत्संदिग्धार्थबोधकत्वान्न प्रामाण्यम् ॥
 >
@@ -6155,7 +6153,7 @@ That is: the mantras "O herb, protect him" address grass (darbha), "O razor, do 
 > The mantra, "oshadhe trayasvainam" is about grass. That other, "svadhite mainam hinsih" is about a razor, "Srinota gravanah" is about stones. Here you have in the Veda lifeless things like these addressed as if they were sentient beings. But this is as absurd as the saying that there are two moons, and such sayings therefore cannot be authoritative.
 
 
-### Page 371
+### Printed p. 371
 
 > एक एव रुद्रो न द्वितीयाय तस्थे (Taittiriya Samhita 1-8-6-1) सहस्राणि सहस्रशो ये रुद्रा अधि भूम्याम् (Taittiriya Samhita 4-5-11-1) इत्येतयोस्तु मन्त्रयोर्यावच्छिवमहं मौनीति वाक्यवद्व्याघातबोधकत्वादप्रामाण्यम् ॥
 >
@@ -6188,7 +6186,7 @@ That is: these mantras merely describe customs already familiar from ordinary li
 *Original title: "Mantragaḷa lakṣaṇādivicāravu — tatsambandhavāda Mīmāṃsāsūtragaḷa vimarśeyu — pūrvapakṣa mattu siddhāntagaḷu"*
 **Printed pages 374–388 of the source.**
 
-### Page 374
+### Printed p. 374
 
 > जलादिदृश्येण शिरःक्षेदनादेर्लोकसिद्ध्यैकपि तदभिमानिदेवतानुग्रहस्यअप्रसिद्धत्वाद्विषयस्यानाज्ञातार्थज्ञापकत्वम् । ततो लक्षणसद्भावात्स्वैर्मन्त्रैर्भागस्य प्रामाण्यम् ॥
 >
@@ -6215,7 +6213,7 @@ That is: these mantras merely describe customs already familiar from ordinary li
 > It is with this in view that the holy Jaimini in his mantra chapter sets out in sutras the doctrine that the mantras recited at the sacrifice are intended to convey a meaning. I shall now cite and explain these Sutras in their order. And first Jaimini sets out the arguments for the doctrine which he intends to controvert.
 
 
-### Page 375
+### Printed p. 375
 
 A "sutra" is a sentence composed with the fewest possible words to convey many subjects concisely, without any loss of meaning. In ancient times, many rishis composed their treatises in this style — the Yoga, Vyakarana, and other philosophical schools (darshanas) are similarly composed, and, being terse, require commentary to unpack. We now turn to explaining several sutras from Jaimini's own Purva-Mimamsa-sutras concerning the meaning of mantras, beginning with the objection (purva-paksha) as Jaimini himself states it.
 
@@ -6238,7 +6236,7 @@ That is: from the sutra "ced artha-shastrata" through to the sutra on "vidhi-sha
 
 ---
 
-### Page 376
+### Printed p. 376
 
 For instance, the mantra "uru prathasva" refers to spreading out the purodāśa cake — and this same act is described in the Brahmana passage "purodāśaṃ prathayati" ("the Adhvaryu spreads the purodāśa"). Since the Brahmana merely restates what the mantra already conveys, what genuine use does such a Brahmana serve? If the mantra's meaning is already clear on its own, the Brahmana statement becomes pointless. But if instead the mantra's own meaning is what remains unclear, and the Brahmana serves to clarify its **viniyoga** — the procedure and context in which the mantra should be applied — then the Brahmana genuinely earns its purpose. On this view, if mere recitation of the mantra during the yajna is held to be its primary function, we must then accept that recitation serves some **adṛṣṭa** (unseen, imperceptible) purpose.
 
@@ -6262,7 +6260,7 @@ But suppose instead we say the very purpose of reciting mantras at the yajna is 
 > The upholder of the doctrine which is to be controverted therefore states another argument.
 
 
-### Page 377
+### Printed p. 377
 
 We would have to accept that mantras do convey meaning in this sense. But if we accept that a mantra has this meaning-conveying capacity, another objection immediately arises — explained in the next sutra.
 
@@ -6286,7 +6284,7 @@ We would have to accept that mantras do convey meaning in this sense. But if we 
 > It may, however, be said, that side by side with the spiritual benefit obtained by reciting the mantras in the order of the text, the recitation serves also the purpose of conveying a meaning. To guard against such an argument, he brings forward another objection in the next sutra.
 
 
-### Page 378
+### Printed p. 378
 
 ### "Buddha-shastrat" (Jaimini Sutra 1-2-33)
 
@@ -6310,7 +6308,7 @@ In this connection there is a story in the Aitareya Brahmana (Ai. Brā. 2-5-4). 
 > "Agnid agnin vihara" is a directory text, which is recited at the time of sacrifice. Now the duty of distributing the fire or the like has already been learnt as part of his work by the priest when engaged in study. It is a useless proceeding to instruct him by a mantra with regard to a thing which he has already learnt. If your foot has a shoe on you do not clap another on the top of it.
 
 
-### Page 379
+### Printed p. 379
 
 Generally, yajnas employ sixteen priests, organized into four groups (**गण** *gaṇa*):
 
@@ -6333,7 +6331,7 @@ This might be answered as follows: what the mantras state may indeed already be 
 
 ---
 
-### Page 380
+### Printed p. 380
 
 ### "Avidyamāna-vacanāt" (Jaimini Sutra 1-2-34)
 
@@ -6368,7 +6366,7 @@ Even granting mantras a memory-jogging function, this fails for mantras describi
 > In such mantras as "oshadhe trayasvainam" and "srinota gravanah" the words attach to lifeless things a meaning, such as protecting or hearing, which befits only sentient beings. And this is improper.
 
 
-### Page 381
+### Printed p. 381
 
 > नन्वभिमानिव्यपदेश इति (वे. सू. २-१-५) वैयासिकशास्त्रे सूत्रितत्वादोषध्याद्यभिमानिचेतनदेवतात्र विवक्ष्यतामित्याशंक्य दोषान्तरं सूत्रयति ॥
 > *nanv abhimānivyapadeśa iti (Ve. Sū. 2-1-5) vaiyāsikaśāstre sūtritatvād oṣadhyādyabhimānicetanadevatātra vivakṣyatām ity āśaṅkya doṣāntaraṃ sūtrayati ||*
@@ -6402,7 +6400,7 @@ The objection: since a single mantra identifies Aditi simultaneously with two di
 > There is a text, "Aditi is Dyaus, Aditi is Antariksha." But to say that what is Dyaus is Antariksha is a contradiction in terms. There might be cited, too, in this connection such texts as "Rudra is one only," and "The Rudras in their thousands."
 
 
-### Page 382
+### Printed p. 382
 
 > नसु त्वैमेव माता च पिता त्वैमेवेत्यादवन्तरिक्षादिरूपश्चेनादितिः स्तूयते । एवमेकस्यापि रुद्रस्य योगसामर्थ्याद्बहुमूर्तिस्वीकारोऽस्तु । ततो नार्थविप्रतिषेध इत्याशंक्य दोषान्तरं सूत्रयति ॥
 >
@@ -6421,7 +6419,7 @@ The objection: since a single mantra identifies Aditi simultaneously with two di
 > It may, however, be said that in such a text Aditi is praised metaphorically under the form of Antariksha, as when we say of some one that he is our father and mother. And that Rudra, though one in himself, takes on many forms by his supernatural power. To guard against this he brings forward another objection in the next sutra.
 
 
-### Page 383
+### Printed p. 383
 
 ### "Svādhyāyavad-vacanāt" (Jaimini Sutra 1-2-37)
 
@@ -6443,7 +6441,7 @@ That is: just as a mantra's meaning goes unattended during rote study, so too it
 
 ---
 
-### Page 384
+### Printed p. 384
 
 **Resolution to the Purnika objection:** there is no intention of conveying meaning when the student recites the mantra during rote study, and Purnika herself has no capacity to grasp it. But in yajna-rites proper, the Adhvaryu priest reciting mantras does know their meaning, does intend to convey it, and those present are capable of understanding it. The claim that mantras are meaningless does not hold.
 
@@ -6474,7 +6472,7 @@ That is: since the meaning of numerous mantras cannot be properly determined at 
 > It may, however, be said that parallel vedic passages, the nirukta, and grammar are there to throw light on such mantras. To guard against this, he states another objection in the next sutra.
 
 
-### Page 385
+### Printed p. 385
 
 ### "Anitye-saṃyogān mantrānarthakyaṃ" (Jaimini Sutra 1-2-39)
 
@@ -6499,7 +6497,7 @@ That is: since mantras mention transient, historically-bound proper names — a 
 > From all these reasons it must be concluded that at the sacrifice the mantras have no use as conveying a meaning. Their use is a spiritual one, and lies in their recitation only. This is the view to be controverted, and Jaimini now lays down in sutras the doctrine he establishes.
 
 
-### Page 386 — A Methodological Note, then Jaimini's Own Resolution Begins
+### Printed p. 386
 
 In his Purva-Mimamsa sutras, before establishing that mantras do carry meaning, Jaimini himself first gathered every possible objection on the subject and presented them as the purva-paksha. Sayanacharya, rather than composing his own independent arguments, works directly through Jaimini's own sutras — though in places he interprets them along a path somewhat different from the classical commentators (Shabara, Kumarila, and others), who did not, sutra by sutra, anticipate the siddhantin's coming resolution before commenting on each subsequent sutra.
 
@@ -6524,7 +6522,7 @@ One notable divergence: Mimamsakas do not generally accept resolutions like "lif
 > The word "but" here shows that Jaimini is about to reject the view that the use of the mantras is a spiritual one, lying only in their recitation. The meaning of a sentence is...
 
 
-### Page 387
+### Printed p. 387
 
 > …त्वप्रकाशितः । तस्मान्मन्त्रोच्चारणस्यार्थप्रकाशनरूपं दृष्टमेव प्रयोजनम् । नन्वभ्रिरसि नारिरसीत्यारभ्य त्रैष्टुभेन त्वा छन्दसा ददे (तै. सं. ४-१-१-३) इति मन्त्र आम्नातः । तेनैव मन्त्रेण प्रतीतेऽप्यभ्र्यादाने पुनर्ब्राह्मणे तां चतुर्भिरभ्रिमादत्ते (तै. सं. ५-१-१-४) इति विधीयते । तदेतद्विधानं त्वत्पक्षे व्यर्थं स्यादित्याशङ्क्योत्तरं सूत्रयति ॥
 > *…tv aprakāśitaḥ | tasmān mantroccāraṇasyārthaprakāśanarūpaṃ dṛṣṭam eva prayojanam | nanv abhrir asi nārir asīty ārabhya traiṣṭubhena tvā chandasā dade (Taittiriya Samhita 4-1-1-3) iti mantra āmnātaḥ | tenaiva mantreṇa pratīte'py abhryādāne punar brāhmaṇe tāṃ caturbhir abhrim ādatte (Taittiriya Samhita 5-1-1-4) iti vidhīyate | tad etad vidhānaṃ tvatpakṣe vyarthaṃ syād ity āśaṅkyottaraṃ sūtrayati ||*
@@ -6543,7 +6541,7 @@ A further objection is then raised: consider the sequence of mantras running fro
 > But, it may be said, take the text from "abhrir asi narir asi" down to "traishtubhena tva chhandasa dade." According to your view that text tells all about the taking of the "abhri." In that view the direction to that effect contained in the brahmana "chaturbhir abhrim adatte" became perfectly useless. He anticipates and answers this objection in the next sutra.
 
 
-### Page 388
+### Printed p. 388
 
 The general point: acting according to a purpose already understood is the aim [of ritual action] — one must be able to say *why* a given act is performed, since even if the act itself succeeds mechanically, uttering words devoid of meaning cannot explain "why" it was done. The reason each individual mantra is recited must be known; without this, others simply perform the action mechanically. Since this defeats the purpose behind ritual acts, a mantra's meaning must be understood as serving a genuinely observable (dṛṣṭa) purpose — as the Shabara-bhashya says. Meaning is therefore not a matter of unseen (adṛṣṭa) purpose alone — it is directly observable purpose. To claim otherwise contradicts how language works in ordinary human affairs, where sentences are understood specifically to convey meaning; the same applies to Vedic sentences. The unseen fruit that arises specifically from the *act of recitation itself* is a separate matter — but understanding the meaning is what makes the resulting Dharmic fruit (dharma) possible, and this is what both types of purpose ultimately serve together.
 
@@ -6574,7 +6572,7 @@ That is: where a mantra's own already-understood meaning is repeated in a Brahma
 *Original title: "Pariṣaṅkhyālakṣaṇa"*
 **Printed pages 389–393 of the source.**
 
-### Page 389
+### Printed p. 389
 
 The sutra's meaning: restating what is already said serves to indicate a distinctive point contained within it. Why repeat, in the Brahmana, what the mantra already states? Because the mantra contains a directive about the "abhri" (spade), followed by three further similar mantras — but if one simply followed the mantra alone, the act of taking up the tool could be completed using just one of the four, leaving the remaining three mantras' purpose unclear. The Brahmana resolves this by stating "caturbhir ābhrim ādatte" — one must recite all four mantras before taking up the tool. Since "caturbhiḥ" ("with four") appears nowhere in the mantra itself, without the Brahmana's help, an Adhvaryu might recite only one mantra of his choosing and consider the act complete — improperly performed by shastric standards. The Brahmana's repetition thus serves specifically to supply this missing detail.
 
@@ -6601,7 +6599,7 @@ That is: the Brahmana's repetition here isn't redundant either — it implicitly
 > The parisankhya here lies in the implied prohibition. He is to take the rope called asva, not that called gardabha. You will perhaps say that this parisankhya is open to the...
 
 
-### Page 390
+### Printed p. 390
 
 > …न्येन च प्राप्तं गर्दभरशनाया आदानं बाध्येतेति त्रयो दोषाः । नैवम् । गर्दभरशनाया अप्राप्तत्वात् । तथा हि । त्वत्पक्षे प्रकरणपाठान्यथानुपपत्त्या मन्त्रेणानेनादानं कुर्यादिति वाक्यं परिकल्प्यते । तेन च वाक्येन मन्त्रादानयोः संबन्धे सति पश्चात्किंविषयकमादानमिति वीक्षायां लिङ्गाद्रशनामात्रस्यादानमुपेत्य गर्दभरशनायाः प्राप्तिर्वक्तव्या । सा च विलम्ब्यत इत्यश्वाभिधानीमिति प्रत्यक्षेण वाक्येन । मन्त्रादानयोः संबन्धे सति लिङ्गाद्रशनामात्रे प्राप्तमादानमश्वाभिधानीमिति श्रुत्या विशेषे व्यवस्थाप्यते । ततो मन्त्रस्य निराकाङ्क्षत्वाद्गर्दभरशनाया अप्राप्तत्वान्नास्ति प्राप्तबाधः । अत एव निषेधार्थो न कल्प्यते । विध्यर्थश्च न त्यज्यते । तत्र कुतो दोषत्रयम् । ईदृशमप्राप्तिरूपमेव गर्दभरशनाया निवारणमभिप्रेत्य परिसंख्येति सूत्रितम् । ननूरु प्रथस्वेति प्रथयतीति ब्राह्मणस्य वैयर्थ्यं तदवस्थमेवेत्याशङ्क्योत्तरं सूत्रयति ॥
 > *…nyena ca prāptaṃ gardabharaśanāyā ādānaṃ bādhyeteti trayo doṣāḥ | naivam | gardabharaśanāyā aprāptatvāt | tathā hi | tvatpakṣe prakaraṇapāṭhānyathānupapattyā mantreṇānenādānaṃ kuryād iti vākyaṃ parikalpyate | tena ca vākyena mantrādānayoḥ saṃbandhe sati paścāt kiṃviṣayakam ādānam iti vīkṣāyāṃ liṅgād raśanāmātrasyādānam upetya gardabharaśanāyāḥ prāptir vaktavyā | sā ca vilambyata ity aśvābhidhānīm iti pratyakṣeṇa vākyena | mantrādānayoḥ saṃbandhe sati liṅgād raśanāmātre prāptam ādānam aśvābhidhānīm iti śrutyā viśeṣe vyavasthāpyate | tato mantrasya nirākāṅkṣatvād gardabharaśanāyā aprāptatvān nāsti prāptabādhaḥ | ata eva niṣedhārtho na kalpyate | vidhyarthaś ca na tyajyate | tatra kuto doṣatrayam | īdṛśam aprāptirūpam eva gardabharaśanāyā nivāraṇam abhipretya parisaṃkhyeti sūtritam | nanūru prathasveti prathayatīti brāhmaṇasya vaiyarthyaṃ tadavastham evety āśaṅkyottaraṃ sūtrayati ||*
@@ -6621,7 +6619,7 @@ The sutra's meaning: "This Brahmana statement is a prohibitive injunction (niṣ
 > ...three faults. The word "takes" must lose the meaning proper to it, that of taking the rope. It must put on a meaning foreign to it, namely, that of not taking, And, thirdly, "taking the gardabha rope" a meaning which presents itself, as the word rope of itself includes both the asva and the gardabha ropes, has to be barred. Not so, we answer. On your view (that...
 
 
-### Page 391
+### Printed p. 391
 
 The other method isn't explicitly negated — it simply becomes moot. Take "vrīhīn avahanti" ("he husks the grain [by pounding]"): to prepare the puroḍāśa cake, grain must be cleaned, husked, and ground. Husking need not be done only by pounding — peeling is equally conceivable — and this niyama-vidhi specifically prescribes pounding. Once pounding is followed, the occasion for peeling never even arises; no explicit prohibition is needed. Niyama-vidhi sentences apply precisely in such contexts, where the alternative was never independently established.
 
@@ -6646,7 +6644,7 @@ Pariṣaṅkhyā itself comes in two kinds: **Shrauti** (explicit, marked by wor
 > ...the mantra portion of this text is meaningless) a clause "with this mantra he should perform the act of taking" must be supplied. Otherwise the text recited will have no application at all. When you have by this clause established a connection between the mantra and the act of taking, the next question will be, what is he to take. You must fall back on the...
 
 
-### Page 392
+### Printed p. 392
 
 The mantra "imām agṛbhṇan" is used in the fire-altar construction rite (agnichayana): bricks are needed for the fire-pit, horses and donkeys carry the required earth, and ropes are needed to lead them — this mantra is recited while taking hold of such a rope. Without the Brahmana statement "ity aśvābhidhānīm ādatte" ("thus he takes the horse-named rope"), the mantra might be recited while taking up either the horse's or the donkey's rope; this Brahmana statement clarifies that it should specifically accompany taking up the horse's rope, not the donkey's — precisely the pariṣaṅkhyā function.
 
@@ -6668,7 +6666,7 @@ Once the mantra is established as relating to the act of taking hold, the questi
 
 ---
 
-### Page 393
+### Printed p. 393
 
 Taking up the donkey's rope only becomes "attained" after several intervening steps — merely reciting the mantra doesn't make it directly applicable; only after grasping various intervening matters does the donkey-rope possibility even arise. But once the Brahmana statement "ity aśvābhidhānīm ādatte" is understood, none of this difficulty arises: it becomes clear that the mantra must accompany taking up specifically the horse's rope. Since the donkey's rope was never genuinely "attained" as a live option, there's no room for the "barring what is established" flaw — and without that flaw, "abandoning one's own meaning" doesn't arise either. With neither flaw applicable, the sutra calls this a pariṣaṅkhyā-vidhi precisely in the sense that it excludes the (never truly viable) taking of the donkey's rope.
 
@@ -6695,7 +6693,7 @@ In sum, whether or not this statement technically counts as pariṣaṅkhyā, on
 *Original title: "Arthavādalakṣaṇa"*
 **Printed pages 394–411 of the source.**
 
-### Page 394
+### Printed p. 394
 
 > सर्वथा तदर्थशास्त्रता नास्ति । यदि हि यदेवं मन्त्रवचनाश्चाप्युयात्रदेव प्रत्यक्षवचनेनोच्यते । तको वनमुत्सालभ्येमुहि ।
 >
@@ -6730,7 +6728,7 @@ What was termed pariṣaṅkhyā-vidhi in the previous sutra applies only to tha
 > The word "or" (common to this and the two preceding sutras) denies the uselessness of the brahmanas. In the present case the injunction is recited in the brahmana, in order to connect it with the arthavada "yajnapatim eva tat prathayati." But here a doubt may arise. Granted that the act of spreading the purodasa is given in the form of an injunction in the word "prathayati," and is eulogised in the arthavada "yajnapatim eva." What then is the original authority for this act of spreading?
 
 
-### Page 395
+### Printed p. 395
 
 ### "Mantrābhidhānāt" (Shabara-bhashya sentence)
 
@@ -6758,7 +6756,7 @@ According to the Mimamsakas, the Veda's overriding purpose is performing yajnas 
 > The adhvaryu, referring to the purodasa quotes the mantra and says, Spread it out. And because he says this we understand the act of spreading it out to be the work of the...
 
 
-### Page 396
+### Printed p. 396
 
 **(3) Parakṛti** — relating that some great person in the past performed the enjoined act.
 **(4) Purākalpa** — narrating an ancient historical account.
@@ -6801,7 +6799,7 @@ On this third category, a genuine disagreement exists between Agama-authority pr
 
 ---
 
-### Page 397
+### Printed p. 397
 
 The Mimamsakas' "fruit-authority" doctrine (that every Vedic statement is authoritative only insofar as it supports yajna-performance) meets genuine resistance in the Upanishads and Gita.
 
@@ -6834,7 +6832,7 @@ That is: just as worldly fruit is transient, so too are the heavenly pleasures g
 > [This page's content corresponds to material summarized above rather than directly excerpted; no additional footnote text appears on this page in the source beyond what was already given on the previous page.]
 
 
-### Page 398
+### Printed p. 398
 
 Even so, since word-order must not be altered (altering it produces nonsense), this sutra answers the objection that mantras yield only unseen (adṛṣṭa) fruit.
 
@@ -6859,7 +6857,7 @@ Sutra's meaning: what the second sutra states is not opposed to our view. The in
 > Your second point, that taken in your second sutra, is not inconsistent with our view. For we by no means deny that there is a spiritual benefit flowing from the observance of the strict order of the recited text. What then? All we say is that since the function of conveying a meaning, which belongs to the recitation of the mantra, is a non-spiritual one, it must not be left out of sight.
 
 
-### Page 399
+### Printed p. 399
 
 One must know this mantra for sprinkling the yajna's implements with sanctified water (prokṣaṇa) — like the fire-distribution act, already-known matter, restated. One might object this resembles wearing a shoe over another shoe.
 
@@ -6892,7 +6890,7 @@ Though one learns during study what acts must be performed at their proper time,
 
 ---
 
-### Page 400
+### Printed p. 400
 
 That is: "if it remained actively in memory, recalling it via the mantra would be unnecessary. But here, the knowledge of which mantras accompany which acts remains in a hidden (sub-conscious) state, and the mantra helps bring it into conscious expression — so calling mantras meaningless is incorrect."
 
@@ -6923,7 +6921,7 @@ This is the celebrated allegorical reading of the "four-horned bull" mantra: rat
 > In the case of the mention of, that is, of a sentence dealing with, a thing non-existent, we must recognize a metaphorical meaning. Take the present example. The four officiating priests—hotri, adhvaryu, udgatri and brahma—are the four horns of this sacrifice. The morning, noon, and evening oblations are its three feet. The sacrificer and his wife are...
 
 
-### Page 401
+### Printed p. 401
 
 Sutra's meaning: in a context stating a non-existent thing, that sentence carries a special, secondary meaning. Where any sentence describes non-existent things, a different, secondary meaning must be construed — setting aside the apparent literal meaning. Non-Vedic literature uses such devices too: describing a river as "**चक्रवाकस्तनी**" (*cakravāka-stanī*, having chakravaka birds as her breasts), "**हंसदन्तावली**" (*haṃsa-dantāvalī*, rows of swans as her teeth), **काश** (*kāśa*) grass as her garment, **शैवल** (*śaivala*) moss as her hair — one naturally understands a meaning beyond the literal claim. The same principle applies to the objector's cited mantra "**चत्वारि शृङ्गा**" (*catvāri śṛṅgā*) — it need not describe a literal four-horned, three-footed creature at all:
 
@@ -6948,7 +6946,7 @@ Sutra's meaning: in a context stating a non-existent thing, that sentence carrie
 > ...the two heads. The gayatri and its fellow-metres are the seven hands. The triple binding by three Vedas. If the sacrifice is called vrishabha (a bull) that is, because it rains down (varshati) blessings. If it is said of it that it roars mightily, the meaning is that it is repeatedly the cause of sounds in the shape of the stotra and the Shastras. "This great god," that is, this god in the form of his fully-developed sacrifice, "has approached mortals," that is, men, and men only, can have part in it. Such metaphorical meanings are as common in profane literature. A river is described as having two chakravaka birds for her breasts, white swans for her lines of teeth, the kasa plant for her garment, and the saivala plant of her hair. In the same way such texts as "oshade trayasva" and "srinota gravaeah," in which things without sense are addressed by name, must be construed as implying praise. "If in...
 
 
-### Page 402
+### Printed p. 402
 
 **Great God (Maho Deva)** — this deity in the form of the yajna itself.
 **Entered Mortals** — has taken abode within humans, meaning: the authority to perform this yajna belongs to human beings alone.
@@ -6983,7 +6981,7 @@ That is: just as calling someone "both father and mother" carries an evident met
 
 ---
 
-### Page 403
+### Printed p. 403
 
 > यमधीयानो माणवकः पूर्णिकायाः अवघातं न प्रकाशयितुमिच्छतीति तत्रोत्तरं सूत्रयति ॥
 >
@@ -7019,7 +7017,7 @@ That is: the student's silence on meaning during rote study isn't evidence mantr
 > As to the argument that there is no meaning in such a text as, for example, "amyak sa ta indra," or "srinyeva jarbhari turpharitu," because the meaning cannot be made out, his answer to that is in the next sutra.
 
 
-### Page 404
+### Printed p. 404
 
 Sutra's meaning: during rote practice/study, since the mantra bears no connection to any yajna-related ritual act, no meaning is conveyed. The objection holds that meaning-grasping fails to occur during Vedic study — but when mantras are genuinely applied in yajnas, real efforts at conveying and understanding meaning take place; during mere memorization, no such occasion arises. In the pestle-mantra case, since Purnika's husking isn't part of a yajna, no rule ties the mantra's recitation to the pounding — and the student's own recitation likewise isn't yajna-related. Where no yajna-connection exists, the absence of meaning-knowledge is simply not a flaw at all.
 
@@ -7044,7 +7042,7 @@ That is: the meaning is genuinely present in such mantras, but goes unnoticed th
 > The meaning is there, but from error, laziness or the like, it is not known. In the case of such texts a meaning must be conjectured from the root of the unknown word, with the help of parallel passages, the Nirukta and grammar. Take an example. Jarbhari, turpharitu and other words of the same kind in this hymn must be names of the Asvins. For we see that they are duals. And the hymn is an Asvin hymn, as is clear from the words...
 
 
-### Page 405
+### Printed p. 405
 
 One can indeed determine the meaning of such texts. For difficult words like these, gathering other Vedic passages using similar constructions, with Nirukta and grammar's help, one determines the underlying verbal root and infers meaning accordingly. Working through the cited example: "jarbharī" and "turpharītū" are clearly dual-number words, occurring in verse 6 of Rigveda Mandala 10, Sukta 106 — a sukta dedicated to the Ashvins, confirmed by that same sukta's 11th verse, "aśvinoḥ kāmam aprāḥ" ("you fulfilled the Ashvins' desire"). Therefore "jarbharī" and "turpharītū" refer to the Ashvin deities. The Nirukta itself, holding this same view, glosses "jarbharī" as "those who nourish/give shelter" and "turpharītū" as "those who destroy [obstacles]." The same method of inference applies to "amyak sā ta" and similar texts.
 
@@ -7070,7 +7068,7 @@ One can indeed determine the meaning of such texts. For difficult words like the
 
 ---
 
-### Page 406
+### Printed p. 406
 
 > उक्त्वा परिष्कृतः । तथा हि । तत्र पूर्वपक्षे वेदानां पौरुषेयत्वं वक्तुं काठकं कालापकमित्यादिपुरुषसंबन्धाभिधानं हेतूक्त्वा नित्यदर्शनाच्च (Jaimini Sutra 1-1-28) इति हेत्वन्तरं सूत्रितम् । कस्यायमर्थः । बबरः प्रावाहणिः अकामयत (Taittiriya Samhita 7-1-10-2) इत्यादि अनित्यानां बबरादीनामर्थानां दर्शनात्क पूर्वमसत्त्वाच्चौरुषेयो वेद इति तत्रोत्तरं सूत्रितम् । परं तु श्रुतिसामान्यात् (Jaimini Sutra 1-1-31) इति तस्यायमर्थः । यत्तु परं काठकादिसाम्यानं तत्त्ववचननिमित्तं । यत्तु परं बबराख्यनिमित्त दर्शनं तच्चापि सामान्यमात्रम् ।
 >
@@ -7087,7 +7085,7 @@ The objection there held that the Vedas, like Kalidasa's own works, were compose
 > follows. There, while engaged in putting forward the view to be controverted, Jaimini has adduced the occurrence of such titles as Kathaka and Kalapaka, as indicating the human origin of the Vedas. In the sutra "And because non-eternal things are mentioned" he adduces a second reason. The meaning is this. In the text "babarah pravahanir akamayata" mention is made of non-eternal things, such as Babara, a proper name, and the like. The Veda cannot have existed before these non-eternal things, and is therefore of human origin. The answer to this is in the sutra "Your second argument is based on a similarity of sounds only." The meaning of this is as follows. We have seen that the occurrence of such titles as Kathaka is due to the fact that sages like Katha taught the various versions of the Veda. Your second argument, drawn from the occurrence in the Veda of non-eternal things like...
 
 
-### Page 407
+### Printed p. 407
 
 ...and the sutra "anitya-darśanāc ca" ("because non-eternal things are seen") further supports the Veda's supposed human origin — citing the mantra "babaraḥ prāvāhaṇir akāmayata" and similar texts containing apparently non-eternal names, arguing these mantras couldn't predate the persons they name.
 
@@ -7114,7 +7112,7 @@ In this way, no flaw whatsoever remains regarding mantra-meaning — mantras gen
 > But, it may be said, this thesis of yours, that the use of the recited texts at the sacrifice is a non-spiritual one, their purport being merely to convey their meaning, can be put by you only on probable grounds. You cannot produce a proof confirming this view from Scripture. He anticipates and answers this doubt in the next sutra.
 
 
-### Page 408
+### Printed p. 408
 
 ### "Liṅgo'padeśas tad-arthavat" (Jaimini Sutra 1-2-51)
 
@@ -7136,7 +7134,7 @@ Sutra's meaning: ritual terms are used precisely to indicate meaning. "Āgneyyā
 
 ---
 
-### Page 409
+### Printed p. 409
 
 ### "Ūhaḥ" (Jaimini Sutra 1-2-52)
 
@@ -7161,7 +7159,7 @@ Sutra's meaning: constructing suitable adapted words to fit a given context, whe
 > By uha is meant an alteration wrought upon a text to enable it to convey a modified but kindred meaning. For example. "Anvenam ('this') mata manyatam anu pitanu bhrata" means
 
 
-### Page 410
+### Printed p. 410
 
 its mother, father, and brother — may all these approve of this animal's sacrifice — this mantra is used as-is with a single animal. With two animals, it's modified to "**अन्येनौ माता...**" (*anyenau mātā...*); with many animals, to "**अन्येनान् माता...**" (*anyenān mātā...*) That is: the singular word becomes dual ("**एनौ**" *enau*, these two) or plural ("**एनान्**" *enān*, these), according to the animal-count. A Brahmana statement confirms this required adaptation, stating simply:
 
@@ -7183,7 +7181,7 @@ Here, "vṛddhi" (increase) could mean either of two things: age-related growth 
 
 ---
 
-### Page 411
+### Printed p. 411
 
 ### "Vidhi-śabdāc ca" (Jaimini Sutra 1-2-53)
 
@@ -7216,7 +7214,7 @@ Sutra's meaning: vidhi-śabda words embedded in Brahmanas likewise support that 
 *Original title: "Brāhmaṇātmaka-mantrabhāgada prāmāṇyavicāravimarśeyu — vidhivākyapramāṇa samarthaneyu"*
 **Printed pages 412–419 of the source.**
 
-### Page 412
+### Printed p. 412
 
 Here, the objector's (pūrvapakṣa) view is presented as a question, and the siddhanta as its answer.
 
@@ -7244,7 +7242,7 @@ Here, the objector's (pūrvapakṣa) view is presented as a question, and the si
 > "Are mantras like 'uru prathasva' recited at sacrifices for the spiritual benefit residing in the mere recitation; or do they declare the spreading out of the purodasa and other parts of the sacrifice to which they refer?
 
 
-### Page 413
+### Printed p. 413
 
 > …श्चेति । तत्र ह्यारण्यतिलानामारण्यगोधूमानां चाहुतिद्रव्यत्वं निषिद्धम् । तस्माद्बाधितो जर्तिलादिविधिरप्रमाणम् । एवमैतरेयतैत्तिरीयादिब्राह्मणेषु तत्तन्नादृत्यं तत्तथा न कार्यमिति वाक्याभ्यां बहवो विधयो निषिद्धाः । अपि चैतरेयब्राह्मणेऽनुदितहोमं बहुधा निन्दित्वा तस्मादुदिते होतव्यमित्यसकृन्निगमितम् । तैत्तिरीयाश्च तथैवामनन्ति “यदनुदिते सूर्ये प्रातर्जुहुयात् । उभयमेवाग्नेयꣳ स्यात् । उदिते सूर्ये प्रातर्जुहोति” (तै. ब्रा. २-१-२-७) इति । पुनरपि त एवोदितहोमे दोषमामनन्ति— “यदुदिते सूर्ये प्रातर्जुहुयात् । यथातिथये प्रद्रुताय शून्यायावसथायाहार्यꣳ हरन्ति । तादृगेव तत् ।” (तै. ब्रा. २-१-२-१२) इति । तथैवातिरात्रे षोडशिनं गृह्णातीति विधिर्नातिरात्रे षोडशिनं गृह्णातीति निषेधेन बाध्यते । ज्योतिष्टोमादिष्वप्यनुष्ठानानन्तरमेव स्वर्गादिफलं नोपलभ्यते । न हि भोजनानन्तरं तृप्तेरनुपलम्भोऽस्ति । तस्मात्कर्मविधिषु प्रामाण्यं दुःसंपादम् ।
 > *…ś ceti | tatra hy āraṇya-tilānām āraṇya-godhūmānāṃ cāhuti-dravyatvaṃ niṣiddham | tasmād bādhito jartilādi-vidhir apramāṇam | evam aitareya-taittirīyādi-brāhmaṇeṣu tat tan nādṛtyaṃ tat tathā na kāryam iti vākyābhyāṃ bahavo vidhayo niṣiddhāḥ | api caitareya-brāhmaṇe'nudita-homaṃ bahudhā ninditvā tasmād udite hotavyam ity asakṛn nigamitam | taittirīyāś ca tathaivāmananti “yad anudite sūrye prātar juhuyāt | ubhayam evāgneyaṃ syāt | udite sūrye prātar juhoti” (Tai. Brā. 2-1-2-7) iti | punar api ta evodita-home doṣam āmananti — “yad udite sūrye prātar juhuyāt | yathātithaye pradrutāya śūnyāyāvasathāyāhāryaṃ haranti | tādṛg eva tat |” (Tai. Brā. 2-1-2-12) iti | tathaivātirātre ṣoḍaśinaṃ gṛhṇātīti vidhir nātirātre ṣoḍaśinaṃ gṛhṇātīti niṣedhena bādhyate | jyotiṣṭomādiṣv apy anuṣṭhānānantaram eva svargādi-phalaṃ nopalabhyate | na hi bhojanānantaraṃ tṛpter anupalambho'sti | tasmāt karmavidhiṣu prāmāṇyaṃ duḥsaṃpādam |*
@@ -7262,7 +7260,7 @@ Let us accept the Samhita (mantra) portion as authoritative, as already establis
 > But, it will be said we admit the authority of the mantra portion of the Veda. The brahmana portion, however, cannot rightly be said to be authoritative, for the following reasons. The brahmana portion is of two kinds, called respectively vidhi and arthavada. So, for example, Apastamba says, "Some brahmanas relate to works, that is, are vidhis, precepts: and all the remaining brahmanas are of the nature of arthavada." Vidhis, too, are of two kinds, according as they enjoin the performance of something that has not been performed, or make known something that is not known. Such vidhis as, for example,
 
 
-### Page 414
+### Printed p. 414
 
 ...belong to the first category. This statement's meaning: before beginning a yajna, the yajamana must undergo initiation (dīkṣā), called "dīkṣaṇīyeṣṭi."
 
@@ -7285,7 +7283,7 @@ But within the karma-kāṇḍa, statements like "jartilayavāgvā..." (concerni
 > "agnavaishnavam purodasam nirvapanti dikshaniyayam," which fall under the karma section of the Veda, enjoin the performance of something that has not been performed. While such vidhis as, for example, "atma va idam eka evagra asit," which fall under the brahma section of the Veda, reveal something which was not previously known. Now of these two kinds there can, in the first place, be no authoritativeness about such vidhis, belonging to the karma section of the Veda, as, for example, "jartilayavagva va juhuyad gavidhukayavagva va" For these vidhis enjoin the use of substances which are not suitable for use, and they cannot therefore be said to be instruments of right knowledge. That the substances in question are not suitable for use is revealed in the rest of the sentence, "anahutir vai jartilas cha gavidhukas cha." For there the employment in the sacrifice of wheat and oil grown in the forest is prohibited.
 
 
-### Page 415
+### Printed p. 415
 
 Similarly, in the Aitareya, Taittiriya, and other Brahmanas, many matters are prohibited using phrases like "this should not be regarded" or "this should not be done that way." Consider two examples: the Aitareya Brahmana repeatedly condemns performing homa before sunrise as useless:
 
@@ -7311,7 +7309,7 @@ Thus, contradictory statements exist on this exact same point.
 
 ---
 
-### Page 416
+### Printed p. 416
 
 A homa performed contrary to this arrangement, the argument holds, fails to reach its intended deity and becomes useless. Similarly, the Atiratra yajna's rule requiring the Shodashi-stotra and Shastra is directly contradicted by another passage prohibiting their use in that same rite. And while the Jyotishtoma yajna is said to secure heaven (with similar specific fruits attributed to other yajnas), none of these outcomes can be verified through direct experience — unlike "eating brings satisfaction," which is confirmed by observation. Since karma-kāṇḍa vidhi statements' promised fruits cannot be similarly verified, the objection concludes they carry no authority whatsoever.
 
@@ -7346,7 +7344,7 @@ Of these, **Agnishtoma is the primary form**, the remaining six being its varian
 > *yad udite sūrye prātar juhuyāt | yathātithaye pradrutāya śūnyāyāvasathāyāhāryaṃ haranti | tādṛg eva tat |* (Taittiriya Brahmana 2-1-2-12)
 
 
-### Page 417
+### Printed p. 417
 
 ...recite the corresponding Shastra-mantras for each Shastra in turn. Below are the Stotras performed across the three pressing-sessions (savana) — morning, midday, and third/evening — along with their accompanying Shastra-mantras:
 
@@ -7400,7 +7398,7 @@ It is clear that each successive samstha builds upon the Stotra-Shastras of the 
 > Moreover, heaven and the like are said to be the reward of the jyotishtoma and other sacrifices. But nobody gets heaven immediately after performing a sacrifice, whereas the satisfaction after taking food is immediate.
 
 
-### Page 418
+### Printed p. 418
 
 Whether to include or omit a given Shastra remains disputed — the Sankhyayana-shrauta, Ashvalayana-shrauta, and Kaushitaki-brahmana all include the Shodashi, while the Aitareya Brahmana omits it entirely. In this yajna (Atiratra), 12 Stotra-Shastras are sung through the night, and at sunrise a Sandhi-stotra is recited; since the rites go on all night, the yajna is perhaps called "Atiratra." According to the other Brahmanas, in the Atiratra the 15+1 Stotra-Shastras of the Shodashi together with these 12 make 28 Stotra-Shastras in all; but according to the Aitareya, leaving out the Shodashi, the 15 Stotra-Shastras, the 12 Stotras of the Atiratra and the 3 Sandhi-stotras (the Sandhi-stotra being counted as three) make 30 Stotra-Shastras. Thus there are differences even about one and the same yajna. Atyagnishtoma, Vajapeya, and Aptoryama see comparatively less common use.
 
@@ -7425,7 +7423,7 @@ Just as karma-kāṇḍa contains contradictions, the brahma-kāṇḍa does too
 > And as for the other kind of vidhis, which reveal what was not already known, and belong to the brahma portion of the Vedas, they contradict each other and cannot, therefore, be authoritative. The Aitareyins have a text, "atma va idam eka evagra asit." The Taittiriyas have one, "asad va idam agra asit." The two are contradictory.
 
 
-### Page 419
+### Printed p. 419
 
 > अस्त्वेवं जर्तिलादिविधेरप्रामाण्यं तदर्थस्याननुष्ठेयत्वात् । अनुष्ठेयस्त्वर्थ उपरितने— “अजक्षीरेण जुहोति” इति (तै. सं. ५-४-३-२) वाक्ये विधीयते । तत्प्रशंसार्थमत्र जर्तिलादिकमनूद्य निन्द्यते । यथा गवामश्वानां च प्रशंसार्थम्— “अपशवो वा अन्ये गोअश्वेभ्यः” (तै. ब्रा. ३-९-१०-२) इति वाक्येनार्थवादरूपेणाजादीनां पशुत्वं निन्द्यते तद्वत् । एवं तर्ह्यजादेर्यथा वस्तुतः पशुत्वमस्ति तथा जर्तिलादिविधिरत्र निन्द्यमानोऽपि क्वचिच्छाखान्तरे भवेदिति चेत् भवतु नाम । प्रामाण्यमपि तच्छाखाध्यायिनं प्रति भविष्यति । यथा गृहस्थाश्रमे निषिद्धमपि परान्नभोजनमाश्रमान्तरेषु प्रामाणिकं तद्वत् । अनेन न्यायेन सर्वत्र परस्परविरुद्धौ विधिनिषेधौ पुरुषभेदेन व्यवस्थापनीयौ । यथा मन्त्रेषु पाठभेदः शाखाभेदेन व्यवस्थितस्तद्वत् । तैत्तिरीया वायव स्थोपायव स्थ (तै. सं. १-१-१) इति मन्त्रमामनन्ति । वाजसनेयिनस्तूपायव स्थेत्येतं भागं नामनन्ति (वा. सं. १-१) प्रत्युत शतपथब्राह्मणे (१-७-१-३) स भागोऽनूद्य निराकृतः । तथा सूक्तवाकमन्त्रे शाखान्तरपाठं निराकृत्य पाठान्तरं तैत्तिरीया आमनन्ति । यद्ब्रूयात्सूपावसाना च स्वध्यवसाना चेति प्रमायुको यजमानः स्यात् (तै. सं. २-६-९-६) इति निराकरणम् । सूपचरणा च स्वधिचरणा चेत्येव ब्रूयादिति (तै. सं. २-६-९-६) पाठान्तरोपदेशः । तत्रानुष्ठातृपुरुषभेदेन व्यवस्था । तद्वद्विधिषु द्रष्टव्यम् । षोडशिग्रहणादिदूषणं त्वश्रुतमीमांसावृत्तान्तस्य तवैव शोभते । पूर्वमीमांसायां दशमाध्यायस्याष्टमपादे षोडशिनो ग्रहणाग्रहणविकल्पो निर्णीतः । (जै. सू. १०-८-६) द्वितीयस्याध्यायस्य प्रथमपादे कालान्तरभावि-…
 >
@@ -7451,7 +7449,7 @@ Just as karma-kāṇḍa contains contradictions, the brahma-kāṇḍa does too
 *Original title: "Arthavādabhāgada prāmāṇyavicāradalli Mīmāṃsāsūtragaḷa vimarśanapūrvaka pūrvapakṣasiddhāntagaḷa samarthaneyu"*
 **Printed pages 420–464 of the source.**
 
-### Page 420
+### Printed p. 420
 
 > फलसिद्ध्यर्थमपूर्वं निर्णीतम् (Purva Mimamsa 2-1-5) इति पूर्वमीमांसायां प्रथमाध्यायस्य चतुर्थपादे कारणत्वेन चाकाशादिषु यथा व्यवदिष्टोक्तेः (Vedanta Sutra 1-4-14) इत्येष्टसूत्रे जगत्कारणे परमात्मनि श्रुतेर्विप्रतिपत्तिर्निराकृता । द्वितीयस्याध्यायस्य प्रथमपादारम्भाधिकरणे कैत्स्न्यपदेशान्नेति चेन्न धर्मान्तरेण वाक्यशेषात् (Vedanta Sutra 2-1-17) इति सूत्रे तैत्तिरीयवाक्यगतस्यासच्छब्दस्य न शून्यपरत्वं किंत्वव्याकृत-स्थावस्थेति निर्णीतम् । तथा जैमिनिस्तोऽभिनवसूत्रे विधिश्च वाक्यं धर्मे प्रमाणमिति प्रतिज्ञायोक्ष्टिकसूत्रे तत्प्रामाण्यं समर्थयामास (Purva Mimamsa 1-1-2-5) व्यासोऽपि शास्त्रयोनित्वसूत्रे (Vedanta Sutra 1-1-3) वेदान् शास्त्रस्य प्रामाण्यं प्रतिज्ञाय, तत्तु समन्वयात् (Vedanta Sutra 1-1-4) इत्यादिसूत्रैः समर्थयामास । तस्मादमीमांसकस्य कव पूर्वोक्तस्कान्यो दुष्परिहारः । अको विधिभागस्य प्रामाण्यं सुस्थितम् ॥
 >
@@ -7473,7 +7471,7 @@ Sūtra's argument now resolves the objection fully: the statements "jartilayavā
 > If you say here that in accordance with this reasoning vidhis such as that about forest grain, though rejected in the passage before us, must be authoritative in some other Sakha, just as goats and the like are beasts, though in that way of speaking they are declared not to be beasts, we will accept that. But they will be authoritative only to a follower of that Sakha. The case is on all fours with eating the food of a stranger which, forbidden in one stage of life, is lawful in another. Reasoning in this way we can resolve all contradictions between precepts or vidhis and prohibitions by referring them to differences in the man.
 
 
-### Page 421
+### Printed p. 421
 
 The vidhi-statements should be understood as arthavāda. Many such statements exist. The Taittiriya Brahmana states:
 
@@ -7520,7 +7518,7 @@ The same mantra appears in the Vajasaneyi Samhita too — but there, only "**न
 > Just as, differences in the mantras being resolved by the division into Sakhas, the Taittiriyas have the text "vayavasthopayavastha;" the Vajasneyins altogether ignore, in the same text, the part "upayavastha;" on the other hand, in the Satapathabrahmana this part is recited, but only to be rejected. In the same way the Taittiriyas, in their "suktavaka" mantra, quote the reading of another Sakha, and reject it in favour of the reading of their own. The passage in which the reading of their another Sakha is rejected is "yad bruyat supavasana cha svadhyavasana cheti pramayuko yajamana syat." And the passage in which the other reading is enjoined is "supacharana cha svadhicharana chetyeva bruyat." A contradiction like this can only be resolved by a difference in the sacrificers. And the same rule must be applied to conflicting vidhis.
 
 
-### Page 422
+### Printed p. 422
 
 The Shatapatha Brahmana debates the "nāyavastho-pāyavastha" reading and then rejects it. Likewise the Taittiriyas, in the sūktavāka mantra, reject one reading and teach instead the alternative: "sūpacaraṇā ca svadhicaraṇā cety eva brūyāt." Whichever reading is stated belongs to followers of that specific school (śākhā) — another school prescribes a different reading. In all such cases, the correct reading is determined by who recites or performs it. The same principle applies to vidhi-statements generally: whether a statement functions as injunction or prohibition must be judged relative to the specific person performing the act.
 
@@ -7541,7 +7539,7 @@ Badarayana, and Jaimini following him, hold that all the Upanishads together est
 
 ---
 
-### Page 423
+### Printed p. 423
 
 ...the subject already established; the apparent contradictions we find are only superficial, not genuinely opposed in real intent — on this foundation, Badarayana and Jaimini composed their respective works.
 
@@ -7569,7 +7567,7 @@ Using the word "asat" does not mean nothing at all existed at the beginning. Her
 > In the same way Jaimini in his "chodana" sutra undertakes to prove that vidhis are authoritative in regard to religious duty, and subsequently does so accordingly in
 
 
-### Page 424
+### Printed p. 424
 
 That is: since the flaws alleged in the objection do not actually hold, vidhi-statements stand established as authoritative. Jaimini and Badarayana both affirm this in their own foundational sutras.
 
@@ -7605,7 +7603,7 @@ Sayanacharya glosses this sutra two ways: (1) "śāstrasya yoniḥ (brahma)" —
 
 ---
 
-### Page 425
+### Printed p. 425
 
 This second meaning is the better-known one; the first is merely the general sense — it isn't especially significant to say the creator of the whole universe also created the shastras. What matters is that shastra be the sole reliable means for knowing such a being — this is Badarayana's real point. But if it's objected that, since many differing statements exist within the Veda itself, treating all shastras as pointing to the Supreme Self risks the Veda's own authority — this is answered by:
 
@@ -7641,7 +7639,7 @@ That is: if a blind man fails to see the tree-stump before him, the fault isn't 
 > The object of the whole body of amnaya or revealed truth is the performance of the sacrifice. It must follow that these arthavadas, which have nothing to do with the performance
 
 
-### Page 426
+### Printed p. 426
 
 > ...अर्थवादा इवम् आम्नायन्ते । सोऽरोदीद् यद् अरोदीत् तद् रुद्रस्य रुद्रत्वम् (तैत्तिरिय सम्हित १-५-१-१) । स आत्मनो वपाम् उदखिदत् (तैत्तिरिय सम्हित २-१-१-४) । देवा वै देवयजनम् अध्यवसाय दिशो न प्राजानन् (तैत्तिरिय सम्हित ६-१-५-१) इति । यस्माद् ईदृशस्य वाक्यस्य विवक्षितार्थः कश्चिद् अपि नास्ति तस्माद् इदं वाक्यम् अनित्यम् उच्यते ।
 > ...arthavādā ivam āmnāyante | so'rodīd yad arodīt tad rudrasya rudratvam (Taittiriya Samhita 1-5-1-1) | sa ātmano vapām udakhidat (Taittiriya Samhita 2-1-1-4) | devā vai devayajanam adhyavasāya diśo na prājānan (Taittiriya Samhita 6-1-5-1) iti | yasmād īdṛśasya vākyasya vivakṣitārthaḥ kaścid api nāsti tasmād idaṃ vākyam anityam ucyate |
@@ -7663,7 +7661,7 @@ Sutra's meaning: since all Vedic statements are established as pointing to ritua
 > ...of the sacrifice, have no meaning at all of their own which they desire to convey. What we mean by arthavadas will be clear from the following examples. "So arodid yad arodit tad rudrasya rudratvam." "Sa atmano vapamud akhidat." "Deva vai devayajanam adhyavasaya diso na prajanan." Since in such sentences there is no meaning intended to be conveyed they are rightly called "anitya." With the rest of the Veda they are, it is true, without beginning, and therefore in themselves eternal (nitya.) When they are called "anitya" what is meant is that in common with poetry and ordinary talk they want the character of compulsory duty (nityakarya) and are therefore not authoritative.
 
 
-### Page 427
+### Printed p. 427
 
 No genuine meaning could be intended for such statements — hence they're called "anitya." This doesn't mean they lack the Veda's general beginninglessness; even with an eternal word-sequence, from the standpoint of meaning, these statements lack the defining trait shared by the rest of the Veda — impelling ritual action. In this sense, they're "anitya" much like ordinary poetic statements.
 
@@ -7690,7 +7688,7 @@ Sūtra's meaning: since arthavādas contradict both shastra and direct experienc
 
 ---
 
-### Page 428
+### Printed p. 428
 
 Statements like "so'rodīt" might lack authority regarding dharma-matters specifically, but their literal meaning must still be accepted as authoritative in itself — so one cannot claim they entirely lack authority. However, some arthavāda statements' meanings directly contradict perceptual and other proofs — such statements genuinely must be called unauthoritative, and on this basis, the next sutra argues for extending non-authority to all arthavādas.
 
@@ -7729,7 +7727,7 @@ Statements like "so'rodīt" might lack authority regarding dharma-matters specif
 > ...the mind and lying on the part of the voice. But both are contrary to the shastra. Again, the arthavada "tasmad dhuma evagner diva dadrise narchis tasmad archir evagner naktam dadrise na dhuma" is opposed to what we see with our eyes. As is also that other arthavada "na chaitad vidmo vayam brahmana va smo abrahmana va." Lastly, the arthavada "ko hi tad veda yadyamushmil loke'sti va na va" is opposed to what we see in the shastra. For in the shastra "svargakamo yajeta" mention is made of a reward in the other world. Because of such contradictions arthavadas are unauthoritative.
 
 
-### Page 429
+### Printed p. 429
 
 In this way, since these passages contradict shastra and experience, the arthavāda-portion is not authoritative. "So'rodīt" and similar statements are inauthoritative for lacking purpose; "stenaṃ manaḥ" and similar are inauthoritative for contradicting other proofs. But one might still argue that fruit-declaring arthavāda statements should count as authoritative. Anticipating this, the objector offers a further reason.
 
@@ -7754,7 +7752,7 @@ Sutra's meaning: since the fruits arthavādas promise are never actually observe
 
 ---
 
-### Page 430
+### Printed p. 430
 
 ...this alone is the claimed fruit of this ritual-knowledge — but no one who knows this rite is ever seen to attain it. Since it declares an unattainable fruit, arthavādas are inauthoritative.
 
@@ -7782,7 +7780,7 @@ Sutra's meaning: all other arthavāda statements likewise serve no genuine purpo
 > There are these arthavadas. "Purnahutya sarvan kaman avapnoti," "Pasubandhayaji sarval lokan abhijayati.' "Tarati mrityum tarati papmanam tarati brahmahatyam yo...
 
 
-### Page 431
+### Printed p. 431
 
 If authority is granted to even one other-worldly-fruit statement, then since it alone secures all kinds of fruit, the remaining fruit-statements become purposeless. Three examples (all from the Taittiriya Samhita/Brahmana):
 
@@ -7815,7 +7813,7 @@ Every householder must perform the rite called **Agnyadheya** before he becomes 
 > ...svamedhena yajate yau chainam evam veda." Now if the purnahuti, which is part of the agnyadheya rite, ensures the fulfilment of all desires, the other later sacrifices, the agnihotra and the rest, can serve no purpose. In the same way if the nirudhapasubandha sacrifice gains for the worshipper all world, then the jyotishtoma and other sacrifices are
 
 
-### Page 432
+### Printed p. 432
 
 When all worlds are attained through the pashubandha yajna alone, what special benefit remains from performing the Jyotishtoma and similar yajnas? And since mere *study* of the Ashvamedha mantra removes even brahmin-slaying sin, undertaking the arduous actual Ashvamedha rite would become the work of a fool. Isn't it beyond doubt, then, that arthavāda-statements declaring such purposeless acts and fruits are inauthoritative? A response to this follows.
 
@@ -7839,7 +7837,7 @@ Vedic yajnas are of two kinds: **(1) Shrauta-yajna** and **(2) Grihya-yajna**. T
 > ...useless. And if the mere knowledge of the asvamedha sacrifice acquired at the time of study delivers the soul from the guilt of slaying a brahmin, what is the use of performing that sacrifice? Therefore, it is clear that these arthavadas also which promise rewards in heaven are of no authority.
 
 
-### Page 433
+### Printed p. 433
 
 Pakayajnas differ according to each branch's own tradition. Among Shrauta-yajnas too, there are two kinds: Soma-yajnas (using Soma-juice for homas) and Havir-yajnas (using ordinary havis). Soma-yajnas were briefly introduced earlier (page 416).
 
@@ -7866,7 +7864,7 @@ Pakayajnas differ according to each branch's own tradition. Among Shrauta-yajnas
 > This, however, may be said. Granted that the arthavadas which speak of rewards are of no authority. Still those which convey prohibitions involve no absurdity, and may be authoritative. He answers this doubt in the next sutra.
 
 
-### Page 434
+### Printed p. 434
 
 These ishtis require four priests: **(1) अध्वर्यु (Adhvaryu)** — performs all the technical/procedural work; **(2) होतृ (Hotṛ)** — recites mantras and invites the deities; **(3) ब्रह्मा (Brahmā)** — oversees the correct performance of the above two; **(4) आग्नीध्र (Āgnīdhra)** — Brahma's assistant.
 
@@ -7886,7 +7884,7 @@ The final, principal offering made at the close of the Agnyadhana is called **P�
 
 ---
 
-### Page 435
+### Printed p. 435
 
 The main ritual act one gains the right to perform only after undertaking householder-life (**गार्हस्थ्य** *gārhasthya*) requires establishing three fires: **गार्हपत्य (Gārhapatya)**, **आहवनीय (Āhavanīya)**, and **दक्षिणाग्नि (Dakṣiṇāgni)**.
 
@@ -7905,7 +7903,7 @@ A square platform is built in the middle of the yajna-hall — to its west, a lo
 > [Continuing the detailed procedural description of the Agnyadhana ritual and Purnahuti; no further footnote text visible distinctly separate from the ritual description on this page.]
 
 
-### Page 436
+### Printed p. 436
 
 The Garhapatya-fire must never go out, day or night — this rule doesn't apply to the other two fires. Every householder must perform this Agnyadhana; one who completes it properly is called **"Āhitāgni"** (one who has established the fire) — a status required before any other Shrauta yajna can be undertaken. Purnahuti is the final act of Agnyadhana as described, though two differing views exist on whether Agnyadhana properly concludes with a homa or with an ishti.
 
@@ -7934,7 +7932,7 @@ The evening rite follows the same structure, but addresses Agni instead of Surya
 > [Continuing the detailed procedural description of the Agnihotra ritual; no distinct footnote text separate from the ritual description appears on this page.]
 
 
-### Page 437
+### Printed p. 437
 
 There is disagreement on the morning homa's exact timing — before or after sunrise (see the earlier account on page 415 of this work).
 
@@ -7955,7 +7953,7 @@ This completes the yajna's central portion, though further minor acts remain bef
 > [Continuing the detailed procedural description of the Nirudha-Pashubandha ritual; no distinct footnote text separate from the ritual description appears on this page.]
 
 
-### Page 438
+### Printed p. 438
 
 This act doesn't occur in the ishtis. Finally, the yajamāna's wife performs "**Patnī-saṃyāja**" — offering the sacrificial animal's tail as homa in the Garhapatya-fire.
 
@@ -7981,7 +7979,7 @@ Granting, as the previous sutras argued, that fruit-promising statements lack au
 > In the arthavada "na prithivyam agnis chetavyo nantarikshe na divi" there is no room for the prohibition as regards the mid-heaven or the sky. For the act forbidden to be done there, the raising an altar for the sacrificial fire, could not in any case be done in either of these two places.
 
 
-### Page 439
+### Printed p. 439
 
 ...a falcon-shaped altar is customarily constructed (in the Agni-chayana rite) — this Soma-related form being a portion of Prajapati, whom the rite addresses. The fire is established upon a golden plate (symbolizing the Sun), atop which a human-shaped golden image (representing Prajapati) is set, surrounded by layered bricks ("svayamātṛṇṇāḥ") thought to occupy the positions of earth, atmosphere, and sky — the whole rite depicting the creation of the universe, with the yajamāna coming to feel unity with Prajapati and the mantra-invoked deities.
 
@@ -8009,7 +8007,7 @@ Granting, as the previous sutras argued, that fruit-promising statements lack au
 
 ---
 
-### Page 440
+### Printed p. 440
 
 This doubt should not be prolonged; however one looks at it, arthavādas plainly lack authority — this concludes the objection.
 
@@ -8043,7 +8041,7 @@ The word "**tu**" ("but") in this sutra rejects the objection's claim of arthav�
 
 ---
 
-### Page 441
+### Printed p. 441
 
 complete in themselves apart from arthavāda, such connection would be pointless. That's not so — vidhi-statements depend on human motivation to act, and arthavādas, by praising and emphasizing the vidhi, are precisely what generates that motivation. A person is moved to undertake a course of action specifically upon hearing it praised.
 
@@ -8075,7 +8073,7 @@ Just as there are vidhis such as not studying on "anadhyāya" (non-study) days �
 > By right tradition is meant study in accordance with the tradition delivered by the guru with due observance of all restraints such as holy days and the like. Now this is the
 
 
-### Page 442
+### Printed p. 442
 
 Everyone already accepts that transmission-errors cannot occur in vidhi-statements. Since vidhis and their arthavādas have both come down through the very same unbroken tradition, no cause exists for error to affect the arthavāda portion any differently.
 
@@ -8110,7 +8108,7 @@ Sutra's meaning: it is not correct to say vidhi-arthavāda statements cannot be 
 > No reason has arisen why the text "stenam manah," and others like it, which are opposed to the shastra, should be declared of none effect. It is not hinted that they have...
 
 
-### Page 443
+### Printed p. 443
 
 It is not correct that "stenaṃ manaḥ" and similar statements become inauthoritative through shastra-contradiction — since they say nothing about actual yajna performance at all. Shastra-contradiction would arise only if theft were being literally prescribed for performance; nowhere does this happen — only the literal word-meaning of "theft" occurs, without any action-oriented sense. Since the mere presence of this word produces no genuine shastra-contradiction, this arthavāda retains its authority.
 
@@ -8131,7 +8129,7 @@ Here, "vetasa-śākhayā cāvakābhiś cāgniṃ vikarṣati" ("one draws away t
 
 ---
 
-### Page 444
+### Printed p. 444
 
 ### "Guṇavādas tu" (Jaimini Sutra 1-2-10)
 
@@ -8154,7 +8152,7 @@ That is: this text figuratively means simply, "O vetasa and avaka plants, sprung
 > The word "but" shows that the objection is about to be refuted. The meaning here is figurative. As in common talk if a native of Kashmir hears Kashmir praised, he considers himself praised, so here praise of the waters implies praise of the vetasa and avaka plants, which are born in the waters. The figurative meaning of this text is simply "O vetasa and avaka plants, sprung from the holy waters, and therefore yourselves holy, drive all evil from the man who sacrifices here."
 
 
-### Page 445
+### Printed p. 445
 
 Sutra's meaning: in such statements, one portion states a quality belonging to what the other portion describes — so the two portions of the statement do share a genuine mutual connection. The word "tu" (but) resolves the flaw of "vaiyadhikaraṇya" (mismatched subject-matter) — where a vidhi addresses one thing and its arthavāda seems to address another entirely. As in ordinary life: "when Kashmir is praised, Devadatta, native to Kashmir, considers himself praised too" — likewise, praising "waters are calm" implicitly praises the vetasa and avaka plants growing in that water, since they share water's calm nature and thereby pacify misfortune for the yajamāna. Stating this shared quality is the arthavāda's whole purpose.
 
@@ -8180,7 +8178,7 @@ Sutra's meaning: in such statements, one portion states a quality belonging to w
 
 ---
 
-### Page 446
+### Printed p. 446
 
 That is: "He (Rudra) wept — that is, cried. Because he wept, he came to be named 'Rudra.' The tears that fell from him became silver. Therefore, silver — being the very form of Rudra's tears — should not be given as sacrificial fee. If silver were given, within one year, weeping would befall the yajamāna and his household — meaning, a death might occur among his relatives. Therefore, silver should not be given in yajna." Here, the prohibition against silver (the vidhi) and the arthavāda align perfectly — declaring that avoiding silver means avoiding grief is exactly this arthavāda's purpose.
 
@@ -8204,7 +8202,7 @@ That is: Prajapati, desiring offspring and cattle, tore out his own entrails and
 
 > **⚠ Note on page sequence:** the printed page number here jumps from 446 to 448 (page 447 not separately observed in the scan sequence). Since the argument itself flows with no logical discontinuity, this is most likely a numbering quirk in the source rather than missing content — flagged for the record.
 
-### Page 448
+### Printed p. 448
 
 ...the divine [deities], despite their divinity, were once ignorant of this — recognizing this, we should not consider it false just because it seems strange. As in the example: "if you drink guḍūcī (an herb), the hair on your head will grow" — such statements, even when their literal claim seems dubious, are accepted as encouraging trust in the wider practice.
 
@@ -8235,7 +8233,7 @@ As with the earlier examples ("stenaṃ manaḥ, anṛtavādinī vāk"), this ne
 
 ---
 
-### Page 449
+### Printed p. 449
 
 We now explain the arthavāda praising the vidhi "haste bhavaty atha gṛhṇāti" (Maitrayani Samhita 4-8-2-3). "Kimṛṣiṇā devadatta eva pūjayitavyaḥ" ("What! Is Devadatta the only person worthy of honor?") — such an expression doesn't imply others aren't worthy; it exists solely to *emphasize* Devadatta's own worthiness. Likewise, "hiraṇyaṃ haste bhavaty atha gṛhṇāti" ("gold comes to be in the hand, then he grasps it") — this arthavāda praises the vidhi that gold should be taken as sacrificial fee, by declaring gold's own preciousness.
 
@@ -8257,7 +8255,7 @@ Likewise, "anṛtavādinī vāk" ("speech is a false-speaker"): since speech is 
 > ...whom the rishi means to honour" emphasises the honour which the rishi is paying to Devadatta by the suggestion that he is slow to honour others, without however actually meaning that he is wanting in his duty there, so here the suggestion as to theft in the mind and falseness in the voice, is only meant to extol the grasping in the hand of the sacrificial fee. This is the metaphorical way in which the words are to be taken. Thieves lie concealed, and so does the mind. Therefore the mind may be called a thief. The voice often speaks falsely, and on account of this "often" we may metaphorically call the voice a liar. But...
 
 
-### Page 450
+### Printed p. 450
 
 A sentence carries two kinds of meaning: one, the direct meaning conveyed by the words themselves — "the fire burns"; another, a further meaning conveyed indirectly through that literal sense as a stepping-stone — the "secondary meaning" (gauṇārtha), as in "Devadatta burns like fire," where "burning" must be reinterpreted (through anger, desire, etc.) to fit Devadatta sensibly. The first is the primary meaning; the second, the secondary meaning — meaning derived by pointing at a shared quality.
 
@@ -8288,7 +8286,7 @@ Sutra's meaning: the "smoke by day, flame by night" arthavāda isn't a false cla
 > The arthavada in question is used to eulogise the two vidhis "agnir jyotir jyotir agnih svaha" and "sayam juhoti suryo jyotir jyotih suryah svaheti pratar." Because the flame is...
 
 
-### Page 451
+### Printed p. 451
 
 These are the two vidhis this arthavāda exists to praise. Since flame isn't visible by day, the sun-mantra suits the morning; since flame alone is visible at night, the fire-mantra suits the night — "day, the sun-mantra" is the praise these vidhis (mantras) receive.
 
@@ -8321,7 +8319,7 @@ The objection held this contradicts direct perception — flame *is* visible bef
 > The arthavada in question is in eulogy of the vidhi "pravare pravriyamane bruyad devah pitarah." If he for whom the sacrifice is about to be performed, recites the lineage
 
 
-### Page 452
+### Printed p. 452
 
 > स्त्रिया अपराधो भवति तत्र कर्तुर् उत्पादयितुर् जारस्यापि पुत्रो दृश्यते । अतः पत्युपपत्योर् उभयोः पुत्र-दर्शनात् कैदृश्यं ज्येष्ठ इदृशम् इति दुर्ज्ञानम् । अनेनाभिप्रायेण प्रयुक्तान् नास्ति तत्र दृष्टि-विरोधः । न हि तत्र दृश्यमानं स्व-ब्राह्मण्यम् अपह्रियत इव "न चैतद् विद्म" इत्य् असत्यसत्वम् ।
 > striyā aparādho bhavati tatra kartur utpādayitur jārasyāpi putro dṛśyate | ataḥ patyupapatyor ubhayoḥ putra-darśanāt kaidṛśyaṃ jyeṣṭha idṛśam iti durjñānam | anenābhiprāyeṇa prayuktān nāsti tatra dṛṣṭi-virodhaḥ | na hi tatra dṛśyamānaṃ sva-brāhmaṇyam apahriyata iva "na caitad vidma" ity asatyasatvam |
@@ -8343,7 +8341,7 @@ The statement "na caitad vidmo vayaṃ brāhmaṇā vā smo'brāhmaṇā vā" (M
 
 ---
 
-### Page 453
+### Printed p. 453
 
 "Pravare pravriyamāṇe brūyād devāḥ pitaraḥ" (Maitrayani Samhita 1-4-11) is the vidhi: when reciting one's pravara (ancestral lineage), one should recite the mantra "devāḥ pitaraḥ." If the yajamāna does so, then even a non-brahmin becomes a brahmin through that mantra's power — this is the praise conveyed. The admission "na caitad vidma" ("we do not know") isn't a firm claim of ignorance, but a statement that certainty is genuinely unattainable: where a woman has erred, her son may in fact be her lover's child; since he is then socially treated as son to both the husband and the lover, whose son he truly is remains genuinely unclear — hence no contradiction with direct perception. "Na caitad vidma" is not meant to deny one's own plainly-evident brahmin status.
 
@@ -8372,7 +8370,7 @@ That is: no one doubts whether a *future* good — a grandchild not yet born —
 > "Dikshvatikasan karoti" is the so-called "dvara" vidhi of the pole on the east at the sacrifice. The arthavada now in question is the complement of that vidhi. In it the dvara...
 
 
-### Page 454
+### Printed p. 454
 
 When statements like "**स्वर्गकामो यजेत**" (*svargakāmo yajeta*) declare that heaven and similar worlds exist, statements like "**को हि तद्वेद**" (*ko hi tad veda*), which appear to cast doubt on this, are classified as śāstra-dṛṣṭi-virodha (contradiction damaging the shastra's own authority).
 
@@ -8406,7 +8404,7 @@ Notably, slightly earlier in this very same passage, it's stated plainly:
 > ...vidhi is praised for the immediate visible fruit of the prevention of smoke and other hindrances to the sacrifice. The secondary deferred fruit is the obtainment of paradise. "Akalikam, akale bhavam," at some future time, not now. Desire of it means desire to obtain it. That desire is his reason why ignorance is hinted at in the words "ko hi tad veda" &c. As no man can look into the future and see what shall become of his children...
 
 
-### Page 455
+### Printed p. 455
 
 ### "Vidyā-praśaṃsā" (Jaimini Sutra 1-2-15)
 
@@ -8434,7 +8432,7 @@ Sutra's meaning: this is a statement made in praise of knowledge itself. "Śobha
 
 ---
 
-### Page 456
+### Printed p. 456
 
 ...one recognizes: since the words emanating from such a man's mouth are pleasant to hear, coherent, and enthusiastic, his face is compared to something radiant — this is the intended sense here. "Shobha" (radiance) thus applies equally to wearing ornaments and to acquiring learning.
 
@@ -8458,7 +8456,7 @@ That is: imagine a person possessing these four qualities — youth, wealth, aut
 > So too with the other example of an arthavada that seems to contradict the evidence of our senses, "asya prajayam vaji joyate ya evam veda." This arthavada is the complement of the vidhi about reciting the Veda. Here, too, we have the a fortiori construction, as in the previous case. The son of him that knows the Veda will, by his father's instruction, know it too. Then he will be entitled to receive presents, and will so obtain food. It is in some such metaphorical acceptation that the words "vaji jayate" are used.
 
 
-### Page 457
+### Printed p. 457
 
 When these four vices converge, what more need be said? There's no doubt whatsoever that his worthiness is entirely destroyed. This logical device — comparing two things and pressing home the conclusion that follows — is precisely its purpose.
 
@@ -8488,7 +8486,7 @@ Sutra's meaning: the word "sarva" (all), occurring in such statements, must be u
 
 ---
 
-### Page 458
+### Printed p. 458
 
 so the word 'all' here depends on the qualified performer entitled to it — or, alternatively, pertains only to the specific ritual act named there.
 
@@ -8513,7 +8511,7 @@ The Adhana rite currently underway would otherwise remain deficient; the Purnahu
 > This, however, may be said. The purnahuti is part of a larger rite, and mention made of a reward for it may be in this way explained as a case of an arthavada merely
 
 
-### Page 459
+### Printed p. 459
 
 Very well — Purnahuti is merely a component of one ritual act, and its fruit-declaring Shruti-statement, being arthavāda, is oriented purely toward praise, since it concerns substance, consecration, and ritual acts performed for another's (i.e., a further) sake. But "paśubandha-yājī sarvāl lokān abhijayati" ("one who performs pashubandha conquers all worlds") both prescribes an act *and* declares its own principal fruit — if we accept the Purnahuti resolution as given, doesn't one of these two statements become purposeless? The next sutra resolves this.
 
@@ -8537,7 +8535,7 @@ That is: no true redundancy exists between such fruit-statements. Just as in ord
 > Victory over one or other of the three classes of worlds, terrestrial, celestial, and those in mid-heaven, is the fruit obtained by him who performs the pasubandha rite. The worshipper who goes on to perform other rites will obtain increase of reward either in bulk or in quality.
 
 
-### Page 460
+### Printed p. 460
 
 Sutra's meaning: variations in how ritual acts are performed produce corresponding variations in their fruits — differing in either quantity or quality, just as in ordinary human affairs.
 
@@ -8564,7 +8562,7 @@ A further illustration: imagine two farmers cultivating separate fields. One far
 > —brought forward as instances respectively of a prohibitive text that is out of place, and of a text that deals with non-eternal things, his answer is in the next sutra.
 
 
-### Page 461
+### Printed p. 461
 
 Both obtain grain, but not equally — this depends on the effort each invested. The same holds for rites: one yajna's fruit might be doubled by another, or differ in quality/richness rather than quantity — such variation in enjoyment (degree or refinement) arising from different rites is entirely understandable. A mentally-committed, comparatively minor sin like brahmin-slaying can be removed merely through others declaring it (with repentance); a grave, physically-committed sin of the same kind requires the Ashvamedha to remove it. Therefore, no genuine flaw of purposelessness (ānarthakya) applies to any of these statements.
 
@@ -8592,7 +8590,7 @@ Both obtain grain, but not equally — this depends on the effort each invested.
 
 ---
 
-### Page 462
+### Printed p. 462
 
 > कृतत्स्वाद् अर्थवादानाम् अस्ति प्रामाण्यम् ॥ तत्र संग्रह-श्लोकाः । वायुर् वा इत्य् एवम् आदेर् अर्थवादस्य मानता । न विधेयेऽस्ति धर्मे किं किं वासौ तत्र विद्यते ॥ विध्य्-अर्थवाद-शब्दानां मिथोऽपेक्षा-सापेक्षया । नास्त्य् एक-वाक्यता धर्मे प्रामाण्यं संभवेत् तथा ॥ विध्य्-अर्थवादौ साकाङ्क्षौ प्राशस्त्य्-पुरुषार्थयोः । तेनैकवाक्यता तस्माद् अनादानं धर्म-मानके ॥
 > kṛtatsvād arthavādānām asti prāmāṇyam || tatra saṃgraha-ślokāḥ | vāyur vā ity evam āder arthavādasya mānatā | na vidheye'sti dharme kiṃ kiṃ vāsau tatra vidyate || vidhy-arthavāda-śabdānāṃ mitho'pekṣā-sāpekṣayā | nāsty eka-vākyatā dharme prāmāṇyaṃ saṃbhavet tathā || vidhy-arthavādau sākāṅkṣau prāśasty-puruṣārthayoḥ | tenaikavākyatā tasmād anādānaṃ dharma-mānake ||
@@ -8612,7 +8610,7 @@ Sutra's meaning: the matter of these final two statements ("abhāgi-pratiṣedh�
 > Thus all the objections put forward have been removed, and the authority of the arthavada portion of the veda has been established.
 
 
-### Page 463
+### Printed p. 463
 
 To clarify the vidhi's own primacy — that fire-altar construction must occur only upon a golden plate — the statement
 
@@ -8650,7 +8648,7 @@ serves as arthavāda. Read together, vidhi and arthavāda produce one coherent, 
 > "Some say that as the vidhi and the arthavada are quite independent of each other, the arthavada is not part of one sentence with the vidhi, and has therefore no authority in the matter of religion.
 
 
-### Page 464
+### Printed p. 464
 
 In the Kamya-pashu-kanda section, two connected statements occur: **(1)** "vāyavyaṃ śvetam ālabheta bhūtikāmaḥ" — "one desiring prosperity should offer a white [animal] to Vayu" — the vidhi; **(2)** "vāyur vai kṣepiṣṭhā devatā vāyum eva svena bhāgadheyenopadhāvati sa enaṃ bhūtiṃ gamayati" — "since Vayu is the swiftest-natured deity, the wind-god swiftly grants prosperity to his own worshipper" — the arthavāda.
 
@@ -8677,7 +8675,7 @@ If it's asked whether the arthavāda words here, being independently capable of 
 *Original title: "Vēdavu puruṣaracitavemba vādavannu pramāṇapurassaravāgi nirākarisi vēdāpauruṣeyatvasamarthaneyu"*
 **Printed pages 465–475 of the source.**
 
-### Page 465
+### Printed p. 465
 
 ...quickly gives fruit — this arthavāda instills the confidence needed to motivate action, making the vidhi's dependence on arthavāda's help genuinely necessary; an incomplete vidhi lacking this support would not be authoritative — this concludes the objection.
 
@@ -8706,7 +8704,7 @@ This opens a genuinely major new discussion — one of the most significant deba
 > But even granting this, may it not be that the Veda, on account of its human authorship, may be unauthoritative like the speech of one who utters a fallacy? The human authorship of the Veda is set out in sutras by Jaimini, speaking as the holder of the view that is to be controverted, as follows.
 
 
-### Page 466
+### Printed p. 466
 
 > तेऽत्र दृष्टान्ततया समुच्चीयन्ते । यथा रघुवंशादय इदानीम्-तनास् तथा वेदा अपि । न तु वेदा अनादयः । अत एव वेद-कर्तृत्वेन पुरुषा आम्नायन्ते । व्यासासिकं भारतम्, वाल्मीकीयं रामायणम् इत्य् अत्र यथा भारतादि-कर्तृत्वेन व्यासादिं व्यपदिश्य आम्नायन्ते तथा काथकं कौथुमं तैत्तिरीयम् इत्य् एवं तथा वेद-शाखा-कर्तृत्वेन कथादीनाम् आख्यातत्वाद् वेदाः पौरुषेयाः । नन्व् इतीनाम् एव सतां वेदानाम् अध्याय-वंश-सम्प्रदाय-प्रवर्तकत्वेन काठकादि-समाख्या स्याद् इत्य् आशङ्क्योत्तरं सूत्रयति ॥
 > te'tra dṛṣṭāntatayā samuccīyante | yathā raghuvaṃśādaya idānīm-tanās tathā vedā api | na tu vedā anādayaḥ | ata eva veda-kartṛtvena puruṣā āmnāyante | vyāsāsikaṃ bhāratam, vālmīkīyaṃ rāmāyaṇam ity atra yathā bhāratādi-kartṛtvena vyāsādiṃ vyapadiśya āmnāyante tathā kāthakaṃ kauthumaṃ taittirīyam ity evaṃ tathā veda-śākhā-kartṛtvena kathādīnām ākhyātatvād vedāḥ pauruṣeyāḥ | nanv itīnām eva satāṃ vedānām adhyāya-vaṃśa-sampradāya-pravartakatvena kāṭhakādi-samākhyā syād ity āśaṅkyottaraṃ sūtrayati ||
@@ -8727,7 +8725,7 @@ Some argue that the Vedas, like recent literary works, were composed by specific
 
 ---
 
-### Page 467
+### Printed p. 467
 
 It cannot be said the Vedas are beginningless — it is customary to attach the names of composers alongside them, exactly as with "Vyāyasikaṃ bhāratam" (Vyasa's Bharata) and "Vālmīkīyaṃ rāmāyaṇam" (Valmiki's Ramayana), which clearly name their authors. Similarly, "Kāthaka," "Kauthuma," "Taittiri," and "Pippalāda" name the actual composers of their respective Vedic branches. Therefore, the Vedas are human-composed works. (This concludes the first argument of the objection.)
 
@@ -8756,7 +8754,7 @@ Sutra's meaning: since the Vedas contain descriptions of non-eternal things — 
 > People like Babara, who were not eternal, but were born and have died, are spoken of in the Veda. "Babarah pravahanir akamayata kusurubinda auddalikir akamayata." This being so the Vedas, which cannot be placed prior to Babara and others mentioned in them, are not without beginning. The word "also" in the sutra links this argument to such other...
 
 
-### Page 468
+### Printed p. 468
 
 In the Veda, statements occur: "babaraḥ prāvāhaṇeḥ kāmayata" ("Babara, son of Pravahana, desired") and "kusurubinda auddālakir akāmayata" ("Kusurubinda, son of Uddalaka, desired"). Since Babara and Kusurubinda are human, they're subject to birth, death, and similar changes — non-eternal beings. Statements discussing such figures necessarily postdate their birth; these Vedic passages cannot have existed before those persons lived. Therefore, the Vedas are non-eternal — and, like the works of poets such as Kalidasa, human-composed. The word "ca" ("also") in the sutra marks this as an additional argument, beyond the earlier human-authorship claim, specifically establishing the Veda's non-eternality.
 
@@ -8787,7 +8785,7 @@ In the Veda, statements occur: "babaraḥ prāvāhaṇeḥ kāmayata" ("Babara, 
 
 ---
 
-### Page 469
+### Printed p. 469
 
 Sutra's meaning: it was already established that words — including those constituting the Vedas — are eternal. The word "tu" rules out the claim of non-eternality: the Veda's own sound-form existed even before figures like Katha, its beginninglessness having already been established through a sequence of prior sutras — from "karmaike tatra darśanāt" (Jaimini Sutra 1-1-6) through "liṅgadarśanāc ca" (1-1-23), in 18 sutras, the eternality of words was established; this is the sixth adhikarana of the first pada of the first adhyaya of Jaimini's own Purva-Mimamsa-sutra. (These 18 sutras are not explained in this Bhashya-Bhumika; interested readers may consult them there; they are not set out here for fear of the book growing too long.)
 
@@ -8817,7 +8815,7 @@ Sutra's meaning: this is the correct interpretation of names like "Katha" and si
 > Well, accepting this account of these names, what of the point that follows, that we see mention made in the Vedas of people like Babara who cannot have been eternal? What answer is there to that? He anticipates this question and answers it in the following sutra.
 
 
-### Page 470
+### Printed p. 470
 
 Sutra's meaning: it is customary to name each Vedic branch (śākhā) after the celebrated rishi who traditionally taught it, according to a fixed method, to his students, after becoming proficient in that portion.
 
@@ -8846,7 +8844,7 @@ Sutra's meaning: among Vedic words, some words resembling persons' names are sim
 
 ---
 
-### Page 471
+### Printed p. 471
 
 In the case under examination, though the word "Babara" appears to name a man, it is not actually a proper name — merely an ordinary word. Combined with the sound "ba-ba-ra," it means "wind blowing forcefully." "Babara" is therefore not any man's name.
 
@@ -8870,7 +8868,7 @@ Sutra's meaning: had a human composed statements about the Jyotishtoma and simil
 > If the sentences about the jyotishtoma and other rites were made by a man, then the composition of the sentences about the jyotishtoma would not have been followed by the assertion that that rite wins heaven. For no man could have seen that these two things stood to each other as cause and effect. But the Veda does contain such an assertion. "Let...
 
 
-### Page 472
+### Printed p. 472
 
 > शब्दः स शब्दार्थ इति न्याय-विद आहुः । ज्योतिष्टोमादि-वाक्यस्य विधायकत्वाद् अनुष्ठाने तात्पर्यम् । वनस्पत्य्-आदि-सत्र-वाक्यस्यार्थवादत्वात् संशंसायां तात्पर्यम् । न चाविद्यमानेनापि कर्मणा शक्यते । अचेतना अविद्यांसोऽपि सत्रम् अनुष्ठितवन्तः । किं पुनस् तेऽनाविद्यांसो ब्राह्मणा इति सत्र-स्तुतिः । ...
 > śabdaḥ sa śabdārtha iti nyāya-vida āhuḥ | jyotiṣṭomādi-vākyasya vidhāyakatvād anuṣṭhāne tātparyam | vanaspaty-ādi-satra-vākyasyārthavādatvāt saṃśaṃsāyāṃ tātparyam | na cāvidyamānenāpi karmaṇā śakyate | acetanā avidyāṃso'pi satram anuṣṭhitavantaḥ | kiṃ punas te'nāvidyāṃso brāhmaṇā iti satra-stutiḥ | ...
@@ -8905,7 +8903,7 @@ That is: nor can this be compared to a madman's babble — the jyotiṣṭoma in
 
 ---
 
-### Page 473
+### Printed p. 473
 
 Sutra's meaning: though many seemingly incoherent statements ("**वनस्पतयः सत्रमासत**" *vanaspatayaḥ satram āsata* — "the trees performed the sacrifice," and similar) occur in the Vedas, they exist only to clarify certain ritual acts and their proper relationships.
 
@@ -8924,7 +8922,7 @@ Sutra's meaning: though many seemingly incoherent statements ("**वनस्प
 > Neither are passages like that about the sacrifices performed by trees open to that charge. Logicians say that the meaning to be assigned to an expression must vary with the purport or context. Now the passage about the jyotishtoma is preceptive, and its purport is the performance of the rite. The passage about the sacrifice performed by the serpents is of the character of an arthavada, and its purport is eulogy of the rite. Such a eulogy can be made by means even of a thing that has no existence. If senseless trees and unlearned serpents perform a sacrifice, how much more should sentient and learned brahmins do so? In this way the sacrifice is eulogised.
 
 
-### Page 474
+### Printed p. 474
 
 How could it be otherwise? Examining a sentence's preceding and following context resolves what first seemed inconsistent. The "**वनस्पतयः सत्रमासत**" (*vanaspatayaḥ satram āsata*) statement, connected as it is with jyotiṣṭoma-type sattra statements, is not comparable to a madman's ravings. Logicians hold that a word's meaning shifts with context: statements like the jyotiṣṭoma exist to declare a duty — that is their function; statements like this are arthavāda, existing purely to convey praise, regardless of whether their literal content is possible or impossible. The point isn't literal plausibility — it's the praise itself: "if even insentient, unknowing creatures managed to perform such a rite, how much more should sentient, learned brahmins do so!" — this a-fortiori eulogy of the sattra-yajna is the statement's whole purpose.
 
@@ -8942,7 +8940,7 @@ How could it be otherwise? Examining a sentence's preceding and following contex
 
 ---
 
-### Page 475
+### Printed p. 475
 
 ...became customary. Unlike the Raghuvamsha and similar works of Kalidasa and other poets — which always close each canto with an author's colophon, "iti kālidāsa-kṛtau" ("thus, in the work composed by Kalidasa") — no such author's name-marker appears anywhere in the Vedas. Therefore, the Vedas are not human-composed; they are apauruṣeya.
 
@@ -8983,7 +8981,7 @@ How could it be otherwise? Examining a sentence's preceding and following contex
 *Original title: "Mantra mattu Brāhmaṇagaḷige iruva lakṣaṇavē modalāda svarūpanirṇayavu"*
 **Printed pages 476–486 of the source.**
 
-### Page 476
+### Printed p. 476
 
 ### Determination of the True Nature of Mantra and Brahmana
 
@@ -9019,7 +9017,7 @@ How could it be otherwise? Examining a sentence's preceding and following contex
 > "Yes: there is a definition, and it is free from fault. What the priests...
 
 
-### Page 477
+### Printed p. 477
 
 > …रूपाः । पृच्छामि त्वा परमन्तं पृथिव्याः (तै. सं. ७-४-१८-२) इत्यादयः प्रश्नरूपाः । वेदिमाहुः परमन्तं पृथिव्याः (तै. सं. ७-४-१८-२) इत्यादय उत्तररूपाः । एवमन्यदप्युदाहार्यम् । ईदृशेष्वत्यन्तविजातीयेषु समाख्यानमन्तरेण नान्यः कश्चिदनुगतो धर्मोऽस्ति यस्य लक्षणत्वमुच्येत । लक्षणस्य चोपयोगः पूर्वाचार्यैर्दर्शितः । ऋषयोऽपि पदार्थानां नान्तं यान्ति पृथक्त्वशः । लक्षणेन तु सिद्धानामन्तं यान्ति विपश्चित इति । तस्मादभियुक्तानां मन्त्रोऽयमिति समाख्यानं लक्षणम् ॥
 > *…rūpāḥ | pṛcchāmi tvā param antaṃ pṛthivyāḥ (Tai. Saṃ. 7-4-18-2) ity ādayaḥ praśnarūpāḥ | vedim āhuḥ param antaṃ pṛthivyāḥ (Tai. Saṃ. 7-4-18-2) ity ādaya uttararūpāḥ | evam anyad apy udāhāryam | īdṛśeṣv atyantavijātīyeṣu samākhyānam antareṇa nānyaḥ kaścid anugato dharmo 'sti yasya lakṣaṇatvam ucyeta | lakṣaṇasya copayogaḥ pūrvācāryair darśitaḥ | ṛṣayo 'pi padārthānāṃ nāntaṃ yānti pṛthaktvaśaḥ | lakṣaṇena tu siddhānām antaṃ yānti vipaścita iti | tasmād abhiyuktānāṃ mantro 'yam iti samākhyānaṃ lakṣaṇam ||*
@@ -9049,7 +9047,7 @@ Up to this point, matters of Veda-authority and apauruṣeyatva have been establ
 
 ---
 
-### Page 478
+### Printed p. 478
 
 **Siddhānta:** whatever priests customarily call "mantra" during a yajna's performance — that itself is mantra. This definition is free from flaw, since they simply use it as such during ritual practice — that alone suffices; there's no further need to test whether this designation avoids over- or under-extension.
 
@@ -9074,7 +9072,7 @@ At the Adhana rite (already explained on page 431), the mantra—
 > mantra is such. This denomination alone it is which indicates that texts used in directing the mantras and others are mantras. "Uru prathasva" and similar texts direct the sacrifice. "Agnim ile purohitam" and other similar texts are in praise of the gods. "Ishe tva" and the texts which follow end in the word "tva." "Agna a yahi vitaye" and texts like it are invocations. Such texts as "agnid agnin vihara" are directory. Such texts as "adhah svid asid upari svid asit" are philosophical hymns. Such texts as "ambe ambike ambalike na ma nayati kaschana" are lamentations. Such texts as "prichchhami tva param antam prithivyah" are questions. And so on with others. Since the mantras are so various in kind, except denomination there is no common quality which will serve for a definition. But the need of some definition has been shown by old teachers.
 
 
-### Page 479
+### Printed p. 479
 
 **A functional taxonomy of mantras, by type:**
 
@@ -9106,7 +9104,7 @@ Many more examples could be given. Given such genuinely diverse statements, no s
 
 ---
 
-### Page 480
+### Printed p. 480
 
 ### The Eighth Adhikarana Is Now Formulated
 
@@ -9131,7 +9129,7 @@ Many more examples could be given. Given such genuinely diverse statements, no s
 > "In the chaturmasya ritual the text is used 'etad brahmananyeva pancha havinshi.' Now there is no definition of what is a brahmana. Why? Because, there being no limit to
 
 
-### Page 481
+### Printed p. 481
 
 (as established earlier) the Veda's own portions, any definition seeking to distinguish "brahmana" precisely from other content would either over- or under-include. The mantra-portion, already discussed, is one part; the remaining portions have been summarized by the ancient teachers thus:
 
@@ -9166,7 +9164,7 @@ Other examples could be given as well. None of these nine content-types, taken i
 
 ---
 
-### Page 482
+### Printed p. 482
 
 Having examined the seventh adhikarana (Mantra-nirvacana), we now turn to the eighth (Brahmana-nirvacana). The summary verses mean as follows:
 
@@ -9232,7 +9230,7 @@ In the Chaturmasya-yashti yajna, the mantra "etad brāhmaṇāny eva pañca hav�
 
 ---
 
-### Page 483
+### Printed p. 483
 
 Up to this point, matters have been discussed clarifying, in careful detail, which portions of Vedic statements are mantra and which are brahmana. In identifying the brahmana-portion specifically, the ancient teachers state it can be marked by: **हेतु** (*hetu*, reason), **निर्वचन** (*nirvacana*, subject-clarification), **निन्दा** (*nindā*, attributing a flaw), **प्रशंसा** (*praśaṃsā*, praise), **संशय** (*saṃśaya*, doubt), **विधि** (*vidhi*, command), **परक्रिया** (*parakriyā*, describing another's matter), **पुराकल्प** (*purākalpa*, ancient history), and **व्यवधारणकल्पना** (*vyavadhāraṇa-kalpanā*, stating "if this is done, that results"). One example for each mark is given:
 
@@ -9282,7 +9280,7 @@ Many more examples like these could be given.
 
 ---
 
-### Page 484
+### Printed p. 484
 
 **Vidhi:** वसन्ताय कपिञ्जलानालभत (*vasantāya kapiñjalān ālabhata*, Vajasaneyi Samhita 24-20)
 **Parakriyā:** सहस्रमयुता ददत् (*sahasram ayutā dadat*, Rigveda 8-21-18)
@@ -9308,7 +9306,7 @@ That is: the Veda contains certain exhortatory statements, to which those versed
 > This very definition is given by Jaimini in the two sutras "tach chodakeshu mantrakhya" and "seshe brahmanasabdha." That is to say, In this Veda there are certain exhortatory sentences to which the name mantra part is given by those who know tradition. We study the "mantras" they say. The rest of the Veda they call brahmana.
 
 
-### Page 485
+### Printed p. 485
 
 As stated in the Shabara-bhashya on the Mimamsa-sutra (2-1-6). The learned, familiar with the tradition, call such exhortatory statements "mantras," saying "we study the mantras" — and every Vedic portion so designated is indeed mantra; every remaining portion is called brahmana.
 
@@ -9327,7 +9325,7 @@ As stated in the Shabara-bhashya on the Mimamsa-sutra (2-1-6). The learned, fami
 
 ---
 
-### Page 486
+### Printed p. 486
 
 "Feed the parivrajakas inside" doesn't mean parivrajakas aren't brahmins — they are brahmins, simply a distinct sub-group within the class. In the same way, calling something "brahmana" (the Veda's brahmana-portion) includes all its natural sub-classifications — itihasa, purana, kalpa, and similar content. Examples:
 
@@ -9354,7 +9352,7 @@ As stated in the Shabara-bhashya on the Mimamsa-sutra (2-1-6). The learned, fami
 *Original title: "Vēdamantragaḷu Ṛgvēda, Yajurvēda, Sāmavēdamantragaḷendu mūruvidhavu"*
 **Printed pages 487–489 of the source.**
 
-### Page 487
+### Printed p. 487
 
 > मन्त्राणामवान्तरविशेषश्च तस्मिन्नेव पाद इत्थं विचारितः ॥ (जै. न्या. वि. २-१-१०)
 > *mantrāṇām avāntaraviśeṣaś ca tasminn eva pāda itthaṃ vicāritaḥ || (Jai. Nyā. Vi. 2-1-10)*
@@ -9387,7 +9385,7 @@ This opens a new technical discussion: since rik, sama, and yajus mantras appear
 > There is the text "ahe budhniya mantram me gopaya yam rishayas traivida viduh richah samani yajunshi." By "trivid" is meant a man who knows the three vedas. Pupils of such an one called traividas. "The threefold mantra portion of the Veda which they recite—protect it," that is the construction here.
 
 
-### Page 488
+### Printed p. 488
 
 > गीत-रूपा मन्त्राः सामानि । वृत्ते गीति-वर्जितत्वेन प्रश्लिष्ट-पठिता मन्त्रा यजूंषीत्य् एते न क्वाप्य् अस्ति सङ्करः । तेषां त्रिविधं जैमिना सूत्र-त्रेण लक्षितम् । तेषाम् अग्र्यार्थ-वशेन पाद-व्यवस्था । गीतिष् सामाख्या । शेषे यजुः-शब्दः (पुर्व मिमम्स २-१-३५–३७) इति । एकम् एव मन्त्राणां तर-विशेषम् उपजीव्य वेदानाम् अग्र्यादिर् यो यजुर्-वेद साम-वेद इति त्रैविध्यं संसिद्धम् ॥
 > gīta-rūpā mantrāḥ sāmāni | vṛtte gīti-varjitatvena praśliṣṭa-paṭhitā mantrā yajūṃṣīty ete na kvāpy asti saṅkaraḥ | teṣāṃ trividhaṃ jaiminā sūtra-treṇa lakṣitam | teṣām agryārtha-vaśena pāda-vyavasthā | gītiṣ sāmākhyā | śeṣe yajuḥ-śabdaḥ (Purva Mimamsa 2-1-35–37) iti | ekam eva mantrāṇāṃ tara-viśeṣam upajīvya vedānām agryādir yo yajur-veda sāma-veda iti traividhyaṃ saṃsiddham ||
@@ -9406,7 +9404,7 @@ Among Vedic mantras, there are exactly three principal types — Rigveda, Yajurv
 
 ---
 
-### Page 489
+### Printed p. 489
 
 They become genuinely intermixed with one another, making them difficult to separate cleanly. One might propose that teachers simply say "this mantra belongs to Rigveda" and so on — but it turns out that mantras properly belonging to Rigveda occur within Yajurveda texts too, and Samaveda mantras get incorporated into Yajurveda as well, causing real confusion (sāṅkarya). For example:
 
@@ -9441,7 +9439,7 @@ occurs within the Yajurveda Samhita, among other Yajurveda mantras — yet it's 
 *Original title: "Arthasahitavāgi vēdādhyayanavu kartavyavemba vicāra"*
 **Printed pages 490–519 of the source.**
 
-### Page 490
+### Printed p. 490
 
 The great sage Jaimini establishes this threefold mantra-classification through three sutras: "teṣāṃ pṛthag-artha-vaśena pādavyavasthā" (Jaimini Sutra 2-1-35), "gītiṣ sāmākhyā" (Jaimini Sutra 2-1-36), "śeṣe yajuḥ-śabdaḥ" (Jaimini Sutra 2-1-37). Distinguishing these sub-classifications within Vedic mantras as Rigveda, Yajurveda, and Samaveda, it became customary to call this threefold division of the three Vedas "traividhya" (threefold-ness).
 
@@ -9461,7 +9459,7 @@ This opens a substantial new discussion: is studying the Veda a matter of person
 > The study of these Vedas, all of them or any one of them according to the measure of the student's intelligence, is incumbent on every one who has put on the sacred thread. Listen to what the holy Yajnavalkya says, "Learning the Vedas, or any two of them, or any one." In the case where one Veda only is studied, it should be that handed down from father to son as the Veda of the family. This is what is meant by the word "own" in this text of Scripture, "A man should study his own Veda." And this study is imperative, not optional. This is what is meant in the sutra of the Purusharthanusasana.—
 
 
-### Page 491
+### Printed p. 491
 
 > तथापि गृहस्थार्थाध्ययनम् अन्तरेण ब्रह्मचर्यज्ञा सम्भवात् तदीय-फलम् अपि सम्पद्येत ।
 > tathāpi gṛhasthārthādhyayanam antareṇa brahmacaryajñā sambhavāt tadīya-phalam api sampadyeta | 
@@ -9490,7 +9488,7 @@ A dvija (twice-born) purified through upanayana must, according to his intellect
 
 ---
 
-### Page 492
+### Printed p. 492
 
 ### "Vedasvādhyāyanaṃ nityam anadhyayane pātād iti" — "Vedic Study is Obligatory; in Non-Study, There Is Fall"
 
@@ -9518,7 +9516,7 @@ One who fails to study the Veda — his genuine friend — becomes devoid of elo
 
 ---
 
-### Page 493
+### Printed p. 493
 
 It's stated that during Brahmayajna, small portions from all four Vedas are properly recited, and it's true that the above-mentioned fruit belongs to such recitation. But before performing Brahmayajna, one must already have learned those very portions — and this requires comprehension-study (grahaṇārtha-adhyayana) beforehand. Without such study, Brahmayajna itself cannot occur — so this fruit belongs precisely to this preliminary study too. Whoever abandons this friend — the Veda that grants such fruit — loses the fruit of speech itself, and thereby has no share in the fruit. One who fails to recite the Veda — which expounds all deities, dharma, and ultimate Brahman-reality — and remains instead absorbed in worldly quarrels, clearly lacks true mastery of speech. As Shruti states: "nānasyāyātivṛttai jñācāce vigrāsanaṃ hi tad" (Shatapatha Brahmana 14-7-2-23) — excessive talking wearies speech itself, and can even open the door to falsehood. Considering this, wise people counsel measured speech. Even reading or hearing poetry and drama is, in a sense, similarly pointless — such reading reveals neither the path of righteousness nor genuine (Brahman-)knowledge.
 
@@ -9548,7 +9546,7 @@ That is: even if a dvija studies other texts diligently — without studying the
 > And many other similar texts might be cited.
 
 
-### Page 494
+### Printed p. 494
 
 Shudra-status befalls even one's descendants. As many such statements as needed could be cited.
 
@@ -9569,7 +9567,7 @@ Shudra-status befalls even one's descendants. As many such statements as needed 
 > Here a doubt arises. Does this study of the Veda precede or follow knowledge of that precept which is in the Veda, and according to which a man should study his own Veda? Do you study and so learn the precept? Or do you know the precept and therefore study? The difficulty may be admitted. On it is based the difference between those who follow Prabhakara, and those, such as Prakasatma, who follow the different doctrine of Kumarila—
 
 
-### Page 495
+### Printed p. 495
 
 A genuine doubt arises: to know the rule that Vedic study must be performed, one would seemingly need to have already studied the Veda and learned what it states — yet the desire to study only arises *after* knowing this rule. So which comes first? This creates a mutual-dependence flaw (anyonyāśraya-doṣa), like saying that the madness will not leave until one is married, and one will not marry until the madness leaves. Since this doubt has genuine grounds, we accept it as worth resolving.
 
@@ -9584,7 +9582,7 @@ A genuine doubt arises: to know the rule that Vedic study must be performed, one
 > ...bhatta. The one party is at great trouble to show that the boy begins to learn the Veda because his teacher begins to teach him. The other school hold that, just as the boy learns from his father or guardian Vedic precepts such as that with regard to the evening worship, before he has begun to study the Veda itself, so he learns the precept "a man should study his own Veda," and in accordance with this precept begins to learn the Veda. Such is the difference of opinion. But whether the text in which the teacher is enjoined to teach, or the text in which the boy is enjoined to learn, be the initial cause of the study of the Veda, at all events it must be admitted that that study is incumbent on all who are not sudras. And the object of this study is an immediate temporal one, going no further than the mastery over the syllables the student learns. This is a point which is discussed in the Purusharthanusasana, from which I extract the following sutras with the commentaries upon them. The author means to establish the view that the object of the enjoined study of the Veda is to learn the Veda, and nothing else. But first he sets out the opposite view which he intends to controvert.
 
 
-### Page 496
+### Printed p. 496
 
 Since it's established that upanayana-invested persons must undertake Vedic study, this study consists of memorizing the syllables — reciting the Vedas by heart without error — stated in the Purusharthanushasana as the observable fruit. The following sutras and their commentary are presented here. The objection is formulated to establish that study has merely an observable purpose:
 
@@ -9617,7 +9615,7 @@ Since it's established that upanayana-invested persons must undertake Vedic stud
 
 ---
 
-### Page 497
+### Printed p. 497
 
 > क्वैथवादातिदेशं नेच्छन्ति तैर् निष्ठचिन्नयेन स्वर्गः कल्पनीयः । दृष्ट-फलयोः संस्कार-प्राप्तौ सम्भवे कथम्दृष्ट-कल्पनेष्टत आह ॥
 > kvaithavādātideśaṃ necchanti tair niṣṭhacinnayena svargaḥ kalpanīyaḥ | dṛṣṭa-phalayoḥ saṃskāra-prāptau sambhave kathamdṛṣṭa-kalpaneṣṭata āha ||
@@ -9648,7 +9646,7 @@ The ratri-sattra's fruit isn't explicitly stated by name; a further consequentia
 
 ---
 
-### Page 498
+### Printed p. 498
 
 > … ya etā upayanti — (Tāṇḍya Mahābrāhmaṇa 23-14-17) asya rātri-satra-vidheḥ sthāvakenārthavāde pratiṣṭhā śrutā | sā cāsminn apy ittham-tam apy utkarṣārthataḥ | tasmāt "pratiṣṭhā-kāmo rātri-satraṃ kuryāt" ity evaṃ pratiṣṭhā phalatvena kalpyeta ||
 >
@@ -9679,7 +9677,7 @@ This resolves the objection: even where ceremonial correctness and text-mastery 
 > But this is a case where certain immediate temporal results—namely, ceremonial perfection and a mastery of the text—are possible: how can you say that a spiritual result, which is not expressed, must be supplied? To this he says—
 
 
-### Page 499
+### Printed p. 499
 
 Prakṛti [model rite]; soma-yagas and similar rites incorporating modifications are Vikṛti. Observing what's stated regarding the Prakṛti rite to determine needed modifications in the Vikṛti is "atideśa" (analogical extension) — in this same sense, having seen fruit declared for Brahmayajna, imagining fruit for study likewise, though unstated, is what atideśa accomplishes.
 
@@ -9707,7 +9705,7 @@ Prakṛti [model rite]; soma-yagas and similar rites incorporating modifications
 > But, it may be said, the mastery of the text of the Veda, though not in itself an object of human desire, is the cause of our apprehending the meaning, and in that way becomes an object of human desire. Against this he urges the plea that the Vedic texts about the jyotishtoma and other sacrifices, being, as they are, used merely as part of this prescribed study of the text of the Veda, are not authoritative as regards their meaning any more than are the mantras which are used for expelling the poison of serpents and the like.
 
 
-### Page 500
+### Printed p. 500
 
 Even while reciting mantras used in jyotiṣṭoma and similar rites, understanding their meaning is unnecessary — reciting them at the proper time is simply custom, with no requirement to grasp their sense. Given this, whether Vedic study carries fruit beyond mere refinement-and-recitation is addressed next.
 
@@ -9742,7 +9740,7 @@ This raises a genuinely subtle grammatical objection: since Sanskrit's own karak
 > Well, let us concede that the purpose of the study of the Veda is a spiritual one: there remains a grammatical difficulty. The affix 'tavya' in the word 'adhyetavyah' denotes the object: and the result of the action should accordingly be connected with the object, and not with the agent. But we do not see that any spiritual reward accrues to the Veda itself, which is the object of the act of studying. To this the opponent replies—
 
 
-### Page 501
+### Printed p. 501
 
 One might argue the statement carries authority, and thereby an unseen fruit results for it too. But a grammatical doubt arises: since the "tavya" affix in "adhyetavyaḥ" expresses the object-role (karma-kāraka), it requires a grammatical object — "of what?" — answered by "the Veda" (accusative). This word doesn't state who must study; one might conclude the fruit of study accrues to the *Veda itself* rather than to the studying person. But the sutra actually means to establish that the fruit belongs to the person, not the Veda. The objector replies:
 
@@ -9776,7 +9774,7 @@ One might argue the statement carries authority, and thereby an unseen fruit res
 > Take the sentence "saktun juhoti." Here the matter in hand is the ceremonial perfection to be acquired by means of the Homa offering. But there is no further use for grain made ceremonially perfect at the Homa sacrifice; it is reduced to ashes. The accusative here then must be made to give up its primary reference, and be taken as standing for the instrumental. "Saktun juhoti," "he offers grain," stands for "saktubhir juhoti," "he makes his offering with grain." So here the rewards you suggest, ceremonial perfection and a
 
 
-### Page 502
+### Printed p. 502
 
 mastery of the text, accruing to the object of the sentence, are out of the question. We must therefore invert the construction and take "svādhyāya adhyetavyaḥ," "one's own Veda should be studied," to be used in the meaning "svādhyāyena adhīyīta," "one should study by means of one's own Veda."
 
@@ -9809,7 +9807,7 @@ He further declares that mastery of the syllables is, mediately, a genuine human
 > With regard to the first of these, the mastery of the text of the Veda, he further declares that it is, mediately, an object of human desire.
 
 
-### Page 503
+### Printed p. 503
 
 ### "Prāptārtha-bodha iti" (Sutra 9) — "By Mastering the Text, Knowledge of the Meaning [Is Produced]"
 
@@ -9835,7 +9833,7 @@ He further declares that mastery of the syllables is, mediately, a genuine human
 > You will perhaps say, why should it not be with studying the Veda as it is with eating food. We eat food because we know that if we eat, we shall be satisfied, and if we do not eat, we shall be hungry. So with the Veda. Why not say that we study it because only so can we understand it, and, understanding it, perform the sacrifices commanded, and reap the reward? Why insist on the study of the Veda being in itself matter of Scriptural injunction? In answer to this he shows that the injunction referred to looks to the spiritual reward which accrues from the thing being done in the way prescribed, and in no other. As in the case of tue rice for the sacrifice, which must be pounded in a mortar and not husked in any other way.
 
 
-### Page 504
+### Printed p. 504
 
 ### "विधिर्नियोज्य इति" (Sutra 10) — "Because the Injunction Must Needs Have Fulfilment"
 *"Vidhir niyojya iti"*
@@ -9864,7 +9862,7 @@ As for the objection to ceremonial perfection as study's visible result — that
 > The injunctions about sacrifices are not complete without knowledge of the circumstances of each, such as the particular fruit to be gained by each, and the like. For this knowledge they refer to the sacred text. On the other hand, the injunction to learn that
 
 
-### Page 505
+### Printed p. 505
 
 text by repetition, expressly excluding, as it does, such other methods as reading from a written text, clearly indicates that a certain ceremonial perfection must attach to the text which the student must know if he is to fully understand the application of the sacrifices. Take the two sets of injunctions together, and it becomes clear that the Scripture, which every man born again is bound to possess, must be a ceremonially perfect Scripture.
 
@@ -9892,7 +9890,7 @@ text by repetition, expressly excluding, as it does, such other methods as readi
 > The affix "tavya" denotes the object studied as well as the act of studying, and the former is the nearer meaning, and accordingly the affix denotes here a spiritual result attaching to the Veda itself.
 
 
-### Page 506
+### Printed p. 506
 
 **Sutra's meaning:** the "tavya" affix expresses the unseen entity (**अपूर्व** *apūrva*) attaching to the object (karma), not the agent. Though "tavya" grammatically expresses both the object and the studying agent, its primary sense points toward the object's side — hence this affix indicates an apūrva connected specifically to the Veda (as object), not to the person. One might object that agent-connected apūrva could equally arise from the verbal root itself — but no rule forbids it arising from the affix instead, so it may indeed arise from "tavya."
 
@@ -9905,7 +9903,7 @@ text by repetition, expressly excluding, as it does, such other methods as readi
 > As to the objection that what is part of something else is not authoritative as regards its own meaning that does not apply here Mantras whose spiritual reward follows immediately on their utterance are properly enough described so. Their meaning is of no importance. But here the spiritual reward attaching to this injunction as a text of Scripture is linked to the study which it enjoins. That study has itself an immediate visible result in the shape of the understanding of the meaning,—an understanding which flows out of the words. But when a result is present it is against the general principle to supply one. The spiritual benefit therefore must be held to further, not prevent, that understanding of Scripture which is the direct result of the study here enjoined. This is the meaning of the next sutra.
 
 
-### Page 507
+### Printed p. 507
 
 **Sutra's meaning:** mere Vedic recitation does not immediately produce the unseen apūrva-fruit; since this can be independently posited alongside the observable fruit, there's no obstacle to the Veda's own text-meaning also being an immediate, valid result of study.
 
@@ -9933,7 +9931,7 @@ text by repetition, expressly excluding, as it does, such other methods as readi
 > In that sentence there is no other remedy but to abandon the natural construction. It is not so here.
 
 
-### Page 508
+### Printed p. 508
 
 Having thus established that Vedic study has an immediate, visible result — the pupil's mastery of the text — Sayana now turns to a new question: does the study-injunction's authority extend to the *interpretation* of meaning as well, or only to the act of study itself?
 
@@ -9961,7 +9959,7 @@ Having thus established that Vedic study has an immediate, visible result — th
 > Kumarilabhatta and Prabhakaraguru agree in thinking that, inasmuch as each and every injunction of Scripture must extend to some object of human desire, the determination
 
 
-### Page 509
+### Printed p. 509
 
 of the meaning of the Veda, to which, and not to the text, the fruit of the blessings obtained by performing the commanded sacrifices is attached, must be held to be contemplated by the injunction to study the text.
 
@@ -10006,7 +10004,7 @@ But isn't it a universal rule that a scriptural injunction incites only to what 
 > The text "vrihin avahanti" enjoins striking the rice with a pestle, but not the repetition of that act. For that is no part of the meaning of the root. Nor can the repetition of the act be described as subservient to the thing expressly enjoined. For without any such repetition the striking of the rice, which is all that is expressly enjoined, can be accomplished by a single blow of the pestle. Nevertheless, since the rice cannot be husked—the result...
 
 
-### Page 510
+### Printed p. 510
 
 **Sutra's meaning:** whatever isn't explicitly stated in an injunction, but is genuinely connected to fulfilling its real purpose, should be understood as implicitly included — just as the **अवघातविधि** (*Avaghāta-vidhi*, rice-pounding injunction) implicitly requires repetition, though this is never explicitly stated. A single pestle-strike would technically satisfy the literal words, but since it can never actually husk the rice, repeated striking is understood as the injunction's genuine intent. The same reasoning applies to Vedic study.
 
@@ -10024,7 +10022,7 @@ But isn't it a universal rule that a scriptural injunction incites only to what 
 
 ---
 
-### Page 511
+### Printed p. 511
 
 ### "साङ्गाध्ययनात्तद्भावे विचारो विरोधापनुदिति" (Sutra 4)
 *"Sāṅgādhyayanāt tadbhāve vicāro virodhāpanud iti"* — "siddhāntayati"
@@ -10062,7 +10060,7 @@ Even one who studies the Veda together with its six Angas may grasp the Veda's m
 > Milk is the thing desired, and for its sake cows which give milk are also sought after by men. And so with other things of the same kind. Here the final object of desire is, it is true, attached to the knowledge of the meaning of the Veda, by which we are enabled to perform sacrifices and the like rightly. But the mastery of the text is a cause of this knowledge of the meaning, and is therefore itself an object of human desire. We must accordingly conclude that the injunction to study the text of the Veda ends with this mastery of the text.
 
 
-### Page 512
+### Printed p. 512
 
 A person seeks a cow for its milk; similarly, one seeks other things for the benefit they yield. The same applies to Vedic study — its main purpose is: learning the Veda, understanding its meaning, performing the acts it describes, and thereby obtaining the resulting well-being. For this, memorizing the Veda by heart is itself a necessary means. By memorizing the Veda — the very cause of well-being — one fulfills the study-injunction. This raises a question: doesn't this complete one's duty? Memorization is itself a genuine means to a human aim, yielding its own fruit — but the deeper purpose (understanding meaning, performing rites) remains a *further* end, of which memorization is merely the instrumental means, a component within the larger goal.
 
@@ -10097,7 +10095,7 @@ A person seeks a cow for its milk; similarly, one seeks other things for the ben
 > He shows that his own view is not exposed to this objection.
 
 
-### Page 513
+### Printed p. 513
 
 The purpose of understanding the Veda's meaning is to perform the rites it describes. Given this, shouldn't it suffice for someone intending the Brihaspatisava yajna to learn only that rite's own mantras — skipping, say, the Rajasuya's mantras entirely, especially since only kshatriyas (not brahmins) may perform Rajasuya at all? Whether this creates a genuine flaw in requiring *complete* Vedic study is addressed next.
 
@@ -10136,7 +10134,7 @@ The purpose of understanding the Veda's meaning is to perform the rites it descr
 > The next objection that occurs to him is this. If we take the reward contemplated by the injunction to lie in a knowledge of the meaning, then the injunction applies to every
 
 
-### Page 514
+### Printed p. 514
 
 man who desires to know that meaning, and is not liable to non-fulfilment on account of the absence of any one qualified to fulfil it (for he who desires to know the meaning is ipso facto so qualified).
 
@@ -10167,7 +10165,7 @@ This raises a genuinely elegant epistemological dilemma: desire, by its very nat
 > If the meaning of Vedic passages about the agnihotra and other sacrifices be already known from parental instruction as is the case with the knowledge of the evening rite and the like, then, as the knowledge is there already, it cannot be an object of desire. If it be not known, it cannot be desired. Desire is limited to an object which is known.
 
 
-### Page 515
+### Printed p. 515
 
 You will perhaps say that a thing may be known in a general way, and yet there be desire to know it more particularly — or that even with regard to a matter known in all its particulars through parental instruction, there may still be desire to know it *authoritatively* (confirmed through scripture). Even granting this, Sayana holds that referring this injunction to knowledge-of-meaning remains impossible.
 
@@ -10194,7 +10192,7 @@ You will perhaps say that a thing may be known in a general way, and yet there b
 
 ---
 
-### Page 516
+### Printed p. 516
 
 **Sutra's meaning:** since the reference [to specific knowledge] cannot properly be established. Because knowledge related to Agnihotra and similar rites is effectively endless, no single piece of specific knowledge could ever be pinpointed as the injunction's real target — and if reference were made general instead, the injunction's own fruit would likewise become merely general, never landing on anything specific. Therefore, framing the injunction's purpose this way doesn't hold up.
 
@@ -10220,7 +10218,7 @@ You will perhaps say that a thing may be known in a general way, and yet there b
 > If you conjecture the meaning of the Veda without studying it, then to learn the text of the Veda with the intention of knowing its meaning would be useless in this world. But it is not so. Learning the text of the Veda is not enough, but to know its meaning is also necessary, because such doubts as the Vedas are composed by men and the like will vanish with the help of Mimamsa Sastra.
 
 
-### Page 517
+### Printed p. 517
 
 **But this cannot mean word-recitation without meaning is useless** — for grasping meaning without recitation is equally impossible. If mere recitation sufficed on its own, resolving doubts about the Veda itself (human authorship, non-eternality, and similar) would become impossible, and the entire Vichara-shastra (Purva-Mimamsa) would become pointless.
 
@@ -10248,7 +10246,7 @@ You will perhaps say that a thing may be known in a general way, and yet there b
 > The injunctions which teach the various sacrifices meet us as we study the Veda with its Angas. But without decisive knowledge founded on a removal of all the difficulties which present themselves, these injunctions cannot be carried out. They therefore imply a careful consideration of sacrifices (the Purva Mimansa) for the resolution of doubts with...
 
 
-### Page 518
+### Printed p. 518
 
 **Sutra's meaning:** the injunction that follows makes the Vichara-shastra necessary. Injunctions concerning ritual-portions (kratu) appear scattered throughout Vedic study — but merely knowing the bare injunction, without grasping the Veda's meaning, cannot resolve their mutual contradictions or genuine doubts, nor yield the decisive knowledge needed for actual performance. Purva-Mimamsa-shastra therefore becomes necessary precisely for this purpose — resolving meaning-doubts and enabling correct ritual performance.
 
@@ -10263,7 +10261,7 @@ You will perhaps say that a thing may be known in a general way, and yet there b
 > regard to them. The injunction to hear expressly commands an investigation of Brahma (the Uttara Mimansa). Things being so, you must see that it is only right that the injunction to hear should incite a man to what is in it expressly enjoined, and the injunctions as to sacrifices incite him to what is subservient to that. But your view would make the injunction as to sacrifice of no effect. For if the injunction to study the Veda extends to the sense of the words, then through the sense the injunction will run up to the performance of the sacrifice, and the performance of the sacrifice being thus obtained from this injunction, the specific injunction to perform the sacrifice is superfluous and useless.
 
 
-### Page 519
+### Printed p. 519
 
 If Vichara-shastra study were obtained purely through the study-injunction, that injunction would have to cover every act all the way through attaining heaven itself — making the specific rite-injunctions redundant, since performance would follow automatically from study alone.
 
@@ -10304,7 +10302,7 @@ If Vichara-shastra study were obtained purely through the study-injunction, that
 *Original title: "Vēdārthajñānavilladē adhyayanamāḍuva puruṣana ninde mattu vēdārthajñānada praśaṃseyu"*
 **Printed pages 520–538 of the source.**
 
-### Page 520
+### Printed p. 520
 
 ### "Brahma-vicāraḥ punaḥ paramahaṃsasyaiveti" (Sutra 15) — "The Investigation into Brahma Is for the Sannyasi Alone"
 
@@ -10337,7 +10335,7 @@ That is: without any hope of reward, a brahmin must study the Veda together with
 > There are two texts from another Sakha inciting men to a study of the meaning of the Veda which Yaska, the author of the Nirukta, cites as follows: "Here follows the praise of knowledge and the censure of ignorance:—
 
 
-### Page 521
+### Printed p. 521
 
 A brahmin cannot study according to personal preference — it is simply his obligatory duty. Therefore, Vedic study and understanding its meaning are both nitya (obligatory), never kāmya (optional). Yaska, the Nirukta's author, cites two verses from another Shakha that motivate people toward understanding meaning — verses praising knowledge and censuring ignorance:
 
@@ -10369,7 +10367,7 @@ These two mantras comprise four half-mantras. Of these, the half-mantra "yo'rtha
 > These two mantras make four half mantras. Of these the half mantra "yo arthajna" &c.," eulogises the knowledge of the meaning of the Veda. In the other three half mantras the want of that knowledge is blamed. He who knows the meaning of the Veda obtains in this world all good things. And when he dies, his sins having been destroyed by that knowledge, he wins to heaven. The Taittiriyas quote a mantra and an interpretative brahmana, which clearly teach this doctrine of the rewards in both worlds accruing to a man versed in the meaning of the Veda.
 
 
-### Page 522
+### Printed p. 522
 
 **The mantra is as follows:**
 
@@ -10395,7 +10393,7 @@ The passage further establishes that merely reciting without understanding does 
 > By knowing the Veda here is meant versed in the meaning of the Veda. Two classes of persons may be meant. The knower of the Veda may be a teacher of modern times well versed in all fourteen sciences: or he may be one of the men of old such as, for example,
 
 
-### Page 523
+### Printed p. 523
 
 Vyasa. The men who, drunk with the pride of their learning, or their wealth, or their high birth, and believing themselves to be wise, revile a knower of the Veda of either kind, revile, firstly, Aditya, and after Aditya, Agni, and after Agni, Hansa. "Hansa" here is a name of Vayu, so called because he is always in motion ("hanti").
 
@@ -10421,7 +10419,7 @@ Of the two mantras above, the portion beginning "yo'rthajña..." praises the inv
 > That he who knows the Veda bears the form of Agni, Vayu and Aditya is revealed in a text of Scripture. "He has fellowship, it is said, with Agni, Vayu, and Aditya." But
 
 
-### Page 524
+### Printed p. 524
 
 > यावतीर्वै देवताः सर्वा वेदविदि ब्राह्मणे वसन्ति । तस्माद्ब्राह्मणेभ्यो वेदविद्भ्यो दिवे दिवे नमस्कुर्यात् । नार्थलीलं कीर्तयेत् । एता एव देवताः प्रीणाति ॥
 > *yāvatīr vai devatāḥ sarvā vedavidi brāhmaṇe vasanti | tasmād brāhmaṇebhyo vedavidbhyo dive dive namaskuryāt | nārtha-līlaṃ kīrtayet — etā eva devatāḥ prīṇāti ||* (Taittiriya Aranyaka 2-15)
@@ -10443,7 +10441,7 @@ All deities reside within the brahmin who has studied the Veda and understood it
 > not these three gods only, all the others too, dwell in the man who knows the Veda. Therefore every day a man should do honour to such brahmins knowing the Veda as he sees before him, or has cause to remember. Should he even see a fault in them, he must not proclaim that abroad. By such reverence he will propitiate all the gods, who are nothing but these very meanings of the mantras present in the heart of him who knows and remembers them. Let it not be supposed that this result, that of propitiating all the gods, might attach to the mere study of the words of the Veda. Not "student of the words," but "knower of the Veda" is what Scripture means. Otherwise the expression would have been "vedam adhiyanam." He who knows the meaning of the Veda, then, is to be held in honour by all living beings, who are to see in him an incarnation of all the gods. So it is rightly said that such a one is blessed both for this life and for that to come.
 
 
-### Page 525
+### Printed p. 525
 
 They censure them. In this way, one who censures first incurs the sin of censuring Aditya; through that, he incurs the sin of censuring Agni; and beyond that, the sin of censuring Vayu ("Hamsa"), so called because he is always in motion.
 
@@ -10469,7 +10467,7 @@ The word "kila" in the text indicates that what is said is a matter of common kn
 
 ---
 
-### Page 526
+### Printed p. 526
 
 One who memorizes the Veda without understanding its meaning is not thereby outcasted — that is the only "fruit," and no more. He does not gain the ability to perform yajnas, nor obtain heavenly rewards or any further human aim.
 
@@ -10501,7 +10499,7 @@ On this subject, Yaska cites a verse from the Rigveda (Nirukta 1-19)—
 > There is a verse of the Rig Veda, which Yaska cites on this subject:
 
 
-### Page 527
+### Printed p. 527
 
 > उत त्वः पश्यन् न ददर्श वाचम् उत त्वः शृण्वन् न शृणोत्य् एनाम् । उतो त्वस्मै तन्वं वि सस्रे जायेव पत्य उशती सुवासाः ॥
 > uta tvaḥ paśyan na dadarśa vācam uta tvaḥ śṛṇvan na śṛṇoty enām | uto tvasmai tanvaṃ vi sasre jāyeva patya uśatī suvāsāḥ || (Rigveda Samhita 10-71-4)
@@ -10526,7 +10524,7 @@ That is: this man doesn't genuinely comprehend the Veda's meaning. Grammar and i
 > Yaska gives the purport of the first two lines here as follows:—"The first half of this verse speaks of the ignorant man as one who, seeing Speech, does not see her, and hearing her, does not hear her." The meaning is this: The text in its first half speaks of the man who does not apprehend the meaning of the Veda. One man, complete in his knowledge of the words only, sees Speech in the form of the Veda, but does not see her properly. For, where there has been no consideration given to grammatical questions, such as the
 
 
-### Page 528
+### Printed p. 528
 
 difference between the singular and the plural, you cannot have even a correct recitation of the words. He who has not learned to substitute "te" for "sa" and "gamayanti" for "gamayati," when the sentence "ādityān eva..." takes the place of the sentence "vāyum eva...," how can he give even a correct text?
 
@@ -10547,7 +10545,7 @@ Here Grammar by itself goes to show that it is the man who *accepts* a gift of h
 > difference between the singular and the plural, you cannot have even a correct recitation of the words. He who has not learned to substitute "te" for "sa" and "gamayanti" for "gamayati," when the sentence "adityan eva &c.," takes the place of the sentence "vayum eva &c.," how can he give even a correct text? A second man, with a view to apprehend the meaning of the Veda, has heard, indeed, Grammar and the other Angas, but he too, not having studied the Mimansa, does not properly hear Speech in her form as Veda. Take, for example, text "Yavato 'svan pratigrihniyat tavato varunans chatushkapolan nirvapet." Here Grammar by itself goes to show that it is the man who accepts a gift of horses who has to make atonement. But in the Mimansa it is proved that it is the giver who must do so.
 
 
-### Page 529
+### Printed p. 529
 
 Nor does he obtain genuine knowledge. He cannot properly grasp Vedic statements, and many doubts arise. Whether the Vedic sentence he recites is singular or plural remains unclear to him. Take these two statements as an example:
 
@@ -10577,7 +10575,7 @@ In this mantra the agent, verb and other words are all bound by the rules of gra
 > The purport of the third line is thus given by Yaska. "But to another she unfolds her body, that is, reveals herself. In this clause the verse speaks of knowledge or the revelation of the meaning." The meaning of this is as follows:—The "api" of Yaska is a synonym for the "uto" of the text. Particles have various meanings, but "uto" here is used in the sense of "but" to distinguish the next case from that of the two ignorant men already referred to. The man who has gone about to correctly apprehend the meaning of its
 
 
-### Page 530
+### Printed p. 530
 
 individual words by the help of Grammar and the other Angas, and their purport taken as a whole by the help of the Mimamsa — to him alone the Veda unfolds her form. The clause "svaṃ..." in Yaska explains the meaning of the individual words in the text. The clause "jñānam..." explains the purport. In this clause — that is, the third line here — the text speaks of that right knowledge which is able to throw light on the meaning of the Veda.
 
@@ -10620,7 +10618,7 @@ That is—
 
 ---
 
-### Page 531
+### Printed p. 531
 
 desire on account of the season. As he looks at her and listens to her — this is the eulogy of the meaning.
 
@@ -10647,7 +10645,7 @@ desire on account of the season. As he looks at her and listens to her — this 
 > Susruvam aphalam apushpam ||"
 
 
-### Page 532
+### Printed p. 532
 
 **The meaning is this:** the verse of Scripture immediately following "uta tvaḥ paśyan..." serves to explain that verse's meaning further — it is able to set out that meaning very clearly. How? We shall show. Of him — that is, of the man versed in the fourteen sciences — they say that, standing firmly in the friendship of the Word, he has drunk of the nectar of the Veda's meaning. Those who genuinely know are the ones who say so. And they refer to that friendship with the Veda spoken of in the text—
 
@@ -10677,7 +10675,7 @@ This censures those who merely recite without comprehension: their recitation is
 > The meaning is this. The verse of Scripture which immediately follows the verse "uta tvah pasyan," &c., serves to explain further the meaning of that verse, that is, it is able to set out that meaning very clearly. How? We shall show. And of him, that is, of the man versed in the fourteen sciences, they say that standing firmly in the friendship of the Word, he has drunk of the nectar of the meaning of the Veda. They who know are they who say so. And they refer to that friendship of the Veda spoken of in the text "Sachividam
 
 
-### Page 533
+### Printed p. 533
 
 **सखायम्** (*sakhāyam*)..." Or the meaning may be that such a one is here described as drinking abundance of nectar in heaven in the enjoyment of the Vedas' friendship.
 
@@ -10704,7 +10702,7 @@ This censures those who merely recite without comprehension: their recitation is
 > sakhayam, &c." Or the meaning may be that such an one is here described as drinking abundance of nectar in heaven in the enjoyment of the friendship of the Vedas. By the word "vajinah" in the text is meant lords of words (vacham inah) or those who are eloquent in the assemblies. The man versed in the meaning of the Vedas sits among them, but they cannot touch him. Because they cannot contend with him in argument. But that other, engaged in the study of the recited text alone, is a hearer of the Word stripped of its flower and its fruit. The flower of Scripture is the knowledge of the religious duty which is expounded in the prior section of the Veda. Its fruit is the knowledge of brahma, which is taught in the latter section. As in nature we see that the flower produces the fruit, so the religious duties, such as that of learning the Veda, beget, through the instrumentality of the fulfilment of these duties, the desire for that knowledge of brahma, which is the fruit.
 
 
-### Page 534
+### Printed p. 534
 
 **Witness the text:**
 
@@ -10733,7 +10731,7 @@ And as fruit is the cause of satisfaction, so the knowledge of brahma is the ful
 > This very man, recitor of a Veda stripped of such flower and fruit, walks with an illusion, that seems a cow, but is no cow. A cow that has just given birth to a calf, and is therefore in milk, is called "dhenu," because it is the cause of excitement on account of the pleasure it gives. That is the etymoloky of the word. Now the Word, in the shape of the Veda, to him who recites it merely yields no such milk as the knowledge of religious duty and Brahma It is no cow, but a deceptive illusion. It is like the image made by magicians that wears the shape of a cow, but is no cow. Walking with this illusion the man referred to does not obtain the chief end of man.
 
 
-### Page 535
+### Printed p. 535
 
 Because it is an illusion of deceptive form — a magical image conjured by Indrajala-magicians through the power of their own mantras, taking on the appearance of a cow. Just as no milk can be obtained from such an illusory cow, so no genuine human purpose is served by Vedic recitation devoid of meaning-comprehension. In this way, through examples, Yaska sets out clearly both the praise of knowledge and the censure of ignorance. **And since, in worldly usage, whatever is praised is precisely what people undertake, and the Veda's meaning is here praised, it must be concluded that understanding its meaning is itself enjoined** — merely memorizing the Veda by heart is not the injunction's full sense.
 
@@ -10758,7 +10756,7 @@ Because it is an illusion of deceptive form — a magical image conjured by Indr
 
 ---
 
-### Page 536
+### Printed p. 536
 
 view to the fruit thereof as the sacrifice itself is. **A similar train of reasoning will show that all the Brahmanas contain precepts enjoining a knowledge of the sacrifice.**
 
@@ -10782,7 +10780,7 @@ Here the mantra conveys both the ritual procedure and its fruit — so the mantr
 > Here a doubt arises. Has not Jaimini, in the "Vidyaprasansa" sutra expressly ruled that the rewards assigned to the knowledge of the Veda are of the nature of eulogy? What of that? The language of eulogy may employ a reward which actually exists as well as one which does not. For example, in the precept with regard to the propitiatory sacrifice necessary when a mistake has been made in the course of the performance of the New and
 
 
-### Page 537
+### Printed p. 537
 
 **A doubt arises here:** Jaimini himself, in his "Vidyāpraśaṃsā" sutra (Jaimini Sutra 1-2-15), states that fruits obtained through Vedic-meaning-knowledge are of the nature of praise (arthavāda). What of that? The language of praise can employ both a fruit that genuinely exists and one that does not. **Example:** in the Darsha and Purnamasa yajnas, if some lapse occurs, an expiatory rite becomes necessary — and in the very injunction prescribing that expiation, heaven is stated as the fruit of those yajnas:
 
@@ -10819,7 +10817,7 @@ Here the Vedic statement declares that Darsha-Purnamasa yajnas are performed for
 > Nor need you doubt and say that if the fruit of a sacrifice accrues from the mere knowledge of it, the performance becomes a useless farce. That difficulty is removed by the consideration that rewards may vary in quantity or quality. They cite on this point a sutra of Jaimini's.
 
 
-### Page 538
+### Printed p. 538
 
 **"Each rite must needs have its reward. Distinctive rewards must therefore, as in daily life, refer to increase in quantity or in quality."**
 
@@ -10855,7 +10853,7 @@ It is true that the injunction here has special reference to a knowledge of the 
 *Original title: "Vēdaviṣayadalli viṣaya, prayōjana, sambandha, adhikāri emba anubandhacatuṣṭayada nirūpaṇe"*
 **Printed pages 539–545 of the source.**
 
-### Page 539
+### Printed p. 539
 
 ...with the soul, so, and in no other way, the merit got by knowledge accompanies the dead man. As it is said in the Scripture of the Vajasaneyins:
 
@@ -10884,7 +10882,7 @@ Before listeners can be expected to engage in the study of any work, they must b
 
 ---
 
-### Page 540
+### Printed p. 540
 
 **Veda, which is to be commented on. Its use is to make the meaning of that Veda plain. Its relation is that of a commentary to the work which is to be commented on. And they who desire such knowledge are they whom it concerns.**
 
@@ -10910,7 +10908,7 @@ This is all it is usual to give under this head. **But if the Veda, as distingui
 > This is all it is usual to give under this head. But if the Veda, as distinguished from the commentary on the Veda which is our undertaking, were without subject, use, &c. the commentary, too, would want these in the second and higher degree. Therefore I shall state the four with regard to the Veda also.
 
 
-### Page 541
+### Printed p. 541
 
 **Dharma and brahma, in that order, are the subject-matter respectively of the two sections into which the whole Veda is divided.** Why? Because these two cannot be obtained from any other source. As it is laid down in the Purusharthanushasana—
 
@@ -10939,7 +10937,7 @@ To establish the former of these propositions, Jaimini in his fourth sutra shows
 > Dharma and brahma, in that order, are the subject-matter respectively of the two sections into which the whole Veda is divided. Why? Because these two cannot be obtained from any other source. As it is laid down in the Purusharthanusasana, "Dharma and brahma are to be learned from the Veda only." Those who know tradition cite also here the second sutra of Jaimini with its twofold restriction. "The Veda is the only authority for dharma: the Veda is that authority and nothing else." To establish the former of these propositions Jaimini in his fourth sutra shows that dharma is not cognizable by our senses.
 
 
-### Page 542
+### Printed p. 542
 
 Without these present in a work, listeners will not undertake to read it. Therefore these four qualities are now stated regarding the Veda itself. **The Veda is the subject (viṣaya); understanding its meaning is the purpose (prayojana); the Veda is primary and the commentary secondary — this is their relation (sambandha); and one who wishes to understand the Veda's meaning is the qualified person (adhikārī).** Since this subject is universally known and expounded within the Veda itself, one might doubt whether the commentary has any subject at all — and to resolve that doubt, these four qualities as stated above apply equally to the Veda itself.
 
@@ -10974,7 +10972,7 @@ Without these present in a work, listeners will not undertake to read it. Theref
 > "Perception is not a cause there because perception deals with things that are, not with things that are to be." Dharma will arise after the sacrifice producing it has been performed: it does not exist before, and perception is therefore useless here. Nor even afterwards can dharma be apprehended by the senses. Because it is destitute of form, &c. That is the reason why it is commonly called "adrishta," that which is unseen. Nor is the second source of knowledge, inference, avaible here. Why? On account of the absence of characteristic marks. You will perhaps say that joy and sorrow are such characteristic marks for dharma and adharma. True. But they are given as such in the Veda itself. Therefore the Veda is the only authority for religious duty.
 
 
-### Page 543
+### Printed p. 543
 
 There is no other way; since we have already established the Veda's authority, we must accept that dharma, as stated in the Veda, is authoritative.
 
@@ -11003,7 +11001,7 @@ Previous teachers have shown that this text has its application in the doctrine 
 
 ---
 
-### Page 544
+### Printed p. 544
 
 Therefore dharma and brahma — the Veda's own subject-matter — are knowable through the Veda alone; there is no other means. **And knowledge of dharma and brahma is the immediate use (prayojana) of the Veda.**
 
@@ -11043,7 +11041,7 @@ When two people quarrel, even a weak man in the right can, with the strength of 
 > That knowledge of brahma conduces to man's desire is the theme of many texts of Scripture. "Brahmavid apnoti param brahma veda brahmaiva bhavati tarati sokam atmavid, &c."
 
 
-### Page 545
+### Printed p. 545
 
 The Vajasaneyins (followers of the Shukla-Yajurveda) state, in the Srishti (creation) chapter:
 
@@ -11082,7 +11080,7 @@ The Vajasaneyins (followers of the Shukla-Yajurveda) state, in the Srishti (crea
 >
 >
 
-### Page 546
+### Printed p. 546
 
 **Further on relation:** since the Veda expounds dharma and brahma, the Veda is the expounder (pratipādaka — the primary text) and dharma-brahma knowledge is what is expounded (pratipādya — its exposition). Therefore the Veda and dharma-brahma knowledge stand in the mutual relation of expounder and expounded. Likewise, dharma-knowledge arises *from* the Veda: the Veda is generative (janaka) and the knowledge generated (janya) — so they stand in the relation of producer and produced. And with respect to persons of the three twice-born classes, the relation is that of benefactor and beneficiary: those qualified receive the benefit, while dharma and brahma-knowledge confer it.
 
@@ -11109,7 +11107,7 @@ The Vajasaneyins (followers of the Shukla-Yajurveda) state, in the Srishti (crea
 
 ---
 
-### Page 547
+### Printed p. 547
 
 Because the Veda is extremely profound — its words intricately joined and its meaning deep and hidden, hard to grasp — the six Angas beginning with Shiksha have arisen to make its meaning rightly known. For this very reason those who know the Atharvaveda, in the Mundaka Upanishad, call the Vedas with the six Angas the "lower knowledge" (aparā vidyā)—
 
@@ -11134,7 +11132,7 @@ That is: it is called Śikṣā because it teaches the method of pronouncing let
 > Siksha is that wherein is taught the method of pronouncing letters, accents, &c. As it is said in a sacred text of the Taittiriyas which occurs at the beginning of their Upanishad. "We shall now explain Siksha. The letter, the accent, the quantity, the force, uniform delivery, joining—these are the six themes of the Siksha chapter.
 
 
-### Page 548
+### Printed p. 548
 
 **"Varṇa" (letter)** here means a and the other letters of the alphabet. The doctrine of the alphabet is clearly laid down in the work on Śikṣā, which is one of the Angas.
 
@@ -11180,7 +11178,7 @@ That is: it is called Śikṣā because it teaches the method of pronouncing let
 > Under the term 'force' is included a reference both to the organ and the effort of pronunciation. The passage 'ashtau sthanani varnanam &c.' deals with the former subject: the passage 'acho 'sprishta yanastvishad &c.,' with the latter.
 
 
-### Page 549
+### Printed p. 549
 
 As said before, knowledge of the six Angas beginning with Śikṣā is necessary for understanding the Veda's meaning. **We now examine closely the subjects treated in Śikṣā and the other Anga-works; whoever wishes to know more should consult the original works such as the Pāṇinīya-śikṣā.**
 
@@ -11218,7 +11216,7 @@ That is: in Sanskrit and in Prakrit — the languages in use other than Sanskrit
 > 'Joining' refers to the rules for putting words together. When vayu stands before a yahi, you must substitute vayav. When indragni stands before agatam, the final vowel
 
 
-### Page 550
+### Printed p. 550
 
 of the first word remains unchanged. This is a part of the subject which, as being discussed in Vyakarana, is omitted in the Śikṣā.
 
@@ -11256,7 +11254,7 @@ The udātta and prachaya accents are pronounced without any difference. When the
 
 ---
 
-### Page 551
+### Printed p. 551
 
 example, in the case of the word **indraśatru** pronounced with the wrong accent."
 
@@ -11302,7 +11300,7 @@ The faults of recitation are given in the passages:
 > The reference is to the text of Scripture "indrasatrur vardhasva &c." If "indrasatru" in this text were intended to mean "enemy, destroyer of Indra," the word would be a tatpurusha, and in accordance with the rule "samasasya," it would have the acute accent on the
 
 
-### Page 552
+### Printed p. 552
 
 ### "Santāna" (Joining) — continued
 
@@ -11334,7 +11332,7 @@ Because of an accent-error within it, instead of achieving the intended result, 
 
 ---
 
-### Page 553
+### Printed p. 553
 
 What we need is the mantra "svāhendraśatrur vardhasva". When Tvashtri Prajapati performed the sacrifice, intending to obtain a son who would slay Indra, and made the offering in the fire, the accent of the word "indraśatru" was changed and the sense changed with it: instead of "the son who slays Indra" it became "the son who is slain by Indra", and harm came instead of the fruit. Let us consider how the change of accent came about. For "indraśatru" to mean the son who slays Indra, it would have to be a tatpuruṣa compound ("Indra's slayer"), and its last syllable would then have to be udātta. But the word used in the mantra has the udātta on its first syllable, and the last syllable (tru) is not udātta. So the word is a bahuvrīhi instead of a tatpuruṣa, and the meaning changes accordingly.
 
@@ -11362,7 +11360,7 @@ Because of this change of accent the sense of the mantra reversed: instead of pr
 > Here you will perhaps start the following dilemma. Does Asvalayana in his book follow the order of the mantra portion of the Rig Veda, or does he follow that of the brahmana portion. Not the former. Because his first words are, "We shall first expound the
 
 
-### Page 554
+### Printed p. 554
 
 **"New and Full Moon sacrifices" (Ashvalayana Shrauta Sutra 1-1-3).** Now the first hymns of Rig Veda are nowhere used throughout the New and Full Moon sacrifices. Nor the latter either. Because the Brahmana starts from the *dīkṣaṇīyā* sacrifice, saying, "At the dīkṣaṇīyā sacrifice they offer the puroḍāśa cake in eleven platters."
 
@@ -11388,7 +11386,7 @@ The same traditional order is to be followed wherever the whole Mantra-kāṇḍ
 > To this we answer. The mantra portion of Rig Veda follows the order in which the hymns must be recited, for example, in that recitation before the supreme Spirit, which we call the brahma sacrifice. It does not follow the order in which the sacrificial rites are performed. This brahma sacrifice is thus enjoined: "Let a man recite his own Veda, or one verse only of his own Veda, be it Rig, Yajur or Sama, that is the spiritual sacrifice."
 
 
-### Page 555
+### Printed p. 555
 
 **If it be asked** why uses are stated for mantras that are not in the Rigveda Saṃhitā, this is no fault. The use established in another Brāhmaṇa for mantras recited in another Śākhā has to be stated here by the principle of gathering together the qualities (guṇopasaṃhāra-nyāya). The logicians say that one rite rests on all the Śākhās; therefore Kalpa, like Śikṣā, is needed.
 
@@ -11422,7 +11420,7 @@ Did he follow the order of the Mantra-kāṇḍa (the mantras used in the sacrif
 
 ---
 
-### Page 556
+### Printed p. 556
 
 **Here one special point must be made.** The Mantra-kāṇḍa (the Saṃhitā, comprising the Riks) is an order fixed for recitation (japa) in the brahma-yajña and the like; it was not arranged for showing the order of performing sacrifices. **The brahma-yajña is enjoined thus:**
 
@@ -11460,7 +11458,7 @@ And at the Ashvina sacrifice, while the Ashvina-shastra is being recited, it is 
 > You will say, Let Asvalayana, if he pleases, give the application of the Samidheni verses "pra vo vajah" and the like. But what does he mean by giving the application of such
 
 
-### Page 557
+### Printed p. 557
 
 **verses as, for example,**
 
@@ -11492,7 +11490,7 @@ Regarding this, **"इषे त्वा"** (*iṣe tvā*) and the other Yajurv
 
 ### The Third Anga: Vyākaraṇa (Grammar) — Its Purpose Set Out Through Its Defining Characteristics, in the Manner Shown by Vararuchi and Patañjali
 
-### Page 558
+### Printed p. 558
 
 **Vyākaraṇa** is useful in determining the precise form of a word and its meaning, through the instruction it gives regarding roots (prakṛti), suffixes (pratyaya), and similar matters. Likewise, in the **Aindravāyavagraha-brāhmaṇa**, it is recounted—
 
@@ -11510,7 +11508,7 @@ Regarding this, **"इषे त्वा"** (*iṣe tvā*) and the other Yajurv
 > Next, Grammar is of use in determining the form and the meaning of words from the instruction it gives as to roots, suffixes and the like. The "Aindravayavagraha brahmana" gives the following inspired account of this: "In old days Speech was indiscreet. The gods came to Indra, and said, Separate Speech for us into its parts. He said, Give me and Vayu a boon, let us take it together. Therefore, the Aindravayava is taken together. Then Indra took Speech by the middle, and divided it into its parts. And that is the origin of Speech divided into parts (vyakrita)."
 
 
-### Page 559
+### Printed p. 559
 
 **The meaning of this is as follows:** in old days a text like "agnim īḷe purohitam" was an indiscrete sound like the roar of the sea. And there was no book to help distinguish in it between roots, affixes, words, and sentences. Then Indra, at the request of the gods, being propitiated by a boon in the form of an offering of soma poured into one vessel for him and Vayu, divided Speech in the middle, and established the divisions between roots, affixes, and the like. **And that is why all can now recite Speech as it has been analysed by Pāṇini and other great sages.**
 
@@ -11538,7 +11536,7 @@ Regarding this, **"इषे त्वा"** (*iṣe tvā*) and the other Yajurv
 ---
 
 
-### Page 560
+### Printed p. 560
 
 **On "Rakṣā" (Protection):**
 
@@ -11578,7 +11576,7 @@ Regarding this, **"इषे त्वा"** (*iṣe tvā*) and the other Yajurv
 > "Scripture comes next. There is the text 'A brahmin should learn and understand disinterested virtue in the shape of the Veda with six Angas.' Among the six Angas Grammar is important. Effort spent on what comes first must be fruitful.
 
 
-### Page 561
+### Printed p. 561
 
 **On "Lāghava" (Brevity/Conciseness) — continued:**
 
@@ -11611,7 +11609,7 @@ Regarding this, **"इषे त्वा"** (*iṣe tvā*) and the other Yajurv
 
 ---
 
-### Page 562
+### Printed p. 562
 
 **"Moreover, there are these further uses of Grammar":**
 
@@ -11650,7 +11648,7 @@ Regarding this, **"इषे त्वा"** (*iṣe tvā*) and the other Yajurv
 
 ---
 
-### Page 563
+### Printed p. 563
 
 Now the discussion of Grammar, the chief among the Vedāṅgas, is taken up. Grammar too is of use in determining the form of a word and its meaning, by showing the divisions such as root (prakṛti) and suffix (pratyaya). So it is said also in the **Aindravāyavagraha-brāhmaṇa**—
 
@@ -11674,7 +11672,7 @@ Now the discussion of Grammar, the chief among the Vedāṅgas, is taken up. Gra
 > "Let us study Grammar that we may not learn the Veda without understanding its meaning.
 
 
-### Page 564
+### Printed p. 564
 
 What the use of this Grammar is, Vararuchi has shown in his Vārtika—
 
@@ -11704,7 +11702,7 @@ What the use of this Grammar is, Vararuchi has shown in his Vārtika—
 > "Who is injured? The same man, he who knows how to put words together. For he who knows what the right forms are must also know what the wrong forms are. And if
 
 
-### Page 565
+### Printed p. 565
 
 religious merit accrues to him from his knowledge of the right form, religious demerit must accrue to him from his knowledge of the wrong form. **In fact, more demerit than merit. For wrong forms are many, right are few. Every word has many corruptions. Take the word**
 
@@ -11741,7 +11739,7 @@ Besides these, Grammar has many further uses; they are stated in sūtra form and
 > religious merit accrues to him from his knowledge of the right form, religious demerit must accrue to him from his knowledge of the wrong form. In fact, more demerit than merit. For wrong forms are many, right are few. Every word has many corruptions. Take the word gauh. Corrupt forms of it are gavi, goni, gopotalika, and the like. As for the man who does not know how to put words together, his ignorance is his safety.
 
 
-### Page 566
+### Printed p. 566
 
 they pronounced l in place of r and said "helayo helayah" (layah = destruction); so they met with laya, that is, destruction and defeat. Therefore a brahmin must not become a mleccha, that is, he must not speak a corrupt word as the mlecchas do; a corrupt word is itself mleccha. Grammar should be studied so as not to utter such corrupt words.
 
@@ -11771,7 +11769,7 @@ If in a word the accent or a letter is lost or changed, it is a corrupted word (
 > "This is a hard saying. Ignorance ought not to be safety. The man who slays a brahmin or who drinks wine in ignorance would, I presume, fall from caste despite his ignorance. Who then is it that is injured? The man who does not know how to put words together. As for the man who knows his knowledge is his safety.
 
 
-### Page 567
+### Printed p. 567
 
 > सोऽकनन्तेमाप्रोत्येति जयं परत्रे वाग्योगविद्दुष्यति चापशब्दैः ॥
 > *so'kanantemāprotyeti jayaṃ paratre vāg-yoga-vid duṣyati cāpaśabdaiḥ ||* (Kashika/grammatical tradition, on the value of correct usage)
@@ -11794,7 +11792,7 @@ Someone may say that he used corrupt words from ignorance, that is, without know
 
 ---
 
-### Page 568
+### Printed p. 568
 
 One must know both. Knowing the correct word, and knowing how it should be applied; knowing the incorrect word, and knowing how it should be avoided in application — **for this very reason, Grammar should be studied.**
 
@@ -11829,7 +11827,7 @@ One must know both. Knowing the correct word, and knowing how it should be appli
 > "He who can analyse speech, word by word, accent by accent, letter by letter, he and he only is fit to be a priest."
 
 
-### Page 569
+### Printed p. 569
 
 Whoever can resolve these according to the rules — only such a person is fit to be a priest. One who cannot properly divide sentences, syllables, or word-portions; who cannot distinguish accent-differences, letter-differences, or the boundaries within a compound; who cannot properly identify [ritually] related words — such a person is unfit to serve as priest in yajna and similar rites. **Therefore, only one who is thoroughly versed in Grammar is fit for priesthood.**
 
@@ -11862,7 +11860,7 @@ Since this mantra holds a hidden meaning, many commentators have construed it in
 > 'With four horns, three feet, two heads, seven hands in Bull, penned up in three places roars mightily; a great god has entered mortals.'
 
 
-### Page 570
+### Printed p. 570
 
 Following the view of the Nirukta-authors, Agni, in the form of the sacrifice, is the chief deity; and since the sun, like Agni, is luminous, this mantra is said to speak of both, and Sayana has explained the meaning in his commentary accordingly. Those who know Grammar say that this mantra refers to the Word-Brahman (shabda-brahman). In the same way many others explain it in many ways. **The following is the way the grammarians explain the meaning** —
 
@@ -11898,7 +11896,7 @@ Following the view of the Nirukta-authors, Agni, in the form of the sacrifice, i
 > "The four horns are the four kinds of words,—the noun, the verb, the preposition, and the particle;—the three hands are the three times; the two heads are the nominal and verbal terminations: the seven hands are the seven cases; the three times in which the Bull is penned are the breast, the throat and the head. He is called here a Bull (vrishabha), because he rains down (varshana) blessings. 'Roravīti,' from the root 'ru' to make a noise. A great god has entered mortals. Let us study grammar that we may attain to union with this great god.
 
 
-### Page 571
+### Printed p. 571
 
 **Or this verse may be quoted under the heading "Catvāri"** — since it belongs to the sutra as an illustrative example, we may cite here another well-known verse—
 
@@ -11932,7 +11930,7 @@ In the Veda, when speaking of a thing kept secret from everyone, it is usual to 
 > "'Manishinah' means 'manasa ishinah.' 'Guha' is a Vedic form for 'guhayam' as is also 'nihita' for 'nihitani.' 'Turiyam vacho manushya vadanti,' that is, it is the fourth part of speech only that is current among men.
 
 
-### Page 572
+### Printed p. 572
 
 Here "**Guhā**" means "guhāyām" (in the cave). Things in a cave are not seen by ordinary people, so it has become usual to say, in speaking of what is secret, that it is in the cave. The fourth part of speech ("turīya") is the part that is current among men.
 
@@ -11964,7 +11962,7 @@ Here "**Guhā**" means "guhāyām" (in the cave). Things in a cave are not seen 
 
 ---
 
-### Page 573
+### Printed p. 573
 
 A man who sees yet does not see, and hears yet does not hear: though he sees with the eye and hears with the ear, he has no knowledge of the meaning of words, so nothing is understood by him; he only pronounces the words, without knowing their meaning. This is said of the man who is not learned. About the learned man the next part says: as a wife, wearing fair garments and adorned with every ornament, comes to her husband out of desire, and the husband looks at her with great regard and speaks to her lovingly, so the Vedas (or words) offer their body, that is, reveal their hidden meaning, to the man learned in the sciences; the learned man can well understand the nature of words and their special meaning. We have already explained the meaning of this Rik at length (see page 528). Therefore Grammar must be studied.
 
@@ -12001,7 +11999,7 @@ A man who sees yet does not see, and hears yet does not hear: though he sees wit
 > "The word 'saktu' here derived from 'sachati': it means 'hard to purify.' Or we may take it from 'kasati,' become by transposition 'sakati.' In that case it would mean
 
 
-### Page 574
+### Printed p. 574
 
 **Main import:** those who know Grammar analyze the defining characteristics of words, [correctly identifying] which forms carry genuine meaning and which are mere sound without proper sense. This is one path; another arises through genuine scholarly effort and depth of learning; this too grants a person the respect due to true knowledge. Therefore, one must study Grammar.
 
@@ -12038,7 +12036,7 @@ A man who sees yet does not see, and hears yet does not hear: though he sees wit
 > 'Let him name the boy on the tenth day after his birth. He must make the name of the sonants, with y, r, l or v in the beginning or middle, and the visarga at the end, of two syllables or four, a krit, and not ending in a taddhita.' But without a knowledge of
 
 
-### Page 575
+### Printed p. 575
 
 ### "Sudevo Asi" (Thou Art a Glorious God) — Found in the Rigveda Samhita
 
@@ -12072,7 +12070,7 @@ A man who sees yet does not see, and hears yet does not hear: though he sees wit
 > Next of the use of the Nirukta. The name implies a collection of words uttered (ukta), so, however, that they do not depend on each other for their meaning (nir). Accordingly the revealed enumeration of words which begins "Gauh gma jma ksha kshama" and ends "vasavah vajinah devapatnyo devapatnyah" forms a book throughout which there is no
 
 
-### Page 576
+### Printed p. 576
 
 **"Ādyaṃ naighaṇṭukaṃ kāṇḍaṃ dvitīyaṃ naigamaṃ tathā | tṛtīyaṃ daivataṃ ceti samāmnāyas tridhā sthitaḥ ||**
 
@@ -12111,7 +12109,7 @@ A man who sees yet does not see, and hears yet does not hear: though he sees wit
 > "The part beginning with 'Agni,' and ending with 'Devapatnyah' is called the Devata chapter. From Agni to urjahati is the host of gods that are on the Earth.
 
 
-### Page 577
+### Printed p. 577
 
 > वायोर्भगान्तमन्तरिक्षदेवतानां सूर्यादि देवपत्न्यन्तं दिवि देवतानाम् ॥
 > *vāyor bhagāntam antarikṣa-devatānāṃ sūryādi devapatny-antaṃ divi devatānām ||*
@@ -12145,7 +12143,7 @@ A man who sees yet does not see, and hears yet does not hear: though he sees wit
 ---
 
 
-### Page 578
+### Printed p. 578
 
 So far the necessity of Grammar for understanding the Veda has been explained at length; now the use that is gained from the Nirukta is explained. A work that explains the meaning of words so that the sense is had without the help of another is called Nirukta (nir + ukta): the meaning that arises from a word does not depend on another word. Thus this Nirukta begins with the words "Gauh, gma, jma, kshma, ksha, kshama" and ends with "vasavah, vajinah, devapatnyah, devapatnyah"; for understanding the meaning of words in it no other help (parāpekṣā) is needed, because it is stated clearly in each place that so many words are names of the earth and so many are names of gold. This Nirukta is divided into three kāṇḍas, as is shown in the Anukramaṇikā-bhāṣya—
 
@@ -12182,7 +12180,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > The whole book, consisting of five adhyayas or three chapters, is thus called Nirukta, because it teaches the meanings of words that stand in the lists perfectly independent of each
 
 
-### Page 579
+### Printed p. 579
 
 **other. Yaska composed the commentary on it in twelve adhyāyas, beginning**
 
@@ -12231,7 +12229,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > other. Yaska composed the commentary on it in twelve adhyayas, beginning 'samamnayah samamnatah' and ending 'tasyas tasyas tadbhavyam anubhavatyanubhavati.' This commentary also is called Nirukta. Because the supposed elements of each word are here fully (nir) set out (ukta). For in his book, after having declared the fourfold division of words into nouns, verbs, prepositions and particles, Yaska declares that particles fall into (nipatanti) various meanings. Having thus analysed the term 'nipata,' he gives an example. 'Na' means only prohibition in common talk: in the Veda it means both (prohibition and comparison). In the text 'nendram devam amansata,' it means prohibition. In the text 'durmadaso na 'surayam,'
 
 
-### Page 580
+### Printed p. 580
 
 **it means comparison. This is the example given in the Nirukta for the double use of the particle 'na,' as meaning both 'no' and 'if' in the Veda, whereas in common talk it means 'no' only. We shall have frequent occasion in the course of our commentary to cite similar etymologies given by this author.**
 
@@ -12270,7 +12268,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > It is true that the etymology of some words can be learned from Grammar. But not all. Wherefore the author says 'Therefore this science is the essence of Grammar and establishes the proper sense of the words.' Therefore the Nirukta is useful towards the understanding of the Veda.
 
 
-### Page 581
+### Printed p. 581
 
 **"Kārtsnyaṃ svārthasādhakaṃ ca"** (Nirukta 1-15) — for this reason, this shastra (Nirukta) properly determines the meanings of words that are not otherwise settled by any means. **Therefore, Nirukta must be studied specifically for the sake of the Veda's meaning.**
 
@@ -12301,7 +12299,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > So, too, is Chhandas or the book on metres. Because throughout the ritual certain metres are declared to be obligatory in certain cases. As, for example, in the text, "Therefore seven plus four metres are recited in the prataranuvakya." Gayatri, Ushnik, Anushtubh, Brihati, Pankti, Trishtubh are the seven metres. The Gayatri consists of twenty-four syllables. The Ushnik has four more, and thus consists of twenty-eight syllables. So the others may be worked out, as the Anushtubh for example, each containing a greater number of syllables than the one before. Let me give another text. "He should say the fire for a Brahmin with Gayatri verses, for a Kshattriya with Trishtubh verses, and
 
 
-### Page 582
+### Printed p. 582
 
 **for a Vaishya with Jagatī verses." Now in a matter of this kind, it is not easy without the Chhandas book to apprehend the distinction between the different metres, as that is laid down in the technical rules given there. I can quote a third text**—
 
@@ -12341,7 +12339,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 
 ### The Sixth Anga: Jyotiṣa (Astronomy) — Its Purpose and Significance Determined
 
-### Page 583
+### Printed p. 583
 
 **The use of the Jyotiṣa is thus given in that book itself: "To establish the times and reasons for sacrifices."** There are texts prescribing all manner of times. The text "**saṃvatsaraṃ**" and similar refers to periods of years. The text "**vasante**" and similar refers to months. The text "**māsi māsi**" and similar refers to months. The text "**yaṃ kāmayeta**" refers to half-months. The text "**ekāṣṭakāyāṃ**" and similar refers to days. The text "**kṛttikāsu**" and similar refers to the nakṣatras (lunar mansions).
 
@@ -12363,7 +12361,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > Therefore the Jyotisha is useful for determining the times and seasons proper for sacrifices.
 
 
-### Page 584
+### Printed p. 584
 
 **"Saṃvatsaram ukhyaṃ bhṛtvā"** (Taittiriya Brahmana 1-5-3-4) — this too establishes the correct measure of the year's timing.
 
@@ -12410,7 +12408,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 *Original title: "Vēdārthajñānakke Purāṇa-Nyāyādi itara vidyegaḷa jñānavu avaśyakavu — vēdārthajñānakke adhikāriyilladavana lakṣaṇagaḷu"*
 **Printed pages 585–593 of the source.**
 
-### Page 585
+### Printed p. 585
 
 **Meaning:** for the Veda, Chandas is likened to its feet, Kalpa to its hands, Jyotiṣa to its eyes, Nirukta to its ears, Śikṣā to its nose, and Grammar is said to be its face. **Therefore, one who studies the Veda together with these six limbs is greatly honoured in the world of Brahma.**
 
@@ -12444,7 +12442,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > Elsewhere, too, it is thus recorded.
 
 
-### Page 586
+### Printed p. 586
 
 **Now, in order to show that the Puranas and similar texts likewise serve to help determine the Veda's own meaning, Yajnavalkya himself states:**
 
@@ -12473,7 +12471,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > The stories of Harischandra, Nachiketa and the like told in the Aitareya, Taittiriya, Kathaka and other Sakhas which are useful for the better understanding both of dharma and of brahma, are explained in the Itihasa books. The statements found in the Upanishads concerning the creation, the preservation, and the absorption of the world explained in the Brahma, Padma, Vaishnava and other Puranas. Compare the well-known verse, 'Sargascha pratisargascha.'
 
 
-### Page 587
+### Printed p. 587
 
 **The hymns of the Aitareya, Taittiriya, Kāṭhaka and other Shakhas and the tales of Harishchandra, Nachiketa and others are useful for teaching dharma and the nature of Brahma, and all these are set out at length in the Itihasa books. The matters of creation, preservation and dissolution of the world spoken of in the Upanishads (and in some hymns of the Rigveda too) are described in great detail, and plainly, in the Brahma, Padma, Vaishnava and other Puranas. Those who know the Puranas say that these are the matters chiefly to be described in them**—
 
@@ -12505,7 +12503,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > Since in this way the Puranas are a help to a better understanding of the Veda the name vidyasthana (strongholds of wisdom) is rightly in Yajnavalkva's verse above applied to them.
 
 
-### Page 588
+### Printed p. 588
 
 > तदु ह वा एते ब्रह्मवादिनः पूर्वाभिमुखाः संध्यायां गायत्रीयाभिमन्त्रिता अप ऊर्ध्वं विक्षिपन्ति ॥
 > *tad u ha vā ete brahmavādinaḥ pūrvābhimukhāḥ saṃdhyāyāṃ gāyatrīyābhimantritā apa ūrdhvaṃ vikṣipanti ||* (Taittiriya Aranyaka 2-2-2)
@@ -12536,7 +12534,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > "Wisdom came to the brahmin and said, Protect me for I am your treasure: do not teach me to the scornful or the knavish or the sensual man; so shall I be strong."
 
 
-### Page 589
+### Printed p. 589
 
 > विद्याभिमानिनी देवता ब्राह्मणमुपदेष्टारमाचार्यमाजगाम । आगत्य चैवं प्रार्थयामास हे ब्राह्मण मामवनद्धिकारिणेच्छन्दुरुषार्थेच्छुरस्मि । तादृश्यं तुभ्यं तदुपदेष्टरि त्वयि च योग्यमूनं करोमि । यत्खार्जनेन विद्यां नाभ्यर्जते विद्यां नाभ्यर्जते यश्च मनोदन्धाचारनियतो न भवति । तादृशे भव्यक्ष्यशिक्षाभावेभ्यो मां न ब्रूयात् । तथा सति तव हृदये स्थित्वा फलप्रदा भवेयम् ॥
 > *vidyābhimāninī devatā brāhmaṇam upadeṣṭāram ācāryam ājagāma | āgatya caivaṃ prārthayāmāsa he brāhmaṇa mām avanaddhikāriṇecchan durūṣārthecchur asmi | tādṛśyaṃ tubhyaṃ tad-upadeṣṭari tvayi ca yogyam ūnaṃ karomi | yat khārjanena vidyāṃ nābhyarjate vidyāṃ nābhyarjate yaś ca mano-dhandhācāra-niyato na bhavati | tādṛśe bhavyakṣyaśikṣā-bhāvebhyo māṃ na brūyāt | tathā sati tava hṛdaye sthitvā phala-pradā bhaveyam ||*
@@ -12562,7 +12560,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > "He who fills the ears with truth, but not so as to hurt, and who adds thereto nectar, he is the pupil's father and mother, and should in no wise be injured by him."
 
 
-### Page 590
+### Printed p. 590
 
 **Meaning:** the first verse contained a prohibitory rule for the teacher: this has one for the pupil. By "**सत्य**" (*satya*, "truth") is meant the Veda, called so as being the opposite of worldly talk, which is untrue, and not conducive to man's chief end. **"यमात्मने कुर्वते नित्यम्"** (*yam ātmane kurvate nityaṃ*) — the teacher who completely fills his pupil's ears with the words of the Veda. The root "**तृणत्ति**" (*tṛṇatti*, to fill/pierce), by the force of its prefix "**सम्**" (*sam*), and from the context, takes a meaning different from the usual one. The meaning is "whoever recites the Veda to him." How? **"अमृतं वदति"** (*amṛtaṃ vadati*) — so as not to give him pain. If the boy be dull and unable to learn a verse or a half verse at a time, the teacher, in order to avoid giving him...
 
@@ -12577,7 +12575,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > The first verse contained a prohibitory rule for the teacher: this has one for the pupil. By 'the truth' is meant the Veda, called so as being the opposite of worldly talk, which is untrue, and not conducive to man's chief end. The teacher who completely fills his pupil's ears with the words of the Veda. The root 'trinatti' by the force of its prefix a, and from the context, takes a meaning different from the usual one. The meaning is 'who ever recites the Veda to him.' How? So as not to give him pain. If the boy be dull and unable to learn a verse or a half verse at a time, the teacher, in order to avoid giving him
 
 
-### Page 591
+### Printed p. 591
 
 **pain, makes him learn the fourth part of a verse, or even the eighth part. What more?** "**Adding thereto nectar**." By "nectar" is meant the sense of the Veda, as distinguished from the new words. Because it makes a man a god, or procures for him final release. "Adding thereto nectar" means giving him that. **Such a teacher, the pupil, who is a pupil indeed, must regard as his chief father and mother. Why are his father and mother according to the flesh not chief? Because they gave him at his first birth his worthless fleshly body only. The pupil must not injure in any way whatever his teacher, who is thus in the highest sense his father and his mother.**
 
@@ -12608,7 +12606,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > "But those brahmins who have received instruction, yet do not honour their teacher in thought, word, and deed as they ought not to be protected by their teacher, so neither will the holy revelation which they have learned protect them."
 
 
-### Page 592
+### Printed p. 592
 
 **Meaning [continuing the third verse's explanation]:** among those who have engaged in the study of the Veda's meaning and made effort to understand it thoroughly, some, out of disrespect toward their teacher, disregard his instruction, do not honour his wishes, and behave with contempt toward him. Such disciples, though outwardly appearing to be genuine students of their teacher, are not so in the eyes of wise men. Since these students fail in their proper duty toward the teacher, the Vedic knowledge they've received will not ultimately protect or benefit them.
 
@@ -12646,7 +12644,7 @@ So far the necessity of Grammar for understanding the Veda has been explained at
 > "But if there be one whom you know to be pure, eager to hear, intelligent, and chaste, who will never do you harm, teach me to him, Oh brahmin! he will protect me, your treasure."
 
 
-### Page 593 — Final Page of the Bhūmikā
+### Printed p. 593
 
 **Meaning:** teach me, your treasure (the knowledge of the Veda), to that chief pupil who is pure, endowed with humility and other virtues, who never does you harm, devoted to your service, intelligent, free from laziness and unfailing in the rules of brahmacharya. O revered one, such a good pupil will preserve the knowledge you teach. **In this way, having made her request that the teacher, upon finding a worthy and virtuous student who faithfully observes the discipline, should teach him the knowledge of the Veda, Manu Smriti gives this very verse**—
 
@@ -12750,7 +12748,7 @@ Per the user's three review notes, the Bhumika (Part II) has been restructured:
 
 Up to this point, in the Bhāṣya-Bhūmikā, we have broached many topics; at its close we discussed who is qualified for the Veda — that is, who should undertake to know the Veda and its meaning? What qualities should such a person possess? In what manner should study be undertaken?
 
-### Page 596
+### Printed p. 596
 
 What is the way of understanding the meaning? Which auxiliary works are needed for it? In what manner is the meaning to be explained? — all these matters have been explained. Now we shall begin to expound the Ṛgveda-saṃhitā in accordance with the six Angas, that is, with their help.
 
@@ -12771,7 +12769,7 @@ What is the way of understanding the meaning? Which auxiliary works are needed f
 
 **Embedded English translation, as given in the source:**
 
-### Page 597
+### Printed p. 597
 
 Although we have already stated the division of the Veda earlier, it is necessary in the present context to state one or two matters on this subject briefly.
 
@@ -12800,7 +12798,7 @@ Though there are many metres, they are divided into three main classes. In the f
 
 **Embedded English translation, as given in the source:**
 
-### Page 598
+### Printed p. 598
 
 **These are the principal meters.** Each meter has many sub-varieties, which we have already explained at length with examples earlier (see p. 222). The seven meters mentioned above, beginning with Gayatri, have respectively **24, 28, 32, 36, 40, 44, 48** syllables.
 
@@ -12821,7 +12819,7 @@ Though there are many metres, they are divided into three main classes. In the f
 
 **Embedded English translation, as given in the source:**
 
-### Page 599
+### Printed p. 599
 
 belonging to each individual mantra is determined. This specific application is itself of three kinds: application of a whole Sukta, application of a group of three Riks, and application of a single Rik.
 
@@ -12842,7 +12840,7 @@ belonging to each individual mantra is determined. This specific application is 
 
 **Embedded English translation, as given in the source:**
 
-### Page 600
+### Printed p. 600
 
 **When a sutra gives a pāda of a Rik in full**, one should understand that only that particular Rik's application is being given. When a sutra states merely the opening of a sukta, in less than a single full pada, one should understand that the application is being given to the **entire** sukta. As stated in the definitional sutra (paribhāṣā-sūtra):
 
@@ -12868,7 +12866,7 @@ Here, since the first padas of the Riks "**sāhvān viśvā abhiyujaḥ**" (Ṛ.
 
 **Embedded English translation, as given in the source:**
 
-### Page 601
+### Printed p. 601
 
 and is so called. Thereafter, having called the deity to mind and invited it, one performs homa reciting another Rik. This Rik is called the "Yajya." Both are together termed the **Puronuvakya-Yajya** pair. Application-statements always begin by stating the Puronuvakya first and the "anantara" (subsequent) mantra afterward — this is the settled order.
 
@@ -12894,7 +12892,7 @@ and is so called. Thereafter, having called the deity to mind and invited it, on
 
 **Embedded English translation, as given in the source:**
 
-### Page 602
+### Printed p. 602
 
 (Taittiriya) scripture itself says this. And since the application of the Puronuvakya is laid down for calling the deities to mind and invoking them, and that of the Yajya for the homa, both these mantras must be recited; that is the purport. This is why the word "samuccaya" is used.
 
@@ -12923,7 +12921,7 @@ The hymn beginning with the Rik we have now begun to expound has nine Riks. The 
 
 **Embedded English translation, as given in the source:**
 
-### Page 603
+### Printed p. 603
 
 **"Rishi" derives grammatically from the root "ṛṣ" (to go/move).** Before the root "ṛṣ," the affix "in" is added, per the Uṇādi rule: ṛṣ + i. Since the affix is *kit*, guṇa does not take place (Pāṇini Sūtra 1-1-5); guṇa being thus prevented, ṛṣ + i = ṛṣi.
 
@@ -12954,7 +12952,7 @@ The hymn beginning with the Rik we have now begun to expound has nine Riks. The 
 
 **Embedded English translation, as given in the source:**
 
-### Page 604
+### Printed p. 604
 
 **The man who studies, or performs japa, pārāyaṇa and the like, without knowing the rishi, deity, metre and application of the mantras becomes exceedingly sinful. And one who, not knowing the rishi, deity and metre of the mantras and not heeding the rules of pronunciation such as accent, recites Vedic mantras as he pleases is called a "thorn in the mantra."** The rule for studying the Veda and learning its meaning is stated in the same place: while studying and performing japa, pārāyaṇa and the like one must know the rishi, deity and metre; accent, letter, syllable, quantity and the like must be pronounced clearly; the application of the mantra must be known; then the words and meaning of the mantra must be investigated, that is, thoroughly examined by the method of the Mimamsa-shastra.
 
@@ -12971,7 +12969,7 @@ It is called *chandas* because it covers (ācchādana) the man to ward off any c
 
 **Embedded English translation, as given in the source:**
 
-### Page 605
+### Printed p. 605
 
 so that no connection with sin comes to the person — so the *chandas* cover him. Or, since in rites such as the Agnicayana they protect by covering [the performers] against the heat of the fire, they may be called *chandas*. On this the Taittirīya Saṃhitā has a story — "prajāpatir agnim acinuta sa kṣurapavir bhūtvātiṣṭhat taṃ devā bibhyato nopāyan te chandobhir ātmānaṃ chādayitvopāyan tac chandasāṃ chandastvam" (Tai. Saṃ. 5-6-6-1): long ago Prajāpati performed the Agnicayana; Agni then stood holding a weapon sharp as the edge of a blade. Seeing him the gods were afraid and were not able to approach him. Then they thought of a means: covering (hiding) their bodies with mantras bound in metre, they went near him. For this reason the metres came to be called *chandas*. Or, since these metres have the power to ward off untimely death, they may be called *chandas*. On this the Chāndogya Upaniṣad says — "devā vai mṛtyor bibhyatas trayīṃ vidyāṃ prāviśaṃs te chandobhir ātmānam ācchādayan yad ebhir acchādayaṃs tac chandasāṃ chandastvam": the gods were afraid of death; then they covered themselves with the metres of the Ṛk, Yajus and Sāma mantras, called the threefold knowledge, and got rid of the fear of death. That is the reason the metres are named *chandas*.
 
@@ -12984,7 +12982,7 @@ so that no connection with sin comes to the person — so the *chandas* cover hi
 
 **Embedded English translation, as given in the source:**
 
-### Page 606 — The First Mantra of the Rigveda
+### Printed p. 606
 
 **॥ ॐ ॥**
 
@@ -13028,7 +13026,7 @@ so that no connection with sin comes to the person — so the *chandas* cover hi
 
 '**Yajñasya purohitam**' — just as a king's Purohita accomplishes what the king desires, so too Agni accomplishes the homa the yajna requires. Alternatively: [Agni] stands established in the front portion connected with the yajna, in the form of the Āhavanīya fire. Again, of this same [Agni]: '**devam**' — endowed with qualities such as generosity and the like. Again, of this same [Agni]: '**hotāram ṛtvijam**' — among the gods' own priests at sacrifices, [Agni] is indeed the one bearing the name 'Hotṛ,' [acting as] their ritual-priest. And thus it is heard in scripture: 'Agnir vai...'"
 
-### Page 607 — Sāyaṇa's Commentary on Verse 1, continued
+### Printed p. 607
 
 > देवानां होता । ऐ. ब्रा. ३-१४ । इति । पुनरपि कीदृशम् । रत्नधातमम् । यागफलरूपाणां रत्नानामतिशयेन धारयितारं पोषयितारं वा । अत्राग्निशब्दस्य यास्को बहुधा निर्वचनं दर्शयति । अथातोऽनुक्रमिष्यामोऽग्निः पृथिवीस्थानस्तं प्रथमं व्याख्यास्यामोऽग्निः कस्मादग्रणीर्भवत्यग्रं यज्ञेषु प्रणीयतेऽङ्गं नयति संनममानोऽक्नोपनो भवतीति स्थौलाष्ठीविर्न क्नोपयति न स्नेहयति त्रिभ्य आख्यातेभ्यो जायत इति शाकपूणिरितादक्ताद्दग्धाद्वा नीतात्स खल्वेतेरकारमादत्ते गकारमनक्तेर्वा दहतेर्वा नीः परस्तस्यैषा भवत्यग्निमीळे । नि. ७-१४ । इति । अस्यायमर्थः । सामान्येन सर्वदेवतानां लक्षणस्याभिहितत्वादनन्तरं यतः प्रतिपदं विशेषेण वक्तव्यत्वमाकाङ्क्षितमतोऽनुक्रमेण वक्ष्यामः । तत्र पृथिवीलोके स्थितोऽग्निः प्रथमं व्याख्यास्यते । कस्मात्प्रवृत्तिनिमित्तादग्निशब्देन देवताभिधीयत इति प्रश्नस्याग्रणीरित्यादिकमुत्तरम् । देवसेनामग्रे स्वयं नयतीत्यग्रणीः । एतदेकमग्निशब्दस्य प्रवृत्तिनिमित्तम् । तथा च ब्राह्मणान्तरम् । अग्निर्देवानां सेनानीरिति । एतदेवाभिप्रेत्य बह्वृचा मन्त्रब्राह्मण आमनन्ति । अग्निर्मुखं प्रथमो देवतानामिति मन्त्रः । ऐ. ब्रा. १-४ । अग्निर्वै देवानामवमः । ऐ. ब्रा. १-१ । इति ब्राह्मणम् । तथा तैत्तिरीयाश्चामनन्ति । अग्निरग्रे प्रथमो देवतानाम् । तै. ब्रा. २-४-३-३ । इति । अग्निरवमो देवतानामिति च । वाजसनेयिनस्त्वेवमामनन्ति । स वा एषोऽग्रे देवतानामजायत तस्मादग्निर्नामेति । यज्ञेष्वग्निहोत्रेष्टिपशुसोमरूपेष्वग्रं पूर्वदिग्वर्त्याहवनीयदेशं प्रति गार्हपत्यात्प्रणीयत इति द्वितीयं प्रवृत्तिनिमित्तम् । संनममानः सम्यक् स्वयमेव प्रह्वीभवन्नङ्गं स्वकीयं शरीरं नयति काष्ठदाहे हविष्पाके च प्रेरयतीति तृतीयं प्रवृत्तिनिमित्तम् । स्थौलाष्ठीविनामकस्य महर्षेः पुत्रो निरुक्तकारः कश्चिदक्नोपन इत्यग्निशब्दं निर्वक्ति । तत्र न क्नोपयतीत्युक्ते न स्नेहयति किंतु काष्ठादिकं रूक्षयतीत्युक्तं भवति । शाकपूणिनामको निरुक्तकारो धातुत्रयादग्निशब्दनिष्पत्तिं मन्यते । इत इण् गतौ । धा. २४-३७ । इति धातुः । अक्तोऽञ्जू व्यक्तिम्रक्षणकान्तिगतिषु । धा. २९-२१ । इति धातुः । दग्धो दह भस्मीकरणे । धा. २३-२२ । इति धातुः । नीतो णीञ् प्रापणे । धा. २२-५ । इति धातुः । अग्निशब्दो ह्यकारगकारनिशब्दानपेक्षमाण एतिधातोरुत्पन्नादयनशब्दादकारमादत्ते । अनक्तिधातुगतस्य ककारस्य गकारादेशं कृत्वा तमादत्ते । नीरिति नयतिधातुः । स च ह्रस्वो भूत्वा परो भवति । ततो धातुत्रयं मिलित्वाग्निशब्दो भवति । यज्ञभूमिं गत्वा स्वकीयमङ्गं नयति काष्ठदाहे हविष्पाके च प्रेरयतीति समुदायार्थः । तस्याग्निशब्दार्थस्य देवताविशेषस्य प्राधान्येन स्तुतिप्रदर्शनायैषाग्निमीळ इत्यृग्भवतीति । तामेतामृचं यास्क एवं व्याख्यातवान् । अग्निमीळेऽग्निं याचामीळिरध्येषणाकर्मा पूजाकर्मा वा पुरोहितो व्याख्यातो यज्ञस्य देवो दानाद्वा दीपनाद्वा द्योतनाद्वा द्युस्थानो भवतीति वा यो देवः सा देवता होतारं ह्वातारं जुहोतेर्होतेत्यौर्णवाभो रत्नधातमं रमणीयानां…
 > *devānāṃ hotā | ai. brā. 3-14 | iti | punarapi kīdṛśam | ratnadhātamam | yāgaphalarūpāṇāṃ ratnānāmatiśayena dhārayitāraṃ poṣayitāraṃ vā | atrāgniśabdasya yāsko bahudhā nirvacanaṃ darśayati | athāto 'nukramiṣyāmo 'gniḥ pṛthivīsthānastaṃ prathamaṃ vyākhyāsyāmo 'gniḥ kasmādagraṇīrbhavatyagraṃ yajñeṣu praṇīyate 'ṅgaṃ nayati saṃnamamāno 'knopano bhavatīti sthaulāṣṭhīvirna knopayati na snehayati tribhya ākhyātebhyo jāyata iti śākapūṇiritādaktāddagdhādvā nītātsa khalveterakāramādatte gakāramanaktervā dahatervā nīḥ parastasyaiṣā bhavatyagnimīḷe | ni. 7-14 | iti | asyāyamarthaḥ | sāmānyena sarvadevatānāṃ lakṣaṇasyābhihitatvādanantaraṃ yataḥ pratipadaṃ viśeṣeṇa vaktavyatvamākāṅkṣitamato 'nukrameṇa vakṣyāmaḥ | tatra pṛthivīloke sthito 'gniḥ prathamaṃ vyākhyāsyate | kasmātpravṛttinimittādagniśabdena devatābhidhīyata iti praśnasyāgraṇīrityādikamuttaram | devasenāmagre svayaṃ nayatītyagraṇīḥ | etadekamagniśabdasya pravṛttinimittam | tathā ca brāhmaṇāntaram | agnirdevānāṃ senānīriti | etadevābhipretya bahvṛcā mantrabrāhmaṇa āmananti | agnirmukhaṃ prathamo devatānāmiti mantraḥ | ai. brā. 1-4 | agnirvai devānāmavamaḥ | ai. brā. 1-1 | iti brāhmaṇam | tathā taittirīyāścāmananti | agniragre prathamo devatānām | tai. brā. 2-4-3-3 | iti | agniravamo devatānāmiti ca | vājasaneyinastvevamāmananti | sa vā eṣo 'gre devatānāmajāyata tasmādagnirnāmeti | yajñeṣvagnihotreṣṭipaśusomarūpeṣvagraṃ pūrvadigvartyāhavanīyadeśaṃ prati gārhapatyātpraṇīyata iti dvitīyaṃ pravṛttinimittam | saṃnamamānaḥ samyak svayameva prahvībhavannaṅgaṃ svakīyaṃ śarīraṃ nayati kāṣṭhadāhe haviṣpāke ca prerayatīti tṛtīyaṃ pravṛttinimittam | sthaulāṣṭhīvināmakasya maharṣeḥ putro niruktakāraḥ kaścidaknopana ityagniśabdaṃ nirvakti | tatra na knopayatītyukte na snehayati kiṃtu kāṣṭhādikaṃ rūkṣayatītyuktaṃ bhavati | śākapūṇināmako niruktakāro dhātutrayādagniśabdaniṣpattiṃ manyate | ita iṇ gatau | dhā. 24-36 | iti dhātuḥ | akto 'ñjū vyaktimrakṣaṇakāntigatiṣu | dhā. 29-21 | iti dhātuḥ | dagdho daha bhasmīkaraṇe | dhā. 23-22 | iti dhātuḥ | nīto ṇīñ prāpaṇe | dhā. 22-5 | iti dhātuḥ | agniśabdo hyakāragakāraniśabdānapekṣamāṇa etidhātorutpannādayanaśabdādakāramādatte | anaktidhātugatasya kakārasya gakārādeśaṃ kṛtvā tamādatte | nīriti nayatidhātuḥ | sa ca hrasvo bhūtvā paro bhavati | tato dhātutrayaṃ militvāgniśabdo bhavati | yajñabhūmiṃ gatvā svakīyamaṅgaṃ nayati kāṣṭhadāhe haviṣpāke ca prerayatīti samudāyārthaḥ | tasyāgniśabdārthasya devatāviśeṣasya prādhānyena stutipradarśanāyaiṣāgnimīḷa ityṛgbhavatīti | tāmetāmṛcaṃ yāska evaṃ vyākhyātavān | agnimīḷe 'gniṃ yācāmīḷiradhyeṣaṇākarmā pūjākarmā vā purohito vyākhyāto yajñasya devo dānādvā dīpanādvā dyotanādvā dyusthāno bhavatīti vā yo devaḥ sā devatā hotāraṃ hvātāraṃ juhoterhotetyaurṇavābho ratnadhātamaṃ ramaṇīyānāṃ…*
@@ -13047,7 +13045,7 @@ so that no connection with sin comes to the person — so the *chandas* cover hi
 
 I praise Agni, who serves as the household-priest of the sacrifice, its own divine ritual-priest, its invoking-priest, and who most abundantly bestows treasures [upon the sacrificer].
 
-### Page 608 — Grammatical Analysis (Vyākaraṇa-prakriyā) of Verse 1
+### Printed p. 608
 
 *This page continues Sāyaṇa's etymological support for "ratna-dhātamam" and then opens the formal grammatical derivation (prakriyā) of the verse's individual words. Working through it carefully below: recognizable roots, well-known citations, and the overall logical structure of the argument are given with confidence; specific numeric sūtra-citations that could not be independently confirmed against my own knowledge of the Aṣṭādhyāyī are marked with "[sūtra-ref uncertain]" rather than presented as verified — this is a deliberately more cautious register than the rest of this translation, given how easily a single misread digit here becomes a fabricated citation.*
 
@@ -13074,14 +13072,14 @@ I praise Agni, who serves as the household-priest of the sacrifice, its own divi
 
 **Recommendation for future sessions:** given this apparatus is repeated for every single mantra going forward (all 9 riks of this first sukta alone, then every subsequent sukta), the grammatical-derivation sections in particular may need either (a) a slower, more deliberate per-page pace than the 5-pages-at-a-time rhythm used so far, or (b) explicit user guidance on how much grammatical technical detail to prioritize versus summarize, given the scale of the work ahead (this is Volume 1 of what is evidently a very large multi-volume commentary project).
 
-### Page 609 — Grammatical Analysis (Vyākaraṇa-prakriyā), continued
+### Printed p. 609
 
 *Continuing the same careful, confidence-graded approach as page 608. This page is markedly denser than the previous one — it consists almost entirely of accent (svara) and grammatical-processing (saṃskāra) rules for the compound and derived forms in the verse, with very little surrounding discursive prose to anchor a reading. On a genuinely careful second pass, I can confirm the general subject matter with confidence but not the specific sutra-numbers themselves at this scan resolution — presenting invented digits here would recreate exactly the failure this cautious approach exists to avoid, so they are not reproduced.*
 
 **What this page is doing, with confidence:** it continues determining the correct accentuation (udātta/anudātta placement) for the compound words already derived on the previous page — particularly "**puro-hitam**" (a compound whose accent depends on which member is treated as dominant) and "**ratna-dhātamam**" (where the superlative affix "tamap" has its own accent-governing rules). The discussion applies the standard grammatical principle that a compound's accent is determined by rules specific to its formation-type (here, apparently treated as governed by the rules for **upapada** or **samāsānta** compounds), rather than by the default accent of either member alone. Toward the end, the passage appears to turn to establishing the correct final form of "**yajñasya**" and reconfirm "**devam**" and "**hotāram**" as correctly derived, closing out the grammatical treatment of this first Rik as a whole before the commentary proceeds to the "special topics" (viśeṣa-viṣaya) discussion and the English translation the source's own table of contents promised.
 
 
-### Page 610
+### Printed p. 610
 
 ---
 
@@ -13103,7 +13101,7 @@ I praise the deity named Agni — who stands in the foremost place within the ya
 
 
 
-### Page 611
+### Printed p. 611
 
 **or, alternatively, it refers to the Adhvaryu** — the priest who accomplishes the majority of the practical tasks within the yajna — because "purohitam" (puraḥ + hitam) means: one who, during the yajna's performance, sits foremost, ahead of everyone else, and carries out the yajna's own tasks. "**Yajñasya devam**" means: Agni alone is the directly-visible deity within the yajna. The other deities are not visible to us. Moreover, since the oblations meant for other deities are all offered through Agni himself as the medium, there is no one more worthy within the yajna than Agni. "**Ṛtvijam**" may refer to any one of the four principal ritvijs, beginning with Brahmā. "**Hotāram**" means the ritvij associated with the invoking/Homa-offering — but since it is well established that Agni himself brings the other deities to the sacrificial altar (**sa devān eha vakṣati**, "he shall bring the gods here," as stated explicitly in the very next Rik), he is accordingly called "**hotāram**." "**Ratna-dhātamam**" means: one who bestows, as the fruit of the yajna, jewels and similar things upon the yajamāna. There is an established usage whereby "ratna" refers not only to gems such as diamonds, but to any excellent or superior object generally. Hence the meaning: one who gives the yajamāna wealth, grain, cattle, jewels, and other such excellent things, as needed.
 
@@ -13117,7 +13115,7 @@ I praise the deity named Agni — who stands in the foremost place within the ya
 
 **This completes the full traditional apparatus for Rigveda 1-1-1** (Samhita-patha, Pada-patha, Sayana-bhashya, grammatical derivation, Pratipadartha, Bhavartha, English Translation, and Vishesha-vishayas) — establishing the complete per-verse template this commentary will follow going forward.
 
-### Page 612
+### Printed p. 612
 
 **Should it not be "agnimāḍe" rather than "agnimīḷe"?** [This is explained:] per the sutra "**īḍa stutau**" (Dhatupatha 24-9), the form "īḷe" arises from the root "**īḍ**." In place of the letter "ḍa," the major grammarians employ the letter "ḷa" in certain contexts. This is a long-established, traditional convention—
 
@@ -13144,7 +13142,7 @@ I praise the deity named Agni — who stands in the foremost place within the ya
 
 **Meaning:** Yaska, in his Nirukta, having decided to explain the deity-names in the order they occur, takes up Agni first, since Agni stands first among them. Two ancient authorities are cited for the etymology of "agraṇī" (one who leads at the forefront) — Sthaulashthivi holding one view, Shakapuni offering a related but distinct grammatical explanation.
 
-### Page 613
+### Printed p. 613
 
 **The meaning of this is:** it is generally customary to state defining marks for all deities alike; accordingly, we shall now provide a special explanation of "Agni" from the standpoint of its component-meaning. Since Agni the deity is said to exist both on earth and in heaven, we first explain his form as present on earth. In explaining how the word "Agni" came to bear this name, the answer "**agraṇe**" may be given. "Agraṇe" means: one who himself leads the divine army, or who serves as its foremost leader (nāyaka). This is one reason for the name.
 
@@ -13191,7 +13189,7 @@ I praise the deity named Agni — who stands in the foremost place within the ya
 > दघ्नोतेर्वा दह भस्मीकरणे इति धातुः ।
 > *daghnoter vā daha bhasmīkaraṇe iti dhātuḥ |* — "'dah,' in the sense of 'reducing to ash [by burning]'" —
 
-### Page 614
+### Printed p. 614
 
 **The word "Agni" is thus formed from the sounds "a," "g," and "ni":** the "a" comes from "ayana" (a form derived from the root "iṇ," "to go," via "eti"); the "g" comes either from the root "ac" (whose "k" becomes "g" by substitution) or from "dagdha" (a form of "dah," "to burn, reduce to ash"); and the long "nī" — from "nayati," a form of the root "nī" ("to lead/obtain") — is shortened to "ni." These three — **ā + g + ni = Agni** — combine, formed from the three roots discussed above. Since Agni comes to the sacrificial ground and, by offering up his own body, burns the kindling and similarly causes the oblation to be cooked, this deity accordingly bears the name "Agni" — this is the overall sense.
 
@@ -13206,7 +13204,7 @@ I praise the deity named Agni — who stands in the foremost place within the ya
 
 **The word "purohita" was already explained in the Nirukta's second chapter** (2-12), in the course of commenting on the Rik "**yeṣṭe vāpiḥ śaṃ kenāve purohitaḥ**" (Rigveda Samhita 10-98-7) — that is, "**puraḥ hitaṃ dadhāti purohitaḥ**": one who stands in front, [specifically] in front of the sacrificer [facing him] during the yajna. The Yajurvedins too gloss it as "**puro hitaṃ dadhate**" — one standing in front, that is, in the foremost position. The word "purohita" carries the established sense of the principal ācārya who properly conducts yajnas and similar rites according to shastric injunction. In this Rik, since the qualities of the Hotr and other ritvijs are attributed to Agni in this praise, "purohita" may equally be understood here as "chief ācārya." **This word "purohita" occurs only in a few places within the Rigveda itself.** Though the Bhashyakara [Sayana] does not clearly explain this word's sense as "chief ācārya" there, in the Krishna-Yajur[veda],
 
-### Page 615
+### Printed p. 615
 
 **in the Taittiriya Samhita of the Yajurveda:**
 
@@ -13234,7 +13232,7 @@ Though "ṛtvij" is used generally for anyone engaged in reciting mantras and si
 
 **On "hotāram":** the word "hotṛ" derives from the root "**hve**" (to invoke, to call) — hence "one who invokes the deities." This sense is reinforced by the very next Rik, which states "**sa devān eha vakṣati**" ("he shall bring the gods here"). The sage **Aurṇavābha** holds the alternative view that "hotṛ" instead derives from "**juhoti**" (to perform homa). For the word "hotṛ," 
 
-### Page 616
+### Printed p. 616
 
 **both meanings apply.** In connection with Agni, the word "hotāram" has frequently been used alongside "ṛtvijam" in many places across the Rigveda:
 
@@ -13266,7 +13264,7 @@ Though "ṛtvij" is used generally for anyone engaged in reciting mantras and si
 
 **The word "Agni" arises from the root "ag," meaning "to go"** — per the Unadi rule "**aṅger ṇa-lopaś ca**" (Unadi Sutra 4-490): before the root "ag," the affix "ni" is added; and the nasal "n"
 
-### Page 617
+### Printed p. 617
 
 **is also elided; by this rule, the affix "ni" comes after the root "ag."** Since the "i" in the root "ag" bears the designation "it" (a marker later dropped), by the rule "**idito nuṃ dhātoḥ**" (Panini 7-1-58) — a nasal "n" is added after the final vowel of a root so marked — the resulting nasal then undergoes its own elision by a further rule. "**Aṅgati iti agniḥ**" — "he who moves/goes forth" is "Agni" — that is, because he carries the oblation up to the deities in heaven, he bears this name.
 
@@ -13283,7 +13281,7 @@ Though "ṛtvij" is used generally for anyone engaged in reciting mantras and si
 
 **Śākaṭāyana, himself a Nirukta-author, holds that every nominal stem (prātipadika) derives from a verbal root (dhātu).** In **Gārgya's** own view, however, the word "Agni" is "**akhaṇḍa**" — that is, an underived, indivisible nominal stem, admitting no division into root and affix. In this [Gargya's] view, the following rule applies:
 
-### Page 618
+### Printed p. 618
 
 > उदात्तं (फिट् सू. १) ।
 > *udāttaṃ (phiṭ sū. 1) |*
@@ -13313,7 +13311,7 @@ Though "ṛtvij" is used generally for anyone engaged in reciting mantras and si
 
 **This is a genuinely significant piece of classical Indian linguistic philosophy**, and it's satisfying to see it appear organically as Sayana works through the very first word of the Rigveda's very first verse.
 
-### Page 619
+### Printed p. 619
 
 **This confirms that the word "īḷe" is properly svara-accented as derived above.** Since "īḷe" is a verb form (tiṅanta) standing after the non-verbal word "agnim", both its syllables are anudātta (Pāṇini 8-1-24); in saṃhitā recitation the ī then becomes svarita (8-4-66) and the following e takes ekaśruti, called pracaya (1-2-39).
 
@@ -13335,7 +13333,7 @@ Though "ṛtvij" is used generally for anyone engaged in reciting mantras and si
 
 **When "puraḥ" and "hitam" combine as a compound** — per the general rule that a compound's final member ordinarily governs accent, with the specific exception applying here for this type of tatpurusha formation — the compound "**purohitam**" results, accented accordingly on the vowel following the combination.
 
-### Page 620
+### Printed p. 620
 
 **On "yajñasya":** derived from the root "**yaj**," meaning "devapūjā" (worship of the deities) — through the standard krit-affix process yielding the noun "yajña" ("sacrifice, act of worship"), here declined in the genitive "yajñasya" ("of the sacrifice").
 
@@ -13343,7 +13341,7 @@ Though "ṛtvij" is used generally for anyone engaged in reciting mantras and si
 
 **On "devam":** the derivation opens from the root "**div**," "to shine/sport," with the appropriate primary (kṛt) affix yielding "deva" — "the shining one" — the grammatical derivation matching the sense already given in Sayana's own bhashya-prose earlier.
 
-### Page 621
+### Printed p. 621
 
 **On "ratna":** the word is analyzed as neuter, derived through a krit-affix from a root connected with "delighting" or "taking pleasure in" — confirming the sense already given above ("a delightful/excellent thing," hence "treasure"). The compound "ratna-dhātamam" follows standard tatpurusha-compound accentuation rules, with the superlative "tamap" affix retaining its own accent per the general principle governing such formations.
 
@@ -13351,7 +13349,7 @@ Though "ṛtvij" is used generally for anyone engaged in reciting mantras and si
 
 **Having thus explained, at length, both the meaning and the grammatical derivation of the first Rik, [the commentary] now proceeds to state the meaning of the second Rik.**
 
-### Page 622 — The Second Mantra of the Rigveda
+### Printed p. 622
 
 **॥ Saṃhitā-pāṭhaḥ ॥**
 
@@ -13375,7 +13373,7 @@ Though "ṛtvij" is used generally for anyone engaged in reciting mantras and si
 
 **Translation of Sāyaṇa's commentary:** "This Agni is worthy to be praised (īḍya, stutya) by the ancient rishis of former times — Aṅgiras and others; and equally worthy to be praised by present-day rishis as well. That Agni, thus praised, brings the gods, [laden] with their [ritual] portions, here to this yajna. The root 'vah' [here as 'vakṣati'] carries the sense of 'conveying, bringing.'"
 
-### Page 623
+### Printed p. 623
 
 ---
 
@@ -13395,7 +13393,7 @@ This Agni, whom I now praise, has been praised by many great sages in ancient ti
 
 **This Rik's meaning is straightforward** — it contains nothing difficult or ambiguous. Since it is said that Agni exists both on earth and in heaven, the rishi Madhuchandas here prays that Agni bring the deities dwelling in heaven down to the sacrificial altar.
 
-### Page 624
+### Printed p. 624
 
 **॥ Viśeṣa-viṣayagaḷu (Special Topics) ॥**
 
@@ -13413,19 +13411,19 @@ This Agni, whom I now praise, has been praised by many great sages in ancient ti
 
 **॥ Vyākaraṇa-prakriyā (Grammatical Process) ॥**
 
-### Page 625
+### Printed p. 625
 
 *(This page continues the grammatical derivation of "pūrvebhiḥ," "ṛṣibhiḥ," and "nūtanaiḥ" in the same dense register as before — working through affix-application, accent-rules, and the specific declined forms, with the derivation of "ṛṣi" itself touched on again in connection with the rishi-etymology discussed earlier in this project (see printed page 602 above, the "ṛṣ" root discussion). The page also appears to discuss variant grammatical schools' differing accounts of how "pūrvebhiḥ" receives its instrumental-plural accent. Consistent with the cautious approach maintained throughout this technical register, the specific chain of numbered sutra-citations here is not reproduced verbatim.)*
 
-### Page 626
+### Printed p. 626
 
 *(This page continues the dense grammatical derivation of "nūtanaiḥ" and "uta," working through affix-formation and accent rules via the standard sutra-citation register. It touches briefly on the classification of "ṛṣi" as belonging to a specific noun-group (gaṇa) for declension purposes, and discusses accent-retention rules for compounds ending in these forms. Consistent with the established approach for this register, the specific numbered citations are not reproduced verbatim here.)*
 
-### Page 627
+### Printed p. 627
 
 *(This page continues the dense grammatical derivation, now working through "saḥ," "devān," and the verb "vakṣati" — covering pronoun-declension rules, the "ṛ→ar" substitution for roots of this class, and accent-retention through the Ashtadhyayi's internal "asiddha" (treated-as-not-yet-applied) rule for certain sandhi operations. As with the preceding grammar-heavy pages, the specific numbered sutra-chain is not reproduced verbatim here, consistent with the cautious approach maintained for this register throughout this project.)*
 
-### Page 628
+### Printed p. 628
 
 ---
 
@@ -13451,7 +13449,7 @@ This Agni, whom I now praise, has been praised by many great sages in ancient ti
 
 **Translation of Sāyaṇa's commentary:** "Through this Agni, who is worthy of praise by the Hotṛ, and who serves as the [instrumental] cause — may the sacrificer obtain wealth (rayi); 'aśnavat' means 'may he obtain.' 'Poṣyam rayim' — wealth that is [continually] nourished. 'Dive dive' — day by day, ever growing through such continual nourishment, never at any time diminishing. 'Yaśasam' — endowed with fame, through generosity and similar virtues. 'Vīravat[-tamam]' — endowed, in the highest degree, with heroic men such as sons and grandsons; for indeed, men [descendants] are what truly complete [and enrich] wealth. The word 'rayi' is listed among the terms for wealth, such as 'māgham' and similar; for it, the Phit-sutra's own accent rule applies. 'Aśnavat' derives from the root 'aś'."
 
-### Page 629
+### Printed p. 629
 
 ---
 
@@ -13471,7 +13469,7 @@ When the Hotṛ praises Agni, may Agni, pleased by this praise, bestow upon the 
 
 **The Hotṛ, having praised Agni, prays that Agni may graciously grant the sacrificer wealth and prosperity, fame, and brave sons, servants, and the like.** The sense is that whatever wealth Agni gives should increase day by day, and never diminish. Alternatively, through the specific phrase "**dive-dive**" (on every single day), the further sense emerges: may Agni continue giving such wealth on each and every day, without interruption.
 
-### Page 630
+### Printed p. 630
 
 **॥ Viśeṣa-viṣayagaḷu (Special Topics) ॥**
 
@@ -13497,13 +13495,13 @@ When the Hotṛ praises Agni, may Agni, pleased by this praise, bestow upon the 
 
 **॥ Vyākaraṇa-prakriyā ॥**
 
-### Page 631
+### Printed p. 631
 
 *(This page works through the grammatical derivation of "poṣam," "aśnavat," and "dive-dive" in detail. One confirmable point of real interest: the grammatical analysis explicitly confirms that "dive-dive" is formed through reduplication under the rule "**nityaṃ vīpsayoge**" (Panini 8-1-4) — governing "vīpsā," the sense of distributive repetition ("in each and every instance") — with the second occurrence of "dive" becoming anudātta per the standard rule for such reduplicated pairs. This directly confirms the explanation already given in the Viśeṣārtha on the previous page (that "dine-dine"-type reduplication conveys "on every single day," paralleling "ahar-ahaḥ" and "pade-pade"). The remainder of the page continues into the grammatical derivation of "yaśasam" and "vīravattamam" in the same dense register as before, not reproduced verbatim here.)*
 
 **Rik 3 in full:** "agninā rayim aśnavat poṣam eva dive-dive | yaśasaṃ vīravattamam" — Samhita-patha, Pada-patha, Sayana's bhashya, Pratipadartha, Bhavartha, English Translation ("Through Agni, may the worshipper obtain wealth and prosperity which increases day by day accompanied by renown and a host of brave followers"), and a genuinely rich Vishesha-vishayas section distinguishing "rayi" from "poṣa" through multiple real Rigveda citations, explaining the "dine-dine"-style reduplication pattern (confirmed grammatically on page 631), and — a nice piece of cultural context — noting why rishis so consistently prayed for "vīravat" (brave sons) specifically: in an era of frequent warfare, warriors held particular social value, and this recurring prayer-formula reflects that reality directly.
 
-### Page 632 — The Fourth Mantra of the Rigveda
+### Printed p. 632
 
 **॥ Saṃhitā-pāṭhaḥ ॥**
 
@@ -13535,7 +13533,7 @@ When the Hotṛ praises Agni, may Agni, pleased by this praise, bestow upon the 
 
 O Agni, you remain present in the four directions of this sacrificial altar in the form of the four fires — Āhavanīya, Mārjālīya, Gārhapatya, and Āgnīdhrīya — and, keeping watch all around as well, you protect this yajna from the rākṣasas and other beings who would seek to destroy it. This yajna, protected by you, reaches the deities dwelling in heaven and brings them joy.
 
-### Page 633
+### Printed p. 633
 
 **॥ English Translation ॥**
 
@@ -13566,7 +13564,7 @@ O Agni, you remain present in the four directions of this sacrificial altar in t
 
 ...continuing across the whole anuvāka, naming Agni's distinct forms and functions at each of the several fire-stations described above.
 
-### Page 634
+### Printed p. 634
 
 **This sukta's word "Vibhu" is explained by the commentator Bhaṭṭa-Bhāskara as meaning "one who exists in various forms."** The Taittiriya passage above states precisely which tasks Agni fulfills through each of these forms:
 
@@ -13588,7 +13586,7 @@ O Agni, you remain present in the four directions of this sacrificial altar in t
 
 **"Agne" is vocative singular.** By the rule "**āmantritam**" (Panini 2-1-48) — a vocative-case form receives the technical designation "āmantrita" — this designation applies here. Then, by the rule "**āmantritasya ca**" (Panini 6-1-198) — the initial syllable of an āmantrita word takes udātta accent — the initial syllable [of "agne" accordingly becomes udātta].
 
-### Page 635
+### Printed p. 635
 
 ---
 
@@ -13607,7 +13605,7 @@ O Agni, you remain present in the four directions of this sacrificial altar in t
 
 **॥ The Fifth Mantra of the Rigveda — its Sāyaṇa-bhāṣya and full apparatus follow on the next page.**
 
-### Page 636
+### Printed p. 636
 
 **॥ Sāyaṇa-bhāṣyam ॥**
 
@@ -13632,7 +13630,7 @@ This Agni, whom we praise, alone is able to bring the other deities here, since 
 
 **Rik 5 completed:** "agnir hotā kavikratuḥ satyaś citraśravastamaḥ | devo devebhir ā gamat" — full apparatus through Bhavartha and the English translation ("May Agni, Hotri, the presenter of oblations or caller of gods, skilful in rituals, the true, divine and most renowned in several ways, come hither with the gods").
 
-### Page 637
+### Printed p. 637
 
 **॥ Viśeṣa-viṣayagaḷu (Special Topics) ॥**
 
@@ -13653,7 +13651,7 @@ This Agni, whom we praise, alone is able to bring the other deities here, since 
 
 **Since "kavikratuḥ" and "citraśravastamaḥ" are both bahuvrīhi compounds**, by the rule "**bahuvrīhau prakṛtyā pūrva-padam**" (Panini 6-2-1) — in a bahuvrīhi compound, [certain member-words] retain their original accent.
 
-### Page 638
+### Printed p. 638
 
 ---
 
@@ -13685,7 +13683,7 @@ This Agni, whom we praise, alone is able to bring the other deities here, since 
 > *yad vai puruṣasya vittaṃ tad bhadraṃ gṛhā bhadraṃ prajā bhadraṃ paśavo bhadram iti |*
 > "Whatever wealth a person has, that is 'bhadra'; a household is 'bhadra'; offspring are 'bhadra'; livestock are 'bhadra.'"
 
-### Page 639
+### Printed p. 639
 
 ---
 
@@ -13701,7 +13699,7 @@ O Agni, shining forth before me — for the sake of the sacrificer who offers in
 
 > O Agni, whatever good you may bestow upon the giver (of oblations) becomes, O Angiras, truly yours only.
 
-### Page 640
+### Printed p. 640
 
 **॥ Viśeṣa-viṣayagaḷu (Special Topics) ॥**
 
@@ -13723,7 +13721,7 @@ O Agni, shining forth before me — for the sake of the sacrificer who offers in
 
 **Rik 6 completed:** "yad aṅga dāśuṣe tvam agne bhadraṃ kariṣyasi | tavet tat satyam aṅgiraḥ" — "O Agni, whatever good you may bestow upon the giver (of oblations) becomes, O Angiras, truly yours only." Full apparatus through Bhavartha and English Translation.
 
-### Page 641
+### Printed p. 641
 
 **Such accounts appear, in various forms, across several Purāṇas. Within the Rigveda Samhita itself, one finds:**
 
@@ -13752,7 +13750,7 @@ O Agni, shining forth before me — for the sake of the sacrificer who offers in
 
 **The lineage of the rishi Aṅgiras is thus a very large one, and many renowned rishis belonged to it.** In many places in the Rigveda — specifically, wherever the word "Agni" itself might otherwise be expected — the word "Aṅgira" is used extensively instead.
 
-### Page 642
+### Printed p. 642
 
 **॥ Vyākaraṇa-prakriyā ॥**
 
@@ -13768,7 +13766,7 @@ O Agni, shining forth before me — for the sake of the sacrificer who offers in
 
 **Since the Āṅgirasa rishis were born from Agni [in his ember-form], Agni himself — in that same ember-form — is accordingly addressed as "Aṅgira."** This confirms, from Yāska's Nirukta independently of the Aitareya Brahmana narrative discussed above, that the etymological connection between "aṅgāra" (ember) and "Āṅgirasa" was a well-established point across multiple textual traditions, not merely one commentator's invention.
 
-### Page 643 — The Seventh Mantra of the Rigveda
+### Printed p. 643
 
 **॥ Saṃhitā-pāṭhaḥ ॥**
 
@@ -13800,7 +13798,7 @@ O Agni, shining forth before me — for the sake of the sacrificer who offers in
 
 O Agni, we who perform this yajna, every single day, night and day alike, at all times, serve you wholeheartedly through prostrations and similar reverent acts, and thus draw near to your presence.
 
-### Page 644
+### Printed p. 644
 
 **॥ English Translation ॥**
 
@@ -13830,7 +13828,7 @@ O Agni, we who perform this yajna, every single day, night and day alike, at all
 
 **There are many such examples.**
 
-### Page 645
+### Printed p. 645
 
 ---
 
@@ -13851,7 +13849,7 @@ O Agni, we who perform this yajna, every single day, night and day alike, at all
 
 **Rik 7 completed:** "upa tvāgne dive-dive doṣāvastar dhiyā vayam | namo bharanta emasi" — "O Agni, illuminator of darkness, (or day and night) we approach you every day offering homage with devotion." This one had a genuinely nice piece of careful philology: the commentary weighs two readings of "doṣāvastaḥ" (Sayana's "day and night" vs. an alternative "one who shines in darkness" reading attributed to other named commentators — Venkatamadhava, Anandatirtha), and settles the question using a parallel Rigveda citation that already uses "dinā naktam" for "day and night" elsewhere — reasoning that a redundant second expression of the same idea would be unlikely, so the "shines in darkness" reading is preferred. A nice window into how these commentators actually adjudicate between competing readings using textual evidence rather than just asserting a preference.
 
-### Page 646
+### Printed p. 646
 
 **॥ Sāyaṇa-bhāṣyam ॥**
 
@@ -13876,7 +13874,7 @@ O Agni, you shine with incomparable radiance. You protect the yajnas from harm a
 
 **The Bhashyakara explains "rājantam" in this Rik as an independent term meaning "shining." Adjacent to it stands the word "adhvarāṇām," together with "gopām"...**
 
-### Page 647
+### Printed p. 647
 
 **...combined "dīdivim" with the word "ṛtasya" to construct his meaning.** Though this construal is not a mistake, one can readily say that this was not the intent of Madhuchandas, the rishi who "saw" this sukta — because, in comparable contexts, other rishis use "rājantam" together with "adhvarāṇām" to mean "the chief illuminator of yajnas," that is, "one who lends the yajna its own vigor and splendor." This view is supported by:
 
@@ -13899,7 +13897,7 @@ O Agni, you shine with incomparable radiance. You protect the yajnas from harm a
 > ऋतस्य दृळ्हा धरुणानि सन्ति पुरूणि चन्द्रा वपुषे वपूंषि । ऋतेन दीर्घमिषणन्त पृक्ष ऋतेन गाव ऋतमा विवेशुः ॥
 > *ṛtasya hi śurudhaḥ santi pūrvīr ṛtasya dhītir vṛjināni hanti | ṛtasya śloko badhirā tatarda karṇā budhānaḥ śucamāna āyoḥ || ṛtasya dṛḷhā dharuṇāni santi purūṇi candrā vapuṣe vapūṃṣi | ṛtena dīrgham iṣaṇanta pṛkṣa ṛtena gāva ṛtam ā viveśuḥ ||*
 
-### Page 648
+### Printed p. 648
 
 > ऋतं येमान ऋतमित्कृणोत ऋतस्य शुष्मस्तुरणा उ गव्युः ।
 > *ṛtaṃ yemāna ṛtam it kṛṇota ṛtasya śuṣmas turaṇā u gavyuḥ |* (Rigveda Samhita 4-23-8)
@@ -13945,7 +13943,7 @@ O Agni, you shine with incomparable radiance. You protect the yajnas from harm a
 
 **॥ Sāyaṇa's bhāṣya and the full apparatus for this closing verse follow on the next page.**
 
-### Page 649
+### Printed p. 649
 
 **॥ Sāyaṇa-bhāṣyam ॥**
 
@@ -13975,7 +13973,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 — and so on.
 
-### Page 650
+### Printed p. 650
 
 **This Rik contains no difficult words.** "**Piteva sūnave**" — "just as a father would be, regarding his own son." Here, the rishi, addressing Agni as a father, regards us — who offer him praise — as his own children, and prays in this very spirit. Many such beautiful and easily-grasped similes occur here and there throughout the Rigveda.
 
@@ -14012,7 +14010,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 # ॥ द्वितीयं सूक्तम् ॥
 ## The Second Sūkta
 
-### Page 651
+### Printed p. 651
 
 > अग्निमीळ इत्यादिसूक्तमग्निष्टोमस्य प्रातरनुवाके यथा विनियुक्तं तथा वायवा याहीत्यादयस्तृचाः प्रउगशस्त्रे विनियुक्ताः । तत्रेदं चिन्त्यते । शस्त्रं किं देवतास्मरणरूपसंस्कारकर्म किंवादृष्टफलं प्रधानकर्मेति । तत्र पूर्वपक्षं जैमिनिः सूत्रयामास । जै. सू. २-१-१३ — २९ ।
 > *agnimīḷa ityādisūktamagniṣṭomasya prātaranuvāke yathā viniyuktaṃ tathā vāyavā yāhītyādayastṛcāḥ praugaśastre viniyuktāḥ | tatredaṃ cintyate | śastraṃ kiṃ devatāsmaraṇarūpasaṃskārakarma kiṃvādṛṣṭaphalaṃ pradhānakarmeti | tatra pūrvapakṣaṃ jaiminiḥ sūtrayāmāsa | jai. sū. 2-1-13 — 29 |*
@@ -14026,7 +14024,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **Here it becomes necessary to explain the Stotra and the Shastra themselves.** "Stotra" refers to Riks suited for chanting (sāma-gāna); the Udgātṛ priest, among the ritvijs, sings this sāma-melody. As soon as he finishes chanting one Stotra, the Hotṛ, in response, recites the corresponding Shastra-mantra. "Shastra," unlike Stotra, is recited plainly, without being sung; it is a
 
-### Page 652
+### Printed p. 652
 
 **mantra.** This Shastra-mantra is recited by the Hotṛ, while the corresponding Stotra is sung by the Udgātṛ. His assistants — called **Maitrāvaruṇa, Brāhmaṇācchaṃsī**, and **Acchāvāka** — recite these [supporting Shastra] mantras. The full arrangement of the three pressings (savana) in the Agnishtoma-yaga's morning-recitation, along with the Stotra and Shastra mantras belonging to each, is given below:
 
@@ -14058,7 +14056,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **The Bhashyakara [in his earlier discussion above] identifies:** "**ājyaḥ stuvate**" — that the Udgātṛ sings the Stotra using the Ājya-stotra mantras (in the morning pressing); "**pṛṣṭhyaḥ stuvate**" — that the Udgātṛ sings the Pṛṣṭha-stotra
 
-### Page 653
+### Printed p. 653
 
 **mantras (in the Midday Pressing); "pṛhugaḥ śaṃsati"** — the Hotṛ recites the Praüga-śastra mantras (in the Prataḥ-savana); **"niṣkevalyaṃ śaṃsati"** — the Hotṛ recites the Niṣkevalya-shastra mantras (in the Madhyandina-savana). That is: as soon as the Udgātṛ finishes chanting the Ājya-stotras in the morning pressing, the Hotṛ, in response, recites the Praüga-śastra mantras; similarly for the Pṛṣṭha-stotra and Niṣkevalya-shastra in the midday pressing, and so on.
 
@@ -14075,7 +14073,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 > अर्थेन त्वपकृष्येत देवतानामचोदनार्थस्य गुणभूतत्वादिति ॥ २ ॥ (जै. सू. २-१-१४) तुशब्देन संस्कारत्वं वारयति । संस्कारपक्षे प्रयोजनवशेन मन्त्रः स्वस्थानादपकृष्येत । कुतः । मन्त्रगतं देवतावाचकं यदिन्द्रादिनामास्ति तच्चोदनया मन्त्ररूपया प्रतिपाद्यस्य देवतारूपस्यार्थस्य गुणभूतम् । तस्माद्यत्र प्रधानभूतदेवतास्ति तत्र गुणभूतो मन्त्रो नेतव्यः । तद्यथा । माहेन्द्रग्रहसंनिधावभि त्वा शूर (ऋ. सं. ७-३२-२२) इत्ययं प्रगाथ आम्नातः । स चेन्द्रं प्रकाशयति न तु महेन्द्रम् । ततो यत्रैन्द्रं कर्म तत्रायं प्रगाथोऽपकर्षणीयः । तथा सति क्रमसंनिधी बाध्येयाताम् । तदेतत्सिद्धान्तिनाभिहितं दूषणं पूर्वपक्षी समाधत्ते ॥
 > *arthena tvapakṛṣyeta devatānāmacodanārthasya guṇabhūtatvāditi ‖ 2 ‖ (jai. sū. 2-1-14) tuśabdena saṃskāratvaṃ vārayati | saṃskārapakṣe prayojanavaśena mantraḥ svasthānādapakṛṣyeta | kutaḥ | mantragataṃ devatāvācakaṃ yadindrādināmāsti taccodanayā mantrarūpayā pratipādyasya devatārūpasyārthasya guṇabhūtam | tasmādyatra pradhānabhūtadevatāsti tatra guṇabhūto mantro netavyaḥ | tadyathā | māhendragrahasaṃnidhāvabhi tvā śūra (ṛ. saṃ. 7-32-22) ityayaṃ pragātha āmnātaḥ | sa cendraṃ prakāśayati na tu mahendram | tato yatraindraṃ karma tatrāyaṃ pragātho 'pakarṣaṇīyaḥ | tathā sati kramasaṃnidhī bādhyeyātām | tadetatsiddhāntinābhihitaṃ dūṣaṇaṃ pūrvapakṣī samādhatte ‖*
 
-### Page 654
+### Printed p. 654
 
 **Sutra's meaning:** since the mantra states the deities' names in the relevant context, the mantra thereby describes the deities' qualities — that is, it becomes a subordinate part of the deity-invoking act. Therefore, according to the sense of the mantras, they would have to be taken from their place and used in another context.
 
@@ -14097,7 +14095,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **Here the word "ajā" (she-goat) and similar generic terms, in an enjoined rite, illustratively point toward the general quality [of a suitable animal] rather than a specific one — and the same reasoning applies to the Indra-example above.** Why? Because when a rite already carries its own specific qualifying details, there is no contradiction in also using a general term like "Indra" as a mere illustrative reference, even where the rite is really directed elsewhere. **Even in ordinary worldly usage, we observe the general term "king" applied even to a specific great king (Mahārāja).** Therefore, the Siddhāntin's proposed objection is itself refuted [by this further Pūrva-pakṣa argument].
 
-### Page 655
+### Printed p. 655
 
 **The word "vā" in the sutra resolves the difficulty of having to displace the Pragātha-mantra from its established position** — because the qualities stated in the mantra regarding Indra apply equally to Mahendra. If two mantras genuinely described different deities, the flaw the Siddhāntin raised would need to be accepted. But since one names "Indra" and the other "Mahendra," and there is no real difference between them, the flaw of disrupting the established sequence does not actually arise. **The word "Mahā" in "Mahendra" is merely a qualifying epithet of Indra himself** — just as, in ordinary usage, we call a Mahārāja simply "Rāja" (king): "Mahā" is only a qualifier, and "Mahārāja" and "Rāja" both refer to the same person. Likewise, "Indra" and "Mahendra" name the same single deity; the presence of the qualifier "Mahā" alone does not make Mahendra a different deity.
 
@@ -14121,7 +14119,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **Also included**: a genuinely valuable structural table laying out the Stotra and Shastra mantras across all three Savanas (Prataḥ, Mādhyandina, Tṛtīya) of the Agnishtoma Soma-yaga, showing which priest (Udgātṛ vs. Hotṛ and his three assistants — Maitrāvaruṇa, Brāhmaṇācchaṃsī, Acchāvāka) performs which recitation at each stage.
 
-### Page 656
+### Printed p. 656
 
 **To take "the word describing a quality of Indra" as equivalent to "Mahendra" is not correct.** Even though mantras describe deities' qualities, where a distinct deity-name is specified, it must be treated as a genuinely different deity. Some scholars offer this etymology: "**mahān + indraḥ = mahendraḥ**" — "the great Indra"; and correspondingly, "**mahendro devatā asya saḥ = māhendraḥ**" — [the rite] "whose deity is Mahendra." On this view, since Indra is described as exceedingly great, this would merely describe a quality of Indra himself. **But this is incorrect. In the word "Mahendra," "Mahā" is not a qualifier of "Indra" — "Mahendra" is a single, complete word in its own right**, referring to a single deity called Mahendra alone. That is: Indra is one deity, Mahendra another.
 
@@ -14136,7 +14134,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **The word "ca" in the sutra signals that this reason joins the one stated previously. A further reason now follows—**
 
-### Page 657
+### Printed p. 657
 
 > तथा याज्यापुरोरुचोरिति ॥ ६ ॥ (जै. सू. २-१-१९) इन्द्रमहेन्द्रयोर्देवतयोर्भेदे यथा महत्त्वगुणः सार्थकस्तथा याज्यापुरोनुवाक्ययोर्भेदोऽप्यस्मिन्नेव पक्ष उपपद्यते । ऐन्द्र सानसिम् (ऋ. सं. १-८-१) इत्यादिके इन्द्रस्य याज्यापुरोनुवाक्ये । महाँ इन्द्रो य ओजसा (ऋ. सं. ८-६-१) इत्यादिके महेन्द्रस्य । पूर्वपक्षिणोक्ते वशादृष्टान्ते वैषम्यमाह—
 > *tathā yājyāpurorucoriti ‖ 6 ‖ (jai. sū. 2-1-19) indramahendrayordevatayorbhede yathā mahattvaguṇaḥ sārthakastathā yājyāpuronuvākyayorbhedo 'pyasminneva pakṣa upapadyate | aindra sānasim (ṛ. saṃ. 1-8-1) ityādike indrasya yājyāpuronuvākye | mahā~ indro ya ojasā (ṛ. saṃ. 8-6-1) ityādike mahendrasya | pūrvapakṣiṇokte vaśādṛṣṭānte vaiṣamyamāha—*
@@ -14154,7 +14152,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 >
 > "The 'vaśā' heard in the injunction-passage — regarding that very passage's own usage, through the generic term (bhāga-śabda), in the offering-context is not contradictory."
 
-### Page 658
+### Printed p. 658
 
 > न विरुद्धः । भागत्वलक्षणस्यार्थस्य वशायां समवेतत्वात् । तच्च प्रत्यक्षेणोपलभ्यते । इन्द्रमहेन्द्रयोस्तु भेद उपपादितः । तस्माद्विषमो दृष्टान्तः । एवं संस्कारपक्षे प्रगाथस्यैन्द्रकर्मण्यपकर्षप्रसङ्गात्तद्वारयितुं स्तोत्रशस्त्रयोः प्रधानकर्मत्वमिति सिद्धान्तिनो मतम् । पुनरपि पूर्वपक्षी तदेतन्मतं निराचष्टे ॥
 > *na viruddhaḥ | bhāgatvalakṣaṇasyārthasya vaśāyāṃ samavetatvāt | tacca pratyakṣeṇopalabhyate | indramahendrayostu bheda upapāditaḥ | tasmādviṣamo dṛṣṭāntaḥ | evaṃ saṃskārapakṣe pragāthasyaindrakarmaṇyapakarṣaprasaṅgāttadvārayituṃ stotraśastrayoḥ pradhānakarmatvamiti siddhāntino matam | punarapi pūrvapakṣī tadetanmataṃ nirācaṣṭe ‖*
@@ -14168,7 +14166,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 *(The commentary now proceeds to state the Siddhānta — the final, established conclusion of this entire discussion.)*
 
-### Page 659
+### Printed p. 659
 
 **The statement in this sutra is used to refute the Siddhāntin's own view.** Wherever a rite connected with Indra takes place, reciting the Pragātha (Stotra-Shastra) is fitting — because that mantra pertains specifically to Indra. Mantras stating a sense pertaining to Indra should indeed be used in rites connected with Indra — this much the Siddhāntin grants. **But correspondingly**, the mantra connected with Indra is only capable of expressing Indra specifically; the mantra connected with Mahendra is capable only of expressing Mahendra. For this very reason — since Stotra-Shastra mantras have the capacity to directly express their own intended deities — they may be used in that particular deity's rite.
 
@@ -14179,7 +14177,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 > अपि वा श्रुतिसंयोगात्प्रकरणे स्तौतिशंसती क्रियोत्पत्तिं विदध्यातामिति ॥ ९ ॥ (जै. सू. २-१-२४) अपि वेत्यनेन संस्कारकर्मत्वं व्यावर्त्यते । स्तौतिधातुः शंसतिधातुश्चेत्येतावुभावपि स्वप्रकरण एव कस्याश्चित्प्रधानक्रियाया उत्पत्तिं विदध्याताम् । कुतः । श्रुतिसंयोगात् । तयोर्धात्वोर्वाच्योऽर्थः श्रुतिरित्युच्यते । तत्संयोगः प्रधानकर्मत्वे सिध्यति । तथा हि गुणिनमुपसर्जनीकृत्य तन्निष्ठानां गुणानां प्राधान्येन कथनं स्तुतिः । यो देवदत्तः स चतुर्वेदाभिज्ञ इत्युक्ते सर्वे जनाः स्तुतिमवगच्छन्ति । गुणस्योपसर्जनत्वे तु न स्तुतिः प्रतीयते । यश्चतुर्वेदाभिज्ञस्तमानयेत्युक्ते स्तुतिं न मन्यन्ते किंत्वाह्वानप्राधान्यमेव बुध्यन्ते । एवं मन्त्रेष्वपि या देवता सेयमीदृशैर्गुणैरुपेतेति गुणप्राधान्यविवक्षायां मुख्यः स्तौतिधात्वर्थो विधीयते । त्वत्पक्षे तु येयमीदृग्गुणयुक्ता सेयं देवतेति देवतास्मरणस्य प्राधान्यादियं स्तुतिर्न स्यात् । ततः श्रुतिवशादेते प्रधानकर्मणी । तथा सति देवताप्रकाशने तात्पर्याभावादैन्द्रोऽपि प्रगाथः स्वप्रकरणगते माहेन्द्रकर्मण्येवाव-…
 > *api vā śrutisaṃyogātprakaraṇe stautiśaṃsatī kriyotpattiṃ vidadhyātāmiti ‖ 9 ‖ (jai. sū. 2-1-24) api vetyanena saṃskārakarmatvaṃ vyāvartyate | stautidhātuḥ śaṃsatidhātuścetyetāvubhāvapi svaprakaraṇa eva kasyāścitpradhānakriyāyā utpattiṃ vidadhyātām | kutaḥ | śrutisaṃyogāt | tayordhātvorvācyo 'rthaḥ śrutirityucyate | tatsaṃyogaḥ pradhānakarmatve sidhyati | tathā hi guṇinamupasarjanīkṛtya tanniṣṭhānāṃ guṇānāṃ prādhānyena kathanaṃ stutiḥ | yo devadattaḥ sa caturvedābhijña ityukte sarve janāḥ stutimavagacchanti | guṇasyopasarjanatve tu na stutiḥ pratīyate | yaścaturvedābhijñastamānayetyukte stutiṃ na manyante kiṃtvāhvānaprādhānyameva budhyante | evaṃ mantreṣvapi yā devatā seyamīdṛśairguṇairupeteti guṇaprādhānyavivakṣāyāṃ mukhyaḥ stautidhātvartho vidhīyate | tvatpakṣe tu yeyamīdṛgguṇayuktā seyaṃ devateti devatāsmaraṇasya prādhānyādiyaṃ stutirna syāt | tataḥ śrutivaśādete pradhānakarmaṇī | tathā sati devatāprakāśane tātparyābhāvādaindro 'pi pragāthaḥ svaprakaraṇagate māhendrakarmaṇyevāva-…*
 
-### Page 660
+### Printed p. 660
 
 > …तिष्ठते । यदि देवतास्मरणरूपं दृष्टं प्रयोजनं न लभ्येत तर्ह्यदृष्टमस्तु । प्रधानकर्मत्वे हेत्वन्तरमाह ॥
 > *…tiṣṭhate | yadi devatāsmaraṇarūpaṃ dṛṣṭaṃ prayojanaṃ na labhyeta tarhyadṛṣṭamastu | pradhānakarmatve hetvantaramāha ‖*
@@ -14194,7 +14192,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **Since Stotra and Shastra thus have genuine, direct connection to the Veda itself, they are primary rites.** Some individual mantras may not explicitly name a deity — but since the sukta containing them is devoted to one specific deity throughout, an unnamed mantra within it should still be understood as addressing that same deity, since the preceding and following Riks make this clear. **Therefore: if a mantra containing merely the plain word "Indra" occurs amid mantras otherwise connected with Mahendra, it should be understood as referring to Mahendra himself — not to Indra alone.** Following context and sequence, taken together,
 
-### Page 661
+### Printed p. 661
 
 **it must be understood that such a mantra thereby praises the deity so specified.** If it is objected that where a mantra explicitly names a specific deity, there is no visible purpose in the mantra also recalling that deity — though there may be no *visible* purpose, an *unseen* purpose remains. **A further reason for Stotra-Shastra's primary-rite status now follows:**
 
@@ -14213,7 +14211,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 > *anarthakaṃ ca tad-vacanam iti ||11||* (Jaimini Sutra 2-1-26)
 > **"A recollection of Agni is heard elsewhere: 'āgneyo grahā bhavanti' [Agni-related Grahas exist]. There again, once more..."**
 
-### Page 662
+### Printed p. 662
 
 > दुच्चे । आग्नेया स्तुवते । आग्नेयाः शंसन्ति । त्रैक्षे तद्वचनमनर्थकं स्यात् । चोदकप्राप्तेषु स्तोत्रशस्त्रमन्त्रेष्वाग्नेयग्रहानुसारेण देवतापदस्तोत्रे सत्यागग्नेयत्वसिद्धे । प्रधानकर्मपक्षे तु देवताप्रकाशनरूपत्वाभावेनाग्नेयमन्त्रान्तरविधिवचनमर्थवद्भवति । पुनरपि हेत्वन्तरमाह ॥
 > *ducce | āgneyā stuvate | āgneyāḥ śaṃsanti | traikṣe tad-vacanam anarthakaṃ syāt | codaka-prāpteṣu stotra-śastra-mantreṣv āgneya-grahānusāreṇa devatā-pada-stotre saty āgneyatva-siddhe | pradhāna-karma-pakṣe tu devatā-prakāśana-rūpatvābhāvenāgneya-mantrāntara-vidhi-vacanam arthavad bhavati | punar api hetv-antaram āha ||*
@@ -14233,7 +14231,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **In the Veda: "sambaddhe vai stotra-śastre"** — Stotra and Shastra mantras are mutually connected
 
-### Page 663
+### Printed p. 663
 
 **it is said.** "Connection" here means holding between *two* distinct things, not existing for one thing alone — and to speak of genuine connection, the two objects must be distinct while sharing some point of commonality. **This shows that the words describing Stotra and Shastra as "preparatory" must carry genuinely different meanings for each** — a single "preparatory" description could not otherwise sustain any real distinction. Because if both merely supported one single deity-illuminating rite, they would in effect be the same rite, with no mutual difference possible. **But when Stotra and Shastra are understood as primary rites, their meanings genuinely diverge.** Though the underlying roots share a common basic sense, "**Stotra**" refers specifically to a mantra capable of being sung/chanted, while "**Shastra**" refers to a mantra recited plainly, *without* singing. **This is itself stated directly in the Veda, requiring no further proof. A further reason follows:**
 
@@ -14259,7 +14257,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **"...not..."**
 
-### Page 664
+### Printed p. 664
 
 > देवताप्रयुक्तं फलमाम्नातं । अतो न देवतासंस्कारः किंतु प्रधानकर्मेति स्थितं ।
 > *devatā-prayuktaṃ phalam āmnātaṃ | ato na devatā-saṃskāraḥ kiṃtu pradhāna-karmeti sthitaṃ |*
@@ -14282,7 +14280,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **This closes out what has been a genuinely substantial excursus into Purva-Mimamsa methodology** — likely serving as the interpretive foundation the commentary will lean on whenever Stotra/Shastra application questions arise for the rest of the text. The actual verses of Sukta 2 ("vāyav ā yāhi") should now follow directly.
 
-### Page 665
+### Printed p. 665
 
 **This is said. These two verses condense and summarize everything discussed so far.** The statements "pṛhugaṃ śaṃsati, niṣkevalyaṃ śaṃsati, ājyaṃ stuvate, pṛṣṭhyaṃ stuvate" are simply instructions used within the Agnishtoma-yaga. **"Pṛhuga" and "Nishkevalya" name Shastra-mantras; "Ajya" and "Prishtha" name Stotra-mantras.** Riks used to praise deities without being sung are called "Shastra"; mantras suited to chanted praise are called "Stotra." **These Stotra-Shastra mantras are themselves primary, each bearing its own distinct fruit.**
 
@@ -14305,7 +14303,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **Its meaning:** "vāyunā yāhi" and so on is a nine-versed sukta.
 
-### Page 666
+### Printed p. 666
 
 **"Agniṃ nava" — the word "nine" continues from the preceding count.** Of this sukta's [nine] Riks: the first has **Vāyu** as deity; the second, **Indra-Vāyu**; the third, **Mitra-Varuṇa**. [The commentary then notes the *next* sukta too, beginning "aśvinā," twelve Riks:] the first has the **Ashvins**; the second, **Indra**; the third, **Vishvadeva**; the fourth, **Sarasvata**. In its remaining Riks, Vāyu and similar deities, together with Sarasvatī, are the deities treated within the Pralugata-Shastra as a whole. **Madhuchandas continues as the rishi** [as in Sukta 1], and correspondingly the meter remains **Gāyatrī**.
 
@@ -14330,7 +14328,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **We shall now describe, in careful detail, the sequence the Hotṛ follows when reciting the Prātar-anuvāka.** In the yajna, the Adhvaryu — who directs the Hotṛ, the primary ritvij — must periodically instruct the other ritvijs to perform their respective tasks; such directive statements are called "**Praiṣas**." Here, the Adhvaryu addresses the Hotṛ: "O Hotṛ! Recite the Prātar-anuvāka mantras, addressing the deities." **Upon this, the Hotṛ proceeds to the vicinity of the Āgnīdhra fire-pit and, for the purification of speech, offers one Ājya-oblation into the Āgnīdhra fire and two into the Āhavanīya fire, following the prescribed mantras. He then enters the Havirdhāna-hall (where the Soma-cart is kept) through its eastern doorway, sits near the yoke of the carts there, and recites this mantra first—**
 
-### Page 667
+### Printed p. 667
 
 > आपो रेवतीः क्षयथा हि वस्वः क्रतुं च भद्रं बिभृथामृतं च । रायश्च स्थ स्वपत्यस्य पत्नीः सरस्वती तद्गृणते वयो धात् ॥
 > *āpo revatīḥ kṣayathā hi vasvaḥ kratuṃ ca bhadraṃ bibhṛthāmṛtaṃ ca | rāyaśca stha svapatyasya patnīḥ sarasvatī tadgṛṇate vayo dhāt ‖* (Ṛgveda Saṃhitā 10-30-12)
@@ -14352,11 +14350,11 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **We are now positioned right at the threshold of the actual Samhita-patha for Sukta 2's first verse ("vāyav ā yāhi").**
 
-### Page 668
+### Printed p. 668
 
 *(This page continues the condensed Sanskrit-verse summary of the Agnishtoma-yaga's structure begun on the previous page — roughly fifteen further couplets in a dense, technical, versified register, evidently walking through the ritual's major stages in sequence: the Dīkṣaṇīya rite (consecration of the sacrificer), the purchase and consecration of the Soma creeper (soma-kraya), the Pravargya rite, the Upasad days, and the various preparatory homas leading up to the Sutyā (pressing) day itself. Recognizable technical terms include "dīkṣaṇīyam," "somam," "pravargya"-related forms, and "upasad" — but the verses compress a great deal of ritual-procedural detail into terse poetic Sanskrit, using specialized vocabulary not always glossed in the surrounding prose. Rather than risk a fabricated word-by-word rendering of this densely versified technical summary, this page is characterized here at the level of its subject matter; a fully confident line-by-line translation would need careful cross-referencing against the Taittiriya Samhita passages (6th Kanda) that the verses are themselves summarizing — precisely the source Sayana names on the previous page as containing the full prescribed detail.)*
 
-### Page 669
+### Printed p. 669
 
 *(This page completes the condensed Sanskrit-verse summary of the Agnishtoma-yaga's structure, continuing through roughly fifteen further couplets in the same dense technical register — evidently covering the remaining ritual stages: the Soma-purchase sequence, further preparatory rites, the building of the sacrificial altar (vedi) and fire-pits, and the approach to the Sutyā day itself. As with the preceding two pages, this dense versified portion is characterized here at the subject-matter level rather than translated line-by-line, for the same reasons given above.)*
 
@@ -14366,7 +14364,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **"This is the concise description of the Agnishtoma-yaga. In the Agnishtoma-yaga, twelve Stotras and twelve Shastras are used. In the other Soma-yagas — Atyagnishtoma and similar — the number of these Stotras and Shastras is greater."**
 
-### Page 670
+### Printed p. 670
 
 **In a Soma-yaga there is one sacrificer and there are sixteen ritvijs.** In some Soma-yagas, many sacrificers together, along with an even larger number of ritvijs, participate. **Such a Soma-yaga, performed jointly by many people together, is called a "Sattra."** This Sattra-yaga is of two kinds: one performed continuously over twelve days, and another performed over a full year. The year-long Sattras are themselves of many kinds — **Ganamayana, Adityanamayana, Angirasamayana**, and others — of which Ganamayana serves as the foundational form underlying all the rest.
 
@@ -14380,7 +14378,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **During the recitation of the Pratar-anuvaka mantras, the sukta "agnimīḷe" is recited — its application has already been explained.** Now, the second sukta, "vāyunā yāhi",
 
-### Page 671
+### Printed p. 671
 
 **the nine-versed sukta; and the third sukta, "aśvinā yajña-vīriṇaḥ," comprising twelve Riks, are to be recited by the Hotṛ during the recitation of the mantras called the "Pralugat-shastra."** The sequence of these Pralugat-shastra mantras runs as follows — mantras praising the **seven deities**: **Vāyu, Indra-Vāyu, Mitrā-Varuṇā, Aśvinau, Indraḥ, Viśve-devāḥ**, and **Sarasvatī**. Each deity is addressed by three Riks in turn. **In this nine-versed sukta "vāyunā yāhi": the first three Riks address Vāyu; Riks four through six address Indra-Vāyu; Riks seven through nine address Mitrā-Varuṇā. In the following sukta, "aśvinā yajña-vīriṇaḥ": Riks one through three address the Aśvins; four through six, Indra; seven through nine, Viśve-devāḥ; and nine through twelve, Sarasvatī.** Together, these two suktas thus contain the Shastra-mantras for all seven deities, in seven groups of three Riks each. **The Hotṛ recites these — this second Pralugat-shastra — in the morning pressing, immediately after the Udgātṛ has sung the Ājya-stotra, following the earlier-recited [Sukta 1]. This is the application (viniyoga) of both this sukta and the following, third sukta.**
 
@@ -14400,7 +14398,8 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **— that is: "vāyunā yāhi darśata" serves as one Puronuvākyā, and "indravāyū ime sutā" as another — this states the application of these Riks.**
 
-### Page 672 — Sūkta 2, The First Mantra
+### Printed p. 672
+#### Ṛk 1
 
 **॥ Sūkta 2 ॥**
 
@@ -14447,7 +14446,7 @@ A father, out of paternal affection, is always readily accessible to his son. O 
 
 **This closes out what has been, across several sessions, a substantial introductory apparatus for Sukta 2** — considerably longer than Sukta 1's own opening, reflecting the genuine complexity of the Pralugat-Shastra's multi-sukta, multi-deity structure within the Agnishtoma's morning pressing.
 
-### Page 673
+### Printed p. 673
 
 *(The grammatical derivation of Rik 2-1 concludes at the top of this page, working through "darśata" (a formation from the root "dṛś" with the affix "ataC"), "araṅkṛtāḥ" (the compound "alam-kṛta," with the substitution of "r" for "l" as a Vedic feature), "pāhi," and "śrudhi" — including the point that the accent of "pāhi" is lost through the rule for verbs following a vocative, and that the long vowel in "śrudhī" arises in the Saṃhitā. As throughout, the chain of specific numbered sutras is not reproduced verbatim.)*
 
@@ -14465,7 +14464,7 @@ O Vāyu, your form is exceedingly beautiful. We have here, in this yajna, presse
 
 > Come hither, O handsome Vayu, these soma-draughts are prepared; drink of them, hear our invocation.
 
-### Page 674
+### Printed p. 674
 
 **॥ Viśeṣa-viṣayagaḷu (Special Topics) ॥**
 
@@ -14481,7 +14480,7 @@ O Vāyu, your form is exceedingly beautiful. We have here, in this yajna, presse
 
 *(References printed on this page, in order (as read in the numeral review; mostly Ṛgveda — the print names the source of each): 1-130-2, 1-135-5, 1-137-1, 2-36-1, 9-11-5, 1-28-1, 1-83-6, 3-42-2, 9-80-4, 9-82-3, 1-28-1, 6, 9-11-4, 9-31-5, 9-33-2, 9-63-4, 9-98-7, 9-107-19, 9-40-2, 9-45-3, 9-78-4, 9-61-21, 9-82-1, 9-111-1, 9-3-9, 9-65, 8 & 12, 9-66-26, 9-82-1, 9-111-1, 9-97-13, 9-97-32, 9-109-3, 9-97-19, 9-107-2, 9-1-1, 9-2-9, 9-18-2, 9-30-5, 9-56-4, 4-1-3-6, 8, 2-3-2-6, 5-5-4-9, 12-7-1-11.)*
 
-### Page 675
+### Printed p. 675
 
 **This Soma creeper is no longer found in the lands of India today.** The plant called **Homa (Haoma)**, described in the Zend Avesta (the Persian scripture), must be the very same as this Soma. **The German scientist Schindler**, while travelling in Persia, reported that this plant had come to his notice. According to him, it grows especially on mountains; he saw it growing at about 7,000 feet elevation, reaching about four feet in height. Its stem is round and soft, of a red colour mixed with white, about a finger thick; its leaves are very few, whitish and small; leaves generally fall off, and at the tips of the stems there are clusters resembling millet-like seed-heads. Its juice is mixed with a greenish tint; in taste it is somewhat sweet, though it becomes sour if kept for some days; the colour of the juice is a reddish-brown (*babhru*) mixed with a yellowish tint. Growing near large trees, it climbs around the trunk like a creeper. Here and there it has nodes, and it can be broken easily. **This German scholar's description closely agrees with the description Professor Max Müller drew from the Ayurvedic work.**
 
@@ -14489,7 +14488,7 @@ O Vāyu, your form is exceedingly beautiful. We have here, in this yajna, presse
 
 **The Rigveda says in several places that the Soma creeper is found on the banks of a lake called "Śaryaṇāvat"** (Rigveda 8-7-29; 8-64-11; 9-65-22; 9-113-1 and others); in a place called **Ārjīka**; in a country called **Paśtyā**, and in places where five tribes of people dwell; and in the regions around the river **Suṣomā** (whose name — "su" + "soma," "rich in Soma" — probably reflects that the area yielded good Soma). **From this we learn that in Vedic times, Soma grew freely on the open plains and along the riverbanks of what is now the Punjab.** Since the creeper growing in the open yields less juice than the mountain-grown plant, people carefully soaked it in water and used it.
 
-### Page 676
+### Printed p. 676
 
 **This soaking in water is called "āpyāyana" (swelling/refreshing).** After the juice was pressed out of the creeper, it was purified by passing it through a filter called "**pavitra**" — a strainer of sheep's wool (Rigveda, several citations). **For these strainers they used the tuft of hair at the tail-end of the sheep** (called "*aṇva*"; the sheep's fleece is also called "avi"), and that this hair was twisted to make the pavitra is shown by a word in the cited Riks (Rigveda, several citations). **The juice thus purified was collected in vessels made of cow-hide** (called "kośa" or "pātra"; several Rigveda citations), and from there was poured into small vessels called "**kalaśa**" (pots). **The Soma-juice was then mixed with freshly milked cow's milk (Rigveda, many citations) or curds (dadhi), or with barley** (*yava*) — the mixed preparations bearing distinct names: **gavāśira** (mixed with milk), **dadhyāśira** (mixed with curds), **yavāśira** (mixed with barley); each mixture is called by its own name. **The milk and other substances mixed with Soma are called "āśir."** The vessel in which Soma-juice is offered to the deities is called "**camū**" (Rigveda, several citations); at times "camasa" is also used for such a vessel. **The Soma-juice and the milk called "āśir" were mixed in a vessel called "kalaśa."**
 
@@ -14501,7 +14500,7 @@ O Vāyu, your form is exceedingly beautiful. We have here, in this yajna, presse
 
 *(References printed on this page, in order (as read in the numeral review; mostly Ṛgveda — the print names the source of each): 9-63-4, 9-74-9, 9-79-4, 9-80-5, 9-82-5, 9-83-5, 1-28-9, 3-31-16, 3-36-7, 8-33-1, 9-3-9, 9-6-3, 9-16-2, 9-86-47, 9-107-11, 2-36-1, 9-86-11, 9-8-5, 9-3-2, 9-63-4, 9-106-13, 1-28-9, 9-65-25, 9-66-26, 9-70-7, 9-79-4, 9-101-16, 9-67-14, 9-67-15, 9-75-7, 9-1-9, 9-6-7, 9-11-2, 9-14-3, 9-16-6, 9-19-2, 9-22-7, 9-31-5, 9-33-2, 9-45-3, 9-46-4, 8-2-9, 9-11-6, 9-81-1, 9-68-4, 1-137-1, 1-187-9, 2-41-3, 3-32-2, 3-42-1, 8-52-10, 8-101-10, 9-64-28, 1-5-5, 1-137-2, 5-51-7, 7-74-4, 9-22-3, 1-187-9, 2-22-1, 3-37-7, 8-92-4, 1-134-6, 3-53-14, 8-2-10, 11, 8-31-5, 9-70-1, 10-49-10, 10-67-6, 3-48-4, 8-82-7, 9-62-15, 16, 9-63-2, 9-97-21, 37, 46, 9-99-6, 10-91-15, 4-35-5, 8-82-7, 10-16-8, 10-96-9, 9-72-1, 3-390.)*
 
-### Page 677
+### Printed p. 677
 
 **"Darśata":** the root "dṛś" takes the affix "ataC" (per the Uṇādi rule covering roots like "bhṛ, mṛ, dṛś, yaj…"); with the guṇa substitution this yields "darśata." Since the affix carries the marker "C," the final syllable takes the udātta accent; as a vocative, the word is accordingly treated as "āmantrita," and its accent is adjusted by the rule for vocatives.
 
@@ -14509,7 +14508,8 @@ O Vāyu, your form is exceedingly beautiful. We have here, in this yajna, presse
 
 **"Araṅkṛtāḥ":** here "alam" changes its "l" to "r" (a Vedic feature), giving "aram." Since "alam" (as an indeclinable particle, meaning "enough/adequately") is treated as a "gati" (preverb-like element), the compound with "kṛta" follows the rule that a word compounded after such an element keeps the accent of its first member — so that the initial syllable is udātta, the following syllables lose their accent (anudātta), and the accent is finally resolved in the Saṃhitā as svarita and pracaya, giving "araṅkṛtāḥ."
 
-### Page 678 — Sūkta 2, The Second Mantra
+### Printed p. 678
+#### Ṛk 2
 
 *(The grammatical derivation of Rik 2-1 concludes at the top of this page. Its readable substance: **"pāhi"** — the root "pā" (in the sense of drinking) in the second-person singular imperative takes the substitute "hi" for the personal ending; the Vedic accent-rules keep the verb unaccented after the vocative "vāyo," and, though the root would ordinarily take the substitute "piba" in later Sanskrit, the Vedic procedure means the substitution "piba" does not apply here. **"Śrudhi"** — from the root "śru" (to hear), imperative second person, with the affix "śnu"-class insertion and the substitution of "dhi" for "hi" in the Vedic language after such roots; the long "ī" seen in "śrudhī" of the Saṃhitā text arises by the rule of lengthening. **"Havam"** — from the root "hve" (to call), with contraction of the semi-vowel, giving "hava," accented on the final syllable as a root-derived noun. Specific sutra-numbers are not reproduced.)*
 
@@ -14523,7 +14523,7 @@ O Vāyu, your form is exceedingly beautiful. We have here, in this yajna, presse
 > *vā́yav ukthébhir jarante tvā́m áchā jaritā́raḥ |*
 > *sutásomā aharvídaḥ ||2||*
 
-### Page 679
+### Printed p. 679
 
 **॥ Pada-pāṭhaḥ ॥**
 
@@ -14549,7 +14549,8 @@ O Vāyu, the ritvijs, sacrificers and others know at what time and what work is 
 
 > O Vayu, the praisers who have pressed out the soma juice and know the proper season to offer it, are praising you with holy praises.
 
-### Page 680 — Sūkta 2, The Third Mantra
+### Printed p. 680
+#### Ṛk 3
 
 **॥ Viśeṣa-viṣayagaḷu (Special Topics on Rik 2-2) ॥**
 
@@ -14572,7 +14573,7 @@ O Vāyu, the ritvijs, sacrificers and others know at what time and what work is 
 > वायो॒ इति । तव॑ । प्रऽपृञ्च॒ती । धेना॑ । जिगाति । दा॒शुषे॑ ।
 > उ॒रू॒ची । सोम॑ऽपीतये ॥३॥
 
-### Page 681
+### Printed p. 681
 
 **॥ Sāyaṇa-bhāṣyam ॥**
 
@@ -14597,7 +14598,7 @@ O Vāyu, the sacrificer who performs the yajna, and many others besides, call yo
 
 **"Dhenā"** — many scholars have held many opinions about this word's meaning. Yāska, in his Nighaṇṭu (Nirukta), placed this word "dhenā" among the fifty-seven words meaning "vāk" (speech). Some take "dhenā" to mean "tongue" (jihvā).
 
-### Page 682
+### Printed p. 682
 
 On their view this Rik's sense would run: "O Vāyu, your long (that is, extended) tongue reaches the sacrificer who calls you for the drinking of Soma." **The German scholar Geldner**, after many investigations into the word "dhenā," concluded that it means "tongue" (in the sense of "speech," vāk); the sacrificer's Stotra (vāk), he says, generates in the deity a desire for the Soma-drinking. A Rik of the Rigveda supports this view: "**yaṃ te svadhāvan…**" (Rigveda 8-49-5). **But in a later study, this same scholar concluded that "dhenā" means "the milk-yielding cow's teat/milk-flow." According to Professor Max Müller, "dhenā" means "a stream of milk."** Both scholars hold that "dhenā" means "a cow that yields milk" and that the plural of the word denotes "the drinking of milk." **In the Veda, the word "dhenā" is used in a variety of senses in different contexts:**
 
@@ -14609,7 +14610,7 @@ On their view this Rik's sense would run: "O Vāyu, your long (that is, extended
 
 (4) "*visṛṣṭadhenā bharate suvṛktir…*" and "*mādayasva haribhir ye ta indra viṣyasva śipre vi sṛjasva dhene*" (Rigveda 1-101-10) — here, from the root "dhe" (to drink), the word "dhenā" arises with the meaning "tongue," and this sense is still found in the later-literature word "**stanandhaya**" (a suckling child — "one who drinks milk").
 
-### Page 683
+### Printed p. 683
 
 **More Rigvedic uses of "dhenā"** (continuing the numbered list from the previous page):
 
@@ -14621,7 +14622,8 @@ On their view this Rik's sense would run: "O Vāyu, your long (that is, extended
 
 **॥ Vyākaraṇa-prakriyā ॥** *(Summarized.)* **"Prapṛñcatī"** — here, by the rule concerning words ending in the "śatṛ" affix and lacking the augment "num," the feminine-forming "ṅīp" affix (a "nadī"-class affix) is added, and the accent is treated accordingly: the word is accented on its final syllable, and the case-endings following it (such as "śas") likewise take the udātta accent.
 
-### Page 684 — Sūkta 2, The Fourth Mantra
+### Printed p. 684
+#### Ṛk 4
 
 *(The grammar of "prapṛñcatī" concludes: the "ṅīp"-type affix's long "ī" takes udātta even though its marker would otherwise leave it unaccented.)*
 
@@ -14644,7 +14646,7 @@ On their view this Rik's sense would run: "O Vāyu, your long (that is, extended
 > इन्द्रवायू इति । इमे । सुताः । उप । प्रयःऽभिः । आ । गतम् ॥
 > इन्दवः । वाम् । उशन्ति । हि ॥४॥
 
-### Page 685
+### Printed p. 685
 
 **॥ Sāyaṇa-bhāṣyam ॥**
 
@@ -14665,7 +14667,7 @@ O Indra and Vāyu! These Soma-juices have been thoroughly pressed and made ready
 
 > O Indra and Vayu, here are Soma-libations (poured out for you). Come with food for us. For, the soma-drops are desiring You.
 
-### Page 686
+### Printed p. 686
 
 **॥ Viśeṣa-viṣayagaḷu (Special Topics) ॥**
 
@@ -14675,7 +14677,8 @@ O Indra and Vāyu! These Soma-juices have been thoroughly pressed and made ready
 
 **॥ Vyākaraṇa-prakriyā ॥** *(Summarized.)* **"Indravāyū"** — the vocative takes initial-udātta accent. **"Prayāṃsi"** — "those which please the eaters" — by analysis, "prayas" derives from the root "prī" (to please) with the affix "asun" (added after all roots, per the Uṇādi rule), giving "prī + as," with guṇa and substitution "prayas"; being formed with an accent-bearing affix, it is accented on the first syllable.
 
-### Page 687 — Sūkta 2, The Fifth Mantra
+### Printed p. 687
+#### Ṛk 5
 
 *(The grammar of "prayobhiḥ" concludes: the affix-final "s" becomes "ru" and then visarga, giving "prayobhiḥ.")* **"Gatam"** — the root "gam," in the second-person dual imperative, has its personal ending elided by the Vedic rule ("bahulaṃ chandasi"), and the nasal of the root is dropped when the following affix is marked as "kit" or "ṅit"; hence "gatam," not to be mistaken for a form ending in the "kta" affix. **"Indavaḥ"** — from the root "und" (to moisten), the affix "un" is added and the initial "u" becomes "i," giving "indu"; the affix marker makes the word accented on its first syllable. **"Vām"** — the dual pronoun "yuvām" is replaced by the enclitic "vām," which is therefore unaccented. **"Uśanti"** — a verb, hence normally unaccented; but here it is joined with "hi," which blocks the loss of accent, so the verb retains its own accent; "hi" itself, being a particle, takes initial accent.
 
@@ -14694,7 +14697,7 @@ O Indra and Vāyu! These Soma-juices have been thoroughly pressed and made ready
 > वायो इति । इन्द्रः । च । चेतथः । सुतानाम् । वाजिनीवसू इति वाजिनीऽवसू ।
 > तौ । आ । यातम् । उप । द्रवत् ॥५॥
 
-### Page 688
+### Printed p. 688
 
 **॥ Sāyaṇa-bhāṣyam ॥**
 
@@ -14715,7 +14718,7 @@ O Indra and Vāyu! In yajnas equipped with oblation-shares and the like, you are
 
 > O Vayu and Indra dwellers in the sacrifices, You are aware of these Soma-libations. You both come hither quickly.
 
-### Page 689
+### Printed p. 689
 
 **॥ Viśeṣa-viṣayagaḷu (Special Topics) ॥**
 
@@ -14729,13 +14732,13 @@ O Indra and Vāyu! In yajnas equipped with oblation-shares and the like, you are
 
 **Śacīvasū** (Rigveda 1-139-5; 7-24-1; 8-60-12); **Sūryavasū** (Rigveda 7-68-3); **Vibhāvasuḥ** (Rigveda 1-44-10; 3-2-2; 5-25-2, 7; 8-43-32; 8-44-6, 10, 24; 8-93-25; 10-92-1; 10-118-4; 10-140-1 and others), and so on.
 
-### Page 690
+### Printed p. 690
 
 **Further compounds ending in "vasu" in the Rigveda:** **Viśvāvasuḥ** (10-85-21, 22; 10-139-4, 5); **Manāvasū** (5-74-1); **Viśvalāvasū** (1-182-1); **Svāvasuḥ** (5-44-7); **Tvāvasuḥ** (7-32-14); **Ṛtāvasū** (8-101-5); **Jenyāvasū** (7-74-3; 8-38-7); **Divāvasū** (8-34-1); **Dhiyāvasuḥ** (1-3-10; 1-58-9; 1-60-5; 1-63-9; 1-64-15; 3-3-2; 3-28-1 etc.); **Vṛṣaṇvasū** (1-111-1; 2-41-8; 4-50-10; 5-74-1; 8-5-24; 8-26-1, 2, 5 etc.); **Puruvasū** (1-47-10; 1-81-8; 2-1-5; 5-36-3; 6-22-4 etc.); **Prabhūvasuḥ** (1-57-4; 7-22-2; 8-45-36; 9-29-3; 9-35-6); **Vibhūvasuḥ** (9-72-7; 9-86-10); **Mahāvasū** (7-82-2); **Punarvasū** (10-19-1); **Aghṛṇīvasū** (8-60-20); **Ābharadvasuḥ** (5-79-3); **Akṣitāvasuḥ** (8-49-6); **Kṛtadvasū** (8-31-9); **Gūrtāvasuḥ** (10-132-1); **Pratadvasū** (8-13-27); **Radāvasū** (7-32-18); **Vidadvasuḥ** (1-6-6; 3-34-1; 5-39-1; 8-66-1); **Śatadvasuḥ** (1-119-1 etc.), and so on.
 
 **In these words, "vasu" generally means "wealth."** In the Shatapatha Brahmana as well, the word occurs in "Amāvasu" (Śa. Brā. 1-6-4-2, 3) and in "Citrāvasu" (Śa. Brā. 2-3-4-22).
 
-### Page 691
+### Printed p. 691
 
 **"Vasu"** — in these two words it derives from the root "vas" (to dwell), and signifies "one who dwells." The Bhashyakara has followed this sense and explained accordingly here.
 
@@ -14747,7 +14750,8 @@ O Indra and Vāyu! In yajnas equipped with oblation-shares and the like, you are
 
 **॥ Vyākaraṇa-prakriyā ॥** *(Summarized.)* **"Vājinīvasū"** — although Yāska lists "vājinī" among the names of Uṣas, that sense does not fit here and is not adopted. "**Vājaḥ asyām asti**" — food is present in this: the affix "ini" is added after "vāja," and the "a" is dropped, then the feminine affix "ṅīp" is added, giving "vājinī." Then "vājinyāṃ vasataḥ" gives the compound "vājinīvasū," a vocative dual; and by the rule for vocatives, its accent becomes fully unaccented (*sarvānudātta*).
 
-### Page 692 — Sūkta 2, The Sixth Mantra
+### Printed p. 692
+#### Ṛk 6
 
 **"Dravat"** — Yāska lists this among the twenty-six words meaning "quickly" ("*su kṣipraṃ makṣu dravat*," Nirukta 2-15-3). Hence here, by the rule for such words, the final syllable takes the udātta accent.
 
@@ -14778,7 +14782,7 @@ O Indra and Vāyu! In yajnas equipped with oblation-shares and the like, you are
 
 *(The grammar that follows in the source — on the accent of "vāyo" as vocative, "indraḥ" as a word with the "ran" affix (final-syllable udātta), "ca" as a particle, "sunvataḥ" as a present participle in the class-5 conjugation, "niṣkṛtam" as a compound with the preverb "niḥ" taking the accent of its first member, "dhiyā" with an udātta case-ending, and "narā" as a dual vocative — is in the established dense register and is not reproduced in detail.)*
 
-### Page 693
+### Printed p. 693
 
 *(The page opens with the tail of the grammar for Rik 2-6, followed by a note on the application of the next three Riks, addressed to Mitra-Varuṇa.)*
 
@@ -14803,7 +14807,7 @@ O Indra and Vāyu! Come to the sacrificer who has pressed the Soma-juice and, ha
 
 **"Niṣkṛtam"** — the Bhashyakara glosses this word as "saṃskṛtam" — that is, consecrated, purified. The authors of the Vedārtha-yatna say it simply means "Soma." **The scholar Geldner** takes it to mean "arranged/put in order," and **Grassmann**
 
-### Page 694
+### Printed p. 694
 
 **takes "niṣkṛta" to mean "a fixed or appointed place."** That is: "niṣkṛta" = "that which has been completely prepared" — this is the right sense. The same sense holds in the Rik "*utā tyaṃ cetasaṃ navaṃ tvaṣṭur devasya niṣkṛtam*" (Rigveda 1-20-6). **Other Riks where "niṣkṛta" occurs:**
 
@@ -14821,7 +14825,7 @@ O Indra and Vāyu! Come to the sacrificer who has pressed the Soma-juice and, ha
 
 **"Dhiyā"** — the Bhashyakara glosses "amunā karmaṇā" — "by this rite." The Nighaṇṭu (Nirukta 2-1-21) lists "dhī" as meaning "action" (karma), which the commentators explain in the sense "perform, sacrifice." The authors of the Vedārtha-yatna say: "with our mindful (manaḥpūrvaka) stotra"; **Geldner**: "as we desire." Skandasvāmin and Veṅkaṭamādhava also give "by this rite." In the Nighaṇṭu "dhī" is listed as a synonym of "prajñā" (understanding), but that sense does not suit the present context. Since Madhuchandas and the others are performing the Agniṣṭoma at this moment, offering Soma to Indra-Vāyu in the morning pressing, "dhiyā" — "by this rite, or through this act, or by performing this act" — is the natural sense.
 
-### Page 695
+### Printed p. 695
 
 **The next triplet, that is, "mitraṃ huve," the sukta's [seventh] Rik, is the first of three Riks concerning Mitra-Varuṇa (the 7th, 8th and 9th Riks of this sukta).** These Riks are applied, at the beginning of the Sattra called Gavāmayana, in the morning-pressing rite of the twenty-fourth day, when Mitra and Varuṇa are praised; they are applied also in the six-day Soma-yaga called Abhiplava-ṣaḍaha. **Āśvalāyana, in the twenty-fourth section of his Shrauta-sutra beginning "hotā-jani...," states the application of the two Riks beginning with "mitra" (Ā. Sū. 7-2);** and he states it again in the section on the Abhiplava and Pṛṣṭhya rites (Ā. Sū. 7-5).
 
@@ -14837,7 +14841,8 @@ O Indra and Vāyu! Come to the sacrificer who has pressed the Soma-juice and, ha
 
 **"Niṣkṛtam"** — here, in the sense of "carefully purified/consummated" (Nirukta 12-7), "niḥ" is used; the word "niḥ" being used with the sense of "carefully purified," in the sense "carried through by no remainder," and the meaning is thus established according to the various usages. **"Niṣkṛta"** is derived from "niḥ" + "kṛta" ("kṛ," to make); the resulting compound is formed by the rule concerning gati-compounds beginning at (Panini 2-2-18), where "kṛ" in the sense of "action" takes "kṛt" affix. Since "niḥ" is an indeclinable used with the root "kṛ" in the sense of "beginning," it is properly usable in the sense of the compound now beginning, "niṣkṛtam" indicating "the appointed place where the offering is begun." **"Makṣu"** — the word "kaḥ" and others, according to their own grammatical class, along with the appropriate preceding or following elements, take the udātta accent — hence "makṣu" carries this accent...
 
-### Page 696 — Sūkta 2, The Seventh Mantra
+### Printed p. 696
+#### Ṛk 7
 
 ---
 
@@ -14861,7 +14866,7 @@ O Indra and Vāyu! Come to the sacrificer who has pressed the Soma-juice and, ha
 
 **Translation:** "In this rite, for the offering of the oblation, I call ('huve') upon Mitra, whose strength is pure ('pūtadakṣam'). Likewise I call upon Varuṇa, called 'riśādasam' — the devourer of the harmful ones (riśānām). What kind of pair are Mitra and Varuṇa? Those who accomplish the rain-bringing rite — 'dhiyam ghṛtācīm' — the rite that causes water (ghṛta) to reach the earth. The word 'mitra' is masculine and takes final-syllable accent by the ordinary noun-accent rule. 'Huve' — from the root 'hve' (to call), with elision of the class-marker affix 'śap' (as usual), and the resulting adjustment in its place."
 
-### Page 697
+### Printed p. 697
 
 *(The grammatical derivation of "pūtadakṣam," "varuṇam," "riśādasam" and "ghṛtācīm" continues here in the same dense sutra-citation register as before — covering the derivation of "riśādasam" from a root meaning "to eat/consume" combined with "riśa" [harm], and the accent-treatment of the compound "ghṛtācī." As with other pages of this density, the specific sutra-numbers are not reproduced verbatim; the overall senses already given in the Sāyaṇa-bhāṣya above — Mitra of pure strength, Varuṇa the devourer of the harmful — are confirmed by this derivation.)*
 
@@ -14875,7 +14880,7 @@ O Indra and Vāyu! Come to the sacrificer who has pressed the Soma-juice and, ha
 
 I invoke, into this rite of sacrifice, the deities Mitra and Varuṇa, that they may partake of the oblation. Among them, Mitra is of surpassing strength; his strength has no equal. Varuṇa is mighty and destroys enemies. Moreover, in bringing about rain, Mitra and Varuṇa possess a particular capability. I invoke such Mitra and Varuṇa into this yajna, as the principal deities [of this Rik].
 
-### Page 698
+### Printed p. 698
 
 **॥ English Translation ॥**
 
@@ -14900,7 +14905,7 @@ I invoke, into this rite of sacrifice, the deities Mitra and Varuṇa, that they
 
 — and so on. **The Bhashyakara, in explaining these Riks, glosses "pūtadakṣa" as: pure strength, power, or capability.** The authors of the Vedārtha-yatna, for this word, take it to mean "mind", and
 
-### Page 699
+### Printed p. 699
 
 **Geldner** takes it in the sense of "purpose." **But the Bhashyakara's sense — "strength," following the Nighaṇṭu (2-9) — is the apt one.** In the Taittiriya Samhita of the Yajurveda (4-7-1) the words "dakṣa" and "bala" stand together; commenting on this, Mahīdhara explains "dakṣa" as skill of the organs of knowledge and "bala" as skill of the organs of action. The word "dakṣa" denotes intellectual power and the word "bala" bodily power.
 
@@ -14925,7 +14930,7 @@ In these and other Ṛks the word also means the power of the intellect. Besides
 - आ नो यज्ञाय तक्षत ऋभुमद्वयः क्रत्वे दक्षाय सुप्रजावतीमिषम् — *ā no yajñāya takṣata ṛbhumadvayaḥ kratve dakṣāya suprajāvatīmiṣam* (Rigveda 1-111-2)
 - अधा ह्यग्ने क्रतोर्भद्रस्य दक्षस्य साधोः — *adhā hyagne kratorbhadrasya dakṣasya sādhoḥ* (Rigveda 4-10-2)
 
-### Page 700
+### Printed p. 700
 
 **Further citations closing the "dakṣa" discussion:** "*pra vaḥ sutāso harayanta pūrṇāḥ kratve dakṣāya harṣayanta pītāḥ*" (Rigveda 4-37-2), and "*tvaṃ no agne adbhuta kratvā dakṣasya maṃhanā*" (Rigveda 5-10-2); likewise Rigveda 5-43-5; 6-16-7; 7-86-6; 8-42-3; 8-48-8; 8-68-4; 9-4-3; 9-16-2; 10-92-10 and others. **In all of these Riks, the word "dakṣa" bears various senses; in the present context, however, it should be understood to mean "resolve" (saṃkalpa) or "purpose" (uddeśa).**
 
@@ -14939,7 +14944,7 @@ In these and other Ṛks the word also means the power of the intellect. Besides
 
 **Skandasvāmin explains it thus:** "*riśat: hiṃsakah, ādaḥ-attā, riśādaḥ. riśāṃ hiṃsakāṇaṃ attā*" — the root "riś" means to harm; those who harm are hurled away, thrown off, that is, destroyed; hence "**riśādasaḥ**" means one who hurls away, destroys, those who inflict harm. Veṅkaṭamādhava explains it in the very same manner, connecting the sense with this compound word.
 
-### Page 701
+### Printed p. 701
 
 **Among Western scholars — Max Müller, Eggling, Grassmann, Hillebrandt** and others — most explain this word to mean "destroyer of enemies" (Destroyer of enemies). **The German scholar Ludwig** does not agree that the word means "destroyer of enemies." He holds that "riśat" may be taken as "a little, a morsel," and the word as "one who eats a little." **But this meaning has not gained acceptance here.** Many other scholars have proposed varied meanings for the word, but since these meanings are drawn merely from etymology, and none of them fits the actual context well, further discussion of them is not useful here.
 
@@ -14955,7 +14960,7 @@ In these and other Ṛks the word also means the power of the intellect. Besides
 
 **"Ghṛtācīm"** — the Bhashyakara has interpreted this word: "*udakaṃ pṛthivīṃ prati yā gamayati sā ghṛtācī*" — that is, "the rite that causes water to reach the earth," on the analogy of "vṛṣṭi" (bringing water down). **The Māthava commentary [Veṅkaṭamādhava]** and others agree with this. The rite whereby, through yajnas performed, one brings water down onto the earth — this rite ("ghṛtācī") is thus glossed. **The Skandasvāmī commentary explains further: "phalasva bhūmiṃ prāsayati yā dhīrvarṣaṇakarma taṃ" — "the rite that carries water (in the form of ghee/rain) to the earth" — through this the two deities, Mitra and Varuṇa, accomplish it, "vṛṣṇyaḥ" [rain-bringing].** Sāyaṇācārya says the same. **Sāyaṇācārya explains** "sphṛta udakaṃ āñcati bhūmiṃ prāsayati yā dhīrvarṣaṇakarma taṃ" — the rite by which water (in the form of the deity's own oblation) is caused to reach the earth — that rite, "ghṛtācī," and that which is accomplished — "vṛṣṭi" — as its result. **Māthava too accepts this sense.** Māthava, in one Brahmana-passage's citation, gives the example: "**mitraṃ vā ahaḥ vāruṇe rātrau. ca ahoratrābhyāṃ hi mitrāvaruṇāhorātrābhyāṃ tu varṣaṇyo**" — Mitra [rules] the day; Varuṇa, the night;
 
-### Page 702
+### Printed p. 702
 
 **by the command of Mitra and Varuṇa, the presiding deities of day and night, Parjanya sends rain.** In the Rigveda too, elsewhere (several citations), it is said that, by the command of Mitra and Varuṇa, Parjanya sends rain onto the earth. In the Nighaṇṭu, "udaka" (water) is included among the hundred words listed as synonyms for water, in which "ghṛta" itself is one.
 
@@ -14970,7 +14975,7 @@ In these and other Ṛks the word also means the power of the intellect. Besides
 
 **"Sādhantā"** — the roots "ṛdh, dāri, uśan" (Uṇādi 1-99[?]) — "ṛdh" means to prosper/flourish, "dāri" means to split/divide, "uś" means to desire — these three roots take the "unan" affix; hence "uśan" [likewise elsewhere in this Rik] takes the same affix. Consequently, this affix, being accentless, shifts the accent to the syllable preceding it, giving the udātta placement seen in the printed text.
 
-### Page 703
+### Printed p. 703
 
 *(This page continues the grammatical derivation of "riśādasam" and "ghṛtācī" in the same extremely dense register as the previous page — working through the roots "riś" (to harm) and "ad" (to eat), the formation of the compound "riśādas," and detailed accent-rules for "ghṛtācī" as a feminine compound of "ghṛta" and "añc." Given the exceptional density of this stretch (continuing directly from the caveated section on the previous page), it is not reproduced line-by-line here; the overall senses already established in the Sāyaṇa-bhāṣya and Viśeṣārtha above — "devourer of the harmful," and "the rain-bringing rite" — are the reliable takeaways.)*
 
@@ -14986,7 +14991,8 @@ In these and other Ṛks the word also means the power of the intellect. Besides
 
 **"Nabhiṣayasyāsiṃvedhya"** (Phit-sutra 3-8) — the exception-rule for words ending in "in-antodātta"-class declension: **"Ghṛtādīnāṃ ca"** (Phit-sutra 3-6) — words of the "ghṛtādi" group take accent on the final syllable — hence "ghṛtāci" is confirmed as final-syllable accented (**ghṛtācī**), matching the accent shown in the printed text.
 
-### Page 704 — Sūkta 2, The Eighth Mantra
+### Printed p. 704
+#### Ṛk 8
 
 ---
 
@@ -15003,7 +15009,7 @@ In these and other Ṛks the word also means the power of the intellect. Besides
 > ऋतेन । मित्रावरुणौ । ऋतऽवृधौ । ऋतऽस्पृशा ।
 > क्रतुम् । बृहन्तम् । आशाथे इति ॥८॥
 
-### Page 705
+### Printed p. 705
 
 **॥ Sāyaṇa-bhāṣyam ॥**
 
@@ -15020,7 +15026,7 @@ In these and other Ṛks the word also means the power of the intellect. Besides
 
 O Mitra and Varuṇa, you two are increasers of truth, and you uphold that truth; you accordingly bestow, without fail, the fruit that truly and certainly follows from this rite. You watch over this great sacrifice we now perform, so that it is duly and completely fulfilled.
 
-### Page 706
+### Printed p. 706
 
 **॥ Prati-padārthaḥ ॥**
 
@@ -15030,7 +15036,7 @@ O Mitra and Varuṇa, you two are increasers of truth, and you uphold that truth
 
 O Mitra and Varuṇa! By your grace you cause rain to fall, so that water is abundantly available in the world; or, you cause dharma or the yajna to flourish, and through that bring about rain upon the earth. Therefore, come now to this great sacrifice we are performing — attended by many ritvijs, furnished with the materials needed for the rite, and thronged with many people amid great festivity — and graciously grant us its fruit.
 
-### Page 707
+### Printed p. 707
 
 **॥ English Translation ॥**
 
@@ -15048,7 +15054,7 @@ In Rik 10-190-1 "ṛta" and "satya" stand as two separate words, so it is clear 
 
 **"Ṛtaspṛśā"** — the Bhashyakara explains this word as meaning "those who cause rain (vṛṣṭi) and are graciously disposed [toward it]"; and Vedic interpreters explain it as "defenders of Dharma" (**defending the Sacred law**). The German scholar Geldner explains it as "fosterers of truth" (**fosterers of truth**).
 
-### Page 708
+### Printed p. 708
 
 **Māthava [Veṅkaṭamādhava] explains "ṛtaspṛśau" as meaning "those who uphold truth."** His sense and Geldner's sense mutually agree. **Therefore, the sense "those who uphold truth" is preferred here as the more suitable reading for "ṛtaspṛśau."**
 
@@ -15062,15 +15068,15 @@ In Rik 10-190-1 "ṛta" and "satya" stand as two separate words, so it is clear 
 
 **"Ṛtaḥ"** — being listed among the "ghṛtādi" group, by the rule "**ghṛtādīnāṃ ca**" (Phit-sutra 3-6), the word takes the udātta accent. **"Mitraś ca varuṇaś ca mitrāvaruṇau"** — a dvandva (copulative) compound, formed by the rule "**cārthe dvandvaḥ**" (Panini 2-2-29[?]). By the rule "**devatādvandve ca**" (Panini 6-3-26[?]) — in a dvandva compound of deity-names, the first member retains its accent — the udātta of "mitra" is retained. **"Na lokavikṣa-prātipadikāṃśasya**" (Panini 6-1.?) causes elision of accent here. **"Mitrāvaruṇau"** — thus formed. **"Ṛtasya vardhayitārau"** — a compound, where "ṛtasya," being the second member of a determinative compound with "vardhaka" ("increaser"), takes the "kṛtya" affix, giving "vṛdha," with the root "spṛś" (to touch) taking "kvip" ("**anyeṣām api dṛśyate**," Panini 6-3-137[?]) elided, retaining its original accent. **In the sandhi-analysis, this becomes "ṛtavṛdhau."** **"Ṛtaspṛśau"** — a similar compound with the affix "kvip" from the root "spṛś" giving "sukāḥ-" ("**susambodhane**," Panini 8-1-19[?]) yielding "ṛtaspṛśā" — both words functioning as the vocative dual. Since these are vocatives, both are treated, by the rule for such formations, as fully accentless in the Saṃhitā.
 
-### Page 709
+### Printed p. 709
 
 *(This entire page continues the Vyākaraṇa-prakriyā for "ṛtāvṛdhau," "ṛtaspṛśā," "mitrāvaruṇau," and related forms in the same extremely dense register — working through accent-retention rules for vocatives adjacent to compounds, and closing with remarks confirming that "ṛtena," "mitrāvaruṇā," and the other words of this Rik carry the accent-patterns already visible in the printed Saṃhitā text. Given the sustained density of this stretch (continuing directly the caveated material from the previous page), it is characterized here rather than translated line-by-line; nothing in it changes the senses already established in the Sāyaṇa-bhāṣya, Pratipadārtha, Bhāvārtha and Viśeṣārtha above.)*
 
-### Page 710
+### Printed p. 710
 
 *(This page continues the extended grammatical discussion from the previous two pages — now focused on "vāṃ mitrāvaruṇā" and the accent-behavior of "ṛtaspṛśā," "mitrāvaruṇā," and similar dual-vocative forms, with detailed citation of Panini and Phit-sutra rules on gaṇa-classification, "avidyamāna-pūrva-padārtha" (bahuvrīhi-type) compounds, and accent-retention. As with the preceding two pages, this is characterized rather than translated line-by-line, given its sustained density; the accent-patterns discussed match what is already visible in the printed Saṃhitā text above and do not alter any of the established senses.)*
 
-### Page 711
+### Printed p. 711
 
 ---
 
@@ -15080,7 +15086,7 @@ In Rik 10-190-1 "ṛta" and "satya" stand as two separate words, so it is clear 
 
 **"Āśāthe"** — means "pervades, extends toward." Following Bhaṭṭabhāskara's own gloss: from "aś" + "īta" [in the sense of "obtaining, reaching"] (Panini 8-2.?[?]), the word "dviktva" [reduplication] applies to roots such as "aś" (to eat/pervade); by "aś + īta = ahnate" ("obtains") (Panini 2-4.?), the form is elided [of a class-affix]. **"Ate adeśaḥ"** (Panini 2-4-80[?]) governs the substitution of "at" for the ending, and the resulting long vowel of the base...
 
-### Page 712 — Sūkta 2, The Ninth and Final Mantra
+### Printed p. 712
 
 ---
 
@@ -15104,7 +15110,7 @@ In Rik 10-190-1 "ṛta" and "satya" stand as two separate words, so it is clear 
 
 **Translation:** "Mitra and Varuṇa, our deities, uphold and increase for our sake both 'dakṣa' (strength) and 'apas' (rite/action). What kind of pair are they? 'Kavī' — the two wise ones. 'Tuvijātau' — born so as to be helpers to many. 'Urukṣayau' — dwelling in a wide space, that is, both established with a broad, stable dwelling-place."
 
-### Page 713
+### Printed p. 713
 
 **॥ Prati-padārthaḥ ॥**
 
@@ -15124,7 +15130,7 @@ These deities Mitra and Varuṇa, whom we are praising, are exceedingly wise; th
 
 **"Tuvijātā"** — "uru" and "tuvi" are words both meaning "many"; since they are read among twelve words meaning "many," the Bhashyakara explains "tuvi" as "many." "Tuvi" carries the sense "**strong or mighty**." Given this sense, the word "tuvijātā" is here explained as meaning "born in the lineage of the strong," or "born of mighty parents" (**Born of strong**
 
-### Page 714
+### Printed p. 714
 
  **race)" — this sense is the apt one. Geldner** takes the same sense; the Bhashyakara has explained following Yāska's Nighaṇṭu, and so the sense he gives is not so apt here.
 
@@ -15142,7 +15148,7 @@ These deities Mitra and Varuṇa, whom we are praising, are exceedingly wise; th
 
 **"Uru" + "tuvi"** — Yāska's Nirukta (3-1-1-3) states this word "tuvi" among words meaning "many"; many rishis in similar contexts have used "tuvijāta" as a compound meaning "born to help many." "**Tuvīnāṃ jātaḥ = tuvijātaḥ**" — a genitive compound, resolving by regular sandhi rules, and the compound takes its accent on the final syllable.
 
-### Page 715
+### Printed p. 715
 
 **"Asyeti"** — from the root meaning "to obtain a fruit through an action," a formation results; that is, "apas" (work) here means the action whose fruit is obtainable through the deed performed. **"Apasa kartryāyāṃ"** (Uṇādi 4-646) — the affix "asun" gives "apas," meaning "work" in general. Since the root here means "to perform, to be diligent in an action," the affix produces the accent seen in the printed text — hence "**apasasyāre**" (Rigveda Samhita 6-69-1), reading "apas" in this same sense.
 

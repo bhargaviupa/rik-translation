@@ -1,0 +1,34 @@
+unit	kind	before	after
+1.51.1.2	NOTE count	two NOTEs in one unit	one NOTE (merged)
+1.51.1.2	NOTE count	second NOTE on cited rules	removed (merged into first)
+1.51.2.1	wrong attachment	abandoned him, who were friends	the gods, who were friends, abandoned (no object in the quoted text)
+1.51.2.3	wording	NOTE on संभक्तौ	NOTE also points to the unit's own gloss of this verb in 2.1
+1.51.2.4	citation	⟦क्तिच⟧	⟦क्तिच्⟧ (as the unit has it)
+1.51.2.5	citation	"⟦सुक्⟧ up to ⟦जसे⟧" (own division of fused rule, wrong letters)	rule cited only
+1.51.4.1	wrong attachment	your own dwelling-place (स्वकीय not tied to Indra)	one's own dwelling-place
+1.51.5.3	citation	in the sense of ⟦मत्व⟧ (truncated)	⟦मत्वर्थीय⟧ cited whole
+1.51.5.5	wording	whole clause in ⟦⟧ untranslated	clause given an English frame
+1.51.7.2	dropped	statement cited, its content (purpose: removal of the कृत् accent) not rendered	content of the statement rendered
+1.51.7.2	wrong sense	he attains (own guess for the misprinted word)	he ⟦राप्नोति⟧, becomes prosperous (only the unit's gloss समृद्धो भवति rendered)
+1.51.8.4	dropped	root with sense left in citation, no sense given	senses given as in 1.51.6.2
+1.51.8.4	NOTE wording	⟦संराद्धयोः⟧	⟦संराद्ध⟧
+1.51.8.5	dropped	fused ⟦व्यत्ययेनाद्युदात्तत्वम्⟧ untranslated; the alternative cited without rendering	high pitch on the first by ⟦व्यत्ययेन⟧; alternative rendered as in 13.6 with NOTE kept
+1.51.8.6	wording	⟦कान्ति⟧ left unrendered	wish (the unit itself says कान्तिश्चाभिलाषः in 1.51.12.3)
+1.51.8.6	NOTE wording	NOTE on कान्ति, दीप्ति	answered by the unit (12.3, 15.1/15.3 राजमानाय); NOTE shortened
+1.51.9.1	dropped	अपि dropped (वृद्धस्यापि)	even though
+1.51.9.2	dropped	fused ⟦व्यत्ययेनाद्युदात्तत्वम्⟧ untranslated	high pitch on the first by ⟦व्यत्ययेन⟧
+1.51.9.2	wrong sense	of ⟦स्तौतेर्बहुलवचनात्⟧ ... no prefix (own word "prefix", garbled construction)	construction restored; no "prefix"
+1.51.9.2	dropped	whole clause in ⟦⟧ untranslated	clause rendered in English
+1.51.10.1	wrong attachment	his own sharpness	its own sharpness (स्व of the strength)
+1.51.10.3	wrong sense	sense left in citation + NOTE	wish (unit: कान्तिश्चाभिलाषः 12.3; उशने कामयमाने 11.1); NOTE removed
+1.51.11.2	wording	⟦कान्ति⟧ left unrendered	wish
+1.51.11.2	NOTE wording	NOTE on कान्ति	answered by the unit (12.3)
+1.51.11.2	wording	whole phrase in ⟦⟧ after "In the sense of the state"	as in 1.51.1.5
+1.51.11.2	dropped	⟦विभक्तेः आङादेशः⟧ cited, not rendered	substitute आङ for the case ending
+1.51.12.3	dropped	root senses not given; clause cited whole	senses given; clause rendered as in 1.51.1.4
+1.51.12.3	dropped	root senses not given	senses given
+1.51.12.4	wording	term cited only	high pitch on the end of the root
+1.51.13.2	wrong attachment	the king pleased (परितुष्टः is Indra)	Indra pleased
+1.51.13.6	dropped	fused ⟦व्यत्ययेनाद्युदात्तत्वम्⟧ untranslated	high pitch on the first by ⟦व्यत्ययेन⟧
+1.51.14.2	dropped	whole phrase in ⟦⟧ untranslated	substitute चिण for च्लेः
+1.51.15.1	wrong sense	unfailing (near-synonym for अवितथ)	not false

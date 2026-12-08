@@ -15,3 +15,11 @@ def carry(md, vol):
     sec = section(vol)
     if not sec or re.search(r'(?m)^## Table of Contents\s*$', md): return md
     return sec + '\n' + md
+
+def strip(md):
+    """The contents section out of the cleaned text: the builders set it aside (section() above) and print it once, in the front pages; left in the text it printed a second time as a chapter."""
+    lines = md.split('\n')
+    s = next((i for i, l in enumerate(lines) if l.strip() == '## Table of Contents'), None)
+    if s is None: return md
+    e = next((i for i in range(s + 1, len(lines)) if re.match(r'## ', lines[i]) or lines[i].strip() == '---'), len(lines))
+    return '\n'.join(lines[:s] + lines[e:])

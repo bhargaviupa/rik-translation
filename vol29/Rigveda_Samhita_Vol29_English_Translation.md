@@ -388,21 +388,7 @@ Explanation of the Ṛk ⟦ಪ್ರೈತೇ ವದಂತು⟧. — p. 1007
 
 ### Printed p. 1
 
-Invocation verses:
-
-वागीशाद्याः सुमनसः सर्वार्थानामुपक्रमे । (*vāgīśādyāḥ sumanasaḥ sarvārthānāmupakrame |*)
-यं नत्वा कृतकृत्याः स्युस्तं नमामि गजाननं ॥ (*yaṃ natvā kṛtakṛtyāḥ syustaṃ namāmi gajānanaṃ ‖*)
-
-यस्य निश्यसितं वेदा यो वेदेभ्योखिलं जगत् । (*yasya niśyasitaṃ vedā yo vedebhyokhilaṃ jagat |*)
-निर्ममे तमहं वंदे विद्यातीर्थमहेश्वरं ॥ (*nirmame tamahaṃ vaṃde vidyātīrthamaheśvaraṃ ‖*)
-
-वेदः शिवः शिवो वेदो वेदाध्याया सदाशिवः । (*vedaḥ śivaḥ śivo vedo vedādhyāyā sadāśivaḥ |*)
-तस्मात्सर्वप्रयत्नेन वेदमेव सदा जपेत् ॥ (*tasmātsarvaprayatnena vedameva sadā japet ‖*)
-
-प्राज्ञः श्रीसायणाचार्यो वाख्याय चरनेऽष्टके । (*prājñaḥ śrīsāyaṇācāryo vākhyāya carane 'ṣṭake |*)
-स्पुटं द्वितीयमध्यायं तृतीयं वक्तुमुद्यतः ॥ (*spuṭaṃ dvitīyamadhyāyaṃ tṛtīyaṃ vaktumudyataḥ ‖*)
-
-Ṛgveda-saṃhitā with the Bhāṣya of Sāyaṇa. Part 29.
+Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 29.
 
 In the eighth Aṣṭaka, the third Adhyāya.
 

@@ -48,3 +48,5 @@
   - (1-8-59-5) → (1-859-5) (Kannada ೧-೮೫೯-೫ printed (1-859-5); impossible sūkta, print followed)
   - (6-71-1, 2) → (6-711, 2) (Kannada ೬-೭೧೧, ೨ printed (6-711, 2); impossible, print followed)
   - Ṛk 10-72-7 → Ṛk 11-72-7 (Kannada ೧೧-೭೨-೭ printed (11-72-7); Maṇḍala 11 impossible, print followed)
+
+- 2026-12-05 — tools/rv/normalize_opening.py: 5 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

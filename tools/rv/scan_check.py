@@ -18,7 +18,7 @@ def check(vol, first, last, offset=12):
         f = os.path.join(d, f'p{pg:04d}.md')
         if not os.path.exists(f) or not os.path.getsize(f): bad.append(f'{pg}: file missing or empty'); continue
         t = open(f, encoding='utf8').read(); head = t.split('\n')[0]; n = t.count('[?]'); q += n
-        nums = [int(x.translate(KD)) for x in re.findall(r'(?<![0-9೦-೯])[0-9೦-೯]{1,3}(?![0-9೦-೯])', head)]
+        nums = [int(x.translate(KD)) for x in re.findall(r'(?<![0-9೦-೯])[0-9೦-೯]{1,4}(?![0-9೦-೯])', head)]
         want = pg - offset
         if head.startswith('<!--'): print(f'note {pg}: no running head ({head[:40]})')
         elif want not in nums: bad.append(f'{pg}: head has {nums}, expected {want}: {head[:60]}')

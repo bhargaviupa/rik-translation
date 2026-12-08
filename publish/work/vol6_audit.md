@@ -2,601 +2,772 @@
 
 - **removed (trailing progress note)** (draft line 0): 
 - **removed (draft header / contents table)** (draft line 1): # Rigveda Samhita — Volume 6 (English Translation)
-- **removed (draft header / contents table)** (draft line 3): **Source:** `Rig_Vol6.pdf` (638 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 6**, "Prathamāṣṭakadalli aidaneya adhyāyavu" — the **Fifth Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas…
-- **removed (draft header / contents table)** (draft line 5): **Relation to earlier volumes:** a direct continuation of Volume 5 (Sūktas 47–61, the Fourth Adhyāya). All conventions of Volumes 1–5 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page…
-- **removed (draft header / contents table)** (draft line 7): **Page numbering:** printed page 1 = PDF page 19 (the title page of the Fifth Adhyāya, "Prathamāṣṭake pañcamo 'dhyāyaḥ", with the heading of Sūkta 62); PDF 20 = printed 2, PDF 21 = printed 3. So **printed page = PDF page − 18** (checked on …
-- **removed (draft header / contents table)** (draft line 9): **Table of contents (as read from PDF pp. 12–17, at 130 dpi; page numbers are the printed Kannada numerals — treat as approximate):**
-- **removed (draft header / contents table)** (draft line 11): | Sūkta | Opening words (as printed) | First printed page | |---|---|---| | 62 | *pra manmahe* [?] | 1 | | 63 | *tvaṃ mahān asi* | 61 | | 64 | *vṛṣṇe śardhāya* | 95 | | 65 | *paśvā na tāyum* | 156 | | 66 | *rayir na citrā* | 180 | | 67 | *v…
-- **removed (draft header / contents table)** (draft line 33): *(Sūkta numbers and opening words were read from the contents block in Kannada script at 130 dpi, and checked against the Vol. 5 sequence — Vol. 5 ended with Sūkta 61. The Sanskrit opening words are my reading of the Kannada-script contents…
-- **removed (draft header / contents table)** (draft line 35): **Key to abbreviations (PDF 16, as read; the Kannada-script abbreviations are given in IAST with the work's name):**
-- **removed (draft header / contents table)** (draft line 37): | Abbreviation | Work (Sanskrit as printed; Devanagari / IAST / English) | |---|---| | Atha. Saṃ. / Atha. Ve. | अथर्ववेदसंहिता / *atharvavedasaṃhitā* — the Atharvaveda Saṃhitā | | Āpa. Sū. | आपस्तम्बश्रौतसूत्र / *āpastambaśrautasūtra* — Āpa…
-- **removed (draft header / contents table)** (draft line 72): *(The abbreviations are taken over from Volume 5 and are to be checked against the key on PDF 18 of this volume when the first citation needing it is met.)*
-- **removed (working remark)** (draft line 711): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 719): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
-- **removed (working remark)** (draft line 755): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 778): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2"; at the foot the signature mark "VI 3".)*
-- **removed (working remark)** (draft line 800): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 808): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
-- **removed (working remark)** (draft line 838): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 856): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
-- **removed (working remark)** (draft line 874): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 891): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
-- **removed (working remark)** (draft line 910): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 933): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
-- **removed (working remark)** (draft line 956): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 964): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
-- **removed (working remark)** (draft line 994): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1020): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
-- **removed (working remark)** (draft line 1035): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1052): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
-- **removed (working remark)** (draft line 1075): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1099): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3" as printed; at the foot the signature mark "VI 4".)*
-- **removed (working remark)** (draft line 1115): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1134): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
-- **removed (working remark)** (draft line 1157): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1181): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
-- **removed (working remark)** (draft line 1195): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1214): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
-- **removed (working remark)** (draft line 1237): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1261): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
-- **removed (working remark)** (draft line 1278): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1301): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
-- **removed (working remark)** (draft line 1328): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
-- **removed (working remark)** (draft line 1342): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
-- **removed (working remark)** (draft line 1375): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1401): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga [?]" as read.)*
-- **removed (working remark)** (draft line 1424): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1441): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4"; at the foot the signature mark "VI 5".)*
-- **removed (working remark)** (draft line 1449): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1479): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
-- **removed (working remark)** (draft line 1501): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1517): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
-- **removed (working remark)** (draft line 1525): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1555): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
-- **removed (working remark)** (draft line 1581): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1599): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
-- **removed (working remark)** (draft line 1607): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1635): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
-- **removed (working remark)** (draft line 1658): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1672): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
-- **removed (working remark)** (draft line 1700): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1717): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
-- **removed (working remark)** (draft line 1737): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1763): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5"; at the foot the signature mark "VI 6".)*
-- **removed (working remark)** (draft line 1779): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1799): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
-- **removed (working remark)** (draft line 1809): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1833): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
-- **removed (working remark)** (draft line 1856): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1878): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
-- **removed (working remark)** (draft line 1893): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1917): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
-- **removed (working remark)** (draft line 1944): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1960): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
-- **removed (working remark)** (draft line 1968): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 1996): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
-- **removed (working remark)** (draft line 2018): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
-- **removed (working remark)** (draft line 2033): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
-- **removed (working remark)** (draft line 2059): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2093): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6"; at the foot the signature mark "VI 7".)*
-- **removed (working remark)** (draft line 2109): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2130): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
-- **removed (working remark)** (draft line 2140): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2168): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
-- **removed (working remark)** (draft line 2186): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2206): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
-- **removed (working remark)** (draft line 2222): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2237): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
-- **removed (working remark)** (draft line 2267): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2289): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
-- **removed (working remark)** (draft line 2301): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2333): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
-- **removed (working remark)** (draft line 2359): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2375): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
-- **removed (working remark)** (draft line 2399): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2422): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6"; at the foot the signature mark "VI 8".)*
-- **removed (working remark)** (draft line 2445): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2453): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
-- **removed (working remark)** (draft line 2485): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2513): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
-- **removed (working remark)** (draft line 2528): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2538): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
-- **removed (working remark)** (draft line 2568): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2594): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
-- **removed (working remark)** (draft line 2609): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2624): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
-- **removed (working remark)** (draft line 2648): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2675): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
-- **removed (working remark)** (draft line 2691): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2699): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
-- **removed (working remark)** (draft line 2727): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2753): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7"; at the foot the signature mark "VI 9".)*
-- **removed (working remark)** (draft line 2768): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2792): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
-- **removed (working remark)** (draft line 2813): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2832): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7"; the print has ೨ for the aṣṭaka numeral.)*
-- **removed (working remark)** (draft line 2845): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2864): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
-- **removed (working remark)** (draft line 2887): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2905): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
-- **removed (working remark)** (draft line 2920): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2930): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (draft header / contents table)** (draft line 3): ## Preface (Pīṭhike)
+- **removed (draft header / contents table)** (draft line 5): When the sūktas or ṛks of the Ṛgveda are recited in the performance of sacrificial and other rites, and in the rites such as marriage prescribed in the Gṛhya-sūtras, it is the practice handed down from the time of the seers to state first t…
+- **removed (draft header / contents table)** (draft line 7): As regards the deities, the same arrangement applies. That is, a sūkta ordinarily has one deity; or else different ṛks of a single sūkta have different deities, and there are many sūktas addressed to one and the same deity. Among the deitie…
+- **removed (draft header / contents table)** (draft line 9): अचेतनेऽर्थबंधनादिति । ओषधे त्रायस्वैनं, शृणोत ग्रावाण इत्यादावचेतने द्रव्ये चेतनोचितरक्षणश्रवणाद्यर्थं बध्नाति । स चायुक्तः । नन्वभिमानिव्यपदेश इति वैयासिकशास्त्रे सूत्रितत्वादोषध्याद्यभिमानिचेतनदेवतात्र निवक्ष्यतां ॥ (*acetane 'rthabaṃdhan…
+- **removed (draft header / contents table)** (draft line 11): That is, in the ṛks that speak of inanimate things such as the herb and the pressing stone, those inanimate things themselves are not addressed; the presiding deities of those things are praised. Example: when the herb is addressed, it is n…
+- **removed (draft header / contents table)** (draft line 13): ### Printed p. ii
+- **removed (draft header / contents table)** (draft line 15): for other things; so he explains. Some raise the objection that deities such as Agni and the Maruts are likewise inanimate. Not only does the above explanation apply to this objection too, but it is also noteworthy that the Vedāntins say th…
+- **removed (draft header / contents table)** (draft line 17): अग्निः पृथिवीस्थानो वायुर्वेंद्रो वांतरिक्षस्थानः सूर्यो द्युस्थानः । तासां महाभाग्यादेकैकस्या अपि बहूनि नामधेयानि भवंति । अपि ना कर्मपृथक्त्वाद्यथा होताध्वर्युर्ब्रह्मोद्गातेत्यस्य एकस्य सतः । अपि ना पृथगेव स्युः पृथग्नि स्तुतयो भवंति ॥ (*…
+- **removed (draft header / contents table)** (draft line 19): The chief purport is this: although Agni, Indra and Āditya are praised as distinct deities, Agni on the earth, Vāyu or Indra in the atmosphere, and Āditya or Sūrya in heaven, yet, just as in the sacrificial act the officiating priests calle…
+- **removed (draft header / contents table)** (draft line 21): Yaska, in the Daivata-kanada of his Nirukta asserts that there are; in the Veda three divinities. Agni on the earth ; Vayu or Indra, in the sky ; and Surya (Sun) in heaven ; of each of whom there are many appellations expressive of his grea…
+- **removed (draft header / contents table)** (draft line 36): ### Printed p. iii
+- **removed (draft header / contents table)** (draft line 38): underlying them all. It is not the rain or lightning that is worshipped, but the Deity or the Divine power that rules them and this Divine Power is designated by the Vedic Rishis as Parjanya. The fire that we see before us and which is so u…
+- **removed (draft header / contents table)** (draft line 57): On the metre we have spoken earlier. Praising the deities and singing their qualities with metrical ṛks and mantras is more delightful than praising them with sentences in prose, and it is a means of expressing fully the devotion in the min…
+- **removed (draft header / contents table)** (draft line 59): I wish to say a word or two about the viniyoga. When a particular deity is praised, reciting the ṛks that relate to that deity is what is called viniyoga. In this order of application there is a regular method. For example: in a sacrifice, …
+- **removed (draft header / contents table)** (draft line 61): ### Printed p. iv
+- **removed (draft header / contents table)** (draft line 63): Mantras of this kind are called निवित् (*nivit*) or निविद्वान (*nividvāna*). Then, at the invocation, one ṛk addressed to Agni is recited; it is called the पुरोनुवाक्या (*puronuvākyā*) mantra. Having invoked the deity with this पुरोनुवाक्या…
+- **removed (draft header / contents table)** (draft line 65): In the domestic (gṛhya) rites, that is, in marriage and similar rites, the students of the respective śākhās must recite, on the respective occasions, the mantras suited to the respective rites, according to the rule stated in the Gṛhya-sūt…
+- **removed (draft header / contents table)** (draft line 67): ### Printed p. v
+- **removed (draft header / contents table)** (draft line 69): Besides these, in rites done for desired ends, in hostile (ābhicārika) rites, and in worship of deities and the like, the mantras addressed to the respective deities are to be recited according to the occasion. For all such rites no specifi…
+- **removed (draft header / contents table)** (draft line 71): The mantras used in the Śrauta rites such as sacrifices are addressed to the respective deities, and their meaning accords with the rite. In the domestic rites too it is the same; but in certain rites of non-ancient origin and in worship of…
+- **removed (draft header / contents table)** (draft line 73): केतुं कृष्णन्न केतवे पेशोमर्या अपेशसे । समुषद्भिरजायथाः ॥ (*ketuṃ kṛṣṇanna ketave peśomaryā apeśase | samuṣadbhirajāyathāḥ ‖*)
+- **removed (draft header / contents table)** (draft line 75): although the word केतु (*ketu*) is recited, the word केतु (*ketu*) there has the meaning "action" or "intelligence" (प्रज्ञा (*prajñā*)), and is not the planet Ketu; the same rule applies to the other planets. With regard to the gods Rāma, …
+- **removed (draft header / contents table)** (draft line 77): या गुंगूर्यासिनीवाली या राका या सरस्वती । इंद्राणीमह्व ऊतये वरुणानीं स्वस्तये ॥ (*yā guṃgūryāsinīvālī yā rākā yā sarasvatī | iṃdrāṇīmahva ūtaye varuṇānīṃ svastaye ‖*) (Ṛ. Saṃ. 2-32-8)
+- **removed (draft header / contents table)** (draft line 80): For this ṛk the deity is given as लिंगोक्तदेवताः (*liṃgoktadevatāḥ*); here "stated in the linga" means the female deities mentioned in this ṛk: Gungū, Sinīvālī, Rākā, Sarasvatī, Indrāṇī and Varuṇānī. लिंगोक्त (*liṃgokta*) has the general se…
+- **removed (draft header / contents table)** (draft line 82): ### Printed p. vi
+- **removed (draft header / contents table)** (draft line 84): To publish such a Ṛgveda-saṃhitā, extremely ancient, extremely profound, extremely vast, the foundation of all the śāstras, in simple Kannada together with a critical translation, is not an easy task. Yet with the weighty aim that through s…
+- **removed (draft header / contents table)** (draft line 86): Mysore Virodhi year, Puṣya Śuddha Ekādaśī, Friday 30-12-1949 Translator H. P. Venkata Rao Āsthāna Mahāvidvān
+- **removed (draft header / contents table)** (draft line 93): ---
+- **removed (draft header / contents table)** (draft line 96): **Source:** `Rig_Vol6.pdf` (638 PDF pages, scanned) — *Sāyaṇa-bhāṣya-sahitā Ṛgveda-saṃhitā* with Kannada rendering, **Bhāga (Part) 6**, "Prathamāṣṭakadalli aidaneya adhyāyavu" — the **Fifth Adhyāya of the First Aṣṭaka**, Maṇḍala 1, **Sūktas…
+- **removed (draft header / contents table)** (draft line 98): **Relation to earlier volumes:** a direct continuation of Volume 5 (Sūktas 47–61, the Fourth Adhyāya). All conventions of Volumes 1–5 carry over unchanged (see `CLAUDE.md`): three-layer Sanskrit (Devanagari + IAST + English), view each page…
+- **removed (draft header / contents table)** (draft line 100): **Page numbering:** printed page 1 = PDF page 19 (the title page of the Fifth Adhyāya, "Prathamāṣṭake pañcamo 'dhyāyaḥ", with the heading of Sūkta 62); PDF 20 = printed 2, PDF 21 = printed 3. So **printed page = PDF page − 18** (checked on …
+- **removed (draft header / contents table)** (draft line 102): **Table of contents (as read from PDF pp. 12–17, at 130 dpi; page numbers are the printed Kannada numerals — treat as approximate):**
+- **removed (draft header / contents table)** (draft line 104): | Sūkta | Opening words (as printed) | First printed page | |---|---|---| | 62 | *pra manmahe* [?] | 1 | | 63 | *tvaṃ mahān asi* | 61 | | 64 | *vṛṣṇe śardhāya* | 95 | | 65 | *paśvā na tāyum* | 156 | | 66 | *rayir na citrā* | 180 | | 67 | *v…
+- **removed (draft header / contents table)** (draft line 126): *(Sūkta numbers and opening words were read from the contents block in Kannada script at 130 dpi, and checked against the Vol. 5 sequence — Vol. 5 ended with Sūkta 61. The Sanskrit opening words are my reading of the Kannada-script contents…
+- **removed (draft header / contents table)** (draft line 128): **Key to abbreviations (PDF 16, as read; the Kannada-script abbreviations are given in IAST with the work's name):**
+- **removed (draft header / contents table)** (draft line 130): | Abbreviation | Work (Sanskrit as printed; Devanagari / IAST / English) | |---|---| | Atha. Saṃ. / Atha. Ve. | अथर्ववेदसंहिता / *atharvavedasaṃhitā* — the Atharvaveda Saṃhitā | | Āpa. Sū. | आपस्तम्बश्रौतसूत्र / *āpastambaśrautasūtra* — Āpa…
+- **removed (draft header / contents table)** (draft line 165): *(The abbreviations are taken over from Volume 5 and are to be checked against the key on PDF 18 of this volume when the first citation needing it is met.)*
+- **removed (draft header / contents table)** (draft line 167): ## Table of Contents
+- **removed (draft header / contents table)** (draft line 169): ### The fifth adhyāya in the first aṣṭaka
+- **removed (draft header / contents table)** (draft line 171): ### Sūktas 62–80 of the first maṇḍala
+- **removed (draft header / contents table)** (draft line 173): **62 — The sixty-second sūkta, beginning ⟦ಪ್ರಮನ್ಮಹೇ⟧** — p. 1
+- **removed (draft header / contents table)** (draft line 175): The application (viniyoga) of the sūkta — p. 1
+- **removed (draft header / contents table)** (draft line 177): The ṛṣi, deities and metres — p. 2
+- **removed (draft header / contents table)** (draft line 179): How the asuras called Paṇis stole the cows of the gods and hid them
+- **removed (draft header / contents table)** (draft line 181): How Saramā, the divine bitch, searched for them and reported; the conversation between Saramā and the Paṇis; matters concerning the Paṇis, etc. — p. 15
+- **removed (draft header / contents table)** (draft line 183): The ṛks in which the word ⟦ಪಣಿ⟧ is read, etc. — p. 18
+- **removed (draft header / contents table)** (draft line 185): Matters concerning the seven ṛṣis — p. 23
+- **removed (draft header / contents table)** (draft line 187): Explanation of the words ⟦ನವಗ್ಯ⟧ and ⟦ದಶಗ್ಯ⟧, etc.; explanation of the meaning and rendering of the word ⟦ಅಯಾಸ್ಯ⟧, etc. — p. 37
+- **removed (draft header / contents table)** (draft line 189): Matters concerning Nodhā Gotama — p. 59
+- **removed (draft header / contents table)** (draft line 191): The sixty-third sūkta, beginning ⟦ತ್ವಂ ಮಹಾನ್⟧ — the application (viniyoga) of the sūkta — p. 61
+- **removed (draft header / contents table)** (draft line 193): The ṛṣi, deities and metres — p. 62
+- **removed (draft header / contents table)** (draft line 195): The vehicles and so on of the various deities — p. 68
+- **removed (draft header / contents table)** (draft line 197): Matters concerning the asura called Śuṣṇa — p. 72
+- **removed (draft header / contents table)** (draft line 199): Explanation of the meaning of the word ⟦ಸ್ವರ್ಮಾಳ್ಛೇ⟧, etc. — p. 82
+- **removed (draft header / contents table)** (draft line 201): **64 — The sixty-fourth sūkta, beginning ⟦ವೃಷ್ಟೇ ಶರ್ಧಾಯ⟧** — p. 95
+- **removed (draft header / contents table)** (draft line 203): The application (viniyoga) of the sūkta, etc. — p. 95
+- **removed (draft header / contents table)** (draft line 205): The ṛṣi, deities and metres — p. 96
+- **removed (draft header / contents table)** (draft line 207): Discussion of the Marut deities being sons of Rudra — p. 102
+- **removed (draft header / contents table)** (draft line 209): The special application (viniyoga) of the ṛk ⟦ಪಿನ್ನಂತ್ಯಪೋ ಮರುತಃ⟧ — p. 116
+- **removed (draft header / contents table)** (draft line 211): Explanation of the word ⟦ವಾಜಿ⟧, etc. — p. 117
+- **removed (draft header / contents table)** (draft line 213): Explanation of the words ⟦ಪೃಷತೀ⟧ and ⟦ಅಹಿಮನ್ಯವಃ⟧, etc. — p. 125
+- **removed (draft header / contents table)** (draft line 215): Explanation of the words ⟦ವಿರಪ್ಪಿನಃ⟧, ⟦ವೃಷಖಾದಯಃ⟧, ⟦ಗಭಸ್ತ್ಯೋ⟧, etc. — p. 132
+- **removed (draft header / contents table)** (draft line 217): Explanation of the word ⟦ಹಿರಣ್ಯಯೇಭಿಃ⟧, etc. — p. 136
+- **removed (draft header / contents table)** (draft line 219): Discussion of the word ⟦ಹಿಮ⟧ having the meaning 'year' — p. 148
+- **removed (draft header / contents table)** (draft line 221): **65 — The sixty-fifth sūkta, beginning ⟦ಪಶ್ವಾ ನ ತಾಯುಂ⟧** — p. 156
+- **removed (draft header / contents table)** (draft line 223): The application (viniyoga) and the ṛṣi, deities and metres — p. 156
+- **removed (draft header / contents table)** (draft line 225): How Agni entered the waters and remained hidden — p. 159
+- **removed (draft header / contents table)** (draft line 227): Explanation of the meaning of the word ⟦ರಣ್ಣಾ⟧ — p. 168
+- **removed (draft header / contents table)** (draft line 229): The idea that Soma is the king of plants — p. 177
+- **removed (draft header / contents table)** (draft line 231): **66 — The sixty-sixth sūkta, beginning ⟦ರಯಿರ್ನ ಚಿತ್ರಾ⟧** — p. 180
+- **removed (draft header / contents table)** (draft line 233): The application (viniyoga) and the ṛṣi, deities and metres — p. 180
+- **removed (draft header / contents table)** (draft line 235): Explanation of the meaning of the words ⟦ಆಯುರ್ನ ಪ್ರಾಣಃ⟧ — p. 182
+- **removed (draft header / contents table)** (draft line 237): Explanation of the meaning of the word ⟦ಪುತ್ರ⟧, etc. — p. 183
+- **removed (draft header / contents table)** (draft line 239): Explanation of the meaning of the word ⟦ದುರೋಕಶೋಚಿಃ⟧, etc. — p. 191
+- **removed (draft header / contents table)** (draft line 241): How Agni becomes the husband of the maiden at the time of marriage — p. 196
+- **removed (draft header / contents table)** (draft line 243): Derivation of the form of the word ⟦ವಸತಿ⟧, etc. — p. 201
+- **removed (draft header / contents table)** (draft line 245): **67 — The sixty-seventh sūkta, beginning ⟦ವನೇಷು ಜಾಯುಃ⟧** — p. 204
+- **removed (draft header / contents table)** (draft line 247): The application (viniyoga), the ṛṣi, deities and metres, etc. — p. 204
+- **removed (draft header / contents table)** (draft line 249): Explanation of the meaning of the word ⟦ಹವ್ಯವಾಟ್⟧ — p. 206
+- **removed (draft header / contents table)** (draft line 251): Explanation of the word ⟦ಚಿತ್ತಿ⟧, etc. — p. 220
+- **removed (draft header / contents table)** (draft line 253): **68 — The sixty-eighth sūkta, beginning ⟦ಶ್ರೀಣನ್ನುಪ⟧** — p. 222
+- **removed (draft header / contents table)** (draft line 255): The application (viniyoga), the ṛṣi, deities and metres, etc. — p. 222
+- **removed (draft header / contents table)** (draft line 257): Explanation of the words ⟦ಭುರಣ್ಯುಃ⟧ and ⟦ಊರ್ಣೋತ್⟧ — p. 224
+- **removed (draft header / contents table)** (draft line 259): Explanation of the word ⟦ವಿಶ್ವಾಯು⟧ — p. 230
+- **removed (draft header / contents table)** (draft line 261): Explanation of the meaning of the word ⟦ಪುತ್ರ⟧, etc. — p. 238
+- **removed (draft header / contents table)** (draft line 263): **69 — The sixty-ninth sūkta, beginning ⟦ಶುಕ್ರಃ ಶುಶುಕ್ವಾನ್⟧** — p. 240
+- **removed (draft header / contents table)** (draft line 265): The ṛṣi, deities and metres of the sūkta, the application (viniyoga), etc. — p. 240
+- **removed (draft header / contents table)** (draft line 267): Explanation of the words ⟦ಉಸ್ರಃ⟧, ⟦ಚಿಕೇತತ್⟧, etc. — p. 258
+- **removed (draft header / contents table)** (draft line 269): **70 — The seventieth sūkta, beginning ⟦ವನೇಮ ಪೂರ್ವೀಃ⟧** — p. 260
+- **removed (draft header / contents table)** (draft line 271): The ṛṣi, deities and metres of the sūkta, the application (viniyoga), etc. — p. 260
+- **removed (draft header / contents table)** (draft line 273): Explanation of the words ⟦ಪೂರ್ವೀಃ⟧, ⟦ಮನೀಷಾ⟧, etc. — p. 262
+- **removed (draft header / contents table)** (draft line 275): Discussion of the meaning of the word ⟦ಕ್ಷಪಾ⟧ — p. 269
+- **removed (draft header / contents table)** (draft line 277): Explanation of the meaning of the words beginning with ⟦ಋತಪ್ರವೀತಂ⟧ — p. 273
+- **removed (draft header / contents table)** (draft line 279): Discussion of the meaning of the word ⟦ವೇದಸ್⟧ — p. 277
+- **removed (draft header / contents table)** (draft line 281): Explanation of the meaning of the word ⟦ಗೃಧ್ನು⟧, etc. — p. 280
+- **removed (draft header / contents table)** (draft line 283): **71 — The seventy-first sūkta, beginning ⟦ಉಪ ಪ್ರ ಜಿನ್ವನ್⟧** — p. 282
+- **removed (draft header / contents table)** (draft line 285): The application (viniyoga) of the sūkta — p. 282
+- **removed (draft header / contents table)** (draft line 287): The ṛṣi, deities and metres — p. 283
+- **removed (draft header / contents table)** (draft line 289): Explanation of the words ⟦ಸನೀಳಾಃ⟧, ⟦ಸ್ವಸಾರಃ⟧, ⟦ಜನಯಃ⟧, ⟦ಜಿನ್ವನ್⟧ and others — p. 286
+- **removed (draft header / contents table)** (draft line 291): Explanation of the words ⟦ದೃಢಾ⟧, ⟦ವೀಳು⟧, ⟦ಕೇತು⟧, etc. — p. 290
+- **removed (draft header / contents table)** (draft line 293): Explanation of the meaning of the word ⟦ಮಾತರಿಶ್ವಾ⟧ and how he saw Agni — p. 300
+- **removed (draft header / contents table)** (draft line 295): Explanation of the meaning of the word ⟦ಜೇನ್ಯಃ⟧ — p. 300
+- **removed (draft header / contents table)** (draft line 297): Discussion of the meaning of the word ⟦ದ್ವಿಬರ್ಹ⟧, etc. — p. 312
+- **removed (draft header / contents table)** (draft line 299): Explanation of the meaning of the words ⟦ಪೃಕ್ಷಃ⟧, ⟦ಜಾಮಿಭಿಃ⟧, ⟦ಯಹ್ವೀಃ⟧, etc. — p. 316
+- **removed (draft header / contents table)** (draft line 301): The idea that Mitra and Varuṇa are called by the word ⟦ರಾಜಾನಾ⟧ — p. 326
+- **removed (draft header / contents table)** (draft line 303): Explanation of the meaning of the word ⟦ಪಿತ್ರಾಣಿ⟧, etc. — p. 330
+- **removed (draft header / contents table)** (draft line 305): **72 — The seventy-second sūkta, beginning ⟦ನಿ ಕಾವ್ಯಾ⟧** — p. 333
+- **removed (draft header / contents table)** (draft line 307): The application (viniyoga) of the sūkta and the ṛṣi, deities and metres — p. 333
+- **removed (draft header / contents table)** (draft line 309): Differences of opinion between Skandasvāmin and Sāyaṇa — p. 335
+- **removed (draft header / contents table)** (draft line 311): Explanation of the meanings of the words ⟦ಅಸ್ಮೇ⟧ and ⟦ವತ್ಸಂ⟧ — p. 340
+- **removed (draft header / contents table)** (draft line 313): Explanation of the words ⟦ಕ್ರಮಯುವಃ⟧, ⟦ಪದವ್ಯಃ⟧ and ⟦ಚಾರೂಣಿ⟧, etc. — p. 341
+- **removed (draft header / contents table)** (draft line 315): Discussion of the meaning of the word ⟦ಶರದಃ⟧ — p. 346
+- **removed (draft header / contents table)** (draft line 317): Discussion of the meaning of the word ⟦ರುದ್ರ⟧, the derivation of its form, etc. — p. 350
+- **removed (draft header / contents table)** (draft line 319): Explanation of the meaning of the word ⟦ಅಭಿಜ್ಜು⟧ — p. 355
+- **removed (draft header / contents table)** (draft line 321): The twenty-one kinds of sacrifice — p. 359
+- **removed (draft header / contents table)** (draft line 323): Discussion of the deficiency and excess of syllables in metres such as ⟦ನಿಚ್ಛದ್ಗಾಯತ್ರಿ⟧ — p. 360
+- **removed (draft header / contents table)** (draft line 325): Explanation of the words ⟦ಯಹ್ವೀಃ⟧, ⟦ಋತಜ್ಞಾಃ⟧, etc. — p. 368
+- **removed (draft header / contents table)** (draft line 327): The matter of the Aṅgirasa sages — p. 375
+- **removed (draft header / contents table)** (draft line 329): The view that the ājya-bhāgas of the sacrifice are the eyes of the sacrifice — p. 379
+- **removed (draft header / contents table)** (draft line 331): 23. The seventy-third sūkta, beginning ⟦ರಯಿರ್ನ ಯಃ⟧ — the application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 382
+- **removed (draft header / contents table)** (draft line 333): Discussion of the meanings of the words ⟦ವೃಜನ⟧ and ⟦ಅಮತಿಃ⟧ — p. 389
+- **removed (draft header / contents table)** (draft line 335): Explanation of the words ⟦ಪುರಸ್ಸದಃ⟧, ⟦ವಿಶ್ವಧಾಯಾಃ⟧, etc. — p. 394
+- **removed (draft header / contents table)** (draft line 337): Explanation of the meaning of the word ⟦ಶವ⟧ — p. 403
+- **removed (draft header / contents table)** (draft line 339): Explanation of the meanings of the words ⟦ದ್ಯುಭಕ್ತಾಃ⟧ and ⟦ಅದ್ರಿಂ⟧, etc. — p. 408
+- **removed (draft header / contents table)** (draft line 341): Discussion of the meanings of the words ⟦ಸುಮತಿ⟧ and ⟦ವಿರೂಪೇ⟧ — p. 412
+- **removed (draft header / contents table)** (draft line 343): Explanation of the meaning of the word ⟦ಶತಹಿಮಾಃ⟧, etc. — p. 420
+- **removed (draft header / contents table)** (draft line 345): 24. The seventy-fourth sūkta, beginning ⟦ಉಪಪ್ರಯಂತಃ⟧ — the application (viniyoga) of the sūkta — p. 426
+- **removed (draft header / contents table)** (draft line 347): The ṛṣi, deities and metres — p. 427
+- **removed (draft header / contents table)** (draft line 349): The matter of Agni being called by the word ⟦ಅಂಗಿರಃ⟧ — p. 442
+- **removed (draft header / contents table)** (draft line 351): The matter of addressing Agni by the names ⟦ಸಹಸಃ ಸೂನುಃ⟧ and ⟦ಸಹಸಸ್ಪುತ್ರ⟧ — p. 443
+- **removed (draft header / contents table)** (draft line 353): **75 — The seventy-fifth sūkta, beginning ⟦ಜುಷಸ್ವ ಸಪ್ರಥಸ್ತಮಂ⟧** — p. 454
+- **removed (draft header / contents table)** (draft line 355): The application (viniyoga) of the sūkta — p. 454
+- **removed (draft header / contents table)** (draft line 357): The ṛṣi, deities and metres — p. 455
+- **removed (draft header / contents table)** (draft line 359): Explanation of the meanings of words such as ⟦ದೇವಪ್ಸರಸ್ತಮಂ⟧ — p. 456
+- **removed (draft header / contents table)** (draft line 361): Derivation of the form of the word ⟦ಜಾಮಿ⟧, etc. — p. 461
+- **removed (draft header / contents table)** (draft line 363): **76 — The seventy-sixth sūkta, beginning ⟦ಕಾ ತ ಉಪೇತಿಃ⟧** — p. 467
+- **removed (draft header / contents table)** (draft line 365): The application (viniyoga) of the sūkta — p. 467
+- **removed (draft header / contents table)** (draft line 367): The ṛṣi, deities and metres — p. 468
+- **removed (draft header / contents table)** (draft line 369): Discussion of the origin of Heaven and Earth (Dyāvāpṛthivī) — p. 474
+- **removed (draft header / contents table)** (draft line 371): The hotra and the hotra rites — p. 482
+- **removed (draft header / contents table)** (draft line 373): The special application of the sūkta beginning ⟦ಯಥಾ ವಿಪ್ರಸ್ಯ⟧ — p. 485
+- **removed (draft header / contents table)** (draft line 375): **77 — The seventy-seventh sūkta, beginning ⟦ಕಥಾ ದಾಶೇಮ⟧** — p. 487
+- **removed (draft header / contents table)** (draft line 377): The application (viniyoga) of the sūkta, and its ṛṣi, deities and metres — p. 487
+- **removed (draft header / contents table)** (draft line 379): Explanation of the words ⟦ಮರ್ತ್ಯ⟧ and ⟦ಅಮರ್ತ್ಯ⟧ — p. 489
+- **removed (draft header / contents table)** (draft line 381): Explanation of the words ⟦ದ್ಯುಮ್ನಂ⟧ and ⟦ಜಾತವೇದಾಃ⟧, etc. — p. 505
+- **removed (draft header / contents table)** (draft line 383): **78 — The seventy-eighth sūkta, beginning ⟦ಅಭಿ ತ್ವಾ ಗೋತಮಾ⟧** — p. 507
+- **removed (draft header / contents table)** (draft line 385): The application (viniyoga) of the sūkta — p. 507
+- **removed (draft header / contents table)** (draft line 387): The ṛṣi, deities and metres of the sūkta — p. 508
+- **removed (draft header / contents table)** (draft line 389): The meaning of the word ⟦ಗೋತಮಾಃ⟧ — p. 509
+- **removed (draft header / contents table)** (draft line 391): The meaning of the word ⟦ದುವಸ್ಯತಿ⟧ — p. 512
+- **removed (draft header / contents table)** (draft line 393): Explanation of the word ⟦ಅಂಗಿರಸ್ವತ್⟧ — p. 514
+- **removed (draft header / contents table)** (draft line 395): Explanation of the meaning of the word ⟦ದಸ್ಯು⟧, etc. — p. 517
+- **removed (draft header / contents table)** (draft line 397): The matter of the word ⟦ವೃತ್ರಹಂತಮಂ⟧ being used as an epithet of Agni — p. 518
+- **removed (draft header / contents table)** (draft line 399): **79 — The seventy-ninth sūkta, beginning ⟦ಹಿರಣ್ಯಕೇಶಃ⟧** — p. 521
+- **removed (draft header / contents table)** (draft line 401): The application (viniyoga) of the sūkta — p. 521
+- **removed (draft header / contents table)** (draft line 403): The ṛṣi, deities and metres — p. 522
+- **removed (draft header / contents table)** (draft line 405): The etymology and meaning of the word ⟦ರಜಸಃ⟧ — p. 525
+- **removed (draft header / contents table)** (draft line 407): Explanation of the meaning of the word ⟦ವೃಷಭ⟧, etc. — p. 530
+- **removed (draft header / contents table)** (draft line 409): The special application of the ṛk beginning ⟦ಅಗ್ನೇ ವಾಜಸ್ಯ⟧ — p. 537
+- **removed (draft header / contents table)** (draft line 411): The seven case-meanings of the word ⟦ಅಸ್ಮೇ⟧ — p. 538
+- **removed (draft header / contents table)** (draft line 413): Explanation of the meaning of the word ⟦ಪೂರ್ವಣೀಕ⟧ — p. 542
+- **removed (draft header / contents table)** (draft line 415): The special application of the ṛk beginning ⟦ಅವಾನೋ ಅಗ್ನೇ⟧ — p. 548
+- **removed (draft header / contents table)** (draft line 417): Explanation of the meaning of the word ⟦ಸತ್ರಾಸಾಹಂ⟧, etc. — p. 550
+- **removed (draft header / contents table)** (draft line 419): The special application of the ṛk beginning ⟦ಆ ನೋ ಅಗ್ನೇ⟧ — p. 553
+- **removed (draft header / contents table)** (draft line 421): Explanation of words such as ⟦ಸಹಸ್ರಾಕ್ಷಃ⟧ and ⟦ವಿಚರ್ಷನ್ತಿ⟧ — p. 561
+- **removed (draft header / contents table)** (draft line 423): **80 — The eightieth sūkta, beginning ⟦ಇತ್ಥಾ ಹಿ ಸೋಮೇ⟧** — p. 563
+- **removed (draft header / contents table)** (draft line 425): The application (viniyoga) of the sūkta — p. 563
+- **removed (draft header / contents table)** (draft line 427): The ṛṣi, deities and metres — p. 564
+- **removed (draft header / contents table)** (draft line 429): Explanation of the word ⟦ಸ್ವರಾಜ್ಯ⟧ — p. 566
+- **removed (draft header / contents table)** (draft line 431): The matter of the Śyena bird bringing Soma from heaven to earth — p. 569
+- **removed (draft header / contents table)** (draft line 433): Explanation of the meaning of the word ⟦ಜೀವಧನ್ಯಾಃ⟧ — p. 577
+- **removed (draft header / contents table)** (draft line 435): The meanings of words such as ⟦ಹೀಳಿತಃ⟧ and ⟦ದೋಧತಃ⟧ — p. 579
+- **removed (draft header / contents table)** (draft line 437): Derivation of the word ⟦ವೃತ್ರ⟧, etc. — p. 580
+- **removed (draft header / contents table)** (draft line 439): Explanation of the words ⟦ಮಾಯಿನಂ⟧ and ⟦ಮಾಯಾಭಿಃ⟧ — p. 586
+- **removed (draft header / contents table)** (draft line 441): The matter of the ninety rivers — p. 590
+- **removed (draft header / contents table)** (draft line 443): Explanation of the meanings of the words ⟦ಬದ್ಧದೇ⟧ and ⟦ಅಹಿಂ⟧, etc. — p. 605
+- **removed (draft header / contents table)** (draft line 445): The matter that knowledge concerning Indra is, for the most part, not understood by human beings — p. 611
+- **removed (draft header / contents table)** (draft line 447): The account of the sage Vadhīci — p. 615
+- **removed (draft header / contents table)** (draft line 449): Discussion concerning those named Atharnā and Manu — p. 617
+- **removed (draft header / contents table)** (draft line 451): ---
+- **removed (working remark)** (draft line 1090): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1098): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
+- **removed (working remark)** (draft line 1134): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1157): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2"; at the foot the signature mark "VI 3".)*
+- **removed (working remark)** (draft line 1179): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1187): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
+- **removed (working remark)** (draft line 1217): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1235): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
+- **removed (working remark)** (draft line 1253): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1270): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
+- **removed (working remark)** (draft line 1289): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1312): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
+- **removed (working remark)** (draft line 1335): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1343): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
+- **removed (working remark)** (draft line 1373): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1399): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
+- **removed (working remark)** (draft line 1414): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1431): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 2".)*
+- **removed (working remark)** (draft line 1454): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1478): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3" as printed; at the foot the signature mark "VI 4".)*
+- **removed (working remark)** (draft line 1494): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1513): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
+- **removed (working remark)** (draft line 1536): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1560): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
+- **removed (working remark)** (draft line 1574): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1593): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
+- **removed (working remark)** (draft line 1616): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1640): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
+- **removed (working remark)** (draft line 1657): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1680): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 3".)*
+- **removed (working remark)** (draft line 1707): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 62" as read.)*
+- **removed (working remark)** (draft line 1721): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
+- **removed (working remark)** (draft line 1754): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 1780): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga [?]" as read.)*
+- **removed (working remark)** (draft line 1803): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 1820): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4"; at the foot the signature mark "VI 5".)*
+- **removed (working remark)** (draft line 1828): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 1858): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
+- **removed (working remark)** (draft line 1880): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 1896): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
+- **removed (working remark)** (draft line 1904): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 1934): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
+- **removed (working remark)** (draft line 1960): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 1978): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
+- **removed (working remark)** (draft line 1986): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2014): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
+- **removed (working remark)** (draft line 2037): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2051): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
+- **removed (working remark)** (draft line 2079): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2096): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 4".)*
+- **removed (working remark)** (draft line 2116): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2142): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5"; at the foot the signature mark "VI 6".)*
+- **removed (working remark)** (draft line 2158): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2178): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
+- **removed (working remark)** (draft line 2188): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2212): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
+- **removed (working remark)** (draft line 2235): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2257): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
+- **removed (working remark)** (draft line 2272): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2296): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
+- **removed (working remark)** (draft line 2323): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2339): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
+- **removed (working remark)** (draft line 2347): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2375): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
+- **removed (working remark)** (draft line 2397): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 63" as read.)*
+- **removed (working remark)** (draft line 2412): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 5".)*
+- **removed (working remark)** (draft line 2438): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2472): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6"; at the foot the signature mark "VI 7".)*
+- **removed (working remark)** (draft line 2488): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2509): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
+- **removed (working remark)** (draft line 2519): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2547): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
+- **removed (working remark)** (draft line 2565): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2585): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
+- **removed (working remark)** (draft line 2601): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2616): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
+- **removed (working remark)** (draft line 2646): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2668): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
+- **removed (working remark)** (draft line 2680): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2712): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
+- **removed (working remark)** (draft line 2738): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2754): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6".)*
+- **removed (working remark)** (draft line 2778): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2801): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 6"; at the foot the signature mark "VI 8".)*
+- **removed (working remark)** (draft line 2824): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2832): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
+- **removed (working remark)** (draft line 2864): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2892): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
+- **removed (working remark)** (draft line 2907): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 2917): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
 - **removed (working remark)** (draft line 2947): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 2971): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
-- **removed (working remark)** (draft line 2993): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 3005): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
-- **removed (working remark)** (draft line 3024): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 3047): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8"; at the foot the signature mark "VI 10".)*
-- **removed (working remark)** (draft line 3066): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 3074): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
-- **removed (working remark)** (draft line 3102): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 3130): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
-- **removed (working remark)** (draft line 3143): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 3162): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
-- **removed (working remark)** (draft line 3189): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
-- **removed (working remark)** (draft line 3208): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
-- **removed (working remark)** (draft line 3218): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read — the anuvāka numeral changes from 11 to 12 here.)*
-- **removed (working remark)** (draft line 3242): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
-- **removed (working remark)** (draft line 3250): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3284): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9"; at the foot of the page: none.)*
-- **removed (working remark)** (draft line 3300): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3316): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
-- **removed (working remark)** (draft line 3329): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3337): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9"; at the foot the signature mark "VI 11".)*
-- **removed (working remark)** (draft line 3361): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3377): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
-- **removed (working remark)** (draft line 3395): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3405): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
-- **removed (working remark)** (draft line 3422): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3441): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
-- **removed (working remark)** (draft line 3463): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3475): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
-- **removed (working remark)** (draft line 3486): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3496): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9"; the aṣṭaka numeral is printed ೨.)*
-- **removed (working remark)** (draft line 3520): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3542): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
-- **removed (working remark)** (draft line 3555): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3577): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
-- **removed (working remark)** (draft line 3594): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3615): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9"; at the foot the signature mark "VI 12".)*
-- **removed (working remark)** (draft line 3628): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
-- **removed (working remark)** (draft line 3638): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10".)*
-- **removed (working remark)** (draft line 3662): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3694): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 3712): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3730): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 3743): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3760): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 3783): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3803): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 3816): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3833): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 3852): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3873): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 3887): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3895): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]"; at the foot the signature mark "VI 13".)*
-- **removed (working remark)** (draft line 3925): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3943): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 3960): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 3973): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 3986): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 4001): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]"; at the foot, none.)*
-- **removed (working remark)** (draft line 4025): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 4047): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 4061): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
-- **removed (working remark)** (draft line 4071): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read; the varga numeral changes from 10 to 11 here]".)*
-- **removed (working remark)** (draft line 4095): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4127): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
-- **removed (working remark)** (draft line 4145): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4166): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
-- **removed (working remark)** (draft line 4176): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4204): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]"; at the foot the signature mark "VI 14".)*
-- **removed (working remark)** (draft line 4227): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4239): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
-- **removed (working remark)** (draft line 4265): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4283): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
-- **removed (working remark)** (draft line 4300): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4310): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
-- **removed (working remark)** (draft line 4334): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4356): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
-- **removed (working remark)** (draft line 4369): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4395): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
-- **removed (working remark)** (draft line 4413): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
-- **removed (working remark)** (draft line 4431): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
-- **removed (working remark)** (draft line 4445): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4480): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
-- **removed (working remark)** (draft line 4503): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4521): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]"; at the foot the signature mark "VI 15".)*
-- **removed (working remark)** (draft line 4536): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4564): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
-- **removed (working remark)** (draft line 4584): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4608): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
-- **removed (working remark)** (draft line 4626): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4644): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
-- **removed (working remark)** (draft line 4661): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4684): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
-- **removed (working remark)** (draft line 4700): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4715): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
-- **removed (working remark)** (draft line 4725): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4751): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
-- **removed (working remark)** (draft line 4773): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
-- **removed (working remark)** (draft line 4788): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
-- **removed (working remark)** (draft line 4802): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 4837): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]"; at the foot the signature mark "VI 16".)*
-- **removed (working remark)** (draft line 4860): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 4879): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
-- **removed (working remark)** (draft line 4891): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 4899): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
-- **removed (working remark)** (draft line 4927): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 4949): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
-- **removed (working remark)** (draft line 4967): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 4978): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
-- **removed (working remark)** (draft line 5004): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 5026): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
-- **removed (working remark)** (draft line 5040): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 5057): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
-- **removed (working remark)** (draft line 5080): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 5098): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
-- **removed (working remark)** (draft line 5106): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 5138): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]"; at the foot the signature mark "VI 17".)*
-- **removed (working remark)** (draft line 5154): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
-- **removed (working remark)** (draft line 5172): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70" as read.)*
-- **removed (working remark)** (draft line 5207): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14 [as read]".)*
-- **removed (working remark)** (draft line 5230): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70" as read.)*
-- **removed (working remark)** (draft line 5249): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14 [as read]".)*
-- **removed (working remark)** (draft line 5259): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70" as read.)*
-- **removed (working remark)** (draft line 5283): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14 [as read]".)*
-- **removed (working remark)** (draft line 5301): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70" as read.)*
-- **removed (working remark)** (draft line 5317): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga [?]" as read.)*
-- **removed (working remark)** (draft line 5337): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
-- **removed (working remark)** (draft line 5366): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga [?]".)*
-- **removed (working remark)** (draft line 5387): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
-- **removed (working remark)** (draft line 5401): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga [?]".)*
-- **removed (working remark)** (draft line 5426): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
-- **removed (working remark)** (draft line 5454): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14"; foot signature "VI 18".)*
-- **removed (working remark)** (draft line 5474): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
-- **removed (working remark)** (draft line 5484): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14".)*
-- **removed (working remark)** (draft line 5517): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
-- **removed (working remark)** (draft line 5545): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14".)*
-- **removed (working remark)** (draft line 5563): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
-- **removed (working remark)** (draft line 5573): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14".)*
-- **removed (working remark)** (draft line 5607): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
-- **removed (working remark)** (draft line 5634): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14".)*
-- **removed (working remark)** (draft line 5651): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71" as read [the Kannada numerals are small].)*
-- **removed (working remark)** (draft line 5683): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 5715): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 5741): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 5761): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 5784): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 5796): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 5823): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15"; foot signature "VI 19".)*
-- **removed (working remark)** (draft line 5853): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 5881): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 5903): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 5928): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 5950): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 5972): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 5997): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6017): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 6037): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6060): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 6088): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6109): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 6145): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6157): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 6177): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6202): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15"; foot signature "VI 20".)*
-- **removed (working remark)** (draft line 6228): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6252): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
-- **removed (working remark)** (draft line 6267): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6277): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6310): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6334): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6356): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6376): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6386): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6419): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6445): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6476): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6507): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6519): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6548): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6570): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16"; foot signature "VI 21".)*
-- **removed (working remark)** (draft line 6591): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6609): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6619): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 2973): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
+- **removed (working remark)** (draft line 2988): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3003): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
+- **removed (working remark)** (draft line 3027): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3054): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
+- **removed (working remark)** (draft line 3070): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3078): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
+- **removed (working remark)** (draft line 3106): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3132): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7"; at the foot the signature mark "VI 9".)*
+- **removed (working remark)** (draft line 3147): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3171): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7".)*
+- **removed (working remark)** (draft line 3192): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3211): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 7"; the print has ೨ for the aṣṭaka numeral.)*
+- **removed (working remark)** (draft line 3224): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3243): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3266): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3284): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3299): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3309): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3326): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3350): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3372): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3384): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3403): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3426): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8"; at the foot the signature mark "VI 10".)*
+- **removed (working remark)** (draft line 3445): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3453): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3481): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3509): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3522): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3541): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3568): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 11 Sū. 64" as read.)*
+- **removed (working remark)** (draft line 3587): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 8".)*
+- **removed (working remark)** (draft line 3597): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read — the anuvāka numeral changes from 11 to 12 here.)*
+- **removed (working remark)** (draft line 3621): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
+- **removed (working remark)** (draft line 3629): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3663): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9"; at the foot of the page: none.)*
+- **removed (working remark)** (draft line 3679): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3695): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
+- **removed (working remark)** (draft line 3708): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3716): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9"; at the foot the signature mark "VI 11".)*
+- **removed (working remark)** (draft line 3740): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3756): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
+- **removed (working remark)** (draft line 3774): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3784): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
+- **removed (working remark)** (draft line 3801): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3820): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
+- **removed (working remark)** (draft line 3842): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3854): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
+- **removed (working remark)** (draft line 3865): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3875): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9"; the aṣṭaka numeral is printed ೨.)*
+- **removed (working remark)** (draft line 3899): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3921): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
+- **removed (working remark)** (draft line 3934): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3956): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9".)*
+- **removed (working remark)** (draft line 3973): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 3994): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 9"; at the foot the signature mark "VI 12".)*
+- **removed (working remark)** (draft line 4007): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 65" as read.)*
+- **removed (working remark)** (draft line 4017): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10".)*
+- **removed (working remark)** (draft line 4041): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4073): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4091): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4109): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4122): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4139): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4162): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4182): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4195): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4212): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4231): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4252): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4266): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4274): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]"; at the foot the signature mark "VI 13".)*
+- **removed (working remark)** (draft line 4304): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4322): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4339): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4352): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4365): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4380): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]"; at the foot, none.)*
+- **removed (working remark)** (draft line 4404): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4426): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4440): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 66" as read.)*
+- **removed (working remark)** (draft line 4450): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read; the varga numeral changes from 10 to 11 here]".)*
+- **removed (working remark)** (draft line 4474): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4506): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
+- **removed (working remark)** (draft line 4524): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4545): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
+- **removed (working remark)** (draft line 4555): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4583): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]"; at the foot the signature mark "VI 14".)*
+- **removed (working remark)** (draft line 4606): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4618): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
+- **removed (working remark)** (draft line 4644): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4662): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
+- **removed (working remark)** (draft line 4679): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4689): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
+- **removed (working remark)** (draft line 4713): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4735): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
+- **removed (working remark)** (draft line 4748): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4774): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 11 [as read]".)*
+- **removed (working remark)** (draft line 4792): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 67" as read.)*
+- **removed (working remark)** (draft line 4810): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 10 [as read]".)*
+- **removed (working remark)** (draft line 4824): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 4859): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
+- **removed (working remark)** (draft line 4882): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 4900): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]"; at the foot the signature mark "VI 15".)*
+- **removed (working remark)** (draft line 4915): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 4943): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
+- **removed (working remark)** (draft line 4963): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 4987): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
+- **removed (working remark)** (draft line 5005): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 5023): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
+- **removed (working remark)** (draft line 5040): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 5063): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
+- **removed (working remark)** (draft line 5079): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 5094): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
+- **removed (working remark)** (draft line 5104): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 5130): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
+- **removed (working remark)** (draft line 5152): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 68" as read.)*
+- **removed (working remark)** (draft line 5167): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12 [as read]".)*
+- **removed (working remark)** (draft line 5181): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5216): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]"; at the foot the signature mark "VI 16".)*
+- **removed (working remark)** (draft line 5239): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5258): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
+- **removed (working remark)** (draft line 5270): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5278): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
+- **removed (working remark)** (draft line 5306): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5328): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
+- **removed (working remark)** (draft line 5346): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5357): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
+- **removed (working remark)** (draft line 5383): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5405): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
+- **removed (working remark)** (draft line 5419): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5436): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
+- **removed (working remark)** (draft line 5459): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5477): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]".)*
+- **removed (working remark)** (draft line 5485): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5517): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 13 [as read]"; at the foot the signature mark "VI 17".)*
+- **removed (working remark)** (draft line 5533): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 69" as read.)*
+- **removed (working remark)** (draft line 5551): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70" as read.)*
+- **removed (working remark)** (draft line 5586): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14 [as read]".)*
+- **removed (working remark)** (draft line 5609): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70" as read.)*
+- **removed (working remark)** (draft line 5628): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14 [as read]".)*
+- **removed (working remark)** (draft line 5638): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70" as read.)*
+- **removed (working remark)** (draft line 5662): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14 [as read]".)*
+- **removed (working remark)** (draft line 5680): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70" as read.)*
+- **removed (working remark)** (draft line 5696): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga [?]" as read.)*
+- **removed (working remark)** (draft line 5716): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
+- **removed (working remark)** (draft line 5745): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga [?]".)*
+- **removed (working remark)** (draft line 5766): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
+- **removed (working remark)** (draft line 5780): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga [?]".)*
+- **removed (working remark)** (draft line 5805): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
+- **removed (working remark)** (draft line 5833): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14"; foot signature "VI 18".)*
+- **removed (working remark)** (draft line 5853): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
+- **removed (working remark)** (draft line 5863): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14".)*
+- **removed (working remark)** (draft line 5896): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
+- **removed (working remark)** (draft line 5924): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14".)*
+- **removed (working remark)** (draft line 5942): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
+- **removed (working remark)** (draft line 5952): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14".)*
+- **removed (working remark)** (draft line 5986): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 70".)*
+- **removed (working remark)** (draft line 6013): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 14".)*
+- **removed (working remark)** (draft line 6030): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71" as read [the Kannada numerals are small].)*
+- **removed (working remark)** (draft line 6062): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6094): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6120): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6140): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6163): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6175): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6202): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15"; foot signature "VI 19".)*
+- **removed (working remark)** (draft line 6232): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6260): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6282): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6307): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6329): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6351): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6376): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6396): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6416): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6439): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6467): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6488): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6524): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6536): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6556): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6581): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15"; foot signature "VI 20".)*
+- **removed (working remark)** (draft line 6607): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6631): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 15".)*
+- **removed (working remark)** (draft line 6646): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
 - **removed (working remark)** (draft line 6656): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6676): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6703): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6726): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6689): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6713): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 6735): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
 - **removed (working remark)** (draft line 6755): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6779): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6805): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
-- **removed (working remark)** (draft line 6827): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
-- **removed (working remark)** (draft line 6847): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 6884): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 6913): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 6935): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 6953): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17"; foot signature "VI 22".)*
-- **removed (working remark)** (draft line 6963): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 6996): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 7024): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7042): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 7061): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7078): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 7100): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7125): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 7148): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7176): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 7191): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7211): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 7234): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7265): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 7279): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7289): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17"; foot signature "VI 23".)*
-- **removed (working remark)** (draft line 7318): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7347): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
-- **removed (working remark)** (draft line 7364): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7383): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7405): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7430): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7452): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7464): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7481): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7501): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7526): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7553): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7568): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7588): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 6765): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6798): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 6824): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6855): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 6886): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6898): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 6927): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6949): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16"; foot signature "VI 21".)*
+- **removed (working remark)** (draft line 6970): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 6988): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 6998): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 7035): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 7055): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 7082): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 7105): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 7134): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 7158): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 7184): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 16".)*
+- **removed (working remark)** (draft line 7206): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 71".)*
+- **removed (working remark)** (draft line 7226): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7263): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7292): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7314): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7332): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17"; foot signature "VI 22".)*
+- **removed (working remark)** (draft line 7342): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7375): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7403): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7421): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7440): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7457): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7479): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7504): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7527): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7555): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7570): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7590): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
 - **removed (working remark)** (draft line 7613): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7635): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18"; foot signature "VI 24".)*
-- **removed (working remark)** (draft line 7678): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7702): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7712): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7732): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7761): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7789): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7810): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7820): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7853): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7879): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7896): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
-- **removed (working remark)** (draft line 7912): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
-- **removed (working remark)** (draft line 7930): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 7965): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
-- **removed (working remark)** (draft line 7990): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8014): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19" (Aṣṭaka printed "2"); foot signature "VI 25".)*
-- **removed (working remark)** (draft line 8036): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8046): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
-- **removed (working remark)** (draft line 8075): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8097): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
-- **removed (working remark)** (draft line 8122): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8143): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
-- **removed (working remark)** (draft line 8153): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8188): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
-- **removed (working remark)** (draft line 8210): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8224): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
-- **removed (working remark)** (draft line 8239): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8259): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
-- **removed (working remark)** (draft line 8288): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8315): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19"; the print shows no foot signature.)*
-- **removed (working remark)** (draft line 8330): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8342): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19"; foot signature "VI 26".)*
-- **removed (working remark)** (draft line 8373): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8398): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
-- **removed (working remark)** (draft line 8428): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8443): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8465): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8488): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8513): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8527): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8537): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8557): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8586): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8624): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8642): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8656): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8685): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8715): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20"; foot signature "VI 27".)*
-- **removed (working remark)** (draft line 8730): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8750): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8781): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8802): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8817): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8846): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8872): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
-- **removed (working remark)** (draft line 8893): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 20".)*
-- **removed (working remark)** (draft line 8903): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 8939): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
-- **removed (working remark)** (draft line 8971): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9003): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
-- **removed (working remark)** (draft line 9022): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9048): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
-- **removed (working remark)** (draft line 9083): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9099): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
-- **removed (working remark)** (draft line 9126): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9166): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
-- **removed (working remark)** (draft line 9187): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9223): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
-- **removed (working remark)** (draft line 9241): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9280): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
-- **removed (working remark)** (draft line 9303): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9313): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
-- **removed (working remark)** (draft line 9353): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9392): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12" [as printed; for 21].)*
-- **removed (working remark)** (draft line 9422): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9443): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22".)*
-- **removed (working remark)** (draft line 9486): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9508): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22".)*
-- **removed (working remark)** (draft line 9547): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9573): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22"; foot signature "VI 29".)*
-- **removed (working remark)** (draft line 9593): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9634): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22".)*
-- **removed (working remark)** (draft line 9651): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
-- **removed (working remark)** (draft line 9692): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22".)*
-- **removed (working remark)** (draft line 9719): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75" — the head already names the next sūkta, which begins on this page.)*
-- **removed (working remark)** (draft line 9753): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23".)*
-- **removed (working remark)** (draft line 9793): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
-- **removed (working remark)** (draft line 9822): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23".)*
-- **removed (working remark)** (draft line 9849): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
-- **removed (working remark)** (draft line 9883): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23".)*
-- **removed (working remark)** (draft line 9908): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
-- **removed (working remark)** (draft line 9945): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23".)*
-- **removed (working remark)** (draft line 9969): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
-- **removed (working remark)** (draft line 9996): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 23".)*
-- **removed (working remark)** (draft line 10030): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
-- **removed (working remark)** (draft line 10063): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23"; foot signature "VI 30".)*
-- **removed (working remark)** (draft line 10095): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
-- **removed (working remark)** (draft line 10110): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
-- **removed (working remark)** (draft line 10146): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10176): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
-- **removed (working remark)** (draft line 10202): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10222): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21" [as printed; for 24].)*
-- **removed (working remark)** (draft line 10247): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10265): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
-- **removed (working remark)** (draft line 10294): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10320): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
-- **removed (working remark)** (draft line 10334): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10363): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
-- **removed (working remark)** (draft line 10393): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10410): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
-- **removed (working remark)** (draft line 10422): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10463): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24"; foot signature "VI 31".)*
-- **removed (working remark)** (draft line 10483): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10500): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
-- **removed (working remark)** (draft line 10514): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 7644): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7658): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7668): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17"; foot signature "VI 23".)*
+- **removed (working remark)** (draft line 7697): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7726): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 17".)*
+- **removed (working remark)** (draft line 7743): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7762): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 7784): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7809): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 7831): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7843): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 7860): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7880): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 7905): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7932): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 7947): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 7967): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 7992): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 8014): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18"; foot signature "VI 24".)*
+- **removed (working remark)** (draft line 8057): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 8081): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 8091): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 8111): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 8140): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 8168): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 8189): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 8199): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 8232): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 8258): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 8275): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 72".)*
+- **removed (working remark)** (draft line 8291): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 18".)*
+- **removed (working remark)** (draft line 8309): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8344): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
+- **removed (working remark)** (draft line 8369): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8393): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19" (Aṣṭaka printed "2"); foot signature "VI 25".)*
+- **removed (working remark)** (draft line 8415): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8425): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
+- **removed (working remark)** (draft line 8454): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8476): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
+- **removed (working remark)** (draft line 8501): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8522): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
+- **removed (working remark)** (draft line 8532): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8567): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
+- **removed (working remark)** (draft line 8589): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8603): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
+- **removed (working remark)** (draft line 8618): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8638): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
+- **removed (working remark)** (draft line 8667): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8694): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19"; the print shows no foot signature.)*
+- **removed (working remark)** (draft line 8709): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8721): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19"; foot signature "VI 26".)*
+- **removed (working remark)** (draft line 8752): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8777): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 19".)*
+- **removed (working remark)** (draft line 8807): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8822): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 8844): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8867): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 8892): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8906): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 8916): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 8936): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 8965): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 9003): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 9021): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 9035): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 9064): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 9094): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20"; foot signature "VI 27".)*
+- **removed (working remark)** (draft line 9109): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 9129): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 9160): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 9181): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 9196): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 9225): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 9251): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 12 Sū. 73".)*
+- **removed (working remark)** (draft line 9272): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 20".)*
+- **removed (working remark)** (draft line 9282): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9318): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
+- **removed (working remark)** (draft line 9350): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9382): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
+- **removed (working remark)** (draft line 9401): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9427): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
+- **removed (working remark)** (draft line 9462): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9478): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
+- **removed (working remark)** (draft line 9505): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9545): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
+- **removed (working remark)** (draft line 9566): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9602): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
+- **removed (working remark)** (draft line 9620): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9659): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
+- **removed (working remark)** (draft line 9682): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9692): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21".)*
+- **removed (working remark)** (draft line 9732): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9771): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 12" [as printed; for 21].)*
+- **removed (working remark)** (draft line 9801): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9822): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22".)*
+- **removed (working remark)** (draft line 9865): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9887): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22".)*
+- **removed (working remark)** (draft line 9926): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 9952): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22"; foot signature "VI 29".)*
+- **removed (working remark)** (draft line 9972): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 10013): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22".)*
+- **removed (working remark)** (draft line 10030): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 74".)*
+- **removed (working remark)** (draft line 10071): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 22".)*
+- **removed (working remark)** (draft line 10098): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75" — the head already names the next sūkta, which begins on this page.)*
+- **removed (working remark)** (draft line 10132): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23".)*
+- **removed (working remark)** (draft line 10172): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
+- **removed (working remark)** (draft line 10201): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23".)*
+- **removed (working remark)** (draft line 10228): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
+- **removed (working remark)** (draft line 10262): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23".)*
+- **removed (working remark)** (draft line 10287): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
+- **removed (working remark)** (draft line 10324): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23".)*
+- **removed (working remark)** (draft line 10348): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
+- **removed (working remark)** (draft line 10375): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 23".)*
+- **removed (working remark)** (draft line 10409): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
+- **removed (working remark)** (draft line 10442): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 23"; foot signature "VI 30".)*
+- **removed (working remark)** (draft line 10474): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 75".)*
+- **removed (working remark)** (draft line 10489): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
+- **removed (working remark)** (draft line 10525): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
 - **removed (working remark)** (draft line 10555): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
-- **removed (working remark)** (draft line 10579): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
-- **removed (working remark)** (draft line 10604): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 10639): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 10668): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 10691): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 10706): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 10728): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 10757): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 10785): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 10799): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 10836): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 10861): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25"; foot signature "VI 32".)*
-- **removed (working remark)** (draft line 10880): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 10890): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 10927): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 10951): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 10972): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 10982): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 11011): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 11041): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
-- **removed (working remark)** (draft line 11066): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
-- **removed (working remark)** (draft line 11082): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 26" (Sūkta 78 begins on this page).)*
-- **removed (working remark)** (draft line 11114): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
-- **removed (working remark)** (draft line 11156): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 26".)*
-- **removed (working remark)** (draft line 11180): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
-- **removed (working remark)** (draft line 11196): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11239): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
-- **removed (working remark)** (draft line 11275): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā". A signature mark "VI 33" at the foot.)*
-- **removed (working remark)** (draft line 11305): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
-- **removed (working remark)** (draft line 11341): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11379): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
-- **removed (working remark)** (draft line 11414): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11455): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
-- **removed (working remark)** (draft line 11493): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11530): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
-- **removed (working remark)** (draft line 11562): *(Running head left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11597): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 11622): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11650): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 11681): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11723): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 11745): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11760): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 11789): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā". A signature mark "VI 34" at the foot.)*
-- **removed (working remark)** (draft line 11831): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 11857): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11881): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 11895): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11925): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 11967): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 11986): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12015): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12055): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12091): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12155): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12169): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12211): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 10581): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10601): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 21" [as printed; for 24].)*
+- **removed (working remark)** (draft line 10626): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10644): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
+- **removed (working remark)** (draft line 10673): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10699): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
+- **removed (working remark)** (draft line 10713): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10742): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
+- **removed (working remark)** (draft line 10772): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10789): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
+- **removed (working remark)** (draft line 10801): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10842): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24"; foot signature "VI 31".)*
+- **removed (working remark)** (draft line 10862): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10879): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
+- **removed (working remark)** (draft line 10893): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10934): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 24".)*
+- **removed (working remark)** (draft line 10958): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 76".)*
+- **removed (working remark)** (draft line 10983): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11018): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11047): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11070): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11085): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11107): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11136): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11164): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11178): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11215): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11240): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25"; foot signature "VI 32".)*
+- **removed (working remark)** (draft line 11259): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11269): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11306): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11330): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11351): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11361): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11390): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11420): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 25".)*
+- **removed (working remark)** (draft line 11445): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 77".)*
+- **removed (working remark)** (draft line 11461): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 26" (Sūkta 78 begins on this page).)*
+- **removed (working remark)** (draft line 11493): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
+- **removed (working remark)** (draft line 11535): *(Running head: "Ṛgvedasaṃhitā"; left: "Aṣṭaka 1, Adhyāya 5, Varga 26".)*
+- **removed (working remark)** (draft line 11559): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
+- **removed (working remark)** (draft line 11575): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 11618): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
+- **removed (working remark)** (draft line 11654): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā". A signature mark "VI 33" at the foot.)*
+- **removed (working remark)** (draft line 11684): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
+- **removed (working remark)** (draft line 11720): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 11758): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
+- **removed (working remark)** (draft line 11793): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 11834): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
+- **removed (working remark)** (draft line 11872): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 26"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 11909): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 78".)*
+- **removed (working remark)** (draft line 11941): *(Running head left: "Aṣṭaka 2 [as printed; for 1], Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 11976): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12001): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12029): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12060): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12102): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12124): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12139): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12168): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā". A signature mark "VI 34" at the foot.)*
+- **removed (working remark)** (draft line 12210): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
 - **removed (working remark)** (draft line 12236): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
 - **removed (working remark)** (draft line 12260): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12298): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12338): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12371): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12411): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12444): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12473): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12512): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12541): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12570): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12609): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12629): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12665): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12700): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12731): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12773): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12795): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12835): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā". The folio is printed "5o1", i.e. 561; a signature mark "VI 36" at the foot.)*
-- **removed (working remark)** (draft line 12860): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
-- **removed (working remark)** (draft line 12885): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12901): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 12937): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 12981): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 12997): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13020): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13067): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13081): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13096): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13126): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13164): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13174): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13191): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13220): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13260): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā". A signature mark "VI 33" at the foot.)*
+- **removed (working remark)** (draft line 12274): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12304): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12346): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12365): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12394): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12434): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12470): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12534): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12548): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12590): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12615): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12639): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12677): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 27"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12717): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12750): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12790): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12823): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12852): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12891): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12920): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 12949): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 12988): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 13008): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13044): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 13079): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13110): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 13152): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13174): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 13214): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 28"; right: "Ṛgvedasaṃhitā". The folio is printed "5o1", i.e. 561; a signature mark "VI 36" at the foot.)*
+- **removed (working remark)** (draft line 13239): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 79".)*
+- **removed (working remark)** (draft line 13264): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
 - **removed (working remark)** (draft line 13280): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13320): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13357): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13385): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13398): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13437): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13469): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13485): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13535): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13557): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13597): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13626): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13669): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13691): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13712): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13744): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā". A signature mark "VI 38" at the foot.)*
-- **removed (working remark)** (draft line 13775): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13796): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13819): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13861): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13879): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13910): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 13953): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 13971): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 14003): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14037): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 14051): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14102): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 14124): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14146): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 14189): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14210): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā". A signature mark "VI 39" at the foot.)*
-- **removed (working remark)** (draft line 14239): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14280): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 14307): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14324): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 14356): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14392): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 14406): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14422): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
-- **removed (working remark)** (draft line 14459): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
-- **removed (working remark)** (draft line 14476): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13316): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13360): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13376): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13399): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13446): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13460): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13475): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13505): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13543): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13553): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13570): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13599): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13639): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā". A signature mark "VI 33" at the foot.)*
+- **removed (working remark)** (draft line 13659): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13699): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13736): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13764): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 29"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13777): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13816): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13848): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13864): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13914): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 13936): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 13976): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14005): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14048): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14070): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14091): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14123): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā". A signature mark "VI 38" at the foot.)*
+- **removed (working remark)** (draft line 14154): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14175): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14198): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14240): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 30"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14258): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14289): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14332): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14350): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14382): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14416): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14430): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14481): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14503): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14525): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14568): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14589): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā". A signature mark "VI 39" at the foot.)*
+- **removed (working remark)** (draft line 14618): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14659): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14686): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14703): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14735): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14771): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14785): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14801): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*
+- **removed (working remark)** (draft line 14838): *(Running head: "Sāyaṇabhāṣyasahitā"; right: "Maṃ. 1 A. 13 Sū. 80".)*
+- **removed (working remark)** (draft line 14855): *(Running head left: "Aṣṭaka 1, Adhyāya 5, Varga 31"; right: "Ṛgvedasaṃhitā".)*

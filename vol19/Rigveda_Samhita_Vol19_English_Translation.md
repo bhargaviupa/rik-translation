@@ -376,8 +376,6 @@ Explanation of the meaning of the word ⟦ತಿಲ್ವಿಲೇ⟧ — p. 848
 
 ### Printed p. 1
 
-Om. Obeisance to Śrī Mahāgaṇapati.
-
 **Introduction**
 
 Fourth Aṣṭaka, first Adhyāya.

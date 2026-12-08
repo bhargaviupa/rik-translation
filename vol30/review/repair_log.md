@@ -30,3 +30,4 @@
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 69 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
 
 - 2026-12-03: U+FFFD repaired, user-authorised: Ṛk 10-140-3 Pratipadārtha (before Printed p. 916): `*[U+FFFD]vāmajātāḥ*—those that are excellently prepared` → `वामजाताः (*vāmajātāḥ*)—…`. Basis: the Kannada Saṃhitā and Pada lines and the word meaning read ವಾಮಜಾತಾಃ.
+- 2026-12-05 — tools/rv/normalize_opening.py: 9 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
