@@ -11536,4 +11536,260 @@ Separator.
 <!-- P3403759 -->
 स्वसराणि (*svasarāṇi*) (22)
 
-**Progress note:** Done through PDF page 663
+<!-- done W0135 (PDF pp. 663-669) -->
+<!-- P3403760 -->
+स्वसराण्यहानि भवन्ति स्वयं सारीण्यपि वा (*svasarāṇyahāni bhavanti svayaṃ sārīṇyapi vā*) The svasaranis are days; or they move of themselves. स्वरादित्यो भवति स एनानि सारयति (*svarādityo bhavati sa enāni sārayati*) Svar is the sun, and he makes them move. "उस्रा इव स्वसराणि (*usrā iva svasarāṇi*)" "Like rays, the svasaranis": इत्यपि निगमो भवति (*ityapi nigamo bhavati*) thus there is also a Vedic passage. (4)
+
+<!-- P3403761 -->
+Svasarani means the daytimes, the days. For these, without any effort, one passing away after another, go on and on. Or svah means the sun; this sun keeps pushing the days onward, and therefore the days are also called svasarani.
+
+<!-- P3403762 -->
+The Rik of the example:
+
+<!-- P3403763 -->
+विश्वे देवासो अप्तुरः सुतमागंत तूर्णयः (*viśve devāso apturaḥ sutamāganta tūrṇayaḥ*) O all-gods, givers of water, come quickly to the pressed Soma; उस्रा इव स्वसराणि (*usrā iva svasarāṇi*) like rays (come) to the days.
+
+<!-- P3403764 -->
+(Rigveda Samhita 1-3-9)
+
+<!-- P3403765 -->
+Its meaning: O Visvedevas, you are givers of rain, that is, you make rain come. The Soma juice is ready for you. To drink it, come quickly, as the rays of the sun come and join us in the daytime (as soon as the sun has risen).
+
+<!-- P3403766 -->
+शर्याः (*śaryāḥ*) (23)
+
+<!-- P3403767 -->
+शर्या अंगुलयो भवन्ति (*śaryā aṅgulayo bhavanti*) The saryas are the fingers [सृजन्ति कर्माणि (*sṛjanti karmāṇi*) they produce actions]. शर्या इषवः शरमय्यः (*śaryā iṣavaḥ śaramayyaḥ*) The saryas are arrows, made of reed. शरः शृणातेः (*śaraḥ śṛṇāteḥ*) Sara (arrow) is from the root srn, to break. "शर्याभिर्न भरमाणो गभस्त्योः (*śaryābhirna bharamāṇo gabhastyoḥ*)" "like one bearing (arrows) in the two hands": इत्यपि निगमो भवति (*ityapi nigamo bhavati*) thus there is also a Vedic passage. (5)
+
+<!-- P3403768 -->
+Saryah means anguliyah, fingers. The fingers do work; therefore they are called saryah. Saryah is also the name for ishavah, arrows. The word saryah or sarah is formed from the root srnati (to break).
+
+<!-- P3403769 -->
+The Rik of the example:
+
+<!-- P3403770 -->
+अभ्यैभि हि श्रवसा ततर्दिथोत्सं न कंचिज्जनपानमुक्षितं (*abhyaibhi hi śravasā tatardithotsaṃ na kañcijjanapānamukṣitaṃ*) You have indeed come forth with fame and pierced, as it were, a spring, some drinkable, sprinkled (water) for the people; शर्याभिर्न भरमाणो गभस्त्योः (*śaryābhirna bharamāṇo gabhastyoḥ*) like one bearing (water) with the fingers of the two hands.
+
+<!-- P3403771 -->
+(Rigveda Samhita 9-110-5)
+
+<!-- P3403772 -->
+Its meaning: O Soma, just as one breaks open a spring of water, fit for the people of the world to drink and never drying up, so as to bring the water up, and just as one who carries water makes it spurt with the fingers of his arms, so have you, for the sake of food, divided the strainer all around.
+
+<!-- P3403773 -->
+अर्कः (*arkaḥ*) (24)
+
+<!-- P3403774 -->
+अर्को देवो भवति यदेनमर्चति (*arko devo bhavati yadenamarcati*) Arka is a god, because he is worshipped. अर्को मंत्रो भवति यदनेनार्चंति (*arko mantro bhavati yadanenārcanti*) Arka is a mantra, because with it they worship. अर्कमन्नं भवत्यर्चति भूतानि (*arkamannaṃ bhavatyarcati bhūtāni*) Arka is food, because it honours beings. अर्को वृक्षो भवति संवृत्तः कटुकिम्ना (*arko vṛkṣo bhavati saṃvṛttaḥ kaṭukimnā*) Arka is a tree, being covered with bitterness.
+
+<!-- P3403775 -->
+The word arka has various meanings. Arka means a god. Why? Because the praisers praise this god with Rik verses and worship him.
+
+<!-- P3403776 -->
+अर्को मंत्रो भवति यदनेनार्चंति (*arko mantro bhavati yadanenārcanti*) Arka means a mantra. For, reciting this mantra, the praisers worship the god.
+
+<!-- P3403777 -->
+अर्कमन्नं भवत्यर्चति भूतानि (*arkamannaṃ bhavatyarcati bhūtāni*) Arka means food. Just as arka (the god or the mantra) is worthy of worship, so food too is held in regard by everyone.
+
+<!-- P3403778 -->
+अर्को वृक्षो भवति संवृत्तः कटुकिम्ना (*arko vṛkṣo bhavati saṃvṛttaḥ kaṭukimnā*) Arka means a particular tree (the calotropis, ekka). This tree is very bitter.
+
+<!-- P3403779 -->
+Thus the fourth section (khanda)
+
+<!-- P3403780 -->
+Here the fourth section is concluded.
+
+<!-- P3403781 -->
+The fifth section (khanda)
+
+<!-- P3403782 -->
+The fifth section.
+
+<!-- P3403783 -->
+गायन्ति त्वा गायत्रिणोऽर्चन्त्यर्कमर्किणः ब्रह्माणस्त्वा शतक्रत उद्वंशमिव येमिरे (*gāyanti tvā gāyatriṇo 'rcantyarkamarkiṇaḥ brahmāṇastvā śatakrata udvaṃśamiva yemire*) The singers of gayatri sing to you; those who have arka (hymns) worship with arka; the brahmins, O hundred-deed one, have raised you up like a bamboo pole. गायन्ति त्वा गायत्रिणः प्रार्चन्तितेऽर्कमर्किणो ब्राह्मणास्त्वा शतक्रतो उद्येमिरे वंशमिव वंशो वनशयो भवति वननाच्छ्रयत इति वा (*gāyanti tvā gāyatriṇaḥ prārcantite 'rkamarkiṇo brāhmaṇāstvā śatakrato udyemire vaṃśamiva vaṃśo vanaśayo bhavati vananācchrayata iti vā*) The singers of gayatri sing to you; those who have arka worship the arka; the brahmins, O hundred-deed one, have raised you up like a bamboo. A bamboo (vamsa) lies in the forest, or it is so called because it is resorted to for being cut (or enjoyed). पवी रथनेमिर्भवति यद्विपुनाति भूमिम् (*pavī rathanemirbhavati yadvipunāti bhūmim*) Pavi is the felly of a chariot wheel, because it purifies the earth. उत पव्या रथानामद्रिं भिन्दन्त्योजसा (*uta pavyā rathānāmadriṃ bhindantyojasā*) "And with the fellies of their chariots they split the mountain by their might." तं मरुतः क्षुरपविना व्ययुरित्यपि निगमौ भवतः (*taṃ marutaḥ kṣurapavinā vyayurityapi nigamau bhavataḥ*) "Him the Maruts bound (or struck) with a razor-edged felly." Thus there are also two Vedic passages. वक्षो व्याख्यातं धन्वान्तरिक्षं धन्वन्यस्मादापः (*vakṣo vyākhyātaṃ dhanvāntarikṣaṃ dhanvanyasmādāpaḥ*) Vaksah (chest) has been explained. Dhanva is the atmosphere, because from it the waters flow. तिरो धन्वातिरोचत इत्यपि निगमो भवति (*tiro dhanvātirocata ityapi nigamo bhavati*) "Across the atmosphere he shines": thus there is also a Vedic passage. सिनमन्नं सिनाति भूतानि (*sinamannaṃ sināti bhūtāni*) Sina is food, because it binds beings. येन स्मा सिनं भरथः सखिभ्य इत्यपि निगमो भवति (*yena smā sinaṃ bharathaḥ sakhibhya ityapi nigamo bhavati*) "By which you two bring food for your friends": thus there is also a Vedic passage. इत्थामुखेत्यैतेन व्याख्यातं सचा सहेत्यर्थः (*itthāmukhetyaitena vyākhyātaṃ sacā sahetyarthaḥ*) Ittha has been explained by the explanation of amutha; sacha has the meaning "together with". वसुभिः सचाभुवा (*vasubhiḥ sacābhuvā*) "Together with the Vasus, being together"; वसुभिः सह भुवौ (*vasubhiḥ saha bhuvau*) the two who are with the Vasus. चिदिति निपातोनुदात्तः पुरस्तादेव व्याख्यातोऽथापि पशुनावेह भवत्युदात्तश्चिदसि मनासि चिता त्वयि भोगाश्चेतयुस इति वा (*ciditi nipātonudāttaḥ purastādeva vyākhyāto 'thāpi paśunāveha bhavatyudāttaścidasi manāsi citā tvayi bhogāścetayusa iti vā*) Chit is a particle, unaccented, and has been explained before; further, here, with an animal, it becomes accented: "you are chit, you are mind"; or, "in you, thinking, are enjoyments." आ इत्याकार उपसर्गः पुरस्तादेव व्याख्यातोऽथाप्यर्धर्थे दृश्यते (*ā ityākāra upasargaḥ purastādeva vyākhyāto 'thāpyardharthe dṛśyate*) The letter a is a prefix (upasarga) and has been explained before; it is also seen in a further sense. **NOTE** अभ्र आ अपः अभ्रे आ अपोऽभ्रेऽधीति (*abhra ā apaḥ abhre ā apo 'bhre 'dhīti*) "Abhra: a, apah"; "abhre, a, apah, abhre, adhi", that is, in the cloud, to the waters, over the cloud. द्युम्नं द्योततेर्यशो वा अन्नं वा (*dyumnaṃ dyotateryaśo vā annaṃ vā*) Dyumna is from the root dyut (to shine): fame, or food. अस्मे द्युम्नमधिरत्नं च धेहि (*asme dyumnamadhiratnaṃ ca dhehi*) "Place in us glory and treasure." अस्मासु द्युम्नं च रत्नं च धेहि (*asmāsu dyumnaṃ ca ratnaṃ ca dhehi*) Place in us glory and treasure. (6)
+
+<!-- P3403784 -->
+"गायन्ति त्वा गायत्रिणोऽर्चन्त्यर्कमर्किणः (*gāyanti tvā gāyatriṇo 'rcantyarkamarkiṇaḥ*) The singers of gayatri sing to you; those who have arka worship the arka; ब्रह्माणस्त्वा शतक्रत उद्वंशमिव येमिरे (*brahmāṇastvā śatakrata udvaṃśamiva yemire*) the brahmins, O hundred-deed one, have raised you up like a bamboo."
+
+<!-- P3403785 -->
+गायन्ति त्वा गायत्रिणः प्रार्चन्ति तेऽर्कमर्किणो ब्राह्मणास्त्वा शतक्रतो उद्येमिरे वंशमिव वंशो वनशयो भवति वननाच्छ्रयत इति वा (*gāyanti tvā gāyatriṇaḥ prārcanti te 'rkamarkiṇo brāhmaṇāstvā śatakrato udyemire vaṃśamiva vaṃśo vanaśayo bhavati vananācchrayata iti vā*) The singers of gayatri sing to you; those who have arka worship the arka; the brahmins, O hundred-deed one, have raised you up like a bamboo; the bamboo lies in the forest, or it is resorted to because of cutting. (6) (4)
+
+<!-- P3403786 -->
+The Rik of the example that explains the word arka:
+
+<!-- P3403787 -->
+गायंति त्वा गायत्रिणोऽर्चंत्यर्कमर्क्किणः (*gāyanti tvā gāyatriṇo 'rcantyarkamarkkiṇaḥ*) The singers of gayatri sing to you; those who have arka worship the arka; ब्रह्माणस्त्वा शतक्रत उद्वंशमिव येमिरे (*brahmāṇastvā śatakrata udvaṃśamiva yemire*) the brahmins, O hundred-deed one, have raised you up like a bamboo.
+
+<!-- P3403788 -->
+(Rigveda Samhita 1-10-1)
+
+<!-- P3403789 -->
+Its meaning: O Indra, you are one who performs many daring deeds, or one of great wisdom. You, who are worthy to be worshipped, the priests called udgatris praise in sacrifices and other rites with the mantras of their Veda, the Rigveda. Brahma and the other brahmins praise you with hymns and the like, as one raises a bamboo pole by planting it, and increase your fame. (They make it greater.)
+
+<!-- P3403790 -->
+Four kinds of meaning have been given for the word arka:
+
+<!-- P3403791 -->
+देवः (*devaḥ*) A god. तावस्सर्व एवार्क इत्युच्यते यत् यस्मात् एनं देवं अर्चंति स्तोतारः (*tāvassarva evārka ityucyate yat yasmāt enaṃ devaṃ arcanti stotāraḥ*) All of these are called arka, because the praisers worship this god. Arka means a deity. For the devotees use it to worship someone, that person or being; that is, the object worshipped by devotees (the deity) is itself called arka.
+
+<!-- P3403792 -->
+अर्को मंत्रो भवति (*arko mantro bhavati*) Arka is a mantra. यत् (*yat*) Yat यस्मात् अनेन (*yasmāt anena*) means because, with this, मंत्रेण (*mantreṇa*) with the mantra, अर्चंति स्तोतारः (*arcanti stotāraḥ*) the praisers worship, तस्मादर्कः (*tasmādarkaḥ*) therefore it is arka. Arka is understood also as a mantra. For those who praise worship the deity with it (with the arka or mantra). Therefore the word arka is also a name for a mantra.
+
+<!-- P3403793 -->
+अर्कमन्नं भवति (*arkamannaṃ bhavati*) Arka is food. तद्धि अर्चति भूतानि (*taddhi arcati bhūtāni*) For it honours beings; यो हि पूज्यः तस्यान्नमपि संस्कारविशेषेण संस्कृतं पूजायां क्रियते (*yo hi pūjyaḥ tasyānnamapi saṃskāraviśeṣeṇa saṃskṛtaṃ pūjāyāṃ kriyate*) whoever is worthy of worship, his food too, prepared with special preparation, is used in worship; पूज्यं च सर्वस्मैवान्नं (*pūjyaṃ ca sarvasmaivānnaṃ*) and food is worthy of honour for everyone. Arka is understood also as food. Since food is necessary for all living beings, everyone respects and desires food on that account; that is, since everyone honours it with love and regard and wishes for it, the word arka also means food.
+
+<!-- P3403794 -->
+अर्को वृक्षो भवति य एष प्रसिद्धः (*arko vṛkṣo bhavati ya eṣa prasiddhaḥ*) Arka is a tree, this well-known one. संवृत्तः हि संगतः संव्याप्तः कटुकिम्ना कटुकभावेन भवति (*saṃvṛttaḥ hi saṅgataḥ saṃvyāptaḥ kaṭukimnā kaṭukabhāvena bhavati*) Samvrttah means joined, pervaded; kattukimna means by bitterness, by being bitter. The name tree for the word arka is indeed well known. The arka tree is called ekkada gida in the Karnataka language. Since its sticks are used in fire-offerings and it is customary to use it in medicines and the like, the arka tree is a thing known to all. Because it is bitter it is said to be kattukimna.
+
+<!-- P3403795 -->
+As an example for the explanation of the word arka, Yaska has taken this very Rik at hand, beginning gayanti tva gayatrinah, and has also explained the word vamsa found in it:
+
+<!-- P3403796 -->
+गायंति त्वा गायत्रिणः प्रार्चंति तेऽर्कमर्किणो ब्राह्मणास्त्वा शतक्रतो (*gāyanti tvā gāyatriṇaḥ prārcanti te 'rkamarkiṇo brāhmaṇāstvā śatakrato*) The singers of gayatri sing to you; those who have arka worship the arka; the brahmins, O hundred-deed one, उद्यमिरे वंशमिव वंशो वनशयो भवति वननाच्छ्रयत इति वा (*udyamire vaṃśamiva vaṃśo vanaśayo bhavati vananācchrayata iti vā*) have raised you up like a bamboo; the bamboo lies in the forest, or it is resorted to because of cutting.
+
+<!-- P3403797 -->
+(Nirukta 5-4)
+
+<!-- P3403798 -->
+The commentary of Durgacarya on this is as follows.
+
+<!-- P3403799 -->
+गायंति त्वा गायत्रिणः (*gāyanti tvā gāyatriṇaḥ*) The singers of gayatri sing to you: स्तुवंति त्वां सामगाः सामभिः (*stuvanti tvāṃ sāmagāḥ sāmabhiḥ*) the singers of saman praise you with samans. अर्चंत्यर्कमर्किणः (*arcantyarkamarkiṇaḥ*) Those who have arka worship the arka: पूजयंति त्वां ऋग्भिः होतारो मंत्रिणः (*pūjayanti tvāṃ ṛgbhiḥ hotāro mantriṇaḥ*) the hotris, the reciters of mantras, worship you with Rik verses. एवमनेन प्रकारेण सर्व एते ब्राह्मणाः याज्ञे कर्मणि हे शतक्रतो उद्वंशमिव येमिरेउद्येमिरे वंशमिव त्वां स्तुतिभिः हविर्भिश्च यज्ञेषु तवैव महिमानं वर्धयंतीत्यर्थः (*evamanena prakāreṇa sarva ete brāhmaṇāḥ yājñe karmaṇi he śatakrato udvaṃśamiva yemireudyemire vaṃśamiva tvāṃ stutibhiḥ havirbhiśca yajñeṣu tavaiva mahimānaṃ vardhayantītyarthaḥ*) In this way all these brahmins, in the sacrificial rite, O hundred-deed one, have raised you up like a bamboo; the meaning is that with hymns and oblations in sacrifices they increase your greatness alone. वंशो वनशयो भवति वने शयित इवास्ते वने शयित इवास्ते (*vaṃśo vanaśayo bhavati vane śayita ivāste vane śayita ivāste*) The bamboo lies in the forest: it stays as if lying in the forest, it stays as if lying in the forest; वनना च्छ्रयत इति वा संभजनाद्वा वल्लिभिः (*vananā cchrayata iti vā sambhajanādvā vallibhiḥ*) or it is resorted to for cutting, or because it is clung to by creepers. एवमत्र देवः अर्कशब्देनोच्यते मंत्रस्यार्कशब्दवाच्यत्वे अर्चंत्यर्कमर्किणः इत्येष एव निगमः (*evamatra devaḥ arkaśabdenocyate mantrasyārkaśabdavācyatve arcantyarkamarkiṇaḥ ityeṣa eva nigamaḥ*) Thus here a god is denoted by the word arka; for the word arka meaning a mantra, the Vedic passage is this very one, "they worship the arka, the arka-possessors." अर्किणो हि मंत्रिण एवाभिप्रेताः (*arkiṇo hi mantriṇa evābhipretāḥ*) For by arkinah the reciters of mantras alone are intended. वृक्षस्तु प्रसिद्ध एव (*vṛkṣastu prasiddha eva*) But the tree is well known indeed. तेन निगमस्तदभिदायको नैवास्ति (*tena nigamastadabhidāyako naivāsti*) Therefore there is no Vedic passage that denotes it.
+
+<!-- P3403800 -->
+Here Yaska has given the word brahmanah the meaning brahmanah (brahmins). Brahmins means those of the brahmin caste, and also priests such as Brahma who take part in sacrifices and the like. For the word vamsa he has given the meaning वंशो वनशयो भवति वननाच्छ्रयत इति वा (*vaṃśo vanaśayo bhavati vananācchrayata iti vā*): that is, the bamboo is named vamsa because it is in the forest; or because bamboo clumps make a sound when they rub against one another in the blows of the wind, it is named vamsa; or because it is surrounded by creepers, it is named vamsa. So he has said.
+
+<!-- P3403801 -->
+अर्किणः (*arkiṇaḥ*) Arkinah अर्चनहेतुमंत्रयुक्ता होतारः (*arcanahetumantrayuktā hotāraḥ*) means the hotris, who are furnished with mantras that are the means of worship. अर्का मंत्रा एषां संतीत्यर्किणः होतारः (*arkā mantrā eṣāṃ santītyarkiṇaḥ hotāraḥ*) They are arkinah, the hotris, because they have arkas, mantras. Since the word arka (Rik) has the explanation of mantra, those who praise with those mantras are called arkinah; that is, the priests of the hotri class who recite the Rik verses in the form of shastra.
+
+<!-- P3403802 -->
+ब्राह्मणः (*brāhmaṇaḥ*) For this word the commentators have given the meaning brahmins, beginning with the priest called Brahma. Yaska has explained it simply as brahmins.
+
+<!-- P3403803 -->
+शतक्रतो (*śatakrato*) The explanation of the meaning of this word we have already given.
+
+<!-- P3403804 -->
+वंशमिव (*vaṃśamiva*) The explanation of this word also is in Yaska's own rendering of the meaning.
+
+<!-- P3403805 -->
+वंशो वनशयो भवति वननाच्छ्रयत इति वा (*vaṃśo vanaśayo bhavati vananācchrayata iti vā*) The reason the name vamsa came to the bamboo is that it grows in the forest and lies fallen there; or that other creepers and trees grow clinging around it.
+
+<!-- P3403806 -->
+पविः (*paviḥ*) (25)
+
+<!-- P3403807 -->
+पवी रथनेमिर्भवति यद्विपुनाति भूमिम् (*pavī rathanemirbhavati yadvipunāti bhūmim*) Pavi is the felly of a chariot, because it purifies the earth. "उत पव्या रथानामद्रिं भिन्दन्त्योजसा (*uta pavyā rathānāmadriṃ bhindantyojasā*)" "And with the fellies of their chariots they split the mountain by their might." "तं मरुतः क्षुरपविना व्ययुः (*taṃ marutaḥ kṣurapavinā vyayuḥ*)" "Him the Maruts struck with a razor-edged felly." इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) Thus there are also two Vedic passages. (10)
+
+<!-- P3403808 -->
+Pavi means the iron band around a chariot wheel (the tire). Since it purifies (cleanses) the earth as it rolls over it, the name pavi came to it.
+
+<!-- P3403809 -->
+The Rik of the example:
+
+<!-- P3403810 -->
+उत स्म ते परुष्ण्यामूर्णा वसत शुंध्यवैः (*uta sma te paruṣṇyāmūrṇā vasata śundhyavaiḥ*) And they dwell in the Parushni, clothed in bright wool; उत पव्या रथानामद्रिं भिंदंत्योजसा (*uta pavyā rathānāmadriṃ bhindantyojasā*) and with the fellies of their chariots they split the mountain by their might.
+
+<!-- P3403811 -->
+(Rigveda Samhita 5-52-9)
+
+<!-- P3403812 -->
+Its meaning:
+
+<!-- P3403813 -->
+The Marut deities dwell by the river Parushni. They are covered with a radiant and pure brilliance. And with the strength that lies in the fellies of their chariots they split the cloud.
+
+<!-- P3403814 -->
+An example from a Brahmana passage for the word pavi in the sense of the felly of a chariot:
+
+<!-- P3403815 -->
+देवा वै वृत्रस्य मर्म नाविंदंस्तं मरुतः क्षुरपविना (*devā vai vṛtrasya marma nāvindaṃstaṃ marutaḥ kṣurapavinā*) The gods did not find the vital spot of Vritra; the Maruts him with a razor-edged felly व्ययुः स वा एनं तदतपंस्तस्मात्सांपनाः (*vyayuḥ sa vā enaṃ tadatapaṃstasmātsāmpanāḥ*) struck; he indeed then scorched him; therefore (they are called) Sampanas.
+
+<!-- P3403816 -->
+(Maitrayaniya Samhita 1-10-14)
+
+<!-- P3403817 -->
+वक्षः (*vakṣaḥ*) (26)
+
+<!-- P3403818 -->
+वक्षो व्याख्यातम् (*vakṣo vyākhyātam*) Vaksah has been explained. (2)
+
+<!-- P3403819 -->
+The word vaksah has been explained before.
+
+<!-- P3403820 -->
+(Nirukta chapter 4. section 16)
+
+<!-- P3403821 -->
+धन्व (*dhanva*) (27)
+
+<!-- P3403822 -->
+धन्वान्तरिक्षं धन्वन्त्यस्मादापः (*dhanvāntarikṣaṃ dhanvantyasmādāpaḥ*) Dhanva is the atmosphere, because from it the waters flow.
+
+<!-- P3403823 -->
+"तिरो धन्वाति रोचते (*tiro dhanvāti rocate*)" "Across the atmosphere he shines": इत्यपि निगमो भवति (*ityapi nigamo bhavati*) thus there is also a Vedic passage. (3)
+
+<!-- P3403824 -->
+Dhanva means the atmosphere. The rain water shines as it falls through it.
+
+<!-- P3403825 -->
+The Rik of the example:
+
+<!-- P3403826 -->
+यः परस्याः परावतस्तिरो धन्वातिरोचते (*yaḥ parasyāḥ parāvatastiro dhanvātirocate*) He who shines across the dhanva beyond the farthest distance; स नः पर्षदति द्विषः (*sa naḥ parṣadati dviṣaḥ*) may he carry us across our enemies.
+
+<!-- P3403827 -->
+(Rigveda Samhita 10-187-2)
+
+<!-- P3403828 -->
+Its meaning:
+
+<!-- P3403829 -->
+May that Agni who pervades and shines through the desert or the region of the atmosphere, spread over very distant places, carry us across the affliction of enemies.
+
+<!-- P3403830 -->
+सिनम् (*sinam*) (28)
+
+<!-- P3403831 -->
+42 **NOTE** सिनमन्नं भवति सिनाति भूतानि (*sinamannaṃ bhavati sināti bhūtāni*) Sina is food, because it binds beings. "येन स्मा सिनं भरथः सखिभ्यः (*yena smā sinaṃ bharathaḥ sakhibhyaḥ*)" "By which you two bring food for your friends": इत्यपि निगमो भवति (*ityapi nigamo bhavati*) thus there is also a Vedic passage. (4)
+
+<!-- P3403832 -->
+Sina means food. For there is indeed a close connection between food and living beings.
+
+<!-- P3403833 -->
+The Rik of the example:
+
+<!-- P3403834 -->
+इमा उ वां भृमयो मन्यवना युवावते न तुज्या अभूवन् (*imā u vāṃ bhṛmayo manyavanā yuvāvate na tujyā abhūvan*) These, indeed, are your restless ones, O you who are zealous; like (people) belonging to a youth, they have become oppressed. क्व (*kva*) Where is **NOTE** त्यदिंद्रावरुणा यशो वां येन स्मा सिनं भरथः सखिभ्यः (*tyadindrāvaruṇā yaśo vāṃ yena smā sinaṃ bharathaḥ sakhibhyaḥ*) that glory of yours, O Indra and Varuna, by which you bring food for your friends?
+
+<!-- P3403835 -->
+(Rigveda Samhita 3-62-1)
+
+<!-- P3403836 -->
+Its meaning:
+
+<!-- P3403837 -->
+O Indra and Varuna, let these people, who belong to you and, being confronted by enemies, wander about helpless, not be harmed by a youthful enemy. Where is that fame of yours, by which you obtain food for us, who are your friends?
+
+<!-- P3403838 -->
+इत्था (*itthā*) (29)
+
+<!-- P3403839 -->
+इत्थाऽमुथेत्येतेन व्याख्यातम् (*itthā 'muthetyetena vyākhyātam*) Ittha has been explained by the explanation of amutha. (5)
+
+<!-- P3403840 -->
+The particle (indeclinable) इत्था (*itthā*) was explained before, when the word अमुथा (*amuthā*) was explained. (Nirukta chapter 3, section 16)
+
+<!-- P3403841 -->
+सचा सहेत्यर्थः (*sacā sahetyarthaḥ*) Sacha has the meaning "together with".
+
+<!-- P3403842 -->
+"वसुभिः सचा भुवा (*vasubhiḥ sacā bhuvā*) "Together with the Vasus, being together"; वसुभिः सह भुवौ (*vasubhiḥ saha bhuvau*) the two who are with the Vasus. (6)
+
+<!-- P3403843 -->
+Sacha means saha (together), is the meaning.
+
+<!-- P3403844 -->
+The Rik of the example:
+
+**Progress note:** Done through PDF page 669
