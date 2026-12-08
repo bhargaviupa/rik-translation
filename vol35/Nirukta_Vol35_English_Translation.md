@@ -9192,4 +9192,131 @@ Tyam is tam; it is a pronoun. By a change of form, tyam stands in place of tam. 
 <!-- P3503035 -->
 त्यं सुमेषं महॆयू स्वर्विदं शतं यस्य सुभ्वः साकमीरते । (*tyaṃ sumeṣaṃ mahèyū svarvidaṃ śataṃ yasya subhvaḥ sākamīrate |*) "Him of good offerings, finder of heaven, whose hundred good helpers rise up together." (Rigveda Samhita 1-32-1)
 
-**Progress note:** Done through PDF page 446
+<!-- done W0087 (PDF pp. 446-452) -->
+<!-- P3503036 -->
+त्यमूषु वाजिनं देवजूतं सहावानं तरुतारं रथानां । (*tyamūṣu vājinaṃ devajūtaṃ sahāvānaṃ tarutāraṃ rathānāṃ |*) "Him, the swift, urged on by the gods, the mighty, the one who carries across the chariots." (Rigveda Samhita 10-178-1)
+
+<!-- P3503037 -->
+उदु त्यं जातेवेदसं देवं वहंति केतवः ॥ (*udu tyaṃ jātevedasaṃ devaṃ vahanti ketavaḥ ‖*) "The rays carry up him, the god Jatavedas." (Rigveda Samhita 1-50-1)
+
+<!-- P3503038 -->
+And so on. In these verses the word tyam means tam, "him".
+
+<!-- P3503039 -->
+Gopithaya: although the word go has many meanings, such as cow, water, ray, praiser, Soma, speech and the like, the commentator here has taken it to mean Soma. The author of the Vedarthayatna and some others have taken the word go to mean milk or ghee. This is not so suitable; the meaning Soma, which the commentator has given, is the right one.
+
+<!-- P3503040 -->
+The last quarter of every verse of this hymn, marudbhir agna a gahi, is recited again and again like a refrain.
+
+<!-- P3503041 -->
+Thus the thirty-sixth section in the tenth chapter of the Nirukta composed by the revered sage Yaska is concluded.
+
+<!-- P3503042 -->
+Now the thirty-seventh section (khanda).
+
+<!-- P3503043 -->
+The thirty-seventh section.
+
+<!-- P3503044 -->
+अभि त्वा पूर्वसीतये सृजामि सोम्यं मधु मरुद्भिरग्न आगहि (*abhi tvā pūrvasītaye sṛjāmi somyaṃ madhu marudbhiragna āgahi*) "For the first drinking I pour out for you the Soma-sweet; O Agni, come with the Maruts." (Rigveda Samhita 1-19-9) अभिसृजामि त्वा पूर्वसीतये पूर्वपानाय सोम्यं मधु सोममयं (*abhisṛjāmi tvā pūrvasītaye pūrvapānāya somyaṃ madhu somamayaṃ*) "I pour out for you for the first drinking the sweet that is of Soma, made of Soma;" the words so 'gne, O Agni, are given in English only; मरुद्भिः सहागच्छेति ॥ (*marudbhiḥ sahāgaccheti ‖*) "come together with the Maruts." (37)
+
+<!-- P3503045 -->
+अभि त्वा पूर्वसीतये सृजामि सोम्यंमधु । (*abhi tvā pūrvasītaye sṛjāmi somyaṃmadhu |*) "For the first drinking I pour out for you the Soma-sweet;" मरुद्भिरग्न आ गहि ॥ (*marudbhiragna ā gahi ‖*) "O Agni, come with the Maruts." (Rigveda Samhita 1-1-32-4) (Sa. Sam. Bha. A. 3-2 2-4).
+
+<!-- P3503046 -->
+He quotes the mantra that clearly shows Agni to be the middle god. O Agni, for the sacrifice that was begun long ago, I gather from all sides the sweet juice of Soma that is dear to you. Therefore come with the Marut deities.
+
+<!-- P3503047 -->
+अभिसृजामि त्वा पूर्वसीतये पूर्वपानाय सोम्यं मधु सोममयं (*abhisṛjāmi tvā pūrvasītaye pūrvapānāya somyaṃ madhu somamayaṃ*) "I pour out for you for the first drinking the sweet that is of Soma, made of Soma;" the words so 'gne, O Agni, are given in English only; मरुद्भिः सहागच्छेति ॥ (*marudbhiḥ sahāgaccheti ‖*) "come together with the Maruts." (37)
+
+<!-- P3503048 -->
+He explains the sense of the mantra. All the words have a clear sense. Since it is said here that Soma is gathered for you, this becomes an uncommon mark of the middle god.
+
+<!-- P3503049 -->
+आभि त्वा पूर्वपीतये सृजामि स्योम्यं मधु । (*ābhi tvā pūrvapītaye sṛjāmi syomyaṃ madhu |*) "For the first drinking I pour out for you the Soma-sweet;" मरुद्भिरग्न आ गहि ॥ (*marudbhiragna ā gahi ‖*) "O Agni, come with the Maruts." (9)
+
+<!-- P3503050 -->
+O Agni, for you to drink before all others I shall put the tasty Soma juice into the vessel and prepare it. Therefore come here together with the Marut deities.
+
+<!-- P3503051 -->
+Purvapitaye: for drinking before all others. The scholar Wilson has given a wrong sense to this word, "as old of", that is, as before. The sense given by the commentator, before all others, is the suitable one.
+
+<!-- P3503052 -->
+Abhisrijami: I gather from all sides, that is, I pour it into the vessel and prepare it.
+
+<!-- P3503053 -->
+Somyam: worthy of Soma, that which belongs to Soma.
+
+<!-- P3503054 -->
+Madhu: sweet, tasty. Somyam madhu means the tasty Soma juice; this is the intention.
+
+<!-- P3503055 -->
+Thus the thirty-seventh section in the tenth chapter of the Nirukta composed by the revered sage Yaska is concluded.
+
+<!-- P3503056 -->
+Now the thirty-eighth section (khanda). वेनो वेनतेः कांतिकर्मणस्तस्यैषा भवति ॥ (*veno venateḥ kāntikarmaṇastasyaiṣā bhavati ‖*) "Vena is from the root ven, meaning to love; of him is this verse." (38)
+
+<!-- P3503057 -->
+He shows the etymology of the word Vena, which comes next in order. This form is made from the root ven, meaning loveliness, with the suffix ach. It is read among the roots of the sense of loveliness (Ni. Pha. 2-6-4). The middle Vena is beloved by all the worlds. Because he does good to all, the sense is that he is an object of desire. The mantra that follows sets forth the praise of Vena.
+
+<!-- P3503058 -->
+Thus the thirty-eighth section in the tenth chapter of the Nirukta-bhashya composed by the revered sage Yaska is finished.
+
+<!-- P3503059 -->
+Now the thirty-ninth section (khanda). अयं वेनश्चोदयत्पृश्निगर्भा ज्योतिर्जरायू रजसो विमाने । (*ayaṃ venaścodayatpṛśnigarbhā jyotirjarāyū rajaso vimāne |*) "This Vena urged on the waters, the children of Prishni, he whose womb-covering is light, in the measuring-place of the air;" इममपां संगमे सूर्यस्य शिशुं न विप्रा मतिभी रिहंति (*imamapāṃ saṅgame sūryasya śiśuṃ na viprā matibhī rihanti*) "at the meeting of the waters and the sun, the wise with their thoughts caress him like a child." (Rigveda Samhita 10-123-1) अयं वेनश्चोदयत्पृश्निगर्भाः (*ayaṃ venaścodayatpṛśnigarbhāḥ*) "This Vena urged on the waters, the children of Prishni," the next word is given in English only: those whose wombs are of the best colour; गर्भा आप इति वा ज्योतिर्जरायुर्ज्योतिरस्य जरायुस्थानीयं भवति (*garbhā āpa iti vā jyotirjarāyurjyotirasya jarāyusthānīyaṃ bhavati*) "the waters are the wombs, or: jyotirjarayu, the light is his womb-covering, it stands in the place of the womb-covering;" जरायुर्जरया गर्भस्य जरया यूयत इति (*jarāyurjarayā garbhasya jarayā yūyata iti*) "jarayu is of jara, the womb, or it is joined with jara;" वेममपां च संगमने सूर्यस्य च शिशुमिव विप्रा मतिभी रिहंति लिहंति स्तुवंति वर्धयंति पूजयंतीति वा (*vemamapāṃ ca saṅgamane sūryasya ca śiśumiva viprā matibhī rihanti lihanti stuvanti vardhayanti pūjayantīti vā*) "and at the meeting of these waters and of the sun, the wise with their thoughts rihanti like a child, that is, they lick, praise, make grow, or worship;" शिशुः शंसनीयो भवति श्रीतेर्वा स्याद्दानकर्मणश्चिरलब्धो गर्भो भवत्यसुनीतिरसून्नयति तस्यैषा भवति ॥ (*śiśuḥ śaṃsanīyo bhavati śrītervā syāddānakarmaṇaściralabdho garbho bhavatyasunītirasūnnayati tasyaiṣā bhavati ‖*) "a child is one to be praised, or it may be from the root shri in the sense of giving, a womb long awaited; asuniti is the one who leads the breaths; of him is this verse." (39)
+
+<!-- P3503060 -->
+अयं वेनश्चोदयत् पृश्निगर्भा ज्योतिर्जरायू रजसो विमाने । (*ayaṃ venaścodayat pṛśnigarbhā jyotirjarāyū rajaso vimāne |*) "This Vena urged on the waters, the children of Prishni, he whose womb-covering is light, in the measuring-place of the air;" इममपां संगमे सूर्यस्य शिशुं न विप्रा मतिभी रिहंति ॥ (*imamapāṃ saṅgame sūryasya śiśuṃ na viprā matibhī rihanti ‖*) "at the meeting of the waters and the sun, the wise with their thoughts caress him like a child."
+
+<!-- P3503061 -->
+He quotes the mantra that sets forth the praise of Vena. Vena, the beloved middle god, being as it were the embryo in the middle of the cloud lit up by lightning, stays in the air that produces water and urges the waters joined with the rays of the sun to pour down on the earth in the rainy season. This Vena, who stands at the meeting place of the water in the air and the rays of the sun, the wise praisers worship with their praises, as parents their child.
+
+<!-- P3503062 -->
+अयं वेनश्चोदयत् पृश्निगर्भाः प्राष्टवर्ण गर्भा अप इति वा ज्योतिर्जरायुः ज्योतिरस्य (*ayaṃ venaścodayat pṛśnigarbhāḥ prāṣṭavarṇa garbhā apa iti vā jyotirjarāyuḥ jyotirasya*) "This Vena urged on the waters, the children of Prishni, those whose wombs are of the best colour, or the waters; jyotirjarayu, the light is his" womb-covering; jarayu is so called from jara, जूयत इति वा । (*jūyata iti vā |*) "or it is joined." इममपां च संगमने सूर्यस्य च, (*imamapāṃ ca saṅgamane sūryasya ca,*) "At the meeting of these waters and of the sun," शिशुमिव विप्रा मतिभी रिहंति लहंति स्तुवंति वर्धयंति पूजयंतीति वा ॥ (*śiśumiva viprā matibhī rihanti lahanti stuvanti vardhayanti pūjayantīti vā ‖*) "the wise with their thoughts caress him like a child; they lick, praise, make grow, or worship."
+
+<!-- P3503063 -->
+He explains the sense of the mantra. The explanation of prishnigarbhah is prashtavarna. Those that have an excellent colour are the rays of the sun. The waters, held for eight months, they have in their middle like an embryo. Jarayu is the bag that wraps the embryo. As the embryo grows, it comes into being. After birth, the special piece of flesh that falls from a cow or a woman is called jara in common use. The root riha is read among the roots of the sense of worship (Nigha. 3-14-11).
+
+<!-- P3503064 -->
+शिशुः शंसनीयो भवति । (*śiśuḥ śaṃsanīyo bhavati |*) "A child is one to be praised." श्रीतेर्वा स्याद्दान कर्मणः ऒरलब्धो गर्भ इति ॥ (*śrītervā syāddāna karmaṇaḥ òralabdho garbha iti ‖*) "Or it may be from the root shri, in the sense of giving; the womb long awaited." **NOTE**
+
+<!-- P3503065 -->
+He gives the derivation of the word shishu, which occurs in the Veda. One who is praised by his father and others. Or one who is adorned from time to time with new garments. People take delight in dressing a child in various clothes and ornaments. Or this form is made from the root sho, in the sense of giving. It is given by the man to the woman to be borne as an embryo. It is well known among women to say to one another, "I have held a womb for a long time."
+
+<!-- P3503066 -->
+असुनीतिः असून्नयति । (*asunītiḥ asūnnayati |*) "Asuniti is the one who leads the breaths." तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) "Of him is this verse."
+
+<!-- P3503067 -->
+He explains the derivation of the word asuniti, which comes next in order. The breath, which is of the nature of the middle Indra, is called asuniti. When he leaves the body, he carries with him to another body their breaths, that is, the senses. The Shruti explains this meaning by the words प्राणमुत्क्रामंतं सर्वे प्राणा उत्क्रामंति (*prāṇamutkrāmantaṃ sarve prāṇā utkrāmanti*) "when the breath departs, all the breaths depart." The next mantra sets forth the praise of this god Asuniti.
+
+<!-- P3503068 -->
+अयं वेनश्चोदयुत्पृश्निगर्भा ज्योतिर्जरायू रजसो विमाने । (*ayaṃ venaścodayutpṛśnigarbhā jyotirjarāyū rajaso vimāne |*) "This Vena urged on the waters, the children of Prishni, he whose womb-covering is light, in the measuring-place of the air;" इममपां संगमे सूर्यस्य शिशुं न विप्रा मतिभी रिहंति ॥ (*imamapāṃ saṅgame sūryasya śiśuṃ na viprā matibhī rihanti ‖*) "at the meeting of the waters and the sun, the wise with their thoughts caress him like a child."
+
+<!-- P3503069 -->
+This god called Vena, who is hidden shining in the middle of the cloud, stays in the air and urges the waters there (that are the embryo of the rays of the sun, that is, those in the middle of the cloud) to fall on the earth in the form of rain. This god, who is in the air between the waters and the sun, the wise praising people worship with their praises, as parents cherish and fondle their child.
+
+<!-- P3503070 -->
+Jyotirjarayu: the shining cloud is the jarayu. Jarayu means उदरे गर्भो येन वेष्टितोऽवतिष्ठते तज्जरायुः । (*udare garbho yena veṣṭito 'vatiṣṭhate tajjarāyuḥ |*) "that by which the embryo in the womb is wrapped and stays is the jarayu." That which holds in its womb some object as an embryo, that is, as if within, is called jarayu. Here, because the cloud holds water in its middle (in its womb) as an embryo, this cloud is called jarayu. In the present context the intention for the word jyotirjarayu is that, as there is water in the form of an embryo in the middle of the cloud, this shining god Vena is in the middle of the cloud.
+
+<!-- P3503071 -->
+Vimane: विमीयंते निर्मीयंते अस्मिन्नाप इति विमानमंतरिक्षं । (*vimīyante nirmīyante asminnāpa iti vimānamantarikṣaṃ |*) "The air is the vimana because the waters are measured out, formed, in it." With the help of the rays of the sun the water of the sea and other reservoirs is drawn upward as vapour, and there, that is, in the air, that vapour is changed (formed) into clouds full of water; therefore the air is called vimana.
+
+<!-- P3503072 -->
+Prishnigarbhah: तस्य गर्भभूताः । (*tasya garbhabhūtāḥ |*) "those that are the embryo of him." Prishni means Aditya, the sun; the waters that are the embryo of him, that is, produced by his action, are said to be the embryo of Prishni, or Aditya. **NOTE** पृश्नयः सप्तोज्ज्वलवर्णाः सूर्यर्श्मयः तेषां गर्भभूत अंतरिक्षस्था अपः । (*pṛśnayaḥ saptojjvalavarṇāḥ sūryarśmayaḥ teṣāṃ garbhabhūta antarikṣasthā apaḥ |*) "Or the prishnis are the sun's rays of seven shining colours; the waters in the air are their embryo." The various, that is, seven kinds of rays of the sun are spread in the air. The waters that are in the middle of them in the form of clouds are called prishnigarbhah.
+
+<!-- P3503073 -->
+Shishum na vipra matibhih rihanti: two senses may be given for the word lihanti. Since the use of the letter r in place of l is especially found in the Rigveda (as the word arankritah stands in place of alankritah), here rihanti means lihanti. According to the sense of the root liha, in the sense of tasting, lihanti means they lick, they kiss. As mother and father or relatives fondle and cherish their child with love and trust, so the wise praisers worship this Vena with great reverence. Here, according to the Nirukta statement rihetirarchatikarma, it can be said that the sense is they worship.
+
+<!-- P3503074 -->
+Yaska has given the etymology for this verse.
+
+<!-- P3503075 -->
+अयं वेनश्चोदयत्पृश्निगर्भा (*ayaṃ venaścodayatpṛśnigarbhā*) "This Vena urged on the waters, the children of Prishni," the word jyotirjarayu is given in English only; ज्योतिरस्य जरायुस्थानीयं भवति । (*jyotirasya jarāyusthānīyaṃ bhavati |*) "the light is his, it stands in the place of the womb-covering." जरायुर्जरया गर्भस्य जरया यूयत इति (*jarāyurjarayā garbhasya jarayā yūyata iti*) "Jarayu is of jara, the womb, or it is joined with jara;" वेममुपां च संगमने सूर्यस्य च शिशुमिव विप्रा मतिभी रिहंति लिहंति स्तुवंति वर्धयंति पूजयंतीति वा ॥ (*vemamupāṃ ca saṅgamane sūryasya ca śiśumiva viprā matibhī rihanti lihanti stuvanti vardhayanti pūjayantīti vā ‖*) "and at the meeting of these waters and of the sun, the wise with their thoughts caress him like a child; they lick, praise, make grow, or worship." शिशुः शंसनीयो भवति । (*śiśuḥ śaṃsanīyo bhavati |*) "A child is one to be praised." शिशीतेर्वा स्याद्दानकर्मणः । (*śiśītervā syāddānakarmaṇaḥ |*) "Or it may be from the root shi in the sense of giving." चिरलब्धो गर्भो भवति ॥ (*ciralabdho garbho bhavati ‖*) "It is a womb long awaited." (Ni. 10-39)
+
+<!-- P3503076 -->
+अयं वेनश्चोदयत् पृश्निगर्भाः प्रष्टवर्णगर्भा आप इति (*ayaṃ venaścodayat pṛśnigarbhāḥ praṣṭavarṇagarbhā āpa iti*) "This Vena urged on the waters, the children of Prishni, those whose wombs are of the best colour, or the waters," or so on: Prishni means Aditya, the sun. The sense of the word prishnigarbhah is the waters drawn up by the excellent colour or the rays of this sun (ashtah, obtained). रश्म्यंतर्गताः परिपक्वाः आपो मासाष्टकेन संभृताः ताः वेनश्चोदयति प्रावृषि वर्षभावेन (*raśmyantargatāḥ paripakvāḥ āpo māsāṣṭakena sambhṛtāḥ tāḥ venaścodayati prāvṛṣi varṣabhāvena*) "The waters that have gone into the rays, ripened, stored for eight months, those Vena urges on in the rainy season in the form of rain," the verb prerayati follows: he impels. The intention of the sentence is that the waters of reservoirs and the like, drawn up by the rays of the sun, are carried into the air as vapour, there ripened for eight months, that is, changed into the form of clouds, and Vena makes those waters fall on the earth in the form of rain in the rainy season.
+
+<!-- P3503077 -->
+ज्योतिर्जरायुर्ज्योतिरस्य जरायुस्थानीयं भवति । (*jyotirjarāyurjyotirasya jarāyusthānīyaṃ bhavati |*) "Jyotirjarayu: the light is his, it stands in the place of the womb-covering." जरायुर्जरया गर्भस्य जरया यूयत इति वा (*jarāyurjarayā garbhasya jarayā yūyata iti vā*) "Jarayu is of jara, the womb, or it is joined with jara." Jyotih means the light called lightning. Vena, who holds such light in the form of an embryo. What is jarayu here? Jaraya garbhasya: that which at first is small and grows step by step is called jarayu. प्रसूताया गोः स्त्रियो वा पश्चात् पतति सा जरेत्युच्यते । (*prasūtāyā goḥ striyo vā paścāt patati sā jaretyucyate |*) "What falls after the delivery of a cow or a woman is called jara." तया च योयते मिश्र्यते (*tayā ca yoyate miśryate*) "And that which is joined, mixed, with it" is called jarayu. What falls out of the womb of a cow or a woman at the time of delivery is called jara, that is, the afterbirth. The thing (the animal) that is joined with that afterbirth is called jarayu. The animal that has an embryo is called jarayu. In the present verse the intention is that the light (the lightning) is in the form of the embryo of the cloud, that is, Vena, who is of the nature of light and has the form of lightning, is in the form of the embryo of the clouds.
+
+**Progress note:** Done through PDF page 452
