@@ -6322,4 +6322,83 @@ These eighteen roots stated below are roots denoting the action of desire (wishi
 <!-- P3402042 -->
 (4) श्रवः (*śravaḥ*) **NOTE** To the root shru in the sense of hearing, in the passive, the suffix asun; guna to the u of the root, and the substitute av. The fame of the food that is described is heard; since there is no difference between quality and its possessor, food that has fame is stated by the name of fame itself. Example: मर्तं दधासि श्रवसे दिवे दिवे (*martaṃ dadhāsi śravase dive dive*) (Rigveda Samhita 1-2-33-2) अभिश्रव ऋज्यंतः (*abhiśrava ṛjyantaḥ*) (Rigveda Samhita 4-7-93). In such Vedic passages as अक्षितिश्रवः (*akṣitiśravaḥ*) the Veda commentary states clearly that shravas is a name of food. In the Nirukta commentary it is stated in two ways. Both prayah and shravah are well known as names of food. Between these two, scholars must decide the opinion of the Nirukta author. (5) पृक्षः (*pṛkṣaḥ*) The root is पृची (*pṛcī*) in the sense of संपर्के (*samparke*) (contact). When the Unadi suffix kvip comes, the augment kuk to the root. That which is in contact with those who know the nature of food. In the commentary on the mantra पायो तव प्र पृञ्चती (*pāyo tava pra pṛñcatī*) Madhava has stated the sense of giving for the root prchi. Food is that which is given to those who ask. Skandasvamin has said that prksha is a name of food. Example: अग्निं विश्वा अभि पृक्षः सचंते (*agniṃ viśvā abhi pṛkṣaḥ sacante*) (Rigveda Samhita 1-5-16-2) पृक्षो वहतमश्विना (*pṛkṣo vahatamaśvinā*) (Rigveda Samhita 1-4-2-6). (6) पितुः (*pituḥ*) The root is पा (*pā*) in the sense of रक्षणे (*rakṣaṇe*) (protecting). The suffix tu prescribed by the sutra कमुमसिजसिभा (*kamumasijasibhā*) (Unadi 1-20). By the rule of "variously" i to the root. Food is that which is to be protected. The root is ओप्यायी (*opyāyī*) in the sense of वृद्धौ (*vṛddhau*) (growing); when the suffix tu comes to this root also, the substitute pi for the root: that which causes growth. Example: पितुं न स्तोषम् (*pituṃ na stoṣam*) (Rigveda Samhita 2-5-6-1) प्रमन्दिने पितुमदर्चना वचः (*pramandine pitumadarcanā vacaḥ*) (Rigveda Samhita 1-7-12-1). (7) वयः (*vayaḥ*) To the root वी गतिप्रजनकान्त्यशनखादनेषु (*vī gatiprajanakāntyaśanakhādaneṣu*) the suffix asun, guna and the substitute ay. Vayas is a word ending in s. By the difference of the case relations, all the meanings such as going are possible in food. Or to the root vaya in the sense of going the suffix asun. Example: बृहदस्मे वय इंद्रो दधाति (*bṛhadasme vaya indro dadhāti*) (Rigveda Samhita 2-1-10-2) परिष्क्रं सनोमनवां वयोगातव (*pariṣkraṃ sanomanavāṃ vayogātava*) (Rigveda Samhita 5-5-16-4). Some read सुतः (*sutaḥ*) in place of this word. Then to the root षूञ् (*ṣūñ*), in the sense of bringing forth creatures, by the sutra तातप्रातलात सुत (*tātaprātalāta suta*) the suffix kta, and shortening of the root is also irregularly fixed. Food is that which arises from rain. The Shruti says: from the sun rain, from rain food, from it creatures. The Vedic passage must be sought for this. (8) सिनम् (*sinam*) The root is षिञ् (*ṣiñ*) in the sense of बंधने (*bandhane*) (binding). By the sutra इण् सिञ् जी (*iṇ siñ jī*) ... भ्यो नक् (*bhyo nak*) (Unadi 3-2) the suffix nak. Since it has the mark k, there is no guna. That which has bound beings, which makes them be; without food they die of hunger. By it one is bound. For the sake of food servants and the like are attached. Example: येन स्मासिनं भरतः सखिभ्यः (*yena smāsinaṃ bharataḥ sakhibhyaḥ*) (Rigveda Samhita 3-4-9-1) **NOTE**. (9) अवः (*avaḥ*) The root is अव (*ava*); it has many meanings such as protecting and going. If the suffix asun comes to it, it becomes avan, a word ending in s. All the root meanings such as protecting can be stated for food. By it the world is protected, and so on. Example: श्रवत् ब्रह्मण्यवसागमत् (*śravat brahmaṇyavasāgamat*) अग्निर्गिरोऽवसा वेतु धीतिम् (*agnirgiro 'vasā vetu dhītim*) (Rigveda Samhita 1-5-25-4)
 
-**Progress note:** Done through PDF page 365
+<!-- done W0078 (PDF pp. 365-368) -->
+<!-- P3402043 -->
+(10) क्षु (*kṣu*) The roots are टु-क्षु-शब्दे (*ṭu-kṣu-śabde*) (tu, ksu, in the sense of sound) and क्षि-निवासगत्योः (*kṣi-nivāsagatyoḥ*) (ksi in the senses of dwelling and going). To these comes the suffix ku with the mark d, prescribed by the sutra खनिशृभ्यां डिच्च (*khaniśṛbhyāṃ ḍicca*) (Unadi 1-32). Since it has the mark d, the u of the root is dropped. It is praised by the praisers; since food too is a deity, it is praised in many hymns; the meaning is that by it the world dwells. Example: त्वं वाजस्य क्षुमतो रायु ईशिषे (*tvaṃ vājasya kṣumato rāyu īśiṣe*) (Rigveda Samhita 2-5-18-5) आ तू न इंद्र क्षुमंतम् (*ā tū na indra kṣumantam*) (Rigveda Samhita 6-5-32-1)
+
+<!-- P3402044 -->
+(11) धासि (*dhāsi*) By the rule of "variously", the suffix si prescribed by the sutra प्लुषिशुषिकुषिभ्यः क्सिः (*pluṣiśuṣikuṣibhyaḥ ksiḥ*) (Unadi 3,158) comes to the root दाञ् (*dāñ*). Though it has the mark k, the substitute i does not come by the sutra घुमास्था (*ghumāsthā*). It is given to those who ask; food is that which makes one hold life. Example:
+
+<!-- P3402045 -->
+विदत्सर मा तनयाय धासिम् (*vidatsara mā tanayāya dhāsim*) (Rigveda Samhita 1-5-13-)
+
+<!-- P3402046 -->
+(12) इरा (*irā*) This is explained among the names of rivers (1-13-25).
+
+<!-- P3402047 -->
+(13) इला (*ilā*) ईड्यते इति इला (*īḍyate iti ilā*) (that which is praised is ila). When it is eaten the digestive fire blazes up more, it is placed in the belly, and by the food eaten they sleep. One who is hungry gets no sleep. Example:
+
+<!-- P3402048 -->
+अस्मा इलां सवीरा मा यजामहे (*asmā ilāṃ savīrā mā yajāmahe*) (Rigveda Samhita 1-3-30-4)
+
+<!-- P3402049 -->
+(14) इषम् (*iṣam*) The root is इषु (*iṣu*) in the sense of इच्छायाम् (*icchāyām*) (wishing). If kvip comes to it, everything is dropped and is remains. Since in the Veda it is generally seen only in the accusative singular, it is stated so. That which is wished by all; or kvip to the root ishu in the sense of going; that which is attained by all. Example:
+
+<!-- P3402050 -->
+इषं स्तोतृभ्य आभर (*iṣaṃ stotṛbhya ābhara*) (Rigveda Samhita 3-8-11-1) अश्विना यज्वरीरिषः (*aśvinā yajvarīriṣaḥ*) (Rigveda Samhita 1-1-5-1)
+
+<!-- P3402051 -->
+(15) ऊर्क् (*ūrk*) This too is a name of food. ऊर्जयति इति ऊर्क् (*ūrjayati iti ūrk*) (it gives strength, therefore urk): it makes one living and strong. Skandasvamin's view is that this word is from the word pakva (cooked) or supravrkta. In the word pakva, if the p is dropped, kva remains. Here, if a transposition of letters comes, u for v, and the augment ruk; lengthening. In सुप्रवृक्तं (*supravṛktaṃ*) the root is vrsch. Dropping of r. When kvip comes, dropping of the initial of the conjunct; u for a, and the augment ruk. Since it is read in the group beginning with prsodara, all these changes are established. By it life is held, or one lives. The root is ऊर्ज (*ūrja*) in the senses of बलप्राणनयोः (*balaprāṇanayoḥ*) (strength, breathing). The suffix kvip to it in the sense of the instrument. At the end of the word, the change to k. Urk. Example: यंसि त्मनमूर्जं न विश्वथ क्षरध्यै (*yaṃsi tmanamūrjaṃ na viśvatha kṣaradhyai*) (Rigveda Samhita 1-5-5-3)
+
+<!-- P3402052 -->
+(16) रसः (*rasaḥ*) This is explained among the names of water (1-12-35). When it is a synonym of food, the example is: महे यत् पितृ ईं रसः दिवे कः (*mahe yat pitṛ īṃ rasaḥ dive kaḥ*) (Rigveda Samhita 1-5-15-5)
+
+<!-- P3402053 -->
+(17) स्वधा (*svadhā*) When the word sva is the upapada, if the suffix ka prescribed by the sutra गेहे कः (*gehe kaḥ*) comes to the root धाञ् (*dhāñ*) by the rule of "variously", the a of the root is dropped by the sutra आतोलोपइट च (*ātolopaiṭa ca*). In the feminine tap. That which is given to one's own people, that which is held in oneself; food is that which is collected from one's own wealth. Example: विश्वा हि माया अवसि स्वधावः (*viśvā hi māyā avasi svadhāvaḥ*) (Rigveda Samhita 4-8-24-1) आदह स्वधामनु (*ādaha svadhāmanu*) (Rigveda Samhita 1-1-11-4)
+
+<!-- P3402054 -->
+(18) अर्कः (*arkaḥ*) The root is अर्च (*arca*) in the sense of पूजायाम् (*pūjāyām*) (worshipping). The suffix ka by the sutra कृदाधारार्चिकहभ्यः कः (*kṛdādhārārcikahabhyaḥ kaḥ*) (Unadi 3-28). By चोः कुः (*coḥ kuḥ*) the c of the root becomes k. Arka: food is that which is worshipped. The Vedic passage must be sought.
+
+<!-- P3402055 -->
+(19) क्षद्म (*kṣadma*) This is explained among the names of water (1-12-3). It remains firm in its own function, such as removing hunger; one who has eaten it becomes strong of body and firm; so it is said also in the Shruti अहमन्न (*ahamanna*) **NOTE** (I am food; I eat the eater of food). Madhava has stated the sense of eating for the root क्षदि (*kṣadi*). The meaning is: that which is eaten by one who is hungry. Example: स्वादु क्ष्मद्मापो वसतो स्योन्स्वकृत् (*svādu kṣmadmāpo vasato syonsvakṛt*)
+
+<!-- P3402056 -->
+(20) नेमः (*nemaḥ*) The root is णीञ् (*ṇīñ*) in the sense of प्रापणे (*prāpaṇe*) (leading to). By the sutra अर्तिस्तु सुहु (*artistu suhu*) (Unadi 1-147) the suffix man. Making that the cause, guna to the long i of the root. Nemah. It brings to a good end the one who gives; by it the journey of the body is passed.
+
+<!-- P3402057 -->
+Some read नेमा (*nemā*) ending in n. Then it must be understood that, by the rule of "variously", the n of the suffix man does not get the name of a dropped letter. The commentator on that sutra also says so. Or the form is established by the suffix manin. The Vedic passage must be sought and the reading decided.
+
+<!-- P3402058 -->
+(21) ससम् (*sasam*) The root is सस (*sasa*) in the sense of स्वप्ने (*svapne*) (sleeping). By the sutra पुंसि संज्ञायां घः प्रायेण (*puṃsi sañjñāyāṃ ghaḥ prāyeṇa*) the suffix gha. Since one who has eaten sleeps well, food is the means of sleep. One who is hungry does not sleep well. Example: ससेन चिद्विमु दायावहो वसु (*sasena cidvimu dāyāvaho vasu*) (Rigveda Samhita 1-4-9-3)
+
+<!-- P3402059 -->
+[22] नमः (*namaḥ*) The root is इमु (*imu*) **NOTE** in the senses of प्रह्वत्वे, शब्दे च (*prahvatve, śabde ca*) (bowing, and sound). When the suffix asun comes, it becomes namas, a word ending in s. As soon as one is born, it comes and joins of itself, through the good deeds of a former birth. Since it is a deity it is bowed to. People bow to those who have food, because of the food. Example: प्रवो महे महि नमो भरध्वम् (*pravo mahe mahi namo bharadhvam*) (Rigveda Samhita 1-5-1-2) एनावो अग्निं (*enāvo agniṃ*) नमसा (*namasā*) (Rigveda Samhita 5-2-21-1) ]
+
+<!-- P3402060 -->
+[23] आयुः (*āyuḥ*) By it the vital breaths remain. The root is अन (*ana*) in the sense of प्राणने (*prāṇane*) (breathing). The Unadi suffix un. Example: साहिसदमिद् विश्वायुः (*sāhisadamid viśvāyuḥ*) [Rigveda Samhita 1-2-22-3]
+
+<!-- P3402061 -->
+(24) सूनृता (*sūnṛtā*) This is explained among the names of dawn (1-8-14). **NOTE** They give abundantly to those who are hungry; the meaning is that it is prayed for by them. Or शोभना नरः सुनरः (*śobhanā naraḥ sunaraḥ*) (good men are sunarah): men who are fortunate in merit. By the sutra अन्येषामपि दृश्यते (*anyeṣāmapi dṛśyate*) lengthening of the former member. सूनृपुतायते विस्तीर्यते (*sūnṛputāyate vistīryate*): food increases among the meritorious. The root is तनु (*tanu*) in the sense of विस्तारे (*vistāre*) (spreading). The suffix da. In the feminine top. Example: पुरुणीथे जरते सूनृतावान् (*puruṇīthe jarate sūnṛtāvān*) (Rigveda Samhita 1-4-25-7) अश्विना सूनृतावती (*aśvinā sūnṛtāvatī*) (Rigveda Samhita 1-2-4-3)
+
+<!-- P3402062 -->
+(25) ब्रह्म (*brahma*) The root is बृहि (*bṛhi*) in the sense of वृद्धौ (*vṛddhau*) (growing). By the sutra बृंहेर्नलोपश्च (*bṛṃhernalopaśca*) (Unadi 4-141) the suffix manin. The n of the augment num, which comes because of the mark i, is dropped. Brahman is a word ending in n. By creatures it becomes more. Though it is always eaten by creatures, it does not decrease. As the Shruti statement जातान्यन्नेन वर्धंते (*jātānyannena vardhante*) (those born grow by food) says, beings grow by food. Example: उप ब्रह्माणि वाघुतः (*upa brahmāṇi vāghutaḥ*) (Rigveda Samhita 1-1-5-5)
+
+<!-- P3402063 -->
+(26) वर्चः (*varcaḥ*) The root is वर्च (*varca*) in the sense of दीप्तौ (*dīptau*) (shining). If the suffix asun comes, it becomes varchas, a word ending in s; food gives brightness to the body and the like. Example: तमा संसृज वर्चसा (*tamā saṃsṛja varcasā*) (Rigveda Samhita 1-2-12-3) सं माग्ने वर्चसा सृज (*saṃ māgne varcasā sṛja*) (Rigveda Samhita 1-2-13-4) आयुषा सह वर्चसा (*āyuṣā saha varcasā*) (Rigveda Samhita 8-3-27-4)
+
+<!-- P3402064 -->
+(27) कीलालम् (*kīlālam*) The root is कल (*kala*) in the sense of गतौ (*gatau*) (going), read in the churadi group. कीलबंधने (*kīlabandhane*): in the sense of binding. The sense of breaking is also stated. Or kila means the digestive fire. तं लाति (*taṃ lāti*): it increases that. When kila is the upapada, to the root by the sutra कर्मण्यण् (*karmaṇyaṇ*) (Panini sutra 3-2-1) the suffix an. In the sense of binding: it binds creatures dying of hunger, that is, it makes them remain alive. In the sense of breaking: since food is soft, it is easily broken. Example: कीलालपे सोमपृष्ठाय वेदसे (*kīlālape somapṛṣṭhāya vedase*) (Rigveda Samhita 8-4-22-4)
+
+<!-- P3402065 -->
+(28) यशः (*yaśaḥ*) This is explained among the names of water (1-12-35). That which gives brightness, that which brings fame; this is Madhava's view. Example:
+
+<!-- P3402066 -->
+यशो न पक्वं मधुगोष्ठंतरा (*yaśo na pakvaṃ madhugoṣṭhantarā*) (Rigveda Samhita 8-6-2-5) शुविद्युम्न यशस्वता (*śuvidyumna yaśasvatā*) (Rigveda Samhita 3-1-16-6)
+
+<!-- P3402067 -->
+Thus the twenty-eight names of food. (7)
+
+<!-- P3402068 -->
+——— अन्नं कस्मादानतं भूतेभ्योऽत्तेर्वा (*annaṃ kasmādānataṃ bhūtebhyo 'ttervā*): why is food called anna? It is bowed to by beings, or from the root of eating. As to how food got the name anna: आनतं भूतेभ्यः (*ānataṃ bhūtebhyaḥ*) (bent down by beings): when creatures eat their food, or when men take a meal, they lower the face, that is, bend, and eat; therefore food has the name anna. Or the word anna is derived from the root अद (*ada*) in the sense of भक्षणे (*bhakṣaṇe*) (eating), meaning "eat"; that is, food which is eaten is called anna. On this subject there is also the Shruti sentence अद्यतेऽत्ति च भूतानि (*adyate 'tti ca bhūtāni*) तस्मादन्नं तदुच्यत इति (*tasmādannaṃ taducyata iti*) (Taittiriya Upanishad 2) (it is eaten and it eats beings; therefore it is called food). अत्तिकर्माण उत्तरॆ भातवो दश (*attikarmāṇa uttarè bhātavo daśa*): the next ten roots are of the sense of eating. They are names of roots such as atti, meaning "eat". There are ten of these root-names. (1) आवयति (*āvayati*) (2) भर्वति (*bharvati*) (3) बभस्ति (*babhasti*) (4) वेति (*veti*) (5) वेवेष्टि (*veveṣṭi*) (6) अविष्यन् (*aviṣyan*) (7) बप्सति (*bapsati*) (8) भसथः (*bhasathaḥ*) (9) बब्धाम् (*babdhām*) (10) ह्वरति (*hvarati*). इति दशात्तिकर्माणः (*iti daśāttikarmāṇaḥ*): thus the ten roots of the sense of eating. (9) (1) आवयति (*āvayati*) He states the ten roots that express the action of eating. The prefix is a. The root is vi. Though stated in the adadi class, by the sutra बहुलं छंदसि (*bahulaṃ chandasi*) luk does not come to shap; because of shap, guna and the substitute ay. Or the root is वेज् (*vej*) in the sense of तंतुसंताने (*tantusantāne*) (weaving a web); bhvadi. Since roots have many meanings, the sense of eating appears here. By variation it becomes parasmaipada. Example: आ तु नः स वयति गव्यमश्व्यं (*ā tu naḥ sa vayati gavyamaśvyaṃ*) (Rigveda Samhita 6-2-2-10) (2) भर्वति (*bharvati*) The root is भर्व (*bharva*) in the sense of हिंसायाम् (*hiṃsāyām*) (injuring); bhvadi, parasmaipada. Lat. Here the sense is eating. Example: पृथून्यग्निरनु याति भर्वन् (*pṛthūnyagniranu yāti bharvan*) (Rigveda Samhita 4-5-8-2) तेन सूभर्वं शतवत् सहस्रम् (*tena sūbharvaṃ śatavat sahasram*) (Rigveda Samhita 8-3-10-5) (3) बभस्ति (*babhasti*) The root is भस (*bhasa*) in the senses of भर्त्सनदीप्त्योः (*bhartsanadīptyoḥ*) (reproaching, shining). Since it belongs to the juhotyadi class, the vikarana shlu comes to shap and doubling and the like come. Example: हरी इवांधांसि बप्सता (*harī ivāndhāṃsi bapsatā*) (Rigveda Samhita 1-2-26-2) (4) वेवेष्टि (*veveṣṭi*) The root is विष्लृ (*viṣlṛ*) in the sense of व्याप्तौ (*vyāptau*) (pervading). In the juhotyadi class the vikarana shlu; guna by the sutra shla; by the sutra णिजां त्रयाणां गुणः श्लौ (*ṇijāṃ trayāṇāṃ guṇaḥ ślau*) guna to the reduplicative syllable. The change to s. Example: स्वतैदयो यथातिथि ज्योतिष्कृत्या परिवेवेष्टि (*svataidayo yathātithi jyotiṣkṛtyā pariveveṣṭi*) यदा त्वा अतिथयः परिवेष्टि (*yadā tvā atithayaḥ pariveṣṭi*) मरुतः परिवेष्टारः (*marutaḥ pariveṣṭāraḥ*). Here the action of the causer appears.
+
+**Progress note:** Done through PDF page 368
