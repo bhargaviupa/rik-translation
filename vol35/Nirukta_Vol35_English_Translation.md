@@ -8386,4 +8386,143 @@ He shows an example of the fault of jamita. In a verse with words of various mea
 <!-- P3502770 -->
 यथाकथा च विशेषोऽजामि भवतीत्यपरम् (*yathākathā ca viśeṣo 'jāmi bhavatītyaparam*) And where there is a difference in whatever way, it does not become jami: this is the other. इति यथा (*iti yathā*) So, as in the example: like frogs out of the water, frogs as if from the water.
 
-**Progress note:** Done through PDF page 393
+<!-- done W0076 (PDF pp. 393-399) -->
+<!-- P3502771 -->
+There, even if a statement is repeated, if it somehow suggests a slight special shade of meaning, the fault of jamita does not arise. Because the meaning of the Veda is profound, the sense has to be understood with great effort. Therefore one should not simply leave it aside as a repetition; the teacher's view is that the meaning must be drawn out somehow. In the present case, mandukah, frogs, when there is no water, are without independent activity and without sound; in the same way, if I am not there, do not become so. Here, where there is silence, frogs become the comparison for the learned. In another sentence, by supposing the meaning "as frogs do not exist at all when there is no water, so, if I am not there, do not become so", water becomes the standard of comparison. Since such a distinction shows itself in the mantra in question too, there is no room for the fault of jamita. Something may be beautiful like honey, but there is no rule that it keeps dripping again and again; or something may be like gold, but there is no rule that it must be dear like gold. A heated lump of iron may look like gold, but it is not dear. Thus the two words have a slight difference.
+
+<!-- P3502772 -->
+वास्तोष्पतिः (*vāstoṣpatiḥ*) Vastoshpati: the word vastu comes from the root vas in the sense of dwelling. तस्य पाता वा पालयिता वा (*tasya pātā vā pālayitā vā*) He is the protector or guardian of that. तस्यैषा भवति (*tasyaiṣā bhavati*) Of him there is this verse. 16
+
+<!-- P3502773 -->
+He shows the derivation of the word Vastoshpati, which comes next in order. He too becomes a middle-region deity through his Rudra form. Here vastu is the first member. The root is vasa, to dwell. The suffix tun is added by the rule "vaster tun nic ca". Because it has the indicatory n, there is vriddhi of the first vowel. Vastu means the atmosphere; he who protects it. Vastu is also a name for house. Rudra, the presiding deity of the house, is Vastoshpati. Because he has the form of Rudra through being the presiding deity of the house, he is stated in the middle region. The mantra to be quoted next presents the praise of Vastoshpati. Because strength-action is found in it, he too is to be understood as middle-region.
+
+<!-- P3502774 -->
+Thus in the tenth chapter composed by the revered sage Yaska
+
+<!-- P3502775 -->
+the sixteenth section is concluded.
+
+<!-- P3502776 -->
+Now the seventeenth section (khanda). अमीवहा वास्तोष्पते विश्वा रूपाण्याविशन् (*amīvahā vāstoṣpate viśvā rūpāṇyāviśan*) O Vastoshpati, destroyer of disease, entering all forms, सखा सुशेव एधिनः (*sakhā suśeva edhinaḥ*) be a friend and a giver of happiness to us (Rigveda Samhita 7-55-1). अभ्यमनहा वास्तोष्पते (*abhyamanahā vāstoṣpate*) O Vastoshpati, destroyer of illness, entering all forms (सर्वाणि (*sarvāṇi*) all), नः सुसुखो भव शेव इति सुखनाम शिष्यतेर्वकारो नामकरणोऽंतस्थांतरोपलिंगी विभाषितगुणः शेवमित्यप्यस्य भवति यद्यद्रूपं कामुयते तत्तद्देवता भवति (*naḥ susukho bhava śeva iti sukhanāma śiṣyatervakāro nāmakaraṇo 'ntasthāntaropaliṅgī vibhāṣitaguṇaḥ śevamityapyasya bhavati yadyadrūpaṃ kāmuyate tattaddevatā bhavati*) be very happy for us. Sheva is a word for happiness; the suffix va after the root shish, being a naming suffix, has the semivowel nature and a variously optional guna; shevam also belongs to it; whatever form a deity desires, that he becomes. रूपं रूपं मघवा बोभवीत्यपि निगमो भवति (*rūpaṃ rūpaṃ maghavā bobhavītyapi nigamo bhavati*) There is also a Vedic text: Maghavan becomes form after form. वाचस्पतिर्वाचः पाता वा पालयितावा तस्यैषा भवति (*vācaspatirvācaḥ pātā vā pālayitāvā tasyaiṣā bhavati*) Vachaspati is the protector or guardian of speech; of him there is this verse. 17
+
+<!-- P3502777 -->
+अमीवहा वास्तोष्पते विश्वा रूपाण्याविशन् (*amīvahā vāstoṣpate viśvā rūpāṇyāviśan*) O Vastoshpati, destroyer of disease, entering all forms, सखा सुशेव एधि नः (*sakhā suśeva edhi naḥ*) be a friend and a giver of happiness to us. (Rigveda Samhita 5-4-22)
+
+<!-- P3502778 -->
+He quotes the mantra that presents the praise of Vastoshpati. O revered Vastoshpati, the presiding deity of the house, you who destroy disease, entering all forms and destroying those who trouble us, be a friend and a giver of happiness.
+
+<!-- P3502779 -->
+अभ्यमनहा वास्तोष्पते (*abhyamanahā vāstoṣpate*) O Vastoshpati, destroyer of illness, सर्वाणि रूपाण्याविशन् (*sarvāṇi rūpāṇyāviśan*) entering all forms, सखा नः सुसुखो भव (*sakhā naḥ susukho bhava*) be a friend to us and very happy.
+
+<!-- P3502780 -->
+He explains the meaning of the mantra. Amiva is stated among the names of disease (Nigha. 6-12). Abhyamana is its explanation; it means the working of disease. He who destroys it. Sushevah means one who produces abundant happiness.
+
+<!-- P3502781 -->
+शेव इति सुखनाम (*śeva iti sukhanāma*) Sheva is a name for happiness. शिष्यतेर्वकारो नामकरणोऽंत-स्थांतरोपलिंगी विभाषितगुणः (*śiṣyatervakāro nāmakaraṇo 'nta-sthāntaropaliṅgī vibhāṣitaguṇaḥ*) The suffix va after the root shish is a naming suffix, shows an inner semivowel, and has an optional guna. शेवमित्यप्यस्य भवति (*śevamityapyasya bhavati*) The form shevam too belongs to it.
+
+<!-- P3502782 -->
+He shows the derivation of the word sushevah. Shevah means happiness. The root is shish, in the sense of not using everything. Although it belongs to the curadi class, since the divadi class is an open class, it is indicated with the shyan modification. For this the suffix va comes, as a naming suffix. That suffix va causes loss of the final letter; the sense is that the letter p is lost. Because the va is the cause of an optional guna, if guna comes the form is sheva, and if guna does not come the form is shiva.
+
+<!-- P3502783 -->
+यद्यद्रूपं कामुयते तत्तद्देवता भवति (*yadyadrūpaṃ kāmuyate tattaddevatā bhavati*) Whatever form a deity desires, that he becomes. "रूपं रूपं मघवा बोभवीति (*rūpaṃ rūpaṃ maghavā bobhavīti*) Maghavan becomes form after form", इत्यपि निगमो भवति (*ityapi nigamo bhavati*) there is also such a Vedic text.
+
+<!-- P3502784 -->
+Since it was stated in the foregoing mantra that Vastoshpati has entered all forms, to show that the deities have that power he states it through the example of another mantra. Because the deities have great lordship, whatever they wish they do without effort. In the present case it is fitting that Vastoshpati too has entered all forms by this power. The mantra that expresses the power of a deity is as follows.
+
+<!-- P3502785 -->
+रूपं रूपं मघवा बोभवीति (*rūpaṃ rūpaṃ maghavā bobhavīti*) Maghavan becomes form after form, मायाः कृण्वान-स्तन्वं परि स्वां (*māyāḥ kṛṇvāna-stanvaṃ pari svāṃ*) making magical transformations around his own body; त्रिर्यद्दिवः परि मुहूर्तमागात् (*triryaddivaḥ pari muhūrtamāgāt*) when he came from heaven thrice in a moment, स्वैर्मं त्रैरनृतुपा ऋतावा (*svairmaṃ trairanṛtupā ṛtāvā*) he, true to the order, drinking at the right seasons, came with his own mantras. (Rigveda Samhita 3-3-203)
+
+<!-- P3502786 -->
+Indra, who has great lordship, takes on in the highest degree whatever form he desires to have. Endowed with the power of taking many forms, he creates many bodies from his own body, thinking "I shall become thus, I shall become thus". The Vedic passages such as "Indra goes about with many magical powers in many forms" make this clear. Having made many bodies from his own body, he is present, by the invocation that is his own praise, in the sacrificial houses of all the sacrificers and always drinks soma. Thus Indra, distinguished by the sacrifice (truth), from the heavenly world in a single moment is present at all three pressings in the sacrifices held in various places. Since he is of inconceivable power in this way, there is no obstacle to his being present at all times, in all places and in all forms.
+
+<!-- P3502787 -->
+वाचस्पतिर्वाचः पाता वा पालयिता वा (*vācaspatirvācaḥ pātā vā pālayitā vā*) Vachaspati is the protector or guardian of speech. तस्यैषा भवति (*tasyaiṣā bhavati*) Of him there is this verse. 17
+
+<!-- P3502788 -->
+He shows the derivation of the word Vachaspati, which comes next in order. Vak is the first member and pati the last member. Indra, who protects speech through his form as breath, is called Vachaspati. The mantra to be quoted next presents the praise of Vachaspati.
+
+<!-- P3502789 -->
+अमीवहा वास्तोष्पते विश्वा रूपाण्याविशन् (*amīvahā vāstoṣpate viśvā rūpāṇyāviśan*) O Vastoshpati, destroyer of disease, entering all forms, सखा सुशेव एधि नः (*sakhā suśeva edhi naḥ*) be a friend and a giver of happiness to us. 1
+
+<!-- P3502790 -->
+O divine Vastoshpati, you who destroy disease, taking many kinds of forms, be a friend to us and a giver of happiness.
+
+<!-- P3502791 -->
+To explain the derivation of the word Vastoshpati, Yaska has given an etymology for this verse.
+
+<!-- P3502792 -->
+वास्तोष्पतिः (*vāstoṣpatiḥ*) Vastoshpati: the word vastu comes from the root vas, meaning dwelling. तस्य पाता वा पालयिता वा (*tasya pātā vā pālayitā vā*) He is the protector or guardian of that. तस्यैषा भवति (*tasyaiṣā bhavati*) Of him there is this verse. अमीवहा वास्तोष्पते विश्वारूपाण्याविशन् (*amīvahā vāstoṣpate viśvārūpāṇyāviśan*) O Vastoshpati, destroyer of disease, entering all forms, सखा सुशेव एधिनः (*sakhā suśeva edhinaḥ*) be a friend and a giver of happiness to us.
+
+<!-- P3502793 -->
+अभ्यमनहा वास्तोष्पते सर्वाणि रूपाण्याविशन् सखा नः सुसुखो भव (*abhyamanahā vāstoṣpate sarvāṇi rūpāṇyāviśan sakhā naḥ susukho bhava*) O Vastoshpati, destroyer of illness, entering all forms, be a friend to us and very happy. शेव इति सुखनाम शिष्यतेर्वकारो नामकरणोऽन्तस्थान्तरोपलिंगी (*śeva iti sukhanāma śiṣyatervakāro nāmakaraṇo 'ntasthāntaropaliṅgī*) Sheva is a name for happiness; the suffix va after the root shish is a naming suffix and shows an inner semivowel. विभाषितगुणः शिवमित्यप्यस्य भवति (*vibhāṣitaguṇaḥ śivamityapyasya bhavati*) It has an optional guna; the form shivam too belongs to it. यद्रूपं कामुयते तत्तद्देवता भवति (*yadrūpaṃ kāmuyate tattaddevatā bhavati*) Whatever form a deity desires, that he becomes. रूपं रूपं मघवा बोभवीति इत्यपि निगमो भवति (*rūpaṃ rūpaṃ maghavā bobhavīti ityapi nigamo bhavati*) There is also a Vedic text: Maghavan becomes form after form.
+
+<!-- P3502794 -->
+(Ni. 10-17)
+
+<!-- P3502795 -->
+The word vastu is formed from the root vas, to dwell. This word has the meaning of a dwelling house. Patih means lord or protector. Therefore Vastoshpati means the lord of the house in which one dwells, or its protector. To explain the use of this word, the present verse itself has been taken as the example and its meaning explained.
+
+<!-- P3502796 -->
+O lord of the house, you are the destroyer of diseases. You are able to assume many forms. Be to us always a friend who gives happiness, that is, a beneficial friend: this is the meaning of this mantra. The word sheva means happiness. This word is formed when the suffix va is added to the root shish, giving shiva, and then guna comes to the letter shi, giving she; that is, the form sheva is obtained. The word shiva too is formed from this same root.
+
+<!-- P3502797 -->
+Who is this deity Vastoshpati? Since this deity has the power of curing diseases and illnesses, some say that Vastoshpati means Rudra. Deities can assume whichever forms they wish to take. In this matter the Vedic sentence "रूपंरूपं मघवा बोभवीति (*rūpaṃrūpaṃ maghavā bobhavīti*) Maghavan becomes form after form" itself is the example.
+
+<!-- P3502798 -->
+Thus in the Nirukta composed by the revered sage Yaska, the seventeenth section in the tenth chapter is concluded.
+
+<!-- P3502799 -->
+25 **NOTE**
+
+<!-- P3502800 -->
+Now the eighteenth section (khanda). पुनरेहि वाचस्पते देवेन मनसा सह (*punarehi vācaspate devena manasā saha*) Come back again, O Vachaspati, with the divine mind. वस्त्रोष्पते निरामय (*vastroṣpate nirāmaya*) O Vastoshpati, give health, मय्येव (*mayyeva*) in me alone; तस्वं (*tasvaṃ*) **NOTE** 1 मम (*mama*) mine. इति सा निगदव्याख्यातापांनपात्तनूनप्त्रा व्याख्यातस्तस्यैषा भवति (*iti sā nigadavyākhyātāpāṃnapāttanūnaptrā vyākhyātastasyaiṣā bhavati*) That verse is explained by the Nigada; Apamnapat is explained by tanunaptri; of him there is this verse. 18
+
+<!-- P3502801 -->
+पुनरेहि वाचस्पते देवेन मनसा सह (*punarehi vācaspate devena manasā saha*) Come back again, O Vachaspati, together with the divine mind. वास्त्रोष्पते निरामय मय्येव तस्वं मम (*vāstroṣpate nirāmaya mayyeva tasvaṃ mama*) O Vastoshpati, give health; let what is mine be in me alone. इति निगदव्या- (*iti nigadavyā-*) This is explained by the Nigada.
+
+<!-- P3502802 -->
+(Atharvaveda Samhita 1-1-2) (Rigveda Samhita 10-6-13-6 **NOTE**
+
+<!-- P3502803 -->
+He quotes the mantra that presents the praise of Vachaspati. One who sees himself as if parting from the breath prays to Vachaspati, who is of the nature of breath. O lord of speech, O divine breath, return with the mind that illumines the activity of all the senses and enter my body. O Vastoshpati, lord of food and wealth, remaining in me alone, gladden this body of mine; enter my body. Do not leave me. Since it is understood from the reading alone, the meaning is not explained.
+
+<!-- P3502804 -->
+अपांन्नपात् तनूनप्त्रा व्याख्यातः (*apāṃnnapāt tanūnaptrā vyākhyātaḥ*) Apamnapat is explained by tanunaptri. तस्यैषा भवति (*tasyaiṣā bhavati*) Of him there is this verse. 18
+
+<!-- P3502805 -->
+He shows the derivation of the word Apannapat, which comes next in order. It has been explained under the word tanunaptri. The mantra to be stated next presents the praise of Tanunapat.
+
+<!-- P3502806 -->
+Thus in the Nirukta composed by the revered sage Yaska, the eighteenth section in the tenth chapter is concluded.
+
+<!-- P3502807 -->
+Now the nineteenth section (khanda). यो अनिध्मो दीदयदस्सं (*yo anidhmo dīdayadassaṃ*) He who shines without fuel, 1 **NOTE** विप्रास ईळते अध्व- रेषु (*viprāsa īḷate adhva- reṣu*) the wise praise in the sacrifices. अपांनपान्मधुमतीरपो दा याभिरिंद्रो वावृधे वीर्याय (*apāṃnapānmadhumatīrapo dā yābhirindro vāvṛdhe vīryāya*) O Apamnapat, give the sweet waters by which Indra grew for heroic deed (Rigveda Samhita 10-30-4). The explanation follows: he who shines within the waters without fuel, whom the wise praise in the sacrifices, O Apamnapat, give sweet waters for the pressing, by which Indra grows for heroic action. यमो यच्छ-तीति सतस्तस्यैषा भवति (*yamo yaccha-tīti satastasyaiṣā bhavati*) Yama restrains, so he is so called; of him there is this verse. 19
+
+<!-- P3502808 -->
+यो अनिध्मो दीदयुद (*yo anidhmo dīdayuda*) He who shines without fuel, अपान्नपान्मधुमतीरपोदा (*apānnapānmadhumatīrapodā*) O Apannapat, giver of sweet waters, याभि-रिंद्रो वावृधे वीर्याय (*yābhi-rindro vāvṛdhe vīryāya*) by which Indra grew for heroic deed.
+
+<!-- P3502809 -->
+(Rigveda Samhita 7-7-34)
+
+<!-- P3502810 -->
+He quotes the mantra that presents the praise of Tanunapat. O deity Tanunapat, you cause lightning to shine in the region of the clouds without any fuel. The wise priests praise you in the sacrifice. Give us water full of sweetness. With water mixed with soma, be increased, O lord, for heroic action.
+
+<!-- P3502811 -->
+यं मेधा-विनः स्तुवंति (*yaṃ medhā-vinaḥ stuvanti*) Whom the wise praise, यज्ञेषु सोऽपान्मपान्मधुमतीरपो देह्यभिषवाय (*yajñeṣu so 'pānmapānmadhumatīrapo dehyabhiṣavāya*) in sacrifices; he, O Apannapat, give sweet waters for the pressing, याभिरिंद्रो वर्धते वीर्याय (*yābhirindro vardhate vīryāya*) by which Indra grows for heroic deed.
+
+<!-- P3502812 -->
+He explains the meaning of the mantra. Apannapat is clearly stated through the synonym of Indra.
+
+<!-- P3502813 -->
+यमो यच्छतीति सतस्तस्यैषा भवति (*yamo yacchatīti satastasyaiṣā bhavati*) Yama restrains, so he is so called; of him there is this verse. 19
+
+<!-- P3502814 -->
+He shows the derivation of the word Yama, which comes next in order. The root is yamu, in the sense of ceasing. He brings all beings to rest from life; he brings the activity of life to an end. Because it belongs to the pacadi class, the suffix ac is used. Since this action is possible for a powerful one, and since the strength-action is well known as the work of Indra, he is a middle-region deity. Some state the etymological sense as one who gives the desired object to those who praise. The mantra to be stated next presents the praise of Yama.
+
+<!-- P3502815 -->
+यो अनिध्मो दीदयदस्स्वंतर्युं विप्रास ईळते अध्व- रेषु (*yo anidhmo dīdayadassvantaryuṃ viprāsa īḷate adhva- reṣu*) He who shines without fuel, whom the wise praise in the sacrifices, अपां नपान्मधुमतीरपो दा याभिरिंद्रो वावृधे वीर्याय (*apāṃ napānmadhumatīrapo dā yābhirindro vāvṛdhe vīryāya*) O Apamnapat, give the sweet waters by which Indra grew for heroic deed. 4
+
+<!-- P3502816 -->
+O deity named Apamnapat, you who shine without any fuel in the midst of the waters (in the region of the clouds), and whom the wise priests praise in the sacrifices, give us such waters as bring Indra strength for heroic action, as are full of sweetness, and as are fit to be mixed with soma.
+
+**Progress note:** Done through PDF page 399
