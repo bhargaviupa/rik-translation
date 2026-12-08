@@ -12106,4 +12106,98 @@ Another example concerning the meaning of the word shipivishta:
 <!-- P3403948 -->
 Its meaning:
 
-**Progress note:** Done through PDF page 682
+<!-- done W0138 (PDF pp. 682-686) -->
+<!-- P3403949 -->
+O Vishnu, pervaded by rays, I, the lord of oblations and one who knows my duty, now praise your name, by which you are famed as Vishnu. You are grown great in power and dwell in the most distant region of this world and are renowned; I, who am small, praise you.
+
+<!-- P3403950 -->
+तत्तेऽद्य शिपिविष्टनामार्यः प्रशंसाम्यर्योऽहमस्मीश्वरः स्तोमनामर्यस्त्वमसीति वा तं त्वा स्तौमि तवसमतव्यान् (*tatte 'dya śipiviṣṭanāmāryaḥ praśaṃsāmyaryo 'hamasmīśvaraḥ stomanāmaryastvamasīti vā taṃ tvā staumi tavasamatavyān*) Today I praise that name of yours, Shipivishta; I am arya, the lord; or you are arya of the hymns; I praise you, the mighty, the not weak. तवस इति महतो नामधेयं (*tavasa iti mahato nāmadheyaṃ*) Tavas is a name of the great. उदितो भवति (*udito bhavati*) It has risen. निवसंतमस्य रजसः पराके पराक्रांते (*nivasantamasya rajasaḥ parāke parākrānte*) Dwelling in this region, at a far distance, far gone.
+
+<!-- P3403951 -->
+O Vishnu, famed by the name Shipivishta, I now praise you. अर्यः (*aryaḥ*) means lord. स्तोमानामर्यः (*stomānāmaryaḥ*) means lord of the hymns, skilled in reciting hymns; this may be an epithet of the sage who praises Vishnu. Or स्तोमानामर्यः (*stomānāmaryaḥ*) may be understood of Vishnu: the lord of the hymns, the one set forth by the hymns. I praise you, who are such a Vishnu. The word तवः (*tavaḥ*) means strength, power. अतव्यान् (*atavyān*) means one who is not great **NOTE**, insignificant. Therefore, for the words तवसमतव्यान् (*tavasamatavyān*) the sense is: I, who am without greatness and small, praise you (Vishnu), the great-souled and mighty one. क्षयंतमस्य रजसः पराके (*kṣayantamasya rajasaḥ parāke*) In the region very far from this world, that is, I praise you who pervade the excellent world known as the supreme step of Vishnu: this is the main purport of the etymology.
+
+<!-- P3403952 -->
+आघृणिः (*āghṛṇiḥ*) (39) आघृणिरागतहृणिः (*āghṛṇirāgatahṛṇiḥ*) Aghrni means one whose glow has come. "आघृणे संसचावहै (*āghṛṇe saṃsacāvahai*)" "O glowing one, may we two be together"; आगतहृणे संसेवावहै (*āgatahṛṇe saṃsevāvahai*) O one whose glow has come, may we two serve together. (2)
+
+<!-- P3403953 -->
+आघृणि (*āghṛṇi*) means आगतहृणिः आगतदीप्तिः आगतक्रोधो वा (*āgatahṛṇiḥ āgatadīptiḥ āgatakrodho vā*), one whose glow has come, whose brilliance has come, or whose anger has come: shining with radiance, or burning with anger, exceedingly filled with wrath.
+
+<!-- P3403954 -->
+The Rik of the example:
+
+<!-- P3403955 -->
+एहि वां विमुचो नपादाघृणे सं सचावहै (*ehi vāṃ vimuco napādāghṛṇe saṃ sacāvahai*) Come, O grandson of the release, O glowing one, let us two be together; रथीर्ऋतस्य नो भव (*rathīrṛtasya no bhava*) be the charioteer of our rite.
+
+<!-- P3403956 -->
+(Rigveda Samhita 6-55-1)
+
+<!-- P3403957 -->
+Its meaning: O Pushan, son of Prajapati, who makes manifest at the time of creation all the beings hidden within himself, and who has wonderful radiance, come near to me, your praiser; let us two join and be together. Be the leader of our sacrifice.
+
+<!-- P3403958 -->
+पृथुज्रयाः पृथु जवः (*pṛthujrayāḥ pṛthu javaḥ*) Prthujrayah means of wide speed. "पृथुज्रया अमिनादायुर्दस्योः (*pṛthujrayā aminādāyurdasyoḥ*)" "Of wide speed, he broke the life of the dasyu": प्रामापयदायुर्दस्योः (*prāmāpayadāyurdasyoḥ*) he caused the life of the dasyu to be taken away. (3; 6)
+
+<!-- P3403959 -->
+पृथुज्रयाः (*pṛthujrayāḥ*) means पृथुजवः (*pṛthujavaḥ*), one of great speed.
+
+<!-- P3403960 -->
+The Rik of the example:
+
+<!-- P3403961 -->
+यं नु नकिः पृतनासु स्वराजं द्विता तरति नृतमं हरिष्ठां (*yaṃ nu nakiḥ pṛtanāsu svarājaṃ dvitā tarati nṛtamaṃ hariṣṭhāṃ*) Whom no one in battles, the self-ruling, the best leader, who stands on his bay horses, surpasses a second time; इनतमः सत्त्वभिर्यो ह शूषैः पृथुज्रया अमिनादायुर्दस्योः (*inatamaḥ sattvabhiryo ha śūṣaiḥ pṛthujrayā aminādāyurdasyoḥ*) he who is the most powerful with his companions and with his strengths, of wide speed, broke the life of the dasyu. (Rigveda Samhita 3-49-2)
+
+<!-- P3403962 -->
+Its meaning:
+
+<!-- P3403963 -->
+No one can surpass that same Indra, who shines in battles by his own radiance, who sits in a chariot yoked with horses, who is the best of leaders, and who splits the enemy army in two. As a great commander, moving with the Maruts, his companions, running swiftly toward battle with his strength that dries up enemies, Indra destroys the lives of enemies.
+
+<!-- P3403964 -->
+Thus the ninth section (khanda)
+
+<!-- P3403965 -->
+Here the ninth section is concluded.
+
+<!-- P3403966 -->
+Now the tenth section (khanda)
+
+<!-- P3403967 -->
+The tenth section.
+
+<!-- P3403968 -->
+अग्निं नरो दीधितिभिररण्योर्हस्तच्युती जनयन्त प्रशस्तम् (*agniṃ naro dīdhitibhiraraṇyorhastacyutī janayanta praśastam*) Men produce Agni, the praised one, with their fingers, from the two kindling sticks, by the motion of the hands; दूरे दृशं गृहपतिमथर्युम् (*dūre dṛśaṃ gṛhapatimatharyum*) seen from afar, the lord of the house, the not-to-be-harmed. दीधितयोऽज्ङ्लयो भवन्ति धीयंते कर्मस्वरणे प्रत्यृत एने (*dīdhitayo 'jṅlayo bhavanti dhīyante karmasvaraṇe pratyṛta ene*) Didhitis are the fingers; they are used in work; in the kindling sticks he is close at hand. अग्निः समरणाज्जायत इति वा (*agniḥ samaraṇājjāyata iti vā*) Or, Agni is born from rubbing together. हस्तच्युती हस्तप्रच्युत्या (*hastacyutī hastapracyutyā*) Hastacyuti means by the moving of the hands. जनयंत प्रशस्तं दूरे दर्शनं गृहपतिमतनवंतम् (*janayanta praśastaṃ dūre darśanaṃ gṛhapatimatanavantam*) They produce him, the praised one, seen from afar, the lord of the house, the tireless. (5) (10)
+
+<!-- P3403969 -->
+अथर्युम् (*atharyum*) (41) "अग्निं नरो दीधितिभिररण्योर्हस्तच्युती जनयन्त प्रशस्तम् (*agniṃ naro dīdhitibhiraraṇyorhastacyutī janayanta praśastam*) Men produce Agni, the praised one, with their fingers, from the two kindling sticks, by the motion of the hands; दूरेदृशं गृहपतिमथर्युम् (*dūredṛśaṃ gṛhapatimatharyum*) seen from afar, the lord of the house, the not-to-be-harmed." (Rigveda Samhita 7-1-1) दीधितयोऽङ्गुलयो भवन्ति धीयन्ते कर्मस्वरणे प्रत्यृत एने (*dīdhitayo 'ṅgulayo bhavanti dhīyante karmasvaraṇe pratyṛta ene*) Didhitis are the fingers; they are used in work; in the kindling sticks he is close at hand. अग्निः समरणाज्जायत इति वा (*agniḥ samaraṇājjāyata iti vā*) Or, Agni is born from rubbing together. हस्तच्युती हस्त प्रच्युत्या (*hastacyutī hasta pracyutyā*) Hastacyuti means by the moving of the hands. जनयन्त प्रशस्तं दूरे दर्शनं गृहपतिमतनवन्तम् (*janayanta praśastaṃ dūre darśanaṃ gṛhapatimatanavantam*) They produce him, the praised one, seen from afar, the lord of the house, the tireless. (5) (10)
+
+<!-- P3403970 -->
+The meaning of the Rik अग्निं नरो दीधिति (*agniṃ naro dīdhiti*):
+
+<!-- P3403971 -->
+They produce Agni, who is worthy of praise, who is seen from afar, who is the guardian of the house and is easily approached, in the kindling woods called aranis, by the actions of the hands, with the help of the fingers.
+
+<!-- P3403972 -->
+दीधितयः (*dīdhitayaḥ*) means angulis, the fingers. Whatever work people have to do, they do it using the fingers, that is, only with the help of the fingers. Since Agni is hidden within the aranis (the two pieces of wood used to produce fire), that is, since these aranis are placed one upon the other and churned, Agni comes out of the aranis. Since Agni is produced in the aranis, it is thought that before he is thus produced Agni is hidden within the aranis. After the churning in the aranis, Agni becomes visible to all, so that all can see him. The priests, using their fingers and applying force to the aranis, produce Agni by churning. Agni, who was hidden in the midst of the aranis, becomes visible to all after the churning. The churning, by moving the fingers back and forth, is called हस्तच्युती (*hastacyutī*) or हस्तप्रच्युता (*hastapracyutā*). This Agni, seen by all from afar, is praised; he is lord of the house or of the sacrificial house, and is very swift, that is, able to pervade everywhere in a moment, or is easily approached by priests and other people: this is the main purport of the etymology.
+
+<!-- P3403973 -->
+Thus the tenth section (khanda)
+
+<!-- P3403974 -->
+Here the tenth section is concluded.
+
+<!-- P3403975 -->
+--- 43 **NOTE** Eleventh section (khanda)
+
+<!-- P3403976 -->
+The eleventh section.
+
+<!-- P3403977 -->
+एकया प्रतिधा पिबत्साकं सरांसि त्रिंशतम् (*ekayā pratidhā pibatsākaṃ sarāṃsi triṃśatam*) With one pratidha he drank, together, thirty lakes; इन्द्रः सोमस्य काणुका (*indraḥ somasya kāṇukā*) Indra, of Soma, the kanukas. एकेन प्रतिधानेनापिबत् साकं सहेत्यर्थः (*ekena pratidhānenāpibat sākaṃ sahetyarthaḥ*) He drank with one pratidhana; sakam means "together". इन्द्रः सोमस्य काणुका कान्तकानीति वा क्रांतकानीति (*indraḥ somasya kāṇukā kāntakānīti vā krāntakānīti*) Indra, of Soma, the kanukas: either kantakani (desired ones) or krantakani (traversed ones), or ( वा कृतकानीति (*vā kṛtakānīti*) either krtakani, made ones). वेन्द्रः सोमस्य कान्त इति वा कणे घात इति वा कणे हतः कान्तिहतस्तत्रैतद्याज्ञिका वेदयन्ते (*vendraḥ somasya kānta iti vā kaṇe ghāta iti vā kaṇe hataḥ kāntihatastatraitadyājñikā vedayante*) Or Indra is desirous of Soma; or he is struck in a particle (kana); struck in a particle, struck by desire; on this the ritualists say: त्रिंशदुक्थपात्राणि माध्यन्दिने सवन एकदेवतानि (*triṃśadukthapātrāṇi mādhyandine savana ekadevatāni*) in the midday pressing there are thirty cups for the uktha, all for one deity; तान्येतस्मिन्काल एकेन प्रतिधानेन पिबन्ति तान्यत्र सरांसुच्यन्ते (*tānyetasminkāla ekena pratidhānena pibanti tānyatra sarāṃsucyante*) at this time they drink these with one pratidhana; these are here called saramsi (lakes). त्रिंशदपरपक्षस्याहोरात्रास्त्रिंशत् पूर्वपक्षस्येति नैरुक्तास्तदा एताश्चान्द्रमस्य आगामिन्य आपो भवन्ति रश्मयस्ता अपरपक्षे पिबन्ति निगमो तथापि भवन्ति (*triṃśadaparapakṣasyāhorātrāstriṃśat pūrvapakṣasyeti nairuktāstadā etāścāndramasya āgāminya āpo bhavanti raśmayastā aparapakṣe pibanti nigamo tathāpi bhavanti*) Thirty are the days and nights of the dark half, thirty of the bright half, say the etymologists; then these are the coming waters of the moon, the rays; they drink them in the dark half; there are also Vedic passages of this kind. यमक्षितिमक्षितयः पिबन्तीति (*yamakṣitimakṣitayaḥ pibantīti*) "Which the unfailing ones drink, the unfailing (Soma)." तं पूर्वपक्ष आप्याययन्ति तथापि निगमो भवति (*taṃ pūrvapakṣa āpyāyayanti tathāpi nigamo bhavati*) In the bright half they fill it up; thus there is also a Vedic passage: यथा देवा अंशुमाप्याययन्तीति (*yathā devā aṃśumāpyāyayantīti*) "as the gods fill up the Soma stalk."
+
+<!-- P3403978 -->
+Separator.
+
+<!-- P3403979 -->
+काणुका (*kāṇukā*) (42) "एकया प्रतिधा पिबत्साकं सरांसि त्रिंशतम् (*ekayā pratidhā pibatsākaṃ sarāṃsi triṃśatam*) With one pratidha he drank, together, thirty lakes; इन्द्रः सोमस्य काणुका (*indraḥ somasya kāṇukā*) Indra, of Soma, the kanukas." (Rigveda Samhita 8-72-4) एकेन प्रतिधानेनापिबत् साकं सहेत्यर्थः (*ekena pratidhānenāpibat sākaṃ sahetyarthaḥ*) He drank with one pratidhana; sakam means "together". इन्द्रः सोमस्य काणुका कान्तकानीति वा क्रान्तकानीनि वा कृतकानीति वा (*indraḥ somasya kāṇukā kāntakānīti vā krāntakānīni vā kṛtakānīti vā*) Indra, of Soma, the kanukas: either kantakani, or krantakani, or krtakani. इन्द्रः सोमस्य कान्त इति वा कणे घात इति वा कणे हतः कान्तिहतः (*indraḥ somasya kānta iti vā kaṇe ghāta iti vā kaṇe hataḥ kāntihataḥ*) Or Indra is desirous of Soma; or he is struck in a particle; struck in a particle, struck by desire. तत्रैतद्याज्ञिका वेदयन्ते (*tatraitadyājñikā vedayante*) On this the ritualists say: त्रिंशदुक्थपात्राणि माध्यन्दिने सवन एकदेवतानि तान्येतस्मिकारि एकेन प्रतिधानेन पिबन्ति तान्यत्र सरांस्युच्यन्ते त्रिंशदपरपक्षस्याहोरात्रास्त्रिंशत् पूर्वपक्षस्येति नैरुक्ताः (*triṃśadukthapātrāṇi mādhyandine savana ekadevatāni tānyetasmikāri ekena pratidhānena pibanti tānyatra sarāṃsyucyante triṃśadaparapakṣasyāhorātrāstriṃśat pūrvapakṣasyeti nairuktāḥ*) in the midday pressing there are thirty cups for the uktha, all for one deity; at this time they drink these with one pratidhana; these are here called saramsi; thirty are the days and nights of the dark half, thirty of the bright half, say the etymologists. **NOTE** तद्या एताश्चांद्रमस्य आगामिन्य आपो भवंति रश्मयस्ता अपरपक्षे पिबंति (*tadyā etāścāndramasya āgāminya āpo bhavanti raśmayastā aparapakṣe pibanti*) Then these are the coming waters of the moon, the rays; they drink them in the dark half. तथापि निगमो भवति (*tathāpi nigamo bhavati*) Thus there is also a Vedic passage: "यमक्षितिमक्षितयः पिबंति (*yamakṣitimakṣitayaḥ pibanti*)" "which the unfailing ones drink, the unfailing (Soma)", thus. तं पूर्वपक्ष आप्यायंति तथापि निगमो भवति (*taṃ pūrvapakṣa āpyāyanti tathāpi nigamo bhavati*) In the bright half they fill it up; thus there is also a Vedic passage: "यथा देवा अंशुमाप्याययंति (*yathā devā aṃśumāpyāyayanti*)" "as the gods fill up the Soma stalk", thus. (11) The meaning of the Rik एकया प्रतिधा (*ekayā pratidhā*): Indra drank, in one single gulp and at one time, the Soma of thirty vessels, which were like lakes, filled with Soma, and attractive. काणुका (*kāṇukā*): to explain the meaning of this word Yaska has given an etymology for this Rik. एकेन प्रतिधानेनापिबत् साकं सहेत्यर्थः (*ekena pratidhānenāpibat sākaṃ sahetyarthaḥ*) He drank with one pratidhana; sakam means "together". इंद्रः सोमस्य काणुका कांतकानीति वा क्रांतकानीति वा कृतकानीति वा (*indraḥ somasya kāṇukā kāntakānīti vā krāntakānīti vā kṛtakānīti vā*) Indra, of Soma, the kanukas: either kantakani, or krantakani, or krtakani. इंद्रः सोमस्य कांत इति वा कणे हतः कांतिहतः (*indraḥ somasya kānta iti vā kaṇe hataḥ kāntihataḥ*) Or Indra is desirous of Soma; struck in a particle, struck by desire. तत्रैतद्याज्ञिका वेदयंते (*tatraitadyājñikā vedayante*) On this the ritualists say: त्रिंशदुक्थपात्राणि माध्यंदिने सवन एकदेवतानि तान्येतस्मिन् काल एकेन प्रतिधानेन पिबंति तास्यत्र सरांस्युच्यंते (*triṃśadukthapātrāṇi mādhyandine savana ekadevatāni tānyetasmin kāla ekena pratidhānena pibanti tāsyatra sarāṃsyucyante*) in the midday pressing there are thirty cups for the uktha, all for one deity; at this time they drink these with one pratidhana; these are here called saramsi. त्रिंशदपरपक्षहोरात्रास्त्रिंशत् पूर्वपक्षस्येति नैरुक्ताः (*triṃśadaparapakṣahorātrāstriṃśat pūrvapakṣasyeti nairuktāḥ*) Thirty are the days and nights of the dark half, thirty of the bright half, say the etymologists. तद्या एताश्चांद्रमस्य आगामिन्य आपो भवंति रश्मयस्ता अपरपक्षे पिबंति (*tadyā etāścāndramasya āgāminya āpo bhavanti raśmayastā aparapakṣe pibanti*) Then these are the coming waters of the moon, the rays; they drink them in the dark half. तथापि निगमो भवति (*tathāpi nigamo bhavati*) Thus there is also a Vedic passage: यमक्षितिमक्षितयः पिबंति इति (*yamakṣitimakṣitayaḥ pibanti iti*) "which the unfailing ones drink, the unfailing (Soma)", thus. तं पूर्वपक्ष आप्यायंति तथापि निगमो भवति (*taṃ pūrvapakṣa āpyāyanti tathāpi nigamo bhavati*) In the bright half they fill it up; thus there is also a Vedic passage: यथा देवा अंशुमाप्याययंति इति (*yathā devā aṃśumāpyāyayanti iti*) "as the gods fill up the Soma stalk", thus. (Si. 5-11) **NOTE** The word काणुका (*kāṇukā*) has several meanings. Namely: कांतकानीति वा सोमस्य पूर्णासीत्यर्थः (*kāntakānīti vā somasya pūrṇāsītyarthaḥ*) "kantakani, or, of Soma, you are full": that is, filled, full of Soma juice; or कृतकानीति वा (*kṛtakānīti vā*) krtakani, संस्कृतानि ऋत्विग्भिः इंद्रार्थमेव (*saṃskṛtāni ṛtvigbhiḥ indrārthameva*) prepared by the priests for Indra alone, that is, prepared with mantras by the priests for Indra's drinking; thus three kinds of meaning are given. These are meanings made on the view that all of them are epithets of the word सरांसि (*sarāṃsi*). The meaning is that Indra drank in one gulp the Soma juice with the qualities stated above, filling thirty lakes. साकं (*sākaṃ*) means saha, together, at one time. He did not drink it sipping little by little. The sense is that he drank everything at one time, in a single gulp.
+
+**Progress note:** Done through PDF page 686
