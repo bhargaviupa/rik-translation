@@ -31,7 +31,7 @@ THE ENGLISH FILE has one section per unit, `## SBh M.S.R.U`, nothing else. Sansk
 the unit (checked letter for letter, as in tools/rv/BHASHYA_BRIEF.md rule 4); the script adds the transliteration.
 A doubt is marked `**NOTE**{question}`; the question goes to vol<N>/review/ws_notes.tsv.
 """
-import json, pathlib, re, sys
+import json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'publish'))
@@ -314,6 +314,47 @@ def cmd_gists(vol):
     return 0
 
 
+PDF_STOP = re.compile(r'^(WORD MEANING|PURPORT|SPECIAL TOPICS|P ?A ?D ?A P|Printed English|S Ā YA|Ṛk \d+\.\d+\.\d+)')
+PDF_FURN = re.compile(r'^(REVIEW COPY|build \d+ ·|Kannada edition p\.|\d{1,4}$|Maṇḍala \d+ ·.*Sūkta)')
+PDF_START = re.compile(r'^(["“]|\(?(Translation|Sense|Meaning|Gist|Kannada Commentary|Summary|Printed))')
+
+
+def cmd_gists_pdf(vol, pdf=None):
+    """Volumes 1-10 (user, Dec 8 2026): the gist is read from the review PDF (`volN/review/volN_full_Eng.pdf`, on main), where each Ṛk (`Ṛk M.S.R`)
+    has a `Gist of the Bhāṣya` heading followed by the Sanskrit/IAST bhāṣya and then the English. The English (from its first label or quotation mark
+    to WORD MEANING / PURPORT / next heading) is copied unchanged apart from joining lines; Ṛks without the heading get no gist. Vol 1 is skipped (user)."""
+    import subprocess, collections
+    pdf = pdf or str(ROOT / f'vol{vol}' / 'review' / f'vol{vol}_full_Eng.pdf')
+    if not os.path.exists(pdf):
+        print(f'{pdf} not found (it is on origin/main: git show origin/main:vol{vol}/review/vol{vol}_full_Eng.pdf)'); return 1
+    L = subprocess.run(['pdftotext', pdf, '-'], capture_output=True, text=True, check=True).stdout.split('\n')
+    got, key, skipped, cur = collections.OrderedDict(), None, 0, None
+    for i, l in enumerate(L):
+        m = re.match(r'^Ṛk (\d+)\.(\d+)\.(\d+)', l)
+        if m: key = tuple(map(int, m.groups())); continue
+        m = re.match(r'^Sūkta (\d+) \(Maṇḍala (\d+)\)\s*$', l)
+        if m: cur = (int(m.group(2)), int(m.group(1)))
+        if not l.startswith('Gist of the Bh'): continue
+        body = []
+        for j in range(i + 1, len(L)):
+            t = L[j]
+            if PDF_STOP.match(t) or t.startswith('Gist of the Bh'): break
+            if not PDF_FURN.match(t): body.append(t)
+        st = next((x for x, t in enumerate(body) if PDF_START.match(t) and not re.search(r'[\u0900-\u097F]', t)), None)
+        if st is None or key is None: skipped += 1; continue
+        k2 = key if (cur is None or cur == key[:2]) else (cur[0], cur[1], 0)   # the sūkta's introduction precedes its first Ṛk heading
+        txt = ''
+        for t in (x.strip() for x in body[st:] if x.strip()):
+            txt = txt[:-1] + t if txt.endswith('\u2010') else (txt + ' ' + t if txt else t)
+        got.setdefault(k2, []).append(txt)
+    recs = [{'vol': vol, 'm': k[0], 's': k[1], 'r': k[2], 'text': t} for k, v in got.items() for t in v]
+    GIST_DIR.mkdir(exist_ok=True)
+    out = GIST_DIR / f'vol{vol}.jsonl'
+    out.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in recs), encoding='utf-8')
+    print(f'{out.relative_to(ROOT)}: {len(recs)} gist paragraphs for {len(got)} Ṛks; {skipped} gist headings had no English or no Ṛk and were left out')
+    return 0
+
+
 def load_gists(vol):
     f = GIST_DIR / f'vol{vol}.jsonl'
     if not f.exists(): cmd_gists(vol)
@@ -432,7 +473,7 @@ def main(a):
     if not a: sys.exit(__doc__)
     if a[0] == 'queue': return cmd_queue(*(int(x) for x in a[1:3]))
     if len(a) < 2: sys.exit(__doc__)
-    if a[0] == 'gists': return cmd_gists(int(a[1]))
+    if a[0] == 'gists': return cmd_gists(int(a[1])) if int(a[1]) >= 11 else cmd_gists_pdf(int(a[1]), a[2] if len(a) > 2 else None)
     if a[0] == 'build':
         opt = {'english': True, 'gist': True, 'out': None}
         rest = a[2:]

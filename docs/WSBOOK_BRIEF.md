@@ -28,3 +28,7 @@ Read `tools/rv/BHASHYA_BRIEF.md` rules 1, 2, 4, 5, 6 and 8 (everything in Sāya�
 - **Rule parentheses are the main source of added words** (13 of 26 changes in 1.23). When you put a rendering of a quoted rule in parentheses, use only the words of the rule as the unit gives them: no "suffix", "ending", "vowel-initial", "possessive", "feminine" or "augment" that the rule does not contain; no invented word-division of a truncated rule; no "would otherwise be pointless". If you cannot render it from its own words, give its reference and say only what Sāyaṇa says it does.
 - **Do not substitute a near-synonym for the unit's word** ("rivers" for "waters", "hidden place" for "like a cave", "contain milk" for "endowed with payas").
 
+
+
+## Gist for Volumes 2–10 (Dec 8 2026)
+Read from the review PDFs (`volN/review/volN_full_Eng.pdf`, on `main`): `python3 tools/rv/wsbook.py gists N path/to/volN_full_Eng.pdf` writes `sayana_book/gist/volN.jsonl`. Only Ṛks that have a `Gist of the Bhāṣya` heading get a gist (about 70–90 % of the Ṛks; none for Vol 1, skipped by the user). Not yet wired into `build` (the older volumes' English files lack the headings `build` reads). Known: the review PDF's running heads for some sūktas of Vol 6 are wrong (70–72, 75, 79 read as 20, 21, 22, 25, 29); the extractor does not use them.
