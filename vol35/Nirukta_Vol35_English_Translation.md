@@ -2224,4 +2224,212 @@ It is not right to support the view that the deities are of human form because t
 <!-- P3500734 -->
 (Rigveda Samhita 8-4-29)
 
-**Progress note:** Done through PDF page 105
+<!-- done W0023 (PDF pp. 105-111) -->
+<!-- P3500735 -->
+They also refute the view that the deities have human form because a relation to action is described for them as for men. As before, the relation to action is imagined, and the deities are praised so, for the sake of firm knowledge of the praise. If this were not so, the mention in this mantra of the action of eating (taking food) by the unconscious stone would be inconsistent. The seer imagines the action of eating for the praise of the stone and describes it so. From this it is established that the acts of eating and the like told of Indra and the other deities are not real.
+
+<!-- P3500736 -->
+अपि वा उभयविधाः स्युः (*api vā ubhayavidhāḥ syuḥ*) Or they may be of both kinds.
+
+<!-- P3500737 -->
+Since there is the authority of mantras for supporting it in two ways, it may be said that there is a human form, and it may also be said that there is none.
+
+<!-- P3500738 -->
+अपि वा पुरुषविधानामेव सतां कर्मात्मान एते स्युः (*api vā puruṣavidhānāmeva satāṃ karmātmāna ete syuḥ*) Or else, being of human kind, these may be of the nature of action.
+
+<!-- P3500739 -->
+He explains the settled view, saying that it is not proper to speak in two ways. For the deities of human form, such as the deity of the earth, things such as earth and water are forms of the nature of action. The meaning is that they take the respective forms for the sake of the work. Others say that the presiding deities of earth and the rest have a human body. By speaking so, no contradiction arises with either direct perception or tradition.
+
+<!-- P3500740 -->
+यथा यज्ञो यजमानस्य (*yathā yajño yajamānasya*) As the sacrifice is of the sacrificer.
+
+<!-- P3500741 -->
+He shows an example for the statement that earth, water and the rest are of the nature of action. In the world too, for a sacrificer who has a human body, the sacrifice is of the nature of action. In the same way the twofold nature of the deities should be understood.
+
+<!-- P3500742 -->
+एष चाख्यानसमयः (*eṣa cākhyānasamayaḥ*) And this is the time of the narrative. 4 7
+
+<!-- P3500743 -->
+The same settled view is expressed in the Mahabharata. Here samaya means settled view. There it is described thus: the Earth, a woman in the form of a cow, went near Brahma and prayed that the burden caused by the wicked be removed; Agni, in the form of a Brahmin, went near Krishna and Arjuna and begged to eat the Khandava forest; and Agni burnt that forest both in a human form and in the form of fire. In this way the four views stated before all become consistent. 1. Human form. 2. Absence of human form. 3. Taking the respective form for the sake of an action and being in human form. 4. Having both forms permanently. All of these are fitting for the deities because of their great fortune. When, by their lasting lordship, they take various forms, the seers of the mantras praise them according to whichever forms they have seen, so there is no room for contradiction between earlier and later statements.
+
+<!-- P3500744 -->
+एते वदंति शतवत्सहस्रवदभि क्रंदंति हरितेभिरासभिः (*ete vadanti śatavatsahasravadabhi krandanti haritebhirāsabhiḥ*) These speak like hundreds and thousands; they cry out with their green mouths. विष्ट्वी ग्रावाणः सुकृतः सुकृत्यया होतुश्चित्पूर्वे हविरद्यमाशत (*viṣṭvī grāvāṇaḥ sukṛtaḥ sukṛtyayā hotuścitpūrve haviradyamāśata*) The pressing stones, doing their work well and with good action, take the oblation to be eaten even before the Hotr.
+
+<!-- P3500745 -->
+(Rigveda Samhita 10-94-2)
+
+<!-- P3500746 -->
+Its meaning:
+
+<!-- P3500747 -->
+These pressing stones make sound as if thousands of people had gathered together and made noise. They make a loud noise with their green mouths. The pressing stones, whose work is excellent, complete the sacrifice and receive the oblation fit to be eaten even before Agni in the form of the Hotr. (They drink.)
+
+<!-- P3500748 -->
+The sound that arises when the soma creepers are crushed with stones is compared to the noise made by thousands of people gathered together. That is, the meaning is that they make a very loud sound.
+
+<!-- P3500749 -->
+हरितेभिः आसभिः (*haritebhiḥ āsabhiḥ*) with green mouths: the soma creepers and the juice that flows out of them are green in colour. Since the green soma juice sticks to the stones that crush the creepers, it is described here in another manner that those stones are making sound with green-coloured mouths. होतुः चित् पूर्वे अद्यं हविः अशतॆ (*hotuḥ cit pūrve adyaṃ haviḥ aśatè*) Even before the Hotr they eat the oblation fit to be eaten: since, at the very time the soma creepers are crushed, the juice smears the stones, the seer has described in another manner that the stones themselves drank the soma before everyone, that is, before the Hotr or Agni.
+
+<!-- P3500750 -->
+सखं रथं युयुजे सिंधुरश्विनं तेन वाजं सनिषदस्मिन्नाजा (*sakhaṃ rathaṃ yuyuje sindhuraśvinaṃ tena vājaṃ saniṣadasminnājā*) The Sindhu yoked her pleasant chariot with horses; with it may she win strength in this contest. महान्ह्यस्य महिमा पनस्यतेऽदब्धस्य स्वयशसो विरप्शिनः (*mahānhyasya mahimā panasyate 'dabdhasya svayaśaso virapśinaḥ*) For great is the glory of her who is unharmed, of self-won fame, and abounding, and is praised.
+
+<!-- P3500751 -->
+(Rigveda Samhita 10-75-9)
+
+<!-- P3500752 -->
+Its meaning:
+
+<!-- P3500753 -->
+The goddess Sindhu yokes her comfortable chariot drawn by horses; may she in this same chariot provide us with food. The greatness of the chariot of the goddess Sindhu, who is without violence, of self-won fame and of greatness, is praised exceedingly.
+
+<!-- P3500754 -->
+Here it is said that the river Sindhu, or the goddess, yokes her chariot. Is it not wrong to ascribe this power of action to an unconscious river? In answer, we have discussed at length the explanation given by Yaska, in the special matters of the first verse of this hymn. One can see it there and understand.
+
+<!-- P3500755 -->
+See the 7th part of the Rigveda Samhita, the 87th page, and further the introduction to the 75th hymn of the 10th mandala.
+
+<!-- P3500756 -->
+(Rigveda Samhita 3-25-4)
+
+<!-- P3500757 -->
+Its meaning: O Agni, you, who are of the nature of a deity, and Indra together, unharmed with regard to the sacrificer, come for the drinking of the soma juice to the sacrifice performed in this sacrificial house of the sacrificer who presses the soma juice and offers the oblation.
+
+<!-- P3500758 -->
+Thus, of the Nirukta commentary composed by the revered sage Yaska,
+
+<!-- P3500759 -->
+the seventh section in the seventh adhyaya is concluded.
+
+<!-- P3500760 -->
+अथ अष्टमः खंडः (*atha aṣṭamaḥ khaṇḍaḥ*) Now the eighth section.
+
+<!-- P3500761 -->
+The eighth section
+
+<!-- P3500762 -->
+तिस्र एव देवता इत्युक्तं पुरस्तात्तासां भक्तिसाहचर्यं व्याख्यास्यामोऽथैतान्यग्निभक्तीन्ययं लोकः प्रातःसवनं वसंतो गायत्री त्रिवृत्स्तोमो रथंतरं साम ये च देवगणाः समाम्नाताः प्रथमे स्थानेऽग्नायी पृथिवीळेति स्त्रियोऽथास्य कर्म वहनं च हविषामूवाहनं च देवतानां यच्च किंचिद्धार्ष्टिविषयिकमग्निकर्मैव तदथास्य संस्तविका देवा इंद्रः सोमो वरुणः पर्जन्य ऋतव आग्नावैष्णवं हविर्सत्ववसंस्तविकी दशतयीषु विद्यतेऽथाप्याग्नापौष्णं हविर्न तु संस्तवस्तत्रैतां विभक्तस्तुतिमृचमुदाहरंति (*tisra eva devatā ityuktaṃ purastāttāsāṃ bhaktisāhacaryaṃ vyākhyāsyāmo 'thaitānyagnibhaktīnyayaṃ lokaḥ prātaḥsavanaṃ vasanto gāyatrī trivṛtstomo rathantaraṃ sāma ye ca devagaṇāḥ samāmnātāḥ prathame sthāne 'gnāyī pṛthivīḷeti striyo 'thāsya karma vahanaṃ ca haviṣāmūvāhanaṃ ca devatānāṃ yacca kiñciddhārṣṭiviṣayikamagnikarmaiva tadathāsya saṃstavikā devā indraḥ somo varuṇaḥ parjanya ṛtava āgnāvaiṣṇavaṃ havirsatvavasaṃstavikī daśatayīṣu vidyate 'thāpyāgnāpauṣṇaṃ havirna tu saṃstavastatraitāṃ vibhaktastutimṛcamudāharanti*) It has been said before that there are only three deities; of them we shall explain the shares and the companionship. Now these are the shares of Agni: this world, the morning pressing, spring, the Gayatri metre, the trivrt stoma, the rathantara chant; and the groups of deities that are recited in the first place; Agnayi, Prthivi and Ila are the women; now his action is carrying the oblations and calling the deities, and whatever is within the sphere of sight is Agni's action. Now the deities who are praised together with him are Indra, Soma, Varuna, Parjanya and the seasons; the oblation of Agni and Visnu; a praise of both together is not found in the Rigveda; and also the oblation of Agni and Pusan, but there is no joint praise; in that case they cite this verse with a separate praise. 8
+
+<!-- P3500763 -->
+तिस्र एव देवता इत्युक्तं पुरस्तात् (*tisra eva devatā ityuktaṃ purastāt*) It has been said before that there are only three deities.
+
+<!-- P3500764 -->
+The group of three deities, Agni and the rest, came up for discussion, and since that was interrupted by the consideration of their forms, he now reminds us again of what was said in the sixth chapter, in order to state a special matter. In the sixth chapter it was said that there are only three deities.
+
+<!-- P3500765 -->
+तासां भक्तिसाहचर्यं व्याख्यास्यामः (*tāsāṃ bhaktisāhacaryaṃ vyākhyāsyāmaḥ*) Of them we shall explain the shares and the companionship.
+
+<!-- P3500766 -->
+He explains the particular matter intended concerning the three deities. The meaning is that we shall now explain the bhakti and sahacarya of those three deities. Bhakti and sahacarya, or the sahacarya by bhakti, becomes bhaktisahacarya. The attainment of worlds through Agni and the rest is called bhakti, that is, making known what Agni and the other deities possess. Being together is called sahacarya. In mantras whose words are not clearly understood, the particular deity is determined by bhakti and by sahacarya, so this explanation of bhakti and sahacarya serves a purpose.
+
+<!-- P3500767 -->
+अथैतान्यग्निभक्तीनि (*athaitānyagnibhaktīni*) Now these are the shares of Agni.
+
+<!-- P3500768 -->
+The word atha indicates a special topic. He asks which are the things that belong to Agni, or which are the things that Agni possesses. The word agnibhakti can be understood in two ways, as stated before. He asks how many they are.
+
+<!-- P3500769 -->
+7 **NOTE** अयं लोकः (*ayaṃ lokaḥ*) This world, प्रातःसवनं (*prātaḥsavanaṃ*) the morning pressing, वसंतो (*vasanto*) spring, गायत्री त्रिवृत् स्तोवो (*gāyatrī trivṛt stovo*) the Gayatri metre and the trivrt stoma, रथंतरं साम (*rathantaraṃ sāma*) the rathantara chant.
+
+<!-- P3500770 -->
+The earth, the morning pressing performed in the sacrifice, the spring month, the Gayatri metre, the trivrt stoma, and the chant called rathantara: these are the shares of Agni; that is, they are the things that Agni possesses, or Agni rests on them.
+
+<!-- P3500771 -->
+ये च देवगणाः समूम्नाताः प्रथमे स्थाने (*ye ca devagaṇāḥ samūmnātāḥ prathame sthāne*) And the groups of deities that are recited in the first place.
+
+<!-- P3500772 -->
+Whatever were said before to be groups of deities in the earth world also become names of the shares of Agni. The group of deities has been explained as आप्री अक्वाः (*āprī akvāḥ*) the Apri hymns and the अक्वाः (*akvāḥ*) waters, ग्रावाणः (*grāvāṇaḥ*) the pressing stones and अभीशवः (*abhīśavaḥ*) the reins.
+
+<!-- P3500773 -->
+अग्नायी (*agnāyī*) Agnayi, पृथिवी (*pṛthivī*) Prthivi, इला इति स्त्रियः (*ilā iti striyaḥ*) Ila: these are the women.
+
+<!-- P3500774 -->
+Agnayi, Prthivi and Ila are the three wives of Agni.
+
+<!-- P3500775 -->
+अथास्य कर्म (*athāsya karma*) Now his action: वहनं च हविषां (*vahanaṃ ca haviṣāṃ*) the carrying of oblations, आवाहनं च देवतानां (*āvāhanaṃ ca devatānāṃ*) and the calling of the deities; यच्च किंचिद्द्राष्टिर्विषयिकमग्निकर्मैव तत् (*yacca kiñciddrāṣṭirviṣayikamagnikarmaiva tat*) and whatever is within the sphere of sight is Agni's action.
+
+<!-- P3500776 -->
+He explains the action connected with Agni: carrying the oblation for the deities, calling the deities, and certain actions such as shining that favour sight. These are the common actions of Agni, and by these actions a mantra can be known to be addressed to Agni even if the name of Agni is not stated in it. To show the excess of regard, it is said again अग्निकर्मैव तत् (*agnikarmaiva tat*), that is Agni's action.
+
+<!-- P3500777 -->
+अथास्यसंस्तविका देवाः (*athāsyasaṃstavikā devāḥ*) Now the deities praised together with him.
+
+<!-- P3500778 -->
+Next he speaks of the deities who are praised together with Agni. This is sahacarya. The prefix sam indicates the sense of together. सहस्तवः संस्तवः (*sahastavaḥ saṃstavaḥ*) Joint praise, that is, acquaintance. For the sense of possessing it, the affix in is added, and on that the affix ka in its own sense has come.
+
+<!-- P3500779 -->
+इंद्रः सोमो वरुणः पर्जन्यः ऋतवः (*indraḥ somo varuṇaḥ parjanyaḥ ṛtavaḥ*) Indra, Soma, Varuna, Parjanya, the seasons.
+
+<!-- P3500780 -->
+Indra and the rest are praised together with Agni. Since Agni stands first in the compound (अग्न इंद्र (*agna indra*), अग्नीषोमौ (*agnīṣomau*), अग्नेवरुणस्य (*agnevaruṇasya*) and so on), the pair of deities has prominence. An example of joint praise with Indra.
+
+<!-- P3500781 -->
+अग्न इंद्रश्च दाशुषो दुरोणे सुतावतो यज्ञमिहोपयातं (*agna indraśca dāśuṣo duroṇe sutāvato yajñamihopayātaṃ*) O Agni and Indra, come here to the sacrifice in the house of the giver who has pressed the soma. अमर्धंता सोमपेयाय देवाः (*amardhantā somapeyāya devāḥ*) O deities, unharmed, for the drinking of the soma.
+
+<!-- P3500782 -->
+(Rigveda Samhita 3-1-25)
+
+<!-- P3500783 -->
+An example of joint praise of Agni with Soma.
+
+<!-- P3500784 -->
+अग्नीषोमाविमं सु मे शृणुतं वृषणा हवम् (*agnīṣomāvimaṃ su me śṛṇutaṃ vṛṣaṇā havam*) O Agni and Soma, you mighty ones, hear well this call of mine. प्रतिसूक्तानि हर्यतं भवतं दाशुषे मयः (*pratisūktāni haryataṃ bhavataṃ dāśuṣe mayaḥ*) Take delight in each of the hymns, and be a comfort to the giver.
+
+<!-- P3500785 -->
+(Rigveda Samhita 1-6-28)
+
+<!-- P3500786 -->
+An example of joint praise with Varuna.
+
+<!-- P3500787 -->
+त्वं नो अग्ने वरुणस्य विद्वान् देवस्य हेळोऽवयासिसीष्ठाः (*tvaṃ no agne varuṇasya vidvān devasya heḷo 'vayāsisīṣṭhāḥ*) O Agni, knowing, you may turn away from us the anger of the god Varuna. यजिष्ठो वह्नितमः शोशुचानो विश्वाद्वेषांसि प्रमुमुग्ध्यस्मत् (*yajiṣṭho vahnitamaḥ śośucāno viśvādveṣāṃsi pramumugdhyasmat*) Best of sacrificers, best carrier, blazing, free us from all hatreds.
+
+<!-- P3500788 -->
+(Rigveda Samhita 3-4-12)
+
+<!-- P3500789 -->
+An example of the companionship of Agni with Parjanya.
+
+<!-- P3500790 -->
+अग्नीपर्जन्याववतं धियं मेस्मिन्हवे सुहवा सुष्टुतिं नः (*agnīparjanyāvavataṃ dhiyaṃ mesminhave suhavā suṣṭutiṃ naḥ*) O Agni and Parjanya, protect my thought; easy to call in this call, accept our fine praise. इळामन्यो जनयद्गर्भमन्यः प्रजावतीरिष आधत्तमस्मे (*iḷāmanyo janayadgarbhamanyaḥ prajāvatīriṣa ādhattamasme*) One of you produces the earth, the other the embryo; bestow on us nourishment rich in offspring.
+
+<!-- P3500791 -->
+(Rigveda Samhita 4-8-16)
+
+<!-- P3500792 -->
+An example of joint praise with the seasons
+
+<!-- P3500793 -->
+अग्ने देवाँ इहावह सादया योनिषु त्रिषु (*agne devām̐ ihāvaha sādayā yoniṣu triṣu*) O Agni, bring the gods here and seat them in the three seats. परिभूष पिब ऋतुना (*paribhūṣa piba ṛtunā*) Adorn them and drink with the season.
+
+<!-- P3500794 -->
+(Rigveda Samhita 1-1-28)
+
+<!-- P3500795 -->
+आग्नावैष्णवं च हविः (*āgnāvaiṣṇavaṃ ca haviḥ*) And the oblation to Agni and Visnu.
+
+<!-- P3500796 -->
+In the giving of the oblation the companionship of Agni with Visnu is also well known: अग्निश्च विष्णुश्च (*agniśca viṣṇuśca*) Agni and Visnu. अग्नाविष्णू (*agnāviṣṇū*) By the sutra देवताद्वंद्वे च (*devatādvandve ca*) the affix an is substituted for the former member. अग्नाविष्णू देवते अस्य (*agnāviṣṇū devate asya*) In the sense "Agni and Visnu are its deities" the affix an is added, the vrddhi of both members arises, and the word becomes आग्नावैष्णवं (*āgnāvaiṣṇavaṃ*). An example of companionship with Visnu.
+
+<!-- P3500797 -->
+अग्नाविष्णू सजोषसे मा वर्धंतु वां गिरः (*agnāviṣṇū sajoṣase mā vardhantu vāṃ giraḥ*) O Agni and Visnu, of one accord, may our songs make you grow. द्युम्नैर्वाजेभिरागतम् (*dyumnairvājebhirāgatam*) Come with splendours and with strengths.
+
+<!-- P3500798 -->
+न तृक् (*na tṛk*) Not even a verse संस्तविकी दशतयीषु विद्यते (*saṃstavikī daśatayīṣu vidyate*) of joint praise is found in the Dasatayis.
+
+<!-- P3500799 -->
+That which is extended with the divisions of parts in the form of ten mandalas is दशतयी (*daśatayī*). The meaning is the Rigveda. The branches of the Rigveda are called दाशतयी (*dāśatayī*). The author of the Mahabhasya has said that the Rigveda has twenty-one branches.
+
+<!-- P3500800 -->
+Not one verse that expresses the joint praise of Agni and Visnu, which is applied to the oblation, is seen in the Rik branch. That is, the purport is that in the application to the oblation there is always only the joint praise of Agni and Visnu and no other. Apart from the Rik branch, in other branches there may be a joint praise of Agni and Visnu without application to the oblation.
+
+<!-- P3500801 -->
+अथाप्याग्नापौष्णं हविर्न तु संस्तवः (*athāpyāgnāpauṣṇaṃ havirna tu saṃstavaḥ*) And also the oblation of Agni and Pusan, but no joint praise. तत्रै तां विभक्तस्तुतिमृचमुदाहरंति (*tatrai tāṃ vibhaktastutimṛcamudāharanti*) In that case they cite this verse, which praises them separately.
+
+<!-- P3500802 -->
+Only in the application to the oblation is the association of Agni with the deity Pusan seen. But there no praise is stated as a joint one. That is, the purport is that although the oblation of the deities Agni and Pusan is one, there is no mantra that praises the two together. In one and the same mantra Agni and the deity Pusan are praised separately. The Nirukta author will later cite the verse that praises them separately in the matter of joint praise. He will cite in the next section an example of a mantra in which the action of Agni is praised as distinct and the action of the deity Pusan is praised as distinct. Therefore, although the oblation is one, a verse praising them together is found nowhere in the Rik branch.
+
+<!-- P3500803 -->
+अग्न इंद्रश्च दाशुषो दुरोणे सुतावतो यज्ञमिहोप यातं (*agna indraśca dāśuṣo duroṇe sutāvato yajñamihopa yātaṃ*) O Agni and Indra, come here to the sacrifice in the house of the giver who has pressed the soma. अमर्धंता सोमपेयाय देवाः (*amardhantā somapeyāya devāḥ*) O deities, unharmed, for the drinking of the soma.
+
+**Progress note:** Done through PDF page 111
