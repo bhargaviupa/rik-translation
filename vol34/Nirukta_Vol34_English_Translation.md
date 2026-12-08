@@ -7871,4 +7871,194 @@ Now he will speak of the nipatas, that is, the indeclinables. The indeclinables 
 <!-- P3402550 -->
 (Rigveda Samhita 5-68-5)
 
-**Progress note:** Done through PDF page 461
+<!-- done W0097 (PDF pp. 461-468) -->
+<!-- P3402551 -->
+Its meaning: as the blowing wind makes the trees and the sea tremble, in the same way, O child who have been in the womb for ten months, by the movement of the womb come out together with the membrane. Another example.
+
+<!-- P3402552 -->
+अदृश्रमस्य केतवो वि रश्मयो जनान् अनु (*adṛśramasya ketavo vi raśmayo janān anu*) His banners, his rays, have been seen spreading over the people. भ्राजंतो अग्नयो यथा (*bhrājanto agnayo yathā*) Shining like fires.
+
+<!-- P3402553 -->
+(Rigveda Samhita 1-50-3)
+
+<!-- P3402554 -->
+Its meaning.
+
+<!-- P3402555 -->
+His rays, which spread out ahead of the sun and announce the sun's coming to the world, make all that has come into being shine one after another, like blazing fires.
+
+<!-- P3402556 -->
+Another example.
+
+<!-- P3402557 -->
+यदिमा वाजयन्नहमोषधीर्हस्त आदधे (*yadimā vājayannahamoṣadhīrhasta ādadhe*) When I, strengthening, take these herbs in my hand, आत्मा यक्ष्मस्य नश्यति पुरा जीवगृभो यथा (*ātmā yakṣmasya naśyati purā jīvagṛbho yathā*) the self of the sickness perishes, as before one who seizes the living.
+
+<!-- P3402558 -->
+(Rigveda Samhita 10-97-11)
+
+<!-- P3402559 -->
+Its meaning.
+
+<!-- P3402560 -->
+As the life of birds and other creatures flies away at the sight of a spider **NOTE**, so when I take these herbs in my hand to make the patient strong, the power of the disease is destroyed even before I apply them.
+
+<!-- P3402561 -->
+‘अग्निर्न ये भ्राजसा रुक्मवक्षसः (*agnirna ye bhrājasā rukmavakṣasaḥ*)’ अग्निरिव ये मरुतो भ्राजमाना रोचिष्णूरस्का भ्राजस्वंतो रुक्मवक्षसः (*agniriva ye maruto bhrājamānā rociṣṇūraskā bhrājasvanto rukmavakṣasaḥ*) Those Maruts who are like fire, shining, brilliant, splendid, golden-breasted (3).
+
+<!-- P3402562 -->
+Thus far the examples indicated by indeclinables such as yatha have been explained. Now the example that has the sense of comparison expressed by the indeclinable na is as follows.
+
+<!-- P3402563 -->
+अग्निर्न ये भ्राजसा रुक्मवक्षसो वातासो न स्वयुजः सद्य ऊतयः (*agnirna ye bhrājasā rukmavakṣaso vātāso na svayujaḥ sadya ūtayaḥ*) Those who like fire with splendour are golden-breasted, who like winds are self-yoked, instant helpers; प्रज्ञातारो न ज्येष्ठाः सुनीतयः सुशर्माणो न सोमा ऋतं यते (*prajñātāro na jyeṣṭhāḥ sunītayaḥ suśarmāṇo na somā ṛtaṃ yate*) who like eldest ones are knowers, good guides, who like Somas of good shelter go to the order.
+
+<!-- P3402564 -->
+(Rigveda Samhita 10-78-3)
+
+<!-- P3402565 -->
+The indeclinables न (*na*) in this verse express comparison (like, as). Here there are four indeclinables न (*na*). When the indeclinable न (*na*) expresses comparison, it is always used after the thing that is the standard of comparison.
+
+<!-- P3402566 -->
+The Maruts who shine like fire have breasts that shine with gold, and so on. इति पंचदशः खंडः (*iti pañcadaśaḥ khaṇḍaḥ*) Thus the fifteenth section.
+
+<!-- P3402567 -->
+Here the fifteenth section ends.
+
+<!-- P3402568 -->
+षोडशः खंडः (*ṣoḍaśaḥ khaṇḍaḥ*) The sixteenth section.
+
+<!-- P3402569 -->
+The sixteenth section.
+
+<!-- P3402570 -->
+चतुरश्चिद्ददमानाद् बिभीयादा निधातोः (*caturaściddadamānād bibhīyādā nidhātoḥ*) One should fear, even one who gives four, until the deposit. न दुरु– क्ताय स्पृहयेत् (*na duru– ktāya spṛhayet*) One should not long for evil speech. चतुरोक्षान् धारयत इति (*caturokṣān dhārayata iti*) It means: he who holds four dice. तद्यथा कितवाद् बिभीयादेवमेव दुरुक्ताद् बिभीयान्न दुरुक्ताय स्पृहयेत् कदाचिदा (*tadyathā kitavād bibhīyādevameva duruktād bibhīyānna duruktāya spṛhayet kadācidā*) As one would fear a gambler, so one should fear evil speech and should never long for evil speech. इत्याकार उपसर्गः पुरस्तादेव व्याख्यातोऽथाप्युपमार्थे दृश्यते (*ityākāra upasargaḥ purastādeva vyākhyāto 'thāpyupamārthe dṛśyate*) The prefix a was explained earlier; it is also seen in the sense of comparison. जार आ भगम् (*jāra ā bhagam*) Like a lover, to fortune. जार इव भगमादित्योऽत्र जार उच्यते रात्रेर्जरयिता स एव भासां तथापि निगमो भवति (*jāra iva bhagamādityo 'tra jāra ucyate rātrerjarayitā sa eva bhāsāṃ tathāpi nigamo bhavati*) Like a lover, the sun to fortune; here the sun is called the lover, the one who wears out the night; he is the one who has the lights; and there is also a Vedic passage. स्वसुर्जारः शृणोतु न इत्युषसमस्य स्वसारमाह (*svasurjāraḥ śṛṇotu na ityuṣasamasya svasāramāha*) May the lover of the sister hear us: he calls Ushas his sister. साहचर्याद्रसहरणाद्वापि त्वयं मनुष्यजार एवाभि– प्रेतः स्यात् स्त्रीभगस्तथा स्याद् भजतेर्मेष इति भूतोपमा (*sāhacaryādrasaharaṇādvāpi tvayaṃ manuṣyajāra evābhi– pretaḥ syāt strībhagastathā syād bhajatermeṣa iti bhūtopamā*) From companionship, or from taking away the moisture; or here a human lover may be intended; bhaga is the woman's part, from the root bhaj. Mesha: a comparison with a creature. मेषो भूतोऽभियन्नयः (*meṣo bhūto 'bhiyannayaḥ*) Having become a ram, he goes. मेषो मिषतेस्तथा पशुः पश्यतेरग्निरिति रूपोपमा (*meṣo miṣatestathā paśuḥ paśyateragniriti rūpopamā*) Mesha is from the root mish; likewise pashu from the root pash. Agni: a comparison of form. हिरण्य– रूपः स हिरण्यसन्दृगपान्नपात्सेदु हिरण्यवर्णस्ये– वास्यरूपं था इति च (*hiraṇya– rūpaḥ sa hiraṇyasandṛgapānnapātsedu hiraṇyavarṇasye– vāsyarūpaṃ thā iti ca*) Golden-formed is he, golden-looking, the son of waters, golden-coloured; the form of this golden-coloured one; and the affix tha. तं प्रत्नथा विश्वथेमथा (*taṃ pratnathā viśvathemathā*) Him, as of old, as of all, as of this. प्रत्न इव पूर्व इव विश्व इवेम इवेत्ययमेततरो– मुष्मादसावस्ततरोऽस्मादमुथा यथासावति व्याख्यातं वदति सिद्धोपमा (*pratna iva pūrva iva viśva ivema ivetyayametataro– muṣmādasāvastataro 'smādamuthā yathāsāvati vyākhyātaṃ vadati siddhopamā*) Like the ancient, like the former, like all, like this one: this one is nearer than that one; that one is further than this one; amutha is as that one, as explained. He speaks of an established comparison. ब्राह्मणवत् वृषलवत् (*brāhmaṇavat vṛṣalavat*) Like a brahmin, like a vrishala. ब्राह्मणा इव वृषला इवेति वृषलो वृषशीलो भवति वृषा– शीलो वा (*brāhmaṇā iva vṛṣalā iveti vṛṣalo vṛṣaśīlo bhavati vṛṣā– śīlo vā*) Like brahmins, like vrishalas; a vrishala is one of the character of a bull, or one lacking the character of a bull (16).
+
+<!-- P3402571 -->
+‘चतुरश्चिद्ददमानाद्बिभीयादा निधातोः (*caturaściddadamānādbibhīyādā nidhātoḥ*) न दुरु– क्ताय स्पृहयेत् (*na duru– ktāya spṛhayet*)’ One should fear, even one who gives four, until the deposit; one should not long for evil speech. चतुरोक्षान् धारयत इति तद्यथा कितवाद् बिभीयादेवमेव दुरुक्ताय स्पृहयेत् कदाचित् (*caturokṣān dhārayata iti tadyathā kitavād bibhīyādevameva duruktāya spṛhayet kadācit*) It means one who holds four dice: as one would fear a gambler, so one should never long for evil speech (1-3).
+
+<!-- P3402572 -->
+चतुरश्चिद्ददमानाद्बिभीयादा निधातोः (*caturaściddadamānādbibhīyādā nidhātoḥ*) One should fear even one who gives four, until the deposit. न दुरुक्ताय स्पृहयेत् (*na duruktāya spṛhayet*) One should not long for evil speech.
+
+<!-- P3402573 -->
+Its meaning.
+
+<!-- P3402574 -->
+One should not wish to speak words that lay blame on others (for many evils arise from it). As a gambler in a game of dice keeps fearing where defeat may befall him until the dice or cowries in his opponent's hand fall down, in the same way one who lays blame on others must fear where trouble may come to him.
+
+<!-- P3402575 -->
+As a player, while his opponent holds four dice in his hand and until he throws them on the ground and plays, keeps fearing where the throw unfavourable to him will fall, so in respect of others we should never wish to speak ill words.
+
+<!-- P3402576 -->
+इत्याकार उपसर्गः पुरस्तादेव व्याख्यातः (*ityākāra upasargaḥ purastādeva vyākhyātaḥ*) The prefix a has been explained earlier (4).
+
+<!-- P3402577 -->
+The prefix आ (*ā*) has been explained earlier (Nirukta 1-3).
+
+<!-- P3402578 -->
+अथाप्युपमार्थे दृश्यते (*athāpyupamārthe dṛśyate*) Also it is seen in the sense of comparison: जार आ भगम् (*jāra ā bhagam*) like a lover, to fortune. जार इव भगवम् (*jāra iva bhagavam*) Like a lover, to fortune. आदित्योऽत्र जार उच्यते (*ādityo 'tra jāra ucyate*) Here the sun is called the lover: रात्रेर्जरयिता (*rātrerjarayitā*) the one who wears out the night; स एव भासाम् (*sa eva bhāsām*) he is the one of the lights (5).
+
+<!-- P3402579 -->
+The prefix आ (*ā*) is in some cases used (like an indeclinable) in the sense of comparison also. The verse that is the example:
+
+<!-- P3402580 -->
+उदीरय पितरा जार आ भगमियक्षति हर्यतो हृत्त इष्यति (*udīraya pitarā jāra ā bhagamiyakṣati haryato hṛtta iṣyati*) Rouse the two parents; the desiring one wishes to worship like a lover his fortune; his heart is eager. विवक्ति वह्निः स्वपस्यते मुखस्तविष्यते असुरो वेपते मती (*vivakti vahniḥ svapasyate mukhastaviṣyate asuro vepate matī*) The carrier speaks; the mouth acts well; the lord grows strong; he trembles in thought.
+
+<!-- P3402581 -->
+(Rigveda Samhita 10-11-6)
+
+<!-- P3402582 -->
+Its meaning.
+
+<!-- P3402583 -->
+O Agni, as the sun spreads his worshipful radiance, spread your radiance toward heaven and earth. The sacrificer wishes to worship the gods who desire the sacrifice. He wishes to recite the hymn. The hotri wishes to perform the excellent rite. The adhvaryu wishes to increase the hymn. The brahma priest, with his intelligence, is engaged in the rite.
+
+<!-- P3402584 -->
+The prefix आ (*ā*) is also used in the sense of comparison, that is, likeness. In the phrase जार आ भगं (*jāra ā bhagaṃ*) of the present verse, for the word आ (*ā*) the meaning of comparison, "like", is understood: worshipful like the sun. Here the word जार (*jāra*) means the sun. रात्रेर्जरयिता तदुदये हि रात्रिर्जीर्यते विपरिण मतीत्यर्थः (*rātrerjarayitā tadudaye hi rātrirjīryate vipariṇa matītyarthaḥ*) The one who wears out the night, for at his rising the night is worn out, it changes: this is the meaning. That is, because he brings the night to an end, the sun is named jara. The intention is that when the sun rises, the night ends.
+
+<!-- P3402585 -->
+तथापि निगमो भवति (*tathāpi nigamo bhavati*) And there is also a Vedic passage, ' स्वसुर्जारः शृणोतु नः (*svasurjāraḥ śṛṇotu naḥ*) ' (may the lover of the sister hear us). उपसमस्य स्वसारमाह साहचर्याद्वा रसहरणाद्वा (*upasamasya svasāramāha sāhacaryādvā rasaharaṇādvā*) He calls Ushas his sister, from companionship or from taking away the moisture. अपि त्वयं मनुष्यजार एवाभिप्रेतः स्यात् (*api tvayaṃ manuṣyajāra evābhipretaḥ syāt*) Or here a human lover may be intended. स्त्रीभगस्तथा स्याद् भजतेः (*strībhagastathā syād bhajateḥ*) Likewise bhaga, the woman's part, would be from the root bhaj (6).
+
+<!-- P3402586 -->
+In this matter the Vedic passage is as follows.
+
+<!-- P3402587 -->
+मातुर्दिधिषुमब्रवं स्वसुर्जार शृणोतु नः (*māturdidhiṣumabravaṃ svasurjāra śṛṇotu naḥ*) I have spoken of the mother's suitor; may the lover of the sister hear us. भ्रातेंद्रस्य सखा मम (*bhrātendrasya sakhā mama*) The brother of Indra, may he be my friend.
+
+<!-- P3402588 -->
+(Rigveda Samhita 6-55-5)
+
+<!-- P3402589 -->
+Its meaning: I praise Pushan, husband of Night, the maker of the world. May Pushan, the lover of his sister Ushas, hear our hymns. May Pushan, the brother of Indra, be a friend to me, the praiser.
+
+<!-- P3402590 -->
+In this verse the word पूष (*pūṣa*) means the sun. Pusha is one of the twelve names of the sun. The sun is like a brother to Ushas, because the sun rises after the dawn, so there is companionship (brotherhood) between Ushas and the sun; or because the sun drinks up the dew (moisture) drops that fall at dawn, Ushas may be called the sister of the sun, स्वसृ (*svasṛ*). Or, like a human lover, that is, as a man who is the lover of a woman other than his wife gives her pleasures and enjoyments, the sun, because he does service to the goddess Ushas (the dawn), can also be addressed by the word जार (*jāra*).
+
+<!-- P3402591 -->
+मेष इति भूतोपमा (*meṣa iti bhūtopamā*) Mesha: a comparison with a creature. “मेषो भूतो (*meṣo bhūto*) 3 भियन्नयः (*bhiyannayaḥ*)” **NOTE** मेषो मिषतेः तथा पशुः पश्यतेः (*meṣo miṣateḥ tathā paśuḥ paśyateḥ*) Mesha is from the root mish; likewise pashu from the root pash (7).
+
+<!-- P3402592 -->
+Here, for the comparison with a creature, in the matter of Indra, this verse has been given.
+
+<!-- P3402593 -->
+इत्था धीयंतमद्रिवः काण्वं मेधातिथिं (*itthā dhīyantamadrivaḥ kāṇvaṃ medhātithiṃ*) Thus, O holder of the stone, to Medhatithi of the Kanva line, who ponders, मेषो भूतो (*meṣo bhūto*) 3 भियन्नयः (*bhiyannayaḥ*) having become a ram, you went. **NOTE**
+
+<!-- P3402594 -->
+(Rigveda Samhita 8-2-40)
+
+<!-- P3402595 -->
+Its meaning.
+
+<!-- P3402596 -->
+O Indra, holder of the thunderbolt, in just this way you have come, approaching in the form of a ram, to favour Medhatithi, the son of Kanva, who recites hymns that praise you in many ways.
+
+<!-- P3402597 -->
+Here mesha, the goat, is an animal (a creature), and this animal is here compared with Indra. मेषो मिषतेः (*meṣo miṣateḥ*) means that because the mesha (goat) is seen by the eye, it is named mesha. Likewise पशुः पश्यतेः (*paśuḥ paśyateḥ*): the word pashu too is formed from the root पश्यति (*paśyati*).
+
+<!-- P3402598 -->
+अग्निरिति रूपोपमा (*agniriti rūpopamā*) Agni: a comparison of form. “हिरण्यसंदृगपान्नपात्सेदु हिरण्यवर्णः (*hiraṇyasandṛgapānnapātsedu hiraṇyavarṇaḥ*) हिरण्यवर्णस्यैवास्य रूपम् (*hiraṇyavarṇasyaivāsya rūpam*) The golden-looking son of waters, golden-coloured; the form of this golden-coloured one (8).
+
+<!-- P3402599 -->
+Agni is sometimes compared with an excellent form.
+
+<!-- P3402600 -->
+हिरण्यरूपः स हिरण्यसंदृगपां नपात्सेदु हिरण्यवर्णः (*hiraṇyarūpaḥ sa hiraṇyasandṛgapāṃ napātsedu hiraṇyavarṇaḥ*) Golden-formed, golden-looking, the son of waters, golden-coloured is he; हिरण्ययात्परि योनेर्निषद्या हिरण्यदा ददत्यन्नमस्मै (*hiraṇyayātpari yonerniṣadyā hiraṇyadā dadatyannamasmai*) having sat above the golden seat, the givers of gold give food to him.
+
+<!-- P3402601 -->
+(Rigveda Samhita 2-35-10)
+
+<!-- P3402602 -->
+Its meaning.
+
+<!-- P3402603 -->
+The deity Apam Napat (Agni), of golden form, with attractive senses, of golden colour, sits upon a golden seat and shines. Sacrificers who offer gold as the sacrificial fee to this Agni also offer food in the form of oblation.
+
+<!-- P3402604 -->
+हिरण्यवर्णस्यैवास्यरूपं (*hiraṇyavarṇasyaivāsyarūpaṃ*) The intention is that the colour of this Agni, that is, his radiance, glitters like gold and is attractive.
+
+<!-- P3402605 -->
+सः अपां नपात् हिरण्यरूपः (*saḥ apāṃ napāt hiraṇyarūpaḥ*) He, Apam Napat, is golden-formed. रूप्यत इति रूपं शरीरं (*rūpyata iti rūpaṃ śarīraṃ*) That which is formed is rupa, the body. सुवर्णमयशरीरः हितरमणीयशरीरो वा (*suvarṇamayaśarīraḥ hitaramaṇīyaśarīro vā*) One of golden body, or one whose body is beneficial and delightful. Here the word रूप (*rūpa*) is used in the sense of body. It is explained that the god Apam Napat bears a golden body, that is, a body with the radiance of gold, or a body that is pleasant and charming to all.
+
+<!-- P3402606 -->
+हिरण्यसंदृक् (*hiraṇyasandṛk*) Golden-looking. सम्यक् पश्यंतीति संदृश इंद्रयाणि (*samyak paśyantīti sandṛśa indrayāṇi*) Sandrisha means the senses, which see fully. सुवर्णमयेंद्रियो हितरमणीयोंद्रियो वा (*suvarṇamayendriyo hitaramaṇīyondriyo vā*) One whose senses are of gold, or whose senses are beneficial and delightful. The word संदृश (*sandṛśa*) is used in the sense of the senses, the means of knowing fully. It is explained that the senses of this god are radiant like gold, or are pleasing and charming, and that this god has senses of this kind.
+
+<!-- P3402607 -->
+हिरण्ययात् योनेः परिनिषद्य (*hiraṇyayāt yoneḥ pariniṣadya*) Having sat above the golden seat. सुवर्णयात् स्थानादुपरि उपविश्य राजते (*suvarṇayāt sthānādupari upaviśya rājate*) Having sat above the golden place, he shines. This god shines, seated at ease above the region that has the radiance of gold.
+
+<!-- P3402608 -->
+अस्मै हिरण्यदाः अन्नं ददति (*asmai hiraṇyadāḥ annaṃ dadati*) The givers of gold give food to him. ईदृग्विधाय अपां नपाते दक्षिणारूपस्य दातारः यजमानाः हविर्लक्षणमन्नं प्रयच्छंति (*īdṛgvidhāya apāṃ napāte dakṣiṇārūpasya dātāraḥ yajamānāḥ havirlakṣaṇamannaṃ prayacchanti*) To such an Apam Napat, sacrificers who give the sacrificial fee give food in the form of oblation. It is described that, with regard to this god of such abundant power, sacrificers in the sacrifices are givers of the fee in the form of gold and offerers of food in the form of oblation.
+
+<!-- P3402609 -->
+था इति च (*thā iti ca*) And था (*thā*): “तं प्रत्नथा पूर्वथा विश्वथेमथा (*taṃ pratnathā pūrvathā viśvathemathā*)” (him, as of old, as before, as of all, as of this). प्रत्न इव पूर्व इव विश्व इवेम इवेति अयमेत- तरोऽमुष्मात् (*pratna iva pūrva iva viśva ivema iveti ayameta- taro 'muṣmāt*) Like the ancient, like the former, like all, like this one: this one is nearer than that one. असावस्ततरोऽस्मात् (*asāvastataro 'smāt*) That one is further than this one. “अमुथा (*amuthā*)” यथासाविति व्याख्यातम् (*yathāsāviti vyākhyātam*) Amutha, as that one: this has been explained (9).
+
+<!-- P3402610 -->
+The word था (*thā*) is also used in the sense of comparison. The example of a verse in which the word था (*thā*) is used in this sense:
+
+<!-- P3402611 -->
+तं प्रत्नथा पूर्वथा विश्वथेमथा ज्येष्ठतातिं बर्हिषदं स्वर्विदं (*taṃ pratnathā pūrvathā viśvathemathā jyeṣṭhatātiṃ barhiṣadaṃ svarvidaṃ*) Him, as of old, as before, as of all, as of this, the eldest, seated on the sacred grass, finder of light; प्रतीचीनं वृजनं दोहसे गिराशुं जयंतमनु यासु वर्धसे (*pratīcīnaṃ vṛjanaṃ dohase girāśuṃ jayantamanu yāsu vardhase*) facing us, the strong one, you milk by song the swift, victorious one, in whom you grow.
+
+<!-- P3402612 -->
+(Rigveda Samhita 5-44-1)
+
+<!-- P3402613 -->
+Its meaning: The ancient sacrificers, our earlier fathers and grandfathers, all sacrificers, and the great ones who are now living, praised that very Indra and obtained their desires. O inner self, by the hymns by which you make Indra grow strong and obtain growth as its fruit, by such a means in the form of praise worship that very Indra, the eldest of all, seated on the sacred grass, all-knowing, facing us, mighty, swift and victorious, and cause all your desires to be increased through him.
+
+**Progress note:** Done through PDF page 468
