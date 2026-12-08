@@ -624,4 +624,50 @@ Now the thirteenth section in the first chapter.
 <!-- P3400176 -->
 The thirteenth section.
 
-**Progress note:** Done through PDF page 69
+<!-- done W0015 (PDF pp. 69-71) -->
+<!-- P3400177 -->
+अथापि य एषां न्यायवान्कार्मनामिकः संस्कारो यथा चापि प्रतीतार्थानि स्युस्तथैनान्याचक्षीरन्पुरुषं पुरिशय इत्याचक्षीरन्नष्वेत्यश्वं तर्दनमिति तृणमथापि (*athāpi ya eṣāṃ nyāyavānkārmanāmikaḥ saṃskāro yathā cāpi pratītārthāni syustathainānyācakṣīranpuruṣaṃ puriśaya ityācakṣīrannaṣvetyaśvaṃ tardanamiti tṛṇamathāpi*) Further, if those nouns whose formation from a verbal action is regular, and which have a known meaning, were so explained, then they would call a man "the one lying in the city", the horse "the one who eats", and grass "the piercing". निष्पन्नेऽभिव्याहारेऽभिविचारयंति प्रथनात्पृथिवीत्याहुः क एनामप्रयिष्यत्किमाधारश्चेत्यथानन्विते (*niṣpanne 'bhivyāhāre 'bhivicārayanti prathanātpṛthivītyāhuḥ ka enāmaprayiṣyatkimādhāraścetyathānanvite*) Again, when a word is already formed in use, they inquire into it: "It is called the earth from spreading", they say; but who would have spread it, and what was its support? ऽर्थेऽप्रादेशिके विकारे पदेभ्यः पदेतरार्थान्संचस्कार शाकटायन (*'rthe 'prādeśike vikāre padebhyaḥ padetarārthānsañcaskāra śākaṭāyana*) Further, where the meaning does not fit and in a change not local, Shakatayana has formed meanings other than those of the words from the words themselves: एतेः कारितं च यकारादिं चांतकरणमस्तेः शुद्धं च सकारादिं चाथापि (*eteḥ kāritaṃ ca yakārādiṃ cāntakaraṇamasteḥ śuddhaṃ ca sakārādiṃ cāthāpi*) the causative of the root meaning "to go" and the form beginning with ya, and the final formation of the root meaning "to be", pure and beginning with sa. सत्त्वपूर्वो भाव इत्याहुरपरस्माद्भावात्पूर्वस्यप्रदेशो नोपपद्यत इति तदेतन्नोपपद्यते (*sattvapūrvo bhāva ityāhuraparasmādbhāvātpūrvasyapradeśo nopapadyata iti tadetannopapadyate*) Further, they say that being is preceded by the thing; but the placing of what is prior from another state is not possible; so this is not possible. (13)
+
+<!-- P3400178 -->
+The objections that arise in saying that all nouns are derived from verbs are now stated.
+
+<!-- P3400179 -->
+अथापि य एषां न्यायवान् कार्मनामिकः संस्कारो यथा चापि प्रतीतार्थानि स्युस्तथैनान्याचक्षीरन् पुरुषं पुरिशय इत्याचक्षीरन्नष्वेत्यश्वं तर्दनमिति तृणं (*athāpi ya eṣāṃ nyāyavān kārmanāmikaḥ saṃskāro yathā cāpi pratītārthāni syustathainānyācakṣīran puruṣaṃ puriśaya ityācakṣīrannaṣvetyaśvaṃ tardanamiti tṛṇaṃ*) Further, if those nouns whose formation from a verbal action is regular, and which have a known meaning, were so explained, then they would call a man "the one lying in the city", the horse "the one who eats", and grass "the piercing".
+
+<!-- P3400180 -->
+All nouns are produced from verbs; therefore the meaning of the verb alone would have to be given for the nouns; that is, the meaning joined with the action which the verb expresses would have to be given for that noun, namely the verbal sense contained in the noun. For example, for the word for man the meaning "the one who lives in the city" (puri-shaya) would have to be given; but not all men live in cities. Likewise, if the horse is called ashva because it eats (ashnoti), horses alone do not eat grass; other animals eat it too. And if grass is called "the piercing" because it pierces, the grass would have to be called piercing, but the quality of piercing is not in grass. Therefore, merely because a derivation can be made from some root, that derivation cannot be given to that word; if so, a meaning contrary to the meaning in use would result, and this is not right. So an unnecessary derivation need not be given; for this reason the view that not all nouns are produced from verbs is the reasonable one.
+
+<!-- P3400181 -->
+अथापि निष्पन्नेऽभिव्याहारेऽभिविचारयंति प्रथनात् पृथिवीत्याहुः क एनामप्रथयिष्यत् किमाधारश्चेति (*athāpi niṣpanne 'bhivyāhāre 'bhivicārayanti prathanāt pṛthivītyāhuḥ ka enāmaprathayiṣyat kimādhāraśceti*) Again, when a word is already formed in use, they inquire into it: "It is called the earth from spreading", they say; but who would have spread it, and what was its support?
+
+<!-- P3400182 -->
+There is another objection in this matter. Suppose the meaning current in the world or in usage is given to a word, and a derivation connected with a verb also fits it; in such a case, if the derivation is stated according to the meaning of the verb and it is said that the word is produced from the verb, what is the objection? There is an objection to that also. For example, प्रथनात् पृथिवीत्याहुः (*prathanāt pṛthivītyāhuḥ*) "They say prithivi (earth) from spreading": the earth has the name because it is spread out. The derivation from the verb made for it is also correct. Then what is the objection in saying so? The answer must be given thus.
+
+<!-- P3400183 -->
+This kind of derivation is orderly, in accordance with the rules of grammar, and agrees with worldly usage. But there is one point worth noting here. When it is said that the earth is so named because it is spread out, the questions arise: who spread it? Since the earth is the support of all beings, who spread it? Can it be spread? What is its support? No one can give a reasonable answer to these questions; therefore there is an objection to this kind of derivation.
+
+<!-- P3400184 -->
+अथानन्वितेऽर्थे प्रादेशिके विकारे पदेभ्यः पदेतरार्थान् संचस्कार शाकटायन (*athānanvite 'rthe prādeśike vikāre padebhyaḥ padetarārthān sañcaskāra śākaṭāyana*) Further, where the meaning does not fit and in a local change, Shakatayana has formed meanings other than those of the words from the words themselves: एतेः कारितं च यकारादिं चांतकरणमस्तेः शुद्धं च सकारादिं च (*eteḥ kāritaṃ ca yakārādiṃ cāntakaraṇamasteḥ śuddhaṃ ca sakārādiṃ ca*) the causative of the root meaning "to go" and the form beginning with ya, and the final formation of the root meaning "to be", pure and beginning with sa.
+
+<!-- P3400185 -->
+Besides, the teacher Shakatayana uses a single root in giving the derivation of some words, but in giving the derivation of other words he uses two or three roots of different meanings. For example, in giving the derivation of the word for truth, he says that sat comes from the root meaning "to be" and ya from the root meaning "to go", and that thus the two roots, combined in sense, make the word satya. This kind of derivation has no reason and is contrary to grammar. It is unnecessary to add a different and unconnected form of the root meaning "to go" to this word, which is derived from the pure and correct root meaning "to be"; and it is contrary also to the local, that is, the contextual meaning. Therefore this kind of derivation is not right.
+
+<!-- P3400186 -->
+अथापि सत्त्वपूर्वो भाव इत्याहुरपरस्माद्भावात् पूर्वस्य प्रदेशो नोपपद्यत इति तदेतन्नोपपद्यते (*athāpi sattvapūrvo bhāva ityāhuraparasmādbhāvāt pūrvasya pradeśo nopapadyata iti tadetannopapadyate*) Further, they say that being is preceded by the thing; but the placing of what is prior from another state is not possible; so this is not possible.
+
+<!-- P3400187 -->
+There is one more fault in the view of Shakatayana. In stating the derivation of the word for truth, the noun must be one in which the thing is principal. When "sattva" means "being", the word satya, derived from the root meaning "to be", would convey one meaning twice. This is impossible. Therefore the view of Shakatayana that all nouns are produced from verbs is not established. Some words are produced from verbs, and some are not; they are independent words: the view of Gargya is the one to be respected.
+
+<!-- P3400188 -->
+Thus ends the thirteenth section in the first chapter.
+
+<!-- P3400189 -->
+Here the thirteenth section is concluded.
+
+<!-- P3400190 -->
+Now the fourteenth section in the first chapter.
+
+<!-- P3400191 -->
+The fourteenth section.
+
+**Progress note:** Done through PDF page 71
