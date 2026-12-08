@@ -8710,4 +8710,107 @@ In such places similarity is stated between the five earthly peoples and the fiv
 <!-- P3502876 -->
 सरस्वान् व्याख्यातः । (*sarasvān vyākhyātaḥ |*) "Sarasvan has been explained." तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) "Of him is this verse." 23. He shows the explanation of the word sarasvan, which comes next in order. It is covered by the explanation of the word sarasvati (Nighe. 2-23 **NOTE**. Only the difference of gender is to be understood here. When the suffix asun comes to the root sri, meaning going, it becomes sarah. To this the suffix matup is added in the sense of possession; sarah is water; he who has it is sarasvan, the god of the middle region. The mantra that follows conveys the praise of the god Sarasvan: हिरण्यगर्भः समवर्तताग्रे भूतस्य जातः पतिरेक आसीत् । (*hiraṇyagarbhaḥ samavartatāgre bhūtasya jātaḥ patireka āsīt |*) "Hiranyagarbha arose in the beginning; born, he was the one lord of all that exists;" स दाधार पृथिवीं द्यामुतेमां कस्मै देवाय हविषा विधेम ॥ (*sa dādhāra pṛthivīṃ dyāmutemāṃ kasmai devāya haviṣā vidhema ‖*) "he supported the earth and this heaven; to what god shall we offer with an oblation?" 1. Prajapati, named Hiranyagarbha, existed alone by himself before the creation of the world. Afterwards, as soon as he came into being, he became the sole lord of the entire universe, the cosmic egg and the rest, created from his own part. That Hiranyagarbha supports by his own power the wide heavenly world, this earth and the atmosphere; that is, by his support these earthly and other worlds are established. Let us honour with the offerings of omentum and cake that very Prajapati, who is endowed with qualities such as generosity. (Let us serve him. Hiranyagarbha arose in the beginning: the commentators have given two or three kinds of meaning for the word Hiranyagarbha. That Hiranyagarbha is Prajapati is stated in the Taittiriya Samhita (Tai. Sam. 5-5-1-2): प्रजापतिर्वै हिरण्यगर्भः (*prajāpatirvai hiraṇyagarbhaḥ*) "Prajapati indeed is Hiranyagarbha." Hiranyagarbha means: हिरण्ययस्यांडस्यगर्भभूतः (*hiraṇyayasyāṇḍasyagarbhabhūtaḥ*) "that which has become the womb of the golden egg" is Prajapati, Hiranyagarbha. Before creation the whole universe was in the form of an egg (the shape of a hen's egg), and it was contained within the belly of Prajapati. That egg shone brilliantly like gold. It is the custom to call Prajapati, who keeps such a golden egg in the middle of his belly, Hiranyagarbha. Besides, before creation, when the Supreme Self was in the unmanifest state (the subtle state), none of this visible world and the rest existed. When the desire to create the world arose in the Supreme Self, the unmanifest form took manifest form. This very thing is stated thus: सोऽकामयत । (*so 'kāmayata |*) "He desired:" बहु स्यां प्रजायेयेति । (*bahu syāṃ prajāyeyeti |*) "May I be many, may I be born forth." स तपोऽतप्यत । (*sa tapo 'tapyata |*) "He performed austerity." स तपस्तप्त्वा इदग्ं सर्वमसृजत । (*sa tapastaptvā idagṃ sarvamasṛjata |*) "Having performed austerity, he created all this," यदिदं किंच । (*yadidaṃ kiñca |*) "whatever there is here." तत्सृष्ट्वा । (*tatsṛṣṭvā |*) "Having created it," तदेवानु प्राविशत् तदनु प्रविश्य । (*tadevānu prāviśat tadanu praviśya |*) "he entered into that very thing, and having entered it," सच्च त्यच्चाभवत् ॥ (*sacca tyaccābhavat ‖*) "he became the actual and the beyond" (Tai. Up. 2-6).
 
-**Progress note:** Done through PDF page 419
+<!-- done W0082 (PDF pp. 420-425) -->
+<!-- P3502877 -->
+This is what the Upanishad sentence conveys. When that Supreme Brahman (or Supreme Self) takes on manifest form, the world and the rest, which were absorbed in him in subtle form, are here said to have existed in the form of an egg. That which lies within the middle of one thing is called the garbha of the other thing. Therefore the world and the rest, absorbed in the Supreme Self in unmanifest (subtle) form, are here called the egg or the garbha. It is described as shining like gold (hiranya). The Supreme Self, or Prajapati, who keeps such a golden egg in the middle of his womb, is praised as Hiranyagarbha. Hiranyagarbha (or Prajapati) was alone before creation. Since creation had not yet taken place, nobody other than this Prajapati existed then. भूतस्य जातः पतिः एकः (*bhūtasya jātaḥ patiḥ ekaḥ*) "born, the one lord of all that exists" was: it has been said that before creation this Hiranyagarbha was alone. It follows that other moving and unmoving things did not exist then. How, then, is he the lord of all that exists, of all classes of beings and creatures? When there were no creatures, is it not impossible to call him lord of creatures? The answer is that all those beings, that is, the universe containing all the cosmic eggs, arose from this Hiranyagarbha himself. As soon as the entire world (and the creatures in it) arose in that way, this Hiranyagarbha, or Prajapati, became the sole lord of all of them. There was no other lord apart from him. The meaning is that everything was subject to his command. सः दाधार पृथिवीं द्यां उत (*saḥ dādhāra pṛthivīṃ dyāṃ uta*) "he supported earth, heaven, and" this: he himself was the support of the earth, atmosphere and heavenly worlds that arose from a part of this Prajapati, and by his surpassing power and capacity was the cause of their continuance. Through his power and capacity the earthly and other worlds are established in their appointed places and are able to carry out their respective duties and functions. कस्मै देवाय हविषा (*kasmai devāya haviṣā*) "to what god with an oblation" shall we offer: two or three meanings may be given to the word ka. The word kim has the sense of an unknown thing: "what", "which". When one asks, the nature of the thing is not known. In the same way, when कस्मै (*kasmai*) "to whom" is said, it may be said that the nature or the power of this Prajapati is not known to ordinary people; that is, one may state the meaning "one whose nature cannot be fully known by anyone". Or ka means happiness, and कस्मै (*kasmai*) may be given the meaning "to him whose nature is happiness". As in the Vedic sentence आनंदो ब्रह्मेति व्यजानात् (*ānando brahmeti vyajānāt*) "he knew that Brahman is bliss", Brahman (or Prajapati) is bliss or of the nature of happiness. Or, as in the narrative told in the introduction to this hymn, the name Ka came to Prajapati for another reason. In the Taittiriya Brahmana also (Tai. Bra. 2-2-5 5) **NOTE** it is said प्रजापतिर्वै कः (*prajāpatirvai kaḥ*) "Prajapati indeed is Ka", so that the name Ka belongs to Prajapati. The main sense of this verse is: let us serve and honour with oblations such as cooked grain and cake that Hiranyagarbha, or Prajapati, whose nature is happiness. In explaining the meaning of the word ka in this verse, Yaska has given the nirukta of this verse.
+
+<!-- P3502878 -->
+कः कमनो वा क्रमणो वा सुखो वा । (*kaḥ kamano vā kramaṇo vā sukho vā |*) "Ka: one who loves, or one who strides, or happiness." तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) "Of him is this verse." (Ni. 10-22)
+
+<!-- P3502879 -->
+Ka means कमनो वा । (*kamano vā |*) "one who desires (kamana)". The word ka is formed from the root kam, to love. The sense is: one who loves all the creatures he has created; or ka means क्रमणो वा (*kramaṇo vā*) "one who strides over (kramana)", one who surpasses everything by his power and capacity, one who is greater than all; or ka means happiness: kam is happiness, and the meaning is also one whose nature is happiness. The verse in which this word is used is quoted here.
+
+<!-- P3502880 -->
+हिरण्यगर्भः समवर्तताग्रे भूतस्य जातः पतिरेक आसीत् । (*hiraṇyagarbhaḥ samavartatāgre bhūtasya jātaḥ patireka āsīt |*) "Hiranyagarbha arose in the beginning; born, he was the one lord of all that exists;" स दाधार पृथिवीं द्यामुतेमां तस्मै (*sa dādhāra pṛthivīṃ dyāmutemāṃ tasmai*) "he supported the earth and this heaven; to that" देवाय हविषा विधेम ॥ (*devāya haviṣā vidhema ‖*) "god let us offer with an oblation."
+
+<!-- P3502881 -->
+हिरण्यगर्भो हिरण्मयो गर्भो हिरण्यमयो गर्भोऽस्येति वा । (*hiraṇyagarbho hiraṇmayo garbho hiraṇyamayo garbho 'syeti vā |*) "Hiranyagarbha: a golden womb, or he has a golden womb." गर्भो गृभे गृणात्यर्थे, (*garbho gṛbhe gṛṇātyarthe,*) "Garbha is from gribh in the sense of praising," गिरत्यनर्थानिति वा ॥ (*giratyanarthāniti vā ‖*) "or because it swallows what is useless." यदा हि स्त्री गुणान् गृह्णाति गुणाश्चास्या गृह्यंतेऽथ गर्भो भवति समभवदग्रे भूतस्य जातः पतिरोको बभूव स धारयति पृथिवीं च दिवं च कस्मै देवाय हविषा विधेमेति व्याख्यातं । (*yadā hi strī guṇān gṛhṇāti guṇāścāsyā gṛhyante 'tha garbho bhavati samabhavadagre bhūtasya jātaḥ patiroko babhūva sa dhārayati pṛthivīṃ ca divaṃ ca kasmai devāya haviṣā vidhemeti vyākhyātaṃ |*) "For when a woman takes up qualities and her qualities are taken up, then there is a garbha. He arose in the beginning; born, he became the one lord of beings; he supports earth and heaven; to what god shall we offer with an oblation: this has been explained." विधतिर्दानकर्मा ॥ (*vidhatirdānakarmā ‖*) "Vidhati has the sense of giving." (Ni. 10-23)
+
+<!-- P3502882 -->
+हिरण्यगर्भः हिरण्मयो गर्भो हिरण्यमयो (*hiraṇyagarbhaḥ hiraṇmayo garbho hiraṇyamayo*) "Hiranyagarbha: a golden womb, or he has a golden womb": made of hiranya (gold), like gold or made of gold; he who has such a womb is Hiranyagarbha. That is, his womb (the world and the rest in his inner region) shines like gold. He who bears such a womb in the middle of his body is called Hiranyagarbha.
+
+<!-- P3502883 -->
+गर्भो गृभेगृणात्यर्थे, (*garbho gṛbhegṛṇātyarthe,*) "Garbha, from gribh in the sense of praising": the word garbha is formed from the root grib, which means to praise or extol. The meaning is that everyone extols it. Or it may be formed from the root girati, which means to destroy: गिरत्यनर्थान् (*giratyanarthān*) "it swallows what is useless", because it destroys all useless things (things without use), it is called garbha. In this way two kinds of meaning have been given for the word garbha.
+
+<!-- P3502884 -->
+How a garbha arises is explained here: यदा हि स्त्री गुणान् गृह्णाति गुणाश्चास्या गृह्यंतेऽथ गर्भो (*yadā hi strī guṇān gṛhṇāti guṇāścāsyā gṛhyante 'tha garbho*) "when a woman takes up qualities, and her qualities are taken up, then there is a garbha". At the time of union the woman receives through her womb the qualities that are in the man's seminal state (in the seed). And the qualities in the blood state of the woman's organs, such as bone, sinew (nerve) and marrow, are drawn in by the man's seed. Therefore the qualities in the man's seed and the qualities of the blood in the woman's organs, that is, blood and seed (the woman's blood and the man's seed, both), unite, and the garbha arises in the woman's body. Or it is explained here that when the woman and the man, attracted by the qualities in each other, love each other, both feel delight, and through their union the garbha arises. The scholar named Lakshmana Sarup has explained this in the following way.
+
+<!-- P3502885 -->
+Durga describes the process of fertilization as follows.
+
+<!-- P3502886 -->
+When a woman receives from a man the life-germs, that is, the essence of the marrow of his bones and so on, in the form of seminal fluid, and brings them (that is, the spermatozoa) into contact with her own life-germs, that is, the essence of her flesh and blood in the form of her germinating fluid, then by the mutual contact of the male and female fluids in the interior of the uterus, which is capable of receiving them, fertilization of the woman takes place. Or, when a woman admires the qualities of a man, on account of her love for him, and a man admires a woman, the result of their mutual admiration, passion and intercourse is fertilization.
+
+<!-- P3502887 -->
+समभवदग्रे भूतस्य जातः पतिरेको (*samabhavadagre bhūtasya jātaḥ patireko*) "he arose in the beginning; born, the one lord of beings", became: that Hiranyagarbha was alone before creation. And afterwards he became the sole lord of the entire world and of all creatures that arose from himself.
+
+<!-- P3502888 -->
+स धारयति पृथिवीं च (*sa dhārayati pṛthivīṃ ca*) "he supports the earth and" heaven: that Hiranyagarbha (or Prajapati) pervades this earth, the atmosphere and heaven, within and without, nourishes them with the rain and other things they need, and supports and protects them. By his power and capacity the support, nourishment and protection of the world and the rest are carried on.
+
+<!-- P3502889 -->
+कस्मै देवाय हविषा (*kasmai devāya haviṣā*) "to what god with an oblation" let us offer: the main sense is, let us offer oblations such as cooked grain and cake to such a Hiranyagarbha, or Prajapati, who has all qualities (or whose nature is happiness).
+
+<!-- P3502890 -->
+Vidhati has the sense of giving: to the root vidhati the meaning of giving, offering, belongs. Therefore, for the word विधेम (*vidhema*) "let us offer" here, the meaning is: let us offer, or let us serve with oblations and the like.
+
+<!-- P3502891 -->
+Thus the twenty-third section in the tenth chapter of the Nirukta composed by the revered sage Yaska is concluded.
+
+<!-- P3502892 -->
+Now the twenty-fourth section.
+
+<!-- P3502893 -->
+The twenty-fourth section follows.
+
+<!-- P3502894 -->
+या ते सरस्वन्नूर्मयो मधुमंतो घृतश्चुतः । (*yā te sarasvannūrmayo madhumanto ghṛtaścutaḥ |*) "O Sarasvan, those waves of yours, honeyed and dripping with ghee," तेभि-र्नोऽविता भव (*tebhi-rno 'vitā bhava*) "with them be our helper" (Rigveda Samhita 7-96-5). इति सा निगदव्याख्याता ॥ (*iti sā nigadavyākhyātā ‖*) "This verse has been explained by its text alone." 24.
+
+<!-- P3502895 -->
+या ते सरस्वन्नूर्मयो मधुमंतो घृतश्चुतः । (*yā te sarasvannūrmayo madhumanto ghṛtaścutaḥ |*) "O Sarasvan, those waves of yours, honeyed and dripping with ghee," तेभिर्नोऽविता भव ॥ (*tebhirno 'vitā bhava ‖*) "with them be our helper." (Rigveda Samhita 5-3-20)
+
+<!-- P3502896 -->
+He quotes the mantra that conveys the praise of the middle-region god Sarasvan. O god Sarasvan, the waves with which you cover all the sky are full of water and pour water. The words मधु घृत (*madhu ghṛta*) "honey, ghee" are given among the synonyms of water (Nigha. 2-12-11, 2-12-10). With them pour water and satisfy us.
+
+<!-- P3502897 -->
+इति सा निगद व्याख्याता ॥ (*iti sā nigada vyākhyātā ‖*) "This verse has been explained by its text alone." 24.
+
+<!-- P3502898 -->
+He explains that since this mantra is easy in meaning, it is explained by reading alone.
+
+<!-- P3502899 -->
+Thus the second quarter (pada) of the tenth chapter and the twenty-fourth section of the Nirukta composed by the revered sage Yaska are concluded.
+
+<!-- P3502900 -->
+Now the twenty-fifth section.
+
+<!-- P3502901 -->
+The twenty-fifth section follows.
+
+<!-- P3502902 -->
+विश्वकर्मा सर्वस्य कर्ता तस्यैषा भवति ॥ (*viśvakarmā sarvasya kartā tasyaiṣā bhavati ‖*) "Vishvakarman is the maker of all; of him is this verse." 25.
+
+<!-- P3502903 -->
+Vishvakarman is the maker of all: सर्वस्य कर्ता । (*sarvasya kartā |*) "the maker of all". तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) "Of him is this verse."
+
+<!-- P3502904 -->
+He shows the explanation of the word vishvakarman, which comes next in order. He does everything, whatever it may be, that has been done before, or will be done hereafter, or is being done now. Being in the form of air, he is the accomplisher of all activity. The earthly and watery substances, ripened by heat, enter into all states through the action of the air and move about. Because he constructs this wonderful world, he is the middle one. Because he makes the universe, he is Vishvakarman. The air, the middle region, is Vishvakarman. Through the rain he becomes the maker of all and the impeller of all activity **NOTE**. When the word vishva stands as the first member, the suffix manin is added to the root kri and the form vishvakarman results. The mantra that follows conveys the praise of Vishvakarman.
+
+<!-- P3502905 -->
+Thus the twenty-fifth section in the tenth chapter of the Nirukta-bhashya composed by the revered sage Yaska is finished.
+
+<!-- P3502906 -->
+Now the twenty-sixth section.
+
+<!-- P3502907 -->
+The twenty-sixth section follows.
+
+<!-- P3502908 -->
+विश्वकर्मा विमना आद्विहाया धाता विधाता परमोत संदृक् । (*viśvakarmā vimanā ādvihāyā dhātā vidhātā paramota sandṛk |*) "Vishvakarman, wide of mind, all-pervading, supporter, ordainer, supreme, and all-seeing;" तेषामिष्टानि समिषा मदंति यत्रा सप्तऋषीन्पर एकमाहुः । (*teṣāmiṣṭāni samiṣā madanti yatrā saptaṛṣīnpara ekamāhuḥ |*) "their desired things rejoice together with nourishment, where they say that the One is beyond the seven sages." (Ri. Sham. 10-82-2) विश्वकर्मा विभूतमना व्याप्ता धाता च विधाता च परमश्च संदृष्टा भूतानां तेषामिष्टानि वा कांतानि वा क्रांतानि वा गतानि वा मतानि वा नतानि वाद्भिः सह संमोदंते यत्रैतानि सप्तऋषीणानि ज्योतींषि तेभ्यः पर आदित्यस्तान्येतस्मिन् कं भवंतीत्यधिदैवतमथाध्यात्मं (*viśvakarmā vibhūtamanā vyāptā dhātā ca vidhātā ca paramaśca sandṛṣṭā bhūtānāṃ teṣāmiṣṭāni vā kāntāni vā krāntāni vā gatāni vā matāni vā natāni vādbhiḥ saha saṃmodante yatraitāni saptaṛṣīṇāni jyotīṃṣi tebhyaḥ para ādityastānyetasmin kaṃ bhavantītyadhidaivatamathādhyātmaṃ*) "Vishvakarman, of abundant mind, the pervader, the supporter and ordainer, the supreme, the beholder of beings; their desired, or loved, or striding, or gone, or thought, or bowed things rejoice together with the waters, where these seven-sage lights are; beyond them is Aditya; they become one happiness in him: so with reference to the deities. Now with reference to the self:" विश्वकर्मा विभूतमना व्याप्ता धाताच विधाता च परमश्च संदर्शयितेंद्रियाणामेषामिष्टानि वा शांतानि वा क्रांतानि वा गतानि वा मतानि वान्येन सह संमोदंते यत्रे- मानि सप्तऋषीणानींद्रियाणेभ्यः पर आत्मा तान्येतस्मिन्नेकं (*viśvakarmā vibhūtamanā vyāptā dhātāca vidhātā ca paramaśca sandarśayitendriyāṇāmeṣāmiṣṭāni vā śāntāni vā krāntāni vā gatāni vā matāni vānyena saha saṃmodante yatre- māni saptaṛṣīṇānīndriyāṇebhyaḥ para ātmā tānyetasminnekaṃ*) "Vishvakarman, of abundant mind, the pervader, the supporter and ordainer, the supreme, the one who makes the senses see; their desired, or peaceful, or striding, or gone, or thought things rejoice together with another, where these seven sages, the senses, are; beyond the senses is the self; these become one in him," thus he declares the course of the self. Here they tell a legend: Vishvakarman, son of Bhuvana, at the Sarvamedha sacrifice offered all beings in oblation, and at the end he offered himself also. तत्रेतिहासमाचक्षते विश्वकर्मा भौवनः सर्वमेधे सर्वाणि भूतानि जुहवांचकार स आत्मानमप्यंततो जुहवांचकार तदभिवादिन्येषर्भवति । (*tatretihāsamācakṣate viśvakarmā bhauvanaḥ sarvamedhe sarvāṇi bhūtāni juhavāñcakāra sa ātmānamapyantato juhavāñcakāra tadabhivādinyeṣarbhavati |*) "Here they tell a legend: Vishvakarman, son of Bhuvana, at the Sarvamedha offered all beings, and at the end offered himself also; on this there is this verse." य इमा विश्वा भुवनानि जुह्वदिति तस्योत्तरा भूयसे निर्वचनाय ॥ (*ya imā viśvā bhuvanāni juhvaditi tasyottarā bhūyase nirvacanāya ‖*) "He who offers all these worlds: the next verse of it is for fuller explanation." 26.
+
+<!-- P3502909 -->
+विश्वकर्मा विमना आद्विहाया धाता विधाता परमोत संदृक् । (*viśvakarmā vimanā ādvihāyā dhātā vidhātā paramota sandṛk |*) "Vishvakarman, wide of mind, all-pervading, supporter, ordainer, supreme, and all-seeing;" तेषामिष्टानि समिषा मदंति यत्रा सप्त-ऋषीन्पर एकमाहुः ॥ (*teṣāmiṣṭāni samiṣā madanti yatrā sapta-ṛṣīnpara ekamāhuḥ ‖*) "their desired things rejoice together with nourishment, where they say that the One is beyond the seven sages."
+
+<!-- P3502910 -->
+(Rigveda Samhita 8-3-17)
+
+**Progress note:** Done through PDF page 425
