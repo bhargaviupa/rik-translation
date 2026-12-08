@@ -9814,4 +9814,104 @@ He shows the explanation of the Rudras, which comes next in order. This was expl
 <!-- P3503237 -->
 स्वर्कैः—स्वर्चनैः शोभनगमनयुक्तैः । (*svarkaiḥ—svarcanaiḥ śobhanagamanayuktaiḥ |*) Svarkaih: those with good praise, those with fair motion. यद्वा । (*yadvā |*) Or. शोभनमर्कोर्चनं स्तुतिर्येषामस्ति तादृशैः । (*śobhanamarkorcanaṃ stutiryeṣāmasti tādṛśaiḥ |*) Those who have fair arka, worship, praise. The meaning is those who are endowed with excellent movements, or, arka meaning praise, those who are praised with excellent praises. Rishtimadbhih means those endowed with weapons in the form of power. The swiftly blowing Maruts have marvellous power; this very power is their weapon. अश्वपर्णैः—अश्वं व्याप्तं पर्णं पतनं गमनं येषां । (*aśvaparṇaiḥ—aśvaṃ vyāptaṃ parṇaṃ patanaṃ gamanaṃ yeṣāṃ |*) Ashvaparnaih: those whose ashva, pervading, parna, falling, is motion. Those who have motion in the atmosphere, that is, those who move about in the atmosphere. Sumayah: maya means action or knowledge. Sumayah means those who do excellent works or those who have excellent knowledge. Varishthaya means that which is the means of producing food by the giving of rain. Yaska has given the Nirukta on this verse: अथातो मध्यमस्थाना देवगणाः । (*athāto madhyamasthānā devagaṇāḥ |*) Now next, the groups of deities of the middle region. तेषां मरुतः प्रथमगामिनो भवंति । (*teṣāṃ marutaḥ prathamagāmino bhavanti |*) Among them the Maruts are the first to go. मरुतः । (*marutaḥ |*) Maruts. मरुतो मितराविणो वा, मितरोचिनो वा, महद्द्रवंतीति वा । (*maruto mitarāviṇo vā, mitarocino vā, mahaddravantīti vā |*) The Maruts are those who sound in measure, or shine in measure, or run greatly. विद्युन्मद्भिर्मरुतः स्वर्कैः स्वंचनैरिति वा, स्वर्चनैरति वा । (*vidyunmadbhirmarutaḥ svarkaiḥ svañcanairiti vā, svarcanairati vā |*) O Maruts, with lightning-bearing, well-praised ones, or with well-moving ones, or with well-praising ones. स्वर्चिभिरिति वा । (*svarcibhiriti vā |*) Or with well-shining ones. रथैरायात । (*rathairāyāta |*) Come with chariots. ऋष्टिमद्भिरश्वपर्णैरश्वपतनैर्वर्षिष्ठेन च नोऽन्नेन वय इवापतत सुमायाः कल्याण-प्रज्ञा वा ॥ (*ṛṣṭimadbhiraśvaparṇairaśvapatanairvarṣiṣṭhena ca no 'nnena vaya ivāpatata sumāyāḥ kalyāṇa-prajñā vā ‖*) With spear-bearing, horse-winged, that is, horse-flying ones, and with the most abundant food come flying like birds; those of fair skill are those of auspicious wisdom. (Ni. 11-13-14) The explanation of its meaning is the same as the commentators explained above. Thus the fourteenth section of the eleventh chapter of the Nirukta composed by the revered sage Yaska is concluded.
 
-**Progress note:** Done through PDF page 518
+<!-- done W0103 (PDF pp. 519-524) -->
+<!-- P3503238 -->
+Now the fifteenth section (khanda). आ रुद्रास इंद्रवंतः सजोषसो हिरण्यरथाः सुविताय गंतन । (*ā rudrāsa indravantaḥ sajoṣaso hiraṇyarathāḥ suvitāya gantana |*) Come, O Rudras, accompanied by Indra, of one accord, with golden chariots, for our welfare; इयं वो अस्मत्प्रति हर्यते मतिस्तृष्णजे न दिव उत्सा उदन्यवे ॥ (*iyaṃ vo asmatprati haryate matistṛṣṇaje na diva utsā udanyave ‖*) this our hymn desires you, like the spring of heaven for the thirsty one who longs for water. (Rigveda Samhita 5-57-1) आगच्छत रुद्रा, इंद्रेण सहजोषणाः (*āgacchata rudrā, indreṇa sahajoṣaṇāḥ*) Come, O Rudras, of one accord with Indra; सुविताय कर्मण (*suvitāya karmaṇa*) for the sake of the rite of welfare; इयं वोऽस्मदसि प्रतिकामयते मतिस्तृष्णज इव दिव उत्सा उदन्यवे इति (*iyaṃ vo 'smadasi pratikāmayate matistṛṣṇaja iva diva utsā udanyave iti*) this hymn of ours desires you, like the spring of heaven for the thirsty one who longs for water; तृष्णक् तृष्यते रुदन्युरुदन्यतेरुर्भव उरु भांतीति वर्तेन भांतीति पर्तेन भवंतीति वा (*tṛṣṇak tṛṣyate rudanyurudanyaterurbhava uru bhāntīti vartena bhāntīti partena bhavantīti vā*) trishnak is from the root trish, to thirst; rudanyu is from rudanyati; a ribhu is one who shines greatly, or who shines with rita, or who comes into being with rita **NOTE**; तेषामोषा भवति (*teṣāmoṣā bhavati*) of them there is this verse. (15) आ रुद्रास इंद्रवंतः सजोषसो हिरण्यरथाः सुविताय गंतन । (*ā rudrāsa indravantaḥ sajoṣaso hiraṇyarathāḥ suvitāya gantana |*) Come, O Rudras, accompanied by Indra, of one accord, with golden chariots, for our welfare; इयं वो अस्मत्प्रतिहर्यते मतिस्तृष्णजेन दिव उत्सा उदन्यवे ॥ (*iyaṃ vo asmatpratiharyate matistṛṣṇajena diva utsā udanyave ‖*) this our hymn desires you, like the spring of heaven for the thirsty one who longs for water. (Rigveda Samhita 5-57-1) He cites a verse that presents the praise of the Rudra groups. O Rudras, come, sharing the same affection with Indra and possessing golden chariots, to this sacrifice performed according to the rules. This our hymn desires you. As in the rainy season the water that removes thirst falls from the sky, so come, pleased with our hymn. आगच्छत रुद्रा इंद्रेण सह जोषणाः । (*āgacchata rudrā indreṇa saha joṣaṇāḥ |*) Come, O Rudras, of one accord with Indra. सुविताय कर्मण इयं वो अस्मदसि प्रतिकामयते मतिः । (*suvitāya karmaṇa iyaṃ vo asmadasi pratikāmayate matiḥ |*) For the rite of welfare; this hymn of ours desires you. तृष्णज इव उत्सा उदन्यव इति ॥ (*tṛṣṇaja iva utsā udanyava iti ‖*) Like springs for the thirsty one who longs for water. He explains the meaning of the verse. It is explained by mere reading. Utsa means a cloud, or a mountain torrent, or a well. तृष्णक्-तृष्यतेरुदन्यु रुदन्यतेः ॥ (*tṛṣṇak-tṛṣyaterudanyu rudanyateḥ ‖*) Trishnak is from trishyati; udanyu is from udanyati. He shows the explanation of the word trishnak, which comes up in the Vedic text. The root trish, in the sense of thirsting; to it the suffix najin is added. Because the suffix has the mark j, no guna comes. Amara says: लुब्धोऽभिलाषुकस्तृष्णक् (*lubdho 'bhilāṣukastṛṣṇak*) the covetous, the desirous, is trishnak. One who desires water is udanyu: आशनायोदन्य (*āśanāyodanya*) ashanayodanya is thus formed by irregular derivation. The suffix u is added after the word udanya, which ends in kyach. Amara: उदकेच्छुरुदन्युः स्यात् (*udakecchurudanyuḥ syāt*) one who desires water is udanyu.
+
+<!-- P3503239 -->
+ऋभवे उरु भांतीति वर्तेन भांतीति वर्तेन भवंतीति वा । (*ṛbhave uru bhāntīti vartena bhāntīti vartena bhavantīti vā |*) Ribhu: those who shine greatly, or shine with rita, or come into being with rita **NOTE**. तेषामेषा भवति (*teṣāmeṣā bhavati*) Of them there is this verse. (15)
+
+<!-- P3503240 -->
+He shows the explanation of the word ribhu, which comes next in order. Those who shine abundantly are the Ribhus. When the word uru is the prior member, the suffix ku is added to the root bha; the loss of the beginning of the prior word and the vowel-change of the letter r are accomplished by irregular formation. Or, those who shine with rita, that is, with truth or sacrifice. Then rita is the prior member and the root bha the latter member. Or, they come into being from rita and become endowed with divinity. Then the root bhu is to be understood as the latter member. The verse that follows presents the praise of the group of Ribhu deities.
+
+<!-- P3503241 -->
+आ रुद्रास इंद्रवंतः सजोषसो हिरण्यरथाः सुविताय गंतन । (*ā rudrāsa indravantaḥ sajoṣaso hiraṇyarathāḥ suvitāya gantana |*) Come, O Rudras, accompanied by Indra, of one accord, with golden chariots, for our welfare; इयं वो अस्मत्प्रति हर्यते मतिस्तृष्णजे न दिव उत्सा उदन्यवे ॥ (*iyaṃ vo asmatprati haryate matistṛṣṇaje na diva utsā udanyave ‖*) this our hymn desires you, like the spring of heaven for the thirsty one who longs for water. (1)
+
+<!-- P3503242 -->
+O Maruts, companions of Indra, affectionate to one another, possessing chariots made of gold, sons of Rudra, come to the sacrifice, which is an excellent place. This hymn made by us and addressed to you is offered to you and wishes to reach you. As you came from the atmosphere bringing flowing waters for Gotama, who was weary with thirst and longed for water, so come to our sacrifice.
+
+<!-- P3503243 -->
+रुद्रासः—रुद्रपुत्राः मरुतः । (*rudrāsaḥ—rudraputrāḥ marutaḥ |*) Rudrasah means the Maruts, the sons of Rudra. The Marut deities, who are sons of Rudra, are here designated rudrasah by the name of the father.
+
+<!-- P3503244 -->
+The constant companionship of Indra and the Maruts, the relation of king and subjects between them, the offering of oblations to Indra together with the Maruts in the principal sacrificial rites, and the help that the Maruts gave Indra when he fought with the demon Vritra, are praised in many places in the Samhitas as well. The Shatapatha Brahmana tells an ancient story that shows Indra joined with the Maruts and separate from the other deities.
+
+<!-- P3503245 -->
+आतिथ्येन वै देवा इष्ट्वा । (*ātithyena vai devā iṣṭvā |*) The gods, having performed the guest-offering, तान्स्ममदविंदत्ते चतुर्धाव्यद्रवन्न्योन्यस्य श्रिया तिष्ठमाना (*tānsmamadavindatte caturdhāvyadravannyonyasya śriyā tiṣṭhamānā*) pride seized them, and they ran apart in four groups, each standing in the splendour of the other; अग्निर्वसुभिः सोमो रुद्रैर्वरुण आदित्यैरिंद्रो मरुद्भिर्बृहस्पतिर्विश्वेदेवैः । (*agnirvasubhiḥ somo rudrairvaruṇa ādityairindro marudbhirbṛhaspatirviśvedevaiḥ |*) Agni with the Vasus, Soma with the Rudras, Varuna with the Adityas, Indra with the Maruts, Brihaspati with the Vishvedevas. (Sha. Bra. 3-4-2-1)
+
+<!-- P3503246 -->
+In the past, when the gods performed the guest-offering, discord arose among them, and, unwilling to join one another, they made four groups and became separate. Agni joined with the Vasus, Soma with the Rudras, Varuna with the Adityas, Indra with the Maruts, and Brihaspati with the Vishvedevas, and each made a separate group. In this story the close relation that Indra built up and kept with the Maruts is told. Moreover, it is said in many places that Indra is the ruler and the Maruts are the subjects. For example, in the same Shatapatha Brahmana:
+
+<!-- P3503247 -->
+क्षत्रं वा इंद्रो मरुतो विशा वै क्षत्रियो बलवान् भवति । (*kṣatraṃ vā indro maruto viśā vai kṣatriyo balavān bhavati |*) Indra is the ruling power, the Maruts are the people; through the people the ruler becomes strong. (Sha. Bra. 4-2-2-6)
+
+<!-- P3503248 -->
+Indra is the king with the ruling splendour. The Maruts are his subjects. It is shown that the king becomes powerful only through the cooperation of the subjects, and that Indra's valour increased through the help of the Maruts. Because of such a close relation and companionship, the practice of offering oblations to Indra and the Maruts together is found in the scriptures. And
+
+<!-- P3503249 -->
+स नो मरुद्भिर्वृषभ श्रवो धा उग्र उग्रेभिः स्थविरः सहोदाः ॥ (*sa no marudbhirvṛṣabha śravo dhā ugra ugrebhiḥ sthaviraḥ sahodāḥ ‖*) O bull, mighty and strong with the mighty Maruts, firm, giver of strength, grant us fame. (Rigveda Samhita 1-171-5)
+
+<!-- P3503250 -->
+In verses like this, Indra and the Maruts are invoked together and oblations are offered to them together. Describing this companionship, the Brihaddevata says:
+
+<!-- P3503251 -->
+मरुद्भिः सह यत्रेंद्रो मरुत्वांस्तत्र सोभवत् । (*marudbhiḥ saha yatrendro marutvāṃstatra sobhavat |*) Where Indra is with the Maruts, there he is Marutvan, he who has the Maruts. (Bri. De. 4-56)
+
+<!-- P3503252 -->
+By such sentences the epithet that denotes the relation of these deities is explained. But in one hymn the enmity between Indra and the Maruts, and Indra's anger, are indicated as the result of a quarrel between them. The quarrel that is the origin of this anger is described thus.
+
+<!-- P3503253 -->
+क्वस्या वो मरुतः स्वधासीद्यन्मामेकं समधत्ताहिहत्ये । (*kvasyā vo marutaḥ svadhāsīdyanmāmekaṃ samadhattāhihatye |*) Where was your own power, O Maruts, when you left me alone in the slaying of the serpent? अहं ह्युग्रस्तविषस्तुविष्मान्विश्वस्य शत्रोरनमं वधस्नैः ॥ (*ahaṃ hyugrastaviṣastuviṣmānviśvasya śatroranamaṃ vadhasnaiḥ ‖*) For I am fierce, strong and mighty; I bowed every foe with my weapons. (Rigveda Samhita 1-65-6)
+
+<!-- P3503254 -->
+O Maruts, it is false to say that with your help I slew the serpent. Where was that power of yours? It was my own power. Because it is unique, it helped me at the time of slaying Vritra without requiring the help of any other power. I alone am fearsome and of marvellous power. Looking at the Maruts with contempt, he thus displays his anger. Here that anger is indicated. It is well known that Indra received the help of the Maruts at the time of the slaying of the demon Vritra. When the Maruts reminded him of this and asked that, in memory of that help, they too be given a share of the oblation due to Indra, Indra says that he received no help whatever from the Maruts and that he killed all his enemies by his own power. The author of the Nirukta, telling of this same matter, has said:
+
+<!-- P3503255 -->
+अगस्त्य इंद्राय हविर्निरुप्य मरुद्भ्यः संप्रदित्सांचकार । (*agastya indrāya havirnirupya marudbhyaḥ sampraditsāñcakāra |*) Agastya, having prepared an oblation for Indra, wished also to give it to the Maruts. स इंद्र एत्य परिदेव-यांचक्रे । (*sa indra etya parideva-yāñcakre |*) Indra came and complained. (Ni. 1-5)
+
+<!-- P3503256 -->
+The sage Agastya prepared an oblation for Indra and wished also to offer a share of it to the Maruts; Indra immediately objected. Telling of this occasion, the author of the Nirukta cites the verse that tells of this matter,
+
+<!-- P3503257 -->
+न नूनमस्ति नो श्वः कस्तद्वेद यदद्भुतं । (*na nūnamasti no śvaḥ kastadveda yadadbhutaṃ |*) Surely there is no tomorrow for us; who knows what is marvellous? अन्यस्य चित्तमभि संचरेण्यमुताधीतं विनश्यति ॥ (*anyasya cittamabhi sañcareṇyamutādhītaṃ vinaśyati ‖*) The mind of another wanders about, and what has been thought is lost. (Rigveda Samhita 1-170-1)
+
+<!-- P3503258 -->
+This verse addresses the Maruts, so that the force of that anger might lessen and not harm him, and so that the share of the oblation rightly due to the Maruts might reach them. After these conciliatory words Indra's friendship grew as before, and he himself gives a share of his oblation to the Maruts. The sage praised this same matter in the eighth mandala in this way.
+
+<!-- P3503259 -->
+वृत्रस्य त्वा श्वसथादीषमाणा विश्वे देवा अजहुर्ये सखायः । (*vṛtrasya tvā śvasathādīṣamāṇā viśve devā ajahurye sakhāyaḥ |*) When they were afraid of the blast of Vritra, all the gods who were your friends left you. मरुद्भिरिंद्र सख्यं ते अस्त्वथेमा विश्वाः पृतना जयासि ॥ (*marudbhirindra sakhyaṃ te astvathemā viśvāḥ pṛtanā jayāsi ‖*) O Indra, let your friendship be with the Maruts; then you will conquer all these armies. (Rigveda Samhita 8-96-7)
+
+<!-- P3503260 -->
+O Indra, your friendship with the Maruts is well known; the prayer is that you give them a share in your oblation and conquer all your enemies with their help.
+
+<!-- P3503261 -->
+उदन्यवे तृष्णजे दिवः उत्साः—उदकेच्छवे गोतमाय द्युलोकसकाशात् उद-कविष्यंदा युष्माभिः प्रेरिताः । (*udanyave tṛṣṇaje divaḥ utsāḥ—udakecchave gotamāya dyulokasakāśāt uda-kaviṣyandā yuṣmābhiḥ preritāḥ |*) The springs of heaven for the thirsty one who longs for water: for Gotama, who desires water, flows of water from the region of heaven, sent by you. It is said here that to satisfy the sage Gotama, who was wandering thirsty in the forest, they brought from the atmosphere a well full of water itself.
+
+<!-- P3503262 -->
+परावतं नासत्यानुदेथामुच्चाबुध्नं चक्रथुर्जिह्मबारं ॥ (*parāvataṃ nāsatyānudethāmuccābudhnaṃ cakrathurjihmabāraṃ ‖*) O Nasatyas, you sent far away the vessel, and made its bottom upward and its mouth crooked; क्षरन्नापो न पायनाय राये सहस्राय तृष्यते गोतमस्य ॥ (*kṣarannāpo na pāyanāya rāye sahasrāya tṛṣyate gotamasya ‖*) the waters flowed for the drinking of thirsty Gotama, for a thousandfold wealth. (Rigveda Samhita 1-116-9)
+
+<!-- P3503263 -->
+In this verse this matter is described: a sage named Gotama, suffering from great thirst, was wandering in a desert (a forest of sand); searching for water to drink and not finding it, he prayed to the Ashvin deities for water. They brought him a well full of water and made it so that its bottom was upward and the upper part with the water faced downward, so that this sage drank the water as from a vessel. By this his thirst was quenched; this story is explained here. And
+
+<!-- P3503264 -->
+जिह्मं नुनुद्रेऽवतं तया दिशासिंचन्नुत्सं गोतमाय तृष्णजे । (*jihmaṃ nunudre 'vataṃ tayā diśāsiñcannutsaṃ gotamāya tṛṣṇaje |*) They pushed the well aslant, and in that direction they poured out a spring for thirsty Gotama. आ गच्छंतीमवसा चित्रभानवः कामं विप्रस्य तर्पयंत धामभिः ॥ (*ā gacchantīmavasā citrabhānavaḥ kāmaṃ viprasya tarpayanta dhāmabhiḥ ‖*) The Maruts of varied splendour came with their help and satisfied the wish of the sage with their streams. (Rigveda Samhita 1-85-11)
+
+<!-- P3503265 -->
+In this verse the Marut deities set the well that they had dug in the direction where the sage Gotama was living and made water available. Then, keeping that well in the hermitage itself, they made a stream of water flow for the thirsty sage Gotama. The Maruts of varied splendour approached the devoted sage Gotama with such protection and satisfied the wish of the wise one with waters that sustain life. Although the word Gotama does not occur in the present verse, the commentators say that the matter applies to the sage Gotama and that by this the greatness of the Marut deities is described.
+
+<!-- P3503266 -->
+Thus the fifteenth section of the eleventh chapter composed by the revered sage Yaska is concluded.
+
+<!-- P3503267 -->
+Now the sixteenth section (khanda).
+
+<!-- P3503268 -->
+विष्वी शमी तरणित्वेन वाघतो मर्तासः संतो अमृतत्वमानशुः । (*viṣvī śamī taraṇitvena vāghato martāsaḥ santo amṛtatvamānaśuḥ |*) Though mortals, the Ribhus together with the priests, by their swift accomplishment of works, attained immortality; सौधन्वना ऋभवः सूरचक्षसः संवत्सरे समुपृच्यंत धीतिभिः ॥ (*saudhanvanā ṛbhavaḥ sūracakṣasaḥ saṃvatsare samupṛcyanta dhītibhiḥ ‖*) the sons of Sudhanvan, the Ribhus, of sun-like brilliance, were united in the year with the rites. (Rigveda Samhita 1-110-4) कृत्वा कर्माणि क्षिप्रत्वेन वोढारो मेधाविनो वा मर्तासः संतोऽमृतत्वमानशिरे (*kṛtvā karmāṇi kṣipratvena voḍhāro medhāvino vā martāsaḥ santo 'mṛtatvamānaśire*) Having done their works with swiftness, as bearers or as wise ones, though mortal they obtained immortality; सौधन्वना ऋभवः सूरख्याना वा सूरप्रज्ञा वा सुवत्सरे समुपृच्यंत धीतिभिः (*saudhanvanā ṛbhavaḥ sūrakhyānā vā sūraprajñā vā suvatsare samupṛcyanta dhītibhiḥ*) the sons of Sudhanvan, the Ribhus, of sun-like fame or sun-like wisdom, were united in the year with the rites; कर्मभिर्ऋभुर्विभ्वा (*karmabhirṛbhurvibhvā*) with works; Ribhu, Vibhvan, वाज इति (*vāja iti*) and Vaja, thus; सुधन्वन आंगिरसस्य त्रयः पुत्रा बभूवुस्तेषां प्रथमोत्तमाभ्यां बहुवन्निगमा भवंति न मध्यमेन (*sudhanvana āṅgirasasya trayaḥ putrā babhūvusteṣāṃ prathamottamābhyāṃ bahuvannigamā bhavanti na madhyamena*) Sudhanvan Angirasa had three sons; with the first and the last the Vedic passages are as with a plural, not with the middle one; तदेतदृभोश्च बहुवचनेन चमसस्य च संस्त्रवेन बहूनि दशतयीषु सूक्तानि भवंत्यादित्यरश्मयोऽप्यृभव उच्यंते । (*tadetadṛbhośca bahuvacanena camasasya ca saṃstravena bahūni daśatayīṣu sūktāni bhavantyādityaraśmayo 'pyṛbhava ucyante |*) this is so from the plural of ribhu and from the flowing of the cup; there are many hymns in the Dashatayi; the rays of the sun also are called Ribhus. अगोह्यस्य यदसस्तना गृहे तदद्येदमृभवो नानु गच्छथः । (*agohyasya yadasastanā gṛhe tadadyedamṛbhavo nānu gacchathaḥ |*) When you dwelt in the house of the unconcealable one, now, O Ribhus, you do not follow that. अगोह्य आदित्योऽगूहनीयस्तस्य यदस्वपथ गृहे यावत्तत्र भवथ न तावदिह भवथेत्यंगिरसो व्याख्यातास्तेषामेषा भवति (*agohya ādityo 'gūhanīyastasya yadasvapatha gṛhe yāvattatra bhavatha na tāvadiha bhavathetyaṅgiraso vyākhyātāsteṣāmeṣā bhavati*) The unconcealable one is the sun, who is not to be hidden; when you slept in his house, as long as you were there you were not here; thus; the Angirases have been explained; of them there is this verse. (16)
+
+<!-- P3503269 -->
+विष्वी शमी तरणित्वेन वाघतो मर्तासः संतो अमृतत्वमानशुः । (*viṣvī śamī taraṇitvena vāghato martāsaḥ santo amṛtatvamānaśuḥ |*) Though mortals, the Ribhus together with the priests, by their swift accomplishment of works, attained immortality; सौधन्वना ऋभवः सूरचक्षसः संवत्सरे समुपृच्यंत धीतिभिः ॥ (*saudhanvanā ṛbhavaḥ sūracakṣasaḥ saṃvatsare samupṛcyanta dhītibhiḥ ‖*) the sons of Sudhanvan, the Ribhus, of sun-like brilliance, were united in the year with the rites. (Rigveda Samhita 1-7-30)
+
+<!-- P3503270 -->
+He cites a verse that presents the praise of the group of Ribhus. Having swiftly performed works that allay all misfortune, wise men attained divinity. Thus those sons of Sudhanvan, equal to the sun, who had obtained divinity, became sharers in the oblation in the sacrifices to be performed in spring and the other seasons.
+
+**Progress note:** Done through PDF page 524
