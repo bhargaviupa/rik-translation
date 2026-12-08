@@ -1373,4 +1373,119 @@ The explanation of meaning in compounds of words ending in an affix is now given
 <!-- P3400410 -->
 One should not explain the meaning of a single isolated word without context and without affixes. The word जः (*jaḥ*) is not connected with a context and is not joined with a preceding word. The one who asks to know the meaning of this word does not have a proper intention. It is doubtful whether this word is formed from the root ह्वे (*hve*) (to call) or from the root ओहाक् त्यागे (*ohāk tyāge*) (to abandon). Therefore in such cases one should explain the meaning only after careful thought.
 
-**Progress note:** Done through PDF page 125
+<!-- done W0027 (PDF pp. 125-130) -->
+<!-- P3400411 -->
+In the mantra मा न एकस्मिन्नागसि (*mā na ekasminnāgasi*) ("not for a single offence of ours"), the word मा वधीः (*mā vadhīḥ*) ("do not kill") is a verb. Since the preposition-word मा (*mā*) is joined in it, according to the context the word वधी (*vadhī*) is to be understood as formed from the root han. In the same way, for those who do not know how to explain the meaning of words, the respective context and the respective accompanying word are helpful in making the meaning known; therefore the meaning is not to be stated where there is only a single word.
+
+<!-- P3400412 -->
+नावैयाकरणाय (*nāvaiyākaraṇāya*) Nor to one who is not a grammarian.
+
+<!-- P3400413 -->
+Next it is stated who are unfit to be told the meaning of words. To one who has not studied the science of grammar one should not state, in the manner described before, the base of the word, the affix, the compound, the analytical sentence and the explanation of meaning that comes from these. Since none of these characteristics is known to him, it would be useless to tell him; therefore it is said thus. (2-3-5)
+
+<!-- P3400414 -->
+नानुपसन्नाय (*nānupasannāya*) Nor to one who has not approached (as a pupil).
+
+<!-- P3400415 -->
+The rule that it should be told only to one who has studied grammar is also not accepted in every case. Even one who has read grammar, if he is not a pupil, should not be told. To one who has become a pupil and will understand what is said, all these things should be well explained. (2-3-6)
+
+<!-- P3400416 -->
+अनिदंविदे वा (*anidaṃvide vā*) Or to one who does not know this.
+
+<!-- P3400417 -->
+Even one who has studied the science of grammar should not be told if he does not properly understand the meaning stated in this science. Merely from having read grammar, he is unfit because he lacks the intelligence fit to understand very subtle meaning. But to one who has not read grammar yet is very intelligent, that is, a yogi who has attained realisation of the nature of the self, all this meaning should be well explained. The yogi, who by knowledge of the self has destroyed all the faults in his intellect, is able to grasp the subtle meaning in the knowledge concerning words and their meanings. Therefore it should be told to him. It should not be told to one who is careless, thinking that it is just some science being taught. (2-3-7)
+
+<!-- P3400418 -->
+नित्यं ह्यविज्ञातुर्विज्ञानेऽसूया (*nityaṃ hyavijñāturvijñāne 'sūyā*) For there is always resentment in the understanding of one who does not understand.
+
+<!-- P3400419 -->
+A dullard cannot understand what is told. And, not recognising the fault of dullness in himself, he shows resentment towards the teacher. Since he brings blame upon the teacher himself, saying that the teacher cannot explain properly, nothing should be told to such a one. He has not studied any science. He feels no regret that he did not understand the lesson. Therefore he should not be regarded as a pupil. By these four sentences those unfit to be taught the lesson are set apart. (2-3-8)
+
+<!-- P3400420 -->
+उपसन्नाय तु निब्रूयात् यो वाऽलं विज्ञातुं स्यान्मेधाविने तपस्विने वा (*upasannāya tu nibrūyāt yo vā 'laṃ vijñātuṃ syānmedhāvine tapasvine vā*) But he should explain to one who has approached as a pupil, or who is able to understand, to one who is intelligent or devoted to austerity.
+
+<!-- P3400421 -->
+Those fit for instruction are described. Even to one who in a former birth has laboured and gained power of intellect, and to one who, like him, has conquered the senses and practises austerity, everyone should give instruction, even with insistence. Nothing is impossible for them. By austerity alone the power to understand the meaning of the Veda arises. That the sages of former times perceived the mantras directly by the attainment of austerity and made them known concerns those who have attained the accomplishment born of austerity. An intelligent person, having understood a small part taught by the teacher, can work out other matters in accordance with it. Therefore if everything is taught to such a one, the spread of knowledge increases greatly. To a Brahmana who knows the Vedic auxiliary sciences well and has purity of mind, and who wishes to understand all these things well, they should be taught. If taught to him, he will keep them well in memory, become firm in understanding and bring the learning into circulation.
+
+<!-- P3400422 -->
+One who has the accomplishment of austerity is very intelligent. Even one who learns carefully, if he does not come near the teacher in the manner of a pupil, should not be given instruction.
+
+<!-- P3400423 -->
+For one who has not understood the teacher in the proper manner to ask questions in order to learn is itself improper. Some others do not tell their pupils the matter in the proper manner. In both these kinds of conduct, one of the two, teacher or pupil, becomes an enemy or even meets death, according to the approval of the scripture; therefore this was said before. In this matter the approval of the Vedic mantra is stated by the following mantra. (2-3-9)
+
+<!-- P3400424 -->
+Thus ends the third section in the second chapter.
+
+<!-- P3400425 -->
+Here the third section is concluded.
+
+<!-- P3400426 -->
+Now the fourth section in the second chapter.
+
+<!-- P3400427 -->
+The fourth section in the second chapter.
+
+<!-- P3400428 -->
+विद्या ह वै ब्राह्मणमाजगाम गोपाय मा शेवधिष्टेऽहमस्मि (*vidyā ha vai brāhmaṇamājagāma gopāya mā śevadhiṣṭe 'hamasmi*) Knowledge came to the Brahmana and said: "Guard me; I am your treasure." असूयकायानृजवेऽयताय न मा ब्रूया वीर्यवती तथा स्यां (*asūyakāyānṛjave 'yatāya na mā brūyā vīryavatī tathā syāṃ*) "Do not tell me to one who is resentful, crooked or uncontrolled; so shall I be powerful." आतृणत्त्यवितथेन कर्णावदुःखं कुर्वन्नमृतं संप्रयच्छन् (*ātṛṇattyavitathena karṇāvaduḥkhaṃ kurvannamṛtaṃ samprayacchan*) He who opens the two ears with truth, causing no pain, imparting immortality, तं मन्येत पितरं मातरं च तस्मै न द्रुह्येत्कतमच्चनाह (*taṃ manyeta pitaraṃ mātaraṃ ca tasmai na druhyetkatamaccanāha*) him one should regard as father and mother, and one should never do him harm in any way. अध्यापिता ये गुरुं नाद्रियंते विप्रा वाचा मनसा कर्मणा वा (*adhyāpitā ye guruṃ nādriyante viprā vācā manasā karmaṇā vā*) Those learned men who, having been taught, do not honour the teacher in speech, mind or action, यथैव ते न गुरोर्भोजनीयास्तथैव तान्न भुनक्ति श्रुतं तत् (*yathaiva te na gurorbhojanīyāstathaiva tānna bhunakti śrutaṃ tat*) just as they are not to be fed by the teacher, so what they have learned does not nourish them. यमेव विद्याः शुचिमप्रमत्रं मेधाविनं ब्रह्मचर्योपपन्नं (*yameva vidyāḥ śucimapramatraṃ medhāvinaṃ brahmacaryopapannaṃ*) Him whom you know to be pure, attentive, intelligent, endowed with celibate study, यस्ते न द्रुह्येत्कतवःच्चनाह तस्मै मा ब्रूया निधिपाय ब्रह्म निति निधिः शेवधिरिति (*yaste na druhyetkatavaḥccanāha tasmai mā brūyā nidhipāya brahma niti nidhiḥ śevadhiriti*) who would not harm you in any way, to him, as guardian of the treasure, tell me, O Brahmana. "Nidhi" and "shevadhi" both mean treasure. (4)
+
+<!-- P3400429 -->
+———
+
+<!-- P3400430 -->
+विद्या ह वै ब्राह्मणमाजगाम गोपाय मा शेवधिष्टेऽहमस्मि (*vidyā ha vai brāhmaṇamājagāma gopāya mā śevadhiṣṭe 'hamasmi*) Knowledge came to the Brahmana and said: "Guard me; I am your treasure." असूंयकायानृजवेऽयुताय न मा ब्रूया वीर्यवती तथा स्यां (*asūṃyakāyānṛjave 'yutāya na mā brūyā vīryavatī tathā syāṃ*) "Do not tell me to one who is resentful, crooked or uncontrolled; so shall I be powerful."
+
+<!-- P3400431 -->
+Knowledge, taking whatever form she pleases, as the presiding deity of learning, comes to the Brahmana who knows the Vedas, the Vedic auxiliary sciences and the meaning of the Vedas, and says humbly: "O Brahmana, regard me. I am a hidden treasure and the cause of bringing you happiness. Do not give me to one who is of a nature to blame others, nor to one whose conduct is not right in the three, mind, speech and body. That is, do not instruct him. And if you do not impart the teaching of knowledge to an unchaste or impure person who has not conquered the senses, I shall give you great power." The mantra that states this meaning is the example in this matter. (2-4-1)
+
+<!-- P3400432 -->
+य आतृणत्त्यवितथेन कर्णावदुःखं कुवन्नमृतं संप्रयर्च्छ (*ya ātṛṇattyavitathena karṇāvaduḥkhaṃ kuvannamṛtaṃ samprayarccha*) He who opens the two ears with truth, causing no pain, imparting immortality, तं मन्येत पितरं मातरं च तस्मै न द्रुह्येत्कतमच्चनाह (*taṃ manyeta pitaraṃ mātaraṃ ca tasmai na druhyetkatamaccanāha*) him one should regard as father and mother, and one should never do him harm in any way.
+
+<!-- P3400433 -->
+The manner of instructing the pupil, and the manner in which the pupil should behave towards the teacher, are both stated by this mantra. In instructing, the lesson should be given so as to be pleasant to the pupil's ears. The recitation of the Veda should cause his mind no distress. Thus should instruction in knowledge be given. In the world, hardship arises when one teaches or learns. Even so, since the Veda is always useful in sacrifices and other rites and brings happiness, it becomes the cause of producing immortality. And the pupil, since it increases knowledge, should never think ill of the teacher who instructed him. Of the two, the one who gave birth and the one who instructed in knowledge, the teacher who gave knowledge is superior to the begetter. It is he who is called the father in the scripture. Since knowledge brings happiness in this world and the next to a Brahmana, the pre-eminence of the teacher is stated by this mantra. (2-4-2)
+
+<!-- P3400434 -->
+अध्यापिता ये गुरुं नाद्रियंते विप्रा वाचा मनसा कर्मणा वा (*adhyāpitā ye guruṃ nādriyante viprā vācā manasā karmaṇā vā*) Those learned men who, having been taught, do not honour the teacher in speech, mind or action, यथैव ते न गुरोर्भोजनीयास्तथैव तान्न भुनक्ति श्रुतं तत् (*yathaiva te na gurorbhojanīyāstathaiva tānna bhunakti śrutaṃ tat*) just as they are not to be fed by the teacher, so what they have learned does not nourish them.
+
+<!-- P3400435 -->
+Here is stated the scriptural approval of what is to be done regarding those who, having learned well from the teacher the Vedas, the Vedic auxiliary sciences and their meaning, show disrespect to the teacher who instructed them in knowledge, or insult him. The teacher will not bring happiness to one who has insulted the teacher. In the same way, the learning acquired from the teacher also does not bring happiness. Therefore a pupil, after learning from the teacher, should not insult the teacher in any way by mind, body or deed. (2-4-3)
+
+<!-- P3400436 -->
+यमेव विद्याः शुचिमप्रमत्तं मेधाविनं ब्रह्म चर्योपपन्नं (*yameva vidyāḥ śucimapramattaṃ medhāvinaṃ brahma caryopapannaṃ*) Him whom you know to be pure, attentive, intelligent, endowed with celibate study, यस्ते न द्रुह्येत् कतमच्च नाह तस्मै मा ब्रूया निधिपाय ब्रह्मन्निति (*yaste na druhyet katamacca nāha tasmai mā brūyā nidhipāya brahmanniti*) who would not harm you in any way, to him, as guardian of the treasure, tell me, O Brahmana. निधिः शेवधिरिति (*nidhiḥ śevadhiriti*) "Nidhi" is "shevadhi".
+
+<!-- P3400437 -->
+Knowledge says to the teacher: "If the one who receives the lesson understands well, tell him. To one who is endowed with the limbs of yoga such as yama and niyama, who lives in celibate study, and who does not harm the teacher, teach the lesson and instruct in knowledge." It is explained that instruction should be given to one who guards me, who am always like a treasure, that is knowledge, in the proper manner.
+
+<!-- P3400438 -->
+"Nidhi" means treasure; the word शेवधि (*śevadhi*) is said to convey the knowledge that produces happiness. Just as in the world a great heap of wealth is called a treasure and is a means of happiness, so the knowledge of understanding the explanation of the meaning of these Vedic auxiliary sciences is to be spoken of by the words nidhi or shevadhi.
+
+<!-- P3400439 -->
+Here the section of doubtful examples that make known the meanings of the principles, by special exposition, is concluded. (2-4-4)
+
+<!-- P3400440 -->
+Thus ends the fourth section in the second chapter.
+
+<!-- P3400441 -->
+Here the fourth section is concluded.
+
+<!-- P3400442 -->
+————
+
+<!-- P3400443 -->
+Now the fifth section in the second chapter.
+
+<!-- P3400444 -->
+The fifth section in the second chapter.
+
+<!-- P3400445 -->
+————
+
+<!-- P3400446 -->
+अथातोऽनुक्रमिष्यामो (*athāto 'nukramiṣyāmo*) Now, therefore, we shall proceed in order. गौरिति पृथिव्या नाम (*gauriti pṛthivyā nāma*)धेयं (*dheyaṃ*) "Gauh" is a name of the earth, यद्दूरं गता भवति (*yaddūraṃ gatā bhavati*) because she has gone far, यच्चास्यां भूतानि गच्छंति (*yaccāsyāṃ bhūtāni gacchanti*) and because beings go upon her. गातेर्वौकारो नामकरणोऽथापि पशु (*gātervaukāro nāmakaraṇo 'thāpi paśu*)नामेह भवत्येतस्मादेवाथाप्यस्यां (*nāmeha bhavatyetasmādevāthāpyasyāṃ*) The syllable "au" is a name-forming suffix on the root "ga" (to go). Further, it is also here a name of the animal (cow), for the same reason. And in her ताद्धितेन कृत्स्न (*tāddhitena kṛtsna*)वन्निगमा भवति (*vannigamā bhavati*) the Vedic passages are as if complete through a taddhita affix. गोभिः श्रीणीत मत्सरमिति (*gobhiḥ śrīṇīta matsaramiti*) "Mix the intoxicating drink with milk": पयसो मत्सरः (*payaso matsaraḥ*) matsara of milk. सोमो मंदतेस्तृप्तिकर्मणो मत्सर इति (*somo mandatestṛptikarmaṇo matsara iti*) Soma, from the root mand, having the sense of satisfying, is "matsara". लोभनामाभिमत्त एतेन धनं भवति (*lobhanāmābhimatta etena dhanaṃ bhavati*) **NOTE**. पयः पिबतेर्वा प्यायतेर्वा (*payaḥ pibatervā pyāyatervā*) Payas (milk) is from the root pa (to drink) or from pyay (to swell). क्षीरं क्षरतेर्घसेर्वा (*kṣīraṃ kṣaraterghaservā*) Kshira is from the root kshar (to flow) or from ghas (to eat). वीरो नामकरण उशीरमिति (*vīro nāmakaraṇa uśīramiti*) "Vira" is a name-forming word; "ushira". यथांशुं दुहंतो अध्या (*yathāṃśuṃ duhanto adhyā*)सते गवित्यधिषवणचर्मणोंऽशुः (*sate gavityadhiṣavaṇacarmaṇoṃ 'śuḥ*) "As they milk the shoot, they sit upon it": गवि (*gavi*) means the pressing-skin; the shoot (amshu) of the pressing-skin. शमुष्वमात्रो भवत्यनसाय शं भवतीति वा चर्म चरतेर्वो (*śamuṣvamātro bhavatyanasāya śaṃ bhavatīti vā carma caratervo*)च्छृतु भवतीति वाथापि चर्म च श्लेष्मा च (*cchṛtu bhavatīti vāthāpi carma ca śleṣmā ca*) Leather is so called because it is good for the cart, or from the root char (to move), or because it covers; further, "charma" is both leather and phlegm. गोभिः संनद्धो असि वीळयस्वेति रथस्तुतावथापि स्नाव च श्लेष्मा च (*gobhiḥ saṃnaddho asi vīḷayasveti rathastutāvathāpi snāva ca śleṣmā ca*) "You are bound with cow-hide thongs; be strong": in the praise of the chariot. Further, sinew and phlegm are both so called. गोभिः संनद्धा पतति प्रसूतेती (*gobhiḥ saṃnaddhā patati prasūtetī*)षुस्तुता ज्यापि गौरुच्यते गव्या चेत्ताद्धितमथ चेन्न गव्या गवयतीषूनिति (*ṣustutā jyāpi gaurucyate gavyā cettāddhitamatha cenna gavyā gavayatīṣūniti*) "Bound with cow-hide thongs, she (the bowstring) shoots forth": in the praise of the arrow. The bowstring too is called "gauh"; if "gavya" is meant, it is a taddhita; if it is not "gavya", then it is "she makes the arrows go" (gavayati). (5)
+
+<!-- P3400447 -->
+————
+
+<!-- P3400448 -->
+अथाथोऽनुक्रमिष्यामः (*athātho 'nukramiṣyāmaḥ*) Now, then, we shall proceed in order.
+
+**Progress note:** Done through PDF page 130
