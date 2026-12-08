@@ -4491,4 +4491,62 @@ Because it is said that in the sacrifices performed for the seasons Indra drinks
 <!-- P3501483 -->
 It is the opinion of Shakapuni that Agni himself is Dravinoda, because in hymns connected with Agni, when the priests praise Agni, the word Dravinoda is used as an epithet of Agni.
 
-**Progress note:** Done through PDF page 211
+<!-- done W0043 (PDF pp. 211-214) -->
+<!-- P3501484 -->
+यथो एतत्स बलधनयोर्दातृतमु इति सर्वासु देवशास्त्वैश्वर्यं विद्यते (*yatho etatsa baladhanayordātṛtamu iti sarvāsu devaśāstvaiśvaryaṃ vidyate*) As to "he is the greatest giver of strength and wealth", lordship is found in all deities. यथो “ एतॆदोजसो जातमुतमन्य एनं ” इति चाहेत्ययमप्यग्नि रोजसा बलेन मथ्यमानो जायते तस्मादेनमाह सहसस्पुत्रं सहसः सूनुं सहसो यहुं (*yatho “ etèdojaso jātamutamanya enaṃ ” iti cāhetyayamapyagni rojasā balena mathyamāno jāyate tasmādenamāha sahasasputraṃ sahasaḥ sūnuṃ sahaso yahuṃ*) As to "of strength born, and others also think of him thus", this Agni also, being churned by strength, is born; therefore he calls him son of strength, child of strength, offspring of strength. In all the deities there is lordship. Therefore Agni too gives strength and wealth. Because he gives strength and wealth, Agni can be called Dravinoda. Besides, the word dravina has the meaning of strength. Because in producing Agni one churns using strength, vigorously, there is a tradition that Agni is born of strength; for this very reason they praise Agni with the words son of strength (of strength, putram: the Agni who is the son), child of strength, offspring of strength:
+
+<!-- P3501485 -->
+द्र्रन्नः सर्पिरासुतिः प्रत्नो होता वरेण्यः (*drrannaḥ sarpirāsutiḥ pratno hotā vareṇyaḥ*) He whose food is wood, who is poured with ghee, ancient, the Hotri, to be chosen, सहसस्पुत्रो अद्भुतः (*sahasasputro adbhutaḥ*) the son of strength, wonderful (Rigveda Samhita 2-7-6).
+
+<!-- P3501486 -->
+त्वं ह यद्यविष्ठ्य सहसः सूनवाहुतः (*tvaṃ ha yadyaviṣṭhya sahasaḥ sūnavāhutaḥ*) You indeed, O youngest, O son of strength, when offered into, ऋतावा यज्ञयो भुवः (*ṛtāvā yajñayo bhuvaḥ*) you become the truthful one, worthy of sacrifice (Rigveda Samhita 7-25-3).
+
+<!-- P3501487 -->
+अग्ने वाजस्य गोमत ईशानः सहसो यहो (*agne vājasya gomata īśānaḥ sahaso yaho*) O Agni, lord of food with cattle, O offspring of strength, अस्मे धेहि जातवेदो महिश्रवः (*asme dhehi jātavedo mahiśravaḥ*) O Jatavedas, give us great fame (Rigveda Samhita 1-79-4).
+
+<!-- P3501488 -->
+In these Riks the words son of strength, child of strength and offspring of strength, in that order, are used in praising Agni. Therefore, though other deities also give strength and wealth, it is Agni in particular who is denoted by the word Dravinoda.
+
+<!-- P3501489 -->
+Gravahastasah: those who hold a stone in the hand for crushing the Soma plant. Adhvare, yajnesu: the words adhvara and yajna ordinarily denote the general meaning of sacrifice, but here the commentator, from the doubt that the fault of repetition might arise, explains the word adhvara as the model sacrifice, the Agnishtoma, and the word yajna as the particular sacrifices that are modifications, such as the Ukthya. The model sacrifice is the basic sacrificial rite containing the procedures that apply in common to all sacrifices. A modification is a sacrificial rite carried out with some changes made here and there to suit the occasion in the model sacrifice; that is, all the rites in a modified sacrifice are just as in the model sacrifice, with a slight difference only in some matters. We have already explained the matter of model and modified sacrifices earlier.
+
+<!-- P3501490 -->
+The Rik of the example:
+
+<!-- P3501491 -->
+अश्वादियायेति युद्वदंत्योजसो जातमुतमन्य एनं (*aśvādiyāyeti yudvadantyojaso jātamutamanya enaṃ*) They say, for the horse and the rest, that he is born of strength, and others also think of him thus; मन्योरियाय हर्य्योषु तस्थौ यतः प्रजज्ञ इंद्रो अस्य वेद (*manyoriyāya haryyoṣu tasthau yataḥ prajajña indro asya veda*) he stood among the bay horses for the sake of wrath; from where he was born, Indra alone knows. (10) (Rigveda Samhita 10-23-10)
+
+<!-- P3501492 -->
+Its meaning is this: though people say that this Indra is born from the sun, I know him only as born of power. He is born of wrath and stands in the house of the enemies. Where he came from is known to himself alone. No one else can know his greatness. Concerning the words "born of strength" in this Rik, Yaska has stated the explanation in this way.
+
+<!-- P3501493 -->
+यथो एतदोजसो जातमुतमन्य एनमिति चाहेत्ययमप्यग्निरोजसा बलेन मथ्यमानो जायते तस्मादेवमाह सहसस्पुत्रं सहसः सूनुं सहसो यहुं (*yatho etadojaso jātamutamanya enamiti cāhetyayamapyagnirojasā balena mathyamāno jāyate tasmādevamāha sahasasputraṃ sahasaḥ sūnuṃ sahaso yahuṃ*) As to "of strength born, and others also think of him thus", this Agni also, being churned by strength, is born; therefore he calls him son of strength, child of strength, offspring of strength.
+
+<!-- P3501494 -->
+Though in the present Rik the epithets such as "born of strength" are applied to Indra, it is in particular the usage that the epithets born of strength, son of strength, child of strength and offspring of strength are ordinarily applied to Agni. The word ojas means strength. When it is said of Agni that he is born of power, it is because the priests, when they churn Agni out of the fire-sticks and produce him, must use their power or strength greatly in churning. Because Agni is thus produced by being churned with the application of strength, it is the custom to call him born of strength, son of strength, child of strength, offspring of strength, meaning the son of strength. By way of example one may say that the present Rik itself is a mantra in which the words "born of strength" are used. So also:
+
+<!-- P3501495 -->
+द्रन्नः सर्पिरासुतिः प्रत्नो होता वरेण्यः (*drannaḥ sarpirāsutiḥ pratno hotā vareṇyaḥ*) He whose food is wood, who is poured with ghee, ancient, the Hotri, to be chosen, सहसस्पुत्रो अद्भुतः (*sahasasputro adbhutaḥ*) the son of strength, wonderful (Rigveda Samhita 2-7-6).
+
+<!-- P3501496 -->
+This Rik can be given as an example for the use of the words son of strength, and the Rik त्वं ह यद्यविष्ठ्य सहसः सूनवाहुतः (*tvaṃ ha yadyaviṣṭhya sahasaḥ sūnavāhutaḥ*) You indeed, O youngest, O son of strength, when offered into, ऋतावा यज्ञयो भुवः (*ṛtāvā yajñayo bhuvaḥ*) you become the truthful one, worthy of sacrifice (Rigveda Samhita 7-25-3),
+
+<!-- P3501497 -->
+for the use of the words child of strength, and the Rik अग्ने वाजस्य गोमत ईशानः सहसो यहो (*agne vājasya gomata īśānaḥ sahaso yaho*) O Agni, lord of food with cattle, O offspring of strength, अस्मे धेहि जातवेदो महिश्रवः (*asme dhehi jātavedo mahiśravaḥ*) O Jatavedas, give us great fame (Rigveda Samhita 1-79-4),
+
+<!-- P3501498 -->
+for the use of the words offspring of strength.
+
+<!-- P3501499 -->
+The Rik of the example: यो हत्वाहिमरिणात्सप्त सिंधून्यो गा उदाजदपधा वलस्य यो अश्मनोरंतरग्निं जजान संवृक्सनुत्स सजनास इंद्रः (*yo hatvāhimariṇātsapta sindhūnyo gā udājadapadhā valasya yo aśmanorantaragniṃ jajāna saṃvṛksanutsa sajanāsa indraḥ*) He who, having slain the serpent, set free the seven rivers, who drove out the cows from the cave of Vala, who generated Agni between the two stones, the winner in battles, he, O people, is Indra (2-12-3).
+
+<!-- P3501500 -->
+Its meaning is this: O people, he who, having slain the cloud, made the seven flowing Ganga rivers flow, who created the fire in the form of lightning in the midst of the clouds, and who is unconquered in battles (wars), he is Indra.
+
+<!-- P3501501 -->
+In this Rik also there is a description of four heroic deeds of Indra: he struck Vritra the demon, or the cloud, poured rain and made the waters flow; he released the cows that Vala had hidden; he produced (created) in the midst of the clouds in the atmosphere the fire in the form of lightning; and in battle Indra is unconquered by enemies.
+
+<!-- P3501502 -->
+यो हत्वा अहिं अरिणात् सप्त सिंधून्—योऽहिं मेघं हत्वा मेघ हननं कृत्वा सप्त सर्पणशीलाः सिंधून् स्यंदनशीला अपोऽरिणात् (*yo hatvā ahiṃ ariṇāt sapta sindhūn—yo 'hiṃ meghaṃ hatvā megha hananaṃ kṛtvā sapta sarpaṇaśīlāḥ sindhūn syandanaśīlā apo 'riṇāt*) He who, having slain the serpent, set free the seven rivers: he who, having slain the cloud, having made the slaying of the cloud, set in motion the seven creeping rivers, the flowing waters. प्रैरयत् (*prairayat*) He sent forth. यद्वा सप्त गंगायमुनाद्या मुख्या नदीररिणात् (*yadvā sapta gaṅgāyamunādyā mukhyā nadīrariṇāt*) Or he set in motion the seven chief rivers such as the Ganga and the Yamuna. That is, Indra struck the cloud (with the thunderbolt), made the withheld rain fall, and made the fallen water flow in the form of floods or in the form of the seven rivers beginning with the Ganga. The word ahi is read among the names of the cloud (Ni. 2-11) and among the names of water (Ni. 1-14). Besides, for the word ahi Yaska has given the explanation that the cloud is called ahi because it moves in the atmosphere, in the etymology "ahir ayenat" (Ni. 2-14). (1) Besides, for the word ahi formed from the root in, in the sense of going (of the Adadi class, parasmaipada), the explanation is एत्यंतरिक्षे (*etyantarikṣe*) it goes in the atmosphere, आयतेरीव— (*āyaterīva—*) as from the root ayati: because it moves in the atmosphere, ahi means the cloud; (2) or, if the word ahi is formed from the root ahi, in the sense of going (of the Bhvadi class, atmanepada), then too, because it moves about in the atmosphere, the word ahi means the cloud; (3) if it is formed from the root aha, in the sense of pervading (of the Svadi class, parasmaipada), meaning pervade, then अह्नोति व्याप्नोति आकाशं (*ahnoti vyāpnoti ākāśaṃ*) it pervades the sky, दिगंतराणि (*digantarāṇi*) the other quarters, or: because it pervades the sky or the various quarters, ahi means the cloud; (4) or आज्पूर्वाद्धंतेः हिंसार्थात् गत्यर्थाद्वा आ समंतात् हंति भिनत्ति उष्णमाभिमुख्येन (*ājpūrvāddhanteḥ hiṃsārthāt gatyarthādvā ā samantāt hanti bhinatti uṣṇamābhimukhyena*) from the root han with the prefix a, in the sense of harm or of going: it strikes all around, it breaks the heat by facing it; and in the other sense, it goes in the atmosphere. If it is formed from the root hana, in the senses of harm and going, with the prefix a, then in the sense of harm: because it destroys the heat all around by contact with cold water, the word ahi means the cloud. Or, if the root han is given the sense of going, then because it has the nature of moving about in the atmosphere, ahi means the cloud; (5) or another meaning is possible for the root han in the sense of harm. How? हिः हंता, न हंता अहंता (*hiḥ hantā, na hantā ahantā*) Hi is the striker; not a striker is a non-striker. अहिः अहिंसकः इत्यर्थः (*ahiḥ ahiṃsakaḥ ityarthaḥ*) The meaning is that ahi is the non-injurer. सर्वदा लोकस्य वर्षप्रदेश्चात् (*sarvadā lokasya varṣapradeścāt*) Because it always gives rain to the world. Hi means doing harm; ahi means not doing harm, the cloud; for the cloud pours rain for the good of the people of the world and so is harmless. Therefore ahi means the cloud. In support of this meaning there is the sentence of the Vajasaneyi Samhita of the White Yajurveda: "He" सं बभूव सर्वां विद्यां सर्वं यतः सर्वमन्नाद्यं सर्वां श्रियं स यत्सर्वमेतत्समभवत् तस्मादहिः (*saṃ babhūva sarvāṃ vidyāṃ sarvaṃ yataḥ sarvamannādyaṃ sarvāṃ śriyaṃ sa yatsarvametatsamabhavat tasmādahiḥ*) became united with Agni and Soma; all knowledge, all, from which all food, all fortune; since he became all this, therefore he is ahi. In the present Rik ahi means the cloud.
+
+**Progress note:** Done through PDF page 214
