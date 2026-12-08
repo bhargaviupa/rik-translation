@@ -4761,4 +4761,116 @@ Since all things come to be from it, it is bhuvana. Example: य इमा व�
 <!-- P3401528 -->
 (85) हेमु (*hemu*) (hema). This has been explained among the names of gold (2-1). The meaning is that it goes to low ground, is obtained by living beings, and increases in the rainy season. A Vedic text in the sense of water must be sought.
 
-**Progress note:** Done through PDF page 282
+<!-- done W0061 (PDF pp. 282-287) -->
+<!-- P3401529 -->
+(86) स्वः (*svaḥ*) (svar). With the prefix su before it, to the root ri, in the sense of going, by the rule अन्येभ्योऽपि दृश्यंते (*anyebhyo 'pi dṛśyante*) (Panini sutra 3-2-78) (they are seen after others also) the suffix vich. In this everything is dropped. Guna for the ri of the root. Yan. Svar is a word ending in r. Here the sense of the causative must be stated. By the rule स्वरादिनिपातमव्ययम् (*svarādinipātamavyayam*) (svar and the other particles are indeclinable) it receives the name indeclinable, so the case endings that follow it, beginning with su, are dropped. By the rule खरवसानयोर्विसर्जनीयः (*kharavasānayorvisarjanīyaḥ*) (visarga for r before a hard consonant and at the end) the r becomes visarga. स्वः (*svaḥ*) (svah). The meaning is that it removes distress caused by drought and the like. Or, since the word api in the rule indicates that the operation comes even when there is no cause, the suffix vich comes to the root ri alone in its own sense and the intended form results. The meanings that appear are: that which goes without deceit, that which goes well to low ground, that which is well resorted to by living beings. This is seen in use also as ending in a. Then it should be understood that to the root ram preceded by su, by the rule of variety, the desired suffix comes and the form is established. In order, examples:
+
+<!-- P3401530 -->
+आविः स्वः कृणुते गूहते बुसम् (*āviḥ svaḥ kṛṇute gūhate busam*) (Rigveda Samhita 7-7-19-4) (he makes the light manifest, he hides the chaff). स्वः सिषासन्रथिरो गविष्टिषु (*svaḥ siṣāsanrathiro gaviṣṭiṣu*) [Rigveda Samhita 7-3-1-2] (the charioteer, desiring light, in the search for cattle). असु स्वासु वंसगः (*asu svāsu vaṃsagaḥ*) [Rigveda Samhita 8-8-2-3] (in these his own, the bull).
+
+<!-- P3401531 -->
+(87) सर्गाः (*sargāḥ*) (sargah). The root srij, in the sense of विसर्गे (*visarge*) (letting loose). In the passive the suffix ghan. Making it the cause, guna for the short penultimate, and by the rule चजोः कु घिण्यतोः (*cajoḥ ku ghiṇyatoḥ*) (k for ch and j before ghit and nyat) the change to k. When jas comes in the plural it becomes sargah. The meaning is that it is created by the clouds. Or sarga means speed. That which has it is sarga. Since it belongs to the arsha group, the suffix ach in the sense of possession. Water has speed. Example:
+
+<!-- P3401532 -->
+सर्गासो वाताः इव (*sargāso vātāḥ iva*) [Rigveda Samhita 7-7-11-4] (like the rushing winds).
+
+<!-- P3401533 -->
+(88) शंबरम् (*śambaram*) (shambara). To the root vri, in the sense of covering, preceded by the prefix sam, by the rule ग्रहवृदृनिश्चिगमश्च (*grahavṛdṛniścigamaśca*) (Panini sutra 3-3-58) (after graha, vri, dri, ni, chi and gam) the suffix ap. Making it the cause, guna for the vowel of the root. It becomes samvara. Since it is read in the prishodara group, if ach comes in the sense of the agent, the meaning is that which covers the earth. Or shamba means thunderbolt. He who has it is also shamba, that is, Indra. It has been explained in the names of the cloud that the suffix of possession is dropped. When this is the first member, to the root ra, in the sense of giving, since the statement that ka is laid down in the sense of ghan is only an indication, the suffix ka comes. Since it is marked with k, the a of the root is dropped. That which is given by Indra is shambara. Or there are two words here: शंच तत् वरंच शंबरम् (*śañca tat varañca śambaram*) (it is both sham and the best, thus shambara), a karmadharaya compound. The meaning is that it is a remedy for disease and the like and the best of all things. Madhava holds that shambara and sambara are both names of water. Example:
+
+<!-- P3401534 -->
+अतिथिग्वाय शंबरं गिरेरुग्रो अवाभरत् (*atithigvāya śambaraṃ girerugro avābharat*) [Rigveda Samhita 2-1-19-2] (for Atithigva the mighty one brought down Shambara from the mountain).
+
+<!-- P3401535 -->
+[89] अभ्वम् (*abhvam*) (abhva). To the root bhu, preceded by the prefix a, by the rule of variety the suffix ka. By the statement छंदस्युभयथा (*chandasyubhayathā*) (in the Veda, both ways), when sup follows, the prohibition of yan, laid down by the rule नभूसुधियोः (*nabhūsudhiyoḥ*) (not for bhu and sudhi), does not come. Yan. अभ्वमा भवति (*abhvamā bhavati*) (it comes to be abhva), according to Madhava. That which is all around the earth is abhva. Example:
+
+<!-- P3401536 -->
+सजेम्यभ्वं मरुतो जुनंति (*sajemyabhvaṃ maruto junanti*) [Rigveda Samhita 2-4-8-3] (the Maruts drive the vast mass).
+
+<!-- P3401537 -->
+[90] वपुः (*vapuḥ*) (vapus). The root vap (tu-vap), in the sense of बीजसंताने (*bījasantāne*) (scattering seed). To it, by the rule अर्तिपृवपि (*artipṛvapi*) (Unadi sutra 2-110) the suffix usi. Vapus becomes a word ending in s. Since water is the means in sowing seed, the meaning is that by it seed is sown. Example:
+
+<!-- P3401538 -->
+चरिष्ण्वर्चिर्वपुषामिदेकम् (*cariṣṇvarcirvapuṣāmidekam*) [Rigveda Samhita 3-5-2-4] (the moving flame, one among the forms).
+
+<!-- P3401539 -->
+[91] अम्बु (*ambu*) (ambu). This has been explained when the word ambara was etymologised among the names of the atmosphere. A Vedic text in the sense of water must be sought.
+
+<!-- P3401540 -->
+(92) तोययुम् (*toyayum*) (toyayu). तवतेर्वृद्धिकर्मणः (*tavatervṛddhikarmaṇaḥ*) [Nirukta 9-25] (from the root tu, of the action of growing).
+
+<!-- P3401541 -->
+To the root tu, in the sense of growth, by the rule अघ्न्यादयश्च (*aghnyādayaśca*) (Unadi 4-108) (aghnya and the rest) the suffix yat comes and it is irregularly formed. Kshirasvamin holds that the word toya, which grows in the rainy season, is from the root tud. Then the dropping of the letter da and the rest must be stated as by the irregular formation itself. Or in the sense of covering, a root tudi is stated in the sutras. From it this word is formed. The meaning is that it covers the earth. Example:
+
+<!-- P3401542 -->
+तोयेन जीवध्यः ससर्ज भूम्याम् (*toyena jīvadhyaḥ sasarja bhūmyām*) (with water he created the living plants on the earth).
+
+<!-- P3401543 -->
+(93) तूयम् (*tūyam*) (tuya). As before, the stated form is established by irregular formation. Here the long vowel has come by Vedic usage. A Vedic text in the sense of water must be sought.
+
+<!-- P3401544 -->
+(94) कृपीटम् (*kṛpīṭam*) (kripita). The root kripu, in the sense of सामर्थ्ये (*sāmarthye*) (ability). By the rule कृतृकृपिभ्यः कीटन् (*kṛtṛkṛpibhyaḥ kīṭan*) (Unadi 4-180) (kitan after kri, tri and kripi) the suffix kitan. Since it is marked with k, guna for the short penultimate does not come. The authors of the Kashika commentary say that words such as kripana, kripita and karpura are formed from the root kripu itself. Since variety is stated in उणादयो बहुलम् (*uṇādayo bahulam*) (the Unadi suffixes vary), the change to l by the rule कृपो रोलः (*kṛpo rolaḥ*) (l for r in kripu) does not come. In the Bhashya, in the statement कृपणादीनां प्रतिषेधो वक्तव्यः (*kṛpaṇādīnāṃ pratiṣedho vaktavyaḥ*) (Panini sutra 8-2-19, Bhashya) (a prohibition must be stated for kripana and the rest), the prohibition of the change to l itself is stated. The meaning is that it is able to remove heat. Example:
+
+<!-- P3401545 -->
+यत्रा कृपीटमनु तद्दहंति (*yatrā kṛpīṭamanu taddahanti*) (Rigveda Samhita 7-7-21-2) (where they burn that fuel after it).
+
+<!-- P3401546 -->
+(95) शुक्रम् (*śukram*) (shukra). To the root shuch, in the sense of shining, by the rule ऋज्रेंद्राग्रवज्र (*ṛjrendrāgravajra*) (Unadi 2-27) the suffix ra. Seed also is called shukra. Since water is the seed of the gods, it is expressed by the word shukra. Example:
+
+<!-- P3401547 -->
+शुक्रासु ते शुक्रमायुनाम् (*śukrāsu te śukramāyunām*) (in the bright ones, your brightness of the lives).
+
+<!-- P3401548 -->
+(96) तेजः (*tejaḥ*) (tejas). To the root tej, in the sense of protecting, the suffix asun. Tejas becomes a word ending in s. The meaning is that it protects living beings by removing thirst and the like. Or the suffix asun comes to the root tij, in the sense of forbearance, and it becomes tejas. Since water is born of fire, by the figurative identity of cause and effect water too is expressed by the word tejas. The meaning is that it is sharp like fire. A Vedic text in the sense of water must be sought.
+
+<!-- P3401549 -->
+(97) स्वधा (*svadhā*) (svadha). When the word sva is the first member, to the root dha, in the senses of धारणपोषणयोः (*dhāraṇapoṣaṇayoḥ*) (holding and nourishing), by the rule आतोऽनुपसर्गे कः (*āto 'nupasarge kaḥ*) (Panini sutra 3-2-3) (ka after a root ending in a, without a prefix) the suffix ka. Sva means the self. The meaning is that it bears Narayana, the inner ruler of all. It is said in the Manu Smriti: आपो नारा इति प्रोक्ता आपो वै नरसूनवः (*āpo nārā iti proktā āpo vai narasūnavaḥ*) (the waters are called nara; the waters are indeed the offspring of nara) अयनं तस्य ताः (*ayanaṃ tasya tāḥ*) (they are his abode) **NOTE** पूर्वं तेन नारायणः स्मृतः (*pūrvaṃ tena nārāyaṇaḥ smṛtaḥ*) (formerly, therefore, he is remembered as Narayana) (Manu 1-1-verse 10). Or the word sva means wealth. Water gives wealth by bringing about the growth of plants and the like. For this too a Vedic text in the sense of water must be sought.
+
+<!-- P3401550 -->
+(98) वारि (*vāri*) (vari). To the root vri, in the sense of covering, the Unadi suffix in. Since it is marked with n, by the rule अचो ञ्णिति (*aco ñṇiti*) (vriddhi of a vowel before a suffix marked n or n) there is vriddhi (ar). Vari. The meaning is that it is held back by dams and the like, and that it surrounds the earth. Example:
+
+<!-- P3401551 -->
+देवं बर्हिर्वारितीनाम् (*devaṃ barhirvāritīnām*) [Yajurveda Vajasaneyi Samhita 21-37] (the divine sacred grass of the waters).
+
+<!-- P3401552 -->
+(99) जलम् (*jalam*) (jala). To the root jala, in the sense of striking, since it is read in the pacha group, the suffix ach. The meaning is that it becomes very cold. Or जायते इति जः (*jāyate iti jaḥ*) (it is born, thus ja): the suffix da, laid down by the rule अन्येष्वपि दृश्यते (*anyeṣvapi dṛśyate*) (it is seen after others also), comes to the root jan without a first member too. Dropping of the ti part (an). The meaning is a living being. When ja is the first member, to the root la, in the sense of taking, the suffix ka. Dropping of the a. The meaning is that which is received by living beings. An example for this must be sought.
+
+<!-- P3401553 -->
+(100) जलाषम् (*jalāṣam*) (jalasha). The derivation of the word ja was shown earlier. जैः लष्यते इति जलाषम् (*jaiḥ laṣyate iti jalāṣam*) (it is desired by living beings, thus jalasha). That which is wished by living beings. The root lasha, in the sense of कांतौ (*kāntau*) (desire); desire means wish. To it the suffix ghan in the passive. Since it is marked with n, vriddhi of the penultimate. Or jalasha is a name of happiness. Since water is the cause of happiness, by the intention of non-difference between cause and effect, water too is said to be jalasha. Example:
+
+<!-- P3401554 -->
+रुद्रं जलाषभेषजम् (*rudraṃ jalāṣabheṣajam*) (Rigveda Samhita 1-3-26-4) (Rudra, the remedy of jalasha). Madhava has explained that jalasha means water.
+
+<!-- P3401555 -->
+(101) इदम् (*idam*) (idam). The root idi, in the sense of परमैश्वर्ये (*paramaiśvarye*) (supreme lordship). Since it is marked with i, the augment num. By the rule इंदेः कमिर्न लोपश्च (*indeḥ kamirna lopaśca*) (Unadi 4-152) (kami after indi, and loss of the n) the suffix kami. When it stands as ind plus am, the n is dropped. Idam. Being a deity, water has supreme lordship. Bhojadeva's rule is इणो दमुक् (*iṇo damuk*) (the augment damuk after in). Idam. Since it is marked with k, guna does not come to the root in. The meaning is that it goes to low ground and is obtained by living beings. Or to the root ind, in the sense of shining, the suffix kami. By the rule of variety the n is dropped, and da is substituted for dha. The meaning is that, being a deity, it shines. Example:
+
+<!-- P3401556 -->
+स्वसारो या इदं ययुः (*svasāro yā idaṃ yayuḥ*) (Rigveda Samhita 2-3-26+3) (the sisters who came here). ता जिह्वया सदमेदं सुमेधाः (*tā jihvayā sadamedaṃ sumedhāḥ*) (Rigveda Samhita 3-1-10-3) (those, with the tongue, the wise ones here always). रूपामिवामानो अकृणोदिदंतः (*rūpāmivāmāno akṛṇodidantaḥ*) (Rigveda Samhita 4-2-19-3) (he made it here like forms).
+
+<!-- P3401557 -->
+Thus the one hundred and one names of water.
+
+<!-- P3401558 -->
+उदकं कस्मादुनत्तीति सतः (*udakaṃ kasmādunattīti sataḥ*) (why is it called udaka? Because it wets; so it is).
+
+<!-- P3401559 -->
+The word udaka is formed from the root उन्दीक्लेदने (*undīkledane*) (und, in wetting), which has the meaning of moistening. The region through which water flows, or where water is, is always moist (wet).
+
+<!-- P3401560 -->
+Now the names of rivers
+
+<!-- P3401561 -->
+(1) अवनयः (*avanayaḥ*) (2) यह्व्यः (*yahvyaḥ*) (3) खाः (*khāḥ*) (4) सीराः (*sīrāḥ*) (5) स्रोत्याः (*srotyāḥ*) (6) एन्यः (*enyaḥ*) (7) धुनयः (*dhunayaḥ*) (8) रुजासाः (*rujāsāḥ*) (9) वक्षणाः (*vakṣaṇāḥ*) (10) स्वादो अर्णाः (*svādo arṇāḥ*) (11) रोधचक्राः (*rodhacakrāḥ*) (12) हरितः (*haritaḥ*) (13) सरितः (*saritaḥ*) (14) आग्रुवः (*āgruvaḥ*) (15) सस्रुतः (*sasrutaḥ*) (16) नमन्वः (*namanvaḥ*) (17) वघ्वः (*vaghvaḥ*) (18) हिरण्यवर्णाः (*hiraṇyavarṇāḥ*) (19) रोहितः (*rohitaḥ*) (20) अर्णाः (*arṇāḥ*) (21) सिंधवः (*sindhavaḥ*) (22) कुल्याः (*kulyāḥ*) (23) वय्यः (*vayyaḥ*) (24) उर्व्यः (*urvyaḥ*) (25) इरावत्यः (*irāvatyaḥ*) (26) पार्वत्यः (*pārvatyaḥ*) (27) स्रवंत्यः (*sravantyaḥ*) (28) ऊर्जस्वत्यः (*ūrjasvatyaḥ*) (29) पयस्वतः (*payasvataḥ*) (30) सरस्वत्यः (*sarasvatyaḥ*) (31) तरस्वत्यः (*tarasvatyaḥ*) (32) हरस्वत्यः (*harasvatyaḥ*) (33) रोधस्वत्यः (*rodhasvatyaḥ*) (34) भास्वत्यः (*bhāsvatyaḥ*) (35) आजिराः (*ājirāḥ*) (36) मातरः (*mātaraḥ*) (37) नद्यः (*nadyaḥ*). These are the thirty-seven names of rivers, set out in this list.
+
+<!-- P3401562 -->
+इति सप्तत्रिंशन्नदीनामानि (*iti saptatriṃśannadīnāmāni*) (thus the thirty-seven names of rivers) (13).
+
+<!-- P3401563 -->
+(1) अवनयः (*avanayaḥ*) (avanayah). This has been explained among the names of the earth. (1) In the Veda it is always seen in the plural. It protects the world with its water. The meaning is that it is protected by people through the construction of banks and the like. Example:
+
+<!-- P3401564 -->
+आसिंचंतीरवनयः समुद्रम् (*āsiñcantīravanayaḥ samudram*) (Rigveda Samhita 4-4-31-1) (the rivers pour into the ocean). गा न व्राणा अवनीरमुचत् (*gā na vrāṇā avanīramucat*) (Rigveda Samhita 1-4-29-5) (he released the rivers like cattle).
+
+<!-- P3401565 -->
+(2) यह्व्यः (*yahvyaḥ*) (yahvyah). The root ya, in the sense of प्रापणे (*prāpaṇe*) (reaching). By the rule शीजयह्वजिह्वाग्रीवा (*śījayahvajihvāgrīvā*) (Unadi 1-152) the suffix a, shortening of the root, and the augment huk come, and it is irregularly formed as yahva. Since it ends in a, where tap should come, by the rule of variety jip has come. यह्वी (*yahvī*) (yahvi). In the plural the form yahvyah results. The meaning is that it goes toward each region and is obtained by living beings. Or, since yahva is said to be a synonym of mahat (great), rivers are those of great size. Or this word is from two roots: the roots प्रापणे (*prāpaṇe*) (ya, in reaching) and ह्वेञ्-स्पर्धायाम् (*hveñ-spardhāyām*) (hve, in challenging). Since it is included in the prishodara group, the intended form results. They are those obtained by living beings, and those invoked in sacrifices and the like. Example: स्वयमुत्क्यैः परिदीयंति यह्वीः (*svayamutkyaiḥ paridīyanti yahvīḥ*) (Rigveda Samhita 2-7-24-4) (the great ones themselves flow around). अवर्धयंत सुभगं सप्त यह्वीः (*avardhayanta subhagaṃ sapta yahvīḥ*) (Rigveda Samhita 2-8-13-4) (the seven great ones made the fortunate one grow).
+
+**Progress note:** Done through PDF page 287
