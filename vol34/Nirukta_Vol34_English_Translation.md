@@ -3715,4 +3715,86 @@ Or the root parv, to fill. To it the suffix atach is added by the sutra ‘भ�
 <!-- P3401183 -->
 नि पर्वता अद्मसदो न सेदुः (*ni parvatā admasado na seduḥ*) (Rigveda Samhita 4-7-2-3); बलित्था पर्वतानाम् (*balitthā parvatānām*) (Rigveda Samhita 4-4-29-1). An example for the mountain:
 
-**Progress note:** Done through PDF page 234
+<!-- done W0050 (PDF pp. 234-238) -->
+<!-- P3401184 -->
+प्रपर्वतानामुशती उपस्थात् (*praparvatānāmuśatī upasthāt*) (Rigveda Samhita 3-2-13-1)
+
+<!-- P3401185 -->
+(10) गिरिः । (*giriḥ |*) Giri. ग्या-निगरणे (*gyā-nigaraṇe*) (root gya, to swallow; sixth class, parasmaipada) or गै-शब्दे (*gai-śabde*) (root gai, to sound; ninth class, parasmaipada) “गृणातिः स्तुतिकर्मा (*gṛṇātiḥ stutikarmā*)” (the root gri is an act of praise) (Nirukta 3-5) किदिति वर्तमाने (*kiditi vartamāne*) in the present sense, a suffix marked with k, “क्वा ग्वै कृ पै कुटि— (*kvā gvai kṛ pai kuṭi—*)” (Unadi 4-134) इति इ प्रत्ययः । (*iti i pratyayaḥ |*) thus the suffix i. “यूत इद्द्वातोः (*yūta iddvātoḥ*)” (Panini sutra 7-1-100) इतीत्वम्-गिरिः ॥ (*itītvam-giriḥ ‖*) thus the change to i: giri.
+
+<!-- P3401186 -->
+To the root gya, which gives the meanings of swallowing, sound and praise, the suffix i is added in the present sense by the Unadi sutra ‘क्वाग्वै—’ (*‘kvāgvai—’*). Because of the substitution that treats it as marked with k, when it follows, a root ending in ri takes i: gir + i. The r has come after. That it pours water and so on: the same meanings as were stated for the word gravan (2) occur here. An example for the mountain:
+
+<!-- P3401187 -->
+निराविध्यद् गिरेर्भृष्टिर्न भ्राजते तुजा शवः (*nirāvidhyad girerbhṛṣṭirna bhrājate tujā śavaḥ*) (Rigveda Samhita 1-4-21-3); मृगो न भीमः कुचरो गिरिष्ठाः (*mṛgo na bhīmaḥ kucaro giriṣṭhāḥ*) (Rigveda Samhita 2-2-24-2). This serves as an example for both.
+
+<!-- P3401188 -->
+(11) व्रजः॥ (*vrajaḥ‖*) Vraja. व्रज-गतौ (*vraja-gatau*) (root vraj, to go; first class, parasmaipada) ‘ गोचरसंचर—’ (*‘ gocarasañcara—’*) (Panini sutra 3-3-129) इति निपातनात् घः करणाधिकरणयोस्तद्व्यतिरिक्ते कारकेऽपि घो भवति ॥ (*iti nipātanāt ghaḥ karaṇādhikaraṇayostadvyatirikte kārake 'pi gho bhavati ‖*) By the irregular formation the suffix gha comes in the instrument and locative relations, and also in a relation other than these.
+
+<!-- P3401189 -->
+The suffix gha is added to the root vraj, meaning to go, and by the sutra ‘गोचर—’ (*‘gocara—’*) the word vraja is irregularly formed. Although gha is stated for the instrument and locative relations, it should be understood that here, by the irregular formation, it has come in the sense of the agent. The meaning is: that which goes in the sky; or that by which Indra goes. Indra is called the one who has the cloud as his vehicle. The mountain also, before its wings were cut off, was one that moved in the sky. Or it goes with its body over the earth and the sky; or the meaning is that living beings go in it. An example for the cloud:
+
+<!-- P3401190 -->
+अप व्रजमूर्णुथः सप्तास्यम् (*apa vrajamūrṇuthaḥ saptāsyam*) (Rigveda Samhita 7-8-19-3). An example for the mountain: व्रजं गो-मंतमुशिजो विवव्रुः (*vrajaṃ go-mantamuśijo vivavruḥ*) (Rigveda Samhita 3-4-14-1)
+
+<!-- P3401191 -->
+(12) चरुः ॥ (*caruḥ ‖*) Charu. चर-गति भक्षणयोः (*cara-gati bhakṣaṇayoḥ*) (root char, to go and to eat; first class, parasmaipada) “भृमृशीसृचरि— (*bhṛmṛśīsṛcari—*)” (Unadi 1-7) इति उ प्रत्ययः । (*iti u pratyayaḥ |*) thus the suffix u. चरंति गच्छंत्यस्मादापो मेघाद्वर्षाकाले ॥ (*caranti gacchantyasmādāpo meghādvarṣākāle ‖*) The waters go forth from this cloud in the rainy season.
+
+<!-- P3401192 -->
+The Unadi suffix u is added to the root char, which gives the meaning of going and eating. It becomes charu. From it water goes in the rainy season. The meaning is that from the mountain also water goes down through streams. Or it gathers water in order to pour it down. As for the mountain, the suffix must be stated in the locative sense: living beings move about in it. Or the meaning is that the things produced in them are eaten by living beings. A Vedic passage must be sought for the word charu in the sense of the mountain. An example for the cloud:
+
+<!-- P3401193 -->
+स नो वृषन्नमुं चरुम् (*sa no vṛṣannamuṃ carum*) (Rigveda Samhita 1-1-14-1)
+
+<!-- P3401194 -->
+(13) वराहः ॥ (*varāhaḥ ‖*) Varaha. वृञोशेः (*vṛñośeḥ*) (root vri, to choose; fifth class, parasmaipada) ‘ ग्रहवृदृनिश्चिगमश्च ’ (*‘ grahavṛdṛniścigamaśca ’*) (Panini sutra 3-3-58) इत्य कारः । (*itya kāraḥ |*) thus the suffix a. वरशब्दे कर्मण्युपपदे आज्‌पूर्वाद्धरतेः ‘कर्मण्यण्’ (*varaśabde karmaṇyupapade ājpūrvāddharateḥ ‘karmaṇyaṇ’*) With the word vara as the object-word preceding, from the root hri with the prefix a, the suffix an by the sutra "in the object" वरमुभकमाहरति इति वराहः ॥ (*varamubhakamāharati iti varāhaḥ ‖*) "he brings the vara": thus varaha.
+
+<!-- P3401195 -->
+The root is vrin, to choose. The suffix ap comes by the sutra ‘ग्रहवृदृ—’ (*‘grahavṛdṛ—’*). With that as the cause, there is guna for the ri of the root. It becomes vara, meaning water. “वरं आहरति” (*“varaṃ āharati”*) "he brings vara": when the word vara, which denotes the object, is the preceding member, the suffix an is added to the root hrin with the prefix an. Because it is marked with n, there is vriddhi. It becomes ahara. When it is varahara, since the word belongs to the prishodara group, the a and the r are dropped: varaha. The cloud is that which brings water. Or it has vara, water, as its food.
+
+<!-- P3401196 -->
+Or, when the word vara is the preceding member, the suffix da is added to the root hrin with the prefix an by the sutra ‘अन्येष्वपि दृश्यते’ (*‘anyeṣvapi dṛśyate’*). Because it is marked with d, by resemblance to the boar the cloud too comes to be denoted by the word varaha. Or, since the meaning is that it carries vara, excellent water, that is, it is ready to give it, with vara as the preceding member the suffix da is added as before to the root vahu, meaning to undertake. That which gives excellent water is varaha. Or, with the word vara as the preceding member, the suffix da is added to the root hu, meaning to give. The meaning is that it gives excellent water, or takes it up in order to pour rain. The mountain also supplies excellent things to living beings. Since many excellent things are found on the mountain, the mountain itself gives: this is the purport. Excellent food is in it; and because, like a boar, it is black, it is called varaha. A Vedic passage must be sought for the mountain. An example for the cloud:
+
+<!-- P3401197 -->
+“विध्यद्वराहं तिरो अद्रि मस्ता (*vidhyadvarāhaṃ tiro adri mastā*)” (Rigveda Samhita 1-4-28-2); “वराहमिंद्र (*varāhamindra*)” एमुषव् (*emuṣav*) (Rigveda Samhita 6-3-30-5)
+
+<!-- P3401198 -->
+(14) शंबरः ॥ (*śambaraḥ ‖*) Shambara. शमु-उपशमे (*śamu-upaśame*) (root shamu, to be calm; fourth class, parasmaipada) अत्र अंतर्णीतण्यर्थः । (*atra antarṇītaṇyarthaḥ |*) here it carries the causative sense. “शमेर्बन् (*śamerban*)” (Unadi 4-91) इति बन् प्रत्ययः । (*iti ban pratyayaḥ |*) thus the suffix ban. रो मत्वर्थीयः । (*ro matvarthīyaḥ |*) The suffix ra is in the sense of "possessing".
+
+<!-- P3401199 -->
+The root shamu, meaning to be calm, here expresses the causative sense. When the Unadi suffix ban is added to it, it becomes shamba, which means to destroy the asuras; shamba means the thunderbolt. When the suffix ban is added, by the extended application of the rule of variety, to the root shadlri, meaning to cut down, since it belongs to the prishodara group there is the substitution sham. By connection with striking, that which has the shamba is shambara. The suffix ra is in the sense of "possessing". The thunderbolt hurled by Indra strikes the clouds. Or the suffix a is added to the root vri with the prefix sam. There is guna for the ri of the root: samvara. By transposition b replaces the p. By it the sky is covered; by the mountain the earth is covered. Or, since Nirukta says that shambara is a name of water, that which has shambara, that is, water, is also shambara, the cloud. Because it is Vedic, the suffix that has come in the sense of "possessing" is dropped. That which has water is both cloud and mountain. A Vedic passage must be sought for the mountain. An example for the cloud:
+
+<!-- P3401200 -->
+उतादर्दमन्युना शंबराणि वि (*utādardamanyunā śambarāṇi vi*) (Rigveda Samhita 2-2-1-2); अधूनोत् काष्ठा अव शंबरं भेत् (*adhūnot kāṣṭhā ava śambaraṃ bhet*) (Rigveda Samhita 1-4 25-6) 15 (15) रौहिणम् ॥ (*rauhiṇam ‖*) Rauhina. रुह-बीजजन्मनि (*ruha-bījajanmani*) (root ruh, to sprout from seed; first class, parasmaipada) भावे घञ् । (*bhāve ghañ |*) the suffix ghan in the abstract sense. रोहः आरोहणं आदित्यपक्ष्यादीनामस्मिन्नस्तीति ॥ (*rohaḥ ārohaṇaṃ ādityapakṣyādīnāmasminnastīti ‖*) Roha is ascent; in it there is the ascent of the sun, birds and the like.
+
+<!-- P3401201 -->
+The suffix ghan in the abstract sense is added to the root ruh, which has the meaning of sprouting and so on. There is guna for the penultimate short vowel: roha. In it there is the ascent (the rising) of the sun, birds and so on. In the sense of "having roha" the suffix ini is added by the sutra ‘अत इनिठनौ’ (*‘ata iniṭhanau’*): rohi, the sky. By the sutra ‘तत्रभवः’ (*‘tatrabhavaḥ’*) (Panini sutra 4-3-53), in the sense of "being there, arising there", the suffix an is added to the word rohin. Because it is marked with n, there is vriddhi of the first vowel (o), and the change to i: rauhinam. By the sutra ‘इनण्यनपत्ये’ (*‘inaṇyanapatye’*) the original form is kept, so there is no room for dropping the ti of the word ending in n. The cloud goes from the sky. When the cutting of wings was to take place, the mountain also used earlier to go there. Therefore, even if the meaning is stated as "being there", there is no inconsistency.
+
+<!-- P3401202 -->
+Or, by the sutra ‘बहुलमन्यत्रापि’ (*‘bahulamanyatrāpi’*) (Unadi 2-46), if the suffix inach is added to the root ruh, it becomes rohina. The meaning is Indra. In the sense of "belonging to him", the suffix an is added by the sutra ‘तस्येदम्’ (*‘tasyedam’*). By ‘यस्येति च’ (*‘yasyeti ca’*) the a is dropped. Vriddhi of the first vowel. "Turashat, the one whose vehicle is the cloud," says Amara. Because it is his vehicle, Indra mounts the cloud. Since Indra also goes to the mountains to play with the celestial women, the quality of belonging to him applies to the mountain as well. Or the connection of Indra and the mountains must be stated through the relation of the one to be cut and the one who cuts. It is also well known in the Brahmana legends: "Formerly the mountains had wings, and so, flying like birds, they troubled the world. Then Indra cut off their wings with the thunderbolt. Therefore it is now motionless." Examples in order:
+
+<!-- P3401203 -->
+‘अहन्नहिमभिनद्रौहिणम् (*ahannahimabhinadrauhiṇam*)’ (Rigveda Samhita 1-7-13-2); यो रौहिणमस्फुरद्वज्रबाहुः (*yo rauhiṇamasphuradvajrabāhuḥ*) (Rigveda Samhita 2-6-9-2)
+
+<!-- P3401204 -->
+(16) रैवतः । (*raivataḥ |*) Raivata. रेवत्यो गावः (*revatyo gāvaḥ*) The revatis are cows; ‘पशवो वै रेवतीः— (*paśavo vai revatīḥ—*)’ "the animals are indeed the revatis", according to the revealed text. “तस्येदम् (*tasyedam*)” (Panini sutra 4-3-121) इत्यण् ॥ (*ityaṇ ‖*) thus the suffix an.
+
+<!-- P3401205 -->
+Since the word revati is used in the revealed text as a synonym of "animals", revati means cows. In the sense of "belonging to the revati", the suffix an is added by the sutra ‘तस्येदम्’ (*‘tasyedam’*). By ‘यस्येतिच’ (*‘yasyetica’*) the i is dropped. Because the secondary suffix is marked with n, vriddhi of the first vowel: it becomes raivata. Since it pours rain everywhere, by producing grass and water the cloud becomes related to cows. So the mountain also becomes related to animals. Or the suffix matup is in the sense of "possessing rayi (= wealth)". When it follows, by “रयेर्मतौ बहुलम्” (*“rayermatau bahulam”*) there is samprasarana. When there are two letters fit for samprasarana, only the following one takes it. Earlier form: ra + i + mat. Guna: remat. By the sutra “संज्ञायाम्” (*“sañjñāyām”*) the m becomes v. In the nominative singular it becomes revan. The meaning is Indra, the lord of all wealth. In the sense of "belonging to him", the suffix an is added as before. When it is revat + a, there is vriddhi of the first vowel. It becomes raivata. The relation to Indra should be understood as before. For both a Vedic passage as example must be sought.
+
+<!-- P3401206 -->
+(17) फलिगः ॥ (*phaligaḥ ‖*) Phaliga. प्रतिफलति तत् फलम् । (*pratiphalati tat phalam |*) That which is reflected is phala. तस्मिन्नस्तीति फलि स्वच्छमुदकम्. (*tasminnastīti phali svacchamudakam.*) That in which it is, is phali: clear water. तद्गच्छत्याधारत्वेन मेघो वर्षिष्यमाणं पर्वतो हि पृष्टमिति शेषः । (*tadgacchatyādhāratvena megho varṣiṣyamāṇaṃ parvato hi pṛṣṭamiti śeṣaḥ |*) The cloud goes to it as its support, being about to rain; the mountain, indeed, the back: this is the remainder of the sentence. ड प्रकरणे “अन्येष्वपि दृश्यते” इति गमेर्डप्रत्ययः ॥ (*ḍa prakaraṇe “anyeṣvapi dṛśyate” iti gamerḍapratyayaḥ ‖*) In the section on da: "it is seen in other cases also", thus the suffix da from the root gam.
+
+<!-- P3401207 -->
+The meaning of "it is reflected" is "it is reflected back". That which has phala is phali; the suffix ini in the sense of "possessing" by ‘अत इनिठनौ’ (*‘ata iniṭhanau’*). The meaning is clear water. The cloud that goes to it as a support, in order to rain later, becomes phaliga. With phali as the preceding member, the suffix da is added to the root gam. Because it is marked with d, the ti (am) of the root is dropped. The meaning is: that which is filled with clear water. Or, that which has fruit, that which is full of uses such as bathing and drinking, is phali, water. That which goes to it is phaliga.
+
+<!-- P3401208 -->
+Madhava gives the root phal the meaning of the act of splitting. He explains: ‘भिंदन् गच्छति, फलसंयुक्तः गच्छति’ (*‘bhindan gacchati, phalasaṃyuktaḥ gacchati’*) "it goes splitting; it goes endowed with fruit". In the rainy season the cloud goes on splitting the heat produced by the hot season. The mountain also, by its weight, splits the earth and goes below. Or at the time of dissolution it itself breaks into hundreds of pieces and perishes. As Kalidasa says, ‘त्वय्यायत्तं कृषिफलं—’ (*‘tvayyāyattaṃ kṛṣiphalaṃ—’*) "the fruit of cultivation depends on you": since the fruit of cultivation depends on the cloud, it goes together with fruit. In the state of fruiting, the mountain too goes together with the fruit of plants and so on. If the suffix in is added to the root phal, it becomes phali. As before, the suffix da is added to the root gam. That which goes with phali is phaliga. Example:
+
+<!-- P3401209 -->
+वलं रुरोज फलिगं रवेण (*valaṃ ruroja phaligaṃ raveṇa*) (Rigveda Samhita 3-2-26-5)
+
+<!-- P3401210 -->
+(18), (19) उपरः, उपलः ॥ (*uparaḥ, upalaḥ ‖*) Upara, upala. “आ उपर उपल इत्येताभ्यां साधारणानि पर्वत नामभिः (*ā upara upala ityetābhyāṃ sādhāraṇāni parvata nāmabhiḥ*)” (Nirukta 2-21) From the words up to upara and upala, the names are shared with the names of the mountain. जनेर्विधीयमानो ड प्रत्ययः बाहुलकाद्रमेर्भवति । (*janervidhīyamāno ḍa pratyayaḥ bāhulakādramerbhavati |*) The suffix da, which is prescribed for the root jan, applies by the rule of variety to the root ram. कृदुत्तरपदप्रकृतिस्वरं बाधित्वा अन्यय पूर्वपद प्रकृति स्वरत्वम् ॥ (*kṛduttarapadaprakṛtisvaraṃ bādhitvā anyaya pūrvapada prakṛti svaratvam ‖*) Setting aside the accent of the final member of a compound with a krit suffix, the accent is that of the original form of the preceding member.
+
+**Progress note:** Done through PDF page 238
