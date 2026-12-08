@@ -3984,4 +3984,125 @@ He confirms the conclusion stated above by the strength of another opinion. What
 <!-- P3501316 -->
 विश्वानरावेते उत्तरे ज्योतिषी (*viśvānarāvete uttare jyotiṣī*) These two later lights are the two Vishvanaras; वैश्वानरोऽयं यत्राभ्यां जायते (*vaiśvānaro 'yaṃ yatrābhyāṃ jāyate*) this Vaishvanara is the one that is born from these two.
 
-**Progress note:** Done through PDF page 178
+<!-- done W0037 (PDF pp. 178-182) -->
+<!-- P3501317 -->
+From the force of the taddhita (secondary) suffix, Vaishvanara must mean the earthly fire alone. Vishvanaras are the deities of the middle and highest regions; he who is born from them is Vaishvanara. The suffix an has come in the sense of offspring. From this it is established that the earthly fire is Vaishvanara. This was stated before: अपि वा विश्वानर एव कश्चित् (*api vā viśvānara eva kaścit*) or else some one is indeed a Vishvanara, and his offspring is Vaishvanara.
+
+<!-- P3501318 -->
+कथं त्वयमेताभ्यां जायते (*kathaṃ tvayametābhyāṃ jāyate*) How then is he born from these two? यत्र वैद्युतः शरणमु- भिहंति (*yatra vaidyutaḥ śaraṇamu- bhihanti*) Where the lightning-fire strikes at its refuge. यावदसुपात्तो भवति मध्यमधर्मोऽप तावत् भवति (*yāvadasupātto bhavati madhyamadharmo 'pa tāvat bhavati*) So long as it is not taken up, it has the nature of the middle region; उदकेंधसः शरीरोपशमनः (*udakendhasaḥ śarīropaśamanaḥ*) it has water for fuel and is quenched in the body. उपादीयमानस एवायं संपद्यत उदकोपशमनः शरीरदीप्तिः (*upādīyamānasa evāyaṃ sampadyata udakopaśamanaḥ śarīradīptiḥ*) When taken up, this very fire comes into being, quenched by water, the heat of the body.
+
+<!-- P3501319 -->
+He confirms by objection and answer that this fire is born from the deity of the middle and highest region. Having asked how he is born from two lights, he shows the answer. The lightning-fire always depends on water, its support, or on some other combustible thing. So long as this lightning-fire is not taken up by men, so long the middle world is joined with its nature. By the sutra धर्मादनिच् केवलात् (*dharmādanic kevalāt*) the final suffix अनिच् (*anic*) comes after the word dharma. He explains the properties of the middle region. Then he has water for fuel; that is, he shines by water alone. He becomes quenched in the body. For fire, wood and the like are the body. He loses his own true form through the wood and the like, which are marked by the earthly element. Therefore people stand on dry wood and set right the lightning. If all this is the nature of the lightning-fire, the fire of the first region has the opposite nature. The earthly fire is always taken up by men. Taken up by men, it leaves its nature by birth and accepts an earthly nature. Therefore it is contrary to the nature stated before. As before it shone by water, here it is destroyed by water. That water puts out fire is well known. To blaze on earth it must have the support of wood and the like. Therefore, since it is born from the lightning-fire, it is proper to call it his offspring. Thus, from the taddhita suffix, it is established that Vaishvanara is the earthly fire.
+
+<!-- P3501320 -->
+अथादित्यात् (*athādityāt*) Next, from the sun.
+
+<!-- P3501321 -->
+Having shown the birth of the earthly fire from the lightning-fire, he now begins to explain the birth from the Sun. The word atha indicates another topic. The meaning is: now we shall speak of the birth from the Sun.
+
+<!-- P3501322 -->
+उदीचि प्रथमसमावृत्त आदित्ये (*udīci prathamasamāvṛtta āditye*) When the sun has first turned to the north, कंसं वा मणिं वा परिमृज्य प्रतिस्वरे (*kaṃsaṃ vā maṇiṃ vā parimṛjya pratisvare*) having polished a bronze vessel or a jewel and facing the light, यत्र शुष्कगोमयमसंस्पर्शयन्धारयति तत्प्र- दीप्यते (*yatra śuṣkagomayamasaṃsparśayandhārayati tatpra- dīpyate*) where one holds dry cow-dung, without touching it, it is kindled; सोऽयमेव संपद्यते (*so 'yameva sampadyate*) this very fire comes into being.
+
+<!-- P3501323 -->
+When the Sun first reaches the northern part of the globe, he has rays of greater severity. Then the earthly fire is born. In the northern course itself the force of fire in the world is greater. A special metal made of tin and silver is called कंस (*kaṃsa*) kamsa, bell-metal; or the sun-stone. If these are rubbed well and heated, fire arises. If dry cow-dung, that is, thoroughly dried dung-cake, lies anywhere in a clean place, then even though nothing touches it, fire arises there through contact with the abundant rays of the Sun. The fire born of this dung-cake is earthly. Thus the fire born from the Sun, or from the bronze, jewel, dung-cake and the like, is called Vaishvanara. Therefore it is proper to say that he is born from the Sun.
+
+<!-- P3501324 -->
+अथाप्याह (*athāpyāha*) Moreover he says: वैश्वानरो यतते सूर्येण (*vaiśvānaro yatate sūryeṇa*) "Vaishvanara strives with the Sun" (Rigveda Samhita 1-6-6).
+
+<!-- P3501325 -->
+He shows another reason why the Sun is not Vaishvanara. The seer of the mantra has spoken in this way. Here the word वैश्वानर (*vaiśvānara*) is in the first case and the word सूर्येण (*sūryeṇa*) is in the third case; since the case endings differ, no agreement in the relation of qualifier and qualified appears. From this it is clear that the Sun is one and Vaishvanara another. For the relation of qualified and qualifier, both words must have the same case ending. In नील (*nīla*) घट (*ghaṭa*) "blue pot", since the case endings are the same, it is understood that the pot is the blue one. In the mantra it is not so stated.
+
+<!-- P3501326 -->
+न च पुनरात्मनाऽऽत्मा संयतते (*na ca punarātmanā ' 'tmā saṃyatate*) Again, one does not strive with oneself; अन्येनैवान्यः संयतते (*anyenaivānyaḥ saṃyatate*) one strives only with another.
+
+<!-- P3501327 -->
+In the mantra stated before, it is said that Vaishvanara is drawn by the Sun. He explains that by the sense also they do not become one. In the world no one draws himself. If it is said that Devadatta draws Yajnadatta, it is established that they are different persons by nature. From this it is established that the meaning of the mantra stated before is consistent only if the Sun and Vaishvanara are said to be different persons.
+
+<!-- P3501328 -->
+इत इममादधाति (*ita imamādadhāti*) From here he places this one.
+
+<!-- P3501329 -->
+He explains how the Sun draws Vaishvanara, the earthly fire. The Sun, churning out from the plants of this world, from grass and the like and from the trees, obtains the earthly fire. This is established by direct observation.
+
+<!-- P3501330 -->
+अमुतोऽमुष्य रश्मयः प्रादुर्भवंति (*amuto 'muṣya raśmayaḥ prādurbhavanti*) From that one the rays appear; इतोऽस्या- र्चिषः तयोर्भासोः संगमं दृष्ट्वैवमवक्ष्यत् (*ito 'syā- rciṣaḥ tayorbhāsoḥ saṅgamaṃ dṛṣṭvaivamavakṣyat*) from this one the flames; seeing the meeting of the two lights, he would have spoken so.
+
+<!-- P3501331 -->
+He explains the intention of the meaning stated before. The rays belonging to Hiranyagarbha, who is established in the orb of the Sun, spread outward from this orb of the Sun. From the fire that is on this earth also the radiances belonging to its presiding deity spread outward. Seeing the meeting of these two radiances, the mantra stated before may have been spoken. The aorist (the past tense) is used in the sense of the past; this supports that it is established by direct observation.
+
+<!-- P3501332 -->
+अथ यान्येतान्यौत्तमिकानि सूक्तानि भागानिवा सावित्राणि वा सौर्याणि वा पौष्णानि वा वैष्णवानि वा वैश्वदेवानि वा तेषु वैश्वानरीयाः प्रवादा अभविष्यन् (*atha yānyetānyauttamikāni sūktāni bhāgānivā sāvitrāṇi vā sauryāṇi vā pauṣṇāni vā vaiṣṇavāni vā vaiśvadevāni vā teṣu vaiśvānarīyāḥ pravādā abhaviṣyan*) Now, among those hymns of the highest region, or portions, addressed to Bhaga, Savitri, Surya, Pushan, Vishnu or the All-gods, there would have been statements concerning Vaishvanara.
+
+<!-- P3501333 -->
+By the proofs of agreement and difference he explains that the Sun is not Vaishvanara. The word atha indicates another topic. If it is said that the Sun is Vaishvanara, then in all hymns and the like connected with the Sun the word Vaishvanara would have had to be said as an epithet. There are many hymns praising particular deities of the highest region. Likewise there are hymns made up of words that are synonyms of the Sun: Bhaga, Savitri, Surya, Pushan, Vishnu, Vishvadeva and the like. If anywhere in them the word Vaishvanara had been said as an epithet, it could be said to mean the Sun. Nowhere is it said as an epithet in such forms as "O Bhaga, Vaishvanara" or "O Savitri, Vaishvanara". Therefore Vaishvanara is not the Sun, the deity of the highest region.
+
+<!-- P3501334 -->
+आदित्यकर्मणा च (*ādityakarmaṇā ca*) And by the action of the Sun, एनमस्तोष्यन् (*enamastoṣyan*) they would have praised him.
+
+<!-- P3501335 -->
+He explains that Vaishvanara is not praised by the unique action of the Sun either. If the Sun were Vaishvanara, then in the manner stated next, the seers of the mantras would have praised this Vaishvanara in the Vaishvanara hymns by the special actions of Aditya.
+
+<!-- P3501336 -->
+उदेषीत्यस्तमेषीति पि सूर्येषीति (*udeṣītyastameṣīti pi sūryeṣīti*) "You rise", "you set", "you go round". **NOTE**
+
+<!-- P3501337 -->
+The word iti here conveys the sense "thus". O Vaishvanara, you rise in this way; you set in this way; you go round in this way: so they would have described the action of the Sun. But since none of these is in the Vaishvanara hymns, the purport is that the Sun is not Vaishvanara.
+
+<!-- P3501338 -->
+आग्नेयेष्वेव हि सूक्तेषु वैश्वानरीयाः प्रवादाः भवंति (*āgneyeṣveva hi sūkteṣu vaiśvānarīyāḥ pravādāḥ bhavanti*) For statements concerning Vaishvanara occur only in hymns addressed to Agni.
+
+<!-- P3501339 -->
+He shows a special reason for Vaishvanara being Agni. Mostly in hymns addressed to the deity Agni the epithet Vaishvanara is applied to Agni. These epithets can be seen in Agni hymns such as वैश्वानरमृत आजातमग्निं (*vaiśvānaramṛta ājātamagniṃ*) "Vaishvanara Agni, born in the order" (Rigveda Samhita 4-5-9) and the like; therefore it is established that Agni is Vaishvanara.
+
+<!-- P3501340 -->
+अग्निकर्मणा चैनं स्तौतीति (*agnikarmaṇā cainaṃ stautīti*) And he praises him by the action of Agni.
+
+<!-- P3501341 -->
+Besides what is said as an epithet, in the Vaishvanara hymns this Vaishvanara is generally praised by the action of Agni alone, in the manner stated next.
+
+<!-- P3501342 -->
+वहसीति पचसीति दहसीति (*vahasīti pacasīti dahasīti*) "You carry", "you cook", "you burn".
+
+<!-- P3501343 -->
+He explains the actions of Agni. O Vaishvanara, in this way you bear the oblation and carry it to the gods. You cook what must be cooked. You burn well what must be burned. Since Vaishvanara is praised thus, it is established that Agni is Vaishvanara. By these considerations six reasons were stated for the Sun not being Vaishvanara: 1) accepting the birth through the taddhita suffix and the holding of a body; 2) different case endings stated in one sentence; 3) the epithet Vaishvanara stated in praises of deities of the highest region; 4) Vaishvanara not being praised by the actions of the Sun; 5) the epithet Vaishvanara stated in hymns of Agni; 6) Vaishvanara being praised by the actions of Agni. From these it is established that Agni is Vaishvanara.
+
+<!-- P3501344 -->
+यथो एतद्वर्षकर्मणा ह्येनं स्तौतीति अस्मिन्नप्येतदुपपद्यते (*yatho etadvarṣakarmaṇā hyenaṃ stautīti asminnapyetadupapadyate*) And as for the statement that he praises him by the action of rain, this also is fitting in the case of this one.
+
+<!-- P3501345 -->
+If one states one's own conclusion without refuting the opposing view, it cannot be accepted by all. The ritualists say that Vaishvanara is a deity of the middle region because he is praised by the work of rain. He begins to refute that. That he is praised by the work of rain is proper, but rain is not the unique work of the deity of the middle region. If it were no one else's work and the work of the middle-region deity alone, it could be so said. But this work of rain is fitting in the earthly fire also.
+
+<!-- P3501346 -->
+समानमेतदुदकमुच्चैत्यव चाहभिः (*samānametadudakamuccaityava cāhabhiḥ*) This water is the same; it goes up and comes down with the days. भूमिं पर्जन्या जिन्वंति दिवं जिन्वंत्यग्नयः (*bhūmiṃ parjanyā jinvanti divaṃ jinvantyagnayaḥ*) The rain-clouds refresh the earth; the fires refresh heaven.
+
+<!-- P3501347 -->
+(Rigveda Samhita 2-3-33)
+
+<!-- P3501348 -->
+सा निगदव्याख्याता (*sā nigadavyākhyātā*) That verse is explained by the Nigada text. (23)
+
+<!-- P3501349 -->
+He shows an example that rain is also the work of the earthly fire. The well-known water is common to both. For some time, that is, in the days of the hot season, it goes to the atmosphere through the channel of the rays. In the days of the rainy season it descends again to the earth through the channel of the rays. The Parjanya deities, drawing the sap from the earth and pouring rain again, gratify the plants and the like. These are the groups of deities of the middle region. In the same way the Ahavaniya and other fires, by the rain produced from the oblation, gratify the deities in the world of heaven, Aditya and the rest. The oblations, offered in the fire, take the form of water through the radiance of the fire and, in a subtle manner, become the food of the respective deities and fall as rain for their satisfaction. Those deities, satisfied by that, again bring rain to the earth. This matter is also stated in the Smriti: अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठति (*agnau prāstāhutiḥ samyagādityamupatiṣṭhati*) the oblation properly offered in the fire reaches the Sun; आदित्याज्जायते वृष्टिः (*ādityājjāyate vṛṣṭiḥ*) from the Sun rain is born. Thus, since rain is also the work of fire, the conclusion that Vaishvanara is a deity of the middle region because of the work of rain is not right. By the proofs stated before it must be understood that Agni is Vaishvanara.
+
+<!-- P3501350 -->
+विश्वस्मा अग्निं भुवनाय देवा वैश्वानरं केतुमह्नामकृण्वन् (*viśvasmā agniṃ bhuvanāya devā vaiśvānaraṃ ketumahnāmakṛṇvan*) The gods made Agni Vaishvanara the banner of the days for the whole world, आ यस्ततानोषसो विभातीरपो ऊर्णोति तमो अर्चिषा यन् (*ā yastatānoṣaso vibhātīrapo ūrṇoti tamo arciṣā yan*) who spread out the shining dawns, and covers the darkness with his flame as he goes.
+
+<!-- P3501351 -->
+(Rigveda Samhita 11-88-12) **NOTE**
+
+<!-- P3501352 -->
+Its meaning is:
+
+<!-- P3501353 -->
+Indra and the other gods made this Agni in the form of Vaishvanara, who by his radiance spread out the shining dawns, a signal for the days, for the good of all the worlds. This same Agni, moving everywhere, destroys the darkness with his radiance.
+
+<!-- P3501354 -->
+Here ends the twenty-third section in the seventh chapter of the Nirukta commentary composed by the sage Yaska.
+
+<!-- P3501355 -->
+अथ चतुर्विंशतिः खंडः (*atha caturviṃśatiḥ khaṇḍaḥ*) Now the twenty-fourth section.
+
+<!-- P3501356 -->
+The twenty-fourth section.
+
+**Progress note:** Done through PDF page 182
