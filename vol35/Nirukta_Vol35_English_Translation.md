@@ -5648,4 +5648,155 @@ Its main meaning is this. Agni, who has just been born (that is, who has now bee
 <!-- P3501865 -->
 In some Apri hymns the plural form स्वाहाकृतयेः (*svāhākṛtayeḥ*) svahakritayeh is used. For the eleven deities of this hymn, svahakara is added to the eleven prayaja mantras used when making the offering, and recited; hence the plural svahakritayeh is used.
 
-**Progress note:** Done through PDF page 265
+<!-- done W0054 (PDF pp. 265-271) -->
+<!-- P3501866 -->
+In the Puranas and similar works the word svaha is used in another sense. In the Mahabharata the daughter of Brihaspati, the son of the sage Angiras, is called Svaha. In the Puranas the goddess Svaha is said to be the daughter of Daksha Prajapati and the wife of Agni.
+
+<!-- P3501867 -->
+The opinions of the learned concerning svahakriti are not of one kind. Even so, every sense denoted by this word refers to the terrestrial fire. Because this Agni is the maker of svaha, and he himself is its product, the terrestrial fire is called in this way; so both the author of the Nirukta and the author of the Brihaddevata have given their view, in आग्नेया इति तुस्तितिः (*āgneyā iti tustitiḥ*) the praise is of Agni (Ni. 8-23). In the last verse of some of the Apri hymns that consist of svahakara, deities such as Pusha, the Maruts, Vayu, Surya, Indra and Varuna are all praised. Since the deities who end with the word svaha are pleased, the word svaha has an important place in the sacrifice.
+
+<!-- P3501868 -->
+Thus the thirteenth section in the eighth chapter of the Nirukta commentary composed by Sri Yaskamuni is concluded.
+
+<!-- P3501869 -->
+Now the fourteenth section (khanda).
+
+<!-- P3501870 -->
+This is the fourteenth khanda.
+
+<!-- P3501871 -->
+य इमे द्यावापृथिवी जनित्री रूपैरपिंशद्भुवनानि विश्वा (*ya ime dyāvāpṛthivī janitrī rūpairapiṃśadbhuvanāni viśvā*) He who gave form with shapes to these two, heaven and earth, the producers, and to all beings. तमद्य होतरीषितो यजीयान्देवं त्वष्टारमिह यक्षिविद्वान् (*tamadya hotarīṣito yajīyāndevaṃ tvaṣṭāramiha yakṣividvān*) Him today, O Hotri, sent forth, best of worshippers, knowing, worship here as the god Tvashtri. (Rigveda Samhita 10-110-9) य इमे द्यावापृथिव्यौ जनयित्र्यौ (*ya ime dyāvāpṛthivyau janayitryau*) He who made these two, heaven and earth, the producers, with forms; द्भूतानि च सर्वाणि तमद्य होतरिषितो यजीयान्देवं त्वष्टारमिह यज विद्वान्माध्यमिकस्त्वष्टेत्याहुर्मध्यमे च स्थाने (*dbhūtāni ca sarvāṇi tamadya hotariṣito yajīyāndevaṃ tvaṣṭāramiha yaja vidvānmādhyamikastvaṣṭetyāhurmadhyame ca sthāne*) and all beings; him today, O Hotri, sent forth, best of worshippers, worship here as the god Tvashtri, knowing; they say Tvashtri belongs to the middle region, and he is read in the middle place, रिति शाकपूणिस्तस्यैषा भवति (*riti śākapūṇistasyaiṣā bhavati*) and Agni, says Shakapuni; there is this verse about him. (14)
+
+<!-- P3501872 -->
+य इमे द्यावापृथिवी जनित्री रूपैरपिंशद्भुवनानि विश्वा (*ya ime dyāvāpṛthivī janitrī rūpairapiṃśadbhuvanāni viśvā*) He who gave form with shapes to these two, heaven and earth, the producers, and to all beings. तमद्य होतरिषितो यजीयान्देवं त्वष्टा रमिह यक्षिविद्वान् (*tamadya hotariṣito yajīyāndevaṃ tvaṣṭā ramiha yakṣividvān*) Him today, O Hotri, sent forth, best of worshippers, knowing, worship here as the god Tvashtri.
+
+<!-- P3501873 -->
+(Rigveda Samhita 8-6-9)
+
+<!-- P3501874 -->
+The mantra is cited that explains the praise centred on Tvashtri. The god Tvashtri who has made these two worlds, heaven and earth, which bring forth all beings, and all the beings, gods, lower animals, men, beasts, birds and the like, possessed of forms in many ways: that god Tvashtri, O Hotris, skilled in the sacrifice, you who know everything, being prayed to by us, worship with praises or with the oblation. Thus we pray.
+
+<!-- P3501875 -->
+य इमे द्यावापृथिव्यौ जनयित्र्यौ रूपैरकरो द्भुवनानि च सर्वाणि तमद्य होतरिषितो (*ya ime dyāvāpṛthivyau janayitryau rūpairakaro dbhuvanāni ca sarvāṇi tamadya hotariṣito*) He who made these two, heaven and earth, the producers, with forms, and all beings; him today, O Hotri, sent forth, यान् देवं त्वष्टारमिह यज विद्वान् (*yān devaṃ tvaṣṭāramiha yaja vidvān*) best of worshippers, worship here the god Tvashtri, knowing.
+
+<!-- P3501876 -->
+The meaning of the mantra is explained. The god Tvashtri himself has made the whole world of beings of many forms.
+
+<!-- P3501877 -->
+माध्यमिकस्त्वष्टेत्याहुर्मध्यमे च स्थाने समाम्नातः (*mādhyamikastvaṣṭetyāhurmadhyame ca sthāne samāmnātaḥ*) They say Tvashtri belongs to the middle region, and he is read in the middle place.
+
+<!-- P3501878 -->
+Here the point is made that the middle region is the place of the god Tvashtri. Some etymologists say that the one belonging to the middle region is the god Tvashtri. This is a designation. By the sentence मध्यमे स्थाने (*madhyame sthāne*) in the middle place the reason is shown.
+
+<!-- P3501879 -->
+For the reason that he is spoken of in the middle place, he becomes the one belonging to the middle region. And this mantra also becomes the proof. It is said, addressing the Hotri, worship the god Tvashtri who produced heaven and earth. From this it becomes clear that the one who performs the sacrifice is different from Tvashtri. There is no Hotri other than the terrestrial fire. Therefore it is established that the sacrificer is the terrestrial one and the one worshipped is the middle Tvashtri. He is the teacher of all the crafts and the carpenter of the gods; he is well known in the Itihasa as a son of Dakshayani and as one of the twelve Adityas.
+
+<!-- P3501880 -->
+अग्निरिति शाकपूणिस्तस्यैषाऽपरा भवति (*agniriti śākapūṇistasyaiṣā 'parā bhavati*) Agni, says Shakapuni; there is another verse about him. (14)
+
+<!-- P3501881 -->
+Shakapuni, the teacher of the Nirukta, understands him to be the terrestrial fire. What the other etymologists have said, that he belongs to the middle region, is not correct. The reasons they have given are not well supported. Because there is a designation, that is, a statement addressed to one about another, they decide that he is different from the terrestrial fire. But a special designation within one and the same person is shown by an injunctive sentence such as "अग्निमग्न आवह (*agnimagna āvaha*) bring Agni, O Agni". Here there is no Agni praised in the hymn who is different from the terrestrial fire. Therefore, as in "स्वं महिमानमावह (*svaṃ mahimānamāvaha*) bring your own greatness", one may invoke oneself by oneself. Because of great fortune and great glory, he may prescribe the sacrifice, refining himself in two ways or in three ways. As the embodiment of ritual action, this Agni makes many forms by cooking. The form different from the embodiment of action should be understood to be endowed with many qualities. Therefore it should be understood that Agni himself is Tvashtri and not another. The mantra to be told later sets forth the principal praise of that Agni.
+
+<!-- P3501882 -->
+Here the fourteenth section in the eighth chapter of the Nirukta commentary composed by Sri Yaskamuni is concluded.
+
+<!-- P3501883 -->
+Now the fifteenth section (khanda).
+
+<!-- P3501884 -->
+This is the fifteenth khanda.
+
+<!-- P3501885 -->
+आविष्ट्यो वर्धते चारुरासु जिह्यानामूर्ध्वः स्वयुशा उपस्थे (*āviṣṭyo vardhate cārurāsu jihyānāmūrdhvaḥ svayuśā upasthe*) He becomes manifest and grows, beautiful among these, upright among the bent ones, self-glorious in the lap. उभे त्वष्टुर्बिभ्यतुर्जायमानात्प्रतीची सिंहं प्रति जोषयेते (*ubhe tvaṣṭurbibhyaturjāyamānātpratīcī siṃhaṃ prati joṣayete*) Both feared Tvashtri as he was born; the two turned toward him serve the lion. (Rigveda Samhita 1-95-5) आविरावेदनात्तत्यो वर्धते चारुरासु जारु चरतेर्जिह्मं जिहीतेरूर्ध्व उच्छ्रितो भवति स्वयुशा आत्मयुशा उपस्थ उपस्थाने उभे त्वष्टुर्बिभ्यतुर्जायमानात् प्रतीची सिंहं (*āvirāvedanāttatyo vardhate cārurāsu jāru caraterjihmaṃ jihīterūrdhva ucchrito bhavati svayuśā ātmayuśā upastha upasthāne ubhe tvaṣṭurbibhyaturjāyamānāt pratīcī siṃhaṃ*) Avih, from making known, he grows, beautiful among these; charu is from the root char; jihmam is from jihite; urdhva means he becomes raised up; svayasha means self-glorious; upastha means in the lap, in attendance; both feared Tvashtri as he was born, the two turned toward him, the lion, prati joshayete, serve. द्याव्यापृथिव्याविति वाहोरात्रे इति वारुणे इति वा प्रत्यक्ते सिंहं सहनं प्रत्यासेवेते (*dyāvyāpṛthivyāviti vāhorātre iti vāruṇe iti vā pratyakte siṃhaṃ sahanaṃ pratyāsevete*) Heaven and earth, or day and night, or the two fire-sticks; the two, anointed, serve the lion, that is, patience. (15)
+
+<!-- P3501886 -->
+(Rigveda Samhita 1-7-1-5)
+
+<!-- P3501887 -->
+A mantra praising the deity Tvashtri is cited. This shining god Tvashtri, who is Agni, moving without leaving the acts of sacrifice, without anyone's help, gloriously, in his place of attendance, blazes upward, without ill will, for the sake of men, even those of crooked mind. He blazes straight even in crooked wood and the like. By such a radiant Agni, endowed with these qualities, these two, heaven and earth, were seized with fear. They serve him, who is patient, facing him. Durgacharya explains that they serve him out of fear, thinking that he will not reduce us to ashes, having no other recourse.
+
+<!-- P3501888 -->
+आविरावेदनात् तत्स्ये वर्धते चारुरासु (*āvirāvedanāt tatsye vardhate cārurāsu*) Avih, from making known, he grows, beautiful among these. चारु चरतेः (*cāru carateḥ*) Charu is from the root charati.
+
+<!-- P3501889 -->
+The etymology of the words in the mantra is shown. Avi means light. Avedana means making everything shine. When the suffix kvip comes to the root vid preceded by a, the letter da is replaced by ra. Since it is an indeclinable, when the suffix tyap is added to it and the change to sha takes place, it becomes avishtya. In the view of Durgacharya, the suffix dya comes to the root tas; आविस्तनोति इति आविस्त्यः (*āvistanoti iti āvistyaḥ*) he stretches out into the open, hence avistyah; the change to sha is by the nipata rule. The meaning is that he grows. The word charu is formed when the suffix un comes to the root char and the vowel in the middle takes vriddhi. It means that moving about is his very nature.
+
+<!-- P3501890 -->
+जिह्मं जिहीतेः (*jihmaṃ jihīteḥ*) Jihmam is from jihite. ऊर्ध्व उच्छ्रितो भवति (*ūrdhva ucchrito bhavati*) Urdhva means he becomes raised up. स्वयशा आत्मयशाः (*svayaśā ātmayaśāḥ*) Svayasha means one whose glory is his own. उपस्थ उपस्थाने (*upastha upasthāne*) Upastha means in attendance. "उभे त्वष्टुर्बिभ्यतुर्जायमानात्प्रतीची सिंहं प्रति जोषयेते (*ubhe tvaṣṭurbibhyaturjāyamānātpratīcī siṃhaṃ prati joṣayete*) Both feared Tvashtri as he was born; the two turned toward him serve the lion."
+
+<!-- P3501891 -->
+The word jihma is formed from the root हा (*hā*) ha. The word urdhva means one with an upward-turned flame. The two, frightened by this Tvashtri Agni, serve him, who is patient, facing him. This is the construed meaning.
+
+<!-- P3501892 -->
+द्यावापृथिव्याविति वा (*dyāvāpṛthivyāviti vā*) Heaven and earth, or.
+
+<!-- P3501893 -->
+The mantra says उभे (*ubhe*) ubhe, meaning two. They explain the word two in various ways. The view of some is that it means heaven and earth. Because he grows and blazes, they were seized with fear that he would surely burn the two of them.
+
+<!-- P3501894 -->
+17 आहोरात्रे इति वा (*āhorātre iti vā*) Day and night, or. **NOTE**
+
+<!-- P3501895 -->
+Others hold that it means day and night. Once he has blazed up he never becomes quiet. Therefore the two were seized with fear that one of the two of us would be made to vanish.
+
+<!-- P3501896 -->
+अरणी इति वा प्रत्यक्ते (*araṇī iti vā pratyakte*) Or the two fire-sticks, the two anointed. सिंहं सहनं प्रत्यासेवेते (*siṃhaṃ sahanaṃ pratyāsevete*) They serve the lion, that is, patience. (15)
+
+<!-- P3501897 -->
+Still others understand the two to be the fire-sticks. They explain that the two were seized with fear that he, having blazed up as soon as he was born, might burn us. The word simha means one of patient nature. Since the root sah, mrishane, is read in the group beginning with prishodara, the desired form is established. The explanation of प्रतिजोषयेते (*pratijoṣayete*) pratijoshayete is प्रत्यासेवेते (*pratyāsevete*) pratyasevete; the meaning is that they serve facing him. The root is jushi, in the sense of love and service.
+
+<!-- P3501898 -->
+Thus the fifteenth section in the eighth chapter composed by Sri Yaskamuni is concluded.
+
+<!-- P3501899 -->
+Now the sixteenth section (khanda).
+
+<!-- P3501900 -->
+This is the sixteenth khanda.
+
+<!-- P3501901 -->
+वनस्पतिर्व्याख्यातस्तस्यैषा भवति (*vanaspatirvyākhyātastasyaiṣā bhavati*) Vanaspati has been explained; there is this verse about him. (16)
+
+<!-- P3501902 -->
+By the connection of occasion, the explanation of the word Vanaspati is begun. But its derivation and meaning have been explained earlier (Ni. 8-3). It is said that एष हि वनानां पाता वा पालयिता वा (*eṣa hi vanānāṃ pātā vā pālayitā vā*) he is the protector of the woods or the one who preserves them, meaning that the protector of trees and the like is Agni. The mantra to be told later becomes the principal praise of this Vanaspati.
+
+<!-- P3501903 -->
+Thus the sixteenth section in the eighth chapter of the Nirukta commentary composed by Sri Yaskamuni is concluded.
+
+<!-- P3501904 -->
+Now the seventeenth section (khanda).
+
+<!-- P3501905 -->
+This is the seventeenth khanda.
+
+<!-- P3501906 -->
+उपावसृज त्मन्या समंजन्देवानां पाथ ऋतुथा हवींषि (*upāvasṛja tmanyā samañjandevānāṃ pātha ṛtuthā havīṃṣi*) Send forth, adorning yourself by yourself, protect the offerings of the gods in due season. वनस्पतिः शमिता देवो अग्निः स्वदंतु हव्यं मधुना घृतेन (*vanaspatiḥ śamitā devo agniḥ svadantu havyaṃ madhunā ghṛtena*) May Vanaspati, Shamita, the god Agni sweeten the oblation with honey and ghee. (Rigveda Samhita 10-110-10) उपावसृजात्मनात्मानं (*upāvasṛjātmanātmānaṃ*) Send forth, adorning yourself by yourself, the food of the gods, in due season; हवींषि काले काले (*havīṃṣi kāle kāle*) oblations, in season after season. वनस्पति शमिता देवो देवो (*vanaspati śamitā devo devo*) Vanaspati, Shamita, the god, the god Agni: त्रयः स्वदयंतु हव्यं मधुना च घृतेन च (*trayaḥ svadayantu havyaṃ madhunā ca ghṛtena ca*) these three, let them sweeten the oblation with honey and with ghee. तत्स्यो वनस्पतिर्यूप इति कात्थक्योऽग्निरिति शाकपूणिस्तस्यैषापरा भवति (*tatsyo vanaspatiryūpa iti kātthakyo 'gniriti śākapūṇistasyaiṣāparā bhavati*) Which is that Vanaspati? The sacrificial post, says Katthakya; Agni, says Shakapuni; there is another verse about him. (17)
+
+<!-- P3501907 -->
+उपावसृज त्मन्या समंजन् देवानां पाथ ऋतुथा (*upāvasṛja tmanyā samañjan devānāṃ pātha ṛtuthā*) Send forth, adorning yourself by yourself, protect the offerings of the gods in due season.
+
+<!-- P3501908 -->
+हवींषि (*havīṃṣi*) The oblations. वनस्पतिः शमिता देवो अग्निः स्वदुतु हव्यं मधुना घृतेन (*vanaspatiḥ śamitā devo agniḥ svadutu havyaṃ madhunā ghṛtena*) May Vanaspati, Shamita, the god Agni sweeten the oblation with honey and ghee. (Rigveda Samhita 8-6-4)
+
+<!-- P3501909 -->
+A mantra praising Vanaspati is cited. O Vanaspati, by yourself, making manifest from season to season the food in the form of the animal and the other oblations, give them for the sake of the gods. We pray that Vanaspati, the god Shamitri and the Ahavaniya fire, these three, make tasty the previously mentioned oblation, fit for offering and refined with sweet ghee.
+
+<!-- P3501910 -->
+उपावसृजात्मानं समंजन्देवानामृतावृतौ हवींषि काले काले (*upāvasṛjātmānaṃ samañjandevānāmṛtāvṛtau havīṃṣi kāle kāle*) Send forth, adorning yourself, the offerings of the gods, in season after season. वनस्पतिः शमिता देवो अग्निरित्येते त्रयः स्वदंतु हव्यं मधुना च घृतेन च (*vanaspatiḥ śamitā devo agnirityete trayaḥ svadantu havyaṃ madhunā ca ghṛtena ca*) Vanaspati, Shamita, the god Agni: these three, let them sweeten the oblation with honey and with ghee.
+
+<!-- P3501911 -->
+The meaning of the mantra is explained. Since no qualified noun is stated in the first half of the mantra, it is not clearly understood whether Vanaspati means the sacrificial post, or Agni, or some other deity. Since it is stated with उपसृज (*upasṛja*) upasrija, it is addressed directly to one person. Since in the latter half alone it is stated with a nominative ending, a deity in the third person is spoken of. Therefore it is proper that the inquiry follows as to who Vanaspati is. The explanation of the mantra word ऋतुथा (*ṛtuthā*) ritutha is ऋतावृतौ (*ṛtāvṛtau*) ritavritau; the meaning is in every season. The word ritu should be understood as denoting time in general. In the sense of repetition the suffix thal is added after a locative ending. By repeating tmanya of the mantra as आत्मानात्मानं (*ātmānātmānaṃ*) atmanatmanam, they explain it. The change to ya in the case ending is Vedic. Since three deities are mentioned, देवः (*devaḥ*) devah should be understood as an epithet of Agni. Of these three, Vanaspati and Savita are deities not directly seen; Agni alone is a deity beyond doubt.
+
+<!-- P3501912 -->
+तत्को वनस्पतिः (*tatko vanaspatiḥ*) Which is that Vanaspati? यूप इति कात्थक्यः (*yūpa iti kātthakyaḥ*) The sacrificial post, says Katthakya. तस्यैषाऽपरा भवति (*tasyaiṣā 'parā bhavati*) There is another verse about him. (17)
+
+<!-- P3501913 -->
+Since only Vanaspati is stated, without epithets and the like, the meaning is not settled. Therefore the inquiry into the sense of the word Vanaspati has been begun. The teacher Katthakya, the son of Katthaka, says that the sacrificial post is Vanaspati. The verse to be told later makes manifest the meaning sacrificial post for the word Vanaspati.
+
+<!-- P3501914 -->
+Thus the seventeenth section in the eighth chapter of the Nirukta commentary composed by Sri Yaskamuni is concluded.
+
+<!-- P3501915 -->
+Now the eighteenth section (khanda), which is the eighteenth khanda.
+
+**Progress note:** Done through PDF page 271
