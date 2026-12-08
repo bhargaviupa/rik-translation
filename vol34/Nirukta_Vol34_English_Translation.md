@@ -5131,4 +5131,122 @@ Pra abhihvayami sindhum brihatya mahatya manishaya, with the mind's impulse, wit
 <!-- P3401650 -->
 कुशिकस्य सूनुः कुशिको राजा बभूव (*kuśikasya sūnuḥ kuśiko rājā babhūva*) The son of Kushika: Kushika was a king. The sage Vishvamitra has said that he is the son of one named Kushika. This Kushika was a king. In some places the form Kaushika is also used.
 
-**Progress note:** Done through PDF page 299
+<!-- done W0065 (PDF pp. 300-304) -->
+<!-- P3401651 -->
+क्रोशतेः शब्दकर्मणः (*krośateḥ śabdakarmaṇaḥ*) From the root krosh, meaning making sound. क्रंशतेर्वा स्यात् प्रकाशयति कर्मणः साधुविक्रोशयितार्थानामिति वा (*kraṃśatervā syāt prakāśayati karmaṇaḥ sādhuvikrośayitārthānāmiti vā*) Or it may be from kramsh, which has the sense of making manifest; or it means one who well makes known the meanings. The word Kushika may be derived either from the root krosh, meaning to make sound, or from the root kramsh, meaning to make manifest, to shine with fame. Because this king gave wealth and the like in gifts to good people, his fame became manifest, and so the word Kushika [as a name] fits this king. The rivers gave an answer to the prayer of this sage Vishvamitra. That is told next.
+
+<!-- P3401652 -->
+Thus ends the twenty-fifth section (khanda)
+
+<!-- P3401653 -->
+Here ends the twenty-fifth section.
+
+<!-- P3401654 -->
+———
+
+<!-- P3401655 -->
+Now the thirty-sixth section (khanda)
+
+<!-- P3401656 -->
+The twenty-sixth section.
+
+<!-- P3401657 -->
+इंद्रो अस्मा अरदद्वज्रबाहुरपाहन्वृत्रं परिधिं नदीनां (*indro asmā aradadvajrabāhurapāhanvṛtraṃ paridhiṃ nadīnāṃ*) Indra, of the thunderbolt in his arm, dug out for us, and slew Vritra, the encircling barrier of the rivers. देवोऽनयत्सविता सुपाणिस्तस्य वयं प्रसवे याम उर्वीः (*devo 'nayatsavitā supāṇistasya vayaṃ prasave yāma urvīḥ*) The god Savitar, of fair hand, led us; under his impulse we, the broad ones, go. (Rigveda Samhita 3-33-6) इंद्रो अस्मानरद्वज्रबाहू रदतिः ऋतिकर्मापहन् वृत्रं परिधिं नदीनामिति व्याख्यातं (*indro asmānaradvajrabāhū radatiḥ ṛtikarmāpahan vṛtraṃ paridhiṃ nadīnāmiti vyākhyātaṃ*) Indra of the thunderbolt arm dug for us; radati is a verb of going; he slew Vritra, the encircling barrier of the rivers: this has been explained. देवोऽनयत्सविता सुपाणिः कल्याणपाणिः पाणिः पणायतेः पूजाकर्मणः प्रगृह्य पाणी देवान्पूजयंति (*devo 'nayatsavitā supāṇiḥ kalyāṇapāṇiḥ pāṇiḥ paṇāyateḥ pūjākarmaṇaḥ pragṛhya pāṇī devānpūjayanti*) The god Savitar led us; supani means of auspicious hand; pani, hand, is from the root panayati, which means worship; taking up their hands, people worship the gods. तस्य वयं प्रसवे याम उर्वीः (*tasya vayaṃ prasave yāma urvīḥ*) Under his impulse we, the broad ones, go. उर्व्य ऊर्णोतेर्वृणोतेरित्यौर्णवाभः प्रत्याख्यायांतत आशुश्रुवुः (*urvya ūrṇotervṛṇoterityaurṇavābhaḥ pratyākhyāyāntata āśuśruvuḥ*) Urvyah is from the root urnoti, or from vrnoti, says Aurnavabha. After refusing, they finally listened. (26)
+
+<!-- P3401658 -->
+———
+
+<!-- P3401659 -->
+The meaning of the verse beginning Indro asman: O Vishvamitra, Indra, who bears the thunderbolt in his hand, destroyed Vritra, who had stood encircling all around in the form of a cloud as an obstruction to the waters of the rivers, and opened the doors (paths) of our flow. Indra, the impeller of the world, of excellent hand, the shining, made it favourable for our flow. With that abundant water we flow, obedient to the command of that Indra.
+
+<!-- P3401660 -->
+19 इंद्रो अस्मान् अरदद्वज्रबाहुः रदतिः ऋतिकर्मापहन् वृत्रं परिधिं नदीनामिति व्याख्यातं (*indro asmān aradadvajrabāhuḥ radatiḥ ṛtikarmāpahan vṛtraṃ paridhiṃ nadīnāmiti vyākhyātaṃ*) Indra, who holds the thunderbolt in his hand, slew Vritra, who had encircled the clouds, and dug and made channels (ditches) so that it would be convenient for us to flow. The word aradat is derived from the root radati, meaning to dig, to scoop. Indra dug out our beds and made them into channels so that the rivers might flow. This matter was told earlier.
+
+<!-- P3401661 -->
+देवोऽनयत्सविता सुपाणिः कल्याणपाणिः पाणिः पणायतेः पूजाकर्मणः प्रगृह्य पाणी देवान्पूजयंति (*devo 'nayatsavitā supāṇiḥ kalyāṇapāṇiḥ pāṇiḥ paṇāyateḥ pūjākarmaṇaḥ pragṛhya pāṇī devānpūjayanti*) That god Indra, the impeller of the whole world, directing us with his excellent hand, made us flow toward the ocean, our appointed place. Supani, kalyanapani, means one who has an excellent, superior hand. The word pani is derived from the root panayati, which indicates the act of worship. For men join their hands and worship the gods. Therefore the hand is called pani.
+
+<!-- P3401662 -->
+तस्य वयं प्रसवे याम उर्वीः (*tasya vayaṃ prasave yāma urvīḥ*) उर्व्यः ऊर्णोतेर्वृणोतेरित्यौर्णवाभः प्रत्याख्यायांतत आशुश्रुवुः (*urvyaḥ ūrṇotervṛṇoterityaurṇavābhaḥ pratyākhyāyāntata āśuśruvuḥ*) By the impulse of that Indra we shall flow with a broad stream; or we are flowing with abundant water. The word urvyah is derived from the root urnoti, meaning to spread widely. According to the teacher Aurnavabha, the word is derived from the root vrnoti, meaning to cover. After this was said, the rivers accepted the prayer of the sage Vishvamitra.
+
+<!-- P3401663 -->
+Thus ends the twenty-sixth section (khanda)
+
+<!-- P3401664 -->
+Here ends the twenty-sixth section.
+
+<!-- P3401665 -->
+———
+
+<!-- P3401666 -->
+Now the twenty-seventh section (khanda)
+
+<!-- P3401667 -->
+The twenty-seventh section.
+
+<!-- P3401668 -->
+आ ते कारो शृणवामा वचांसि ययाथ दूरादनसा रथेन (*ā te kāro śṛṇavāmā vacāṃsi yayātha dūrādanasā rathena*) O singer, we have heard your words; you have come from afar with a cart and a chariot. नि ते नंसै पीप्यानेव योषा मर्यायेव कन्या शश्वचैते (*ni te naṃsai pīpyāneva yoṣā maryāyeva kanyā śaśvacaite*) I bow down to you, like a woman giving suck, like a maiden to a man. (Rigveda Samhita 3-33-10) आ शृणवाम ते कारोः वचसानि याहि दूरादनसा च रथेन च (*ā śṛṇavāma te kāroḥ vacasāni yāhi dūrādanasā ca rathena ca*) We have heard your words, O singer; you have come from afar with a cart and with a chariot. निन (*nina*) We bow down मामु ते पाययमानेव योषा पुत्रं मर्यायेव कन्या परिष्वजनाय निनमा इति वा (*māmu te pāyayamāneva yoṣā putraṃ maryāyeva kanyā pariṣvajanāya ninamā iti vā*) to you, like a woman giving suck to her son, like a maiden to a man for embracing; thus we bow down. इति वाश्वनामान्युत्तराणि षड्विंशतिस्तेषामष्टावुत्तराणि बहुवदश्वः कस्मादश्नुतेऽध्वानं महाशनो भवतीति वा (*iti vāśvanāmānyuttarāṇi ṣaḍviṃśatisteṣāmaṣṭāvuttarāṇi bahuvadaśvaḥ kasmādaśnute 'dhvānaṃ mahāśano bhavatīti vā*) Next come the twenty-six names of the horse; of them the following eight are like the plural. Why is the horse called ashva? Because it traverses (ashnute) the road; or because it is a great eater. तत्र दधिक्रा इत्येतद्दधत्क्रामतीति वा दधत्क्रंदतीति वा दधदाकारी भवतीतिवा (*tatra dadhikrā ityetaddadhatkrāmatīti vā dadhatkrandatīti vā dadhadākārī bhavatītivā*) Among them, dadhikra: it is so called because it goes (kramati) bearing (dadhat); or because it neighs (krandati) bearing; or because it takes a bearing form. तस्यैषा पद्देवताऽवश्च निगमा भवंति तस्याद्देवतापमुपरिष्टात्रद्व्याख्यास्यामोऽथैतदश्ववत् (*tasyaiṣā paddevatā 'vaśca nigamā bhavanti tasyāddevatāpamupariṣṭātradvyākhyāsyāmo 'thaitadaśvavat*) Of it there are this verse, this deity, and the Vedic passages; we shall explain that later, and now the passage on the horse. (27)
+
+<!-- P3401669 -->
+The meaning of the verse beginning A te karo: O Vishvamitra, the praiser, we have listened to your words of praise. You have come from a very distant region with a cart and with a chariot. As a woman who is a mother bends to give suck to her child, and as a young woman bends to make an embrace convenient for a man, so for you we lower our flow and bow.
+
+<!-- P3401670 -->
+आ ते कारो शृणवामा वचांसि ययाथ दूरादनसा च रथेन च निनमामु ते पाययमानेव योषा पुत्रं मर्यायेव कन्या परिष्वजनाय निगमा इति वा (*ā te kāro śṛṇavāmā vacāṃsi yayātha dūrādanasā ca rathena ca ninamāmu te pāyayamāneva yoṣā putraṃ maryāyeva kanyā pariṣvajanāya nigamā iti vā*) The rivers said this to Vishvamitra: O Vishvamitra who praise us, we have listened to your words. You have come here from a very distant region with your cart and chariot. Therefore, so that you may cross us, the rivers, easily, we shall lower our streams and bow for you, as a woman bends to give suck to her child, or as a newly married maiden bends shyly for the embrace of her husband.
+
+<!-- P3401671 -->
+———
+
+<!-- P3401672 -->
+Now the twenty-six names of the horse
+
+<!-- P3401673 -->
+These twenty-six names are names of horses.
+
+<!-- P3401674 -->
+Now the names of the horse
+
+<!-- P3401675 -->
+(1) अत्यः (*atyaḥ*) (2) हयः (*hayaḥ*) (3) अर्वा (*arvā*) (4) वाजी (*vājī*) (5) सप्तिः (*saptiḥ*) (6) वह्निः (*vahniḥ*) (7) दधिक्राः (*dadhikrāḥ*) (8) दधिक्रावा (*dadhikrāvā*) (9) एतग्वा (*etagvā*) (10) एतशः (*etaśaḥ*) (11) पैद्वः (*paidvaḥ*) (12) पौर्गहः (*paurgahaḥ*) (13) औच्चैःश्रवसः (*auccaiḥśravasaḥ*) (14) तार्क्ष्यः (*tārkṣyaḥ*) (15) आशुः (*āśuḥ*) (16) ब्रध्नः (*bradhnaḥ*) (17) अरुषः (*aruṣaḥ*) (18) मांश्चत्वः (*māṃścatvaḥ*) (19) अव्यथयः (*avyathayaḥ*) (20) श्यैनासः (*śyaināsaḥ*) (21) सुपर्णाः (*suparṇāḥ*) (22) पतंगाः (*pataṅgāḥ*) (23) नरः (*naraḥ*) (24) ह्वार्याणाम् (*hvāryāṇām*) (25) हंसासः (*haṃsāsaḥ*) (26) अश्वाः (*aśvāḥ*) These are the twenty-six names of the horse in this list. इति षड्विंशतिरश्वनामानि (*iti ṣaḍviṃśatiraśvanāmāni*) Thus the twenty-six names of the horse.
+
+<!-- P3401676 -->
+(1) अत्यः (*atyaḥ*) The root अत (*ata*) has the sense सातत्यगमने (*sātatyagamane*) of constant going. By the rule कृत्यल्युटो बहुलम् (*kṛtyalyuṭo bahulam*) (Panini sutra 3-3-113), इति कर्तरि यत् (*iti kartari yat*) the suffix yat is added in the sense of the agent.
+
+<!-- P3401677 -->
+The suffix yat is added to the root at, which gives the meaning of always going. Atya: the horse is that which has constant motion. Or it is formed with the suffix yat as an irregular formation by the rule अघ्न्यादयश्च (*aghnyādayaśca*). By गच्छत्यनेन अश्वारोहा वा (*gacchatyanena aśvārohā vā*) the sense is that the horse-rider goes by means of it. Example:
+
+<!-- P3401678 -->
+वामत्या अपि कर्णे वहस्तु (*vāmatyā api karṇe vahastu*) (Rigveda Samhita 4-1-30-4)
+
+<!-- P3401679 -->
+(2) हयः (*hayaḥ*) The root हय गतिविक्रांते (*haya gativikrānte*) means going and advancing. Because it is read in the pachadi group, the suffix ach is added. हयति इति हयः (*hayati iti hayaḥ*) It is that which always goes on the road. A special gait of horses is called vikramana, striding; horses are those which stride. Examples: हयो न विद्वां अयुजि स्वयं धुरि (*hayo na vidvāṃ ayuji svayaṃ dhuri*) (Rigveda Samhita 4-2-28-1); हयोऽसि (*hayo 'si*) (Ta. Bra. 1-1-2)
+
+<!-- P3401680 -->
+(3) अर्वा (*arvā*) The root is ऋ (*ṛ*) in the sense of going and reaching. By the rule स्नानमुदिप्यर्ति (*snānamudipyarti*) the suffix vanip is added. With that as the cause, guna is applied to the root. It becomes the word ending in n, अर्वन् (*arvan*). In the nominative case the lengthening and the like come, and it becomes अर्वा (*arvā*). It means one that goes on the road, that brings one to the end of the way. Or it means one that depends on others; since it is subject to the rider, it is not independent. Example: द्रून्नो वन्वन् क्रत्वा नार्वा (*drūnno vanvan kratvā nārvā*) (Rigveda Samhita 4-3-14-4)
+
+<!-- P3401681 -->
+(4) वाजी (*vājī*) The root is वज (*vaja*) in the sense of going (गतौ (*gatau*)). When the suffix ghan is added to it, because it has the marker n, the penultimate vowel is lengthened. Vaja means speed. The Nighantu says: रंहस्तरणिः प्रसभो वेगो रपो जवो वाजः (*raṃhastaraṇiḥ prasabho vego rapo javo vājaḥ*). In the rule अजिव्रज्योश्च (*ajivrajyośca*) (Panini sutra 7-3-60) the author of the Nyasa says that the particle cha is stated to include what is not mentioned, so that the prohibition of the change to a velar applies also to the root vaj. Such forms as वाजः (*vājaḥ*) and वाज्यम् (*vājyam*) arise. In the sense of possessing, वाजः अस्य अस्ति (*vājaḥ asya asti*), because the word ends in a, the suffix ini is added by the rule अत इनिठनौ (*ata iniṭhanau*) (Panini sutra 5-2-115); by the rule यस्येति च (*yasyeti ca*) the letter a is dropped. It becomes the word ending in n, वाजिन् (*vājin*). The one that has speed is the horse. Or vaja means food of the nature of an oblation; it means one furnished with food of grain and the like proper to the gods of the horse kind. Or vaji is that which has vejana, trembling. The horse is trembling and makes others tremble. Then it should be understood that the form is made from the root ओविजी भयचलनयोः (*ovijī bhayacalanayoḥ*), meaning fear and shaking. Because it belongs to the prishodara group, the desired form results. Example: विमोचनं वाजिनो रासभस्य (*vimocanaṃ vājino rāsabhasya*) (Rigveda Samhita 3-3-19-5)
+
+<!-- P3401682 -->
+(5) सप्तिः (*saptiḥ*) The root is षप (*ṣapa*) in the sense of समवाये (*samavāye*), union. By the rule धात्वादेः षः सः (*dhātvādeḥ ṣaḥ saḥ*) the initial sh becomes s. By the Bhoja sutra सपिनसिवसिसदिभ्यस्तिप् (*sapinasivasisadibhyastip*) the suffix tip is added. The horse, which comes swiftly and joins in battle, is what the word sapti denotes. Or the root is सृप्लृ (*sṛplṛ*), in the sense of going; when the suffix ti is added to it and guna comes, then by the inclusive word bahula the letter r is dropped. सर्पति इति सप्तिः (*sarpati iti saptiḥ*) It goes on the road. Example:
+
+<!-- P3401683 -->
+जुषाण इंद्र सप्तिभिर्न आगहि (*juṣāṇa indra saptibhirna āgahi*) (Rigveda Samhita 6-1-9-3)
+
+<!-- P3401684 -->
+(6) वह्निः (*vahniḥ*) To the root vah, which has the sense of conveying, the suffix ni is added by the rule वहिश्रिश्रुयुद्रु (*vahiśriśruyudru*) (Unadi 4-51). The horse is that which carries a load. Example:
+
+<!-- P3401685 -->
+ये त्वा वहंति वह्नयः (*ye tvā vahanti vahnayaḥ*) (Rigveda Samhita 1-1-26-6)
+
+<!-- P3401686 -->
+(7) दधिक्राः (*dadhikrāḥ*) तत्र दधिक्रा इत्येतद् दधत् क्रामतीति वा दधत् क्रंदतीति वा दधदाकारी भवतीति वा (*tatra dadhikrā ityetad dadhat krāmatīti vā dadhat krandatīti vā dadhadākārī bhavatīti vā*) Among them, dadhikra: it is so called because it goes bearing; or because it neighs bearing; or because it takes a bearing form. (Nirukta 2-27)
+
+<!-- P3401687 -->
+This is formed from two words. The first word दधत् (*dadhat*) is common. दधत् क्रामति (*dadhat krāmati*) It goes carrying the rider. The root is क्रमु पादविक्षेपे (*kramu pādavikṣepe*), in the sense of stepping. By the rule जनसनखनक्रमगमो विट् (*janasanakhanakramagamo viṭ*) (Panini sutra 3-2-67) the suffix vit is added. When it follows, by the rule विड्वनोरनुनासिकस्यात् (*viḍvanoranunāsikasyāt*) the nasal m of the root becomes a. Since it is read in the prishodara group, the t of dadhat is dropped and the letter a is replaced by i. दधिक्राः (*dadhikrāḥ*) becomes a word ending in a long a. दधत् क्रदंति (*dadhat kradanti*) means that even though it carries a load it neighs joyfully. When dadhat is the preceding word, to the root krad the suffix vich is added by the rule अन्येभ्योऽपि दृश्यंते (*anyebhyo 'pi dṛśyante*). By a reversal, the n of the infix becomes a, and the d is dropped. दधदाकारि भवति (*dadhadākāri bhavati*) When it has taken a load it has the middle part a little bent, the neck raised, the nose a little contracted and the eyes fixed, so that it has a distinctive form. When dadhat is the preceding word, to the root kr the suffix kvip is added; the prefix a changes by reversal to ya. दधिक्राः (*dadhikrāḥ*) is a plural form. Example:
+
+<!-- P3401688 -->
+क्रतुं दधिक्रा आनु संतवीत्वत् (*kratuṃ dadhikrā ānu santavītvat*) (Rigveda Samhita 3-2-14-4)
+
+<!-- P3401689 -->
+(8) दधिक्रावा (*dadhikrāvā*) As before, there are two words here too. The meaning is to be understood as before. By the rule अन्येभ्योऽपि दृश्यंते (*anyebhyo 'pi dṛśyante*) (Panini sutra 3-2-75) only the suffix vanip is different. Example: दधिक्रावेषमूर्जं स्वर्जनत् (*dadhikrāveṣamūrjaṃ svarjanat*) (Rigveda Samhita 3-2-14-2)
+
+**Progress note:** Done through PDF page 304
