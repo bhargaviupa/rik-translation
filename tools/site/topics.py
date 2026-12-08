@@ -128,21 +128,21 @@ FILTER_JS = """
 const q=document.getElementById('tf'),mn=document.getElementById('minor');
 function f(){const v=q.value.toLowerCase().trim(),all=mn?mn.checked:true;let shown=0;
  document.querySelectorAll('[data-k]').forEach(li=>{const ok=(all||li.dataset.m!=='1')&&(!v||li.dataset.k.includes(v));li.hidden=!ok;if(ok)shown++});
- document.querySelectorAll('details.grp').forEach(d=>{const n=[...d.querySelectorAll('[data-k]')].filter(x=>!x.hidden).length;d.hidden=!n;d.querySelector('.gc').textContent='· '+n+' note'+(n==1?'':'s');if(v&&n)d.open=true});
+ document.querySelectorAll('details.grp').forEach(d=>{const n=[...d.querySelectorAll('[data-k]')].filter(x=>!x.hidden).length;d.hidden=!n;const g=d.querySelector('.gc');if(g)g.textContent='· '+n+' note'+(n==1?'':'s');if(v&&n)d.open=true});
  document.getElementById('cnt').textContent=shown.toLocaleString()+' shown'}
 q.oninput=f;if(mn)mn.onchange=f;f();
 """
 
 
 def special_page(out, db, uloc, B):
-    rows = db.execute("select id,vol,mandala,sukta,rk,seq,label,title,en from units where kind='vishesha' and length(en)>=2000 order by seq").fetchall()
+    rows = db.execute("select id,vol,mandala,sukta,rk,seq,label,title,en from units where kind='vishesha' and length(en)>=300 order by seq").fetchall()
     by = defaultdict(list)
     major = minor = 0
     for uid, vol, m, su, rk, seq, label, title, en in rows:
         loc = uloc.get(uid)
         if not loc:
             continue
-        big = len(en) >= 6000
+        big = len(en) >= 3000
         major += big
         minor += not big
         t = clean(title, 120) if title else first_sentence(en)
@@ -181,7 +181,7 @@ def intro_page(out, db, uloc, secs, B):
             continue
         if not chapters or chapters[-1][0] != parts[0]:
             chapters.append([parts[0], sid, []])
-        if len(parts) > 1 and info.get(gt, (0, ""))[0] >= 500:
+        if len(parts) > 1 and info.get(gt, (0, ""))[0] >= 100:
             chapters[-1][2].append((sid, " › ".join(parts[1:]), info[gt][1]))
     total = 0
     for name, sid, subs in chapters:
