@@ -1,0 +1,146 @@
+#!/usr/bin/env python3
+"""Nirukta (Vols 34, 35) translation loop, agent route.  One shared tool for both volumes.
+
+  python3 tools/nk/nk.py plan N [--letters 9000]   build windows (whole paragraphs) from volN/work/scan_pages/*.md -> volN/nk/windows.json
+  python3 tools/nk/nk.py next N                    prepare the next undone window: volN/nk/work/wNNNN/{kn.md,TASK.md}; prints its path
+  python3 tools/nk/nk.py done N WIN [--note T]     gates on WIN/en.md; if all pass: append to the English file, convert ⟦ ⟧, commit, push
+  python3 tools/nk/nk.py audit N                   progress and invariants
+Rules: the translator never types Devanagari/IAST; Sanskrit is copied from kn.md inside ⟦ ⟧ (script converts); numbers as printed."""
+import os, re, sys, json, glob, subprocess
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'rv')); sys.path.insert(0, os.path.join(ROOT, 'publish', 'tools', 'translit'))
+KN = 'ಀ-೿'
+KDIG = str.maketrans('೦೧೨೩೪೫೬೭೮೯', '0123456789')
+END = tuple('.।॥?:”’)]!;')
+
+def paths(n):
+    v = f'vol{n}'; d = os.path.join(ROOT, v)
+    return dict(d=d, pages=os.path.join(d, 'work', 'scan_pages'), nk=os.path.join(d, 'nk'), win=os.path.join(d, 'nk', 'windows.json'),
+                work=os.path.join(d, 'nk', 'work'), en=os.path.join(d, f'Nirukta_Vol{n}_English_Translation.md'), review=os.path.join(d, 'review'))
+
+def read_pages(n):
+    P = paths(n); out = []
+    for f in sorted(glob.glob(os.path.join(P['pages'], 'p*.md'))):
+        pg = int(os.path.basename(f)[1:5]); L = open(f, encoding='utf-8').read().split('\n')
+        head = L[0] if L and not L[0].startswith('<!--') else ''
+        body = '\n'.join(L[1:] if L and (L[0].startswith('<!--') or head) else L)
+        paras = [re.sub(r'\s*\n\s*', ' ', p).strip() for p in re.split(r'\n\s*\n', body) if p.strip()]
+        out.append((pg, head, paras))
+    return out
+
+def plan(n, letters=9000):
+    P = paths(n); os.makedirs(P['nk'], exist_ok=True)
+    paras = []   # [pdf_page, text]
+    for pg, head, ps in read_pages(n):
+        for i, p in enumerate(ps):
+            if i == 0 and paras and not paras[-1][1].rstrip().endswith(END) and not re.match(r'\s*(ಅಥ|ಇತಿ)\b', p):
+                paras[-1][1] += ' ' + p; paras[-1][2] = pg     # sentence continues over the page break
+            else: paras.append([pg, p, pg])
+    wins = []; cur = []; size = 0
+    for k, (pg0, text, pg1) in enumerate(paras, 1):
+        if cur and size + len(text) > letters:
+            wins.append(cur); cur = []; size = 0
+        cur.append({'id': f'P{n}{k:05d}', 'p0': pg0, 'p1': pg1, 'kn': text}); size += len(text)
+    if cur: wins.append(cur)
+    json.dump({'vol': n, 'windows': wins}, open(P['win'], 'w', encoding='utf-8'), ensure_ascii=False)
+    print(f'vol{n}: {len(paras)} paragraphs, {len(wins)} windows (about {letters} letters)')
+
+def state(n):
+    P = paths(n); W = json.load(open(P['win'], encoding='utf-8'))['windows']
+    done = 0
+    if os.path.exists(P['en']):
+        m = re.findall(r'<!-- done W(\d+) -->', open(P['en'], encoding='utf-8').read())
+        done = len(m)
+    return W, done
+
+BRIEF = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'BRIEF.md'), encoding='utf-8').read() if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'BRIEF.md')) else ''
+
+def nxt(n):
+    P = paths(n); W, done = state(n)
+    if done >= len(W): print('ALL DONE'); return
+    w = W[done]; wd = os.path.join(P['work'], f'w{done+1:04d}'); os.makedirs(wd, exist_ok=True)
+    kn = '\n\n'.join(f"[{p['id']}] (PDF p. {p['p0']})\n{p['kn']}" for p in w)
+    open(os.path.join(wd, 'kn.md'), 'w', encoding='utf-8').write(kn + '\n')
+    tail = ''
+    if os.path.exists(P['en']):
+        tail = open(P['en'], encoding='utf-8').read().rstrip().split('\n')
+        tail = '\n'.join([l for l in tail if l.strip() and not l.startswith('**Progress')][-12:])
+    open(os.path.join(wd, 'TASK.md'), 'w', encoding='utf-8').write(
+        f"# Window {done+1} of {len(W)} (vol {n}), {len(w)} paragraphs, PDF pages {w[0]['p0']}-{w[-1]['p1']}\n\n"
+        f"Read tools/nk/BRIEF.md once. Source: `{wd}/kn.md`. Write `{wd}/en.md`, then run\n"
+        f"`python3 tools/nk/nk.py done {n} {wd} --note \"what the window covers\"` until it prints VERIFIED.\n\n"
+        f"## End of what is already translated (context only, do not repeat)\n{tail or '(start of the volume)'}\n\n## kn.md\n\n{kn}\n")
+    print(wd)
+
+def numbers(s): return set(re.findall(r'\d+', s.translate(KDIG)))
+
+def gates(n, wd):
+    W, done = state(n); w = W[done]
+    en = open(os.path.join(wd, 'en.md'), encoding='utf-8').read(); prob = []
+    parts = re.split(r'^\[(P\d+)\]\s*$', en, flags=re.M)
+    got = {parts[i]: parts[i+1].strip() for i in range(1, len(parts), 2)}
+    order = [parts[i] for i in range(1, len(parts), 2)]
+    want = [p['id'] for p in w]
+    if order != want: prob.append(f'ids differ: missing {sorted(set(want)-set(order))[:5]}, extra {sorted(set(order)-set(want))[:5]}, or out of order/doubled')
+    for p in w:
+        t = got.get(p['id'], ''); i = p['id']
+        if not t: prob.append(f'{i}: empty'); continue
+        for seg in re.findall(r'⟦([^⟧]*)⟧', t):
+            if seg.strip() and seg.strip() not in p['kn']: prob.append(f'{i}: ⟦{seg[:30]}⟧ not in kn.md'); break
+        if t.count('⟦') != t.count('⟧'): prob.append(f'{i}: unbalanced ⟦ ⟧')
+        outside = re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*\{[^}]*\}', '', t)
+        if re.search(r'[ऀ-ॿ]', outside): prob.append(f'{i}: Devanagari typed')
+        if re.search(r'[' + KN + ']', outside): prob.append(f'{i}: Kannada letters outside ⟦ ⟧')
+        if re.search(r'[āīūṛṝḷṅñṭḍṇśṣḥṃ]', outside.replace('**NOTE**','')): prob.append(f'{i}: IAST typed')
+        if re.search(r'(?i)as supplied|as printed|\bsic\b|\[\?\]|translator'?s? note|note by the translator|in the print', outside): prob.append(f'{i}: remark')
+        bad = numbers(re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*\{[^}]*\}', '', t)) - numbers(p['kn'])
+        if bad: prob.append(f'{i}: number(s) {sorted(bad)[:4]} not in the Kannada')
+        r = len(t) / max(1, len(re.findall('[' + KN + ']', p['kn'])))
+        if len(p['kn']) > 150 and r < 0.25: prob.append(f'{i}: English very short for its Kannada ({len(t)} vs {len(p["kn"])})')
+    return w, got, prob
+
+def convert_seg(m):
+    import convert, add_iast
+    d = convert.kn2deva(m.group(1).strip()); return f'{d} (*{add_iast.deva_to_iast(d)}*)'
+
+def done(n, wd, note=''):
+    P = paths(n); w, got, prob = gates(n, wd)
+    notes = []
+    if prob:
+        print('FAIL'); [print(' -', x) for x in prob[:30]]; sys.exit(1)
+    k = state(n)[1] + 1
+    out = [f"\n<!-- done W{k:04d} (PDF pp. {w[0]['p0']}-{w[-1]['p1']}) -->"]
+    for p in w:
+        t = got[p['id']]
+        for q in re.findall(r'\*\*NOTE\*\*\{([^}]*)\}', t): notes.append((p['id'], q))
+        t = re.sub(r'\*\*NOTE\*\*\{[^}]*\}', '**NOTE**', t)
+        t = re.sub(r'⟦([^⟧]*)⟧', convert_seg, t)
+        out.append(f'\n{t}\n')
+    txt = open(P['en'], encoding='utf-8').read() if os.path.exists(P['en']) else f'# Nirukta, Vol {n}: English translation\n'
+    txt = re.sub(r'\n\*\*Progress note:\*\*.*\n?$', '\n', txt).rstrip('\n') + '\n' + ''.join(out)
+    txt += f"\n**Progress note:** Done through PDF page {w[-1]['p1']}\n"
+    open(P['en'], 'w', encoding='utf-8').write(txt)
+    if notes:
+        os.makedirs(P['review'], exist_ok=True)
+        with open(os.path.join(P['review'], 'notes.tsv'), 'a', encoding='utf-8') as f:
+            for i, q in notes: f.write(f'{i}\t{q}\n')
+    subprocess.run(['git', 'add', '-f', P['en'], P['review'], wd], cwd=ROOT)
+    subprocess.run(['git', 'commit', '-qm', f"Nirukta Vol {n}: window {k} (PDF pp. {w[0]['p0']}-{w[-1]['p1']}) {note}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01CtcBQU9fhhWSHdfh1kPHLv"], cwd=ROOT)
+    r = subprocess.run(['git', 'push', '-q', 'origin', 'HEAD'], cwd=ROOT, capture_output=True, text=True)
+    print('VERIFIED' if r.returncode == 0 else 'PUSH FAILED ' + r.stderr[-200:], f'window {k}')
+
+def audit(n):
+    P = paths(n); W, d = state(n); print(f'vol{n}: {d}/{len(W)} windows done')
+    if os.path.exists(P['en']):
+        t = open(P['en'], encoding='utf-8').read()
+        print('progress note lines:', t.count('**Progress note:**'), '(must be 1)')
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    if len(a) < 2: sys.exit(__doc__)
+    c, n = a[0], int(a[1])
+    if c == 'plan': plan(n, int(a[a.index('--letters')+1]) if '--letters' in a else 9000)
+    elif c == 'next': nxt(n)
+    elif c == 'done': done(n, a[2], a[a.index('--note')+1] if '--note' in a else '')
+    elif c == 'audit': audit(n)
+    else: sys.exit(__doc__)
