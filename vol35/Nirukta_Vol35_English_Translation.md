@@ -3751,4 +3751,110 @@ It can be stated with certainty that the praise recited in the hymn and the offe
 <!-- P3501239 -->
 अपि वा विश्वासर एव स्यात् प्रत्यृतः सर्वाणि भूतानि तस्य वैश्वानरः । (*api vā viśvāsara eva syāt pratyṛtaḥ sarvāṇi bhūtāni tasya vaiśvānaraḥ |*) Or it may be Vishvanara himself, who has entered all beings; of him is Vaishvanara. (Ni. 7-21) As in the explanation of the authors of the Nirukta, that he pervades everywhere and is within all beings, this story makes known the nature of Vishvanara, the inner controller of all.
 
-**Progress note:** Done through PDF page 168
+<!-- done W0035 (PDF pp. 168-172) -->
+<!-- P3501240 -->
+Satyayajna Paulushi, Mahashala Jabala, Budila Ashvatarashvi, Indradyumna Bhallaveya and Jana Sharkarakshya gathered together in the house of Aruna Aupaveshi and all discussed together in order to know the nature of the वैश्वानराग्निय (*vaiśvānarāgniya*) Vaishvanara fire; but they did not reach a settled understanding, and a difference of opinion arose among them, a disagreement. (1) Then all of them went together to Ashvapati Kaikeya, who knew the nature of the Vaishvanara fire completely. He honoured all these guests who had come to him by giving them separate lodgings, personal honours and thousands of drinks. Next morning, still holding their differences of opinion, they took fuel sticks in their hands and made the request: we wish to become your pupils. (2) Then he asked them in astonishment: you are all sons of men perfect in all the sciences and you have studied yourselves; why have you come to me to be pupils? They replied: you know the nature of the Vaishvanara fire well; teach us also its secret. He said: I know that secret and I shall teach it to you; offer fuel sticks to the fire, and from today you are my pupils. (3) Then he asked Aruna Aupaveshi: O Gautama, as you know it, who is Vaishvanara? He said: the earth is Vaishvanara. Then the king said: yes, that is Vaishvanara, the support of all. Because you know this secret you are firmly established with cattle, sons and the rest. One who knows this conquers death and obtains a full span of life. But in truth these are only the feet of Vaishvanara. If you had not come here (to learn the full nature of Vaishvanara) your feet would have become loose and wasted away, or would not have come within your sight. (4) Next he asked Satyayajna Paulushi: O one of the ancient line, who do you know Vaishvanara to be? He answered that the waters are Vaishvanara. The king approved this too and said: that is the wealth of Vaishvanara. Because you know the nature of that wealth, you are rich and have reached a high position. One who knows it certainly conquers death and obtains a full span of life. But this is only the inner treasury of Vaishvanara. If you had not come here your treasury would have been useless, or would not have come within your sight. (5) Then he asked Mahashala Jabala: O descendant of Upamanyu, who do you know Vaishvanara to be? When he answered that it is space, the king accepted that too and said that it is the abundance (prosperity) of Vaishvanara, and that because he knew this he had abundance of cattle, sons and the rest. One who knows this conquers death and obtains a full span of life. But this is only the principal trunk of Vaishvanara; if you had not come here the chief principle of your body would have been useless, or you would not have known it. (6) Again he asked Budila Ashvatarashvi: O descendant of Vyaghrapad, who do you know Vaishvanara to be? He said that Vayu is Vaishvanara. The royal sage accepted that too and said: Vayu is the variety of paths of Vaishvanara. Because you know this, chariots that travel on many paths follow you. One who knows this certainly conquers death and obtains a full span of life. But this is only the breath of Vaishvanara. If you had not come to me your breath too would have been useless to you, or you would have had no awareness of it. (7) Then he asked Indradyumna Bhallaveya who he knew Vaishvanara to be. He said that the Aditya is Vaishvanara. The king approved this too and said: truly, the radiance of Soma is Vaishvanara. Because you know this, in your house there is never an absence of soma juice and of its cooking. One who knows this conquers death and obtains a full span of life. But this is only the eye of Vaishvanara. If you had not come to me your eye too would have been useless, or you would have had no awareness of it. (8) Then he asked Jana Sharkarakshya: O son of Sayavasa, who do you know Vaishvanara to be? He said it is the atmosphere. Approving that too the king said: the atmosphere is the most excellent part of Vaishvanara. Because you know this you are the most excellent among those equal to you. One who knows this conquers death and obtains a full span of life. But this is only the head of Vaishvanara. If you had not come to me your head too would have been useless, or you would have had no knowledge of it. (9) At the end, addressing all of them together, he said: each of you has grasped a different part of Vaishvanara, and therefore you eat different food. Since these deities well known to you are only of the extent of a span (Measure of a span), I shall explain to you the deities so that they are for you only of the extent of a span. (10) At the end, pointing to the head, he said that this is the radiant soma part of Vaishvanara; pointing to the nose, that it is the variety of paths of Vaishvanara; pointing to space, that it is the abundant Vaishvanara; pointing to the mouth water, that it is the wealth of Vaishvanara; and pointing to the chin, that it is the support of Vaishvanara. He explained that this Vaishvanara fire is none other than the best of men; that one who knows this Vaishvanara fire, who has the form of a person and is established within the person, conquers death and obtains a full span of life; and that no trouble ever comes to one who always praises him. (11)
+
+<!-- P3501241 -->
+(Sha. Bra. 10, 6-1-1 to 11)
+
+<!-- P3501242 -->
+In this way, the method of explaining the nature of the Vaishvanara fire, showing the relation between the performance of rites and the gaining of spiritual knowledge, can be seen also in the Upanishads beginning with the Chandogya. In the Chandogya Upanishad (5-11 to 5-18) the story connected with the Vaishvanara fire is told just as in the Shatapatha Brahmana. But there are some differences here and there in the names and in the explanation. Even so, Ashvapati Kaikeya, having learned the views of all the sages who came to him for instruction and having approved them all, finally explained that all of them are different parts of the Vaishvanara fire, that the harmony of all those parts is gathered together in the complete Vaishvanara, and the all-sided nature of Vaishvanara, just as in the Shatapatha Brahmana.
+
+<!-- P3501243 -->
+तस्य ह वा एतस्यात्मनो वैश्वानरस्य मूर्धैव सुतेजाश्चक्षुर्विश्वरूपः प्राणः पृथग्वर्त्मात्मा संदेहो बहुलो बस्तिरेव रयिः पृथिव्येव पादावुर एव वेदिर्लोमानि बर्हिर्हृदयं गार्हपत्यो मनोऽन्वाहार्य पचन आस्यमाहवनीयः ‖ (*tasya ha vā etasyātmano vaiśvānarasya mūrdhaiva sutejāścakṣurviśvarūpaḥ prāṇaḥ pṛthagvartmātmā sandeho bahulo bastireva rayiḥ pṛthivyeva pādāvura eva vedirlomāni barhirhṛdayaṃ gārhapatyo mano 'nvāhārya pacana āsyamāhavanīyaḥ ‖*) Of this Vaishvanara self, the head is Sutejas, the eye is Vishvarupa, the breath is Prthagvartman, the body is Bahula, the bladder is Rayi, the earth is the feet, the chest is the altar, the hair is the sacred grass, the heart is the Garhapatya fire, the mind is the Anvaharyapachana fire, and the mouth is the Ahavaniya fire.
+
+<!-- P3501244 -->
+(Chandogya Upanishad 5-18-2)
+
+<!-- P3501245 -->
+This atmosphere that shines so brightly is the head of this Vaishvanara, the self of the universe; this Aditya of all forms is his eye; Vayu, who has a variety of paths, is his breath; the extended space is his body; the wealth of water is his inner treasury; the earth, the support of all, is his feet; the sacrificial altar is his chest. The sacred grass is his hair, the Garhapatya fire is his heart, the Anvaharyapachana fire is his mind, and the Ahavaniya fire is his mouth.
+
+<!-- P3501246 -->
+स य इदमविद्वानग्निहोत्रं जुहोति यथांगारानपोह्य भस्मनि जुहुयात्तादृक्तत्स्यात् । (*sa ya idamavidvānagnihotraṃ juhoti yathāṅgārānapohya bhasmani juhuyāttādṛktatsyāt |*) He who, not knowing this, offers the agnihotra, would be like one who, removing the live coals, offers into ashes.
+
+<!-- P3501247 -->
+(Chha. Upa. 5-24-1)
+
+<!-- P3501248 -->
+It shows the need of knowledge: one who performs the agnihotra without knowing the nature of this Vaishvanara fire is as one who makes an offering in ashes with no fire.
+
+<!-- P3501249 -->
+अथ य एतदेवं विद्वानग्निहोत्रं जुहोति तस्य सर्वेषु लोकेषु सर्वेषु भूतेषु सर्वेष्वात्मसु हुतं भवति । (*atha ya etadevaṃ vidvānagnihotraṃ juhoti tasya sarveṣu lokeṣu sarveṣu bhūteṣu sarveṣvātmasu hutaṃ bhavati |*) Now he who, knowing this thus, offers the agnihotra, his offering is made in all worlds, in all beings, in all selves.
+
+<!-- P3501250 -->
+(Chha. Upa. 5-24-2)
+
+<!-- P3501251 -->
+One who, knowing the greatness of this Vaishvanara fire, the self of the universe, performs the agnihotra has offered as it were in all worlds, in all beings and in all selves. Thus the all-pervading nature of the Vaishvanara fire is shown.
+
+<!-- P3501252 -->
+अपि वा विश्वानर एव स्यात् प्रत्यृतः सर्वाणि भूतानि तस्य वैश्वानरः । (*api vā viśvānara eva syāt pratyṛtaḥ sarvāṇi bhūtāni tasya vaiśvānaraḥ |*) Or it may be Vishvanara himself, who has entered all beings; of him is Vaishvanara.
+
+<!-- P3501253 -->
+(Ni. 7-21)
+
+<!-- P3501254 -->
+The explanation of the authors of the Nirukta quoted above also rests on all these scriptural sentences. Following this explanation, Shankaracharya too,
+
+<!-- P3501255 -->
+विश्वान्नरान्नयति पुण्यपापानुरूपां गतिं सर्वात्मैष ईश्वरो वैश्वानरो (*viśvānnarānnayati puṇyapāpānurūpāṃ gatiṃ sarvātmaiṣa īśvaro vaiśvānaro*) He leads all men to the course that suits their merit and sin; this lord, the self of all, is Vaishvanara. **NOTE** नर एव वा सर्वात्मत्वात् (*nara eva vā sarvātmatvāt*) Or he is the man himself, because he is the self of all. विश्वैर्वा नरैः प्रत्यगात्मतया प्रविभज्य नीयेत इति वैश्वानरस्तमेवमुपास्ते । (*viśvairvā naraiḥ pratyagātmatayā pravibhajya nīyeta iti vaiśvānarastamevamupāste |*) Or he is led by all men, divided as the inner self, and so he is Vaishvanara; him one worships thus. .... वैश्वानरवित्सर्वात्मा सनन्नमत्ति । (*vaiśvānaravitsarvātmā sanannamatti |*) One who knows Vaishvanara, being the self of all, eats food.
+
+<!-- P3501256 -->
+(Chandogya Upanishad Bhashya 5-18-1)
+
+<!-- P3501257 -->
+In this way he has explained the nature of Vaishvanara, the self of the universe, just as in the explanation of the authors of the Nirukta.
+
+<!-- P3501258 -->
+अभिश्रीः (*abhiśrīḥ*) Abhishri is अभिश्रयणीयः (*abhiśrayaṇīyaḥ*) one to be resorted to (Ni. 7-22). It means one who is worshipful and a refuge. For the reasons explained above, Vaishvanara is the refuge of all the worlds, a worshipful support or shelter; in this sense this epithet is chiefly used. The meaning is: great, being the support of all the worlds.
+
+<!-- P3501259 -->
+एनी त एते बृहती आभिश्रिया हिरण्मयी वक्षरी बर्हिराशाते । (*enī ta ete bṛhatī ābhiśriyā hiraṇmayī vakṣarī barhirāśāte |*) These two great, golden, refuge-giving streams sit upon the sacred grass.
+
+<!-- P3501260 -->
+(Rigveda Samhita 1-142-6)
+
+<!-- P3501261 -->
+घृतवती भुवनानामभिश्रियोर्वी पृथ्वी मधुदुघे सुपेशसा । (*ghṛtavatī bhuvanānāmabhiśriyorvī pṛthvī madhudughe supeśasā |*) The two rich in ghee, the refuge of the worlds, the wide earth and heaven, milking sweetness, well formed.
+
+<!-- P3501262 -->
+(Rigveda Samhita 6-70-1)
+
+<!-- P3501263 -->
+प्रत्नं होतारमीड्यं जुष्टमग्निं कविक्रतुं । (*pratnaṃ hotāramīḍyaṃ juṣṭamagniṃ kavikratuṃ |*) Agni, the ancient priest, worthy of praise, beloved, wise in will. अध्वराणामभिश्रियं । (*adhvarāṇāmabhiśriyaṃ |*) The refuge of the rites.
+
+<!-- P3501264 -->
+(Rigveda Samhita 8-44-2)
+
+<!-- P3501265 -->
+विराण्मित्रावरुणयोरभिश्रीरिंद्रस्य त्रिष्टुबिह भागो अह्नः । (*virāṇmitrāvaruṇayorabhiśrīrindrasya triṣṭubiha bhāgo ahnaḥ |*) The Virat metre is the refuge of Mitra and Varuna; the Trishtubh is Indra's share of the day here.
+
+<!-- P3501266 -->
+(Rigveda Samhita 10-130-5)
+
+<!-- P3501267 -->
+In all such contexts the epithet abhishri means worthy of reverence, worthy of praise; here too it conveys the greatness of Vaishvanara as a worshipful refuge.
+
+<!-- P3501268 -->
+विचष्टे (*vicaṣṭe*) Vichashte. Since चिक्यत् (*cikyat*), चाकनत् (*cākanat*) and आचष्टे (*ācaṣṭe*) and others are read among the names of the act of seeing (Ni. 3-13), vichashte means he sees. Even though he is born on earth,
+
+<!-- P3501269 -->
+जाते आपृणो भुवनानि रोदसी अग्ने ता विश्वा परिभूरसि त्मना । (*jāte āpṛṇo bhuvanāni rodasī agne tā viśvā paribhūrasi tmanā |*) When born you filled the worlds, heaven and earth; O Agni, all these you surround by yourself.
+
+<!-- P3501270 -->
+(Rigveda Samhita 3-3-10)
+
+<!-- P3501271 -->
+As this describes, because he pervades all the worlds, heaven, earth and the rest, the meaning is that everything comes within his sight. Since he is lord of all the worlds, and since the welfare of the world must come only through his grace, वैशानरस्य सुमतौ स्याम (*vaiśānarasya sumatau syāma*) may we be in the good favour of Vaishvanara; that is, वयं वैश्वानरस्य कल्याण्यां मतौ स्याम (*vayaṃ vaiśvānarasya kalyāṇyāṃ matau syāma*) may we be in the auspicious favour of Vaishvanara (Ni. 7-23); the chief purport is: let us be worthy to keep his favour, which brings welfare.
+
+<!-- P3501272 -->
+In this way the twenty-second section in the seventh chapter of the Nirukta commentary composed by the sage Yaska has come to an end.
+
+<!-- P3501273 -->
+अथ त्रयोविंशतिः खंडः (*atha trayoviṃśatiḥ khaṇḍaḥ*) Now the twenty-third section.
+
+<!-- P3501274 -->
+The twenty-third section.
+
+**Progress note:** Done through PDF page 172
