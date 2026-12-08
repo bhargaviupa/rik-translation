@@ -1297,4 +1297,80 @@ The compound called karmadharaya, because it is made of two words that have the 
 <!-- P3400385 -->
 दंड्यः पुरुषो (*daṇḍyaḥ puruṣo*) "A man liable to the staff", दंडमर्हतीति वा दंडेन संपद्यत इति वा (*daṇḍamarhatīti vā daṇḍena sampadyata iti vā*) either because he deserves the staff or because he is accomplished with the staff. दंडो ददतेः धारयतिकर्मणः (*daṇḍo dadateḥ dhārayatikarmaṇaḥ*) Danda (staff) is from the root dadati, in the sense of holding. अक्रूरो ददते मणिं (*akrūro dadate maṇiṃ*) "The gentle one gives a jewel": so they also say. दमनादित्यौ पमन्यवः (*damanādityau pamanyavaḥ*) The Apamanyavas say it is from damana (taming). दंडमस्या कर्षतेति गर्हायां (*daṇḍamasyā karṣateti garhāyāṃ*) In reproach: "he draws the staff towards him".
 
-**Progress note:** Done through PDF page 120
+<!-- done W0026 (PDF pp. 120-125) -->
+<!-- P3400386 -->
+The example of a word of one member with a taddhita affix is the word दंड्य (*daṇḍya*). This word दंड्य (*daṇḍya*) has the taddhita affix come upon the word दंड (*daṇḍa*), and its meaning should be understood as a man who has the staff, or one who deserves punishment. Since one must first understand the meaning of the taddhita affix and afterwards the meaning of the word, the analytical sentence दंडमर्हति इति दंड्यः (*daṇḍamarhati iti daṇḍyaḥ*) ("he who deserves the staff is dandya") is to be understood. From this the meaning is to be understood: one who deserves this punishment is one who has committed some offence. The meaning of the affix having been explained as stated before, it is explained that the meaning of the word दंड (*daṇḍa*), since the affix has come upon the root दद (*dada*), gives the sense धार्यते (*dhāryate*) ("is held"). धार्यते ह्येषो हि अपराधे राजभिः (*dhāryate hyeṣo hi aparādhe rājabhiḥ*): when a fault is found by the kings, punishment is imposed; this is the explanation of the word danda.
+
+<!-- P3400387 -->
+The root दद (*dada*) is used in some places in the sense of "to wear, to hold". The Vedic usage is exemplified in the mantra विश्वेदेवाः (*viśvedevāḥ*). In worldly usage, in अक्रूरो ददते मणिं (*akrūro dadate maṇiṃ*) ("Akrura bears the jewel"), the usage is an example in which Akrura, being the chief of the Vrishnis and Andhakas, wears the jewel called Syamantaka on his crown.
+
+<!-- P3400388 -->
+The teacher called Aupamanyu says that the word दंड (*daṇḍa*) in usage has the meaning "keeping under control". Since in worldly usage kings keep a mischievous man under control, the usage in the world is that mischievous people must be kept under restraint. The use of the word danda is stated in the sense of "reproach". The example is दंडमस्याप कर्पतसभासदः (*daṇḍamasyāpa karpatasabhāsadaḥ*); the meaning of this sentence is: "make him undergo the punishment given to this man". In it the word danda, according to this teacher's opinion, is used in the sense of reproach. This is an example of a taddhita affix.
+
+<!-- P3400389 -->
+कक्ष्या रज्जुरश्वस्य (*kakṣyā rajjuraśvasya*) Kakshya is the rope of the horse. कक्षं सेवते (*kakṣaṃ sevate*) It serves the flank. कक्षो गाहतेः (*kakṣo gāhateḥ*) Kaksha is from the root gah. क्स इति नामकरणः (*ksa iti nāmakaraṇaḥ*) "ksa" is a name-giving syllable. ख्यातेर्वानर्थकोऽभ्यासः (*khyātervānarthako 'bhyāsaḥ*) Or it is from the root khya, the reduplication being without meaning. किमस्मै ख्यानमिति (*kimasmai khyānamiti*) "What is the fame (or mark) for him?" कषतेर्वा (*kaṣatervā*) Or from the root kash. तत्सामान्यान् मनुष्य कक्षो बाहुमूलसामान्यादश्वस्य (*tatsāmānyān manuṣya kakṣo bāhumūlasāmānyādaśvasya*) By that similarity, the human armpit is called kaksha, because of its likeness to the root of the horse's foreleg.
+
+<!-- P3400390 -->
+Here another example is given concerning taddhita affixes. The word कक्ष्या (*kakṣyā*) is used in the sense of the rope tied to a horse. कक्षं सेवते (*kakṣaṃ sevate*): "it is related to the armpit", and the taddhita affix has come also in the sense "that which is in the armpit". The word कक्ष (*kakṣa*), formed from the root गाहूनॆलोडनॆ (*gāhūnèloḍanè*) (to plunge, to stir), is used in worldly usage in the sense of the root of the arm, which gives the main strength for churning curds and the like. In accordance with this, from the letters k and s joined, the letter ksha has come. In the same way the letter changes in the respective examples are to be worked out.
+
+<!-- P3400391 -->
+On the root ख्या (*khyā*) (to tell, to be known), in the sense "to make visible" (ख्याप्रकतमे (*khyāprakatame*)), reduplication comes and it becomes कख्यः (*kakhyaḥ*) and afterwards the word कक्ष (*kakṣa*). In this example, since the first letter k has the meaning of hiding or being concealed, the meaning is stated as kaksha, the armpit. It is explained here by this process that the kaksha is a part of the body that is not to be shown to others.
+
+<!-- P3400392 -->
+कषतेर्व (*kaṣaterva*): the word kaksha is formed from the root कष (*kaṣa*) (to scratch). Because this region always sweats a great deal, itching arises there. Because it must therefore be scratched with the nail, this region is called kaksha. Thus the word kaksha, formed by three kinds of process, is used of the human armpit as it is generally used of the armpit of a woman. Following the same principle, the region of the root of the arm in the horse too is called by the word kaksha here.
+
+<!-- P3400393 -->
+When taddhita affixes are upon the respective words, the respective meanings must be explained. In saying so, there is no rule that the meaning of the words must be stated first and afterwards the meaning of the respective affixes.
+
+<!-- P3400394 -->
+Some teachers say that even where there is a compound there is no order of before and after (of base and affix) in the explanation of meaning. The principle of explaining the meaning of the first word first is good.
+
+<!-- P3400395 -->
+Thus ends the second section in the second chapter. Here the second section is concluded.
+
+<!-- P3400396 -->
+Now the third section in the second chapter. The third section in the second chapter.
+
+<!-- P3400397 -->
+राज्ञः पुरुषो राजपुरुषो राजा राजतेः (*rājñaḥ puruṣo rājapuruṣo rājā rājateḥ*) "The man of the king" is rajapurusha; raja (king) is from the root raj (to shine). पुरुषः पुरिषादः पुरिशयः पूरयतेर्वा पूरयत्यंतरित्यंतरपुरुषमभिप्रेत्य (*puruṣaḥ puriṣādaḥ puriśayaḥ pūrayatervā pūrayatyantarityantarapuruṣamabhipretya*) Purusha is "one who dwells in the body" (purishada), "one who lies in the body" (purishaya), or from the root pur (to fill): "he fills the interior", with reference to the inner person. यस्मात्परं नापरमस्ति किंचिद्यस्मान्नाणीयो न ज्यायो (*yasmātparaṃ nāparamasti kiñcidyasmānnāṇīyo na jyāyo*)स्ति किंचित् (*sti kiñcit*) "Than whom there is nothing higher, than whom there is nothing smaller or greater". वृक्ष इव स्तब्धो दिवि तिष्ठत्येकस्तेनेदं पूर्णं पुरुषेण सर्वमित्यपि निगमो भवति (*vṛkṣa iva stabdho divi tiṣṭhatyekastenedaṃ pūrṇaṃ puruṣeṇa sarvamityapi nigamo bhavati*) "Like a tree, still, he stands alone in the sky; by that Purusha all this is filled": such is also the Vedic text. विश्वकद्राकर्षो वीति चकद्र इति स्वगतौ भास्यते (*viśvakadrākarṣo vīti cakadra iti svagatau bhāsyate*) "Vishvakadra-karsha": "vi" and "chakadra" are spoken in the sense of going about on one's own. द्रातीति गतिकुत्सना (*drātīti gatikutsanā*) "Drati" means contemptible going. कद्रातीति द्रातिकुत्सना (*kadrātīti drātikutsanā*) "Kadrati" means contemptible running. चकद्राति कद्रातीति सतोऽनर्थकोऽभ्यासस्तदस्मिन्नस्तीतिविश्वकद्रः (*cakadrāti kadrātīti sato 'narthako 'bhyāsastadasminnastītiviśvakadraḥ*) "Chakadrati" is "kadrati", the reduplication being without meaning; "that is in him" "That is in him": thus vishvakadra. कल्याणवर्ण रूपः कल्याणवर्णस्यैवास्यरूपं (*kalyāṇavarṇa rūpaḥ kalyāṇavarṇasyaivāsyarūpaṃ*) Kalyanavarnarupa: his form is the form of the lovely colour. कल्याणं कमनीयं भवति वर्णो वृणोतेरूपं रोचतेरेवं तद्धितसमासान्निर्ब्रूयान्नैकपदानि निर्ब्रूयान्ना वैयाकरणाय (*kalyāṇaṃ kamanīyaṃ bhavati varṇo vṛṇoterūpaṃ rocaterevaṃ taddhitasamāsānnirbrūyānnaikapadāni nirbrūyānnā vaiyākaraṇāya*) Kalyana is lovely; varna is from the root vri; rupa is from the root ruch (to shine). In this way he should explain taddhita words and compounds; he should not explain single words, nor to a grammarian, नानुपसन्नाया निदंविदे वा (*nānupasannāyā nidaṃvide vā*) nor to one who has not approached as a pupil, nor to one who does not know this. नित्यं ह्यविज्ञातुर्विज्ञानेऽसूयोपसन्नाय तु निर्ब्रूयाद्योवालंविज्ञातुं स्यान्मेधाविने तपस्विने वा (*nityaṃ hyavijñāturvijñāne 'sūyopasannāya tu nirbrūyādyovālaṃvijñātuṃ syānmedhāvine tapasvine vā*) For there is always resentment in the understanding of one who does not understand; but he should explain to one who has approached as a pupil, who is able to understand, who is intelligent or devoted to austerity. (3)
+
+<!-- P3400398 -->
+राज्ञः पुरुषो राजपुरुषः राजा राजतेः (*rājñaḥ puruṣo rājapuruṣaḥ rājā rājateḥ*) "The man of the king" is rajapurusha; raja is from the root raj. पुरुषः पुरिषादः पुरिशयः पूरयतेर्वा पूरयत्यंतरित्यंतरपुरुषमभिप्रेत्य (*puruṣaḥ puriṣādaḥ puriśayaḥ pūrayatervā pūrayatyantarityantarapuruṣamabhipretya*) Purusha is "one who dwells in the body", "one who lies in the body", or from the root pur (to fill): "he fills the interior", with reference to the inner person.
+
+<!-- P3400399 -->
+यस्मात्परं ना परमस्ति किंचिद्यस्मान्नाणीयो न ज्यायोस्ति किञ्चित् (*yasmātparaṃ nā paramasti kiñcidyasmānnāṇīyo na jyāyosti kiñcit*) "Than whom there is nothing higher, than whom there is nothing smaller or greater." वृक्ष इव स्तब्धो दिवि तिष्ठत्येकस्तेनेदं पूर्णं पुरुषेण सर्वं इत्यपि निगमो भवति (*vṛkṣa iva stabdho divi tiṣṭhatyekastenedaṃ pūrṇaṃ puruṣeṇa sarvaṃ ityapi nigamo bhavati*) "Like a tree, still, he stands alone in the sky; by that Purusha all this is filled": such is also the Vedic text.
+
+<!-- P3400400 -->
+For compound words, the example showing that the meaning of the words is first explained and afterwards the meaning of the compound is राज पुरुषः (*rāja puruṣaḥ*). The meaning of this compound word is a man related to the king. The two words raja and purusha are joined in this compound. The analytical sentence is राज्ञः पुरुषः (*rājñaḥ puruṣaḥ*). The form राज्ञः (*rājñaḥ*) is the genitive case of the word rajan. This genitive has come in the sense of relation. This relation shows ownership between the thing called king and the thing called man. Likewise the word shows the sense of master or lord over all things. Hence the word rajapurusha does not convey the meaning "master" but conveys the meaning "concerning the man", that is, it says that this man is related to the king. In the same way the word purusha separates the king from other things and joins him to the meaning of the word purusha. The meanings of these two words fit together and give one meaning as a whole. If one says "let the rajapurusha be brought", one who knows the meaning of this sentence does not bring the king. He does not bring the king and the man separately. But he fetches the man who knows the king, to whom he is related, as his master. The meaning of the compound is thus to be explained. In the same way, in the respective compound words one must explain the relation of qualifier and qualified and also the principal meaning arising from that relation.
+
+<!-- P3400401 -->
+After the meaning of the compound word rajapurusha has been explained, the meaning of each of the two words in the analytical sentence is now explained separately. From the root राजृदीप्तौ (*rājṛdīptau*) (raj, to shine), the meaning of rajapurusha, "he shines in this world by a share of the five guardians of the world", is explained by the sentence राजा राजतीति (*rājā rājatīti*) ("the king shines").
+
+<!-- P3400402 -->
+The word पूः (*pūḥ*) means body or intellect. The word purusha is explained as the one who is the support for experiencing the body and the things that are objects of the intellect. Or it is said to mean one who is happy, having great trust in both body and intellect. "Purusha" is explained in this sense. Or the word purusha is also said to mean one who fills or pervades this whole world with his greatness. The mantra that states this meaning of the word purusha, पूरयते इदं जगत् (*pūrayate idaṃ jagat*) ("he fills this world"), is given as an example: यस्मात्परं नापरमस्ति (*yasmātparaṃ nāparamasti*) ("than whom there is nothing higher").
+
+<!-- P3400403 -->
+विश्वकद्राकर्ष (*viśvakadrākarṣa*) वीति चकद्र इति स्वगत्रौ भाष्यते (*vīti cakadra iti svagatrau bhāṣyate*) "Vishvakadrakarsha": "vi" and "chakadra" are spoken in the sense of going about on one's own. द्रातीति गतिकुत्सना (*drātīti gatikutsanā*) "Drati" means contemptible going. कद्रातीति द्रातिकुत्सना (*kadrātīti drātikutsanā*) "Kadrati" means contemptible running. चकद्राति कद्रातीति सतो ऽ नर्थको ऽ भ्यासः (*cakadrāti kadrātīti sato ' narthako ' bhyāsaḥ*) "Chakadrati" is "kadrati", the reduplication being without meaning. तदस्मिन्नस्तीति विश्वकद्रः (*tadasminnastīti viśvakadraḥ*) "That is in him": thus vishvakadra. (2-3-2)
+
+<!-- P3400404 -->
+"He draws the vishvakadra", vishvakadrakarsha, is the second example in the matter of explaining a compound word. The two words वि चकद्र (*vi cakadra*) are well known in the sense of the going of dogs. One who walks with dogs is called vishvakadra. From "the going of dogs" reproach is understood. The root dra is well known in conveying the sense of reproach. Since the meaning comes that one who goes about with dogs harms creatures as dogs do, great reproach is shown.
+
+<!-- P3400405 -->
+When this meaning comes from the word कद्राति (*kadrāti*) itself, the indeclinable च (*ca*) is without meaning. Because both the presence of reproach in a man who goes about with dogs and a life that is an occasion for great reproach are seen, the word vishvakadra means one who lives by dogs.
+
+<!-- P3400406 -->
+Vishvakadra means an animal of harmful nature. The going of this animal is reproachable because it is lame. The prefix वि (*vi*) shows the two meanings, contemptible and harmful. One who drags this animal along is called विश्वकद्राकर्ष (*viśvakadrākarṣa*). This meaning is stated according to the opinion of some.
+
+<!-- P3400407 -->
+कल्याणवर्णरूपः कल्याणवर्णस्येवास्य रूपं (*kalyāṇavarṇarūpaḥ kalyāṇavarṇasyevāsya rūpaṃ*) Kalyanavarnarupa: his form is like the form of the lovely colour. कल्याणं कमनीयं भवति (*kalyāṇaṃ kamanīyaṃ bhavati*) Kalyana is lovely. वर्णो वृणोतेः (*varṇo vṛṇoteḥ*) Varna is from the root vri. रूपं रोचतेः (*rūpaṃ rocateḥ*) Rupa is from the root ruch. एवं तद्धितसमासान्निर्ब्रूयात् (*evaṃ taddhitasamāsānnirbrūyāt*) In this way he should explain taddhita words and compounds.
+
+<!-- P3400408 -->
+The explanation of meaning in compounds of words ending in an affix is now given. By the word कल्याणवर्ण रूपः (*kalyāṇavarṇa rūpaḥ*) the meaning "Agni, or someone who is radiant" is to be stated by the analytical sentence. The word kalyana means beautiful or charming; the word varna is in the sense of support. The meaning "beautiful" and, from the word रोचते (*rocate*), "radiant" comes, and the meaning "that which is the support of beauty" is to be stated by the word कल्याणवर्ण रूपः (*kalyāṇavarṇa rūpaḥ*). In the analytical sentence of this compound the word rupa means one having a form like the form of kalyanavarna. Hence this word is called a compound ending in an affix. In the same way the meaning is to be explained in compound words that have taddhita affixes.
+
+<!-- P3400409 -->
+नैकपदानि निर्ब्रूयात् (*naikapadāni nirbrūyāt*) He should not explain single words.
+
+<!-- P3400410 -->
+One should not explain the meaning of a single isolated word without context and without affixes. The word जः (*jaḥ*) is not connected with a context and is not joined with a preceding word. The one who asks to know the meaning of this word does not have a proper intention. It is doubtful whether this word is formed from the root ह्वे (*hve*) (to call) or from the root ओहाक् त्यागे (*ohāk tyāge*) (to abandon). Therefore in such cases one should explain the meaning only after careful thought.
+
+**Progress note:** Done through PDF page 125
