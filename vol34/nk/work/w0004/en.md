@@ -14,7 +14,7 @@ So far the matters of the five limbs of the Veda needed for the knowledge of the
 Its details are stated thus in the Anukramanika-bhashya:
 
 [P3400031]
-⟦ಆದ್ಯಂ ನೈಘಂಟುಕಂ ಕಾಂಡಂ ದ್ವಿತೀಯಂ ನೈಗಮಂ ತಥಾ | ತೃತೀಯಂ ದೈವತಂ ಚೇತಿ ಸಮಾಮ್ನಾಯಸ್ತ್ರಿಧಾ ಸ್ಥಿತಃ | ಗೌರಾದ್ಯಪಾರಪರ್ಯಂತಮಾದ್ಯಂ ನೈಘಂಟುಕಂ ಮತಂ | ಜಹಾದ್ಯುಲ್ಬ⟧ ⟦ಭೀಷಾಂತಂ ನೈಗಮಂ ಸಂಪ್ರಚಕ್ಷತೇ | ಅಗ್ನ್ಯಾದಿದೇವಪತ್ನ್ಯಂತಂ ದೇವತಾಕಾಂಡಮುಚ್ಯತೇ ॥ ಅಗ್ನ್ಯಾದಿದೇವೀ ಊರ್ಜಾಹುತ್ಯಂತಃ ಕ್ಷಿತಿಗತೋ ಗಣಃ ॥ ವಾಯ್ವಾದಯೋ ಭಗಾಂತಾಃ ಸ್ಯುರಂತರಿಕ್ಷಸ್ಥದೇವತಾಃ | ಸೂರ್ಯಾದಿದೇವಪತ್ನ್ಯಂತಾ ದ್ಯುಸ್ಥಾನಾ ದೇವತಾ ಇತಿ ॥ ಗವಾದಿದೇವಪತ್ನ್ಯಂತಂ ಸಮಾಮ್ನಾಯಮಧೀಯತ ಇತಿ ॥⟧
+⟦ಆದ್ಯಂ ನೈಘಂಟುಕಂ ಕಾಂಡಂ ದ್ವಿತೀಯಂ ನೈಗಮಂ ತಥಾ | ತೃತೀಯಂ ದೈವತಂ ಚೇತಿ ಸಮಾಮ್ನಾಯಸ್ತ್ರಿಧಾ ಸ್ಥಿತಃ | ಗೌರಾದ್ಯಪಾರಪರ್ಯಂತಮಾದ್ಯಂ ನೈಘಂಟುಕಂ ಮತಂ | ಜಹಾದ್ಯುಲ್ಬಋಬೀಸಾಂತಂ ನೈಗಮಂ ಸಂಪ್ರಚಕ್ಷತೇ | ಅಗ್ನ್ಯಾದಿದೇವಪತ್ನ್ಯಂತಂ ದೇವತಾಕಾಂಡಮುಚ್ಯತೇ ॥ ಅಗ್ನ್ಯಾದಿದೇವೀ ಊರ್ಜಾಹುತ್ಯಂತಃ ಕ್ಷಿತಿಗತೋ ಗಣಃ ॥ ವಾಯ್ವಾದಯೋ ಭಗಾಂತಾಃ ಸ್ಯುರಂತರಿಕ್ಷಸ್ಥದೇವತಾಃ | ಸೂರ್ಯಾದಿದೇವಪತ್ನ್ಯಂತಾ ದ್ಯುಸ್ಥಾನಾ ದೇವತಾ ಇತಿ ॥ ಗವಾದಿದೇವಪತ್ನ್ಯಂತಂ ಸಮಾಮ್ನಾಯಮಧೀಯತ ಇತಿ ॥⟧
 
 [P3400032]
 That is: in this Nirukta work there are three kandas: the first is the Naighantuka kanda, the second the Naigama kanda, the third the Daivata kanda. Beginning with the explanation of the word ⟦ಗೌಃ⟧ and up to the word ⟦ಅಪಾರ⟧ is the Naighantuka kanda; beginning with ⟦ಜಹಾ⟧ and extending to ⟦ಉಲ್ಬಂ ಋಭೀಷಂ⟧ is the second, the Naigama kanda; the third, beginning with ⟦ಅಗ್ನಿ⟧ and ending with ⟦ದೇವಪತ್ನ್ಯಃ⟧, is the Daivata kanda. In this Daivata kanda the words from the word ⟦ಅಗ್ನಿ⟧ up to ⟦ಊರ್ಜಾಹುತಿ⟧ denote the group of deities that are on the earth; the words from Vayu up to Bhaga are the names of the deities in the atmosphere. The words beginning with Surya and extending up to the wives of the gods are the names of the deities in heaven. In this way the explanation of the meaning of the words from the word ⟦ಗೌಃ⟧ up to ⟦ದೇವಪತ್ನ್ಯಃ⟧ is stated in this work.
