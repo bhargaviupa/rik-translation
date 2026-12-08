@@ -6668,4 +6668,89 @@ The ten roots of pervading are as follows. (1) इन्वति (*invati*) (2)
 <!-- P3402152 -->
 (2) नक्षति (*nakṣati*): the roots नक्ष, णक्ष (*nakṣa, ṇakṣa*) in the sense of going (गतौ (*gatau*)), bhvadi, parasmaipada, shap. नक्षद्दामं ततुरिं पर्वते ष्ठाम् (*nakṣaddāmaṃ taturiṃ parvate ṣṭhām*) (Rigveda Samhita 4-6-13-2); वृद्धस्य चिद्वर्धतो द्यामिनक्षत (*vṛddhasya cidvardhato dyāminakṣata*) (Rigveda Samhita 1-4-10-4).
 
-**Progress note:** Done through PDF page 411
+<!-- done W0088 (PDF pp. 411-417) -->
+<!-- P3402153 -->
+(3) आक्ष्णाः (*ākṣṇāḥ*): the root अशू (*aśū*) in the sense of pervading (व्याप्तौ (*vyāptau*)). When lat comes, the substitute shanaj to it. By the sutra सिब्बहुलं लेटि (*sibbahulaṃ leṭi*) (Panini sutra 3-1-34) the suffix sip. By the inclusion of bahula, lengthening of the penultimate. When it is ash + sana, by the sutra व्रश्चभ्रस्ज (*vraścabhrasja*) the sh becomes retroflex. Since a s follows, by the sutra षढोकसि (*ṣaḍhokasi*) (Panini sutra 8-2-41) the guttural. The s becomes retroflex by the sutra आदेशप्रत्यययोः (*ādeśapratyayayoḥ*); by the sutra आट्कुप्वा (*āṭkupvā*) the change to retroflex n. Example: आक्ष्णाणे शूर वज्रिपः (*ākṣṇāṇe śūra vajripaḥ*) (Rigveda Samhita 7-7-8-1).
+
+<!-- P3402154 -->
+(4) आनट् (*ānaṭ*): the root णश (*ṇaśa*) in the sense of disappearing (अदर्शने (*adarśane*)), divadi, parasmaipada. When lun comes, that is, chli, luk to it by the sutra मंत्रे घसह्वरण (*mantre ghasahvaraṇa*) (Panini sutra 2-4-80). N for the initial of the root. When tip comes, the final conjunct is dropped. By the sutra छंदस्यपि दृश्यते (*chandasyapi dṛśyate*) (Panini sutra 6-4-73) the augment ad. When sh becomes retroflex by the sutra beginning with vrishcha, d follows by voicing; the change to t is optional. Or: when lit comes to the root अशू (*aśū*) in the sense of pervading (व्याप्तौ (*vyāptau*)), single substitution for ta; by variation luk to it; as before, the retroflex and the rest by the sutra beginning with vrishcha. Example: किमिच्छन्ती सरमा प्रेदमानट् (*kimicchantī saramā predamānaṭ*) (Rigveda Samhita 8-6-5-1); घर्म स्वेदेभिर्द्रविणं व्यानट् (*gharma svedebhirdraviṇaṃ vyānaṭ*) (Rigveda Samhita 8-2-16-1); उपांशुना समुमस्कृतत्वमानट् (*upāṃśunā samumaskṛtatvamānaṭ*) (Rigveda Samhita 3-8-10-1).
+
+<!-- P3402155 -->
+(5) आष्ट (*āṣṭa*): when lun comes to the root stated before, the substitute ta for them; luk to chli. When sh becomes retroflex, taking it as the cause, the retroflex t. Example: आष्ट मुविदार्थगाधम् (*āṣṭa muvidārthagādham*).
+
+<!-- P3402156 -->
+(6) आपानः (*āpānaḥ*): the root आप्लृ (*āplṛ*) in the sense of pervading (व्याप्तौ (*vyāptau*)), svadi, parasmaipada. By variation shanach for lat; no vikarana comes. The view of Skandasvamin is that it is a form of the root आत (*āta*) in the sense of killing. Example: आपानासो विवस्वतः (*āpānāso vivasvataḥ*) (Rigveda Samhita 6-2-34-5). The Nirukta commentary is to be seen.
+
+<!-- P3402157 -->
+(7) अशत् (*aśat*): to the root अशू (*aśū*) stated before, by variation when lun comes, luk to chli as before. By the sutra बहुलं छंदस्यमाज्योगेऽपि (*bahulaṃ chandasyamājyoge 'pi*) (Panini sutra 6-4-75) the augment ad does not come. A citation must be sought for it.
+
+<!-- P3402158 -->
+(8) नशत् (*naśat*): to the root णश (*ṇaśa*) in the sense of disappearing, the let; by the sutra लेटोडाटौ (*leṭoḍāṭau*) the augment ad to it. By the sutra इतश्च लोपः परस्मैपदेषु (*itaśca lopaḥ parasmaipadeṣu*) (Panini sutra 3-4-97) the i of tis is dropped. Example: स धीतये ते नशत् (*sa dhītaye te naśat*); न कः शवांसि ते नशत् (*na kaḥ śavāṃsi te naśat*) (Rigveda Samhita 6-5-2-3).
+
+<!-- P3402159 -->
+(9) आनशे (*ānaśe*): when lit comes to the root अश (*aśa*) stated before, reduplication and the rest. Example: न कः स्वश्व आनशे (*na kaḥ svaśva ānaśe*) (Rigveda Samhita 1-6-6-1).
+
+<!-- P3402160 -->
+(10) अश्नुते (*aśnute*): the lat form of the root stated before; the vikarana shnu. Example: अतप्ततनूर्नतदामो अश्नुते (*ataptatanūrnatadāmo aśnute*) (Rigveda Samhita 9-4-8-1); व्यश्नुहि तर्पयाकामु मेषाम् (*vyaśnuhi tarpayākāmu meṣām*) (Rigveda Samhita 1-4-14-4).
+
+<!-- P3402161 -->
+Thus the ten roots that state the action of pervading. (18)
+
+<!-- P3402162 -->
+---
+
+<!-- P3402163 -->
+तत्र द्वे नामनी आक्ष्णाण अश्नुवान आपान आप्नवानः (*tatra dve nāmanī ākṣṇāṇa aśnuvāna āpāna āpnavānaḥ*) among them two are nouns: akshnana, one who pervades; apana, one who obtains.
+
+<!-- P3402164 -->
+Among these ten root-names, आक्ष्णाण (*ākṣṇāṇa*) is not a root. It conveys the meaning of the adjective अश्नुवान (*aśnuvāna*), one who pervades. Likewise आपान (*āpāna*) conveys the adjectival meaning one who has obtained (आप्नवान (*āpnavāna*)).
+
+<!-- P3402165 -->
+26 **NOTE** अथ वधकर्मणः (*atha vadhakarmaṇaḥ*) now the roots of killing: वधकर्माण उत्तरे धातवस्त्रयस्त्रिंशत् (*vadhakarmāṇa uttare dhātavastrayastriṃśat*) the following roots of the action of killing are thirty-three. He states that, as will be given further on, there are thirty-three roots with the senses of kill and destroy, the names of the action of killing. (1) दभ्नोति (*dabhnoti*) (2) श्नथति (*śnathati*) (3) ध्वरति (*dhvarati*) (4) धूर्वति (*dhūrvati*) (5) वृणक्ति (*vṛṇakti*) (6) वृश्चति (*vṛścati*) (7) कृण्णति (*kṛṇṇati*) (8) कृन्तति (*kṛntati*) (9) श्वसिति (*śvasiti*) (10) नभते (*nabhate*) (11) अर्दयति (*ardayati*) (12) स्तृणाति (*stṛṇāti*) (13) स्नेहयति (*snehayati*) (14) यातयति (*yātayati*) (15) स्फुरति (*sphurati*) (16) स्फुलति (*sphulati*) (17) निवपन्तु (*nivapantu*) (18) अवतिरति (*avatirati*) (19) वियातः (*viyātaḥ*) (20) आतिरत् (*ātirat*) (21) तलित् (*talit*) (22) आखण्डल (*ākhaṇḍala*) (23) द्रूणाति (*drūṇāti*) (24) रम्णाति (*ramṇāti*) (25) शृणाति (*śṛṇāti*) (26) शम्णाति (*śamṇāti*) (27) तृणेढि (*tṛṇeḍhi*) (28) ताव्विहि (*tāvvihi*) (29) नितोशते (*nitośate*) (30) निबर्हयति (*nibarhayati*) (31) मिनाति (*mināti*) (32) मिनोति (*minoti*) (33) धमति (*dhamati*) इति त्रयस्त्रिंशत् वधकर्माणः (*iti trayastriṃśat vadhakarmāṇaḥ*) thus the thirty-three roots of the action of killing. (1) दभ्नोति (*dabhnoti*): he states thirty-six **NOTE** roots in the sense of injuring. The root दम्भु (*dambhu*) in the sense of deceiving (दम्भे (*dambhe*)), svadi, parasmaipada. The vikarana shnu. Guna to it because the suffix is marked p. Example: न त्वा केता आ दभ्नुवन्ति भूर्णयः (*na tvā ketā ā dabhnuvanti bhūrṇayaḥ*) (Rigveda Samhita 1-4-20-2). (2) श्नथति (*śnathati*): the roots श्नथ, क्नथ, क्रथ (*śnatha, knatha, kratha*) in the sense of injuring (हिंसायाम् (*hiṃsāyām*)), bhvadi, parasmaipada; shap; lat. Example: श्नथद् वृत्रमुत सनोति वाजम् (*śnathad vṛtramuta sanoti vājam*) (4-8-27-1); नव पुरो नवतिं च श्नथिष्टम् (*nava puro navatiṃ ca śnathiṣṭam*) (Rigveda Samhita 5-6-23-5). (3) ध्वरति (*dhvarati*): the root ध्वर (*dhvara*) is stated in the sense of injuring. (4) धूर्वति (*dhūrvati*): the roots तुर्व, धुर्व, दुर्व, धुर्व (*turva, dhurva, durva, dhurva*) in the senses of injuring (हिंसार्थाः (*hiṃsārthāḥ*)), bhvadi, parasmaipada. By the sutra उपधायाश्च (*upadhāyāśca*) (Panini sutra 8-2-78) lengthening of the vowel before the r of the root. Example: धूरसि धूर्व धूर्वन्तं धूर्व (*dhūrasi dhūrva dhūrvantaṃ dhūrva*) (Yajurveda Vajasaneyi Samhita 1-8). (5) वृणक्ति (*vṛṇakti*): the root वृजी (*vṛjī*) in the sense of avoiding (वर्जने (*varjane*)), rudhadi; the vikarana shnam. Since it is marked j, guna does not come. Because of the t, the j becomes a guttural, and then the voiceless k. Example: नि चक्रेण रथ्या दुष्पदा वृणक् (*ni cakreṇa rathyā duṣpadā vṛṇak*) (Rigveda Samhita 1-4-16-4).
+
+<!-- P3402166 -->
+(6) वृश्चति (*vṛścati*): the root व्रश्च (*vraśca*) in the sense of cutting (छेदने (*chedane*)), tudadi; the vikarana sha. Since it is marked j, by the sutra ग्रहिज्यावयि (*grahijyāvayi*) (Panini sutra 6-1-16) samprasarana of the r of the root into ri; the earlier form. Example: वृश्चा मध्यं प्रत्यग्रं शृणीहि (*vṛścā madhyaṃ pratyagraṃ śṛṇīhi*) (Rigveda Samhita 3-6-4-2); विवृश्च वज्रेण वृत्रमिंद्रः (*vivṛśca vajreṇa vṛtramindraḥ*) (Rigveda Samhita 1-4-28-5). (7) कृण्णति (*kṛṇṇati*): the root कृवि (*kṛvi*) in the senses of injuring and doing (हिंसाकरणयोः (*hiṃsākaraṇayoḥ*)) (bhvadi, parasmaipada). Because it is marked i, the augment num. By variation, by the sutra धिन्विकृण्व्योर च (*dhinvikṛṇvyora ca*) (Panini sutra 3-1-80) shnu, and a does not come. A citation must be sought. (8) कृन्तति (*kṛntati*): the root कृती (*kṛtī*) in the sense of cutting (छेदने (*chedane*)), tudadi. By the sutra शेमुचादीनाम् (*śemucādīnām*) (Panini sutra 71-95) **NOTE** the augment num comes; to it the anusvara and the homorganic nasal. Example: वि दस्यू (*vi dasyū*) 9 **NOTE** योनावकृतो वृथा षाट् (*yonāvakṛto vṛthā ṣāṭ*) (Rigveda Samhita 1-5-4-4). (9) श्वसिति (*śvasiti*): the root श्वस (*śvasa*) in the sense of breathing (प्राणने (*prāṇane*)); lat. (10) नभते (*nabhate*): the roots णभ (*ṇabha*), तुभ (*tubha*) in the sense of injuring (हिंसायाम् (*hiṃsāyām*)), bhvadi, atmanepada; lat. Example: नभन्तामन्यके समे (*nabhantāmanyake same*) (Rigveda Samhita 6-3-23-1). (11) अर्दयति (*ardayati*): the root अर्द (*arda*) in the sense of injuring (हिंसायाम् (*hiṃsāyām*)) (bhvadi, parasmaipada); lat. वृतं विपर्वमर्दयत् (*vṛtaṃ viparvamardayat*) (Rigveda Samhita 2-5-6-1). (12) स्तृणाति (*stṛṇāti*): the root स्तृञ् (*stṛñ*) in the sense of covering (आच्छादने (*ācchādane*)), kryadi and rudhadi; the vikarana shna. कदु वृत्रघ्नी अस्तृतम् (*kadu vṛtraghnī astṛtam*) (Rigveda Samhita 6-4-49-3). (13) स्नेहयति (*snehayati*): the root ष्णिह (*ṣṇiha*) in the sense of loving (स्नेहने (*snehane*)), churadi. By the rule धात्वादिर्ष्णःसत्व (*dhātvādirṣṇaḥsatva*), when s results, the n becomes dental. When nich comes in its own sense, guna to the light penultimate letter. Guna to the i of nich, and the substitute ay. यः स्नेहितेषु पूर्व्यः (*yaḥ snehiteṣu pūrvyaḥ*) (Rigveda Samhita 1-5-20-2). Here the commentary of Skandasvamin says that it has the sense of killing. (14) यातयति (*yātayati*): the root यती (*yatī*) in the senses of requital and setting right (निकारोपस्कारयोः (*nikāropaskārayoḥ*)), churadi; nich. When nich comes as before, since it is marked n, lengthening of the penultimate. अयातयन्त क्षितयो नवग्वाः (*ayātayanta kṣitayo navagvāḥ*) (Rigveda Samhita 1-3-2-1). (15) स्फुरति (*sphurati*) (16) स्फुलति (*sphulati*): the root स्फुर (*sphura*) in the sense of quivering (स्फुरणे (*sphuraṇe*)) and स्फुल (*sphula*) in the sense of moving about (संचलने (*sañcalane*)), tudadi. Because they are read in the group beginning with kuta, guna does not come. Example: पदा क्षुम्पमिव स्फुरत् (*padā kṣumpamiva sphurat*) (Rigveda Samhita 1-6-6-3); आत्नी इमे विस्फुरन्ती अमित्रान् (*ātnī ime visphurantī amitrān*) (Rigveda Samhita 3-1-10-4). Since they are read in the midst of the roots of killing, the sense of killing must be understood. (17) निवपन्तु (*nivapantu*): the prefix ni. The root डुवप् (*ḍuvap*) in the sense of sowing seed (बीजसन्ताने (*bījasantāne*)) (bhvadi, ubhayapadi). By the sutra आदिर्जिटुडुवः (*ādirjiṭuḍuvaḥ*) the initial tu becomes i. A form ending in the third person plural of lot. Example: अस्मंते अस्मिन्निवपन्तु सेनाः (*asmante asminnivapantu senāḥ*) (Rigveda Samhita 2-2-18-1).
+
+<!-- P3402167 -->
+(18) अवतिरति (*avatirati*): the prefix ava. The root त्वा (*tvā*) in the senses of floating and crossing (प्लवनतरणयोः (*plavanataraṇayoḥ*)). Lat. Shap. Guna. If r comes after, it becomes tarati. By the sutra बहुलं छंदसि (*bahulaṃ chandasi*) (Panini sutra 7-4-78), as an exception to guna, i with r following has come here. Example: अवातिरज्ज्योतिषाग्निस्तमांसि (*avātirajjyotiṣāgnistamāṃsi*) (Rigveda Samhita 4-5-11-1); यदिंद्र शारदीरवातिरः (*yadindra śāradīravātiraḥ*) (Rigveda Samhita 2-1-20-4). (19) वियातः (*viyātaḥ*): तत्र वियात इत्येतद् वियातयन इति वियातयेति वा (*tatra viyāta ityetad viyātayana iti viyātayeti vā*) (Nirukta 3-10): in this commentary Skandasvamin has shown the solution in this way. यातयति (*yātayati*) was stated before. When the prefix vi precedes it and the suffix ya comes, it becomes yataya. धारयः (*dhārayaḥ*) and the like are well-known forms of the same kind. In the vocative the form is हे वियातयु (*he viyātayu*). There is also a variant reading वियातयितर् (*viyātayitar*). By the demonstration of the example धारयः (*dhārayaḥ*) and the like, by व्यत्ययो बहुलम् (*vyatyayo bahulam*) it is shown that over it the suffix sha also comes by the sutra अनुपसर्गाल्लिंपविंद (*anupasargāllimpavinda*) (Panini sutra 3-1-138). An example for it must be sought. (20) आतिरत् (*ātirat*): lan has come to the root त्वा (*tvā*) preceded by the prefix aj; as before, i has come by variation. Example: इंद्रः पूर्भिरातिरत् दासमर्कैः (*indraḥ pūrbhirātirat dāsamarkaiḥ*). (21) तलित् (*talit*): this has been explained among the names of the near (2-18-1). (22) आखण्डल (*ākhaṇḍala*): the roots खड, खडि, कडि (*khaḍa, khaḍi, kaḍi*) in the sense of splitting (भेदे (*bhede*)), churadi, parasmaipada. When the prefix aj precedes it, the suffix alach laid down by the sutra मंगेरलच् (*maṅgeralac*) (Unadi sutra 5-72) comes by the inclusion of bahula. Because it is marked i, the augment num; to it the anusvara and the homorganic nasal. Example: आखण्डल प्रहूयसे (*ākhaṇḍala prahūyase*) (Rigveda Samhita 6-1-24). (23) द्रूणाति (*drūṇāti*): the root द्रू (*drū*) in the sense of injuring (हिंसायाम् (*hiṃsāyām*)), kryadi; the vikarana shna. Because there is an r, the retroflex n has come. सृष्टी वसु प्रसितिं द्रूणानः (*sṛṣṭī vasu prasitiṃ drūṇānaḥ*) (Rigveda Samhita 3-4-23-1). (24) रम्णाति (*ramṇāti*): the root रमु (*ramu*) in the sense of play (क्रीडायाम् (*krīḍāyām*)); here the sense of killing (bhvadi). By variation, in place of shap the vikarana shna and parasmaipada come. A citation must be sought. (25) शृणाति (*śṛṇāti*): the root शृ (*śṛ*) in the sense of injuring (हिंसायाम् (*hiṃsāyām*)), kryadi; the vikarana shna. Because it is read in the group beginning with pu, shortening. Even though there is a n after the r vowel, the retroflex n comes. Example: शृणाति वीलुरुजति स्थिराणि (*śṛṇāti vīlurujati sthirāṇi*) (Rigveda Samhita 8-4-13-1). (26) शम्णाति (*śamṇāti*): the root शम (*śama*) in the sense of calming (उपशमे (*upaśame*)), divadi. By variation shna comes for the vikarana sha. Example: in शिशिरं जीवनायकम् (*śiśiraṃ jīvanāyakam*) (Nirukta 1-10) the commentary of Skandasvamin says that the form shishira arises from the root शृ (*śṛ*) in the sense of injuring or the root शम (*śama*).
+
+<!-- P3402168 -->
+(27) तृणेन्हि (*tṛṇenhi*): the root तृहि (*tṛhi*) in the sense of injuring (हिंसायाम् (*hiṃsāyām*)), rudhadi; the vikarana shnam. When tip comes in lat, because it is Vedic, e comes. A citation must be sought.
+
+<!-- P3402169 -->
+(28) तान्हि (*tānhi*): the root तड (*taḍa*) in the sense of striking (आघाते (*āghāte*)). Churadi. The second person singular of lat. Because it is read in the group beginning with prishodara, the desired form is accomplished. Example: वि शत्रून् त्र्यवहि वि मृधो नुदस्व (*vi śatrūn tryavahi vi mṛdho nudasva*) (Rigveda Samhita 8-8-38-2).
+
+<!-- P3402170 -->
+(29) नितोशते (*nitośate*): this is a root read only in the Nirukta. Example: मंदी मदाय तोशते (*mandī madāya tośate*) (Rigveda Samhita 7-5-14-4); इंदुरिंद्राय तोशते नितोशते (*indurindrāya tośate nitośate*) (Rigveda Samhita 7-5-20-11); सुनासीरा हविषा तोशमानाः (*sunāsīrā haviṣā tośamānāḥ*).
+
+<!-- P3402171 -->
+(30) निबर्हयति (*nibarhayati*): the prefix ni. The root बर्ह (*barha*) in the sense of injuring (हिंसायाम् (*hiṃsāyām*)), churadi. Nich. Guna. The substitute ay. Example: बर्हिष्यते नि सहस्राणि बर्हयः (*barhiṣyate ni sahasrāṇi barhayaḥ*) (Rigveda Samhita 1-4-16-1).
+
+<!-- P3402172 -->
+(31) मिनाति (*mināti*) (32) मिसोति (*misoti*) (33) थमति (*thamati*): these three have been explained among the names of the roots of going (2-14-30-31). Example: न ता मिनंति मायिनो नधीराः (*na tā minanti māyino nadhīrāḥ*) (Rigveda Samhita 3-4-1-1); न मिसंति वेधसः (*na misanti vedhasaḥ*); उशिग्भ्ये नामिमीत वर्णाप् (*uśigbhye nāmimīta varṇāp*) (Rigveda Samhita 2-5-24-5); द्यावा वर्णं चरत आमिनाने (*dyāvā varṇaṃ carata āmināne*) (Rigveda Samhita 1-8-1-2); उत द्विबर्हा अमिनः सहोभिः (*uta dvibarhā aminaḥ sahobhiḥ*) (Rigveda Samhita 4-6-2-1); वि सप्तरश्मिर्रथमत्तमांसि (*vi saptaraśmirrathamattamāṃsi*) (Rigveda Samhita 3-2-26-4).
+
+<!-- P3402173 -->
+Thus the thirty-three roots that state the sense of killing. (9) **NOTE**
+
+<!-- P3402174 -->
+तत्र वियात इत्येतत् वियातयत इति वा वियातयेति वा (*tatra viyāta ityetat viyātayata iti vā viyātayeti vā*) among these, this word viyata is from viyatayati, or from viyataya.
+
+<!-- P3402175 -->
+Among these names of killing, the word वियातः (*viyātaḥ*) conveys two kinds of meaning: one who injures and destroys enemies in many ways; or the man who separates his enemies from those who praise him and destroys them.
+
+<!-- P3402176 -->
+आखंडलप्रहूयसे (*ākhaṇḍalaprahūyase*) O Akhandala, you are called upon. आखंडयितः खंडं खंडयतेः (*ākhaṇḍayitaḥ khaṇḍaṃ khaṇḍayateḥ*) akhandayita: khanda is from the root khandayati.
+
+<!-- P3402177 -->
+आखंडल (*ākhaṇḍala*) and आखंडयितः (*ākhaṇḍayitaḥ*) are vocatives in the nominative form. Khanda means a piece. He who strikes the cloud and breaks it into pieces is Indra. The intention is: O Indra, who cut the cloud to pieces with the thunderbolt. The word खंडं (*khaṇḍaṃ*) is formed from the root खंडयति (*khaṇḍayati*) in the sense of breaking into pieces.
+
+<!-- P3402178 -->
+The following Rik is the example for this.
+
+<!-- P3402179 -->
+शाचिगो शाचिपूजनायं रणाय ते सुतः (*śācigo śācipūjanāyaṃ raṇāya te sutaḥ*) आखंडल प्रहूयसे (*ākhaṇḍala prahūyase*) Shachigo, shachipujana, the soma is pressed for you for the battle; O Akhandala, you are called.
+
+<!-- P3402180 -->
+(Rigveda Samhita 8-12-12)
+
+**Progress note:** Done through PDF page 417
