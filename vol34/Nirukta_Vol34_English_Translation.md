@@ -13093,7 +13093,7 @@ Its meaning: Vritra, full of arrogant pride, with the conceit that there was no 
 जूर्णिः (*jūrṇiḥ*) means power or an army;
 
 <!-- P3404267 -->
-The example Rik: प्रप्रा वो अस्मे स्वयशोभिरूती परिवर्ग इंद्रो दुर्मतीनां दरीमन्तु- र्मतीनां । स्वयं सारिषयभ्ये या न उपेष आत्रैः । हतेमसन्न वक्षतिक्षिप्ता जूर्णिर्नवक्षति (*praprā vo asme svayaśobhirūtī parivarga indro durmatīnāṃ darīmantu- rmatīnāṃ | svayaṃ sāriṣayabhye yā na upeṣa ātraiḥ | hatemasanna vakṣatikṣiptā jūrṇirnavakṣati*) May Indra, with his own glorious aids, protect us from the wicked thoughts of the hostile; the passage is hard to read and the swift jurni carries.
+The example Rik: प्रप्रा वो अस्मे स्वयशोभिरूती परिवर्ग इंद्रो दुर्मतीनां दरीमन्तु- र्मतीनां । स्वयं सारिषयभ्ये या न उपेष आत्रैः । हतेमसन्न वक्षतिक्षिप्ता जूर्णिर्नवक्षति (*praprā vo asme svayaśobhirūtī parivarga indro durmatīnāṃ darīmantu- rmatīnāṃ | svayaṃ sāriṣayabhye yā na upeṣa ātraiḥ | hatemasanna vakṣatikṣiptā jūrṇirnavakṣati*) May Indra, with his own glorious aids, protect us from the wicked thoughts of the hostile.
 
 <!-- P3404268 -->
 (Rigveda Samhita 1-134-8)

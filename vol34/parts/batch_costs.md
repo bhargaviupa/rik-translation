@@ -55,3 +55,5 @@
 | windows 159-163 | agent sonnet | (pending) | |
 | windows 159-163 | agent sonnet | 218,381 tokens | |
 | windows 164-168 | agent sonnet | (pending) | |
+| windows 164-168 | agent sonnet | 217,825 tokens | |
+| windows 169-173 | agent sonnet | 219,577 tokens | remark removed in w0169 |
