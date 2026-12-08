@@ -228,7 +228,9 @@ def contents_en_html(cfg, fe, suk_ids, anchors=None, marks=None):
             pg = near(pg)
             tgt = f'#p{pg}' if (pg and (anchors is None or f'p{pg}' in anchors)) else (f'#{suk_ids[si-1]}' if si <= len(suk_ids) else '')
             mno = re.match(r'\s*(\d+)\.\s+(.*)', t, flags=re.S)                       # '29. The twenty-ninth sūkta, …' -> number column
-            rows.append({'no': mno.group(1) if mno else '', 'html': f'<strong>{mno.group(2) if mno else t}</strong>{fn}', 'href': tgt})
+            if anchors is not None and pg and f'p{pg}' not in anchors:               # an older-builder book: the edition's printed page, like the entries below it (no link)
+                rows.append({'no': mno.group(1) if mno else '', 'html': f'<strong>{mno.group(2) if mno else t}</strong>{fn}', 'page': str(pg)})
+            else: rows.append({'no': mno.group(1) if mno else '', 'html': f'<strong>{mno.group(2) if mno else t}</strong>{fn}', 'href': tgt})
         elif b['t'] in ('mandala', 'center'):
             rows.append({'kind': 'head', 'html': f'<strong>{t}</strong>{fn}'})
         else:
@@ -236,7 +238,7 @@ def contents_en_html(cfg, fe, suk_ids, anchors=None, marks=None):
             if pg and anchors is not None and f'p{pg}' not in anchors: rows.append({'html': t + fn, 'page': str(pg)})      # no mark for that page in this book: its printed number, no link
             else: rows.append({'html': t + fn, 'href': f'#p{pg}' if pg else ''})
     out = [f'<section class="econtents"><p class="ph1">{html.escape(h[0])}</p><p class="ph2">{html.escape(h[1])}</p>',
-           printfix.contents_table(rows), '</section>']
+           printfix.contents_table(rows, note='Page numbers are the pages of the printed Kannada edition.' if anchors is not None else ''), '</section>']
     return '\n'.join(out)
 
 NOTE_RX = re.compile(r'^(\[|Running head|\(The supplied|\(In the supplied|\(A small stray|\(Note|Note|Stray line|\(Readings|Title page of the volume)')
