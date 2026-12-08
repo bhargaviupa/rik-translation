@@ -32,7 +32,7 @@ The Rigveda Samhita, which is the most important and most ancient in Vedic liter
 To publish such a Rigveda Samhita, extremely ancient, extremely profound, extremely extensive and fundamental to all the sciences, and the other works connected with Vedic literature, in simple Kannada together with a critical translation, is not an easy task. Yet, with the noble aim that all people, from the learned to the unlettered, may gain advancement in knowledge by such a great undertaking and become worthy of the grace of God, that His Highness Sri Jayachamarajendra Wodeyar Bahadur, G.C.B., G.C.S.I., Lord of the throne of Karnataka, lover of Vedic learning, himself a scholar, beloved of his subjects and devoted to God, and the esteemed Government, are encouraging with their generous patronage the publication of this work, which requires much money, must be called the good fortune of the multitude of people of the Karnataka State. **NOTE**{ಂತಹ ಉದಾರಮತಿಗಳಾದ: the word begins with a garbled letter [?]; the sense seems to be "such generous-minded"} I pray that the Lord of all, the Person of the Veda, may bestow abundantly on our noble Lord, on his family, and on the whole multitude of subjects together with the progressive ministers, all wealth such as long life, health and prosperity, which are worldly fruits, and the spiritual knowledge of the Self which is the supreme fruit.
 
 [P3400012]
-Mysore, Sharvari year, Margashira **NOTE**{ಮಾರ್ಗಶಿ[?]ರ: a letter is garbled in the month name} Shukla Dvitiya, Sunday, date 20-11-60.
+⟦ಶುಕ್ಲ ದ್ವಿತೀಯಾ⟧ Mysore, Sharvari year, Margashira **NOTE**{ಮಾರ್ಗಶಿ[?]ರ: a letter is garbled in the month name} Shukla Dvitiya, Sunday, date 20-11-60.
 
 [P3400013]
 Anuvadaka (the one who rendered it) H. P. Venkata Rao, Court Mahavidvan.
