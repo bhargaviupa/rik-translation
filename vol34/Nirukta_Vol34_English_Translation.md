@@ -709,4 +709,92 @@ Now the fifteenth section in the first chapter. The fifteenth section.
 <!-- P3400201 -->
 अथापीदमंतरेण मन्त्रेष्वर्थप्रत्ययो नविद्यतेर्थमप्रतियतो नात्यन्तं स्वरसंस्कारोद्देशस्तदिदं विद्यास्थानं व्याकरणस्य कात्स्न्यं स्वार्थसाधकं च यदि मन्त्रार्थप्रत्ययायानर्थकं भवतीति कौत्सोनर्थका हि मन्त्रास्तदेतेनोपेक्षितव्यं नियतवाचोयुक्तयो नियतानुपूर्व्य भवन्त्यत्रापि ब्राह्मणेन रूपसंपन्ना विधीयन्ते (*athāpīdamantareṇa mantreṣvarthapratyayo navidyaterthamapratiyato nātyantaṃ svarasaṃskāroddeśastadidaṃ vidyāsthānaṃ vyākaraṇasya kātsnyaṃ svārthasādhakaṃ ca yadi mantrārthapratyayāyānarthakaṃ bhavatīti kautsonarthakā hi mantrāstadetenopekṣitavyaṃ niyatavācoyuktayo niyatānupūrvya bhavantyatrāpi brāhmaṇena rūpasampannā vidhīyante*) Moreover, without this (study of etymology) there is no understanding of the meaning in the mantras; for one who does not understand the meaning, the aim of accent and formation does not reach far. This science of grammar, in its entirety, serves its own purpose, but if it does not lead to understanding the meaning of the mantras it is useless; so says Kautsa: the mantras are meaningless, and therefore they are to be disregarded. The expressions of the mantras have fixed words and a fixed order; here too the Brahmana prescribes them as complete in form.
 
-**Progress note:** Done through PDF page 77
+<!-- done W0017 (PDF pp. 77-81) -->
+<!-- P3400202 -->
+उरुप्रथस्वेति प्रथयति । (*uruprathasveti prathayati |*) "Spread widely", he spreads it (the cake). प्रोहाणीति प्रोहत्यथाप्यनुपपन्नार्था भवन्ति । (*prohāṇīti prohatyathāpyanupapannārthā bhavanti |*) "May I drive forward", he drives forward (the water-vessel). Further, they are of impossible meaning: ओषधे त्रायस्वैनं स्वधिते मैनं हिंसीरित्याह हिंसन्नथापि विप्रतिषिद्धार्था भवन्ति । (*oṣadhe trāyasvainaṃ svadhite mainaṃ hiṃsīrityāha hiṃsannathāpi vipratiṣiddhārthā bhavanti |*) "O herb, protect him; O razor, do not harm him", he says, while he himself cuts. Further, they are of contradictory meaning: एक एव रुद्रोऽवतस्थे न द्वितीयः । (*eka eva rudro 'vatasthe na dvitīyaḥ |*) "Rudra stood alone, there is no second." असंख्याता सहस्राणि ये रुद्रा अधि भूम्यां । (*asaṅkhyātā sahasrāṇi ye rudrā adhi bhūmyāṃ |*) "The thousands without number, the Rudras who are on the earth." अशत्रुरिंद्र जज्ञिषे शतंसेना अजयत्साकमिंद्र इत्यथापि जानन्तं संप्रेष्यत्यग्नये समिध्यमानायानुब्रूहीत्यथाप्याहादितिः सर्वमिति । (*aśatrurindra jajñiṣe śataṃsenā ajayatsākamindra ityathāpi jānantaṃ sampreṣyatyagnaye samidhyamānāyānubrūhītyathāpyāhāditiḥ sarvamiti |*) "You, Indra, were born without an enemy"; "Indra conquered a hundred armies together." Further, he instructs one who knows: "Recite to Agni who is being kindled." Further, he says: "Aditi is everything". अदितिर्द्यौरदितिरन्तरिक्षमिति । (*aditirdyauraditirantarikṣamiti |*) "Aditi is the sky, Aditi is the atmosphere." तदुपरिष्टाद्व्याख्यास्यामोऽथाप्यविस्स्पष्टार्था भवन्त्यम्यग्यादृश्मिंजारयायि काणुकेति ॥ (*tadupariṣṭādvyākhyāsyāmo 'thāpyavisspaṣṭārthā bhavantyamyagyādṛśmiñjārayāyi kāṇuketi ‖*) We shall explain that later. Further, they are of unclear meaning: "amyak, yadrishmin, jarayayi, kanuka". (15)
+
+<!-- P3400203 -->
+Having stated the characteristics of noun, verb, prefix and particle, and having established that nouns are formed from verbs, the author now sets out to state the uses of the Nirukta science. In this section he sets out two of them and in the next section three.
+
+<!-- P3400204 -->
+अथापीदमंतरेण मन्त्रेष्वर्थप्रत्ययो न विद्यते ॥ (*athāpīdamantareṇa mantreṣvarthapratyayo na vidyate ‖*) Further, without this there is no understanding of meaning in the mantras. अर्थमप्रतियतो नात्यन्तं स्वरसंस्कारोद्देशः ॥ (*arthamapratiyato nātyantaṃ svarasaṃskāroddeśaḥ ‖*) For one who does not understand the meaning, the purpose of accent and formation does not reach far. तदिदं विद्यास्थानं व्याकरणस्य कात्स्न्यं स्वार्थसाधकं च ॥ (*tadidaṃ vidyāsthānaṃ vyākaraṇasya kātsnyaṃ svārthasādhakaṃ ca ‖*) This science, in its entirety, is a branch of learning belonging to grammar and also accomplishes its own purpose.
+
+<!-- P3400205 -->
+Moreover, without this science the knowledge of the meaning of the mantras does not arise in a precise manner. When there is no such unambiguous knowledge of meaning, the teaching of accent, stems, suffixes and the like obtained from the science of grammar is not well served. For one without knowledge of meaning, the knowledge of grammar does not become fruitful. Therefore this science called Nirukta is a complement to grammar. When grammar and Nirukta join, full knowledge arises. If it is said that Nirukta complements grammar, let it be a part of grammar; how can it have the status of a separate science? The answer: Nirukta, while keeping its own place (and accomplishing its own purpose), helps the science of grammar. It is known from experience in the world that one helps others without giving up one's own purpose. In the same way these sciences also: when the meaning is explained in Nirukta, the definition is gained in grammar.
+
+<!-- P3400206 -->
+Kautsa and others hold that there are objections to saying that Nirukta is a means to the knowledge of meaning.
+
+<!-- P3400207 -->
+यदि मंत्रार्थप्रत्ययार्थयानर्थकं भवतीति कौत्सः । (*yadi mantrārthapratyayārthayānarthakaṃ bhavatīti kautsaḥ |*) "If it is useless for the understanding of the meaning of the mantras", says Kautsa, अनर्थका हि मन्त्राः ॥ (*anarthakā hi mantrāḥ ‖*) "for the mantras are meaningless."
+
+<!-- P3400208 -->
+Kautsa says that if you say this science helps in understanding the right meaning of the mantras, that would be a meaningless statement, because the mantras are without meaning, which is quite clear.
+
+<!-- P3400209 -->
+तदेतेनोपेक्षितव्यम् ॥ (*tadetenopekṣitavyam ‖*) "Therefore this is to be disregarded."
+
+<!-- P3400210 -->
+That the mantras are meaningless is established by what is said next. Or, whether this view is right: by this, that is, by the standpoint of Nirukta, it should be examined. Having learned this view that the mantras are meaningless, one must test again one's own view that the mantras have meaning.
+
+<!-- P3400211 -->
+नियतवाचोयुक्तयो नियतानुपूर्व्य्य भवन्ति ॥ (*niyatavācoyuktayo niyatānupūrvyya bhavanti ‖*) "The expressions have fixed words and a fixed order."
+
+<!-- P3400212 -->
+What is the ground for saying that the mantras are without meaning? The answer: all the injunctions occurring in the Vedas have fixed words, and their order is also fixed. It reads Agnir murdha (Agni is the head). It must be used only as Agnir murdha; it cannot be used as Vahnir murdha or Murdhagnih; that would give a wrong result. Therefore the mantras exist only for utterance, not that their meaning be known. When the meaning of the mantras is itself unnecessary, where would the science that teaches the meaning find any use?
+
+<!-- P3400213 -->
+अथापि ब्राह्मणेन रूपसंपन्ना विधीयन्ते (*athāpi brāhmaṇena rūpasampannā vidhīyante*) Further, they are prescribed by the Brahmana as complete in form: उरु प्रथस्वेति प्रथयति (*uru prathasveti prathayati*) "Spread widely", he spreads it; प्रोहाणीति प्रोहति (*prohāṇīti prohati*) "May I drive forward", he drives forward.
+
+<!-- P3400214 -->
+अथापि (*athāpi*) Further, ब्राह्मणेन रूपसंपन्ना विधीयन्ते (*brāhmaṇena rūpasampannā vidhīyante*): when the Brahmanas state the application of these mantras, they say that such and such a rite is to be performed while uttering such and such a mantra. In your view the mantras are themselves endowed with meaning; therefore their application should be known from them alone. If so, why do the Brahmanas state the application? Since the Brahmanas state the applications plainly, the mantras have only the capacity for utterance, not the capacity to convey meaning. Examples: उरु प्रथस्वेति प्रथयति (*uru prathasveti prathayati*) (Shatapatha Brahmana 1-3-6-8). The mantra उरु प्रथा उरु प्रथस्वोरु ते यज्ञपतिः प्रथताम् (*uru prathā uru prathasvoru te yajñapatiḥ prathatām*) (Vajasaneyi Samhita 1-22) is said addressing the sacrificial cake: "O cake, being spread, spread yourself still more; and let your sacrificer too be extended with offspring, cattle, gold and the like." Uttering this, he spreads the cake. प्रोहाणीति प्रोहति (*prohāṇīti prohati*): here too, uttering the mantra "Prohani ...", he drives forward the vessel of the Drona; thus, since the Brahmana sentences state the duties plainly, the mantras are without meaning.
+
+<!-- P3400215 -->
+अथाप्यनुपपन्नार्था भवन्ति (*athāpyanupapannārthā bhavanti*) Further, they are of impossible meaning: ओषधे त्रायस्वैनम् (*oṣadhe trāyasvainam*) "O herb, protect him", स्वधिते मैनं हिंसीः (*svadhite mainaṃ hiṃsīḥ*) "O razor, do not harm him", he says, while himself cutting.
+
+<!-- P3400216 -->
+This too is a reason for saying the mantras are without meaning: it cannot even be grasped what their meaning is. "O herb, protect him" (Taittiriya Samhita 1-2-1-1); "O razor, do not harm him" (Vajasaneyi Samhita 4-1): he addresses the weapon, saying do not hurt him. They are like the ravings of madmen. Whence could the power to convey meaning come to such things?
+
+<!-- P3400217 -->
+अथापि विप्रतिषिद्धार्था भवन्ति (*athāpi vipratiṣiddhārthā bhavanti*) Further, they are of contradictory meaning: एक एव रुद्रोवतस्थे न द्वितीयः (*eka eva rudrovatasthe na dvitīyaḥ*) "Rudra stood alone, there is no second"; असंख्याता सहस्राणि ये रुद्रा अधिभूम्याम् (*asaṅkhyātā sahasrāṇi ye rudrā adhibhūmyām*) "The thousands without number, the Rudras who are on the earth"; अशत्रुरिन्द्र जज्ञिषे (*aśatrurindra jajñiṣe*) "You, Indra, were born without an enemy"; शतं सेना अजयत्साकमिन्द्रः (*śataṃ senā ajayatsākamindraḥ*) "Indra conquered a hundred armies together."
+
+<!-- P3400218 -->
+There is yet another reason: some mantras give meanings that contradict one another.
+
+<!-- P3400219 -->
+Not a second, another; Rudra alone; in battles he stood ready for the fight, utterly destroying enemies; having created all the worlds, being their protector, sending back whence they came, at the end of time he drew together (dissolved) the people, men and the rest. We praise Rudra who has this power. Here it is plainly said that Rudra is one, with no second (न द्वितीयः (*na dvitīyaḥ*)). Let us take this mantra.
+
+<!-- P3400220 -->
+असंख्याताः सहस्राणि ये रुद्रा अधि भूम्याम् । तेषां सहस्रयोजनेव धन्वानि तन्मसि (*asaṅkhyātāḥ sahasrāṇi ye rudrā adhi bhūmyām | teṣāṃ sahasrayojaneva dhanvāni tanmasi*) "The thousands without number, the Rudras who are on the earth: we unstring their bows, as it were, a thousand leagues away."
+
+<!-- P3400221 -->
+(Vajasaneyi Samhita 16-54)
+
+<!-- P3400222 -->
+Upon the earth, the thousands without number, whatever Rudras there are, at a distance of a thousand leagues, their bows (strung in anger) we shall make unstrung (having pleased them with praise and the like). The number of the Rudras here goes beyond the understanding. In the same way:
+
+<!-- P3400223 -->
+त्वं सिंधूरवासृजो (*tvaṃ sindhūravāsṛjo*) ऽरुचो अहन्नहिव् । अशत्रुरिन्द्र जज्ञिषे विश्वं पुष्यसि वार्यं । तं त्वा परि ष्वजामहे नभन्तामन्यकेषां ज्याका अधि धन्वसु (*'ruco ahannahiv | aśatrurindra jajñiṣe viśvaṃ puṣyasi vāryaṃ | taṃ tvā pari ṣvajāmahe nabhantāmanyakeṣāṃ jyākā adhi dhanvasu*) "You let loose the streams downward, you slew the serpent; you were born without an enemy, Indra; you nourish all that is choice. We embrace you; may the bowstrings of others on their bows be broken."
+
+<!-- P3400224 -->
+(Rigveda Samhita 10-133-2)
+
+<!-- P3400225 -->
+O Indra, you have destroyed the cloud (Ahi); therefore you
+
+<!-- P3400226 -->
+made the streams, the water-masses of the middle world, flow downward; (since you destroyed the cloud) you have become one without enemies; you nourish the whole world, and the plants and the like that grow from water; such as you, we surround and take refuge in; may the bowstrings of others than us (our enemies) be on the bows no more. Here it is said that Indra is without enemies. Let us look at this mantra:
+
+<!-- P3400227 -->
+आशुः शिशानो वृषभो न भीमो घनाघनः क्षोभणश्च (*āśuḥ śiśāno vṛṣabho na bhīmo ghanāghanaḥ kṣobhaṇaśca*) र्षणीनाम् । संक्रन्दनो (*rṣaṇīnām | saṅkrandano*) ऽनिमिष एकवीरः शतं सेना अजयत्साकमिन्द्रः (*'nimiṣa ekavīraḥ śataṃ senā ajayatsākamindraḥ*) (Rigveda Samhita 10-103-1) "Swift, whetting his weapon, terrible like a bull, a repeated striker, the agitator of the peoples, the roarer, sleepless, the sole hero, Indra conquered a hundred armies together."
+
+<!-- P3400228 -->
+Swift, quick; whetting, sharpening his weapon (being armed); terrible like a bull; the agitator, causing agitation among the enemies; of the peoples, of the asuras and others on the hostile side; the roarer, challenging to battle; sleepless, watchful without blinking; the sole hero; Indra who conquered the countless armies of enemies at one time (let us praise that Indra). Here there is mention of the countless enemies that Indra has.
+
+<!-- P3400229 -->
+Thus these mantras, with sentences opposed to one another, are fit only for utterance.
+
+<!-- P3400230 -->
+अथापि जानंतं संप्रेष्यत्यग्नये समिध्यमानायानुब्रूहीति (*athāpi jānantaṃ sampreṣyatyagnaye samidhyamānāyānubrūhīti*) Further, he instructs one who knows: "Recite to Agni who is being kindled." There is also the fault in these mantras of telling again and again what the knower already knows. तदु हैक आहुः अग्नये समिध्यमानायहोतारमनुब्रूहीति (*tadu haika āhuḥ agnaye samidhyamānāyahotāramanubrūhīti*) (1-3-2-3). One who knows all the rules of performance of the sacrifice is chosen as the priest. The Hotri already knows what he has to do at each time. Yet to such a man the Adhvaryu gives the order: "We are offering to Agni; praise him." Since this is unnecessary, a Veda with such parts is useful only for utterance. अथाप्याह (*athāpyāha*) Further, he says: अदितिः सर्वम् (*aditiḥ sarvam*) "Aditi is everything", अदितिर्द्यौरदितिरंतरिक्षम् (*aditirdyauraditirantarikṣam*) "Aditi is the sky, Aditi is the atmosphere." तदुपरिष्टाद्व्याख्यास्यामः (*tadupariṣṭādvyākhyāsyāmaḥ*) We shall explain that later. अदितिर्द्यौरदितिरंतरिक्षम् अदितिर्माता स पिता स पुत्रः । विश्वेदेवा अदितिः पंच जना अदितिर्जातमदितिर्जनित्वम् (*aditirdyauraditirantarikṣam aditirmātā sa pitā sa putraḥ | viśvedevā aditiḥ pañca janā aditirjātamaditirjanitvam*) (Rigveda Samhita 1-89-10). In this mantra Aditi is described as the sky, the atmosphere, mother, father, son, all the gods, and so on. How can one Aditi be father, mother and son, all? If the meaning were primary, such descriptions would not be possible at all. Therefore the mantras are without meaning. अथाप्यविस्पष्टार्था भवन्ति (*athāpyavispaṣṭārthā bhavanti*) Further, they are of unclear meaning: आम्यग्यादृक् इष्टा जारयायि काणुकेति (*āmyagyādṛk iṣṭā jārayāyi kāṇuketi*) (1-15). For some words it is hard to know the meaning at all. How can the meaning of words such as amyak, yadrishmin, jarayayi and kanuka be known? Nor can it be said that some parts have meaning and some have not. Therefore one must admit that the mantras do not aim at meaning but aim only at utterance: this is the argument of Kautsa and others. Thus ends the fifteenth section in the first chapter. Here the fifteenth section is concluded.
+
+**Progress note:** Done through PDF page 81
