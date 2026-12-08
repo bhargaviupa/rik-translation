@@ -2906,4 +2906,206 @@ The eleventh section
 <!-- P3500960 -->
 अथैतान्यादित्यभक्तीनि ॥ (*athaitānyādityabhaktīni ‖*) Now these are the shares of the sun.
 
-**Progress note:** Done through PDF page 127
+<!-- done W0027 (PDF pp. 127-133) -->
+<!-- P3500961 -->
+Here the things connected with Aditya, the deity of the heavenly region, are described. What is said next are the shares of Aditya (आदित्यभक्ति (*ādityabhakti*)).
+
+<!-- P3500962 -->
+असौ लोकस्तृतीयसवनं वर्षा जगती सप्तदशः- स्तोमो वैरूपं सामु ॥ (*asau lokastṛtīyasavanaṃ varṣā jagatī saptadaśaḥ- stomo vairūpaṃ sāmu ‖*) That world, the third pressing, the rainy season, the Jagati metre, the seventeenfold stoma, the Vairupa saman. ये च देवगणाः समू- म्नाता उत्तमे स्थाने ॥ (*ye ca devagaṇāḥ samū- mnātā uttame sthāne ‖*) And the groups of gods who are listed together in the highest place.
+
+<!-- P3500963 -->
+The heavenly region, the evening pressing of the sacrifice, the rainy season, the Jagati metre, the seventeenfold stoma and the saman called Vairupa are connected with Aditya. All the deities spoken of in the heavenly region are names of Aditya.
+
+<!-- P3500964 -->
+याश्च स्त्रियः ॥ (*yāśca striyaḥ ‖*) And the women.
+
+<!-- P3500965 -->
+Usha, Surya, Vrishakapayi and Saranyu, the wives of the gods: all these are women connected with Aditya.
+
+<!-- P3500966 -->
+अथास्य कर्म-रसादानं, रश्मिभिश्च रसधारणं, यच्च- किंचित्प्रवह्लितमादित्यकर्मैव तत् ॥ (*athāsya karma-rasādānaṃ, raśmibhiśca rasadhāraṇaṃ, yacca- kiñcitpravahlitamādityakarmaiva tat ‖*) Now his work is the taking up of the sap, the holding of the sap by the rays, and whatever is perplexing, that is the work of Aditya alone.
+
+<!-- P3500967 -->
+The work of Aditya is described. It is drawing up the water, and holding that water by the rays in the atmosphere for a fixed time. प्रवह्लितं (*pravahlitaṃ*) means that which does not become manifest because of a hidden intention. Whatever is not known, or the whole group of agents and acts that has been mentioned, is the work of Aditya alone, because Aditya is the impeller of all actions.
+
+<!-- P3500968 -->
+चंद्रमसा वायुना संवत्सरेण-इति संस्तवः ॥ (*candramasā vāyunā saṃvatsareṇa-iti saṃstavaḥ ‖*) Through the moon, the wind and the year: thus is the joint praise.
+
+<!-- P3500969 -->
+Because the companions of Aditya are few, the deities are not named, pointing instead to the topic with the word अथास्य (*athāsya*); Aditya is praised together with three deities beginning with the moon. An example of praise of the sun together with the moon.
+
+<!-- P3500970 -->
+पूर्वापरं चरतो माययैतौ शिशू क्रीळंतौ परियातो अध्वरम् ॥ (*pūrvāparaṃ carato māyayaitau śiśū krīḷantau pariyāto adhvaram ‖*) These two children, playing, go round the sacrifice, moving to the east and to the west by their power. विश्वान्यन्यो भुवनाभिचष्ट ऋतूरन्यो विदधज्जायते पुनः ॥ (*viśvānyanyo bhuvanābhicaṣṭa ṛtūranyo vidadhajjāyate punaḥ ‖*) One of them looks over all the worlds; the other, ordering the seasons, is born again and again.
+
+<!-- P3500971 -->
+(Rigveda Samhita 9-3-23)
+
+<!-- P3500972 -->
+An example of praise of the sun together with the wind.
+
+<!-- P3500973 -->
+सप्त ऋषयः प्रतिहिताः ॥ (*sapta ṛṣayaḥ pratihitāḥ ‖*) The seven sages are established.
+
+<!-- P3500974 -->
+(Ya. Va. Sam. 34-55)
+
+<!-- P3500975 -->
+Here the Nirukta (Ni. 12-4-3) says that they are Vayu and Aditya. An example of praise together with the year.
+
+<!-- P3500976 -->
+पंचपादं पितरम् ॥ (*pañcapādaṃ pitaram ‖*) The father with five feet.
+
+<!-- P3500977 -->
+(Rigveda Samhita 2-31-6)
+
+<!-- P3500978 -->
+The seasons, metres, stomas and samans that are connected with the three regions, earth, atmosphere and heaven, but are not mentioned in the spreading out of the places, must also be understood as connected with Agni and the other deities. ऋतुछंदस्तोमपृष्ठस्य (*ṛtuchandastomapṛṣṭhasya*) is a compound of the collective type. Because the word भक्तिशेष (*bhaktiśeṣa*) is said at its end, its connection must be stated for each of them separately. One must conceive it thus: ऋतुभक्तिशेष (*ṛtubhaktiśeṣa*), छंदोभक्तिशेष (*chandobhaktiśeṣa*).
+
+<!-- P3500979 -->
+शरद् (*śarad*) autumn, अनुष्टुप् (*anuṣṭup*) the Anushtubh, एकविंशस्तोमो (*ekaviṃśastomo*) the twenty-one-fold stoma, वैराजं साम (*vairājaṃ sāma*) the Vairaja saman: इति पृथिव्यायतानि ॥ (*iti pṛthivyāyatāni ‖*) these are the abodes of the earth.
+
+<!-- P3500980 -->
+The four beginning with autumn must be understood as connected with Agni and as having the earth as their support. Even if a mantra has no mark that indicates Agni as its deity, if it occurs in autumn and the others, it must be understood as a mantra with Agni as its deity. The same must be understood in what follows.
+
+<!-- P3500981 -->
+हेमंतः (*hemantaḥ*) Winter, पंक्तिः (*paṅktiḥ*) the Pankti, त्रिणवस्तोमः (*triṇavastomaḥ*) the twenty-seven-fold stoma, शाक्वरं साम (*śākvaraṃ sāma*) the Shakvara saman: इति अंतरिक्षायतनानि ॥ (*iti antarikṣāyatanāni ‖*) these are the abodes of the atmosphere.
+
+<!-- P3500982 -->
+The winter season, the Pankti metre, the stoma called Trinava and the saman called Shakvara must be understood as having the atmospheric region as their support, and as connected with Indra.
+
+<!-- P3500983 -->
+शिशिरः (*śiśiraḥ*) The cool season, अतिच्छंदः (*aticchandaḥ*) the Atichchandas, त्रयस्त्रिंशस्तोमः (*trayastriṃśastomaḥ*) the thirty-three-fold stoma, रैवतं साम (*raivataṃ sāma*) the Raivata saman: इति द्युभक्तीनि ॥ (*iti dyubhaktīni ‖*) these are the shares of heaven. (11)
+
+<!-- P3500984 -->
+The cool season, the metre called Atichchandas, the thirty-three-fold stoma and the saman called Raivata are connected with Surya and rest on the heavenly region. Those that belong to the heavenly region are the shares of heaven; the meaning is also those that belong to Aditya. Whichever of these is praised, it must be understood as a praise of Aditya. The same must be understood about those mentioned earlier.
+
+<!-- P3500985 -->
+पूर्वापरं चरतो माययैतो शिशू क्रीळंतौ परि यात्वो अधरं । (*pūrvāparaṃ carato māyayaito śiśū krīḷantau pari yātvo adharaṃ |*) These two children, playing, go round, moving to the east and to the west by their power. विश्वान्यन्यो भुवनाभिचष्ट ऋतूरन्यो विदधाज्जायु- ते पुनः ॥ (*viśvānyanyo bhuvanābhicaṣṭa ṛtūranyo vidadhājjāyu- te punaḥ ‖*) One of them looks over all the worlds; the other, ordering the seasons, is born again and again.
+
+<!-- P3500986 -->
+(Rigveda Samhita 10-85-18)
+
+<!-- P3500987 -->
+Its meaning is this.
+
+<!-- P3500988 -->
+These two, the sun and the moon, in the form of children, endowed with their extraordinary knowledge, move in alternation. Roaming in the atmosphere they come towards the sacrifice. Of the two, one, Aditya, looks over all the worlds. The other, the moon, regulating the seasons beginning with spring, is born again and again.
+
+<!-- P3500989 -->
+Thus in the Nirukta commentary composed by the sage Yaska, the eleventh section in the seventh chapter is concluded.
+
+<!-- P3500990 -->
+Now the twelfth section (khanda)
+
+<!-- P3500991 -->
+The twelfth section
+
+<!-- P3500992 -->
+मंत्रा मननाच्छंदांसि छादनात्स्तोमः स्तवनाद्यजुर्यजतेः (*mantrā mananācchandāṃsi chādanātstomaḥ stavanādyajuryajateḥ*) Mantras from thinking, metres from covering, the stoma from praising, the yajus from the root yaj; साम संमितमृचास्यतेर्वार्चा समं मेन इति नैदाना (*sāma saṃmitamṛcāsyatervārcā samaṃ mena iti naidānā*) the saman is measured with the rik, or from the root as; the Naidanas say that he thought of it as equal to the rik. गायत्री गायतेः स्तुतिकर्मणस्त्रिगमना वा विपरीता (*gāyatrī gāyateḥ stutikarmaṇastrigamanā vā viparītā*) The Gayatri is from the root gai, which means praising, or it has movement in three, with the sounds reversed; गायतो मुखादुदपतदिति च ब्राह्मणमुष्णिगुत्स्नाता भवति स्निह्यतेर्वा स्यात्कांतिकर्मणः (*gāyato mukhādudapataditi ca brāhmaṇamuṣṇigutsnātā bhavati snihyatervā syātkāntikarmaṇaḥ*) The Brahmana says: it sprang from the mouth of the singer. The Ushnih is one that has been bathed above, or it may be from the root snih, which means desiring; उष्णीषिणी वेत्यौपमिकमुष्णीषं स्नायतेः (*uṣṇīṣiṇī vetyaupamikamuṣṇīṣaṃ snāyateḥ*) or it is turbaned, which is a comparison; the turban is from the root sna. ककुप् ककुभिनी भवति ककुप् च कुब्जश्च कूजतेर्वोब्जतेर्वासुष्टुबनुष्टोभनाद्गायत्रीमेव त्रिपदां सतीं चतुर्थेन पादेनानुष्टोभतीति च ब्राह्मणं (*kakup kakubhinī bhavati kakup ca kubjaśca kūjatervobjatervāsuṣṭubanuṣṭobhanādgāyatrīmeva tripadāṃ satīṃ caturthena pādenānuṣṭobhatīti ca brāhmaṇaṃ*) The Kakubh is one having a hump; kakup and kubja are from the root kuj or from the root ubj; the Anushtubh is from stubbing after; and the Brahmana says that it praises after the Gayatri, which has three feet, with a fourth foot. बृहती परिबर्हणात्पंक्तिः पंचपदा त्रिष्टुप् स्तोभत्युत्तरपदा कातु त्रिता स्यात्तीर्णतमं छंदस्त्रिवृद्वज्रस्तस्य स्तोभनीति वा यत्तिरस्तोभतत्त्रिष्टुप्त्वमिति विज्ञायते ॥ (*bṛhatī paribarhaṇātpaṅktiḥ pañcapadā triṣṭup stobhatyuttarapadā kātu tritā syāttīrṇatamaṃ chandastrivṛdvajrastasya stobhanīti vā yattirastobhatattriṣṭuptvamiti vijñāyate ‖*) The Brihati is from enlarging; the Pankti has five feet; the Trishtubh has the later foot that stubs, or it is the most crossing metre, the threefold thunderbolt, its stubber; and it is known that because it stubbed across, it is the Trishtubh. (12)
+
+<!-- P3500993 -->
+मंत्रा (*mantrā*) Mantras मननात् ॥ (*mananāt ‖*) from thinking.
+
+<!-- P3500994 -->
+It has been said that all that was explained in the earlier part rests on the mantra. How did the name mantra arise? This is now explained: that by which they know is a mantra. Because scholars who know the adhyatma, adhidaiva, adhiyajna and the rest through these know them, these are named mantras.
+
+<!-- P3500995 -->
+छंदांसि छादनात् । (*chandāṃsi chādanāt |*) Metres from covering. (स्तोमः स्तवनात् (*stomaḥ stavanāt*) the stoma from praising)
+
+<!-- P3500996 -->
+All mantras consist of metre. No mantra sentence is uttered without metre. Therefore the definition of metre is explained. Because the gods, afraid of death, covered their own forms with these, and these are coverers, the name chhandas arose. The definition of stoma is not given in some places. From this, because it praises the gods, the name stoma arose.
+
+<!-- P3500997 -->
+यजुर्यजतेः ॥ (*yajuryajateḥ ‖*) The yajus is from the root yaj.
+
+<!-- P3500998 -->
+The derivation of the word yajus is shown. The word yajuh is formed from the root yaj; the Unadi affix usi comes and it becomes yajuh. By this they offer specially; since the vashat call is enjoined at the end of the yajya verse everywhere, the special sense is established. साम संमितमृचा ॥ (*sāma saṃmitamṛcā ‖*) The saman is measured with the rik.
+
+<!-- P3500999 -->
+The derivation of the word saman is shown. Sammana is irregularly formed as saman. Because it has a measure neither less nor more than the measure that the rik mantra has, it has the name saman. When the rik itself becomes the subject of singing, it becomes saman.
+
+<!-- P3501000 -->
+अस्यतेर्वा ॥ (*asyatervā ‖*) Or from the root as.
+
+<!-- P3501001 -->
+Because the saman is as if thrown into the riks, the word saman is formed from the root असु (*asu*) meaning throwing. The Brahmana says: तस्यादृश्यध्यूढं सामगीयते (*tasyādṛśyadhyūḍhaṃ sāmagīyate*) the saman is sung placed upon that. Or it is formed from the root सो (*so*) meaning ending. **NOTE** The work of the saman is at the end. First the samhita, then the padapatha, and at the end the saman, so it is well known.
+
+<!-- P3501002 -->
+ऋ चा समं मेन इति नैदानाः ॥ (*ṛ cā samaṃ mena iti naidānāḥ ‖*) The Naidanas say that he thought of it as equal to the rik.
+
+<!-- P3501003 -->
+Because Brahma knew this as equal to the rik, it became saman; or the meaning is that he knows himself as equal to the rik. So the Naidanas understand. Nidana means cause; the meaning is that those who know the cause of mantras are sages. Or nidana is a particular book, and those who know it are the Naidanas.
+
+<!-- P3501004 -->
+गायत्री गायतेः स्तुतिकर्मणः ॥ (*gāyatrī gāyateḥ stutikarmaṇaḥ ‖*) The Gayatri is from the root gai, which means praising.
+
+<!-- P3501005 -->
+It was said before that a thing that covers is a metre. It is of many kinds through divisions such as the Gayatri. First the derivation of the word Gayatri is shown. With the Gayatri metre they praise the gods. To the root gai, which means praising, the affix trin is added. The vowel ai is replaced by its substitute, and because the word ends in a vowel i and is formed with a krit affix, the feminine affix ङीष् (*ṅīṣ*) comes.
+
+<!-- P3501006 -->
+त्रिगमना वा विपरीता ॥ (*trigamanā vā viparītā ‖*) Or it has movement in three, with the sounds reversed.
+
+<!-- P3501007 -->
+Another derivation is shown. त्रिषु गमनं यस्याः सा गायत्री (*triṣu gamanaṃ yasyāḥ sā gāyatrī*) She who has movement in three is the Gayatri. It has movement in each of the three, Rik, Yajus and Saman, foot by foot; the meaning is that one foot is derived from each Veda. When it is त्रिभगायत् (*tribhagāyat*) it becomes Gayatri by a change of letters. Manu too has explained this.
+
+<!-- P3501008 -->
+त्रिभ्य एव तु देवेभ्यः पादं पादमदूदुहत् । तदित्यृचोऽस्याः सावित्र्याः परमेष्ठी प्रजापतिः ॥ (*tribhya eva tu devebhyaḥ pādaṃ pādamadūduhat | tadityṛco 'syāḥ sāvitryāḥ parameṣṭhī prajāpatiḥ ‖*) From the three gods he milked out foot by foot; of this Savitri the verses beginning with tat are those, and Prajapati Parameshthi is the seer.
+
+<!-- P3501009 -->
+The author of the Amara, saying गायत्रीप्रमुखं छंदः (*gāyatrīpramukhaṃ chandaḥ*), has given the Gayatri as the chief example. The teacher Pingala also, taking up छंदः (*chandaḥ*) as his topic, has named the Gayatri first.
+
+<!-- P3501010 -->
+गायतो मुखादुदपतत्-इति च ब्राह्मणम् ॥ (*gāyato mukhādudapatat-iti ca brāhmaṇam ‖*) And the Brahmana says: it sprang from the mouth of the singer.
+
+<!-- P3501011 -->
+The opinion of Manu is explained here. Because it came out in the form of feet from the mouth of the singing Brahma, from the three Vedas, it received the name Gayatri. It is fitting because the Gayatri metre has three feet. In each foot there are six syllables.
+
+<!-- P3501012 -->
+उष्णिग् (*uṣṇig*) The Ushnih उत्स्नाता भवति ॥ (*utsnātā bhavati ‖*) is one that has been bathed above.
+
+<!-- P3501013 -->
+The derivation of the metres that increase in each foot by one syllable over the Gayatri metre is shown in order. That which is wrapped around, with four syllables more than the Gayatri metre, has seven syllables in each foot and consists of four feet.
+
+<!-- P3501014 -->
+स्निह्यतेर्वा स्यात्कांतिकर्मणः ॥ (*snihyatervā syātkāntikarmaṇaḥ ‖*) Or it may be from the root snih, which means desiring.
+
+<!-- P3501015 -->
+Kanti means desire. Because this metre gives the gods great delight, it is formed from the root ष्णिह (*ṣṇiha*). The prefix उत् (*ut*) gives the sense of excess. The letter d of the prefix is dropped.
+
+<!-- P3501016 -->
+उष्णीषिणी वा इत्यौपमिकम् ॥ (*uṣṇīṣiṇī vā ityaupamikam ‖*) Or it is turbaned, which is a comparison.
+
+<!-- P3501017 -->
+This indicates a comparison: it is as if furnished with a turban (head cloth). Because it has four syllables more than the Gayatri metre, and those four syllables are like a turban to this metre, the name उष्णिक् (*uṣṇik*) arose.
+
+<!-- P3501018 -->
+उष्णीषं स्नायतेः ॥ (*uṣṇīṣaṃ snāyateḥ ‖*) The turban is from the root sna.
+
+<!-- P3501019 -->
+Since the idea of having a turban was introduced, the derivation of the word turban is shown. To the root sna, meaning cleansing, the affix ishat is added in the passive sense. अधिकं स्नायते इति उष्णीक् (*adhikaṃ snāyate iti uṣṇīk*) It is bathed excessively, thus ushnik. Because it is made of an exceedingly white cloth, the turban has the name ushnisha.
+
+<!-- P3501020 -->
+ककुप् ककुभिनी भवति ॥ (*kakup kakubhinī bhavati ‖*) The Kakubh is one having a hump.
+
+<!-- P3501021 -->
+The derivation of the metre ककुप् (*kakup*) is shown. That which is like a hump is kakup. Kakup means shoulder. On the back of an ox and the like, the shoulder is raised. The Ushnih metre itself, being less by a Jagata foot and standing in the middle, is like one having a hump. Because it belongs to the Vrihi and other groups, when the affix ini comes in the sense of possession, it becomes ककुभिनी (*kakubhinī*). Because it has a hump, the metre also becomes kakup. Kubja means one with a hunchback. This metre is like that.
+
+<!-- P3501022 -->
+ककुप् कुब्जश्च कुजतेर्वा उब्जतेर्वा ॥ (*kakup kubjaśca kujatervā ubjatervā ‖*) Kakup and kubja are from the root kuj or from the root ubj.
+
+<!-- P3501023 -->
+Since the word kakup was introduced, its derivation is shown. To the root कुज (*kuja*), which gives the sense of crookedness, the affix kvip is added. With doubling and the rest, it becomes kakup. Because roots have many meanings, although the sense of urging is given for the root कुज (*kuja*) in the list of roots, it is used here in the sense of crookedness. Or the word kakup is formed from the root उब्ज (*ubja*), which gives the sense of straightness, that is, bending. Because it belongs to the Prishodara group, the desired form is established. The word कुब्ज (*kubja*) also arises in the same way from the root उब्ज (*ubja*); because it belongs to the Pacha group, the affix ach is added. The root takes the augment kud, and it becomes kubja. Kshirasvamin shows the derivation of the word kakup in the sense of extension. According to Madhavacharya, the word kakup comes from the root कुभ (*kubha*), meaning rising.
+
+<!-- P3501024 -->
+अनुष्टुबनुष्तोभनात् ॥ (*anuṣṭubanuṣtobhanāt ‖*) The Anushtubh is from stubbing after.
+
+<!-- P3501025 -->
+The derivation of the Anushtubh metre is shown. Because it praises following, it becomes anushtubh. That which has anustobhana is anushtubh.
+
+<!-- P3501026 -->
+गायत्रीमेव त्रिपदां सतीं चतुर्थेन पादेनानुष्तोभति- इति च ब्राह्मणम् ॥ (*gāyatrīmeva tripadāṃ satīṃ caturthena pādenānuṣtobhati- iti ca brāhmaṇam ‖*) And the Brahmana says: it praises after the Gayatri itself, which has three feet, with a fourth foot.
+
+<!-- P3501027 -->
+The Brahmana's view is that, following the very Gayatri metre of three feet with eight syllables each, and being furnished with a fourth foot, it praises, and so becomes anushtubh. By the particle ca the author's own view is also shown. With only one foot more, in the remaining part, that is, since each foot has eight syllables, there is conformity with the Gayatri. That which has thirty-two syllables is Anushtubh.
+
+**Progress note:** Done through PDF page 133
