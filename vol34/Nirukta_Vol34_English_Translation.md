@@ -3092,4 +3092,134 @@ To the root shyai, which has the sense of going, the Unadi suffix van is added t
 <!-- P3400977 -->
 (2) क्षपा (*kṣapā*) Kshapa. क्षप्यते सूर्यचारेण क्षपा (*kṣapyate sūryacāreṇa kṣapā*) Kshapa is so called because it is cast away by the course of the sun, इति क्षीरस्वामी (*iti kṣīrasvāmī*) so says Kshirasvamin. क्षप् (*kṣap*) The root ksha प्रेरणे (*preraṇe*) in the sense of impelling; क्षपि (*kṣapi*) ksha क्षान्त्याम् (*kṣāntyām*) in the sense of forbearance. इति कथादिषु पठितोऽपि बहुलमेतन्निदर्शनमित्यस्योदाहरणत्वेन धातुव्युत्पत्त्यते (*iti kathādiṣu paṭhito 'pi bahulametannidarśanamityasyodāharaṇatvena dhātuvyutpattyate*) Although read thus among the roots of the kathadi class, this is an instance of the rule of variety, and so the derivation from the root is given as its example.
 
-**Progress note:** Done through PDF page 210
+<!-- done W0045 (PDF pp. 210-215) -->
+<!-- P3400978 -->
+To the root ksha, which gives the sense of impelling and so on, the suffix ac is added, giving kshapa. In the feminine the suffix tap comes. Kshapa means night, because it comes about through the course of the sun. By the rule of variety this root is also stated in the Bhvadi class. When it has the final accent it is a name of night, and when it has the initial accent it is a name of an ascetic. Example:
+
+<!-- P3400979 -->
+नृणां नर्यो नृतमः क्षपावान् (*nṛṇāṃ naryo nṛtamaḥ kṣapāvān*) The most manly of men, the man of the night. (Rigveda Samhita 7-8-22-1)
+
+<!-- P3400980 -->
+त्वमिदसि क्षपावान् (*tvamidasi kṣapāvān*) "You indeed are the possessor of kshapa" (Rigveda Samhita 6-5-15-2) is an example for the name of an ascetic.
+
+<!-- P3400981 -->
+(3) शर्वरी (*śarvarī*) Sharvari. शृ-हिंसायाम् (*śṛ-hiṃsāyām*) The root shri in the sense of injuring (Krya. Pa.). कृगृशृपृञ्चतिभ्यः स्वरच् (*kṛgṛśṛpṛñcatibhyaḥ svarac*) By this rule (Unadi 2-114) the suffix svarac is added to these roots. ङित्त्वात् (*ṅittvāt*) Because the suffix has the marker n (Panini Sutra 4-1-15), the feminine suffix जीष् (*jīṣ*) jish follows.
+
+<!-- P3400982 -->
+To the root shri, which means injuring, the suffix svarac is added. Only vara remains. Because of the suffix, the vowel ri takes guna: shar+vara. Because the suffix has the marker n, jish comes in the feminine. Sharvari means night. Beings cease from their activity in the night; beings are also harmed by demons. Example:
+
+<!-- P3400983 -->
+अतिष्कंदति शर्वरी (*atiṣkandati śarvarī*) Night passes away. (Rigveda Samhita 4-3-8-3)
+
+<!-- P3400984 -->
+(4) अक्तुः (*aktuḥ*) Aktu. अञ्जू-व्यक्तिम्रक्षणकांतिगतिषु (*añjū-vyaktimrakṣaṇakāntigatiṣu*) The root anj in the senses of manifesting, anointing, shining and going (Ru. Pa.). पः किच्च (*paḥ kicca*) By this rule (Unadi 1-68) इति विधीयमानः तुप्रत्ययः कित्त्वं च बाहुलकाद् भवति (*iti vidhīyamānaḥ tupratyayaḥ kittvaṃ ca bāhulakād bhavati*) the suffix tu so prescribed, and its marker k, come about by the rule of variety.
+
+<!-- P3400985 -->
+To the root anju, which has the sense of manifesting and so on, the suffix tu is added. Because it is treated as having the marker k, the penultimate nasal is dropped by the rule अनिदितां हल उ (*aniditāṃ hala u*). When it is aj+tu, by the rule चोः कुः (*coḥ kuḥ*) the letter ja is replaced by ga. When this is changed to its voiceless equivalent, aktu results. In it the world is covered by dew, or the meaning is that it comes every day. Example:
+
+<!-- P3400986 -->
+विशामक्तोरुषसः पर्वहूतौ (*viśāmaktoruṣasaḥ parvahūtau*) At the invocation of the nights and the dawns. (Rigveda Samhita 5-4-6-2)
+
+<!-- P3400987 -->
+(5) ऊर्म्या (*ūrmyā*) Urmya. ऊर्णुञ्-आच्छादने (*ūrṇuñ-ācchādane*) The root urnu in the sense of covering (Ada. U.). उणोर्तेर्ण लोपश्च (*uṇorterṇa lopaśca*) By this rule (Unadi 1-29) इति मिप्रत्ययः इति केचित् (*iti mipratyayaḥ iti kecit*) the suffix mi, say some. अर्तेरूच्च (*arterūcca*) By this rule (Unadi 4-44) इति मिप्रत्ययः इति कमलनयनः (*iti mipratyayaḥ iti kamalanayanaḥ*) the suffix mi, says Kamalanayana. ऊर्मिः (*ūrmiḥ*) Urmi. तमर्हति (*tamarhati*) (Panini Sutra 5-1-63) छंदसि च (*chandasi ca*) (Panini Sutra 5-1-67) इति यत् प्रत्ययः (*iti yat pratyayaḥ*) by these the suffix yat.
+
+<!-- P3400988 -->
+To the root urnu, which gives the meaning of covering, the suffix mi is added, and with it the letter na of the root is dropped. Urmi results. To the root ri in the sense of going the suffix mi is added; the root takes long u. Because it stands in the place of ri, the letter ra follows, so is the view of Kamalanayana. Urmi means a mass of darkness. It has the nature of covering the world. In the sense of "possessed of urmi" (matvartha) the suffix yat is added. By the rule यस्येति च (*yasyeti ca*) the letter i is dropped. In the feminine, tap. Urmya. That which has darkness is night. Example:
+
+<!-- P3400989 -->
+इंद्राय नक्तमूर्म्या सुवाचाः (*indrāya naktamūrmyā suvācāḥ*) For Indra, by night, by Urmya, the well-spoken ones. (Rigveda Samhita 6-6-32-1)
+
+<!-- P3400990 -->
+(6) राम्या (*rāmyā*) Ramya. रमु-क्रीडायाम् (*ramu-krīḍāyām*) The root ramu in the sense of playing (Bhu. A.). अंतर्णीतण्यर्थात् प्रोपार्थविशिष्टादस्मात् (*antarṇītaṇyarthāt propārthaviśiṣṭādasmāt*) From this root, which has the causative sense within it and is qualified by the sense of the prefix pra, कृत्यल्युटो बहुलम् (*kṛtyalyuṭo bahulam*) (Panini Sutra 3-3-113) इति बहुलवचनात् (*iti bahulavacanāt*) because of this statement of variety, पोरदुपधात् (*poradupadhāt*) (Panini Sutra 3-1-99) setting aside the suffix yat that this rule gives, ऋहलोर्ण्यत् (*ṛhalorṇyat*) (Panini Sutra 3-1-124) the suffix nyat arises; अचोऽञ्णिति (*aco 'ñṇiti*) (Panini Sutra 7-2-115) इति वृद्धिः (*iti vṛddhiḥ*) thus vriddhi.
+
+<!-- P3400991 -->
+To the root ramu, which has the sense of playing, the causative sense is to be added. To this root, joined with the meaning of the prefix pra, by the rule of variety, the suffix nyat is added by the rule ऋहलो (*ṛhalo*). When it is ram+ya, because it has the marker n, by the rule अत उपधायाः (*ata upadhāyāḥ*) the penultimate vowel takes vriddhi. In the feminine, tap. Ramya means night. It gladdens well the beings that move about at night, and it makes the beings that move about by day cease from their respective activities. Madhava has explained that ramya is what causes joy to all beings. In the Vajasaneyi Samhita the word rama is said to mean black. Then, in the sense of "worthy of that" (tad arhati), by the rule छंदसि च (*chandasi ca*) (Panini Sutra 5-1-67) the suffix yat is added. That which is black is ramya. The Vedic text अहश्च कृष्णमहर्जुनं च (*ahaśca kṛṣṇamaharjunaṃ ca*) "the day, the black and the bright" (Rigveda Samhita 6-5-11-1) is the authority for this. Or the word rama should be taken in the sense of the act, as pleasure; to the root ram the suffix ghan is added in the sense of the act. When the meaning appears that there is play with women here, by the rule तत्रसाधुः (*tatrasādhuḥ*) (Panini Sutra 4-4-98) the suffix yat is added to the word rama. By the rule यस्येतिच (*yasyetica*) the letter a is dropped. Ramya means the time of play. Example:
+
+<!-- P3400992 -->
+स इधान उषसो राम्या अनु (*sa idhāna uṣaso rāmyā anu*) Kindled, after the dawns and the nights (Rigveda Samhita 2-5-21-3); आविर्धेना अकृणोद्राम्याणाम् (*āvirdhenā akṛṇodrāmyāṇām*) he made the milch cows of the nights manifest (Rigveda Samhita 3-2-15-3).
+
+<!-- P3400993 -->
+(7) यम्या (*yamyā*) Yamya. यमु-उपरमे (*yamu-uparame*) The root yamu in the sense of ceasing (Bhu. Pa.). आघ्नादयश्च (*āghnādayaśca*) By this rule (Unadi 4-108) इति यक् प्रत्ययांतो निपात्यः (*iti yak pratyayānto nipātyaḥ*) the form ending in the suffix yak is irregularly formed.
+
+<!-- P3400994 -->
+To the root yamu, which has the sense of ceasing, the suffix yak is added and yamya is irregularly formed. The completed form itself is yamya. Meaning: it brings the activity of beings to an end. The meaning is that without any work they rest in the night. Or, by the rule गमदचरयमुश्चानुपसर्गे (*gamadacarayamuścānupasarge*) (Panini Sutra 3-1-100) the suffix yat is added in a particular agent sense. Or if yat comes in the passive sense, the meaning is that which is brought to an end by the course of the sun. A Vedic text as example is to be sought for this.
+
+<!-- P3400995 -->
+(8) Samya, (9) Dosha, (10) Nakta, (11) Tapas, (12) Rajas, (13) Asikni: for these six words no derivation is shown.
+
+<!-- P3400996 -->
+(14) पयस्वती (*payasvatī*) Payasvati. पयोऽस्या अस्तीति (*payo 'syā astīti*) She has water (payas). अस्मायामेधास्रजो विनिः (*asmāyāmedhāsrajo viniḥ*) (Panini Sutra 5-2-121) बहुलं छंदसि (*bahulaṃ chandasi*) (Panini Sutra 5-2-121) इत्युक्तेर्मतुपि वत्वे च (*ityuktermatupi vatve ca*) because it is so stated, the suffix matup and the change to va occur, and उगितश्च (*ugitaśca*) (Panini Sutra 4-1-6) इत ङीप् (*ita ṅīp*) thus the feminine suffix nip.
+
+<!-- P3400997 -->
+In the sense of "possessing coolness", although the suffix vini is available after the word payas, in the Veda the suffix matup comes. By the rule मादुपधायाः (*mādupadhāyāḥ*) the letter ma of matup is changed to va. The word payasvat results. Because of the marker u, in the feminine nip is added by the rule उगितश्च (*ugitaśca*). When matup follows, because by the rule तसौ मत्वर्थे (*tasau matvarthe*) the designation bha is ordained, the letter sa does not change to ru. An example from the Veda is to be sought for this.
+
+<!-- P3400998 -->
+(15) तमस्वती (*tamasvatī*) Tamasvati. ताम्यंत्यनेनेति (*tāmyantyaneneti*) By this they are distressed (Di. Pa.); तमोऽंधकारं तेन तद्वती (*tamo 'ndhakāraṃ tena tadvatī*) tamas is darkness, possessing that she is tamasvati. पूर्ववत् प्रकृत्या (*pūrvavat prakṛtyā*) As before, by the base. निगमोऽन्वेषणीयः (*nigamo 'nveṣaṇīyaḥ*) A Vedic text is to be sought.
+
+<!-- P3400999 -->
+Since the meaning is that beings are distressed by this, tamus means darkness. That which has this darkness is night. As before, in the sense of possession, setting aside the suffix vini, the suffix matup is added because it is Vedic usage. The letter ma changes to va. Because it has u as a marker, nip is added in the feminine. An example from the Veda is to be sought for this too.
+
+<!-- P3401000 -->
+(16) घृताची (*ghṛtācī*) Ghritaci. घृ-क्षरणदीप्त्योः (*ghṛ-kṣaraṇadīptyoḥ*) The root ghri in the senses of flowing and shining (Ju. Pa.), गृ घृ-सेचने (*gṛ ghṛ-secane*) and gri, ghri in the sense of sprinkling (Bhu. Pa.). अञ्जिघृषिभ्यः क्तः (*añjighṛṣibhyaḥ ktaḥ*) By this rule (Unadi 3-86) the suffix kta is added. सेचयत्यनेन भूमिं पर्जन्यः (*secayatyanena bhūmiṃ parjanyaḥ*) By this Parjanya sprinkles the earth; घृतं अंचति इति अंजेर्गत्यर्थात् क्विन् (*ghṛtaṃ añcati iti añjergatyarthāt kvin*) she goes (anchati) to ghrita, so from the root anj in the sense of going, the suffix kvin.
+
+<!-- P3401001 -->
+There are two words here. To the root ghri, which gives the senses of flowing, shining, sprinkling and so on, the Unadi suffix kta is added. Because it is treated as having the marker k, guna does not come to the root. The deity Parjanya sprinkles the earth with this; he pours it from the cloud; because it is shining by his own brilliance, as a deity, ghrita means water in the form of dew. In the sense of "possessing ghrita", when the word ghrita is the first member, to the root anch, which has the sense of going, the suffix kvin is added by the rule ऋत्विक् दधृक् स्रग् (*ṛtvik dadhṛk srag*). When it is ghrita+anch, by the rule अनिदितां (*aniditāṃ*) (Panini Sutra 6-4-24) the nasal is dropped. By the rule अचः (*acaḥ*) the letter a of the root is dropped. Because the root anch, whose a has been dropped and which has the letter na, follows, the preceding vowel is lengthened by the rule चौ (*cau*) (Panini Sutra 6-3-139). By the statement अंचतेश्छोऽपसंख्यानम् (*añcateścho 'pasaṅkhyānam*) (Panini Sutra 4-1-6, vartika) nip is added in the feminine. Ghritaci. That which has dew is night. A Vedic text is to be sought for this also.
+
+<!-- P3401002 -->
+(17) शिरिणा (*śiriṇā*) Shirina. शीङ् (*śīṅ*) The root shi (A. A.), अंतर्णीतण्यर्थात् (*antarṇītaṇyarthāt*) with the causative sense within it, बहुलमन्यत्रापि (*bahulamanyatrāpi*) (Unadi 2-48) इति इनच्‌प्रत्यये रुडागमो धातोर्ह्रस्वश्च (*iti inacpratyaye ruḍāgamo dhātorhrasvaśca*) the suffix inac, the augment rut, and the shortening of the root. शाययति प्राणिनः शिरिणा (*śāyayati prāṇinaḥ śiriṇā*) She causes beings to lie down: shirina.
+
+<!-- P3401003 -->
+The root shin means sleeping. When the causative sense appears, the Unadi suffix inac is added to it. It has the augment rut, and the root is shortened. Because rut has the marker t, it comes as the first part. Shi+r+ina. By the rule अट्कुप्वाङ् (*aṭkupvāṅ*) the letter na is changed to retroflex. In the feminine, because it ends in a, tap is added. That which makes beings lie down is shirina, which is night. Example:
+
+<!-- P3401004 -->
+शिरिणायां चिदक्तुना महोभिः (*śiriṇāyāṃ cidaktunā mahobhiḥ*) Even in the night, by the aktu, with great splendours. (Rigveda Samhita 1-6-2-3)
+
+<!-- P3401005 -->
+(18) मोकी (*mokī*) Moki. मुच्लृ-मोक्षणे (*muclṛ-mokṣaṇe*) The root muc in the sense of releasing (Tu. U.). इन् सर्वधातुभ्यः (*in sarvadhātubhyaḥ*) By this rule (Unadi 4-113) इति इनि बाहुलकात् कुत्वम् (*iti ini bāhulakāt kutvam*) when the suffix in is added, by variety the change to k occurs. कृदिकारादक्तिनः (*kṛdikārādaktinaḥ*) (Panini Sutra 4-1-45, vartika) इति ङीष् (*iti ṅīṣ*) thus the feminine suffix nish.
+
+<!-- P3401006 -->
+To the root muc, in the sense of releasing, the suffix in, which comes to roots generally, is added. The nasal is dropped. Because of the suffix, the light penultimate vowel of the root takes guna. By the rule of variety the letter ca is changed to ka. Because moki is a word ending in i formed with a krit suffix, nish is added in the feminine. In it he releases the dew. Or, if the suffix kvip is added to the root muc, mok results; beings give up their activity. The meaning is cessation of action. In the sense of "possessing that", by the vartika छंदसीवनिपौ (*chandasīvanipau*) (Panini Sutra 5-2-121, vartika) the suffix in the form of the letter i is added in the sense of possession. Although it does not end in the required form, by irregularity the su of the nominative case is dropped. Example:
+
+<!-- P3401007 -->
+अनुव्रतं सवितुमोक्यागात् (*anuvrataṃ savitumokyāgāt*) Moki went according to the rule of Savitri. (Rigveda Samhita 2-8-2-3).
+
+<!-- P3401008 -->
+(19) शोकी (*śokī*) Shoki. शुच- शोके (*śuca- śoke*) The root shuc in the sense of grief (Bhu. Pa.). ज्वलतिकर्मा वा (*jvalatikarmā vā*) Or it is a verb of burning (Nighantu 1-12). पूर्ववत् प्रक्रिया (*pūrvavat prakriyā*) The procedure is as before.
+
+<!-- P3401009 -->
+To the root shuc, which gives the sense of sorrow or of shining, the suffix is added as before. By the rule of variety, the change to k. Guna of the light penultimate. Because it ends in i, nish is added in the feminine. The meaning is that those separated from their beloved grieve in it. According to the view of the Nirukta authors, the word shoka means brightness. That which has brightness is night. The suffix in the form of the letter i is added in the sense of possession. By irregularity the su is dropped. It is said in the Brahmana that through the brightness of fire the night too becomes bright. A Vedic text is to be sought for this.
+
+<!-- P3401010 -->
+(20) ऊधः (*ūdhaḥ*) Udhas. उनत्त्यैधः (*unattyaidhaḥ*) So says Kshirasvamin. उन्दी क्लेदने (*undī kledane*) The root und in the sense of wetting (Ru. Pa.). असुनि बाहुलकान्नलोपे दकारस्य धत्वे दीर्घे च रूपम् (*asuni bāhulakānnalope dakārasya dhatve dīrghe ca rūpam*) When the suffix asun is added, by variety the nasal is dropped, the letter da becomes dha, and the vowel is lengthened; this is the form.
+
+<!-- P3401011 -->
+To the root und, which gives the meaning of wetting, the suffix asun is added. By the rule of variety the penultimate nasal of the root is dropped. The letter da is changed to dha. Udhas becomes a word ending in s. It wets the class of living beings with drops of dew. Or udhas means the udder of a cow. It is raised at the time of calving and seems to pour out sap. Like that, the night too, being raised up by darkness and full of moisture, gets the name udhas. Example:
+
+<!-- P3401012 -->
+यो अस्मै घंस उत वा य ऊधनि (*yo asmai ghaṃsa uta vā ya ūdhani*) Whoever to him, in the heat or in the udder (Rigveda Samhita 4-2-3-3); ऊधर्न नग्ना जरंते (*ūdharna nagnā jarante*) they praise, like an udder, the bare ones (Rigveda Samhita 5-2-19-12).
+
+<!-- P3401013 -->
+[21] पयः (*payaḥ*) Payas. व्याख्यातं पयस्वतीत्यत्र (*vyākhyātaṃ payasvatītyatra*) It is explained under payasvati. मत्वर्थीयस्यलुक् (*matvarthīyasyaluk*) The possessive suffix is dropped. निगमोऽन्वेषणीयः (*nigamo 'nveṣaṇīyaḥ*) A Vedic text is to be sought.
+
+<!-- P3401014 -->
+This has been explained when the name of night, payasvati, was given. In Vedic usage the suffix matup is dropped. The meaning is that which has sap through dew and the like. A Vedic text is to be sought for the use of the word payas as a name of night. [22] हिमा (*himā*) Hima. हन्तेर्हिच (*hanterhica*) [Unadi 1-144] By this rule इति मक्‌प्रत्ययो हिरादेशश्चं (*iti makpratyayo hirādeśaścaṃ*) the suffix mak and the substitution hi occur; हन्ति (*hanti*) (Ada. Pa.) पद्मानीति हिमम् (*padmānīti himam*) it kills lotuses, therefore hima. अर्श आदित्वादच् (*arśa āditvādac*) Because it belongs to the arsha and similar group, the suffix ac.
+
+<!-- P3401015 -->
+The root han has the senses of injuring and going. To it the Unadi suffix mak is added; the root is replaced by hi. That which injures lotuses and the like is hima. That which has this is night. In the sense of possession the suffix ac is added to the word hima. Because it ends in a, tap is added in the feminine. Example:
+
+<!-- P3401016 -->
+शं भानुना शं हिमा शं घृणेन (*śaṃ bhānunā śaṃ himā śaṃ ghṛṇena*) Pleasant with the sun, pleasant with the cold, pleasant with the warmth. [Rigveda Samhita 2-8-13-4]
+
+<!-- P3401017 -->
+[23] वस्वी (*vasvī*) Vasvi. वस-आच्छादने (*vasa-ācchādane*) The root vas in the sense of covering [Ada. A.]. श्यास्वास्निहित्रप्टसि (*śyāsvāsnihitrapṭasi*) By this rule [Unadi 10] इति उ प्रत्ययः (*iti u pratyayaḥ*) the suffix u. वृषादीनां च (*vṛṣādīnāṃ ca*) [Panini Sutra 6-1-102] इत्याद्युदात्तत्वम् (*ityādyudāttatvam*) thus the initial accent.
+
+<!-- P3401018 -->
+To the root vas, which gives the meaning of covering, the suffix u is added. Since darkness covers the world, vasu means darkness. That which has this is night. To the word vasu, in the sense of possession, by the vartika छंदसी वनिपौ च (*chandasī vanipau ca*) the suffix in the form of the letter i is added. Then the semivowel change: vasvi. By irregularity the su is dropped. Because it belongs to the vrishadi group, it has the initial accent. Or, to the word vasu, which gives the sense of excellent, because it is a quality word, by the rule वोतो गुणवचनात् (*voto guṇavacanāt*) (Panini Sutra
+
+<!-- P3401019 -->
+4-1-44) the suffix jish is added. Because it gives delight to all beings, night is excellent. A Vedic text is to be sought as an example for this.
+
+<!-- P3401020 -->
+Thus the twenty-three names of night.
+
+**Progress note:** Done through PDF page 215
