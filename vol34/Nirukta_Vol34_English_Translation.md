@@ -3337,4 +3337,122 @@ The root ahi has the sense of going; or the root aha has the sense of pervading.
 <!-- P3401058 -->
 When the suffix nic is added to the root dyut, dyoti results. After the causative form, by the rule ण्यासश्रंथ (*ṇyāsaśrantha*) the suffix yuc comes in the agent sense. It is replaced by ana. Because, when this follows, it is an ardhadhatuka suffix not preceded by a prior-valid operation, the ni is dropped. In the feminine, tap. Dyotana. Because it is light, it illuminates all things.
 
-**Progress note:** Done through PDF page 219
+<!-- done W0047 (PDF pp. 219-225) -->
+<!-- P3401059 -->
+Or, to the root dyut alone, which has the sense of shining, by the rule अनुदात्तेतश्च हलादेः (*anudāttetaśca halādeḥ*) (Panini Sutra 3-2-148) the suffix yuc is added. It is replaced by ana, and the light penultimate vowel takes guna. Tap. The meaning is that which shines of itself. Example:
+
+<!-- P3401060 -->
+सिषासंती द्योतना शश्वदागात् (*siṣāsantī dyotanā śaśvadāgāt*) Dyotana, wishing to bestow, has come always. (Rigveda Samhita 2-1-44)
+
+<!-- P3401061 -->
+[12] श्वेत्या (*śvetyā*) Shvetya. श्विता-वर्णे (*śvitā-varṇe*) The root shvita in the sense of colour [Bhu. A.]; अफ्यादित्वात् (*aphyāditvāt*) [Unadi 4-108] यक् दृष्टव्यः (*yak dṛṣṭavyaḥ*) the suffix yak is to be seen, because it belongs to the aghya group. श्वेतते श्वेत्या (*śvetate śvetyā*) She is white (shvetate): shvetya.
+
+<!-- P3401062 -->
+To the root shvit, in the sense of colour, because it belongs to the aghya group, the suffix yak is added. By the rule of variety the light penultimate vowel of the root takes guna: shvet+ya. In the feminine, tap. Although it is said श्विता—वर्णे (*śvitā—varṇe*) "shvita in colour", of colour in general, here only the white colour is to be taken. Because it is especially so in the morning, the meaning is that which becomes white with brightness. Example:
+
+<!-- P3401063 -->
+रुशद्वत्सा रुशती श्वेत्यागात् (*ruśadvatsā ruśatī śvetyāgāt*) The bright one, with her bright calf, has come, Shvetya. [Rigveda Samhita 1-9-1-2]
+
+<!-- P3401064 -->
+[13] अरुषी (*aruṣī*) Arushi. ऋ, सृ गतौ (*ṛ, sṛ gatau*) The roots ri and sri in the sense of going [Ju. Pa.]; ऋ-गतिप्रापणयोः (*ṛ-gatiprāpaṇayoḥ*) the root ri in the senses of going and reaching [Bhu. Pa.]; ऋनहिभ्यां उषन् (*ṛnahibhyāṃ uṣan*) the suffix ushan [Unadi 4-74] from ri and nahi; पिप्पल्यादेराकृतिगणत्वादीकारः (*pippalyāderākṛtigaṇatvādīkāraḥ*) because the pippali group is an open group, the suffix i.
+
+<!-- P3401065 -->
+The root ri of the juhotyadi class has the sense of going. Or to the root ri of the bhvadi class, which has the senses of going and reaching, the suffix ushan is added. When it is ri+usha, by the rule सार्वधातु (*sārvadhātu*) the root takes guna. If ra follows, it becomes arusha. Because it is read in the pippali group, the substitution of i. At sunrise it perishes. Or the meaning is that it provides wealth to those who praise it.
+
+<!-- P3401066 -->
+Or, to the root ruc, in the sense of shining, preceded by a, by the rule of variety the Unadi suffix dupac is added. When it is a+ruc+usha, because the suffix has the marker d, the last part [uc] of the root is dropped. The prefix is shortened. Arushi. That which shines all around. Since the authors of the Nighantu say that arusha is a name of form, here by implication it means white colour. That which has it is arushi. By the rule अस्वतो जीष् (*asvato jīṣ*) nish is added in the feminine. Example:
+
+<!-- P3401067 -->
+अश्वेव चित्रारुषी (*aśveva citrāruṣī*) Like a mare, wonderful and ruddy. [Rigveda Samhita 4-8-3-2]
+
+<!-- P3401068 -->
+[14] सूनृता (*sūnṛtā*) Sunrita. [15] सूनृतावती (*sūnṛtāvatī*) Sunritavati. [16] सूनृतावरी (*sūnṛtāvarī*) Sunritavari. सुष्ठु ऊन्यते अप्रियैरिति सून् (*suṣṭhu ūnyate apriyairiti sūn*) That which is well left by unpleasant things is sun. सुपूर्वात् (*supūrvāt*) From the root preceded by su, ऊन-परिहाने (*ūna-parihāne*) the root una in the sense of leaving [Di. A.], इत्यस्मात् क्विप् (*ityasmāt kvip*) from this, kvip. ऋतमिति सत्यनाम (*ṛtamiti satyanāma*) Rita is a name of truth [Nirukta 4-19]; सून्च तदृतं च सूनृतम् (*sūnca tadṛtaṃ ca sūnṛtam*) that which is sun and also rita is sunrita; पृषोदरादित्वात् (*pṛṣodarāditvāt*) [Panini Sutra 6-3-109] because it belongs to the prishodara group, नलोपाभावः (*nalopābhāvaḥ*) the nasal is not dropped.
+
+<!-- P3401069 -->
+For the three words, for convenience, the derivation is shown together. That which is well left by unpleasant things and the like is sun. When su is the first member, the suffix kvip is added to the root una, which means leaving. Homorganic lengthening. In kvip the whole suffix is dropped. It is said in the Nirukta that rita is a name of truth. For the words sun and rita, a karmadharaya compound: that which is not unpleasant but of the nature of truth. Because it belongs to the prishodara group, the letter na is not dropped even at the end of the word. In the sense of "possessing pleasant truth", because it belongs to the arsha and similar group, the suffix ac is added. Tap. Sunrita. 14 In the second word, in the sense of "possessing sunrita", the suffix matup. By the rule मादुप (*mādupa*) the letter ma of matup is changed to va. By the rule अन्येषामपि दृश्यते (*anyeṣāmapi dṛśyate*), when matup follows, the preceding word is lengthened. Sunritavat. In the feminine, because of the marker u, nip. Sunritavati. In the third word, by the rule छंदसी वनिपौ (*chandasī vanipau*) the suffix vanip in the sense of possession. As before, the preceding word is lengthened. By the rule वसोरच (*vasoraca*) nip; the letter na is replaced by ra. Sunritapari**NOTE**. Or speech that is pleasant and true is called sunrita. That which has it is sunrita and so on. Because hymns, mantras and the like are recited in the morning, it is possessed of sunrita speech. Madhava gives the meaning of the word sunrita as food. That which has food such as the oblation, or wealth, is sunrita and so on. In order, examples:
+
+<!-- P3401070 -->
+सुम्नावरी सूनृता ईरयंती (*sumnāvarī sūnṛtā īrayantī*) Sumnavari, urging on true words (Rigveda Samhita 1-8-3-2); उदीरय प्रतिमा सूनृता उषः (*udīraya pratimā sūnṛtā uṣaḥ*) "Rouse up, O Dawn, the true words" (Rigveda Samhita 1-4-3-2); रेवत्‌स्तोत्रे सूनृते जारयंती (*revatstotre sūnṛte jārayantī*) "rich for the singer, O Sunrita, awakening" (Rigveda Samhita 1-6-26-4); चिकित्वत् सूनृतावरी (*cikitvat sūnṛtāvarī*) the wise Sunritavari (Rigveda Samhita 3-8-3-4).
+
+<!-- P3401071 -->
+Thus the sixteen names of the time of morning. (8)
+
+<!-- P3401072 -->
+—
+
+<!-- P3401073 -->
+Now the names of dawn.
+
+<!-- P3401074 -->
+The sixteen beginning with "vibhavari" are stated by the sentence उषो नामान्यत्राणि षोळश (*uṣo nāmānyatrāṇi ṣoḷaśa*), "the names of dawn are sixteen". Because the last part of night bears the name usha, these are given after the names of night. Because it is the time that gives occasion to produce many kinds of fear and of brightness, it is named "vibhavari". Because at the break of day beings mostly experience great comfort, it is named "sunari". In the same way the meaning of the parts of the other words among these names is to be explained.
+
+<!-- P3401075 -->
+उषाः कस्मादुच्छतीति सत्या रात्रेरपरः कालः (*uṣāḥ kasmāducchatīti satyā rātreraparaḥ kālaḥ*) Why is dawn called usas? Because it shines forth; it is truly the time following night.
+
+<!-- P3401076 -->
+It destroys the darkness. For that reason this time is named the time of dawn. All the darkness that has been accumulated since the beginning of night diminishes at this time. Uchchhati means "it is destroyed". The word is formed from the root uchchha.
+
+<!-- P3401077 -->
+Thus the eighteenth section (khanda).
+
+<!-- P3401078 -->
+Here the eighteenth section is completed.
+
+<!-- P3401079 -->
+Now the nineteenth section (khanda).
+
+<!-- P3401080 -->
+The nineteenth section.
+
+<!-- P3401081 -->
+इदं श्रेष्ठं ज्योतिषां ज्योतिरागाच्छित्रः प्रकेतो अजनिष्ट विभ्वा (*idaṃ śreṣṭhaṃ jyotiṣāṃ jyotirāgācchitraḥ praketo ajaniṣṭa vibhvā*) This best of lights has come, the wonderful sign, widely pervading, was born. यथा प्रसूता सवितुः सवाय एवारात्र्युषसे योनिमारैक् (*yathā prasūtā savituḥ savāya evārātryuṣase yonimāraik*) As she who was delivered for the impulse of Savitri, so Night has given up her womb to Dawn. (Rigveda Samhita 1-113-1) इदं श्रेष्ठं ज्योतिषां ज्योतिरागमच्चित्रं प्रकेतनं प्रज्ञाततममजनिष्ट विभूततमं (*idaṃ śreṣṭhaṃ jyotiṣāṃ jyotirāgamaccitraṃ praketanaṃ prajñātatamamajaniṣṭa vibhūtatamaṃ*) This best of lights has come, wonderful, the sign, the best known, was born, the most pervading. यथा प्रसूता सवितुः प्रसवाय रात्रिरादित्यस्यैवं रात्र्युषसे योनिमरिचत्स्थानं स्त्रीयोनिरभियुत एसां गर्भस्तस्या एषापरा भवति (*yathā prasūtā savituḥ prasavāya rātrirādityasyaivaṃ rātryuṣase yonimaricatsthānaṃ strīyonirabhiyuta esāṃ garbhastasyā eṣāparā bhavati*) As Night, delivered for the impulse of Aditya, so Night gave up to Dawn the womb, the place; the womb of woman is attached; the embryo of these; of her there is this other verse. (19)
+
+<!-- P3401082 -->
+—
+
+<!-- P3401083 -->
+तस्या एषा भवति (*tasyā eṣā bhavati*) Of her there is this verse: “इदं श्रेष्ठं ज्योतिषां जोतिरागाच्छित्रः प्रकेतो अजनिष्ट विभ्वा (*idaṃ śreṣṭhaṃ jyotiṣāṃ jotirāgācchitraḥ praketo ajaniṣṭa vibhvā*) This best of lights has come, the wonderful sign was born, widely pervading. यथा प्रसूता सवितुः सवाय् एवा रात्र्युषसे योनिमारैक् (*yathā prasūtā savituḥ savāy evā rātryuṣase yonimāraik*) As she who was delivered for the impulse of Savitri, so Night has given up her womb to Dawn.” इदं श्रेष्ठं ज्योतिषां ज्योतिरागमत् (*idaṃ śreṣṭhaṃ jyotiṣāṃ jyotirāgamat*) This best of lights has come. चित्रं प्रकेतनं प्रज्ञाततममजनिष्ट विभूततमं (*citraṃ praketanaṃ prajñātatamamajaniṣṭa vibhūtatamaṃ*) Wonderful, the sign, the best known, was born, the most pervading. यथा प्रसूता सवितुः प्रसवाय रात्रि रादित्यस्य (*yathā prasūtā savituḥ prasavāya rātri rādityasya*) As Night, delivered for the impulse of Savitri, that is, Aditya. एवं रात्र्युषसे योनिमरिचत् स्थानवत् (*evaṃ rātryuṣase yonimaricat sthānavat*) So Night gave up to Dawn the womb, as a place. स्त्रीयोनिरभियुत एसां गर्भः (*strīyonirabhiyuta esāṃ garbhaḥ*) The womb of woman, attached; the embryo of these.
+
+<!-- P3401084 -->
+The mantra that gives the explanation of this time of dawn is given here. The character of the time of dawn is indicative of the light-giving bodies such as the sun, the planets and the stars. The sun always spreads his light over the world and thereby causes distress to all. Because the moon gives a very cool light, both distress and delight arise for people. In this time of dawn, the equal measure of cold and heat produces great comfort for beings. For this reason this time is said to be better than both day and night. This time is the best for works such as sacrifice and for tasks such as the service of the gods. For that reason also it is excellent. Because at this time the intellect of beings is very bright, this time is described as प्रज्ञाततमम् (*prajñātatamam*) "the best known". All beings, awakened at this time, set out toward their respective quarters, or move about in the quarters. Because this time is greater than the other light-giving times and exists from the beginning of the day, it has the name विभूत तमम् (*vibhūta tamam*) "the most pervading". Here night is said to be a woman, and because this woman gives birth to the child called the sun at this time, the deity called Dawn, who brings about that birth, is also so described here. In the same way, because night exists before the time of dawn, the relation of begotten and begetter is explained by the figure of metaphor, following worldly usage, as the cause of the birth of beings. The meaning understood from this is that just as dawn was born from night, so the sun was born from dawn. Saying that night bore the time of dawn in the womb and that in accordance with that time it became the cause of what is born, the last part of night itself is spoken of by the word usha. As the part of a woman from which creatures born on earth come out is spoken of by the word yoni, so, because night is the giver of birth to the time of dawn, this comparison is explained. The place where the substances fit for the growth of an animal body gather is called by the word yoni. Because at this time all beings gather together according to their respective works, the word usha and the word yoni are used. Just as, when cloth is woven, threads are mixed so as to come together at one place, the underlying action of mixing is explained by this word. When the act of the nature of mixing is spoken of, this word is masculine. When it is said to be the place that causes the birth of a living being, it should be understood to be feminine.
+
+<!-- P3401085 -->
+In the same way, another mantra that explains the meaning of the word usha for the time of dawn is given here as an example.
+
+<!-- P3401086 -->
+Thus the nineteenth section (khanda).
+
+<!-- P3401087 -->
+Here the nineteenth section is completed.
+
+<!-- P3401088 -->
+—
+
+<!-- P3401089 -->
+Now the twentieth section (khanda).
+
+<!-- P3401090 -->
+The twentieth section.
+
+<!-- P3401091 -->
+—
+
+<!-- P3401092 -->
+रुशद्वत्सा रुशती श्वेत्यागादार्जैगु कृष्णा सदनान्यस्याः (*ruśadvatsā ruśatī śvetyāgādārjaigu kṛṣṇā sadanānyasyāḥ*) The bright one, with her bright calf, Shvetya has come; the dark one, her abodes (are). समानबंधू अमृते अनूची द्यावा वर्णं चरत आमिनाने (*samānabandhū amṛte anūcī dyāvā varṇaṃ carata āmināne*) The two of one kinship, immortal, following each other, the two moving the colour, shining, exchanging. (Rigveda Samhita 1-114-2) ऋशद्वत्सा सूर्यवत्सा (*ṛśadvatsā sūryavatsā*) Rishadvatsa means she whose calf is the sun. ऋशदिति वर्णनाम (*ṛśaditi varṇanāma*) Rishat is a name of colour. रोचतेर्ज्वलतिकर्मणः (*rocaterjvalatikarmaṇaḥ*) From the root ruc, a verb of blazing. सूर्यमस्या वत्समाह (*sūryamasyā vatsamāha*) He calls the sun her calf, साहचर्याद्रसहरणाद्वा (*sāhacaryādrasaharaṇādvā*) from companionship or from taking away the moisture. ऋशती श्वेत्यागात् (*ṛśatī śvetyāgāt*) Rishati, Shvetya has come. श्वेत्या श्वेततेरारैक् (*śvetyā śvetaterāraik*) Shvetya is from shvetate; she has given up. कृष्णा सदनान्यस्याः (*kṛṣṇā sadanānyasyāḥ*) The dark one, her abodes (are). कृष्णवर्णा रात्रिः (*kṛṣṇavarṇā rātriḥ*) Night is of dark colour. कृष्णं कृष्यतेर्निकृष्टो वर्णोऽथैने संस्रौति (*kṛṣṇaṃ kṛṣyaternikṛṣṭo varṇo 'thaine saṃsrauti*) Krishna is from the root krish: a low colour. Then he praises these two: समानबंधू समानबंधने (*samānabandhū samānabandhane*) "of one kinship", having the same bond; अमृते अमरधर्माणावनूची अनूच्यावितीतरेतरमभिप्रेत्य (*amṛte amaradharmāṇāvanūcī anūcyāvitītaretaramabhipretya*) "immortal", of undying nature, "following each other", meaning each following the other; द्यावा वर्णं चरतस्ते एव द्यावौ द्योतनादपि वा द्यावा चरतस्तया सह चरत इति स्यादामिनाने आमिन्वाने अन्योन्यस्याध्यात्मं कुर्वाणे (*dyāvā varṇaṃ carataste eva dyāvau dyotanādapi vā dyāvā caratastayā saha carata iti syādāmināne āminvāne anyonyasyādhyātmaṃ kurvāṇe*) "Shining, they move the colour": those two are the two shining ones from their shining; or "the two shining ones move", it may be that they move with her. "Exchanging" means making each other's nature their own. अहर्नामान्युत्तराणि द्वादशाहः कस्मादुपाहरंत्यस्मिन् कर्माणि (*aharnāmānyuttarāṇi dvādaśāhaḥ kasmādupāharantyasmin karmāṇi*) The following twelve are names of day. Why is day called ahas? Because in it they bring (upaharanti) rites. तस्यैष निपातो भवति वैश्वानरीयायामृचि (*tasyaiṣa nipāto bhavati vaiśvānarīyāyāmṛci*) Of it there is this occurrence in the verse addressed to Vaishvanara. (20)
+
+<!-- P3401093 -->
+तस्या एषापरा भवति (*tasyā eṣāparā bhavati*) Of her there is this other verse:
+
+<!-- P3401094 -->
+“ऋशद्वत्सा ऋशती श्वेत्यागादारैक् कृष्णा सदनान्यस्याः समानबंधू अमृते अनूची द्यावा वर्णं चरत आमिनाने (*ṛśadvatsā ṛśatī śvetyāgādāraik kṛṣṇā sadanānyasyāḥ samānabandhū amṛte anūcī dyāvā varṇaṃ carata āmināne*) The bright one with her bright calf, bright, Shvetya has come, she has given up; dark, her abodes; two of one kinship, immortal, following each other, shining, moving the colour, exchanging.” ऋशद्वत्सा सूर्यवत्सा (*ṛśadvatsā sūryavatsā*) Rishadvatsa: she whose calf is the sun. ऋशदिति वर्णनाम (*ṛśaditi varṇanāma*) Rishat is a name of colour. रोचतेः ज्वलतिकर्मणः (*rocateḥ jvalatikarmaṇaḥ*) From the root ruc, a verb of blazing. सूर्यमस्या वत्समाह साहसचर्याद्रसहरणाद्वा (*sūryamasyā vatsamāha sāhasacaryādrasaharaṇādvā*) He calls the sun her calf, from companionship or from taking away the moisture. “ऋशती श्वेत्यागात् (*ṛśatī śvetyāgāt*)” Rishati, Shvetya has come. श्वेत्या श्वेततेः (*śvetyā śvetateḥ*) Shvetya is from shvetate. आरैक् कृष्णा सदनान्यस्याः (*āraik kṛṣṇā sadanānyasyāḥ*) She has given up; dark, her abodes. कृष्णावर्णा रात्रिः (*kṛṣṇāvarṇā rātriḥ*) Night is of dark colour. कृष्णं कृष्यतेर्नि कृष्टो वर्णः (*kṛṣṇaṃ kṛṣyaterni kṛṣṭo varṇaḥ*) Krishna is from the root krish: a low colour. अथैने संस्रौति (*athaine saṃsrauti*) Then he praises these two: “समानबंधू (*samānabandhū*)” समानबंधने (*samānabandhane*) having the same bond; “अमृते (*amṛte*)” अमरधर्माणौ (*amaradharmāṇau*) of undying nature; “अनूची (*anūcī*)” अनूच्यावितीतरेतरमभिप्रेत्य (*anūcyāvitītaretaramabhipretya*) following each other, meaning each following the other; “द्यावा वर्णं चरतः (*dyāvā varṇaṃ carataḥ*) ते एव द्यावौ द्योतनात् (*te eva dyāvau dyotanāt*) those two are the two shining ones from their shining. अपि वा द्यावा चरतस्तया सह चरत इति स्यात् (*api vā dyāvā caratastayā saha carata iti syāt*) Or "the two shining ones move": it may be that they move with her. आमिनाने आमिन्वाने अन्योन्यस्याध्यात्मं कुर्वाणे (*āmināne āminvāne anyonyasyādhyātmaṃ kurvāṇe*) "Exchanging" means making each other's nature their own.
+
+<!-- P3401095 -->
+This mantra is given here to explain the meaning stated in the previous mantra. The speaker of this mantra says that the time of dawn has given birth to a very radiant child called the sun, and compares the time of dawn that is with the sun to a mother who, having borne a very radiant child, is with her child. Just as a child sucks the milk of its mother's breast, the sun, who with his rays drinks the dew falling at night, is compared to the child. Following worldly usage, the two meanings of vatsa, child and mother, are explained here.
+
+<!-- P3401096 -->
+The word rishati is explained as having the nature of possessing great brightness. The time of dawn, having a very white colour and full of brightness, is compared to a mother wearing a white silk sari who has just given birth to a child. In the same way it is explained that the time of dawn has come.
+
+<!-- P3401097 -->
+Night, being of dark colour, comes near to the time of dawn, who has borne a child, and, having looked at him, goes away. That is, the custom of relatives enquiring after the welfare of a mother who has given birth is shown here. By this, night is the part before the time of dawn.
+
+**Progress note:** Done through PDF page 225
