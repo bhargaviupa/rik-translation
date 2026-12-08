@@ -80,6 +80,14 @@ def nxt(n):
 
 def norm(s): return re.sub(r'[\s\-\u200c\u200d–—]+', '', s)
 
+def diverge(seg, kn):
+    a, b = norm(seg), norm(kn); lo, hi = 0, len(a)
+    while lo < hi:
+        m = (lo + hi + 1) // 2
+        if a[:m] in b: lo = m
+        else: hi = m - 1
+    return f"the copy matches the Kannada up to '{a[max(0,lo-12):lo]}' and then goes wrong at '{a[lo:lo+8]}' (check this spot letter by letter in kn.md)"
+
 def numbers(s): return set(re.findall(r'\d+', s.translate(KDIG)))
 
 def gates(n, wd, k=None):
@@ -94,7 +102,7 @@ def gates(n, wd, k=None):
         t = got.get(p['id'], ''); i = p['id']
         if not t: prob.append(f'{i}: empty'); continue
         for seg in re.findall(r'⟦([^⟧]*)⟧', t):
-            if seg.strip() and norm(seg) not in norm(p['kn']): prob.append(f'{i}: ⟦{seg[:30]}⟧ not in kn.md'); break
+            if seg.strip() and norm(seg) not in norm(p['kn']): prob.append(f'{i}: ⟦{seg[:30]}…⟧ not in kn.md; {diverge(seg, p["kn"])}'); break
         if t.count('⟦') != t.count('⟧'): prob.append(f'{i}: unbalanced ⟦ ⟧')
         outside = re.sub(r'⟦[^⟧]*⟧|\*\*NOTE\*\*\{[^}]*\}', '', t)
         if re.search(r'[ऀ-ॿ]', outside): prob.append(f'{i}: Devanagari typed')

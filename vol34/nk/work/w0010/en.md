@@ -11,7 +11,7 @@ The fifth section in the first chapter.
 ———
 
 [P3400086]
-⟦ವಾಯುರ್ವಾ ತ್ವಾ ಮನುರ್ವಾತ್ವೇತಿ ಅಹ⟧ ⟦ಇತಿ ಚ ಹ ಇತಿ⟧ ⟦ಚ ವಿನಿಗ್ರಹಾರ್ಥೀಯೌ ಪೂರ್ವೇಣ ಸಂಪ್ರಯುಜ್ಯೇತೇ⟧ ⟦ಅಯಮಹೇದಂ ಕರೋತ್ವಯಮಿದಮಿದಂ ಹ ಕರಿಷ್ಯತೀದಂ⟧ ⟦ನ ಕರಿಷ್ಯತೀತ್ಯಥಾಪ್ಯುಕಾರ ಏತಸ್ಮಿನ್ನೇವಾರ್ಥ ಉತ್ತರೇಣ⟧ ⟦ಮೃಷೇ-ಮೇ ವದಂತಿ ಸತ್ಯಮು ತೇ⟧ ⟦ವದಂತೀತ್ಯಥಾಪಿ ಪದಪೂರಣ ಇದಮು ತದು⟧ ⟦ಹೀತ್ಯೇಷೋಽನೇಕಕರ್ಮೇದಂ ಹಿ ಕರಿಷ್ಯತೀತಿ ಹೇತ್ವಪದೇಶೇ⟧ ⟦ಕಥಂ ಹಿ ಕರಿಷ್ಯತೀತ್ಯನುಪೃಷ್ಟೇ ಕಥಂ⟧ ⟦ಹಿ ವ್ಯಾಕರಿಷ್ಯತೀತ್ಯಸೂಯಾಯಾಂ ಕಿಲೇತಿ ವಿದ್ಯಾಪ್ರಕರ್ಷ⟧ ⟦ಏವಂ ಕಿಲೇತ್ಯಥಾಪಿ ನ ನನು⟧ ⟦ಇತ್ಯೇತಾಭ್ಯಾಂ ಸಂಪ್ರಯುಜ್ಯತೇಽನುಪೃಷ್ಟೇ ನ ಕಿಲೈವಂ⟧ ⟦ನನು ಕಿಲೈವಂ ಮೇತಿ ಪ್ರತಿಷೇಧೇ⟧ ⟦ಮಾ ಕಾರ್ಷೀ-ರ್ಮಾ ಹಾರ್ಷೀರಿತಿ ಚ⟧ ⟦ಖಲ್ವಿತಿ ಚ ಖಲು ಕೃತ್ವಾ⟧ ⟦ಖಲು ಕೃತಮಥಾಪಿ ಪದಪೂರಣ ಏವಂ⟧ ⟦ಖಲು ತದ್ಬಭೂವೇತಿ ಶಶ್ವದಿತಿ ವಿಚಿಕಿತ್ಸಾರ್ಥೀಯೋ⟧ ⟦ಭಾಷಾಯಾಂ ಶಶ್ವದೇವಮಿತ್ಯನುಪೃಷ್ಟ ಏವಂ ಶಶ್ವದಿತ್ಯಸ್ವಯಂಪೃಷ್ಟೇ⟧ ⟦ನೂನಮಿತಿ ವಿಚಿಕಿತ್ಸಾರ್ಥೀಯೋ ಭಾಷಾಯಾಮುಭಯಮನ್ವಧ್ಯಾಯಂ ವಿಚಿಕಿತ್ಸಾರ್ಥೀಯಶ್ಚ⟧ ⟦ಪದಪೂರಣಶ್ಚಾಗಸ್ತ್ಯ ಇಂದ್ರಾಯ ಹವಿರ್ನಿರುಪ್ಯ ಮರುದ್ಭ್ಯಃ⟧ ⟦ಸಂಪ್ರದಿತ್ಸಾಂಚಕಾರ⟧ ⟦ಸ ಇಂದ್ರ ಏತ್ಯ ಪರಿದೇವಯಾಂ⟧ ⟦ಚಕ್ರೇ⟧ (5)
+⟦ವಾಯುರ್ವಾ ತ್ವಾ ಮನುರ್ವಾತ್ವೇತಿ ಅಹ⟧ ⟦ಇತಿ ಚ ಹ ಇತಿ⟧ ⟦ಚ ವಿನಿಗ್ರಹಾರ್ಥೀಯೌ ಪೂರ್ವೇಣ ಸಂಪ್ರಯುಜ್ಯೇತೇ⟧ ⟦ಅಯಮಹೇದಂ ಕರೋತ್ವಯಮಿದಮಿದಂ ಹ ಕರಿಷ್ಯತೀದಂ⟧ ⟦ನ ಕರಿಷ್ಯತೀತ್ಯಥಾಪ್ಯುಕಾರ ಏತಸ್ಮಿನ್ನೇವಾರ್ಥ ಉತ್ತರೇಣ⟧ ⟦ಮೃಷೇ-ಮೇ ವದಂತಿ ಸತ್ಯಮು ತೇ⟧ ⟦ವದಂತೀತ್ಯಥಾಪಿ ಪದಪೂರಣ ಇದಮು ತದು⟧ ⟦ಹೀತ್ಯೇಷೋಽನೇಕಕರ್ಮೇದಂ ಹಿ ಕರಿಷ್ಯತೀತಿ ಹೇತ್ವಪದೇಶೇ⟧ ⟦ಕಥಂ ಹಿ ಕರಿಷ್ಯತೀತ್ಯನುಪೃಷ್ಟೇ ಕಥಂ⟧ ⟦ಹಿ ವ್ಯಾಕರಿಷ್ಯತೀತ್ಯಸೂಯಾಯಾಂ ಕಿಲೇತಿ ವಿದ್ಯಾಪ್ರಕರ್ಷ⟧ ⟦ಏವಂ ಕಿಲೇತ್ಯಥಾಪಿ ನ ನನು⟧ ⟦ಇತ್ಯೇತಾಭ್ಯಾಂ ಸಂಪ್ರಯುಜ್ಯತೇಽನುಪೃಷ್ಟೇ ನ ಕಿಲೈವಂ⟧ ⟦ನನು ಕಿಲೈವಂ ಮೇತಿ ಪ್ರತಿಷೇಧೇ⟧ ⟦ಮಾ ಕಾರ್ಷೀ-ರ್ಮಾ ಹಾರ್ಷೀರಿತಿ ಚ⟧ ⟦ಖಲ್ವಿತಿ ಚ ಖಲು ಕೃತ್ವಾ⟧ ⟦ಖಲು ಕೃತಮಥಾಪಿ ಪದಪೂರಣ ಏವಂ⟧ ⟦ಖಲು ತದ್ಬಭೂವೇತಿ ಶಶ್ವದಿತಿ ವಿಚಿಕಿತ್ಸಾರ್ಥೀಯೋ⟧ ⟦ಭಾಷಾಯಾಂ ಶಶ್ವದೇವಮಿತ್ಯನುಪೃಷ್ಟ ಏವಂ ಶಶ್ವದಿತ್ಯಸ್ವಯಂಪೃಷ್ಟೇ⟧ ⟦ನೂನಮಿತಿ ವಿಚಿಕಿತ್ಸಾರ್ಥೀಯೋ ಭಾಷಾಯಾಮುಭಯಮನ್ವಧ್ಯಾಯಂ ವಿಚಿಕಿತ್ಸಾರ್ಥೀಯಶ್ಚ⟧ ⟦ಪದಪೂರಣಶ್ಚಾಗಸ್ತ್ಯ ಇಂದ್ರಾಯ ಹವಿರ್ನಿರುಪ್ಯ ಮರುದ್ಭ್ಯಃ⟧ ⟦ಸಂಪ್ರದಿತ್ಸಾಂಚಕಾರ⟧ ⟦ಸ ಇಂದ್ರ ಏತ್ಯ ಪರಿದೇವಯಾಂ⟧ ⟦ಚಕ್ರೇ⟧ (5) The words aha and ha are both used in the sense of restraint and are joined with the preceding word: 'Let this one do this'; 'this one will do this, will not do this'. The particle u is used in this same sense, joined with the following word: 'They speak falsely to me, they speak truly to you'; it is also a filler of the verse, as in 'this, that'. The word hi is used for many acts and in giving a reason: 'for he will do this'; in a question: 'how indeed will he do it?'; and in reproach: 'how indeed will he explain?'. Kila means the excellence of knowledge: 'thus indeed'. Na and nanu are used together in a question: 'not so, is it not so?'. Ma is used in prohibition: 'do not do, do not take'. Khalu appears in 'having done indeed', 'it was done indeed', and also as a filler: 'thus indeed it came to be'. Shashvat is used in the sense of repetition, and in common speech in a question, 'always thus?', and when one is not asked, 'thus always'. Nunam is used in the sense of doubt in common speech; both are found in each chapter, in the sense of doubt and as fillers. Agastya, having prepared an oblation for Indra, wished to give it to the Maruts; Indra came and lamented. (5)
 
 [P3400087]
 ———
@@ -29,7 +29,7 @@ In the previous section the discussion of the particle ⟦ವಾ⟧ was begun, a
 In the mantra above, the particle ⟦ವಾ⟧ in ⟦ವಾಯುರ್ವಾ ತ್ವಾ ಮನುರ್ವಾ ತ್ವಾ⟧ ⟦ಗಂಧರ್ವಾಃ⟧ indicates the sense of the word ⟦ಅಪಿ⟧, that is, "and". The meaning of this sentence is: Vayu and the Gandharvas.
 
 [P3400092]
-⟦ಅಹ ಇತಿ ಚ ಹ⟧ ⟦ಇತಿ ಚ ವಿನಿಗ್ರಹಾರ್ಥೀಯೌ ಪೂರ್ವೇಣ⟧ ⟦ಸಂ ಪ್ರಯುಜ್ಯೇತೇ ಅಯಮಹೇದಂ ಕರೋತ್ವಯಮಿದಮಿದಂ⟧ ⟦ಹ ಕರಿಷ್ಯತೀದಂ ನ ಕರಿಷ್ಯತೀತಿ⟧
+⟦ಅಹ ಇತಿ ಚ ಹ⟧ ⟦ಇತಿ ಚ ವಿನಿಗ್ರಹಾರ್ಥೀಯೌ ಪೂರ್ವೇಣ⟧ ⟦ಸಂ ಪ್ರಯುಜ್ಯೇತೇ ಅಯಮಹೇದಂ ಕರೋತ್ವಯಮಿದಮಿದಂ⟧ ⟦ಹ ಕರಿಷ್ಯತೀದಂ ನ ಕರಿಷ್ಯತೀತಿ⟧ The words aha and ha are used in the sense of restraint and are joined with the preceding word: 'Let this one do this'; 'this one will do this, will not do this'.
 
 [P3400093]
 The two particles ⟦ಅಹ⟧ and ⟦ಹ⟧ indicate mutual opposition in a sentence. For example, in the sentence ⟦ಅಯಮಹೇದಂ ಕರೋತ್ವಯಮಿದಂ⟧ the meaning is: let this one (Yajnadatta) do this work, let that one (Devadatta) do this (or that) work. When one says "this work, that work", it is clear that the two works are different. Therefore when two works that are opposed to each other, that is, not of one kind, are indicated, the particle ⟦ಅಹ⟧ is used. In the same way in ⟦ಇದಂ ಹ ಕರಿಷ್ಯತೀದಂ ನ⟧ ⟦ಕರಿಷ್ಯತೀತಿ⟧, he will do this work, he will not do that work, the particle ⟦ಹ⟧ also indicates separate works that differ from each other.
@@ -59,7 +59,7 @@ Not in the sense stated above, the particle ⟦ಉ⟧ is used for completing the
 The particle ⟦ಉ⟧ in these two verses has no special meaning.
 
 [P3400102]
-⟦ಹೀತ್ಯೇಷೋಽನೇಕಕರ್ಮೇದಂ ಹಿ ಕರಿಷ್ಯತೀತಿ ಹೇತ್ವಪದೇಶೇ⟧ ⟦ಕಥಂ ಹಿ ಕರಿಷ್ಯತೀತ್ಯನುಪೃಷ್ಟೇ ಕಥಂ⟧ ⟦ಹಿ ವ್ಯಾಕರಿಷ್ಯತೀತ್ಯಸೂಯಾಯಾಂ⟧
+⟦ಹೀತ್ಯೇಷೋಽನೇಕಕರ್ಮೇದಂ ಹಿ ಕರಿಷ್ಯತೀತಿ ಹೇತ್ವಪದೇಶೇ⟧ ⟦ಕಥಂ ಹಿ ಕರಿಷ್ಯತೀತ್ಯನುಪೃಷ್ಟೇ ಕಥಂ⟧ ⟦ಹಿ ವ್ಯಾಕರಿಷ್ಯತೀತ್ಯಸೂಯಾಯಾಂ⟧ The word hi is used for many acts and in giving a reason: 'for he will do this'; in a question: 'how indeed will he do it?'; and in reproach: 'how indeed will he explain?'.
 
 [P3400103]
 The particle ⟦ಹಿ⟧ is used when many kinds of action are spoken of. In ⟦ಇದಂ ಹಿ ಕರಿಷ್ಯತಿ⟧, he will do it, ⟦ಹಿ⟧ is used to indicate a reason. ⟦ಕಥಂ ಹಿ ವ್ಯಾಕರಿಷ್ಯತೀತ್ಯನುಪೃಷ್ಟೇ⟧: ⟦ಹಿ⟧ is used also when the question is asked, "How will he do it?"; and ⟦ಕಥಂ ಹಿ ವ್ಯಾಕರಿಷ್ಯತೀತ್ಯಸೂಯಾಯಾಂ⟧ when one asks with envy how he can explain (give the meaning of) it. Envy (asuya) means censure, intolerance of the good qualities of others.

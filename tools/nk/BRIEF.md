@@ -28,3 +28,4 @@ Every id of kn.md, once, in the same order, each alone on its line in square bra
 10. In an English that quotes a Sanskrit word as a name or term without ⟦ ⟧, write it plainly without diacritics (Vayu, Surya, kanda).
 11. **A paragraph that is only Sanskrit** (a Nirukta sentence, a sutra, a verse) is not left as bare ⟦ ⟧ copies: after each copy give the English rendering of its meaning (as the commentary after it explains it), so that every paragraph reads in English. The gate refuses a long paragraph with almost no English.
 12. A danda ।/॥ or a line-break hyphen inside ⟦ ⟧ may be kept or dropped; split a copy at a danda if you like.
+13. A ⟦ ⟧ copy must not cross a space or line break inside a sandhi-joined word and must not contain a stray joiner or dash: copy word groups only, and when the gate says where the copy goes wrong, look at exactly that spot in kn.md.
