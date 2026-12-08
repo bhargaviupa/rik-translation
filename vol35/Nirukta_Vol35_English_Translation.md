@@ -660,4 +660,80 @@ These verses are to be recited. These verses, which contain words indicating gro
 <!-- P3500218 -->
 ताहमसानीत्यसावब्रवीच्चित्रविहिताहमितीयं तस्मान्नक्षत्रविहितासौ चित्रविहितेयं (*tāhamasānītyasāvabravīccitravihitāhamitīyaṃ tasmānnakṣatravihitāsau citravihiteyaṃ*) "May I be that," said the one (the sky); "I am adorned with variegated lights," said this one (the earth); therefore the sky is adorned with stars and the earth is variegated. य एवं द्यावापृथिव्योर्वरं वेदैनं वरो गच्छति स आभ्यामेव प्रसूत इंद्रो वृत्रमहन् (*ya evaṃ dyāvāpṛthivyorvaraṃ vedainaṃ varo gacchati sa ābhyāmeva prasūta indro vṛtramahan*) Whoever thus knows the boon of Heaven and Earth, the boon comes to him; Indra, impelled by these two, slew Vritra.
 
-**Progress note:** Done through PDF page 33
+<!-- done W0007 (PDF pp. 33-37) -->
+<!-- P3500219 -->
+Then Indra completed fully the ghee portions and the oblations that were the means of Vritra's slaying, took the thunderbolt in his hand, and rushed forward facing Vritra with the intention of killing him. Then Heaven and Earth (earth and the intermediate region) held Indra back, saying, "O Indra, do not kill Vritra. He pervades the whole region from the earth up to heaven. He rests upon us, and we cannot give him up." When Indra did not agree to this, Heaven and Earth again said to Indra, "O Indra, if we are to give room for the killing of Vritra, you must grant the boon we ask." Indra said, "So be it." Then the sky (heaven) asked as a boon that it should be adorned with stars. The earth asked as a boon that it should be filled with wonderful things of many kinds, such as men, animals, trees, mountains, rivers and seas. Indra granted the boon accordingly. The man who knows this manner in which Heaven and Earth obtained their boon obtains the desired objects he wishes and enjoys happiness. Then Indra, having received the permission of Heaven and Earth, struck Vritra with the thunderbolt and killed him.
+
+<!-- P3500220 -->
+ते देवा वृत्रग्ं हत्वाग्नीषोमावब्रुवन् हव्यं नो वहतमिति (*te devā vṛtragṃ hatvāgnīṣomāvabruvan havyaṃ no vahatamiti*) The gods, having slain Vritra, said to Agni and Soma, "Carry our offering." तावब्रूतामुप तेजसौ वै त्या वृत्रे वै त्वयोस्तेज इति (*tāvabrūtāmupa tejasau vai tyā vṛtre vai tvayosteja iti*) The two said, "We are deprived of brilliance; our brilliance is in Vritra." तेऽब्रुवन् क इदमुच्छैतीति गौरित्यब्रुवन्त्सौर्वाव सर्वस्य विश्रमिति (*te 'bruvan ka idamucchaitīti gaurityabruvantsaurvāva sarvasya viśramiti*) The gods said, "Who will fetch this?" They said, "The cow, who is the friend of all." साब्रवील्वरं वृण्यै मय्येव सतोभयोन भुनजाथ्ला इति (*sābravīlvaraṃ vṛṇyai mayyeva satobhayona bhunajāthlā iti*) She said, "Let me choose a boon: that people may enjoy both while it remains in me." **NOTE** तद्वाराहरत्तस्माद्गवि सतोभयेन भुंजते (*tadvārāharattasmādgavi satobhayena bhuñjate*) She brought it; therefore people enjoy both from the cow. एतद्वा अग्नेस्तेजोयद्घृतमेतत्सोमस्य यत्पयो य एवव्ग्नीषोमयो स्तेजो वेद तेजुस्व्येव भवति (*etadvā agnestejoyadghṛtametatsomasya yatpayo ya evavgnīṣomayo stejo veda tejusvyeva bhavati*) The ghee is the brilliance of Agni, the milk is that of Soma; whoever knows thus the brilliance of Agni and Soma becomes brilliant.
+
+<!-- P3500221 -->
+After the slaying of Vritra, all the gods who were near Indra said to Agni and Soma, "O deities Agni and Soma, you have now come back from the mouth of Vritra. From now on carry and bring to us the oblations offered in sacrifices and the like, and present them to us." To this Agni and Soma said to the gods, "O gods, we have been in the body of Vritra for a long time and have been deprived of brilliance by his biting and the like; that is, our strength has shrunk. All our strength or brilliance has stayed behind in Vritra." Then the gods consulted among themselves how to bring back the brilliance that Agni and Soma had left in Vritra's body. Since the cow does harm to no one and behaves with friendliness towards all, they said that she should be sent and the brilliance in Vritra be brought. She said, "So be it, but the brilliance that I bring, in the form of milk and ghee, must always remain in me. People must obtain them from me and carry out their meals and the like. If you grant this boon I shall bring it." The gods said "So be it" and granted the boon accordingly. Having received the boon, the cow brought that brilliance. As the result of this granting of the boon, even now the people in the world constantly obtain from cows nourishing food such as milk and ghee, and eat. Here ghee is said to be the brilliance of Agni. Therefore in sacrifices people make offerings in the fire with ghee and make the fire blaze up. Milk is said to be the brilliance of Soma. For Soma is liquid like milk, and to increase the taste of the soma juice milk is mixed with it. This is called गवाशिर (*gavāśira*) (the milk mixture). By mixing milk in this way the brilliance, or essence (the taste), of Soma increases. The man who knows the greatness of the brilliance of Agni and of Soma in this way becomes brilliant.
+
+<!-- P3500222 -->
+ब्रह्मवादिनो वदंति किंदेवत्यं पौर्णमासमिति प्राजापत्यमिति ब्रूयात्ते- नेंद्रं ज्येष्ठं पुत्रं निरवासाययदिति (*brahmavādino vadanti kindevatyaṃ paurṇamāsamiti prājāpatyamiti brūyātte- nendraṃ jyeṣṭhaṃ putraṃ niravāsāyayaditi*) The expounders of the sacred knowledge say, "To which deity does the full-moon sacrifice belong?" One should say, "To Prajapati; by it he settled Indra, his eldest son, in his inheritance." तस्माज्ज्येष्ठं पुत्रं धनेन निरवासयंति (*tasmājjyeṣṭhaṃ putraṃ dhanena niravāsayanti*) Therefore people settle the eldest son with the wealth.
+
+<!-- P3500223 -->
+(Taittiriya Samhita 2-5-2-1 to 7)
+
+<!-- P3500224 -->
+The expounders of the sacred knowledge ask who is the chief deity of this sacrifice called the full-moon sacrifice. In answer they should be told that Prajapati is the deity presiding over the sacrifice. But in this sacrifice there is no share of the oblation for Prajapati; so how is Prajapati the deity of this sacrifice? The answer is that in former times Prajapati created all the sacrifices. This matter is--
+
+<!-- P3500225 -->
+प्रजापतिर्यज्ञानसृजताग्निहोत्रं चाग्निष्टोमं च पौर्णमासीं चोक्थ्यं चामावास्यां चातिरात्रं च (*prajāpatiryajñānasṛjatāgnihotraṃ cāgniṣṭomaṃ ca paurṇamāsīṃ cokthyaṃ cāmāvāsyāṃ cātirātraṃ ca*) Prajapati created the sacrifices: the agnihotra and the agnishtoma, the full-moon sacrifice and the ukthya, the new-moon sacrifice and the atiratra.
+
+<!-- P3500226 -->
+(Taittiriya Samhita 1-5-9-1)
+
+<!-- P3500227 -->
+stated in this sentence of the sacred text. That is to say, it is said here that Prajapati created all the sacrifices: the agnihotra, the agnishtoma, the paurnamasi (the sacrifice performed on the day of the full moon), the ukthya, the amavasya (the sacrifice performed on the day of the new moon), the atiratra and others. All the sacrifices created by Prajapati became his own property. Therefore, as is the custom in worldly affairs, that is, as one gives one's property to one's eldest son, Prajapati entrusted to his eldest son Indra the chief divinity of these sacrifices. This matter is stated in the very same sentence of the Taittiriya Samhita: तेनेंद्रं निरवासाययत्तेनेंद्रः परमां काष्ठामगच्छत् (*tenendraṃ niravāsāyayattenendraḥ paramāṃ kāṣṭhāmagacchat*) By it he settled Indra in his inheritance, and by it Indra reached the highest point. Therefore all the oblations offered in the full-moon sacrifice to Indra the son are to be regarded as offered to Prajapati the father. For this reason it is the usage to say that this sacrifice called the full-moon sacrifice is prajapatya, that is, related to Prajapati. Following this custom, even now in worldly affairs it is the practice that a father gives all his property, wealth and the rest, to his eldest son.
+
+<!-- P3500228 -->
+The story of the goddess Prasaha
+
+<!-- P3500229 -->
+The gods said to Indra, "O Indra, we honoured you and offered you in the sacrifice all the choice things you wished. You have taken all the choice things yourself. Give some of them to us too." Indra said, "That cannot be. I desired all these choice things myself. They all came to me. What reason is there to give them to you?" The gods said again, "O Indra, do not refuse our prayer in this way. Give us too a small share." When they prayed thus, Indra looked on them with a gracious eye. He said nothing more.
+
+<!-- P3500230 -->
+ते देवा अब्रुवन्नियं वा इंद्रस्य प्रिया जाया वावाता प्रासहा नामा- स्यामोवेच्छामहा इति (*te devā abruvanniyaṃ vā indrasya priyā jāyā vāvātā prāsahā nāmā- syāmovecchāmahā iti*) The gods said, "This one is Indra's beloved wife, Vavata, named Prasaha; let us ask her." तथेति तस्यामैच्छंत सैनानब्रवीत्प्रातर्वः प्रतिवक्तास्मीति (*tatheti tasyāmaicchanta sainānabravītprātarvaḥ prativaktāsmīti*) "So be it," they said, and approached her; she said to them, "In the morning I shall give you an answer." तस्मात्स्त्रियः पत्याविच्छंते तस्मादुस्त्र्यनुरात्रं पत्याविच्छते (*tasmātstriyaḥ patyāvicchante tasmādustryanurātraṃ patyāvicchate*) Therefore women make their requests to their husbands, and therefore a woman makes her request to her husband in the night. तां प्रातरुपाय स्तैतदेव प्रत्यपद्यत (*tāṃ prātarupāya staitadeva pratyapadyata*) Coming to her in the morning, they received this very answer.
+
+<!-- P3500231 -->
+(Aitareya Brahmana 12-22)
+
+<!-- P3500232 -->
+Since Indra said no word, the gods did not understand Indra's intention. They therefore spoke among themselves thus: "This woman who is now before us is Indra's beloved wife. She is of the middle class. Her name is Vavata. Kings have three kinds of wives. Among them the wife of the highest class is called Mahishi, the wife of the middle class Vavata, and the wife of the lowest class Parivritti; this is the usage. Therefore in the duties that women must perform in the horse sacrifice, the Mahishi is designated by the word भूः (*bhūḥ*), the wife called Vavata by the word भुवः (*bhuvaḥ*), and the wife called Parivritti by the word सुवः (*suvaḥ*). Among these three, the wife of the middle class called Vavata has the name Prasaha. For this wife, knowing her husband's wish and acting accordingly, is capable of doing all work with force, and so she is very dear to the king. It is therefore proper to learn the intention of King Indra through her." Understanding this, they laid their matter before her. Hearing it, Vavata said, "O gods, now is not the right time to tell Indra your matter and learn his intention. In the world it is the custom for women to tell their husbands any important matter at night when they are alone. When one is alone there are no obstacles or fears of any kind, so the man listens sympathetically to what the woman says and gives a fitting answer. Therefore tonight, when I am alone with Indra, I shall bring up your matters and learn Indra's intention. So if you come tomorrow morning I shall tell you Indra's reply." The gods said "So be it", and came the next morning at dawn and asked. Then Vavata gave as her reply this sentence in the form of a mantra
+
+<!-- P3500233 -->
+यद्वावान पुरुतमं पुराषाळा वृत्रहेंद्रो नामान्यस्पाः (*yadvāvāna purutamaṃ purāṣāḷā vṛtrahendro nāmānyaspāḥ*) Because Indra, slayer of Vritra, the most manifold, the conqueror among the ancients, bears his names, अचेति प्रासहस्पतिस्तुविष्मान् यदीमुश्मसि कर्तवे करत्तत् (*aceti prāsahaspatistuviṣmān yadīmuśmasi kartave karattat*) it is known that he is Prasahaspati, the mighty; what we desire to be done, that he will do.
+
+<!-- P3500234 -->
+(Rigveda Samhita 10-74-6)
+
+<!-- P3500235 -->
+Among the men of old, Indra slew Vritra, became victorious in many other battles too, and gained fame throughout the world. Therefore Indra has the name प्रासहस्पति (*prāsahaspati*). Pra means exceeding, सहः (*sahaḥ*) is strength, पतिः (*patiḥ*) is lord; the name is meaningful, meaning "the exceedingly strong one". Having won such a name by the great deed of slaying Vritra, and having spread through the whole world that honorific names such as the Mahendra cup and the midday pressing are very dear to him, this Indra knows what the gods desire, and he is very strong--this is the meaning of the three quarter-verses of this verse. This is what Vavata told the gods.
+
+<!-- P3500236 -->
+इंद्रो वै प्रासहस्पतिस्तुविष्मान् (*indro vai prāsahaspatistuviṣmān*) Indra is indeed Prasahaspati, the mighty. यदीमुश्मसि कर्तवे करत्तदिति यदेवै- तदवोचामाकरत्तदित्येवैनांस्तदब्रवीत् (*yadīmuśmasi kartave karattaditi yadevai- tadavocāmākarattadityevaināṃstadabravīt*) By "what we desire to be done, that he will do" she told them: what we said, that he has done.
+
+<!-- P3500237 -->
+Hearing the answer that Vavata gave with the three quarter-verses of the mantra as stated above, the gods--
+
+<!-- P3500238 -->
+यदीमुश्मसि कर्तवे करत्तत् (*yadīmuśmasi kartave karattat*) What we desire to be done, that he will do.
+
+<!-- P3500239 -->
+conversed among themselves with the fourth quarter-verse. If we gods too have a share in the sacrifice, and if Indra arranges that share of the sacrifice for us, then Indra will fulfil our wish; or, if the sentence of this fourth quarter-verse is taken as Vavata's own reply, then it means: O gods, Indra will fulfil, or he will fulfil, the matter for which you thought and prayed to Indra. This is the meaning of the fourth quarter-verse, and it is stated clearly here--
+
+<!-- P3500240 -->
+ते देवा अब्रुवन्नस्यैस्या इहास्तु योनोस्मिन्न वैकमुपवेदिति (*te devā abruvannasyaisyā ihāstu yonosminna vaikamupavediti*) The gods said, "Let her too have a place here; let her not be left out of this one rite." तथेति तस्या अस्यैत्राकुर्वन् (*tatheti tasyā asyaitrākurvan*) "So be it," they said, and they made it so for her.
+
+<!-- P3500241 -->
+Hearing the reply of Vavata thus given, the gods thought: "This Vavata has done us gods a great service. Therefore we must do her a service in return. It is not known whether this Vavata has any connection with the nishkevalya shastra mantra or not. Whatever it be, let us arrange a fitting connection for this Vavata in the nishkevalya shastra mantra." So thinking, they did accordingly.
+
+<!-- P3500242 -->
+तस्मादेषात्रापि शस्यते यद्वावान पुरुतमं पुराषाळिति (*tasmādeṣātrāpi śasyate yadvāvāna purutamaṃ purāṣāḷiti*) Therefore here too this verse beginning with these words is recited.
+
+<!-- P3500243 -->
+Since the gods thus arranged for Vavata the connection with this verse (यद्वावान (*yadvāvāna*), Rigveda Samhita 10-39-6) in the nishkevalya shastra mantra, this verse is called the धाय्यामंत्र (*dhāyyāmantra*) (dhayya mantra, a supplementary verse) in the nishkevalya shastra mantra. **NOTE**
+
+**Progress note:** Done through PDF page 37
