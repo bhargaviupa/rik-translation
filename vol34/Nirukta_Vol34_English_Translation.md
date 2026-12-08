@@ -9715,4 +9715,179 @@ The fifteenth section.
 <!-- P3403160 -->
 The meaning of the verse beginning कनीनकेव (*kanīnakeva*): your two golden-coloured horses shine at the places of sacrifice like charming dolls standing on a stage that is skilfully made, new and small.
 
-**Progress note:** Done through PDF page 547
+<!-- done W0111 (PDF pp. 547-553) -->
+<!-- P3403161 -->
+कनीनिकेव (*kanīnikeva*): kaninike means two maidens. कन्या कमनीया भवति (*kanyā kamanīyā bhavati*): a maiden is called kanya because she is attractive to look at, or because everyone desires her. कमनेनानीयत इतिवा (*kamanenānīyata itivā*): or she is called kanya because she is led away with love. कनतेर्वा स्यात्कांतिकर्मणः (*kanatervā syātkāntikarmaṇaḥ*): or the word kanya is formed from the root kan, meaning to desire, to love. कन्ययोरधिष्ठानप्रवचनानि सप्तम्या एकवचनानीति शाकपूणिः (*kanyayoradhiṣṭhānapravacanāni saptamyā ekavacanānīti śākapūṇiḥ*) The word kaninike also means the seat of the town on which maidens sit or on which dolls are set. According to Shakapuni this word and the four words विद्रधे नवे द्रुपदे अर्भके (*vidradhe nave drupade arbhake*) are words in the locative singular. But according to Yaska these words are adjectives of the word kanyake.
+
+<!-- P3403162 -->
+विद्धयोर्दारुपाद्ध्वोर्दारु दृणातेर्वा द्रूणातेर्वातस्मादेवा द्रु नवे (*viddhayordārupāddhvordāru dṛṇātervā drūṇātervātasmādevā dru nave*): the word kaninike also means carved wooden dolls. The word daru (wood) is formed from the root dri, meaning to split, to carve. The derivation of the word dru is the same. Nave means newly made.
+
+<!-- P3403163 -->
+नवे नवजाते अर्भके अवृद्धे ते यथा तदधिष्ठानेषु शोभेते एवं बभ्रू यामेषु शोभेते (*nave navajāte arbhake avṛddhe te yathā tadadhiṣṭhāneṣu śobhete evaṃ babhrū yāmeṣu śobhete*): as two newly made wooden dolls shine on their stand, so the two bay-coloured horses of Indra shine on their path. This is a praise of the two horses of Indra.
+
+<!-- P3403164 -->
+तुग्वनि (*tugvani*) (20)
+
+<!-- P3403165 -->
+इदु च मोदादिदं च मोदादित्यृषिः प्रसंख्यायाह (*idu ca modādidaṃ ca modādityṛṣiḥ prasaṅkhyāyāha*) The seer, having reckoned, says: he gave me this, and he gave me that. सुवास्त्वा अधि तुग्वनि (*suvāstvā adhi tugvani*) सुवास्तुर्नदी तुग्व तीर्थं भवति (*suvāsturnadī tugva tīrthaṃ bhavati*) Suvastu is a river; tugva is a ford. तूर्णमेतदायंति (*tūrṇametadāyanti*) People come to it quickly.
+
+<!-- P3403166 -->
+The seer called Saubhari, praising the king Trasadasyu who had given him gifts, said that the king gave him those and gave him these. The example of that verse is:
+
+<!-- P3403167 -->
+अदान्मे पौरुकुत्स्यः पंचाशतं त्रसदस्युर्वधूनां (*adānme paurukutsyaḥ pañcāśataṃ trasadasyurvadhūnāṃ*) Trasadasyu, the son of Purukutsa, gave me fifty brides, मंहिष्ठो अर्यः सत्पतिः (*maṃhiṣṭho aryaḥ satpatiḥ*) the most generous, the lord, the protector of the good.
+
+<!-- P3403168 -->
+(Rigveda Samhita 8-19-36)
+
+<!-- P3403169 -->
+Its meaning: Trasadasyu, the generous giver, protector of the good, son of Purukutsa, has given me brides numbering five hundred.
+
+<!-- P3403170 -->
+उत मे प्रयियोर्वयियोः सुवास्त्वा अधि तुग्वनि (*uta me prayiyorvayiyoḥ suvāstvā adhi tugvani*) And of my two, Prayiyu and Vayiyu, at the ford of the Suvastu, तिसृणां सप्ततीनां श्यावः प्रणेता भुवद्वसुर्दियानां पतिः (*tisṛṇāṃ saptatīnāṃ śyāvaḥ praṇetā bhuvadvasurdiyānāṃ patiḥ*) of three times seventy, Shyava became the leader, the wealthy lord of the gifts.
+
+<!-- P3403171 -->
+(Rigveda Samhita 8-19-37)
+
+<!-- P3403172 -->
+Its meaning: Shyava, the best of givers and leader of the sacrifice, gave me on the bank of the river Suvastu three times seventy (two hundred and ten) items of wealth, cattle and the like and garments and the like.
+
+<!-- P3403173 -->
+सुवास्त्वा अधि तुग्वनि (*suvāstvā adhi tugvani*) सुवास्तुर्नदी तुग्व तीर्थं भवति तूर्णमेतदायंति (*suvāsturnadī tugva tīrthaṃ bhavati tūrṇametadāyanti*): Suvastu is the name of a river. Tugva means a shallow place convenient for crossing a river, a ford. This is called tugva because at such a place people cross the river quickly. सुवास्त्वा अधि तुग्वनि (*suvāstvā adhi tugvani*): the seer describes that at the ford of the river Suvastu the king Trasadasyu gave him many kinds of gifts.
+
+<!-- P3403174 -->
+नंसंते (*naṃsante*) (21)
+
+<!-- P3403175 -->
+कुविन्नंसंते मरुतः पुनर्नः (*kuvinnaṃsante marutaḥ punarnaḥ*) पुनर्नो नमंते मरुतः (*punarno namante marutaḥ*) Will the Maruts bow to us again?
+
+<!-- P3403176 -->
+आ रुद्रस्य मीळ्हुषो विवासे कुविन्नंसंते मरुतः पुनर्नः (*ā rudrasya mīḷhuṣo vivāse kuvinnaṃsante marutaḥ punarnaḥ*) I worship the sons of the bountiful Rudra; will the Maruts again come to us? यत्सस्वर्तार्जिहीळिरे यदाविरव तदेन ईमहे तुराणां (*yatsasvartārjihīḷire yadāvirava tadena īmahe turāṇāṃ*) For the offence which they, the quick ones, have taken, whether open or hidden, we seek its remedy.
+
+<!-- P3403177 -->
+(Rigveda Samhita 7-58-5)
+
+<!-- P3403178 -->
+Its meaning: I worship and honour the Marut deities, sons of Rudra, the giver of desired things. May those Maruts show favour and come to us many times. Of the two kinds of sin (the inner and the outer), the one not shown outwardly and the one shown, by which the Maruts are provoked, we shall remove those two kinds of sin committed against them.
+
+<!-- P3403179 -->
+Nansante means they bow. Besides, नसरिराप्नोतिकर्मा वा नवतिकर्मा वा (*nasarirāpnotikarmā vā navatikarmā vā*): nansante may also mean they attain. We shall explain this word later (Nirukta 2-17).
+
+<!-- P3403180 -->
+नसंत (*nasanta*) (22)
+
+<!-- P3403181 -->
+नसंत इत्युपरिष्टाद्व्याख्यास्यामः (*nasanta ityupariṣṭādvyākhyāsyāmaḥ*) We shall explain nasanta further on.
+
+<!-- P3403182 -->
+We shall explain the word nasanta later. (7-17)
+
+<!-- P3403183 -->
+आहनसः (*āhanasaḥ*) (23)
+
+<!-- P3403184 -->
+ये ते मदा आहनसो विहायसस्तेभिरिंद्र चोदय दातवे मघं (*ye te madā āhanaso vihāyasastebhirindra codaya dātave maghaṃ*) Those exhilarations of yours which are ahanasah, vihayasah, with them urge Indra to give wealth. ये ते मदा आहननवंतो वंचन– वंतस्तैरिंद्रं चोदय दानाय मघं (*ye te madā āhananavanto vañcana– vantastairindraṃ codaya dānāya maghaṃ*) Those exhilarations of yours which have praises, which are deceiving, with them urge Indra to give wealth.
+
+<!-- P3403185 -->
+परि सोम प्रधन्वा स्वस्तये नृभिःपुनानो अभि वासयाशिरं (*pari soma pradhanvā svastaye nṛbhiḥpunāno abhi vāsayāśiraṃ*) Flow around, O Soma, for our welfare; purified by the men, clothe yourself with the milk mixture. ये ते मदा आहनसो विहायसस्तेभिरिंद्रं चोदय दातवे मघं (*ye te madā āhanaso vihāyasastebhirindraṃ codaya dātave maghaṃ*) Those exhilarations of yours which are ahanasah, vihayasah, with them urge Indra to give wealth.
+
+<!-- P3403186 -->
+(Rigveda Samhita 9-61-30)
+
+<!-- P3403187 -->
+Its meaning: O Soma, flow around for our welfare. Purified by the priests, you also take (mix) the milk and other substances. With those noisy and great juices of yours, urge Indra to give us wealth.
+
+<!-- P3403188 -->
+Ahanasah and vanchanavantah mean those who bewilder, those who gladden.
+
+<!-- P3403189 -->
+इति पंचदशः खंडः (*iti pañcadaśaḥ khaṇḍaḥ*) Thus the fifteenth section.
+
+<!-- P3403190 -->
+Here the fifteenth section is concluded.
+
+<!-- P3403191 -->
+Separator.
+
+<!-- P3403192 -->
+अथ षोडशः खंडः (*atha ṣoḍaśaḥ khaṇḍaḥ*) Now the sixteenth section.
+
+<!-- P3403193 -->
+The sixteenth section.
+
+<!-- P3403194 -->
+उपो अदर्शि शुंध्युवो न वक्षो नोधा इवा– विरकृत प्रियाणि (*upo adarśi śundhyuvo na vakṣo nodhā ivā– virakṛta priyāṇi*) Dawn has been seen near, like the bosom of the shining one; like Nodhas she has revealed her dear forms; अद्म सन्न संसतो बोधयंती शश्व– त्तमागात्पुनरेयुषीणां (*adma sanna saṃsato bodhayantī śaśva– ttamāgātpunareyuṣīṇāṃ*) like one seated at the meal, waking those asleep, she has come most constantly after those who return. (Rigveda Samhita 1-124-4) उपादर्शि शुंध्युवः शुंध्युरादित्यो भवति शोधनात्तस्यैव वक्षो भासोध्यूढमिदमुपीतरद्वक्ष एतस्मा देवाध्यूडं काये (*upādarśi śundhyuvaḥ śundhyurādityo bhavati śodhanāttasyaiva vakṣo bhāsodhyūḍhamidamupītaradvakṣa etasmā devādhyūḍaṃ kāye*) Shundhyu is Aditya, from purifying; his bosom is borne up by the light; this other, the bosom, is likewise borne on the body. शकुनिरपि शुंध्युरुच्यते शोधनादेवोदकचरो भवत्यापोऽपि शुंध्यव उच्यंते शोधनादेव (*śakunirapi śundhyurucyate śodhanādevodakacaro bhavatyāpo 'pi śundhyava ucyante śodhanādeva*) A bird too is called shundhyu, from purifying; it moves on the water; the waters too are called shundhyavah, from purifying. नोधा ऋषिर्भवति नवनं दधाति स यथा स्तुत्या कामाना– विष्करुत एवमुषारूपाण्याविष्करुतेऽद्मसदद्मान्नं भवत्यद्मसादिनीति वान्नसानिनीति वा (*nodhā ṛṣirbhavati navanaṃ dadhāti sa yathā stutyā kāmānā– viṣkaruta evamuṣārūpāṇyāviṣkarute 'dmasadadmānnaṃ bhavatyadmasādinīti vānnasāninīti vā*) Nodha is a seer, who produces newness; as he reveals desired things by his praise, so Usha reveals forms; admasad: adma is food; she is one who sits at food, or one who gives food. स्वसतो बोधयंती शश्वत्तमागात्पुनरेयुषीणां (*svasato bodhayantī śaśvattamāgātpunareyuṣīṇāṃ*) स्वपतो बोधयंती शाश्वतिकतमागात्पुनरागामिनीनां (*svapato bodhayantī śāśvatikatamāgātpunarāgāminīnāṃ*) Waking those who sleep, she has come most constantly after those who come again. ते वाशीमंत इष्मिणः (*te vāśīmanta iṣmiṇaḥ*) They are possessed of voice and quick. ईषणेन इति वैषणेन इति वार्षणेन इति वा (*īṣaṇena iti vaiṣaṇena iti vārṣaṇena iti vā*) Ishanena, or vaishanena, or varshanena. वाशीति वाङ्नाम वाश्यत इति सत्याः (*vāśīti vāṅnāma vāśyata iti satyāḥ*) Vashi is a name of speech, since it is uttered; the true ones. शंसावाध्वर्यो प्रति मे गृणेहींद्राय वाहः कृणवाव जुष्टं (*śaṃsāvādhvaryo prati me gṛṇehīndrāya vāhaḥ kṛṇavāva juṣṭaṃ*) Recite, O Adhvaryu; reply to me; for Indra let us two make a pleasing offering.
+
+<!-- P3403195 -->
+अभिवहनस्तुति मभिषवणप्रवादां स्तुतिं मन्यंत ऐंद्रीत्वेव शस्यते परितक्म्येत्युपरिष्टाद्व्याख्यास्यामः (*abhivahanastuti mabhiṣavaṇapravādāṃ stutiṃ manyanta aindrītveva śasyate paritakmyetyupariṣṭādvyākhyāsyāmaḥ*) The praise offered in carrying to the pressing, the praise they think of as addressed to Indra, is recited; we shall explain parita kmya further on (16).
+
+<!-- P3403196 -->
+आद्मसत् (*ādmasat*) (24)
+
+<!-- P3403197 -->
+उपो अदर्शि शुंध्युवो न वक्षो नोधा इवाविष्कृत प्रियाणि (*upo adarśi śundhyuvo na vakṣo nodhā ivāviṣkṛta priyāṇi*) Dawn has been seen near, like the bosom of the shining one; like Nodhas she has revealed her dear forms; अद्मसन्न संसतो बोधयंती शश्वत्तमागात्पुनरेयुषीणां (*admasanna saṃsato bodhayantī śaśvattamāgātpunareyuṣīṇāṃ*) like one seated at the meal, waking those asleep, she has come most constantly after those who return. (Rigveda Samhita 1–124–4) उपादर्शि शुंध्युवः शुंध्युरादित्यो भवति शोधनात्तस्यैव वक्षो भासोध्यूढमिदमुपीतरद्वक्ष एतस्मादेवाध्यूढं काये (*upādarśi śundhyuvaḥ śundhyurādityo bhavati śodhanāttasyaiva vakṣo bhāsodhyūḍhamidamupītaradvakṣa etasmādevādhyūḍhaṃ kāye*) Shundhyu is Aditya, from purifying; his bosom is borne up by the light; this other, the bosom, is likewise borne on the body. शकुनिरपि शुंध्युरुच्यते शोधनादेवोदकचरो भवत्यापोऽपि शुंध्यव उच्यंते शोधनादेव (*śakunirapi śundhyurucyate śodhanādevodakacaro bhavatyāpo 'pi śundhyava ucyante śodhanādeva*) A bird too is called shundhyu, from purifying; it moves on the water; the waters too are called shundhyavah, from purifying. नोधा ऋषिर्भवति नवनं दधाति स यथा स्तुत्या कामाना विष्करुत एवमुषारूपाण्याविष्कुरुतेऽद्मसदद्मान्नं भवत्यद्मसादिनीति वान्नसानिनीति वा (*nodhā ṛṣirbhavati navanaṃ dadhāti sa yathā stutyā kāmānā viṣkaruta evamuṣārūpāṇyāviṣkurute 'dmasadadmānnaṃ bhavatyadmasādinīti vānnasāninīti vā*) Nodha is a seer, who produces newness; as he reveals desired things by his praise, so Usha reveals forms; admasad: adma is food; she is one who sits at food, or one who gives food. ससतो बोध- यंती शश्वत्तमागात्पुनरेयुषीणां (*sasato bodha- yantī śaśvattamāgātpunareyuṣīṇāṃ*) स्वपतो बोध- यंती शाश्वतिकतमागात्पुनरागामिनीनां (*svapato bodha- yantī śāśvatikatamāgātpunarāgāminīnāṃ*) Waking those who sleep, she has come most constantly after those who come again.
+
+<!-- P3403198 -->
+The meaning of the verse beginning उपो अदर्शि (*upo adarśi*): Usha is seen by all close at hand, like the rays of the sun. Like the seer Nodha she assumes manifold forms dear to people. Like a mother who cooks food in the house and wakes her children, she rises regularly again and again, before all women who are accustomed to rise at dawn, waking the sleeping creatures.
+
+<!-- P3403199 -->
+उपादर्शि शुंध्युवः न (*upādarśi śundhyuvaḥ na*): Usha is visible to everyone like the rays of the sun. शुंध्युरादित्यो भवति शोधनात् (*śundhyurādityo bhavati śodhanāt*): shundhyu means Aditya, because Aditya purifies everything with his rays.
+
+<!-- P3403200 -->
+तस्यैव वक्षो भासोध्यूढमिदमुपीतरद्वक्ष एतस्मादेवाध्यूढं काये (*tasyaiva vakṣo bhāsodhyūḍhamidamupītaradvakṣa etasmādevādhyūḍhaṃ kāye*): Usha appears as if embracing the shining bosom of the sun, or the disc that is like a bosom. Or else vaksha is the name of a woman's breast on the body. This word vaksha may be used of a man, a woman or cattle; this word vaksha is formed from the root vah.
+
+<!-- P3403201 -->
+शकुनिरपि शुंध्युरुच्यते शोधनादेवोदकचरो भवति (*śakunirapi śundhyurucyate śodhanādevodakacaro bhavati*): the water bird called shakuni is also called shundhyu, because this bird, moving (swimming) on the water, searches the water for food.
+
+<!-- P3403202 -->
+आपोऽपि शुंध्यव उच्यंते शोधनादेव (*āpo 'pi śundhyava ucyante śodhanādeva*): the waters also have the name shundhyavah, because water removes the dirt from cloth and other things and cleanses them. Water has the nature of cleansing. Therefore shundhyavah also means the waters.
+
+<!-- P3403203 -->
+नोधा ऋषिर्भवति नवनं दधाति स यथा स्तुत्या कामानाविष्कुरुत एवमुषा रूपाण्याविष्कुरुते (*nodhā ṛṣirbhavati navanaṃ dadhāti sa yathā stutyā kāmānāviṣkuruta evamuṣā rūpāṇyāviṣkurute*): Nodha is the name of a seer. As this seer composed a praise addressed to the deity and by its fruit revealed, that is obtained, his desired ends, so Usha too with her light reveals to everyone the forms (shapes) of all things and beings that were covered by darkness and unseen.
+
+<!-- P3403204 -->
+अद्मसदद्मान्नं भवत्यत्मसादिनीति वान्नसानिनीति वा (*admasadadmānnaṃ bhavatyatmasādinīti vānnasāninīti vā*): adma means food fit to be eaten. Admasat means the woman who sits in the house to cook it. Or, since the word adma is read among the names of the house, it means those who stay in the house, a mother; the meaning of the word is given in two ways. The particle na here is in the sense of comparison.
+
+<!-- P3403205 -->
+सा जननी यथा स्वपतः पुत्रादीनुषःकाले प्रबोधयति तथा भुवनाख्ये गृहे सीदंती तत्रत्यान्प्राणिनः प्रबोधयंतीयमुषाः (*sā jananī yathā svapataḥ putrādīnuṣaḥkāle prabodhayati tathā bhuvanākhye gṛhe sīdantī tatratyānprāṇinaḥ prabodhayantīyamuṣāḥ*): as a mother rises before all in the house and wakes her children, so Usha, the mother of the world, appears very early in the morning and wakes all creatures of the world; this is the idea.
+
+<!-- P3403206 -->
+अद्मसदद्मान्नं भवत्यद्मसादिनीति वान्नसानिनीति वा (*admasadadmānnaṃ bhavatyadmasādinīti vānnasāninīti vā*): adma means food. Admasadini means the mistress of the house, the mother, who cooks food for her children and others; or annasanini means one who gives food to those in the house.
+
+<!-- P3403207 -->
+इष्मिणः (*iṣmiṇaḥ*) (25)
+
+<!-- P3403208 -->
+ते वाशीमंत इष्मिणः (*te vāśīmanta iṣmiṇaḥ*) They are possessed of voice and quick. ईषणिन इति वैषणिन इति वार्षणिन इति वा (*īṣaṇina iti vaiṣaṇina iti vārṣaṇina iti vā*) Ishanina, or vaishanina, or varshanina. वाशीति वाङ्नाम वाश्यत इति सत्याः (*vāśīti vāṅnāma vāśyata iti satyāḥ*) Vashi is a name of speech, since it is uttered; the true ones.
+
+<!-- P3403209 -->
+श्रियसे कं भानुभिः संमिमिक्षिरे ते रश्मिभिस्त ऋक्वभिः सुखादयः (*śriyase kaṃ bhānubhiḥ saṃmimikṣire te raśmibhista ṛkvabhiḥ sukhādayaḥ*) For splendour they have mingled with the beams, with the rays, with the singers, the pleasure-givers; ते वाशीमत इष्मिणो अभीरवो विद्रे प्रियस्य मारुतस्य धाम्नः (*te vāśīmata iṣmiṇo abhīravo vidre priyasya mārutasya dhāmnaḥ*) they, possessed of voice, quick, fearless, have found the dear abode of the Marut host.
+
+<!-- P3403210 -->
+(Rigveda Samhita 1-82-6)
+
+<!-- P3403211 -->
+Its meaning: the Maruts, joined with the shining rays of the sun, pour down abundant rain water for the enjoyment of beings. Then, with the priests who chant, they partake of the tasty oblations. Those Marut deities, who are joined with praising words, who move about and are fearless, obtained a place that is beneficial to all, fitting for them and excellent.
+
+<!-- P3403212 -->
+ते वाशीमंतः (*te vāśīmantaḥ*) वाशीति वाङ्नाम (*vāśīti vāṅnāma*): vashi means speech. Vashimantah means those who speak, or those who are pleased by words and praises.
+
+<!-- P3403213 -->
+इष्मिणः ईषणिनः (*iṣmiṇaḥ īṣaṇinaḥ*): those who approach, who come near; एषणिनो वा (*eṣaṇino vā*) इच्छावंतः (*icchāvantaḥ*): those who desire; आर्षणिनो वा अभिमुख्येन सर्वार्थानां द्रष्टारः (*ārṣaṇino vā abhimukhyena sarvārthānāṃ draṣṭāraḥ*): those who look on the wishes of all and fulfil them, chiefly of those who praise.
+
+<!-- P3403214 -->
+Vashi means vani, speech, word. The word वाश्यत (*vāśyata*) is the verbal form in the passive use.
+
+<!-- P3403215 -->
+वाहः (*vāhaḥ*) (26)
+
+<!-- P3403216 -->
+शंसावाध्वर्यो प्रति मे गृणीहींद्राय वाहः कृणवाव जुष्टं (*śaṃsāvādhvaryo prati me gṛṇīhīndrāya vāhaḥ kṛṇavāva juṣṭaṃ*) Recite, O Adhvaryu; reply to me; for Indra let us two make a pleasing offering. अभिवहनस्तुतिमभिषवणप्रवादां स्तुतिं मन्यंत ऐंद्रीत्वेव श्यते (*abhivahanastutimabhiṣavaṇapravādāṃ stutiṃ manyanta aindrītveva śyate*) The praise offered in carrying to the pressing, the praise they think of as addressed to Indra, is recited.
+
+<!-- P3403217 -->
+शंसावाध्वर्यो प्रति मे गृणीहींद्राय वाहः कृणवाव जुष्टं (*śaṃsāvādhvaryo prati me gṛṇīhīndrāya vāhaḥ kṛṇavāva juṣṭaṃ*) Recite, O Adhvaryu; reply to me; for Indra let us two make a pleasing offering. एदं बर्हिर्यजमानस्य सीदाथा च भूदुक्थमिंद्राय शस्तं (*edaṃ barhiryajamānasya sīdāthā ca bhūdukthamindrāya śastaṃ*) Sit on this sacrificial grass of the sacrificer; and let the praise be recited for Indra.
+
+<!-- P3403218 -->
+(Rigveda Samhita 3-53-3)
+
+**Progress note:** Done through PDF page 553
