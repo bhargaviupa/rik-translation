@@ -7128,4 +7128,170 @@ The twenty-fifth section.
 <!-- P3502355 -->
 (Rigveda Samhita 2-5-6) **NOTE** He quotes the mantra that sets forth the praise of pitu. I praise the food that protects and bears great strength. By the strength of that food Indra, whose power is unchecked in the three places, destroyed the demon Vritra so that he did not come again.
 
-**Progress note:** Done through PDF page 326
+<!-- done W0064 (PDF pp. 326-332) -->
+<!-- P3502356 -->
+तं पितुं स्तौमि महतो धारयितारं बलस्य (*taṃ pituṃ staumi mahato dhārayitāraṃ balasya*) That food I praise, the upholder of great strength. तविषीति बलनाम (*taviṣīti balanāma*) Tavishi is a name of strength; तवतेर्वा वृद्धिकर्मणः (*tavatervā vṛddhikarmaṇaḥ*) or it is from the root tu, which has the sense of growth. यस्य त्रित ओजसा बलेन त्रितस्त्रिस्थान इंद्रो वृत्रं विपर्वाणं व्यर्दयति (*yasya trita ojasā balena tritastristhāna indro vṛtraṃ viparvāṇaṃ vyardayati*) By whose force, by strength, Trita, who is Indra of the three places, shatters Vritra limb from limb.
+
+<!-- P3502357 -->
+He explains the meaning of the mantra. Tavishi means strength. The root is tu, in the sense of growth; the suffix tashach is added to it. Trita means he who is in the three places, Indra.
+
+<!-- P3502358 -->
+नद्यो व्याख्यातास्तासामेषा भवति (*nadyo vyākhyātāstāsāmeṣā bhavati*) The rivers have been explained; of them there is this mantra. (25)
+
+<!-- P3502359 -->
+He shows the derivation of the word nadi, which has come in order. It was explained earlier as nadana bhavanti shabdavatyah (Nigham. 2-7-2). Because it flows making sound, it is nadi. The mantra that will be stated next sets forth the praise of the rivers.
+
+<!-- P3502360 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the twenty-fifth khanda is concluded.
+
+<!-- P3502361 -->
+Now the twenty-sixth khanda.
+
+<!-- P3502362 -->
+The twenty-sixth khanda.
+
+<!-- P3502363 -->
+इमं मे गंगे यमुने सरस्वति शुतुद्रि स्तोमं सचता परुष्ण्या (*imaṃ me gaṅge yamune sarasvati śutudri stomaṃ sacatā paruṣṇyā*) O Ganga, Yamuna, Sarasvati, Shutudri, attend to this my hymn together with Parushni. असिक्न्या मरुद्वृधे वितस्तयार्जीकीये शृणुह्या सुषोमया (*asiknyā marudvṛdhe vitastayārjīkīye śṛṇuhyā suṣomayā*) With Asikni, O Marudvridha, with Vitasta, O Arjikiya, hear, with Sushoma. (Rigveda Samhita 10-75-5) इमं मे गंगे यमुने सरस्वति शुतुद्रि परुष्णि स्तोमं मासेवध्वमसिक्न्या च सह (*imaṃ me gaṅge yamune sarasvati śutudri paruṣṇi stomaṃ māsevadhvamasiknyā ca saha*) O Ganga, Yamuna, Sarasvati, Shutudri, Parushni, resort to this my hymn, together with Asikni, मरुद्वृधे वितस्तया चार्जीकीय आशृणु हि सुषोमया चेति समुस्तार्थोऽथैकपदनिरुक्तं (*marudvṛdhe vitastayā cārjīkīya āśṛṇu hi suṣomayā ceti samustārtho 'thaikapadaniruktaṃ*) O Marudvridha, with Vitasta, O Arjikiya, hear also with Sushoma: this is the whole meaning. Now the derivation word by word. गंगा गमनाद्यमुना प्रयुवती गच्छतीति वा प्रवियुतं गच्छतीति वा (*gaṅgā gamanādyamunā prayuvatī gacchatīti vā praviyutaṃ gacchatīti vā*) Ganga is from going; Yamuna, because it goes joining strongly, or because it goes separated forth. सरस्वती सर इत्युदकनामु सर्तेस्तद्वती (*sarasvatī sara ityudakanāmu sartestadvatī*) Sarasvati: sara is a name of water, from the root sri; she who has it. शुतुद्री शुद्राविणी क्षिप्रद्राविण्याशु तुन्नेव द्रवतीति (*śutudrī śudrāviṇī kṣipradrāviṇyāśu tunneva dravatīti*) Shutudri is the swift-running one, the quickly running one, or because she runs quickly as if urged on. वेरावतीं परुष्णीत्याहुः (*verāvatīṃ paruṣṇītyāhuḥ*) The Eravati they call Parushni. पर्ववती कुटिलगामिन्यसिक्न्यशुक्लासिता सितमिति वर्णनामु तत्प्रतिषेधोसितं (*parvavatī kuṭilagāminyasiknyaśuklāsitā sitamiti varṇanāmu tatpratiṣedhositaṃ*) She who has joints, the winding one; Asikni is the not-white, the dark: sita is a name of colour, and its negation is asita. मरुद्वृधाः सर्वा नद्यो मरुत एना वर्धयुति (*marudvṛdhāḥ sarvā nadyo maruta enā vardhayuti*) All rivers are marudvridha; the Maruts make them grow. वितस्ता विदग्धावि वृद्धा महाकूलार्जीकीयां विपाळित्याहुर्ऋजीकप्रभवा वर्जुगामिनी वा (*vitastā vidagdhāvi vṛddhā mahākūlārjīkīyāṃ vipāḷityāhurṛjīkaprabhavā varjugāminī vā*) Vitasta is the unburnt, the grown, the one with great banks. The Arjikiya they call Vipash; she who arises from Rijika, or the straight-going one. विपाड्विपाटनाद्वा विपाशनाद्वा विप्रापणाद्वा पाशा अस्यां व्यप्राश्यंत वसिष्ठस्य (*vipāḍvipāṭanādvā vipāśanādvā viprāpaṇādvā pāśā asyāṃ vyaprāśyanta vasiṣṭhasya*) Vipat is from splitting, or from loosening, or from conveying forth; for the bonds of Vasishtha were loosened in her, मुमूर्षतस्तस्माद्विपाळुच्यते पूर्वमासीदुरंजिरा सुषोमा सिंधुर्यदेनामभिप्रसुवंति नद्यः सिंधुः स्यंदनादाप आप्नोतेस्तासामेषा भवति (*mumūrṣatastasmādvipāḷucyate pūrvamāsīdurañjirā suṣomā sindhuryadenāmabhiprasuvanti nadyaḥ sindhuḥ syandanādāpa āpnotestāsāmeṣā bhavati*) when he wished to die; therefore she is called Vipash. Formerly she was Urunjira. Sushoma is the Sindhu, to which the rivers bring forth at once; Sindhu is from flowing; water, apah, is from the root ap, to pervade. Of them there is this mantra. (26)
+
+<!-- P3502364 -->
+इमं मे गंगे यमुने सरस्वती शुतुद्री स्तोमं सचता परुष्ण्या (*imaṃ me gaṅge yamune sarasvatī śutudrī stomaṃ sacatā paruṣṇyā*) O Ganga, Yamuna, Sarasvati, Shutudri, attend to this my hymn together with Parushni. असिक्न्या मरुद्वृधे वितस्तयार्जी-कीये शृणुह्या सुषोमया (*asiknyā marudvṛdhe vitastayārjī-kīye śṛṇuhyā suṣomayā*) With Asikni, O Marudvridha, with Vitasta, O Arjikiya, hear, with Sushoma.
+
+<!-- P3502365 -->
+He quotes the mantra that praises nine rivers. O Ganga, O Yamuna, O Sarasvati, O Shutudri, take in this my hymn. O Marudvridha joined with Parushni, with Asikni, Vitasta and Sushoma, O Arjikiya, you too, turned toward me, hear.
+
+<!-- P3502366 -->
+इमं मे गंगे यमुने सरस्वति शुतुद्रि परुष्णी-यास्तेममासेवध्वं असिक्न्या च सह मरुद्वृधे (*imaṃ me gaṅge yamune sarasvati śutudri paruṣṇī-yāstemamāsevadhvaṃ asiknyā ca saha marudvṛdhe*) O Ganga, Yamuna, Sarasvati, Shutudri, Parushni, resort to this my hymn, together with Asikni, O Marudvridha, वितस्तया चार्जीकीये (*vitastayā cārjīkīye*) with Vitasta, O Arjikiya, आशृणुहि सुषोमया चेति समुस्तार्थः (*āśṛṇuhi suṣomayā ceti samustārthaḥ*) hear also with Sushoma: this is the whole meaning. अथैकपदनिरुक्तं (*athaikapadaniruktaṃ*) Now the derivation of each word: गंगागमनात् (*gaṅgāgamanāt*) Ganga is from going.
+
+<!-- P3502367 -->
+He explains the meaning of the mantra. Since all the senses are easy, he shows the derivation of each word. The Ganga reaches a distinguished place, or leads living beings to a distinguished place. The suffix gan is added to the root gam by the rule gangamyadyo, and the form ganga results.
+
+<!-- P3502368 -->
+यमुना (*yamunā*) Yamuna प्रयुवती गच्छतीति वा प्रवियुतं गच्छतीति वा (*prayuvatī gacchatīti vā praviyutaṃ gacchatīti vā*) is the one that goes joining strongly, or the one that goes separated forth.
+
+<!-- P3502369 -->
+He shows the derivation of the word yamuna. It joins its water with the other rivers in a great measure. Or it goes held in check by its waves. The word yamuna is formed from the root yu, in the senses of mixing and not mixing.
+
+<!-- P3502370 -->
+सरस्वती (*sarasvatī*) Sarasvati: सर इत्युदकनाम सर्तेः (*sara ityudakanāma sarteḥ*) sara is a name of water, from the root sri; तद्वती (*tadvatī*) she who has it.
+
+<!-- P3502371 -->
+The root is sri, in the sense of going; the suffix asun. Sara means water. It has the nature of always flowing. She who has distinguished water is Sarasvati. In the Rajasuya section the distinction of the river Sarasvati is explained in connection with the consecration. “वरुणस्य वाऽभिषिच्यमानस्यैंद्रियं वीर्यमपाक्रमत् (*“varuṇasya vā 'bhiṣicyamānasyaindriyaṃ vīryamapākramat*) Of Varuna, when he was being consecrated, the Indra-like vigour departed. तत्रेधाभवत् (*tatredhābhavat*) It became threefold. भृगुद्वितीयमभवच्छायंतीयं सरस्वती तृतीयं प्राविशत् (*bhṛgudvitīyamabhavacchāyantīyaṃ sarasvatī tṛtīyaṃ prāviśat*) Bhrigu became the second, the Shayantiya; Sarasvati entered the third.
+
+<!-- P3502372 -->
+शुतुद्री (*śutudrī*) Shutudri शुद्राविणी (*śudrāviṇī*) is the swift-running one, क्षिप्रद्राविण्या (*kṣipradrāviṇyā*) the quickly running one, शु तुन्नेव द्रव-तीति वा (*śu tunneva drava-tīti vā*) or because she runs swiftly as if urged on.
+
+<!-- P3502373 -->
+The word shu is read among the names of swiftness (Nigham. 2-15-15). Shu means that which has the nature of going quickly. Since in place of the word dravina it is read in the group beginning with prishodara, the replacement tudra has come. Or it goes swiftly as if struck. When the root tud is in the prior member, the letter da is dropped. The suffix dat is added to the root dru; being marked with t, the feminine suffix ngiv. **NOTE**
+
+<!-- P3502374 -->
+इरापती परुष्णीत्याहुः (*irāpatī paruṣṇītyāhuḥ*) The Irapati they call Parushni.
+
+<!-- P3502375 -->
+The river known in the world as Iravati the seers of the mantras have called Parushni in this mantra. Since it is expressed by the particle iti, the second case ending, the object ending, did not come.
+
+<!-- P3502376 -->
+पर्ववती (*parvavatī*) She who has joints, भास्वती (*bhāsvatī*) the shining one, कुटलगामिनी (*kuṭalagāminī*) the winding one.
+
+<!-- P3502377 -->
+He shows the derivation of the word parushni. That which, though shining, is full of hills. Amara says that a knot, a joint, parva and parusha are synonyms. Here the word parva has the sense of crookedness. The one who has it, in the sense of possession. Since the suffix na is read in the group beginning with gaura, the feminine suffix ngish is added. The purport is that she goes winding. Crookedness itself is to be understood as her joint.
+
+<!-- P3502378 -->
+असिक्नी (*asiknī*) Asikni, अशुक्ला (*aśuklā*) the not-white, असिता (*asitā*) the dark. सितमिति वर्णनाम (*sitamiti varṇanāma*) Sita is a name of colour; तत्प्रतिषेधोऽसितम् (*tatpratiṣedho 'sitam*) its negation is asita.
+
+<!-- P3502379 -->
+He shows the derivation of the word asikni. It is not white. The word sita is a name of colour. Sita means white. The usage "where the waves are the chowries of the white and the dark" is referred to. The Ganga and the Yamuna are the white and the dark. Amara says that avadata, sita and gaura are white. What is opposed to sita is asita. Since this river has dark water, it is asikni.
+
+<!-- P3502380 -->
+मरुद्वृधाः सर्वा नद्यो (*marudvṛdhāḥ sarvā nadyo*) All rivers are marudvridha; मरुतएना वर्धयंति (*marutaenā vardhayanti*) the Maruts make them grow.
+
+<!-- P3502381 -->
+The word marut has the senses of rain and wind. They grow by rain water. This becomes a separate epithet for all the rivers. Rivers in general are full and flowing in the rainy season. The root is vridh, in the sense of growth. By the rule igupadhajna-pri-kirah kah the suffix ka is added. Being marked with k, there is no guna.
+
+<!-- P3502382 -->
+विसस्ताऽविदग्धा (*visastā 'vidagdhā*) Vitasta is the unburnt. विवृद्धा (*vivṛddhā*) The grown, महाकूला (*mahākūlā*) the one with great banks.
+
+<!-- P3502383 -->
+That which is not specially burnt is avidagdha. The fire called Vaidehaka burnt all the rivers, but did not burn this river alone; this is explained in the Samidheni Brahmana. Or it is that which is very wide. Because Vitasta is very wide, she has large banks. For vriddha there is the replacement dagdha.
+
+<!-- P3502384 -->
+आर्जीकीयां विपाळित्याहुः (*ārjīkīyāṃ vipāḷityāhuḥ*) The Arjikiya they call Vipash. ऋजीकप्रभवा वा (*ṛjīkaprabhavā vā*) Or she who arises from Rijika. ऋजुगामिनी वा (*ṛjugāminī vā*) Or the straight-going one.
+
+<!-- P3502385 -->
+The river Vipasha is called Arjikiya in the mantra. Amara says that vipasha is vipat in the feminine. Or rijika is a mountain; she arises from it. By the rule tatah prabhavati the suffix an is added and the form arjika results. Upon it the suffix chha is added in its own sense, replaced by iya, giving arjikiya. Or she goes straight, without bending; because she is straight-going she has become arjikiya.
+
+<!-- P3502386 -->
+विपाट् (*vipāṭ*) Vipat विपाटनाद्वा (*vipāṭanādvā*) from splitting, विपाशनाद्वा (*vipāśanādvā*) or from loosening, विप्रापणाद्वा (*viprāpaṇādvā*) or from conveying forth.
+
+<!-- P3502387 -->
+He shows the derivation of vipat, a synonym of arjikiya. Because it splits the earth as it goes, it is vipat. The root is pat, in the sense of splitting, with the suffix kvip. Or, from the release from sin, or because release was seen in it, it is vipat. By the rule satyapapasha the suffix kvip comes after the causative word vipasha in the sense of locality; the change to sha and so on follows. Or, because it carries a great quantity of water, it is vipat. The prefix is vi; the root is pat, in the sense of going; with the causative, the suffix kvip, and the lengthening of the penultimate vowel.
+
+<!-- P3502388 -->
+पाशा अस्यां वापश्यंत वसिष्ठस्य मुमूर्षत स्तस्माद्विपाडित्युच्यते (*pāśā asyāṃ vāpaśyanta vasiṣṭhasya mumūrṣata stasmādvipāḍityucyate*) The bonds of Vasishtha, when he wished to die, were seen released in her; therefore she is called vipat.
+
+<!-- P3502389 -->
+The derivation is given that release was seen in her. He explains whose release it was. Formerly, when all the sons of Vasishtha perished through the curse of the sage Vishvamitra, Vasishtha, wishing for death out of grief for his sons, bound himself with ropes and plunged into this river Vipasha, but all the bonds of rope were loosened by the water of this river. Since release from bondage was brought about by water, from that time she has the name vipat.
+
+<!-- P3502390 -->
+पूर्वमासीदुरुंजरा (*pūrvamāsīduruñjarā*) Formerly she was Urunjara.
+
+<!-- P3502391 -->
+Urunjira is another name of hers. Urujala becomes urunjara by a change of letters. The meaning is that which has much water.
+
+<!-- P3502392 -->
+सुषोमा (*suṣomā*) Sushoma सिंधुः (*sindhuḥ*) is the Sindhu. यदेनामभि प्रसुवंति सद्यः (*yadenāmabhi prasuvanti sadyaḥ*) To which the rivers bring forth at once. सिंधुः स्यंदनात् (*sindhuḥ syandanāt*) Sindhu is from flowing.
+
+<!-- P3502393 -->
+Sushoma is another name of the river Sindhu. The other rivers reach it and gain abundance of water. The root is su, in the senses of bearing and lordship. The suffix manin; the doubling and so on come by the analogy of the desiderative. He states the derivation of the word sindhu. स्यंदनात् सिंधुः (*syandanāt sindhuḥ*) Sindhu is from flowing. It flows without interruption. The root is syand, in the sense of flowing. By the rule syandeh sampra-sarana dhashcha the suffix u is added. Samprasarana and so on follow.
+
+<!-- P3502394 -->
+आप आप्नोतेः (*āpa āpnoteḥ*) Apah is from the root ap, to pervade. तासामेषा भवति (*tāsāmeṣā bhavati*) Of them there is this mantra. (26)
+
+<!-- P3502395 -->
+He shows the derivation of the word apah, which has come in order. By it everything is pervaded. There is nothing in the world without water. The root is apli, in the sense of pervading. By the rule apnoter hrasvashcha the suffix kvip is added and the root is shortened. In the nominative plural the vowel is lengthened by the rule aptrin. It is always plural only and feminine. The mantra that will be stated next sets forth the praise of the waters.
+
+<!-- P3502396 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni
+
+<!-- P3502397 -->
+the twenty-sixth khanda is concluded.
+
+<!-- P3502398 -->
+Now the twenty-seventh khanda.
+
+<!-- P3502399 -->
+The twenty-seventh khanda.
+
+<!-- P3502400 -->
+आपो हि ष्ठा मयोभुवस्ता न ऊर्जे (*āpo hi ṣṭhā mayobhuvastā na ūrje*) O waters, you are bringers of happiness; you, for our vigour, दधातन महे रणाय चक्षसे (*dadhātana mahe raṇāya cakṣase*) place us in great delight and sight. (Rigveda Samhita 10-9-1) आपो हि स्थ सुखीभुवस्ता नोन्नाय धत्त (*āpo hi stha sukhībhuvastā nonnāya dhatta*) O waters, you are bringers of happiness; give us food. महते च नो रणाय रमणीयाय च (*mahate ca no raṇāya ramaṇīyāya ca*) And for great and delightful दर्शनायौषधय ओषद्ध्यंतीति वौषत्येना धयंतीति वा (*darśanāyauṣadhaya oṣaddhyantīti vauṣatyenā dhayantīti vā*) sight. Oshadhayah: they drink the burning, or the plants drink the heat; दोषं धयंतीति वा (*doṣaṃ dhayantīti vā*) or they drink the fault. तासामेषा भवति (*tāsāmeṣā bhavati*) Of them there is this mantra. (27)
+
+<!-- P3502401 -->
+आपो ही ष्ठा मयोभुवस्थान ऊर्जे दधातन (*āpo hī ṣṭhā mayobhuvasthāna ūrje dadhātana*) O waters, you are bringers of happiness; for our vigour place us महे रणाय चक्षसे (*mahe raṇāya cakṣase*) in great delight and sight. (Rigveda Samhita 7-6-5) **NOTE**
+
+<!-- P3502402 -->
+He explains the praise of the waters. O waters, the givers of desired fruit (this is said addressing the water), since you are givers of happiness, grant us the fitness to obtain food. The purport is: give us food. Make us fit for great and beautiful right knowledge.
+
+<!-- P3502403 -->
+आपो हि स्था सुखभुवस्ता नोऽन्नाय धत्त (*āpo hi sthā sukhabhuvastā no 'nnāya dhatta*) O waters, you are bringers of happiness; give us food. महते च नो रणाय रमणीयाय च दर्शनीय (*mahate ca no raṇāya ramaṇīyāya ca darśanīya*) And for great and delightful sight.
+
+<!-- P3502404 -->
+Mayu is a name of happiness (Nighe. 3-6-2); those who produce happiness. The word rana conveys the sense of delightful. Chakshya means seeing; the right knowledge arising from hearing and the like
+
+<!-- P3502405 -->
+ओषधय ओषद्ध्यंतीति वौषत्येना धयंतीति वा (*oṣadhaya oṣaddhyantīti vauṣatyenā dhayantīti vā*) Oshadhayah: they drink the burning, or the plants drink the heat; दोषं धयंतीति वा (*doṣaṃ dhayantīti vā*) or they drink the fault. तासामेषा भवति (*tāsāmeṣā bhavati*) Of them there is this mantra. (27)
+
+<!-- P3502406 -->
+He states the derivation of the word oshadhi, which has come in order. ओषत् धयंति इति ओषधयः (*oṣat dhayanti iti oṣadhayaḥ*) They drink the burning, therefore oshadhayah. The group of diseases such as consumption that burn the body is called oshat. Those that destroy them are oshadhis. The root is ush, in the sense of burning, with the suffix shatri. Oshat; the root dhet, in the sense of drinking, with the suffix ki. When the lengthening of a comes, it is dropped. Oshat is the prior member and di the latter member. Or, the derivation of the word oshadhi is to be understood in the sense that they are drunk when there is pain in the stomach and the like. They are drunk to end the burning of disease. Or, when a fault produced by wind, bile, phlegm and the like arises in the body, this is drunk. From the roots stated before, different meanings appear by a difference of the case relation. In the third sense, the initial letter da of dosha is dropped. Those that remove faults such as wind are oshadhis. The mantra that will be stated next sets forth the praise of the herbs.
+
+<!-- P3502407 -->
+Here in the ninth chapter of the Nirukta composed by Sri Yaskamuni
+
+<!-- P3502408 -->
+the twenty-seventh khanda is concluded.
+
+<!-- P3502409 -->
+Now the twenty-eighth khanda.
+
+<!-- P3502410 -->
+The twenty-eighth section.
+
+**Progress note:** Done through PDF page 332
