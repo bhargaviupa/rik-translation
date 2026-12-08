@@ -3,3 +3,5 @@
 | repair windows 1-6 | agent sonnet | 92,749 tokens | |
 | windows 7-12 | agent sonnet | 221,326 tokens | PDF pp. 29-~60 |
 | repair 24 paragraphs + windows 13-17 | agent sonnet | (see below) | |
+| windows 13-17 (+24 repairs) | agent sonnet | 210,114 tokens | |
+| windows 18-22 | agent sonnet | (notification pending) | |
