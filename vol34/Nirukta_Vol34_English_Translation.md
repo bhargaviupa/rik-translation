@@ -8631,4 +8631,149 @@ These have been explained by the commentator himself.
 <!-- P3402801 -->
 (1) प्रपित्वे (*prapitve*) (2) अभीके (*abhīke*) Both state what is near. When the affix kta comes to the root ap preceded by pra, and it becomes prapta, the form prapitva comes to it. Or, by the statement इत्वनादयोनन्येभ्योऽपि दृश्यंते (*itvanādayonanyebhyo 'pi dṛśyante*) when itvan comes to the root ap, the a of the root is dropped. The word pitva means near. Reaching a distant place or time is called prapitva. In abhike, the prefix is abhi; by the rule अलीकादयश्च (*alīkādayaśca*) (Unadi 4-35) the affix ikan to the root anch, and the dropping of the root, are irregularly given. The meaning is simply near. Since it is seen in the mantras as a locative ending without a prefix, it is stated so. आपित्वे नः प्रपित्वे तूय मागहि (*āpitve naḥ prapitve tūya māgahi*) "Come quickly to us at the nearness, at the approach" (Rigveda Samhita 5-7-30-3). अभीके चिदु लोककृत् (*abhīke cidu lokakṛt*) "Even in the near, the maker of room" (Rigveda Samhita 8-7--20-1).
 
-**Progress note:** Done through PDF page 502
+<!-- done W0104 (PDF pp. 502-508) -->
+<!-- P3402802 -->
+(3) दभ्रम् (*dabhram*) (small) (4) अर्भकम् (*arbhakam*) (small). Both are names for the small. From the root danbh in the sense of killing, the affix rak by the sutra स्फायितंचि (*sphāyitañci*) (Unadi 2-12); because the affix has k as a mark, the nasal of the root is dropped by the sutra अनिदितां (*aniditāṃ*) (Panini sutra 6-4-24). The meaning is that, being small, it is easily cut. From the root hr in the sense of taking away, the affix ka by the saying अर्भकं च पृथुकपाका वयसि (*arbhakaṃ ca pṛthukapākā vayasi*) (and arbhaka, prthuka, paka, in the sense of age); h becomes bh, guna takes place, and when r follows, an extra a comes, so the word is irregularly formed. It means of little measure. "मा मे दभ्राणि मन्यथा (*mā me dabhrāṇi manyathā*)" (do not think me small) (Rigveda Samhita 2-1-11-7); "नमो महद्भ्यो नमो अर्भकेभ्यो (*namo mahadbhyo namo arbhakebhyo*)" (homage to the great, homage to the small) (Rigveda Samhita 1-3-24-3).
+
+<!-- P3402803 -->
+(5) तिरः (*tiraḥ*) (6) सतः (*sataḥ*) Both give the sense of what is reached (prapta). Some hold that they are names of what is not reached. To the root tr the affix asun comes, and by the rule of wide application (bahula) the a of the guna is replaced by i. What is crossed over is prapta, that is, what has come. To the root sr the affix asun comes, and the r is replaced by t; the meaning is what has spread out. "तिरश्चिदर्यया परि (*tiraścidaryayā pari*)" (even across the stranger) (Rigveda Samhita 4-4-18-2); "पात्रेवभिन्दन् सत एति रक्षसः (*pātrevabhindan sata eti rakṣasaḥ*)" (breaking the demons like a vessel, he goes) (Rigveda Samhita 3-7-9-1).
+
+<!-- P3402804 -->
+The Aditya, the sun too, is spoken of by the word kashtha. Standing in his own place, he pervades everything; therefore he is designated by the word kashtha.
+
+<!-- P3402805 -->
+अज्यंतोऽपि काष्ठोच्यते क्रांत्वा स्थितो भवति (*ajyanto 'pi kāṣṭhocyate krāntvā sthito bhavati*) (The one who is sought is also called kashtha, because he stands having pervaded.)
+
+<!-- P3402806 -->
+The middle region of a battlefield is called by the name kashtha. Because in this region the arrows fall following the target, it is a region covered by arrows, and so the name has come.
+
+<!-- P3402807 -->
+आपोऽपि काष्ठा उच्यंते क्रांत्वा स्थिता भवतीति स्थावराणाम् (*āpo 'pi kāṣṭhā ucyante krāntvā sthitā bhavatīti sthāvarāṇām*) (The waters too are called kashtha, because they stand having pervaded; this is said of those that are stationary.)
+
+<!-- P3402808 -->
+Water too is of two kinds, that on the earth and that in the atmosphere. Because they go seeking a place where they may stand firm, they are named by the word kashtha. The waters in the atmosphere have a connection with the earth, and because they stand firm nowhere, these waters too are spoken of by the word kashtha. Thus for the word kashtha five kinds of meaning are explained here: direction, intermediate direction, the sun, the middle region of a battlefield, and water. Among the direction names given earlier, some are given one kind of meaning and some two kinds. Only for the word kashtha are many kinds of meaning given. By this it is said that this word has the greatness of giving three kinds of meaning, relating to the beings (adhibhuta), the sacrifice (adhiyajna) and the deity (adhidevata). To explain that meaning, the following mantra is given as an example.
+
+<!-- P3402809 -->
+Thus the fifteenth section.
+
+<!-- P3402810 -->
+Here the fifteenth section comes to its end.
+
+<!-- P3402811 -->
+Now the sixteenth section.
+
+<!-- P3402812 -->
+The sixteenth section.
+
+<!-- P3402813 -->
+अतिष्ठंतीनामनिवेशनानां काष्ठानां मध्ये निहितं शरीरं (*atiṣṭhantīnāmaniveśanānāṃ kāṣṭhānāṃ madhye nihitaṃ śarīraṃ*) (the body of Vritra lies placed in the midst of the kashthas that do not stand and do not rest) वृत्रस्य निण्यं वि चरंत्यापो दीर्घं तम आशयदिंद्र शत्रुः (*vṛtrasya niṇyaṃ vi carantyāpo dīrghaṃ tama āśayadindra śatruḥ*) (the hidden waters of Vritra move apart; the enemy of Indra lay in long darkness) (Rigveda Samhita 1-32-10). अतिष्ठंतीनामनिविशमानानामित्यस्थावराणां काष्ठानां मध्ये निहितं शरीरं (*atiṣṭhantīnāmaniviśamānānāmityasthāvarāṇāṃ kāṣṭhānāṃ madhye nihitaṃ śarīraṃ*) (of those that do not stand and do not rest, that is, of the non-stationary kashthas, in the midst is the body placed). (15) रंभः (*rambhaḥ*) (16) पिनाकम् (*pinākam*) These are names of a staff. The root रभ (*rabha*) राभस्ये (*rābhasye*) (Bhvadi 8): here the sense of support is to be taken. The affix ghan in the sense of the object; the insertion of num by the sutra रभेरशब्लिटोः (*rabheraśabliṭoḥ*) (Panini sutra 7-1-63). A staff is what is resorted to for support. Example: "आ त्वा रंभंत जिव्रयः (*ā tvā rambhanta jivrayaḥ*)" (let the aged lay hold of you) (Rigveda Samhita 6-3-45-5). Pinaka: the root पिस (*pisa*) in the sense संचूर्णने (*sañcūrṇane*) (crushing). By the sutra पिनाकादयश्च (*pinākādayaśca*) (Unadi 4-15) the affix aka, the change of s to n, and the absence of guna are irregularly given. By this, it injures enemies. A bow of the form of a staff also becomes pinaka. By usage, the bow of Mahadeva alone is called pinaka. Example: "अवततधन्वा पिनाकवतः कृत्तिवासाः (*avatatadhanvā pinākavataḥ kṛttivāsāḥ*)" (with strung bow, bearing the pinaka, clad in hide) (Yajurveda Vajasaneyi Samhita 3-6).
+
+<!-- P3402814 -->
+(17) मेना (*menā*) (18) ग्नाः (*gnāḥ*) These two are names of women. Both are explained among the names of speech (1-11-19 Am.). Husband, father-in-law, mother-in-law and others are worthy of reverence to them; they are fit to be adorned. Those who desire children desire them. Example: अमेनांश्चिज्जनिवत श्चकर्थ (*amenāṃścijjanivata ścakartha*) (you made even the unwomanly ones into those with wives) (Rigveda Samhita 4-1-29-2); "ग्नास्त्वाकृस्नं तपसोऽतन्वत (*gnāstvākṛsnaṃ tapaso 'tanvata*)" (the women spread you out whole by austerity) (Taittiriya Brahmana).
+
+<!-- P3402815 -->
+(19) शेपः (*śepaḥ*) (20) वैतसः (*vaitasaḥ*) These are names of the male organ of generation. Shepah: to the root सप (*sapa*) the affix asun comes, and by the rule of wide application the s is replaced by sh. By this the organ of a woman is touched. Touch means the special joy of a woman, characterised by delight. Some hold that what has mere contact with the skin-sense is shepa; then it is a word ending in a. When the affix ghan comes in the sense of the instrument, the sh arises. Some, saying that the affix asun comes to the root shi, achieve this form with great difficulty, but the sense does not fit; therefore the root sap in the sense of touching is stated. The mere derivation of the form has no use; the fitness of the sense must also be seen, as is said in the commentary. Vaitasah: the prefix is vi. The root तसु (*tasu*) उपक्षये (*upakṣaye*) (Divadi, para.) belongs to the pacadi group, so the affix ac comes; it becomes vitasa. Because it belongs to the prajnadi group, the affix an comes in its own sense; because it has n as a mark, there is vrddhi of the first vowel. It is what is wasted before the time of union. Or vi gives the sense of negation; न तस्यति (*na tasyati*) (it does not waste): the meaning is that it does not waste away through the power of emission. "यस्यामुषन्तः प्रहराम शेपम् (*yasyāmuṣantaḥ praharāma śepam*)" (in whom, desiring, we thrust the organ) (Rigveda Samhita 8-2-26-2); "त्रिः स्म माह्नः श्नथयो वैतसेन (*triḥ sma māhnaḥ śnathayo vaitasena*)" (thrice you pierced me with the vaitasa) (Rigveda Samhita 8-3-1-5).
+
+<!-- P3402816 -->
+(21) अया (*ayā*) (22) एना (*enā*) These are names of instruction. Instruction is what is stated directly. They occur in all three genders. In anaya the n is dropped and it becomes aya. Example: अया ते अग्ने समिधा विधेम (*ayā te agne samidhā vidhema*) (with this fuel, O Agni, may we serve you) (Rigveda Samhita 3-4-25-5); here it is feminine. Ena: by the sutra द्वितीयाटौ स्वेनः (*dvitīyāṭau svenaḥ*) (Panini sutra 2-4-34) the word idam is replaced by ena. In the instrumental singular, by the sutra सुपांसुलुक् (*supāṃsuluk*), the replacement is a. एना वो अग्निं नमसा (*enā vo agniṃ namasā*) (you, with this homage, Agni) (Rigveda Samhita 5-2-21); here it is neuter. "एना पत्या तस्वं संसृजस्व (*enā patyā tasvaṃ saṃsṛjasva*)" (join your body with this husband) (Rigveda Samhita 8-3-25-2); here it is masculine. (23) सिषक्ति (*siṣakti*) (24) सचते (*sacate*) Of the meanings of the base and of the affix, the affix-meaning has the priority, so it is a name of the one who serves. Because the author of the Nirukta gives priority to the meaning of the root (भावप्रधानमाख्यातं (*bhāvapradhānamākhyātaṃ*): the verb has action as its chief thing), these are roots in the sense of service. The verb means a finite form (tinanta); only in it is priority given to the meaning of the root and the meaning of the affix is subordinate. The root षच (*ṣaca*) in the sense समवाये (*samavāye*) (of association), भ्वादि स्वरितेत् (*bhvādi svaritet*) (of the Bhvadi class, with svarita mark): only here the sense of service appears. In the imperative, tip and shap; by the sutra बहुलं छंदसि (*bahulaṃ chandasi*) the shap is replaced by shlu; because it is Vedic, the reduplicating syllable takes i, and doubling follows on account of shlu. Examples: सनः सिषक्तु यस्तुरः (*sanaḥ siṣaktu yasturaḥ*) (may he who is swift attend us) (Rigveda Samhita 1-1-34-2); सचस्वानः स्वस्तये (*sacasvānaḥ svastaye*) (attend us for well-being) (Rigveda Samhita 1-1-2-4). 3-1-8-4 **NOTE**
+
+<!-- P3402817 -->
+(25) भ्यसते (*bhyasate*) (26) रेजते (*rejate*) The root भ्यस (*bhyasa*) is stated in two senses, fear and trembling (vepana). Rejate is a root found only in the Nirukta; it too is used in the same sense as stated. Example: यस्य शुष्माद्रोदसी अभ्यसेताम् (*yasya śuṣmādrodasī abhyasetām*) (from whose strength heaven and earth trembled) (Rigveda Samhita 2-6-7-1); रेजते अग्ने पृथिवी मखेभ्यः (*rejate agne pṛthivī makhebhyaḥ*) (the earth trembles, O Agni, at the sacrifices) (Rigveda Samhita **NOTE**
+
+<!-- P3402818 -->
+Thus twenty-six: two names each in one meaning. 26
+
+<!-- P3402819 -->
+प्रपित्वेऽभीक इत्यासन्नस्य (*prapitve 'bhīka ityāsannasya*) (prapitve and abhike are of the near); प्रपित्वे प्राप्ते (*prapitve prāpte*) (prapitve means reached); अभीकेऽभ्यक्ते (*abhīke 'bhyakte*) (abhike is explained by the word abhyakta). "आपित्वे नः प्रपित्वे तूयमागहि (*āpitve naḥ prapitve tūyamāgahi*)" (come quickly to us in the nearness, in the approach); "अभीकेचिदु लोककृत् (*abhīkecidu lokakṛt*)" (even in the near, the maker of room). इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) (these are the two Vedic passages as well) (2).
+
+<!-- P3402820 -->
+That is, the two words prapitve and abhike are synonyms indicating the meaning "near". Prapitve means arrived, come near (Arrived of), and abhika means approached (Approached). In this matter the example in which the sentences aapitve and prapitve occur has been given:
+
+<!-- P3402821 -->
+यथा गौरो अपा कृतं तृष्यन्नेत्यवेरिणं (*yathā gauro apā kṛtaṃ tṛṣyannetyaveriṇaṃ*) (as a thirsty gaur goes to the pool made ready with water, to the barren place) आपित्वे नः प्रपित्वे तूयमा गहि कण्वेषु सु सचा पिब (*āpitve naḥ prapitve tūyamā gahi kaṇveṣu su sacā piba*) (come quickly to us in kinship, in the approach; drink well together among the Kanvas).
+
+<!-- P3402822 -->
+(Rigveda Samhita 8-3-4-3)
+
+<!-- P3402823 -->
+Its meaning is:
+
+<!-- P3402824 -->
+O Indra, just as a gaur, worn out by thirst, goes quickly and reaches a lake region filled with water, in the same way, when your kinship with the Kanvas is firmly established, graciously come quickly to us. Drink abundantly also the soma that is with us, born in the Kanva family.
+
+<!-- P3402825 -->
+For the word abhike:
+
+<!-- P3402826 -->
+प्रोष्वस्मै पुरोरथमिंद्राय शूषमर्चत (*proṣvasmai purorathamindrāya śūṣamarcata*) (offer forth to him, to Indra, the strength that goes before the chariot) अभिकेचिदु लोककृत्संगे समुत्सु वृत्रहास्माकं बोधि चोदिता नभंतामन्य- केषां ज्याका अधिधन्वसु (*abhikecidu lokakṛtsaṅge samutsu vṛtrahāsmākaṃ bodhi coditā nabhantāmanya- keṣāṃ jyākā adhidhanvasu*) (even in the near, the maker of room, in the encounter, in the battles, O slayer of Vritra, be our urger; let the bowstrings of others on their bows be broken).
+
+<!-- P3402827 -->
+By this verse it is indicated in the sense of approached.
+
+<!-- P3402828 -->
+दभ्रमर्भकमित्यल्पस्य (*dabhramarbhakamityalpasya*) (dabhra and arbhaka are of the small); दभ्रं दभ्नोतेः सुदम्भं भवति (*dabhraṃ dabhnoteḥ sudambhaṃ bhavati*) (dabhra is from the root dabhnoti; it is easily injured); आर्भकमवहृतं भवति (*ārbhakamavahṛtaṃ bhavati*) (arbhaka is what is reduced). "उपोप मे परामृश मा मे दभ्राणि मन्यथाः (*upopa me parāmṛśa mā me dabhrāṇi manyathāḥ*)" (touch me close, do not think me small); "नमो महद्भ्यो नमो आर्भकेभ्यः (*namo mahadbhyo namo ārbhakebhyaḥ*)" (homage to the great, homage to the small). इतपि निगमौ भवतः (*itapi nigamau bhavataḥ*) (these are the two Vedic passages as well) (3).
+
+<!-- P3402829 -->
+दभ्रं (*dabhraṃ*) and अर्भकं (*arbhakaṃ*) are two names of the small. The word dabhra is made from the root दंभु (*dambhu*) in the sense of injuring. Being small, it is fit to be cut easily. अवहृतं (*avahṛtaṃ*) means short.
+
+<!-- P3402830 -->
+Example for the word dabhra:
+
+<!-- P3402831 -->
+उपोप मे परामृश मा मे दभ्राणि मन्यथाः (*upopa me parāmṛśa mā me dabhrāṇi manyathāḥ*) (touch me close, do not think me small) सर्वाहमस्मि रोमशा गंधारीणामिवाविका (*sarvāhamasmi romaśā gandhārīṇāmivāvikā*) (I am wholly hairy, like a ewe of the Gandharis).
+
+<!-- P3402832 -->
+(Rigveda Samhita 1-2-136-7)
+
+<!-- P3402833 -->
+Example for the word arbhaka:
+
+<!-- P3402834 -->
+नमो महद्भ्यो नमो अर्भकेभ्यो नमो युवभ्यो नम आशिनेभ्यः (*namo mahadbhyo namo arbhakebhyo namo yuvabhyo nama āśinebhyaḥ*) (homage to the great, homage to the small, homage to the young, homage to the aged) यजाम देवास्यदि शक्न वानु मा ज्यायसः शंसमा वृक्षि देवाः (*yajāma devāsyadi śakna vānu mā jyāyasaḥ śaṃsamā vṛkṣi devāḥ*) (we shall worship the gods if we are able; O gods, do not cut off the praise of the elder).
+
+<!-- P3402835 -->
+(Rigveda Samhita 1-3-32-13)
+
+<!-- P3402836 -->
+Shunahshepa prays to the Vishvedevas, that is, to all the gods:
+
+<!-- P3402837 -->
+I bow to the great among the gods, that is, to those worthy of reverence. I bow to the gods who are a little lower in quality, those in the stage of childhood. Homage also to the gods who are young. I salute the gods who are advanced in age, that is, the elders. As far as our strength allows, that is, as far as we are able, I will praise and worship these excellent gods. O gods, I will not stop praising in this way; I shall keep on doing it. This is the purport of the verse above.
+
+<!-- P3402838 -->
+तिरः सत इति प्राप्तस्य (*tiraḥ sata iti prāptasya*) (tirah and satah are of what is reached); तिरस्तीर्णं भवति (*tirastīrṇaṃ bhavati*) (tirah is what is crossed over); सतः संस्कृतं भवति (*sataḥ saṃskṛtaṃ bhavati*) (satah is what is put together). "तिरश्चिदर्यया परिवर्त्यिर्यातमुदाभ्या (*tiraścidaryayā parivartyiryātamudābhyā*)" (even across the stranger, go round by the paths with the two who give water); "पात्रेव भिन्दन् सत इति रक्षसः (*pātreva bhindan sata iti rakṣasaḥ*)" (breaking the demons like a vessel, he goes). इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) (these are the two Vedic passages as well) (4).
+
+<!-- P3402839 -->
+तिरः (*tiraḥ*) and सतः (*sataḥ*) both give the sense of what is reached. Tirah means a distant road that has been traversed; satah means going and coming together. Examples for these respectively:
+
+<!-- P3402840 -->
+अश्विनावेह गच्छतं नासत्या मा वि वेनतं (*aśvināveha gacchataṃ nāsatyā mā vi venataṃ*) (O Ashvins, Nasatyas, come here, do not be unwilling) तिरश्चिदर्यया परिवर्त्तिर्यातमुदाभ्या माध्वी ममु श्रुतं हवम् (*tiraścidaryayā parivarttiryātamudābhyā mādhvī mamu śrutaṃ havam*) (even across the stranger, go round by the paths, you two who give water; O sweet ones, hear my call).
+
+<!-- P3402841 -->
+इन्द्रो यातूनामभवत्पराशरो हविर्मथीनामभ्याक्ष विवासतां (*indro yātūnāmabhavatparāśaro havirmathīnāmabhyākṣa vivāsatāṃ*) (Indra became the crusher of the sorcerers, of those who churn the offering and honour it) अभीपु शक्रः परशुर्यथा वनं पात्रेव भिन्दस्सत एति रक्षसः (*abhīpu śakraḥ paraśuryathā vanaṃ pātreva bhindassata eti rakṣasaḥ*) (the mighty one, like an axe on a forest, breaking the demons like a vessel, goes).
+
+<!-- P3402842 -->
+त्वो नेम इत्यर्धस्य (*tvo nema ityardhasya*) (tvah and nemah are of the half); त्वोऽपततः (*tvo 'patataḥ*) (tvah is from what has fallen away); नेमोऽपनीतः (*nemo 'panītaḥ*) (nemah is what has been taken away). अर्धं हरतेर्विपरीताद्धारयतेर्वा स्यादुद्धृतं भवति (*ardhaṃ haraterviparītāddhārayatervā syāduddhṛtaṃ bhavati*) (ardha may be from the root hr reversed, or from the root dharay; it is what is drawn out); ऋध्नोतेर्वा स्यादृद्धो विभागः (*ṛdhnotervā syādṛddho vibhāgaḥ*) (or from the root rdhnoti; the portion that has grown).
+
+<!-- P3402843 -->
+"पीयति त्वो अनु त्वो गृणाति (*pīyati tvo anu tvo gṛṇāti*)" (one half reviles, the other half praises); "नेमे देवा नेमेऽसुराः (*neme devā neme 'surāḥ*)" (the gods on one half, the asuras on the other half). इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) (these are the two Vedic passages as well) (5).
+
+<!-- P3402844 -->
+त्वः (*tvaḥ*) and नेमः (*nemaḥ*) are two names of the half. From अपततः (*apatataḥ*) (fallen away) it becomes tvah: what has spread out from one into two. From अपनीत (*apanīta*) (taken away) it becomes nema; the meaning is what has been separated. When the root hr **NOTE** takes the form ardha, the form ardha arises by a change of letters. Or this word ardha is made from the root ऋधु (*ṛdhu*) in the sense of growth; the meaning is what has grown by division. Example for the word tvah:
+
+<!-- P3402845 -->
+बोधा मे अस्य वचसो यविष्ठ मंहिष्ठस्य प्रभृतस्य स्वधावः (*bodhā me asya vacaso yaviṣṭha maṃhiṣṭhasya prabhṛtasya svadhāvaḥ*) (attend to this my word, O youngest, O self-powered one, of the most bountiful, of the offered) पीयति त्वो अनु त्वो गृणाति वन्दारुस्ते तन्वं वंदे अग्ने (*pīyati tvo anu tvo gṛṇāti vandāruste tanvaṃ vande agne*) (one reviles, the other praises; I, a worshipper, praise your body, O Agni).
+
+<!-- P3402846 -->
+Example for the word nema in the sense of half:
+
+<!-- P3402847 -->
+नेमे देवा नेमेऽसुराः (*neme devā neme 'surāḥ*) (the gods on one half, the asuras on the other half).
+
+<!-- P3402848 -->
+The meaning is that the gods are in one half and the asuras in the other half.
+
+<!-- P3402849 -->
+ऋक्षाः स्तृभिरिति नक्षत्राणाम् (*ṛkṣāḥ stṛbhiriti nakṣatrāṇām*) (rkshah and stRbhih are of the stars); नक्षत्राणि नक्षतेर्गति- कर्मणः (*nakṣatrāṇi nakṣatergati- karmaṇaḥ*) (nakshatras are from the root naksh, which is a verb of motion); नेमानि क्षत्राणीति च ब्राह्मणम् (*nemāni kṣatrāṇīti ca brāhmaṇam*) (and the Brahmana says, these are the kshatras). ऋक्षा उदीर्णानीव ख्यायन्ते (*ṛkṣā udīrṇānīva khyāyante*) (the rkshas appear as if risen up); स्तृभिस्तीर्णानीव ख्यायन्ते (*stṛbhistīrṇānīva khyāyante*) (the strbhis appear as if strewn). "अमी य ऋक्षा निहितास उच्चा (*amī ya ṛkṣā nihitāsa uccā*)" (those stars that are placed on high); "पश्यन्तो द्यामिव स्तृभिः (*paśyanto dyāmiva stṛbhiḥ*)" (seeing the sky, as it were, by the stars). इत्यपि निगमौ भवतः (*ityapi nigamau bhavataḥ*) (these are the two Vedic passages as well) (6).
+
+**Progress note:** Done through PDF page 508
