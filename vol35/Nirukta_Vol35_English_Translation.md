@@ -6772,4 +6772,185 @@ He explains the meaning of the mantra. As a snake coils, it coils round the hand
 <!-- P3502237 -->
 पुमान् पुरुमना भवति पुंसतेर्वा (*pumān purumanā bhavati puṃsatervā*) Puman is one who has a full mind, or it is from the root pums.
 
-**Progress note:** Done through PDF page 312
+<!-- done W0062 (PDF pp. 312-319) -->
+<!-- P3502238 -->
+He shows the derivation of the word puman. Puru means greater; manah is mind; one who has a greater mind. Those who have a greater mind than women, who are of small mind, are purapara. **NOTE** Or paumsya is a name for strength (Nigham. 2-9-24); those who have greater strength than women. The root is pums, in the sense of increase. Since it is read in the group beginning with prishodara, the form puman results.
+
+<!-- P3502239 -->
+अभीशवो व्याख्यातास्तेषावेषा भवति (*abhīśavo vyākhyātāsteṣāveṣā bhavati*) The abhishus have been explained; of them there is this mantra. (15)
+
+<!-- P3502240 -->
+He shows the derivation of the word abhishu, which has come in order. It was explained earlier as abhishavo bhyashnuvate (Nigham. 3-9). When the prefix abhi stands before, the suffix u is added to the root ashu, in the sense of pervading; by the wide scope of the rule the a that is a part of the root is replaced by i. Those that pervade the neck of the horse are abhishus. The mantra that will be stated next sets forth the praise of the abhishu:
+
+<!-- P3502241 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni
+
+<!-- P3502242 -->
+the fifteenth khanda is concluded.
+
+<!-- P3502243 -->
+Now the sixteenth khanda.
+
+<!-- P3502244 -->
+The sixteenth section.
+
+<!-- P3502245 -->
+रथे तिष्ठन्नयति वाजिनः पुरो यत्रयत्र कामयते सुषारथिः (*rathe tiṣṭhannayati vājinaḥ puro yatrayatra kāmayate suṣārathiḥ*) Standing in the chariot, the good charioteer drives the horses in front wherever he wishes. अभीशूनां पनायत मनः पश्चादनु यच्छंति रश्मयः (*abhīśūnāṃ panāyata manaḥ paścādanu yacchanti raśmayaḥ*) Praise the greatness of the reins; the reins behind hold the mind of the horses. (Rigveda Samhita 6-75-6) रथे तिष्ठन्नयति वाजिनः पुरस्तात्सतो यत्र यत्र कामयते सुषारथिः (*rathe tiṣṭhannayati vājinaḥ purastātsato yatra yatra kāmayate suṣārathiḥ*) Standing in the chariot, he drives the horses that are in front wherever he wishes, the good charioteer. कल्याणसारथिरभीशूनां महिमानं पूजयामि (*kalyāṇasārathirabhīśūnāṃ mahimānaṃ pūjayāmi*) The charioteer is a good one; I honour the greatness of the reins. मनः पश्चात्संतोऽनुयच्छंति रश्मयो (*manaḥ paścātsanto 'nuyacchanti raśmayo*) The reins, though behind, restrain the mind of the horses. धनुर्धन्वतेर्गतिकर्मणो वध-कर्मणो वा (*dhanurdhanvatergatikarmaṇo vadha-karmaṇo vā*) Dhanus is from the root dhanv, which has the sense of motion or of killing. धन्वंत्यस्मादिषवस्तस्यैषा भवति (*dhanvantyasmādiṣavastasyaiṣā bhavati*) Arrows go from it; of it there is this mantra. (16)
+
+<!-- P3502246 -->
+रथे तिष्ठन्नयति वाजिनः पुरो यत्र यत्र कामयते सुषारथिः (*rathe tiṣṭhannayati vājinaḥ puro yatra yatra kāmayate suṣārathiḥ*) Standing in the chariot, the good charioteer drives the horses in front wherever he wishes. अभीशूनां महिमानं पनायत मनः पश्चादनु यच्छंति रश्मयः (*abhīśūnāṃ mahimānaṃ panāyata manaḥ paścādanu yacchanti raśmayaḥ*) Praise the greatness of the reins; the reins behind hold the mind of the horses.
+
+<!-- P3502247 -->
+(Rigveda Samhita 5-1-20) **NOTE**
+
+<!-- P3502248 -->
+He quotes the mantra that speaks the praise of the abhishu. Abhishu means the bridle. The good charioteer in the chariot drives the horses in front to wherever he wishes them to go. O people, praise the great fortune of this bridle. These ropes that pervade the neck of the horse, that is, the ropes of the bridle held and drawn by the charioteer, though behind, are able to carry the horses in front to the place required.
+
+<!-- P3502249 -->
+रथे तिष्ठन्नयति वाजिनः पुरस्तात्सतो यत्र यत्र कामयते सुषारथिः (*rathe tiṣṭhannayati vājinaḥ purastātsato yatra yatra kāmayate suṣārathiḥ*) Standing in the chariot, he drives the horses that are in front wherever he wishes, the good charioteer. कल्याणसारथिः (*kalyāṇasārathiḥ*) A good charioteer. अभीशूनां महिमानं पूज- यामि (*abhīśūnāṃ mahimānaṃ pūja- yāmi*) I honour the greatness of the reins. मनः पश्चात्संतोऽनुयच्छंति रश्मयः (*manaḥ paścātsanto 'nuyacchanti raśmayaḥ*) The reins, though behind, restrain the mind of the horses.
+
+<!-- P3502250 -->
+He explains the meaning of the mantra. SushArathih means a good charioteer. Though these are behind, they stop the mind of the horses from running as it pleases. Since there is no one addressed in the mantra, for panayata the sense I honour is supplied by a change of person.
+
+<!-- P3502251 -->
+धनुर्धन्वतेर्गतिकर्मणो वधकर्मणो वा (*dhanurdhanvatergatikarmaṇo vadhakarmaṇo vā*) Dhanus is from the root dhanv, which has the sense of motion or of killing. धन्वंत्यस्मादिषवः (*dhanvantyasmādiṣavaḥ*) Arrows go from it. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (16)
+
+<!-- P3502252 -->
+He shows the derivation of the word dhanus, which has come in order. To the root dhavi, which gives the sense of motion or of killing, the suffix usi is added by the wide scope of the rule. Because the suffix has the marker i, the letter n of the root is dropped (the augment num), and the form dhanus results. Arrows go out from it. Or by it enemies are killed; this is the meaning. The bow is the chief instrument in war. The mantra that will be stated next conveys the praise of this bow.
+
+<!-- P3502253 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the sixteenth khanda is finished.
+
+<!-- P3502254 -->
+Now the seventeenth khanda.
+
+<!-- P3502255 -->
+The seventeenth section.
+
+<!-- P3502256 -->
+धन्वना गा धन्वनाजिं जयेमु धन्वना तीव्राः समुदो जयेमु (*dhanvanā gā dhanvanājiṃ jayemu dhanvanā tīvrāḥ samudo jayemu*) With the bow may we win cows, with the bow the contest; with the bow may we win the fierce battles. धनुः शत्रोरवक्रामुं कृणोति धन्वना सर्वाः प्रदिशो जयेमु (*dhanuḥ śatroravakrāmuṃ kṛṇoti dhanvanā sarvāḥ pradiśo jayemu*) The bow makes the enemy go away; with the bow may we win all the directions. (Rigveda Samhita 6-75-2) इति सा निगदव्याख्याता (*iti sā nigadavyākhyātā*) This mantra has been explained as a recited text. समुदः समुदो वात्रेः (*samudaḥ samudo vātreḥ*) Samudah is from the root ad, with the prefix sam. संमुदो वा मुदतेर्ज्या जयतेर्वा जिनातेर्वा (*saṃmudo vā mudaterjyā jayatervā jinātervā*) Or sammudah is from the root mud; jya is from the root ji or from the root jya. प्रजावयतीषूनिति वा (*prajāvayatīṣūniti vā*) Or because it urges the arrows forward. तस्या एषा भवति (*tasyā eṣā bhavati*) Of it there is this mantra. (17)
+
+<!-- P3502257 -->
+धन्वना गा धन्वनाजिं जयेमु धन्वना तीव्राः समुदो जयेमु (*dhanvanā gā dhanvanājiṃ jayemu dhanvanā tīvrāḥ samudo jayemu*) With the bow may we win cows, with the bow the contest; with the bow may we win the fierce battles. धनुः शत्रोरपकामुं कृणोति धन्वना सर्वाः प्रदिशो जयेमु (*dhanuḥ śatrorapakāmuṃ kṛṇoti dhanvanā sarvāḥ pradiśo jayemu*) The bow makes the enemy go away; with the bow may we win all the directions.
+
+<!-- P3502258 -->
+(Rigveda Samhita 5-1-18) **NOTE**
+
+<!-- P3502259 -->
+He quotes the mantra that sets forth the praise of the bow. With the bow alone we win the cows of the enemies. With the bow alone we win in battle. With the bow alone we conquer the arrogant enemy army, fierce in its pride. What more: may the bow make the enemy's desire fruitless; when the enemy runs away defeated, with the bow we conquer all quarters and intermediate quarters.
+
+<!-- P3502260 -->
+इति सा निगदव्याख्याता (*iti sā nigadavyākhyātā*) This mantra has been explained as a recited text. समुदः (*samudaḥ*) Samudah समुदोवात्रेः (*samudovātreḥ*) is from the root ad, with the prefix sam. संमुदो वा मुदतेः (*saṃmudo vā mudateḥ*) Or sammudah is from the root mud.
+
+<!-- P3502261 -->
+He tells us that, since the meaning of the mantra is easy, it is as already explained. He shows the derivation of the word samuda. The word samuda is formed from the root ad, in the sense of eating, with the prefix sam. They fight as if eating one another. The word sammuda, with the prefix sam, is formed from the root mud, in the sense of joy. The meaning is those who fight, each pleased with the other.
+
+<!-- P3502262 -->
+ज्या जयतेर्वा, जिनातेर्वा, प्रजावयतीषूनिति वा (*jyā jayatervā, jinātervā, prajāvayatīṣūniti vā*) Jya is from the root ji, or from the root jya, or because it urges the arrows forward. तस्या एषा भवति (*tasyā eṣā bhavati*) Of it there is this mantra. (17)
+
+<!-- P3502263 -->
+He shows the derivation of the word jya, which has come in order. Jya means the string of the bow. It is formed from the root ji, in the sense of victory. Or it is from the root jya itself. The meaning is that by it enemies are conquered. It is also called Paurvi. The mantra that will be stated next sets forth the praise of the bowstring.
+
+<!-- P3502264 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the seventeenth khanda is concluded.
+
+<!-- P3502265 -->
+Now the eighteenth khanda.
+
+<!-- P3502266 -->
+The eighteenth section.
+
+<!-- P3502267 -->
+वक्ष्यंतीवेदा गनीगंति कर्णं प्रियं सखायं परिषस्वजाना (*vakṣyantīvedā ganīganti karṇaṃ priyaṃ sakhāyaṃ pariṣasvajānā*) As if about to speak, it comes to the ear, embracing the dear friend. योषेव शिंक्ते विततादि धन्वन् ज्या इयं समने पारयंती (*yoṣeva śiṅkte vitatādi dhanvan jyā iyaṃ samane pārayantī*) Like a woman it murmurs; this bowstring, stretched on the bow, carries across in battle. (Rigveda Samhita 6-75-3) वक्ष्यंतीवागच्छति कर्णंप्रियमिव सखायमिषुं परिष्वजमाना (*vakṣyantīvāgacchati karṇampriyamiva sakhāyamiṣuṃ pariṣvajamānā*) As if about to speak it comes to the ear, embracing the arrow like a dear friend. योषेव अंक्ते शब्धं करोति (*yoṣeva aṅkte śabdhaṃ karoti*) Like a woman it makes a sound. वितताधि धनुषि ज्येयं समने संग्रामे (*vitatādhi dhanuṣi jyeyaṃ samane saṅgrāme*) Stretched on the bow, this bowstring in battle, पारयंति पारं नयंतीषुरिषतेर्गति- कर्मणो वधकर्मणो वा (*pārayanti pāraṃ nayantīṣuriṣatergati- karmaṇo vadhakarmaṇo vā*) carries across, leads to the farther shore. Ishu is from the root ish, which has the sense of motion or of killing. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (18)
+
+<!-- P3502268 -->
+वक्ष्यंती वेदागनिगंति कर्णं प्रियं सखायं परि- षस्वजाना (*vakṣyantī vedāganiganti karṇaṃ priyaṃ sakhāyaṃ pari- ṣasvajānā*) As if about to speak, it comes to the ear, embracing the dear friend. योषेव शिंक्ते पितताधिधन्वन् ज्या इयं समने पारयंती (*yoṣeva śiṅkte pitatādhidhanvan jyā iyaṃ samane pārayantī*) Like a woman it murmurs; this bowstring, stretched on the bow, carries across in battle.
+
+<!-- P3502269 -->
+(Rigveda Samhita 5-1-18) **NOTE**
+
+<!-- P3502270 -->
+He quotes the mantra that speaks the praise of the bowstring. Like a woman in love telling a secret to her beloved, it is drawn as far as the ear. The middle part is drawn by the bearer of the bow and the arrow is fitted. As a woman embraces her beloved, it embraces the arrow. As a beloved makes an indistinct sound when the man draws her with love, so may this string, fixed on the bow, sound and bring about the destruction of the enemy in battle.
+
+<!-- P3502271 -->
+वक्ष्यंतीवागच्छति कर्णं प्रियमिव सखायमिषुं परिष्व- जमाना (*vakṣyantīvāgacchati karṇaṃ priyamiva sakhāyamiṣuṃ pariṣva- jamānā*) As if about to speak it comes to the ear, embracing the arrow like a dear friend. योषेव शिंक्ते शब्दं करोति वितताधिधनुषि ज्या इदं समुये पारयंती पारं सयंती (*yoṣeva śiṅkte śabdaṃ karoti vitatādhidhanuṣi jyā idaṃ samuye pārayantī pāraṃ sayantī*) Like a woman it makes a sound; this bowstring, stretched on the bow, in battle carries across, to the farther shore.
+
+<!-- P3502272 -->
+He explains the meaning of the mantra. As a beloved goes to the ear to tell a secret, it goes as far as the ear. As an embraced woman makes a sound, this also makes a sound. Stretched wide on the bow, may it bring the battle to an end.
+
+<!-- P3502273 -->
+इषुरीषतेर्गतिकर्मणो वधकर्मणोवा (*iṣurīṣatergatikarmaṇo vadhakarmaṇovā*) Ishu is from the root ish, which has the sense of motion or of killing. तस्मैषा भवति (*tasmaiṣā bhavati*) Of it there is this mantra. (18)
+
+<!-- P3502274 -->
+He states the derivation of the word ishu, which has come in order. Ishu means the arrow. When the suffix u is added to the root ish, in the senses of motion, injury and seeing, the penultimate vowel is shortened. That which goes toward enemies, or that which kills them, is the arrow. The mantra that will be stated next sets forth the praise of the arrow.
+
+<!-- P3502275 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the eighteenth khanda is concluded.
+
+<!-- P3502276 -->
+Now the nineteenth khanda.
+
+<!-- P3502277 -->
+The nineteenth section.
+
+<!-- P3502278 -->
+सुपर्णं वस्ते मृगो अस्या दंतो गोभिः संनद्धा पतति प्रसूता (*suparṇaṃ vaste mṛgo asyā danto gobhiḥ saṃnaddhā patati prasūtā*) It wears a fair feather; its tooth is of horn; bound with straps of hide, it flies when released. यत्रा नरः सं च विच द्रवंति तत्रास्मभ्यमिषवः शर्म यंसन् (*yatrā naraḥ saṃ ca vica dravanti tatrāsmabhyamiṣavaḥ śarma yaṃsan*) Where men run together and apart, there may the arrows give us shelter. (Rigveda Samhita 6-75-11) सुपर्णं वस्त इति वाजानभिप्रेत्य (*suparṇaṃ vasta iti vājānabhipretya*) It wears a fair feather: this is said with the feathers in view. मृगमयोऽस्या दंतो मृगयतेर्वा (*mṛgamayo 'syā danto mṛgayatervā*) Its tooth is made of horn; or from the root mrig, to seek. गोभिः संनद्धापतति प्रसूतेति व्याख्यातं (*gobhiḥ saṃnaddhāpatati prasūteti vyākhyātaṃ*) The words "bound with straps of hide, it flies when released" have been explained (Niru. 2.5). यत्र नराः संद्रवंतिच विद्रवंति च तत्रास्मभ्यमिषवः शर्म यच्छंतु शरणं (*yatra narāḥ sandravantica vidravanti ca tatrāsmabhyamiṣavaḥ śarma yacchantu śaraṇaṃ*) Where men run together and apart, there may the arrows give us shelter, protection, संग्रामेष्वश्वाजनीं कशेत्याहुः (*saṅgrāmeṣvaśvājanīṃ kaśetyāhuḥ*) in battles. The ashvajani they call kasha. कशा प्रकाशयति भयमश्वाय (*kaśā prakāśayati bhayamaśvāya*) The kasha shows fear to the horse. कृष्यतेर्वाणू भावाद्वाक् (*kṛṣyatervāṇū bhāvādvāk*) Or from the root krish, because of becoming slender. Or it is speech, vak, पुनः प्रकाशयत्यर्थान् (*punaḥ prakāśayatyarthān*) which again makes meanings clear. ऋशया क्रोशतेर्वाकशाया एषा भवति (*ṛśayā krośatervākaśāyā eṣā bhavati*) Or rishaya, or from the root krosh; of the kasha there is this mantra. (19)
+
+<!-- P3502279 -->
+सुपर्णं वस्ते मृगो अस्यादंतो गोभिः सन्नद्धा पतति प्रसूता (*suparṇaṃ vaste mṛgo asyādanto gobhiḥ sannaddhā patati prasūtā*) It wears a fair feather; its tooth is of horn; bound with straps of hide, it flies when released. यत्रा नरः सं च विच द्रवंति तत्रास्म- भ्यमिषवः शर्म यंसन् (*yatrā naraḥ saṃ ca vica dravanti tatrāsma- bhyamiṣavaḥ śarma yaṃsan*) Where men run together and apart, there may the arrows give us shelter. (Ya. Sam. 5-1-31)
+
+<!-- P3502280 -->
+20 **NOTE** He explains the mantra that sets forth the praise of the arrow. This arrow is covered with a beautiful wing. It has a tooth made of horn. It is bound by the bowstring. It falls down. In whatever battlefield the warriors flee together and separately, there may our arrows give happiness that leads to victory.
+
+<!-- P3502281 -->
+सुपर्णं वस्ते इति वाजानभिप्रेत्य (*suparṇaṃ vaste iti vājānabhipretya*) It wears a fair feather: this is said with the feathers in view. मृगमयोऽस्या- दंतो (*mṛgamayo 'syā- danto*) Its tooth is made of horn, मृगयते र्वा (*mṛgayate rvā*) or from the root mrig, to seek. “गोभिः सन्नद्धा पतति प्रसूता” (*“gobhiḥ sannaddhā patati prasūtā”*) Bound with straps of hide, it flies when released: इति व्याख्यातं (*iti vyākhyātaṃ*) this has been explained. यत्र नराः संद्रवंति च विद्रवंति च तत्रास्मभ्यमिषवः शर्म यच्छंतु शरणं संग्रामेषु (*yatra narāḥ sandravanti ca vidravanti ca tatrāsmabhyamiṣavaḥ śarma yacchantu śaraṇaṃ saṅgrāmeṣu*) Where men run together and apart, there may the arrows give us shelter, protection in battles.
+
+<!-- P3502282 -->
+He explains the meaning of the mantra. Vaja means wing, feather. Amara says that vaja is the wing. Danta means the front part, which is made of horn. Or it goes seeking the enemies. Since the meaning is understood from the mere reading, the commentary says "explained".
+
+<!-- P3502283 -->
+अश्वाजनीं कशेत्याहुः (*aśvājanīṃ kaśetyāhuḥ*) The ashvajani they call kasha. कशा-प्रकाशयति भयमश्वाय (*kaśā-prakāśayati bhayamaśvāya*) The kasha shows fear to the horse. कृष्यतेर्वा अणूभावात् (*kṛṣyatervā aṇūbhāvāt*) Or from the root krish, because of becoming slender.
+
+<!-- P3502284 -->
+The goad is also an instrument of war. He names it by the word ashvajani and shows its derivation. The word ashvajani has come in order. They call it kasha, that is, the whip. Ashvanam ajani is ashvajani. The root is aj, in the senses of motion and throwing. The suffix lyut takes the replacement ana. In the feminine the suffix ngip is added. It is that which drives horses on. He shows the derivation of the word kasha. That which shows fear to the horse is kasha. The root is kashri, to shine. When the causative sense appears, the suffix ac is added. In the Vedic language the a is shortened. Or the root is krish, to scratch; from it the word kasha is formed. It has a very small strip of leather.
+
+<!-- P3502285 -->
+वाक् पुनः (*vāk punaḥ*) Vak again, प्रकाशयत्यर्थान् (*prakāśayatyarthān*) makes meanings clear.
+
+<!-- P3502286 -->
+The word vak also conveys the sense of kasha. It too makes meanings clear. Therefore the process is as before.
+
+<!-- P3502287 -->
+ऋशया (*ṛśayā*) Rishaya क्रोशतेर्वा (*krośatervā*) or from the root krosh.
+
+<!-- P3502288 -->
+Or rishaya becomes kasha by a change of letters. In the sense of speech, it is that which lies (shete) in the sky of the mouth, or that which rests there; this is the meaning. Or, because it makes a sound, the word kasha, in the sense of speech, is formed from the root krush.
+
+<!-- P3502289 -->
+अश्वकशाया एषा भवति (*aśvakaśāyā eṣā bhavati*) Of the horse-whip there is this mantra. (19)
+
+<!-- P3502290 -->
+The mantra that will be stated next conveys the praise of the ashvakasha (the whip with which a horse is struck).
+
+<!-- P3502291 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the nineteenth khanda is concluded.
+
+<!-- P3502292 -->
+Now the twentieth khanda.
+
+<!-- P3502293 -->
+The twentieth section.
+
+<!-- P3502294 -->
+आ जंघंति सान्वेषां जघना उप जिघ्नते (*ā jaṅghanti sānveṣāṃ jaghanā upa jighnate*) They strike their haunches, and they strike their loins. अश्वाजनि प्रचेत- सोऽश्वान्त्समत्सु चोदय (*aśvājani praceta- so 'śvāntsamatsu codaya*) O whip, wise one, urge the horses in battles. (Rigveda Samhita 6-75-13) आघ्नातं सानू- न्येषां सरणानि सक्थीनि (*āghnātaṃ sānū- nyeṣāṃ saraṇāni sakthīni*) They strike the upper parts of these, the movers, the thighs. सक्थिः सचते रासक्तोऽस्मिन्कायो जघनानि चोपघ्नति (*sakthiḥ sacate rāsakto 'sminkāyo jaghanāni copaghnati*) Sakthi is from the root sach: the body is attached to it; and it strikes the haunches. जघनं जंघन्यतेरश्वाजनि प्रचेतसः प्रवृद्धचेतसोऽश्वान् (*jaghanaṃ jaṅghanyateraśvājani pracetasaḥ pravṛddhacetaso 'śvān*) Jaghana is from the root jaghn; O ashvajani, pracheta means of grown mind, the horses, समत्सु समरणेषु संग्रामेषु (*samatsu samaraṇeṣu saṅgrāmeṣu*) samatsu means in battles, in conflicts, चोदयोलूखल मुरुकरं वैतत्तदुलूखलमित्याचक्षते परोक्षेणेति च ब्राह्मणं (*codayolūkhala murukaraṃ vaitattadulūkhalamityācakṣate parokṣeṇeti ca brāhmaṇaṃ*) urge on. The mortar makes wide room; that they call the ulukhala indirectly, and so says the Brahmana. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (20)
+
+<!-- P3502295 -->
+आजघ्नंति सान्वेषां जघनां उपजिघ्नते (*ājaghnanti sānveṣāṃ jaghanāṃ upajighnate*) They strike their haunches, and they strike their loins. अश्वाजनि प्रचेतसोऽश्वान्त्समत्सु चोदय (*aśvājani pracetaso 'śvāntsamatsu codaya*) O whip, wise one, urge the horses in battles. (Ya. Sam. 5-1-21)
+
+<!-- P3502296 -->
+He quotes the mantra that sets forth the praise of ashvajani, a synonym of kasha. O whip, you strike again and again the high upper parts of the thighs of the horses of the good charioteer. You strike the loins also. Urge the horses on in battle.
+
+<!-- P3502297 -->
+आघ्नंति सानून्येषां सरणानि सक्थीनि (*āghnanti sānūnyeṣāṃ saraṇāni sakthīni*) They strike the upper parts of these, the movers, the thighs. सक्थिः सचतेः (*sakthiḥ sacateḥ*) Sakthi is from the root sach. आसक्तोऽस्मिन्मायो-जघनानि चोपघ्नति (*āsakto 'sminmāyo-jaghanāni copaghnati*) It is attached to it; and it strikes the haunches. जघनं जंघन्यते (*jaghanaṃ jaṅghanyate*) Jaghana is from the root jaghn. अश्वाजनि प्रचेतसः पुवृद्ध चेतसोऽश्वान् समत्सु समरेषु संग्रामेषु चोदय (*aśvājani pracetasaḥ puvṛddha cetaso 'śvān samatsu samareṣu saṅgrāmeṣu codaya*) O ashvajani, pracheta means of grown mind; urge the horses in the battles, in the conflicts.
+
+**Progress note:** Done through PDF page 319
