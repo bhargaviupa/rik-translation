@@ -29,3 +29,4 @@ Every id of kn.md, once, in the same order, each alone on its line in square bra
 11. **A paragraph that is only Sanskrit** (a Nirukta sentence, a sutra, a verse) is not left as bare ⟦ ⟧ copies: after each copy give the English rendering of its meaning (as the commentary after it explains it), so that every paragraph reads in English. The gate refuses a long paragraph with almost no English.
 12. A danda ।/॥ or a line-break hyphen inside ⟦ ⟧ may be kept or dropped; split a copy at a danda if you like.
 13. A ⟦ ⟧ copy must not cross a space or line break inside a sandhi-joined word and must not contain a stray joiner or dash: copy word groups only, and when the gate says where the copy goes wrong, look at exactly that spot in kn.md.
+- Rule 13 (added): a copy must be exactly the letters of kn.md; never write a split sandhi form (a+b) or add a letter; where a joined word cannot be copied whole, copy up to the join and give the rest in English.

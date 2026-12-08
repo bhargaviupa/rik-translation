@@ -5,3 +5,5 @@
 | repair 24 paragraphs + windows 13-17 | agent sonnet | (see below) | |
 | windows 13-17 (+24 repairs) | agent sonnet | 210,114 tokens | |
 | windows 18-22 | agent sonnet | (notification pending) | |
+| windows 18-22 | agent sonnet | 224,095 tokens | |
+| windows 23-27 | agent sonnet | (pending) | |
