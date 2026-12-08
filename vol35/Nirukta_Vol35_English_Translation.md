@@ -3578,4 +3578,119 @@ In this way the eighteenth section in the seventh chapter of the Nirukta comment
 <!-- P3501182 -->
 जातवेदसे सुनवाम सोममरातीयतो नि दहाति वेदः । स नः पर्षदति दुर्गा विश्वा नावेव सिंधू दुरितात्यग्निः ॥ (*jātavedase sunavāma somamarātīyato ni dahāti vedaḥ | sa naḥ parṣadati durgā viśvā nāveva sindhū duritātyagniḥ ‖*) For Jatavedas let us press the soma; may he burn down the wealth of the one who acts as an enemy; may he carry us across all difficulties as with a boat across rivers; Agni carries us beyond evils. जातवेदस इति जातवेदस्यां वैवं जातवेदसेऽर्चाय सुनवाम सोममिति प्रसवायोभिषवाय सोमं राजानमुमृतमरातीयतो यज्ञार्थमनिस्को निदहाति निश्चयेन दहति भस्मीकरोति सोमो ददित्यर्थः । (*jātavedasa iti jātavedasyāṃ vaivaṃ jātavedase 'rcāya sunavāma somamiti prasavāyobhiṣavāya somaṃ rājānamumṛtamarātīyato yajñārthamanisko nidahāti niścayena dahati bhasmīkaroti somo dadityarthaḥ |*) For Jatavedas, that is, for the Jatavedas fire; for Jatavedas, for worship, let us press the soma; for the pressing, the king soma, immortal, for the sacrifice, of him who acts as an enemy, he burns down, that is, burns surely, reduces to ashes; the meaning is that the soma burns. स नः पर्षदति दुर्गाणि विश्वानि दुर्गमानि स्थानानि नावेन सिंधुं सिंधुं नाना नदीं जलदुर्गां महाकूलां तारयति दुरितात्यग्निरिति दुरितानि तारयति ॥ (*sa naḥ parṣadati durgāṇi viśvāni durgamāni sthānāni nāvena sindhuṃ sindhuṃ nānā nadīṃ jaladurgāṃ mahākūlāṃ tārayati duritātyagniriti duritāni tārayati ‖*) He carries us across all difficulties, all hard places, by boat across the river, across a stream hard to pass because of water, with great banks; Agni carries one across evils, that is, he carries one over wrongs. (Ni. 7-20)
 
-**Progress note:** Done through PDF page 160
+<!-- done W0033 (PDF pp. 160-165) -->
+<!-- P3501183 -->
+For the Jatavedas fire we press the soma juice. Or, because this Jatavedas fire is worthy of worship, we press the soma juice to please this fire. This fire burns, that is, burns to ashes, the soma juice that we press and prepare, or this king soma, for the sake of the sacrifice. That is, Agni causes the soma offering to be made. The chief purport is that, just as a boat or a ferry carries us across a river that is hard to cross, deep, wide and full of currents, so this Jatavedas fire carries us across many dangers and sins. One more verse that praises this Jatavedas fire will be explained.
+
+<!-- P3501184 -->
+प्र नूनं जातवेदसमश्वं हिनोत वाजिनं । इदं नो बर्हिरासदे ॥ (*pra nūnaṃ jātavedasamaśvaṃ hinota vājinaṃ | idaṃ no barhirāsade ‖*) Now send forth Jatavedas, the swift horse, the strong one, to sit on this our sacred grass. प्रहिणुत जातवेदसं कर्मभिः समश्नुवानमपि वोपमार्थे स्यादश्वमिव जातवेदसमितीदं नो बर्हिरासीदत्विति ॥ (*prahiṇuta jātavedasaṃ karmabhiḥ samaśnuvānamapi vopamārthe syādaśvamiva jātavedasamitīdaṃ no barhirāsīdatviti ‖*) Send forth Jatavedas, who pervades with his acts; or the word is used in the sense of comparison, so that it means like a horse: Jatavedas; so let him sit on this our sacred grass.
+
+<!-- P3501185 -->
+O priests, urge this all-pervading Jatavedas fire with praise through our sacrificial rites; or the word horse here may also be used in the sense of comparison. The meaning here is: O priests, urge this fire with praises as one urges a horse. The purport is: may this fire sit on this sacred grass seat that we have spread.
+
+<!-- P3501186 -->
+तदेतमेळकमेव जातदेदस्यं गायत्रं तृचं दशततीषु विद्यते (*tadetameḷakameva jātadedasyaṃ gāyatraṃ tṛcaṃ daśatatīṣu vidyate*) This one only is the Jatavedas triplet in Gayatri metre found in the tenth. यत्तु किंचिजाग्नेयं तज्जातवेदसानां स्थानं यज्यते ॥ (*yattu kiñcijāgneyaṃ tajjātavedasānāṃ sthānaṃ yajyate ‖*) Whatever verse of Agni there is, that is used in the place of the Jatavedas verses. (Ni. 7-20)
+
+<!-- P3501187 -->
+Among all the ten books of the Rigveda this is the only hymn that praises Jatavedas directly; there is no other. It is in Gayatri metre. Because the qualities found in Agni are also found in the Jatavedas fire, in many contexts the earthly fire itself is praised as the Jatavedas fire.
+
+<!-- P3501188 -->
+स न मन्येतायमेवाग्निरित्यप्येके उत्तरे ज्योतिषी जातवेदसी उच्येते शतोसु मध्यमः । (*sa na manyetāyamevāgnirityapyeke uttare jyotiṣī jātavedasī ucyete śatosu madhyamaḥ |*) He should not think that this alone is Agni; the two other lights are also called Jatavedas, and then the middle one. अभि प्रवंत समनेव योषा इति तत् पुरस्ताद्व्याख्यातमथासावादित्य उदुत्यं जातवेदसमिति तदुपरिष्टाद्व्याख्यास्यामः ॥ (*abhi pravanta samaneva yoṣā iti tat purastādvyākhyātamathāsāvāditya udutyaṃ jātavedasamiti tadupariṣṭādvyākhyāsyāmaḥ ‖*) The verse beginning with they flow forward like women of one mind has been explained earlier; now the Aditya is in the verse beginning with up, that Jatavedas, which we shall explain later. (Ni. 7-20)
+
+<!-- P3501189 -->
+But it must not be understood that all the qualities of the Jatavedas fire apply only to the earthly fire. The two lights above, that is, the lightning fire and the sun, are also spoken of as Jatavedas. The scriptural sentence अभि प्रवंत समनेव योषा (*abhi pravanta samaneva yoṣā*) they flow forward like women of one mind points in this matter to the middle fire (the lightning fire). We have already explained this sentence earlier. As for this Jatavedas fire being the sun, we shall explain later the verse उदुत्यं जातवेदसं (*udutyaṃ jātavedasaṃ*) up, that Jatavedas (Rigveda Samhita 1-50-1).
+
+<!-- P3501190 -->
+यस्त्तु सूक्तं भजते यस्मै हविर्निरुप्यतेऽयमेव सोऽग्निर्जातवेदा निपातमेवैते उत्तरे ज्योतिषी एतेन नामधेयेन भजेते ॥ (*yasttu sūktaṃ bhajate yasmai havirnirupyate 'yameva so 'gnirjātavedā nipātamevaite uttare jyotiṣī etena nāmadheyena bhajete ‖*) But he who shares the hymn, for whom the oblation is poured out, is this very Agni Jatavedas; these two other lights share this name only by way of a particle. (Ni. 7-20)
+
+<!-- P3501191 -->
+Although Agni exists in three places under the names earthly fire, lightning fire and sun, the oblations and the like are offered in this earthly fire alone. This fire alone is called Jatavedas. They do not offer through the other two kinds of fire, that is, the lightning fire and the sun. Those two are also praised by the word Jatavedas as the occasion requires. Therefore, wherever it is said that oblations and the like are offered in the Jatavedas fire, it must be understood that the earthly fire is meant.
+
+<!-- P3501192 -->
+In this way the twentieth section in the seventh chapter of the Nirukta commentary composed by the revered sage Yaska has come to an end.
+
+<!-- P3501193 -->
+अथ एकविंशतिः खंडः (*atha ekaviṃśatiḥ khaṇḍaḥ*) Now the twenty-first section.
+
+<!-- P3501194 -->
+The twenty-first section.
+
+<!-- P3501195 -->
+वैश्वानरः कस्माद्विश्वान्नरान्नयति विश्व एनं नरा नयंतीति वापि वा विश्वानर एव स्यात्प्रत्यृतः सर्वाणि भूतानि तस्य वैश्वानरस्तस्यैषा भवति ॥ (*vaiśvānaraḥ kasmādviśvānnarānnayati viśva enaṃ narā nayantīti vāpi vā viśvānara eva syātpratyṛtaḥ sarvāṇi bhūtāni tasya vaiśvānarastasyaiṣā bhavati ‖*) Why Vaishvanara? Because he leads all men; or because all men lead him; or it may be Vishvanara himself, who has entered all beings; of him is Vaishvanara; of him there is this verse. 21
+
+<!-- P3501196 -->
+वैश्वानरः कस्मात् (*vaiśvānaraḥ kasmāt*) Why Vaishvanara? विश्वान्नयति ॥ (*viśvānnayati ‖*) Because he leads all.
+
+<!-- P3501197 -->
+To explain the principle of the deity in the word Vaishvanara, which comes next in order, he first shows the derivation of the word. The question is: how has the word Vaishvanara come about? The answer is that he who is the instigating agent who carries all men from this world to another world is Vaishvanara. In every activity of people he alone is the impeller. In the doctrine of the five fires too he alone is the impeller. In the doctrine of the five fires they have made this clear 9 **NOTE** अपि वा सति तस्मिन्सर्वाः प्रवृत्तयः फलवत्योनराणां भवंतीति हेतुकर्तृत्वेन सर्वासु प्रवृत्तिषु अयमेव नरान्नयति प्रवर्तयतीति वैश्वानरः (*api vā sati tasminsarvāḥ pravṛttayaḥ phalavatyonarāṇāṃ bhavantīti hetukartṛtvena sarvāsu pravṛttiṣu ayameva narānnayati pravartayatīti vaiśvānaraḥ*) Or, when he exists, all the activities of men become fruitful; so, as the causing agent in all activities, he alone leads men, sets them in motion; therefore he is Vaishvanara. It is well known in the world that the agent is of two kinds, the independent agent and the instigating (causal) agent. The fire denoted by the word Vaishvanara is the instigating agent because he impels. The word he leads is an explanation of the sense. The root ni, to lead, gives नरति इति नरः (*narati iti naraḥ*) he who leads is nara, a man; the meaning is that he carries away. Because it is read in the group beginning with pac, the suffix ac is used, and the word becomes nara. विश्वेषां नरः वैश्वानरः (*viśveṣāṃ naraḥ vaiśvānaraḥ*) the leader of all is Vaishvanara. By the rule नरे संज्ञायां (*nare sañjñāyāṃ*) when the word nara follows, the earlier member is lengthened. By the inclusion of the word bahula, ac may be stated with an object as the prefixed member.
+
+<!-- P3501198 -->
+विश्वे एनं नरा नयंतीतिवा ॥ (*viśve enaṃ narā nayantītivā ‖*) Or all men lead him.
+
+<!-- P3501199 -->
+Whereas it was described before that he carries all people from world to world, some others devise the derivation that the people themselves lead him. In each act people take him as a part and bring the rite to a complete end with all its parts. नीयते इति नरः (*nīyate iti naraḥ*) he who is led is nara; the root ni takes the suffix ap in the passive by the rule ऋतोरप् (*ṛtorap*), with guna.
+
+<!-- P3501200 -->
+अपि वा विश्वानर एव स्यात् । (*api vā viśvānara eva syāt |*) Or it may be Vishvanara himself. प्रत्यृतः सर्वाणि भूतानि (*pratyṛtaḥ sarvāṇi bhūtāni*) One who has entered all beings. तस्य वैश्वानरः । (*tasya vaiśvānaraḥ |*) Of him is Vaishvanara. तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) Of him there is this verse. 21
+
+<!-- P3501201 -->
+He shows a derivation in another way. There is a well-known person called Vishvanara. विश्वानि प्रति ऋतः विश्वानरः (*viśvāni prati ṛtaḥ viśvānaraḥ*) one who has gone into all things is Vishvanara; the meaning is that he has entered the heart of all beings. The meaning is that he who holds all living creatures is breath. Without the entry of breath no creature could live. विश्वान् अरः (*viśvān araḥ*) one who goes to all, विश्वानरः (*viśvānaraḥ*) Vishvanara; since the usage is Vedic, the ending of the accusative case has not been dropped. The root r, to go, belongs to the group beginning with pac, so when ac comes the word is ara. Vaishvanara is the son of Vishvanara. It is well known that the son of breath is fire. The Brahmana says प्राणाद्धि बलान्मथ्यमानो हि जायते (*prāṇāddhi balānmathyamāno hi jāyate*) from breath, from strength, being churned, he is born. When one churns with strength in the fire-sticks, fire is produced. The verse stated next serves as an example for the chief praise of this Vaishvanara.
+
+<!-- P3501202 -->
+In this way the twenty-first section in the seventh chapter of the Nirukta commentary composed by the revered sage Yaska has come to an end.
+
+<!-- P3501203 -->
+अथ द्वाविंशतिः खंडः (*atha dvāviṃśatiḥ khaṇḍaḥ*) Now the twenty-second section.
+
+<!-- P3501204 -->
+The twenty-second section.
+
+<!-- P3501205 -->
+वैश्वानरस्य सुमतौ स्याम राजा हि कं भुवनानामभिश्रीः । (*vaiśvānarasya sumatau syāma rājā hi kaṃ bhuvanānāmabhiśrīḥ |*) May we be in the good favour of Vaishvanara; for he is king and the refuge of the worlds. इतो जातो विश्वमिदं वि चष्टे वैश्वानरो यतते सूर्येण ॥ (*ito jāto viśvamidaṃ vi caṣṭe vaiśvānaro yatate sūryeṇa ‖*) Born from here, Vaishvanara looks upon all this; he strives together with the sun. (Rigveda Samhita 1-98-1) इतो जातः सर्वमिदमभिविपश्यति वैश्वानरः संयुतते सूर्येण राजायः सर्वेषां भूतानामभिश्रयणीयस्तस्य वयं वैश्वानरस्य कल्याण्यां मतौ स्यामेति (*ito jātaḥ sarvamidamabhivipaśyati vaiśvānaraḥ saṃyutate sūryeṇa rājāyaḥ sarveṣāṃ bhūtānāmabhiśrayaṇīyastasya vayaṃ vaiśvānarasya kalyāṇyāṃ matau syāmeti*) Born from here, Vaishvanara looks at all this and unites with the sun; he is king who is to be resorted to by all beings; may we be in the auspicious favour of that Vaishvanara. तत्को वैश्वानरो मध्यम इत्याचार्या वर्षकर्मणा ह्येनं स्तौति ॥ (*tatko vaiśvānaro madhyama ityācāryā varṣakarmaṇā hyenaṃ stauti ‖*) Now who is Vaishvanara? The teachers say the middle one, for he praises him by the act of raining. 22
+
+<!-- P3501206 -->
+वैश्वानरस्य सुमतौ स्याम राजा हि कं भुवनानामभिश्रीः ॥ (*vaiśvānarasya sumatau syāma rājā hi kaṃ bhuvanānāmabhiśrīḥ ‖*) May we be in the good favour of Vaishvanara; for he is king and the refuge of the worlds. इतो जातो विश्वमिदं विचष्टे वैश्वानरो यतते सूर्येण ॥ (*ito jāto viśvamidaṃ vicaṣṭe vaiśvānaro yatate sūryeṇa ‖*) Born from here, Vaishvanara looks upon all this; he strives together with the sun.
+
+<!-- P3501207 -->
+(Rigveda Samhita 1-7-6)
+
+<!-- P3501208 -->
+May we be favoured by the beneficent, gracious mind of the fire who is the lord, the instigator in carrying all the people of the universe to another world. The word kam is said to fill out the verse line. That fire, being served face to face, is the lord of all beings. May we be worthy of the grace of that Vaishvanara who, as soon as he is born from these two fire-sticks, looks upon and knows the whole universe in a special way, and who joins the sun that rises in the morning. It is said that they meet each other because, as soon as it is morning, the radiance of fire goes upward and the rays of the sun go downward.
+
+<!-- P3501209 -->
+इतो जातः सर्वमिदमभिविपश्यति वैश्वानरः संयुतते सूर्येण । (*ito jātaḥ sarvamidamabhivipaśyati vaiśvānaraḥ saṃyutate sūryeṇa |*) Born from here, Vaishvanara looks at all this and unites with the sun. राजायः सर्वेषां भूतानामभिश्रयणीयस्तस्य वयं वैश्वानरस्य कल्याण्यां मतौ स्यामेति ॥ (*rājāyaḥ sarveṣāṃ bhūtānāmabhiśrayaṇīyastasya vayaṃ vaiśvānarasya kalyāṇyāṃ matau syāmeti ‖*) He who is king is to be resorted to by all beings; may we be in the auspicious favour of that Vaishvanara.
+
+<!-- P3501210 -->
+He explains the meaning of the mantra. The explanation of सुमतौ (*sumatau*) in the good favour is कल्याण्यां (*kalyāṇyāṃ*) in the auspicious one. The meaning is: one who is always doing good, or one who accomplishes our desired aim. Following common usage the teacher has changed the order of the words of the mantra in his explanation. Having shown that the greatly glorious fire is such, he ends with a blessing: may we be favoured by his mind. Since many verbs appear in this mantra, a split of the sentence would arise; so supposing the word राजायः (*rājāyaḥ*) he has shown one sentence. Others explain the meaning thus: with these words they praise that Vaishvanara by whom a good mind is desired.
+
+<!-- P3501211 -->
+तत्को वैश्वानरः (*tatko vaiśvānaraḥ*) Now who is Vaishvanara? मध्यम इत्याचार्याः । (*madhyama ityācāryāḥ |*) The teachers say the middle one. वर्षकर्मणा ह्येनं स्तौति ॥ (*varṣakarmaṇā hyenaṃ stauti ‖*) For he praises him by the act of raining. 22
+
+<!-- P3501212 -->
+The derivation of the word Vaishvanara has been given. But a question arises regarding the principle of the deity that it denotes. They ask this very thing: who is the deity called Vaishvanara? Because there is disagreement in the tradition, doubt arises about the meaning. In the Vaishvanara doctrine the followers of the Vedanta say that Vaishvanara means the self. If one examines the scripture, Indra, the Aditya, Vayu, space, water, earth and others are all separately praised by the word Vaishvanara. Some teachers, who are authors on the Nirukta, hold that Vaishvanara means the lightning fire of the middle place, or Vayu, or Indra. There is a reason for this too. The word hi shows the reason. The seers of the mantra also praise this Vaishvanara by the act of sending rain. The act of sending rain is the act of the lightning fire of the middle place, and cannot be the act of the fire of the earthly place. Therefore their view is that the lightning fire itself is Vaishvanara.
+
+<!-- P3501213 -->
+वैश्वानरस्य सुमतौ स्याम राजा हि कं भुवनानामभिश्रीः । (*vaiśvānarasya sumatau syāma rājā hi kaṃ bhuvanānāmabhiśrīḥ |*) May we be in the good favour of Vaishvanara; for he is king and the refuge of the worlds. इतो जातो विश्वमिदं वि चष्टे वैश्वानरो यतते सूर्येण ॥ (*ito jāto viśvamidaṃ vi caṣṭe vaiśvānaro yatate sūryeṇa ‖*) Born from here, Vaishvanara looks upon all this; he strives together with the sun.
+
+<!-- P3501214 -->
+(Rigveda Samhita 1-98-1)
+
+<!-- P3501215 -->
+Its meaning is this.
+
+<!-- P3501216 -->
+Having worshipped the fire who is lord of all mankind, let us behave so that his mind is always gracious and we are worthy of that grace. That fire is visibly the worshipful lord of all beings. As soon as fire is born from the fire-sticks it surveys the whole world with a special gaze, and by the spreading of its flame it joins the rays of the sun.
+
+<!-- P3501217 -->
+इंद्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान् । (*indraṃ mitraṃ varuṇamagnimāhuratho divyaḥ sa suparṇo garutmān |*) They call him Indra, Mitra, Varuna, Agni; he is also the heavenly one, the well-winged Garutman. एकं सद्विप्रा बहुधा वदंत्यग्निं यमं मातरिश्वानमाहुः ॥ (*ekaṃ sadviprā bahudhā vadantyagniṃ yamaṃ mātariśvānamāhuḥ ‖*) The wise speak in many ways of that which is one; they call it Agni, Yama, Matarishvan.
+
+<!-- P3501218 -->
+(Rigveda Samhita 1-146-46) **NOTE**
+
+<!-- P3501219 -->
+इममेवाग्निं महांतमात्मानमेकमात्मानं बहुधा मेधाविनो वदंति । (*imamevāgniṃ mahāntamātmānamekamātmānaṃ bahudhā medhāvino vadanti |*) This very Agni, the great self, one self, the wise call in many ways. अग्निः सर्वा देवताः इति ब्राह्मणमपि भवति (*agniḥ sarvā devatāḥ iti brāhmaṇamapi bhavati*) And there is a Brahmana too: Agni is all the deities. (Ni. 7-18) Everyone worships this very fire, who is great in self and the self of all, addressing him by the different names of Indra and others. And there are also scriptural sentences that this Vaishvanara fire is the source of all the portions of fire that appear in different forms in different circumstances, and that all the other forms are branches of this Vaishvanara fire.
+
+<!-- P3501220 -->
+वया इदग्ने अग्नयस्ते अन्ये त्वे विश्वे अमृता मादयंते । (*vayā idagne agnayaste anye tve viśve amṛtā mādayante |*) The other fires are your branches, O Agni; in you all the immortals rejoice. वैश्वानर नाभिरसि क्षितीनां स्थूणेव जना उपमिद्ययंथ ॥ (*vaiśvānara nābhirasi kṣitīnāṃ sthūṇeva janā upamidyayantha ‖*) O Vaishvanara, you are the navel of the peoples; like a pillar you hold up the people.
+
+**Progress note:** Done through PDF page 165
