@@ -9398,4 +9398,152 @@ Separator.
 <!-- P3403055 -->
 The meaning of the verse मरुत्वान् इंद्र (*marutvān indra*) is: O Indra, you who send down rain and are accompanied by the Maruts, drink the soma that is joined with food in the form of svadha, in battle, to increase your strength. Pour fully into your belly the soma juice, which gives exhilaration and is in the form of a wave. You are lord of all the soma juices pressed in the former days (aha, in the days).
 
-**Progress note:** Done through PDF page 534
+<!-- done W0109 (PDF pp. 534-540) -->
+<!-- P3403056 -->
+मरुत्वान् इंद्र वृषभो (*marutvān indra vṛṣabho*) O Indra, you are accompanied by the Marut deities and you pour down water from the clouds. मरुद्भिस्तद्वान् (*marudbhistadvān*) means one who is joined with the Marut deities. वृषभो वर्षितापां (*vṛṣabho varṣitāpāṃ*): vrishabha means one who pours down water. रणाय रमणीयाय संग्रामाय (*raṇāya ramaṇīyāya saṅgrāmāya*) means: for the sake of producing delight. पिब सोमं (*piba somaṃ*) means: drink the soma juice. अनुष्वधं (*anuṣvadhaṃ*): svadha means food; the soma in the form of food. मदाय (*madāya*): mada means delight. This delight is of two kinds: one gladdens the mind; the other is जैत्राय (*jaitrāya*), which produces enthusiasm in battle and the like and helps toward victory. आसिंच जठरे (*āsiñca jaṭhare*) means: fill your belly with such soma juice. मधुन ऊर्मिं मधु सोममित्यौपमिकं माद्यतेरिदमुपीतरन्मध्वेतत् (*madhuna ūrmiṃ madhu somamityaupamikaṃ mādyateridamupītaranmadhvetat*) Here मध्वः (*madhvaḥ*) or मधुन ऊर्मिं (*madhuna ūrmiṃ*) means the soma juice overflowing with waves, and the word madhu means sweet and tasty. Moreover this soma juice, माद्यते (*mādyate*), is also taken to mean that it produces this delight, this gladness. त्वं राजासि प्रदिवः सुतानां (*tvaṃ rājāsi pradivaḥ sutānāṃ*) स्वं राजासि पूर्वेष्वप्यहस्सु सुतानां (*svaṃ rājāsi pūrveṣvapyahassu sutānāṃ*) O Indra, you are not only the lord of the soma juice that we have now prepared for you; on the days before this day too you are the lord of all the soma juices that we pressed and prepared. That is, it is for your pleasure that we prepare and offer soma juice on the earlier days and on this day too. This is the meaning.
+
+<!-- P3403057 -->
+इति अष्टमः खंडः (*iti aṣṭamaḥ khaṇḍaḥ*) Thus the eighth section.
+
+<!-- P3403058 -->
+Here the eighth section is concluded.
+
+<!-- P3403059 -->
+Separator.
+
+<!-- P3403060 -->
+अथ नवमः खंडः (*atha navamaḥ khaṇḍaḥ*) Now the ninth section.
+
+<!-- P3403061 -->
+The ninth section.
+
+<!-- P3403062 -->
+तितउ परिपवनं भवति ततवद्वा तुन्नवद्वा (*titau paripavanaṃ bhavati tatavadvā tunnavadvā*) A titau is a sieve; it is so called because it is bound around with leather, or because it has holes; तिलमात्र- (*tilamātra-*) तुन्नमिति वा (*tunnamiti vā*) or because its holes are as small as a sesame seed (9).
+
+<!-- P3403063 -->
+Titalu means a sieve, because grain and the like are sifted by it. And ततवद्वा (*tatavadvā*): it is bound all round with leather. तुन्नवद्वा (*tunnavadvā*): it has holes. तिलमात्रतुन्नमिति वा (*tilamātratunnamiti vā*): it has tiny holes like grains of sesame. For these reasons the sieve is named titalu.
+
+<!-- P3403064 -->
+इति नवमः खंडः (*iti navamaḥ khaṇḍaḥ*) Thus the ninth section.
+
+<!-- P3403065 -->
+Here the ninth section is concluded.
+
+<!-- P3403066 -->
+Separator.
+
+<!-- P3403067 -->
+अथ दशमः खंडः (*atha daśamaḥ khaṇḍaḥ*) Now the tenth section.
+
+<!-- P3403068 -->
+The tenth section.
+
+<!-- P3403069 -->
+सक्तुमिव तितउना पुनंतो यत्र धीरा मनसा वाच- (*saktumiva titaunā punanto yatra dhīrā manasā vāca-*) मक्रत (*makrata*) Like barley flour cleansed with a sieve, where the wise fashion speech with the mind, अत्रा सखायः सख्यानि जानते भद्रैषां लक्ष्मीर्निहिताधि वाचि (*atrā sakhāyaḥ sakhyāni jānate bhadraiṣāṃ lakṣmīrnihitādhi vāci*) there friends come to know their friendships; an auspicious mark is placed on their speech. (Rigveda Samhita 10-71-2)
+
+<!-- P3403070 -->
+सक्तुमिव परिपवनेन पुनंतः (*saktumiva paripavanena punantaḥ*) Cleansing like barley flour with a sieve. सक्तुः सचतेर्दुर्धार्वो भवति (*saktuḥ sacaterdurdhārvo bhavati*) Saktu is from the root sac; it is hard to hold together. कसतेर्वा स्वाद्विपरीतस्य विकसितो भवति (*kasatervā svādviparītasya vikasito bhavati*) Or it may be from the root kas, reversed: it becomes expanded. यत्र धीरा मनसा वाचमकृषत प्रज्ञानं (*yatra dhīrā manasā vācamakṛṣata prajñānaṃ*) Where the wise fashioned speech with the mind, that is, with understanding. धीराः प्रज्ञान–वंतो ध्यानवंत (*dhīrāḥ prajñāna–vanto dhyānavanta*) The dhira are those possessed of understanding, possessed of meditation. स्तत्र सखायः सख्यानि संजानते भद्रैषां लक्ष्मीर्निहिताधि वाचीति (*statra sakhāyaḥ sakhyāni sañjānate bhadraiṣāṃ lakṣmīrnihitādhi vācīti*) There friends come to know their friendships; an auspicious mark is placed on their speech. भद्रं भगेन व्याख्यातं (*bhadraṃ bhagena vyākhyātaṃ*) Bhadra is explained by bhaga; भजनीयं भूतानामभिद्रवणीयं भवद्र–मुयतीति वा भाजनवद्वा (*bhajanīyaṃ bhūtānāmabhidravaṇīyaṃ bhavadra–muyatīti vā bhājanavadvā*) it is to be resorted to, it is to be approached by beings, or it goes to what is, or it is like a vessel. लक्ष्मीर्लाभाद्वा लक्षणाद्वा लप्स्यनाद्वा लांछनाद्वा (*lakṣmīrlābhādvā lakṣaṇādvā lapsyanādvā lāñchanādvā*) Lakshmi is so called from gain, or from mark, or from desiring to obtain, or from a sign; लपतेर्वा स्यात्रेप्साकर्मणो (*lapatervā syātrepsākarmaṇo*) or it may be from the root lap, in the sense of wishing; लग्यतेर्वा स्यादाश्लेषकर्मणो (*lagyatervā syādāśleṣakarmaṇo*) or from the root lag, in the sense of clinging; लज्जतेर्वा स्यादश्ला–घाकर्मणः (*lajjatervā syādaślā–ghākarmaṇaḥ*) or from the root lajj, in the sense of not praising oneself. शिप्रे इत्युपरिष्टाद्व्याख्यास्यामः (*śipre ityupariṣṭādvyākhyāsyāmaḥ*) We shall explain shipre further on (10).
+
+<!-- P3403071 -->
+Separator.
+
+<!-- P3403072 -->
+सक्तुमिव तितलुना पुनंतो यत्र धीरा मनसा वाचमक्रत (*saktumiva titalunā punanto yatra dhīrā manasā vācamakrata*) Like barley flour cleansed with a sieve, where the wise fashion speech with the mind, अत्रा सखायः सख्यानि जानते भद्रैषां लक्ष्मीर्निदेताधि वाचि (*atrā sakhāyaḥ sakhyāni jānate bhadraiṣāṃ lakṣmīrnidetādhi vāci*) there friends come to know their friendships; an auspicious mark is placed on their speech. (Rigveda Samhita 10–71–2) सक्तुमिव परिपवनेन पुनंतः (*saktumiva paripavanena punantaḥ*) Cleansing like barley flour with a sieve. सक्तुः सचतेर्दुर्धार्वो भवति (*saktuḥ sacaterdurdhārvo bhavati*) Saktu is from the root sac; it is hard to hold together. कसतेर्वा स्याद्विपरीतस्य विकसितो भवति (*kasatervā syādviparītasya vikasito bhavati*) Or it may be from kas, reversed: it becomes expanded. यत्र धीरा मनसा वाचमकृषत प्रज्ञानं (*yatra dhīrā manasā vācamakṛṣata prajñānaṃ*) Where the wise fashioned speech with the mind, that is, with understanding. धीराः प्रज्ञानवंतो ध्यानवंतः (*dhīrāḥ prajñānavanto dhyānavantaḥ*) The dhira are those possessed of understanding, possessed of meditation. तत्र सखायः सख्यानि संजानते भद्रैषां लक्ष्मीर्निहितादि वाचि इति (*tatra sakhāyaḥ sakhyāni sañjānate bhadraiṣāṃ lakṣmīrnihitādi vāci iti*) There friends come to know their friendships; an auspicious mark is placed on their speech. भद्रं भगेन व्याख्यातं (*bhadraṃ bhagena vyākhyātaṃ*) Bhadra is explained by bhaga; भजनीयं भूतानामभिद्रवणीयं भवद्रमुयतीति वा भाजनवद्वा (*bhajanīyaṃ bhūtānāmabhidravaṇīyaṃ bhavadramuyatīti vā bhājanavadvā*) it is to be resorted to, to be approached by beings, or it goes to what is, or it is like a vessel. लक्ष्मीर्लाभाद्वा लक्षणाद्वा (*lakṣmīrlābhādvā lakṣaṇādvā*) Lakshmi is so called from gain, or from mark, (लप्स्यनाद्वा) (*(lapsyanādvā)*) or from desiring to obtain, लांछनाद्वा लपतेर्वा स्यात्रेप्साकर्मणो (*lāñchanādvā lapatervā syātrepsākarmaṇo*) or from a sign, or from lap, in the sense of wishing; लग्यतेर्वा स्यादाश्लेषकर्मणो (*lagyatervā syādāśleṣakarmaṇo*) or from lag, in the sense of clinging; लज्जतेर्वा स्यादश्लाघाकर्मणः (*lajjatervā syādaślāghākarmaṇaḥ*) or from lajj, in the sense of not praising oneself.
+
+<!-- P3403073 -->
+The meaning of the verse beginning सक्तुमिव (*saktumiva*) is this: as one sifts barley grain with a sieve, so when the wise refine speech with their understanding mind, then friends come to know their friendship. In the speech of these people auspicious good fortune is established.
+
+<!-- P3403074 -->
+तितलु (*titalu*) तितलु परिपवनं भवति ततवद्वा तुन्नवद्वा तिलमात्र तिन्नमितिवा (*titalu paripavanaṃ bhavati tatavadvā tunnavadvā tilamātra tinnamitivā*) Titalu means a sieve. It is used for sifting grain and the like, or flour. How it got this name: ततवद्वा (*tatavadvā*) ततेन चर्मणा नद्धं (*tatena carmaṇā naddhaṃ*) bound with stretched leather; this sieve is made of some sheet of metal with tiny holes in it, and a leather binding is put around the sheet, so the sieve is called titalu. Or तुन्नवद्वा (*tunnavadvā*) तुन्नैर्वा छिद्रैर्वा तद्वत् (*tunnairvā chidrairvā tadvat*) because this sieve has tiny pierced openings or holes, the sieve is called titalu. Or तिलमात्र– (*tilamātra–*) तुन्न मिति वा तिलमात्राणि वा तुन्नानि तस्मिन्निति (*tunna miti vā tilamātrāṇi vā tunnāni tasminniti*) because the holes in it are very small, like sesame seeds, the sieve is called titalu.
+
+<!-- P3403075 -->
+As (barley) grain is put into a sieve and cleansed; the word saktu is formed from the root sac, meaning to stick, because when it is washed it sticks together and is hard to wash, or when it is washed it expands, that is, swells. Therefore it may also be said that the word saktu is formed by reversing the letters of the word vikasita. As grain is sifted and cleansed with a sieve, so intelligent and knowledgeable people speak the words (or the mantra) they utter after reflecting well in the mind. Grain is cleansed by being put in a sieve; in the same way, the grain of speech is put into the sieve of the mind of intelligent people, and by the motion of that sifting the speech becomes pure; that is, because the words of the intelligent are spoken after good reflection, they are reasoned and full of meaning. This is the idea. सखायः सख्यानि संजानते (*sakhāyaḥ sakhyāni sañjānate*) means that by such well-refined speech people come to know friendly feeling toward one another. सखायः (*sakhāyaḥ*) means समानख्यानाः (*samānakhyānāḥ*), those of one and the same opinion or refinement; sakhayah means friends. That is, the words and deeds of friends are not opposed to one another but cooperate with each other. भद्रैषां लक्ष्मीर्निहिताधि वाचि (*bhadraiṣāṃ lakṣmīrnihitādhi vāci*): in the speech of such friends an excellent or auspicious mark (lakshana) is seen. The word bhadra means bhaga. भगो भजतेः (*bhago bhajateḥ*) (Nighantu 1-7): that which is attained, auspicious, belonging to the word bhadra; or it means that which is enjoyed by beings; or its origin too is the cause of experiencing happiness; or it goes and joins those who are worthy to obtain it; it is gained only by the worthy. This name of the word lakshmi may arise from लाभाद्वा (*lābhādvā*) (obtaining), or from लक्षणाद्वा (*lakṣaṇādvā*), indicating, or from लप्स्यनात् (*lapsyanāt*), desiring, or from लांछनाद्वा (*lāñchanādvā*), pointing out a sign, or from the root lap, meaning to desire, or from the root laj, meaning to shrink back; or अश्लाघाकर्मणः (*aślāghākarmaṇaḥ*) it may be formed from the root lajj, meaning not to praise oneself.
+
+<!-- P3403076 -->
+शिप्रे (*śipre*) (10)
+
+<!-- P3403077 -->
+शिप्रे इत्युपरिष्टाद्व्याख्यास्यामः (*śipre ityupariṣṭādvyākhyāsyāmaḥ*) We shall explain shipre further on.
+
+<!-- P3403078 -->
+The explanation of the word shipre will be given later (Nirukta 6-17). Shipre means the nose, or the chin and cheeks.
+
+<!-- P3403079 -->
+इति दशमः खंडः (*iti daśamaḥ khaṇḍaḥ*) Thus the tenth section.
+
+<!-- P3403080 -->
+Here the tenth section is concluded.
+
+<!-- P3403081 -->
+अथैकादशः खंडः (*athaikādaśaḥ khaṇḍaḥ*) Now the eleventh section.
+
+<!-- P3403082 -->
+The eleventh section.
+
+<!-- P3403083 -->
+तत्सूर्यस्य देवत्वं तन्महित्वं मध्या कर्तोर्विततं सं जभार (*tatsūryasya devatvaṃ tanmahitvaṃ madhyā kartorvitataṃ saṃ jabhāra*) That is the divinity of Surya, that is his greatness: in the midst of the work he gathers up what was spread out. यदेदयुक्त हरितः सधस्थानाद्रात्री वासस्तनुते सिमस्मै (*yadedayukta haritaḥ sadhasthānādrātrī vāsastanute simasmai*) When he unyoked the bay steeds from their common station, night spreads a garment for him. (Rigveda Samhita 1–115–4) तत्सूर्यस्य देवत्वं तन्महित्वं मध्ये यत्कर्मणां क्रियामाणानां विततं संप्रियते (*tatsūryasya devatvaṃ tanmahitvaṃ madhye yatkarmaṇāṃ kriyāmāṇānāṃ vitataṃ sampriyate*) That is the divinity of Surya, that his greatness: what is spread out in the midst of the works being performed is gathered up. यदासावयुंक्ते हरणानादित्यरश्मीन् हरितोऽश्वानिति वाथ (*yadāsāvayuṅkte haraṇānādityaraśmīn harito 'śvāniti vātha*) When he unyoked the bearers, the rays of the sun, or the bay horses; and then रात्री वासस्तनुते सिमस्मै (*rātrī vāsastanute simasmai*) night spreads a garment for him. वेसरमहरवयुवती सर्वस्मादपि वोपमार्थे स्याद्रात्रीव वासस्तनुत इति (*vesaramaharavayuvatī sarvasmādapi vopamārthe syādrātrīva vāsastanuta iti*) The word is a mule, a day, a young woman, or all of these, or it may be in the sense of comparison: as night spreads a garment. तथापि निगमो भवति (*tathāpi nigamo bhavati*) There is also a Vedic passage to this effect. पुनः समुव्यद्विततं वयंती समनात्सीत् (*punaḥ samuvyadvitataṃ vayantī samanātsīt*) Weaving again what was spread out, she has woven it together (11).
+
+<!-- P3403084 -->
+Separator.
+
+<!-- P3403085 -->
+मध्या (*madhyā*) (12)
+
+<!-- P3403086 -->
+तत्सूर्यस्य देवत्वं तन्महित्वं मध्या कर्तोर्विततं सं जभार (*tatsūryasya devatvaṃ tanmahitvaṃ madhyā kartorvitataṃ saṃ jabhāra*) That is the divinity of Surya, that his greatness: in the midst of the work he gathers up what was spread out. यदेदयुक्त हरितः सधस्थानाद्रात्री वासस्तनुते सिमस्मै (*yadedayukta haritaḥ sadhasthānādrātrī vāsastanute simasmai*) When he unyoked the bay steeds from their common station, night spreads a garment for him. (Rigveda Samhita 1–115–4) तत्सूर्यस्य देवत्वं तन्महित्वं मध्ये यत्कर्मणां क्रियामाणानां विततं संप्रियते (*tatsūryasya devatvaṃ tanmahitvaṃ madhye yatkarmaṇāṃ kriyāmāṇānāṃ vitataṃ sampriyate*) That is the divinity of Surya, that his greatness: what is spread out in the midst of the works being performed is gathered up. यदासावयुंक्ते हरणानादित्यरश्मीन् हरितोऽश्वानिति वाथ (*yadāsāvayuṅkte haraṇānādityaraśmīn harito 'śvāniti vātha*) When he unyoked the bearers, the rays of the sun, or the bay horses; and then रात्री वासस्तनुते सिमस्मै (*rātrī vāsastanute simasmai*) night spreads a garment for him. वेसरमहरवयुवती सर्वस्मादपि वोपमार्थे स्याद्रात्रीव वासस्तनुत इति (*vesaramaharavayuvatī sarvasmādapi vopamārthe syādrātrīva vāsastanuta iti*) The word is a mule, a day, a young woman, or all of these, or it may be in the sense of comparison: as night spreads a garment. तथापि निगमो भवति (*tathāpi nigamo bhavati*) There is also a Vedic passage to this effect. पुनः समुव्यत्तिततं वयंती समनाक्षीत् (*punaḥ samuvyattitataṃ vayantī samanākṣīt*) Weaving again what was spread out, she has woven it together.
+
+<!-- P3403087 -->
+The meaning of this verse: when Surya withdraws his rays into himself, all the unfinished works such as ploughing remain as they are. This is Surya's lordship, this is his greatness. And after he has drawn his rays away from this earth, night spreads darkness
+
+<!-- P3403088 -->
+तत्सूर्यस्य देवत्वं तन्महित्वं (*tatsūryasya devatvaṃ tanmahitvaṃ*): this is the divine nature and greatness of Surya. What is this? मध्ये यत्कर्माणां क्रियमाणानां विततं संह्रियते यदासानयुंक्ते (*madhye yatkarmāṇāṃ kriyamāṇānāṃ vitataṃ saṃhriyate yadāsānayuṅkte*): when Surya rises he spreads his rays (light) over all the world; at the time of setting he draws those rays back. Thereby darkness falls. Thus the spreading of light and the drawing of it back are the divinity and greatness of this god Surya. हरितः सूर्यस्य (*haritaḥ sūryasya*) हरणानादित्यरश्मीन् (*haraṇānādityaraśmīn*): the rays of Surya, or the green-tinted horses of Surya. वेसरमहरवयुवती सर्वस्मादपि वोपमार्थे स्याद्रात्रीव वासस्तनुते (*vesaramaharavayuvatī sarvasmādapi vopamārthe syādrātrīva vāsastanute*): at the time of setting, the young woman called night covers Surya with her garment of darkness; thus a comparison is stated.
+
+<!-- P3403089 -->
+पुनस्समव्यद्विततं वयंती मध्या कर्तोर्न्यधाद्ग्मन् चक्र धीरः (*punassamavyadvitataṃ vayantī madhyā kartornyadhādgman cakra dhīraḥ*) Weaving again what was spread out, the wise one has set down the work in the midst. उत्संहायास्थाद्व्यूतुं रदर्धरमतीः सविता देव आगात् (*utsaṃhāyāsthādvyūtuṃ radardharamatīḥ savitā deva āgāt*) Having cast off, he stood up to unfold; the god Savitr has come.
+
+<!-- P3403090 -->
+(Rigveda Samhita 2-38-4)
+
+<!-- P3403091 -->
+Its meaning: like a woman weaving a cloth, night covers the extended world again. The wise one, even though he has the strength to work, stops the work half done when night arrives. Again, after the rising of Savitr, he leaves his bed and gets up. The sun, who is the begetter (cause) of the world, appears again shining without the slightest dimness. He separates and divides the divisions of time.
+
+<!-- P3403092 -->
+इत्येकादशः खंडः (*ityekādaśaḥ khaṇḍaḥ*) Thus the eleventh section.
+
+<!-- P3403093 -->
+Here the eleventh section is concluded.
+
+<!-- P3403094 -->
+Separator.
+
+<!-- P3403095 -->
+अथ द्वादशः खंडः (*atha dvādaśaḥ khaṇḍaḥ*) Now the twelfth section.
+
+<!-- P3403096 -->
+The twelfth section.
+
+<!-- P3403097 -->
+इंद्रेण सं हि दृक्षसे संजग्मानो अबिभ्युषा (*indreṇa saṃ hi dṛkṣase sañjagmāno abibhyuṣā*) You are seen together with Indra, moving along with the fearless one; मंदू समानवर्चसा (*mandū samānavarcasā*) you two, delightful, of equal splendour. (Rigveda Samhita 1-6-7) इंद्रेण हि संदृश्यसे संगच्छमानोऽबिभ्युषा गणेव (*indreṇa hi sandṛśyase saṅgacchamāno 'bibhyuṣā gaṇeva*) You are seen together with Indra, going along with the fearless one, with the troop. मंदू मदिष्णू युवां स्थोऽपि वा मंदुना तेनेति स्यात्समानवर्चसे- (*mandū madiṣṇū yuvāṃ stho 'pi vā mandunā teneti syātsamānavarcase-*) Mandu means joyous: you two are joyous, or it may be with that joyous one; त्येतेन व्याख्यातं (*tyetena vyākhyātaṃ*) it is explained by what is said on samanavarcasa (12).
+
+<!-- P3403098 -->
+Separator.
+
+<!-- P3403099 -->
+इंद्रेण सं हि दृक्षसे संजग्मानो अबिभ्युषा (*indreṇa saṃ hi dṛkṣase sañjagmāno abibhyuṣā*) You are seen together with Indra, moving along with the fearless one; मंदू समानवर्चसा (*mandū samānavarcasā*) you two, delightful, of equal splendour. (Rigveda Samhita 1-6-7) इंद्रेण हि संदृश्यसे संगच्छमानोऽबिभ्युषा गणेन (*indreṇa hi sandṛśyase saṅgacchamāno 'bibhyuṣā gaṇena*) You are seen together with Indra, going along with the fearless one, with the troop. मंदू मदिष्णू युवां स्थोऽपि वा मंदुना तेनेति स्यात्समानवर्चसेत्येतेन व्याख्यातं (*mandū madiṣṇū yuvāṃ stho 'pi vā mandunā teneti syātsamānavarcasetyetena vyākhyātaṃ*) Mandu means joyous: you two are joyous, or it may be with that joyous one; it is explained by what is said on samanavarcasa.
+
+<!-- P3403100 -->
+मंदू (*mandū*) (12)
+
+<!-- P3403101 -->
+The meaning of this verse: O Marut deities, your going about with fearless Indra is visible to all. Not only are you both always full of delight, but the splendour, strength and ability of both of you are equal. That is, Indra and you, the Marut deities, are both splendid and equal in strength and ability.
+
+<!-- P3403102 -->
+इंद्रेण हि स दृश्यसे संगच्छमानोऽबिभ्युषा गणेन (*indreṇa hi sa dṛśyase saṅgacchamāno 'bibhyuṣā gaṇena*) You are seen together with Indra, going along with the fearless one, with the troop.
+
+<!-- P3403103 -->
+O Indra, your going about with the fearless one and with the troop of Maruts, that is, the fearless you and the Maruts moving along together, is seen by all; that is, all see it.
+
+<!-- P3403104 -->
+मंदू मदिष्णू युवां स्थोऽपि वा मंदुना तेनेति स्यात्समानवर्चसेत्येतेन व्याख्यातं (*mandū madiṣṇū yuvāṃ stho 'pi vā mandunā teneti syātsamānavarcasetyetena vyākhyātaṃ*) Mandu means joyous: you two are joyous, or it may be with that joyous one; it is explained by what is said on samanavarcasa.
+
+**Progress note:** Done through PDF page 540
