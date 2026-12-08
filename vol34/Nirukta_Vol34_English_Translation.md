@@ -5630,4 +5630,80 @@ The twenty-six names indicated below are all names of action, that is, names of 
 <!-- P3401815 -->
 (6) विष्ट्वे (*viṣṭve*) To the root विषल् (*viṣal*), meaning pervading, the suffix kvin enjoined by the sutra इण् सिञ् जी (*iṇ siñ jī*) क्विन् (*kvin*) (Unadi 3-35) is added; it comes by the inclusive word bahula. In the feminine, jip. The meaning should be understood as for vesha. It is said so because it is stated in the feminine in the text. Examples: विष्ट्वे शमीभिः सुकृतः सुकृत्यया (*viṣṭve śamībhiḥ sukṛtaḥ sukṛtyayā*) (Rigveda Samhita 3-7-8-3); विष्ट्वे शमी शरणश्रेष पाळुः (*viṣṭve śamī śaraṇaśreṣa pāḷuḥ*) (Rigveda Samhita 1-2-30-7). It should be understood that शमी (*śamī*) means कर्मणा (*karmaṇā*), by action.
 
-**Progress note:** Done through PDF page 320
+<!-- done W0069 (PDF pp. 320-325) -->
+<!-- P3401816 -->
+(7) व्रतम् (*vratam*) To the root vr, in the sense of restraining, by the extended application (bahula) the suffix atac enjoined by the sutra स्पृहिरंजभ्यां कित् (*spṛhirañjabhyāṃ kit*) (the suffix is marked kit) is added. Because it is kit, guna does not come. The substitution of y takes place: vrata. Beginning with the statement that vrata means karma (action), Skandasvamin in the Nirukta commentary (3-13) has explained it in various ways. It is of two kinds: karma is reached as auspicious and as inauspicious. This is said also in the Sruti: ते विस्तीर्णे समु त्वारभते पूर्वप्रज्ञा च (*te vistīrṇe samu tvārabhate pūrvaprajñā ca*) **NOTE** It becomes vrata also in another way: karma that has turned away from objects such as jaggery, salt and women becomes vrata. That which has the nature of restraining is vrata. This is karma of the nature of abstention. That which is of the nature of abstention is a resolve. It restrains from that path the man who goes on transgressing through negligence. Eating and the like also become vrata. These are karma of activity. Because they restrain hunger and the like, the property of the nature of prevention occurs here too. According to the opinion of the author of the Subodhini, vrata is that in which all enjoyment is given up. Examples of the word vrata in the senses of activity and of abstention respectively:
+
+<!-- P3401817 -->
+"अथा वयमादित्यव्रते तव (*athā vayamādityavrate tava*)" (Rigveda Samhita 1-2-15-5): "Then we, O Aditya, in your rite." "ब्राह्मणा व्रत चारिणः (*brāhmaṇā vrata cāriṇaḥ*)" (Rigveda Samhita 5-7-3-1): "The Brahmins who practise the vow." "अग्ने व्रतपते व्रतं चरिष्यामि (*agne vratapate vrataṃ cariṣyāmi*)" (Yajurveda Samhita 1-5): "O Agni, lord of vows, I shall perform the vow."
+
+<!-- P3401818 -->
+(8) कर्वरम् (*karvaram*) The root is karv, in the sense of pride. By the sutra पुंसि संज्ञायां घः प्रायेण (*puṃsi sañjñāyāṃ ghaḥ prāyeṇa*) (in the masculine, in a name, the suffix gha for the most part) the suffix gha is added. Or, to these roots kr in the sense of scattering and kri in the sense of injuring, by the sutra कृ गृ शृ (*kṛ gṛ śṛ*) the suffix varac is added. Making this the cause, guna comes to the r of the root. It means giving fruit; or that in which vessels and the like are spread out; or that which injures the auspicious or the inauspicious. Example: अत (*ata*) इनोषि कर्वरा पुरूणि (*inoṣi karvarā purūṇi*) (Rigveda Samhita 8-2-2-2): "you move many works."
+
+<!-- P3401819 -->
+(9) शक्म (*śakma*) The root is sak, in the sense of power. By the sutra अशिशकिभ्यां छंदसि (*aśiśakibhyāṃ chandasi*) (Unadi 4-142) the suffix manin is added. Sakman becomes a word ending in n. By it the desired fruit is obtained; it is able to accomplish what is wished; it means that which it is possible to do. Example: मध्याकतोर्न्यधाच्छक्म–धीरः (*madhyākatornyadhācchakma–dhīraḥ*) (Rigveda Samhita 2-4-2-4)
+
+<!-- P3401820 -->
+(10) क्रतुः (*kratuḥ*) To the root kri in the sense of doing, by the sutra कृइ् कतुः (*kṛi katuḥ*) (Unadi 1-74) the suffix katu is added. The portion atu remains. Because it is kit, there is no guna. The substitution of y takes place. That which is done is karma. Examples: क्रतुं पधिक्रा अनु संतवीत्वनम् (*kratuṃ padhikrā anu santavītvanam*) (Rigveda Samhita 3-7-14-4); शतक्रतो मादयस्वासुतेषु (*śatakrato mādayasvāsuteṣu*) (Rigveda Samhita 9-7-13-5): "O Satakratu, rejoice in the pressed offerings."
+
+<!-- P3401821 -->
+(11) करुणम् (*karuṇam*) The root is kr in the sense of scattering. By the sutra कृव्यादारिभ्य उनन् (*kṛvyādāribhya unan*) (Unadi 3-50) the suffix unan is added. If this suffix comes also to the root kri in the sense of injuring, guna comes and the form stated results. Because there is r, by the sutra अट्कुप्वाज् (*aṭkupvāj*) the change to n takes place. The meaning is understood as of the word karvara. Example: स विश्वस्य करुणस्येश विकः (*sa viśvasya karuṇasyeśa vikaḥ*) (Rigveda Samhita 1-7-9-2)
+
+<!-- P3401822 -->
+(12) करणानि (*karaṇāni*) To the root kri, by the sutra युच् बहुलम् (*yuc bahulam*) (Unadi 2-74) the suffix yuc; or the suffix lyut. By the sutra युवोरनाकौ (*yuvoranākau*) the substitution ana takes place. It is seen in the Srutis only in the plural. Guna comes to the r of the root. According to Madhava, the word karana denoting karma has the accent on its first syllable. Examples: प्र ते पूर्वाणि करणानि वोचम् (*pra te pūrvāṇi karaṇāni vocam*) (Rigveda Samhita 4-1-30-1): "I have told your former deeds." प्र ते पूर्वाणि करणानि विप्र (*pra te pūrvāṇi karaṇāni vipra*) (Rigveda Samhita 3.6 2-3)
+
+<!-- P3401823 -->
+(13) करांसि (*karāṃsi*) To the root kri the suffix asun is added. Guna comes to the r of the root. Karas becomes a word ending in s. In the plural the form is karamsi. Since it is said भूतेऽपि दृश्यंते (*bhūte 'pi dṛśyante*) (they are seen also in the past), this suffix comes in the sense of the past or of the future. The meaning is to be understood as before. Both what has been done and what will be done are denoted by the word karamsi, say the Madhavas. Example: आविद्वां आप विदुषे करांसि (*āvidvāṃ āpa viduṣe karāṃsi*) (Rigveda Samhita 3-6-2-3)
+
+<!-- P3401824 -->
+(14) करंती (*karantī*) When lat comes to the root kri, the substitution satr takes place. In the feminine, by the sutra उगितश्च (*ugitaśca*) the suffix nip. That which is dear to the doer is karma. An example of this must be sought.
+
+<!-- P3401825 -->
+(15) करिक्रत् (*karikrat*) By the sutra दाधर्तिदधर्ति दर्धर्षि (*dādhartidadharti dardharṣi*) (Panini sutra 7-4-65), in Chandas to the root kri, after the yan-luk form, satr comes; the absence of the augment num, and the augment rik to the reduplication, are irregularly fixed. When the substitution of y takes place with the a of satr, since the stem ends in r, the author of the Nyasa holds that the augment rik too must be irregularly fixed. Karma is that which is done again and again for the attainment of what is desired and the removal of what is undesired. For this too a Vedic text must be sought.
+
+<!-- P3401826 -->
+(16) चक्रत् (*cakrat*) The root kri in the sense of doing is stated in the first class. By the sutra बहुलम् छंदसि (*bahulam chandasi*) the affix slu comes in place of sap. Then by the sutra श्लौ (*ślau*) reduplication and so on of the root. The suffix satr to lat. The substitution of y. That which accomplishes what is wished is karma. For this too a Vedic text must be sought. In some books it is seen also as चक्रतुः (*cakratuḥ*). It must be decided by seeing the Vedic text. Madhava reads in its place चर्कृत्यं (*carkṛtyaṃ*) and cites चर्कृत्यानि कृण्वतः (*carkṛtyāni kṛṇvataḥ*) (Rigveda Samhita 3-6-7-13). He has explained karma as carkrtya.
+
+<!-- P3401827 -->
+(17) कर्त्वनम् (*kartvanam*) To the root kri, by the sutra अन्येभ्योऽपि दृश्यंते (*anyebhyo 'pi dṛśyante*) the suffix van. Or by the sutra कृत्यार्थे तवैकेकेन्यत्वनः (*kṛtyārthe tavaikekenyatvanaḥ*) (Panini sutra 3-4-14) the suffix tvan. Here the sense of kritya is karma in the sense of the act itself. Guna to the r of the root. Example: तद्देवानां देवतमाय कर्त्वनम् (*taddevānāṃ devatamāya kartvanam*) (Rigveda Samhita 2-2-1-3)
+
+<!-- P3401828 -->
+(18) कर्तोः (*kartoḥ*) To the root kri the suffix tun, enjoined by the sutra सितनिगमि मसि (*sitanigami masi*) (Unadi 1-62), comes by the extended application. Making this the cause, guna to the root. कर्तुः (*kartuḥ*) is doing; karma. In the genitive singular the form is कर्तोः (*kartoḥ*). Because it is seen so in the Vedic text, that very form is stated. Examples: "मध्याकतोर्विततं संजभार (*madhyākatorvitataṃ sañjabhāra*)" (Rigveda Samhita 1-8-7-4) "मध्याकतोर्यधाचक्र धीरः (*madhyākatoryadhācakra dhīraḥ*)" (Rigveda Samhita 2-8-2-4)
+
+<!-- P3401829 -->
+(19) कर्तवै (*kartavai*) To the root kri, by the sutra "कृत्यार्थे तवैकेकेन्यत्वनः (*kṛtyārthe tavaikekenyatvanaḥ*)" the suffix tavai. Guna to the i of the root. Because karttavai is of the kind ending in e and ends in a krt suffix, by the sutra कृन्मेजंतः (*kṛnmejantaḥ*) (Panini sutra 1-1-39) it receives the name avyaya (indeclinable). Because it has the name avyaya, luk comes to the case suffix. That which has to be done is karma. For this a Vedic text must be sought.
+
+<!-- P3401830 -->
+(20) कृत्वी (*kṛtvī*) To the root kri, by the extended application, the suffix tu enjoined by the sutra "पः किच्च (*paḥ kicca*)" (Unadi 1-64) comes. By the extension of being kit, guna does not come to the root. It becomes krtu. That which is done is karma. Madhava also has read these among the names of karma, saying "शिल्पावन्ये कृतुर्यकम् (*śilpāvanye kṛturyakam*)". Since the varttika "इयाडियाजीकाराणामुपसंख्यानम् (*iyāḍiyājīkārāṇāmupasaṅkhyānam*)" has been stated under the sutra ‘सुपां सुलुक् (*supāṃ suluk*)’ (Panini sutra 7-1-39), the substitution of the long i for the case ending takes place: krtu + i. The substitution of y. Skandasvamin too has explained that krtvi is a name of karma, and means the work done for the gaining of wealth. Example: ....
+
+<!-- P3401831 -->
+"स्वं रथमेतशं कृत्वे धने (*svaṃ rathametaśaṃ kṛtve dhane*)" (Rigveda Samhita 1-9-18-1) "कृत्वी सवर्णामददर्विवस्वते (*kṛtvī savarṇāmadadarvivasvate*)" (Rigveda Samhita 2-6-23-2)
+
+<!-- P3401832 -->
+(21) धीः (*dhīḥ*) The root is dhr in the sense of support; the suffix kvip. Karma is that which holds the doer through the gift of fruit; or, when kvip comes to the root dha in the sense of holding and nourishing, by the sutra घुमास्थागापाजहातिसां हलि (*ghumāsthāgāpājahātisāṃ hali*) (Panini sutra 6-4-66) the change to long i. It holds the doer by its fruit; it gives fruit. Or the root is dhyai in the sense of thinking. By the varttika ध्यायतेः संप्रसारणं च (*dhyāyateḥ samprasāraṇaṃ ca*), when kvip comes, there is samprasarana. If i comes for y, the earlier form remains. It is that which is thought of by those who do the work (that it should be done in this way). Example: "धियं धियं सीषधाति प्रपूषा (*dhiyaṃ dhiyaṃ sīṣadhāti prapūṣā*)" (Rigveda Samhita 4-8-6-3)
+
+<!-- P3401833 -->
+(22) शची (*śacī*) The root is sac, in the sense of clear speech. By the sutra इन् सर्वधातुभ्यः (*in sarvadhātubhyaḥ*) (Unadi 4-114) the suffix in. Since it is a krt word ending in i, as saci, by the varttika कृदिकारादिक्तिनः (*kṛdikārādiktinaḥ*) the suffix nish in the feminine: saci. In the work they speak clearly. Ksirasvamin has given the sense of motion to the root sac. Karma is that which reaches everyone. But in the list of roots this sense is not stated anywhere. Example: यद् देवयंत मवथः शचीभिः (*yad devayanta mavathaḥ śacībhiḥ*) (Rigveda Samhita 5-5-16-4)
+
+<!-- P3401834 -->
+(23) शमी (*śamī*) The root is sam in the sense of calming. As before, when in comes, nish in the feminine. By it a man drives away the undesired and the like; karma is that which removes the undesired. Even when in and the like come after the causative form, this same form results. Karma destroys undesired disease and the like. Example: शमीमुदुर्खस्य वा (*śamīmudurkhasya vā*) (Rigveda Samhita 6-4-26-4)
+
+<!-- P3401835 -->
+(24) शिमी (*śimī*) To the root sam the suffix in and the like as before. By the extended application the substitution of i for the a after s. Or, to the root sak in the sense of power, in and the like come, and if m for k and i for a come by the extended application, it becomes simi. The meaning is understood as of the word sakra. Example: धुनिः शमीवाऋभुरुमार्ऋजीषी (*dhuniḥ śamīvāṛbhurumārṛjīṣī*) (Rigveda Samhita 8-4-14-3)
+
+<!-- P3401836 -->
+(25) शक्तिः (*śaktiḥ*) The root is sak, in the sense of power. By the sutra स्त्रियांक्तिन् (*striyāṅktin*) (Panini sutra 3-3-94) the suffix ktin. That which it is possible to do; that by which one is able to reach the other world; karma. Example: अजीजनच्छक्त्ति-भीरोदमिप्रावम् (*ajījanacchaktti-bhīrodamiprāvam*) (Rigveda Samhita 8-4-11-3).
+
+<!-- P3401837 -->
+(26) शिल्पम् (*śilpam*) The root is sila in the sense of holding; sila in the sense of concentration is also stated in the first class. To these, by the sutra ऋप्पशिल्पशष्प (*ṛppaśilpaśaṣpa*) (Unadi 3-16) the suffix pa, loss of ni and shortening of the penultimate vowel come, and the form silpa is irregularly fixed. People practise it again and again; because it causes great exertion, it makes the doer lean. Karma. Then the root is si in the sense of making thin. It should be understood that the desired form is through the irregular fixing alone. In the Unadivrtti it is said that the work of potters and the like is silpa. Example: यत्ते शिल्पं कश्यप रोचनावत् (*yatte śilpaṃ kaśyapa rocanāvat*) (Atharvaveda Samhita 13-3-10) दिवः शिल्पमवंतम् (*divaḥ śilpamavantam*). Thus there are twenty-six names of karma.
+
+<!-- P3401838 -->
+Now the fifteen further names of apatya (offspring). The fifteen words indicated below are all names of apatya. (1) तुक् (*tuk*) (2) तोकम् (*tokam*) (3) तनयः (*tanayaḥ*) (4) तोक्म (*tokma*) (5) तक्म (*takma*) (6) शेषः (*śeṣaḥ*) (7) अप्नः (*apnaḥ*) (8) गयः (*gayaḥ*) (9) जाः (*jāḥ*) (10) अपत्यम् (*apatyam*) (11) यहुः (*yahuḥ*) (12) सूनुः (*sūnuḥ*) (13) नपात् (*napāt*) (14) प्रजा (*prajā*) (15) बीजम् (*bījam*): thus these are the fifteen names of apatya. (2)
+
+<!-- P3401839 -->
+(1) तुक् (*tuk*) The root is tuj, in the sense of injuring (first class); the suffix kvip. तोजति हिनस्ति मातापितरौ गर्भवासादिना (*tojati hinasti mātāpitarau garbhavāsādinā*) He injures, he harms the mother and father by dwelling in the womb and the like.
+
+<!-- P3401840 -->
+When the suffix kvip comes to the root tuj in the sense of injuring, everything is dropped. At the end of the word, by the sutra चोः कुः (*coḥ kuḥ*) the change to a guttural. It means one who causes distress to the mother and father by dwelling in the womb and the like. By the mantras यदा पिपेष (*yadā pipeṣa*) and the like also it is said that the son is one who troubles his parents. Madhava has given the root tuj the senses of motion and impelling. As before, kvip and so on. It means that through him the father goes to the world of the fathers and frees himself from the debt to the fathers; or that he is impelled by the wind at the time of birth. Or kvip is added to the root puc in the sense of grace; because it belongs to the group prsodara and the like, the s is dropped; it means that through him the father and mother are made glad. Examples: "तुचे तु नो भवन्तु वरिवोविदः (*tuce tu no bhavantu varivovidaḥ*)" (Rigveda Samhita 6-2-33-4) तुचे तनाय तत् सु नो (*tuce tanāya tat su no*) (Rigveda Samhita 6-1-29-3)
+
+**Progress note:** Done through PDF page 325
