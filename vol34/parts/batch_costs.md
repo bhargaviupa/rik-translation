@@ -19,3 +19,4 @@
 | windows 64-68 | agent sonnet | (pending) | |
 | windows 64-68 | agent sonnet | 230,220 tokens | |
 | windows 69-73 | agent sonnet | 221,159 tokens | |
+| windows 74-78 | agent sonnet | (pending) | |
