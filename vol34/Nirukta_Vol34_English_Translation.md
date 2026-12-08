@@ -7593,4 +7593,209 @@ These sixteen names are words denoting the meaning of form.
 <!-- P3402458 -->
 (15) अरुषम् (*aruṣam*) It has been explained among the names of dawn (1-8-13).
 
-**Progress note:** Done through PDF page 449
+<!-- done W0095 (PDF pp. 449-456) -->
+<!-- P3402459 -->
+(16) शिल्पम् (*śilpam*) The root शिल्प (*śilpa*) in the sense विशेषणे (*viśeṣaṇe*) (distinguishing). By the sutra खप्पशिल्प (*khappaśilpa*) (Unadi 3-26) the affix pa. By the wide application, l for sh, and absence of guna. Form brings distinction to the one who relies on it. ऋक्सामयो शिल्पे स्थः (*ṛksāmayo śilpe sthaḥ*) (the Rik and the Saman are the two forms) (Yajurveda Vajasaneyi Samhita 4-9).
+
+<!-- P3402460 -->
+Thus there are sixteen names of form (7).
+
+<!-- P3402461 -->
+रूपं रोचतेः (*rūpaṃ rocateḥ*) Rupa (form) is from the root ruc (15).
+
+<!-- P3402462 -->
+What is rupa (form)? Because it appears pleasing to the mind, it is formed from the root रोचति (*rocati*), which has this meaning. The meaning is a good shape.
+
+<!-- P3402463 -->
+प्रशस्यशिसामान्युत्तराणि दश (*praśasyaśisāmānyuttarāṇi daśa*) The following ten are names of the praiseworthy (16).
+
+<!-- P3402464 -->
+These ten words are words that denote the meaning praiseworthy (excellent, best).
+
+<!-- P3402465 -->
+(1) अस्रोमाः (*asromāḥ*) unfailing (2) अनेमाः (*anemāḥ*) not deficient (3) अनेद्यः (*anedyaḥ*) not to be censured (4) अनवद्यः (*anavadyaḥ*) blameless (5) अनभिशस्ता (*anabhiśastā*) unaccused (6) उक्थ्यः (*ukthyaḥ*) worthy of praise (7) सुनीथः (*sunīthaḥ*) well-guided (8) पाकः (*pākaḥ*) protected (9) वामः (*vāmaḥ*) worthy of service (10) वयुनम् (*vayunam*) bright.
+
+<!-- P3402466 -->
+इति दश प्रशस्यनामानि (*iti daśa praśasyanāmāni*) Thus there are ten names of the praiseworthy (8).
+
+<!-- P3402467 -->
+(1) अस्रोमाः (*asromāḥ*) The root स्रिवु (*srivu*) in the senses गतिशोषणयोः (*gatiśoṣaṇayoḥ*) (going and drying) (Di-Pa). When by the sutra मसिन्सर्वधातुभ्यः (*masinsarvadhātubhyaḥ*) (Unadi 4-140) the affix masin comes, by the wide application the augment a. By the sutra लोपो व्योर्वलि (*lopo vyorvali*) the v of the root is elided. Guna. He does not meet ill fame; he is unapproachable even for good men. Virtues do not depart from him. अस्रेमाणं तरणिं वीलुजंभम् (*asremāṇaṃ taraṇiṃ vīlujambham*) (the unfailing, the swift, the strong-jawed) (Rigveda Samhita 3-1-34-3). **NOTE**
+
+<!-- P3402468 -->
+(2) अनेनाः (*anenāḥ*) To the root सी (*sī*) with the negative नञ् (*nañ*) before it, the affix masin. Guna. The meaning is that he is able to lead one out of a bad path. **NOTE**
+
+<!-- P3402469 -->
+(3) अनेद्यः (*anedyaḥ*) The root णिदि (*ṇidi*) in the sense कुत्सायाम् (*kutsāyām*) (censure) (Bhva-U); the initial of the root becomes n. Because the rule of augments is not constant, the augment num does not come. With the negative before it, by the sutra ऋहलोर्ण्यत् (*ṛhalorṇyat*) (Panini sutra 3-1-124) the affix ण्यत् (*ṇyat*). Guna of the light penultimate. माध्यंदिनस्य सवनस्य वृत्रहन्ननेद्य (*mādhyandinasya savanasya vṛtrahannanedya*) (O Vritra-slayer, blameless one, of the midday pressing) (Rigveda Samhita 6-3-19-1).
+
+<!-- P3402470 -->
+(4) अनवद्यः (*anavadyaḥ*) (5) अनभिशस्ताः (*anabhiśastāḥ*) With नञ् (*nañ*) and अभि (*abhi*) before it, to the root शस्त्र (*śastra*) in the sense of harming, the affix अच् (*ac*). The Vedic citation is to be sought.
+
+<!-- P3402471 -->
+(6) उक्थ्यः (*ukthyaḥ*) The root वच (*vaca*) in the sense परिभाषणे (*paribhāṣaṇe*) (speaking) (Ada-Pa). By the sutra पात्यतुदि (*pātyatudi*) (Unadi 2-9) the affix थक् (*thak*). Samprasarana (u for v). In the list of words for praise the word उक्थ (*uktha*) is given. In the sense उक्थमर्हति (*ukthamarhati*) (he deserves praise) by the sutra छंदसि च (*chandasi ca*) (Panini sutra 5-1-67) the affix ya. By यस्येति च (*yasyeti ca*) the elision of a. The praiseworthy one who deserves praise. क्रतुर्भत्युक्थ्यः (*kraturbhatyukthyaḥ*) (the sacrifice becomes worthy of praise) (Rigveda Samhita 1-1-42-5) गाय गायत्रमुक्थ्यम् (*gāya gāyatramukthyam*) (sing the Gayatri that is worthy of praise) (Rigveda Samhita 1-3-17-4).
+
+<!-- P3402472 -->
+(7) सुनीथः (*sunīthaḥ*) With सु (*su*) as first member, to the root सी (*sī*) by the sutra हनिकुषि (*hanikuṣi*) (Unadi 2-2) the affix क्थन् (*kthan*). Because it is kit, there is no guna. शोभना नीथा यस्य सः (*śobhanā nīthā yasya saḥ*) (he whose conduct is good), one of praiseworthy conduct. हिरण्यहस्तो असुरः सुनीथः (*hiraṇyahasto asuraḥ sunīthaḥ*) (the golden-handed, the lord, the well-guided) (Rigveda Samhita 1-3-7-5).
+
+<!-- P3402473 -->
+(8) पाकः (*pākaḥ*) To the root पा (*pā*), meaning protecting, by the sutra इण् भीकापा (*iṇ bhīkāpā*) (Unadi 3-41) the affix कन् (*kan*). Because he is virtuous, he is protected by kings and others. तं पाकेन मनसा पश्यमंतिनः (*taṃ pākena manasā paśyamantinaḥ*) (him they see with a mind that is mature) (Rigveda Samhita 8-6-16-4) अपाको विष्णुर्यशसे पुरूणि (*apāko viṣṇuryaśase purūṇi*) (Vishnu, the ripened one, for glory, many things).
+
+<!-- P3402474 -->
+(9) वामः (*vāmaḥ*) The root वन (*vana*) in the sense संभक्तौ (*sambhaktau*) (sharing, serving). To the root, by the sutra इषियुधींधि (*iṣiyudhīndhi*) (Unadi 1-145) the affix मक् (*mak*), with the substitution of long a for n. The meaning is one who is fit to be served. न दूढ्यो (*na dūḍhyo*) 3 अनुददासि वामम् (*anudadāsi vāmam*) (the evil-minded one does not give you the desirable) (Rigveda Samhita 2-5-12-5). **NOTE**
+
+<!-- P3402475 -->
+(10) वयुनम् (*vayunam*) To the root अज (*aja*), meaning going and throwing, by the sutra अजियमि (*ajiyami*) (Unadi 3-38) the affix उनन् (*unan*). When the root takes the form वी (*vī*), guna and the substitution aya. The meaning is to be understood as for the word अस्रेम (*asrema*). The commentary says that the word वयुन (*vayuna*) is from the root वी (*vī*) and gives the meaning radiance or wisdom. The affix of possession has been dropped (लुक् (*luk*)); the meaning is one who has radiance or wisdom. विमान मग्निर्वयुनं च वाघताम् (*vimāna magnirvayunaṃ ca vāghatām*) (Agni, the measure and the wisdom of the priests) (Rigveda Samhita 2-8-20-4).
+
+<!-- P3402476 -->
+Thus these are the ten names of the praiseworthy (8).
+
+<!-- P3402477 -->
+प्रज्ञानामान्युत्तराण्येकादश (*prajñānāmānyuttarāṇyekādaśa*) The following eleven are names of knowledge (17).
+
+<!-- P3402478 -->
+These eleven words are words that denote the meaning of prajna (understanding).
+
+<!-- P3402479 -->
+(1) केतः (*ketaḥ*) Keta (2) केतुः (*ketuḥ*) Ketu (3) चेतः (*cetaḥ*) Cheta (4) चित्तम् (*cittam*) Chitta (5) क्रतुः (*kratuḥ*) Kratu (6) असुः (*asuḥ*) Asu (7) धीः (*dhīḥ*) Dhi (8) शची (*śacī*) Shachi (9) माया (*māyā*) Maya (10) वयुनम् (*vayunam*) Vayuna (11) अभिख्या (*abhikhyā*) Abhikhya: these are the names of knowledge.
+
+<!-- P3402480 -->
+इत्येकादश प्रज्ञानामानि (*ityekādaśa prajñānāmāni*) Thus there are eleven names of knowledge (9).
+
+<!-- P3402481 -->
+(1) केतः (*ketaḥ*) The root चाय्य (*cāyya*) in the senses पूजानिशामनयोः (*pūjāniśāmanayoḥ*) (worship and observing) (Bhva-U). By the sutra चायः की (*cāyaḥ kī*) (Unadi 1-73), with the affix ta, the substitution ke for the root, and guna. The meaning is that which is worshipped. पुरूरवोनुते केतमाययम् (*purūravonute ketamāyayam*) (O Pururavas, I have gone to the banner) (Rigveda Samhita 8-5-1-5).
+
+<!-- P3402482 -->
+(2) केतुः (*ketuḥ*) (3) चेतः (*cetaḥ*) (4) चित्तम् (*cittam*) The root चिती (*citī*) in the sense संज्ञाने (*sañjñāne*) (perceiving). By the sutra अंजिघृसिभ्यः (*añjighṛsibhyaḥ*) (Unadi 3-86) **NOTE** the affix kta; the meaning is that which is worshipped. ऋतावानं विचेतसम् (*ṛtāvānaṃ vicetasam*) (the keeper of order, the wise one) (Rigveda Samhita 3-5-6-3) संत्याचित्तं चित्रेन मस्यतम् (*santyācittaṃ citrena masyatam*) (the true thought is to be known by the wonderful one).
+
+<!-- P3402483 -->
+(5) क्रतुः (*kratuḥ*) It has been explained among the names of action (3-1.10). By it dharma and the like are considered. अग्निहोता कविक्रतुः (*agnihotā kavikratuḥ*) (Agni the priest, the wise in resolve) (Rigveda Samhita 1-1-1-5).
+
+<!-- P3402484 -->
+(6) असुः (*asuḥ*) To the root असु (*asu*), meaning throwing, by the sutra श्वास्पृस्निहि (*śvāspṛsnihi*) (Unadi 1-10) the affix u. In the Nirukta commentary on असुरिति प्राणनाम (*asuriti prāṇanāma*) (asu is a name of breath) both meanings are given: knowledge drives away what is useless, and in it meanings are thrown in, so there is both the gaining of meanings and the removal of what is useless.
+
+<!-- P3402485 -->
+(7) धीः (*dhīḥ*) (8) शची (*śacī*) Both of these have been explained among the names of action (2-1-20-22). It is placed in substances; it holds meaning; by it the gods are meditated upon; by it meanings are understood; by it the gaining of what is desired and the removal of what is undesired are obtained. चिदसि मनामि धीरमि (*cidasi manāmi dhīrami*) (you are thought, I think, you are the wise) (Yajurveda Vajasaneyi Samhita 4-19) ऋणोरक्षं न शचीभिः (*ṛṇorakṣaṃ na śacībhiḥ*) (you set the wheel in motion by your powers) (Rigveda Samhita 1-2-31-5).
+
+<!-- P3402486 -->
+(9) माया (*māyā*) The root माज् (*māj*) in the sense माने (*māne*) (measuring) (Ada-A). By the sutra मा छाससिभ्यो यः (*mā chāsasibhyo yaḥ*) (Unadi 4-106) the affix ya. By it things are delimited. मायाभिरिंद्र मायिनम् (*māyābhirindra māyinam*) (O Indra, the master of wonders, by wonders) (Rigveda Samhita 1-1-21-2).
+
+<!-- P3402487 -->
+(10) वयुनम् (*vayunam*) It has been explained among the names of the praiseworthy (3-6-10). In the sense of going, the meaning is as for the word शची (*śacī*). In the sense of throwing, the meaning is as for असु (*asu*). विद्वा अग्ने वयुनानि क्षितीनाम् (*vidvā agne vayunāni kṣitīnām*) (O Agni, knowing the ways of the peoples) (Rigveda Samhita 1-5-17-2).
+
+<!-- P3402488 -->
+(11) अभिख्या (*abhikhyā*) The prefix अभि (*abhi*). The root ख्या (*khyā*) in the sense प्रकथने (*prakathane*) (declaring) (Ada-Pa). By the sutra आतश्चोपसर्गे (*ātaścopasarge*) (Panini sutra 3-3-106) the affix आज् (*āj*). By it meanings are well declared. अभिख्या भासा बृहता शुशुक्वनिः (*abhikhyā bhāsā bṛhatā śuśukvaniḥ*) (with great splendour, shining brightly, he looks upon us) (Rigveda Samhita 6-2-9-3).
+
+<!-- P3402489 -->
+Thus there are eleven names of knowledge (9).
+
+<!-- P3402490 -->
+सत्यनामान्युत्तराणि षट् (*satyanāmānyuttarāṇi ṣaṭ*) The following six are names of truth (28). **NOTE**
+
+<!-- P3402491 -->
+These six words are words that denote the meaning satya (truth, the real).
+
+<!-- P3402492 -->
+(1) बट् (*baṭ*) Bat (2) श्रत् (*śrat*) Shrat (3) सत्रा (*satrā*) Satra (4) अद्धा (*addhā*) Addha (5) इत्था (*itthā*) Ittha (6) ऋतम् (*ṛtam*) Ritam: these are the names of truth.
+
+<!-- P3402493 -->
+इति षट् सत्यनामानि (*iti ṣaṭ satyanāmāni*) Thus there are six names of truth (10).
+
+<!-- P3402494 -->
+From the word बट् (*baṭ*) to the word इत्था (*itthā*) they are indeclinables. Examples: बण्महाँ असि सूर्य (*baṇmahām̐ asi sūrya*) (truly, O Sun, you are great) (Rigveda Samhita 8-2-8-1) श्रद्धयाग्निः समिद्ध्यते (*śraddhayāgniḥ samiddhyate*) (by faith Agni is kindled) (Rigveda Samhita 9-8-9-1) सत्रादावन्नपा वृधि (*satrādāvannapā vṛdhi*) (O constant giver, open) (Rigveda Samhita 1-1-14-1) सत्यमुद्धा नकिरन्यस्त्वावान् (*satyamuddhā nakiranyastvāvān*) (truly, none other is like you) (Rigveda Samhita 1-4-14-3) नुकिष्ट्वित्था धिया नरा (*nukiṣṭvitthā dhiyā narā*) (never so, O leaders, by thought) (Rigveda Samhita 1-1-14-1).
+
+<!-- P3402495 -->
+(6) ऋतम् (*ṛtam*) It has been explained among the names of water (1-12-68). By it one attains a good course. ऋतेन मित्रावरुणौ (*ṛtena mitrāvaruṇau*) (Mitra and Varuna, by truth) (Rigveda Samhita 1-1-4-2).
+
+<!-- P3402496 -->
+Thus there are six names of truth (10).
+
+<!-- P3402497 -->
+सत्यं कस्मात् सत्सु तायते सत्त्वभवं भवतीति वा (*satyaṃ kasmāt satsu tāyate sattvabhavaṃ bhavatīti vā*) Why is it called satya? Because it spreads among the good, or because it has the nature of being (19).
+
+<!-- P3402498 -->
+What is satya (truth)? It is said as it is, that is, it speaks the real or the actual state; or because it exerts a good influence or produces a good result, therefore this word has come to be named satya.
+
+<!-- P3402499 -->
+(1) चिक्यत् (*cikyat*) sees (2) चाकनत् (*cākanat*) sees (3) आचक्ष्ण (*ācakṣṇa*) sees (4) चष्टे (*caṣṭe*) sees (5) विचष्टे (*vicaṣṭe*) sees (6) विचर्षणिः (*vicarṣaṇiḥ*) seeing (7) विश्वचर्षणिः (*viśvacarṣaṇiḥ*) all-seeing (8) अवचाकशत् (*avacākaśat*) sees.
+
+<!-- P3402500 -->
+इत्यष्टौ पश्यतिकर्माणः (*ityaṣṭau paśyatikarmāṇaḥ*) Thus these are eight words denoting the act of seeing (11).
+
+<!-- P3402501 -->
+(1) चिक्यत् (*cikyat*) (2) चाकनत् (*cākanat*) (3) आचक्ष्ण (*ācakṣṇa*) (4) चष्टे (*caṣṭe*) (5) विचष्टे (*vicaṣṭe*) These five are forms of the root चक्षिज् (*cakṣij*) in the sense व्यक्तायां वाचि (*vyaktāyāṃ vāci*) (in clear speech). Although they are stated here in the sense of seeing, they were explained earlier. The Vedic citation for these is to be sought.
+
+<!-- P3402502 -->
+(3) आचक्ष्ण (*ācakṣṇa*) To the root चक्षिज् (*cakṣij*) with the prefix आज् (*āj*), when लज् (*laj*) comes, in the first person the substitution mas for the affix महिज् (*mahij*) by interchange. The meaning is to see. अतश्चक्षाथे अदितिं दितिश्च (*ataścakṣāthe aditiṃ ditiśca*) (from here you two see Aditi and Diti) (Rigveda Samhita 4-3-31-3).
+
+<!-- P3402503 -->
+(4) चष्टे (*caṣṭe*) (5) विचष्टे (*vicaṣṭe*) The simple root, and the root चक्षिज् (*cakṣij*) with the prefix vi; in the middle voice, third person singular, when the elision of the initial of the conjunct comes, the change to sht. तेभिश्चष्टे वरुणो मित्रो अर्यमा (*tebhiścaṣṭe varuṇo mitro aryamā*) (with them Varuna, Mitra and Aryaman see) (Rigveda Samhita 8-4-24-1) इळो जातो विश्वमिदं विचष्टे (*iḷo jāto viśvamidaṃ vicaṣṭe*) (Ila, born, surveys all this) (Rigveda Samhita 1-7-6-1).
+
+<!-- P3402504 -->
+(1) पिकम् (*pikam*) Pikam (2) नुकम् (*nukam*) Nukam (3) सुकम् (*sukam*) Sukam (4) आहिकम् (*āhikam*) Ahikam (5) आकीम् (*ākīm*) Akim (6) नकिः (*nakiḥ*) Nakih (7) माकिः (*mākiḥ*) Makih (8) नकीम् (*nakīm*) Nakim (9) आकृतम् (*ākṛtam*) Akritam.
+
+<!-- P3402505 -->
+इति नवोत्तराणि पदानि सर्वपद समाम्नाये (*iti navottarāṇi padāni sarvapada samāmnāye*) Thus the following nine words are in the collection of all words (12).
+
+<!-- P3402506 -->
+These are nine indeclinables that express every meaning. Although in आकृतम् (*ākṛtam*) the nishtha affix is stated for the root kri, it should be understood as an indeclinable compound-form of indeclinables. It is the opinion of some that krita is an indeclinable that is a counterfeit of a case ending. Only for आकृतम् (*ākṛtam*) is the Vedic citation to be sought. वसुर्वसु पतिर्हिकम् (*vasurvasu patirhikam*) (the good one, the lord of wealth, indeed) (Rigveda Samhita 6-2-40-4) इमा नुकंभुवना (*imā nukambhuvanā*) (these worlds indeed) (Rigveda Samhita 8-8-15-1) सीषधामातिष्ठतेलवता सुकम् (*sīṣadhāmātiṣṭhatelavatā sukam*) **NOTE** पृज्क्तं हवींषि मधुना हि कं गतम् (*pṛjktaṃ havīṃṣi madhunā hi kaṃ gatam*) (mix the oblations with honey, go indeed) (Rigveda Samhita 2-8-1-5) आकीं सूर्यस्य रोचनात् (*ākīṃ sūryasya rocanāt*) (from the light of the sun) (Rigveda Samhita 1-1-27-3) न किरिंद्र स्व मत्तरो (*na kirindra sva mattaro*) (no one, O Indra, is a greater than you) (Rigveda Samhita 3-6-19-1) माकिर्नेशन्मा कीं रिषत् (*mākirneśanmā kīṃ riṣat*) (let none perish, let none be harmed) (Rigveda Samhita 4-8-20-2) न कीं वृधीक इंद्र ते (*na kīṃ vṛdhīka indra te*) (no one, O Indra, is a friend like you) (Rigveda Samhita 6-5-31-4).
+
+<!-- P3402507 -->
+Thus there are nine indeclinables that express all words (12).
+
+<!-- P3402508 -->
+नवोत्तराणि पदानि सर्वपदसमाम्नाये (*navottarāṇi padāni sarvapadasamāmnāye*) The following nine words are in the collection of all words (20).
+
+<!-- P3402509 -->
+These nine are words read in the collection of all words, that is, they include the two kinds, indeclinables (nipata) and prefixes (upasarga).
+
+<!-- P3402510 -->
+अथात उपमाः (*athāta upamāḥ*) Now therefore the similes. यवतत्तत्सदृशमिति गार्ग्यः (*yavatattatsadṛśamiti gārgyaḥ*) Gargya says that whatever it is, it is like that (21).
+
+<!-- P3402511 -->
+The words stated below are upamas, that is, they express similarity (comparison). Similarity means that one thing is like another; this is the opinion of the teacher called Gargya. अग्निरिव खद्योतः (*agniriva khadyotaḥ*) The firefly is like fire: like fire (a lamp), the insect has light, and so on.
+
+<!-- P3402512 -->
+(1) इदमिव (*idamiva*) like this (2) इदंयथा (*idaṃyathā*) as this (3) अग्निर्नये (*agnirnaye*) like Agni, who (4) चतुरश्छिद्ददमानात् (*caturaśchiddadamānāt*) as from one who gives four (5) ब्राह्मणाव्रतचारिणः (*brāhmaṇāvratacāriṇaḥ*) like brahmins observing vows (6) वृक्षस्य नु ते पुरुहूतवयाः (*vṛkṣasya nu te puruhūtavayāḥ*) like the branches of a tree, O much invoked one (7) जार आभगम् (*jāra ābhagam*) like a lover, to fortune (8) मेषो भूतो ऽभियन्नयः (*meṣo bhūto 'bhiyannayaḥ*) having become like a ram, he goes (9) तद्रूपः (*tadrūpaḥ*) of that form (10) तद्वर्णः (*tadvarṇaḥ*) of that colour (11) तद्वत् (*tadvat*) like that (12) तथा (*tathā*) so.
+
+<!-- P3402513 -->
+इत्युपमाः (*ityupamāḥ*) Thus the similes (13).
+
+<!-- P3402514 -->
+These, beginning with idam, are words denoting comparison. They have been explained at length by the commentator and by Skandasvamin (Nirukta 3-13-18). Because they are indeclinables, no etymology of the words is needed. Only an example is shown.
+
+<!-- P3402515 -->
+(1) इदमिव (*idamiva*) (2) इदं यथा (*idaṃ yathā*) The word इदं (*idaṃ*) is said to show the nearness of the thing compared. These are यथा (*yathā*) indeclinables. They express a likeness that depends on another. इंद्र इवेह ध्रुवस्तिष्ठा (*indra iveha dhruvastiṣṭhā*) (stand firm here like Indra) (Rigveda Samhita 8-8-31-2) यथा वातो यथा वनम् (*yathā vāto yathā vanam*) (as the wind, as the forest) (Rigveda Samhita 4-4-20-3).
+
+<!-- P3402516 -->
+(3) अग्निर्नये (*agnirnaye*) Here न (*na*) is an indeclinable that expresses comparison. अग्निर्न ये भ्राजसा रुक्मवक्षसः (*agnirna ye bhrājasā rukmavakṣasaḥ*) (those who with splendour, golden-breasted, are like fire) (Rigveda Samhita 8-3-12-2).
+
+<!-- P3402517 -->
+(4) चित् (*cit*) चतुरश्चिद्ददमानात् (*caturaściddadamānāt*) (even from one who gives four) (Rigveda Samhita 1-3-23-4) Here चित् (*cit*) expresses comparison.
+
+<!-- P3402518 -->
+(5) ब्राह्मणा व्रतचारिणः (*brāhmaṇā vratacāriṇaḥ*) (brahmins observing vows) (Rigveda Samhita 7-7-3-1) Here, because the comparison is evident, it should be understood that the words expressing likeness, such as इव (*iva*), have been dropped.
+
+<!-- P3402519 -->
+(6) वृक्षस्य नु ते पुरुहूत वयाः (*vṛkṣasya nu te puruhūta vayāḥ*) (like the branches of a tree, O much invoked one, are yours) (Rigveda Samhita 4-6-17-3) Here the word नु (*nu*) expresses comparison.
+
+<!-- P3402520 -->
+(7) उदीरय पितरा जार आ भगम् (*udīraya pitarā jāra ā bhagam*) (rouse the two parents; like a lover, to fortune) (Rigveda Samhita 7-6-10-1) Here आ (*ā*) expresses likeness.
+
+<!-- P3402521 -->
+(8) मेषो भूतो (*meṣo bhūto*) 3 भि यन्नयः (*bhi yannayaḥ*) (having become a ram, he goes) (Rigveda Samhita 9-7-24-5) **NOTE** Here the comparison is stated by भूत (*bhūta*).
+
+<!-- P3402522 -->
+(9) तद्रूपः (*tadrūpaḥ*) (10) तद्वर्णः (*tadvarṇaḥ*) Here the comparison is stated in a compound by the final members रूप (*rūpa*) and वर्ण (*varṇa*).
+
+<!-- P3402523 -->
+(11) तद्वत् (*tadvat*) By the sutra तेन तुल्यं क्रिया चेद्वतिः (*tena tulyaṃ kriyā cedvatiḥ*) (Panini sutra 5-1-115) the affix वति (*vati*) has come in the sense of likeness. प्रियमेधवदत्रिवत् (*priyamedhavadatrivat*) (like Priyamedha, like Atri) (Rigveda Samhita 8-3-31-3).
+
+<!-- P3402524 -->
+(12) तथा (*tathā*) By the sutra प्रत्नपूर्वविश्वेमात् थाल् छंदसि (*pratnapūrvaviśvemāt thāl chandasi*) (Panini sutra 5-3-111) the affix थाल् (*thāl*) has come in the sense of iva (like). तं प्रत्नथा पूर्वथा विश्वथेमथा (*taṃ pratnathā pūrvathā viśvathemathā*) (him, as of old, as before, as of all, as of this) (Rigveda Samhita 9-2-23-1).
+
+<!-- P3402525 -->
+Thus there are twelve indeclinables that express comparison (13).
+
+<!-- P3402526 -->
+तदासां कर्म ज्यायसा वा गुणेन प्रख्याततमेन वा कनीयांसं वाप्रख्यातं वोपमिमीते (*tadāsāṃ karma jyāyasā vā guṇena prakhyātatamena vā kanīyāṃsaṃ vāprakhyātaṃ vopamimīte*) Of these, the action compares one that is smaller or less renowned, either with a greater quality or with a more renowned one (23) (13).
+
+**Progress note:** Done through PDF page 456
