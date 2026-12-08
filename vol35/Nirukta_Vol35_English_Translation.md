@@ -4285,4 +4285,137 @@ He explains the meaning of the mantra. All the gods who carry out the sacrifice 
 <!-- P3501415 -->
 यावन्मात्रमुषसो न प्रतीकं सुपर्ण्यो (*yāvanmātramuṣaso na pratīkaṃ suparṇyo*) As far as the face of the dawns, 3 **NOTE** वसते मातरिश्वः (*vasate mātariśvaḥ*) Matarishvan clothes himself; तावद्दधात्युप यज्ञमायन् ब्राह्मणो होतुरवरो निषीदन् (*tāvaddadhātyupa yajñamāyan brāhmaṇo hoturavaro niṣīdan*) so far he places, the Brahmana, coming to the sacrifice, sitting below the Hotri. He quotes a mantra that praises the earthly fire alone. From this it is evident that the Havishpantiya hymn is addressed to Agni. यावन्मात्रमुषसः प्रत्यक्तं भवति प्रतिदर्शनमितिवाऽस्त्युपमानस्य संप्रत्यर्थे प्रयोगः (*yāvanmātramuṣasaḥ pratyaktaṃ bhavati pratidarśanamitivā 'styupamānasya sampratyarthe prayogaḥ*) As far as the face of the dawn becomes visible, or as the sight of it; the word is used in the sense of "at present". इहेव निधेहीति यथा (*iheva nidhehīti yathā*) As in "put it just here". सुपर्ण्यः सुपतना एता रात्रयो वसते (*suparṇyaḥ supatanā etā rātrayo vasate*) The suparnyah are the night-flyers; these nights cover. मातरिश्वन् जोतिर्वर्णस्य तावदुपदधाति (*mātariśvan jotirvarṇasya tāvadupadadhāti*) Matarishvan places the light-coloured one so far. यज्ञमागच्छन् (*yajñamāgacchan*) Coming to the sacrifice. ब्राह्मणो होतास्याग्नेर्होतुरवरो निषीदन् (*brāhmaṇo hotāsyāgnerhoturavaro niṣīdan*) The Brahmana, the Hotri of this Agni, sitting below the Hotri. He explains the meaning of the mantra. It must be understood as the answer given when Vayu asked someone whether the Brahmin human Hotri, coming to the sacrifice, knows the knowledge of Agni, the divine Hotri. O Vayu of the middle region, so long as these nights hold the dawn covered within themselves, so long the Brahmin Hotri has little knowledge. When he, chosen in the form of the Hotri, sits down to do the Hotri's work and comes to the sacrifice, then by the grace of Agni himself he understands the knowledge of this Agni, the divine Hotri. Though of little knowledge, he does all the Hotri's work. The word ज्योतिर्वर्णस्य (*jyotirvarṇasya*) is an epithet of Agni. Jyoti means knowledge. Both are full of light. This divine Hotri, that is, Agni, is chief in knowledge. होतृ जपस्त्वग्निर्वैश्वानरीयो भवति (*hotṛ japastvagnirvaiśvānarīyo bhavati*) The Hotri's muttered prayer is addressed to Agni Vaishvanara. Because it is a rite in which Agni is chief, the hymn mentioned before is addressed to Vaishvanara. It has been established so far that the word Vaishvanara that occurs there speaks of the earthly fire alone. Yet, in another matter than the Agni at hand, there is a muttered prayer of the Hotri addressed to Vaishvanara; it speaks of the solar fire and not of the earthly fire. By the word tu he shows the opponent's view. देव सवितरेतं त्वा वृणत्वेग्निं होत्राय सह पित्रा वैश्वानरेण (*deva savitaretaṃ tvā vṛṇatvegniṃ hotrāya saha pitrā vaiśvānareṇa*) O divine Savitri, may he choose you, Agni, for the office of Hotri, together with his father Vaishvanara.
 
-**Progress note:** Done through PDF page 199
+<!-- done W0041 (PDF pp. 200-206) -->
+<!-- P3501416 -->
+He quotes a sentence that explains the solar fire in the Hotri's muttered prayer: "O divine Savitri, they ask for you, Agni, together with Vaishvanara the father and the rest." Here, from the statement of father and son, it is clearly understood that Agni is different from Vaishvanara. इममेवाग्निं सवितारमाह—सर्वस्य प्रसवितारं (*imamevāgniṃ savitāramāha—sarvasya prasavitāraṃ*) This very Agni he calls Savitri, the impeller of all. The commentator replies that the opponent's argument supports his own view. Because this earthly fire is addressed as the divine Savitri, it is not the solar fire; one who impels everything is called Savitri. Through the sacrifice the earthly fire is the father, that is the protector, of the whole host of beings. It was explained before that Agni is that which sustains the world through the rain that comes from the smoke of the oblation offered in fire, and the like. मध्यमं वोत्तमं वा पितरम् (*madhyamaṃ vottamaṃ vā pitaram*) The middle or the highest father. The opponent again maintains his view by saying that it speaks of Vaishvanara himself: since the Hotri's prayer says "together with the father Vaishvanara", Vaishvanara must be a deity of the middle or the highest place; therefore in the Hotri's prayer Vaishvanara does not mean Agni; such is his opinion. यस्तु सूक्तं भजते यस्मै हविर्निरुप्यतेऽयमेव सोऽग्निर्वैश्वानरः (*yastu sūktaṃ bhajate yasmai havirnirupyate 'yameva so 'gnirvaiśvānaraḥ*) But the one who shares the hymn, for whom the oblation is prepared, this very one is Agni Vaishvanara. He shows an answer to the opponent's argument. Even if the Hotri's prayer says that Vaishvanara is Agni, the ritualists hold that on other grounds it can be settled that Agni is Vaishvanara. Though the teacher here in one place speaks thus, since the hymns and the oblation rite firmly say that Agni is Vaishvanara, and since the teacher Shakapuni has also supported this by such proofs as "The messenger brought Agni from the lord of heaven, Vaishvanara, Matarishvan brought him from afar", he considers that to be his own view. Vaishvanara is one who has a body, by a secondary suffix, and so on. The reasons establishing that Agni is Vaishvanara were stated before in six ways. From these general reasons it is established that Vaishvanara, who is the earthly fire, is the one praised in the hymn and the one who receives the oblation. निपातमेवैते उत्तरे ज्योतिषी एतेन नामधेयेन भजेते भजेते (*nipātamevaite uttare jyotiṣī etena nāmadheyena bhajete bhajete*) These two later lights share this name indeed; they share it. (31) This matter was explained before: if anywhere the word Vaishvanara speaks of deities of the middle or the highest place, it is said in a secondary, figurative sense. The saying of "they share" twice indicates the end of the chapter. Thus ends the thirty-first section in the seventh chapter of the commentary on the Nirukta of Sayana.
+
+<!-- P3501417 -->
+अथातोदैवतमिंद्रोदिवः परोक्षकृतास्तद्येतिस्त्रोऽथाकार-चिंतनमपुरुषविधंतत्तिस्र एव तेवता इत्युक्तं पूषात्वाथैतानींद्र भक्तीन्यथैतान्यादित्य भक्तीनिमंत्रा मनना ज्जगती गततमुथातोऽनु-क्रमिष्यामोऽग्नमीळेऽग्निः पूर्वेभिरभिप्रवंतेंद्रं मित्रं जातवेदाः कस्मात्प्रनूनं जातवेदसं वैश्वानरः कस्माद्वैश्वानरस्यप्रनूमहित्वं कृष्णं नियानं हविष्पांत मपामुपस्थे मूर्धाभुवस्वोमेनहियु देदेनं यत्रावदेतेयावन्मात्रमेकत्रिंशत् (*athātodaivatamindrodivaḥ parokṣakṛtāstadyetistro 'thākāra-cintanamapuruṣavidhantattisra eva tevatā ityuktaṃ pūṣātvāthaitānīndra bhaktīnyathaitānyāditya bhaktīnimantrā mananā jjagatī gatatamuthāto 'nu-kramiṣyāmo 'gnamīḷe 'gniḥ pūrvebhirabhipravantendraṃ mitraṃ jātavedāḥ kasmātpranūnaṃ jātavedasaṃ vaiśvānaraḥ kasmādvaiśvānarasyapranūmahitvaṃ kṛṣṇaṃ niyānaṃ haviṣpānta mapāmupasthe mūrdhābhuvasvomenahiyu dedenaṃ yatrāvadeteyāvanmātramekatriṃśat*) This is the summary verse of the seventh chapter: now therefore the deities; Indra; of heaven; those made indirect; the three; the thought of form; not man-shaped; there are only three deities, so it is said; Pusha; now these are the shares of Indra; now these are the shares of Aditya; the mantras; from thinking; the Jagati; the going; now therefore we shall go through in order; Agni; I praise Agni; Agni by the earlier ones; Indra; Mitra; Jatavedas, why; now Jatavedas; Vaishvanara, why; the greatness of Vaishvanara; black; the course; the oblation-protector; in the lap of the waters; the head; and the rest down to where the two dispute, and as far as; thirty-one sections in all. इति निरुक्ते उत्तरषट्के प्रथमोऽध्यायः (*iti nirukte uttaraṣaṭke prathamo 'dhyāyaḥ*) Thus ends the first chapter in the latter six of the Nirukta. The eighth chapter of the Nirukta, the first section. द्रविणोदाः कस्माद्धनं द्रविणमुच्यते यदेनदभिद्रवंति बलं वा द्रविणं यदेनेनाभिद्रवंति तस्य दाता द्रविणोदास्तस्यैषा भवति (*draviṇodāḥ kasmāddhanaṃ draviṇamucyate yadenadabhidravanti balaṃ vā draviṇaṃ yadenenābhidravanti tasya dātā draviṇodāstasyaiṣā bhavati*) Why is he called Dravinoda? Wealth is called dravina, because people run toward it; or strength is dravina, because by it they overcome others; the giver of that is Dravinoda; of him this verse is. (1) द्रविणोदाः कस्मात् (*draviṇodāḥ kasmāt*) Why Dravinoda? धनं द्रविणमुच्यते—यदेन-दभिद्रवंति (*dhanaṃ draviṇamucyate—yadena-dabhidravanti*) Wealth is called dravina, because they run toward it. बलं वा द्रविणं—यदेनेनाभि-द्रवंति (*balaṃ vā draviṇaṃ—yadenenābhi-dravanti*) Or strength is dravina, because by it they overcome. He explains the meaning of the word Dravinoda by question and answer. Here there are two words, dravina and da. Since this is so, he first shows the meaning of the former word. Dravina means wealth (money). In the world, because people run toward wealth, wealth is called dravina. The suffix ina is added to the root dru in the sense of going; when it stands as dru plus ina, guna and the change to na come, and it becomes dravina. Or dravina means strength, for those endowed with this strength overcome other, weaker people. Then the same root takes the suffix ina in the sense of an instrument.
+
+<!-- P3501418 -->
+तस्य दाता द्रविणोदाः तस्यैषा भवति (*tasya dātā draviṇodāḥ tasyaiṣā bhavati*) The giver of that is Dravinoda; of him this verse is. (1)
+
+<!-- P3501419 -->
+He explains the meaning of the latter part. One who gives dravina, that is wealth or strength. The deity of the earth place is called Dravinoda. To the root da, in the sense of giving, the suffix asun is added and it becomes daah. The Rik mantra that is to be stated next is full of praise of this deity of the earth place.
+
+<!-- P3501420 -->
+In the eighth chapter of the Nirukta commentary composed by the revered sage Yaska,
+
+<!-- P3501421 -->
+the first section is completed.
+
+<!-- P3501422 -->
+The second section.
+
+<!-- P3501423 -->
+द्रविणोदा द्रविणसो ग्रावहस्तासो अध्वरे (*draviṇodā draviṇaso grāvahastāso adhvare*) The givers of wealth, seekers of wealth, stones in hand, at the sacrifice, यज्ञेषु देवमीळते (*yajñeṣu devamīḷate*) in the sacrifices they praise the god (Rigveda Samhita 1-15-7). द्रविणोदा यस्तं द्रविणस इति द्रविणसादिन इति वा द्रविणसानिन इति वा द्रविणसस्तस्मात्पिबत्विति वा (*draviṇodā yastaṃ draviṇasa iti draviṇasādina iti vā draviṇasānina iti vā draviṇasastasmātpibatviti vā*) Dravinoda is he who gives wealth, him; dravinasah means those who sit down for wealth, or those who obtain wealth, or, from dravinasah, let him drink from them. यज्ञेषु देवमीळते (*yajñeṣu devamīḷate*) In the sacrifices they praise the god. याचंति स्तुवंति वर्धयंति पूजयंतीति वा तत्को द्रविणोदा इंद्र इति क्रौष्टुकिः स बलधनयोर्दातृ तमस्तस्य च सर्वाबलकृतिरित्योजसो जातमुतमन्य एनमिति (*yācanti stuvanti vardhayanti pūjayantīti vā tatko draviṇodā indra iti krauṣṭukiḥ sa baladhanayordātṛ tamastasya ca sarvābalakṛtirityojaso jātamutamanya enamiti*) They ask, praise, increase, or worship; who then is Dravinoda? Indra, says Kraushtuki; he is the greatest giver of strength and wealth, and all deeds of strength are his; "of strength born, and others also think of him thus". Then follows a garbled place **NOTE**. पुनरेतस्माज्जायते (*punaretasmājjāyate*) He is born again from him. यो अश्मनोरंतरग्निं जजानेत्यपि निगमो भवत्यथाप्यृतुयाजेषु द्रविणोदसाः प्रवादा भवंति तेषां पुनः पात्रस्येंद्रपानमिति भवत्यथाप्येनं सोमपानेन स्तौत्यथाप्याह द्रविणोदाः पिबतु (*yo aśmanorantaragniṃ jajānetyapi nigamo bhavatyathāpyṛtuyājeṣu draviṇodasāḥ pravādā bhavanti teṣāṃ punaḥ pātrasyendrapānamiti bhavatyathāpyenaṃ somapānena stautyathāpyāha draviṇodāḥ pibatu*) "Who generated Agni between the two stones", so there is also a Nigama passage; moreover in the Ritu-yaja offerings there are utterances containing Dravinodas, and of those the vessel is called "Indra's drinking vessel"; moreover he praises him with the drinking of Soma; moreover it says, "let Dravinoda drink". Then follows a broken piece **NOTE**. इत्ययमेवाग्निर्द्रविणोदा इति (*ityayamevāgnirdraviṇodā iti*) "This very Agni is Dravinoda", says Shakapuni, and in the Agni hymns alone हि सूक्तेषु द्रविणोदसाः प्रवादा भवंति (*hi sūkteṣu draviṇodasāḥ pravādā bhavanti*) indeed in the hymns there are utterances containing Dravinodas. देवा अग्निं धारयन् द्रविणोदामित्यपि निगमो भवति यथो एतत्स बलधनयोर्दातृतम इति सर्वासु देवतास्वैश्वर्यं विद्यते यथो एतदोजसो जातमुतमन्य एनमिति जाहेत्ययमस्यग्निरोजसा बलेन मथ्यमनो जायते तस्मादेनमाह सहसस्पुत्रं सहसः सूनुं सहसो यहुं यथो एतदग्निं ह्रविणोदसमाहेत्यृत्विजोत्र (*devā agniṃ dhārayan draviṇodāmityapi nigamo bhavati yatho etatsa baladhanayordātṛtama iti sarvāsu devatāsvaiśvaryaṃ vidyate yatho etadojaso jātamutamanya enamiti jāhetyayamasyagnirojasā balena mathyamano jāyate tasmādenamāha sahasasputraṃ sahasaḥ sūnuṃ sahaso yahuṃ yatho etadagniṃ hraviṇodasamāhetyṛtvijotra*) "The gods held Agni, the giver of wealth", so also a Nigama passage says; as to "he is the greatest giver of strength and wealth", lordship is found in all deities; as to "of strength born, and others think of him thus", this Agni, being churned, is born by strength; therefore he says of him "son of strength, child of strength, offspring of strength"; as to "he calls Agni Dravinodas", here the priests उच्यंते हविषो दातारस्ते जिनं जनयंति ऋषीणां पुत्रो अधिणाज एष इत्यपि निगमो भवति यथो एतत्तेषां पुनः पात्रस्येंद्रपानमिति भवतीति भक्तिमात्रं तद्भवति यथा वायुव्यानीति सर्वेषां सोमपात्राणां यथो एतत्सोमपानेनैनं (*ucyante haviṣo dātāraste jinaṃ janayanti ṛṣīṇāṃ putro adhiṇāja eṣa ityapi nigamo bhavati yatho etatteṣāṃ punaḥ pātrasyendrapānamiti bhavatīti bhaktimātraṃ tadbhavati yathā vāyuvyānīti sarveṣāṃ somapātrāṇāṃ yatho etatsomapānenainaṃ*) are called Dravinodas, givers of the oblation; they generate; "this is the son of the seers, the shining one", so also a Nigama passage; as to "of those the vessel is called Indra's drinking vessel", that is a mere figurative use, as with the vessels called Vayavya, and so for all Soma vessels; as to "he praises him with the drinking of Soma", this is fitting for him, as in सोमं पिब मंदसानो गणाश्रिभिरिति यथो एतद्द्रविणोदाः पिबतु द्रविणोदस इत्यस्यैव तद्भवति (*somaṃ piba mandasāno gaṇāśribhiriti yatho etaddraviṇodāḥ pibatu draviṇodasa ityasyaiva tadbhavati*) "Drink the Soma, rejoicing, with the groups"; and as to "let Dravinoda drink from Dravinodas", that too is his. (2)
+
+<!-- P3501424 -->
+द्रविणोदा द्रविणसो ग्रावहस्तासो अध्वरे (*draviṇodā draviṇaso grāvahastāso adhvare*) The givers of wealth, seekers of wealth, stones in hand, at the sacrifice, यज्ञे- षु देवमीळते (*yajñe- ṣu devamīḷate*) in the sacrifices they praise the god.
+
+<!-- P3501425 -->
+(Rigveda Samhita 1-1-28)
+
+<!-- P3501426 -->
+The priests who desire wealth, holding the stone for crushing the Soma plant, praise the deity who gives wealth in sacrifices such as the Agnishtoma and in the Ukthas and the like.
+
+<!-- P3501427 -->
+द्रविणोदा यस्तम् (*draviṇodā yastam*) Dravinoda: he who gives wealth, him. द्रविणस इति—द्रविणसादिन इति वा, द्रविणसस्तस्मात्पिबत्विति वा (*draviṇasa iti—draviṇasādina iti vā, draviṇasastasmātpibatviti vā*) Dravinasah: those who sit for wealth, or, from dravinasah, let him drink. यज्ञेषु देव मीळते (*yajñeṣu deva mīḷate*) In the sacrifices they praise the god. याचंति—स्तुवंति—वर्धयंति—पूजयंतीतिवा (*yācanti—stuvanti—vardhayanti—pūjayantītivā*) They ask, praise, increase, or worship.
+
+<!-- P3501428 -->
+Though in the mantra the word Dravinoda is in the nominative, it must be understood as in the accusative, denoting the object; the meaning is: him who gives wealth. The word dravinasah can be explained in two ways. The word va (or) indicates only a difference of manner. They sit down for wealth: those who become devoted to the work for the sake of wealth; the suffix kvip is added to the root sad in the sense of habit, and since it has the mark d, the loss of the final part occurs. Or: givers, for the sake of wealth, of oblations and the like to the gods. Then two sentences are to be supplied: let the deity who gives wealth drink Soma from these dravinasah. The meaning is: the priests who desire wealth, with stones in their hands, ask the sacrifices of this giver of wealth, praise him, delight him and worship him.
+
+<!-- P3501429 -->
+तत्को द्रविणोदाः (*tatko draviṇodāḥ*) Who then is Dravinoda? इंद्र इति क्रौष्टुकिः (*indra iti krauṣṭukiḥ*) Indra, says Kraushtuki. स बलधन योर्दातृतमस्तस्य च सर्वा बलकृतिः (*sa baladhana yordātṛtamastasya ca sarvā balakṛtiḥ*) He is the greatest giver of strength and wealth, and all deeds of strength are his.
+
+<!-- P3501430 -->
+He inquires which deity is shown by the word Dravinoda. Who is Dravinoda? The sages called Kraushtuki say that it is Indra, because Indra alone gives strength and wealth in abundance, and all works of strength belong to Indra. On this matter he shows the proof of a mantra.
+
+<!-- P3501431 -->
+ओजसो जातमुतमन्य एनमिति चाह (*ojaso jātamutamanya enamiti cāha*) And it says: "Of strength born, and others also think of him thus".
+
+<!-- P3501432 -->
+(Rigveda Samhita 8-3-4-5)
+
+<!-- P3501433 -->
+The seer of the mantra, the sage called Gauriviti, says: I know this Indra to have been born from very great strength.
+
+<!-- P3501434 -->
+अथाप्यग्निं द्राविणोदसमाह (*athāpyagniṃ drāviṇodasamāha*) Moreover he calls Agni Dravinodasa.
+
+<!-- P3501435 -->
+Because Agni is called Dravinodasa, there is yet another reason for Indra being Dravinoda. For this the mantra "Let Dravinoda drink from Dravinodasa" (Rigveda Samhita 2-8-1) is the proof.
+
+<!-- P3501436 -->
+एष पुनरेतस्माज्जायते (*eṣa punaretasmājjāyate*) This one is born again from him.
+
+<!-- P3501437 -->
+This Agni is born from Indra. Since Dravinodasa is his son, it is established that Dravinoda means Indra.
+
+<!-- P3501438 -->
+यो अश्मनोरंतरग्निं जजान (*yo aśmanorantaragniṃ jajāna*) He who generated Agni between the two stones (Rigveda Samhita 2-6-2-3); इत्यपि निगमो भवति (*ityapi nigamo bhavati*) so also there is a Nigama passage.
+
+<!-- P3501439 -->
+The meaning is: he who generates Agni in the middle of heaven and earth is Indra. This Veda also becomes a proof on the matter stated before.
+
+<!-- P3501440 -->
+अथाप्यृतुयाजेषु द्राविणोदसाः प्रवादा भवंति (*athāpyṛtuyājeṣu drāviṇodasāḥ pravādā bhavanti*) Moreover in the Ritu-yaja offerings there are utterances containing Dravinodasa. तेषां पुनः पात्रस्येंद्रपानमिति भवति (*teṣāṃ punaḥ pātrasyendrapānamiti bhavati*) And of those, the vessel is called "Indra's drinking vessel".
+
+<!-- P3501441 -->
+He explains that there is another reason for Dravinoda meaning Indra. The mantras by which the seasons are worshipped are called Ritu-yaja. In these Ritu-yaja mantras there are utterances connected with the word Dravinodas. The vessel of the Ritu-yajas, that is, that from which they are called, is named Indra-pana; the vessel convenient for Indra to drink from is called Indra-pana. An example of this follows.
+
+<!-- P3501442 -->
+अपाद्धोत्रादुतॆ पोत्रादमत्तोतॆ नेष्ट्रादजुषातॆ प्रयो हितं (*apāddhotrādutè potrādamattotè neṣṭrādajuṣātè prayo hitaṃ*) placed for the pleasing; तुरीयं पात्रममु.क्तममर्त्यं द्रविणोदाः पिबतु द्राविणोदसः (*turīyaṃ pātramamu.ktamamartyaṃ draviṇodāḥ pibatu drāviṇodasaḥ*) From the Hotri's cup, from the Potri's cup, from the Neshtri's cup, he rejoiced, he did not enjoy; the fourth vessel, for the immortal, let Dravinoda drink from Dravinodasa. **NOTE**
+
+<!-- P3501443 -->
+(Rigveda Samhita 2-8-1-4)
+
+<!-- P3501444 -->
+13 **NOTE**
+
+<!-- P3501445 -->
+अथान्येनं सोमपानेन स्तौति (*athānyenaṃ somapānena stauti*) Moreover he praises him with the drinking of Soma.
+
+<!-- P3501446 -->
+He shows another reason for the meaning stated before. By the Ritu-yaja mantra containing the word Dravinodas they praise this Indra with the drinking of Soma.
+
+<!-- P3501447 -->
+होत्रात्सोमं द्रविणोदः पिब ऋतुभिः (*hotrātsomaṃ draviṇodaḥ piba ṛtubhiḥ*) From the Hotri's cup, O giver of wealth, drink the Soma with the seasons.
+
+<!-- P3501448 -->
+(Rigveda Samhita 2-7-1-1)
+
+<!-- P3501449 -->
+Deities other than Indra are not praised with the drinking of Soma. The Soma is prepared for Indra alone. Therefore wherever there is praise by the drinking of Soma, it is established that Indra is the deity. It is only right to give the oblation to the one for whom it is prepared.
+
+<!-- P3501450 -->
+अथाप्याह द्रविणोदाः पिबतु द्राविणोदसः (*athāpyāha draviṇodāḥ pibatu drāviṇodasaḥ*) Moreover it says: let Dravinoda drink from Dravinodasa.
+
+<!-- P3501451 -->
+(Rigveda Samhita 2-7-1-4)
+
+<!-- P3501452 -->
+He shows another reason for the meaning stated before. Since the mantra says plainly, "Let Indra, who is the Dravinodas whose son is Agni, drink this share of Soma", it is the view of Kraushtuki that Dravinoda means Indra himself. The reasons needed for this have been stated.
+
+<!-- P3501453 -->
+अयमेवाग्निर्द्रविणोदा इति शाकपूणिः (*ayamevāgnirdraviṇodā iti śākapūṇiḥ*) This very Agni is Dravinoda, says Shakapuni.
+
+<!-- P3501454 -->
+If it is asked whether, by the view of the Kraushtukis, Dravinoda means Indra himself, he explains his own opinion that it does not. The teacher Shakapuni understands thus: the Agni spoken of in the earth place is himself Dravinoda. If he were a deity of the middle place, then the utterance about Dravinodas would have had to come in connection with the middle Indra or with Parjanya, or else Dravinodas would have had to be praised through a work of the middle one. Since neither is so, Indra does not become Dravinoda.
+
+<!-- P3501455 -->
+आग्नेयेष्वेव सूक्तेषु द्राविणदोदसाः प्रवादाः भवंति (*āgneyeṣveva sūkteṣu drāviṇadodasāḥ pravādāḥ bhavanti*) In the Agni hymns alone are there utterances containing Dravinodas.
+
+<!-- P3501456 -->
+The word hi shows the sense of a reason. Because the utterances connected with Dravinodas are in the Agni hymns alone, they become epithets of Agni. Dravinodasa is praised only through the work of Agni; nowhere is he praised through a work of Indra. For all these reasons the earthly fire alone becomes Dravinodasa.
+
+<!-- P3501457 -->
+"देवा अग्निं धारयन्द्रविणोदाम् (*devā agniṃ dhārayandraviṇodām*)" The gods held Agni, the giver of wealth.
+
+<!-- P3501458 -->
+(Rigveda Samhita 1-2-3-1)
+
+<!-- P3501459 -->
+इत्यपि निगमो भवति (*ityapi nigamo bhavati*) So also there is a Nigama passage.
+
+**Progress note:** Done through PDF page 206
