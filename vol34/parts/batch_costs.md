@@ -9,3 +9,5 @@
 | windows 23-27 | agent sonnet | (pending) | |
 | windows 28-33 | agent sonnet | 195,270 tokens | no Sanskrit copies: repaired after new gate |
 | repair Sanskrit copies windows 28-33 | agent sonnet | (pending) | copies grouped at paragraph start, not interleaved |
+| repair windows 28-33 | agent sonnet | 125,144 tokens | |
+| windows 34-38 | agent sonnet | (pending) | |
