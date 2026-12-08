@@ -5473,4 +5473,161 @@ The eleven words given below are words with the sense of jvalati, shines.
 <!-- P3401763 -->
 (6) मन्दते (*mandate*) The root is मदि (*madi*) in the sense of स्तुतिमोद मद स्वप्नकांतिगतिषु (*stutimoda mada svapnakāntigatiṣu*), praise, joy, intoxication, sleep, brilliance and going. Here, as before, the sense of shining is to be stated. Because it has the marker i, the augment num has come. First conjugation, middle voice. A Vedic passage has to be sought.
 
-**Progress note:** Done through PDF page 314
+<!-- done W0068 (PDF pp. 314-320) -->
+<!-- P3401764 -->
+(7) भन्दते (*bhandate*) The root is भदि (*bhadi*) in the sense of कल्याणे सुखे च (*kalyāṇe sukhe ca*) auspiciousness and happiness; first conjugation, middle voice. As before, the sense of shining appears here. An example also has to be sought for this.
+
+<!-- P3401765 -->
+[8] रोचते (*rocate*) The root is रुच (*ruca*) in the sense of दीप्तौ (*dīptau*) shining; tenth conjugation, middle voice. It is also included in the katha group. Example: वियत् सूर्यो न रोचते बृहद्भः (*viyat sūryo na rocate bṛhadbhaḥ*) [Rigveda Samhita 5-2-11-4.]
+
+<!-- P3401766 -->
+(9) द्योतते (*dyotate*) The root is द्युत (*dyuta*) in the sense of दीप्तौ (*dīptau*) shining; first conjugation, middle voice. Example: अदिद्युतत् (*adidyutat*) (Rigveda Samhita 4-5-13-4)
+
+<!-- P3401767 -->
+(10) ज्योतते (*jyotate*) The root is युतृजुतृ (*yutṛjutṛ*) in the sense of दीप्तौ (*dīptau*) shining; first conjugation, middle voice. The letter y has come by Vedic usage. Or, by the sutra द्युतेरिसिन्नादेश्च जः (*dyuterisinnādeśca jaḥ*) (Unadi 2-103) the letter j, enjoined when the suffix isin follows, comes by the inclusive word bahula to the root dyut itself, and then the stated form results. A Vedic example has to be sought.
+
+<!-- P3401768 -->
+Some read भन्द्यते (*bhandyate*) in its place. Then the root is भदि (*bhadi*) in the sense of संवरणे (*saṃvaraṇe*) covering; tenth conjugation, active voice. By a reversal the middle voice has come here. The ti part is dropped. By the sutra छंदस्युभयथा (*chandasyubhayathā*) (Panini sutra 3-4-117) the name ardhadhatuka also applies, and so the dropping of the ti part may occur. An example has to be sought.
+
+<!-- P3401769 -->
+(11) द्युमत् (*dyumat*) द्योतते द्युत् (*dyotate dyut*) It means that which shines. Because it is read in the sampad group, the suffix kvip is added to the root dyut. That which has dyut is dyumat; because it is read in the prishodara group, the letter t is dropped. Or the root div has the senses of play and the like; here, when the sense of shining appears, the suffix vich is added. Dyotana is div. When matup is added to it, the letter v takes u by the sutra दिव उत् (*diva ut*), and then yan. It is dyumat; it means that which has light. In the Samamnaya, for whatever thing a word is the denoter, whether verb or noun, in stating it there is also stating together with another. That is, in stating verbs some nouns are stated, and in stating nouns some verbs are stated. Examples: when the root with the sense of brilliance is stated, nouns such as ushig and the rest; with roots of pervading, the word apnana; when the noun mahat is stated, the root ववक्षिथ (*vavakṣitha*); when roots with the sense of seeing are stated, nouns such as विचर्षणिरित्यादि (*vicarṣaṇirityādi*), are given. In the same way the noun dyumat is read here in the middle of the roots. Example:
+
+<!-- P3401770 -->
+द्युदममीव चातनं रक्षोहा (*dyudamamīva cātanaṃ rakṣohā*) [Rigveda Samhita 5-2-12-6]
+
+<!-- P3401771 -->
+Thus the eleven roots with the sense of blazing.
+
+<!-- P3401772 -->
+अथ ज्वलतोः नामधेयानि (*atha jvalatoḥ nāmadheyāni*) Now the names of the blazing. तावंत्येवोत्तराणि ज्वलतोः नामधेयानि नामधेयानि (*tāvantyevottarāṇi jvalatoḥ nāmadheyāni nāmadheyāni*) Just so many further names of the blazing.
+
+<!-- P3401773 -->
+Having stated the eleven roots beginning with jvalati, the author now gives below eleven words with the same sense, that is, with the sense of an adjective meaning shining.
+
+<!-- P3401774 -->
+(1) जमत् (*jamat*) (2) कल्मलीकिनम् (*kalmalīkinam*) (3) जज्जणाभवन् (*jajjaṇābhavan*) (4) मल्मलाभवन् (*malmalābhavan*) (5) अर्चिः (*arciḥ*) (6) शोचिः (*śociḥ*) (7) तपः (*tapaḥ*) (8) तेजः (*tejaḥ*) (9) हरः (*haraḥ*) (10) घृणिः (*ghṛṇiḥ*) (11) शृज्ञाणि (*śṛjñāṇi*) These are the eleven names of the blazing.
+
+<!-- P3401775 -->
+इत्येकादश ज्वलतो नामधेयानि नामधेयानि (*ityekādaśa jvalato nāmadheyāni nāmadheyāni*) Thus the eleven names of the blazing. 19
+
+<!-- P3401776 -->
+The grammatical derivation of the forms of the eleven names beginning with jvalat.
+
+<!-- P3401777 -->
+(1) जमत् (*jamat*) The eleven beginning with jamat are names of a shining (bright) thing. The root is जमु (*jamu*) in the sense of अदने (*adane*) eating; the suffix shatri. Example:
+
+<!-- P3401778 -->
+गृणाना जमदग्निना (*gṛṇānā jamadagninā*) (Rigveda Samhita 3-4-11-18)
+
+<!-- P3401779 -->
+(2) कल्मलीकिनम् (*kalmalīkinam*) From here the three words are read in the prishodara group, so the desired form results. It means those that shine. Example:
+
+<!-- P3401780 -->
+नमस्या कल्मलीकिसं नमोभिः (*namasyā kalmalīkisaṃ namobhiḥ*) (Rigveda Samhita 2-2-12-3)
+
+<!-- P3401781 -->
+(3) जंजणाभवन् (*jañjaṇābhavan*) अर्चिषा जंजणाभवन् (*arciṣā jañjaṇābhavan*) (Rigveda Samhita 6-3-30-4)
+
+<!-- P3401782 -->
+(4) मल्मलाभवन् (*malmalābhavan*) मल्मलाभवंतीत्यासादयामि (*malmalābhavantītyāsādayāmi*) I arrange it, saying: they glitter.
+
+<!-- P3401783 -->
+(5) अर्चिः (*arciḥ*) The root is अर्च (*arca*) in the sense of पूजायाम् (*pūjāyām*) worship. By the sutra अर्चिशुचिहुसृपि (*arciśucihusṛpi*) (2-101) the suffix isi is added (because they are the means of worshipping the deities). Or it means the flames of fire. Example:
+
+<!-- P3401784 -->
+अयोदंष्ट्रो अर्चिषा यातुधानान् (*ayodaṃṣṭro arciṣā yātudhānān*) (Rigveda Samhita 8-4-5-2)
+
+<!-- P3401785 -->
+(6) शोचिः (*śociḥ*) To the root shuch, which gives the sense of shining, the suffix isi is added by the preceding sutra. The light penultimate vowel of the root takes guna. It becomes the word shochis, ending in s. It means that which shines. Example:
+
+<!-- P3401786 -->
+यदस्य वातो अनुयाति शोचिः (*yadasya vāto anuyāti śociḥ*) (Rigveda Samhita 3-5-7-5)
+
+<!-- P3401787 -->
+(7) तपः (*tapaḥ*) The root is तप (*tapa*) in the sense of संतापे (*santāpe*) heating, or तप (*tapa*) in the sense of दाहे (*dāhe*) burning. The suffix asun is added. It becomes the word tapas, ending in s. It means that which burns the body and the like. Example:
+
+<!-- P3401788 -->
+परा शृणीहि तपसा यातुधानान् (*parā śṛṇīhi tapasā yātudhānān*) (Rigveda Samhita 8-4-7-4)
+
+<!-- P3401789 -->
+अग्ने यत्ते तपसेन तं प्रति तपा (*agne yatte tapasena taṃ prati tapā*) (Atharvaveda Samhita 2-19-1)
+
+<!-- P3401790 -->
+(8) तेजः (*tejaḥ*) To the root तिज (*tija*) in the sense of sharpening (becoming sharp) the suffix asun is added. With that as the cause, the light penultimate vowel of the root takes guna. The word ends in s. It means that which lessens darkness or sin. Or
+
+<!-- P3401791 -->
+--- 20 to the root तेज (*teja*) in the sense of protecting, the suffix asun is added. It means that it protects living beings by giving them light. Example:
+
+<!-- P3401792 -->
+अग्ने यत्ते तेजस्तेन (*agne yatte tejastena*) .... (Atharvaveda Samhita 2-19-5)
+
+<!-- P3401793 -->
+(9) हरः (*haraḥ*) To the root hri, in the sense of carrying, the suffix asun is added. By the sutra सार्वधा (*sārvadhā*) the r of the root takes guna. It becomes the word haras, ending in s. It means that which carries away darkness. Example:
+
+<!-- P3401794 -->
+अग्ने यत्ते हरस्तेन (*agne yatte harastena*) (Atharvaveda Samhita 2-19-3) रक्षो हरसा शृणीहि (*rakṣo harasā śṛṇīhi*) (Rigveda Samhita 8-4-7-4)
+
+<!-- P3401795 -->
+(10) घृणिः (*ghṛṇiḥ*) The root is घृ (*ghṛ*) in the sense of क्षरणदीप्त्योः (*kṣaraṇadīptyoḥ*) flowing and shining. By the sutra घृणि शृष्णिपार्ष्णि (*ghṛṇi śṛṣṇipārṣṇi*) it is irregularly formed, ending in the suffix ni. Or to the root ghrn, in the sense of shining, the suffix i is added by the sutra इगुपधात् कित् (*igupadhāt kit*) (Unadi 4-116). It means that which shines. Example:
+
+<!-- P3401796 -->
+उप छायामिव घृणीः (*upa chāyāmiva ghṛṇīḥ*) (Rigveda Samhita 8-5-28-3) आ घृणे सं सचावहै (*ā ghṛṇe saṃ sacāvahai*) (Rigveda Samhita 8-8-21-1)
+
+<!-- P3401797 -->
+घृणिः (*ghṛṇiḥ*) is read thus in some lexicons. But since in the Naigama section the Nirukta says आ घृणे (*ā ghṛṇe*) (Nirukta 5-9), this reading is not correct.
+
+<!-- P3401798 -->
+(11) शृंगाणि (*śṛṅgāṇi*) The roots are शृगि (*śṛgi*) in the sense of शब्दे (*śabde*) sound, tri in the sense of सेवायां (*sevāyāṃ*) service, and श्या (*śyā*) in the sense of हिंसायां (*hiṃsāyāṃ*) injuring; since roots have many meanings, the sense of shining must be stated here. By the sutra शृणातेर्ह्रस्वश्च (*śṛṇāterhrasvaśca*) (Unadi sutra 1-125) the words gan, kit and nut are carried over from the preceding sutra. If the root is tri, then by the inclusive word bahula the vocalization (the vowel r) and the like also come. If the suffix gas and the augment nut come, it becomes शृंगं (*śṛṅgaṃ*). Because it is kit, no guna comes. It rests on the orb of the sun and injures; in summer and the like the sun's rays injure living beings. Or the form is made of two roots: the stated form arises from the roots shya and gam by an Aunadika suffix. It means शरणाय उद्गतं शृंगम् (*śaraṇāya udgataṃ śṛṅgam*) the horn raised for protection. Because of the prishodara group, the word shiras takes the form shri, and the letter m comes in addition. Light is called shringa. By it the head comes up: people raise the head to see light, and by light the sprout comes up. Example:
+
+<!-- P3401799 -->
+यत्र गावो भूरिशृंगा आयासः (*yatra gāvo bhūriśṛṅgā āyāsaḥ*) (Rigveda Samhita 2-2-24-6) वि शृंगिणामभिन (*vi śṛṅgiṇāmabhina*) . च्छुष्णमिन्द्रः (*cchuṣṇamindraḥ*) (Rigveda Samhita 1-3-3-2)
+
+<!-- P3401800 -->
+शृंगाणि (*śṛṅgāṇi*) is said twice to show the end of the chapter. It is well known in the shastra that the end of a chapter is indicated by saying a word twice in this way. In the science of words, where a word is repeated, the second form is given the name आम्रेडित (*āmreḍita*) by the sutra तस्य परमाम्रेडितम् (*tasya paramāmreḍitam*) (Panini sutra 8-1-2). The commentators raised the doubt: what is the purpose of making a great name here? and answered thus: the great name is made to show an etymological name; आम्रेड्यते (*āmreḍyate*) means it is said over again. All such words should be understood as having an etymological name. अहोदर्शनीयः अहो दर्शनीयः (*ahodarśanīyaḥ aho darśanīyaḥ*) said twice means exceedingly beautiful.
+
+<!-- P3401801 -->
+[The first chapter is completed in the explanation of the Naighantuka section by Devarajayajvan, born in the Atri gotra.]
+
+<!-- P3401802 -->
+इति निरुक्ते द्वितीयोऽध्यायः (*iti nirukte dvitīyo 'dhyāyaḥ*) Here ends the second chapter in the Nirukta.
+
+<!-- P3401803 -->
+अथ निरुक्ते तृतीयोऽध्यायः (*atha nirukte tṛtīyo 'dhyāyaḥ*) Now the third chapter in the Nirukta.
+
+<!-- P3401804 -->
+The third chapter.
+
+<!-- P3401805 -->
+The first section.
+
+<!-- P3401806 -->
+ओं (*oṃ*) कर्मनामान्युत्तराणि षड्विंशतिः कर्म कस्मात्क्रियत इति (*karmanāmānyuttarāṇi ṣaḍviṃśatiḥ karma kasmātkriyata iti*) The next twenty-six are names of action. Why is action called karma? Because it is done. सतोऽपत्यनामान्युत्तराणि पंचदशापत्यं कस्मादपततं भवति नानेन पततीति वा (*sato 'patyanāmānyuttarāṇi pañcadaśāpatyaṃ kasmādapatataṃ bhavati nānena patatīti vā*) The next fifteen are names of offspring. Why is offspring called apatya? Because it does not fall, or because the parent does not fall by it. तद्यथा जनयितुः प्रज्ञैवमर्थीये ऋचा उदाहरिष्यामः (*tadyathā janayituḥ prajñaivamarthīye ṛcā udāhariṣyāmaḥ*) As, for example, the intelligence of the begetter; of this kind of sense we shall give the verses as examples. (1)
+
+<!-- P3401807 -->
+The twenty-six names indicated below are all names of action, that is, names of deeds (works). As to how this name came to the word karma: the word कर्म (*karma*) is derived from the root kr, in the sense of doing. Since this root has the meaning to do, the word karma means doing, the work that is done. Therefore, because work or an action is done, it has come to be called karma.
+
+<!-- P3401808 -->
+(1) अपः (*apaḥ*) (2) अप्नः (*apnaḥ*) (3) दंसः (*daṃsaḥ*) (4) वेषः (*veṣaḥ*) (5) वेपः (*vepaḥ*) (6) विष्विवे (*viṣvive*) (7) व्रतम् (*vratam*) (8) कर्वरम् (*karvaram*) (9) शक्म (*śakma*) (10) क्रतुः (*kratuḥ*) (11) करुणम् (*karuṇam*) (12) करणानि (*karaṇāni*) (13) करांसि (*karāṃsi*) (14) करंती (*karantī*) (15) करिक्रत् (*karikrat*) (16) चक्रत् (*cakrat*) (17) कर्त्वम् (*kartvam*) (18) कर्तोः (*kartoḥ*) (19) कर्तवै (*kartavai*) (20) कृत्वी (*kṛtvī*) (21) धीः (*dhīḥ*) (22) शची (*śacī*) (23) शमी (*śamī*) (24) शिमी (*śimī*) (25) शक्तिः (*śaktiḥ*) (26) शिल्पम् (*śilpam*) These are the twenty-six names of action.
+
+<!-- P3401809 -->
+इति षड्विंशतिः कर्मनामानि (*iti ṣaḍviṃśatiḥ karmanāmāni*) Thus the twenty-six names of action. 1
+
+<!-- P3401810 -->
+कर्मनामान्युत्तराणि (*karmanāmānyuttarāṇi*) (Nirukta 3-1) Here is Skandasvamin's commentary: since the act of blazing was stated before, he now states the twenty-six names of karma (action), which is related to an act. अपः (*apaḥ*) and so on. क्रियते इति कर्म (*kriyate iti karma*) Karma is that which is done. These are general names stated without a particular support; from the sense of the sentence it should be understood that they are special names for actions.
+
+<!-- P3401811 -->
+(1) अपः (*apaḥ*) (2) अप्नः (*apnaḥ*) The root is आपलृ (*āpalṛ*) in the sense of व्याप्तौ (*vyāptau*) pervading. By the sutra आपः कर्माख्यायां ह्रस्वो नुट् च वा (*āpaḥ karmākhyāyāṃ hrasvo nuṭ ca vā*) (Unadi 4-202), when the sense of karma appears, the suffix asun is added, the root is shortened, and the augment sud comes optionally. It becomes the word apas, ending in s. When the augment sud comes, it becomes apnas. It reaches the one who does the work of weapons and the like; or it means that it reaches those actions by the rise of their fruit. Examples: इंद्रं सोमेभिक्षदजो मो अस्तु (*indraṃ somebhikṣadajo mo astu*) (Rigveda Samhita 3-6-14-5); ते सौभगं वीरवद्गोमदस्माः (*te saubhagaṃ vīravadgomadasmāḥ*) (Rigveda Samhita 7-8-11-3)
+
+<!-- P3401812 -->
+(4) दंसः (*daṃsaḥ*) The root is दंश (*daṃśa*) in the sense of दःसनदर्शनयोः (*daḥsanadarśanayoḥ*). The suffix asun is added. Because the root has the marker i, the augment num comes. It becomes the word damsas, ending in s. Karma is giving, or killing. Or the suffix asun is joined to the root dansh, meaning release. It frees a person, or it comes to be for the liberation of one attached to worldly life. Example: दस्मस्य चारुतममस्ति दंसः (*dasmasya cārutamamasti daṃsaḥ*) (Rigveda Samhita 1 5 3 3)
+
+<!-- P3401813 -->
+(4) वेसः (*vesaḥ*) The root is विष्ल् (*viṣl*) in the sense of व्याप्तौ (*vyāptau*) pervading. By the sutra नादिघृतु (*nādighṛtu*) the suffix as is added. With that as the cause, guna comes to the penultimate vowel of the root. वेस (*vesa*) becomes a word ending in a. It pervades its own duty and spreads; or, in the root विषल् (*viṣal*), meaning corrupted, because it goes, it makes a person experience his own fruit through his own action. Example: कर्मणे वां वेषाय (*karmaṇe vāṃ veṣāya*) (Yu. Va. Sam. 1-7)
+
+<!-- P3401814 -->
+(5) वेपः (*vepaḥ*) The root is वेपृ (*vepṛ*) in the sense of कंपने (*kampane*) trembling. The suffix asun is added. In Madhava's view, asun is added to the root विपि (*vipi*), meaning impelling, and guna comes to the light penultimate vowel. It means that the workers are engaged in these. Example: स्वं वेपसा तुविजात स्तवानः (*svaṃ vepasā tuvijāta stavānaḥ*) (Rigveda Samhita 3-5-10-3)
+
+<!-- P3401815 -->
+(6) विष्ट्वे (*viṣṭve*) To the root विषल् (*viṣal*), meaning pervading, the suffix kvin enjoined by the sutra इण् सिञ् जी (*iṇ siñ jī*) क्विन् (*kvin*) (Unadi 3-35) is added; it comes by the inclusive word bahula. In the feminine, jip. The meaning should be understood as for vesha. It is said so because it is stated in the feminine in the text. Examples: विष्ट्वे शमीभिः सुकृतः सुकृत्यया (*viṣṭve śamībhiḥ sukṛtaḥ sukṛtyayā*) (Rigveda Samhita 3-7-8-3); विष्ट्वे शमी शरणश्रेष पाळुः (*viṣṭve śamī śaraṇaśreṣa pāḷuḥ*) (Rigveda Samhita 1-2-30-7). It should be understood that शमी (*śamī*) means कर्मणा (*karmaṇā*), by action.
+
+**Progress note:** Done through PDF page 320
