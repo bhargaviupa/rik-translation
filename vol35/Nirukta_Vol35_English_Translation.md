@@ -3404,4 +3404,128 @@ Having explained the derivation of the word Agni in the earlier section, the aut
 <!-- P3501125 -->
 होतारं ह्वातारं (*hotāraṃ hvātāraṃ*) Hotar means the caller; जुहोतेर्होतेत्यौर्णवाभः (*juhoterhotetyaurṇavābhaḥ*) Aurnavabha says that hotar is from the root hu, to offer; रत्नधातमं रमणीयानां धनानां दातृतमंतस्यैषापरा भवति॥ (*ratnadhātamaṃ ramaṇīyānāṃ dhanānāṃ dātṛtamantasyaiṣāparā bhavati‖*) ratnadhatama is the greatest giver of delightful riches; of him is this verse.
 
-**Progress note:** Done through PDF page 144
+<!-- done W0030 (PDF pp. 144-149) -->
+<!-- P3501126 -->
+अग्निमीळे (*agnimīḷe*) - the meaning is: I beg the deity Agni. Acharya Sayana has explained the meaning as: I praise. But the Nirukta author, for the root ila, does not give the sense of praise but gives the sense of begging. Since it is required that a root be indicated with the affix ik or shtip, the root ila is indicated with the affix ik as ईळि (*īḷi*). The root ila is adhyeshana-karma, that is, it has the sense of begging. The author of the Amara has included the word abhyeshana among the synonyms of begging: सनि-स्वध्येषणा याच्ञा (*sani-svadhyeṣaṇā yācñā*). Or, since the meaning is: I worship Agni, the sense of worship must be given to the root ila. The word पुरोहित (*purohita*) was explained earlier (Niru. 1-22). The word yajna too has been explained (Niru. 3-19) as प्रख्यातं यजतिकर्मा (*prakhyātaṃ yajatikarmā*). He now explains the various senses of the word deva. Because he gives, he becomes deva. To those who praise him he gives wealth. Because he has the function of shining, he is a god. Being full of light, he illumines all substances; or, because he has the act of illuminating, the god, being of the nature of light, is himself bright and also makes everything shine. Or he is called deva because he is distinguished by a place in the heavenly region. This is said relying on another view. Since the Nirukta authors have said that his place is the earth, to say that his place is heaven would be contradictory. Or heaven is the place of both Indra and Agni. For since the heavenly place is stated for deities in general, there is no contradiction. But each one's place is fixed by his rights in rites. For Agni, heaven as a place is stated through the status of deities in general and the earth through his rights in rites, so there is no room for any contradiction. The explanation of होतारं (*hotāraṃ*) is ह्वातारं (*hvātāraṃ*). The meaning is: one who calls the gods.
+
+<!-- P3501127 -->
+The great sages called Urnavabha say that this word hotri is formed from the root हु-दाददनयोः (*hu-dādadanayoḥ*). The meaning is: one who gives oblations to the gods. रत्नधातमं (*ratnadhātamaṃ*): the meaning is: one who gives abundantly delightful wealth. In the same way one should understand that there is another verse, in the same samhita, that praises that very Agni. From this sentence, wherever the deeds of a single deity are described from now on, it should be understood as an example of the principal praise of that deity.
+
+<!-- P3501128 -->
+Thus in the Nirukta commentary of the Sayana commentary, the fifteenth section in the seventh chapter is concluded.
+
+<!-- P3501129 -->
+Now the sixteenth section (khanda)
+
+<!-- P3501130 -->
+The sixteenth section
+
+<!-- P3501131 -->
+अग्निः पूर्वेभिर्ऋषिभिरीड्यो नूतनैरुत । स देवा एह वक्षति ॥ (*agniḥ pūrvebhirṛṣibhirīḍyo nūtanairuta | sa devā eha vakṣati ‖*) Agni, to be praised by the ancient sages and by the new, may he bring the gods here. (Rigveda Samhita 1-1-2) अग्निर्यः पूर्वैर्ऋषिभिरीळितव्यो वंदितव्योऽस्माभिश्च नवतरैः स देवानिहावहत्विति (*agniryaḥ pūrvairṛṣibhirīḷitavyo vanditavyo 'smābhiśca navataraiḥ sa devānihāvahatviti*) Agni, who is to be praised and honoured by the ancient sages and by us, the newer ones, may he bring the gods here. स न मन्येतायमेवाग्निरित्यस्यैते उत्तरे ज्योतिषी अग्नी उच्येते ततो नु मध्यमः ॥ (*sa na manyetāyamevāgnirityasyaite uttare jyotiṣī agnī ucyete tato nu madhyamaḥ ‖*) He should not think: this alone is Agni; these two later lights are also called Agni, and then the middle one. (16)
+
+<!-- P3501132 -->
+अग्निः पूर्वेभिर्ऋषिभिरीड्यो नूतनैरुत । स देवा एह वक्षति ॥ (*agniḥ pūrvebhirṛṣibhirīḍyo nūtanairuta | sa devā eha vakṣati ‖*) Agni, to be praised by the ancient sages and by the new, may he bring the gods here.
+
+<!-- P3501133 -->
+(Rigveda Samhita 1-1-2)
+
+<!-- P3501134 -->
+He quotes the second verse that states the principal praise of the deity Agni.
+
+<!-- P3501135 -->
+अग्निर्यः पूर्वैर्ऋषिभिरीडितव्यो वंदितव्योऽभिश्च नवतरैः स देवानिहावहत्विति ॥ (*agniryaḥ pūrvairṛṣibhirīḍitavyo vanditavyo 'bhiśca navataraiḥ sa devānihāvahatviti ‖*) Agni, who is to be praised and honoured by the ancient sages and by the newer ones, may he bring the gods here.
+
+<!-- P3501136 -->
+The Agni who is saluted and worshipped by the ancient sages such as Bhrigu, and who is also worshipped by us of the present time: may such an Agni bring the other deities to our sacrifice. Because the word tat follows, the word yat is supplied. The words yat and tat always have a fixed connection.
+
+<!-- P3501137 -->
+स न मन्येतायमेवाग्निरिति । (*sa na manyetāyamevāgniriti |*) He should not think: this alone is Agni. अप्येते उत्तरे ज्योतिषी अग्नी उच्येते ततो नु मध्यमः ॥ (*apyete uttare jyotiṣī agnī ucyete tato nu madhyamaḥ ‖*) These two later lights are also called Agni, and then the middle one.
+
+<!-- P3501138 -->
+Having spoken of Agni as the earthly light through the two verses stated above, he objects to the claim that Agni has the earth as his place, saying that the light of the middle and highest places too must be called by the word Agni. The word sah means the pupil. He should not understand that Agni means only the earth-place one. The earthly light alone is not what the word Agni denotes. The lights in the atmosphere and the heavenly region too are denoted by the word Agni. Just as the earthly light has the name Agni, so the light in the middle and highest places also has the name Agni. One may doubt whether, if it is said thus, confusion does not arise. But there is no room for that doubt here. The power of denotation is of two kinds, secondary and primary. The secondary, that is, through a common quality, a word may be in another thing as well as in its own sense. सिंहे (*siṃhe*) माणवक (*māṇavaka*) : by qualities such as cruelty the word lion indicates a boy. In the same way here, although the word Agni primarily denotes the light of the earth-place, it may by the secondary sense denote the light of the middle and highest places.
+
+<!-- P3501139 -->
+Thus in the Nirukta commentary composed by the sage Yaska, the sixteenth section in the seventh chapter is finished.
+
+<!-- P3501140 -->
+Now the seventeenth section (khanda)
+
+<!-- P3501141 -->
+The seventeenth section
+
+<!-- P3501142 -->
+अभि प्रवंत समनेव योषाः कल्याण्यः । (*abhi pravanta samaneva yoṣāḥ kalyāṇyaḥ |*) They flow towards him like like-minded women, fair, स्मयमानासो अग्निम् । (*smayamānāso agnim |*) smiling, towards Agni. घृतस्य धाराः समिधो नसंत ता जुषाणो हर्यति जातवेदाः ॥ (*ghṛtasya dhārāḥ samidho nasanta tā juṣāṇo haryati jātavedāḥ ‖*) The streams of ghee approach the fuel; Jatavedas, enjoying them, desires them. (Ri-Su-4-58-8) अभिनमंत समनस इव योषाः समननं समननाद्वा संमाननाद्वा कल्याण्यः स्मयमानासो अग्निमित्यापमिकं घृतस्य धारा उदकस्य धाराः समिधो नसंत नसतिताप्शोतिकर्मा वा नसतिकर्मा वा । (*abhinamanta samanasa iva yoṣāḥ samananaṃ samananādvā saṃmānanādvā kalyāṇyaḥ smayamānāso agnimityāpamikaṃ ghṛtasya dhārā udakasya dhārāḥ samidho nasanta nasatitāpśotikarmā vā nasatikarmā vā |*) They bow like like-minded women; samanam is from sameness of mind or from honouring; fair, smiling towards Agni is a comparison; the streams of ghee are streams of water; they approach the fuel; nasati is an act of reaching or an act of bending. ता जुषाणो हर्यति जातवेदाः । (*tā juṣāṇo haryati jātavedāḥ |*) Jatavedas, enjoying them, desires them. हर्यतिः प्रेप्साकर्मा विहर्यतीति । (*haryatiḥ prepsākarmā viharyatīti |*) The root hary is an act of wishing to obtain; so he desires. समुद्रादूर्मिर्मधुमा उदारदित्यादित्य मुक्तं मन्यंते समुद्राद्ध्येषोऽद्भ्य उदेतीति च ब्राह्मणमथापि ब्राह्मणं भवत्यग्निः सर्वा देवता इति तस्योत्तरा भूयसे निर्वचनायु ॥ (*samudrādūrmirmadhumā udāradityāditya muktaṃ manyante samudrāddhyeṣo 'dbhya udetīti ca brāhmaṇamathāpi brāhmaṇaṃ bhavatyagniḥ sarvā devatā iti tasyottarā bhūyase nirvacanāyu ‖*) The wave full of sweetness rose from the sea: they consider this to be said of the sun; and the Brahmana says: this one rises from the sea out of the waters; and further there is a Brahmana: Agni is all the deities; the next verse is for a fuller explanation of him. (17)
+
+<!-- P3501143 -->
+अभि प्रवंत समनेव योषाः कल्याण्यः । स्मयमानासो अग्निम् ॥ घृतस्य धाराः समिधो नसंत ता जुषाणो हर्यति जातवेदाः ॥ (*abhi pravanta samaneva yoṣāḥ kalyāṇyaḥ | smayamānāso agnim ‖ ghṛtasya dhārāḥ samidho nasanta tā juṣāṇo haryati jātavedāḥ ‖*) They flow towards him like like-minded women, fair, smiling towards Agni. The streams of ghee approach the fuel; Jatavedas, enjoying them, desires them.
+
+<!-- P3501144 -->
+(Rigveda Samhita 3-8-11)
+
+<!-- P3501145 -->
+By reason of the word ayuya-karma-yoga **NOTE** Agni himself is the middle place. He shows an example for the highest-place light.
+
+<!-- P3501146 -->
+अभिनमंत समनस इव योषाः । (*abhinamanta samanasa iva yoṣāḥ |*) They bow like like-minded women. समननाद्वा (*samananādvā*) From sameness of mind, or संमाननाद्वा । (*saṃmānanādvā |*) from honouring. कल्याण्यः स्मयमानासो अग्निमित्यापमिकम् । (*kalyāṇyaḥ smayamānāso agnimityāpamikam |*) Fair, smiling towards Agni is a comparison. घृतस्य धाराः । (*ghṛtasya dhārāḥ |*) The streams of ghee. उदकस्य धाराः । (*udakasya dhārāḥ |*) The streams of water. समिधो नसंत । (*samidho nasanta |*) They approach the fuel. नसतिराप्शोतिकर्मा वा नमतिकर्मा वा । (*nasatirāpśotikarmā vā namatikarmā vā |*) The root nas is an act of reaching or an act of bending. ता जुषाणो हर्यति जातवेदाः । (*tā juṣāṇo haryati jātavedāḥ |*) Jatavedas, enjoying them, desires them. हर्यतिः प्रेप्साकर्मा (*haryatiḥ prepsākarmā*) The root hary is an act of wishing to obtain; विहयतीति ॥ (*vihayatīti ‖*) so he desires.
+
+<!-- P3501147 -->
+He explains the meaning of the mantra. The streams of water bend towards the lightning fire of the middle place, in the way that women of one mind towards one husband, endowed with qualities such as beauty and youth and with a gentle smile, come near their husband for an embrace and show it by bowing and the like. And the streams of water, making that fire shine, spread all around. That lightning fire of the middle place too, being pleased, desires them again and again. In समनसः (*samanasaḥ*) he shows that two kinds of meaning are possible. समननात् (*samananāt*) is a word formed from the root an, meaning breath. संमाननात् (*saṃmānanāt*): the purport is that it is formed from the root man, meaning knowing. To indicate the comparison it says कल्याण्यः स्मयमानासः योषाः (*kalyāṇyaḥ smayamānāsaḥ yoṣāḥ*); if the earthly fire were meant here, the relation of comparison and compared would not be fitting. Therefore the word ghrita must be taken to mean water. They say that घृतं मधु (*ghṛtaṃ madhu*) (Nigha. 1-12) is among the names of water. The root nas means reaching, or bending. The root hary has the sense प्रेप्सा (*prepsā*), that is, the wish to obtain. Here, since by its capacity the word Agni indicates only the lightning fire of the middle place, one should not understand that Agni has the earth alone as his place.
+
+<!-- P3501148 -->
+समुद्रादूर्मिर्मधुमा उदारत् ॥ (*samudrādūrmirmadhumā udārat ‖*) The wave full of sweetness rose from the sea.
+
+<!-- P3501149 -->
+(Rigveda Samhita 3-8-10)
+
+<!-- P3501150 -->
+इत्यादित्यमुक्तं मन्यंते (*ityādityamuktaṃ manyante*) They consider this to be said of the sun, समुद्राद्ध्येषोऽद्भ्य उदेति इति च ब्राह्मणम् ॥ (*samudrāddhyeṣo 'dbhya udeti iti ca brāhmaṇam ‖*) and the Brahmana says: this one rises from the sea out of the waters.
+
+<!-- P3501151 -->
+He quotes this to show that the light of the highest place (the heavenly region) too is denoted by the word Agni.
+
+<!-- P3501152 -->
+उपांशुना समुमृतत्वमानट् ॥ (*upāṃśunā samumṛtatvamānaṭ ‖*) Through the whisper he attained immortality. घृतस्य नाम गुह्यं यदस्ति जिह्वा देवानाममृतस्य नाभिः ॥ (*ghṛtasya nāma guhyaṃ yadasti jihvā devānāmamṛtasya nābhiḥ ‖*) The secret name of ghee, which is the tongue of the gods, the navel of immortality.
+
+<!-- P3501153 -->
+**NOTE** Although the word Agni is not found here, so that it cannot be an example, if the word Agni had been seen, one could have said that it denotes the light of the sun. Even so, the Nirukta author maintains that this speaks of the sun himself in the form of Agni. In support of this he quotes a Brahmana sentence. The meaning is that this Agni in the form of the sun rises, born from the sea, from the water. Since the earthly fire is of the opposite kind, its rising from the sea is incongruous, and so it must be said that the sun is Agni.
+
+<!-- P3501154 -->
+अथापि ब्राह्मणं भवति अग्निः सर्वा देवताः इति । (*athāpi brāhmaṇaṃ bhavati agniḥ sarvā devatāḥ iti |*) And further there is a Brahmana: Agni is all the deities. तस्य उत्तरा भूयसे निर्वचनाय ॥ (*tasya uttarā bhūyase nirvacanāya ‖*) The next verse is for a fuller explanation of him.
+
+<!-- P3501155 -->
+To establish firmly that the sun is Agni, he shows the authority of a Brahmana sentence. The purport of the Brahmana is that all deities are denoted by the word Agni. The rik mantra stated next gives support to this meaning stated in the Brahmana.
+
+<!-- P3501156 -->
+अभि प्रवंत समनेव योषाः कल्याण्यः स्मयमानो अग्निं । (*abhi pravanta samaneva yoṣāḥ kalyāṇyaḥ smayamāno agniṃ |*) They flow towards him like like-minded women, fair, smiling, towards Agni. घृतस्य धाराः समिधो नसंत ता जुषाणोऽहर्यति जातवेदाः ॥ (*ghṛtasya dhārāḥ samidho nasanta tā juṣāṇo 'haryati jātavedāḥ ‖*) The streams of ghee approach the fuel; Jatavedas, enjoying them, desires them.
+
+<!-- P3501157 -->
+(Rigveda Samhita 4-58-8)
+
+<!-- P3501158 -->
+Its meaning is this.
+
+<!-- P3501159 -->
+Just as wives of auspicious form, smiling and of corresponding mind embrace their husbands, so the streams of ghee gather as if embracing Agni. They spread, making Agni blaze. Agni, in the form of Jatavedas, enjoys the streams and accepts them.
+
+<!-- P3501160 -->
+Yaska has given the explanation of this verse.
+
+<!-- P3501161 -->
+अभिनमंतॆ समनस इव योषा । (*abhinamantè samanasa iva yoṣā |*) They bow like like-minded women. समनं समननाद्वा संमानसाद्वा । (*samanaṃ samananādvā saṃmānasādvā |*) Samanam is from sameness of mind or from honouring. कल्याण्यः स्मयमानासो अग्निमित्यापमिकं । (*kalyāṇyaḥ smayamānāso agnimityāpamikaṃ |*) Fair, smiling towards Agni is a comparison. घृतस्य धारा उदकस्य धाराः समिधो नसंतॆ । (*ghṛtasya dhārā udakasya dhārāḥ samidho nasantè |*) The streams of ghee are streams of water; they approach the fuel. नसतिराप्लोतिकर्मा वा समतिकर्मा वा । (*nasatirāplotikarmā vā samatikarmā vā |*) The root nas is an act of reaching or an act of equalling. ता जुषाणो हर्यति जातवेदाः । (*tā juṣāṇo haryati jātavedāḥ |*) Jatavedas, enjoying them, desires them. हर्यतिः प्रेप्साकर्मा निहर्यतीति ॥ (*haryatiḥ prepsākarmā niharyatīti ‖*) The root hary is an act of wishing to obtain; so he desires.
+
+<!-- P3501162 -->
+(Ni. 7-17)
+
+<!-- P3501163 -->
+If one man has many wives, all of them show a like mind (love) towards their one husband. The word समनं (*samanaṃ*) means those of one kind of mind. For all of them, living in one place, breathe (through inhalation and exhalation) the air that is in one place, or all of them think in one way (about their one husband). That is, the meaning is that just as many women whose minds are fixed on one man behave, so कल्याण्यः (*kalyāṇyaḥ*) means those endowed with beauty and youth, those having good qualities; स्मयमानासः (*smayamānāsaḥ*) means those having a gentle smile. Here a comparison is suggested in regard to Agni. Just as the many wives of one man are of one mind about their husband, and, endowed with beauty and youth, having good qualities and a gentle smile (those accompanied by a smile), approach their lord and husband humbly, so the streams of water in the atmosphere come down and approach the lightning fire (or the streams of ghee, at the time of the offering, the earthly fire or sacrificial fire), and become one with that fire. The root नसति (*nasati*) has the sense of reaching or bending. The fire (the lightning fire of the middle place, or the earthly fire), served by these streams of water or streams of ghee, obtains joy (satisfaction). The root हर्यति (*haryati*) means desiring to obtain again and again. The idea is that Agni desires the streams of ghee over and over.
+
+<!-- P3501164 -->
+समुद्रादूर्मिर्मधुमा उदारदुषांशुना समुमृकत्व मानट्॥ (*samudrādūrmirmadhumā udāraduṣāṃśunā samumṛkatva mānaṭ‖*) The wave full of sweetness rose from the sea; through the whisper he attained immortality. घृतस्य नाम गुह्यं यदस्ति जिह्वा देवासाममृतस्य नाभिः ॥ (*ghṛtasya nāma guhyaṃ yadasti jihvā devāsāmamṛtasya nābhiḥ ‖*) The secret name of ghee, which is the tongue of the gods, the navel of immortality.
+
+<!-- P3501165 -->
+Its meaning is this.
+
+<!-- P3501166 -->
+From the atmospheric fire, masses of sweet fruits (waters) arise one after another like waves. Man obtains freedom from death through the ray of the sun. Whatever secret name the shining ghrita principle has, that same is the tongue of the gods and the navel of immortality.
+
+**Progress note:** Done through PDF page 149
