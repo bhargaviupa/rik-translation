@@ -29,3 +29,5 @@
 | windows 94-98 | agent sonnet | (pending) | |
 | windows 94-98 | agent sonnet | 270,911 tokens | |
 | windows 99-103 | agent sonnet | (pending) | |
+| windows 99-103 | agent sonnet | 227,047 tokens | |
+| windows 104-108 | agent sonnet | (pending) | |
