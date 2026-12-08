@@ -736,4 +736,116 @@ Hearing the reply of Vavata thus given, the gods thought: "This Vavata has done 
 <!-- P3500243 -->
 Since the gods thus arranged for Vavata the connection with this verse (यद्वावान (*yadvāvāna*), Rigveda Samhita 10-39-6) in the nishkevalya shastra mantra, this verse is called the धाय्यामंत्र (*dhāyyāmantra*) (dhayya mantra, a supplementary verse) in the nishkevalya shastra mantra. **NOTE**
 
-**Progress note:** Done through PDF page 37
+<!-- done W0008 (PDF pp. 37-41) -->
+<!-- P3500244 -->
+सेना वा इंद्रस्य प्रियो जाया वावाता प्रासहा नाम को नाम प्रजापतिः श्वशुरस्तदास्य कामे सेना जयेत् (*senā vā indrasya priyo jāyā vāvātā prāsahā nāma ko nāma prajāpatiḥ śvaśurastadāsya kāme senā jayet*) The army is Indra's beloved wife, Vavata, named Prasaha; Prajapati, "Ka by name", is her father-in-law; when one wishes that his army should conquer, तस्या अर्धास्तिष्ठंस्तृणमुभयतः परिच्छिद्येतरां सेनामभ्यस्येत्प्रसहे कस्त्वा पश्यतीति (*tasyā ardhāstiṣṭhaṃstṛṇamubhayataḥ paricchidyetarāṃ senāmabhyasyetprasahe kastvā paśyatīti*) standing in front of his army, he should cut a blade of grass at both ends and cast it towards the other army, saying "Prasaha, Ka sees you." तद्यथैवादः स्नुषा श्वशुराल्लज्जमाना निली-यमानैत्येवमेव सा सेना भज्यमाना निलीयमानैति (*tadyathaivādaḥ snuṣā śvaśurāllajjamānā nilī-yamānaityevameva sā senā bhajyamānā nilīyamānaiti*) Just as a daughter-in-law, ashamed before her father-in-law, goes away hiding herself, so that army, being broken, goes away hiding itself, यत्रैवं विद्वांस्तृणमुभयतः परिच्छिद्येतरां सेनामभ्यस्यति प्रासहे कस्त्वापत्यतीति (*yatraivaṃ vidvāṃstṛṇamubhayataḥ paricchidyetarāṃ senāmabhyasyati prāsahe kastvāpatyatīti*) where one who knows this cuts a blade of grass at both ends and casts it at the other army, saying "Prasaha, Ka sees you."
+
+<!-- P3500245 -->
+The praise of Vavata, Indra's wife, who spoke this dhayya mantra, is given here in somewhat greater detail. It was said earlier that Vavata was Indra's beloved wife and that her name was Prasaha. In worldly usage it is said that this Vavata or Prasaha is present in the form of the army made ready for battle, because Indra's wife is the deity presiding over the army. In the Veda too it is said, इंद्राणी वै सेनायै देवता (*indrāṇī vai senāyai devatā*) (Indrani is the deity of the army). And since it says को नाम (*ko nāma*) ("who am I"), it has been explained earlier that Prajapati is denoted by the word ka. That Prajapati is the father-in-law of Indra's wife. That Indra is the son of Prajapati is said in the Veda itself: प्रजापतिरिंद्रमसृजतानुजावरं देवानां (*prajāpatirindramasṛjatānujāvaraṃ devānāṃ*) (Prajapati created Indra, the younger-born among the gods). This being so, in worldly practice a man eager for battle, if he wishes his army to win, must then perform one act. When the two armies stand facing each other ready to fight, that man must go beyond his own army, that is, go a little forward from the middle of the army, stand on the ground, take a blade of grass, cut off its root and its tip, and cast the remaining middle part towards the enemy army (in front), as one hurls an arrow. While casting thus, he must throw the blade of grass with the mantra प्रासहे कस्त्वा पश्यति (*prāsahe kastvā paśyati*): "O wife of Indra, named Prasaha, Prajapati, denoted by the word ka, who is your father-in-law, is looking at you with his eyes." If the blade of grass is thrown in this way with this mantra, defeat comes to the enemy army. This is made clear by an illustration. In worldly life, in the house of a householder who is a great man and firm in the customs of his forefathers, when a young daughter-in-law sees her father-in-law, she is shy, arranges the end of her sari, draws in her hands and other limbs, and goes slowly into the inner part of the house. In the same way, through the casting of the blade of grass with the mantra, defeat comes to the enemy army, and crossing mountains, forests and rivers it withdraws and flees to its own country. Leaving this matter here as incidental, the author now expands the matter in hand--
+
+<!-- P3500246 -->
+तानिंद्र उवाचापि वोःत्मास्त्विति (*tānindra uvācāpi voḥtmāstviti*) Indra said to them, "Let it be yours too." **NOTE** ते देवा अब्रुवन्निराड्याज्यास्तु निष्केवल्यस्य (*te devā abruvannirāḍyājyāstu niṣkevalyasya*) The gods said, "Let the yajya verse of the nishkevalya be in the virat metre," यो त्रयस्त्रिंसपक्षरा त्रयस्त्रिंशष्टै देवा अष्टौ वसव एकादश रुद्रा द्वादशादित्याः प्रजाप तिश्च वषट्कारश्च (*yo trayastriṃsapakṣarā trayastriṃśaṣṭai devā aṣṭau vasava ekādaśa rudrā dvādaśādityāḥ prajāpa tiśca vaṣaṭkāraśca*) which has thirty-three syllables; the gods are thirty-three: eight Vasus, eleven Rudras, twelve Adityas, Prajapati and the vashat call. देवता अक्षरभाजः करोत्यक्षरमुक्षरमेवतद्देवता अनुप्रपिबंति देवपात्रेणैव तद्देवतास्तृप्यंति (*devatā akṣarabhājaḥ karotyakṣaramukṣaramevataddevatā anuprapibanti devapātreṇaiva taddevatāstṛpyanti*) He makes the deities sharers by syllable; the deities drink after it syllable by syllable; by the vessel of the gods the deities are satisfied.
+
+<!-- P3500247 -->
+Hearing Vavata's words (her reply), the gods went to Indra, and Indra said to them, "O gods, as you wish, a share in the sacrifice has been given to you in the nishkevalya shastra." Hearing that, the gods said: "We (the gods) are thirty-three. How? Eight Vasus, eleven Rudras, twelve Adityas, together with one Prajapati and one vashat call: thirty-three deities in all. Therefore with a yajya mantra of the metre called virat, which has thirty-three syllables, that is--
+
+<!-- P3500248 -->
+पिबा सोममिंद्र मंदतु त्वा यं ते सुषाव हर्यश्वाद्रिः (*pibā somamindra mandatu tvā yaṃ te suṣāva haryaśvādriḥ*) Drink the soma, O Indra; may it delight you, which the pressing stone, O lord of bay horses, has pressed for you; सोतुर्बाहुभ्यां सुयतो नार्वा (*soturbāhubhyāṃ suyato nārvā*) well held by the arms of the presser, like a horse.
+
+<!-- P3500249 -->
+with this yajya mantra," they prayed to Indra that the drinking of soma be arranged. In this yajya mantra there should be thirty-three syllables. But it is not so; there are only twenty-nine syllables. Yet by the method of combining syllables, even though the syllables are fewer, it must be reckoned that there are thirty-three syllables in all. In this way the thirty-three syllables of the yajya mantra, each syllable being as it were one deity, will satisfy the thirty-three deities. The harm that comes if the offering of the yajya is made with a mantra of another metre, departing from this method, is now explained.
+
+<!-- P3500250 -->
+यं कामयेतानायतवान् स्यादित्यविराजास्य यजेद्गायत्र्यै वा त्रिष्टुभा वान्येन वा छंदसा वषट्कुर्यावनायतनवंतमेवैनं तत्करोति (*yaṃ kāmayetānāyatavān syādityavirājāsya yajedgāyatryai vā triṣṭubhā vānyena vā chandasā vaṣaṭkuryāvanāyatanavantamevainaṃ tatkaroti*) If one wishes of someone that he should be without a house, he should offer for him not with the virat but with the gayatri, the trishtubh or another metre, and make the vashat call; he thus makes him houseless. यं कामयेतन-वान् स्यादिति विराजास्य यजेत्पिबा सोममिंद्र मंदतु त्वेत्येतयोयतनवंत-मेवैनं तत्करोति (*yaṃ kāmayetana-vān syāditi virājāsya yajetpibā somamindra mandatu tvetyetayoyatanavanta-mevainaṃ tatkaroti*) If one wishes of someone that he should have a house, he should offer for him with the virat, with "Drink the soma, O Indra, may it delight you"; he thus makes him possessed of a house.
+
+<!-- P3500251 -->
+(Aitareya Brahmana 13-22)
+
+<!-- P3500252 -->
+If the hotri priest wishes that the houses and other possessions of the sacrificer should be destroyed, then he should not recite the yajya mantra of the nishkevalya shastra in a verse of the virat metre, but make the offering reciting mantras of the gayatri, trishtubh or another metre. If he does so, the dwellings, houses and so on of the sacrificer are destroyed. Therefore, if he wishes that the sacrificer's house-wealth should be lasting, the hotri should perform the yajya offering with the mantra of the virat metre, पिबा सोममिंद्र (*pibā somamindra*) (Rigveda Samhita 7-22-1). If he does so, prosperity of houses and dwellings comes to the sacrificer.
+
+<!-- P3500253 -->
+The reason why Indra got the name Marutvan
+
+<!-- P3500254 -->
+The constant companionship between Indra and the Maruts, the relation of king and subjects between them, the offering of oblations in sacrificial rites chiefly to Indra together with the Maruts, and the help the Maruts gave Indra when he fought with the demon Vritra, are praised in many places in the Samhitas and in the Brahmanas. An earlier story that tells how Indra joined the Maruts and kept apart from the other gods is told in the Shatapatha Brahmana.
+
+<!-- P3500255 -->
+अतिथ्येन वै देवा इष्ट्वा (*atithyena vai devā iṣṭvā*) The gods, having performed the guest-offering, तान्स्तमदविंदत्ते चतुर्धाव्यद्रवन्नोन्यस्य श्रियो तिष्ठमाना (*tānstamadavindatte caturdhāvyadravannonyasya śriyo tiṣṭhamānā*) were seized by pride, and they ran apart in four groups, each standing by the glory of another: अग्निर्वसुभिः सोमो रुद्रैर्वरुण आदित्यैरिंद्रो मरुद्भिर्बृहस्पतिर्विश्वैर्देवैः (*agnirvasubhiḥ somo rudrairvaruṇa ādityairindro marudbhirbṛhaspatirviśvairdevaiḥ*) Agni with the Vasus, Soma with the Rudras, Varuna with the Adityas, Indra with the Maruts, Brihaspati with the All-gods.
+
+<!-- P3500256 -->
+(Shatapatha Brahmana 3-4-2-1)
+
+<!-- P3500257 -->
+Formerly, when the gods performed the guest rite, discord arose among them, and, unwilling to join one another, they formed four groups and became separate. Agni joined with the Vasus, Soma with the Rudras, Varuna with the Adityas, Indra with the Maruts, and Brihaspati with the All-gods, and each made a separate group. In this story the close relation that Indra built up with the Maruts through companionship and kept with them is told. Besides this, it is said in many places that Indra is the ruler and the Maruts are the subjects. For example, in the same Shatapatha Brahmana,
+
+<!-- P3500258 -->
+क्षत्रं वा इंद्रो विशो मरुतो विशा वै क्षत्रियो बलवान् भवति (*kṣatraṃ vā indro viśo maruto viśā vai kṣatriyo balavān bhavati*) Indra is the ruling power, the Maruts are the people; through the people the ruler becomes strong.
+
+<!-- P3500259 -->
+(Shatapatha Brahmana 4-3-3-6)
+
+<!-- P3500260 -->
+Indra is a king with the splendour of the ruling class. The Maruts are his subjects. It is indicated that a king becomes strong only through the cooperation of his subjects, and that through the help of the Maruts Indra's valour grew. Because there is such a close relation and companionship, the practice of offering oblations addressed to Indra and the Maruts together is found in the sacred texts. And
+
+<!-- P3500261 -->
+स नो मरुद्भिर्वृषभ श्रवो धा उग्र उग्रेभिः स्थविरः सहोदाः (*sa no marudbhirvṛṣabha śravo dhā ugra ugrebhiḥ sthaviraḥ sahodāḥ*) May he, the bull, fierce with the fierce Maruts, firm, giver of strength, grant us fame.
+
+<!-- P3500262 -->
+(Rigveda Samhita 1-176-5)
+
+<!-- P3500263 -->
+In verses of this kind there is an invocation and an offering of oblation to Indra and the Maruts together. Describing their companionship in this way, the Brihaddevata says--
+
+<!-- P3500264 -->
+मरुद्भिः सह यत्रेंद्रो मरुत्वांस्तत्र सोऽभवत् (*marudbhiḥ saha yatrendro marutvāṃstatra so 'bhavat*) Where Indra is together with the Maruts, there he becomes Marutvan.
+
+<!-- P3500265 -->
+(Brihaddevata 4-56)
+
+<!-- P3500266 -->
+With such sentences the epithet that marks the relation of these deities is explained. But in one hymn the enmity between them and Indra's anger are indicated as the result of a dispute between Indra and the Maruts. The dispute between them, which is the root of this anger, is told thus.
+
+<!-- P3500267 -->
+क्व स्य वो मरुतः स्वधासीद्यन्मामेकं समधत्ता हिहत्ये (*kva sya vo marutaḥ svadhāsīdyanmāmekaṃ samadhattā hihatye*) Where, O Maruts, was that power of yours, when you left me alone in the slaying of the serpent? अहं ह्यु ग्रस्तविषस्तुविष्मान्विश्वस्य शत्रोरनमं वधस्नैः (*ahaṃ hyu grastaviṣastuviṣmānviśvasya śatroranamaṃ vadhasnaiḥ*) For I am fierce, mighty and strong, and with my weapons I have bent down every enemy.
+
+<!-- P3500268 -->
+(Rigveda Samhita 1-165-6)
+
+<!-- P3500269 -->
+"O Maruts, it is false to say that I killed the serpent (Vritra) with your help. Where was that power in you? My power is extraordinary, and not wanting the help of any other power, it helped me at the time of slaying Vritra. I alone am terrible, of wonderful power and full of greatness." Looking at the Maruts with scorn, Indra thus shows his anger. There that anger is also indicated. It is well known that Indra received the help of the Maruts at the time of the slaying of the demon Vritra; yet when the Maruts reminded him of that, and asked that in memory of that help they too be given a share in the oblation due to Indra, Indra says that no help whatever came from the Maruts and that he killed all the enemies by his own strength. The author of the Nirukta, telling this same matter, says as follows--
+
+<!-- P3500270 -->
+अगस्त्यः इंद्राय हविर्निरुप्य मरुद्भ्यः संप्रदित्सांचकार (*agastyaḥ indrāya havirnirupya marudbhyaḥ sampraditsāñcakāra*) Agastya, having set apart an oblation for Indra, wished to give it also to the Maruts. स इंद्र एत्य परिदेव यांचक्रे (*sa indra etya parideva yāñcakre*) Indra came and complained.
+
+<!-- P3500271 -->
+(Ni. 1-2)
+
+<!-- P3500272 -->
+The author of the Nirukta tells the occasion: when the sage Agastya had prepared an oblation for Indra and wished to offer a share of it also to the Maruts, Indra objected at once in that matter. Then, to convey this point, he quotes--
+
+<!-- P3500273 -->
+न नूनमस्ति नो श्वः कस्तद्वेद यदुद्भुतं (*na nūnamasti no śvaḥ kastadveda yadudbhutaṃ*) Surely there is no tomorrow for us; who knows what is wonderful? अन्यस्य चित्तमभि संचरेण्यमुताधीतं विनश्यति (*anyasya cittamabhi sañcareṇyamutādhītaṃ vinaśyati*) The mind of another is hard to follow; what has been learnt is lost.
+
+<!-- P3500274 -->
+(Rigveda Samhita 1170-1) **NOTE**
+
+<!-- P3500275 -->
+He quoted this verse. In it the Maruts are addressed in prayer, so that the force of that anger might abate and not harm Indra, and so that the share of the oblation rightly due to the Maruts should reach them. After such conciliatory words, Indra's friendship grows as before, and he himself gives his share of the oblation to the Maruts. The sage in the eighth mandala praises this same matter in this way.
+
+<!-- P3500276 -->
+वृत्रस्य त्वा श्वसथादीषमाणा विश्वे देवा अजहुर्ये सखायः (*vṛtrasya tvā śvasathādīṣamāṇā viśve devā ajahurye sakhāyaḥ*) From the breath of Vritra, fearing, all the gods, your friends, abandoned you; मरुद्भिरिंद्र सख्यं ते अस्त्वथेमा विश्वाः पृतना जयासि (*marudbhirindra sakhyaṃ te astvathemā viśvāḥ pṛtanā jayāsi*) O Indra, let your friendship be with the Maruts; then you will conquer all these hosts.
+
+<!-- P3500277 -->
+(Rigveda Samhita 8-96-7)
+
+<!-- P3500278 -->
+O Indra, your friendship with the Maruts is famous. Give them too a share in your oblation, and with their help conquer all your enemies: so he prays.
+
+<!-- P3500279 -->
+The slaying of the demon Namuchi by Indra
+
+<!-- P3500280 -->
+After giving a brief introduction to this Namuchi, we shall explain how Indra killed him.
+
+**Progress note:** Done through PDF page 41
