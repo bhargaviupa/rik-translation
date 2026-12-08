@@ -5521,4 +5521,131 @@ In this verse the three goddesses, Ila, Sarasvati and Bharati, are praised as �
 <!-- P3501823 -->
 तिस्रो देवीर्बर्हिरेदं स्योनं स्वपसः (*tisro devīrbarhiredaṃ syonaṃ svapasaḥ*) Tisro devir barhir edam syonam svapasah sadantu: देव्यो बर्हिरिदं सुखं सुकॆर्माण आसीदंतु (*devyo barhiridaṃ sukhaṃ sukèrmāṇa āsīdantu*) may the three goddesses sit on this comfortable barhis, doers of good work. स्वपसः (*svapasaḥ*) Svapasah means su apasah: those who have excellent work, those who do excellent works. स्योनं (*syonaṃ*) Syonam means comfort. Therefore the meaning of the sentence is: may the three goddesses Ila, Sarasvati and Bharati, who have excellent work and are established in the three places, earth, atmosphere and heaven, come and sit on this seat of darbha grass called barhis.
 
-**Progress note:** Done through PDF page 260
+<!-- done W0053 (PDF pp. 260-265) -->
+<!-- P3501824 -->
+य इमे द्यावापृथिवी जनित्री रूपैरपिंशद्भुवनानि विश्वा (*ya ime dyāvāpṛthivī janitrī rūpairapiṃśadbhuvanāni viśvā*) He who gave form with shapes to these two, heaven and earth, the producers, and to all beings. तमद्य होतरिषितो यजीयान् देवं त्वष्टारमिह यक्षि विद्वान् (*tamadya hotariṣito yajīyān devaṃ tvaṣṭāramiha yakṣi vidvān*) Him today, O Hotri, sent forth, best of worshippers, knowing, worship here as the god Tvashtri. (9)
+
+<!-- P3501825 -->
+O Hotri, the Tvashtri who made heaven and earth, the producers of the whole world, and all the classes of beings possessed of form, with forms of many kinds of shape: that Tvashtri, a deity in his nature, you who know everything, as the best sacrificer, worship for us today at this time of the sacrifice.
+
+<!-- P3501826 -->
+That the verse य इमे (*ya ime*) should be recited as the anuvakya mantra in the vapa offering of the animal sacrifice made to the deity Tvashtri is set out by the Ashvalayana Shrauta Sutra, by the sutra द्यावापृथिवी जनित्री तेन स्त्रीहेमध पोषयित्नु (*dyāvāpṛthivī janitrī tena strīhemadha poṣayitnu*) together with the passage that follows it (A. 3-8).
+
+<!-- P3501827 -->
+In this verse the deity Tvashtri is praised. The Nirukta explanation that Yaska has given of this verse is as follows:
+
+<!-- P3501828 -->
+त्वष्टा तूर्णमश्नुते इति नैरुक्ताः (*tvaṣṭā tūrṇamaśnute iti nairuktāḥ*) Tvashtri pervades quickly, say the etymologists. त्विषेर्वा स्याद्दीप्तिकर्मणस्त्वक्षतेर्वास्यात्करोतिकर्मणः (*tviṣervā syāddīptikarmaṇastvakṣatervāsyātkarotikarmaṇaḥ*) Or it may be from tvish, of the sense of shining, or from tvaksh, of the sense of making. तस्यैषा भवति (*tasyaiṣā bhavati*) There is this verse about him. य इमे द्यावापृथिवी जनित्री रूपैरपिंशद्भुवनानि विश्वा (*ya ime dyāvāpṛthivī janitrī rūpairapiṃśadbhuvanāni viśvā*) He who gave form with shapes to these two, heaven and earth, the producers, and to all beings. तमद्य होतरिषितो यजीयान्देवं त्वष्टारमिह यक्षि विद्वान् (*tamadya hotariṣito yajīyāndevaṃ tvaṣṭāramiha yakṣi vidvān*) Him today, O Hotri, sent forth, best of worshippers, knowing, worship here as the god Tvashtri. य इमे द्यावापृथिव्यौ जनयित्रौ रूपैरकरोत् भूतानि च सर्वाणि तमद्य होत रिषितो यजीयान् देवं त्वष्टारमिहयज विद्वान् (*ya ime dyāvāpṛthivyau janayitrau rūpairakarot bhūtāni ca sarvāṇi tamadya hota riṣito yajīyān devaṃ tvaṣṭāramihayaja vidvān*) He who made with forms these two, heaven and earth, the producers, and all beings; him today, O Hotri, sent forth, best of worshippers, knowing, worship here as the god Tvashtri.
+
+<!-- P3501829 -->
+त्वष्टा तूर्णमश्नुते इति नैरुक्ताः (*tvaṣṭā tūrṇamaśnute iti nairuktāḥ*) Tvashtri pervades quickly, say the etymologists. त्विषेर्वा स्याद्दीप्तिकर्मणस्त्वक्षतेर्वा (*tviṣervā syāddīptikarmaṇastvakṣatervā*) Or it may be from tvish, or from tvaksh, of the sense of making. Two kinds of meaning can be given to the word Tvashtri. Tvashtri is well known as one of the twelve Adityas. The etymologists say he is a deity of the middle region; the view of Shakapuni is that he is Agni. तूर्णं (*tūrṇaṃ*) Turnam means quickly, अश्नुतॆ (*aśnutè*) ashnute means pervades. Because this deity quickly pervades all regions with his rays, the name Tvashtri has come to him; in this sense the god may be Aditya, or may be Agni. The word Tvashtri may be formed from the root त्विष् (*tviṣ*) tvish, meaning to shine, or from the root त्वक्ष् (*tvakṣ*) tvaksh, meaning to fashion, to make. Yaska has taken the present verse containing this word as the example and has given the Nirukta explanation of it:
+
+<!-- P3501830 -->
+यॆ इमे द्यावापृथिवी जनित्री रूप्यैः अपिंषत् भुवनानि (*yè ime dyāvāpṛthivī janitrī rūpyaiḥ apiṃṣat bhuvanāni*) Ye ime dyavaprithivi janitri rupyaih apimshat bhuvanani vishva. इमे द्यावा पृथिव्यौ जनयित्रौ रूपैरकरोत् भूतानि च सर्वाणि (*ime dyāvā pṛthivyau janayitrau rūpairakarot bhūtāni ca sarvāṇi*) He who made with forms these two, heaven and earth, the producers, and all beings. This god called Tvashtri is the maker of heaven and earth; that is, he made and created them. And he made all the living beings and the moving and unmoving things in that heaven and earth to be endowed with forms and shapes of many kinds. That is, whatever form each living being or thing ought to have, he produced such a form for them. This is the purport.
+
+<!-- P3501831 -->
+तं अद्य होतः इषितः यजीयान् देवं त्वष्टारं इह यक्षि (*taṃ adya hotaḥ iṣitaḥ yajīyān devaṃ tvaṣṭāraṃ iha yakṣi*) Him today, O Hotri, sent forth, best of worshippers, worship here, knowing the god Tvashtri. होतरिषितो यजीयान् देवं त्वष्टारंमिह यज विद्वान् (*hotariṣito yajīyān devaṃ tvaṣṭāraṃmiha yaja vidvān*) O Hotri, sent forth, best of worshippers, worship here the god Tvashtri, knowing. Here the sacrificer who performs the sacrifice addresses the priest called Hotri thus: O priest called Hotri, skilled in performing the sacrifice and discerning, now, impelled or prayed to by us, invoke and worship (honour) the deity called Tvashtri (who has the qualities described above).
+
+<!-- P3501832 -->
+माध्यमिकस्त्वष्टेत्याहुर्मध्यमे च स्थाने समाम्नातः (*mādhyamikastvaṣṭetyāhurmadhyame ca sthāne samāmnātaḥ*) Tvashtri belongs to the middle region, they say, and he is read in the middle place. अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Agni, says Shakapuni. तस्यैषापरा भवति (*tasyaiṣāparā bhavati*) There is another verse about him.
+
+<!-- P3501833 -->
+(Ni. 8-14)
+
+<!-- P3501834 -->
+This deity called Tvashtri is declared to be a deity of the middle (atmospheric) region. The view of Shakapuni is that this deity is Agni. To make this clear, Yaska has taken the following verse as an example and has given the Nirukta explanation of it as well:
+
+<!-- P3501835 -->
+आविष्ट्ये वर्धते चारुरासु जिह्मानामूर्ध्वः स्वयशा उपस्थे (*āviṣṭye vardhate cārurāsu jihmānāmūrdhvaḥ svayaśā upasthe*) He becomes manifest and grows, beautiful among these, upright among the bent ones, self-glorious in the lap. उभे त्वष्टृर्बिभ्यतुर्जायमानात्त्रीतीची सिंहं प्रतिजोषयेते (*ubhe tvaṣṭṛrbibhyaturjāyamānāttrītīcī siṃhaṃ pratijoṣayete*) Both feared Tvashtri as he was born; the two turned toward him and served the lion. आविरावेदनात्तत्त्ये वर्धते चारुरासु (*āvirāvedanāttattye vardhate cārurāsu*) Avih means from making known; he grows, beautiful among these. चारु चरतेः जिह्मं जिहीतेः ऊर्ध्व उच्छ्रितो भवति (*cāru carateḥ jihmaṃ jihīteḥ ūrdhva ucchrito bhavati*) Charu is from the root charati, to move; jihmam is from jihite; urdhva means he becomes raised up. स्वयशा आत्मशाः उपस्थ उपस्थाने (*svayaśā ātmaśāḥ upastha upasthāne*) Svayasha means self-glorious; upastha means in the lap, in attendance. उभे त्वष्टुर्बिभ्यतुर्जायमानात्त्रीतीची सिंहं प्रति जोषयेते (*ubhe tvaṣṭurbibhyaturjāyamānāttrītīcī siṃhaṃ prati joṣayete*) Both feared Tvashtri as he was born; the two turned toward him serve the lion.
+
+<!-- P3501836 -->
+(Ni. 8-13)
+
+<!-- P3501837 -->
+To say that the lightning fire, a deity of the middle region, is this Tvashtri, Yaska has given the explanation of this verse and described it.
+
+<!-- P3501838 -->
+In the verse above there are the words उभे बिभ्यतुः (*ubhe bibhyatuḥ*) ubhe bibhyatuh. Concerning who the two are here, उभे (*ubhe*) ubhe, Yaska has spoken in this way:
+
+<!-- P3501839 -->
+द्यावापृथिव्याविति वा (*dyāvāpṛthivyāviti vā*) Heaven and earth, or. अहोरात्रे इति वा (*ahorātre iti vā*) Day and night, or. अरणे इति वा (*araṇe iti vā*) The two fire-sticks, or. प्रत्यक्ते सिंहं सहनं प्रत्यासेवेते (*pratyakte siṃhaṃ sahanaṃ pratyāsevete*) The two, anointed, serve the lion, that is, patience.
+
+<!-- P3501840 -->
+(Ni. 8-13)
+
+<!-- P3501841 -->
+Some have explained the word उभे (*ubhe*) ubhe in this verse as heaven and earth. Others say that it means day and night, and the two fire-sticks (pieces of wood) with which fire is churned. Yaska has explained the word सिंहं (*siṃhaṃ*) simham in this verse as patience. Therefore the sentence प्रत्यक्ते सिंहं प्रति जोषयेते (*pratyakte siṃhaṃ prati joṣayete*) pratyakte simham prati joshayete has this purport: these heaven and earth, fearing the power and strength of the lightning fire, take on patience and serve him, so as not to oppose him.
+
+<!-- P3501842 -->
+उपावसृज त्मन्या समंजन्देवानां पाथ ऋतुथा हवींषि (*upāvasṛja tmanyā samañjandevānāṃ pātha ṛtuthā havīṃṣi*) Send forth, adorning yourself by yourself, protect the offerings of the gods in due season. वनस्पतिः शमिता देवो अग्निः स्वदंतु हव्यं मधुना घृतेन (*vanaspatiḥ śamitā devo agniḥ svadantu havyaṃ madhunā ghṛtena*) May Vanaspati, Shamita, the god Agni sweeten the oblation with honey and ghee.
+
+<!-- P3501843 -->
+O Vanaspati, in due time offer to the gods, refined by your own impulse, the food in the form of the animal and the oblations. May Vanaspati and Shamitri and Agni make the oblation tasty with sweet water or with ghee.
+
+<!-- P3501844 -->
+The matter of the deity called Vanaspati is spoken of in this way:
+
+<!-- P3501845 -->
+वनस्पति इत्येनमाह्येष हि वनानां पाता वा पालयिता वा (*vanaspati ityenamāhyeṣa hi vanānāṃ pātā vā pālayitā vā*) He is called Vanaspati, for he is the protector of the woods or the one who preserves them. वनोतेः (*vanoteḥ*) Or from the root vanoti. (Ni. 8-3)
+
+<!-- P3501846 -->
+तत्को वनस्पतिः (*tatko vanaspatiḥ*) Which is that Vanaspati? यूप इति कात्थक्यः (*yūpa iti kātthakyaḥ*) The sacrificial post, says Katthakya. अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Agni, says Shakapuni. (Ni. 8-18)
+
+<!-- P3501847 -->
+Agni is called Vanaspati, because Agni is the guardian or protector of the woods, that is, of the trees. Though fire is present within a tree, it does not burn it, and so he is said to be its protector. Or, because the tree or wood is useful for the wooden implements of the sacrifice, the tree is called vana. Vanaspati means king of trees, a great tree. Now, what deity is Vanaspati? According to Katthakya, it is the wooden post (yupa) planted at the sacrificial altar to tie the animal. To illustrate a verse that praises the deity called Vanaspati, Yaska has taken the present verse and given the Nirukta explanation of it:
+
+<!-- P3501848 -->
+उपावसृज त्मन्या समंजन्देवानां पाथ ऋतुथा हवींषि (*upāvasṛja tmanyā samañjandevānāṃ pātha ṛtuthā havīṃṣi*) Send forth, adorning yourself by yourself, protect the offerings of the gods in due season. वनस्पतिः शमिता देवो अग्निः स्वदंतु हव्यं मधुना घृतेन (*vanaspatiḥ śamitā devo agniḥ svadantu havyaṃ madhunā ghṛtena*) May Vanaspati, Shamita, the god Agni sweeten the oblation with honey and ghee. उपावसृजात्मनात्मानं समंजन्देवानामन्नमृतावृता हवींषि काले काले (*upāvasṛjātmanātmānaṃ samañjandevānāmannamṛtāvṛtā havīṃṣi kāle kāle*) Send forth, adorning yourself by yourself, the food and offerings of the gods, in season after season. वनस्पतिः शमिता देवो अग्निरित्येते त्रयः स्वदयंतु हव्यं मधुना च घृतेन च (*vanaspatiḥ śamitā devo agnirityete trayaḥ svadayantu havyaṃ madhunā ca ghṛtena ca*) Vanaspati, Shamita, the god Agni: these three, let them sweeten the oblation with honey and with ghee. (Ni. 8-17)
+
+<!-- P3501849 -->
+उपावसृज त्मन्या समंजन् देवानां पाथ ऋतुथा (*upāvasṛja tmanyā samañjan devānāṃ pātha ṛtuthā*) Upavasrija tmanya samajan devanam patha ritutha havimshi: उपावसृजात्मनात्मानं समंजन् देवानामन्नमृतावृता हवींषि काले काले (*upāvasṛjātmanātmānaṃ samañjan devānāmannamṛtāvṛtā havīṃṣi kāle kāle*) send forth, adorning yourself by yourself, the food and offerings of the gods, in season after season. Here उप अवसृज (*upa avasṛja*) upa avasrija means draw near and give. Tmanya samajan means adorning himself, समंजन् विशिष्टेन संस्कारेण व्यक्तीपुर्वन् (*samañjan viśiṣṭena saṃskāreṇa vyaktīpurvan*) making himself manifest by a special rite; that is, making himself, Agni, shine by himself through rites preceded by mantras. पाथः (*pāthaḥ*) Pathah means food. ऋतुथा (*ṛtuthā*) Ritutha means ऋतावृता (*ṛtāvṛtā*) ritavrita, in season after season, in the several seasons. Havimshi means oblations such as ghee. The main purport: O deity Vanaspati (Agni), making yourself and your own radiance visible to all, bring and give to the deities, at the right times, the food and the oblations such as ghee. This is the purport of the sentence.
+
+<!-- P3501850 -->
+वनस्पतिः शमिता देवः अग्निः स्वदंतु हव्यं मधुना घृतेन (*vanaspatiḥ śamitā devaḥ agniḥ svadantu havyaṃ madhunā ghṛtena*) May Vanaspati, Shamita, the god Agni sweeten the oblation with honey and ghee. वनस्पतिः शमिता देवो अग्निरित्येते त्रयः स्वदयंतु हव्यं मधुना च घृतेन च (*vanaspatiḥ śamitā devo agnirityete trayaḥ svadayantu havyaṃ madhunā ca ghṛtena ca*) Vanaspati, Shamita, the god Agni: these three, let them sweeten the oblation with honey and with ghee. The deity Vanaspati, the deity called Shamita, and the radiant (god) Agni, these three deities, are to make the oblation prepared for the deities in this sacrifice tasteful (sweet) by sprinkling with water and the like, and with ghee, or with sweet ghee. This is the purport.
+
+<!-- P3501851 -->
+Here, to make clear the meaning of the word Vanaspati as the sacrificial post, Yaska has given the explanation of the verse अंजंति त्वा (*añjanti tvā*) anjanti tva (Rigveda Samhita 3-8-1); and to make clear the meaning Agni, the explanation of the verses देवेभ्यो वनस्पते (*devebhyo vanaspate*) devebhyo vanaspate (Tai. Bra. 3-6-11-2) and वनस्पते रशनया (*vanaspate raśanayā*) vanaspate rashanaya (Rigveda Samhita 10-30-10). Since they are not needed in the present context, they are not explained here.
+
+<!-- P3501852 -->
+सद्यो जातो व्यमिमीत यज्ञमग्निर्देवानामभवत्पुरोगाः (*sadyo jāto vyamimīta yajñamagnirdevānāmabhavatpurogāḥ*) Born at once, Agni measured out the sacrifice; he became the leader of the gods. अस्य होतुः प्रदिश्यृतस्य वाचि स्वाहाकृतं हविरदंतु देवाः (*asya hotuḥ pradiśyṛtasya vāci svāhākṛtaṃ haviradantu devāḥ*) At the word of this Hotri, in the direction of the truth, let the gods eat the oblation offered with svaha.
+
+<!-- P3501853 -->
+As soon as Agni is born he fashions the sacrifice. That same Agni is the chief of the gods. The gods eat the oblation offered with the utterance of svaha in the mouth of Agni, who is in the excellent eastern direction in the form of the Ahavaniya and is the accomplisher of the offering.
+
+<!-- P3501854 -->
+Yaska's explanation of the word svaha:
+
+<!-- P3501855 -->
+स्वाहाकृतयः (*svāhākṛtayaḥ*) Svahakritayah. स्वाहाकृतयः स्वाहेत्येतत् सु आहेति वा (*svāhākṛtayaḥ svāhetyetat su āheti vā*) Svahakritayah: svaha is su aha, he says well, or. स्वा वागहेति वा (*svā vāgaheti vā*) Sva vag aha, his own speech says, or. स्वं प्राहेति वा (*svaṃ prāheti vā*) Svam praha, he declares his own, or. स्वाहुतं हविर्जुहोतीति वा (*svāhutaṃ havirjuhotīti vā*) He offers the oblation well offered. (Ni. 8-21)
+
+<!-- P3501856 -->
+The word svaha has four kinds of etymological meanings.
+
+<!-- P3501857 -->
+(1) सु आहेति (*su āheti*) Su aha, or: su means well, aha means says. Because it is uttered well or clearly, it is called svaha.
+
+<!-- P3501858 -->
+(2) स्वा वागहेति (*svā vāgaheti*) Sva vag aha, or: sva means one's own, vak means speech. There is a Vedic sentence of the Brahmana: तं स्वा वागभ्यवदज्जुहुधीति तत्स्वाहाकारस्य जन्म (*taṃ svā vāgabhyavadajjuhudhīti tatsvāhākārasya janma*) his own speech said to him, offer; that is the birth of the svahakara. That is, when making the offering, at the end of the Vedic verse the offerer himself adds and says the word svaha; hence the name svaha.
+
+<!-- P3501859 -->
+(3) स्व प्राहेति (*sva prāheti*) Sva praha, or: here sva means his own oblation, and aha means he declares that he is offering. Therefore it is called svaha.
+
+<!-- P3501860 -->
+(4) स्वाहुतं हविर्जुहोतीति (*svāhutaṃ havirjuhotīti*) Svahutam havir juhoti, or: because he offers the oblation that he offers by uttering the word svaha, that is, by giving the oblation in the fire, it is called svaha.
+
+<!-- P3501861 -->
+For the meaning of svahakara, Yaska has given this verse as an example:
+
+<!-- P3501862 -->
+सद्यो जातो व्यमिमीत यज्ञमग्निर्देवानामभवत्पुरोगाः (*sadyo jāto vyamimīta yajñamagnirdevānāmabhavatpurogāḥ*) Born at once, Agni measured out the sacrifice; he became the leader of the gods. अस्यहोतुः प्रदिश्यृतस्य वाचि स्वाहाकृतं हविरदंतु देवाः (*asyahotuḥ pradiśyṛtasya vāci svāhākṛtaṃ haviradantu devāḥ*) At the word of this Hotri, in the direction of the truth, let the gods eat the oblation offered with svaha. सद्यो जायमानो निरमिमीत यज्ञमग्निर्देवानामभवत्पुरोगामस्य (*sadyo jāyamāno niramimīta yajñamagnirdevānāmabhavatpurogāmasya*) Being born at once, Agni fashioned the sacrifice; he became the leader of the gods. होतुः प्रदिश्यृतस्य वाच्या स्वाहाकृतं हविरदंतु देवाः (*hotuḥ pradiśyṛtasya vācyā svāhākṛtaṃ haviradantu devāḥ*) By the speech of the Hotri, in the direction of the truth, let the gods eat the oblation offered with svaha.
+
+<!-- P3501863 -->
+(Ni. 8-21)
+
+<!-- P3501864 -->
+Its main meaning is this. Agni, who has just been born (that is, who has now been installed in the sacrifice), sits before the gods and carries on the sacrifice, performing the duty of the Hotri, that is, the work of invoking the gods. May the gods eat the oblation offered by such a Hotri, standing in the east, with the utterance of svahakara. Therefore svaha is the word uttered at the end of the mantra when an oblation is offered, for the sake of the sacrifice and to please the gods, in the fire established in due form. This is the purport.
+
+<!-- P3501865 -->
+In some Apri hymns the plural form स्वाहाकृतयेः (*svāhākṛtayeḥ*) svahakritayeh is used. For the eleven deities of this hymn, svahakara is added to the eleven prayaja mantras used when making the offering, and recited; hence the plural svahakritayeh is used.
+
+**Progress note:** Done through PDF page 265
