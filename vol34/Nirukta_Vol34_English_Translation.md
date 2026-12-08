@@ -6055,4 +6055,128 @@ The eighth section.
 <!-- P3401954 -->
 (Rigveda Samhita 8-63-2)
 
-**Progress note:** Done through PDF page 350
+<!-- done W0075 (PDF pp. 350-355) -->
+<!-- P3401955 -->
+The meaning of this verse: as soon as the praises addressed to Indra, composed by the peoples of the five classes beginning with the Nishada, were recited, Indra destroyed the enemies by his own power alone. Such a lord, Indra, becomes the fit object of the worship of the wise praiser.
+
+<!-- P3401956 -->
+बाहुनामान्युत्तराणि द्वादश (*bāhunāmānyuttarāṇi dvādaśa*): the next twelve are names of arm.
+
+<!-- P3401957 -->
+(1) आयती (*āyatī*) (2) च्यवाना (*cyavānā*) (3) अभीशु (*abhīśu*) (4) अप्नवाना (*apnavānā*) (5) विनज्गृसौ (*vinajgṛsau*) (6) गभस्ती (*gabhastī*) (7) करस्नौ (*karasnau*) (8) बाहू (*bāhū*) (9) भुरिजौ (*bhurijau*) (10) क्षिपस्ती (*kṣipastī*) (11) शक्वरी (*śakvarī*) (12) भरित्रे (*bharitre*): these are the twelve names of the arm.
+
+<!-- P3401958 -->
+इति द्वादश बाहुनामानि (*iti dvādaśa bāhunāmāni*): thus the twelve names of arm. (4)
+
+<!-- P3401959 -->
+(1) आयती (*āyatī*) The prefix is a. The root is यती (*yatī*) in the sense of effort; it is found also in the sense of going. By the sutra इन् सर्वधातुभ्यः (*in sarvadhātubhyaḥ*) (Unadi 4-114) the suffix in. The form is ayati. Since arms are two, all the names are stated in the dual. The meaning is: those that first make effort in an action and come to be the means. The Vedic passage must be sought among the synonyms of arm.
+
+<!-- P3401960 -->
+(2) च्यवाना (*cyavānā*) The root is च्युज् (*cyuj*) in the sense of going. In the sutra समानच्स्तुवः (*samānacstuvaḥ*) the suffix is named first; since it is said that this is for the understanding of an additional sense, the suffix anac comes here to this root too. On account of the suffix, guna to the u of the root and the substitute av. It becomes chyavana, a word ending in a. When the dual comes, the substitute a to it by the sutra सुंपां सुलुक् (*sumpāṃ suluk*) (Panini sutra 7-1-39). The meaning is: those that bring an action to its end. The Vedic passage must be sought for this also.
+
+<!-- P3401961 -->
+(3) अभीशू (*abhīśū*) It is explained among the names of ray (1-5-6). Those that pervade action, or those that go forward to do work; work is dependent on the arm. The Vedic passage must be sought for this also.
+
+<!-- P3401962 -->
+(4) अप्नवाना (*apnavānā*) The root is आप्लृ (*āplṛ*) in the sense of व्याप्तौ (*vyāptau*) (pervading). By the sutra ताच्छील्यवयोवचनशक्तिषुचानश् (*tācchīlyavayovacanaśaktiṣucānaś*) (Panini sutra 3-2-129) the suffix chanash. Since it has the mark sh, it gets the name sarvadhatuka, and so the vikarana shnu comes. When it is apna + ana, since by the sutra छंदस्युभयथा (*chandasyubhayathā*) the name ardhadhatuka also comes, guna and the substitute av come. Since it is read in the group beginning with prsodara, the root is shortened. For the dual, as before, the substitute a in the Veda. The form is apnavana. Those that pervade the work. Or apnas is explained among the names of action; अप्नः अस्य अस्ति (*apnaḥ asya asti*) (he has action): in the sense of "possessing action", by the varttika छंदसीवनिपौ (*chandasīvanipau*) the suffix vanip; the word apnavan. The ending a is to be understood as before. By Vedic usage the s is dropped. The arms are those that are endowed with work. There is doubt whether the stem ends in n or in a; it must be decided by searching the Vedic passage.
+
+<!-- P3401963 -->
+(5) विनज्गृसौ (*vinajgṛsau*) विसम्य ग्रसतः (*visamya grasataḥ*): bending, they seize and swallow food and the like, so Madhava has commented. The suffix ac to the root gras in the sense of eating. When it is vinam + grasa, since it is read in the group beginning with prsodara, the m is dropped and samprasarana (r to the vowel r) and the augment nuk. विनंग्रसौ (*vinaṅgrasau*) is a form ending in the dual. Example: अस्मस्मै जोषमुभरद्विनज्गृसः (*asmasmai joṣamubharadvinajgṛsaḥ*) (Rigveda Samhita 7-2-2-24)
+
+<!-- P3401964 -->
+(6) गभस्ती (*gabhastī*) This is explained among the names of ray (1-5-7). People eat food and the like with these two. Madhava has also given the explanation that the word gabhasti comes from the root grah and that by these men take hold of things. Example: शंर्य्वाभिर्न भरमाणो गभस्त्योः (*śaṃryvābhirna bharamāṇo gabhastyoḥ*) (Rigveda Samhita 6-3-22-3)
+
+<!-- P3401965 -->
+(7) करस्नौ (*karasnau*) The word kara is explained among the names of action as करांसि (*karāṃsi*). The root is sna in the sense of enveloping. When the initial of the root becomes s, the n becomes n; it becomes snai. When the word kara, denoting action, is the upapada, by the sutra आतोनुपसर्गेकः (*ātonupasargekaḥ*) (Panini sutra 3-2-3) the suffix ka; by the sutra आतलोप इटेच (*ātalopa iṭeca*) the a of the root is dropped. In the Nirukta it is said कर्मणां प्रस्नातारौ (*karmaṇāṃ prasnātārau*) (the two that wrap actions). Those that envelop action; the meaning is that they perform work. Example: सुप्रकरस्नमुतये (*suprakarasnamutaye*) (Rigveda Samhita 6-3-2-5)
+
+<!-- P3401966 -->
+(8) बाहू (*bāhū*) The root is बाधृ (*bādhṛ*) in the sense of विलोडनॆ (*viloḍanè*) (agitating). By the sutra अर्जिदृशि कम्यमिससि (*arjidṛśi kamyamisasi*) (Unadi 1-27) the suffix u. The substitute h for dh; in the dual it becomes the form bahu. By these a man brings work to completion and afflicts others. Example: ऋष्वात इंद्र स्थविरस्य बाहू (*ṛṣvāta indra sthavirasya bāhū*) (Rigveda Samhita 4-7-30-3)
+
+<!-- P3401967 -->
+(9) भुरिजौ (*bhurijau*) The root is hr in the sense of carrying off, or the root bhr (with the mark du) in the sense of holding and nourishing; to it, by the sutra भृञा इच्च (*bhṛñā icca*) (Unadi 2-71), the suffix iji. If it is hr, by the sutra हृग्रहोर्भश्छंदसि (*hṛgrahorbhaśchandasi*) the substitute bh for h comes. When guna comes, since it is Vedic, the substitute u for a. The meaning is: they carry off things and have the power to do work. Example: तमुह्यन् भुरिजोर्धिया (*tamuhyan bhurijordhiyā*) (Rigveda Samhita 6-8-16-4)
+
+<!-- P3401968 -->
+(10) क्षिपस्ती (*kṣipastī*) The root is ksip in the sense of impelling. The suffix ti prescribed by the sutra वतवितसेस्ति (*vatavitasesti*), the augment asuk to the root, and the absence of guna come. It is a form ending in the dual. They are impelled by people in work. There is a variant reading क्षसती (*kṣasatī*). Then, when satr comes to the root stated before, by the sutra ऋगितश्च (*ṛgitaśca*) jip comes. Since it is optional in the Veda, the augment num does not come. When the dual o comes, the lengthening to the preceding homogeneous vowel. The meaning is: in works they throw things hither and thither. Or, to the root ksi, by the sutra रुहिसंदि जीवि (*ruhisandi jīvi*) (Unadi 3-123) the suffix yach, and by the sutra झोन्तः (*jhontaḥ*) the substitute ant for it. Since it is Vedic, the n is dropped. They scatter things here and there. The Vedic passage must be sought and decided.
+
+<!-- P3401969 -->
+(11) शक्वरी (*śakvarī*) The root is शक्लृ (*śaklṛ*) in the sense of शक्तौ (*śaktau*) (power). By the sutra स्नामदिपद्यर्तिस्यशकिभ्यो वनिप् (*snāmadipadyartisyaśakibhyo vanip*) (Unadi 4-119) the suffix vanip. In the feminine, by the sutra वनोरच (*vanoraca*) (Panini sutra 4-1-7), jip. The substitute r for n. Shakvari. When the dual comes, the lengthening to the preceding homogeneous vowel as before. Those that have power to do work. Example:
+
+<!-- P3401970 -->
+अंगुलयः शक्वरयो दिशश्च मे यज्ञेन कल्पंताम् (*aṅgulayaḥ śakvarayo diśaśca me yajñena kalpantām*): let my fingers, the powerful ones, and the directions be arranged by the sacrifice (Yajurveda Vajasaneyi Samhita 18-22) **NOTE**
+
+<!-- P3401971 -->
+(12) भरित्रे (*bharitre*) The root is भृञ् (*bhṛñ*) in the sense of भरणे (*bharaṇe*) (bearing). By the sutra अखित्रादिभ्य इत्रोत्रा (*akhitrādibhya itrotrā*) (Unadi 4-168) the suffix itra. Guna to the r of the root. As the sun bears rays, men bear this; they have power to perform action. Example:
+
+<!-- P3401972 -->
+अंशु दुहंति हस्तिनो भरित्रैः (*aṃśu duhanti hastino bharitraiḥ*): the men with hands milk out the soma plant with the carriers (Rigveda Samhita 3-2-10-2)
+
+<!-- P3401973 -->
+Thus the twelve names of arm.
+
+<!-- P3401974 -->
+These twelve words are all names of arm.
+
+<!-- P3401975 -->
+———
+
+<!-- P3401976 -->
+बाहू कस्मात् प्रबाधत आभ्यां कर्माणि (*bāhū kasmāt prabādhata ābhyāṃ karmāṇi*): why are the arms called bahu? Because by these two, actions are well accomplished.
+
+<!-- P3401977 -->
+As to what the meaning of the word bahu is: since by these two limbs work and tasks are well accomplished, these limbs have the name bahu.
+
+<!-- P3401978 -->
+अंगुलिनामान्युत्तराणि द्वाविंशतिः (*aṅgulināmānyuttarāṇi dvāviṃśatiḥ*): the next twenty-two are names of finger.
+
+<!-- P3401979 -->
+(1) अग्रुवः (*agruvaḥ*) (2) अण्व्याः (*aṇvyāḥ*) (3) व्रिशः (*vriśaḥ*) (4) क्षिपः (*kṣipaḥ*) (5) शयर्याः (*śayaryāḥ*) (6) रशनाः (*raśanāḥ*) (7) धीतयः (*dhītayaḥ*) (8) अथर्यः (*atharyaḥ*) (9) विपः (*vipaḥ*) (10) कक्ष्याः (*kakṣyāḥ*) (11) अवनयः (*avanayaḥ*) (12) हरितः (*haritaḥ*) (13) स्वसारः (*svasāraḥ*) (14) जामयः (*jāmayaḥ*) (15) सनाभयः (*sanābhayaḥ*) (16) योक्त्राणि (*yoktrāṇi*) (17) योजनानि (*yojanāni*) (18) धुरः (*dhuraḥ*) (19) शाखाः (*śākhāḥ*) (20) अभिशवः (*abhiśavaḥ*) (21) दीधितयः (*dīdhitayaḥ*) (22) गभस्तयः (*gabhastayaḥ*): these are the twenty-two names of finger.
+
+<!-- P3401980 -->
+इति द्वाविंशतिरङ्गुलिनामानि (*iti dvāviṃśatiraṅgulināmāni*): thus the twenty-two names of finger. (5)
+
+<!-- P3401981 -->
+(1) अग्रुवः (*agruvaḥ*) By the sutra जत्वादयश्च (*jatvādayaśca*) (Unadi 4-100) it is irregularly fixed as ending in the suffix ru. The root is रुगि (*rugi*) in the sense of गतौ (*gatau*) (going); since it has the mark i, the augment num would come, but the dropping is by the irregular fixing itself. Agru is a word ending in u. Because fingers are always many, they are stated in the plural only. Since it is included in the group beginning with tvan, the substitute uv comes in the plural. Those that go for the sake of work. Or, when the word agra is the upapada, the suffix ru comes to the root gam as before and it is irregularly fixed. The m of gam and the gra of the word agra are dropped. अग्रे गच्छंति इति अग्रुवः (*agre gacchanti iti agruvaḥ*) (they go in front, therefore agruvah): those that go first at the start of work. Of all the limbs the finger goes forward. Example: तमीं हिन्वंत्यग्रुवः (*tamīṃ hinvantyagruvaḥ*) (Rigveda Samhita 6-7-12-3)
+
+<!-- P3401982 -->
+(2) अण्व्यः (*aṇvyaḥ*) The sense of the word is stated at the root ana. By the sutra अणश्च (*aṇaśca*) (Unadi 1-4) the suffix u. It becomes anu. Since it denotes a quality, by the sutra वोतो गुणवचनात् (*voto guṇavacanāt*) (Panini sutra 4-1-44) jip in the feminine. Yan: anvi. In the plural it becomes anvah. They make a sound of snapping and the like; with these people make a sound; or the meaning is that the fingers are those of a measure smaller than that of the hand. Example: तवमिपुण्वीः सपर्यआ (*tavamipuṇvīḥ saparyaā*) (Rigveda Samhita 5-7-12-2)
+
+<!-- P3401983 -->
+(3) व्रिशः (*vriśaḥ*) The root is vish in the sense of entering. By the sutra क्विब्वचि (*kvibvaci*), when kvip comes, the letter r comes in addition. Vrishah is a plural form. They become the means in works. Example:
+
+<!-- P3401984 -->
+तमीं हिन्वंति धीतयो दश व्रिशः (*tamīṃ hinvanti dhītayo daśa vriśaḥ*): the ten fingers urge him on (Rigveda Samhita 2-2-14-5)
+
+<!-- P3401985 -->
+(4) क्षिपः (*kṣipaḥ*) The root is ksip in the sense of impelling. The Unadi suffix kvip. The word kshipah. In works they are impelled by people. The meaning is that rings and the like are placed on them. Example:
+
+<!-- P3401986 -->
+मृजंति त्वा दश क्षिपः (*mṛjanti tvā daśa kṣipaḥ*): the ten fingers cleanse you (Rigveda Samhita 6-2-30-4)
+
+<!-- P3401987 -->
+(5) शयर्याः (*śayaryāḥ*) The root is shyai in the sense of injuring. Since the group beginning with aghnya is an open group, this is included there and the suffix yat. Making that the cause, guna to the root. It does sinful acts; they release from sin. Example: आयः शयर्याभिस्तुविस्वप्नो अस्य (*āyaḥ śayaryābhistuvisvapno asya*) (Rigveda Samhita 8-1-26-3)
+
+<!-- P3401988 -->
+(6) रशनाः (*raśanāḥ*) To the root rashi, in the sense of binding, by the sutra युच् बहुलम् (*yuc bahulam*) the suffix yuch. युवोरनाकौ (*yuvoranākau*): the substitute ana for it. It binds what is to be bound; people bind with these. By the Bhoja sutra अशीरश्च (*aśīraśca*) it pervades action. Example:
+
+<!-- P3401989 -->
+रशनाभिर्दशभिरभ्यधीताम् (*raśanābhirdaśabhirabhyadhītām*) (Rigveda Samhita 7-5-32-6) अच्छा बर्हीर्रशनाभिर्नयंति (*acchā barhīrraśanābhirnayanti*) (Rigveda Samhita 7-3-22-1)
+
+<!-- P3401990 -->
+(7) धीतयः (*dhītayaḥ*) The root is दाञ् धारणपोषणयोः (*dāñ dhāraṇapoṣaṇayoḥ*) (holding and nourishing), with the mark du. By the sutra क्तिच् क्तौ च संज्ञायाम् (*ktic ktau ca sañjñāyām*) the suffix ktich. Since a suffix with the mark k follows, by the sutra घमास्थागापाजहातिसां (*ghamāsthāgāpājahātisāṃ*) the root takes i. It is included in the sense of the causative of the root. They are employed in action by men; they make the means of action be held. Example:
+
+<!-- P3401991 -->
+स सप्तधीतिभिर्हितः (*sa saptadhītibhirhitaḥ*): he is placed with the seven fingers (Rigveda Samhita 6-2-32-4)
+
+<!-- P3401992 -->
+(8) अथर्यः (*atharyaḥ*) The root is ata in the sense of continuous going. By the rule of "variously" the suffix in, and the substitute at for the root. After the krt form athi, by the sutra कृदिकारादक्तिनः (*kṛdikārādaktinaḥ*) jish: athari. When jas comes in the plural, yan: atharyah. Example: उसर्बुधमथयोर्ई (*usarbudhamathayorī*) 3 न दंतम् (*na dantam*) (Rigveda Samhita 3-5-5-2)
+
+<!-- P3401993 -->
+The reading अथर्यवः (*atharyavaḥ*) is also seen in some places. The Vedic passage must be sought and decided.
+
+<!-- P3401994 -->
+(9) विपः (*vipaḥ*) The suffix kvip to the root vip in the sense of impelling. In the plural the form is vipah. In works they are impelled by men. Example: विपो न द्युम्ना नियुवे जनानाम् (*vipo na dyumnā niyuve janānām*) (Rigveda Samhita 6-1-35-3)
+
+<!-- P3401995 -->
+(10) कक्ष्याः (*kakṣyāḥ*) In the mantra दशावनिभ्यः (*daśāvanibhyaḥ*) the Nirukta says कक्ष्याः प्रकाशयंति कर्माणि (*kakṣyāḥ prakāśayanti karmāṇi*) (Nirukta 3-9): the kakshyas illuminate actions. The meaning is that by the fruit in the form of performance, by giving fruit, they make actions bright. Skandasvamin's commentary says that the word kakshya comes from the root ख्या (*khyā*) in the sense of प्रकथने (*prakathane*) (declaring). When the suffix ksa comes to the root khya, since it is read in the group beginning with prsodara, the desired form results. The word prakathana means light. Or the underside of the arm is called kakshya. Since the fingers are always hidden there, the meaning is that they are made to appear by men at the time of work. Fire is born in the aranis and makes the aranis shine; there is also the usage that fire is born from the arani. In the same way, since it is made to appear by the kakshya, it may also be said to be born from it. Then, by the sutra तत्र भवः (*tatra bhavaḥ*) the suffix yat after the word kakshya, and it becomes kakshyah. Example: परिष्वजध्वं दश कक्ष्यभिः (*pariṣvajadhvaṃ daśa kakṣyabhiḥ*) (Rigveda Samhita 8-5-19-4) दशावनिभ्यो दश कक्ष्येभ्यः (*daśāvanibhyo daśa kakṣyebhyaḥ*) (Rigveda Samhita 8-4-30-2)
+
+**Progress note:** Done through PDF page 355
