@@ -6624,4 +6624,152 @@ He cites the mantra that tells of the principal praise of Bhavayavya. I utter wi
 <!-- P3502188 -->
 आभिंदान् स्तोमानबालिशाननल्पान्वा। (*ābhindān stomānabāliśānanalpānvā|*) Hymns that are not feeble, or not few. बालोबलवर्ति भर्तव्यो भवति। (*bālobalavarti bhartavyo bhavati|*) Bala is one possessing strength; he is one to be supported. अंबास्मा अलंभवतीतिवा। (*ambāsmā alambhavatītivā|*) Or, the mother is enough for him. अंबास्मै बलं भवतीति वा। (*ambāsmai balaṃ bhavatīti vā|*) Or, strength comes to him from the mother. बललो वा प्रतिषेधव्यवहितः। (*balalo vā pratiṣedhavyavahitaḥ|*) Or the negative is put between. प्रभरे मनीषया (*prabhare manīṣayā*) I bring forth with manisha, मनस ईषया स्तुत्या प्रज्ञया वा। (*manasa īṣayā stutyā prajñayā vā|*) by the impulse of the mind, by praise or by insight. सिंधावधि निवसतो भावयुव्यस्य राज्ञो यो मे सहस्रं निरमिमीत सवानतूर्तो राजाऽतूर्ण इति वाऽत्वरमाण इति वा प्रशंसा- मिच्छमानः ॥ (*sindhāvadhi nivasato bhāvayuvyasya rājño yo me sahasraṃ niramimīta savānatūrto rājā 'tūrṇa iti vā 'tvaramāṇa iti vā praśaṃsā- micchamānaḥ ‖*) Of king Bhavayuvya who dwells on the Sindhu, who measured out a thousand for me; the king unhurried, or not hasty, desiring praise. (10)
 
-**Progress note:** Done through PDF page 305
+<!-- done W0061 (PDF pp. 306-312) -->
+<!-- P3502189 -->
+He explains the meaning of the mantra. In the mantra, in amandan, the word manda is a synonym of the word mudha (foolish). The synonyms of mudha are balisha and alpa. Amara says that the mandas are the foolish, the small, the clumsy and the unfortunate. This is the very sense given in the commentary as abalishan, analpan. He shows the derivation of the word bala, the base of the word balisha. The suffix na is added to the root bala (to live, to breathe) and the form bala results. Balavarti means one whose life is hard; this is explained in the commentary as bhartavya, which means one who is proclaimed. Or the word bala is formed from the two words amba and alam. For his nourishment the mother alone is sufficient; he is one who needs no one else's help. If the first and last letters (am, am) are dropped, bala results. Or the word bala is from balam amba; a transposition of letters has occurred. The meaning is that the mother herself is his strength. Or bala is in the sense na balam yasya, one who has no strength. **NOTE** By the lengthening of like vowels the form is bala itself. Manasah isha is manisha; the meaning is praise or insight. Sindhavadhikshiyatah means one who dwells in the country of the Sindhu or on the seashore. **NOTE** That king is aturta, one who is not fickle or one who is not hasty; the purport is that he does his work with care. Shravah means praise. Wishing that fame should come to himself also, he performed a thousand soma sacrifices.
+
+<!-- P3502190 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the tenth khanda is concluded.
+
+<!-- P3502191 -->
+Now the eleventh khanda; the eleventh section. यज्ञ संयोगाद्राजा स्तुतिं लभेत (*yajña saṃyogādrājā stutiṃ labheta*) A king may gain praise through connection with the sacrifice. राजसंयोगाद्युद्धोपक रणानि (*rājasaṃyogādyuddhopaka raṇāni*) Through connection with the king, the implements of war also gain praise. तेषां रथः प्रथमागामी भवति (*teṣāṃ rathaḥ prathamāgāmī bhavati*) Among them the chariot comes first. रथो रंहतेर्गतिकर्मणः (*ratho raṃhatergatikarmaṇaḥ*) Ratha is from the root ramh, which expresses motion. स्थिरतेर्वा स्याद्विपरीतस्य (*sthiratervā syādviparītasya*) Or it may be from sthira, with the letters reversed. रममाणोऽस्मिंस्तिष्ठतीति वा (*ramamāṇo 'smiṃstiṣṭhatīti vā*) Or because one stands in it enjoying himself. रपतेर्वारस तेर्वा (*rapatervārasa tervā*) Or from the root rap or from the root ras. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (11)
+
+<!-- P3502192 -->
+यज्ञसंयोगाद्राजा स्तुतिं लभेत (*yajñasaṃyogādrājā stutiṃ labheta*) A king may gain praise through connection with the sacrifice. राजसंयोगा द्युद्धोपकरणानि (*rājasaṃyogā dyuddhopakaraṇāni*) Through connection with the king, the implements of war. तेषां रथः प्रथमुगामी भवति (*teṣāṃ rathaḥ prathamugāmī bhavati*) Among them the chariot comes first.
+
+<!-- P3502193 -->
+It was said in the previous khanda that King Bhavayavya became worthy of praise because he performed a thousand sacrifices. Through connection with the sacrifice, praise came to him. Through connection with the king who is praised, the materials of war, such as the chariot, also become objects of praise. Yuddhopakarana means those things that are used for the sake of war, or those that give help in war. The teacher states this principle of the transfer of praise everywhere. The implements of war gain praise through connection with the king (because they are parts of him). The king gains praise through connection with the sacrifice, the sacrifice through connection with the deity, and the deity through connection with the self. In the same way, through the relation of part and subpart, the self in every condition becomes the object of praise. This is the principle of the transfer of praise. Since the chariot is the support of all the materials of war, among the implements of war the chariot is prathamagami, that is, the chief.
+
+<!-- P3502194 -->
+रथो रंहतेर्गतिकर्मणः (*ratho raṃhatergatikarmaṇaḥ*) Ratha is from the root ramh, which expresses motion.
+
+<!-- P3502195 -->
+He shows the derivation of the word ratha. The suffix kthan is added to the root rahi, which has the sense of motion, and the form ratha results. By the wide scope of the rule, the letters na and ha are dropped. अनेन रंहति इति रथः (*anena raṃhati iti rathaḥ*) By this one goes, therefore ratha. The meaning is that people go by it. That which is the instrument of travelling is the ratha.
+
+<!-- P3502196 -->
+स्थिरतेर्वास्या द्विपरीतस्य (*sthiratervāsyā dviparītasya*) Or it may be from sthira, with the letters reversed. रमुमाणोऽस्मिंस्तिष्ठतीतिवा (*ramumāṇo 'smiṃstiṣṭhatītivā*) Or because one stands in it enjoying himself. रपतेर्वा, रसतेर्वा, तस्यैषाभवति (*rapatervā, rasatervā, tasyaiṣābhavati*) Or from the root rap, or from the root ras. Of it there is this mantra. (11)
+
+<!-- P3502197 -->
+The root sthira is read by the author of the Nirukta. When the suffix ghala is added to it, the letters sa and i are dropped. By the reversal of letters the form ratha results. It is called sthira because of its firm motion. Or the word ratha is formed from the two roots ramu and stha. He who is in it for sport remains confident; there is no such confidence with horses and the like. Or the suffix kthan is added as before to the root rap, which means sound, or to the root ras, and the form ratha results; when it goes, it makes a sound from afar. The Rigveda mantra that will be stated next conveys the praise of this chariot.
+
+<!-- P3502198 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the eleventh khanda is concluded.
+
+<!-- P3502199 -->
+Now the twelfth khanda (section).
+
+<!-- P3502200 -->
+वनस्पते वीड्वंगो हि भूया अस्मत्सखा प्रतरणः सुवीरः (*vanaspate vīḍvaṅgo hi bhūyā asmatsakhā prataraṇaḥ suvīraḥ*) O lord of the forest, be strong of limb, our friend, a good carrier across, rich in brave men. गोभिः संनद्धो असि वीळयस्वास्थाता ते जयतु जेत्वानि (*gobhiḥ saṃnaddho asi vīḷayasvāsthātā te jayatu jetvāni*) You are bound with straps of hide; be firm; may he who mounts you conquer what is to be conquered. (Rigveda Samhita 6-47-26) वनस्पते दृढांगोहि भवास्मत्सखा प्रतरणः सुवीरः कल्याणवीरो (*vanaspate dṛḍhāṅgohi bhavāsmatsakhā prataraṇaḥ suvīraḥ kalyāṇavīro*) O lord of the forest, be strong of limb, be our friend, a good carrier across, suvira, that is, of good heroes. गोभिः संनद्धो असि वीळयस्वेति संस्तंभस्वास्थाता ते जयतु जेतव्यानि (*gobhiḥ saṃnaddho asi vīḷayasveti saṃstambhasvāsthātā te jayatu jetavyāni*) You are bound with straps of hide; viluyasva means: be firm; may he who mounts you conquer what is to be conquered. दुंदुभिरिति शब्दानुकरणं (*dundubhiriti śabdānukaraṇaṃ*) Dundubhi is an imitation of sound. द्रुमोभिन्न इति वा (*drumobhinna iti vā*) Or it is a tree that is cut. दुंदुभ्यतेर्वा स्याच्छब्दकर्मणस्तस्यैषा भवति (*dundubhyatervā syācchabdakarmaṇastasyaiṣā bhavati*) Or it may be from the root dundubh, which has the sense of sound. Of it there is this mantra. (12)
+
+<!-- P3502201 -->
+वनस्पते वीड्वंगो हि भूया अस्मत्सखा प्रतरणः सुवीरः (*vanaspate vīḍvaṅgo hi bhūyā asmatsakhā prataraṇaḥ suvīraḥ*) O lord of the forest, be strong of limb, our friend, a good carrier across, rich in brave men. गोभिः सन्नद्धो असि वीळयस्वास्थाते जयतु जेत्वानि (*gobhiḥ sannaddho asi vīḷayasvāsthāte jayatu jetvāni*) You are bound with straps of hide; be firm; may he who mounts you conquer what is to be conquered. (Ya. Sam. 4-7-35)
+
+<!-- P3502202 -->
+O chariot, the product of the lord of the forest, be strong of limb. Be our friend. Bring us across the war. Be accompanied by excellent warriors or by sons and the like. You are bound with cowhide and the like; therefore be firm. May the fighter who is in you gain victory.
+
+<!-- P3502203 -->
+वनस्पते दृढांगो हि भवास्मत्सखा प्रकरणः सुवीरः कल्याण वीरः (*vanaspate dṛḍhāṅgo hi bhavāsmatsakhā prakaraṇaḥ suvīraḥ kalyāṇa vīraḥ*) O lord of the forest, be strong of limb, be our friend, a carrier across, suvira, that is, a good hero. गोभिः सन्नद्धो असि वीळयस्व इति संस्तभस्व (*gobhiḥ sannaddho asi vīḷayasva iti saṃstabhasva*) You are bound with straps of hide; viluyasva means: be firm. आस्थाता ते जयतु जेतव्यानि (*āsthātā te jayatu jetavyāni*) May he who mounts you conquer what is to be conquered.
+
+<!-- P3502204 -->
+He explains the meaning of the mantra. For suvira the commentary says kalyanavira, a good hero. The one who is in you is one who has no sorrow and no ill signs. The remaining words have been explained earlier.
+
+<!-- P3502205 -->
+दुंदुभिरिति शब्दानुकरणं (*dundubhiriti śabdānukaraṇaṃ*) Dundubhi is an imitation of sound. द्रुमो भिन्न इति वा (*drumo bhinna iti vā*) Or it is a tree that is cut. दुंदुभ्यतेर्वा स्याच्छब्दकर्मणस्त स्यैषा भवति (*dundubhyatervā syācchabdakarmaṇasta syaiṣā bhavati*) Or it may be from the root dundubh, which has the sense of sound. Of it there is this mantra. (12)
+
+<!-- P3502206 -->
+He shows the derivation of the word dundubhi, which has come in order. The literal sense of the word dundubhi is an imitation of sound: because it sounds dundum as soon as it is struck, the name dundubhi arose. Or dundubhi is formed from drumah bhinnah; the word druma is the first member and the root bhid is the second member. It is the instrument made by felling a tree, cutting it well and hollowing it, and covering one side with hide. It is called nagari or bheri. The mantra that will be quoted next conveys the praise of the dundubhi.
+
+<!-- P3502207 -->
+Thus in the ninth chapter of the Nirukta commentary composed by Sri Yaskamuni the twelfth khanda is concluded.
+
+<!-- P3502208 -->
+Now the thirteenth khanda (section).
+
+<!-- P3502209 -->
+उपश्वासय पृथिवीमुत द्यां पुरुत्रा ते मनुतां विष्ठितं जगत् (*upaśvāsaya pṛthivīmuta dyāṃ purutrā te manutāṃ viṣṭhitaṃ jagat*) Fill the earth and the sky with your sound; may the world, which is spread in many places, hear you. स दुंदुभे सजूरिंद्रेण देवैर्दूराद्दवीयो अप सेध शत्रून् (*sa dundubhe sajūrindreṇa devairdūrāddavīyo apa sedha śatrūn*) O dundubhi, in company with Indra and the gods, drive the enemies far away. (Rigveda Samhita 6-47-29) उप श्वासय पृथिवी च दिवं च (*upa śvāsaya pṛthivī ca divaṃ ca*) Make the earth and the sky resound. बहुधाते घोषं मन्यतां विष्ठितं स्थावरं जंगमं च (*bahudhāte ghoṣaṃ manyatāṃ viṣṭhitaṃ sthāvaraṃ jaṅgamaṃ ca*) May all that stands, both the immovable and the moving, hear your sound in many ways. यत्स दुं- दुभे सहजोषण इंद्रेण च देवैश्च (*yatsa duṃ- dubhe sahajoṣaṇa indreṇa ca devaiśca*) O dundubhi, you who are served together with Indra and the gods, दूराद्दूर तरमप सेध शत्रूनिषधिरिषूणां निधानं तस्यैषा भवति (*dūrāddūra taramapa sedha śatrūniṣadhiriṣūṇāṃ nidhānaṃ tasyaiṣā bhavati*) Drive away from afar, farther still, the enemies; the ishudhi is the receptacle of arrows (nidhana, receptacle); of it there is this mantra. (13)
+
+<!-- P3502210 -->
+उप श्वासय पृथिवीमुत द्यां पुरुत्रा ते मिनुतां विष्ठितं जगत् (*upa śvāsaya pṛthivīmuta dyāṃ purutrā te minutāṃ viṣṭhitaṃ jagat*) Fill the earth and the sky with your sound; may the world, which is spread in many places, hear you. स दुंदुभे सजूरिंद्रेण देवैर्दूराद्दवीयो अपसेध शत्रून् (*sa dundubhe sajūrindreṇa devairdūrāddavīyo apasedha śatrūn*) O dundubhi, in company with Indra and the gods, drive the enemies far away. (Rigveda Samhita 6-47-29)
+
+<!-- P3502211 -->
+He quotes the mantra that praises the dundubhi. O dundubhi, fill heaven and earth with your sound. May the immovable and the moving hear your manifold sounds. You, who are served by Indra together with the other deities, drive away our enemies who are very far off.
+
+<!-- P3502212 -->
+उपश्वासय पृथिवीमुप दिवं दिवं च बहुधा ते घोषं मन्यतां विष्ठितां स्थावरं जंगमं च यत्स दुंदुभे (*upaśvāsaya pṛthivīmupa divaṃ divaṃ ca bahudhā te ghoṣaṃ manyatāṃ viṣṭhitāṃ sthāvaraṃ jaṅgamaṃ ca yatsa dundubhe*) Make the earth and the sky resound; may all that stands, both the immovable and the moving, hear your sound in many ways, O dundubhi, सहजोषेण इंद्रेण च देवैश्च दूराद्दूरतरमपसेध शत्रून् (*sahajoṣeṇa indreṇa ca devaiśca dūrāddūrataramapasedha śatrūn*) you who are served together with Indra and the gods; drive the enemies away from afar, farther still.
+
+<!-- P3502213 -->
+He explains the meaning of the mantra. Purutra means of many kinds; vishthitam means special. That which does not move is sthavara, the immovable.
+
+<!-- P3502214 -->
+इषुधिरिषूणां निधानं (*iṣudhiriṣūṇāṃ nidhānaṃ*) The ishudhi is the receptacle of arrows. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (13)
+
+<!-- P3502215 -->
+He shows the derivation of the word ishudhi, which has come in order. Ishudhi means the quiver in which arrows are placed. इषवः धीयंते अत्र इति इषुधिः निधानं (*iṣavaḥ dhīyante atra iti iṣudhiḥ nidhānaṃ*) The arrows are placed in it, therefore ishudhi. Nidhana means support. The mantra that will be stated next conveys the praise of the ishudhi.
+
+<!-- P3502216 -->
+Thus in the ninth chapter composed by Sri Yaskamuni the thirteenth khanda is concluded.
+
+<!-- P3502217 -->
+Now the fourteenth khanda.
+
+<!-- P3502218 -->
+The fourteenth section.
+
+<!-- P3502219 -->
+बह्वीनां पिता बहुरस्य पुत्रश्चिश्चा कृणोति समनावगत्य (*bahvīnāṃ pitā bahurasya putraściścā kṛṇoti samanāvagatya*) The father of many, whose son is many, he makes a sound, knowing the battle. इषुधिः संकाः पृतनाश्च सर्वाः पृष्ठे निदद्धो जयति प्रसूतः (*iṣudhiḥ saṅkāḥ pṛtanāśca sarvāḥ pṛṣṭhe nidaddho jayati prasūtaḥ*) The quiver, tied on the back, discharging its arrows, conquers all the hostile armies. (Rigveda Samhita 6-75-5) बह्वीनां पिता बहुरस्य पुत्र इतीषूनभिप्रेत्य (*bahvīnāṃ pitā bahurasya putra itīṣūnabhipretya*) The father of many, whose son is many: this is said with the arrows in view. प्रस्मयत इवा पाव्रियमूणः (*prasmayata ivā pāvriyamūṇaḥ*) It seems to smile when it is opened. शब्दानुकरणं वा (*śabdānukaraṇaṃ vā*) Or it is an imitation of sound. संकाः सचतेः संपूर्वाद्वा किरतेः (*saṅkāḥ sacateḥ sampūrvādvā kirateḥ*) Sankah is from the root sach, or from the root kir with the prefix sam. पृष्ठे निनद्धो जयति प्रसूत इति व्याख्यातं (*pṛṣṭhe ninaddho jayati prasūta iti vyākhyātaṃ*) The words "tied on the back, it conquers, discharged" have been explained. हस्तघ्नो हस्ते हन्यते (*hastaghno haste hanyate*) Hastaghna is that which is struck on the hand. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (14)
+
+<!-- P3502220 -->
+बह्वीनां पिता बहुरस्य पुत्रश्चिश्चा कृणोति समनावगत्य (*bahvīnāṃ pitā bahurasya putraściścā kṛṇoti samanāvagatya*) The father of many, whose son is many, he makes a sound, knowing the battle. इषुधिः संकाः पृतनाश्च सर्वाः पृष्ठे निनद्धो जयंति प्रसूतः (*iṣudhiḥ saṅkāḥ pṛtanāśca sarvāḥ pṛṣṭhe ninaddho jayanti prasūtaḥ*) The quiver, tied on the back, discharging its arrows, conquers all the hostile armies.
+
+<!-- P3502221 -->
+(Rigveda Samhita 6-75-5)
+
+<!-- P3502222 -->
+He quotes the mantra that conveys the praise of the quiver. The quiver is the protector of the arrows within it. The additional arrows, which are like its sons, protect many. Since it is the support of arrows of many colours, it seems to be laughing. This quiver, tied on the back of kings who know war, gives arrows, and while sounding conquers all the armies.
+
+<!-- P3502223 -->
+बहूनां पिता बहुरस्य पुत्र इषूनभिप्रेत्य (*bahūnāṃ pitā bahurasya putra iṣūnabhipretya*) The father of many, whose son is many: this is said with the arrows in view. प्रस्मयत इवापाव्रियमूणः (*prasmayata ivāpāvriyamūṇaḥ*) It seems to smile when it is opened. शब्दानुकरणं वा (*śabdānukaraṇaṃ vā*) Or it is an imitation of sound. संकाः सचतेः (*saṅkāḥ sacateḥ*) Sankah is from the root sach. संपूर्वाद्वा किरतेः (*sampūrvādvā kirateḥ*) Or from the root kir with the prefix sam. “पृष्ठे निनद्धो जयति प्रसूतः ” (*“pṛṣṭhe ninaddho jayati prasūtaḥ ”*) Tied on the back, it conquers, discharged. इति व्याख्यातम् (*iti vyākhyātam*) This has been explained.
+
+<!-- P3502224 -->
+He explains the meaning of the mantra. The relation of father and son is spoken of here with reference to the arrow. The sense seen here is that what protects men is a son. For shishcha krinoti the commentary says prasmayata iva. Since the quiver holds arrows with many kinds of feathers, it seems to laugh when its cover is opened. Or it sounds because the arrows are drawn out. The meaning of the remaining words is clear.
+
+<!-- P3502225 -->
+हस्तघ्नो हस्ते हन्यते (*hastaghno haste hanyate*) Hastaghna is that which is struck on the hand. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this mantra. (14)
+
+<!-- P3502226 -->
+He shows the derivation of the word hastaghna, which has come in order. Hastaghna means the leather glove for the hand. It is worn on both hands in battle. Therefore it is rubbed and troubled by the bowstring (mauvi) and the like. When hasta is the prior member, the suffix ka is added to the root hana and the form hastaghna results. The mantra that will be stated next sets forth the praise of this hastaghna.
+
+<!-- P3502227 -->
+Thus in the ninth chapter composed by Sri Yaskamuni
+
+<!-- P3502228 -->
+the fourteenth khanda is concluded.
+
+<!-- P3502229 -->
+Now the fifteenth khanda.
+
+<!-- P3502230 -->
+The fifteenth section.
+
+<!-- P3502231 -->
+अहिरिव भोगैः पर्येति बाहुं ज्याया हेतिं परिबाध- मानः (*ahiriva bhogaiḥ paryeti bāhuṃ jyāyā hetiṃ paribādha- mānaḥ*) Like a snake with its coils it goes around the arm, warding off the blow of the bowstring. हस्तघ्नो विश्वा वयुनानि विद्वान्पुमान्पुमांसं परि पातु विश्वतः (*hastaghno viśvā vayunāni vidvānpumānpumāṃsaṃ pari pātu viśvataḥ*) May the hand-guard, knowing all things, protect the man from every side. (Rigveda Samhita 6-75-14) अहिरिव भोगैः परिवेष्टयति बाहुं ज्यायावधात् परित्रायमाणो हस्तघ्नः सर्वाणि प्रज्ञानानि प्रजानन् (*ahiriva bhogaiḥ pariveṣṭayati bāhuṃ jyāyāvadhāt paritrāyamāṇo hastaghnaḥ sarvāṇi prajñānāni prajānan*) Like a snake with its coils it encircles the arm, protecting it from the blow of the bowstring; the hastaghna, knowing all the knowledges. पुमान् पुरुमना भवति (*pumān purumanā bhavati*) Puman is one who has a full mind. पुंसतेर्वाभीशवो (*puṃsatervābhīśavo*) Or from the root pums; the abhishus, व्याख्यातास्तेषामेषा भवति (*vyākhyātāsteṣāmeṣā bhavati*) have been explained; of them there is this mantra. (15)
+
+<!-- P3502232 -->
+अहिरिव भोगैः पर्येति बाहुं ज्याया हेतिं परिबाधमानः (*ahiriva bhogaiḥ paryeti bāhuṃ jyāyā hetiṃ paribādhamānaḥ*) Like a snake with its coils it goes around the arm, warding off the blow of the bowstring. हस्तघ्नो विश्वा वयुनानि विद्वान् पुमान्पुमांसं परिपातु विश्वतः (*hastaghno viśvā vayunāni vidvān pumānpumāṃsaṃ paripātu viśvataḥ*) May the hand-guard, knowing all things, protect the man from every side.
+
+<!-- P3502233 -->
+(Rigveda Samhita 5-1-21) **NOTE**
+
+<!-- P3502234 -->
+He quotes the mantra that speaks the praise of the hastaghna. Warding off the injury caused by the mauvi, it covers the hand of the archer with its body like a serpent. May this glove, knowing all that is to be known, protect the man who bears the bow, like a trusted person, in every way.
+
+<!-- P3502235 -->
+अहिरिव भोगैः परिवेष्टयति बाहुं ज्याया वधात् परित्रायमाणो हस्तघ्नः सर्वाणि प्रज्ञानानि प्रजानन् (*ahiriva bhogaiḥ pariveṣṭayati bāhuṃ jyāyā vadhāt paritrāyamāṇo hastaghnaḥ sarvāṇi prajñānāni prajānan*) Like a snake with its coils it encircles the arm, protecting it from the blow of the bowstring; the hastaghna, knowing all the knowledges.
+
+<!-- P3502236 -->
+He explains the meaning of the mantra. As a snake coils, it coils round the hand and covers it. It protects from the blow of the mauvi. Vayunani is stated among the synonyms of prajnana. (Nigham. 2-9-10)
+
+<!-- P3502237 -->
+पुमान् पुरुमना भवति पुंसतेर्वा (*pumān purumanā bhavati puṃsatervā*) Puman is one who has a full mind, or it is from the root pums.
+
+**Progress note:** Done through PDF page 312
