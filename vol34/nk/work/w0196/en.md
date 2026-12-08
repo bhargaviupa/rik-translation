@@ -1,0 +1,32 @@
+[P3404512]
+The example verse containing the word ⟦ಚೋಷ್ಕೂಯಮಾಣಃ⟧: ⟦ನಿ ಸರ್ವಸೇನ ಇಷುಧೀಁ ರಸಕ್ತ ಸಮುರ್ಯೋ ಗಾ ಅಜತಿ ಯಸ್ಯ ವಷ್ಟಿ⟧ ⟦ಚೋಷ್ಕೂಯಮಾಣ ಇಂದ್ರ ಭೂರಿ ವಾಮಂ ಮಾ ಪಣಿರ್ಭೂರಸ್ಮದಧಿ ಪ್ರವೃದ್ಧ⟧ (Rigveda Samhita 1-33-3) He with all his host has fastened his quivers firmly on his shoulder; the lord drives the cows to whom he wishes; calling out, O Indra, much precious wealth, do not be a trader towards us, O exalted one. Its meaning: Indra, the lord of all the gods, together with all his armies, has bound his quivers firmly to his shoulder. O Indra, supremely wealthy, go on providing us more and more of the wealth we desire in the form of cattle. But do not ask us for their price and behave towards us like a merchant.
+
+[P3404513]
+The example of a verse containing the word ⟦ಚೋಷ್ಕೂಯತೇ⟧: ⟦ಶೃಣ್ವೇ ವೀರ ಉಗ್ರಮುಗ್ರಂ ದಮಾಯನ್ನನ್ಯಮನ್ಯಮತಿನೇನೀಯಮಾನಃ⟧ ⟦ವಿಧಮಾನದ್ವಿಳುಭಯಸ್ಯ ರಾಜಾ ಚೋಷ್ಕೂಯತೇ ವಿಶ ಇಂದ್ರೋ ಮನುಷ್ಯಾನ್⟧ (Rigveda Samhita 6-47-16) The hero is heard of, subduing the fierce one after the fierce one, leading one after another beyond; the king of both, who scatters the haughty, Indra calls out the peoples, the men. Its meaning: Indra, who goes on destroying even the enemy of most terrible power and setting different singers one after another in turn, is famed as the mighty one. Indra, who hates the wealthy who strut in pride, and who is lord of both heaven and earth, calls his worshippers again and again and gives them encouragement and protection. 60 **NOTE**{the number 60 stands in the Kannada text here, before the words ಚೋಷ್ಕೂಯಮಾಣಃ ಮತ್ತು ಚೋಷ್ಕೂಯತೇ; it may be a stray page number} The two words ⟦ಚೋಷ್ಕೂಯಮಾಣಃ⟧ and ⟦ಚೋಷ್ಕೂಯತೇ⟧ are synonyms, that is, both words have the same kind of meaning. For the Vedic sentence ⟦ಚೋಷ್ಕೂಯಮಾಣ ಇಂದ್ರ ಭೂರಿ ವಾಮಂ⟧ the explanation is ⟦ದದದಿಂದ್ರ ಬಹು ವನನೀಯಂ⟧: Indra gives much wealth that is greatly desired. Indra destroys (scatters) and drives away the wicked who do not press Soma, that is, do not perform sacrifice, and who strut in pride. He invites for their protection the good people who press Soma and perform sacrifice, that is, he protects them. The chief purport of the etymology is that Indra is king (lord) of both worlds, the heavenly world (heaven) and the earth.
+
+[P3404514]
+⟦ಸುಮತ್⟧ (97) ⟦ಸುಮಸ್ತ್ವಯಮಿತ್ಯರ್ಥಃ⟧ the meaning is: of itself. "⟦ಉಪ ಪ್ರಾಗಾತ್ಸುಮನ್ಮಧಾಯಿ ಮನ್ಮ⟧". ⟦ಉಪಪ್ರೈತು ಮಾಂ ಸ್ವಯಂ ಯನ್ತ್ರೋ ಮನೋಽಧ್ಯಾಯಿ ಯಜ್ಞೀ-ನೇತ್ಯಾಶ್ವಮೇಧಿಕೋ ಮಂತ್ರಃ⟧ May that which my mind has held come to me of itself: this is a mantra of the horse sacrifice (3). The example verse: ⟦ಉಪ ಪ್ರಾಗಾತ್ಸು ಮನ್ಮೇಽಧಾಯಿ ಮನ್ಮ ದೇವಾನಾಮಾಶಾ ಉಪ ವೀತಪೃಷ್ಠಃ⟧ ⟦ಅನ್ವೇನಂ ವಿಪ್ರಾ ಋಷಯೋ ಮದಂತಿ ದೇವಾನಾಂ ಪುಷ್ಟೇ ಚಕೃಮಾ ಸುಬಂಧುಂ⟧ (Rigveda Samhita 1-162-7) The well-thought prayer has been placed in me and has come; the one with the shapely back has come to the hopes of the gods; the inspired seers rejoice after him; we have made a good kinsman for the nourishment of the gods. Its meaning: This horse, the fruit of the sacrifice, has approached of its own accord and has been held by me. Therefore let it approach to fulfil the wishes of the gods. We shall prepare this horse, which has come for the sacrifice, which has a well-nourished back and an excellent bond, for the nourishment of the gods who desire it. May the wise priests also approve, saying that our rite is excellent, and so show their satisfaction.
+
+[P3404515]
+⟦ಸುಮತ್⟧ ⟦ಸುಮತ್ಸ್ವಯಮಿತ್ಯರ್ಥಃ⟧ (Ni. 6-22): quoting this sentence of the author of the Nirukta, Sayana has given this word the meaning of itself. The purport is that the fruit may come of itself. The word ⟦ಸುಮತ್⟧ has not only the meaning ⟦ಸ್ವಯಂ⟧, that is, of its own accord, but also the meanings ⟦ಕಲ್ಯಾಣಃ⟧, ⟦ಶೋಭನ⟧ and ⟦ಭದ್ರ⟧, that is, auspicious, beautiful and good. This has been explained earlier with examples.
+
+[P3404516]
+⟦ಮನ್ಮ⟧ ⟦ಮನನೀಯ⟧ means worthy of meditation. Although the word ⟦ಮನ್ಮ⟧ means, by the parts of the word, the wish of the mind, in the verses of the Rigveda Samhita the use of this word designates a thing showing an excellent desire. The author of the Nirukta, quoting this very verse, has explained the meaning of this word as above (Ni. 6. 22). In this context Durgacarya, explaining the word, has taken ⟦ಮನ್ಮ⟧ ⟦ಮನನೀಯಮರ್ಥಜಾತಂ⟧ to mean a thing that is held in regard. The thing held in regard may be the fruit of the sacrifice;
+
+[P3404517]
+it may be praise, it may be an oblation. The meaning becomes: the fruit that is in hand and worthy of meditation. In sentences such as ⟦ಅಗ್ನಿಃ ಪ್ರತ್ನೇನ ಮನ್ಮನಾ⟧ (Ai. Bra. 1. 4) too, the superior meaning of this word can be noticed.
+
+[P3404518]
+For ⟦ವಿಪ್ರಃ ಋಶಯಃ⟧ two kinds of construction are made. First, for ⟦ವಿಪ್ರಾಃ⟧ the separate meaning wise priests is given, and then, making it an epithet of ⟦ಋಶಯಃ⟧, another meaning is given: wise men having the eye of knowledge beyond the world.
+
+[P3404519]
+(⟦ಕ್ರಮಾರ್ಥವಂ⟧ **NOTE**{ಕ್ರಮಾರ್ಥವಂ: the word in brackets is unclear}) ⟦ಪರೇ ಮಾ ನೋ ಮೇಧ್ಯಸ್ಯಾಶ್ವಸ್ಯ ಸಂಸ್ತವಃ⟧ ⟦ಈರ್ಮಾಂತಾಸ ಇತಿ ತ್ವಸ್ಯಾಂ ನೀಯಮಾನಂ ಪ್ರಶಂಸತಿ⟧ (Brihaddevata 4-27) The praises of the sacrificial horse come after; in the verse beginning with Irmantasa he praises the horse as it is being led. The hymn beginning with the verse ⟦ಮಾ ನೋ ಮಿತ್ರೋ ವರುಣೋ⟧ (1-162-1) and the hymn beginning with the verse ⟦ಯದಕ್ರಂದಃ ಪ್ರಥಮಂ ಜಾಯಮಾನಃ⟧ (1-163-1) are compositions in praise of the sacrificial horse. In verses such as ⟦ಈರ್ಮಾಂತಾಸಃ ಸಿಲಿಕವಧ್ಯಮಾಸಃ⟧ (1-163-10) there is a description of the sacrificial horse grown strong.
+
+[P3404520]
+⟦ಸ್ವಯೊಥ್ಯಾಸ್ತಸ್ಯ ಚೈವಾತ್ರ ಬಹವಃ ಸಂಸ್ತುತಾ ಹಯಾಃ⟧ ⟦ನಿಯುಕ್ತಾಶ್ಚಾನಿಯುಕ್ತಾಶ್ಚ ಪ್ರಸಂಗಾದನುಕೀರ್ತಿತಾಃ⟧ Here many horses of his have also been praised, harnessed and not harnessed, mentioned in passing **NOTE**{ಸ್ವಯೊಥ್ಯಾಸ್ತಸ್ಯ: the first word of the verse is unclear}.
+
+[P3404521]
+Along with this sacrificial horse, other horses too, whether for help or for ornament, whether harnessed or not harnessed, are also praised incidentally.
+
+[P3404522]
+⟦ಸಂಜ್ಞಪ್ತವದಸಂಜ್ಞಪ್ತಂ ಭವಿಷ್ಯಂ ಚಾಹ ಭೂತವತ್⟧ ⟦ತಸ್ಯ ಮಾಂಸಸ್ಯ ಸೂನಸ್ಯ ಚರೂಣಾಂ ಹವಿಷಸ್ತಥಾ⟧ He speaks of what is not yet slain as if slain, and of the future as if past; of its flesh, of the slaughter, of the cooked offerings and the oblation likewise. ⟦ವಾಸೋಽಧಿವಾಸಸೋಶ್ಚಾತ್ರ ಯದ್ವಿಶಸ್ಯಂ ಚ ಕೀರ್ತಿತಂ⟧ ⟦ಗಾತ್ರಸ್ಯ ಶೂಲಸ್ಫಾಣಾನಾಂ ಸ್ವಧಿತೇಶ್ಚ ಪ್ರಕೀರ್ತನಂ⟧ Here the garment and the covering, and what is to be cut up, are mentioned; the limbs, the spits, the boiling vessels and the knife are proclaimed. ⟦ಭಾಗಸ್ಯ ಕೀರ್ತನಂ ಚಾತ್ರ ಇಂದ್ರಾಪೂಷ್ಣೋಃ ಸಹ ಸ್ತುತಿಃ⟧ (Br. De. 4-25-31) And here the portion is mentioned, and the joint praise of Indra and Pushan.
