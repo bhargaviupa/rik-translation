@@ -4249,4 +4249,92 @@ To the root nuda, meaning impelling, the Unadi suffix dau. Since it has the mark
 <!-- P3401359 -->
 अनुष्टुभमनु चर्य्यमाणमिंद्रम् (*anuṣṭubhamanu caryyamāṇamindram*) (Rigveda Samhita 8-2-10-4) (Indra, who goes along following the Anushtubh).
 
-**Progress note:** Done through PDF page 259
+<!-- done W0056 (PDF pp. 259-265) -->
+<!-- P3401360 -->
+(52) धेनुः (*dhenuḥ*) Dhenu. To the root dhet, meaning drinking, by the sutra धेट इत्च (*dheṭa itca*) (Unadi 3-33) the suffix nu, and the root is replaced by i-ending. The i is stated as an exception to the a of dhenu. All take these; the rain produced by it is drunk by all. Or the meaning is that they, like a cow, give all desires. In the commentary it is said: एकःशब्दः सम्यक् ज्ञातः सुष्टु प्रयुक्तः स्वर्गे लोके कामधुक् भवति (*ekaḥśabdaḥ samyak jñātaḥ suṣṭu prayuktaḥ svarge loke kāmadhuk bhavati*) (a single word, rightly known and well used, becomes in the heavenly world a wish-granting cow). The meaning is that even a single word, well understood and used, gives all desired objects. The Vedic text for this: आधेन्वा चरति माययैष वाचं शुश्रुवां अफलामपुष्पाम् (*ādhenvā carati māyayaiṣa vācaṃ śuśruvāṃ aphalāmapuṣpām*) (Rigveda Samhita 8-2-33-33-5) (he goes about with the cow by trickery, having heard a fruitless, flowerless speech); अभि सप्त धेनवः (*abhi sapta dhenavaḥ*) (Rigveda Samhita 7-3-16-5) (the seven cows); नेष्टुः सचंत धेनवः (*neṣṭuḥ sacanta dhenavaḥ*) (Rigveda Samhita 2-5-26-3) (the cows attend the Neshtri).
+
+<!-- P3401361 -->
+(53) वल्गुः (*valguḥ*) Valgu. To the root vala, meaning covering, by the sutra वर्लेगुर्क् च (*varlegurk ca*) (Unadi 1-19) the suffix u. The augment gu. Since it has the marker k, if it comes as a final part, it becomes valgu. The meaning is that they cover the world, or that it pervades. If the root vala is given the sense of sound, the meaning is that it makes a sound such as roaring. Example:
+
+<!-- P3401362 -->
+अयं नाभा वसति वल्गुवो गृहे (*ayaṃ nābhā vasati valguvo gṛhe*) (Rigveda Samhita 8-2-1-4) (this one dwells in the house of the lovely one).
+
+<!-- P3401363 -->
+(34) गल्भा (*galbhā*) Galbha. It is said in the bhu group that galbha is a root. Skandasvamin has stated the sense of filling for its word. That which fulfils all desires is galbha. When this is the upapada, to the root da, meaning giving, by the sutra आतोऽनुपसर्गे कः (*āto 'nupasarge kaḥ*) the suffix ka. By आतो लोप इट च (*āto lopa iṭa ca*) the a of the root is dropped. Since it ends in a, tap. The meaning is that which gives all desires. A Vedic text as an example for this must be sought.
+
+<!-- P3401364 -->
+(35) सरः (*saraḥ*) Saras. To the root sri, meaning motion, the Unadi suffix asun. With this as cause, guna for the ri of the root. Saras becomes a word ending in s. Since the roots of motion are said to have the sense of knowing, the meaning is that the goddess of speech, by which everything is known, is known by the learned, and goes when called. Madhava has said that speech in the form of hymns and teaching is saras. Example:
+
+<!-- P3401365 -->
+सतो न पर्णमभितो वदंतः (*sato na parṇamabhito vadantaḥ*) (Rigveda Samhita 3-7-4-2) (speaking on all sides like the leaf of the existent).
+
+<!-- P3401366 -->
+(36) सुपर्णी (*suparṇī*) Suparni. This has been explained under the names of rays (3-15). To the word suparna, in the feminine, by the sutra पाकर्णपर्णपुष्पफलमूल (*pākarṇaparṇapuṣpaphalamūla*) (Panini sutra 4-1-64) the suffix nish. By यस्येति च (*yasyeti ca*) the preceding a is dropped. A Vedic text as an example for this must be sought.
+
+<!-- P3401367 -->
+(37) बेकुरा (*bekurā*) Bekura. The root bha, meaning shining, being the upapada, to the root kri the Unadi suffix ka. Although it begins with a labial, by Vedic usage the ri of the root becomes u, with r following. Since it is included in the prishodara group, the bh becomes b and the a becomes e. Since it ends in a, tap. The meaning is that which makes the user shine. In the Tandya Maha Brahmana it is said: बेकुरानमूसि जुष्वा (*bekurānamūsi juṣvā*) (you are Bekura, accept). Bharatasvamin says in the commentary that the word bekura is from the root vya, expressing the act of pervading. Thus fifty-seven are the names of speech.
+
+<!-- P3401368 -->
+While stating the names of rivers, the mantra beginning devanam, as the context required, was explained. Now we shall explain the matters of the names of speech. The word vak is formed from the root vach, meaning to say. Among these names of speech the word Sarasvati is also included. This word Sarasvati has two kinds of meaning. Sarasvati means the deity of that name. This matter will be explained later; that is, when the mantra beginning pavaka nah sarasvati is explained (Nirukta 11-36), the matter of the deity Sarasvati will be told. This word Sarasvati has also another meaning, the river of that name. That I shall explain now here.
+
+<!-- P3401369 -->
+इति त्रयोविंशः खंडः (*iti trayoviṃśaḥ khaṇḍaḥ*) Thus the twenty-third section (khanda).
+
+<!-- P3401370 -->
+Here the twenty-third section is completed.
+
+<!-- P3401371 -->
+Now the twenty-fourth section (khanda).
+
+<!-- P3401372 -->
+The twenty-fourth section.
+
+<!-- P3401373 -->
+इयं शुष्मेभिर्बिसखा इवारुजत्सानु गिरीणां तविषेभिरूर्मिभिः (*iyaṃ śuṣmebhirbisakhā ivārujatsānu girīṇāṃ taviṣebhirūrmibhiḥ*) (This one, with her forces, like diggers of lotus-stalks, has broken the ridge of the mountains with her mighty waves) पारावतघ्नीमवसे सुवृक्तिभिः सरस्वतीमा विवासेम धीतिभिः (*pārāvataghnīmavase suvṛktibhiḥ sarasvatīmā vivāsema dhītibhiḥ*) (the Sarasvati who strikes the far banks; for help may we serve her with good hymns and with devotions) (Rigveda Samhita 6-61-2). इयं शुष्मैः शोषणैः (*iyaṃ śuṣmaiḥ śoṣaṇaiḥ*) (this one with shushmas, with dryings up); शुष्ममिति बलनाम शोषयुतीति सतो (*śuṣmamiti balanāma śoṣayutīti sato*) (shushma is a name of strength, from the existent, because it dries up); बिसं बिस्यतेर्भेदनकर्मणो वृद्धिकर्मणो वा (*bisaṃ bisyaterbhedanakarmaṇo vṛddhikarmaṇo vā*) (bisa is from bisyati, an act of splitting or an act of growing); सानु समुच्छ्रितं भवति समुन्नन्नमिति वा (*sānu samucchritaṃ bhavati samunnannamiti vā*) (sanu is that which is raised up, or that which is lifted up) महद्भि-रूर्मिभिः (*mahadbhi-rūrmibhiḥ*) (with great waves) पारावतघ्नीं पारावारघातिनीं पारं परं भवत्यवारमवरमवनाय सुप्रवृत्ताभिः शोभनाभिः स्तुतिभिः सरस्वतीं नदीं कर्मभिः परिचरे (*pārāvataghnīṃ pārāvāraghātinīṃ pāraṃ paraṃ bhavatyavāramavaramavanāya supravṛttābhiḥ śobhanābhiḥ stutibhiḥ sarasvatīṃ nadīṃ karmabhiḥ paricare*) (parava-tagh-nim means striker of the far and near banks; para is the far, avara the near; for protection, with well-directed, beautiful praises, may we serve the river Sarasvati with acts). वोदकनामा-न्युत्तराण्येकशतमुदकं कस्मादुनत्तीति सतो नदीनामा न्युत्तराणि सप्तत्रिंशन्नद्यः कस्मान्नदना इमा भवंति शब्दवत्यो बहुलमासां नैघंटुकं वृत्तमाश्चर्यमिव प्राधान्येन (*vodakanāmā-nyuttarāṇyekaśatamudakaṃ kasmādunattīti sato nadīnāmā nyuttarāṇi saptatriṃśannadyaḥ kasmānnadanā imā bhavanti śabdavatyo bahulamāsāṃ naighaṇṭukaṃ vṛttamāścaryamiva prādhānyena*) (The next one hundred and one are names of water: why is water called udaka? Because it wets. Then the thirty-seven names of rivers: why are these nadis? Because they are sounding; of them the Nighantu usage is mostly marvelous, as it were, in prominence.) तत्रेतिहासमाचक्षते विश्वामित्रऋषिः सुदासः पैजवनस्य पुरोहितो बभूव (*tatretihāsamācakṣate viśvāmitraṛṣiḥ sudāsaḥ paijavanasya purohito babhūva*) (Here they tell a story: the sage Vishvamitra was the priest of Sudas, the Paijavana.) विश्वामित्रः सर्वमित्रः सर्वं संस्कृतं सुदाः कल्याणदानः पैजवनः पिजवनस्य पुत्रः पिजवनः पुनः स्पर्धनीयजवो वा मिश्रीभावगतिर्वा (*viśvāmitraḥ sarvamitraḥ sarvaṃ saṃskṛtaṃ sudāḥ kalyāṇadānaḥ paijavanaḥ pijavanasya putraḥ pijavanaḥ punaḥ spardhanīyajavo vā miśrībhāvagatirvā*) (Vishvamitra is the friend of all, all refined; Sudas is of auspicious gifts; Paijavana is the son of Pijavana; Pijavana is one of enviable speed, or of a mixed course.) स वित्तं गृहीत्वा विपाट्छुतद्र्योः संभेदमाययावनु-ययुरितरे (*sa vittaṃ gṛhītvā vipāṭchutadryoḥ sambhedamāyayāvanu-yayuritare*) (Having taken wealth, he came to the confluence of the Vipas and Shutudri, and the others followed.) स विश्वामित्रो नदीस्तुष्टाव (*sa viśvāmitro nadīstuṣṭāva*) (That Vishvamitra praised the rivers.) गाथा भवतेत्यपि द्विवदपि बहुवत्तद्दृष्ट्विवदुपरिष्टात्तद्व्याख्यास्यामोऽ-थैतद्बहुवत् (*gāthā bhavatetyapi dvivadapi bahuvattaddṛṣṭvivadupariṣṭāttadvyākhyāsyāmo '-thaitadbahuvat*) (There is also a gatha; as in the dual, so in the plural; having seen it so, we shall explain it later; now this in the plural.) (24)
+
+<!-- P3401374 -->
+अथैतन्नदीवत् (*athaitannadīvat*) Now this one in the manner of a river.
+
+<!-- P3401375 -->
+Now the meaning of the word Sarasvati will be explained with reference to the river.
+
+<!-- P3401376 -->
+इयं शुष्मेभिर्बिसखा इवारुजत्सानु गिरीणां तवि-षेभिरूर्मिभिः (*iyaṃ śuṣmebhirbisakhā ivārujatsānu girīṇāṃ tavi-ṣebhirūrmibhiḥ*) (This one with her forces, like diggers of lotus-stalks, has broken the ridge of the mountains with her mighty waves) पारावतघ्नी मवसे सुवृक्तिभिः सरस्वती-माविवासेम धीतिभिः (*pārāvataghnī mavase suvṛktibhiḥ sarasvatī-māvivāsema dhītibhiḥ*) (the Sarasvati who strikes the far banks; for help may we serve her with good hymns and devotions). इयं शुष्मैः शोषणैः (*iyaṃ śuṣmaiḥ śoṣaṇaiḥ*) (This one with shushmas, with dryings up.) शुष्म मिति बलनाम शोषयतीति सतः (*śuṣma miti balanāma śoṣayatīti sataḥ*) (Shushma is a name of strength, from the existent, because it dries up.) बिसं बिस्यतेर्भेदनकर्मणो वृद्धिकर्मणो वा (*bisaṃ bisyaterbhedanakarmaṇo vṛddhikarmaṇo vā*) (Bisa is from bisyati, an act of splitting or of growing.) सानु समुच्छ्रितं भवति समुन्नन्नमिति वा (*sānu samucchritaṃ bhavati samunnannamiti vā*) (Sanu is that which is raised up, or that which is lifted up.) महद्भिरूर्मिभिः पारावतघ्नीं पारावारघातिनीं (*mahadbhirūrmibhiḥ pārāvataghnīṃ pārāvāraghātinīṃ*) (With great waves; parava-tagh-ni, the striker of the far and near banks.) पारं परं भवति (*pāraṃ paraṃ bhavati*) (Para is the far.) अवारमवरं (*avāramavaraṃ*) (Avara is the near.) अवनाय सुप्रवृत्ताभिः शोभनाभिः स्तुतिभिः सरस्वतीं नदीं कर्मभिः परिचरेमु (*avanāya supravṛttābhiḥ śobhanābhiḥ stutibhiḥ sarasvatīṃ nadīṃ karmabhiḥ paricaremu*) (For protection, with well-directed, beautiful praises, may we serve the river Sarasvati with acts.)
+
+<!-- P3401377 -->
+The meaning of the rik beginning इयं शुष्मेभिः (*iyaṃ śuṣmebhiḥ*) is as follows.
+
+<!-- P3401378 -->
+This Sarasvati, in the form of a river, easily breaks through the high places of the mountains with her powerful and great waves, as one digs through mud for a lotus stalk. Let us serve, for protection, with excellent praises and excellent acts, this river Sarasvati, who brings down trees and banks in distant lands.
+
+<!-- P3401379 -->
+Shushma means strength. For the word shushma is formed from the root shoshayati, meaning to press, and since it presses everything with its strength, the meaning strength has become established for the word shushma. Bisam means the stalk of a lotus. This word is formed from the root bisyati, meaning to cut, to break into pieces, or to grow. The word sanu means a high place, an elevated place, a peak. This river Sarasvati, with her great waves, destroys her two banks, cutting them as easily as one cuts a tender lotus stalk. That is, by the flood of the river both banks collapse and merge into the water of the river. Param means other (param) or what is far away. Avaram means what is near. Paravatam means the two banks, the far (opposite) and the near. Paravatghnim means the river that flows breaking her two banks. May we serve, for our protection, this river Sarasvati flowing between two such banks, with well-composed praises recited clearly and with proper accent, or with excellently performed acts of worship and the like.
+
+<!-- P3401380 -->
+अथोदकनामानि (*athodakanāmāni*) Now the names of water.
+
+<!-- P3401381 -->
+The following one hundred and one names are names of water (udaka): (1) अर्णः (*arṇaḥ*) (2) क्षोदः (*kṣodaḥ*) (3) क्षद्मः (*kṣadmaḥ*) (4) नभः (*nabhaḥ*) (5) अम्भः (*ambhaḥ*) (6) कबंधम् (*kabandham*) (7) सलिलम् (*salilam*) (8) वाः (*vāḥ*) (9) वनम् (*vanam*) (10) घृतम् (*ghṛtam*) (11) मधु (*madhu*) (12) पुरीषम् (*purīṣam*) (13) पिप्पलम् (*pippalam*) (14) क्षीरम् (*kṣīram*) (15) विषम् (*viṣam*) (16) रेतः (*retaḥ*) (17) कशः (*kaśaḥ*) (18) जन्म (*janma*) (19) बृबूकम् (*bṛbūkam*) (20) बुसम् (*busam*) (21) तुग्र्या (*tugryā*) (22) बुर्बरम् (*burbaram*) (23) सुक्षेम (*sukṣema*) (24) धरणम् (*dharaṇam*) (25) सिरा (*sirā*) (26) अररिंदानि (*ararindāni*) (27) ध्वस्मन्वत् (*dhvasmanvat*) (28) जामि (*jāmi*) (29) आयुधानि (*āyudhāni*) (30) क्षपः (*kṣapaḥ*) (31) आहिः (*āhiḥ*) (32) अक्षरम् (*akṣaram*) (33) स्रोतः (*srotaḥ*) (34) तृप्तिः (*tṛptiḥ*) (35) रसः (*rasaḥ*) (36) उदकम् (*udakam*) (37) पयः (*payaḥ*) (38) सरः (*saraḥ*) (39) भेषजम् (*bheṣajam*) (40) सहः (*sahaḥ*) (41) शवः (*śavaḥ*) (42) यहः (*yahaḥ*) (43) ओजः (*ojaḥ*) (44) सुखम् (*sukham*) (45) क्षत्रम् (*kṣatram*) (46) आवयाः (*āvayāḥ*) (47) शुभम् (*śubham*) (48) यादुः (*yāduḥ*) (49) भूतम् (*bhūtam*) (50) भुवनम् (*bhuvanam*) (51) भविष्यत् (*bhaviṣyat*) (52) महत् (*mahat*) (53) आपः (*āpaḥ*) (54) व्योम (*vyoma*) (55) यशः (*yaśaḥ*) (56) महः (*mahaḥ*) (57) सर्णीकम् (*sarṇīkam*) (58) स्वृतीकम् (*svṛtīkam*) (59) सतीनम् (*satīnam*) (60) गहनम् (*gahanam*) (61) गभीरम् (*gabhīram*) (62) गुभरम् (*gubharam*) (63) ईम् (*īm*) (64) अन्नम् (*annam*) (65) हविः (*haviḥ*) (66) सद्म (*sadma*) (67) सदनम् (*sadanam*) (68) ऋतम् (*ṛtam*) (69) योनिः (*yoniḥ*) (70) ऋतस्ययोनिः (*ṛtasyayoniḥ*) (71) सत्यम् (*satyam*) (72) नीरम् (*nīram*) (73) रयिः (*rayiḥ*) (74) सत् (*sat*) (75) पूर्णम् (*pūrṇam*) (76) सर्वम् (*sarvam*) (77) अक्षितम् (*akṣitam*) (78) बर्हिः (*barhiḥ*) (79) नाम (*nāma*) (80) सर्पिः (*sarpiḥ*) (81) अपः (*apaḥ*) (82) पवित्रम् (*pavitram*) (83) अमृतम् (*amṛtam*) (84) इंदुः (*induḥ*) (85) हेम (*hema*) (86) स्वः (*svaḥ*) (87) सर्गाः (*sargāḥ*) (88) शम्बरम् (*śambaram*) (89) अष्वम् (*aṣvam*) (90) वपुः (*vapuḥ*) (91) अम्बु (*ambu*) (92) तोयम् (*toyam*) (93) तूयम् (*tūyam*) (94) कृपीटम् (*kṛpīṭam*) (95) शुक्रम् (*śukram*) (96) तेजः (*tejaḥ*) (97) स्वधा (*svadhā*) (98) पारि (*pāri*) (99) जलम् (*jalam*) (100) जलाषम् (*jalāṣam*) (101) इदम् (*idam*) इत्येकशतमुदकनामानि (*ityekaśatamudakanāmāni*) These are the one hundred and one names of water. (12)
+
+<!-- P3401382 -->
+The above hundred and one are said in the Nirukta to be names of water. (1) अर्णः (*arṇaḥ*) ऋ-गतौ (*ṛ-gatau*) (ri, in the sense of going; bhu group) उदके सुट्च (*udake suṭca*) (Unadi 4-192) इति अर्तेरसुन्प्रत्ययः (*iti arterasunpratyayaḥ*) (thus the suffix asun after the root ri) अर्यते तत् प्राणिभिरित्यर्णः (*aryate tat prāṇibhirityarṇaḥ*) (that is gone to by living beings, hence arna).
+
+<!-- P3401383 -->
+To the root ri, meaning motion, in the sense of water, the suffix asun and the augment nut. With the suffix as cause, guna for the ri of the root. arn + as. By the sutra रषाभ्यां (*raṣābhyāṃ*) change to n (retroflex). Arnas becomes a word ending in s. The meaning is that it is reached by living beings and goes to low ground. There is also a word arna ending in a; then, since it is included in the pacha group, the suffix ach is to be stated. The meaning is that it is poured from the sky and reaches the earth. Example:
+
+<!-- P3401384 -->
+सृजदर्णांस्यव यप्स्यधा (*sṛjadarṇāṃsyava yapsyadhā*) (Rigveda Samhita 2-4-16-4) (he let loose the waters); अग्ने दिवो अर्ण मच्छा जिगासि (*agne divo arṇa macchā jigāsi*) (Rigveda Samhita 3-1-22-3) (O Agni, you go to the water of heaven).
+
+<!-- P3401385 -->
+(2) क्षोदः (*kṣodaḥ*) Kshoda. To the root kshudir, meaning crushing, the suffix asun. kshud + as. Guna for the light penultimate vowel. Kshodas becomes a word ending in s. क्षुद्यते इति क्षोदः (*kṣudyate iti kṣodaḥ*) (it is crushed, hence kshoda). Water, falling from mountains and the like on stones, is broken into pieces. Example: नावा न क्षोदः प्रदिशः पृथिव्याः (*nāvā na kṣodaḥ pradiśaḥ pṛthivyāḥ*) (Rigveda Samhita 8-1-18-7); याभीरसाज्‍क्षोदसोद्रः पिपॆन्चथुः (*yābhīrasājkṣodasodraḥ pipèncathuḥ*) (Rigveda Samhita 1-7-35-2).
+
+<!-- P3401386 -->
+(3) क्षद्म (*kṣadma*) Kshadma. Skandasvamin has stated the sense of steadiness for the root kshada. The author of the Subodhini has stated the senses of motion and injury. To these, by the sutra अन्येभ्योपि दृश्यंते (*anyebhyopi dṛśyante*) the suffix manin. Kshadman becomes a word ending in n. The meaning is that it remains steady in its own work or on reaching a reservoir, and removes thirst or heat. Example:
+
+<!-- P3401387 -->
+क्षद्मेवार्थीषु तत्त्ररीथ उग्रा (*kṣadmevārthīṣu tattrarītha ugrā*) (Rigveda Samhita 8-6-2-2).
+
+<!-- P3401388 -->
+(4) नभः (*nabhaḥ*) Nabhas. The root is naha, to bind. The initial n of the root. Although the sutra नहेर्दिविभश्च (*naherdivibhaśca*) is stated for the meaning sky, by the rule of variation the suffix asun comes to this root also in the sense of water, and the h is replaced by bh. Nabhas becomes a word ending in s. In the sky it is bound (collected) by clouds; on earth it is resorted to by sprinkling and the like. Or it draws the minds of living beings; living beings always make up their minds to dwell where water is abundant. Or न न भाति (*na na bhāti*) (it does not not shine): they do not fail to shine; the meaning is that, being divine, they shine with their own light. Loss comes to one n and non-loss to the n of the other. The suffix asun has come to the root bha. Or नभः इव नभः (*nabhaḥ iva nabhaḥ*) (nabhas is like nabhas): since it is like the sky, water too is nabhas. Since likeness is mutual, the sky is like water and water like the sky. Because it is like the sky, nabhas is water. Example: मदच्युतमिशानां नभोजाम् (*madacyutamiśānāṃ nabhojām*) (Rigveda Samhita 7-7-25-4); नभोवसा नः परियास्य ध्वरम् (*nabhovasā naḥ pariyāsya dhvaram*) (Rigveda Samhita 7-3-8-5).
+
+**Progress note:** Done through PDF page 265
