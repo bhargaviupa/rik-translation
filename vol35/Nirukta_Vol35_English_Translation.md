@@ -1543,4 +1543,143 @@ The third example is:
 <!-- P3500509 -->
 Its meaning is:
 
-**Progress note:** Done through PDF page 75
+<!-- done W0017 (PDF pp. 75-80) -->
+<!-- P3500510 -->
+O gambler, believe my word. Show respect to it and act accordingly. Do not play at dice. Practise only the cultivation of the land. Enjoy happiness with the wealth earned by it. There the cattle will be, there the wife will be. This very teaching was told to me by Savitr, the impeller of the world and lord of the world.
+
+<!-- P3500511 -->
+Thus ends the third section (khanda) in the seventh chapter. Here the third section in the seventh chapter is concluded.
+
+<!-- P3500512 -->
+Now the fourth section (khanda). The fourth section.
+
+<!-- P3500513 -->
+तद्येनादिष्टदेवता मंत्रास्तेषु देवतोपपरीक्षा (*tadyenādiṣṭadevatā mantrāsteṣu devatopaparīkṣā*) Among the hymns whose deity is not indicated, the deity is to be investigated. यद्देवतः स यज्ञो वा यज्ञांगं वा तद्देवता भवंत्यथान्यत्र यज्ञात्पाजा पत्या इति याज्ञिका (*yaddevataḥ sa yajño vā yajñāṅgaṃ vā taddevatā bhavantyathānyatra yajñātpājā patyā iti yājñikā*) Whatever deity the sacrifice or the part of the sacrifice has, those hymns have that deity. Elsewhere than in the sacrifice, the ritualists say they belong to Prajapati. नाराशंसा इति नैरुक्ता (*nārāśaṃsā iti nairuktā*) The etymologists say they belong to Narashamsa. अपि वा सा कामदेवता स्यात्पायोदेवता वास्ति प्राचारो बहुलं लोके देवदेवत्यमतिथि देवत्यं पितृदेवत्यं (*api vā sā kāmadevatā syātpāyodevatā vāsti prācāro bahulaṃ loke devadevatyamatithi devatyaṃ pitṛdevatyaṃ*) Or it may have a deity of the poet's choice, or many deities; and there is a widespread practice in the world of offerings to gods, to guests and to the fathers. याज्ञदैवतो मंत्र इत्यापि हृदेवता देवता वत्स्तूयंते यथाश्वप्रभृतीन्योषधिपर्यंतान्यथाष्यष्टौ द्वंद्वानि (*yājñadaivato mantra ityāpi hṛdevatā devatā vatstūyante yathāśvaprabhṛtīnyoṣadhiparyantānyathāṣyaṣṭau dvandvāni*) Also, a hymn may have a sacrificial deity, and things that are not deities are praised as if they were deities, from the horse up to the plants, and then there are the eight pairs (Nigh. 3-2, 29-36). स न मन्येतागंतूनिवार्थान्देवतानां प्रत्यक्षदृश्य- मेतद्भवति मूहाभाग्याद्देवताया एक आत्मा बहुधा स्तूयत एकस्या- त्मनोऽन्ये देवाः प्रत्यंगानि भवंत्यपि च सत्त्वानां प्रकृतिभूमभिर्ऋ- षयः स्तुवंतीत्याहुः प्रकृतिसार्वनाम्यूच्चेतरेतरजन्मानो भवंतीतरेतरप्रकृतयः कर्मजन्मान आत्मजन्मान आत्मैवैषां रथो भवत्यात्माश्व आत्मायुधमात्मेषव आत्मा सर्वं देवस्य देवस्य (*sa na manyetāgantūnivārthāndevatānāṃ pratyakṣadṛśya- metadbhavati mūhābhāgyāddevatāyā eka ātmā bahudhā stūyata ekasyā- tmano 'nye devāḥ pratyaṅgāni bhavantyapi ca sattvānāṃ prakṛtibhūmabhirṛ- ṣayaḥ stuvantītyāhuḥ prakṛtisārvanāmyūccetaretarajanmāno bhavantītaretaraprakṛtayaḥ karmajanmāna ātmajanmāna ātmaivaiṣāṃ ratho bhavatyātmāśva ātmāyudhamātmeṣava ātmā sarvaṃ devasya devasya*) One should not think of these as if they were things coming from outside; the greatness of the deities is directly seen; one Self of the deity is praised in many ways; the other gods are the limbs of the one Self; and the seers praise them according to the abundance of the natures of beings, and they are born from one another and have one another as their origin, born of action, born of the Self; the Self alone is their chariot, the Self the horse, the Self the weapon, the Self the arrow; the Self is everything of each god. (4)
+
+<!-- P3500514 -->
+तद्येनादिष्टदेवता मंत्रास्तेषु देवतोपपरीक्षा (*tadyenādiṣṭadevatā mantrāsteṣu devatopaparīkṣā*) Among the hymns whose deity is not indicated, the deity is to be investigated.
+
+<!-- P3500515 -->
+In some hymns the deities are not named specifically. That is, in such a hymn the seer has not praised by naming the deity who is praised. In such a case, how is one to know the deity of that hymn?
+
+<!-- P3500516 -->
+यद्देवतः स यज्ञो वा यज्ञांगं वा तद्देवता भवंति (*yaddevataḥ sa yajño vā yajñāṅgaṃ vā taddevatā bhavanti*) Whatever deity the sacrifice or the part of the sacrifice has, those hymns have that deity.
+
+<!-- P3500517 -->
+What is to be done in such a case is this: in whichever sacrifice, or in whichever ritual part of a sacrifice, the hymn is used when a particular deity is praised, that same deity is to be understood as the deity of that hymn. For example, in आग्नेयोऽग्निष्टोमः (*āgneyo 'gniṣṭomaḥ*) "the Agnishtoma belongs to Agni", Agni is the chief deity in the Agnishtoma sacrifice; so it is also in the ritual part of a sacrifice. The hymn used at the morning pressing has Agni as its deity; the hymn used at the midday pressing has Indra as its deity; the hymn used at the third pressing has the Adityas as its deity.
+
+<!-- P3500518 -->
+अथान्यत्र यज्ञात् प्राजापत्या इति याज्ञिकाः (*athānyatra yajñāt prājāpatyā iti yājñikāḥ*) Elsewhere than in the sacrifice, they belong to Prajapati, say the ritualists.
+
+<!-- P3500519 -->
+Some, that is, those skilled in sacrificial action, say this: for hymns that are unspecified, that is, in which the deity is not stated specifically, the deity is Prajapati; or the deity made manifest by the Brahmana sentences with which the hymn is used, that is the deity of the hymn.
+
+<!-- P3500520 -->
+नाराशंसा इति नैरुक्ताः (*nārāśaṃsā iti nairuktāḥ*) They belong to Narashamsa, say the etymologists.
+
+<!-- P3500521 -->
+5 **NOTE** Some etymologists say this: the word Narashamsa has the meaning Agni or sacrifice. युज्ञ इति कात्थक्यः अग्निरिति शाकपूणिः (*yujña iti kātthakyaḥ agniriti śākapūṇiḥ*) Katthakya says it is the sacrifice; Shakapuni says it is Agni. Those called Tatthakya give the word Narashamsa the meaning sacrifice, and those called Shakapuni give the meaning Agni. The word sacrifice also has the meaning Vishnu: विष्णुर्वै यज्ञः (*viṣṇurvai yajñaḥ*) Vishnu is indeed the sacrifice. Likewise Agni is the form of all the deities; there is the scriptural statement अग्निः सर्वा देवताः (*agniḥ sarvā devatāḥ*) Agni is all the deities. Therefore both kinds of meaning are possible here. Besides, nara means men and shamsa means praising; others say that a hymn that praises men (kings and the like) should be called Narashamsa.
+
+<!-- P3500522 -->
+अपि वा सा कामदेवता स्यात् (*api vā sā kāmadevatā syāt*) Or it may have a deity of the poet's own choosing.
+
+<!-- P3500523 -->
+Or the seer may have praised, addressing any deity he liked. The deity called Ganapati is not praised in the Rigveda; only the use of the word Ganapati is found in some places; the seer may have described and praised some deity he had in mind by using this word. There are many more hymns of this kind.
+
+<!-- P3500524 -->
+प्रायोदेवता वा (*prāyodevatā vā*) Or it may have many deities. अस्ति ह्याचारो बहुलं लोके देवदेवत्वमतिथिदेवत्वं पितृदेवत्वं (*asti hyācāro bahulaṃ loke devadevatvamatithidevatvaṃ pitṛdevatvaṃ*) For there is a widespread practice in the world of having a god, a guest or the fathers as the deity.
+
+<!-- P3500525 -->
+In some cases the hymn may describe with reference to many persons (deities), and, as is the custom in worldly dealings, it may refer to a deity, a man, a guest, a deity of the fathers, animals such as the horse, or any objects in use, and so on. The seer may have praised by attributing a deity he liked to any of the above: deity, man, father, animal or object.
+
+<!-- P3500526 -->
+याज्ञदैवतो मंत्र इत्यपि ह्यदेवतादेवतावत् स्तूयंते यथाश्वप्रभृतीन्योषधिपर्यंतानि (*yājñadaivato mantra ityapi hyadevatādevatāvat stūyante yathāśvaprabhṛtīnyoṣadhiparyantāni*) Also, a hymn may have a sacrificial deity, and things that are not deities are praised as if they were deities, such as those from the horse up to the plants.
+
+<!-- P3500527 -->
+It need not be said that only the deities praised in sacrifices and the like are referred to in the hymns. Even in things that are not deities, that is, in living and lifeless things such as the horse, the plant and the dice (aksha), the seer may have praised by referring to a person who is a deity; that is, when praising non-deities or lifeless things the seer may have praised them thinking of them as deities, or as living things.
+
+<!-- P3500528 -->
+अथाप्यष्टौ द्वंद्वानि स न मन्येतागुतूनिवार्थान् देवतानां प्रत्यक्षदृश्यमेतद्भवति मूहाभाग्याद्देवताया एक आत्मा बहुधा स्तूयते (*athāpyaṣṭau dvandvāni sa na manyetāgutūnivārthān devatānāṃ pratyakṣadṛśyametadbhavati mūhābhāgyāddevatāyā eka ātmā bahudhā stūyate*) And then the eight pairs; one should not think of these as things that have come from elsewhere; this is directly seen in the deities, from the greatness of the deity: the one Self of the deity is praised in many ways.
+
+<!-- P3500529 -->
+A difference is seen between the deities and men and the like in some respects. The deities have the great power called the eight lordly powers. These eight kinds of lordly power are: अणिमा महिमा लघिमा प्राप्तिः प्राकाम्यं चैव च (*aṇimā mahimā laghimā prāptiḥ prākāmyaṃ caiva ca*) minuteness, greatness, lightness, attainment and freedom of will, ईशित्वं च वशित्वं च यत्र कामावसायिता (*īśitvaṃ ca vaśitvaṃ ca yatra kāmāvasāyitā*) lordship, control, and the fulfilment of every desire. These are the eight perfections or eight lordly powers. They belong to the deities by their very nature. To men and the like, certain powers come on some occasions and go after some time; they do not always remain. These are called great endowments. Although the Self in the deities is one, they are praised in many ways and in many forms. In this matter, as an example of Indra's great endowment or power, a verse is given:
+
+<!-- P3500530 -->
+रूपं रूपं मघवा बोभवीति मायाः कृण्वान- स्तन्वं (*rūpaṃ rūpaṃ maghavā bobhavīti māyāḥ kṛṇvāna- stanvaṃ*) The bountiful one becomes form after form, making illusions, his body, 1 **NOTE** परित्वां (*paritvāṃ*) around. त्रिर्यद्दिवः परि मुहूर्तवा- गात्स्वर्मंत्रैरनृतुना ऋतावा (*triryaddivaḥ pari muhūrtavā- gātsvarmantrairanṛtunā ṛtāvā*) When the truthful one comes from heaven three times in a single moment, called by the hymns, out of season. (8)
+
+<!-- P3500531 -->
+(Rigveda Samhita 3-53-8)
+
+<!-- P3500532 -->
+Its meaning is:
+
+<!-- P3500533 -->
+The wealthy Indra appears taking on many kinds of forms; making his body full of various powers, he makes it many-formed, different from its original form. By that same power, called by the hymns that praise him, he drinks the soma even out of season. The truthful Indra comes from the world of heaven in a single moment to the sacrifices performed in various countries, at the times of all three pressings as well.
+
+<!-- P3500534 -->
+रूपंरूपं मघवा बोधवीति (*rūpaṃrūpaṃ maghavā bodhavīti*) "The bountiful one becomes form after form" means: धनवानिंद्रो यद्यद्रूपं कामयते तत्तद्रूपं प्राप्नोति (*dhanavānindro yadyadrūpaṃ kāmayate tattadrūpaṃ prāpnoti*) the wealthy Indra obtains whatever form he desires; तत्तद्रूपात्मको भवति (*tattadrūpātmako bhavati*) he becomes of the nature of each such form. Indra, endowed with all lordly powers, takes on the forms he needs; that is, he becomes of the nature of each form. In this matter, some demons learned that Indra was seated on the sacrificial altar of the seer Gritsamada and lay in wait to kill him as soon as he came out. Indra learned of this plot and, when going out from the sacrificial ground, took the form of the seer Gritsamada and went away. The demons, thinking Gritsamada was going, did not harm Indra; afterwards the demons found out the matter. We have described this story in the introduction to this mandala.
+
+<!-- P3500535 -->
+मायाः कृच्छ्रासः तन्वं परि स्वां (*māyāḥ kṛcchrāsaḥ tanvaṃ pari svāṃ*) "Illusions, his own body around" means: स्वस्माच्छरीरात् नानाविधानि शरीराणि निर्मि- मीते (*svasmāccharīrāt nānāvidhāni śarīrāṇi nirmi- mīte*) from his own body he fashions bodies of many kinds; यद्वा स्वां तनूं नानाविधरूपोपेतां करोति (*yadvā svāṃ tanūṃ nānāvidharūpopetāṃ karoti*) or he makes his own body endowed with forms of many kinds. Besides, Indra can create forms of many kinds from his own body, or he can make his body many-formed. In this matter,
+
+<!-- P3500536 -->
+रूपंरूपं प्रतिरूपो बभूव तदस्य रूपं प्रतिचक्षणाय (*rūpaṃrūpaṃ pratirūpo babhūva tadasya rūpaṃ praticakṣaṇāya*) He became a counterpart to each form; that form of his is for displaying. इंद्रो मायाभिः पुरुरूप ईयते युक्ता ह्यस्य हरयः शता दश (*indro māyābhiḥ pururūpa īyate yuktā hyasya harayaḥ śatā daśa*) Indra by his illusions goes about with many forms, for his tawny horses are yoked, ten hundreds.
+
+<!-- P3500537 -->
+(Rigveda Samhita 6-47-18)
+
+<!-- P3500538 -->
+The commentator has given this verse as an example. That is, its main purport is that Indra is able, by his powers of illusion, to take on many kinds of forms. Thus:
+
+<!-- P3500539 -->
+यत् स्वैः मंभ्र्यैः अस्सैतुपाः ऋतावा दिवः मुहूर्तं परि त्रिः आगात् (*yat svaiḥ mambhryaiḥ assaitupāḥ ṛtāvā divaḥ muhūrtaṃ pari triḥ āgāt*) **NOTE** The truthful one, when he came from heaven three times in one moment. सत्यवान् इंद्र स्वर्गलोकात्परि एकस्मिन्नेव मुहूर्ते नानादेशवर्तिषु यज्ञेषु तत्रापि त्रिषु सवनकालेषु आगच्छति (*satyavān indra svargalokātpari ekasminneva muhūrte nānādeśavartiṣu yajñeṣu tatrāpi triṣu savanakāleṣu āgacchati*) The truthful Indra comes from the world of heaven in one and the same moment to the sacrifices in various countries, and there too at the three times of pressing. In the many sacrifices performed by many sacrificers in various countries, and at the three pressing times of each sacrifice, as soon as he is called by the hymns they recite, Indra comes in a moment from heaven at one time and drinks the soma. The purport is that in this way Indra goes to many sacrifices at one time by taking on many forms.
+
+<!-- P3500540 -->
+The second example in this matter is:
+
+<!-- P3500541 -->
+इंद्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुप- र्णो गुरुत्मान् (*indraṃ mitraṃ varuṇamagnimāhuratho divyaḥ sa supa- rṇo gurutmān*) They call him Indra, Mitra, Varuna, Agni, and he is the heavenly one, the fair-winged Garutman. एकं सद्विप्रा बहुधा वदंत्यग्निं यमं मातरिश्वान- माहुः (*ekaṃ sadviprā bahudhā vadantyagniṃ yamaṃ mātariśvāna- māhuḥ*) The wise speak of that which is one in many ways; they call it Agni, Yama, Matarishvan. (46)
+
+<!-- P3500542 -->
+(Rigveda Samhita 1-164-46)
+
+<!-- P3500543 -->
+Its meaning is:
+
+<!-- P3500544 -->
+The one Aditya is called Indra, Mitra, Varuna and Agni. Besides, he himself is Garutman, the one with the best flight (movement) among the heavenly beings. The wise Brahmins call the one Supreme Self, of a single nature, in many ways as Agni, Yama and Matarishvan.
+
+<!-- P3500545 -->
+In this verse the unity of the truth is stated. It is clearly told that the deities beginning with Indra are different forms of this one original principle and that there is no difference of truth among them. The purport is that all the worship performed addressing the deities beginning with Indra is offered to this one supreme deity. Sayana's explanation is that the original principle is the Aditya: अमुमो- वादित्यं (*amumo- vādityaṃ*) "that Aditya". But the etymologist has here taken the word एकं (*ekaṃ*) "one" to mean Agni.
+
+<!-- P3500546 -->
+इममेवाग्निं महांतमात्मानं बहुधा मेधाविनो वदंतींद्रं मित्रं वरुण- मग्निं दिव्यं च गरुत्मंतं दिव्यो दिविजो गरुत्मान् गरणवान् गुर्वात्मा महात्मेऽति वा (*imamevāgniṃ mahāntamātmānaṃ bahudhā medhāvino vadantīndraṃ mitraṃ varuṇa- magniṃ divyaṃ ca garutmantaṃ divyo divijo garutmān garaṇavān gurvātmā mahātme 'ti vā*) The wise speak in many ways of this very Agni, the great Self, as Indra, Mitra, Varuna, Agni and the heavenly Garutman; the heavenly one is born in heaven; Garutman is one who has wings, or one whose self is heavy, or the great self. यस्तु सूक्तं भजते यस्मै हविर्निरूप्यतेऽयमेव सोऽग्निः (*yastu sūktaṃ bhajate yasmai havirnirūpyate 'yameva so 'gniḥ*) But the one who receives the hymn, for whom the oblation is appointed, that is this very Agni.
+
+<!-- P3500547 -->
+(Ni. 7-18)
+
+<!-- P3500548 -->
+The knowers of truth call this great Self, Agni, by many names such as Indra, Mitra, Varuna and Garutman. The prayer or the offerings and the like presented by men are made to this Agni and reach this Agni. This very matter is clearly stated in the verses of the Rigveda Samhita itself. For example,
+
+<!-- P3500549 -->
+त्वमग्न इंद्रो वृषभः सतामसि त्वं विष्णुरुरुगायो नमस्यः (*tvamagna indro vṛṣabhaḥ satāmasi tvaṃ viṣṇururugāyo namasyaḥ*) You, Agni, are Indra, the bull of the good; you are Vishnu of wide strides, to be worshipped. त्वं ब्रह्मा रयिविद्ब्रह्मणस्पते त्वं विधर्तः सचसे पुरंध्या (*tvaṃ brahmā rayividbrahmaṇaspate tvaṃ vidhartaḥ sacase purandhyā*) You are Brahma, finder of wealth, lord of prayer; you, the supporter, are joined with abundance.
+
+<!-- P3500550 -->
+(Rigveda Samhita 2-1-3)
+
+<!-- P3500551 -->
+O Agni, because you shower the desired objects, you are Indra. You are also Vishnu, praised by all. You are Brahma who knows the nature of wealth. You are praised with many kinds of praises.
+
+<!-- P3500552 -->
+त्वमग्ने राजा वरुणो धृतव्रतस्त्वं मित्रो भवसि दस्म ईड्यः (*tvamagne rājā varuṇo dhṛtavratastvaṃ mitro bhavasi dasma īḍyaḥ*) You, Agni, are King Varuna of firm vows; you become Mitra, wonderful, to be praised. त्वमर्यमा सत्पतिर्यस्य संभुजं त्वमंशो विदथे देव भाजयुः (*tvamaryamā satpatiryasya sambhujaṃ tvamaṃśo vidathe deva bhājayuḥ*) You are Aryaman, lord of the good, whose gift is to be shared; you, O god, are Amsha, the apportioner at the rite.
+
+<!-- P3500553 -->
+(Rigveda Samhita 2-1-4)
+
+<!-- P3500554 -->
+O Agni, you are Varuna of firm vows, you are Mitra, destroyer of enemies and worthy of praise, you are Aryaman, giver of what is desired, and Amsha, another form of the sun, is not different from you; you who have obtained the power of all the deities, be the giver of fruit.
+
+<!-- P3500555 -->
+त्वमग्ने रुद्रो असुरो महो दिवस्त्वं शर्धो मारुतं पृक्ष ईशिषे (*tvamagne rudro asuro maho divastvaṃ śardho mārutaṃ pṛkṣa īśiṣe*) You, Agni, are Rudra, the great lord of heaven; you rule the host of the Maruts and their food. त्वं वातैररुणैर्यासि शंगयस्त्वं पूषा विधतः पासि नु त्मना (*tvaṃ vātairaruṇairyāsi śaṅgayastvaṃ pūṣā vidhataḥ pāsi nu tmanā*) You go with the ruddy winds, bringing welfare; you, as Pushan, protect the worshipper of yourself.
+
+**Progress note:** Done through PDF page 80
