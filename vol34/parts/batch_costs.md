@@ -33,3 +33,5 @@
 | windows 104-108 | agent sonnet | (pending) | |
 | windows 104-108 | agent sonnet | 276,225 tokens | |
 | windows 109-113 | agent sonnet | (pending) | |
+| windows 109-113 | agent sonnet | 234,841 tokens | |
+| windows 114-118 | agent sonnet | (pending) | |
