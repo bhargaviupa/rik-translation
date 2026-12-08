@@ -8061,4 +8061,155 @@ The word था (*thā*) is also used in the sense of comparison. The example of
 <!-- P3402613 -->
 Its meaning: The ancient sacrificers, our earlier fathers and grandfathers, all sacrificers, and the great ones who are now living, praised that very Indra and obtained their desires. O inner self, by the hymns by which you make Indra grow strong and obtain growth as its fruit, by such a means in the form of praise worship that very Indra, the eldest of all, seated on the sacred grass, all-knowing, facing us, mighty, swift and victorious, and cause all your desires to be increased through him.
 
-**Progress note:** Done through PDF page 468
+<!-- done W0098 (PDF pp. 468-474) -->
+<!-- P3402614 -->
+Here, in order to explain the meaning of the word or affix था (*thā*), this very verse is taken as the example, and it is explained what the affix था (*thā*) in the words प्रत्नथा (*pratnathā*), पूर्वथा (*pūrvathā*), विश्वथा (*viśvathā*) and इमथा (*imathā*) of this verse conveys. As for अमुथा (*amuthā*), the meaning यथासौ (*yathāsau*), "like that one", has already been stated earlier. Even now the meaning "like" must be given to the affix था (*thā*). In the word प्रत्नथा (*pratnathā*), प्रत्न (*pratna*) means ancient. Therefore प्रत्नथा (*pratnathā*) means like the ancients, or as before. Likewise पूर्वथा (*pūrvathā*) is as formerly, विश्वथा (*viśvathā*) is as of all, इमथा (*imathā*) is as now: such is the meaning of these words. Now for the word अयं (*ayaṃ*): अयं एततरः (*ayaṃ etataraḥ*) means that which is nearer than another thing, that is, "this", this thing; therefore when we point out a thing that is near we say अयं (*ayaṃ*), this. Likewise for the word असौ (*asau*): असौ अस्ततरः (*asau astataraḥ*) means that which is farther than this (the thing that is near). Therefore when we point to a thing that is far we say असौ (*asau*), that.
+
+<!-- P3402615 -->
+वदिति सिद्धोपमा (*vaditi siddhopamā*) - an established comparison: ब्राह्मणवत् (*brāhmaṇavat*) like a brahmin, वृषलवत् (*vṛṣalavat*) like a vrishala. ब्राह्मणा इव वृषला इवेति (*brāhmaṇā iva vṛṣalā iveti*) Like brahmins, like vrishalas. वृषलो वृषशीलो भवति वृषाशीलो वा (*vṛṣalo vṛṣaśīlo bhavati vṛṣāśīlo vā*) A vrishala is one of the character of a bull, or one lacking the character of a bull (10) (16).
+
+<!-- P3402616 -->
+The affix वत् (*vat*) is called सिद्धोपमा (*siddhopamā*), an established comparison. वत् (*vat*) means "like"; ब्राह्मणवत् (*brāhmaṇavat*) means like a brahmin, वृषलवत् (*vṛṣalavat*) means like a base person. The meaning of वत् (*vat*) and इव (*iva*) is the same: ब्राह्मणा इव (*brāhmaṇā iva*), वृषला इव (*vṛṣalā iva*) are the meaning. As for vrishala, वृषशीलो भवति वृषाशीलो वा (*vṛṣaśīlo bhavati vṛṣāśīlo vā*) means one who gets angry like a low man, like a bad man.
+
+<!-- P3402617 -->
+इति षोडशः खंडः (*iti ṣoḍaśaḥ khaṇḍaḥ*) Thus the sixteenth section.
+
+<!-- P3402618 -->
+Here the sixteenth section ends.
+
+<!-- P3402619 -->
+अथ सप्तदशः खंडः (*atha saptadaśaḥ khaṇḍaḥ*) Now the seventeenth section.
+
+<!-- P3402620 -->
+The seventeenth section.
+
+<!-- P3402621 -->
+प्रियमेधवदत्रिवज्जातवेदोविरूपवत् (*priyamedhavadatrivajjātavedovirūpavat*) Like Priyamedha, like Atri, O Jatavedas, like Virupa, अङ्गिर- स्वन्महिव्रत पुस्कण्वस्य श्रुधी हवम् (*aṅgira- svanmahivrata puskaṇvasya śrudhī havam*) like Angiras, O great-vowed one, hear the call of Praskanva. प्रियमेधः प्रिया अस्य मेधा (*priyamedhaḥ priyā asya medhā*) Priyamedha is one to whom the offering is dear. यथैतेषामृषीणामेवं पुस्कण्वस्य शृणु ह्वानं (*yathaiteṣāmṛṣīṇāmevaṃ puskaṇvasya śṛṇu hvānaṃ*) As of these seers, so hear the call of Praskanva. प्रस्कण्वः कण्वस्य पुत्रः कण्वप्रभवो यथा प्रागम- र्चिषि भृगुः संबभूव भृगुर्भ्रज्यमानो न देहेऽङ्गा- रेष्वङ्गिराः (*praskaṇvaḥ kaṇvasya putraḥ kaṇvaprabhavo yathā prāgama- rciṣi bhṛguḥ sambabhūva bhṛgurbhrajyamāno na dehe 'ṅgā- reṣvaṅgirāḥ*) Praskanva is the son of Kanva, born of Kanva, as before; Bhrigu came into being in the flame; Bhrigu being roasted, not in a body; Angiras in the embers. अङ्गिरा अङ्गना (*aṅgirā aṅganā*) Angiras means those who mark (अञ्जना (*añjanā*), those who anoint). अत्रैव तृतीय- मृच्छतेत्यूचुस्तस्मादत्रिर्न त्रय इति (*atraiva tṛtīya- mṛcchatetyūcustasmādatrirna traya iti*) Here they said "seek a third", therefore Atri is "not three". विखननाद्वैखानसो भरणाद्भारद्वाजो विरूपो नानारूपो महिव्रतो महाव्रत इति (*vikhananādvaikhānaso bharaṇādbhāradvājo virūpo nānārūpo mahivrato mahāvrata iti*) Vaikhanasa from digging; Bharadvaja from bearing; Virupa is of many forms; Mahivrata is of great vows (12).
+
+<!-- P3402622 -->
+“प्रियमेधवदत्रिवज्जातवेदोविरूपवत् (*priyamedhavadatrivajjātavedovirūpavat*) अङ्गि- रस्वन्महिव्रत प्रस्कण्वस्य श्रुधी हवम् (*aṅgi- rasvanmahivrata praskaṇvasya śrudhī havam*)” Like Priyamedha, like Atri, O Jatavedas, like Virupa, like Angiras, O great-vowed one, hear the call of Praskanva. प्रिययेधः प्रिया अस्य मेधा (*priyayedhaḥ priyā asya medhā*) Priyamedha is one to whom the offering is dear. यथैतेषामृषीणामेवं प्रस्कण्वस्य शृणु ह्वानम् (*yathaiteṣāmṛṣīṇāmevaṃ praskaṇvasya śṛṇu hvānam*) As of these seers, so hear the call of Praskanva. प्रस्कण्वः कण्वस्य पुत्रः कण्वप्रभवो यथा प्रागवम् (*praskaṇvaḥ kaṇvasya putraḥ kaṇvaprabhavo yathā prāgavam*) Praskanva is the son of Kanva, born of Kanva, as before. अर्चिषि भृगुः संबभूव भृगुर्भ्रज्यमानो न देहे (*arciṣi bhṛguḥ sambabhūva bhṛgurbhrajyamāno na dehe*) Bhrigu came into being in the flame; Bhrigu being roasted, not in a body. अङ्गारेष्वङ्गिराः (*aṅgāreṣvaṅgirāḥ*) Angiras in the embers. अङ्गिरा अङ्गनाः (*aṅgirā aṅganāḥ*) (अञ्जनाः (*añjanāḥ*)) Angiras means those who mark (those who anoint). अत्रैव तृतीयमृच्छत्येतूचुस्तस्मादत्रिर्न त्रय इति (*atraiva tṛtīyamṛcchatyetūcustasmādatrirna traya iti*) Here they said "seek a third", therefore Atri is "not three". विखननाद्वैखानसः (*vikhananādvaikhānasaḥ*) Vaikhanasa from digging. भरणाद्भारद्वाजः (*bharaṇādbhāradvājaḥ*) Bharadvaja from bearing. विरूपो नानारूपः (*virūpo nānārūpaḥ*) Virupa is of many forms. महिव्रतो महाव्रत इति (*mahivrato mahāvrata iti*) Mahivrata is of great vows (1) (12).
+
+<!-- P3402623 -->
+The verse in which the word वत् (*vat*) = इव (*iva*) is used:
+
+<!-- P3402624 -->
+प्रियमेधवदत्रिवज्जातवेदो विरूपवत् (*priyamedhavadatrivajjātavedo virūpavat*) Like Priyamedha, like Atri, O Jatavedas, like Virupa, अंगिरस्वन्महिव्रत प्रस्कण्वस्य श्रुधी हवं (*aṅgirasvanmahivrata praskaṇvasya śrudhī havaṃ*) like Angiras, O great-vowed one, hear the call of Praskanva.
+
+<!-- P3402625 -->
+(Rigveda Samhita 1-45-3)
+
+<!-- P3402626 -->
+Its meaning: O Agni, you know all that is born. As you heard the call of Priyamedha, Atri, Virupa and Angiras, so now also listen to the call of the seer Praskanva, the son of Kanva, and favour him.
+
+<!-- P3402627 -->
+प्रियमेधः (*priyamedhaḥ*) प्रिया अस्य मेधा (*priyā asya medhā*) The meaning is one who has much fondness (love) for performing sacrifice. As said above, the intention is: as you heard the call of the seers Priyamedha, Atri, Virupa and Angiras, hear my call, the seer Praskanva, the son of Kanva. Praskanva is the name of the son of the seer Kanva. Praskanva is the foremost, that is, the first and best, son of the seer Kanva. The seer called Bhrigu is one who appeared in the flame of fire; he was not born in anyone's body. According to an ancient legend, the seed of Prajapati was offered in the fire, and the seer Bhrigu was born from its flame. Because he was born in the embers (angara), the name अंगिराः (*aṅgirāḥ*) came to the seer Angiras. The name angara comes from the word अंकनाः (*aṅkanāḥ*) (अंजनाः (*añjanāḥ*)), because it is marked with the embers (charcoal or live coal). The word atri is formed from a + tri = not three; that is, because some sought a third and said that this one (Atri) is not the third (a + tri = not the third), by this tradition the seer Atri received the name Atri. विखननाद्वैखानसः (*vikhananādvaikhānasaḥ*) The word vaikhanasa is formed from the word meaning to dig. भरणाद्भारद्वाजः (*bharaṇādbhāradvājaḥ*) Because he was borne and nourished, this seer received the name Bharadvaja. विरूपो नानारूपः (*virūpo nānārūpaḥ*) Virupa means one who has many forms. महिव्रतः महाव्रतः (*mahivrataḥ mahāvrataḥ*) Vrata means action. Because he performs various deeds or many great deeds, this seer received the name Mahivrata. All these, that is, the seers Kanva, Priyamedha, Bhrigu, Angiras, Atri, Vaikhanasa, Bharadvaja, Virupa and Mahivrata, are ancient and renowned seers.
+
+<!-- P3402628 -->
+सप्तदश खंडः (*saptadaśa khaṇḍaḥ*) The seventeenth section.
+
+<!-- P3402629 -->
+Here the seventeenth section ends.
+
+<!-- P3402630 -->
+अथ अष्टादशः खंडः (*atha aṣṭādaśaḥ khaṇḍaḥ*) Now the eighteenth section.
+
+<!-- P3402631 -->
+The eighteenth section.
+
+<!-- P3402632 -->
+अथ लुप्तोपमान्यर्थोपमानीत्याचक्षते (*atha luptopamānyarthopamānītyācakṣate*) Now they call them comparisons with omitted standard, comparisons by sense. सिंहो व्याघ्र इति पूजायां (*siṃho vyāghra iti pūjāyāṃ*) "Lion", "tiger" in honour. श्वा काक इति कुत्सायां (*śvā kāka iti kutsāyāṃ*) "Dog", "crow" in contempt. काक इति शब्दानुकृतिस्तदिदं शकुनिषु बहुलं (*kāka iti śabdānukṛtistadidaṃ śakuniṣu bahulaṃ*) "Crow" is an imitation of sound; this is common in birds. न शब्दानु- कृतिर्विद्यत इत्यौपमन्यवः (*na śabdānu- kṛtirvidyata ityaupamanyavaḥ*) There is no imitation of sound, says Aupamanyava. काकोऽपकालयितव्यो भवति (*kāko 'pakālayitavyo bhavati*) The crow is one to be driven away. तित्तिरिस्तरणात्तिलमात्रचित्र इति वा (*tittiristaraṇāttilamātracitra iti vā*) The partridge is so called from hopping across, or because it is speckled like sesame seeds. कपिञ्जलः कपिरिव जीर्णः कपिरिव जवत ईषत्पिंगलो वा कमनीयं शब्दं पिञ्जयतीति वा (*kapiñjalaḥ kapiriva jīrṇaḥ kapiriva javata īṣatpiṅgalo vā kamanīyaṃ śabdaṃ piñjayatīti vā*) The francolin is so called because it is worn like a monkey, or moves swiftly like a monkey, or is slightly tawny, or makes a pleasing sound. श्वा (*śvā*) Dog **NOTE** शवतेर्वा स्याद्गति कर्मणः श्वसितेर्वा (*śavatervā syādgati karmaṇaḥ śvasitervā*) may be from the root shu, of the sense of going, or from the root shvas. सिंहः सहनाद्धिंसेर्वा (*siṃhaḥ sahanāddhiṃservā*) The lion is so called from enduring, or from the root hims, स्यात् (*syāt*) it may be; विपरीतस्य सम्पूर्वस्य वा हन्तेः संहाय हन्तीति वा (*viparītasya sampūrvasya vā hanteḥ saṃhāya hantīti vā*) or from the root han reversed, or with the prefix sam: he kills having sprung. व्याघ्रो व्याघ्राणाद् व्यादाय हन्तीति वा (*vyāghro vyāghrāṇād vyādāya hantīti vā*) The tiger is so called from smelling out, or because he kills with open mouth (18).
+
+<!-- P3402633 -->
+अथ लुप्तोपमान्यर्थोपमानीत्याचक्षते (*atha luptopamānyarthopamānītyācakṣate*) Now they call them comparisons with omitted standard, comparisons by sense (1).
+
+<!-- P3402634 -->
+Now, in taking up the subject of comparisons, he explains what a लुप्तोपमा (*luptopamā*) is. A लुप्तोपमा (*luptopamā*) is one in which the name of the person with reference to whom the comparison is made is absent from the sentence, but the person compared can be inferred from the sense that appears in the sentence or the word. Such comparisons are also called अर्थोपमा (*arthopamā*). For instance, in the verse अग्निर्नये वन (*agnirnaye vana*) the Maruts are praised. Here they are described as Maruts shining like fire. But the name of the Maruts is not stated in this verse; yet from the sense of the comparison words given to the Maruts it can easily be inferred that the Maruts are praised in this sentence. Comparisons that are understood from the sense in this way are named लुप्तोपमा (*luptopamā*).
+
+<!-- P3402635 -->
+सिंहो व्याघ्र इति पूजायाम् (*siṃho vyāghra iti pūjāyām*) "Lion", "tiger" in honour (2).
+
+<!-- P3402636 -->
+When animals such as the lion and the tiger are compared to men and others, such a comparison indicates reverence or a sense of honour. For instance सिंहो देवदत्तः (*siṃho devadattaḥ*): the man called Devadatta has courage like a lion; this is the meaning. Because courage is considered an excellent quality, the comparison with a lion or a tiger indicates honour or reverence.
+
+<!-- P3402637 -->
+श्वा काक इति कुत्सायाम् (*śvā kāka iti kutsāyām*) "Dog", "crow" in contempt (3).
+
+<!-- P3402638 -->
+Because animals such as the dog and the crow are considered low, a comparison with them indicates a base sense.
+
+<!-- P3402639 -->
+काक इति शब्दानुकृतिः (*kāka iti śabdānukṛtiḥ*) "Crow" is an imitation of sound (4).
+
+<!-- P3402640 -->
+In some cases the crow is compared with the sound काका (*kākā*) that it makes. When it is said that this man's voice is like a crow's, the intention is that his voice follows the sound ka-ka.
+
+<!-- P3402641 -->
+तदिदं शकुनिषु बहुलम् (*tadidaṃ śakuniṣu bahulam*) This is common among birds (5).
+
+<!-- P3402642 -->
+In the case of the bird called shakuni also, the comparison with this bird is commonly used in order to liken the sound that it makes.
+
+<!-- P3402643 -->
+न शब्दानुकृतिर्विद्यत इत्यौपमन्यवः (*na śabdānukṛtirvidyata ityaupamanyavaḥ*) There is no imitation of sound, says Aupamanyava. काकोऽपकाल- यितव्यो भवति (*kāko 'pakāla- yitavyo bhavati*) The crow is one to be driven away (6).
+
+<!-- P3402644 -->
+The comparison with the crow is not stated for the sound that the crow makes. Because the crow is a base creature, when it comes near, people drive it away, and in such a situation they mention the comparison with the crow: this is the opinion of the teacher called औपमन्यव (*aupamanyava*).
+
+<!-- P3402645 -->
+तित्तिरिस्तरणात्तिलमात्रचित्र इति वा (*tittiristaraṇāttilamātracitra iti vā*) The partridge is so called from hopping across, or because it is speckled like sesame seeds (7).
+
+<!-- P3402646 -->
+The reason this bird is called तित्तिरि (*tittiri*) is that it goes along flying a little and hopping, hence the name; or because small spots like sesame seeds are seen on the body of this bird, the name has come for that reason also.
+
+<!-- P3402647 -->
+कपिञ्जलः कपिरिव जीर्णः कपिरिव जवत ईषत्पिङ्गलो वा गमनीयं शब्दं पिञ्जयतीति वा (*kapiñjalaḥ kapiriva jīrṇaḥ kapiriva javata īṣatpiṅgalo vā gamanīyaṃ śabdaṃ piñjayatīti vā*) The francolin is so called because it is worn like a monkey, or moves swiftly like a monkey, or is slightly tawny, or makes a sound that is to be gone to (8).
+
+<!-- P3402648 -->
+How did the bird कपिंजल (*kapiñjala*) get its name? Because it has a worn or wrinkled body like a monkey, the name came. Or because it moves swiftly like a monkey, this name may have come. Or because the colour of its body is slightly yellow, this name may have come; or because it makes a kind of sound, this name may have come.
+
+<!-- P3402649 -->
+श्वा (*śvā*) Dog **NOTE** शवतेर्वा स्याद्गतिकर्मणः श्वसते- र्वा (*śavatervā syādgatikarmaṇaḥ śvasate- rvā*) may be from the root shu, of the sense of going, or from the root shvas (9).
+
+<!-- P3402650 -->
+The word शु (*śu*) is formed from the root शवति (*śavati*), which means to move about, to roam. From this word शु (*śu*) the word श्वा (*śvā*), dog, is formed. Or the word श्वा (*śvā*), dog, may be formed from the root श्वसिति (*śvasiti*), which means to kill birds and the like.
+
+<!-- P3402651 -->
+सिंहः सहनाद्धिंसेर्वा स्यात् विपरीतस्य सम्पूर्वस्य वा हस्तेः संहाय हस्तीति वा (*siṃhaḥ sahanāddhiṃservā syāt viparītasya sampūrvasya vā hasteḥ saṃhāya hastīti vā*) The lion is so called from enduring, or it may be from the root hims, or from the root reversed, or with the prefix sam, from the root hasti: he kills having sprung (10).
+
+<!-- P3402652 -->
+The reason the name सिंह (*siṃha*) came is that this animal is endowed with endurance and courage; hence this name. Or, if the letters in the word सिंह (*siṃha*) are reversed, it becomes हंसि (*haṃsi*). हंसि (*haṃsi*) means "kill". Because this lion kills other animals for its food, this name has come.
+
+<!-- P3402653 -->
+व्याघ्रो व्याघ्राणाद् व्यादाय हस्तीति वा (*vyāghro vyāghrāṇād vyādāya hastīti vā*) The tiger is so called from smelling out, or because he kills with open mouth (11) (18).
+
+<!-- P3402654 -->
+The reason the name व्याघ्र (*vyāghra*) came is that when this tiger searches for other creatures for its food, it finds them by smelling (व्याघ्राणात् (*vyāghrāṇāt*)) and kills them; therefore it came to be called vyaghra.
+
+<!-- P3402655 -->
+इत्यष्टादशः खंडः (*ityaṣṭādaśaḥ khaṇḍaḥ*) Thus the eighteenth section.
+
+<!-- P3402656 -->
+Here the eighteenth section ends.
+
+<!-- P3402657 -->
+Separator.
+
+<!-- P3402658 -->
+अथैकोनविंशः खंडः (*athaikonaviṃśaḥ khaṇḍaḥ*) Now the nineteenth section.
+
+<!-- P3402659 -->
+The nineteenth section.
+
+<!-- P3402660 -->
+अर्चतिकर्माण उत्तरे धातवश्चत्वारिंशद्दैवता- विनामान्युत्तराणि चतुर्विंशतिर्मेधावी (*arcatikarmāṇa uttare dhātavaścatvāriṃśaddaivatā- vināmānyuttarāṇi caturviṃśatirmedhāvī*) The following roots denote worship, forty; the following (names of deities) twenty-four; medhavi **NOTE**. कस्मान्मेधया तद्वाना भवति (*kasmānmedhayā tadvānā bhavati*) Why? He is possessed of intelligence. मेधा मतौ धीयते (*medhā matau dhīyate*) Intelligence is placed in the mind. स्तोतृनामान्युत्तराणि त्रयोदश (*stotṛnāmānyuttarāṇi trayodaśa*) The following thirteen are names of the praiser. यज्ञनामान्युत्तराणि पंचदश (*yajñanāmānyuttarāṇi pañcadaśa*) The following fifteen are names of sacrifice. यज्ञः कस्मात् प्रख्यातं यजतिकर्मेति नैरुक्ता (*yajñaḥ kasmāt prakhyātaṃ yajatikarmeti nairuktā*) Why is it called yajna? The etymologists say it is a well-known act of the root yaj. याज्ञो भवतीति वा (*yājño bhavatīti vā*) Or it is the sacrificial. यजुरुन्नो भवतीति वा (*yajurunno bhavatīti vā*) Or it is raised up by the yajus. बहुकृष्णाजिन इत्यापमन्यवः (*bahukṛṣṇājina ityāpamanyavaḥ*) With many black antelope skins, says Aupamanyava. यजूंष्येनं नयन्तीति (*yajūṃṣyenaṃ nayantīti*) The yajus formulas lead it. ऋत्विज्नामान्युत्तराण्यष्टावृत्विक् (*ṛtvijnāmānyuttarāṇyaṣṭāvṛtvik*) The following eight are names of the priest; the priest. कस्मादीरण ऋग्यष्टा भवतीति (*kasmādīraṇa ṛgyaṣṭā bhavatīti*) Why? He is a stirrer, one who offers the Rik. शाकपूणिर्ऋतुयाजी भवतीति वा (*śākapūṇirṛtuyājī bhavatīti vā*) Or, says Shakapuni, he sacrifices in due season. याच्ञाकर्माण उत्तरे धातवः सप्तदश (*yācñākarmāṇa uttare dhātavaḥ saptadaśa*) The following seventeen roots denote asking. दानकर्माण उत्तरे धातवो दशाध्येषणाकर्माण उत्तरे धातवश्चत्वारः (*dānakarmāṇa uttare dhātavo daśādhyeṣaṇākarmāṇa uttare dhātavaścatvāraḥ*) The following ten roots denote giving; the following four roots denote requesting. स्वपितिस्तीति द्वौ स्वपितिकर्माणौ (*svapitistīti dvau svapitikarmāṇau*) Svapiti and so on: two denote sleeping. कूप–नामान्युत्तराणि चतुर्दश (*kūpa–nāmānyuttarāṇi caturdaśa*) The following fourteen are names of the well. कूपः कस्मात् कुपानं भवति कुप्यतेर्वा (*kūpaḥ kasmāt kupānaṃ bhavati kupyatervā*) Why is it called kupa? It is a drinking-place, or from the root kup. स्तेननामान्युत्तराणि चतुर्दशैव (*stenanāmānyuttarāṇi caturdaśaiva*) The following names of the thief are fourteen. स्तेनः कस्मात् संस्त्यानमस्मिन् पापकमितिनैरुक्ता (*stenaḥ kasmāt saṃstyānamasmin pāpakamitinairuktā*) Why is he called stena? In him evil is concentrated, say the etymologists. निर्णीतान्तर्हि–तनामधेयान्युत्तराणि षट् (*nirṇītāntarhi–tanāmadheyānyuttarāṇi ṣaṭ*) The following six are names of the hidden, the concealed. निर्णीतं कस्मान्निर्णिक्तं भवति (*nirṇītaṃ kasmānnirṇiktaṃ bhavati*) Why is it called nirnita? It is cleansed. दूरनामान्युत्तराणि पंच (*dūranāmānyuttarāṇi pañca*) The following five are names of far. दूरं कस्माद् द्रुतं भवति दुरयं वा (*dūraṃ kasmād drutaṃ bhavati durayaṃ vā*) Why is it called dura? It is something run to, or it is hard to go. पुराणनामान्युत्तराणि षट् (*purāṇanāmānyuttarāṇi ṣaṭ*) The following six are names of the old. पुराणं कस्मात् पुरा नवं भवति (*purāṇaṃ kasmāt purā navaṃ bhavati*) Why is it called purana? It was new once. नवनामान्युत्तराणि षडेव (*navanāmānyuttarāṇi ṣaḍeva*) The following names of the new are also six. नवं कस्मादानीतं भवति (*navaṃ kasmādānītaṃ bhavati*) Why is it called nava? It is brought near (19).
+
+<!-- P3402661 -->
+Separator.
+
+<!-- P3402662 -->
+अर्चतिकर्माण उत्तरे धातवश्चतुश्चत्वारिंशत् (*arcatikarmāṇa uttare dhātavaścatuścatvāriṃśat*) The following forty-four roots denote worship (1).
+
+<!-- P3402663 -->
+Now he states the forty-four roots with the sense of worship.
+
+**Progress note:** Done through PDF page 474
