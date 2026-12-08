@@ -9546,4 +9546,173 @@ O Indra, your going about with the fearless one and with the troop of Maruts, th
 <!-- P3403104 -->
 मंदू मदिष्णू युवां स्थोऽपि वा मंदुना तेनेति स्यात्समानवर्चसेत्येतेन व्याख्यातं (*mandū madiṣṇū yuvāṃ stho 'pi vā mandunā teneti syātsamānavarcasetyetena vyākhyātaṃ*) Mandu means joyous: you two are joyous, or it may be with that joyous one; it is explained by what is said on samanavarcasa.
 
-**Progress note:** Done through PDF page 540
+<!-- done W0110 (PDF pp. 540-547) -->
+<!-- P3403105 -->
+(34) **NOTE** You two are always मंदू (*mandū*) and मदिष्णू (*madiṣṇū*), that is, of a joyous mind; therefore your splendour, that is, the radiance of your faces, is equal.
+
+<!-- P3403106 -->
+इति द्वादशः खंडः (*iti dvādaśaḥ khaṇḍaḥ*) Thus the twelfth section.
+
+<!-- P3403107 -->
+Here the twelfth section is concluded.
+
+<!-- P3403108 -->
+Separator.
+
+<!-- P3403109 -->
+अथ त्रयोदशः खंडः (*atha trayodaśaḥ khaṇḍaḥ*) Now the thirteenth section.
+
+<!-- P3403110 -->
+The thirteenth section.
+
+<!-- P3403111 -->
+ईमर्ंतासः सिलिकमध्यमासः सं शूरणासो दिव्यासो अत्याः (*īmarntāsaḥ silikamadhyamāsaḥ saṃ śūraṇāso divyāso atyāḥ*) With flanks rounded, with middles well shaped, vigorous, heavenly, swift, हंसा इव श्रेणिशो यतंते यदाक्षिषुर्दिव्यमज्ममश्वाः (*haṃsā iva śreṇiśo yatante yadākṣiṣurdivyamajmamaśvāḥ*) like geese in rows they strive, when the horses have reached the heavenly course. (Rigveda Samhita 1-163-10) ईमर्ंताः समीरितांताः सुसमीरितांताः पृथ्वंता वा सिलिकमध्यमाः संस्कृतमध्यमाः शीर्षमध्यमा वा (*īmarntāḥ samīritāntāḥ susamīritāntāḥ pṛthvantā vā silikamadhyamāḥ saṃskṛtamadhyamāḥ śīrṣamadhyamā vā*) Irmantah means those whose ends are well set in motion, or whose rear parts are broad; silikamadhyamah means those with well-formed middles, or with the head as their middle. वापि वा शिर आदित्यो भवति यदनुशेते सर्वाणि भूतानि मध्ये चैषां तिष्ठतीदमपीतरच्च एतस्मादेव समाश्रितान्येत-दिंद्रियाणि भवंति (*vāpi vā śira ādityo bhavati yadanuśete sarvāṇi bhūtāni madhye caiṣāṃ tiṣṭhatīdamapītaracca etasmādeva samāśritānyeta-dindriyāṇi bhavanti*) Or else the head is Aditya, for all beings lie down after him and he stands in the midst of them; and this other, the head, is that on which these senses depend. संशूरणासः दिव्यासो अत्याः (*saṃśūraṇāsaḥ divyāso atyāḥ*) शूरः शवतेर्गतिकर्मणो दिव्या दिविजा अत्या अतनाः (*śūraḥ śavatergatikarmaṇo divyā divijā atyā atanāḥ*) Shura is from the root shu, in the sense of motion; divyah means born in heaven; atyah means those that go on continually. हंसा इव श्रेणिशो यतंते (*haṃsā iva śreṇiśo yatante*) हंसा हंतेः सर्पंत्यध्वानं श्रेणिश इति श्रेणिः श्रयतेः समाश्रिता भवंति (*haṃsā hanteḥ sarpantyadhvānaṃ śreṇiśa iti śreṇiḥ śrayateḥ samāśritā bhavanti*) Hamsa is from the root han, since they traverse the way; shrenishah means in rows, and shreni is from the root shri, since they are close together. यदाक्षिषुर्यदापन् दिव्यमज्ममजनिमाजिमश्वा अस्यादित्यस्तुति-रश्वस्यादित्यादश्वो निस्तष्ट इति (*yadākṣiṣuryadāpan divyamajmamajanimājimaśvā asyādityastuti-raśvasyādityādaśvo nistaṣṭa iti*) Yadakshishuh means when they reached; the heavenly course, the birth, the race of the horses; this is a praise of Aditya, for the horse is fashioned from Aditya. सूरादश्वं वसवो निरतष्टेत्यपि निगमो भवति (*sūrādaśvaṃ vasavo nirataṣṭetyapi nigamo bhavati*) There is also a Vedic passage: the Vasus fashioned the horse from the sun (13).
+
+<!-- P3403112 -->
+Separator.
+
+<!-- P3403113 -->
+ईमर्ंतासः सिलिकमध्यमासः सं शूरणासो दिव्यासो अत्याः (*īmarntāsaḥ silikamadhyamāsaḥ saṃ śūraṇāso divyāso atyāḥ*) With flanks rounded, with middles well shaped, vigorous, heavenly, swift, हंसा इव श्रेणिशो यतंते यदाक्षिषुर्दिव्य-मज्ममश्वाः (*haṃsā iva śreṇiśo yatante yadākṣiṣurdivya-majmamaśvāḥ*) like geese in rows they strive, when the horses have reached the heavenly course. (Rigveda Samhita 1-163-10) ईमर्ंताः सुसमिारितांताः पृष्ठंता वा सिलिकमध्यमाः संसृत- मध्यमाः शीर्षमध्यमा वापि वा शिर आदित्यो भवति यदनुशेते सर्वाणि भूतानि मध्ये चैषां तिष्ठतीद- मपीतरच्छिर एतस्मादेव समाश्रितान्येतदिंद्रियाणि भवंति (*īmarntāḥ susamiāritāntāḥ pṛṣṭhantā vā silikamadhyamāḥ saṃsṛta- madhyamāḥ śīrṣamadhyamā vāpi vā śira ādityo bhavati yadanuśete sarvāṇi bhūtāni madhye caiṣāṃ tiṣṭhatīda- mapītaracchira etasmādeva samāśritānyetadindriyāṇi bhavanti*) Irmantah are those with well-set rear parts, or broad backs; silikamadhyamah are those with well-formed middles, or with the head as the middle. Or else the head is Aditya, for all beings lie down after him and he stands in the midst of them; and this other, the head, is that on which these senses depend. सं शूरणासः दिव्यासो अत्याः शूरः शवते- र्गतिकर्मणो दिव्या दिविजा अत्या अतनाः (*saṃ śūraṇāsaḥ divyāso atyāḥ śūraḥ śavate- rgatikarmaṇo divyā divijā atyā atanāḥ*) Shura is from the root shu, in the sense of motion; divyah are those born in heaven; atyah are those that go on continually. हंसा इव श्रेणिशो यतंते (*haṃsā iva śreṇiśo yatante*) हंसा हंतेः श्नंत्यध्वानं श्रेणिश इति श्रेणिः प्रयतेः समाश्रिता भवंति (*haṃsā hanteḥ śnantyadhvānaṃ śreṇiśa iti śreṇiḥ prayateḥ samāśritā bhavanti*) Hamsa is from the root han, since they traverse the way; shrenishah means in rows, and shreni means that they are close together. यदाक्षिषुर्य- दापन् दिव्यमज्ममजनिमाजिमश्वा अस्यादित्यस्तुतिरश्व- स्यादित्यादश्वो निस्तष्ट इति (*yadākṣiṣurya- dāpan divyamajmamajanimājimaśvā asyādityastutiraśva- syādityādaśvo nistaṣṭa iti*) Yadakshishuh means when they reached; the heavenly course, the birth, the race of the horses; this is a praise of Aditya, for the horse is fashioned from Aditya. सूरादश्वं वसवो निरतष्टे- त्यपि निगमो भवति (*sūrādaśvaṃ vasavo nirataṣṭe- tyapi nigamo bhavati*) There is also a Vedic passage: the Vasus fashioned the horse from the sun.
+
+<!-- P3403114 -->
+ईर्मांतासः (*īrmāntāsaḥ*) (14)
+
+<!-- P3403115 -->
+The meaning of the verse ईर्मांतासः (*īrmāntāsaḥ*) is as follows.
+
+<!-- P3403116 -->
+When the horses of Surya traverse the path of the world of the gods, then the horses, which have strong, well-set thighs and a level flank at the waist, which are vigorous and born in the world of the gods, strive to fly like geese flying in rows.
+
+<!-- P3403117 -->
+The horses of Surya are seven. (सप्ताश्वा हरितः सूर्यस्य (*saptāśvā haritaḥ sūryasya*)) They go in a line through the sky. The seven horses stand in a row, one beside another. The seer describes here how they look.
+
+<!-- P3403118 -->
+ईर्मांतासः समिारितांताः सुसमिारितांताः पृष्ठंता वा (*īrmāntāsaḥ samiāritāntāḥ susamiāritāntāḥ pṛṣṭhantā vā*) Irmantah means those whose ends are well set in motion, or those with broad backs.
+
+<!-- P3403119 -->
+The meaning is: horses with strong, rounded, well-grown hindquarters. The hindquarters of good horses are always strong.
+
+<!-- P3403120 -->
+सिलिकमध्यमाः संसृतमध्यमाः शीर्षमध्यमा वा (*silikamadhyamāḥ saṃsṛtamadhyamāḥ śīrṣamadhyamā vā*) Of these seven horses with strong thighs and evenly proportioned bodies, the horse in the middle is like the head of them. As the head is chief of the body, so among the seven horses the middle horse stands in the place of the head.
+
+<!-- P3403121 -->
+अपि वा शिर आदित्यो भवति यदनुशेते सर्वाणि भूतानि मध्येचैषां तिष्ठति (*api vā śira ādityo bhavati yadanuśete sarvāṇi bhūtāni madhyecaiṣāṃ tiṣṭhati*) Or else the head of this middle horse is called Aditya, or standing in the place of Aditya. For Aditya is in the midst of all living beings, and when they take rest in the evening he too takes rest, that is, he sets. Therefore Aditya is chief of all beings, like the head.
+
+<!-- P3403122 -->
+अपीतरच्छिर एतस्मादेव समाश्रितान्येतदिंद्रियाणि भवंति (*apītaracchira etasmādeva samāśritānyetadindriyāṇi bhavanti*): and all the senses of the body depend on the head. Since all the senses depend on the head (that is, on the brain in the head), the head is the chief of the body.
+
+<!-- P3403123 -->
+संशूरणासः दिव्यासो अत्याः (*saṃśūraṇāsaḥ divyāso atyāḥ*) शूरः शवतेर्गतिकर्मणो दिव्या दिविजा अत्या अतनाः (*śūraḥ śavatergatikarmaṇo divyā divijā atyā atanāḥ*) The meaning is: the energetic horses of the world of the gods. The word shura is formed from the root shu, which has the sense of motion. Divyasah, divijah: those born in the world of the gods (in heaven); atyah, atanah: swift horses.
+
+<!-- P3403124 -->
+हंसा इव श्रेणिशो यतंते (*haṃsā iva śreṇiśo yatante*) हंसा हंतेः श्नंत्यध्वानं (*haṃsā hanteḥ śnantyadhvānaṃ*) These horses of the world of the gods imitate, that is, resemble, geese flying in rows (in flocks) in the sky. Because they destroy the path, that is, cross it, these birds are called hamsah.
+
+<!-- P3403125 -->
+श्रेणिशः इतिः श्रेणिः श्रयतेः समाश्रिता भवंति (*śreṇiśaḥ itiḥ śreṇiḥ śrayateḥ samāśritā bhavanti*): the word shreni is formed from the root shri, meaning to rely on, to be beside one another. Shrenishah means in a line; the idea is that they rely on one another, side by side, and stand in one row, in one file.
+
+<!-- P3403126 -->
+यदाक्षिषुर्यदापन् दिव्यमज्ममजनिमाजिमश्वाः (*yadākṣiṣuryadāpan divyamajmamajanimājimaśvāḥ*)
+
+<!-- P3403127 -->
+When these horses have reached the path of the world of the gods, that is, when they cross the path in the sky, they appear like geese flying in rows.
+
+<!-- P3403128 -->
+अस्यादित्यस्तुतिरश्वस्यादित्यादश्वो निस्तष्ट इति (*asyādityastutiraśvasyādityādaśvo nistaṣṭa iti*) सूरादश्वं वसवो निरतष्ट (*sūrādaśvaṃ vasavo nirataṣṭa*) This praise of the horse is a praise of Aditya, for the horse is fashioned from Aditya. In former times the Vasus fashioned the horse from Aditya, in imitation of Aditya; so the Vedic passage says.
+
+<!-- P3403129 -->
+इति त्रयोदशः खंडः (*iti trayodaśaḥ khaṇḍaḥ*) Thus the thirteenth section.
+
+<!-- P3403130 -->
+Here the thirteenth section is concluded.
+
+<!-- P3403131 -->
+अथ चतुर्दश खंडः (*atha caturdaśa khaṇḍaḥ*) Now the fourteenth section.
+
+<!-- P3403132 -->
+The fourteenth section.
+
+<!-- P3403133 -->
+कायमानो वना त्वं यन्मातृारजगन्नपः (*kāyamāno vanā tvaṃ yanmātṛārajagannapaḥ*) Desiring the woods, you went to the waters, your mothers; न तत्ते अग्ने प्रमृषे निवर्तनं यद्दूरे सन्निहाभवः (*na tatte agne pramṛṣe nivartanaṃ yaddūre sannihābhavaḥ*) that return of yours, O Agni, is not to be forgotten, since though far away you are here. (Rigveda Samhita 3-9-2) कायमानश्चायमान कामुयमान इति वा वनानि त्वं यन्मातृापोऽगमु उपशाम्यन् (*kāyamānaścāyamāna kāmuyamāna iti vā vanāni tvaṃ yanmātṛāpo 'gamu upaśāmyan*) Kayamanah is the same as chayamanah, or desiring; you desiring the woods, you went to the waters, your mothers, growing calm. न तत्ते अग्ने प्रमृष्यते निवर्तनं दूरे यत्सन्निह भवसि जायु- मानः (*na tatte agne pramṛṣyate nivartanaṃ dūre yatsanniha bhavasi jāyu- mānaḥ*) That return of yours, O Agni, is not forgotten, that being far away you are here, being born. लोघं नयंति पशु मन्यमानाः (*loghaṃ nayanti paśu manyamānāḥ*) लुब्धमृषिं नयंति पशुं मन्यमानाः (*lubdhamṛṣiṃ nayanti paśuṃ manyamānāḥ*) They lead the greedy seer, thinking him a beast. शीरं पावकशोचिषं (*śīraṃ pāvakaśociṣaṃ*) Shira, of purifying flame. पावकदीप्तिं (*pāvakadīptiṃ*) Of purifying brightness. अनुशायिनमिति पाशिनमिति वा (*anuśāyinamiti pāśinamiti vā*) Lying along, or having a noose (14).
+
+<!-- P3403134 -->
+Separator.
+
+<!-- P3403135 -->
+कायमानः (*kāyamānaḥ*) (15)
+
+<!-- P3403136 -->
+कायमानो वना त्वं यन्मातृारजगन्नपः (*kāyamāno vanā tvaṃ yanmātṛārajagannapaḥ*) Desiring the woods, you went to the waters, your mothers; न तत्ते अग्ने प्रमृषे निवर्तनं यद्दूरे सन्निहाभवः (*na tatte agne pramṛṣe nivartanaṃ yaddūre sannihābhavaḥ*) that return of yours, O Agni, is not to be forgotten, since though far away you are here. (Rigveda Samhita 3–9–2) कायमानश्चायमानः कामुयमान इति वा वनानि त्वं यन्मातृापोऽगमु उपशाम्यन् (*kāyamānaścāyamānaḥ kāmuyamāna iti vā vanāni tvaṃ yanmātṛāpo 'gamu upaśāmyan*) Kayamanah is chayamanah, or desiring; you desiring the woods, you went to the waters, your mothers, growing calm. न तत्ते अग्ने प्रमृष्यते निवर्तनं दूरे यत्सन्निह भवसि जायु मानः (*na tatte agne pramṛṣyate nivartanaṃ dūre yatsanniha bhavasi jāyu mānaḥ*) That return of yours, O Agni, is not forgotten, that being far away you are here, being born.
+
+<!-- P3403137 -->
+The meaning of the verse कायमानः (*kāyamānaḥ*): O Agni, you who wish to dwell in the woods left them, went to the waters and became calm; and though thus unseen in the water, you appear in our kindling sticks (as soon as they are rubbed). Therefore that dwelling of yours far away (in the midst of the water) pleases me.
+
+<!-- P3403138 -->
+कायमानः चायमानः कामुयमान इति वा (*kāyamānaḥ cāyamānaḥ kāmuyamāna iti vā*): kayamanah means one who desires; वनानि त्वं कायमानः (*vanāni tvaṃ kāyamānaḥ*): although you desire the woods, or forests dense with trees, that is, it is natural for you (Agni), whose nature is to burn, to desire the woods. यन्मात्यारपोऽगमः उपश्यामन् (*yanmātyārapo 'gamaḥ upaśyāman*): you went to the waters, which are your mothers, and became calm. The Vedic passage (Taittiriya Samhita 3-2-2) says that the waters are the womb of Agni. But when Agni is in the waters he is calm; he has no nature of burning or shining, and is gentle and unseen. This is the meaning.
+
+<!-- P3403139 -->
+न तश्ते अग्ने प्रमृष्यते निवर्तनं दूरे यस्सन्निह भवसि चायमानः (*na taśte agne pramṛṣyate nivartanaṃ dūre yassanniha bhavasi cāyamānaḥ*): O Agni, your coming back from the water is never to be forgotten. For you are born far away (in the form of lightning) and appear; or you are born near us, in the kindling sticks.
+
+<!-- P3403140 -->
+लोधं (*lodhaṃ*) (16)
+
+<!-- P3403141 -->
+लोधं नयंति पशु मन्यमानः (*lodhaṃ nayanti paśu manyamānaḥ*) They lead the greedy one, thinking him a beast. उब्धमृषिं पशुं मन्यमानः (*ubdhamṛṣiṃ paśuṃ manyamānaḥ*) They lead the greedy seer, thinking him a beast.
+
+<!-- P3403142 -->
+Lodham means one who is greedy, a miser. They take the greedy seer, thinking him a beast, a servant to a beast. As an example the verse beginning न सायकस्य (*na sāyakasya*) has been given.
+
+<!-- P3403143 -->
+न सायकस्य चिकिते जनासो लोधं नयंति पशु मन्यमानः (*na sāyakasya cikite janāso lodhaṃ nayanti paśu manyamānaḥ*) The people do not know the power of the missile; they lead the greedy one, thinking him a beast. नावाजिनं वाजिना हासयंति न गर्दभं पुरो अश्वान्नयंति (*nāvājinaṃ vājinā hāsayanti na gardabhaṃ puro aśvānnayanti*) They do not mock the weak one with the strong; they do not lead an ass before the horses.
+
+<!-- P3403144 -->
+(Rigveda Samhita 3-53-23)
+
+<!-- P3403145 -->
+Its meaning: O people, you cannot know the destructive power of the mantra of Vishvamitra. These people, thinking the seer, who had taken refuge in silence so that his austerity might not be wasted, to be like a beast, are carrying him to their place. The wise do not scorn a man without discernment. They do not place an ass in front of a noble horse.
+
+<!-- P3403146 -->
+शीरं (*śīraṃ*) (17)
+
+<!-- P3403147 -->
+शीरं पावकशोचिषं (*śīraṃ pāvakaśociṣaṃ*) Shira, of purifying flame. पावकदीप्तिं (*pāvakadīptiṃ*) Of purifying brightness. अनुशायिनमिति वा (*anuśāyinamiti vā*) Or lying along.
+
+<!-- P3403148 -->
+The two words शीरं (*śīraṃ*) and पावकशोचिषं (*pāvakaśociṣaṃ*) describe the natural qualities of Agni. Shiram means अनुशायिनं (*anuśāyinaṃ*); or आशिनं (*āśinaṃ*): Agni lies hidden and asleep in firewood and the like. That is, although Agni dwells in firewood and the like, he is visible to no one; he remains merged within it. Only by the act of rubbing and so on does he become visible to all.
+
+<!-- P3403149 -->
+शीरं पावकशोचिषं ज्येष्ठो यो दमेष्वा (*śīraṃ pāvakaśociṣaṃ jyeṣṭho yo dameṣvā*) दीदाय दीर्घ श्रुत्तमः (*dīdāya dīrgha śruttamaḥ*) Praise the one of purifying flame, who is the eldest, who shines in the houses, and is far-renowned.
+
+<!-- P3403150 -->
+(Rigveda Samhita 8-102-11)
+
+<!-- P3403151 -->
+Its meaning: praise the Agni who is chief of all the gods, of the most extensive knowledge, who shines in the sacrificial houses; who dwells in such houses and has a purifying flame.
+
+<!-- P3403152 -->
+Besides the meanings stated above, Agni pervades all living beings. Dwelling in the bellies of all beings under the name of the digestive fire, he digests the food and the like that beings eat, and with heat pervades all parts of the body. For this very reason the whole body of living beings is pervaded by a fixed measure of heat and is warm. This is known to all. Thus two kinds of meaning have been given for the word shiram. Pavakashochisham means shining with pure brilliance.
+
+<!-- P3403153 -->
+इति त्रयोदशः खंडः (*iti trayodaśaḥ khaṇḍaḥ*) Thus the thirteenth section.
+
+<!-- P3403154 -->
+Here the fourteenth section is concluded.
+
+<!-- P3403155 -->
+अथ पंचदशः खंडः (*atha pañcadaśaḥ khaṇḍaḥ*) Now the fifteenth section.
+
+<!-- P3403156 -->
+The fifteenth section.
+
+<!-- P3403157 -->
+कनीनकेव विद्रधे नवे द्रुपदे अर्भके (*kanīnakeva vidradhe nave drupade arbhake*) Like two maidens in a new, small framework, बभ्रू यामेषु शोभेते (*babhrū yāmeṣu śobhete*) the two bay horses shine on their journeys. (Rigveda Samhita 4-32-23) कनीनके कन्यके कन्या कमनीया भवति केयं नेतव्येति वा कमनेनानीयत इति वा कनतेर्वा स्यात्कांतिकर्मणः (*kanīnake kanyake kanyā kamanīyā bhavati keyaṃ netavyeti vā kamanenānīyata iti vā kanatervā syātkāntikarmaṇaḥ*) Kaninake means two maidens; a maiden is desirable, or: who is this one to be led, or: she is led by desire, or it may be from the root kan, in the sense of beauty. कन्ययोरधिष्ठान प्रवचनानि सप्तम्या एकवचनानीति शाकपूणिर्विद्धयोर्दारुपादोर्दारु (*kanyayoradhiṣṭhāna pravacanāni saptamyā ekavacanānīti śākapūṇirviddhayordārupādordāru*) Shakapuni says the words are locative singular referring to the support of the two maidens, the wooden frame with its two pierced wooden feet. दृणातेर्वा द्रूणातेर्वा तस्मादेव द्रु नवे नवजाते अर्भके अवृद्धे (*dṛṇātervā drūṇātervā tasmādeva dru nave navajāte arbhake avṛddhe*) Daru is from the root dri, or from dru, and from that same root comes dru; nave means newly born, arbhake means not grown. ते यया तदाधिष्ठानेषु शोभेते एवं बभ्रू यामेषु शोभेते बभ्रू अश्वयोः संस्तव (*te yayā tadādhiṣṭhāneṣu śobhete evaṃ babhrū yāmeṣu śobhete babhrū aśvayoḥ saṃstava*) As the two shine on their supports, so the two bay horses shine on the journeys; babhru is a praise of the two horses. इदं च मेऽदादिदं च मेऽदादित्यृषिः प्रसंख्यायाह (*idaṃ ca me 'dādidaṃ ca me 'dādityṛṣiḥ prasaṅkhyāyāha*) The seer, having reckoned, says: he gave me this, and he gave me that.
+
+<!-- P3403158 -->
+सुवास्त्व अधि तुग्वनि (*suvāstva adhi tugvani*) सुवास्तुर्नदी तुग्व तीर्थं भवति तूर्णमेतदायंति (*suvāsturnadī tugva tīrthaṃ bhavati tūrṇametadāyanti*) Suvastu is a river; tugva is a ford, for people come to it quickly. कुविन्नंसंते मरुतः पुनर्नः (*kuvinnaṃsante marutaḥ punarnaḥ*) पुनर्नो नमंते मरुतो नसंत इत्युपरिष्टाद्व्याख्यास्यामः (*punarno namante maruto nasanta ityupariṣṭādvyākhyāsyāmaḥ*) We shall explain these further on. ये ते मदा आहनसो विहायसस्तेभिरिंद्रं चोदय दातवे मघं (*ye te madā āhanaso vihāyasastebhirindraṃ codaya dātave maghaṃ*) Those exhilarations of yours, which are ahanasah, vihayasah, with them urge Indra to give wealth. ये ते मदा आहननवंतो वचनवंतस्तैरिंद्रं चोदय दानाय मघं (*ye te madā āhananavanto vacanavantastairindraṃ codaya dānāya maghaṃ*) Those exhilarations of yours which have praises and words, with them urge Indra to give wealth (15).
+
+<!-- P3403159 -->
+विद्रधे (*vidradhe*) (14) द्रुपदे (*drupade*) (19) कनीनकेव विद्रधे नवे द्रुपदे अर्भके (*kanīnakeva vidradhe nave drupade arbhake*) Like two maidens in a new, small framework, बभ्रू यामेषु शोभेते (*babhrū yāmeṣu śobhete*) the two bay horses shine on their journeys. (Rigveda Samhita 4-32-23) कनीनके कन्यके कन्या कमनीया भवति केयं नेतव्येति वा कमनेनानीयत इति वा कनतेर्वा स्यात्कांतिकर्मणः (*kanīnake kanyake kanyā kamanīyā bhavati keyaṃ netavyeti vā kamanenānīyata iti vā kanatervā syātkāntikarmaṇaḥ*) Kaninake means two maidens; a maiden is desirable, or: who is this one to be led, or: she is led by desire, or it may be from the root kan, in the sense of beauty. कन्ययोरधिष्ठान प्रवचनानि सप्तम्या एकवचनानीति शाकपूणिर्विद्धयोर्दारुपादोर्दारु (*kanyayoradhiṣṭhāna pravacanāni saptamyā ekavacanānīti śākapūṇirviddhayordārupādordāru*) Shakapuni says the words are locative singular referring to the support of the two maidens, the wooden frame with its two pierced wooden feet. दृणातेर्वा द्रूणातेर्वा तस्मादेव द्रु नवे नवजाते अर्भके अवृद्धे (*dṛṇātervā drūṇātervā tasmādeva dru nave navajāte arbhake avṛddhe*) Daru is from the root dri, or from dru, and from that same root comes dru; nave means newly born, arbhake means not grown. ते यया तदाधिष्ठानेषु शोभेते एवं बभ्रू यामेषु शोभेते बभ्रू अश्वयोः संस्तवः (*te yayā tadādhiṣṭhāneṣu śobhete evaṃ babhrū yāmeṣu śobhete babhrū aśvayoḥ saṃstavaḥ*) As the two shine on their supports, so the two bay horses shine on the journeys; babhru is a praise of the two horses.
+
+<!-- P3403160 -->
+The meaning of the verse beginning कनीनकेव (*kanīnakeva*): your two golden-coloured horses shine at the places of sacrifice like charming dolls standing on a stage that is skilfully made, new and small.
+
+**Progress note:** Done through PDF page 547
