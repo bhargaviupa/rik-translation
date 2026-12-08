@@ -9008,4 +9008,191 @@ Now follow twenty-four names of heaven and earth (dyavaprthivi), earth and sky, 
 <!-- P3402926 -->
 (7) नभसी (*nabhasī*) The root णह (*ṇaha*) बंधने (*bandhane*) (to bind). The initial of the root becomes n. By the sutra नहेर्दिवि भश्च (*naherdivi bhaśca*) (Unadi 4-205) the affix asun, and h is replaced by bh. Because of the relation with the sky, the earth too is denoted by the word nabhah. The meaning is that it is connected with the virtuous.
 
-**Progress note:** Done through PDF page 515
+<!-- done W0106 (PDF pp. 516-522) -->
+<!-- P3402927 -->
+(8) रजसी (*rajasī*) The root रज्ज (*rajja*) रागे (*rāge*) (to colour; Bhvadi, Ubhayapada). By the sutra भूरञ्जिभ्यां कित् (*bhūrañjibhyāṃ kit*) (Unadi 4-211) the affix asun. Because the affix has k as a mark, the nasal is dropped. It is what is attained by the virtuous.
+
+<!-- P3402928 -->
+(9) सदसी (*sadasī*) To the root sad, in the sense of motion, the affix asun. In these gods, men and others move about.
+
+<!-- P3402929 -->
+(10) सद्मनी (*sadmanī*) To the root stated before, the Unadi affix manin. "पुराण्यो (*purāṇyo*) सद्मनो केतुरंतः (*sadmano keturantaḥ*)" (of the old two dwellings, the sign within) (Rigveda Samhita 3-2-24.2)
+
+<!-- P3402930 -->
+(11) घृतवती (*ghṛtavatī*) Ghrta means water. They are the two that have water.
+
+<!-- P3402931 -->
+(12) बहुले (*bahule*) It is explained among the names of the great (3-4-24). They are the two that are filled with many things. "उर्वी पृथ्वी बहुले दरे अन्ते (*urvī pṛthvī bahule dare ante*)" (the wide, the broad, the manifold, the two near and far) (Rigveda Samhita 2-5-3-2)
+
+<!-- P3402932 -->
+(13) गभीरे (*gabhīre*) (14) गंभीरे (*gambhīre*) They are explained among the names of speech (1-11-3-8). They are what is attained by good men; the meaning is that gods, men and others dwell there.
+
+<!-- P3402933 -->
+(15) ओण्यौ (*oṇyau*) The root ओण्य (*oṇya*) अपनयने (*apanayane*) (to remove; Bhvadi, Parasmaipada). By the saying इन् सर्वधातुभ्यः (*in sarvadhātubhyaḥ*) the affix in comes, and in the feminine, by the varttika कृदिकारादक्तिनः (*kṛdikārādaktinaḥ*), the affix ngish. They remove the distress of those who resort to them. Or, to the root av in the sense of protection the affix ut comes; because it is Vedic, there is samprasarana and guna. Because the affix has t as a mark, by the sutra टिड्ढाणञ् (*ṭiḍḍhāṇañ*) the affix ngip. "अभि त्वं देवं सवितारमोण्योः (*abhi tvaṃ devaṃ savitāramoṇyoḥ*)" (you, the god Savitar, of the two protecting ones) (Yajurveda Vajasaneyi Samhita -4-25) **NOTE**
+
+<!-- P3402934 -->
+(16) चम्वौ (*camvau*) The root चमु (*camu*) अदने (*adane*) (to eat; Bhvadi, Parasmaipada). By the sutra कृपिचमितनि (*kṛpicamitani*) (Unadi 1-88) the affix u (long). They eat while being in these two. "उत्तानयोश्चम्वो (*uttānayoścamvo*)3र्योनिरंतः (*ryonirantaḥ*)" (the womb within the two spread-out bowls) (Rigveda Samhita 2-3-20-3) **NOTE**
+
+<!-- P3402935 -->
+(17) पार्श्वे (*pārśve*) The root स्पृश (*spṛśa*) संस्पर्शने (*saṃsparśane*) (to touch; Tudadi, Parasmaipada). By the sutra स्पृशेः श्वण् शुनौ पृच (*spṛśeḥ śvaṇ śunau pṛca*) (Unadi 3-27) the affix shvan, and the root takes the form prs. Because the affix has n as a mark, there is vrddhi; by a change of gender it is masculine here. There is also the variant reading पार्श्वी (*pārśvī*). They pervade all things.
+
+<!-- P3402936 -->
+(18) मही (*mahī*) From this word up to four words, they are explained among the names of the earth. They are very great; the meaning is that they are worthy of worship. वेपेते भियसा मही (*vepete bhiyasā mahī*) (the two great ones tremble with fear) (Rigveda Samhita 1-5-31-1)
+
+<!-- P3402937 -->
+(19) उर्वी (*urvī*) They are very extensive. They cover heaven and the nether world.
+
+<!-- P3402938 -->
+(20) पृथ्वी (*pṛthvī*) They were spread out by Brahma at the very time of creation.
+
+<!-- P3402939 -->
+(21) अदिती (*aditī*) They do not become weary though they bear the whole world of gods, men and others.
+
+<!-- P3402940 -->
+(22) अही (*ahī*) It is explained among the names of the cow (3-12-4). They are what is attained by living beings.
+
+<!-- P3402941 -->
+(23) दूरेअन्ते (*dūreante*) When the word दुः (*duḥ*) is the prefix, to the root इण् (*iṇ*) by the sutra दुरेणो लोपश्च (*dureṇo lopaśca*) (Unadi 2.15) the affix rak, and the root is dropped; by the sutra रोरि (*rori*) (Panini sutra 8-3-14) the preceding r is dropped. By the sutra ढ्रलोपे (*ḍhralope*) the preceding u is lengthened. The word dura is the result. As the commentary says, अंतो अततेः (*anto atateḥ*) (anta is from the root at): by the rule of wide application the affix tan comes to the root at, and m comes as the final substitute. They are what is reached with difficulty. Because they have no beginning, middle or end, the meaning is that they have continuous motion. They have their end far away. By the sutra तत्पुरुषे कृति बहुलम् (*tatpuruṣe kṛti bahulam*) [Panini sutra 6-3-14] the aluk has come in the word dure. समान्या वियुते दूरे अन्ते (*samānyā viyute dūre ante*) (the two that are separate, one by the other, far and near) [Rigveda Samhita 3-3-25-2]
+
+<!-- P3402942 -->
+(24) अपारे (*apāre*) The root पार (*pāra*) कर्मसमाप्तौ (*karmasamāptau*) (to complete an action; Juhotyadi), a root ending in a. To it the affix ghan. What is completed by it is para. अविद्यमानं पारमन्तं ययोस्ते (*avidyamānaṃ pāramantaṃ yayoste*) (those two of which no end or limit exists): wherever one goes, they have no end. The commentary says अपारे दूरपारे (*apāre dūrapāre*) (Nirukta 6-1): apare means those with a far limit. Skandasvamin's explanation is that what shows defeat through distance is apara. A Vedic passage is to be sought. The word is repeated to indicate the end of the chapter.
+
+<!-- P3402943 -->
+इति एकविंशः खंडः (*iti ekaviṃśaḥ khaṇḍaḥ*) (thus the twenty-first section).
+
+<!-- P3402944 -->
+Here the twenty-first section comes to its end.
+
+<!-- P3402945 -->
+Separator.
+
+<!-- P3402946 -->
+द्वाविंशः खंडः (*dvāviṃśaḥ khaṇḍaḥ*) (the twenty-second section).
+
+<!-- P3402947 -->
+The twenty-second section.
+
+<!-- P3402948 -->
+कतरा पूर्वा कतरापरायोः कथा जाते कवयः को विवेद (*katarā pūrvā katarāparāyoḥ kathā jāte kavayaḥ ko viveda*) (which of the two is the earlier, which the later? how were they born, O poets? who knows?) विश्वं त्मना बिभृतो यद्ध नामु विवर्त्रेते अहनी चक्रियेव (*viśvaṃ tmanā bibhṛto yaddha nāmu vivartrete ahanī cakriyeva*) (they bear the whole universe by themselves; day and night revolve like two wheels). कतरा पूर्वा कतरा- पर्यैनयोः कथं जाते कवयः क एने विजानाति (*katarā pūrvā katarā- paryainayoḥ kathaṃ jāte kavayaḥ ka ene vijānāti*) (which is earlier, which later; how were these two born; the poets: who knows these two?) सर्वमात्मना बिभृतो (*sarvamātmanā bibhṛto*) (they bear all by themselves) यद्धैनयोः कर्म विवर्त्तेते चैनयोरहनी अहोरात्रे चक्रयुक्ते इवेति (*yaddhainayoḥ karma vivarttete cainayorahanī ahorātre cakrayukte iveti*) (because the action of these two goes on, and in these two the days and nights revolve as if yoked to wheels) द्यावा-पृथिव्योर्महिमानमाचष्ट आचष्टे (*dyāvā-pṛthivyormahimānamācaṣṭa ācaṣṭe*) (he declares the greatness of heaven and earth) (22).
+
+<!-- P3402949 -->
+तयोरेषा भवति (*tayoreṣā bhavati*) (of these two there is this verse)
+
+<!-- P3402950 -->
+These names of heaven and earth are always in the dual number. A Vedic verse showing the companionship of the two is the following.
+
+<!-- P3402951 -->
+'कतरा पूर्वा कतरापरायोः कथा जाते कवयः को विवेद (*katarā pūrvā katarāparāyoḥ kathā jāte kavayaḥ ko viveda*) (which of the two is the earlier, which the later? how were they born, O poets? who knows?) विश्वं त्मना बिभृतो यद्ध नाम विवर्त्तेते अहनी चक्रयेव (*viśvaṃ tmanā bibhṛto yaddha nāma vivarttete ahanī cakrayeva*) (they bear the whole universe by themselves; day and night revolve like two wheels)'
+
+<!-- P3402952 -->
+कतरा पूर्वा कतरापरा (*katarā pūrvā katarāparā*) (which is earlier, which later). एनयोः कथं जाते कवयः क एने विजानाति (*enayoḥ kathaṃ jāte kavayaḥ ka ene vijānāti*) (how were these two born; the poets: who knows these two?). सर्वमात्मना बिभृतो यद्धैनयोः कर्म विवर्त्तेते चैनयोरहनी अहोरात्रे चक्रयेव चक्रयुक्ते इवेति द्यावापृथिव्योर्महिमानमाचष्ट आचष्टे (*sarvamātmanā bibhṛto yaddhainayoḥ karma vivarttete cainayorahanī ahorātre cakrayeva cakrayukte iveti dyāvāpṛthivyormahimānamācaṣṭa ācaṣṭe*) (they bear all by themselves, because the action of these two goes on, and in these two the days and nights revolve as if yoked to wheels: he declares the greatness of heaven and earth) (1).
+
+<!-- P3402953 -->
+अनयोः (*anayoḥ*) = in these heaven and earth, कतरा पूर्वा (*katarā pūrvā*) = which is the earlier? कतरा अपरा (*katarā aparā*) = which is the later? The meaning is that it is impossible to know their order of earlier and later. हे कवयः (*he kavayaḥ*) = O you who know what is beyond the senses, tell. कथं जाते (*kathaṃ jāte*) = how did these two come to be? Were they produced in the order of earlier and later, or were both born at one time? Is anyone able to know the order or the cause of these two? सर्वं (*sarvaṃ*) = the whole world, आत्मना (*ātmanā*) = by themselves, without need of any help, बिभृतः (*bibhṛtaḥ*) = they bear. In these two alone the continuous action, and days and nights, are joined without break, like the two wheels of a chariot.
+
+<!-- P3402954 -->
+इति द्वाविंशः खंडः (*iti dvāviṃśaḥ khaṇḍaḥ*) (thus the twenty-second section).
+
+<!-- P3402955 -->
+Here the twenty-second section comes to its end.
+
+<!-- P3402956 -->
+इति निरुक्ते पूर्वषट्के तृतीयोऽध्यायः (*iti nirukte pūrvaṣaṭke tṛtīyo 'dhyāyaḥ*) (thus, in the Nirukta, in the first six, the third chapter).
+
+<!-- P3402957 -->
+Here the third chapter comes to its end.
+
+<!-- P3402958 -->
+अथ नैगमं कांडं (*atha naigamaṃ kāṇḍaṃ*) (now the Naigama section).
+
+<!-- P3402959 -->
+चतुर्थाध्यायः (*caturthādhyāyaḥ*) (the fourth chapter).
+
+<!-- P3402960 -->
+प्रथमः खंडः (*prathamaḥ khaṇḍaḥ*) (the first section).
+
+<!-- P3402961 -->
+The first section.
+
+<!-- P3402962 -->
+ओं (*oṃ*) (Om). एकार्थमनेकशब्दमित्येतदुक्तमथ यान्यनेकार्थान्येकशब्दानि तान्यतोऽनुक्रमिष्यामोऽनवगतसंस्कारांश्च निगमांस्तद्वैकपदिकमित्याचक्षते (*ekārthamanekaśabdamityetaduktamatha yānyanekārthānyekaśabdāni tānyato 'nukramiṣyāmo 'navagatasaṃskārāṃśca nigamāṃstadvaikapadikamityācakṣate*) (that "one meaning, many words" has been said; now we shall go through those words that have many meanings for one word, and the Vedic passages whose formation is not understood; this they call the one-word class). जहा जघानेत्यर्थः (*jahā jaghānetyarthaḥ*) (jaha: the meaning is jaghana) (1).
+
+<!-- P3402963 -->
+जहा (*jahā*) (jaha) (1).
+
+<!-- P3402964 -->
+जहा जघानेत्यर्थः (*jahā jaghānetyarthaḥ*) (jaha: the meaning is jaghana, "he slew").
+
+<!-- P3402965 -->
+Up to now the words with one meaning and many words, एकार्थमनेकशब्दं (*ekārthamanekaśabdaṃ*), have been explained; that is, in the second and third chapters of this Nirukta, many words of one meaning have been brought together, and how that meaning came to those words has been told. Now, in contrast to this, we shall explain the case where one word has many meanings. According to context, many meanings can be told of one word, and various meanings can be told of those words following the rules of grammar. Only in some cases the meaning of those words is not bound by the rules of grammar. Changes of case, number, affix and the like do not take place in those words by rule; only in usage, that is, in the sense in which those words are used, some such words will be explained in this chapter. These words in use can be named words of unknown formation (अनवगत संस्कार (*anavagata saṃskāra*)), because, as a rule, the effects such as changes of affix, number and case do not apply to those words. Only the meaning in use applies. For example, in जहा (*jahā*) जघानेत्यर्थः (*jaghānetyarthaḥ*), jaha means जघान (*jaghāna*), "I have destroyed", or "he destroyed"; in this sense the word jaha is used.
+
+<!-- P3402966 -->
+Thus the first section.
+
+<!-- P3402967 -->
+Here the first section comes to its end.
+
+<!-- P3402968 -->
+अथ द्वितीयः खंडः (*atha dvitīyaḥ khaṇḍaḥ*) (now the second section).
+
+<!-- P3402969 -->
+The second section.
+
+<!-- P3402970 -->
+को नु मर्या अमिथितः सखा सखायमब्रवीत् (*ko nu maryā amithitaḥ sakhā sakhāyamabravīt*) (O men, what unangered friend has spoken to a friend?) जहा को अस्मदीषते (*jahā ko asmadīṣate*) (he has slain; who flees from us?) (Rigveda Samhita 8-45-37). मर्या इति मनुष्यनाम (*maryā iti manuṣyanāma*) (marya is a name of man). मर्यादाभिधानं वा स्यात् (*maryādābhidhānaṃ vā syāt*) (or it may be the naming of a boundary). मर्यादा मर्यैरादीयते (*maryādā maryairādīyate*) (a boundary is set by men). मर्यादामर्यादिनोर्विभागः (*maryādāmaryādinorvibhāgaḥ*) (it is the division between the bounded and the bounding). मेथतिराक्रोशकर्मा (*methatirākrośakarmā*) (methati is a verb of reviling). अपापकं जघान कमहं जातु (*apāpakaṃ jaghāna kamahaṃ jātu*) (whom who is not wicked have I ever slain?) कोऽस्मद्भीतः पलायते (*ko 'smadbhītaḥ palāyate*) (who flees in fear of us?). निधा पाश्या भवति (*nidhā pāśyā bhavati*) (nidha is a snare). यन्निधीयते (*yannidhīyate*) (because it is laid down). पाश्या पाशसमूहः (*pāśyā pāśasamūhaḥ*) (pashya is a collection of nooses). पाशः पाशयतेर्वि-पाशनात् (*pāśaḥ pāśayatervi-pāśanāt*) (pasha is from the root pashay, from binding) (2).
+
+<!-- P3402971 -->
+Here the meaning of the word जहा (*jahā*), "he slew", is explained. The word jaha is formed from the root han, with the sense of killing, and not from the root jaha. Though on the surface it appears to be formed from the root jaha, the word jaha is formed from the root han itself; how this is so cannot be told by rule, because it is regarded as a word without formation.
+
+<!-- P3402972 -->
+Marya means the name of men. Because men do not live for all time but are subject to death, they have got the name marya. The word marya also has the meaning of limit or boundary. It means the boundary between two defined regions, that is, two countries. For this boundary is fixed by men alone; therefore it, the limit or boundary, is called maryada. This word is formed from the root methati, in the sense of being angry, of showing wrath. अपापकं जघान किमहं जातु (*apāpakaṃ jaghāna kimahaṃ jātu*): Indra asks, "Have I ever slain one who is not the most wicked?" And Indra's question also is: "What man (who is not wicked) has fled far from me in fear of me?" For an example this verse also is given.
+
+<!-- P3402973 -->
+कोसु मर्या अमिथिः सखा सखायमब्रवीत् (*kosu maryā amithiḥ sakhā sakhāyamabravīt*) (O men, what unangered friend has spoken to a friend?) जहा को अस्मदीषते (*jahā ko asmadīṣate*) (he has slain; who flees from us?)
+
+<!-- P3402974 -->
+(Rigveda Samhita 8-75-32)
+
+<!-- P3402975 -->
+Its meaning is: O men, what friend not subject to wrath has ever slain his friend? Who has fled in fear of me? Thus Indra asks. The purport is that none of his friends has any fear from him.
+
+<!-- P3402976 -->
+निधा (*nidhā*) (nidha) (3).
+
+<!-- P3402977 -->
+निधा पाश्या भवति (*nidhā pāśyā bhavati*) (nidha is a snare). यन्निधीयते (*yannidhīyate*) (because it is laid down). पाश्या पाशसमूहः (*pāśyā pāśasamūhaḥ*) (pashya is a collection of nooses). पाशः पाशयतेर्विपाशनात् (*pāśaḥ pāśayatervipāśanāt*) (pasha is from the root pashay, from binding).
+
+<!-- P3402978 -->
+निधा पाश्या भवति (*nidhā pāśyā bhavati*): nidha means pashya, or a net. नीचैराधीयते इति निधा (*nīcairādhīyate iti nidhā*) (it is laid down low, therefore nidha). Because it is spread on the ground by low persons, it has the name nidha, net. To catch birds or animals, hunters and others spread a net on the ground and catch them. Therefore nets have also the name nidha. पाश्या (*pāśyā*) also means a net, or a collection of nets. A net furnished with nooses or ropes is called pashya. The word पाशः (*pāśaḥ*) is formed from the root पाश् (*pāś*), meaning to tie, to bind.
+
+<!-- P3402979 -->
+इति द्वितीयः खंडः (*iti dvitīyaḥ khaṇḍaḥ*) (thus the second section).
+
+<!-- P3402980 -->
+Here the second section comes to its end.
+
+<!-- P3402981 -->
+अथ तृतीयः खंडः (*atha tṛtīyaḥ khaṇḍaḥ*) (now the third section).
+
+<!-- P3402982 -->
+The third section.
+
+<!-- P3402983 -->
+वयः सुपर्णा उपसेदुरिंद्रं प्रियमेधा ऋषयो नाथमानाः (*vayaḥ suparṇā upasedurindraṃ priyamedhā ṛṣayo nāthamānāḥ*) (the birds, the fair-winged ones, approached Indra, the Rishis Priyamedha, entreating) अपध्वांतमूर्णुहि पूर्धि चक्षुर्मुमुग्ध्यस्मान्निधयेव बद्धान् (*apadhvāntamūrṇuhi pūrdhi cakṣurmumugdhyasmānnidhayeva baddhān*) (uncover the darkness; fill the eye; free us as if bound in a snare) (Rigveda Samhita 10-23-11). वयो वेर्बहुवचनं (*vayo verbahuvacanaṃ*) (vayah is the plural of vi) सुपर्णाः सुपतना आदित्यरश्मय उपसेदुरिंद्रं याचमाना (*suparṇāḥ supatanā ādityaraśmaya upasedurindraṃ yācamānā*) (suparnas are the well-flying rays of the sun; they approached Indra, asking) अपोर्णुह्या- ध्वस्तं चक्षुश्चक्षुः ख्यातेर्वा चष्टेर्वा (*aporṇuhyā- dhvastaṃ cakṣuścakṣuḥ khyātervā caṣṭervā*) (uncover the darkened eye; chakshus is from khyati or from chashte) पूर्धि पूरय देहीति वा (*pūrdhi pūraya dehīti vā*) (purdhi: fill, or give) मुंचास्मान्पाशैरिव बद्धान् (*muñcāsmānpāśairiva baddhān*) (free us as if bound with nooses) पार्श्वतः श्रोणितः शितामतः (*pārśvataḥ śroṇitaḥ śitāmataḥ*) (from the side, from the hip, from the shitama) पार्श्वं पर्शुमयमंगं भवति (*pārśvaṃ parśumayamaṅgaṃ bhavati*) (the side is a part made of ribs) पर्शु स्पृशतेः संस्पृष्टा (*parśu spṛśateḥ saṃspṛṣṭā*) (parshu is from sprsh, being touched together) पृष्ठदेशं पृष्ठं स्पृशतेः संस्पृष्टमंगैरंगमंगनादंचनाद्वा (*pṛṣṭhadeśaṃ pṛṣṭhaṃ spṛśateḥ saṃspṛṣṭamaṅgairaṅgamaṅganādañcanādvā*) (the back region is the prshtha, from sprsh, being touched together by the limbs; anga is from angana or from anchana) श्रोणिः श्रोणतेर्गति चलाकर्मणः (*śroṇiḥ śroṇatergati calākarmaṇaḥ*) (shroni is from shronati, a verb of motion and movement) श्रोणिश्चलतीव गच्छतो (*śroṇiścalatīva gacchato*) (the hip moves as it were when one goes) दोः शितामु भवति दोर्द्रपतेर्योनिः शितामेति शाकपूणिर्विषितो भवति (*doḥ śitāmu bhavati dordrapateryoniḥ śitāmeti śākapūṇirviṣito bhavati*) (the arm is shitamu; the arm is from dru, the source; shitama, so says Shakapuni, is what is loosened) श्यामतो यकृत्त इति तैटीकिः (*śyāmato yakṛtta iti taiṭīkiḥ*) (from the dark one, from the liver, says Taitiki) श्यामं श्यायतेर्य- कृद्यथाकथा च कृत्यते (*śyāmaṃ śyāyaterya- kṛdyathākathā ca kṛtyate*) (shyama is from shyayate; the liver is made in whatever way) शितिमांसतो मेदस्त इति गालवः (*śitimāṃsato medasta iti gālavaḥ*) (from the white flesh, from the fat, says Galava) शितिः श्यतेर्मांसं माननं वा मानसं वा मनोऽस्मिन्सी- दतीति वा (*śitiḥ śyatermāṃsaṃ mānanaṃ vā mānasaṃ vā mano 'sminsī- datīti vā*) (shiti is from shyati; flesh is from measuring, or relating to the mind, or because the mind settles in it) मेदो मेद्यतेः (*medo medyateḥ*) (medas is from medyati) (2).
+
+<!-- P3402984 -->
+वयः सुपर्णा उपसेदुरिंद्रं प्रियमेधा ऋषयो नाथमानाः (*vayaḥ suparṇā upasedurindraṃ priyamedhā ṛṣayo nāthamānāḥ*) (the birds, the fair-winged ones, approached Indra, the Rishis Priyamedha, entreating) अप ध्वांतमूर्णुहिपूर्धि चक्षुर्मुमुग्ध्यस्मान्निधयेव बद्धान् (*apa dhvāntamūrṇuhipūrdhi cakṣurmumugdhyasmānnidhayeva baddhān*) (uncover the darkness; fill the eye; free us as if bound in a snare)
+
+<!-- P3402985 -->
+(Rigveda Samhita 10-23-11)
+
+<!-- P3402986 -->
+वयो वेर्बहुवचनं (*vayo verbahuvacanaṃ*) (vayah is the plural of vi). सुपर्णाः सुपतना आदित्यरश्मय उपसेदुरिंद्रं याचमानाः (*suparṇāḥ supatanā ādityaraśmaya upasedurindraṃ yācamānāḥ*) (suparnas are the well-flying rays of the sun; they approached Indra, asking). अपोर्णुह्यध्वस्तं चक्षुः (*aporṇuhyadhvastaṃ cakṣuḥ*) (uncover the darkened eye). चक्षुः ख्यातेर्वा चष्टेर्वा (*cakṣuḥ khyātervā caṣṭervā*) (chakshus is from khyati or from chashte). पूर्धि पूरय देहीति वा (*pūrdhi pūraya dehīti vā*) (purdhi: fill, or give). मुंचास्मान् पाशैरिव बद्धान् (*muñcāsmān pāśairiva baddhān*) (free us as if bound with nooses).
+
+<!-- P3402987 -->
+Here the verse वयः सुपर्णा (*vayaḥ suparṇā*), in which the word निधा (*nidhā*) is used, is given as an example.
+
+<!-- P3402988 -->
+The word वयः (*vayaḥ*) is the plural of the word विः (*viḥ*); the word विः (*viḥ*) is formed from the root वि (*vi*) गतौ (*gatau*), in the sense of motion. Vayah means birds. सुपर्णाः (*suparṇāḥ*) = सुपतनाः (*supatanāḥ*), the rays of the sun that fall down (from the sun). उपसेदुरिंद्र याचमानाः (*upasedurindra yācamānāḥ*) = praying, they approached Indra.
+
+**Progress note:** Done through PDF page 522
