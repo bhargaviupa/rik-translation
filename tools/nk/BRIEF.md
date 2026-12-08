@@ -31,4 +31,4 @@ Every id of kn.md, once, in the same order, each alone on its line in square bra
 13. A ⟦ ⟧ copy must not cross a space or line break inside a sandhi-joined word and must not contain a stray joiner or dash: copy word groups only, and when the gate says where the copy goes wrong, look at exactly that spot in kn.md.
 - Rule 13 (added): a copy must be exactly the letters of kn.md; never write a split sandhi form (a+b) or add a letter; where a joined word cannot be copied whole, copy up to the join and give the rest in English.
 14. **Do not drop the Sanskrit.** Every Sanskrit sentence of the source (Nirukta text, Skandasvamin's Sanskrit, a quoted verse) appears in the English as a ⟦ ⟧ copy followed by its English; the gate refuses a paragraph whose Kannada has a danda (।, ॥) but whose English has no copy. Windows 28-33 of Vol 34 were first done without copies and had to be repaired. Short Sanskrit words that are only terms may be plain English.
-- 15. A danda (।, ॥) must stay inside a ⟦ ⟧ copy or be left out; outside a copy it counts as Devanagari typed.
+- 15. A danda (।, ॥) may be dropped from a copy; it must never stand outside a copy.

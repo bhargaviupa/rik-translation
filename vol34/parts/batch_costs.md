@@ -14,3 +14,4 @@
 | windows 39-43 | agent sonnet | (pending) | |
 | windows 44-48 | agent sonnet | (pending) | |
 | windows 49-53 | agent sonnet | (pending) | |
+| windows 54-58 | agent sonnet | (pending) | |
