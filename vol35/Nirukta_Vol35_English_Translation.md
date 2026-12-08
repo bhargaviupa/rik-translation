@@ -4846,4 +4846,185 @@ The teacher Kathakya, son of Katthaka, understands it as the Idhma of the sacrif
 <!-- P3501600 -->
 अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Shakapuni says it is Agni.
 
-**Progress note:** Done through PDF page 229
+<!-- done W0047 (PDF pp. 229-235) -->
+<!-- P3501601 -->
+It is not proper to speak of the sacrificial Idhma in the midst of deities, and therefore the teacher Shakapuni understands it as Agni. Where substances and the like are stated, a purely enjoined action is said to be an indirect aid **NOTE**. If this is for the sake of Agni, the character of an indirect aid arises. Since the Praisha is a direct aid, it becomes weak. Since this is accepted also by the teacher Yaska, he says later आग्नेया इति तु स्थितिः (*āgneyā iti tu sthitiḥ*), that the settled view is that they are addressed to Agni.
+
+<!-- P3501602 -->
+तनूनपादाज्यं भवति (*tanūnapādājyaṃ bhavati*) Tanunapat is ghee.
+
+<!-- P3501603 -->
+They show the derivation of the word tanunapat. Katthakya says that tanunapat means ghee. Later they state another opinion.
+
+<!-- P3501604 -->
+**NOTE** दित्यनंतरायाः प्रजाया नामधेयम् (*dityanantarāyāḥ prajāyā nāmadheyam*) Napat is the name of the offspring that follows without interval.
+
+<!-- P3501605 -->
+They explain how it is determined that tanunapat means ghee. After the father the offspring is the son. After that, the offspring, that is the grandson, has the name napat. The word nama itself takes the suffix dheya in its own sense and becomes namadheya. Napat is न पातयति, नपतति वा नपात् (*na pātayati, napatati vā napāt*), one who does not cause to fall, or one who does not fall. Through him the ancestors do not fall into hell. Or he makes the ancestors not fall.
+
+<!-- P3501606 -->
+निर्घृततमं भवति (*nirghṛtatamaṃ bhavati*) It becomes very much melted.
+
+<!-- P3501607 -->
+The son is lesser and humbler than the father. The grandson is lesser and humbler still.
+
+<!-- P3501608 -->
+तनूरत्र गौरुच्यते (*tanūratra gaurucyate*) Here the cow is called tanu. तता अस्यां भोगाः (*tatā asyāṃ bhogāḥ*) For enjoyments are extended in her.
+
+<!-- P3501609 -->
+Having stated the meaning of the word napat in tanunapat, they now explain the meaning of the word tanu. The word tanu means a cow. The suffix u in the locative sense comes after the root tan in the sense of spreading. In this cow the enjoyments, that is the objects of enjoyment such as milk and curds, are abundant. Therefore it has received the name tanuh.
+
+<!-- P3501610 -->
+तस्याः पयो जायते (*tasyāḥ payo jāyate*) From her milk is born.
+
+<!-- P3501611 -->
+Since milk arises from this cow, it becomes the son of the cow.
+
+<!-- P3501612 -->
+पयस आज्यं जायते (*payasa ājyaṃ jāyate*) From milk ghee is born.
+
+<!-- P3501613 -->
+Since ghee comes from milk, ghee becomes the grandson of the cow. Therefore the ghee of the cow, which the word tanu denotes, becomes tanunapat.
+
+<!-- P3501614 -->
+अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Shakapuni says it is Agni. आपोऽत्र तन्व उच्यंते तता अंतरिक्षे (*āpo 'tra tanva ucyante tatā antarikṣe*) Here the waters are called bodies, spread out in the atmosphere.
+
+<!-- P3501615 -->
+The teacher Shakapuni says that tanunapat means Agni alone. Then water is what the word tanu denotes. Water is spread out in the atmosphere.
+
+<!-- P3501616 -->
+ताभ्य ओषधिवनस्पतयो जायंते (*tābhya oṣadhivanaspatayo jāyante*) From them plants and trees are born, ओषधिवनस्पतिभ्य एष जायते (*oṣadhivanaspatibhya eṣa jāyate*) and from plants and trees he is born.
+
+<!-- P3501617 -->
+Since tanu is water, and plants and trees are born from it, they can be called its sons. Since Agni is born from these plants and trees, Agni becomes the grandson of water. Thus the teacher holds that the word tanunapat denotes Agni.
+
+<!-- P3501618 -->
+तस्यैषा भवति (*tasyaiṣā bhavati*) Of him there is this verse. (5)
+
+<!-- P3501619 -->
+The ghee or Agni denoted by the word tanunapat becomes evident from the mantra that is stated next as the principal hymn of praise.
+
+<!-- P3501620 -->
+Thus ends the fifth section in the eighth chapter composed by the revered sage Yaska.
+
+<!-- P3501621 -->
+Now the sixth section (khanda).
+
+<!-- P3501622 -->
+The sixth section.
+
+<!-- P3501623 -->
+तनूनपात्पथ ऋतस्य यानान्मध्वा समुंजन् स्वदया सुजिह्व (*tanūnapātpatha ṛtasya yānānmadhvā samuñjan svadayā sujihva*) O Tanunapat, O one of good tongue, sweeten the paths of the rite, anointing them with honey. मन्मानि धीभिरुत यज्ञमृंधन्देवत्रा च कृणुह्यध्वरं नः (*manmāni dhībhiruta yajñamṛndhandevatrā ca kṛṇuhyadhvaraṃ naḥ*) Making our thoughts and the sacrifice prosper with our devotions, make our sacrifice go among the gods (Rigveda Samhita 10-110-2). तनूनपात्पथ ऋतस्य यानास्यज्ञस्य यानान्मधुना समुंजन् स्वदय कल्याणजिह्व मननानि च नो धीभिर्यज्ञं चसमर्धय देवान्नो यज्ञं गमय (*tanūnapātpatha ṛtasya yānāsyajñasya yānānmadhunā samuñjan svadaya kalyāṇajihva mananāni ca no dhībhiryajñaṃ casamardhaya devānno yajñaṃ gamaya*) O Tanunapat, the paths of the rite, the paths of the sacrifice, anointing them with honey, sweeten them, O one of auspicious tongue; make our thoughts and our sacrifice prosper with our devotions; make our sacrifice reach the gods. नराशंसो यज्ञ इति कात्थक्यो (*narāśaṃso yajña iti kātthakyo*) Kathakya says that Narashamsa is the sacrifice, नरा आस्मिन्नासीनाः शंसंत्यग्निरिति (*narā āsminnāsīnāḥ śaṃsantyagniriti*) because men seated at it praise; it is Agni, शाकपूणिर्नरैः प्रशस्यो भवति तस्यैषा भवति (*śākapūṇirnaraiḥ praśasyo bhavati tasyaiṣā bhavati*) says Shakapuni, for he is to be praised by men; of him there is this verse. (6)
+
+<!-- P3501624 -->
+तनूनपात्पथ ऋतस्य यानान्मध्वा समुंजन् स्वदया सुजिह्व (*tanūnapātpatha ṛtasya yānānmadhvā samuñjan svadayā sujihva*) O Tanunapat, O one of good tongue, sweeten the paths of the rite, anointing them with honey. मन्मानि धीभिरुत यज्ञमृंधन्देवत्रा च कृणुह्यध्वरं नः (*manmāni dhībhiruta yajñamṛndhandevatrā ca kṛṇuhyadhvaraṃ naḥ*) Making our thoughts and the sacrifice prosper with our devotions, make our sacrifice go among the gods.
+
+<!-- P3501625 -->
+(Rigveda Samhita 8-6-8)
+
+<!-- P3501626 -->
+A mantra praising ghee or Agni by the word tanunapat. O ghee, or O Agni, make sweet the paths that are the causes of attaining the fruit of the sacrifice, joining them with sweetness. O one of good tongue, of good flame, making our desired objects and wealth prosper by your own action and accomplishing the sacrifice also, make this sacrifice of ours reach the deities in full.
+
+<!-- P3501627 -->
+तनूनपात् पथ ऋतस्य यानान् यज्ञस्य यानान् मधुना समुंजन् स्वदय कल्याणजिह्वमननानि च नो धीभिर्यज्ञं च समर्धय देवान् नो यज्ञं गमय (*tanūnapāt patha ṛtasya yānān yajñasya yānān madhunā samuñjan svadaya kalyāṇajihvamananāni ca no dhībhiryajñaṃ ca samardhaya devān no yajñaṃ gamaya*) O Tanunapat, the paths of the rite, the paths of the sacrifice, anointing them with honey, sweeten them, O one of auspicious tongue; make our thoughts and our sacrifice prosper with our devotions; make our sacrifice reach the gods.
+
+<!-- P3501628 -->
+The meaning of the mantra is explained. It was said earlier that in the view of these authors tanunapat means Agni. The meaning with regard to Agni has already been explained plainly.
+
+<!-- P3501629 -->
+नराशंसो यज्ञ इति कात्थक्यः (*narāśaṃso yajña iti kātthakyaḥ*) Kathakya says that Narashamsa is the sacrifice.
+
+<!-- P3501630 -->
+They begin to state the derivation of the word narashamsa. As before, Kathakya maintains that narashamsa means the sacrifice.
+
+<!-- P3501631 -->
+नरा अस्मिन्नासीनाः शंसंति (*narā asminnāsīnāḥ śaṃsanti*) Men seated at it praise.
+
+<!-- P3501632 -->
+They establish and show that narashamsa means the sacrifice. Since men, narah, sit in this sacrifice and praise, it is evident that it is the sacrifice. The root shams in the sense of praising takes the suffix ghan in the locative sense; there are three words, nara, asina and shamsa. The root as is in the sense of sitting. The suffix kta comes after it and gives asina. Since it is read in the group beginning with prishodara, the elision of the sanga part occurs and it becomes narashamsa.
+
+<!-- P3501633 -->
+अग्निरिति शाकपूणिः (*agniriti śākapūṇiḥ*) Shakapuni says it is Agni. नर्यैः प्रशस्यो भवति (*naryaiḥ praśasyo bhavati*) He is to be praised by men. तस्यैषा भवति (*tasyaiṣā bhavati*) Of him there is this verse.
+
+<!-- P3501634 -->
+The teacher Shakapuni says it is Agni. नर्यैः प्रशस्यः नराशंसः (*naryaiḥ praśasyaḥ narāśaṃsaḥ*) One praised by men is narashamsa, that is, Agni; the suffix ghan comes in the passive. The sacred text that is stated next is the principal hymn of praise for the sacrifice or for Agni.
+
+<!-- P3501635 -->
+Here ends the sixth section in the eighth chapter of the Nirukta commentary composed by the revered sage Yaska.
+
+<!-- P3501636 -->
+Now the seventh section (khanda).
+
+<!-- P3501637 -->
+The seventh section.
+
+<!-- P3501638 -->
+नराशंसस्य महिमानमेषामुप स्तोषाम यजतस्य यज्ञैः (*narāśaṃsasya mahimānameṣāmupa stoṣāma yajatasya yajñaiḥ*) Let us praise the greatness of Narashamsa, worthy of worship, among these with sacrifices. ये सुक्रतवः शुचयो धियंधाः स्वदंति देवा उभयानि हव्या (*ye sukratavaḥ śucayo dhiyandhāḥ svadanti devā ubhayāni havyā*) The gods, of good works, pure, upholders of devotion, who relish both kinds of oblation (Rigveda Samhita 7-2-2). महिमानमेषामुपस्तुवो यज्ञियस्य यज्ञैर्ये सुकर्माणः शुचयो धियं धारयितारः स्वदयंतु देवा उभयानि हवींषि सोमं चेतराणि चेति वा तांत्राणि जावापिकानि चेति (*mahimānameṣāmupastuvo yajñiyasya yajñairye sukarmāṇaḥ śucayo dhiyaṃ dhārayitāraḥ svadayantu devā ubhayāni havīṃṣi somaṃ cetarāṇi ceti vā tāntrāṇi jāvāpikāni ceti*) We praise the greatness of him who is worthy of sacrifice, with sacrifices; may the gods who are of good works, pure, upholders of devotion, relish both kinds of oblation, either the Soma and the others, or those belonging to the ritual system and those added. वेळं ईट्टेस्तुतिकर्मण इंधतेर्वा तस्यैषा भवति (*veḷaṃ īṭṭestutikarmaṇa indhatervā tasyaiṣā bhavati*) **NOTE** Ila is from the root id in the sense of praising, or from the root indh; of him there is this verse. (7) (Rigveda Samhita 8-6-8) **NOTE**
+
+<!-- P3501639 -->
+नराशंसस्य महिमानमेषामुप स्तोषाम यजतस्य यज्ञैः (*narāśaṃsasya mahimānameṣāmupa stoṣāma yajatasya yajñaiḥ*) Let us praise the greatness of Narashamsa, worthy of worship, among these with sacrifices. ये (*ye*) Who सुक्रतवः शुचयो धियरिधाः स्वदंति देवा उभयूनि हव्या (*sukratavaḥ śucayo dhiyaridhāḥ svadanti devā ubhayūni havyā*) the gods, of good works, pure, upholders of devotion, relish both kinds of oblation (Rigveda Samhita 5-2-1) **NOTE**.
+
+<!-- P3501640 -->
+They cite the mantra that states the principal praise of Agni, denoted by the word narashamsa. The deities who are of good action or understanding, free of sin, bearing the action joined with their own authority, relish the two kinds of oblation. Among these, let us praise the greatness of Agni, who is worthy of being worshipped with oblations or hymns and is praised by men.
+
+<!-- P3501641 -->
+नराशंसस्य महिमानमेषामुपस्तुवो यज्ञियस्य यज्ञैर्ये सुकर्माणः शुचयो धियां धारयितारः स्वदयंतु देवा उभयानि हवींषि सोमं चेतराणि चेति वा (*narāśaṃsasya mahimānameṣāmupastuvo yajñiyasya yajñairye sukarmāṇaḥ śucayo dhiyāṃ dhārayitāraḥ svadayantu devā ubhayāni havīṃṣi somaṃ cetarāṇi ceti vā*) We praise the greatness of Narashamsa, worthy of sacrifice, with sacrifices; may the gods, of good works, pure, upholders of devotions, relish both kinds of oblation, either the Soma and the others, or तांत्राणि चावापिकानि चेति वा (*tāntrāṇi cāvāpikāni ceti vā*) those belonging to the ritual system and those added.
+
+<!-- P3501642 -->
+The meaning of the mantra is explained. Among these, let us praise the greatness of Agni, who is praised by men. He is one who is worshipped in the sacrifice with hymns and the like. Yajniyasya is explained as yajatasya. The suffix atac in the sense of worthiness gives yajata. The meaning is one who brings about the sacrifice, the conductor of the sacrifice. Yajna means ritual action. The meaning is: we, devoted to ritual, shall praise. Sukratavah is explained as sukarmanah; the word kratu is stated among the synonyms of action (Nigha. 2-1-10). The meaning is those who are engaged in favouring the world. Dharayitarah means those who bear. Understanding or the sacrifice, that is, action, is to be supplied. May the deities endowed with such qualities relish it. The present tense is used in the Vedic way in the sense of the imperative. Havya means havimshi, that is oblations. The suffix da comes after shi **NOTE** and gives havya. This is of many kinds. If the animal belongs to the Soma sacrifice, the Soma itself is the oblation. If it is another animal, the oblations are the cake offerings, the grain offerings and the like. Those stated in the ritual system, such as the Prayajas, the Ajya portions and the Svishtakrit, are to be understood.
+
+<!-- P3501643 -->
+ईळ ईट्टेः स्तुतिकर्मणः इंधतेर्वा (*īḷa īṭṭeḥ stutikarmaṇaḥ indhatervā*) Ila is from the root id in the sense of praising, or from the root indh. तस्यैषा भवति (*tasyaiṣā bhavati*) Of him there is this verse. (7)
+
+<!-- P3501644 -->
+They show the derivation of the word ila. The suffix ghan comes in the passive after the root id, which gives the sense of praise, and gives idya. The change of the letter da to la has been explained earlier. The meaning is Agni, who is praised. Or the form ilah arises from the root indh, in the sense of kindling. The elision of na, the change of dha to da, the absence of guna and the lengthening of i are accomplished by a particle rule. Agni is one who is endowed with the action of kindling. For that Agni, who is denoted by the word ila, the mantra stated next serves as the principal hymn of praise.
+
+<!-- P3501645 -->
+Thus ends the seventh section in the eighth chapter composed by the revered sage Yaska.
+
+<!-- P3501646 -->
+Now the eighth section (khanda).
+
+<!-- P3501647 -->
+The eighth section.
+
+<!-- P3501648 -->
+आजुह्वान ईड्यो वंद्यश्चा याह्यग्ने वसुभिः सजोषाः (*ājuhvāna īḍyo vandyaścā yāhyagne vasubhiḥ sajoṣāḥ*) Being invoked, to be praised and honoured, come, O Agni, together with the Vasus, in accord. त्वं देवानामसि यह्व होता स एनान्यक्षीषितो यजीयान् (*tvaṃ devānāmasi yahva hotā sa enānyakṣīṣito yajīyān*) You are, O mighty one, the Hotri of the gods; sent forth, worship them as the best of worshippers (Rigveda Samhita 10-110-4). आहूयमान ईळितव्यो वंदितव्यश्चायाह्यग्ने वसुभिः सहजोषणस्त्वं देवनामसि यह्व होता यह्व इति महतो नामधेहुं यातश्च हूतश्च भवति (*āhūyamāna īḷitavyo vanditavyaścāyāhyagne vasubhiḥ sahajoṣaṇastvaṃ devanāmasi yahva hotā yahva iti mahato nāmadhehuṃ yātaśca hūtaśca bhavati*) Being invoked, to be praised and to be honoured, come, O Agni, with the Vasus, sharing delight; you are the Hotri of the gods, O Yahva. Yahva is a name of the great one; he is both gone to and invoked. स एनान्यक्षीषितो यजीयान् इषितः प्रेषित इति वाधीष्ट इति वा यजीयान्यष्टृतरो बर्हिः परिबर्हणात्तस्यैषा भवति (*sa enānyakṣīṣito yajīyān iṣitaḥ preṣita iti vādhīṣṭa iti vā yajīyānyaṣṭṛtaro barhiḥ paribarhaṇāttasyaiṣā bhavati*) Let him worship these, being sent forth; ishita means sent, or requested; yajiyan means a greater worshipper; barhis is so called from cutting around; of it there is this verse. (8)
+
+<!-- P3501649 -->
+आ जुह्वान ईड्यो वंद्यश्चायाह्यग्ने वसुभिः सजो- षाः (*ā juhvāna īḍyo vandyaścāyāhyagne vasubhiḥ sajo- ṣāḥ*) Being invoked, to be praised and honoured, come, O Agni, together with the Vasus, in accord. त्वं देदनामसि यह्व होता स एनान्यक्षी षितो यजीयान् (*tvaṃ dedanāmasi yahva hotā sa enānyakṣī ṣito yajīyān*) You are, O mighty one, the Hotri of the gods; sent forth, worship them as the best of worshippers (Rigveda Samhita 5-6-5) **NOTE**.
+
+<!-- P3501650 -->
+They show the mantra that praises Agni by the word idya. O Agni, come to this ritual. Prayed to by all, you are also praised by all. Invoked by us, come joyfully with the deities. O great one, you are the messenger of the deities. Being impelled by us, worship the deities. For you alone are one who, knowing it to the highest degree, performs the sacrifice.
+
+<!-- P3501651 -->
+आहूयमान ईळितव्यो वंदितव्यश्चायाह्यग्ने वसुभिः सह शोषणस्त्वं देवानामसि यह्व-होता (*āhūyamāna īḷitavyo vanditavyaścāyāhyagne vasubhiḥ saha śoṣaṇastvaṃ devānāmasi yahva-hotā*) Being invoked, to be praised and to be honoured, come, O Agni, with the Vasus; you are the Hotri of the gods, O Yahva. यह्व इति वाहतो नामधेयं यातश्च हूतश्च भवति (*yahva iti vāhato nāmadheyaṃ yātaśca hūtaśca bhavati*) Yahva is a name of the great one; he is both gone to and invoked.
+
+<!-- P3501652 -->
+The meaning of the words of the mantra is explained. Yahva is formed from the two words huta and yata. It means one who is called by those who seek refuge, and one who is approached by petitioners. The suffix ka comes in the sense of the past after the roots ya and hve. By the rule of wide application the samprasarana did not occur. Although yahva is a name for the great, the two meanings stated before are intended here for yahva.
+
+<!-- P3501653 -->
+स एतान् यक्ष्रेषितो यजीयान् इसितः प्रेषित इति वा अधीष्य इति वा यजीयान् यष्टृतरः (*sa etān yakṣreṣito yajīyān isitaḥ preṣita iti vā adhīṣya iti vā yajīyān yaṣṭṛtaraḥ*) May he worship these, being sent forth; isita means sent, or requested; yajiyan means a greater worshipper.
+
+<!-- P3501654 -->
+Worship the deities with the oblation. Ishita means one who has been impelled or one who has been prayed to. One who worships to the highest degree is yajiyan.
+
+<!-- P3501655 -->
+बर्हिः परिबर्हणात् (*barhiḥ paribarhaṇāt*) Barhis is so called from cutting around. तस्यैषा भवति (*tasyaiṣā bhavati*) Of it there is this verse.
+
+<!-- P3501656 -->
+They show the derivation of the word barhis. The fist of darbha grass made of sixty-four blades is called barhi. The name has come from cutting around. By the rule बृंहेर्नलोपश्च (*bṛṃhernalopaśca*) the suffix iti comes after the root brimh, with elision of na and guna. It is cut and so grows. Although it belongs to the sense of growth, it is used in the sense of cutting. Therefore the author of the Amara also uses it in the sense of injury in प्रमापणं निबर्हणं निकारणं विशारणं (*pramāpaṇaṃ nibarhaṇaṃ nikāraṇaṃ viśāraṇaṃ*); the special meaning is made evident by the prefix. For this word barhis the mantra stated next is the principal hymn of praise.
+
+<!-- P3501657 -->
+Thus ends the eighth section in the eighth chapter of the Nirukta commentary composed by the revered sage Yaska.
+
+<!-- P3501658 -->
+Now the ninth section (khanda).
+
+<!-- P3501659 -->
+The ninth section.
+
+<!-- P3501660 -->
+प्राचीनं बर्हिः प्रदिशा पृथिव्या वस्तोरस्या वृज्यते अग्ने अह्नां व्यु प्रथते वितरं वरीयो देवेभ्यो आदितये स्योनव् (*prācīnaṃ barhiḥ pradiśā pṛthivyā vastorasyā vṛjyate agne ahnāṃ vyu prathate vitaraṃ varīyo devebhyo āditaye syonav*) The eastward barhis is spread by the direction of the earth, at the break of day, O Agni; it spreads wider and broader for the gods, for Aditi, comfortable.
+
+**Progress note:** Done through PDF page 235
