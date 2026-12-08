@@ -8453,4 +8453,182 @@ The word medha means intelligence. These names of the intelligent are twenty-fou
 <!-- P3402742 -->
 (4) रिपुः (*ripuḥ*) The root is rif, in the senses of boasting, fighting, blame, injury and giving (sixth class, parasmaipada). The affix u prescribed by the rule इषेः किच्च (*iṣeḥ kicca*). By the inclusiveness of the word bahula, p is substituted for ph. One who fights in order to steal, who injures, who is blamed by good men. मूनः स रिपुरीशत (*mūnaḥ sa ripurīśata*) "Not he, the thief, shall rule" (Rigveda Samhita 1-3-11-1). (5) रिक्वा (*rikvā*) The root is richir, in the sense of separating (seventh class, ubhayapada). By the rule अन्येभ्योऽपि दृश्यंते (*anyebhyo 'pi dṛśyante*) (Panini sutra 3-2-75) the affix kvanip. Since it is marked with k, there is no guna. Rikvan is a word ending in n. By irregularity the ch becomes k. One who separates things from things, one who is separated from life. (6) रिहायाः (*rihāyāḥ*) The root is rih, in the sense of boasting and so on. To this, by the rule परस्रेकू (*parasrekū*) the affix asun; the augment iyuda and the absence of guna; it is irregularly given. A word ending in s; the meaning is as for the word ripu. (7) तायुः (*tāyuḥ*) The root is tayri, in the senses of spreading and protecting. The affix u prescribed by the rule छंदसीणः (*chandasīṇaḥ*). He by whom all is protected; or, when un comes as before to the root tas, meaning wasting, by the inclusiveness of the word bahula the s is changed to y. One who is wasted in life. अपत्ये तायवो यथा (*apatye tāyavo yathā*) "As thieves in the offspring" (Rigveda Samhita 1-4-2-2). (8) तस्करः (*taskaraḥ*) "He does that": when tad is the preceding member, to the root kri, by the rule दिवाविभा (*divāvibhā*) (Panini sutra 3-2-21) the affix ta; guna. One who does sin. Since by the word tat the meaning appears according to the context, the meaning is sin. The grammarians state the meaning with reference to the word and give the derivation in a general way. By the vartika तद्बृहतोः करपत्योश्चोरदेवतयोः सुट्तलोपश्च (*tadbṛhatoḥ karapatyoścoradevatayoḥ suṭtalopaśca*) the augment sut for the word tat when the word kara follows, and the dropping of t. Some hold that this form is from the root tan, meaning the act of spreading: stealing on the road by day and breaking in by night are the thief's work. When kvip comes to the root tan, the n is dropped. Tuk, chatvar; or by the rule तृजियजितनिभ्यो डित् (*tṛjiyajitanibhyo ḍit*) the affix adi; the m of the word karma is dropped. Since it belongs to the prishodara group, the desired form results. तनूत्यजेव तस्करा वनर्गू (*tanūtyajeva taskarā vanargū*) "Like thieves who go to the woods and give up the body" (Rigveda Samhita 6-5-32-6). (9) वनर्गूः (*vanargūḥ*) When the word vana is the preceding member, to the root gam the affix du, and the augment rud, by the rule मृगय्वादयश्च (*mṛgayvādayaśca*), are irregularly given. The thief always becomes a forest-dweller in order to steal. (10) हुरश्चित् (*huraścit*) The root is hurchha, in the sense of crookedness. To this, kvip. By the rule राल्लोपः (*rāllopaḥ*) (Panini sutra 6-4-21) the chh is dropped. Hur. The root is chiti, in the sense of knowing. When kvip comes to this it becomes chit. हुरः कौटल्यानि चेतयते (*huraḥ kauṭalyāni cetayate*) "He knows crooked ways": one who knows crookedness. Or, when vich comes to the root hri, guna; since it is read in the prishodara group, u is substituted for a. He wakes those who bring things; or he collects the stolen things. By the rule तत्पुरुषे कृति बहुलम् (*tatpuruṣe kṛti bahulam*) (Panini sutra 6-3-14) the genitive keeps its ending. अपप्रोथस्तः सनुतर्हुरश्चितः (*apaprothastaḥ sanutarhuraścitaḥ*) "The thief is driven off, the crooked one is hidden" (Rigveda Samhita 7-4-24-5).
 
-**Progress note:** Done through PDF page 495
+<!-- done W0103 (PDF pp. 496-502) -->
+<!-- P3402743 -->
+(11) मुषीवान् (*muṣīvān*) The root is mush, in the sense of stealing; the affix ach. By the vartika कृदिकारादक्तिनः (*kṛdikārādaktinaḥ*) the feminine ending ish. Mushi means theft. In the sense of one who has this, by the rule छंदसी वनिपौ (*chandasī vanipau*) (Va. 5-2-122) the affix vanip. Madhava's explanation: one who takes away indirectly is mushivan; one who takes away openly is hurachit. मुषीवाणं हुरश्चितम् (*muṣīvāṇaṃ huraścitam*) "The thief, the crooked one" (Rigveda Samhita 1-3-24-3). (12) मलिम्लुचः (*malimlucaḥ*) In the sense of one who has dirt, by the rule ज्योत्सातमिस्रा (*jyotsātamisrā*) (Panini sutra 5-2-114) the word malina is irregularly given. The root is mluch, in the sense of stealing; the affix ka by the rule of the penultimate i. One who is both dirty and a mluch is malimluch. Since it is read in the prishodara group, the n is dropped. (13) अघशंसः (*aghaśaṃsaḥ*) To the root han, meaning injury, preceded by a, by the rule अन्येष्वपि दृश्यते (*anyeṣvapi dṛśyate*) (Panini sutra 3-1-101) the affix da. Since it is marked with d, the ti is dropped. Since it is read in the prishodara group, the a is shortened and the h becomes gh. It becomes agha. When this is the preceding member, the affix ach comes to the root shams. One who by nature kills and boasts of it. अघशंसस्य कस्यचित् (*aghaśaṃsasya kasyacit*) "Of any evil-speaker" (Rigveda Samhita 1-3--24-4). (14) वृकः (*vṛkaḥ*) It has been explained among the names of the priest (3-18-4). One who blocks the road. यो नः पूषन्नघो वृकः (*yo naḥ pūṣannagho vṛkaḥ*) "The wolf who is evil to us, O Pushan" (Rigveda Samhita 1-3-24-2). Thus these are fourteen names of the thief (24). स्तेनः कस्मात् संस्त्यानमस्मिन् पापकमिति नैरुक्ताः (*stenaḥ kasmāt saṃstyānamasmin pāpakamiti nairuktāḥ*) Why is he called stena? In him evil is concentrated, say the etymologists (18). Stena means a thief. Because he does the evil work of taking away the property of others, the authors of the Nirukta call him a thief. निर्णीतान्तर्हितनामधेयान्युत्तराणि षट् (*nirṇītāntarhitanāmadheyānyuttarāṇi ṣaṭ*) The following six are names of the hidden, the concealed (19). (1) निण्यम् (*niṇyam*) (2) सस्वः (*sasvaḥ*) (3) सनुतः (*sanutaḥ*) (4) हिरुक् (*hiruk*) (5) प्रतीच्यम् (*pratīcyam*) (6) अपीच्यम् (*apīcyam*) इति षट्निर्णीतांतर्हितनामधेयानि (*iti ṣaṭnirṇītāntarhitanāmadheyāni*) Thus these are six names of the hidden, the concealed (25). (1) निण्यम् (*niṇyam*) To the root ni preceded by nir, by the rule अघ्न्यादयश्च (*aghnyādayaśca*) the affix yat; the dropping of ti and of r take place and the form is irregularly given. What is determined, what is carried out, what has gone out, what is hidden. वृत्रस्य निण्यं विचरंत्यापः (*vṛtrasya niṇyaṃ vicarantyāpaḥ*) "The waters move about the hidden place of Vritra" (Rigveda Samhita 1-2-37-5).
+
+<!-- P3402744 -->
+(2) सस्वः (*sasvaḥ*) To the root sri, meaning going, preceded by sam, when the affix vich comes, guna; it comes with r following. By the inclusiveness of the word bahula the m of sam is dropped. The meaning is what is well known, what has gone out. सस्वर्ज यन्मरुतो गोतमो वः (*sasvarja yanmaruto gotamo vaḥ*) "When Gotama, O Maruts, has sent forth to you" (Rigveda Samhita 1-6-14-4).
+
+<!-- P3402745 -->
+(3) सुनतं (*sunataṃ*) (4) हिरुक् (*hiruk*) Since these two are read in the svaradi group, they are indeclinables. सनुतर्धेर्हि तं ततः (*sanutardherhi taṃ tataḥ*) "Hidden away, then, from him" (Rigveda Samhita 6-6-36-3). य इं ददर्श हिरुगिन्न तस्मात् (*ya iṃ dadarśa hiruginna tasmāt*) "He who has seen it, not apart from that" (Rigveda Samhita 2-3-10-2).
+
+<!-- P3402746 -->
+(5) प्रतीच्यम् (*pratīcyam*) (6) अपीच्यम् (*apīcyam*) When the prefixes prati and apa are the preceding member, to the root chi, since it is read in the aghnyadi group, the affix ya, and the dropping of ti and the like are irregularly given. The Vedic passage must be sought for pratichya. नाम त्वष्ट्रुरपीच्यम् (*nāma tvaṣṭrurapīcyam*) "The hidden name of Tvashtri" (Rigveda Samhita 1-6-7-5). Bhatta Bhaskara Mishra says: to the root anch preceded by api, when kvin comes by the rule ऋत्विक्दधृक् (*ṛtvikdadhṛk*), then by the rule भवे छंदसि (*bhave chandasi*) (Panini sutra 4-4-110) the affix yat. When the a of anch is dropped by the rule अचः (*acaḥ*), then by the rule चौ (*cau*) (Panini sutra 6-3-138) lengthening of the preceding word. They explain apichya as that which is not manifest.
+
+<!-- P3402747 -->
+Thus these are six names of the hidden, the concealed (25).
+
+<!-- P3402748 -->
+निर्णीतं कस्मान्निर्णीतं भवति (*nirṇītaṃ kasmānnirṇītaṃ bhavati*) Why is it called nirnita? It is cleansed (20).
+
+<!-- P3402749 -->
+Nirnita means what has been determined. Since the word has the sense of what is free from doubt, it has come by this name.
+
+<!-- P3402750 -->
+दूरनामान्युत्तराणि पंच (*dūranāmānyuttarāṇi pañca*) The following five are names of far (21).
+
+<!-- P3402751 -->
+These following five are words that denote distance.
+
+<!-- P3402752 -->
+(1) आके (*āke*) (2) पराके (*parāke*) (3) पराच्चैः (*parāccaiḥ*) (4) आरे (*āre*) (5) परावत (*parāvata*)
+
+<!-- P3402753 -->
+इति पंच दूरनामानि (*iti pañca dūranāmāni*) Thus these are five names of far (26).
+
+<!-- P3402754 -->
+(1) आके (*āke*) (2) पराके (*parāke*) To the root i, meaning going, when the prefixes a and para are the preceding member, by the rule पिनाकादयश्च (*pinākādayaśca*) [Unadi 4-15] the affix aka, and the dropping of the root, the form is irregularly given. Or to the root kri preceded by a and para, by the rule अन्येष्वपि दृश्यते (*anyeṣvapi dṛśyate*) the affix da. Since it is marked with d, the ti is dropped.
+
+<!-- P3402755 -->
+It is as if collected together. The Vedic passage for ake must be sought. क्षयन्तामस्य रजसः पराके (*kṣayantāmasya rajasaḥ parāke*) "Dwelling in the far side of this space" [Rigveda Samhita 5-6-25-5].
+
+<!-- P3402756 -->
+(3) पराच्चैः (*parāccaiḥ*) Bhatta Bhaskara Mishra holds that what is called nichchaih is denoted by parachchaih. The Vedic passage must be sought.
+
+<!-- P3402757 -->
+(4) आरे (*āre*) This is an indeclinable. न हि त्वदारे निमिषश्च नेशेः (*na hi tvadāre nimiṣaśca neśeḥ*) "For not far from you, even for a moment, do you rule" (Rigveda Samhita 2-7-10-1).
+
+<!-- P3402758 -->
+(5) परानतः (*parānataḥ*) To the root ira, or the root vah, meaning going, in the sense of accomplishing, when the prefix pra or para is the preceding member, by the rule उपसर्गाच्छंदसि धात्वर्थे (*upasargācchandasi dhātvarthe*) (Panini sutra 5-1-118) the affix vati. Since it is read in the prishodara group, the desired form results. They make it go; what does not end as it goes. परावतं परमां गन्तवा उ (*parāvataṃ paramāṃ gantavā u*) "To the far, to the farthest, to go" (Rigveda Samhita 8-5-3-4).
+
+<!-- P3402759 -->
+Thus these are five names of far (26).
+
+<!-- P3402760 -->
+दूरं कस्माद् द्रुतं भवति दुरयं वा (*dūraṃ kasmād drutaṃ bhavati durayaṃ vā*) Why is it called dura? It is something run to, or it is hard to go (22).
+
+<!-- P3402761 -->
+How does it come to be dura? Because the way is long, one seems to run ahead as one walks; or, because it is reached with difficulty, it is called far.
+
+<!-- P3402762 -->
+पुराणनामान्युत्तराणि षट् (*purāṇanāmānyuttarāṇi ṣaṭ*) The following six are names of the old (23).
+
+<!-- P3402763 -->
+The following six words are names of the old.
+
+<!-- P3402764 -->
+[1] प्रत्नम् (*pratnam*) [2] प्रदिवः (*pradivaḥ*) [3] प्रवयाः (*pravayāḥ*) [4] सनेमि (*sanemi*) [5] पूर्व्यम् (*pūrvyam*) [6] अह्नाय (*ahnāya*)
+
+<!-- P3402765 -->
+इति षट्पुराणनामानि (*iti ṣaṭpurāṇanāmāni*) Thus these are six names of the old (27).
+
+<!-- P3402766 -->
+(1) प्रत्नम् (*pratnam*) By the rule नश्च पुराणे प्रात् (*naśca purāṇe prāt*) (Panini sutra 5-4-25, vartika) the affix na to the word pra, which gives the sense of old. By the preceding rule, tap. It becomes pratna. तं प्रत्नथा पूर्वथा विश्वथेमथा (*taṃ pratnathā pūrvathā viśvathemathā*) "Him, in the old way, in the former way, in the way of all" (Rigveda Samhita 4-2-25-1).
+
+<!-- P3402767 -->
+(2) प्रदिवः (*pradivaḥ*) In यदीमनु प्रदिवः (*yadīmanu pradivaḥ*) it is heard as a masculine dual ending; in क्षत्रं राजाना प्रदिवः (*kṣatraṃ rājānā pradivaḥ*) as a genitive singular ending; in इंद्राय सोमाः प्रदिवः (*indrāya somāḥ pradivaḥ*) as a nominative plural ending. Therefore they say that it is an indeclinable ending in s. In the sense "days that have gone by", since it is read in the prishodara group, v is substituted for n. In the Vedic passage a change of number must be resorted to.
+
+<!-- P3402768 -->
+(3) प्रवयाः (*pravayāḥ*) प्रगतं वयं यस्य (*pragataṃ vayaṃ yasya*) "Of which the age has gone forward": what has passed a long time is old.
+
+<!-- P3402769 -->
+(4) सनेमि (*sanemi*) This is an indeclinable that gives the sense of old. सनेमि सख्यं स्वपस्यमानः (*sanemi sakhyaṃ svapasyamānaḥ*) "Doing good work, the old friendship" (Rigveda Samhita 1-5-2-4).
+
+<!-- P3402770 -->
+(5) पूर्व्यम् (*pūrvyam*) The root is purv, in the sense of filling (first class, parasmaipada); since it is read in the pachadi group, the affix ach. That which has completed the measure of age. What arose in former time is purvya; by the rule भवे छंदसि (*bhave chandasi*) the affix yat to the word purva. Or, in the sense of "made by the ancients", by the rule पूर्वैः कृतमिनयौ च (*pūrvaiḥ kṛtaminayau ca*) (Panini sutra 4-4-133) the affix ya. पूर्व्यं होतरस्य नः (*pūrvyaṃ hotarasya naḥ*) "The ancient, O priest, of ours" (Rigveda Samhita 1-2-10-5).
+
+<!-- P3402771 -->
+(6) अह्नाय (*ahnāya*) This is an indeclinable that gives the sense of old. The Vedic passage must be sought.
+
+<!-- P3402772 -->
+Thus these are six names of the old (27).
+
+<!-- P3402773 -->
+पुराणं कस्मात् पुरा नवं भवति (*purāṇaṃ kasmāt purā navaṃ bhavati*) Why is it called purana? It was new once (24).
+
+<!-- P3402774 -->
+How is it purana? What was new formerly. It is not new in the present time.
+
+<!-- P3402775 -->
+नवनामान्युत्तराणि षळेव (*navanāmānyuttarāṇi ṣaḷeva*) The following names of the new are also six (25).
+
+<!-- P3402776 -->
+These following six are words that state the sense of new.
+
+<!-- P3402777 -->
+[1] नवम् (*navam*) [2] नूत्नम् (*nūtnam*) [3] नव्यम् (*navyam*) [4] इदा (*idā*) [6] इदानीम् (*idānīm*) **NOTE**
+
+<!-- P3402778 -->
+इति षडेव नवनामानि (*iti ṣaḍeva navanāmāni*) Thus these are six names of the new (28).
+
+<!-- P3402779 -->
+(1) नवम् (*navam*) The root is ni, in the sense of praise; the root-beginning becomes n. By the rule खूदोरप् (*khūdorap*) (Panini sutra 3-3-58) the affix ap; guna and the substitution of ava. Because it has been made just now, because it is delightful, it is praised: it is new. नवेन पूर्वं दयमानास्य (*navena pūrvaṃ dayamānāsya*) "With the new, formerly, of the one who gives".
+
+<!-- P3402780 -->
+(2) नूत्नम् (*nūtnam*) To the root nu stated before, by the rule रास्नासास्ना (*rāsnāsāsnā*) (Unadi 2-13) the affix na and lengthening; it is irregularly given. The meaning is as before. It is praised. नूत्ना इदिंद्र ते वयमूती (*nūtnā idindra te vayamūtī*) "New indeed, O Indra, are we, by your help" (Rigveda Samhita 6-2-2-2).
+
+<!-- P3402781 -->
+(3) नूतनम् (*nūtanam*) The substitution of nu for nava, and by the vartika त्नप्तनप्रखाश्च वक्तव्यः (*tnaptanaprakhāśca vaktavyaḥ*) the affix tanap. What is new. ईद्यो नूतन नैरुत (*īdyo nūtana nairuta*) "To be praised, new" (Rigveda Samhita 1-1-1-3).
+
+<!-- P3402782 -->
+(4) नव्यम् (*navyam*) Nava itself is navya. By the rule शाखादिभ्यो यत् (*śākhādibhyo yat*) (Panini sutra 5-3-103) the affix yat in its own sense. Or to the root nu, by the rule अतो यत् (*ato yat*) the affix yat comes, and guna.
+
+<!-- P3402783 -->
+By the rule वांतो यि प्रत्यये (*vānto yi pratyaye*) the substitution of ava. इंद्राग्नी स्तोमं जनयामि नव्यम् (*indrāgnī stomaṃ janayāmi navyam*) "O Indra and Agni, I bring forth a new hymn" (Rigveda Samhita 1-6-24-2).
+
+<!-- P3402784 -->
+(5) इदा (*idā*) By the rule तयोर्दाहिलौ च छंदसि (*tayordāhilau ca chandasi*) (Panini sutra 5-3-20), when the locative comes to the word idam, the affix da after the locative ending. इदा हि व उपस्तुतिम् (*idā hi va upastutim*) "For now your praise" (Rigveda Samhita 6-2-33-1).
+
+<!-- P3402785 -->
+(6) इदानीम् (*idānīm*) By the rule दानींच (*dānīñca*) (Panini sutra 5-3-18) the affix danim to the word idam ending in the locative. इदानीमह्न उपवाच्यो नृभिः (*idānīmahna upavācyo nṛbhiḥ*) "Now to be addressed by men by day" (Rigveda Samhita 3--8-5-1).
+
+<!-- P3402786 -->
+Thus these are six words (nava) that give the sense of new (29).
+
+<!-- P3402787 -->
+Separator.
+
+<!-- P3402788 -->
+नवं कस्मादानीतु भवति (*navaṃ kasmādānītu bhavati*) Why is it called nava? It is brought near (26) (19).
+
+<!-- P3402789 -->
+How is it nava? A means "now", sita means "attained". Because it has been made just now, the meaning is that it is worthy of praise (सीतं (*sītaṃ*) above). It takes the gender of the noun it qualifies.
+
+<!-- P3402790 -->
+इत्येकोनविंशः खंडः (*ityekonaviṃśaḥ khaṇḍaḥ*) Thus the nineteenth section.
+
+<!-- P3402791 -->
+Here the nineteenth section is ended.
+
+<!-- P3402792 -->
+अथ विंशः खंडः (*atha viṃśaḥ khaṇḍaḥ*) Now the twentieth section.
+
+<!-- P3402793 -->
+The twentieth section.
+
+<!-- P3402794 -->
+द्विश उत्तराणि नामानि (*dviśa uttarāṇi nāmāni*) The following names are two for each. प्रपित्वेऽभीक इत्यासन्नस्य (*prapitve 'bhīka ityāsannasya*) Prapitve and abhike are of the near. प्रपित्वे प्राप्तेऽभीकेभ्यक्ते (*prapitve prāpte 'bhīkebhyakte*) Prapitve is said of what has been reached, abhike of what is manifest. आपित्वे नः प्रपित्वे तूयमा गहि (*āpitve naḥ prapitve tūyamā gahi*) "Come quickly to us at our approach, at our nearness." अभीके चिदु लोककृदित्यपि निगमौ भवतः (*abhīke cidu lokakṛdityapi nigamau bhavataḥ*) "Even in the near, the maker of room": these too are two Vedic passages. दभ्रमर्भकमित्यल्पस्य (*dabhramarbhakamityalpasya*) Dabhra and arbhaka are of the small. दभ्रं दभ्नोतेः सुदम्बं भवत्यर्भकमवहतं भवति (*dabhraṃ dabhnoteḥ sudambaṃ bhavatyarbhakamavahataṃ bhavati*) Dabhra is from the root dabh, to harm; it is easily harmed. Arbhaka is what is struck down. उपोप मे परा मृश मा मे दभ्राणि मन्यथाः (*upopa me parā mṛśa mā me dabhrāṇi manyathāḥ*) "Touch me close, and do not think my parts small." नमो महद्भ्यो नमो अर्भकेभ्य इत्यपि निगमौ भवतः (*namo mahadbhyo namo arbhakebhya ityapi nigamau bhavataḥ*) "Homage to the great, homage to the small": these too are two Vedic passages. तिरः सत इति प्राप्तस्य (*tiraḥ sata iti prāptasya*) Tiras and satas are of what has been reached. तिरस्तीर्णं भवति सतः संसृतं भवति (*tirastīrṇaṃ bhavati sataḥ saṃsṛtaṃ bhavati*) Tiras is what has crossed over; satas is what has come together. तिरश्चिदर्यया परिवर्तिर्यार्त- मुदाभ्या (*tiraścidaryayā parivartiryārta- mudābhyā*) "Across the stranger, turning around, the two have gone with the water." **NOTE**. पात्रेव भिन्दन् सत एति रक्षस इत्यपि निगमौ भवतः (*pātreva bhindan sata eti rakṣasa ityapi nigamau bhavataḥ*) "Breaking like a vessel, he goes from the good to the demon": these too are two Vedic passages. त्वो नेम इत्यर्धस्य (*tvo nema ityardhasya*) Tva and nema are of the half. त्वोऽपततो नेमोऽ– पतीर्तोर्द्धं हरतेर्विपरीताद्धारयतेर्वा स्यादुद्धृतं भवत्यृध्नोतेर्वा स्यादृद्धतमो विभागः (*tvo 'patato nemo '– patīrtorddhaṃ haraterviparītāddhārayatervā syāduddhṛtaṃ bhavatyṛdhnotervā syādṛddhatamo vibhāgaḥ*) Tva is one that has fallen off; nema is one that has gone across; ardha comes from the root hr reversed, or from dhr, or it is what is taken out; or from the root rdh it is the most prospered share. पीयति त्वो अनु त्वो गृणाति (*pīyati tvo anu tvo gṛṇāti*) "One reviles, another praises." नेमे देवा नेमेऽसुरा इत्यपि निगमौ भवतः (*neme devā neme 'surā ityapi nigamau bhavataḥ*) "Half the gods, half the asuras": these too are two Vedic passages. ऋक्वाः स्तृभिरिति नक्षत्राणां (*ṛkvāḥ stṛbhiriti nakṣatrāṇāṃ*) Rkvah and strbhih are of the stars. नक्षत्राणि नक्षतेर्गतिकर्मणा नेमानि क्षत्राणीति च (*nakṣatrāṇi nakṣatergatikarmaṇā nemāni kṣatrāṇīti ca*) The stars come from the root naksh, which denotes going; and they are the half-dominions. ब्राह्मणमृक्वा उदीर्णानीव ख्यायंते स्तृभिस्तीर्णानीव ख्यायंते (*brāhmaṇamṛkvā udīrṇānīva khyāyante stṛbhistīrṇānīva khyāyante*) The Brahmana says: the rkvas appear as if raised up; the strbhis appear as if strewn. अमी य ऋक्वा निहिता च उच्चा (*amī ya ṛkvā nihitā ca uccā*) "Those stars that are placed high" पश्यन्तो द्यामिव स्तृभिरित्यपि निगमौ भवतः (*paśyanto dyāmiva stṛbhirityapi nigamau bhavataḥ*) "Seeing the sky as if with stars": these too are two Vedic passages. वम्रीभिरुपजिह्विका इति सीमिकानां (*vamrībhirupajihvikā iti sīmikānāṃ*) Vamribhih and upajihvikah are of the ants. वम्र्यो वमनात् सीमिका स्यमनादुपजि- ह्विका उपजिह्व्यः (*vamryo vamanāt sīmikā syamanādupaji- hvikā upajihvyaḥ*) Vamri is from vomiting; simika is from creeping; upajihvika or upajihvi is from the tongue. यदत्युपजिह्विका यद्वम्रो अतिसर्पतीत्यपि निगमो (*yadatyupajihvikā yadvamro atisarpatītyapi nigamo*) "When the upajihvika eats, when the ant creeps over": this too is a Vedic passage. भवत्यूर्दरं कृदरमित्यावपन स्योर्दरमुदीर्णं भवत्यूर्जो दीर्णं वा (*bhavatyūrdaraṃ kṛdaramityāvapana syordaramudīrṇaṃ bhavatyūrjo dīrṇaṃ vā*) Urdara and krdara are of the granary. Urdara is what has swelled up, or what is split by strength. तमूर्दरं न पृणता यवेनेत्यपि निगमो भवति (*tamūrdaraṃ na pṛṇatā yavenetyapi nigamo bhavati*) "Fill him like a granary with barley": this too is a Vedic passage. तमूर्दरमिव पूरयति यवेन कृतदरं कृदरं भवति (*tamūrdaramiva pūrayati yavena kṛtadaraṃ kṛdaraṃ bhavati*) He fills him like a granary with barley. Krdara is that of which the splitting has been made. समिद्धो अंजन् कृदरं मतीनामित्यपि निगमो भवति (*samiddho añjan kṛdaraṃ matīnāmityapi nigamo bhavati*) "Kindled, anointing the granary of thoughts": this too is a Vedic passage (20).
+
+<!-- P3402795 -->
+Separator.
+
+<!-- P3402796 -->
+द्विश उत्तराणि नामानि षट्त्रिंशतिः (*dviśa uttarāṇi nāmāni ṣaṭtriṃśatiḥ*) The following names, two for each, are thirty-six (1).
+
+<!-- P3402797 -->
+From prithivi to the name nava, many names for one meaning have been stated. Now, beginning with प्रपित्वे अभीके (*prapitve abhīke*) and up to the names of heaven and earth, two names denote each one.
+
+<!-- P3402798 -->
+[1] प्रपित्वे (*prapitve*) [2] अभीके (*abhīke*) [3] दभ्रम् (*dabhram*) [4] अर्भकम् (*arbhakam*) [5] तिरः (*tiraḥ*) [6] सतः (*sataḥ*) [7] त्वः (*tvaḥ*) [8] नेमः (*nemaḥ*) [9] ऋक्वाः (*ṛkvāḥ*) [10] स्तृभिः (*stṛbhiḥ*) [11] वम्रीभिः (*vamrībhiḥ*) [12] उपजिह्विका (*upajihvikā*) [13] ऊर्दरम् (*ūrdaram*) [14] कृदरम् (*kṛdaram*) [15] रंभः (*rambhaḥ*) [16] पिनाकम् (*pinākam*) [17] मेना (*menā*) [18] ग्नाः (*gnāḥ*) [19] शेपः (*śepaḥ*) [20] वैतसः (*vaitasaḥ*) [21] अया (*ayā*) [22] एना (*enā*) [23] सिषक्ति (*siṣakti*) [24] सचते (*sacate*) [25] भ्यसते (*bhyasate*) [26] रेजते (*rejate*) These are the names, two for each.
+
+<!-- P3402799 -->
+इति षट्त्रिंशतिर्द्विश उत्तराणि नामानि (*iti ṣaṭtriṃśatirdviśa uttarāṇi nāmāni*) Thus these are the thirty-six names, two for each (29).
+
+<!-- P3402800 -->
+These have been explained by the commentator himself.
+
+<!-- P3402801 -->
+(1) प्रपित्वे (*prapitve*) (2) अभीके (*abhīke*) Both state what is near. When the affix kta comes to the root ap preceded by pra, and it becomes prapta, the form prapitva comes to it. Or, by the statement इत्वनादयोनन्येभ्योऽपि दृश्यंते (*itvanādayonanyebhyo 'pi dṛśyante*) when itvan comes to the root ap, the a of the root is dropped. The word pitva means near. Reaching a distant place or time is called prapitva. In abhike, the prefix is abhi; by the rule अलीकादयश्च (*alīkādayaśca*) (Unadi 4-35) the affix ikan to the root anch, and the dropping of the root, are irregularly given. The meaning is simply near. Since it is seen in the mantras as a locative ending without a prefix, it is stated so. आपित्वे नः प्रपित्वे तूय मागहि (*āpitve naḥ prapitve tūya māgahi*) "Come quickly to us at the nearness, at the approach" (Rigveda Samhita 5-7-30-3). अभीके चिदु लोककृत् (*abhīke cidu lokakṛt*) "Even in the near, the maker of room" (Rigveda Samhita 8-7--20-1).
+
+**Progress note:** Done through PDF page 502
