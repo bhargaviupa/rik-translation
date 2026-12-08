@@ -1140,4 +1140,128 @@ Some words exist by similarity of meaning: that is, the general meaning that com
 <!-- P3400335 -->
 प्रत्तमुपत्तमिती धात्वादी एव शिष्येते (*prattamupattamitī dhātvādī eva śiṣyete*) In "pratta" and "upatta" only the root and the first element (the prefix) remain.
 
-**Progress note:** Done through PDF page 110
+<!-- done W0024 (PDF pp. 110-116) -->
+<!-- P3400336 -->
+To show that doubt arises about the form of a word produced from a root when prefixes join the roots, the two words प्रत्तं (*prattaṃ*) and अवत्तं (*avattaṃ*) are given. In these words the first part of the root remains. When the prefix प्र (*pra*) joins the root डु दाञ् दाने (*ḍu dāñ dāne*) (to give), the form प्रत्तं (*prattaṃ*) results. In it, the दा (*dā*) of the root is the root, and the t that follows it comes from the nishtha affix. By the rule दो दद् घोः (*do dad ghoḥ*) and the rule अच उपसर्गात् तः (*aca upasargāt taḥ*) the form दद् (*dad*) keeps the long a and the t comes. By the rule खरो खरि सवर्णे (*kharo khari savarṇe*) the t at the end of the root is dropped. By the rule खरिच (*kharica*) the remaining d of the root is replaced by t. By the rule परः सन्निकर्षः (*paraḥ sannikarṣaḥ*) (sanhita is the closest proximity) the t of the root joins the t belonging to the affix. Afterwards, by the rule हलोऽनंतराः संयोगः (*halo 'nantarāḥ saṃyogaḥ*) and the compounding of a prefix with it, the form प्रत्तं (*prattaṃ*) results. प्रकृष्टं दत्तं (*prakṛṣṭaṃ dattaṃ*) = प्रत्तं (*prattaṃ*): it means "given abundantly".
+
+<!-- P3400337 -->
+In the same way, when the prefix अव (*ava*) joins the root दो अवखंडने (*do avakhaṇḍane*) (to cut off), the form अवत्तं (*avattaṃ*) results. Here too the two letters d and o together make the root. The t after it belongs to the affix; by the rule आदेच उपदेशेऽशिति (*ādeca upadeśe 'śiti*) the o becomes a, the t is dropped, the t is doubled, and then the compounding of the prefix comes; so, like the previous word, the form अवत्तं (*avattaṃ*) results. Thus in many places only the first letter of the root remains, because of its connection with the affix. In the same way examples can be supplied in other places. (2-1-5)
+
+<!-- P3400338 -->
+अथ अप्यस्तेः निवृत्तिस्थाने ष्वादिलोपो भवति स्तः संतीति (*atha apyasteḥ nivṛttisthāne ṣvādilopo bhavati staḥ santīti*) Further, of the root "as", in the places where it ceases, the first letter is lost, as in "stah" and "santi". (2-1-6)
+
+<!-- P3400339 -->
+In this sentence an example is given of what was said before, that the first part of the root remains. The two word forms स्तः (*staḥ*) and संति (*santi*) are made from the root अस भुवि (*asa bhuvi*) (to be). The a at the beginning of the root अस् (*as*), without taking guna or vriddhi, is dropped by the rule श्न सोरल्लोपः (*śna sorallopaḥ*). After it is dropped, the affix joins and the forms स्तः (*staḥ*) and संति (*santi*) result. In the same way other word forms can be supplied. (2-1-6)
+
+<!-- P3400340 -->
+अथ अप्यंतलोपो भवति गत्वा गतमिति (*atha apyantalopo bhavati gatvā gatamiti*) Further, the final is lost, as in "gatva" and "gatam". (2-1-7)
+
+<!-- P3400341 -->
+Just as an example was given, beginning with स्तः संति (*staḥ santi*), of the first part of a root being lost when affixes join, so the loss of the last letter of the root when affixes join is shown in the example गत्वा गतं (*gatvā gataṃ*). Here the root is गम् (*gam*). When the affix ktva comes to it, the final m of the root is lost, and गत्वा (*gatvā*) results. The k belonging to the affix is dropped by the rule अनुदात्तोपदेश (*anudāttopadeśa*). Thus the forms गतं (*gataṃ*) and गत्वा (*gatvā*) result. In the same way, in each example one should understand that the letters at the end of the root are lost. (2-1-8)
+
+<!-- P3400342 -->
+अथाप्युपधा लोपो भवति जग्मतुः जग्मुः इति (*athāpyupadhā lopo bhavati jagmatuḥ jagmuḥ iti*) Further, the penultimate is lost, as in "jagmatuh" and "jagmuh". (2-1-8)
+
+<!-- P3400343 -->
+As the loss of the first letter and of the last letter of the root in the respective examples has been stated, so, as an example of the loss of the letter before the last letter of the root, the two word forms जग्मतुः जग्मुः (*jagmatuḥ jagmuḥ*) are stated here. The a of the root गम् (*gam*) is, by the rule अजोंत्यात् पूर्व उपधा (*ajontyāt pūrva upadhā*)
+
+<!-- P3400344 -->
+(the one before the last letter is called "upadha") the penultimate. By the rule गमहन जनखनघसां (*gamahana janakhanaghasāṃ*) the upadha letter is lost. In the same way the loss of the upadha should be understood in the respective examples.
+
+<!-- P3400345 -->
+अथाप्युपधाविकारो भवति राजा दंडीति (*athāpyupadhāvikāro bhavati rājā daṇḍīti*) Further, the penultimate is modified, as in "raja" and "dandi". (2-1-9)
+
+<!-- P3400346 -->
+As before, in some words the upadha letter, that is, the letter before the last, undergoes change. In the word forms rajan and dandin, by the rules नोपधायाः (*nopadhāyāḥ*) and सर्वनामस्थाने चासंबुद्धौ (*sarvanāmasthāne cāsambuddhau*) the n is dropped and the preceding a becomes long. In dandin, after the n is dropped by the rule इन्हन् पूषार्यम्णां शौ (*inhan pūṣāryamṇāṃ śau*), lengthening comes by the rule सौ च (*sau ca*). In both words, after the n is lost by the rule न लोपः प्रातिपदिकांतस्य (*na lopaḥ prātipadikāntasya*), lengthening comes and the forms राजा (*rājā*) and दंडी (*daṇḍī*) result. In the same way one should understand it in the respective examples. (2-1-9)
+
+<!-- P3400347 -->
+अथापि वर्णलोपो भवति तत्वा यामीति (*athāpi varṇalopo bhavati tatvā yāmīti*) Further, a letter is lost, as in "tatva yami". (2-1-10)
+
+<!-- P3400348 -->
+In this Rik verse a letter of the root is lost. Instead of याचामि (*yācāmi*) there is यामि (*yāmi*). This is stated in grammar in the Vedic section. The root is used here in the parasmaipada. In the language of the world and of poetry this root belongs to the atmanepada. In these two mantras, तत्वा यामि ब्रह्मणा वंदमानाः (*tatvā yāmi brahmaṇā vandamānāḥ*) and तत्वा यामि सुवीर्यं (*tatvā yāmi suvīryaṃ*), the verb यामि (*yāmi*) is used in the sense of याचामि (*yācāmi*), "I beg", but only the ch is lost. With this mantra Shunahshepa praised Varuna. If the meaning of the root here is of the nature of a prayer, the context is right. Therefore it should be understood that the root याच् याच्ञ (*yāc yācña*) is used here. (2-1-10)
+
+<!-- P3400349 -->
+अथापि द्विवर्णलोपः तृचइति (*athāpi dvivarṇalopaḥ tṛcaiti*) Further, two letters are lost, as in "trich". (2-1-11)
+
+<!-- P3400350 -->
+In तृचः (*tṛcaḥ*) both the letter ri and the letter r are lost. By the rule ऋचि त्रेः संप्रसारणं उत्तरपदादिलोपश्च छंदसि (*ṛci treḥ samprasāraṇaṃ uttarapadādilopaśca chandasi*) the ri at the beginning of the word ऋत् (*ṛt*) is lost. Since one part of the letter ri is the letter r, both letters are lost. An example in the world is that when a pregnant woman dies, the child in the womb also dies, so that two beings go. In the same way the loss of two letters is to be understood here. (2-1-11)
+
+<!-- P3400351 -->
+अथाप्यादि विपर्ययो भवति ज्योतिर्घनो बिंदुर्बाट्य इति (*athāpyādi viparyayo bhavati jyotirghano bindurbāṭya iti*) Further, there is reversal of the beginning, as in "jyotih", "ghano", "bindu" and "batya". (2-1-12)
+
+<!-- P3400352 -->
+In some words the word form is established by another letter coming in place of the first letter of the root. In द्युतदीप्तौ (*dyutadīptau*) (dyut, to shine), in place of the d at the beginning of the root dyut the letter j comes and it becomes ज्योतिः (*jyotiḥ*).
+
+<!-- P3400353 -->
+From the root हन हिंसागत्योः (*hana hiṃsāgatyoḥ*) (to strike, to go), in place of the h of the root han the letter gh comes and it becomes घन (*ghana*).
+
+<!-- P3400354 -->
+From the root भिदिर् विदारणे (*bhidir vidāraṇe*) (to split), in place of the bh the letter b comes and it becomes बिंदुः (*binduḥ*). In the same way, from भट भृतौ (*bhaṭa bhṛtau*) (to hire), in place of the first letter bh of the root bhat the letter b comes and it becomes बाट्यः (*bāṭyaḥ*). (2-1-12)
+
+<!-- P3400355 -->
+अथाप्याद्यंतविपर्ययो भवति स्तोका रज्जुः सिकता (*athāpyādyantaviparyayo bhavati stokā rajjuḥ sikatā*)स्तर्कुरिति (*starkuriti*) Further, there is reversal of the beginning and the end, as in "stoka", "rajju", "sikata" and "tarku". (2-1-13)
+
+<!-- P3400356 -->
+In some roots both the first letter and the last letter undergo change. In the root श्चुतिर् क्षरणे (*ścutir kṣaraṇe*) (to drip), other letters come in place of the first letter shchu and the second letter t, and the word स्तोकाः (*stokāḥ*) results. The word रज्जु (*rajju*) is formed because other letters have come in place of the two letters of the root सृज विसर्गे (*sṛja visarge*) (to let go), namely सृज (*sṛja*).
+
+<!-- P3400357 -->
+The word सिकता (*sikatā*) is formed because two letters of the root कस विकसने (*kasa vikasane*) (to open out) have been interchanged. In the same way, in the root कृती छेदने (*kṛtī chedane*) (to cut) a letter is changed and the word तर्कु (*tarku*) is formed. (2-1-13)
+
+<!-- P3400358 -->
+Thus ends the first section in the second chapter.
+
+<!-- P3400359 -->
+Here the first section in the second chapter is concluded.
+
+<!-- P3400360 -->
+Now the second section in the second chapter.
+
+<!-- P3400361 -->
+The second section in the second chapter.
+
+<!-- P3400362 -->
+ओघो मेघो नाथो गाथो वघूर्म्ध्वित्यथापि वर्णोपजन आस्थद्वारो भरूजेति (*ogho megho nātho gātho vaghūrmdhvityathāpi varṇopajana āsthadvāro bharūjeti*) Ogha, megha, natha, gatha, vadhu, madhu: further, there is the addition of a letter, as in "asthat", "dvara" and "bharuja". तस्यत्र स्वरादनंतरांतस्थांतर्धातु भवति (*tasyatra svarādanantarāntasthāntardhātu bhavati*) तद्विप्रकृतीनां स्थान मिति प्रदिशंति (*tadviprakṛtīnāṃ sthāna miti pradiśanti*) Where a semivowel follows a vowel immediately, there is a root in it; they point to this as the place of the words of modified base. **NOTE**. तत्र सिद्धायामनुपपद्यमानाया मितरयोपपिपादयिषेत् (*tatra siddhāyāmanupapadyamānāyā mitarayopapipādayiṣet*) Where the formation is established but does not fit, he should seek to establish it by the other means. तत्राप्येके (*tatrāpyeke*) ल्पनिष्पत्तयो भवंति (*lpaniṣpattayo bhavanti*) Even there, some words have a slight derivation. तद्यथैतदूतिर्मृदुः पृथुः पृषतः कुणारु (*tadyathaitadūtirmṛduḥ pṛthuḥ pṛṣataḥ kuṇāru*) Thus: etadutih, mridu, prithu, prishata, kunaru. मित्यथापि भाषिकेभ्यो धातुभ्यो नैगमाः कृतो भाष्यंते (*mityathāpi bhāṣikebhyo dhātubhyo naigamāḥ kṛto bhāṣyante*) Further, from roots of common speech, Vedic nouns formed with affixes are spoken. दमूनाः क्षेत्रसाधा (*damūnāḥ kṣetrasādhā*) Examples: damunah, kshetrasadhah. इत्यथापि नैगमेभ्यो भाषिका (*ityathāpi naigamebhyo bhāṣikā*) Further, from Vedic roots, common-speech words are formed. उष्णं घृतमित्यथापि प्रकृतय एवैकेषु भाष्यंते विकृतय एकेषु (*uṣṇaṃ ghṛtamityathāpi prakṛtaya evaikeṣu bhāṣyante vikṛtaya ekeṣu*) Examples: ushna, ghrita. Further, in some regions only the base forms are spoken, in others the modified forms. शवतिर्गति कर्मा (*śavatirgati karmā*) The root shavati has the sense of going. कंबोजेष्वेव भाष्यते (*kambojeṣveva bhāṣyate*) It is spoken only among the Kambojas. कंबोजाः (*kambojāḥ*) The Kambojas are "those who eat blankets" or कमनीयभोजा वा (*kamanīyabhojā vā*) "those who eat what is lovely"; blanket (kambala) is lovely (kamaniya). विकारमस्यार्येषु भाषंते (*vikāramasyāryeṣu bhāṣante*) Among the Aryas they speak a modified form of it: शव इति (*śava iti*) "shava". दाति (*dāti*) The root dati लवनार्थे प्राच्येषु (*lavanārthe prācyeṣu*) is used in the eastern regions in the sense of cutting. दात्रमुदीच्येष्वेवमेकपदानि (*dātramudīcyeṣvevamekapadāni*) Datra (sickle) is used in the northern regions. Thus one should explain single words. निर्ब्रूयादथ तद्धितसमासेष्वेकपर्वसु चानेक (*nirbrūyādatha taddhitasamāseṣvekaparvasu cāneka*)पर्वसु च (*parvasu ca*) Now, in words formed with secondary affixes and in compounds, whether of one member or of several members, पूर्वं पूर्वमपरमपरं प्रविभज्य निर्ब्रूयाद्दंड्यः पुरुषो दंडपुरुषो दंड (*pūrvaṃ pūrvamaparamaparaṃ pravibhajya nirbrūyāddaṇḍyaḥ puruṣo daṇḍapuruṣo daṇḍa*)मर्हतीति वा दंडेन संपद्यत इति वा (*marhatīti vā daṇḍena sampadyata iti vā*) he should divide them, taking each earlier member before the later, and explain: "dandya purusha" and "dandapurusha", either "he deserves the staff" or "he is accomplished with the staff". दंडो ददर्थेर्धारयतिकर्मणो क्रूरो ददते मणि (*daṇḍo dadartherdhārayatikarmaṇo krūro dadate maṇi*)मित्यभिभाषंते दमसादित्यापमन्यवो दंडमस्या (*mityabhibhāṣante damasādityāpamanyavo daṇḍamasyā*)कर्षतीति गर्हायां (*karṣatīti garhāyāṃ*) Danda (staff) is from the root dad in the sense of holding, or from dam; the Apamanyavas say "from damasat", and in reproach "he draws the staff to himself". **NOTE**. कक्ष्या रज्जुरश्वस्य कक्षं सेवते (*kakṣyā rajjuraśvasya kakṣaṃ sevate*) Kakshya is a rope of the horse; it serves the flank (kaksha). कक्षो गाहतेः (*kakṣo gāhateḥ*) Kaksha is from the root gah. क्स इति नामकरणः (*ksa iti nāmakaraṇaḥ*) "ksa" is a name-giving syllable. ख्यातेर्वानर्थ (*khyātervānartha*)को ऽ भ्यासः (*ko ' bhyāsaḥ*) Or it is from the root khya, the reduplication being without meaning. किमस्मिन् ख्यानमिति कषतेर्वा (*kimasmin khyānamiti kaṣatervā*) "What is the visible mark in it?", or from the root kash. तत्सामा (*tatsāmā*)न्यान्मनुष्यकक्षो बाहुमूलसामान्यादश्वस्य (*nyānmanuṣyakakṣo bāhumūlasāmānyādaśvasya*) By that similarity, the human armpit is called kaksha because of its likeness to the horse's flank. (2)
+
+<!-- P3400363 -->
+अथाव्यंतव्यापत्तिर्भवति ओघो मेघो नाथो गाथो वधूर्मध्विति (*athāvyantavyāpattirbhavati ogho megho nātho gātho vadhūrmadhviti*) Further, there is a failure of the end, as in ogha, megha, natha, gatha, vadhu and madhu.
+
+<!-- P3400364 -->
+In some words the formation of the word has come about because the last letter has changed. As examples, six words beginning with ओघ (*ogha*) are given here. From the root वहप्रापणे (*vahaprāpaṇe*) (to carry), व ह (*va ha*), in place of the h the letter gh comes and it becomes ओघ (*ogha*). (Here the commentary says that in place of the root व ह (*va ha*) the root ओख (*okha*) is to be taken.)
+
+<!-- P3400365 -->
+From the roots मिह सेचने (*miha secane*) (to sprinkle), णह बंधने (*ṇaha bandhane*) (to bind), गाहूविलोडने (*gāhūviloḍane*) (to plunge), वह प्रापणे (*vaha prāpaṇe*) (to carry) and मद तृप्तौ (*mada tṛptau*) (to be satisfied), the respective letters come in place of the last letter and the words मेघ (*megha*), नाथ (*nātha*), गाध (*gādha*), वधू (*vadhū*) and मधु (*madhu*) result. (2-2-1)
+
+<!-- P3400366 -->
+अथापि वर्णोपजन आस्थत् द्वारो भरूजेति (*athāpi varṇopajana āsthat dvāro bharūjeti*) Further, there is the addition of a letter, as in "asthat", "dvara" and "bharuja".
+
+<!-- P3400367 -->
+In some words the respective words are formed because other letters have come between the letters of the root. In the root असु क्षेपणे (*asu kṣepaṇe*) (to throw), असु (*asu*), the letter th comes between the two letters and the form आस्थत् (*āsthat*) results.
+
+<!-- P3400368 -->
+From the root वृज् संभक्तौ (*vṛj sambhaktau*) (to divide), in place of the v the letter d comes and it becomes द्वार (*dvāra*) (door). From the root भ्रस्ज पाके (*bhrasja pāke*) (to roast), since other letters do not come as substitutes for the bh and for the letters स्ज (*sja*), the form भरूज (*bharūja*) results.
+
+<!-- P3400369 -->
+In the same way, in grammar too, the changes that have arisen in words used in the usage of the world are stated here and there. Although the rule is primary, the loss, the addition and the alteration of letters in words occur in accordance with the meaning and with the respective usage. This being so, by accepting the rule that for the words stated in the Veda the meaning must be primary, the losses, additions and alterations are explained in this Nirukta in the respective examples.
+
+<!-- P3400370 -->
+(1) Words in which letters are lost at the beginning, middle and end were shown earlier in some examples.
+
+<!-- P3400371 -->
+(2) The changes in the first letter, the second letter and the last letter of some words were shown in some examples.
+
+<!-- P3400372 -->
+(3) The loss of one letter in some words is an example.
+
+<!-- P3400373 -->
+(4) An example is given of two letters lost in some words.
+
+<!-- P3400374 -->
+(5) In some words the change of the first letter is stated.
+
+<!-- P3400375 -->
+(6) In some words the change of the first and last letters is set out.
+
+<!-- P3400376 -->
+(7) In some words another letter has come in the middle, and these and the like are to be supplied as examples in Vedic usage and in the usage of the world alike. (2-2-2)
+
+**Progress note:** Done through PDF page 116
