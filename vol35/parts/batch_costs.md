@@ -38,5 +38,6 @@
 | vol35 windows 171-175 | agent sonnet | (limit hit at end; not counted) | |
 | vol35 windows 176-180 | agent sonnet | 240,883 tokens | |
 | vol35 windows 181-185 | agent sonnet | 225,065 tokens | |
-| vol35 windows 186-190 | agent sonnet | (see hand-back) | |
-| vol35 windows 191-195 | agent sonnet | (pending) | |
+| vol35 windows 186-190 | agent sonnet | 232,825 tokens | |
+| vol35 windows 191-195 | agent sonnet | (see hand-back) | |
+| vol35 windows 196-200 | agent sonnet | (pending) | |
