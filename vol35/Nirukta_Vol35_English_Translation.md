@@ -13435,4 +13435,131 @@ He who is awakened, and who directly realizes the self that has entered this bod
 <!-- P3504417 -->
 (Bri. U. 4-4-20)
 
-**Progress note:** Done through PDF page 770
+<!-- done W0151 (PDF pp. 770-775) -->
+<!-- P3504418 -->
+In the same way as one sees unity in the all-pervading, unbroken space, one should see the unity of the universe in this Self, the inner controller of all. [विज्ञानघनैकरसप्रकारेण आकाशवन्निरंतरेणानुद्रष्टव्यं (*vijñānaghanaikarasaprakāreṇa ākāśavannirantareṇānudraṣṭavyaṃ*) It is to be seen as one mass of knowledge, of a single flavour, uninterrupted like space. (Sha. Bha.)] The direct realization of the Supreme Self, who is free from dust, greater than space, unborn and constant, is the aim of all the scriptural texts; that this is taught in the present verse is one explanation.
+
+<!-- P3504419 -->
+(2) Among the four meanings stated above for this verse, one view explains the word ऋचः (*ṛcaḥ*) as: the first word of the phrase means those who are chiefly the Rik, and सांगापरविद्यात्मकाश्चत्वारो वेदाः (*sāṅgāparavidyātmakāścatvāro vedāḥ*) the four Vedas, consisting of the lower knowledge together with their limbs; that is, the four Vedas with the Vedangas, and the study of these is a means to realization of the Self. Secondly, the word Rik can mean the orb of the sun, which is to be worshipped. The meaning on this view is explained in the Nirukta in this manner.
+
+<!-- P3504420 -->
+आदित्य इति पुत्रः शाकपूणेरीषदर्चवति यदेनमर्चंति प्रत्यृचः सर्वाणि भूतानि तस्य यदन्यन्मंत्रेभ्यस्तदक्षरं भवति रश्मयोऽत्र देवा उच्यंते य एशस्मिन्नधिनिषण्णा इत्यधिदैवतं (*āditya iti putraḥ śākapūṇerīṣadarcavati yadenamarcanti pratyṛcaḥ sarvāṇi bhūtāni tasya yadanyanmantrebhyastadakṣaraṃ bhavati raśmayo 'tra devā ucyante ya eśasminnadhiniṣaṇṇā ityadhidaivataṃ*) The son of Shakapuni says that Aditya is the one who is somewhat worshipped by all beings, since they worship him in return; whatever of him is other than the mantras is the imperishable; here the rays are called the gods, who are seated upon him. This is the explanation relating to the deity.
+
+<!-- P3504421 -->
+(Ni. 13-11)
+
+<!-- P3504422 -->
+The word Rik means Aditya, who is to be worshipped; that by which this Aditya is worshipped has the name Rik; the word Devah means the rays; and the purpose of the present verse is to teach that Aditya, the support of all the rays, is the one to be worshipped. This is the view of the son of Shakapuni.
+
+<!-- P3504423 -->
+य एषोऽंतरादित्ये हिरण्मयः पुरुषः (*ya eṣo 'ntarāditye hiraṇmayaḥ puruṣaḥ*) That golden person who is within the sun.
+
+<!-- P3504424 -->
+(Tai. U. 13-11)
+
+<!-- P3504425 -->
+Sayana cites this mantra and also explains the view which says that the aim is the worship of the person who dwells within the orb of the sun. That the Supreme Person who is within the sun is described in the Upanishads and other texts is told in many places in this very hymn.
+
+<!-- P3504426 -->
+The author of the Nirukta, setting out the third view, the one concerning the Self, says अथाध्यात्मं (*athādhyātmaṃ*) now as to the Self: शरीरमत्र ऋगुच्यते यदेनेनार्चंति प्रत्यृचः सर्वाणींद्रियाणि तस्य यद्विनातिधर्म तदक्षरे भवतींद्रियाण्यत्र देवा उच्यंते यान्यस्मिन्नधिनिषण्णानीत्यात्मप्रवादाः (*śarīramatra ṛgucyate yadenenārcanti pratyṛcaḥ sarvāṇīndriyāṇi tasya yadvinātidharma tadakṣare bhavatīndriyāṇyatra devā ucyante yānyasminnadhiniṣaṇṇānītyātmapravādāḥ*) here the body is called the Rik, by which all the senses worship in return; what is other than it, apart from its nature, is the imperishable; here the senses are called the gods, which are seated in it. Such are the statements concerning the Self.
+
+<!-- P3504427 -->
+(Ni. 13-11)
+
+<!-- P3504428 -->
+According to this, the word Rik means the body. In the perishable body, the principle that is imperishable is the Self, the imperishable. The word Devah is a synonym for the senses. The meaning is that all those senses are established in the body.
+
+<!-- P3504429 -->
+Sayana changes this a little and, besides taking Rik to mean the body, says: ऋक् आर्चनीयो जीवः तस्य संबंधिन्यक्षरेऽविनाशे व्याप्ते वा परमात्मनीत्यर्थः (*ṛk ārcanīyo jīvaḥ tasya sambandhinyakṣare 'vināśe vyāpte vā paramātmanītyarthaḥ*) the Rik is the individual soul that is to be worshipped, and the meaning is: in the imperishable connected with it, that is, in the indestructible or all-pervading Supreme Self. The word Rik means the venerable individual soul. The Supreme Self, who is connected with it and is free from destruction, is designated by the word akshara. Because he stands in a state higher than the individual soul, this Supreme Self is described as अक्षरे परमे व्योमन् (*akṣare parame vyoman*) in the imperishable, in the highest firmament. यस्मिन् परमात्मनि देवा गमनवंतो वा इंद्रियसंज्ञका विश्वे सर्वेऽपि अधि निषेदुः (*yasmin paramātmani devā gamanavanto vā indriyasañjñakā viśve sarve 'pi adhi niṣeduḥ*) In whom, the Supreme Self, the gods, or those that move, called the senses, all of them, are seated. All living beings have taken refuge in this Supreme Self. Therefore all the masses of beings who do not become one with him are connected with bodies furnished with adjuncts such as old age and death, and so the individual soul has only sorrow and no happiness. The import is that realization of the Supreme Self is therefore absolutely necessary. Sayana has shown that the meaning of the word Richah can also be given with reference to the Pranava.
+
+<!-- P3504430 -->
+ऋचोऽक्षरे (*ṛco 'kṣare*) In the imperishable of the Rik, that is, अक्षरे प्रणवरूपे ओंकारे अविनाशिनि सर्ववेदेषु व्याप्ते वा (*akṣare praṇavarūpe oṅkāre avināśini sarvavedeṣu vyāpte vā*) in the imperishable, of the form of the Pranava, in the syllable Om, which is indestructible or pervades all the Vedas, connected with all the Vedas as marked by the Rik.
+
+<!-- P3504431 -->
+In the syllable Om, which is the essence of the Rik and all the Vedas, which is imperishable and pervades all the Vedas. How Om is the essence of all the Vedas: the authority for it is a scriptural text, and Sayana has cited a passage of the Aitareya Brahmana. The Aitareya Brahmana describes the manifestation of the Pranava, the essence of the Vedas, in this way.
+
+<!-- P3504432 -->
+प्रजापतिरकामयत प्रजायेय भूयास्यामिति स तपोऽतप्यतॆ स तपस्तप्त्वे- माल्लोकानसृजत पृथिवीमंतरिक्षं दिवं ताल्लोकानभ्यतपत्तेभ्योऽभित- प्तेभ्यस्त्रीणि ज्योतींष्यजायंताग्निरेव पृथिव्या अजायत वायुरंतरिक्षा- दादित्यो दिवस्तानि ज्योतींष्यभ्यपत्तेभ्योऽभितप्तेभ्यस्त्रयो वेदा अजायंत ऋग्वेद एवाग्नेरजायत यजुर्वेदो वायो सामवेद आदित्यात्तान्वेदानभ्य- तपत्तेभ्योऽभितप्तेभ्यस्त्रीणि शुक्राण्यजायंत भूरित्येव ऋग्वेदादजायत भुव इति यजुर्वेदात्स्वरिति सामवेदात् (*prajāpatirakāmayata prajāyeya bhūyāsyāmiti sa tapo 'tapyatè sa tapastaptve- māllokānasṛjata pṛthivīmantarikṣaṃ divaṃ tāllokānabhyatapattebhyo 'bhita- ptebhyastrīṇi jyotīṃṣyajāyantāgnireva pṛthivyā ajāyata vāyurantarikṣā- dādityo divastāni jyotīṃṣyabhyapattebhyo 'bhitaptebhyastrayo vedā ajāyanta ṛgveda evāgnerajāyata yajurvedo vāyo sāmaveda ādityāttānvedānabhya- tapattebhyo 'bhitaptebhyastrīṇi śukrāṇyajāyanta bhūrityeva ṛgvedādajāyata bhuva iti yajurvedātsvariti sāmavedāt*) Prajapati desired: may I be born forth, may I become many. He performed austerity. Having performed austerity he created these worlds, earth, atmosphere and heaven. He heated those worlds; from them, thus heated, three lights were born: Agni was born from the earth, Vayu from the atmosphere, Aditya from heaven. He heated those lights; from them, thus heated, the three Vedas were born: the Rigveda was born from Agni, the Yajurveda from Vayu, the Samaveda from Aditya. He heated those Vedas; from them, thus heated, three bright essences were born: Bhuh was born from the Rigveda, Bhuvah from the Yajurveda, Svar from the Samaveda. तानि शुक्राण्यभ्यतपत्तेभ्योऽभित- प्तेभ्यस्त्रयो वर्णा अजायंताकार उकारो मकार इति तानेकधासमभरत्त- देतदोमिति तस्मादोमोदिमिति प्रणौत्योमिति वै स्वर्गो लोक ओमित्यसौ योऽसौ तपति (*tāni śukrāṇyabhyatapattebhyo 'bhita- ptebhyastrayo varṇā ajāyantākāra ukāro makāra iti tānekadhāsamabharatta- detadomiti tasmādomodimiti praṇautyomiti vai svargo loka omityasau yo 'sau tapati*) He heated those bright essences; from them, thus heated, three letters were born: a, u and m. He gathered them into one; that is Om. Therefore one chants Om after Om; Om indeed is the heavenly world; Om is that sun who gives heat.
+
+<!-- P3504433 -->
+(Ai. Bra. 5-32)
+
+<!-- P3504434 -->
+Prajapati, desiring to grow, practised austerity. By the power of that austerity he created the earth, the atmosphere and the heavenly world, and caused them to ripen. Of these, Agni was produced from the earth, Vayu from the atmosphere and Aditya from the heavenly world. To ripen these also, the Rigveda was produced from Agni, the Yajurveda from Vayu and the Samaveda from Aditya. From these came three bright sounds. From the Rigveda came the sound Bhuh, from the Yajurveda the sound Bhuvah, and from the Samaveda the sound Svar. When those bright sounds were also ripened, the three letters a, u and m appeared. When all these were brought together, the Pranava Om was formed. Om is the heavenly world itself; it is Aditya. Thus it is explained that the Pranava in the form of Om is the essence of the Vedas.
+
+<!-- P3504435 -->
+This Pranava is described by the qualifying words परमे व्योमन् (*parame vyoman*) in the highest firmament. न हि प्रणवादधिकं किंचिन्मंत्रजातमस्ति त्रिकालातीतस्य ब्रह्मणः प्रतिपादकत्वात् (*na hi praṇavādadhikaṃ kiñcinmantrajātamasti trikālātītasya brahmaṇaḥ pratipādakatvāt*) There is indeed no class of mantra greater than the Pranava, because it teaches Brahman, who is beyond the three times. The meaning is that, since it teaches the principle of Brahman beyond the three times, there is no mantra more excellent than the Pranava. Its greatness is described in the Upanishads in this way.
+
+<!-- P3504436 -->
+ओमित्येतदक्षरमिदग्ं सर्वं तस्योपव्याख्यानं भूतं भवद्भविष्यदिति सर्व- मोंकार एव (*omityetadakṣaramidagṃ sarvaṃ tasyopavyākhyānaṃ bhūtaṃ bhavadbhaviṣyaditi sarva- moṅkāra eva*) This syllable Om is all this; its explanation is: what was, what is and what will be, all this is just Om. यच्चान्यत्रिकालातीतं तदप्योंकार एव (*yaccānyatrikālātītaṃ tadapyoṅkāra eva*) And whatever else is beyond the three times, that too is just Om.
+
+<!-- P3504437 -->
+(Ma. U. 1)
+
+<!-- P3504438 -->
+The whole universe is made of Om. Therefore the Pranava in the form of Om is itself the Supreme Brahman. Shankaracharya explains how this is so, saying,
+
+<!-- P3504439 -->
+यदिदं अर्थजातं अभिधेयभूतं तस्य अभिधानाव्यतिरेकात् अभिधानस्य च ओंकाराव्यतिरेकात् ओंकार एवेदं सर्वं, (*yadidaṃ arthajātaṃ abhidheyabhūtaṃ tasya abhidhānāvyatirekāt abhidhānasya ca oṅkārāvyatirekāt oṅkāra evedaṃ sarvaṃ,*) This whole class of things that is the object denoted is not different from its name, and the name is not different from Om; so all this is just Om. परं च ब्रह्म अभिधानाभिधेयो- पायपूर्वकमेव गम्यते इति ओंकार एव (*paraṃ ca brahma abhidhānābhidheyo- pāyapūrvakameva gamyate iti oṅkāra eva*) And the Supreme Brahman is known only by means of the name and the thing named, so it too is just Om. तस्य एतस्य परापरब्रह्मरूपसशि अक्षरस्य ओं इत्येतस्य उपव्याख्यानं (*tasya etasya parāparabrahmarūpasaśi akṣarasya oṃ ityetasya upavyākhyānaṃ*) Of this syllable Om, which has the form of the higher and the lower Brahman, the explanation follows.
+
+<!-- P3504440 -->
+(Ma. U. Shankara Bhashya. 1)
+
+<!-- P3504441 -->
+Whatever things in the world are denoted by names and forms and are objects of naming, all of them are made of Om. The naming itself, the way of designating, is also Om. Since the Supreme Brahman too is known only through the means of name and object named, it also is Om. The exposition of this syllable Om, which has the form of the higher and lower Brahman, is near to Brahman, since it is a means of knowing Brahman. Thus in praising the Pranava, the identity of the Pranava and the Supreme Brahman is stated. In the Taittiriya Upanishad also,
+
+<!-- P3504442 -->
+ओमिति ब्रह्म (*omiti brahma*) Om is Brahman. ओमितीदग्ं सर्वं (*omitīdagṃ sarvaṃ*) Om is all this. ओमित्येतदनुकृति ह स्म वा अप्यो श्रावये- त्याश्रावयंति (*omityetadanukṛti ha sma vā apyo śrāvaye- tyāśrāvayanti*) This Om is indeed an imitation; they say "recite" and they cause the recitation to be heard. ओमिति सामानि गायंति (*omiti sāmāni gāyanti*) With Om they sing the Samans. ओग्ंशोमिति शस्त्राणि शग्ंसंति (*ogṃśomiti śastrāṇi śagṃsanti*) With Om Som they recite the Shastras. ओमित्यध्वर्युः प्रतिगरं प्रतिगृणाति (*omityadhvaryuḥ pratigaraṃ pratigṛṇāti*) With Om the Adhvaryu gives the response. ओमिति ब्रह्मा प्रसौति (*omiti brahmā prasauti*) With Om the Brahma priest gives approval. ओमित्यग्निहोत्र- मनुजानाति (*omityagnihotra- manujānāti*) With Om one permits the Agnihotra. ओमिति ब्राह्मणः प्रवक्ष्यन्नाह ब्रह्मोपाप्नवानीति (*omiti brāhmaṇaḥ pravakṣyannāha brahmopāpnavānīti*) A Brahmana, about to recite, says with Om: may I attain Brahman. ब्रह्मै- वोपाप्नोति (*brahmai- vopāpnoti*) He attains Brahman indeed.
+
+<!-- P3504443 -->
+(Tai. U. 1-8)
+
+<!-- P3504444 -->
+Om, that is the Pranava, is Brahman. The whole universe is Om. That is the imitation. Those who sing the Samans, and also the Adhvaryus and others, give the response by means of it. One who studies the Veda, before studying, says "may I obtain Brahman", and by uttering Om he obtains Brahman himself. Om means the Supreme Self; it is taught that by uttering it the Supreme Self is attained.
+
+<!-- P3504445 -->
+ओंकारपूर्वं प्रवृत्तानां क्रियाणां फलवत्त्वं यस्मात् (*oṅkārapūrvaṃ pravṛttānāṃ kriyāṇāṃ phalavattvaṃ yasmāt*) Because actions begun with Om become fruitful, तस्मात् ओंकारं ब्रह्मेत्युपासीत इत्यर्थः (*tasmāt oṅkāraṃ brahmetyupāsīta ityarthaḥ*) therefore one should worship Om as Brahman; this is the meaning.
+
+<!-- P3504446 -->
+In his commentary on the above text Shankaracharya has stated that the fruit of uttering the Pranava is realization of Brahman.
+
+<!-- P3504447 -->
+To show that the Pranava in the form of Om is a means to immortality, a story is told in the Chandogya Upanishad. (Bha. 1-4)
+
+<!-- P3504448 -->
+देवा वै मृत्योर्बिभ्यतस्त्रयीं विद्यां प्राविशंस्ते छंदोभिरच्छादयन्न्यदेभिर- च्छादयन्स्तच्छंदसां छंदस्त्वं (*devā vai mṛtyorbibhyatastrayīṃ vidyāṃ prāviśaṃste chandobhiracchādayannyadebhira- cchādayanstacchandasāṃ chandastvaṃ*) The gods, afraid of death, entered the threefold knowledge; they covered themselves with the metres; because they covered themselves with them, the metres are called chandas. (2)
+
+<!-- P3504449 -->
+तानु तत्र मृत्युर्यथा मत्स्यमुदके परिपश्येदेवं पर्यपश्यदृचि साम्नि यजुषि (*tānu tatra mṛtyuryathā matsyamudake paripaśyedevaṃ paryapaśyadṛci sāmni yajuṣi*) Death saw them there, as one might see a fish in water, in the Rik, the Saman and the Yajus. तेनु विदित्वोर्ध्वा ऋचः साम्नो यजुषः स्वरमेव प्राविशन् (*tenu viditvordhvā ṛcaḥ sāmno yajuṣaḥ svarameva prāviśan*) Knowing this, they rose up out of the Rik, the Saman and the Yajus, and entered the sound itself. (3)
+
+<!-- P3504450 -->
+यदा वा ऋचमाप्नोत्योमित्येवातिस्वरत्येवं सामैवं यजुरेव उ स्वरो यदेतदक्षरमेतदमृतमभयं तत्प्रविश्य देवा अमृता अभया अभवन् (*yadā vā ṛcamāpnotyomityevātisvaratyevaṃ sāmaivaṃ yajureva u svaro yadetadakṣarametadamṛtamabhayaṃ tatpraviśya devā amṛtā abhayā abhavan*) When one reaches a Rik, one sounds it out with Om; so too the Saman, so too the Yajus. This sound is the syllable, which is immortal and fearless; having entered it, the gods became immortal and fearless. (4)
+
+<!-- P3504451 -->
+स य एतदेवं विद्वानक्षरं प्रणौत्येतदेवाक्षरं स्वरममृतमभयं प्रविशति तत्प्रविश्य यदमृता देवास्तदमृतो भवति (*sa ya etadevaṃ vidvānakṣaraṃ praṇautyetadevākṣaraṃ svaramamṛtamabhayaṃ praviśati tatpraviśya yadamṛtā devāstadamṛto bhavati*) He who, knowing this, chants the syllable, enters this very syllable, the immortal, fearless sound; having entered it, he becomes immortal as the gods are immortal. (5)
+
+<!-- P3504452 -->
+The gods, afraid of death, took refuge in the knowledge of the threefold form and concealed it with the metres. (For this reason it has the name chandas.) But as one easily finds fishes within water, Death found the gods hidden in the Rik and the other Vedas. Then they rose out of the Rik, the Yajus and the Saman, hid themselves in the sound, and took refuge in it. (For this reason Om is recited at the close of the Rik and the other Vedas.) This sound in the form of Om is immortal and of the nature of fearlessness. The gods also, taking refuge in it, obtained immortality and fearlessness. Those who, knowing this principle, take refuge in this sound in the form of Om become immortal. They obtain fearlessness.
+
+<!-- P3504453 -->
+यस्मिन् विश्वे सर्वे देवा अधि निषेदुः (*yasmin viśve sarve devā adhi niṣeduḥ*) In whom all the gods are seated. प्रणवस्य सर्वमंत्रात्मकत्वात् मंत्रेषु सर्वदेवतानां निवासात् सर्वदेवनिवासत्वं (*praṇavasya sarvamantrātmakatvāt mantreṣu sarvadevatānāṃ nivāsāt sarvadevanivāsatvaṃ*) Because the Pranava is of the nature of all mantras, and all the deities dwell in the mantras, it is the dwelling of all the gods. ब्रह्माधिष्ठानत्वाद्वा ब्रह्मणि सर्वदेवानां निवासात् (*brahmādhiṣṭhānatvādvā brahmaṇi sarvadevānāṃ nivāsāt*) Or because it is the seat of Brahman, since all the gods dwell in Brahman. All the deities are established in the Pranava. How: this can be said in two ways. The mantras are the dwelling-place of the deities. The Pranava is of the nature of all mantras. Therefore it can be said in one way that the Pranava is the dwelling-place of the deities. Or else, the Pranava is the seat of Brahman, and Brahman is the seat of all the deities. Therefore the Pranava is the seat of all the deities.
+
+<!-- P3504454 -->
+Therefore, to show that without worship of the Pranava there is no realization of Brahman, the present verse explains with the words "what will the verse do", and then says य इत्तद्विदुस्त इमे समासते (*ya ittadvidusta ime samāsate*) those who know this, they sit together here. It means that those who know this attain harmony with the Self. If the word akshara in the present verse is taken to mean the Pranava, then it is taught in the Mundaka Upanishad in this way that realization of Brahman in the form of the Pranava is possible only through a means in the form of the Pranava.
+
+<!-- P3504455 -->
+तदेतदक्षरं ब्रह्म स प्राणस्तमु वाङ्मनः (*tadetadakṣaraṃ brahma sa prāṇastamu vāṅmanaḥ*) This imperishable is Brahman; it is the breath, and it is speech and mind. तदेतत्सत्यं तदमृतं तद्वेद्धव्यं सोम्य विद्धि (*tadetatsatyaṃ tadamṛtaṃ tadveddhavyaṃ somya viddhi*) That is the true, that is the immortal; that is to be pierced; pierce it, dear one.
+
+<!-- P3504456 -->
+(Mu. U. 2-2-2)
+
+<!-- P3504457 -->
+That supreme principle in which all the worlds are contained is the imperishable Brahman. That is the breath. That is speech and mind. That is the true. That is the immortal. Making it the mark, one should hit that target. How, it says:
+
+<!-- P3504458 -->
+धनुर्गृहीत्वौपनिषदं महास्त्रं शरं ह्युपासानिशितं संधयीत (*dhanurgṛhītvaupaniṣadaṃ mahāstraṃ śaraṃ hyupāsāniśitaṃ sandhayīta*) Taking the bow, the great weapon of the Upanishads, one should fix on it an arrow sharpened by worship. आयम्य तद्भावगतेन चेतसा लक्ष्यं तदेवाक्षरं सोम्य विद्धि (*āyamya tadbhāvagatena cetasā lakṣyaṃ tadevākṣaraṃ somya viddhi*) Drawing it back with a mind absorbed in that state, pierce that very imperishable as the mark, dear one.
+
+<!-- P3504459 -->
+(Mu. U. 2-2-3)
+
+**Progress note:** Done through PDF page 775
