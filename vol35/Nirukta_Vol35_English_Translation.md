@@ -15437,4 +15437,56 @@ Having described the nature of the seven seasons, which are born of the sun and 
 <!-- P3505078 -->
 साकंजानां सप्तथं एकजं आहुः—एकस्मादादित्यात् सहोत्पन्नानां (*sākañjānāṃ saptathaṃ ekajaṃ āhuḥ—ekasmādādityāt sahotpannānāṃ*) Of those born together, they call the seventh the one-born: of the seven seasons produced together from the one sun, सप्तमं ऋतुं एकेन उत्पन्नं आहुः। (*saptamaṃ ṛtuṃ ekena utpannaṃ āhuḥ|*) they say the seventh season is produced by one. Of the seven seasons born from the sun, six are also of the nature of pairs (consisting of two months each) and born of the gods, and the seventh season alone is one-born. How is that? चैत्रादीनां द्वादशानां मासानां द्वयोर्मेलनेन वसंताद्याः षडृतवः भवंति। (*caitrādīnāṃ dvādaśānāṃ māsānāṃ dvayormelanena vasantādyāḥ ṣaḍṛtavaḥ bhavanti|*) By the union of two each of the twelve months beginning with Chaitra, the six seasons beginning with spring are formed. अधिकमासेन एकः उत्पद्यते सप्त मर्तुः। (*adhikamāsena ekaḥ utpadyate sapta martuḥ|*) By the intercalary month one seventh season is produced. Of the twelve months beginning with Chaitra, two each together make the six seasons beginning with spring. The intercalary month is a single one, and it is a season consisting of one month. Having explained this, he then says, न च तादृशो मास एव नास्तीति मंतव्यं। (*na ca tādṛśo māsa eva nāstīti mantavyaṃ|*) it should not be thought that there is no such month at all. That is, if there is an objection that there is no month that produces such a season, it is not correct. Why?
 
-**Progress note:** Done through PDF page 865
+<!-- done W0170 (PDF pp. 865-867) -->
+<!-- P3505079 -->
+तस्मादादित्यः षण्मासो दक्षिणेनैति षडुत्तरेणोपयामगृहीतोऽसि सग्ंस्पोर्ऽस्यग्ंहस्पत्यायत्वेत्याहास्ति त्रयोदशो मास इत्याहुस्तमेव तश्प्रीणाति॥ (*tasmādādityaḥ ṣaṇmāso dakṣiṇenaiti ṣaḍuttareṇopayāmagṛhīto 'si sagṃspor 'syagṃhaspatyāyatvetyāhāsti trayodaśo māsa ityāhustameva taśprīṇāti‖*) Therefore the sun goes six months by the south and six by the north; "you are taken with a support, you are Samsarpa, you are Amhaspatya," he says; "there is a thirteenth month," they say; him alone he thereby pleases. (Tai. Sam. 6-5-3-4) The sun moves for six months to the southern direction and for another six months to the northern direction. "You are Samsarpa (this is the name of the intercalary month). You have a support. Those who know time say that there is a thirteenth month." Therefore in these he indicates his satisfaction; since there are Vedic sentences of this kind, there is no room for such objections; thus the doubt has been removed. But explaining what is meant by the epithet born of the gods for the other six seasons, he says: सप्तमाधारस्य त्रयोदशस्य मासस्य देवाभावः । (*saptamādhārasya trayodaśasya māsasya devābhāvaḥ |*) the thirteenth month, which is the basis of the seventh, is not of the gods. Since it is stated "निस्सूर्योऽधिकमासो मंडलं शपते रवेः (*nissūryo 'dhikamāso maṇḍalaṃ śapate raveḥ*) the intercalary month is without the sun and curses the disc of the sun", the intention is that it is not born of the gods. For the word ऋषयः (*ṛṣayaḥ*) seers he says गंतारः । (*gantāraḥ |*) goers; the meaning is those that are of the nature of motion, that have the nature of always moving. Commenting on this same mantra in the Taittiriya Aranyaka, Sayana says:
+
+<!-- P3505080 -->
+साकंजानानां सहोत्पन्नानामादित्यरश्मीनां मध्ये सप्तथं यः स सप्तमो रश्मिः (*sākañjānānāṃ sahotpannānāmādityaraśmīnāṃ madhye saptathaṃ yaḥ sa saptamo raśmiḥ*) Among the rays of the sun born together, the seventh is the seventh ray; "सूर्यो मरीचिमादत्ते (*sūryo marīcimādatte*) the sun takes the ray," इति पूर्वत्रोक्तस्तं सप्तमं रश्मिं एकजमाहुरितर- रश्मिभ्यः पूर्वमेक एवोत्पन्न इत्यभिज्ञाः कथयंति । (*iti pūrvatroktastaṃ saptamaṃ raśmiṃ ekajamāhuritara- raśmibhyaḥ pūrvameka evotpanna ityabhijñāḥ kathayanti |*) as stated before; that seventh ray they call the one-born; the knowers say that it alone was produced before the other rays.
+
+<!-- P3505081 -->
+(Tai. A. Sa. Bha. 1-3)
+
+<!-- P3505082 -->
+The knowers also say that, among the rays born together from the sun, the seventh was born before all. Bhatta Bhaskara too states the same view when commenting on this mantra. Explaining the word one-born, he says एकत्वेन प्रधानत्वेन जातं सर्वसारभूतं आहुः मंत्रदृशः । (*ekatvena pradhānatvena jātaṃ sarvasārabhūtaṃ āhuḥ mantradṛśaḥ |*) the seers of the mantras say that it is born as one, as the chief, the essence of all. He explains that this ray, which is the essence of all the other rays, was produced first of all. Both commentators, in order to show proper support for these views, quote from the preceding anuvaka of this mantra,
+
+<!-- P3505083 -->
+एत्वैरादित्यमंडलं । (*etvairādityamaṇḍalaṃ |*) By these the disc of the sun. सर्वैरेव विधास्यते । (*sarvaireva vidhāsyate |*) It will be arranged by all. सूर्यो मरीचिमावत्ते सर्वस्माद्भुव नादधि (*sūryo marīcimāvatte sarvasmādbhuva nādadhi*) The sun takes the ray from the whole world. तस्याः पाकविशेषः । (*tasyāḥ pākaviśeṣaḥ |*) Its special ripening. स्मृतं कालविशेषणं । (*smṛtaṃ kālaviśeṣaṇaṃ |*) It is remembered as a specification of time. नदीव प्रभवात्काचित् । (*nadīva prabhavātkācit |*) Like a river from its source, आक्षय्यात्स्यंदते यथा । (*ākṣayyātsyandate yathā |*) as it flows from an inexhaustible one.
+
+<!-- P3505084 -->
+(Tai. A. 1-2-1)
+
+<!-- P3505085 -->
+Having quoted the sentence that the sun takes up this ray, which is the essence of all, and by it bestows vigour and the like on all created beings, they say that in the mantra under discussion (of the Aranyaka) the word एकजं (*ekajaṃ*) one-born points to the ray. Afterwards, for the sentence षडुद्यमा ऋषयो देवजा इति । (*ṣaḍudyamā ṛṣayo devajā iti |*) the six pairs are seers, born of the gods (in the Rigveda Samhita the reading is षडिद्यमा (*ṣaḍidyamā*)), it is stated that षडश्रयः सप्तमरश्मेः उपसर्जनभूताः (*ṣaḍaśrayaḥ saptamaraśmeḥ upasarjanabhūtāḥ*) the six are dependent on the seventh ray and subordinate; the purport is that the other six rays are helpers of this seventh ray, which is the chief one, and are ready for its work; and ते तु षण्णां ऋतूनां प्रवर्तकाः । (*te tu ṣaṇṇāṃ ṛtūnāṃ pravartakāḥ |*) they are the originators of the six seasons; that is, these six rays are the causes of the six seasons. In the verse under discussion, explaining षडिद्यमा देवजाः (*ṣaḍidyamā devajāḥ*) the six pairs born of the gods, Sayana says इचब्दः एवकारार्थ । (*icabdaḥ evakārārtha |*) the word here has the sense of only; षडेव ऋतवः मास द्वयरूपाः । (*ṣaḍeva ṛtavaḥ māsa dvayarūpāḥ |*) only six seasons, in the form of two months each; देवादादित्याज्जाताः । (*devādādityājjātāḥ |*) born of the god, the sun. He has stated that the purport is that these six seasons, born of the sun, consist of pairs of months, and that the seventh season is not so. For the latter half, the same kind of meaning is given in both places. The purport is that the six seasons produced by these six rays, appearing in their own fixed places, become helpers of the activity of the world according to the command of the sun, who presides over them.
+
+<!-- P3505086 -->
+रूपशः विकृतानि—रूपभेदेन विविधाकृतियुक्तानि । (*rūpaśaḥ vikṛtāni—rūpabhedena vividhākṛtiyuktāni |*) Changed in form: furnished with various shapes by difference of form. The meaning is that they have different forms. Sayana has quoted a sentence stating that because of these differences of form, gifts and the like suited to each season should be made, as is stated in the Taittiriya Samhita in this way.
+
+<!-- P3505087 -->
+सरसमहवसंताय ध्रायुच्छद्यवं ग्रीष्माय । (*sarasamahavasantāya dhrāyucchadyavaṃ grīṣmāya |*) To spring, ... **NOTE**; to summer, barley.
+
+<!-- P3505088 -->
+(Tai. Sam. 7-2-10-1, 2)
+
+<!-- P3505089 -->
+In this passage the gifts of grain and the like suited to each season are indicated, and the differences in the forms of the seasons are shown. The six seasons, which have such various forms, also stand in aid of their presiding one, who regulates the world,
+
+<!-- P3505090 -->
+and give help in his duties, suited to their own nature; this is conveyed by the description "they tremble for the one who stands".
+
+<!-- P3505091 -->
+रेजंते—चलंति । (*rejante—calanti |*) They tremble: they move. जगद्व्यवहाराय पुनःपुनरावर्तंते (*jagadvyavahārāya punaḥpunarāvartante*) they revolve again and again for the activity of the world; this is the meaning.
+
+<!-- P3505092 -->
+स्त्रियः सतीस्ता उ मे पुंस आहुः पश्यदक्षण्वान्न वि चेतदंधः । (*striyaḥ satīstā u me puṃsa āhuḥ paśyadakṣaṇvānna vi cetadandhaḥ |*) They tell me that these, though women, are males; one who has eyes sees; the blind does not perceive. कविर्यः पुत्रः स ईमा चिकेत यस्ता विजानात्स पितुष्पितासत् ॥ (*kaviryaḥ putraḥ sa īmā ciketa yastā vijānātsa pituṣpitāsat ‖*) The wise one who is a son has understood these; he who knows them would be the father of his father. (16)
+
+<!-- P3505093 -->
+These rays that belong to me, although they are in the form of women because of holding water as a womb, are called by the designation males because they sprinkle water in the form of rain. Only a great soul endowed with the sight of knowledge understands this hidden secret. One who is like a blind man, without that sight of knowledge, cannot understand it. He who is a wise son understands this secret. He who understands all of them together with the special knowledge of each thing is himself the sun, the father even of the rays that protect the world.
+
+<!-- P3505094 -->
+Sayana has given two kinds of meaning to this mantra, saying that both meanings, the one relating to the deities and the one relating to the self, are contained in it. First, explaining the worldly meaning, he has explained the physical nature of the rays.
+
+<!-- P3505095 -->
+शीर्ष्णः क्षीरं दुह्रते गावो अस्य वब्रिं वसाना उदकं पदापुः । (*śīrṣṇaḥ kṣīraṃ duhrate gāvo asya vabriṃ vasānā udakaṃ padāpuḥ |*) His cows milk the milk from the head; clothed in a covering, they have reached the water with their foot. (Rigveda Samhita 1-164-2)
+
+**Progress note:** Done through PDF page 867
