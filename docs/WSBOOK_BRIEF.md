@@ -1,3 +1,7 @@
+# CHANGE OF DIRECTION (user, Dec 7 2026): no new English of the bhāṣya
+
+No new English is made of Sāyaṇa's Sanskrit; no drafter or second reader is started. What exists in `sayana_book/en/` (Maṇḍala 1, Sūktas 1–191 as far as written, Maṇḍala 2, Sūktas 1–18; second readings through 2.17) is kept as a second layer. The book now takes **the volume's own Gist of the bhāṣya** (`python3 tools/rv/wsbook.py gists VOL` → `sayana_book/gist/volVOL.jsonl`, selected lines, never rewritten) and prints it under the units of its Ṛk. `python3 tools/rv/wsbook.py build VOL [--gist on|off] [--english on|off]` switches either layer on or off (both on by default); the Sanskrit, the transliteration and the index are always printed. The rest of this brief applies to the existing English only.
+
 # Brief: English of Sāyaṇa's bhāṣya from the Wikisource text (Vol 11 experiment, Nov 21 2026)
 
 Read `tools/rv/BHASHYA_BRIEF.md` rules 1, 2, 4, 5, 6 and 8 (everything in Sāyaṇa's order and nothing added or shifted; Sanskrit copied in `⟦ ⟧`, never typed; references copied; no Roman-letter Sanskrit in brackets; plain exact English). They apply unchanged. Only what differs is here.
@@ -24,3 +28,12 @@ Read `tools/rv/BHASHYA_BRIEF.md` rules 1, 2, 4, 5, 6 and 8 (everything in Sāya�
 - **Rule parentheses are the main source of added words** (13 of 26 changes in 1.23). When you put a rendering of a quoted rule in parentheses, use only the words of the rule as the unit gives them: no "suffix", "ending", "vowel-initial", "possessive", "feminine" or "augment" that the rule does not contain; no invented word-division of a truncated rule; no "would otherwise be pointless". If you cannot render it from its own words, give its reference and say only what Sāyaṇa says it does.
 - **Do not substitute a near-synonym for the unit's word** ("rivers" for "waters", "hidden place" for "like a cave", "contain milk" for "endowed with payas").
 
+
+
+## Gist for Volumes 2–10 (Dec 8 2026)
+Read from the review PDFs (`volN/review/volN_full_Eng.pdf`, on `main`): `python3 tools/rv/wsbook.py gists N path/to/volN_full_Eng.pdf` writes `sayana_book/gist/volN.jsonl`. Only Ṛks that have a `Gist of the Bhāṣya` heading get a gist (about 70–90 % of the Ṛks; none for Vol 1, skipped by the user). Not yet wired into `build` (the older volumes' English files lack the headings `build` reads). Known: the review PDF's running heads for some sūktas of Vol 6 are wrong (70–72, 75, 79 read as 20, 21, 22, 25, 29); the extractor does not use them.
+
+## Gist-only books (Dec 8 2026)
+`python3 tools/rv/wsbook.py build N --english off` now works for every volume that has `sayana_book/gist/volN.jsonl`, also those without a labelled volume text (2–10, 22–30): the sūktas are those between the first and last sūkta with a gist, the volume page shows `?`. Output: `volN/Rigveda_Samhita_VolN_Sayana_Bhashya.md` if the volume folder exists, else `sayana_book/book/`. Built so far (gist only): Vols 2–10, 12–21 (13, 15 from the PDF gist), 22–30; Vol 11 (with English) unchanged. Vol 22's 10 gist records filed under 2.38 are left out of its book (another session owns Vol 22's numbering).
+
+**All books and their review lists live in `sayana_book/book/` (user, Dec 9 2026):** `Rigveda_Samhita_VolN_Sayana_Bhashya.md`, with `review_vN/ws_structure.tsv` and (English on) `ws_notes.tsv`. Nothing is written into `volN/` any more.
