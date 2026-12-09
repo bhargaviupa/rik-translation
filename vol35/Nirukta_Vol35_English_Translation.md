@@ -16336,4 +16336,149 @@ Thus the numbers of their syllables are given, and it is stated that the Gayatri
 <!-- P3505374 -->
 जगता सिंधुं दिव्यस्तभायद्र्रथंतरे सूर्यं पर्यपश्यत् (*jagatā sindhuṃ divyastabhāyadrrathantare sūryaṃ paryapaśyat*) with the Jagat he held the river in heaven; in the Rathantara he beheld the sun; गायत्रस्य समिधस्तिस्र आहुस्ततो मह्ना प्र रिरिचे महित्वा (*gāyatrasya samidhastisra āhustato mahnā pra ririce mahitvā*) they say the Gayatra has three kindling-sticks; therefore it surpassed in greatness and splendour. (25)
 
-**Progress note:** Done through PDF page 913
+<!-- done W0181 (PDF pp. 913-918) -->
+<!-- P3505375 -->
+By the Sama born of the Jagati metre, Brahma established the flowing Aditya in the heavenly world. In the Sama called Rathantara he looked upon the Sun. The divisions born of the Gayatri metre are said to have three numbers. The other Samas born of them also grow through strength.
+
+<!-- P3505376 -->
+जगता (*jagatā*) by the Jagat: जगतीच्छंदस्कायां ऋचि उत्पन्नं साम जगत् (*jagatīcchandaskāyāṃ ṛci utpannaṃ sāma jagat*) the Sama born in a Rik of the Jagati metre is the Jagat. The Sama born of a Rik of the Jagati metre is named Jagat, and "by the Jagat" means by that Sama of the form of the Jagat. This Sama is called the Riksama. Describing the order of its creation, the Shatapatha Brahmana says: तस्य चक्षुर्वैश्वव्यचसमिति (*tasya cakṣurvaiśvavyacasamiti*) his eye was the Vaishvavyachasa; चक्षुस्तस्माद्रूपादादित्यान्निरमिमीत वर्षाश्चाक्षुष्य इति वर्षा ऋतुं चक्षुषो निरमिमीत जगती वार्षीति जगतीं छंदो वर्षाभ्य ऋतोर्निरमिमीत जगत्या ऋक्सममिति जगत्यै छंदस ऋक्समग्ंसाम निर-मिमीतर्क्समाच्छुक्र इत्यृक्समात्साम्नः शुक्रं ग्रहं निरमिमीत शुक्रात्सप्तदश इति शुक्राद्ग्रहात्सप्तदशग्ंस्तोमं (*cakṣustasmādrūpādādityānniramimīta varṣāścākṣuṣya iti varṣā ṛtuṃ cakṣuṣo niramimīta jagatī vārṣīti jagatīṃ chando varṣābhya ṛtorniramimīta jagatyā ṛksamamiti jagatyai chandasa ṛksamagṃsāma nira-mimītarksamācchukra ityṛksamātsāmnaḥ śukraṃ grahaṃ niramimīta śukrātsaptadaśa iti śukrādgrahātsaptadaśagṃstomaṃ*) from that form, the eye, he fashioned the Aditya; the rains belong to the eye, so he fashioned the rainy season from the eye; the Jagati belongs to the rains, so he fashioned the Jagati metre from the rainy season; the Riksama belongs to the Jagati, so he fashioned the Riksama Sama from the Jagati metre; from the Riksama he fashioned the Shukra cup of the Sama; from the Shukra cup he fashioned the Saptadasha stoma, and so on.
+
+<!-- P3505377 -->
+(Sha. Bra. 8-1-2-2)
+
+<!-- P3505378 -->
+From the all-pervading Aditya who is of the form of the eye, Prajapati made the rainy season. It is declared that from this rainy season, by the Riksama, he also made the Shukra cup. The same is stated in the Taittiriya Samhita also.
+
+<!-- P3505379 -->
+प्रजाभ्योऽयं पश्चाद्विश्वव्यचास्तस्य चक्षुर्वैश्वव्यचसं वर्षाणि चाक्षुषाणि जगती वार्षी जगत्या ऋक्समं (*prajābhyo 'yaṃ paścādviśvavyacāstasya cakṣurvaiśvavyacasaṃ varṣāṇi cākṣuṣāṇi jagatī vārṣī jagatyā ṛksamaṃ*) for the creatures, behind, is the all-pervading one; his eye is the Vaishvavyachasa; the rains belong to the eye; the Jagati belongs to the rains; from the Jagati comes the Riksama, and so on.
+
+<!-- P3505380 -->
+(Tai. Sam. 4-4-2-2)
+
+<!-- P3505381 -->
+In this passage the same is stated as above. Here Sayana has explained the word Riksama as a particular Sama. From Sayana's explanation it is understood that a Sama of this kind has the name Jagat. The Rik describes how, by this Sama of the form of the Jagat, Brahma at the time of creation established the Aditya in the heavenly world. Showing the very relation of identity between such a Sama of the Jagat form and the Aditya, Sayana,
+
+<!-- P3505382 -->
+जागतो वा एष य एष तपति (*jāgato vā eṣa ya eṣa tapati*) the one who shines is indeed of the Jagat; इति श्रुतिः (*iti śrutiḥ*) so says the Shruti.
+
+<!-- P3505383 -->
+He has quoted a Shruti sentence which gives the meaning that the Aditya shining in the middle region is connected with the Sama called Jagat. But he has not said what the source of this sentence is.
+
+<!-- P3505384 -->
+सिंधुं दिव्यस्तभायत् (*sindhuṃ divyastabhāyat*) he established the flowing one in the middle region, it is said. Here for the word Sindhu he has shown that the meaning is either a flowing stream of water or the Aditya: स्यंदनशीलमुदकस्य स्यंदकं वा आदित्यं (*syandanaśīlamudakasya syandakaṃ vā ādityaṃ*) that which flows, a flow of water, or the Aditya. In the descriptions of the time of creation in many Shrutis it is said that Brahma established the waters at first in a disordered manner, and likewise that he first established the Aditya in the middle region filled with water. Therefore both kinds of meaning can be given.
+
+<!-- P3505385 -->
+आपो वा इदमासन्सलिलमेव (*āpo vā idamāsansalilameva*) this was indeed waters, only a flood; स प्रजाप्रतिरेकः पुष्करपर्णे समभवत् (*sa prajāpratirekaḥ puṣkaraparṇe samabhavat*) that Prajapati alone came into being on a lotus leaf; तस्यांतर्मनसि कामः समवर्तत (*tasyāntarmanasi kāmaḥ samavartata*) a desire arose in his mind; इदग्ं सृजेयमिति (*idagṃ sṛjeyamiti*) let me create this; ... स इत आदायापः (*sa ita ādāyāpaḥ*) he, taking the waters from here; अंजलिना पुरस्ता-दुपादधात् एवाह्येति (*añjalinā purastā-dupādadhāt evāhyeti*) placed them in front with his joined hands, saying, come; तत आदित्य उदतिष्ठत् (*tata āditya udatiṣṭhat*) from that the Aditya rose up.
+
+<!-- P3505386 -->
+(Tai. A. 1-23-1)
+
+<!-- P3505387 -->
+In these sentences it is described that after Prajapati had placed the waters in stillness, the Aditya was born from them and was made to stand in the middle region. The same idea
+
+<!-- P3505388 -->
+आपो वा इदमग्रे सलिलमासीत् (*āpo vā idamagre salilamāsīt*) in the beginning this was indeed waters, a flood; तेन प्रजापतिरश्राम्यत् (*tena prajāpatiraśrāmyat*) with it Prajapati toiled.
+
+<!-- P3505389 -->
+(Tai Bra. 1-1-3-5)
+
+<!-- P3505390 -->
+is described also in this Brahmana sentence and others like it. Praising the sustaining power of Prajapati, in the Rik Samhita also:
+
+<!-- P3505391 -->
+दिवो धर्ता भुवनस्य प्रजापतिः विशंगं द्रापिं प्रति मुंचते कविः (*divo dhartā bhuvanasya prajāpatiḥ viśaṅgaṃ drāpiṃ prati muñcate kaviḥ*) the supporter of heaven, Prajapati, lord of the world, the sage puts on his bright mantle; विचक्षणः प्रथयन्नापृणन्नुर्वजीजनत्सविता सम्नमुक्थ्यं (*vicakṣaṇaḥ prathayannāpṛṇannurvajījanatsavitā samnamukthyaṃ*) the far-seeing Savitar, spreading out and filling, brought forth the wide world and the praiseworthy song.
+
+<!-- P3505392 -->
+(Rigveda Samhita 4-53-2)
+
+<!-- P3505393 -->
+It is said that besides establishing the Sun and others in the heavenly world, Prajapati is also the supporter of all the worlds. Here Sayana has explained the word Prajapati as प्रजानां प्रकाशवृष्ट्यादिन पालयिता (*prajānāṃ prakāśavṛṣṭyādina pālayitā*) the protector of creatures by light, rain and the like. It is understood that he holds the waters of rain and the like under his rule and distributes them, and that he establishes the luminous orbs such as the Aditya in the middle region and distributes light to the world. Therefore in the present Rik, for the words सिंधुं दिव्यस्तभायत् (*sindhuṃ divyastabhāyat*) he established the flowing one in the middle region, the meaning that at the time of creation he established the waters in an orderly manner can also be given.
+
+<!-- P3505394 -->
+रथंतरे सूर्यं पर्यपश्यत् (*rathantare sūryaṃ paryapaśyat*) in the Rathantara he beheld the Sun: having explained that Prajapati looked upon the Aditya fixed in the Sama called Rathantara,
+
+<!-- P3505395 -->
+अभि त्वा शूर नोनुवोदुग्धा इव धेनवः (*abhi tvā śūra nonuvodugdhā iva dhenavaḥ*) O hero, we sing to you like milch cows; ईशानमस्य जगतः स्वर्दृशमीशानमिंद्र तस्थुषः (*īśānamasya jagataḥ svardṛśamīśānamindra tasthuṣaḥ*) O Indra, lord of this moving world, seer of heaven, lord of what stands still.
+
+<!-- P3505396 -->
+(Rigveda Samhita 7-32-22)
+
+<!-- P3505397 -->
+Having quoted this Rik, he has supported the meaning he gave here by explaining the word स्वर्दृशं (*svardṛśaṃ*) seer of heaven found there as सूर्यप्रतिपादकशब्ददर्शनात् (*sūryapratipādakaśabdadarśanāt*) from seeing a word that denotes the Sun, that is, from the sight of a word denoting the Sun. But the word स्वर्दृशं (*svardṛśaṃ*) is an epithet of Indra. For this the meaning सर्वदृशं (*sarvadṛśaṃ*) all-seeing is given, Indra who sees everything (it may also be said, the all-knowing Indra). What kind of similarity can be claimed between the meaning of the present Rik and this example cannot be understood from a merely gross view. But continuing the same explanation,
+
+<!-- P3505398 -->
+ईशानमस्य जगतः स्वर्दृशमित्यसौ वाव स्वर्दृक् तेन सूर्यं नातिशंसति (*īśānamasya jagataḥ svardṛśamityasau vāva svardṛk tena sūryaṃ nātiśaṃsati*) lord of this world, seer of heaven; that one is indeed the seer of heaven; by it he does not pass beyond the Sun.
+
+<!-- P3505399 -->
+(Ai. Bra. 4-10)
+
+<!-- P3505400 -->
+Having quoted this sentence, he has shown that in it the meaning is directed to the Sun and that a relation exists between the Rathantara Sama and the Sun; in the same way, in the present Rik also, showing the relation between the Rathantara Sama and the Aditya, he states that the Rik describes the vision of the Aditya had by Prajapati. In the same passage of the Aitareya Brahmana
+
+<!-- P3505401 -->
+अभि त्वा शूर नोनुम इति राथंतरीं योनिं शंसति राथंतरेण वै संधिनाश्वि- नायु स्तुवते तद्यद्रांथंतरीं योनिं शंसति रथंतरस्यैव सयोनित्वाय (*abhi tvā śūra nonuma iti rāthantarīṃ yoniṃ śaṃsati rāthantareṇa vai sandhināśvi- nāyu stuvate tadyadrānthantarīṃ yoniṃ śaṃsati rathantarasyaiva sayonitvāya*) with the words, O hero, we sing to you, he recites the Rathantara womb; by the Rathantara, at the joining of night and day, they praise at the Ashvina rite; so that he recites the Rathantara womb is only for the Rathantara to have the same womb. (Ai. Bra. 4-10)
+
+<!-- P3505402 -->
+the hidden meaning of the Rik quoted above in the Rik Samhita, अभि त्वा शूर (*abhi tvā śūra*) O hero, to you (7-32-22), is explained. This mantra is the womb of the Rathantara Sama. This womb is the means of seeing the Aditya. It is explained that the same meaning is conveyed also by the mantra portion रथंतरे सूर्यं पर्यपश्यत् (*rathantare sūryaṃ paryapaśyat*) in the Rathantara he beheld the Sun.
+
+<!-- P3505403 -->
+रथंतरे प्रस्तूयमाने संमीलयेत् स्वदृशं प्रति वीक्षेत (*rathantare prastūyamāne saṃmīlayet svadṛśaṃ prati vīkṣeta*) when the Rathantara is being sung, one should close the eyes and look toward the seer of heaven. (Ta. Bra. 7-7-15)
+
+<!-- P3505404 -->
+In sentences of this kind also this matter is set forth.
+
+<!-- P3505405 -->
+गायत्रस्य समिधः तिस्रः (*gāyatrasya samidhaḥ tisraḥ*) the Gayatra has three kindling-sticks: गायत्र्यामुत्पन्नस्य साम्नः तिस्रः विभक्तीः (*gāyatryāmutpannasya sāmnaḥ tisraḥ vibhaktīḥ*) three divisions of the Sama born in the Gayatri; पादत्रय- माहुः (*pādatraya- māhuḥ*) they say it has three feet. It is known that the Sama born of the Gayatri has three feet. Yet it is understood that there is another, secret meaning there also.
+
+<!-- P3505406 -->
+गायत्रीमनुवाक्यामन्वाह (*gāyatrīmanuvākyāmanvāha*) he recites the Gayatri as the invitatory verse; त्रिपदा वै गायत्री त्रय इमे लोका इमानेवै- तेच्छ्लोकान्देवाः प्रत्यैष्ठापयेन् (*tripadā vai gāyatrī traya ime lokā imānevai- tecchlokāndevāḥ pratyaiṣṭhāpayen*) the Gayatri has three feet, and these worlds are three; the gods thereby established these very worlds. (Sha. Bra. 11-2-2-1)
+
+<!-- P3505407 -->
+The feet of the Gayatri are three in number. The well-known worlds are also three in number. Thereby the gods established these three worlds.
+
+<!-- P3505408 -->
+गायत्र्यै गायत्रमिति गायत्र्यै छंदसो गायत्रग्ं साम निरमिमीत (*gāyatryai gāyatramiti gāyatryai chandaso gāyatragṃ sāma niramimīta*) the Gayatra from the Gayatri: from the Gayatri metre he fashioned the Gayatra Sama. (Sha. Bra. 8-1-1-5)
+
+<!-- P3505409 -->
+Since there is a description that from this Gayatri, which consists of three feet, he composed the Gayatra Sama, and so on, one meaning can be given here, गायत्र्यामुत्पन्नस्य साम्नः तिस्रः विभक्तीः (*gāyatryāmutpannasya sāmnaḥ tisraḥ vibhaktīḥ*) three divisions of the Sama born in the Gayatri; or another meaning can be given, तिस्र ऋच आहुः (*tisra ṛca āhuḥ*) they say three Riks, that is, three Riks.
+
+<!-- P3505410 -->
+ततः मह्ना महित्वा प्ररिरिचे (*tataḥ mahnā mahitvā praririce*) therefore by greatness and splendour it surpassed: बलेन महत्त्वेन अन्यानि सामानि पृथक् निर्मित- वान् (*balena mahattvena anyāni sāmāni pṛthak nirmita- vān*) by strength and greatness he fashioned the other Samas separately. This is one kind of meaning: by its power and by its greatness he fashioned the other Samas, each separately. How is that? Thus,
+
+<!-- P3505411 -->
+गायत्री वा इदं सर्वं भूतं यदिदं किंच वाग्वैगायत्री (*gāyatrī vā idaṃ sarvaṃ bhūtaṃ yadidaṃ kiñca vāgvaigāyatrī*) the Gayatri is all this that exists, whatever there is; speech is indeed the Gayatri. (Chha. U. 2-12-1)
+
+<!-- P3505412 -->
+The Gayatri is the support of all beings, and the Gayatri is also the support of speech. And therefore, गायत्री च्छंदसां माता (*gāyatrī cchandasāṃ mātā*) the Gayatri is the mother of the metres. (Ma. Na. U. 15-1)
+
+<!-- P3505413 -->
+the Gayatri is praised as the mother of all the metres. In the same way,
+
+<!-- P3505414 -->
+अथातः शिरः (*athātaḥ śiraḥ*) now therefore the head; तद्गायित्रीषु भवत्यग्रं वै छंदसां गायत्र्यग्रमंगानां शिरः (*tadgāyitrīṣu bhavatyagraṃ vai chandasāṃ gāyatryagramaṅgānāṃ śiraḥ*) that is found among the Gayatris; the Gayatri is the foremost of the metres, as the head is the foremost of the limbs. (Ai. A. 1-4-1)
+
+<!-- P3505415 -->
+It is stated that, just as the head is chief among all the limbs of the body, the Gayatri is chief among all the metres, and that afterwards the other metres were formed upon its basis. That, just as the Gayatra Sama was made from the Gayatri metre, different Samas were made also from the remaining metres, is stated in the Taittiriya Samhita in this way.
+
+<!-- P3505416 -->
+अयं पुरो भुवस्तस्यै प्राणो भौवायनो वसंतः प्राणायनो गायत्री वासंती गायत्रिय्यै गायत्रं (*ayaṃ puro bhuvastasyai prāṇo bhauvāyano vasantaḥ prāṇāyano gāyatrī vāsantī gāyatriyyai gāyatraṃ*) this in front is Bhuva; his breath is the Bhauvayana; spring is the Pranayana; the Gayatri belongs to spring; from the Gayatri comes the Gayatra, and so on.
+
+<!-- P3505417 -->
+अयं दक्षिणा विश्वकर्मा तस्य मनो वैश्वकर्मणं ग्रीष्मो (*ayaṃ dakṣiṇā viśvakarmā tasya mano vaiśvakarmaṇaṃ grīṣmo*) this on the right is Vishvakarman; his mind is the Vaishvakarmana; summer is the mental one; the Trishtup belongs to summer; त्रिष्टुभ ऐडं (*triṣṭubha aiḍaṃ*) from the Trishtup comes the Aida, and so on.
+
+<!-- P3505418 -->
+अयं शश्चाद्विश्वव्यचास्तस्य चक्षुर्वैश्वव्यचसं वर्षाणि चक्षुषाणि जगती वार्षी जगत्या ऋक्षमं (*ayaṃ śaścādviśvavyacāstasya cakṣurvaiśvavyacasaṃ varṣāṇi cakṣuṣāṇi jagatī vārṣī jagatyā ṛkṣamaṃ*) this behind is the all-pervading one; his eye is the Vaishvavyachasa; the rains belong to the eye; the Jagati belongs to the rains; from the Jagati comes the Rikshama, and so on.
+
+<!-- P3505419 -->
+इदमुत्तरात्सवस्तस्य श्रोत्रग्ं सौवग्ं शरज्ञ्रोत्र्यनुष्टुप् छारद्यनुष्टुभः स्वारं (*idamuttarātsavastasya śrotragṃ sauvagṃ śarajñrotryanuṣṭup chāradyanuṣṭubhaḥ svāraṃ*) this on the north is Sva; his ear is the Sauva; autumn belongs to the ear; the Anushtup belongs to autumn; from the Anushtup comes the Svara, and so on. (Tai Sam. 4-3-2-1, 2)
+
+<!-- P3505420 -->
+From breath came spring, and from spring the Gayatri and the Gayatra Sama were born. In the same way, from Vishvakarman came the mind, from the mind summer, from summer the Trishtup, and from the Trishtup the Aida Sama. From the all-pervading Prajapati came the eye, from the eye the Jagati, and from the Jagati the Rikshama (the Rikshama Sama). From radiance came the ear, from the ear autumn, from autumn the Anushtup, and from the Anushtup the Svara Sama; thus the origin of the respective Samas is explained. When explaining the word प्र रिरिचे (*pra ririce*) surpassed in the present Rik, Sayana says the same: अन्यानि सामानि (*anyāni sāmāni*) other Samas, he fashioned the remaining Samas each separately. In this too the Gayatri has the greatest importance, and therefore it has the first place. Besides, Sayana has considered that another meaning is possible for मह्ना महित्वा प्र रिरिचे (*mahnā mahitvā pra ririce*) by greatness and splendour it surpassed. How is that? यद्वा (*yadvā*) or else; गायत्रशब्दश्छंदोवाची (*gāyatraśabdaśchandovācī*) the word Gayatra denotes a metre; तस्य तिस्रो मूर्तीः आहुः क्रमेण अष्टाद- दक्षरैकाद शाक्षरैर्गायत्री त्रिष्टुप् जगत्यात्मिकाः (*tasya tisro mūrtīḥ āhuḥ krameṇa aṣṭāda- dakṣaraikāda śākṣarairgāyatrī triṣṭup jagatyātmikāḥ*) they say it has three forms, in order of eight, eleven and twelve syllables, consisting of the Gayatri, the Trishtup and the Jagati; यस्मादेवं ततस्तस्माद्गा- यत्री छंदसां कनिष्ठा सती मह्ना बलेन माहत्त्वेनप्र रिरिचे सर्वाणि च्छंदां स्यतिक्रामति येनैव बलेन सोममाहृतवती तादृशेनैव भवति (*yasmādevaṃ tatastasmādgā- yatrī chandasāṃ kaniṣṭhā satī mahnā balena māhattvenapra ririce sarvāṇi cchandāṃ syatikrāmati yenaiva balena somamāhṛtavatī tādṛśenaiva bhavati*) since it is so, therefore the Gayatri, though the smallest of the metres, surpasses by strength and greatness, it exceeds all the metres, and it is of the same kind as by the strength by which it brought the Soma.
+
+<!-- P3505421 -->
+The three forms Gayatri, Trishtup and Jagati are indicated here by the word Gayatra. Of these the Gayatri has eight syllables, the Trishtup has eleven syllables (11) and the Jagati has twelve syllables (12). Therefore the Gayatri is the smallest of all the metres. Yet the Gayatri, by its power and greatness, has accomplished a great deed that could not be done by the Trishtup and the Jagati metres, which are larger than it. For that very reason Sayana explains that there is a description suggesting a story occasion, that it brought the Soma, which the other metres had failed to bring. This story is described in the Aitareya Brahmana in this way.
+
+<!-- P3505422 -->
+सोमो वै राजाऽमुष्मिंल्लोके आसीत्तं देवाश्च ऋषयश्चाभ्यध्यायन्कथमयु- मस्मात्सोमो राजागच्छेदिति तेऽब्रुवंश्छंदांसि यूयं न इमं सोमं राजानमाहरतेति तथेति ते सुपर्णा भूत्वोदपतंस्ते यत्सुपर्णा भूत्वोद- पतंस्तदेतत्सौपर्णमित्याख्यानविद आचक्षते (*somo vai rājā 'muṣmiṃlloke āsīttaṃ devāśca ṛṣayaścābhyadhyāyankathamayu- masmātsomo rājāgacchediti te 'bruvaṃśchandāṃsi yūyaṃ na imaṃ somaṃ rājānamāharateti tatheti te suparṇā bhūtvodapataṃste yatsuparṇā bhūtvoda- pataṃstadetatsauparṇamityākhyānavida ācakṣate*) King Soma was in that world; the gods and the seers longed for him, saying, how might King Soma come to us from there; they said to the metres, bring us this King Soma; they said, so be it, and became eagles and flew up; and because they flew up as eagles, those who know the story call this the Sauparna. (Ai. Bra. 3-25)
+
+**Progress note:** Done through PDF page 918
