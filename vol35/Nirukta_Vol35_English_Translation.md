@@ -12879,4 +12879,188 @@ Bhuh, bhuvah, suvah are the three utterances. Of them the fourth, the great utte
 <!-- P3504233 -->
 Bhuh is Agni; Bhuvah is Vayu; Suvah is the sun; Mahah is the moon; by the moon indeed all the lights are extended. (Here the utterances reflect the truth of the deities of the three worlds, Agni, Vayu and the sun).
 
-**Progress note:** Done through PDF page 750
+<!-- done W0147 (PDF pp. 751-756) -->
+<!-- P3504234 -->
+Bhuh is the Riks; Bhuvah is the Samans; Suvah is the Yajus verses; Mahah is Brahman; by Brahman everything becomes great. (Thus it is declared here that the utterances are the essence of all the Vedas.)
+
+<!-- P3504235 -->
+Bhuh is the prana breath; Bhuvah is the apana breath; Suvah is the vyana breath. Mahah is food; by food all the breaths become great. (Thus the utterances that reflect the principle of life-breath are praised by these sentences.)
+
+<!-- P3504236 -->
+The utterances are thus famed as being of four kinds: four and four are the utterances. The relation of these four is a relation of the nature of limb and whole.
+
+<!-- P3504237 -->
+भूर्भुवःसुवःस्वरूपा महः इत्येतस्य व्याहृत्यात्मनो ब्रह्मणः अंगान्यन्या देवता इत्युक्तं । (*bhūrbhuvaḥsuvaḥsvarūpā mahaḥ ityetasya vyāhṛtyātmano brahmaṇaḥ aṅgānyanyā devatā ityuktaṃ |*) It has been said that the other deities, of the form of Bhuh, Bhuvah and Suvah, are the limbs of this Brahman called Mahah, whose self is the utterance. यस्य ता अंगभूताः तस्य एतस्य ब्रह्मणः साक्षात् उपलब्ध्यर्थं उपासनार्थं च हृदयोकाशः स्थानमुच्यते (*yasya tā aṅgabhūtāḥ tasya etasya brahmaṇaḥ sākṣāt upalabdhyarthaṃ upāsanārthaṃ ca hṛdayokāśaḥ sthānamucyate*) Of this Brahman, whose limbs they are, the space of the heart is said to be the place, for direct realization and for worship.
+
+<!-- P3504238 -->
+(Shankara's commentary)
+
+<!-- P3504239 -->
+All the deities designated by the three utterances Bhuh, Bhuvah and Suvah are limbs of the Brahman called Mahah, which is of the form of an utterance. The space of the heart is the place of this Brahman.
+
+<!-- P3504240 -->
+स य एषोंतहृदय आकाशः (*sa ya eṣontahṛdaya ākāśaḥ*) That which is this space within the heart: तस्मिन्नयं पुरुषो मनोमयः (*tasminnayaṃ puruṣo manomayaḥ*) in it is this person made of mind. यत्रासौ केशांतो विवर्तते । (*yatrāsau keśānto vivartate |*) Where this end of the hair turns. व्यपोह्य शीर्षकपाले । (*vyapohya śīrṣakapāle |*) Having divided the skull. भूरित्यग्नौ प्रतितिष्ठति । (*bhūrityagnau pratitiṣṭhati |*) As Bhuh he rests in Agni. भुव इति वायौ । (*bhuva iti vāyau |*) As Bhuvah, in Vayu. सुवरित्यादित्ये । (*suvarityāditye |*) As Suvah, in the sun. मह इति ब्रह्मणि । (*maha iti brahmaṇi |*) As Mahah, in Brahman. आप्नोति स्वाराज्यं (*āpnoti svārājyaṃ*) He attains self-rule.
+
+<!-- P3504241 -->
+(Tai. U. 1-6)
+
+<!-- P3504242 -->
+In this description the way is told to attain the lordly form of Indra, who is realized in the space of the heart and is the very form of the worshipper. **NOTE** The worshipper, having worshipped the self made of mind through the Sushumna channel, goes out by the crown of the head and rests in Agni, who is the presiding one of this world, who is of the form of the utterance Bhuh and is a limb of the great Brahman. In the same way he rests in Vayu, who is of the form of the second utterance Bhuvah, and then in the sun, who is of the form of the third utterance Suvah. Then he rests in the Supreme Brahman, who is the whole of all and is called Mahah; that is, being in all of them in the state of the self and becoming Brahman itself, he obtains self-rule, that is, the form of the self-ruler. This is the very thing described as, "सत्यात्म प्राणारामं मन आनंदं । (*satyātma prāṇārāmaṃ mana ānandaṃ |*) Having truth as its self, delighting in the life-breath, mind as its bliss, शांतिसमृद्धममृतं (*śāntisamṛddhamamṛtaṃ*) abounding in peace, immortal", and so on.
+
+<!-- P3504243 -->
+In the Chandogya Upanishad it is said that the Pranava arose from the utterances, that all the worlds arose from the Pranava, and that the Pranava is itself all the worlds.
+
+<!-- P3504244 -->
+प्रजापतिर्लोकानभ्यतपत्तेभ्योऽभितप्तेभ्यस्त्रयी विद्या संप्रास्रवत्तामभ्यतपत्तस्या अभितप्ताया एतान्यक्षराणि संप्रास्रवंत भूर्भुवःस्वरिति (*prajāpatirlokānabhyatapattebhyo 'bhitaptebhyastrayī vidyā samprāsravattāmabhyatapattasyā abhitaptāyā etānyakṣarāṇi samprāsravanta bhūrbhuvaḥsvariti*) Prajapati heated the worlds; from the worlds thus heated the threefold knowledge flowed forth; he heated it, and from it thus heated these syllables flowed forth: Bhuh, Bhuvah, Svah.
+
+<!-- P3504245 -->
+(Chha. U. 2-23-1)
+
+<!-- P3504246 -->
+Prajapati caused all the worlds to be heated. From those worlds, ripened by being so made, the Veda of threefold nature arose. When he caused the threefold Veda to be heated, from those ripened the utterances Bhuh, Bhuvah and Svah arose.
+
+<!-- P3504247 -->
+तान्यभ्यतपत्तेभ्योऽभितप्तेभ्य ओंकारः संप्रास्रवत्तद्यथा शंकुना सर्वाणि पर्णानि संतृण्णान्येवमोंकारेण सर्वा वाक्संतृण्णोंकार एवेदं सर्वमोंकार एवेदं सर्वं (*tānyabhyatapattebhyo 'bhitaptebhya oṅkāraḥ samprāsravattadyathā śaṅkunā sarvāṇi parṇāni santṛṇṇānyevamoṅkāreṇa sarvā vāksantṛṇṇoṅkāra evedaṃ sarvamoṅkāra evedaṃ sarvaṃ*) He heated them, and from them thus heated the Omkara flowed forth. As all leaves are held together by a spike, so all speech is held together by the Omkara. The Omkara is all this; the Omkara is all this.
+
+<!-- P3504248 -->
+(Chha. U. 2-23-2)
+
+<!-- P3504249 -->
+When the utterances were caused to be heated, the Pranava in the form of the Omkara arose from them. Just as all the leaves are joined together on the support of a single spike, so all kinds of speech are joined together on the support of this Pranava. Om itself is all the worlds. These utterances are the worlds, earth and the rest, and the deities, Agni and the rest. These are the protectors of the worlds.
+
+<!-- P3504250 -->
+अथ यदवोचं भूः प्रपद्य इति पृथिवीं प्रपद्येऽंतरिक्षं प्रपद्ये दिवं प्रपद्य इत्येव तदवोचं (*atha yadavocaṃ bhūḥ prapadya iti pṛthivīṃ prapadye 'ntarikṣaṃ prapadye divaṃ prapadya ityeva tadavocaṃ*) Now, when I said "I take refuge in Bhuh", I said thereby: I take refuge in the earth, I take refuge in the atmosphere, I take refuge in the sky.
+
+<!-- P3504251 -->
+Having obtained the protection of the utterance Bhuh means that the protection of the three worlds, earth, atmosphere and heaven, has also been obtained.
+
+<!-- P3504252 -->
+अथ यदवोचं भुवः प्रपद्य इत्यग्निं प्रपद्ये वायुं प्रपद्य आदित्यं प्रपद्य इत्येव तदवोचं (*atha yadavocaṃ bhuvaḥ prapadya ityagniṃ prapadye vāyuṃ prapadya ādityaṃ prapadya ityeva tadavocaṃ*) Now, when I said "I take refuge in Bhuvah", I said thereby: I take refuge in Agni, I take refuge in Vayu, I take refuge in the sun.
+
+<!-- P3504253 -->
+Having obtained the protection of the utterance Bhuvah means that the protection of all these deities, Agni, Vayu and the sun, has been obtained.
+
+<!-- P3504254 -->
+अथ यदवोचं स्वः प्रपद्य इत्यृग्वेदं प्रपद्ये यजुर्वेदं प्रपद्ये सामवेदं प्रपद्य इत्येव तदवोचं तदवोचं (*atha yadavocaṃ svaḥ prapadya ityṛgvedaṃ prapadye yajurvedaṃ prapadye sāmavedaṃ prapadya ityeva tadavocaṃ tadavocaṃ*) Now, when I said "I take refuge in Svah", I said thereby: I take refuge in the Rigveda, I take refuge in the Yajurveda, I take refuge in the Samaveda; so I said it, so I said it.
+
+<!-- P3504255 -->
+Having obtained the protection of the utterance Svah means that the protection of all the Shrutis, the Rigveda, Yajurveda and Samaveda, has been obtained.
+
+<!-- P3504256 -->
+Since the greatness of the three utterances and of the Pranava is described in many Shruti sentences, Sayana has explained it: सप्रणवासु व्याहृतिषु सर्वा वाक् परिमितेति केचन वेदवादिनो वदंति (*sapraṇavāsu vyāhṛtiṣu sarvā vāk parimiteti kecana vedavādino vadanti*) in the utterances together with the Pranava all speech is measured: so some Vedic teachers say. The author of the Nirukta has told us that this is one among the many explanations that can be given of the four words. Secondly,
+
+<!-- P3504257 -->
+(2) नामाख्याते चोपसर्गनिपाताश्चेति वैयोकरणाः (*nāmākhyāte copasarganipātāśceti vaiyokaraṇāḥ*) Noun and verb, preverb and particle: so say the grammarians. It is the view of the grammarians that the four classes, noun, verb, preverb and particle, are what is indicated by the four words. (Patanjali and others have made the division into words of class, of quality, of action and of substance.) By such authority all worldly and Vedic usage is carried on. These four classes are explained in the Nirukta:
+
+<!-- P3504258 -->
+तद्यान्येतानि चत्वारि पदजातानि नामाख्याते चोपसर्गनिपाताश्च तानीमानि भवंति। (*tadyānyetāni catvāri padajātāni nāmākhyāte copasarganipātāśca tānīmāni bhavanti|*) Of these, the four classes of words are noun and verb, preverb and particle; these are they. तत्रैतन्नामाख्यातयोर्लक्षणं प्रदिशंति भावप्रधानमाख्यातं सत्त्वप्रधानानि नामानि (*tatraitannāmākhyātayorlakṣaṇaṃ pradiśanti bhāvapradhānamākhyātaṃ sattvapradhānāni nāmāni*) Among them they point out the definition of noun and verb: the verb has becoming as its chief thing; nouns have being as their chief thing.
+
+<!-- P3504259 -->
+(Ni. 1-1)
+
+<!-- P3504260 -->
+Among these four kinds, that in which becoming is chief is the verb, and that in which being is chief is the noun; thus their definition is stated in the Nirukta. In the Brihaddevata too,
+
+<!-- P3504261 -->
+शब्देनोच्चरितेनेह येन द्रव्यं प्रतीयते (*śabdenoccariteneha yena dravyaṃ pratīyate*) By the word which, when uttered here, makes a substance understood, तच्चक्षरविधा युक्तं नामेत्याहुर्मनीषिणः (*taccakṣaravidhā yuktaṃ nāmetyāhurmanīṣiṇaḥ*) and which is joined to the sound-forms, the wise call it a noun. अष्टौ यत्र प्रयुज्यंते नानार्थेषु विभक्तयः (*aṣṭau yatra prayujyante nānārtheṣu vibhaktayaḥ*) In which the eight case endings are used in various meanings, तन्नाम कवयः प्राहुर्भेदे वचनलिंगयोः (*tannāma kavayaḥ prāhurbhede vacanaliṅgayoḥ*) that the poets call a noun, in the distinction of number and gender.
+
+<!-- P3504262 -->
+(Bri. De. 14-2, 43)
+
+<!-- P3504263 -->
+The wise speak of that word, by the utterance of which a substance comes into view, by the name noun. The definition of the noun is stated thus: poets speak by the name noun of the word that has endings showing differences of meaning and that shows distinctions of gender and number. **NOTE** Then, telling the nature of the verb,
+
+<!-- P3504264 -->
+क्रियासु बह्वीष्वभिसंश्रितो यः पूर्वापरीभूत इह्येक एव (*kriyāsu bahvīṣvabhisaṃśrito yaḥ pūrvāparībhūta ihyeka eva*) That which is attached to many actions, and which is one and the same, becoming earlier and later, क्रियाभिनिर्वृत्तिवशेन सिद्ध आख्यातशब्देन तमर्थमाहुः (*kriyābhinirvṛttivaśena siddha ākhyātaśabdena tamarthamāhuḥ*) and which is established through the accomplishment of the actions, that meaning they call by the word verb.
+
+<!-- P3504265 -->
+(Bri. De. 1-44)
+
+<!-- P3504266 -->
+The definition of the verb is stated thus: that becoming which is joined with different actions, which changes to its former state and which indicates the growth of the action is called the verb in usage. How many divisions of the verb there are is also explained further on as follows.
+
+<!-- P3504267 -->
+भावप्रधानमाख्यातं षड्विकारा भवंति ते (*bhāvapradhānamākhyātaṃ ṣaḍvikārā bhavanti te*) The verb has becoming as its chief thing; it has six modifications. जन्मास्तित्वं परीणामो वृद्धिर्हानं विनाशनं (*janmāstitvaṃ parīṇāmo vṛddhirhānaṃ vināśanaṃ*) Birth, existence, change, growth, decline and destruction. एतेषामेव षण्णां तु येऽन्ये भावविकारजाः (*eteṣāmeva ṣaṇṇāṃ tu ye 'nye bhāvavikārajāḥ*) And those others that are born of modifications of becoming come from just these six.
+
+<!-- P3504268 -->
+(Bri. De. 2-120, 122)
+
+<!-- P3504269 -->
+In the verb, in which becoming is chief, there are six kinds of becoming: origin, existence, change, growth, decline and destruction. The modifications of the remaining becomings too arise from these roots. The sentence of the Nirukta itself is the basis of this division made in the Brihaddevata. In the Nirukta it is first stated that what has being as its chief thing is the noun and what has becoming as its chief thing is the verb; afterwards the nature of being and of becoming is explained as the description of being and the description of becoming.
+
+<!-- P3504270 -->
+अद इति सत्त्वानामुपदेशः (*ada iti sattvānāmupadeśaḥ*) "Ada", "that", is the pointing out of beings. गौरश्वः पुरुषो हस्तीति (*gauraśvaḥ puruṣo hastīti*) Cow, horse, man, elephant.
+
+<!-- P3504271 -->
+(Ni. 1-2)
+
+<!-- P3504272 -->
+Everything indicated by the word ada is being. "Cow", "horse", "man" and the like. भवतीति भावस्य (*bhavatīti bhāvasya*) Of becoming: "it becomes". आस्ते, शेते, व्रजति, तिष्ठतीति (*āste, śete, vrajati, tiṣṭhatīti*) He sits, he lies, he goes, he stands.
+
+<!-- P3504273 -->
+(Ni. 1-1)
+
+<!-- P3504274 -->
+"He sits", "he lies down", "he goes", "he stands" and the like: what makes known actions of the nature of becoming is becoming. Thus, in stating the definition of noun and verb, the differing opinions on such a division of words are also given.
+
+<!-- P3504275 -->
+इंद्रियनित्यं वचनमौदुंबरायणः तत्र चतुष्ट्वं नोपपद्यते (*indriyanityaṃ vacanamaudumbarāyaṇaḥ tatra catuṣṭvaṃ nopapadyate*) Audumbarayana holds that speech is known only through the sense of hearing; in that case the fourfold division is not tenable.
+
+<!-- P3504276 -->
+(Ni. 1-2)
+
+<!-- P3504277 -->
+It is the view of Audumbarayana that, since speech has only the quality of being perceived by the sense, the four divisions stated above are not correct. The reason he gives for not accepting the division into four words is also discussed by sentences beginning "of those produced at one and the same time". [In the present work that explanation is not set out, because it would be very long.] After the nature of being has been told, the explanation of becoming is shown and its nature and divisions are stated (Ni. 1-2).
+
+<!-- P3504278 -->
+षड्भावविकारा भवंतीति वार्ष्यायणिर्जायतेऽस्ति विपरिणमते वर्धतेऽपक्षीयते विनश्यतीति (*ṣaḍbhāvavikārā bhavantīti vārṣyāyaṇirjāyate 'sti vipariṇamate vardhate 'pakṣīyate vinaśyatīti*) Varshyayani holds that there are six modifications of becoming: it is born, it is, it changes, it grows, it decays, it perishes.
+
+<!-- P3504279 -->
+According to the view of Varshyayani, becomings can be classified into six kinds: birth, existence, change, growth, decay and destruction. Of these, (1) जायत इति पूर्वभावस्यादिमाचष्टे, नापरभावमाचष्टे, न प्रतिषेधति (*jāyata iti pūrvabhāvasyādimācaṣṭe, nāparabhāvamācaṣṭe, na pratiṣedhati*) "it is born" tells the beginning of the former state; it does not tell the latter state, nor does it deny it.
+
+<!-- P3504280 -->
+The becoming in the form of origin shows only the beginning of the former state. But it does not state the condition of the later state, either in the sense of existence or in the sense of denial.
+
+<!-- P3504281 -->
+(2) अस्तीत्युत्पन्नस्य सत्त्वस्यावधारणं (*astītyutpannasya sattvasyāvadhāraṇaṃ*) "It is" is the determination of the being that has been produced.
+
+<!-- P3504282 -->
+The action "it is" states the condition of the being that has been produced.
+
+<!-- P3504283 -->
+(3) विपरिणमत इत्यप्रच्यवमानस्य तत्त्वाद्विकारं (*vipariṇamata ityapracyavamānasya tattvādvikāraṃ*) "It changes" is a modification of what does not fall away from its nature. The action "it changes" indicates only the change of a nature free from decay.
+
+<!-- P3504284 -->
+(4) वर्धत इति स्वांगाभ्युच्चयं सांयोगिकानां वार्थानां वर्धते विजये- नेति वा वर्धते शरीरेणेति वा (*vardhata iti svāṅgābhyuccayaṃ sāṃyogikānāṃ vārthānāṃ vardhate vijaye- neti vā vardhate śarīreṇeti vā*) "It grows" is the increase of one's own limbs, or of the connected things; he grows by victory, or he grows in body.
+
+<!-- P3504285 -->
+The action "it grows" indicates the growth of the limbs of the body or the growth of the things connected with the object concerned. For example: he grows by victory; or he grows in body, and the like.
+
+<!-- P3504286 -->
+(5) अपक्षीयत इत्येतेनैव व्याख्यातः प्रतिलोमं (*apakṣīyata ityetenaiva vyākhyātaḥ pratilomaṃ*) "It decays" is explained by this very one, in the reverse. The word decay indicates the becoming opposite to growth.
+
+<!-- P3504287 -->
+(6) विनश्यतीत्यपरभावस्यादिमाचष्टे न पूर्वभावमाचष्टे न प्रतिषेधति (*vinaśyatītyaparabhāvasyādimācaṣṭe na pūrvabhāvamācaṣṭe na pratiṣedhati*) "It perishes" tells the beginning of the latter state; it does not tell the former state, nor does it deny it. Destruction indicates only the beginning of the latter state; it does not state the condition of the former state either as existence or as denial.
+
+<!-- P3504288 -->
+आतोऽन्ये भावविकारा एतेषामेव विकारा भवंतीति ह स्माह (*āto 'nye bhāvavikārā eteṣāmeva vikārā bhavantīti ha smāha*) Other modifications of becoming than these are modifications of these very ones, so he said. ते यथावचनम- भ्यूहितव्याः (*te yathāvacanama- bhyūhitavyāḥ*) They are to be inferred according to the statement. The remaining modifications of becoming also arise from these roots. They should be inferred as the context requires. Having thus told the definition of noun and verb, he discusses the nature of the preverb, which comes next in order.
+
+<!-- P3504289 -->
+[Ni. 1-2]
+
+<!-- P3504290 -->
+न निर्बद्धा उपसर्गा अर्थान्निराहुरिति शाकटायनः (*na nirbaddhā upasargā arthānnirāhuriti śākaṭāyanaḥ*) Shakatayana holds that preverbs, when not joined, do not state meanings. नामाख्यातयोस्तु कर्मोप- संयोगद्योतका भवंति (*nāmākhyātayostu karmopa- saṃyogadyotakā bhavanti*) But with noun and verb they are indicators of the connection of the action. It is the view of Shakatayana that a preverb that is not joined with a noun or a verb has no meaning, and that preverbs state only the secondary meaning of the noun and the verb.
+
+<!-- P3504291 -->
+उच्चावचाः पदार्था भवंतीति गार्ग्यः (*uccāvacāḥ padārthā bhavantīti gārgyaḥ*) Gargya holds that the meanings of words are various, high and low. तद्य एषु पदार्थः प्राहुरिमे तं नामा- ख्यातयोरर्थविकरणं (*tadya eṣu padārthaḥ prāhurime taṃ nāmā- khyātayorarthavikaraṇaṃ*) Of these, the meaning that they declare, the changing of the meaning of noun and verb.
+
+<!-- P3504292 -->
+It is the view of Gargya that preverbs have different meanings and cause the meaning of noun and verb to be altered. For example,
+
+<!-- P3504293 -->
+आ इत्यर्वागर्थे (*ā ityarvāgarthe*) "A" is in the sense of "hither". प्रपरेत्येतस्य प्रातिलोम्यं (*praparetyetasya prātilomyaṃ*) "Pra" and "para" are the reverse of this. अभीत्याभिमुख्यं (*abhītyābhimukhyaṃ*) "Abhi" is facing toward. Thus the meanings of preverbs such as a, pra and para are shown (Ni. 1-3). Then,
+
+<!-- P3504294 -->
+अथ निपाताः (*atha nipātāḥ*) Now the particles. उच्चावचेष्वर्थेषु निपतंति (*uccāvaceṣvartheṣu nipatanti*) They fall into various meanings. अप्युपमार्थेऽपि कर्मोपसंग्र- हार्थेऽपि पदपूरणाः (*apyupamārthe 'pi karmopasaṅgra- hārthe 'pi padapūraṇāḥ*) Also in the sense of comparison, also in the sense of including the action, also as fillers of the verse.
+
+**Progress note:** Done through PDF page 756
