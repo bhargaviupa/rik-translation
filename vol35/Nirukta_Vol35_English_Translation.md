@@ -15559,4 +15559,113 @@ The elders approached the gods and asked whether this was right, and then the go
 <!-- P3505118 -->
 Thus it has been explained. Its meaning also is just as stated above.
 
-**Progress note:** Done through PDF page 872
+<!-- done W0172 (PDF pp. 872-876) -->
+<!-- P3505119 -->
+अवः परेण पर एनावरेण पदा वत्सं भिभ्रती गौरुदस्थात् (*avaḥ pareṇa para enāvareṇa padā vatsaṃ bhibhratī gaurudasthāt*) Holding the calf with her foot below by the one beyond, and above by the one this side, the cow has risen up. सा कद्रीची कं स्विदर्धं परागात्क्व स्वित्सूते नहि यूथे अंतः (*sā kadrīcī kaṃ svidardhaṃ parāgātkva svitsūte nahi yūthe antaḥ*) Toward what region has she gone, turning half-way? Where does she bear? Not indeed in the herd. (17)
+
+<!-- P3505120 -->
+This cow in the form of the offering holds the calf in the form of Agni, below with her forefeet and above with her hind feet, and rises toward the sun. Where did that cow in the form of the offering go? Having turned away from which man did she turn back from half the way, in order to bring him the birth of wealth? In which region does she bring forth the fruit? This cannot be stated exactly. But certainly she does not pour out among the cattle of her own herd.
+
+<!-- P3505121 -->
+The offering made in the fire is here praised in the form of a cow. आदित्य रश्मिसमूह एव गोरूपेण स्तूयते (*āditya raśmisamūha eva gorūpeṇa stūyate*) Or the group of the sun's rays itself is praised in the form of a cow. Thus Sayana has given two kinds of meaning, namely that the group of the sun's rays is praised in the form of a cow.
+
+<!-- P3505122 -->
+गौः (*gauḥ*) This word, it was stated earlier, has the meanings earth, animal and so on, and the explanation of the word in those meanings was also given. In the present case it is natural that this word should mean the sacrificial offering or the ray of the sun. The commentator has quoted the traditional saying अग्नौ प्रास्ताहुतिस्सम्यगादित्यमुपतिष्ठते (*agnau prāstāhutissamyagādityamupatiṣṭhate*) (the offering properly thrown into the fire reaches the sun), and since he says that the offering made in the fire also reaches the sun alone, the meaning is that it is transformed into the form of rays.
+
+<!-- P3505123 -->
+आदित्योऽपि गौरुच्यते (*ādityo 'pi gaurucyate*) The sun also is called gau. सर्वेऽपि रश्मयो गाव उच्यंते (*sarve 'pi raśmayo gāva ucyante*) All the rays also are called cows.
+
+<!-- P3505124 -->
+(Ni. 2-6)
+
+<!-- P3505125 -->
+Thus the author of the Nirukta, in order to explain the meaning of this word,
+
+<!-- P3505126 -->
+ता वां वास्तून्युश्मसि गमध्यै यत्र गावो भूरिशृंगा आयासः (*tā vāṃ vāstūnyuśmasi gamadhyai yatra gāvo bhūriśṛṅgā āyāsaḥ*) We desire to go to those abodes of you two, where the many-horned, swift cows are. अत्राह तदुरुगायस्य वृष्णः परमं पदमव भाति भूरि (*atrāha tadurugāyasya vṛṣṇaḥ paramaṃ padamava bhāti bhūri*) There indeed shines abundantly the highest step of the wide-striding showerer.
+
+<!-- P3505127 -->
+Rigveda Samhita 1-154-6
+
+<!-- P3505128 -->
+Quoting this verse, he shows that rays which have many horns and which are swift are described, and has made known that gau is a synonym for the rays of the sun.
+
+<!-- P3505129 -->
+The relation that such a ray of the sun, or the sacrificial offering that becomes one in nature with the ray of the sun, has to the sacrificer who performs the sacrifice is stated here. The ray of the sun is compared to the cow and the sacrificer to the calf; thus, on the whole, the relation between the sun and the sacrificer is also made known.
+
+<!-- P3505130 -->
+Here, if the word cow is interpreted as the sacrificial offering, then by descriptions such as क्व स्वित् सूते (*kva svit sūte*) (where does she bear) the riches such as food that may come to the sacrificer become the aim. Or, if it is interpreted as the ray of the sun, then the excellent heavenly position that will come to the sacrificer becomes the aim. It can be said that both these meanings are indicated in the following passage quoted from the Shatapatha Brahmana.
+
+<!-- P3505131 -->
+स उदीक्षते (*sa udīkṣate*) He looks up. स्वयंभूरसि श्रेष्ठो रश्मिरित्येव वै श्रेष्ठो (*svayambhūrasi śreṣṭho raśmirityeva vai śreṣṭho*) "You are self-existent, the best ray": the ray that is the sun is indeed the best; therefore he says "You are self-existent, the best ray." स्वयंभूरसि श्रेष्ठो रश्मिरिति वर्चोदा असि वर्चो मे देहीति त्वैवाहं ब्रवीमीति ह स्माह याज्ञवल्क्यस्तद्ध्येव ब्राह्मणेनेष्टव्यं यद्बृह्रवर्चसी स्यादित्यैतो ह स्माहौ पोदितेय एष वा मह्यं गा दास्यति गोदा गा मे देहीत्येवं यं कामं कामयते सोऽस्मै कामः समृध्यते (*svayambhūrasi śreṣṭho raśmiriti varcodā asi varco me dehīti tvaivāhaṃ bravīmīti ha smāha yājñavalkyastaddhyeva brāhmaṇeneṣṭavyaṃ yadbṛhravarcasī syādityaito ha smāhau poditeya eṣa vā mahyaṃ gā dāsyati godā gā me dehītyevaṃ yaṃ kāmaṃ kāmayate so 'smai kāmaḥ samṛdhyate*) "You are the giver of splendour, give me splendour," I say to you; so Yajnavalkya said; this indeed is to be desired by a Brahmin, that he be endowed with the splendour of sacred knowledge. Then Aupoditeya said, "He will give me cows; he is the giver of cows; give me cows." Thus whatever desire he desires, that desire is fulfilled for him. (Sha. Br. 1-9-2-16)
+
+<!-- P3505132 -->
+The sun is the most excellent ray, self-existent, and the giver of splendour. Therefore he is prayed to, "Give me also splendour." Here there are two kinds of prayer. Yajnavalkya prayed वर्चोदा असि वर्चोमे देहि (*varcodā asi varcome dehi*) "You are the possessor of splendour; give me also splendour." Aupoditeya prayed एष वाव मह्यं गां दास्यति गोदा गामे देहित्येवं (*eṣa vāva mahyaṃ gāṃ dāsyati godā gāme dehityevaṃ*) "This sun is the giver of cows. Therefore, O sun, give me cows." Therefore, to make known that whatever prayer anyone makes, the sun fulfils that prayer, it is said यं यं कामं कामयते सोऽस्मै कामः समृध्यते (*yaṃ yaṃ kāmaṃ kāmayate so 'smai kāmaḥ samṛdhyate*) (whatever desire he desires, that desire is fulfilled for him). It appears that the sentence explaining the second meaning stated here is quoted in the Shatapatha from the Taittiriya Samhita.
+
+<!-- P3505133 -->
+सग्ंश्रवा ह सौवर्चनसस्तुमिंजमौपोदितिमुवाच यत्सत्रिणाग्ं होता भूः कामिडामुपाह्वथा इति तामुपाह्व इति होवाच यो प्राणेन (*sagṃśravā ha sauvarcanasastumiñjamaupoditimuvāca yatsatriṇāgṃ hotā bhūḥ kāmiḍāmupāhvathā iti tāmupāhva iti hovāca yo prāṇena*) Samshrava Sauvarcanasa said to Tuminja Aupoditi: "When you were the hotr priest of the sacrificial session, did you invoke Kamida?" "I invoked her," he said. "She who with the out-breath ... the gods, with the through-breath men, with the down-breath the fathers ..." व्यानेन मनुष्यानपानेन पित्वानिति छिनत्ति सा छिनत्तीः इति छिनत्तीति होवाच शरीरं वं अस्मै तॆदुपाह्वथा इति होवाच गौर्वै (*vyānena manuṣyānapānena pitvāniti chinatti sā chinattīḥ iti chinattīti hovāca śarīraṃ vaṃ asmai tèdupāhvathā iti hovāca gaurvai*) He cuts; she cuts; "he cuts," he said; "the body ... for him; that you invoked," he said; "the cow indeed." **NOTE** (Tai. Sam. 1-7-2-1)
+
+<!-- P3505134 -->
+In this passage of the Samhita there is a conversation between Samshravas and Aupoditi. It is stated in the Shatapatha that in it Aupoditi makes known only the earthly desire, as explained above. In the present case, what is wanted can be obtained: worldly wealth from the cow in the form of the ray of the sun; or, as Yajnavalkya wished, spiritual wealth also can be obtained; this is clear. Explaining these very matters in the Mundaka Upanishad,
+
+<!-- P3505135 -->
+एतेषु यश्चरते भ्राजमानेषु यथाकालं चाहुतयो ह्याददायन् (*eteṣu yaścarate bhrājamāneṣu yathākālaṃ cāhutayo hyādadāyan*) He who performs rites in these shining flames, at the proper time, the offerings take him up. तं नयंत्येताः सूर्यस्य रश्मयो यत्र देवानां पतिरेकोऽधिवासः (*taṃ nayantyetāḥ sūryasya raśmayo yatra devānāṃ patireko 'dhivāsaḥ*) These rays of the sun lead him where the one lord of the gods dwells. (Mun. Un. 1-2-8)
+
+<!-- P3505136 -->
+When these rays are shining, if the offering suitable to each time is made, these rays of the sun carry that sacrificer to the region where the Supreme Person, the lord of all the gods, abides. Not only that, but also:
+
+<!-- P3505137 -->
+एह्येहीति तमाहुतयः सुवर्चसः सूर्यस्य रश्मिभिर्यजमानं वहंति (*ehyehīti tamāhutayaḥ suvarcasaḥ sūryasya raśmibhiryajamānaṃ vahanti*) "Come, come," say the brilliant offerings, and they carry the sacrificer by the rays of the sun. प्रियां वाचमभिवदंत्योऽर्चयंत्य एष वः पुण्यः सुकृतो ब्रह्मलोकः (*priyāṃ vācamabhivadantyo 'rcayantya eṣa vaḥ puṇyaḥ sukṛto brahmalokaḥ*) Speaking pleasant words and honouring him, they say, "This is your holy world of Brahman, won by good deeds." (Mun. Un. 1-2-6)
+
+<!-- P3505138 -->
+These excellent offerings call the sacrificer lovingly, "Come, come," carry him with the rays of the sun to the world of Brahman, speak pleasant words to him, saying "This is the world of Brahman won by your good deeds," and praising him, lead him away. Thus the help that the ray of the sun gives to an excellent sacrificer is described. Sayana, quoting this sentence of the Mundaka Upanishad, has shown that the same idea is stated in the verse under discussion also.
+
+<!-- P3505139 -->
+वत्सं बिभ्रती (*vatsaṃ bibhratī*) Bearing a calf: bearing Agni, who stands in the place of the calf. The meaning is: bearing Agni who is in the form of a calf.
+
+<!-- P3505140 -->
+अज्ञा गोजा इत्यज्ञाश्च ह्येष गोजाश्च (*ajñā gojā ityajñāśca hyeṣa gojāśca*) (Sha. Br. 6-7-2-11)
+
+<!-- P3505141 -->
+Thus it describes and makes known that Agni is gonja, that is, born from the cow. Here it is described that the mother cow, bearing the calf Agni, rises upward. The epithet and address "calf" have been used in many places, showing the natural quality of Agni.
+
+<!-- P3505142 -->
+गर्भो यो अपां गर्भो वनानां गर्भश्च स्थातां गर्भश्चरथां (*garbho yo apāṃ garbho vanānāṃ garbhaśca sthātāṃ garbhaścarathāṃ*) He who is the embryo of the waters, the embryo of the forests, the embryo of things that stand and the embryo of things that move. (Rigveda Samhita 1-70-2)
+
+<!-- P3505143 -->
+क इमं वो निण्यमा चिकेत वत्सो मातृजर्जनयेत स्वधाभिः (*ka imaṃ vo niṇyamā ciketa vatso mātṛjarjanayeta svadhābhiḥ*) Who among you has understood this hidden thing? The calf, by his own powers, would beget the mothers. बह्वीनां गर्भो अपसामुपस्थान्महान्कविर्निश्चरति स्वधावान् (*bahvīnāṃ garbho apasāmupasthānmahānkavirniścarati svadhāvān*) The embryo of the many active waters, from their lap the great seer, possessed of his own power, comes forth. (Rigveda Samhita 1-95-4)
+
+<!-- P3505144 -->
+In such descriptions it is made known that Agni in the form of lightning, being like an embryo in the waters which are rays of the sun, transforms himself as the Agni of the plants into the sun and comes out from the sky, and that this same Agni in the form of a calf is possessed of his own power.
+
+<!-- P3505145 -->
+आस्मे वत्सं परि षंतं न विंदन्निच्छंतो विश्वे अमृता अमूराः (*āsme vatsaṃ pari ṣantaṃ na vindannicchanto viśve amṛtā amūrāḥ*) All the immortal, undeluded ones, seeking the calf who was moving about, did not find him. (Rigveda Samhita 1-72-2)
+
+<!-- P3505146 -->
+In verses such as this too the relation that all the gods and men and others have to Agni in the form of a calf is made known. The meaning is that the cow, the mother, bore such Agni in the form of a calf. Thus the meaning with reference to Agni is one kind; secondly:
+
+<!-- P3505147 -->
+गौः उक्तलक्षणा रश्मिरूपा गौः वत्सं वत्सवद्रक्षणीयं यजमानं उक्तक्रमेण बिभ्रती उदस्थात् (*gauḥ uktalakṣaṇā raśmirūpā gauḥ vatsaṃ vatsavadrakṣaṇīyaṃ yajamānaṃ uktakrameṇa bibhratī udasthāt*) The cow, of the nature described, the cow in the form of a ray, bearing the calf, that is the sacrificer who is to be protected like a calf, in the manner described, has risen up.
+
+<!-- P3505148 -->
+He has explained that it can be interpreted that the cow in the form of a ray, lifting up the sacrificer who is like her calf and flying, becomes invisible and goes to the sun. It has been stated above that this idea is explained in sentences such as कं नयंत्येताः (*kaṃ nayantyetāḥ*) (whom these lead) and so on.
+
+<!-- P3505149 -->
+अवः परेण पितरं यो अस्यानुवेद पर एनावरेण (*avaḥ pareṇa pitaraṃ yo asyānuveda para enāvareṇa*) He who knows the father of this one, below by means of the one beyond, and beyond by means of the one this side, कवीयमानः क इह प्र वोचद्देवं मनः कुतो अधि प्रजातं (*kavīyamānaḥ ka iha pra vocaddevaṃ manaḥ kuto adhi prajātaṃ*) acting as a seer, who here will declare it: from where was the divine mind born? (18)
+
+<!-- P3505150 -->
+Who is there, like a far-seeing seer, who understands Agni, who is in the lower region and is the protector of this earth, as united with the sun who is in the upper region, and the sun in the upper region as mingled with Agni who is below, and who on this earth can clearly explain the relation of that sun and the others? By what special fortune has the mind, endowed with supernatural wisdom and concerned with the gods, been produced in so surpassing a manner?
+
+<!-- P3505151 -->
+In this verse the relation that Agni and the sun have to each other is explained. This relation can be shown in two ways. First, in the order of protecting the world, which is a mutual exchange of the sun and Agni, the two are two parts of one principle; and secondly, although by outward manifestation the two appear in different forms, there is unity between them; this is the meaning. Their places are stated by the words ava and para. Here ava can be interpreted as the lower region, and para as the sky in the upper region. To interpret them as the meanings of superiority and inferiority is not so proper. The scholar Wilson,
+
+<!-- P3505152 -->
+"He who knows the protector of this world as the inferior associated with the Superior, and the superior associated with the inferior ..................." has interpreted the word ava as inferior and the word para as superior. Since the sun and Agni are both two parts of one principle, to state this meaning may be improper. In the Nirukta, when the greatness of Agni is described, no support for this meaning is found.
+
+<!-- P3505153 -->
+मूर्धा भुवो भवति नक्तमग्निस्ततः सूर्यो जायते प्रातरुद्यन् (*mūrdhā bhuvo bhavati naktamagnistataḥ sūryo jāyate prātarudyan*) At night Agni becomes the head of the earth; from that the sun is born, rising in the morning. मायामू तु यज्ञियानामेतामपो यत्तूर्णीश्चरति प्रजानन् (*māyāmū tu yajñiyānāmetāmapo yattūrṇīścarati prajānan*) But this is the wonder-power of the sacred ones, that he moves quickly through these waters, knowing. (Rigveda Samhita 10-88-6)
+
+<!-- P3505154 -->
+This Vaishvanara Agni, by his supernatural power, being the chief of all beings, shines at night in the form of fire and in the morning in the form of the sun, and carries out his work of protecting the world. Explaining this very point, again in the Nirukta,
+
+**Progress note:** Done through PDF page 876
