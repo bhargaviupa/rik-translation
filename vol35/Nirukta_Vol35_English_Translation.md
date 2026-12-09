@@ -15035,4 +15035,119 @@ The year is the ender. Prajapati, who has the form of time, is, by means of days
 <!-- P3504945 -->
 सप्तचक्रे—सप्त आदित्यरश्मयस्तद्द्वारेण चक्रस्थानीया यस्य स तथोक्तः । (*saptacakre—sapta ādityaraśmayastaddvāreṇa cakrasthānīyā yasya sa tathoktaḥ |*) Seven-wheeled: the seven rays of the sun, by means of which he has wheel-like parts; he is so called. That is, with reference to the sun, he is wheel-like in the form of the seven rays of the sun; यद्वा । (*yadvā |*) or आयनर्तुमासपक्षाहोरात्र मुहूर्तानि सप्त सप्त चक्राणि पुनःपुनः क्रममाणानि यस्य तादृशे संवत्सररूपे रथे ॥ (*āyanartumāsapakṣāhorātra muhūrtāni sapta sapta cakrāṇi punaḥpunaḥ kramamāṇāni yasya tādṛśe saṃvatsararūpe rathe ‖*) in the chariot in the form of the year, which has seven wheels each: the half-year course, season, month, fortnight, day, night and muhurta, going round again and again. Or: the solstice, season, month, fortnight, day, night and muhurta are the seven limbs. It is explained with reference to the year, as the chariot in the form of the year which revolves again and again like a wheel, being furnished with such limbs.
 
-**Progress note:** Done through PDF page 850
+<!-- done W0167 (PDF pp. 850-855) -->
+<!-- P3504946 -->
+In this verse it can be said that, from the descriptions above, the nature of the sun, who is beyond time and is above the loftiest heavenly world, is explained from one point of view, and secondly, the movements and turnings of the sun, who is subject to time, from another point of view. Besides this, if it is said that, as described in some of the preceding verses, the verse is explained from yet another point of view and that in the present verse the sun, who is of the nature of the Supreme Self, is also praised, then a still wider meaning has to be given to the word seven-wheeled.
+
+<!-- P3504947 -->
+अथ वा एकशतविधः । (*atha vā ekaśatavidhaḥ |*) Now, the hundred-and-one-fold. सप्तविधमभिसंपद्यते एकशतधा वासावादित्यो विहितः सप्तसु देवलोकेषु प्रतिष्ठितः सप्त वै देवलोकाश्चतस्रो दिशस्त्रय इमे लोका एते वै सप्त देवलोकास्तेष्वेव प्रतिष्ठितः ॥ (*saptavidhamabhisampadyate ekaśatadhā vāsāvādityo vihitaḥ saptasu devalokeṣu pratiṣṭhitaḥ sapta vai devalokāścatasro diśastraya ime lokā ete vai sapta devalokāsteṣveva pratiṣṭhitaḥ ‖*) It becomes sevenfold; this sun is arranged as a hundred-and-onefold, established in the seven divine worlds; the seven divine worlds are the four directions and these three worlds; in these very worlds he is established. (Sha. Bra. 10-2-4-4)
+
+<!-- P3504948 -->
+The sun, who has the form of fire, is hundred-and-onefold (101); his rays are a hundredfold. If his own form is added, it becomes hundred-and-onefold. But this hundred-and-onefold can also be summed up and called sevenfold. The sun is established in this world, which is sevenfold. The four directions and the three worlds beginning with the earth together make the seven divine worlds. In these seven worlds the sun is established.
+
+<!-- P3504949 -->
+यद्वेवैकशतविधः । (*yadvevaikaśatavidhaḥ |*) Or else, what is hundred-and-onefold. सप्तविधमभिसंपद्यते एकशतधा वा असावादित्यो विहितः सप्तस्वृतुषु सप्तसु स्तोमेषु सप्तसु पृष्ठेषु सप्तसु च्छंदस्सु सप्तसु प्राणेषु दिक्षु प्रतिष्ठितः ॥ (*saptavidhamabhisampadyate ekaśatadhā vā asāvādityo vihitaḥ saptasvṛtuṣu saptasu stomeṣu saptasu pṛṣṭheṣu saptasu cchandassu saptasu prāṇeṣu dikṣu pratiṣṭhitaḥ ‖*) It becomes sevenfold; this sun is arranged as a hundred-and-onefold, established in the seven seasons, the seven stomas, the seven prishthas, the seven metres, the seven breaths and the directions. (Sha. Bra. 10-2-4-5)
+
+<!-- P3504950 -->
+This sun, who has the hundred-and-onefold form, is established in the universe as sevenfold. These are the seven seasons, [it has been explained earlier which are the seven seasons], the seven stomas, the seven prishthas (Saman), the seven metres, the seven breaths and the seven directions.
+
+<!-- P3504951 -->
+यद्वेवैकशतविधः । (*yadvevaikaśatavidhaḥ |*) Or else, what is hundred-and-onefold. सप्तविधमभिसंपद्यते एकशतधा वा असावादित्यो विहितः सप्ता-क्षरे ब्रह्मन् प्रतिष्ठितः सप्ताक्षरं वै ब्रह्मर्गित्येकमक्षरं यजुरिति द्वे सामेति द्वेऽथ यदतोऽन्यद्ब्रह्मैव तद्द्व्यक्षरं वै ब्रह्म तदेतत्सर्व सप्ताक्षरं ब्रह्म तस्मिन्नेश प्रतिष्ठितः ॥ (*saptavidhamabhisampadyate ekaśatadhā vā asāvādityo vihitaḥ saptā-kṣare brahman pratiṣṭhitaḥ saptākṣaraṃ vai brahmargityekamakṣaraṃ yajuriti dve sāmeti dve 'tha yadato 'nyadbrahmaiva taddvyakṣaraṃ vai brahma tadetatsarva saptākṣaraṃ brahma tasminneśa pratiṣṭhitaḥ ‖*) It becomes sevenfold; this sun is arranged as a hundred-and-onefold, established in Brahman of seven syllables; Brahman indeed has seven syllables: the word for the Rik is one syllable, the word for the Yajus is two, the word for the Saman is two; and what is other than these is Brahman itself, and Brahman is of two syllables; all this is Brahman of seven syllables, and in it he is established. (Sha. Bra. 10-2-4-6)
+
+<!-- P3504952 -->
+The sun, who is hundred-and-onefold, is established in Brahman, who has seven syllables. Brahman is indeed of the form of seven syllables: that which has the form of the Rik is one, that which has the form of the Yajus is two, the Saman is two, and that which is of the nature of Brahman is two; altogether Brahman, whose nature is the seven syllables, is the universe. The sun is established in this all-pervading Brahman; thus the various forms of the sevenfold sun are described. If the substance of the fourth Brahmana of this chapter of the Shatapatha Brahmana, quoted here, is gathered together:
+
+<!-- P3504953 -->
+संवत्सरो वै प्रजापतिः । (*saṃvatsaro vai prajāpatiḥ |*) The year is indeed Prajapati. अग्निरु सर्वे कामाः सोऽयं संवत्सरः । (*agniru sarve kāmāḥ so 'yaṃ saṃvatsaraḥ |*) Fire is all desires; this is the year. **NOTE** स यः स संवत्सरोऽसौ स आदित्यः (*sa yaḥ sa saṃvatsaro 'sau sa ādityaḥ*) He who is that year, he is that sun **NOTE** सप्तविधमभिसंपद्यते । (*saptavidhamabhisampadyate |*) It becomes sevenfold. **NOTE** सप्तविधो वा अग्रे प्रजापतिरन्निज्यत ॥ (*saptavidho vā agre prajāpatirannijyata ‖*) In the beginning, Prajapati was indeed sevenfold; he sacrificed himself. (Sha. Bra. 10-2-4)
+
+<!-- P3504954 -->
+The year is Prajapati; fire is the year; the year is the sun. Since Prajapati was created sevenfold in the beginning, it can be said that the point that the sun, who has the form of the year, is also established in the seven seasons and so on and pervades the universe, is conveyed by सप्तचक्रे आर्पितं आहुः (*saptacakre ārpitaṃ āhuḥ*) they say he is fixed in the seven-wheeled.
+
+<!-- P3504955 -->
+विचक्षणं—विविधदर्शनकरवेदित्यं ॥ (*vicakṣaṇaṃ—vividhadarśanakaravedityaṃ ‖*) Far-seeing: the one who causes various kinds of seeing. It is explained to mean that he surveys the world in different ways through his different forms. The author of the Nirukta explains it as विचक्षतेऽभिपश्यंति (*vicakṣate 'bhipaśyanti*) they look upon (Ni 12-27). The author of the Nirukta,
+
+<!-- P3504956 -->
+त्रयः केशिन ऋतुथा वि चक्षते संवत्सरेवपतेवक एषां । (*trayaḥ keśina ṛtuthā vi cakṣate saṃvatsarevapatevaka eṣāṃ |*) Three long-haired ones look upon the world according to the seasons; in the year one of them sows. विश्वमेको अभि चष्टे शचीभिर्ध्राजिरेकस्य ददृशे न रूपं ॥ (*viśvameko abhi caṣṭe śacībhirdhrājirekasya dadṛśe na rūpaṃ ‖*) One of them looks upon the whole world with his powers; of one the swift motion is seen, not the form. (Rigveda Samhita 1-164-44)
+
+<!-- P3504957 -->
+having quoted this verse, has explained that Agni on the earth, the sun in heaven and Vayu in the atmosphere, shining at the various seasons of the year, look upon the world with a gracious mind. In the same sense the word far-seeing is used in the present verse too; this word also has the meaning learned, and the nature of the sun can be conveyed as wise and all-knowing.
+
+<!-- P3504958 -->
+वैश्वानर तव धामान्या चके येभिः स्वर्विदभवो विचक्षण । (*vaiśvānara tava dhāmānyā cake yebhiḥ svarvidabhavo vicakṣaṇa |*) O Vaishvanara, I have made your abodes, by which, O far-seeing one, you became the knower of heaven. (Rigveda Samhita 3-3-10)
+
+<!-- P3504959 -->
+प्र ते बभ्रू विचक्षण शंसामि गोषणो नपात् ॥ (*pra te babhrū vicakṣaṇa śaṃsāmi goṣaṇo napāt ‖*) I praise your two tawny ones, O far-seeing one, O descendant of Goshan. (Rigveda Samhita 4-32-22)
+
+<!-- P3504960 -->
+As in these verses and others the word has the meaning wise, so in the present verse also it can mean the all-knowing sun. On the whole, this verse describes together both the divine nature of the sun, who holds in his own control the time that regulates the world and is lord of the three worlds, and another nature of his, worldly and subject to time, which displays his own movements bound up with time.
+
+<!-- P3504961 -->
+पंचारे चक्रे परिवर्तमाने तस्मिन्ना तस्थुर्भुवनानि विश्वा । (*pañcāre cakre parivartamāne tasminnā tasthurbhuvanāni viśvā |*) On the five-spoked wheel that revolves, all the worlds stand. तस्य नाक्षस्तप्यते भूरिभारं सनादेवन न शीर्यते सनाभिः ॥ (*tasya nākṣastapyate bhūribhāraṃ sanādevana na śīryate sanābhiḥ ‖*) Its axle does not become heated though it bears a heavy load; from of old it does not wear away, nor does its nave. (13)
+
+<!-- P3504962 -->
+All the worlds are established in the wheel in the form of the year, which has five spokes in the form of the seasons, in this wheel of time that goes round again and again in the forms of samvatsara, parivatsara and so on. The axle of the chariot, which is in the middle of this wheel of time and bears an immense load, never bends; although most ancient, its single nave also does not wear away.
+
+<!-- P3504963 -->
+The nature of the wheel of time, which is without beginning, supports the universe and does not age, is described in this verse. In the quarter-verse पंचारे चक्रे परिवर्तमाने तस्मिन् (*pañcāre cakre parivartamāne tasmin*) on the five-spoked wheel that revolves, in that, the word five-spoked is an epithet of the wheel of time: joined with spokes in the form of the five seasons, consisting of the year. **NOTE** Sayana explained in the preceding verse, with the sentence “एतत् हेमंते शिशिरयोः एकेत्याभिप्रायं । ” (*“etat hemante śiśirayoḥ eketyābhiprāyaṃ | ”*) this is said with the intention that the winter and the cool season are one, that if the winter and cool seasons are reckoned as one because of the likeness of their qualities, the number of seasons becomes five; and it was stated earlier, by quoting the Prashna Upanishad passage, that Shankara and others also have given this view.
+
+<!-- P3504964 -->
+Besides this, the words five-spoked wheel can also be explained from the spiritual point of view. Since the whole universe is made of fives, and since the universe made of fives is established in the beginningless wheel of time, this description can explain that point also. In the Taittiriya Upanishad the explanation of this is given in this way:
+
+<!-- P3504965 -->
+पृथिवी अंतरिक्षं द्यौः दिशः अवांतरदिशाः अग्निः वायुः आदित्यः चंद्रमा नक्षत्राणि आप ओषधयो वनस्पतये आकाश आत्मा (*pṛthivī antarikṣaṃ dyauḥ diśaḥ avāntaradiśāḥ agniḥ vāyuḥ ādityaḥ candramā nakṣatrāṇi āpa oṣadhayo vanaspataye ākāśa ātmā*) Earth, atmosphere, heaven, the directions, the intermediate directions; fire, wind, sun, moon, stars; waters, herbs, trees; space, and the self.
+
+<!-- P3504966 -->
+All these constitute the set of fives relating to the elements. Now with reference to the self: the set of fives relating to the self will now be explained:
+
+<!-- P3504967 -->
+प्राणो व्यानो आतान उदानः समानः चक्षुः श्रोत्रं मनो वाक् त्वक् चर्म मांसं स्नावा अस्थि मज्जा (*prāṇo vyāno ātāna udānaḥ samānaḥ cakṣuḥ śrotraṃ mano vāk tvak carma māṃsaṃ snāvā asthi majjā*) Prana, vyana, atana, udana, samana; eye, ear, mind, speech, skin; hide, flesh, sinew, bone, marrow.
+
+<!-- P3504968 -->
+All these are the set of fives of the vital airs beginning with prana, the set of fives of the senses beginning with the eye, and the set of fives of the bodily constituents beginning with the skin. एतवधिविधाय ऋषिरवोचत् । (*etavadhividhāya ṛṣiravocat |*) Having arranged these, the seer said: पांक्तं वा इदग्ं सर्वं । (*pāṅktaṃ vā idagṃ sarvaṃ |*) All this is indeed made of fives. पांक्तेनैव पांक्तग्ं स्पृणोतीति । (*pāṅktenaiva pāṅktagṃ spṛṇotīti |*) With the fivefold alone he fulfils the fivefold. (Tai. U. 1-7)
+
+<!-- P3504969 -->
+In the sentence above the seer has said that all the elemental and spiritual parts of the universe are thus fivefold. Since it is explained that the activity of the universe arises only from the union of these two sets of fives, this set of fives, which has the nature of a wheel, is also contained within the wheel of time. The words पंचारे चक्रे तस्मिन् (*pañcāre cakre tasmin*) on the five-spoked wheel, in that, can be explained from this point of view too.
+
+<!-- P3504970 -->
+परिवर्तमाने–संवत्सरपरिवत्सरादिरूपेण पुनः पुनः आवर्तमाने सति । (*parivartamāne–saṃvatsaraparivatsarādirūpeṇa punaḥ punaḥ āvartamāne sati |*) Revolving: while it goes round again and again in the forms of the samvatsara, parivatsara and so on. This is an epithet of the wheel of time, going round again and again in forms such as samvatsara and parivatsara. There was a custom of calling the wheel of time by five names: Samvatsara, Parivatsara, Idavatsara, Idvatsara and Vatsara. Slight differences are seen here and there both in these names and in their reckoning. For example, in the Taittiriya Samhita,
+
+<!-- P3504971 -->
+यत्ते रुद्र पुरो धनुस्तद्वातो अनु वातु ते तस्मै ते रुद्र संवत्सरेण नमस्करोमि (*yatte rudra puro dhanustadvāto anu vātu te tasmai te rudra saṃvatsareṇa namaskaromi*) O Rudra, the bow of yours that is in front, may the wind blow after it; to that of yours, O Rudra, I pay homage with the samvatsara. यत्ते रुद्र दक्षिणाधनुः (*yatte rudra dakṣiṇādhanuḥ*) O Rudra, your bow on the right, the same, the same, परिवत्सरेण (*parivatsareṇa*) with the parivatsara; यत्ते रुद्र पश्चाद्धनुः (*yatte rudra paścāddhanuḥ*) O Rudra, your bow behind, the same, the same, इदावत्सरेण (*idāvatsareṇa*) with the idavatsara; यत्ते रुद्रोत्तराद्धनुः (*yatte rudrottarāddhanuḥ*) O Rudra, your bow on the north, the same, the same, इदुवत्सरेण (*iduvatsareṇa*) with the iduvatsara; यत्ते रुद्रोपरि धनुः (*yatte rudropari dhanuḥ*) O Rudra, your bow above, the same, the same, वत्सरेण (*vatsareṇa*) with the vatsara. (Tai. Sam. 5-5-7-2,3,4)
+
+<!-- P3504972 -->
+In these sentences there are the varieties samvatsara, parivatsara, idavatsara and iduvatsara. The same division is found in the Vajasaneyi Samhita (Va. Sam. 27-45.). But where the Taittiriya Samhita has iduvatsara, there it has idvatsara. The rest are the same. In the Taittiriya Brahmana: संवत्सरोऽसि परिवत्सरोऽसि । (*saṃvatsaro 'si parivatsaro 'si |*) You are the samvatsara, you are the parivatsara; इदावत्सरोऽसिदुवत्सरोऽसि । (*idāvatsaro 'siduvatsaro 'si |*) you are the idavatsara, you are the iduvatsara; इद्वत्सरोऽसि वतरोऽसि । (*idvatsaro 'si vataro 'si |*) you are the idvatsara, you are the vatsara; तस्यते वसंतश्शिरः । (*tasyate vasantaśśiraḥ |*) of you, the spring is the head; ग्रीष्मो दक्षिणः एक्षः (*grīṣmo dakṣiṇaḥ ekṣaḥ*) the summer is the right eye **NOTE** (Tai. Bra. 3-10-4 1)
+
+<!-- P3504973 -->
+There are six varieties: samvatsara, parivatsara, idavatsara, idvatsara and vatsara. **NOTE** But in this same Taittiriya Brahmana,
+
+<!-- P3504974 -->
+अग्निर्वाव संवत्सरः । (*agnirvāva saṃvatsaraḥ |*) Fire is indeed the samvatsara. आदित्यः परिवत्सरः । (*ādityaḥ parivatsaraḥ |*) The sun is the parivatsara. चंद्रमा इदावत्सरः । (*candramā idāvatsaraḥ |*) The moon is the idavatsara. वायुरनुवत्सरः । (*vāyuranuvatsaraḥ |*) The wind is the anuvatsara. (Tai. Bra. 1-4-10-1)
+
+<!-- P3504975 -->
+here only four varieties are mentioned: samvatsara, parivatsara, idavatsara and anuvatsara. Besides this, in another part of the Taittiriya Samhita,
+
+<!-- P3504976 -->
+इदुवत्सराय परिवत्सराय संवत्सराय कृणुता बृहन्नमः ॥ (*iduvatsarāya parivatsarāya saṃvatsarāya kṛṇutā bṛhannamaḥ ‖*) To the iduvatsara, to the parivatsara, to the samvatsara, offer great homage. (Tai. Sam. 5-7-3-4)
+
+<!-- P3504977 -->
+Only three varieties are mentioned: iduvatsara, parivatsara and samvatsara. In all these sentences the two names samvatsara and parivatsara are common. It is described that the wheel of time has been going round like a wheel from beginningless time in its forms.
+
+<!-- P3504978 -->
+तस्मिन्नातस्थुर्भुवनानि विश्वा— (*tasminnātasthurbhuvanāni viśvā—*) All the worlds stand in it: the meaning is that all the worlds are established in this wheel of time. The names samvatsara, parivatsara and so on are the limbs of this great time. This great time itself is the support of the world and of all the activities of the world. This is called by various names such as nature, law and Brahman.
+
+<!-- P3504979 -->
+किं कारण, (*kiṃ kāraṇa,*) What is the cause, Brahman? कुतः स्म जाता जीवाम केन क्व च संप्रतिष्ठाः । (*kutaḥ sma jātā jīvāma kena kva ca sampratiṣṭhāḥ |*) From what are we born, by what do we live, and in what are we established? अधिष्ठिताः केन सुखेतरेषु वर्तामहे ब्रह्मविदो व्यवस्थां॥ (*adhiṣṭhitāḥ kena sukhetareṣu vartāmahe brahmavido vyavasthāṃ‖*) Ruled by whom do we live in pleasures and their opposites, O knowers of Brahman, according to what order? (Shve. U. 1-2)
+
+<!-- P3504980 -->
+What is the primal cause of the world? Is it Brahman? Or what is that called Brahman? What is its nature? From where is our origin? By depending on what do we live? What is the support of our existence? From where do our pleasures and sorrows arise? To these questions this is the answer:
+
+<!-- P3504981 -->
+कालः स्वभावो नियतिर्यदृच्छा भूतानि योनिः पुरुष इति चिंत्या । (*kālaḥ svabhāvo niyatiryadṛcchā bhūtāni yoniḥ puruṣa iti cintyā |*) Time, nature, destiny, chance, the elements, the womb, the person: these are to be considered. (Shve. U. 1-2)
+
+<!-- P3504982 -->
+This great root of the world is called time by some, destiny by some, nature by some, and by still other names by different knowers of the truth. But,
+
+<!-- P3504983 -->
+स्वभावमेके कवयो वदंति कालं तथान्ये परिमुह्यमानाः । (*svabhāvameke kavayo vadanti kālaṃ tathānye parimuhyamānāḥ |*) Some sages speak of nature, and others, bewildered, in the same way of time. देवस्यैष महि मा तु लोके येनेदं भ्राम्यते ब्रह्मचक्रं ॥ (*devasyaiṣa mahi mā tu loke yenedaṃ bhrāmyate brahmacakraṃ ‖*) But this is the greatness of the Lord in the world, by which this wheel of Brahman is made to turn. (Shve. U. 6-1)
+
+**Progress note:** Done through PDF page 855
