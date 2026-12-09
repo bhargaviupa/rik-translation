@@ -11858,4 +11858,111 @@ The Adityas have been explained earlier through the derivation of their names (N
 <!-- P3503907 -->
 Thus the thirty-fifth section in the twelfth chapter of the Nirukta commentary composed by the revered sage Yaska is concluded.
 
-**Progress note:** Done through PDF page 696
+<!-- done W0137 (PDF pp. 697-703) -->
+<!-- P3503908 -->
+Now the thirty-sixth section (khanda). The thirty-sixth section.
+
+इमा गिर आदित्येभ्यो घृतस्नूः सनाद्राजभ्यो जुह्वा जुहोमि। (*imā gira ādityebhyo ghṛtasnūḥ sanādrājabhyo juhvā juhomi|*) With the ladle I offer, from of old, these praises, rich in ghee, to the Adityas who are kings. शृणोतु मित्रो अर्यमा भगो नस्तुविजातो वरुणो दक्षो अंशः (*śṛṇotu mitro aryamā bhago nastuvijāto varuṇo dakṣo aṃśaḥ*) May Mitra, Aryaman, Bhaga, the many-born one, Varuna, Daksha and Amsha hear us (Rigveda Samhita 2-27-1).
+
+घृतस्नूर्घृतप्रस्नाविन्यो घृतप्रस्राविण्यो घृतसानिन्यो घृतसारिण्य इति वाहुतीरादित्येभ्यश्चिरं जुह्वा जुहोमि चिरं राजभ्य इति वा शृणोतुन इमा गिरो मित्रश्चार्यमा च भगश्च बहुजातश्च धाता दक्षोवरुणोंशश्चांशोंशुना व्याख्यातः (*ghṛtasnūrghṛtaprasnāvinyo ghṛtaprasrāviṇyo ghṛtasāninyo ghṛtasāriṇya iti vāhutīrādityebhyaściraṃ juhvā juhomi ciraṃ rājabhya iti vā śṛṇotuna imā giro mitraścāryamā ca bhagaśca bahujātaśca dhātā dakṣovaruṇoṃśaścāṃśoṃśunā vyākhyātaḥ*) Ghrita-snu means the offerings that stream ghee, that drip ghee, that win ghee, that carry ghee; I offer the oblations to the Adityas with the ladle for a long time; or, to the kings for a long time; may Mitra and Aryaman and Bhaga and Dhatra, the many-born, Daksha and Varuna hear these praises of ours; and Amsha, explained under amshu. सप्त ऋषयो (*sapta ṛṣayo*) The seven sages (have been explained; of them there is this verse) **NOTE**. 36
+
+इमा गिर आदित्येभ्यो घृतस्नूः सनाद्राजभ्यो जुह्वा जुहोमि ॥ (*imā gira ādityebhyo ghṛtasnūḥ sanādrājabhyo juhvā juhomi ‖*) I offer these praises to the Adityas who are kings. शृणोतु मित्रो अर्यमा भगो नस्तुविजातो वरुणो दक्षो अंशः ॥ (*śṛṇotu mitro aryamā bhago nastuvijāto varuṇo dakṣo aṃśaḥ ‖*) May Mitra, Aryaman, Bhaga, the many-born one, Varuna, Daksha and Amsha hear us. (Rigveda Samhita 2-27-1) He cites the mantra that sets forth the principal praise of the Adityas. I (the hotri priest) honour with offerings, always and with the vessel called juhu, the sons of Aditi, Mitra and the others, who shine, by a speech in the form of praise that makes known the oblation. May Mitra and the others hear separately our praises that carry blessings.
+
+घृतस्नूर्घृतप्रस्नाविन्यो (*ghṛtasnūrghṛtaprasnāvinyo*) ghritasnu, ghritaprasnavinyah. Then आहुतीरादित्येभ्यश्चिरं जुह्वा जुहोमि, (*āhutīrādityebhyaściraṃ juhvā juhomi,*) I offer the oblations to the Adityas for a long time with the ladle; and the alternative: to those long-lived kings. शृणोतु न इमा गिरो मित्रश्चार्यमा च भगश्च बहुजातश्च धाता दक्षो वरुणोंशश्च ॥ (*śṛṇotu na imā giro mitraścāryamā ca bhagaśca bahujātaśca dhātā dakṣo varuṇoṃśaśca ‖*) May Mitra and Aryaman and Bhaga and the many-born Dhatri, Daksha, Varuna and Amsha hear these praises of ours. He explains the sense of the mantra. To the root snu (to flow), with the sense of habit, the suffix kvip is added, and the form ghritasnu results. He explains its meaning in several ways: those that pour ghee in the form of the oblation. In ghritaprasravinyah only the root differs; the meaning should be understood as before. They make ghee come to the deities, so they are ghritasaninyah; this form is derived from the root सन (*sana*) (to share). The meaning is those that honour the deities with ghee. Or the form is from the root सृ (*sṛ*) (to go); the meaning is that they cause the ghee to reach the deities. सनात् (*sanāt*) is an indeclinable; the meaning is for as long as life lasts; it is an adverb of manner. He explains the meaning also by an epithet of a noun: to those who live long and shine. तुवि (*tuvi*) is read among the words for much (Nigha. 3-1). Because he is the maker of all, the meaning is one of many births. अंशों शुना व्याख्यातः ॥ (*aṃśoṃ śunā vyākhyātaḥ ‖*) The word amsha of the mantra was explained earlier together with the word amshu (Ni. 2-5). Here it should be understood that Mitra and the others are separately of the heavenly region. Out of respect for the treatise it was not said that each is separately of the heavenly region; in mantras that have the mark of the Adityas they should be understood separately. सप्त ऋषयो व्याख्यातास्तेषामेषा भवति ॥ (*sapta ṛṣayo vyākhyātāsteṣāmeṣā bhavati ‖*) The seven sages have been explained; of them there is this verse. 36 He shows the derivation of the seven sages, who come next in order. They were explained earlier (Ni. 10-29). Here the seven sages should be understood as the rays; or the senses, of which the mind is the sixth and knowledge the seventh. सप्त सृप्ता संख्या (*sapta sṛptā saṅkhyā*) seven is the number that goes (Ni. 4-36); this matter was explained earlier. It was also said earlier ऋषिर्दर्शनात् (*ṛṣirdarśanāt*) the sage is so called from seeing (Ni. 2-11). सप्त ते ऋषियश्च सप्तर्षयः । (*sapta te ṛṣiyaśca saptarṣayaḥ |*) The seven who are also sages are the seven sages. The mantra that is spoken next sets forth the principal praise of the seven sages.
+
+Thus the thirty-sixth section in the twelfth chapter of the Nirukta commentary composed by the revered sage Yaska is concluded.
+
+Now the thirty-seventh section (khanda). The thirty-seventh section.
+
+सप्त ऋषयः प्रतिहिताः तरीरे सप्त रक्षंति सदमप्रमादं । (*sapta ṛṣayaḥ pratihitāḥ tarīre sapta rakṣanti sadamapramādaṃ |*) The seven sages are placed in the body; the seven guard it always without negligence. सप्तापः स्वपतो लोकमीयुस्तत्र जागृतो अस्वप्नजौ सत्रसदौ च देवौ (*saptāpaḥ svapato lokamīyustatra jāgṛto asvapnajau satrasadau ca devau*) The seven go to the world of the sleeper; there two sleepless deities, born without sleep and sitting together at the sacrificial session, keep watch (Va. Sam. 34-55).
+
+सप्त ऋषयः प्रतिहिताः शरीरे रश्मय आदित्ये सप्त रक्षंति सदमप्रमादं संवत्सरमप्रमाद्यंतः सप्तापनास्त एव स्वपतो लोकमस्तमितमादित्यं यंति तत्र जागृतोऽस्वप्नजौ सत्रसदौ च देवौ वाय्वादित्यावित्यधिदैवतमथाध्यात्मं (*sapta ṛṣayaḥ pratihitāḥ śarīre raśmaya āditye sapta rakṣanti sadamapramādaṃ saṃvatsaramapramādyantaḥ saptāpanāsta eva svapato lokamastamitamādityaṃ yanti tatra jāgṛto 'svapnajau satrasadau ca devau vāyvādityāvityadhidaivatamathādhyātmaṃ*) The seven sages placed in the body are the rays in the Aditya; the seven guard it always without negligence, being unneglectful through the year; those very seven rays go to the world of the sleeper, the Aditya who has set; there two sleepless deities who sit together at the session keep watch, Vayu and Aditya: so with reference to the deities. सप्त ऋषयः प्रतिहिताः शरीरे षडिंद्रियूणि विद्यासप्तम्यात्मनि सप्त रक्षंति सदमप्रमादं (*sapta ṛṣayaḥ pratihitāḥ śarīre ṣaḍindriyūṇi vidyāsaptamyātmani sapta rakṣanti sadamapramādaṃ*) Now with reference to the self: the seven sages placed in the body are the six senses with knowledge as the seventh, in the self; the seven guard it always without negligence; they are unneglectful of the body; those very seven pass into the world of the sleeper, the self that has set; there two sleepless deities who sit together at the session keep watch, the knowing self and the radiant one; thus he describes the course of the self. तेषामेषापरा भवति (*teṣāmeṣāparā bhavati*) Of them there is this other verse. 37
+
+सप्त ऋषयः प्रतिहिताः शरीरे सप्त रक्षंति (*sapta ṛṣayaḥ pratihitāḥ śarīre sapta rakṣanti*) The seven sages are placed in the body; the seven guard it. सप्तापः स्वपतो लोकमीयुस्तत्र जागृतो अस्वप्नजो सत्रसदौ च देवौ ॥ (*saptāpaḥ svapato lokamīyustatra jāgṛto asvapnajo satrasadau ca devau ‖*) The seven go to the world of the sleeper; there two sleepless deities who sit together at the session keep watch. (Ya. Va. Sam. 34) He cites the mantra that sets forth the praise of the seven sages. In the Aditya, who injures all or on whom all depend, the rays are separately of seven kinds. Neither less nor more, from every direction and always, they pervade the Aditya and guard him without negligence. The waters, moving by nature and pervading all the worlds, are absorbed in this same Aditya. Thus Vayu and Aditya, who hold the rays and waters within, remain awake in the work of protecting the good.
+
+सप्तऋषयः प्रतिहिताः (*saptaṛṣayaḥ pratihitāḥ*) the seven sages are placed in the body, the rays in the Aditya, **NOTE**. वाय्वोदित्या वित्यधिदैवतम् ॥ (*vāyvodityā vityadhidaivatam ‖*) Vayu and Aditya: so with reference to the deities. He shows the explanation of the mantra from the divine standpoint. Here the seven sages are the rays; the person in the orb of the Aditya is the presiding deity. For the word iyu the explanation is यंति (*yanti*), a lit in the sense of the present, by Vedic usage. For tatra the explanation is अत्र (*atra*).
+
+Now with reference to the self: ऋषयः प्रतिहिताः शरीरे । (*ṛṣayaḥ pratihitāḥ śarīre |*) the sages are placed in the body. षडिंद्रि याणि विद्यासप्तमानि, (*ṣaḍindri yāṇi vidyāsaptamāni,*) the six senses with knowledge as the seventh, आत्मनी । (*ātmanī |*) in the self. सप्तरक्षंति सदमु प्रमूदम् । (*saptarakṣanti sadamu pramūdam |*) The seven guard it always. शरीरमप्रमाद्यंति, (*śarīramapramādyanti,*) they are unneglectful of the body; सप्तापनानी मान्येव स्वपतो लोकमस्तमितमात्मानं, (*saptāpanānī mānyeva svapato lokamastamitamātmānaṃ,*) these very seven pass into the world of the sleeper, the self that has set; यंत्यत्र जाग्रता अस्वप्नजौ सत्रसदौ च देवौ प्राज्ञश्चात्मा तैजसश्चेत्यात्म गतिमूचष्टॆ ॥ (*yantyatra jāgratā asvapnajau satrasadau ca devau prājñaścātmā taijasaścetyātma gatimūcaṣṭè ‖*) there two sleepless deities who sit together at the session keep watch, the knowing self and the radiant one; thus he describes the course of the self.
+
+<!-- P3503909 -->
+He explains from the standpoint of the self. Just as in the orb of the Aditya, in our body there are, like rays, seven rays in the form of the six senses together with knowledge. By acts such as looking they guard the body daily, free from negligence. They pervade the body or the objects. When the living being is in the state of sleep they remain absorbed in that body in the form of the intellect. The dream that stirs the feelings of the living being occurs in this time of sleep. For the protection of the body, the self, of the nature of consciousness, which keeps awake, pervades the body. The vital breath, the radiant one, which digests food and the like, stays together with this self.
+
+<!-- P3503910 -->
+तेषामेषाऽपरा भवति (*teṣāmeṣā 'parā bhavati*) Of them there is this other verse. 37
+
+<!-- P3503911 -->
+To confirm that the seven sages are the rays, he cites another mantra that follows.
+
+<!-- P3503912 -->
+Thus the thirty-seventh section in the twelfth chapter of the Nirukta commentary composed by the revered sage Yaska is concluded.
+
+<!-- P3503913 -->
+Now the thirty-eighth section (khanda)
+
+<!-- P3503914 -->
+The thirty-eighth section
+
+<!-- P3503915 -->
+तिर्यग्बिलश्चमस ऊर्ध्वबुध्नो यस्मिन्यशो निहितं विश्वरूपं (*tiryagbilaścamasa ūrdhvabudhno yasminyaśo nihitaṃ viśvarūpaṃ*) The bowl with its opening sideways and its base upward, in which glory of every form is placed; अत्रासत ऋषयः सप्त साकं यो अस्य गोपामहतो बभूवुः (*atrāsata ṛṣayaḥ sapta sākaṃ yo asya gopāmahato babhūvuḥ*) here sit together the seven sages who became the guardians of this great one (Atharvaveda Samhita 10-8-9). तिर्यग्बिलश्चमस ऊर्ध्वबंधन ऊर्ध्वबोधनो वा यस्मिन्यशो निहितं सर्वरूपमत्रासत ऋषयः सप्त सहादित्यरश्मियो ये अस्य गोपामहतो बभूवुरित्यधिदैवतमथाध्यात्मं (*tiryagbilaścamasa ūrdhvabandhana ūrdhvabodhano vā yasminyaśo nihitaṃ sarvarūpamatrāsata ṛṣayaḥ sapta sahādityaraśmiyo ye asya gopāmahato babhūvurityadhidaivatamathādhyātmaṃ*) The bowl with its opening sideways, with its base upward or upward-awakening, in which glory of every form is placed; here sit the seven sages together with the rays of the Aditya, who became the guardians of this great one: so with reference to the deities. तिर्यग्बिलश्चमस ऊर्ध्वबंधन ऊर्ध्वबोधनो वा यस्मिन्यशो निहितं सर्वरूपमत्रासत ऋषयः सप्त सहेंद्रियाणि यान्यस्य गोप्त्याणि महतो बभूवुरित्यात्मगतिमाचष्टे (*tiryagbilaścamasa ūrdhvabandhana ūrdhvabodhano vā yasminyaśo nihitaṃ sarvarūpamatrāsata ṛṣayaḥ sapta sahendriyāṇi yānyasya goptyāṇi mahato babhūvurityātmagatimācaṣṭe*) Now with reference to the self: the bowl with its opening sideways, upward-binding or upward-awakening, in which glory of every form is placed; here sit the seven sages together with the senses that became the guardians of this great one; thus he describes the course of the self. देवा व्याख्यातास्तेषामेषा भवति (*devā vyākhyātāsteṣāmeṣā bhavati*) The deities have been explained; of them there is this verse. 38
+
+<!-- P3503916 -->
+तिर्यग्बिलश्चमस ऊर्ध्वबुध्नो यस्मिन्यशो निहितं विश्व रूपम् । (*tiryagbilaścamasa ūrdhvabudhno yasminyaśo nihitaṃ viśva rūpam |*) The bowl with its opening sideways and its base upward, in which glory of every form is placed. अत्रासत ऋषयः सप्त साकं यो अस्य गोपा महतो बभूवुः ॥ (*atrāsata ṛṣayaḥ sapta sākaṃ yo asya gopā mahato babhūvuḥ ‖*) Here sit together the seven sages who became the guardians of this great one.
+
+<!-- P3503917 -->
+(Atharvaveda Samhita 10-36)
+
+<!-- P3503918 -->
+44 **NOTE** He cites the mantra praising the seven sages, which gives the sense of rays. The orb of the Aditya, together with its holes of rays turned sideways, impels by giving light. Though it faces upward, it illumines everything. In this orb of rays water of many forms is gathered in abundance. The rays that protect the world are united in it and are joined with the deity presiding over the orb. They shine in all four directions by their nature of spreading.
+
+<!-- P3503919 -->
+तिर्यग्बिलश्चमस ऊर्ध्वबंधन ऊर्ध्वबोधनो वा यस्मिन् यशो निहितं सर्वरूपमत्रासत ऋषयः सप्त सहादित्यरश्मयो ये अस्य गोपा महतो बभूवुः । (*tiryagbilaścamasa ūrdhvabandhana ūrdhvabodhano vā yasmin yaśo nihitaṃ sarvarūpamatrāsata ṛṣayaḥ sapta sahādityaraśmayo ye asya gopā mahato babhūvuḥ |*) The bowl with its opening sideways, with its base upward or upward-awakening, in which glory of every form is placed; here sit the seven sages together with the rays of the Aditya, who became the guardians of this great one. इत्यधिदैवतम् ॥ (*ityadhidaivatam ‖*) So with reference to the deities.
+
+<!-- P3503920 -->
+He explains the mantra from the standpoint of the deities. The word yashas is read among the words for water (Nigha. 1-12). The rays in the orb of the Aditya themselves gather the water and protect it. The form बभूवुः (*babhūvuḥ*) is a lit in the sense of the present.
+
+<!-- P3503921 -->
+Now with reference to the self: तिर्यग्बिलश्चमस ऊर्ध्वबंधन ऊर्ध्वबोधनो वा, (*tiryagbilaścamasa ūrdhvabandhana ūrdhvabodhano vā,*) the bowl with its opening sideways, upward-binding or upward-awakening, यस्मिन्यशो निहितं सर्वरूपमत्रासत ऋषयः सप्त सहेंद्रियाणि यान्यस्य गोप्त्वाणि महतो बभूवुरित्यात्मगतिमाचष्टे (*yasminyaśo nihitaṃ sarvarūpamatrāsata ṛṣayaḥ sapta sahendriyāṇi yānyasya goptvāṇi mahato babhūvurityātmagatimācaṣṭe*) in which glory of every form is placed; here sit the seven sages together with the senses that became the guardians of this great one; thus he describes the course of the self.
+
+<!-- P3503922 -->
+He explains in the manner of the deities. The part with sideways strength is here the head. Because it drinks the sap it is the cup (chamasa). It holds up the body and is at the upper part. The head is also what gives knowledge. If it goes, the whole body perishes. In it the sense (or knowledge) denoted by the word glory is gathered in many forms and protects the body.
+
+<!-- P3503923 -->
+देवा व्याख्यातास्तेषामेषा भवति ॥ (*devā vyākhyātāsteṣāmeṣā bhavati ‖*) The deities have been explained; of them there is this verse. 38
+
+<!-- P3503924 -->
+The word deva comes next in order. It was explained earlier (Ni. 7-15) that he is a deva because he performs the work of giving and because he shines. Here, since it is said in the plural, it should be understood to mean the rays. The mantra that is spoken next sets forth the principal praise of the deities.
+
+<!-- P3503925 -->
+Thus the thirty-eighth section in the twelfth chapter of the Nirukta commentary composed by the revered sage Yaska is concluded.
+
+<!-- P3503926 -->
+Now the thirty-ninth section (khanda)
+
+<!-- P3503927 -->
+The thirty-ninth section
+
+<!-- P3503928 -->
+देवानां भद्रा सुमतिर्ऋजूयतां देवानां रातिरभिनो निवर्ततां ॥ (*devānāṃ bhadrā sumatirṛjūyatāṃ devānāṃ rātirabhino nivartatāṃ ‖*) May the gracious favour of the gods, who go straight, come to us; may the gift of the gods turn toward us. देवानां सख्यमुपसेदिमा वयं देवा न आयुः प्रतिरंतु जीवसे (*devānāṃ sakhyamupasedimā vayaṃ devā na āyuḥ pratirantu jīvase*) May we approach the friendship of the gods; may the gods lengthen our life that we may live (Rigveda Samhita 1-89-2). देवानां वयं कल्याण्यां मतावृजुगामिनामिति वा देवानां दानमभिनो निवर्ततां देवानां सख्यमुपसीदेम वयं देवा न आयुः प्रवर्धयंतु जीवनायु (*devānāṃ vayaṃ kalyāṇyāṃ matāvṛjugāmināmiti vā devānāṃ dānamabhino nivartatāṃ devānāṃ sakhyamupasīdema vayaṃ devā na āyuḥ pravardhayantu jīvanāyu*) May we be in the auspicious favour of the gods who go straight; or, the gift of the gods; may it turn toward us; may we approach the friendship of the gods; may the gods increase our life for living. विश्वे देवाः सर्वे देवास्तेषामेषा भवति (*viśve devāḥ sarve devāsteṣāmeṣā bhavati*) The Vishvedevas are all the gods; of them there is this verse. 39
+
+<!-- P3503929 -->
+देवानां भद्रा सुमतिर्ऋजूयतां देवानां रातिरभि नो निवर्तताम् । (*devānāṃ bhadrā sumatirṛjūyatāṃ devānāṃ rātirabhi no nivartatām |*) May the gracious favour of the gods who go straight, and the gift of the gods, turn toward us. देवानां सख्यमुपसेदिमा वयं देवा न आयुः प्र तिरंतु जीवसे ॥ (*devānāṃ sakhyamupasedimā vayaṃ devā na āyuḥ pra tirantu jīvase ‖*) May we approach the friendship of the gods; may the gods lengthen our life that we may live.
+
+<!-- P3503930 -->
+(Rigveda Samhita 1-6-15)
+
+<!-- P3503931 -->
+He cites the mantra that makes known the principal praise of the deities. May the mind of the rays of the Aditya's orb, which spread in all directions and are inclined to grace, be for us. May their gift in the form of the gain of wealth be ours. May we obtain the friendship of those rays in sacrificial acts. May those rays increase our life so that it lasts long.
+
+<!-- P3503932 -->
+देवानां वयं सुमतौ कल्याण्यां मतावृजुगामिना मृतुगामिनामिति वा, (*devānāṃ vayaṃ sumatau kalyāṇyāṃ matāvṛjugāminā mṛtugāmināmiti vā,*) May we be in the good favour of the gods, in the auspicious thought of those who go straight; or, of those who go in due season; देवानां दानमभितो निवर्त तां, (*devānāṃ dānamabhito nivarta tāṃ,*) may the gift of the gods turn toward us from every side; देवानां सख्यमुपसीदेम वयं देवा न आयुः प्रवर्धयंतु चिरंजीवनाय ॥ (*devānāṃ sakhyamupasīdema vayaṃ devā na āyuḥ pravardhayantu cirañjīvanāya ‖*) may we approach the friendship of the gods; may the gods increase our life for long living.
+
+<!-- P3503933 -->
+He explains the sense of the mantra. Since there is no covering in the orb, the rays go straight. The rays that go everywhere are here what the word deva denotes. Because of Vedic usage a lit is used in the sense of a prayer. He shows the derivation of the word Vishvedevas. This too has been explained. Here its meaning is the rays. The mantra that is spoken next sets forth the principal praise of the rays denoted by the word Vishvedevas.
+
+<!-- P3503934 -->
+देवानां भद्रा सुमतिर्ऋजूयतां देवानां रातिरभि नो नि वर्ततां । (*devānāṃ bhadrā sumatirṛjūyatāṃ devānāṃ rātirabhi no ni vartatāṃ |*) May the gracious favour of the gods who go straight, and the gift of the gods, turn toward us. देवानां सख्यमुप सेदिमा वयं देवा न आयुः प्र तिरंतु जीवसे ॥ (*devānāṃ sakhyamupa sedimā vayaṃ devā na āyuḥ pra tirantu jīvase ‖*) May we approach the friendship of the gods; may the gods lengthen our life that we may live. (2)
+
+<!-- P3503935 -->
+May the revered and excellent mind of the gods, who desire to obtain a true sacrificer, bring us grace. May the generous gift of the gods be turned toward us. May we also cultivate the friendship of those gods. May those gods make our life grow long.
+
+**Progress note:** Done through PDF page 703
