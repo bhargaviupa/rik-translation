@@ -17853,4 +17853,122 @@ has cited this sentence of the Shatapatha Brahmana and supported his meaning.
 <!-- P3505875 -->
 But the scholar Wilson, in explaining this word, divided it into two parts, chala and achala.
 
-**Progress note:** Done through PDF page 977
+<!-- done W0195 (PDF pp. 977-982) -->
+<!-- P3505876 -->
+Within it are collected 360 spokes, which are, as it were moveable and immoveable. (Rig-veda Translation, Vol. II, p. 78)
+
+<!-- P3505877 -->
+He has explained it as that which moves and that which does not move. So says Sayana.
+
+<!-- P3505878 -->
+चरिचलिपतिवदीनामच्याक्छ्याभ्यासस्य (*caricalipativadīnāmacyākchyābhyāsasya*) The reduplicative syllable of the roots char, chal, pat and vad takes an augment. (Pa. Su. 6-1-12-6)
+
+<!-- P3505879 -->
+Citing this sutra of Panini, he has explained that the word chala itself undergoes reduplication, and that here the word चलाचलासः (*calācalāsaḥ*) means simply that which is of the nature of moving. Among the three hundred and sixty parts in the one wheel in the form of the year, it is not possible that some are without movement. Therefore the meaning given by Sayana is proper in this context. It can be said that the meaning given by Wilson is wrong.
+
+<!-- P3505880 -->
+यस्ते स्तनः शशयो यो मयोभूर्येन विश्वा पुष्यसि वार्याणि (*yaste stanaḥ śaśayo yo mayobhūryena viśvā puṣyasi vāryāṇi*) Your breast, Sarasvati, which lies hidden, which brings happiness, by which you nourish all desirable things, यो रत्नधा वसुविद्यः सुदत्रः सरस्वति तमिह धातवे कः (*yo ratnadhā vasuvidyaḥ sudatraḥ sarasvati tamiha dhātave kaḥ*) which bestows treasures, finds wealth and gives well: make that breast ready for us to drink here. (49)
+
+<!-- P3505881 -->
+O Sarasvati, that breast of yours which gives satisfaction to the wise priests, which is of the form of good sound, which rests in your body, which breast of yours in the form of sound is the giver of happiness, by which you give all desired objects in abundance, which provides a delightful essence, and which is the finder and giver of wealth, make that breast fit for our drinking in this sacrificial rite.
+
+<!-- P3505882 -->
+This Rik, यस्ते स्तनः (*yaste stanaḥ*), is to be recited as the yajya mantra at the time of the abhishvava in the special rite called Pravargya; this is explained by the sutra of the Ashvalayana Shrautasutra यस्ते स्तनः शशयो यो मयोभूर्गौरमोमेदनु वत्सं मिषंतं (*yaste stanaḥ śaśayo yo mayobhūrgauramomedanu vatsaṃ miṣantaṃ*) (A. 4-7), and also, in the animal offering connected with Sarasvati, when the oblation is offered this Rik is to be recited as the yajya mantra; this is explained by the sutra of the Ashvalayana Shrautasutra यस्ते स्तनः शशयो यो मयोभूस्त्वं सोम प्र चिकितो मनीषेति द्वे (*yaste stanaḥ śaśayo yo mayobhūstvaṃ soma pra cikito manīṣeti dve*) the two beginning thus (A. 3-7).
+
+<!-- P3505883 -->
+The name Sarasvati is well known in the Rigveda in many places mostly as the name of a river. It is very rare for it to be the goddess of speech.
+
+<!-- P3505884 -->
+Though there is nothing to show distinctly that Saraswathi is ever anything more in the Rig-Veda than a river goddess, we find her identified in the Brahmanas, with वाक् (*vāk*), speech and in post Vedic mythology she has become goddess of eloquence and wisdom, invoked as a muse and regarded as the wife of Brahma. (Macdonell : Vedic Mythology, p. 87)
+
+<!-- P3505885 -->
+In the Rik Samhita the name Sarasvati is a river name. In the Brahmanas and later texts Sarasvati is called the goddess of speech, the wife of Brahma, and the giver of wisdom; this is the opinion of Western scholars such as Mac-Donell. But,
+
+<!-- P3505886 -->
+शं नो देवा विश्वदेवा भवंतु शं सरस्वती सह धीभिरस्तु (*śaṃ no devā viśvadevā bhavantu śaṃ sarasvatī saha dhībhirastu*) May the Vishvedevas, the gods, be a blessing to us; may Sarasvati with the prayers be a blessing. शमभिषाचः शमु रातिषाचः शं नो दिव्याः पार्थिवाः शं नो अप्याः (*śamabhiṣācaḥ śamu rātiṣācaḥ śaṃ no divyāḥ pārthivāḥ śaṃ no apyāḥ*) A blessing be those who protect, a blessing those who give; a blessing to us be the heavenly, the earthly, a blessing to us the watery ones. (Rigveda Samhita 7-35-11)
+
+<!-- P3505887 -->
+In this Rik, the gods who are in the three worlds, earth and so on, are prayed to, and peace and well-being are sought from them. Having addressed the gods of the three worlds as दिव्याः (*divyāḥ*) heavenly, पार्थिवाः (*pārthivāḥ*) earthly and अप्याः (*apyāḥ*) watery, it then prays separately to Sarasvati also with सरस्वती सह धीभिरस्तु (*sarasvatī saha dhībhirastu*) may Sarasvati be with the prayers. In this cited Rik there is no reason for it to be a river name. The goddess of speech is the deity intended here; in the same way, in the present Rik also the prayer is addressed to the goddess of speech, which is understood precisely from the description in the Rik and from the commentary of Sayana.
+
+<!-- P3505888 -->
+In the Nirukta the word Sarasvati is read both among the names of speech and among the names of rivers. (Ni. 2-23; 2-4) What we need in the present context is to know in what way the nature of Sarasvati, the presiding goddess of speech, is described. Not only in the Rik mantra cited above but in many other contexts in the Rik Samhita there is praise of Sarasvati as the goddess of speech. For example:
+
+<!-- P3505889 -->
+पावका नः सरस्वती वाजेभिर्वाजिनीवती (*pāvakā naḥ sarasvatī vājebhirvājinīvatī*) May Sarasvati, the purifier, rich in strength, with strengths, यज्ञं वष्टु धियावसुः (*yajñaṃ vaṣṭu dhiyāvasuḥ*) who is wealth through prayer, desire our sacrifice. [Rigveda Samhita 1-3-10]
+
+<!-- P3505890 -->
+In Riks such as this, identity of speech and Sarasvati is stated and the goddess of speech is praised. The author of the Nirukta, counting the deities Sarama and Sarasvati among the thirty-five deities beginning with श्येनः सोमः (*śyenaḥ somaḥ*) the hawk and Soma, has recited the above Rik (Rigveda Samhita 1-3-10) as an example and explained it. All the qualities of Sarasvati described in the present Rik (1-164-49) are praised in this Rik. The epithets पावका (*pāvakā*) purifier, वाजिनीवती (*vājinīvatī*) rich in strength, धियावसुः (*dhiyāvasuḥ*) wealth through prayer, and so on, show the nature of Sarasvati, the goddess of speech. She is the purifier; she herself is the one who is wealth through prayer.
+
+<!-- P3505891 -->
+Stating that the Aitareya Aranyaka explains the purport of this Rik in detail, Sayana has cited that passage in support of his meaning. The explanation of the meaning there is as follows.
+
+<!-- P3505892 -->
+पावका नः सरस्वती यज्ञं वष्टु धियावसुतेरिति वाग्वै धियावसुः (*pāvakā naḥ sarasvatī yajñaṃ vaṣṭu dhiyāvasuteriti vāgvai dhiyāvasuḥ*) May Sarasvati, the purifier, desire our sacrifice: speech indeed is the one who is wealth through prayer. वाचमेवास्मिंस्तद्दधाति य एवं वेद येषा च्छैवं विद्वानेतद्धोता शंसति (*vācamevāsmiṃstaddadhāti ya evaṃ veda yeṣā cchaivaṃ vidvānetaddhotā śaṃsati*) He who knows thus places speech in himself by it, and the Hotri who knows thus recites this. यज्ञं वष्ट्वति यदाह यज्ञं वहत्वित्येव तदाह (*yajñaṃ vaṣṭvati yadāha yajñaṃ vahatvityeva tadāha*) When he says may she desire the sacrifice, he says only this: may she carry the sacrifice. (Ai. A. 1-1-4)
+
+<!-- P3505893 -->
+Here the word dhi is explained as meaning only praise. The goddess of speech is the treasury of these hymns of praise. The one who knows this principle, or the Hotri who knows it, and the sacrificer for whom he recites it, also obtains the favour of the goddess of speech. Not only that, this goddess destroys all sins and brings purity of self to the sacrificer. It says that this goddess, pure herself and a purifier, is prayed to: यज्ञं वष्टु (*yajñaṃ vaṣṭu*) may she carry our sacrifice and join it to the gods. In the same way the author of the Nirukta,
+
+<!-- P3505894 -->
+महो आर्णः सरस्वती प्र चेतयति केतुना (*maho ārṇaḥ sarasvatī pra cetayati ketunā*) Sarasvati makes known the great flood by her banner; धियो विश्वावि राजति (*dhiyo viśvāvi rājati*) she shines over all prayers. (Rigveda Samhita 1-3-12)
+
+<!-- P3505895 -->
+has also cited and explained this Rik. In this Rik Sarasvati is stated to be a deity in the form of a river. In stating the characteristic of the word also, the author of the Nirukta has said that the same characteristic fits both contexts.
+
+<!-- P3505896 -->
+तत्र सरस्वतीत्येतस्य नदीवद्देवतावच्च निगमा भवंति (*tatra sarasvatītyetasya nadīvaddevatāvacca nigamā bhavanti*) Of this word Sarasvati there are Vedic passages that are like those of a river and like those of a deity. (Ni. 2-23)
+
+<!-- P3505897 -->
+सरस्वती (*sarasvatī*) Sarasvati. सर इत्युदकनाम सर्तेस्तद्वती (*sara ityudakanāma sartestadvatī*) Sara is a name of water, from the root sri, to flow; she is the one that has it. (Ni. 9-26)
+
+<!-- P3505898 -->
+The word सर (*sara*) is formed from the root सृ (*sṛ*), which gives the meaning to flow. It means water; that which has this sara is Sarasvati. This is the characteristic of Sarasvati in the form of a river; and it is stated that this same characteristic shows the nature of the word Sarasvati in the form of the goddess of speech also, by "सरस्वती व्याख्याता (*sarasvatī vyākhyātā*) Sarasvati has been explained" (Ni. 11-15).
+
+<!-- P3505899 -->
+It has been stated above that in the word धियावसुः (*dhiyāvasuḥ*), an epithet of Sarasvati, the Aitareya Aranyaka explains the word धी (*dhī*) as praise. The author of the Nirukta, by saying dhiyavasu is karmavasu, has explained the word dhi as action. In the Nirukta the word dhi is read among the names of action and also among the names of wisdom. (Ni. 3-1; Ni. 3-13) When the author of the Nirukta explained the word in the Rik महो अर्णः सरस्वती (*maho arṇaḥ sarasvatī*) as सर्वाणि प्रज्ञानानि (*sarvāṇi prajñānāni*) all kinds of wisdom (Ni. 12-27), he stated the meaning as all our meditation endowed with wisdom. And,
+
+<!-- P3505900 -->
+पथस्पथः परिगतेति वचस्या कामेन कृतो अभ्यानळर्कं (*pathaspathaḥ parigateti vacasyā kāmena kṛto abhyānaḷarkaṃ*) Having gone along every path, by the desire of speech the praise has been offered; स नो रासच्छुरुधश्चंद्राग्रा धियंधियं सीषधाति प्र पूषा (*sa no rāsacchurudhaścandrāgrā dhiyandhiyaṃ sīṣadhāti pra pūṣā*) may he give us glittering wealth, and may Pushan further every prayer. (Rigveda Samhita 6-49-8)
+
+<!-- P3505901 -->
+पावीरवी तन्यतुरेकपादजो दिवो धर्ता सिंधुरापः समुद्रियः (*pāvīravī tanyaturekapādajo divo dhartā sindhurāpaḥ samudriyaḥ*) The one with the thunderbolt, the roaring one, the one-footed unborn, the supporter of heaven, the river, the waters, the oceanic; विश्वे देवासः शृणवन् वचांसि मे सरस्वती सह धीभिः पुरंध्या (*viśve devāsaḥ śṛṇavan vacāṃsi me sarasvatī saha dhībhiḥ purandhyā*) may all the gods hear my words, and Sarasvati with the prayers and with abundance. (Rigveda Samhita 10-65-13)
+
+<!-- P3505902 -->
+In these Riks the word dhi is explained as sacrificial rites such as yajna. Whatever meaning is stated in the present Rik, it fits the context.
+
+<!-- P3505903 -->
+स्तनः (*stanaḥ*) breast: like a breast, प्राणिनामाप्यायनकारी लौकिकवैदिकसुशब्दरूपः स्तनः (*prāṇināmāpyāyanakārī laukikavaidikasuśabdarūpaḥ stanaḥ*) the breast in the form of good sound, worldly and Vedic, that nourishes the beings who stand in the place of infants. Sayana has explained that just as a breast gives milk and brings satisfaction to the people who are like infants, in the same way the word made of speech, in worldly form and in Vedic form, brings satisfaction to the wise priests; and सर्वप्राण्युपकारकं सूक्तमयं स्तनं (*sarvaprāṇyupakārakaṃ sūktamayaṃ stanaṃ*) the breast made of hymns, helpful to all beings. The Brihadaranyaka Upanishad recites this same mantra and shows that there is room for both kinds of meaning.
+
+<!-- P3505904 -->
+"अथैनं मात्रे प्रदाय स्तनं प्रयच्छति (*athainaṃ mātre pradāya stanaṃ prayacchati*) Then, having handed him to the mother, she gives the breast, saying यस्ते स्तनः (*yaste stanaḥ*) your breast" it states the rule that when a mother suckles her child this mantra is to be recited. "अथैनं मात्रे प्रदाय स्वांकस्थं स्तनं प्रयच्छति यस्ते स्तन इत्यादि मंत्रेण (*athainaṃ mātre pradāya svāṅkasthaṃ stanaṃ prayacchati yaste stana ityādi mantreṇa*) Then, having handed him to the mother, she gives the breast on her lap with the mantra beginning your breast" is what Shankaracharya has stated. (Br. U. Shankarabhashya. 6-4-27)
+
+<!-- P3505905 -->
+मयोभूः (*mayobhūḥ*) the giver of happiness: of those who taste flavour, सुखस्य भावयिता (*sukhasya bhāvayitā*) the bringer about of happiness. The meaning is the one who makes them experience the happiness of the flavour of speech. Or it means the one who draws the milk called rasa from the breast in the form of speech and gives joy. In the Brihadaranyaka, speech is compared to a cow and this purport is indicated.
+
+<!-- P3505906 -->
+वाचं धेनुमुपासीत तस्याश्चत्वारः स्तनाः स्वाहाकारो वषट्कारो हंतकारो स्वधाकारस्तस्यै द्वौ स्तनौ देवा उपजीवंति स्वाहाकारं च वषट्कारं च हंतकारं मनुष्याः स्वधाकारं पितरस्तस्याः प्राण ऋषभो मनो वत्सः (*vācaṃ dhenumupāsīta tasyāścatvāraḥ stanāḥ svāhākāro vaṣaṭkāro hantakāro svadhākārastasyai dvau stanau devā upajīvanti svāhākāraṃ ca vaṣaṭkāraṃ ca hantakāraṃ manuṣyāḥ svadhākāraṃ pitarastasyāḥ prāṇa ṛṣabho mano vatsaḥ*) One should worship speech as a cow. She has four breasts: the svaha call, the vashat call, the hanta call and the svadha call. Two of her breasts the gods live on, the svaha call and the vashat call; the hanta call, men; the svadha call, the fathers. Her bull is the breath and her calf is the mind. (Br. U. 5-8)
+
+<!-- P3505907 -->
+Speech is to be worshipped as a cow. This cow has four breasts. The four breasts are the svaha call, the vashat call, the hanta call and the svadha call. The svaha call and the vashat call supply the gods with food in the form of oblation and bring them satisfaction. The hanta call gives satisfaction to men and the svadha to the fathers. The breath is like a bull to this cow in the form of speech.
+
+<!-- P3505908 -->
+प्राणेन हि वाक्प्रसूयते (*prāṇena hi vākprasūyate*) For by the breath speech is brought forth. मनो वत्सः (*mano vatsaḥ*) The mind is the calf. मनसा हि प्रस्राव्यते (*manasā hi prasrāvyate*) For by the mind the milk is made to flow. मनसा ह्यालोचिते विषये वाक्प्रवर्तते (*manasā hyālocite viṣaye vākpravartate*) When a matter has been considered by the mind, speech proceeds. तस्मान्मनो वत्सस्थानीयं (*tasmānmano vatsasthānīyaṃ*) Therefore the mind stands in the place of the calf. (Shankarabhashya)
+
+<!-- P3505909 -->
+Since speech is brought forth by the breath, the breath is the bull. Since speech proceeds only after the mind has considered, the mind became the calf. Thus the fruit that is obtained from the milk of the cow of speech is described. The nature of the satisfaction obtained from it is also indicated.
+
+<!-- P3505910 -->
+What is described in the line येन विश्वा पुष्यसि वार्याणि (*yena viśvā puṣyasi vāryāṇi*) by which you nourish all desirable things, and the points indicated by the epithets रत्नधाः (*ratnadhāḥ*) bestower of treasures and वसुवित् (*vasuvit*) finder of wealth and the like, are described in the Chandogya, which states that speech alone is the support of all worlds, all beings and all kinds of dealings.
+
+<!-- P3505911 -->
+वाग्वाव नाम्नो भूयसी वाग्वा ऋग्वेदं विज्ञापयति यजुर्वेदं सामवेदमाथर्वणं चतुर्थमितिहासपुराणं पंचमं वेदानां वेदं पित्र्यं राशिं दैवं निधिं वाकोवाक्यमेकायनं देवविद्यां ब्रह्मविद्यां भूतविद्यां क्षत्रविद्यां नक्षत्रविद्यां सर्पदेवजनविद्यां दिवं च पृथिवीं च वायुं चाकाशं चापश्च तेजश्च देवांश्च मनुष्यांश्च पशूंश्च वयांसि च (*vāgvāva nāmno bhūyasī vāgvā ṛgvedaṃ vijñāpayati yajurvedaṃ sāmavedamātharvaṇaṃ caturthamitihāsapurāṇaṃ pañcamaṃ vedānāṃ vedaṃ pitryaṃ rāśiṃ daivaṃ nidhiṃ vākovākyamekāyanaṃ devavidyāṃ brahmavidyāṃ bhūtavidyāṃ kṣatravidyāṃ nakṣatravidyāṃ sarpadevajanavidyāṃ divaṃ ca pṛthivīṃ ca vāyuṃ cākāśaṃ cāpaśca tejaśca devāṃśca manuṣyāṃśca paśūṃśca vayāṃsi ca*) Speech is indeed greater than name. Speech makes known the Rigveda, the Yajurveda, the Samaveda, the Atharvana as the fourth, the Itihasa and Purana as the fifth, the Veda of the Vedas, the rules for the fathers, mathematics, the science of portents, the science of treasure, logic, ethics, the science of the gods, the science of Brahman, the science of beings, the science of the warrior, the science of the stars, the science of serpents and spirits; heaven and earth, air and space, water and fire, gods and men, cattle and birds **NOTE** धर्मं चाधर्मं च सत्यं चानृतं च साधु चासाधु च हृदयज्ञं चाहृदयज्ञं च यद्वै वाङ्नाभविष्यन्नधर्मो नाधर्मोऽव्यज्ञापयिष्यन्न सत्यं नानृतं (*dharmaṃ cādharmaṃ ca satyaṃ cānṛtaṃ ca sādhu cāsādhu ca hṛdayajñaṃ cāhṛdayajñaṃ ca yadvai vāṅnābhaviṣyannadharmo nādharmo 'vyajñāpayiṣyanna satyaṃ nānṛtaṃ*) righteousness and unrighteousness, truth and untruth, good and bad, the pleasant and the unpleasant: if speech did not exist, neither righteousness nor unrighteousness would be known, neither truth nor untruth **NOTE** वाचमुपास्वेति (*vācamupāsveti*) worship speech. (Cha. U. 7-2-1)
+
+<!-- P3505912 -->
+The principle of speech is greater than mere name. By speech alone the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda and all the Itihasas and Puranas are known. Heaven and earth, air, space, all gods, men and the like, and animals, birds and the like are known only by speech. Truth and untruth, good and bad, pleasant and unpleasant are known only by speech. If there were no speech there would be neither pleasant nor unpleasant, neither good nor bad. Therefore,
+
+<!-- P3505913 -->
+स यो वाचं ब्रह्मेत्युपास्ते (*sa yo vācaṃ brahmetyupāste*) He who worships speech as Brahman: यावद्वाचो गतं तत्रास्य यथा कामचारो भवति यो वाचं ब्रह्मेत्युपास्ते (*yāvadvāco gataṃ tatrāsya yathā kāmacāro bhavati yo vācaṃ brahmetyupāste*) as far as speech extends, there he moves at will, he who worships speech as Brahman.
+
+<!-- P3505914 -->
+(Cha. U. 7-2-2)
+
+**Progress note:** Done through PDF page 982
