@@ -12310,4 +12310,137 @@ Sadhyah: this word is read among the names of rays (Ni. 2-15). And in explaining
 <!-- P3504045 -->
 (Ai. Bra. 1-16)
 
-**Progress note:** Done through PDF page 720
+<!-- done W0142 (PDF pp. 720-726) -->
+<!-- P3504046 -->
+The metres are the Sadhyas. In the beginning they worshipped Agni with Agni (by churning fire), and as a result obtained the heavenly world. So it says. Sayana has stated this same thing with the words आदित्या आंगिरसश्च साध्या देवा उच्यंते (*ādityā āṅgirasaśca sādhyā devā ucyante*) "the Adityas and the Angirases are called the Sadhya gods", that is, the Adityas and the Angirases are well known as Sadhya deities. That the Angirases searched out Agni and brought him, and performed the worship of Agni, is described in many places. In the Rik Samhita and elsewhere this word has three kinds of application: as a personal name, as the name of a line of sages, and as a name belonging to a group of deities. In all three contexts a direct relation of the Angirases with Agni, who is of the form of sacrifice, is stated. First,
+
+<!-- P3504047 -->
+शौनको ह वै महाशालोऽंगिरसं विधिवदुपसन्नः पप्रच्छ (*śaunako ha vai mahāśālo 'ṅgirasaṃ vidhivadupasannaḥ papraccha*) Shaunaka, the great householder, approached Angiras in the proper manner and asked: कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवतीति (*kasminnu bhagavo vijñāte sarvamidaṃ vijñātaṃ bhavatīti*) "Venerable sir, by knowing what does all this become known?"
+
+<!-- P3504048 -->
+(Mundaka Upanishad 1-1-3)
+
+<!-- P3504049 -->
+Here it is stated that Angiras was a sage who knew the truth, and that he taught Shaunaka the knowledge of the sacrificial fire. Secondly,
+
+<!-- P3504050 -->
+This is the name of a line of sages. The original ancestor of that line is the sacrificial fire; from that sacrificial fire itself the sage named Angiras arose, and that line grew and flourished. This same matter is stated in the Rik Samhita also.
+
+<!-- P3504051 -->
+त्वमग्ने प्रथमो अंगिरा ऋषिर्देवो देवानामभवः शिवः सखा (*tvamagne prathamo aṅgirā ṛṣirdevo devānāmabhavaḥ śivaḥ sakhā*) You, O Agni, the first Angiras, the sage, the god, became the auspicious friend of the gods. (Rigveda Samhita 1-31-1)
+
+<!-- P3504052 -->
+As this matter is indicated in Riks of this kind, so also in the Aitareya Brahmana it is stated in passages such as योऽंगिरा आसंस्तेऽंगिरसोऽभवन् (*yo 'ṅgirā āsaṃste 'ṅgiraso 'bhavan*) "those who were Angiras became the Angirases" (Ai. Bra. 33-4). In the same way, the story that the sages called Angirases searched out the sacrificial fire hidden in a cave and obtained him is told in
+
+<!-- P3504053 -->
+त्वामग्ने अंगिरसो गुहा हितमन्वविंदंछ्रिश्रियोणं वनेवने (*tvāmagne aṅgiraso guhā hitamanvavindañchriśriyoṇaṃ vanevane*) O Agni, the Angirases found you hidden in the cave, resting in forest after forest. स जायसे मथ्यमानः सहो महत्त्वामाहुः सहसस्पुत्रमंगिरः (*sa jāyase mathyamānaḥ saho mahattvāmāhuḥ sahasasputramaṅgiraḥ*) You are born when churned, as strength; they call you great, the son of strength, Angiras. (Rigveda Samhita 5-11-6)
+
+<!-- P3504054 -->
+In passages of the Rik Samhita such as this, and in Brahmana passages such as समिद्भिर्ह्येतमंगिरस ऐंधतॆ (*samidbhirhyetamaṅgirasa aindhatè*) "for with fuel the Angirases kindled him" (Sha. Bra. 1-4-1-25)
+
+<!-- P3504055 -->
+and others, it is described. The Angirases, who obtained the sacrificial fire and worshipped that sacrificial fire with fire itself, are praised with gratitude and devotion in
+
+<!-- P3504056 -->
+अंगिरसो नः पितरो नवग्वा अथर्वाणो भृगवः सोम्यासः (*aṅgiraso naḥ pitaro navagvā atharvāṇo bhṛgavaḥ somyāsaḥ*) The Angirases are our fathers, the Navagvas, the Atharvans, the Bhrigus, the Soma-worthy. तेषां वयं सुमतौ यज्ञियानामपि भद्रे सौमनसे स्याम (*teṣāṃ vayaṃ sumatau yajñiyānāmapi bhadre saumanase syāma*) May we remain in the good thought of these worthy of sacrifice, and in their happy favour. (Rigveda Samhita 10-14-6)
+
+<!-- P3504057 -->
+Thus they are praised. One view is that those same Angirases are indicated as Sadhyas in the present Rik. This can be understood from the explanation of the Aitareya Brahmana and from the explanation of Sayana's commentary. Besides, the Sadhyas are said to belong to a special class of deities, to be guides for sacrifices and the like, and to have obtained an excellent world through the performance of sacrificial rites; they are praised greatly.
+
+<!-- P3504058 -->
+अथ यत्पंचमममृतं तत्साध्या उपजीवंति ब्रह्मणा मुखेन न वै देवा अश्नंति न पिबंत्येतदेवामृतं दृष्ट्वा तृप्यंति (*atha yatpañcamamamṛtaṃ tatsādhyā upajīvanti brahmaṇā mukhena na vai devā aśnanti na pibantyetadevāmṛtaṃ dṛṣṭvā tṛpyanti*) Now the fifth nectar, the Sadhyas live upon it through Brahman as the mouth; the gods neither eat nor drink; they are satisfied by merely seeing this nectar. (Chh. Up. 3-10-1)
+
+<!-- P3504059 -->
+With the help of the mouth of Brahman the Sadhyas partake of the fifth nectar. [The fifth nectar means the Upanishad. The purport is that they attain the vision of Brahman and enjoy bliss.] To partake does not mean to eat or to drink. The Sadhyas, who are gods, neither eat nor drink. The purport is that merely looking upon the nectar in the form of the Upanishad, they experience bliss.
+
+<!-- P3504060 -->
+ते एतेदेव रूपमभिसंविशंत्येतस्माद्रूपादुद्यंति (*te etedeva rūpamabhisaṃviśantyetasmādrūpādudyanti*) They enter this very form and rise up from this form. स य एतदेवममृतं वेद साध्यानामेवैको भूत्वा ब्रह्मणैव मुखेनैतदेवामृतं दृष्ट्वा तृप्यति स एतदेव रूपमभिसंविशत्येतस्माद्रूपादुदेति (*sa ya etadevamamṛtaṃ veda sādhyānāmevaiko bhūtvā brahmaṇaiva mukhenaitadevāmṛtaṃ dṛṣṭvā tṛpyati sa etadeva rūpamabhisaṃviśatyetasmādrūpādudeti*) He who thus knows this nectar becomes one of the Sadhyas, and is satisfied by seeing this nectar through Brahman as the mouth; he enters this very form and rises up from this form. (Chh. Up. 3-10-2, 3)
+
+<!-- P3504061 -->
+These Sadhyas obtain the form that lies within the sun. Again they obtain their existence from that same form. The wise man who knows this truth also becomes one of the Sadhyas. Partaking of the nectar in the form of the Upanishad, he obtains satisfaction of the self. He too obtains the very form that stands in the middle of the sun.
+
+<!-- P3504062 -->
+स यावदादित्य उत्तरत उदेतादक्षिणतोऽस्तमेता द्विस्तावधूर्ध्व उदेतार्वागस्त-मेता साध्यानामेव तावदाधिपत्यं स्वाराज्यं पर्येता (*sa yāvadāditya uttarata udetādakṣiṇato 'stametā dvistāvadhūrdhva udetārvāgasta-metā sādhyānāmeva tāvadādhipatyaṃ svārājyaṃ paryetā*) As long as the sun rises in the north and sets in the south, and twice as long rises above and sets below, for so long he will go about the lordship and sovereignty of the Sadhyas. (Chh. Up. 3-10-4)
+
+<!-- P3504063 -->
+This sacrificer who has obtained the form of the Sadhyas, and the wise man who knows the truth of sacrifice, obtain the sovereignty that the Sadhyas enjoy, and enjoy it as long as the sun's course, to the south and the north, upward and downward, continues. Thus the excellence of the sacrificial act is praised. The Shatapatha Brahmana cites the present Rik itself and explains it in this way.
+
+<!-- P3504064 -->
+यान्स्वै तान्त्सप्तपुरुषान् (*yānsvai tāntsaptapuruṣān*) Those seven persons. एकं पुरुषमकुर्वन्त्स प्रजापतिरभवत्स प्रजा असृजत प्रजाः सृष्ट्वोर्ध्व उदक्रामत्स एतं लोकमगच्छद्यत्रैष एतत्तपति नो ह तर्ह्यन्य एतस्मादत्र यज्ञिय अस तं यज्ञेनैव उप्स्ववध्रियंत (*ekaṃ puruṣamakurvantsa prajāpatirabhavatsa prajā asṛjata prajāḥ sṛṣṭvordhva udakrāmatsa etaṃ lokamagacchadyatraiṣa etattapati no ha tarhyanya etasmādatra yajñiya asa taṃ yajñenaiva upsvavadhriyanta*) They made them one person; he became Prajapati; he created creatures; having created creatures he went upward; he went to this world where he now burns; then there was no one else here worthy of sacrifice besides him; him they held back by sacrifice itself. (Sha. Bra. 10-2-2-1)
+
+<!-- P3504065 -->
+It was stated earlier that the seven persons were transformed into one person (Sha. Bra. 6-1-1-3). This unique person is Prajapati. Having created creatures, this Prajapati went upward to the world of the sun. Since there were no other animals for the sacrifice, the gods then made this Prajapati himself the sacrificial animal. Therefore,
+
+<!-- P3504066 -->
+तस्मादेतदृषिणाभ्यनूक्तं (*tasmādetadṛṣiṇābhyanūktaṃ*) Therefore this has been said by the sage. यज्ञेन यज्ञमयजंत देवा इति यज्ञेन हि तं यज्ञमयजंत देवास्तानि धर्माणि प्रथमान्यासन्निति ते हि धर्माः प्रथमो-क्रियंते ते ह नाकं महिमानः सचंतेति स्वर्गो वै लोको नाको देवा महिमानस्ते देवाः लोकग्ंसचंत ये तं यज्ञमयजन्नित्येतत् (*yajñena yajñamayajanta devā iti yajñena hi taṃ yajñamayajanta devāstāni dharmāṇi prathamānyāsanniti te hi dharmāḥ prathamo-kriyante te ha nākaṃ mahimānaḥ sacanteti svargo vai loko nāko devā mahimānaste devāḥ lokagṃsacanta ye taṃ yajñamayajannityetat*) "The gods worshipped the sacrifice with sacrifice": for with sacrifice the gods worshipped that sacrifice. "Those rites were the first": for those rites were performed first. "Those great ones attain the heaven": heaven is the world, the heaven; the gods are the great ones; those gods attain the world who worshipped that sacrifice. (Sha. Bra. 10-2-2-2)
+
+<!-- P3504067 -->
+They offered the sacrifice in the form of Prajapati by means of sacrifice. Since this rule was established first, the sages have said of it तानि धर्माणि प्रथमान्यासन् (*tāni dharmāṇi prathamānyāsan*) "those rites were the first". These rules pervaded the atmosphere. Therefore it is stated that those who perform by this sacrifice the sacrifice in the form of Prajapati go to heaven. In the same way all the deities, the sacrificers, are dwellers in heaven.
+
+<!-- P3504068 -->
+यत्र पूर्वे साध्यास्संति देवाः इति (*yatra pūrve sādhyāssanti devāḥ iti*) "Where the ancient Sadhya gods are." प्राणा वै साध्या देवास्त एतमग्र एवमु-साधयन्नेतदेव बुभूषंतस्त उ एवाप्येतर्हि साधयंति पश्चेदमन्यदभवद्य-जत्रमुमर्त्यस्य भुवनस्य भूनेति पश्चाहैवेवमन्यद्यज्ञियमास यत्किंचामृतं (*prāṇā vai sādhyā devāsta etamagra evamu-sādhayannetadeva bubhūṣantasta u evāpyetarhi sādhayanti paścedamanyadabhavadya-jatramumartyasya bhuvanasya bhūneti paścāhaivevamanyadyajñiyamāsa yatkiñcāmṛtaṃ*) The Sadhya gods are the vital breaths; in the beginning they accomplished him, wishing to become that; they accomplish it even now. "Afterwards this other, the worshipful, came into being through the greatness of the immortal world." And afterwards, in this way, there was another thing worthy of sacrifice, whatever is immortal. (Sha. Bra. 10-2-2-3)
+
+<!-- P3504069 -->
+The Sadhyas are inhabitants of this heaven from the earliest time. The seven vital breaths are these Sadhyas. In the beginning, in order to become the body of Prajapati, the seven vital breaths made him accomplished. Therefore this same matter is described in a passage of the Rik Samhita in this way.
+
+<!-- P3504070 -->
+पश्चेदमन्यदभवद्यजत्रममर्त्यस्य भुवनस्य भूना (*paścedamanyadabhavadyajatramamartyasya bhuvanasya bhūnā*) Afterwards this other, the worshipful, came into being through the greatness of the immortal world. सुपर्णो अंग सवितुर्गरुत्मान्पूर्वो जातः स उ अस्यानु धर्म (*suparṇo aṅga saviturgarutmānpūrvo jātaḥ sa u asyānu dharma*) The well-winged Garutman, O friend, of Savitri, was born first; and he is in accord with the law of this one. (Rigveda Samhita 10-149-3)
+
+<!-- P3504071 -->
+Only afterwards did this worshipful deity arise along with the immortal world. This supreme being is called the well-winged Garutman. With the help of this original being all the other immortal things became worthy of worship. Thus the meaning of the word Sadhya and of the word yajna is given and the relation between the two is stated. When this same mantra is read in the Purusha Sukta, Sayana has given a somewhat different meaning (Rigveda Samhita 10-90-16).
+
+<!-- P3504072 -->
+Devah means those who are of the form of the vital breaths of Prajapati; with sacrifice means यज्ञेन यथोक्तेन मानसेन संकल्पेन (*yajñena yathoktena mānasena saṅkalpena*) "with the sacrifice as described, with mental resolve"; yajnam means Prajapati, who is of the nature of the sacrifice described; ayajanta means they worshipped. The deities who are the vital breaths of Prajapati performed, by their mental resolve, the sacrifice in the form of Prajapati. That special worship became a help to the sustaining of the world.
+
+<!-- P3504073 -->
+Yatra means in which heaven, which is of the nature of the attainment of Virat. पूर्वे साध्याः पुरातना विराडुपास्तिसाधकाः संति (*pūrve sādhyāḥ purātanā virāḍupāstisādhakāḥ santi*) The ancient Sadhyas, who have accomplished the worship of Virat, are there. They attain heaven, which is of the nature of the attainment of Virat. This is the meaning given of this Rik in the Purusha Sukta: all these Sadhyas, who are of the form of the vital breaths of Prajapati and who worship the Virat Purusha, obtain the heaven that is fit for the attainment of the Virat Purusha. In the Aitareya Brahmana, praising this service of sacrifice, it says:
+
+<!-- P3504074 -->
+सैषा स्वर्ग्याहुतिर्यदि ह वा अस्यब्राह्मणोक्तो यदि दुरु- क्तोक्तो यजतेऽथ हैषाहुतिर्गच्छत्येव देवान्न पाप्मना संसृज्यते (*saiṣā svargyāhutiryadi ha vā asyabrāhmaṇokto yadi duru- ktokto yajate 'tha haiṣāhutirgacchatyeva devānna pāpmanā saṃsṛjyate*) This is the oblation that leads to heaven; even if he is a non-Brahmana, or even if he sacrifices after being spoken of with ill words, this oblation goes to the gods and he is not touched by sin. (Ai. Ba. 1-16)
+
+<!-- P3504075 -->
+According to the rule described in the mantra "yajnena yajnam ayajanta", and as the Sadhya and other deities followed it, those who serve the sacrifice with the sacrificial fire obtain the heavenly world. The oblations of one who performs the sacrifice knowing this truth reach the deities who dwell in heaven. Even if he is a non-Brahmana, or is blameworthy in some other way, the gain of heaven is assured to him. He becomes free from sin; so it is stated. In this way the purport of the present Rik is explained from the point of view of the deities, in the Shatapatha and other Brahmanas and in the Chhandogya and other Upanishads.
+
+<!-- P3504076 -->
+Thus ends the forty-first section in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska.
+
+<!-- P3504077 -->
+Now the forty-second section (khanda), the forty-second section.
+
+<!-- P3504078 -->
+सुगावो देवाः सुपथा अकर्म य आजग्मः सवनमिदं जुषाणाः। (*sugāvo devāḥ supathā akarma ya ājagmaḥ savanamidaṃ juṣāṇāḥ|*) O gods, we have made good cattle-ways and good paths for you who have come enjoying this libation. जक्षिवांसश्च पपिवांसश्च विश्वेऽस्मे धत्त वसवो वसूनि॥ (*jakṣivāṃsaśca papivāṃsaśca viśve 'sme dhatta vasavo vasūni‖*) Having eaten and drunk, all you Vasus, bestow wealth upon us. स्वागमनानि वो देवाः सुपथान्यकर्म य आगच्छत सवनानीमानि जुषाणाः खादितवंतः पीतवंतश्च सर्वेऽस्मासु धत्त वसवो वसूनि (*svāgamanāni vo devāḥ supathānyakarma ya āgacchata savanānīmāni juṣāṇāḥ khāditavantaḥ pītavantaśca sarve 'smāsu dhatta vasavo vasūni*) O gods, we have made easy arrivals and good paths for you who come enjoying these libations; having eaten and drunk, all you Vasus, place wealth in us. तेषा मेषापरा भवति (*teṣā meṣāparā bhavati*) Of these, this is the next verse. 42
+
+<!-- P3504079 -->
+सुगावो देवाः सुपथा अकर्म य अजग्मः सवनमिदं जुषाणाः जक्षिवांसश्च पपिवांसश्च विश्वेऽस्मे धत्त वसवो वसूनि (*sugāvo devāḥ supathā akarma ya ajagmaḥ savanamidaṃ juṣāṇāḥ jakṣivāṃsaśca papivāṃsaśca viśve 'sme dhatta vasavo vasūni*) O gods, we have made good cattle-ways and good paths for you who have come enjoying this libation; having eaten and drunk, all you Vasus, bestow wealth upon us. (Ya. Va. Sam. 8)
+
+<!-- P3504080 -->
+He cites the mantra that praises the Vasus. O deities named Vasus, all of you, come daily, rejoicing in this our sacrifice. For your easy going we have prepared libations fit for coming and going. We pray that you partake of the oblation in our sacrifice, drink the Soma juice, and bestow abundant wealth upon us.
+
+<!-- P3504081 -->
+स्वामनानि वो देवाः सुपथान्यकर्म य आगच्छत सव नानीमानि जुषाणाः (*svāmanāni vo devāḥ supathānyakarma ya āgacchata sava nānīmāni juṣāṇāḥ*) O gods, we have made good arrivals and good paths for you who come enjoying these libations; खादितवंतः पीतवंतश्च सर्वेऽ स्मासु धत्त वसवो वसूनि (*khāditavantaḥ pītavantaśca sarve ' smāsu dhatta vasavo vasūni*) having eaten and drunk, all you Vasus, place wealth in us.
+
+<!-- P3504082 -->
+He explains the meaning of the mantra. Since its application is stated in the samashti yajus at the third libation, the Vasus here are the deities of the heavenly region.
+
+<!-- P3504083 -->
+तेषा मेषापरा भवति (*teṣā meṣāparā bhavati*) Of these, this is the next verse. 42
+
+<!-- P3504084 -->
+Thus an example has been shown of the deity of the heavenly region, as stated earlier that the word Vasu occurs in all three regions. The mantra that follows describes the praise of the deities of the other two regions.
+
+<!-- P3504085 -->
+Thus ends the forty-second section in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska.
+
+<!-- P3504086 -->
+Now the forty-third section (khanda), the forty-third section.
+
+<!-- P3504087 -->
+ज्मयो अत्र वसवो रंत देवा उरावंतरिक्षे मर्जयंत शुभ्राः (*jmayo atra vasavo ranta devā urāvantarikṣe marjayanta śubhrāḥ*) O Vasu gods of the earth, rejoice here; and may the shining ones in the wide atmosphere gleam. अर्वाक्पथ उरुज्रयः कृणुध्वं श्रोता दूतस्य जग्मुषो नो अस्य (*arvākpatha urujrayaḥ kṛṇudhvaṃ śrotā dūtasya jagmuṣo no asya*) Make your paths turn towards us, swift and far-reaching; listen to the message of this messenger who has come to us. (Rigveda Samhita 7-49-3) ज्मयो अत्र वसवोऽरमंत देवा ज्मा पृथिवी तस्यां भवा उता चांतरिक्षे मर्जयंत गमयंत शुभ्राः शोभ माना अर्वाच एनान्सथो बहुजवाः कुरुध्वं शृणुत दूतस्य जग्मुषो नोऽस्याग्नेर्वाजिनो व्याख्यातास्तेषामेषा भवति (*jmayo atra vasavo 'ramanta devā jmā pṛthivī tasyāṃ bhavā utā cāntarikṣe marjayanta gamayanta śubhrāḥ śobha mānā arvāca enānsatho bahujavāḥ kurudhvaṃ śṛṇuta dūtasya jagmuṣo no 'syāgnervājino vyākhyātāsteṣāmeṣā bhavati*) The Vasu gods of the earth, jma meaning earth, those born on it, have rejoiced here; and in the atmosphere let the shining, resplendent ones move about; turn these chariots towards us, making them very swift; listen to the message of this messenger Agni who has come to us; the Vajins have been explained; of these this is the verse. 43
+
+<!-- P3504088 -->
+ज्मयो अत्र वसवो रंत देवा उरावंतरिक्षे मर्ज- यंत शुभ्राः। (*jmayo atra vasavo ranta devā urāvantarikṣe marja- yanta śubhrāḥ|*) O Vasu gods of the earth, rejoice here; and may the shining ones in the wide atmosphere gleam. अर्वाक्पथ उरुज्रयः कृणुध्वं श्रोता दूतस्य जग्मुषो नो अस्य (*arvākpatha urujrayaḥ kṛṇudhvaṃ śrotā dūtasya jagmuṣo no asya*) Make your paths turn towards us, swift and far-reaching; listen to the message of this messenger who has come to us. (Rigveda Samhita 7-4-6) **NOTE**
+
+<!-- P3504089 -->
+He cites the mantra that praises the Vasu deities of both regions. O Vasu deities of the earth, rejoice in this rite or in this world. Let the deities who move in the wide atmosphere also rejoice here, shining. Hear that Agni, your messenger, has conveyed our invitation to you. Having heard it, come turned towards us, with exceeding speed, by many ways of coming. **NOTE**
+
+**Progress note:** Done through PDF page 726
