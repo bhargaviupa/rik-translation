@@ -1,0 +1,7 @@
+p0230	ಖಂಡ ೮] ಐತರೇಯ	khanda number ೮ (printed like ಲ)	ಲ (letter) or other digit	65
+p0230	ಸರ್ವೋ ಹೈವ	ಸರ್ವೋ (conjunct ರ್ವ with long o)	ಸರ್ವೋ / ಸರ್ವೇ	80
+p0230	ಅಥ ಮಂತ್ರತಾತ್ಪರ್ಯೇ	ತಾತ್ಪರ್ಯೇ (e-vowel sign)	ತಾತ್ಪರ್ಯೇ / ತಾತ್ಪರ್ಯೋ	65
+p0230	ಅಥ ಮಂತ್ರತಾತ್ಪರ್ಯೇ	ಸವನಭಾಗ್ಭವತಿ	ಸವನಭಾಗ್ಭವತಿ / ಸವನಭಾಗ್ಭವತಿ with different conjunct	60
+p0230	ಮೇಲಿನ ಮಂತ್ರತಾತ್ಪರ್ಯದಲ್ಲಿ	space/colon-like dot after ಮೇಲಿನ (spot, not a letter)	ignored speck	70
+p0230	ಈಗ ನರಾಶಂಸ	ಶತ್ರುಗಳಿಂದ (ತ್ರು conjunct)	ಶತ್ರುಗಳಿಂದ / ಶತ್ರ್ಗ	75
+p0230	ಹಿಂದೆ ಹೇಳಿದ ... ಕೊಂಡು	ಅಪ್ಯಾಯನಗೊಳಿಸುವುದೂ ಆಪ್ಯಾಯಸ್ವ (dotted mark ':' between)	stray visarga-like mark omitted	60
