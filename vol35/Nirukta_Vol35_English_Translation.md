@@ -13935,4 +13935,101 @@ In अमृतं म आसन् (*amṛtaṃ ma āsan*) immortality is in my
 <!-- P3504582 -->
 अर्कः—जगत्स्रष्टाप्राणः (*arkaḥ—jagatsraṣṭāprāṇaḥ*) Arka: the life-breath that creates the world. The word arka is stated among the names of food (Ni. 3-9) and among the names of the thunderbolt (Ni. 2-11), and is used in the senses of god, mantra, food and tree (Ni. 5-4). Here the meaning explained is that it is Vayu, existing in the form of the life-breath, who creates the world, and a Brahmana sentence that supports this meaning is cited: "He went about worshipping; as he worshipped, आपो अजायंत अर्चते वै मे कमभूदिति तदेवार्कस्य अर्कत्वं (*āpo ajāyanta arcate vai me kamabhūditi tadevārkasya arkatvaṃ*) waters were born; he thought, for me who worship, happiness has indeed arisen; that is the arka-hood of the arka" (Sha. Bra. 10-6-3).
 
-**Progress note:** Done through PDF page 795
+<!-- done W0156 (PDF pp. 795-800) -->
+<!-- P3504583 -->
+त्रिधातुः रजसो विमानः—सः प्राणः अहं त्रेधा आत्मानं विभज्य तत्र वाय्वात्मना अंतरिक्षस्य विमाता अधिष्ठाता अस्मि (*tridhātuḥ rajaso vimānaḥ—saḥ prāṇaḥ ahaṃ tredhā ātmānaṃ vibhajya tatra vāyvātmanā antarikṣasya vimātā adhiṣṭhātā asmi*) That life-breath, having divided himself threefold, I am in that division, in the form of Vayu, the measurer and presiding deity of the atmosphere. In the preceding sentence the position of Agni on the earth, in the form of the entire class of enjoyers, was stated. Sayana explains that here the position of Agni in the atmosphere, in the form of Vayu, is stated: Agni, existing as the life-breath, is threefold (Agni, Vayu, Aditya), and so he exists in the atmosphere in the form of Vayu, one of these forms. The word rajas conveys various meanings, as in the statement of the author of the Nirukta: रजो रजतेः ज्योतिः रज उच्यते, उदकं रज उच्यते, लोका रजांस्युच्यंते, आस्कृगहनी रजसी उच्येते, (*rajo rajateḥ jyotiḥ raja ucyate, udakaṃ raja ucyate, lokā rajāṃsyucyante, āskṛgahanī rajasī ucyete,*) rajas is from the root rajati; light is called raja; water is called raja; the worlds are called rajas; the two, the earth and the heaven, are called rajasi (Ni. 4-19). It is explained that the word rajas is first given the meaning of world, and that here it is used in the sense of the atmospheric world in particular.
+
+<!-- P3504584 -->
+अजस्रो घर्मः—अजस्रो अनुपक्षिणो प्रकाशात्मा द्युलोकाधिष्ठाता आदित्योऽ हमस्मि (*ajasro gharmaḥ—ajasro anupakṣiṇo prakāśātmā dyulokādhiṣṭhātā ādityo ' hamasmi*) Ajasra ghrama: I am Aditya, unwasting, of the nature of light, the presiding deity of the heavenly world. The word gharma is also stated among the names of the day (Ni. 3-19). Here the meaning is explained as Aditya shining in the heavenly world in the form of light that is always of one kind (at all times) or that does not suffer destruction; and the state of Agni existing in the form of Aditya is explained thus: Agni exists in the heavenly world by this very form of Aditya.
+
+<!-- P3504585 -->
+हविः अस्मि—भोग्यं प्रसिद्धमस्ति तदप्यहमस्मि. (*haviḥ asmi—bhogyaṃ prasiddhamasti tadapyahamasmi.*) Havih asmi: the well-known enjoyed object exists; that too I am. The word havis is stated among the names of water (Ni. 2-24). It was stated before that the forms of Agni as the life-breath Vayu, as Agni himself and as Aditya are the forms of the enjoyer. Now (as the enjoyer-form and the enjoyed-form of the Self are explained) the state of Agni in the enjoyed form is described by the sentence Havih asmi. The enjoyed object, which the enjoyer necessarily needs, is different from the form of the enjoyer, and is fixed. Since in the experience of the nature of Brahman and Self, which arises from the direct realization of the Supreme Brahman, the distinction of enjoyer and enjoyed is not perceived, Agni, having obtained that experience, has made manifest that he exists in the form of both enjoyer and enjoyed. So it is described.
+
+<!-- P3504586 -->
+In the second meaning, the explanation of Sayana is of another kind: in this meaning, since Agni is of the form of the directly realized Supreme Brahman, his state of being the Self of all is made plain.
+
+<!-- P3504587 -->
+अग्निरस्मि— (*agnirasmi—*) Agnir asmi: for this sentence the explanation is देवानां हविःप्रापणात् अंगनादिगुणयुक्तोऽस्मि (*devānāṃ haviḥprāpaṇāt aṅganādiguṇayukto 'smi*) because I carry the offerings to the gods, I am endowed with qualities such as leading forward. Because he conveys to the gods the oblations offered by the sacrificers, I shall be endowed with the properties that take the form of the relation of subordinate and principal; thus the nature of Agni is stated.
+
+<!-- P3504588 -->
+जन्मना जातवेदाः— (*janmanā jātavedāḥ—*) Janmana jatavedah: in this sentence it is made plain that the word jatavedas is used in the sense of one who has knowledge from birth. The meaning is described that Agni is all-knowing from the moment he is born; or जातं सर्वं स्वात्मतया वेत्तीति (*jātaṃ sarvaṃ svātmatayā vettīti*) he knows all that is born as his own self; that is, Agni establishes his state of being the Self of all, in that everything that is produced exists in the form of his own Self.
+
+<!-- P3504589 -->
+घृतं मे चक्षुः— (*ghṛtaṃ me cakṣuḥ—*) Ghritam me chakshuh: having explained the meaning of this sentence as that what is well known in the world as ghee exists for Agni in the form of the eye, the commentator says यथा लोके चक्षुर्भासकं एवं मयि प्रक्षिप्तं घृतं मयि ज्वालामुत्पादयन् मम भासकं (*yathā loke cakṣurbhāsakaṃ evaṃ mayi prakṣiptaṃ ghṛtaṃ mayi jvālāmutpādayan mama bhāsakaṃ*) as in the world the eye illumines, so ghee poured into me, producing flame in me, illumines me. Just as in the world the eye makes manifest the power of seeing all things, the ghee offered in Agni produces the flame and makes the nature of Agni shine; thus the form of the eye for ghee is justified.
+
+<!-- P3504590 -->
+अमृतं म आसन्— (*amṛtaṃ ma āsan—*) Amritam ma asan: it is explained that the word amrita is used in the sense of प्रभारूपं अविनाशि ज्योतिः (*prabhārūpaṃ avināśi jyotiḥ*) light of the form of radiance, imperishable; that is, a luminous form shining with a radiance that suffers no destruction and does not abandon its own nature; and it is described that this shining luminous form is in the mouth of Agni.
+
+<!-- P3504591 -->
+त्रिधातुः अर्कः रजसो विमानः—प्राण (*tridhātuḥ arkaḥ rajaso vimānaḥ—prāṇa*) Tridhatu arkah rajaso vimanah: the nature of the life-breath, which is threefold as prana, apana and vyana, is also Agni himself. The worshipful nature of Vayu, by the very form of Agni,
+
+<!-- P3504592 -->
+50 **NOTE** shines in a special way in the atmosphere; thus, having explained it, the position of Agni in the atmosphere in the form of Vayu is stated.
+
+<!-- P3504593 -->
+अजस्रो घर्मः— (*ajasro gharmaḥ—*) By the sentence Ajasro gharmah, नैरंतर्येण संतापकारी सूर्यश्चाहमस्मि (*nairantaryeṇa santāpakārī sūryaścāhamasmi*) I am also the sun, who ceaselessly gives heat. The existence of Agni in the form of the sun is thus stated: at all times Agni himself exists even in the form of the sun, who produces heat (warmth) in the greatest degree for all.
+
+<!-- P3504594 -->
+हविरस्मि नाम— (*havirasmi nāma—*) Havir asmi nama: this sentence, it is described, conveys the meaning that Agni exists in the form of the oblation; and आज्यपुरोडाशादिरूपं हविरस्ति तदुपलक्षितं सर्वमप्यहमस्मि (*ājyapuroḍāśādirūpaṃ havirasti tadupalakṣitaṃ sarvamapyahamasmi*) the oblation exists in the form of ghee, cake and the like; I am all that is indicated by it. It is explained that the oblations in forms such as ghee and purodasha, and other kinds of enjoyed things as well, exist by the very form of Agni. By this the state of the Supreme Brahman as the Self of all, stated in the Shruti “सर्वं खल्विदं ब्रह्म” (*“sarvaṃ khalvidaṃ brahma”*) "All this is indeed Brahman" (Chha. U. 3-14-1), is also stated with regard to Agni; and अनेनाग्नेः सर्वात्मकत्वप्रति पादनेन परब्रह्मत्वं उक्तं भवति (*anenāgneḥ sarvātmakatvaprati pādanena parabrahmatvaṃ uktaṃ bhavati*) by this, through establishing that Agni is the Self of all, his state as the Supreme Brahman is stated. It is explained that since the all-embracing nature of Agni is established, the state of Supreme Brahman is stated here for Agni.
+
+<!-- P3504595 -->
+The author of the Nirukta, having made the declaration अथाते ऊर्ध्वगतिं व्याख्यास्यामः (*athāte ūrdhvagatiṃ vyākhyāsyāmaḥ*) Now we shall explain the upward course, and having said महांतॆ- मात्मानमेषग्र्गणः प्रवदंति, (*mahāntè- mātmānameṣagrgaṇaḥ pravadanti,*) these groups of verses proclaim the great Self, that is, the Rik verses describe the nature of the Supreme Self, filled with greatness, has cited this verse: अत्मजिज्ञासया आत्मानं प्रोवाचाग्निरस्मि जन्मना जातवेदाः (*atmajijñāsayā ātmānaṃ provācāgnirasmi janmanā jātavedāḥ*) from the desire to know the Self, he declared the Self: I am Agni, Jatavedas by birth (Ni. Kham-4). In the matter of making known the nature of the Self, Agni has told of his own experience of the Supreme Brahman.
+
+<!-- P3504596 -->
+Thus the tenth section in the thirteenth chapter of the Nirukta, composed by the sage Shri Yaska, is concluded.
+
+<!-- P3504597 -->
+Now the third section. The third section. अपश्यं गोपामनिपद्यमानमा च परा च पथिभिश्चरंतं (*apaśyaṃ gopāmanipadyamānamā ca parā ca pathibhiścarantaṃ*) I saw the guardian, never falling, moving by paths both near and far. स सध्रीचीः सविषूचीर्वसान आवरीवर्ति भुवनेष्वंतः (*sa sadhrīcīḥ saviṣūcīrvasāna āvarīvarti bhuvaneṣvantaḥ*) Clothed in rays that converge and diverge, he turns again and again in the midst of the worlds (Rigveda Samhita 1-164-31). आवरीवर्ति भुवनेष्वंतरित्यथैष महानात्मा सत्वलक्षस्तत्परं तद्ब्रह्म तत्सत्यं तत्सलिलं तदव्यक्तं तदस्पर्शं तदरूपं तदरसं तदगंधं तदमृतं तच्छुक्लं तन्निष्ठो भूतात्मा सैषा भूतप्रकृतिरित्येके (*āvarīvarti bhuvaneṣvantarityathaiṣa mahānātmā satvalakṣastatparaṃ tadbrahma tatsatyaṃ tatsalilaṃ tadavyaktaṃ tadasparśaṃ tadarūpaṃ tadarasaṃ tadagandhaṃ tadamṛtaṃ tacchuklaṃ tanniṣṭho bhūtātmā saiṣā bhūtaprakṛtirityeke*) "He turns again and again in the midst of the worlds": thus this great Self is marked by being; that is the Supreme, that is Brahman, that is truth, that is the primeval water, that is the unmanifest, that is without touch, without form, without taste, without smell, that is immortal, that is pure; the elemental self rests in it; some say this is the nature of beings. तत्क्षेत्रं तत्ज्ञानात् क्षेत्रज्ञमनुप्राप्य निरात्मकमथैष महानात्मा त्रिविधो भवति सत्वं रजस्तम इति (*tatkṣetraṃ tatjñānāt kṣetrajñamanuprāpya nirātmakamathaiṣa mahānātmā trividho bhavati satvaṃ rajastama iti*) That is the field; by knowledge of it, having reached the knower of the field, the selfless; then this great Self becomes threefold: sattva, rajas and tamas. सत्वं तु मध्ये विशुद्धं तिष्ठत्यभितो रजस्तमसी रज इति कामद्वेषस्तम इत्यविज्ञातस्य विशुद्ध्यतो विभूतिं कुर्वतः क्षेत्रज्ञ पृथक्त्वाय कल्पते प्रतिभातिलिंगे महानात्मा तमोलिंगो (*satvaṃ tu madhye viśuddhaṃ tiṣṭhatyabhito rajastamasī raja iti kāmadveṣastama ityavijñātasya viśuddhyato vibhūtiṃ kurvataḥ kṣetrajña pṛthaktvāya kalpate pratibhātiliṅge mahānātmā tamoliṅgo*) But sattva stands pure in the middle, with rajas and tamas on both sides; rajas is desire and hatred, tamas is ignorance; for one who is unknowing, who purifies himself and brings about glory, it conduces to separateness from the knower of the field; in the sign that appears, the great Self is marked by tamas; विद्या- प्रकाशलिंगस्तमोऽपि निश्चयलिंग आकाशः (*vidyā- prakāśaliṅgastamo 'pi niścayaliṅga ākāśaḥ*) marked by knowledge and light; even tamas is marked by certainty; it is space. 3.
+
+<!-- P3504598 -->
+अपश्यं गोपामनिपद्यमानमा च परा च पथिभिश्चरंतं (*apaśyaṃ gopāmanipadyamānamā ca parā ca pathibhiścarantaṃ*) I saw the guardian, never falling, moving by paths both near and far. स सध्रीचीः स विषूचीर्वसान आ वरीवर्ति भुवनेष्वंतः (*sa sadhrīcīḥ sa viṣūcīrvasāna ā varīvarti bhuvaneṣvantaḥ*) Clothed in rays that converge and diverge, he turns again and again in the midst of the worlds. 31.
+
+<!-- P3504599 -->
+I know Aditya, the protector of the universe, who never grows weary, who travels by paths such as the atmosphere, and who, by the forms of going and coming, moves in alternation both toward the world and away from it. That same Aditya, covering the worlds with his rays, which are gathered together in him and spread in many forms pervading the universe, goes round, by rising and setting, in the middle of the worlds that are his signs.
+
+<!-- P3504600 -->
+Since this verse beginning with अपश्यं गोपां (*apaśyaṃ gopāṃ*) Apashyam gopam has an application in the Pravargya at the time of the stotra, it is made plain by the sutra of the Ashvalayana Shrauta Sutra अपश्यं गोपामनिपद्यमानं स्रक्वे द्रप्सस्य (*apaśyaṃ gopāmanipadyamānaṃ srakve drapsasya*) I saw the guardian, never falling, at the corner of the drop **NOTE** (A. 4-6).
+
+<!-- P3504601 -->
+प्रवर्ग्ये अभिष्णवे ‘अपश्यं गोपां’ इत्येका विनियुक्ता (*pravargye abhiṣṇave ‘apaśyaṃ gopāṃ’ ityekā viniyuktā*) In the Pravargya, at the Abhishtava, one verse, "Apashyam gopam", is applied; thus Sayana cites the Ashvalayana Shrauta Sutra ‘अपश्यं गोपामनिपद्यमानः स्रक्वे द्रप्सस्य’ (*‘apaśyaṃ gopāmanipadyamānaḥ srakve drapsasya’*) "I saw the guardian, never falling, at the corner of the drop" (Ashva. Shrau. 4-6), and makes known the application of this mantra. It is a mantra to be recited at the time of the Pravargya sacrifice. But what the specific time within it is, Sayana has stated in his commentary on the Taittiriya Aranyaka: अथ सप्तमो महावीरावेक्षणमुच्यते (*atha saptamo mahāvīrāvekṣaṇamucyate*) now the seventh, the looking at the Mahavira, is stated. He has said, in the introductory part where this very mantra is commented on in the Aranyaka, that it is a mantra to be recited at the time of looking at the Mahavira. Therefore the meaning of this mantra must be given both as relating to the ritual action, the Pravargya, and as relating to spiritual knowledge. If the meaning is first given as relating to the ritual, the vessel called Mahavira is here compared to Aditya, who moves through the worlds; or else identity of the Mahavira and Aditya is stated. The motion of Aditya, in the form of rising and setting, which is perceptible to ordinary sight, is a matter known to the whole world. Even so, the epithets beginning विश्वस्य गोपां अनिपॆद्यमानं इत्यादि (*viśvasya gopāṃ anipèdyamānaṃ ityādi*) the guardian of the universe, never falling, and so on, describe the nature of Aditya as protector of the world, and that, although he moves continually for this purpose, he keeps an unimpaired nature.
+
+<!-- P3504602 -->
+असौ वा आदित्यो लोकंनृणायोतॆयामा (*asau vā ādityo lokaṃnṛṇāyotèyāmā*) That Aditya indeed, the world **NOTE**
+
+<!-- P3504603 -->
+(Sha. Bra. 8-7-2-7)
+
+<!-- P3504604 -->
+By sentences such as this, just as the unimpaired nature of Aditya is described in the Shatapatha and other works, here too the word anipadyamanam is explained as meaning Aditya, whose nature is such that he is not at all wearied although he keeps up an unbroken motion.
+
+<!-- P3504605 -->
+गोपां—सर्वस्य लोकस्य वृष्टिप्रकाशादिना गोपयितारं (*gopāṃ—sarvasya lokasya vṛṣṭiprakāśādinā gopayitāraṃ*) Gopam: the protector of the whole world by rain, light and the like. The meaning is: one who protects all the worlds both by giving rain and by spreading light. This very thing is praised in the Taittiriya Aranyaka by these sentences: अपश्यं गोपामित्याह (*apaśyaṃ gopāmityāha*) he says "I saw the guardian"; असौ वा आदित्यो गोपाः (*asau vā ādityo gopāḥ*) that Aditya is the guardian; स हीमाः प्रजा गोपायति (*sa hīmāḥ prajā gopāyati*) for he protects these creatures; तमेव प्रजानां गोप्तारं कुरुते (*tameva prajānāṃ goptāraṃ kurute*) he makes him the protector of creatures.
+
+<!-- P3504606 -->
+(Tai. A. 5-7-4)
+
+<!-- P3504607 -->
+The praise is made by these sentences. Sayana explains: उदयेन प्रकाशं कृत्वा सर्वाः प्रजा गोपायति (*udayena prakāśaṃ kṛtvā sarvāḥ prajā gopāyati*) by rising and making light, he protects all creatures.
+
+<!-- P3504608 -->
+अनिपॆद्यमानं....कदाचिदपि अविषण्णं (*anipèdyamānaṃ....kadācidapi aviṣaṇṇaṃ*) Anipadyamanam: never at any time dejected. Thus the constant state of Aditya is made known: one who is never weary.
+
+<!-- P3504609 -->
+अनिपॆद्यमानमित्याह (*anipèdyamānamityāha*) He says "anipadyamanam"; न ह्येष निपॆद्यते (*na hyeṣa nipèdyate*) for he does not fall.
+
+<!-- P3504610 -->
+(Tai. A. 5-7-4, 5)
+
+<!-- P3504611 -->
+Here भूमौ पतनाभावः। (*bhūmau patanābhāvaḥ|*) absence of falling to the earth. Sayana has explained that the Aranyaka's explanation is that Aditya, who stands in the atmosphere, has no occasion to fall upon the earth (Sa. Bha.).
+
+<!-- P3504612 -->
+सध्रीचीः (*sadhrīcīḥ*) Sadhrichih and vishuchih: these two words are epithets of the rays of Aditya. Vishuchih means rays that spread in various directions and in many places and cause affliction to the world. To make known that the rays not only spread directly from the presence of Aditya but are also centred in the moon and other planets, and there too, in different ways, pervade the world and spread a covering of light, Sayana explained the meaning of the word vishuchih by चंद्रभौमादित्यानां रात्रावपि प्रकातययत्रीः त्विषः (*candrabhaumādityānāṃ rātrāvapi prakātayayatrīḥ tviṣaḥ*) the rays of the moon, Mars and Aditya, shining even at night **NOTE**. This very thing is stated in the Taittiriya Aranyaka: स सध्रीचीस्सविषूचीर्वसान इत्याह (*sa sadhrīcīssaviṣūcīrvasāna ityāha*) he says "he, clothed in the converging and diverging"; सध्रीचीश्च ह्येष विषूचीश्चवसानः प्रजा अभि विपश्यति (*sadhrīcīśca hyeṣa viṣūcīścavasānaḥ prajā abhi vipaśyati*) for he, clothed in the converging and the diverging, looks upon creatures.
+
+<!-- P3504613 -->
+(Trai. A. 5-6-5) **NOTE**
+
+<!-- P3504614 -->
+This is stated in the form of an explanation. If all this relates to Aditya, Sayana has given, in the commentary on the Taittiriya Aranyaka, a meaning relating to the Mahavira, showing identity with Aditya in the Pravargya sacrifice. For the word gopam, the explanation is कर्मनिष्पादनेन रक्षकं (*karmaniṣpādanena rakṣakaṃ*) protector by accomplishing the rite. Because he causes the rite to be performed without obstacle, this epithet relates to the Mahavira. For the word anipadyamanam the explanation is विनाशरहितं अथवा आदित्यरूपेण पतनरहितं (*vināśarahitaṃ athavā ādityarūpeṇa patanarahitaṃ*) free from destruction, or free from falling by being in the form of Aditya. The meaning is: that which is free from destruction, or, being in the form of Aditya, free from falling. All these are meanings relating to the ritual. Showing the fitness of these epithets from the spiritual point of view as well, it may also be explained that the Supreme Brahman himself is of the nature of Aditya; therefore all these descriptions are descriptions of the Supreme Brahman.
+
+**Progress note:** Done through PDF page 800
