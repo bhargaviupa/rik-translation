@@ -13729,4 +13729,122 @@ the thirteenth section is concluded.
 <!-- P3504514 -->
 Sayana has stated that besides the meaning given above in the explanation, another meaning can also be given for the verse. सोम उताक्षाभवत्पूर्वं तं देवाः शकृतापचन् (*soma utākṣābhavatpūrvaṃ taṃ devāḥ śakṛtāpacan*) Soma was formerly also a bull; the gods cooked him with dung. यज्ञार्थे तद्भवो धूमो मेघ आस्मीत् तदुच्यते (*yajñārthe tadbhavo dhūmo megha āsmīt taducyate*) The smoke born from that for the sacrifice became a cloud; this is what is said. तत्परत्वेन वा मंत्रो व्याख्येयोऽयं विचक्षणैः (*tatparatvena vā mantro vyākhyeyo 'yaṃ vicakṣaṇaiḥ*) Or this mantra is to be explained by the wise as having that as its subject. In the past the gods cooked with dung Soma, the one who sprinkles the fruits **NOTE**. The smoke produced for the sacrifice became a cloud. That matter is told here. It is said that those who know may give the meaning of this mantra by indicating that context also. The explanation of the present verse follows the meaning of शकमयं धूमं (*śakamayaṃ dhūmaṃ*) the smoke made of dung. Sayana's meaning is शकृन्मयं शुष्कगोमयसंभूतं धूमं (*śakṛnmayaṃ śuṣkagomayasambhūtaṃ dhūmaṃ*) smoke made of dung, produced from dried cow-dung, that is, smoke produced from dry cow-dung cakes. The setting of the story that he gives also suggests this same meaning. But since the name Shakadhuma is used elsewhere both as a given name and as a meaningful name, one must examine what the different meanings are that are fixed for this word in other scriptural texts. The scholar Monier-Williams, in his Sanskrit-English Dictionary, gives three meanings for this word and shows the authorities for all of them. (1) The smoke of burnt or burning cow-dung. Smoke produced from cow-dung (dung cakes). Atharva-Veda. (2) Name of a Nakshatra. The name of a star. Atharva-Veda. (3) A Priest who argues by means of-dung. A Brahmana who argues taking cow-dung as his witness. (Kaushika Paribhasha Sutra.) In the Brihaddevata, referring to the present verse, shaka is explained as cloud. मेघो शकस्तस्य धूमः सलिलं वास एव वा (*megho śakastasya dhūmaḥ salilaṃ vāsa eva vā*) The cloud is the dung; its smoke is the water, or the garment itself. सोम उक्षा भवंतस्य पावकाश्च त्रयोऽधिपाः (*soma ukṣā bhavantasya pāvakāśca trayo 'dhipāḥ*) Soma is the bull, and the three fires are his lords. (Bri. De. 1-45)
 
-**Progress note:** Done through PDF page 785
+<!-- done W0154 (PDF pp. 786-791) -->
+<!-- P3504515 -->
+The word shaka is used in the sense of cloud. Water is its smoke. Or it may be the garment that is the covering of the cloud. Soma is the bull. [The sprinkler.] In this way the meanings of the words shaka, dhuma and soma are given. The scholar Mocdonell, in translating this passage of the Brihaddevata, cites in his note a verse of the Meghaduta, धूमज्योतिस्सलिलमरुतां सन्निपातः क्व मेघः (*dhūmajyotissalilamarutāṃ sannipātaḥ kva meghaḥ*) what is the cloud, a union of smoke, light, water and winds ... (Meghaduta 5), and says that the idea suggested by shakadhuma is expressed also in this description. But in the Brihaddevata it is said that the smoke itself is water. In the Atharvaveda Shakadhuma is described as the king of the stars. यद्राजानं शकधूमं नक्षत्राण्यकृण्वत (*yadrājānaṃ śakadhūmaṃ nakṣatrāṇyakṛṇvata*) When the stars made Shakadhuma their king, भद्राहमस्मै प्रायच्छन्नत्ततो राष्ट्रमजायते (*bhadrāhamasmai prāyacchannattato rāṣṭramajāyate*) they gave him a blessed day; from that, sovereignty was born. All the stars, having made Shakadhuma their king and having produced for him an auspicious day, said: "This is your sovereignty." भद्राहमस्तु नः सायं भद्राहं प्रातरस्तु नः (*bhadrāhamastu naḥ sāyaṃ bhadrāhaṃ prātarastu naḥ*) May we have a blessed day in the evening, may we have a blessed day in the morning; भद्राहमस्मभ्यं त्वं शकधूम सदा कृणु (*bhadrāhamasmabhyaṃ tvaṃ śakadhūma sadā kṛṇu*) O Shakadhuma, always make a blessed day for us. Make our day, at midday, in the evening and in the morning, accompanied by an auspicious atmosphere. यो नो भद्राहमकरस्सायंप्रातरथो दिवा (*yo no bhadrāhamakarassāyamprātaratho divā*) He who made a blessed day for us, evening, morning and by day, तस्मै ते नक्षत्रराज शकधूम सदा नमः (*tasmai te nakṣatrarāja śakadhūma sadā namaḥ*) to you, king of the stars, O Shakadhuma, always homage. (Atharvaveda 6-128-1 to 3) O Shakadhuma, king of the stars, who make everything auspicious for us in the evening, in the morning and at midday, we shall always bow to you. [There are also variant readings in the passages cited here.] In examining the matter of Shakadhuma as stated in these passages of the Atharvaveda, the scholar Bloom-field discussed the opinions of some other Western scholars and gave his own explanation. Among them, reporting the opinion of one Weber, he says: "Weber, recognising शकधूम, (*śakadhūma,*) as the word on which the interpretation depends, takes it has equivalent to the शकमयधूम (*śakamayadhūma*) of R. V. I-164-43, 'the smoke that rises from burning cow-dung' a well-known fuel and surmises that it may be the first morning fire, kindled while the stars are still shining, and indicating by its rising or falling smoke the weather of the breaking day."
+
+<!-- P3504516 -->
+(American Journal of Philology. Vol. VII. P. 486)
+
+<!-- P3504517 -->
+According to the scholar Weber, the shakadhuma mentioned in the Atharvaveda and the shakamaya dhuma mentioned in the Rigveda Samhita are words of the same meaning. What is described here is the smoke produced from dung cakes rising into the sky in the morning while the stars are still shining. From the manner in which this smoke goes upward, the character of that day is known. Therefore shakadhuma is a means of telling the day. Explaining the meaning of Atharvaveda 6-128-3 cited above, the scholar Whitney, who has translated the Atharvaveda into English, states his opinion in this way. **NOTE**
+
+<!-- P3504518 -->
+One may conjecture that it is the Milkly-way, which is not uniike a thin line of smoke drawd across the sky, that is the real king of asterisms, and that its imitation by a column of the heavy smoke of burning is what was relied on to counteract any evil influences from the asterisms ; or the behaviour of such smoke, as rising upward or honging low, may have been really a weather-sign.
+
+<!-- P3504519 -->
+(Harvard Oriental Series. Vol. 7. P. 378.)
+
+<!-- P3504520 -->
+The cluster of stars (Milky-way) that resembles the very shape of the smoke arising from cow-dung is here designated shakadhuma. The evil results that may arise from the stars are averted by worshipping it. For that very reason the prayer is made: भद्राहमुस्त्तॆ नः सायं (*bhadrāhamusttè naḥ sāyaṃ*) may we have a blessed day in the evening. Or, as Weber says, the rising and falling of the smoke may be described here. The line of smoke spreading upward in the sky shows the character of the weather of that day by its straight rising and by its crooked spreading according to the weather. The meaning is that this shakadhuma is described in the present verse also.
+
+<!-- P3504521 -->
+In the Kaushika Paribhasha Sutra (VIII. 17), the word shakadhuma is used as a synonym for the Brahma priest, who plays the chief part in the sacrifice.
+
+<!-- P3504522 -->
+प्रैमंदो शीरशललुपपधानशकधूम जरंतः (*praimando śīraśalalupapadhānaśakadhūma jarantaḥ*) Shakadhuma, the aging ones ... **NOTE**
+
+<!-- P3504523 -->
+Commenting on this sentence, Darila has explained it as: शकधूम (*śakadhūma*) shakadhuma, ब्राह्मणः (*brāhmaṇaḥ*) a Brahmana ... एतानि जीर्णानि प्रत्येतव्यानि (*etāni jīrṇāni pratyetavyāni*) these worn things are to be replaced. Moreover, in this same Kaushika Sutra it is stated that a merchant who travels to another place should recite chapter 6-135 of the Atharvaveda, which contains praise of Shakadhuma, at his times of worship, and pray to Shakadhuma. (Kau. Su. 50-13)
+
+<!-- P3504524 -->
+In this way different meanings are given for the word shakadhuma in different places. Although it is hard to say exactly which meaning applies in the description of the present verse, the Brihaddevata is the authority for us in this context. According to that authority, if the word shaka is taken to mean cloud and the word dhuma to mean water or its garment, the meaning fits this context. Moreover, the preceding mantras also contain a description of the falling of rain. Or, as Sayana has explained, it can be said to be the line of smoke arising from the flame of cow-dung, which is the cause of the origin of the cloud.
+
+<!-- P3504525 -->
+विषूवता–व्याप्तिमता (*viṣūvatā–vyāptimatā*) By the pervading one; the meaning is: by the pervading line of smoke.
+
+<!-- P3504526 -->
+उक्षाणं–फलस्य (*ukṣāṇaṃ–phalasya*) Uksanam, the sprinkler of fruit; the meaning is one who pours out desired objects. This word is formed from the root uksh, which gives the meaning of sprinkling, pouring. It means the deity who gives desired objects to devotees. The author of the Nirukta has read the word uksan among the names of the bull (Ni. 3-13). Moreover the Rigveda Samhita.
+
+<!-- P3504527 -->
+वृषाकपायि रेवति सुपुत्र आदु सुस्नुषे (*vṛṣākapāyi revati suputra ādu susnuṣe*) O Vrishakapayi Revati, mother of a good son, and for a good daughter-in-law, घसत्त इंद्र उक्षणः प्रियं काचित्करं हविर्विश्वस्मादिंद्र उत्तरः (*ghasatta indra ukṣaṇaḥ priyaṃ kācitkaraṃ havirviśvasmādindra uttaraḥ*) Indra will eat your bulls; a dear oblation made by someone; Indra is higher than all.
+
+<!-- P3504528 -->
+(Rigveda Samhita 10-86-13)
+
+<!-- P3504529 -->
+Having cited this verse, in giving the meaning of the word ukshana in it, the author says: उक्षण उक्षतेर्वृद्धिकर्मणः उक्षंत्युदकेनेति वा (*ukṣaṇa ukṣatervṛddhikarmaṇaḥ ukṣantyudakeneti vā*) ukshana is from the root uksh, in the sense of growth; or because they sprinkle with water (Ni. 12-9). Since it is formed from the root uksh, which gives the meaning of growing, in that context he has said that it means one who grows with water. In general the word uksha is also used in the meanings of strength and capacity. That is, the purport lies in the capacity for sprinkling.
+
+<!-- P3504530 -->
+शे जज्ञिरे दिव ऋष्वास उक्षणो रुद्रस्य मर्या असुरा अरेपसः (*śe jajñire diva ṛṣvāsa ukṣaṇo rudrasya maryā asurā arepasaḥ*) They were born of heaven, lofty, bulls, men of Rudra, lords, faultless; पावकासः शुचयः सूरा इव सत्वानो न द्रप्सिनो घोरवर्पसः (*pāvakāsaḥ śucayaḥ sūrā iva satvāno na drapsino ghoravarpasaḥ*) purifying, bright like suns, strong, not drops, of terrible form.
+
+<!-- P3504531 -->
+(Rigveda Samhita 1-64-2)
+
+<!-- P3504532 -->
+यज्ञस्य केतुं प्रथमं पुरोहितं हविष्मंतॆ ईळते सप्त वाजिनं (*yajñasya ketuṃ prathamaṃ purohitaṃ haviṣmantè īḷate sapta vājinaṃ*) The seven offerers of oblations praise the banner of the sacrifice, the first priest, the swift one; शृण्वंतॆमग्निं घृतपृष्ठमुक्षणं पृणंतं देवं पृणते सुवीर्यं (*śṛṇvantèmagniṃ ghṛtapṛṣṭhamukṣaṇaṃ pṛṇantaṃ devaṃ pṛṇate suvīryaṃ*) hearing Agni, the ghee-backed bull, the god who fills, he fills with good heroism the one who fills.
+
+<!-- P3504533 -->
+(Rigveda Samhita 10-122-4)
+
+<!-- P3504534 -->
+In all such verses the word uksha indicates sprinkling or the capacity for sprinkling, that is, its power. The purport is that in the present verse also Soma is one who has the capacity for sprinkling, that is, the capacity to provide desired objects.
+
+<!-- P3504535 -->
+पृश्निं—पृश्निः वल्लीरूपः सोमः (*pṛśniṃ—pṛśniḥ vallīrūpaḥ somaḥ*) Prishni: Soma in the form of a creeper. It is an epithet of Soma. In general the word prishni is used as a synonym for Aditya; the author of the Nirukta has read this word among the names of the sky and among the names of Aditya (Ni. 1-13). Afterwards, giving the derivation of this word with reference to Aditya, he explains in this way.
+
+<!-- P3504536 -->
+पृश्निरादित्यो भवति (*pṛśnirādityo bhavati*) Prishni is Aditya. प्राश्नुते एनं वर्ण इति नैरुक्ताः संस्पृष्टा रसान् (*prāśnute enaṃ varṇa iti nairuktāḥ saṃspṛṣṭā rasān*) The etymologists say that colour pervades him; he touches the juices. संस्पृष्टाभासं ज्योतिषां (*saṃspṛṣṭābhāsaṃ jyotiṣāṃ*) He is touched by the radiance of the luminaries. संस्पृष्टो भासेति वा (*saṃspṛṣṭo bhāseti vā*) Or he is touched by the radiance.
+
+<!-- P3504537 -->
+(Ni. 2-14)
+
+<!-- P3504538 -->
+According to the ancient authors of the Nirukta, Aditya has the name Prishni because he is pervaded by radiance, which is प्राचीन निरुक्तकारर मत (*prācīna niruktakārara mata*) the view of the ancient authors of the Nirukta. Yaska's explanation is that this epithet describes the nature of Aditya because he gathers together the flowing juices and gathers together all the radiances of the orbs of light.
+
+<!-- P3504539 -->
+अथ द्यौराविष्टा ज्योतिर्भिः पुण्यकृद्भिश्च (*atha dyaurāviṣṭā jyotirbhiḥ puṇyakṛdbhiśca*) Then the sky is entered by lights and by the doers of good deeds.
+
+<!-- P3504540 -->
+(Ni. 2-14)
+
+<!-- P3504541 -->
+The authors of the Nirukta have stated the meaning of this word, saying that the heaven also has the epithet prishni because it is filled with lights and with good deeds. In the present verse also, the same meaning, beginning with प्राश्नुते तेन फलं (*prāśnute tena phalaṃ*) he enjoys the fruit by it, states the nature of Soma and is an epithet of him.
+
+<!-- P3504542 -->
+Viras: विविधेरणकुशलाः ऋत्विजः (*vividheraṇakuśalāḥ ṛtvijaḥ*) the priests who are skilled in various movements. It is an epithet of the priests who are engaged in many kinds of sacrificial and other work. The author of the Nirukta, showing the derivation of this word,
+
+<!-- P3504543 -->
+वीरवंतः (*vīravantaḥ*) Possessed of heroes. कल्याणवीरा वा (*kalyāṇavīrā vā*) Or having excellent heroes. वीरो वीरयत्यमित्रान् (*vīro vīrayatyamitrān*) A hero scatters his enemies. वेतेर्वासाद्ध्गतिकर्मणो वीरयतेर्वा (*vetervāsāddhgatikarmaṇo vīrayatervā*) Or from the root vi, in the sense of motion, or from the root vir.
+
+<!-- P3504544 -->
+(Ni. 1-7)
+
+<!-- P3504545 -->
+This epithet is used because they scatter and drive away enemies. He has stated that this word may be formed either from the root vi, meaning to move, or from the root vir, meaning strength. Since the priests also have this capacity, it is an epithet of them in the present verse.
+
+<!-- P3504546 -->
+द्वादश प्रधयश्चक्रमेकं त्रीणि नभ्यानि क उ तच्चिकेत (*dvādaśa pradhayaścakramekaṃ trīṇi nabhyāni ka u tacciketa*) Twelve rims, one wheel, three naves; who has understood that? तस्मिन्त्साकं त्रिशता न शंकवोऽर्पिताः षष्टिर्न चलाचलासः (*tasmintsākaṃ triśatā na śaṅkavo 'rpitāḥ ṣaṣṭirna calācalāsaḥ*) In it are fixed together three hundred pegs, as it were, and sixty that do not move. (48)
+
+<!-- P3504547 -->
+The one Aditya is called Indra, Mitra and Agni. Moreover, he is the heavenly Self, Garutman, who has an excellent flight. The wise priests speak of the one Supreme Self, who is one in nature, in many ways, as Agni, as Yama and as Matarishvan.
+
+<!-- P3504548 -->
+In the sacrifice called Varshakameshti three lumps are to be offered. When the third of them is offered, this verse beginning कृष्णं नियोनां (*kṛṣṇaṃ niyonāṃ*) with the dark path is to be recited as the introductory mantra; this is explained by the sutra of the Ashvalayana Shrauta Sutra, कृष्णं नियोनां हरयः सुपर्णा नियुत्संतो ग्राम जितो यथा नरः (*kṛṣṇaṃ niyonāṃ harayaḥ suparṇā niyutsanto grāma jito yathā naraḥ*) the dark path, the golden-yellow ones with fair wings, like men desiring to win a village. (A- 2-13)
+
+<!-- P3504549 -->
+The meaning that Sayana gives for this verse differs a little from the explanation of the author of the Nirukta. For कृष्णं नियोनं (*kṛṣṇaṃ niyonaṃ*) krishnam niyonam Sayana has given the meaning कृष्णवर्णं मेघं (*kṛṣṇavarṇaṃ meghaṃ*) a dark-coloured cloud, that is, a cloud of dark colour. In the Nirukta the meaning given is कृष्णं निरयणं रात्रिं (*kṛṣṇaṃ nirayaṇaṃ rātriṃ*) the dark path, the night. The Nirukta on this verse is as follows.
+
+<!-- P3504550 -->
+कृष्णं निरयणं रात्रिरादित्यस्य हरयः सुपर्णा हरणा आदित्यरश्मयस्ते यदामु- तोऽर्वांचः पर्य्यवर्तंते सहस्थानादुदकस्यादित्यादथ घृतेनोदकेन पृथिवी व्युद्यते (*kṛṣṇaṃ nirayaṇaṃ rātrirādityasya harayaḥ suparṇā haraṇā ādityaraśmayaste yadāmu- to 'rvāñcaḥ paryyavartante sahasthānādudakasyādityādatha ghṛtenodakena pṛthivī vyudyate*) The dark path is the night of Aditya; the golden-yellow ones with fair wings are the bearers, the rays of Aditya; when they turn back downward from there, from the common abode of water, from Aditya, then the earth is covered with ghee, that is, with water. (Ni. 2-14)
+
+<!-- P3504551 -->
+Niryana here can be said to mean the path of movement. (The ordinary meaning of this word is the path of departure.) Aditya has two paths of movement, one of dark colour and the other of white colour. The dark path of movement may be taken to mean the night or the southern course. Or the movement of the southern course itself can be called the night movement of Aditya. Durgacharya has written his explanation of the Nirukta sentence in this way.
+
+<!-- P3504552 -->
+नियोनं निरयणं निर्गतिः (*niyonaṃ nirayaṇaṃ nirgatiḥ*) Niyonam is niryanam, going forth. **NOTE** निर्गच्छंत्येतदिति नियोनं वर्त्म पंथाः (*nirgacchantyetaditi niyonaṃ vartma panthāḥ*) They go forth by it, therefore niyonam is the road, the path. तच्च पुनरेतत् (*tacca punaretat*) And this again is that. रात्रिः आदित्यस्य (*rātriḥ ādityasya*) The night of Aditya. द्वेह्यस्यायने शुक्लं चोत्तरं कृष्णं च दक्षिणं (*dvehyasyāyane śuklaṃ cottaraṃ kṛṣṇaṃ ca dakṣiṇaṃ*) For he has two courses, the white one in the north and the dark one in the south.
+
+<!-- P3504553 -->
+सा हि दैवीरात्रिरभिप्रेता (*sā hi daivīrātrirabhipretā*) For that is meant as the divine night. ततो ब्रवीति रात्रिरादित्यस्य ज्योतिषः (*tato bravīti rātrirādityasya jyotiṣaḥ*) Therefore he says: the night of the light of Aditya. स एष भगवानादित्यो यदा जगदनुग्रहाय गर्भमुदकमात्मन्याधित्सरुत्तरादस्मादयनं प्रतिपद्यते तदैते हरयः रस हरणाः सुपर्णाः तस्य रश्मयः सर्वस्मादस्माल्लोकात् अर्कोदकानां आ- च्छादयंतः आदधानाः दिवं द्योतनवंतमेतमादित्यं प्रतिउत्पतंति (*sa eṣa bhagavānādityo yadā jagadanugrahāya garbhamudakamātmanyādhitsaruttarādasmādayanaṃ pratipadyate tadaite harayaḥ rasa haraṇāḥ suparṇāḥ tasya raśmayaḥ sarvasmādasmāllokāt arkodakānāṃ ā- cchādayantaḥ ādadhānāḥ divaṃ dyotanavantametamādityaṃ pratiutpatanti*) When this venerable Aditya, wishing for the good of the world to place the embryo, water, in himself, enters upon this northern course, then these golden-yellow ones, the carriers of juice, the fair-winged rays of his, covering and taking up the waters of the sun from this whole world, fly up to this shining Aditya in heaven. (Niruktavyakhya. 2-4)
+
+**Progress note:** Done through PDF page 791
