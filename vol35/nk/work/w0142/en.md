@@ -92,7 +92,7 @@ According to the rule described in the mantra "yajnena yajnam ayajanta", and as 
 Thus ends the forty-first section in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska.
 
 [P3504077]
-Now the forty-second section (khanda), the forty-second section.
+Now the forty-second section.
 
 [P3504078]
 ⟦ಸುಗಾವೋ ದೇವಾಃ ಸುಪಥಾ ಅಕರ್ಮ ಯ ಆಜಗ್ಮಃ ಸವನಮಿದಂ ಜುಷಾಣಾಃ।⟧ O gods, we have made good cattle-ways and good paths for you who have come enjoying this libation. ⟦ಜಕ್ಷಿವಾಂಸಶ್ಚ ಪಪಿವಾಂಸಶ್ಚ ವಿಶ್ವೇಽಸ್ಮೇ ಧತ್ತ ವಸವೋ ವಸೂನಿ॥⟧ Having eaten and drunk, all you Vasus, bestow wealth upon us. ⟦ಸ್ವಾಗಮನಾನಿ ವೋ ದೇವಾಃ ಸುಪಥಾನ್ಯಕರ್ಮ ಯ ಆಗಚ್ಛತ ಸವನಾನೀಮಾನಿ ಜುಷಾಣಾಃ ಖಾದಿತವಂತಃ ಪೀತವಂತಶ್ಚ ಸರ್ವೇಽಸ್ಮಾಸು ಧತ್ತ ವಸವೋ ವಸೂನಿ⟧ O gods, we have made easy arrivals and good paths for you who come enjoying these libations; having eaten and drunk, all you Vasus, place wealth in us. ⟦ತೇಷಾ ಮೇಷಾಪರಾ ಭವತಿ⟧ Of these, this is the next verse. 42
@@ -119,7 +119,7 @@ Thus an example has been shown of the deity of the heavenly region, as stated ea
 Thus ends the forty-second section in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska.
 
 [P3504086]
-Now the forty-third section (khanda), the forty-third section.
+Now the forty-third section.
 
 [P3504087]
 ⟦ಜ್ಮಯೋ ಅತ್ರ ವಸವೋ ರಂತ ದೇವಾ ಉರಾವಂತರಿಕ್ಷೇ ಮರ್ಜಯಂತ ಶುಭ್ರಾಃ⟧ O Vasu gods of the earth, rejoice here; and may the shining ones in the wide atmosphere gleam. ⟦ಅರ್ವಾಕ್ಪಥ ಉರುಜ್ರಯಃ ಕೃಣುಧ್ವಂ ಶ್ರೋತಾ ದೂತಸ್ಯ ಜಗ್ಮುಷೋ ನೋ ಅಸ್ಯ⟧ Make your paths turn towards us, swift and far-reaching; listen to the message of this messenger who has come to us. (Rigveda Samhita 7-49-3) ⟦ಜ್ಮಯೋ ಅತ್ರ ವಸವೋಽರಮಂತ ದೇವಾ ಜ್ಮಾ ಪೃಥಿವೀ ತಸ್ಯಾಂ ಭವಾ ಉತಾ ಚಾಂತರಿಕ್ಷೇ ಮರ್ಜಯಂತ ಗಮಯಂತ ಶುಭ್ರಾಃ ಶೋಭ ಮಾನಾ ಅರ್ವಾಚ ಏನಾನ್ಸಥೋ ಬಹುಜವಾಃ ಕುರುಧ್ವಂ ಶೃಣುತ ದೂತಸ್ಯ ಜಗ್ಮುಷೋ ನೋಽಸ್ಯಾಗ್ನೇರ್ವಾಜಿನೋ ವ್ಯಾಖ್ಯಾತಾಸ್ತೇಷಾಮೇಷಾ ಭವತಿ⟧ The Vasu gods of the earth, jma meaning earth, those born on it, have rejoiced here; and in the atmosphere let the shining, resplendent ones move about; turn these chariots towards us, making them very swift; listen to the message of this messenger Agni who has come to us; the Vajins have been explained; of these this is the verse. 43

@@ -12405,7 +12405,7 @@ According to the rule described in the mantra "yajnena yajnam ayajanta", and as 
 Thus ends the forty-first section in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska.
 
 <!-- P3504077 -->
-Now the forty-second section (khanda), the forty-second section.
+Now the forty-second section.
 
 <!-- P3504078 -->
 सुगावो देवाः सुपथा अकर्म य आजग्मः सवनमिदं जुषाणाः। (*sugāvo devāḥ supathā akarma ya ājagmaḥ savanamidaṃ juṣāṇāḥ|*) O gods, we have made good cattle-ways and good paths for you who have come enjoying this libation. जक्षिवांसश्च पपिवांसश्च विश्वेऽस्मे धत्त वसवो वसूनि॥ (*jakṣivāṃsaśca papivāṃsaśca viśve 'sme dhatta vasavo vasūni‖*) Having eaten and drunk, all you Vasus, bestow wealth upon us. स्वागमनानि वो देवाः सुपथान्यकर्म य आगच्छत सवनानीमानि जुषाणाः खादितवंतः पीतवंतश्च सर्वेऽस्मासु धत्त वसवो वसूनि (*svāgamanāni vo devāḥ supathānyakarma ya āgacchata savanānīmāni juṣāṇāḥ khāditavantaḥ pītavantaśca sarve 'smāsu dhatta vasavo vasūni*) O gods, we have made easy arrivals and good paths for you who come enjoying these libations; having eaten and drunk, all you Vasus, place wealth in us. तेषा मेषापरा भवति (*teṣā meṣāparā bhavati*) Of these, this is the next verse. 42
@@ -12432,7 +12432,7 @@ Thus an example has been shown of the deity of the heavenly region, as stated ea
 Thus ends the forty-second section in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska.
 
 <!-- P3504086 -->
-Now the forty-third section (khanda), the forty-third section.
+Now the forty-third section.
 
 <!-- P3504087 -->
 ज्मयो अत्र वसवो रंत देवा उरावंतरिक्षे मर्जयंत शुभ्राः (*jmayo atra vasavo ranta devā urāvantarikṣe marjayanta śubhrāḥ*) O Vasu gods of the earth, rejoice here; and may the shining ones in the wide atmosphere gleam. अर्वाक्पथ उरुज्रयः कृणुध्वं श्रोता दूतस्य जग्मुषो नो अस्य (*arvākpatha urujrayaḥ kṛṇudhvaṃ śrotā dūtasya jagmuṣo no asya*) Make your paths turn towards us, swift and far-reaching; listen to the message of this messenger who has come to us. (Rigveda Samhita 7-49-3) ज्मयो अत्र वसवोऽरमंत देवा ज्मा पृथिवी तस्यां भवा उता चांतरिक्षे मर्जयंत गमयंत शुभ्राः शोभ माना अर्वाच एनान्सथो बहुजवाः कुरुध्वं शृणुत दूतस्य जग्मुषो नोऽस्याग्नेर्वाजिनो व्याख्यातास्तेषामेषा भवति (*jmayo atra vasavo 'ramanta devā jmā pṛthivī tasyāṃ bhavā utā cāntarikṣe marjayanta gamayanta śubhrāḥ śobha mānā arvāca enānsatho bahujavāḥ kurudhvaṃ śṛṇuta dūtasya jagmuṣo no 'syāgnervājino vyākhyātāsteṣāmeṣā bhavati*) The Vasu gods of the earth, jma meaning earth, those born on it, have rejoiced here; and in the atmosphere let the shining, resplendent ones move about; turn these chariots towards us, making them very swift; listen to the message of this messenger Agni who has come to us; the Vajins have been explained; of these this is the verse. 43
