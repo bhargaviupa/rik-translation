@@ -35,3 +35,5 @@ Read from the review PDFs (`volN/review/volN_full_Eng.pdf`, on `main`): `python3
 
 ## Gist-only books (Dec 8 2026)
 `python3 tools/rv/wsbook.py build N --english off` now works for every volume that has `sayana_book/gist/volN.jsonl`, also those without a labelled volume text (2–10, 22–30): the sūktas are those between the first and last sūkta with a gist, the volume page shows `?`. Output: `volN/Rigveda_Samhita_VolN_Sayana_Bhashya.md` if the volume folder exists, else `sayana_book/book/`. Built so far (gist only): Vols 2–10, 12–21 (13, 15 from the PDF gist), 22–30; Vol 11 (with English) unchanged. Vol 22's 10 gist records filed under 2.38 are left out of its book (another session owns Vol 22's numbering).
+
+**All books and their review lists live in `sayana_book/book/` (user, Dec 9 2026):** `Rigveda_Samhita_VolN_Sayana_Bhashya.md`, with `review_vN/ws_structure.tsv` and (English on) `ws_notes.tsv`. Nothing is written into `volN/` any more.

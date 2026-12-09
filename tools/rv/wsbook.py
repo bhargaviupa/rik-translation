@@ -7,7 +7,7 @@
     python3 tools/rv/wsbook.py queue [GROUPS [WORDS]]   # the next sūktas still without verified English, grouped for translators
     python3 tools/rv/wsbook.py gists VOL          # the volume's own Gist of the bhāṣya, per Ṛk → sayana_book/gist/vol<VOL>.jsonl
     python3 tools/rv/wsbook.py build VOL [--english on|off] [--gist on|off] [--out FILE]
-                                                  # writes vol<VOL>/Rigveda_Samhita_Vol<VOL>_Sayana_Bhashya.md (a volume's own sūktas)
+                                                  # writes sayana_book/book/Rigveda_Samhita_Vol<VOL>_Sayana_Bhashya.md (a volume's own sūktas)
 
 Source: refs/wikisource/index/ws.sqlite (tools/rv/ws_index.py; rebuild it first on a new checkout). M = 0 is Sāyaṇa's Ṛgveda-bhāṣya-bhūmikā
 (his general introduction) in four parts S = 1–4; its "Ṛks" are the printed pages 89–137 of the compilation edition. Nothing is corrected.
@@ -20,7 +20,7 @@ UNITS. The page gives Sāyaṇa's text on a Ṛk as one or more paragraphs. A pa
 piece under 12 words joins the one before; a piece over 90 words is cut at a । near its middle. A paragraph after
 the first one of a Ṛk that announces the ritual use of the NEXT Ṛk (it has सूत्रितं, इत्येषा, सवने, शस्त्रे,
 याज्या, पशौ, प्रस्थित…) is moved to the front of that Ṛk (Sāyaṇa states the use before the Ṛk); the moves are
-listed in vol<N>/review/ws_structure.tsv so that they can be looked at.
+listed in sayana_book/book/review_v<N>/ws_structure.tsv so that they can be looked at.
 
 GIST AND ENGLISH (user, Dec 7 2026). No new English is made of Sāyaṇa's Sanskrit any more. The book takes the volume's own Gist of the
 bhāṣya (selected lines of the volume's English file, never rewritten; `gists VOL`) and prints it under the units of its Ṛk. The English
@@ -29,7 +29,7 @@ already written in sayana_book/en/ is kept as a second layer. `build` has two sw
 
 THE ENGLISH FILE has one section per unit, `## SBh M.S.R.U`, nothing else. Sanskrit is cited as ⟦…⟧ copied from
 the unit (checked letter for letter, as in tools/rv/BHASHYA_BRIEF.md rule 4); the script adds the transliteration.
-A doubt is marked `**NOTE**{question}`; the question goes to vol<N>/review/ws_notes.tsv.
+A doubt is marked `**NOTE**{question}`; the question goes to sayana_book/book/review_v<N>/ws_notes.tsv.
 """
 import collections, json, os, pathlib, re, sys
 
@@ -437,10 +437,10 @@ def cmd_build(vol, english=True, gist=True, out_path=None):
             a, b = byn[n][0], byn[n][-1]
             head.append(f'| {m}.{s} | {"intro" if n == 0 else n} | [{a}](#SBh-{m}.{s}.{n}) – {b.rsplit(".", 1)[1]} | {"—" if n == 0 else pg.get((m, s, n), "?")} |')
     vd = ROOT / f'vol{vol}'
-    doc = pathlib.Path(out_path) if out_path else (vd / f'Rigveda_Samhita_Vol{vol}_Sayana_Bhashya.md' if vd.exists() else SB / 'book' / f'Rigveda_Samhita_Vol{vol}_Sayana_Bhashya.md')
+    doc = pathlib.Path(out_path) if out_path else SB / 'book' / f'Rigveda_Samhita_Vol{vol}_Sayana_Bhashya.md'
     doc.parent.mkdir(parents=True, exist_ok=True)
     doc.write_text('\n'.join(head + body) + '\n', encoding='utf-8')
-    rv = doc.parent / ('review' if vd.exists() else 'review_v%d' % vol); rv.mkdir(exist_ok=True)
+    rv = doc.parent / ('review_v%d' % vol); rv.mkdir(parents=True, exist_ok=True)
     (rv / 'ws_structure.tsv').write_text('sūkta\tparagraph at end of Ṛk\tmoved to the front of Ṛk\tbeginning of the paragraph\n' +
                                          ''.join('\t'.join(map(str, x)) + '\n' for x in moved_all), encoding='utf-8')
     if english: (rv / 'ws_notes.tsv').write_text('unit\tquestion\tbefore\n' + ''.join('\t'.join(x) + '\n' for x in notes), encoding='utf-8')
