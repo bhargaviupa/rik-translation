@@ -14166,4 +14166,119 @@ Fourth section.
 <!-- P3504658 -->
 आ याहींद्र पथिभिरीळितेभिर्यज्ञमिमं नो भागधेयं जुषस्व (*ā yāhīndra pathibhirīḷitebhiryajñamimaṃ no bhāgadheyaṃ juṣasva*) Come, Indra, by the praised paths; accept this sacrifice of ours, our portion. तृप्तां जुहुर्मातुळस्येव योषा भागस्ते पैतृष्वसेयी वपामिव (*tṛptāṃ juhurmātuḷasyeva yoṣā bhāgaste paitṛṣvaseyī vapāmiva*) The contented spoon, like the wife of the maternal uncle; your share is like the fat of the daughter of the paternal aunt (Khailika Sukta 14-6). आगमिष्यंति शक्रो देवतास्त्रिभि- (*āgamiṣyanti śakro devatāstribhi-*) The mighty Indra will come, with the deities, by three **NOTE** 31.
 
-**Progress note:** Done through PDF page 812
+<!-- done W0159 (PDF pp. 812-818) -->
+<!-- P3504659 -->
+विप्रं विप्रासोऽवसे देवं मर्तास ऊतये (*vipraṃ viprāso 'vase devaṃ martāsa ūtaye*) The wise, for help, call upon the wise god, mortals for aid. अग्निं गीर्भि- र्हवामहे (*agniṃ gīrbhi- rhavāmahe*) We call upon Agni with songs (Rigveda Samhita 8-11-6). विप्रं विप्रासेऽवसे विदुर्वेद विंद- तेर्वेदितव्यं विमलशरीरेण वायुना विप्रस्तु हृत्पद्मनिलयु स्थित मका- रसंहितमुकारं पूरयेन्मकारनिलयं गतं विप्रं प्राणेषु बिंदुसिक्तं विकसितं वह्नितेजः प्रभं कनकपद्मेष्वमृत शरीरममृत जातस्थितममृत वाचामृतमुखे वदंति (*vipraṃ viprāse 'vase vidurveda vinda- terveditavyaṃ vimalaśarīreṇa vāyunā viprastu hṛtpadmanilayu sthita makā- rasaṃhitamukāraṃ pūrayenmakāranilayaṃ gataṃ vipraṃ prāṇeṣu bindusiktaṃ vikasitaṃ vahnitejaḥ prabhaṃ kanakapadmeṣvamṛta śarīramamṛta jātasthitamamṛta vācāmṛtamukhe vadanti*) The wise one, for help, is the knower, that which is to be known, from the root vid, to find; by the pure-bodied air the wise one dwells in the lotus of the heart; the letter u joined to the letter m should be filled; the wise one has gone to the abode of the letter m, sprinkled with the point in the life-breaths, blossomed, shining with the radiance of fire, in golden lotuses; they speak of an immortal body, immortal birth and standing, and immortal speech in an immortal mouth. **NOTE** अग्निं गीर्भिर्हवामहे (*agniṃ gīrbhirhavāmahe*) We call upon Agni with songs. अग्निं संबोध- येदग्निः सर्वा देवता इति तस्योत्तरा भूयसे निर्वचनाय (*agniṃ sambodha- yedagniḥ sarvā devatā iti tasyottarā bhūyase nirvacanāya*) One should address Agni: Agni is all the deities; the following verses are for further explanation of this. 32.
+
+<!-- P3504660 -->
+जातवेदसे सुनवाम सोममरातीयतो नि दहाति वेदः (*jātavedase sunavāma somamarātīyato ni dahāti vedaḥ*) For Jatavedas let us press Soma; may he burn down the wealth of the one who is hostile. स नः पर्षदति दुर्गाणि विश्वा नावेव सिंधुं दुरितात्यग्निः (*sa naḥ parṣadati durgāṇi viśvā nāveva sindhuṃ duritātyagniḥ*) May Agni carry us over all difficulties, as by a boat over a river, beyond all evil (Rigveda Samhita 1-99-1). जातवेदस इति जातमिदं सर्वं सचराचरं स्थित्युत्पत्तिप्रलय न्यायेनाच्छाय सुनवाम सोममिति प्रसवेनाभिषवाय सोमं राजानममृतमरातीयतो यज्ञार्थमिति स्मो निश्चये निदहाति दहति भस्मीकरोति सोमो दददित्यर्थः (*jātavedasa iti jātamidaṃ sarvaṃ sacarācaraṃ sthityutpattipralaya nyāyenācchāya sunavāma somamiti prasavenābhiṣavāya somaṃ rājānamamṛtamarātīyato yajñārthamiti smo niścaye nidahāti dahati bhasmīkaroti somo dadadityarthaḥ*) "For Jatavedas": the whole moving and unmoving world that is born, according to the principle of existence, origin and dissolution; "let us press Soma": for the pressing, with the act of impelling, Soma, the king, the immortal; of the hostile one, for the sacrifice; "burns down": burns, reduces to ashes; the meaning is that Soma gives. स नः पर्षदति दुर्गाणि दुर्गमनानिस्थानानि नावेव सिंधुं यथा कश्चित् कर्णधारोनावेव सिंधोः स्यंदनान्नदीं जलदुर्गां महाकूलां तारयति दुरितात्य- ग्निरिति दुरितानि तारयति तस्यैषापरा भवति (*sa naḥ parṣadati durgāṇi durgamanānisthānāni nāveva sindhuṃ yathā kaścit karṇadhāronāveva sindhoḥ syandanānnadīṃ jaladurgāṃ mahākūlāṃ tārayati duritātya- gniriti duritāni tārayati tasyaiṣāparā bhavati*) "He carries us over difficulties": difficult, hard-to-pass places; "as by a boat over a river": as a helmsman by a boat takes across a river that flows, hard to cross for its waters, with great banks; "beyond evil, Agni": he carries across evils. Of him there is this other verse. 33. 51 **NOTE** इदं तेऽन्याभिरसमनमुद्भिर्याः काश्च सिंधुं प्रवहंति नद्यः (*idaṃ te 'nyābhirasamanamudbhiryāḥ kāśca sindhuṃ pravahanti nadyaḥ*) This is for you, with other waters, by the waters, the rivers that flow to the sea. सर्पो जार्णामिव त्वचं जहाति पापं सशिरस्कोऽभ्युपेत्य (*sarpo jārṇāmiva tvacaṃ jahāti pāpaṃ saśirasko 'bhyupetya*) As a serpent casts off its old skin, so he, approaching with head, casts off sin. इदं तेऽनाभिरसमुनाभिर्याःकाश्च सिंधुं पतिं कृत्वा नद्यो वहंति सर्पो जीर्णामिव सर्पस्त्वचं त्यजति पापं त्यजंत्यास आप्नोते- स्तासामेषा भवति (*idaṃ te 'nābhirasamunābhiryāḥkāśca sindhuṃ patiṃ kṛtvā nadyo vahanti sarpo jīrṇāmiva sarpastvacaṃ tyajati pāpaṃ tyajantyāsa āpnote- stāsāmeṣā bhavati*) The rivers that flow, making the sea their lord; as a serpent casts off its old skin, so they cast off sin; this verse belongs to them. 34.
+
+<!-- P3504661 -->
+त्र्यंबकं यजामहे सुगंधिं पुष्टिवर्धनं (*tryambakaṃ yajāmahe sugandhiṃ puṣṭivardhanaṃ*) We worship the three-eyed one, fragrant, the increaser of nourishment. उर्वारुकमिव बंधनान्मृत्योर्मुक्षीय मामृतात् (*urvārukamiva bandhanānmṛtyormukṣīya māmṛtāt*) May I be freed from death like a cucumber from its stalk, not from immortality (Rigveda Samhita 7-59-12). त्र्यंब- को रुद्रस्तं त्र्यंबकं यजामहे सुगंधिं सुगंधिं सुष्मगंधिं पुष्टिवर्धनं पुष्टिकारकमिवोर्वारकमिव फलं बंधनादारोधना- नृत्योः सकाशान्मुंचस्वमां कस्मादित्येषामितरेषापरा भवति (*tryamba- ko rudrastaṃ tryambakaṃ yajāmahe sugandhiṃ sugandhiṃ suṣmagandhiṃ puṣṭivardhanaṃ puṣṭikārakamivorvārakamiva phalaṃ bandhanādārodhanā- nṛtyoḥ sakāśānmuñcasvamāṃ kasmādityeṣāmitareṣāparā bhavati*) Tryambaka is Rudra; we worship that three-eyed one, fragrant, of good scent, the increaser of nourishment, the maker of nourishment; like the urvaruka fruit, from the bond, from confinement, from death, free me; from what? Of these and of others there is another verse. 35.
+
+<!-- P3504662 -->
+शतं जीव शरदो वर्धमानः शतं हेमंतान् शतमु वसंतान्। (*śataṃ jīva śarado vardhamānaḥ śataṃ hemantān śatamu vasantān|*) Live a hundred autumns, growing; a hundred winters, a hundred springs. शतमिंद्राग्नी सविता बृहस्पतिः शतायुषा हविषेमं पुनर्दुः (*śatamindrāgnī savitā bṛhaspatiḥ śatāyuṣā haviṣemaṃ punarduḥ*) May Indra and Agni, Savitri and Brihaspati give this one back again, with an offering, for a hundred years of life (Rigveda Samhita 10-161-4). शतं जीव शरदो वर्धमान इत्यपि निगमो भवति शतमिति शतं दीर्घमायुर्मरुत एना वर्धयंति शतमेनवेव शतात्मानं भवति शतमनंतं भवति शतमैश्वर्यं भवति शतमिति शतं दीर्घमायुः (*śataṃ jīva śarado vardhamāna ityapi nigamo bhavati śatamiti śataṃ dīrghamāyurmaruta enā vardhayanti śatamenaveva śatātmānaṃ bhavati śatamanantaṃ bhavati śatamaiśvaryaṃ bhavati śatamiti śataṃ dīrghamāyuḥ*) "Live a hundred autumns, growing" is also a Vedic passage; "hundred" means a long life of a hundred years; the Maruts make him grow; the hundred is itself having a hundred selves; a hundred is endless; a hundred is lordship; "hundred" means a long life of a hundred years. 36.
+
+<!-- P3504663 -->
+मा ते राधांसि मा त ऊतयो वसोऽस्मान् कदा चना दभन् (*mā te rādhāṃsi mā ta ūtayo vaso 'smān kadā canā dabhan*) May your gifts and your helps, O bountiful one, never fail us. विश्वा च न उपमिमीह मानुष वसूनि चर्षणिभ्य आ (*viśvā ca na upamimīha mānuṣa vasūni carṣaṇibhya ā*) And bring us all treasures, O friend of men, for the people (Rigveda Samhita 1-84-20). मा च ते धदानि मा च ते कदा च नः सरिषुः सर्वाणि प्रज्ञानान्युपनामय मनुष्यहितोऽयमादित्योऽयमात्मा थैतदनु- प्रवदत्यथैतं महांतमात्मानमेषर्गणः प्रवदति वैश्वकर्मणे देवानां नु वयं जाना नासदासीन्नो सदासीत्तदानीमिति च (*mā ca te dhadāni mā ca te kadā ca naḥ sariṣuḥ sarvāṇi prajñānānyupanāmaya manuṣyahito 'yamādityo 'yamātmā thaitadanu- pravadatyathaitaṃ mahāntamātmānameṣargaṇaḥ pravadati vaiśvakarmaṇe devānāṃ nu vayaṃ jānā nāsadāsīnno sadāsīttadānīmiti ca*) May your gifts and your helps never fail us; bring all kinds of knowledge; this Aditya, the benefactor of men, is the Self; and on this this verse speaks; now this group of verses proclaims this great Self, in the hymn to Vishvakarman, "Of the gods we indeed know the births", and "There was neither non-being nor being then". **NOTE** सैषात्म जिज्ञासा सैषा सर्वभूतजिज्ञासा ब्रह्मणः सारिष्टं सरूपतां सलोकतां गमुयति य एवं वेद (*saiṣātma jijñāsā saiṣā sarvabhūtajijñāsā brahmaṇaḥ sāriṣṭaṃ sarūpatāṃ salokatāṃ gamuyati ya evaṃ veda*) This is the inquiry into the Self; this is the inquiry into all beings; he who knows thus attains to Brahman, likeness and sameness of world. नमो ब्रह्मणे नमो महते भूताय नमः पारस्कराय नमो यास्काय ब्रह्मशुक्लमसीयु ब्रह्म शुक्ल- मसीयु (*namo brahmaṇe namo mahate bhūtāya namaḥ pāraskarāya namo yāskāya brahmaśuklamasīyu brahma śukla- masīyu*) Homage to Brahman; homage to the great Being; homage to Paraskara; homage to Yaska; may I be of the white of Brahman; may I be of the white of Brahman. 47. **NOTE**
+
+<!-- P3504664 -->
+व्याख्यातमग्नि रस्मि जन्मना पश्यं गोपामाकाशगुणस्तं परि- वर्तमानं स यद्यनुरध्यतेऽष्टोत्तरमथयोहि सामाश्रित्याथ यो हिंसामुत्सृज्य नतहंसो थर्मः सोमः पवते ब्रह्मा देवानां तिस्रोवाचईरयति स्योमंगावोऽक्रांत महत्तत्सोवो विधुंद- द्राणं साकं जानां स्त्रियः सतीःसप्तार्धगभार्नविजानाम्यपाज् प्राज्ञीति तदिदासको अद्ययुंक्तेर्क इषते को अग्निमीट्टे त्वमंग हंसः शुचिषद् द्वासुसर्णा याहींद्रविप्रं विप्रासो जातवेदस इदंतेन्याभिस्त्र्यंबकं शतं जीवमोतराधांसीति सप्तत्रिंशत् (*vyākhyātamagni rasmi janmanā paśyaṃ gopāmākāśaguṇastaṃ pari- vartamānaṃ sa yadyanuradhyate 'ṣṭottaramathayohi sāmāśrityātha yo hiṃsāmutsṛjya natahaṃso tharmaḥ somaḥ pavate brahmā devānāṃ tisrovācaīrayati syomaṅgāvo 'krānta mahattatsovo vidhunda- drāṇaṃ sākaṃ jānāṃ striyaḥ satīḥsaptārdhagabhārnavijānāmyapāj prājñīti tadidāsako adyayuṅkterka iṣate ko agnimīṭṭe tvamaṅga haṃsaḥ śuciṣad dvāsusarṇā yāhīndravipraṃ viprāso jātavedasa idantenyābhistryambakaṃ śataṃ jīvamotarādhāṃsīti saptatriṃśat*) These have been explained, by their opening words: I am Agni by birth; I saw the guardian; space has the quality; that revolving; if he is devoted; one hundred and eight; now those who resort to; now those who abandon violence; the swan; gharma; Soma flows; Brahma of the gods; he sends forth the three speeches; the cows to Soma; the ocean strode; that great Soma; the destroyer, the subduer; of those born together; those who are women; the seven half-embryos; I do not discern; down and up; that indeed; who today yokes; who goes; who praises Agni; you, indeed; the swan seated in the bright; two birds; come, Indra; the wise, the wise; to Jatavedas; this is for you, with others; the three-eyed one; live a hundred; may not your gifts: thirty-seven in all. **NOTE**
+
+<!-- P3504665 -->
+इति निरुक्ते चतुर्दशोऽध्यायः (*iti nirukte caturdaśo 'dhyāyaḥ*) Thus in the Nirukta the fourteenth chapter is concluded. 14.
+
+<!-- P3504666 -->
+इति निरुक्ते उत्तरषट्कः समाप्तः (*iti nirukte uttaraṣaṭkaḥ samāptaḥ*) Thus in the Nirukta the latter set of six chapters is concluded.
+
+<!-- P3504667 -->
+Thus the Nirukta is concluded.
+
+<!-- P3504668 -->
+इमं रथमधि यो सप्ततस्थः सप्तचक्रं सप्तवहंत्सश्वह स्वसारो अभिसं नवंते सप्तगवां निहिता सप्तनामु (*imaṃ rathamadhi yo saptatasthaḥ saptacakraṃ saptavahantsaśvaha svasāro abhisaṃ navante saptagavāṃ nihitā saptanāmu*) Seven mount this chariot of seven wheels; seven horses draw it; seven sisters resound together, where the seven names of the cows are laid down. 3.
+
+<!-- P3504669 -->
+It is stated here also that all beings move, grow and meet their end by time, which is of the form of Aditya or of the form of the year.
+
+<!-- P3504670 -->
+सप्त स्वसारः—स्वः आदित्यः (*sapta svasāraḥ—svaḥ ādityaḥ*) Sapta svasarah: sva is Aditya. तेन सारिताः परस्परं स्वभूता वा सप्तसंख्याका रश्मयः ऋतवश्च (*tena sāritāḥ parasparaṃ svabhūtā vā saptasaṅkhyākā raśmayaḥ ṛtavaśca*) Made to move by him, or being one another's own, the seven rays, or the seasons. What is made to move by Aditya and is in the form of sisters may be understood as his rays or as the seven seasons. परस्परस्वसृभूताः देवनद्यः अभि संनवंते (*parasparasvasṛbhūtāḥ devanadyaḥ abhi saṃnavante*) The divine rivers, being sisters to one another, resound together; it is also explained as the seven divine rivers.
+
+<!-- P3504671 -->
+आवर्धयन्त्सुभगं सप्त यह्वीः श्वेतं जज्ञानमरुषं महित्वा (*āvardhayantsubhagaṃ sapta yahvīḥ śvetaṃ jajñānamaruṣaṃ mahitvā*) The seven great ones made the fortunate one grow, the white, the ruddy, newly born, in his greatness. शिशुं न जातमभ्यारुरश्वा देवासो अग्निं जनिवन्न पुष्यन्॥ (*śiśuṃ na jātamabhyāruraśvā devāso agniṃ janivanna puṣyan‖*) The mares came to the newborn like a child; the gods nourished Agni as wives do.
+
+<!-- P3504672 -->
+(Rigveda Samhita 3-1-4)
+
+<!-- P3504673 -->
+As described in verses such as this, and
+
+<!-- P3504674 -->
+याः सप्त प्राः स्रवंति ताः स स सप्तकपालो भवति सप्त हि ता याः प्राच्यः स्रवंति॥ (*yāḥ sapta prāḥ sravanti tāḥ sa sa saptakapālo bhavati sapta hi tā yāḥ prācyaḥ sravanti‖*) The seven that flow, that one has seven potsherds; for there are seven that flow eastward.
+
+<!-- P3504675 -->
+(Sha. Bra. 9-3-1-18)
+
+<!-- P3504676 -->
+Sayana has explained that, as described in sentences such as this too, seven divine rivers may be meant.
+
+<!-- P3504677 -->
+Gavam saptanamu: here the word go means speech in the form of praise. सप्तस्वरोपेतैः सामभिः (*saptasvaropetaiḥ sāmabhiḥ*) By chants furnished with seven notes, that is, by Saman chants joined with seven notes.
+
+<!-- P3504678 -->
+परि कोशं वधुश्चतमव्यये वारे अर्षति। (*pari kośaṃ vadhuścatamavyaye vāre arṣati|*) He flows around the vessel, dripping honey, in the woollen sieve. अभि वाणीर्ऋषीणां सप्त नूषत॥ (*abhi vāṇīrṛṣīṇāṃ sapta nūṣata‖*) The seven voices of the seers sing to him.
+
+<!-- P3504679 -->
+(Rigveda Samhita 9-103)
+
+<!-- P3504680 -->
+In such places ऋषीणां सप्तवाणीः सप्तच्छंदासि (*ṛṣīṇāṃ saptavāṇīḥ saptacchandāsi*) the seven voices of the seers means the seven metres, and so it may be taken as by the seven metres, or as by Saman songs consisting of seven notes. It means the Saman song that praises Aditya, the cause of the world's activity.
+
+<!-- P3504681 -->
+को ददर्श प्रथमं जायमानमस्थन्वंतं यदनस्था भिभर्ति (*ko dadarśa prathamaṃ jāyamānamasthanvantaṃ yadanasthā bhibharti*) Who saw him when he was first born, the one with bones, when the boneless one bears him? भूम्या असुरसृगात्मा क्व स्वित्को विद्वांसमुप गात्प्रष्टु मेतत् (*bhūmyā asurasṛgātmā kva svitko vidvāṃsamupa gātpraṣṭu metat*) Where is the life, the blood, the self of the earth? Who would go to a knower to ask this? 4.
+
+<!-- P3504682 -->
+Who indeed has known, before the creation of the universe, the unmanifest Lord, whom the bodiless Maya or Prakriti bears, by reason of the activity of the world, and who has made the world itself his body? Where is the conscious being that is joined with the subtle body marked by the life-breath and with the gross body marked by blood, flesh and the like, which are earthly? And what disciple would approach a teacher to know its nature?
+
+<!-- P3504683 -->
+In this verse the relation and the difference between Prakriti and Ishvara, and others, are stated. It is explained that the unmanifest body of Ishvara is beyond grasp and cannot be described, and that by knowing the manifest world one can know his nature only a little. And the relation between the self, which is of the form of consciousness, and the body, which is of the form of the non-conscious, is also wonderful. It is asked who can tell what the bodiless conscious being is and what is its nature, or who has the curiosity to know it. Although, following the differences between the philosophical schools, differences of meaning may be shown for many verses in this hymn according to those schools, here only the view stated in the explanation of Sayana is followed in explaining.
+
+<!-- P3504684 -->
+अनस्था—अस्थिरहिता अशरीरा सांख्यप्रसिद्धा प्रकृतिः वेदांते प्रसिद्धा ईश्वरायत्ता माया (*anasthā—asthirahitā aśarīrā sāṅkhyaprasiddhā prakṛtiḥ vedānte prasiddhā īśvarāyattā māyā*) Anastha: without bones, bodiless; Prakriti, well known in Samkhya; Maya, well known in the Vedanta, dependent on Ishvara. It may be understood as the primal Prakriti taught in the Samkhya view, or as the Maya taught by the Vedantins. Prakriti is of two kinds, unmanifest Prakriti and manifest Prakriti. The meaning is that Prakriti, which consists only of the qualities sattva, rajas and tamas and is without body, or the bodiless Maya, helps Ishvara, who is in the state of acting, with regard to those who carry on the business of the world in the form of effect. [That which is without bones is anastha. Rigveda Samhita 8-1-34].
+
+<!-- P3504685 -->
+अस्थन्वंतं—अस्थिमंतं सशरीरं (*asthanvantaṃ—asthimantaṃ saśarīraṃ*) Asthanvantam: possessing bones, embodied; that is, Ishvara possessing a body furnished with bones. If it is asked, as an apparent contradiction, from where Ishvara got a body furnished with bones, Sayana answers उपलक्षणमेतत् (*upalakṣaṇametat*) this is an indication; it is only a figurative and secondary description. कार्यभावमापन्नमित्यर्थः—कार्यरूपवाद (*kāryabhāvamāpannamityarthaḥ—kāryarūpavāda*) the meaning is: he who has attained the state of effect; he explains that this means that he has taken on the form of the world, which is of the form of effect. Before creation the world too was merged in Ishvara, and there was no distinction such as conscious and non-conscious, but only the unmanifest Ishvara alone; so, asking who has known the truth of such an indescribable Ishvara,
+
+<!-- P3504686 -->
+को ददर्श प्रथमं जायमानं—प्रथमदल्लि (*ko dadarśa prathamaṃ jāyamānaṃ—prathamadalli*) Who saw him first being born: by this the small understanding of man and the ungraspable nature of Ishvara are made known, in asking who has seen the form of Ishvara who was first born. How the nature of the universe was before creation and at the time of creation is described in this way in the Rigveda Samhita. As here, that description too is in the form of inquiry and of question.
+
+<!-- P3504687 -->
+नासदासीन्नोसदासीत्तदानीं नासीद्रजो नो व्योमा परो यत् (*nāsadāsīnnosadāsīttadānīṃ nāsīdrajo no vyomā paro yat*) There was then neither non-being nor being; there was no realm of space, nor the sky beyond it. किमावरीवः कुह कस्य शर्मन्नंभः किमासीद्गहनं गभीरं (*kimāvarīvaḥ kuha kasya śarmannambhaḥ kimāsīdgahanaṃ gabhīraṃ*) What covered it? Where? In whose shelter? Was there water, deep and unfathomable? (Rigveda Samhita 10-129-1)
+
+<!-- P3504688 -->
+It did not exist before creation. (Manifest, unmanifest) there was no shining atmosphere. What pervaded the whole universe? Who knows what that deep principle was? Could that principle have been deep water? (Could it have been water?)
+
+<!-- P3504689 -->
+न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः (*na mṛtyurāsīdamṛtaṃ na tarhi na rātryā ahna āsītpraketaḥ*) There was then neither death nor immortality; there was no sign of night or of day. आनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किं चनास (*ānīdavātaṃ svadhayā tadekaṃ tasmāddhānyanna paraḥ kiṃ canāsa*) That One breathed without wind by its own power; other than that there was nothing beyond (Rigveda Samhita 10-129-2).
+
+<!-- P3504690 -->
+At that time there was neither death nor the immortal (things subject to death or free from death), nor any means that gives knowledge of day and night. There was only one principle, alone and without a second, and nothing else apart from it.
+
+<!-- P3504691 -->
+तम आसीत्तमसा गूळ्हमग्रेप्रकेतं सलिलं सर्वमा इदं (*tama āsīttamasā gūḷhamagrepraketaṃ salilaṃ sarvamā idaṃ*) Darkness was there, hidden by darkness, in the beginning; all this was an indistinguishable flood. तुच्छ्येनाभ्वपिहितं यदासीत्तपसस्तन्महिनाजायतैकं (*tucchyenābhvapihitaṃ yadāsīttapasastanmahinājāyataikaṃ*) What was covered by the void, that One was born by the greatness of heat (Rigveda Samhita 10-129-3).
+
+<!-- P3504692 -->
+In the beginning there was only a mass of darkness, without light, deep like the ocean. And the principle covered by that darkness was different from both being and non-being, and beyond worldly knowledge. And by the fruit of its austerity and by its greatness the non-dual principle came into manifestation.
+
+<!-- P3504693 -->
+Because there are such descriptions of the state before creation, and because no one is able to know it, the question is asked: Who saw him when he was first born? Sayana, explaining this, says यदा केवलः परमेश्वरो मायाशबलितः सन्निदं जगन्निर्मितवान् उत्पत्तिसमये देहादिसहितस्य कस्यचिदभावात् (*yadā kevalaḥ parameśvaro māyāśabalitaḥ sannidaṃ jagannirmitavān utpattisamaye dehādisahitasya kasyacidabhāvāt*) when the Supreme Lord alone, variegated by Maya, made this world, there was at the time of origin no one possessed of a body and the like. Since before the appearance, with variety by the power of Maya, there was no one other than him, the Supreme Brahman alone existed; and the state of Ishvara at the time of the absence of the worldly universe is described in the Upanishads thus: सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयं (*sadeva somyedamagra āsīdekamevādvitīyaṃ*) In the beginning, my dear, this was being alone, one only, without a second. तद्धैक आहुरसदेवेदमग्र आसीदेकमेवाद्वितीयं तस्मादसतः सज्जायत (*taddhaika āhurasadevedamagra āsīdekamevādvitīyaṃ tasmādasataḥ sajjāyata*) Some say: in the beginning this was non-being alone, one only, without a second; from that non-being being was born (Chha. U. 6-2-1). ब्रह्म वा इदमग्र आसीदेकमेव तदेकं सन्न व्यभवत् (*brahma vā idamagra āsīdekameva tadekaṃ sanna vyabhavat*) In the beginning this was Brahman, one alone; being one, it did not expand (Bri. U. 1-4-10).
+
+<!-- P3504694 -->
+It is stated, in the Chandogya, that before the creation of the manifest world, which is of the form of being, there was one single principle of the form of non-being (unmanifest), and nothing else apart from it; and, in the Brihadaranyaka, that this one principle is Brahman; and that no one in the natural world can know what the nature of this Brahman principle is.
+
+<!-- P3504695 -->
+भूम्याः असुरस्सृक् (*bhūmyāḥ asurassṛk*) By the words bhumyah asur asrik the earthly gross body is described. Here asu means the life-breath. Although the life-breath is of the form of consciousness, it must be understood as earthly; in the material body, two divisions, gross and subtle, are made, and the life-breath is divided as the subtle body and blood and the like as the gross body. And Sayana, showing the difference from the conscious being of the form of the life-breath,
+
+<!-- P3504696 -->
+आत्मा वा इदमेक एवाग्र आसीन्नान्यत्किंचन मिषत् (*ātmā vā idameka evāgra āsīnnānyatkiñcana miṣat*) In the beginning this was the Self alone; there was nothing else blinking (Ai. A. 2-4-1).
+
+**Progress note:** Done through PDF page 818
