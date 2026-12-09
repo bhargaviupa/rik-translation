@@ -17732,4 +17732,125 @@ In Riks such as this it is said that the path of the gods is the path free from 
 <!-- P3505835 -->
 यत्रासते सुकृतो यत्र ते ययुस्तत्र त्वा देवः सविता दधातु (*yatrāsate sukṛto yatra te yayustatra tvā devaḥ savitā dadhātu*) Where the doers of good deeds dwell, where they have gone, there may the god Savitri place you. (Rigveda Samhita 10-17-4)
 
-**Progress note:** Done through PDF page 972
+<!-- done W0194 (PDF pp. 972-977) -->
+<!-- P3505836 -->
+In such Riks Savitri is the god who leads those of good deeds on the good path, and so he is prayed to lead the doers of good deeds, the performers of sacrifice, on that same path, which is pure, free from dust and free from death. In the Upanishads this path is called the path beginning with light (archiradi). It is described that those of good deeds who after death reach the world of Brahman by this path have no return. 61 **NOTE** तत्पुरुषोऽमानवः स एनं ब्रह्म गमयत्येष देवपथो ब्रह्मपथ एतेन प्रतिपद्यमाना इमं मानवमावर्तं नावर्तंते (*tatpuruṣo 'mānavaḥ sa enaṃ brahma gamayatyeṣa devapatho brahmapatha etena pratipadyamānā imaṃ mānavamāvartaṃ nāvartante*) That person, who is not human, leads him to Brahman; this is the path of the gods, the path of Brahman; those who proceed by it do not return to this human cycle.
+
+<!-- P3505837 -->
+(Cha. U. 4-15-5)
+
+<!-- P3505838 -->
+The person of the form of lightning (the non-human one) carries this doer of good deeds to the world of Brahman. This is the path to the world of Brahman. Those who have reached the world of Brahman by this path do not return. This is certain, it says. The same view is described in the Mundakopanishad in this way, stating it just as it is stated in the present Rik. In it:
+
+<!-- P3505839 -->
+सूर्यद्वारेण ते विरजाः प्रयांति यत्रामृतः स पुरुषो ह्यव्ययात्मा (*sūryadvāreṇa te virajāḥ prayānti yatrāmṛtaḥ sa puruṣo hyavyayātmā*) Through the door of the sun those free from dust depart, to where that Purusha, immortal and of imperishable nature, is.
+
+<!-- P3505840 -->
+(Mu. U. 1-11)
+
+<!-- P3505841 -->
+This is what is stated in the sentences describing the door of the sun. Those who reach the world of Brahman by the path of the gods have no return. But those who reach the world of the moon by the path of smoke (the path of the fathers), although they are of good deeds, experience their good actions there and then, when these come to an end, come back to the earth. In the descriptions of the path of the gods and the path of the fathers there are many differing views. In the present context they are not so necessary. In the present Rik it is stated that the one who joins with a body and performs actions suited to his impressions has two kinds of movement. This is stated in the Brihadaranyaka:
+
+<!-- P3505842 -->
+Do you know the path of the gods or the entry to that of the fathers **NOTE** देवयानस्य वा पथः प्रतिपदं पितृयाणस्य वा यत्क्रता देवयानं वा पंथानं प्रतिपद्यंते पितृयाणं वापि हि ऋषेवर्चः श्रुतं द्वे सृती अशृणवं पितॄणामहं देवाना मुते मर्त्यानां ताभ्यामिदं विश्व मेजत्समेति यदंतरा पितरं मातरं च इति (*devayānasya vā pathaḥ pratipadaṃ pitṛyāṇasya vā yatkratā devayānaṃ vā panthānaṃ pratipadyante pitṛyāṇaṃ vāpi hi ṛṣevarcaḥ śrutaṃ dve sṛtī aśṛṇavaṃ pitṝṇāmahaṃ devānā mute martyānāṃ tābhyāmidaṃ viśva mejatsameti yadantarā pitaraṃ mātaraṃ ca iti*) the entry to the path of the gods or of the path of the fathers, by which deed men enter the path of the gods or of the fathers; for the saying of the seer has been heard: I have heard two paths, of the fathers and of the gods and of mortals; by these two this whole moving world goes, whatever is between father and mother.
+
+<!-- P3505843 -->
+(Br. U. 6-2-2)
+
+<!-- P3505844 -->
+When Pravahana Jaibali asked Shvetaketu whether he knew the path that leads to the world of the gods or the path that leads to the world of the fathers, he said no. Then Jaibali taught him the saying of the seer: "There is one path that leads to the world of the fathers; there is one path that leads to the world of the gods. Both of these are paths on which mortals travel; on these paths, which lie in the space between heaven and earth, all moving beings travel."
+
+<!-- P3505845 -->
+शश्वंता (*śaśvantā*), विषूचीना (*viṣūcīnā*), वियंता (*viyantā*): these words are epithets of the elemental self and the acting self. शश्वंता (*śaśvantā*) means अविभागेन सर्वदा वर्तमानौ (*avibhāgena sarvadā vartamānau*) the two that always exist undivided: always joined together by an inseparable relation; विषूचीना (*viṣūcīnā*) means इह लोके सर्वत्रगमनौ (*iha loke sarvatragamanau*) the two that go everywhere in this world: moving everywhere in this world; वियंता (*viyantā*) means that, in order to enjoy the respective fruits, they go everywhere, सर्वत्र लोकांतरेषु गच्छंतौ (*sarvatra lokāntareṣu gacchantau*) to all other worlds: they are explained as keeping up a movement through other worlds to experience the fruits of their respective actions.
+
+<!-- P3505846 -->
+अन्यं नि चिक्युः (*anyaṃ ni cikyuḥ*) they perceive the one; अन्यं न नि चिक्युः (*anyaṃ na ni cikyuḥ*) they do not perceive the other: people know the elemental self but cannot know the Self that is beyond the body. Moreover, they imagine identity between the Self connected with the body and the body, and deal with them by the maxim of the body being the Self. Therefore in the Bhagavad Gita, regarding the delusion of Arjuna, Krishna
+
+<!-- P3505847 -->
+अविनाशी तु तद्विद्धि येन सर्वमिदं ततं (*avināśī tu tadviddhi yena sarvamidaṃ tataṃ*) Know that to be indestructible by which all this is pervaded. विनाशमव्ययस्यास्य न कश्चित्कर्तुमर्हति (*vināśamavyayasyāsya na kaścitkartumarhati*) No one can bring about the destruction of this imperishable one.
+
+<!-- P3505848 -->
+(Bha. Gi. 2-12) **NOTE**
+
+<!-- P3505849 -->
+The Self within the body is one thing, the body another: the body is perishable, the Self is imperishable; therefore, by the maxim that the Self is imperishable, identity cannot be asserted, he said. Even if there is knowledge of the Self beyond the body, some people never have realisation of the Self free from bodily relation. They only infer its knowledge by reasoning, and cannot realise it in the form of experience. The nature of the Self beyond the body is described in the Brihadaranyaka and other texts in this way.
+
+<!-- P3505850 -->
+तस्य हैतस्य पुरुषस्य रूपं (*tasya haitasya puruṣasya rūpaṃ*) Of this Purusha the form is: यथा महारजनं वासो यथा प्रांड्वाविकं यःथेंद्रगोपो यथाग्न्यर्चिर्यथा पुंडरीकं यथा सकृद्विद्युत्तं सकृ- द्विद्युतेव ह वा अस्य श्रीर्भवति य एवं वेदाथात आदेशो नेति नेति न ह्येतस्मादिति नेत्यन्यत्परमस्त्यथ नामधेयं सत्यस्य सत्य इति प्राणा वै सत्यं तेषामेष सत्यं (*yathā mahārajanaṃ vāso yathā prāṇḍvāvikaṃ yaḥthendragopo yathāgnyarciryathā puṇḍarīkaṃ yathā sakṛdvidyuttaṃ sakṛ- dvidyuteva ha vā asya śrīrbhavati ya evaṃ vedāthāta ādeśo neti neti na hyetasmāditi netyanyatparamastyatha nāmadheyaṃ satyasya satya iti prāṇā vai satyaṃ teṣāmeṣa satyaṃ*) like a saffron-coloured garment, like white wool, like the Indragopa insect, like a flame of fire, like a white lotus, like a flash of lightning; the splendour of him who knows thus is like a flash of lightning. Now therefore the teaching: not so, not so; for there is nothing higher than this, that he is not so. Then the name is: the truth of truth. The breaths are truth, and he is the truth of them. (Br. U. 2-3-6)
+
+<!-- P3505851 -->
+The form of this Purusha, who is of the subtle body, is like a garment of saffron colour, like pure wool, like the Indragopa insect, like a flame of fire, like a pure lotus flower, like the flash of lightning. The nature of this Supreme Self, who is beyond the body, cannot be described as thus. Taking all the things of the world, his nature must be described only by sentences of denial: "this is not that Supreme Self", "that also is not". Therefore the nature of that Supreme Brahman is described by the Shruti sentence नेति (*neti*) not so, not so. From one point of view it must be described only by sentences of negation. But it is not merely of the nature of prohibition **NOTE**; the statement of existence also praises its great glory.
+
+<!-- P3505852 -->
+हिरण्मये परे कोशे विरजं ब्रह्म निष्कलं (*hiraṇmaye pare kośe virajaṃ brahma niṣkalaṃ*) In the golden highest sheath is Brahman, free from dust, without parts. तच्छुभ्रं ज्योतिषां ज्योतिस्तद्यदात्मविदो विदुः (*tacchubhraṃ jyotiṣāṃ jyotistadyadātmavido viduḥ*) That is pure, the light of lights; that is what the knowers of the Self know.
+
+<!-- P3505853 -->
+(Mu. U. 2-2-9)
+
+<!-- P3505854 -->
+In the golden sheath, that is, the sheath filled with the radiance of knowledge, this highest principle, free from the dust of ignorance and the like, without parts, having a light greater than all lights such as the sun, shines. But only the knowers of the Self can know this. It is not possible for others.
+
+<!-- P3505855 -->
+The statement in the present Rik, न नि चिक्युः (*na ni cikyuḥ*) they do not perceive, that no one can know, does not apply to these knowers of the Self. This denial applies to those who are devoted only to rites and are satisfied with knowledge in the form of mere hearing. This denial tells only how hard a discipline is needed for the knowledge of the Self to be attained. Describing the hardship of that discipline, and saying that the principle of Brahman can be known only by that discipline and not at all by any other way, the Kathopanishad states in this way:
+
+<!-- P3505856 -->
+उत्तिष्ठत जाग्रते प्राप्य वरान्निबोधत (*uttiṣṭhata jāgrate prāpya varānnibodhata*) Arise, awake; having reached the excellent ones, understand. क्षुरस्यधारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदंति (*kṣurasyadhārā niśitā duratyayā durgaṃ pathastatkavayo vadanti*) The sharp edge of a razor is hard to cross; that path is difficult, so the wise say.
+
+<!-- P3505857 -->
+(Kath. 1-3-14)
+
+<!-- P3505858 -->
+Arise, all of you, be awake, take shelter with the knowers of Brahman and know that principle of Brahman. That Self is perceptible only to the subtle intellect. As hard as it is to walk placing the foot on the edge of a sharpened razor, the path of knowing Brahman is just as difficult, say those who know. Why? Because that Supreme Brahman is,
+
+<!-- P3505859 -->
+अशब्दमस्पर्शमरूपमव्ययं तथारसं नित्यमगंधवच्च यत् (*aśabdamasparśamarūpamavyayaṃ tathārasaṃ nityamagandhavacca yat*) without sound, without touch, without form, imperishable, likewise without taste, eternal, and without smell; अनाद्यनंतं महतः परं ध्रुवं निचाय्य तन्मृत्युमुखात्प्रमुच्यते (*anādyanantaṃ mahataḥ paraṃ dhruvaṃ nicāyya tanmṛtyumukhātpramucyate*) without beginning and end, higher than the great one, constant; having perceived that, one is freed from the mouth of death.
+
+<!-- P3505860 -->
+(Kath. 1-3-15)
+
+<!-- P3505861 -->
+It is without sound, without touch, without form. It is imperishable, devoid of form, devoid of smell. Yet it is without beginning and end, and constant. To know such a highest principle the discipline must be extremely hard. If one knows by this discipline, one can escape from the mouth of death.
+
+<!-- P3505862 -->
+In this way, the principle of the Supreme Brahman, described in the form of negation by worldly examples and in the form of existence by a description of its nature that is beyond the world and without example, indicates the necessity of knowing it; and in the present Rik, to show that such knowers of the principle are rare, it says न नि चिक्युरन्यं (*na ni cikyuranyaṃ*) they do not perceive the other.
+
+<!-- P3505863 -->
+The wheel in the form of the year has twelve rims. The axles at the centre are three. On this wheel three hundred and sixty parts that revolve are fixed together like pegs. The great one who knows this secret is rare.
+
+<!-- P3505864 -->
+What is described in this Rik may be the wheel of the Sun, or it may be the wheel of time. Since both the Sun and the year undergo revolution in the form of recurrence, the synonymous name wheel can be given to both principles. Both have twelve rims; for the three hubs there are three hundred and sixty pegs; it is right even if identity is stated of the two.
+
+<!-- P3505865 -->
+द्वादशप्रधयः (*dvādaśapradhayaḥ*), परिधयः (*paridhayaḥ*) rims; तत्स्थानीया द्वादशमासाः (*tatsthānīyā dvādaśamāsāḥ*) in their place, the twelve months. The meaning is the twelve months in the form of rims. The disc of the Sun is compared to the wheel of a chariot and the twelve months to the rims. The solar circle becomes one with twelve signs such as Aries and Taurus. Since three hundred and sixty days and nights are counted, it fits better if the meaning is taken here as the months. The word twelve is also used as a synonym for the year, which fits together the twelve months. For example:
+
+<!-- P3505866 -->
+देवहितिं जुगुपुर्द्वादशस्य ऋतुं नरो न प्र मिनंत्येते (*devahitiṃ jugupurdvādaśasya ṛtuṃ naro na pra minantyete*) They guarded the divine ordinance of the twelfth; these men do not violate the season. संवत्सरे प्राविष्यागतायां तप्ता घर्मा अश्नुवते विसर्गं (*saṃvatsare prāviṣyāgatāyāṃ taptā gharmā aśnuvate visargaṃ*) When the rainy season has come in the year, the heated ones attain release. (Rigveda Samhita 7-103-9)
+
+<!-- P3505867 -->
+Here the meaning becomes द्वादशमासात्मकस्य संवत्सरस्य (*dvādaśamāsātmakasya saṃvatsarasya*) of the year consisting of twelve months. In the present Rik too the same meaning is possible. The author of the Nirukta, citing the line द्वादश प्रधयश्चक्रमेकं (*dvādaśa pradhayaścakramekaṃ*) twelve rims, one wheel, explains it as इति मासानां (*iti māsānāṃ*) meaning of the months: these twelve months are synonymous with the months. (Ni. 4-23) The meaning is such a wheel consisting of months.
+
+<!-- P3505868 -->
+तीणि नभ्यानि (*tīṇi nabhyāni*) three hubs: नाभ्याश्रयाणि फलकानि तत्स्थानीयानि ग्रीष्मवर्षाहेमंताख्यान्याश्रितानि (*nābhyāśrayāṇi phalakāni tatsthānīyāni grīṣmavarṣāhemantākhyānyāśritāni*) the boards resting on the hub, in their place the seasons named summer, rains and winter. The three hubs here denote the seasons of summer, rains and winter. Or they may be the three junctures (sandhya) in the place of hubs, or they may be the past, future and present times.
+
+<!-- P3505869 -->
+क उ तच्चिकेत (*ka u tacciketa*) who knows that? कोऽपि महान् जानाति (*ko 'pi mahān jānāti*) some great one knows: which great person knows. In this it may be a question: who is it that knows this secret? Or it may mean that the great person who knows this is rare. The meaning is that the secret of the principle of time is not perceptible to ordinary intellect. The meaning of this idea was stated earlier when explaining such ideas as को ददर्श प्रथमं जायमानं (*ko dadarśa prathamaṃ jāyamānaṃ*) who saw the first-born. (cf. 1-164-4)
+
+<!-- P3505870 -->
+शंकवो न (*śaṅkavo na*) like pegs; षष्टिर्न (*ṣaṣṭirna*) sixty and: in both these places the particle na is used. In शंकवो न (*śaṅkavo na*), as the author of the Nirukta explains, citing the example दुर्मर्दासो न सुरायां (*durmardāso na surāyāṃ*) like drunkards in liquor, it has the sense of comparison. The meaning is like pegs. (Ni. 1-4) In षष्टिर्न (*ṣaṣṭirna*): न शब्दः चार्थे त्रिशताः षष्टिश्च (*na śabdaḥ cārthe triśatāḥ ṣaṣṭiśca*) the word na is in the sense of and: three hundred and sixty. The word na is used in the sense of combination. It is explained that three hundred and sixty means three hundred and sixty. Here the author of the Nirukta has explained the particle na by giving examples only in the sense of prohibition and in the sense of comparison. If the question arises how the sense of combination is possible here, then Sayana, supporting it,
+
+<!-- P3505871 -->
+षष्टिश्च ह वै त्रीणि च शतानि संवत्सरस्याहानि (*ṣaṣṭiśca ha vai trīṇi ca śatāni saṃvatsarasyāhāni*) The days of the year are indeed sixty and three hundred. (Sha. Bra. 9-1-1-43)
+
+<!-- P3505872 -->
+has cited this sentence of the Shatapatha Brahmana and supported his meaning.
+
+<!-- P3505873 -->
+चक्रं (*cakraṃ*) wheel: from चरतेर्वा क्रामतेर्वा (*caratervā krāmatervā*) the root chakate, or from char, or from kram. The word chakra is formed from the root चर् (*car*) or क्रमु (*kramu*), which has the sense of striking back.
+
+<!-- P3505874 -->
+चलाचलासः (*calācalāsaḥ*) moving and moving: एकश्चलशब्दो द्विर्भावप्राप्तः (*ekaścalaśabdo dvirbhāvaprāptaḥ*) one word chala has come to be doubled. चलाः (*calāḥ*) moving ones; चलनस्वभावानित्यर्थः (*calanasvabhāvānityarthaḥ*) the meaning is those whose nature is to move. Here the word chala, meaning moving, is doubled. Sayana has explained that it means those of a revolving nature.
+
+<!-- P3505875 -->
+But the scholar Wilson, in explaining this word, divided it into two parts, chala and achala.
+
+**Progress note:** Done through PDF page 977
