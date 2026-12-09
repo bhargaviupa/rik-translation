@@ -11564,4 +11564,92 @@ He shows the derivation of the next word in order, aja ekapad; here the meaning 
 <!-- P3503810 -->
 एकेन पादेन पातीति वा ॥ (*ekena pādena pātīti vā ‖*) Or he protects with one foot.
 
-**Progress note:** Done through PDF page 681
+<!-- done W0134 (PDF pp. 681-686) -->
+<!-- P3503811 -->
+Or the meaning is that Aditya enters the whole world with one part of himself in the form of light and protects it. While one sleeps he causes the food to be digested in the form of the vital breath. Since he is without birth, he is ajana.
+
+<!-- P3503812 -->
+एकेन पादेन पिबतीति वा ॥ (*ekena pādena pibatīti vā ‖*) Or he drinks with one foot. एकोऽस्य पाद इति वा ॥ (*eko 'sya pāda iti vā ‖*) Or one is his foot.
+
+<!-- P3503813 -->
+Or he who drinks the water of the whole world with one part of a foot is ekapad. In this sense the letter t comes in addition, as an archaic usage. One who has birth and one who has one foot is aja ekapad; or ajana means going, and he whose going is of one foot is ekapad. He who has entered the whole world as the living soul with one foot. In this sense the loss of the final letter of pada has come about as an archaic usage.
+
+<!-- P3503814 -->
+एकं पादं (*ekaṃ pādaṃ*) One foot he does not pull up; so too निगमो भवति ॥ (*nigamo bhavati ‖*) there is a Vedic passage.
+
+<!-- P3503815 -->
+He shows the Vedic authority for the meaning stated before. सलिलाद्धंस उच्चरन् । (*salilāddhaṃsa uccaran |*) The swan, rising from the water, स चेत्त्रमुद्धरेदंग न मृत्युर्नामृतं भवेत् ॥ (*sa cettramuddharedaṅga na mṛtyurnāmṛtaṃ bhavet ‖*) if he were to draw up that one foot, my dear, there would be neither death nor immortality. This is the remainder of the mantra. The purport is that he is the one who every day draws up one foot, the living part, of the world that is merged in Brahma, and sets it to activity.
+
+<!-- P3503816 -->
+तस्शैष निपातो भवति वैश्वदेव्यामृचि ॥ (*tasśaiṣa nipāto bhavati vaiśvadevyāmṛci ‖*) Of him this particle occurs in a verse addressed to the All-gods (29).
+
+<!-- P3503817 -->
+Aja Ekapad means the deity Aditya. In the mantra addressed to the All-gods the praise of this deity Aja Ekapad is stated as of secondary importance.
+
+<!-- P3503818 -->
+यस्मिन्वृक्षे सुपलाशे देवैः संपिबते यमः । (*yasminvṛkṣe supalāśe devaiḥ sampibate yamaḥ |*) In the tree with good leaves, where Yama drinks together with the gods, अत्रा नो विश्पतिः पिता पुराणा अनु वेनति ॥ (*atrā no viśpatiḥ pitā purāṇā anu venati ‖*) there our father, the lord of the clans, yearns after the ancient ones (1).
+
+<!-- P3503819 -->
+Just as the shade of a tree thickly dense with excellent leaves is pleasant for rest, so in the place of Yama (in the world of Yama), which is equally pleasant, Yama, the son of Vivasvan, lives happily with his attendants. In this world of Yama, my father, the best among men, desires that I too should dwell near the fathers who have lived there for a long time.
+
+<!-- P3503820 -->
+Formerly the sage Vajashravas had a son named Nachiketas. Once, when for some reason he made his father displeased, the father in a fit of anger told his son to go to the world of Yama. Nachiketas, taking his father's word as true, went accordingly to the world of Yama, conversed there with Yama, and by his grace came back again to this world of the earth. This matter is stated in this verse and in the following verses of this hymn.
+
+<!-- P3503821 -->
+सुखकरं भवति तद्वत् सुखकरे यस्मिन् स्थाने (*sukhakaraṃ bhavati tadvat sukhakare yasmin sthāne*) In the tree with good leaves: as the foot of a tree having beautiful leaves is pleasant because it removes the weariness produced by heat, so in a place that is pleasant. Here the word tree is used as an illustration. When a man walking in the sun is tired by the toil of the road, it is natural for him to sit at the foot of a tree with dense leaves, that is, in its shade, to remove fatigue, that is, to rest. In that way the foot of a tree thick with leaves is pleasant to sit at. The place of Yama is likewise pleasant; thus the place of Yama is described by comparison with a tree.
+
+<!-- P3503822 -->
+देवैः संपिबते (*devaiḥ sampibate*) Yama drinks together with the gods: यमः नियंता वैवस्वतः सहः भुंक्ते । (*yamaḥ niyantā vaivasvataḥ sahaḥ bhuṅkte |*) Yama, the controller, the son of Vivasvan, enjoys together with the attendants. The meaning is that Yama, the son of Vivasvan, lives happily in his own place, the world of Yama, with his attendants, that is, with the fathers.
+
+<!-- P3503823 -->
+अत्र नः विश्पतिः पिता पुराणान् अनु (*atra naḥ viśpatiḥ pitā purāṇān anu*) There our father, the lord of the clans, yearns after the ancient ones: purana means अत्र चिरकालं निवसतः (*atra cirakālaṃ nivasataḥ*) those who have dwelt here for a long time, the fathers; that is, the fathers who have lived in this world of Yama for a long time. Nachiketas says that my father desires that I should dwell, that is, remain, near such fathers; that is, I have come here according to my father's word.
+
+<!-- P3503824 -->
+Meaning with reference to Aditya.
+
+<!-- P3503825 -->
+When the word kumara in verses 3-4-5 of this hymn is explained with reference to Yama, it is to be understood as Nachiketas, the son of Vishrava, and when it is explained with reference to Aditya, as another sage named Kumara, who is not Nachiketas. This sage Kumara has praised Aditya in this hymn.
+
+<!-- P3503826 -->
+In the tree with good leaves: thickly full of excellent leaves. In the tree: pleasant like the foot of a tree. यस्मिन् (*yasmin*) In which: in which region of the atmosphere or of heaven. Yama: Aditya. With the gods: accompanied by his shining rays. Drinks together: moves about. There: placed in such a place. Lord of the clans: he who protects the people by rain, light and the like. Father of us: Aditya, who is the life-breath and the begetter of all. Of the ancient ones: of the ancient praisers. नः (*naḥ*) Us also. Yearns after: desires with the thought of favouring them.
+
+<!-- P3503827 -->
+Purport.
+
+<!-- P3503828 -->
+Aditya shines with his radiant rays in heaven (in the atmosphere), which is pleasant like the shade of a tree thickly full of excellent leaves. That Aditya, who protects the people by giving them rain, light and the like, and who is the life-breath and the begetter of all, desires to favour the earlier praisers and us.
+
+<!-- P3503829 -->
+Special matters.
+
+<!-- P3503830 -->
+In the context of stating the derivation of the word Yama, Yaska has stated the nirukta for this verse. यमः यमो यच्छतीति सतः । (*yamaḥ yamo yacchatīti sataḥ |*) Yama is so called because he restrains, being what he is. तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) Of him there is this verse (Ni. 10-19). Yachchhati means उपरमयति जीवितान् (*uparamayati jīvitān*) he brings to an end the lives of living beings; since he brings to an end the lives of creatures he is called Yama. Here the word Yama has been explained as Aditya. The nirukta of the verse in which this word is used is explained here.
+
+<!-- P3503831 -->
+यस्मिन् वृक्षे सुपलाशे स्थाने वृतक्षये वापि वोपमार्थे स्यात् वृक्ष इव सुप लाश इति वृक्षो वृश्चनात्पलाशं पलाशनाद्देवैः संगच्छते यमोरश्मि भिरादित्य स्तत्र नः सर्वस्य पाता वा पालयिता वा पुराणाननु कामयेत ॥ (*yasmin vṛkṣe supalāśe sthāne vṛtakṣaye vāpi vopamārthe syāt vṛkṣa iva supa lāśa iti vṛkṣo vṛścanātpalāśaṃ palāśanāddevaiḥ saṅgacchate yamoraśmi bhirāditya statra naḥ sarvasya pātā vā pālayitā vā purāṇānanu kāmayeta ‖*) In which tree with good leaves, in a place, or in a dwelling; or it may be in the sense of comparison: like a tree with good leaves; vriksha from vraschana, cutting; palasha from palashana; Yama, Aditya, meets with the gods, the rays; there he, the protector or the preserver of us all, may long for the ancient ones (Ni. 12-29).
+
+<!-- P3503832 -->
+यस्मिन् वृक्षे सुपलाशे स्थाने वृतक्षये वापि वोपमार्थे स्यात् वृक्ष इव सुपलाश (*yasmin vṛkṣe supalāśe sthāne vṛtakṣaye vāpi vopamārthe syāt vṛkṣa iva supalāśa*) In which tree with good leaves, in a place, or in a dwelling, or in the sense of comparison, like a tree with good leaves: the meaning is in a tree with excellent leaves, that is, in a charming and pleasant place of trees. Or vritakshaya means in the place where people who have done excellent good deeds dwell, that is, in an excellent world. Or the word tree is used here in the sense of a comparison. It should be understood that the word tree is used in order to describe a place as agreeable as the shade of a tree.
+
+<!-- P3503833 -->
+वृक्षोदि वृश्चनात्पलाशं (*vṛkṣodi vṛścanātpalāśaṃ*) Vriksha from vraschana, palasha: since people cut down the tree for timber and the like, that is, vraschana, the plant is called vriksha. Since the leaves of the tree fall down, that is, drop, by palashana, the leaves are called palasha.
+
+<!-- P3503834 -->
+देवैः संगच्छते यमो (*devaiḥ saṅgacchate yamo*) Yama meets with the gods: Aditya with the rays. Deva means by the shining rays. Yama means Aditya. Sampibate means meets, moves about, or sets. The meaning is that Aditya moves about in the atmosphere, shining with his radiant rays; or that, accompanied by the rays, he sets (sinks).
+
+<!-- P3503835 -->
+तत्र नः सर्वस्य पाता वा पालयिता वा (*tatra naḥ sarvasya pātā vā pālayitā vā*) There the protector or the preserver of us all, may long for the ancient ones: there means in the place of heaven where the sun shines; vishpati means he who protects all, the protector; the words pati and pita are explained as one who preserves or protects. The nirukta view is that such an Aditya gladdens the people who have lived for a long time in heaven (or on the earth).
+
+<!-- P3503836 -->
+In this way the twenty-ninth section in the twelfth adhyaya of the Nirukta composed by the revered sage Yaska comes to an end.
+
+<!-- P3503837 -->
+अथ त्रिंशत् खंडः (*atha triṃśat khaṇḍaḥ*) Now the thirtieth section. The thirtieth section.
+
+<!-- P3503838 -->
+पावीरवी तन्यतुरेकपादजो दिवो धर्ता सिंधुरापः समु- द्रियः । (*pāvīravī tanyaturekapādajo divo dhartā sindhurāpaḥ samu- driyaḥ |*) The daughter of the thunderbolt-bearer, the thunder, the Unborn One-foot, the upholder of heaven, the river, the waters of the sea; विश्वे देवासः शृणवन्वचांसि मे सरस्वती सह धीभिः पुरंध्या (*viśve devāsaḥ śṛṇavanvacāṃsi me sarasvatī saha dhībhiḥ purandhyā*) may all the gods hear my words, and Sarasvati together with the thoughts and with Purandhi (Rigveda Samhita 10-65-13). पविः शल्यो भवति यद्विपुनाति कायं तद्वत्पवीर मायुधं तद्वानिंद्रः पवीरवान् । (*paviḥ śalyo bhavati yadvipunāti kāyaṃ tadvatpavīra māyudhaṃ tadvānindraḥ pavīravān |*) Pavi is a point; because it cleaves the body; likewise pavira is a weapon; he who has it, Indra, is pavirava. अतितसौ पवीरवानित्यपि निगमो भवति । (*atitasau pavīravānityapi nigamo bhavati |*) There is also a Vedic passage, "he overcame, the bearer of the pavira". तद्देवता वाक्पावीरवी सावीरवी च दिव्या वाक्तन्यतुस्तनित्रे (*taddevatā vākpāvīravī sāvīravī ca divyā vāktanyatustanitre*) The deity of that is the speech Paviravi; and the Paviravi is the divine speech; the thunder is the thundering 43 **NOTE** वाचोऽन्यस्या अजश्चैकपाद्दिवो धारयिता च सिंधुश्चापश्च समुद्रियाश्च सर्वे च देवाः सरस्वती च सह पुरंध्या स्तुत्या प्रयुक्तानि धीभिः कर्मभिर्युक्तानि शृण्वंतु वचनानीमानीति पृथिवी व्याख्याता तस्या एष निपातो भवत्यैंद्राग्न्यमृचि ॥ (*vāco 'nyasyā ajaścaikapāddivo dhārayitā ca sindhuścāpaśca samudriyāśca sarve ca devāḥ sarasvatī ca saha purandhyā stutyā prayuktāni dhībhiḥ karmabhiryuktāni śṛṇvantu vacanānīmānīti pṛthivī vyākhyātā tasyā eṣa nipāto bhavatyaindrāgnyamṛci ‖*) of another speech; and Aja Ekapad, and the upholder of heaven, and the river, and the waters, and those of the sea, and all the gods, and Sarasvati together with Purandhi: let them hear these words, made with praise, joined with thoughts and works. Prithivi has been explained; of her this particle occurs in a verse addressed to Indra and Agni (30). पावीरवी तन्यतुरेकपादजो दिवो धर्ता सिंधुरापः (*pāvīravī tanyaturekapādajo divo dhartā sindhurāpaḥ*) The daughter of the thunderbolt-bearer, the thunder, the Unborn One-foot, the upholder of heaven, the river, the waters, the sea-born ones; देवासः शृणवन्वचांसि मे रसस्वती सह धीभिः पुरंध्या ॥ (*devāsaḥ śṛṇavanvacāṃsi me rasasvatī saha dhībhiḥ purandhyā ‖*) may the gods hear my words, and Sarasvati together with the thoughts and with Purandhi (Rigveda Samhita 8-3-11). He cites the mantra that sets forth the praise of the deity Aja Ekapad. The Indra speech of the middle region expands the other sentence. We pray that the deity Aja Ekapad, who upholds the world of heaven, and the river, and the waters, and those born in the sea, and the All-gods, and Sarasvati, who is accompanied by the speech of the middle region together with many daughters, will listen to our words of praise accompanied by oblations. पविः शल्यो भवति, यद्विपुनाति कायं, तद्वत्पवीरमायुधं, तद्वानिंद्रः पवीरवान् ॥ (*paviḥ śalyo bhavati, yadvipunāti kāyaṃ, tadvatpavīramāyudhaṃ, tadvānindraḥ pavīravān ‖*) Pavi is a point; because it cleaves the body; likewise pavira is a weapon; he who has it, Indra, is pavirava. He explains the meaning of the mantra. Pavi means the tip of an arrow, and it is also a particular weapon. शलतीति शल्यः (*śalatīti śalyaḥ*) It goes, therefore it is shalya; since the root shala in the sense of going is read in the group beginning with the root bhu, the suffix ya comes. संख्याकीलकयोः शंकुः शंकुः प्रहरणांतरे । शल्यंतु नस्त्रियां शकौ क्लीबं क्ष्वेडेतु तोमरे ॥ (*saṅkhyākīlakayoḥ śaṅkuḥ śaṅkuḥ praharaṇāntare | śalyantu nastriyāṃ śakau klībaṃ kṣveḍetu tomare ‖*) A stake in the sense of number and peg; a stake is also another weapon; shalya is a masculine or feminine thing in the sense of a spike, neuter in the sense of a poisoned arrow, a javelin. So says the Modini lexicon. With this they cleave the body. That which has a pavi is pavira, with the suffix ra in the sense of possession. Pavira means the thunderbolt; he who has it is pavirava, that is, Indra. अतितस्थौ पवीरवान् (*atitasthau pavīravān*) He overcame, the bearer of the pavira; इत्यपि निगमोभवति ॥ (*ityapi nigamobhavati ‖*) so too there is a Vedic passage (Rigveda Samhita 8-1-24). He shows the authority for Indra being pavirava. यो जनास्त्रहिषा इवातितस्थौ पवीरवान् । उताप वीरावान्यथा ॥ (*yo janāstrahiṣā ivātitasthau pavīravān | utāpa vīrāvānyathā ‖*) He who, O men, like a mighty one overcame, the bearer of the pavira, or even without a weapon. This is the remainder of the mantra. The purport is that Indra, whether he is equipped with a weapon or without a weapon, is capable of destroying enemies.
+
+<!-- P3503839 -->
+तद्देवता वाक् पावीरवी । (*taddevatā vāk pāvīravī |*) The deity of that is the speech Paviravi. पावीरवी च दिव्या वाक् । (*pāvīravī ca divyā vāk |*) And the Paviravi is the divine speech. तन्यतुस्तनित्री वाचोऽन्यस्याः । (*tanyatustanitrī vāco 'nyasyāḥ |*) The thunder is the thundering of another speech. अजश्चैकपाद्दिवो धारयिता च सिंधुश्चापश्च समुद्रियाश्च सर्वे च देवाः सरस्वती च पुरंध्या स्तुत्या प्रयुक्तानि धीभिः कर्मभिर्युक्तानि शृण्वंतु वचनानीमानीति ॥ (*ajaścaikapāddivo dhārayitā ca sindhuścāpaśca samudriyāśca sarve ca devāḥ sarasvatī ca purandhyā stutyā prayuktāni dhībhiḥ karmabhiryuktāni śṛṇvantu vacanānīmānīti ‖*) And Aja Ekapad, and the upholder of heaven, and the river, and the waters, and those of the sea, and all the gods, and Sarasvati with Purandhi: let them hear these words, made with praise, joined with thoughts and works. He explains the meaning of the mantra. Paviravi is the speech of the middle region addressed to Indra. The other words are clear in meaning. तस्या एष निपातो भवत्यैंद्राग्न्यमृचि ॥ (*tasyā eṣa nipāto bhavatyaindrāgnyamṛci ‖*) Prithivi has been explained; of her this particle occurs in a verse addressed to Indra and Agni (30). The word prithivi, which comes next in order, has been explained (Ni. 1-13). Here it becomes a name of the world of heaven. In the mantra addressed to Indra and Agni that is stated next, the occurrence of this Prithivi is of secondary importance. In this way the thirtieth section in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska comes to an end. अथ एकत्रिंशत् खंडः (*atha ekatriṃśat khaṇḍaḥ*) Now the thirty-first section. The thirty-first section. यदिंद्राग्नी परमस्यां पृथिव्यां मध्यमस्यामवमस्यामुत स्थः । (*yadindrāgnī paramasyāṃ pṛthivyāṃ madhyamasyāmavamasyāmuta sthaḥ |*) O Indra and Agni, whether you are in the highest earth, the middle, or the lowest, अतः परि वृषणा वा हि यातमथा सोमस्य पिबतं सुतस्य (*ataḥ pari vṛṣaṇā vā hi yātamathā somasya pibataṃ sutasya*) come from there, O bulls, and drink of the pressed Soma (Rigveda Samhita 1-108-10). इति सा निगदव्याख्यातासमुद्रो व्याख्यातस्तस्यैष निपातो भवति पावमान्यमृचि ॥ (*iti sā nigadavyākhyātāsamudro vyākhyātastasyaiṣa nipāto bhavati pāvamānyamṛci ‖*) Thus this is explained by the recitation; the sea has been explained; of him this particle occurs in a verse addressed to Pavamana (31).
+
+**Progress note:** Done through PDF page 686
