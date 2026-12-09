@@ -15729,4 +15729,134 @@ Here, through the likeness of a pair of worldly birds, the individual self and t
 <!-- P3505174 -->
 सखाया (*sakhāyā*) Two of the same appearance: समानख्यानौ (*samānakhyānau*) having the same appearance; the meaning is that they are two that show themselves in one and the same manner. Having explained thus, Sayana then states the special meaning of the word सयुजा (*sayujā*).
 
-**Progress note:** Done through PDF page 881
+<!-- done W0174 (PDF pp. 882-886) -->
+<!-- P3505175 -->
+सयुजा (*sayujā*) Two of the same union. योगो नाम संबंधः (*yogo nāma sambandhaḥ*) Yoga means relation. स च तादात्म्यलक्षणः (*sa ca tādātmyalakṣaṇaḥ*) That relation is characterised by identity of nature. स एवात्मा जीवात्मनः स्वरूपं यस्य परमात्मनं स तदात्मा (*sa evātmā jīvātmanaḥ svarūpaṃ yasya paramātmanaṃ sa tadātmā*) The Supreme Self, whose own form is the self of the individual self, is of that nature. Yoga means relation. But relations are of many kinds. Here, however, equal yoga means the relation of identity. The meaning is that the Supreme Self is the very form of the individual self and not different. By this epithet the view of Bhaskara is refuted. How? According to that view there is a difference between the individual self and the Supreme Self. That becomes excessive; such a doctrine of difference does not describe the true principle. Therefore, to refute it, the epithet sayuja has been used here.
+
+<!-- P3505176 -->
+But showing that there is room here for another doubt, Sayana has given an answer to that also in this way.
+
+<!-- P3505177 -->
+ननु संबंधो द्विष्ठः स च पक्षिणोरिव भेदमपेक्षते अतः कथं ऐकात्म्यमिति (*nanu sambandho dviṣṭhaḥ sa ca pakṣiṇoriva bhedamapekṣate ataḥ kathaṃ aikātmyamiti*) But a relation resides in two, and like the relation of two birds it requires difference; how then is there oneness of self? न (*na*) No. औपाधिकभेदं वास्तवाभेदं च अपेक्ष्य प्रवृत्तः (*aupādhikabhedaṃ vāstavābhedaṃ ca apekṣya pravṛttaḥ*) It has arisen with regard to a difference due to limiting conditions and an actual non-difference.
+
+<!-- P3505178 -->
+It is clear that a relation means that there are two different things. If the objection is that the relation must be like that of two different birds, and that if there were only one thing there would be no room for the description yoga or relation, that is wrong. For difference is of two kinds: one is difference due to limiting conditions; the other is real difference. What exists here is difference due to limiting conditions only, and there is no real difference here.
+
+<!-- P3505179 -->
+Or: ननु एकस्य यादृशं स्थानं तादृशमेव अन्यस्य इति व्युत्पत्त्या भेदं स्फुटं प्रतिभाति कथं तादात्म्यमुच्यते इति न वक्तव्यं (*nanu ekasya yādṛśaṃ sthānaṃ tādṛśameva anyasya iti vyutpattyā bhedaṃ sphuṭaṃ pratibhāti kathaṃ tādātmyamucyate iti na vaktavyaṃ*) It should not be said: "But by the derivation, that the place of one is just such as that of the other, difference clearly appears; how then is identity spoken of?" When it is said that whatever place one bird (the individual self) has, the other bird (the Supreme Self) has the very same place, would it not amount to saying that this is one thing and that is another? That too is not right. For there नात्र परस्परं दृष्टांतदार्ष्टांतिकभावः (*nātra parasparaṃ dṛṣṭāntadārṣṭāntikabhāvaḥ*) there is not here a mutual relation of example and thing exemplified. Here it is not said, of the Supreme Self who is different, that it is "like this" and "that is like it," and neither an example nor a relation of comparison and thing compared is stated. This meaning is clear from the epithet सखायौ (*sakhāyau*) (two friends): यस्य यादृशं ख्यानं परमात्मनः तदेव ख्यानं इतरस्यापि जीवात्मनः (*yasya yādṛśaṃ khyānaṃ paramātmanaḥ tadeva khyānaṃ itarasyāpi jīvātmanaḥ*) the appearance that the Supreme Self has, that very appearance the other, the individual self, also has. तदेव ख्यानमितरस्यापि जीवात्मनः इति सखायौ इत्युच्यते (*tadeva khyānamitarasyāpi jīvātmanaḥ iti sakhāyau ityucyate*) That very appearance belongs also to the other, the individual self; therefore they are called sakhayau. The answer is given that the epithet sakhayau is there to show that whatever light and appearance the Supreme Self has, the same light and appearance the individual self also has. Therefore oneness of self is thereby established. By this real difference also is refuted. Shankaracharya, explaining this in his commentary on the Mundaka Upanishad,
+
+<!-- P3505180 -->
+सयुजा सयुजौ सहैव सर्वदा युक्तौ (*sayujā sayujau sahaiva sarvadā yuktau*) Sayuja means sayujau, two always joined together; सखाया सखायौ समानख्यानौ (*sakhāyā sakhāyau samānakhyānau*) sakhaya means sakhayau, two of the same appearance, being of the same cause of manifestation, संतौ (*santau*) being thus.
+
+<!-- P3505181 -->
+(Mu. U. Sham. Bha. 3-1-1)
+
+<!-- P3505182 -->
+The meaning is: having the same renown, having one cause that makes them shine and show themselves.
+
+<!-- P3505183 -->
+वृक्षं (*vṛkṣaṃ*) Vriksha, the tree, is so called from the root vrashc, to cut; वृत्वा क्षां तिष्ठतीति वा (*vṛtvā kṣāṃ tiṣṭhatīti vā*) or because it stands covering the ground. क्षा क्षियतेर्निवास कर्मणः (*kṣā kṣiyaternivāsa karmaṇaḥ*) Kshaa is from the root kshi, in the sense of dwelling. It is formed from the root vrashc, which gives the meaning of being cut, or, because it gives the meaning of standing covering the earth, which is the place of dwelling, this name is well known. (Ni. 2-6) When the verse under discussion speaks of resting on one tree,
+
+<!-- P3505184 -->
+एकं वृक्षं वृक्षमिवोच्छेदनसामान्याच्छरीरं वृक्षं परिषस्वजाते परिष्वक्तवंतौ (*ekaṃ vṛkṣaṃ vṛkṣamivocchedanasāmānyāccharīraṃ vṛkṣaṃ pariṣasvajāte pariṣvaktavantau*) One tree: the body, like a tree because of the common nature of being cut down; they cling to the tree, they have embraced it. (Mu. U. Sham. Bha. 3-1-1)
+
+<!-- P3505185 -->
+The meaning is that they embrace the one tree, which, without any distinction, is the support for knowing. Since here there is the likeness of perishing like a tree, the body is compared to a tree. This perishable tree is described in Shankara's commentary in this way.
+
+<!-- P3505186 -->
+अयं हि वृक्षः ऊर्ध्वमूलोऽवाक्शाखोऽश्वत्थोऽव्यक्तमूलप्रभवः (*ayaṃ hi vṛkṣaḥ ūrdhvamūlo 'vākśākho 'śvattho 'vyaktamūlaprabhavaḥ*) This tree is the ashvattha with roots above and branches below, arising from the unmanifest root, सर्वप्राणिकर्मफलाश्रयः (*sarvaprāṇikarmaphalāśrayaḥ*) called the field, the support of the fruit of the actions of all creatures. (Mu. U. Sham. Bha. 3-1-1)
+
+<!-- P3505187 -->
+This tree is the ashvattha with roots above and branches below. Born of the root called the unmanifest, and called the field, it is the support of the fruit of the actions of all creatures. And this same tree,
+
+<!-- P3505188 -->
+तं परिष्वक्तवंतौ सुपर्णाविवाविद्याकामकर्मवासनाश्रयलिंगोपाध्यात्मेश्वरौ (*taṃ pariṣvaktavantau suparṇāvivāvidyākāmakarmavāsanāśrayaliṅgopādhyātmeśvarau*) The two who have embraced it, like two birds, are the self with the limiting condition of the subtle body, which is the support of ignorance, desire and the impressions of action, and the Lord. तयोः परिष्वक्तयोरन्य एकः क्षेत्रज्ञो लिंगोपाधिवृक्षमाश्रितः पिप्पलं कर्म निष्पन्नं सुखदुःखलक्षणं फलं साद्वनेकविचित्रवेदनास्वदरूपं स्वाद्वत्ति (*tayoḥ pariṣvaktayoranya ekaḥ kṣetrajño liṅgopādhivṛkṣamāśritaḥ pippalaṃ karma niṣpannaṃ sukhaduḥkhalakṣaṇaṃ phalaṃ sādvanekavicitravedanāsvadarūpaṃ svādvatti*) Of these two who have embraced it, the one, the knower of the field, resting on the tree which is the limiting condition of the subtle body, eats the sweet fruit, the pippala, that is, the fruit produced by action, characterised by pleasure and pain, of the nature of the tasting of many various experiences; he eats, that is, he enjoys through lack of discrimination. (Mu. U. Sham. Bha. 3-1-1)
+
+<!-- P3505189 -->
+The individual self, having the limiting condition called the subtle body, which is the support of ignorance, desire and the impressions of action, and the Lord, abide like two birds. Of these two so abiding, one, that is, the knower of the field having the limiting condition of the subtle body, resting on the tree, eats the sweet pippala, that is, he tastes the many kinds of experiences. That is, he experiences the fruit of his own action, which takes the form of pleasure and pain.
+
+<!-- P3505190 -->
+अनश्नन्नन्य इतर ईश्वरो नित्यशुद्धबुद्धमुक्तस्वभावः सर्वज्ञः (*anaśnannanya itara īśvaro nityaśuddhabuddhamuktasvabhāvaḥ sarvajñaḥ*) The other, not eating, is the Lord, of the nature of ever pure, enlightened and free, all-knowing, the Lord who is the limiting condition of all being, नाश्नाति (*nāśnāti*) does not eat. (Mu. U. Sham. Bha. 3-1-1)
+
+<!-- P3505191 -->
+While it is thus described that the other does not eat, because he is the Lord, of the nature of ever pure, enlightened and free, all-knowing, and the limiting condition of all being, Sayana has raised another objection and given an answer to that also.
+
+<!-- P3505192 -->
+न च जीवस्य वस्तुतः ईश्वरत्वे कथं जीवबुद्ध्या संसारशोकौ इति वाच्यं तयोर्मोहकृतत्वात् (*na ca jīvasya vastutaḥ īśvaratve kathaṃ jīvabuddhyā saṃsāraśokau iti vācyaṃ tayormohakṛtatvāt*) And it should not be said, "If the individual self is in reality the Lord, how are there worldly existence and sorrow through the notion of being an individual?" because those two are produced by delusion.
+
+<!-- P3505193 -->
+If the individual self itself has lordship, there is no room for the question how it is plunged in worldly sorrow through the notion of being an individual. For, since worldly existence and sorrow have delusion as their cause, he shows that this objection is easy to dispose of, and to support his own view he has shown it by quoting a sentence of the Mundaka Upanishad.
+
+<!-- P3505194 -->
+समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः (*samāne vṛkṣe puruṣo nimagno 'nīśayā śocati muhyamānaḥ*) On the same tree the person, sunk, bewildered, grieves through helplessness; जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः (*juṣṭaṃ yadā paśyatyanyamīśamasya mahimānamiti vītaśokaḥ*) when he sees the other, the Lord, who is worshipped, and his greatness, then he becomes free from sorrow. (Mu. U. 3-1-2)
+
+<!-- P3505195 -->
+This same idea, that on one tree the person is sunk and grieves, bewildered through helplessness, he has explained by sentences beginning एक एव शरीरे पूर्णः पुरुषः (*eka eva śarīre pūrṇaḥ puruṣaḥ*) (in one body alone the full person) and so on. Its meaning is as follows.
+
+<!-- P3505196 -->
+On one tree, that is, in the body described above, the person, that is, the individual self who is the enjoyer, carrying the load of ignorance, desire, action, longing for the fruit and the like, is sunk like a gourd in the water of the sea, अलाबुरिव सामुद्रे जले निमग्नः (*alāburiva sāmudre jale nimagnaḥ*) (sunk like a gourd in sea water, Sha. Bha.), and holding the notion that the body is himself, he gets experiences such as "I am the doer, I am happy, I am unhappy" in the forms of birth, death and so on.
+
+<!-- P3505197 -->
+यदा तु जुष्टं नित्यतृप्तमन्यं संसारशोकातीतं परमेश्वरं पश्यति (*yadā tu juṣṭaṃ nityatṛptamanyaṃ saṃsāraśokātītaṃ parameśvaraṃ paśyati*) But when he sees the other, the worshipped, the ever satisfied, the Supreme Lord beyond worldly sorrow, तदा वीतशोको देहाद्यतिरिक्तः (*tadā vītaśoko dehādyatiriktaḥ*) then, free from sorrow, distinct from the body and the rest, अस्य परमेश्वरस्य महिमानं प्राप्नोति (*asya parameśvarasya mahimānaṃ prāpnoti*) he attains the greatness of this Supreme Lord. When he realises the Lord who is beyond worldly sorrow, then, free from sorrow and released from the fetters of the body and the rest, he obtains the very greatness of the Lord. The meaning is that as soon as that feeling arises he obtains that very form of the Lord. तस्माद्वस्तुतः एक एव (*tasmādvastutaḥ eka eva*) Therefore in reality there is only one. भेदस्तु मोहकृत इति सिद्धं (*bhedastu mohakṛta iti siddhaṃ*) The difference is made by delusion; this is established. Therefore it is an established matter that the principle which is in reality one appears as having difference because of the covering of delusion.
+
+<!-- P3505198 -->
+अनश्नन्नन्यो अभिचाकशीति (*anaśnannanyo abhicākaśīti*) The other, the Supreme Self, because of having all desires fulfilled, has no longing and therefore does not eat. Since the Lord has full desire fulfilled, he does not eat but only keeps looking on.
+
+<!-- P3505199 -->
+आप्तकामस्य का स्पृहा (*āptakāmasya kā spṛhā*) What longing has one whose desires are fulfilled? (Ma. U. Ka. 1-9)
+
+<!-- P3505200 -->
+Thus the Lord's having all desires fulfilled is described; the same point is explained in the verse under discussion also. This same verse is explained in the Nirukta in this way:
+
+<!-- P3505201 -->
+द्वा द्वा प्रतिष्ठितौ धर्मकेतारौ दुष्कृतं पापं परिसारकमित्याचक्षते (*dvā dvā pratiṣṭhitau dharmaketārau duṣkṛtaṃ pāpaṃ parisārakamityācakṣate*) Two and two are established, the two bearing the mark of righteousness; the evil deed, the sin, they call the "going about". सुपर्णा सयुजा सखायेत्यात्मानं दुरात्मानं परमात्मानं प्रत्युत्तिष्ठति शरीर एव (*suparṇā sayujā sakhāyetyātmānaṃ durātmānaṃ paramātmānaṃ pratyuttiṣṭhati śarīra eva*) "Two birds, joined together, friends": the self and the evil self rise up toward the Supreme Self, in the body alone; and so on, until he describes the course of the self. (Ni. 14-30)
+
+<!-- P3505202 -->
+Its meaning also is just as explained above.
+
+<!-- P3505203 -->
+यत्रा सुपर्णा अमृतस्य भागमनिमेषं विदथाभिस्वरंति (*yatrā suparṇā amṛtasya bhāgamanimeṣaṃ vidathābhisvaranti*) Where the birds of beautiful wings unceasingly sing out their share of the immortal at the assemblies, इनो विश्वस्य भुवनस्य गोपाः स मा धीरः पाकमत्रा विवेश (*ino viśvasya bhuvanasya gopāḥ sa mā dhīraḥ pākamatrā viveśa*) there the lord, the guardian of the whole world, the wise one, has entered me, the immature one. (21)
+
+<!-- P3505204 -->
+The sun's orb, in which the rays of excellent spread cause the share of water always to flow through their knowledge of their duty, and he who is the lord and protector of the whole universe, that Supreme Lord in the form of the sun, with a mind of favour, though I am endowed with immature knowledge, causes me also to enter this his orb. The explanation of this verse in the Nirukta is of two kinds. First,
+
+<!-- P3505205 -->
+यत्र सुपर्णाः सुपतना आदित्यरश्मयः अमृतस्य भागं उदकस्य अनिमिषंतो वेद नेनाभिस्वरंतीति वाभिप्रयंतीति वा (*yatra suparṇāḥ supatanā ādityaraśmayaḥ amṛtasya bhāgaṃ udakasya animiṣanto veda nenābhisvarantīti vābhiprayantīti vā*) Where the suparnas, the well-flying rays of the sun, unceasingly, by the Veda, sing toward the share of the immortal, that is, of water, or go toward it. ईश्वरः सर्वेषां भूतानां गोपायिता दित्यः (*īśvaraḥ sarveṣāṃ bhūtānāṃ gopāyitā dityaḥ*) The Lord is the protector of all beings. स मा धीरः पाकमत्राविवेश (*sa mā dhīraḥ pākamatrāviveśa*) "That wise one has entered me, the immature one here." धीरो धीमान् पाकः पक्तव्यो भवती (*dhīro dhīmān pākaḥ paktavyo bhavatī*) Dhira means wise; paka means one who is to be matured; विपक्वप्रज्ञ आदित्यः (*vipakvaprajña ādityaḥ*) "the sun is of fully matured wisdom"; इत्युपनिषद्वर्णो भवतीत्यधिदैवतं (*ityupaniṣadvarṇo bhavatītyadhidaivataṃ*) thus there is an Upanishadic description; this is with reference to the deities.
+
+<!-- P3505206 -->
+The rays of the sun, of extremely attractive flight, with full knowledge spread toward the water, and the sun in whom they carry out their duties, who is the protector of all the world and of fully matured wisdom, has approached me, who have immature knowledge, with a mind of favour. This is the explanation with reference to the deities.
+
+<!-- P3505207 -->
+अथाध्यात्मं (*athādhyātmaṃ*) Now with reference to the self. यत्र सुपर्णाः सुपतनानींद्रियाण्यमृतस्य भागं ज्ञानस्यानिमिषंतो वेदनेनाभिस्वरंतीति वाभिप्रयंतीति वा (*yatra suparṇāḥ supatanānīndriyāṇyamṛtasya bhāgaṃ jñānasyānimiṣanto vedanenābhisvarantīti vābhiprayantīti vā*) Where the suparnas, the well-flying senses, unceasingly sing out toward the share of the immortal, that is, of knowledge, by knowing, or go toward it. ईश्वरः सर्वेषामिंद्रियाणां (*īśvaraḥ sarveṣāmindriyāṇāṃ*) The Lord of all the senses, the protector, मा धीरः पाकमत्राविवेशेति धीरो धीमान् पाकः पक्तव्यो भवति विपक्वप्रज्ञ आत्मेत्यात्मगतिमाचष्टे (*mā dhīraḥ pākamatrāviveśeti dhīro dhīmān pākaḥ paktavyo bhavati vipakvaprajña ātmetyātmagatimācaṣṭe*) "the wise one has entered me, the immature one here": dhira means wise; paka means one to be matured; the self is of fully matured wisdom; thus he describes the course of the self.
+
+<!-- P3505208 -->
+(Ni. 3-12)
+
+<!-- P3505209 -->
+The explanation with reference to the self is as follows. In the body in which the senses, which readily spread toward the objects that attract them, understand their own nature and move toward knowledge, the means of immortality, in such a body the Self (the Supreme Self), the lord of all the senses and of full wisdom, has approached me, who have immature knowledge, with a mind of favour. Having thus explained in two ways, he has incidentally given the explanation of the words suparna and dhira also.
+
+<!-- P3505210 -->
+धीरो धीमान् (*dhīro dhīmān*) Dhira means wise, that is, one who has wisdom. This word is read among the names of the intelligent. (Ni. 3-9) In present usage the word dhira means one who has courage. In the Vedas and the Upanishads also the word is used in the sense of wise, discriminating. There also, since the dhira is wise, and since he has qualities such as conquering fear and being fearless, and having a calm mind even in times of danger, the meaning amounts to one who has courage.
+
+<!-- P3505211 -->
+युवा सुवासः परिवीत आगात्स उ श्रेयान्भवति जायमानः (*yuvā suvāsaḥ parivīta āgātsa u śreyānbhavati jāyamānaḥ*) The young one, well clothed, has come, enwrapped; he becomes better as he is born. तं धीरासः कवयः उन्नयंती (*taṃ dhīrāsaḥ kavayaḥ unnayantī*) The wise seers lead him up, स्वाध्यो (*svādhyo*) with good thought 3 **NOTE** मनसा देवयंतः (*manasā devayantaḥ*) with mind, desiring the gods.
+
+<!-- P3505212 -->
+(Rigveda Samhita 3-8-4)
+
+<!-- P3505213 -->
+In verses such as these, and also
+
+<!-- P3505214 -->
+श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ संपरीत्य विविनक्ति धीरः (*śreyaśca preyaśca manuṣyametastau samparītya vivinakti dhīraḥ*) The good and the pleasant come to a man; going around the two, the wise one discriminates; श्रेयो हि धीरोऽभिप्रेयसो वृणीते प्रयो मंदो योगक्षेमाद्वृणीते (*śreyo hi dhīro 'bhipreyaso vṛṇīte prayo mando yogakṣemādvṛṇīte*) the wise one chooses the good over the pleasant; the dull one chooses the pleasant for the sake of acquisition and preservation.
+
+<!-- P3505215 -->
+(Katha. 2-2)
+
+<!-- P3505216 -->
+in such Upanishadic sentences also, the word dhira means धीमान् प्राज्ञः (*dhīmān prājñaḥ*) the wise, the intelligent.
+
+<!-- P3505217 -->
+सुपर्णाः (*suparṇāḥ*) The word suparna is read among the names of rays (Ni. 2-15) and among the names of horses (Ni. 2-27), and it is also used in the meanings bird, arrow and so on. Whatever meaning is stated, it gives the idea of beautiful flight, that is, one that moves charmingly. For example,
+
+**Progress note:** Done through PDF page 886
