@@ -1555,3 +1555,4 @@
 - 2026-12-05 — tools/rv/normalize_opening.py: 9 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
 
 - legacy_to_rk.py: 201 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 15 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.

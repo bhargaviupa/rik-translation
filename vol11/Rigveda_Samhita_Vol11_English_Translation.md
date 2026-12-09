@@ -430,6 +430,9 @@ The account of how the Aśvin deities made the husband of Sukanyā a youth, etc.
 
 ### Printed p. 1
 
+
+## Maṇḍala 1
+
 ## Sūkta 137 (Maṇḍala 1)
 
 Ṛgveda Saṃhitā with Sāyaṇa's commentary, Part 11. The Second Adhyāya in the Second Aṣṭaka. The 137th Sūkta in the First Maṇḍala.

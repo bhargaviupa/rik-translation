@@ -288,6 +288,9 @@ The Nirukta of the Ṛk ⟦ಋಚಾಂ ತ್ವಃ ಪೋಷಮಾಸ್ತೇ
 
 ### Printed p. 1
 
+
+## Maṇḍala 10
+
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 28.
 
 The eighth adhyāya in the seventh aṣṭaka

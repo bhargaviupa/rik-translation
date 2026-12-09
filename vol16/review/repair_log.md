@@ -57,3 +57,4 @@ kn.md: lines 62-67 (Sutra-22 introduction of Sayana, prose in the supplied text)
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 4 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
 
 - 2026-12-02: English review PDF vol16_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1352 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Clean-up NOT run (dry run paren 83, ownnote 327: ownnote removed content: 'Gist so far' summaries of the bhāṣya on pp. 533, 705, 784 inside *[...]* notes); remarks and footnotes still print. NOTE 21, GLOSS 9, [sic] 118 stay.
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 33 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.

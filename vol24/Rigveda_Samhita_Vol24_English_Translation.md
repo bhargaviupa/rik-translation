@@ -176,6 +176,9 @@ Etymology and explanation of the meaning of the word ⟦ಅಭಿಧೇತನ⟧
 
 ### Printed p. 1
 
+
+## Maṇḍala 8
+
 ## Sūkta 21 (Maṇḍala 8)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)

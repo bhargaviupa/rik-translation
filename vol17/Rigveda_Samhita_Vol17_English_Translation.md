@@ -685,6 +685,9 @@ How the seer Vāmadeva, in extreme poverty, for lack of food cooked dog’s fles
 
 ### Printed p. 1
 
+
+## Maṇḍala 3
+
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 17.
 
 Chapters 3, 4, 5 of the Third Aṣṭaka. (Sūktas 40–62 of the Third Maṇḍala and Sūktas 1–18 of the Fourth Maṇḍala.)

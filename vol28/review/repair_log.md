@@ -29,3 +29,5 @@
 
 - 2026-12-03: U+FFFD repaired, user-authorised: Ṛk 10-70-3 Pratipadārtha (Printed p. 617): `*[U+FFFD]vahiṣṭhaiḥ*—fit to draw the chariot` → `वहिष्ठैः (*vahiṣṭhaiḥ*)—fit to draw the chariot` (Devanagari and IAST copied in the form of the Saṃhitā line वहिष्ठैः and the Kannada ವಹಿಷ್ಠೈಃ of the same Ṛk).
 - 2026-12-05 — tools/rv/normalize_opening.py: 6 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+- 2026-12-09: tools/rv/en_headings_missing.py: 0 Sūkta headings added before the title block of their sūkta, 0 headings completed with the Maṇḍala, Maṇḍala heading added (heading lines only; no other text changed).
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 31 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.

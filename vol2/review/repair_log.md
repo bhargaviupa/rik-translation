@@ -467,3 +467,5 @@
 |---|---|---|
 | 654 | `"2-50" [?]` → `"2-208"` | SECOND-PASS Q1: Kannada p. 654 reads 2-208 [q300] |
 - Vol 2 line 5361: label '॥ Anuvāda (Kannada rendering of the above) ॥' set to the form of the other Anuvāda labels; no other word touched (Dec 7 2026).
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 17 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.
+- 2026-12-09: tools/rv/en_headings_missing.py: 0 Sūkta headings added before the title block of their sūkta, 0 headings completed with the Maṇḍala, Maṇḍala heading added (heading lines only; no other text changed).

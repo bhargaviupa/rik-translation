@@ -259,6 +259,9 @@ The meaning and use of the word ⟦ಏನಾ⟧. — p. 779
 ---
 
 ### Printed p. 1
+
+## Maṇḍala 6
+
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 21.
 Fourth Aṣṭaka, Seventh Adhyāya.
 The Seventh Adhyāya in the Fourth Aṣṭaka; the Twenty-ninth Sūkta of the Sixth Maṇḍala.

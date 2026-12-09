@@ -272,6 +272,9 @@
 <!-- printed 1 -->
 
 *[Devanagari letters in the next line of the supplied text are rewritten letter for letter as Kannada (by script).]*
+
+## ಮಂಡಲ ೫
+
 ಓಂ
 ॥ ಶ್ರೀಃ ॥
 ॥ ಶ್ರೀ ಗಣಾಧಿಪತಯೇ ನಮಃ ॥
@@ -288,6 +291,9 @@
 ॥ ಚತುರ್ಥಾಷ್ಟಕೇ ಚತುರ್ಥೋಽಧ್ಯಾಯಃ ॥
 ನಾಲ್ಕನೆಯ ಅಷ್ಟಕದಲ್ಲಿ ನಾಲ್ಕನೆಯ ಅಧ್ಯಾಯವು
 ಐದನೆಯ ಮಂಡಲವು.
+
+## ಸೂಕ್ತ ೬೩ (ಮಂಡಲ ೫)
+
 ಸೂಕ್ತ-೬೩
 ಪಿಠಿಕೆ
 ಮಿತ್ರಾವರುಣರ ಸೂಕ್ಷ್ಮ ಪರಿಚಯ.
@@ -1127,6 +1133,9 @@ Sapient Mitra and Varuna. by your office you protect pious rites,
 through the power of the emitter of showers: you illumine the whole
 world with water: you sustain the sun, the adorable chariot in the sky.
 *[stray line as supplied: This image contains no text. It is a decorative symbol or ornament consisting of two symmetrical, stylized floral-like shapes connected by curved lines and dots on either side.]*
+
+## ಸೂಕ್ತ ೬೪ (ಮಂಡಲ ೫)
+
 ಅರವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -1475,6 +1484,8 @@ hasten, with rapid steeds, leaders (of rites), propitious to Archananas.
 ಅರವತ್ತೈದನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಾಯುಣಭಾಷ್ಯಂ ॥]*
 
+## ಸೂಕ್ತ ೬೫ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಯಶ್ಚಿಕೇತೇತಿ ಷಡೃಚಂ ನವಮಂ ಸೂಕ್ತಂ ರಾತಹವ್ಯಸ್ಯಾತ್ರೇಯಸ್ಯಾರ್ಷಂ ಮೈತ್ರಾವರುಣಂ ।
@@ -1759,6 +1770,9 @@ You come Mitra and Varuna, to this man, and guide him (to his desires): deny us 
 ಯಾಗದ ನಾಲ್ಕನೆಯ ದಿವಸ ಮೈತ್ರಾವರುಣನೆಂಬ ಋತ್ವಿಜನು ಪಠಿಸುವ ಪ್ರಉಗಶಸ್ತ್ರ ಮಂತ್ರಗಳಿಗಾಗಿ ವಿನಿಯೋಗ
 ವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ಆ ಚಿಕಿತಾನಾ ಸುಕೃತೂ ತ್ಯಮು ವೋ ಅಪ್ರಹಣಂ ಎಂಬ ಸೂತ್ರ
 ದಿಂದ ವಿವೃತವಾಗಿರುವುದು (ಆ. ೭-೧೧)
+
+## ಸೂಕ್ತ ೬೬ (ಮಂಡಲ ೫)
+
 ಸೂಕ್ತ-೬೬
 ಮಂಡಲ—೫ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೬೬ ॥
 ಅಷ್ಟಕ—೪ ॥ ಅಧ್ಯಾಯ—೪ ॥ ವರ್ಗ - ೪ ॥
@@ -2020,6 +2034,8 @@ kingdom.
 ಅರವತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಹಾಯಭಾಷ್ಯಂ ॥]*
 
+## ಸೂಕ್ತ ೬೭ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಬಳಿತ್ಥಾ ದೇವೇತಿ ಪಂಚರ್ಚಮೇಕಾದಶಂ ಸೂಕ್ತಂ । ಅತ್ರೇಯಮನುಕ್ರಮಣಿಕಾ । ಬಳಿತ್ಥಾ
@@ -2249,6 +2265,8 @@ Which of you, Mitra and varuna, has not been celebrated in (our) praise, for the
 <!-- printed 55 -->
 *[ಅ. ೪. ಅ. ೪. ವ. ೬. ]	ಋಗ್ವೇದಸಂಹಿತಾ	55]*
 
+## ಸೂಕ್ತ ೬೮ (ಮಂಡಲ ೫)
+
 ಅರವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -2473,6 +2491,8 @@ suited to the liberal donors (of oblations), they ascend their spacious car.
 <!-- printed 61 -->
 *[ಅ. ೪. ಅ. ೪. ವ. ೭. ] ಋಗ್ವೇದಸಂಹಿತಾ 61]*
 
+## ಸೂಕ್ತ ೬೯ (ಮಂಡಲ ೫)
+
 ಅರವತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -2675,6 +2695,9 @@ I worship you two, divine Adityas, who are upholders of the celestial
 and terrestrial worlds : the immortal gods impair not, Mitra and Varuna,
 your eternal works.
 *[stray line as supplied: This image contains no readable text. It appears to be a decorative graphic or abstract design consisting of black shapes on a white background.]*
+
+## ಸೂಕ್ತ ೭೦ (ಮಂಡಲ ೫)
+
 ಎಪ್ಪತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -2864,6 +2887,8 @@ any other (than you), either in our persous, or with our sons and grandsons.
 <!-- printed 71 -->
 *[ಅ. ೪. ಅ. ೪. ವ. ೯. ] ಋಗ್ವೇದಸಂಹಿತಾ 71]*
 
+## ಸೂಕ್ತ ೭೧ (ಮಂಡಲ ೫)
+
 ಪಸ್ಪತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -2997,6 +3022,9 @@ lords. upon our ancient rites.
 
 Come, Mitra and Varuna, to our effused libation, to drink of the
 soma juice of the offerer.
+
+## ಸೂಕ್ತ ೭೨ (ಮಂಡಲ ೫)
+
 ಎಪ್ಪತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -3187,6 +3215,8 @@ May Mitra and Varuna, accept with satisfaction our sacrifice; come and sit down 
 ವುದು ಯುಕ್ತವೆಂದು ತೋರುವುದು. ಅಶ್ವಿನ್ ಮತ್ತು ಅಶ್ವಿನ್‌ನೌ ಎಂಬ ಎರಡು ವಿಧವಾದ ರೂಪಗಳೂ ದ್ವಿವಚನ
 ಗಳು. ಇವು ಪ್ರಥಮಾ ಮತ್ತು ದ್ವಿತೀಯಾವಿಭಕ್ತಿಗಳಲ್ಲಿ ಸಂದರ್ಭಾನುಸಾರ ಉಪಯೋಗಿಸಲ್ಪಟ್ಟಿರುವವು.
 ಪೀಠಿಕೆ ಸಮಾಪ್ತವು.
+
+## ಸೂಕ್ತ ೭೩ (ಮಂಡಲ ೫)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -3647,6 +3677,8 @@ fervent adoration.
 ಎಪ್ಪತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 *[stray line as supplied: -o-o-o-]*
 
+## ಸೂಕ್ತ ೭೪ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಕೂಷ್ಠ ಇತಿ ದಶರ್ಚ೦ ದ್ವಿತೀಯಂ ಸೂಕ್ತಂ ಪೌರಸ್ಯಾರ್ಷ೦ । ಕೂಷ್ಠ ಇತ್ಯನುಕ್ರಮಣಿಕಾ ।
@@ -4084,6 +4116,9 @@ exceeding in wisdom, travel with rapid (steeds), swift as to falcons.
 *English Translation.*
 
 Aswins, wherever you may be, hear this invocation : the excellent sacrificial offerings, longing for your proximity, reach you.
+
+## ಸೂಕ್ತ ೭೫ (ಮಂಡಲ ೫)
+
 ಎಪ್ಪತ್ತೈದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -4852,6 +4887,8 @@ hear my invocation.
 <!-- printed 124 -->
 *[124 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೫. ಆ. ೬. ಸೂ. ೭೬.]*
 
+## ಸೂಕ್ತ ೭೬ (ಮಂಡಲ ೫)
+
 ಎಪ್ಪತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -5106,6 +5143,9 @@ This station, Aswins, is your ancient abode; these are your mansions, this your 
 May we be united with the Aswins by their special protection,
 which is the source of happiness and guide to good: bestow upon us,
 immortals, wealth and posterity. and all good things.
+
+## ಸೂಕ್ತ ೭೭ (ಮಂಡಲ ೫)
+
 ಎಪ್ಪತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -5371,6 +5411,8 @@ May we be united with the Aswins, by their special protection, which is the sour
 *[stray line as supplied: This image contains no text. It is a decorative symbol or ornament consisting of three stylized floral-like shapes connected by curved lines, resembling traditional Asian art motifs (such as those found on Chinese porcelain).]*
 ಎಪ್ಪತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಾಯುಜಭಾಷ್ಯಂ ॥]*
+
+## ಸೂಕ್ತ ೭೮ (ಮಂಡಲ ೫)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -5985,6 +6027,8 @@ pleasent or sacred speech. ಈ ಶಬ್ದಗಳು ಋ. ಸಂ. ೧-೮-೮; �
 (ಪೀಠಿಕೆ ಸಮಾಪ್ತವಾದುವು.)
 *[॥ ಸಾಯಣಬಾಷ್ಪಂ ॥]*
 
+## ಸೂಕ್ತ ೭೯ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಮಹೇ ನೋ ಆದ್ಯೇತಿ ದಶರ್ಚಂ ಸಪ್ತಮಂ ಸೂಕ್ತಮಾತ್ರೇಯಸ್ಯ ಸತ್ಯಶ್ರವಸ ಆರ್ಷಂ
@@ -6495,6 +6539,8 @@ You, Ushas, are able to give (us) whatever, indeed, (has been solicited), and mu
 <!-- printed 168 -->
 *[168 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೫. ಅ. ೬. ಸೂ. ೮೦.]*
 
+## ಸೂಕ್ತ ೮೦ (ಮಂಡಲ ೫)
+
 ಎಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -6929,6 +6975,8 @@ xx. 12
 (ಪೀಠಿಕೆ ಸಮಾಪ್ತವಾದುದು.)
 *[stray line as supplied: This image contains no text. It is a decorative graphic or symbol consisting of three stylized floral elements connected by lines, resembling an ornamental divider often used at page beginnings and endings (folio).]*
 
+## ಸೂಕ್ತ ೮೧ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಯುಂಜತೇ ಮನ ಇತಿ ಪಂಚರ್ಚಂ ನವಮಂ ಸೂಕ್ತಂ । ಅತ್ರೇಯಮನುಕ್ರಮಣಿಕಾ ।
@@ -7239,6 +7287,8 @@ divine Savitri, are Mitra, through your (benevolent) functions.
 You alone rule over (the actions of) living beings : you are Pushan divine (Savitri), by your movements; you are sovereign over the whole world : Shyavashwa offers praise, Savitri, to you.
 ಎಂಭತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 — ⊕ (⊕) ⊕ — .
+
+## ಸೂಕ್ತ ೮೨ (ಮಂಡಲ ೫)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -7781,6 +7831,8 @@ thundering smites the evil doers.
 10. You have shed down rain : now desist ; you have made the waterless wastes fit to be traversed ; you have generated plants for food, and you have fulfilled the desires of living creatures.
 (ಪೀಠಿಕೆ ಸಮಾಪ್ತವಾದುದು)
 
+## ಸೂಕ್ತ ೮೩ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಅಚ್ಛಾ ವದೇತಿ ದಶರ್ಚಮೇಕಾದಶಂ ಸೂಕ್ತಂ ಭೌಮಸ್ಯಾತ್ರೇರಾರ್ಷಂ । ಅತ್ರೇಯಮನುಕ್ರಮಣಿಕಾ । ಅಚ್ಛ ದಶಾತ್ರಿಃ ಪಾರ್ಜನ್ಯಮುಪಾದ್ಯಾಸ್ತಿಸ್ರೋ ಜಗತ್ಯ ಉಪಾಂತ್ಯಾನುಷ್ಟುಬಿತಿ । ಯತ್ಪರ್ಜನ್ಯೇತ್ಯೇಷಾ ನವಮ್ಯನುಷ್ಟುಪ್ ವಿ ವೃಕ್ಷಾನಿತ್ಯಾದ್ಯಾಸ್ತಿಸ್ರೋ ಜಗತ್ಯಃ ಶಿಷ್ಟಾಃ ಷಟ್ ತ್ರಿಷ್ಟುಭಃ ।
@@ -8293,6 +8345,9 @@ When, Parjanya, sounding loud and thundering, you destroy the wicked (clouds), t
 
 You have rained : now check well the rain : you have made the deserts capable of being crossed : you have given birth to plans for (man's) enjoyment : verily you have obtained laudation from the people.
 *[stray line as supplied: This image contains no text. It is a drawing of three squiggly lines connected by squares.]*
+
+## ಸೂಕ್ತ ೮೪ (ಮಂಡಲ ೫)
+
 ಎಂಭತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -8740,6 +8795,8 @@ xx. 15
 ಕಷ್ಟವಾಗಲಾರದು.
 (ಪೀಠಿಕೆ ಸಮಾಪ್ತವಾದುದು.)
 
+## ಸೂಕ್ತ ೮೫ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಪ್ರ ಸಮ್ರಾಜ ಇತ್ಯಷ್ಟರ್ಚಂ ತ್ರಯೋದಶಂ ಸೂಕ್ತಮಾತ್ರೇಯಂ ತ್ರೈಷ್ಟುಭಂ ವಾರುಣಂ ।
@@ -9170,6 +9227,9 @@ man, remove it from us.
 
 If, like gamesters, who cheat at play, (we commit offences) knowingly, or (those) of which we know not, divine Varuna, extricate us from them all, as if from loosened (bonds), so that we may be dear, Varuna, to you.
 *[stray line as supplied: This image contains no text. It is a drawing of an atom or molecule.]*
+
+## ಸೂಕ್ತ ೮೬ (ಮಂಡಲ ೫)
+
 ಎಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -9445,6 +9505,9 @@ like two Adityas.
 
 The invigorating oblation has been offered, like the Soma-juice expressed by the sounding stones : bestow food upon the pious; great riches upon those who praise you: bestow food also upon those who praise you.
 *[stray line as supplied: ~v~v~v~]*
+
+## ಸೂಕ್ತ ೮೭ (ಮಂಡಲ ೫)
+
 ಎಂಭತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -13120,6 +13183,11 @@ xx. 23
 ಮತ್ಸ್ಯಪುರಾಣಗಳಲ್ಲಿ ವರ್ಣಿತನಾಗಿರುವ ಭರದ್ವಾಜನೂ ಒಂದೇ ವ್ಯಕ್ತಿಯೆಂದು ಹೇಳಲು ಅವಕಾಶವಾಗಿರುತ್ತದೆ.
 ಈ ಮಹರ್ಷಿಯ ಕೃತಿಗಳಾದ ಅರನೆಯ ಮಂಡಲದ ಅನೇಕ ಸೂಕ್ತಗಳಲ್ಲಿ ಇವನ ದಿವ್ಯವಾದ ಪ್ರತಿಭೆಯೂ ಕಾವ್ಯಾ
 ತ್ಮಕವಾದ ಶೈಲಿಯೂ ಯಾವ ರೀತಿಯಲ್ಲಿ ವ್ಯಕ್ತವಾಗಿದೆಯೆಂಬುದನ್ನು ಆಯಾ ಪ್ರಕರಣಗಳಲ್ಲಿ ತಿಳಿಯಬಹುದಾಗಿದೆ.
+
+## ಮಂಡಲ ೬
+
+## ಸೂಕ್ತ ೧ (ಮಂಡಲ ೬)
+
 ಮೊದಲನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -13893,6 +13961,9 @@ Royal Agni, may I obtain from you your many and various treasures whereby to be 
 ಋಗ್ವೇದಸಂಹಿತಾ
 ॥ ಚತುರ್ಥಾಷ್ಟಕೇ ಪಂಚಮೋಽಧ್ಯಾಯಃ ॥
 ನಾಲ್ಕನೆಯ ಅಷ್ಟಕದಲ್ಲಿ ಐದನೆಯ ಅಧ್ಯಾಯವು
+
+## ಸೂಕ್ತ ೨ (ಮಂಡಲ ೬)
+
 ಐದನೆಯ ಮಂಡಲದಲ್ಲಿ ಎರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -14465,6 +14536,8 @@ Divine Agni, reverenced as a friend, you are abiding in heaven and earth, commun
 <!-- printed 397 -->
 *[ಅ. ೪. ಅ. ೫. ನ. ೩. ] ಋಗ್ವೇದಸಂಹಿತಾ 397]*
 
+## ಸೂಕ್ತ ೩ (ಮಂಡಲ ೬)
+
 ಮೂರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -14883,6 +14956,8 @@ shining sun.
 ನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 *[stray line as supplied: This image contains no text. It shows a decorative line or border pattern consisting of repeating geometric shapes (diamonds and circles).]*
 
+## ಸೂಕ್ತ ೪ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಯಥಾ ಹೋತರಿತ್ಯಷ್ಟರ್ಚಂ ಚತುರ್ಥಂ ಸೂಕ್ತಂ ಭರದ್ವಾಜಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಮಾಗ್ನೇಯಂ।
@@ -15282,6 +15357,9 @@ xx. 27
 
 Quickly conduct us, Agni, by unmolested paths to riches and prosperity : (convey us) beyond sin : those delights which you give to ,your adorers (extend) to him who (now) glorifies you, and may we, living for a hundred winters, and blessed with excellent posterity, be happy.
 *[stray line as supplied: This image contains no text. It depicts a pixelated symbol resembling an infinity sign (∞).]*
+
+## ಸೂಕ್ತ ೫ (ಮಂಡಲ ೬)
+
 ಐದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -15687,6 +15765,9 @@ fame (through you).
 ಹೋಮಮಾಡುವಾಗ—ಅಶ್ವಾಮತಂ ಎಂಬ ಈ ಋಕ್ಕನ್ನು ಯಾಜ್ಯಾಮಂತ್ರವನ್ನಾಗಿ ಪಠಿಸಬೇಕೆಂದು
 ಆಶ್ವಲಾಯನ ಶ್ರೌತಸೂತ್ರದ—ಅಶ್ವಾಮ ತಂ ಕಾಮಮಗ್ನೇ ತವೋತೀತಿ ಕಾಮಾಯ ಎಂಬ ಸೂತ್ರದಿಂದ
 (ಆ. ೨-೧೦) ವಿವೃತವಾಗಿರುವುದು.
+
+## ಸೂಕ್ತ ೬ (ಮಂಡಲ ೬)
+
 ಆರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -16602,6 +16683,8 @@ xx. 29 (ಋ. ಸಂ. ೧೦-೮೫-೧)
 <!-- printed 457 -->
 *[ಆ. ೪ ಆ. ೫. ವ. ೯. ] ಋಗ್ವೇದಸಂಹಿತಾ 457]*
 
+## ಸೂಕ್ತ ೭ (ಮಂಡಲ ೬)
+
 *[೧ ಸಾಯಣಭಾಷ್ಯಂ ೧]*
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -16951,6 +17034,8 @@ xx 3u
 
 Vaishwanara, the performer of sacred acts, is he who made the regions ; foreseeing (he has made) the luminaries of heaven, and has spread throughout all worlds; the irresistible guardian (of all), the protector of ambrosial (rain).
 ಕನ್ನಡ
+
+## ಸೂಕ್ತ ೮ (ಮಂಡಲ ೬)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -17312,6 +17397,9 @@ Grrnt, Agni, to us who are affluent in (offerings), wealth that cannot be taken 
 
 Adored Agni, present in the three worlds, protect your worshippers with your irresistible protections, preserve the strength of us who offer (oblations) : glorified (by us), Agni Vaishwanara, transport us (beyond evil.
 *[stray line as supplied: This image contains no text. It is a drawing of an ear with sound waves.]*
+
+## ಸೂಕ್ತ ೯ (ಮಂಡಲ ೬)
+
 ಒಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -17789,6 +17877,9 @@ My ears are turned (to hear him), my eyes (to behold hlm); this light that in pl
 All the gods, alarmed, venerate you, Agni, abiding in darkness : may
 Vaishwanara preserve us with his protection : may the immortal Agni
 preserve us with his protection.
+
+## ಸೂಕ್ತ ೧೦ (ಮಂಡಲ ೬)
+
 ಹತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -18123,6 +18214,9 @@ that they may obtain many sorts of food.
 Scatter (our) enemies ; augment our abundance ; and may we, blessed
 with virtuous male descendants, enjoy happiness for a hundred winters.
 *[stray line as supplied: This image contains no text. It is a decorative symbol or ornament consisting of three stylized floral-like shapes connected by lines, resembling an infinity sign (∞).]*
+
+## ಸೂಕ್ತ ೧೧ (ಮಂಡಲ ೬)
+
 ಹನ್ನೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -18410,6 +18504,9 @@ in the sun.
 *English Translation.*
 
 Agni, many-rayed, invoker of the gods, blazing with brilliant fires bestow upon us riches; and may we, Son of strength clothing you with oblations, overcome iniquity (like) a foe.
+
+## ಸೂಕ್ತ ೧೨ (ಮಂಡಲ ೬)
+
 ಹನ್ನೆರಡನೆಯ ಸೂಕ್ತವು
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -18731,6 +18828,8 @@ excellent male descendants, enjoy happiness for a hundred winters.
 ಹದಿಮೂರನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಾಯಣಭಾಷ್ಕಂ ॥]*
 
+## ಸೂಕ್ತ ೧೩ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ತ್ವದ್ವಿಶ್ವೇತಿ ಷಡೃಚಂ ತ್ರಯೋದಶಂ ಸೂಕ್ತಂ ಭರದ್ವಾಜಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಮಾಗ್ನೇಯಂ ।
@@ -19022,6 +19121,9 @@ take away from a churlish and malignant adversary.
 *English Translation.*
 
 Agni, Son of strength, you are mighty, be our councillor : give us sons and grandsons, together with food : may I, by all my praises, obtain the fulfilment of my desires: may we, blessed with excellent male descendants, enjoy happiness for a hundred winters
+
+## ಸೂಕ್ತ ೧೪ (ಮಂಡಲ ೬)
+
 ಹದಿನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -19303,6 +19405,9 @@ xx 34
 *English Translation.*
 
 Divine Agni, revered as a freind, who, abiding in heaven and earth communicates our praise to the gods, conduct the offerer of adoration to domestic felicity, and may we overcome our adversaries, our difficulties : may we overcome them by your protection.
+
+## ಸೂಕ್ತ ೧೫ (ಮಂಡಲ ೬)
+
 ಹದಿನೈದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -20435,6 +20540,8 @@ xx 36
 ಇವುಗಳು ನಮಗೆ ದೊರೆಯುವಂತೆ ಮಾಡು ಎಂದು ಅಗ್ನಿಯನ್ನು ಪ್ರಾರ್ಥಿಸಲಾಗಿದೆ.
 ಹದಿನಾರನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಾಯಣಭಾಸ್ಕಂ ॥]*
+
+## ಸೂಕ್ತ ೧೬ (ಮಂಡಲ ೬)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -23697,6 +23804,9 @@ The gods kindle Agni as the chief (of them) ; as the special destroyer of Vritra
 ನಾದುದರಿಂದ ಈ ದೇವನಿಗೆ ಇಂದ್ರನೆಂದು ಹೆಸರು.
 ಇದರಂತೆಯೇ ಇಂದ್ರಶಬ್ದಕ್ಕೆ ಅನೇಕ ನಿರ್ವಚನವನ್ನು ಕಲ್ಪಿಸಬಹುದು.
 *[stray line as supplied: ~v~x~v~]*
+
+## ಸೂಕ್ತ ೧೭ (ಮಂಡಲ ೬)
+
 ಹದಿನೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -24542,6 +24652,9 @@ every future day.
 *English Translation.*
 
 May we, by this (praise), obtain food granted by the deity : may we. blessed with excellent male descendants, be happy for a hundred wintness.
+
+## ಸೂಕ್ತ ೧೮ (ಮಂಡಲ ೬)
+
 ಹದಿನೆಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -25465,6 +25578,8 @@ birth to a new hymn at (your) sacrifices.
 <!-- printed 699 -->
 *[ಅ. ೪. ಅ. ೬. ವ. ೭. ] ಋಗ್ವೇದಸಂಹಿತಾ 699]*
 
+## ಸೂಕ್ತ ೧೯ (ಮಂಡಲ ೬)
+
 ಹತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -26165,6 +26280,8 @@ Invoked of many, may we, through these your friendly (praises), ever be superior
 
 <!-- printed 718 -->
 *[718 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೬. ಆ. ೨. ಸೂ. ೨೦.]*
+
+## ಸೂಕ್ತ ೨೦ (ಮಂಡಲ ೬)
 
 ಇಪ್ಪತ್ತನೆಯ ಸೂಕ್ತವು
 
@@ -26938,6 +27055,8 @@ All this, Indra, has been your work in war : you have put to sleep, (in death), 
 <!-- printed 739 -->
 *[ಅ. ೪. ಅ. ೬. ವ. ೧೧.] ಋಗ್ವೇದಸಂಹಿತಾ 739]*
 
+## ಸೂಕ್ತ ೨೧ (ಮಂಡಲ ೬)
+
 ಇಪ್ಪತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -27539,6 +27658,9 @@ Costructor of paths, who are cognizant (of all things), be our
 preceder, whether in easy or difficult (ways) : bring to us food, Indra, with
 those your (steeds), who are unwearied, large, and bearers of great burdens.
 *[stray line as supplied: ~v~v~v~]*
+
+## ಸೂಕ್ತ ೨೨ (ಮಂಡಲ ೬)
+
 ಇಪ್ಪತ್ತರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -28091,6 +28213,9 @@ xx 49
 Invoked of many, creator, object of sacrifice, come to us with your
 all-admired steeds, whom neither Asura nor deity arrests : come with them
 quickly to our presence.
+
+## ಸೂಕ್ತ ೨೩ (ಮಂಡಲ ೬)
+
 ಇಪ್ಪತ್ತಮೂರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -28580,6 +28705,8 @@ of his eulogist (to virtue), that Indra may be the giver of all desirable riches
 
 <!-- printed 784 -->
 *[784 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೬. ಅ. ೨ ಸೂ. ೨೪.]*
+
+## ಸೂಕ್ತ ೨೪ (ಮಂಡಲ ೬)
 
 ಇಪ್ಪತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
@@ -29091,6 +29218,9 @@ benevolent Indra, for our protection by day and by night.
 *English Translation.*
 
 Accompany, Indra, the leader in battle for his protection; defend him against a near (or distant) foe; protect him from an enemy, whether in (his) house or in a forest, and may we, blessed with excellent male descendants, be happy for a hundred winters.
+
+## ಸೂಕ್ತ ೨೫ (ಮಂಡಲ ೬)
+
 ಇಪ್ಪತ್ತೈದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -29554,6 +29684,8 @@ So (glorified by us), Indra, animate us (to overcome) our enemies in battle : ov
 ಇಪ್ಪತ್ತಾರನೆಯ ಸೂಕ್ತವು
 *[[ ಸಾಯಣಭಾಷ್ಯಂ ]]*
 
+## ಸೂಕ್ತ ೨೬ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಶ್ರುಧೀ ನ ಇಂದ್ರೇತ್ಯಷ್ಟರ್ಚಂ ತೃತೀಯಂ ಸೂಕ್ತಂ ಭರದ್ವಾಜಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಮೈಂದ್ರಂ ।
@@ -29982,6 +30114,9 @@ ay we, adorable Indra, your friends, at this your worship offered for (the acqui
 ಭರದ್ವಾಜಋಷಿಯು ಪುರೋಹಿತನಾಗಿದ್ದನೆಂಬ ವಿವರಣೆ ಇದೆ. ಕೌಶೀತಕೀ ಉಪನಿಷತ್ತಿನಲ್ಲಿ (ಕೌ. ಉ. ೩-೧)
 ಈ ರಾಜನು ಯುದ್ಧದಲ್ಲಿ ಮೃತಯನ್ನೈದಿದ ವಿಷಯದ ಪ್ರಸ್ತಾಪವಿದೆ. ಇವನ ಪುತ್ರನಾದ ಕ್ಷತ್ರಶ್ರೀಃ ಎಂಬುವನ
 ವಿಷಯದಲ್ಲಿ ಹೆಚ್ಚು ಸಂಗತಿಯೇನೂ ತಿಳಿದುಬಂದಿಲ್ಲ.
+
+## ಸೂಕ್ತ ೨೭ (ಮಂಡಲ ೬)
+
 ಇಪ್ಪತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -30424,6 +30559,8 @@ The opulent supreme sovereign Abhyavartin, the son of Chayamana, presents, Agni,
 ಗೋವುಗಳನ್ನು ಕೃತಜ್ಞತೆಯಿಂದ ಕಾಣಬೇಕಾದುದು ನಮ್ಮ ಕರ್ತವ್ಯವು. ಈ ಕರ್ತವ್ಯವು ಈಗ ಎಂದರೆ ಈ ಕಾಲ
 ದಲ್ಲಿ ಅದೂ ನಮ್ಮ ದೇಶದಲ್ಲಿ ಸರಿಯಾಗಿ ಪಾಲಿಸಲ್ಪಡುತ್ತಿಲ್ಲವೆಂಬ ವಿಷಯವನ್ನು ನಾವು ಅತಿ ವಿಷಾದದಿಂದ
 ಹೇಳಬೇಕಾಗಿದೆ.
+
+## ಸೂಕ್ತ ೨೮ (ಮಂಡಲ ೬)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 

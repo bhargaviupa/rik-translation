@@ -295,6 +295,9 @@ Explanation of the meaning of the word ⟦ವಮ್ರಾ⟧. — p. 556
 
 ### Printed p. 1
 
+
+## Maṇḍala 8
+
 ## Sūkta 68 (Maṇḍala 8)
 
 श्री (*śrī*)

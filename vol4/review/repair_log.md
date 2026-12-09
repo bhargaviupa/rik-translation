@@ -91,3 +91,5 @@
 |---|---|---|
 | iv | `–[?] ` → `–iv ` | SECOND-PASS Q1: Kannada front matter has Roman page marks ii, iii, iv after the unmarked first page, so the preface runs i-iv |
 | iv | `ā* [?] |` → `ā* |` | SECOND-PASS Q2: Kannada p. 571 reads ಏಷೋ ಉಷಾ |
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 14 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.
+- 2026-12-09: tools/rv/en_headings_missing.py: 0 Sūkta headings added before the title block of their sūkta, 0 headings completed with the Maṇḍala, Maṇḍala heading added (heading lines only; no other text changed).

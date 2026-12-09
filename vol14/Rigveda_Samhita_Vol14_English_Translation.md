@@ -653,6 +653,8 @@ The sūktas seen and composed by such a sage, full of power and a seer, must als
 
 *Running head: [4 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 184].*
 
+## Sūkta 184 (Maṇḍala 1)
+
 **Sūkta—184**
 
 Maṇḍala 1 ‖ Anuvāka 24 ‖ Sūkta 184 ‖
@@ -1975,6 +1977,8 @@ The hundred and eighty-fifth sūkta.
 **Anuvāda (Kannada).** The sūkta beginning with कतरा पूर्वा (*katarā pūrvā*) is the sixth sūkta in the twenty-fourth anuvāka. It has eleven ṛks. Agastya is the seer of this sūkta; Dyāvāpṛthivī (Heaven and Earth) is the deity; the metre is *triṣṭubh*. In the Anukramaṇikā it is said कतरैकादश द्यावापृथिवीयं ऎंदु (*kataraikādaśa dyāvāpṛthivīyaṃ èṃdu*) (as supplied). The application is as explained in the sūtra of the Āśvalāyana Śrauta Sūtra, in the section beginning तृतीयस्य (*tṛtīyasya*), by the sūtra कतरापूर्वोषासानक्केति वैश्वदेवं (*katarāpūrvoṣāsānakketi vaiśvadevaṃ*) (Aś. 7-7): this sūkta is applied to the *nivid* mantras praising Heaven and Earth when the mantras of the Vaiśvadeva-śastra are recited on the sixth day of the Abhiplava sacrifice. And in the Mahāvrata, when the Vaiśvadeva-śastra mantras are recited, the application of this sūkta to the *nivid* mantras concerning Heaven and Earth is specified by the sentence of the Aitareya Āraṇyaka (Ai. 5-3-2) उत्तमादाभिप्लविकात्कृतीयसवनं (*uttamādābhiplavikātkṛtīyasavanaṃ*).
 
 *[A stray line "-2018" follows the heading lines in the supplied text.]*
+
+## Sūkta 185 (Maṇḍala 1)
 
 **Sūkta—185**
 
@@ -3521,6 +3525,8 @@ In this ṛk the ṛṣi prays to the gods that all the acts of protection and t
 **Vyākaraṇa-prakriyā** (grammar page, noted briefly)
 
 द्यावापृथिवी—द्यौश्च (*dyāvāpṛthivī—dyauśca*) ("Heaven and Earth"): by दिवोद्यावा (*divodyāvā*) the substitute *dyāvā*. When a dual ending in the vocative follows, by सुपां सुलुक्—(पा सू ७-१-२९) (*supāṃ suluk—(pā sū 7-1-29)*) (Pā. Sū. 7-1-29) lengthening to the preceding class vowel; by आ मंत्रितस्य च (पा. सू ८-१-१९) (*ā maṃtritasya ca (pā. sū 8-1-19)*) (Pā. Sū. 8-1-19) the *nighāta* accent arises. सत्यम्—सत्सु (*satyam—satsu*) ("good among the good"): by सत्यादशपथे (पा सू- ५-४-६६) (*satyādaśapathe (pā sū- 5-4-66)*) (Pā. Sū. 5-4-66) irregularly formed with the last syllable acute. उपब्रुवे—ब्रूञ् (*upabruve—brūñ*) (root उपब्रुवे—ब्रूञ् (*upabruve—brūñ*) "to speak clearly"): imperative, first person singular; by यद्वृत्तानित्यम् (पा. सू. ८-१-६६) (*yadvṛttānityam (pā. sū. 8-1-66)*) (Pā. Sū. 8-1-66) the prohibition of the *nighāta* accent arises, so by the suffix accent the last syllable is acute; by तिजिचोदात्तवति (पा. सू. ८-१-७१) (*tijicodāttavati (pā. sū. 8-1-71)*) (Pā. Sū. 8-1-71) the preverb (*upa*) is wholly unaccented. भूतम्—भू (*bhūtam—bhū*) (root भूतम्—भू (*bhūtam—bhū*) "to be"): imperative, second person dual, the substitute *tam*; by बहुलं छंदसि (*bahulaṃ chaṃdasi*) the loss of the thematic suffix; by भूसुवोस्तिजि (पा. सू. ७-३-८८) (*bhūsuvostiji (pā. sū. 7-3-88)*) (Pā. Sū. 7-3-88) the prohibition of guṇa; because it stands at the beginning of the pāda there is no *nighāta*; by the suffix accent the last syllable is acute.
+
+## Sūkta 186 (Maṇḍala 1)
 
 **Sūkta 186: Sāyaṇa's introduction** (Sanskrit, transcribed)
 
@@ -5752,6 +5758,8 @@ It is explained that if a man worships food as the form of Parabrahman, he gets 
 
 *Running head: [186 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 187].*
 
+## Sūkta 187 (Maṇḍala 1)
+
 **Sūkta—187**
 
 ॥ ओं ॥ (*‖ oṃ ‖*)
@@ -7017,6 +7025,8 @@ The mantra पूर्व्यं तंतुं तनुष्व (*pūrvya
 *Gist:* "Samiddho adya" is the ninth sūkta of this group, of eleven ṛks, by Agastya, in *gāyatrī*; its eleven deities are Samiddha Agni, Tanūnapāt and the rest; Yāska surveys the views on the *prayāja* deities and concludes that they are Agni's; it is an Āprī sūkta for the eleven *prayāja* offerings of the Agastyas.
 
 **Anuvāda (Kannada).** This sūkta beginning समिद्धो अद्य (*samiddho adya*) is the ninth sūkta in the twenty-fourth anuvāka. It has eleven ṛks. Agastya is the seer of this sūkta; the metre is *gāyatrī*; the deities are the eleven deities of the Āprī sūkta, Samiddhāgni, Tanūnapāt and the rest, for the eleven ṛks of this sūkta. Yāska asked who the deities of the Āprī sūkta are, and in answer began with प्रयाजाः (*prayājāḥ*) (the *prayājas*): the *prayāja* mantras are connected with Agni, and for these mantras he examined the many contrary views — the season deities, the metre deities, the animal deities, the vital-breath deities, the self deities and so on — gave Brāhmaṇa sentences by way of answer, and finally concluded that all these mantras are connected with Agni (नि. ८-२२ (*ni. 8-22*)). The Anukramaṇikā too says समिद्ध आप्रियः (*samiddha āpriyaḥ*). The use of this Āprī sūkta is for the eleven *prayāja* oblations that the descendants of the sage Agastya have to use in the animal oblation.
+
+## Sūkta 188 (Maṇḍala 1)
 
 **Sūkta heading (printed as plain lines)**
 
@@ -8602,6 +8612,8 @@ That is: a person who, while climbing a hill or travelling to a distant country,
 
 *Running head: [276 Sāyaṇa-bhāṣya-sahitā [Maṃ. 1. A. 24. Sū. 189] (as supplied).*
 
+## Sūkta 189 (Maṇḍala 1)
+
 **Sūkta 189 — heading lines (printed as plain lines)**
 
 ॥ ओं ॥ (*‖ oṃ ‖*)
@@ -9495,6 +9507,8 @@ That is: a person who, having bathed and become pure and saluted the deity Bṛh
 
 #### Sūkta 190
 
+## Sūkta 190 (Maṇḍala 1)
+
 **Sūkta 190 — heading lines (printed as plain lines)**
 
 The first line is printed H ओं H (*H oṃ H*) (garbled; the sign "Oṃ" between double dandas is meant, not otherwise readable here).
@@ -10329,6 +10343,8 @@ Here उपनिषत् (*upaniṣat*) means a secret. It is said that the sa
 (मुग्विधान. १-२८) (*(mugvidhāna. 1-28)*)
 
 (The reference is printed मुग्विधान. १-२८ (*mugvidhāna. 1-28*), as supplied.) A man tormented by poison (one in whom poison has risen and who is suffering from a snake bite) should recite with faith and devotion this sūkta beginning कंकतो न (*kaṃkato na*). If he does so, neither the poison spread in the body by a snake bite nor the poison caused by an evil eye will spread further in the body. Besides, the poison caused by reptiles, scorpions and other poisonous creatures will also be removed. Whether that poison has spread in the body by the bite of a poisonous creature, or poison-mixed food and the like have entered the body, all of these will be removed by reciting this sūkta. Besides, by reciting this sūkta all the fruits will be obtained: righteous action, good understanding, wealth, sons and the like, good fortune, Brahmic splendour, health, nourishment, increase of life, cattle wealth, learning, fame and so on.
+
+## Sūkta 191 (Maṇḍala 1)
 
 **Sūkta 191 — heading lines (printed as plain lines)**
 
@@ -11699,6 +11715,8 @@ that is, the son of Śunahotra of the Aṅgiras gotra became, as the son of the 
 *Running head (as supplied): [आ २. आ ५. व. १७. ] ऋग्वेदसंहिता 379 (*[ā 2. ā 5. va. 17. ] ṛgvedasaṃhitā 379*), as printed.*
 
 The sage Gṛtsamada, who was first the son of Śunahotra of the Āṅgirasa gotra and afterwards the son of Śunaka of the Bhṛgu family, is the seer of this second maṇḍala that begins with त्वमग्ने (*tvamagne*). Therefore the sage Gṛtsamada, the son of Śunaka, is the seer of the maṇḍala. The deity of the sūkta त्वमग्ने (*tvamagne*) is Agni; the metre is Jagatī. In the Anukramaṇikā it is said त्वमग्ने जागतं तु (*tvamagne jāgataṃ tu*). That at the time of reciting the morning anuvāka and the mantras of the Āśvina śastra this sūkta and the next sūkta are used for the ṛks of Jagatī metre is explained by the Āśvalāyana Śrauta Sūtra in the sūtra त्वमग्ने द्युभिरिति सूक्ते (*tvamagne dyubhiriti sūkte*) (आ. ४-१३ (*ā. 4-13*)); and that in the rites of Adhyāyopākarma and Utsarjana the first ṛk of this sūkta is used has been told in the Anuvāda of the previous sūkta itself.
+
+## Sūkta 1 (Maṇḍala 2)
 
 **Sūkta 1 — heading lines (printed as plain lines)**
 
@@ -13206,6 +13224,8 @@ In this ṛk, the last of this sūkta, the sage prays to Agni for the fulfilment
 
 Śrauta Sūtra, in the sūtra यज्ञेन वर्धतेत्याग्निमारुतं (*yajñena vardhatetyāgnimārutaṃ*) (आ. ७-४ (*ā. 7-4*)). And on the second day of the sacrifices called Pṛṣṭha and Abhiplava-ṣaḍaha too, this sūkta is used for the nivid mantras of the deity Jātavedas, as indicated by the sentence चातर्विंशिकं तृतीयसवनं (*cātarviṃśikaṃ tṛtīyasavanaṃ*).
 
+## Sūkta 2 (Maṇḍala 2)
+
 **Sūkta 2 — heading lines (printed as plain lines)**
 
 ॥ ओं ॥ (*‖ oṃ ‖*)
@@ -14053,6 +14073,8 @@ Since this ṛk is also read at the end of the first sūkta (the १६ने �
 
 **Anuvāda (Kannada)** of Sāyaṇa's introduction to Sūkta 3 of Maṇḍala 2. This sūkta beginning समिद्धो अग्निः (*samiddho agniḥ*) is the third sūkta in the first anuvāka. It has eleven ṛks. Gṛtsamada is the seer of this sūkta; the metre is Triṣṭubh, only the seventh ṛk being in Jagatī metre. Since it is an Āprī sūkta, the eleven prayāja deities beginning with समिद्धोऽग्नि (*samiddho 'gni*) are the deities of this sūkta. In the Anukramaṇikā it is said: समिद्ध एकादशाप्रं सप्तमी जगती (*samiddha ekādaśāpraṃ saptamī jagatī*) (the word divided by a line-end hyphen is joined). In the animal sacrifice this is the Āprī sūkta for those of the line of the sage Śunaka, because Gṛtsamada too belongs to that sage's line, and because the Āśvalāyana Śrauta Sūtra has the sūtra समिद्धो अग्निरिति शुनकानामिति हि (*samiddho agniriti śunakānāmiti hi*) (आ. ३-२ (*ā. 3-2*)), those of the Śuna lineage too use this very Āprī sūkta.
 
+## Sūkta 3 (Maṇḍala 2)
+
 **Sūkta 3 — heading lines (printed as plain lines)**
 
 ॥ ओं ॥ (*‖ oṃ ‖*)
@@ -14595,6 +14617,8 @@ I sprinkle the butter, for butter is his birth-place, he is nourished by butter 
 *[In the supplied text the Anuvāda, the heading lines and the Saṃhitā of Ṛk 1 stand inside the quoted block of the bhāṣya, with garbled labels; the Anuvāda and heading lines are moved out of the block and un-quoted, nothing being dropped.]*
 
 **Anuvāda (Kannada)** of Sāyaṇa's introduction to Sūkta 4 of Maṇḍala 2. This sūkta beginning हुवे वः (*huve vaḥ*) is the fourth sūkta in the first anuvāka. It has nine ṛks. Somāhuti, born in the family of Bhṛgu, is the seer of this sūkta; Agni is the deity; the metre is Triṣṭubh. In the Anukramaṇikā it is said: हुवे नव सोमाहुतिर्भार्गवो ह (*huve nava somāhutirbhārgavo ha*) (a line-end hyphen is joined). That this sūkta is used for the Triṣṭubh-metre mantras at the time of reciting the morning anuvāka and the Āśvina śastra mantras is explained by the sūtra of the Āśvalāyana Śrauta Sūtra हुवे वः सुद्योत्तानं नि होता होतृषदन इति सूक्ते (*huve vaḥ sudyottānaṃ ni hotā hotṛṣadana iti sūkte*) (आ. ४-१३ (*ā. 4-13*)).
+
+## Sūkta 4 (Maṇḍala 2)
 
 **Sūkta 4 — heading lines (printed as plain lines)**
 
@@ -15171,6 +15195,8 @@ By you (Agni), may the Gritsamadas, repeating your praise, become masters of the
 *Running head (as supplied): [490 सायणभाष्यसहिता [ मं. २. अ. १. सू. ५] (*[490 sāyaṇabhāṣyasahitā [ maṃ. 2. a. 1. sū. 5]*).*
 
 **Anuvāda (Kannada)** of Sāyaṇa's introduction to Sūkta 5 of Maṇḍala 2. This sūkta beginning होताजनिष्ट (*hotājaniṣṭa*) is the fifth sūkta in the first anuvāka. It has eight ṛks. Somāhuti is the seer of this sūkta; Agni is the deity; the metre is Anuṣṭubh. In the Anukramaṇikā it is said होताष्टावानुष्टुभं (*hotāṣṭāvānuṣṭubhaṃ*). That this sūkta is used for the ṛks connected with the Āgneya rite at the time of reciting the morning anuvāka and the Āśvina śastra mantras is explained by the sūtra of the Āśvalāyana Śrauta Sūtra अग्नायो होताजनिष्ट (*agnāyo hotājaniṣṭa*) (आ. ४-१३ (*ā. 4-13*)); and that in a special sacrifice performed over twenty-four days this sūkta is used for the ājya-hotra on the twenty-fourth day is explained by the sūtra चतुर्विंशे होताजनिष्टेत्याज्यं (*caturviṃśe hotājaniṣṭetyājyaṃ*) (आ. ७-२ (*ā. 7-2*)), and that this sūkta should be recited for the ājya-hotra on the second day of the Abhiplava sacrifice by the sūtra द्वितीयस्य चतुर्विंशेनाज्यं (*dvitīyasya caturviṃśenājyaṃ*) (आ. ७-६ (*ā. 7-6*)).
+
+## Sūkta 5 (Maṇḍala 2)
 
 **Sūkta 5 — heading lines (printed as plain lines)**
 
@@ -23453,7 +23479,7 @@ This Ṛk was already read earlier at Ṛ. Saṃ. 2-11-21, so its special topics
 
 ---
 
-## Sūkta 16
+## Sūkta 16 (Maṇḍala 2)
 
 **Sāyaṇa's introduction (Sanskrit, printed as running prose in the supplied text):** it begins प्र वः सतां (*pra vaḥ satāṃ*) and names the sūkta as the fifth, of nine Ṛks, Gārtsamada, to Indra; it quotes the Anukramaṇikā प्र वो नवांत्या त्रिष्टुब् (*pra vo navāṃtyā triṣṭub*), says the ninth is Triṣṭubh and the rest Jagatī, and that in the third paryāya of the Atirātra the Acchāvāka's śastra uses the sūkta प्र वः सतां (*pra vaḥ satāṃ*); the Āśvalāyana sūtra in the khaṇḍa Atirātra is quoted: प्र वः सतां प्रो द्रोणे हरयः कर्माग्मन्निति याज्या (*pra vaḥ satāṃ pro droṇe harayaḥ karmāgmanniti yājyā*) (Ā. 6-4).
 
@@ -24039,7 +24065,7 @@ This Ṛk was already read earlier at Ṛ. Saṃ. 2-11-21, so its special topics
 
 ---
 
-## Sūkta 17
+## Sūkta 17 (Maṇḍala 2)
 
 **Sāyaṇa's introduction (Sanskrit):**
 
@@ -24764,7 +24790,7 @@ Since this Ṛk was read earlier at Ṛ. Saṃ. 2-11-21 (the supplied text spell
 
 *(Header: "[A. 2 A. 6 V. 21] Ṛgvedasaṃhitā 817".)*
 
-## Sūkta 18
+## Sūkta 18 (Maṇḍala 2)
 
 **Sāyaṇa's introduction (Sanskrit):**
 
@@ -25379,7 +25405,7 @@ This Ṛk was already read earlier at Ṛ. Saṃ. 2-11-21, so its special topics
 
 ---
 
-## Sūkta 19
+## Sūkta 19 (Maṇḍala 2)
 
 **Sāyaṇa's introduction (Sanskrit):**
 
@@ -25982,7 +26008,7 @@ This Ṛk was already read earlier at Ṛ. Saṃ. 2-11-21, so its special topics
 
 ---
 
-## Sūkta 20
+## Sūkta 20 (Maṇḍala 2)
 
 **Sāyaṇa's introduction (Sanskrit):**
 
@@ -26605,7 +26631,7 @@ That opulent donation which proceeds, Indra, from you, assuredly bestows upon hi
 
 The Kannada: "Since this Ṛk was recited earlier at Ṛ. Saṃ. 2-11-21, its special topics may be learnt from what is written at length there, that is, on pages 638 to 640 of this same volume." (The page range is printed in Latin digits in the supplied text.)
 
-## Sūkta 21
+## Sūkta 21 (Maṇḍala 2)
 
 **Sāyaṇa's introduction (Sanskrit):**
 
@@ -27092,7 +27118,7 @@ The word अस्मे (*asme*) is used in all seven case-meanings. Here the f
 
 सुदिनत्वं अह्नां (*sudinatvaṃ ahnāṃ*)—सुदिनत्वं शोभनदिनत्वं च धेहि । येषु हींद्रादयो देवा इज्यंते तानि सुदिनानि । तेषां भावः सुदिनत्वं । (*sudinatvaṃ śobhanadinatvaṃ ca dhehi | yeṣu hīṃdrādayo devā ijyaṃte tāni sudināni | teṣāṃ bhāvaḥ sudinatvaṃ |*) The day on which Indra and the other deities are praised and worshipped in sacrifices and the like is a सुदिन (*sudina*), that is, a good day. The prayer is: make good days of this kind predominate among the days, that is, make it favourable for us, on many days, to praise and worship Indra and the other deities and obtain your favour.
 
-## Sūkta 22
+## Sūkta 22 (Maṇḍala 2)
 
 ### Printed p. 890
 
@@ -27436,7 +27462,7 @@ Indra, the delighter(of all), the first act performed by you in ancient time was
 
 *(The Kannada line "ಇಪ್ಪತ್ತಮೂರನೆಯ ಸೂಕ್ತವು." ("the twenty-third sūkta") follows, with the stray characters ":0:" after it in the supplied text. Sūkta 22 has no Sanskrit colophon or Kannada closing line in the supplied text.)*
 
-## Sūkta 23
+## Sūkta 23 (Maṇḍala 2)
 
 **Sāyaṇa's introduction (Sanskrit):**
 

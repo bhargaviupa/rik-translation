@@ -562,6 +562,43 @@ def kan_contents(md):
     table = printfix.contents_table(rows, note='', head=('ಸಂ.', 'ವಿಷಯ', 'ಪುಟ'))
     return '\n'.join(L[:a + 1]) + '\n\n' + table + '\n\n' + '\n'.join(L[last + 1:]), len(rows)
 
+_KN_TITLE = re.compile(r'^(?:>\s*)?["“”\'॥।\s]*(?:ಮಂಡಲಿ?|ಸುಂಡಲ)\s*[-—–]+')
+_KN_TITLE2 = re.compile(r'^(?:>\s*)?ಸೂಕ್ತ\s*[-—–]+\s*[೦-೯]+\s*$')
+_KN_DETAIL = re.compile(r'ಅಷ್ಟಕ|ಅಧ್ಯಾಯ|ಋಕ್ಸಂಖ್ಯೆ|ಋಷಿ|ದೇವತಾ|ಛಂದ|ಅನುವಾಕ|ವರ್ಗ|^[_\s:೦.]+$')
+def kan_sukta_details(md):
+    """The details of a sūkta as the original prints them (Om line, 'ಸೂಕ್ತ—N', 'ಮಂಡಲ—M ॥ ಅನುವಾಕ—A ॥ ಸೂಕ್ತ—N ॥', Aṣṭaka/Adhyāya/Varga, number of Ṛks, Ṛṣi, Devatā,
+    Chandas) are set as one centred block, a line to a row (user, Dec 9 2026: 'the sūkta details need proper central alignment'); the same lines, nothing added or left out
+    except a line printed twice in a row (the supplied text repeats it).  Works on the md before pandoc; the block is raw HTML."""
+    L = md.split('\n'); out = []; i = 0; n = 0
+    norm = lambda x: re.sub(r'[\s\-—–]+', '', x)
+    ti = [k for k, l in enumerate(L) if _KN_TITLE.match(l.strip()) and k + 1 < len(L)]
+    starts = {}
+    for k in ti:
+        a = k
+        j = k - 1
+        while j >= 0 and k - j <= 4 and (not L[j].strip() or _KN_TITLE2.match(L[j].strip()) or L[j].strip() in ('॥ ಓಂ ॥', 'ಓಂ', '॥ ಓಂ', 'ಓಂ ॥')):
+            if L[j].strip(): a = j
+            j -= 1
+        e = k + 1
+        while e < len(L) and e - k <= 9 and L[e].strip() and _KN_DETAIL.search(L[e].strip()): e += 1
+        starts[a] = (k, e)
+    while i < len(L):
+        if i in starts:
+            k, e = starts[i]
+            rows = []
+            for l in L[i:e]:
+                t = l.strip().lstrip('>').strip()
+                if not t: continue
+                if rows and norm(rows[-1]) == norm(t): continue
+                rows.append(t)
+            if sum(1 for r in rows if _KN_TITLE.match(r)) >= 1:
+                om = [r for r in rows if r in ('॥ ಓಂ ॥', 'ಓಂ', '॥ ಓಂ', 'ಓಂ ॥')]
+                rest = [r for r in rows if r not in om]
+                out.append(''); out.append('<div class="kn-sk">' + ''.join('<div class="om">ॐ</div>' for _ in om[:1]) + ''.join(f'<div class="kn-l">{html.escape(r)}</div>' for r in rest) + '</div>'); out.append('')
+                n += 1; i = e; continue
+        out.append(L[i]); i += 1
+    return '\n'.join(out), n
+
 def build_kan(cfg, html_only):
     md = (ROOT / cfg['kannada_md']).read_text(encoding='utf-8')
     sys.path.insert(0, str(ROOT / 'tools' / 'rv')); import headings as _hd
@@ -594,6 +631,9 @@ def build_kan(cfg, html_only):
     print(f'[kan] running heads removed: {nrh}; roman page numbers turned into page marks: {nrom}; figure places removed: {nfig}; chapter headings made: {nch}')
     md = re.sub(r'<!-- printed (\d+|[ivxlc]+) -->', r'### Printed p. \1', md)
     md = re.sub(r'\n---\n', '\n', md)
+    md = re.sub(r'(### Printed p\. 1)\n+(## ಮಂಡಲ [^\n]*)\n', r'\2\n\n\1\n', md, count=1)          # the body begins with its Maṇḍala heading; the page mark of p. 1 follows it
+    md, nsk = kan_sukta_details(md)
+    print(f'[kan] sūkta detail blocks set centred: {nsk}')
     body = pandoc_html(md)
     toc, st = [], {'n': 0}
     def head(m):
@@ -608,6 +648,9 @@ def build_kan(cfg, html_only):
             return f'<h2 class="{cls}" id="{hid}" data-short="{html.escape(text)}">{inner}</h2>'
         return f'<{tag} id="{hid}">{inner}</{tag}>'
     body = re.sub(r'<(h1|h2|h3|h4)(?![^>]*class="lv)[^>]*>(.*?)</\1>', head, body, flags=re.S)        # headings with a level class keep it
+    m0 = re.search(r'<h2 class="part"[^>]*>ಮಂಡಲ[^<]*</h2>', body); print('[kan] Om insertion point:', bool(m0), m0 and ('ಓಂ' in re.sub(r'<[^>]+>', ' ', body[m0.end():m0.end() + 600])), m0 and ('class="om"' in body[m0.end():m0.end() + 400]))
+    if m0 and 'ಓಂ' not in re.sub(r'<[^>]+>', ' ', body[m0.end():m0.end() + 600]) and 'class="om"' not in body[m0.end():m0.end() + 400]:
+        body = body[:m0.end()] + '<div class="om" data-body="1">ॐ</div>' + body[m0.end():]          # Om opens the body on its own page, as in the English book (printed p. 1)
     idx = ''
     if toc and not ncont:                 # the original's own contents are the contents of the book where the text has them
         idx = '<section class="toc gen"><h2>' + ('ವಿಷಯಸೂಚಿ' if any(c == 'chapter' for h, t, c in toc) else 'ಸೂಕ್ತಸೂಚಿ') + '</h2><ul>' + ''.join(f'<li class="{"su" if c == "part" else "ch sk"}"><a href="#{h}">{html.escape(t)}</a></li>' for h, t, c in toc) + '</ul></section>\n'

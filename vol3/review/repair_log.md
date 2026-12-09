@@ -114,3 +114,4 @@
 | 281 | `६-३-[?] । इत्` → `६-३-२१-४ । इत्` | SECOND-PASS Q1: Kannada p. 281 reads ಪಾ. ೬.೩.೨೧.೪ (Sāyaṇa block, printed with stops) |
 | 285 | `६-१-[?] । इति` → `६-१-१७९ । इति` | SECOND-PASS Q1: Kannada p. 285 reads ಪಾ. ೬-೧-೧೭೯ (Sāyaṇa block) |
 | 535 | `मी [?] वीर` → `मी वीर` | SECOND-PASS Q2: Kannada p. 537 reads ರಾಜಾ ಮೀ ವೀರ (quotation in the special topics) |
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 13 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.

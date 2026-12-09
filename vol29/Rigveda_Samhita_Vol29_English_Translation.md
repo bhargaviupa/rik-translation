@@ -388,6 +388,9 @@ Explanation of the Ṛk ⟦ಪ್ರೈತೇ ವದಂತು⟧. — p. 1007
 
 ### Printed p. 1
 
+
+## Maṇḍala 10
+
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 29.
 
 In the eighth Aṣṭaka, the third Adhyāya.

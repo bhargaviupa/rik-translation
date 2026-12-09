@@ -22,3 +22,5 @@
 
 - 2026-12-02: English review PDF vol14_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1417 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Clean-up run (paren 244, ownnote 231; read: ownnote rows are page/scan/continuation notes, paren rows only ', as printed' clauses, numbers kept; headings equal before/after). [?] 56 and [sic] 81 stay. Word Meaning: 282 lists made (shared WM splits widened for Vols 12/14).
 - 2026-12-02 rebuild: 1421 pages, build 14 (final shared step; Ṛk titles 1466, Word Meaning lists 282 of about 309).
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 31 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.
+- 2026-12-09: tools/rv/en_headings_missing.py: 13 Sūkta headings added before the title block of their sūkta, 8 headings completed with the Maṇḍala (heading lines only; no other text changed).

@@ -208,6 +208,9 @@ On the deity called ⟦ಸದಸಸ್ಪತಿ⟧ — p. 771
 
 ### Printed p. 1
 
+
+## Maṇḍala 1
+
 **॥ Śrī Mahāgaṇādhipataye Namaḥ ॥**
 
 >

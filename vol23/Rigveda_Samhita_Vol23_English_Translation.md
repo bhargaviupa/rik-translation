@@ -207,6 +207,9 @@ Derivation (nirvacana) of the passage ⟦ಸುವಾಸ್ತ್ವಾ ಅಧ�
 
 ### Printed p. 1
 
+
+## Maṇḍala 7
+
 Obeisance to the Great Lord of the Hosts (Gaṇādhipati).
 
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 23.

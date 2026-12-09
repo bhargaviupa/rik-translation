@@ -676,6 +676,9 @@ The nature of the Prātaranuvāka mantras and the manner of reciting them, etc. 
 
 ### Printed p. 1
 
+
+## Maṇḍala 1
+
 Title block:
 
 *(The verse is repeated here as printed.)*

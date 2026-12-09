@@ -428,6 +428,9 @@ The special application (viniyoga) of the Ṛks ⟦ನ ತಾ ನಶಂತಿ⟧
 
 ### Printed p. 1
 
+
+## Maṇḍala 5
+
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 20.
 
 The fourth chapter in the fourth Aṣṭaka.

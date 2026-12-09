@@ -746,6 +746,9 @@ The matter that the gods made Agni their messenger: in this connection, the thre
 
 ### Printed p. 1
 
+
+## Maṇḍala 4
+
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 18.
 
 Third Aṣṭaka, sixth Adhyāya.

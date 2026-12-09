@@ -39,3 +39,5 @@
 - 2026-11-29: Vol 11 "Ṛ. Saṃ. 1 6 2-3" → "1 62-3" (Kannada ೧ ೬೨-೩); "(Ṛ. Saṃ. 5-83-3" → "5-23-2" (Kannada ೫-೨೩-೨), by hand after notes_numbers_apply refused (pair rows).
 
 - 2026-12-05 — tools/rv/normalize_opening.py: 1 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 21 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.
+- 2026-12-09: tools/rv/en_headings_missing.py: 0 Sūkta headings added before the title block of their sūkta, 0 headings completed with the Maṇḍala, Maṇḍala heading added (heading lines only; no other text changed).

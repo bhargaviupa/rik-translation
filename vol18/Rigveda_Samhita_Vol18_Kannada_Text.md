@@ -432,6 +432,9 @@ Sayana's day, the purport of the designation ಸಾಧ್ಯ had become uncertai
 
 <!-- printed 1 -->
 
+
+## ಮಂಡಲ ೪
+
 ॥ ಶ್ರೀಃ ॥
 ॥ ಶ್ರೀ ಗಣಾಧಿಪತಯೇ ನಮಃ ॥
 ವಾಗೀಶಾದ್ಯಾಃ ಸುಮನಸಃ ಸರ್ವಾರ್ಥಾನಾಮುಪಕ್ರಮೇ ।
@@ -461,6 +464,8 @@ Sayana's day, the purport of the designation ಸಾಧ್ಯ had become uncertai
 *[2 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೪. ಅ. ೨. ಸೂ. ೧೯.]*
 
 
+## ಸೂಕ್ತ ೧೯ (ಮಂಡಲ ೪)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಚತುರ್ಥೇ ಮಂಡಲೇ ದ್ವಿತೀಯಾನುವಾಕೇಽಷ್ಟ ಸೂಕ್ತಾನಿ ವ್ಯಾಖ್ಯಾತಾನಿ । ಏವಾ
@@ -482,8 +487,6 @@ Sayana's day, the purport of the designation ಸಾಧ್ಯ had become uncertai
 ಮೈತ್ರಾವರುಣಶಸ್ತ್ರಮಂತ್ರಗಳನ್ನು ಪಠಿಸುವಾಗ ಅಹೀನಸೂಕ್ತವನ್ನು ಪಠಿಸುವುದಕ್ಕೆ ಪ್ರತಿಯಾಗಿ ಮೂರು ಸಂಪಾತ
 ಸೂಕ್ತಗಳನ್ನು ಪಠಿಸಬೇಕು. ಅವುಗಳಲ್ಲಿ ಈ ಸೂಕ್ತವು ಮೊದಲನೆಯದು. ಈ ವಿಷಯವು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ
 ಏವಾ ತ್ವಾಮಿಂದ್ರ ಯನ್ನ ಇಂದ್ರಃ ಎಂಬ ಸೂತ್ರದಿಂದ ವಿವೃತವಾಗಿರುವುದು. (ಆ. ೭-೫)
-
-## ಸೂಕ್ತ ೧೯ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ-೧೯
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೨ ॥ ಸೂಕ್ತ—೧೯ ॥
@@ -1451,6 +1454,9 @@ diligent in your praise.
 ಭಾಷೆಯಲ್ಲಿಲ್ಲ. ಅದಕ್ಕೆ ಬದಲಾಗಿ ಅಲ್ಲಿ ಇವ ಎಂಬ ಶಬ್ದದ ಪ್ರಯೋಗಮಾತ್ರವಿರುವುದು.
 ಸೂಕ್ತದ ಉಪಸಂಹಾರರೂಪವಾದ ಈ ಋಕ್ಕಿನಲ್ಲಿ ವಾಮದೇವಋಷಿಯು ದೇವತೆಗೆ ಹೊಸದಾಗಿ ರಚಿತವಾದ
 ಸ್ತೋತ್ರವನ್ನರ್ಪಿಸಿ ದೇವತೆಯ ಅನುಗ್ರಹವನ್ನು ಪ್ರಾರ್ಥಿಸಿರುವುದು ಉಕ್ತವಾಗಿದೆ.
+
+## ಸೂಕ್ತ ೨೦ (ಮಂಡಲ ೪)
+
 ಇಪ್ಪತ್ತನೆಯ ಸೂಕ್ತವು.
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -1471,8 +1477,6 @@ diligent in your praise.
 
 <!-- printed 30 -->
 *[೩೦ ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೪. ಅ. ೨. ಸೂ. ೨೦.]*
-
-## ಸೂಕ್ತ ೨೦ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ-೨೦
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೨ ॥ ಸೂಕ್ತ—೨೦ ॥
@@ -2790,6 +2794,9 @@ diligent in your praise.
 ಭಾಷೆಯಲ್ಲಿಲ್ಲ. ಅದಕ್ಕೆ ಬದಲಾಗಿ ಅಲ್ಲಿ ಇವ ಎಂಬ ಶಬ್ದದ ಪ್ರಯೋಗಮಾತ್ರವಿರುವುದು.
 ಸೂಕ್ತದ ಉಪಸಂಹಾರರೂಪವಾದ ಈ ಋಕ್ಕಿನಲ್ಲಿ ವಾಮದೇವಋಷಿಯು ದೇವತೆಗೆ ಹೊಸದಾಗಿ ರಚಿತವಾದ
 ಸ್ತೋತ್ರವನ್ನರ್ಪಿಸಿ ದೇವತೆಯ ಅನುಗ್ರಹವನ್ನು ಪ್ರಾರ್ಥಿಸಿರುವುದು ಉಕ್ತವಾಗಿದೆ.
+
+## ಸೂಕ್ತ ೨೧ (ಮಂಡಲ ೪)
+
 ಇಪ್ಪತ್ತೊಂದನೆಯ ಸೂಕ್ತವು.
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -2804,8 +2811,6 @@ diligent in your praise.
 
 <!-- printed 68 -->
 *[68 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೪. ಅ. ೨. ಸೂ. ೨೧.]*
-
-## ಸೂಕ್ತ ೨೧ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ-೨೧
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೨ ॥ ಸೂಕ್ತ—೨೧ ॥
@@ -3763,6 +3768,9 @@ diligent in your praise.
 ಭಾಷೆಯಲ್ಲಿಲ್ಲ. ಅದಕ್ಕೆ ಬದಲಾಗಿ ಅಲ್ಲಿ ಇವ ಎಂಬ ಶಬ್ದದ ಪ್ರಯೋಗಮಾತ್ರವಿರುವುದು.
 ಸೂಕ್ತದ ಉಪಸಂಹಾರರೂಪವಾದ ಈ ಋಕ್ಕಿನಲ್ಲಿ ವಾಮದೇವಋಷಿಯು ದೇವತೆಗೆ ಹೊಸದಾಗಿ ರಚಿತವಾದ
 ಸ್ತೋತ್ರವನ್ನರ್ಪಿಸಿ ದೇವತೆಯ ಅನುಗ್ರಹವನ್ನು ಪ್ರಾರ್ಥಿಸಿರುವುದು ಉಕ್ತವಾಗಿದೆ.
+
+## ಸೂಕ್ತ ೨೨ (ಮಂಡಲ ೪)
+
 ಇಪ್ಪತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -3779,8 +3787,6 @@ diligent in your praise.
 
 <!-- printed 95 -->
 *[ಅ. ೩. ಅ. ೬. ವ. ೭. ] ಋಗ್ವೇದಸಂಹಿತಾ 95]*
-
-## ಸೂಕ್ತ ೨೨ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ-೨೨
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೨೨ ॥
@@ -4497,6 +4503,9 @@ diligent in your praise.
 ಭಾಷೆಯಲ್ಲಿಲ್ಲ. ಅದಕ್ಕೆ ಬದಲಾಗಿ ಅಲ್ಲಿ ಇವ ಎಂಬ ಶಬ್ದದ ಪ್ರಯೋಗಮಾತ್ರವಿರುವುದು
 ಸೂಕ್ತದ ಉಪಸಂಹಾರರೂಪವಾದ ಈ ಋಕ್ಕಿನಲ್ಲಿ ವಾಮದೇವಋಷಿಯು ದೇವತೆಗೆ ಹೊಸದಾಗಿ ರಚಿತವಾದ
 ಸ್ತೋತ್ರವನ್ನರ್ಪಿಸಿ ದೇವತೆಯ ಅನುಗ್ರಹವನ್ನು ಪ್ರಾರ್ಥಿಸಿರುವುದು ಉಕ್ತವಾಗಿದೆ.
+
+## ಸೂಕ್ತ ೨೩ (ಮಂಡಲ ೪)
+
 ಇಪ್ಪತ್ತಮೂರನೆಯ ಸೂಕ್ತವು.
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -4519,8 +4528,6 @@ diligent in your praise.
 ಶೌತಸೂತ್ರದ—ಕಥಾಮಹಮಿಂದ್ರಃ ಪೂರ್ವಿದ್ಯ ಏಕ ಇತ್ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೭-೫) ವಿವೃತವಾಗಿರು
 ವುದು. ಮತ್ತು ಮಹಾವ್ರತದಲ್ಲಿಯೂ ನಿಷ್ಕೇವಲ್ಯಶಸ್ತ್ರದಲ್ಲಿ ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು—ಕಥಾ ಮಹಾಮವ್ಯಧತ್ಕಸ್ಯ ಹೋತುರಿತಿ ಸಂಪಾತಃ ಎಂಬ ಐತರೇಯಾರಣ್ಯಕ ವಾಕ್ಯದಲ್ಲಿ (ಐ. ಆ. ೫-೨-೨) ಪಂಚಮಾ
 ರಣ್ಯಕದಲ್ಲಿ ಶೌನಕಮಹರ್ಷಿಗಳಿಂದ ಸೂತ್ರಿತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೨೩ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ-೨೩
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೨೩ ॥
@@ -5218,6 +5225,8 @@ diligent in your praise.
 <!-- printed 134 -->
 *[134 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೪. ಅ. ೩. ಸೂ. ೨೪.]*
 
+## ಸೂಕ್ತ ೨೪ (ಮಂಡಲ ೪)
+
 ಇಪ್ಪತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -5227,8 +5236,6 @@ diligent in your praise.
 ಇದರಲ್ಲಿ ಹನ್ನೊಂದು ಋಕ್ಕುಗಳಿರುವವು. ಈ ಸೂಕ್ತಕ್ಕೆ ವಾಮದೇವನು ಋಷಿಯು ; ಇಂದ್ರನು ದೇವತೆಯು ;
 ಈ ಸೂಕ್ತದ ಹತ್ತನೆಯ ಋಕ್ಕು ಅನುಷ್ಟುಪ್ ಛಂದಸ್ಕವು. ಉಳಿದ ಋಕ್ಕುಗಳು ತ್ರಿಷ್ಟುಪ್ ಛಂದಸ್ಕವು. ಅನುಕ್ರಮ
 ಣಿಕೆಯಲ್ಲಿ—ಕಾ ಸುಷ್ಟುತಿರುಪಾಂತ್ಯಾನುಷ್ಟುಪ್ ಎಂದು ಹೇಳಿರುವುದು. ವಿನಿಯೋಗವು ಲೈಂಗಿಕವು.
-
-## ಸೂಕ್ತ ೨೪ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೨೪
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೨೪ ॥
@@ -6406,6 +6413,9 @@ The most exalted, the most humble, (invoke) Indra; the middle
 (classes) invoke Indra ; those going, those stopping, (invoke) Indra ; those
 dwelling at home, those going to battle, (invoke) Indra ; men needing
 food invoke Indra.
+
+## ಸೂಕ್ತ ೨೬ (ಮಂಡಲ ೪)
+
 ಇಪ್ಪತ್ತಾರನೆಯ ಸೂಕ್ತವು.
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -6432,8 +6442,6 @@ food invoke Indra.
 ಋಕ್ಕುಗಳಿಗೂ—ಇವುಗಳಲ್ಲಿ ಸುಪರ್ಣಾತ್ಮಕನಾದ ಬ್ರಹ್ಮನು ಸ್ತುತಿಸಲ್ಪಟ್ಟಿರುವುದರಿಂದ—ಪರಬ್ರಹ್ಮನೇ ದೇವತೆಯು.
 ಶೈನವೆಂಬ ಒಂದು ದಿನದ ಮಟ್ಟಿಗೆ ಮಾಡಲ್ಪಡುವ ಯಾಗದ ಮಾಧ್ಯಂದಿನಸವನಕಾಲದಲ್ಲಿ ಮರುತ್ವತೀಯಶಸ್ತ್ರಪಠನ
 ಕ್ಕಾಗಿ ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ಶೈನಾಜಿರಾಭ್ಯಾಮಭಿಚರನ್ಯಜೀತಾಹಂ ಮನುರ್ಗರ್ಭೇ ನು ಸನ್ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೯-೭) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೨೬ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೨೬
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೨೬ ॥
@@ -7686,6 +7694,9 @@ The straight-flying hawk carried off the Soma from above the vast heaven, as (th
 *English Translation.*
 
 Now may Maghavan accept the pure nutritious (sacrificial) food in a white pitcher, mixed with milk and curds, offered by the priests; the upper part of the sweet (beverage) to drink for his exhilaration : may the hero accept (it) to drink for (his) exhilaration.
+
+## ಸೂಕ್ತ ೨೮ (ಮಂಡಲ ೪)
+
 ಇಪ್ಪತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -7699,8 +7710,6 @@ Now may Maghavan accept the pure nutritious (sacrificial) food in a white pitche
 ಇದರಲ್ಲಿ ಐದು ಋಕ್ಕುಗಳಿರುವವು. ಈ ಸೂಕ್ತಕ್ಕೆ ವಾಮದೇವನು ಋಷಿಯು; ಇಂದ್ರ ಮತ್ತು ಸೋಮ ಎಂಬುವರು
 ಧೇವತೆಗಳು; ತ್ರಿಷ್ಟುಪ್‌ಛಂದಸ್ಸು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ—ತ್ವಾ ಯುಜೈಂದ್ರಾಸೋಮಂ ಎಂದು ಹೇಳಿರುವುದು.
 ವಿನಿಯೋಗವು ಲೈಂಗಿಕವು.
-
-## ಸೂಕ್ತ ೨೮ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ-೨೮
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೨೮ ॥
@@ -7975,6 +7984,9 @@ you have made the servile races abject : may you, (Soma and Indra), repel
 *English Translation.*
 
 Possessors of wealth, destroyers of foes, Indra and Soma, it is indeed true that you have distributed great numbers of horses, and of the cattle which has been concealed, and the land which you had recovered by your strength.
+
+## ಸೂಕ್ತ ೨೯ (ಮಂಡಲ ೪)
+
 ಇಪ್ಪತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -7985,8 +7997,6 @@ Possessors of wealth, destroyers of foes, Indra and Soma, it is indeed true that
 ಅನುವಾದವು—ಆ ನಃ ಸ್ತುತಃ ಎಂಬ ಈ ಸೂಕ್ತವು ಮೂರನೆಯ ಅನುವಾಕದಲ್ಲಿ ಎಂಟನೆಯ ಸೂಕ್ತವು.
 ಇದರಲ್ಲಿ ಐದು ಋಕ್ಕುಗಳಿರುವವು. ಈ ಸೂಕ್ತಕ್ಕೆ ವಾಮದೇವನು ಋಷಿಯು; ಇಂದ್ರನು ದೇವತೆಯು; ತ್ರಿಷ್ಟುಪ್
 ಛಂದಸ್ಸು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ—ಆ ನಃ ಸ್ತುತಃ ಎಂದು ಮೊದಲಾಗಿ ಹೇಳಿರುವುದು. ವಿನಿಯೋಗವು ಲೈಂಗಿಕವು.
-
-## ಸೂಕ್ತ ೨೯ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೨೯
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೨೯ ॥
@@ -8239,6 +8249,8 @@ Opulent Indra, may we, who are protected by you, who are intelligent, devout, an
 <!-- printed 216 -->
 *[216 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ಮ. ೪. ಅ. ೩. ಸೂ. .೩೦]*
 
+## ಸೂಕ್ತ ೩೦ (ಮಂಡಲ ೪)
+
 ಮೂವತ್ತನೆಯ ಸೂಕ್ತವು.
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -8259,8 +8271,6 @@ Opulent Indra, may we, who are protected by you, who are intelligent, devout, an
 ದೆಂದು ಅಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ನಕಿರಿಂದ್ರ ತ್ವದುತ್ತರ ಇತ್ಯುತ್ತಮಾಮುದ್ಧರೇತ್ ಎಂಬ ಸೂತ್ರದಿಂದ
 (ಆ. ೬-೪) ವಿವೃತವಾಗಿರುವುದು.
 ಸೂಕ್ತ ೩೦
-
-## ಸೂಕ್ತ ೩೦ (ಮಂಡಲ ೪)
 
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೩೦ ॥
 ಅಷ್ಟಕ - ೩ ॥ ಅಧ್ಯಾಯ—೬ ॥ ವರ್ಗ—೧೯, ೨೦, ೨೧, ೨೨, ೨೩ ॥
@@ -9623,6 +9633,8 @@ Destroyer of foes, may the devine Aryaman distribute your precious wealth ; (may
 <!-- printed 251 -->
 *[ಆ. ೩. ಅ. ೬. ವ. ೨೪.] ಋಗ್ವೇದಸಂಹಿತಾ 251]*
 
+## ಸೂಕ್ತ ೩೧ (ಮಂಡಲ ೪)
+
 ಮೂವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -9645,8 +9657,6 @@ Destroyer of foes, may the devine Aryaman distribute your precious wealth ; (may
 > ವುದು. ವರುಣಪ್ರಘಾಸವೆಂಬ ಇಷ್ಟಿಯಲ್ಲಿಯೂ ಸಹ ಹವಿಸ್ಸನ್ನು ಹೋಮಮಾಡುವಾಗ ಕಯಾ ನಃ ಎಂಬ ಋಕ್ಕನ್ನು
 > ಅನುವಾಕ್ಯಾಮಂತ್ರವನ್ನಾಗಿ ಪಠಿಸಬೇಕೆಂದು ಅಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ಕಯಾ ನಶ್ಚಿತ್ರ ಆ ಭುವದ್ದಿರಣ್ಯ
 > ಗರ್ಭಃ ಸಮವರ್ತತಾಗ್ರೇ ಎಂಬ ಸೂತ್ರದಿಂದ ವಿವೃತವಾಗಿರುವುದು. (ಆ. ೨-೧೭)
-
-## ಸೂಕ್ತ ೩೧ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ-೩೧
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೩೧ ॥
@@ -10245,6 +10255,9 @@ May our chariot, Indra, foe-repelling, brilliant, unfailing, proceed (everywhere
 Surya, make our fame exalted among the gods, as (you have placed)
 the sky, the shedder of most copious rain, above (all other regions).
 *[stray line as supplied: This image contains no text. It is a decorative symbol consisting of two horizontal lines connected by a four-petaled flower shape (resembling a cross or clover).]*
+
+## ಸೂಕ್ತ ೩೨ (ಮಂಡಲ ೪)
+
 ಮೂವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು.
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -10256,8 +10269,6 @@ the sky, the shedder of most copious rain, above (all other regions).
 > ದೇವತೆಯು ; ಗಾಯತ್ರೀಛಂದಸ್ಸು ಕನೀನಕೇವ ಎಂಬ ಈ ಸೂಕ್ತದ ಕೊನೆಯ ಎರಡು ಋಕ್ಕುಗಳಿಗೆ ಇಂದ್ರನ
 > ಅಶ್ವಗಳು ದೇವತೆಗಳು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ—ಆ ತೂ ನಶ್ಚತುರ್ವಿಂಶತಿರಂತ್ಯಾಭ್ಯಾಮಿಂದ್ರಾಶ್ವಾ ಸ್ತುತಾ
 > ಎಂದು ಹೇಳಿರುವುದು. ವಿನಿಯೋಗವನ್ನು ಹಿಂದೆಯೇ ಹೇಳಲಾಗಿದೆ.
-
-## ಸೂಕ್ತ ೩೨ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ-೩೨
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೩ ॥ ಸೂಕ್ತ—೩೨ ॥
@@ -12099,6 +12110,9 @@ May those Ribhus who gratified the horses (of Indra) by pious praise, who constr
 *English Translation.*
 
 The gods verily have given you the beverage at the (third sacrifice of the) day, and its exhilaration, not through regard, but (as the gift of one) wearied out (by penance): Ribhus, who are so (eminent), grant us, verily, wealth and this third (diurnal) sacrifice.
+
+## ಸೂಕ್ತ ೩೪ (ಮಂಡಲ ೪)
+
 ಮೂವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -12114,8 +12128,6 @@ The gods verily have given you the beverage at the (third sacrifice of the) day,
 
 <!-- printed 316 -->
 *[316 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ಮ. ೪. ಅ. ೪. ಸೂ. ೩೪.]*
-
-## ಸೂಕ್ತ ೩೪ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ-೩೪
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೩೪ ॥
@@ -12675,6 +12687,9 @@ Ribhus, who possess wealth, comprising cattle, food, progeny, dwellings, and abu
 
 Ribhus do not go away; let us not leave you (thirsting): (be present) unapproached at this sacrifice; be exhilarated, deities, along with Indra, with the Maruts, and with (other) brilliant (divinities), for the distribution of wealth.
 *[stray line as supplied: -]*
+
+## ಸೂಕ್ತ ೩೫ (ಮಂಡಲ ೪)
+
 ಮೂವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -12691,8 +12706,6 @@ Ribhus do not go away; let us not leave you (thirsting): (be present) unapproach
 ಸವನದಲ್ಲಿ ಮೈತ್ರಾವರುಣನೆಂಬ ಋತ್ವಿಜರು ಪಠಿಸಬೇಕಾದ ಉನ್ನೀಯಮಾನಸೂಕ್ತಕ್ಕಾಗಿ ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗ
 ವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನಶ್ರೌತಸೂತ್ರದ—ಆ ತ್ವಾ ವಹಂತ್ವಸಾವಿ ದೇವಮಿಹೋಪ ಯಾತೇತ್ಯನುಸವನಂ
 ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೫-೫) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೩೫ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೩೫
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೩೫ ॥
@@ -13111,6 +13124,9 @@ Do you, sons of strength, who have become gods by (your good deeds), soaring alo
 *English Translation.*
 
 Dexterous-handed, since you have instituted, through desire of good works, the third sacrifice, which is the bestower of wealth. therefore, Ribhus, drink this effused Soma with exhilarated senses.
+
+## ಸೂಕ್ತ ೩೬ (ಮಂಡಲ ೪)
+
 ಮೂವತ್ತಾರನೆಯ ಸೂಕ್ತವು.
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -13124,8 +13140,6 @@ Dexterous-handed, since you have instituted, through desire of good works, the t
 ದಿವಸದಲ್ಲಿ ವೈಶ್ವದೇವಶಸ್ತ್ರಮಂತ್ರಪಠನಕಾಲದಲ್ಲಿ ಈ ಸೂಕ್ತವನ್ನು ಋಭುಸಂಬಂಧವಾದ ನಿವಿದ್ಧಾನೀಯಸೂಕ್ತವನ್ನಾಗಿ
 ಪರಿಸಬೇಕೆಂದು ಆಶ್ವಲಾಯನಶ್ರೌತಸೂತ್ರದ—ಅನಶ್ವೋ ಜಾತಃ ಪರಾವತೋ ಯ ಇತಿ ವೈಶ್ವದೇವಂ ಎಂಬ
 ಸೂತ್ರದಿಂದ (ಆ. ೭-೭) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೩೬ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ-೩೬
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೩೬ ॥
@@ -13584,6 +13598,9 @@ food, resplendent, invigorating, overpowering (foes), and most excellent.
 *English Translation.*
 
 Gratified (by our worship), fabricate for us, on this occasion, progeny, wealth, and reputation, with numerous adherents : grant to us, Ribhus, abundant sustenance wherewith we may greatly excel others.
+
+## ಸೂಕ್ತ ೩೭ (ಮಂಡಲ ೪)
+
 ಮೂವತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -13604,8 +13621,6 @@ Gratified (by our worship), fabricate for us, on this occasion, progeny, wealth,
 ದಿವಸ ವೈಶ್ವದೇವಶಸ್ತ್ರಮಂತ್ರ ಪಠನಮಾಡುವಾಗ ಈ ಸೂಕ್ತದ ಮೊದಲನೆಯ ನಾಲ್ಕು ಋಕ್ಕುಗಳನ್ನು ಪಠಿಸಬೇಕೆಂದು
 ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ- ಉಪ ನೋ ವಾಜಾ ಇತಿ ತ್ರಯೋದಶಾರ್ಭವಂ ಚತಸ್ರಶ್ಚ ಎಂಬ ಸೂತ್ರದಿಂದ
 (೮-೮) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೩೭ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ-೩೭
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೩೭ ॥
@@ -14040,6 +14055,8 @@ with horses be sent to men for their enrichment-
 ದಧ್ಯಂಚ ಮತ್ತು ದಧಿಕ್ರ, ಈ ಎರಡು ಹೆಸರುಗಳಲ್ಲಿಯೂ ಒಂದು ಸಾಮ್ಯವಿದೆ ಮತ್ತು ದಧ್ಯಂಚನಿಗೂ ಅಶ್ವ
 ಶಿರಸ್ಸಾದುದರಿಂದ, ಸ್ವಭಾವದಲ್ಲಿಯೂ ಇಬ್ಬರಿಗೂ ಸಾಮ್ಯವಿರಬಹುದು.
 
+## ಸೂಕ್ತ ೩೮ (ಮಂಡಲ ೪)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಉತೋ ಹಿ ವಾಮಿತಿ ದಶರ್ಚಂ ಷಷ್ಠಂ ಸೂಕ್ತಂ । ವಾಮದೇವ ಋಷಿಃ । ತ್ರಿಷ್ಟುಪ್ ಛಂದಃ ।
@@ -14052,8 +14069,6 @@ with horses be sent to men for their enrichment-
 ಹಿ ದಶ ದಾಧಿಕ್ರಂ ಹಿ ದ್ಯಾವಾಪೃಥಿವ್ಯಾದ್ಯಾ ಎಂದು ಹೇಳಿರುವುದು. ವಿನಿಯೋಗವು ಲೈಂಗಿಕವು.
 
 ಸೂಕ್ತ—ಶಿಲ
-
-## ಸೂಕ್ತ ೩೮ (ಮಂಡಲ ೪)
 
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೩೮ ॥
 ಅಷ್ಟಕ-೩ ॥ ಅಧ್ಯಾಯ-೭ ॥ ವರ್ಗ-೧೧, ೧೨ ॥
@@ -14602,6 +14617,9 @@ Dadhikra has spread abroad the five classes of beings by his strength as the sun
 ಪಂಚ ಕೃಷ್ಣೀಃ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೨-೧೨) ವಿವೃತವಾಗಿರುವುದು. ಮತ್ತು ದಧಿದ್ರಪ್ಸಭಕ್ಷಣದಲ್ಲಿಯೂ
 ಸಹ ಉಪಯೋಗಿಸಬೇಕೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ದಧಿಕ್ರಾವ್ಣೋ ಅಕಾರಿಷಮಿತ್ಯಾಗ್ನೀಧ್ರೀಯೇ
 ದಧಿದ್ರಪ್ಸಾನ್ ಭಕ್ಷಯಂತಿ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೬-೧೨) ವಿವೃತವಾಗಿರುವುದು
+
+## ಸೂಕ್ತ ೩೯ (ಮಂಡಲ ೪)
+
 ಮೂವತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು.
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -14614,8 +14632,6 @@ Dadhikra has spread abroad the five classes of beings by his strength as the sun
 
 <!-- printed 382 -->
 *[382 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೪. ಅ. ೪. ಸೂ. ೩೯.]*
-
-## ಸೂಕ್ತ ೩೯ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೩೯
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೩೯ ॥
@@ -14894,6 +14910,8 @@ steed : may he make our mouths fragrant, may he prolong our lives.
 <!-- printed 389 -->
 *[ಅ. ೩. ಅ. ೭. ವ. ೧೪. ] ಋಗ್ವೇದಸಂಹಿತಾ 389]*
 
+## ಸೂಕ್ತ ೪೦ (ಮಂಡಲ ೪)
+
 ನಲವತ್ತನೆಯ ಸೂಕ್ತವು
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -14906,8 +14924,6 @@ steed : may he make our mouths fragrant, may he prolong our lives.
 ಮೊದಲನೆಯ ಋಕ್ಕು ತ್ರಿಷ್ಟುಪ್ಛಂದಸ್ಕವು. ಉಳಿದ ಋಕ್ಕುಗಳು ಜಗತೀಛಂದಸ್ಕವು. ಈ ಸೂಕ್ತದಲ್ಲಿ ಹಂಸಃ
 ಶುಚಿಷತ್ ಎಂಬ ಐದನೆಯ ಋಕ್ಕು ಸೂರ್ಯದೇವತಾಕವು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ—: ದಧಿಕ್ರಾವ್ಣಃ ಪಂಚ
 ಚತಸ್ರೋಽನ್ತ್ಯಾ ಜಗತ್ಯೋಽನ್ತ್ಯಾ ಸೌರೀ ಇತಿ ಎಂದು ಹೇಳಿರುವುದು. ಸೂಕ್ತವಿನಿಯೋಗವು ಲೈಂಗಿಕವು.
-
-## ಸೂಕ್ತ ೪೦ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ-೪೦
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೪೦ ॥
@@ -15466,6 +15482,9 @@ Universal spirit: he notices, also, the reading of another Shakha or Ritam
 brihat, which is followed in the Yajus, and is explained by Mahidhara
 the all-pervading, the infinite sarvagatam aparyantam, that is, Parabrah-
 marupa; Aditya in the form of Parabrahma.
+
+## ಸೂಕ್ತ ೪೧ (ಮಂಡಲ ೪)
+
 ನಲವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -15482,8 +15501,6 @@ marupa; Aditya in the form of Parabrahma.
 
 <!-- printed 406 -->
 *[406 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೪. ಅ. ೪. ಸೂ. ೪೧.]*
-
-## ಸೂಕ್ತ ೪೧ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ-೪೧
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೪೧ ॥
@@ -16003,6 +16020,9 @@ May we of our own (right) be masters of permanent riches, comprising horses, cha
 Mighty Indra and Varuna, come to us in battle with (your) powerful
 protections, and where the bright (weapons) play amidst the (hostile)
 hosts, may we be triumphant in that conflict (through) your (favour).
+
+## ಸೂಕ್ತ ೪೨ (ಮಂಡಲ ೪)
+
 ನಲವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -16021,8 +16041,6 @@ hosts, may we be triumphant in that conflict (through) your (favour).
 
 <!-- printed 420 -->
 *[420 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೪. ಅ. ೪. ಸೂ. ೪೨.]*
-
-## ಸೂಕ್ತ ೪೨ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೪೨
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೪೨ ॥
@@ -16701,6 +16719,8 @@ imperfection.
 ದಿಂದ ಕೂಡಿದುದರಿಂದ ಪುರುಮೀಳನ ಮಹಿಮೆಯನ್ನೂ ಸ್ತುತಿಸಿದ ಸಂದರ್ಭವಾಗಿದೆ. ಈ ಸೂಕ್ತದಲ್ಲಿ
 (ಋ. ಸಂ. ೫-೬೧) ಶ್ಯಾವಾಶ್ವನು ಪುರುಮೀಳನನ್ನು ಸ್ತುತಿಸುವ ಋಕ್ಕನ್ನು ಮೇಲೆ ಉದಹರಿಸಿದೆ.
 
+## ಸೂಕ್ತ ೪೩ (ಮಂಡಲ ೪)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಕ ಉ ಶ್ರವದಿತಿ ಸಪ್ತರ್ಚಮೇಕಾದಶಂ ಸೂಕ್ತಂ । ಸುಹೋತ್ರಪುತ್ರೌ ಪುರುಮಿಾಹ್ವಾಜಮೀಹ್ವಾವೃಷೀ । ತ್ರಿಷ್ಟುಪ್ ಛಂದಃ । ಅಶ್ವಿನೌ ದೇವತಾ । ಆತ್ರಾನುಕ್ರಮಣಿಕಾ । ಕ ಉ ಶ್ರವತ್ಸಪ್ತ
@@ -16714,8 +16734,6 @@ imperfection.
 ಮತ್ತು ಆಶ್ವಿನಶಸ್ತ್ರಮಂತ್ರಗಳ ಪಠನಕಾಲದಲ್ಲಿ ಆಶ್ವಿನಕ್ರತುಸಂಬಂಧವಾದ ತ್ರಿಷ್ಟುಪ್‌ಛಂದಸ್ಸಿನ ಋಕ್ಕುಗಳಿಗಾಗಿ
 ಈ ಸೂಕ್ತದ ಮತ್ತು ಮುಂದಿನ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ಧೇನುಃ ಪ್ರಶ್ನಸ್ಯ
 ಕ ಉ ಶ್ರವತ್ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೪-೧೫) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೪೩ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೪೩
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೪೩ ॥
@@ -17426,6 +17444,8 @@ May the earnest praise, distributers of food, wherewith I associate you both lik
 <!-- printed 457 -->
 *[ಅ. ೩. ಅ. ೭. ವ. ೨೧.] ಋಗ್ವೇದಸಂಹಿತಾ 457]*
 
+## ಸೂಕ್ತ ೪೫ (ಮಂಡಲ ೪)
+
 ನಲವತ್ತೈದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -17442,8 +17462,6 @@ May the earnest praise, distributers of food, wherewith I associate you both lik
 ಮತ್ತು ಆಶ್ವಿನಶಸ್ತ್ರಮಂತ್ರಗಳ ಪಠನಕಾಲದಲ್ಲಿ ಜಗತೀಛಂದಸ್ಸಿನ ಮಂತ್ರಗಳಿಗಾಗಿ ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗ
 ವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ಅಬೋಧ್ಯಗ್ನಿರ್ಜ್ಮ ಏಷ ಸ್ಯ ಭಾನುಃ ಎಂಬ ಸೂತ್ರದಿಂದ
 (ಆ. ೪-೧೫) ನಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೪೫ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೪೫
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೪ ॥ ಸೂಕ್ತ—೪೫ ॥
@@ -17819,6 +17837,9 @@ Celebrating (sacred) rites, I glorify you, Ashwins: well-horsed and
 undecaying is that chariot, whereby you quickly traverse the regions (of
 space), and come to (our sacrifice) abounding in oblations, promytly passing
 away, and the yielder of enjoyment.
+
+## ಸೂಕ್ತ ೪೬ (ಮಂಡಲ ೪)
+
 ನಲವತ್ತಾರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -17839,8 +17860,6 @@ away, and the yielder of enjoyment.
 ಎರಡು ಋಕ್ಕುಗಳನ್ನು ಐಂದ್ರವಾಯವಗ್ರಹ ಹೋಮದಲ್ಲಿ ಯಾಜ್ಯಾಮಂತ್ರಗಳನ್ನಾಗಿ ಉಪಯೋಗಿಸಬೇಕೆಂದು
 ಆಶ್ವಲಾಯನ ಶ್ರೌತಸೂತ್ರದ—ಅಗ್ರಂ ಪಿಬಾ ಮಧೂನಾಮಿತಿ ಯಾಜ್ಯೇ ಅನವಾನಂ ಎಂಬ ಸೂತ್ರದಿಂದ
 (ಆ. ೫-೫) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೪೬ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ-೪೬
 
@@ -18232,6 +18251,9 @@ the gods, drink it in the dwelling of the donor.
 
 Hither be your course; here, Indra and Vayu, be the letting of
 your horses loose, for your drinking of the Soma.
+
+## ಸೂಕ್ತ ೪೭ (ಮಂಡಲ ೪)
+
 ನಲವತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -18249,8 +18271,6 @@ your horses loose, for your drinking of the Soma.
 ವಾಯುದೇವತಾಕವಾದ ತೃಚದಲ್ಲಿ (ಮೂರು ಋಕ್ಕುಗಳಲ್ಲಿ) ಮೊದಲನೆಯ ಋಕ್ಕನ್ನಾಗಿ ಪಠಿಸಬೇಕೆಂದು ಆಶ್ವಲಾಯನ
 ಶೌತಸೂತ್ರದ--ವಾಯೋ ಶುಕ್ರೋ ಅಯಾಮಿ ತೇ ವಿಹಿ ಹೋತ್ರಾ ಅವೀತಾಃ ಎಂಬ ಸೂತ್ರದಿಂದ
 (ಆ. ೭-೧೧) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೪೭ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೪೭
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೪೭ ॥
@@ -18441,6 +18461,9 @@ protection.
 
 Leaders (of rites), conveyers of sacrifices, Indra and Vayu, give to us for the offerer (of the oblation), those Niyuts which are your (steeds), and are desired of many.
 *[stray line as supplied: -௨௪-௧௪-]*
+
+## ಸೂಕ್ತ ೪೮ (ಮಂಡಲ ೪)
+
 ನಲವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -18456,8 +18479,6 @@ Leaders (of rites), conveyers of sacrifices, Indra and Vayu, give to us for the 
 > ಪಠನಕಾಲದಲ್ಲಿ ವಾಯುದೇವತಾಕವಾದ ತೃಚದಲ್ಲಿ (ಮೂರು ಋಕ್ಕುಗಳಲ್ಲಿ) ಎರಡನೆಯ ಋಕ್ಕನ್ನಾಗಿ ಪಠಿಸ
 > ಬೇಕೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ವಿಹಿ ಹೋತ್ರಾ ಅವೀತಾ ವಾಯೋ ಶತಂ ಹರೀಣಾಂ ಎಂಬ
 > ಸೂತ್ರದಿಂದ (ಆ. ೭-೧೧) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೪೮ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೪೮
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೪೮ ॥
@@ -18673,6 +18694,9 @@ Harness, Vayu, a hundred plump steeds, or even a thousand, and let your chariot 
 ಹೇಳಿರುವ ತೃಚದಲ್ಲಿ ಮೂರನೆಯ ಋಕ್ಕನ್ನಾಗಿ ಉಪಯೋಗಿಸಬೇಕೆಂದು ಇದರ ವಿನಿಯೋಗವನ್ನು ಅಲ್ಲಿಯೇ
 ಹೇಳಲಾಗಿದೆ.
 *[stray line as supplied: This image contains no text. It is a decorative symbol or ornament consisting of three stylized floral-like shapes connected by curved lines, resembling an infinity sign (∞).]*
+
+## ಸೂಕ್ತ ೪೯ (ಮಂಡಲ ೪)
+
 ನಲವತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -18683,8 +18707,6 @@ Harness, Vayu, a hundred plump steeds, or even a thousand, and let your chariot 
 > ಇದರಲ್ಲಿ ಆರು ಋಕ್ಕುಗಳಿರುವುವು. ಈ ಸೂಕ್ತಕ್ಕೆ ವಾಮದೇವನು ಋಷಿಯು ; ಇಂದ್ರ ಮತ್ತು ಬೃಹಸ್ಪತಿಯು
 > ದೇವತೆಗಳು ; ಗಾಯತ್ರೀಭಂದಸ್ಸು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ ಇದಂ ವಾಂ ಷಳ್ಳೈಂದ್ರಾಬಾರ್ಹಸ್ಪತ್ಯಂ ಗಾಯತ್ರಂ
 > ಎಂದು ಹೇಳಿರುವುದು. ಸೂಕ್ತವಿನಿಯೋಗವು ಲೈಂಗಿಕವು.
-
-## ಸೂಕ್ತ ೪೯ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೪೯
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೮೯ ॥
@@ -19086,6 +19108,8 @@ and be exhilarated in his abode.
 ಪುಷ್ಯ ನಕ್ಷತ್ರದ ದೇವತೆ (ತೈ. ಸಂ ೪-೪-೧೦-೧) ; ಪುರಾಣಾದಿಗಳಲ್ಲಿ ಬೃಹಸ್ಪತಿಯನ್ನು ವಾಚಸ್ಪತಿಯೆಂದೂ
 ಬೃಹಸ್ಪತಿ ಗ್ರಹಾಭಿಮಾನಿದೇವತೆಯೆಂದೂ ವರ್ಣಿಸಿದೆ.
 
+## ಸೂಕ್ತ ೫೦ (ಮಂಡಲ ೪)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಯಸ್ತಸ್ತಂಭೇತ್ಯೇಕಾದಶರ್ಚಂ ಪಂಚಮಂ ಸೂಕ್ತಂ ವಾಮದೇವಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಂ ।
@@ -19106,8 +19130,6 @@ and be exhilarated in his abode.
 
 <!-- printed 501 -->
 *[ಅ. ೩. ಅ. ೭. ವ. ೨೬. ] ಋಗ್ವೇದಸಂಹಿತಾ 501]*
-
-## ಸೂಕ್ತ ೫೦ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೫೦
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೦ ॥
@@ -20104,6 +20126,8 @@ pleasent or sacred voices. ಈ ಶಬ್ದಗಳು ಋ. ಸಂ. ೧-೮-೮ : 
 <!-- printed 529 -->
 *[ಅ. ೩. ಅ. ೮. ವ. ೧. ] ಋಗ್ವೇದಸಂಹಿತಾ 529]*
 
+## ಸೂಕ್ತ ೫೧ (ಮಂಡಲ ೪)
+
 ಇವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -20119,8 +20143,6 @@ pleasent or sacred voices. ಈ ಶಬ್ದಗಳು ಋ. ಸಂ. ೧-೮-೮ : 
 > ಪಠನಕಾಲದಲ್ಲಿ ಉಷಸ್ಯಕ್ರತುಸಂಬಂಧವಾದ ತ್ರಿಷ್ಟುಪ್‌ಛಂದಸ್ಸಿನ ಮಂತ್ರಗಳಿಗಾಗಿಯೂ ಆಶ್ವಿನಶಸ್ತ್ರಮಂತ್ರ ಪಠನ
 > ಕ್ಕಾಗಿಯೂ ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ಉಷೋ ವಾಜೇನೇದಮು
 > ತ್ಯತ್ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೪-೧೪) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೫೧ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೫೧
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೧ ॥
@@ -20715,6 +20737,8 @@ Daughters of heaven, resplendent Dawns, I address you (as) the announcer of the 
 <!-- printed 545 -->
 *[ಅ. ೩. ಅ. ೮. ವ. ೩.] ಋಗ್ವೇದಸಂಹಿತಾ 545]*
 
+## ಸೂಕ್ತ ೫೨ (ಮಂಡಲ ೪)
+
 ಇವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -20728,8 +20752,6 @@ Daughters of heaven, resplendent Dawns, I address you (as) the announcer of the 
 > ಕಾಲದಲ್ಲಿ ಉಷಸ್ಯಕ್ರತುಸಂಬಂಧವಾದ ಗಾಯತ್ರೀ ಛಂದಸ್ಸಿನ ಋಕ್ಕುಗಳಿಗಾಗಿಯೂ ಅಶ್ವಿನಶಸ್ತ್ರಮಂತ್ರಗಳಿಗಾಗಿಯೂ
 > ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನ ಶ್ರೌತಸೂತ್ರದ—ಆಥೋಷಸ್ಯಃ ಪ್ರತಿ ಷ್ಯಾ ಸೂನರೀ
 > ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೪-೧೪) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೫೨ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೫೨
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೨ ॥
@@ -21022,6 +21044,9 @@ and beloved firmament with pure lustre.
 ಆ ದ್ಯಾಂ ತನೋಷಿ ಎಂಬ ಈ ಋಕ್ಕನ್ನು ದೇವತೆಗಳನ್ನುದ್ದೇಶಿಸಿ ಮಾಡುವ ಹವಿಸ್ಸಿನ ಹೋಮದಲ್ಲಿ
 ಉಷೋದೇವತೆಗೆ ಪುರೋನುವಾಕ್ಯಾಮಂತ್ರವನ್ನಾಗಿ ಪಠಿಸಬೇಕೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ ಆ ದ್ಯಾಂ
 ತನೋಷಿ ರಶ್ಮಿಭಿರಃವಹಂತೀ ಪೋಷ್ಯಾ ವಾರ್ಯಾಣಿ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೬-೧೪) ವಿವೃತವಾಗಿರುವುದು.
+
+## ಸೂಕ್ತ ೫೩ (ಮಂಡಲ ೪)
+
 ಐವತ್ತಮೂರನೆಯ ಸೂಕ್ತವು.
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -21039,8 +21064,6 @@ and beloved firmament with pure lustre.
 
 <!-- printed 553 -->
 *[ಅ. ೩. ಅ. ೮. ವ. ೪. ] ಋಗ್ವೇದಸಂಹಿತಾ 553]*
-
-## ಸೂಕ್ತ ೫೩ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ-೫೩
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೩ ॥
@@ -21693,6 +21716,8 @@ May the divine Savitri approach along with the Ritus, prosper our dwelling, and 
 ವಿಶೇಷಗುಣಗಳನ್ನು ಸೂಚಿಸುವುದಾಗಿದೆ. ಇಂತಹ ಸಂದರ್ಭಗಳಲ್ಲಿ ಜಗತ್ತಿಗೆ ಚೈತನ್ಯದಾಯೀ ಎಂಬ ಅರ್ಥವನ್ನು
 ಕೊಡುವುದು ಎಂಬುದಕ್ಕಿಂತಲೂ, ಜಗದುತ್ಪಾದಕಸಾಮರ್ಥ್ಯವುಳ್ಳವನು ಎಂದು ಹೇಳುವುದೇ ಉಚಿತವಾಗಿರುತ್ತದೆ.
 
+## ಸೂಕ್ತ ೫೪ (ಮಂಡಲ ೪)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಅಭೂದ್ದೇವ ಇತಿ ಷಡೃಚಂ ನವಮಂ ಸೂಕ್ತಂ ವಾಮದೇವಸ್ಯಾರ್ಷಂ ಸಾವಿತ್ರಂ । ಅಂತ್ಯಾ
@@ -21714,8 +21739,6 @@ May the divine Savitri approach along with the Ritus, prosper our dwelling, and 
 
 <!-- printed 571 -->
 *[ಅ. ೩. ಅ. ೮. ವ. ೫. ] ಋಗ್ವೇದಸಂಹಿತಾ 571]*
-
-## ಸೂಕ್ತ ೫೪ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೫೪
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೪ ॥
@@ -22023,6 +22046,8 @@ Savitri, pour out the auspicious Soma, day by day, thrice a day.
 <!-- printed 579 -->
 *[ಅ. ೩. ಆ. ೮. ವ. ೬. ]		ಋಗ್ವೇದಸಂಹಿತಾ		579]*
 
+## ಸೂಕ್ತ ೫೫ (ಮಂಡಲ ೪)
+
 ಇವತ್ತೈದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -22035,8 +22060,6 @@ Savitri, pour out the auspicious Soma, day by day, thrice a day.
 > ಈ ಸೂಕ್ತದ ೮, ೯, ೧೦ ನೆಯ ಋಕ್ಕುಗಳು ಗಾಯತ್ರೀಛಂದಸ್ಕವು. ಉಳಿದ ಋಕ್ಕುಗಳು ತ್ರಿಷ್ಟುಪ್‌ಛಂದಸ್ಕವು.
 > ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ—ಕೋ ವಾ ದಶ ವೈಶ್ವದೇವಂ ತ್ರಿಗಾಯತ್ರ್ಯಂತ್ರಂ ತು ಎಂದು ಹೇಳಿರುವುದು.
 > ವಿನಿಯೋಗವು ಲೈಂಗಿಕವು.
-
-## ಸೂಕ್ತ ೫೫ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೫೫
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೫ ॥
@@ -23152,6 +23175,8 @@ May Savitri, Bhaga, Varuna, Mitra, Aryaman, Indra, come to us with the wealth (t
 ವನ್ನು ವರ್ಣಿಸುತ್ತಾ, ಈ ರೀತಿ ತಿಳಿಸಿದೆ.
 “ಸೃಷ್ಟಿಯ ಆದಿಯಲ್ಲಿ ಸತ್ತಾಗಲಿ, ಅಸತ್ತಾಗಲಿ ಇರಲಿಲ್ಲ. ಅಂತರಿಕ್ಷವಾಗಲಿ, ದ್ಯುಲೋಕವಾಗಲಿ, ಯಾವುದೂ ಇರಲಿಲ್ಲ.” ಇದೇ ಭಾವವನ್ನೇ ತೈತ್ತಿರೀಯಬ್ರಾಹ್ಮಣದಲ್ಲೂ ವಿವರಿಸುತ್ತಾ ; “ಇದಂ ವೈ ಅಗ್ರೇ ನೈವ ಕಿಂಚನಾಸೀತ್ । ನ ದ್ಯೌರಾಸೀತ್ । ನ ಪೃಥಿವೀ !..........ಸ್ಯಾಂ ಇತಿ ” ಆರಂಭದಲ್ಲಿ ದ್ಯುಲೋಕ ವಾಗಲಿ, ಪೃಥ್ವಿಯಾಗಲಿ ಇರಲಿಲ್ಲ, ಅಂತರಿಕ್ಷವೂ ಇರಲಿಲ್ಲ. ಅಭಾವವೇ ವ್ಯಾಪ್ತವಾಗಿದ್ದು, ‘ನಾನು ಭಾವರೂಪದಲ್ಲಿ ಪರಿಣಮಿಸಬೇಕು’ ಎಂದು ಇಚ್ಛಿಸಿತು ಎಂದಿದೆ (ತೈ. ಬ್ರಾ. ೨-೨-೯-೧).
 
+## ಸೂಕ್ತ ೫೬ (ಮಂಡಲ ೪)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಮಹೀ ದ್ಯಾವಾಪೃಥಿವೀ ಇತಿ ಸಪ್ತರ್ಚಮೇಕಾದಶಂ ಸೂಕ್ತಂ ವಾಮದೇವಸ್ಯಾರ್ಷಂ
@@ -23170,8 +23195,6 @@ May Savitri, Bhaga, Varuna, Mitra, Aryaman, Indra, come to us with the wealth (t
 
 <!-- printed 613 -->
 *[ಅ. ೩. ಅ. ೮. ವ. ೮. ] ಋಗ್ವೇದಸಂಹಿತಾ 613]*
-
-## ಸೂಕ್ತ ೫೬ (ಮಂಡಲ ೪)
 
 > ಸೂಕ್ತ—೫೬
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೬ ॥
@@ -23505,6 +23528,9 @@ by your own power, and ever bear away the offering.
 
 Mighty (Heaven and Earth), you fulfil the desires of your friend :
 distributing food and giving sustenance, you have sat down at the sacrifice.
+
+## ಸೂಕ್ತ ೫೭ (ಮಂಡಲ ೪)
+
 ಐವತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -23541,8 +23567,6 @@ distributing food and giving sustenance, you have sat down at the sacrifice.
 ಅತಿರಿಕ್ತೋಕ್ಷ್ಯವೆಂಬ ಮಂತ್ರಗಳಲ್ಲಿ ಈ ಸೂಕ್ತದ ಮೊದಲನೆಯ ಋಕ್ಕಾದ ಕ್ಷೇತ್ರಸ್ಯ ಪತಿನಾ ವಯಂ ಎಂಬ
 ಋಕ್ಕನ್ನು ಪರಿಧಾನೀಯಾ ಮಂತ್ರವನ್ನಾಗಿ (ಕೊನೆಯ ಮಂತ್ರವನ್ನಾಗಿ) ಪಠಿಸಬೇಕೆಂದು ಆಶ್ವಲಾಯನಶೌತ
 ಸೂತ್ರದ—ಕ್ಷೇತ್ರಸ್ಯ ಪತಿನಾ ವಯಮಿತಿ ಪರಿಧಾನೀಯಾ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೯-೧೧) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೫೭ (ಮಂಡಲ ೪)
 
 ಸೂಕ್ತ—೫೭
 ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೭ ॥
@@ -24298,6 +24322,9 @@ showers happily : grant Shuna and Shira, prosperity to us.
 ಈ ಋಕ್ಕಿನ ವಿನಿಯೋಗವನ್ನು ಈ ಸೂಕ್ತದ ನಾಲ್ಕನೆಯ ಋಕ್ಕಿನ ವಿಶೇಷವಿಷಯಗಳಲ್ಲಿಯೇ
 ಹೇಳಲಾಗಿದೆ.
 *[stray line as supplied: This image contains no text. It is a decorative symbol or ornament consisting of three stylized floral-like shapes connected by curved lines, resembling an infinity sign (∞).]*
+
+## ಸೂಕ್ತ ೫೮ (ಮಂಡಲ ೪)
+
 ಇವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -24318,8 +24345,6 @@ showers happily : grant Shuna and Shira, prosperity to us.
 <!-- printed 644 -->
 > ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೪. ಆ. ೫. ಸೂ. ೫೮.
 > ಸೂಕ್ತ—ಖಿಲ
-
-## ಸೂಕ್ತ ೫೮ (ಮಂಡಲ ೪)
 
 > ಮಂಡಲ—೪ ॥ ಅನುವಾಕ—೫ ॥ ಸೂಕ್ತ—೫೮ ॥
 > ಅಷ್ಟಕ—೩ ॥ ಅಧ್ಯಾಯ—೮ ॥ ವರ್ಗ—೧೦, ೧೧ ॥
@@ -27193,6 +27218,10 @@ The whole world, (Agni), finds an asylum in your effulgence, whether it be in th
 *[stray line as supplied: മറ്റു ചിലർ.]*
 *[॥ ಸಾರ್ಙ್ಗಭಾಷ್ಯ ॥]*
 
+## ಮಂಡಲ ೫
+
+## ಸೂಕ್ತ ೧ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಆತ್ರೇಯೇ ಪಂಚಮೇ ಮಂಡಲೇ ಷಡನುವಾಕಾಃ । ತತ್ರ ಪ್ರಥಮೇಽನುವಾಕೇ ಚತುರ್ದಶ
@@ -27221,8 +27250,6 @@ The whole world, (Agni), finds an asylum in your effulgence, whether it be in th
 *[710 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೫. ಅ. ೧. ಸೂ. ೧.]*
 
 ## ಮಂಡಲ ೫
-
-## ಸೂಕ್ತ ೧ (ಮಂಡಲ ೫)
 
 > ಸೂಕ್ತ-೧
 
@@ -28100,6 +28127,8 @@ in the sky.
 ಪ್ರಶಂಸಿತವಾಗಿವೆ. ಇದು ವೃಶಜಾನನ ಮಹತ್ವವನ್ನು ತಿಳಿಸುವ ಸನ್ನಿವೇಶವಾಗಿದೆ. ಮೇಲೆ ಉದಾಹೃತವಾಗಿರುವ
 ಈ ಕಥೆಯನ್ನೇ ಸಾಯಣರು ಋ. ಸಂ. ೫-೨-೧ ನೇ ಮಂತ್ರದ ಭಾಷ್ಯದ ಸಂದರ್ಭದಲ್ಲಿ ತಿಳಿಸಿದ್ದಾರೆ.
 
+## ಸೂಕ್ತ ೨ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಕುಮಾರಂ ಮಾತೇತಿ ದ್ವಾದಶರ್ಚಂ ದ್ವಿತೀಯಂ ಸೂಕ್ತಂ । ಅತ್ರೇಃ ಪುತ್ರಃ ಕುಮಾರಃ
@@ -28117,8 +28146,6 @@ in the sky.
 ಛಂದಸ್ಕವು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ—ಕುಮಾರಂ ಕುಮಾರೋ ವೃಶೋ ವಾ ಜಾನ ಉಭೌ ನಾ ಶಕ್ವರ್ಯಂತಂ
 > ಕಂ ವೀತ್ಯ ಚೋಸ್ತು ವೃಶ ಏವ ಎಂದು ಹೇಳಿರುವುದು. ಪ್ರಾತರನುವಾಕ ಮತ್ತು ಆಶ್ವಿನಶಸ್ತ್ರಮಂತ್ರ ಪಠನಕ್ಕಾಗಿ
 ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು ಹಿಂದಿನ ಸೂಕ್ತದ ವಿನಿಯೋಗದಲ್ಲಿಯೇ ಹೇಳಲಾಗಿದೆ.
-
-## ಸೂಕ್ತ ೨ (ಮಂಡಲ ೫)
 
 ಸೂಕ್ತ—೨
 ಮಂಡಲ—೫ ॥ ಅನುವಾಕ—೧ ॥ ಸೂಕ್ತ—೨ ॥
@@ -29392,6 +29419,8 @@ sacrifice; that he will bestow happiness on the man who offers oblations.
 ಮೂರನೆಯ ಸೂಕ್ತವು
 -0C, 30-
 
+## ಸೂಕ್ತ ೩ (ಮಂಡಲ ೫)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ತ್ವಮಗ್ನೇ ವರುಣ ಇತಿ ದ್ವಾದಶರ್ಚಂ ತೃತೀಯಂ ಸೂಕ್ತಮಾತ್ರೇಯಸ್ಯ ವಸುಶ್ರುತಸ್ಯಾರ્ષಂ
@@ -29402,8 +29431,6 @@ sacrifice; that he will bestow happiness on the man who offers oblations.
 ಋಷಿಯು, ಅಗ್ನಿಯು ದೇವತೆಯು; ತ್ರಿಷ್ಟುಪ್ ಛಂದಸ್ಸು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ ತ್ವಮಗ್ನೇ ವಸುಶ್ರುತಃ ಎಂದು
 ಹೇಳಿರುವುದು. ಪ್ರಾತರನುವಾಕ ಮತ್ತು ಅಶ್ವಿನಶಸ್ತ್ರಮಂತ್ರಪಠನಕ್ಕಾಗಿ ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು
 ಅಬೋಧ್ಯಗ್ನಿಃ ಎಂಬ ಸೂಕ್ತದ (ಈ ಮಂಡಲದ ಮೊದಲನೆಯ ಸೂಕ್ತದ) ವಿನಿಯೋಗದಲ್ಲಿಯೇ ಹೇಳಿರುವುದು.
-
-## ಸೂಕ್ತ ೩ (ಮಂಡಲ ೫)
 
 ಸೂಕ್ತ-೩
 ಮಂಡಲ—೫ ॥ ಅನುವಾಕ—೧ ॥ ಸೂಕ್ತ—೩ ॥
@@ -30163,6 +30190,9 @@ the malevolent.
 ಉಪಸಂಹಾರರೂಪವಾದ ಈ ಕೊನೆಯ ಋಕ್ಕಿನಲ್ಲಿ ಋಷಿಯು ಅಗ್ನಿಯನ್ನು ಸ್ತುತಿಸುತ್ತಾ ಕಾರಣಾಂತರ
 ದಿಂದ ಅಥವಾ ಅಜ್ಞಾನದಿಂದ ಅಗ್ನಿಯ ವಿಷಯದಲ್ಲಿ ಪಾಪವನ್ನು ಆಚರಿಸಿದ್ದರೆ ಅದೆಲ್ಲವನ್ನೂ ಕ್ಷಮಿಸಿ, ಶತ್ರುವಿನ
 ವಶವಾಗದಂತೆ ರಕ್ಷಿಸಬೇಕೆಂದು ಅಗ್ನಿಯನ್ನು ಪ್ರಾರ್ಥಿಸಿದಾನೆ.
+
+## ಸೂಕ್ತ ೪ (ಮಂಡಲ ೫)
+
 ನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -30174,8 +30204,6 @@ the malevolent.
 > ಅಗ್ನಿಯು ದೇವತೆಯು; ತ್ರಿಷ್ಟುಪ್‌ಛಂದಸ್ಸು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ ತ್ವಾಮಗ್ನ ಏಕಾದಶ ಎಂದು ಹೇಳಿರುವುದು.
 > ಪ್ರಾತರನುವಾಕ ಮತ್ತು ಆಶ್ವಿನಶಸ್ತ್ರಮಂತ್ರಪಠನಕ್ಕಾಗಿ ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು ಈ ಮಂಡಲದ
 > ಅಬೋಧ್ಯಗ್ನಿಃ ಎಂಬ ಮೊದಲನೆಯ ಸೂಕ್ತದ ವಿನಿಯೋಗದಲ್ಲಿಯೇ ಹೇಳಲಾಗಿದೆ.
-
-## ಸೂಕ್ತ ೪ (ಮಂಡಲ ೫)
 
 > ಸೂಕ್ತ-೪
 > ಮಂಡಲ—೫ ॥ ಅನುವಾಕ—೧ ॥ ಸೂಕ್ತ—೪ ॥
@@ -31276,6 +31304,9 @@ be, thither convey the oblations.
 The oblation is offered with reverence to Agni, to Varuna; with
 reverencc to Indra, to the Maruts; with reverence to the gods.
 *[stray line as supplied: -~v~o~v~]*
+
+## ಸೂಕ್ತ ೬ (ಮಂಡಲ ೫)
+
 ಆರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -31300,8 +31331,6 @@ reverencc to Indra, to the Maruts; with reverence to the gods.
 ಋಕ್ಕುಗಳನ್ನು ಅನುರೂಪ ತೃಚ (ಮೂರು ಋಕ್ಕುಗಳು) ವನ್ನಾಗಿ ಪಠಿಸಬೇಕೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—
 ಅಗ್ನಿಂ ತಂ ಮನ್ಯೇ ಯೋ ವಸುರಾಗ್ನೇ ಸ್ಫೂರಂ ರಯಿಂ ಭರ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೭-೮) ವಿವೃತ
 ವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೬ (ಮಂಡಲ ೫)
 
 ಸೂಕ್ತ-೬
 ಮಂಡಲ—೫ ॥ ಅನುವಾಕ—೧ ॥ ಸೂಕ್ತ—೬ ॥
@@ -31785,6 +31814,9 @@ rites : bring, Agni, food to your adorers.
 
 Thus have they repaired to Agni with praises and with sacrifice successively, and have established (the manner of his worship); and he has given us male descendants, and wealth of fleet horses: bring, Agni food to your adorers.
 *[stray line as supplied: ~w+w~]*
+
+## ಸೂಕ್ತ ೭ (ಮಂಡಲ ೫)
+
 ವಿಳಸೆಯು ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -31804,8 +31836,6 @@ Thus have they repaired to Agni with praises and with sacrifice successively, an
 ಮಂತ್ರಪಠನಕಾಲದಲ್ಲಿ ಆಗ್ನೇಯಕ್ರತುಸಂಬಂಧವಾದ ಅನುಷ್ಟುಪ್ ಛಂದಸ್ಸಿನ ಋಕ್ಕುಗಳಿಗಾಗಿ ಈ ಸೂಕ್ತದ ಕೊನೆಯ
 ಋಕ್ಕನ್ನು ಬಿಟ್ಟು ಉಳಿದ ಋಕ್ಕುಗಳ ವಿನಿಯೋಗವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನಶೌತಸೂತ್ರದ—ಸಖಾಯಃ ಸಂ
 ವಸ್ತ್ವಾಮಗ್ನೇ ಹವಿಷ್ಮಂತ ಇತಿ ಸೂಕ್ತೇ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೪-೧೩) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೭ (ಮಂಡಲ ೫)
 
 ಸೂಕ್ತ-೨
 ಮಂಡಲ—೫ ॥ ಅನುವಾಕ—೧ ॥ ಸೂಕ್ತ—೭ ॥
@@ -32255,6 +32285,9 @@ To you, Agni, the accepter of the oblation, the upholder (of all), there is plea
 *English Translation.*
 
 May the sage who is in this manner the offerer of exclusive praise (Agni, to you), accept the cattle which are to be given to you; and there- upon may Atri overcome irreligious Dasyus ; may Isha (hostile) men.
+
+## ಸೂಕ್ತ ೮ (ಮಂಡಲ ೫)
+
 ಎಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -32270,8 +32303,6 @@ May the sage who is in this manner the offerer of exclusive praise (Agni, to you
 ಪ್ರಾತರನುವಾಕಮಂತ್ರಪಠನಕಾಲದಲ್ಲಿ ಆಗ್ನಿಯಕ್ರತುಸಂಬಂಧವಾದ ಜಗತೀಛಂದಸ್ಸಿನ ಋಕ್ಕುಗಳಿಗಾಗಿಯೂ,
 ಆಶ್ವಿನಶಸ್ತ್ರಮಂತ್ರಗಳಿಗಾಗಿಯೂ ಈ ಸೂಕ್ತದ ವಿನಿಯೋಗವಿರುವುದೆಂದು ಆಶ್ವಲಾಯನರೌತಸೂತ್ರದ—ಜನಸ್ಯ
 ಗೋಪಾಸ್ತ್ವಾಮಗ್ನ ಋತಾಯವಃ ಎಂಬ ಸೂತ್ರದಿಂದ (ಆ. ೪-೧೩) ವಿವೃತವಾಗಿರುವುದು.
-
-## ಸೂಕ್ತ ೮ (ಮಂಡಲ ೫)
 
 ಸೂಕ್ತ—೮
 ಮಂಡಲ—೫ ॥ ಅನುವಾಕ—೧ ॥ ಸೂಕ್ತ—೮ ॥

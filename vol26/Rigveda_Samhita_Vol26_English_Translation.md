@@ -549,6 +549,9 @@ The hundredth sūkta, beginning ⟦ಅಭೀ ನವಂತೇ⟧ — p. 885
 
 ### Printed p. 1
 
+
+## Maṇḍala 9
+
 **Ṛgveda-saṃhitā with Sāyaṇa's Commentary**
 
 **Part 26**

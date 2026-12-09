@@ -88,6 +88,9 @@
 <!-- printed 1 -->
 
 *[Devanagari letters in the next line of the supplied text are rewritten letter for letter as Kannada (by script).]*
+
+## ಮಂಡಲ ೬
+
 ಓಂ
 ॥ ಶ್ರೀಃ ॥
 ॥ ಶ್ರೀ ಗಣಾಧಿಪತಯೇ ನಮಃ ॥
@@ -119,6 +122,9 @@
 ಗಳನ್ನೂ ವಿಶದವಾಗಿಯೂ, ವಿಸ್ತಾರವಾಗಿಯೂ ವಿವರಿಸಿದ್ದೇವೆ. ಆದುದರಿಂದ ಈ ಅಧ್ಯಾಯದಲ್ಲಿ ಹಿಂದೆ ಹೇಳಿದ
 ವಿಷಯಗಳನ್ನು ಬಿಟ್ಟು ಹೊಸ ವಿಷಯಗಳನ್ನು ಮಾತ್ರ ವರ್ಣಿಸಲಾಗುವುದು. ಎಂದರೆ, ಋಕ್ಕುಗಳಿಗೆ ಪ್ರತಿಪದಾರ್ಥ
 ಭಾವಾರ್ಥಗಳನ್ನು ವಿವರಿಸಿ ಅವಶ್ಯಕವಾದ ಕಡೆಗಳಲ್ಲಿ ಮಾತ್ರ ವಿಶೇಷವಿಷಯಗಳನ್ನು ಸೇರಿಸಲಾಗುವುದು.
+
+## ಸೂಕ್ತ ೨೯ (ಮಂಡಲ ೬)
+
 ಇಪ್ಪತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -445,6 +451,9 @@ Thus may the mighty Indra be successfully invoked; he, the azure-
 chinned, the giver of wealth, whether by coming or nnt coming (to the
 sacrifice); and may he who is of unequalled strength destroy, as soon as
 manifested, many opposing (evil spirits) and (hostile) Dasyus.
+
+## ಸೂಕ್ತ ೩೦ (ಮಂಡಲ ೬)
+
 ಮೂವತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -728,6 +737,9 @@ XXI 2
 *English Translation.*
 
 You have set the obstructed waters free to flow in all directions : you have fractured the solid (barrier) of the cloud ; you are lord over the people of the world, making manifest together the sun, the sky, and the dawn.
+
+## ಸೂಕ್ತ ೩೧ (ಮಂಡಲ ೬)
+
 ಮೂವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -1003,6 +1015,9 @@ Leader of true heroes, possessor of infinite wealth, mount your
 formidable car for the arduous conflict : come to me, pursuer of a forward
 path, for my protection: do you, who are renowned, proclaim (our
 renown) amongst men.
+
+## ಸೂಕ್ತ ೩೨ (ಮಂಡಲ ೬)
+
 ಮೂವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -1245,6 +1260,9 @@ exceeding strength, and with young (mares) with numerous colts.
 *English Translation.*
 
 Endowed with natural force, possessed of (swift) horses, Indra, the overcomer of adversaries, (sets free) the waters at the southern (declination): you liberated the waters expanded daily to the insatiable goal whence there is no returning.
+
+## ಸೂಕ್ತ ೩೩ (ಮಂಡಲ ೬)
+
 ಮೂವತ್ತಮೂರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -1502,6 +1520,9 @@ Do you, Indra, now and at (all) other times be verily ours: be the
 bestower of happiness according to our condition : and in this manner,
 worshipping at dawn, and glorifying you, may we abide in the brilliant
 and unbounded felicity of you who are mighty.
+
+## ಸೂಕ್ತ ೩೪ (ಮಂಡಲ ೬)
+
 ಮೂವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -1758,6 +1779,9 @@ The mixed Soma juice has been prepared for Indra, (to be offered) on the day (of
 To this Indra has this earnest eulogy been addressed by the devout,
 in order that the all-pervading Indra may be our defender and exalter in
 the great conflict with (our) foes.
+
+## ಸೂಕ್ತ ೩೫ (ಮಂಡಲ ೬)
+
 ಮೂವತ್ತೈದನೆಯ ಸೂಕ್ತವು
 *[೧ ಸಾಯಣಭಾಷ್ಯಂ ೧]*
 
@@ -2024,6 +2048,8 @@ Direct him who is actually our adversary into a different (course): mighty Indra
 ಮೂವತ್ತನೆಯ ಸೂಕ್ತವು
 *[೧ ಸಾಯುಧಭಾಷ್ಯಂ ೧]*
 
+## ಸೂಕ್ತ ೩೬ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಸತ್ರಾ ಮದಾಸ ಇತಿ ಪಂಚರ್ಚಂ ತ್ರಯೋದಶಂ ಸೂಕ್ತಂ ನರಸ್ತ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಮೃಂದ್ರಂ ।
@@ -2282,6 +2308,8 @@ sovereign of all the world.
 Hear, Indra, (the praises) that may be heard (by you), who, are gratified by our adoration, and, like the sun, (prevail) over the ample riches of the enemy : endowed with strength, being glorified in every age rendered comprehensible by (sacrificial) food, be to us no other (than such as you have been.)
 ಮೂವತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 *[1 ಸಾಯಣಭಾಷ್ಯಂ 1]*
+
+## ಸೂಕ್ತ ೩೭ (ಮಂಡಲ ೬)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -2555,6 +2583,9 @@ Indra is the donor of substantial food: may the very illustrious
 Indra increase (in glory) through our praises: may Indra, the destroyer
 (of enemies), be the especial slayer of Vritra : may he, the animator, the
 quick-mover, grant us those (riches which we desire).
+
+## ಸೂಕ್ತ ೩೮ (ಮಂಡಲ ೬)
+
 ಮೂವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -2809,6 +2840,9 @@ to overcome (our foes), you who are greatly augmenting, mightly and free,
 for (the sake of) wealth, fame, and protection, and for the destruction of
 (our) enemies.
 *[stray line as supplied: ~௨௪-௧௬-~]*
+
+## ಸೂಕ್ತ ೩೯ (ಮಂಡಲ ೬)
+
 ಮೂವತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -3059,6 +3093,8 @@ pervaded many dawns with true lustre: the benefactor of men moves in
 Sovereign of old, when glorified, you bestow upon him who praises you, and to whom affluence is due, abundant food: grant to the worshipper water, plants, innocuous woods, cattle, horses, and men.
 ನಲವತ್ತನೆಯ ಸೂಕ್ತವು
 ೧ ಸಾಯನಾಭ್ಯಾಂ ।
+
+## ಸೂಕ್ತ ೪೦ (ಮಂಡಲ ೬)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -3326,6 +3362,8 @@ Whether, Indra, you abide in the distant heaven, in any other place, or in your 
 <!-- printed 86 -->
 *[86 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ಮಂ. ೬. ಅ. ೩. ಸೂ. ೪೧.]*
 
+## ಸೂಕ್ತ ೪೧ (ಮಂಡಲ ೬)
+
 ನಲವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -3579,6 +3617,9 @@ perfect all yours powers.
 
 We invoke you, Indra, come down : may the Soma be sufficient for (the satisfaction of) your person: exalt Shatakaratu with the libations, defend us in combats, and against the people.
 *[stray line as supplied: This image contains no text. It is a drawing of an atom.]*
+
+## ಸೂಕ್ತ ೪೨ (ಮಂಡಲ ೬)
+
 ಸಲವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -3776,6 +3817,9 @@ When, with the effused and flowing Soma juices, you come into his presence, the 
 Offer, priest, to him, and him (only) this libation of (sacrificial)
 food, and may he ever defend us against the malignity of every superable
 adversary.
+
+## ಸೂಕ್ತ ೪೩ (ಮಂಡಲ ೬)
+
 ನಲವತ್ತಮೂರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -3959,6 +4003,9 @@ This Soma, in the exhilaration of which you have liberated the cattle, firm (fas
 *English Translation.*
 
 This Soma, exhilarated (by drinking) of which (sacrificial) food you possess the might of Maghavan, is poured out, Indra, for you : drink.
+
+## ಸೂಕ್ತ ೪೪ (ಮಂಡಲ ೬)
+
 ನಲವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -5131,6 +5178,9 @@ This (Soma) has fixed heaven and earth: this has harnessed the seven-rayed chari
 *ವಿಶೇಷವಿಷಯಗಳು*
 
 ಈ ಸೂಕ್ತದ ಕೊನೆಯಲ್ಲಿ ಪಠಿಸಬೇಕಾದ ಪರಿಶಿಷ್ಟಮಂತ್ರಗಳನ್ನು ಈ ಮಂಡಲದ ಕೊನೆಯಲ್ಲಿ ಕೊಟ್ಟಿದೆ.
+
+## ಸೂಕ್ತ ೪೫ (ಮಂಡಲ ೬)
+
 ಸಲವತ್ತೈದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -6412,6 +6462,8 @@ Whom, therefore, we all, who are the profferers and bestowers of praise ever com
 *[stray line as supplied: ——————]*
 *[೬ ಸಾಯಣಭಾಷ್ಯಂ ೦]*
 
+## ಸೂಕ್ತ ೪೬ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ತ್ವಾಮಿದ್ದೀತಿ ಚತುರ್ದಶರ್ಚಂ ತೃತೀಯಂ ಸೂಕ್ತಂ ಬೃಹಸ್ಪತಿಪುತ್ರಸ್ಯ ಶಂಯೋರಾರ್ಷಮೈಂದ್ರಂ।
@@ -7079,6 +7131,9 @@ through the difficult path (of the firmament).
 Rushing rapidly like rivers in their downward course, and although
 neighing loudly through terror, they yet, tight-girthed, return repeatedly
 (to the conflict) for cattle, like birds darting on their prey.
+
+## ಸೂಕ್ತ ೪೭ (ಮಂಡಲ ೬)
+
 ನಲವತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -8885,6 +8940,8 @@ Recover these our cattle, Indra ; bring them back : the drum sounds repeatedly a
 ಆರನೆಯ ಮಂಡಲದ ನಲವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಾಯಣಭಾಷ್ಪಂ ॥]*
 
+## ಸೂಕ್ತ ೪೮ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಅಥಾಷ್ಟಮಾಧ್ಯಾಯ ಆರಭ್ಯತೇ । ಷಷ್ಠಮಂಡಲಸ್ಯ ಚತುರ್ಥೇಽನುವಾಕೇ ಚತ್ವಾರಿ ಸೂಕ್ತಾನಿ
@@ -9977,6 +10034,9 @@ adorable, foe-destroying strength, most excellent foe-destroying strength.
 Once, indeed, was the heaven generated ; once was the earth born ;
 once was the milk of Prisni drawn : other than that was not similarly
 generated.
+
+## ಸೂಕ್ತ ೪೯ (ಮಂಡಲ ೬)
+
 ನಲವತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -10782,6 +10842,9 @@ dependants, many male offspring, (wealth) the giver of efficiency to the
 solemn rite. and a dwelling free from decay. wherewith we may overcome
 malevolent man and unrighteous (spirits), and afford support to those
 people who are devoted to the gods.
+
+## ಸೂಕ್ತ ೫೦ (ಮಂಡಲ ೬)
+
 ಇವತ್ತನೆಯ ಸೂಕ್ತವು
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -11515,6 +11578,9 @@ been glorified by (ancient) sages, preserve us.
 *English Translation.*
 
 Thus do my sons, of the race of Bharadwaja, worship the gods with sacred rites and holy hymns ; and so. adorable (deities), may you, who are worshipped and glorified, the givers of dwellings, the invincible, universal gods, ever be adored, (together with your) wives.
+
+## ಸೂಕ್ತ ೫೧ (ಮಂಡಲ ೬)
+
 ಇವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -12277,6 +12343,8 @@ from evil, and by which (a man) avoids adversaries and acquires wealth.
 
 <!-- printed 315 -->
 *[ಅ. ೪. ಅ. ೮. ವ. ೧೪. ] ಋಗ್ವೇದಸಂಹಿತಾ 315]*
+
+## ಸೂಕ್ತ ೫೨ (ಮಂಡಲ ೬)
 
 ಐವತ್ತೈದನೆಯ ಸೂಕ್ತವು
 
@@ -13083,6 +13151,8 @@ When the sacred grass is strewn ; when the fire is kindled, and when I worship (
 <!-- printed 335 -->
 *[ಆ. ೪. ಅ ೮. ವ. ೧೭. ] ಋಗ್ವೇದಸಂಹಿತಾ 335]*
 
+## ಸೂಕ್ತ ೫೩ (ಮಂಡಲ ೬)
+
 ಇವತ್ತಮೂರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -13483,6 +13553,9 @@ Resplendent Pushan, we ask of you the service of that your weapon, which is the 
 
 Make our pious worship productive of cows, of houses, of food, of
 dependants, for our enjoyment.
+
+## ಸೂಕ್ತ ೫೪ (ಮಂಡಲ ೬)
+
 ಐವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -13893,6 +13966,9 @@ May we never suffer detriment when engaged, Pushan, in your worship : we are at 
 *English Translation.*
 
 May Pushan put forth his right hand (to restrain our cattle) from going astray : may he bring again to us that which has been lost.
+
+## ಸೂಕ್ತ ೫೫ (ಮಂಡಲ ೬)
+
 ಇವತ್ತೈದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -14150,6 +14226,9 @@ his sister hear us ; may the brother of Indra be our friend.
 
 May the harnessed goats, drawing the deity in his car bring hither
 Pushan, the benefactor of man.
+
+## ಸೂಕ್ತ ೫೬ (ಮಂಡಲ ೬)
+
 ಐವತ್ತಾರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -14412,6 +14491,8 @@ We deserve of you well-being, remote from evil, approximate to wealth, both for 
 ಇವತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 *[॥ ಶಾಯಣಭಾಷ್ಯಂ ॥]*
 
+## ಸೂಕ್ತ ೫೭ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಇಂದ್ರಾ ನು ಪೂಷಣೇತಿ ಷಡೃಚಮಷ್ಟಮಂ ಸೂಕ್ತಂ ಭರದ್ವಾಜಸ್ಯಾರ್ಷಂ ಗಾಯತ್ರಮೈಂದ್ರಾಪೌಷ್ಣಂ । ಅನುಕ್ರಾಂತಂ ಚ । ಇಂದ್ರಾ ನ್ವೈಂದ್ರಂ ಚೇತಿ ॥ ಗತೋ ವಿನಿಯೋಗಃ ॥
@@ -14643,6 +14724,9 @@ to the branches of a tree.
 
 We draw to us, for our great welfare, Pushan and Indra, as a
 charioteer (pulls tight) his reins.
+
+## ಸೂಕ್ತ ೫೮ (ಮಂಡಲ ೬)
+
 ಇವತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -14918,6 +15002,9 @@ vigorous, well-moving, propitiated by (that which is) willingly offered.
 ಸೂಕ್ತದ ಏಳನೆಯ ಋಕ್ಕಿನಿಂದ ಮುಂದಿನ ನಾಲ್ಕು ಋಕ್ಕುಗಳು ಅನುಷ್ಟುಪ್ ಛಂದಸ್ಕವು. ಉಳಿದ ಆರು ಋಕ್ಕುಗಳು
 ಬೃಹತೀಛಂದಸ್ಕವು. ಅನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ—ಪ್ರ ನು ದಶೈಂದ್ರಾಗ್ನಂತು ಬಾರ್ಹತಂ ಚತುರನುಷ್ಟುಬಂತಂ
 ಎಂದು ಹೇಳಿರುವುದು. ವಿನಿಯೋಗವನ್ನು ಹಿಂದೆಯೇ ಹೇಳಲಾಗಿದೆ.
+
+## ಸೂಕ್ತ ೫೯ (ಮಂಡಲ ೬)
+
 ಸೂಕ್ತ-೫೯
 ಮಂಡಲ - ೬ ॥ ಅನುವಾಕ-೫ ॥ ಸೂಕ್ತ-೫೯ ॥
 ಅಷ್ಟಕ-೪ ॥ ಅಧ್ಯಾಯ-೮ ॥ ವರ್ಗ-೨೫, ೨೬ ॥
@@ -15377,6 +15464,8 @@ our invocation (accompanied) by praises and by all adorations, come
 hither to drink of this Soma libation.
 ಅರವತ್ತನೆಯ ಸೂಕ್ತವು
 *[I ಸಾಯಣಭಾಷ್ಯಂ I]*
+
+## ಸೂಕ್ತ ೬೦ (ಮಂಡಲ ೬)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -16069,6 +16158,8 @@ beverage.
 ಅರವತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 *[೧ ಸಾಯಣಭಾಷ್ಯಂ ೪]*
 
+## ಸೂಕ್ತ ೬೧ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಇಯಮದದಾದಿತಿ ಚತುರ್ದಶರ್ಚಂ ದ್ವಾದಶಂ ಸೂಕ್ತಂ ಭರದ್ವಾಜಸ್ಯಾರ್ಷಂ ಸರಸ್ವತೀದೇವತಾಕಂ । ಆದಿತಸ್ತಿಸ್ರೋ ಜಗತ್ಯಪ್ರಯೋದಶ್ಯಪಿ ಜಗತೀ ಚತುರ್ದಶೀ ತ್ರಿಷ್ಟುಪ್ ಶಿಷ್ಟಾ
@@ -16745,6 +16836,9 @@ unacceptable to you.
 (ಕರ್ನಾಟಕ ಭಾಷಾರ್ಥಾನುವಾದ ವಿವರಣೆ ಸಹಿತವಾಗಿ)
 ॥ ಪಂಚಮಾಷ್ಟಕೇ ಪ್ರಥಮೋಽಧ್ಯಾಯಃ ॥
 ಐದನೆಯ ಅಷ್ಟಕದಲ್ಲಿ ಒಂದನೆಯ ಅಧ್ಯಾಯವು
+
+## ಸೂಕ್ತ ೬೨ (ಮಂಡಲ ೬)
+
 ಆರನೆಯ ಮಂಡಲದ ಅರವತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -17290,6 +17384,9 @@ Come with your shining and well-guided chariot, (fitted) with excellent wheels, 
 *English Translation.*
 
 Come down, whether with the most excellent, or middling, or inferior Niyut steeds; set open the doors of the fast-shut stall of the cattle : be bountiful to him who praises you.
+
+## ಸೂಕ್ತ ೬೩ (ಮಂಡಲ ೬)
+
 ಅರವತ್ತಮೂರನೆಯ ಸೂಕ್ತವು
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -17837,6 +17934,8 @@ by you.
 ಅರವತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಾಯುಜಭಾಷ್ಯಂ ॥]*
 
+## ಸೂಕ್ತ ೬೪ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಉದು ಶ್ರಿಯ ಇತಿ ಷಡೃಚಂ ತೃತೀಯಂ ಸೂಕ್ತಂ ಭರದ್ವಾಜಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಮುಷೋದೇವತಾಕಂ । ಅನುಕ್ರಮ್ಯತೇ ಚ । ಉದು ಶ್ರಿಯೇ ಷಳುಷಸ್ಯಂ ತ್ವಿತಿ ॥ ಪ್ರಾತರನುವಾಕ ಉಷಸ್ಯೇ
@@ -18134,6 +18233,9 @@ At your dawning, divine Ushas, the birds spring up from their nests,
 and men who have to gain their sustenance (arise) : you divine Ushas,
 bring ample wealth to the mortal who is near you, the offerer of the
 oblation.
+
+## ಸೂಕ್ತ ೬೫ (ಮಂಡಲ ೬)
+
 ಅರನತ್ತೈದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -18423,6 +18525,9 @@ Daughter of hevan, dawn upon us, as upon those of old : possessor
 of riches (dawn) upon the worshipper, as (you have done upon) Bharadwaja :
 grant to him who glcrifes you, wealth with male decendants : give to us
 food that may be distributed to many.
+
+## ಸೂಕ್ತ ೬೬ (ಮಂಡಲ ೬)
+
 ಅರವತ್ತಾರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -18970,6 +19075,9 @@ I worship with oblations that exalted company of the Maruts,
 the progeny of Rudra, armed with shining lances: the pure and earnest
 praises of the devout (adorer) are emulous in the invigoration (of the
 Muruts), as the clouds (vie in the emission of the rain).
+
+## ಸೂಕ್ತ ೬೭ (ಮಂಡಲ ೬)
+
 ಅರವತ್ತೇಳನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -19537,6 +19645,8 @@ and resolution, and is the showerer (of benefits)
 ಅರನತ್ತೆಂಟನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಾಯುಣಭಾಷ್ಯಂ ।]*
 
+## ಸೂಕ್ತ ೬೮ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಶ್ರುಷ್ಟಿ ವಾಮಿತ್ಯೇಕಾದಶರ್ಚಂ ಸಪ್ತಮಂ ಸೂಕ್ತಂ ಭರದ್ವಾಜಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಮೈಂದ್ರಾವರುಣಂ । ತಥಾ ಚಾನುಕ್ರಮ್ಯತೇ । ಶ್ರುಷ್ಟಿ ವಾಮೈಂದ್ರಾವರುಣಮುಪಾಂತ್ಯೇ ಜಗತ್ಯಾವಿತಿ । ಪ್ರ
@@ -20069,6 +20179,8 @@ us: sitting on the sacred grass, be exhilarated (by the draught).
 <!-- printed 511 -->
 *[ಆ. ೫. ಆ. ೧. ವ. ೧೩ ]		ಪುಗ್ವೇದಸಂಹಿತಾ		511]*
 
+## ಸೂಕ್ತ ೬೯ (ಮಂಡಲ ೬)
+
 ಆನವತ್ತೊಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -20475,6 +20587,9 @@ prayers, my invocation.
 *English Translation.*
 
 You have both (ever) been victorious : never have been conquered ; neither of you two has been vanquished : with whomsoever you have contended you have thrice conquered thousands.
+
+## ಸೂಕ್ತ ೭೦ (ಮಂಡಲ ೬)
+
 ಎಪ್ಪತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -20805,6 +20920,9 @@ May father Heaven, may mother Earth, who are all knowing, and
 doers of good deeds, grant us sustenance ; may Heaven and Earth mutually
 co-operating and promoting the happiness of all, bestow upon us posterity,
 food and riches.
+
+## ಸೂಕ್ತ ೭೧ (ಮಂಡಲ ೬)
+
 ಎಪ್ಪತ್ತೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -21127,6 +21245,8 @@ Beget for us Savitri, wealth to-day, wealth day by day : you are the giver of am
 ಎಪ್ಪತ್ತೆರಡನೆಯ ಸೂಕ್ತವು
 *[೧, ಸಾಯುಧಭಾಷ್ಯಂ ॥]*
 
+## ಸೂಕ್ತ ೭೨ (ಮಂಡಲ ೬)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಇಂದ್ರಾಸೋಮಾ ಮಹೀತಿ ಪಂಚರ್ಚಮೇಕಾದಶಂ ಸೂಕ್ತಂ ಭರದ್ವಾಜಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಮಿಂದ್ರಾಸೋಮದೇವತಾಕಂ । ಇಂದ್ರಾಸೋಮಾ ಪಂಚೈಂದ್ರಾಸೋಮಮಿತ್ಯನುಕ್ರಾಂತಂ ॥ ಸೂಕ್ತವಿನಿಯೋಗೋ ಲೈಂಗಿಕಃ ॥
@@ -21367,6 +21487,9 @@ Indra and Soma, promptly bestow upon us preservative, renowned
 (riches), accompanied by offspring; for you fierce (divinities), have
 disseminated amongst men, strength, useful to man, victorious over
 hostile hosts.
+
+## ಸೂಕ್ತ ೭೩ (ಮಂಡಲ ೬)
+
 ಎಪ್ಪತ್ತಮೂರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -21541,6 +21664,9 @@ overcoming enemies, demolishes various cities (of the Asuras).
 *English Translation.*
 
 This divine Brihaspati has conquered the treasures (of the enemy), and the spacious pastures with the cattle: purposing to appropriate the waters (of the firmament), he destroys with sacred prayers the adversary of heaven.
+
+## ಸೂಕ್ತ ೭೪ (ಮಂಡಲ ೬)
+
 ಎಪ್ಪತ್ತನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 *[೧ ಸಾಯಣಭಾಷ್ಯಂ ೧]*
 
@@ -21746,6 +21872,8 @@ preserve us : liberate us from the bonds of Varuna.
 
 ಎಪ್ಪತ್ತೈದನೆಯ ಸೂಕ್ತವು
 *[೧ ಸಾಯುಧಭಾಷ್ಯಂ ॥]*
+
+## ಸೂಕ್ತ ೭೫ (ಮಂಡಲ ೬)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -23850,6 +23978,10 @@ XXI 39
 ಮೊದಲನೆಯ ಸೂಕ್ತವು
 *[। ಸಾಯಜಾಭಾಷ್ಯಂ ॥]*
 
+## ಮಂಡಲ ೭
+
+## ಸೂಕ್ತ ೧ (ಮಂಡಲ ೭)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಅಥ ಸಪ್ತಮಂ ಮಂಡಲಮಾರಭ್ಯತೇ । ತಸ್ಮಿನ್ಮಂಡಲೇ ಷಡನುವಾಕಾಃ । ಪ್ರಥಮೇಽನುವಾಕೇ
@@ -25193,6 +25325,8 @@ ever cherish us with blessings.
 ೪ ನೇ ಸೂಕ್ತದ ೧೧ ಋಕ್ಕುಗಳ ವಿಶೇಷವಿಷಯಗಳಲ್ಲಿ ಆಪ್ರೀ ಸೂಕ್ತದ ದೇವತೆಗಳ ವಿಷಯವನ್ನು ವಿಸ್ತಾರವಾಗಿ
 ವಿವರಿಸಲಾಗಿದೆ.
 
+## ಸೂಕ್ತ ೨ (ಮಂಡಲ ೭)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಜುಷಸ್ವ ನ ಇತ್ಯೇಕಾದಶರ್ಚಂ ದ್ವಿತೀಯಂ ಸೂಕ್ತಂ ವಸಿಷ್ಠಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಂ । ಆಪ್ರಶಬ್ದೋಕ್ತತ್ವಾದಿದಂ ತನೂನಪಾದ್ರಹಿತಂ । ಸಮಿದ್ಧಾದ್ಯಾ ಅಗ್ನಿ ವಿಶೇಷಾಃ ಪ್ರತ್ಯೃಚಂ ದೇವತಾ
@@ -25741,6 +25875,8 @@ of
 ಮೂರನೆಯ ಸೂಕ್ತವು
 *[1 ಸಾಯಣಭಾಷ್ಯಂ 1]*
 
+## ಸೂಕ್ತ ೩ (ಮಂಡಲ ೭)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಅಗ್ನಿಂ ವೋ ದೇವಮಿತಿ ದಶರ್ಚಂ ತೃತೀಯಂ ಸೂಕ್ತಂ ವಸಿಷ್ಠಸ್ಯಾರ್ಷಂ ತ್ರೈಷ್ಟುಭಮಾಗೇಯಂ । ಅತ್ರೇಯಮನುಕ್ರಮಣಿಕಾ । ಅಗ್ನಿಂ ವೋ ದಶೇತಿ ॥ ಅಗ್ನಿಂ ವೋ ದೇವಮಿತ್ಯೇತದಾದೀನಿ
@@ -26216,6 +26352,9 @@ Illume for us, Agni, the auspicious (riches): may we possess (a son)
 intelligent, the celebrator of sacred rites: may all (good things) be to
 your praisers, and to him who eulogizes (you): and ever cherish us
 with blessings.
+
+## ಸೂಕ್ತ ೪ (ಮಂಡಲ ೭)
+
 ನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -26795,6 +26934,8 @@ Illume for us, Agni, the auspicious (riches): may we possess (a son) intelligent
 <!-- printed 695 -->
 *[ಅ ೫. ಅ. ೨ ವ. ೭. ] ಋಗ್ವೇದಸಂಹಿತಾ 695]*
 
+## ಸೂಕ್ತ ೫ (ಮಂಡಲ ೭)
+
 ಇದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -27207,6 +27348,9 @@ abundant food to the mortal, the donor (of the oblation).
 Bestow upon us who are affluent (in offerings), Agni, ample riches
 and renowned strength; associated with the Rudras, with the Vasus, grant
 us, Agni Vaiswanara, infinite happiness.
+
+## ಸೂಕ್ತ ೬ (ಮಂಡಲ ೭)
+
 ಆರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -27527,6 +27671,8 @@ The divine Agni Vaiswanara has removed from the firmament the investing (glooms)
 
 <!-- printed 714 -->
 *[714 ಸಾಯುಧಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೭, ಅ. ೧. ಸೂ. ೭.]*
+
+## ಸೂಕ್ತ ೭ (ಮಂಡಲ ೭)
 
 ವಿಳನೆಯ ಸೂಕ್ತವು
 
@@ -27875,6 +28021,9 @@ XXI 46
 *English Translation.*
 
 We Vasishthas implore you, Agni, son of strength, the lord of treasurers, that you will quickly bestow food upon your adorers who are affluent (in oblations), and do you ever cherish us with blessings.
+
+## ಸೂಕ್ತ ೮ (ಮಂಡಲ ೭)
+
 ಎಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -28212,6 +28361,9 @@ fame-conferring, disease-removing, fiend-destroying (laudation) may be
 *English Translation.*
 
 We Vasishthas implore you, Agni, son of strength, the lord of treasures, that you will quickly bestow food upon your adorers, who are affluent (in oblations), and do you ever cherish us with blessings.
+
+## ಸೂಕ್ತ ೯ (ಮಂಡಲ ೭)
+
 ಒಂಭತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -28513,6 +28665,9 @@ object of many rites, (the company of the gods), on behalf of the wealthy
 (institutor of the sacrifice), praise (the gods), Jatavedas, with manifold
 praises, and ever cherish us with blessings.
 *[stray line as supplied: This image contains no text. It is a drawing of two squiggly lines with a grid pattern between them.]*
+
+## ಸೂಕ್ತ ೧೦ (ಮಂಡಲ ೭)
+
 ಹತ್ತನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -28755,6 +28910,8 @@ Men desiring him celebrate at sacrifices the youthful Agni, the giver or delight
 <!-- printed 746 -->
 *[746 ಸಾಯಣಭಾವ್ಯಸಹಿತಾ [ ಮಂ. ೭. ಆ. ೧. ಸೂ. ೧೧.]*
 
+## ಸೂಕ್ತ ೧೧ (ಮಂಡಲ ೭)
+
 ಹನ್ನೊಂದನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -28996,6 +29153,8 @@ to the deities in heaven, and do you ever cherish us with blessings.
 <!-- printed 752 -->
 *[752 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೭. ಅ. ೧. ಸೂ. ೧.೨.]*
 
+## ಸೂಕ್ತ ೧೨ (ಮಂಡಲ ೭)
+
 ಹನ್ನೆರಡನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -29140,6 +29299,8 @@ You are Varuna, you are Mitra, Agni : the vasishthas augment you with praises : 
 <!-- printed 756 -->
 *[756 ಸಾಯಣಭಾಷ್ಯಸಹಿತಾ [ ಮಂ. ೭. ಅ. ೧. ಸೂ. ೧೩.]*
 
+## ಸೂಕ್ತ ೧೩ (ಮಂಡಲ ೭)
+
 ಹದಿಮೂರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -29283,6 +29444,9 @@ You, Agni, radiant with lustre, fill the heaven and earth (with light) as soon a
 *English Translation.*
 
 When you are born, Agni, the lord, the circumambient, you watch over all creatues as a herdsman over his cattle : be willing, Vaishwanara, to requite our praise, and cherish us ever with blessings.
+
+## ಸೂಕ್ತ ೧೪ (ಮಂಡಲ ೭)
+
 ಹದಿನಾಲ್ಕನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -29429,6 +29593,8 @@ Come to our sacrifice. Agni, with the gods, propitiated by the sanctified oblati
 *[stray line as supplied: This image contains no text. It appears to be a decorative squiggly line or symbol.]*
 ಹದಿನೈದನೆಯ ಸೂಕ್ತವು
 *[॥ ಸಾಯುಣಭಾಜ್ಯಂ ॥]*
+
+## ಸೂಕ್ತ ೧೫ (ಮಂಡಲ ೭)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
@@ -30021,6 +30187,9 @@ Do you, who are irresistible, be to us, for the protection of our posterity, lik
 Uninjurable Agni, dispeller of darkness, preserve us night and day
 fram sin, and from the malevolent.
 *[stray line as supplied: This image contains no text. It is a symbol representing an emoji of two people dancing or hugging.]*
+
+## ಸೂಕ್ತ ೧೬ (ಮಂಡಲ ೭)
+
 ಹದಿನಾರನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -30568,6 +30737,8 @@ The gods have made the wise (Agni) the ministrant priest, and bearer of the sacr
 ಹದಿನೇಳನೆಯ ಸೂಕ್ತವು
 *[॥ ಶಾಯಣಭಾಷ್ಯಂ ॥]*
 
+## ಸೂಕ್ತ ೧೭ (ಮಂಡಲ ೭)
+
 *ಸಾಯಣಭಾಷ್ಯಂ*
 
 > ಅಗ್ನೇ ಭವ ಸುಷಮಿಧೇತಿ ಸಪ್ತರ್ಚಂ ಸಪ್ತದಶಂ ಸೂಕ್ತಂ ವಸಿಷ್ಠಸ್ಯಾರ್ಷಮಗ್ನಿ ದೇವತಾಕಂ ।
@@ -30824,6 +30995,9 @@ The gods have made you, Agni, who are the son of strength, the bearer of the obl
 
 May we be the presenters (of offerings) to you who are divine: and
 you, the mighty one, being solicited, bestow upon us treasures.
+
+## ಸೂಕ್ತ ೧೮ (ಮಂಡಲ ೭)
+
 ಹದಿನೆಂಟನೆಯ ಸೂಕ್ತವು
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
@@ -32045,6 +32219,8 @@ Maruts, leaders (of rites), attend upon this (prince) as you did upon
 Divodasa, the father of Sudas : favour the prayers of the devout son of
 Pijavana, and may his strength be unimpaired, undecaying.
 *[॥ ಸಾಯುಣಭಾಷ್ಯಂ ॥]*
+
+## ಸೂಕ್ತ ೧೯ (ಮಂಡಲ ೭)
 
 *ಸಾಯಣಭಾಷ್ಯಂ*
 

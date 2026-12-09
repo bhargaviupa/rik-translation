@@ -578,6 +578,9 @@ Discussion of the kinship between the seer Vasiṣṭha and the Aśvin deities. 
 
 ### Printed p. 1
 
+
+## Maṇḍala 7
+
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 22.
 
 **Fifth Aṣṭaka, Third Adhyāya**

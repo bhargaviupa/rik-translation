@@ -16,3 +16,5 @@
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 51 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
 
 - 2026-12-02: English review PDF vol24_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1349 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). Family C: clean-up dry run found nothing to remove. NOTE 447, GLOSS 52 print.
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 47 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.
+- 2026-12-09: tools/rv/en_headings_missing.py: 0 Sūkta headings added before the title block of their sūkta, 0 headings completed with the Maṇḍala, Maṇḍala heading added (heading lines only; no other text changed).

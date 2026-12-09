@@ -408,6 +408,9 @@ On the thirty-three deities — p. 790
 
 ### Printed p. 1
 
+
+## Maṇḍala 2
+
 *Note: printed p. 1 was missing from the first pass (it has no running head, so the page splitter did not find it); it is inserted here, before p. 2. Its last sentence breaks off and continues at the top of p. 2.*
 
 *Title page of the volume: invocation, title, and the start of the Pīṭhike. (The supplied text has the Om sign above the invocation; it is left out of the Kannada file, which is Kannada script only, and of the Sanskrit block here.)*

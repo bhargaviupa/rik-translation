@@ -18,3 +18,5 @@
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 38 number NOTE rows decided by reading the supplied Kannada; 0 English numbers corrected to the Kannada:
 
 - 2026-12-05 — tools/rv/normalize_opening.py: 4 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.
+- 2026-12-09: tools/rv/en_headings_missing.py: 0 Sūkta headings added before the title block of their sūkta, 0 headings completed with the Maṇḍala, Maṇḍala heading added (heading lines only; no other text changed).
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 53 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.

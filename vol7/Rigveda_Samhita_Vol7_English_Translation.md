@@ -377,6 +377,9 @@ Discussion of the view that Agni is the friend of the gods — p. 554
 
 ### Printed p. 1
 
+
+## Maṇḍala 1
+
 **Sāyaṇa's introduction to Sūkta 81 (Sanskrit in Kannada script; the first lines on this page; doubtful places [?]):**
 
 > प्रथमे मण्डले त्रयोदशानुवाके सप्त सूक्तानि व्याकृतानि । इन्द्रो मदायेति नवर्चमष्टमं सूक्तम् । अत्रानुक्रम्यते । इन्द्रो नवेति । ऋषिश्चास्य (अनु. १२-२) इति परिभाषया रहूगणपुत्रस्य गोतमस्यानुवृत्तेरस्य सूक्तस्य स ऋषिः । पूर्वसूक्ते पाङ्क्तं हीत्युक्तत्वात्तुह्यादिपरिभाषयेदमुत्तरं च सूक्तं

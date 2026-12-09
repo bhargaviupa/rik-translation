@@ -376,6 +376,9 @@ Explanation of the meaning of the word ⟦ತಿಲ್ವಿಲೇ⟧ — p. 848
 
 ### Printed p. 1
 
+
+## Maṇḍala 5
+
 **Introduction**
 
 Fourth Aṣṭaka, first Adhyāya.

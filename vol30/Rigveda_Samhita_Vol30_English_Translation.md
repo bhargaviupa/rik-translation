@@ -652,6 +652,9 @@ Khila mantras to be recited at the end of the Tenth Maṇḍala — p. 1286
 
 ### Printed p. 1
 
+
+## Maṇḍala 10
+
 Ṛgveda Saṃhitā with Sāyaṇa's Bhāṣya, Part 30.
 
 The Fifth Adhyāya of the Eighth Aṣṭaka

@@ -605,3 +605,4 @@
 
 - legacy_to_rk.py: 215 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
 - Vol 9 line 452: label '॥ सायणभाष्यम् ॥ — Sāyaṇa-bhāṣya (introduction to Sūkta 113)' set in the form of the other sūktas ('Sāyaṇa's introduction to Sūkta 113'); no other word touched (Dec 7 2026).
+- 2026-12-09: tools/rv/kn_sukta_heads.py: 9 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.
