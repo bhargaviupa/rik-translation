@@ -10526,4 +10526,92 @@ Now the thirty-first section: अथ एकत्रिंशति खंडः
 <!-- P3503471 -->
 राकामहं सुहवां सुष्टुती हुवे शृणोतु नः सुभगा बोधतु त्मना (*rākāmahaṃ suhavāṃ suṣṭutī huve śṛṇotu naḥ subhagā bodhatu tmanā*) I call Raka, easy to invoke, with good praise; may the fortunate one hear us and understand of her own accord. सीव्यत्वपः सूच्याच्छिद्यमानया ददातु वीरं शतदायमुक्थ्यं (*sīvyatvapaḥ sūcyācchidyamānayā dadātu vīraṃ śatadāyamukthyaṃ*) May she sew the work with a needle that does not break; may she give a hero, worthy of praise, bringing a hundred gifts. (Rigveda Samhita 2-3-10)
 
-**Progress note:** Done through PDF page 569
+<!-- done W0113 (PDF pp. 569-573) -->
+<!-- P3503472 -->
+He cites the mantra that is in praise of Raka. I, the hotri priest, call the full-moon day (the presiding deity) with the full moon, who gives the fruit of the invocation. May she, rich in wealth, hear our invocation. Having heard, may she understand our intention of her own accord. May she bestow wealth on us with an unbroken mind, like the place of the needle, and graciously give us a son who is a hero, worthy of praise.
+
+<!-- P3503473 -->
+राकामहं सुह्वानां सुष्टुत्याह्वये (*rākāmahaṃ suhvānāṃ suṣṭutyāhvaye*) I call Raka, among the easily invoked ones, with good praise. शृणोतुनः सुभगा बोधत्वात्मना (*śṛṇotunaḥ subhagā bodhatvātmanā*) May the fortunate one hear us and understand of her own accord. सीव्यत्वपः प्रजननकर्म (*sīvyatvapaḥ prajananakarma*) May she sew the work, that is, the work of generation. सूच्याच्छिद्यमानया (*sūcyācchidyamānayā*) With a needle that does not break. सूची सीव्यते (*sūcī sīvyate*) The needle is so called from the root sew. ददातु वीरं शतदायुमुक्थ्यम् (*dadātu vīraṃ śatadāyumukthyam*) May she give a hero, possessed of a hundred years, worthy of praise. वक्तव्यप्रशंसम् (*vaktavyapraśaṃsam*) One to be spoken of with praise.
+
+<!-- P3503474 -->
+He explains the meaning of the mantra. The word apah is read in the list of synonyms of action (Nigha. 2-1-1); it means the act characterised by the begetting of a son. The purport is: as cloth sewn with a needle lasts a long time, so may the line of offspring be unbroken. The root shiv in the sense of joining threads, with the suffix jach; the ti of the root is replaced by u. Because the suffix has the marker t, the feminine suffix ngip is added in the feminine, and it becomes suchi. Shatadayam means one who has much wealth.
+
+<!-- P3503475 -->
+सिनीवाली कुहूरिति देवपत्न्याविति नैरुक्ताः (*sinīvālī kuhūriti devapatnyāviti nairuktāḥ*) Sinivali and Kuhu are two wives of the gods, say the etymologists. अमावास्ये इति याज्ञिकाः (*amāvāsye iti yājñikāḥ*) They are two new-moon days, say the ritualists. या पूर्वामावास्यासा सिनीवाली (*yā pūrvāmāvāsyāsā sinīvālī*) The earlier new-moon day is Sinivali. योत्तरा सा कुहूः इति (*yottarā sā kuhūḥ iti*) The later one is Kuhu. विज्ञायते (*vijñāyate*) So it is known.
+
+<!-- P3503476 -->
+He shows the difference of opinion regarding the words Sinivali and Kuhu. The authors of the Nirukta say that these are wives of the gods. The ritualists say that they are particular new-moon days. For that they also show the authority of the Brahmana: Sadrishtendukalakuhuh. They say that on the fourteenth day of the dark fortnight, in the last watch, since a remnant of the digit of the moon remains in the first watch of the new-moon day, it is named Sinivali. Since on the new-moon day, in the last watch, the digit of the moon is wholly lost, it is named Kuhu. The doctrine is that each is the presiding deity of that day.
+
+<!-- P3503477 -->
+सिनीवाली सिनमन्नं भवति (*sinīvālī sinamannaṃ bhavati*) Sinivali: sina is food. सिनाति भूतानि (*sināti bhūtāni*) She binds beings. वालं पर्व (*vālaṃ parva*) Bala means the joint, the junction of the lunar phases. वृणोतेस्तस्मिन्नन्नवती (*vṛṇotestasminnannavatī*) From the root vri, to choose; at that time she is possessed of food. वालिनी वा (*vālinī vā*) Or she is Valini. वालेनेवास्या मणुत्वाच्चंद्रमसः (*vālenevāsyā maṇutvāccandramasaḥ*) Because the moon in her is as fine as a hair, तव्यो भवतीतिवा (*tavyo bhavatītivā*) it is to be resorted to, or so it is said. **NOTE** तस्या एषा भवति (*tasyā eṣā bhavati*) Of her is this verse. 31.
+
+<!-- P3503478 -->
+He shows the etymology of the word Sinivali. Here there are two words, sini and vali. He shows the derivation in two ways: sina is food, or she binds beings. The root shin in the sense of binding, with the suffix nak (Nigha. 2-9-5); sina means food, and sini means that living beings come to be from food; food, transformed into sap, becomes the seven constituents of skin, blood, flesh, fat, bone, marrow and semen, and so becomes the body. When the moon is present, conception arises from food through the connection of its rays; this is explained in the science of agriculture. He shows the derivation of the word vali. A festival day or the time of a junction is called vali. देवा तत्र हवींषि वृण्वंति इति वाली (*devā tatra havīṃṣi vṛṇvanti iti vālī*) In it the gods accept oblations, therefore it is vali: the gods receive the oblation at this time. The root vri in the sense of choosing, with the suffix vanip. Sini and vali make Sinivali; since this word belongs to the group beginning with rajadanta, the word sini is placed first. At the time of the junction it is accompanied by food. Or this is said in the sense of a comparison: the digit of the moon must be known at this time as something very fine, like a hair of the head. Or the meaning is that it has a digit that even a child can know. The mantra that follows sets forth the praise of Sinivali.
+
+<!-- P3503479 -->
+राकामहं सुहवां सुष्टुती हवे शृणोतु नः सुभगा बोधतु त्मना (*rākāmahaṃ suhavāṃ suṣṭutī have śṛṇotu naḥ subhagā bodhatu tmanā*) I call Raka, easy to invoke, with good praise; may the fortunate one hear us and understand of her own accord. सीव्यत्वपः सूच्याच्छिद्यमानया ददातु वीरं शतदायमुक्थ्यं (*sīvyatvapaḥ sūcyācchidyamānayā dadātu vīraṃ śatadāyamukthyaṃ*) May she sew the work with a needle that does not break; may she give a hero, worthy of praise, bringing a hundred gifts.
+
+<!-- P3503480 -->
+I call the goddess named Raka, who deserves an excellent invocation, with excellent praise. May that goddess, possessed of excellent wealth, hear our invocation. May she understand of her own accord what we wish for. May she weave the work of begetting a son with a mind of grace that is like the place of the needle and is unbroken. May she give a son who is mighty, possessed of much wealth and worthy of praise.
+
+<!-- P3503481 -->
+In the sacrifice called Patnisamyaja, before the household-fire oblation, an oblation must be made addressed to the deities Raka and Sinivali. In the Raka sacrifice the first verse of this hymn, beginning Rakamaham, and the second verse, beginning Yaste Rake, may not be used for the yajya and puronuvakya mantras; this is explained by the sutra of the Ashvalayana Shrautasutra राकामहं सिनीवालि कुहोमहमिति द्वे द्वे याज्यानुवाक्ये (*rākāmahaṃ sinīvāli kuhomahamiti dve dve yājyānuvākye*) (Rakamaham and Sinivali and Kuhumaham, two each, are the yajya and anuvakya verses) (A. 1-10); and among the mantras addressed to the Maruts these verses are to be used as dhayya mantras, as explained by the sutra of the Ashvalayana Shrautasutra राकामहमिति द्वे (*rākāmahamiti dve*) (Rakamaham, two verses) (A. 5-20).
+
+<!-- P3503482 -->
+By this verse and by the verse that follows it the goddess Raka is praised.
+
+<!-- P3503483 -->
+Raka is the full-moon one, Paurnamasi; the night that has the full moon is commonly called Purnima in the world. This is what is called Raka. Suhavam sushtuti aham huve: आह्वान प्रयोजकारिणीं शोभनया स्तुत्या अहमाह्वयामि (*āhvāna prayojakāriṇīṃ śobhanayā stutyā ahamāhvayāmi*) I invoke her, the cause of the invocation, with beautiful praise; it is said that, since this goddess fulfils the wishes of those who invoke her, the sacrificer invokes this goddess with excellent praise.
+
+<!-- P3503484 -->
+The word subhaga is explained as one who has excellent wealth; the wish is that this goddess of excellent wealth may hear the sacrificer's invocation, and that after hearing it may understand of her own accord the purpose for which the sacrificer invoked her; that she may sew with an unbroken needle, that is, bestow grace so that the sacrificer's line is unbroken; and that she may give a son who is mighty, possessed of abundant wealth or of abundant generosity, and praiseworthy.
+
+<!-- P3503485 -->
+अपः सूच्या अच्छिद्यमानया (*apaḥ sūcyā acchidyamānayā*) Apah, with an unbroken needle; sivyatu, putrotpadanalakshanam: कर्म सूचीस्थानीयया अविच्छन्नया अनुग्रहबद्ध्या संतनोतु। (*karma sūcīsthānīyayā avicchannayā anugrahabaddhyā santanotu|*) May she extend the work, characterised by the begetting of a son, with an unbroken bond of grace that is like the needle. यथावस्त्रादिकं सूच्यास्यूतं चिरं तिष्ठति एवमिदं करोतु। (*yathāvastrādikaṃ sūcyāsyūtaṃ ciraṃ tiṣṭhati evamidaṃ karotu|*) As cloth and the like sewn with a needle lasts a long time, so may she make this. The word apah is read by Yaska among the names of action (Ni. 7-2). Here the meaning of this word is explained as the act that consists in the begetting of a son. The meaning is explained thus: as cloth sewn with a needle (like a garment) remains firm for a very long time, so may our line, through the birth of sons, remain firm for a very long time by the grace of the goddess Raka.
+
+<!-- P3503486 -->
+When explaining the meaning of the word Raka, the author of the Nirukta cites this very verse (Ni. 11-32), and states the etymology: Raka, रातेर्दानकर्मणः (*rāterdānakarmaṇaḥ*) from the root rati, which denotes the act of giving. राकामहं सुह्वानां सुष्टुत्याह्वये शृणोतुनस्सुभगा बोधत्वात्मना सीव्यत्वपः प्रजननकर्म सूच्याच्छिद्यमानया। (*rākāmahaṃ suhvānāṃ suṣṭutyāhvaye śṛṇotunassubhagā bodhatvātmanā sīvyatvapaḥ prajananakarma sūcyācchidyamānayā|*) I call Raka among the easily invoked ones with good praise; may the fortunate one hear us and understand of her own accord; may she sew the work, that is, the work of generation, with a needle that does not break. सूची सीव्यतेः ददातु वीरं शतप्रदमुक्थ्यं वक्तव्यप्रशंसं (*sūcī sīvyateḥ dadātu vīraṃ śatapradamukthyaṃ vaktavyapraśaṃsaṃ*) The needle is so called from the root sew; may she give a hero, giving a hundred, worthy of praise, to be spoken of with praise. In this way he describes the meaning of this verse just as the commentator explains it.
+
+<!-- P3503487 -->
+Thus in the eleventh chapter of the Nirukta composed by the revered sage Yaska,
+
+<!-- P3503488 -->
+the thirty-first section is completed.
+
+<!-- P3503489 -->
+Now the thirty-second section: अथ द्वात्रिंशति खंडः (*atha dvātriṃśati khaṇḍaḥ*)
+
+<!-- P3503490 -->
+The thirty-second section.
+
+<!-- P3503491 -->
+सिनीवाली पृथुष्टुके या देवानामसि स्वसा (*sinīvālī pṛthuṣṭuke yā devānāmasi svasā*) O Sinivali with broad hair, who are the sister of the gods, जुषस्व हव्यमाहुतं प्रजां देवि दिदिड्ढि नः (*juṣasva havyamāhutaṃ prajāṃ devi didiḍḍhi naḥ*) enjoy the oblation offered, and grant us offspring, O goddess. (Rigveda Samhita 2-32-6) सिनीवालि पृथुजघने स्तुकस्थ्यायतेः संघातः (*sinīvāli pṛthujaghane stukasthyāyateḥ saṅghātaḥ*) O Sinivali of broad hips; stuka is a mass, from the root styai. पृथुकेशस्तुके पृथुष्टुते वा (*pṛthukeśastuke pṛthuṣṭute vā*) O one with a broad mass of hair, or one broadly praised. या त्वं देवानामसि स्वसा (*yā tvaṃ devānāmasi svasā*) You who are the sister of the gods; स्वसा सु असा स्वेषु सीदतीति वा (*svasā su asā sveṣu sīdatīti vā*) svasa is su-asa, or she who sits among her own. जुषस्व हव्यमाहुतं प्रजां च देवि दिश नः (*juṣasva havyamāhutaṃ prajāṃ ca devi diśa naḥ*) Enjoy the oblation offered, and grant us offspring, O goddess. कुहूर्गूहतेः क्वाभूदिति वा (*kuhūrgūhateḥ kvābhūditi vā*) Kuhu is from the root guh, to hide, or from the words where has she been. क्व सती हूयत इति वा (*kva satī hūyata iti vā*) Or she is called where she is. क्वाहुतं हविर्जुहोतीति वा (*kvāhutaṃ havirjuhotīti vā*) Or one offers the oblation where it has been offered. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her is this verse. 32.
+
+<!-- P3503492 -->
+सिनीवालि पृथुष्टुके या देनामुसि स्वसा (*sinīvāli pṛthuṣṭuke yā denāmusi svasā*) O Sinivali with broad hair, who are the sister of the gods, जुषस्व हव्यमाहुतं प्रजां देवि दिदिड्ढि नः (*juṣasva havyamāhutaṃ prajāṃ devi didiḍḍhi naḥ*) enjoy the oblation offered, and grant us offspring, O goddess.
+
+<!-- P3503493 -->
+(Ya. Va. Sam. 34-10, A. Sam. 7-10-2) (Rigveda Samhita 2-2-15)
+
+<!-- P3503494 -->
+36 **NOTE** He cites the mantra that is in praise of Sinivali. The new-moon day with a visible digit of the moon is named Sinivali. O presiding deity Sinivali, you who have a mass of abundant hair are the sister of the deities of the middle region. Turning toward us, accept the oblation offered in the fire; we pray that she bestow on us wealth such as sons.
+
+<!-- P3503495 -->
+सिनीवालि (*sinīvāli*) O Sinivali, पृथुजघने (*pṛthujaghane*) O broad-hipped one. स्तुकः स्त्यायतेः संघातः (*stukaḥ styāyateḥ saṅghātaḥ*) Stuka is a mass, from the root styai. पृथुकेशस्तुके पृथुष्टुके वा (*pṛthukeśastuke pṛthuṣṭuke vā*) O one with a broad mass of hair, or Prithushtuka. या त्वं देवानामसि स्वसा (*yā tvaṃ devānāmasi svasā*) You who are the sister of the gods. Svasa is su-asa; स्वेषु सीदतीति वा (*sveṣu sīdatīti vā*) or she who sits among her own. जुषस्व हव्यमदनं प्रजां च देवि दिश नः (*juṣasva havyamadanaṃ prajāṃ ca devi diśa naḥ*) Enjoy the oblation as food, and grant us offspring, O goddess.
+
+<!-- P3503496 -->
+He explains the meaning of the mantra. Prithushtuke means one who has broad hips, or one who has a mass of abundant hair. The root is stai and shtai, in the sense of sound and aggregation. When the suffix duk is added, the e is dropped. Shtuka means an aggregate. When the compound is Prithukeshashtuka, since it belongs to the group beginning with shakaparthiva, the middle word keshah is dropped. Svasa means one who moves of herself, or a younger sister. Su asa has become svasa. The purport is: she who moves about happily, who dwells in the company of her own people such as her father.
+
+<!-- P3503497 -->
+कुहू गूहतेः (*kuhū gūhateḥ*) Kuhu is from the root guh. क्वाभूदिति वा (*kvābhūditi vā*) Or from the words where has she been. क्व सती हूयत इति वा क्वाहुतं हविर्जुहोति वा (*kva satī hūyata iti vā kvāhutaṃ havirjuhoti vā*) Or she is called where she is, or one offers the oblation where it has been offered. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her is this verse. 32.
+
+<!-- P3503498 -->
+He shows the derivation of the word Kuhu. The root guh in the sense of covering, when the word kva is the first member, the root bhu; or the suffix ku added to the root hve, the letter g becomes k and the like, and it becomes kuhu. In this the moon is invisible; it becomes a matter of conjecture where he has gone. Guhuh; kvabhuh; kvahu: since this is read in the group beginning with prishodara, it becomes kuhu. The mantra that follows sets forth the praise of Kuhu.
+
+<!-- P3503499 -->
+सिनीवालि पृतुष्टुके या देवानामुसि स्वसा (*sinīvāli pṛtuṣṭuke yā devānāmusi svasā*) O Sinivali with broad hair, who are the sister of the gods, जुषस्व हव्यमाहुतं प्रजां देवि दिदिड्ढिनः (*juṣasva havyamāhutaṃ prajāṃ devi didiḍḍhinaḥ*) enjoy the oblation offered, and grant us offspring, O goddess.
+
+<!-- P3503500 -->
+O goddess Sinivali, of broad hips, you who are the sister of the gods, partake of the oblation we have offered in the fire. O goddess, give us sons and the like.
+
+**Progress note:** Done through PDF page 573
