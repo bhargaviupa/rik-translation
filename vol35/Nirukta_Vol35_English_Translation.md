@@ -14281,4 +14281,128 @@ It is stated, in the Chandogya, that before the creation of the manifest world, 
 <!-- P3504696 -->
 आत्मा वा इदमेक एवाग्र आसीन्नान्यत्किंचन मिषत् (*ātmā vā idameka evāgra āsīnnānyatkiñcana miṣat*) In the beginning this was the Self alone; there was nothing else blinking (Ai. A. 2-4-1).
 
-**Progress note:** Done through PDF page 818
+<!-- done W0160 (PDF pp. 818-822) -->
+<!-- P3504697 -->
+Quoting this sentence of the Aitareya Aranyaka (this is the first sentence of the Aitareya Upanishad), Sayana here shows the difference stated between the material life-breath and pure consciousness. But in the Aitareya Aranyaka, in the second Aranyaka, from the beginning to the fourth chapter the greatness of the life-breath is described, and it is said that the life-breath is the Supreme Brahman; and immediately afterwards, in the fourth chapter, the difference between the life-breath and the Self is stated. Because knowing the meaning of the life-breath and the person according to the Samkhya principle is a means to knowledge of the scriptures, and because a discussion of the Samkhya principle will come later, the difference between these two conscious principles will be explained then.
+
+<!-- P3504698 -->
+कः विद्वांसमुरुगात्पुष्णुमेतत्—सृष्टिगिंतलू (*kaḥ vidvāṃsamurugātpuṣṇumetat—sṛṣṭigintalū*) Who would go to a knower to ask this? Since before creation there was only the one, there was no plurality that shows a difference such as speaker and hearer; the meaning is that there was no reason for the distinction of one who hears and one who speaks.
+
+<!-- P3504699 -->
+पाकः पृच्छामि मनसा विजानन्देवानामेना निहितापदानि। (*pākaḥ pṛcchāmi manasā vijānandevānāmenā nihitāpadāni|*) I, unripe, ask with my mind, discerning, these hidden steps of the gods. वत्से बष्कयेऽधि सप्त तंतून्वि तत्निरे कवय ओतवा उ (*vatse baṣkaye 'dhi sapta tantūnvi tatnire kavaya otavā u*) On the calf, the seers have stretched seven threads for weaving. 5.
+
+<!-- P3504700 -->
+The supreme truth is beyond the reach even of the gods. Therefore I, of small understanding, of an unripe mind, unable to grasp the meaning of that truth, ask in order to know it. In Aditya, who is the support of the entire world, the wise have spread out threads, seven in number, in order to weave the warp and woof in the form of the world. What are they?
+
+<!-- P3504701 -->
+पाकः—पक्तव्यो भवति, विपक्वप्रज्ञः (*pākaḥ—paktavyo bhavati, vipakvaprajñaḥ*) Pakah: one who is to be ripened; one of unripe understanding. A person of unripe understanding means one who has put no effort at all into knowing the truth and has an understanding fit to receive instruction in that matter from teachers (Ni. 3-12). The author of the Nirukta, citing this verse of the same hymn,
+
+<!-- P3504702 -->
+यत्रा सुवर्णा अमृतस्य भागमनिमेषं विदथाभिस्वरंति (*yatrā suvarṇā amṛtasya bhāgamanimeṣaṃ vidathābhisvaranti*) Where the fair-winged ones ceaselessly sing the share of immortality in the assemblies, इनो विश्वस्य भुवनस्य गोपाः स मा धीरः पाकमत्रा विवेश (*ino viśvasya bhuvanasya gopāḥ sa mā dhīraḥ pākamatrā viveśa*) there the lord, the guardian of the whole world, the wise one, entered me, the unripe (Rigveda Samhita 1-164-21).
+
+<!-- P3504703 -->
+shows there the difference between the wise one and the unripe one, explaining that dhirah means one who has understanding, and pakah means one of unripe understanding.
+
+<!-- P3504704 -->
+Here a disciple of unripe understanding, yet desirous of knowledge, asks out of an intense longing to know the truth of Ishvara. But that truth is not within the reach of ordinary knowledge.
+
+<!-- P3504705 -->
+In explaining the word paka here, one point must be noted. The one who asks here is an inquirer, that is, one with an intense wish to become a knower. If he were merely of small understanding, he would not have the right to know the truth of Brahman. Therefore he must be understood as one who is qualified to know knowledge. The faith and the doubt needed for grasping the truth must be present.
+
+<!-- P3504706 -->
+Similarly, using the word bala, Annambhatta, in the Tarkasangraha, when he says बालानां सुख बोधाय क्रियते तर्कसंग्रहः (*bālānāṃ sukha bodhāya kriyate tarkasaṅgrahaḥ*) the Tarkasangraha is composed for the easy understanding of beginners, explains the word bala as ग्रहणधारणपटुः न तु स्तनंध यः (*grahaṇadhāraṇapaṭuḥ na tu stanandha yaḥ*) one skilled in grasping and retaining, not a suckling infant. It is not a child that drinks milk, but one who, when the meaning of the truth is explained, has the power to grasp it.
+
+<!-- P3504707 -->
+For the proper meaning of the word paka, some examples from the Upanishads can be taken and explained. From the example of Narada in the Chandogya it can be understood that a mind that has acquired many kinds of knowledge but does not know the supreme truth may be called a pakamati.
+
+<!-- P3504708 -->
+अधीहि भगव इति होपससाद सनत्कुमारं नारदस्तं होवाच यद्वेत्थ तेन मोपसीद ततस्त ऊर्ध्वं वक्ष्यामीति स होवाच (*adhīhi bhagava iti hopasasāda sanatkumāraṃ nāradastaṃ hovāca yadvettha tena mopasīda tatasta ūrdhvaṃ vakṣyāmīti sa hovāca*) "Teach me, sir," said Narada, and approached Sanatkumara. He said to him: "Come to me with what you know; then I shall tell you what is beyond." He said:
+
+<!-- P3504709 -->
+ऋग्वेदं भगवोऽध्येमि यजुर्वेदं सामवेदमाथर्वणं चतुर्थमितिहास- पुराणं पंचमं वेदानां वेदं पित्र्यं राशिं दैवं निधिं वाकोवाक्यमे- कायनं देवविद्यां ब्रह्मविद्यां भूतविद्यां क्षत्रविद्यां नक्षत्रविद्यां सर्पदेव जनविद्यामेतद्भगवोऽध्येमि (*ṛgvedaṃ bhagavo 'dhyemi yajurvedaṃ sāmavedamātharvaṇaṃ caturthamitihāsa- purāṇaṃ pañcamaṃ vedānāṃ vedaṃ pitryaṃ rāśiṃ daivaṃ nidhiṃ vākovākyame- kāyanaṃ devavidyāṃ brahmavidyāṃ bhūtavidyāṃ kṣatravidyāṃ nakṣatravidyāṃ sarpadeva janavidyāmetadbhagavo 'dhyemi*) I study, sir, the Rigveda, the Yajurveda, the Samaveda, the Atharvana as the fourth, the Itihasa-Purana as the fifth, the Veda of the Vedas, the science of the fathers, of numbers, of portents, of the great treasure, logic, ethics, the science of the gods, the science of Brahman, the science of beings, the science of the warrior, the science of the stars, the science of serpents and of the gods and men: this, sir, I study.
+
+<!-- P3504710 -->
+सोऽहं भगवो मंत्रविदेवास्मि नात्मविच्छ्रुतं ह्येव मे भगवद्दृशेभ्यः तरति शोकमात्मवित् सोऽहं भगवः शोचामि तं मा भगवाञ्छोकस्य पारं तारयत्विति (*so 'haṃ bhagavo mantravidevāsmi nātmavicchrutaṃ hyeva me bhagavaddṛśebhyaḥ tarati śokamātmavit so 'haṃ bhagavaḥ śocāmi taṃ mā bhagavāñchokasya pāraṃ tārayatviti*) Such as I am, sir, I am only a knower of mantras, not a knower of the Self; I have heard from those like you, sir, that the knower of the Self crosses over sorrow. I, sir, am sorrowing; may you, sir, take me across to the farther shore of sorrow.
+
+<!-- P3504711 -->
+(Chha. U. 7-1-1 to 3)
+
+<!-- P3504712 -->
+When Narada approached Sanatkumara and begged him to instruct him in the truth, Sanatkumara said: "Tell me what you know. Afterwards I shall tell you what knowledge is beyond that knowledge." Then Narada begged: "I have studied the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda, the Itihasa and Purana and the like, grammar and the like, and likewise logic, ethics, astronomy, ritual, the science of beings, the science of the warrior, the science of the stars, the science of serpents, the science of dance and many other sciences. But I know only the recitation of the mantras of those sciences. I have no knowledge of the truth of the Self. From knowers like you I have learned that without knowledge of the truth of the Self there is no release from the sorrow of worldly existence. Instruct me in the truth of the Self and free me from sorrow." Although Narada knew all the sciences, he did not know the knowledge of the Self; yet, since he had an intense desire to inquire, that is, a desire to know, it would not be wrong to call him a paka. In the verse under discussion also, the word paka must be given the same meaning.
+
+<!-- P3504713 -->
+Although he knew all the sciences beginning with the Rigveda, the reason that the truth of the Self taught in them was not understood is that the order of reciting mantras is one thing, and the peace of the Self that is needed to know the truth is another; this the above example explains. That this spiritual truth is beyond the reach of the gods is described in the verse under discussion by the sentence "these hidden steps of the gods". This very thing, in the Katha Upanishad,
+
+<!-- P3504714 -->
+न तत्र सूर्यो भाति न चंद्रतारकं नेमा विद्युतो भांति कुतोऽयमग्निः (*na tatra sūryo bhāti na candratārakaṃ nemā vidyuto bhānti kuto 'yamagniḥ*) There the sun does not shine, nor the moon and stars; these lightnings do not shine; how then this fire? तमेव भांतमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति (*tameva bhāntamanubhāti sarvaṃ tasya bhāsā sarvamidaṃ vibhāti*) Everything shines after him who shines; by his light all this shines.
+
+<!-- P3504715 -->
+(Katha. 5-15)
+
+<!-- P3504716 -->
+Before this supreme truth neither the sun nor the moon nor the stars nor lightning can spread their light. The light of earthly fire is the smallest of all. By the light of that truth everything shines. This entire universe is lit by his brilliance alone. But न संदृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनं (*na sandṛśe tiṣṭhati rūpamasya na cakṣuṣā paśyati kaścanainaṃ*) his form does not stand within sight; no one sees him with the eye.
+
+<!-- P3504717 -->
+(Katha. 6-9)
+
+<!-- P3504718 -->
+The material eye cannot grasp its form. If there were only the material eye, no one could know it. That this supreme truth is beyond the power of the gods is shown by a story in the Kena Upanishad.
+
+<!-- P3504719 -->
+ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो विजये देवा अमहीयंत (*brahma ha devebhyo vijigye tasya ha brahmaṇo vijaye devā amahīyanta*) Brahman won a victory for the gods, and in that victory of Brahman the gods were exalted. ते ऐक्षंतास्माकमेवायं विजयोऽस्माकमेवायं महिमेति (*te aikṣantāsmākamevāyaṃ vijayo 'smākamevāyaṃ mahimeti*) They thought: this victory is ours alone; this greatness is ours alone.
+
+<!-- P3504720 -->
+(Kena. 3-1)
+
+<!-- P3504721 -->
+This Supreme Brahman won the victory for the gods. For this victory, which had Brahman as its source, the gods became proud, thinking that they themselves had won the victory and that the full greatness was theirs alone. This principle of Brahman, in order to teach them wisdom about this groundless pride of the gods,
+
+<!-- P3504722 -->
+तद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानत किमिदं यक्षमिति (*taddhaiṣāṃ vijajñau tebhyo ha prādurbabhūva tanna vyajānata kimidaṃ yakṣamiti*) knew this of them and appeared before them; and they did not know what this spirit was.
+
+<!-- P3504723 -->
+(Kena. 3-2)
+
+<!-- P3504724 -->
+Although it appeared before them, they were amazed, not knowing what the nature of this principle was.
+
+<!-- P3504725 -->
+तेऽग्निमब्रुवंज्ञातवेद एतद्विजानीहि किमेतद्यक्षमिति तथेति (*te 'gnimabruvañjñātaveda etadvijānīhi kimetadyakṣamiti tatheti*) They said to Agni: "Jatavedas, find out what this spirit is." "So be it," he said. तदभ्यद्रवत्तमभ्य- वदत्कोऽसीत्यग्निर्वा अहमस्मीत्यब्रवीज्जातवेदा वा अहमस्मीति (*tadabhyadravattamabhya- vadatko 'sītyagnirvā ahamasmītyabravījjātavedā vā ahamasmīti*) He ran toward it; it said to him: "Who are you?" "I am Agni," he said; "I am Jatavedas." तस्मिग्ंस्त्वयि किं वीर्यमित्यपीदग्ं सर्वं दहेयं यदिदं पृथिव्यामिति (*tasmigṃstvayi kiṃ vīryamityapīdagṃ sarvaṃ daheyaṃ yadidaṃ pṛthivyāmiti*) "What power is in you, such as you are?" "I could burn all this that is on earth." तस्मै तृणं निदधा वेतद्दहेति तदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव निववृते नैतदशकं विज्ञातुं तदेतद्यक्षमिति (*tasmai tṛṇaṃ nidadhā vetaddaheti tadupapreyāya sarvajavena tanna śaśāka dagdhuṃ sa tata eva nivavṛte naitadaśakaṃ vijñātuṃ tadetadyakṣamiti*) It placed a blade of grass before him: "Burn this." He went up to it with all speed and could not burn it. He turned back from there: "I was not able to find out what this spirit is."
+
+<!-- P3504726 -->
+(Kena, 4-3 to 6)
+
+<!-- P3504727 -->
+Then the gods said to Agni: "O Jatavedas (knower of all), find out what this unknown principle is." Agni agreed and ran to where the spirit was. Then the spirit asked Agni who he was. Agni answered, "I am Jatavedas." To the question "What is your power?" he said, "I can burn everything in this world." Then the spirit placed a blade of grass before Agni and said, "Burn this." Although Agni used all his strength, he could not burn it. Then Agni returned and admitted, "I was not able to find out what the nature of this spirit is."
+
+<!-- P3504728 -->
+अथ वायुमब्रुवन्वायवेतद्विजानीहि किमेतद्यक्षमिति तथेति (*atha vāyumabruvanvāyavetadvijānīhi kimetadyakṣamiti tatheti*) Then they said to Vayu: "Vayu, find out what this spirit is." "So be it," he said. तदभ्यद्रवत्त- मभ्यवदत्कोऽसीति वायुर्वा अह मस्मीत्यब्रवीन्मातरिश्वा वा अहमस्मीति (*tadabhyadravatta- mabhyavadatko 'sīti vāyurvā aha masmītyabravīnmātariśvā vā ahamasmīti*) He ran toward it; it said to him: "Who are you?" "I am Vayu," he said; "I am Matarishvan." तस्मिग्ंस्त्वयि किं वीर्यमित्यपीदग्ं सर्वमाददीय यदिदं पृथिव्यामिति (*tasmigṃstvayi kiṃ vīryamityapīdagṃ sarvamādadīya yadidaṃ pṛthivyāmiti*) "What power is in you, such as you are?" "I could take up all this that is on earth."
+
+<!-- P3504729 -->
+तस्मै तृणं निदधावेतदादत्स्वेति तदुपप्रेयाय सर्वजवेन तन्न शशाकादातुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति (*tasmai tṛṇaṃ nidadhāvetadādatsveti tadupapreyāya sarvajavena tanna śaśākādātuṃ sa tata eva nivavṛte naitadaśakaṃ vijñātuṃ yadetadyakṣamiti*) It placed a blade of grass before him: "Take this up." He went up to it with all speed and could not take it up. He turned back from there: "I was not able to find out what this spirit is."
+
+<!-- P3504730 -->
+(Kena. 3-7 to 10)
+
+<!-- P3504731 -->
+Then the gods said to Vayu: "O Vayu, find out the nature of that spirit and come back." Vayu agreed and ran toward it. When it asked "Who are you?" he said, "I am Vayu; I am Matarishvan." When it asked, "What power is in you?" he answered, "I can carry everything that is on the earth." Then the spirit placed a blade of grass before him and said, "Lift this." Vayu tried with all his speed, but he could not lift it. He too, unable to learn the nature of the spirit, turned back from there.
+
+<!-- P3504732 -->
+अथेंद्रमब्रुवन् मघवन्नेतद्विजानीहि किमेतद्यक्षमिति तथेति तदभ्यद्रवत्तस्मात्ति- रोदधे (*athendramabruvan maghavannetadvijānīhi kimetadyakṣamiti tatheti tadabhyadravattasmātti- rodadhe*) Then they said to Indra: "Maghavan, find out what this spirit is." "So be it," he said. He ran toward it; it vanished from him. स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहुशोभमानामुमाग्ं हैम- वतीं ताग्ं होवाच किमेद्यक्षमिति (*sa tasminnevākāśe striyamājagāma bahuśobhamānāmumāgṃ haima- vatīṃ tāgṃ hovāca kimedyakṣamiti*) In that same space he came upon a woman, most beautiful, Uma, daughter of Himavat; he said to her: "What is this spirit?"
+
+<!-- P3504733 -->
+(Kena. 3-11-12)
+
+<!-- P3504734 -->
+Then the gods sent Indra to learn the nature of this spirit; he agreed and ran to it. Then it disappeared from him. Afterwards, in that same space, he approached a woman who shone most attractively, and when he asked her, "Which is this spirit?" she,
+
+<!-- P3504735 -->
+सा ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति ततो हैव विदांचकार ब्रह्मेति (*sā brahmeti hovāca brahmaṇo vā etadvijaye mahīyadhvamiti tato haiva vidāñcakāra brahmeti*) said: "It is Brahman; in the victory of Brahman you are exalted." Then indeed he knew that it was Brahman.
+
+<!-- P3504736 -->
+(Ke. Na, 4-1)
+
+<!-- P3504737 -->
+She told him: "This is the Supreme Brahman. The victory of the gods is through its victory; your greatness is through its power." Thereupon he understood it to be Brahman. This story is a fitting illustration for the sentence "these hidden steps of the gods" in the verse of the Rigveda Samhita under discussion, and for Sayana's explanation of the same sentence as "hidden even from the gods".
+
+**Progress note:** Done through PDF page 822
