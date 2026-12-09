@@ -13847,4 +13847,92 @@ Niryana here can be said to mean the path of movement. (The ordinary meaning of 
 <!-- P3504553 -->
 सा हि दैवीरात्रिरभिप्रेता (*sā hi daivīrātrirabhipretā*) For that is meant as the divine night. ततो ब्रवीति रात्रिरादित्यस्य ज्योतिषः (*tato bravīti rātrirādityasya jyotiṣaḥ*) Therefore he says: the night of the light of Aditya. स एष भगवानादित्यो यदा जगदनुग्रहाय गर्भमुदकमात्मन्याधित्सरुत्तरादस्मादयनं प्रतिपद्यते तदैते हरयः रस हरणाः सुपर्णाः तस्य रश्मयः सर्वस्मादस्माल्लोकात् अर्कोदकानां आ- च्छादयंतः आदधानाः दिवं द्योतनवंतमेतमादित्यं प्रतिउत्पतंति (*sa eṣa bhagavānādityo yadā jagadanugrahāya garbhamudakamātmanyādhitsaruttarādasmādayanaṃ pratipadyate tadaite harayaḥ rasa haraṇāḥ suparṇāḥ tasya raśmayaḥ sarvasmādasmāllokāt arkodakānāṃ ā- cchādayantaḥ ādadhānāḥ divaṃ dyotanavantametamādityaṃ pratiutpatanti*) When this venerable Aditya, wishing for the good of the world to place the embryo, water, in himself, enters upon this northern course, then these golden-yellow ones, the carriers of juice, the fair-winged rays of his, covering and taking up the waters of the sun from this whole world, fly up to this shining Aditya in heaven. (Niruktavyakhya. 2-4)
 
-**Progress note:** Done through PDF page 791
+<!-- done W0155 (PDF pp. 791-795) -->
+<!-- P3504554 -->
+The movement of Aditya is of two kinds, one connected with the northern course and the other with the southern course. One is called white and the other dark. Here night is a synonym for the dark course. Sayana too has given the same explanation in his second meaning. यद्वा। (*yadvā|*) Or: कृष्णं नियोनां नियमनं रात्रिः (*kṛṣṇaṃ niyonāṃ niyamanaṃ rātriḥ*) the dark path is the restraining night. देवानां हि रात्रिर्दक्षिणायनं (*devānāṃ hi rātrirdakṣiṇāyanaṃ*) For the southern course is the night of the gods. तत्प्रति तस्मिन्वर्षाकाले इत्यर्थः (*tatprati tasminvarṣākāle ityarthaḥ*) The meaning is: in that rainy season. The night-time of the gods has the name southern course. When Aditya follows the northern course, all his rays spread through the world, gather water from all regions, and join Aditya again just at this night-time. This is the rainy season; the meaning is that in this season rain falls abundantly and
+
+<!-- P3504555 -->
+pours down. Explaining this white and dark, the Bhagavadgita says,
+
+<!-- P3504556 -->
+अग्निर्ज्योतिरहश्शुक्लः षण्मासा उत्तरायणं (*agnirjyotirahaśśuklaḥ ṣaṇmāsā uttarāyaṇaṃ*) Fire, light, day, the bright fortnight, the six months of the northern course; तत्र प्रयाता गच्छंति ब्रह्म ब्रह्मविदो जनाः (*tatra prayātā gacchanti brahma brahmavido janāḥ*) departing by it, the people who know Brahman go to Brahman. धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनं (*dhūmo rātristathā kṛṣṇaḥ ṣaṇmāsā dakṣiṇāyanaṃ*) Smoke, night, likewise the dark fortnight, the six months of the southern course; तत्र चांद्रमसं ज्योतिर्योगी प्राप्य निवर्तते (*tatra cāndramasaṃ jyotiryogī prāpya nivartate*) by it the yogi reaches the lunar light and returns. शुक्लकृष्णे गती ह्येते जगतश्शाश्वते मते (*śuklakṛṣṇe gatī hyete jagataśśāśvate mate*) These two paths, the white and the dark, are held to be eternal for the world; एतयो यॊत्यनावृत्तिमन्ययॊवर्तते पुनः (*etayo yòtyanāvṛttimanyayòvartate punaḥ*) by one a man goes to non-return, by the other he returns again. (Bhagavadgita. -824-26) **NOTE**
+
+<!-- P3504557 -->
+It is described by these sentences. Here there is not only a description of physical matters but also the results, good and bad, connected with moral conduct. It was said earlier, in explaining the matter of the path of the gods and the path of the fathers, that this has the names the path of light and the path of smoke. [of Chha. U. 5-10-3; Bri. U. 6-2-15]. On such grounds, although the author of the Nirukta gave simply night as the meaning of कृष्णं निरयणं (*kṛṣṇaṃ nirayaṇaṃ*) the dark path, Sayana has given the meaning देवानां रात्रिर्दक्षिणायनं (*devānāṃ rātrirdakṣiṇāyanaṃ*) the southern course is the night of the gods.
+
+<!-- P3504558 -->
+ऋतस्य नदनात्—उदकस्य स्थानादादित्यमंडलात् (*ṛtasya nadanāt—udakasya sthānādādityamaṇḍalāt*) From the roaring of the rita, from the place of water, from the orb of Aditya. The meaning given is: from the orb of Aditya, which is the place of origin of water. The word rita here means water. [It was stated earlier, in the respective contexts, that the word rita has many meanings such as truth and the path of Aditya.] The author of the Nirukta has read the word rita among the names of water (Ni. 2-24). In about seventy verses of the Rigveda Samhita the word rita means simply water. In the Nirukta all these words are put together: ऋतं योनि (*ṛtaṃ yoni*) rita, the source; ऋतस्य योनिः (*ṛtasya yoniḥ*) the source of rita; सत्यं (*satyaṃ*) truth; नीरं (*nīraṃ*) water. Even if the word rita is taken to mean truth, then, according to the view of some philosophers that water is the original principle of the universe, it is understood as water, which is of the nature of truth. But,
+
+<!-- P3504559 -->
+यद्ध त्यन्मित्रावरुणावृतादध्याददाथे अनृतं स्वेन मन्युना दक्षस्य स्वेन मन्युना (*yaddha tyanmitrāvaruṇāvṛtādadhyādadāthe anṛtaṃ svena manyunā dakṣasya svena manyunā*) When, O Mitra and Varuna, you took the untrue from the true with your own wrath, with the wrath of skill, युवो रित्थाधि सद्मस्वपश्यामु हिरण्ययं (*yuvo ritthādhi sadmasvapaśyāmu hiraṇyayaṃ*) thus in your seats we saw the golden one ... धीभिश्चन मनसा स्वेभिरक्षभिः सोमस्य स्वेभिरक्षभिः (*dhībhiścana manasā svebhirakṣabhiḥ somasya svebhirakṣabhiḥ*) with thoughts and with mind, with our own eyes, with our own eyes, of Soma. (Rigveda Samhita 1-125-2) **NOTE**
+
+<!-- P3504560 -->
+In this verse, for ऋतादनृतमुददाथे (*ṛtādanṛtamudadāthe*) you drew the untrue from the true, the meaning is: ऋतात्—आदित्यात् (*ṛtāt—ādityāt*) from the true, that is, from Aditya; अनृतं शोषणस्वभावं (*anṛtaṃ śoṣaṇasvabhāvaṃ*) the untrue is of a drying nature, namely water. So the word rita means Aditya and the word anrita means water. And Sayana has explained that the epithet anrita for water shows the impermanent state of water. As said in the Upanishads and elsewhere, what is eternal may be understood as truth and what is not eternal as untruth. Although this view fits only the meaning of the verse cited, the word anrita
+
+<!-- P3504561 -->
+is rarely used as a synonym for water.
+
+<!-- P3504562 -->
+घृतेन—घृतमित्युदकनाम (*ghṛtena—ghṛtamityudakanāma*) By ghrita: ghrita is a name of water (Ni. 2-62). Ghrita is a name that is a synonym of water. It is formed from the root ghri, which has the sense of sprinkling. जिघर्तेः सिंचति कर्मणः (*jigharteḥ siñcati karmaṇaḥ*) From jighartih, in the sense of sprinkling.
+
+<!-- P3504563 -->
+To the latter half अपवृत्रस्तनाद्यते स्यादिद् घृतेन पृथिवी (*apavṛtrastanādyate syādid ghṛtena pṛthivī*) the clouds thunder, there would be, the earth is covered with ghrita, the authors of the Nirukta have stated that another meaning is also possible.
+
+<!-- P3504564 -->
+आथा स ब्राह्मणं भवत्यग्निर्वा इतो वृष्टिं समीरयेति धामुच्छद्दिवि खलुभूता वर्षति मरुतः सृष्टां वृष्टिं नयंति (*āthā sa brāhmaṇaṃ bhavatyagnirvā ito vṛṣṭiṃ samīrayeti dhāmucchaddivi khalubhūtā varṣati marutaḥ sṛṣṭāṃ vṛṣṭiṃ nayanti*) Then there is a Brahmana passage: Agni indeed sends forth rain from here; the Maruts lead the released rain. **NOTE** यदाखलु असावादित्योऽग्निं रश्मिभिः पर्यावर्ततेऽथ वर्षतीति (*yadākhalu asāvādityo 'gniṃ raśmibhiḥ paryāvartate 'tha varṣatīti*) When that Aditya turns Agni back with his rays, then it rains.
+
+<!-- P3504565 -->
+There is a Brahmana sentence: "Agni sends forth rain from this world." How is that? Agni, in the form of smoke, reaches the atmosphere, becomes a cloud and pours down rain. "When Aditya makes Agni turn back with his rays, rain falls." There is also another Brahmana sentence like this, and so a meaning referring to Agni is also given.
+
+<!-- P3504566 -->
+आ अववृत्रन् (*ā avavṛtran*) They turned toward: अर्वाज् आगच्छति (*arvāj āgacchati*) he comes downward. The meaning is: facing toward, or when they come facing downward.
+
+<!-- P3504567 -->
+सुवर्णाः—शोभनपतना रश्मयः (*suvarṇāḥ—śobhanapatanā raśmayaḥ*) Suvarnah: the rays of beautiful flight. It is a synonym name for the rays, meaning those that move attractively. The word suvarna is read among the names of rays (Ni. 2-13) and among the names of horses (Ni. 2-26).
+
+<!-- P3504568 -->
+It is also used in the senses of bird, arrow and so on. Whichever meaning is given, it means those that have a great trembling. The many meanings of this word and the distinctive character of this epithet have been explained in detail on page 421 of this same part.
+
+<!-- P3504569 -->
+Now the second section.
+
+<!-- P3504570 -->
+The second section.
+
+<!-- P3504571 -->
+अग्निरस्मि जन्मना जातवेदा घृतं मे चक्षुरमृतं म आसन् (*agnirasmi janmanā jātavedā ghṛtaṃ me cakṣuramṛtaṃ ma āsan*) I am Agni by birth, Jatavedas; ghee is my eye, immortality is in my mouth. अर्कस्त्रिधातू रजसो विमानोऽजस्रो घर्मो हविरस्मि नाम (*arkastridhātū rajaso vimāno 'jasro gharmo havirasmi nāma*) I am the threefold-natured arka, the measurer of the atmosphere, the unfailing heat; I am the oblation by name. (Ri. Nam. 3-26-7) **NOTE** अहमस्मि प्रथमजा ऋतस्य पूर्वं देवेभ्यो अमृतस्य नाम (*ahamasmi prathamajā ṛtasya pūrvaṃ devebhyo amṛtasya nāma*) I am the first-born of the order, before the gods, the name of immortality. यो मा ददाति स इदेव मावदहमन्न मन्न- मदंतमद्मि (*yo mā dadāti sa ideva māvadahamanna manna- madantamadmi*) Whoever gives me, he alone preserves me; I eat the one who eats food. इति सहज्ञाता प्रादुर्बभूवैवं तं व्याजहारायं तमूत्मास मध्यात्मजमंतिकमन्मस्या या चचक्षेति (*iti sahajñātā prādurbabhūvaivaṃ taṃ vyājahārāyaṃ tamūtmāsa madhyātmajamantikamanmasyā yā cacakṣeti*) Thus knowing himself he appeared and so addressed him. (2) **NOTE**
+
+<!-- P3504572 -->
+अग्निरस्मि जन्मना जातवेदा घृतं मे चक्षुरमृतं म आसन् (*agnirasmi janmanā jātavedā ghṛtaṃ me cakṣuramṛtaṃ ma āsan*) I am Agni by birth, Jatavedas; ghee is my eye, immortality is in my mouth. अर्कस्त्रिधातू रजसो विमानोऽजस्रो घर्मो हविरस्मि नाम (*arkastridhātū rajaso vimāno 'jasro gharmo havirasmi nāma*) I am the threefold-natured arka, the measurer of the atmosphere, the unfailing heat; I am the oblation by name. (2)
+
+<!-- P3504573 -->
+I, who am famous by the name of Agni, know everything by the very nature of my origin. Ghee is my luminous eye. Immortality is in my mouth. I am also the life-breath divided into three parts in the form of wind. I am also the presiding deity of the atmosphere. Aditya, who is free from decay and is of luminous nature, is my transformation, and I am also the oblation fit to be enjoyed.
+
+<!-- P3504574 -->
+Sayana has described the meaning of this verse in two ways. In the first meaning he explains that Agni exists in his nature as the Supreme Principle and pervades the earth, the atmosphere and the heaven in the forms of the enjoyer and the enjoyed; in the second meaning he says that the all-self nature of Agni is also set out. And further,
+
+<!-- P3504575 -->
+He has explained that Agni, praised by the seers born in the family of Kushika, himself declares his experience of the Supreme Principle by the mantra अहमस्मि जन्मना जातवेदाः (*ahamasmi janmanā jātavedāḥ*) I am Jatavedas by birth and by the mantra त्रिभिः पवित्रैः (*tribhiḥ pavitraiḥ*) with three purifiers.
+
+<!-- P3504576 -->
+साक्षात्कृतपरतत्त्वरूपः अग्निः द्व्यृचेन स्वात्मनः सर्वात्मकत्वानुभवमाविष्करोति (*sākṣātkṛtaparatattvarūpaḥ agniḥ dvyṛcena svātmanaḥ sarvātmakatvānubhavamāviṣkaroti*) Agni, who has directly realized the nature of the Supreme Principle, makes known by a pair of verses the experience of his own self as the self of all. Agni has directly realized the nature of the Supreme Brahman and has made clear by two verses the state of being the self of all that arose in him from it.
+
+<!-- P3504577 -->
+भोक्तृभोग्यभावेन द्विविधं हि इदं जगत् (*bhoktṛbhogyabhāvena dvividhaṃ hi idaṃ jagat*) This world is of two kinds, by being enjoyer and enjoyed. एतावद्वा इदमन्नं चैवान्नादश्च सोम एवान्नमग्निरन्नादः (*etāvadvā idamannaṃ caivānnādaśca soma evānnamagnirannādaḥ*) All this is just food and the eater of food; Soma is the food, Agni the eater of food (Bri. U. 1-4-6). तत्र सकल भोक्तृवर्ग रूपेणान्ना- दोऽग्निः (*tatra sakala bhoktṛvarga rūpeṇānnā- do 'gniḥ*) There Agni is the eater of food in the form of the entire class of enjoyers. स च अग्निवाय्वादित्यभेदेन त्रेधा भूत्वा पृथिव्यंतरिक्षद्युलोकान- धितिष्ठति (*sa ca agnivāyvādityabhedena tredhā bhūtvā pṛthivyantarikṣadyulokāna- dhitiṣṭhati*) And he, becoming threefold by the distinction of Agni, Vayu and Aditya, presides over the earth, the atmosphere and the heavenly world. स त्रेधा आत्मानं व्यभजत (*sa tredhā ātmānaṃ vyabhajata*) He divided himself threefold. आदित्यं तृतीयं वायुं तृतीयं (*ādityaṃ tṛtīyaṃ vāyuṃ tṛtīyaṃ*) Aditya as a third, Vayu as a third. Thus (Bri. U. 1-2-3).
+
+<!-- P3504578 -->
+This world exists in two ways, in the form of the enjoyer and in the form of the enjoyed. This matter is explained in the Brihadaranyaka Upanishad: in this world, which is of two kinds, food and the eater of food, Soma is the food, and Agni is both the food and the eater of food. The sentence of the Brihadaranyaka Upanishad, which is the authority for this, is also cited: Agni, the enjoyer, in the threefold form of Agni, Vayu and Aditya, pervades all the three worlds, the earth, the atmosphere and the heavenly world.
+
+<!-- P3504579 -->
+अहमस्मि जन्मना जातवेदा—श्रवणमननादिसाधननिरपेक्षेण स्वभावत एव साक्षा- त्कृतपरतत्त्वरूपः अस्मि (*ahamasmi janmanā jātavedā—śravaṇamananādisādhananirapekṣeṇa svabhāvata eva sākṣā- tkṛtaparatattvarūpaḥ asmi*) I am Jatavedas by birth: independent of means such as hearing and reflection, I am by my very nature one who has directly realized the nature of the Supreme Principle. In this sentence the word jatavedas is explained as one who is born manifest and has the nature of the Supreme Principle. For the nature of the Supreme Brahman to be known, the means well known are hearing what is said in the Upanishads and the like, reflecting on what has been heard (examining it with the mind), and thereafter meditating always on that nature. But Agni, not needing the help of such means to realize the Supreme Principle, exists knowing the Supreme Principle fully by nature and having made it directly evident; that experience is explained by the words I am.
+
+<!-- P3504580 -->
+घृतं मे चक्षुः—विश्वस्य विभासकं मम स्वभावभूतप्रकाशात्मकं चक्षुस्तद् घृतं इदानीं तत् अत्यंतं दीप्तं (*ghṛtaṃ me cakṣuḥ—viśvasya vibhāsakaṃ mama svabhāvabhūtaprakāśātmakaṃ cakṣustad ghṛtaṃ idānīṃ tat atyantaṃ dīptaṃ*) Ghee is my eye: my eye, which illumines the universe and is of the nature of luminosity that is my own, is ghrita; now it is extremely bright. The word ghrita is stated among the names of water (Ni. 1-14). The word chakshus is explained as formed either from the root khya, which conveys the sense of making manifest, or from the root chakshi, which means seeing: चक्षुः ख्यातेर्वा चष्टेर्वा (*cakṣuḥ khyātervā caṣṭervā*) the eye is from khyati or from chashti (Ni. 4-3). The meaning explained is that his own form, which is of the nature of the Supreme Brahman illuminating the whole world, the form (the form of lightning fire) that makes everything else shine and itself exists in light, shines with unsurpassed brightness. By this very form Agni has made manifest the fire form that he has in his state in the heavenly world. In the preceding sentence the nature of knowledge was stated; by this sentence existence as pure being is stated.
+
+<!-- P3504581 -->
+In अमृतं म आसन् (*amṛtaṃ ma āsan*) immortality is in my mouth, the word amrita is explained by the authors of the Nirukta as मरणधर्मरहितं (*maraṇadharmarahitaṃ*) free from the nature of death (Ni. 2-20). It is also stated among the names of water (Ni. 2-24). Here it is explained that it is used in the sense of the fruit of action, दिव्यादिव्यविविधविषयोप- भोगात्मकं कर्मफलं (*divyādivyavividhaviṣayopa- bhogātmakaṃ karmaphalaṃ*) the fruit of action consisting of the enjoyment of various objects, divine and undivine, that is, the fruit of each action that produces happiness experienced by all in these three ways, that can be enjoyed in worlds such as heaven or in this world **NOTE**; and it is described that this form of the fruit of action also exists मम आसन् (*mama āsan*) in my mouth, from the mouth of Agni, who exists in the nature of the Supreme Brahman, and it is stated clearly that Agni exists in the form of bliss. Since the state of the Self as being, consciousness and bliss is thus stated in Agni, and since सकल भोक्तृवर्गात्मना अवस्थानात् (*sakala bhoktṛvargātmanā avasthānāt*) because he stands as the self of the entire class of enjoyers, a quality is not separate from the possessor of the quality, it is explained that Agni, who has taken the transformed form of the enjoyed, may take the form of an enjoyer other than himself, yet exists in his own natural form as the enjoyer fit to experience every kind of enjoyed object; and thus the state of the Supreme Brahman, in the identity of quality and possessor of quality in Agni, is set out.
+
+<!-- P3504582 -->
+अर्कः—जगत्स्रष्टाप्राणः (*arkaḥ—jagatsraṣṭāprāṇaḥ*) Arka: the life-breath that creates the world. The word arka is stated among the names of food (Ni. 3-9) and among the names of the thunderbolt (Ni. 2-11), and is used in the senses of god, mantra, food and tree (Ni. 5-4). Here the meaning explained is that it is Vayu, existing in the form of the life-breath, who creates the world, and a Brahmana sentence that supports this meaning is cited: "He went about worshipping; as he worshipped, आपो अजायंत अर्चते वै मे कमभूदिति तदेवार्कस्य अर्कत्वं (*āpo ajāyanta arcate vai me kamabhūditi tadevārkasya arkatvaṃ*) waters were born; he thought, for me who worship, happiness has indeed arisen; that is the arka-hood of the arka" (Sha. Bra. 10-6-3).
+
+**Progress note:** Done through PDF page 795
