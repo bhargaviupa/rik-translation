@@ -10387,4 +10387,143 @@ Dhiyah: intelligence, thought. Yaska says prajna; Skandasvamin says कर्म
 <!-- P3503425 -->
 Virajati: the commentator explains this as illumines in a special way, that is, she makes bright to a great degree, urges, rouses. This word is the third person singular of the root raj; its sense may be given as shine, preside, govern, brighten. Dhiyo virajati means she urges the mind to engage in good deeds, or she is the one who makes our mind cheerful; such is the meaning.
 
-**Progress note:** Done through PDF page 563
+<!-- done W0112 (PDF pp. 563-569) -->
+<!-- P3503426 -->
+Thus in the eleventh chapter of the Nirukta commentary composed by the revered sage Yaska,
+
+<!-- P3503427 -->
+the twenty-seventh section is completed.
+
+<!-- P3503428 -->
+Now the twenty-eighth section: अथ अष्टाविंशति खंडः (*atha aṣṭāviṃśati khaṇḍaḥ*)
+
+<!-- P3503429 -->
+The twenty-eighth section.
+
+<!-- P3503430 -->
+यद्वाग्वदंत्यविचेतनानि राष्ट्री देवानां निषसाद मंद्रा (*yadvāgvadantyavicetanāni rāṣṭrī devānāṃ niṣasāda mandrā*) When speech utters things devoid of understanding, the sovereign queen of the gods, the delightful one, sat down. चतस्र ऊर्जं दुदुहे पयांसि क्व स्विदस्याः परमं जगाम (*catasra ūrjaṃ duduhe payāṃsi kva svidasyāḥ paramaṃ jagāma*) She milked out strength and waters in the four directions; whither has her highest part gone? (Rigveda Samhita 8-100-10) यद्वाग्वदंत्यविचेतनान्यविज्ञातानि राष्ट्री देवानां निषसाद मंद्रा मदना चतस्रोऽनु दिश ऊर्जं दुदुहे पयांसि क्व स्विदस्याः परमं जिगामेति यत्पृथ्वीं गच्छतीति वा यदादित्यरश्मयो हरंतीति वा तस्या एषापरा भवति (*yadvāgvadantyavicetanānyavijñātāni rāṣṭrī devānāṃ niṣasāda mandrā madanā catasro 'nu diśa ūrjaṃ duduhe payāṃsi kva svidasyāḥ paramaṃ jigāmeti yatpṛthvīṃ gacchatīti vā yadādityaraśmayo harantīti vā tasyā eṣāparā bhavati*) When speech utters things devoid of understanding and not understood, the sovereign queen of the gods, the delightful one, the gladdening one, sat down; along the four directions she milked out strength and waters; whither has her highest part gone? That is, whether it goes to the earth or the rays of the sun carry it off. Of her there is this other verse. 28. यद्वाग्वदंत्यविचेतनानि राष्ट्री देवानां निषसाद मंद्रा (*yadvāgvadantyavicetanāni rāṣṭrī devānāṃ niṣasāda mandrā*) When speech utters things devoid of understanding, the sovereign queen of the gods, the delightful one, sat down. चतस्र ऊर्जं दुदुहे पयांसि क्वस्विदस्याः परमं जगामु (*catasra ūrjaṃ duduhe payāṃsi kvasvidasyāḥ paramaṃ jagāmu*) She milked out strength and waters in the four directions; whither has her highest part gone?
+
+<!-- P3503431 -->
+He cites the mantra that is in praise of speech. The speech of the middle region, in the form of an unintelligible thunder with no clear meaning, gives delight to the deities of the middle region, makes its sound and spreads over the work of rain. Then it pours water in all four directions. Where has the own highest nature of this speech of the middle region hidden itself? Who has known its true nature? Such is the meaning.
+
+<!-- P3503432 -->
+यद्वाग्वदंत्यविचेतनान्यविज्ञातानि राष्ट्री देवानां निषसाद मंद्रामदना (*yadvāgvadantyavicetanānyavijñātāni rāṣṭrī devānāṃ niṣasāda mandrāmadanā*) When speech utters things devoid of understanding and not understood, the sovereign queen of the gods, the delightful one, the gladdening one, sat down. चतस्रोऽनु दिश ऊर्जं दुदुहे पयांसि (*catasro 'nu diśa ūrjaṃ duduhe payāṃsi*) Along the four directions she milked out strength and waters. क्वस्विदस्याः परमं जगामु (*kvasvidasyāḥ paramaṃ jagāmu*) Whither has her highest part gone? यत्पृथिवीं गच्छतीति वा यदादित्यरश्मयो हरंतीति वा (*yatpṛthivīṃ gacchatīti vā yadādityaraśmayo harantīti vā*) That is, whether it goes to the earth or the rays of the sun carry it off.
+
+<!-- P3503433 -->
+He explains the meaning of the mantra. Rashtri means sovereign queen. Svit is an indeclinable that indicates a question. Since verbal roots that mean going are also used in the sense of knowing, the meaning becomes: who is able to know whether the essence of this goes to the earth or the rays of the sun draw it away?
+
+<!-- P3503434 -->
+तस्या एषापरा भवति (*tasyā eṣāparā bhavati*) Of her there is this other verse. 28.
+
+<!-- P3503435 -->
+To show the great sovereignty of this speech of the middle region, which pervades all living beings and expresses every meaning, he cites another mantra further on.
+
+<!-- P3503436 -->
+यद्वाग्वदंत्यविचेतनानि राष्ट्री देवानां निषसाद मंद्रा (*yadvāgvadantyavicetanāni rāṣṭrī devānāṃ niṣasāda mandrā*) When speech utters things devoid of understanding, the sovereign queen of the gods, the delightful one, sat down. चतस्र ऊर्जं दुदुहे पयांसि क्व स्विदस्याः परमं जगामु (*catasra ūrjaṃ duduhe payāṃsi kva svidasyāḥ paramaṃ jagāmu*) She milked out strength and waters in the four directions; whither has her highest part gone? (10)
+
+<!-- P3503437 -->
+The goddess of the speech of the middle region, who shines by her own lordship and gives delight to the deities, when she sat down in the sacrificial ground uttering words that do not become clear to the understanding of men, then milked food and water in all four directions. Where and how the highest original essence of this goddess of speech has gone, no one knows.
+
+<!-- P3503438 -->
+For this verse and the next verse, Yaska has given the etymology in order to provide an illustration regarding the goddess of speech.
+
+<!-- P3503439 -->
+यद्वाग्वदंत्यविचेतनान्यविज्ञातानि राष्ट्री देवानां निषसाद मंद्रा मदना चतस्रोऽनु दिश ऊर्जं दुदुहे पयांसि क्व स्विदस्याः परमं जगामेति यत्पृथिवीं गच्छतीति वा यदादित्यरश्मयो हरंतीति वा (*yadvāgvadantyavicetanānyavijñātāni rāṣṭrī devānāṃ niṣasāda mandrā madanā catasro 'nu diśa ūrjaṃ duduhe payāṃsi kva svidasyāḥ paramaṃ jagāmeti yatpṛthivīṃ gacchatīti vā yadādityaraśmayo harantīti vā*) When speech utters things devoid of understanding and not understood, the sovereign queen of the gods, the delightful one, the gladdening one, sat down; along the four directions she milked out strength and waters; whither has her highest part gone? That is, whether it goes to the earth or the rays of the sun carry it off.
+
+<!-- P3503440 -->
+(Ni. 11-28)
+
+<!-- P3503441 -->
+When the goddess of speech (or the speech of the middle region, that is, the thunder of the clouds in the atmosphere), delighting the gods, sits in their midst like a queen and utters words that no one understands, that is, words that are mere sound with a meaning that cannot be known, then the four directions milk out milk, food and water in abundance. But where does the excellent part of that goddess go? Does that excellent part go to the earth, or do the rays of the sun carry it away? (No one knows this.)
+
+<!-- P3503442 -->
+If in the present verse the goddess of speech is understood as the speech of the middle region, then in the view that the thunder of the clouds in the atmosphere means the thunderbolt, this goddess of speech is the lightning that shines brilliantly in the midst of the clouds when they cover the atmosphere, the queen who sits shining among the gods. The thunder that comes from the mass of clouds is the indistinct words of the goddess of speech, that is, words which, though sounding, seem not to be understood. When the goddess of speech makes this widely loved sound, the rain that falls in torrents in all four directions is described by the sage figuratively as milk, as water and as food. But no one knows what the excellent form of this goddess is. Whether it returns again to the earth or is carried off by the rays of the sun and goes to the sun (to heaven), no one knows anything of it; in this way the sage has expressed the greatness of the goddess of speech and the littleness of men.
+
+<!-- P3503443 -->
+Here the twenty-eighth section in the eleventh chapter of the Nirukta composed by the revered sage Yaska is completed.
+
+<!-- P3503444 -->
+Now the twenty-ninth section: अथ एकोनत्रिंशति खंडः (*atha ekonatriṃśati khaṇḍaḥ*) The twenty-ninth section.
+
+<!-- P3503445 -->
+देवीं वाचमजनयंत देवास्तां विश्वरूपाः पशवो वदंति (*devīṃ vācamajanayanta devāstāṃ viśvarūpāḥ paśavo vadanti*) The gods generated the divine speech; the animals of all forms speak it. सानो मंद्रेषमूर्जं दुहाना धेनुर्वागस्मानुप सुष्टुतैतु (*sāno mandreṣamūrjaṃ duhānā dhenurvāgasmānupa suṣṭutaitu*) May that speech, a cow yielding to us delight, food and strength, come to us well praised.
+
+<!-- P3503446 -->
+(Rigveda Samhita 8-100-11) देवीं वाचमजनयंत देवास्तां सर्वरूपाः पशवो वदंति व्यक्तवाचश्चाव्यक्तवाचश्च सा नो मदनान्नं च रसं च दुहानाधेनुर्वागस्मानुपैतु (*devīṃ vācamajanayanta devāstāṃ sarvarūpāḥ paśavo vadanti vyaktavācaścāvyaktavācaśca sā no madanānnaṃ ca rasaṃ ca duhānādhenurvāgasmānupaitu*) The gods generated the divine speech; the animals of all forms speak it, those of clear speech and those of unclear speech; may that speech, yielding to us delight, food and sap like a cow, come to us, well praised; the last word of this is sushtuta joined with the name Sumati. राकेति देवपत्न्यामिति नैरुक्ताः पौर्णमास्याविति याज्ञिका या पूर्वा पौर्णमासी सानुमतिर्योत्तरा सा राकेति विज्ञायतेऽनुमतिः सुमननात्तस्या एषा भवति (*rāketi devapatnyāmiti nairuktāḥ paurṇamāsyāviti yājñikā yā pūrvā paurṇamāsī sānumatiryottarā sā rāketi vijñāyate 'numatiḥ sumananāttasyā eṣā bhavati*) Raka, as the two wives of the gods, say the etymologists; as the two full-moon days, say the ritualists; the earlier full-moon day is Anumati and the later is Raka, so it is known; Anumati is so called from her favourable thinking; of her is this verse. 29.
+
+<!-- P3503447 -->
+देवीं वाचमजनयंत देवास्तां विश्वरूपा पशवो वदंति (*devīṃ vācamajanayanta devāstāṃ viśvarūpā paśavo vadanti*) The gods generated the divine speech; the animals of all forms speak it. सा नो मंद्रेषमूर्जं दुहाना धेनुर्वागस्मानुप सुष्टुतैतु (*sā no mandreṣamūrjaṃ duhānā dhenurvāgasmānupa suṣṭutaitu*) May that speech, a cow yielding to us delight, food and strength, come to us well praised.
+
+<!-- P3503448 -->
+(Rigveda Samhita 6-2-3)
+
+<!-- P3503449 -->
+He cites the mantra that sets forth the glory of the speech of the middle region. The deities of the middle region created the speech of the middle region, which shines or gives water. All living beings speak of this goddess. May this praised and gladdening speech, giving us food and ghee and other juices through the giving of rain, and delighting us, praised by us, come to us.
+
+<!-- P3503450 -->
+देवीं वाचमजनयंत देवस्तां सर्वरूपाः पशवो वदंति व्यक्तवाचश्चाव्यक्तवाचश्च (*devīṃ vācamajanayanta devastāṃ sarvarūpāḥ paśavo vadanti vyaktavācaścāvyaktavācaśca*) The gods generated the divine speech; the animals of all forms speak it, those of clear speech and those of unclear speech. सा नो मदनाऽन्नं च रसं च दुहाना धेनुर्वागस्मानु पैतु सुष्टुता (*sā no madanā 'nnaṃ ca rasaṃ ca duhānā dhenurvāgasmānu paitu suṣṭutā*) May that speech, yielding to us delight, food and sap like a cow, come to us, well praised.
+
+<!-- P3503451 -->
+He explains the meaning of the mantra. That all living beings speak it means that animals other than man speak indistinctly and the others speak distinctly. Men and the like have distinct speech; cattle and the like have indistinct speech.
+
+<!-- P3503452 -->
+अनुमतीराके देवपत्न्याविति नैरुक्ताः (*anumatīrāke devapatnyāviti nairuktāḥ*) Anumati and Raka are two wives of the gods, say the etymologists. पौर्णमूस्याविति याज्ञिकाः (*paurṇamūsyāviti yājñikāḥ*) They are two full-moon days, say the ritualists. या पूर्वा पौर्णमासी साऽनुमतिः (*yā pūrvā paurṇamāsī sā 'numatiḥ*) The earlier full-moon day is Anumati, योत्तरासाराका (*yottarāsārākā*) and the later one is Raka, इति विज्ञायते (*iti vijñāyate*) so it is known.
+
+<!-- P3503453 -->
+Beginning to explain the meaning of these two deities who move together, he shows the difference of opinion on this matter. The opinion of the authors of the Nirukta is that the two are goddesses, wives of the gods, with the two names Anumati and Raka. They are mentioned together to show that their meaning is similar. In their view they are wives of the gods of the middle region. But the ritualists say Paurnamasi. Because they are presiding deities of time and companions of the moon, they are mentioned in the position of the full-moon days. For this the Brahmana mantra is also shown as authority. When the moon is lacking one digit, she is called Anumati, and when the moon is full she is called Raka. Thus there is a difference of opinion on this matter.
+
+<!-- P3503454 -->
+अनुमतिरनुमननात् (*anumatiranumananāt*) Anumati is so called from favourable thinking. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her is this verse. 29.
+
+<!-- P3503455 -->
+He shows the etymology of the word Anumati. Since the sages and deities and others have consented that she be present on the fourteenth day lacking one digit, she is called Anumati. When the prefix anu stands before the root man, the suffix kric is added and the n of the root is dropped. The mantra that follows is in praise of Anumati.
+
+<!-- P3503456 -->
+देवीं वाचमनजनयंत देवास्तां विश्वरूपाः पशवो वदंति (*devīṃ vācamanajanayanta devāstāṃ viśvarūpāḥ paśavo vadanti*) The gods generated the divine speech; the animals of all forms speak it. सा नो मंद्रेषमूर्जं दुहाना धेनुर्वागस्मानुप सुष्टुतैतु (*sā no mandreṣamūrjaṃ duhānā dhenurvāgasmānupa suṣṭutaitu*) May that speech, a cow yielding to us delight, food and strength, come to us well praised. (11)
+
+<!-- P3503457 -->
+The gods produced the shining goddess of speech. The animals, with their various kinds of sap, praise that same goddess of speech. May that same goddess of speech, delighting us and yielding to us food and juices such as milk, taking the form of a cow with abundant milk, and being greatly praised, show us her kindness.
+
+<!-- P3503458 -->
+Yaska's Nirukta on this verse is as follows:
+
+<!-- P3503459 -->
+देवीं वाचमजनयंत देवास्तां सर्वरूपाः पशवो वदंति व्यक्तवाचश्चाव्यक्तवाचश्च सा नो मदनान्नं च सरं च दुहाना धेनुर्वागस्मानुपैतु सुष्टुता॥ (*devīṃ vācamajanayanta devāstāṃ sarvarūpāḥ paśavo vadanti vyaktavācaścāvyaktavācaśca sā no madanānnaṃ ca saraṃ ca duhānā dhenurvāgasmānupaitu suṣṭutā‖*) The gods generated the divine speech; the animals of all forms speak it, those of clear speech and those of unclear speech; may that speech, yielding to us delight, food and sap like a cow, come to us, well praised. (Ni. 11-29)
+
+<!-- P3503460 -->
+The gods created the goddess of speech. This speech, which is the form of the goddess of speech (or these words, this language), is used by all living beings of various forms; that is, men and the like speak sentences made up of distinct words and meaning, while cattle and the like produce indistinct and unclear sounds that are not made of letters. These are called indistinct speech, that is, the purport of these indistinct sounds is not understood by men. May the goddess of speech, who has the nature of such distinct and indistinct sound, come near to us, dear to us like a cow that yields milk, yielding abundantly, that is, bestowing, wholesome food, that is, milk, ghee and the like, and juices, that is, nourishing foods produced from plants and the like; and may she be praised by us. Such is the purport of the etymology.
+
+<!-- P3503461 -->
+Thus in the eleventh chapter of the Nirukta composed by the revered sage Yaska, the twenty-ninth section is completed.
+
+<!-- P3503462 -->
+Now the thirtieth section: अथ त्रिंशति खंडः (*atha triṃśati khaṇḍaḥ*) The thirtieth section.
+
+<!-- P3503463 -->
+अन्विदनुमते त्वं मन्यासै शं च नस्कृधि (*anvidanumate tvaṃ manyāsai śaṃ ca naskṛdhi*) O Anumati, may you consent, and bring us well-being. क्रत्वे दक्षाय नो हि सु प्रण आयूंषि तारिषः (*kratve dakṣāya no hi su praṇa āyūṃṣi tāriṣaḥ*) For our resolve and our skill, advance our lives. (Tai. Sam. 2-2-11) अनुमन्यस्वानुमते त्वं सुखं च नः कुर्वन्नन्नं च नोऽपत्याय हि प्रवर्धय च न आयू राका रातेर्दानकर्मणस्तस्या एषा भवति (*anumanyasvānumate tvaṃ sukhaṃ ca naḥ kurvannannaṃ ca no 'patyāya hi pravardhaya ca na āyū rākā rāterdānakarmaṇastasyā eṣā bhavati*) Consent, O Anumati; making us happy and giving us food, increase our offspring and our lives. Raka is from the root rati, which denotes the act of giving; of her is this verse. 30.
+
+<!-- P3503464 -->
+अन्विदनुमते त्वं मन्यासै शं च नस्कृधि (*anvidanumate tvaṃ manyāsai śaṃ ca naskṛdhi*) O Anumati, may you consent, and bring us well-being. क्रत्वे दक्षाय नो हिनु प्रण आयूंषि तारिषः (*kratve dakṣāya no hinu praṇa āyūṃṣi tāriṣaḥ*) For our resolve and our skill, advance our lives. (Ya. Va. Sam. 34-8)
+
+<!-- P3503465 -->
+He cites the mantra that is in praise of Anumati. O full-moon day with the moon lacking one digit, know our praise. Make us happy; urge us for the accomplishment of our resolve. Increase our life span.
+
+<!-- P3503466 -->
+Raka: रातेर्दानकर्मणः (*rāterdānakarmaṇaḥ*) from the root rati, which denotes the act of giving. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her is this verse. 30.
+
+<!-- P3503467 -->
+He shows the derivation of the word Raka. To the root ra, which has the sense of giving, the suffix ka is added by the sutra beginning Kridadhara, in the sense of the cause of the giving of an oblation. On the fifteenth day, the full-moon night when the moon is full, the priest gives the oblation to the gods in this full-moon rite. The mantra that follows sets forth the praise of Raka.
+
+<!-- P3503468 -->
+Thus in the eleventh chapter of the Nirukta commentary composed by the revered sage Yaska, the thirtieth section has come to an end.
+
+<!-- P3503469 -->
+Now the thirty-first section: अथ एकत्रिंशति खंडः (*atha ekatriṃśati khaṇḍaḥ*) The thirty-first section.
+
+<!-- P3503470 -->
+राकामहं सुहवां सुष्टुती हुवे शृणोतु नः सुभगा बोधतु त्मना (*rākāmahaṃ suhavāṃ suṣṭutī huve śṛṇotu naḥ subhagā bodhatu tmanā*) I call Raka, easy to invoke, with good praise; may the fortunate one hear us and understand of her own accord. सीव्यत्वपः सूच्याच्छिद्यमानयाददातु वीरं शतदाय मुक्थ्यं (*sīvyatvapaḥ sūcyācchidyamānayādadātu vīraṃ śatadāya mukthyaṃ*) May she sew the work with a needle that does not break; may she give a hero, worthy of praise, bringing a hundred gifts. (Rigveda Samhita 2-32-4) राकामहं सुह्वानां सुष्टुत्याह्वये शृणोतु नः सुभगा बोधत्मना सीव्यत्वपः प्रजननकर्म सूच्याच्छिद्यमानया सूची सीव्यतेर्ददातु वीरं शतप्रदमुक्थ्यं वक्तव्यप्रशं सं (*rākāmahaṃ suhvānāṃ suṣṭutyāhvaye śṛṇotu naḥ subhagā bodhatmanā sīvyatvapaḥ prajananakarma sūcyācchidyamānayā sūcī sīvyaterdadātu vīraṃ śatapradamukthyaṃ vaktavyapraśaṃ saṃ*) I call Raka of the easily invoked ones with good praise; may the fortunate one hear us and understand of her own accord; may she sew the work, that is, the work of generation, with a needle that does not break; a needle is so called from the root sew; may she give a hero, giving a hundred, worthy of praise; the commendable one is to be spoken of. सिनीवाली कुहूरिति देवपत्न्याविति नैरुक्ता अमावास्ये इति याज्ञिका या पूर्वामावास्या सा सिनीवाली योत्तरा सा कुहूरिति विज्ञायते (*sinīvālī kuhūriti devapatnyāviti nairuktā amāvāsye iti yājñikā yā pūrvāmāvāsyā sā sinīvālī yottarā sā kuhūriti vijñāyate*) Sinivali and Kuhu are two wives of the gods, say the etymologists; they are two new-moon days, say the ritualists; the earlier new-moon day is Sinivali and the later one is Kuhu, so it is known. सिनीवाली सिनमन्नं भवति सिनाति भूतानि बालं पर्व वृणीतेस्तस्मिन्नन्नवती वालिनी वा वालेनेवास्यामणीत्वाच्छंद्रमाः सोतपो भवतीति वा (*sinīvālī sinamannaṃ bhavati sināti bhūtāni bālaṃ parva vṛṇītestasminnannavatī vālinī vā vālenevāsyāmaṇītvācchandramāḥ sotapo bhavatīti vā*) Sinivali: sina means food; she binds beings; bala means the joint, from the root vri, to choose; she is the one in whom there is food, or she is possessed of the joint; or, because the moon in her is like a hair-like thread, she is Valini, or the moon is without heat. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her is this verse. 31.
+
+<!-- P3503471 -->
+राकामहं सुहवां सुष्टुती हुवे शृणोतु नः सुभगा बोधतु त्मना (*rākāmahaṃ suhavāṃ suṣṭutī huve śṛṇotu naḥ subhagā bodhatu tmanā*) I call Raka, easy to invoke, with good praise; may the fortunate one hear us and understand of her own accord. सीव्यत्वपः सूच्याच्छिद्यमानया ददातु वीरं शतदायमुक्थ्यं (*sīvyatvapaḥ sūcyācchidyamānayā dadātu vīraṃ śatadāyamukthyaṃ*) May she sew the work with a needle that does not break; may she give a hero, worthy of praise, bringing a hundred gifts. (Rigveda Samhita 2-3-10)
+
+**Progress note:** Done through PDF page 569
