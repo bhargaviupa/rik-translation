@@ -12443,4 +12443,128 @@ Now the forty-third section (khanda), the forty-third section.
 <!-- P3504089 -->
 He cites the mantra that praises the Vasu deities of both regions. O Vasu deities of the earth, rejoice in this rite or in this world. Let the deities who move in the wide atmosphere also rejoice here, shining. Hear that Agni, your messenger, has conveyed our invitation to you. Having heard it, come turned towards us, with exceeding speed, by many ways of coming. **NOTE**
 
-**Progress note:** Done through PDF page 726
+<!-- done W0143 (PDF pp. 726-731) -->
+<!-- P3504090 -->
+ज्मयो अत्र वसवोऽरमंत देवाः (*jmayo atra vasavo 'ramanta devāḥ*) The Vasu gods rejoiced here. ज्मा पृथिवी तस्यां भवाः। (*jmā pṛthivī tasyāṃ bhavāḥ|*) Jma is the earth; those who are born on it. उरौ चांतरिक्षे मर्जयंत गमयंत शुभ्राः शोभमाना अर्वाच एनान् सथो बहुजवाः कुरुध्वं (*urau cāntarikṣe marjayanta gamayanta śubhrāḥ śobhamānā arvāca enān satho bahujavāḥ kurudhvaṃ*) And in the wide atmosphere let them move about, shining, resplendent; make these chariots turn towards us, very swift; शृणुत दूतस्य जग्मुषो नो अस्याग्नेः (*śṛṇuta dūtasya jagmuṣo no asyāgneḥ*) listen to the message of this messenger, this Agni, who has come to us.
+
+<!-- P3504091 -->
+He explains the meaning of the mantra. Jma is read among the names of the earth (Nighu 1-1). The root marj is read among the roots of motion [Nigha. 2-14]. Urujrayah means those of great speed. The word jraya is read in the sense of speed [Nighu. 2-14]. The word arvak is changed into the accusative plural and made an adjective of the accusative plural pathah, which denotes paths. The adjective shubhrah, shining, is also said of the paths. The construction is: come, having reached those paths in which you roamed and took delight.
+
+<!-- P3504092 -->
+वाजिनो व्याख्यातास्तेषामेषा भवति (*vājino vyākhyātāsteṣāmeṣā bhavati*) The Vajins have been explained; of these this is the verse. 43
+
+<!-- P3504093 -->
+The word vaji, which comes in due order, was explained earlier (Ni. 2-28). अपि वावाजि वेजनवान् (*api vāvāji vejanavān*) "or vaji is one who has speed" was said, meaning that what has great speed is vaji, that is, a horse. Here, since it is said in the plural, rays are to be understood as the meaning. On the view that they are distinct, they are the horses of the sun.
+
+<!-- P3504094 -->
+Thus, in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska,
+
+<!-- P3504095 -->
+the forty-third section is concluded.
+
+<!-- P3504096 -->
+Now the forty-fourth section (khanda).
+
+<!-- P3504097 -->
+This is the forty-fourth section.
+
+<!-- P3504098 -->
+शं नो भवंतु वाजिनो हवेषु देवताता मितद्रवः (*śaṃ no bhavantu vājino haveṣu devatātā mitadravaḥ*) May the Vajins be a blessing to us in the invocations, the sacrifices, the swift-running ones; जंभयंतोऽहिं वृकं रक्षांसि सनेम्यस्मद्युयवन्नमीवाः (*jambhayanto 'hiṃ vṛkaṃ rakṣāṃsi sanemyasmadyuyavannamīvāḥ*) crushing the serpent, the wolf and the demons, may they drive away disease from us (Rigveda Samhita 2-38-2). सुखा नो भवंतु वाजिनो ह्वानेषु देवतातौ यज्ञे मितद्रवः स्वर्काः (*sukhā no bhavantu vājino hvāneṣu devatātau yajñe mitadravaḥ svarkāḥ*) May the Vajins be a comfort to us in the calls, in the sacrifice, the swift-running, the well-praised; स्वंचनाः इति वा स्वर्चना इति वा स्वर्चिष इति वा (*svañcanāḥ iti vā svarcanā iti vā svarciṣa iti vā*) svarkah means either those who move well, or those who are well worshipped, or those of fine radiance; जंभयंतोऽहिं च वृकं च रक्षांसि च क्षिप्रमुस्मद्यावयंत्वमीवा देवाश्वा इति वा (*jambhayanto 'hiṃ ca vṛkaṃ ca rakṣāṃsi ca kṣipramusmadyāvayantvamīvā devāśvā iti vā*) crushing the serpent, the wolf and the demons, may they quickly drive disease away from us; the divine horses, it may be; देवपत्न्यो देवानां पत्न्यस्तासामेषा भवति (*devapatnyo devānāṃ patnyastāsāmeṣā bhavati*) the wives of the gods, the consorts of the gods; of them this is the verse. 44
+
+<!-- P3504099 -->
+शं नो भवंतु वाजिनो हवेषु देवताता मितद्रवः स्वर्काः। (*śaṃ no bhavantu vājino haveṣu devatātā mitadravaḥ svarkāḥ|*) May the Vajins, swift-running and well-praised, be a blessing to us in the invocations at the sacrifice. जंभयंतोऽहिं वृकं रक्षांसि सनेभ्यस्मद्युयवन्नमीवाः (*jambhayanto 'hiṃ vṛkaṃ rakṣāṃsi sanebhyasmadyuyavannamīvāḥ*) Crushing the serpent, the wolf and the demons, may they drive disease away from us. (Rigveda Samhita 3-4-3, Ya. Va. Sam. 9-16)
+
+<!-- P3504100 -->
+He cites the mantra that praises the Vajins. We pray that the deities named Vajins, who rejoice on hearing our invoking praises in this sacrifice that satisfies the gods, and who go well, may bring us happiness, may come to this sacrifice and destroy the enemy and the demons, and may remove us from ancient disease.
+
+<!-- P3504101 -->
+सुखा नो भवंतु वाजिनो ह्वानेषु देवतातौ यज्ञे मित- द्रवः स्वर्काः स्वंचना इति वा स्वर्चनं इति वा स्वर्चिष इति वा (*sukhā no bhavantu vājino hvāneṣu devatātau yajñe mita- dravaḥ svarkāḥ svañcanā iti vā svarcanaṃ iti vā svarciṣa iti vā*) May the Vajins be a comfort to us in the calls, in the sacrifice, the swift-running, the well-praised, either those who move well, or those who are well worshipped, or those of fine radiance; जंभ- यंतोऽहिंच वृकं रक्षांसि च क्षिप्रमुस्मद्यावयंत्वमीवाः देवाश्वा इति वा (*jambha- yanto 'hiñca vṛkaṃ rakṣāṃsi ca kṣipramusmadyāvayantvamīvāḥ devāśvā iti vā*) crushing the serpent, the wolf and the demons, may they quickly drive disease away from us; the divine horses, it may be.
+
+<!-- P3504102 -->
+He explains the meaning of the mantra. Deva here means sacrifice. Here the deities are praised. Deva itself becomes devatati; the suffix tatil is added in the same sense. This is read among the synonyms of sacrifice (Nigha. 3-12). Svarkah gives several meanings: those who go well, those who have fine worship, those who have bright radiance. Arka is also read among the names of food (Nigha. 2-2). The word vrika is given among the synonyms of thief (Nigha. 3-24). The word sanemi is given in the sense of ancient (Nigha. 3-22), but it is used in the sense of swift.
+
+<!-- P3504103 -->
+देवपत्न्यो देवानां पत्न्यस्तासामेषा भवति (*devapatnyo devānāṃ patnyastāsāmeṣā bhavati*) The wives of the gods, the consorts of the gods; of them this is the verse. 44
+
+<!-- P3504104 -->
+The wives of the gods are to be mentioned. They protect the gods, or they are protected by the gods. Since they have a place in the Patni-samyaja, they are connected with the sun by belonging to the third libation; this was stated earlier as अथैतानादित्यभक्तिन्यसौ लोकॆस्तृतीयु सवनं (*athaitānādityabhaktinyasau lokèstṛtīyu savanaṃ*) "now these belong to the share of the sun, in that world, the third libation" (Ni. 2-11). The mantra that follows describes the principal praise of the wives of the gods.
+
+<!-- P3504105 -->
+शं नो भवंतु वाजिनो हवेषु देवताता मितद्रवः स्वर्काः (*śaṃ no bhavantu vājino haveṣu devatātā mitadravaḥ svarkāḥ*) May the Vajins, swift-running and well-praised, be a blessing to us in the invocations at the sacrifice. जंभयंतोऽहिं वृकं रक्षांसि सनेम्यस्मद्युयवन्नमीवाः (*jambhayanto 'hiṃ vṛkaṃ rakṣāṃsi sanemyasmadyuyavannamīvāḥ*) Crushing the serpent, the wolf and the demons, may they drive disease away from us. 2
+
+<!-- P3504106 -->
+May the deities who have regulated paths, who are possessed of excellent food and are powerful, be for our happiness when praises are recited at the sacrifice; may the deities who strike down the thief who blocks the way and is greedy, and the demons, remove from us the ancient diseases.
+
+<!-- P3504107 -->
+In the offering of oblation made to the deity called Vaji at the Vaishvadeva rite, this Rik beginning with Sham no bhavantu and the Rik after it are to be recited respectively as the yajya and the anuvakya mantras; this is explained by the sutra of the Ashvalayana Shrauta Sutra शं नो भवंतु वाजिनो हवेषु वाजेवाजेऽवत वाजिनो न इत्यूर्ध्वज्ञुरनवानं याज्यां (*śaṃ no bhavantu vājino haveṣu vājevāje 'vata vājino na ityūrdhvajñuranavānaṃ yājyāṃ*) (A. 2-16).
+
+<!-- P3504108 -->
+Vajinah: Yaska has explained the word vajin as वाजी वेजनवान् (*vājī vejanavān*) "vaji is one who has speed" (Ni. 2-28), a horse of swift going. In the present Rik the word vajinah is in the nominative plural and indicates deities named Vajins. This word has another meaning also, rays. In order to explain the meaning of the word vajinah, Yaska has taken the present Rik itself as an example and given its nirukta. सुखा नो भवंतु वाजिनो ह्वानेषु देवतातौ यज्ञे मितद्रवः सुमितद्रवः (*sukhā no bhavantu vājino hvāneṣu devatātau yajñe mitadravaḥ sumitadravaḥ*) May the Vajins be a comfort to us in the calls, in the sacrifice, the swift-running, the very swift-running; स्वर्काः स्वंचना इति वा स्वर्चिष इति वा (*svarkāḥ svañcanā iti vā svarciṣa iti vā*) svarkah means either those who move well or those of fine radiance; जंभयंतोऽहिं च वृकं च रक्षांसि च क्षिप्रमस्मद्यावयंत्वमीवा देवाश्वा इति वा (*jambhayanto 'hiṃ ca vṛkaṃ ca rakṣāṃsi ca kṣipramasmadyāvayantvamīvā devāśvā iti vā*) crushing the serpent, the wolf and the demons, may they quickly drive disease away from us; the divine horses, it may be. (Ni. 12-44)
+
+<!-- P3504109 -->
+The word vajin means a horse of swift going, or a divine horse. Since the word vajinah is here in the plural, it means divine horses or deities of exceeding swiftness of going. Devatatau means in the sacrifice;
+
+<!-- P3504110 -->
+मितद्रवः सुमितद्रवः मितद्रवणा मितमार्गाः (*mitadravaḥ sumitadravaḥ mitadravaṇā mitamārgāḥ*) mitadravah means those of well-measured running, of measured running, of measured paths. In general a horse is under the control of the charioteer, so there is a limit to the speed at which it goes, according to the charioteer's wish. According to the charioteer's wish it has to go slowly or quickly. Therefore its speed is measured, that is, it is subject to a rule. Or, as the commentator has said, mitamargah means with fixed paths, that is, it has to go only on the path the charioteer likes. Therefore the word mitamarga or mitadravah indicates this meaning also.
+
+<!-- P3504111 -->
+Svarkah: Yaska explains the word svarka as svanchana iti va, or शोभनं आंचंति गच्छंति (*śobhanaṃ āñcanti gacchanti*) "they go well". Since it goes with a graceful or excellent step, it is named svarkah; or स्वर्चनाः शोभनं वा अर्चनं येषां स्तुतिः (*svarcanāḥ śobhanaṃ vā arcanaṃ yeṣāṃ stutiḥ*) "svarchanah, those whose worship is fine, whose praise is fine"; that is, it is well praised, its qualities are lauded; therefore it is named svarchanah or svarkah; or स्वर्चिषः वा येषां शोभना अर्चिषो दीप्तयः ते आगच्छंतु (*svarciṣaḥ vā yeṣāṃ śobhanā arciṣo dīptayaḥ te āgacchantu*) "or svarchishah, those whose flames, whose splendours, are fine; may they come". Its bodily radiance is very bright. Because it is well grown, plump and spirited with a sturdy body, and has shining bodily lustre, it is named svarchishah or svarkah. Thus three kinds of meaning are given of the word svarkah. The two words mitadravah and svarkah are both adjectives of the word vajinah.
+
+<!-- P3504112 -->
+Ahim cha vrikam cha rakshamsi: आगत्य हंतारं (*āgatya hantāraṃ*) "one who comes and slays". An enemy who pursues and kills is named ahi; वृकं वसूनामादातारं अथवा यश्च वृकस्तस्करो मुष्णाति (*vṛkaṃ vasūnāmādātāraṃ athavā yaśca vṛkastaskaro muṣṇāti*) "vrika is one who takes away riches, or the vrika is the thief who steals". A thief who carries off wealth is named vrika. रक्षांसि येऽस्मान् रहसि क्षिण्वंति (*rakṣāṃsi ye 'smān rahasi kṣiṇvanti*) "rakshamsi are those who injure us in secret". The host of demons who hurt us while lurking unknown to us or in a hidden place is named rakshamsi. The chief purport of this explanation is that the prayer is stated here that these deities may strike down these three kinds of enemies and protect us.
+
+<!-- P3504113 -->
+Thus, in the twelfth adhyaya of the Nirukta commentary composed by the revered sage Yaska,
+
+<!-- P3504114 -->
+the forty-fourth section is concluded.
+
+<!-- P3504115 -->
+Now the forty-fifth section (khanda). देवानां पत्नीरुशतीरवंतु नः प्रावंतु नस्तुजये वाजसातये। (*devānāṃ patnīruśatīravantu naḥ prāvantu nastujaye vājasātaye|*) May the eager wives of the gods help us, may they protect us for the winning of offspring and of strength. याः पार्थिवासो या अपामपि व्रते तानो देवीः सहवाः शर्म यच्छत। (*yāḥ pārthivāso yā apāmapi vrate tāno devīḥ sahavāḥ śarma yacchata|*) Those who belong to the earth, and those who are in the rite of the waters, may those goddesses, easily invoked, grant us shelter. (Rigveda Samhita 5-46-7) देवानां पत्न्य उशत्योऽवंतु नः प्रावंतु सस्तुजयोऽपत्यजननायु चान्नसंसननायु च (*devānāṃ patnya uśatyo 'vantu naḥ prāvantu sastujayo 'patyajananāyu cānnasaṃsananāyu ca*) May the eager wives of the gods help us, may they protect us for the begetting of offspring and the gaining of food; याः पार्थिवासो या अपामपि व्रते कर्मणि ता नो देव्यः सुहवाः शर्म यच्छंतु शरणं (*yāḥ pārthivāso yā apāmapi vrate karmaṇi tā no devyaḥ suhavāḥ śarma yacchantu śaraṇaṃ*) those who belong to the earth, and those who are in the rite of the waters, may those goddesses, easily invoked, grant us shelter; तासामेषापरा भवति (*tāsāmeṣāparā bhavati*) of these this is the next verse. 45
+
+<!-- P3504116 -->
+देवानां पत्नीरुशतीरवंतु नः प्रावंतु नस्तुजयं वाज सातये। (*devānāṃ patnīruśatīravantu naḥ prāvantu nastujayaṃ vāja sātaye|*) May the eager wives of the gods help us, may they protect us for the winning of offspring and of strength. याः पार्थिवासो या अपामपि व्रते तानो देवीः सुहवाः शर्म यच्छत (*yāḥ pārthivāso yā apāmapi vrate tāno devīḥ suhavāḥ śarma yacchata*) Those who belong to the earth, and those who are in the rite of the waters, may those goddesses, easily invoked, grant us shelter.
+
+<!-- P3504117 -->
+(Rigveda Samhita 4-2-28) **NOTE**
+
+<!-- P3504118 -->
+He cites the mantra that praises the wives of the gods. May the wives of Indra and the other gods, desiring oblation from us, please us with wealth and other gifts. May they always protect us for the sake of the wealth of sons and the like, and so that we may obtain wealth of food and the like. May the goddesses who are on the earth and in the atmosphere accept our invocation and give us a home and happiness.
+
+<!-- P3504119 -->
+देवानां पत्न्य उशत्योऽवंतु नः प्रावंतु नोऽपत्यजननायु चान्नसंसननायु च (*devānāṃ patnya uśatyo 'vantu naḥ prāvantu no 'patyajananāyu cānnasaṃsananāyu ca*) May the eager wives of the gods help us, may they protect us for the begetting of offspring and the gaining of food. याः पार्थिवासो या अपामपि कर्मणि व्रते ता नो देव्यः सुहवाः शर्म यच्छंतु शरणम् (*yāḥ pārthivāso yā apāmapi karmaṇi vrate tā no devyaḥ suhavāḥ śarma yacchantu śaraṇam*) Those who belong to the earth, and those who are in the rite of the waters, may those goddesses, easily invoked, grant us shelter.
+
+<!-- P3504120 -->
+He explains the meaning of the mantra. In tujaye the letter ga has been dropped according to Vedic usage. Tuk is read among the names of offspring (children) (Nigha. 2-2). The word vrata is read among the names of action (Nigha. 2-1).
+
+<!-- P3504121 -->
+तासामेषाऽपरा भवति (*tāsāmeṣā 'parā bhavati*) Of these this is the next verse. 45
+
+<!-- P3504122 -->
+Another mantra, which will be cited next, also describes the principal praise of the wives of the gods. Since the Rik stated before sets forth a general praise and the mantra stated next a special praise, the difference should be understood.
+
+<!-- P3504123 -->
+ज्मया अत्र वसवो रंत देवा उरावंतरिक्षे मर्जयंत शुभ्राः (*jmayā atra vasavo ranta devā urāvantarikṣe marjayanta śubhrāḥ*) O Vasu gods of the earth, rejoice here; and may the shining ones in the wide atmosphere gleam. अर्वाक्पथ उरुज्रयः कृणुध्वं श्रोता दूतस्य जग्मुषो नो अस्य (*arvākpatha urujrayaḥ kṛṇudhvaṃ śrotā dūtasya jagmuṣo no asya*) Make your paths turn towards us, swift and far-reaching; listen to the message of this messenger who has come to us. 3
+
+<!-- P3504124 -->
+May the deities called Vasus, abiding on the earth, play in this sacrifice. The Maruts, who dwell in the wide atmosphere and are radiant, are served. O swift-going Maruts, and O Vasus, may your course be directed towards our sacrifice. Hear the invitation of this Agni, who is coming towards you and is the divine messenger on our behalf.
+
+<!-- P3504125 -->
+In this Rik the Vasus and the Marut deities are praised. On the question who the Vasus are, Yaska has given the following nirukta.
+
+<!-- P3504126 -->
+वसवो यद्विवसते सर्वमग्निर्वसुभिर्वासव इति समाख्या तस्मात् पृथिवीस्थानाः। (*vasavo yadvivasate sarvamagnirvasubhirvāsava iti samākhyā tasmāt pṛthivīsthānāḥ|*) The Vasus are so called because they envelop all; Agni is with the Vasus, and Vasava is his designation; therefore they belong to the earth region. इंद्रो वसुभिर्वासव इति समाख्या तस्मान्मध्यस्थानाः (*indro vasubhirvāsava iti samākhyā tasmānmadhyasthānāḥ*) Indra is with the Vasus, and Vasava is his designation; therefore they belong to the middle region. वसव आदित्य रश्मयो विवासनात्तस्माद्द्युस्थानाः (*vasava āditya raśmayo vivāsanāttasmāddyusthānāḥ*) The Vasus are the rays of the sun, from their pervading; therefore they belong to the heavenly region.
+
+<!-- P3504127 -->
+[Ni. 12-41]
+
+<!-- P3504128 -->
+The word vasavah means those who cover and pervade everything. How so? Since Agni is included in the group of gods called Vasus (the eight Vasus), and Agni is a deity of the earth region, the Vasus come to pervade the earth. Further, since Indra is included in their group, and Indra is a deity of the middle region, the Vasus come to pervade the middle region (the atmosphere). Further, since the word vasavah has the meaning rays of the sun, and the rays of the sun pervade and illumine all heaven, the Vasus come to pervade heaven, or the heavenly region. Therefore, since these Vasus pervade all the three regions, that is, the worlds of earth, atmosphere and heaven, they have received the name vasavah. Yaska has given here two mantras in which this word vasavah is used as examples. One is a mantra of the Vajasaneya Samhita (Shukla Yajurveda), the other the present Rik. For this Rik also he has given the nirukta.
+
+<!-- P3504129 -->
+ज्मया अत्र वसवोऽरमंत देवाज्मा पृथिवी तस्यां भवा उरौ चांतरिक्षे मार्जयंते गमयंत शुभ्राः शोभमाना अर्वाच एनान् पथो बहु जवाः कुरुध्वं शृणुत दूतस्य जग्मुषो नो अस्याग्नेः (*jmayā atra vasavo 'ramanta devājmā pṛthivī tasyāṃ bhavā urau cāntarikṣe mārjayante gamayanta śubhrāḥ śobhamānā arvāca enān patho bahu javāḥ kurudhvaṃ śṛṇuta dūtasya jagmuṣo no asyāgneḥ*) The Vasu gods rejoiced here; jma is the earth, those born on it; and in the wide atmosphere let them move about, shining, resplendent; make these chariots turn towards us, very swift; listen to the message of this messenger, this Agni, who has come to us.
+
+<!-- P3504130 -->
+(Ni. 12-43)
+
+**Progress note:** Done through PDF page 731
