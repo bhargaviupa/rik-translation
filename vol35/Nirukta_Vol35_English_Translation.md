@@ -16624,4 +16624,128 @@ Its peace recitation begins with mantras such as नमो वाचे यो�
 <!-- P3505469 -->
 स धनुः प्रतिस्ख्यातिष्ठत् (*sa dhanuḥ pratiskhyātiṣṭhat*) he stood braced on the bow; ता उपदीका अब्रुवन्वरं वृणामहै (*tā upadīkā abruvanvaraṃ vṛṇāmahai*) the ants said, let us choose a boon; अथ व इमुग्रंधयामु यत्र क्व च खनामु (*atha va imugrandhayāmu yatra kva ca khanāmu*) now let us bind this, wherever we dig; तदपोऽभितृणत्रणदामेति (*tadapo 'bhitṛṇatraṇadāmeti*) there may we break through to the water; तस्मादुपदीका यत्र क्व च खनंति (*tasmādupadīkā yatra kva ca khananti*) therefore wherever the ants dig; तदपोभितृंदंति (*tadapobhitṛndanti*) there they break through to the water; वारी वृतग्ग्राह्यासां (*vārī vṛtaggrāhyāsāṃ*) the water is to be obtained by them by choice; तस्य ज्यामप्यादन् (*tasya jyāmapyādan*) they ate his bowstring; तस्य धनुर्विप्रवमाणग्ं शिर उदवर्तयेत् (*tasya dhanurvipravamāṇagṃ śira udavartayet*) the bow springing apart made his head roll off; तद्द्यावापृथिवी अनुप्रावर्तत (*taddyāvāpṛthivī anuprāvartata*) it rolled on through heaven and earth; यत्प्रवर्तत तत्प्रवर्ग्यस्य प्रवर्ग्यत्वं (*yatpravartata tatpravargyasya pravargyatvaṃ*) that it rolled forth is the Pravargya-ness of the Pravargya; तद्घ्रां इत्यपतत् (*tadghrāṃ ityapatat*) it fell with the sound ghram; तद्घर्मस्य घर्मत्वं (*tadgharmasya gharmatvaṃ*) that is the Gharma-ness of the Gharma; महतो वीर्यमुपप्रदिति (*mahato vīryamupapraditi*) the valour of the great one came forth; तन्महावीरस्य महावीरत्वं (*tanmahāvīrasya mahāvīratvaṃ*) that is the Mahavira-ness of the Mahavira; यदस्याः समभरन् (*yadasyāḥ samabharan*) because they brought it together; तत्सम्राज्ञः सम्राट्त्वं (*tatsamrājñaḥ samrāṭtvaṃ*) that is the Samrat-ness of the Samrat. (Trai. A. 5-1-4, 5, 6)
 
-**Progress note:** Done through PDF page 926
+<!-- done W0184 (PDF pp. 926-931) -->
+<!-- P3505470 -->
+In this explanation a story setting is indicated, and afterwards the well-known matter of the names Ghaurma and the rest is stated. As told in the Shatapatha Brahmana, the story setting is as follows. Indra and the others performed a sacrificial session at the place of divine sacrifice called Kurukshetra. When the question arose of deciding which of them was the greatest, it was resolved that whoever should first reach the end of the sacrifice by austerity, faith and the performance of the sacrifice should be reckoned the greatest; Vishnu won in that contest, and so Vishnu came to be regarded as the greatest. The pride that naturally comes from such a victory seized Vishnu also. Filled with self-regard, Vishnu took up his bow, strung it, held three arrows in his hand, and rested his head on the tip of his bow; none of the gods could face him, and all sat around him. Then, to remove his pride, the gods approached the worms of the form of ants (Vamri) and asked them to cut the string of his bow, and they cut the string of Vishnu's bow. (Indra himself cut it in the form of an ant. In the Taittiriya Aranyaka it is said, तस्येंद्रो वम्रिरूपेण (*tasyendro vamrirūpeṇa*) Indra in the form of an ant धनुर्ज्यामभिनत्स्वयं (*dhanurjyāmabhinatsvayaṃ*) himself cut the bowstring of that bow.) Then the tip of the bow sprang upward and Vishnu's head was cut off.
+
+<!-- P3505471 -->
+When the bowstring was cut, तद्घृंज्जति पपात (*tadghṛñjjati papāta*) it fell with the sound ghrin; since it fell making the sound ghrin, the name Ghaurma became well known for them. Since the bow, which had been bent, spread out wide as soon as the string was cut, the name Pravargya became well known for it. Since the gods said, "Our Mahavira has fallen," the sacrificial vessel came to have the name Mahavira. Thus it is told how these names came about.
+
+<!-- P3505472 -->
+In this same section, that is, in the story passage reciting the mantras for the making of the Mahavira vessel, beginning युंजते मन (*yuñjate mana*) they yoke the mind, and so on (Trai. A. 4-2),
+
+<!-- P3505473 -->
+मखस्य शिर इत्याह (*makhasya śira ityāha*) he says, the head of the Makha; यज्ञो वै मखः (*yajño vai makhaḥ*) the sacrifice is indeed the Makha. (Trai. A. 5-3-7)
+
+<!-- P3505474 -->
+In these sentences the passage that praises the Pravargya as the head of all sacrifices is quoted and its importance stated. Then,
+
+<!-- P3505475 -->
+"वृष्णो अश्वस्य निष्पदसि (*vṛṣṇo aśvasya niṣpadasi*) you are the footprint of the virile horse; वरुणस्त्वा धृतव्रत अधूपयतु (*varuṇastvā dhṛtavrata adhūpayatu*) may Varuna, firm in his vows, fumigate you" (Trai. A. 4-3-1)
+
+<!-- P3505476 -->
+the order of the consecration of the Mahavira vessel, beginning with this mantra, is stated. In this same section, by mantras such as "सूर्यस्य त्वा चक्षुषाऽन्वीक्षे (*sūryasya tvā cakṣuṣā 'nvīkṣe*) I look at you with the eye of the Sun" the relation between the Pravargya and the Aditya is stated.
+
+<!-- P3505477 -->
+"ब्रह्मन् प्रवर्ग्येण प्रचरिष्यामः (*brahman pravargyeṇa pracariṣyāmaḥ*) Brahman, we shall proceed with the Pravargya; होतर्घर्ममभिष्टुहि (*hotargharmamabhiṣṭuhi*) Hotar, praise the Gharma" (Trai. A. 4-4-1)
+
+<!-- P3505478 -->
+By the mantras of command such as these,
+
+<!-- P3505479 -->
+ब्रह्मन् प्रचरिष्यामः (*brahman pracariṣyāmaḥ*) Brahman, we shall proceed; होतर्घर्ममभिष्टुहि (*hotargharmamabhiṣṭuhi*) Hotar, praise the Gharma. (Trai. A. 4-5-1)
+
+<!-- P3505480 -->
+and by the mantras for the placing of the Mahavira vessel and the like, the setting up of the Pravargya is performed. In the section on its consecration, the radiance of the Pravargya, indicated by the description "अभीद्धः (*abhīddhaḥ*) kindled" in the 26th Rik of the hymn in question, is described.
+
+<!-- P3505481 -->
+रोचितस्त्वं देव घर्म देवेष्वसि (*rocitastvaṃ deva gharma deveṣvasi*) you, divine Gharma, are made radiant among the gods; रोचिषीयाहं मनुष्येषु (*rociṣīyāhaṃ manuṣyeṣu*) may I shine among men; सम्राट् घर्मरुचितस्त्वं देवेष्वाये (*samrāṭ gharmarucitastvaṃ deveṣvāye*) Samrat, Gharma, you are made radiant among the gods **NOTE** ष्माग्स्तेजस्वी ब्रह्मवर्चस्यसि (*ṣmāgstejasvī brahmavarcasyasi*) you are full of lustre, you have the radiance of Brahman. (Trai. A. 4-6-2)
+
+<!-- P3505482 -->
+O Mahavira, you shine among the gods and have shown your great qualities **NOTE**; you are the Samrat. May you shine with the same lustre among men also; so it is praised. Then, as praised in the 31st Rik of this same hymn, the mantras for looking at the Mahavira are recited, beginning "अपश्यं गोपामनिपद्यमानं (*apaśyaṃ gopāmanipadyamānaṃ*) I saw the herdsman, never resting". When the rite has been fully performed in this way, afterwards,
+
+<!-- P3505483 -->
+एतत्त्वं देव घर्म देवो देवानुपागाः (*etattvaṃ deva gharma devo devānupāgāḥ*) you, divine Gharma, being a god, have come to the gods; इदमहं मनुष्यो मनुष्यान् (*idamahaṃ manuṣyo manuṣyān*) I, being a man, come to men; सोमपीथानु मेहि (*somapīthānu mehi*) come after me to the drinking of Soma; सह प्रजया सह रायस्पोषेण (*saha prajayā saha rāyaspoṣeṇa*) with offspring, with increase of wealth; सुमित्रा न आप ओषधयः संतु (*sumitrā na āpa oṣadhayaḥ santu*) may the waters and the plants be kindly friends to us. (Trai. A. 4-11-4)
+
+<!-- P3505484 -->
+In prayer mantras of this kind, abundance of wealth is prayed for. At the time of such a Pravargya sacrifice,
+
+<!-- P3505485 -->
+उपह्वये सदुघां धेनुमेतां हिंकृण्वती वसुपत्नी वसूनामभिस्वा देव (*upahvaye sadughāṃ dhenumetāṃ hiṅkṛṇvatī vasupatnī vasūnāmabhisvā deva*) I call near this good milch cow, making the sound hin, the consort of the Vasus, of the Vasus; I, O god, to you, and so on, O Savitar; इत्येकविंशतिरभिरूपा यद्यज्ञेऽभिरूपं तत्समृद्धं (*ityekaviṃśatirabhirūpā yadyajñe 'bhirūpaṃ tatsamṛddhaṃ*) thus the twenty-one are suitable; what is suitable in the sacrifice is prosperous. (Ai. Bra. 1-22)
+
+<!-- P3505486 -->
+It is stated in the Aitareya Brahmana that the praise is to be recited with mantras of this kind. They are 21 Riks in all. Among them are included the 36 **NOTE**, 27, 28 and 31st Riks of the hymns in question.
+
+<!-- P3505487 -->
+It is said in the explanation of the respective Riks that in all these four Riks also the chief deity addressed can be said to be the Aditya. The relation between the Gharma and the Aditya has also been stated earlier. In the Shatapatha and other works it is stated that this Mahavira is the representative of the Aditya, that the milk with which it is filled is the divine current of the life of the universe, and that by the radiance of this Aditya the sacrificer will make his own nature shining. And,
+
+<!-- P3505488 -->
+अयुरेतज्ज्योतिः प्रविशति य एतमनु वा ब्रूते भक्षयति वा तस्य व्रतचर्या यो सृष्ट्यौ (*ayuretajjyotiḥ praviśati ya etamanu vā brūte bhakṣayati vā tasya vratacaryā yo sṛṣṭyau*) he who recites after this or partakes of it enters this light of life; his is the observance, for him in creation. (Sha. Bra. 14-3-2-31)
+
+<!-- P3505489 -->
+The sacrificer who performs this sacrifice called Pravargya, who teaches its importance to others, and who takes a full part in it, joins the light of the Aditya and becomes of the form of light. And, leaving his earthly nature, gaining a new vision, he obtains by that vision, won by his good works, a divine body and attains the divine state; thus the importance of the Pravargya is praised.
+
+<!-- P3505490 -->
+अनच्छये तुरगातु जीवमोजद्ध्रुवं मध्य आ पस्त्यानां (*anacchaye turagātu jīvamojaddhruvaṃ madhya ā pastyānāṃ*) the living one, quick-moving, stirring, yet firm, lies at rest in the midst of the dwellings; जीवो मृतस्य चरति स्वधाभिरमर्त्यो मर्त्येना सयोनिः (*jīvo mṛtasya carati svadhābhiramartyo martyenā sayoniḥ*) the living one moves by the offerings of the dead; the immortal has the same womb as the mortal. (30)
+
+<!-- P3505491 -->
+While it is with the body, the individual self, endowed with breath and breathing, though it moves about with swift motions for its worldly duties, remains unmoving in the midst of the houses that are bodies. The individual self, though connected with the mortal body and, at the time of birth, having the same place of origin as the body that is subject to death, itself moves about without being subject to death, satisfied by the offerings made by sons and others.
+
+<!-- P3505492 -->
+This body is for the living being (the self) in this birth alone. Therefore it is stated in this Rik that the body is without essence and impermanent, and that the living being (the self) is eternal.
+
+<!-- P3505493 -->
+At the time when the living being is within the body and gives energy to worldly activities, the body is called alive; if it is not so, the body is regarded as dead. By this the Rik teaches the difference between body and life: the body is mortal and the life is immortal.
+
+<!-- P3505494 -->
+By the description एजद्ध्रुवं (*ejaddhruvaṃ*) stirring and firm, two kinds of state of the individual self are described, the moving and the unmoving. By its own natural form the individual self is firm and unmoving. But when joined with the body and possessed of limiting conditions, it is moving. Describing this same point in the Isha Upanishad,
+
+<!-- P3505495 -->
+तदेजति तन्नैजति तद्दूरे तद्वंतिके (*tadejati tannaijati taddūre tadvantike*) it moves, it moves not; it is far, it is near; तदंतरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः (*tadantarasya sarvasya tadu sarvasyāsya bāhyataḥ*) it is within all this, and it is outside all this. (Isha. 5)
+
+<!-- P3505496 -->
+This self is at one and the same time moving and unmoving. At one and the same time it is far and near. That is, though connected with the body, because it is pure in itself it remains unattached. Besides,
+
+<!-- P3505497 -->
+अनेक् तुरगातु (*anek turagātu*) unmoving, quick-moving: if this individual self, being within the body, is the life-breath of the body, then the senses and the rest engage in their respective activities. Then it is said, this living being is engaged in worldly affairs. In the time when the living being is present, the point that the body, or the life-breath within the body, is engaged in its appointed tasks is described thus in the Katha and other Upanishads.
+
+<!-- P3505498 -->
+यदिदं किं च जगत्सर्वं प्राण एजति निस्सृतं (*yadidaṃ kiṃ ca jagatsarvaṃ prāṇa ejati nissṛtaṃ*) whatever there is, this whole world trembles, having issued from the life-breath. (Katha. 2-3-2)
+
+<!-- P3505499 -->
+यदिदं किं च यत्किंचेधं जगत् सर्वं प्राणे परस्मिन् ब्रह्मणि सति एजति कंपते तत एव निस्सृतं निर्गतं सत् प्रचलति नियमेन चेष्टते (*yadidaṃ kiṃ ca yatkiñcedhaṃ jagat sarvaṃ prāṇe parasmin brahmaṇi sati ejati kampate tata eva nissṛtaṃ nirgataṃ sat pracalati niyamena ceṣṭate*) whatever this whole world is, when the life-breath, the supreme Brahman, is there, it trembles, it quakes; having issued forth from that very source, it moves forth and acts under rule. (Shankara. Bhashya)
+
+<!-- P3505500 -->
+The Katha Upanishad explains that when the life-breath (that is, the supreme Brahman) is there, this whole world moves on through his impulsion and through fear of that power, and is engaged in its worldly affairs, and does its work under rule. Because this self, the cause of the activities of body and senses, dwells in the house that is the body, its state within the body is stated with पस्त्यानां मध्ये आ शयेः (*pastyānāṃ madhye ā śayeḥ*) lying in the midst of the dwellings. Because of its being in such a state the self is also called Purusha, meaning the one who lies hidden in the body that is limited and worldly. Describing this very thing,
+
+<!-- P3505501 -->
+पुरः स पक्षी भूत्वा पुरः पुरुष आविशदिति (*puraḥ sa pakṣī bhūtvā puraḥ puruṣa āviśaditi*) having become a bird, he entered the cities as the Purusha; स वा अयं पुरुषः सर्वासु पूर्षु पुरिशयो नैनेन किंचनासंवृतं (*sa vā ayaṃ puruṣaḥ sarvāsu pūrṣu puriśayo nainena kiñcanāsaṃvṛtaṃ*) this Purusha lies in all the cities; there is nothing that is not covered by him. (Bri. U. 2-5-18)
+
+<!-- P3505502 -->
+पुरः पुरस्तात्स ईश्वरः पक्षी लिंगशरीरं भूत्वा पुरःशरीराणि पुरुषः आविशदित्यस्यार्थ-माचष्टे श्रुतिः (*puraḥ purastātsa īśvaraḥ pakṣī liṅgaśarīraṃ bhūtvā puraḥśarīrāṇi puruṣaḥ āviśadityasyārtha-mācaṣṭe śrutiḥ*) the Shruti tells the meaning of the words, the Lord, becoming a bird, the subtle body, entered the bodies as the Purusha; स वा अयं पुरुषः सर्वासु पूर्षु सर्वशरीरेषु पुरिशयः (*sa vā ayaṃ puruṣaḥ sarvāsu pūrṣu sarvaśarīreṣu puriśayaḥ*) this Purusha, in all the cities, in all the bodies, lies in the city [पुरि शेते इति पुरिशयः (*puri śete iti puriśayaḥ*) he lies in the city, therefore Purishaya]; सन् पुरुष इत्युच्यते (*san puruṣa ityucyate*) being so, he is called Purusha. (Shankara Bhashya.)
+
+<!-- P3505503 -->
+Because the Supreme Self, as of the subtle body, has entered bodies of every kind, he has the name Purusha. But to remove the doubt whether, being within bodies that have limiting conditions, he is not himself tainted by the respective bodily activities, the difference between the body in which he dwells and the self is shown. As long as this life is within the body, the body is called alive. After it departs, the body is called dead. Therefore the self is immortal; the body is mortal.
+
+<!-- P3505504 -->
+Therefore the difference is stated with अमर्त्यः जीवः मृतस्य चरति (*amartyaḥ jīvaḥ mṛtasya carati*) the immortal living one moves by the offerings of the dead. The same is stated in the Chandogya Upanishad:
+
+<!-- P3505505 -->
+जीवापेतं वाव किलेदं म्रियते न जीवो म्रियते (*jīvāpetaṃ vāva kiledaṃ mriyate na jīvo mriyate*) this body, when deserted by the living self, dies; the living self does not die. (Chha. U. 6-11-3)
+
+<!-- P3505506 -->
+When the living self leaves the body, the body dies. But because the living self is immortal, it does not die; so it is stated. Yet, at the time of coming into being with the body, it is spoken of as having the same place of origin as the body.
+
+<!-- P3505507 -->
+स्वधाभिः चरति (*svadhābhiḥ carati*) it moves by the offerings: as soon as this living self leaves the body, there are two paths before it, one the path of the gods, the other the path of the fathers. If it follows the path of the fathers, then this living self obtains satisfaction from the offerings (funeral offerings) given by sons and others. The meaning is that, satisfied by food in the form of the offerings, they move about in the world of the fathers.
+
+<!-- P3505508 -->
+The man who created this womb-fruit in the form of offspring cannot know the secret of this womb-fruit. Even if he sees it by outward signs such as the growth of the belly, its truth remains hidden within. The ignorant one who does not know its secret, enveloped within the womb of the mother who is the cause of his birth by the membranes and the like, is born again and again and shares in sorrow.
+
+<!-- P3505509 -->
+The author of the Nirukta has shown two kinds of meaning for this Rik. The first is the spiritual meaning of the wandering ascetics. The second is the meaning of the Nirukta author's own explanation.
+
+<!-- P3505510 -->
+बहुप्रजाः कृच्छ्रमापद्यते इति परिव्राजकाः (*bahuprajāḥ kṛcchramāpadyate iti parivrājakāḥ*) one with many offspring falls into hardship, say the wandering ascetics; वर्षकॆर्मेति नैरुक्ताः (*varṣakèrmeti nairuktāḥ*) it is the work of the rain, say the etymologists. (Ni. 2-8)
+
+**Progress note:** Done through PDF page 931
