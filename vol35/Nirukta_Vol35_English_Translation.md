@@ -11177,4 +11177,125 @@ He explains the sense of the mantra according to the view of the authors of the 
 <!-- P3503684 -->
 यमं यमीं चेत्यैतिहासिकाः ॥ (*yamaṃ yamīṃ cetyaitihāsikāḥ ‖*) Yama and Yami, say the historians.
 
-**Progress note:** Done through PDF page 637
+<!-- done W0125 (PDF pp. 637-642) -->
+<!-- P3503685 -->
+Those skilled in ancient lore say that the word mithuna means the pair Yama and Yami. Seeing that Saranyu, the daughter of the creator Tvashtri, had borne the Ashvin deities, they hid her in the country of the Uttarakurus for the sake of mankind. They created another like her out of shadow and gave her to Aditya. There, as soon as the pair Yama and Yami was born, she too became invisible.
+
+<!-- P3503686 -->
+In this matter they tell a story. Tvashtri's daughter Saranyu bore to Vivasvan, the Aditya, a pair of twins. सरण्यूर्विवस्वत आदित्याद्यवौ मिथुनौ जनयांचकार (*saraṇyūrvivasvata ādityādyavau mithunau janayāñcakāra*) Saranyu bore to Vivasvan, the Aditya, a pair of twins. सा सवर्णामन्यां (*sā savarṇāmanyāṃ*) She, having put another, of like colour, in her place, took the form of a mare and fled. सविवस्वानादित्य आश्वमेव रूपं कृत्वा तामनुसृत्य संबभूव, (*savivasvānāditya āśvameva rūpaṃ kṛtvā tāmanusṛtya sambabhūva,*) Vivasvan the Aditya, taking the form of a horse also, followed her and united with her. ततोऽश्विनौ जज्ञाते । (*tato 'śvinau jajñāte |*) From that the two Ashvins were born. सवर्णायां मनुः ॥ (*savarṇāyāṃ manuḥ ‖*) From the one of like colour, Manu.
+
+<!-- P3503687 -->
+He explains the story. The goddess Saranyu, daughter of the creator Vishvakarman, bore to the Sun a son and a daughter named Yama and Yami. She has another name, Samjna. Unable to bear the sight of the exceedingly brilliant form of the Sun, she appointed another woman of her own colour to serve her husband and went to her father. Since her father sent her back, telling her to go to her husband's house, she did not go there but took the form of a mare and ran away to the country of the Uttarakurus to practise austerity. Aditya too, not seeing her in his father-in-law's house, searched for her and went by that same road, and he himself took the form of a horse and united with his wife, who was in the form of a mare, in the way of marital union. Not knowing him to be her husband, she received his seed through her nose alone. From that the Ashvin youths, the Nasatyas, were born. From the one called Savarna, Manu Vaivasvata Savarni was born. तदभिवादिन्येषर्ग्भवति ॥ (*tadabhivādinyeṣargbhavati ‖*) On this there is this verse. (10)
+
+<!-- P3503688 -->
+That Saranyu, the daughter of Tvashtri, chose Aditya as husband and afterwards became unseen is clearly set forth by the rik mantra that is given next.
+
+<!-- P3503689 -->
+अपागूहन्नमृतां मर्त्येभ्यः कृत्वी सवर्णामददुर्विवस्वते । (*apāgūhannamṛtāṃ martyebhyaḥ kṛtvī savarṇāmadadurvivasvate |*) They hid the immortal one from mortals; making one of like colour, they gave her to Vivasvan. उताश्विनावभरद्यत्तदासीदजहादु द्वा मिथुना सरण्यूः ॥ (*utāśvināvabharadyattadāsīdajahādu dvā mithunā saraṇyūḥ ‖*) And she bore the two Ashvins; when that happened, Saranyu abandoned the two pairs. (2)
+
+<!-- P3503690 -->
+The gods hid the deathless Saranyu from men, made another woman of the same form, and gave her to Vivasvan. And when the seed in the form of a horse was shed, then that woman bore the Ashvin deities. Saranyu bore Yama and Yami.
+
+<!-- P3503691 -->
+When explaining the derivation of the word saranyu, Yaska gives the Nirukta for this rik and also tells a story concerning Saranyu.
+
+<!-- P3503692 -->
+सरण्यूः । (*saraṇyūḥ |*) Saranyu. सरण्यूः सरणात् । (*saraṇyūḥ saraṇāt |*) Saranyu is so called from running. तस्यैषा भवति । (*tasyaiṣā bhavati |*) Of her there is this verse. अपागूहन्नमृतां मर्त्येभ्यः कृत्वी सवर्णामददुर्विवस्वते । (*apāgūhannamṛtāṃ martyebhyaḥ kṛtvī savarṇāmadadurvivasvate |*) They hid the immortal one from mortals; making one of like colour, they gave her to Vivasvan. उताश्विनावभरद्यत्तदासीदजहादु द्वा मिथुना सरण्यूः॥ (*utāśvināvabharadyattadāsīdajahādu dvā mithunā saraṇyūḥ‖*) And she bore the two Ashvins; when that happened, Saranyu abandoned the two pairs. (Rigveda Samhita 10-17-2) अप्यगूहन्नमृतां मर्त्येभ्यः कृत्वी सवर्णामददुर्विवस्वतेऽस्यश्विनावभरद्यत्तदासीदजहाद्द्वौ मिथुनौ सरण्यूर्मध्यमं च माध्यमिकां च वाचमिति नैरुक्ताः । (*apyagūhannamṛtāṃ martyebhyaḥ kṛtvī savarṇāmadadurvivasvate 'syaśvināvabharadyattadāsīdajahāddvau mithunau saraṇyūrmadhyamaṃ ca mādhyamikāṃ ca vācamiti nairuktāḥ |*) They hid the immortal one from mortals; making one of like colour, they gave her to Vivasvan; and she bore the two Ashvins; when that happened, Saranyu abandoned the two pairs, the middle one and the speech of the middle region: so say the authors of the Nirukta. यमं च यमीं चैत्यैतिहासिकाः ॥ (*yamaṃ ca yamīṃ caityaitihāsikāḥ ‖*) Yama and Yami, say the historians.
+
+<!-- P3503693 -->
+सरण्यूर्विवस्वत आदित्याद्यवौ मिथुनौ जनयांचकार । (*saraṇyūrvivasvata ādityādyavau mithunau janayāñcakāra |*) Saranyu bore to Vivasvan, the Aditya, a pair of twins. सा सवर्णामन्यां प्रतिनिधायाश्वं रूपं कृत्वा प्रदुद्राव । (*sā savarṇāmanyāṃ pratinidhāyāśvaṃ rūpaṃ kṛtvā pradudrāva |*) She, having put another of like colour in her place, took the form of a mare and fled. स विवस्वानादित्य आश्वमेव रूपं कृत्वा तामनुसृत्य संबभूव । (*sa vivasvānāditya āśvameva rūpaṃ kṛtvā tāmanusṛtya sambabhūva |*) Vivasvan the Aditya, taking the form of a horse also, followed her and united with her. ततोऽश्विनौ जज्ञाते सवर्णायां मनुः ॥ (*tato 'śvinau jajñāte savarṇāyāṃ manuḥ ‖*) From that the two Ashvins were born; from the one of like colour, Manu. They tell the story here.
+
+<!-- P3503694 -->
+(Ni. 12-10)
+
+<!-- P3503695 -->
+The word saranyu is formed from the root sri, which has the sense of moving. The parts of this word mean: she who glides on and on, she who goes. The explanation of the rik beginning apagu-han, in which this word is used, is as follows. The gods hid that goddess Saranyu, deathless, that is, imperishable, so that she was not seen by human eyes, and made another woman of the same form and shape and gave her to Aditya. In this time, that is, when the goddess Saranyu had become invisible (when, having taken the form of a mare and being in another region, she united with Aditya, also in the form of a horse, namely Vivasvan), she bore the Ashvin deities, and abandoned the twin children Yama and Yami whom she had borne earlier. Here the word mithunau has been given two meanings. According to the view of the authors of the Nirukta they are the middle one, that is, Indra who dwells in the region of the air, and the goddess of speech who dwells in the region of the air. According to the view of the historians they are Yama and Yami.
+
+<!-- P3503696 -->
+In this matter there is a story. The goddess Saranyu, the daughter of Tvashtri, bore by Aditya (Vivasvan) twin children named Yama and Yami. Afterwards she placed another goddess-woman who looked just like her, as her substitute, near Aditya, and herself ran away in the form of a mare. (It is customary to call this woman of the same colour by the name Chhaya. And on this woman Manu was born of Aditya. Afterwards Aditya, knowing that this woman was not his wife Saranyu) then took the form of a horse himself, followed Saranyu who was in the form of a mare, and stayed near her. Then, as a result of their mutual union, the Ashvin deities came into being, and on the woman of like colour Manu was born. This is the purport of the Nirukta statement.
+
+<!-- P3503697 -->
+In this way, in the twelfth adhyaya of the Nirukta composed by the revered sage Yaska,
+
+<!-- P3503698 -->
+the tenth section comes to an end.
+
+<!-- P3503699 -->
+अथ एकादश खंडः (*atha ekādaśa khaṇḍaḥ*) Now the eleventh section.
+
+<!-- P3503700 -->
+The eleventh section.
+
+<!-- P3503701 -->
+त्वष्टा दुहित्रे वहतुं कृणोतीतीदं विश्वं भुवनं समेति । (*tvaṣṭā duhitre vahatuṃ kṛṇotītīdaṃ viśvaṃ bhuvanaṃ sameti |*) Tvashta makes a wedding for his daughter; hence this whole world comes together. यमस्य माता पर्युह्यमाना महो जाया विवस्वतो ननाश (*yamasya mātā paryuhyamānā maho jāyā vivasvato nanāśa*) The mother of Yama, being led around, the great wife of Vivasvan, vanished. (Rigveda Samhita 10-12-1) त्वष्टा दुहितुर्वहनं करोतीतीदं विश्वं भुवनं समेतीमानि च सर्वाणि भूतान्यभिसमागच्छंति यमस्य माता पर्युह्यमाना महतो जाया विवस्वतो ननाश रात्रिरादित्यस्यादित्योदयोऽंतर्धीयते ॥ (*tvaṣṭā duhiturvahanaṃ karotītīdaṃ viśvaṃ bhuvanaṃ sametīmāni ca sarvāṇi bhūtānyabhisamāgacchanti yamasya mātā paryuhyamānā mahato jāyā vivasvato nanāśa rātrirādityasyādityodayo 'ntardhīyate ‖*) Tvashta makes a wedding for his daughter; this whole world comes together, and all these beings assemble; the mother of Yama, being led around, the wife of the great Vivasvan, vanished; the night disappears at the rising of the sun. (11)
+
+<!-- P3503702 -->
+त्वष्टा दुहित्रे वहतुं कृणोतीतीदं विश्वं भुवनं समेति । (*tvaṣṭā duhitre vahatuṃ kṛṇotītīdaṃ viśvaṃ bhuvanaṃ sameti |*) Tvashta makes a wedding for his daughter; hence this whole world comes together. यमस्य माता पर्यूह्यमाना महो जाया विवस्वतो ननाश ॥ (*yamasya mātā paryūhyamānā maho jāyā vivasvato nanāśa ‖*) The mother of Yama, being led around, the great wife of Vivasvan, vanished.
+
+<!-- P3503703 -->
+(Rigveda Samhita 8-6-12)
+
+<!-- P3503704 -->
+Because the creator Tvashtri was going to give his daughter in marriage, all created beings gathered in one place. The daughter too, married to Aditya, bore Yama and Yami, left the two near him, took the form of a mare and became unseen.
+
+<!-- P3503705 -->
+त्वष्टा दुहितुर्वहनं करोतीदं विश्वं भुवनं (*tvaṣṭā duhiturvahanaṃ karotīdaṃ viśvaṃ bhuvanaṃ*) Tvashta makes the wedding of his daughter; this whole world, तीमानि च सर्वाणि भूतान्यभि समुगच्छंति । (*tīmāni ca sarvāṇi bhūtānyabhi samugacchanti |*) and all these beings assemble. यमस्य माता पर्यूह्यमाना जाया विवस्वतो विनाश ॥ (*yamasya mātā paryūhyamānā jāyā vivasvato vināśa ‖*) The mother of Yama, being led around, the wife of Vivasvan, vanished.
+
+<!-- P3503706 -->
+He explains the sense of the mantra. It is natural that all assemble at the time of a wedding. In mahatah the loss of a letter has come about by the usage of the seers. Anticipating what follows, it is said that the mother of Yama was married.
+
+<!-- P3503707 -->
+रात्रिरादित्यस्यादित्यस्योदयेऽंतर्धीयते ॥ (*rātrirādityasyādityasyodaye 'ntardhīyate ‖*) The night of the sun disappears at the rising of the sun. (11)
+
+<!-- P3503708 -->
+He explains the purport according to the view of the authors of the Nirukta. The middle deity Tvashtri united the radiance, the daughter of Ushas, with the sun. Then the world, knowing it to be dawn, becomes engaged in its own business. Then the night, the mother of the middle one, becomes unseen at the rising of the sun.
+
+<!-- P3503709 -->
+त्वष्टा दुहित्रे वहतुं कृणोतीतीदं विश्वं भुवनं समेति । (*tvaṣṭā duhitre vahatuṃ kṛṇotītīdaṃ viśvaṃ bhuvanaṃ sameti |*) Tvashta makes a wedding for his daughter; hence this whole world comes together. यमस्य माता पर्यूह्यमाना महो जाया विवस्वतो ननाश ॥ (*yamasya mātā paryūhyamānā maho jāyā vivasvato nanāśa ‖*) The mother of Yama, being led around, the great wife of Vivasvan, vanished. (1)
+
+<!-- P3503710 -->
+Hearing the news that the deity named Tvashtri was performing the marriage of his daughter Saranyu, all created beings assembled together. But Saranyu, who should have been made ready for the wedding, the mother of Yama and the wife of the great Vivasvan, became unseen. Yaska gives the Nirukta for this rik: त्वष्टा दुहित्रे वहतुं कृणोतीदं विश्वं भुवनं समेति । (*tvaṣṭā duhitre vahatuṃ kṛṇotīdaṃ viśvaṃ bhuvanaṃ sameti |*) Tvashta makes a wedding for his daughter; hence this whole world comes together. यमस्य माता पर्यूह्यमाना महो जाया विवस्वतो ननाश ॥ (*yamasya mātā paryūhyamānā maho jāyā vivasvato nanāśa ‖*) The mother of Yama, being led around, the great wife of Vivasvan, vanished.
+
+<!-- P3503711 -->
+(Rigveda Samhita 10-17-1)
+
+<!-- P3503712 -->
+त्वष्टा दुहितुर्वहनं करोतीदं विश्वं भुवनं समेतीमानि च सर्वाणि भूतान्यभिसमागच्छंति यमस्य माता पर्यूह्यमाना महतो जाया विवस्वतो ननाश । (*tvaṣṭā duhiturvahanaṃ karotīdaṃ viśvaṃ bhuvanaṃ sametīmāni ca sarvāṇi bhūtānyabhisamāgacchanti yamasya mātā paryūhyamānā mahato jāyā vivasvato nanāśa |*) Tvashta makes the wedding of his daughter; this whole world comes together, and all these beings assemble; the mother of Yama, being led around, the wife of the great Vivasvan, vanished. रात्रिरादित्यस्यादित्योदयेऽन्तर्धीयते ॥ (*rātrirādityasyādityodaye 'ntardhīyate ‖*) The night of the sun disappears at the rising of the sun.
+
+<!-- P3503713 -->
+(Ni. 12-11)
+
+<!-- P3503714 -->
+Yaska has explained this rik in two ways, from the standpoint of Tvashtri and from the standpoint of Aditya. From the standpoint of Tvashtri:
+
+<!-- P3503715 -->
+Here, Tvashtri is said to be Vishvakarman, the creator of everything, Prajapati. When this Tvashtri Prajapati endeavoured to give his daughter, the goddess Saranyu, in marriage to Vivasvan, all created beings in this world (gods, men, animals and all others) assembled in one place, that is, in the marriage hall, to see that wedding. At the time of a wedding it is natural for relatives, kinsmen and others to gather together for joy. Then, that is, after the wedding, the goddess Saranyu, the mother of Yama and the wife of the great Vivasvan, became unseen somewhere; the purport is that she made a goddess-woman in her own place, put her there in her stead, took the form of a mare and went away.
+
+<!-- P3503716 -->
+From the Nirukta standpoint, or the standpoint of Aditya: we set out below the commentary and explanation which Durgacharya, the commentator on the Nirukta, wrote on this rik with reference to Aditya.
+
+<!-- P3503717 -->
+त्वष्टा मध्यमः तनोभागस्य उषसः दुहित्रे दुहितुः दूरे हितायोः प्रकाश रूपायाः वहतुं वहनं विवस्वतः करोति । (*tvaṣṭā madhyamaḥ tanobhāgasya uṣasaḥ duhitre duhituḥ dūre hitāyoḥ prakāśa rūpāyāḥ vahatuṃ vahanaṃ vivasvataḥ karoti |*) Tvashta is the middle one; for the daughter of Ushas, who is of the part of the body of the sun, the daughter who is placed far off, whose form is light, he makes a bringing, a conveyance, to Vivasvan. इदं विश्वं भुवनं समेति । (*idaṃ viśvaṃ bhuvanaṃ sameti |*) This whole world comes together. प्रभातमिति मत्वा सर्वाणि भूतानि स्वासु स्वास्विति कर्तव्यतासु अभिसमागच्छंति । (*prabhātamiti matvā sarvāṇi bhūtāni svāsu svāsviti kartavyatāsu abhisamāgacchanti |*) Thinking "it is dawn", all beings betake themselves each to its own duties. मध्यमस्य माता देवधर्मेण अथवा द्युस्थानस्य यैव जाया सा मातेति । (*madhyamasya mātā devadharmeṇa athavā dyusthānasya yaiva jāyā sā māteti |*) The mother of the middle one, by the nature of a deity, or she who is the wife of the one of the sky region is the mother. जायतेऽस्यां पुत्रत्वेन पतिः जाया भार्या । (*jāyate 'syāṃ putratvena patiḥ jāyā bhāryā |*) The husband is born in her as a son; therefore the wife is jaya. महतो विवस्वतः प्रकाशेन प्रोत्सार्यमाणा ननाश नश्यति । (*mahato vivasvataḥ prakāśena protsāryamāṇā nanāśa naśyati |*) Driven off by the light of the great Vivasvan, she vanished, she perishes. संक्षेपतो भाष्यकारोऽर्थं निराहरात्रिरादितस्य । (*saṅkṣepato bhāṣyakāro 'rthaṃ nirāharātrirāditasya |*) In brief the commentator states the sense: the night of the sun. उषा जाया सा (*uṣā jāyā sā*) Usha is the wife; she, दयेऽन्तर्धीयते इति ॥ (*daye 'ntardhīyate iti ‖*) at the rising of the sun, disappears.
+
+<!-- P3503718 -->
+(Ni. Bhashya)
+
+<!-- P3503719 -->
+That is, here Tvashta means the deity of the middle region, the Sun or Aditya. Duhitre vahatum: for the sake of bearing, or spreading all around, the radiance from afar (the sun). To drive off the darkness that is there when the dawn-time begins at the end of the night, all the living beings in the world see the sun rising far off, understand that darkness has now been destroyed and it is morning, and engage in their respective affairs. Yamasya mata paryuhyamana: Yama, or the middle one, is the deity Aditya; his mother is the sky region (the region of the air); or, as stated in the Shruti sentence that the self indeed is named son, since he himself is born as a son in his wife by a portion of himself, the wife is called jaya. Therefore the night, or Ushas, is the wife of the sun; since the sun is born from that night (after the night has passed) as a portion of himself, the night became the wife of the sun; that is, the night or the goddess Usha is said to be the wife of the sun. Jaya vivasvato nanasha means that the night of the sun disappears at the rising of the sun: the wife of the sun, the night or Ushas, after sunrise perishes, that is, becomes unseen. This is the chief purport of the Aditya standpoint.
+
+<!-- P3503720 -->
+In this way the eleventh section in the twelfth adhyaya of the Nirukta composed by the revered sage Yaska comes to an end.
+
+<!-- P3503721 -->
+अथ द्वादशः खंडः (*atha dvādaśaḥ khaṇḍaḥ*) Now the twelfth section.
+
+<!-- P3503722 -->
+The twelfth section.
+
+<!-- P3503723 -->
+सविता व्याख्यातस्तस्य कालो यदा (*savitā vyākhyātastasya kālo yadā*) Savita has been explained; his time is when र्भवति तस्यैषा भवति ॥ (*rbhavati tasyaiṣā bhavati ‖*) the sky has its darkness removed and its rays scattered; of him there is this verse. (12)
+
+<!-- P3503724 -->
+सविता व्याख्यातः । (*savitā vyākhyātaḥ |*) Savita has been explained. तस्य कालो यदा द्यौरपहृततमस्का कीर्णरश्मिर्भवति ॥ (*tasya kālo yadā dyaurapahṛtatamaskā kīrṇaraśmirbhavati ‖*) His time is when the sky has its darkness removed and its rays scattered. तस्यैषा भवति ॥ (*tasyaiṣā bhavati ‖*) Of him there is this verse. (12)
+
+**Progress note:** Done through PDF page 642
