@@ -13308,4 +13308,131 @@ There is no fault in this. By the practice of action there arise refinement and 
 <!-- P3504375 -->
 (Katha. 1-3-15)
 
-**Progress note:** Done through PDF page 765
+<!-- done W0150 (PDF pp. 765-770) -->
+<!-- P3504376 -->
+Brahman is soundless, without touch, formless, undecaying, eternal, without beginning or end, higher than the great, constant. He who has known this Supreme Self, endowed with such qualities, becomes liberated. Thus in many sentences the all-pervading nature and the greatness of Brahman are praised. Therefore the epithet vyoman, space, is stated by comparing him with the atmosphere, which has these same qualities. Secondly, the word vyoman has been given the meaning akshara. This form is made by the preposition vi joined to a root in the sense of flowing. The use of this word in the sense of protection and in the sense of all-pervading is told in the 11th part of the Rigveda Samhita, on pages 298-299. And प्राणो ब्रह्म कं ब्रह्म खं ब्रह्मेति (*prāṇo brahma kaṃ brahma khaṃ brahmeti*) Breath is Brahman, ka is Brahman, kha is Brahman. स होवाच विजानाम्यहं यत्प्राणो ब्रह्म कं च तु खं च न विजानामीति ते होचुर्यद्वाव कं तदेव खं यदेव खं तदेव कमिति प्राणं च हास्मै तदाकाशं चोचुः (*sa hovāca vijānāmyahaṃ yatprāṇo brahma kaṃ ca tu khaṃ ca na vijānāmīti te hocuryadvāva kaṃ tadeva khaṃ yadeva khaṃ tadeva kamiti prāṇaṃ ca hāsmai tadākāśaṃ cocuḥ*) He said: I know that breath is Brahman, but I do not know ka and kha. They said: what is ka that is kha, and what is kha that is ka; and they told him breath and that space (Chha. U. 4-10-5).
+
+<!-- P3504377 -->
+(This is the instruction in Brahman given by the sacrificial fires of Satyakama Jabala to Upakosala Kamalayana.) Breath is Brahman, Brahman is bliss. When he said that he did not understand the principle called space, the fires said, "That which is bliss (ka) is space (kha); space is bliss", and afterwards taught him the nature of breath. In such Upanishad sentences the identity of Brahman and space is stated.
+
+<!-- P3504378 -->
+यस्मिन् देवा अधि विश्वे निषेदुः—यस्मिन् परमात्मनि सर्वे देवाः निषीदंति आश्रित्य तिष्ठंति (*yasmin devā adhi viśve niṣeduḥ—yasmin paramātmani sarve devāḥ niṣīdanti āśritya tiṣṭhanti*) In which all the gods have taken their seat: in which Supreme Self all the gods sit and abide, resting on him. Sayana has explained it in one way as the Supreme Self in the form of the imperishable, in whom all the gods have taken refuge and abide. Or यस्मिन् ऋगुपलक्षिताः सर्वे सांगा वेदाः पर्यवसिताः (*yasmin ṛgupalakṣitāḥ sarve sāṅgā vedāḥ paryavasitāḥ*) in whom all the Vedas with their limbs, indicated by the Rik, find their end: in another way he has explained it as the Supreme Person in the form of the imperishable, in whom the Rigveda and the other Vedas and all the limbs of the Veda come to their end. The meaning is that the whole universe is contained in the imperishable, has taken its refuge in it, and carries on its several affairs under its command. Describing this point in the Upanishads,
+
+<!-- P3504379 -->
+एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्या चंद्रमसौ विधृतौ तिष्ठत (*etasya vā akṣarasya praśāsane gārgi sūryā candramasau vidhṛtau tiṣṭhata*) By the command of this imperishable, O Gargi, the sun and the moon stand held apart. एतस्य वा अक्षरस्य प्रशासने गार्गि द्यावापृथिव्यौ विधृते तिष्ठत (*etasya vā akṣarasya praśāsane gārgi dyāvāpṛthivyau vidhṛte tiṣṭhata*) By the command of this imperishable, O Gargi, heaven and earth stand held apart. एतस्य वा अक्षरस्य प्रशासने गार्गि निमेषामुहूर्ता अहोरात्रार्धमासा ऋतवः संवत्सरा इति इति (*etasya vā akṣarasya praśāsane gārgi nimeṣāmuhūrtā ahorātrārdhamāsā ṛtavaḥ saṃvatsarā iti iti*) By the command of this imperishable, O Gargi, the moments, the hours, days and nights, half-months, seasons and years stand held apart. वा अक्षरस्य प्रशासने गार्गि प्राच्योऽन्या नद्यः स्यंदते श्वेतेभ्यः पर्वतेभ्यः प्रतीच्योऽन्या यां यां च (*vā akṣarasya praśāsane gārgi prācyo 'nyā nadyaḥ syandate śvetebhyaḥ parvatebhyaḥ pratīcyo 'nyā yāṃ yāṃ ca*) By the command of this imperishable, O Gargi, some rivers flow eastward from the white mountains, others westward, in whatever direction each goes. वा अक्षरस्य प्रशासने गार्गि ददतो मनुष्याः प्रशंसंति यजमानं देवा दर्वीं पितरोऽन्वायत्ताः (*vā akṣarasya praśāsane gārgi dadato manuṣyāḥ praśaṃsanti yajamānaṃ devā darvīṃ pitaro 'nvāyattāḥ*) By the command of this imperishable, O Gargi, men praise those who give, the gods depend on the sacrificer, and the fathers on the spoon offering (Ba. U. 3-8-9). **NOTE**
+
+<!-- P3504380 -->
+In such sentences Yajnavalkya has described and told Gargi the nature of the imperishable. By the command of this imperishable the sun and the moon, separated in their appointed places, keep their steady motion. By the command of this imperishable heaven and earth stand firm in their appointed places. By its command the moments and the parts of time such as days and nights keep their coming and going in recurring order. By its command all the rivers flow. Men are givers of oblations, the sacrificer who gives the oblation is praised, and the gods and the fathers are satisfied.
+
+<!-- P3504381 -->
+तस्मादृचः साम यजूंषि दीक्षा यज्ञाश्च सर्वे क्रतवो दक्षिणाश्च (*tasmādṛcaḥ sāma yajūṃṣi dīkṣā yajñāśca sarve kratavo dakṣiṇāśca*) From him the Riks, the Saman, the Yajus verses, the initiation, the sacrifices, all the rites and the sacrificial fees; संवत्सरश्च यजमानश्च लोकाः सोमो यत्र पवते यत्र सूर्यः (*saṃvatsaraśca yajamānaśca lokāḥ somo yatra pavate yatra sūryaḥ*) the year, the sacrificer, and the worlds where the moon purifies and where the sun shines (Mundaka. 2-1-6).
+
+<!-- P3504382 -->
+From this Supreme Person alone arise the Riks, the Saman, the Yajus verses, the initiations, all the sacrifices, the year, the sacrificer, and the worlds in which the moon, the sun and the rest are, all of it.
+
+<!-- P3504383 -->
+तस्माच्च देवा बहुधा संप्रसूताः साध्या मनुष्याः पशवो वयांसि (*tasmācca devā bahudhā samprasūtāḥ sādhyā manuṣyāḥ paśavo vayāṃsi*) And from him the gods were born in many ways, the Sadhyas, men, cattle and birds; प्राणापानौ व्रीहियवौ तपश्च श्रद्धा सत्यं ब्रह्मचर्य विधिश्च (*prāṇāpānau vrīhiyavau tapaśca śraddhā satyaṃ brahmacarya vidhiśca*) the in-breath and the out-breath, rice and barley, austerity, faith, truth, chastity and the rule (Mu. U. 2-1-5).
+
+<!-- P3504384 -->
+From this Supreme Person alone were born the gods, the Sadhyas, men, cattle, birds and the rest, and austerity, faith, truth, chastity and the like.
+
+<!-- P3504385 -->
+आविःसन्निहितं गुहाचरं नाम महत्पदमत्रैतत्समर्पितं (*āviḥsannihitaṃ guhācaraṃ nāma mahatpadamatraitatsamarpitaṃ*) Manifest, near, moving in the cave, is the great abode called by name; in it all this is fixed. एजत्प्राणन्निमिषच्च यदेतज्जानथ सदसद्वरेण्यं परं विज्ञानाद्यद्वरिष्ठं प्रजानां (*ejatprāṇannimiṣacca yadetajjānatha sadasadvareṇyaṃ paraṃ vijñānādyadvariṣṭhaṃ prajānāṃ*) That which moves, breathes and winks, know it as being and non-being, the most desirable, higher than knowledge, the most excellent of creatures (Mu. 2-2-1).
+
+<!-- P3504386 -->
+तदेतदक्षरं ब्रह्म स प्राणस्तदु वाङ्मनः (*tadetadakṣaraṃ brahma sa prāṇastadu vāṅmanaḥ*) This is that imperishable Brahman; that is the life-breath, and that is speech and mind. तदेतत्सत्यं तदमृतं तद्वेद्धव्यं सोम्य विद्धि (*tadetatsatyaṃ tadamṛtaṃ tadveddhavyaṃ somya viddhi*) That is the true, that is the immortal, that is to be pierced; pierce it, O gentle one (Mu. 2-2-2).
+
+<!-- P3504387 -->
+This Brahman called the imperishable, which dwells in the heart of all beings and is called the cave-dweller, which is the support of all the Shrutis and the cause of all worldly activity such as breathing, is the life-breath of all beings. This is speech and mind, this is the truth, this is the immortal. Direct realization of it is to be attained. [Having taken up the bow, the great weapon of the Upanishad: thus the way of reaching this aim is told in the mantras that follow.]
+
+<!-- P3504388 -->
+The study of the Rigveda and the other Vedas, and the performance of the actions enjoined by the Veda, must also become means of realizing directly this Brahman called the imperishable. If, leaving this goal, one trusts only the means and stays in it, forgetting the main aim, then both the study of the Veda and the performance of the action enjoined by the Veda become fruitless. With this meaning the question is asked, "he who does not know that, what will he do with a Rik?", that is, if one does not know this Supreme Brahman, what can he obtain by reciting those Riks? If there is a man who, forgetting what is to be attained, is absorbed only in the means, the author of the Nirukta has described his nature as follows.
+
+<!-- P3504389 -->
+स्थाणुरयं भारहारः किलाभूपधीत्य वेदं न विजानाति योऽर्थं (*sthāṇurayaṃ bhārahāraḥ kilābhūpadhītya vedaṃ na vijānāti yo 'rthaṃ*) This one is a post, a mere bearer of a load, who, having studied the Veda, does not know its meaning. योऽर्थज्ञ इत्सकलं भद्रमश्नुते नाकमेति ज्ञानविधूतपाप्मा (*yo 'rthajña itsakalaṃ bhadramaśnute nākameti jñānavidhūtapāpmā*) But he who knows the meaning obtains all good and goes to heaven, his sin shaken off by knowledge (Ni. 1-18).
+
+<!-- P3504390 -->
+If a man merely studies the Veda and does not know its meaning, this study is only a burden to such a man. He is a dullard carrying a load. But he who studies the Veda after fully knowing the meaning of the Veda obtains all kinds of good. Full knowledge destroys all his faults.
+
+<!-- P3504391 -->
+यद्गृहीतमविज्ञातं निगदेनैव शब्द्यते (*yadgṛhītamavijñātaṃ nigadenaiva śabdyate*) What has been learned without being understood is merely rattled off; अनग्नाविव शुष्कैधो न तज्ज्वलति कर्हिचित् (*anagnāviva śuṣkaidho na tajjvalati karhicit*) like dry fuel on a fireless place, it never blazes up (Ni. 1-18).
+
+<!-- P3504392 -->
+Any sentence that is recited without being understood becomes a mere network of sounds. Just as dry wood put into a fire that has gone out does not blaze up, so a mind without knowledge of the meaning is unable to shine. This idea is stated in other parts of the Rik Samhita as well. He who studies without knowing the meaning,
+
+<!-- P3504393 -->
+उत त्वः पश्यन्न ददर्श वाचमुत त्वः शृण्वन्न शृणोत्येनां (*uta tvaḥ paśyanna dadarśa vācamuta tvaḥ śṛṇvanna śṛṇotyenāṃ*) One, though seeing, has not seen speech; another, though hearing, does not hear her. उतो त्वस्मै (*uto tvasmai*) But to another, वि सस्रे जायेव पत्य उशती सुवासाः (*vi sasre jāyeva patya uśatī suvāsāḥ*) she reveals herself, like a loving wife in fair garments to her husband. Between these two copies the printed words are "tanvam 1", his body, followed by a numeral 1 **NOTE** (Rigveda Samhita 10-71-4).
+
+<!-- P3504394 -->
+Although he looks at the Rik mantras, since the fruit of it is lacking, it is as if he did not look; that is, he became as if blind. Although he hears the Vedic sentence with his ear, since the fruit of hearing is lacking, he became as if deaf. But for him who fully knows the meaning of the Veda, it is like the joy the mind feels when a beautiful woman, adorned with clothes and ornaments, stands before her husband. Moreover,
+
+<!-- P3504395 -->
+उत त्वं सख्ये स्थिरपीतमाहुर्नैनं हिन्वंत्यपि वाजिनेषु (*uta tvaṃ sakhye sthirapītamāhurnainaṃ hinvantyapi vājineṣu*) And one, they say, has firmly drunk in friendship; they do not urge him on even in contests. अधेन्वा चरति माययैष वाचं शुश्रुवा अफलामपुष्पां (*adhenvā carati māyayaiṣa vācaṃ śuśruvā aphalāmapuṣpāṃ*) He wanders with the illusion of a cow that gives no milk, having heard speech that has neither fruit nor flower (Rigveda Samhita 10671-5). **NOTE**
+
+<!-- P3504396 -->
+He who fully knows the meaning of the Veda receives, in assemblies of the learned and even among the gods, the love and honour that a friend receives. When discussions take place there is no one who can defeat him. But he who has no knowledge of the meaning, sunk in a mere network of sounds without fruit or flower and carrying a useless burden, goes wandering among the learned. This idea is also stated clearly in the Brihadaranyaka and other Upanishads.
+
+<!-- P3504397 -->
+तमेव धीरो विज्ञाय प्रज्ञां कुर्वीत ब्राह्मणः। (*tameva dhīro vijñāya prajñāṃ kurvīta brāhmaṇaḥ|*) Having known him alone, the wise Brahmana should make insight his own. नानुध्यायाद्बहूंछब्दान् वाचो विग्लापनं हि तत् (*nānudhyāyādbahūñchabdān vāco viglāpanaṃ hi tat*) Let him not meditate on many words, for that is a weariness of speech.
+
+<!-- P3504398 -->
+(Bri. U. 4-4-21)
+
+<!-- P3504399 -->
+The wise man should make fruitful his reflective insight, which is the means to direct realization of this truth of the Supreme Brahman, whose nature is the imperishable. He should not float merely in the pomp of words without entering into the meaning; mere words become wearisome. And,
+
+<!-- P3504400 -->
+यतो वाचो निवर्तंते (*yato vāco nivartante*) From which speech turns back, अप्राप्य मनसा सह (*aprāpya manasā saha*) together with the mind, not reaching it; आनंदं ब्रह्मणो विद्वान् न बिभेति कुतश्चनेति (*ānandaṃ brahmaṇo vidvān na bibheti kutaścaneti*) he who knows the bliss of Brahman fears nothing from anywhere.
+
+<!-- P3504401 -->
+(Tai. U. 2-9)
+
+<!-- P3504402 -->
+Mere speech without attention to the meaning does not approach the Supreme Brahman at all. Such a mind too cannot approach Brahman. But the knower of Brahman, after he has obtained direct realization of Brahman, fears no one and is fearless and of tranquil mind. Therefore the fruit of the study of the Veda must be in the form of direct realization of Brahman. Otherwise it is in vain. Thus Sayana, explaining the part of the present Rik किमृचा करिष्यति (*kimṛcā kariṣyati*) "what will he do with a Rik", has told the purport of that sentence in the words "since there is no purpose, the whole Veda would be without fruit: this is the meaning".
+
+<!-- P3504403 -->
+य इत्थद्विदुस्त इमे समासते—ये एव तत्तत्त्वं जानंति ते एव ज्ञातारः सम्यक् तिष्ठंति (*ya itthadvidusta ime samāsate—ye eva tattattvaṃ jānanti te eva jñātāraḥ samyak tiṣṭhanti*) Those who know it thus, these sit together: those alone who know that truth, those knowers abide rightly. Those who know this highest truth alone attain harmony with the self and become of tranquil mind.
+
+<!-- P3504404 -->
+एको वशी सर्वभूतांतरात्मा एकं रूपं बहुधा यः करोति (*eko vaśī sarvabhūtāntarātmā ekaṃ rūpaṃ bahudhā yaḥ karoti*) The one controller, the inner self of all beings, who makes his one form manifold; तमात्मस्थं येऽनुपश्यंति धीरास्तेषां सुखं शाश्वतं नेतरेषां (*tamātmasthaṃ ye 'nupaśyanti dhīrāsteṣāṃ sukhaṃ śāśvataṃ netareṣāṃ*) the wise who perceive him as abiding in the self, to them belongs eternal happiness, not to others.
+
+<!-- P3504405 -->
+(Katha. 2-2-12)
+
+<!-- P3504406 -->
+This Supreme Self is all-pervading. The whole world is in his control. Only those discerning ones who see with the inner eye this Supreme Self abiding in the self and realize him directly obtain the happiness that is eternal and of the nature of the bliss of the self. Those who lack this surely have no experience of this happiness.
+
+<!-- P3504407 -->
+प्राणो ह्येष यः सर्वभूतैर्विभाति विजानन्विद्वान् भवते नातिवादी (*prāṇo hyeṣa yaḥ sarvabhūtairvibhāti vijānanvidvān bhavate nātivādī*) This is indeed the life-breath that shines forth in all beings; knowing it, the wise one does not speak beyond it. आत्मक्रीड आत्मरतिः क्रियावानेष ब्रह्मविदां वरिष्ठः (*ātmakrīḍa ātmaratiḥ kriyāvāneṣa brahmavidāṃ variṣṭhaḥ*) Sporting in the self, delighting in the self, active, he is the best of the knowers of Brahman.
+
+<!-- P3504408 -->
+(Mu. U. 3-1-4)
+
+<!-- P3504409 -->
+This imperishable Brahman, who is the life-breath of the universe, makes himself manifest in the form of all beings. The learned man who knows his truth does not become a boaster in debate. He becomes one who sports in the self and delights in the self. He is the most excellent among all knowers of Brahman. Thus, describing the nature of the knower of Brahman and explaining the sense of the sentence तॆ इमे समासते (*tè ime samāsate*) "these sit together" in the present Rik, the Mundaka Upanishad describes the tranquil mind of the seers who know Brahman as follows.
+
+<!-- P3504410 -->
+संप्राप्यैनमृषयो ज्ञानतृप्ताः कृतात्मानो वीतरागाः प्रशांताः (*samprāpyainamṛṣayo jñānatṛptāḥ kṛtātmāno vītarāgāḥ praśāntāḥ*) Having attained him, the seers, satisfied with knowledge, with accomplished selves, free from passion, tranquil, ते सर्वगं प्राप्य धीरा युक्तात्मानः सर्वमेवाविशंति (*te sarvagaṃ prāpya dhīrā yuktātmānaḥ sarvamevāviśanti*) those wise ones, having reached the all-pervading, with concentrated selves, enter into the All itself.
+
+<!-- P3504411 -->
+(Mu. U. 3-2-5)
+
+<!-- P3504412 -->
+The seers who have attained this Self, the highest truth, are satisfied with knowledge, have accomplished selves, are free from passion and are of tranquil mind. Those wise ones, having realized directly the all-pervading Self everywhere, and having concentrated selves, become all-pervading like that Supreme Self. Describing this supreme sage who has attained identity with Brahman, the Brihadaranyaka Upanishad says,
+
+<!-- P3504413 -->
+यस्यानुवित्तः प्रतिबुद्ध आत्मास्मिन् संदेह्ये गहने प्रविष्टः (*yasyānuvittaḥ pratibuddha ātmāsmin sandehye gahane praviṣṭaḥ*) He whose self, having been found, has awakened, entered into this perilous, dense body, स विश्वकृत् स हि सर्वस्य कर्ता तस्य लोकः स उ लोक एव (*sa viśvakṛt sa hi sarvasya kartā tasya lokaḥ sa u loka eva*) he is the maker of all; he is the creator of everything; his is the world, and he is the world itself.
+
+<!-- P3504414 -->
+(Bri. U. 4-4-13)
+
+<!-- P3504415 -->
+He who is awakened, and who directly realizes the self that has entered this body, which is a cause of sorrow and a compact mass, becomes possessed of the power to make everything. The world belongs to him. Or it can be said that he himself becomes the world. Therefore,
+
+<!-- P3504416 -->
+एकधैवानुद्रष्टव्यमेतदप्रमेयं ध्रुवं (*ekadhaivānudraṣṭavyametadaprameyaṃ dhruvaṃ*) In one way only is this to be seen, the immeasurable, the constant; विरजः पर आकाशादज आत्मा महान् ध्रुवः (*virajaḥ para ākāśādaja ātmā mahān dhruvaḥ*) stainless, beyond space, the unborn, great self, constant.
+
+<!-- P3504417 -->
+(Bri. U. 4-4-20)
+
+**Progress note:** Done through PDF page 770
