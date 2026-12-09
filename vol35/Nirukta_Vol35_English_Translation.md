@@ -17205,4 +17205,134 @@ At every time in the condition of every person, the debt to the gods, the debt t
 <!-- P3505661 -->
 To be freed from this debt, and to preserve his existence so that he too may take part in the maintenance of the universe, every person must perform the sacrifice, repay the debt to the gods and be freed from that debt.
 
-**Progress note:** Done through PDF page 950
+<!-- done W0189 (PDF pp. 950-955) -->
+<!-- P3505662 -->
+जायमानो वै ब्राह्मणस्त्रिभिर्ऋणवा जायते ब्रह्मचर्येणर्षिभ्यो यज्ञेन देवेभ्यः प्रजया पितृभ्य एष वा अनृणो यः पुत्री यज्वा ब्रह्मचारिवासी (*jāyamāno vai brāhmaṇastribhirṛṇavā jāyate brahmacaryeṇarṣibhyo yajñena devebhyaḥ prajayā pitṛbhya eṣa vā anṛṇo yaḥ putrī yajvā brahmacārivāsī*) A Brahmana, when born, is born with three debts: by studentship to the sages, by sacrifice to the gods, by offspring to the fathers; he is free from debt who has a son, who has sacrificed and who has lived as a student.
+
+<!-- P3505663 -->
+(Tai. Sam. 6-3-11-5)
+
+<!-- P3505664 -->
+Here it is said that a Brahmana is born carrying three kinds of debts from birth: the debt to the sages, the debt to the gods and the debt to the fathers. By living in the teacher's house under the vow of studentship and studying the Veda regularly, with instruction from the teacher, the debt to the sages is paid. By worshipping the gods with sacrifices and the like, the debt to the gods is paid. By begetting lawful offspring in the wife taken in marriage, the debt to the fathers is paid. This is stated in the Taittiriya Samhita (Yajurveda) also.
+
+<!-- P3505665 -->
+In such statements, in the principle of the universe, if every individual too is to attain his own existence full of power, the sacrifice is the thread that establishes the relation to these general and particular matters. This sacrifice, in the form of a thread, also grows at one time with the expansion and contraction of the universe, and at another time contracts. It adjusts its course to the course of the universe. Explaining this point, the Shatapatha Brahmana gives the explanation of the word yajna.
+
+<!-- P3505666 -->
+अथ यस्माद्यज्ञो नाम (*atha yasmādyajño nāma*) Now why it is called yajna. घ्नंति वा एनमेतद्यदभिषुण्वंति तद्यदेनं तन्वते तदेनं जनयंति स जायमानो जायते स यन् जायते तस्माद्यज्ञो यञ्ञो ह वै नाम्नैतद्यज्ञ इति (*ghnanti vā enametadyadabhiṣuṇvanti tadyadenaṃ tanvate tadenaṃ janayanti sa jāyamāno jāyate sa yan jāyate tasmādyajño yañño ha vai nāmnaitadyajña iti*) They slay it when they press; when they spread it, they beget it; being born it is born; because it is born (yan jayate), therefore it is yajna; yajna is indeed its name.
+
+<!-- P3505667 -->
+(Sha. Bra. 3-9-4-23)
+
+<!-- P3505668 -->
+At the time of pressing they slay it. They cause it to be produced again. Because it is produced with a course in the form of extension, the name yajna became well known. Thus it is stated that there are contraction and expansion according to need. And because it is in accord with the state and course of the universe, it is beneficial to the universe. How is that? As follows.
+
+<!-- P3505669 -->
+भुज्युः सुपर्ण इति (*bhujyuḥ suparṇa iti*) Bhujyu, Suparna, thus. यज्ञो वै भुज्युः यज्ञो हि सर्वानि भुनक्ति (*yajño vai bhujyuḥ yajño hi sarvāni bhunakti*) The sacrifice is Bhujyu, for the sacrifice enjoys all; the sacrifice is the Gandharva. **NOTE**
+
+<!-- P3505670 -->
+(Sha. Bra. 9-4-1-11)
+
+<!-- P3505671 -->
+The sacrifice requires all beings for its oblation. Again it extends for the benefit of all beings. Thus, having shown the relation of identity between the principle of the universe and the sacrifice, the sacrifice is the cause of all the transactions of the universe in the practical world; it is the protector; and it is the relation in the form of a thread. What is described in various sentences of the Shruti is described in the present Rik by the sentence यज्ञो विश्वस्य नाभिः (*yajño viśvasya nābhiḥ*) the sacrifice is the navel of the universe. Therefore it is seen that, to perform this sacrifice, the navel of the universe, equal faith among gods, men and others is absolutely necessary.
+
+<!-- P3505672 -->
+यो वै श्रद्धामनारभ्य यज्ञेन यजते नास्येष्ट्वाय श्रद्धधतेऽपः प्रणयेति श्रद्धा वा आपः श्रद्धामेवारभ्य यज्ञेन यजत उभयोऽस्य देवमनुष्या इष्ट्वाय श्रद्धधते (*yo vai śraddhāmanārabhya yajñena yajate nāsyeṣṭvāya śraddhadhate 'paḥ praṇayeti śraddhā vā āpaḥ śraddhāmevārabhya yajñena yajata ubhayo 'sya devamanuṣyā iṣṭvāya śraddhadhate*) He who sacrifices with a sacrifice without beginning with faith, the gods and men do not trust his sacrifice; let him bring forward the waters; the waters are faith; beginning with faith he sacrifices with the sacrifice; both gods and men trust his sacrifice.
+
+<!-- P3505673 -->
+(Tai. Sam. 1-6-8-1)
+
+<!-- P3505674 -->
+The sacrifice of one who has performed a sacrifice without faith does not succeed. The sacrifice should be performed placing before it the water (apah) in the form of faith. All, gods, men and others, take part in the sacrifice only through faith. Thus the necessity of faith is stated.
+
+<!-- P3505675 -->
+This faith that must be placed in the principle of sacrifice is not mere blind faith. This faith must have the power of grasping the spiritual principle. It must know the relation between the sacrifice, the navel of the world, and the principle of Brahman. The sacrificer, whose faith stands on the basis of spiritual knowledge, imagines an identity between himself and the sacrifice. Afterwards he comes to know the identity between the sacrifice and Prajapati. He comes to know that all the universal transactions of the Supreme Brahman in the form of Prajapati are contained in this principle of sacrifice. And he himself also takes a part in that wheel of the universe.
+
+<!-- P3505676 -->
+अयं सोमो वृष्णो अश्वस्य (*ayaṃ somo vṛṣṇo aśvasya*) This Soma is of the stallion, the showerer: the seed, which sprinkles rain and the like and pervades the world, of the Sun, is in the form of Soma; this is said in the form of an answer to the question पृच्छामि त्वा वृष्णो अश्वस्य रेतः (*pṛcchāmi tvā vṛṣṇo aśvasya retaḥ*) I ask you for the seed of the stallion, the showerer. Here one must first know what quality of the Sun is shown by the synonym ashva, and then examine what it means that Soma is his seed. In the Shatapatha Brahmana, stating the explanation of the word ashva,
+
+<!-- P3505677 -->
+प्रजापतेरक्ष्यश्वयत् तत्परापतत्ततोऽश्वः समभवद्यदश्वस्याश्वत्वं (*prajāpaterakṣyaśvayat tatparāpatattato 'śvaḥ samabhavadyadaśvasyāśvatvaṃ*) The eye of Prajapati swelled; it fell away; from it the horse came into being; that is the horse-ness of the horse. (Sha. Bra. 13-3-1-1)
+
+<!-- P3505678 -->
+The eye of Prajapati swelled and fell down. From it the horse was produced. Because it swelled, the name ashva became well known for it. Having said this, he then explains how this horse is identical with the Sun.
+
+<!-- P3505679 -->
+प्रजापतिर्वा इदमग्र आसीत् (*prajāpatirvā idamagra āsīt*) Prajapati was this in the beginning. **NOTE** निरमिमीत मनसः पुरुषं चक्षुषोऽश्वं (*niramimīta manasaḥ puruṣaṃ cakṣuṣo 'śvaṃ*) He fashioned the man from the mind and the horse from the eye. (Sha. Bra. 7-5-2-6)
+
+<!-- P3505680 -->
+Having said that this horse was created from the eye of Prajapati, he then states in many places the close relation between Varuna and this horse.
+
+<!-- P3505681 -->
+वारुणो वा अश्वः (*vāruṇo vā aśvaḥ*) The horse belongs to Varuna. तं देवतया व्यर्धयति (*taṃ devatayā vyardhayati*) He deprives it of its deity यत्प्राजापत्यं करोति (*yatprājāpatyaṃ karoti*) when he makes it Prajapati's. नमो राज्ञे नमो वरुणायेत्याह (*namo rājñe namo varuṇāyetyāha*) He says: homage to the king, homage to Varuna. वारुणो वा अश्वः (*vāruṇo vā aśvaḥ*) The horse belongs to Varuna. (Tai. Bra. 3-9-18-1)
+
+<!-- P3505682 -->
+In stating thus the relation between Varuna and the horse, Sayana says: अश्वस्याब्ज्योनित्वाद्वरुणस्य चापां पतित्वादयमश्वो वारुणः (*aśvasyābjyonitvādvaruṇasya cāpāṃ patitvādayamaśvo vāruṇaḥ*) because the horse is born of water and Varuna is the lord of waters, this horse belongs to Varuna. He explains that, because the horse was born from the water that pervades the universe and Varuna is the lord of water, the sacrificial horse is related to the deity Varuna. Explaining what the secret meaning of this Varuna's horse is, the scholar Eggelling spoke as follows when translating the Shatapatha Brahmana.
+
+<!-- P3505683 -->
+Varuna's horse is none other than the fiery races who pursue his course across the all-encompassing arch of heaven, the sphere of Varuna, the all-ruler. It is in the form of the horse that the Sun is thus lauded in the hymn in praise of Aswamedhe.
+
+<!-- P3505684 -->
+(Sacred Books of the East. Vol. XLIV; P. XIX-XX)
+
+<!-- P3505685 -->
+This horse of Varuna, the lord of all heaven and earth, is none other than the Sun, who goes through his daily revolution. The relation of Varuna with this horse, as being together, is described in the Taittiriya Samhita as follows.
+
+<!-- P3505686 -->
+प्रजापतिर्वरुणायाश्वमनयत्स स्वां देवतामार्छत्स पर्यदीर्यत स एतं वारुणं चतुष्कपालमपश्यत्तं निरवपत्ततो वै स वरुणपाशादमुच्यत वरुणो वा एतं गृह्णाति योऽश्वं प्रतिगृह्णाति (*prajāpatirvaruṇāyāśvamanayatsa svāṃ devatāmārchatsa paryadīryata sa etaṃ vāruṇaṃ catuṣkapālamapaśyattaṃ niravapattato vai sa varuṇapāśādamucyata varuṇo vā etaṃ gṛhṇāti yo 'śvaṃ pratigṛhṇāti*) Prajapati led the horse to Varuna; it went to its own deity; he was distressed; he saw this four-potsherd cake for Varuna and offered it; then he was freed from the noose of Varuna; Varuna seizes him who accepts a horse. **NOTE** (Tai. Sam. 2-3-12-1)
+
+<!-- P3505687 -->
+Prajapati led this horse to Varuna. But the horse went to its own deity (to Prajapati). Then, since Varuna was displeased, Prajapati offered a four-potsherd cake addressed to Varuna. Then Prajapati was freed from the noose of Varuna. So it is explained. Some more mantras are helpful in understanding this matter in detail. But because the work would become very extensive, they could not be explained. Only their references are given. These indicate that the word ashva is a synonym of the Sun.
+
+<!-- P3505688 -->
+Rigveda Samhita 1-30-1; Tai. Sam. 2-2-12-1; ditto 1-115-1; ditto 2-5-12-1 and so on.
+
+<!-- P3505689 -->
+Soma is in the form of seed for this Sun, the all-pervading (ashva); that is, it may be said that for the Supreme Brahman in the form of the Sun, Soma is the seed. How is that? That Soma is the producing seed for the creation of all beings is stated in the Brihadaranyaka Upanishad as follows.
+
+<!-- P3505690 -->
+अथ यत्किंचेदमार्द्रं तद्रेतसोऽसृजत तदु सोम एतावद्वा इदं सर्व (*atha yatkiñcedamārdraṃ tadretaso 'sṛjata tadu soma etāvadvā idaṃ sarva*) Then whatever is moist here, he created from seed; that is Soma; this is all that. The non-dual Supreme Brahman created from his seed all the moist things in the universe. That seed itself, Soma, offered in fire, becomes together with fire mutually the food and the eater. Explaining this very point in the Vaitri Upanishad **NOTE**,
+
+<!-- P3505691 -->
+रदेमध्ये स्थितः सोमः सोममध्ये हुताशनः (*rademadhye sthitaḥ somaḥ somamadhye hutāśanaḥ*) Soma stands in the middle; in the middle of Soma is the eater of oblations, Agni. **NOTE** (Vai. U. 6-38)
+
+<!-- P3505692 -->
+It is stated that Soma is in the middle of the orb of the Sun, and Agni is in the middle of Soma. In general the relation between the Sun and Soma is described in many places in the Rigveda Samhita. For example,
+
+<!-- P3505693 -->
+महत्तत्सोमो महिषश्चकारापां यद्गर्भोऽवृणीत देवान् (*mahattatsomo mahiṣaścakārāpāṃ yadgarbho 'vṛṇīta devān*) Soma, the mighty one, did that great deed, when, the embryo of the waters, he chose the gods; अदधादिंद्रे पवमान ओजोऽजनयत्सूर्ये ज्योतिरिंदुः (*adadhādindre pavamāna ojo 'janayatsūrye jyotirinduḥ*) the purifying drop placed strength in Indra and produced light in the Sun. (Rigveda Samhita 6-92-14)
+
+<!-- P3505694 -->
+Soma, the embryo of the waters belonging to the Sun, gave satisfaction to the gods also. Being in the form of virility, it created the light of the universe in the Sun; so it is said. And,
+
+<!-- P3505695 -->
+तं समुद्रो असि विश्वनित्क्रमे तवेमाः पंच प्रदिशो विधर्मणि (*taṃ samudro asi viśvanitkrame tavemāḥ pañca pradiśo vidharmaṇi*) You are the ocean, the all-traversing; these five regions are yours in the supporting; त्वं द्यां च पृथिवीं चाति जभ्रिषे तव ज्योतींषि पवमान सूर्यः (*tvaṃ dyāṃ ca pṛthivīṃ cāti jabhriṣe tava jyotīṃṣi pavamāna sūryaḥ*) you bear heaven and earth beyond; yours are the lights, O purifying one, yours the Sun. (Rigveda Samhita 9-86-29)
+
+<!-- P3505696 -->
+In this it is stated that Soma himself is the ocean situated in the atmosphere, the support of all light, and that the Sun shines by the power of Soma. Explaining what principle Soma reflects here, the scholar Eggeling has also stated as follows.
+
+<!-- P3505697 -->
+The poet of IX. 86. 29: while saying "Thou art the heavenly ocean (Samudra), thine are the lights [ज्योतींषि (*jyotīṃṣi*)] O pavanmana, thine the Sun" seems to conceive Soma as the bright ether, the azure 'sea of light' generally.
+
+<!-- P3505698 -->
+[Sacred books of the East. vol.XXVI. P. XV.]
+
+<!-- P3505699 -->
+In the present Rik Sayana, explaining this point, says: अग्नौ हुतः सोमरसः आदित्यं प्राप्य वृष्ट्यादि फलं जनयति (*agnau hutaḥ somarasaḥ ādityaṃ prāpya vṛṣṭyādi phalaṃ janayati*) the Soma juice offered in the fire reaches the Sun and produces the fruit such as rain. The Soma offered in the fire joins the Sun and causes the fruit such as rain to be produced; therefore it is described as the seed of the Sun. Here it must be understood not only in the divine aspect but also in the spiritual aspect. In the spiritual aspect, in the Upanishad sentences cited above, the power of producing the universe belonging to Soma in the form of seed, and the relation between Soma and the Sun, are stated.
+
+<!-- P3505700 -->
+उत्कृष्टं रक्षकं स्थानं (*utkṛṣṭaṃ rakṣakaṃ sthānaṃ*) The excellent, protecting place; तत्रैव उत्पत्तेस्तत्रैव पर्यवसानाच्च (*tatraiva utpattestatraiva paryavasānācca*) because origin is there itself and the end is there itself. Since for speech in the form of mantras and the like Prajapati is the place of origin and he is the end, it is stated that he is vyoman. Here the word vyoman is explained as उत्कृष्टं रक्षकं स्थानं (*utkṛṣṭaṃ rakṣakaṃ sthānaṃ*) the excellent, protecting place, that is, a supporting place that is excellent and protecting.
+
+<!-- P3505701 -->
+The word vyoman is read among the names of the atmosphere in the Nirukta. (Ni. 2-10) It is derived from the root, meaning to pervade and to cover. **NOTE** The meaning is the all-pervading atmosphere. Besides, the word vyoman may be formed from the root av, meaning protection, joined with the prefix vi. It means a place provided with various protections. In this same meaning, ऋतेन ऋतं धरणं धारयंते यज्ञस्य शाके परमो व्योमन् (*ṛtena ṛtaṃ dharaṇaṃ dhārayante yajñasya śāke paramo vyoman*) by the truth they uphold the truth, the support; in the power of the sacrifice, in the highest vyoman; दिवो धर्मन् धरुणो सेदुषो नृञ्ज्ञातैरजाता अभि ये ननक्षुः (*divo dharman dharuṇo seduṣo nṛñjñātairajātā abhi ye nanakṣuḥ*) in the law of heaven, the supporters seated, the men who reached unborn ones with the born. (Rigveda Samhita 5-15-2)
+
+<!-- P3505702 -->
+In this also the word is used as an adjective of the northern altar.
+
+<!-- P3505703 -->
+व्योमसदित्येष वै व्योमसद्व्योमु वा एतत्सद्मनां यस्मिन्नेष आसन्नस्तपति (*vyomasadityeṣa vai vyomasadvyomu vā etatsadmanāṃ yasminneṣa āsannastapati*) Vyomasad, thus; he is indeed the dweller in vyoman; vyoman is the best of dwellings, in which he shines, seated near. (Ai. Bra. 4-20)
+
+<!-- P3505704 -->
+In this sentence of the Aitareya Brahmana also this word is used in the meaning of a place of protection or a place of support.
+
+**Progress note:** Done through PDF page 955
