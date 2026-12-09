@@ -13562,4 +13562,110 @@ That supreme principle in which all the worlds are contained is the imperishable
 <!-- P3504459 -->
 (Mu. U. 2-2-3)
 
-**Progress note:** Done through PDF page 775
+<!-- done W0152 (PDF pp. 775-781) -->
+<!-- P3504460 -->
+Taking the bow, the great weapon of the Upanishads, one should fix on it the sharp arrow called worship. Drawing it back, with a mind that dwells on that very thought, one should pierce the imperishable that is the mark.
+
+<!-- P3504461 -->
+प्रणवो धनुः शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते (*praṇavo dhanuḥ śaro hyātmā brahma tallakṣyamucyate*) The Pranava is the bow, the Self is the arrow, and Brahman is called the mark. अप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत् (*apramattena veddhavyaṃ śaravattanmayo bhavet*) It is to be pierced by one who is not careless; like the arrow, one should become one with it.
+
+<!-- P3504462 -->
+(Mu. U. 2-2-4)
+
+<!-- P3504463 -->
+The Pranava is the bow. The Self is the arrow. Brahman is the mark. One must pierce it without losing alertness. One must be absorbed in it like the arrow. Just as the bow is the cause of the arrow's going and reaching the target, so the Pranava in the form of Om is the cause of the arrow called the Self reaching the target called the imperishable. The meaning is that if the individual soul practises the Pranava, that is, worships it, an impression is produced by it, and relying on that the soul reaches the imperishable without any obstacle and abides there.
+
+<!-- P3504464 -->
+In this way Sayana has shown four kinds of meaning for the present verse, and has given authorities for all of them from the Nirukta and from the Upanishads.
+
+<!-- P3504465 -->
+Thus in the thirteenth chapter of the Nirukta composed by the revered sage Yaska
+
+<!-- P3504466 -->
+the tenth section is concluded.
+
+<!-- P3504467 -->
+Now the eleventh section.
+
+<!-- P3504468 -->
+The eleventh section.
+
+<!-- P3504469 -->
+आदित्य इति पुत्रः शाकपूणेरेषर्ग्भवति यदेनमर्चंति प्रत्यृचः सर्वाणि भूतानि तस्य यदन्यन्मात्रेभ्यस्तदक्षरं भवति रश्मयोऽत्र देवा उच्यंते य एतस्मिन्नधिनिषण्णा इत्यधिदैवत मथाध्यात्मं शरीरमत्र ऋगुच्यते यदेनेनार्चंति प्रत्यृचः सर्वाणींद्रियाणि तस्य यदविनाशिधर्मु तदक्षरं भवतींद्रियाण्यत्र देवा उच्यंते यान्यस्मिन्नात्मन्येकं भवंतीत्यात्मप्रवादाः (*āditya iti putraḥ śākapūṇereṣargbhavati yadenamarcanti pratyṛcaḥ sarvāṇi bhūtāni tasya yadanyanmātrebhyastadakṣaraṃ bhavati raśmayo 'tra devā ucyante ya etasminnadhiniṣaṇṇā ityadhidaivata mathādhyātmaṃ śarīramatra ṛgucyate yadenenārcanti pratyṛcaḥ sarvāṇīndriyāṇi tasya yadavināśidharmu tadakṣaraṃ bhavatīndriyāṇyatra devā ucyante yānyasminnātmanyekaṃ bhavantītyātmapravādāḥ*) The son of Shakapuni says that this verse is about Aditya, whom all beings worship in return; whatever of him is other than the mantras is the imperishable; here the rays are called the gods, who are seated upon him. This is the explanation relating to the deity. Now as to the Self: here the body is called the Rik, by which all the senses worship in return; whatever of it is of an imperishable nature is the imperishable; here the senses are called the gods, which become one in this Self. Such are the statements concerning the Self. (11)
+
+<!-- P3504470 -->
+आदित्य इति पुत्रः शाकपूणेरेषर्ग्भवति (*āditya iti putraḥ śākapūṇereṣargbhavati*) The son of Shakapuni says that this verse is about Aditya. यदेनमु- र्चंति प्रत्यृचः सर्वाणि भूतानि (*yadenamu- rcanti pratyṛcaḥ sarvāṇi bhūtāni*) All beings worship him in return. तस्य यदन्यन्मंत्रे- भ्यस्तदक्षरं भवति (*tasya yadanyanmantre- bhyastadakṣaraṃ bhavati*) Whatever of him is other than the mantras is the imperishable. रश्मयोऽत्र देवा उच्यंते यएतस्मिन्नधिनिषण्णा इत्यधिदैवतम् (*raśmayo 'tra devā ucyante yaetasminnadhiniṣaṇṇā ityadhidaivatam*) Here the rays are called the gods, who are seated upon him. This is the explanation relating to the deity.
+
+<!-- P3504471 -->
+In the view of the sons of the teacher Shakapuni, this verse teaches about Aditya. Rik means Aditya, who is worshipped. All worship the sun with Rik mantras. Or, on the authority of the scriptural text पूर्वाह्णे दिवि देव आदित्यो वाएष एतन्मंडलं तपति तत्र ता ऋचः (*pūrvāhṇe divi deva ādityo vāeṣa etanmaṇḍalaṃ tapati tatra tā ṛcaḥ*) in the forenoon, in the sky, the god Aditya, he warms this orb, and there are those Riks (Tai-Na-U), by Rik is meant the orb of the sun, which consists of the Rik and the other Vedas. The shining rays belong to Brahman connected with it, who is imperishable, unsurpassed and the protector of all. Following the scriptural text य एषोंतरादित्ये हिरण्मयः पुरुषो दृश्यते (*ya eṣontarāditye hiraṇmayaḥ puruṣo dṛśyate*) that golden person who is seen within the sun (Tai. A. 10-13), the rays are connected with the orb of the sun. What can those do who have not known this orb of the sun in the nature of the imperishable? The import is that they have not known Aditya as he is. It is to be understood that those who know him, as said before, shine, established in the nature of Aditya, without return.
+
+<!-- P3504472 -->
+अथाध्यात्मं शरीरमत्र ऋगुच्यते यदेनेनार्चंति प्रत्यृचः सर्वाणींद्रियाणि तस्य यदविनाशिधर्मु तदक्षरं भवति (*athādhyātmaṃ śarīramatra ṛgucyate yadenenārcanti pratyṛcaḥ sarvāṇīndriyāṇi tasya yadavināśidharmu tadakṣaraṃ bhavati*) Now as to the Self: here the body is called the Rik, by which all the senses worship in return; whatever of it is of an imperishable nature is the imperishable. इंद्रियाण्यत्र देवा उच्यंते यान्यस्मिन्नधि निषण्णानीत्यात्म प्रवादाः (*indriyāṇyatra devā ucyante yānyasminnadhi niṣaṇṇānītyātma pravādāḥ*) Here the senses are called the gods, which are seated in it. Such are the statements concerning the Self. (11)
+
+<!-- P3504473 -->
+They explain relying on this concerning the Self. Rik, from the sense "that by which they worship", means the body and also the senses. These give the individual self the pleasure of objects by their means. The self comes into connection with the mind. The mind comes into connection with the senses. When the senses come into connection with the object, perception arises. Since this is the established rule, the senses, impelled by the mind, become connected with objects and give the self the pleasure that arises from them. The imperishable, that is, the indestructible knowledge of the principle of the life-spirit **NOTE** is the unsurpassed protector of the body and the rest, the individual soul; in it the senses, which move or which illuminate objects, take refuge and abide. What can one do with the body, the instrument of worship of the Self, who has not known the inner Self? The import is that his life has no fulfilment. The meaning of the remaining words is to be understood as before.
+
+<!-- P3504474 -->
+Thus in the thirteenth chapter of the Nirukta commentary composed by the revered sage Yaska
+
+<!-- P3504475 -->
+the eleventh section is concluded.
+
+<!-- P3504476 -->
+Now the twelfth section.
+
+<!-- P3504477 -->
+The twelfth section.
+
+<!-- P3504478 -->
+अक्षरं न क्षरति न क्षीयते वाक्षयू भवति वाचोऽक्ष इति वाक्ष्रो यूनस्यांजनात् प्रकृतितद्वर्तन सामादित्ययं मंत्रार्थ- चिंताभ्यूहोऽभ्यूथोऽपि श्रुतितोऽपि तर्कतो न तु पृथक्त्वेन मंत्रा निर्वक्तव्याः प्रकरणश एव तु निर्वक्तव्या न ह्येषु प्रत्यक्षमस्त्यनृषेरतपसो वा पारोवर्यवित्सु तु खलु वेदितृषु भूयोविद्यः प्रशस्यो भवतीत्युक्तं पुरस्तान्मनुष्या वा ऋषिषूत्क्रामत्सु देवानब्रुवन्को न ऋषिर्भविष्यतीति तेभ्य एतं तर्कमृषिं प्रायच्छन्मंत्रार्थ चिंताभ्यूहं तस्माद्यदेवं किंचानूचानोऽभ्यूहत्यार्षं तद्भवति (*akṣaraṃ na kṣarati na kṣīyate vākṣayū bhavati vāco 'kṣa iti vākṣro yūnasyāñjanāt prakṛtitadvartana sāmādityayaṃ mantrārtha- cintābhyūho 'bhyūtho 'pi śrutito 'pi tarkato na tu pṛthaktvena mantrā nirvaktavyāḥ prakaraṇaśa eva tu nirvaktavyā na hyeṣu pratyakṣamastyanṛṣeratapaso vā pārovaryavitsu tu khalu veditṛṣu bhūyovidyaḥ praśasyo bhavatītyuktaṃ purastānmanuṣyā vā ṛṣiṣūtkrāmatsu devānabruvanko na ṛṣirbhaviṣyatīti tebhya etaṃ tarkamṛṣiṃ prāyacchanmantrārtha cintābhyūhaṃ tasmādyadevaṃ kiñcānūcāno 'bhyūhatyārṣaṃ tadbhavati*) The imperishable does not flow away and does not perish; or the destruction of speech is the sound; or it is the axle of speech. The axle is so called from anointing a vehicle, from likeness to its nature and its turning. This consideration of the meaning of the mantras is to be reasoned out also from scripture and from reasoning. The mantras are not to be explained separately; they are to be explained only according to the context. In these there is no direct vision for one who is not a seer or has not practised austerity. It was said before that among those who know the higher and the lower, the one of greater knowledge is praised. When the seers departed, men said to the gods: who will be our seer? To them they gave this reasoning as a seer, the consideration of the meaning of the mantras. Therefore whatever a follower of the tradition reasons out in this way becomes the seers' word. (12) **NOTE**
+
+<!-- P3504479 -->
+अक्षरं न क्षरति न क्षीयते वा वाक्क्षयो भवति (*akṣaraṃ na kṣarati na kṣīyate vā vākkṣayo bhavati*) The imperishable does not flow away and does not perish; or it is the abode of speech. वाचोऽक्ष इति वा (*vāco 'kṣa iti vā*) Or it is the axle of speech.
+
+<!-- P3504480 -->
+They show the derivation of the word akshara. The imperishable never undergoes change. It is never destroyed from the root. Its sound is destroyed; that is, the sound that makes the imperishable manifest is subject to arising and destruction. The author of the Mahabhashya has given the derivation of the word akshara: अक्षरं नक्षरं विद्यात्, (*akṣaraṃ nakṣaraṃ vidyāt,*) one should know the akshara as that which does not flow away; आश्नोतेर्वासरोऽक्षर (*āśnotervāsaro 'kṣara*) or the akshara is from the root to pervade. Or it is to be understood that the syllable ra in the word akshara is used in the sense of comparison. Aksharas are like axles, that is, wooden axles; the vowels, being like them, exist in union with the consonants.
+
+<!-- P3504481 -->
+अक्षो यानस्यांजनात् (*akṣo yānasyāñjanāt*) The axle is so called from the anointing of a vehicle. तत्प्रकृतीतरद्वर्तसामान्यादिति (*tatprakṛtītaradvartasāmānyāditi*) Because of the similarity of its nature and its turning.
+
+<!-- P3504482 -->
+They show the derivation of the word axle. Axle means the wooden axle. The axle of a chariot is anointed with oil and the like. In the same way, because the vowels are there, these are called aksharas. The vowels are always mounted upon the consonants. The word iti indicates the close of the derivation. Or it indicates that the close of the work is near. Some connect it with the following sentence.
+
+<!-- P3504483 -->
+मंत्रार्थ चिंताव्यूहोऽभ्यूह्योऽपि-श्रुतितोऽपि तर्कतः (*mantrārtha cintāvyūho 'bhyūhyo 'pi-śrutito 'pi tarkataḥ*) This is the group of considerations of the meaning of the mantras, to be inferred also from scripture and from reasoning.
+
+<!-- P3504484 -->
+They indicate the close of the Nirukta science. I have examined in every way this group of the meanings of the mantras that are considered. From this the meaning of a mantra can be inferred and understood. In some places the meaning has been explained after examination through scripture, in others through the Brahmana and through special Vedic texts. In the same way, where it is not stated, one must examine and determine the meaning and understand it. For this very reason this Nirukta science is called the tradition characterized by consideration and inference of the meaning of the mantras.
+
+<!-- P3504485 -->
+न तु पृथक्त्वेन मंत्रा निर्वक्तव्याः (*na tu pṛthaktvena mantrā nirvaktavyāḥ*) The mantras are not to be explained separately. प्रकरणश एव तु निर्वक्तव्याः (*prakaraṇaśa eva tu nirvaktavyāḥ*) They are to be explained only according to the context. न ह्येषु प्रत्यक्षमस्त्यनृषेरतपसो वा (*na hyeṣu pratyakṣamastyanṛṣeratapaso vā*) For in these there is no direct vision for one who is not a seer or who has not practised austerity. पारोवर्यवित्सु खलु वेदितृषु भूयोविद्यः प्रशस्यो भवतीत्युक्तं पुरस्तात् (*pārovaryavitsu khalu veditṛṣu bhūyovidyaḥ praśasyo bhavatītyuktaṃ purastāt*) Among those who know the higher and the lower, the knower of more is praised; this was said before.
+
+<!-- P3504486 -->
+It is impossible to explain the mantras separately. The meaning of each mantra must be determined from the context. Regarding mantras, three contexts are mentioned: that of the sacrifice and the deity, that of the Self, and that of the entry of history. On the basis of these the meaning of mantras is understood, because in these mantras there is no direct vision of the meaning. That is, for those who are not ascetics and have not attained the state of a seer, there being no direct vision of meaning, the determination of the meaning of the mantras has to be understood only through the proofs that establish meaning. Seers and ascetics, having removed all impurities, have a true vision of the meaning of the mantras. They have no obstacle to understanding in that way. The knowers of the higher and the lower are those who understand more or less through instruction. Through the relation of higher and lower they understand the meaning of the mantras by the teaching of a teacher. Those who have great merit from former births understand the subject fully and effortlessly as soon as they are instructed. Those with less merit understand according to their capacity. Among these, the one who understands well becomes praiseworthy in the knowledge of the meaning of mantras. The meaning of the mantras, as the abode of knowledge, pervades and shines everywhere, in the conduct of the world as well. One who is not widely learned is unable to understand its extent. Although all this was said before, it is said again here because of the occasion.
+
+<!-- P3504487 -->
+मनुष्या वा ऋषिषूत्क्रामत्सु देवानब्रुवन्को न ऋषिर्भविष्यंतीति (*manuṣyā vā ṛṣiṣūtkrāmatsu devānabruvanko na ṛṣirbhaviṣyantīti*) When the seers departed, men said to the gods: who will be our seer? तेभ्य एतं तर्कमृषिं प्रायच्छन् मंत्रार्थचिंताभ्यूहमु भ्यूह्यं तस्माद्यदेव किं चानू चानोऽभ्यूहत्यार्षं तद्भवति (*tebhya etaṃ tarkamṛṣiṃ prāyacchan mantrārthacintābhyūhamu bhyūhyaṃ tasmādyadeva kiṃ cānū cāno 'bhyūhatyārṣaṃ tadbhavati*) To them they gave this reasoning as a seer, the consideration of the meaning of the mantras; therefore whatever a follower of the tradition reasons out in this way becomes the seers' word.
+
+<!-- P3504488 -->
+After all the earlier seers had passed away, men asked the gods: who are the seers who will make known to us the meaning of the mantras? It was said before that seers are those who have directly seen the law (Ni-1-6-3.). Because men had not attained that law, they were unable to understand the meaning of the mantras; there were no seers to instruct them. Therefore, to indicate the praise of the descent of the science, it is described in this way. For those men the gods provided the Nirukta science itself in the place of a seer. This is the tradition characterized by consideration and inference of the meaning of the mantras. Since Yaska, and likewise other teachers such as Shakapuni, knew by austerity the meaning of the mantras and the nature of the deities, they explained the difficult meaning of the mantras by the Nirukta science. Therefore the gods bestowed it on men, saying that by that Nirukta science you men will be able to understand the entire meaning of the Veda. For this reason those who have received a teacher's instruction and have followed the tradition become able, by the study of the Nirukta science, to infer the meaning of the mantras. Because they follow the practice handed down, what they have reasoned out is in accord with the seers. Where Yaska has not explained in some places, one who has followed the path that has come by tradition, and who has gained purity of mind by a teacher's instruction and by the performance of rites, may deliberate by himself and reach a conclusion, and then it will not be wrong. If one who has none of these goes to determine the meaning of mantras in the worldly manner, it will be wrong. It will not be the way of the seers.
+
+<!-- P3504489 -->
+Thus in the twelfth chapter of the Daivata Kanda of the Nirukta science composed by the revered sage Yaska, the twelfth section is concluded.
+
+<!-- P3504490 -->
+Now the thirteenth section.
+
+<!-- P3504491 -->
+The thirteenth section.
+
+<!-- P3504492 -->
+हृदा तष्टेषु मनसो जवेषु यद्ब्राह्मणाः संयजंते सखायः (*hṛdā taṣṭeṣu manaso javeṣu yadbrāhmaṇāḥ saṃyajante sakhāyaḥ*) When the Brahmanas, friends, sacrifice together in those fashioned by the heart, in the swift movements of the mind, अत्राह त्वं विजहुर्वेद्याभिरोह ब्रह्माणो वि चरंत्यु त्वे (*atrāha tvaṃ vijahurvedyābhiroha brahmāṇo vi carantyu tve*) here they have left you behind with what is to be known, and some priests wander apart (Rigveda Samhita 10-71-9). हृदातष्टेषु मनसां प्रजवेषु यद्ब्राह्मणाः संयजंते समानख्याना ऋत्विजोऽत्राह त्वं विजहुर्वेदाभिर्वेदितव्याभिः प्रवृत्तिभिरोहब्रह्माण ऊह एषां ब्रह्मेति वा सेयं विद्याश्रुतिमति बुद्धिस्तस्यास्तपसा पारमी प्सितव्यं तदिदमायुश्चृता न निर्वक्तव्यं तस्माच्छंदःसु शेषा उपेक्षितव्या अथागमो यां यां देवतां निराह तस्यास्तस्यास्ताद्भाव्य मनुभवत्यनुभवति (*hṛdātaṣṭeṣu manasāṃ prajaveṣu yadbrāhmaṇāḥ saṃyajante samānakhyānā ṛtvijo 'trāha tvaṃ vijahurvedābhirveditavyābhiḥ pravṛttibhirohabrahmāṇa ūha eṣāṃ brahmeti vā seyaṃ vidyāśrutimati buddhistasyāstapasā pāramī psitavyaṃ tadidamāyuścṛtā na nirvaktavyaṃ tasmācchandaḥsu śeṣā upekṣitavyā athāgamo yāṃ yāṃ devatāṃ nirāha tasyāstasyāstādbhāvya manubhavatyanubhavati*) In those fashioned by the heart, in the swift movements of the minds, when the Brahmanas sacrifice, priests of the same repute; here they left you behind with the Vedas, with the things to be known, with activities; the Brahmanas of reasoning, or Brahman is theirs; this is the knowledge, scripture, understanding and intelligence, whose far shore is to be reached by austerity; this is not to be explained by the span of life; therefore the remaining matters among the metres are to be set aside. Then the tradition: of whichever deity it speaks, it comes to be of the nature of that deity. (13) **NOTE**
+
+<!-- P3504493 -->
+49 **NOTE** हृदा तष्टेषु मनसो जवेषु यद्ब्राह्मणाः संयजंते सखायः (*hṛdā taṣṭeṣu manaso javeṣu yadbrāhmaṇāḥ saṃyajante sakhāyaḥ*) When the Brahmanas, friends, sacrifice together in those fashioned by the heart, in the swift movements of the mind, अत्राह त्वं विजहुर्वेद्याभिरोह ब्रह्माणो विचरत्युत्वे (*atrāha tvaṃ vijahurvedyābhiroha brahmāṇo vicaratyutve*) here they have left you behind with what is to be known, and some priests wander apart.
+
+<!-- P3504494 -->
+(Rigveda Samhita 8-2-24) **NOTE**
+
+**Progress note:** Done through PDF page 781
