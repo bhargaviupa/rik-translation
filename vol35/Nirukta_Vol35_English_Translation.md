@@ -16975,4 +16975,107 @@ On the middle day of the Ashvamedha sacrifice, while the Brahmodya (the philosop
 <!-- P3505585 -->
 In the Taittiriya Samhita this question and answer is stated by the sentence beginning Kimsvid asit purvachittih and so on. There, from the commentary, it is understood that the words "Now the questions of the Hotr, the replies of the Brahma priest" mean a conversation in the form of questions and answers between the Hotr and the Brahma priest.
 
-**Progress note:** Done through PDF page 940
+<!-- done W0187 (PDF pp. 940-945) -->
+<!-- P3505586 -->
+In what manner the order of this Brahmodya is described in the Taittiriya and other Samhitas will be stated in the special matters of the next Rik (1-164-35).
+
+<!-- P3505587 -->
+In the passage Prichchhami yatra bhuvanasya nabhih, the word nabhi means samnaha, that is, the question is asked: what is the thread in the form of a binder that shows a relation to all classes of beings? [The various meanings of the word nabhi have been stated in the special matters of the previous Rik.] 59 **NOTE** For vrishno ashvasya the meaning given is व्याप्तस्यादित्यस्य (*vyāptasyādityasya*) of the Sun, who is pervading, that is, of the Sun, who sends rain and pervades the world. The derivation of the word vrishan may be shown from two roots: vrishu in the sense of sprinkling, and vrisha in the sense of binding power. If derived from the first root the meaning is one who sprinkles; if from the second root it means one possessed of strength. [The derivation of this word and its various meanings have also been explained in detail in the 6th part of the Rigveda Samhita, pages 164-167.] Because he has both these qualities, the Sun here has the adjective vrishnah. The adjective ashvasya shows his pervasion of the world. This same point is stated in the Taittiriya Aranyaka:
+
+<!-- P3505588 -->
+वृष्णो अश्वस्य निष्पदसीत्याह (*vṛṣṇo aśvasya niṣpadasītyāha*) He says: you are the footfall of the stallion, the showerer. असौ वा आदित्यो वृषाश्वः (*asau vā ādityo vṛṣāśvaḥ*) That Sun is the showering stallion. तस्य छंदाग्ंसि निष्पत् (*tasya chandāgṃsi niṣpat*) The metres are his footfall. छंदोभिरेवैवं धूपयति (*chandobhirevaivaṃ dhūpayati*) Thus he fumigates with the metres. (Tai. A. 5-3-5, 6)
+
+<!-- P3505589 -->
+It is stated in such sentences. They make known the special qualities of the Sun, that he sprinkles water in the form of rain and that he pervades the world.
+
+<!-- P3505590 -->
+इयं वेदिः परो अंतः पृथिव्या अयं यज्ञो भुवनस्य नाभिः (*iyaṃ vediḥ paro antaḥ pṛthivyā ayaṃ yajño bhuvanasya nābhiḥ*) This altar is the farthest end of the earth; this sacrifice is the navel of the world. अयं सोमो वृष्णो अश्वस्य रेतो ब्रह्मायं वाचः परमं व्योम (*ayaṃ somo vṛṣṇo aśvasya reto brahmāyaṃ vācaḥ paramaṃ vyoma*) This Soma is the seed of the stallion, the showerer; this Brahman is the highest heaven of speech. (35)
+
+<!-- P3505591 -->
+The sacrificial altar is the extreme limit of the earth. The sacrifice itself is in the form of the navel of the universe. For the Sun, who is able to sprinkle and who pervades, the Soma juice is the seed. Prajapati himself is the best protecting place of speech.
+
+<!-- P3505592 -->
+In reply to the matters on which the priests beginning with the Hotr questioned the sacrificer in the previous Rik, the sacrificer is to recite this Rik beginning Iyam vedih; this is set out by the sutra of the Ashvalayana Shrauta Sutra इयं वेदिः परो अंतः पृथिव्या (*iyaṃ vediḥ paro antaḥ pṛthivyā*) this altar is the farthest end of the earth, he replies thus. (A. 10-9)
+
+<!-- P3505593 -->
+In the previous mantra (the 34th Rik), which is in the form of a Brahmodya, four questions are asked. The first of them is “पृच्छामि त्वा परमंतं पृथिव्याः ॥” (*“pṛcchāmi tvā paramantaṃ pṛthivyāḥ ‖”*) I ask you for the farthest end of the earth: the question what is the extreme end of the earth. As the answer to it, the present Rik says “इयं वेदिः परो अंतः पृथिव्याः” (*“iyaṃ vediḥ paro antaḥ pṛthivyāḥ”*) this altar is the farthest end of the earth. That is, it is the altar that supports the sacrifice. Since the sacrifice is itself of the nature of the Supreme Brahman, and since all worlds beginning with the earth are the support of Brahman, identity is declared between the altar that supports the sacrifice and the earth. (Since the word prithivi is also a synonym of the atmosphere, here it cannot mean merely the earth.)
+
+<!-- P3505594 -->
+स वै त्रिः पूर्वं परिग्रहं प्रतिगृह्णाति (*sa vai triḥ pūrvaṃ parigrahaṃ pratigṛhṇāti*) He receives the first enclosure thrice. त्रिरुत्तरं तत्षट्कृत्वः षड्वा ऋतवः संवत्सरस्य संवत्सरो यज्ञः प्रजापतिः स यावानेव यज्ञो यावत्यस्य मात्रा तावंतमेवैतत्परिग्रह्णाति (*triruttaraṃ tatṣaṭkṛtvaḥ ṣaḍvā ṛtavaḥ saṃvatsarasya saṃvatsaro yajñaḥ prajāpatiḥ sa yāvāneva yajño yāvatyasya mātrā tāvantamevaitatparigrahṇāti*) The latter thrice; that is six times; the seasons of the year are six; the year is the sacrifice, Prajapati; as great as the sacrifice is, as great as is its measure, so much he encloses. (Sha. Bra. 1-2-5-12)
+
+<!-- P3505595 -->
+In such sentences identity is declared between Prajapati and the year, which is in the form of time, and between the sacrifice in the form of the year and Prajapati. Thus it is made known by the sentence "as great as is its measure, so much he encloses" that the support of the sacrifice is as extensive as is the support of Prajapati, who is in the form of space, time and the rest. And, explaining the derivation of the word for the altar that supports the sacrifice,
+
+<!-- P3505596 -->
+तं छंदोभिरभितः परिगृह्य (*taṃ chandobhirabhitaḥ parigṛhya*) Having enclosed it on all sides with the metres, अग्निं पुरस्तात्समाधाय तेनार्चंतः (*agniṃ purastātsamādhāya tenārcantaḥ*) having placed Agni in front, worshipping with it, they toiled and performed austerity, and by it they obtained all this earth; and because they obtained all this, it is called the altar. तस्माद्वेदिर्नाम तस्मादाहुर्यावती वेदिस्तावती पृथिवीत्येतया हीमाग्ं सर्वाग्ं समविंदंत्यैवग्ं ह वा इमाग्ं सर्वाग्ं सपत्नानां संवृंक्ते निर्भजत्यस्यै सपत्नान्य एवमेतद्वेद (*tasmādvedirnāma tasmādāhuryāvatī vedistāvatī pṛthivītyetayā hīmāgṃ sarvāgṃ samavindantyaivagṃ ha vā imāgṃ sarvāgṃ sapatnānāṃ saṃvṛṅkte nirbhajatyasyai sapatnānya evametadveda*) Therefore it is called the altar; therefore they say: as great as the altar is, so great is the earth; for by it they obtained all this; thus he who knows this cuts off from all this earth its rivals and excludes the rivals of this earth. (Sha. Bra. 1-2-5-7)
+
+<!-- P3505597 -->
+After enclosing the sacrificial altar with the metres, they established Agni in it and began to worship with the austerities and vows that are in a continuous sequence. As a result they obtained the entire earth (samavindanta). Because they obtained this earth completely (samvid), the name vedi became well known for the sacrificial ground. Therefore those who know say: "As extensive as the earth is, so extensive is the sacrificial altar." The Shatapatha Brahmana states that one who knows this truth himself becomes the lord of this whole earth. Explaining this same point in the Aitareya Brahmana also,
+
+<!-- P3505598 -->
+तं वेद्यामुमन्वविंदन्यद्वेद्यानुन्वविंदंस्तद्वेदेर्वेदित्वं (*taṃ vedyāmumanvavindanyadvedyānunvavindaṃstadvederveditvaṃ*) They found it on the altar; because they found it on the altar, that is the altar-ness of the altar. (Ai. Bra. 3-9)
+
+<!-- P3505599 -->
+Because he saw this sacrifice on the altar and also obtained it, the name altar came to it; thus the greatness of this word, in the form of its explanation, is praised. And when it is stated that this altar is the farthest end of the earth, it has been said above that prithivi should not be taken to mean the earth alone. The word prithivi is also read among the names of the atmosphere. (2-10) On the basis of the explanation of the author of the Nirukta, प्रथनात्पृथिवीत्याहुः (*prathanātpṛthivītyāhuḥ*) they say the earth is so called from spreading (Ni. 1-14), the earth and the sky, which have attained extreme extension, are all denoted by prithivi. If this meaning is taken, it can be understood that this altar is the farthest end even beyond the earth and the atmosphere. Because of this greatness, the Shatapatha Brahmana praises this sacrificial altar in the following way.
+
+<!-- P3505600 -->
+अयं वाव लोक एषोऽग्निश्चितः (*ayaṃ vāva loka eṣo 'gniścitaḥ*) This world is this piled-up fire altar. तस्याप एव परिश्रितो मनुष्या यजुष्मत्य इष्टकाः सूददोहा ओषधयश्च वनस्पतयश्च पुरीषमाहुतयः समिदोऽग्नि (*tasyāpa eva pariśrito manuṣyā yajuṣmatya iṣṭakāḥ sūdadohā oṣadhayaśca vanaspatayaśca purīṣamāhutayaḥ samido 'gni*) Its encircling layers are the waters, the Yajushmati bricks are men, the Sudadohas are the plants and trees, the loose earth is the oblations, the fuel is Agni; **NOTE** सयो हैतवेवं वेद लोकंपृणामेनं भूतमेतत्सर्वमभि संपद्यते (*sayo haitavevaṃ veda lokampṛṇāmenaṃ bhūtametatsarvamabhi sampadyate*) he who knows this thus, to him all this being comes together.
+
+<!-- P3505601 -->
+[Sha. Bra. 10-5-4-1]
+
+<!-- P3505602 -->
+This sacrificial altar, built of bricks [with bricks], is this earthly world. The bricks that surround it are the oceans [that encircle the earth]; the Yajushmatis are men; the Sudadohas are cattle; the clay pieces between the bricks are the plants and trees; the Lokampriina is Agni. One who knows this truth obtains lordship over the world. Moreover,
+
+<!-- P3505603 -->
+अंतरिक्षग्ं ह त्वेवैषोऽग्निश्चितः (*antarikṣagṃ ha tvevaiṣo 'gniścitaḥ*) This piled-up fire altar is the atmosphere. तस्य द्यावापृथिव्योरेव संधिः (*tasya dyāvāpṛthivyoreva sandhiḥ*) Its joint is that of heaven and earth. परिश्रितः परेण हांतरिक्षं द्यावापृथिवी संधत्तस्ताः परिश्रितो वयोग्ंसि यजुष्मत्य इष्टका वर्षग्ंसूददोहा मरीचयः पुरीषमाहुतयः समिधो लोकंपृणा तद्वा एतत्सर्वं (*pariśritaḥ pareṇa hāntarikṣaṃ dyāvāpṛthivī sandhattastāḥ pariśrito vayogṃsi yajuṣmatya iṣṭakā varṣagṃsūdadohā marīcayaḥ purīṣamāhutayaḥ samidho lokampṛṇā tadvā etatsarvaṃ*) The encircling layers join the atmosphere to heaven and earth beyond; the birds are the Yajushmati bricks; the rain is the Sudadohas; the rays are the loose earth, the oblations, the fuel, the Lokampriina; all this. **NOTE**
+
+<!-- P3505604 -->
+[Sha. Bra. 10-5-4-2]
+
+<!-- P3505605 -->
+This sacrificial altar is the atmosphere. Since the joining of heaven and earth takes place in the region beyond even the atmosphere, the encircling layers of this altar are the joining of heaven and earth. The bricks called Yajushmati are the birds. The Sudadohas are the rain. The clay pieces between the bricks are the rays. The oblations are the fuel sticks. The Lokampriina is the wind. One who knows this truth attains identity with Agni.
+
+<!-- P3505606 -->
+द्यौर्ह त्वेवैषोऽग्निश्चितः (*dyaurha tvevaiṣo 'gniścitaḥ*) This piled-up fire altar is heaven. तस्याप एव परिश्रितो यथा ह वा इदं कोशः समुब्जित एवमिमे लोका अप्स्वंतस्तद्या इमान् लोकान् परीणापस्ताः परिश्रितो देवा यजुष्मत्य इष्टका यदेवैतस्मिन्लोकेऽन्नं तत्सूददोहा नक्षत्राणि पुरीषमाहुतयः समिध आदित्यो लोकंपृणा (*tasyāpa eva pariśrito yathā ha vā idaṃ kośaḥ samubjita evamime lokā apsvantastadyā imān lokān parīṇāpastāḥ pariśrito devā yajuṣmatya iṣṭakā yadevaitasminloke 'nnaṃ tatsūdadohā nakṣatrāṇi purīṣamāhutayaḥ samidha ādityo lokampṛṇā*) Its encircling layers are the waters; as this treasury is closed in, so these worlds are within the waters; the waters that surround these worlds are the encircling layers; the Yajushmati bricks are the gods; whatever food there is in this world is the Sudadohas; the stars are the loose earth, the oblations, the fuel; the Sun is the Lokampriina; all this comes together in the Sun, and that is the whole of Agni. तत्सर्वोर्ग्निः (*tatsarvorgniḥ*) that whole is Agni. **NOTE**
+
+<!-- P3505607 -->
+[Sha. Bra. 10-5-4-3]
+
+<!-- P3505608 -->
+This sacrificial altar is the heaven-world. The surrounding bricks are the oceans that encircle this world; the bricks called Yajushmati are the deities. The Sudadohas are the food of this world. The clay pieces between the bricks are the stars. The Lokampriina is the Sun.
+
+<!-- P3505609 -->
+आदित्यो ह त्वेवैषोऽग्निश्चितः (*ādityo ha tvevaiṣo 'gniścitaḥ*) This piled-up fire altar is the Sun. तस्य दिश एव परिश्रितास्ताः षष्टिश्च त्रीणि च शतानि भवंति षष्टिश्च ह वै त्रीणि च शतान्यादित्यं दिशः समंतं परियंति रश्मयो यजुष्मत्य इष्टकास्ताः षष्टिश्चैव त्रीणि च शतानि भवंति षष्टिश्च ह वै त्रीणि च शतानादित्यस्य रश्मयस्तद्यत्परिश्रित्सु यजुष्मतीः प्रत्यर्पयति रश्मीन्स्तद्दिक्षु प्रत्यर्पयत्यथ यदंतरा दिशश्च रश्मींश्च तत्सूददोहा अथ यद्दिक्षु च रश्मिषु चान्नं तत्पुरीषं ता आहुतयस्ताः समिधः (*tasya diśa eva pariśritāstāḥ ṣaṣṭiśca trīṇi ca śatāni bhavanti ṣaṣṭiśca ha vai trīṇi ca śatānyādityaṃ diśaḥ samantaṃ pariyanti raśmayo yajuṣmatya iṣṭakāstāḥ ṣaṣṭiścaiva trīṇi ca śatāni bhavanti ṣaṣṭiśca ha vai trīṇi ca śatānādityasya raśmayastadyatpariśritsu yajuṣmatīḥ pratyarpayati raśmīnstaddikṣu pratyarpayatyatha yadantarā diśaśca raśmīṃśca tatsūdadohā atha yaddikṣu ca raśmiṣu cānnaṃ tatpurīṣaṃ tā āhutayastāḥ samidhaḥ*) Its encircling layers are the directions; they are three hundred and sixty; the directions go all around the Sun, three hundred and sixty, the rays are the Yajushmati bricks, three hundred and sixty; the three hundred and sixty are the rays of the Sun; when he places the Yajushmatis on the encircling layers he places the rays in the directions; what lies between the directions and the rays is the Sudadohas; what is food in the directions and the rays is the loose earth, they are the oblations, they are the fuel. **NOTE**
+
+<!-- P3505610 -->
+(Sha. Bra. 10-5-4-4)
+
+<!-- P3505611 -->
+This sacrificial altar is the Sun. The three hundred and sixty directions and intermediate directions surround the Sun. The Yajushmatis, three hundred and sixty in number, are the three hundred and sixty rays of the Sun. The Sudadohas are the special principles lying between the rays of the Sun and the directions. The clay pieces between the bricks are the food lying between the rays and the directions.
+
+<!-- P3505612 -->
+नक्षत्राणि ह त्वेवैषोऽग्निश्चितः (*nakṣatrāṇi ha tvevaiṣo 'gniścitaḥ*) This piled-up fire altar is the stars. तानि वा एतानि सप्तविग्ंशतिर्नक्षत्राणि (*tāni vā etāni saptavigṃśatirnakṣatrāṇi*) Those stars are twenty-seven. **NOTE** छंदाग्ंसि ह त्वेवैषोऽग्निश्चितः (*chandāgṃsi ha tvevaiṣo 'gniścitaḥ*) This piled-up fire altar is the metres. तानिवा एतानि सप्तच्छंदाग्ंसि (*tānivā etāni saptacchandāgṃsi*) Those are the seven metres. **NOTE** सर्वाणि ह त्वेव भूतानि (*sarvāṇi ha tveva bhūtāni*) It is all beings. सर्वे देवा एषोऽग्निश्चित आपो वै सर्वे देवाः सर्वाणि भूतानि ता हैता आप एवैषोऽग्निश्चितस्तस्य नाव्या एव परिश्रितास्ताः षष्टिश्च त्रीणि च शतानि भवंति षष्टिश्च ह वै त्रीणि च शतान्यादित्यं नाद्याः समंतं परियंति (*sarve devā eṣo 'gniścita āpo vai sarve devāḥ sarvāṇi bhūtāni tā haitā āpa evaiṣo 'gniścitastasya nāvyā eva pariśritāstāḥ ṣaṣṭiśca trīṇi ca śatāni bhavanti ṣaṣṭiśca ha vai trīṇi ca śatānyādityaṃ nādyāḥ samantaṃ pariyanti*) This piled-up fire altar is all the gods; the waters are all the gods, all beings; these waters are this piled-up fire altar; its encircling layers are the rivers, three hundred and sixty; three hundred and sixty rivers go all around the Sun. **NOTE** आत्मायमेव स योऽयं हिरण्मयः पुरुषः (*ātmāyameva sa yo 'yaṃ hiraṇmayaḥ puruṣaḥ*) This is the self: he who is this golden person.
+
+<!-- P3505613 -->
+[Sha. Bra. 10-5-4, 6 to 14]
+
+<!-- P3505614 -->
+This sacrificial altar is all the stars; the seven metres; it is the year; it is all beings. As the boats in the form of three hundred and sixty rays surround the Sun, so around this altar the gods, men and others, in the form of Yajushmatis, stand surrounding it. The body of this altar is this golden person who dwells within the Sun. How attractive and how great is the nature of this golden person, is as follows,
+
+<!-- P3505615 -->
+तस्यैते प्रतिष्ठे (*tasyaite pratiṣṭhe*) These are his two supports. रुक्मश्च पुष्करपर्णं चापश्चादित्यमंडलं च स्रुचौ बाहु ताविंद्राग्नीद्वेस्वयमातृण्णे इयं चांतेरिक्षं च तिस्रो विश्वज्योतिष एता देवता आग्निर्वायुरादित्य एता हैव देवता विश्वं ज्योतिर्द्वादशर्तवः संवत्सरः स आत्मा पंच नाकसदः पंच पंचचूडाः स यज्ञस्ते देवा अथ यद्विकर्णी च स्वयमातृण्णा चाश्मा (*rukmaśca puṣkaraparṇaṃ cāpaścādityamaṇḍalaṃ ca srucau bāhu tāvindrāgnīdvesvayamātṛṇṇe iyaṃ cānterikṣaṃ ca tisro viśvajyotiṣa etā devatā āgnirvāyurāditya etā haiva devatā viśvaṃ jyotirdvādaśartavaḥ saṃvatsaraḥ sa ātmā pañca nākasadaḥ pañca pañcacūḍāḥ sa yajñaste devā atha yadvikarṇī ca svayamātṛṇṇā cāśmā*) The gold plate and the lotus leaf, the water and the circle of the Sun, the two ladles are the arms, they are Indra and Agni; the two naturally perforated bricks are this earth and the atmosphere; the three Vishvajyotis bricks are these deities, Agni, Vayu and the Sun; these deities are the universal light; the twelve seasons are the year; he is the self; the five Nakasads, the five Panchachudas; he is the sacrifice, they are the gods; and the Vikarni and the naturally perforated brick and the stone. **NOTE** आत्मा स एष सर्वासामपां मध्ये स एष सर्वै कामैः संपन्न आपो वै सर्वे कामाः स एषोऽकामः सर्वकामो न ह्येतं कस्य चन कामः (*ātmā sa eṣa sarvāsāmapāṃ madhye sa eṣa sarvai kāmaiḥ sampanna āpo vai sarve kāmāḥ sa eṣo 'kāmaḥ sarvakāmo na hyetaṃ kasya cana kāmaḥ*) He is the self; he is in the middle of all the waters; he is endowed with all desires; the waters are all desires; he is without desire, with all desires fulfilled; for no desire of anyone is unsatisfied in him.
+
+<!-- P3505616 -->
+(Sha. Bra. 10-5-4-15)
+
+<!-- P3505617 -->
+The gold plate and the lotus leaf are the two feet of this golden person who dwells within the Sun. The two ladles (vessels) on the sacrificial altar are his arms. These are Indra and Agni. The two bricks, naturally perforated, are the earth and the atmosphere. The bricks in the form of universal light are all the deities; their number is three. These three also reflect Agni, Vayu and the Sun. The body of this altar is the end of everything. Since this golden person who dwells within the Sun, in the form of the altar, has obtained all desires, he is free from desire and fully satisfied; and so the greatness and the extension of the altar are praised in many ways. Not only in the divine aspect, but in the spiritual aspect also its glory is praised. This same point is described in the present Rik as इयं वेदिः पृथिव्या अंतः (*iyaṃ vediḥ pṛthivyā antaḥ*) this altar is the end of the earth, the purport being the excellent place or nature of the earth. Sayana, stating this same meaning,
+
+<!-- P3505618 -->
+एतावती वै पृथिवी यावती वेदिः (*etāvatī vai pṛthivī yāvatī vediḥ*) As great as the altar is, so great is the earth.
+
+<!-- P3505619 -->
+(Tai. Sam. 2-6-4-1)
+
+**Progress note:** Done through PDF page 945
