@@ -14699,4 +14699,152 @@ In the preceding verse the earth is designated as the mother and the sun, who is
 <!-- P3504834 -->
 In sentences such as this the earth is described as the supporter of the universe. And further,
 
-**Progress note:** Done through PDF page 837
+<!-- done W0164 (PDF pp. 837-842) -->
+<!-- P3504835 -->
+एषां भूतानां पृथिवी रसः (*eṣāṃ bhūtānāṃ pṛthivī rasaḥ*) The earth is the essence of these beings (Chha. U. 1-1-2). पृथिवी वा अन्नं (*pṛthivī vā annaṃ*) The earth is indeed food (Tai. U. 3-9-1).
+
+<!-- P3504836 -->
+In sentences such as these it is said that all the power that is absolutely necessary for the existence and nourishment of beings is obtained from the earth; since the earth has all kinds of power, it is given the epithet "supporter". The author of the Nirukta also, when giving the explanation of the word dakshina, shows this very meaning,
+
+<!-- P3504837 -->
+दक्षिणा दक्षतेः समर्थयति कर्मणो व्यृद्धं समर्थयतीति (*dakṣiṇā dakṣateḥ samarthayati karmaṇo vyṛddhaṃ samarthayatīti*) Dakshina is from daksh; it makes able; it makes able what is deficient in a rite.
+
+<!-- P3504838 -->
+(Ni. 1-2)
+
+<!-- P3504839 -->
+It is formed from the root दक्ष् (*dakṣ*) daksh, which gives the meaning of bringing about complete growth. He explains that the meaning "makes complete what is deficient" is also possible. Since the earth has all these powers, this epithet shows its power.
+
+<!-- P3504840 -->
+Vrajanishu: मेघपंक्तिषु (*meghapaṅktiṣu*) in rows of clouds; Sayana has explained it as in rows of clouds that contain abundant water. For the word vrajani, ending in a long i, the scholar Monier Williams in his Sanskrit-English Dictionary first gives the meaning "an enclosure, fold", and afterwards shows that in Sayana's view the meaning cloud is also possible. Besides this, he states that in the sentence 7-30-7 of the Atharvaveda this word gives the meaning of deceit and intrigue.
+
+<!-- P3504841 -->
+Tri yojaneshu: संयुक्तेषु सत्सु (*saṃyukteṣu satsu*) when they are joined, that is, the cloud, the ray and the wind.
+
+<!-- P3504842 -->
+To show that when the cloud, the ray of the sun and the wind were joined together there was a sound of thunder, it is described that अमीमेच् वर्षणसमये (*amīmec varṣaṇasamaye*) at the time of raining it makes a sound; that is, it sounded at the time of the fall of rain.
+
+<!-- P3504843 -->
+Of the word विश्वरूप्यं (*viśvarūpyaṃ*) visvarupyam together with "saw", two kinds of meaning are given. First, विश्वरूपवतीं गां अनुक्रमेण पश्यति (*viśvarūpavatīṃ gāṃ anukrameṇa paśyati*) he sees in order the cow of all forms; the water in the form of the calf sees in order the earth of many forms; that is, the rain falls in order and reaches the earth. Second, त्रिषु योजनेषु सत्सु वत्सो मेघो वर्षणाय गां भूमिं प्रति अमीयेत् (*triṣu yojaneṣu satsu vatso megho varṣaṇāya gāṃ bhūmiṃ prati amīyet*) when the three are joined, the calf, the cloud, makes a sound toward the cow, the earth, for the sake of raining. जनः क्रमेण विश्वरूप्यं सस्यादिभिर्नानारूपवतीं भूमिमपश्यत् पश्यति (*janaḥ krameṇa viśvarūpyaṃ sasyādibhirnānārūpavatīṃ bhūmimapaśyat paśyati*) The people in order saw the earth of all forms, having many forms through crops and the like. After the cloud, the wind and the ray of the sun are joined together, the cloud in the form of the calf makes the sound of thunder that precedes the fall of rain. At once the rain falls, and all the people see with joy the earth adorned with plants of many kinds and with the various colours of those plants; thus it is described in another way also.
+
+<!-- P3504844 -->
+In sum, having shown earlier the original nature of heaven and earth as the mother and father of all beings, this verse explains that they provide and nourish the created world with wealth in the form of food. It is clearly stated that, in one way or another, the union of heaven and earth is present for the creation, the support and the nourishment of the universe and of everything.
+
+<!-- P3504845 -->
+तिस्रो मातृास्त्रीन्पितॄन्बिभ्रदेक ऊर्ध्वस्तस्थौ नेमुव ग्लाप- यंति (*tisro mātṛāstrīnpitṝnbibhradeka ūrdhvastasthau nemuva glāpa- yanti*) Bearing three mothers and three fathers, one stands above; they do not weary him. मंत्रयंते दिवो अमुष्य पृष्ठे विश्वविदं वाचमविश्व- मिन्वां (*mantrayante divo amuṣya pṛṣṭhe viśvavidaṃ vācamaviśva- minvāṃ*) On the back of that heaven they speak a speech that knows all but does not encompass all. (11)
+
+<!-- P3504846 -->
+The sun, who is the chief of all, bears the three worlds beginning with the earth, which are the producers of crops, rain and the rest, and also Agni, Vayu and Surya, the protectors of the world and the presiding deities of the three worlds, and stands in the highest region of all. No one can make this sun decay. In the upper part of heaven the gods recite a proclamation in the form of praise, addressed to this sun, which is understood by all but is not applicable to all. [In the same way the purport with regard to time must also be stated.]
+
+<!-- P3504847 -->
+This verse may be explained with reference to the sun or with reference to time in the form of the year. Or, in such contexts, one may show the identity of the sun with time in the form of the year and also show that the place, nature and power of the two are one. In many contexts unity of the sun with time in the form of the year is shown. In some places it is said that the sun is the cause of time; in others, since the sun moves by the very law of time, that time is the cause of the sun. The Maitrayana Brahmana Upanishad shows the relation between the sun and time called the year in this way.
+
+<!-- P3504848 -->
+अन्नं सर्वस्य योनिः कालश्चान्नस्य सूर्यो योनिः कालस्य (*annaṃ sarvasya yoniḥ kālaścānnasya sūryo yoniḥ kālasya*) Food is the source of all, and time of food; the sun is the source of time ... From time beings flow forth; भूतानि कालाद्वृद्धिं प्रयांति च (*bhūtāni kālādvṛddhiṃ prayānti ca*) the beings, from time they come to growth. द्वेवाव ब्रह्मणो रूपे कालश्चाकालश्च (*dvevāva brahmaṇo rūpe kālaścākālaśca*) Brahman has two forms, time and the timeless. यॆ आदित्याद्यः स कालः (*yè ādityādyaḥ sa kālaḥ*) That which begins with the sun is time ... तस्मात्संवत्सरो वै कालः (*tasmātsaṃvatsaro vai kālaḥ*) Therefore the year is indeed time. पचति भूतानि (*pacati bhūtāni*) It ripens beings ... महात्मनि (*mahātmani*) in the great Self.
+
+<!-- P3504849 -->
+(Maitrayani. U. 6-14 to 16)
+
+<!-- P3504850 -->
+Food is the cause of the existence and course of all beings. Time is the cause of food, and the sun is the cause of time. The year, which is an object of perception, is the form of time. The movement of the sun takes place through the parts of time.
+
+<!-- P3504851 -->
+From this time all beings come into being, and by it all grow. The sun, who is visible, and the invisible muhurtas and the like are forms of time. Brahman has two parts, time and the timeless; time, which is prior to the sun, is unlimited and without parts. The year is the form of this part. From the year all beings are produced, grow and are dissolved. Therefore the year is Prajapati; the year is food, Brahman and the Supreme Self.
+
+<!-- P3504852 -->
+To show that the sun, whose self is time, shines as the lord of all worlds, it is described by एकः तस्थौ (*ekaḥ tasthau*) "one stands" **NOTE**. Describing this very thing in the Chandogya and other texts,
+
+<!-- P3504853 -->
+आदित्यो ब्रह्मेत्यादेशः (*ādityo brahmetyādeśaḥ*) "The sun is Brahman": this is the teaching (Chha. U. 3-19-1); असावादित्यो ब्रह्मेति (*asāvādityo brahmeti*) "that sun is Brahman" (Tai. A. 2-1); thus it is said that the sun is the Supreme Brahman. Showing the unity of this sun with the year, and describing the power of the sun, who pervades the three worlds beginning with the earth, the Aitareya Aranyaka says as follows. According to its description, the sun is at one and the same time all-pervading and the occupier of the highest heaven.
+
+<!-- P3504854 -->
+महापुरुष इति यमवोचाम संवत्सर एव प्रध्वंसयन्नन्यानि भूतान्यैक्या भावयन्न्यानि तस्यैस्यासावादित्यो रसः (*mahāpuruṣa iti yamavocāma saṃvatsara eva pradhvaṃsayannanyāni bhūtānyaikyā bhāvayannyāni tasyaisyāsāvādityo rasaḥ*) The great person whom we have named is the year itself, destroying some beings and causing others to be; of him the sun is the essence.
+
+<!-- P3504855 -->
+स यश्चायमशरीरः प्रज्ञात्मा यश्चासावादित्य एकमेतदिति विद्यात् (*sa yaścāyamaśarīraḥ prajñātmā yaścāsāvāditya ekametaditi vidyāt*) He who is this bodiless self of knowledge and he who is that sun, one should know these as one. तस्मात्पुरुषं पुरुषं प्रत्यादित्योभवति (*tasmātpuruṣaṃ puruṣaṃ pratyādityobhavati*) Therefore the sun is, as it were, for every person. तदप्येतदृषिणोक्तं (*tadapyetadṛṣiṇoktaṃ*) This too has been said by the seer: चित्रं देवानामुदगादनीकं चक्षुर्मित्रस्य वरुणस्याग्नेः (*citraṃ devānāmudagādanīkaṃ cakṣurmitrasya varuṇasyāgneḥ*) the bright host of the gods has risen, the eye of Mitra, Varuna and Agni; आ प्रा द्यावापृथिवी अंतरिक्षं सूर्य आत्मा जगतस्तस्थुषश्चेति (*ā prā dyāvāpṛthivī antarikṣaṃ sūrya ātmā jagatastasthuṣaśceti*) it has filled heaven and earth and the atmosphere; the sun is the self of what moves and what stands.
+
+<!-- P3504856 -->
+(Ai. Aranyaka 2-3-2)
+
+<!-- P3504857 -->
+The great person whom we have designated is the year. The essence of that year is the sun. One must know that the bodiless self of knowledge and the sun are one and the same truth. The seer Kutsa has described this very thing in the Rigveda Samhita (Rigveda Samhita 1-115-1): "The brilliance, the eye of Mitra, Varuna and Agni and the face of the gods, has risen and pervaded earth, atmosphere and heaven. This is the self of all the worlds, both stationary and moving." The Rigveda Samhita describes in this way this same sun as तिस्रो मातृः बिभ्रत् (*tisro mātṛḥ bibhrat*) "bearing three mothers".
+
+<!-- P3504858 -->
+दिवो धर्ता भुवनस्य प्रजापतिः पिशंगं द्रापिं प्रति मुंचते कविः (*divo dhartā bhuvanasya prajāpatiḥ piśaṅgaṃ drāpiṃ prati muñcate kaviḥ*) The upholder of heaven, the lord of creatures of the world, the wise one puts on his tawny mantle. विचक्षणः प्रथयन्नापृणन्नुर्वजीजनत्सविता सुम्नमुक्थ्यम् (*vicakṣaṇaḥ prathayannāpṛṇannurvajījanatsavitā sumnamukthyam*) The far-seeing Savitar, spreading and filling the wide space, has brought forth praiseworthy bliss.
+
+<!-- P3504859 -->
+(Rigveda Samhita 4-53-3)
+
+<!-- P3504860 -->
+न प्रमिये सवितुर्दैव्यस्य तद्यथा विश्वं भुवनं धारयिष्यति (*na pramiye saviturdaivyasya tadyathā viśvaṃ bhuvanaṃ dhārayiṣyati*) I cannot impair the work of the divine Savitar, by which he will sustain the whole world. यत्पृथिव्या वरिमन्ना स्वंगुरिर्वष्मन्दिवः सुवति सत्यमस्य तत् (*yatpṛthivyā varimannā svaṅgurirvaṣmandivaḥ suvati satyamasya tat*) What the fine-fingered one sets in motion on the breadth of the earth and the height of heaven, that is his truth.
+
+<!-- P3504861 -->
+(Rigveda Samhita 4-53-4)
+
+<!-- P3504862 -->
+The sun in the form of Savitar is the supporter of heaven and earth; he pours rain on earth and atmosphere and gives all kinds of happiness. No one can injure the work of this sun, the supporter of "the whole world"; thus his greatness is praised. Likewise, where it is said त्रीन् पितॄन् (*trīn pitṝn*) "three fathers" and बिभ्रत् (*bibhrat*) "bearing", for the word fathers Sayana gives जगतां पालयितॄन् लोकत्रयाभिमानिनः (*jagatāṃ pālayitṝn lokatrayābhimāninaḥ*) the protectors of the worlds, presiding over the three worlds, named Agni, Vayu and Surya: that is, he bears Agni, the presiding deity of the earth, Vayu, the presiding deity of the atmosphere, and Surya, the presiding deity of heaven.
+
+<!-- P3504863 -->
+त्रिस्र एव देवता इति नैरुक्ताः (*trisra eva devatā iti nairuktāḥ*) There are only three deities, say the etymologists: अग्निः पृथिवीस्थानो वायुर्वेंद्रो वांतरिक्ष- स्थानः सूर्योद्युस्थानः (*agniḥ pṛthivīsthāno vāyurvendro vāntarikṣa- sthānaḥ sūryodyusthānaḥ*) Agni, whose place is the earth; Vayu or Indra, whose place is the atmosphere; Surya, whose place is heaven.
+
+<!-- P3504864 -->
+(Ni. 7-5)
+
+<!-- P3504865 -->
+ब्रह्म वा इदमग्र आसीत् (*brahma vā idamagra āsīt*) In the beginning this was Brahman. तद्देवानसृजत (*taddevānasṛjata*) It created the gods. तद्देवान् सृष्ट्वैषु लोकेषु व्यारोहयदस्मिन्नेव लोकेऽग्निं वायुमंतरिक्षे दिव्येव सूर्यं (*taddevān sṛṣṭvaiṣu lokeṣu vyārohayadasminneva loke 'gniṃ vāyumantarikṣe divyeva sūryaṃ*) Having created the gods, it set them up in these worlds: Agni in this very world, Vayu in the atmosphere, and the sun in heaven.
+
+<!-- P3504866 -->
+(Sha. Bra. 11-2-3-1)
+
+<!-- P3504867 -->
+As stated in the Shatapatha Brahmana that Brahman, who was at first alone, afterwards created the gods and set up Agni on the earth, Vayu in the atmosphere and the sun in heaven, and as stated in the Nirukta, one must explain the words "three fathers".
+
+<!-- P3504868 -->
+The meaning is that he bears all of them, Agni, Vayu and Surya, the protectors of the three worlds, and shines as the one sole lord.
+
+<!-- P3504869 -->
+Nemuva glapayanti: नेमुव (*nemuva*) they do not weary him; for time or the sun is not overcome by this; that is, neither time nor the sun comes under the authority of others. This point,
+
+<!-- P3504870 -->
+न यस्येंद्रो वरुणो न मित्रोः व्रतमर्यमा न मिनंति रुद्रः (*na yasyendro varuṇo na mitroḥ vratamaryamā na minanti rudraḥ*) Whose ordinance neither Indra, nor Varuna, nor Mitra, nor Aryaman, nor Rudra impair; नारातयस्तमिदं स्वस्ति हुवे देवं सवितारं नमोभिः (*nārātayastamidaṃ svasti huve devaṃ savitāraṃ namobhiḥ*) nor do enemies; I call here for welfare the god Savitar with homage.
+
+<!-- P3504871 -->
+(Rigveda Samhita 2-38-9)
+
+<!-- P3504872 -->
+Neither Indra, nor Varuna, nor Mitra, nor Aryaman can resist this sun in the form of Savitar in his work of governing the universe. And
+
+<!-- P3504873 -->
+अस्य हि स्वयशस्तरं सवितुः कच्चन प्रियं (*asya hi svayaśastaraṃ savituḥ kaccana priyaṃ*) For of this Savitar, whatever is dear and most glorious, न मिनं तिस्वराज्यं (*na minaṃ tisvarājyaṃ*) they do not impair his sovereignty.
+
+<!-- P3504874 -->
+(Ri. Sa. 5-03-2) **NOTE**
+
+<!-- P3504875 -->
+The glory of this sun is extraordinary. Neither the asuras nor the gods can injure the universal sovereignty of this sun, who is dear to all; in this and other ways the greatness of this sun, the controller of the universe, as described in many places, is praised. Or this can be applied to time as well, and explained with reference to it.
+
+<!-- P3504876 -->
+Amushya mantrayante: गर्जितलक्षणां वाचं मंत्रयंते इत्यर्थः। (*garjitalakṣaṇāṃ vācaṃ mantrayante ityarthaḥ|*) they speak a speech of the nature of a roar, relating to the sun; this is the meaning. That is, they recite praise, in the form of a proclamation, extolling the sun. The Chandogya describes this recital of a mantra in the form of a proclamation in this way.
+
+<!-- P3504877 -->
+अथ यत्तदजायत सोऽसावादित्यस्तं जायमानं घोषा उलूलवोऽनूदशिष्य-न्त्सर्वाणि च भूतानि सर्वे च कामास्तस्मात्तस्योदयं प्रति प्रत्यायनं प्रति घोषा उलूलवोऽनूत्तिष्ठंति सर्वाणि च भूतानि सर्वे च कामाः (*atha yattadajāyata so 'sāvādityastaṃ jāyamānaṃ ghoṣā ulūlavo 'nūdaśiṣya-ntsarvāṇi ca bhūtāni sarve ca kāmāstasmāttasyodayaṃ prati pratyāyanaṃ prati ghoṣā ulūlavo 'nūttiṣṭhanti sarvāṇi ca bhūtāni sarve ca kāmāḥ*) Then that which was born was this sun; when he was born, cries and shouts of joy arose, and all beings and all desires; therefore at his rising and at his return, cries and shouts of joy arise, and all beings and all desires.
+
+<!-- P3504878 -->
+स य एतमेवं विद्वानादित्यं ब्रह्मेत्युपास्तेऽभ्याशो ह यदेनं साधवो घोषा आ च गच्छेयुरुप च निम्रोडेरन् (*sa ya etamevaṃ vidvānādityaṃ brahmetyupāste 'bhyāśo ha yadenaṃ sādhavo ghoṣā ā ca gaccheyurupa ca nimroḍeran*) He who, knowing thus, worships this sun as Brahman, to him pleasant sounds come near and give delight. इति (*iti*) Thus.
+
+<!-- P3504879 -->
+(Chha. U. 3-19-3, 4)
+
+<!-- P3504880 -->
+Immediately after the appearance of this sun, all beings proclaimed their joy. And all creatures woke up and obtained what they desired. Therefore at every sunrise a proclamation of this kind calls the sun. If, knowing this truth, one worships the sun as the Supreme Brahman, then for him also this proclamation and its joy are such as to bring continuous joy.
+
+<!-- P3504881 -->
+आदित्य इति होवाच सर्वाणि ह वा इमानि भूतान्यादित्यमुच्चैः संतॆंगायंति स्सा देवतोद्गीथमन्वायत्ता (*āditya iti hovāca sarvāṇi ha vā imāni bhūtānyādityamuccaiḥ santèṅgāyanti ssā devatodgīthamanvāyattā*) "The sun," he said. All these beings sing aloud to the sun; that deity is dependent on the udgitha.
+
+<!-- P3504882 -->
+(Chha. U. 3-11-2)
+
+<!-- P3504883 -->
+While the sun shines in the highest region, all beings together praise the sun in a loud voice. The sun is the deity connected with the udgitha; and since favour comes from the sun, all beings on seeing him recite sentences of praise expressing their joy and gratitude; this point is stated in the verse under discussion by the words Amushya mantrayante.
+
+**Progress note:** Done through PDF page 842
