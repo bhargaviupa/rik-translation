@@ -18399,4 +18399,17 @@ When the Supreme Self is in unmanifest form he exists as the cause of the world 
 <!-- P3506055 -->
 On this matter the commentators here quote a sentence of the Chandogya Upanishad: स भगवः कस्मिन् प्रतिष्ठित इति (*sa bhagavaḥ kasmin pratiṣṭhita iti*) "Venerable sir, in what is he established?" स्वे महिम्नि (*sve mahimni*) "In his own greatness" (Bha. U. 7-24-1). In the dialogue of Sanatkumara and Narada, Narada asked Sanatkumara: O revered one, where does that Lord (the Supreme Self) abide, that is, what is his support? To this Sanatkumara gave the answer: That Supreme Self shines in his own light. He needs no support or basis from another. He himself is the support of all; by him alone everything shines; he shines in his own light and in his own greatness.
 
-**Progress note:** Done through PDF page 1001
+<!-- done W0201 (PDF pp. 1001-1002) -->
+<!-- P3506056 -->
+अथवा अवतेस्तर्पणार्थात् (*athavā avatestarpaṇārthāt*) Or, from the sense of satisfying: if the word vyoman is thought to be formed with vi from the root avati, which has the meaning "to cause satisfaction", the meaning is the satisfied one, the one whose desires are fulfilled, who shines in a form of unsurpassed bliss. Or if the root avati is given the sense of going, विशेषेण गते व्याप्ते । (*viśeṣeṇa gate vyāpte |*) "in particular gone, pervaded"; देशकालवस्तुभिरपरिच्छिन्न इत्यर्थः (*deśakālavastubhiraparicchinna ityarthaḥ*) the meaning is: not limited by place, time or things. That is, he pervades particularly, pervading place, time and things without leaving any out, and is not cut off by them. Or अवतिर्ज्ञानार्थः । (*avatirjñānārthaḥ |*) the root avati has the sense of knowledge. व्योमनि विशेषेण ज्ञातरि विशिष्टज्ञानात्मनि। (*vyomani viśeṣeṇa jñātari viśiṣṭajñānātmani|*) In the vyoman, that is, in the one who knows in a special way, whose self is distinguished knowledge. On the view that the root avati has the sense of knowledge, the meaning is: the one whose self is distinguished knowledge, or the all-knowing one. The Supreme Self who shines thus of himself in his own light, and who is the Lord of this world, he alone surely knows this matter of creation. Apart from him there is no other who knows it. If even he were unable to know it, who is the person able to know it? No one else knows it. This is the purport of the sentence.
+
+<!-- P3506057 -->
+Thus the thirty-sixth section in the fourteenth chapter of the Nirukta commentary composed by the great sage Yaska has come to its end.
+
+<!-- P3506058 -->
+इति निरुक्ते उत्तरषट्के चतुर्दशोऽध्यायः (*iti nirukte uttaraṣaṭke caturdaśo 'dhyāyaḥ*) Thus in the Nirukta, in the latter six chapters, the fourteenth chapter. इति नैरुक्त उत्तरार्धः समाप्तः (*iti nairukta uttarārdhaḥ samāptaḥ*) Thus the latter half of the Nirukta is completed. Here the latter half of the Nirukta work composed by the great sage Yaska, called the latter six chapters, has come to its end.
+
+<!-- P3506059 -->
+श्रीरस्तु (*śrīrastu*) May there be auspiciousness.
+
+**Progress note:** Done through PDF page 1002
