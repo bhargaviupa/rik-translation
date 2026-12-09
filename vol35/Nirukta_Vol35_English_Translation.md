@@ -17971,4 +17971,203 @@ The principle of speech is greater than mere name. By speech alone the Rigveda, 
 <!-- P3505914 -->
 (Cha. U. 7-2-2)
 
-**Progress note:** Done through PDF page 982
+<!-- done W0196 (PDF pp. 982-987) -->
+<!-- P3505915 -->
+He who worships Brahman in the form of speech obtains every kind of freedom and all desired ends. Moreover,
+
+<!-- P3505916 -->
+वाग्वै गायत्री वाग्वा इदं सर्वं भूतं गायति च त्रायते च (*vāgvai gāyatrī vāgvā idaṃ sarvaṃ bhūtaṃ gāyati ca trāyate ca*) Speech indeed is the Gayatri; speech sings all this creation and also protects it.
+
+<!-- P3505917 -->
+(Cha. U. 3-12-1)
+
+<!-- P3505918 -->
+Because by speech alone the nature of all principles is described and recited, and because speech is the protector of all, speech itself is the Gayatri; thus the greatness of speech is praised.
+
+<!-- P3505919 -->
+अथ सारस्वतं (*atha sārasvataṃ*) Now the Sarasvata portion. वाग्वै सरस्वती वाचैव तत्प्रजापतिः पुनरात्मानमाप्याययत वागेनमुपसमावर्तते वाचमनु कामात्मानः कुरुते (*vāgvai sarasvatī vācaiva tatprajāpatiḥ punarātmānamāpyāyayata vāgenamupasamāvartate vācamanu kāmātmānaḥ kurute*) Speech indeed is Sarasvati; by speech Prajapati nourished himself again; speech returns to him; through speech one makes one's desires one's own.
+
+<!-- P3505920 -->
+(Sha. Bra. 3-9-1-7)
+
+<!-- P3505921 -->
+Speech is Sarasvati. By speech Prajapati increased his strength and obtained satisfaction. Speech joins Prajapati and increases his joy. In the same way the sacrificer too obtains satisfaction through the grace of speech.
+
+<!-- P3505922 -->
+तस्यैत्सारस्वतमनुभवति (*tasyaitsārasvatamanubhavati*) He experiences this Sarasvata portion. वाग्वै सरस्वत्यन्नग्ं सोमस्तस्माद्यो वाचा प्रसाम्यन्नादो हैव भवति (*vāgvai sarasvatyannagṃ somastasmādyo vācā prasāmyannādo haiva bhavati*) Speech indeed is Sarasvati, and Soma is food; therefore he who is united with speech becomes an eater of food.
+
+<!-- P3505923 -->
+(Sha. Bra. 3-9-1-9)
+
+<!-- P3505924 -->
+Sarasvati is the goddess of speech. Soma is food. He who obtains both together becomes endowed with abundance of food. In this way the Shatapatha and other texts praise Sarasvati, the goddess of speech.
+
+<!-- P3505925 -->
+रत्नधा (*ratnadhā*) Ratnadha: बहुविधरमणीयरसानां धारयिता (*bahuvidharamaṇīyarasānāṃ dhārayitā*) the bearer of many kinds of delightful essences. It is an epithet of speech (Sarasvati), meaning one who possesses a delightful essence. The word ratna may be given the sense of delightful in many places. The author of the Nirukta has given this very sense to the word ratna in the sentence होतारं रत्नधातमं (*hotāraṃ ratnadhātamaṃ*) (Ni. 7-15). In the present verse the meaning is one who possesses an essence in the form of bliss.
+
+<!-- P3505926 -->
+भूमिं पर्जन्या जिन्वंति (*bhūmiṃ parjanyā jinvanti*) The rain-clouds satisfy the earth. दिवं जिन्वंत्यग्नयः (*divaṃ jinvantyagnayaḥ*) The fires satisfy heaven. By causing the growth of plants and the like and so providing the earth with wealth of food, the rain-clouds bring satisfaction to the people of the earth. By carrying the offerings of the sacrifice and distributing them among the gods in heaven, the fires satisfy the dwellers of the world of the gods. Not merely satisfying them, the rain-clouds and fires are the causes of the well-being of the dwellers of both worlds.
+
+<!-- P3505927 -->
+जिन्वंति (*jinvanti*) jinvanti means प्रीणयंति (*prīṇayanti*) they gratify; they bring satisfaction. Stating the special sense of this word as जिन्वंति प्रीतिकर्मा (*jinvanti prītikarmā*) jinvanti is an act of gratifying (Ni. 6-22), the author of the Nirukta has quoted this very verse. It is also understood as giving vitality. By their cyclic return they give life to both worlds.
+
+<!-- P3505928 -->
+The relation between the rain-clouds and the fires is like that between seed and sprout. By sacrifices and the like the rain-cloud grows, and by the rain-cloud the sacrifice grows. They depend upon each other and are the cause of each other; the whole condition of the worlds of earth and atmosphere rests on this mutual dependence.
+
+<!-- P3505929 -->
+अन्नाद्भवंति भूतानि पर्जन्यादन्नसंभवः (*annādbhavanti bhūtāni parjanyādannasambhavaḥ*) Beings arise from food, and food comes from the rain-cloud. यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः (*yajñādbhavati parjanyo yajñaḥ karmasamudbhavaḥ*) The rain-cloud arises from sacrifice, and sacrifice arises from action.
+
+<!-- P3505930 -->
+(Bhagavadgita. 3. 14)
+
+<!-- P3505931 -->
+For sacrificial rites to be performed, it is possible only through abundance of food; the food that is the root of sacrifice is produced only by the rain-cloud. The rain-cloud is possible only through sacrifice. In this way there is mutual dependence between the rain-cloud and sacrifice. The word Agnayah means the sacrificial fires beginning with the Ahavaniya; Sayana has explained Agnayah as the Ahavaniya and the others. Therefore the relation between rain-cloud and sacrifice is the relation between the rain-cloud and the Ahavaniya and the others. This same relation is stated in the Chandogya Upanishad.
+
+<!-- P3505932 -->
+पर्जन्यो वाव गौतमाग्निस्तस्य वायुरेव समिदभ्रं धूमो विद्युदर्चिरशनिरंगारा ह्रादनयो विस्फुलिंगाः (*parjanyo vāva gautamāgnistasya vāyureva samidabhraṃ dhūmo vidyudarciraśaniraṅgārā hrādanayo visphuliṅgāḥ*) The rain-cloud indeed, O Gautama, is the fire; the wind is its fuel, the cloud its smoke, lightning its flame, the thunderbolt its coals, the thunder-claps its sparks.
+
+<!-- P3505933 -->
+(Cha. U. 5-5-1)
+
+<!-- P3505934 -->
+The rain-cloud is the sacrificial fire. The wind is its fuel. The cloud is its smoke. Lightning is its flame. The thunderbolt is its coals. The thunderings are its sparks.
+
+<!-- P3505935 -->
+तस्मिन्नेतस्मिन्नग्नौ देवाः सोमं राजानं जुह्वति तस्या आहुतेर्वर्षं संभवंति (*tasminnetasminnagnau devāḥ somaṃ rājānaṃ juhvati tasyā āhutervarṣaṃ sambhavanti*) In this fire the gods offer King Soma; from that offering rain arises.
+
+<!-- P3505936 -->
+(Cha. U. 5-5-3)
+
+<!-- P3505937 -->
+In this fire in the form of the rain-cloud the gods offer Soma. As a result rain falls; thus the identity of the rain-cloud and the sacrificial fire is stated. Besides being the support of life of the earth, the atmosphere and the people, the rain-cloud is also engaged in closely developing the relation between the two worlds.
+
+<!-- P3505938 -->
+पृथिवी पूर्वरूपं द्यौरुत्तररूपं वृष्टिः संधिः पर्जन्यः संधाता (*pṛthivī pūrvarūpaṃ dyauruttararūpaṃ vṛṣṭiḥ sandhiḥ parjanyaḥ sandhātā*) The earth is the first form, heaven the latter form, rain is the junction, the rain-cloud is the joiner. तदुतापि यत्रैतस्वलवपनुद्धृष्टस्संदध्यहोरात्रे वर्षति द्यावापृथिव्या समधातामित्यै ताप्याहुः (*tadutāpi yatraitasvalavapanuddhṛṣṭassandadhyahorātre varṣati dyāvāpṛthivyā samadhātāmityai tāpyāhuḥ*) **NOTE** And so, when it rains day and night without break, they say that heaven and earth are joined together. इतीन्स्वधिदैवतं (*itīnsvadhidaivataṃ*) Thus far as to the divinities. अथाध्यात्मं (*athādhyātmaṃ*) Now as to the self.
+
+<!-- P3505939 -->
+(Ai. Aranyakam. 2-3-1 to 3)
+
+<!-- P3505940 -->
+The earth is the first half. The world of heaven is the latter half. By rain the connection of the two arises. The rain-cloud is the joiner. When the rain-cloud pours rain without pause day and night, then heaven and earth both come together, say the knowers. In this way the praise of the rain-cloud, who is a benefactor of both worlds, is of very great importance in the Rigveda Samhita.
+
+<!-- P3505941 -->
+अच्छावद तवसं गीर्भिराभिः स्तुहि पर्जन्यं नमसा विवास (*acchāvada tavasaṃ gīrbhirābhiḥ stuhi parjanyaṃ namasā vivāsa*) Speak to the mighty one with these songs; praise Parjanya, serve him with homage. कनिक्रदद्वृषभो जीरदानू रेतो दधात्योषधीषु गर्भं (*kanikradadvṛṣabho jīradānū reto dadhātyoṣadhīṣu garbhaṃ*) The roaring bull, swift in his gifts, places seed, the embryo, in the plants.
+
+<!-- P3505942 -->
+(Rigveda Samhita 5-83 to 1) **NOTE**
+
+<!-- P3505943 -->
+To the rain-cloud, the maker of rain and filler of plants, herbs and the like with juices, let everyone offer gratitude and praise him with excellent words of praise; thus the worshipper is addressed.
+
+<!-- P3505944 -->
+यत्पर्जन्य कनिक्रदत्स्तनयंन् हंसि दुष्कृतः (*yatparjanya kanikradatstanayaṃn haṃsi duṣkṛtaḥ*) When, O Parjanya, roaring and thundering you strike down the evildoers, प्रतीदं विश्वं मोदते यत्किं च पृथिव्यामधि (*pratīdaṃ viśvaṃ modate yatkiṃ ca pṛthivyāmadhi*) all this world rejoices, whatever is upon the earth.
+
+<!-- P3505945 -->
+[Rigveda Samhita 5-83-9]
+
+<!-- P3505946 -->
+O Parjanya, when you roar, drive far away the enemies and do good to the world, the whole world of moving and unmoving beings expresses its joy; thus there is praise of Parjanya and so on.
+
+<!-- P3505947 -->
+पर्जन्याः प्रीणयितारो मेघाः (*parjanyāḥ prīṇayitāro meghāḥ*) Sayana has explained it as clouds that bring satisfaction. While giving the derivation of this word, the author of the Nirukta says,
+
+<!-- P3505948 -->
+पर्जन्यस्तृपेराद्यंतविपरीतस्य तर्पयिता जन्यः (*parjanyastṛperādyantaviparītasya tarpayitā janyaḥ*) Parjanya is from the root trp with its beginning and end reversed; he is the satisfier, the one who is beneficial to people.
+
+<!-- P3505949 -->
+(Ni. 10-10)
+
+<!-- P3505950 -->
+The word is formed by the reversal of the letters of the root तृप् (*tṛp*), which gives the sense of causing satisfaction. The meaning is that he is favourable to human beings and gives them satisfaction.
+
+<!-- P3505951 -->
+तृप् (*tṛp*) plus जन्यः (*janyaḥ*) becomes पृत् (*pṛt*) plus जन्यः (*janyaḥ*) becomes पर्ज् (*parj*) plus जन्यः (*janyaḥ*) becomes पर्जन्यः (*parjanyaḥ*); or:
+
+<!-- P3505952 -->
+परो जेता वा (*paro jetā vā*) either the excellent conqueror (परः (*paraḥ*) plus the root जी (*jī*)), or परो जनयिता वा (*paro janayitā vā*) the excellent producer, or प्रार्जयिता वा रसानां (*prārjayitā vā rasānāṃ*) the giver of water in the form of juices (प्र (*pra*) plus ऋज् (*ṛj*)); in these ways the meaning of the word Parjanya may be stated (Ni. 10-10). Having said so, the author of the Nirukta quotes: वि वृक्षान् हन्त्युत हंति रक्षसो विश्वं बिभाय भुवनं महावधात् (*vi vṛkṣān hantyuta hanti rakṣaso viśvaṃ bibhāya bhuvanaṃ mahāvadhāt*) He strikes the trees and strikes the demons; the whole world fears the great weapon. उतानागा ईषते वृष्ण्यावतो यत्पर्जन्यः स्तनयन् हंति दुष्कृतः (*utānāgā īṣate vṛṣṇyāvato yatparjanyaḥ stanayan hanti duṣkṛtaḥ*) Even the guiltless flee from the rainy one, when Parjanya, thundering, strikes the evildoers.
+
+<!-- P3505953 -->
+(Rigveda Samhita 5-83-2)
+
+<!-- P3505954 -->
+Quoting this verse, he has described the various qualities of Parjanya. The author of the Brihaddevata has described the nature of Parjanya in the Brihaddevata in this way.
+
+<!-- P3505955 -->
+यदिमां प्रार्जयत्येको रसेनांबरजेन गां (*yadimāṃ prārjayatyeko rasenāmbarajena gāṃ*) Because he alone fills this earth with the juice born of the sky, कालेत्रितार्वशश्चर्षी तेन पर्जन्यमाहतुः (*kāletritārvaśaścarṣī tena parjanyamāhatuḥ*) therefore the seers Trita and the son of Urvashi called him Parjanya.
+
+<!-- P3505956 -->
+(Bri. De. 2-37)
+
+<!-- P3505957 -->
+Because he alone fills the earth with water produced from the atmosphere, the sage Atri, son of Urvashi, called and praised this deity as Parjanya.
+
+<!-- P3505958 -->
+तर्पयत्येष यल्लोकान् जन्यो जनहितश्च यत् (*tarpayatyeṣa yallokān janyo janahitaśca yat*) Because he satisfies the worlds and is beneficial to people, परो जेता जनयिता यद्वाग्नेयस्ततो जगौ (*paro jetā janayitā yadvāgneyastato jagau*) or because he is the excellent conqueror, the producer, therefore the son of Agni sang of him.
+
+<!-- P3505959 -->
+(Bri. De. 2-38)
+
+<!-- P3505960 -->
+Because he brings satisfaction to creatures, because he is gracious, because he is the friend of creatures, or because he is an excellent conqueror, or because he is a producer, the son of Agni called this deity Parjanya; thus the various qualities of Parjanya are explained.
+
+<!-- P3505961 -->
+Just as Parjanya produces vitality and joy for the earth, the fires too give vitality and joy to heaven. अग्नयः (*agnayaḥ*) Agnayah: आवहनीयोद्याः स्वे हुते आहुत्या (*āvahanīyodyāḥ sve hute āhutyā*) the Ahavaniya and the others, by the offering made in themselves. दिवं (*divaṃ*) Divam: द्युलोकस्थान् देवान् जिन्वंति (*dyulokasthān devān jinvanti*) the gods who dwell in heaven they gratify, प्रीणयंति (*prīṇayanti*) that is, they satisfy. The purport is that by the offerings made in them, the Ahavaniya and the other fires satisfy the gods who dwell in heaven. The nature of Agni is of many kinds. How Agni, in forms such as जातवेदस् (*jātavedas*), द्रविणोदाः (*draviṇodāḥ*) and वैश्वानर (*vaiśvānara*), pervades the universe and shows his greatness, and how in the various Shrutis these Vaishvanara and other forms of Agni are praised, has been explained in detail earlier, in the eleventh part of the Rigveda Samhita. In the present verse the forms of Agni such as the Garhapatya are indicated. The southern fire, the Garhapatya and the Ahavaniya are the three well-known kinds of sacrificial fire. Describing their nature, the Taittiriya Samhita says,
+
+<!-- P3505962 -->
+यथा वै सम्मृतसोमा एवं सा एते सम्मृतयज्ञा यद्दर्शपूर्णमासौ (*yathā vai sammṛtasomā evaṃ sā ete sammṛtayajñā yaddarśapūrṇamāsau*) Just as the Soma sacrifices are fully prepared, so these two, the new-moon and full-moon sacrifices, are fully prepared sacrifices. कस्य वाह देवा यज्ञमागच्छंति कस्य वा बहूनां यजमानानां (*kasya vāha devā yajñamāgacchanti kasya vā bahūnāṃ yajamānānāṃ*) To whose sacrifice, indeed, do the gods come, or among many sacrificers, to whose? यो वै देवताः पूर्वः परिगृह्णाति स एनाः श्वो भूते (*yo vai devatāḥ pūrvaḥ parigṛhṇāti sa enāḥ śvo bhūte*) He who first takes possession of the deities, he sacrifices to them on the morrow. यजत एतद्वै देवानामायतनं यदाहवनी- योंतराग्नी पशूनां (*yajata etadvai devānāmāyatanaṃ yadāhavanī- yontarāgnī paśūnāṃ*) This indeed is the abode of the gods, the Ahavaniya; the two fires between are for the cattle. गार्हपत्यो मनुष्याणावन्वाहार्यपचनः पितॄणामग्निं गृह्णाति (*gārhapatyo manuṣyāṇāvanvāhāryapacanaḥ pitṝṇāmagniṃ gṛhṇāti*) The Garhapatya is for men, the Anvaharyapachana for the fathers; he takes up the fire. स्व एवायतने देवताः परि गृह्णाति (*sva evāyatane devatāḥ pari gṛhṇāti*) He takes possession of the deities in their own abode.
+
+<!-- P3505963 -->
+(Tai. Sam. 1-6-7)
+
+<!-- P3505964 -->
+Just as there is rivalry in the Soma sacrifices, there is rivalry also in the new-moon and full-moon sacrifices and the like. The gods approach the sacrifice of that sacrificer who performs his sacrifice for the satisfaction of the gods. Among these sacrificial fires, the Ahavaniya fire, which is among the others, is the abode of the gods. The Garhapatya is the abode of men and the Anvaharyapachana the abode of the fathers; having said this, it then states that the Ahavaniya is helpful to him who goes to the world of the gods.
+
+<!-- P3505965 -->
+**NOTE** ब्रह्मवादिनो वदंति किं यज्ञस्य यजमान इति प्रस्तर इति (*brahmavādino vadanti kiṃ yajñasya yajamāna iti prastara iti*) The expounders of Brahman ask: what is the sacrificer of the sacrifice? The reply is: the Prastara. तस्य क्व सुवर्गो लोक इत्याहवनीय इति ब्रूयाद्यत्प्रस्तर माहवनीये प्रहरति यजमानमेव सुवर्गं लोकं गमयति (*tasya kva suvargo loka ityāhavanīya iti brūyādyatprastara māhavanīye praharati yajamānameva suvargaṃ lokaṃ gamayati*) Where is his heavenly world? One should say, in the Ahavaniya; because he throws the Prastara into the Ahavaniya, he causes the sacrificer to go to the heavenly world.
+
+<!-- P3505966 -->
+(Tai. Sam. 2-6-5)
+
+<!-- P3505967 -->
+This sentence states the relation of mutual benefit between the performer of the sacrifice and the sacrifice, and says that the world of the gods is assured for him who worships the Ahavaniya fire and performs the sacrifice; this Ahavaniya fire belongs to the world of the gods and gives satisfaction to the gods.
+
+<!-- P3505968 -->
+आहवनीयं परीत्य वाचं (*āhavanīyaṃ parītya vācaṃ*) Having gone around the Ahavaniya, they should release speech; the sacrifice indeed वा आहवनीयः स्वर्गो लोक आहवनीयो यज्ञेनैव तत्स्वर्गेण लोकेन स्वर्गं लोकं यंति (*vā āhavanīyaḥ svargo loka āhavanīyo yajñenaiva tatsvargeṇa lokena svargaṃ lokaṃ yanti*) is the Ahavaniya; the Ahavaniya is the heavenly world; by the sacrifice itself, by the heavenly world, they go to the heavenly world.
+
+<!-- P3505969 -->
+(Ai. Bra. 5-24)
+
+<!-- P3505970 -->
+While circumambulating the Ahavaniya fire, one must recite: "The Ahavaniya is the sacrifice; the Ahavaniya is heaven; by the sacrifice performed through worship of this Ahavaniya fire, attainment of heaven comes about." This rule is stated in the Aitareya Brahmana.
+
+<!-- P3505971 -->
+एष वै स यज्ञः (*eṣa vai sa yajñaḥ*) This indeed is that sacrifice येन तद्देवा दिवमुपोदक्रामन्नेष आहवनीयोऽथ य इहाहीयत स गार्हपत्यः (*yena taddevā divamupodakrāmanneṣa āhavanīyo 'tha ya ihāhīyata sa gārhapatyaḥ*) by which the gods then ascended to heaven; this is the Ahavaniya, and that which is left behind here is the Garhapatya.
+
+<!-- P3505972 -->
+(Sha. Bra. 1-2-3-22)
+
+<!-- P3505973 -->
+The Ahavaniya is the sacrifice. By this the gods obtained residence in heaven.
+
+<!-- P3505974 -->
+देवयोनिर्वा एष यदाहवनीयः (*devayonirvā eṣa yadāhavanīyaḥ*) This Ahavaniya is indeed the womb of the gods. तस्यैतावमृतपक्षा योवेतावभियोऽग्नी (*tasyaitāvamṛtapakṣā yovetāvabhiyo 'gnī*) These two fires on either side of it are its immortal wings. तद्यदाहवनीये यज्ञं तन्वते देवयोनावेवैतद्देवेभ्यो यज्ञं तन्वत (*tadyadāhavanīye yajñaṃ tanvate devayonāvevaitaddevebhyo yajñaṃ tanvata*) So when they perform the sacrifice in the Ahavaniya, they perform that sacrifice for the gods in the womb of the gods. उप हैनं पुनर्यज्ञो नमति नास्माद्यज्ञो व्यवच्छिद्यते (*upa hainaṃ punaryajño namati nāsmādyajño vyavacchidyate*) The sacrifice comes to him again; the sacrifice is not cut off from him य एवमेतद्वेद यस्यैवं विदुष एतत्कर्म क्रियते (*ya evametadveda yasyaivaṃ viduṣa etatkarma kriyate*) who knows this thus, for whom, knowing thus, this rite is performed.
+
+<!-- P3505975 -->
+(Sha. Bra. 12-9-3-12)
+
+<!-- P3505976 -->
+The Ahavaniya is the womb of the gods. The fires on its left and right are its immortal wings. Those who sacrifice in the Ahavaniya fire do so as if sacrificing in the womb of the gods. He who knows this principle becomes a cause of the satisfaction of the gods.
+
+<!-- P3505977 -->
+In this way the individual nature of the Ahavaniya and the other fires has been stated in the aspect concerning the divinities. Explaining the nature of the Ahavaniya and other fires in the aspect concerning the self, the Chandogya Upanishad describes in detail that all of them reflect the principle of the Supreme Brahman. (Cha. U. 4-10-14)
+
+<!-- P3505978 -->
+In the present verse, in the words दिवः जिन्वंत्यग्नयः (*divaḥ jinvantyagnayaḥ*) the fires satisfy heaven, the quality of Agni as messenger of the gods, which causes the satisfaction of the gods, is praised in many places in the Rigveda Samhita.
+
+<!-- P3505979 -->
+अग्ने यं यज्ञमध्वरं विश्वतः परिभूरसि (*agne yaṃ yajñamadhvaraṃ viśvataḥ paribhūrasi*) O Agni, the sacrifice, the rite without harm, which you encompass on every side, स इद्देवेषु गच्छति (*sa iddeveṣu gacchati*) that alone goes to the gods.
+
+<!-- P3505980 -->
+(Rigveda Samhita 1-1-4)
+
+**Progress note:** Done through PDF page 987
