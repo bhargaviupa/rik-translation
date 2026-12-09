@@ -15150,4 +15150,122 @@ This great root of the world is called time by some, destiny by some, nature by 
 <!-- P3504983 -->
 स्वभावमेके कवयो वदंति कालं तथान्ये परिमुह्यमानाः । (*svabhāvameke kavayo vadanti kālaṃ tathānye parimuhyamānāḥ |*) Some sages speak of nature, and others, bewildered, in the same way of time. देवस्यैष महि मा तु लोके येनेदं भ्राम्यते ब्रह्मचक्रं ॥ (*devasyaiṣa mahi mā tu loke yenedaṃ bhrāmyate brahmacakraṃ ‖*) But this is the greatness of the Lord in the world, by which this wheel of Brahman is made to turn. (Shve. U. 6-1)
 
-**Progress note:** Done through PDF page 855
+<!-- done W0168 (PDF pp. 855-860) -->
+<!-- P3504984 -->
+Some poets call this great root nature, and others call it time. It is not that its nature is thereby fully described. The one who has established all the worlds by his power and who makes even the wheel of Brahman revolve is the Supreme Person, the Lord. It is described that the wheel of Brahman, the cause of the world, also revolves through him alone. What is described in the present passage as the wheel of time must be understood as the primal principle that is described by different names. Whatever sage calls this primal principle by whatever name, no other fitting likeness can be given to this primal cause without comparing it to the wheel of a chariot. Whether it is called the Self, or Brahman, or destiny, its relation to the world of activity has to be compared to the relation of a chariot wheel to its spokes. The method of describing the primal principle by showing that comparison can be seen in almost all the Upanishads. For example, in the Brihadaranyaka Upanishad,
+
+<!-- P3504985 -->
+स वा अयमात्मा सर्वेषां भूतानामधिपतिः सर्वेषां भूतानां राजातद्यथा रथनाभौ च रथनेमौ चाराः सर्वे समर्पिता एवमेवास्मिन्नात्मनि सर्वाणि भूतानि सर्वे देवाः सर्वे लोकाः सर्वे प्राणाः सर्व एवात्मनः समर्पिताः ॥ (*sa vā ayamātmā sarveṣāṃ bhūtānāmadhipatiḥ sarveṣāṃ bhūtānāṃ rājātadyathā rathanābhau ca rathanemau cārāḥ sarve samarpitā evamevāsminnātmani sarvāṇi bhūtāni sarve devāḥ sarve lokāḥ sarve prāṇāḥ sarva evātmanaḥ samarpitāḥ ‖*) This Self is indeed the overlord of all beings, the king of all beings. As all the spokes are fixed in the nave and in the felly of a chariot wheel, so in this Self all beings, all gods, all worlds, all breaths, all selves are fixed. (Bri. U. 2-5-15)
+
+<!-- P3504986 -->
+This Self is the lord of all beings. Just as all the spokes are contained in the nave and the felly of a chariot wheel and have fixed positions, so all beings are contained in this Self and are subject to the rule of this Self. All beings, all gods, all worlds, all breaths, everything, being offered to the control of this Self, are dependent on it; thus a likeness is stated between the Self of the world and the chariot wheel. In the same way, in the Mundaka Upanishad and also in the Prashna Upanishad,
+
+<!-- P3504987 -->
+अरा इव रथनाभौ संहता यत्र नाड्यः स एषोऽंतश्चरते बहुधा जायमानः । (*arā iva rathanābhau saṃhatā yatra nāḍyaḥ sa eṣo 'ntaścarate bahudhā jāyamānaḥ |*) Where the channels are gathered together like spokes in the nave of a chariot wheel, within it this one moves, being born in many ways. (Mu. 2-2-6)
+
+<!-- P3504988 -->
+अरा इव रथनाभौ प्राणे सर्वं प्रतिष्ठितं । (*arā iva rathanābhau prāṇe sarvaṃ pratiṣṭhitaṃ |*) Like spokes in the nave of a chariot wheel, everything is established in the breath. ऋचो (*ṛco*) The Riks, the Yajus verses, सामानि यज्ञः क्षतं ब्रह्म च ॥ (*sāmāni yajñaḥ kṣataṃ brahma ca ‖*) the Samans, the sacrifice, the warrior class and the priestly class. (Prashna. 2-6)
+
+<!-- P3504989 -->
+अरा इव रथनाभौ कला यस्मिन्प्रतिष्ठिताः । (*arā iva rathanābhau kalā yasminpratiṣṭhitāḥ |*) In whom the parts are established like spokes in the nave of a chariot wheel; तं वेद्यं पुरुषं वेद यथा मावू मृत्युः परिव्यथा इति ॥ (*taṃ vedyaṃ puruṣaṃ veda yathā māvū mṛtyuḥ parivyathā iti ‖*) know that Person who is to be known, so that death may not trouble you. (Prashna. 6-6)
+
+<!-- P3504990 -->
+Thus the relation of the individual self to all the limbs of the living being, the relation of breath to the Rik and the other Vedas, and the relation of the Primal Person to all the parts, are compared to the relation of the nave of a chariot to its spokes. Therefore, although in the present verse this great principle is described as the wheel of time, it must be understood that it is the primal principle that is described elsewhere by names such as Brahman and Atman. For that very reason the description in the latter half of this verse also describes its being without beginning and end. In the same way, in the Shvetashvatara Upanishad this one principle is compared to a wheel, and the various parts of the universe, which are its limbs, are compared to the limbs of the wheel.
+
+<!-- P3504991 -->
+तमेकनेमिं त्रिवृतं षोडशांतं शतार्धारं विंशतिप्रत्यराभिः । (*tamekanemiṃ trivṛtaṃ ṣoḍaśāntaṃ śatārdhāraṃ viṃśatipratyarābhiḥ |*) Him, with one felly, threefold, with sixteen ends, with fifty spokes, with twenty counter-spokes; अष्टकैः षड्भिर्विश्वरूपैकपाशं त्रिमार्गभेदं द्विनिमित्तैकमोहं ॥ (*aṣṭakaiḥ ṣaḍbhirviśvarūpaikapāśaṃ trimārgabhedaṃ dvinimittaikamohaṃ ‖*) with six groups of eight, with one bond of all forms, with three different paths, with one delusion of two causes. (Shve. U. 1-4)
+
+<!-- P3504992 -->
+It is described that this one principle, the Self of the universe, has one felly, a threefold nature, sixteen ends, fifty spokes, twenty counter-spokes, six groups of eight members each, one bond that binds the whole universe, three paths, and one delusion with two causes. The threefold nature described here is the qualities called sattva, rajas and tamas; the five organs of knowledge, the five organs of action and the mind, together with the five elements, make the sixteen ends (16).
+
+<!-- P3504993 -->
+एष प्रत्ययसर्गो विपर्ययाशक्तितुष्टिसिद्ध्याख्यः । (*eṣa pratyayasargo viparyayāśaktituṣṭisiddhyākhyaḥ |*) This is the creation of the intellect, called error, incapacity, contentment and perfection; गुणवैषम्यविमर्दात् तस्य च भेदास्तु पंचाशत् ॥ (*guṇavaiṣamyavimardāt tasya ca bhedāstu pañcāśat ‖*) from the conflict of the inequality of the qualities, its varieties are fifty. (Sankhyakarika 46)
+
+<!-- P3504994 -->
+As explained in this verse, the creation of the intellect (pratyaya) means ignorance; incapacity, contentment and perfection, together with their varieties, are of fifty kinds. This is compared to the fifty spokes, शतार्धारं (*śatārdhāraṃ*) having spokes that are half of a hundred (100/2). Giving to these the likeness of the counter-spokes, which are like **NOTE** in the same way the five organs of knowledge, the five organs of action and the ten objects corresponding to them are put together and compared to twenty counter-spokes. As for अष्टकैष्षड्भिः (*aṣṭakaiṣṣaḍbhiḥ*) with six groups of eight, the six groups of eight members are these: 1) the five elements, the mind, the intellect and the ego, these eight together become the first group. In the same way,
+
+<!-- P3504995 -->
+2) the eight constituents of the body 3) the eight powers not of human origin 4) the eight states 5) the eight deities 6) the eight qualities
+
+<!-- P3504996 -->
+The collection of these is described as अष्टकैष्षड्भिः (*aṣṭakaiṣṣaḍbhiḥ*) with six groups of eight. And desire is called the rope of this chariot, and righteousness, unrighteousness and knowledge are called the three paths of the chariot wheel. In this way, comparing the principle of the universe to the wheel of a chariot and the various parts of the universe to the different limbs of the wheel is a common feature in the Vedic texts. Likewise in the present verse also it is described: "पंचारे चक्रे परिवर्तमाने तस्मिन्नातस्थुर्भुवनानि विश्वा (*pañcāre cakre parivartamāne tasminnātasthurbhuvanāni viśvā*) on the five-spoked wheel that revolves, all the worlds stand on it". Although in this universal wheel in the form of time the parts such as vatsara and parivatsara revolve again and again and are subject to old age and death, this root principle alone remains eternal. Therefore its imperishable state is described by नाक्षस्तप्यते (*nākṣastapyate*) its axle is not heated and सनादेव शीर्यते सनाभिः (*sanādeva śīryate sanābhiḥ*) from of old its nave does not wear away. Since it bears the whole weight of the universe, its axle has a heavy load. Even so it does not bend. This universal wheel in the form of time can be compared to Agni, Vayu and Surya described in the Katha Upanishad.
+
+<!-- P3504997 -->
+अग्निर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव । (*agniryathaiko bhuvanaṃ praviṣṭo rūpaṃ rūpaṃ pratirūpo babhūva |*) As the one fire has entered the world and has become corresponding in form to every form, एकस्तथा सर्व भूतांतरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥ (*ekastathā sarva bhūtāntarātmā rūpaṃ rūpaṃ pratirūpo bahiśca ‖*) so the one inner Self of all beings is corresponding in form to every form, and is also outside. सूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुपैर्बाह्यदोषैः । (*sūryo yathā sarvalokasya cakṣurna lipyate cākṣupairbāhyadoṣaiḥ |*) As the sun, the eye of the whole world, is not tainted by the external faults of the eyes, एकस्तथा सर्वभूतांतरात्मा न लिप्यते लोकदुःखेन बाह्यः ॥ (*ekastathā sarvabhūtāntarātmā na lipyate lokaduḥkhena bāhyaḥ ‖*) so the one inner Self of all beings is not tainted by the sorrow of the world, being outside it. (Katha. Upanishad. 5-9-11)
+
+<!-- P3504998 -->
+Just as the one principle spreads in the universe and takes the form of every object, so this principle of time also pervades the universe and takes the measure of each individual thing. But just as the sun, who is the eye of the whole world, is not tainted by the external faults of the eye that looks at him, in the same way this principle of time is not tainted by the faults of the individual world. It is neither perishable nor otherwise; it is eternal and steady.
+
+<!-- P3504999 -->
+यथा लौकिकरथाक्षः भारेण भग्नो भवति अक्षघातेन च नाभिर्विवृता भवति तद्वदत्रापि नासीत्यर्थः ॥ (*yathā laukikarathākṣaḥ bhāreṇa bhagno bhavati akṣaghātena ca nābhirvivṛtā bhavati tadvadatrāpi nāsītyarthaḥ ‖*) As the axle of a worldly chariot is broken by the load, and the nave is split by the blow of the axle, so here it is not so; this is the meaning.
+
+<!-- P3505000 -->
+Just as the axle of a worldly chariot breaks by bearing a load beyond its strength and, from that, its nave becomes damaged, so the axle of this chariot wheel does not break even though it bears the weight of the universe, and its nave does not become damaged; thus Sayana has explained the purport of the latter half.
+
+<!-- P3505001 -->
+सनेमि चक्रमजरं वि वावृत उत्तानायां दश युक्ता वहंति । (*sanemi cakramajaraṃ vi vāvṛta uttānāyāṃ daśa yuktā vahanti |*) The wheel with its felly, ageless, has revolved; ten yoked ones carry it on the outstretched. सूर्यस्य चक्षू रजस्यैत्यावृतं तस्मिन्नार्पिता भुवनानि विश्वा ॥ (*sūryasya cakṣū rajasyaityāvṛtaṃ tasminnārpitā bhuvanāni viśvā ‖*) The eye of the sun goes, enveloped in the atmosphere; on it all the worlds are fixed. (14)
+
+<!-- P3505002 -->
+This universal wheel, which has one uniform outer rim and is imperishable, revolves again and again. In its upper part the five world-protectors beginning with Indra and the men of the five classes, each engaged in his own appointed duty, carry out the work of the world. The disc of the sun, which is the eye of the world, moves through water. In that all-pervading disc the whole world is offered (is established).
+
+<!-- P3505003 -->
+Although the idea of the previous verse is stated in this verse too, its special feature is that it is described that the activity of the world goes on uninterruptedly, subject to the control of this universal wheel. In this context identity is shown between the wheel of time and the disc of the sun. It was explained before that from one point of view the revolution of the sun depends on time, and from another point of view the going and coming of time depends on the sun.
+
+<!-- P3505004 -->
+Here and in the preceding verse, non-difference between the two is indicated, and it is said that the activity of the world-protectors, Indra and others, is also dependent on it. The same idea is stated in the Brihadaranyaka in this way:
+
+<!-- P3505005 -->
+यस्मादर्वाक्संवत्सरोऽहोभिः परिवर्तते । (*yasmādarvāksaṃvatsaro 'hobhiḥ parivartate |*) Below which the year revolves with its days; तद्देवा ज्योतीषां ज्योतिरायुर्होपासतेऽमृतं ॥ (*taddevā jyotīṣāṃ jyotirāyurhopāsate 'mṛtaṃ ‖*) that the gods worship as the light of lights, as life, as immortality.
+
+<!-- P3505006 -->
+(Bri. U. 4-4-16)
+
+<!-- P3505007 -->
+In this sentence the points described in the present verse are stated by "सनेमि चक्रमजरं वि ववृते (*sanemi cakramajaraṃ vi vavṛte*) the wheel with its felly, ageless, has revolved" and "सूर्यस्य चक्षुरेति (*sūryasya cakṣureti*) the eye of the sun goes". Shankaracharya has commented on this sentence in this way.
+
+<!-- P3505008 -->
+संवत्सरः कालतश्च सर्वस्य जनिमतः परिच्छेत्ता यमुपरिच्छिंदन्नर्वागेव वर्त- तेऽहोभिः स्वावयवैरहोरात्रैरित्यर्थः । (*saṃvatsaraḥ kālataśca sarvasya janimataḥ paricchettā yamuparicchindannarvāgeva varta- te 'hobhiḥ svāvayavairahorātrairityarthaḥ |*) The year, as time, is the divider of everything that is born; that which it divides, it revolves only below it with its days, that is, with its own parts, the days and nights; this is the meaning. तज्ज्योतिषां ज्योतिः ॥ (*tajjyotiṣāṃ jyotiḥ ‖*) That is the light of lights.
+
+<!-- P3505009 -->
+On the basis of this root principle, the year and the others carry on the activity of the world, keeping up their revolution, which is in the form of recurrence. Having explained the root principle that is the basis of the world's activity as having a splendour greater than all splendours, he then continues,
+
+<!-- P3505010 -->
+यस्मिन्पंच पंचजना आकाशश्च प्रतिष्ठितः । (*yasminpañca pañcajanā ākāśaśca pratiṣṭhitaḥ |*) In whom the five groups of five beings and space are established, तमेव मन्य आत्मानं विद्वान्ब्रह्मामृतोऽमृतं ॥ (*tameva manya ātmānaṃ vidvānbrahmāmṛto 'mṛtaṃ ‖*) him alone I regard as the Self; knowing, I am Brahman, immortal, the immortal.
+
+<!-- P3505011 -->
+(Bri. U. 4-4-17)
+
+<!-- P3505012 -->
+In this verse the matter stated in the present verse by "उत्तानायां दश युक्ता वहंति (*uttānāyāṃ daśa yuktā vahanti*) ten yoked ones carry it on the outstretched" is conveyed. Shankaracharya, commenting on it, says:
+
+<!-- P3505013 -->
+किंच यस्मिन्ब्रह्मणि (*kiñca yasminbrahmaṇi*) Moreover, in which Brahman (it was stated earlier that this root principle is called by many names such as time, nature and destiny). पंच पंचजना गंधर्वादयः पंचैव संख्याका गंधर्वाः पितरो देवा असुरा रक्षांसि निषादपंचमा वा वर्णा आकाशश्चाव्याकृताख्यो यस्मिन्सूत्रमोतं च प्रोतं च यस्मिन्प्रतिष्ठितः ॥ (*pañca pañcajanā gandharvādayaḥ pañcaiva saṅkhyākā gandharvāḥ pitaro devā asurā rakṣāṃsi niṣādapañcamā vā varṇā ākāśaścāvyākṛtākhyo yasminsūtramotaṃ ca protaṃ ca yasminpratiṣṭhitaḥ ‖*) The five groups of five are the Gandharvas and the others: the five classes, the Gandharvas, fathers, gods, asuras and rakshasas, or the castes with the Nishada as the fifth; and space, called the unmanifest, in which the thread is woven warp and woof, in which it is established.
+
+<!-- P3505014 -->
+On the basis of this root principle, the group of five classes of deities beginning with the Gandharvas and the group of men of the five castes carry on their own activities. In it the whole universe is woven together like warp and woof. Explaining this to Gargi, Yajnavalkya said:
+
+<!-- P3505015 -->
+एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचंद्रमसौ विधृतौ तिष्ठत एतस्य वा अक्षरस्य प्रशासने गार्गि द्यावापृथिव्यौ विधृते तिष्ठत एतस्य वा अक्षरस्य प्रशासने गार्गि निमेषा मुहूर्ता अहोरात्राण्यर्धमासा मासा ऋतवः संवत्सरा इति विधृतास्तिष्ठंत्येतस्य वा अक्षरस्य प्रशासने गार्गि प्राच्योऽन्यानद्यः स्यंदंते श्वेतेभ्यः पर्वतेभ्यः प्रतीच्योऽन्या यां यां च दिशमन्वेतस्य वा अक्षरस्य प्रशासने गार्गि ददतो मनुष्याः प्रशंसंति यजमानं देवा दर्वी पितरोऽन्वायत्ताः ॥ (*etasya vā akṣarasya praśāsane gārgi sūryācandramasau vidhṛtau tiṣṭhata etasya vā akṣarasya praśāsane gārgi dyāvāpṛthivyau vidhṛte tiṣṭhata etasya vā akṣarasya praśāsane gārgi nimeṣā muhūrtā ahorātrāṇyardhamāsā māsā ṛtavaḥ saṃvatsarā iti vidhṛtāstiṣṭhantyetasya vā akṣarasya praśāsane gārgi prācyo 'nyānadyaḥ syandante śvetebhyaḥ parvatebhyaḥ pratīcyo 'nyā yāṃ yāṃ ca diśamanvetasya vā akṣarasya praśāsane gārgi dadato manuṣyāḥ praśaṃsanti yajamānaṃ devā darvī pitaro 'nvāyattāḥ ‖*) By the command of this imperishable one, O Gargi, the sun and the moon stand held apart; by the command of this imperishable one, O Gargi, heaven and earth stand held apart; by the command of this imperishable one, O Gargi, moments, hours, days and nights, half-months, months, seasons and years stand held apart; by the command of this imperishable one, O Gargi, some rivers flow from the white mountains to the east, others to the west, in whatever direction each goes; by the command of this imperishable one, O Gargi, men praise the givers, the gods depend on the sacrificer, and the fathers on the ladle.
+
+<!-- P3505016 -->
+(Bri. U. 3-8-9)
+
+<!-- P3505017 -->
+O Gargi, by the command of this imperishable one (described in the present verse as ageless), the sun and the moon stay in their own fixed places. Heaven and earth do not cross their boundaries. Moments, hours, days and nights, half-months, months, seasons and years appear and disappear within their own limits. By the command of this imperishable one, the streams of rivers and the like flow.
+
+<!-- P3505018 -->
+एतस्मिन्नु खल्वक्षरे गार्ग्याकाश ओतश्च प्रोतश्चेति ॥ (*etasminnu khalvakṣare gārgyākāśa otaśca protaśceti ‖*) In this imperishable one, O Gargi, space is indeed woven warp and woof.
+
+<!-- P3505019 -->
+(Bri. U. 3-8-11)
+
+<!-- P3505020 -->
+In the imperishable one, the whole world, in space and elsewhere, is woven together like warp and woof. Besides this,
+
+<!-- P3505021 -->
+भीषास्माद्वातः पवते । (*bhīṣāsmādvātaḥ pavate |*) From fear of him the wind blows. भीषोदेति सूर्यः । (*bhīṣodeti sūryaḥ |*) From fear the sun rises. भीषास्मादग्निश्चेंद्रश्च । (*bhīṣāsmādagniścendraśca |*) From fear of him Agni and Indra. (Tai. U. 2-8-1)
+
+<!-- P3505022 -->
+Only in obedience to the rule of this great principle do the wind, the sun, fire and Indra carry out their own fixed duties; thus the power of this imperishable one is praised in many Vedic texts, and it is shown that all the activity of the world depends on it.
+
+**Progress note:** Done through PDF page 860
