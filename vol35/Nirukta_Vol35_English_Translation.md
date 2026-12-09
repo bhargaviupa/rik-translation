@@ -12170,4 +12170,144 @@ To support the first of these three meanings Sayana has cited and explained the 
 <!-- P3503999 -->
 (Tai. Sam. 6-2.1-2)
 
-**Progress note:** Done through PDF page 715
+<!-- done W0141 (PDF pp. 715-720) -->
+<!-- P3504000 -->
+This section describes the sacrificial procedure performed in the effort to drive away the Asuras when enmity had arisen even among the gods. The preceding Samhita passages describe the nature of the hospitality received on that occasion by the deities Agni and Soma, who are like the feet of the sacrifice. First, a doubt is raised there. On a rough view it seems that the offering on this occasion is made to Soma alone, and that Agni gets no share of the hospitality. When both are equally worthy of the same kind of worship, the question arises why the hospitality that Soma received was not received by Agni. In answer to it the text says अग्निं मथित्वा प्रहरति तेनैवाग्नय आतिथ्यं (*agniṃ mathitvā praharati tenaivāgnaya ātithyaṃ*) "by churning fire and placing the fire upon it, hospitality is rendered in full to Agni." Moreover, since Agni is all the deities, by churning fire and offering the oblation in the fire, worship is rendered to all the deities as well. The meaning is that this idea is indicated in यज्ञेन यज्ञमयजंत (*yajñena yajñamayajanta*) "with sacrifice they worshipped the sacrifice". Since by churning fire and offering the oblation in the fire the worship of all deities is accomplished, this sacrifice is praised in तानि धर्माणि प्रथमान्यासन् (*tāni dharmāṇi prathamānyāsan*) "those rites were the foremost" as being most excellent and fruit-giving.
+
+<!-- P3504001 -->
+Prathamani: इति मुख्यनामु (*iti mukhyanāmu*) "prathama is a name meaning chief." प्रथमानि प्रकृष्टतमानि (*prathamāni prakṛṣṭatamāni*) "prathamani means the most excellent." The meaning is the most excellent duties, says the author of the Nirukta.
+
+<!-- P3504002 -->
+देवानां माने प्रथमा अतिष्ठन् कृंत्रादेषामुपरा उदायुनः (*devānāṃ māne prathamā atiṣṭhan kṛntrādeṣāmuparā udāyunaḥ*) In the measuring of the gods the first ones stood; of these the later ones rose up from the cutting.
+त्रयस्तपंति पृथिवी मनूषा द्वा बृबूंक वहशः पुरीषं (*trayastapanti pṛthivī manūṣā dvā bṛbūṅka vahaśaḥ purīṣaṃ*) Three of them heat the earth; two carry the mass of dung.
+
+<!-- P3504003 -->
+(Rigveda Samhita 10-22-26)
+
+<!-- P3504004 -->
+For the word prathama there, Sayana has cited the explanation प्रथम इति मुख्यनामु (*prathama iti mukhyanāmu*) "prathama is a name meaning chief," and also प्रथमो भवति (*prathamo bhavati*) "it is first" (Ni. 2-24), and has stated that the same meaning holds in the present Rik as well.
+
+<!-- P3504005 -->
+Secondly, यज्ञेनाग्निना पशुभूतेन यज्ञं यष्टव्यमग्निमयजंत (*yajñenāgninā paśubhūtena yajñaṃ yaṣṭavyamagnimayajanta*) "with sacrifice, with Agni become the animal, they worshipped Agni, the sacrifice that is to be sacrificed to." It says that they worshipped the sacrifice, which is of the form of Agni, with Agni who had become the animal. The explanation of the author of the Nirukta supports this second meaning.
+
+<!-- P3504006 -->
+यज्ञेन यज्ञमयजंत देवाः (*yajñena yajñamayajanta devāḥ*) The gods worshipped the sacrifice with sacrifice. अग्निनाग्निमयजंत देवाः (*agnināgnimayajanta devāḥ*) The gods worshipped Agni with Agni. अग्निः पशुरासी त्तमालभंत तेनायजंत (*agniḥ paśurāsī ttamālabhanta tenāyajanta*) "Agni was the animal; they took hold of him and worshipped with him." इति च ब्राह्मणं (*iti ca brāhmaṇaṃ*) So also says the Brahmana.
+
+<!-- P3504007 -->
+The gods served the sacrifice by sacrificial rites and the like. That is, one way of taking it is that the gods worshipped Agni by churning fire; or it may also be that they brought Agni, who was the animal, offered that animal, and so served the sacrifice. What is the meaning of saying that Agni was of the form of an animal, and what is the authority for it? The author of the Nirukta has cited a passage of the Aitareya Brahmana and stated this meaning. In the Aitareya Brahmana this matter is stated in the passages cited below.
+
+<!-- P3504008 -->
+अग्निं मंथंति सोमो राजन्यागते तद्यथैवादो मनुष्यराज आगतेऽन्यस्मिन् वार्घ त्यैक्षाणं वा वेहतं वाक्षदंत एवमेवास्मा एतत् क्षदंतं यदग्निमंथं त्यग्निर्हि देवानां पशुः (*agniṃ manthanti somo rājanyāgate tadyathaivādo manuṣyarāja āgate 'nyasmin vārgha tyaikṣāṇaṃ vā vehataṃ vākṣadanta evamevāsmā etat kṣadantaṃ yadagnimanthaṃ tyagnirhi devānāṃ paśuḥ*) When King Soma has come they churn Agni. Just as, when a human king or another honoured person has come, they prepare for him an ox or a barren cow, so they prepare this for him when they churn Agni, for Agni is the animal of the gods.
+
+<!-- P3504009 -->
+(Ai. Bra. 1-45)
+
+<!-- P3504010 -->
+When King Soma came as a guest they churned fire. This is natural. Just as human beings, when their king comes to their house as a guest, offer a bull and the like and perform the entertainment of a guest, so the gods also offered the animal in the form of Agni and honoured King Soma. That Agni is the animal of the gods is a well-known matter. The occasion that shows why Agni received the name of sacrificial animal and how it became famous is told in the Shatapatha Brahmana in this way.
+
+<!-- P3504011 -->
+प्रजापतिरग्निरूपाण्यभ्यध्यायतः (*prajāpatiragnirūpāṇyabhyadhyāyataḥ*) Prajapati meditated on the forms of Agni. स योऽयं कुमारो रूपाण्यनुप्रविष्ट आसीत मन्नै च्छत्सोऽग्निरवेदनु वै मा पिता प्रजापतिरिच्छति हंतॆ तदू पमसानि यन्न एष न वेदेति (*sa yo 'yaṃ kumāro rūpāṇyanupraviṣṭa āsīta mannai cchatso 'gniravedanu vai mā pitā prajāpatiricchati hantè tadū pamasāni yanna eṣa na vedeti*) That youth who had entered into the forms sought him; Agni knew it, and thought: "Father Prajapati is seeking me; let me become such that he does not know me."
+
+<!-- P3504012 -->
+(Sha. Bra. 6-2-1-1)
+
+<!-- P3504013 -->
+Prajapati meditated on the forms of Agni. He searched for the youth who had entered into the different forms. Then Agni became aware of this search. He thought: "Prajapati is looking for me alone; I shall become unknown to him."
+
+<!-- P3504014 -->
+स एतान्पंच पशूनपश्यत् (*sa etānpañca paśūnapaśyat*) He saw these five animals. पुरुषमश्वं गामविजाजं यदपश्यत्तस्मादेते पशवः (*puruṣamaśvaṃ gāmavijājaṃ yadapaśyattasmādete paśavaḥ*) A man, a horse, a cow, a sheep and a goat; because he saw them, these are animals. स एतान्पंच पशून्प्राविशत् (*sa etānpañca paśūnprāviśat*) He entered these five animals. एते पंच पशवोऽभवत्तमु वै प्रजापतिरन्वैच्छत् (*ete pañca paśavo 'bhavattamu vai prajāpatiranvaicchat*) He became these five animals, and Prajapati sought him.
+
+<!-- P3504015 -->
+(Sha. Bra. 6-2-1-2)
+
+<!-- P3504016 -->
+Then he saw a man, a horse, a cow, a sheep and a goat. Because Agni saw them (apashyat ... pash), the synonymous name pashu, animal, became established for them.
+
+<!-- P3504017 -->
+स एतान्पंच पशून्प्राविशत् (*sa etānpañca paśūnprāviśat*) He entered these five animals. स एते पंच पशवोऽभवत्तमु वै प्रजापतिरन्वे- वैच्छत् (*sa ete pañca paśavo 'bhavattamu vai prajāpatiranve- vaicchat*) He became these five animals, and Prajapati went on seeking him. (Sha. Bra. 6-2-1-3)
+
+<!-- P3504018 -->
+Agni entered all those five animals. He took on their identity. Even then Prajapati kept on searching for Agni.
+
+<!-- P3504019 -->
+स एतान्पंच पशूनपश्यत् (*sa etānpañca paśūnapaśyat*) He saw these five animals. यदपश्यत्तस्मादेते पशवस्तेष्वेनमपश्यत्तस्माद्वेवैते पशवः (*yadapaśyattasmādete paśavasteṣvenamapaśyattasmādvevaite paśavaḥ*) Because he saw them, these are animals; or because he saw him in them, these are animals. (Sha. Bra. 6-2-1-4)
+
+<!-- P3504020 -->
+Prajapati also saw those five animals. Either because he saw them (pash), or because he saw Agni in them (pash), the name pashu became established for them. Then Prajapati reflected in this way.
+
+<!-- P3504021 -->
+स ऐक्षत (*sa aikṣata*) He reflected. इमे वा अग्निरिमानेवात्मानमभिसंस्करव्नै (*ime vā agnirimānevātmānamabhisaṃskaravnai*) These indeed are Agni; I shall consecrate these into my own self. यथा वा अग्निः समिद्धो दीप्यत एवमेषां चक्षुर्दीप्यते (*yathā vā agniḥ samiddho dīpyata evameṣāṃ cakṣurdīpyate*) As kindled Agni shines, so their eye shines. यथाग्नेर्धूमु उदयत एवमेषामू- ष्कोदयते (*yathāgnerdhūmu udayata evameṣāmū- ṣkodayate*) As smoke rises from Agni, so the breath rises from them. यथाग्निरभ्याहितं दहत्येवं बप्सति (*yathāgnirabhyāhitaṃ dahatyevaṃ bapsati*) As Agni burns what is placed in him, so he devours. यथाग्नेर्भस्म सीदत्येवमेषां पुरुषग्ं सीदतीनो वा अग्निरिमानेवात्मानभिसंस्करवा इति (*yathāgnerbhasma sīdatyevameṣāṃ puruṣagṃ sīdatīno vā agnirimānevātmānabhisaṃskaravā iti*) As the ash of Agni settles down, so their dung settles down; so these are Agni, and I shall consecrate these into my own self. तान्नाना देवताभ्य आलिप्सते वैश्वकर्माणं पुरुषं वारुणमश्वमैंद्रमृषभं त्वाष्ट्रमविमाग्ने- यमजं (*tānnānā devatābhya ālipsate vaiśvakarmāṇaṃ puruṣaṃ vāruṇamaśvamaindramṛṣabhaṃ tvāṣṭramavimāgne- yamajaṃ*) He resolved to offer them separately to various deities: the man to Vishvakarman, the horse to Varuna, the bull to Indra, the sheep to Tvashtri, the goat to Agni.
+
+<!-- P3504022 -->
+(Sha. Bra. 6-2-1-5)
+
+<!-- P3504023 -->
+"These are the Agnis. I shall unite them in my own self. As the kindled Agni shines, so the eyes of these animals shine. As smoke goes up from Agni, so the smoke (breath) goes up from their mouths. As Agni consumes the oblations offered into it, so these animals also swallow everything put into their mouths. As the ash of Agni falls down, so the dung of these animals also falls down. Therefore these are the other forms of Agni. Therefore I shall unite them in myself." Thinking thus, he made up his mind to offer them as oblations to different deities. He assigned the man to Vishvakarman, the horse to Varuna, the bull to Tvashtri, and the goat to Agni. Then he thought again as follows.
+
+<!-- P3504024 -->
+स ऐक्षत (*sa aikṣata*) He reflected. नाना वा इदं देवताभ्य आलिप्सेऽग्नेर्वहग्ं रूपाणि कामये हंतै- नानग्निभ्यः कामायालभा इति तानग्निभ्यः कामायालभत तद्यदग्निभ्य इति बहूनि ह्यग्निरूपाण्यभ्यध्यायदथ यत्कामायेति कामेन ह्यालभत तानाप्रीतांस्तर्यग्नि- कृतानुदीचो नीत्वा समज्ञपयेत् (*nānā vā idaṃ devatābhya ālipse 'gnervahagṃ rūpāṇi kāmaye hantai- nānagnibhyaḥ kāmāyālabhā iti tānagnibhyaḥ kāmāyālabhata tadyadagnibhya iti bahūni hyagnirūpāṇyabhyadhyāyadatha yatkāmāyeti kāmena hyālabhata tānāprītāṃstaryagni- kṛtānudīco nītvā samajñapayet*) I have resolved to offer these separately to various deities, but I desire the many forms of Agni; let me therefore take hold of them for Agnis and for desire. So he took hold of them for the Agnis and for desire; as to "for the Agnis", it is because he had meditated on many forms of Agni, and as to "for desire", it is because he took hold of them with desire. Not yet pleased, he should lead them, made into Agnis, to the north and put them to death.
+
+<!-- P3504025 -->
+(Sha. Bra. 6-2-1-6)
+
+<!-- P3504026 -->
+"I had made up my mind to offer these separately to different deities. But I myself desire the form of Agni. So that this wish may be fulfilled, I shall offer these as oblations for the other forms of Agni." Having resolved thus, he did so. The forms of Agni were many. According to his wish he led them to the northern direction and offered them as oblations.
+
+<!-- P3504027 -->
+त एते सर्वे पशवो यदग्निः (*ta ete sarve paśavo yadagniḥ*) All these animals are what Agni is. तस्मादग्नौ पशवो रमंते पशुभिरेव तत्पशवो रमंते तस्माद्यस्य पशवो भवंति तस्मिन्नग्निराधीयतेऽग्निर्ह्येष यत्पशवस्ततो वै प्रजापतिरग्निरभवत् (*tasmādagnau paśavo ramante paśubhireva tatpaśavo ramante tasmādyasya paśavo bhavanti tasminnagnirādhīyate 'gnirhyeṣa yatpaśavastato vai prajāpatiragnirabhavat*) Therefore animals delight in Agni; the animals delight with animals; therefore Agni is established with him who has animals; for this is Agni, namely the animals; from that Prajapati became Agni.
+
+<!-- P3504028 -->
+(Sha. Bra. 9-2-1-12)
+
+<!-- P3504029 -->
+Since Agni himself is these animals of oblation, all animals delight to be near Agni. One animal plays with another animal. Therefore, Agni is subject to the man who is rich in animals. Since Agni himself was that animal, Prajapati also obtained the form of Agni.
+
+<!-- P3504030 -->
+To the words yajnam ayajanta devah, Sayana has said अग्नेरेव मूर्तिभेदेन देवत्वं च पशुत्वं च द्रष्टव्यं (*agnereva mūrtibhedena devatvaṃ ca paśutvaṃ ca draṣṭavyaṃ*) "the divinity and the animal nature are to be seen as belonging to Agni alone through difference of form." That is, through difference of form, Agni himself has both divinity and animal nature. The word devah may mean the sacrificers, or it may also mean the deities.
+
+<!-- P3504031 -->
+Thirdly, for यज्ञेन यज्ञमयजंत (*yajñena yajñamayajanta*) the meaning given is यज्ञेन ज्ञानादि यज्ञेन यज्ञं विष्णुमयजंत (*yajñena jñānādi yajñena yajñaṃ viṣṇumayajanta*) "with sacrifice, that is, the sacrifice of knowledge and the like, they worshipped Vishnu, the sacrifice." The meaning is that they worshipped Vishnu, who is of the form of sacrifice.
+
+<!-- P3504032 -->
+द्रव्ययज्ञास्तपोयज्ञा योगयज्ञास्तथापरे (*dravyayajñāstapoyajñā yogayajñāstathāpare*) Some perform sacrifices of material things, some sacrifices of austerity, others sacrifices of yoga. स्वाध्यायज्ञानयज्ञाश्च यतयः संशितव्रताः (*svādhyāyajñānayajñāśca yatayaḥ saṃśitavratāḥ*) Others sacrifices of study and of knowledge, ascetics of firm vows.
+
+<!-- P3504033 -->
+(Bhagavadgita 4-28)
+
+<!-- P3504034 -->
+Thus many kinds of sacrifice are mentioned. Among them the sacrifice of knowledge is one: ज्ञानं यज्ञः येषां ते ज्ञानयज्ञाः (*jñānaṃ yajñaḥ yeṣāṃ te jñānayajñāḥ*) "those whose sacrifice is knowledge are the jnanayajnas" (Shankara's commentary). Those whose sacrifice consists of the full knowledge of the meaning of the scriptures are called jnanayajnas.
+
+<!-- P3504035 -->
+सर्वेऽप्येते यज्ञविदो यज्ञक्षपितकल्मषाः (*sarve 'pyete yajñavido yajñakṣapitakalmaṣāḥ*) All these are knowers of sacrifice, whose impurities are destroyed by sacrifice. यज्ञशिष्टामृतभुजो यांति ब्रह्म सनातनं (*yajñaśiṣṭāmṛtabhujo yānti brahma sanātanaṃ*) Eating the nectar that remains from the sacrifice, they go to the eternal Brahman. नायं लोकोऽस्त्ययज्ञस्य कुतोऽन्यः कुरुसत्तम (*nāyaṃ loko 'styayajñasya kuto 'nyaḥ kurusattama*) This world is not for the man without sacrifice; how then another, O best of the Kurus?
+
+<!-- P3504036 -->
+(Bhagavadgita 4-30-31)
+
+<!-- P3504037 -->
+Those who know all kinds of sacrifice destroy their faults by sacrifice itself and obtain the eternal world of Brahman. For the man without sacrifice there is no good place even here; where then is the attainment of the world of Brahman? Thus the greatness of sacrifice is praised.
+
+<!-- P3504038 -->
+एवं बहुविधा यज्ञा वितता ब्रह्मणो मुखे (*evaṃ bahuvidhā yajñā vitatā brahmaṇo mukhe*) Thus many kinds of sacrifice are spread out in the mouth of Brahman. कर्मजान्विद्धि तान्सर्वानेवं ज्ञात्वा विमोक्ष्यसे (*karmajānviddhi tānsarvānevaṃ jñātvā vimokṣyase*) Know them all as born of action; knowing thus, you will be freed.
+
+<!-- P3504039 -->
+(Bhagavadgita 4-32)
+
+<!-- P3504040 -->
+Thus sacrifices of many kinds are spread out from the mouth of Brahman. [Here the word Brahman may mean the supreme Brahman, or it may mean the Veda that sets forth the truth of the supreme Brahman.] All these should be understood as arising from actions of body, speech and mind. For one who knows their nature, liberation is obtained. Although there are varieties in sacrifice, श्रेयान् द्रव्यमयाद्यज्ञात् ज्ञानयज्ञः परंतप (*śreyān dravyamayādyajñāt jñānayajñaḥ parantapa*) the sacrifice of knowledge is better than the sacrifice of material things, O scorcher of foes. सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते (*sarvaṃ karmākhilaṃ pārtha jñāne parisamāpyate*) All action in its entirety, O Partha, culminates in knowledge.
+
+<!-- P3504041 -->
+(Bhagavadgita 4-33)
+
+<!-- P3504042 -->
+The sacrifice of knowledge is better than the sacrifice of material things. All actions find their completion in knowledge. In this way the excellence of the sacrifice of knowledge is praised in many places. When it is said that by such a sacrifice of the nature of knowledge they worshipped the sacrifice, the second word yajna may be taken to mean Vishnu or Prajapati. By passages such as यज्ञो विष्णुः प्रजापतिः (*yajño viṣṇuḥ prajāpatiḥ*) "sacrifice is Vishnu, Prajapati" (Maitra Upanishad 4-16) the identity of sacrifice with Vishnu, and of sacrifice with Prajapati, is stated. Therefore the purport is that the Sadhyas, having worshipped Vishnu with the sacrifice of knowledge, attained the world of Vishnu. The meaning is that in this holy heaven all the Sadhyas and others, who formerly worshipped sacrifice with sacrifice, have obtained their respective places.
+
+<!-- P3504043 -->
+Sadhyah: this word is read among the names of rays (Ni. 2-15). And in explaining this same Rik later, द्युस्थानो देवगण इति नैरुक्ताः (*dyusthāno devagaṇa iti nairuktāḥ*) "a group of gods of the heavenly region, say the Nirukta etymologists," पूर्व देवयुगमित्याख्यानं (*pūrva devayugamityākhyānaṃ*) "an earlier age of the gods, says the legend." According to the view of the author of the Nirukta they are the deities of the heavenly world. Or Yaska has stated that the traditional view is that they are the first among the gods (Ni. 12-41). The nature of the Sadhyas is described in one way in one place and in another way elsewhere. For example, the Aitareya Brahmana, explaining this same portion, says:
+
+<!-- P3504044 -->
+छंदांसि वै साध्या देवास्तेऽग्रेऽग्निनाग्निमयजंत ते स्वर्गं लोकमायन् (*chandāṃsi vai sādhyā devāste 'gre 'gnināgnimayajanta te svargaṃ lokamāyan*) The Sadhya gods are the metres; in the beginning they worshipped Agni with Agni and went to the heavenly world. आदित्याश्चैवेहासन्नंगिरसश्च तेऽग्रेऽग्निनाग्निमयजंत ते स्वर्गं लोकमायन् (*ādityāścaivehāsannaṅgirasaśca te 'gre 'gnināgnimayajanta te svargaṃ lokamāyan*) The Adityas and the Angirases were here also; in the beginning they worshipped Agni with Agni and went to the heavenly world.
+
+<!-- P3504045 -->
+(Ai. Bra. 1-16)
+
+**Progress note:** Done through PDF page 720
