@@ -27,6 +27,7 @@
 - 2026-11-29: tools/rv/notes_numbers_apply.py: 23 number NOTE rows decided by reading the supplied Kannada; 1 English numbers corrected to the Kannada:
   - the above Ṛk 2-33-2 → the above Ṛk 2-34-2 (Kannada ಮೇಲಿನ ಋ. ಸಂ. ೨-೩೪-೨ ನೇ ಋಕ್ಕಿನಲ್ಲಿ (2-34-2), also in the page head ಭಾಷ್ಯ. ಋ. ಸಂ. ೨-೩೪-೨)
 
+- 2026-12-03: U+FFFD repaired, user-authorised: Ṛk 7-63-3, anumadyamānaḥ: English file Saṃhitā block `मा॑न[U+FFFD]ः` → `मा॑नः`; Kannada_Text.md and html/rig_22.md (also the working copies rig_22_marked.md, rig_22_review.md, retranscribed/pdf470.md) `ಮಾನ[U+FFFD]ಃ` → `ಮಾನಃ`. Basis: review/kannada_verse_corrections.tsv row 7.63.3 and the reference Saṃhitā (refs/mandala), which read अनुम॒द्यमा॑नः. The rows of verse_misreadings_settled.tsv and kannada_verse_corrections.tsv keep the as-supplied form on purpose (they record it).
 - 2026-12-02: English review PDF vol22_full_Eng.pdf built (build {'vol10_kan': 2, 'vol11_kan': 2, 'vol12_eng': 7, 'vol12_kan', 1111 pages) with the shared print step (publish/printfix.py widened Dec 2 2026: Ṛk titles, printed English not printed, Word Meaning lists for the volbook/B markup). STATUS.md says 'Done through printed p. 600 (final)' although the progress line is not marked final in the md (prep report: completeness unclear; read vol22/STATUS.md). Clean-up dry run: nothing to remove. NOTE 52, GLOSS 4 print.
 
 - 2026-12-05 — tools/rv/normalize_opening.py: 5 lines of the head of the text taken out (invocation repeated by the print step's opening, Sanskrit aṣṭaka/adhyāya lines); list in review/opening_removed.tsv.

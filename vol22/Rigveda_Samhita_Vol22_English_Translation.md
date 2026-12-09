@@ -9753,7 +9753,7 @@ May riches worthy of laudation come, Savitri to us : riches that are in the best
 
 In this Ṛk there are praises of Savitṛ, of Indra, and of a deity called Parvata, said to be Indra's friend.
 
-## Sūkta 38 (Maṇḍala 2)
+## Sūkta 38 (Maṇḍala 7)
 
 ##### ॥ सायणभाष्यम् ॥ (Sāyaṇa-bhāṣya)
 
@@ -19077,7 +19077,7 @@ The animator of men arises, the great rain-shedding banner of Surya rolling on t
 
 ##### ॥ संहितापाठः ॥ (Saṃhitā-pāṭha)
 
-> वि॒भ्राज॑मान उ॒षसा॑मु॒पस्था॑द्रे॒भैरुदे॑त्यनुम॒द्यमा॑न�ः ।  
+> वि॒भ्राज॑मान उ॒षसा॑मु॒पस्था॑द्रे॒भैरुदे॑त्यनुम॒द्यमा॑नः ।  
 > ए॒ष मे॑ दे॒वः स॑वि॒ता च॑च्छंद॒ यः स॑मा॒नं न प्र॑मि॒नाति॒ धाम॑ ‖
 
 ##### ॥ पदपाठः ॥ (Pada-pāṭha)

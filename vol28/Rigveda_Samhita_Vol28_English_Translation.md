@@ -21821,7 +21821,7 @@ Sāyaṇa explains: the sacrificers, men bearing oblations, praise Agni, who is 
 - मनुष्यासः (*manuṣyāsaḥ*)—the sacrificers
 - दूत्याय (*dūtyāya*)—to perform the office of messenger of the gods
 - ईळते (*īḷate*)—praise
-- *�vahiṣṭhaiḥ*—fit to draw the chariot
+- वहिष्ठैः (*vahiṣṭhaiḥ*)—fit to draw the chariot
 - अश्वैः (*aśvaiḥ*)—with horses
 - सुवृता (*suvṛtā*)—of excellent movement
 - रथेन (*rathena*)—with the chariot
