@@ -16239,4 +16239,101 @@ He is the lord of all the worlds that are below this (the one related to the sel
 <!-- P3505342 -->
 अथ य एतदेवं विद्वान्साम गायत्युभौ स गायति सोऽमस्यैव स एष यो चामु ष्मात्परांचो लोकास्तांश्चाप्नोति देवकामांश्च (*atha ya etadevaṃ vidvānsāma gāyatyubhau sa gāyati so 'masyaiva sa eṣa yo cāmu ṣmātparāñco lokāstāṃścāpnoti devakāmāṃśca*) now he who, knowing this, sings the Sama sings both; by Ama alone he, who is this, obtains the worlds that are beyond that, and the desires of the gods.
 
-**Progress note:** Done through PDF page 908
+<!-- done W0180 (PDF pp. 908-913) -->
+<!-- P3505343 -->
+कं ते काममागायानीत्येष ह्येव कामागानस्येष्टे य एवं विद्वान्साम गायति साम गायति (*kaṃ te kāmamāgāyānītyeṣa hyeva kāmāgānasyeṣṭe ya evaṃ vidvānsāma gāyati sāma gāyati*) "What desire of yours shall I sing for?" for he alone is lord of the singing of desires who, knowing this, sings the Sama, sings the Sama.
+
+<!-- P3505344 -->
+(Chha. U. 4-2-2 to 9)
+
+<!-- P3505345 -->
+57 **NOTE** By this singing of the Sama all desires common to gods and men are obtained. Therefore one who is an Udgatri may say, "By this singing of the Sama, which of your wishes shall I make accomplished?" For he who performs this holy singing of the Sama becomes lord of all kinds of desires, both of this world and of the other, and is able to procure them.
+
+<!-- P3505346 -->
+स य एतदेवं विद्वान्साधु सामेत्युपास्तेऽभ्याशो ह यदेवं साधवो धर्मा आ च गच्छेयुरुप ज नमेयुः (*sa ya etadevaṃ vidvānsādhu sāmetyupāste 'bhyāśo ha yadevaṃ sādhavo dharmā ā ca gaccheyurupa ja nameyuḥ*) he who, knowing this, worships the Sama as good: good qualities quickly come to him and approach and serve him.
+
+<!-- P3505347 -->
+(Chha. U. 2-1-4)
+
+<!-- P3505348 -->
+The great soul who knows this truth understands the Sama itself as good and worships it. Good qualities always come to him as protectors, and for the protection of his self they remain with him and serve him; thus the power of the Sama is described in many ways. Besides this, there are descriptions of the divisions of this Sama, as in पंडविधं सामोपासीत (*paṇḍavidhaṃ sāmopāsīta*) one should worship the Sama as fivefold, and praise of its greatness in many forms; it is praised in many ways as the direct means to the welfare of the self. Since the explanation of it would become extremely lengthy, those passages of praise cannot be quoted here; its praise can be learned in the Chandogya and other works.
+
+<!-- P3505349 -->
+In the Rik under discussion, what Sayana explained, namely उक्तरक्षणेन मंत्रेण साम गायत्ररथंतरसंज्ञकं नाम प्रतिमिमिशे (*uktarakṣaṇena mantreṇa sāma gāyatrarathantarasañjñakaṃ nāma pratimimiśe*) by the mantra of the stated protection he composes the Sama called Gayatra Rathantara, has been told above.
+
+<!-- P3505350 -->
+त्रैष्टुभेन वाकं (*traiṣṭubhena vākaṃ*) with the Trishtubh, the vaka: it may be said that the gross meaning is that he composed the vaka with the Trishtubh metre. Here the word vaka may be understood as groups of sentences in the form of dvrichas and trichas, or it may be understood as वाकं सूक्तं वितावद्भिस्त्रिष्टुब्भिः उपनिबद्धमिदं सूक्तं (*vākaṃ sūktaṃ vitāvadbhistriṣṭubbhiḥ upanibaddhamidaṃ sūktaṃ*) vaka is a hymn; this hymn is bound together with as many Trishtubhs, that is, a hymn composed of Trishtubh and the other metres; so he explains. But when other metres also exist, he imagines the question for what reason only the Trishtubh is mentioned, and has given this answer: अनादेशे सर्वत्र त्रिष्टुभो ग्रहणात् प्राचुर्याभिप्रायेण इदमुक्तं (*anādeśe sarvatra triṣṭubho grahaṇāt prācuryābhiprāyeṇa idamuktaṃ*) since the Trishtubh is taken everywhere where nothing else is specified, this is said with the intention of its abundance. Sayana explains that since in the whole Rik Samhita the hymns composed in the Trishtubh metre are by far the most numerous, this one metre is made the chief and so spoken of.
+
+<!-- P3505351 -->
+Not only this, the greatness of the Trishtubh is very high. Its explanation is given in the Nirukta in this way.
+
+<!-- P3505352 -->
+त्रिष्टुक् स्तोभत्युत्तरपदा (*triṣṭuk stobhatyuttarapadā*) Trishtubh: the latter member is from stobhati (praises); का तु त्रिषा स्यात् (*kā tu triṣā syāt*) but what would the first member tri be? तीर्णतमं छंदः (*tīrṇatamaṃ chandaḥ*) the most swift metre; त्रिवृद्वज्रस्तस्य स्तोभतीति वा (*trivṛdvajrastasya stobhatīti vā*) or the threefold thunderbolt praises it; यत्त्रिरस्तोभत्ते त्रिष्टुभस्त्रिष्टुप्त्वमिति विज्ञायते (*yattrirastobhatte triṣṭubhastriṣṭuptvamiti vijñāyate*) because it praises three times, hence the Trishtubh-ness of the Trishtubh, so it is understood.
+
+<!-- P3505353 -->
+(Ni. 7-16)
+
+<!-- P3505354 -->
+It is formed from the root stubh, which has the sense of praising. But what is the meaning of the first member, the word tri? It means the most swift, that is, this is the most vehement metre. Or this name may have become established either because it praises the thunderbolt of threefold nature or because it praises three times. The form and power of the Trishtubh, that it not only praises the thunderbolt weapon but is itself of the nature of the thunderbolt, is praised in the Shatapatha Brahmana in this way.
+
+<!-- P3505355 -->
+एकादशाक्षरा त्रिष्टुब्वज्रस्त्रि ष्टुभ्भीर्यं त्रिष्टुब्वज्रेणैवैतद्वीर्येण यजमानः पुरस्ताद्यज्ञ मुखाद्रक्षाग्ंसि तिष्ठन् अपहंति (*ekādaśākṣarā triṣṭubvajrastri ṣṭubhbhīryaṃ triṣṭubvajreṇaivaitadvīryeṇa yajamānaḥ purastādyajña mukhādrakṣāgṃsi tiṣṭhan apahanti*) the Trishtubh has eleven syllables; the Trishtubh is the thunderbolt, the Trishtubh is vigour; with this thunderbolt of the Trishtubh, with this vigour, the sacrificer, standing before the mouth of the sacrifice, drives away the demons. (Sha. Bra. 10-2-3-2)
+
+<!-- P3505356 -->
+The Trishtubh, which has eleven syllables, is the thunderbolt; it is vigour. By this excellent power the sacrificer becomes able to drive away all the asuras and others from the mouth of the sacrifice. Therefore the mantra in the Trishtubh form is full of vigour. Describing this same thing in the Aitareya Brahmana also,
+
+<!-- P3505357 -->
+तदेकादशर्चं भवत्येकादशाक्षरा वैत्रिष्टुप्त्रैष्टुभो वै राजन्य ओजॊ वा इंद्रियं वीर्यं (*tadekādaśarcaṃ bhavatyekādaśākṣarā vaitriṣṭuptraiṣṭubho vai rājanya ojò vā indriyaṃ vīryaṃ*) that has eleven verses; the Trishtubh has eleven syllables; the warrior is of the Trishtubh; the Trishtubh is vigour, power and strength, and so on. (Ai. Bra. 8-2)
+
+<!-- P3505358 -->
+The Trishtubh of eleven verses has eleven syllables. It is of the nature of the warrior. It includes vigour, power and strength and is of the warrior kind. In such words the Trishtubh is praised. Therefore it is explained in the Rik under discussion that they compose the vaka with this metre, which is full of vigour.
+
+<!-- P3505359 -->
+वातेन वाकं (*vātena vākaṃ*) with the vaka, the vaka: वर्गमनुवाकं पा मिमीते (*vargamanuvākaṃ pā mimīte*) he measures out a varga or an anuvaka, **NOTE** that is, they compose either a varga or an anuvaka. Showing the epithet of this, द्विपदा चतुष्पदा (*dvipadā catuṣpadā*) two-footed, four-footed: पादद्वयबद्ध विराचादिच्छंदो निबद्धमंत्ररूपेण (*pādadvayabaddha virācādicchando nibaddhamantrarūpeṇa*) in the form of a mantra composed in the Virat and other metres bound in two feet; पादचतुष्टयोपेतेन अनुष्टुबादिमंत्ररूपेणेति (*pādacatuṣṭayopetena anuṣṭubādimantrarūpeṇeti*) or in the form of a mantra in the Anushtubh and others furnished with four feet; इयतीभिर्द्विपदाभिर्वर्गः (*iyatībhirdvipadābhirvargaḥ*) a varga is made of so many two-footed verses; इयतीभिश्चतुष्पदाभिरुपेतोवर्ग ः (*iyatībhiścatuṣpadābhirupetovarga ḥ*) a varga is furnished with so many four-footed verses.
+
+<!-- P3505360 -->
+In the metre called dvipada Virat there are only two feet and only a half Rik. It may be understood as a varga made of such mantras or as a varga made of the Anushtubh and others. सूक्तपक्षे एतावद्भिः सूक्तैः अयमनुवाक इति (*sūktapakṣe etāvadbhiḥ sūktaiḥ ayamanuvāka iti*) in the view of hymns, this anuvaka consists of so many hymns; thus: in the view of hymns the meaning is an anuvaka with so many hymns. In this way the reckoning of this vaka is stated. Since there is room here for both kinds of reckoning, by varga or by hymn, it would not be wrong to quote here these divisions as stated in the Anukramani of Shaunaka. According to the view of Shaunaka, in the Shakala recension of the Rigveda there are 10 mandalas and 64 adhyayas. Of these, first the divisions of the mandalas and their numbers are as follows.
+
+<!-- P3505361 -->
+In the 1st mandala there are 24 anuvakas and 191 suktas. In the 2nd, 4 anuvakas and 43 suktas. In the 3rd, 5 anuvakas and 62 suktas. In the 4th, 5 anuvakas and 58 suktas. In the 5th, 6 anuvakas and 87 suktas. In the 6th, 6 anuvakas and 75 suktas. In the 7th, 6 anuvakas and 104 suktas. In the 8th, 10 anuvakas and 92 suktas (11 Valakhilya suktas). In the 9th, 7 anuvakas and 114 suktas. In the 10th, 12 anuvakas and 191 suktas. In all, in the 10 mandalas there are 85 anuvakas and 1017 + 11 = 1028 suktas (according to the Bashkala recension 1035 suktas). The divisions in the form of vargas are as follows. 1 mantras, 4 vargas, 1 total mantras, 1; 2 mantras, 2 vargas, 4 total; 3 mantras, 97 vargas, 291 total; 4 mantras, 174 vargas, 696 total; 5 mantras, 1207 vargas, 6035 total; 6 mantras, 3486 vargas, 2076 total; 7 mantras, 119 vargas, 833 total; 8 mantras, 59 vargas, 462 total; 9 mantras, 1 varga, 9 total. **NOTE** In all, in the 64 adhyayas there are 2006 vargas and 10417 mantras. According to the reckoning of the Charanavyuha there are in all 2042 vargas and 10622 mantras. But on what sound authority this difference rests cannot be said. These divisions are described in the Rik under discussion by the words वाकेन वाकं द्विपदा चतुष्पदा (*vākena vākaṃ dvipadā catuṣpadā*) with the vaka the vaka, two-footed and four-footed.
+
+<!-- P3505362 -->
+अक्षरेण मिमते (*akṣareṇa mimate*) they measure out with the syllable, the seven voices: वागधिष्ठितानि सप्तच्छंदांसि निर्माणं कुर्वंति (*vāgadhiṣṭhitāni saptacchandāṃsi nirmāṇaṃ kurvanti*) by the syllable alone, the seven metres, which rest in speech, make the composition. The meaning is that from the syllable alone they compose the seven metres, the Gayatri and the rest. अष्टाक्षरा गायत्री (*aṣṭākṣarā gāyatrī*) the Gayatri has eight syllables; the Trishtup has eleven syllables; द्वादशाक्षरा जगती (*dvādaśākṣarā jagatī*) the Jagati has twelve syllables. The Gayatri has eight syllables, the Trishtup eleven, the Jagati twelve. All these are to be understood as for each foot. The order of creation of these metres and the benefit obtained from them are stated in the Aitareya Brahmana in this way.
+
+<!-- P3505363 -->
+देवनिशः कॆल्पयितव्या इत्याहुश्छंदश्छंदसि प्रतिष्ठाप्यमिति (*devaniśaḥ kèlpayitavyā ityāhuśchandaśchandasi pratiṣṭhāpyamiti*) they say the divine ones are to be fashioned, metre is to be established in metre; शोंसावोमित्या– ह्वयते प्रातःसवने त्र्यक्षरेण (*śoṃsāvomityā– hvayate prātaḥsavane tryakṣareṇa*) at the morning pressing he calls with the three-syllabled "Shomsavom"; शंसानो दैवोमित्यध्वर्युः प्रतिगृह्णाति पंचाक्षरेण (*śaṃsāno daivomityadhvaryuḥ pratigṛhṇāti pañcākṣareṇa*) the Adhvaryu answers with the five-syllabled "Shamsamo daivom"; तदष्टाक्षरं संपद्यतेऽष्टाक्षरा वै गायत्री गायत्रीमेव तत्प्र– रस्तात्प्रातःसवनेऽटीक्ल्पतां (*tadaṣṭākṣaraṃ sampadyate 'ṣṭākṣarā vai gāyatrī gāyatrīmeva tatpra– rastātprātaḥsavane 'ṭīklpatāṃ*) that makes eight syllables; the Gayatri has eight syllables; thus he fashions the Gayatri at the front at the morning pressing. (Ai. Bra. 3-12)
+
+<!-- P3505364 -->
+As described in the previous Rik, in order to fashion the place of the Gayatra, that is, of Agni in the form of the Gayatra, the Gayatri mantra, which is dear to Agni, must be composed. That is the rite to be performed at the time of the morning pressing. It takes the form of the call and the response. At this time the Hotri says शोंसावों (*śoṃsāvoṃ*) (let us two praise). This has three syllables. In answer the Adhvaryu says the five-syllabled mantra in the form of a reply, शंसामो दैवों (*śaṃsāmo daivoṃ*) (you recite the praise, we rejoice). The two together make eight syllables. This accords with the rule अष्टाक्षरावै गायत्री (*aṣṭākṣarāvai gāyatrī*) the Gayatri has eight syllables. In the same way the rite to be performed with the Trishtup at the time of the midday pressing is also stated.
+
+<!-- P3505365 -->
+अध्वर्यो शोंसावो मित्याह्वयते मध्यं दिने (*adhvaryo śoṃsāvo mityāhvayate madhyaṃ dine*) at midday he calls "Adhvaryo shomsavom" with six syllables; शंसामोदैवो– मित्यध्वर्युः प्रतिगृह्णाति पंचाक्षरेण (*śaṃsāmodaivo– mityadhvaryuḥ pratigṛhṇāti pañcākṣareṇa*) the Adhvaryu answers "Shamsamo daivom" with five syllables; तदेकादशाक्षरं संपद्यत एकादशा– क्षरा वै त्रिष्टुप् त्रिष्टुभमेव तत्परस्तान्मध्यॆदिनेऽटीक्ल्पतां (*tadekādaśākṣaraṃ sampadyata ekādaśā– kṣarā vai triṣṭup triṣṭubhameva tatparastānmadhyèdine 'ṭīklpatāṃ*) that makes eleven syllables; the Trishtup has eleven syllables; thus he fashions the Trishtubh beyond at midday. (Ai. Bra. 3-12)
+
+<!-- P3505366 -->
+In answer to the recitation of the Hotri, which has the syllables अध्वर्यो शोंसावों (*adhvaryo śoṃsāvoṃ*), the Adhvaryu says the five-syllabled reply शंसामो तैवों (*śaṃsāmo taivoṃ*). The two together became eleven syllables in the form of the Trishtup. In the same way at the third pressing, when to the Hotri's recitation अध्वर्यो शोशॊंसावों (*adhvaryo śośòṃsāvoṃ*) the Adhvaryu says the reply शंसामो दैवों (*śaṃsāmo daivoṃ*), there are in all twelve syllables. This became the foot of the Jagati, which has twelve syllables. This is what is described in the previous Rik in the words यद्गायत्रे अधिगायत्रमाहितं त्रैष्टुभं निरक्षत (*yadgāyatre adhigāyatramāhitaṃ traiṣṭubhaṃ nirakṣata*) and so on. The intention is that immortality is attained by those who know this establishment of the metres.
+
+<!-- P3505367 -->
+In the explanation of the Rik under discussion Sayana has stated only the varieties of the three metres, the Gayatri and the others, and has given only the number for one foot in those three metres. The separate numbers of syllables of all the metres and their greatness are given in the Taittiriya Samhita,
+
+<!-- P3505368 -->
+चतुर्विग्ंशतिमनुब्रूयाद्ब्रह्मवर्चसकामस्य चतुर्विग्ंशत्यक्षरा (*caturvigṃśatimanubrūyādbrahmavarcasakāmasya caturvigṃśatyakṣarā*) one should recite twenty-four for one desiring Brahmanical splendour: has twenty-four syllables, the Gayatri; त्रिग्ंशतमनुब्रूयादन्नकामस्य त्रिग्ंशदक्षता विराट् (*trigṃśatamanubrūyādannakāmasya trigṃśadakṣatā virāṭ*) one should recite thirty for one desiring food: the Virat has thirty syllables; द्वात्रिग्ंशतमनुब्रूयात्प्रतिष्ठाकामस्य द्वात्रिग्ंशदक्षरानुष्टुप् (*dvātrigṃśatamanubrūyātpratiṣṭhākāmasya dvātrigṃśadakṣarānuṣṭup*) one should recite thirty-two for one desiring a foundation: the Anushtup has thirty-two syllables.
+
+<!-- P3505369 -->
+षट्त्रिग्ंशतमनुब्रूयात्पशुकामस्य षट्त्रिग्ंशदक्षरा बृहती (*ṣaṭtrigṃśatamanubrūyātpaśukāmasya ṣaṭtrigṃśadakṣarā bṛhatī*) one should recite thirty-six for one desiring cattle: the Brihati has thirty-six syllables; चतुश्चत्वारिग्ंशशमनुब्रूयादिंद्रियकामस्य चतुश्चत्वारिग्ंशदक्षरा त्रिष्टुक् (*catuścatvārigṃśaśamanubrūyādindriyakāmasya catuścatvārigṃśadakṣarā triṣṭuk*) one should recite forty-four for one desiring power: the Trishtuk has forty-four syllables; अष्टाचत्वारिग्ंशतमनुब्रूयात्पशुकामास्याष्टाचत्वारिग्ंशदक्षरा जगती (*aṣṭācatvārigṃśatamanubrūyātpaśukāmāsyāṣṭācatvārigṃśadakṣarā jagatī*) one should recite forty-eight for one desiring cattle: the Jagati has forty-eight syllables; सर्वाणि छंदाग्ंस्यनुब्रूयाद्बहुयाजिनस्सर्वाणि वा एतस्य छंदाग्ंस्यवरुद्धानि यो बहुयाज्यपरिमितमनु ब्रूयादपरिमितस्यावरुद्ध्यै (*sarvāṇi chandāgṃsyanubrūyādbahuyājinassarvāṇi vā etasya chandāgṃsyavaruddhāni yo bahuyājyaparimitamanu brūyādaparimitasyāvaruddhyai*) one should recite all the metres for one who performs many sacrifices, for all metres are won by him who performs many sacrifices; one should recite without measure, for the winning of the immeasurable.
+
+<!-- P3505370 -->
+Tai. Sam. 2-510-3, 4 **NOTE**
+
+<!-- P3505371 -->
+It is stated in sentences of this kind. The syllables of the Gayatri 24; of the Anushtup 32; of the Brihati 36; of the Trishtup 44; of the Jagati 48.
+
+<!-- P3505372 -->
+Thus the numbers of their syllables are given, and it is stated that the Gayatri is the means to Brahmanical splendour, the Anushtup to foundation, the Brihati and the Jagati to the gain of cattle, and the Trishtup to the strength of the senses. In this the two metres Ushnik and Pankti are not included. The Ushnik has 28 syllables and the Pankti 40. Besides these seven chief metres, their varieties also have the names Ati Jagati (52), Shakvari (56), Ati Shakvari (60), Ashti (64), Atyashti (68), Dhriti (72) and Atidhriti (76); and there are also mixed metres such as the dvipada Virat. (Their explanation is given in detail in the 1st part of the Rigveda Samhita.)
+
+<!-- P3505373 -->
+ततः पदनां छंदानां छंदसां अक्षरं मूलमिति (*tataḥ padanāṃ chandānāṃ chandasāṃ akṣaraṃ mūlamiti*) therefore the syllable is the root of the feet and of the metres; तथा ऋग्वर्गसूक्तानुवाकादीनां च अक्षरं मूलमित्यक्षरप्रशंसा (*tathā ṛgvargasūktānuvākādīnāṃ ca akṣaraṃ mūlamityakṣarapraśaṃsā*) and likewise the syllable is the root of the Riks, vargas, hymns, anuvakas and the rest; thus is the praise of the syllable. Sayana has explained that there is praise of the syllable, that the syllable is the root of the metres, of the feet that are their parts, and of the Rik, varga, sukta and anuvaka, all of them.
+
+<!-- P3505374 -->
+जगता सिंधुं दिव्यस्तभायद्र्रथंतरे सूर्यं पर्यपश्यत् (*jagatā sindhuṃ divyastabhāyadrrathantare sūryaṃ paryapaśyat*) with the Jagat he held the river in heaven; in the Rathantara he beheld the sun; गायत्रस्य समिधस्तिस्र आहुस्ततो मह्ना प्र रिरिचे महित्वा (*gāyatrasya samidhastisra āhustato mahnā pra ririce mahitvā*) they say the Gayatra has three kindling-sticks; therefore it surpassed in greatness and splendour. (25)
+
+**Progress note:** Done through PDF page 913
