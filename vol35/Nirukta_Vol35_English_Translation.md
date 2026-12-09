@@ -16748,4 +16748,92 @@ The author of the Nirukta has shown two kinds of meaning for this Rik. The first
 <!-- P3505510 -->
 बहुप्रजाः कृच्छ्रमापद्यते इति परिव्राजकाः (*bahuprajāḥ kṛcchramāpadyate iti parivrājakāḥ*) one with many offspring falls into hardship, say the wandering ascetics; वर्षकॆर्मेति नैरुक्ताः (*varṣakèrmeti nairuktāḥ*) it is the work of the rain, say the etymologists. (Ni. 2-8)
 
-**Progress note:** Done through PDF page 931
+<!-- done W0185 (PDF pp. 931-935) -->
+<!-- P3505511 -->
+Yaska first says that the wandering ascetics, who know the spiritual truth, understand it in one way, namely that one with many offspring (or many births) suffers hardship of many kinds, and that the etymologists understand it in another way, namely that the chief purport of this Rik is to explain the truth of rain; afterwards he states his own explanation thus.
+
+<!-- P3505512 -->
+य ईं चकारेति कॆरोति किरती संदिग्धो वर्षकॆर्मणा (*ya īṃ cakāreti kèroti kiratī sandigdho varṣakèrmaṇā*) he who did this: it means he makes, or he scatters; it is doubtful, but connected with the work of rain; न सो अस्यवेद (*na so asyaveda*) he does not know it; मध्यमः स एवास्य वेद मध्यमो यो ददर्शादित्योऽपहितं (*madhyamaḥ sa evāsya veda madhyamo yo dadarśādityo 'pahitaṃ*) it is the middle one who knows it, the middle one who saw it hidden by the Aditya; समातुर्योनौ (*samāturyonau*) in the womb of the mother, मातांतरिक्षं निर्मीयंतेऽस्मिन् भूतानि (*mātāntarikṣaṃ nirmīyante 'smin bhūtāni*) the mother is the middle region, for in it beings are measured out; योनिरंतरिक्षं महानवयुवः परिवीतो वायुना (*yonirantarikṣaṃ mahānavayuvaḥ parivīto vāyunā*) the womb is the middle region, great, ever-young, enveloped by the wind; अयमपीतरो योनिरेतस्मादेव (*ayamapītaro yoniretasmādeva*) this other womb too is from the same reason, परियुतो भवति (*pariyuto bhavati*) it is enveloped; बहुप्रजा भूमिमापद्यते वर्षकॆर्मणा (*bahuprajā bhūmimāpadyate varṣakèrmaṇā*) one with many offspring comes to the earth by the work of rain. (Ni. 2-8)
+
+<!-- P3505513 -->
+Here the word चकार (*cakāra*) did, which can mean create or spread, shows the activity of the work of rain. न सो अस्य वेद (*na so asya veda*) he does not know it means that the cloud cannot know the secret of this truth of rain. It only pours down water in the form of rain; it does not know its secret. But Indra, who is in the middle world, knows its secret. This Indra is enveloped by the rays of the sun and by the wind. And in the rainy season he descends in the form of rain flowing in many shapes and enters the earth; thus Yaska has stated the whole purport of this Rik. According to Yaska's explanation,
+
+<!-- P3505514 -->
+whether the verb चकार (*cakāra*) did is formed from the root Kri meaning to do, or from the root Kri (विक्षेपे (*vikṣepe*) in scattering) meaning to spread, is doubtful, yet it is connected with the course of rain. The meaning is that he creates rain, or that he scatters water in the form of rain. In explaining the Nirukta, Durgacharya puts the question कः पुनरसौ (*kaḥ punarasau*) and who is that, and shows that the word मेघः यः (*meghaḥ yaḥ*) the cloud, who, refers to the cloud. The meaning is that this cloud has no knowledge of the truth concerning rain, and that the same Indra of the middle world has it.
+
+<!-- P3505515 -->
+The description स मातुर्योना परिवीतः (*sa māturyonā parivītaḥ*) he, enveloped in the womb of the mother, refers to Indra who dwells in the middle region. Here मातुः (*mātuḥ*) of the mother means of the middle region. How this meaning arises, the author of the Nirukta has stated in the explanation of this word.
+
+<!-- P3505516 -->
+मातांतरिक्षं निर्मीयंतेऽस्मिन् भूतानि (*mātāntarikṣaṃ nirmīyante 'smin bhūtāni*) the mother is the middle region, for in it beings are measured out. (Ni. 2-8)
+
+<!-- P3505517 -->
+Since beings are created in it, the middle region is called mother, and the middle region itself has the alternative name womb. How is that?
+
+<!-- P3505518 -->
+योनिरंतरिक्षं महानवयुवः परिवीतो वायुना (*yonirantarikṣaṃ mahānavayuvaḥ parivīto vāyunā*) the womb is the middle region, great, ever-young, enveloped by the wind. (Ni. 2-8)
+
+<!-- P3505519 -->
+Because it is a member enveloped by the wind and very extensive, the middle region has the name womb.
+
+<!-- P3505520 -->
+अयमपीतरो योनिरेतस्मादेव (*ayamapītaro yoniretasmādeva*) this other womb too is so from the same reason; परियुतो भवति (*pariyuto bhavati*) it is enveloped. (Ni. 2-8)
+
+<!-- P3505521 -->
+The member that bears the womb-fruit in the form of offspring also is surrounded by flesh and the like, and so has the name womb; thus the explanation of the word womb is given in both meanings.
+
+<!-- P3505522 -->
+बहुप्रजा निर्ऋतिमावेश (*bahuprajā nirṛtimāveśa*) one with many offspring enters Nirriti; बहुप्रजा भूमिमापद्यते वर्षकर्मणा (*bahuprajā bhūmimāpadyate varṣakarmaṇā*) one with many offspring comes to the earth by the work of rain. The meaning is that in the form of rain he spreads very widely and in many ways and reaches the earth. Here the word निर्ऋति (*nirṛti*) Nirriti is taken to mean earth. How is that?
+
+<!-- P3505523 -->
+इमान्येकविंशतिः पृथिवीनामधेयान्यनुक्रांतानि (*imānyekaviṃśatiḥ pṛthivīnāmadheyānyanukrāntāni*) these twenty-one names of the earth have been listed; तत्र निर्ऋतिर्निरमणाद्वृच्छतेः कृच्छ्रापत्तिरितरा सा पृथिव्या संदिह्यते (*tatra nirṛtirniramaṇādvṛcchateḥ kṛcchrāpattiritarā sā pṛthivyā sandihyate*) among them Nirriti is from nirramana, or from the root vrich, hardship and misfortune are the other; that is confused with the earth; तेयोर्विभागः (*teyorvibhāgaḥ*) the division of the two. (Ni. 2-7)
+
+<!-- P3505524 -->
+Among the twenty-one names of the earth the word निर्ऋति (*nirṛti*) Nirriti is also read. Because she gives delight, the earth has the name Nirriti. But this word is also used in the sense of misfortune. In that case it should be understood to be formed from the root ऋ (*ṛ*) ri. Having shown the explanation of this word thus, the author of the Nirukta cautions that the exact use of the word must be understood, that when the meaning is earth one must not take it as misfortune, and likewise when the second meaning is to be given one must not take it as earth. Stating also that there are contexts in which both meanings may be given, he quotes the Rik in question in the Nirukta as an example and explains this Rik as above. In this Rik, when the spiritual meaning is given, it means misfortune; in the view of the divinities, it means earth.
+
+<!-- P3505525 -->
+Explaining this context, Durgacharya says that there are other mantras too that give two kinds of meaning in the same way, and
+
+<!-- P3505526 -->
+दधिक्राव्णो अकारिषं जिष्णोरश्वस्य वाजिनः (*dadhikrāvṇo akāriṣaṃ jiṣṇoraśvasya vājinaḥ*) I have praised Dadhikravan, the victorious, swift horse; सुरभि नो मुखा करत्प्रण आयूंषि तारिषत् (*surabhi no mukhā karatpraṇa āyūṃṣi tāriṣat*) may he make our mouths fragrant and lengthen our lives. (Rigveda Samhita 4-39-6)
+
+<!-- P3505527 -->
+Having quoted this Rik, he states that there also the situation is doubtful and that two meanings are possible. How? This same mantra is recited at the time of eating curds in the Agnishtoma. Besides, in the Ashvamedha sacrifice, women recite this mantra before the horse. Because the mantra can be given a meaning suited to each occasion, it is used on different occasions; and likewise, he states, the word Nirriti is used in the Rik in question and makes two kinds of meaning possible for the Rik as a whole.
+
+<!-- P3505528 -->
+In the view of the divinities, when it says ईं ददर्श (*īṃ dadarśa*) he saw this and हिरुगिन्नु तस्मात् (*hiruginnu tasmāt*) hidden from that, it is understood from the Nirukta sentence that this act of seeing belongs to Indra. How? हिरुक् (*hiruk*) hiruk means hidden. This word is read among the names of the hidden, निण्यं (*niṇyaṃ*) ninyam, सस्वः (*sasvaḥ*) sasvah and others (Ni. 3-19). It means one who is unmanifest. Who is the unmanifest one here? The author of the Nirukta has said आदित्योपहितं (*ādityopahitaṃ*) hidden by the Aditya, and explaining this, Durgacharya says: आदित्यस्य रश्म्यंतर्गतं वर्षमनभिव्यक्तं (*ādityasya raśmyantargataṃ varṣamanabhivyaktaṃ*) the rain, contained within the rays of the Aditya, unmanifest; कश्चासौ अंतर्गतः स इंद्रः (*kaścāsau antargataḥ sa indraḥ*) and who is that one contained within? He is Indra; असावपि मध्यम एव (*asāvapi madhyama eva*) he too is indeed of the middle region. Who is the one contained within the rays of the Aditya? It should be understood that he is Indra. The cloud, Indra and the wind belong to the middle world. But although the wind and the cloud cause rain, they are unconscious and cannot know the truth of rain. There is Sayana's explanation, तयोरचेतनत्वादिति भावः (*tayoracetanatvāditi bhāvaḥ*) the sense is that the two are unconscious. But for य ईं ददर्श (*ya īṃ dadarśa*) he who saw this, हिरुक् (*hiruk*) hidden, Durgacharya, on the basis of the Nirukta sentence, has taken the meaning to be Indra. Sayana, with "प्राणिकर्मवशेन काले वर्षिता परमेश्वरः आदित्यात्मनि गूढे इत्यर्थः (*prāṇikarmavaśena kāle varṣitā parameśvaraḥ ādityātmani gūḍhe ityarthaḥ*) the Supreme Lord who rains in due time according to the deeds of beings is hidden in the self of the Aditya; this is the meaning", has explained that the Supreme Lord, who pours down rain depending on the deeds of the respective living beings, is within the Aditya and hidden. What is described here as हिरुगिन्नु तस्मात् (*hiruginnu tasmāt*) hidden from that is described in the Upanishads in this way.
+
+<!-- P3505529 -->
+हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखं (*hiraṇmayena pātreṇa satyasyāpihitaṃ mukhaṃ*) the face of truth is covered by a golden vessel; तत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये (*tattvaṃ pūṣannapāvṛṇu satyadharmāya dṛṣṭaye*) uncover that, O Pushan, for the sight of one whose law is truth. (Isha. U. 15)
+
+<!-- P3505530 -->
+The Isha Upanishad states that the face of truth is covered by a golden vessel.
+
+<!-- P3505531 -->
+हिरण्मयेन पात्रेण (*hiraṇmayena pātreṇa*) by a golden vessel; हिरण्मयमिव हिरण्मयं (*hiraṇmayamiva hiraṇmayaṃ*) golden as it were, golden; ज्योतिर्मयमित्येतत् (*jyotirmayamityetat*) this means made of light; तेन पात्रेणेवापिधानभूतेन सत्यस्यैवादित्यमंडलस्थस्य ब्रह्मणोऽपिहितमाच्छादितं मुखं द्वारं (*tena pātreṇevāpidhānabhūtena satyasyaivādityamaṇḍalasthasya brahmaṇo 'pihitamācchāditaṃ mukhaṃ dvāraṃ*) by that, which is like a vessel serving as a cover, the face, the door, of the true Brahman that dwells in the disc of the Aditya is covered, concealed. (Shakapuni Bhashya)
+
+<!-- P3505532 -->
+By a golden vessel, that is, by a light concealed like a vessel, the face, that is the door, of the true Brahman in the disc of the Aditya is closed, covered. That is, the rays of the sun's disc cover it so that the true Brahman in it is not seen. Here the disc itself is the vessel with a lid. The true Brahman within it is the truth of the Supreme Self. The same is said in the Brihadaranyaka: तद्यत्तत्सत्यमसौ स आदित्यो य एष एतस्मिन्मंडले पुरुषः (*tadyattatsatyamasau sa ādityo ya eṣa etasminmaṇḍale puruṣaḥ*) that which is the truth is this Aditya, the person who is in this disc. (Bri. U. 5-2-2)
+
+<!-- P3505533 -->
+It is described that this person within the disc of the Aditya is the highest reality. Because this highest reality does not come within ordinary perception, the Rik in question describes it as हिरुगन्नु तस्मात् (*hirugannu tasmāt*) hidden from that: to one who looks with a merely material view, although this Aditya is visible, this highest reality remains hidden. If the nature of such a Supreme Self is not fully known, then births, old age and the like, causes of many kinds of sorrow, will occur again and again; the author of the Nirukta states that the Rik in question teaches this, by the sentence "बहुप्रजाः कृच्छ्रमापद्यत इति परिव्राजकाः (*bahuprajāḥ kṛcchramāpadyata iti parivrājakāḥ*) one with many offspring falls into hardship, say the wandering ascetics". (Ni. 2-8)
+
+<!-- P3505534 -->
+अत्र गर्भवासक्लेशपूर्वकजननप्रतिपादनेन तत्परिहाराय आत्मा ज्ञातव्यः इत्यैर्था- त्रतिपद्यते (*atra garbhavāsakleśapūrvakajananapratipādanena tatparihārāya ātmā jñātavyaḥ ityairthā- tratipadyate*) here, by the statement of birth preceded by the suffering of dwelling in the womb, it is shown by implication that for the removal of that the self is to be known.
+
+<!-- P3505535 -->
+Dwelling in the womb, birth accompanied by suffering, a life full of suffering, old age, death and other sorrows, and again the repetitions of all these: all these are sorrows arising from the ignorance of not knowing that Supreme Self, and so the chief purport of this Rik is that the self must be known in order to be freed from them; thus Sayana has stated at the beginning of his commentary. In stating this meaning, the word निर्ऋति (*nirṛti*) Nirriti here must be taken to mean sorrow, misfortune. [It has been stated above that in the view of the divinities the meaning is earth.] The meaning is that one without knowledge of the self, having many offspring, becomes a sharer in unceasing sorrow. It is stated that many offspring here may be understood either as excessive progeny, or as that he himself, passing through other births, takes the form of offspring in many wombs. Describing this very thing in the Katha Upanishad,
+
+<!-- P3505536 -->
+अविद्यायामंतरे वर्तमानाः स्वयं धीराः पंडितंमन्यमानाः (*avidyāyāmantare vartamānāḥ svayaṃ dhīrāḥ paṇḍitaṃmanyamānāḥ*) living in the midst of ignorance, thinking themselves wise and learned; दंद्रम्यमाणाः परियंति मूढा अंधेनैव नीयमाना यथांधाः (*dandramyamāṇāḥ pariyanti mūḍhā andhenaiva nīyamānā yathāndhāḥ*) the deluded wander about, staggering, like blind men led by one who is himself blind. न सांपरायः प्रतिभाति बालं प्रमाद्यंतं वित्तमोहेन मूढं (*na sāmparāyaḥ pratibhāti bālaṃ pramādyantaṃ vittamohena mūḍhaṃ*) the way to the other world does not shine for the child, careless and deluded by the delusion of wealth; अयं लोको नास्तिपर इति मानी पुनःपुनर्वशमापद्यते मे (*ayaṃ loko nāstipara iti mānī punaḥpunarvaśamāpadyate me*) thinking, this world is, there is no other, he again and again comes under my sway. (Katha. 1-2-5, 6)
+
+<!-- P3505537 -->
+Those who are caught in the wheel of worldly existence and filled with ignorance, दंद्रम्यमाणाः (*dandramyamāṇāḥ*) staggering, moving along the crooked course of action, wander about afflicted by old age, death, disease and other sorrows. Such blind ones, without knowledge, obtain birth again and again and come under the sway of me, Death. So Yama explained to Nachiketas that they remain loaded with the burden of sorrow, such as birth and death. The same is said in the Mundaka: अविद्यायां बहुधा वर्तमाना वयं कृतार्था इत्यभिमन्यंति बालाः (*avidyāyāṃ bahudhā vartamānā vayaṃ kṛtārthā ityabhimanyanti bālāḥ*) living in ignorance in many ways, the children think, we have accomplished our aim; यत्कर्मिणो न प्रवेदयंति रागात्तेनातुराः क्षीणलोकाश्च्यवंते (*yatkarmiṇo na pravedayanti rāgāttenāturāḥ kṣīṇalokāścyavante*) because those who perform rites do not understand, from attachment, therefore they are distressed and, their worlds exhausted, they fall. (Mu. 1-2-9)
+
+<!-- P3505538 -->
+It is described that those who are in the mass of ignorance, eager from attachment, that is, from desire for the fruit of action, groaning with sorrow and with their worlds exhausted, obtain rebirth. Therefore it is stated that this highest reality, which does not come within reach even of the material eye, must be realised by meditation and the like. Explaining what the instrument and what the vision of this realisation are, Sayana says that the ordinary worldly instrument cannot be the means of this vision. Therefore य ईं चकार न सो अस्य वेद (*ya īṃ cakāra na so asya veda*) he who did this does not know it: यः संसारावस्थायां ईं एनं कृषिवाणिज्यवेदाध्ययनादिकं चकार सोऽस्य एतन्नवेद (*yaḥ saṃsārāvasthāyāṃ īṃ enaṃ kṛṣivāṇijyavedādhyayanādikaṃ cakāra so 'sya etannaveda*) he who in the state of worldly existence did this, agriculture, trade, study of the Veda and the like, does not know this. One who has done merely external works such as agriculture and works such as study cannot know. Or यो ददर्श हिरगिन्नु तस्मात् (*yo dadarśa hiraginnu tasmāt*) he who saw, hidden from that: यः गिरिनदीसमुद्रबंध्वादिकं ददर्श जीवनसमये तस्माद्दृष्टात् हिरगिन्नु पृथगेव (*yaḥ girinadīsamudrabandhvādikaṃ dadarśa jīvanasamaye tasmāddṛṣṭāt hiraginnu pṛthageva*) he who in his lifetime saw mountains, rivers, oceans, relatives and the like, apart from that which is seen, hidden, is indeed separate. This principle of the self is different from all the mountains, rivers and the like which man sees in the state of worldly existence. For its realisation the instrument of meditation and the means of vision such as reflection and deep contemplation are indispensable; so it is stated. Sayana explains that the intention of the spiritual view is that when this realisation occurs, knowledge of Brahman arises, and eternal happiness is obtained, without the troubles of other births.
+
+<!-- P3505539 -->
+द्यौर्मे पिता जनिता नाभिरत्र बंधुर्मे माता पृथिवी महीयं (*dyaurme pitā janitā nābhiratra bandhurme mātā pṛthivī mahīyaṃ*) heaven is my father, the begetter; the navel is here; my kinswoman and mother is this great earth; उत्तानयोश्चम्वोः योनिरंतरत्रा पिता दुहितुर्गर्भमाधात् (*uttānayoścamvoḥ yonirantaratrā pitā duhiturgarbhamādhāt*) between the two wide-spread bowls is the womb within; there the father placed the embryo of the daughter. (33)
+
+**Progress note:** Done through PDF page 935
