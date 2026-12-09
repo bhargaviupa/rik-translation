@@ -14944,4 +14944,95 @@ Some knowers of the truth say that the sun, who has five feet in the form of sea
 <!-- P3504915 -->
 Sayana states the whole purport of this verse in this way: it is said thus: भवति अमुमादित्यं दक्षिणोत्तररूपभिन्नगतेः तीव्रमंदादिभावस्य च कालाधीनत्वात्तदधीनमाहुः (*bhavati amumādityaṃ dakṣiṇottararūpabhinnagateḥ tīvramandādibhāvasya ca kālādhīnatvāttadadhīnamāhuḥ*) they say that this sun is dependent on time, because the difference of his course into southern and northern, and his being fierce or mild and the like, depend on time. अन्ये तु संवत्सराद्यात्मकस्य कालस्य सूर्यगमनागमनसाध्यत्वात् तदायत्तत्वमाहुः (*anye tu saṃvatsarādyātmakasya kālasya sūryagamanāgamanasādhyatvāt tadāyattatvamāhuḥ*) But others say that time, in the form of the year and the like, depends on him, because it is brought about by the going and coming of the sun. That is, one view is that the courses of the sun in the form of the southern and northern solstices, and his fierceness or mildness, depend on time in the form of the year, and so the sun is dependent on time; and another view is that time in the form of the year depends on the sun, since time is subject to the going and coming of the sun. In the verse under discussion there is a description of the sun in the form of the year.
 
-**Progress note:** Done through PDF page 846
+<!-- done W0166 (PDF pp. 846-850) -->
+<!-- P3504916 -->
+पंचपादं—पंचसंख्याकऋत्वात्मकपादोपेतं एतत् हेमंते शिशिरयोः एकत्वाभिप्रायं। (*pañcapādaṃ—pañcasaṅkhyākaṛtvātmakapādopetaṃ etat hemante śiśirayoḥ ekatvābhiprāyaṃ|*) Five-footed: furnished with feet consisting of the five seasons; this is said with the intention that the winter (hemanta) and the cool season (shishira) are one. Since the winter season and the cool season have the same quality, if these two are regarded as one season, then only five seasons are the limbs of the year. Here "five-footed" is an epithet of the year. This mantra is also recited in the Prashna Upanishad. There Shankaracharya too explains this word thus: पंचर्तवः पादाः इवास्य संवत्सरात्मन आदित्यस्य। (*pañcartavaḥ pādāḥ ivāsya saṃvatsarātmana ādityasya|*) the five seasons are like the feet of this sun, who has the year as his self; तैरसौपादैरिवर्तुभिरावर्तेते । (*tairasaupādairivartubhirāvartete |*) by those seasons, like feet, he revolves; हेमंतशिशिरावेकीकृत्येयं कल्पना । (*hemantaśiśirāvekīkṛtyeyaṃ kalpanā |*) this is a conception made by uniting the winter and the cool season. He has explained it as the five seasons that are like the feet of the sun, who has the year as his self (Pra. U. 1-11).
+
+<!-- P3504917 -->
+द्वादशाकृतिं—द्वादश मासा एव आकृतयो यस्य तावृशं । (*dvādaśākṛtiṃ—dvādaśa māsā eva ākṛtayo yasya tāvṛśaṃ |*) Twelve-formed: one whose forms are the twelve months themselves. That is, the sun, who has the year as his self, having the twelve months as his limbs. Altogether, this is the nature of the sun, who is endowed with these seventeen limbs, as stated in the Shatapatha Brahmana.
+
+<!-- P3504918 -->
+तस्य सप्तदश सामधेन्यं सप्तदशो द्वादशमासाः पंचर्तवः संवत्सरः प्रजापतिः ॥ (*tasya saptadaśa sāmadhenyaṃ saptadaśo dvādaśamāsāḥ pañcartavaḥ saṃvatsaraḥ prajāpatiḥ ‖*) Of him the kindling verses are seventeen; seventeenfold are the twelve months and the five seasons; the year is Prajapati.
+
+<!-- P3504919 -->
+(Sha. Bra. 6-2-2-8)
+
+<!-- P3504920 -->
+Prajapati, consisting of twelve months and five seasons, has become the year, having seventeen limbs; thus the relation between the kindling (samidheni) mantras, which are a part of the sacrifice, and Prajapati is shown. Since the limbs of the year are seventeen, the purport is that these mantras too must be seventeen in number.
+
+<!-- P3504921 -->
+पितरं—सर्वस्य प्रीणयितारं । (*pitaraṃ—sarvasya prīṇayitāraṃ |*) Father: the one who gratifies all. This is an epithet of the cycle of the year, that is, as identity of the cycle of the year and the sun is stated here, it must be understood that the word father is an epithet of the sun too. If it is an epithet of the sun, it will not be wrong to give the established meaning, father. Why so? Because,
+
+<!-- P3504922 -->
+पिता नोऽसि पिता नो बोधीति । (*pitā no 'si pitā no bodhīti |*) "Thou art our father; be thou our father." एष वै पिता य एष तपत्येष उ प्रवर्ग्यस्त देतमेवैतत्प्रीणाति तस्मादाह पिता नोऽसि पिता नो बोधीति नमस्तेऽस्तु । (*eṣa vai pitā ya eṣa tapatyeṣa u pravargyasta detamevaitatprīṇāti tasmādāha pitā no 'si pitā no bodhīti namaste 'stu |*) Indeed this is the father, who shines here; he is also the pravargya; thus he gratifies this very one; therefore he says: "Thou art our father, be thou our father; homage to thee." (Sha. Bra. 14-1-4-15)
+
+<!-- P3504923 -->
+The sun who shines in the sky is the father of all of us; he is the one who gives joy and satisfaction to all of us; since he is addressed as also being the form of the pravargya and so on, here too the word father can be used. Both these meanings are contained in this word. This meaning can be given with reference to the year also. Why so? Because,
+
+<!-- P3504924 -->
+अथो प्रजननमेतत्संवत्सरो वा ऋतव्याः संवत्सरः प्रजननं प्रजननमेवैतमुपॆदधाति ॥ (*atho prajananametatsaṃvatsaro vā ṛtavyāḥ saṃvatsaraḥ prajananaṃ prajananamevaitamupèdadhāti ‖*) Now this is procreation: the year is the seasonal one; the year is procreation; thus he lays down this very procreation. (Sha. Bra. 8-7-1-1)
+
+<!-- P3504925 -->
+In sentences of this kind it is said that the power of production itself has the form of the year and that all beings are born from the year; therefore the established meaning, father, can be given. Sayana gives only the meaning प्रीणयितारं—तृप्तिदायकवाद (*prīṇayitāraṃ—tṛptidāyakavāda*) gratifier, that is, one who gives satisfaction. In his commentary on the Prashna Upanishad, Shankaracharya explains this word thus: पितरं—सर्वस्य जनयितृत्वात्पितृत्वं तस्य (*pitaraṃ—sarvasya janayitṛtvātpitṛtvaṃ tasya*) father: fatherhood of him because he is the begetter of all; that is, he explains it as fatherhood because the sun, who has the year as his self, is the progenitor of everything. (Pra. U. 1-11)
+
+<!-- P3504926 -->
+पुरीषिणं—पुरीषमित्युदकनाम । (*purīṣiṇaṃ—purīṣamityudakanāma |*) Giver of water: purisha is a name of water. This word is recited among the names of water. सर्वकामानां पूरकं उदकं । (*sarvakāmānāṃ pūrakaṃ udakaṃ |*) Water is the fulfiller of all desires. The meaning is: with the water that fulfils all desired objects. At the time of giving the exact etymology of this word, the author of the Nirukta,
+
+<!-- P3504927 -->
+देवानां माने प्रथमा अतिष्ठन् कृंतेत्रादेषामुपरा उदायन् । (*devānāṃ māne prathamā atiṣṭhan kṛntetrādeṣāmuparā udāyan |*) In the measure of the gods the first ones stood; of these the later ones rose from the place of cutting. त्रयस्तपंति पृथिवीमनूपा द्वा बृबूकं वहतः पुरीषं ॥ (*trayastapanti pṛthivīmanūpā dvā bṛbūkaṃ vahataḥ purīṣaṃ ‖*) Three warm the earth, in the watery region; two bear the Bribuka, the water. (Rigveda Samhita 10-32-23)
+
+<!-- P3504928 -->
+having quoted this verse, shows that in it पुरीषं प्रीणातेः पूरयतेर्वा । (*purīṣaṃ prīṇāteḥ pūrayatervā |*) purisha is from the root to please or from the root to fill, this word is derived from the root that gives the meaning "fill" or "satisfy". (Ni. 2-21) The epithet purishi is well known for the sun, because he possesses water that fills the world or gives satisfaction to the world, or because he is pervaded by water. Even though water is not contained within the sun, it is known from many sentences of the Shatapatha Brahmana that this epithet is given because the sun moves about in the midst of water or because he is the producer of water.
+
+<!-- P3504929 -->
+अपां गंभन्सीदेति । (*apāṃ gambhansīdeti |*) "Sit in the depth of the waters." एतद्वापां गंभिष्ठं यत्रैष एतत्तपति । (*etadvāpāṃ gambhiṣṭhaṃ yatraiṣa etattapati |*) This indeed is the deepest of the waters, where he shines. (Sha. Bra. 7-3-1-8)
+
+<!-- P3504930 -->
+In the sky, in the midst of deep water, the sun shines.
+
+<!-- P3504931 -->
+अग्ने दिवोऽर्णमच्छा जिगासीति । (*agne divo 'rṇamacchā jigāsīti |*) "O Agni, go towards the flood of heaven." अपो वा अस्य धिवोऽर्णस्ता (*apo vā asya dhivo 'rṇastā*) The waters are indeed the flood of heaven of this one; those **NOTE** यो रोचने परस्तात्सूर्यस्य याश्चावस्तादुपतिष्ठंते आप इति रोचनो ह नाम्यैष लोको यत्रैष एतत्तपति तेद्याश्चैतं परेणापो याश्चावरेण ता एतदाह (*yo rocane parastātsūryasya yāścāvastādupatiṣṭhante āpa iti rocano ha nāmyaiṣa loko yatraiṣa etattapati tedyāścaitaṃ pareṇāpo yāścāvareṇa tā etadāha*) which is in the luminous region beyond the sun, and the waters that stand below; the luminous world is indeed the one where he shines here; the waters beyond him and the waters on this side, these he addresses. (Sa. Bra. 7-1-1-24) **NOTE**
+
+<!-- P3504932 -->
+O Agni, in the heavenly world all your splendour shines in the form of the sun. You shine in the flood that is in the sky. That flood is pervaded by the water that is in the sky. That flood of water has passed beyond the circle of the sun's radiance; in the midst of the flood that spreads below, above and all around, Agni in the form of the sun is shining; thus it is described. Besides this,
+
+<!-- P3504933 -->
+सर्वाणि ह त्वेव भूतानि । (*sarvāṇi ha tveva bhūtāni |*) All beings indeed. सर्वे देवा एषोऽग्निश्चितॆ आपो वै सर्वे देवा सर्वाणि भूतानि ता हैता आप एवैषोऽग्निश्चितस्तस्य नाव्या एव परिश्रितेस्ताः षष्टिश्च त्रीणि च शतानि भवंति षष्टिश्च हवै त्रीणि च शतान्यादित्यं नाव्या अभिरक्षंत्यथ यदंतरा नाव्ये तत्सूददोहा ॥ (*sarve devā eṣo 'gniścitè āpo vai sarve devā sarvāṇi bhūtāni tā haitā āpa evaiṣo 'gniścitastasya nāvyā eva pariśritestāḥ ṣaṣṭiśca trīṇi ca śatāni bhavanti ṣaṣṭiśca havai trīṇi ca śatānyādityaṃ nāvyā abhirakṣantyatha yadantarā nāvye tatsūdadohā ‖*) All the gods are this fire altar; the waters are indeed all the gods and all beings; these are the waters, and this is the fire altar; its enclosing channels are those, which become sixty and three hundred; the sixty and three hundred channels guard the sun; and what is between the channels, that is the milking out. (Sha. Bra. 10-3-4-13)
+
+<!-- P3504934 -->
+In this passage, speaking of the equality of the fire altar and the circle of the sun, it is stated that the sacrificial fire is all beings and all the gods, that all beings are the all-pervading water, and that the three hundred and sixty bricks on the circumference of the fire altar are equal to the three hundred and sixty streams that encircle the circle of the sun. It is explained that these streams flow surrounding the sun and facing him. Since the rays of the sun are the cause of the streams of water, the rays themselves are spoken of figuratively as streams; thus Sayana explains, saying अर्चिषो ह्यपस्सूर्यकिरणानावेव वृष्टिकर्तृकत्वात् कार्यकारणयोरभेदेन अर्चिर्वा अप इत्युक्तं (*arciṣo hyapassūryakiraṇānāveva vṛṣṭikartṛkatvāt kāryakāraṇayorabhedena arcirvā apa ityuktaṃ*) the waters are the rays of the sun, since they are the makers of rain; by the non-difference of effect and cause it is said that the flame is water.
+
+<!-- P3504935 -->
+In this way, since the sun is covered by water and, through his rays, is the cause of the flow of water, the epithet purisha explains the nature of the sun. Sayana first explained the word as उदकवंतं (*udakavantaṃ*) possessing water, and afterwards gave a second meaning also: प्रीणयितारं वा (*prīṇayitāraṃ vā*) or the gratifier, that is, the one who gives delight to beings. Since both these meanings are possible according to the etymology of the author of the Nirukta quoted above, and since the whole life of the world is full of delight through the sun alone, either meaning can be given here.
+
+<!-- P3504936 -->
+उपरे—उपरमंते अस्मिन् उपरताः प्राणिनः अत्र इति वा उपरः संवत्सरः । (*upare—uparamante asmin uparatāḥ prāṇinaḥ atra iti vā uparaḥ saṃvatsaraḥ |*) In the nearer one: living beings come to rest in this, or living beings are at rest here; thus the nearer one is the year. Since the meaning is that living beings stand still here, that is, attain a state without movement, Sayana explains that upara means the year. It is also possible to explain आत्र उपरमंते (*ātra uparamante*) here they rest as meaning उपगम्य रमंते (*upagamya ramante*) they approach and rejoice. How so? When showing the etymology of the word upara (Ni. 2-21) (here it is a synonym of cloud), the author of the Nirukta has given two kinds of explanation: उप रमंतेऽस्मिन्नभ्राणि ॥ (*upa ramante 'sminnabhrāṇi ‖*) clouds rejoice in this; उप रता आप इति वा । (*upa ratā āpa iti vā |*) or the waters are at rest here. On this Durgacharya, commenting, says उपगम्य रमंते अस्मिन्नभ्राणि । (*upagamya ramante asminnabhrāṇi |*) clouds approach and rejoice in this; that is, the clouds gather here and show their delight. Likewise in the present verse also, Sayana's उपरमंते (*uparamante*) can be explained as: they enjoy the happiness obtained from abundance of food; and उपरताः (*uparatāḥ*) can be explained as: they are at rest, that is, they attain a state without movement (they obtain sustenance). The year produces abundance of food and becomes the cause of satisfaction. Likewise, as the years filled with days and nights pass, it is also the cause of the sustenance of living beings. There are Vedic sentences that show both these views.
+
+<!-- P3504937 -->
+त्रीणि वा इमानि पंचविधानि । (*trīṇi vā imāni pañcavidhāni |*) These three are indeed fivefold. संवत्सरोऽग्निः पुरुषस्तेषां पंचविधा अन्नं पानग्ं श्रीर्ज्योतिरमृतं यदेव संवत्सरेऽन्नं तदन्नं या आपस्तत्पानग्ं रात्रिरेव श्रीः श्रियोग्ं ह्येतद्रात्र्याग्ं सर्वाणि भूतानि संवसंत्यहर्ज्योतिरादित्योऽमृतमित्यधिदेवतं ॥ (*saṃvatsaro 'gniḥ puruṣasteṣāṃ pañcavidhā annaṃ pānagṃ śrīrjyotiramṛtaṃ yadeva saṃvatsare 'nnaṃ tadannaṃ yā āpastatpānagṃ rātrireva śrīḥ śriyogṃ hyetadrātryāgṃ sarvāṇi bhūtāni saṃvasantyaharjyotirādityo 'mṛtamityadhidevataṃ ‖*) The year, fire and man; of these the fivefold are food, drink, prosperity, light and immortality; whatever food there is in the year, that is food; the waters are drink; night alone is prosperity, for all beings dwell together in the prosperity of night; the day is light; the sun is immortality; thus with reference to the deity. (Sha. Bra. 10-2-6-16)
+
+<!-- P3504938 -->
+There are three things that possess fivefold wealth: the year, fire and man. Food and drink, wealth (comfort), radiance and immortality, these five are their transformations. As much food as there is in the year, so much is its food; drink is as much as there is water; since all beings enjoy comfort in the night itself, night is comfort; the day is radiance, and the sun is immortality; thus, having praised the wealth and abundance of the year in this way and so on.
+
+<!-- P3504939 -->
+सोऽयं संवत्सरः (*so 'yaṃ saṃvatsaraḥ*) This year is Prajapati **NOTE** therefore they say that the year is all desires; सर्वे कामा इति स ह संवत्सरात्क्षन बहिर्धा कामोऽस्ति । (*sarve kāmā iti sa ha saṃvatsarātkṣana bahirdhā kāmo 'sti |*) all desires; indeed there is no desire outside the year. (Sha. Bra. 10-2-4-1)
+
+<!-- P3504940 -->
+Prajapati himself is the year, and fire is the reflection of all kinds of desired objects. The year, which has the form of Prajapati, strove with the wish to fulfil his own desired objects and filled himself with all kinds of desired objects. Therefore the year, the reflection of Prajapati, also became full of desired objects. Having praised the nature of the year by saying that there is no desired object outside the year, and since the year is also the support of all kinds of desired objects, the meaning "living beings rest in the year" can be given. Secondly:
+
+<!-- P3504941 -->
+एष वै मृत्युर्यत्संवत्सरः । (*eṣa vai mṛtyuryatsaṃvatsaraḥ |*) This indeed is death, namely the year. एष हि मर्त्यानामहोरात्राभ्यामायुः क्षिणोत्सथ म्रियंते तस्मादेष एव मृत्युः स यो ह्येतं मृत्युग्ं संवत्सरं वेद न हास्यैष पुरा जरसोऽहोरात्राभ्यामायुः क्षिणोति सर्वग्ंहैवायुरेति ॥ (*eṣa hi martyānāmahorātrābhyāmāyuḥ kṣiṇotsatha mriyante tasmādeṣa eva mṛtyuḥ sa yo hyetaṃ mṛtyugṃ saṃvatsaraṃ veda na hāsyaiṣa purā jaraso 'horātrābhyāmāyuḥ kṣiṇoti sarvagṃhaivāyureti ‖*) For this one wastes the life of mortals by days and nights, and then they die; therefore this one is death; he who knows this year as death, for him this one does not waste life by days and nights before old age; he reaches the whole of life. (Sha. Bra. 10-4-3-1)
+
+<!-- P3504942 -->
+The year is like death. Prajapati, who has the form of time, destroys the mortal world by means of days and nights. Therefore the year is like the ender. One who knows this truth lives a full life up to the limit of his span. Otherwise untimely death comes. For such people,
+
+<!-- P3504943 -->
+एष उ एवांतकः । (*eṣa u evāntakaḥ |*) This one is indeed the ender. एष हि मर्त्यानामायुषोऽंत्तं गच्छति । (*eṣa hi martyānāmāyuṣo 'nttaṃ gacchati |*) For this one goes to the end of the life of mortals. (Sha. Bra. 10-4-3-2)
+
+<!-- P3504944 -->
+The year is the ender. Prajapati, who has the form of time, is, by means of days and nights, the ender of the lives of all beings; since this and the like is stated, the second meaning given by Sayana fits: उपरताः प्राणिन अत्र इति वा उपरः संवत्सरः । (*uparatāḥ prāṇina atra iti vā uparaḥ saṃvatsaraḥ |*) or the nearer one is the year, in which living beings are at rest.
+
+<!-- P3504945 -->
+सप्तचक्रे—सप्त आदित्यरश्मयस्तद्द्वारेण चक्रस्थानीया यस्य स तथोक्तः । (*saptacakre—sapta ādityaraśmayastaddvāreṇa cakrasthānīyā yasya sa tathoktaḥ |*) Seven-wheeled: the seven rays of the sun, by means of which he has wheel-like parts; he is so called. That is, with reference to the sun, he is wheel-like in the form of the seven rays of the sun; यद्वा । (*yadvā |*) or आयनर्तुमासपक्षाहोरात्र मुहूर्तानि सप्त सप्त चक्राणि पुनःपुनः क्रममाणानि यस्य तादृशे संवत्सररूपे रथे ॥ (*āyanartumāsapakṣāhorātra muhūrtāni sapta sapta cakrāṇi punaḥpunaḥ kramamāṇāni yasya tādṛśe saṃvatsararūpe rathe ‖*) in the chariot in the form of the year, which has seven wheels each: the half-year course, season, month, fortnight, day, night and muhurta, going round again and again. Or: the solstice, season, month, fortnight, day, night and muhurta are the seven limbs. It is explained with reference to the year, as the chariot in the form of the year which revolves again and again like a wheel, being furnished with such limbs.
+
+**Progress note:** Done through PDF page 850
