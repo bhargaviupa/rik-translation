@@ -13063,4 +13063,95 @@ It is the view of Gargya that preverbs have different meanings and cause the mea
 <!-- P3504294 -->
 अथ निपाताः (*atha nipātāḥ*) Now the particles. उच्चावचेष्वर्थेषु निपतंति (*uccāvaceṣvartheṣu nipatanti*) They fall into various meanings. अप्युपमार्थेऽपि कर्मोपसंग्र- हार्थेऽपि पदपूरणाः (*apyupamārthe 'pi karmopasaṅgra- hārthe 'pi padapūraṇāḥ*) Also in the sense of comparison, also in the sense of including the action, also as fillers of the verse.
 
-**Progress note:** Done through PDF page 756
+<!-- done W0148 (PDF pp. 756-760) -->
+<!-- P3504295 -->
+Particles have many meanings. Particles are used in the sense of comparison, in the sense of conjunction, in the sense of excess, in the sense of denial, and likewise in still other meanings. नेति प्रतिषेधार्थीयो भाषायां, नु इत्येषोऽनेककर्मा (*neti pratiṣedhārthīyo bhāṣāyāṃ, nu ityeṣo 'nekakarmā*) "Na" is in the sense of prohibition in common speech; "nu" has many functions. The particle na is of prohibitive sense. Thus the meanings and uses of the particles are explained in detail (Ni. 2-4). The Brihaddevata says this very thing
+
+<!-- P3504296 -->
+उच्चावचेसु चार्थेषु निपाताः समुदाहृताः (*uccāvacesu cārtheṣu nipātāḥ samudāhṛtāḥ*) Particles are cited in various meanings; कर्मोपसंग्रहार्थे च क्वचिच्चौपम्यकारणात् (*karmopasaṅgrahārthe ca kvaciccaupamyakāraṇāt*) in the sense of including the action, and sometimes by reason of comparison; ऊनानां पूरणार्था वा पादानामपरे क्वचित् (*ūnānāṃ pūraṇārthā vā pādānāmapare kvacit*) or others, sometimes, to fill up deficient feet; मिताक्षरेषु ग्रंथेषु पूरणार्थास्त्वनर्थकाः (*mitākṣareṣu grantheṣu pūraṇārthāstvanarthakāḥ*) in works of measured syllables, those that serve for filling are without meaning.
+
+<!-- P3504297 -->
+(Bri. De. 2-89 to 92)
+
+<!-- P3504298 -->
+This is stated in sentences such as these, and these sentences too indicate the same meaning as stated above. Thus, in the present Rik, it is the view of the grammarians and of the author of the Nirukta that the four words are the four parts: noun, verb, preverb and particle. In the same way, giving also the meanings stated by others in the Nirukta;
+
+<!-- P3504299 -->
+3) मंत्रः, कल्पो, ब्राह्मणं, चतुर्थी व्यावहारिकीति याज्ञिकाः (*mantraḥ, kalpo, brāhmaṇaṃ, caturthī vyāvahārikīti yājñikāḥ*) Mantra, kalpa, brahmana, and as the fourth the speech of common usage: so say the ritualists. It is the opinion of the ritualists that the three Vedic divisions, mantra, kalpa and brahmana, together with the fourth, the speech of common usage, make four parts in all.
+
+<!-- P3504300 -->
+4) ऋचो, यजूंषि सामानि चतुर्थी व्यावहारिकीति नैरुक्ताः (*ṛco, yajūṃṣi sāmāni caturthī vyāvahārikīti nairuktāḥ*) Riks, Yajus verses, Samans, and as the fourth the speech of common usage: so say the etymologists. It is the view of the etymologists that they are the Rigveda, the Yajurveda, the Sama, and the fourth, the speech of common usage.
+
+<!-- P3504301 -->
+5) सर्पाणां वाग्वयसां क्षुद्रस्य सरीसृपस्य चतुर्थी व्यावहिरिकीत्येके (*sarpāṇāṃ vāgvayasāṃ kṣudrasya sarīsṛpasya caturthī vyāvahirikītyeke*) The speech of serpents, of birds, of the small creeping creature, and as the fourth the speech of common usage: so say some. It is the opinion of some others that the threefold speech of serpents, birds and worms and insects, together with the speech of common usage of men, makes four. Thus the author of the Nirukta has stated other meanings that can serve as evidence for this sentence (Ni. 13-9).
+
+<!-- P3504302 -->
+गुहा त्रीणि विहिता नेंगयंति तुरीयं वाचो मनुष्या वदंति (*guhā trīṇi vihitā neṅgayanti turīyaṃ vāco manuṣyā vadanti*) Three are placed in the cave and do not stir; the fourth of speech men speak. Of these four kinds of speech, three kinds are beyond the range of our common usage; that is, we cannot make out their meaning. Of these we can understand only the fourth. This is the general meaning. In the explanation of this sentence too there are differences of opinion. The Shatapatha Brahmana cites this Rik and states its explanation as follows.
+
+<!-- P3504303 -->
+स होवाच। (*sa hovāca|*) He said: तुरीयं तुरीयं चेन्मामबीभजुस्तुरीयमेव तर्हि वाङ्निरुक्तं वदिष्यतीति (*turīyaṃ turīyaṃ cenmāmabībhajusturīyameva tarhi vāṅniruktaṃ vadiṣyatīti*) If they give me a fourth part, then only a fourth of speech, the defined, will be spoken. This fourth of speech, which men speak, is the defined; and the fourth of speech वाचोऽनिरुक्तं यत्पशवो (*vāco 'niruktaṃ yatpaśavo*) that is undefined, which animals speak; and the fourth of speech वाचोऽनिरुक्तं यद्वयोगांसि (*vāco 'niruktaṃ yadvayogāṃsi*) that is undefined, which birds speak; and the fourth of speech वाचोऽनिरुक्तं यदिदं क्षुद्रग्ंसरीसृपं वदंति (*vāco 'niruktaṃ yadidaṃ kṣudragṃsarīsṛpaṃ vadanti*) that is undefined, which this small creeping creature speaks. तस्मादेतदृषिणाभ्यनूक्तं (*tasmādetadṛṣiṇābhyanūktaṃ*) Therefore this has been recited by the seer: "Four are the measured words of speech ... men speak."
+
+<!-- P3504304 -->
+(Sha. Bra. 4-1-3-14) This sentence was spoken by Indra. Here the reason is told why only a fourth part of the share of the sacrifice is offered to him. Since three parts of speech are used by worms, insects and the like and by creatures such as birds, it is not to be understood. Since only the remaining fourth part is used by men, it is said here that only the share of sacrifice joined with a mantra that can be understood in that fourth part is to be offered to him.
+
+<!-- P3504305 -->
+But the meaning given by Sayana differs somewhat from this.
+
+<!-- P3504306 -->
+Thus the ninth section in the thirteenth adhyaya of the Nirukta composed by the revered sage Yaska is concluded.
+
+<!-- P3504307 -->
+Now the tenth section (khanda). ऋचो अक्षरे परमे व्योमन्यस्मिन्देवा अधिविश्वे निषेदुः (*ṛco akṣare parame vyomanyasmindevā adhiviśve niṣeduḥ*) The Riks are in the imperishable, in the highest heaven, in which all the gods have taken their seat. यस्तन्न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समासते (*yastanna veda kimṛcā kariṣyati ya ittadvidusta ime samāsate*) He who knows not that, what will he do with a Rik? Those who know it, they sit together here.
+
+<!-- P3504308 -->
+(Rigveda Samhita 1-164-39) ऋचो अक्षरे परमे व्यवने यस्मिन्देवा अधिनिषण्णाः सर्वे यस्तन्न वेद किं स ऋचा करिष्यति य इत्तद्विदुस्त इमे समासत इति विदुष उपदिशति कतमत्तदेवदक्षरमो (*ṛco akṣare parame vyavane yasmindevā adhiniṣaṇṇāḥ sarve yastanna veda kiṃ sa ṛcā kariṣyati ya ittadvidusta ime samāsata iti viduṣa upadiśati katamattadevadakṣaramo*) The Riks are in the imperishable, in the highest shelter, in which all the gods are seated; he who knows not that, what will he do with a Rik? Those who know it, these sit together: thus he instructs the learned. Which is that imperishable? Om 3 **NOTE** मित्येषा वागिति शाकपूणिर्ऋचश्चह्यक्षरे परमे व्यवने धीयंते नानादेवतेषु च मंत्रेष्वेतद्ध वा एतदक्षरं यत्सर्वां त्रयीं विद्यां प्रति प्रतीति च ब्राह्मणम् (*mityeṣā vāgiti śākapūṇirṛcaścahyakṣare parame vyavane dhīyante nānādevateṣu ca mantreṣvetaddha vā etadakṣaraṃ yatsarvāṃ trayīṃ vidyāṃ prati pratīti ca brāhmaṇam*) This is speech, says Shakapuni; for the Riks are placed in the imperishable, in the highest shelter, and in the mantras of various deities; this imperishable is that which pervades each and every part of the whole threefold knowledge: so also says the Brahmana (Kaushi-Bra-6-12 **NOTE** 10
+
+<!-- P3504309 -->
+ऋचो अक्षरे परमे व्योमन् यस्मिन् देवा अधि विश्वे निषेदुः (*ṛco akṣare parame vyoman yasmin devā adhi viśve niṣeduḥ*) The Riks are in the imperishable, in the highest heaven, in which all the gods have taken their seat. यस्तन्न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समासते (*yastanna veda kimṛcā kariṣyati ya ittadvidusta ime samāsate*) He who knows not that, what will he do with a Rik? Those who know it, they sit together here. (Atha. Sam. 9-24-8) (Rigveda Samhita 2-3-21)
+
+<!-- P3504310 -->
+He cites the mantra that sets forth the extreme praise of the syllable. It has been explained in three ways, by the alternatives of the sacrifice, the deity and the self, with reference to the Omkara, the sun and the self. First, following the view of the teacher Shakapuni, he speaks with reference to the sacrifice. All the deities are established in the Omkara, in the form of the Pranava, which belongs to all the Vedas indicated by the Rik. Since the Pranava is the cause of sound, those deities who are spoken of in the Riks and the rest are established through the mantra in all the syllables. There is nothing more excellent than the Pranava. By Shruti texts such as "Om is Brahman itself" [Mandukya], it is this Omkara that sets forth Brahman, who is beyond the three times. Since the many kinds of words are woven warp and woof in it, it is the vyoman, that is, the space of the heart. In the first measure, in the form of the letter a, the earth, Agni, the Rigveda and the dwellers of the earth-world are included. In the second measure, in the form of the letter u, the atmosphere, Vayu, the Yajus and all the dwellers of the atmosphere-world are included. In the third measure, in the form of the letter m, the heaven-world, the sun, the Sama and all the dwellers of the heaven-world are included. This the Shruti "the Omkara is all this" declares. Those who do not know the syllable, endowed with this greatness, what are they able to do with the Riks and the other mantras? The purport is that they can do nothing. He who has known all through the nature of the syllable, free from return, shines in his own nature. The purport is that, having entered the self whose nature is the Pranava, they shine like a fire with a quiet flame.
+
+<!-- P3504311 -->
+ऋचो अक्षरे परमे व्यवने यस्मिन्देवा अधिनिषण्णाः सर्वे। (*ṛco akṣare parame vyavane yasmindevā adhiniṣaṇṇāḥ sarve|*) The Riks are in the imperishable, in the highest shelter, in which all the gods are seated. यस्तन्न वेद किं स ऋचा (*yastanna veda kiṃ sa ṛcā*) He who knows not that, what will he do with a Rik; य इत्तद्वि- दुस्त इमे समासत इति विदुष उपदिशति। (*ya ittadvi- dusta ime samāsata iti viduṣa upadiśati|*) those who know it, these sit together: thus he instructs the learned. कतमत्तदेत- दक्षरमोमित्येषा वागिति शाकपूणिः (*katamattadeta- dakṣaramomityeṣā vāgiti śākapūṇiḥ*) Which is that imperishable? Om, this is speech, says Shakapuni. ऋचश्च ह्यक्षरे परमे व्यवने धीयंते नानादेवतेषु च मंत्रे- ष्वेतद्ध वा एतदक्षरं यत्सर्वां त्रयीं विद्यां प्रति प्रति—इति च ब्राह्मणम् (*ṛcaśca hyakṣare parame vyavane dhīyante nānādevateṣu ca mantre- ṣvetaddha vā etadakṣaraṃ yatsarvāṃ trayīṃ vidyāṃ prati prati—iti ca brāhmaṇam*) For the Riks are placed in the imperishable, in the highest shelter, and in the mantras of various deities; this imperishable is that which pervades each and every part of the whole threefold knowledge: so also says the Brahmana. 10
+
+<!-- P3504312 -->
+He explains the meaning of the mantra. The deities are established in the mantra. Since they are what the mantra sets forth, it is said that they are in the mantra. The mantra is established in the letters, and these in the syllable of the Pranava, which belongs to all the Vedas indicated by the Rik. According to the Shruti "what is not preceded by Om slips away", this syllable of the Pranava itself, as a subordinate part, pervades the many deities and the mantras. In the sense of each and every, the word pratI is doubled. This syllable alone is strung through all knowledge. Since the sense of each and every comes in stating the connection of the action with the whole, the purport is that the relation to the syllable holds for all.
+
+<!-- P3504313 -->
+ऋचो अक्षरे परमे व्योमन्यस्मिन्देवा आधि विश्वे निषेदुः (*ṛco akṣare parame vyomanyasmindevā ādhi viśve niṣeduḥ*) The Riks are in the imperishable, in the highest heaven, in which all the gods have taken their seat. यस्तन्न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समा- सते (*yastanna veda kimṛcā kariṣyati ya ittadvidusta ime samā- sate*) He who knows not that, what will he do with a Rik? Those who know it, they sit together here. 39
+
+<!-- P3504314 -->
+In this Supreme Self, who is set forth by the Vedas in which the Rik is chief, who is imperishable and is the most excellent protector, all the deities have taken refuge. The man who does not understand that the aim of the study of the Veda lies in knowing the highest truth obtains no benefit at all merely from reciting the Riks and the rest. Only the knowers who know this truth attain oneness with Brahman.
+
+<!-- P3504315 -->
+Three kinds of meaning can be given to this Rik. All the meanings follow the explanation of the word richah. For the word richah,
+
+<!-- P3504316 -->
+1) the Vedas, the Rigveda and the rest,
+
+<!-- P3504317 -->
+2) the orb of the sun, which is to be worshipped,
+
+<!-- P3504318 -->
+3) the living self, which is to be worshipped,
+
+<!-- P3504319 -->
+Sayana has shown that three kinds of meaning are possible. If the first meaning, the Vedas, Rigveda and the rest, is taken,
+
+<!-- P3504320 -->
+1) Richah: by the word rik are meant the four Vedas, having the rik as chief, together with their limbs, ऋक्प्रधानभूताः सांगापरविद्यात्मकाश्चत्वारो वेदाः उच्यंते (*ṛkpradhānabhūtāḥ sāṅgāparavidyātmakāścatvāro vedāḥ ucyante*) the four Vedas, having the Rik as chief and consisting of the lower knowledge with its limbs, are spoken of. These are called the lower knowledges. In the Mundaka Upanishad, showing the divisions of knowledge, it divides it into two groups, the higher knowledge and the lower knowledge, and says of them,
+
+<!-- P3504321 -->
+द्वे विद्ये वेदितव्ये इति ह स्म यद्ब्रह्मविदो वदंति परा चैवापरा च (*dve vidye veditavye iti ha sma yadbrahmavido vadanti parā caivāparā ca*) Two knowledges are to be known, so the knowers of Brahman say: the higher and the lower. तत्रापरा ऋग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा कल्पो व्याकरणं निरुक्तं छंदो ज्योतिषमिति (*tatrāparā ṛgvedo yajurvedaḥ sāmavedo 'tharvavedaḥ śikṣā kalpo vyākaraṇaṃ niruktaṃ chando jyotiṣamiti*) Of these the lower is the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda, phonetics, ritual, grammar, etymology, metre and astronomy. अथ परा यया तदक्षरमधिगम्यते (*atha parā yayā tadakṣaramadhigamyate*) Now the higher is that by which that imperishable is reached.
+
+<!-- P3504322 -->
+(Mu. U. 1-1-4, 5)
+
+<!-- P3504323 -->
+कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवतीति (*kasminnu bhagavo vijñāte sarvamidaṃ vijñātaṃ bhavatīti*) "Sir, by the knowing of what does all this become known?" When Shaunaka thus prayed to Angiras, "Teach me that truth by knowing which the knowledge of all truths comes", Angiras teaches Shaunaka the knowledge of Brahman, and, telling that there are two divisions in that knowledge, shows that the knowledge to be known by a man is of two kinds: one the higher knowledge and the other the lower knowledge. Of these, the Rigveda, Yajurveda, Samaveda, Atharvaveda, phonetics, ritual, grammar, etymology, metre and astronomy are the lower knowledge. And that by which the imperishable (the undying knowledge of Brahman) is reached is the higher knowledge. Thus he divided it into two parts. Sayana has explained तस्याः संबंदिनि अक्षरे (*tasyāḥ sambandini akṣare*) "in the syllable that belongs to it" as the Brahman in the form of the imperishable, which the Rik and the other works of the lower knowledge set forth, and has cited as the support of his commentary the passage "There the lower is the Rigveda ...". Here one more point must be noted.
+
+<!-- P3504324 -->
+When Shankaracharya wrote a commentary on the passage "There the lower is the Rigveda ...", he imagined an objection there and gave an answer to it. "ननु कस्मिन्न्विदिते सर्वविद्भवतीति शौनकेन पृष्टं (*nanu kasminnvidite sarvavidbhavatīti śaunakena pṛṣṭaṃ*) Was it not asked by Shaunaka: by the knowing of what does one become all-knowing? तस्मिन् वक्तव्येऽस्पृष्टमाहांगिरा द्वे विद्ये इत्यादि (*tasmin vaktavye 'spṛṣṭamāhāṅgirā dve vidye ityādi*) When that was to be told, Angiras said what was not asked: two knowledges, and so on." If the objection arises that, when he was asked to teach only the one knowledge by knowing which the truth of Brahman is known, Angiras spoke of two knowledges that were not asked about, the answer is to be understood as follows. "नैष दोषः (*naiṣa doṣaḥ*) This is no fault, क्रमापेक्षत्वात्प्रतिवचनस्य (*kramāpekṣatvātprativacanasya*) because the reply depends on order. अपरा हि विद्या अविद्या सा निराकर्तव्या (*aparā hi vidyā avidyā sā nirākartavyā*) For the lower knowledge is ignorance, and it is to be set aside. तद्विषये हि विदिते न कश्चित्तत्त्वतः विदितं स्यादिति (*tadviṣaye hi vidite na kaścittattvataḥ viditaṃ syāditi*) For when its subject is known, nothing would be known in truth. निराकृत्य हि पूर्वपक्षं पश्चात् सिद्धांतो वक्तव्यो भवतीति न्यायात् (*nirākṛtya hi pūrvapakṣaṃ paścāt siddhānto vaktavyo bhavatīti nyāyāt*) By the rule that, having set aside the opponent's view, the established conclusion is to be stated afterwards."
+
+**Progress note:** Done through PDF page 760
