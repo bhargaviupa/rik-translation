@@ -15859,4 +15859,119 @@ in such Upanishadic sentences also, the word dhira means धीमान् प�
 <!-- P3505217 -->
 सुपर्णाः (*suparṇāḥ*) The word suparna is read among the names of rays (Ni. 2-15) and among the names of horses (Ni. 2-27), and it is also used in the meanings bird, arrow and so on. Whatever meaning is stated, it gives the idea of beautiful flight, that is, one that moves charmingly. For example,
 
-**Progress note:** Done through PDF page 886
+<!-- done W0175 (PDF pp. 886-891) -->
+<!-- P3505218 -->
+वि सुपर्णो अंतरिक्षाण्यख्यद्गभीरवेपा असुरः सुनीथः (*vi suparṇo antarikṣāṇyakhyadgabhīravepā asuraḥ sunīthaḥ*) The bird of beautiful wings has surveyed the spaces of the atmosphere, the deeply trembling, lordly, well-leading one. क्वे (*kve*) Where **NOTE** now सूर्यः कश्चिकेत कतमां द्यां रश्मिरस्या ततान (*sūryaḥ kaściketa katamāṃ dyāṃ raśmirasyā tatāna*) is the sun? Who has understood it? Which heaven has his ray stretched over?
+
+<!-- P3505219 -->
+(Rigveda Samhita 1-35-2)
+
+<!-- P3505220 -->
+In this verse there is a description of a ray which has a deep vibration, pervades the whole atmosphere and is wonderfully attractive. The word suparna here refers to the ray. It shows the special quality of the ray by the words शोभनपतना रश्मयः (*śobhanapatanā raśmayaḥ*) (the rays of beautiful flight). In the same way,
+
+<!-- P3505221 -->
+इंद्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान् (*indraṃ mitraṃ varuṇamagnimāhuratho divyaḥ sa suparṇo garutmān*) They call him Indra, Mitra, Varuna, Agni; and he is the heavenly bird of beautiful wings, Garutman. एकं सद्विप्रा बहुधा वदंत्यग्निं यमं मातरिश्वानमाहुः (*ekaṃ sadviprā bahudhā vadantyagniṃ yamaṃ mātariśvānamāhuḥ*) The one that is, the wise speak of in many ways; they call him Agni, Yama, Matarishvan.
+
+<!-- P3505222 -->
+(Rigveda Samhita 1-164-46)
+
+<!-- P3505223 -->
+In this verse, the 46th of this same hymn, सुपतनः गुरुत्मान् (*supatanaḥ gurutmān*) (of beautiful flight, Garutman) refers to a bird, Garuda, of attractive movement through the sky. And in the verse explained earlier (164-20) too it is stated that the special quality of an ordinary bird is described. Likewise,
+
+<!-- P3505224 -->
+उक्षा समुद्रो अरुषः सुपर्णः पूर्वस्य योनिं पितुरा विवेश (*ukṣā samudro aruṣaḥ suparṇaḥ pūrvasya yoniṃ piturā viveśa*) The bull, the ocean, the ruddy bird of beautiful wings, has entered the womb of the former father. मध्ये दिवो निहितः पृश्निरश्मा वि चक्रमे रजसस्पात्यंता (*madhye divo nihitaḥ pṛśniraśmā vi cakrame rajasaspātyantā*) Placed in the middle of heaven, the dappled stone has strode across, guarding the ends of the realm.
+
+<!-- P3505225 -->
+(5-42-3)
+
+<!-- P3505226 -->
+Here it is explained as the ocean (the atmosphere) of beautiful movement, and
+
+<!-- P3505227 -->
+सुपर्ण वस्ते मृगो अस्या दंतो गोभिः संनद्धा पतति प्रसूता (*suparṇa vaste mṛgo asyā danto gobhiḥ saṃnaddhā patati prasūtā*) The bird of beautiful wings clothes itself; the beast is her tooth; bound with cow-hide she flies, let loose.
+
+<!-- P3505228 -->
+(Rigveda Samhita 6-75-11)
+
+<!-- P3505229 -->
+In this verse, which is quoted in the Nirukta (Ni. 9-19), it is explained as an arrow of beautiful flight. In the verse under discussion, in the view concerning the deities it is explained as rays of beautiful flight, and in the view concerning the self as senses of beautiful flight. When it is said सुपर्णा अभिस्वरंति (*suparṇā abhisvaranti*) (the suparnas sing out toward), what ideas are suggested in the view concerning the deities and in the view concerning the self must be examined.
+
+<!-- P3505230 -->
+The author of the Nirukta has explained the word अभिस्वरंति (*abhisvaranti*) as अभिप्रयंति (*abhiprayanti*) (they go toward). Durgacharya, explaining this, states that it is formed from the root स्वृ (*svṛ*) in the sense of heating (the root svr in the senses of sound and heat), and the meaning is that they cause all beings to be heated. That is, by drawing out the sap that is in the earth they cause the earth to be heated. This does not appear so pleasing. Therefore he shows another derivation of it also, अथ अभिमुख्येन रसान् गृहीत्वा आदित्यमंडलं प्रयांति (*atha abhimukhyena rasān gṛhītvā ādityamaṇḍalaṃ prayānti*) (or, taking the saps by facing toward them, they go to the orb of the sun), and gives the second meaning that they draw the sap and go toward the orb of the sun. In both these meanings the taking of sap is the chief point, but according to the first explanation it applies to the heating of the earth. Here, however, since the devotion of the rays to the protection of the world is described, it is proper that, for the performance of that duty and from knowledge of their duty (vidatha), they carry that sap to the sun and unite it with him so as to favour the falling of rain again. In the Rigveda Samhita this word is used in two meanings. First, रथानां न ये (*rathānāṃ na ye*) **NOTE** 1 राः सनाभयो जिगीवांसो न शूरा अभिव्यवः (*rāḥ sanābhayo jigīvāṃso na śūrā abhivyavaḥ*) like the chariots, of one nave, like conquering heroes, वरेयवो न मर्या घृतप्रुषोऽभिस्वर्तारो अर्कं न सुष्टुभः (*vareyavo na maryā ghṛtapruṣo 'bhisvartāro arkaṃ na suṣṭubhaḥ*) like men desiring wooers, sprinkling ghee, they sing out the hymn like good praisers.
+
+<!-- P3505231 -->
+(Rigveda Samhita 10-74-4)
+
+<!-- P3505232 -->
+In this verse अभिस्वर्तार अभितः शब्दयितारः (*abhisvartāra abhitaḥ śabdayitāraḥ*) (abhisvartarah: those who sound all around) is explained as those who recite words of praise; therefore the word abhisvara means a word of praise. In the same way,
+
+<!-- P3505233 -->
+नेमिं नमंति चक्षसा मेषं विप्रा अभिस्वरा (*nemiṃ namanti cakṣasā meṣaṃ viprā abhisvarā*) The wise bow Nemi with their eye, the ram, with the song of praise; सुदीतयो वो अद्रुहोऽपि कर्णे तरस्विनः सम्मृक्षभिः (*sudītayo vo adruho 'pi karṇe tarasvinaḥ sammṛkṣabhiḥ*) you of good light, without malice, the swift ones, into the ear, by the cleansers.
+
+<!-- P3505234 -->
+(Rigveda Samhita 8-92-12)
+
+<!-- P3505235 -->
+Here too अभिस्वरा अभिस्वरणेन स्तोत्रेण (*abhisvarā abhisvaraṇena stotreṇa*) (abhisvara: by praise, by singing out) means by a hymn of praise. Besides this, it is also used in the sense of mutual following.
+
+<!-- P3505236 -->
+एकपाद्भ्यो द्विपदो वि चक्रमे द्विपात्त्रिपादमभ्येति पश्चात् (*ekapādbhyo dvipado vi cakrame dvipāttripādamabhyeti paścāt*) The two-footed has stepped forth beyond the one-footed; the two-footed goes toward the three-footed afterward; चतुष्पादेति द्विपदामभिस्वरे संपश्यन् पंक्तिरुपतिष्ठमानः (*catuṣpādeti dvipadāmabhisvare sampaśyan paṅktirupatiṣṭhamānaḥ*) the four-footed comes, seeing the two-footed in mutual approach, the pankti verse standing by.
+
+<!-- P3505237 -->
+(Rigveda Samhita 10-117-8)
+
+<!-- P3505238 -->
+In this verse, to explain that the superior and the inferior exist by mutual dependence and mutual following, it is described by अभिस्वरे संपश्यन् (*abhisvare sampaśyan*) (seeing in approach). Here the word abhisvara means approaching. The meaning is: go facing, or go following. In the verse under discussion it can apply in both these meanings. How?
+
+<!-- P3505239 -->
+शीर्ष्णः क्षीरं दुह्रते गावो अस्य विप्रं वसाना उदकं पदापुः (*śīrṣṇaḥ kṣīraṃ duhrate gāvo asya vipraṃ vasānā udakaṃ padāpuḥ*) His cows milk the milk from the head; clothed in a wise one, they have reached the water with their foot.
+
+<!-- P3505240 -->
+(Rigveda Samhita 1-164-7)
+
+<!-- P3505241 -->
+As explained in the previous verse of this same hymn, the rays of the sun, in carrying out the sun's duty, serve him, pouring down water and again drawing up water and uniting it with the sun. And, knowing his inclination, they perform their duties. As it is described that they draw water from the earth, go toward him and again make it favourable for the falling of rain, here too in अमृतस्य भागं अभिस्वरंति (*amṛtasya bhāgaṃ abhisvaranti*) the meaning may be that they draw in the portion of water (knowing their duty) and unite it with him; or it may be that by their hymn of praise, which is their service, and by approaching him together with the water, they urged him to pour down rain again.
+
+<!-- P3505242 -->
+अमृतस्य (*amṛtasya*) In the view concerning the deities the word amrita is explained as water. The author of the Nirukta has read this word among the names of water (Ni. 2-24). And also when stating the explanation of this verse he has explained it just as उदकस्य (*udakasya*) (of water) (Ni. 3-12).
+
+<!-- P3505243 -->
+तस्यॆ ये प्रांचो रश्मयः (*tasyè ye prāñco raśmayaḥ*) Of him, the rays that are eastward, ... ता अमृता आप्तः (*tā amṛtā āptaḥ*) those are the immortal waters. (Chh. U. 2-1-2)
+
+<!-- P3505244 -->
+Thus in the Chandogya Upanishad, in making known the relation that the sun has to the waters, the word आपः (*āpaḥ*) (waters) has the epithet अमृताः (*amṛtāḥ*) (immortal). Shankaracharya has explained this as अमृतार्थत्वादत्यंतरसवत्य आपो भवंति (*amṛtārthatvādatyantarasavatya āpo bhavanti*) (because of having the sense of immortality, the waters become exceedingly full of sap). Continuing this,
+
+<!-- P3505245 -->
+In the view concerning the self: just as the author of the Nirukta has explained अमरणधर्मणः (*amaraṇadharmaṇaḥ*) (of the nature of non-dying) ज्ञानस्य (*jñānasya*) (of knowledge), Sayana also has explained it, and has stated one distinction. Explaining अत्र विषयावच्छिन्नचैतन्यं अमृत मित्युच्यते (*atra viṣayāvacchinnacaitanyaṃ amṛta mityucyate*) (here consciousness limited by its object is called immortal), he has shown the difference between consciousness limited by its object and consciousness limited by a mental modification. This explanation is like
+
+<!-- P3505246 -->
+द्वे अक्षरे ब्रह्मपरे त्वनंते विद्याविद्ये निहिते यत्र गूढे (*dve akṣare brahmapare tvanante vidyāvidye nihite yatra gūḍhe*) In the imperishable, infinite, supreme Brahman, knowledge and ignorance are placed, hidden there. क्षरं त्वविद्या ह्यमृतं तु विद्या विद्याविद्ये ईशते यस्तु सोन्यः (*kṣaraṃ tvavidyā hyamṛtaṃ tu vidyā vidyāvidye īśate yastu sonyaḥ*) Ignorance is perishable, knowledge is immortal; but he who rules over knowledge and ignorance is another. (Shve. U. 5-1)
+
+<!-- P3505247 -->
+Knowledge and ignorance are placed in the imperishable and infinite supreme Brahman. Of these, ignorance is perishable; knowledge is immortal. Just as this difference is shown, so here too the difference is shown between consciousness limited by its object and consciousness limited by a mental modification. The self is the basis of both. For that very reason, by यत्र यस्मिन्नात्मनि अभिस्वरंति (*yatra yasminnātmani abhisvaranti*) (where, in which self, they sing out), the one self, which is the one basis of both, is described.
+
+<!-- P3505248 -->
+अनिमेषं (*animeṣaṃ*) The word means unceasingly in the meaning referring to water, and free from closing of the eyes in the meaning referring to knowledge.
+
+<!-- P3505249 -->
+धीरः पाकमत्रा विवेश (*dhīraḥ pākamatrā viveśa*) Sayana has explained this in two ways. First: स परमेश्वरः धीरः समाधिनिष्ठः सर्वदा अविक्रियो मां पाकं परि पक्वमनस्कं योगादिना अपगतरजस्तमस्कत्वेन दर्पणवदतिनिर्मलसत्त्वोद्रिक्तमनस्कं मां आ विवेश (*sa parameśvaraḥ dhīraḥ samādhiniṣṭhaḥ sarvadā avikriyo māṃ pākaṃ pari pakvamanaskaṃ yogādinā apagatarajastamaskatvena darpaṇavadatinirmalasattvodriktamanaskaṃ māṃ ā viveśa*) That Supreme Lord, wise, established in concentration, always unchanging, entered me, the mature one, whose mind has been matured by yoga and the like, whose rajas and tamas have departed, whose mind is, like a mirror, exceedingly pure and filled with sattva. That is, the Supreme Lord, established in concentration, destroying the qualities of rajas and tamas by good practices such as yoga, has entered me, who am matured, filled with the quality of sattva and exceedingly pure like a mirror. And secondly,
+
+<!-- P3505250 -->
+यद्वा (*yadvā*) or else आपरिपक्वमनाः अहं पूर्वं अज्ञानदशायां मदन्यः ईश्वरोऽस्तीति अविद्वान् ततः परमस्मि कश्चित्सर्वज्ञः (*āparipakvamanāḥ ahaṃ pūrvaṃ ajñānadaśāyāṃ madanyaḥ īśvaro 'stīti avidvān tataḥ paramasmi kaścitsarvajñaḥ*) I, of immature mind, formerly in the state of ignorance, not knowing, thinking "the Lord is other than I," then, "I am a certain all-knowing one beyond," पश्चाद्गुरुशास्त्राभ्यां स एवाहमस्मीति मत्वा (*paścādguruśāstrābhyāṃ sa evāhamasmīti matvā*) afterward, by the teacher and the scriptures, thinking "I am that very one," परिपूर्णः (*paripūrṇaḥ*) became complete. He has stated that the meaning is that in the earlier stage of the pursuit of knowledge one holds the notion of difference, "I am different, the Lord is different," and afterward, by study of the scriptures and the teaching of the teacher, one attains oneness with the Lord by the idea अहमस्मि (*ahamasmi*) (I am). **NOTE** How the word paka can mean one of immature mind was explained in the 5th verse of this same hymn, when explaining the sentence पाकः पृच्छामि मनसा विजानन् (*pākaḥ pṛcchāmi manasā vijānan*) (I ask, being immature, knowing in mind). The author of the Nirukta also, explaining this, has stated पाकः पक्तव्यो भवति विपक्वप्रज्ञ आत्मेत्यात्मगति माचष्टे (*pākaḥ paktavyo bhavati vipakvaprajña ātmetyātmagati mācaṣṭe*) (paka means one to be matured; the self is of fully matured wisdom; thus he describes the course of the self).
+
+<!-- P3505251 -->
+यस्मिन्वृक्षे मध्वदः सुपर्णा निविशंते सुवते चाधि विश्वे (*yasminvṛkṣe madhvadaḥ suparṇā niviśante suvate cādhi viśve*) In which tree the honey-eating birds of beautiful wings settle and bring forth all above, तस्येदाहुः पिप्पलं स्वाद्वग्रे तन्नोन्नशद्यः पितरं न वेद (*tasyedāhuḥ pippalaṃ svādvagre tannonnaśadyaḥ pitaraṃ na veda*) of that they say the fruit is sweet; he does not attain it who does not know the father. (22)
+
+<!-- P3505252 -->
+In the tree in the form of the sun, into which the rays that partake of water enter at the time of night, and which at the time of rising again spread the light of the sun over all the worlds, the knowers of the truth call the fruit that protects that same sun full of sap and better than all other fruits. The man who does not know, by worship and the like, the sun who protects the world does not obtain that fruit.
+
+<!-- P3505253 -->
+Here, in the view concerning the deities the sun is praised, and in the view concerning the self the self is praised. Those who worship by worship and the like that sun into whom the rays enter at the time of night and from whom they again spread his light to the world at the time of rising will enjoy the fruit that is on the tree in the form of the sun, extremely sweet and best of all the other fruits; and for the others it is not obtainable; so it is said. By the words पितरः न वेद (*pitaraḥ na veda*) (does not know the father) importance is given to knowledge. It is made known that knowledge of the nature of the sun is quite necessary for the tasting of that fruit. This is the view concerning the deities. In the view concerning the self,
+
+<!-- P3505254 -->
+यस्मिन्परमात्मनि वृक्षे सुपर्णाः शोभनगमनानींद्रियाणि मध्वदः ज्ञानस्यात्त्वाणि निविशंते स्वापकाले स्वस्वविषयेभ्यः प्रतिनिवृत्तानि पुनः प्रबोधकाले (*yasminparamātmani vṛkṣe suparṇāḥ śobhanagamanānīndriyāṇi madhvadaḥ jñānasyāttvāṇi niviśante svāpakāle svasvaviṣayebhyaḥ pratinivṛttāni punaḥ prabodhakāle*) In which Supreme Self, the tree, the suparnas, the senses of beautiful movement, the eaters of the honey, that is, the eaters of knowledge, settle at the time of sleep, turned back from their own objects, and again at the time of waking, above all, सुवते स्वस्वविषयान् लभंते (*suvate svasvaviṣayān labhante*) they bring forth, they obtain their own objects. तस्य परमात्मनः पिप्पलं पालकं (*tasya paramātmanaḥ pippalaṃ pālakaṃ*) Of that Supreme Self the pippala is the protecting one, and so on.
+
+<!-- P3505255 -->
+The nature of that Supreme Self, in the tree in the form of the Supreme Self in which the senses, which move easily and enjoy the tasting of knowledge, turn back at the time of sleep from their objects and are dissolved in the self itself, and afterward at the time of waking again come into contact with their objects, is the fruit obtainable by experience of it, extremely sweet and best of all other fruits. But for whom is the enjoyment of this fruit possible, or for whom is it not obtainable? It is यः पितरं न वेद तन्नोन्नशत् (*yaḥ pitaraṃ na veda tannonnaśat*) (he who does not know the father does not attain it). The meaning is that it is obtained by one who knows the nature of this protecting Supreme Self, and not by the ignorant who does not know it. In the same way, there are many passages in the Samhita and in the Aranyakas and others where the identity of the sun and the Supreme Self is stated and a description and praise of one form occurs. For example: मरीचयः स्वायंभुवाः (*marīcayaḥ svāyambhuvāḥ*) the Marichis, born of the Self-existent; यो शरीराण्यकल्पयन् (*yo śarīrāṇyakalpayan*) who fashioned the bodies; ते ते देहं कल्पयंतु मा च ते ख्यास्म तीरिषत् (*te te dehaṃ kalpayantu mā ca te khyāsma tīriṣat*) may they fashion your body for you, and may harm not reach you **NOTE**; उत्तिष्ठत मास्वप्त (*uttiṣṭhata māsvapta*) arise, do not sleep; अग्निमिच्छध्वं भारताः (*agnimicchadhvaṃ bhāratāḥ*) seek Agni, O Bharatas; राज्ञः सोमस्य तृप्तासः (*rājñaḥ somasya tṛptāsaḥ*) satisfied with king Soma; सूर्येण सयुजोषसः (*sūryeṇa sayujoṣasaḥ*) united in delight with the sun; युवा सुवासाः (*yuvā suvāsāḥ*) the young one, well clothed; अष्टाचक्रा नवद्वारा (*aṣṭācakrā navadvārā*) with eight wheels and nine doors; देवनां पूरयोध्या (*devanāṃ pūrayodhyā*) the unconquerable city of the gods; तस्याग्ं हिरण्मयः कोशः (*tasyāgṃ hiraṇmayaḥ kośaḥ*) its golden sheath; स्वर्गो लोको ज्योतिषावृतः (*svargo loko jyotiṣāvṛtaḥ*) the heavenly world enveloped in light; यो वै तां ब्रह्मणो वेद (*yo vai tāṃ brahmaṇo veda*) he who knows that city of Brahman; अमृतेनावृतां पुरीं (*amṛtenāvṛtāṃ purīṃ*) the city enveloped in immortality; तस्मै ब्रह्मच ब्राह्मच (*tasmai brahmaca brāhmaca*) to him Brahma and the Brahmins; आयुः कीर्तिं प्रजां ददुः (*āyuḥ kīrtiṃ prajāṃ daduḥ*) gave long life, fame and offspring; विभ्राजमानाग्ं हरिणीं (*vibhrājamānāgṃ hariṇīṃ*) the shining, golden one; यशसा संपरीवृतां (*yaśasā samparīvṛtāṃ*) surrounded by glory; पुरग्ं हिरण्मयीं ब्रह्मा (*puragṃ hiraṇmayīṃ brahmā*) the golden city, Brahma. (Tai. A. 1-27-33)
+
+**Progress note:** Done through PDF page 891
