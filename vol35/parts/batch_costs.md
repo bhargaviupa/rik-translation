@@ -40,5 +40,5 @@
 | vol35 windows 181-185 | agent sonnet | 225,065 tokens | |
 | vol35 windows 186-190 | agent sonnet | 232,825 tokens | |
 | vol35 windows 191-195 | agent sonnet | 217,475 tokens | |
-| vol35 windows 196-200 | agent sonnet | (see hand-back) | |
-| vol35 window 201 | agent sonnet | (pending) | |
+| vol35 windows 196-200 | agent sonnet | 199,092 tokens | |
+| vol35 window 201 | agent sonnet | 70,070 tokens | |
