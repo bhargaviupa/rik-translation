@@ -13154,4 +13154,158 @@ Sayana has shown that three kinds of meaning are possible. If the first meaning,
 <!-- P3504324 -->
 When Shankaracharya wrote a commentary on the passage "There the lower is the Rigveda ...", he imagined an objection there and gave an answer to it. "ननु कस्मिन्न्विदिते सर्वविद्भवतीति शौनकेन पृष्टं (*nanu kasminnvidite sarvavidbhavatīti śaunakena pṛṣṭaṃ*) Was it not asked by Shaunaka: by the knowing of what does one become all-knowing? तस्मिन् वक्तव्येऽस्पृष्टमाहांगिरा द्वे विद्ये इत्यादि (*tasmin vaktavye 'spṛṣṭamāhāṅgirā dve vidye ityādi*) When that was to be told, Angiras said what was not asked: two knowledges, and so on." If the objection arises that, when he was asked to teach only the one knowledge by knowing which the truth of Brahman is known, Angiras spoke of two knowledges that were not asked about, the answer is to be understood as follows. "नैष दोषः (*naiṣa doṣaḥ*) This is no fault, क्रमापेक्षत्वात्प्रतिवचनस्य (*kramāpekṣatvātprativacanasya*) because the reply depends on order. अपरा हि विद्या अविद्या सा निराकर्तव्या (*aparā hi vidyā avidyā sā nirākartavyā*) For the lower knowledge is ignorance, and it is to be set aside. तद्विषये हि विदिते न कश्चित्तत्त्वतः विदितं स्यादिति (*tadviṣaye hi vidite na kaścittattvataḥ viditaṃ syāditi*) For when its subject is known, nothing would be known in truth. निराकृत्य हि पूर्वपक्षं पश्चात् सिद्धांतो वक्तव्यो भवतीति न्यायात् (*nirākṛtya hi pūrvapakṣaṃ paścāt siddhānto vaktavyo bhavatīti nyāyāt*) By the rule that, having set aside the opponent's view, the established conclusion is to be stated afterwards."
 
-**Progress note:** Done through PDF page 760
+<!-- done W0149 (PDF pp. 760-765) -->
+<!-- P3504325 -->
+There is no fault in this. There is an order in giving the answer. First the division of knowledge is shown, and in it the lower knowledge is truly ignorance and not the knowledge that teaches the truth. By knowing its subject one does not come to know the truth of Brahman. Therefore, setting aside the ignorance in the form of the lower knowledge, which is not a means of knowledge of the truth, he taught the higher knowledge, which is the true means of knowledge of the truth: so the answer has been given. But here the question naturally arises whether the lower knowledge of the Rik and the rest is to be set aside. There is a difference of opinion on this. One view is that, because the lower knowledge is concerned solely with action and leads to a fruit that is not lasting, being aimed at the fruit of action, it is of no help to knowledge of the truth. [Or one of the different views of the same sage.] But another view is that action is what comes before knowledge, that it too becomes a means to knowledge, and that therefore the knowledge of the lower knowledge, in which action is chief, is indispensable. For Shankaracharya's saying that the lower knowledge is ignorance there is also the support of a Shruti text. For example, in the Ishavasya Upanishad the two divisions, knowledge and ignorance, are explained as follows.
+
+<!-- P3504326 -->
+अन्यदेवाहुर्विद्यया अन्यदाहुरविद्यया (*anyadevāhurvidyayā anyadāhuravidyayā*) One thing, they say, comes from knowledge, another, they say, from ignorance. इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे (*iti śuśruma dhīrāṇāṃ ye nastadvicacakṣire*) So we have heard from the wise who explained it to us.
+
+<!-- P3504327 -->
+(Isha. U. 10)
+
+<!-- P3504328 -->
+Those who know say that one fruit is attainable by knowledge and another fruit by ignorance. If it is asked which is the fruit of knowledge and which the fruit of ignorance,
+
+<!-- P3504329 -->
+कर्मणा पितृलोको विद्यया देवलोकः (*karmaṇā pitṛloko vidyayā devalokaḥ*) By action the world of the fathers, by knowledge the world of the gods.
+
+<!-- P3504330 -->
+(Bri. U. 1-5-16)
+
+<!-- P3504331 -->
+Shankaracharya, writing the commentary on the Ishavasya Upanishad sentence he cited, has told us that here too it is said, as in the Brihadaranyaka Upanishad, that by knowledge the world of the gods is attained, and by ignorance, that is, by action, the world of the fathers.
+
+<!-- P3504332 -->
+विद्यां चाविद्यां च यस्तद्वेदोभययुग्ं सह (*vidyāṃ cāvidyāṃ ca yastadvedobhayayugṃ saha*) He who knows knowledge and ignorance both together, अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते (*avidyayā mṛtyuṃ tīrtvā vidyayāmṛtamaśnute*) having crossed over death by ignorance, attains immortality by knowledge.
+
+<!-- P3504333 -->
+(Isha. U. 11)
+
+<!-- P3504334 -->
+He who, joining together knowledge and ignorance, that is, knowledge of the deity and the performance of action, understands the knowledge of both, comes in due order to the connection with a single aim of man. Having crossed over death in the form of action by the practice of action, he afterwards obtains immortality by the knowledge of the deity: so it is said.
+
+<!-- P3504335 -->
+Thus the very lower knowledge which has been said to be ignorance, to be set aside, and not to be a means of knowledge of Brahman, is in some places said to yield the knowledge of action, which is a means to the aim of man, and by the performance of that action the way is to be prepared for the knowledge of the deity as well. Moreover, the Riks do not praise action alone; they also praise the nature of the Supreme Person. For example,
+
+<!-- P3504336 -->
+तावानस्य महिमा ततो ज्यायांश्च पूरुषः। (*tāvānasya mahimā tato jyāyāṃśca pūruṣaḥ|*) So great is his greatness, and greater than that is the Person. पादोऽस्य सर्वा भूतानि त्रिपादस्यामृतं दिवीति (*pādo 'sya sarvā bhūtāni tripādasyāmṛtaṃ divīti*) All beings are a quarter of him; his three quarters are the immortal in heaven.
+
+<!-- P3504337 -->
+(Chha. U. 3-12-5)
+
+<!-- P3504338 -->
+This Rik is cited in the Chandogya Upanishad, with the words "this too was said by a Rik" **NOTE**, to tell that the greatness of this Supreme Person is praised in the Rik (Chha. U. 3-12-5). But in the Rik Samhita the order of the words in this Rik is somewhat different.
+
+<!-- P3504339 -->
+एतावानस्य महिमातो ज्यायांश्च पूरुषः (*etāvānasya mahimāto jyāyāṃśca pūruṣaḥ*) So great is his greatness, and greater than that is the Person. पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि (*pādo 'sya viśvā bhūtāni tripādasyāmṛtaṃ divi*) All beings are a quarter of him; his three quarters are the immortal in heaven.
+
+<!-- P3504340 -->
+(Rigveda Samhita 10-90-3)
+
+<!-- P3504341 -->
+The nature of Brahman, called Gayatri, is described in this Rik. All beings are in the worldly creation in one fourth of it. The remaining three fourths remain immortal in the world of heaven. In the same manner, in the Brihadaranyaka and other texts too there are many contexts in which Rik sentences are cited and the Supreme Person is described.
+
+<!-- P3504342 -->
+तदेतदृचाभ्युक्तं (*tadetadṛcābhyuktaṃ*) This too has been said by a Rik: एष स नित्यो महिमा ब्राह्मणस्य न वर्धते कर्मणा नो कनीयान् (*eṣa sa nityo mahimā brāhmaṇasya na vardhate karmaṇā no kanīyān*) This is the eternal greatness of the knower of Brahman; it does not grow by action, nor does it diminish. तस्यैव स्यात्पदवित्तं विदित्वा न लिप्यते कर्मणा पापकेन (*tasyaiva syātpadavittaṃ viditvā na lipyate karmaṇā pāpakena*) One should know its very path; having known it, one is not stained by evil action.
+
+<!-- P3504343 -->
+(Bri. U. 4-4-23)
+
+<!-- P3504344 -->
+The eternal greatness of Brahman neither increases nor decreases by action. He who knows this truth of Brahman has no attachment to action and is free from the fault of it. Such mantras are shown as the basis for setting forth the truth of Brahman. But in some contexts, although mantras are recited with the words "said by a Rik", they may be actual Rigveda mantras, or there may be slight changes in the order of the words. One example of this has been given above (Chha. U. 3-12-5; Rigveda Samhita 10-90-3). Likewise it can be seen in the Mundaka and other Upanishads (Mu. U. 3-2-10 ; Pra. 1-7).
+
+<!-- P3504345 -->
+Therefore, if the word richah in the present Rik is taken, as Sayana says, to mean the lower knowledge, then the lower knowledge also has the meaning of ignorance (action). If this lower knowledge, in which action is chief, were not connected with knowledge, then, as Shankaracharya says, it would have to be set aside. But since here the meaning is ऋचः संबंधिनि अक्षरे (*ṛcaḥ sambandhini akṣare*) "in the imperishable that belongs to the Rik", the meaning can be said to be the imperishable set forth by the mantras in the Chandogya and the other texts cited above. Whenever the Upanishads set forth the chief point in explaining the truth of Brahman, they cite Rik mantras with the words तदेतदृचाभ्युक्तं (*tadetadṛcābhyuktaṃ*) "this too has been said by a Rik" and continue their explanations.
+
+<!-- P3504346 -->
+अक्षरे—अदृश्यादिगुणके—क्षरणरहिते अनश्वरे नित्ये सर्वत्र व्याप्ते ब्रह्मणि (*akṣare—adṛśyādiguṇake—kṣaraṇarahite anaśvare nitye sarvatra vyāpte brahmaṇi*) In the imperishable, which has the quality of being unseen and the like, free from flowing away, undying, eternal, pervading everywhere: in Brahman. अक्षरशब्दस्य ब्रह्मवाचकत्वं (*akṣaraśabdasya brahmavācakatvaṃ*) The word akshara denotes Brahman. The word akshara means the Supreme Brahman, who is not perishable, who is eternal and who pervades everywhere. आक्षरशब्दस्य ब्रह्मवाचकत्वं (*ākṣaraśabdasya brahmavācakatvaṃ*) Sayana has cited many Upanishad sentences to show that in the Upanishads the word akshara is used as a synonym of the word Brahman.
+
+<!-- P3504347 -->
+अथ परा यया तदक्षरमधिगम्यते (*atha parā yayā tadakṣaramadhigamyate*) Now the higher is that by which that imperishable is reached.
+
+<!-- P3504348 -->
+(Mu. 1-1-5)
+
+<!-- P3504349 -->
+By the higher knowledge, which teaches the truth of Brahman, the nature of this imperishable is known. Its nature is this: यत्तदद्रेश्यमग्राह्यमगोत्रमवर्णमचक्षुःश्रोत्रं तदपाणिपादं (*yattadadreśyamagrāhyamagotramavarṇamacakṣuḥśrotraṃ tadapāṇipādaṃ*) That which is unseen, ungraspable, without family, without colour, without eyes and ears, without hands and feet, नित्यं विभुं सर्वगतं सुसूक्ष्मं तदव्ययं यद्भूतयोनिं परिपश्यंति धीराः (*nityaṃ vibhuṃ sarvagataṃ susūkṣmaṃ tadavyayaṃ yadbhūtayoniṃ paripaśyanti dhīrāḥ*) eternal, all-pervading, omnipresent, exceedingly subtle, that imperishable which the wise perceive as the source of beings.
+
+<!-- P3504350 -->
+(Mu. 1-1-6)
+
+<!-- P3504351 -->
+It is beyond the range of perception, beyond grasping, without connection, without colour, without eyes and ears, without hands and feet; and it is eternal, all-pervading, omnipresent and undecaying. The wise know it as the place of origin of all beings.
+
+<!-- P3504352 -->
+परमोवाक्षरं प्रतिपद्यते स यो ह वै तदच्छायमशरीरमलोहितं शुभ्रमक्षरं वेदयते यस्तु सोम्य (*paramovākṣaraṃ pratipadyate sa yo ha vai tadacchāyamaśarīramalohitaṃ śubhramakṣaraṃ vedayate yastu somya*) He attains the supreme imperishable; he who indeed knows that shadowless, bodiless, colourless, pure imperishable; and he, O gentle one, ...
+
+<!-- P3504353 -->
+(Prashna. 4-10)
+
+<!-- P3504354 -->
+स होवाचैतद्वै तदक्षरं गार्गि ब्राह्मणा अभिवदंत्यस्थूलमनण्वह्रस्वमदीर्घ- मलोहितमस्नेहं (*sa hovācaitadvai tadakṣaraṃ gārgi brāhmaṇā abhivadantyasthūlamanaṇvahrasvamadīrgha- malohitamasnehaṃ*) He said: This indeed is that imperishable, O Gargi, which the Brahmanas speak of as not gross, not subtle, not short, not long, not red, not moist, न तदश्नाति किंचन न तदश्नाति कश्चन (*na tadaśnāti kiñcana na tadaśnāti kaścana*) it eats nothing, and no one eats it.
+
+<!-- P3504355 -->
+(Bri. U. 3-8-8)
+
+<!-- P3504356 -->
+This imperishable, which is the supreme truth, is neither gross nor small, neither short nor long, nor red in colour (like fire), nor moist (like water); it is free from old age and death. Thus it is described in the Prashna, Brihadaranyaka and other Upanishads.
+
+<!-- P3504357 -->
+अक्षरं न क्षरति न क्षीयते वाक्षयो भवति वा (*akṣaraṃ na kṣarati na kṣīyate vākṣayo bhavati vā*) The imperishable does not flow away, nor does it decay; or it is without decay.
+
+<!-- P3504358 -->
+(Ni. 14-12)
+
+<!-- P3504359 -->
+It is not subject to destruction and has an everlasting state; thus the author of the Nirukta too has stated its explanation.
+
+<!-- P3504360 -->
+अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते (*akṣaraṃ brahma paramaṃ svabhāvo 'dhyātmamucyate*) The imperishable is Brahman, the supreme; its own nature is called the inner self.
+
+<!-- P3504361 -->
+(Bha. Gi. 8. 1)
+
+<!-- P3504362 -->
+It is set forth in the Bhagavad Gita too that this imperishable is itself the Supreme Brahman. This imperishable, the truth of Brahman, which is to be praised by Rik mantras, Sayana has explained in the present Rik as "ऋचः संबंधिनि अक्षरे ब्रह्मणि (*ṛcaḥ sambandhini akṣare brahmaṇi*) in Brahman, the imperishable that belongs to the Rik".
+
+<!-- P3504363 -->
+When it is said "of the Rik, in the imperishable", ऋगक्षरयोः प्रतिपाद्यप्रतिपादकभावः संबंधः (*ṛgakṣarayoḥ pratipādyapratipādakabhāvaḥ sambandhaḥ*) the relation between the Rik and the imperishable is that of what is set forth and what sets forth. सर्वै-र्वेदैः खलु ब्रह्म अधिगम्यते (*sarvai-rvedaiḥ khalu brahma adhigamyate*) Brahman is indeed reached through all the Vedas. Between the Rik and the imperishable, which is the truth of Brahman, there is a relation of what is set forth and what sets it forth. That is, the imperishable is the subject that is set forth, and the mantra is what sets it forth. The truth of Brahman can be known only through the Veda. How is that? As follows,
+
+<!-- P3504364 -->
+तं त्वापनिषदं पुरुषं पृच्छामि (*taṃ tvāpaniṣadaṃ puruṣaṃ pṛcchāmi*) I ask you about that Person of the Upanishads.
+
+<!-- P3504365 -->
+(Bri. U. 3-9-26)
+
+<!-- P3504366 -->
+Shakalya asks Yajnavalkya, "I beg you to describe and tell me the nature of the Person who is set forth in the Upanishads." If it is said that from this a relation of what is set forth and what sets forth arose between the mantra and Brahman, an objection arises here; anticipating it, Sayana says ननु उपनिषद्भागानां तथास्तु (*nanu upaniṣadbhāgānāṃ tathāstu*) granted that this is so for the parts that are Upanishads; इतरेषां तु कथं ब्रह्मविषयत्वमिति उच्यते (*itareṣāṃ tu kathaṃ brahmaviṣayatvamiti ucyate*) but how is it that the others have Brahman as their subject? So it is said. Granted that there is a relation of what is set forth and what sets forth between the Upanishad mantras and Brahman; but, the Rik and other mantras being concerned solely with action, if the question arises what relation they have to setting forth the truth of Brahman, an answer can be given: so he says. (This matter has been discussed closely above.) यद्यपि इतरभागानां योगादिविषयत्वं तथापि बुद्धिशुद्ध्युत्पादनद्वारा वेदनसाधनत्वेन ब्रह्मविषयत्वं भविष्यति (*yadyapi itarabhāgānāṃ yogādiviṣayatvaṃ tathāpi buddhiśuddhyutpādanadvārā vedanasādhanatvena brahmaviṣayatvaṃ bhaviṣyati*) Although the other parts have for their subject yoga and the like, yet, by producing purity of the intellect, they will come to have Brahman as their subject, as a means of knowledge. Although the other parts of the Veda merely direct sacrificial and other actions, yet by knowing them, or by carrying out those actions, the intellect becomes free from stain and a pure means to the knowledge of Brahman. This too is told in the Upanishad.
+
+<!-- P3504367 -->
+स वा एष महानज आत्मा योऽयं विज्ञानमयः (*sa vā eṣa mahānaja ātmā yo 'yaṃ vijñānamayaḥ*) This great unborn self, which is made of knowledge, तमेतं वेदानुवचनेन ब्राह्मणा विविदिशंति यज्ञेन दानेन तपसाऽनाशकेनैत- नेव विदित्वा मुनिर्भवति (*tametaṃ vedānuvacanena brāhmaṇā vividiśanti yajñena dānena tapasā 'nāśakenaita- neva viditvā munirbhavati*) him the Brahmanas seek to know by the recitation of the Veda, by sacrifice, by gift, by austerity, by fasting; having known him alone, one becomes a sage.
+
+<!-- P3504368 -->
+(Bri. U. 4-4-26)
+
+<!-- P3504369 -->
+48 **NOTE** The knowers of Brahman have known the self, made of knowledge and unborn, through the recitation of the Veda. Through this they know. The one of tranquil mind who has obtained knowledge of Brahman through the sacrifice, the gift and the austerity enjoined by the Veda becomes a sage: so it is said. Shankaracharya too, in explaining this sentence in his commentary, imagining the same objection,
+
+<!-- P3504370 -->
+नैष दोषः (*naiṣa doṣaḥ*) This is no fault, कर्मणां विशुद्धिहेतुत्वात् (*karmaṇāṃ viśuddhihetutvāt*) because actions are the cause of purification. कर्मभिः संस्कृता हि विशुद्धात्मानः शक्नुवंत्यात्मानमुपनिषत्प्रकाशितमप्रतिबंधेन वेदितुं (*karmabhiḥ saṃskṛtā hi viśuddhātmānaḥ śaknuvantyātmānamupaniṣatprakāśitamapratibandhena vedituṃ*) For those who have been refined by actions and whose selves are pure are able to know without hindrance the self revealed by the Upanishads.
+
+<!-- P3504371 -->
+(Shankara's commentary)
+
+<!-- P3504372 -->
+There is no fault in this. By the practice of action there arise refinement and purity of the self, and it becomes favourable for realizing directly the Supreme Self set forth in the Upanishads without any mental obstruction. The Smriti sentence "knowledge arises in men when sinful action is destroyed" tells the same thing. Therefore he has told us that it is not right to say that Shruti sentences that are not Upanishads have no connection with knowledge of Brahman.
+
+<!-- P3504373 -->
+परमे व्योमनि—उत्कृष्टे निरतिशये व्योमनि (*parame vyomani—utkṛṣṭe niratiśaye vyomani*) In the highest heaven: in the excellent, unsurpassed space. अनेपत्वनीरूपत्वव्यापित्वादि सादृश्येन व्योम इत्युक्तं (*anepatvanīrūpatvavyāpitvādi sādṛśyena vyoma ityuktaṃ*) By likeness in being unattached, formless, all-pervading and the like, it is called space. Since it has the qualities of being smeared **NOTE**, formless and all-pervading, Brahman is described by showing likeness to the atmosphere, which has these very qualities. This is one meaning. Or: विशेषेण सर्वस्य रक्षके (*viśeṣeṇa sarvasya rakṣake*) in the one who especially protects everything. निरधिष्ठा न कस्यचिदस्ति स्वाध्यस्तस्य सर्वस्याधिष्ठानत्वेन रक्षकत्वात् (*niradhiṣṭhā na kasyacidasti svādhyastasya sarvasyādhiṣṭhānatvena rakṣakatvāt*) Nothing is without a basis, since he is the protector as the substratum of all that is superimposed on him. It can also be said that the epithet space is used because he is the protector of all beings as their substratum. Here there is room for both meanings. First:
+
+<!-- P3504374 -->
+अशब्दमस्पर्शरूपमव्ययं तथारसं नित्यमगंधवच्च यत् (*aśabdamasparśarūpamavyayaṃ tathārasaṃ nityamagandhavacca yat*) That which is soundless, touchless, formless, undecaying, likewise tasteless, eternal and odourless, अनाद्यनंतं महतः परं ध्रुवं निचाय्य तन्मृत्युमुखात् प्रमुच्यते (*anādyanantaṃ mahataḥ paraṃ dhruvaṃ nicāyya tanmṛtyumukhāt pramucyate*) without beginning or end, beyond the great, constant: having perceived that, one is freed from the mouth of death.
+
+<!-- P3504375 -->
+(Katha. 1-3-15)
+
+**Progress note:** Done through PDF page 765
