@@ -16130,4 +16130,113 @@ While the gods and the asuras were contending, the Gayatri became the mediator. 
 <!-- P3505306 -->
 The composition and nature of the arka, the sama, the vak and the seven voices are described. What is arka? Its nature the author of the Nirukta has stated in this way. According to the explanation in the Nirukta: अर्को देवो भवति यदेनमर्चति (*arko devo bhavati yadenamarcati*) arka is a god, because one worships him; अर्को मंत्रो भवति यदनेनार्चंति (*arko mantro bhavati yadanenārcanti*) arka is a mantra, because by it they worship; अर्कमन्नं भवत्यर्चति भूतानि (*arkamannaṃ bhavatyarcati bhūtāni*) arka is food, because beings honour it; अर्को वृक्षो भवति संवृत्तः कटुकिम्ना (*arko vṛkṣo bhavati saṃvṛttaḥ kaṭukimnā*) arka is a tree, because it is endowed with pungency. (Ni. 3-4) Arka is a god because he is the object of worship. Arka is a mantra because it is the means of worship. Arka is food because it gives vitality to beings. Arka, a special kind of tree, is a pungent tree. Having stated these different meanings, he explains the nature of arka by quoting the Rik गायंति त्वा गायत्रिणोऽर्चंत्यर्कमर्किणः (*gāyanti tvā gāyatriṇo 'rcantyarkamarkiṇaḥ*) the singers of the Gayatra sing you, the worshippers worship the arka; ब्रह्माणस्त्वा शतक्रत उद्वंशमिव येमिरे (*brahmāṇastvā śatakrata udvaṃśamiva yemire*) the priests, O Hundred-powered one, have raised you up like a pole. (Rigveda Samhita 1-10-1) The influence of arka is very great, and in many places its greatness is praised. अथातः शिरः (*athātaḥ śiraḥ*) now therefore the head; तद्गायत्रीषु भवत्यग्रं वै छंदसां गायत्र्यग्रमंगानां शिरः (*tadgāyatrīṣu bhavatyagraṃ vai chandasāṃ gāyatryagramaṅgānāṃ śiraḥ*) it is in the Gayatri verses; the Gayatri is the first of the metres, the head is the first of the limbs; तदर्कवतीषु भवत्यग्निर्वा अर्कः (*tadarkavatīṣu bhavatyagnirvā arkaḥ*) it is in the verses containing arka; Agni is arka. (Ai. A. 1-4-1) Thus it is praised in the Aitareya Brahmana. According to this explanation the nine Riks beginning with the Rik इंद्रमिद्गाथिनो बृहदिंद्रमर्केभिरर्किणः (*indramidgāthino bṛhadindramarkebhirarkiṇaḥ*) the singers praise Indra with chants, the worshippers praise Indra with arkas (Rigveda Samhita 1-2-1) are the arka mantras, and they are the mantras that stand in the place of the head, that is, the chief mantras; and it is also said that since the Gayatra is the chief principle and these mantras too are in the form of that Gayatra, the arka mantras have obtained a place more important than all the other mantras. In this sentence of the Aitareya Aranyaka, quoted here, the natural relation among all three, Agni, the Gayatri and arka, is shown. The identity of the Gayatri and Agni, stated in the Taittiriya Samhita as गायत्रोऽग्निः (*gāyatro 'gniḥ*) Agni is Gayatra, was explained in the special points of the previous Rik; on the basis of this very sentence Sayana, in the previous Rik, explained गायत्रमाहितं (*gāyatramāhitaṃ*) the Gayatra is placed as आग्नेयं पदमाहितं (*āgneyaṃ padamāhitaṃ*) the place of Agni is placed. Showing identity between such Agni in the form of the Gayatra and arka, there is the Aranyaka sentence अग्निर्वा अर्कः (*agnirvā arkaḥ*) Agni is arka. Stating this same matter in the Shatapatha Brahmana also: एषोऽग्निरर्को यत्पुरुषः स यो हैतमेवमग्निमर्कं पुरुषमुपास्तेऽयमु- हमग्निरर्कोऽस्मीति विद्यया हैवास्यैष आत्मन्नग्निरर्कश्चितो भवति (*eṣo 'gnirarko yatpuruṣaḥ sa yo haitamevamagnimarkaṃ puruṣamupāste 'yamu- hamagnirarko 'smīti vidyayā haivāsyaiṣa ātmannagnirarkaścito bhavati*) this Agni is arka, which is the person; he who thus worships this Agni, arka, the person, with the thought "I am this Agni, arka", by that knowledge this Agni, arka, becomes built up in his self. (Sha. Bra. 10-2-4-5)
 
-**Progress note:** Done through PDF page 904
+<!-- done W0179 (PDF pp. 904-908) -->
+<!-- P3505307 -->
+In sentences of this kind also the identity of Agni and arka is stated. In the Rik under discussion it is explained that this arka mantra is fashioned from the Gayatra, which is dear to Agni. As explained above in the sentences of the author of the Nirukta, it is to be understood that arka means Agni if it refers to the deity, and the Gayatri if it refers to the mantra.
+
+<!-- P3505308 -->
+In the words "he measures out the arka with the Gayatra" (mimite), it is shown that if the prefix prati is joined with the verb mimite, a twofold meaning results. First, गायत्रेण अर्कं प्रति (*gāyatreṇa arkaṃ prati*) the arka with the Gayatra, prati: it divides each separately, he divides each mantra; that is, it may mean that he composes every single mantra separately with the Gayatra metre. Or else the other metres also are composed upon the basis of the Gayatra metre. How? इतरेषां छंदसा अस्यैव चतुश्चतुरक्षरा-धिक्येन तत्तच्छंदोभिः प्रतिमिमीते इत्यर्थः (*itareṣāṃ chandasā asyaiva catuścaturakṣarā-dhikyena tattacchandobhiḥ pratimimīte ityarthaḥ*) of the other metres, by an excess of four syllables each over this one, he measures out with those several metres; this is the meaning. If the Gayatra metre has twenty-four syllables;
+
+<!-- P3505309 -->
+Ushnik 24 + 4 (28). Anushtup 24 + 4 + 4 (32). Brihati 24 + 4 + 4 + 4 (36). Pankti 24 + 4 + 4 + 4 + 4 (40). Trishtup 24 + 4 + 4 + 4 + 4 + 4 (44). Jagati 24 + 4 + 4 + 4 + 4 + 4 + 4 (48).
+
+<!-- P3505310 -->
+In this way it may be that the Ushnik and the others, each with four more syllables, are composed upon the basis of the Gayatra. Secondly, if the word prati is in the sense of the word sam, then: यद्वा प्रतिशब्दः सम् इत्येतस्मिन्नर्थे (*yadvā pratiśabdaḥ sam ityetasminnarthe*) or else the word prati is in the sense of sam; छंदोभिर्मंत्रान् समितं करोतीत्यर्थः (*chandobhirmantrān samitaṃ karotītyarthaḥ*) he puts the mantras together by means of the metres; this is the meaning. First composing the mantras, afterwards,
+
+<!-- P3505311 -->
+In the words "with the arka, the Sama", the meaning is that from this arka, which is in the form of a mantra, they compose the Sama, that is, the Sama called Gayatra Rathantara. Once the arka is clear from the Gayatra and the Sama from the arka, it may be called the Gayatra Sama. Or it may be of three kinds: the Gayatra Sama, the Rathantara Sama and the Brihat Sama. That these three Samas belong to Agni is stated in the Shatapatha Brahmana.
+
+<!-- P3505312 -->
+वीर्यवत्तरो हिंकृत्य गायति तत्र हि सर्वं कृत्स्नग्ं साम भवति (*vīryavattaro hiṅkṛtya gāyati tatra hi sarvaṃ kṛtsnagṃ sāma bhavati*) having uttered the hinkara, he sings with greater vigour, for then the whole Sama is complete; गायत्रं पुरस्ताद्गायति (*gāyatraṃ purastādgāyati*) he sings the Gayatra first; अग्निर्वै गायत्रमग्निमेवास्यैतच्छिरः करोत्यथो शिर एवा स्यैतदनस्थिकममृतं करोति (*agnirvai gāyatramagnimevāsyaitacchiraḥ karotyatho śira evā syaitadanasthikamamṛtaṃ karoti*) Agni is the Gayatra; thus he makes Agni his head, and thus he makes his head boneless and immortal. (Sha. Bra. 9-1-2-35)
+
+<!-- P3505313 -->
+The sacrificer, the performer of the sacrifice, sings the complete Sama. In it the Gayatra Sama is sung first. Since the Gayatra metre is Agni, Agni becomes the head of this sacrificer.
+
+<!-- P3505314 -->
+रथंतरं दक्षिणे पक्षे (*rathantaraṃ dakṣiṇe pakṣe*) the Rathantara on the right wing; इयं वै रथंतरमियमु वा एषां लोकानाग्ं रस-तमोऽस्याग्ंहीमे सर्वे रसा रसतमग्ंह वै तद्रथंतरमित्याचक्षते परोक्षं परोक्षकामा हि देवा इमामेवास्यैतद्दक्षिणं पक्षं करोत्यथो दक्षिणमेवा-स्यैतत्पक्षमवस्थिकममृतं करोति (*iyaṃ vai rathantaramiyamu vā eṣāṃ lokānāgṃ rasa-tamo 'syāgṃhīme sarve rasā rasatamagṃha vai tadrathantaramityācakṣate parokṣaṃ parokṣakāmā hi devā imāmevāsyaitaddakṣiṇaṃ pakṣaṃ karotyatho dakṣiṇamevā-syaitatpakṣamavasthikamamṛtaṃ karoti*) this earth is the Rathantara; she is the most full of sap of these worlds, for in her are all the saps; the most sap-full, indeed, they call the Rathantara, indirectly, for the gods love what is indirect; thus he makes this earth his right wing, and thus he makes his right wing immortal. (Sha. Bra. 9-1-2-36)
+
+<!-- P3505315 -->
+He sings the Rathantara Sama on the right side. The earth, which is the most full of sap among the worlds and which is the dwelling place of Agni **NOTE**, is the Rathantara. What should be called rasantara the gods, who love what is indirect, call rathantara. By the singing of the Rathantara, which is the most full of sap, the earth stands on the right side of the sacrificer and immortality is obtained by him.
+
+<!-- P3505316 -->
+बृहदुत्तरे पक्षे (*bṛhaduttare pakṣe*) the Brihat on the left wing; द्यौर्वै बृहद्द्यौर्हि बर्हिष्ठा दिवमेवास्यैतदुत्तरं पक्षं करोत्यथो उत्तरमेवास्यैतत्पक्षमस्थिकममृतं करोति (*dyaurvai bṛhaddyaurhi barhiṣṭhā divamevāsyaitaduttaraṃ pakṣaṃ karotyatho uttaramevāsyaitatpakṣamasthikamamṛtaṃ karoti*) heaven is the Brihat, for heaven is the most vast; thus he makes heaven his left wing, and thus he makes his left wing immortal. (Sha. Bra. 9-1-2-37)
+
+<!-- P3505317 -->
+He sings the Brihat Sama on the left side. The heavenly world, the most vast of all the worlds, stands on the left side of this Agni, and immortality is obtained by the sacrificer. Thus the varieties in the singing of the Sama are stated; and, further, showing the power of this Sama and the benefit obtained by singing the Sama, in this same part of the Shatapatha Brahmana,
+
+<!-- P3505318 -->
+अथैनं सामभिः परिगायति (*athainaṃ sāmabhiḥ parigāyati*) then he sings round him with Samas; अत्रैष सर्वोऽग्निः संस्कृतस्तस्मिन् देवा एतदमृतग्ं रूपमुत्तममदधुस्तथैवास्मिन्नयमेतदमृतग्ं रूपमुत्तमं दधाति (*atraiṣa sarvo 'gniḥ saṃskṛtastasmin devā etadamṛtagṃ rūpamuttamamadadhustathaivāsminnayametadamṛtagṃ rūpamuttamaṃ dadhāti*) here this whole Agni is consecrated; in him the gods placed this immortal, highest form, and in the same way this man places in him this immortal, highest form; सामानि भवंति प्राणा वै सामान्यमृतमु वै प्राणा अमृतमेवास्मिन्नेतद्रूपमुत्तमं दधाति (*sāmāni bhavanti prāṇā vai sāmānyamṛtamu vai prāṇā amṛtamevāsminnetadrūpamuttamaṃ dadhāti*) there are Samas; the Samas are the vital airs, and the vital airs are immortal; so he places in him this immortal, highest form; सर्वतः परिगायति सर्वत एवास्मिन्नेतदमृतग्ं रूपमुत्तमं दधाति (*sarvataḥ parigāyati sarvata evāsminnetadamṛtagṃ rūpamuttamaṃ dadhāti*) he sings all round, and so on every side he places in him this immortal, highest form. (Sha. Bra. 9-1-2-32)
+
+<!-- P3505319 -->
+This singing of the Samas is to be done around Agni. Therefore the priests, with a mind absorbed in meditation, sing the Samas such as the Rathantara. By this singing Agni also becomes complete in form.
+
+<!-- P3505320 -->
+The gods placed immortality, which is of the highest form. The Samas are the chief vital airs. These chief vital airs are immortal. Therefore the singing of the Samas produces immortality.
+
+<!-- P3505321 -->
+When it is said that such a holy Sama, which gives immortality, was composed by the arka (the words prati mimate, "they measure out"), Sayana here has imagined an objection and has also given the answer to it. On the basis of a Vedic sentence there is room for an objection to arise in this context. How is that?
+
+<!-- P3505322 -->
+एकं साम तृचे क्रियते (*ekaṃ sāma tṛce kriyate*) one Sama is made on a triplet of Riks; इति तिसृषु एकं साम विहितं अतः अर्कैः साम इति वक्तव्यं कथमुच्यते अर्केण इति (*iti tisṛṣu ekaṃ sāma vihitaṃ ataḥ arkaiḥ sāma iti vaktavyaṃ kathamucyate arkeṇa iti*) thus one Sama is prescribed over three Riks; therefore it should be said "with arkas, the Sama"; how is it said "with the arka"?
+
+<!-- P3505323 -->
+The Vedic sentence says, "One Sama joins three Riks." Therefore it ought to be said that the Sama is composed with arkas (the plural), and the use of the singular, "with the arka, he measures out", is not right; this is a just objection. If it is asked what Vedic authority there is for this, the Aitareya Brahmana and other works describe the relation between the Rik and the Sama in this way. A story of former times is also told about it.
+
+<!-- P3505324 -->
+ऋक्च वा इदमग्रे साम चास्तां स्वैव सामु पुमासीदनो नाम साम (*ṛkca vā idamagre sāma cāstāṃ svaiva sāmu pumāsīdano nāma sāma*) in the beginning there were the Rik and the Sama; the Rik herself was Sa, and the male Sama was named Ama; सा वा ऋक्सामोपावसन्मिथुनं संभवाव प्रजात्या इति नेत्यब्रवीत्साम ज्यायान्वा अतो मम महीमेति (*sā vā ṛksāmopāvasanmithunaṃ sambhavāva prajātyā iti netyabravītsāma jyāyānvā ato mama mahīmeti*) she, the Rik, approached the Sama: "Let us two unite for offspring." "No," said the Sama, "my greatness is greater than yours"; ते द्वे भूत्वोपावदतां तेन प्रतिचन समवदत (*te dve bhūtvopāvadatāṃ tena praticana samavadata*) the two, becoming two, spoke to him, yet he did not agree with them; तास्तिस्रो भूत्वोपावन् त्रिसृभिः समभवद्यत्तिसृभिः समभवत्तस्मात्त्रिसृभिस्तुवंति त्रिष्टुभि-रुद्गायंति तिसृभिर्हि साम संमितं (*tāstisro bhūtvopāvan trisṛbhiḥ samabhavadyattisṛbhiḥ samabhavattasmāttrisṛbhistuvanti triṣṭubhi-rudgāyanti tisṛbhirhi sāma saṃmitaṃ*) becoming three, they approached, and he united with the three; because he united with three, they praise with three Riks, they sing aloud with three Trishtubh verses, for the Sama is measured by three; तस्मादेकस्य ब्रह्व्यै जाया भवंति नैकस्यै बहवः सह पतयो (*tasmādekasya brahvyai jāyā bhavanti naikasyai bahavaḥ saha patayo*) therefore one man has many wives, but one woman does not have many husbands together; यद्वै तत्सा चामुश्च समभवतां तत्सामाभवत्तत्साम्नः सामत्वं (*yadvai tatsā cāmuśca samabhavatāṃ tatsāmābhavattatsāmnaḥ sāmatvaṃ*) since Sa and Ama came together, that became Sama; that is the Sama-ness of the Sama. (Ai. Bra. 3-23)
+
+<!-- P3505325 -->
+In the beginning the Rik and the Sama were together. The Rik was in the form of a woman and the Sama in the form of a man. Then the Rik approached the Sama and said, "Let us two establish the relation of wedlock and have offspring." The Sama answered, "That will not do; my greatness is greater than yours." Then the Rik grew to twice what she was before (becoming two forms) and asked again. Even then the Sama did not agree. When she grew to three and asked the Sama, then the Sama agreed. Since the Sama united with three Riks, they praise with three Riks and sing with three Riks. For this very reason it is the custom in the world also for a man to have several wives. A woman cannot have several husbands. In this way, since the Rik and the Sama came together (Sa and Ama), the name Sama became established.
+
+<!-- P3505326 -->
+Since in this way one Sama must join three Riks, the above objection is just; but Sayana, giving the answer to it, says: इति (*iti*) thus. न वस्तुतः एकं साम एकस्यां ऋचि आरूढं पश्चादनोद्यां तदुत्तरयोर्गा यति इत्यति देशतः व्राप्तं तिसृषु गानं (*na vastutaḥ ekaṃ sāma ekasyāṃ ṛci ārūḍhaṃ paścādanodyāṃ taduttarayorgā yati ityati deśataḥ vrāptaṃ tisṛṣu gānaṃ*) not in reality: one Sama is set on one Rik; afterwards he sings it on the next two, and so by extension singing on the three is obtained; आतः एकवचननुविरुद्धं (*ātaḥ ekavacananuviruddhaṃ*) therefore the singular is not contradicted. **NOTE** In reality one Sama is sung on a single Rik. Afterwards it establishes its connection with the remaining Riks, that is, it is sung on the remaining Riks. Therefore he has stated that the use of the singular here, "with the arka", is neither against tradition nor against the scripture.
+
+<!-- P3505327 -->
+That the relation between the Rik in the form of the arka and the Sama is the relation of wedlock is extolled in many places. In the Shatapatha and other Brahmanas, and in the Chandogya and other Upanishads, the Rik is spoken of as the wife and the Sama as the husband.
+
+<!-- P3505328 -->
+तद्यथा पितुः पुत्रमेवं त्रीच प्रथमान्याहाथ तस्मादृक्सामयोः संक्रामतीती साम वा ऋचः (*tadyathā pituḥ putramevaṃ trīca prathamānyāhātha tasmādṛksāmayoḥ saṅkrāmatītī sāma vā ṛcaḥ*) as a father's son, so he recites the first three, and then passes over to the Rik and the Sama; the Sama is the husband of the Rik, and then, even there; यथा पितुः पुत्रमेवं ब्रूयाद्यथा पतिग्ं संतं पुत्रं ब्रूयात्ताद्वृक्तत्तस्मादृक्सामयोः संक्रामति (*yathā pituḥ putramevaṃ brūyādyathā patigṃ santaṃ putraṃ brūyāttādvṛktattasmādṛksāmayoḥ saṅkrāmati*) even there, as one might speak of a father's son, as one might speak of a son as the husband's; therefore he passes over to the Rik and the Sama; तस्मादु त्रिः संतनो तीति पितरं पुत्रं पात्रं तांस्तत्संतनोति तस्मादु तेभ्य एक एव वधाति (*tasmādu triḥ santano tīti pitaraṃ putraṃ pātraṃ tāṃstatsantanoti tasmādu tebhya eka eva vadhāti*) therefore he extends it thrice: father, son, grandson; he extends them, and from them he sets down only one. **NOTE**
+
+<!-- P3505329 -->
+(Sa. Bra. 8-1-3-5) **NOTE**
+
+<!-- P3505330 -->
+If the question arises what propriety there is in comparing the relation of the Sama and the Rik to the relation spoken of between father and son, the answer is that the Sama is the husband of the Rik. Accordingly it shows the position of the husband. There are three alternatives, father, son and grandson; thus the relation of husband and wife between the Sama and the Rik, which is threefold, is also stated. In the same way, in the Chandogya Upanishad also, showing the relation between the Rik and the Sama, it is described in one way in the view concerning the deities and in another way in the view concerning the self. As in the view concerning the deities (Chha. U. 1-6-1-8).
+
+<!-- P3505331 -->
+इयमेवर्गग्निः साम तदेतदेवस्याम्भ्यधू ढं साम गीतया (*iyamevargagniḥ sāma tadetadevasyāmbhyadhū ḍhaṃ sāma gītayā*) this earth is the Rik, Agni is the Sama; this Sama is placed upon her; इयमेव साग्निरमस्त्तासाम (*iyameva sāgniramasttāsāma*) this earth is Sa, Agni is Ama; that is Sama. (1) **NOTE**
+
+<!-- P3505332 -->
+अंतरिक्षनेवर्ग्वायुः साम तदेतदेतस्याम्भ्यैथ्यूढं साम तस्माद्वैथ्यूढं साम गीयतेऽतरिक्षनेव सा वायुरमस्त्तासाम (*antarikṣanevargvāyuḥ sāma tadetadetasyāmbhyaithyūḍhaṃ sāma tasmādvaithyūḍhaṃ sāma gīyate 'tarikṣaneva sā vāyuramasttāsāma*) the atmosphere is the Rik, Vayu is the Sama; this Sama is placed upon that; therefore that Sama is sung on the atmosphere; the atmosphere is Sa, Vayu is Ama; that is Sama. (2)
+
+<!-- P3505333 -->
+दौरेवर्गादित्यः साम तदेतदेतस्याम्भ्यैथ्यूढं साम तस्माद्वैथ्यूढं साम गीयते द्यौरेव सादित्योऽमस्त्तासाम (*daurevargādityaḥ sāma tadetadetasyāmbhyaithyūḍhaṃ sāma tasmādvaithyūḍhaṃ sāma gīyate dyaureva sādityo 'masttāsāma*) heaven is the Rik, the sun is the Sama; this Sama is placed upon that; therefore that Sama is sung on heaven; heaven is Sa, the sun is Ama; that is Sama. (3)
+
+<!-- P3505334 -->
+नक्षत्राण्येवक्चंद्रमाः साम तदेतदेतस्याम्भ्यैथ्यूढं साम तस्माद्वैथ्यूढं सामगीयते नक्षत्राण्येव सा चंद्रमा अमस्त्तासाम (*nakṣatrāṇyevakcandramāḥ sāma tadetadetasyāmbhyaithyūḍhaṃ sāma tasmādvaithyūḍhaṃ sāmagīyate nakṣatrāṇyeva sā candramā amasttāsāma*) the stars are the Rik, the moon is the Sama; this Sama is placed upon that; therefore that Sama is sung on the stars; the stars are Sa, the moon is Ama; that is Sama. (4)
+
+<!-- P3505335 -->
+In this explanation, besides showing the relation of the earth, the atmosphere, the heavenly world and the stars to the deities Agni, Vayu, the sun and the moon as the relation between the Rik and the Sama, it states the identity of the earth and the others with the Rik, and of Agni and the other deities with the Sama. Just as the Rik is the basis of the Sama, so the earth and the others are the bases of Agni and the others. The earth and the others are the Rik. Therefore these are Sa, and Agni and the others are Ama, and the two together became known as Sama; so it is described. In the same way in the view concerning the self also, explaining, (Chha. U. 1-2-1 to 9)
+
+<!-- P3505336 -->
+अथाध्यात्मं वागेवर्क्प्राणः साम तदेतदेतस्याम्भ्यैथ्यूढं साम तस्माद्वैथ्यूढं साम गीयते (*athādhyātmaṃ vāgevarkprāṇaḥ sāma tadetadetasyāmbhyaithyūḍhaṃ sāma tasmādvaithyūḍhaṃ sāma gīyate*) now with reference to the self: speech is the Rik, breath is the Sama; this Sama is placed upon that; therefore that Sama is sung; वागेव सा प्राणोऽमस्त्तासाम (*vāgeva sā prāṇo 'masttāsāma*) speech is Sa, breath is Ama; that is Sama. (1) चक्षुरेवर्गात्मा (*cakṣurevargātmā*) the eye is the Rik, the self is the Sama; the eye is the Rik; सात्मामस्त्तासाम (*sātmāmasttāsāma*) that is Sa, the self is Ama; that is Sama. (2) श्रोत्रमेवर्ज्ञः (*śrotramevarjñaḥ*) the ear is the Rik, the mind is the Sama; the ear is the Rik; श्रोत्रमेव सा मनोऽमस्त्तासाम (*śrotrameva sā mano 'masttāsāma*) the ear is Sa, the mind is Ama; that is Sama. (3)
+
+<!-- P3505337 -->
+In this way speech, the eye, the ear and the like are the bases of breath, the self, the mind and the like, and show the relation between the Rik and the Sama. Speech and the like are the Riks (Sa); breath and the like are Ama. The two together become Sama. This is the explanation of the view concerning the self.
+
+<!-- P3505338 -->
+When the relation between the Rik and the Sama is thus described, it is said that the three worlds, the earth and the others, and the deities Agni and the others who are the lords of these worlds, are in this form, or that the Rik and the Sama themselves are in that form; thus the pervasion of the universe by the Rik and the Sama is described both in the form of the view concerning the deities and in the form of the view concerning the self.
+
+<!-- P3505339 -->
+स एष यो चैतस्मादर्वांचो लोकास्तेषां चेष्टे पुनुष्यकामानां चेति तद्य इमे वीणायां गायंत्येतं ते गायंति तस्मात्ते धनसनयः (*sa eṣa yo caitasmādarvāñco lokāsteṣāṃ ceṣṭe punuṣyakāmānāṃ ceti tadya ime vīṇāyāṃ gāyantyetaṃ te gāyanti tasmātte dhanasanayaḥ*) he who is this rules the worlds below this and the desires of men; so those who sing to the lute sing him; therefore they are winners of wealth.
+
+<!-- P3505340 -->
+(Chha. U. 1-2-6)
+
+<!-- P3505341 -->
+He is the lord of all the worlds that are below this (the one related to the self who is within the eye) and of all desires. Those who sing this Sama in the form of singing to the lute obtain all kinds of wealth. Not only this,
+
+<!-- P3505342 -->
+अथ य एतदेवं विद्वान्साम गायत्युभौ स गायति सोऽमस्यैव स एष यो चामु ष्मात्परांचो लोकास्तांश्चाप्नोति देवकामांश्च (*atha ya etadevaṃ vidvānsāma gāyatyubhau sa gāyati so 'masyaiva sa eṣa yo cāmu ṣmātparāñco lokāstāṃścāpnoti devakāmāṃśca*) now he who, knowing this, sings the Sama sings both; by Ama alone he, who is this, obtains the worlds that are beyond that, and the desires of the gods.
+
+**Progress note:** Done through PDF page 908
