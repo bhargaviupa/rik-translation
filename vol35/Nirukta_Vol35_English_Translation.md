@@ -14847,4 +14847,101 @@ Immediately after the appearance of this sun, all beings proclaimed their joy. A
 <!-- P3504883 -->
 While the sun shines in the highest region, all beings together praise the sun in a loud voice. The sun is the deity connected with the udgitha; and since favour comes from the sun, all beings on seeing him recite sentences of praise expressing their joy and gratitude; this point is stated in the verse under discussion by the words Amushya mantrayante.
 
-**Progress note:** Done through PDF page 842
+<!-- done W0165 (PDF pp. 842-846) -->
+<!-- P3504884 -->
+Visvavidam: this is an epithet of the word for speech. It may mean either "known to all" or "to be known by all".
+
+<!-- P3504885 -->
+Avisvaminvam: the word inviti is read among the names of pervading actions (Ni. 2-10). Visvaminvam means "pervading everywhere". But it would not be wrong to explain that the epithet अविश्वमिन्वां (*aviśvaminvāṃ*) "not pervading all" is used to indicate that this recital of praise in the form of a proclamation applies to the sun alone, and that this praise cannot apply to any other deity or to others. Sayana also, explaining it as असर्वव्यापिनीं (*asarvavyāpinīṃ*) "not pervading everything", has shown that it is an epithet of वाचं (*vācaṃ*) speech.
+
+<!-- P3504886 -->
+Since Sayana has explained the word वाचं (*vācaṃ*) speech as गर्जितलक्षणां (*garjitalakṣaṇāṃ*) "of the nature of a roar", the meaning here may be the sound of thunder. Then it may be said that the nature of this roar is described thus: विश्वविदं (*viśvavidaṃ*) means that this sound is heard by the whole world and so is known by all, but since this sound spreads over only a small part, it is "not pervading everywhere".
+
+<!-- P3504887 -->
+द्वादशारं नहि तज्जराय वर्वर्ति चक्र परि द्यामृतस्य (*dvādaśāraṃ nahi tajjarāya varvarti cakra pari dyāmṛtasya*) The twelve-spoked wheel of truth rolls round heaven, and does not wear out; आ पुत्रा अग्ने मिथुनासो अत्र सप्त शतानि विंशतिश्च तस्थुः (*ā putrā agne mithunāso atra sapta śatāni viṃśatiśca tasthuḥ*) on it, O Agni, stand the sons in pairs, seven hundred and twenty. (11) **NOTE**
+
+<!-- P3504888 -->
+The wheel of the sun, which has twelve spokes in the form of the twelve signs or the twelve months and is of the nature of an orb, revolves again and again around the atmosphere. That wheel is not subject to decay. O sun, who are of the nature of fire, on this wheel the days and nights, joined together in pairs, seven hundred and twenty in number and in the nature of sons, are fixed all round.
+
+<!-- P3504889 -->
+The description of the sun, who, though having an eternal revolving motion in the atmosphere, does not decay but has perpetual youth, is given in this verse and in the next two verses. The pair of day and night, in the form of a couple, seven hundred and twenty in number, in the nature of sons of the sun, is contained in this wheel of time. This wheel of time, made up of parts such as the solstices, continues its revolution without interruption. This is the truth of the universe. In some places it is explained that this truth is contained in Prajapati, the creator, and in others that it is contained in Agni and reflects his outer principles. In the verse under discussion the sun, the self of the universe, is addressed as Agni. In the Taittiriya Samhita, showing the identity of this principle of time with the principle of sacrifice, it is described that Prajapati, who is of the form of the sun or of the form of fire, is the support of both these principles. Since this description also includes the points stated in this verse and in the next two verses, it will be explained in the special topics of the next verse.
+
+<!-- P3504890 -->
+द्वादशारं द्वादशसंख्याकनेषादिराश्यात्मकैः मासात्मकैर्वा अरैः रथांगावयवैर्युक्तं (*dvādaśāraṃ dvādaśasaṅkhyākaneṣādirāśyātmakaiḥ māsātmakairvā araiḥ rathāṅgāvayavairyuktaṃ*) Twelve-spoked: furnished with spokes, the parts of a chariot wheel, twelve in number, in the form of the signs beginning with Mesha, or in the form of months. The word dvadasharam is an epithet of the word wheel. Here the orb of the sun is compared to the wheel of a chariot and the twelve months to the spokes of the wheel. It may mean the orb of the sun with twelve signs, Mesha, Vrishabha and the rest, or the revolution of the orb of the sun with twelve months. Since days and nights are taken into account, it fits better to explain it as meaning months; the word twelve is also used as a synonym of the year, which has twelve months. For example,
+
+<!-- P3504891 -->
+देवहितिं जुगुपुर्द्वादशस्य ऋतुं नरो न प्र मिनंत्येते (*devahitiṃ jugupurdvādaśasya ṛtuṃ naro na pra minantyete*) They guarded the divine ordinance of the twelvefold; men do not transgress the season. संवत्सरे प्रावृष्यागतायां तप्ता घर्मा अश्नुवते विसर्गं (*saṃvatsare prāvṛṣyāgatāyāṃ taptā gharmā aśnuvate visargaṃ*) In the year, when the rainy season has come, the heated glows attain release.
+
+<!-- P3504892 -->
+(Rigveda Samhita 7-103-9)
+
+<!-- P3504893 -->
+In verses such as this the meaning is द्वादशमासात्मकस्य संवत्सरस्य (*dvādaśamāsātmakasya saṃvatsarasya*) of the year consisting of twelve months. In the verse under discussion also it must be explained in the same way. The author of the Nirukta also, quoting the line of this verse द्वादशारं नहि तज्जराय (*dvādaśāraṃ nahi tajjarāya*) "the twelve-spoked does not wear out" and the line द्वादश प्रधयश्चक्रमेकं (*dvādaśa pradhayaścakramekaṃ*) "twelve felloes, one wheel" (Rigveda Samhita 1-164-48), explains इति मासानां (*iti māsānāṃ*) "thus of the months": these words for twelve are synonyms of months (Ni. 4-27). Having described that such a wheel with twelve spokes in the form of months rolls द्यां (*dyāṃ*) around the atmosphere, revolving again and again in the form of recurrence, the sun, whose self is such a wheel, is addressed by the epithet आग्ने (*āgne*) "O Agni".
+
+<!-- P3504894 -->
+Agni: Sayana has given two kinds of meaning for this word. First, सर्वदा गमनयुक्त आदित्य (*sarvadā gamanayukta āditya*) the sun who is always on the move; that is, the sun, whose nature is always to move about, in one way; and second, or, आग्नेरेव स्थानत्रये तत्तदात्मना वर्तमानत्वात् असावप्यग्निरित्युच्यते (*āgnereva sthānatraye tattadātmanā vartamānatvāt asāvapyagnirityucyate*) since it is Agni alone who exists in the three places in the forms of those respective deities, he too, the sun, is called Agni; that is, since it is Agni himself who exists in those forms in the three places beginning with the earth, whether as the sun or as Vayu and the other deities, in the verse under discussion the sun is addressed as Agni; thus he explains it in another way. It may also be said that the first meaning is included in the second. For the fire that pervades the three places is the sun, as Sayana here explains, and the nature of Agni as pervading the three places is described in the Brihaddevata and other works also. That this threefold existence of Agni and the threefold manifestation corresponding to it reflect the basic principle of the world is understood from the description of the Brihaddevata: भवद्भूतस्य भव्यस्य जंगमस्थावरस्य च (*bhavadbhūtasya bhavyasya jaṅgamasthāvarasya ca*) Of what is, what has been and what will be, of the moving and the unmoving, अस्यैके सूर्यमेवैकं प्रभवं प्रलयं विदुः (*asyaike sūryamevaikaṃ prabhavaṃ pralayaṃ viduḥ*) some know the sun alone as the origin and dissolution of this. एतद्भूतेषु लोकेषु अग्निभूतं स्थितं त्रिधा (*etadbhūteṣu lokeṣu agnibhūtaṃ sthitaṃ tridhā*) This stands threefold, as fire, among beings and worlds; ऋषयो गीर्भिरर्चंति व्यंजितं नामभिस्त्रिभिः (*ṛṣayo gīrbhirarcanti vyañjitaṃ nāmabhistribhiḥ*) the seers worship with songs, him made manifest by three names.
+
+<!-- P3504895 -->
+(Bri. De. 1-61; 1-64)
+
+<!-- P3504896 -->
+Prajapati, the source of all beings, has his existence in three places in three ways in the form of fire, as the origin and dissolution of all moving and unmoving beings in the past, future and present. The authors of the Brihaddevata, describing the greatness of Agni and praising him, describe that the seers speak of this threefold manifestation of Agni by three names, as seen below.
+
+<!-- P3504897 -->
+त्रिस्थानं चैनमर्चंति होत्रायां वृक्तबर्हिषः (*tristhānaṃ cainamarcanti hotrāyāṃ vṛktabarhiṣaḥ*) And they worship him in three places at the hotra, those who have strewn the sacred grass. इहैव पवमानोऽग्निर्मध्यवोऽग्निर्वनस्पतिः (*ihaiva pavamāno 'gnirmadhyavo 'gnirvanaspatiḥ*) Here is Agni Pavamana; in the middle, Agni Vanaspati. अमुष्मिन्नेव विप्रैस्तु लोकेऽग्निः शुचिरुच्यते (*amuṣminneva vipraistu loke 'gniḥ śucirucyate*) In that world, by the wise, Agni is called Shuchi. इहाग्निभूतस्त्वृषिभिर्लोके स्तुतिभिरीळितः (*ihāgnibhūtastvṛṣibhirloke stutibhirīḷitaḥ*) Here, as fire, he is invoked by the seers in the world with praises. जातवेधाःस्तुतो मध्ये स्तुतो वैश्वानरो दिवि (*jātavedhāḥstuto madhye stuto vaiśvānaro divi*) Jatavedas is praised in the middle, Vaishvanara is praised in heaven.
+
+<!-- P3504898 -->
+(Bri. De. 1-65 to 67)
+
+<!-- P3504899 -->
+Among these three forms, the fire that appears on earth is known as Pavamana, the fire of the middle world as Vanaspati, and the fire in heaven as Shuchi. These three varieties are read in the Taittiriya Samhita (2-2-4) under the names Pavamana, Shuchi and Pavaka. The author of the Nirukta, of the Rigveda Samhita,
+
+<!-- P3504900 -->
+स्तोमेन हि दिवि देवासो अग्निमजीजनन् ऋक्तिभी रोदॆसिप्रां (*stomena hi divi devāso agnimajījanan ṛktibhī rodèsiprāṃ*) By praise indeed the gods begot Agni in heaven, who fills the two worlds, with songs; तमू अकृण्वन् त्रेधा भुवे कं स ओषधीः पचति विश्वरूपाः (*tamū akṛṇvan tredhā bhuve kaṃ sa oṣadhīḥ pacati viśvarūpāḥ*) they made him threefold, for the sake of being; he ripens the plants of all forms.
+
+<!-- P3504901 -->
+(Rigveda Samhita 10-88-10)
+
+<!-- P3504902 -->
+Having quoted this verse, he explains: तमकुर्वंस्त्रेधाभावाय पृथिव्यामंतरिक्षे दिवीति शाकपूणिः (*tamakurvaṃstredhābhāvāya pṛthivyāmantarikṣe divīti śākapūṇiḥ*) "They made him threefold in being: on earth, in the atmosphere, in heaven," says Shakapuni. Following the explanation of Shakapuni, he has explained these three forms with examples of Samhita sentences: in these three places, with the divisions of earth, atmosphere and heaven, Agni has appeared in three forms, as Agni, Jatavedas and वैश्वानर (*vaiśvānara*) Vaishvanara (Ni. 7-14 to 7-25).
+
+<!-- P3504903 -->
+In the same way, in some other verses also the manifestation of Agni is described under the names in the sea, in heaven and in the waters; it is explained that he moves in the sea in the form of the submarine fire, in heaven in the form of the sun, and in the waters, 52 **NOTE** that is, in the atmosphere in the form of lightning. This threefold manifestation of Agni, and his shining in heaven in the form of the sun, is described in the Brihadaranyaka and other works in this way.
+
+<!-- P3504904 -->
+अपो वा अर्कस्तद्यदपां शर आसीत्तत्समहन्यत (*apo vā arkastadyadapāṃ śara āsīttatsamahanyata*) The waters were the arka; what was the froth of the waters thickened. सा पृथिव्यभवत्तस्यामश्राम्यत्तस्य श्रांतस्य तेप्तस्य तेजोरसो निरवर्तताग्निः (*sā pṛthivyabhavattasyāmaśrāmyattasya śrāntasya teptasya tejoraso niravartatāgniḥ*) It became the earth; on it he toiled; from him, toiled and heated, the essence of brilliance came forth, Agni. स त्रेधात्मानं व्यकुरुतादित्यं तृतीयं वायुं तृतीयं स एष प्राणस्त्रेधा विहितः (*sa tredhātmānaṃ vyakurutādityaṃ tṛtīyaṃ vāyuṃ tṛtīyaṃ sa eṣa prāṇastredhā vihitaḥ*) He divided himself in three: the sun a third, Vayu a third; he, this life-breath, is arranged threefold.
+
+<!-- P3504905 -->
+(Br. U. 1-2-2-3)
+
+<!-- P3504906 -->
+From the water in the form of arka the earth came into being, and from the solidified earth Agni, endowed with great brilliance, came forth. That Agni, dividing himself into terrestrial fire, Vayu and the sun, occupied the three places. And,
+
+<!-- P3504907 -->
+सोऽकामयतद्वितीयो म आत्मा जायेतेति स मनसा वाचं मिथुनं समभवदश-नाया मृत्युस्तद्यद्रेत आसीत्स संवत्सरोऽभवत् (*so 'kāmayatadvitīyo ma ātmā jāyeteti sa manasā vācaṃ mithunaṃ samabhavadaśa-nāyā mṛtyustadyadreta āsītsa saṃvatsaro 'bhavat*) He desired: "Let a second self of mine be born." He united with speech by mind; hunger is death; what was the seed became the year. न ह पुरा ततः संवत्सर आस तमेतावंतं कालमबिभः (*na ha purā tataḥ saṃvatsara āsa tametāvantaṃ kālamabibhaḥ*) Before that there was no year; him he bore for so long a time.
+
+<!-- P3504908 -->
+(Br. U. 1-2-4)
+
+<!-- P3504909 -->
+Then this Prajapati, in the form of fire, desired to have a second and united with speech in his mind; then the seed became the year. Before that there was no year. In this way the relation between Prajapati in the form of fire and the year described in the verse under discussion is shown. The parts of this year, as explained in this verse, in the Aitareya Aranyaka also,
+
+<!-- P3504910 -->
+तानि सप्तविंशतिशतानि भवंति सप्त च वै शतानि विंशतिश्च संवत्सरस्याहोरात्राः (*tāni saptaviṃśatiśatāni bhavanti sapta ca vai śatāni viṃśatiśca saṃvatsarasyāhorātrāḥ*) Those become twenty-seven hundreds; indeed seven hundreds and twenty are the days and nights of the year. स एषोऽहस्समानः (*sa eṣo 'hassamānaḥ*) This one is equal to the day.
+
+<!-- P3504911 -->
+(Ai. A. 3-2-1)
+
+<!-- P3504912 -->
+The total number of these is seven hundred and twenty. It is stated that the reckoning of seven hundred and twenty is the total number of days and nights in the year. These days and nights are designated as sons in the verse under discussion. Here, for the word son, Sayana says पुत्रवदुत्पद्यमानाः प्राणिनां दुःखात्त्रातारो वा अहोरात्ररूपाः (*putravadutpadyamānāḥ prāṇināṃ duḥkhāttrātāro vā ahorātrarūpāḥ*) born like sons, or protectors of living beings from suffering, in the form of days and nights; that is, it means those who are born like sons, or the days and nights that have the power to protect living beings from suffering.
+
+<!-- P3504913 -->
+पंचपादं पितरं द्वादशाकृतिं दिव आहुः परे अर्धे पुरीषिणं (*pañcapādaṃ pitaraṃ dvādaśākṛtiṃ diva āhuḥ pare ardhe purīṣiṇaṃ*) They call the father five-footed, twelve-formed, in the farther half of heaven, the giver of water. अथेमे अन्य उपरे विचक्षणं सप्तचक्रे षळिर आहुरर्पितं (*atheme anya upare vicakṣaṇaṃ saptacakre ṣaḷira āhurarpitaṃ*) And these others say that the far-seeing one is fixed on a seven-wheeled chariot with six spokes. (12)
+
+<!-- P3504914 -->
+Some knowers of the truth say that the sun, who has five feet in the form of seasons, is of the nature of a father, has the forms of the twelve months and is filled with rain-water, is in the highest place of heaven. Some others, followers of the Veda, say that the sun, who is fixed (established) in the year, which has seven parts beginning with the solstices and six spokes of the seasons, and who is the cause of varied rain at the proper time, is the one thus fixed. **NOTE**
+
+<!-- P3504915 -->
+Sayana states the whole purport of this verse in this way: it is said thus: भवति अमुमादित्यं दक्षिणोत्तररूपभिन्नगतेः तीव्रमंदादिभावस्य च कालाधीनत्वात्तदधीनमाहुः (*bhavati amumādityaṃ dakṣiṇottararūpabhinnagateḥ tīvramandādibhāvasya ca kālādhīnatvāttadadhīnamāhuḥ*) they say that this sun is dependent on time, because the difference of his course into southern and northern, and his being fierce or mild and the like, depend on time. अन्ये तु संवत्सराद्यात्मकस्य कालस्य सूर्यगमनागमनसाध्यत्वात् तदायत्तत्वमाहुः (*anye tu saṃvatsarādyātmakasya kālasya sūryagamanāgamanasādhyatvāt tadāyattatvamāhuḥ*) But others say that time, in the form of the year and the like, depends on him, because it is brought about by the going and coming of the sun. That is, one view is that the courses of the sun in the form of the southern and northern solstices, and his fierceness or mildness, depend on time in the form of the year, and so the sun is dependent on time; and another view is that time in the form of the year depends on the sun, since time is subject to the going and coming of the sun. In the verse under discussion there is a description of the sun in the form of the year.
+
+**Progress note:** Done through PDF page 846
