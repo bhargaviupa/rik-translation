@@ -10648,4 +10648,155 @@ Regarding this hymn the commentator says:
 <!-- P3503511 -->
 द्विरूपा पृथिवी चैषा प्रत्यक्षा देवतापि च (*dvirūpā pṛthivī caiṣā pratyakṣā devatāpi ca*) Prithivi is of two forms: this visible one, and also a deity. मध्यस्थाना देवतोक्ता सात्र संबोध्य वक्ष्यते (*madhyasthānā devatoktā sātra sambodhya vakṣyate*) The deity is said to belong to the middle region; she is addressed here and will be spoken of.
 
-**Progress note:** Done through PDF page 580
+<!-- done W0115 (PDF pp. 580-586) -->
+<!-- P3503512 -->
+So he has said. That is, the deity of this hymn is Prithivi. This Prithivi is of two kinds. One kind is the Prithivi or earth that is directly visible to our eyes. The deity presiding over this Prithivi is well known as a deity of the middle region. This is the second kind. It is this second kind, the deity of the middle region, that is addressed and praised in this hymn. Such is the purport.
+
+<!-- P3503513 -->
+Prithivi: the word Prithivi or Prithvi is read among the twenty-one names of the earth (Ni. 2-5) and among the sixteen names of the atmosphere (Ni. 2-10). And the word Prithvi (a dual form) is read among the names of heaven and earth (Ni. 3-21).
+
+<!-- P3503514 -->
+The form of the word Prithivi is derived from the root prithu in the sense of spreading. Prithivi means a very extensive region. This meaning applies both to the earth and to the atmosphere (sky). Since the atmosphere is more extensive than the earth, in many places in the Rigveda the word Prithivi is used to indicate the atmosphere. In the present hymn it is the deity of the middle region, who is in the atmosphere, that is praised. Yaska has stated the etymology of this verse:
+
+<!-- P3503515 -->
+सत्यं त्वं पर्वतानां मेघानां खेदनं भेदनं बलममुत्र धारयसि पृथिवि (*satyaṃ tvaṃ parvatānāṃ meghānāṃ khedanaṃ bhedanaṃ balamamutra dhārayasi pṛthivi*) Truly you, O Prithivi, bear there the strength that vexes and splits the mountains, that is, the clouds. प्रजिनु असि या भूमिं प्रवणवति वहत्त्वेन महतीत्युदकवतीति वा (*prajinu asi yā bhūmiṃ pravaṇavati vahattvena mahatītyudakavatīti vā*) You invigorate the sloping earth by your greatness; mahi means the great one, or the one who has water. (Ni. 11-37)
+
+<!-- P3503516 -->
+O deity of the middle region, you, truly being in the atmosphere, striking or splitting the clouds, display your strength in the atmosphere. O deity of great form (of huge shape), you, being of the nature of water or bearing water, by your extraordinary greatness make the earth moist and gladden it. Such is the main purport.
+
+<!-- P3503517 -->
+Thus in the eleventh chapter composed by the revered sage Yaska the thirty-seventh section is completed.
+
+<!-- P3503518 -->
+Now the thirty-eighth section: अथ अष्टत्रिंशति खंडः (*atha aṣṭatriṃśati khaṇḍaḥ*) The thirty-eighth section.
+
+<!-- P3503519 -->
+इंद्राणीमासु नारिषु सुभगामहमश्रवं (*indrāṇīmāsu nāriṣu subhagāmahamaśravaṃ*) Among these women I have heard Indrani to be the most fortunate. न ह्यस्या अपरं चन जरसा मरते पतिर्विशस्मादिंद्र उत्तरः (*na hyasyā aparaṃ cana jarasā marate patirviśasmādindra uttaraḥ*) Her husband does not die of old age at any time; Indra is higher than all. (Rigveda Samhita 10-86-11) इंद्राणीमासु नारिषु सुभगामहमश्रणवं न ह्यस्या अपरानुपि समां जरया विप्रयते पतिः सर्वस्माद्य इंद्र वुत्तरस्तमेतद् ब्रूमस्तस्या एषापरा भवति (*indrāṇīmāsu nāriṣu subhagāmahamaśraṇavaṃ na hyasyā aparānupi samāṃ jarayā viprayate patiḥ sarvasmādya indra vuttarastametad brūmastasyā eṣāparā bhavati*) Among these women I have heard Indrani to be fortunate; her husband is not separated from her by old age even for any later year; Indra who is higher than all, of him we speak this. Of her there is this other verse. 38.
+
+<!-- P3503520 -->
+इंद्राणीमासु नारिषु सुभगामहमश्रवं (*indrāṇīmāsu nāriṣu subhagāmahamaśravaṃ*) Among these women I have heard Indrani to be the most fortunate. नह्यस्या अपरं च न जरसा मरते पतिर्विश्व स्मादिंद्र उत्तरः (*nahyasyā aparaṃ ca na jarasā marate patirviśva smādindra uttaraḥ*) Her husband does not die of old age at any time; Indra is higher than all. (Rigveda Samhita 8-4-3)
+
+<!-- P3503521 -->
+He explains the mantra that is in praise of Indrani. I have heard that among women Indrani is exceedingly fortunate. No one is more fortunate than she. Indra, the husband of this Indrani, is superior to the whole world. Through old age there is no death for him.
+
+<!-- P3503522 -->
+इंद्राणीमासु नारिषु सुभगामश्रुणवं न ह्यस्या अपरामपि समां (*indrāṇīmāsu nāriṣu subhagāmaśruṇavaṃ na hyasyā aparāmapi samāṃ*) Among these women I have heard Indrani to be fortunate; not even for any later year of hers. जरया विप्रयते पतिः (*jarayā viprayate patiḥ*) Her husband is not separated from her by old age. सर्वस्माद्य इंद्र उत्तरस्तमेतद् ब्रूमः (*sarvasmādya indra uttarastametad brūmaḥ*) Indra, who is higher than all, of him we speak this.
+
+<!-- P3503523 -->
+He explains the meaning of the mantra. The purport is that we say this regarding Indra. There is no other woman equal to Indrani. Precisely because he is free from old age and death, he is superior to all the multitude of beings.
+
+<!-- P3503524 -->
+तस्या एषापरा भवति (*tasyā eṣāparā bhavati*) Of her there is this other verse. 38.
+
+<!-- P3503525 -->
+It was said earlier that Vrishakapi is the son of Indra. There is also a sage named Vrishakapi; in the opinion of the authors of the Nirukta he is Aditya. To make this clear, he explains the praise of Indrani by another mantra.
+
+<!-- P3503526 -->
+Here the thirty-eighth section in the eleventh chapter of the Nirukta composed by the revered sage Yaska is completed.
+
+<!-- P3503527 -->
+Now the thirty-ninth section: अथ एकोनचत्वारिंशत् खंडः (*atha ekonacatvāriṃśat khaṇḍaḥ*) The thirty-ninth section.
+
+<!-- P3503528 -->
+साहमिंद्राणि रारण सख्युर्वृषाकपेर्ऋते (*sāhamindrāṇi rāraṇa sakhyurvṛṣākaperṛte*) I, O Indrani, do not delight without my friend Vrishakapi. यस्येदमप्यं हविः प्रियं देवेषु गच्छति विश्वस्मादिंद्र उत्तरः (*yasyedamapyaṃ haviḥ priyaṃ deveṣu gacchati viśvasmādindra uttaraḥ*) His is this watery oblation, dear, which goes to the gods; Indra is higher than all. (Rigveda Samhita 10-86-12) साहमिंद्राणि रमे सख्युर्वृषाकपेर्ऋते यस्येदमप्यं हविरप्सु शृतमद्भिः संस्कृतमिति वा प्रियं देवेषु निगच्छति सर्वस्माद्य इंद्र उत्तरस्तमेतद् ब्रूमो (*sāhamindrāṇi rame sakhyurvṛṣākaperṛte yasyedamapyaṃ havirapsu śṛtamadbhiḥ saṃskṛtamiti vā priyaṃ deveṣu nigacchati sarvasmādya indra uttarastametad brūmo*) I, O Indrani, do not delight without my friend Vrishakapi, whose watery oblation, cooked in water or prepared with water, dear, goes to the gods; Indra is higher than all; of him we speak this. गौरी रोचतेर्ज्वलतिकर्मणोऽयमुपीतरो गौरो वर्ण एतस्मादेव प्रशस्यो भवति तस्या एषा भवति (*gaurī rocaterjvalatikarmaṇo 'yamupītaro gauro varṇa etasmādeva praśasyo bhavati tasyā eṣā bhavati*) Gauri is from the root ruch, which denotes shining; this fair colour is also praised for that very reason; of her is this verse. 39.
+
+<!-- P3503529 -->
+नाहमिंद्राणि रारण सख्युर्वृषाकपेर्ऋते (*nāhamindrāṇi rāraṇa sakhyurvṛṣākaperṛte*) I, O Indrani, do not delight without my friend Vrishakapi. यस्येदमस्यं हविः प्रियं देवेषु गच्छति विश्वस्मादिंद्र उत्तरः (*yasyedamasyaṃ haviḥ priyaṃ deveṣu gacchati viśvasmādindra uttaraḥ*) His is this oblation, dear, which goes to the gods; Indra is higher than all. (Rigveda Samhita 9 4-3) **NOTE**
+
+<!-- P3503530 -->
+He cites the mantra that is in praise of Vrishakapi. O Indrani, I cannot be glad without my friend Vrishakapi. For Vrishakapi the oblation of cooked grain, cake and the like, prepared in water, is graciously accepted by all the gods. I who say so am superior to the whole multitude of living beings.
+
+<!-- P3503531 -->
+नाहमिंद्राणि रमे सख्युर्वृषाकपेर्ऋते यस्येदमस्यं हविरप्सु शृतमुद्भिः संस्कृतमिति वा प्रियं देवेषु निगच्छति (*nāhamindrāṇi rame sakhyurvṛṣākaperṛte yasyedamasyaṃ havirapsu śṛtamudbhiḥ saṃskṛtamiti vā priyaṃ deveṣu nigacchati*) I, O Indrani, do not delight without my friend Vrishakapi, whose oblation, cooked in water or prepared with water, dear, goes to the gods. सर्वस्माद्य इंद्र उत्तरस्तस्मैतद्ब्रूमः (*sarvasmādya indra uttarastasmaitadbrūmaḥ*) Indra, who is higher than all, of him we speak this.
+
+<!-- P3503532 -->
+He explains the meaning of the mantra. By the common narrative he becomes happy. Vrishakapi here means Mahendra. Indra says that without his help I am not able to do anything. All the gods obtain, through the divine sacrifice, the oblation that belongs to this Mahendra. Therefore this Mahendra is supreme above all.
+
+<!-- P3503533 -->
+गौरी रोचते ज्वलतिकर्मणः (*gaurī rocate jvalatikarmaṇaḥ*) Gauri is from the root ruch, which denotes shining. अयमुपीतरो गौरो वर्ण एतस्मादेव प्रशस्यो भवति (*ayamupītaro gauro varṇa etasmādeva praśasyo bhavati*) This fair colour too is praised for that very reason. तस्या एषा भवति (*tasyā eṣā bhavati*) Of her is this verse. 39.
+
+<!-- P3503534 -->
+Gauri comes next in order. From the root ruch in the sense of shining, the suffix ran is added and the form gaura is irregularly formed. In the feminine the suffix ngish is added. The speech of the middle region, who shines with her own brilliance, should be understood here as Gauri. The word gaura denoting a colour is also formed from this same root ruch. That too is praised among colours such as black. The mantra that follows sets forth the praise of Gauri.
+
+<!-- P3503535 -->
+Thus in the eleventh chapter of the Nirukta commentary composed by the revered sage Yaska the thirty-ninth section has come to an end.
+
+<!-- P3503536 -->
+Now the fortieth section: अथ चत्वारिंशत् खंडः (*atha catvāriṃśat khaṇḍaḥ*)
+
+<!-- P3503537 -->
+The fortieth section.
+
+<!-- P3503538 -->
+गौरीर्मिमाय सलिलानि तक्षत्येकपदी द्विपदी सा चतुष्पदी (*gaurīrmimāya salilāni takṣatyekapadī dvipadī sā catuṣpadī*) Gauri made a sound, fashioning waters; she is one-footed, two-footed, four-footed. अष्टापदी नवपदी बभूवुषी सहस्राक्षरा परमे व्योमन् (*aṣṭāpadī navapadī babhūvuṣī sahasrākṣarā parame vyoman*) Eight-footed and nine-footed she has become, of a thousand syllables, in the highest heaven. (Rigveda Samhita 1-164-41) गौरीर्मिमाय सलिलानि तक्षती कुर्वत्येकपदी मध्यमेन चादित्येन च चतुष्पदी दिग्भिरष्टापदी दिग्भिश्चावांतरदिग्भिश्च नवपदी दिग्भिश्चावांतरदिग्भिश्चादित्येन च सहस्राक्षरा बहूदका परमे व्यवने तस्या एषापरा भवति (*gaurīrmimāya salilāni takṣatī kurvatyekapadī madhyamena cādityena ca catuṣpadī digbhiraṣṭāpadī digbhiścāvāntaradigbhiśca navapadī digbhiścāvāntaradigbhiścādityena ca sahasrākṣarā bahūdakā parame vyavane tasyā eṣāparā bhavati*) Gauri made a sound, making waters; one-footed through the middle one; two-footed through the middle one and Aditya; four-footed through the directions; eight-footed through the directions and the intermediate directions; nine-footed through the directions, the intermediate directions and Aditya; of a thousand syllables, with abundant water, in the highest protection. Of her there is this other verse. 40.
+
+<!-- P3503539 -->
+गौरीर्मिमाय सलिलानि तक्षत्येकपदी द्विपदी सा चतुष्पदी (*gaurīrmimāya salilāni takṣatyekapadī dvipadī sā catuṣpadī*) Gauri made a sound, fashioning waters; she is one-footed, two-footed, four-footed. अष्टापदी नवपदी बभूवुषी सहस्राक्षरा परमे व्योमन् (*aṣṭāpadī navapadī babhūvuṣī sahasrākṣarā parame vyoman*) Eight-footed and nine-footed she has become, of a thousand syllables, in the highest heaven.
+
+<!-- P3503540 -->
+(Rigveda Samhita 2-3-22) (Ath. Sam. 9-26-21)
+
+<!-- P3503541 -->
+He cites the mantra that is in praise of Gauri. This luminous goddess of speech of the middle region, being in the highest sky, becoming one with the middle one, uniting with the middle one and with Aditya, taking connection with the four directions and with the eight directions including the intermediate directions, and likewise taking the help of the nine with the sun above, creating rain and water, makes this whole world.
+
+<!-- P3503542 -->
+गौरीर्मिमाय सललानि तक्षती कुर्वती (*gaurīrmimāya salalāni takṣatī kurvatī*) Gauri made a sound, fashioning, that is, making waters. One-footed through the मध्यमेन (*madhyamena*) middle one. Two-footed through the middle one and Aditya. Four-footed through the directions. Eight-footed through the directions and दिग्भिश्चावंतरदिग्भिश्च (*digbhiścāvantaradigbhiśca*) the directions and the intermediate directions. Nine-footed through दिग्भिश्चावां रदिग्भिश्चादित्येन च (*digbhiścāvāṃ radigbhiścādityena ca*) the directions, the intermediate directions and Aditya. Of a thousand syllables means with abundant water, परमे व्यवने (*parame vyavane*) in the highest protection.
+
+<!-- P3503543 -->
+He explains the meaning of the mantra. The word thousand denotes the unlimited. Why count one, two? The purport is that she has an unlimited extent.
+
+<!-- P3503544 -->
+तस्या एषाऽपरा भवति (*tasyā eṣā 'parā bhavati*) Of her there is this other verse. 40.
+
+<!-- P3503545 -->
+Because it is not clearly understood in the previous mantra that Gauri means the deity of the middle region, he cites another mantra, with a clear gender, as being in praise of Gauri.
+
+<!-- P3503546 -->
+गौरीर्मिमायः सलिलानि तक्षत्येकपदी द्विपदी सा चतुष्पदी (*gaurīrmimāyaḥ salilāni takṣatyekapadī dvipadī sā catuṣpadī*) Gauri made a sound, fashioning waters; she is one-footed, two-footed, four-footed. अष्टापदी नवपदी बभूवुषी सहस्राक्षरा परमे व्योमन् (*aṣṭāpadī navapadī babhūvuṣī sahasrākṣarā parame vyoman*) Eight-footed and nine-footed she has become, of a thousand syllables, in the highest heaven. (41)
+
+<!-- P3503547 -->
+The speech of the atmosphere, of the middle region, makes a sound. Being one who procures waters, and one who has one, two, four, eight and nine supports, she becomes one of unlimited extent in the excellent atmosphere.
+
+<!-- P3503548 -->
+This verse is explained in one way in reference to the speech of the middle region, and in another way in reference to the speech whose nature is the Word-Brahman.
+
+<!-- P3503549 -->
+Gauri: रोचतेर्ज्वलतिकर्मणः (*rocaterjvalatikarmaṇaḥ*) from the root ruch, which denotes shining. It is formed from the root ruj, which has the sense of shining. [गौरो वर्ण एतस्मादेव प्रशस्यो भवति। (*gauro varṇa etasmādeva praśasyo bhavati|*) This fair colour is praised for that very reason. The word gaura, denoting a colour, is also formed from this same root and is highly praised]; having made this known, the author of the Nirukta cites the present verse also and explains it in detail.
+
+<!-- P3503550 -->
+गौरीर्मिमाय सलिलानि तक्षती कुर्वत्येकपदी मध्यमेन (*gaurīrmimāya salilāni takṣatī kurvatyekapadī madhyamena*) Gauri made a sound, fashioning waters; one-footed through the middle one. द्विपदी मध्यमेन चादित्येन च (*dvipadī madhyamena cādityena ca*) Two-footed through the middle one and Aditya. चतुष्पदी दिग्भिः (*catuṣpadī digbhiḥ*) Four-footed through the directions. अष्टापदी दिग्भिश्च (*aṣṭāpadī digbhiśca*) Eight-footed through the directions and the intermediate directions. नवपदी दिग्भिश्चादित्येन च सह साक्षरा बहूदका परमे व्यवने॥ (*navapadī digbhiścādityena ca saha sākṣarā bahūdakā parame vyavane‖*) Nine-footed through the directions and Aditya; of a thousand syllables, with abundant water, in the highest protection. (Ni. 11-40)
+
+<!-- P3503551 -->
+Creating waters, the speech of the middle region, in the atmosphere, makes a sound. Ekapadi means one who has one support in the form of the middle one. Sayana, explaining this, says मेघे वर्तमाना गमनसाधनेन वायुना एकपदी वा (*meghe vartamānā gamanasādhanena vāyunā ekapadī vā*) she is one-footed through the wind, which is the means of motion, being present in the cloud. He has stated that the epithet ekapadi is used either because she belongs to the region of the cloud, or because she has as her support the form of the wind, which is the means of her movement.
+
+<!-- P3503552 -->
+द्विपदी मध्यमेन चादित्येन च (*dvipadī madhyamena cādityena ca*) Two-footed through the middle one and Aditya: she who has the two supports, the atmosphere and Aditya; or मेघांतरिक्षाख्यद्व्यधिष्ठाना (*meghāntarikṣākhyadvyadhiṣṭhānā*) she who has two supports named cloud and atmosphere; one who has the two supports in the form of cloud and atmosphere.
+
+<!-- P3503553 -->
+Chatushpadi: दिग्भिः दिक्चतुष्टयोधिष्ठाना। (*digbhiḥ dikcatuṣṭayodhiṣṭhānā|*) through the directions, one who has the four directions as her support; she who is like one with four feet, resting on the four directions (provided with four quarters).
+
+<!-- P3503554 -->
+अष्टापदी (*aṣṭāpadī*) Eight-footed, नवपदी दिग्भिश्चावांतरदिग्भिश्चादित्येन च (*navapadī digbhiścāvāntaradigbhiścādityena ca*) and nine-footed through the directions, the intermediate directions and Aditya: the four directions, the four intermediate directions (vidikkus) and Aditya, these nine supports.
+
+<!-- P3503555 -->
+Thus, pervading all the directions and intermediate directions, she of unlimited spread and creator of unlimited waters, this goddess of speech is praised as shining in the excellent atmosphere and as one who benefits the world.
+
+<!-- P3503556 -->
+The author of the Nirukta has used the word vyavana as a synonym of the word vyoman. Durgacharya, explaining it, says विभक्तानां भूतानां यत्परमं अवनं (*vibhaktānāṃ bhūtānāṃ yatparamaṃ avanaṃ*) the highest protection of beings that are divided. He explains it as the atmosphere, the most excellent place of protection for all, establishing one kind of relation for all the beings that are divided. The meaning is that it establishes a connection with all beings in the manner of warp and woof.
+
+<!-- P3503557 -->
+कस्मिन्नु खल्वाप ओताश्च प्रोताश्चेति वायौ गार्गि (*kasminnu khalvāpa otāśca protāśceti vāyau gārgi*) In what, then, are the waters woven as warp and woof? In the wind, O Gargi. कस्मिन्नु खलु वायुरोतश्च प्रोतश्चेत्यंतरिक्षलोकेषु गार्गि। (*kasminnu khalu vāyurotaśca protaścetyantarikṣalokeṣu gārgi|*) In what, then, is the wind woven as warp and woof? In the atmospheric worlds, O Gargi. (Br. Up. 3-6-1)
+
+<!-- P3503558 -->
+The whole universe is contained in the water in the form of warp and woof. The water is connected with the wind, and the wind with the atmosphere. This and the like is described.
+
+<!-- P3503559 -->
+Another kind of meaning is possible for this verse. Gauri: गरणशीला शब्दब्रह्मात्मिका वाक्। (*garaṇaśīlā śabdabrahmātmikā vāk|*) speech whose nature is the Word-Brahman, which is given to swallowing. The meaning of the word Gauri is speech, whose nature is the Word-Brahman, which obtains greatness in an extended manner. This Gauri is described as taksati, fashioning, because she divides objects such as a pot by the usage of individual names and thereby secures their individuality.
+
+<!-- P3503560 -->
+वाग्वै ग्रहः स नाम्नातिग्राहेण गृहीतो वाचा हि नामान्यभिवदति। (*vāgvai grahaḥ sa nāmnātigrāheṇa gṛhīto vācā hi nāmānyabhivadati|*) Speech indeed is the grasper; it is seized by the name, the over-grasper, for by speech one utters names. (Br. Up. 3-2-3)
+
+<!-- P3503561 -->
+Speech is that which grasps everything. It is of the nature of names. By name alone all things come into usage. The meaning is that everything came into being as of the nature of names.
+
+**Progress note:** Done through PDF page 586
