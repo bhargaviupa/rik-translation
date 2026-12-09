@@ -26,7 +26,7 @@ Describing the fruit of this tree in the form of the sun, the text says ⟦ಪ�
 Prajapati sought the Supreme Self who dwells in the hearts of Indra and the other gods, and at last obtained sight of him. This Supreme Self moves in the orb of the sun in order to pour down rain at the time when he gives fruit to sacrifices and other rites. This Supreme Self, in the form of the rays of the sun, enters into the midst of the water that is in the clouds and pours down the fruit in the form of rain. In this sun the seven rays, the protectors of the world, have gathered and taken refuge. (This is described in Riks beginning ⟦ಸಾಕಂಜಾನಾಂ ಸಪ್ತಥಮಾಹುರೇಕಜಂ⟧ the seventh, they say, is born alone, and so on.) These rays pour down rain, the cause of the wealth of plants and the like, and protect the world. They supply riches such as cattle.
 
 [P3505265]
-⟦ಅಚ್ಯೇತಾಂ ಬಹುಲಾಗ್ ಶ್ರಿಯಂ⟧ may they two attain abundant prosperity; ⟦ಸ ಹರಿರ್ವಸುವಿತ್ತನುಃ⟧ that Hari, the finder of wealth; ⟦ಪೇರುರಿಂದ್ರಾಯ ಪಿನ್ವತೇ⟧ they swell for Indra. Here there are gaps of dots; and ⟦ಶತಗ್ಂ ಶತಾ ಅಸ್ಯ ಯುಕ್ತಾ ಹರೀಣಾಂ⟧ hundreds upon hundreds are his yoked bays; ⟦ಅರ್ವಾಜಾಯೋತು ವಸುಭೀರಶ್ಮಿರಿಂದ್ರಃ⟧ may the ray Indra come hither with the Vasus.
+⟦ಅಚ್ಯೇತಾಂ ಬಹುಲಾಗ್ ಶ್ರಿಯಂ⟧ may they two attain abundant prosperity; ⟦ಸ ಹರಿರ್ವಸುವಿತ್ತನುಃ⟧ that Hari, the finder of wealth; ⟦ಪೇರುರಿಂದ್ರಾಯ ಪಿನ್ವತೇ⟧ they swell for Indra. And ⟦ಶತಗ್ಂ ಶತಾ ಅಸ್ಯ ಯುಕ್ತಾ ಹರೀಣಾಂ⟧ hundreds upon hundreds are his yoked bays; ⟦ಅರ್ವಾಜಾಯೋತು ವಸುಭೀರಶ್ಮಿರಿಂದ್ರಃ⟧ may the ray Indra come hither with the Vasus.
 
 [P3505266]
 (Tai. A. 3-11-7)
