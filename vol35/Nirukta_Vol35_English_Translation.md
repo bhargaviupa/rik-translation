@@ -14460,4 +14460,128 @@ It is Sayana's view that, as stated in this verse, one meaning may be that he or
 <!-- P3504755 -->
 (Katha. 1-2-6)
 
-**Progress note:** Done through PDF page 827
+<!-- done W0162 (PDF pp. 827-832) -->
+<!-- P3504756 -->
+Since one who thinks that only this world, visible to our eyes, is the truth, and that there is no other, is subject to birth and death and again and again becomes a sharer of suffering,
+
+<!-- P3504757 -->
+अस्तित्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः (*astityevopalabdhavyastattvabhāvena cobhayoḥ*) It must be apprehended simply as "it exists", and by the real nature of both. अस्तीत्येवोपलब्धस्य तत्त्वभावः प्रसीदति (*astītyevopalabdhasya tattvabhāvaḥ prasīdati*) For one who has apprehended it as "it exists", its real nature becomes clear.
+
+<!-- P3504758 -->
+As taught in this sentence, the verse under discussion shows the necessity of knowing the existence of that supreme truth and of striving for its direct realisation; so Sayana, quoting in his commentary the scriptural sentence cited here (Katha. 2-6-13), has explained it.
+
+<!-- P3504759 -->
+इह ब्रवीतु य ई मंग वेदास्य वामस्य निहितं पदं वेः (*iha bravītu ya ī maṅga vedāsya vāmasya nihitaṃ padaṃ veḥ*) Let him who knows it declare here the hidden place of this lovely one, the bird's. शीर्ष्णः क्षीरं दुह्रते गावो अस्य वप्रं वसाना उदकं पदापुः (*śīrṣṇaḥ kṣīraṃ duhrate gāvo asya vapraṃ vasānā udakaṃ padāpuḥ*) His cows milk the milk from the head; clothed in his form, they have gained water with their foot. (7)
+
+<!-- P3504760 -->
+In the matter at hand, let the wise man who knows this chief truth explain it quickly. The true place of this sun, of pleasing form and moving about, is hidden. From the most excellent place the rays, covering his form with brilliance, pour down water. The rays of this same sun draw up again, by the very path along which they poured it, the water poured out by themselves.
+
+<!-- P3504761 -->
+In the fifth verse of this same hymn, वत्से बस्कयोऽधि सप्त तंतून्नितत्निरे कवय ओतवा उ (*vatse baskayo 'dhi sapta tantūnnitatnire kavaya otavā u*) "On the calf, on the bashkaya, the poets have stretched the seven threads to weave", the very close relation between the sun and sacrificial rites is shown. Since the protection of the sun is absolutely necessary both for maintaining the world woven as warp and woof and for the convenience of the rites that are its means, the poets worship such a sun with the seven threads; thus there is praise of the sun. In the next verse, having stated that the sun holds and governs the six worlds, in the verse under discussion,
+
+<!-- P3504762 -->
+क्षीरं दुह्रते (*kṣīraṃ duhrate*) "they milk the milk" **NOTE** उदकं पदापुः (*udakaṃ padāpuḥ*) "they have gained water with their foot": the rays of the sun, going out from the sun's excellent place, spread water over the whole world in many directions and draw the water up again by the same paths; this order is described. Thus, in order, in all the mantras it is shown that the sun and the rays of the sun are the means for maintaining the world of practical affairs, and the universal truth that lies beyond such a world, beyond the senses such as the eye, and shines eternally in the orb of the sun, is described by sentences such as देवानामेना निहिता पदानि (*devānāmenā nihitā padāni*) "these hidden steps of the gods" (5), अजस्य रूपे किमपि स्विदेकं (*ajasya rūpe kimapi svidekaṃ*) "in the form of the unborn, what is that one thing", and अस्य वामस्य निहितं पदं वेः (*asya vāmasya nihitaṃ padaṃ veḥ*) "the hidden place of this lovely one" (3). In every verse the greatness of the sun, who is perceptible to ordinary sight, is described on one side, and together with it the greatness of the truth beyond this on the other. In the verse under discussion, first the hidden truth is indicated by निहितॆ पदं (*nihitè padaṃ*) "the hidden place", and then,
+
+<!-- P3504763 -->
+शीर्ष्णः क्षीरं दुह्रते गावो अस्य वप्रा वसाना उदकं पदापुः (*śīrṣṇaḥ kṣīraṃ duhrate gāvo asya vaprā vasānā udakaṃ padāpuḥ*) His cows milk the milk from the head; clothed in his form, they have gained water with their foot. The rays of the sun, going out from the sun's excellent place, spread water in many places for the whole world and take it back again from the same directions; thus it is shown that the sun is the support and the means for maintaining the world of practical affairs. Thus, pervading all heaven and earth with his rays, for the continuance
+
+<!-- P3504764 -->
+62 **NOTE** of the sacrifice which is the cause, and for its accessory rites, he is the cause both in the changing form of effect and in the eternal form of cause; in the Chandogya and other texts the meaning of these three verses is brought together and described in this way,
+
+<!-- P3504765 -->
+असा वादित्यो देवमधु द्यौरेव तिरश्चीनवंशोऽंतरिक्षमपूपो मरीचयः पुत्राः (*asā vādityo devamadhu dyaureva tiraścīnavaṃśo 'ntarikṣamapūpo marīcayaḥ putrāḥ*) That sun is the honey of the gods; heaven is the cross-beam, the atmosphere the honeycomb, the rays are the little bees. तस्य ये प्रांचो रश्मयस्ता एवास्य प्राच्यो मधुनाड्यः (*tasya ye prāñco raśmayastā evāsya prācyo madhunāḍyaḥ*) Its eastern rays are its eastern honey-cells. ऋच एव मधुकृत ऋग्वेद एव पुष्पं ता अमृत आपास्ता वा एता ऋचः (*ṛca eva madhukṛta ṛgveda eva puṣpaṃ tā amṛta āpāstā vā etā ṛcaḥ*) The Rik verses are the bees; the Rigveda is the flower; those waters are the nectar; and those are these Rik verses. एतमृग्वेदमभ्यतपग्ंस्त- स्याभितप्तस्य यशस्तेज इंद्रियं वीर्यमन्नाद्यं रसोऽजायत (*etamṛgvedamabhyatapagṃsta- syābhitaptasya yaśasteja indriyaṃ vīryamannādyaṃ raso 'jāyata*) They heated this Rigveda, and from it, thus heated, were born glory, brilliance, vigour, strength, food and sap. तद्व्यक्षरत्त्वादादित्य- मभितोऽश्रयत्तद्वा एतद्यदेदादित्यस्य रोहितं रूपं (*tadvyakṣarattvādāditya- mabhito 'śrayattadvā etadyadedādityasya rohitaṃ rūpaṃ*) It flowed out, and went to the sun on every side; that is what is the red form of the sun.
+
+<!-- P3504766 -->
+(Chha. U. 3-1)
+
+<!-- P3504767 -->
+This sun is the honey of the gods: the heaven is the lineage-tree that supports it, the atmosphere is the nest, and the rays are the offspring. The rays that spread toward the east are the honey-channels of the east; the Rik verses are the bees. The Rigveda is the flower; the oblations of ghee and milk offered in the sacrifice are the drops of nectar. After the Rik mantras had ripened, glory, brilliance, vigour, strength, power and sap arose from sacrifices and the like. Then all these sap-like fruits spread toward the sun and reached him. These are the causes of the pleasing form of the red disc of the rising sun.
+
+<!-- P3504768 -->
+अथ योऽस्य दक्षिणा रश्मयस्ता एवास्य दक्षिणा मधुनाड्यो यजूग्ंष्येव मधु- कृतो यजुर्वेद एव पुष्पं ता अमृता आपः (*atha yo 'sya dakṣiṇā raśmayastā evāsya dakṣiṇā madhunāḍyo yajūgṃṣyeva madhu- kṛto yajurveda eva puṣpaṃ tā amṛtā āpaḥ*) Now, its southern rays are its southern honey-cells; the Yajus formulas are the bees; the Yajurveda is the flower; those are the waters of nectar. तानि वा एतानि यजूग्ंष्येतं यजुर्वेदमभ्यतपग्ंस्तस्याभितप्तस्य यशस्तेज इंद्रियं वीर्यमन्नाद्यं रसो- जायत (*tāni vā etāni yajūgṃṣyetaṃ yajurvedamabhyatapagṃstasyābhitaptasya yaśasteja indriyaṃ vīryamannādyaṃ raso- jāyata*) Those Yajus formulas heated this Yajurveda, and from it, thus heated, were born glory, brilliance, vigour, strength, food and sap. तद्व्यक्षरत्त्वादादित्यमभितोऽश्रयत्तद्वा एतद्यदेतदादित्यस्य शुक्लं रूपं (*tadvyakṣarattvādādityamabhito 'śrayattadvā etadyadetadādityasya śuklaṃ rūpaṃ*) It flowed out, and went to the sun on every side; that is what is the white form of the sun.
+
+<!-- P3504769 -->
+The rays that spread toward the south are the southern honey-channels. The Yajus mantras are the bees. The Yajurveda is the flower; the ghee and milk, which are the oblations of the sacrifice, are the drops of nectar. From this the saps and the like arise, again spread toward the sun and reach the sun. These are the causes of the white form of the sun.
+
+<!-- P3504770 -->
+अथ योऽस्य प्रत्यंचो रश्मये (*atha yo 'sya pratyañco raśmaye*) Now, its western rays ... सामान्येव मधुकृतस्सामवेद एव पुष्पं (*sāmānyeva madhukṛtassāmaveda eva puṣpaṃ*) the Saman chants are the bees; the Samaveda is the flower ... एतदादित्यस्य कृष्णं रूपं (*etadādityasya kṛṣṇaṃ rūpaṃ*) that is the dark form of the sun.
+
+<!-- P3504771 -->
+(Chha. U. 3-3)
+
+<!-- P3504772 -->
+अथ योऽस्योदंचो रश्मयः (*atha yo 'syodañco raśmayaḥ*) Now, its northern rays ... अथर्वांगिरस एव मधुकृत इतिहासपुराणं पुष्पं (*atharvāṅgirasa eva madhukṛta itihāsapurāṇaṃ puṣpaṃ*) the Atharvangirasa hymns are the bees; the Itihasa and Purana are the flower ... एतदादित्यस्य परं कृष्णं रूपं (*etadādityasya paraṃ kṛṣṇaṃ rūpaṃ*) that is the very dark form of the sun.
+
+<!-- P3504773 -->
+(Chha. U. 3-4)
+
+<!-- P3504774 -->
+In the flower that is the Samaveda, the bees in the form of Saman chants created drops of nectar in the form of oblations and brought them to the sun. That is the cause of the sun's form
+
+<!-- P3504775 -->
+Then, from the flower in the form of Itihasa and Purana, the bees in the form of the Atharvan hymns created drops of nectar in the form of saps and the like. These reached the sun. These are the causes of the deep dark form of the sun.
+
+<!-- P3504776 -->
+ते वा एते रसानां रसा वेदा हि रसास्तेषामेते रसास्तानि वा एतान्यमृता- साममृतानि वेदा ह्यमृतास्तेषामेतान्यमृतानि (*te vā ete rasānāṃ rasā vedā hi rasāsteṣāmete rasāstāni vā etānyamṛtā- sāmamṛtāni vedā hyamṛtāsteṣāmetānyamṛtāni*) These indeed are the saps of saps; for the Vedas are saps, and these are their saps; these indeed are the nectars of nectars; for the Vedas are nectars, and these are their nectars.
+
+<!-- P3504777 -->
+(Chha. U. 3-5)
+
+<!-- P3504778 -->
+These various colours of the sun are the essences of the saps. Of which saps they are the essences: the Vedas are the essence of the best things on earth. After these have been transformed into the form of sacrifice, the colours of the sun, arisen as the fruit of its sap, are the essence of the sacrifices and the like. This brilliance of the sun, of many colours, kindled by the Vedas and the rest, which are of the nature of nectar, is like nectar for all nectar.
+
+<!-- P3504779 -->
+यद्यप्रथमममृतं तद्वसव उपजीवंत्यग्निना मुखेन नै देवा अश्नंति न पिबंत्येतदेवामृतं दृष्ट्वाव तृप्यंति (*yadyaprathamamamṛtaṃ tadvasava upajīvantyagninā mukhena nai devā aśnanti na pibantyetadevāmṛtaṃ dṛṣṭvāva tṛpyanti*) That which is the first nectar, on it the Vasus live, with Agni as their mouth; the gods neither eat nor drink; they are satisfied merely by seeing this nectar.
+
+<!-- P3504780 -->
+.................. अथ द्वितीयममृतं तद्रुद्रा (*atha dvitīyamamṛtaṃ tadrudrā*) Now the second nectar: the Rudras live on it ... अथ यत्तृतीयममृतं तदादित्या (*atha yattṛtīyamamṛtaṃ tadādityā*) Now the third nectar: the Adityas live on it ... अथ यच्चतुर्थममृतं तन्मरुत (*atha yaccaturthamamṛtaṃ tanmaruta*) Now the fourth nectar: the Maruts live on it ... अथ यत्पंचमममृतं तत्साध्या (*atha yatpañcamamamṛtaṃ tatsādhyā*) Now the fifth nectar: the Sadhyas live on it ...
+
+<!-- P3504781 -->
+(Chha. U 3-6 to 10)
+
+<!-- P3504782 -->
+In these forms of the sun, of five kinds, nectarous and of the nature of sap, the Vasus, Rudras, Adityas, Maruts and Sadhyas dwell. It is they who enter these colours beginning with the red. One who knows the essences of these nectars attains a place among the Vasus, Rudras and the rest. He too mingles with those colours of the sun and is born again from those very colours. (ऎतदेव रूपमभिसंविशंत्येतस्माद्रूपादु (*ètadeva rūpamabhisaṃviśantyetasmādrūpādu*) they enter this very form and from this form they rise) The sun also moves through these worlds of the Vasus, Rudras, Adityas and the rest, observing the greatness of their sovereignty.
+
+<!-- P3504783 -->
+अथ तत ऊर्ध्वं उदेत्य नैवोदेता नास्तमेत्येकल एव मध्ये स्थाता तदेष श्लोकः (*atha tata ūrdhvaṃ udetya naivodetā nāstametyekala eva madhye sthātā tadeṣa ślokaḥ*) Then, having risen above that, he will neither rise nor set, but stand alone in the middle; on this there is this verse.
+
+<!-- P3504784 -->
+न वै तत्र न निम्लोच नोदियाय कदाचन (*na vai tatra na nimloca nodiyāya kadācana*) There, indeed, he neither set nor rose at any time. देवास्तेनाहं सत्येन मा विराधिषि ब्रह्मेति (*devāstenāhaṃ satyena mā virādhiṣi brahmeti*) O gods, by that truth may I not be deprived of Brahman.
+
+<!-- P3504785 -->
+स ह वा अस्मा उदेति स निम्लोचति सकृद्दिवा हैवास्मै भवति य एतामेवं ब्रह्मोपनिषदं वेद (*sa ha vā asmā udeti sa nimlocati sakṛddivā haivāsmai bhavati ya etāmevaṃ brahmopaniṣadaṃ veda*) He rises for him and he sets; it is day for him once for all, for him who thus knows this secret teaching of Brahman. **NOTE**
+
+<!-- P3504786 -->
+(Chha. U. 3-11; 1-3)
+
+<!-- P3504787 -->
+Here, for the word "now", Shankaracharya gives only this meaning: कैत्स्न्येवमुदॆयास्तमनेन प्राणिनां स्वैकर्मफलभोग निमित्तमनुग्रहं (*kaitsnyevamudèyāstamanena prāṇināṃ svaikarmaphalabhoga nimittamanugrahaṃ*) thus wholly, by rising and setting, the favour for the enjoyment of the fruit of their own rites by living beings; that is, having placed his movements, in the form of rising and setting, in the worlds of the Vasus, Rudras and the rest, in order to give all beings fruits according to their rites, and afterwards. Since in the hymn under discussion also it is described that the sun maintains the world by his movements of rising and setting and that in his eternal state he is in the form of the Supreme Self, the sentences of the Upanishad up to this point describe only the sun's activity of governing the world; from here onward they will describe the sun's nature as the Supreme Self.
+
+<!-- P3504788 -->
+The sun, having shone in all the worlds of the Vasus, Rudras, Adityas and the rest, afterwards reaches the world that lies above them and remains there in an eternal state. In that world the sun has neither rising nor setting. He shines in the middle and is without a second. In the verse न वै तत्र ननिम्लोच (*na vai tatra nanimloca*) "there, indeed, he did not set" this supreme state of the sun is described. One who knows this truth described in the Upanishad sentence reaches that world. For him also there is no rising and setting of the sun. For him it is always eternal day. This very thing,
+
+<!-- P3504789 -->
+तस्मा द्वा एते सेतुं तीर्त्वापि नक्तमहरेवाभिनिष्पद्यते सकृद्विभातो ह्येवैषब्रह्मलोकः (*tasmā dvā ete setuṃ tīrtvāpi naktamaharevābhiniṣpadyate sakṛdvibhāto hyevaiṣabrahmalokaḥ*) Therefore, having crossed this bridge, night too becomes day; for this world of Brahman is lit once for all.
+
+<!-- P3504790 -->
+(Chha. U. 8-4-2)
+
+<!-- P3504791 -->
+It is described that after crossing the bridge by which one goes from the worlds that belong to the sun to the world of Brahman, one reaches the world of Brahman and, seeing no kind of present austerity, enjoys eternal light.
+
+<!-- P3504792 -->
+In the same way, the nature of the sun described in the 5th, 6th and 7th verses of the hymn under discussion shows these two kinds of nature of the sun. In the 7th verse the second half describes the sun's work of maintaining the world, and the first half describes his deep nature, which is eternal and beyond ordinary perception.
+
+<!-- P3504793 -->
+Im: ordinarily this word has no meaning. अथ ये प्रवृत्ते ऽऽर्थेऽमिताक्षरेषु ग्रंथेषु वाक्यपूरणा आगच्छंति पदपूरणास्ते मिताक्षरेष्वनर्थकाःतमीमिद्विति (*atha ye pravṛtte ' 'rthe 'mitākṣareṣu grantheṣu vākyapūraṇā āgacchanti padapūraṇāste mitākṣareṣvanarthakāḥtamīmidviti*) Now those that come as fillers of a sentence or of a pada in texts of fixed syllables are meaningless in those of fixed syllables, as in "tam im it" (Ni. 10-9). That is, the meaning of the word im taken separately is not clear. This word is in many places used merely to fill out a sentence.
+
+<!-- P3504794 -->
+Vamasya, that is, desirable: by this word the attractive form of the sun is described. This is the outer form of the sun. Within such an outer orb lies the supreme place of the Supreme Self, visible to no one
+
+<!-- P3504795 -->
+माता पितरमृत आ बभाज धीत्यग्रे मनसा हि जग्मे (*mātā pitaramṛta ā babhāja dhītyagre manasā hi jagme*) The mother served the father with the rite, for with thought and mind she went to him first. सा बीभत्सुर्गर्भरसा निविद्धा नमस्वंत इदुपवाकमीयुः (*sā bībhatsurgarbharasā nividdhā namasvanta idupavākamīyuḥ*) She, desirous of conceiving, pierced by the sap that makes the embryo; the worshippers indeed came to the utterance of praise. (9)
+
+<!-- P3504796 -->
+The earth, the maker of the world, served the sun, who dwells in heaven, by sacrificial rites, for the sake of water. The sun, even before that, with a mind that knew the desire of the earth, poured down rain. The earth became joined with the wish to conceive and with the sap that serves as the means of conception. At once, the householders, seeing the grain such as rice that would surely grow, exchanged words of mutual congratulation.
+
+**Progress note:** Done through PDF page 832
