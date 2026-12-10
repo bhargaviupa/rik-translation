@@ -1556,3 +1556,74 @@
 
 - legacy_to_rk.py: 201 heading lines (page, Ṛk and sūkta headings) of the page-structured file brought to the standard marks (page headings, #### Ṛk N); all old headings in review/legacy_headings.tsv; no other line touched.
 - 2026-12-09: tools/rv/kn_sukta_heads.py: 15 Sūkta headings placed before the Sāyaṇa introduction of their sūkta (A3/N9), Preface ended at printed p. 1 (Maṇḍala heading: added); only heading and blank lines changed.
+
+## Scan pages (printed pp. 232–233, read from the scan Rig_Vol5-231-605.pdf by the model), 2026-11-26
+- p. 232/233 (English line 4250) [R1/H27]: `being *laśakvataddhite…* *sārvadhātuka* *śatṛ* is *anudātta*` → `since it comes after an *ad-upadeśa*, the *lasārvadhātuka* *śatṛ* is *anudātta*` — the scan prints ಅದುಪದೇಶದ ಪರದಲ್ಲಿರುವುದರಿಂದ (since it comes after an ad-upadeśa); the English had a different reason (second-pass scan reading).
+- p. 232/233 (English line 4259) [R1/H27]: `the suffix, being after the root accented on the last syllable, is *anudātta*` → `the suffix, since it comes after an *ad-upadeśa*, is *anudātta*` — the scan prints ಅದುಪದೇಶದ ಪರದಲ್ಲಿರುವುದರಿಂದ (since it comes after an ad-upadeśa); the English had a different reason (second-pass scan reading).
+- pp. 232–233: the Vala reference list (2-12-3, 2-24-3, 8-14-7, 8-24-30, 10-67-2, 10-62-6 marked [?] in the English) was read at 330 dpi: the digits read the same as the English; the [?] marks are left until the user decides how scan readings of numbers are to be treated.
+
+## Second pass S3, 2026-11-26
+- p. 366 (English line 6771) [H26]: `Those who have arms` → `Those who are masters of weapons` — ಆಯುಧಗಳಿಗೆ ಯಜಮಾನರಾದವರು ಅಥವಾ ಹೆದರಿದ ಶತ್ರುಗಳು (masters/owners of weapons) (second pass S3, findings.tsv)
+- p. 390 (English line 7167) [H28]: `**samayā** — with the hard` → `**samayā** — with the hard (solidified)` — ಸಮಯಾ—ಕಠಿಣವಾದ (ಘನೀಭೂತವಾದ): the bracketed 'solidified' is omitted (second pass S3, findings.tsv)
+- p. 390 (English line 7167) [H28]: `the water that sustains the whole world` → `the water that sustains the whole world (life-giving)` — ಧರುಣಂ—(ಸಕಲ ಜಗತ್ತಿಗೂ) ಧಾರಕವಾದ ನೀರನ್ನು (ಜೀವಾತುವಾದ): bracketed 'life-giving' omitted (second pass S3, findings.tsv)
+- p. 390 (English line 7169) [H28]: `and you destroyed Vṛtra with a hard rock` → `and you struck Vṛtra with a hard rock and destroyed him` — ವೃತ್ರನನ್ನು ಕಠಿಣವಾದ ಶಿಲೆಯಿಂದ ಹೊಡೆದು ಧ್ವಂಸಮಾಡಿದೆ (struck and destroyed) (second pass S3, findings.tsv)
+- p. 408 (English line 7496) [H28]: `*jit*: *ātmanepada*` → `*jit*: accent *anudātta*; *ātmanepada*` — ಙಿತ್ತಾದುದರಿಂದ ಅನುದಾತ್ತ. ಙಿತ ಆತ್ಮನೇಪದಮ್ ಎಂಬುದರಿಂದ ಆತ್ಮನೇಪದ... : the statement 'being ṅit, anudātta' is left out (second pass S3, findings.tsv)
+- p. 414 (English line 7633) [H28]: `The sacrificer who serves Agni.` → `The oblation that the sacrificer gives to the deities with mantras in the sacrifice, Agni conveys to the respective deities. The meaning is:` — ವಿವಸ್ವತಃ—ಯಜ್ಞದಲ್ಲಿ ಮಂತ್ರಪೂರ್ವಕವಾಗಿ ದೇವತೆಗಳಿಗೆ ಯಜಮಾನನು ಕೊಟ್ಟ ಹವಿಸ್ಸನ್ನು ಅಗ್ನಿಯು ಆಯಾ ದೇವತೆಗಳಿಗೆ ತಲಪಿಸುವನು (first sentence of the note left out) (second pass S3, findings.tsv)
+- p. 434 (English line 8016) [H25]: `[you] who are praised (your devotee)` → `the devotee who praises (you)` — "ಗೃಣಂತಂ—(ನಿನ್ನನ್ನು) ಸ್ತೋತ್ರ ಮಾಡುವ ಭಕ್ತನನ್ನು (the devotee who praises you; not ""you who are praised"")" (second pass S3, findings.tsv)
+- p. 434 (English line 8024) [H26]: `sacrifice, burn anyone` → `sacrifice, cause trouble to anyone` — ಯಾರಿಗೂ ತೊಂದರೆ ಕೊಡುವವನಲ್ಲ (does not trouble anyone; no word for burning) (second pass S3, findings.tsv)
+- p. 434 (English line 8026) [H26]: `or 'stronger than iron'` → `or 'firmer, like iron'` — ಕಬ್ಬಿಣದಂತೆ ದೃಢತರಗಳಾದ (firmer, like iron) (second pass S3, findings.tsv)
+- p. 440 (English line 8158) [H26]: `**tve** — in you` → `**tve** — when you are` — ತ್ವೇ—ನೀನಿರಲು (when you are / you being there) (second pass S3, findings.tsv)
+
+## Question-mark remarks removed (17 forms other than `[?]` and `[accent ?]`), 2026-11-26 (decision of the user)
+- English line 1057: `[sic?]` removed
+- English line 1162: `(of moisture ?)` removed
+- English line 1732: `[printed like ತ್ರಿತಿ, "triti"; ?]` removed
+- English line 1734: `[printed like "triti"; ?]` removed
+- English line 3436: `[sic: the print has … 'I come to know'? — read 'I wish']` removed
+- English line 3537: `(for *balena*?)` removed
+- English line 3832: `[?: as printed]` removed
+- English line 4155: `(do they satisfy?)` removed
+- English line 5340: `[gave?]` removed (`gave?`→`gave`, `urges?`→`urges`: the word is kept, the doubt mark goes)
+- English line 8704: `[urges? — reading doubtful]` removed (`gave?`→`gave`, `urges?`→`urges`: the word is kept, the doubt mark goes)
+- English line 8918: `[word unclear in the print, ?]` removed
+- English line 9122: `('forgetting'?)` removed
+- English line 9980: `[Śuṣṇa's wood?]` removed
+- English line 10062: `(?)` removed
+- English line 10410: `[that go ?]` removed
+- English line 10458: `[black?]` removed
+- English line 10648: `(*caṣāla*?)` removed
+
+## `[?]` removed where the supplied text prints the same number (2026-11-27, tools/rv/qmark_check.py --apply)
+- English line 5517: `६-३२ [?]` → the same number without `[?]`
+- English line 8404: `३-७६ [?]` → the same number without `[?]`
+- English line 8406: `3-76 [?]` → the same number without `[?]`
+- English line 8952: `4-179 [?]` → the same number without `[?]`
+
+## `[?]` at numbers where the supplied text differs by one digit, 2026-11-27 (the supplied numerals decide)
+- English line 4292: `4-20 [?]` → `4-21` — p. 234: the supplied text prints ಉ. ಸೂ. 4-21 (the scan reader also read ೪-೨೧)
+- English line 8202: `१९-६३, ६२ [?]` → `१९-६३, ६७` — p. 443: the supplied text prints ಧಾ. ೧೯-೬೩,೬೭
+- English line 8204: `19-63, 62 [?]` → `19-63, 67` — p. 443: the supplied text prints ಧಾ. ೧೯-೬೩,೬೭
+
+## `[?]` removed after words that the supplied Kannada text prints the same (2026-11-27; tools/rv/qword_check.py, user: the supplied text is a good source for words)
+- English line 2838: `रोगाय [?]` → mark removed; the supplied text of the page has the letters of *rogāya* (alignment 100 %).
+- English line 2840: `rogāya [?]` → mark removed; the supplied text of the page has the letters of *rogāya* (alignment 100 %).
+- English line 3719: `सती सैव [?]` → mark removed; the supplied text of the page has the letters of *satī saiva* (alignment 100 %).
+- English line 3721: `satī saiva [?]` → mark removed; the supplied text of the page has the letters of *satī saiva* (alignment 100 %).
+- English line 4212: `हविर्लेपनिघर्षणायाग्नेः [?]` → mark removed; the supplied text of the page has the letters of *havirlepanigharṣaṇāyāgneḥ* (alignment 100 %).
+- English line 4214: `havirlepanigharṣaṇāyāgneḥ [?]` → mark removed; the supplied text of the page has the letters of *havirlepanigharṣaṇāyāgneḥ* (alignment 100 %).
+- English line 4461: `prāparya [?]` → mark removed; the supplied text of the page has the letters of *prāparya* (alignment 100 %).
+- English line 5213: `प्रापर्य [?]` → mark removed; the supplied text of the page has the letters of *prāparya* (alignment 100 %).
+- English line 5215: `prāparya [?]` → mark removed; the supplied text of the page has the letters of *prāparya* (alignment 100 %).
+- English line 5118: `यान्सोमान् [?]` → mark removed; the supplied text of the page has the letters of *yān somān* (alignment 100 %).
+- English line 5120: `yān somān [?]` → mark removed; the supplied text of the page has the letters of *yān somān* (alignment 100 %).
+- English line 5698: `समासयता [?]` → mark removed; the supplied text of the page has the letters of *samāsayatā* (alignment 100 %).
+- English line 5700: `samāsayatā [?]` → mark removed; the supplied text of the page has the letters of *samāsayatā* (alignment 100 %).
+
+## `[?]` removed where the supplied text prints the same number (2026-12-10, tools/rv/qmark_check.py --apply)
+- English line 5692: `६-३२ [?]` → the same number without `[?]`
+- English line 8516: `३-७६ [?]` → the same number without `[?]`
+- English line 8518: `3-76 [?]` → the same number without `[?]`
+- English line 9048: `4-179 [?]` → the same number without `[?]`
+
+## Merge of claude/hopeful-mayer (2026-12-10)
+- Vol 5 English file: main's Ṛk-structured headings kept; the branch's remark removals re-applied by the shared tools (cleanup_remarks kinds notes, clauses, firstperson, asprinted, asprinted2, reading, rest, labels; cleanup_inline.py; qmark_check.py --apply) instead of a line merge.

@@ -282,7 +282,46 @@ def kind_leaders(L):
         n = re.sub(r'\s*\.{5,}\s*(?=pp?\. ?[0-9ivxlc])', ' — ', l)
         if n != l: rm[i] = n
     return rm
-KINDS = {'leaders': kind_leaders, 'ownnote': kind_ownnote, 'twin': kind_twin, 'session': kind_session, 'paren': kind_paren, 'firstperson': kind_firstperson, 'asprinted2': kind_asprinted2, 'asprinted': kind_asprinted, 'tentative': kind_tentative, 'clauses': kind_clauses, 'notes': kind_notes, 'oldnotes': kind_oldnotes}
+READING = re.compile(r"^(?:Reading notes?\b|Re-?read\b|The (?:print|better scan|IAST acutes|heading block|Saṃhitā prints|Pada (?:prints|is|reads)|second pāda)|Pass:|\[accent \?\]|Printing marks|Varga numerals|Sūkta numbers were read|The abbreviation letters|[^ ]+ is clear|The words )")
+def kind_reading(L):
+    """whole-line remarks about how the print was read (Vol 5, Nov 27 2026): *( Reading note: ... )*, *(Re-read at 330 dpi ...)*, *(The print reads ...)* ...
+    NOT the grammatical tails (*(The tail ...)*, *(The grammatical tail ...)*), which hold the grammar, nor labels like *(continuing Varuṇa)*."""
+    rm = {}
+    for i, l in enumerate(L):
+        m = re.fullmatch(r'\s*>?\s*\*[(\[](.*)[)\]]\*\s*', l)
+        if not m: continue
+        body = m.group(1).strip()
+        if re.match(r'(?:The (?:grammatical )?tail|The Vyākaraṇa|The grammar of|The rest of|The Special Topics|The Pratipadārtha|The bhāṣya of)', body): continue
+        if READING.match(body): rm[i] = None
+    return rm
+
+def kind_rest(L):
+    """after kind 'reading' (Vol 5, Nov 27 2026): every other whole-line italic remark *( ... )* / *[ ... ]* except the grammatical tails (they hold the grammar of the bhāṣya, characterized)
+    and labels that carry text of the book (*(continuing Varuṇa)* "...")."""
+    rm = {}
+    for i, l in enumerate(L):
+        m = re.fullmatch(r'\s*>?\s*\*[(\[](.*)[)\]]\*\s*', l)
+        if not m: continue
+        if re.match(r'The (?:grammatical )?tail', m.group(1).strip()): continue
+        rm[i] = None
+    return rm
+
+LAB = re.compile(r'^(\*\*[^*\n]+\*\*)(\s*)\*\(([^)]*)\)\*')
+LAB_DROP = re.compile(r'accents? as printed|\bmine\b|tentative|printed in Kannada|dpi|better scan|crowded|repaired|numerals read|last word is printed|printed large|no separate title|heading block|large Kannada title|outlined only|svarita|anudātta|\[accent|HTML text|not transcribed')
+def kind_labels(L):
+    """label lines  **Saṃhitā-pāṭha** *(p. 2; accents as printed)*  (Vol 5, Nov 27 2026): keep the page clauses (and metre), drop remark clauses and the tail ' — grammar pages, noted briefly'."""
+    rm = {}
+    for i, l in enumerate(L):
+        m = LAB.match(l)
+        if not m: continue
+        cls = []
+        for cl in [x.strip() for x in m.group(3).split(';')]:
+            cl2 = re.sub(r'\s+—\s+(?:grammar pages?,? )?(?:noted briefly.*|characterized.*|begins?|begun)$', '', cl).strip()
+            if cl2 and not LAB_DROP.search(cl2): cls.append(cl2)
+        new = m.group(1) + ((' *(' + '; '.join(cls) + ')*') if cls else '') + l[m.end():]
+        if new != l: rm[i] = new
+    return rm
+KINDS = {'leaders': kind_leaders, 'ownnote': kind_ownnote, 'twin': kind_twin, 'session': kind_session, 'paren': kind_paren, 'firstperson': kind_firstperson, 'asprinted2': kind_asprinted2, 'asprinted': kind_asprinted, 'tentative': kind_tentative, 'clauses': kind_clauses, 'notes': kind_notes, 'oldnotes': kind_oldnotes, 'labels': kind_labels, 'rest': kind_rest, 'reading': kind_reading}
 def apply(L, rm):
     last = rm.pop('last', None)
     out = []; gap = False
