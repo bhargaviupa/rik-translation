@@ -14,7 +14,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_site as B
 import pages as P
-import topics as T  # CSS, JS, page chrome, markdown rendering
+import topics as T
+import extract_page as X
 
 ROOT = B.ROOT
 LABELS = {  # kind -> (label, dev/iast block?)
@@ -149,7 +150,7 @@ def build_vol(n, db, out, smap, contents):
             us = sorted(b["units"], key=lambda u: (RK_ORDER.index(u["kind"]) if u["kind"] in RK_ORDER else 99, u["seq"]))
             for u in us:
                 h, t = unit_html(u, None)
-                parts += h
+                parts += f'<div class="part" data-p="{u["kind"]}">{h}</div>' if h else ""
                 if t:
                     txts.append(t)
             rk, rk_to = b["key"] if b["key"][0] != "x" else (None, None)
@@ -159,7 +160,8 @@ def build_vol(n, db, out, smap, contents):
                 lab = f"Ṛk {rk}" + (f"–{rk_to}" if rk_to and rk_to != rk else "")
                 rid = f"{sid}r{rk}"
                 addr = f'RV {r0["mandala"]}.{r0["sukta"]}.{rk}'
-                body += f'<h4 id="{rid}">{lab} <span class="mut" style="font:400 .7em var(--f-ui)">· {addr}</span></h4>{parts}'
+                body += (f'<h4 id="{rid}">{lab} <span class="mut" style="font:400 .7em var(--f-ui)">· {addr} · '
+                         f'<a href="../extract.html?a={r0["mandala"]}.{r0["sukta"]}.{rk}">Extract parts</a></span></h4>{parts}')
                 rks.append((rid, lab))
                 entries_t.append(f"{addr} · Sūkta {r0['sukta']}"); entries_u.append(rid)
                 entries_x.append(B.unicodedata.normalize("NFD", nasal("\n".join(txts))))
@@ -368,6 +370,7 @@ def main():
                            ("about.html", "About the translation", P.about), ("gurukula.html", "The Gurukula", P.gurukula)):
         body = B.topbar("") + fnp() + '<footer class="wrap">Ṛgveda Saṃhitā in English · working draft for review</footer>'
         (out / fn).write_text(B.doc(f"{title} · Ṛgveda Saṃhitā", body, "", ""), encoding="utf-8")
+    (out / "extract.html").write_text(X.page(smap, B), encoding="utf-8")
     T.write_all(out, db, ULOC, UTITLE, SECS, B)
     print("sūktas mapped per maṇḍala:", {m: len(smap.get(m, {})) for m in range(1, 11)})
 

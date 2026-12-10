@@ -32,7 +32,7 @@ GURUKULA = {
 }
 
 NAV = [("Home", "index.html"), ("Read the volumes", "index.html#volumes"), ("Browse sūktas", "index.html#browse"),
-       ("Topics", "topics.html"), ("Introductions", "introductions.html"), ("Special topics", "special-topics.html"), ("How to read", "guide.html"),
+       ("Topics", "topics.html"), ("Introductions", "introductions.html"), ("Special topics", "special-topics.html"), ("Extract a Ṛk", "extract.html"), ("How to read", "guide.html"),
        ("About the translation", "about.html"), ("The Gurukula", "gurukula.html")]
 
 ART_CSS = """
@@ -61,7 +61,7 @@ ART_CSS = """
 .menu>summary::-webkit-details-marker{display:none}
 .menu[open]>summary,.menu>summary:hover{border-color:var(--acc)}
 .menu nav{position:absolute;right:0;top:100%;margin-top:.4rem;min-width:15rem;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.4rem;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:20}
-@media(max-width:700px){.menu{position:static}.bar{position:relative}.menu nav{left:16px;right:16px;top:auto;margin-top:.2rem}}
+@media(max-width:700px){.menu{position:static}.bar{position:relative}.menu nav{left:16px;right:16px;top:auto;margin-top:.2rem}.optw{position:static}#opts{left:16px;right:16px;width:auto;top:auto}}
 .menu nav a{display:block;padding:.5rem .7rem;border-radius:5px;text-decoration:none;color:var(--fg);font-size:14px}
 .menu nav a:hover{background:var(--verse)}
 .menu nav a.here{color:var(--acc);font-weight:600}
