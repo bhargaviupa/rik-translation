@@ -3088,4 +3088,169 @@ After explaining the procedure of eating the oblation-remnant in the sacrifice o
 <!-- P3301016 -->
 To state that special feature, he first shows the part without special feature: तं विशेषं वक्तुमादौ विशेषरहितमंशं दर्शयति (*taṃ viśeṣaṃ vaktumādau viśeṣarahitamaṃśaṃ darśayati*) he first shows the part devoid of special feature. एकाहे प्रकृतिभूते यत्प्रातःसवनं यच्च तृतीयसवनमुक्तं तदुभयं राज्ञो विकृतावपि तथैव प्रयोक्तव्यम् (*ekāhe prakṛtibhūte yatprātaḥsavanaṃ yacca tṛtīyasavanamuktaṃ tadubhayaṃ rājño vikṛtāvapi tathaiva prayoktavyam*) The morning libation and the third libation that are stated in the one-day rite, which is the model, those two are to be applied in the same way in the king's modified rite too. न तु तयोः कश्चिद्विशेषोऽस्ति (*na tu tayoḥ kaścidviśeṣo 'sti*) But there is no special feature in those two. ऐकाहिके ये उभे प्रातःसवनतृतीयसवने स्त एते एव शांते सुखकरे क्लृप्ते स्वभ्यस्ते प्रतिष्ठिते संपन्ने (*aikāhike ye ubhe prātaḥsavanatṛtīyasavane sta ete eva śānte sukhakare klṛpte svabhyaste pratiṣṭhite sampanne*) The two, the morning libation and the third libation, which are in the one-day rite, these indeed are peaceful, productive of happiness, ordered, well practised, established, complete. अतस्त्रयोः प्रकृतिवदनुष्ठानां तांत्यै सुखार्थं क्लृप्त्यै स्वभ्यासार्थं प्रतिष्ठित्यै च संपत्यर्थमप्रच्युत्यै विनाशराहित्यार्थं भवति (*atastrayoḥ prakṛtivadanuṣṭhānāṃ tāntyai sukhārthaṃ klṛptyai svabhyāsārthaṃ pratiṣṭhityai ca sampatyarthamapracyutyai vināśarāhityārthaṃ bhavati*) Therefore the performance of the two as in the model is for peace, that is, for happiness, for order, that is, for good practice, for establishment, that is, for prosperity, and for non-slipping, that is, for freedom from destruction.
 
-**Progress note:** Done through PDF page 238
+<!-- done W0041 (PDF pp. 238-244) -->
+<!-- P3301017 -->
+Having begun, as stated above, to speak of the special matters, he first teaches the ordinary matters in which there is no special feature. Aikahika means a rite that is to be completed in a single day. When the king performs the morning libation and the third libation, they are of the one-day kind and are the model form (the model form is the rite carried out just as it is, without making any change). Although these two rites are modified forms for the king, they are ordinarily performed just like the model. Yet in these two rites too there is one special matter. In circumstances where the rite is to be completed in a single day, both libations, the morning libation and the third libation, become agreeable to the king and produce pre-eminence for him, and they increase his wealth and do not give room to destruction.
+
+<!-- P3301018 -->
+उक्तो माध्यंदिनः पवमानो य उभयसाम्नो बृहत्पृष्ठस्योभे हि सामनी क्रियेते (*ukto mādhyandinaḥ pavamāno ya ubhayasāmno bṛhatpṛṣṭhasyobhe hi sāmanī kriyete*) The midday pavamana, which belongs to the rite with both sama chants and with the brihat as its prshtha, has been stated; for both sama chants are performed.
+
+<!-- P3301019 -->
+यथा प्रातःसवनतृतीयसवनयोः प्राकृताद्विशेषो नास्ति तथा माध्यंदिनसवनेऽपि मरुत्वतीयमैकाहिकं होत्रकशस्त्राणि चैकाहिकानि स्तोत्रे तु विशेषोऽस्ति तमिमं दर्शयति (*yathā prātaḥsavanatṛtīyasavanayoḥ prākṛtādviśeṣo nāsti tathā mādhyandinasavane 'pi marutvatīyamaikāhikaṃ hotrakaśastrāṇi caikāhikāni stotre tu viśeṣo 'sti tamimaṃ darśayati*) Just as in the morning and third libations there is no difference from the model, so too in the midday libation the Marutvatiya is of the one-day kind and the shastras of the hotraka priests are of the one-day kind; but in the stotra there is a special feature, and this he now shows.
+
+बृहद्रथंतरं चेत्युभयविधं साम यस्मिन्नभिजिदादौ सोऽयमुभयसामा बृहत्साम पृष्ठं स्तोत्रं यस्मिन्नभिजिदादौ सोऽयं बृहत्पृष्ठस्तावृशस्योभयसाम्नो बृहत्पृष्ठस्याभिजिदादेर्यो माध्यंदिनः पवमानो द्रष्टव्यः (*bṛhadrathantaraṃ cetyubhayavidhaṃ sāma yasminnabhijidādau so 'yamubhayasāmā bṛhatsāma pṛṣṭhaṃ stotraṃ yasminnabhijidādau so 'yaṃ bṛhatpṛṣṭhastāvṛśasyobhayasāmno bṛhatpṛṣṭhasyābhijidāderyo mādhyandinaḥ pavamāno draṣṭavyaḥ*) The rite such as the Abhijit, in which the sama is of both kinds, the brihat and the rathantara, is the one with both samas; the one in which the prshtha stotra is with the brihat sama is the one with the brihat as its prshtha; the midday pavamana of such an Abhijit and the like, with both samas and the brihat as prshtha, is to be understood.
+
+न चोभयसामत्वं बृहत्पृष्ठत्वं चोभयं व्याहतमिति शंकनीयम् (*na cobhayasāmatvaṃ bṛhatpṛṣṭhatvaṃ cobhayaṃ vyāhatamiti śaṅkanīyam*) It should not be doubted that having both samas and having the brihat as prshtha contradict each other.
+
+माध्यंदिनपवमानस्तोत्रे रथंतरं साम पृष्ठस्तोत्रे बृहत्सामेत्येवमुभयसामत्वस्य व्यवस्थितत्वात् (*mādhyandinapavamānastotre rathantaraṃ sāma pṛṣṭhastotre bṛhatsāmetyevamubhayasāmatvasya vyavasthitatvāt*) Because the having of both samas is settled thus: the rathantara sama in the midday pavamana stotra, and the brihat sama in the prshtha stotra.
+
+उभे हीत्यनेनेयमेव व्यवस्था स्पष्टीक्रियते (*ubhe hītyaneneyameva vyavasthā spaṣṭīkriyate*) By the words "for both" this very arrangement is made clear.
+
+यद्यपि मरुत्वतीयशस्त्रावयवाः प्रतिपदादयः प्राकृता एव तथापि तदनुवादेनात्र प्रशंसा क्रियते (*yadyapi marutvatīyaśastrāvayavāḥ pratipadādayaḥ prākṛtā eva tathāpi tadanuvādenātra praśaṃsā kriyate*) Although the parts of the Marutvatiya shastra, the pratipad and the rest, are indeed just as in the model, yet by restating them praise is made here.
+
+<!-- P3301020 -->
+As stated before, there are no special features in the morning and third libations (in the one-day rite). In the same way, at the time of the midday libation the hotraka priests (the group of hotr priests) recite the Marutvatiya shastra in the one-day manner. But in the matter of the stotras sung by the samagas there are some special features in the midday libation. He explains them. In sacrifices such as the Abhijit they sing two kinds of sama, the brihat and the rathantara. This is called the ubhayasama. And when the two kinds of sama, the brihat and the prshtha, are sung, that too is called the two-fold sama, the brihat prshtha. In the same way as the pavamana stotra is sung at the midday libation in sacrifices such as the Abhijit,
+
+<!-- P3301021 -->
+the pavamana stotra at the midday libation in the sacrifice performed by kings must also be sung. **NOTE** But it should not be doubted that उभयसाम (*ubhayasāma*) ("ubhayasama") here means the brihat prshtha. It is arranged that the rathantara sama is to be sung in the midday pavamana stotra and the brihat sama in the prshtha stotra (that is, both kinds of sama). This is the meaning to be understood of the word ubhe (two). But since the प्रतिपदादिगळु (*pratipadādigaḷu*) (pratipad and other mantras, the mantras recited first) that are parts of the Marutvatiya shastra are in the model form, there is no difference in them. Therefore they are not mentioned here.
+
+<!-- P3301022 -->
+आ त्वा रथं यथोतय इदं वसो सुतमंध इति राथंतरी पतिपद्राथंतरोऽनुचरः (*ā tvā rathaṃ yathotaya idaṃ vaso sutamandha iti rāthantarī patipadrāthantaro 'nucaraḥ*) The pratipad is the Rathantari with "A tva ratham yathotaye" and the anucara, belonging to the Rathantara, is "Idam vaso sutam andhah".
+
+पवमानोक्थं वा एतद्यन्मरुत्वतीयं (*pavamānokthaṃ vā etadyanmarutvatīyaṃ*) This Marutvatiya is indeed a pavamana uktha.
+
+पवमाने वा अत्र अथंतरं कुर्वंति बृहत्पृष्ठं सवीवधतायै (*pavamāne vā atra athantaraṃ kurvanti bṛhatpṛṣṭhaṃ savīvadhatāyai*) Here they make the rathantara in the pavamana, and the brihat as prshtha, for the carrying-pole condition.
+
+तदिदं रथंतरं स्तुतमाभ्यां प्रतिपदनुचराभ्यामनुशंसति (*tadidaṃ rathantaraṃ stutamābhyāṃ pratipadanucarābhyāmanuśaṃsati*) This rathantara that has been sung he recites after with these two, the pratipad and the anucara.
+
+<!-- P3301023 -->
+तत्र प्रतिपदनुचरौ दर्शयति (*tatra pratipadanucarau darśayati*) There he shows the pratipad and the anucara.
+
+आ त्वा रथमिति यस्तृचः सोऽयं मरुत्वतीयशस्त्रस्य प्रतिपत्तस्मिंस्तृचे रथंतरं सामोद्गातृभिर्गीयते (*ā tvā rathamiti yastṛcaḥ so 'yaṃ marutvatīyaśastrasya pratipattasmiṃstṛce rathantaraṃ sāmodgātṛbhirgīyate*) The tryca beginning "A tva ratham" is the pratipad of the Marutvatiya shastra; on that tryca the rathantara sama is sung by the udgatr priests.
+
+तस्मादियं प्रतिपद्राथंतरी (*tasmādiyaṃ pratipadrāthantarī*) Therefore this pratipad is Rathantari.
+
+इदं वसो सुतमंध इत्ययं तृचोऽनुचरश्छंदोदेवतादिना पूर्वेण समानत्वात् (*idaṃ vaso sutamandha ityayaṃ tṛco 'nucaraśchandodevatādinā pūrveṇa samānatvāt*) The tryca "Idam vaso sutam andhah" is the anucara, because it is the same as the former in metre, deity and so on.
+
+रथंतरसामाधारस्य पूर्वस्य तृचस्यानुसारित्वादस्यापि राथंतरत्वम् (*rathantarasāmādhārasya pūrvasya tṛcasyānusāritvādasyāpi rāthantaratvam*) Because it follows the former tryca, which is the basis of the rathantara sama, this too is Rathantara.
+
+यन्मरुत्वतीयं शस्त्रमस्ति एतत्पवमानोक्थं वै पवमानस्तोत्रानुसारेण शस्यमानत्वात् (*yanmarutvatīyaṃ śastramasti etatpavamānokthaṃ vai pavamānastotrānusāreṇa śasyamānatvāt*) The Marutvatiya shastra that there is, this is indeed a pavamana uktha, because it is recited following the pavamana stotra.
+
+उक्थं शस्त्रम् (*ukthaṃ śastram*) Uktha is shastra.
+
+तच्च द्विविधम् (*tacca dvividham*) And that is of two kinds:
+
+पवमानोक्थं ग्रहोक्थं च (*pavamānokthaṃ grahokthaṃ ca*) the pavamana uktha and the graha uktha.
+
+अतोऽत्र पवमानोक्थमिति विशेष्यते (*ato 'tra pavamānokthamiti viśeṣyate*) Therefore here it is specified as pavamana uktha.
+
+अस्मिंश्च माध्यंदिनपवमानस्तोत्रे सामगाः रथंतरं सामः कुर्वंत (*asmiṃśca mādhyandinapavamānastotre sāmagāḥ rathantaraṃ sāmaḥ kurvanta*) And in this midday pavamana stotra the samagas make the rathantara sama.
+
+पृष्ठस्तोत्रं तु बृहत्सामोपेतं कुर्वंति तदेतदुभयं सवीवधतायै संपद्यते (*pṛṣṭhastotraṃ tu bṛhatsāmopetaṃ kurvanti tadetadubhayaṃ savīvadhatāyai sampadyate*) But the prshtha stotra they make furnished with the brihat sama; this pair comes about for the sake of the carrying-pole condition.
+
+उभयतः शिक्यद्वयेन जलकुंभद्वयं वोढुं यः काष्ठविशेषः पुरुषाणामंसे स्थीयते स वीवध इत्युच्यते (*ubhayataḥ śikyadvayena jalakumbhadvayaṃ voḍhuṃ yaḥ kāṣṭhaviśeṣaḥ puruṣāṇāmaṃse sthīyate sa vīvadha ityucyate*) The particular piece of wood that is set on men's shoulders to carry two water pots by means of two slings, one on each side, is called vivadha.
+
+सामद्वयेऽपि तस्य माध्यंदिनसवनप्रयोगस्य वीवधसदृशत्वाद्वीवथेन सह वर्तत इति सवीवधत्वम् (*sāmadvaye 'pi tasya mādhyandinasavanaprayogasya vīvadhasadṛśatvādvīvathena saha vartata iti savīvadhatvam*) Because in the two samas too the performance of that midday libation is like a vivadha, it exists together with a vivadha; hence the condition of having a vivadha.
+
+यदिदं रथंतरं साम माध्यंदिने पवमाने स्तुतं तदिदमाभ्यामा त्वा रथमिदं वसो सुतमित्येताभ्यां प्रतिपदनुचराभ्यामनुशंसेत् (*yadidaṃ rathantaraṃ sāma mādhyandine pavamāne stutaṃ tadidamābhyāmā tvā rathamidaṃ vaso sutamityetābhyāṃ pratipadanucarābhyāmanuśaṃset*) This rathantara sama that is sung in the midday pavamana he should recite after with these two, the pratipad and the anucara, "A tva ratham" and "Idam vaso sutam".
+
+<!-- P3301024 -->
+In this matter he explains the mantras called pratipad and anucara. In reciting mantras, the pratipad (mantra) means the mantra recited first, and the anucara means the mantra recited after the first mantra, following it. The tryca, or group of three rks, आ त्वा रथं यथोतये (*ā tvā rathaṃ yathotaye*) (Rigveda Samhita 8-68-1), are the rks recited first among the mantras of the Marutvatiya shastra, that is, the pratipad tryca. This tryca is sung by the priests called udgatrs, the singers of the sama. Therefore it is called Pratipad Rathantari. The tryca इदं वसो सुतमंधः (*idaṃ vaso sutamandhaḥ*) is the tryca recited after the pratipad tryca, called the anucara (the anucara means the rks recited after the pratipad; these are the same as the pratipad in metre and deity). Because this tryca too is sung following the pratipad rks, this tryca also is called Rathantari. The Marutvatiya shastra mantra is said to be pavamana. For this pavamana uktha, that is, shastra, is recited following the pavamana stotra. Uktha means shastra, or a shastra mantra. It is of two kinds: the pavamana uktha and the graha uktha. Therefore here it is clearly designated as pavamana uktha. And in this midday pavamana stotra the samagas sing the sama called rathantara. The prshtha stotra they sing together with the brihat sama. These two samas (the prshtha and the brihat) together are called savivadhata. The particular piece of wood in the armpit of the man who is used for carrying water pots is called vivadha. Because the two sama chants of the midday libation performance are like the vivadha, this is called savivadhatva. In the pavamana stotra recited at midday, the pratipad tryca आ त्वा रथं (*ā tvā rathaṃ*) and afterwards the anucara tryca इदं वसो सुत (*idaṃ vaso suta*) should be recited.
+
+<!-- P3301025 -->
+अथो ब्रह्म वै रथंतरं क्षत्रं बृहद्ब्रह्म खलु वै क्षत्रात्पूर्वं ब्रह्म पुरस्तान्म उग्रं राष्ट्रमव्यथ्यमसदित्यान्नं वै रथंतरमन्नमेवास्मै तत्पुरस्तात्कल्पयत्यथेयं वै पृथिवी रथंतरमियं खलु वै प्रतिष्ठा प्रतिष्ठामेवास्मै तत्पुरस्तात्कल्पयति (*atho brahma vai rathantaraṃ kṣatraṃ bṛhadbrahma khalu vai kṣatrātpūrvaṃ brahma purastānma ugraṃ rāṣṭramavyathyamasadityānnaṃ vai rathantaramannamevāsmai tatpurastātkalpayatyatheyaṃ vai pṛthivī rathantaramiyaṃ khalu vai pratiṣṭhā pratiṣṭhāmevāsmai tatpurastātkalpayati*) Moreover the rathantara is brahma, the brihat is kshatra; brahma is before kshatra; "May my kingdom, with brahma before it, be mighty, unshaken, and well established." The rathantara is food; thus he provides food for him first. Further, the rathantara is this earth; this earth is the foundation; thus he provides a foundation for him first.
+
+<!-- P3301026 -->
+ब्रह्मान्नपृथिवीरूपत्वेन रथंतरं प्रशंसति (*brahmānnapṛthivīrūpatvena rathantaraṃ praśaṃsati*) He praises the rathantara as having the form of brahma, food and the earth.
+
+यद्रथंतरं साम तद्ब्राह्मण जातिस्वरूपमुभयोः प्रजापतिमुखजत्वात् (*yadrathantaraṃ sāma tadbrāhmaṇa jātisvarūpamubhayoḥ prajāpatimukhajatvāt*) The rathantara sama is of the nature of the brahmana class, because both are born from the mouth of Prajapati.
+
+तथा बृहत्सामक्षत्रियजात्योः प्रजापतेर्बाहुजत्वसाम्यादेकत्वम् (*tathā bṛhatsāmakṣatriyajātyoḥ prajāpaterbāhujatvasāmyādekatvam*) Likewise the brihat sama and the kshatriya class are one, through the likeness of being born from the arm of Prajapati.
+
+ब्राह्मणजातिः क्षत्रियजातेः पूर्वभाविनी अतो बृहत्सामसाध्यात् पृष्ठस्तोत्रात्पूर्वं रथंतरसामसाध्यस्य पवमानस्तोत्रस्यानुष्ठानेऽयमभिप्रायः (*brāhmaṇajātiḥ kṣatriyajāteḥ pūrvabhāvinī ato bṛhatsāmasādhyāt pṛṣṭhastotrātpūrvaṃ rathantarasāmasādhyasya pavamānastotrasyānuṣṭhāne 'yamabhiprāyaḥ*) The brahmana class comes before the kshatriya class; therefore in performing the pavamana stotra, accomplished by the rathantara sama, before the prshtha stotra, accomplished by the brihat sama, this is the intention.
+
+ब्रह्म ब्राह्मणजातिः पुरस्तात्पूर्वकाले यस्य राष्ट्रस्य तदिदं ब्रह्म पुरस्ताद्यदिदं मे राज्ञो राष्ट्रमुग्रमव्यथ्यमसद्भवेदित्यभिप्रायः (*brahma brāhmaṇajātiḥ purastātpūrvakāle yasya rāṣṭrasya tadidaṃ brahma purastādyadidaṃ me rājño rāṣṭramugramavyathyamasadbhavedityabhiprāyaḥ*) Brahma is the brahmana class; it is "before", that is, in former time, for the kingdom to which it belongs; the intention is that this kingdom of mine, the king, with brahma before it, may be mighty and unshaken.
+
+किंचान्नहेतुत्वाद्रथंतरं सामान्नात्मकं तत्त्रेन रथंतरप्रयोगेणास्मै राज्ञेऽन्नमेव पुरस्तात्कल्पयति प्रथमतः संपादयति (*kiñcānnahetutvādrathantaraṃ sāmānnātmakaṃ tattrena rathantaraprayogeṇāsmai rājñe 'nnameva purastātkalpayati prathamataḥ sampādayati*) Further, since it is the cause of food, the rathantara sama is of the nature of food; by that performance of the rathantara he provides food for this king first, that is, he secures it at the beginning.
+
+किंच यद्रथंतरं सामेयं पृथिवी भूमिस्स्वरूपमेव (*kiñca yadrathantaraṃ sāmeyaṃ pṛthivī bhūmissvarūpameva*) Further, the rathantara sama is the earth, of the nature of the land itself.
+
+इयं च भूमिः प्राणिनां प्रतिष्ठाधारा (*iyaṃ ca bhūmiḥ prāṇināṃ pratiṣṭhādhārā*) And this earth is the foundation and support of living beings.
+
+तत्त्रेन रथंतरप्रयोगेणास्मै यजमानाय राज्ञे प्रतिष्ठामेव कल्पयति (*tattrena rathantaraprayogeṇāsmai yajamānāya rājñe pratiṣṭhāmeva kalpayati*) By that performance of the rathantara he provides a foundation for this sacrificer, the king.
+
+<!-- P3301027 -->
+They praise the rathantara sama through the forms of brahma, food and the earth. The sama called rathantara is of the nature of the brahmana class, because the rathantara and the brahmana class were both born from the mouth of Prajapati. And likewise the sama called brihat is of the nature of the kshatriya class, because both were born from the arm of Prajapati (the Supreme Brahman). The brahmana class was born before the kshatriya class. Therefore the intention is that the pavamana stotra with the rathantara sama, which is of the nature of the brahmana class, should be sung before the prshtha stotra with the brihat sama, which is of the kshatriya class. Because the brahmana class existed in former time, it will cause no distress and no sorrow to this kingdom of mine; and since this rathantara sama is also of the nature of food, by this performance of the rathantara it will bring abundance of food to this king. And since this rathantara is of the nature of the earth, it is the support (the refuge) of all living beings. Therefore by this performance of the rathantara sama it will bring pre-eminence and foundation to this king.
+
+<!-- P3301028 -->
+समान इंद्रनिहवोऽविभक्तः सोऽह्नामुद्वान्ब्राह्मणस्पत्य उभयसाम्नो रूपमुभे हि सामनी क्रियेते (*samāna indranihavo 'vibhaktaḥ so 'hnāmudvānbrāhmaṇaspatya ubhayasāmno rūpamubhe hi sāmanī kriyete*) The invocation of Indra is the same and undivided; that is of the days; the one with "ud" and addressed to Brahmanaspati is the form of both samas; for both samas are performed.
+
+<!-- P3301029 -->
+इंद्र नेदीय एदिहीत्युत्तिष्ठ ब्रह्मणस्पत इत्येतत्प्रगाथद्वयं प्रशंसति (*indra nedīya edihītyuttiṣṭha brahmaṇaspata ityetatpragāthadvayaṃ praśaṃsati*) He praises these two pragathas, "Indra nediya edihi" and "Uttistha brahmanaspate".
+
+इंद्रो नितरामाहूयते यस्मिन्प्रगाथे सोऽत्र च प्रकृतौ च समान एक एव (*indro nitarāmāhūyate yasminpragāthe so 'tra ca prakṛtau ca samāna eka eva*) The pragatha in which Indra is especially invoked is the same, one and only, both here and in the model.
+
+तस्यैवेदं व्याख्यानमविभक्त इति (*tasyaivedaṃ vyākhyānamavibhakta iti*) The word "undivided" is the explanation of that same thing.
+
+अविकृत इत्यर्थः (*avikṛta ityarthaḥ*) The meaning is "unmodified".
+
+स च प्रगाथोऽह्नां रूपमिति शेषः (*sa ca pragātho 'hnāṃ rūpamiti śeṣaḥ*) And that pragatha is the form of the days; this is the completion of the sentence.
+
+अहः प्रयोगस्य निष्पादकत्वात्तद्रूपत्वम् (*ahaḥ prayogasya niṣpādakatvāttadrūpatvam*) Because it accomplishes the performance of the day, it has that form.
+
+यः प्रगाथ उद्वानुच्छब्दयुक्तो ब्राह्मणस्पत्यो ब्रह्मणस्पतिदेवताकश्चोत्तिष्ठ ब्रह्मणस्पत इत्येवं श्रुतत्वात् (*yaḥ pragātha udvānucchabdayukto brāhmaṇaspatyo brahmaṇaspatidevatākaścottiṣṭha brahmaṇaspata ityevaṃ śrutatvāt*) The pragatha that is joined with the word "ud" and is Brahmanaspatya, that is, has Brahmanaspati as its deity, because it is heard thus: "Uttistha brahmanaspate".
+
+सोऽपि शंसनीयः (*so 'pi śaṃsanīyaḥ*) That too is to be recited.
+
+किंचाऽसौ प्रगाथ उभयसाम्नो रूपं हि यस्मादुभे ये बृहद्रथंतरे सामनी तस्मिन्प्रगाथे सामुग्यैरभिधीयेते (*kiñcā 'sau pragātha ubhayasāmno rūpaṃ hi yasmādubhe ye bṛhadrathantare sāmanī tasminpragāthe sāmugyairabhidhīyete*) Further, that pragatha is the form of both samas, since the two samas, the brihat and the rathantara, are sung by the samagas on that pragatha.
+
+<!-- P3301030 -->
+Now he praises the two pragatha mantras इंद्र नेदीय एदिहि (*indra nedīya edihi*) and उत्तिष्ठ ब्राह्मणस्पत (*uttiṣṭha brāhmaṇaspata*). In both these pragatha mantras Indra is specially invoked. In the pragatha उत्तिष्ठ ब्रह्मणस्पत (*uttiṣṭha brahmaṇaspata*) the word Brahmanaspati is stated together with the word "ud". Therefore the samagas sing these two pragathas, which are of the nature of the kshatriya and the brahma classes.
+
+<!-- P3301031 -->
+समान्यो धाय्या अविभक्तास्ता अह्नां (*samānyo dhāyyā avibhaktāstā ahnāṃ*) The dhayya verses are the same and undivided; they are of the days.
+
+<!-- P3301032 -->
+धाय्यानामृचां प्रकृतौ विकृतौ चैकत्वमाह (*dhāyyānāmṛcāṃ prakṛtau vikṛtau caikatvamāha*) He states the sameness of the dhayya rks in the model and in the modified rite.
+
+समान्य इत्यस्य व्याख्यानमविभक्ता इति (*samānya ityasya vyākhyānamavibhaktā iti*) The word "undivided" is the explanation of "same".
+
+ताश्चाहर्विशेषनिष्पादकत्वात्तत्स्वरूपाः (*tāścāharviśeṣaniṣpādakatvāttatsvarūpāḥ*) And since they accomplish the special feature of the day, they are of that nature.
+
+<!-- P3301033 -->
+Whether in the model or in the modified rite, in the matter of adding the dhayya mantras everything is the same as before. No change need be made.
+
+<!-- P3301034 -->
+ऐकाहिको मरुत्वतीयः प्रगाथः (*aikāhiko marutvatīyaḥ pragāthaḥ*) The Marutvatiya pragatha is of the one-day kind.
+
+<!-- P3301035 -->
+प्रव इंद्राय बृहत इत्यस्य मरुत्वतीयप्रगाथस्य प्रकृतिविकृत्योरेकत्वं दर्शयति (*prava indrāya bṛhata ityasya marutvatīyapragāthasya prakṛtivikṛtyorekatvaṃ darśayati*) He shows that this Marutvatiya pragatha, "Pra va indraya brhate", is the same in the model and in the modified rite.
+
+<!-- P3301036 -->
+In the Marutvatiya pragatha प्रव इंद्राय बृहते (*prava indrāya bṛhate*) too there is no difference between the model and the modified rite; it is the same.
+
+<!-- P3301037 -->
+Separator.
+
+<!-- P3301038 -->
+English Translation
+
+<!-- P3301039 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये षट्त्रिंशाध्याये प्रथमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye ṣaṭtriṃśādhyāye prathamaḥ khaṇḍaḥ*) Thus, in the Aitareya Brahmana commentary, Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya, the first section in the thirty-sixth chapter.
+
+<!-- P3301040 -->
+Here the first section in the thirty-sixth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301041 -->
+Separator.
+
+<!-- P3301042 -->
+अथ षट्त्रिंशाध्याये द्वितीयः खंडः (*atha ṣaṭtriṃśādhyāye dvitīyaḥ khaṇḍaḥ*) Now the second section in the thirty-sixth chapter. The second section in the thirty-sixth chapter [the remaining special matters to be stated concerning the Marutvatiya and Nishkevalya shastras].
+
+जनिष्ठा उग्रः सहसे तुरायेति सूक्तमुग्रवत्सहस्वत्तत्क्षत्रस्य रूपं मंद्र ओजिष्ठ इत्योजस्वत्तत्क्षत्रस्य रूपं बहुलाभिमान इत्यभिवदभिभूत्यै रूपं (*janiṣṭhā ugraḥ sahase turāyeti sūktamugravatsahasvattatkṣatrasya rūpaṃ mandra ojiṣṭha ityojasvattatkṣatrasya rūpaṃ bahulābhimāna ityabhivadabhibhūtyai rūpaṃ*) The hymn "Janistha ugrah sahase turaya" has the words "ugra" and "sahas", and that is the form of kshatra; "mandra ojisthah" has "ojas", and that is the form of kshatra; "bahulabhimanah" has the sense of overcoming, and that is the form of victory.
+
+तदेकादशर्चं भवत्येकादशाक्षरा वै त्रिष्टुप्त्रैष्टुभो वै राजन्य ओजो वा इंद्रियं वीर्यं त्रिष्टुबोजः क्षत्रं वीर्यं राजन्यस्तदेनमोजसा क्षत्रेण वीर्येण समर्धयति (*tadekādaśarcaṃ bhavatyekādaśākṣarā vai triṣṭuptraiṣṭubho vai rājanya ojo vā indriyaṃ vīryaṃ triṣṭubojaḥ kṣatraṃ vīryaṃ rājanyastadenamojasā kṣatreṇa vīryeṇa samardhayati*) It has eleven rks; the tristubh has eleven syllables; the rajanya belongs to the tristubh; the tristubh is vigour, power and manliness; kshatra is manliness, and the rajanya is such; thus he makes him prosper with vigour, with kshatra, with manliness.
+
+तद्गौरिवीतं भवत्येतद्वै मरुत्वतीयं समृद्धं यद्गौरिवीतं तस्योक्तं ब्राह्मणं (*tadgaurivītaṃ bhavatyetadvai marutvatīyaṃ samṛddhaṃ yadgaurivītaṃ tasyoktaṃ brāhmaṇaṃ*) That is the Gaurivita; this Marutvatiya is prosperous which is the Gaurivita; the Brahmana of that has been told.
+
+**Progress note:** Done through PDF page 244
