@@ -892,4 +892,125 @@ Now he explains the thirty-third question and answer: if one who performs the Ag
 <!-- P3300294 -->
 चतुस्त्रिंशे प्रश्नोत्तरे दर्शयति (*catustriṃśe praśnottare darśayati*) He shows the thirty-fourth question and answer: आहिताग्नेः सूतकान्नप्राशने तंतुमद्गुण- कोऽग्निर्देवता (*āhitāgneḥ sūtakānnaprāśane tantumadguṇa- ko 'gnirdevatā*) When an ahitagni eats food of a household in birth-impurity, the deity is Agni endowed with the quality of tantumat (having a thread).
 
-**Progress note:** Done through PDF page 65
+<!-- done W0011 (PDF pp. 65-70) -->
+<!-- P3300295 -->
+He explains the thirty-fourth question and answer: when one who has set up the fires eats food of a household in birth-impurity, that is, food prepared by those who are in impurity (impurity of death), what is to be done? Addressing अग्नये तंतुमते (*agnaye tantumate*) "to Agni Tantumat", he should offer a cake with eight potsherds in the Ahavaniya fire, preceded by the offering and invocatory mantras तंतुं तन्वन्रजसो भानुमन्विनि (*tantuṃ tanvanrajaso bhānumanvini*) "Stretching the thread, the light of the realm" (Rigveda Samhita 10-53-6) and अक्नानहो नह्यत नोत सोम्याः (*aknānaho nahyata nota somyāḥ*) "Bind the bonds, O Somya ones" (Rigveda Samhita 10-53-7). Or with ghee alone he should make the oblation in the Ahavaniya fire, saying अग्नये तंतुमते स्वाहा (*agnaye tantumate svāhā*) "To Agni Tantumat, svaha". This is the rule of expiation.
+
+<!-- P3300296 -->
+तदाहुर्य आहिताग्निर्जीवे मृतशब्दं श्रुत्वा का तत्र प्रायश्चित्तिरिति (*tadāhurya āhitāgnirjīve mṛtaśabdaṃ śrutvā kā tatra prāyaścittiriti*) Now they say: if one who has set up the fires, while he is alive, hears the word of death, what is the expiation there? सोऽग्नये सुरभिमतेऽष्टाकपालं पुरो- ळाशं निर्वपेत्तस्य याज्यानुवाक्ये (*so 'gnaye surabhimate 'ṣṭākapālaṃ puro- ḷāśaṃ nirvapettasya yājyānuvākye*) He should offer an eight-potsherd cake to Agni Surabhimat; its invocatory and offering verses are अग्निर्होता न्यसीद- द्यजीयान्साध्वीमकर्देववीतिं नो अद्य (*agnirhotā nyasīda- dyajīyānsādhvīmakardevavītiṃ no adya*) "Agni, the best sacrificer, sat down as Hotr; he has made well the divine feast for us today"; वाहवनीये जुहुयादग्नये सुरभिमते स्वाहेति (*vāhavanīye juhuyādagnaye surabhimate svāheti*) or he should offer an oblation in the Ahavaniya with "To Agni Surabhimat, svaha". सा तत्र प्रायश्चित्तिः (*sā tatra prāyaścittiḥ*) That is the expiation there.
+
+<!-- P3300297 -->
+पंचत्रिंशे प्रश्नोत्तरे दर्शयति (*pañcatriṃśe praśnottare darśayati*) He shows the thirty-fifth question and answer: when one who has set up the fires, while he himself is still alive, hears from the mouth of an enemy the word of his own death, the deity then is Agni endowed with the quality of Surabhimat.
+
+<!-- P3300298 -->
+He explains the thirty-fifth question and answer: when one who has set up the fires, while he is alive, hears the news, spread by those who are hostile to him, that is, by enemies, that he has died, then, addressing अग्नये सुरभिमते (*agnaye surabhimate*) "to Agni Surabhimat", he should offer a cake with eight potsherds in the Ahavaniya fire, preceded by the invocatory and offering mantras अग्निर्होता न्यसीदद्यजी– यान् (*agnirhotā nyasīdadyajī– yān*) "Agni sat down as Hotr, the best sacrificer" (Rigveda Samhita 5-1-6) and साध्वीमकर्देववीतिं नो अद्य (*sādhvīmakardevavītiṃ no adya*) "He has made well the divine feast for us today" (Rigveda Samhita 10-53-3). Or with ghee alone he should make the oblation in the Ahavaniya fire, saying अग्नये सुरभिमते स्वाहा (*agnaye surabhimate svāhā*) "To Agni Surabhimat, svaha". This is the method of expiation to be performed here.
+
+<!-- P3300299 -->
+तदाहुर्य आहिताग्निर्यस्य भार्या गौर्वा यमौ जन- येत्का तत्र प्रायश्चित्तिरिति (*tadāhurya āhitāgniryasya bhāryā gaurvā yamau jana- yetkā tatra prāyaścittiriti*) Now they say: if the wife of one who has set up the fires, or a cow of his, should give birth to twins, what is the expiation there? सोऽग्नये मरुत्वते त्रयोदशकपालं पुरोळाशं निर्वपेत्तस्य याज्यानु- वाक्ये (*so 'gnaye marutvate trayodaśakapālaṃ puroḷāśaṃ nirvapettasya yājyānu- vākye*) He should offer a cake with thirteen potsherds to Agni Marutvat; its invocatory and offering verses are मरुतो यस्य हि क्षयेऽरा इवेदचरमा आहे- वेत्याहुतिं वाहवनीये जुहुयादग्नये मरुत्वते स्वाहेति (*maruto yasya hi kṣaye 'rā ivedacaramā āhe- vetyāhutiṃ vāhavanīye juhuyādagnaye marutvate svāheti*) "O Maruts, in whose house" and "like spokes, the last ones, like a serpent"; or he should offer an oblation in the Ahavaniya with "To Agni Marutvat, svaha". सा तत्र प्रायश्चित्तिः (*sā tatra prāyaścittiḥ*) That is the expiation there.
+
+<!-- P3300300 -->
+षट्त्रिंशे प्रश्नोत्तरे दर्शयति (*ṣaṭtriṃśe praśnottare darśayati*) He shows the thirty-sixth question and answer: the word यस्य (*yasya*) "of whom" is used here in the sense of तस्य (*tasya*) "his". Of that one who has set up the fires, his wife, or a cow staying in his house, if she gives birth together to a pair of offspring, a pair of twins, then the deity is Agni endowed with the quality of Marutvat.
+
+<!-- P3300301 -->
+He explains the thirty-sixth question and answer: if the wife of one who has set up the fires, or a cow in his house, gives birth to twin children, or twin calves, the expiation for that is as follows. Addressing अग्नये मरुत्वते (*agnaye marutvate*) "to Agni Marutvat", he should offer a cake with eight potsherds in the Ahavaniya fire, preceded by the invocatory and offering mantras मरुतो यस्य हि क्षये (*maruto yasya hi kṣaye*) "O Maruts, in whose house" (Rigveda Samhita 1-86-1) and आरा इवेद चरमा आहेव (*ārā iveda caramā āheva*) "like spokes, the last ones, like a serpent" (Rigveda Samhita 5-59-5). Or with ghee alone he should make the oblation in the Ahavaniya fire, saying अग्नये मरुत्वते स्वाहा (*agnaye marutvate svāhā*) "To Agni Marutvat, svaha". This is the expiation.
+
+<!-- P3300302 -->
+तदाहुरपत्नीकोऽप्यग्निहोत्रमाहरेत् (*tadāhurapatnīko 'pyagnihotramāharet*) नाहरे ३त् (*nāhare 3t*) Now they say: should one even without a wife take up the Agnihotra? Should he not take it up?
+
+<!-- P3300303 -->
+सप्तत्रिंशे पर्याये किंचिद्विचारमुद्भावयति (*saptatriṃśe paryāye kiñcidvicāramudbhāvayati*) In the thirty-seventh section he raises a certain point of deliberation. When the man is alive and his wife dies, there is one view that the wife is cremated with the fires he has set up; तथा च मनुः (*tathā ca manuḥ*) and so Manu says: भार्याय्यै पूर्वमारिण्यै दत्त्वाग्नीनंत्यकर्मणि (*bhāryāyyai pūrvamāriṇyai dattvāgnīnantyakarmaṇi*) "Having given the fires for the last rites to a wife who died first," पुनर्दारक्रियां कुर्यात्पुनराधानमेव च (*punardārakriyāṃ kuryātpunarādhānameva ca*) "he should perform marriage again and the setting up of the fires again". The second view is that he should cremate his wife with a fire other than the fires he has set up. तथा चाश्वलायनः (*tathā cāśvalāyanaḥ*) So Asvalayana says: आहार्येणानाहिताग्निं पत्नीं च (*āhāryeṇānāhitāgniṃ patnīṃ ca*) "One who has not set up the fires, and the wife, with a fire that is fetched". भरद्वाजोऽप्याह (*bharadvājo 'pyāha*) Bharadvaja also says: निर्मंथ्येन पत्नीं (*nirmanthyena patnīṃ*) "the wife with a fire produced by friction". On this view, since he has no wish to marry again, this man remains without a wife; whether he should take up the Agnihotra or not, this prolated vowel is for the sake of this deliberation.
+
+<!-- P3300304 -->
+He explains the thirty-second question and answer. In it there is one special matter: when one who has set up the fires is alive and his wife dies, there is a difference of opinion on whether, in cremating the body of that wife, the fire he has set up (the fire he has established and maintains in his house for the Agnihotra) should be used for the cremation, or whether it should not be done so. On this matter Manu says:
+
+<!-- P3300305 -->
+भार्यायै पूर्वमारिण्यै दत्त्वाग्नीनंत्यकर्मणि । पुनर्दारक्रियां कुर्यात्पुनराधानमेव च (*bhāryāyai pūrvamāriṇyai dattvāgnīnantyakarmaṇi | punardārakriyāṃ kuryātpunarādhānameva ca*) "Having given the fires for the last rites to a wife who died first, he should perform marriage again and the setting up of the fires again."
+
+<!-- P3300306 -->
+(Manu 5-162)
+
+<!-- P3300307 -->
+So he has said. That is, if the wife of one who has set up the fires dies before her husband, he should use the Garhapatya fire in his house for her funeral rites and perform the last rites. Afterwards he should marry another wife, establish the Garhapatya fire in the house with the setting up of the fires, and perform the Agnihotra and the rest. This is one view. Others again say that when the wife's last rites are performed, one who has set up the fires should not use the Garhapatya fire in his house but perform the last rites with another fire. This is the second view. Asvalayana, with आहार्येणानाहिताग्निं पत्नीं च (*āhāryeṇānāhitāgniṃ patnīṃ ca*) (Asvalayana Srauta Sutra 6-10-9, 10), supports the second view itself. The great sage Bharadvaja also has said निर्मंथ्येन पत्नीं (*nirmanthyena patnīṃ*). In this matter, if one who has set up the fires does not wish to marry again, he is called a man without a wife. The question then arises whether such a man should perform the Agnihotra again or not. To show this, the prolated vowel 3 has been used twice above.
+
+<!-- P3300308 -->
+आहरेदित्याहुः । यदि नाहरेदनद्धा पुरुषः (*āharedityāhuḥ | yadi nāharedanaddhā puruṣaḥ*) "He should take it up," they say. If he should not take it up, he is an untrue man.
+
+<!-- P3300309 -->
+He shows the decision there; he shows the fault in not performing it: अद्धेति सत्यनामु (*addheti satyanāmu*) "addha" is a name for truth. A man who is not true is पुरुषोऽनद्धा (*puruṣo 'naddhā*); the meaning is that by not performing it the man would become untrue.
+
+<!-- P3300310 -->
+He explains the difficulty that arises if, as said above, the Garhapatya fire is not used for the wife's last rites. Here addha means truth. Anaddha means what is not true, untruth, or a man who speaks untruth. One who has set up the fires must use the Garhapatya fire for the last rites of his wife's dead body. If he does not do so, he becomes one who speaks untruth.
+
+<!-- P3300311 -->
+कोऽस९द्धा पुरुष इति न देवान्न पितृान्न मनष्यानिति तस्मा-दपत्नीकोऽप्यग्निहोत्रमाहरेत् (*ko 'sa9ddhā puruṣa iti na devānna pitṛānna manaṣyāniti tasmā-dapatnīko 'pyagnihotramāharet*) "Who is the man who is anaddha?" "He who honours not the gods, not the fathers, not men." Therefore even one without a wife should take up the Agnihotra.
+
+<!-- P3300312 -->
+By question and answer he determines the meaning of the word: अनद्धाशब्देन को विवक्षित इति प्रश्नः (*anaddhāśabdena ko vivakṣita iti praśnaḥ*) the question is, whom is meant by the word anaddha? यः पुमान् देवान्न पूजयेदिति शेषः (*yaḥ pumān devānna pūjayediti śeṣaḥ*) The remainder is: the man who does not worship the gods. पितॄनपि न पूजयेत् (*pitṝnapi na pūjayet*) He would not worship the fathers either; मनुष्यान तिथीनपि न पूजयेत् (*manuṣyāna tithīnapi na pūjayet*) he would not worship men, guests, either. तादृशः पुमाननद्धा पुरुष इत्युत्तरम् (*tādṛśaḥ pumānanaddhā puruṣa ityuttaram*) Such a man is the anaddha man; this is the answer.
+
+<!-- P3300313 -->
+अग्निहोत्रस्याननुष्ठाने सत्यनद्धा पुरुषो भवेदिति विपक्षे बाधमुक्त्वा स्वपक्षमुपसंहरति (*agnihotrasyānanuṣṭhāne satyanaddhā puruṣo bhavediti vipakṣe bādhamuktvā svapakṣamupasaṃharati*) Having stated the fault in the opposing view, that when the Agnihotra is not performed the man indeed becomes anaddha, he concludes his own view.
+
+<!-- P3300314 -->
+He states the decision on the matter said above. He explains what is meant by the word anaddha. If the word anaddha is given the meaning one who speaks untruth, a liar, the full meaning of that word has not been explained. It is proper to call anaddha the man who does not honour and worship, but neglects, the gods, the fathers, and the human guests.
+
+<!-- P3300315 -->
+तदेषाभि यज्ञगाथा गीयते (*tadeṣābhi yajñagāthā gīyate*) On this, this sacrificial verse is sung.
+
+<!-- P3300316 -->
+To confirm the meaning stated, he cites a verse belonging to another branch: तत्रास्मिन्नवश्यानुष्ठान-रूपेऽर्थ एषा वक्ष्यमाणा यज्ञमभिलक्ष्य सर्वैर्गीयमाना यज्ञगाथा याज्ञिकैर्गीयते पठ्यते (*tatrāsminnavaśyānuṣṭhāna-rūpe 'rtha eṣā vakṣyamāṇā yajñamabhilakṣya sarvairgīyamānā yajñagāthā yājñikairgīyate paṭhyate*) in this matter, which takes the form of a necessary performance, this sacrificial verse to be told, sung by all with reference to the sacrifice, is sung, that is recited, by the performers of sacrifice.
+
+<!-- P3300317 -->
+In this matter he cites a verse belonging to another branch. On the point that the work mentioned above (worship of the gods and the rest) must necessarily be performed, he tells of the verse that the sacrificers, and all, sing with reference to the sacrifice.
+
+<!-- P3300318 -->
+यजेतौत्रामण्यामपत्नीकोऽप्यसोमपः। मातापितृभ्या-मनृणार्थाद्यजेति वचनाच्छ्रुतिरिति (*yajetautrāmaṇyāmapatnīko 'pyasomapaḥ| mātāpitṛbhyā-manṛṇārthādyajeti vacanācchrutiriti*) "Even one without a wife, a non-drinker of Soma, should sacrifice with the Sautramani; for the sake of being free of debt to mother and fathers, he should sacrifice; so the Sruti, from the injunction." **NOTE**
+
+<!-- P3300319 -->
+He shows that verse: अपत्नीकोऽपि पुमान् सौत्रामण्यां यजेत्सौत्रामणीयागमपि कुर्यात्किमुताग्निहोत्रादिकं हविर्यज्ञेष्वस्याधिकारोऽस्तीत्यर्थः (*apatnīko 'pi pumān sautrāmaṇyāṃ yajetsautrāmaṇīyāgamapi kuryātkimutāgnihotrādikaṃ haviryajñeṣvasyādhikāro 'stītyarthaḥ*) even a man without a wife should sacrifice with the Sautramani; he may perform even the Sautramani sacrifice, how much more the Agnihotra and the rest; the meaning is that he has the right to the oblation sacrifices. तद्वत्सोमयागेष्वधिकारशंकायां तद्व्यावृत्यर्थमसोमप इत्युच्यते (*tadvatsomayāgeṣvadhikāraśaṅkāyāṃ tadvyāvṛtyarthamasomapa ityucyate*) If there is a doubt about a right to the Soma sacrifices likewise, then, to exclude it, he is called asomapa, a non-drinker of Soma. यथा पत्नीरहितोऽपि मात्रे पित्रे चाशनाच्छादनादिकं ददाति तद्वदग्निहोत्रमपि कुर्यादिति शेषः (*yathā patnīrahito 'pi mātre pitre cāśanācchādanādikaṃ dadāti tadvadagnihotramapi kuryāditi śeṣaḥ*) Just as even one without a wife gives food, clothing and the rest to mother and father, so he should perform the Agnihotra also; this is the remainder. अत्र हेतुरनृणार्थादिति ऋणपरिहारनिमित्तत्वम् (*atra heturanṛṇārthāditi ṛṇaparihāranimittatvam*) The reason here is anrnarthat, that it is for the sake of being free of debt, being the cause of the discharge of debt. तथा च शाखांतरे श्रूयते (*tathā ca śākhāntare śrūyate*) And so it is heard in another branch: जायमानो वै ब्राह्मणस्त्रिभिर्ऋणवा जायते ब्रह्मचर्येणर्षिभ्यो यज्ञेन देवेभ्यः प्रजया पितृभ्य एष वा अनृणो यः पुत्री यज्वा ब्रह्मचारी वासीति (*jāyamāno vai brāhmaṇastribhirṛṇavā jāyate brahmacaryeṇarṣibhyo yajñena devebhyaḥ prajayā pitṛbhya eṣa vā anṛṇo yaḥ putrī yajvā brahmacārī vāsīti*) "A Brahmana, when born, is born with three debts: by studentship to the sages, by sacrifice to the gods, by offspring to the fathers; he is free of debt who has a son, who has sacrificed, who lives as a student." अनेनैवाभिप्रायेण श्रुतिः (*anenaivābhiprāyeṇa śrutiḥ*) The Sruti is with this very intention. श्रुतेर्यजेति वचनमस्ति यज देवानधीष्व वेदान् प्रजामुत्पादयेति शाखांतरे वचनमस्ति (*śruteryajeti vacanamasti yaja devānadhīṣva vedān prajāmutpādayeti śākhāntare vacanamasti*) From the Sruti there is the injunction "sacrifice"; in another branch there is the injunction "sacrifice to the gods, study the Vedas, beget offspring". तस्माद्वचनादनुष्ठानपक्ष एव युक्त इति गाथाया अर्थः (*tasmādvacanādanuṣṭhānapakṣa eva yukta iti gāthāyā arthaḥ*) Therefore, from the injunction, only the view of performance is proper; this is the meaning of the verse. तथा च विष्णुः स्मरति (*tathā ca viṣṇuḥ smarati*) And so Vishnu records in the Smrti:
+
+<!-- P3300320 -->
+मृतायामपि भार्यायां वैदिकं न त्यजेद्बुधः । उपाधिनापि यत्कर्म यावज्जीवं समापयेत् (*mṛtāyāmapi bhāryāyāṃ vaidikaṃ na tyajedbudhaḥ | upādhināpi yatkarma yāvajjīvaṃ samāpayet*) "Even when the wife is dead, the wise man should not give up the Vedic rite; he should complete the rite as long as he lives, even by a substitute."
+
+<!-- P3300321 -->
+उपाधिः कुशमयादिपत्नीकल्पना (*upādhiḥ kuśamayādipatnīkalpanā*) The substitute is the imagining of a wife made of kusa grass and the like. तथा च स्मृत्यंतरम् (*tathā ca smṛtyantaram*) And so another Smrti says:
+
+<!-- P3300322 -->
+अन्ये कुशमयीं पत्नीं कृत्वा तु गृहमेधिनः ॥ अग्निहोत्रमुपासंते यावज्जीवमनुव्रताः (*anye kuśamayīṃ patnīṃ kṛtvā tu gṛhamedhinaḥ ‖ agnihotramupāsante yāvajjīvamanuvratāḥ*) "Other householders, having made a wife of kusa grass, serve the Agnihotra, devoted as long as they live."
+
+<!-- P3300323 -->
+तथा च मैत्रायणीयश्रुतिरप्याम्नायते (*tathā ca maitrāyaṇīyaśrutirapyāmnāyate*) And so the Maitrayaniya Sruti also declares:
+
+<!-- P3300324 -->
+यस्तु स्वैरग्निभिर्भार्यां संस्करोति कथंचन । असौ मृतः स्त्री भवति स्त्री चैवास्य पुमान् भवेत् (*yastu svairagnibhirbhāryāṃ saṃskaroti kathañcana | asau mṛtaḥ strī bhavati strī caivāsya pumān bhavet*) "He who in any way performs the rites for his wife with his own fires, that man, dying, becomes a woman, and a woman becomes his man."
+
+<!-- P3300325 -->
+तस्मान्मृतभार्योऽपि स्वकीयानग्नीनवस्थाप्याग्निहोत्रमाहरेत् (*tasmānmṛtabhāryo 'pi svakīyānagnīnavasthāpyāgnihotramāharet*) Therefore even one whose wife is dead should keep his own fires established and take up the Agnihotra.
+
+<!-- P3300326 -->
+Apatnika means a man without a wife (a widower); when it is said that even he must perform the sacrifice called Sautramani, it follows that he has a right to the Agnihotra, the oblation sacrifices and the like. If a doubt arises whether he has no right at all to perform the Soma sacrifice likewise, it must be said that he is असोमपः (*asomapaḥ*), that is, unfit to drink Soma (in the Soma sacrifice). A man without a wife supports his father and mother with food, clothing and the rest. Likewise he may perform the Agnihotra also. For there is a statement of the Taittiriya Sruti that the debt, his duty (duty-rite), owed to the gods, to the fathers and to the sages must be discharged.
+
+<!-- P3300327 -->
+जायमानो वै ब्राह्मणस्त्रिभिर्ऋणवा जायते ब्रह्म- चार्येणर्षिभ्यो यज्ञेन देवेभ्यः प्रजया पितृभ्य एष वा अनृणो यः पुत्री यज्वा ब्रह्मचारिवासी (*jāyamāno vai brāhmaṇastribhirṛṇavā jāyate brahma- cāryeṇarṣibhyo yajñena devebhyaḥ prajayā pitṛbhya eṣa vā anṛṇo yaḥ putrī yajvā brahmacārivāsī*) "A Brahmana, when born, is born with three debts: by studentship to the sages, by sacrifice to the gods, by offspring to the fathers; he is free of debt who has a son, who has sacrificed, who lives as a student."
+
+<!-- P3300328 -->
+(Taittiriya Samhita 6-3-10)
+
+<!-- P3300329 -->
+That is, a man born in a Brahmana birth is born, at birth itself, bearing three kinds of debts (duty-rites). They are the debt to the sages, the debt to the gods and the debt to the fathers; thus there are three kinds of debts. (By living as a student near his teacher after the initiation and studying the Veda of his own branch, he is held to have discharged the debt to the sages; afterwards, by performing sacrifices and the like with his wife, and thereby worshipping and satisfying the gods, he is held to have discharged the debt to the gods. By begetting offspring on his wedded wife, he is held to have discharged the debt to the fathers; so it is said.) Therefore a Brahmana must perform this duty-rite. So the injunction stands.
+
+<!-- P3300330 -->
+मृतायामपि भार्यायां वैदिकं न त्यजेद्द्विजः । उपाधिनापि यत्कर्म यावज्जीवं समापयेत् (*mṛtāyāmapi bhāryāyāṃ vaidikaṃ na tyajeddvijaḥ | upādhināpi yatkarma yāvajjīvaṃ samāpayet*) "Even when the wife is dead, the twice-born should not give up the Vedic rite; he should complete the rite as long as he lives, even by a substitute."
+
+<!-- P3300331 -->
+So it is said. That is, a twice-born man, even when his wife is dead and he himself is without a wife, should not leave the Vedic rites unperformed. Even in necessary rites such as the Agnihotra and the Soma sacrifice, having made a purifier of kusa grass as a representative of the wife, and regarding it as the wife, he should perform sacrifices and other Vedic rites without fail. He should do so to the end of his life; so it is said. In another Smrti:
+
+<!-- P3300332 -->
+अन्ये कुशमयीं पत्नीं कृत्वा तु गृहमेधिनः । अग्निहोत्रमुपासंते यावज्जीवमनुव्रताः (*anye kuśamayīṃ patnīṃ kṛtvā tu gṛhamedhinaḥ | agnihotramupāsante yāvajjīvamanuvratāḥ*) "Other householders, having made a wife of kusa grass, serve the Agnihotra, devoted as long as they live."
+
+<!-- P3300333 -->
+So it is said. Here also it is explained just as stated before. In the Maitrayaniya Sruti also:
+
+<!-- P3300334 -->
+यस्तु स्वैरग्निभिर्भार्यां संस्करोति कथंचन । असौ मृतः स्त्री भवति स्त्रीचैवास्य पुमान्भवेत् (*yastu svairagnibhirbhāryāṃ saṃskaroti kathañcana | asau mṛtaḥ strī bhavati strīcaivāsya pumānbhavet*) "He who in any way performs the rites for his wife with his own fires, that man, dying, becomes a woman, and a woman becomes his man."
+
+**Progress note:** Done through PDF page 70
