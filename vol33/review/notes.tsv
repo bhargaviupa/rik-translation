@@ -800,3 +800,10 @@ P3304303	the Kannada has lost marks after ಯಾವಾಗ… and ಪ್ರತ್
 P3304304	ಪ್ರಬ್ರೂಯೊನ್ನಾ and ಅಚಾರ್ಯಾ look garbled
 P3304305	ಸತ್ಸ್…ಪಿ has a lost letter
 P3304305	ಶಿಷ್ಯೋಪದೇತಕ್ಷಮಾಯ looks garbled for ಶಿಷ್ಯೋಪದೇಶಕ್ಷಮಾಯ
+P3304311	ದ್ವಿತೀಯಾರಣ್ಯಕೇ: the text reads "second Aranyaka" where the preceding colophon has the third; question: is this the source's own reading?
+P3304318	ಮಿ…ಲಿತಾಭಿರೇಕೈಕಸ್ಯಾಮೃಚಿ: the scan lost a letter in the word that follows; the sense taken is "joined together, each group being made one verse"
+P3304318	ಸೇಯಮೃಗ ರ್ಧರ್ಧಾ: the words that follow are broken; question: the intended reading
+P3304318	ಶಸ್ತ್ರ ತಾಭಿರ್ನವಭಿರ್ಋಗ್ಭಿಃ: the word ಶಸ್ತ್ರ in the print seems to be an incomplete form (a verb of reciting?); question: its reading
+P3304318	ದೃಶ್ಯಂತೇ: the Kannada says each has only four syllables; the Sanskrit has no word for "four"
+P3304318	ವಿಚ್ಛೇದಮ್ಕೃತ್ವಾ: the Kannada explanation says "without making a break"; question: which is intended
+P3304329	ಶೂರಾಣಾವ್: the verse ends in a broken letter; the sense of the commentary is "among heroes"
