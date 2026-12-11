@@ -6736,4 +6736,131 @@ A sacrificer who desires nourishment should use for the Ajya shastra the sukta o
 <!-- P3302075 -->
 पुष्टिर्वै विशः पुष्टिमान्भवतीति तस्य पुष्टिहेतुत्वमुपपादयति (*puṣṭirvai viśaḥ puṣṭimānbhavatīti tasya puṣṭihetutvamupapādayati*) विशो वैश्यास्ते हि वाणिज्येन बहुधन- वार्जयंतः करमपि बहुलं प्रयच्छंति (*viśo vaiśyāste hi vāṇijyena bahudhana- vārjayantaḥ karamapi bahulaṃ prayacchanti*) "The Vish are nourishment; he becomes possessed of nourishment": thus he establishes that it is a cause of nourishment. Vish means Vaishyas; for they, earning much wealth by trade, pay much tax too. अतो विशां पुष्टित्वम् (*ato viśāṃ puṣṭitvam*) Therefore the Vish are nourishment. अस्मिन्नर्थे लोकप्रसिद्धिर्वैशब्देनोच्यते (*asminnarthe lokaprasiddhirvaiśabdenocyate*) In this sense the word vai denotes worldly fame. सूक्ते तु विशो विश इति वीप्सया बहुविधानां वैश्यानामभिहितत्वात्तेन सूक्तेनायं यजमानः पुष्टिमान्भवतीत्येतदुपपन्नम् (*sūkte tu viśo viśa iti vīpsayā bahuvidhānāṃ vaiśyānāmabhihitatvāttena sūktenāyaṃ yajamānaḥ puṣṭimānbhavatītyetadupapannam*) In the sukta, since by the repetition "vishah vishah" the many kinds of Vaishyas are named, it is fitting that by that sukta this sacrificer becomes possessed of nourishment. इतिशब्दो हेत्वर्थः (*itiśabdo hetvarthaḥ*) The word iti is in the sense of reason. यस्मात्पुष्टिमान्भवति तस्मात्पुष्टिकामस्तत्सूक्तं कुर्यात् (*yasmātpuṣṭimānbhavati tasmātpuṣṭikāmastatsūktaṃ kuryāt*) Because he becomes possessed of nourishment, therefore one desiring nourishment should perform that sukta.
 
-**Progress note:** Done through PDF page 469
+<!-- done W0076 (PDF pp. 469-474) -->
+<!-- P3302076 -->
+Here nourishment means wealth and other kinds of prosperity. In general the Vaishyas, being engaged in trade and similar occupations, are possessed of wealth and are rich men who pay taxes (revenue) to the king; therefore the word Vishah is used to designate those who have wealth. The meaning is that the sacrificer who performs the sacrifice becomes rich like a Vaishya.
+
+<!-- P3302077 -->
+अतिथिमिति पदं भवति नैतत्कुर्यादित्याहुरीश्वरोऽतिथिरेव चरितोः (*atithimiti padaṃ bhavati naitatkuryādityāhurīśvaro 'tithireva caritoḥ*) There is the word atithim; they say that one should not do this, for he is able to go about as nothing but a guest (atithi).
+
+<!-- P3302078 -->
+अत्र पूर्वपक्षत्वेन तत्सूक्तं दूषयति (*atra pūrvapakṣatvena tatsūktaṃ dūṣayati*) Here, as the opponent's view, he finds fault with that sukta. अस्मिन्सूक्ते दरिद्रस्य वाचकमतिथि मिति पदं वर्तते (*asminsūkte daridrasya vācakamatithi miti padaṃ vartate*) In this sukta there is the word atithim, which denotes a poor man. तस्मान्नैतत्सूक्तं कुर्यादित्येवं केचित्पंडितंमन्या आहुः (*tasmānnaitatsūktaṃ kuryādityevaṃ kecitpaṇḍitaṃmanyā āhuḥ*) Therefore some who think themselves learned say thus: one should not perform this sukta. तत्रोपपत्तिं च वर्णयन्ति (*tatropapattiṃ ca varṇayanti*) And they describe the reason for it. य एतदाज्यं कुर्यात्सोऽयमतिथिरेव दरिद्र एव भूत्वा याच्ञार्थं परगृहेषु सर्वदा चरितुं प्रभुर्भवतीति (*ya etadājyaṃ kuryātso 'yamatithireva daridra eva bhūtvā yācñārthaṃ paragṛheṣu sarvadā carituṃ prabhurbhavatīti*) He who would perform this Ajya shastra becomes a mere guest, that is, becoming poor, he is bound always to go about in other people's houses for the sake of begging.
+
+<!-- P3302079 -->
+In this Ajya sukta the word atithi occurs. The meaning of this word atithi is this: a guest is one who, being poor, always goes to the houses of others to beg. Is it proper to have the Ajya shastra mantra recited by such a man? So the holders of the opponent's view ask.
+
+<!-- P3302080 -->
+तदु ह स्मा ह कुर्यादेव (*tadu ha smā ha kuryādeva*) He should indeed perform it.
+
+<!-- P3302081 -->
+अत्र सिद्धांतत्वेन तस्य सूक्तस्य प्रसंगं च विधत्ते (*atra siddhāntatvena tasya sūktasya prasaṅgaṃ ca vidhatte*) Here, as the established conclusion, he ordains the use of that sukta. आतिथिपदतात्पर्याभिज्ञः सिद्धांती तदुह सूक्तमवश्यं कुर्यादित्याह स्म (*ātithipadatātparyābhijñaḥ siddhāntī taduha sūktamavaśyaṃ kuryādityāha sma*) The upholder of the conclusion, who knows the purport of the word atithi, said that one must perform that sukta.
+
+<!-- P3302082 -->
+The experts who know the literal meaning of the word atithi are of the opinion that the Ajya shastra may certainly be recited by one who is a guest, because:
+
+<!-- P3302083 -->
+यो वै भवति यः श्रेष्ठतामश्नुते स वा अतिथिर्भवति (*yo vai bhavati yaḥ śreṣṭhatāmaśnute sa vā atithirbhavati*) He who truly is, who attains pre-eminence, he is the guest (atithi).
+
+<!-- P3302084 -->
+पूर्व पक्षोक्तदूषणशमनार्थमतिथिशब्दतात्पर्यं दर्शयति (*pūrva pakṣoktadūṣaṇaśamanārthamatithiśabdatātparyaṃ darśayati*) In order to remove the fault stated by the opponent, he shows the purport of the word atithi. अत्रास्ति- वाची भूधातुः सन्मार्गवर्तिनं ब्रूते (*atrāsti- vācī bhūdhātuḥ sanmārgavartinaṃ brūte*) Here the root bhu, which has the sense of "to be", denotes one who follows the good path. यस्तु पुमान् सन्मार्गवर्ती भवति तस्मि- न्नपि सन्मार्गवर्तिसंघे यः पुमानतिशयेन प्राशस्त्यं प्राप्नोति स एवातिथि- र्भवति (*yastu pumān sanmārgavartī bhavati tasmi- nnapi sanmārgavartisaṅghe yaḥ pumānatiśayena prāśastyaṃ prāpnoti sa evātithi- rbhavati*) And the man who is a follower of the good path, and who among that very company of followers of the good path attains pre-eminence in the highest degree, he alone is the atithi. अतः प्राशस्त्यमत्र शब्दप्रवृत्तिनिमित्तं न तु दारिद्र्यम् (*ataḥ prāśastyamatra śabdapravṛttinimittaṃ na tu dāridryam*) Therefore excellence is here the ground for the use of the word, not poverty.
+
+<!-- P3302085 -->
+Here the root bhu indicates the course of conduct on the good path, expressed by asti (is). The man who is on the good path has attained excellence in the highest degree. Such a man is the atithi. Therefore the word atithi means a man who has attained excellence; it does not mean a poor man.
+
+<!-- P3302086 -->
+न वा असंतमूतिथ्यायोऽऽद्रियंते (*na vā asantamūtithyāyo ' 'driyante*) They do not honour a man who is not good with the hospitality due to a guest.
+
+<!-- P3302087 -->
+एतदेव व्यतिरेकमुखेन स्पष्टयति (*etadeva vyatirekamukhena spaṣṭayati*) He makes this very point clear by way of the negative. सन्मार्ग रहितंव्रात्याभिशस्त्यादिकं पुरुष मत्यंतदरिद्रमप्यातिथ्यसत्काराय नाऽऽद्रियंते (*sanmārga rahitaṃvrātyābhiśastyādikaṃ puruṣa matyantadaridramapyātithyasatkārāya nā ' 'driyante*) A man without the good path, such as a Vratya or one under a grave accusation, even if extremely poor, they do not honour with the hospitality and courtesy due to a guest.
+
+<!-- P3302088 -->
+A man who is without the good path is not made to recite the Ajya shastra mantra, merely because he is poor.
+
+<!-- P3302089 -->
+तस्मादु काममेवैतत्कुर्यात् (*tasmādu kāmamevaitatkuryāt*) Therefore he may indeed perform this as he wishes.
+
+<!-- P3302090 -->
+सिद्धमर्थं कथयति (*siddhamarthaṃ kathayati*) He states the established meaning. यस्मादतिथिशब्दो न दुष्टः किंतु प्रशस्तस्तस्मादेव कारणाद्विस्रंभेणैवैतत्सूक्तं कुर्यात् (*yasmādatithiśabdo na duṣṭaḥ kintu praśastastasmādeva kāraṇādvisrambheṇaivaitatsūktaṃ kuryāt*) Since the word atithi is not bad but excellent, for that very reason he may perform this sukta with confidence.
+
+<!-- P3302091 -->
+The word atithi does not indicate the meaning "wicked"; it indicates only that he is excellent. Therefore a guest may certainly recite the Ajya shastra mantra. There is no fault whatever in this.
+
+<!-- P3302092 -->
+स यद्येतत्कुर्यादागन्म वृत्रहंतममित्येतं तृचं प्रथमं कुर्यात् (*sa yadyetatkuryādāganma vṛtrahantamamityetaṃ tṛcaṃ prathamaṃ kuryāt*) If he performs this, he should make the tricha beginning agantma vritrahantamam the first.
+
+<!-- P3302093 -->
+तत्सूक्तप्रयोगे कंचिद्विशेषं विधत्ते (*tatsūktaprayoge kañcidviśeṣaṃ vidhatte*) He ordains a certain special feature in the use of that sukta. तस्मिन्सूक्ते (*tasminsūkte*) In that sukta, the first tricha begins with "visho visah" (Rigveda Samhita, mandala 8, sukta 74, verse 1) and so on, and the second tricha begins with आगन्म (*āganma*) and so on. प्रयोगकाले त्वागन्मेत्यादिकं प्रथमत्वेन पठेत् (*prayogakāle tvāganmetyādikaṃ prathamatvena paṭhet*) But at the time of the performance he should recite the one beginning agantma as the first.
+
+<!-- P3302094 -->
+There is a special feature in the recitation of this sukta. In the first verse of this sukta (Rigveda Samhita 8-74-1) occur the words Visho visah. In the second verse occur the words agantma and so on. At the time of reciting the sukta (the time of performance), one should first recite the verse that has agantma, and afterwards recite the other verses.
+
+<!-- P3302095 -->
+एतद्वा अहरीप्संतः संवत्सरमूसते त आगच्छंति (*etadvā aharīpsantaḥ saṃvatsaramūsate ta āgacchanti*) Desiring to obtain this day, they sit for a year; they arrive.
+
+<!-- P3302096 -->
+तत्रोपपत्तिमूह (*tatropapattimūha*) He supplies the reason there. ये गवामयननामकं संवत्सरसत्रमनुतिष्ठंति ते महाप्रताख्यमेतदेवोपांत्यमहः प्राप्तुमिच्छंतोऽनुतिष्ठंति (*ye gavāmayananāmakaṃ saṃvatsarasatramanutiṣṭhanti te mahāpratākhyametadevopāntyamahaḥ prāptumicchanto 'nutiṣṭhanti*) Those who perform the year-long sattra named Gavamayana perform it wishing to reach this very penultimate day, called Mahavrata. तथा सत्यगन्मेति प्राप्तिवाचकं शब्दं प्रयुंजानास्ते पुरुषा एतदहरागच्छंति तस्मादेतस्य प्राथम्यं युक्तम् (*tathā satyaganmeti prāptivācakaṃ śabdaṃ prayuñjānāste puruṣā etadaharāgacchanti tasmādetasya prāthamyaṃ yuktam*) This being so, those men, using the word agantma, which denotes arrival, come to this day; therefore it is proper that this verse should come first.
+
+<!-- P3302097 -->
+Those who perform the sattra sacrifice called Gavamayana, which must be done for a year, perform on the day before the last day the rite called Mahavrata. Therefore it is proper that the sacrificers first recite the verse in which occurs the word agamma (agantma), which denotes the meaning "arrival".
+
+<!-- P3302098 -->
+त एतेऽनुष्टुप्शीर्षाणस्त्रयस्तृचा भवन्ति ब्रह्म वै गायत्री वागनुष्टुप्ब्रह्मणैव तद्वाचं संदधाति (*ta ete 'nuṣṭupśīrṣāṇastrayastṛcā bhavanti brahma vai gāyatrī vāganuṣṭupbrahmaṇaiva tadvācaṃ sandadhāti*) These three trichas have the anushtubh at the head; the gayatri is Brahman, the anushtubh is speech; thus by Brahman he joins speech.
+
+<!-- P3302099 -->
+अतिथिमागन्मेति पदद्वयतात्पर्यदर्शनेन तृचद्वयं व्याख्यातम् (*atithimāganmeti padadvayatātparyadarśanena tṛcadvayaṃ vyākhyātam*) By showing the purport of the two words atithim and agantma, the two trichas have been explained.
+
+<!-- P3302100 -->
+अथावशिष्टानां तृचानां तात्पर्यं दर्शयति (*athāvaśiṣṭānāṃ tṛcānāṃ tātparyaṃ darśayati*) Now he shows the purport of the remaining trichas. पंचदशर्चे (*pañcadaśarce*) In the sukta of fifteen verses beginning "visho visah" (Rigveda Samhita, mandala 8, sukta 74, verse 1), प्रथमतस्तृचद्वये गते सति ततऊर्ध्वं त्रयस्तृचाः शिष्यंते (*prathamatastṛcadvaye gate sati tataūrdhvaṃ trayastṛcāḥ śiṣyante*) when the first two trichas have gone, three trichas remain after that. तेष्वंतिमस्तृचः (*teṣvantimastṛcaḥ*) Of these the last tricha, beginning "aham huvanah", has the anushtubh metre. तत्रानुष्टुप् छंदसि तदुत्तमांगस्थानं येषां तृचानां तेऽ- नुष्टुप्शीर्षाणः (*tatrānuṣṭup chandasi taduttamāṅgasthānaṃ yeṣāṃ tṛcānāṃ te '- nuṣṭupśīrṣāṇaḥ*) There, those trichas whose head position is held by the anushtubh metre are anushtubh-headed. एते तृचास्त्रिसंख्याकाः (*ete tṛcāstrisaṅkhyākāḥ*) These trichas are three in number. तत्रोपांत्यतृचे ततः पूर्वतने तृचे च गायत्री छंदो विद्यते (*tatropāntyatṛce tataḥ pūrvatane tṛce ca gāyatrī chando vidyate*) Of these, in the penultimate tricha and in the one before it the gayatri metre is found. सा च गायत्री ब्रह्मैव (*sā ca gāyatrī brahmaiva*) And that gayatri is Brahman itself, since by the gayatri "tat savitur varenyam" (Rigveda Samhita, mandala 3, sukta 62, verse 10) the supreme Brahman is expounded. येयं तृचगतानुष्टुप् सा वाग्रूपा चतुष्पात्वसामान्यात् (*yeyaṃ tṛcagatānuṣṭup sā vāgrūpā catuṣpātvasāmānyāt*) This anushtubh in the tricha is of the form of speech, through the common feature of having four feet. चत्वारि वाक्परिमिता पदानि (*catvāri vākparimitā padāni*) "Speech is measured in four steps" (Rigveda Samhita, mandala 1, sukta 164, verse 45): thus four feet of speech are handed down. परा पश्यंती मध्यमा वैखरीत्युक्तं तत्पादचतुष्टय- मन्यैर्व्याख्यातम् (*parā paśyantī madhyamā vaikharītyuktaṃ tatpādacatuṣṭaya- manyairvyākhyātam*) Others have explained those four feet as called para, pashyanti, madhyama and vaikhari. आनुष्टुभस्तु चतुष्पात्त्वं प्रसिद्धम् (*ānuṣṭubhastu catuṣpāttvaṃ prasiddham*) But the four-footedness of the anushtubh is well known. एवं सत्यस्मिन्सूक्ते गायत्र्यनुष्टुभोर्मेलने सति तंत्रेण सूक्तपाठेन ब्रह्मणैव वाचं संयो- जयति (*evaṃ satyasminsūkte gāyatryanuṣṭubhormelane sati tantreṇa sūktapāṭhena brahmaṇaiva vācaṃ saṃyo- jayati*) This being so, when in this sukta the gayatri and the anushtubh are united, by the recitation of the sukta as a whole he joins speech with Brahman itself.
+
+<!-- P3302101 -->
+To explain the meaning of the two words atithi and agantma, two trichas (six verses) have been stated. Now the purport of the remaining verses will be stated. In the sukta beginning Visho visah (Rigveda Samhita 8-74) there are fifteen verses. Three verses make one tricha. Five such trichas are in this sukta. Two trichas (six verses) have been explained before. Of the remaining three trichas, the last tricha (aham huvanah) has the anushtubh metre. Since this is the last tricha, it is the head (shirsha, the head) **NOTE**. The two trichas before it are in the gayatri metre.
+
+<!-- P3302102 -->
+Gayatri means Brahman. For the gayatri "tat savituh" expounds the supreme Brahman itself. Anushtubh means speech endowed with four feet. There is a scriptural sentence, "Speech is measured in four steps" (Rigveda Samhita 1-194-45). Many have explained this to mean that speech is of four kinds, para, pashyanti, madhyama and vaikhari. It is well known that the anushtubh metre has four feet. This being so, by this recitation of the sukta, speech having four feet (the anushtubh metre) is joined, as it were, with the gayatri having three feet, that is, with the supreme Brahman. This is the main purport.
+
+<!-- P3302103 -->
+अबोध्यग्निः समिधा जनानामिति कीर्तिकामः (*abodhyagniḥ samidhā janānāmiti kīrtikāmaḥ*) One desiring fame: with abodhy agnih samidha jananam.
+
+<!-- P3302104 -->
+अथ कीर्तिफलार्थं सूक्तांतरं विधत्ते (*atha kīrtiphalārthaṃ sūktāntaraṃ vidhatte*) Now, for the fruit of fame, he ordains another sukta. अबोधीत्यादिकं द्वादशर्चं सूक्तम् (*abodhītyādikaṃ dvādaśarcaṃ sūktam*) It is the sukta of twelve verses beginning abodhi.
+
+<!-- P3302105 -->
+A man who desires fame (renown) must recite, for the Ajya sukta, the sukta of twelve verses beginning Abodhy agnih samidha jananam (Rigveda Samhita 5-1).
+
+<!-- P3302106 -->
+होताऽजनिष्ट चेतन इति प्रजापशुकामः (*hotā 'janiṣṭa cetana iti prajāpaśukāmaḥ*) One desiring offspring and cattle: with hota janishta chetanah.
+
+<!-- P3302107 -->
+(Prajapashu) फलार्थमस्य (*phalārthamasya*) ... **NOTE** सूक्तं विधत्ते (*sūktaṃ vidhatte*) he ordains the sukta; होतेत्यादिकमष्टर्चं (*hotetyādikamaṣṭarcaṃ*) the one of eight verses beginning hota. यथोक्तानां काम्यसूक्तानां गोदोहनन्यायेन फलार्थत्वमेव न तु क्रत्वर्थत्वम् (*yathoktānāṃ kāmyasūktānāṃ godohananyāyena phalārthatvameva na tu kratvarthatvam*) The kamya suktas just mentioned, by the rule of the milking of the cow (godohana), are only for the sake of a fruit, not for the sake of the sacrifice. स च न्यायश्चतुर्थाध्यायस्य प्रथवासादे चिंतितः (*sa ca nyāyaścaturthādhyāyasya prathavāsāde cintitaḥ*) And that rule is considered in the first quarter of the fourth chapter.
+
+<!-- P3302108 -->
+गोदोहनं द्वयार्थं स्यान्न वा भागद्वयार्थता (*godohanaṃ dvayārthaṃ syānna vā bhāgadvayārthatā*) Whether the milking of the cow serves both purposes or not, whether it serves two portions; अन्यथाऽपि क्रतोः सिद्धेः केवलं पुरुषाय तत् (*anyathā 'pi kratoḥ siddheḥ kevalaṃ puruṣāya tat*) since the sacrifice is accomplished otherwise too, that is solely for the person.
+
+<!-- P3302109 -->
+दर्शपूर्णमासयोः श्रूयते (*darśapūrṇamāsayoḥ śrūyate*) In the new-moon and full-moon sacrifices it is heard: "He should lead the waters forward with the cup, with the cow-milking vessel for one desiring cattle." तत्र गोदोहनस्य क्रत्वर्थं (*tatra godohanasya kratvarthaṃ*) There the milking of the cow has two aspects, that of serving the sacrifice and that of serving the person. पशुफलजननेन पुरुषप्रीतिर्भाति (*paśuphalajananena puruṣaprītirbhāti*) By producing the fruit of cattle, the benefit of the person appears; अपां प्रणयनेन क्रतुपौष्कल्यमपि भातीति चेन्नृवम् (*apāṃ praṇayanena kratupauṣkalyamapi bhātīti cennṛvam*) by the leading forward of the waters the completeness of the sacrifice also appears; if it is so objected, not so. गोदोहनमंतरेण फलासिद्धेर्भवतु पुरुषार्थत्वं क्रतुस्तु तदभावेऽपि चमसेन सिध्यतीति न क्रत्वर्थता (*godohanamantareṇa phalāsiddherbhavatu puruṣārthatvaṃ kratustu tadabhāve 'pi camasena sidhyatīti na kratvarthatā*) Since without the milking of the cow the fruit is not obtained, let it serve the person; but the sacrifice is accomplished even in its absence by the cup, so it does not serve the sacrifice. एवमत्रापि यथोक्तानि काम्यसूक्तानि फलार्थान्येव न तु क्रत्वर्थानि (*evamatrāpi yathoktāni kāmyasūktāni phalārthānyeva na tu kratvarthāni*) So here too the kamya suktas as stated are only for the sake of fruit, not for the sacrifice. एवं तर्हि क्रतोरंगवैकल्यं प्रस- ज्येतेति चेत् (*evaṃ tarhi kratoraṅgavaikalyaṃ prasa- jyeteti cet*) If it is objected that in that case a defect in the limbs of the sacrifice would follow, मैवम् (*maivam*) not so. काम्यानामेतेषां क्रत्वंगतभूतं शंसनमाश्रित्य विधानमिति काम्यैरपि सूक्तैः क्रत्वंगस्य शंसनस्य निष्पत्तेः (*kāmyānāmeteṣāṃ kratvaṅgatabhūtaṃ śaṃsanamāśritya vidhānamiti kāmyairapi sūktaiḥ kratvaṅgasya śaṃsanasya niṣpatteḥ*) The injunction of these kamya suktas rests on the recitation that is a limb of the sacrifice, so that through the kamya suktas also the recitation which is a limb of the sacrifice is accomplished; काम्येन नित्यसिद्धिरिति तांत्रिकाणां डिंडिमः (*kāmyena nityasiddhiriti tāntrikāṇāṃ ḍiṇḍimaḥ*) the proclamation of the ritualists is that the obligatory is accomplished by the optional. तस्मात्फलसाधनत्वेन विधानादेतैः फलं साक्ष्मात्सिध्यत्यर्थात् क्रतोः सांगत्वमित्युपपन्नम् (*tasmātphalasādhanatvena vidhānādetaiḥ phalaṃ sākṣmātsidhyatyarthāt kratoḥ sāṅgatvamityupapannam*) Therefore, since they are enjoined as means to a fruit, the fruit is directly accomplished by them, and by implication the completeness of the sacrifice with its limbs; this is established.
+
+<!-- P3302110 -->
+A man who desires progeny and wealth of cattle must recite for the Ajya shastra the sukta Hota janishta chetanah (Rigveda Samhita 2-5). In this sukta there are eight verses. By reciting this sukta the desired fruit is obtained. There is no rule that it must be performed only for the sake of the sacrifice.
+
+<!-- P3302111 -->
+Now the अथ मीमांसा (*atha mīmāṃsā*) Mimamsa.
+
+<!-- P3302112 -->
+Here and in some places further on the Mimamsa passages have been discussed. As before in the Aitareya Brahmana, from fear that the work would become too lengthy, and because this Mimamsa portion is not essential, the translation of this portion has not been made here.
+
+<!-- P3302113 -->
+Separator.
+
+<!-- P3302114 -->
+English Translation
+
+<!-- P3302115 -->
+Separator.
+
+<!-- P3302116 -->
+Thus ends the first section (khanda) of the first chapter of the first Aranyaka in the Aitareya Brahmana Aranyaka-kanda commentary, the Madhaviya Vedarthaprakasha composed by the venerable Sayanacharya. **NOTE**
+
+<!-- P3302117 -->
+Here ends the first section in the first chapter of the first Aranyaka of the Aranyaka-kanda commentary on the Aitareya Brahmana, the Madhaviya Vedarthaprakasha composed by Sayanacharya, is complete: समाप्तवु (*samāptavu*).
+
+**Progress note:** Done through PDF page 474
