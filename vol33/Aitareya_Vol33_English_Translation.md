@@ -5645,4 +5645,164 @@ Having shown the removal of what is unfavourable, he shows the attainment of wha
 <!-- P3301716 -->
 The king who has such an excellent priest obtains an excellent son and subdues the enemy king by his own valour and prowess. He defeats the army and strength of the enemy by the strength of his own army.
 
-**Progress note:** Done through PDF page 379
+<!-- done W0062 (PDF pp. 379-385) -->
+<!-- P3301717 -->
+तस्मै विशः संजानते संमुखा एकमनसो यस्यैवं विद्वान्ब्राह्मणो राष्ट्रगोपः पुरोहितः (*tasmai viśaḥ sañjānate saṃmukhā ekamanaso yasyaivaṃ vidvānbrāhmaṇo rāṣṭragopaḥ purohitaḥ*) — To him the subjects are of one accord, facing him, of one mind, whose priest is a Brahmana who knows thus, the protector of the kingdom.
+
+<!-- P3301718 -->
+Having shown the attainment of what is desired and the removal of what is unfavourable, he shows the affection of the subjects: इष्टप्राप्त्यनिष्टपरिहारौ दर्शयित्वा प्रजानुरागं दर्शयति—उक्तविध पुरोहितयुक्ताय तस्मै तस्य राज्ञो विशः प्रजाः संजानते राज्ञा सहैक-मत्यं प्राप्नुवंति (*iṣṭaprāptyaniṣṭaparihārau darśayitvā prajānurāgaṃ darśayati—uktavidha purohitayuktāya tasmai tasya rājño viśaḥ prajāḥ sañjānate rājñā sahaika-matyaṃ prāpnuvanti*) — to that king, who has a priest of the kind described, the vish, the subjects, are of one accord: they come to agreement with the king. प्राप्य च परस्परमेकमनस्का राज्ञः संमुखा भवंति (*prāpya ca parasparamekamanaskā rājñaḥ saṃmukhā bhavanti*) — and having reached it, they are of one mind with one another and face the king. न तु कस्मिन्नपि कार्ये विमुखाः (*na tu kasminnapi kārye vimukhāḥ*) — they are not turned away in any matter.
+
+<!-- P3301719 -->
+In this king's kingdom the subjects are of one mind, that is, acting in mutual cooperation, and obedient to the king's command. In the king's undertakings and the like the people are never averse.
+
+<!-- P3301720 -->
+English Translation
+
+<!-- P3301721 -->
+Thus ends the second section (khanda) of the fortieth chapter in the Aitareya Brahmana commentary, in the Madhaviya Vedarthaprakasha composed by the venerable Sayanacharya. Here the second section in the fortieth chapter of the Aitareya Brahmana has come to an end.
+
+<!-- P3301722 -->
+Now the third section (khanda) in the fortieth chapter. The third section in the fortieth chapter.
+
+<!-- P3301723 -->
+[The necessity of the priest's duty is explained in three verses of the Rigveda.]
+
+<!-- P3301724 -->
+तदस्यैतदृषिणोक्तं। स इद्राजा प्रतिजन्यानि विश्वा शुष्मेण तस्थावभि वीर्येणेति (*tadasyaitadṛṣiṇoktaṃ| sa idrājā pratijanyāni viśvā śuṣmeṇa tasthāvabhi vīryeṇeti*) — This has been said by the seer: "That very king, over all the hostile powers, stands with force and valour."
+
+<!-- P3301725 -->
+To show the greatness of the priest he quotes a mantra: पुरोहितमहिमानं दर्शयितुं मंत्रमुदाहरति — तदेत्पुरोहित माहात्म्यमप्यृषिणा मंत्रदर्शिना तिसृभिर्ऋग्भिरुक्तं— (*purohitamahimānaṃ darśayituṃ mantramudāharati — tadetpurohita māhātmyamapyṛṣiṇā mantradarśinā tisṛbhirṛgbhiruktaṃ—*) — this greatness of the priest also has been spoken by the seer of the mantra in three verses.
+
+<!-- P3301726 -->
+There he shows the first half of the first verse: तत्र प्रथमाया ऋचः पूर्वार्धं दर्शयति — स इत्स एव पुरोहित-युक्तो राजा प्रतिजन्यानि प्रतिपक्षबलानि विश्वा सर्वाणि शुष्मेण वीर्येण स्वकीयेनाधिकेन बलेनाभितस्थावभितिष्ठति अभिभवतीत्यर्थः (*tatra prathamāyā ṛcaḥ pūrvārdhaṃ darśayati — sa itsa eva purohita-yukto rājā pratijanyāni pratipakṣabalāni viśvā sarvāṇi śuṣmeṇa vīryeṇa svakīyenādhikena balenābhitasthāvabhitiṣṭhati abhibhavatītyarthaḥ*) — "sa it" means that very king who has a priest; he overcomes all the hostile forces, "pratijanyani" (the powers of the opposing party), "vishva" (all), with "shushmena viryena", that is, with his own superior strength; "abhitasthau" means stands over, overpowers: this is the meaning.
+
+<!-- P3301727 -->
+To make known the greatness of the priest, some mantras are quoted as examples. A seer, the seer of the mantra, has also described the great nature of the priest in three verses. Of these three verses the first half of the first verse is explained. स इद्राजा प्रतिजन्यानि (*sa idrājā pratijanyāni*) (Rigveda Samhita 4-50-2) is the first verse. The king who has appointed a priest and is accompanied by him defeats the whole military force of his enemy's side with his own military force.
+
+<!-- P3301728 -->
+सपत्ना वै द्विषंतो भ्रातृव्या जन्यानि तानेव तच्छुष्मेण वीर्येणाधितिष्ठति (*sapatnā vai dviṣanto bhrātṛvyā janyāni tāneva tacchuṣmeṇa vīryeṇādhitiṣṭhati*) — Rivals are the hating cousins (enemies); they are the "janyani"; those he overcomes with force and valour.
+
+<!-- P3301729 -->
+He shows the purport of this meaning: अस्यार्थस्य तात्पर्यं दर्शयति—जन्यानीत्यनेन सपत्ना एवाभिधीयंते (*asyārthasya tātparyaṃ darśayati—janyānītyanena sapatnā evābhidhīyante*) — by the word "janyani" rivals indeed are meant. सपत्नशब्दस्य व्याख्यानं द्विषंतो भ्रातृव्या इति (*sapatnaśabdasya vyākhyānaṃ dviṣanto bhrātṛvyā iti*) — the explanation of the word "sapatna" is "hating enemies". तानेव भ्रातृव्यांस्तत्रेन शुष्मेणाधिकेन वीर्येण सामर्थ्येनाधितिष्ठति अभिभवति (*tāneva bhrātṛvyāṃstatrena śuṣmeṇādhikena vīryeṇa sāmarthyenādhitiṣṭhati abhibhavati*) — those very enemies he overpowers with superior force, valour and capacity.
+
+<!-- P3301730 -->
+The word janyani means enemies. The word sapatna means hating enemies. Bhratrivya means opponents. The intention is that the king defeats such enemies by his own superior strength and capacity.
+
+<!-- P3301731 -->
+बृहस्पतिं यः सुभृतं बिभर्तीति बृहस्पतिर्ह वै देवानां पुरोहितस्तमन्वन्ये मनुष्यराज्ञां पुरोहिता बृहस्पतिं यः सुभृतं बिभर्तीति यदाह पुरोहितं यः सुभृतं बिभर्तीत्येव तदाह (*bṛhaspatiṃ yaḥ subhṛtaṃ bibhartīti bṛhaspatirha vai devānāṃ purohitastamanvanye manuṣyarājñāṃ purohitā bṛhaspatiṃ yaḥ subhṛtaṃ bibhartīti yadāha purohitaṃ yaḥ subhṛtaṃ bibhartītyeva tadāha*) — "He who well maintains Brihaspati": Brihaspati is the priest of the gods; after him the other priests of human kings follow. In that it says "he who well maintains Brihaspati", it says "he who well maintains the priest".
+
+<!-- P3301732 -->
+Having repeated the third quarter, he explains: तृतीयं पादमनूद्य व्याचष्टे — यो बृहस्पतिं बृहस्पतितुल्यं पुरोहितं सुभृतं यथा स्यात्सम्यगवस्थाप्येति यावत् (*tṛtīyaṃ pādamanūdya vyācaṣṭe — yo bṛhaspatiṃ bṛhaspatitulyaṃ purohitaṃ subhṛtaṃ yathā syātsamyagavasthāpyeti yāvat*) — he who (maintains) Brihaspati, a priest equal to Brihaspati, "subhritam", that is, so that he is well established. तथा बिभर्ति पोषयति स इद्राजेति पूर्वत्रान्वयः (*tathā bibharti poṣayati sa idrājeti pūrvatrānvayaḥ*) — in that way he maintains, supports; "sa it raja" connects with the earlier part. यो देवानां बृहस्पतिः पुरोहितस्तं बृहस्पतिमनु पश्चान्मनुष्यराज्ञामन्ये पुरोहिता वर्तंते (*yo devānāṃ bṛhaspatiḥ purohitastaṃ bṛhaspatimanu paścānmanuṣyarājñāmanye purohitā vartante*) — Brihaspati who is the priest of the gods; after that Brihaspati the other priests of human kings come into being. अतः पुरोहितानां बृहस्पत्य-नुसारित्वाद्बृहस्पतिमित्यादिपदेन पुरोहितविषयमैवैतद्वाक्यं मंत्र आह (*ataḥ purohitānāṃ bṛhaspatya-nusāritvādbṛhaspatimityādipadena purohitaviṣayamaivaitadvākyaṃ mantra āha*) — therefore, because priests follow Brihaspati, the mantra states this sentence concerning the priest by the word "Brihaspatim" and the rest.
+
+<!-- P3301733 -->
+The third quarter of the first verse is explained. Brihaspati is the priest of the gods. It is the usage to call human priests also by the word Brihaspati. He who nourishes and protects such a priest, who is of the nature of Brihaspati, is called a king. It is the matter of such a king that is spoken of here.
+
+<!-- P3301734 -->
+वल्गयति वंदते पूर्वभाजमित्यपचितिमेवास्मा एतदाह (*valgayati vandate pūrvabhājamityapacitimevāsmā etadāha*) — "He honours, he salutes the first sharer": thus it speaks of honour to him.
+
+<!-- P3301735 -->
+Having repeated the fourth quarter, he explains: चतुर्थं पादमनूद्य वाचष्टे— स राजा पूर्वभाजं प्रथमतो भजन-युक्तं पुरोहितं स हि राजानं तदीयहितविचारेण प्रथमतो भजति (*caturthaṃ pādamanūdya vācaṣṭe— sa rājā pūrvabhājaṃ prathamato bhajana-yuktaṃ purohitaṃ sa hi rājānaṃ tadīyahitavicāreṇa prathamato bhajati*) — that king (honours) the "purvabhaj", the priest who is entitled to the first share, for he first attends the king with thought for the king's welfare. तादृशं वल्गयति राजार्चयति (*tādṛśaṃ valgayati rājārcayati*) — such a one the king honours and worships. वंदते नमस्करोति (*vandate namaskaroti*) — "vandate" means he salutes. एतदनेन पादेनास्मा अस्मिन्यजमानेपचितिमेव पूजामेव मंत्र आह (*etadanena pādenāsmā asminyajamānepacitimeva pūjāmeva mantra āha*) — by this quarter the mantra speaks of honour, indeed worship, in regard to this sacrificer.
+
+<!-- P3301736 -->
+The fourth quarter of the first verse is explained. Here purvabhajah means one worthy to be honoured or worshipped first. The king honours and worships the priest, who is worthy of honour, before all others, and salutes him with devotion. The purport of this mantra is that the king, the sacrificer, shows respect and regard to his priest and protects him.
+
+<!-- P3301737 -->
+स इत्क्षेति सुधित ओकसि स्व इति गृहा वै ओकः स्वेष्वेव तद्गृहेषु सुहितो वसति (*sa itkṣeti sudhita okasi sva iti gṛhā vai okaḥ sveṣveva tadgṛheṣu suhito vasati*) — "He dwells well established in his own home": homes are "okah"; so he dwells well placed in his own houses.
+
+<!-- P3301738 -->
+Having repeated the first quarter of the second verse, he explains: द्वितीयस्या ऋचः प्रथमं पादमनूद्य व्याचष्टे—स इत्स्येवराजा पूजितः पुरोहितः सुप्रीतः स्वे स्वकीय ए वौकसि गृहे क्षेति निवसति (*dvitīyasyā ṛcaḥ prathamaṃ pādamanūdya vyācaṣṭe—sa itsyevarājā pūjitaḥ purohitaḥ suprītaḥ sve svakīya e vaukasi gṛhe kṣeti nivasati*) — that king, having honoured the priest who is well pleased, dwells in his own home. **NOTE** ओकः शब्देनात्र गृहा एवोच्यंते (*okaḥ śabdenātra gṛhā evocyante*) — here by the word "okah" houses are meant. ततः स्वेष्वेव गृहेषु सुप्रीतो वसतीत्युक्तं भवति (*tataḥ sveṣveva gṛheṣu suprīto vasatītyuktaṃ bhavati*) — so it is said that he dwells well pleased in his own houses.
+
+<!-- P3301739 -->
+Now the first quarter of the second verse is explained. स इत्क्ष्णेति सुधित ओकसि स्वे (*sa itkṣṇeti sudhita okasi sve*) is the first quarter of the second verse. As said above, the king who honours his own priest with respect and regard dwells happily and joyfully in his own house (palace).
+
+<!-- P3301740 -->
+तस्मा इळा पिन्वते विश्वदानीमित्यन्नं वा इळान्नमेवास्मा एकदूर्जस्वच्छश्वद्भवति (*tasmā iḷā pinvate viśvadānīmityannaṃ vā iḷānnamevāsmā ekadūrjasvacchaśvadbhavati*) — "For him ila swells at all times": ila is food; food rich in sap is for him always.
+
+<!-- P3301741 -->
+Having repeated the second quarter, he explains: द्वितीयं पादमनूद्य व्याचष्टे—तस्मै पुरोहितयुक्ताय राज्ञ इळा- न्नम् (*dvitīyaṃ pādamanūdya vyācaṣṭe—tasmai purohitayuktāya rājña iḷā- nnam*) — to that king who has a priest, ila is food. विश्वदानीं सर्वस्मिन्नपि काल इदानीं तदानीमित्यादिवदवगंतव्यम् (*viśvadānīṃ sarvasminnapi kāla idānīṃ tadānīmityādivadavagantavyam*) — "vishvadanim" is to be understood as "at all times", like "idanim", "tadanim" and the like. पिन्वते वर्धते (*pinvate vardhate*) — "pinvate" means increases. अन्नसमृद्धिर्भवति (*annasamṛddhirbhavati*) — there is abundance of food. अस्मिन्पाद इळाशब्देनान्नमेवोच्यते (*asminpāda iḷāśabdenānnamevocyate*) — in this quarter by the word "ila" food is meant. एतदन्न- मस्मा अस्मिन्राजनि ऊर्जस्वत्क्षीरादिरसोपेतं शश्वत्सर्वदा तिष्ठति (*etadanna- masmā asminrājani ūrjasvatkṣīrādirasopetaṃ śaśvatsarvadā tiṣṭhati*) — this food, rich in sap and possessed of the juices of milk and the like, remains with this king always.
+
+<!-- P3301742 -->
+The second quarter of the second verse is explained. Here ila means food. For the king who has a priest, food (nourishment) is plentiful at all times; and food and the like, together with the juices of milk and the like, is always abundant.
+
+<!-- P3301743 -->
+तस्मै विशः स्वयमेवाऽनमंत इति राष्ट्राणि वै विशो राष्ट्रा- ण्येवैनं तत्स्वयमुपनमंति (*tasmai viśaḥ svayamevā 'namanta iti rāṣṭrāṇi vai viśo rāṣṭrā- ṇyevainaṃ tatsvayamupanamanti*) — "To him the subjects bow of themselves": the "vish" are the realms; so the realms of themselves come to him.
+
+<!-- P3301744 -->
+Having repeated the third quarter, he explains: तृतीयं पादमनूद्य व्याचष्टे—तस्मै पुरोहितयुक्ताय राज्ञे विशः प्रजाः स्वयमेव तदीय प्रयत्ननिरपेक्षा आनमंत आनतिंप्राप्ता भवंति (*tṛtīyaṃ pādamanūdya vyācaṣṭe—tasmai purohitayuktāya rājñe viśaḥ prajāḥ svayameva tadīya prayatnanirapekṣā ānamanta ānatimprāptā bhavanti*) — to that king who has a priest the vish, the subjects, of themselves, independent of his effort, bow, they come to submission. अस्मि- न्पादे विट्शब्देन राष्ट्राण्येव प्रजोपेता देशा एव विवक्षिताः (*asmi- npāde viṭśabdena rāṣṭrāṇyeva prajopetā deśā eva vivakṣitāḥ*) — in this quarter by the word "vit" realms are meant, countries endowed with subjects. तादृशानि राष्ट्रा- ण्येनं पुरोहितयुक्तं क्षत्रियं स्वयमेव प्राप्नुवंति (*tādṛśāni rāṣṭrā- ṇyenaṃ purohitayuktaṃ kṣatriyaṃ svayameva prāpnuvanti*) — such realms of themselves come to this Kshatriya who has a priest.
+
+<!-- P3301745 -->
+The third quarter of the second verse is explained. All the subjects in this king's country bow to the king who has a priest; that is, without anyone's urging or compulsion, the subjects, out of the affection and regard they hold for the king, become obedient to the king's command and salute him. Here the word vit means all the subjects in the country.
+
+<!-- P3301746 -->
+यस्मिन्ब्रह्मा राजनि पूर्व ए तीति पुरोहितमेवैतदा ह (*yasminbrahmā rājani pūrva e tīti purohitamevaitadā ha*) — "In whose kingdom the brahma goes first": by this it speaks of the priest. (24) चतुर्थं पादमनूद्य व्याचष्टे—यस्मिन्राजनि ब्रह्मा ब्राह्मणो हितमुप- दिशन्पूर्व एति प्रथमतो गच्छति स इत्क्षेतीति पूर्वत्रान्वयः (*caturthaṃ pādamanūdya vyācaṣṭe—yasminrājani brahmā brāhmaṇo hitamupa- diśanpūrva eti prathamato gacchati sa itkṣetīti pūrvatrānvayaḥ*) — having repeated the fourth quarter, he explains: under which king the Brahmana, advising what is good, "goes first", that is, goes in front; "sa it ksheti" connects with the earlier part. अनेन पादेन पूर्व एतीत्येव पुरोहितमेव मंत्रोब्रूते (*anena pādena pūrva etītyeva purohitameva mantrobrūte*) — by this quarter, "goes first", the mantra speaks of the priest alone.
+
+<!-- P3301747 -->
+The fourth quarter is explained. The king to whom the priest gives counsel for his good, and for whom that priest is honoured before all others, dwells happily in his own house.
+
+<!-- P3301748 -->
+अप्रतीतो जयति सं धनानीति राष्ट्राणि वै धनानि तान्यप्र- तीतो जयति (*apratīto jayati saṃ dhanānīti rāṣṭrāṇi vai dhanāni tānyapra- tīto jayati*) — "Unopposed, he wins riches": the riches are the realms; those he wins unopposed.
+
+<!-- P3301749 -->
+Having repeated the quarter of the third verse, he explains: तृतीयस्या ऋचः पादमनूद्य व्याचष्टे–अयं पुरोहितयुक्तो राजाऽ- प्रतीतः प्रतिकूलैः शत्रुभिरितः प्राप्तः प्रतीतस्तद्विपरीतोऽप्रतीतः  शत्रुप्राप्तिरहितः एव भूत्वा धनोपेतानि राष्ट्राणि सम्यग्जनयति (*tṛtīyasyā ṛcaḥ pādamanūdya vyācaṣṭe–ayaṃ purohitayukto rājā '- pratītaḥ pratikūlaiḥ śatrubhiritaḥ prāptaḥ pratītastadviparīto 'pratītaḥ  śatruprāptirahitaḥ eva bhūtvā dhanopetāni rāṣṭrāṇi samyagjanayati*) — this king who has a priest is "apratita": "prati" is one approached by hostile enemies, and the opposite is "apratita", free of approach by enemies; having become so, he rightly produces (wins) realms endowed with wealth. अस्मिन्पादे धनशब्देन राष्ट्राण्येव विवक्षितानि (*asminpāde dhanaśabdena rāṣṭrāṇyeva vivakṣitāni*) — in this quarter by the word "dhana" realms alone are meant. तानि स्वयं प्रतिपक्षरहितएव जयत (*tāni svayaṃ pratipakṣarahitaeva jayata*) — those he wins by himself, free of opponents.
+
+<!-- P3301750 -->
+Now the first quarter of the third verse is explained. The king who has a priest has no hostile enemy kings; even if there are, he defeats such enemy kings, wins their wealth-rich countries and brings them under his control. The word dhana used in this quarter denotes the whole realm (the country).
+
+<!-- P3301751 -->
+प्रतिजन्यान्युत या सजन्येति सपत्ना वै द्विषंतो भ्रातृव्या जन्यानि तानप्रतीतो जयति (*pratijanyānyuta yā sajanyeti sapatnā vai dviṣanto bhrātṛvyā janyāni tānapratīto jayati*) — "The hostile and the one that is with the foe": rivals are the hating cousins, the "janyani"; these he conquers unopposed.
+
+<!-- P3301752 -->
+Having repeated the second quarter, he explains: द्वितीयं पादमनूद्य व्याचष्टे—जन्यानि शत्रूनप्रतीतः स्वयमप्रतिपक्षो जयतीत्यनुवर्तते (*dvitīyaṃ pādamanūdya vyācaṣṭe—janyāni śatrūnapratītaḥ svayamapratipakṣo jayatītyanuvartate*) — "janyani" means enemies; "apratitah", himself without opponent, conquers: this is carried on. किं च या सेना सजन्या शत्रुसहिता तामपि जयति (*kiṃ ca yā senā sajanyā śatrusahitā tāmapi jayati*) — moreover, the army that is "sajanya", together with the enemy, that also he conquers. अस्मिन्पादे जन्यशब्देन सपत्ना अभिधीयंते (*asminpāde janyaśabdena sapatnā abhidhīyante*) — in this quarter by the word "janya" rivals are meant. तस्य व्याख्यानं द्विषंतो वै भ्रातृव्या इति (*tasya vyākhyānaṃ dviṣanto vai bhrātṛvyā iti*) — its explanation is "hating enemies". तान् भ्रातृव्यान्प्रतिपक्षरहितो जयति (*tān bhrātṛvyānpratipakṣarahito jayati*) — those enemies he conquers, being free of opponents.
+
+<!-- P3301753 -->
+The second quarter is explained. Here the word apratitah means one who conquers by himself, without the help of others, the enemies who are opposed to him; and this king also conquers enemies who fight with armies. Here the word janya means rival (sapatna). Sapatna means hating enemies. The meaning is that this king conquers every kind of enemy. The meaning is also that this king has no opposing (hostile) enemies at all.
+
+<!-- P3301754 -->
+अवस्यवे यो वरिवः कृणोतीति यदाहाः वसीयसे योऽ- वसीयः करोतीत्येव तदा ह (*avasyave yo varivaḥ kṛṇotīti yadāhāḥ vasīyase yo '- vasīyaḥ karotītyeva tadā ha*) — "He who makes room for the one seeking help": in that it says this, it says "he who makes the one more prosperous".
+
+<!-- P3301755 -->
+Having repeated the third quarter, he explains: तृतीय पादमनूद्य व्याचष्टे—अवस्यवे वसुरहिताय ब्राह्मणाय पुरोहिताय यो राजा वरिवः कृणोति परिचर्यांकरोतीति मंत्रो यदाह (*tṛtīya pādamanūdya vyācaṣṭe—avasyave vasurahitāya brāhmaṇāya purohitāya yo rājā varivaḥ kṛṇoti paricaryāṅkarotīti mantro yadāha*) — to the "avasyu", the Brahmana priest without wealth, the king who "makes room", who serves him, as the mantra says. तत्रावसीयसेत्यत्यंतदरिद्राय धनरहिताय यो राजावसियोऽतिशयेन धनिकत्वं करोतीत्यनेनैव प्रकारेण मंत्रो ब्रूते (*tatrāvasīyasetyatyantadaridrāya dhanarahitāya yo rājāvasiyo 'tiśayena dhanikatvaṃ karotītyanenaiva prakāreṇa mantro brūte*) — there "vasiyase" means to one extremely poor, without wealth; the king who makes him exceedingly rich: in this very way the mantra speaks.
+
+<!-- P3301756 -->
+Now the third quarter is explained. This mantra explains that the king who gives wealth and the like abundantly to a priest who is without wealth and poor, and attends to him, conquers enemy kings and lives in happiness.
+
+<!-- P3301757 -->
+ब्रह्मणे राजा तमवंति देवा इति पुरोहितमेवैतदभिवदति (*brahmaṇe rājā tamavanti devā iti purohitamevaitadabhivadati*) — "The gods protect that king (who acts) for the brahma": by this it speaks of the priest alone.
+
+<!-- P3301758 -->
+Having repeated the fourth quarter, he explains: चतुर्थं पादमनूद्य व्याचष्टे-ब्रह्मणे ब्राह्मणाय पूर्वोक्तेनावस्यव इति चतुर्थ्यंतेनान्वेति (*caturthaṃ pādamanūdya vyācaṣṭe-brahmaṇe brāhmaṇāya pūrvoktenāvasyava iti caturthyantenānveti*) — "brahmane" (to the Brahmana) connects with the previously mentioned "avasyave", which is in the dative case. सथा राजेति पदं य य इत्यनेनान्वेति  तं तादृशं पुरोहितपूजकं राजासं देवा अवंति पालयंति (*sathā rājeti padaṃ ya ya ityanenānveti  taṃ tādṛśaṃ purohitapūjakaṃ rājāsaṃ devā avanti pālayanti*) — the word "raja" connects with "ya ya"; the gods protect, guard, such a king, the honourer of the priest. **NOTE** एतदेशेन ब्रह्मण इति पदेन पुरोहितमेव मंत्रोऽभिवदति (*etadeśena brahmaṇa iti padena purohitameva mantro 'bhivadati*) — in this connection, by the word "brahmane" the mantra speaks of the priest alone.
+
+<!-- P3301759 -->
+The meaning of the fourth quarter is explained. The gods protect or guard the king who honours the priest, a Brahmana, by giving him wealth and the like. Here the word brahmane indicates the meaning "the priest, who is a Brahmana".
+
+<!-- P3301760 -->
+English Translation
+
+<!-- P3301761 -->
+इति श्रीपात्सायुणाचाःर्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये चत्वारिंशाध्याये तृतीयः खंडः (*iti śrīpātsāyuṇācāḥryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye catvāriṃśādhyāye tṛtīyaḥ khaṇḍaḥ*) — Thus ends the third section (khanda) of the fortieth chapter in the Aitareya Brahmana commentary, in the Madhaviya Vedarthaprakasha composed by the venerable Sayanacharya.
+
+<!-- P3301762 -->
+Here the third section in the fortieth chapter of the Aitareya Brahmana has come to an end.
+
+<!-- P3301763 -->
+Separator.
+
+<!-- P3301764 -->
+The fourth section (khanda) in the fortieth chapter.
+
+<!-- P3301765 -->
+The fourth section in the fortieth chapter.
+
+<!-- P3301766 -->
+Separator.
+
+<!-- P3301767 -->
+[The qualifications of the priest and so on: three kinds of priests; what qualification is needed for the priestly office; by the recitation of which mantra and by which rite the king should appoint a priest, and so on]
+
+<!-- P3301768 -->
+Separator.
+
+<!-- P3301769 -->
+यो ह वै त्रीन्पुरोहितांस्त्रीन्पुरोधात्र्यान्वेद स ब्राह्मणः पुरोहितः स वदेत पुरोधायू अग्निर्वाव पुरोहितः पृथिवी पुरोधाता वायुर्वाव पुरो- हितोऽन्तरिक्षं पुरोधातादित्यो वाव पुरोहितो द्यौः पुरोधात्रैष ह वै पुरोहितो य एवं वेदाथ स तिरोहितो य एवं वेद (*yo ha vai trīnpurohitāṃstrīnpurodhātryānveda sa brāhmaṇaḥ purohitaḥ sa vadeta purodhāyū agnirvāva purohitaḥ pṛthivī purodhātā vāyurvāva puro- hito 'ntarikṣaṃ purodhātādityo vāva purohito dyauḥ purodhātraiṣa ha vai purohito ya evaṃ vedātha sa tirohito ya evaṃ veda*) — He who knows the three priests and the three "purodhatri" (priest-supporters) is a Brahmana priest; let him say it. Agni is the priest, the earth is the supporter; Vayu is the priest, the atmosphere is the supporter; Aditya is the priest, heaven is the supporter. He who knows thus is the priest; and he who knows thus is the "tirohita" (the concealed one).
+
+**Progress note:** Done through PDF page 385
