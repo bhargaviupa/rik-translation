@@ -3741,4 +3741,197 @@ When one who is a kshatriya (the king) performs a sacrifice, he first takes the 
 <!-- P3301119 -->
 He explains the materials and requisites needed for the anointing. The substances and requisites needed for this rite called second anointing must be got ready beforehand. They are as follows. An asandi made of the tree called udumbara, that is, a four-legged stool or seat (Stool). It must have four legs. These legs must be pradesa-matra, that is, one span in length. (Pradesa means the distance between the thumb and the little finger when the palm is spread out.) The upper part must be one cubit. Aratni means twice the pradesa. For these legs there must be a rope made of the grass called maunja, a kind of darbha. For spreading over this seat there must be a tiger skin. For putting in substances such as curds there must be a cup (camasa vessel) made of udumbara wood. Likewise there must also be a small udumbara branch (a sword). In the udumbara camasa vessel mentioned above, eight kinds of substances such as curds must be put. These eight substances are: curds, honey and ghee; these three are well-known substances, that is, known to everyone. Rain water that falls while the sun is shining; this is the fourth substance. Grass that is green and dark (tender), the ear of the barley grain; mudka and the grass durva; these are the eight substances.
 
-**Progress note:** Done through PDF page 262
+<!-- done W0045 (PDF pp. 262-268) -->
+<!-- P3301120 -->
+तद्यैषा दक्षिणा स्फ्यवर्त निर्वेदेर्भवति तत्रैतां प्राचीनासंदीं प्रतिष्ठापयति तस्या अंतर्वेदि द्वौ पादौ भवतो बहिर्वेदि द्वावियं वै श्रीस्तस्या एतत्परिमितं रूपं यदंतर्वेद्यैष भूमूपरिमितो यो बहिर्वेदि तद्यदस्या अंतर्वेदि द्वौ पादौ भवतो बहिर्वेदि द्वा उभयोः कामयोरुपाप्त्यै यश्चांतर्वेदि यश्च बहिर्वेदि (*tadyaiṣā dakṣiṇā sphyavarta nirvederbhavati tatraitāṃ prācīnāsandīṃ pratiṣṭhāpayati tasyā antarvedi dvau pādau bhavato bahirvedi dvāviyaṃ vai śrīstasyā etatparimitaṃ rūpaṃ yadantarvedyaiṣa bhūmūparimito yo bahirvedi tadyadasyā antarvedi dvau pādau bhavato bahirvedi dvā ubhayoḥ kāmayorupāptyai yaścāntarvedi yaśca bahirvedi*) Now, there is this southern line of the spya, outside the vedi; on it he sets this seat facing east. Two of its legs are inside the vedi and two outside the vedi. This is Shri; that is her measured form which is inside the vedi, and that is the abundance, unmeasured, which is outside the vedi. In that two legs of it are inside the vedi and two outside the vedi, it is for the attainment of both desires, the one that is inside the vedi and the one that is outside the vedi.
+
+<!-- P3301121 -->
+संपादिताया आसंद्याः प्रतिष्ठापनं विधत्ते (*sampāditāyā āsandyāḥ pratiṣṭhāpanaṃ vidhatte*) He prescribes the setting up of the prepared seat.
+
+पुरा वेदिपरिग्रहार्थं स्फ्येन रेखात्रयं कृतं दक्षिणा प्रतीच्युदीची च (*purā vediparigrahārthaṃ sphyena rekhātrayaṃ kṛtaṃ dakṣiṇā pratīcyudīcī ca*) Formerly, for marking out the vedi, three lines were made with the spya: the southern, the western and the northern.
+
+तत्र देवयजनदेशे यैषा वेदेः संबंधिनी दक्षिणा स्फ्यवर्तिनीः स्फ्यस्य रेखा भवति तत्र तस्या रेखायामेतामासंदीं प्राचीं प्रागग्रामवस्थापयेत् (*tatra devayajanadeśe yaiṣā vedeḥ sambandhinī dakṣiṇā sphyavartinīḥ sphyasya rekhā bhavati tatra tasyā rekhāyāmetāmāsandīṃ prācīṃ prāgagrāmavasthāpayet*) There, in the place of the divine sacrifice, on this southern line of the spya belonging to the vedi, on that line he should place this seat facing east, with its front towards the east.
+
+तस्याश्चाऽऽसंद्याः उत्तरदिग्गतौ द्वा पादावंतर्वेदि यद्रूपमस्ति वितस्तपरिमितमल्पवम् (*tasyāścā ' 'sandyāḥ uttaradiggatau dvā pādāvantarvedi yadrūpamasti vitastaparimitamalpavam*) The two legs of that seat on the northern side are inside the vedi; the form that is there is measured by a span, small.
+
+अथ बहिर्वेदि यः प्रदेशोस्ति एष भूमा बहुलः (*atha bahirvedi yaḥ pradeśosti eṣa bhūmā bahulaḥ*) Now the region that is outside the vedi is abundance, great.
+
+अत एवापरिमित इयूनिति परिच्छेदरहितः एवं सति वेदेर्मध्ये बहिश्चासंद्या द्वौ द्वौ पादाविति यदस्ति तदुभयोः कामयोः प्राप्त्यै भवति (*ata evāparimita iyūniti paricchedarahitaḥ evaṃ sati vedermadhye bahiścāsandyā dvau dvau pādāviti yadasti tadubhayoḥ kāmayoḥ prāptyai bhavati*) Therefore it is unmeasured, without limit. That being so, the fact that two legs of the seat are in the middle of the vedi and two outside is for the attainment of both desires.
+
+यश्च कामो वेदिमध्येऽलभ्यते (*yaśca kāmo vedimadhye 'labhyate*) The desire that is obtained in the middle of the vedi,
+
+द्वौ श्चान्यः (*dvau ścānyaḥ*) and the other,
+
+यश्चान्यः कामो वेदेर्बहिर्लभ्यते तदुभयसिद्धर्थमेवं स्थापनम् (*yaścānyaḥ kāmo vederbahirlabhyate tadubhayasiddharthamevaṃ sthāpanam*) and the other desire that is obtained outside the vedi: for the accomplishment of both, the setting up is thus.
+
+<!-- P3301122 -->
+He explains the manner of setting up the seat prepared for the anointing. Formerly, for marking out the vedi, three lines were drawn with the wooden knife (spya) in the south, east and north directions. Among them, in the place of the divine sacrifice, in the line drawn with the spya (wooden knife) in the southern direction belonging to the vedi, the udumbara (wood) seat is to be set up facing east. The two legs of the seat on its northern side must be inside the vedi. The other two legs of the seat, on the southern side, must be outside the vedi. The ground on which this seat is set up is prosperous. The region of earth inside the vedi is small. The region outside is very extensive. Because the seat is thus set up in relation to the inside of the vedi and the outside of the vedi, that is, because two legs are set inside the vedi and the other two outside, all desires, both small (slight) and great (desired ends), will be fulfilled; that is, the fruits of the sacrifice obtainable inside the vedi and all desired ends such as the wish for a kingdom obtainable outside the vedi will be accomplished. This is the meaning.
+
+<!-- P3301123 -->
+English Translation
+
+<!-- P3301124 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये सप्तत्रिंशाध्यायस्य प्रथमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye saptatriṃśādhyāyasya prathamaḥ khaṇḍaḥ*) Thus, in the Aitareya Brahmana commentary, Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya, the first section of the thirty-seventh chapter.
+
+<!-- P3301125 -->
+Here the first section in the thirty-seventh chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301126 -->
+अथ सप्तत्रिंशाध्याये द्वितीयः खंडः (*atha saptatriṃśādhyāye dvitīyaḥ khaṇḍaḥ*) Now the second section in the thirty-seventh chapter.
+
+<!-- P3301127 -->
+The second section in the thirty-seventh chapter.
+
+<!-- P3301128 -->
+Separator.
+
+<!-- P3301129 -->
+[How the king should mount the throne at the time of the second anointing, which mantras he should recite, and so on]
+
+<!-- P3301130 -->
+Separator.
+
+<!-- P3301131 -->
+व्याघ्रचर्मणाऽस्तृणात्युत्तरलोम्ना प्राचीनग्रीवेण क्षत्रं वा एतदारण्यानां पशूनां यद्व्याघ्रः क्षत्रं राजन्यः क्षत्रेणैव तत्क्षत्रं समर्धयति (*vyāghracarmaṇā 'stṛṇātyuttaralomnā prācīnagrīveṇa kṣatraṃ vā etadāraṇyānāṃ paśūnāṃ yadvyāghraḥ kṣatraṃ rājanyaḥ kṣatreṇaiva tatkṣatraṃ samardhayati*) He spreads a tiger skin, with its hair upwards and its neck to the east. The tiger is the kshatra of the wild animals; the rajanya is kshatra; by kshatra itself he makes that kshatra prosper.
+
+<!-- P3301132 -->
+प्रतिष्ठापिताया आसंद्या उपरि चर्मास्तरणं विधत्ते (*pratiṣṭhāpitāyā āsandyā upari carmāstaraṇaṃ vidhatte*) He prescribes the spreading of the skin on the seat that has been set up.
+
+उत्तराण्यूर्ध्वभागे लोमानि यस्य चर्मणस्तदुत्तरलोम (*uttarāṇyūrdhvabhāge lomāni yasya carmaṇastaduttaraloma*) The skin that has the hairs on the upper side is "uttaraloma".
+
+प्राच्यां दिशि ग्रीवा यस्य चर्मणस्तत्राचीनग्रीवं तादृशेन व्याघ्रचर्मणा तानासंदीमास्तृणीयात् (*prācyāṃ diśi grīvā yasya carmaṇastatrācīnagrīvaṃ tādṛśena vyāghracarmaṇā tānāsandīmāstṛṇīyāt*) The skin that has its neck in the eastern direction is "pracinagriva"; with such a tiger skin he should cover that seat.
+
+अरण्य एवावस्थिता आरण्याः पशवो हरिणादयो यो व्याघ्रोऽस्यैतदारण्यानां पशूनां मध्ये क्षत्रं क्षत्रियवच्छूरः (*araṇya evāvasthitā āraṇyāḥ paśavo hariṇādayo yo vyāghro 'syaitadāraṇyānāṃ paśūnāṃ madhye kṣatraṃ kṣatriyavacchūraḥ*) Wild animals are those that live in the forest itself, deer and the rest; the tiger among these wild animals is kshatra, brave like a kshatriya.
+
+योऽयं राजन्यो यजमानः सोऽपि क्षत्रं क्षत्रियजातित्वाच्छूरः (*yo 'yaṃ rājanyo yajamānaḥ so 'pi kṣatraṃ kṣatriyajātitvācchūraḥ*) This rajanya, the sacrificer, is also kshatra, brave because he belongs to the kshatriya class.
+
+अतश्चर्मास्तरणाद्व्याघ्रचर्मरूपेण क्षत्रेणैव यजमानरूपं क्षत्रं समृद्धं करोति (*ataścarmāstaraṇādvyāghracarmarūpeṇa kṣatreṇaiva yajamānarūpaṃ kṣatraṃ samṛddhaṃ karoti*) Therefore, by the spreading of the skin, by kshatra itself in the form of the tiger skin, he makes the kshatra in the form of the sacrificer prosper.
+
+<!-- P3301133 -->
+He explains the method of spreading the tiger skin after the seat has been set up. On the udumbara-wood seat thus described, the tiger skin that has been kept ready must be spread. While spreading it, the head must be towards the east, and the hairs of the skin must be on the upper side, visible. In the forest there are many kinds of beasts. Among them all the tiger is like a king (that is, he is powerful). Seeing this tiger the other beasts become afraid. Like him, the kshatriya king is lord and ruler of all the people on the earth. Therefore by spreading the tiger skin on the seat and sitting on it, valour and other prowess, and prosperity in the kingdom, come to the king who is the kshatriya sacrificer.
+
+<!-- P3301134 -->
+तां पश्चात्प्राजुपविश्याऽऽच्छ्रजानु दक्षिणमभिमंत्रयुत उभाभ्यां पाणिभ्यामालभ्य (*tāṃ paścātprājupaviśyā ' 'cchrajānu dakṣiṇamabhimantrayuta ubhābhyāṃ pāṇibhyāmālabhya*) Sitting down behind it facing east, with the right knee bent, he addresses it with the mantra, touching it with both hands.
+
+<!-- P3301135 -->
+आसंद्या अभिमंत्रणं विधत्ते (*āsandyā abhimantraṇaṃ vidhatte*) He prescribes the addressing of the seat with a mantra.
+
+प्रतिष्ठापिताया आसंद्याः पश्चाद्भागे यजमानः प्राङ्मुख उपविश्य दक्षिणं (*pratiṣṭhāpitāyā āsandyāḥ paścādbhāge yajamānaḥ prāṅmukha upaviśya dakṣiṇaṃ*) The sacrificer, sitting at the back of the set-up seat facing east, the right **NOTE**
+
+तद्भूमिस्पृष्टं यथा भवति तथा न्यग्भूतं कृत्वा सव्यजानूर्ध्वमुखमेवावस्थाप्योभाभ्यां पाणिभ्यामासंदीमालभ्य स्पृष्ट्वा वक्ष्यमाणमंत्रेणाभिमंत्रयेत् (*tadbhūmispṛṣṭaṃ yathā bhavati tathā nyagbhūtaṃ kṛtvā savyajānūrdhvamukhamevāvasthāpyobhābhyāṃ pāṇibhyāmāsandīmālabhya spṛṣṭvā vakṣyamāṇamantreṇābhimantrayet*) having made it bent down so that it touches the ground, and keeping the left knee upright, touching and holding the seat with both hands, he should address it with the mantra to be mentioned.
+
+<!-- P3301136 -->
+He tells of addressing (sprinkling) the seat with a mantra. Having set up the udumbara-wood seat called asandi as stated above, he must sit behind it, at its western side, facing east, so that his right knee touches the ground while the left leg is not bent but raised. Then he must sprinkle the seat with both his hands.
+
+<!-- P3301137 -->
+अग्निष्ट्वा गायत्र्या सयुक्छंदसाऽऽरोहतु सवितोष्णिहा सोमोऽनुष्टुभा बृहस्पतिर्बृहत्या मित्रावरुणौ पंक्त्येंद्रस्त्रिष्टुभा विश्वे देवा जगत्या तानहमनु राज्याय साम्राज्याय भौज्याय स्वाराज्याय वैराज्याय पारमेष्ठ्याय राज्याय महाराज्यायाऽऽधिपत्याय स्वावश्यायाऽऽतिष्ठ्यायाऽऽरोहामि (*agniṣṭvā gāyatryā sayukchandasā ' 'rohatu savitoṣṇihā somo 'nuṣṭubhā bṛhaspatirbṛhatyā mitrāvaruṇau paṅktyendrastriṣṭubhā viśve devā jagatyā tānahamanu rājyāya sāmrājyāya bhaujyāya svārājyāya vairājyāya pārameṣṭhyāya rājyāya mahārājyāyā ' 'dhipatyāya svāvaśyāyā ' 'tiṣṭhyāyā ' 'rohāmi*) May Agni, together with the gayatri metre, mount you; Savitr with the ushnih; Soma with the anushtubh; Brihaspati with the brihati; Mitra and Varuna with the pankti; Indra with the trishtubh; the All-gods with the jagati. After them I mount, for kingship, for supreme rule, for enjoyment, for self-rule, for sovereignty, for the highest station, for dominion, for great kingship, for overlordship, for independence, for long residence.
+
+<!-- P3301138 -->
+तं मंत्रं दर्शयति (*taṃ mantraṃ darśayati*) He shows that mantra.
+
+हे आसंदि त्वा त्वां गायत्र्यच्छंदसा सयुक्सहितोऽग्निरारोहतु (*he āsandi tvā tvāṃ gāyatryacchandasā sayuksahito 'gnirārohatu*) O seat, may Agni, together with the gayatri metre, mount you.
+
+उष्णिहा छंदसा सहितः सविताऽऽरोहतु (*uṣṇihā chandasā sahitaḥ savitā ' 'rohatu*) May Savitr, together with the ushnih metre, mount.
+
+एवं सोमबृहस्पतिमित्रावरुणेंद्रविश्वे (*evaṃ somabṛhaspatimitrāvaruṇendraviśve*) In the same way Soma, Brihaspati, Mitra and Varuna, Indra and the All-gods
+
+देवा अनुष्टुबादिच्छंदोभिः सहितास्त्वामारोहंतु (*devā anuṣṭubādicchandobhiḥ sahitāstvāmārohantu*) together with the anushtubh and the other metres, may mount you.
+
+तानग्न्यादीन् देवाननु पश्चादहमारोहामि (*tānagnyādīn devānanu paścādahamārohāmi*) After those gods, Agni and the rest, I mount.
+
+किमर्थं राज्यादिसिद्ध्यर्थम् (*kimarthaṃ rājyādisiddhyartham*) For what? For the accomplishment of kingship and the rest.
+
+राज्यं देशाधिपत्यम् (*rājyaṃ deśādhipatyam*) Rajya is lordship over a country.
+
+साम्राज्यं धर्मेण पालनम् (*sāmrājyaṃ dharmeṇa pālanam*) Samrajya is ruling in accordance with dharma.
+
+भौज्यं भोगसमृद्धिः (*bhaujyaṃ bhogasamṛddhiḥ*) Bhaujya is abundance of enjoyment.
+
+स्वाराज्यमपराधीनत्वम् (*svārājyamaparādhīnatvam*) Svarajya is not being subject to another.
+
+वैराज्यमितरेभ्यो भूपतिभ्यो वैशिष्ट्यं (*vairājyamitarebhyo bhūpatibhyo vaiśiṣṭyaṃ*) Vairajya is distinction from other kings.
+
+एतदुक्तमैहिकम् (*etaduktamaihikam*) This that has been said concerns this world.
+
+अथामुष्मिकमुच्यते (*athāmuṣmikamucyate*) Now what concerns the other world is stated.
+
+पारमेष्ठ्यं प्रजापतिलोकप्राप्तिः तत्र राज्यमैश्वर्यं (*pārameṣṭhyaṃ prajāpatilokaprāptiḥ tatra rājyamaiśvaryaṃ*) Paramesthya is the attainment of the world of Prajapati; there, rajya is sovereign power.
+
+माहाराज्यं तत्रत्येभ्य इतरेभ्य आधिक्यम् (*māhārājyaṃ tatratyebhya itarebhya ādhikyam*) Maharajya is superiority over the others who are there.
+
+आधिपत्यम् तानितरान्प्रति स्वामित्वम् (*ādhipatyam tānitarānprati svāmitvam*) Adhipatya is mastership over those others.
+
+स्वावश्यमुपारतंत्र्यम् (*svāvaśyamupāratantryam*) Svavasya is independence.
+
+आतिष्ठ्यत्वं चिरकालवासित्वम् (*ātiṣṭhyatvaṃ cirakālavāsitvam*) Atisthya is dwelling for a long time.
+
+<!-- P3301139 -->
+Then the king must say this mantra: O seat (throne), may Agni mount you with the gayatri mantra; may the god Savitr (the sun) mount you and sit with the ushnih metre; may the god Soma with the anushtubh metre, Brihaspati with the brihati metre, Mitra and Varuna with the pankti metre, Indra with the trishtubh metre, and the All-gods with the jagati metre, reciting mantras together with those metres, mount you and sit. After these gods, Agni and the rest, have sat, I shall mount you and sit. For what? For lordship of the kingdom. Rajya means lordship over a country; samrajya means ruling the kingdom according to dharma; bhaujya means abundance of enjoyment; svarajya means an independent country not subject to another; vairajya means being distinguished by special prosperity above other small countries. All these kinds of kingdom are the excellent kingdoms in the world of earth. Now the kingdoms of the other world: paramesthya is the attainment of the world of Prajapati. Here rajya means wealth. Maharajya means wealth greater than that of the others there in the other world. Adhipatya means one's own lordship or mastership over others; svavasya means being independent, not subject to others; atisthyatva means living for a long time. For the attainment of such wealth and station, "O seat, I mount you and sit": reciting this mantra, which has this meaning, the king must sit on the seat.
+
+<!-- P3301140 -->
+इत्येतामासंदीमारोहेद्दक्षिणेनाग्रे जानुनाथ सव्येन (*ityetāmāsandīmāroheddakṣiṇenāgre jānunātha savyena*) With this he should mount this seat, first with the right knee, then with the left.
+
+<!-- P3301141 -->
+अनेन मंत्रेणाभिमंत्रणादूर्ध्वमारोहणं विधत्ते (*anena mantreṇābhimantraṇādūrdhvamārohaṇaṃ vidhatte*) He prescribes the mounting, after the addressing, with this mantra.
+
+इतिशब्दः पूर्वोक्तमभिमंत्रणमंत्रं परामृशति (*itiśabdaḥ pūrvoktamabhimantraṇamantraṃ parāmṛśati*) The word "iti" refers back to the mantra of addressing stated before.
+
+तेनैव मंत्रेण तामासंदीमारोहेत् (*tenaiva mantreṇa tāmāsandīmārohet*) With that very mantra he should mount that seat.
+
+तत्रायं प्रकारः (*tatrāyaṃ prakāraḥ*) In this the manner is as follows.
+
+दक्षिणेन जानुना प्रथमं समारोहेत् (*dakṣiṇena jānunā prathamaṃ samārohet*) He should first mount with the right knee.
+
+ततः सव्येनारोहेत् (*tataḥ savyenārohet*) Then he should mount with the left.
+
+<!-- P3301142 -->
+Having sprinkled the seat with the mantra stated above, he must mount the seat and sit, uttering the same mantra. In mounting the seat he must first place the right leg on the seat and climb; afterwards he must place the left leg.
+
+<!-- P3301143 -->
+तत्तदिती (*tattaditī*) That, thus. **NOTE**
+
+<!-- P3301144 -->
+आरोहणं प्रशंसति (*ārohaṇaṃ praśaṃsati*) He praises the mounting.
+
+तदारोहणमित्येवं सर्वे जनाः पूजयंति (*tadārohaṇamityevaṃ sarve janāḥ pūjayanti*) Thus all people honour that mounting.
+
+पूजार्थेयं प्लुतिः (*pūjārtheyaṃ plutiḥ*) This prolongation of the vowel is for the sake of honour.
+
+<!-- P3301145 -->
+Seeing the king seated on the seat in this way, all the people show their respect by shouting victory and sounds of joy.
+
+<!-- P3301146 -->
+चतुरुत्तरैर्वै देवाश्छंदोभिः सयुग्भूत्वैतां त्रियुमारोहन्यस्यामेत एतर्हि प्रतिष्ठिता अग्निर्गायत्र्या सवितोष्णिहा सोमोऽनुष्टुभा बृहस्पतिर्बृहत्या मित्रावरुणौ पंक्त्येंद्रस्त्रिष्टुभा विश्वे देवा जगत्या (*caturuttarairvai devāśchandobhiḥ sayugbhūtvaitāṃ triyumārohanyasyāmeta etarhi pratiṣṭhitā agnirgāyatryā savitoṣṇihā somo 'nuṣṭubhā bṛhaspatirbṛhatyā mitrāvaruṇau paṅktyendrastriṣṭubhā viśve devā jagatyā*) The gods, becoming united with metres each four syllables longer than the last, mounted this glory (prosperity), on which these are even now established: Agni with the gayatri, Savitr with the ushnih, Soma with the anushtubh, Brihaspati with the brihati, Mitra and Varuna with the pankti, Indra with the trishtubh, the All-gods with the jagati.
+
+मंत्रतात्पर्यं दर्शयति (*mantratātparyaṃ darśayati*) He shows the purport of the mantra.
+
+चत्वार्यक्षराण्येकैकस्माच्छंदस उत्तराण्यधिकानि येषु गायत्र्यादिषु जगत्यंतेषु छंदःसु तानि चतुरुत्तराणि (*catvāryakṣarāṇyekaikasmācchandasa uttarāṇyadhikāni yeṣu gāyatryādiṣu jagatyanteṣu chandaḥsu tāni caturuttarāṇi*) Those metres, from the gayatri and so on up to the jagati, in each of which there are four syllables more than in the one before, are "chaturuttara".
+
+तादृशैश्छंदोभिः सयुग्भूत्वा साहित्यं प्राप्य देवा अग्न्यादय एतामासंदीं श्रियमैश्वर्यरूपामारोहेत् (*tādṛśaiśchandobhiḥ sayugbhūtvā sāhityaṃ prāpya devā agnyādaya etāmāsandīṃ śriyamaiśvaryarūpāmārohet*) Having become united with such metres, attaining companionship, the gods, Agni and the rest, mounted this seat, which is glory in the form of sovereign power.
+
+यस्मामासंद्यामेतेग्न्यादय इदानीमपि प्रतिष्ठिता वर्तंते (*yasmāmāsandyāmetegnyādaya idānīmapi pratiṣṭhitā vartante*) On which seat these, Agni and the rest, remain established even now.
+
+देवाश्छंदोभिः सयुग्भूत्वेत्ययमु (*devāśchandobhiḥ sayugbhūtvetyayamu*) The words "the gods, being united with the metres" this
+
+थोऽग्निर्गायत्र्येत्यादिना स्पष्टीकृतः (*tho 'gnirgāyatryetyādinā spaṣṭīkṛtaḥ*) is made clear by "Agnir gayatrya" and the rest. **NOTE**
+
+<!-- P3301147 -->
+Here he explains the purport of the mantras that the gods, Agni and the rest, recited at the time when they mounted and sat on the throne, as stated above. In the mantras recited by Agni and the other gods, each has four syllables more than the one before. These indicate increase of prosperity. As stated before, Agni recited a mantra of the gayatri metre, the god Savitr the ushnih metre, the god Soma the anushtubh metre, Brihaspati the brihati metre, Mitra and Varuna the pankti metre, Indra the trishtubh metre, and the All-gods the jagati metre, and so made this mounting of the throne. Hence all of them remain even now established in their several stations.
+
+<!-- P3301148 -->
+ते एते अभ्यसूच्येते अग्निर्गायत्र्यभवत्सयुग्वेति (*te ete abhyasūcyete agnirgāyatryabhavatsayugveti*) These two are pointed to: "Agni and the gayatri were companions".
+
+<!-- P3301149 -->
+उक्तमर्थं मंत्रसंवादेन द्रढयति (*uktamarthaṃ mantrasaṃvādena draḍhayati*) He confirms the meaning stated by agreement with a mantra.
+
+ते एते देवश्छंदसी परस्परसहिते कयाचिदृचाऽभ्यसूच्येते (*te ete devaśchandasī parasparasahite kayācidṛcā 'bhyasūcyete*) These two, the deity and the metre, together with each other, are pointed to by a certain rk.
+
+सेयमृगग्नेरित्यादिका येयं गायत्री सेयमग्नेः सयुग्वा सहवासिन्यभवदिति तस्या ऋचोऽर्थः (*seyamṛgagnerityādikā yeyaṃ gāyatrī seyamagneḥ sayugvā sahavāsinyabhavaditi tasyā ṛco 'rthaḥ*) That rk beginning "Agneh" means: this gayatri became Agni's companion, his constant associate.
+
+<!-- P3301150 -->
+The gods mentioned above and the rks of the metres recited by them are in harmony with one another and are always recited together. That is, Agni is always in the company of the gayatri metre; the gayatri is dear to him. When Agni is praised, if he is praised with mantras of the gayatri metre, he becomes well pleased. Likewise in the case of the other gods, their respective metres are dear to them.
+
+<!-- P3301151 -->
+कल्पते ह वा अस्मै योगक्षेमु उत्तरोत्तरिणीं ह श्रियमश्नुतेऽश्नुते ह प्रजानामैश्वर्यमाधिपत्यं य एवन्वेता अनु देवता एतामासंदीमारोहति क्षत्रियः सन् (*kalpate ha vā asmai yogakṣemu uttarottariṇīṃ ha śriyamaśnute 'śnute ha prajānāmaiśvaryamādhipatyaṃ ya evanvetā anu devatā etāmāsandīmārohati kṣatriyaḥ san*) For him, indeed, welfare and security are ordained; he obtains glory growing higher and higher; he obtains sovereignty and lordship over the people, he who, being a kshatriya, knowing thus, mounts this seat after those deities.
+
+**Progress note:** Done through PDF page 268
