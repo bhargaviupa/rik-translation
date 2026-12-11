@@ -14945,4 +14945,83 @@ He explains some prohibitions that apply to both pupil and teacher. A teacher wh
 <!-- P3304774 -->
 नावष्टब्धोः न प्रतिस्तब्धो नातिवीतो नांकं कृत्वोर्ध्व (*nāvaṣṭabdhoḥ na pratistabdho nātivīto nāṅkaṃ kṛtvordhva*) He should not study while leaning on something, nor stiff, nor wrapped up, nor having placed an object on his lap and raised it; **NOTE** न मांसं भुक्त्वा न लोहितं दृष्ट्वा न गतासुं नाव्रत्यमाक्रम्य नाक्त्वा नाभ्यज्य नोन्मर्दनं कारयित्वा न नापितेन कारयित्वा न स्नात्वा न वर्णके नानुलिप्य न स्रजमुपिनह्य न स्त्रियमु पगम्य नोल्लिख्य नावलिख्य (*na māṃsaṃ bhuktvā na lohitaṃ dṛṣṭvā na gatāsuṃ nāvratyamākramya nāktvā nābhyajya nonmardanaṃ kārayitvā na nāpitena kārayitvā na snātvā na varṇake nānulipya na srajamupinahya na striyamu pagamya nollikhya nāvalikhya*) not after eating meat, nor after seeing blood, nor in the presence of a dead body, nor after stepping on one who has not undertaken the vow, nor after applying collyrium, nor after anointing, nor after having a massage done, nor after having a barber work on him, nor after bathing, nor having applied a cosmetic, nor having put on a garland, nor after approaching a woman, nor after scratching, nor after tracing lines.
 
-**Progress note:** Done through PDF page 1050
+<!-- done W0179 (PDF pp. 1050-1053) -->
+<!-- P3304775 -->
+He again shows rules for the pupil. पुनरपि शिष्यनियमान्दर्शयति (*punarapi śiṣyaniyamāndarśayati*) He again shows the pupil's rules. पृष्ठभागे कुड्याद्याश्रयणमवष्टंभः (*pṛṣṭhabhāge kuḍyādyāśrayaṇamavaṣṭambhaḥ*) Leaning on a wall or the like at the back is avashtambha (leaning). पुरोभागे हस्तयोर्दंडाद्याधाराश्रयणं प्रतिस्तंभनं (*purobhāge hastayordaṇḍādyādhārāśrayaṇaṃ pratistambhanaṃ*) Resting the hands in front on a staff or similar support is pratistambhana (stiff propping). वस्त्रेण सर्वांगापि–धानमतिवीति (*vastreṇa sarvāṅgāpi–dhānamativīti*) Covering the whole body with a cloth is ativiti (being wrapped up). **NOTE** पद्मासनादिकमंककरणं (*padmāsanādikamaṅkakaraṇaṃ*) Taking the lotus posture and the like is placing an object on the lap. एतत्सर्वं परित्यज्य जानुद्वयु–मूर्ध्वं कृत्वा योगपट्टवस्त्राद्याश्रयरहितो ग्रंथमधीयीत (*etatsarvaṃ parityajya jānudvayu–mūrdhvaṃ kṛtvā yogapaṭṭavastrādyāśrayarahito granthamadhīyīta*) Giving up all this, with the two knees raised, and free of any support such as a yoga band or cloth, he should study the text. मांस–भोजनलोहितदर्शनमृतप्राणिदर्शनोच्छिष्टाद्याक्रमणनेत्रांजनदेहाभ्यंग–शरीरमर्दननखनिकृंतनाद्युष्णोदकस्नानचंदनकुंकुमाद्यनुलेवनपुष्पमाला–धारणस्त्रीसंगमलिप्यक्षराद्युल्लेखनावलेखनानि कृत्वा नाधीयीत (*māṃsa–bhojanalohitadarśanamṛtaprāṇidarśanocchiṣṭādyākramaṇanetrāñjanadehābhyaṅga–śarīramardananakhanikṛntanādyuṣṇodakasnānacandanakuṅkumādyanulevanapuṣpamālā–dhāraṇastrīsaṅgamalipyakṣarādyullekhanāvalekhanāni kṛtvā nādhīyīta*) He should not study after eating meat, seeing blood, seeing a dead creature, stepping on leavings of food and the like, applying collyrium to the eyes, anointing the body, massaging the body, cutting the nails, bathing in hot water, smearing sandalwood, saffron and the like, wearing a flower garland, intercourse with a woman, or after scratching and tracing written letters and the like.
+
+<!-- P3304776 -->
+He explains again some rules for the pupil. The pupil should not sit leaning against a wall or the like. In front, he should not rest on a staff, pillar or the like. He should not have the body fully covered with cloth and the like. He should not have taken the lotus posture and the like, and there should be no support of a yoga band or cloth. He should sit with the knees raised and study the text. He should not study while doing any of these: eating meat, looking at blood and the like, looking at a dead creature, stepping on leavings of food, stepping over, having collyrium applied to the eyes, oil bath, massaging the body, cutting the nails, hot-water bath, smearing sandal and the like, wearing flowers, intercourse with a woman, writing letters and the like. All these must be given up.
+
+<!-- P3304777 -->
+नेदमेकस्मिन्नहनि समापयेदिति ह स्माऽऽह जातूकर्ण्यः समापयेदिति गालव्रो यदन्यत्राक्तृचाशीतिभ्यः समापयेदेवेत्याग्निवेत्याग्निवेश्यायनोऽन्यमस्यस्मिन्देशे शमयमान (*nedamekasminnahani samāpayediti ha smā ' 'ha jātūkarṇyaḥ samāpayediti gālavro yadanyatrāktṛcāśītibhyaḥ samāpayedevetyāgnivetyāgniveśyāyano 'nyamasyasmindeśe śamayamāna*) One should not complete this in a single day, said Jatukarnya; Galava said one should complete it; Agnivesyayana said that apart from the hymns up to the triplets and the eighty-verse sets one should complete it, and in another place, bringing to rest, (the text breaks off here).
+
+<!-- P3304778 -->
+He shows a difference of opinion about the completion. समाप्तौ मतभेदं दर्शयति (*samāptau matabhedaṃ darśayati*) He shows the difference of view about completion. इदं महाव्रताध्ययनं यस्मिन्दिनेष्ठ क्रांतं तस्मिन्नेव समाप्तं न कुर्यादिति जातूकर्ण्यस्य मतं (*idaṃ mahāvratādhyayanaṃ yasmindineṣṭha krāntaṃ tasminneva samāptaṃ na kuryāditi jātūkarṇyasya mataṃ*) This study of the Mahavrata, on whatever day it has been begun, should not be completed on that same day: this is the view of Jatukarnya. गालवस्य तु कुर्यादिति मतं (*gālavasya tu kuryāditi mataṃ*) Galava's view is that one should do so. अग्निवेश्यायनस्य तु कियदेव समापयेदिति मतं (*agniveśyāyanasya tu kiyadeva samāpayediti mataṃ*) Agnivesyayana's view is that one should complete only a part. गायत्र्यादिभ्यस्तृ- चाशीतिभ्यः प्राचीनमाज्यप्रउगादिकं यदस्ति तदेवैकस्मिन्दिने समापयेत् (*gāyatryādibhyastṛ- cāśītibhyaḥ prācīnamājyapraugādikaṃ yadasti tadevaikasmindine samāpayet*) What lies before the Gayatri and other triplets and eighty-verse sets, namely the Ajya and Praüga and the like, that alone he should complete on one day. इतरभागं तु दिनांतरे समापयेत् (*itarabhāgaṃ tu dināntare samāpayet*) The remaining part he should complete on another day. यथैवोत्तरभागस्यान्यस्मिन्दिने समापनं तथैपान्यस्यमत्तरभागमन्यस्मिन्देशे शमयमानः समापयन्नवतिष्ठेत (*yathaivottarabhāgasyānyasmindine samāpanaṃ tathaipānyasyamattarabhāgamanyasmindeśe śamayamānaḥ samāpayannavatiṣṭheta*) Just as the later part is completed on another day, so, bringing the later part to rest in another place, he should remain completing it. इतिशब्दो मतद्वयसमाप्त्यर्थः (*itiśabdo matadvayasamāptyarthaḥ*) The word iti marks the end of the two views.
+
+<!-- P3304779 -->
+He explains the difference of opinion about completion. According to Jatukarnya, this study of the Mahavrata should not be completed on the day on which it was begun. According to Galava, it should be finished on that very day. According to Agnivesyayana, only a little part should be finished. The Ajya, Praüga and the like, which come before the Gayatri and other triplets and eighty-verse sets, are to be finished in one day, and the other parts on other days. As the later part is to be completed on the following day, that later part should be completed in another place. The word iti indicates the end of the two views.
+
+<!-- P3304780 -->
+यत्रेदमधीयीत न तत्रान्यदधीयीत यत्र त्वन्यद- धीयीत काममिदं तत्राधीयित (*yatredamadhīyīta na tatrānyadadhīyīta yatra tvanyada- dhīyīta kāmamidaṃ tatrādhīyita*) Where one has studied this, there one should not study anything else; but where one has studied something else, there one may study this as one wishes.
+
+<!-- P3304781 -->
+He again shows another special rule regarding place. देशविषये पुनरन्यं विशेषं दर्शयति (*deśaviṣaye punaranyaṃ viśeṣaṃ darśayati*) He shows another special rule concerning place. इदं महाव्रतप्रतिपादकं मंत्र जातं यस्मिन्देशेऽधीतं तस्मिन्देशे स्थित्वा ग्रंथांतराध्ययनं स कुर्यात् (*idaṃ mahāvratapratipādakaṃ mantra jātaṃ yasmindeśe 'dhītaṃ tasmindeśe sthitvā granthāntarādhyayanaṃ sa kuryāt*) In whatever place this group of mantras setting forth the Mahavrata has been studied, staying in that place he should study another text. य- स्मिंस्तु देशे ग्रंथांतरमधीतं तस्मिन्देशे स्वेच्छयेदमध्येतुं शक्यम् (*ya- smiṃstu deśe granthāntaramadhītaṃ tasmindeśe svecchayedamadhyetuṃ śakyam*) But in a place where another text has been studied, in that place it is permissible to study this at will.
+
+<!-- P3304782 -->
+He shows another special rule regarding place. In whatever place one has been and studied this Mahavrata, there one should not study other texts. In whatever place one has studied other texts, there one may study this at will.
+
+<!-- P3304783 -->
+नेदमनधीयन्त्स्नातको भवति यद्यप्यन्यद्बह्वधीया- न्नैवेदमनधीयन्त्स्नातको भवति (*nedamanadhīyantsnātako bhavati yadyapyanyadbahvadhīyā- nnaivedamanadhīyantsnātako bhavati*) One who has not studied this does not become a snataka (one who has bathed, completed study), even if he has studied much else; one who has not studied this does not become a snataka.
+
+<!-- P3304784 -->
+शाखांतरे वेदमधीत्य स्नायादिति स्नानाख्यं यत्कर्म विहितं तस्मा- त्प्रागेव महाव्रताध्ययसं विधत्ते (*śākhāntare vedamadhītya snāyāditi snānākhyaṃ yatkarma vihitaṃ tasmā- tprāgeva mahāvratādhyayasaṃ vidhatte*) In another branch, the rite called bathing is enjoined, with the words "having studied the Veda one should bathe"; before that very rite he prescribes the study of the Mahavrata. कृत्स्नमपि वेदमधीत्य स्नायादिति मुख्यः कल्पः (*kṛtsnamapi vedamadhītya snāyāditi mukhyaḥ kalpaḥ*) Having studied even the whole Veda one should bathe: this is the principal course. यदा तु वेदैकदेशमधीयीतेत्यनुकल्प आश्रीयेत तदानीं यद्यपि महाव्रतादन्यद्दर्शपूर्णमासादिकं बहुग्रंथजातमधीतं तथाऽपि महाव्रताध्य- यनमकृत्वा तत्स्नानं न कुर्यात् (*yadā tu vedaikadeśamadhīyītetyanukalpa āśrīyeta tadānīṃ yadyapi mahāvratādanyaddarśapūrṇamāsādikaṃ bahugranthajātamadhītaṃ tathā 'pi mahāvratādhya- yanamakṛtvā tatsnānaṃ na kuryāt*) But when the alternative course is resorted to, namely that one should study a part of the Veda, then even though one has studied many texts other than the Mahavrata, such as the new-moon and full-moon sacrifices, one should not take that bath without having studied the Mahavrata.
+
+<!-- P3304785 -->
+After the study of the whole Veda, the rite of bathing is spoken of in another branch. He enjoins that the study of the Mahavrata must be done before this bathing rite. The principal course is that the bathing rite comes after the study of the whole Veda. Even on the view that only a part of the Veda is studied, the bath should be taken only after the study of the Mahavrata.
+
+<!-- P3304786 -->
+नास्मादधीतात्प्रमाद्येद्यद्यप्यन्यस्मात्प्रमाद्येन्नैवास्मात्प्रमा द्येत् (*nāsmādadhītātpramādyedyadyapyanyasmātpramādyennaivāsmātpramā dyet*) One should not be careless about what has been studied of this; even if one is careless about anything else, one should never be careless about this.
+
+<!-- P3304787 -->
+अधीतस्य महाव्रतग्रंथस्य विस्मृतिं निषेधति (*adhītasya mahāvratagranthasya vismṛtiṃ niṣedhati*) He forbids forgetting the studied Mahavrata text. प्रज्ञामांद्यादिदोषेण यद्यप्यन्यस्माद्दर्शपूर्णमासादिग्रंथात्प्रमाद्येद्ग्रंथविस्मृतिं प्राप्नुयात्तथापि प्रयत्नेन पुनः पुनरावृत्यास्मान्महाव्रतग्रंथान्नैव प्रमाद्येत् (*prajñāmāndyādidoṣeṇa yadyapyanyasmāddarśapūrṇamāsādigranthātpramādyedgranthavismṛtiṃ prāpnuyāttathāpi prayatnena punaḥ punarāvṛtyāsmānmahāvratagranthānnaiva pramādyet*) Even if, through a fault such as dullness of intellect, one is careless about another text such as that of the new-moon and full-moon sacrifices and comes to forget it, nevertheless, by effort, repeating again and again, one should never be careless about this Mahavrata text.
+
+<!-- P3304788 -->
+He forbids forgetting the Mahavrata after it has been studied. Even if through dullness of intellect and the like one forgets another text such as that of the new-moon and full-moon sacrifices, this Mahavrata text alone must never be forgotten. One must keep repeating it again and again.
+
+<!-- P3304789 -->
+नो विवास्मात्प्रमाद्येत् (*no vivāsmātpramādyet*) One should not indeed be careless about this.
+
+<!-- P3304790 -->
+अत्र केचिदिदं वाक्यांतरमपि पठंति (*atra kecididaṃ vākyāntaramapi paṭhanti*) Here some also recite this further sentence. आदरातिशयार्थं तद्वाक्यं द्रष्टव्यं (*ādarātiśayārthaṃ tadvākyaṃ draṣṭavyaṃ*) That sentence is to be understood as meant to express extreme regard.
+
+<!-- P3304791 -->
+He shows some sentences on the matter stated above. This prohibiting sentence has been spoken to indicate extreme regard.
+
+<!-- P3304792 -->
+अस्माच्चेन्न प्रमाद्येदलमात्मन इति विद्यात् (*asmāccenna pramādyedalamātmana iti vidyāt*) If one is not careless about this, one should know that it is enough for oneself.
+
+<!-- P3304793 -->
+मंदप्रज्ञस्य वेदभागविस्मृतिदोषोऽस्येतद्विस्मृत्यभावेन परिह्रियत इति दर्शयति (*mandaprajñasya vedabhāgavismṛtidoṣo 'syetadvismṛtyabhāvena parihriyata iti darśayati*) He shows that the fault of forgetting parts of the Veda in one of slow wit is removed by the absence of forgetting of this. आत्मनः पुरुषार्थाय महाव्रतविस्मृत्यभाव एवालमिति निश्चिनुयात् (*ātmanaḥ puruṣārthāya mahāvratavismṛtyabhāva evālamiti niścinuyāt*) One should be sure that, for one's own human good, the mere absence of forgetting the Mahavrata is enough.
+
+<!-- P3304794 -->
+He shows that the fault arising for a dull-witted person from forgetting parts of the Veda is removed if he does not forget this Mahavrata. One should be sure that for the attainment of one's own human aim, not forgetting the Mahavrata alone is enough.
+
+<!-- P3304795 -->
+अलं सत्यं विद्यात् (*alaṃ satyaṃ vidyāt*) One should know that it is enough, it is true.
+
+<!-- P3304796 -->
+तत्रान्यद्वाक्यं केचित्प्रठंति (*tatrānyadvākyaṃ kecitpraṭhanti*) Here some recite another sentence. महःव्रतमेव पुरुषार्थायालमिति यदुक्तं तत्सत्यं प्रामाणिकं न तत्र शंकितव्यमिति निश्चिनुयात् (*mahaḥvratameva puruṣārthāyālamiti yaduktaṃ tatsatyaṃ prāmāṇikaṃ na tatra śaṅkitavyamiti niścinuyāt*) What has been said, that the Mahavrata alone is enough for the human aim, is true and authoritative; one should be sure that there is nothing to doubt in it.
+
+<!-- P3304797 -->
+Some speak a sentence on the matter stated above. It is true that this Mahavrata alone provides all human aims. The meaning is that there is no need to doubt this matter.
+
+<!-- P3304798 -->
+नेदंविदनिदंविदा समुद्दिशेन्न सहभुंजीत न सधमादी स्यात् (*nedaṃvidanidaṃvidā samuddiśenna sahabhuñjīta na sadhamādī syāt*) One who knows this should not recite together with one who does not know this, should not eat together with him, and should not be a companion in merriment with him.
+
+<!-- P3304799 -->
+इदमपि वाक्यांतरमादरार्थम् (*idamapi vākyāntaramādarārtham*) This also is another sentence, meant to express regard. अविस्मृतग्रंथस्य पुनरस्यं नियमं विधत्ते (*avismṛtagranthasya punarasyaṃ niyamaṃ vidhatte*) For one who has not forgotten the text he again prescribes a rule. इदं महाव्रतग्रंथजातं वेत्तीतीदंवित् (*idaṃ mahāvratagranthajātaṃ vettītīdaṃvit*) One who knows this group of Mahavrata texts is idamvit. तादृशः पुमाननिदंविदा कॆद्ग्रंथज्ञानरहितेन पुरुषेण सह न समुद्दिशेत् (*tādṛśaḥ pumānanidaṃvidā kèdgranthajñānarahitena puruṣeṇa saha na samuddiśet*) Such a man should not recite together with a person who is anidamvit, without knowledge of this text. तस्य पुरतो ग्रंथमेतं न पठेदित्यर्थः (*tasya purato granthametaṃ na paṭhedityarthaḥ*) The meaning is that he should not recite this text in front of him. तादृशेन महाव्रतानभिज्ञेन पुरुषेण सहैकस्यां पंक्तौ न भुंजीत सधमादी तेन सार्धं हर्षादि विनोदवानपि न स्यात् (*tādṛśena mahāvratānabhijñena puruṣeṇa sahaikasyāṃ paṅktau na bhuñjīta sadhamādī tena sārdhaṃ harṣādi vinodavānapi na syāt*) He should not eat in the same row with such a person ignorant of the Mahavrata, nor be a companion in merriment, enjoying delight and the like together with him.
+
+<!-- P3304800 -->
+He shows yet another rule for one who has not forgotten the text. One who knows the Mahavrata texts is idamvit. This man should not recite this text in front of one who does not know these texts, and should not sit with him in one row to eat. He should not even join him in merriment and the like.
+
+**Progress note:** Done through PDF page 1053
