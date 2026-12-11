@@ -9206,4 +9206,128 @@ He explains the meaning of the word arka in the third foot. Arva means the horse
 <!-- P3302889 -->
 दिवीव द्यामधि नः श्रोमतं धा इति यत्र हक्व च ब्रह्मण्या वागुद्यते तद्धास्य कीर्तिर्भवति यत्रैवं विद्यानेतया परिदधाति तस्मादेवं विद्वानेतय्यैव परिदध्यात् (*divīva dyāmadhi naḥ śromataṃ dhā iti yatra hakva ca brahmaṇyā vāgudyate taddhāsya kīrtirbhavati yatraivaṃ vidyānetayā paridadhāti tasmādevaṃ vidvānetayyaiva paridadhyāt*) "Divi iva dyam adhi nah sromatam dha": wherever and whenever sacred speech is uttered, there is fame for him; where one who knows thus concludes with this verse; therefore, knowing thus, he should conclude with this verse alone.
 
-**Progress note:** Done through PDF page 626
+<!-- done W0102 (PDF pp. 626-633) -->
+<!-- P3302890 -->
+चतुर्थपादयुक्तं प्रशंसति (*caturthapādayuktaṃ praśaṃsati*) He praises the verse together with its fourth foot. हे देव नोऽस्माकं श्रोमतं श्रवणीय- कीर्तिं दिवीव द्युलोके यथा संपादयति तथा द्यामधि द्युलोकस्योपरि सोमलोकादावपि धा निधेहि संपादयेत्यर्थः (*he deva no 'smākaṃ śromataṃ śravaṇīya- kīrtiṃ divīva dyuloke yathā sampādayati tathā dyāmadhi dyulokasyopari somalokādāvapi dhā nidhehi sampādayetyarthaḥ*) O god, as you bring about for us fame worthy of being heard in the heavenly world, so also above the heavenly world, in the world of Soma and the rest, bestow it, that is, bring it about. एतस्य पादस्य पाठेन यत्र क्वापि वेदशास्त्रविद्वहुले देशे ब्रह्मण्या वागुद्यते वेदनसंबंधि वाक्यं पठ्यते तत्रास्य यजमानस्य कीर्तिः प्रसवति (*etasya pādasya pāṭhena yatra kvāpi vedaśāstravidvahule deśe brahmaṇyā vāgudyate vedanasambandhi vākyaṃ paṭhyate tatrāsya yajamānasya kīrtiḥ prasavati*) By the recitation of this foot, in whatever place, abounding in scholars of the Veda and the sciences, sacred speech is uttered, that is, a sentence connected with the Veda is recited, there the fame of this sacrificer spreads. यत्र यस्मिन्महाव्रते य एवं विद्वा- न्कीर्तिहेतुमृचं विद्वानेतयर्चा परिधानं करोति तस्मिन्महाव्रते (*yatra yasminmahāvrate ya evaṃ vidvā- nkīrtihetumṛcaṃ vidvānetayarcā paridhānaṃ karoti tasminmahāvrate*) In that Mahavrata in which one who knows thus, knowing this verse that is the cause of fame, makes the conclusion with this verse, in that Mahavrata the fame of that sacrificer arises; this is to be connected with what precedes. यस्मादेवं तस्या ऋचो महिमा भूयांस्तस्मादेवं विद्वान्मंत्रमहिमानं जानन् (*yasmādevaṃ tasyā ṛco mahimā bhūyāṃstasmādevaṃ vidvānmantramahimānaṃ jānan*) Since the greatness of that verse is so great, therefore one who knows thus, knowing the greatness of the mantra, should conclude with this very verse. निष्केवल्यं समापयेत् (*niṣkevalyaṃ samāpayet*) He should bring the Nishkevalya to its end. **NOTE**
+
+<!-- P3302891 -->
+He explains the meaning of the fourth foot. O god, as you bring about for us fame that is pleasant to hear, as in the heavenly world, so also in the moon-world and the others above the heavenly world, cause it to be obtained. By the recitation of this foot, in whatever place there are learned men who know the Veda and the sciences, wherever speech connected with the Veda is recited **NOTE**, there the fame of this sacrificer increases. In whichever Mahavrata one who knows thus, knowing this verse that is the cause of fame, concludes with it, then the sacrificer becomes famous. Since this verse has such greatness, the Hotri, knowing it, should conclude the Nishkevalya shastra with this verse alone.
+
+<!-- P3302892 -->
+Separator line.
+
+<!-- P3302893 -->
+English Translation
+
+<!-- P3302894 -->
+Separator line.
+
+<!-- P3302895 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणारण्यककांडभाष्ये प्रथमारण्यके पंचमाध्याये द्वितीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye prathamāraṇyake pañcamādhyāye dvitīyaḥ khaṇḍaḥ*) Thus ends the second section in the fifth chapter of the first Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka portion, the Light on the Meaning of the Veda, composed by the illustrious Sayanacharya, of the school of Madhava.
+
+<!-- P3302896 -->
+समाप्तवु (*samāptavu*) Here ends the second section in the fifth chapter of the first Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka called the Light on the Meaning of the Veda, composed by Sayanacharya.
+
+<!-- P3302897 -->
+अथ प्रथमारण्यके पंचमाध्याये तृतीयः खंडः (*atha prathamāraṇyake pañcamādhyāye tṛtīyaḥ khaṇḍaḥ*) Now the third section in the fifth chapter of the first Aranyaka.
+
+<!-- P3302898 -->
+The third section in the fifth chapter of the first Aranyaka.
+
+<!-- P3302899 -->
+तत्सवितुर्वृणीमहेऽद्यानो देव सवितरिति वैश्वदेवस्य प्रति पदसुचरान्वैकाहिकौ रूपसमृद्धौ (*tatsaviturvṛṇīmahe 'dyāno deva savitariti vaiśvadevasya prati padasucarānvaikāhikau rūpasamṛddhau*) "Tat savitur vrnimahe" and "adya no deva savitar": these are the beginning verses and the following verses of the Vaishvadeva shastra; they belong to the one-day rites and are rich in form.
+
+<!-- P3302900 -->
+माध्यंदिनसवने शस्त (शंसित) व्यं निष्केवल्यं समापितं (*mādhyandinasavane śasta (śaṃsita) vyaṃ niṣkevalyaṃ samāpitaṃ*) The Nishkevalya to be recited at the midday pressing has been concluded. तृतीयसवने शस्तव्य (शंसित)स्य वैश्वदेवशस्त्रस्यर्गद्वयं विधत्ते (*tṛtīyasavane śastavya (śaṃsita)sya vaiśvadevaśastrasyargadvayaṃ vidhatte*) He prescribes two verses of the Vaishvadeva shastra to be recited at the third pressing. प्रतिपद्यते प्राप्यते शस्त्रं येन तृचेन सोऽयं प्रतिपत् (*pratipadyate prāpyate śastraṃ yena tṛcena so 'yaṃ pratipat*) That triplet by which the shastra is begun, that is, entered upon, is the Pratipad. स च तत्सवितुरित्यादिकस्तृचस्तं तृचमनुचरति तदनंतरं पद्य (तृ) त इत्यनुचरोऽद्या नो देव सवितरित्यादिकस्तृचस्तावेतौ (*sa ca tatsaviturityādikastṛcastaṃ tṛcamanucarati tadanantaraṃ padya (tṛ) ta ityanucaro 'dyā no deva savitarityādikastṛcastāvetau*) It is the triplet beginning "Tat savituh"; that which follows this triplet and is recited after it is the Anucara, the triplet beginning "Adya no deva savitah"; these two are the Pratipad and the Anucara of the Vaishvadeva shastra. वैश्वदेव- शस्त्रस्य प्रतिपदनुचरा (*vaiśvadeva- śastrasya pratipadanucarā*) The Pratipad and Anucara of the Vaishvadeva shastra. महाव्रतस्य प्रकृतिभूते विश्वजिदाख्य एहाहे तस्यापि मूलप्रकृतिभूतेऽग्निष्टोमाख्य एकाहे भवत इत्यैकाहिकावत (*mahāvratasya prakṛtibhūte viśvajidākhya ehāhe tasyāpi mūlaprakṛtibhūte 'gniṣṭomākhya ekāhe bhavata ityaikāhikāvata*) Since they occur in the one-day rite called Vishvajit, which is the model of the Mahavrata, and also in the one-day rite called Agnishtoma, which is the original model of that, they are of the one-day type. एव स्वरूपेण समृद्धौ तस्मात्तृचौ कर्तव्यौ (*eva svarūpeṇa samṛddhau tasmāttṛcau kartavyau*) For this very reason they are rich in form; therefore the two triplets are to be performed.
+
+<!-- P3302901 -->
+Having concluded the Nishkevalya shastra to be recited at the midday pressing, he explains the two verse-groups of the Vaishvadeva shastra to be recited at the third pressing (the evening offering). The first triplet, "Tat savitur vrnimahe", is called the Pratipad. That by which the shastra is entered upon is the Pratipad. The second triplet, "Adya no deva savitah", which is recited after following this triplet, is called the Anucara. Since these triplets, the Pratipad and the Anucara of the Vaishvadeva shastra, occur both in the one-day rite called Vishvajit, which is the model of the Mahavrata, and in the one-day rite of Agnishtoma, which is its original model, they obtain richness of form through the one-day character. Therefore they are fit to be recited.
+
+<!-- P3302902 -->
+बहु वा एतस्मिन्नहनि किंचॆ किंचॆ वारणं क्रियते शांत्या एव शांतिर्वै प्रतिष्ठैकाहः शांत्यामेव तत्प्रतिष्ठाया मंततः प्रतितिष्ठंति प्रतितिष्ठति य एवं वेद येषां चैवं विद्वानेतद्धोता शंसति (*bahu vā etasminnahani kiñcè kiñcè vāraṇaṃ kriyate śāntyā eva śāntirvai pratiṣṭhaikāhaḥ śāntyāmeva tatpratiṣṭhāyā mantataḥ pratitiṣṭhanti pratitiṣṭhati ya evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsati*) On this day much is done by way of warding off, for the sake of peace alone; peace is a firm foundation; the one-day rite is peace; in that peace, as a foundation, they then become established; he who knows thus becomes established, and also those for whom the Hotri, knowing thus, recites this.
+
+<!-- P3302903 -->
+आनिष्टशांतिहेतुत्वेन तृचद्वयं प्रशंसति (*āniṣṭaśāntihetutvena tṛcadvayaṃ praśaṃsati*) He praises the two triplets as the cause of the removal of evil. पूर्ववद्व्याख्येयम् (*pūrvavadvyākhyeyam*) It is to be explained as before. (Aitareya Aranyaka 1-1-3)
+
+<!-- P3302904 -->
+He explains the two triplets as being for the removal of evil. These have been explained before. (Aitareya Aranyaka 1-1-2)
+
+<!-- P3302905 -->
+तद्देवस्य सवितुर्वार्यं महदिति सावित्रमंतो वै महदंत एतदहरेतस्याह्नो रूपं (*taddevasya saviturvāryaṃ mahaditi sāvitramanto vai mahadanta etadaharetasyāhno rūpaṃ*) "Tad devasya savitur varyam mahat": the hymn addressed to Savitri; mahat is indeed the end; this day is the end; this is the form of this day.
+
+<!-- P3302906 -->
+प्रतिपदनुचरयोरूर्ध्वमेकं सूक्तं विधत्ते (*pratipadanucarayorūrdhvamekaṃ sūktaṃ vidhatte*) After the Pratipad and the Anucara he prescribes one hymn. तद्देवस्य (*taddevasya*) "Tad devasya" इत्यादिकं सप्तर्चं सवितृदेवताकं सूक्तम् (*ityādikaṃ saptarcaṃ savitṛdevatākaṃ sūktam*) is the hymn of seven verses, with Savitri as its deity. सवितुर्देवस्य संबंधि वार्यं सर्वैर्वर- णीयं तत्तेजो महत्प्रौढम् (*saviturdevasya sambandhi vāryaṃ sarvairvara- ṇīyaṃ tattejo mahatprauḍham*) That splendour belonging to the god Savitri, desirable, to be chosen by all, is great, mature. अस्मिन्पादे यस्महदित्युक्तं तदंतो वै प्रार्थनीयस्य सर्वस्याप्यवसानभूमिः (*asminpāde yasmahadityuktaṃ tadanto vai prārthanīyasya sarvasyāpyavasānabhūmiḥ*) What is said in this foot as "mahat" is indeed the end, the final ground of everything that is to be prayed for. न हि महत्त्वादूर्ध्वं किंचित्प्रार्थनीयु- मस्ति (*na hi mahattvādūrdhvaṃ kiñcitprārthanīyu- masti*) For beyond greatness there is nothing to be prayed for. एतन्महाव्रताख्यमप्यहः संवत्सरसत्रस्यांतोऽतोऽंतत्वसाम्यादिदं सूक्त- मेतस्याह्नः स्वरूपम् (*etanmahāvratākhyamapyahaḥ saṃvatsarasatrasyānto 'to 'ntatvasāmyādidaṃ sūkta- metasyāhnaḥ svarūpam*) This day called Mahavrata is the end of the year-long sacrificial session; hence, by the likeness in being an end, this hymn is the form of this day.
+
+<!-- P3302907 -->
+After the recitation of the Pratipad and Anucara triplets, he prescribes another hymn. The hymn "Tad devasya" has the Sun as its deity. It has seven verses. Of the god Savitri, that desirable splendour, fit to be prayed for by all, is great, very mature. The word mahat that is in the foot of this mantra is the end, that is, the termination of all desired objects. There is nothing more to be asked for beyond greatness. The day of this Mahavrata is also the end of the year-long session. By likeness in being an end, this hymn recited on this day is rich in form. **NOTE**
+
+<!-- P3302908 -->
+कतरा पूर्वा कतराऽपरायोरिति द्यावापृथिवीयं समू- नोदर्कं समूनोदर्कं वा एतदहरेतस्याह्नोरूपं (*katarā pūrvā katarā 'parāyoriti dyāvāpṛthivīyaṃ samū- nodarkaṃ samūnodarkaṃ vā etadaharetasyāhnorūpaṃ*) "Katara purva katara parayoh": the hymn to Heaven and Earth; it has the same result; this day has the same result; this is the form of this day.
+
+<!-- P3302909 -->
+He prescribes another hymn. The hymn beginning "Katara", with eleven verses, having Heaven and Earth as its deity, is to be recited. **NOTE** समान एक उदकोर् यस्य सूक्तस्य तत्समानोवर्कं (*samāna eka udakor yasya sūktasya tatsamānovarkaṃ*) That hymn whose consequence (udarka) is one and the same is "samanodarka". द्यावा रक्षतं पृथिवी नो अभ्वात् (*dyāvā rakṣataṃ pṛthivī no abhvāt*) "Dyava rakshatam prthivi no abhvat": इत्ययमेव चतुर्थपादः पतितोऽत एकविध (*ityayameva caturthapādaḥ patito 'ta ekavidha*) this very fourth foot occurs throughout, hence it is of one kind. एतन्महाव्रताख्य- महच्च समानोदर्कम् (*etanmahāvratākhya- mahacca samānodarkam*) This day called Mahavrata is also of the same result. अत्रोदर्क उत्तरकालभावि फलं तच्च सर्वेषां समानं सर्वेऽपि महाव्रतमनुष्ठाय ब्रह्म प्राप्नुवंति (*atrodarka uttarakālabhāvi phalaṃ tacca sarveṣāṃ samānaṃ sarve 'pi mahāvratamanuṣṭhāya brahma prāpnuvanti*) Here udarka is the fruit that comes at a later time, and that is the same for all: all, having performed the Mahavrata, attain Brahman. अत एव शौनकेन (*ata eva śaunakena*) For this very reason Shaunaka said ब्रह्म भवति (*brahma bhavati*) "he becomes Brahman" (Aitareya Aranyaka 5-6-3, section 3). एवं च सति समानोदर्कसाम्यादेतत् (*evaṃ ca sati samānodarkasāmyādetat*) And this being so, by the likeness of the same result, this hymn is the form of this day.
+
+<!-- P3302910 -->
+After this the hymn "Katara", with eleven verses, is to be recited. Its deities are Heaven and Earth. Here too samanodarka indicates richness of form. It means having the same udarka, that is, a fruit that arises at a later time. In many verses of this hymn the fourth foot "Dyava rakshatam prthivi no abhvat" is the same. The day of the Mahavrata is also samanodarka: the fruit arising later is the same for all. Having performed the Mahavrata they attain the realization of Brahman. Therefore Shaunaka says in the fifth Aranyaka "he becomes Brahman" (Aitareya Aranyaka 5-3-3). Being thus rich in form, it is fit to be recited in this one-day rite.
+
+<!-- P3302911 -->
+अनश्वो जातो अनभीशुरुक्थ्यः इत्यार्भवनम् (*anaśvo jāto anabhīśurukthyaḥ ityārbhavanam*) "Anasvo jato anabhisur ukthyah": this is the hymn of the Ribhus.
+
+<!-- P3302912 -->
+सूक्तांतरं विधत्ते (*sūktāntaraṃ vidhatte*) He prescribes another hymn. अनश्वः (*anaśvaḥ*) "Anasvah" इत्यादिकं नवर्चमृभुदेवताकं सूक्तं (*ityādikaṃ navarcamṛbhudevatākaṃ sūktaṃ*) is the hymn of nine verses with the Ribhus as deity. द्यावृभवः पृथिवीं यच्च पुष्यथेति (*dyāvṛbhavaḥ pṛthivīṃ yacca puṣyatheti*) "O Ribhus, you who nourish heaven and earth", तत्र स्वयमाभीत्वा (*tatra svayamābhītvā*) there, because of being itself तत्सूक्तं शंसेत् (*tatsūktaṃ śaṃset*) he should recite that hymn. **NOTE**
+
+<!-- P3302913 -->
+After this the hymn "Anasvah" with nine verses is to be recited. Since it has the Ribhus as its deity, it has acquired richness of form by its likeness to the Ribhu character.
+
+<!-- P3302914 -->
+रथस्त्रिचक्र इति पदे तत्रिवत्तदंतो वै त्रिवदंत एतदह रेतस्याह्नो रूपं (*rathastricakra iti pade tatrivattadanto vai trivadanta etadaha retasyāhno rūpaṃ*) In the word "rathas tricakrah" there is the word with "tri"; it is the end; the "tri" word is indeed the end; this day is the end; this is the form of this day.
+
+<!-- P3302915 -->
+तत्र प्रथमायामृचि द्वितीयपादे त्रिशब्दं प्रशंसति (*tatra prathamāyāmṛci dvitīyapāde triśabdaṃ praśaṃsati*) There, in the second foot of the first verse, he praises the word "tri". रथस्त्रिचक्रः परिवर्तते रजः (*rathastricakraḥ parivartate rajaḥ*) "The three-wheeled chariot revolves through the space": this is the second foot. द्वितीयपादस्तस्मिन्पादे यदेत्रिशब्दोऽपेतरथ विशेषणं त्रिचक्र इत्येतत्पदं विद्यते (*dvitīyapādastasminpāde yadetriśabdo 'petaratha viśeṣaṇaṃ tricakra ityetatpadaṃ vidyate*) In that foot there is the word "tricakra", which qualifies the chariot and contains the syllable "tri". त्रिशब्दोऽस्मिन्पदेऽस्तीति त्रिवत्पदं तच्चांतो वा अवसानभूमिरेव (*triśabdo 'sminpade 'stīti trivatpadaṃ taccānto vā avasānabhūmireva*) Since the word "tri" is in this word, it is a "trivat" word, and that is the end, the final ground. A chariot that cannot be managed with two wheels has a third wheel supplied, and the matter is managed by that much; with this in mind the "trivat" word is called the end. अंत एतदहरित्यादिकं पूर्ववत् (*anta etadaharityādikaṃ pūrvavat*) "The end, this day" and so on is as before (Aitareya Aranyaka, first Aranyaka, fifth chapter, section 2). **NOTE**
+
+<!-- P3302916 -->
+He explains the word "tri" in the second foot of the first verse of the Ribhu hymn. "Rathas tricakrah parivartate rajah" is the second foot. Here "tricakrah" is an epithet of the chariot. Since it contains the word "tri", it is a "trivat" word. It denotes the end, that is, termination. If a chariot is not managed with two wheels, in some places a third wheel is also needed. In the same way, here the "trivat" word, being expressive of the end, has acquired richness of form.
+
+<!-- P3302917 -->
+अस्य वामस्य पलितस्य होतुरिति वैश्वदेवं बहुरूपं वा एतदहरेतस्याह्नो रूपं (*asya vāmasya palitasya hoturiti vaiśvadevaṃ bahurūpaṃ vā etadaharetasyāhno rūpaṃ*) "Asya vamasya palitasya hotuh": the hymn to the All-gods; it has many forms; this day has many forms; this is the form of this day.
+
+<!-- P3302918 -->
+सूक्तंतरं विधत्ते (*sūktantaraṃ vidhatte*) He prescribes another hymn. अस्य वामस्य (*asya vāmasya*) "Asya vamasya" इत्यादिकं द्विपंचाशदृचं सूक्तं विश्वे (श्व) देवदेवताकं पठेत् (*ityādikaṃ dvipañcāśadṛcaṃ sūktaṃ viśve (śva) devadevatākaṃ paṭhet*) is the hymn of fifty-two verses, having the All-gods as its deity, which he should recite. तच्च बहुरूपं बह्वर्थप्रतिपादकत्वात् (*tacca bahurūpaṃ bahvarthapratipādakatvāt*) And it has many forms because it teaches many meanings.
+
+<!-- P3302919 -->
+तच्चानुक्रमणिकायां दर्शितम् (*taccānukramaṇikāyāṃ darśitam*) And that is shown in the Anukramanika: अस्य द्विपंचाशदल्पस्तवंत्वेतत्संशयोत्थापन· प्रश्नप्रतिवाक्यान्यत्र प्रायेण ज्ञानमोक्षाक्षरप्रशंसा चेति (*asya dvipañcāśadalpastavantvetatsaṃśayotthāpana· praśnaprativākyānyatra prāyeṇa jñānamokṣākṣarapraśaṃsā ceti*) the fifty-two verses of "Asya": a short praise, the raising of doubts, questions and answers, and for the most part knowledge, liberation and the praise of the syllable. वैदिकमंत्रादिदा लौकिकवृत्त्यादिना च त्रिनृतत्वादह्नोबहुरूपत्वमुतः साम्यादुभयोरानु रूप्यम् (*vaidikamantrādidā laukikavṛttyādinā ca trinṛtatvādahnobahurūpatvamutaḥ sāmyādubhayorānu rūpyam*) By Vedic mantras and the like, and by worldly conduct and the like, the day has many forms; by the likeness, the two correspond. **NOTE**
+
+<!-- P3302920 -->
+He explains the other hymn. The hymn "Asya vamasya", of fifty-two verses, with the All-gods as deity, is to be recited. Since it teaches many meanings, it has many forms. The Anukramanika also explains that it teaches many meanings: a short praise, the raising of doubts, questions and answers, knowledge, liberation and so on. Since it is explained both by Vedic mantras and the like and by worldly usage and the like, the one-day rite also has many forms, and the likeness is the same for both.
+
+<!-- P3302921 -->
+गौरीर्मिमायु सलिलानि तक्षतीत्येतदंतं (*gaurīrmimāyu salilāni takṣatītyetadantaṃ*) "Gaur imaya salilani taksati": up to this is the part to be recited.
+
+<!-- P3302922 -->
+यथोक्तस्य कृत्स्नस्य सूक्तस्य वारयितुं विशिनष्टि (*yathoktasya kṛtsnasya sūktasya vārayituṃ viśinaṣṭi*) To prevent the recitation of the whole of the hymn as stated, he specifies. ऋचां चत्वारिंशति (त) मतिक्रम्यानंतरभाविनी (*ṛcāṃ catvāriṃśati (ta) matikramyānantarabhāvinī*) Passing over forty of the verses, the verse coming next, गौरीः (*gaurīḥ*) "Gauri" इत्यादिका तदंतमेव सूक्तभागं पठेन्न तूपरितनम् (*ityādikā tadantameva sūktabhāgaṃ paṭhenna tūparitanam*) and so on: he should recite that part of the hymn up to the end, and not what lies above it. अत एव शौनकः (*ata eva śaunakaḥ*) For this very reason Shaunaka एकचत्वारिंशतम् (*ekacatvāriṃśatam*) says "the forty-first" (Aitareya Aranyaka 5-3-30-2).
+
+<!-- P3302923 -->
+He shows a special rule to remove the occasion for reciting the whole hymn. Of the fifty-two verses of this hymn, leaving out the first forty verses, only the following twelve verses beginning "Gaurir mimaya" are to be recited. Shaunaka explains these as "ekacatvarimsatam" (Aitareya Aranyaka 5-3-2).
+
+<!-- P3302924 -->
+आनो भद्राः क्रतवो यंतु विश्वत इति वैश्वदेवं निविद्धा नमैकाहिकं रूपसमृद्धं (*āno bhadrāḥ kratavo yantu viśvata iti vaiśvadevaṃ nividdhā namaikāhikaṃ rūpasamṛddhaṃ*) "A no bhadrah kratavo yantu visvatah": the hymn to the All-gods; with the inserted formula; belonging to the one-day rite; rich in form.
+
+<!-- P3302925 -->
+सूक्तांतरं विधत्ते (*sūktāntaraṃ vidhatte*) He prescribes another hymn. आ नः (*ā naḥ*) "A nah" इत्यादिकं दशर्चं विश्वे (श्व) देवदेव– ताकं सूक्तं पठेत् (*ityādikaṃ daśarcaṃ viśve (śva) devadeva– tākaṃ sūktaṃ paṭhet*) is the hymn of ten verses having the All-gods as its deity, which he should recite. अस्मिन्सूक्ते नवर्चः शस्त्वा दशमीमुपशेष्य तन्मध्ये विश्वे देवाः सोमस्य मत्सन्नित्यादीनि निवित्पदानि धीयंते प्रक्षिप्यंते (*asminsūkte navarcaḥ śastvā daśamīmupaśeṣya tanmadhye viśve devāḥ somasya matsannityādīni nivitpadāni dhīyante prakṣipyante*) In this hymn, having recited nine verses and leaving the tenth, in the middle of it the Nivid words beginning "Visve devah somasya matsan" are placed, that is, inserted. तस्मादेतन्निविद्धा– नं (*tasmādetannividdhā– naṃ*) Hence this is the Nividdhana. तच्च मूलप्रकृतावग्निष्टोमे एकाहे समुत्पन्नत्वादैकाहिकं सूक्तं पठेत् (*tacca mūlaprakṛtāvagniṣṭome ekāhe samutpannatvādaikāhikaṃ sūktaṃ paṭhet*) Since it arises in the original model, the one-day Agnishtoma, he should recite the hymn as belonging to the one-day rite. अत एव रूपसमृद्धम् (*ata eva rūpasamṛddham*) For this very reason it is rich in form.
+
+<!-- P3302926 -->
+After reciting the hymn to the All-gods, he explains the next hymn. Another hymn of ten verses, "A nah", having the All-gods as deity, is to be recited. In this hymn, after nine verses have been recited, when the tenth verse is to be recited, the Nivid words "Visve devah somasya matsan" and so on are first inserted in the middle and recited. This is called Nividdhana. Since this too occurs in the one-day rite of Agnishtoma, the original model, this hymn is rich in form through its likeness to the one-day rite. **NOTE**
+
+<!-- P3302927 -->
+बहु वा एतस्मिन्नहनि किंच किंच वारणं क्रियते शांत्या एव शांतिर्वै प्रतिष्ठैकाहः शांत्यामेव तत्प्रतिष्ठा– यामुं ततः प्रतितिष्ठंति प्रतितिष्ठति य एवं वेद येषां चैवं विद्वानेतद्धोता शंसदि (*bahu vā etasminnahani kiñca kiñca vāraṇaṃ kriyate śāntyā eva śāntirvai pratiṣṭhaikāhaḥ śāntyāmeva tatpratiṣṭhā– yāmuṃ tataḥ pratitiṣṭhanti pratitiṣṭhati ya evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsadi*) On this day much is done by way of warding off, for the sake of peace alone; peace is a firm foundation; the one-day rite is peace; in that peace, as a foundation, they then become established; he who knows thus becomes established, and also those for whom the Hotri, knowing thus, recites this.
+
+<!-- P3302928 -->
+अरिष्टशांतिहेतुत्वेन सूक्तं प्रशंसति (*ariṣṭaśāntihetutvena sūktaṃ praśaṃsati*) He praises the hymn as the cause of the removal of evil. पूर्ववद्व्याख्येयम् (*pūrvavadvyākhyeyam*) It is to be explained as before. (Aitareya Aranyaka 1-1-1-3)
+
+<!-- P3302929 -->
+व्याख्यातवागिदॆ (*vyākhyātavāgidè*) He explains the hymn to be recited for the removal of evil. This has been explained before. (Aitareya Aranyaka 1-1-3)
+
+<!-- P3302930 -->
+वैश्वानराय धिषणामृतावृध इत्याग्निमारुतस्य प्रतिपदं– तो वै धिषणांत एतदहरेतस्याह्नो रूपं (*vaiśvānarāya dhiṣaṇāmṛtāvṛdha ityāgnimārutasya pratipadaṃ– to vai dhiṣaṇānta etadaharetasyāhno rūpaṃ*) "Vaisvanaraya dhisanam rtavrdha": the Pratipad of the Agnimaruta shastra; "dhisana" is indeed the end; this day is the end; this is the form of this day.
+
+**Progress note:** Done through PDF page 633
