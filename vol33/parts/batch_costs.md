@@ -1,3 +1,4 @@
 batch 1 (windows 1-5): 221431 tokens
 batch 2 (windows 6-10): see task usage
 batch 3 (windows 11-15)
+batch 4 (windows 16-20)
