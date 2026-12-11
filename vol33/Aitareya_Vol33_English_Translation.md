@@ -14418,4 +14418,104 @@ He speaks of the second verse. स इंद्रो वृत्रहत्�
 <!-- P3304602 -->
 अभिभूतवान् । (*abhibhūtavān |*) He overcame them. स एष इंद्र ऋभुर्देवतात्मा सन्निगायो विशेषेणास्माभिरव- गाढुं सेवितुं शक्यः । (*sa eṣa indra ṛbhurdevatātmā sannigāyo viśeṣeṇāsmābhirava- gāḍhuṃ sevituṃ śakyaḥ |*) This Indra, the skilful, being of the nature of a deity, can be resorted to and served by us in a special way. नोऽस्माकं नेतारं स्वर्गे गमयितारमिंद्रं मह- यामो वयं पूजयामः ॥ (*no 'smākaṃ netāraṃ svarge gamayitāramindraṃ maha- yāmo vayaṃ pūjayāmaḥ ‖*) Indra, our leader, who makes us go to heaven, we honour, we worship.
 
-**Progress note:** Done through PDF page 1009
+<!-- done W0170 (PDF pp. 1009-1014) -->
+<!-- P3304603 -->
+He explains the second verse. Sah: that Indra; vritrahatyeshu: in the battles that destroy the asura Vritra; shatrun: all your enemies connected with Vritra; sasahatuh: you have destroyed. Esha: you, Rabhuh, in the form of a deity, vigahah: are especially able to be served by us. Nah: us; netaram: who leads to heaven; indram: Indra; mahayamah: we worship.
+
+<!-- P3304604 -->
+इनो वसुः समजः पर्वतेष्ठाः प्रति वामृजीषी । इंद्रः शश्वद्भिर्जोहूत्र एव्यैः ॥ (*ino vasuḥ samajaḥ parvateṣṭhāḥ prati vāmṛjīṣī | indraḥ śaśvadbhirjohūtra evyaiḥ ‖*) "The lord, the possessor of wealth, of fair going, abiding on the mountain, receiving the pressed soma from you two; Indra, with his ever-coming (approaches), the great invoker."
+
+<!-- P3304605 -->
+He speaks of the third verse. इंद्रो देवः शश्वद्भिर्निरंतरवर्तिभिरेव्यैरस्मद्यज्ञं प्रत्यागमनैर्जोहूत्रोऽतिशयेन होमनिष्पादकः । (*indro devaḥ śaśvadbhirnirantaravartibhirevyairasmadyajñaṃ pratyāgamanairjohūtro 'tiśayena homaniṣpādakaḥ |*) The god Indra, by his unceasing comings towards our sacrifice, is the one who exceedingly brings the offering to completion. कीदृश इंद्रः । (*kīdṛśa indraḥ |*) What kind of Indra? इनः सर्वेषामीश्वरो वसुर्धनवान्ससंजः समीचीनगतियुक्तः (*inaḥ sarveṣāmīśvaro vasurdhanavānsasañjaḥ samīcīnagatiyuktaḥ*) He is ina, the lord of all; vasu, the possessor of wealth; samajah, endowed with a fine gait; parvateshtha, standing like a mountain on the cloud Airavata. Vam pratyrijishi: O you two, the sacrificing couple, भवदीयं सोमं स्वी करोत्वित्यर्थः ॥ (*bhavadīyaṃ somaṃ svī karotvityarthaḥ ‖*) the meaning is: may he accept your soma.
+
+<!-- P3304606 -->
+He explains the third verse (पर्व तेष्ठा । (*parva teṣṭhā |*)). The god Indra, shashvadbhih: by unceasing, evyaih: comings to our sacrifice, johutrah: is the one who exceedingly completes our offering with all its parts. He now shows Indra's epithets. Inah: lord of all; vasuh: possessor of wealth; samajah: of beautiful gait; parvateshtha: like a mountain, or sitting on Airavata or on a cloud. May that Indra accept the soma juice given by you, the sacrificing couple.
+
+<!-- P3304607 -->
+सूददोहाः ॥ (*sūdadohāḥ ‖*) "Sudadohas."
+
+<!-- P3304608 -->
+Having recited these three verses, he shows the verse to be recited at the end.
+
+<!-- P3304609 -->
+After the three verses mentioned before are recited, he shows the verse to be recited at the end. The meaning is that the verse named Sudadohas is to be recited at the end.
+
+<!-- P3304610 -->
+इत्येतत्रयं ग्रीवाः शिरो विजवः सर्वमर्धर्च्यम् ॥ (*ityetatrayaṃ grīvāḥ śiro vijavaḥ sarvamardharcyam ‖*) "These three, neck, head, vijava, are all to be recited by half-verses."
+
+<!-- P3304611 -->
+शंसनप्रकारे विशेषं दर्शयति— (*śaṃsanaprakāre viśeṣaṃ darśayati—*) He shows a special point in the manner of recitation. The neck part of the shastra beginning "Yasyedam", the head part beginning "Indram id gathinah", and the vijava part beginning "Sutas te soma" इत्येतद्भागत्रयं सर्वमर्धर्च्य (*ityetadbhāgatrayaṃ sarvamardharcya*) these three parts are all to be recited by half-verses. त्रिविधं हि शंसनम् । (*trividhaṃ hi śaṃsanam |*) For recitation is of three kinds. पादेऽवसायार्धर्चे प्रणव इत्येकम् । (*pāde 'vasāyārdharce praṇava ityekam |*) One: having stopped at a quarter, the pranava (om) at the half-verse. अर्धर्चेऽवसायु कृत्स्नयामृचि प्रणव इति द्वितीयम् । (*ardharce 'vasāyu kṛtsnayāmṛci praṇava iti dvitīyam |*) The second: having stopped at the half-verse, the pranava at the whole verse. विनैवावसानमृगंते प्रणव इति तृतीयम् । (*vinaivāvasānamṛgante praṇava iti tṛtīyam |*) The third: without stopping, the pranava at the end of the verse. एवं सत्युक्तेषु शस्त्रभागेष्वर्धर्जेऽवसानमित्ययमेव पक्षोऽ- नुष्ठेयः ॥ (*evaṃ satyukteṣu śastrabhāgeṣvardharje 'vasānamityayameva pakṣo '- nuṣṭheyaḥ ‖*) This being so, in the parts of the shastra stated, this alone, stopping at the half-verse, is the view to be followed.
+
+<!-- P3304612 -->
+He shows a special point in the manner of reciting. The neck part of the shastra beginning "Yasyedam", the head part beginning "Indramidgathina", and the vijava part beginning "Sutaste soma", these three parts of the shastra are to be recited beginning with the half-verse. Here too there are three ways. One view: after reciting a quarter, the pranava at the half-verse. The second view: after reciting the half-verse, the pranava at the whole verse. The view of the third: without a stop, the pranava at the end of the verse. The third view alone is suitable to be followed here.
+
+<!-- P3304613 -->
+Thus ends the first section in the second chapter of the fifth Aranyaka, in the Bhashya on the Aitareya Brahmana and Aranyaka, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3304614 -->
+Here the first section in the second chapter of the fifth Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka called the Vedarthaprakasha, composed by Sayanacharya, is समाप्तवु ॥ (*samāptavu ‖*) completed.
+
+<!-- P3304615 -->
+Division.
+
+<!-- P3304616 -->
+Now the second section in the second chapter of the fifth Aranyaka.
+
+<!-- P3304617 -->
+The second section in the second chapter of the fifth Aranyaka.
+
+<!-- P3304618 -->
+Division.
+
+<!-- P3304619 -->
+राथंतरो दक्षिणः पक्षः ॥ (*rāthantaro dakṣiṇaḥ pakṣaḥ ‖*) "The right wing is of the Rathantara."
+
+<!-- P3304620 -->
+भागांतरं दर्शयति — (*bhāgāntaraṃ darśayati —*) He shows another part. This right wing part of the shastra is connected with the Rathantara saman. तमेव रथंतरसंबंधं विस्पष्टयति ॥ (*tameva rathantarasambandhaṃ vispaṣṭayati ‖*) He makes that very connection with the Rathantara clear.
+
+<!-- P3304621 -->
+He shows another part of the shastra. The right wing part of the shastra is connected with the Rathantara saman.
+
+<!-- P3304622 -->
+अभि त्वा शूर नोनुमोऽभित्वा पूर्वपीतयु इति रथं- तरस्य स्तोत्रीयानुरूपौ प्रगाथौ चतस्रः सतीः षड्- बृहतीः करोति ॥ (*abhi tvā śūra nonumo 'bhitvā pūrvapītayu iti rathaṃ- tarasya stotrīyānurūpau pragāthau catasraḥ satīḥ ṣaḍ- bṛhatīḥ karoti ‖*) "Abhi tva shura nonumah", "abhi tva purvapitaye": these are the two pragathas, the stotriya and the anurupa of the Rathantara; being four verses, he makes them six Brihatis.
+
+<!-- P3304623 -->
+ऋग्द्वयात्मकः प्रगाथः (*ṛgdvayātmakaḥ pragāthaḥ*) A pragatha consists of two verses, because Ashvalayana has said "pragathas are of two verses". अभि त्वा शूर (*abhi tvā śūra*) This pragatha "Abhi tva shura" (Rigveda Samhita 7-32-22) is the stotriya of the Rathantara saman, connected with the stotra. स्तोत्रादौ ह्येष गीयते । (*stotrādau hyeṣa gīyate |*) For it is sung at the beginning of the stotra. The pragatha "Abhi tva purva" (Rigveda Samhita 8-3-7) is the anurupa of that saman, since it is sung immediately after the stotriya. Taking those two pragathas together, though at the time of study they are four verses, at the time of application he should make six Brihatis. कथं तत्करणमिति तदुच्यते । (*kathaṃ tatkaraṇamiti taducyate |*) How this is done is now told. The verse "Abhi tva shura" is by itself handed down in the Veda as a Brihati. Then, for the second Brihati, having recited twice again its fourth quarter beginning "Ishanam indra", he should recite the first half of the verse "Na tvavan" (Rigveda Samhita 7-32-32) **NOTE**, which is the second verse. सेयं द्वितीया बृहती । (*seyaṃ dvitīyā bṛhatī |*) That is the second Brihati. Then, for the third Brihati, having recited twice again the fourth quarter that has the course of the second Brihati, beginning "Na jatah" (Rigveda Samhita 7-32-24), he should recite the latter half of the second verse handed down, beginning "Ashvayantah" (Rigveda Samhita 7-32-24); सेयं तृतीया बृहती । (*seyaṃ tṛtīyā bṛhatī |*) that is the third Brihati. By this same method he should produce three Brihatis also in the second pragatha, repeating twice the fourth and sixth quarters. Here, taking out the quarter "ashvayantah", he should insert in its place the quarter "Svadoh svadiyah" (Rigveda Samhita 10-120-3). एतज्ञ पूर्वाध्यायेऽभिहितम् ॥ (*etajña pūrvādhyāye 'bhihitam ‖*) This was stated in the previous chapter.
+
+<!-- P3304624 -->
+He explains the connection with the Rathantara. Since Ashvalayana has said "Dvricah pragathah", two verses are called a pragatha. The pragatha "Abhi tva shura" (Rigveda Samhita 7-32-22) is connected with the stotra of the Rathantara saman. It is sung at the beginning of the stotra. The pragatha "Abhi tva purva" (Rigveda Samhita 8-3-7) is its anurupa, connected with the stotra, that is, it is sung afterwards. If these two pragathas are put together, though they are four verses at the time of study, at the time of application they are to be made into six Brihatis. The verse "Abhi tva shura" is itself handed down in the Brihati metre. For the making of the second Brihati, its fourth quarter, "Ishanam indra" and so on, is recited twice again, and the first half of the verse "Na tvavan" (Rigveda Samhita 7-32-23) is recited. Then it becomes the second Brihati. For the third Brihati, the fourth quarter of the second Brihati, "Na jatah" (Rigveda Samhita 7-32-24), is recited twice again, and then the latter half of the second verse stated, "Ashvayantah" (Rigveda Samhita 7-32-74) and so on, is recited. Then it becomes the third Brihati. In the same way, in the second pragatha too, the fourth and the sixth quarters are recited twice again, and three Brihatis are made. There the quarter "Ashvayantah" is taken out and in its place the quarter "Svadoh svadiyah" (Rigveda Samhita 10-120-3) is recited. Only this exchange of recital is stated.
+
+<!-- P3304625 -->
+इंद्रस्य नु वीर्याणि प्रवोचं त्वे ह यत्पितरश्चिन्न इंद्रेति पंचदश युस्तिग्मशृंग वृषभो न भीमु उग्रो जज्ञे वीर्याय स्वधावानुदु ब्रह्माण्यैरत श्रवस्याऽऽ- ते मह इंद्रोत्युग्रेति पंच सूक्तान्या न इंद्रो दूरादा न आसादिति संपात इत्था हि सोमु इन्मद इति पंक्तिः सूददोहाः ॥ (*indrasya nu vīryāṇi pravocaṃ tve ha yatpitaraścinna indreti pañcadaśa yustigmaśṛṅga vṛṣabho na bhīmu ugro jajñe vīryāya svadhāvānudu brahmāṇyairata śravasyā ' '- te maha indrotyugreti pañca sūktānyā na indro dūrādā na āsāditi sampāta itthā hi somu inmada iti paṅktiḥ sūdadohāḥ ‖*) This is the list of hymns to be recited after the Brihatis: "Indrasya nu viryani pravocham" (fifteen verses); "Tve ha yat pitarah"; "Chinna indra"; "Yas tigmashringa vrishabho na bhima"; "Ugro jajne viryaya svadhavan"; "Ud u brahmani airata shravasya"; the five hymns beginning "A te maha indra uty ugra"; "A na indro durad na asat", the Sampata; "Ittha hi soma in madah", a verse in the pankti metre; Sudadohas.
+
+<!-- P3304626 -->
+उक्तक्रमेण बृहतीः पठित्वा पश्चात्पठनीयासि सूक्तानि दर्शयति— (*uktakrameṇa bṛhatīḥ paṭhitvā paścātpaṭhanīyāsi sūktāni darśayati—*) Having recited the Brihatis in the order stated, he shows the hymns to be recited afterwards. The hymn "Indrasya nu viryani" has fifteen verses. **NOTE** इति सूक्तं दशर्चम् । (*iti sūktaṃ daśarcam |*) The hymn "Ugro jajne" has ten verses. इति सूक्तं षडृचम् । (*iti sūktaṃ ṣaḍṛcam |*) The hymn "Umu brahmani" has six verses. The five hymns beginning "A te mahah". Of them, the first, "Atre mahah", is a hymn of six verses. "Na somah" (Rigveda Samhita 7-26-1) is the second, of five verses. "Indram naro nemadhita" (Rigveda Samhita 6-27-1) is the third, of five verses. "Brahmana indra" (Rigveda Samhita 7-28-1) is the fourth, of five verses. "Ayam somah" (Rigveda Samhita 6-29-1) is the fifth, of five verses. इत्येतत्सूक्त मेकादशर्चम् । (*ityetatsūkta mekādaśarcam |*) The hymn "A na indrah" has eleven verses. तदेतत्संपातसूक्तमिति साम्ना व्यवह्रियते । (*tadetatsampātasūktamiti sāmnā vyavahriyate |*) This is called the Sampata hymn in the saman usage. "Ittha hi somah" is one verse in the pankti metre. एतावत्पठित्वा सूददोहाः पठनीया ॥ (*etāvatpaṭhitvā sūdadohāḥ paṭhanīyā ‖*) Having recited so much, Sudadohas is to be recited.
+
+<!-- P3304627 -->
+After the recital of the Brihatis in the manner stated, he shows the hymns to be recited next. The hymn "Indrasya nu viryani" (Rigveda Samhita 1-32-1) consists of fifteen verses. From the hymn "Tve ha yat pitarah" (Rigveda Samhita 7-18-1), which has twenty-five verses, the first fifteen verses are to be recited. "Yas tigmashringa" (Rigveda Samhita 7-19-1) is a hymn of eleven verses. "Ugro jajne" (Rigveda Samhita 7-20-1) is a hymn of ten verses. "Udu brahmani" (Rigveda Samhita 7-24-1) is a hymn of six verses. "A te mahah" (Rigveda Samhita 7-21-1) and so on are five hymns. Of these, the first hymn consists of six verses. "Na somah" (Rigveda Samhita 7-26-1), the second hymn, has five verses. In the third hymn, "Indram naro nemadhita" (Rigveda Samhita 7-27-1), there are five verses. In the fourth hymn, "Brahmana indrah" (Rigveda Samhita 7-28-1), there are five verses. Then comes the hymn "A na indrah" (Rigveda Samhita 4-20-1) of eleven verses. It is called the Sampata hymn. "Ittha hi somah" (Rigveda Samhita 1-80-1) is a single verse in the pankti metre. After all these verses have been recited, Sudadohas is to be recited.
+
+<!-- P3304628 -->
+बार्हत उत्तरः ॥ (*bārhata uttaraḥ ‖*) "The left wing is of the Brihat."
+
+<!-- P3304629 -->
+भागांतरं दर्शयति— (*bhāgāntaraṃ darśayati—*) He shows another part. The wing part that follows the stotra of the shastra is connected with the Brihat saman; he makes that very connection clear.
+
+<!-- P3304630 -->
+He shows the other part. The left wing part of the shastra is connected with the Brihat saman.
+
+<!-- P3304631 -->
+त्वामिद्धि हवामहे त्वं ह्येहि चेरॆव इति बृहतः स्तोत्री- यूनुरूपौ प्रगाथौ चतस्रः सतीः षड्बृहतीः करोति (*tvāmiddhi havāmahe tvaṃ hyehi cerèva iti bṛhataḥ stotrī- yūnurūpau pragāthau catasraḥ satīḥ ṣaḍbṛhatīḥ karoti*) "Tvam id dhi havamahe", "tvam hy ehi cheraveh": these are the stotriya and anurupa pragathas of the Brihat; being four verses, he makes them six Brihatis.
+
+<!-- P3304632 -->
+पूर्ववद्व्याख्येयम् ॥ (*pūrvavadvyākhyeyam ‖*) It is to be explained as before.
+
+<!-- P3304633 -->
+He explains the connection with the Brihat saman. The meaning is to be understood as before.
+
+<!-- P3304634 -->
+तमु ष्टुहि यो अभि भूत्योजाः सुत इत्त्वं निमिश्ल इंद्र सोमु इति त्रीण्यभूरेको रयिपते रयीणामि- तृष्टौ सूक्तानि कथा महानुवृधत्कस्य होतुरिति संपात- इंद्रो मदाय वावृध इति पंक्तिः सूददोहाः ॥ (*tamu ṣṭuhi yo abhi bhūtyojāḥ suta ittvaṃ nimiśla indra somu iti trīṇyabhūreko rayipate rayīṇāmi- tṛṣṭau sūktāni kathā mahānuvṛdhatkasya hoturiti sampāta- indro madāya vāvṛdha iti paṅktiḥ sūdadohāḥ ‖*) "Tam u shtuhi yo abhi bhutyojah"; "Suta it tvam nimishla indra somah", these are three; "Abhur eko rayipate rayinam", these are eight hymns; "Katha mahan vavridhat kasya hotuh", the Sampata; "Indro madaya vavridhe", a verse in the pankti metre; Sudadohas.
+
+<!-- P3304635 -->
+बृहतीपातादूर्ध्वं पठनीयं मंत्रजातं दर्शयति— (*bṛhatīpātādūrdhvaṃ paṭhanīyaṃ mantrajātaṃ darśayati—*) He shows the group of mantras to be recited after the Brihatis. The hymn "Tam u shtuhi" has five verses. सुतु इत्त्वम् (*sutu ittvam*) इत्यादीनि त्रीणि सूक्तानि । (*ityādīni trīṇi sūktāni |*) "Suta it tvam" and so on are three hymns. Of these, the first, "Sutah", has ten verses. "Vrishamadah" (Rigveda Samhita 6-24-1), the second hymn also, has ten verses. "Ya ta utih" (Rigveda Samhita 6-25-1), the third hymn, has nine verses. इत्यादी- न्यष्टौ सूक्तानि । (*ityādī- nyaṣṭau sūktāni |*) "Abhur ekah" and so on are eight hymns. Of these, the first hymn "Abhur ekah" has five verses; "Apurvya purutamani" (Rigveda Samhita 6-32-1) is the second; "Ya ojishthah" (Rigveda Samhita 6-33-1) the third; "Sam cha tve" (Rigveda Samhita 6-34-1) the fourth; "Kada bhuvan" (Rigveda Samhita 6-35-1) the fifth; "Satra madasah" (Rigveda Samhita 6-36-1) the sixth; "Arvag ratham" (Rigveda Samhita 6-37-1) the seventh; "Apad ita" (Rigveda Samhita 6-38-1) the eighth. तान्येतान्यष्टावपि प्रत्येकं पंचर्चाणि । (*tānyetānyaṣṭāvapi pratyekaṃ pañcarcāṇi |*) Each of these eight has five verses. इत्येतत्सूक्तमेकादशर्चम् । (*ityetatsūktamekādaśarcam |*) The hymn "Katha mahan" has eleven verses. तच्च संपातशब्देन व्यवह्रियते । (*tacca sampātaśabdena vyavahriyate |*) And it is called by the word Sampata. इत्यृगेका पंक्तिच्छंदस्का । (*ityṛgekā paṅkticchandaskā |*) "Indro madaya" is one verse in the pankti metre. तस्सर्वं पठित्वांते सूददोहसं पठेत्॥ (*tassarvaṃ paṭhitvānte sūdadohasaṃ paṭhet‖*) Having recited all that, he should recite Sudadohas at the end.
+
+**Progress note:** Done through PDF page 1014
