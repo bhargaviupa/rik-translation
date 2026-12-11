@@ -3418,4 +3418,162 @@ The third section in the thirty-sixth chapter.
 
 अभिवदभिशब्दोपेतं सूक्तं तस्मादभिभूत्यै शत्रूणामभिभवस्य स्वरूपम् (*abhivadabhiśabdopetaṃ sūktaṃ tasmādabhibhūtyai śatrūṇāmabhibhavasya svarūpam*) The hymn is furnished with the word abhi; therefore it is the nature of overcoming, that is, of the defeat of enemies.
 
-**Progress note:** Done through PDF page 250
+<!-- done W0043 (PDF pp. 250-256) -->
+<!-- P3301065 -->
+He explains the hymn with the nivid inserted, which must be added among the mantras of the nishkevalya shastra. The word अभिवत् (*abhivat*) used here is used in the sense of "causing the defeat (overcoming) of the enemy".
+
+<!-- P3301066 -->
+अषाळ्हमुग्रं सहमानमाभिरित्युग्रवत्सहमानवत्तत्क्षत्रस्य रूपं (*aṣāḷhamugraṃ sahamānamābhirityugravatsahamānavattatkṣatrasya rūpaṃ*) "Asalham ugram sahamanam abhih": having the words ugra and sahamana, that is the form of kshatra.
+
+<!-- P3301067 -->
+तस्मा ऋचस्तृतीयपादमनूद्य प्रतंसति (*tasmā ṛcastṛtīyapādamanūdya prataṃsati*) Restating the third line of that rk, he praises it.
+
+उग्रशब्दसहमानशब्दयुक्तमिदं सूक्तम् (*ugraśabdasahamānaśabdayuktamidaṃ sūktam*) This hymn is furnished with the words ugra and sahamana.
+
+तच्च शब्दद्वयवाच्यं क्षत्रियजातेः स्वरूपम् (*tacca śabdadvayavācyaṃ kṣatriyajāteḥ svarūpam*) And what is denoted by these two words is the nature of the kshatriya class.
+
+क्षत्रियो ह्युग्रो भूत्वा शत्रूनभिभवति (*kṣatriyo hyugro bhūtvā śatrūnabhibhavati*) For the kshatriya, having become fierce, overcomes his enemies.
+
+<!-- P3301068 -->
+He praises the third line of this rk. In the rks of this hymn the two words उग्र (*ugra*) and सहमान (*sahamāna*) are used. These two words point to the quality of the kshatriya. The kshatriya fights in a very fierce (cruel) form and defeats his enemies.
+
+<!-- P3301069 -->
+तत्पंचदशर्चं भवत्योजो वा इंद्रियं वीर्यं पंचदश ओजः क्षत्रं वीर्यं राजन्यस्तदेनमोजसा क्षत्रेण वीर्येण समर्धयति (*tatpañcadaśarcaṃ bhavatyojo vā indriyaṃ vīryaṃ pañcadaśa ojaḥ kṣatraṃ vīryaṃ rājanyastadenamojasā kṣatreṇa vīryeṇa samardhayati*) That has fifteen rks. Ojas, indriya and virya are the fifteenfold; ojas is kshatra, virya is the rajanya; thus he makes him prosper with ojas, with kshatra, with virya.
+
+<!-- P3301070 -->
+तत्सूक्तगतामृक्सख्यां प्रशंसति (*tatsūktagatāmṛksakhyāṃ praśaṃsati*) He praises the number of rks in that hymn.
+
+पूर्वोक्तत्रिष्टुप्प्रशंसावाक्यवदिदं पंचदशस्तोपुप्रशंसावाक्यं व्याख्येयम् (*pūrvoktatriṣṭuppraśaṃsāvākyavadidaṃ pañcadaśastopupraśaṃsāvākyaṃ vyākhyeyam*) This sentence in praise of the fifteenfold stoma is to be explained like the sentence in praise of the tristubh stated before.
+
+<!-- P3301071 -->
+In this hymn there are fifteen rks. Therefore it must be regarded as equal to the pancadasa stoma (the fifteenfold stoma). The fifteenfold stoma praises the kshatriya king for his qualities such as ojas, indriya and virya. Therefore by reciting these fifteen rks it increases in the king the qualities that ought to be in him, such as ojas, prowess and valour.
+
+<!-- P3301072 -->
+तद्भारद्वाजं भवति भारद्वाजं वै बृहदार्षेयेण सलोमा (*tadbhāradvājaṃ bhavati bhāradvājaṃ vai bṛhadārṣeyeṇa salomā*) That is Bharadvaja; the brihat is Bharadvaja; by the rishi-descent it is with hair.
+
+<!-- P3301073 -->
+ऋषिद्वारा सूक्तं प्रशंसति (*ṛṣidvārā sūktaṃ praśaṃsati*) He praises the hymn through the rishi.
+
+भरद्वाजेन दृष्टत्वादिदं सूक्तं भारद्वाजं बृहत्सामापि तथा भारद्वाजम् (*bharadvājena dṛṣṭatvādidaṃ sūktaṃ bhāradvājaṃ bṛhatsāmāpi tathā bhāradvājam*) Because it was seen by Bharadvaja, this hymn is Bharadvaja; the brihat sama too is likewise Bharadvaja.
+
+तादृशबृहद्योगादयं क्रतुरार्षेयेण सलोमा (*tādṛśabṛhadyogādayaṃ kraturārṣeyeṇa salomā*) Through its connection with such a brihat, this sacrifice is "with hair" by reason of the rishi-descent.
+
+आर्षेयो भरद्वाजमुनिसंबंधो लोमशब्देन केशयुक्तो मूर्धोपलक्ष्यते (*ārṣeyo bharadvājamunisambandho lomaśabdena keśayukto mūrdhopalakṣyate*) The rishi-descent is the connection with the sage Bharadvaja; by the word loma the head with its hair is indicated.
+
+सलोमा सशिरस्कः संपूर्ण इत्यर्थः (*salomā saśiraskaḥ sampūrṇa ityarthaḥ*) Saloma means having a head, that is, complete.
+
+भरद्वाजमुनिदृष्टस्य बृहतः संपूर्णत्वाद्बृहद्वारा भरद्वाजमुनिसंबंधे सति क्रतोरपि संपूर्णत्वं द्रष्टव्यम् (*bharadvājamunidṛṣṭasya bṛhataḥ sampūrṇatvādbṛhadvārā bharadvājamunisambandhe sati kratorapi sampūrṇatvaṃ draṣṭavyam*) Since the brihat seen by the sage Bharadvaja is complete, when through the brihat there is connection with the sage Bharadvaja, completeness of the sacrifice too is to be understood.
+
+<!-- P3301074 -->
+This hymn was seen by the rishi Bharadvaja. The brihat sama too was seen by the rishi Bharadvaja. The rishi called Bharadvaja is among the very ancient and renowned rishis. The mantras and the sacrifice connected with him are regarded as very excellent and ancient; and this is also called सलोमा (*salomā*). Saloma means a head together with its hair. Just as among the limbs the head is excellent and chief, so the mantra seen by the rishi Bharadvaja and the sacrifice are regarded as very excellent and ancient.
+
+<!-- P3301075 -->
+एष ह वाव क्षत्रिययज्ञः समृद्धो यो बृहत्पृष्ठस्तस्माद्यत्र क्व च क्षत्रियो यजेत बृहदेव तत्र पृष्ठं स्यात्तत्समृद्धं (*eṣa ha vāva kṣatriyayajñaḥ samṛddho yo bṛhatpṛṣṭhastasmādyatra kva ca kṣatriyo yajeta bṛhadeva tatra pṛṣṭhaṃ syāttatsamṛddhaṃ*) This indeed is the prosperous sacrifice of the kshatriya, the one with the brihat as its prshtha; therefore wherever a kshatriya sacrifices, the prshtha there should be the brihat itself; that is prosperous.
+
+<!-- P3301076 -->
+इदानीं बृहद्रथंतरसामोपेतप्रकृतक्रतुसंबंधमुपजीव्यैकसामकेऽपि क्षत्रिययज्ञो पृष्ठस्तोत्रस्य बृहत्सामसाध्यत्वं विधत्ते (*idānīṃ bṛhadrathantarasāmopetaprakṛtakratusambandhamupajīvyaikasāmake 'pi kṣatriyayajño pṛṣṭhastotrasya bṛhatsāmasādhyatvaṃ vidhatte*) Now, drawing on the connection with the model sacrifice that has the brihat and rathantara samas, he prescribes that even in a kshatriya sacrifice with a single sama the prshtha stotra is to be accomplished by the brihat sama.
+
+यः क्रतुर्द्विसामको बृहत्पृष्ठोपेत एष एव क्षत्रिययज्ञः समृद्धः संपूर्णः (*yaḥ kraturdvisāmako bṛhatpṛṣṭhopeta eṣa eva kṣatriyayajñaḥ samṛddhaḥ sampūrṇaḥ*) The sacrifice that has two samas and is furnished with the brihat prshtha is itself the prosperous, complete sacrifice of the kshatriya.
+
+यस्मादेवं तस्माद्यत्र क्व चैकसामकेनापि क्रतुना क्षत्रियो यजेत तत्र पृष्ठस्तोत्रं बृहत्सामयुक्तमेव कुर्यात् (*yasmādevaṃ tasmādyatra kva caikasāmakenāpi kratunā kṣatriyo yajeta tatra pṛṣṭhastotraṃ bṛhatsāmayuktameva kuryāt*) Since it is so, wherever a kshatriya sacrifices even with a sacrifice of a single sama, there he should make the prshtha stotra furnished with the brihat sama.
+
+तदेतदनुष्ठानं समृद्धं संपूर्णं भवति (*tadetadanuṣṭhānaṃ samṛddhaṃ sampūrṇaṃ bhavati*) That performance becomes prosperous and complete.
+
+<!-- P3301077 -->
+The sacrifice that is furnished with the two samas called brihat and prshtha is called the kshatriya sacrifice, and it is prosperous and complete. Therefore, even if the kshatriya king performs only some one sacrifice, he must then perform the sacrifice with the prshtha stotra furnished with the brihat sama. By doing so the king's sacrifice becomes complete and prosperous.
+
+<!-- P3301078 -->
+English Translation
+
+<!-- P3301079 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये षट्त्रिंशाध्यायस्य तृतीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye ṣaṭtriṃśādhyāyasya tṛtīyaḥ khaṇḍaḥ*) Thus, in the Aitareya Brahmana commentary, Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya, the third section of the thirty-sixth chapter.
+
+<!-- P3301080 -->
+Here the third section in the thirty-sixth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301081 -->
+अथ षट्त्रिंशाध्याये चतुर्थः खंडः (*atha ṣaṭtriṃśādhyāye caturthaḥ khaṇḍaḥ*) Now the fourth section in the thirty-sixth chapter. The fourth section in the thirty-sixth chapter [the shastra mantras to be recited by the hotraka group, that is, those who assist the hotr priest, and so on].
+
+एकाहिका होत्रा एता वै शांताः क्लृप्ताः प्रतिष्ठिता होत्रा यद्यैकाहिकाः शांत्यै क्लृप्त्यै प्रतिष्ठित्या अप्रच्युत्यै ताः सर्वरूपा भवंति सर्वसमृद्धाः सर्वरूपतायै सर्वसमृद्ध्यै सर्वरूपाभिर्होत्राभिः सर्वसमृद्धाभिः सर्वान्कामानवाप्नवामेति तस्माद्यत्र क्व चैकाहा असर्वस्तोमा असर्वपृष्ठा एकाहिका एव तत्र होत्राः स्युस्तत्समृद्धं (*ekāhikā hotrā etā vai śāntāḥ klṛptāḥ pratiṣṭhitā hotrā yadyaikāhikāḥ śāntyai klṛptyai pratiṣṭhityā apracyutyai tāḥ sarvarūpā bhavanti sarvasamṛddhāḥ sarvarūpatāyai sarvasamṛddhyai sarvarūpābhirhotrābhiḥ sarvasamṛddhābhiḥ sarvānkāmānavāpnavāmeti tasmādyatra kva caikāhā asarvastomā asarvapṛṣṭhā ekāhikā eva tatra hotrāḥ syustatsamṛddhaṃ*) The one-day hotra rites are peaceful, ordered and established, if they are of the one-day kind, for peace, order, establishment and non-slipping; they are of all forms and all-prosperous; "may we obtain all desires by the hotra rites that are of all forms and all-prosperous", for the sake of all forms and all prosperity. Therefore wherever there are one-day rites that are not with all the stomas and not with all the prshthas, the hotra rites there should be of the one-day kind only; that is prosperous.
+
+<!-- P3301082 -->
+माध्यंदिने सवने होतुः शस्त्रविशेषमभिधाय होत्रकाणां विशेषाभावं दर्शयति (*mādhyandine savane hotuḥ śastraviśeṣamabhidhāya hotrakāṇāṃ viśeṣābhāvaṃ darśayati*) Having told the special feature of the hotr priest's shastra at the midday libation, he shows the absence of special features for the hotraka priests.
+
+मैत्रावरुणब्राह्मणाच्छंस्यचावाकानां याः क्रियास्ताः होत्राः (*maitrāvaruṇabrāhmaṇācchaṃsyacāvākānāṃ yāḥ kriyāstāḥ hotrāḥ*) The functions of the Maitravaruna, the Brahmanacchamsin and the Acchavaka are the hotras.
+
+ताश्चैकाहिका एकाहे प्रकृतिरूपे विहिता एवात्र विकृतिरूपेण क्षत्रिययज्ञे कर्तव्याः (*tāścaikāhikā ekāhe prakṛtirūpe vihitā evātra vikṛtirūpeṇa kṣatriyayajñe kartavyāḥ*) Those one-day ones, prescribed in the one-day rite that is the model, are to be performed here in the kshatriya sacrifice in the modified form.
+
+एताश्च होत्राः शांतत्वादिगुण (*etāśca hotrāḥ śāntatvādiguṇa*) And these hotras are possessed of the qualities of peacefulness and the rest.
+
+शांतादिशब्दार्थाः पूर्ववद्व्याख्येयाः (*śāntādiśabdārthāḥ pūrvavadvyākhyeyāḥ*) The meanings of the words "peaceful" and the rest are to be explained as before.
+
+एताश्चैकाहिका होत्राः सर्वरूपाः सर्वसमृद्धाश्च भवंति (*etāścaikāhikā hotrāḥ sarvarūpāḥ sarvasamṛddhāśca bhavanti*) And these one-day hotras are of all forms and all-prosperous.
+
+तत्तद्विकृतिषु होत्रकाणां ये विशेषा उक्तास्तद्रूपत्वं सर्वरूपत्वं तत्फलसमृद्धिः सर्वसमृद्धिः (*tattadvikṛtiṣu hotrakāṇāṃ ye viśeṣā uktāstadrūpatvaṃ sarvarūpatvaṃ tatphalasamṛddhiḥ sarvasamṛddhiḥ*) The special features stated for the hotraka priests in those several modified rites, having that form, is "all-formedness", and prosperity of their fruit is "all-prosperity".
+
+एतच्चोभयमिंद्राभिष्टवनेन क्षत्रियप्रतिपादनसामर्थ्यात्संपद्यते (*etaccobhayamindrābhiṣṭavanena kṣatriyapratipādanasāmarthyātsampadyate*) And both these come about through the praise of Indra, from the power of setting forth the kshatriya.
+
+अतः सर्वरूपतायै सर्वलोकप्राप्त्यर्थं तत्र च सर्वभोगसमुद्ध्यर्थमुक्ता होत्रकाः संपद्यंते (*ataḥ sarvarūpatāyai sarvalokaprāptyarthaṃ tatra ca sarvabhogasamuddhyarthamuktā hotrakāḥ sampadyante*) Therefore the hotrakas spoken of come about for the sake of all-formedness, for obtaining all worlds, and there for the prosperity of all enjoyments.
+
+ततः क्षत्रियाः पुरुषाः सर्वरूपाभिः सर्वसमृद्धाभिरैकाहिकाभिर्होत्राभिः सर्वान्कामानवाप्नवामेत्यभिप्रायेणैकाहिकहोत्रानुष्ठानं कुर्युः (*tataḥ kṣatriyāḥ puruṣāḥ sarvarūpābhiḥ sarvasamṛddhābhiraikāhikābhirhotrābhiḥ sarvānkāmānavāpnavāmetyabhiprāyeṇaikāhikahotrānuṣṭhānaṃ kuryuḥ*) Then kshatriya men should perform the one-day hotras with the intention "may we obtain all desires by the one-day hotras that are of all forms and all-prosperous".
+
+एकाहाश्च द्विविधाः सर्वस्तोमुसर्वपृष्ठास्तद्विपरीताश्च पृष्ठ्ये षडहे प्रतिपादिताः (*ekāhāśca dvividhāḥ sarvastomusarvapṛṣṭhāstadviparītāśca pṛṣṭhye ṣaḍahe pratipāditāḥ*) And the one-day rites are of two kinds, those with all the stomas and all the prshthas and those opposite to them; these are set forth in the prshthya shadaha.
+
+त्रिवृत्पंचदशसप्तदशैकविंश (*trivṛtpañcadaśasaptadaśaikaviṃśa*) The trivrt, the pancadasa, the saptadasa, the ekavimsa, the trinava and the trayastrimsha:
+
+षट्संख्याकाः सर्वे स्तोमाः (*ṣaṭsaṅkhyākāḥ sarve stomāḥ*) these are the six in number, all the stomas.
+
+तस्मिन्नेव पृष्ठ्यषडहे रथंतरबृहद्वैरूपवैराजशाक्वरदैवतानि षट्संख्याकानि सर्वपृष्ठानि (*tasminneva pṛṣṭhyaṣaḍahe rathantarabṛhadvairūpavairājaśākvaradaivatāni ṣaṭsaṅkhyākāni sarvapṛṣṭhāni*) In that same prshthya shadaha, the rathantara, the brihat, the vairupa, the vairaja, the sakvara and the raivata are the six in number, all the prshthas.
+
+<!-- P3301083 -->
+त्रैः सर्वैः स्तोमैः पृष्ठैश्च युक्तेभ्य एकाहेभ्यो व्यतिरिक्ताः कतिपयस्तोमपृष्ठयुक्ता एकाहा असर्वस्तोमा असर्वपृष्ठाश्च (*traiḥ sarvaiḥ stomaiḥ pṛṣṭhaiśca yuktebhya ekāhebhyo vyatiriktāḥ katipayastomapṛṣṭhayuktā ekāhā asarvastomā asarvapṛṣṭhāśca*) Different from the one-day rites furnished with all the stomas and prshthas are the one-day rites furnished with some few stomas and prshthas; they are those without all stomas and without all prshthas.
+
+यस्मादैकाहिका होत्राः पूर्वोक्तरीत्या प्रशस्तास्तस्माद्यत्र क्व वाऽसर्वस्तोमा असर्वपृष्ठाश्चैकाहा अनुष्ठीयंते तत्र सर्वत्रैकाहिका एव होत्राः स्युः (*yasmādaikāhikā hotrāḥ pūrvoktarītyā praśastāstasmādyatra kva vā 'sarvastomā asarvapṛṣṭhāścaikāhā anuṣṭhīyante tatra sarvatraikāhikā eva hotrāḥ syuḥ*) Since the one-day hotras have been praised in the manner stated before, therefore wherever one-day rites without all stomas and without all prshthas are performed, there everywhere the hotras should be one-day ones only.
+
+न तु नूतनो विशेषः कश्चिदस्ति (*na tu nūtano viśeṣaḥ kaścidasti*) There is no new special feature at all.
+
+तत्तादृशं कर्म समृद्धफलेन संपूर्णम् (*tattādṛśaṃ karma samṛddhaphalena sampūrṇam*) Such a rite is complete with a prosperous fruit.
+
+<!-- P3301084 -->
+Having explained the special matters in the shastra mantras recited by the hotr priest at the midday libation, he now tells the special matters concerning the mantras recited by the hotrakas (the hotr priest's assistants). The priests called Maitravaruna, Brahmanacchamsin and Acchavaka, as assistants of the hotr priest, recite some of the mantras that are the hotr priest's duty. The rites that are in the model form in the one-day rite (the rite to be completed in one day) have to be performed in the kshatriya's sacrifice in the modified form (with some differences). The mantras recited by the Maitravaruna and the others are possessed of qualities such as peacefulness. The mantras to be recited in the one-day rites are of all forms and all-prosperous. Even when such ritual acts, which are in the model form and of the one-day kind, are performed by the hotr group in the modified form, they are, like the model, of all forms and productive of all prosperity. All these qualities are gained both from praising Indra and from this stotra having the power to set forth the kshatriya. Therefore, for completeness, for obtaining all worlds, for increase of all enjoyments and so on, and for the accomplishment of all desired ends, the hotr group should carry out the one-day performance (the method of completing in one day) in the king's sacrifice. These one-day rites are of two kinds: those with all stomas and all prshthas, and those different from them. These are mentioned in the special sacrifices called shadaha (the sacrifice completed in six days) and prshthya. The stomas are of six kinds: trivrt, pancadasa, saptadasa, ekavimsa, trinava and trayastrimsha. In the prshthya shadaha there are six all-prshtha stomas: rathantara, brihat, vairupa, vairaja, sakvara and raivata. Different from the one-day rites furnished with these stomas and prshthas (shastras), there are also some stomas and prshthas; they are called asarvastoma and asarvaprshtha. Yet since these are praised like the one-day rites, even if they are performed, that is, even if the asarvastomas and asarvaprshthas are performed, they become fruitful like the one-day rites. That rite is surely fruitful.
+
+<!-- P3301085 -->
+उक्थ्य एवायं पंचदशः स्यादित्याहुरोजो वा इंद्रियं वीर्यं पंचदश ओजः क्षत्रं वीर्यं राजन्यस्तदेनमोजसा क्षत्रेण वीर्येण समर्धयति (*ukthya evāyaṃ pañcadaśaḥ syādityāhurojo vā indriyaṃ vīryaṃ pañcadaśa ojaḥ kṣatraṃ vīryaṃ rājanyastadenamojasā kṣatreṇa vīryeṇa samardhayati*) They say: "This one should be an uktha with the pancadasa stoma." Ojas, indriya and virya are the fifteenfold; ojas is kshatra, virya is the rajanya; thus he makes him prosper with ojas, with kshatra, with virya. 16 **NOTE**
+
+<!-- P3301086 -->
+अथ क्षत्रिययज्ञस्य संस्थाविशेषो निर्णेतव्यः (*atha kṣatriyayajñasya saṃsthāviśeṣo nirṇetavyaḥ*) Now the particular form (samstha) of the kshatriya sacrifice is to be determined.
+
+तदर्थमादौ केषांचिप्रेक्षमुपन्यस्यति (*tadarthamādau keṣāñciprekṣamupanyasyati*) For that purpose he first sets forth the view of some.
+
+अयं क्षत्रिययज्ञ उक्थ्यसंस्थ एव सर्वेष्वपि स्तोत्रेषु पंचदशस्तोम एव स्यादित्येवमेके ब्रह्मवादिन आहुः ओजो वा इत्यादिकं पूर्ववद्व्याख्येयम् (*ayaṃ kṣatriyayajña ukthyasaṃstha eva sarveṣvapi stotreṣu pañcadaśastoma eva syādityevameke brahmavādina āhuḥ ojo vā ityādikaṃ pūrvavadvyākhyeyam*) This kshatriya sacrifice should be of the uktha samstha, with the pancadasa stoma in all the stotras; thus some brahmavadins say. "Ojas indeed" and the rest is to be explained as before.
+
+<!-- P3301087 -->
+He tells the opinion that some hold when determining to which samstha (to which kind of sacrifice) the sacrifice performed by the kshatriya belongs. The sacrifice performed by the kshatriya belongs to the samstha (kind) called uktha. For in all the stotras recited in the kshatriya's sacrifices there is just the pancadasa stoma. For the pancadasa stoma is a symbol of the kshatriya qualities such as ojas, virya, kshatra and indriya, and it brings about the prosperity of these qualities in the kshatriya sacrificer who performs the sacrifice.
+
+<!-- P3301088 -->
+तस्य त्रिंशत्स्तोत्रशस्त्राणि भवंति त्रिंशदक्षरा वै विराड्विराळन्नाद्यं विराज्ञेवैसं तदन्नाद्ये प्रतिष्ठापयति तस्मात्तदुक्थ्यः पंचदशः स्यादित्याहुः (*tasya triṃśatstotraśastrāṇi bhavanti triṃśadakṣarā vai virāḍvirāḷannādyaṃ virājñevaisaṃ tadannādye pratiṣṭhāpayati tasmāttadukthyaḥ pañcadaśaḥ syādityāhuḥ*) It has thirty stotras and shastras; the virat has thirty syllables; the virat is food; by the virat he establishes him in food; therefore they say that this uktha should be with the pancadasa stoma.
+
+<!-- P3301089 -->
+उक्थ्ये स्तोत्रशस्त्रसंख्यां प्रशंसति (*ukthye stotraśastrasaṅkhyāṃ praśaṃsati*) He praises the number of stotras and shastras in the uktha.
+
+तस्योक्थ्यस्य पंचदश स्तोत्राणि पंचदश शस्त्राणीत्येवं त्रिंशस्संख्या (*tasyokthyasya pañcadaśa stotrāṇi pañcadaśa śastrāṇītyevaṃ triṃśassaṅkhyā*) That uktha has fifteen stotras and fifteen shastras; thus the number is thirty.
+
+तथा सत्यक्षरद्वारा विराड्रूपत्वाद्विराजश्चान्नसाधनत्वादेनं यजमानं विराट्साम्येनान्नाद्ये प्रतिष्ठापयति (*tathā satyakṣaradvārā virāḍrūpatvādvirājaścānnasādhanatvādenaṃ yajamānaṃ virāṭsāmyenānnādye pratiṣṭhāpayati*) That being so, through the syllables it is of the form of the virat, and since the virat is the means of food, he establishes this sacrificer in food through likeness to the virat.
+
+तस्मादेवं पंचदशस्तोत्रशस्त्रत्वात्तदुक्थ्यः स क्षत्रिययज्ञ उक्थ्यसंस्थः पंचदशस्तोमयुक्तः स्यादित्येवं केचिदाहुः (*tasmādevaṃ pañcadaśastotraśastratvāttadukthyaḥ sa kṣatriyayajña ukthyasaṃsthaḥ pañcadaśastomayuktaḥ syādityevaṃ kecidāhuḥ*) Therefore, because it has fifteen stotras and shastras, that kshatriya sacrifice should be of the uktha samstha, furnished with the pancadasa stoma; thus some say.
+
+<!-- P3301090 -->
+He tells the number of stotras and shastras to be recited in the sacrifice called uktha. In this uktha sacrifice there are fifteen stotras and fifteen shastras, thirty in all. In a mantra of the virat metre there are thirty syllables. Therefore these stutas and shastras are a symbol of the virat metre. The virat metre is of a nature to supply food and the like. By performing the uktha sacrifice furnished with such stutas and shastras, abundance of food and the like comes to the kshatriya sacrificer. Therefore some say that this uktha sacrifice, with the pancadasa stotras and shastras, is connected with the kshatriya.
+
+<!-- P3301091 -->
+ज्योतिष्टोम एवाग्निष्टोमः स्यात् (*jyotiṣṭoma evāgniṣṭomaḥ syāt*) The jyotistoma should be the agnistoma itself.
+
+<!-- P3301092 -->
+अथ स्वपक्षमाह (*atha svapakṣamāha*) Now he states his own view.
+
+योऽयं क्षत्रियाणां ज्योतिष्टोमः सोऽग्निष्टोमसंस्थ एव स्यात् (*yo 'yaṃ kṣatriyāṇāṃ jyotiṣṭomaḥ so 'gniṣṭomasaṃstha eva syāt*) This jyotistoma of the kshatriyas should be of the agnistoma samstha itself.
+
+<!-- P3301093 -->
+Having stated the opinion of some above, the author now states his own opinion: the sacrifice that kshatriyas perform under the name jyotistoma is itself the agnistoma. It is not different; that is, the agnistoma also has the name jyotistoma. The two names agnistoma and jyotistoma indicate one and the same sacrifice, the agnistoma.
+
+**Progress note:** Done through PDF page 256
