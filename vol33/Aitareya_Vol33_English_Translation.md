@@ -2265,4 +2265,89 @@ The meaning of this (above) mantra: I, the Kshatriya sacrificer, am a Kshatriya 
 <!-- P3300745 -->
 सैषेष्टापूर्तस्यैवापरिज्यानिः क्षत्रियस्य यजमानस्य यदेते आहुती तस्मादेते एव होतव्ये (*saiṣeṣṭāpūrtasyaivāparijyāniḥ kṣatriyasya yajamānasya yadete āhutī tasmādete eva hotavye*) This is the non-loss of the ishta and the purta of the Kshatriya sacrificer; because these are the two oblations, therefore these two alone are to be offered.
 
-**Progress note:** Done through PDF page 176
+<!-- done W0031 (PDF pp. 176-182) -->
+<!-- P3300746 -->
+He praises these two oblations: तदेतदाहुतिद्वयं प्रशंसति (*tadetadāhutidvayaṃ praśaṃsati*) and पूर्वोक्ताहुतिद्वयविषयवाक्यवत् व्याख्ये- यम् (*pūrvoktāhutidvayaviṣayavākyavat vyākhye- yam*) it is to be explained like the sentence concerning the two oblations spoken of before. एवकारः पूर्वोक्ताहुतिद्वयव्यावृत्त्यर्थः (*evakāraḥ pūrvoktāhutidvayavyāvṛttyarthaḥ*) the word eva serves to exclude anything other than the two oblations spoken of before. एतदेव सौजाताख्यस्य महर्षेर्मतं प्रशस्तम् (*etadeva saujātākhyasya maharṣermataṃ praśastam*) this very view of the great sage called Saujata is praised.
+
+<!-- P3300747 -->
+They praise these two oblations: the Kshatriya sacrificer who performs the sacrifice must necessarily offer the above-mentioned oblations as a preliminary to the diksaniya ishti. For the sake of ishta-purta and the removal of obstacles, offering these two oblations is necessary. All that has now been said is the view of the great sage Saujata. It is regarded as excellent.
+
+<!-- P3300748 -->
+---
+
+<!-- P3300749 -->
+English Translation
+
+<!-- P3300750 -->
+Thus ends the fourth section (khanda) of the thirty-fourth chapter in the Aitareya Brahmana commentary, the Vedarthaprakasa of Madhava, composed by the venerable Sayanacharya: इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये चतुस्त्रिंशाध्यायस्य चतुर्थः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye catustriṃśādhyāyasya caturthaḥ khaṇḍaḥ*).
+
+<!-- P3300751 -->
+Here the fourth section in the thirty-fourth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3300752 -->
+The fifth section in the thirty-fourth chapter: चतुस्त्रिंशाध्याये पंचमः खंडः (*catustriṃśādhyāye pañcamaḥ khaṇḍaḥ*).
+
+<!-- P3300753 -->
+The fifth section in the thirty-fourth chapter.
+
+<!-- P3300754 -->
+[When the king undertakes the sacrificial consecration and performs the sacrifice, he is regarded as a Brahmana. But at that time he loses the position, rank and dignity that belong to a king; that is, he is not honoured as a king. He is regarded just like a Brahmana.]
+
+<!-- P3300755 -->
+Now, by deity the Kshatriya belongs to Indra; by metre to the Tristubh; by stoma to the fifteenfold; by kingdom to Soma; by kinsman he is a rajanya. अथेंद्रो वै देवताया क्षत्रियो भवति त्रैष्टुभश्छंदसा पंचदशस्तोमेन सोमो राज्येन राजन्यो बंधुना (*athendro vai devatāyā kṣatriyo bhavati traiṣṭubhaśchandasā pañcadaśastomena somo rājyena rājanyo bandhunā*) Such a man, just when he is being consecrated, enters the state of a Brahmana: स ह दीक्षमाण एव ब्राह्मणतामुभ्यूपेति (*sa ha dīkṣamāṇa eva brāhmaṇatāmubhyūpeti*) in that he puts on the black antelope skin, यत्कृष्णा- जिनमुध्यूहति (*yatkṛṣṇā- jinamudhyūhati*) in that he observes the vow of the consecrated, यद्दीक्षितव्रतं चरति (*yaddīkṣitavrataṃ carati*) and in that Brahmanas gather around him, यदेनं ब्राह्मणा अभिसंगच्छंते (*yadenaṃ brāhmaṇā abhisaṅgacchante*). Of him, while being consecrated, Indra takes away the vigour of the senses, the Tristubh the heroic strength, the fifteenfold stoma the life, Soma the kingdom, the fathers fame and renown: तस्य ह दीक्षमाणस्येंद्र एवेंद्रियमा- दत्ते त्रिष्टुब्वीर्यं पंचदशस्तोमु आयुः सोमो राज्यं पितरो यशस्कीर्ति (*tasya ha dīkṣamāṇasyendra evendriyamā- datte triṣṭubvīryaṃ pañcadaśastomu āyuḥ somo rājyaṃ pitaro yaśaskīrti*). They say: "This man becomes another than ourselves; he becomes a Brahman; he turns to the Brahman": वा अयमुस्मद्भवति (*vā ayamusmadbhavati*) ब्रह्म वा अयं भवति ब्रह्म वा अयमुपावर्तत इति वदंतः (*brahma vā ayaṃ bhavati brahma vā ayamupāvartata iti vadantaḥ*).
+
+<!-- P3300756 -->
+To enjoin the Kshatriya's worship before the Ahavaniya fire he begins: क्षत्रियस्याहवनीयोपस्थानं विधातुं प्रस्तौति (*kṣatriyasyāhavanīyopasthānaṃ vidhātuṃ prastauti*) "Now": after the account of the homas the worship is stated; this is what is to be supplied. The Kshatriya who is here is, by deity, Indra's, that is, connected with Indra: योऽयं क्षत्रियोऽस्ति सोऽयं देवतयैंद्रो वा इंद्रसंबंध एव भवति (*yo 'yaṃ kṣatriyo 'sti so 'yaṃ devatayaindro vā indrasambandha eva bhavati*) the meaning is that among the deities Indra is the presiding deity of the Kshatriya. Likewise by metre: among metres the Tristubh presides over him; among stomas the fifteenfold presides over him. By kingdom, as the cause, this man is of the form of Soma, Soma himself being the presiding deity of his kingdom. By kinsman: by the group of kinsmen such as father and grandfather; he is a rajanya, of royal birth. This being so, that Kshatriya, just while being consecrated, that is, while undertaking the consecration, attains the Brahmana state. How? That is stated. Like a Brahmana sacrificer he covers himself with the black antelope skin; as he observes the vow of the consecrated, such as closing the fist and restraint of speech; and as Brahmanas, having become his priests, gather around this Kshatriya: by all this rite the Kshatriya attains Brahmanahood. Of such a Kshatriya, who is being consecrated and attains the consecration, Indra takes away the vigour of the senses, that is, the keenness of the eye and the rest. The Tristubh takes away the heroic strength, the capacity for war and the like. The fifteenfold stoma takes away life. Soma takes away the kingdom. The fathers take away fame and renown: fame is that in this world connected with war and the like, renown is that in the other world connected with sacrifice and gifts. As to what the intention of Indra, the Tristubh and the rest is in thus taking away, that is stated: अयं क्षत्रियोऽस्मदिंद्रादिभ्योऽन्य एव स्वतंत्र एव भवति (*ayaṃ kṣatriyo 'smadindrādibhyo 'nya eva svatantra eva bhavati*) this Kshatriya becomes other than us, Indra and the rest, indeed independent. Formerly dependent on us, he now, performing the sacrifice, becomes a Brahman, that is, a Brahmana: ब्रह्म वै ब्राह्मण एवायं भवति (*brahma vai brāhmaṇa evāyaṃ bhavati*). How? That is stated. This Kshatriya, having attained the Brahmana state by the covering with the black antelope skin and the rest, continues so. And thus, being able to accomplish all human aims without looking to us, he gives up dependence on us and becomes independent: saying this intention to one another, they take away all that belongs to him.
+
+<!-- P3300757 -->
+He explains the manner of worship (prayer) which the Kshatriya, the king, makes before the Ahavaniya fire. Having stated the homa that the king must perform before the diksaniya ishti, he now states the mode of worship. For the Kshatriya king, Indra is the chief presiding deity. Among deities Indra is the presiding deity of the Kshatriya; likewise for the king, among metres the Tristubh metre is the presiding one; likewise among stomas the fifteenfold stoma is the presiding one; in the matter of kingdom, Soma, the king who is of the form of Soma, presides over the kingdom; and as to who the kinsmen are, the group of kinsmen beginning with father and grandfather are the kinsmen of the king's own class. This being the state of things, if the Kshatriya undertakes the consecration in order to perform a sacrifice, he is then regarded as having attained the Brahmana class and as qualified to perform the sacrifice. How? The king who undertakes the consecration puts on the black antelope skin like a Brahmana sacrificer. He keeps the vow and restraint as to food and the like. He follows the rites of consecration such as closing the fist (mushtikarotl). Brahmana priests gather around this Kshatriya sacrificer and by various rites cause the Kshatriya to attain Brahmanahood. When the king (Kshatriya) is thus consecrated and becomes qualified for the sacrifice, Indra takes away the keenness of his senses such as the eye. The Tristubh metre (the presiding deity of the Tristubh metre) takes away his strength and capacity for fighting. The fifteenfold stoma takes away his life; the god Soma takes away the kingdom. Here fame means the reputation gained in this world by victories in war and the like; what is gained in the other world by sacrifices, gifts and the like is called renown. The reason why Indra, the Tristubh, the stoma and the rest take away the king's strength and capacity as stated above is this: since the capacities of the senses and the like belong to the presiding deities, Indra and the others, the king is subject to their favour. When the king has given up all these, he is under no one's favour; that is, he is independent. Before undertaking the consecration the king must be subject to Indra and the other presiding deities. Now, that is, after being consecrated, being subject to no one, independent, he attains Brahmanahood and becomes a Brahmana, that is, he obtains the right to act like a Brahmana. How? This Kshatriya, putting on the black antelope skin like a Brahmana, engages in rites proper to a Brahmana. Giving up the signs of kingship, strength, capacity and the like, doing independently the acts enjoined for Brahmanas, he is able to act independently like a Brahmana without seeking anyone's help in accomplishing the aims of man. This is the purport.
+
+<!-- P3300758 -->
+Having offered an oblation before the consecration, he should worship the Ahavaniya fire: स पुरस्ताद्दीक्षाया आहुतिं हुत्वाऽहवनीयमुपति- ष्ठेत (*sa purastāddīkṣāyā āhutiṃ hutvā 'havanīyamupati- ṣṭheta*).
+
+<!-- P3300759 -->
+He enjoins the worship for the quieting of that trouble: तस्योपद्रवस्य शांत्यर्थमुपस्थानं विधत्ते (*tasyopadravasya śāntyarthamupasthānaṃ vidhatte*) having offered the oblation spoken of before the diksaniya ishti, he should there worship the Ahavaniya fire with the mantra that will be stated: दीक्षणीयेष्टेः पूर्वोक्ता- माहुतिं हुत्वा तत्राहवनीयं वक्ष्यमाणेन मंत्रेणोपतिष्ठेत (*dīkṣaṇīyeṣṭeḥ pūrvoktā- māhutiṃ hutvā tatrāhavanīyaṃ vakṣyamāṇena mantreṇopatiṣṭheta*).
+
+<!-- P3300760 -->
+He explains the mode of worship for averting the obstacle of the king who undertakes the consecration. In the diksaniya ishti, having offered the oblation as said before, he should then worship (pray, standing) before the Ahavaniya fire with the mantra stated next.
+
+<!-- P3300761 -->
+"I do not go away from the deity Indra, nor from the Tristubh metre, nor from the fifteenfold stoma, nor from Soma the king, nor from the kinsman of the father's line: let not Indra take my vigour of the senses, nor the Tristubh my strength, nor the fifteenfold stoma my life, nor Soma my kingdom, nor the fathers my fame and renown. With vigour of the senses, strength, life, kingdom, fame and kinsman I approach Agni as deity, the Gayatri as metre, the threefold stoma, Soma the king; I resort to the Brahman; may I become a Brahmana." नेंद्राद्देवताया एमि न त्रिष्टुभश्छंदसो न पंचदश- स्तोमान्न सोमाद्राज्ञो न पित्राद्बंधोर्मा मु इंद्र इंद्रियमादित (*nendrāddevatāyā emi na triṣṭubhaśchandaso na pañcadaśa- stomānna somādrājño na pitrādbandhormā mu indra indriyamādita*) मा त्रिष्टुब्वीर्यं मा पंचदश- स्तोमु आयुर्मा सोमो राज्यं मा पितरो यश- स्कीर्तिं (*mā triṣṭubvīryaṃ mā pañcadaśa- stomu āyurmā somo rājyaṃ mā pitaro yaśa- skīrtiṃ*) सहेंद्रियेण वीर्येणायुषा राज्येन यशसा बंधुनाग्निं देवतामुपैमि गायत्रीं छंदस्त्रि- वृतं स्तोमं सोमं राजानं ब्रह्म प्रपद्ये ब्राह्मणो भवामिति (*sahendriyeṇa vīryeṇāyuṣā rājyena yaśasā bandhunāgniṃ devatāmupaimi gāyatrīṃ chandastri- vṛtaṃ stomaṃ somaṃ rājānaṃ brahma prapadye brāhmaṇo bhavāmiti*)
+
+<!-- P3300762 -->
+He shows that mantra: तं मंत्रं दर्शयति (*taṃ mantraṃ darśayati*) I, a Kshatriya, do not go apart from my own deity of the form of Indra; I do not depart. Likewise I do not depart from the presiding metre, stoma, king and kinsmen. Let this Indra not take away my vigour of the senses; likewise let the Tristubh and the rest not take away strength and the like. With the favour of those Indra and the rest, remaining together with the senses and the rest, I approach Agni as deity, who is able to protect them: तेषामिंद्रादीनामनुग्रहमिंद्रियादिभिः सहावस्थितो भूत्वा तत्पालनसमर्थमग्निं देवतामुपैमि (*teṣāmindrādīnāmanugrahamindriyādibhiḥ sahāvasthito bhūtvā tatpālanasamarthamagniṃ devatāmupaimi*). Likewise I resort to the Gayatri, the threefold stoma and the Brahmana class, that is, I obtain them. By the favour of those Agni and the rest I become a Brahmana: तेषामग्न्यादीनामनुग्रहाद्ब्रह्मणे भवामि (*teṣāmagnyādīnāmanugrahādbrahmaṇe bhavāmi*).
+
+<!-- P3300763 -->
+He explains the worship mantra as stated above. Leaving my family deity, who is of the form of Indra, I do not go away separately. Likewise I do not go away leaving the metre, of the form of the stoma, the kinsman, that is the royal kinsman, who holds regard for me. May this Indra not leave and go away from my senses. Likewise may the Tristubh and the other metres not leave my strength and capacity. And besides the strength and capacity of Indra and the other deities remaining in me, may I come to Agni, who protects my strength and capacity. And may I attain the Gayatri, which is of the Brahmana class, and the threefold stoma. By the favour of Agni and the other deities may I obtain the Brahmana nature.
+
+<!-- P3300764 -->
+Of him Indra does not take the vigour of the senses, nor the Tristubh his strength, nor the fifteenfold stoma his life, nor Soma his kingdom, nor the fathers his fame and renown, who, being a Kshatriya, having thus offered this oblation and worshipped the Ahavaniya fire, is consecrated: तस्य ह नेंद्र इंद्रियमादत्ते न त्रिष्टुब्वीर्यं न पंच- दशस्तोमु आयुर्न सोमो राज्यं न पितरो यश- स्कीर्तिं य एवमेतामाहुतिं हुत्वाऽहवनीयमुप- स्थाय दीक्षते क्षत्रियः सन् (*tasya ha nendra indriyamādatte na triṣṭubvīryaṃ na pañca- daśastomu āyurna somo rājyaṃ na pitaro yaśa- skīrtiṃ ya evametāmāhutiṃ hutvā 'havanīyamupa- sthāya dīkṣate kṣatriyaḥ san*).
+
+<!-- P3300765 -->
+He praises the worship that is made with this mantra: अनेन मंत्रेण यदुपस्थानं तत्प्रशंसति (*anena mantreṇa yadupasthānaṃ tatpraśaṃsati*) the man who, being of Kshatriya birth, in the manner stated offers the oblation preceding the consecration, worships the Ahavaniya with the mantra beginning "na indrat", and afterwards attains the consecration: Indra and the rest do not take away that Kshatriya's vigour of the senses and the rest: तस्य क्षत्रियस्येंद्रियादी- निंद्रादयो नापहरंति (*tasya kṣatriyasyendriyādī- nindrādayo nāpaharanti*).
+
+<!-- P3300766 -->
+The Kshatriya man who offers the oblation after the rite of consecration as said before, and having worshipped at the Ahavaniya fire with the mantra "na indrad devataya" and then undertaken the consecration, from that Kshatriya man Indra does not take away strength and capacity.
+
+<!-- P3300767 -->
+English Translation
+
+<!-- P3300768 -->
+Thus ends the fifth section of the thirty-fourth chapter in the Aitareya Brahmana commentary, the Vedarthaprakasa of Madhava, composed by the venerable Sayanacharya: इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये चतुस्त्रिंशाध्यायस्य पंचमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye catustriṃśādhyāyasya pañcamaḥ khaṇḍaḥ*). Here the fifth section in the thirty-fourth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3300769 -->
+Now the sixth section in the thirty-fourth chapter: अथ चतुस्त्रिंशोध्याये षष्ठः खंडः (*atha catustriṃśodhyāye ṣaṣṭhaḥ khaṇḍaḥ*).
+
+<!-- P3300770 -->
+The sixth section in the thirty-fourth chapter.
+
+<!-- P3300771 -->
+[Having obtained the Brahmana nature through the consecration and the rest and performed the sacrifice, how that Kshatriya man afterwards regains the former Kshatriya state, and so on.]
+
+<!-- P3300772 -->
+Now, by deity the consecrated Kshatriya belongs to Agni; by metre to the Gayatri; by stoma to the threefold; by kinsman he is a Brahmana. अथाऽग्नेयो वै देवतया क्षत्रियो दीक्षितो भवति गायत्रच्छंदसा त्रिवृत्स्तोमेन ब्राह्मणो बंधुना (*athā 'gneyo vai devatayā kṣatriyo dīkṣito bhavati gāyatracchandasā trivṛtstomena brāhmaṇo bandhunā*) When he is about to conclude, he enters the Kshatriya state again: सहोदवस्यन्नेव क्षत्रियतामभ्युपैति (*sahodavasyanneva kṣatriyatāmabhyupaiti*). Of him, as he is about to conclude, Agni takes the splendour, the Gayatri the strength, the threefold stoma the life, the Brahmanas the Brahman, fame and renown: तस्य होदवस्य- तोऽग्निरेव तेज आदत्ते गायत्री वीर्यं त्रिवृत्स्तोमु आयुर्ब्राह्मणा ब्रह्म यशस्कीर्ति (*tasya hodavasya- to 'gnireva teja ādatte gāyatrī vīryaṃ trivṛtstomu āyurbrāhmaṇā brahma yaśaskīrti*). They say: "This man becomes another than ourselves; he becomes a Kshatra; he turns to the Kshatra": वा अयम- स्मद्भवति क्षत्रं वा अयं भवति क्षत्रं वा अयमुपा- वर्तत इति वदंतः (*vā ayama- smadbhavati kṣatraṃ vā ayaṃ bhavati kṣatraṃ vā ayamupā- vartata iti vadantaḥ*)
+
+<!-- P3300773 -->
+Having enjoined the worship after the former homa, he begins in order to enjoin the worship after the later homa: पूर्वहोमानंतरमुपस्थानं विधायोत्तरहोमादूर्ध्वमुपस्थानं विधातुं प्रस्तौति (*pūrvahomānantaramupasthānaṃ vidhāyottarahomādūrdhvamupasthānaṃ vidhātuṃ prastauti*) "Now": after the former worship the later worship will be stated; this is what is to be supplied.
+
+**Progress note:** Done through PDF page 182
