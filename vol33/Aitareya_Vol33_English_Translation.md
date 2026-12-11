@@ -3576,4 +3576,169 @@ He tells the number of stotras and shastras to be recited in the sacrifice calle
 <!-- P3301093 -->
 Having stated the opinion of some above, the author now states his own opinion: the sacrifice that kshatriyas perform under the name jyotistoma is itself the agnistoma. It is not different; that is, the agnistoma also has the name jyotistoma. The two names agnistoma and jyotistoma indicate one and the same sacrifice, the agnistoma.
 
-**Progress note:** Done through PDF page 256
+<!-- done W0044 (PDF pp. 256-262) -->
+<!-- P3301094 -->
+ब्रह्म वै स्तोमानां त्रिवृत्क्षत्रं पंचदशो ब्रह्म खलु वै क्षत्रत्पूर्वं ब्रह्म पुरस्तान्म उग्रं राष्ट्रमव्यथ्यमु सदिति विशः सप्तदशः शौद्रो वर्ण एकविंशो विशं चैवास्मै तच्छौद्रं च वर्णमनुवत्र्मानौ कुर्वंत्यथो तेजो वै स्तोमानां त्रिवृद्वीर्यं पंचदशः प्रजातिः सप्तदशः प्रतिष्ठैकविंशस्तदेनं तेजसा वीर्येण प्रजात्या प्रतिष्ठ योऽन्ततः समर्धयति तस्माज्ज्योतिष्टोमः स्यात् (*brahma vai stomānāṃ trivṛtkṣatraṃ pañcadaśo brahma khalu vai kṣatratpūrvaṃ brahma purastānma ugraṃ rāṣṭramavyathyamu saditi viśaḥ saptadaśaḥ śaudro varṇa ekaviṃśo viśaṃ caivāsmai tacchaudraṃ ca varṇamanuvatrmānau kurvantyatho tejo vai stomānāṃ trivṛdvīryaṃ pañcadaśaḥ prajātiḥ saptadaśaḥ pratiṣṭhaikaviṃśastadenaṃ tejasā vīryeṇa prajātyā pratiṣṭha yo 'ntataḥ samardhayati tasmājjyotiṣṭomaḥ syāt*) Of the stomas the trivrt is brahma and the fifteenfold is kshatra; brahma is before kshatra; "May my kingdom, with brahma before it, be mighty and unshaken." The seventeenfold is the vaisya, the twenty-onefold is the sudra class; thus they make the vaisya and the sudra class follow him. Moreover the trivrt among the stomas is brilliance, the fifteenfold is virile power, the seventeenfold is procreation, the twenty-onefold is foundation; thus he makes him prosper with brilliance, with virile power, with procreation, with foundation, finally; therefore it should be the jyotistoma.
+
+<!-- P3301095 -->
+तस्मिन्नग्निष्टोमे ये त्रिवृदादयश्चत्वारः स्तोमास्तान् ब्राह्मणादिवर्णचतुष्टयरूपेण तेजआदिगुणचतुष्टयरूपेण च प्रशंसति प्रजापतेर्मुखबाहुमध्यदेहपादेभ्य उत्पत्तिसाम्यात्रिवृदादिस्तोमानां ब्राह्मणादिवर्णचतुष्टयरूपत्वम् (*tasminnagniṣṭome ye trivṛdādayaścatvāraḥ stomāstān brāhmaṇādivarṇacatuṣṭayarūpeṇa tejaādiguṇacatuṣṭayarūpeṇa ca praśaṃsati prajāpatermukhabāhumadhyadehapādebhya utpattisāmyātrivṛdādistomānāṃ brāhmaṇādivarṇacatuṣṭayarūpatvam*) In that agnistoma, the four stomas beginning with the trivrt he praises in the form of the four classes beginning with the brahmana and in the form of the four qualities beginning with brilliance; because of the likeness of origin from the mouth, arm, middle body and feet of Prajapati, the stomas beginning with the trivrt have the form of the four classes beginning with the brahmana.
+
+तत्र ब्राह्मणपूर्वकं राष्ट्रं मदीयमुग्रमव्यथनीयं वास्त्वित्यभिप्रायेण क्षत्रियस्य त्रिवृत्पंचदशौ क्रमेणानुष्ठेयौ सप्तदशैकविंशयोरनुष्ठानं वैश्यशूद्रौ वर्णौ क्षत्रियस्यानुगामिनौ कुर्वंति (*tatra brāhmaṇapūrvakaṃ rāṣṭraṃ madīyamugramavyathanīyaṃ vāstvityabhiprāyeṇa kṣatriyasya trivṛtpañcadaśau krameṇānuṣṭheyau saptadaśaikaviṃśayoranuṣṭhānaṃ vaiśyaśūdrau varṇau kṣatriyasyānugāminau kurvanti*) There, with the intention "may my kingdom, with the brahmana before it, be mighty and unshaken", the trivrt and the fifteenfold are to be performed in order for the kshatriya; by performing the seventeenfold and the twenty-onefold they make the vaisya and sudra classes followers of the kshatriya.
+
+त्रिवृदादिस्तोमानां तेजोवीर्यप्रजननप्रतिष्ठासाधनत्वात्तत्तद्रूपत्वम् (*trivṛdādistomānāṃ tejovīryaprajananapratiṣṭhāsādhanatvāttattadrūpatvam*) Because the stomas beginning with the trivrt are the means of brilliance, virile power, procreation and foundation, they have those several forms.
+
+तेषामनुष्ठानेनैनं क्षत्रियमंततो यज्ञस्यांते तेजआदिभिः समृद्धं करोति (*teṣāmanuṣṭhānenainaṃ kṣatriyamantato yajñasyānte tejaādibhiḥ samṛddhaṃ karoti*) By performing them he makes this kshatriya prosper finally, at the end of the sacrifice, with brilliance and the rest.
+
+तस्मात् क्षत्रियस्य त्रिवृदादिस्तोमचतुष्टयविशिष्टो ज्योतिष्टोमः स्यात् (*tasmāt kṣatriyasya trivṛdādistomacatuṣṭayaviśiṣṭo jyotiṣṭomaḥ syāt*) Therefore the kshatriya's jyotistoma should be the one distinguished by the group of four stomas beginning with the trivrt.
+
+<!-- P3301096 -->
+In the agnistoma sacrifice there are four stomas beginning with the trivrt. These four stomas are symbols of the four classes beginning with the brahmana. And for the reason that there are also four kinds of qualities of the four classes, beginning with brilliance, they praise the agnistoma. Since the four classes beginning with the trivrt-stoma were born from the limbs of Prajapati called the mouth, the arm, the middle region and the feet, the stomas beginning with the trivrt came to have the nature of the four classes beginning with the brahmana. Among these, in order that the kingdom with the brahmana before it may be free from sorrow and prosperous, the brahmana priests carry out the rites for the kshatriya sacrificer by means of the trivrt and fifteenfold stomas. That is, the brahmana priests recite the trivrt and fifteenfold stomas, which are suited to the brahmana and kshatriya, and make the kshatriya sacrificer perform the sacrifice and so on. Thereby freedom from sorrow, freedom from fear and prosperity come to the kingdom together with the brahmana class. In the same way, the rites performed through the brahmanas by means of the stomas called seventeenfold and twenty-onefold bring prosperity to the vaisyas and sudras too. That is, the trivrt stoma brings brilliance to brahmanas, the fifteenfold stoma brings virile power and the like to kshatriyas, the seventeenfold stoma brings procreation and offspring to vaisyas, and the twenty-onefold stoma brings foundation or standing to sudras and the rest. Therefore one who is a kshatriya must perform the jyotistoma sacrifice that has the four stomas beginning with the trivrt.
+
+<!-- P3301097 -->
+तस्य चतुर्विंशतिः स्तुतशस्त्राणि भवंति चतुर्विंशत्यर्धमासो वै संवत्सरः संवत्सरे कृत्स्नमन्नाद्यं कृत्स्न एवैनं तदन्नाद्ये प्रतिष्ठापयति तस्माज्ज्योतिष्टोम एवाग्निष्टोमः स्यादग्निष्टोमः स्यात् (*tasya caturviṃśatiḥ stutaśastrāṇi bhavanti caturviṃśatyardhamāso vai saṃvatsaraḥ saṃvatsare kṛtsnamannādyaṃ kṛtsna evainaṃ tadannādye pratiṣṭhāpayati tasmājjyotiṣṭoma evāgniṣṭomaḥ syādagniṣṭomaḥ syāt*) It has twenty-four stutas and shastras; the year has twenty-four half-months; in the year is all food; thus he establishes him in all food; therefore the jyotistoma should be the agnistoma, it should be the agnistoma.
+
+<!-- P3301098 -->
+अग्निष्टोमसंस्थे तस्मिन् स्तोत्रशस्त्रसंख्यां प्रशंसति (*agniṣṭomasaṃsthe tasmin stotraśastrasaṅkhyāṃ praśaṃsati*) He praises the number of stotras and shastras in that sacrifice of the agnistoma samstha.
+
+तस्याग्निष्टोमसंस्थस्य ज्योतिष्टोमस्य द्वादश स्तोत्राणि द्वादश शस्त्राण्येवं चतुर्विंशतिसंख्या (*tasyāgniṣṭomasaṃsthasya jyotiṣṭomasya dvādaśa stotrāṇi dvādaśa śastrāṇyevaṃ caturviṃśatisaṅkhyā*) That jyotistoma of the agnistoma samstha has twelve stotras and twelve shastras; thus the number is twenty-four.
+
+ततोऽर्धमासद्वारा संवत्सरत्वम् (*tato 'rdhamāsadvārā saṃvatsaratvam*) Hence, through the half-months, it has the nature of the year.
+
+संवत्सरे च द्विः संस्थानां पठ्यमानत्वाद्यं कृत्स्नं संपूर्णं भवति (*saṃvatsare ca dviḥ saṃsthānāṃ paṭhyamānatvādyaṃ kṛtsnaṃ sampūrṇaṃ bhavati*) And because in the year the samsthas are recited twice, it becomes whole and complete.
+
+तेनैनं यजमानं संपूर्णं एवान्नाद्ये प्रतिष्ठापयति (*tenainaṃ yajamānaṃ sampūrṇaṃ evānnādye pratiṣṭhāpayati*) Thereby he establishes this sacrificer completely in food.
+
+तस्मात् क्षत्रियस्य ज्योतिष्टोमोऽग्निष्टोमसंस्थ एव स्यात् (*tasmāt kṣatriyasya jyotiṣṭomo 'gniṣṭomasaṃstha eva syāt*) Therefore the kshatriya's jyotistoma should be of the agnistoma samstha itself.
+
+न तूक्थ्यसंस्थ इति (*na tūkthyasaṃstha iti*) Not of the uktha samstha.
+
+अभ्यासोऽध्याय समाप्त्यर्थः (*abhyāso 'dhyāya samāptyarthaḥ*) The repetition is for the sake of the end of the chapter.
+
+<!-- P3301099 -->
+He tells the number of stotras and shastras arranged in the agnistoma (the jyotistoma). In the jyotistoma sacrifice, called of the agnistoma samstha, there are twelve stotras (sama chants) and twelve shastras (hymns of the Rigveda), twenty-four stutas and shastras in all. In one year too there are twenty-four half-months. Since in one year twenty-four stutas and shastras are recited in these two sacrifices (the agnistoma and the jyotistoma), these sacrifices and the like become providers of food and of complete fruit, that is, productive of prosperity. Therefore this jyotistoma gives the kshatriya sacrificer food and prosperity, and makes him firm and esteemed in his kingdom. Therefore one who is a kshatriya must perform the jyotistoma that is of the agnistoma form. The kshatriya need not perform sacrifices such as the uktha. For (in the kshatriya's case too) the jyotistoma itself is said to be the agnistoma.
+
+<!-- P3301100 -->
+English Translation
+
+<!-- P3301101 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य षट्त्रिंशाध्याये चतुर्थः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya ṣaṭtriṃśādhyāye caturthaḥ khaṇḍaḥ*) Thus, in the Aitareya Brahmana commentary, Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya, the fourth section in the thirty-sixth chapter.
+
+<!-- P3301102 -->
+इति श्रीमद्राजाधिराजपरमेश्वर वैदिकमार्गप्रवर्तक वीरबुक्कणसाम्राज्यधुरंधर सायणाचार्यकृतावैतरेयब्राह्मणभ्याष्ये षट्त्रिंशाध्यायः समाप्तः (*iti śrīmadrājādhirājaparameśvara vaidikamārgapravartaka vīrabukkaṇasāmrājyadhurandhara sāyaṇācāryakṛtāvaitareyabrāhmaṇabhyāṣye ṣaṭtriṃśādhyāyaḥ samāptaḥ*) Thus, in the Aitareya Brahmana commentary made by Sayanacharya, upholder of the empire of Vira Bukkana, promoter of the Vedic path, king of kings and supreme lord, the thirty-sixth chapter is concluded.
+
+<!-- P3301103 -->
+Here the fourth section in the thirty-sixth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301104 -->
+The thirty-sixth chapter is concluded.
+
+<!-- P3301105 -->
+अथैतरेयब्राह्मणे सप्तत्रिंशाध्याये प्रथमः खंडः (*athaitareyabrāhmaṇe saptatriṃśādhyāye prathamaḥ khaṇḍaḥ*) Now, in the Aitareya Brahmana, the first section in the thirty-seventh chapter.
+
+<!-- P3301106 -->
+The first section in the thirty-seventh chapter of the Aitareya Brahmana.
+
+<!-- P3301107 -->
+[The second anointing and so on stated for the king]
+
+<!-- P3301108 -->
+[The materials necessary for the second anointing]
+
+<!-- P3301109 -->
+स्तुतशस्त्रविशेषोऽस्य क्षत्रियस्योपवर्णितः (*stutaśastraviśeṣo 'sya kṣatriyasyopavarṇitaḥ*) The special feature of the stutas and shastras of this kshatriya has been described.
+
+क्रतौ समाप्तेऽथ पुनरभिषेकोऽत्र वर्ण्यते (*kratau samāpte 'tha punarabhiṣeko 'tra varṇyate*) Now, the sacrifice having ended, the second anointing is described here.
+
+<!-- P3301110 -->
+In the previous chapter some special matters concerning the stuta and shastra mantras in the sacrifice performed by the kshatriya were stated. Now, after the kshatriya king has performed and completed the sacrifice that he undertakes, he must perform the rite called the second anointing (punarabhisheka). Its procedures will now be told.
+
+<!-- P3301111 -->
+अथातः पुनरभिषेकस्यैव (*athātaḥ punarabhiṣekasyaiva*) Now next, of the second anointing alone.
+
+<!-- P3301112 -->
+अथैनमभिषेकं प्रतिजानीते (*athainamabhiṣekaṃ pratijānīte*) He announces this anointing.
+
+अथ क्रतुसमाप्त्यनंतरं यतः क्षत्रियोऽभिषेकमर्हति (*atha kratusamāptyanantaraṃ yataḥ kṣatriyo 'bhiṣekamarhati*) Now, after the completion of the sacrifice, since the kshatriya is entitled to the anointing,
+
+अतः कारणात्पुनरपिभिषेकस्यैव विधिरुच्यत इति शेषः (*ataḥ kāraṇātpunarapibhiṣekasyaiva vidhirucyata iti śeṣaḥ*) for that reason the rule of the second anointing alone is stated; this is the completion of the sentence.
+
+राज्ञः पूर्वमभिषिक्तत्वादयं पुनरभिषेको भवति (*rājñaḥ pūrvamabhiṣiktatvādayaṃ punarabhiṣeko bhavati*) Because the king was anointed before, this is a second anointing.
+
+इतरस्यापि क्षत्रियस्य माहेंद्रग्रहाय प्रस्तुते साम्न्नभिषेकस्याध्वर्यवस्य विद्यमानत्वादयं पुनरभिषेको भवति (*itarasyāpi kṣatriyasya māhendragrahāya prastute sāmnnabhiṣekasyādhvaryavasya vidyamānatvādayaṃ punarabhiṣeko bhavati*) For another kshatriya too, because an anointing exists in connection with the Mahendra graha being taken up, this is a second anointing. **NOTE**
+
+<!-- P3301113 -->
+He tells the procedure of the second anointing. After the kshatriya king has performed and completed a sacrifice, he must perform the rite called the second anointing. Now that rite will be told. Although the sacramental rite called coronation (pattabhisheka) was performed for a king when he first ascended the throne, now that he has completed the sacrifice, he must perform the sacramental rite called the second anointing. This is a custom that has come down from ancient times.
+
+<!-- P3301114 -->
+स्तूयते ह वा अस्य क्षत्रं यो दीक्षते क्षत्रियः सन्न यदावभृथादुदेत्यानूबंध्ययेष्ट्वोदवस्यत्यथैनमुदवसानीयायां संस्थितायां पुनरभिषिंचंति (*stūyate ha vā asya kṣatraṃ yo dīkṣate kṣatriyaḥ sanna yadāvabhṛthādudetyānūbandhyayeṣṭvodavasyatyathainamudavasānīyāyāṃ saṃsthitāyāṃ punarabhiṣiñcanti*) The kshatra of him who, being a kshatriya, takes the consecration is indeed praised; when he comes up from the avabhrtha bath, having sacrificed with the anubandhya, he finishes with the udavasaniya; then, the udavasaniya being completed, they anoint him again.
+
+<!-- P3301115 -->
+तं विधत्ते (*taṃ vidhatte*) He prescribes it.
+
+यः पुमान् क्षत्रियः संदीक्षते दीक्षां प्राप्नोति (*yaḥ pumān kṣatriyaḥ sandīkṣate dīkṣāṃ prāpnoti*) The man who, being a kshatriya, takes the consecration, obtains the consecration.
+
+अस्य क्षत्रस्य पुरुषस्य क्षत्रं सर्वेषां प्राणिनां क्षतात्त्राणनं सूयते प्रवर्ततेऽस्मात्स क्षत्रियो यदावभृथादुदेत्यावभृथाख्यं कर्म समाप्तं कृत्वा ततोऽनूबंध्याख्यया कयाचित्पशुस्थानीययेष्ट्या यागं कृत्वा पश्चादुदवस्यत्युदवसानीयाख्ययेष्ट्या कर्मावसानं करोति (*asya kṣatrasya puruṣasya kṣatraṃ sarveṣāṃ prāṇināṃ kṣatāttrāṇanaṃ sūyate pravartate 'smātsa kṣatriyo yadāvabhṛthādudetyāvabhṛthākhyaṃ karma samāptaṃ kṛtvā tato 'nūbandhyākhyayā kayācitpaśusthānīyayeṣṭyā yāgaṃ kṛtvā paścādudavasyatyudavasānīyākhyayeṣṭyā karmāvasānaṃ karoti*) The kshatra of this man, the protection of all beings from injury, proceeds from him; that kshatriya, when he comes up from the avabhrtha, having completed the rite called avabhrtha, then having sacrificed with an ishti called anubandhya, which stands in the place of the animal rite, afterwards finishes the rite with the ishti called udavasaniya.
+
+अथ तदानीमेनं क्षत्रियमुदवसानीयेष्ट्या समाप्तायां पुनरपि कर्मांगत्वेनर्त्विजोऽभिषिंचेयुः (*atha tadānīmenaṃ kṣatriyamudavasānīyeṣṭyā samāptāyāṃ punarapi karmāṅgatvenartvijo 'bhiṣiñceyuḥ*) Then, at that time, the udavasaniya ishti being completed, the priests should anoint this kshatriya again, as a part of the rite.
+
+<!-- P3301116 -->
+When one who is a kshatriya (the king) performs a sacrifice, he first takes the consecration for performing the sacrifice. That is, he is bound by the consecration through certain sacramental acts such as the diksaniya ishti. Afterwards he completes the sacrifice he has undertaken and takes the avabhrtha bath. Afterwards he performs the sacrifice called anubandhya, an ishti connected with the animal. Afterwards he performs the ishti called udavasaniya, to be done at the end of the sacrifice, and also completes the sacrifice. Afterwards, that is, after the kshatriya has performed and completed the udavasaniya ishti that ends the sacrifice, the priests have the king perform the anointing that forms a part of this sacrifice. This is called the second anointing. This is a part of the rite that the king must perform at the end of the sacrifice.
+
+<!-- P3301117 -->
+तस्यैते पुरस्तादेव संभारा उपक्लृप्ता भवंत्यौदुंबर्या संदी तस्यै प्रादेशमात्राः पादाः सुररत्निमात्राणि (*tasyaite purastādeva sambhārā upaklṛptā bhavantyaudumbaryā sandī tasyai prādeśamātrāḥ pādāḥ suraratnimātrāṇi*) These materials of his are made ready beforehand: a seat of udumbara wood; its legs are a span in measure; the (pieces) are a ratni in measure; **NOTE**
+
+मौंजं विवंशं (*mauñjaṃ vivaṃśaṃ*) A cord of munja grass, the vivamsa,
+
+तस्मिन्नेऽस्मिंश्चनुसेऽस्मातयूनि निषुतानि भवंति दधि मधु सर्पिरातसवर्षा आपः शष्पाणि च तोक्मानि च सुरा दूर्वा (*tasminne 'smiṃścanuse 'smātayūni niṣutāni bhavanti dadhi madhu sarpirātasavarṣā āpaḥ śaṣpāṇi ca tokmāni ca surā dūrvā*) and in it are poured eight-part things: curds, honey, ghee, water from rain in sunshine, shoots and sprouts, sura and durva grass.
+
+<!-- P3301118 -->
+तस्याभिषेकसाधनानि विधत्ते (*tasyābhiṣekasādhanāni vidhatte*) He prescribes the means of that anointing.
+
+तस्य पुनरभिषेकस्यैते वक्ष्यमाणाः संभाराः संपादनीया प्रस्यविशेषाः पुरस्तादेवोपक्लृप्ता अभिषेककालात्प्रागेव संपादिता भवेयुः (*tasya punarabhiṣekasyaite vakṣyamāṇāḥ sambhārāḥ sampādanīyā prasyaviśeṣāḥ purastādevopaklṛptā abhiṣekakālātprāgeva sampāditā bhaveyuḥ*) Of that second anointing these materials, to be mentioned, are to be provided; the particular things should be made ready beforehand, procured even before the time of the anointing.
+
+के वस्तुविशेषाः संपादनीया इत्यभिधीयंते (*ke vastuviśeṣāḥ sampādanīyā ityabhidhīyante*) What particular things are to be provided is now stated.
+
+उदुंबरकाष्ठैर्निर्मिता काचिदासंदी (*udumbarakāṣṭhairnirmitā kācidāsandī*) A certain seat (asandi) made of udumbara wood.
+
+तस्यै तस्या आसंद्याष्टत्वाः पादाः प्रादेशपरिमिताः (*tasyai tasyā āsandyāṣṭatvāḥ pādāḥ prādeśaparimitāḥ*) The legs of that seat are measured by a span. **NOTE**
+
+तेषां पादानां शिरस्युपरिभागेवस्थितानि शीर्षण्यास्यक्त्रियर्गवस्थितानि काष्ठास्यनूच्यानि तानि शीर्षण्यासूचास्यगत्निपरिमितानि (*teṣāṃ pādānāṃ śirasyuparibhāgevasthitāni śīrṣaṇyāsyaktriyargavasthitāni kāṣṭhāsyanūcyāni tāni śīrṣaṇyāsūcāsyagatniparimitāni*) Of those legs, the pieces set at the upper part of the top, the head-pieces, are measured by an aratni. **NOTE**
+
+प्रादेशद्वयमरत्निः (*prādeśadvayamaratniḥ*) Two spans make an aratni.
+
+विविधं वयनं गज्जूनामोऽप्रोतरूपेण संयोजनम् (*vividhaṃ vayanaṃ gajjūnāmo 'protarūpeṇa saṃyojanam*) Vivamsa is a varied weaving, a joining together in the form of interlacing. **NOTE**
+
+तच्च मौंजं मुंजतृणेन निर्मितम् (*tacca mauñjaṃ muñjatṛṇena nirmitam*) And that is made of munja, of munja grass.
+
+ईदृश्या आसंद्या उपर्यास्तरणं व्याघ्रचर्म (*īdṛśyā āsandyā uparyāstaraṇaṃ vyāghracarma*) Over such a seat the spread is a tiger skin.
+
+वध्यादिप्रक्षेपार्थः प्राढ उदुंबरकाष्ठनिर्मितश्चमसः (*vadhyādiprakṣepārthaḥ prāḍha udumbarakāṣṭhanirmitaścamasaḥ*) For putting in the curds and the rest, a large cup made of udumbara wood.
+
+तथा काचित्सूक्ष्मोदुंबरशाखा (*tathā kācitsūkṣmodumbaraśākhā*) Likewise a certain slender udumbara branch.
+
+तस्मिन्नेतस्मिन्नौदुंबरे प्रौढे चमसे वक्ष्यमाणदध्यादिद्रव्याण्यष्टातयूनि (*tasminnetasminnaudumbare prauḍhe camase vakṣyamāṇadadhyādidravyāṇyaṣṭātayūni*) In that large udumbara cup the substances to be mentioned, curds and the rest, having eight parts.
+
+अथ द्वितयत्रितयोदिवस्संख्यया अवयवे तयबिति सूत्रेण तयप्प्रत्ययः (*atha dvitayatritayodivassaṅkhyayā avayave tayabiti sūtreṇa tayappratyayaḥ*) Now, by the rule that the affix tayap comes after a number to denote a part, the affix tayap is added.
+
+अष्टसंख्याका अवयवा येषां दध्यादीनां तान्यष्टातयानि (*aṣṭasaṅkhyākā avayavā yeṣāṃ dadhyādīnāṃ tānyaṣṭātayāni*) Those curds and the rest of which the parts are eight in number are "ashtatayani".
+
+दीर्घश्छांदसः (*dīrghaśchāndasaḥ*) The lengthening is Vedic usage.
+
+तानि च निषुतानि नितरां सुतानि प्रक्षिप्तानि भवंति (*tāni ca niṣutāni nitarāṃ sutāni prakṣiptāni bhavanti*) And they are "nishutani", that is, thoroughly poured, cast in.
+
+चमसे प्रक्षेपोऽप्यष्ट द्रव्याणि कानीति तान्युच्यंते (*camase prakṣepo 'pyaṣṭa dravyāṇi kānīti tānyucyante*) What the eight substances to be cast into the cup are, those are stated.
+
+दधि मधु सर्पिरित्येतानि त्रीणि प्रसिद्धानि (*dadhi madhu sarpirityetāni trīṇi prasiddhāni*) Curds, honey and ghee: these three are well known.
+
+आतपयुक्त वर्षभवा आतपवर्ष्यास्तादृश्य आपश्चतुर्थं द्रव्य (*ātapayukta varṣabhavā ātapavarṣyāstādṛśya āpaścaturthaṃ dravya*) Water that is rain-born together with sunshine, that is, sunshine-rain waters of that kind, is the fourth substance.
+
+शष्पाणि श्यामतृणानि पंचमं द्रव्यम् (*śaṣpāṇi śyāmatṛṇāni pañcamaṃ dravyam*) Shashpani, dark-green grass, is the fifth substance.
+
+तोक्मान्यंकुराणि षष्ठं द्रव्यम् (*tokmānyaṅkurāṇi ṣaṣṭhaṃ dravyam*) Tokmani, sprouts, is the sixth substance.
+
+सुरा दूर्वेति द्रव्यद्वयं प्रसिद्धम् (*surā dūrveti dravyadvayaṃ prasiddham*) Sura and durva: these two substances are well known.
+
+<!-- P3301119 -->
+He explains the materials and requisites needed for the anointing. The substances and requisites needed for this rite called second anointing must be got ready beforehand. They are as follows. An asandi made of the tree called udumbara, that is, a four-legged stool or seat (Stool). It must have four legs. These legs must be pradesa-matra, that is, one span in length. (Pradesa means the distance between the thumb and the little finger when the palm is spread out.) The upper part must be one cubit. Aratni means twice the pradesa. For these legs there must be a rope made of the grass called maunja, a kind of darbha. For spreading over this seat there must be a tiger skin. For putting in substances such as curds there must be a cup (camasa vessel) made of udumbara wood. Likewise there must also be a small udumbara branch (a sword). In the udumbara camasa vessel mentioned above, eight kinds of substances such as curds must be put. These eight substances are: curds, honey and ghee; these three are well-known substances, that is, known to everyone. Rain water that falls while the sun is shining; this is the fourth substance. Grass that is green and dark (tender), the ear of the barley grain; mudka and the grass durva; these are the eight substances.
+
+**Progress note:** Done through PDF page 262
