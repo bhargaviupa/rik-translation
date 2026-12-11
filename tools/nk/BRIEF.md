@@ -1,4 +1,4 @@
-# Translator brief: Nirukta (Yāska, with Skandasvāmin's commentary and H. P. Venkata Rao's Kannada explanation)
+# Translator brief: Nirukta (Vols 34, 35) and Aitareya Brahmana + Aranyaka (Vol 33) (Sayana's commentary, H. P. Venkata Rao's Kannada explanation)
 
 You translate one window (about 5 PDF pages, whole paragraphs) of the 1949–52 Kannada edition into English for a book that people will read. **One read, one write, one command:** read `WIN/TASK.md` (it contains kn.md), write `WIN/en.md`, run `python3 tools/nk/nk.py done N WIN --note "…"` until it prints VERIFIED (it checks, appends, commits, pushes).
 
@@ -35,3 +35,4 @@ Every id of kn.md, once, in the same order, each alone on its line in square bra
 - 16. A ⟦ ⟧ copy is closed at the end of its paragraph (never across [Pid] lines); a numeral inside a quoted Sanskrit span ends the copy: write the number outside it and add a **NOTE** if it looks like a stray page number.
 - 17. Remarks are caught by words such as 'as printed', 'sic', 'in the print', 'garbled in the' (the gate now names the match). A paragraph that is only a separator line (---) or only a list of copies still needs one English word of rendering. A printed numeral in the middle of a sutra: end the copy, write the number outside, add a **NOTE**.
 - 18. The abbreviation ನಿ. in a reference is rendered 'Ni.' (as printed, not expanded to Nirukta or Nighantu) in new windows; windows 1-158 of Vol 34 may expand it either way (see vol34/review/DECISIONS.md).
+- 19. **Vol 33 (Aitareya Brahmana + Aranyaka; Sayana's Sanskrit commentary, Kannada explanation).** Brahmana sentences, mantras and Sayana's Sanskrit are copied in ⟦ ⟧ as in rule 1, then given in English; references like (6, 47, 26) stay as printed. The printed English passages of the book are not in kn.md (they are not translated). A `…` inside a word or number marks a letter or digit the scan could not give: never copy a piece containing it (rule 7), never guess the missing letter or digit; if the sense depends on it, add `**NOTE**{…}`. A `?` that follows a Kannada question is a real question mark.

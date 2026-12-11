@@ -8,6 +8,8 @@
 Rules: the translator never types Devanagari/IAST; Sanskrit is copied from kn.md inside ⟦ ⟧ (script converts); numbers as printed."""
 import os, re, sys, json, glob, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+WORK = {33: ('Aitareya', 'Aitareya Brahmana and Aranyaka')}   # vol -> (file prefix, title); default Nirukta
+def wname(n): return WORK.get(n, ('Nirukta', 'Nirukta'))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'rv')); sys.path.insert(0, os.path.join(ROOT, 'publish', 'tools', 'translit'))
 KN = 'ಀ-೿'
 KDIG = str.maketrans('೦೧೨೩೪೫೬೭೮೯', '0123456789')
@@ -16,7 +18,7 @@ END = tuple('.।॥?:”’)]!;')
 def paths(n):
     v = f'vol{n}'; d = os.path.join(ROOT, v)
     return dict(d=d, pages=os.path.join(d, 'work', 'scan_pages'), nk=os.path.join(d, 'nk'), win=os.path.join(d, 'nk', 'windows.json'),
-                work=os.path.join(d, 'nk', 'work'), en=os.path.join(d, f'Nirukta_Vol{n}_English_Translation.md'), review=os.path.join(d, 'review'))
+                work=os.path.join(d, 'nk', 'work'), en=os.path.join(d, f'{wname(n)[0]}_Vol{n}_English_Translation.md'), review=os.path.join(d, 'review'))
 
 def read_pages(n):
     P = paths(n); out = []
@@ -28,11 +30,27 @@ def read_pages(n):
         out.append((pg, head, paras))
     return out
 
+def clean_marks(n, out):
+    # the translator never sees '?' marks: [?] and ? inside Kannada text become '…' (a lost letter); logged per page
+    P = paths(n); log = []; res = []
+    for pg, head, paras in out:
+        c = 0; new = []
+        for p in paras:
+            q, k = re.subn(r'\[\?\]|(?<=[' + KN + r'\d-])\?|\?(?=[' + KN + r'\d-])', '…', p); c += k; new.append(q)
+        if c: log.append((pg, c))
+        res.append((pg, head, new))
+    os.makedirs(P['review'], exist_ok=True)
+    open(os.path.join(P['review'], 'marks_replaced.tsv'), 'w').write('pdf_page\tmarks_replaced_by_ellipsis\n' + ''.join(f'{a}\t{b}\n' for a, b in log))
+    return res
+
 def plan(n, letters=9000, keep=0):
     P = paths(n); os.makedirs(P['nk'], exist_ok=True)
     paras = []   # [pdf_page, text]
-    for pg, head, ps in read_pages(n):
+    skipped = []
+    for pg, head, ps in clean_marks(n, read_pages(n)):
         for i, p in enumerate(ps):
+            kk = len(re.findall('[' + KN + ']', p)); ll = len(re.findall('[A-Za-z]', p))
+            if n in WORK and ll > 3 * kk and ll > 20: skipped.append((pg, ll)); continue   # printed English of the book
             if i == 0 and paras and not paras[-1][1].rstrip().endswith(END) and not re.match(r'\s*(ಅಥ|ಇತಿ)\b', p):
                 paras[-1][1] += ' ' + p; paras[-1][2] = pg     # sentence continues over the page break
             else: paras.append([pg, p, pg])
@@ -48,6 +66,9 @@ def plan(n, letters=9000, keep=0):
             wins.append(cur); cur = []; size = 0
         cur.append({'id': f'P{n}{k:05d}', 'p0': pg0, 'p1': pg1, 'kn': text}); size += len(text)
     if cur: wins.append(cur)
+    os.makedirs(P['review'], exist_ok=True)
+    open(os.path.join(P['review'], 'english_paragraphs_not_translated.tsv'), 'w').write('pdf_page\tlatin_letters\n' + ''.join(f'{a}\t{b}\n' for a, b in skipped))
+    print(len(skipped), 'printed-English paragraphs left out')
     json.dump({'vol': n, 'windows': wins}, open(P['win'], 'w', encoding='utf-8'), ensure_ascii=False)
     print(f'vol{n}: {len(paras)} paragraphs, {len(wins)} windows (about {letters} letters)')
 
@@ -136,7 +157,7 @@ def done(n, wd, note=''):
         t = re.sub(r'\*\*NOTE\*\*\{[^}]*\}', '**NOTE**', t)
         t = re.sub(r'⟦([^⟧]*)⟧', convert_seg, t)
         out.append(f"\n<!-- {p['id']} -->\n{t}\n")
-    txt = open(P['en'], encoding='utf-8').read() if os.path.exists(P['en']) else f'# Nirukta, Vol {n}: English translation\n'
+    txt = open(P['en'], encoding='utf-8').read() if os.path.exists(P['en']) else f'# {wname(n)[1]}, Vol {n}: English translation\n'
     txt = re.sub(r'\n\*\*Progress note:\*\*.*\n?$', '\n', txt).rstrip('\n') + '\n' + ''.join(out)
     txt += f"\n**Progress note:** Done through PDF page {w[-1]['p1']}\n"
     open(P['en'], 'w', encoding='utf-8').write(txt)
@@ -145,7 +166,7 @@ def done(n, wd, note=''):
         with open(os.path.join(P['review'], 'notes.tsv'), 'a', encoding='utf-8') as f:
             for i, q in notes: f.write(f'{i}\t{q}\n')
     subprocess.run(['git', 'add', '-f', P['en'], P['review'], wd], cwd=ROOT)
-    subprocess.run(['git', 'commit', '-qm', f"Nirukta Vol {n}: window {k} (PDF pp. {w[0]['p0']}-{w[-1]['p1']}) {note}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01CtcBQU9fhhWSHdfh1kPHLv"], cwd=ROOT)
+    subprocess.run(['git', 'commit', '-qm', f"{wname(n)[0]} Vol {n}: window {k} (PDF pp. {w[0]['p0']}-{w[-1]['p1']}) {note}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01CtcBQRDtsF3NoPxUgWfH8U"], cwd=ROOT)
     r = subprocess.run(['git', 'push', '-q', 'origin', 'HEAD'], cwd=ROOT, capture_output=True, text=True)
     print('VERIFIED' if r.returncode == 0 else 'PUSH FAILED ' + r.stderr[-200:], f'window {k}')
 
@@ -161,7 +182,7 @@ def render(n, k, wd):
 
 def rebuild(n):
     """Regenerate the English file from the en.md of every finished window (the en.md files are the source; repairs are made there)."""
-    P = paths(n); d = state(n)[1]; txt = f'# Nirukta, Vol {n}: English translation\n'; last = 0
+    P = paths(n); d = state(n)[1]; txt = f'# {wname(n)[1]}, Vol {n}: English translation\n'; last = 0
     for k in range(1, d + 1):
         o, last = render(n, k, os.path.join(P['work'], f'w{k:04d}')); txt += o
     open(P['en'], 'w', encoding='utf-8').write(txt + f'\n**Progress note:** Done through PDF page {last}\n'); print('rebuilt', d, 'windows')

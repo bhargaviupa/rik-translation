@@ -1,0 +1,13 @@
+652	ಚತುರ್ಥಪಾದಂ ವ್ಯಾಚಷ್ಟೇ	ನಿಷ್ಠೀವನಾದಿ	ನಿಷ್ಠ್ಯೀವನಾದಿ (ink blob after ಷ್ಠೀ ignored)	70
+652	ಶುದ್ಧಿಹೇತುತ್ವಾದಯಂ	ತತ್ತತ್ಕರ್ಮಸು	blob before ರ್ಮ ignored; a letter may be hidden	65
+652	ವಿಹಿತಾಃ ಸತ್ಕೋಽ	ಸತ್ಕೋಽನುಷ್ಠಾನ	ಸತ್ಕರ್ಮೋಽನುಷ್ಠಾನ (blob under ಕೋ)	60
+652	ವಿಹಿತಾಃ ಸತ್ಕೋಽ	ಹರಿಚ್ಛಬ್ದೇನೋಚ್ಯಂತೇ	ಹರಿಚ್ಭಬ್ದೇನೋಚ್ಯಂತೇ	75
+652	ಸಂಚಾರಾತ್ತತ್ರಾಽಽವಿಷ್ಟತ್ವಮ್	ಕೃತವತ್ಕಃ	ಕೃತವತ್ಸಃ (blob near ತ್ಕಃ)	60
+652	ಸಂಚಾರಾತ್ತತ್ರಾಽಽವಿಷ್ಟತ್ವಮ್	ಅಪಿಪಕ್ಷ್ಯಾದಿ	blob before ದಿ ignored; a letter may be hidden	65
+652	ರೂಪೇಣ ನರಕಜನ್ಮಾನುಭವಂತಿ	ಚತುರ್ಥಭಾಗವರ್ತಿನಸ್ಚ	ಚತುರ್ಥಭಾಗವರ್ತಿನಶ್ಚ (blob between ನಸ್ and ಚ)	55
+652	ರೂಪೇಣ ನರಕಜನ್ಮಾನುಭವಂತಿ	ಸತ್ಕ ಉತ್ತಮ	ಸತ್ಕಾ ಉತ್ತಮ or ಸತ್ಕಃ ಉತ್ತಮ (blob/tail after ಕ)	55
+652	ಲೋಕಪ್ರಾಪ್ತ್ಯರ್ಥಮಗ್ನಿ	ಪ್ರಾಪ್ತ್ಯರ್ಥ	blob before ರ್ಥ ignored; a letter may be hidden	65
+652	ತ್ರೇಣೋಕ್ತತ್ವಾದ್ವೈದಿಕಮೇತಂ	ವೈದಿಕ	blob after ವೈ ignored; a letter may be hidden	70
+652	642 ಸಾಯಣಭಾಷ್ಯಸಹಿತಂ	ಅಧ್ಯಾಯ ೩	ಅಧ್ಯಾಯ ೨ (digit shape unusual)	70
+652	ಜನರು ಶ್ರದ್ಧಾಸಂಪನ್ನರಾಗಿ	ಉತ್ತಲೋಕವನ್ನು	ಉತ್ತರಲೋಕವನ್ನು (second ತ looks subscript)	60
+652	The character of the three	306	300 (last digit printed G-like 6)	85

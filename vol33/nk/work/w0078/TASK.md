@@ -1,0 +1,80 @@
+# Window 78 of 180 (vol 33), 20 paragraphs, PDF pages 480-486
+
+Read tools/nk/BRIEF.md once. Source: `/home/user/rik-translation/vol33/nk/work/w0078/kn.md`. Write `/home/user/rik-translation/vol33/nk/work/w0078/en.md`, then run
+`python3 tools/nk/nk.py done 33 /home/user/rik-translation/vol33/nk/work/w0078 --note "what the window covers"` until it prints VERIFIED.
+
+## End of what is already translated (context only, do not repeat)
+<!-- P3302124 -->
+He praises all the 25 verses in this sukta. In this sukta there are 25 verses in all. In the body of a man too there are 25 members in all. They are these: fingers of the hands 10, toes of the feet 10, 2 thighs, 2 hands, 1 self; all these together make 25 members. Since the two have likeness, these 25 verses indicate the 25 members of the man.
+<!-- P3302125 -->
+अथो पंचविंशं वा एतदहः पंचविंश एतस्याह्नः स्तोमस्तत्समेन समं प्रतिपद्यते तस्माद्द्वे एव पंच- विंशतिर्भवंति (*atho pañcaviṃśaṃ vā etadahaḥ pañcaviṃśa etasyāhnaḥ stomastatsamena samaṃ pratipadyate tasmāddve eva pañca- viṃśatirbhavanti*) And further, this day is twenty-fold; the stoma of this day is twenty-fifth; the equal is obtained by the equal; therefore there are two twenty-fives.
+<!-- P3302126 -->
+प्रकारांतरेण तां संख्यां प्रशंसति (*prakārāntareṇa tāṃ saṅkhyāṃ praśaṃsati*) In another way he praises that number. अथो आपि चेत्यर्थः (*atho āpi cetyarthaḥ*) Atho means "and also". यन्महा- प्रताख्यमहस्तदेतत्पंचविंशतिसंख्योऽपेतमेव (*yanmahā- pratākhyamahastadetatpañcaviṃśatisaṅkhyo 'petameva*) The day called Mahavrata is itself endowed with the number twenty-five. तत्कथमिति तदुच्यते (*tatkathamiti taducyate*) How is that? It is said: एतस्याह्नो यः स्तोमः सामगैः स्तोत्रकाले तृचस्याऽऽवृत्या संपद्यते सोऽयं त्रिवृत्पंच- दशादिरूपो न भवति किंतु पंचविंशस्त्रस्मात्कारणात्पंचविंशतिसंख्यया समेन सूक्तेन पंचविशस्तोमयुक्तं समं तदपः प्राप्नोतीति तस्मादेतदहः सूक्तं चेत्युभयं समं (*etasyāhno yaḥ stomaḥ sāmagaiḥ stotrakāle tṛcasyā ' 'vṛtyā sampadyate so 'yaṃ trivṛtpañca- daśādirūpo na bhavati kintu pañcaviṃśastrasmātkāraṇātpañcaviṃśatisaṅkhyayā samena sūktena pañcaviśastomayuktaṃ samaṃ tadapaḥ prāpnotīti tasmādetadahaḥ sūktaṃ cetyubhayaṃ samaṃ*) the stoma of this day, which is produced by the Samaveda singers at the time of the stotra through the repetition of a tricha, is not of the form trivrit, panchadasha and so on, but is twenty-fold; for that reason, the day, joined with the twenty-five-fold stoma, obtains equality through the equal sukta of the number twenty-five; therefore this day and the sukta, both, are equal; तस्मादेते द्वे अहः सूक्ते पंचविंशतिसंख्याप्रयुक्ते एव भवतः (*tasmādete dve ahaḥ sūkte pañcaviṃśatisaṅkhyāprayukte eva bhavataḥ*) therefore these two, the day and the sukta, are connected with the number twenty-five. अन्यथा साम्यासंभवात् (*anyathā sāmyāsambhavāt*) Otherwise equality would be impossible. भवंतीति बहुवचनं तु सूक्तगतानामृचां स्तोत्रगतानां चापेक्षया दृष्टव्यम् (*bhavantīti bahuvacanaṃ tu sūktagatānāmṛcāṃ stotragatānāṃ cāpekṣayā dṛṣṭavyam*) But the plural in "bhavanti" is to be seen with regard to the verses belonging to the sukta and those belonging to the stotra.
+<!-- P3302127 -->
+He explains this number 25 in another way. The day on which the Mahavrata is performed also has the name Panchavimsha (twenty-fifth), because on this day, when the Samagas chant the stoma, they chant 25 stotras (verses) by repetition of some trichas. In the sukta also there are 25 verses and the stotras are 25 (since the two are equal), so this day has the name Panchavimsha-ahah. The number of stotras trivrit, panchadasha and so on, as in other places, is not found here.
+<!-- P3302128 -->
+तास्त्रिः प्रथमया त्रिरुत्तमयैकयूनत्रिंशन्यूनाक्षरा विराण्यूने वै रेतः सिच्यते न्यूने प्राणान्यूनेऽन्नाद्यं प्रतिष्ठितमेतेषां कामूनामवरुद्ध्यै (*tāstriḥ prathamayā triruttamayaikayūnatriṃśanyūnākṣarā virāṇyūne vai retaḥ sicyate nyūne prāṇānyūne 'nnādyaṃ pratiṣṭhitameteṣāṃ kāmūnāmavaruddhyai*) Those, thrice with the first and thrice with the last, are twenty-nine; a virat of deficient syllables; in what is deficient seed is poured, in what is deficient the life-breaths, in what is deficient food is established; for the obtaining of these desires.
+<!-- P3302129 -->
+तस्मिन्सूक्ते प्रथमोत्तमयोर्ऋचोरावृत्तिविधिमभिप्रेत्य तदावृत्ति सहितां संख्यां प्रशंसति (*tasminsūkte prathamottamayorṛcorāvṛttividhimabhipretya tadāvṛtti sahitāṃ saṅkhyāṃ praśaṃsati*) With reference to the rule of repetition of the first and last verses in that sukta, he praises the number together with that repetition. ताः सूक्तगताः पंचविंशतिसंख्याका ऋचस्त्रिरावृत्त्रया प्रथमया त्रिरावृत्त्रया चोत्तमया सहिताः सत्रो मिलिता एकोनत्रिंशत्सं- ख्याकाः संपद्यंते (*tāḥ sūktagatāḥ pañcaviṃśatisaṅkhyākā ṛcastrirāvṛttrayā prathamayā trirāvṛttrayā cottamayā sahitāḥ satro militā ekonatriṃśatsaṃ- khyākāḥ sampadyante*) Those twenty-five verses belonging to the sukta, together with the first verse repeated thrice and the last verse repeated thrice, taken together, come to twenty-nine. एकयर्चा न संपूर्णा त्रिंशदित्येकयूनत्रिंशत् (*ekayarcā na sampūrṇā triṃśadityekayūnatriṃśat*) Not complete thirty by one verse: thus twenty-nine. त्रिंश- दक्षरा विराट् (*triṃśa- dakṣarā virāṭ*) "The virat has thirty syllables": इति श्रुतेर्विराट्छंदसस्त्रिंशत्संख्योऽपेतत्वादत्र त्रिंशत्संख्याया- मेकया न्यूनत्वादियमृक्संख्या न्यूनाक्षरा विराट् संपद्यते (*iti śrutervirāṭchandasastriṃśatsaṅkhyo 'petatvādatra triṃśatsaṅkhyāyā- mekayā nyūnatvādiyamṛksaṅkhyā nyūnākṣarā virāṭ sampadyate*) since by this scriptural text the virat metre is endowed with the number thirty, and here the number thirty is deficient by one, this number of verses becomes a virat of deficient syllables. लोकेऽपि न्यूने वै स्वल्प एव गर्भाशयो प्रजोत्पादनार्थं रेतः सिच्यते (*loke 'pi nyūne vai svalpa eva garbhāśayo prajotpādanārthaṃ retaḥ sicyate*) In the world too, in what is deficient, that is, in the small womb itself, seed is poured for the production of offspring. तथा स्वल्पे हृदय- पुंडरीके प्राणाः प्रतितिष्ठंति (*tathā svalpe hṛdaya- puṇḍarīke prāṇāḥ pratitiṣṭhanti*) So the life-breaths are established in the small lotus of the heart, स्वल्पे चोदरेन्नाद्यं प्रतिष्ठितं (*svalpe codarennādyaṃ pratiṣṭhitaṃ*) and food is established in the small belly. तस्मादियं न्यूना विराडेतेषां प्रजोत्पत्तिप्राणान्नप्रतिष्ठारूपाणां कामूनां प्राप्त्यै संपद्यते (*tasmādiyaṃ nyūnā virāḍeteṣāṃ prajotpattiprāṇānnapratiṣṭhārūpāṇāṃ kāmūnāṃ prāptyai sampadyate*) Therefore this deficient virat comes about for the obtaining of these desires, which take the form of the begetting of offspring and the establishment of life-breaths and food.
+
+## kn.md
+
+[P3302130] (PDF p. 480)
+ಈ ಸೂಕ್ತವನ್ನು (೨೫ ಋಕ್ಕುಗಳನ್ನು) ಪಠಿಸುವಾಗ ಮೊದಲನೆಯ ಮತ್ತು ಕೊನೆಯ ಋಕ್ಕುಗಳನ್ನು ಮೂರು ಮೂರಾವರ್ತಿ ಪಠಿಸುವುದರಿಂದ ಒಟ್ಟು ೨೯ ಋಕ್ಕುಗಳನ್ನು ಪಠಿಸಿದಂತಾಗುವುದು. ವಿರಾಟ್ಛಂದಸ್ಸಿನಲ್ಲಿ ೩೦ ಅಕ್ಷರಗಳಿದ್ದರೂ ಈ ಒಂದಕ್ಷರ ಕಡಿಮೆ ಇರುವ ೨೯ ಅಕ್ಷರಗಳಿಂದಲೇ ೩೦ ಅಕ್ಷರಗಳ ವಿರಾಟ್ಛಂಸ್ಸನ್ನು ಪಠಿಸಿದಂತಾಗು ವುದು. ಏಕೆಂದರೆ ಲೋಕವ್ಯವಹಾರದಲ್ಲಿ ಸ್ತ್ರೀಯೋನಿಯಲ್ಲಿ ವೀರ್ಯವನ್ನು ಸೇಚನೆ ಮಾಡುವಾಗ ಬಹಳ ಸ್ವಲ್ಪವೀರ್ಯ ವನ್ನು ಮಾತ್ರ ಮಾಡಲಾಗುವುದು ಮತ್ತು ಹೃದಯದಲ್ಲಿ ನೆಲಸಿರುವ ಪ್ರಾಣವಾಯುವು ಬಹು ಸ್ವಲ್ಪಮಾತ್ರವಿರುವುದು. ಉದರದಲ್ಲಿರುವ ಅನ್ನಾದ್ಯರೂಪವಾದ ಅಗ್ನಿಯು (ಜೀರ್ಣಿಸಲು ಸಹಕಾರಿಯಾದ ಅಗ್ನಿಯು) ಸ್ವಲ್ಪಮಾತ್ರವಾಗಿರುವುದು. ಅದರಂತೆಯೇ ಪಠಿಸಲ್ಪಡುವ ೨೯ ಅಕ್ಷರಗಳು ವಿರಾಟ್ಛಂದಸ್ಸಿನ ೩೦ ಅಕ್ಷರಗಳಿಗೆ ಸ್ವಲ್ಪಕಡಮೆಯಾಗಿಯೇ ೨೯ ಅಕ್ಷರ ಗಳಿರುವವು. ಇದರಿಂದೇನೂ ಬಾಧಕವಿಲ್ಲ. ಸ್ವಲ್ಪಕಡಿಮೆಯಾದ ಅಕ್ಷರಸಂಖ್ಯೆಯುಳ್ಳ ವಿರಾಟ್ಛಂದಸ್ಸಿನ ಪಠನದಿಂದಲೇ ಯಜಮಾನನು ಸಮಸ್ತ ಇಷ್ಟಾರ್ಥಗಳನ್ನೂ ಪಡೆಯುವನು.
+
+[P3302131] (PDF p. 480)
+ಏತಾನ್ಕಾಮಾನವರುಂಧೇ ಯ ಏವಂ ವೇದ ॥
+
+[P3302132] (PDF p. 480)
+ಯಥೋಕ್ತಾರ್ಥವೇದನಂ ಪ್ರಶಂಸತಿ—ಯಃ ಪುಮಾನೇವಮೃಗ್ಗತಾಮೇಕೋನತ್ರಿಂ ಶತ್ಸಂಖ್ಯಾಂ ವೇದ ಸ ಪುಮಾನುಕ್ತಾನ್ಕಾಮಾನಾಪ್ನೋತಿ । ವೇದನಮಾತ್ರೇಣ ಫಲಪ್ರಾಪ್ತಿರ್ಯಜು- ರ್ವೇದಾರ್ಥಪ್ರಕಾಶ ಉಪಪಾದಿತಾ ॥
+
+[P3302133] (PDF p. 480)
+ಮೇಲೆ ಹೇಳಿದ ವಿಷಯಗಳೆಲ್ಲವನ್ನೂ ತಿಳಿದು ಆದರಂತೆ ಆಚರಿಸುವ ಪುರುಷನು ಸಮಸ್ತ ಇಷ್ಟಾರ್ಥಗಳನ್ನೂ ಪಡೆಯುವನು
+
+[P3302134] (PDF p. 480)
+ತಾ ಅಭಿಸಂಪದ್ಯಂತೇ ಬೃಹತೀಂ ಚ ವಿರಾಜಂ ಚ ಛಂದೋ ಯ್ಯೈತ- ಸ್ಯಾಹ್ನಃ ಸಂಪತ್ತಾಮಥೋ ಅನುಷ್ಟುಭಮನುಷ್ಟುಬಾಯತನಾನಿ ಹ್ಯಾಜ್ಯಾನಿ ॥
+
+[P3302135] (PDF p. 480)
+ಪ್ರಕಾರಾಂತರೇಣ ಸೂಕ್ತಗತಾ ಋಚಃ ಪ್ರಶಂಸತಿ—ಯಾ ಋಚಃ ಸೂಕ್ತೇ ಪ್ರೋಕ್ತಾಃ ‘ ಅಗ್ನಿಂ ನರಃ ’ ಇತ್ಯಾದಿಕಾಸ್ತಾಃ ಸರ್ವಾ ಋಚೋ ಮಿಲಿತ್ವಾ ಬೃಹತ್ಯಾಖ್ಯಚ್ಛಂದೋಽಭಿಸಂಪದ್ಯತೇ (ಸ್ತ್ರೀ)। ತಥಾ ವಿರಾಡಾಖ್ಯಂ ಛಂಧೋಽಭಿಸಂಪದ್ಯತೇ (ಸ್ತ್ರೀ) ಏವಂ ಸತ್ಯೇತಸ್ಯ ಮಹಾವ್ರತಸ್ಯಾಹ್ನೋ- ಪೇಕ್ಷಿತಾ ಯಾ ಸಂಪತ್ತಾಂ ಪ್ರಾಪ್ತ್ತಾ ಭವಂತಿ । ತತ್ರಾಽಽದಾವಷ್ಟಾದಶಾನಾಮೃಚಾಂ ಸ್ವತ ಏವ ವಿರಾಡಭಿಸಂಪತ್ತಿಃ ಸಿದ್ಧಾ । ಯಾಸ್ತೂತ್ತರಾಃ ಸಪ್ತ ತ್ರಿಷ್ಟುಭಸ್ತಾಸು ಬೃಹತೀಛಂದಃ ಸಂಪಾದನೀ- ಯಮ್ । ಅಂತಿಮಾಯಾ ಋಚಸ್ತ್ರಿರಾವೃತ್ತ್ಯಾ ಸತ್ಯಾಂ ನವ ತ್ರಿಷ್ಟುಭಃ ಸಂಪದ್ಯಂತೇ । ತಾಸು ಪ್ರತ್ಯೇಕಮಷ್ಟಾಕ್ಷರೇಷ್ವತೀತೇಷ್ವವಶಿಷ್ಟಾ ನವ ಬೃಹತ್ಯೋ ಭವಂತಿ । ಅಪನೀತ (ತ್ರಾ) ಶ್ಚ ನವ- ಸಂಖ್ಯಾಕಾ ಅಷ್ಟಾಕ್ಷರಪಾದಾ ಮಿಲಿತ್ವಾ ದ್ವಾಸಪ್ತತಿರಕ್ಷರಾಣಿ ಸಂಪದ್ಯಂತೇ । ತತ್ ಷಟ್ತ್ರಿಂಶದಕ್ಷ- ರೋಪೇತೇ ದ್ವೇ ಬೃಹತ್ಯೌ ನಿಷ್ಪದ್ಯೇತೇ । ತದೇವಂ ಬೃಹತೀಛಂದಃ ಸಂಪತ್ತಿಃ । ಅಪಿ ಚೈವನಾ- ದ್ವ್ಯಾಯೋಮೃಚ್ಯನುಷ್ಟುಪ್ತ್ವಸ್ಯ ಸಂಪಾದಯಿತುಂ ಶಕ್ಯತ್ವಾತ್ತಾಃ ಸೂಕ್ತಗತಾ ಋಚೋಽನುಷ್ಟುಭ ಮಭಿಸಂಪದ್ಯಂತೇ । ಯದ್ಯಪ್ಯಾದ್ಯಾಯೋಸ್ತ್ರಯಸ್ತ್ರಿಂಶದಕ್ಷರತ್ವಾದೇಕಮಕ್ಷರಮನುಷ್ಟುಭೋಽಧಿಕಂ ತಥಾಪಿ ನೈತಾವತಾಽನುಷ್ಟುಪ್ತ್ವಂ ಹೀಯತೇ, “ ನ ವಾ ಏಕೇನಾಕ್ಷರೇಣ ಚ್ಛಂದಾಂಸಿ ವಿಯಂತಿ ನ ದ್ವಾಭ್ಯಾಮ್ ” ಇತಿ ಶ್ರುತೇಃ । ಯಥೈವಾಸ್ಯಾವ್ಯೃಚ್ಯಕ್ಷರತ್ರಯಾಧಿಕತ್ವೇಽಪಿ ವಿರಾಟ್ತ್ವಮನುಕ್ರಮ– ಣಿಕಾಕಾರ್ಯೈರುಕ್ತಮೇವಮೇಕಾಕ್ಷರಾಧಿಕ್ಯೇಽನುಷ್ಟುಪ್ತ್ವಂ ಕಿಂ ನ ಸ್ಯಾತ್ । ನ ಚೈತಾವತಾ ಪ್ರಯಾ– ಸೇನಾನುಷ್ಟುಪ್ಸಂಪಾದನೇ ಪ್ರಯೋಜನಾಭಾವಃ । ಯಸ್ಮಾದಾಜ್ಯಶಸ್ತ್ರಾಣ್ಯನುಷ್ಟುಬಾಶ್ರಿತಾನಿ ‘ ಪ್ರ ವೋ ದೇವಾಗ್ನಯೇ ’ (ಋ. ಸಂ. ಮ ೩ ಸೂ ೧೩ ಋ. ೧) ಇತ್ಯಾದೌ ತಥಾ ದೃಷ್ಟತ್ವಾ ತ್ತಸ್ಮಾದನು ಷ್ಟುಪ್ಸಂಪತ್ಯಾ ಪ್ರಶಸ್ತಮಿದಂ ಸೂಕ್ತಮಿತ್ಯಭಿಪ್ರಾಯಃ । ನನ್ವೇತತ್ಸೂಕ್ತಮನ್ನಾದ್ಯಕಾಮಸ್ಯ ವಿಧೀ– ಯತ ಇತಿ ಪುರುಷಾರ್ಥಮಿದಂ ತಥಾ ಕ್ರತ್ವರ್ಥ (ತ್ವ) ಮುಷ್ಯಸ್ಯ ಚೋದಕೇನ ಪ್ರಾಪಿತಮ್ । …ಥು ಹಿ–ಆಜ್ಯಪ್ರಉಗೇ ವಿಶ್ವಜಿತಿ ಪಂಚಮಾರಣ್ಯಕೇ ವಕ್ಷ್ಯ (ಕ್ಷ್ಯೇ) ತೇ । ವಿಶ್ವಜಿನ್ನಾಮ್ನ ಏಕಾಹಾ– ಚ್ಛಸ್ತ್ರದ್ವಯಮತಿದೇಷ್ಟವ್ಯಮಿತಿ ತಸ್ಯ ವಾಕ್ಯಸ್ಯಾರ್ಥಃ । ವಿಶ್ವಜಿತೋಽಗ್ನಿಂ ನರ ಇತಿ ಸೂತ್ರಕಾರೇಣಾ– ಭಿಧಾನಾದ್ವಿಶ್ವಜಿದ್ವಿಕೃತಿರೂಪೇ ಮಹಾವ್ರತೇಽಪಿ ತದೇವಾತಿದಿಶ್ಯತೇ । ತಸ್ಮಾದೇತ (ಕ) ಸ್ಯೈವಾಗ್ನಿಂ ನರಃ (ಋ. ಸಂ. ಮಂ. ೨ ಸೂ. ೧ ಋ. ೧) ಇತಿ ಸೂಕ್ತಸ್ಯ ಕ್ರತ್ವರ್ಥಂ (ರ್ಥತ್ವಂ) ಪುರುಷಾರ್ಥಂ ಚೇತ್ಯುಭಯವಿಧತ್ವಮನುಪಪನ್ನಮ್ । ನಾಯಂ ದೋಷಃ ದಧಿನ್ಯಾಯೇನೋಪಪತ್ತೇಃ ॥ ಸ ಚ ನ್ಯಾಯಶ್ಚತುರ್ಥಾಧ್ಯಾಯಸ್ಯ ತೃತೀಯಪಾದೇ ಚಿಂತಿತಃ ದಧ್ನಾ ತ್ವಿಂದ್ರಿಯಕಾಮಸ್ಯ ನಿತ್ಯ್ಯೋಽನ್ಯ ಉತ ತದ್ಧಿ । ಅನ್ಯಃ ಸ್ಯಾತ್ಪೂರ್ವವನ್ನೈವಂ ಸಂಯೋಗಸ್ಯ ಪೃಥಕ್ತ್ವತಃ ॥ ಅಗ್ನಿಹೋತ್ರೇ ಶ್ರೂಯತೇ—‘ದಧ್ನೇಂದ್ರಿಯ ಕಾಮಸ್ಯ ಜುಹುಯಾತ್ ’ ಇತಿ। ತತ್ರ ದಧ್ನಃ ಕಾಮ್ಯ– ತ್ವಾನ್ನಿತ್ಯೇಽಗ್ನಿಹೋತ್ರೇ ಪೂರ್ವವನ್ನ್ಯಾಯೇನ ನ ಪ್ರಯೋಕ್ತವ್ಯಂ ಕಿಂತ್ವನ್ಯದೇವ ಕಿಂಚಿದ್ದ್ರವ್ಯ– ಮಿತಿ ಚೇನ್ನೈವಮ್ । ‘ ದಧ್ನಾ ಜುಹೋತಿ ’ ಇತ್ಯಸ್ಮಿನ್ವಾಕ್ಯಾಂತರೇ ಕಾಮಸಂಯೋಗಮನುಪನ್ಯಸ್ಯ ನಿತ್ಯಹೋಮಸಂಯೋಗೇನ ದಧಿ ವಿಧಾನಾತ್। ತಸ್ಮಾದೇಕಸ್ಯಾಪಿ ದಧ್ನೋ ವಾಕ್ಯದ್ವಯೇನ ನಿತ್ಯತ್ವಂ ಕಾಮ್ಯತ್ವಂ ಚಾವಿರುದ್ಧಮ್ । ಏವಗ್ನಿಷೋಮಿಯಪಶೌ “ ಖಾದಿರೇ ಬಧ್ನಾತಿ ಖಾದಿರಂ ವೀರ್ಯ– ಕಾಮಸ್ಯ ಯೂಪಂ ಕುರ್ವೀತ ” ಇತ್ಯುದಾಹರಣೀಯಮ್ । ಆನೇನ ದಧಿನ್ಯಾಯೇನಾತ್ರಾಪಿ ಕಾಮ್ಯೇನ ‘‘ ಆಗ್ನಿಂ ನರೋ ದೀಧಿತಿಭಿರರಣ್ಯೋಃ ” (ಋ. ಸಂ- ಮ ೨ ಸೂ ೧ ಋ.) ಇತಿ ಸೂಕ್ತ ಪ್ರಯೋಗೇಣ ಪುರುಷಾರ್ಥೇನ ಕ್ರತುರಪಿ ನಿಷ್ಪದ್ಯತ ಇತ್ಯೇಕಸ್ಯೈವ ಸೂಕ್ತಸ್ಯ ಚೋದಕಪ್ರತ್ಯಕ್ಷ– ವಚನಾಭ್ಯಾಮುಭಯಾರ್ಥತ್ವಮವಿರುದ್ಧಮ್ ॥ ಆಗ್ನಿಂ ನರೋ ದಿಧಿತಿಭಿಃ ಎಂಬ ಈ ಸೂಕ್ತದಲ್ಲಿರುವ ಋಕ್ಕ್ಗಳು ಅಕ್ಷರ ಸಂಖ್ಯೆಯ ಪ್ರಯೋಗದಿಂದ (ಬದಲಿಸು ವುದರಿಂದ) ಬೃಹತೀ ಮತ್ತು ವಿರಾಟ್ ಛಂದಸ್ಸ್ನಗಳಾಗಿ ಪರಿವರ್ತಿತವಾಗಬಹುದು.  ಇದರಿಂದ ಮಹಾವ್ರತವೆಂಬ ದಿನಕೆ ಸರಿಯಾಗುವಂತೆ ಹೊಂದಿಕೊಳ್ಳುವವು ಮತ್ತು ಈ ಋಕ್ಕ್ಗಳು ಅನುಷ್ಟುಪ್ ಛಂದಸ್ಸ್ನಗಳಾಗಿಯೂ ಪರಿವರ್ತಿತವಾಗು ವುದ· ರಿಂದ ಇವು ಆಜ್ಯಪ್ರದವಾಗಿಯೂ ಆಗುವವು.  ಏಕೆಂದರೆ ಅನುಷ್ಟುಪ್ ಛಂದಸ್ಸ್ಸಿಗೂ ಆಜ್ಯಾಹುತಿಗೂ ಸಂಬಂದವಿರುವುದು ಪ್ರಸಿದ್ಧವಾಗಿಯೇ ಇದೆ.
+
+[P3302136] (PDF p. 483)
+8.  And then this day (of the sacrifice) consists of twenty-five, and the Stoma hymn of that day consists of twenty-five (verses) ; it becomes the same through the same.  Therefore these two, the day and the hymn, are twenty- five. 9.  These twenty-five verses, by repeating the first thrice and the last thrice, become thirty less one.  This is a Virag verse (consisting of thirty syllables), too small by one.  Into the small (heart) the vital spirits are placed into the small stomach food is placed, therefore this Virag, small by one, serves for the obtainment of those desires. 10.  He who knows this, obtains those desires. 11.  The verses (contained in the hymn agnim naro didhitibhih) becomo the Brihati metre and the Virag metre, (they become) the perfection which belongs to that day (the mahavrata).  Then they also become Anushtbh, for the offerings of agya (ghee) dwell in Anushtubhs. ಇತಿ ಶ್ರೀಮತ್ಸಾಯಣಾಚಾರ್ಯವಿರಚಿತೇ ಮಾಧವೀಯೇ ವೇದಾರ್ಥಪ್ರಕಾಶ ಐತರೇಯಬ್ರಾಹ್ಮಣಾರಣ್ಯಕಕಾಂಡಭಾಷ್ಯೇ ಪ್ರಥಮಾರಣ್ಯಕೇ ಪ್ರಥಮಾಧ್ಯಾಯೇ ದ್ವಿತೀಯಃ ಖಂಡಃ ಇಲ್ಲಿಗೆ ಸಾಯಣಾಚಾರ್ಯವಿರಚಿತವಾದ ಮಾಧವೀಯ ವೇದಾರ್ಥಪ್ರಕಾಶವೆಂಬ ಐತರೇಯಬ್ರಾಹ್ಮಣಾರಣ್ಯಕಕಾಂಡಭಾಷ್ಯದ ಪ್ರಥಮಾರಣ್ಯಕದ ಪ್ರಥಮಾಧ್ಯಾಯದಲ್ಲಿ ಎರಡನೆಯ ಖಂಡವು ಸಮಾಪ್ತವು ॥
+
+[P3302137] (PDF p. 484)
+ಅಥ ಪ್ರಥಮಾರಣ್ಯಕೇ ಪ್ರಥಮಾಧ್ಯಾಯೇ ತೃತೀಯಃ ಖಂಡಃ
+
+[P3302138] (PDF p. 484)
+ಪ್ರಥಮಾರಣ್ಯಕದ ಪ್ರಥಮಾಧ್ಯಾಯದಲ್ಲಿ ಮೂರನೆಯು ಖಂಡವು.
+
+[P3302139] (PDF p. 484)
+ಗಾಯತ್ರಂ ಪ್ರಉಗಂ ಕುರ್ಯಾದಿತ್ಯಾಹುಸ್ತೇಜೋ ವೈ ಬ್ರಹ್ಮ- ವರ್ಚಸಂ ಗಾಯತ್ರೀತೇಜಸ್ವೀ ಬ್ರಹ್ಮವರ್ಚಸೀ ಭವತೀತಿ ॥
+
+[P3302140] (PDF p. 484)
+ಋತುಗ್ರಹಭಕ್ಷಣಾದೂರ್ಧ್ವಂ ನಿವಿಷ್ಪದಾನ್ಯುಚ್ಚಾರ್ಯ ಹೋತ್ರಾ ಶಂಸನೀಯಂ ಯದಾಜ್ಯ- ಶಸ್ತ್ರಂ ತನ್ನಿರೂಪಿತಮ್। ವೈಶ್ವದೇವಗ್ರಹಣಾದೂರ್ಧ್ವಂ ಹೋತ್ರಾ ಶಂಸನೀಯ ಪ್ರಉಗನಾಮಕಂ ಯಚ್ಛಸ್ತ್ರಂ ತದ್ವಿಷಯೇ ಛಂದೋವಿಶೇಷಮಾಶ್ರಿತ್ಯ ನಾನಾಶಾಖಾನುಸಾರೇಣ ಸರ್ವೇ ಪಕ್ಷಾಃ ಸಂಭಾವಿತಾಃ, ಗಾಯತ್ರ್ಯ ಷ್ಣಿಗನುಷ್ಟುಬ್ಬೃಹತೀ ಪಂಕ್ತಿಸ್ತ್ರಿಷ್ಟುಬ್ಜಗತೀ ಚೇತಿ ಚ್ಛಂದೋವಿ- ಶೇಷಾಸ್ತತ್ರ ಪ್ರಥಮಂ ಪಕ್ಷಮಾಹ—ತೇಜಃ ಶರೀರಕಾಂತೀ ರಾಜ್ಞಾಂ ಸಾಮರ್ಥ್ಯಂ ವಾ ಬ್ರಹ್ಮ- ವರ್ಚಸಂ ಶ್ರುತಾಧ್ಯಯನಸಂಪತ್ತಿಃ , ತಮುಭಯಹೇತುತ್ವಾದ್ಗಾಯತ್ರ್ಯಸ್ತದ್ರೂಪತ್ವಮ್ । ಯ (ಅ) ತೋ ಯಜಮಾನಸ್ತದುಭಯವಾಸ್ಸ್ಥವತ್ವಿತ್ವನೇನಾಭಿಪ್ರಾಯೇಣ ಪ್ರಉಗಶಸ್ತ್ರಂ ಗಾಯತ್ರೀ- ಛಂದೋವೆಶಿಷ್ಟಂ ಕುರ್ಯಾತ್ । ತಸ್ಮ ಗಾಯತ್ರಸ್ಯ ಪ್ರಉಗಸ್ಯ ಸ್ವರೂಪಮಾಶ್ವಲಾಯನೇನ ಪೂರ್ವ- ಷಟ್ಕೇ ಪಂಚಮಾಧ್ಯಾಯೇ ಅಭಿಹಿತಮ್—ವಾಯುರಗ್ರೇ ಗಾ ಯಜ್ಞಪ್ರೀರಿತಿ ಸಪ್ತಾನಾಂ ಪುರೋ- ರುಚಾಂ ತಸ್ಮಾಸ್ತಸ್ಯಾ ಉಪರಿಷ್ಟಾತ್ತೃಚಂ ತೃಚಂ ಶಂಸೇದ್ವಾಯವಾಯಾಹಿ ದರ್ಶತೀತಿ ಸಪ್ತ ತೃಚಾಃ ’’
+
+[P3302141] (PDF p. 484)
+ಋತುಗ್ರಹಭಕ್ಷಣಾನಂತರ ಹೋತೃವು ನಿವಿತ್ಪದಗಳನ್ನು ಉಚ್ಚರಿಸಿ ಪಠಿಸಬೇಕಾದ ಆಜ್ಯಶಸ್ತ್ರಮಂತ್ರಗಳನ್ನು ತಿಳಿಸಿದ್ದಾಯಿತು. ವೈಶ್ವದೇವಗ್ರಹಣಾನಂತರ ಹೋತೃವು ಪಠಿಸಬೇಕಾದ ಪ್ರಉಗ ಎಂಬ ಶಸ್ತ್ರಮಂತ್ರವನ್ನು ನಾನಾವೇದ ಶಾಖೆಗಳ ಅನುಸಾರವಾಗಿ ನಾನಾ ಛಂದಸ್ಸಿನ ಎಂದರೆ ಗಾಯತ್ರೀ, ಉಷ್ಣಿಕ್, ಅನುಷ್ಟುಪ್, ಬೃಹತೀ ಪಂಕ್ತಿ, ತ್ರಿಷ್ಟುಪ್ ಜಗತೀ ಎಂಬ ಛಂದಸ್ಸಿನ ಋಕ್ಕುಗಳನ್ನು ಪಠಿಸುವರು. ಇವುಗಳಲ್ಲಿ ಮೊದಲನೆಯ ಕ್ರಮವನ್ನು ವಿವರಿಸುವರು—ಪ್ರಉಗ ಶಸ್ತ್ರಮಂತ್ರಗಳನ್ನು ಪಠಿಸುವಾಗ ಗಾಯತ್ರೀಛಂದಸ್ಸಿನ ಮಂತ್ರಗಳನ್ನು ಪಠಿಸಬೇಕು ಎಂದು ಕೆಲವರು ಹೇಳುವರು. ಏಕೆಂದರೆ ಗಾಯತ್ರೀಋಕ್ಕುಗಳ ಪಠನದಿಂದ ಗಾಯತ್ರೀ ಸ್ವರೂಪವಾದ ತೇಜಸ್ಸು ಅಥವಾ ಶರೀರಕಾಂತಿಯೂ, ಬ್ರಹ್ಮವರ್ಚಸ್ಸು ಅಥವಾ ಶ್ರುತಾಧ್ಯಯನಸಂಪತ್ತಿಯೂ ವೃದ್ಧಿಯಾಗುವವು. ಈ ಕಾರಣಕ್ಕಾಗಿ ಪ್ರಉಗಶಸ್ತ್ರವನ್ನು ಗಾಯತ್ರೀಛಂದಸ್ಸಿನ ಋಕ್ಕು ಗಳಿಂದಲೇ ಪಠಿಸಬೇಕು. ಈ ವಿಷಯವನ್ನು ಆಶ್ವಲಾಯನರು ಈ ರೀತಿ ಹೇಳಿರುವರು—ವಾಯುರಗ್ರೇ ಗಾ ಯಜ್ಞ- ಪ್ರೀರಿತಿ ಸಪ್ತಾನಾಂ ಪುರೋರುಚಾಂ ತಸ್ಯಾಸ್ತಸ್ಯಾ ಉಪರಿಷ್ಟಾತ್ತೃಚಂ ತೃಚಂ ಶಂಸೇದ್ವಾಯವಾಯಾಹಿ ದರ್ಶತೀತಿ ಸಪ್ತ ತೃಚಾಃ ಎಂದು ಔಷ್ಣಿಹಂ ಪ್ರಉಗಂ ಕುರ್ಯಾದಿತ್ಯಾಹುರಾಯುರ್ವಾ ಉಷ್ಣಿಗಾ- ಽನುಷ್ಮಾನ್ಭವತೀತ್ಯಾನುಷ್ಟುಭಂ ಪ್ರಉಗಂ ಕುರ್ಯಾದಿತ್ಯಾಹುಃ ಕ್ಷತ್ರಂ ವಾ ಅನುಷ್ಟುಪ್ಕ್ಷತ್ರಸ್ಯಾಪ್ತ್ಯೈ ಇತಿ ಬಾರ್ಹತಂ ಪ್ರಉಗಂ ಕುರ್ಯಾದಿತ್ಯಾಹುಃ ಶ್ರೀರ್ವೈ ಬೃಹತೀ ಶ್ರೀಮಾನ್ಭವತೀತಿ ಪಾಂಕ್ತಂ ಪ್ರಉಗಂ ಕುರ್ಯಾದಿತ್ಯಾಹುರನ್ನಂ ವೈ ಪಂಕ್ತಿರನ್ನವಾನ್ಭವತೀತಿ ತ್ರೈಷ್ಟುಭಂ ಪ್ರಉಗಂ ಕುರ್ಯಾದಿತ್ಯಾಹುರ್ಜಾಗತಾ ವೈ ಪಶವಃ ಪಶುಮಾನ್ಭವತೀತಿ ॥
+
+[P3302142] (PDF p. 485)
+ದ್ವಿತೀಯಾದಿಪಕ್ಷಾನಾಹ—ಕ್ಷತ್ರಬಲಮನ್ಯತ್ಪೂರ್ವವದ್ವ್ಯಾಖ್ಯೇಯಮ್ ॥
+
+[P3302143] (PDF p. 485)
+ಇತರ ಛಂದಸ್ಸುಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಪ್ರಉಗಶಸ್ತ್ರವನ್ನು ಪಠಿಸಿದಲ್ಲಿ ಲಭಿಸುವ ನಾನಾವಿಧ ಫಲಗಳನ್ನು ತಿಳಿಸು ವರು. ಉಷ್ಣಿಕ್ಛಂದಸ್ಸು ಆಯುಸ್ಸನ್ನು ಸೂಚಿಸುವುದು. ಪ್ರಉಗಶಸ್ತ್ರಮಂತ್ರಗಳನ್ನು ಉಷ್ಣಿಕ್ಛಂದಸ್ಸಿನ ಮಂತ್ರಗಳಿಂದ ಪಠಿಸಿದಲ್ಲಿ ಆಯುರ್ವೃದ್ಧಿಯಾಗುವುದು ಅದರಂತೆಯೇ ಅನುಷ್ಟುಪ್ಛಂದಸ್ಸು ವೀರ್ಯ ಅಥವಾ ಬಲದ ಸಂಕೇತವು. ಆದ್ದ ರಿಂದ ಅನುಷ್ಟುಪ್ಛಂದಸ್ಸಿನ ಮಂತ್ರಗಳ ಪ್ರಯೋಗದಿಂದ ವೀರ್ಯ ಅಥವಾ ಬಲವು ವೃದ್ಧಿಯಾಗುವುದು ; ಬೃಹತೀಛಂದಸ್ಸು ಶ್ರೀ ಅಥವಾ ಸಂಪತ್ತಿನ ಸಂಕೇತವು ಬೃಹತೀಛಂದಸ್ಸಿನ ಪ್ರಯೋಗದಿಂದ ಸಂಪತ್ತು ವೃದ್ಧಿಯಾಗುವುದು ಹಾಗೆಯೇ ಅನ್ನ ಅಥವಾ ಆಹಾರದ ಸಂಕೇತವಾದ ಪಂಕ್ತಿಛಂದಸ್ಸಿನ ಪ್ರಯೋಗದಿಂದ ಅನ್ನಾದ್ಯಾಹಾರಾಭಿವೃದ್ಧಿಯುಂಟಾಗುವುದು. ತ್ರಿಷ್ಟುಪ್ ಛಂದಸ್ಸು ವೀರ್ಯ ಅಥವಾ ಬಲವ (ಪರಾಕ್ರಮ) ಸಂಕೇತವು. ಈ ಛಂದಸ್ಸಿನಪ್ರಯೋಗದಿಂದ ವೀರ್ಯವೃದ್ಧಿಯಾಗುವುದು- ಮತ್ತು ಪಶುಗಳನ್ನು ಸೂಚಿಸುವ ಜಗತೀಛಂದಸ್ಸಿನ ಪ್ರಯೋಗದಿಂದ ಪಶುಸಂಪತ್ತು ಅಭಿವೃದ್ಧಿಯಾಗುವುದು.
+
+[P3302144] (PDF p. 485)
+ತದು ಗಾಯತ್ರಮೇವ ಕುರ್ಯಾದ್ಬ್ರಹ್ಮ ವೈ ಗಾಯತ್ರೀ ಬ್ರಹ್ಮ್ಯೆ- ತದಹರ್ಬ್ರಹ್ಮಣ್ಯೈವ ತದ್ಬ್ರಹ್ಮ ಪ್ರತಿಪದ್ಯತೇ ॥
+
+[P3302145] (PDF p. 485)
+ಏವಂ ನಾನಾವಿಧಬ್ರಾಹ್ಮಣಸಿದ್ಧಾನಿ ಮತಾನ್ಯುಪನ್ಯಸ್ಯ ತೇಷು ಪ್ರಥಮಂ ಸ್ವಕೀಯತ್ವೇನ ಸ್ವೀಕರೋತಿ—ತದು ತೇಷಾಂ ತು ಸಪ್ತಾನಾಂ ಮಧ್ಯೇ ಯತ್ಪ್ರಥಮಮುಪನ್ಯಸ್ತಂ ಗಾಯತ್ರಂ ತದೇವಾಸ್ಮಿನ್ಮಹಾವ್ರತೇ ಕುರ್ಯಾತ್ । ಗಾಯತ್ರ್ಯಾ ಬ್ರಹ್ಮತ್ವಂ ಪೂರ್ವಮೇವೋಕ್ತಮ್ । ಅಸ್ಯ ಚಾಹ್ನೋ ಬ್ರಹ್ಮತ್ವಂ ತತ್ಪ್ರಾಪ್ತಿಹೇತುತ್ವಾದವಗಂತವ್ಯಮ್ । ತದ್ಗಾಯತ್ರಪ್ರಉಗರೂಪೇಣ ಬ್ರಹ್ಮಣಾ ತನ್ಮಹಾವ್ರತರೂಪಂ ಬ್ರಹ್ಮ ಪ್ರಾಪ್ನೋತಿ ॥
+
+[P3302146] (PDF p. 485)
+ಮೇಲೆ ಹೇಳಿದ ಏಳುವಿಧಛಂದಸ್ಸುಗಳಲ್ಲಿ ಗಾಯತ್ರೀಛಂದಸ್ಸಿನ ಪ್ರಯೋಗದಿಂದ ಲಭಿಸುವ ಇಷ್ಟಾರ್ಥವನ್ನು ವಿವರಿಸ ವರು. ಈ ಛಂದಸ್ಸನ್ನೇ ಮುಖ್ಯವಾಗಿ ಮಹಾವ್ರತದಲ್ಲಿ ಉಪಯೋಗಿಸಬೇಕು. ಎಂಕೆದರೆ ಗಾಯತ್ರೀಛಂದಸ್ಸು ತೇಜಸ್ಸನ್ನು ಬ್ರಹ್ಮವರ್ಚಸ್ಸನ್ನೂ ವೃದ್ಧಿ ಮಾಡುವುದು. ಆದ್ದರಿಂದ ಗಾಯತ್ರೀಛಂದಸ್ಸಿನ ಮಂತ್ರಗಳಿಂದ ಪ್ರಉಗಶಸ್ತ್ರವನ್ನು ಮಹಾವ್ರತ ದಲ್ಲಿ ಪಠಿಸಿದರೆ ಆದರಿಂದ ಪರಬ್ರಹ್ಮ ಪ್ರಾಪ್ತಿಯಾಗುವುದು.
+
+[P3302147] (PDF p. 486)
+ತದು ಮಾಧುಚ್ಛಂದಸಂ ।
+
+[P3302148] (PDF p. 486)
+ದಾಶತಯ್ಯಾಂ ಗಾಯತ್ರೀಛಂದಸ್ಕಾನಾಂ ಬಹೂನಾಂ ವಿದ್ಯಮಾನತ್ವಾತ್ತದ್ವಿಶೇಷಂ ದರ್ಶಯತಿ— ತದಪಿ ಗಾಯತ್ರೀಛಂದಸ್ಕಂ ಪ್ರಉಗಂ ಮಧುಚ್ಛಂದೋನಾಮ್ನ ಋಷೇಃ ಸಂಬಂಧಿ ದ್ರಷ್ಟವ್ಯಮ್ । ತೇನರ್ಷಿಣಾ ದೃಷ್ಟಂ “ ವಾಯುವಾಯಾಹಿ ” (ಋ-ಸಂ- ಮ ೧-ಸೂ-೧-ಋ.೧.) ಇತ್ಯಾದಿಕಂ ಯನ್ಮಂತ್ರಜಾತಂ ತದಿತ್ಯರ್ಥಃ ।
+
+[P3302149] (PDF p. 486)
+ಈ ಪ್ರಉಗಶಸ್ತ್ರವನ್ನು ಮಧುಛಂದಋಷಿದೃಷ್ಟವಾದ ಗಾಯಿತ್ರೀಛಂದಸ್ಸಿನ ಮಂತ್ರಗಳಿಂದಲೇ ಪಠಿಸಬೇಕು. ಆ ಸೂಕ್ತವು ಯಾವುದೆಂದರೆ ವಾಯವಾಯಾಹಿ (ಋ. ಸಂ. ೧–೨–೧) ಎಂಬುವುದೇ ಆ ಮಂತ್ರವು.
