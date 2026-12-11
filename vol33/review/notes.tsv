@@ -181,3 +181,5 @@ P3301987	section number of this entry is lost in the Kannada after chapter 10
 P3301991	text left after the last entry: ಸ್ವ
 P3301998	the first word of the Kannada title, ಸವಾಪ್ತೇಯುಮ್ಮೈತರೇಯ, is garbled; read as the heading of the list
 P3302029	the Kannada has lost a letter after ಈಶ್ವರ and in ಗಣ…ಯನ್ನು; read as Ishvara and Ganapati
+P3302038	the paragraph begins with the numeral 29, apparently a stray page number
+P3302040	the Kannada has lost letters in ವ್ಯಾಖ್ಯಾ…ತ್ವೇ, so the second line is copied only up to the gap
