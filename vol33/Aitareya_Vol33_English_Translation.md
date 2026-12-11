@@ -7452,4 +7452,104 @@ He prescribes another hymn. जनिष्ठा इत्यादिकमे
 <!-- P3302311 -->
 ताः पराग्वचनेन सप्तनवतिर्भवंति (*tāḥ parāgvacanena saptanavatirbhavanti*) By the statement "parag" they become ninety-seven; **NOTE**; the paragraph ends: this is the praise of those, for the obtaining of them.
 
-**Progress note:** Done through PDF page 517
+<!-- done W0084 (PDF pp. 518-525) -->
+<!-- P3302312 -->
+He praises the number of verses contained in this shastra. अत्र स्तोत्रि- यानुरूपयोः षड्ऋचः (*atra stotri- yānurūpayoḥ ṣaḍṛcaḥ*) Here the stotriya and anurupa have six verses. षट्सु प्रगाथेषु प्रथमानिष्पन्नोऽष्टा (*ṣaṭsu pragātheṣu prathamāniṣpanno 'ṣṭā*) In the six pragathas, the first formed, there are eighteen verses. ध्याय्यास्तिस्रः (*dhyāyyāstisraḥ*) The dhayyas are three. असत्सु (*asatsu*) In the hymn "asatsu" (Rigveda Samhita, Mandala 10, hymn 27, verse 1) there are चतुर्विंशतिः (*caturviṃśatiḥ*) twenty-four. पिबा सोमुव् (*pibā somuv*) In "piba somam" (Mandala 6, hymn 17, verse 1) there are fifteen. कया शुभा (*kayā śubhā*) In "kaya subha" (Mandala 1, hymn 165, verse 1) there are also fifteen. मरुत्वाँ इंद्र (*marutvām̐ indra*) In "marutvan indra" (Mandala 1, hymn 47, verse 1) five. जनिष्ठा उग्रः (*janiṣṭhā ugraḥ*) In "janishta ugrah" (Mandala 10, hymn 73, verse 1) eleven. ताः सर्वा मिलित्वावृत्तिरहितेन पाठेन सप्ताधिका नवतिर्भवंति (*tāḥ sarvā militvāvṛttirahitena pāṭhena saptādhikā navatirbhavanti*) All of these together, recited without repetition, make ninety and seven. तत्र या ऋचो नवतिसंख्याका (*tatra yā ṛco navatisaṅkhyākā*) Of these, the ninety verses, स्त्रेधा विभक्ताः सत्यः प्रत्येकं त्रिंशत्संख्यायुक्ता विराजो भवंति (*stredhā vibhaktāḥ satyaḥ pratyekaṃ triṃśatsaṅkhyāyuktā virājo bhavanti*) divided in three parts, each with thirty, become viraj. त्रिंशदक्षरा विराट् इति श्रुतेः (*triṃśadakṣarā virāṭ iti śruteḥ*) For the scripture says "the viraj has thirty syllables". यादृशो विराजस्तिस्रः (*yādṛśo virājastisraḥ*) Thus there are three virajs. अथ नवतिसंख्याया उर्ध्वं या ऋचः सप्तसंख्या अतियंत्यतिरिच्यंते (*atha navatisaṅkhyāyā urdhvaṃ yā ṛcaḥ saptasaṅkhyā atiyantyatiricyante*) Now the seven verses that exceed the number ninety remain over. एवं सति साप्त्यस्य सप्तत्वस्यातिरेकनिमित्ता याः (या) प्रशस्तिरेषा तस्या एव (नवतेरेव) न त्वंतरेण (तां) प्रशंसा संपद्यते (*evaṃ sati sāptyasya saptatvasyātirekanimittā yāḥ (yā) praśastireṣā tasyā eva (navatereva) na tvantareṇa (tāṃ) praśaṃsā sampadyate*) This being so, the praise that arises from the excess of seven is indeed the praise of that ninety and not of anything else. सप्ताधिकनवतिरित्येवं व्यवह्रियमाणत्वात् (*saptādhikanavatirityevaṃ vyavahriyamāṇatvāt*) For the number is spoken of as "ninety with seven in excess".
+
+<!-- P3302313 -->
+He praises the verses contained in this shastra. The numbers of the verses are as follows: the stotriya and anurupa, 6 verses. Next the six pragathas (each pragatha), changed into three verses, give eighteen verses; the dhayya mantras, three. The hymn "asatsu" (Rigveda Samhita 10-27-1), twenty-four verses. In the hymn "piba somam" (Rigveda Samhita 6-17-1), fifteen verses. In the hymn "kaya subha" (Rigveda Samhita 1-165-1), fifteen verses; in the hymn "marutvan indra" (Rigveda Samhita 3-47-1), five verses; in the hymn "janishta ugrah" (Rigveda Samhita 10-73-1), eleven verses. Adding all of these (6+18+3+28+15+15+5+11=97) there are ninety-seven verses. **NOTE** If ninety of these verses are divided into three parts, each part has thirty verses. Since the viraj metre has thirty syllables, each of the three parts is regarded as a viraj metre. Thus there are three such viraj metres. If these are subtracted from ninety, only seven verses remain. Therefore, by praising these remaining seven verses, the ninety verses are praised as well.
+
+<!-- P3302314 -->
+तास्त्रिः प्रथमूया त्रिरुत्तम्यैकशतं भवंति (*tāstriḥ prathamūyā triruttamyaikaśataṃ bhavanti*) "Those, with the first thrice and the last thrice, become a hundred and one." आवृत्तिविधानपूर्वकं कृत्स्नसंख्यां प्रशंसति (*āvṛttividhānapūrvakaṃ kṛtsnasaṅkhyāṃ praśaṃsati*) He praises the total number, after prescribing the repetition: त्रिरावृत्तया प्रथमया चोत्तमया सहिताः पूर्वोक्ता ऋचः एकाधिकशतसंख्याकाः संपद्यंते (*trirāvṛttayā prathamayā cottamayā sahitāḥ pūrvoktā ṛcaḥ ekādhikaśatasaṅkhyākāḥ sampadyante*) the verses spoken of above, together with the first and last verses repeated thrice, come to a hundred and one in number.
+
+<!-- P3302315 -->
+When these ninety-seven verses are recited, by rule the first and last verses are recited three times each, so that there are altogether a hundred and one verses.
+
+<!-- P3302316 -->
+पंचांगुबयश्चतुष्पर्वा द्वे कक्षसी दोश्चाक्षश्चांस फलकं च सा पंचविंशतिः पंचविंशानीतराणि ह्यंगानि (*pañcāṅgubayaścatuṣparvā dve kakṣasī doścākṣaścāṃsa phalakaṃ ca sā pañcaviṃśatiḥ pañcaviṃśānītarāṇi hyaṅgāni*) "Five fingers, with four parts each, two armpits, the arm, the eye and the shoulder-blade: that is twenty-five; the other limbs are twenty-five also"; **NOTE** त्र्यैकशततमः (*tryaikaśatatamaḥ*) the hundred and first.
+
+<!-- P3302317 -->
+To establish the praise mentioned, he shows the equality with the number of the parts of a man. एकस्मिन् हस्ते पंचसंख्याका अंगुबयः (*ekasmin haste pañcasaṅkhyākā aṅgubayaḥ*) In one hand there are five fingers. एकैकस्यांगुलौ चत्वारि पर्वाणि (*ekaikasyāṅgulau catvāri parvāṇi*) Each finger has four parts. पर्वशब्दो भागवाची (*parvaśabdo bhāgavācī*) The word parva means part. अग्रभागो मध्यभागो मूलभागस्त्नूलभागश्चेति चत्वारो भागाः (*agrabhāgo madhyabhāgo mūlabhāgastnūlabhāgaśceti catvāro bhāgāḥ*) The four parts are the tip, the middle, the base and the thick part. यद्यस्यंगुष्ठे भागत्रयमेवोपलक्ष्यते (*yadyasyaṅguṣṭhe bhāgatrayamevopalakṣyate*) Although in the thumb only three parts are seen, तथापीतरसामान्याय भागचतुष्ट- यं कृत्वा गणनीयं (*tathāpītarasāmānyāya bhāgacatuṣṭa- yaṃ kṛtvā gaṇanīyaṃ*) for the sake of likeness with the others it is to be counted as having four parts. एवं सत्यंगुलिगतपर्वसंख्या विंशतिः संपद्यते (*evaṃ satyaṅguligataparvasaṅkhyā viṃśatiḥ sampadyate*) So the number of finger parts is twenty. कक्ष(ः) शब्देन कक्षस्य पार्श्वद्वयं विवक्षितम् (*kakṣa(ḥ) śabdena kakṣasya pārśvadvayaṃ vivakṣitam*) By the word kaksha the two sides of the armpit are meant. ततः कक्षे द्विसंख्यासंपत्तिः (*tataḥ kakṣe dvisaṅkhyāsampattiḥ*) So the armpit gives the number two. दोर्बाहु- लेकः (*dorbāhu- lekaḥ*) The arm is one. एकोऽक्ष्णक्स्रिंद्रियमेकम् (*eko 'kṣṇaksrindriyamekam*) The eye, the sense organ, is one. अंसफलकमेकम् (*aṃsaphalakamekam*) The shoulder-blade is one. एवं दक्षिणभागे पंच विंशतिः संपद्यते (*evaṃ dakṣiṇabhāge pañca viṃśatiḥ sampadyate*) So on the right side twenty-five arise. एवं वामभागगतान्यंगान्यपि पंचविंशतिर्भवंति (*evaṃ vāmabhāgagatānyaṅgānyapi pañcaviṃśatirbhavanti*) Likewise the limbs of the left side are twenty-five. मिलित्वा पंचाशत्संख्या संपन्ना (*militvā pañcāśatsaṅkhyā sampannā*) Together the number fifty is reached. अनेन्नैव न्यायेन नाभेरधस्तादुभयोः पादयोरपि पंचाशत्संख्योन्नेया (*anennaiva nyāyena nābheradhastādubhayoḥ pādayorapi pañcāśatsaṅkhyonneyā*) By this same reasoning, below the navel, the number fifty is to be inferred for both feet. दक्षिणपादे पूर्ववदंगुलिपर्वसंख्या विंशतिरूरू जंघे द्वे संधयस्त्रय इत्येवं पंचविंशतिः (*dakṣiṇapāde pūrvavadaṅguliparvasaṅkhyā viṃśatirūrū jaṅghe dve sandhayastraya ityevaṃ pañcaviṃśatiḥ*) In the right foot, as before, the toe-parts are twenty, the thighs, the two shanks and three joints, thus twenty-five. एवं वामपादेऽपि द्रष्टव्यम् (*evaṃ vāmapāde 'pi draṣṭavyam*) So it is to be seen in the left foot also. ततो हस्तयोः पादयोश्च मिलित्वा तत्सर्वमंगजातं शतं संपद्यते (*tato hastayoḥ pādayośca militvā tatsarvamaṅgajātaṃ śataṃ sampadyate*) Then, the hands and feet together, all that group of limbs comes to a hundred. अश्वा मध्यदेहः स चैकशतसंख्यापूरकः (*aśvā madhyadehaḥ sa caikaśatasaṅkhyāpūrakaḥ*) And the middle of the body completes the number a hundred and one.
+
+<!-- P3302318 -->
+He explains these hundred and one verses by equality with the number of the parts of a man: the five fingers in a man's hand, the four joints between each two fingers (or the four knuckles in each finger), the elbow and the arms, the two eyes, the shoulder: all these together make twenty-five parts. This is the right side. Likewise the parts of the left side are twenty-five. Likewise twenty-five and twenty-five for the left and right feet, so that there are in all a hundred parts. If the middle part of the body (the trunk) is added to these, there are a hundred and one limbs of the body.
+
+<!-- P3302319 -->
+तदायुरिंद्रियं वीर्यं तेजो यजमान एकशततमु आयुषींद्रिये वीर्ये तेजसि प्रतिष्ठितः (*tadāyurindriyaṃ vīryaṃ tejo yajamāna ekaśatatamu āyuṣīndriye vīrye tejasi pratiṣṭhitaḥ*) "That hundred is life, sense power, vigour and splendour; the sacrificer, the hundred-and-first, is established in life, sense power, vigour and splendour." पुनरप्यायुरादिरूपेण संख्यामेव प्रशंसति (*punarapyāyurādirūpeṇa saṅkhyāmeva praśaṃsati*) Again he praises the number itself as being of the form of life and the rest. तत्र या शतसंख्या सेयु मायुरादिरूषा (*tatra yā śatasaṅkhyā seyu māyurādirūṣā*), आयुषः शतसंवत्सरपरिमितत्वात् (*āyuṣaḥ śatasaṃvatsaraparimitatvāt*) There the number a hundred is of the form of life and the rest, because life is measured as a hundred years. आयुषि स्थिते सतींद्रियं चक्षुरादिकं प्रवर्तते (*āyuṣi sthite satīndriyaṃ cakṣurādikaṃ pravartate*) When life is established, the sense organs, the eye and the rest, function. वीर्यं च तेजः कांतिरित्येतत्सर्वं सुस्थितं भवति (*vīryaṃ ca tejaḥ kāntirityetatsarvaṃ susthitaṃ bhavati*) And vigour and splendour, that is radiance: all this becomes well established. तां शतसंख्यामपेक्ष्यः यजमान एकशतसंख्यापूरकः सन्नायुरादिषु प्रतिष्ठितो भवति (*tāṃ śatasaṅkhyāmapekṣyaḥ yajamāna ekaśatasaṅkhyāpūrakaḥ sannāyurādiṣu pratiṣṭhito bhavati*) In relation to that number a hundred, the sacrificer, completing the number a hundred and one, becomes established in life and the rest.
+
+<!-- P3302320 -->
+He tells the comparison of life and the rest. The span of life of a man is one hundred years. While he lives these hundred years, along with life the man has the sense organs, beginning with the eye [chakshus], vigour [strength] and splendour [radiance]. If these are added to life, it makes a hundred and one.
+
+<!-- P3302321 -->
+तास्त्रिष्टुभमभि संपद्यंते त्रैष्टुभो हि मध्यंदिनः (*tāstriṣṭubhamabhi sampadyante traiṣṭubho hi madhyandinaḥ*) "Those verses come out in the tristubh metre; for the midday (pressing) is of the tristubh."
+
+<!-- P3302322 -->
+He praises the tristubh metre that is established in the verses beginning "janishta ugrah" (Rigveda Samhita 10-73-1). ताः शस्त्रगता ऋचोंतिमसूक्तगतं त्रिष्टुभाख्यं छंद आभि- मुख्येन प्राप्नुवंति (*tāḥ śastragatā ṛcontimasūktagataṃ triṣṭubhākhyaṃ chanda ābhi- mukhyena prāpnuvanti*) Those verses of the shastra attain, by approaching it, the metre called tristubh that belongs to the last hymn. मध्यंदिनसवनस्य यथोक्तशस्त्रोपेतस्य त्रिष्टुप्संबंधित्वात् (*madhyandinasavanasya yathoktaśastropetasya triṣṭupsambandhitvāt*) For the midday pressing, furnished with the shastra as described, is connected with the tristubh; त्रैष्टुभं माध्यंदिनं सवनम् (*traiṣṭubhaṃ mādhyandinaṃ savanam*) "the midday pressing is of the tristubh", इत्यादिश्रुत्यंतरप्रसिद्धि द्योतनार्थो हि शब्दः (*ityādiśrutyantaraprasiddhi dyotanārtho hi śabdaḥ*) and the word "hi" is for pointing to the fame of other scriptural passages such as this.
+
+<!-- P3302323 -->
+If all the above-mentioned verses [connected with the shastra] are changed, they are regarded as tristubh metres. According to the injunction "the midday pressing is of the tristubh" [the verses of the last hymn are in the tristubh metre], all these are tristubh verses to be used in the midday pressing.
+
+<!-- P3302324 -->
+English Translation
+
+<!-- P3302325 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणारण्यककांडभाष्ये प्रथमारण्यके द्वितीयाध्याये चतुर्थः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye prathamāraṇyake dvitīyādhyāye caturthaḥ khaṇḍaḥ*) Thus ends the fourth section in the second chapter of the first Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka portion, the Vedartha-prakasha of Madhava, composed by the revered Sayanacharya.
+
+<!-- P3302326 -->
+Here ends the second section in the second chapter of the first Aranyaka of the Aitareya Brahmana and Aranyaka commentary, the Madhaviya Vedartha-prakasha composed by Sayanacharya.
+
+<!-- P3302327 -->
+अथ प्रथमारण्यके द्वितीयाध्याये तृतीयः खंडः (*atha prathamāraṇyake dvitīyādhyāye tṛtīyaḥ khaṇḍaḥ*) Now the third section in the second chapter of the first Aranyaka. The third section in the second chapter of the first Aranyaka.
+
+<!-- P3302328 -->
+तदाहुः किं प्रेंखस्य . प्रेंखत्वमित्ययं वै प्रेंखो योऽयं पवत एष ह्येषु लोकेषु प्रेंखत इति तत्प्रेंखस्य प्रेंखत्वम् (*tadāhuḥ kiṃ preṅkhasya . preṅkhatvamityayaṃ vai preṅkho yo 'yaṃ pavata eṣa hyeṣu lokeṣu preṅkhata iti tatpreṅkhasya preṅkhatvam*) They say: what is the swing-ness of the swing (prenkha)? "This is indeed the prenkha, he who blows here; for he swings in these worlds; that is the swing-ness of the prenkha."
+
+<!-- P3302329 -->
+माध्यंदिनसवने मरुत्वतीयं शस्त्रं निरूपितम् (*mādhyandinasavane marutvatīyaṃ śastraṃ nirūpitam*) In the midday pressing the Marutvatiya shastra has been described. अथ निष्केवल्य- शस्त्रं निरूपणीयम् (*atha niṣkevalya- śastraṃ nirūpaṇīyam*) Now the Nishkevalya shastra is to be described. तस्य च प्रेंखमारुह्य शंसनीयत्वादादौ प्रेंखं विधातुं प्रश्नोत्तराभ्यां तन्निर्वचनं दर्शयति (*tasya ca preṅkhamāruhya śaṃsanīyatvādādau preṅkhaṃ vidhātuṃ praśnottarābhyāṃ tannirvacanaṃ darśayati*) Since it is to be recited after mounting the swing, to prescribe the swing first he shows its derivation by question and answer. केचन जिज्ञासवः पृच्छंति (*kecana jijñāsavaḥ pṛcchanti*) Some inquirers ask: लोके प्रेंखशब्देन दोलाभिधीयते (*loke preṅkhaśabdena dolābhidhīyate*) in the world the word prenkha denotes a swing; **NOTE** how did that name of the prenkha arise? अयं वा इत्यादिकमभिज्ञाना- मुत्तरम् (*ayaṃ vā ityādikamabhijñānā- muttaram*) "Ayam va" and the rest is the answer of the knowers. योऽयं वायुरंतरिक्षे पवते संचरत्ययमेव प्रेंख- शब्दवाच्यः (*yo 'yaṃ vāyurantarikṣe pavate sañcaratyayameva preṅkha- śabdavācyaḥ*) This wind that blows in the atmosphere, moves about, is itself what the word prenkha denotes. यस्मादेश वायुरेषु पृथिव्यादिषु लोकेषु प्रकर्षेण चलति (*yasmādeśa vāyureṣu pṛthivyādiṣu lokeṣu prakarṣeṇa calati*) Since this wind moves vigorously in these worlds, earth and the rest, it blows and moves in the atmosphere. प्रकर्षेणेंखते वलत इति (*prakarṣeṇeṅkhate valata iti*) "It swings, it moves vigorously"; **NOTE** by this derivation the name prenkha arose.
+
+<!-- P3302330 -->
+The Marutvatiya shastra, to be recited at the midday pressing, has been described. Now the Nishkevalya shastra has to be described. When the hotr recites this Nishkevalya shastra, he must sit on a board like a swing, and, swinging himself, recite the shastra mantra. This swing is called prenkha. The derivation of this word is explained here: while the Nishkevalya shastra is recited, some inquirers ask thus about the prenkha: in worldly usage prenkha means a dola, a swinging swing. Since the wind blows in the atmosphere always, the wind is what the word prenkha denotes. For the wind (pra = well, inkhate = moves) always moves well from here to there (blows), so the name prenkha for the wind has come into use. In worldly usage prenkha means the swing, the board that sways.
+
+<!-- P3302331 -->
+एकं फलकं स्यादित्याहुरेकधा ह्येवाऽमुं वायुः पव- त्रेऽस्य रूपेणेति (*ekaṃ phalakaṃ syādityāhurekadhā hyevā 'muṃ vāyuḥ pava- tre 'sya rūpeṇeti*) "There should be one board, they say; for in one way the wind blows there; by its form."
+
+<!-- P3302332 -->
+Having praised the prenkha by its derivation, he states the view of others as the opposing view concerning the board that makes it. अंतरिक्षे वायोरेकेनैव प्रकारेण संचारादस्य वायोः स्वरूपेण प्रेंखो निष्पादनीय इत्यभिप्रेत्य केचिदेकमेव फलकमत्र भवेदिति (*antarikṣe vāyorekenaiva prakāreṇa sañcārādasya vāyoḥ svarūpeṇa preṅkho niṣpādanīya ityabhipretya kecidekameva phalakamatra bhavediti*) Because the wind moves in the atmosphere in one way only, the swing should be made in the form of the wind; with this intention some say that there should be only one board here.
+
+<!-- P3302333 -->
+Having stated the derivation of the word prenkha, he now explains the opposing view that some state about the board produced from this word. In the atmosphere the wind blows in one direction only. Accordingly only one board should be used. This being so, is it right to use two boards? So some object.
+
+<!-- P3302334 -->
+तत्तन्नाऽऽदृत्यम् (*tattannā ' 'dṛtyam*) "That is not to be accepted."
+
+<!-- P3302335 -->
+He rejects the opposing view. तस्मिन्प्रेंखे तदेकफलकपुगं नैवाऽऽवरणी- यम् (*tasminpreṅkhe tadekaphalakapugaṃ naivā ' 'varaṇī- yam*) **NOTE** In that swing the one-board view is not to be adopted.
+
+<!-- P3302336 -->
+This opinion is not right; that is, the opinion that only one board should be used is not right.
+
+<!-- P3302337 -->
+त्रीणि फलकानि स्युरित्याहुस्त्रयो वा इमे त्रिवृतो लोका एषां रूपेणेति (*trīṇi phalakāni syurityāhustrayo vā ime trivṛto lokā eṣāṃ rūpeṇeti*) "There should be three boards, they say; for these worlds are three, threefold; by their form."
+
+<!-- P3302338 -->
+Again he states another view as the opposing view. पृथिव्यंतरिक्षं द्यौरित्येव- मेते त्रयः प्रसिद्धा लोकास्ते च (*pṛthivyantarikṣaṃ dyaurityeva- mete trayaḥ prasiddhā lokāste ca*) Earth, atmosphere and heaven: these three worlds are well known, and they त्रेधा वर्तंते (*tredhā vartante*) exist in three ways, above, below and in the middle. एषां पृथिव्यादीनां रूपेण निष्पादयितुं त्रीणि फल- कानि भवेयुरित्येवमन्ये पूर्वपक्षण आहुः (*eṣāṃ pṛthivyādīnāṃ rūpeṇa niṣpādayituṃ trīṇi phala- kāni bhaveyurityevamanye pūrvapakṣaṇa āhuḥ*) Others say as the opposing view that to produce it in the form of these, earth and the rest, there should be three boards.
+
+<!-- P3302339 -->
+Others say thus: the worlds are three, earth, atmosphere and heaven, one above another. **NOTE** As a symbol of them three boards should be used; so they say.
+
+<!-- P3302340 -->
+तत्तन्नाऽऽदृत्यम् (*tattannā ' 'dṛtyam*) "That is not to be accepted."
+
+<!-- P3302341 -->
+He rejects this view also. पूर्ववद्योज्यम् (*pūrvavadyojyam*) It is to be applied as before.
+
+<!-- P3302342 -->
+This opinion also is not right; it must not be accepted.
+
+<!-- P3302343 -->
+द्वे एव स्यातां द्वौ वा इमौ लोकावद्धातमूविव दृश्येते य उ एने अंतरेणाकाशः सोंतरिक्षलोक- स्तस्माद्द्वे एव स्याताम् (*dve eva syātāṃ dvau vā imau lokāvaddhātamūviva dṛśyete ya u ene antareṇākāśaḥ sontarikṣaloka- stasmāddve eva syātām*) "There should be two only; for these two worlds appear, as it were, immediately seen; the space that is between these two is the atmosphere world; therefore there should be two only."
+
+<!-- P3302344 -->
+He shows his own view as the settled conclusion. प्रेंखार्थफलं द्वे एव फलके संपादनीये, न त्वेकं नापि त्रीणि (*preṅkhārthaphalaṃ dve eva phalake sampādanīye, na tvekaṃ nāpi trīṇi*) For the swing, two boards only are to be provided, not one and not three. द्वावेव पृथिवी द्याक्ष्चेतीमौ लोकावद्धा- तमूविवास्माकमतिशयेन प्रत्यक्षाविव दृश्येते (*dvāveva pṛthivī dyākṣcetīmau lokāvaddhā- tamūvivāsmākamatiśayena pratyakṣāviva dṛśyete*) Only two, earth and heaven: these two worlds appear to us as if exceedingly visible. भूलोकवर्तिनां मनुष्यादीनां द्युलोकवर्तिनां सूर्यचंद्रादीनां च दृश्यमानत्वात् (*bhūlokavartināṃ manuṣyādīnāṃ dyulokavartināṃ sūryacandrādīnāṃ ca dṛśyamānatvāt*) Because men and others who live on earth, and the sun, moon and others who live in heaven, are seen. यस्तु द्वयोरेतयो- र्मध्यमाकाशः प्राणिदर्शनरहितः सोंतरिक्षलोक इत्युच्यते (*yastu dvayoretayo- rmadhyamākāśaḥ prāṇidarśanarahitaḥ sontarikṣaloka ityucyate*) But the space between these two, where no creatures are seen, is called the atmosphere world. तस्मादंतरिक्षस्य निष्प्रयोजनत्वादितरलोकद्वयानुसारेण द्वे एव फलके भवेताम् (*tasmādantarikṣasya niṣprayojanatvāditaralokadvayānusāreṇa dve eva phalake bhavetām*) Therefore, since the atmosphere is of no use, in accordance with the other two worlds there should be two boards only.
+
+**Progress note:** Done through PDF page 525
