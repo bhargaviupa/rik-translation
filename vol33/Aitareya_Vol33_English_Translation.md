@@ -7049,4 +7049,152 @@ The Ashvin gods, granting the call of the sacrificer who knows this matter, or o
 <!-- P3302178 -->
 पंचमस्य तृचस्य तिसृष्वृक्षु प्रथमपादानां तात्पर्यं दर्शयति (*pañcamasya tṛcasya tisṛṣvṛkṣu prathamapādānāṃ tātparyaṃ darśayati*) He shows the purport of the first feet in the three verses of the fifth tricha. हे चित्रभानो विचित्ररश्मियुक्तेंद्र त्वमस्मिन्कर्मण्यायाहि (*he citrabhāno vicitraraśmiyuktendra tvamasminkarmaṇyāyāhi*) O Indra of wonderful rays, O bright one, come to this rite. तद्यथा (*tadyathā*) And thus हे इंद्र धिया स्वबुद्ध्येषितः प्रेषितः सन्ननुग्रहपूर्वमायाहि (*he indra dhiyā svabuddhyeṣitaḥ preṣitaḥ sannanugrahapūrvamāyāhi*) O Indra, impelled, sent by your own mind, come graciously. तथा हे इंद्र तूतु जानः शूत्रून् हिंसन्नायाहि (*tathā he indra tūtu jānaḥ śūtrūn hiṃsannāyāhi*) So, O Indra, tutujanah, come, harming the enemies. इत्येतेषु त्रिषु पादेषु पुनः पुनरायाहि पठन्नेव होता शंसतीति तेनेंद्रस्त्वरया समागच्छतीत्यभिप्रायः (*ityeteṣu triṣu pādeṣu punaḥ punarāyāhi paṭhanneva hotā śaṃsatīti tenendrastvarayā samāgacchatītyabhiprāyaḥ*) In these three feet the hotr recites, repeating again and again "ayahi", whereby Indra comes quickly: this is the meaning.
 
-**Progress note:** Done through PDF page 493
+<!-- done W0080 (PDF pp. 493-501) -->
+<!-- P3302179 -->
+He chitrabhano Indra: O Indra of wonderful rays; ayahi: graciously come to this our sacrificial rite. He Indra: O Indra; dhiyeshitah: impelled by your own mind (another's strength **NOTE**), ayahi: graciously come. He Indra: O Indra; tutujanah: harming the enemies, ayahi: graciously come to our land. This is the meaning of these verses. The hotr recites this. Since "ayahi" is recited here three times, Indra is prayed to come quickly.
+
+<!-- P3302180 -->
+आ हास्येंद्रो गच्छति य एवं वेद येषां चैवं विद्वानेतद्धोता शंसति (*ā hāsyendro gacchati ya evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsati*) Indra comes to him who knows thus, and to those for whom the hotr who knows thus recites this.
+
+<!-- P3302181 -->
+वेदनं प्रशंसति (*vedanaṃ praśaṃsati*) He praises the knowing. आगच्छति हेत्यन्वयः (*āgacchati hetyanvayaḥ*) The construction is "he comes indeed". सर्वथैवाऽऽगच्छतीत्यर्थस (*sarvathaivā ' 'gacchatītyarthasa*) The meaning is that he comes in every way. पूर्वस्मिन्नश्विनोर्वाक्येऽप्यागच्छतो हेत्येवं योजनीयुव् (*pūrvasminnaśvinorvākye 'pyāgacchato hetyevaṃ yojanīyuv*) In the earlier sentence about the Ashvins too, it is to be construed thus: "the two come indeed". **NOTE**
+
+<!-- P3302182 -->
+If the learned hotr who knows this matter well recites this mantra for himself or for the sacrificer, Indra will certainly come to the place of sacrifice.
+
+<!-- P3302183 -->
+**NOTE** ओमासश्चर्षणीधृतो विश्वे देवास आगतेति (*omāsaścarṣaṇīdhṛto viśve devāsa āgateti*) "O protectors, upholders of men, all gods, come."
+
+<!-- P3302184 -->
+**NOTE** प्रथमार्धं स्पष्टार्थत्वाभिप्रायेण पठति (*prathamārdhaṃ spaṣṭārthatvābhiprāyeṇa paṭhati*) He recites the first half, with the intention that its meaning is clear. हे विश्वे देवा अस्मिन्कर्मण्यागच्छत (*he viśve devā asminkarmaṇyāgacchata*) O all gods, come to this rite. कीदृशाः (*kīdṛśāḥ*) What kind? अवंति रक्षंतीत्योमासः (*avanti rakṣantītyomāsaḥ*) Omasah are those who protect (avanti). चर्षणयो मनुष्या यजमानास्तान्धारयंति पोषयंतीति चर्षणीधृतः (*carṣaṇayo manuṣyā yajamānāstāndhārayanti poṣayantīti carṣaṇīdhṛtaḥ*) Charshanayah are men, the sacrificers; those who uphold and nourish them are charshanidhritah.
+
+<!-- P3302185 -->
+He explains the first half of the sixth tricha. Omasah: those who protect; charshanidhritah: those who uphold and nourish men; he vishve devasah: O all gods; agata: graciously come to our sacrifice.
+
+<!-- P3302186 -->
+आ हास्य विश्वे देवा हवं गच्छंति य एवं वेद येषां चैवं विद्वानेतद्धोता शंसति (*ā hāsya viśve devā havaṃ gacchanti ya evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsati*) All the gods come to the sacrifice of him who knows thus, and of those for whom the hotr who knows thus recites this.
+
+<!-- P3302187 -->
+वेदनशंसने प्रशंसति (*vedanaśaṃsane praśaṃsati*) He praises the knowing and the reciting. हूयतेऽत्रेति हवो यज्ञः (*hūyate 'treti havo yajñaḥ*) That in which offerings are made is hava, the sacrifice.
+
+<!-- P3302188 -->
+If the hotr who knows this matter well recites this mantra, for himself or for the sacrificer, the Vishvedevas will come to the sacrificer's place of sacrifice.
+
+<!-- P3302189 -->
+दाश्वांसो दाशुषः सुतमिति यदाह ददुषो ददुषः सुतमित्येव तदाह (*dāśvāṃso dāśuṣaḥ sutamiti yadāha daduṣo daduṣaḥ sutamityeva tadāha*) When it says "dashvamso dashushah sutam", it says just this: "dadusho dadushah sutam".
+
+<!-- P3302190 -->
+द्वितीयार्धं व्याचष्टे (*dvitīyārdhaṃ vyācaṣṭe*) He explains the second half. कीदृशा विश्वे देवाः (*kīdṛśā viśve devāḥ*) What kind are the Vishvedevas? सुतमभिषुतं सोमं दाशुषो दत्तवतो यजमानस्य दाश्वांसः फलं दत्तवंत इत्येतस्मिन् श्रुतिर्य- दाह दाशुष इति यत्पदं तत्रेन पदेन ददुषो ददुष इत्यमुनेवार्थमाह (*sutamabhiṣutaṃ somaṃ dāśuṣo dattavato yajamānasya dāśvāṃsaḥ phalaṃ dattavanta ityetasmin śrutirya- dāha dāśuṣa iti yatpadaṃ tatrena padena daduṣo daduṣa ityamunevārthamāha*) Sutam is the pressed Soma; of the sacrificer who has given, dashushah, the givers, dashvamsah, have given the fruit; in this, the scriptural text, when it says the word dashushah, by that word says this very meaning: dadushah dadushah. Taking "dashri danam" (Bhva-U-Se 882) दाशृ दाने (*dāśṛ dāne*) इत्यस्माद्धातोस्तच्छब्दनिष्पत्तिः (*ityasmāddhātostacchabdaniṣpattiḥ*) the formation of that word is from this root. एकवचनस्य यजमानजातिविषयत्वाद्वीप्सार्थोऽपि लभ्यते (*ekavacanasya yajamānajātiviṣayatvādvīpsārtho 'pi labhyate*) Since the singular refers to the class of sacrificers, the sense of repetition is also obtained.
+
+<!-- P3302191 -->
+He explains the second half of this tricha. He explains the epithet of the Vishvedevas stated in the previous sentence. Sutam: the pressed and prepared Soma juice; dashushah: to the sacrificer who offers it to the Vishvedevas; dashvamsah: the gods who give the fitting fruit. Here the root dashri, "to give" (dashri danam, **NOTE**), has the meaning "give". From this root both words, dashvamsah and dashushah, are formed.
+
+<!-- P3302192 -->
+ददति हास्मै तं कामं देवा यत्कामु एतच्छंसति (*dadati hāsmai taṃ kāmaṃ devā yatkāmu etacchaṃsati*) The gods give him that desire for which he, desiring, recites this.
+
+<!-- P3302193 -->
+दाश्वांस इति पदेन सूचितं फलं दर्शयति (*dāśvāṃsa iti padena sūcitaṃ phalaṃ darśayati*) He shows the fruit indicated by the word dashvamsah.
+
+<!-- P3302194 -->
+The Vishvedevas will give the sacrificer who recites this verse the desired object he wishes.
+
+<!-- P3302195 -->
+य एवं वेद येषां चैवं विद्वानेतद्धोता शंसति (*ya evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsati*) He who knows thus, and those for whom the hotr who knows thus recites this.
+
+<!-- P3302196 -->
+वेदनशंसने प्रशंसति (*vedanaśaṃsane praśaṃsati*) He praises the knowing and the reciting. ददति हास्मा अपि (*dadati hāsmā api*) "They give to him also", फलमत्राप्यनुवर्तते (*phalamatrāpyanuvartate*) the fruit continues here also.
+
+<!-- P3302197 -->
+The Vishvedevas will give their desired object to the sacrificer who knows this matter well, or to the hotr who recites the mantra for him.
+
+<!-- P3302198 -->
+पावका नः सरस्वती यज्ञं वष्टु धियावसुरिति वाग्वै धियावसुः (*pāvakā naḥ sarasvatī yajñaṃ vaṣṭu dhiyāvasuriti vāgvai dhiyāvasuḥ*) "Pavaka nah sarasvati yajnam vashtu dhiyavasuh": speech is dhiyavasuh.
+
+<!-- P3302199 -->
+सप्तमस्य तृचस्य तृतीयपादे धियावसुशब्दं व्याचष्टे (*saptamasya tṛcasya tṛtīyapāde dhiyāvasuśabdaṃ vyācaṣṭe*) He explains the word dhiyavasu in the third foot of the seventh tricha. या सरस्वती देवी सा नोऽस्माकं पावका शुद्धिहेतुः सती यज्ञमस्मदीयं वष्टु वहतु (*yā sarasvatī devī sā no 'smākaṃ pāvakā śuddhihetuḥ satī yajñamasmadīyaṃ vaṣṭu vahatu*) The goddess Sarasvati, being pavaka, the cause of purification for us, let her carry our sacrifice. कीदृशी सरस्वती (*kīdṛśī sarasvatī*) What kind of Sarasvati? धियावसुर्बुद्धाः सर्वानाच्छादयंती बुद्धिप्रदेत्यर्थः (*dhiyāvasurbuddhāḥ sarvānācchādayantī buddhipradetyarthaḥ*) Dhiyavasuh, covering all intellects: that is, the giver of intellect. पावकेत्यादिस्तृचस्य प्रथमपादो यज्ञमित्यादिस्तृतीयस्तस्मिन्धियावसुरितिशब्देन देवतांतरं नाभिधीयते किं तु वागेव प्रथमपादोक्ता सरस्वत्येव (*pāvaketyādistṛcasya prathamapādo yajñamityādistṛtīyastasmindhiyāvasuritiśabdena devatāntaraṃ nābhidhīyate kiṃ tu vāgeva prathamapādoktā sarasvatyeva*) The first foot of the tricha begins pavaka and the third begins yajnam; in it by the word dhiyavasuh no other deity is named, but speech alone, the Sarasvati spoken of in the first foot.
+
+<!-- P3302200 -->
+Pavaka nah: she who brings purification; dhiyavasuh: she who gives us intellect; Sarasvati: the goddess Sarasvati; yajnam: this our sacrifice; vashtu: let her bring it to completion.
+
+<!-- P3302201 -->
+वाचमेवास्मिंस्तद्दधाति य एवं वेद येषां चैवं विद्वानेतद्धोता शंसति (*vācamevāsmiṃstaddadhāti ya evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsati*) Thus he places speech in him who knows thus, and in those for whom the hotr who knows thus recites this.
+
+<!-- P3302202 -->
+वेदनशंसने प्रशंसति (*vedanaśaṃsane praśaṃsati*) He praises the knowing and the reciting. तत्रेन वेदनेन शंसनेन च (*tatrena vedanena śaṃsanena ca*) By that knowing and by that reciting.
+
+<!-- P3302203 -->
+If the hotr who knows this matter well recites this mantra, for himself or for the sacrificer, the goddess of speech, Sarasvati, will bestow purity of speech.
+
+<!-- P3302204 -->
+यज्ञं वष्ट्विति यदाह यज्ञं वहत्वित्येव तदा ह (*yajñaṃ vaṣṭviti yadāha yajñaṃ vahatvityeva tadā ha*) When it says "yajnam vashtu", it says just this: "yajnam vahatu".
+
+<!-- P3302205 -->
+तस्मिन्नेव तृतीयपादे वष्ट्विति पदं व्याचष्टे (*tasminneva tṛtīyapāde vaṣṭviti padaṃ vyācaṣṭe*) He explains the word vashtu in that same third foot.
+
+<!-- P3302206 -->
+Since the hotr says "yajnam vashtu", the prayer is stated here that this goddess Sarasvati may bring our sacrifice to completion without hindrance.
+
+<!-- P3302207 -->
+ताः पराग्वचनेनैकविंशतिर्भवंत्येकविंशोऽयं पुरुषो दश हस्त्या अंगुलयो दश पाद्या आत्मैकविंशस्तमिमु- मूत्मानमेकविंशं संस्कुरुते (*tāḥ parāgvacanenaikaviṃśatirbhavantyekaviṃśo 'yaṃ puruṣo daśa hastyā aṅgulayo daśa pādyā ātmaikaviṃśastamimu- mūtmānamekaviṃśaṃ saṃskurute*) By the saying "parag" they become twenty-one; this man is the twenty-first: ten fingers of the hands, ten toes of the feet, and the self is the twenty-first; he thus perfects this twenty-first self.
+
+<!-- P3302208 -->
+तृचसप्तकस्थितामृक्संख्यां प्रशंसति (*tṛcasaptakasthitāmṛksaṅkhyāṃ praśaṃsati*) He praises the number of verses standing in the seven trichas. आत्मा मध्यदेहः (*ātmā madhyadehaḥ*) The self is the middle of the body. स्पष्टमन्यत् (*spaṣṭamanyat*) The rest is clear.
+
+<!-- P3302209 -->
+In the seven trichas stated above there are twenty-one verses in all. In a man too there are twenty-one members. The ten fingers in the two hands, the ten toes in the two feet, and together with these the self, make twenty-one. Since this number of verses and the members of a man are alike, the meaning is that the recitation of these verses produces perfection (purification) in the man.
+
+<!-- P3302210 -->
+तास्त्रिः प्रथमया त्रिरुत्तमया पंचविंशतिर्भवंति पंच- विंश आत्मा पंचविंशः प्रजापतिर्दश हस्त्या अंगुलयो दश पाद्या द्वा ऊरू द्वौ बाहू आत्मैव पंचविंशस्त- मिमुमूत्मानं पंचविंशं संस्कुरुतेऽथो पंचविंशं वा एतदहः पंचविंश एतस्याह्नः स्तोमुस्तत्सवोन समं प्रतिपद्यते तस्माद्वे एव पंचविंशतिर्भवंति भवंति (*tāstriḥ prathamayā triruttamayā pañcaviṃśatirbhavanti pañca- viṃśa ātmā pañcaviṃśaḥ prajāpatirdaśa hastyā aṅgulayo daśa pādyā dvā ūrū dvau bāhū ātmaiva pañcaviṃśasta- mimumūtmānaṃ pañcaviṃśaṃ saṃskurute 'tho pañcaviṃśaṃ vā etadahaḥ pañcaviṃśa etasyāhnaḥ stomustatsavona samaṃ pratipadyate tasmādve eva pañcaviṃśatirbhavanti bhavanti*) Those, thrice with the first and thrice with the last, become twenty-five; the self is twenty-fifth; Prajapati is twenty-fifth; ten fingers of the hands, ten toes of the feet, two thighs, two arms, and the self is the twenty-fifth; he thus perfects this twenty-fifth self; and further, this day is twenty-fold; the stoma of this day is twenty-fifth; it is obtained equal with the equal; therefore these two are twenty-five, twenty-five.
+
+<!-- P3302211 -->
+आवृत्तिविधिपूर्वकं तत्सहितां संख्यां प्रशंसति (*āvṛttividhipūrvakaṃ tatsahitāṃ saṅkhyāṃ praśaṃsati*) He praises the number together with the repetition, preceded by the rule of repetition. आत्मा पुरुषो यजमानः प्रजापतिः स्रष्टा चतुर्मुख एव (*ātmā puruṣo yajamānaḥ prajāpatiḥ sraṣṭā caturmukha eva*) The self is the man, the sacrificer; Prajapati is the creator, the four-faced one himself; तावुभावपि हस्तांगुल्यादिपंचविंशत्याऽवय-वोपेता (*tāvubhāvapi hastāṅgulyādipañcaviṃśatyā 'vaya-vopetā*) both of them are furnished with twenty-five members, the fingers of the hands and so on. अन्यत्सर्वं (*anyatsarvaṃ*) All the rest is to be explained like the meaning of the head of the rule of the Ajya shastra, "Agnim narah" (Rigveda Samhita, mandala 2, sukta 1, verse 1) इत्याज्य-शस्त्रविधिशीषार्थवद्व्याख्येयम् (*ityājya-śastravidhiśīṣārthavadvyākhyeyam*) (Aitareya Aranyaka 1, chapter 1, section 3). द्विरभ्यासोऽभ्याय परिसमाप्त्यर्थः (*dvirabhyāso 'bhyāya parisamāptyarthaḥ*) The double repetition is for the completion of the chapter.
+
+<!-- P3302212 -->
+When these twenty-one verses are recited, by reciting the first verse and the last verse three times each there come to be twenty-five verses in all. A man has twenty-five members; they are these: ten fingers in the two hands, ten toes in the two feet, and two thighs. If to these is added the self or (the whole body), there are twenty-five members in all. In this matter there is likeness between the man and Prajapati. And the day on which this Mahavrata is performed is also the twenty-fifth day. The number of stotras recited on this day (the number of stomas) is also twenty-five. There is likeness between these as well.
+
+<!-- P3302213 -->
+--- English Translation
+
+<!-- P3302214 -->
+Thus ends, in the Madhaviya Vedarthaprakasha composed by the venerable Sayanacharya, in the Aitareya Brahmana Aranyaka-kanda commentary, in the first chapter of the first Aranyaka, the fourth section (khanda).
+
+<!-- P3302215 -->
+Thus the first chapter of the first Aranyaka.
+
+<!-- P3302216 -->
+Here, in the first chapter of the first Aranyaka of the Aitareya Brahmana Aranyaka-kanda commentary called the Madhaviya Vedarthaprakasha composed by Sayanacharya, the fourth section has come to completion.
+
+<!-- P3302217 -->
+Here the first chapter of the first Aranyaka has come to completion.
+
+<!-- P3302218 -->
+Now the first section (khanda) in the second chapter of the first Aranyaka.
+
+<!-- P3302219 -->
+The first section in the second chapter of the first Aranyaka.
+
+<!-- P3302220 -->
+आ त्वा रथं यथोतय इदं वसो सुतमंध इति मरुत्वतीयस्य प्रतिपदनुचतौ (*ā tvā rathaṃ yathotaya idaṃ vaso sutamandha iti marutvatīyasya pratipadanucatau*) "A tva ratham yathotaye" and "idam vaso sutam andhah" are the pratipad and anucara of the Marutvatiya.
+
+<!-- P3302221 -->
+प्रथमेऽध्याये प्रातःसवनगतमाज्यप्रउगशस्त्रद्वयं निरूपितम् (*prathame 'dhyāye prātaḥsavanagatamājyapraugaśastradvayaṃ nirūpitam*) In the first chapter the pair of shastras belonging to the morning pressing, the Ajya and the Praüga, has been described. द्वितीये माध्यंदिनसवनगतं मरुत्वतीयादिनिरूप्यते (*dvitīye mādhyandinasavanagataṃ marutvatīyādinirūpyate*) In the second, the Marutvatiya and others belonging to the midday pressing are described. तस्य (*tasya*) Of that, मरुत्वतीयस्यादौ पठनीयं तृचं विधत्ते (*marutvatīyasyādau paṭhanīyaṃ tṛcaṃ vidhatte*) he ordains the tricha to be recited at the beginning of the Marutvatiya. आत्वेति तृचो मरुत्वतीयशस्त्रस्य प्रतिपत् प्रारंभे रूपः (*ātveti tṛco marutvatīyaśastrasya pratipat prārambhe rūpaḥ*) The verse beginning "a tva" is the pratipat, the opening, of the Marutvatiya shastra. इदंवसो इत्ययं तृचोऽनुचरः प्रतिपदमनुचरति (*idaṃvaso ityayaṃ tṛco 'nucaraḥ pratipadamanucarati*) This tricha beginning "idam vaso" is the anucara; it follows the pratipat. अनंतरं पठनीयं इत्यर्थः (*anantaraṃ paṭhanīyaṃ ityarthaḥ*) The meaning is that it is to be recited next.
+
+<!-- P3302222 -->
+In the first chapter the Ajya and Praüga shastras recited at the morning pressing have been explained. In the second chapter the shastras beginning with the Marutvatiya, to be recited at the time of the midday pressing, will be explained. The tricha (three verses) to be recited at the beginning of this Marutvatiya shastra will be explained. The verse "A tva ratham yathotaye" (Rigveda Samhita 8-68-1) is the first verse of the Marutvatiya shastra; this first verse is called pratipat. "Idam vaso sutam andhah" (Rigveda Samhita 8-2-1) is the second verse recited in the Marutvatiya shastra. This second verse, that is, the second verse recited after the pratipat verse, is called the anucara verse.
+
+<!-- P3302223 -->
+ऐकाहिकौ रूपसमृद्धौ बहु वा एतस्मिन्नहनि किंच किंच वारणं क्रियते शांत्या एव शांतिर्वै प्रतिष्ठै- काहः शांत्यामेव तत्प्रतिष्ठायासुंततः प्रतितिष्ठंति यु एवं वेद येषां चैवं विद्वानेतद्धोता शंसति (*aikāhikau rūpasamṛddhau bahu vā etasminnahani kiñca kiñca vāraṇaṃ kriyate śāntyā eva śāntirvai pratiṣṭhai- kāhaḥ śāntyāmeva tatpratiṣṭhāyāsuntataḥ pratitiṣṭhanti yu evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsati*) The two are of the one-day type, rich in form; on this day much that is to be warded off is done; for the sake of peace; peace is support; the one-day rite; they are established in peace, in that support, at the end; he who knows thus, and those for whom the hotr who knows thus recites this.
+
+<!-- P3302224 -->
+तावेतौ तृचौ प्रशंसति (*tāvetau tṛcau praśaṃsati*) He praises these two trichas. एकाहे प्रकृतिभूतेऽग्निष्टोमे सपुप्पन्नावेतौ तृचावैकाहिकौ (*ekāhe prakṛtibhūte 'gniṣṭome sapuppannāvetau tṛcāvaikāhikau*) These two trichas are of the one-day type, produced in the Agnishtoma, the archetype of the one-day rites. The richness of form and the rest **NOTE** माधुच्छंदस्कप्रउगशेषार्थवत् व्याख्ये- यव् (*mādhucchandaskapraugaśeṣārthavat vyākhye- yav*) are to be explained like the remainder of the Praüga in Madhuchchhandas. (Aitareya Aranyaka 1, chapter 1, section 1.)
+
+<!-- P3302225 -->
+He praises those two verses. The ekaha is performed in the Agnishtoma, which is the archetype. These two trichas used in it are rich in form, that is, complete in themselves. If the matters stated in the mantras and the series of acts performed in the sacrifice fit with each other, that is called richness of form. If any deficiencies occur in the series of acts of this day called aikahika, this richness of form is helpful for their removal; this is called peace (shanti). At the end of the year they perform peace for the removal of deficiencies. Peace means rest. The hotr who knows and performs these matters, and the sacrificer for whom the hotr recites, by reciting these verses correctly obtain peace (rest). **NOTE**
+
+<!-- P3302226 -->
+इंद्र नेदीय एदिहि प्रसूतिरा शचीभिर्ये त उक्थिन इत्युक्थं वा एतदहरुक्थवद्रूपसमृद्धमेतस्याह्नो रूपं (*indra nedīya edihi prasūtirā śacībhirye ta ukthina ityukthaṃ vā etadaharukthavadrūpasamṛddhametasyāhno rūpaṃ*) "Indra nediya edihi; prasutir a shachibhir ye ta ukthinah": this day is ukthya; it is rich in form, with ukthas; this is the form of this day.
+
+<!-- P3302227 -->
+अनुरूपस्यानंतरभाविनि प्रगाथे यदुक्थिन इति पदं तत्प्रशंसति (*anurūpasyānantarabhāvini pragāthe yadukthina iti padaṃ tatpraśaṃsati*) In the pragatha that comes after the anurupa he praises the word ukthinah. इंद्रे- त्यादिः प्रगाथस्तस्मिन्प्रगाथे प्रथमायामृचि प्रथमः पादः (*indre- tyādiḥ pragāthastasminpragāthe prathamāyāmṛci prathamaḥ pādaḥ*) The pragatha beginning with indra: in that pragatha, the first foot in the first verse. हे इंद्र नेदीयः प्रत्यासन्नतपुमिसं कर्म प्रत्यागच्छैव (*he indra nedīyaḥ pratyāsannatapumisaṃ karma pratyāgacchaiva*) O Indra, nediyah, come to the nearest rite itself. **NOTE** एदिहीत्यत्रैच्छब्द विवकारार्थः (*edihītyatraicchabda vivakārārthaḥ*) In "edihi" the word ai has the sense of emphasis. **NOTE** प्रसूति- रित्यादिको द्वितीयस्यामृचि प्रथमः पादः (*prasūti- rityādiko dvitīyasyāmṛci prathamaḥ pādaḥ*) The first foot in the second verse begins with prasutih. हे इंद्र शचीभिः शक्त्रभिः सह कर्मणा गतेन त्वया प्रसूतिरनुज्ञा देया (*he indra śacībhiḥ śaktrabhiḥ saha karmaṇā gatena tvayā prasūtiranujñā deyā*) O Indra, by you who have come to the rite with your powers (shachibhih), permission (prasutih) is to be given. यो होत्रादयस्त्वयोऽनुज्ञातास्तेऽस्मि- न्कर्मण्युक्थिनः सत्रिण इत्येतस्मिन्पाद उक्थिन इति पदं तद्युक्तं यस्मादेतन्महा- व्रताख्यमहरुक्थं वै शस्त्रात्मकमेव (*yo hotrādayastvayo 'nujñātāste 'smi- nkarmaṇyukthinaḥ satriṇa ityetasminpāda ukthina iti padaṃ tadyuktaṃ yasmādetanmahā- vratākhyamaharukthaṃ vai śastrātmakameva*) The hotr and the others who have been permitted by you are, in this rite, the ukthinah, sattra-performers; in this foot the word ukthinah is fitting, because this day called Mahavrata is indeed of the nature of the ukthya, the shastra. तदेव कथमिति तदुच्यते (*tadeva kathamiti taducyate*) How is that so? It is said: एतस्य महा- व्रताख्यस्याह्नः स्वरूपमुख्थवच्छस्त्रोपेतम् (*etasya mahā- vratākhyasyāhnaḥ svarūpamukhthavacchastropetam*) the nature of this day called Mahavrata is furnished with shastras like the ukthya. यद्यपि कर्मांतरमप्युक्थवदेव तथाप्येतद्रूपसमृद्धं प्रशस्तैः शस्त्रैर्गुपेतत्वात् (*yadyapi karmāntaramapyukthavadeva tathāpyetadrūpasamṛddhaṃ praśastaiḥ śastrairgupetatvāt*) Although another rite also has ukthas, yet this one is rich in form, being endowed with excellent shastras. तस्मादुक्थिन इति पदं (*tasmādukthina iti padaṃ*) Therefore the word ukthinah is fitting. **NOTE**
+
+**Progress note:** Done through PDF page 501
