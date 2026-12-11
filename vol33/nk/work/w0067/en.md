@@ -61,7 +61,8 @@ Index entries of opening words, each with its chapter and section: ⟦ಗೋಜ�
 [P3301907]
 Heading letter ⟦ಗೌ⟧ of the index.
 [P3301908]
-Index entries of opening words, each with its chapter and section: ⟦ಗೌರಿವೀತವ್⟧ chapter 16, section 2; ⟦ಗೌರ್ವೈ ದೇವತಾ⟧ chapter 22, section 1.
+Index entries of opening words, each with its chapter and section: ⟦ಗೌರಿವೀತವ್⟧ chapter 16, section 2; ⟦ಗೌರ್ವೈ ದೇವತಾ⟧ chapter 22, section 1. **NOTE**{tail ಗ್ರ after ಗೌರ್ವೈ ದೇವತಾ 22 – 1 is a stray fragment; where the number is missing or the index entry cut off, the Kannada gives no entry}
+
 [P3301909]
 Index entries of opening words, each with its chapter and section: ⟦ಗ್ರಹೋಕ್ಥಂ ವಾ⟧ chapter 11, section 1; ⟦ಗ್ರಾವಾಣ್ಯೈವ ತದಿ⟧ chapter 4, section 4.
 [P3301910]
