@@ -5315,4 +5315,140 @@ The matter of the king called Anga is told. The sage named Udamaya performed the
 <!-- P3301607 -->
 स घोवाचालोपांगो दश नागसहस्राणि दश दासी- सहस्राणि ददामि ते ब्राह्मणोप माऽस्मिन्यज्ञे ह्वयस्वेति (*sa ghovācālopāṅgo daśa nāgasahasrāṇi daśa dāsī- sahasrāṇi dadāmi te brāhmaṇopa mā 'sminyajñe hvayasveti*) — he said: "I give you ten thousand elephants and ten thousand maidservants; O Brahmana, invite me to this sacrifice."
 
-**Progress note:** Done through PDF page 358
+<!-- done W0059 (PDF pp. 359-365) -->
+<!-- P3301608 -->
+He tells a certain story in order to show the greatness of the anointing of that Anga: योयमंगनामको राजोक्तः सोऽयमलोपांगः संपूर्णावयव इत्यर्थः (*yoyamaṅganāmako rājoktaḥ so 'yamalopāṅgaḥ sampūrṇāvayava ityarthaḥ*) — this King Anga who has been mentioned was alopanga: his limbs were complete, perfect in every part; this is the meaning. महदस्यांगसौष्टवम् (*mahadasyāṅgasauṣṭavam*) — great was the excellence of his limbs. स कदाचित् स्वकीयाभिषेककर्तर्युदमय- नामके पुरोहिते स्वार्थं यागं कुर्वाणे सति तं प्रत्येवमुवाच (*sa kadācit svakīyābhiṣekakartaryudamaya- nāmake purohite svārthaṃ yāgaṃ kurvāṇe sati taṃ pratyevamuvāca*) — once, when his own anointing priest named Udamaya was performing a sacrifice for his own purpose, he spoke to him thus. हे ब्राह्मणास्मिंस्त्वदीये यज्ञे मामुपह्वयस्व समाह्वानं कुरु (*he brāhmaṇāsmiṃstvadīye yajñe māmupahvayasva samāhvānaṃ kuru*) — "O Brahmana, invite me to this sacrifice of yours, call me." अहमागत्य त्वदीयंयज्ञे दक्षिणासंपूर्त्यर्थं तुभ्यं गजसहस्राणि दासीसहस्राणि च ददामीति (*ahamāgatya tvadīyaṃyajñe dakṣiṇāsampūrtyarthaṃ tubhyaṃ gajasahasrāṇi dāsīsahasrāṇi ca dadāmīti*) — "Having come, to complete the fee at your sacrifice, I give you thousands of elephants and thousands of maidservants." सेयं बहुदानसंपत्तिः सद्बुद्धिश्च महाभिषेकप्रसादलब्धा (*seyaṃ bahudānasampattiḥ sadbuddhiśca mahābhiṣekaprasādalabdhā*) — this abundance of gifts and this good disposition were obtained through the favour of the great anointing.
+
+<!-- P3301609 -->
+They tell a story in order to make known the greatness of the king called Anga mentioned above. Because in this king called Anga there was not the slightest defect or deficiency in his limbs and the rest, but all was perfect and well developed, the name Anga became famous for this king. Once, that is, while he was being anointed, he spoke to his priest, a Brahmana named Udamaya, as follows: "O Brahmana, call me also to the sacrifice that you perform. Having come, to provide the fee at your sacrifice, I shall give you one thousand elephants and one thousand maidservants." That the king spoke thus was itself the fruit of the great anointing which the priest had performed for him.
+
+<!-- P3301610 -->
+तदप्येते श्लोकाः अभिगीताः (*tadapyete ślokāḥ abhigītāḥ*) — on this also these verses were sung.
+
+<!-- P3301611 -->
+He cites verses in order to expand just this meaning: तस्मिन्नप्यंगराजपुरो- हितस्य यागे दानप्रतिपादका एते पंच श्लोका अभितो गीताः सर्वतोभिज्ञैः पठिताः (*tasminnapyaṅgarājapuro- hitasya yāge dānapratipādakā ete pañca ślokā abhito gītāḥ sarvatobhijñaiḥ paṭhitāḥ*) — in that also, these five verses, which set forth the gifts at the sacrifice of the priest of King Anga, were sung on all sides, recited by the learned everywhere.
+
+<!-- P3301612 -->
+There are also some verses that make known this intention. They are cited here. There are five verses describing the things given as gifts by King Anga at the sacrifice performed by his priest. Those who know them recite them.
+
+<!-- P3301613 -->
+याभिर्गोभिरुदमयं प्रैयमेधा अयाजयन् (*yābhirgobhirudamayaṃ praiyamedhā ayājayan*) — with the cows with which the Priyamedhas made Udamaya sacrifice, द्वे द्वे सहस्रे बद्वानामात्रेयो मध्यतोऽदात् (*dve dve sahasre badvānāmātreyo madhyato 'dāt*) — of the bad-hundreds (badvas) the Atreya gave two thousand each from the midst.
+
+<!-- P3301614 -->
+There he gives the first verse: प्रियमेधस्य पुत्राः प्रैयमेधा महर्षय उदमयनामकमंत्रराजपुरोहितं याभिर्गोभिदक्षिणारूपाभि- रयाजयन् (*priyamedhasya putrāḥ praiyamedhā maharṣaya udamayanāmakamantrarājapurohitaṃ yābhirgobhidakṣiṇārūpābhi- rayājayan*) — the great sages, the sons of Priyamedha, the Priyamedhas, made Udamaya, the priest of the king, sacrifice with cows given as fee; ता गावो वक्ष्यंत इति शेषः (*tā gāvo vakṣyanta iti śeṣaḥ*) — those cows will be named: this is the remainder. बद्वमिति शतकोटिसंख्याया नामधेयम् (*badvamiti śatakoṭisaṅkhyāyā nāmadheyam*) — badva is the name of the number one hundred crores. बद्वानां शतकोटिसंख्यानां गवां मध्ये प्रतिदिनं द्वे द्वे सहस्रे मध्यको माध्यंदिनसवनेऽत्रिपुत्र उदमयो दत्तवान् (*badvānāṃ śatakoṭisaṅkhyānāṃ gavāṃ madhye pratidinaṃ dve dve sahasre madhyako mādhyandinasavane 'triputra udamayo dattavān*) — out of the badvas, the cows numbering hundreds of crores, every day two thousand each, in the midday pressing, Udamaya, the son of Atri, gave from the middle.
+
+<!-- P3301615 -->
+They explain the meaning of the first verse, as stated above. The sage named Priyamedha has descendants called Priyamedhas. One of them, Udamaya, was the priest of King Anga. The help that King Anga gave for the fee at the sacrifice performed by this priest is described here. Here the word badva denotes the number one hundred crores. Of the cows measured by this number, the sage Udamaya, son of Atri, **NOTE** was giving as the fee every day two thousand each at the midday pressing (the custom of giving the fee is at the midday pressing).
+
+<!-- P3301616 -->
+अष्टाशीतिः सहस्राणि श्वेतान्वैरोचनो हयान् प्रष्ठीन्नि- श्च्युत्य प्रायच्छद्यजमाने पुरोहिते (*aṣṭāśītiḥ sahasrāṇi śvetānvairocano hayān praṣṭhīnni- ścyutya prāyacchadyajamāne purohite*) — Vairochana (Anga) gave eighty-eight thousand white horses, fit for riding, having brought them out, to the sacrificing priest.
+
+<!-- P3301617 -->
+He gives the second verse: वैरोचनो विरोचनस्य पुत्रोंगनामको राजा स्वकीयपुरोहित उदयनामके यजमाने यागं कुर्वाणे स्वय- मागत्याष्टाशीतिसहस्रसंख्याकानश्वान् श्वेतवर्णान् प्रष्ठी पृष्ठवाहनयोग्य- वयस्कान्निश्च्युत्य स्वकीयाश्वाचबंधनस्थानान्निःसार्य प्रायच्छद्दत्तवान् (*vairocano virocanasya putroṅganāmako rājā svakīyapurohita udayanāmake yajamāne yāgaṃ kurvāṇe svaya- māgatyāṣṭāśītisahasrasaṅkhyākānaśvān śvetavarṇān praṣṭhī pṛṣṭhavāhanayogya- vayaskānniścyutya svakīyāśvācabandhanasthānānniḥsārya prāyacchaddattavān*) — Vairochana, the king named Anga, son of Virochana, when his own priest named Udaya, the sacrificer, was performing a sacrifice, himself came and gave eighty-eight thousand white horses, of age fit to be ridden on the back, having brought them out of the place where his own horses were tied.
+
+<!-- P3301618 -->
+The meaning of the second verse: King Anga, son of the king called Virochana, while his priest, the sage Udaya, was performing the sacrifice, gave as a gift eighty-eight thousand white horses, fit to be ridden, that had been tied in his own stable.
+
+<!-- P3301619 -->
+देशा द्देशात्समोळ्लानां सर्वासामाढ्यदुहितृणां (*deśā ddeśātsamoḷlānāṃ sarvāsāmāḍhyaduhitṛṇāṃ*) — from country to country, of the samollanas, of all the daughters of wealthy men, **NOTE** दशा- दवात हस्राण्यामात्रेयो निष्ककंठ्रः (*daśā- davāta hasrāṇyāmātreyo niṣkakaṇṭhraḥ*) — ten **NOTE** the Atreya, with necklaces on the neck.
+
+<!-- P3301620 -->
+He gives the third verse: देशाद्देशाद्दिग्विजयकाले तत्तद्देशविशेषास्स- मोळ्लानां सप्गासमंतादूढानामानितानासाढ्यदुहितृणां धनिकपुत्रीणां सर्वासां दश सहस्राण्यात्रेयोंगराजपुरोहितो दत्तवान् (*deśāddeśāddigvijayakāle tattaddeśaviśeṣāssa- moḷlānāṃ sapgāsamantādūḍhānāmānitānāsāḍhyaduhitṛṇāṃ dhanikaputrīṇāṃ sarvāsāṃ daśa sahasrāṇyātreyoṅgarājapurohito dattavān*) — from country to country, at the time of the conquest of the quarters, from those particular countries, all the daughters of wealthy men, **NOTE** ten thousand were given by the Atreya, priest of King Anga. ताश्च दुहितरो निष्कंकंठ्य आभरणोपेतकंठयुक्ताः (*tāśca duhitaro niṣkaṅkaṇṭhya ābharaṇopetakaṇṭhayuktāḥ*) — and those daughters were wearing necklaces, that is, they had necks furnished with ornaments.
+
+<!-- P3301621 -->
+The meaning of the third verse: there were daughters of many wealthy men whom King Anga had conquered in war in various countries and brought. They were wearing golden ornaments on their necks and shone with decoration and the rest. Such ten thousand maidens King Anga gave at the sacrifice of his priest.
+
+<!-- P3301622 -->
+दश नागसहस्राणि दत्वाऽऽत्रेयोऽवचत्स्नके (*daśa nāgasahasrāṇi datvā ' 'treyo 'vacatsnake*) — having given ten thousand elephants, the Atreya, **NOTE**, श्रांतः पारि- कुटान्वैष्ठद्वानेनांगस्य ब्राह्मणः (*śrāntaḥ pāri- kuṭānvaiṣṭhadvānenāṅgasya brāhmaṇaḥ*) — tired, he sent the attendants (parikutas), Anga's Brahmana (priest).
+
+<!-- P3301623 -->
+He gives the fourth verse: अंगराजस्य पुरोहितो ब्राह्मण आत्रेयोऽव- चत्न्नकनामदेशे गजसहस्राणि दशसंख्याकानि दत्वा दानेन प्रातः सन्प्रारिकुटास्परि- चारकान् प्रैप्सत्प्रेषितवान् (*aṅgarājasya purohito brāhmaṇa ātreyo 'va- catnnakanāmadeśe gajasahasrāṇi daśasaṅkhyākāni datvā dānena prātaḥ sanprārikuṭāspari- cārakān praipsatpreṣitavān*) — the priest of King Anga, the Brahmana Atreya, in the country named Avachatnaka, having given ten thousand elephants as a gift, became tired by the giving and sent for the attendants, saying "attendants, you give": this is the meaning. परिचारका यूयं दत्तेत्येवमुक्तवानित्यर्थः (*paricārakā yūyaṃ dattetyevamuktavānityarthaḥ*) — "attendants, do you give!" thus he spoke: this is the meaning.
+
+<!-- P3301624 -->
+The meaning of the fourth verse. The Brahmana who was the priest of King Anga, born in the Atreya family, **NOTE** in the country called Avachatnaka gave away at the sacrifice he performed the ten thousand elephants that King Anga had given. Being very tired from this, that Brahmana called his attendants and said: "O attendants, I have become very weary through giving away these elephants. Therefore, for my sake, continue this work **NOTE**."
+
+<!-- P3301625 -->
+शतं तुभ्यं शतं तुभ्यमिति स्मैव प्रताम्यति (*śataṃ tubhyaṃ śataṃ tubhyamiti smaiva pratāmyati*) — "a hundred to you, a hundred to you": thus he only grew weary; सहस्रं तुभ्य- मित्युक्त्वा प्राणान्स्म प्रतिपद्यत इति (*sahasraṃ tubhya- mityuktvā prāṇānsma pratipadyata iti*) — "a thousand to you": having said this, he drew his breaths (as one gasping).
+
+<!-- P3301626 -->
+He gives the fifth verse: परिचारकाणामस्याग्र एकैकशो वक्तुमशक्तस्तुभ्यं शतं तुभ्यं शतमिति शतसंख्यां प्रोक्त्वा तत्रापि प्रताम्यति स्मैव ग्लानिमेव प्राप्तवान् (*paricārakāṇāmasyāgra ekaikaśo vaktumaśaktastubhyaṃ śataṃ tubhyaṃ śatamiti śatasaṅkhyāṃ proktvā tatrāpi pratāmyati smaiva glānimeva prāptavān*) — before his attendants, unable to speak to each one separately, having said "a hundred to you, a hundred to you", pronouncing the number a hundred, even in that he only became weary, merely reached exhaustion. ततः शतसंख्यां परित्यज्य सहस्रं तुभ्यमित्युक्त्वा तस्यामपि संख्या- यां बहुशः प्रोक्तायामाश्रांतः सन्त्राणान् प्रतिपद्यते स्म (*tataḥ śatasaṅkhyāṃ parityajya sahasraṃ tubhyamityuktvā tasyāmapi saṅkhyā- yāṃ bahuśaḥ proktāyāmāśrāntaḥ santrāṇān pratipadyate sma*) — then, giving up the number a hundred and saying "a thousand to you", even when that number was said many times, being tired he kept drawing his breaths. मध्ये मध्ये श्रमपरिहाराय दीर्घश्वासं कृतवानित्यर्थः (*madhye madhye śramaparihārāya dīrghaśvāsaṃ kṛtavānityarthaḥ*) — in the intervals, to relieve the fatigue, he drew long breaths: this is the meaning. अंगराजस्य पुरोहितायास्यैता- दृशसामर्थ्यं महाभिषेकप्रसादलब्धमिति तात्पर्यार्थः (*aṅgarājasya purohitāyāsyaitā- dṛśasāmarthyaṃ mahābhiṣekaprasādalabdhamiti tātparyārthaḥ*) — such ability of this priest of King Anga was obtained through the favour of the great anointing: this is the purport.
+
+<!-- P3301627 -->
+The meaning of the fifth verse: as stated above, while the attendants were giving away the elephants at the priest's command, saying "these hundred to you and a hundred elephants to you (another)", they became very tired from the effort. Therefore they gave up the word "hundred" and began to use the word "thousand"; but even by that the fatigue was not relieved, and they went on drawing long sighs. This ability to give in this manner came to King Anga from the fruit of the anointing performed by his priest.
+
+<!-- P3301628 -->
+English Translation
+
+<!-- P3301629 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणभाष्ये एकोनचत्वारिंशाध्याये अष्टमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇabhāṣye ekonacatvāriṃśādhyāye aṣṭamaḥ khaṇḍaḥ*) — thus the eighth section of the thirty-ninth chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3301630 -->
+Here the eighth section in the thirty-ninth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301631 -->
+End. एकोनचत्वारिंशाध्याये नवमः खंडः (*ekonacatvāriṃśādhyāye navamaḥ khaṇḍaḥ*) — the ninth section in the thirty-ninth chapter.
+
+<!-- P3301632 -->
+The ninth section in the thirty-ninth chapter.
+
+<!-- P3301633 -->
+End.
+
+<!-- P3301634 -->
+The continuation of the coronation of some earlier kings. The generosity of Bharata. The story of Satyahavya; the deceit practised by the king called Akshadati, a disciple of Satyahavya, on his teacher and priest Satyahavya.
+
+<!-- P3301635 -->
+End.
+
+<!-- P3301636 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण दीर्घतमा मामतेयो भरतं दौष्यंतिमभिषिषेच तस्मादु भरतो दौष्यंतिः समंतं सर्वतः पृथिवीं जयन्परीया- याश्वैरुच मेध्यैरीजे (*etena ha vā aindreṇa mahābhiṣekeṇa dīrghatamā māmateyo bharataṃ dauṣyantimabhiṣiṣeca tasmādu bharato dauṣyantiḥ samantaṃ sarvataḥ pṛthivīṃ jayanparīyā- yāśvairuca medhyairīje*) — with this great anointing of Indra, Dirghatama Mamateya anointed Bharata Dauhshanti; therefore Bharata Dauhshanti, conquering the earth on all sides, went round it and **NOTE** sacrificed with horses fit for sacrifice.
+
+<!-- P3301637 -->
+He cites the king named Bharata, son of Dushyanta: ममताख्यायाः स्त्रीया- पुत्रो दीर्घतमा इत्येतस्नामा मुनिर्भरतमभिषिषेच (*mamatākhyāyāḥ strīyā- putro dīrghatamā ityetasnāmā munirbharatamabhiṣiṣeca*) — Dirghatama, the son of the woman named Mamata, anointed Bharata. भरतोऽपि दिग्विजयेन पृथिवीं परीत्य मेध्यैरश्वैरपीजे (*bharato 'pi digvijayena pṛthivīṃ parītya medhyairaśvairapīje*) — Bharata also, having gone round the earth by conquest of the quarters, sacrificed with horses fit for sacrifice. उ चेति निपातयोः समूहः समुच्चयार्थः (*u ceti nipātayoḥ samūhaḥ samuccayārthaḥ*) — "u" and "ca" are two particles; their combination has the sense of "and".
+
+<!-- P3301638 -->
+They tell of Bharata, son of King Dushyanta. The sage called Dirghatama, son (Mamateya) of the woman called Mamata, performed the anointing of the king called Bharata in the prescribed manner, like the coronation of Indra. As the fruit of that great anointing King Bharata conquered all the countries of this earth and also performed the horse sacrifice.
+
+<!-- P3301639 -->
+तदप्येते श्लोका अभिगीताः (*tadapyete ślokā abhigītāḥ*) — on this also these verses were sung.
+
+<!-- P3301640 -->
+He cites verses to show the greatness of the anointing of Bharata: तस्मिन् भरता- षेकमाहात्म्येऽप्येते वक्ष्यमाणाः पंचश्लोका अभितः परि गीयंते (*tasmin bharatā- ṣekamāhātmye 'pyete vakṣyamāṇāḥ pañcaślokā abhitaḥ pari gīyante*) — in that greatness of the anointing of Bharata too, these five verses to be stated are sung all round. **NOTE** They praise the anointing of King Bharata with the five verses stated below.
+
+<!-- P3301641 -->
+हिरण्येन परिवृतान्कृष्णान् शुक्लदतो मृगान् (*hiraṇyena parivṛtānkṛṣṇān śukladato mṛgān*) — black (elephants) covered with gold, with white tusks, animals; मुष्णारे भरतोऽददाच्छतं बद्वानि सप्त च (*muṣṇāre bharato 'dadācchataṃ badvāni sapta ca*) — at Mashnara Bharata gave a hundred and seven badvas.
+
+<!-- P3301642 -->
+He gives the first verse: मृगशब्देनात्र गजाः विवक्षिताः (*mṛgaśabdenātra gajāḥ vivakṣitāḥ*) — here by the word mriga (animal) elephants are meant. मृगवदिति बाहुल्यविवक्षया मृगशब्दः (*mṛgavaditi bāhulyavivakṣayā mṛgaśabdaḥ*) — the word mriga is used "like an animal" with the intention of showing abundance. ते च गजा हिरण्येन परिवृता सर्वाभरणयुक्ताः करीरपुष्ट्या वर्णोत्कर्षे सत्यत्यंतं कृष्णाः प्रतिभासंते (*te ca gajā hiraṇyena parivṛtā sarvābharaṇayuktāḥ karīrapuṣṭyā varṇotkarṣe satyatyantaṃ kṛṣṇāḥ pratibhāsante*) — and those elephants, covered with gold, furnished with all ornaments, appear very black through the richness of colour and the fatness of the body. शुक्लाभ्यां दंताभ्यां युक्तासादृशान्ग जान्मष्णारनामके देशे भरतो राजा दत्तवान् (*śuklābhyāṃ dantābhyāṃ yuktāsādṛśānga jānmaṣṇāranāmake deśe bharato rājā dattavān*) — King Bharata gave such elephants, with white tusks, in the country named **NOTE** Mushnara. शतमित्यादि तत्संख्योच्यते (*śatamityādi tatsaṅkhyocyate*) — by "a hundred" and so on the number is stated. बद्वं वृंदमित्येतौ पर्यायौ (*badvaṃ vṛndamityetau paryāyau*) — badva and vrinda are synonyms. वृंदशब्दश्च शतकोटिवाचि- त्वेन गणिते ग्रंथकारैर्दर्शितः (*vṛndaśabdaśca śatakoṭivāci- tvena gaṇite granthakārairdarśitaḥ*) — and the word vrinda has been shown by the authors on arithmetic to denote a hundred crores.
+
+<!-- P3301643 -->
+एकं दश च शतं च सहस्रं चायुतनियुते तथा (*ekaṃ daśa ca śataṃ ca sahasraṃ cāyutaniyute tathā*) — one, ten, a hundred, a thousand, ayuta and niyuta likewise; प्रयुतकोट्यर्बुदं वृंदं स्थानं स्थानाद्दशगुणंस्यात् (*prayutakoṭyarbudaṃ vṛndaṃ sthānaṃ sthānāddaśaguṇaṃsyāt*) — prayuta, koti, arbuda, vrinda: each place is ten times the place before. तानि च शतकोटिरूपाणि बद्वानि सप्ताधिकशतसंख्याकानि तावतो गजान् दत्त- वानित्यर्थः (*tāni ca śatakoṭirūpāṇi badvāni saptādhikaśatasaṅkhyākāni tāvato gajān datta- vānityarthaḥ*) — and those badvas, each of the form of a hundred crores, a hundred and seven in number: he gave that many elephants; this is the meaning.
+
+<!-- P3301644 -->
+The meaning of the first verse. The word mriga in the verse above means gaja (elephant). These elephants, well nourished, shone with a black colour of body and with the golden ornaments with which they were adorned. King Bharata gave seven hundred crores of such elephants. (Here the two words badva and vrinda both have the meaning crore.)
+
+<!-- P3301645 -->
+एकं दश च शतं च सहस्रं चायुतनियुते तथा (*ekaṃ daśa ca śataṃ ca sahasraṃ cāyutaniyute tathā*) — one, ten, a hundred, a thousand, ayuta and niyuta likewise; प्रयुतकोट्यर्बुदं बृंदं स्थानं स्थानाद्दशगुणं स्यात् (*prayutakoṭyarbudaṃ bṛndaṃ sthānaṃ sthānāddaśaguṇaṃ syāt*) — prayuta, koti, arbuda, brinda: each place is ten times the place before.
+
+<!-- P3301646 -->
+The number words are explained as follows: eka, one; dasha, ten; shata, a hundred; sahasra, a thousand; ayuta, ten thousand; niyuta, one hundred thousand; prayuta, one million; koti, a hundred lakhs or one crore; arbuda, ten crores; brinda, a hundred crores. In these numbers each from one onward indicates a number ten times greater than the one before.
+
+<!-- P3301647 -->
+भरतस्यैष दौष्यंतेरग्निः साचीगुणे चितः (*bharatasyaiṣa dauṣyanteragniḥ sācīguṇe citaḥ*) — of Bharata, the son of Dushyanta, this fire was piled at Sachiguna; यस्मिन्सहस्रं ब्राह्मणा बद्वशो गा विभेजिरे (*yasminsahasraṃ brāhmaṇā badvaśo gā vibhejire*) — in which a thousand Brahmanas divided cows by badvas.
+
+<!-- P3301648 -->
+He gives the second verse: साचिगुणनामके कस्मिंश्चिद्देशे दुष्यंतपुत्रस्य भरतस्यैषोऽग्निश्चितः अग्निचयनं कृतवानित्यर्थः (*sāciguṇanāmake kasmiṃściddeśe duṣyantaputrasya bharatasyaiṣo 'gniścitaḥ agnicayanaṃ kṛtavānityarthaḥ*) — in a certain country named Sachiguna, Bharata, the son of Dushyanta, had this fire piled, that is, performed the piling of the fire: this is the meaning. यस्मिन्नग्निचयने सहस्रसंख्याका ब्राह्मणा बद्वशः प्रत्येकं शतकोटिसंख्यका ब्राह्मणा बद्वशः प्रत्येकं शतकोटिसं- ख्यया गा विभेजिरे (*yasminnagnicayane sahasrasaṅkhyākā brāhmaṇā badvaśaḥ pratyekaṃ śatakoṭisaṅkhyakā brāhmaṇā badvaśaḥ pratyekaṃ śatakoṭisaṃ- khyayā gā vibhejire*) — in which fire-piling a thousand Brahmanas, by badvas, each one by a number of a hundred crores, divided cows (**NOTE**). गवां कृतवंतः (*gavāṃ kṛtavantaḥ*) — of the cows they made (the division).
+
+<!-- P3301649 -->
+The meaning of the second verse: Sachiguna is the name of a country. In that country King Bharata, son of Dushyanta, performed the sacrifice called agnichayana (the piling of the fire). In that sacrifice King Bharata gave one hundred crores of cows to the Brahmanas. All the Brahmanas divided those cows among themselves.
+
+<!-- P3301650 -->
+अष्टासप्ततिं भरतो दौष्यंतिर्यमुनामनु (*aṣṭāsaptatiṃ bharato dauṣyantiryamunāmanu*) — seventy-eight (horses) Bharata Dauhshanti tied along the Yamuna; गंगायां वृत्रघ्नोऽबध्नात्पंचपंचाशतं हयान् (*gaṅgāyāṃ vṛtraghno 'badhnātpañcapañcāśataṃ hayān*) — at the Ganga, at Vritraghna, he tied fifty-five horses.
+
+<!-- P3301651 -->
+He gives the third verse: मेध्यैरश्वैनेज इत्युक्तं शेषामश्वानां संख्याऽत्रोच्यते (*medhyairaśvaineja ityuktaṃ śeṣāmaśvānāṃ saṅkhyā 'trocyate*) — it has been said "he sacrificed with horses fit for sacrifice"; the number of the remaining horses is stated here. अष्टाधिका सप्ततिरष्टासप्ततिः (*aṣṭādhikā saptatiraṣṭāsaptatiḥ*) — seventy plus eight is ashtasaptati (seventy-eight). तामष्टासप्ततिं दुष्यंतपुत्रो भरतो यमुनामनु यमुनायास्तीरेऽबध्नाद्वद्धवान् (*tāmaṣṭāsaptatiṃ duṣyantaputro bharato yamunāmanu yamunāyāstīre 'badhnādvaddhavān*) — Bharata, the son of Dushyanta, tied those seventy-eight along the Yamuna, on the bank of the Yamuna. तावतोऽश्व- मेधान् कृतपानित्यर्थः (*tāvato 'śva- medhān kṛtapānityarthaḥ*) — that many horse sacrifices he performed: this is the meaning. गंगायां गंगातीरे वृत्रघ्ननामके देशे पंचाधिक- पंचाशत्संख्याकान् हयानबध्नात् (*gaṅgāyāṃ gaṅgātīre vṛtraghnanāmake deśe pañcādhika- pañcāśatsaṅkhyākān hayānabadhnāt*) — on the Ganga, on the bank of the Ganga, in the country named Vritraghna, he tied horses numbering fifty plus five.
+
+<!-- P3301652 -->
+The meaning of the third verse: when King Bharata (this King Bharata, son of Dushyanta) performed the horse sacrifice, he kept tied up and guarded seventy-eight horses on the bank of the Yamuna and fifty-five horses fit for sacrifice on the bank of the Ganga. With these horses King Bharata performed the horse sacrifice. त्रयस्त्रिंशच्छतं राजाऽश्वान्स्बध्याऽयु(यं)मेध्यान् (*trayastriṃśacchataṃ rājā 'śvānsbadhyā 'yu(yaṃ)medhyān*) — thirty-three and a hundred horses fit for sacrifice the king tied **NOTE**; दौष्यंतिरत्यगाद्राज्ञो मायां मायवत्तरः (*dauṣyantiratyagādrājño māyāṃ māyavattaraḥ*) — Dauhshanti, more powerful than the powerful, surpassed the power of kings.
+
+**Progress note:** Done through PDF page 365
