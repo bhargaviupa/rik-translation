@@ -7346,4 +7346,110 @@ In one quarter-verse of the verse (Rigveda Samhita 10-27-22) of this hymn the na
 <!-- P3302276 -->
 He prescribes another hymn. पिबा सोममित्येतत्पंचदशर्चं सूक्तं शंसेत् (*pibā somamityetatpañcadaśarcaṃ sūktaṃ śaṃset*) He should recite the hymn of fifteen verses beginning "piba somam".
 
-**Progress note:** Done through PDF page 513
+<!-- done W0083 (PDF pp. 513-517) -->
+<!-- P3302277 -->
+The fifteenth verse of this hymn "piba somam" is to be recited in the same way.
+
+<!-- P3302278 -->
+ऊर्वं गव्यं महि गृणान इंव्रेति (*ūrvaṃ gavyaṃ mahi gṛṇāna iṃvreti*) "Praised greatly, O Indra, the wide wealth of cattle": this has the great, and is rich in form **NOTE**; समृद्ध- मेतस्याह्नो रूपम् (*samṛddha- metasyāhno rūpam*) this is the form of this day.
+
+<!-- P3302279 -->
+In the first verse of that hymn, in the second quarter-verse, he praises the word mahi. हे इंद्र त्वमूर्वमुरु प्रभूतं गव्यं पशुप्रदत्वेन गोभ्यो हितं महि मह- त्पूज्यं यथा भवति तथा गृणानः कथया (थ्यमा) नोऽवतिष्ठसे (*he indra tvamūrvamuru prabhūtaṃ gavyaṃ paśupradatvena gobhyo hitaṃ mahi maha- tpūjyaṃ yathā bhavati tathā gṛṇānaḥ kathayā (thyamā) no 'vatiṣṭhase*) O Indra, you stand, being praised in such a way that the wide, abundant wealth of cattle, good for cows because it gives herds, is great and worthy of honour. अत्र महिशब्दस्योक्तत्वादेतस्याह्नो रूपं महच्छब्दयुक्तं सद्रूपसमृद्धं भवति (*atra mahiśabdasyoktatvādetasyāhno rūpaṃ mahacchabdayuktaṃ sadrūpasamṛddhaṃ bhavati*) Since the word mahi is used here, the form of this day, furnished with the word for great, is rich in form.
+
+<!-- P3302280 -->
+In the verse "urdhvam gavyam mahi grinana indra" of this hymn the word mahi (great) is recited. Because the word mahat is recited, it suggests a meaning corresponding to the work of this day. That is, since this meaning and the work of this day correspond to each other, there is richness of form here.
+
+<!-- P3302281 -->
+तदु भारद्वाजं भरद्वाजो ह वा ऋषीणामनूचान- तमो दीर्घजीवितमस्तपस्वितम आस स एतेन सूक्तेन पाप्मानमपाहत (*tadu bhāradvājaṃ bharadvājo ha vā ṛṣīṇāmanūcāna- tamo dīrghajīvitamastapasvitama āsa sa etena sūktena pāpmānamapāhata*) "That hymn is of Bharadvaja. Bharadvaja was the most learned of the seers, the longest-lived, the most austere; by this hymn he struck away evil." तद्भारद्वाजं शंसति पाप्मनोऽ- पहत्या अनूचानो दीर्घजीवी तपस्व्यसानीति तस्मा- द्भारद्वाजं शंसति (*tadbhāradvājaṃ śaṃsati pāpmano '- pahatyā anūcāno dīrghajīvī tapasvyasānīti tasmā- dbhāradvājaṃ śaṃsati*) "He recites the hymn of Bharadvaja, thinking: for the striking away of evil may I be learned, long-lived and austere; therefore he recites the hymn of Bharadvaja."
+
+<!-- P3302282 -->
+He praises the hymn through its seer. तदु तदपि सूक्तं पिबा सोमम् (*tadu tadapi sūktaṃ pibā somam*) That hymn also, "piba somam" (Rigveda Samhita, Mandala 6, hymn 17, verse 1) and the rest, भरद्वाजेन दृष्टम् (*bharadvājena dṛṣṭam*) was seen by Bharadvaja. स च भरद्वाजः सर्वेषा- मृषीणां मध्ये वेदशास्त्रपारंगतोऽतिशयेन चिरजीव्यतिशयेन तपस्वी ब- भूव (*sa ca bharadvājaḥ sarveṣā- mṛṣīṇāṃ madhye vedaśāstrapāraṅgato 'tiśayena cirajīvyatiśayena tapasvī ba- bhūva*) And that Bharadvaja, among all the seers, was master of the Veda and the sciences, exceedingly long-lived and exceedingly austere. स तादृशो भरद्वाज एतेन पिबा सोममित्यादिसूक्तेन स्वकीयं पापं नाशितवांस् (*sa tādṛśo bharadvāja etena pibā somamityādisūktena svakīyaṃ pāpaṃ nāśitavāṃs*) Such a Bharadvaja destroyed his own sin by this hymn beginning "piba somam"; तस्मादेतच्छंसनं पापनाशाय भवति (*tasmādetacchaṃsanaṃ pāpanāśāya bhavati*) therefore this recitation serves for the destruction of sin. तस्माद्यः पुमाननूचानत्वादि- युक्तो भवानीति कामयते स पुमान् भारद्वाजमेतत्सूक्तं शंसेत् (*tasmādyaḥ pumānanūcānatvādi- yukto bhavānīti kāmayate sa pumān bhāradvājametatsūktaṃ śaṃset*) Therefore the man who desires "may I be learned and so on" should recite this hymn of Bharadvaja.
+
+<!-- P3302283 -->
+This hymn (Rigveda Samhita 6-17-1) was seen by the seer Bharadvaja. This seer Bharadvaja was the foremost among all the seers, master of the Veda and the sciences, and became an ascetic through living a very long life (being long-lived). The man who recites the hymn seen by such a seer Bharadvaja loses all his sins and becomes pure. Therefore the man who recites this hymn seen by the seer Bharadvaja will become master of learning, long-lived [for a long time], and an ascetic. **NOTE**
+
+<!-- P3302284 -->
+कया शःभा सवयसः सनीळा इति शंसति (*kayā śaḥbhā savayasaḥ sanīḷā iti śaṃsati*) He recites "Kaya subha savayasah sanilah".
+
+<!-- P3302285 -->
+He prescribes another hymn. सूक्तांतरं विधत्ते—कयोत्यादिकं पंचदशर्चं (*sūktāntaraṃ vidhatte—kayotyādikaṃ pañcadaśarcaṃ*) The hymn of fifteen verses beginning "kaya".
+
+<!-- P3302286 -->
+Next the hotr recites the hymn "kaya subha savayasah" (Rigveda Samhita 1-165-1).
+
+<!-- P3302287 -->
+आशासते प्रतिहर्युंत्युक्थेत्युक्थं वा एतदहरुक्थवद्रूप- समृद्धमेतस्याह्नो रॊपम् (*āśāsate pratiharyuntyukthetyukthaṃ vā etadaharukthavadrūpa- samṛddhametasyāhno ròpam*) "They desire, they take delight in the ukthas": this day is indeed uktha, having the uktha, rich in form; this is the form of this day.
+
+<!-- P3302288 -->
+In the fourth verse of that hymn he praises the word uktha in the third quarter-verse. आशासते फलं कामयमानाय यजमानायोक्था शस्त्राणि प्रतिहर्युंत्यपेक्षितं कामं प्रतिपादयंति (*āśāsate phalaṃ kāmayamānāya yajamānāyokthā śastrāṇi pratiharyuntyapekṣitaṃ kāmaṃ pratipādayanti*) "Asasate": for the sacrificer who desires fruit, the ukthas, the shastras, accomplish the wished-for desire. अत्रोक्थेति पदस्य विद्यमानत्वादेतहरुक्थरूपमैवैतस्याह्नो रूपमुक्थयुक्तत्वाद्रूपसमृद्धं भवति (*atroktheti padasya vidyamānatvādetaharuktharūpamaivaitasyāhno rūpamukthayuktatvādrūpasamṛddhaṃ bhavati*) Because the word uktha is present here, the form of this day is of the uktha type; being furnished with the uktha it is rich in form.
+
+<!-- P3302289 -->
+He praises the word uktha in the fourth verse of this hymn. In this hymn, "asasate", to the sacrificer who desires fruit, the ukthas, the shastra mantras, "pratiharyan", fulfil his wishes; this meaning is set forth by the verse "asasate" (1-165-4). Therefore, since the activities of this day, which is of the uktha form, and the shastra mantras correspond to each other, there is richness of form here.
+
+<!-- P3302290 -->
+तदु कयाशुभीयमेतद्वै संज्ञानं संतनि सूक्तं यत्कयाशुभीयमेतेन ह वा इंद्रोऽगस्त्ये मरु- तस्ते समजानत तद्यत्कयाशुभीयं शंसति संज्ञात्या एव (*tadu kayāśubhīyametadvai sañjñānaṃ santani sūktaṃ yatkayāśubhīyametena ha vā indro 'gastye maru- taste samajānata tadyatkayāśubhīyaṃ śaṃsati sañjñātyā eva*) "That hymn is the Kayashubhiya; this is concord, an extended hymn, the Kayashubhiya; by this Indra, Agastya and the Maruts came to agree; therefore he recites the Kayashubhiya, for the sake of agreement."
+
+<!-- P3302291 -->
+Making use of its name, he praises the hymn. तदु तवपि (*tadu tavapi*) That hymn also, "kaya" (Rigveda Samhita, Mandala 1, hymn 165, verse 1) and the rest, कयाशुभीयनामकं कया शुभेति पदद्वयस्य तत्र विद्यमानत्वात् (*kayāśubhīyanāmakaṃ kayā śubheti padadvayasya tatra vidyamānatvāt*) is named Kayashubhiya because the two words "kaya subha" are present there. तद्यदेतत्कयाशुभीयं सूक्तमस्यैतदेव संज्ञानं समीचीनज्ञानहेतुः (*tadyadetatkayāśubhīyaṃ sūktamasyaitadeva sañjñānaṃ samīcīnajñānahetuḥ*) This Kayashubhiya hymn is itself the means of concord, the cause of right knowledge. संतनि सम्यग्विस्तृतं च (*santani samyagvistṛtaṃ ca*) And it is "santani", well extended. एतेन्नैव सूक्तेनेंद्रा- दयो ये संति ते सर्वेऽपि समजानत सम्यग्ज्ञानवंतोऽभूवन् (*etennaiva sūktenendrā- dayo ye santi te sarve 'pi samajānata samyagjñānavanto 'bhūvan*) By this hymn Indra and the others, all of them, came to agree and attained right knowledge. तस्मात्कया- शुभीयं शंसतीति (*tasmātkayā- śubhīyaṃ śaṃsatīti*) Therefore "he recites the Kayashubhiya" means that it serves only for right knowledge.
+
+<!-- P3302292 -->
+Because the two words "kaya subha" are at the beginning of this hymn (Rigveda Samhita 1-165-1), the hymn has come to be named the Kayashubhiya hymn. This hymn produces right knowledge and understanding. By the recitation of this hymn the difference of opinion that Indra, the seer Agastya and the Marut deities had was resolved, and all of them came to one decision and attained mutual friendship. Therefore the man who recites this Kayashubhiya hymn resolves his differences with others and lives in friendship with all.
+
+<!-- P3302293 -->
+तद्वायुष्यं तद्योऽस्य प्रियः स्यात्कयार्देवास्य कया- शुभीयं (*tadvāyuṣyaṃ tadyo 'sya priyaḥ syātkayārdevāsya kayā- śubhīyaṃ*) "That is conducive to long life; one who is dear to him, for him he should (recite) the Kayashubhiya."
+
+<!-- P3302294 -->
+Again he praises it as a cause of long life. तदु तदेव सूक्तमायुषः कारणम् (*tadu tadeva sūktamāyuṣaḥ kāraṇam*) That same hymn is a cause of life. तथा सति यो यजमानोऽस्य होतुः प्रियः स्यादस्य यजमानस्यार्थे कयाशु- भीयमवश्यं कुर्यात् (*tathā sati yo yajamāno 'sya hotuḥ priyaḥ syādasya yajamānasyārthe kayāśu- bhīyamavaśyaṃ kuryāt*) This being so, for the sacrificer who is dear to the hotr, he should certainly perform the Kayashubhiya on that sacrificer's behalf.
+
+<!-- P3302295 -->
+The recitation of this hymn increases life. Therefore, if the sacrificer is dear to the hotr and he desires that the sacrificer live long, he must recite this hymn.
+
+<!-- P3302296 -->
+मरुत्वाँ इंद्र वृषभो रणायेति शंसति (*marutvām̐ indra vṛṣabho raṇāyeti śaṃsati*) He recites "Marutvan Indra vrishabho ranaya".
+
+<!-- P3302297 -->
+He prescribes another hymn. मरुत्वानित्यादिकं पंचर्चं सूक्तं शंसेत् (*marutvānityādikaṃ pañcarcaṃ sūktaṃ śaṃset*) He should recite the hymn of five verses beginning "marutvan".
+
+<!-- P3302298 -->
+Next the hotr recites the hymn of five verses "Marutvan Indra vrishabho ranaya" (Rigveda Samhita 3-47-1).
+
+<!-- P3302299 -->
+इंद्र वृषभ इति वृषण्वद्वा इंद्रस्य रूपम्मैंद्रमेतदह- रेतस्याह्नो रूपं (*indra vṛṣabha iti vṛṣaṇvadvā indrasya rūpammaindrametadaha- retasyāhno rūpaṃ*) "Indra the bull": that which has the bull is indeed a form of Indra; this day belongs to Indra; this is the form of this day.
+
+<!-- P3302300 -->
+Here he praises the word vrishabha. हे इंद्र त्वं वृषभः कामानां वर्षयिता समर्थ इत्येवं सूक्ते श्रूयते (*he indra tvaṃ vṛṣabhaḥ kāmānāṃ varṣayitā samartha ityevaṃ sūkte śrūyate*) In the hymn it is heard: O Indra, you are the bull, the rainer of desires, the capable one. इंद्रस्य रूपं वृषण्वद्वै कामानां वर्षण- युक्तम् (*indrasya rūpaṃ vṛṣaṇvadvai kāmānāṃ varṣaṇa- yuktam*) The form of Indra is indeed bull-possessing, furnished with the raining of desires. ऐंद्रमेतदित्यादि पूर्ववत् (*aindrametadityādi pūrvavat*) "This belongs to Indra" and the rest as before.
+
+<!-- P3302301 -->
+He praises the word vrishabha in this verse. "Hey Indra", O Indra, you are vrishabha, very capable of granting what is desired: this is the matter in this verse. The word vrishabha means "the capable one". Since Indra is specially praised on this day, the activities of this day and the mantras correspond to each other, and there is richness of form.
+
+<!-- P3302302 -->
+तदु वैश्वामित्रं विश्वस्य ह वै मित्रं विश्वामित्र आस (*tadu vaiśvāmitraṃ viśvasya ha vai mitraṃ viśvāmitra āsa*) "That hymn is of Vishvamitra; Vishvamitra was indeed the friend of all."
+
+<!-- P3302303 -->
+He praises it through the seer. तदु तत्सूक्तं विश्वामित्रेण दृष्टं विश्वस्य सर्वस्य जगतो मित्रमित्यनयैव (*tadu tatsūktaṃ viśvāmitreṇa dṛṣṭaṃ viśvasya sarvasya jagato mitramityanayaiva*) That hymn was seen by Vishvamitra: "friend of the whole world" by this very **NOTE** मुनिर्विश्वामित्रनामक आस (*munirviśvāmitranāmaka āsa*) the sage was named Vishvamitra. उत्तरत्रास्यैतन्ना मधेयमेव निर्वक्ष्यति (*uttaratrāsyaitannā madheyameva nirvakṣyati*) Later he will explain this very name: यदस्येदं विश्वं मित्रमासीद्यदिदं किंच (*yadasyedaṃ viśvaṃ mitramāsīdyadidaṃ kiñca*) "for to him all this that exists was a friend" (Aitareya Aranyaka 2-2-1). तस्माद्विश्वामित्रः (*tasmādviśvāmitraḥ*) Therefore Vishvamitra. ईदृशेन दृष्टत्वात्प्रशस्तमिदमित्यर्थः (*īdṛśena dṛṣṭatvātpraśastamidamityarthaḥ*) The meaning is that this hymn is praiseworthy because it was seen by such a one.
+
+<!-- P3302304 -->
+He praises this verse through its connection with the seer. This hymn was seen by the seer Vishvamitra. The word Vishvamitra means vishvasya, of the whole world, mitrah, a friend or well-wisher. Therefore "vishvasya mitrah" has come into use as "Vishvamitra". In another part of this same Aranyaka (Aitareya Aranyaka 2-2-1) it is said: "for to him all this that exists was a friend".
+
+<!-- P3302305 -->
+विश्वं हास्मै मित्रं भवति य एवं वेद येषां चैवं विद्वानेतद्धोता शंसति (*viśvaṃ hāsmai mitraṃ bhavati ya evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsati*) "The whole world becomes a friend to him who knows thus, and to those for whom the hotr who knows thus recites this."
+
+<!-- P3302306 -->
+He praises the knowing and recitation.
+
+<!-- P3302307 -->
+To the man who knows this matter, all the people of the world (even the creatures) become friends. The learned hotr who recites this mantra, and the sacrificer for whom he recites the mantra, will likewise have all as friends. **NOTE**
+
+<!-- P3302308 -->
+जनिष्ठा उग्रः सहसे तुरायेति निविद्धानम्मैकाहिकं रूप- समृद्धं बहु वा एतस्मिन्नहनि किंचे किंचे वारणं क्रियते शांत्या एव शांतिर्वै प्रतिष्ठैकादः शांत्यामेव तत्रतिष्ठायामंततः प्रतितिष्ठंति प्रतितिष्ठति य एवं वेद येषां चैवं विद्वानेतद्धोता शंसति (*janiṣṭhā ugraḥ sahase turāyeti nividdhānammaikāhikaṃ rūpa- samṛddhaṃ bahu vā etasminnahani kiñce kiñce vāraṇaṃ kriyate śāntyā eva śāntirvai pratiṣṭhaikādaḥ śāntyāmeva tatratiṣṭhāyāmantataḥ pratitiṣṭhanti pratitiṣṭhati ya evaṃ veda yeṣāṃ caivaṃ vidvānetaddhotā śaṃsati*) "'Janishta ugrah sahase turaya': it has the nivid insertion; it is of the one-day type, rich in form; on this day much that is to be warded off is done, for the sake of peace; peace is support; the one-day rite; they are established in peace, in that support, finally; he who knows thus is established, and those for whom the hotr who knows thus recites this." **NOTE**
+
+<!-- P3302309 -->
+He prescribes another hymn. जनिष्ठा इत्यादिकमेकादशर्चम् (*janiṣṭhā ityādikamekādaśarcam*) The hymn of eleven verses beginning "janishta". अस्मिन्सूक्ते षण्णामृचां शंसनं कृत्वा तत उर्ध्वमिंद्रो मरुत्वानित्यादीनि निवित्पदानि सूक्त- मध्ये धीयंते (*asminsūkte ṣaṇṇāmṛcāṃ śaṃsanaṃ kṛtvā tata urdhvamindro marutvānityādīni nivitpadāni sūkta- madhye dhīyante*) In this hymn, after reciting six verses, the nivid words beginning "Indro marutvan" are inserted in the middle of the hymn; तस्मादेतन्निविद्धानम् (*tasmādetannividdhānam*) therefore it is "nividdhana". तदेतदेकाहे मूलप्रकृतिरूपेऽग्निष्टो- मे समुत्पन्नमित्यैकाहिकम् (*tadetadekāhe mūlaprakṛtirūpe 'gniṣṭo- me samutpannamityaikāhikam*) It originated in the Agnishtoma, the one-day model rite, and is therefore of the one-day type. रूपसमृद्धमित्यादि पूर्ववद्व्याख्येयम् (*rūpasamṛddhamityādi pūrvavadvyākhyeyam*) "Rich in form" and the rest is to be explained as before. अ त्वा रथं (*a tvā rathaṃ*) Beginning with "a tva ratham" (Rigveda Samhita, Mandala 8, hymn 68, verse 1) and ending with जनिष्ठा उग्रः (*janiṣṭhā ugraḥ*) "janishta ugrah" (Rigveda Samhita, Mandala 10, hymn 73, verse 1), the Marutvatiya shastra has been summarised and shown in the fifth Aranyaka: चतुर्विंशान्मरुत्वतीयस्यातानोऽसत्स्न मे जरितः साभिवेगः पिबा सोममभि यमुग्रतर्दः कया शुभा सवयसः सनीळा मरु- त्वाँ इंद्र वृषभो रणाय जनिष्ठा उग्रः सहसे तुरायोति मरुत्वतीयम् (*caturviṃśānmarutvatīyasyātāno 'satsna me jaritaḥ sābhivegaḥ pibā somamabhi yamugratardaḥ kayā śubhā savayasaḥ sanīḷā maru- tvām̐ indra vṛṣabho raṇāya janiṣṭhā ugraḥ sahase turāyoti marutvatīyam*) "The Marutvatiya is a continuation of the Caturvimsa: asatsu me jaritah, piba somam, kaya subha, marutvan indra, janishta ugrah: this is the Marutvatiya" (Aitareya Aranyaka 5-1-1). असत्सु मे जरितः (*asatsu me jaritaḥ*) From "a tva ratham" up to "asatsu me jaritah" (Rigveda Samhita, Mandala 10, hymn 27, verse 1), इत्यतः प्राचीन ऋक्समूहो मूलप्रकृतावुप्पन्नश्चतुर्विंशाहे चोदकप्राप्तस्तस्मा- दपि चतुर्विंशाहादस्मिन्महाव्रते पुनश्चोदकप्राप्तः (*ityataḥ prācīna ṛksamūho mūlaprakṛtāvuppannaścaturviṃśāhe codakaprāptastasmā- dapi caturviṃśāhādasminmahāvrate punaścodakaprāptaḥ*) the group of verses before this arose in the model rite, was transferred to the Caturvimsa by the extension rule, and from that Caturvimsa is again transferred to this Mahavrata. मुक्त्यैव विशेषविहितमेतत्सर्वं मरुत्वतीयं शस्त्रम् (*muktyaiva viśeṣavihitametatsarvaṃ marutvatīyaṃ śastram*) All this is the Marutvatiya shastra, prescribed with its specialities by this statement alone.
+
+<!-- P3302310 -->
+"Janishta ugrah sahase turaya" (Rigveda 10-73-1) is a hymn of eleven verses. When this hymn is recited, after the first six verses the nivid hymns beginning "Marutvan Indra" are inserted here (in the middle of the hymn) and recited. Therefore, since they are inserted and recited in the middle of the hymn, it has the name nividdhana; it is recited in the one-day Agnishtoma sacrifice. Since the Agnishtoma sacrifice, of the nature of the model rite, is completed within the span of one day, the Agnishtoma is called aikahika. Richness of form means that when there is correspondence between the mantras recited and the activities performed, that is richness of form. The shastra mantras from the hymn "a tva ratham" (Rigveda Samhita 8-68-1) up to the hymn "janishta ugrah" (Rigveda Samhita 10-73-1) are called the Marutvatiya shastra. These, that is, "caturvimsan marutvatiyasya atano asatsu me jaritah sabhivegah, piba somam abhi yam ugratardah, kaya subha savayasah sanilah, marutvan indra vrishabho ranaya, janishta ugrah sahase turaya iti marutvatiyam" (Aitareya Aranyaka 5-1-1), are these hymns. They are gathered together and stated in the fifth Aranyaka. Although all the mantras from the hymn "a tva ratham" (Rigveda Samhita 8-68-1) up to the hymn "asatsu me jaritah" (Rigveda Samhita 10-27-1) were stated in the Caturvimsaha, the original model, they are now stated again in the order of the day called Caturvimsaha connected with the Mahavrata. Since in the day called Caturvimsaha belonging to the Agnishtoma, which is of the aikahika model type, many mantras have to be recited, many omissions and faults may arise then. For their remedy and for peace (expiation), these mantras have to be recited again in the activities of this day called Mahavrata. The man who knows all these matters and acts accordingly, and the sacrificer for whom he recites these mantras, shed all the impurities in the form of sins arising from omissions and faults and obtain peace in the form of expiation (contentment). **NOTE**
+
+<!-- P3302311 -->
+ताः पराग्वचनेन सप्तनवतिर्भवंति (*tāḥ parāgvacanena saptanavatirbhavanti*) By the statement "parag" they become ninety-seven; **NOTE**; the paragraph ends: this is the praise of those, for the obtaining of them.
+
+**Progress note:** Done through PDF page 517
