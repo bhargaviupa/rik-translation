@@ -1,3 +1,4 @@
 w0025 P3300640	removed the remark "(as the text stands)" after Vedarthaprakasha (brief rule 4)
 w0067 P3301908, w0069 P3301921/P3301923: NOTEs added for index fragments the generator dropped silently (notes.tsv rows added). Other dropped fragments of w0066/w0067 (a fragment "26", "ಇಂದ್ರಸ್ಯ ನು 12.13") remain unrecorded in the English.
 w0092 P3302625: the agent reports its NOTE (sum 9+6+5+1 vs printed twenty-three) has a wrong premise (9+6+5+3 = 23, and w0095 P3302711 says 23); not yet corrected, to be checked against the Kannada.
+w0103-w0106 (P3302964-P3303009 approx.): built with a scripted sentence split; copies may sit under a neighbouring sentence's English and some copies were added only for the danda gate; these four windows should be redone by hand (batch to schedule after w0180).
