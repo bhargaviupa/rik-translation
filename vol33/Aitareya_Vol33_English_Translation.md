@@ -5149,4 +5149,170 @@ The seventh section in the thirty-ninth chapter.
 <!-- P3301552 -->
 End.
 
-**Progress note:** Done through PDF page 351
+<!-- done W0058 (PDF pp. 351-358) -->
+<!-- P3301553 -->
+Of the kings who in former times were anointed in the manner stated above, conquered many countries and performed the horse sacrifice (ashvamedha); the account of Janamejaya, Vishvakarma and other kings.
+
+<!-- P3301554 -->
+End.
+
+<!-- P3301555 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण तुरः कावषेयो पारिक्षितमाभिषिषेच तस्मादु जनमेजयः पारिक्षितः समंतं सर्वतः पृथिवीं जयन्स्परीयायाश्वेन च मेध्येनेजे (*etena ha vā aindreṇa mahābhiṣekeṇa turaḥ kāvaṣeyo pārikṣitamābhiṣiṣeca tasmādu janamejayaḥ pārikṣitaḥ samantaṃ sarvataḥ pṛthivīṃ jayansparīyāyāśvena ca medhyeneje*) — with this great anointing of Indra, Tura Kavasheya anointed Janamejaya Parikshita; therefore Janamejaya Parikshita, conquering the earth on all sides up to its ends, went round it and sacrificed with the horse fit for sacrifice.
+
+<!-- P3301556 -->
+He praises the stated great anointing by an example of the conduct of the ancient wise: कवषस्य पुत्र स्तुरनामको महर्षिः परिक्षितपुत्रं जनमेजयमुक्तविधानेनाऽभिषिषेच (*kavaṣasya putra sturanāmako maharṣiḥ parikṣitaputraṃ janamejayamuktavidhānenā 'bhiṣiṣeca*) — the great sage named Tura, son of Kavasha, anointed Janamejaya, son of Parikshit, in the manner stated. तस्मा- देव कारणाज्जनमेजयः सर्वतः सर्वासु दिक्षु पृथिवीं समंतमंतेन समुद्र- तीरेण संयुकं यथा भवति तथा जयन्निजयं प्राप्नन्स्परीयाय परितश्चार (*tasmā- deva kāraṇājjanamejayaḥ sarvataḥ sarvāsu dikṣu pṛthivīṃ samantamantena samudra- tīreṇa saṃyukaṃ yathā bhavati tathā jayannijayaṃ prāpnansparīyāya paritaścāra*) — for that very reason Janamejaya, conquering the earth on all sides, in all directions, so that it was joined with its end, the seashore, went round it. अभिषेकमाहात्म्येनैव दिग्विजयं कृतवानित्यर्थः (*abhiṣekamāhātmyenaiva digvijayaṃ kṛtavānityarthaḥ*) — the meaning is that he made the conquest of the quarters through the greatness of the anointing alone. अभिषेकप्रसादादेव मेध्येन यागरोग्येनाश्वेन चेज इष्टवान् (*abhiṣekaprasādādeva medhyena yāgarogyenāśvena ceja iṣṭavān*) — through the favour of the anointing alone he sacrificed with the horse fit for sacrifice. अश्वमेधं कृतवानित्यर्थः (*aśvamedhaṃ kṛtavānityarthaḥ*) — the meaning is that he performed the horse sacrifice.
+
+<!-- P3301557 -->
+In former times the great sage named Tura, son of Kavasha, performed the coronation, in the manner prescribed, of the royal sage Janamejaya, the son of King Parikshit. **NOTE** By the power of this anointing King Janamejaya conquered all countries as far as the sea. And by the power of this anointing itself he also performed the horse sacrifice with a horse fit for sacrifice.
+
+<!-- P3301558 -->
+तदेषाऽभि यज्ञगाथा गीयते (*tadeṣā 'bhi yajñagāthā gīyate*) — on this a sacrificial verse (gatha) is sung.
+
+<!-- P3301559 -->
+He cites a verse on this matter: तत्तस्मिञ्जनमेजयवृत्तांत एषा वक्ष्य- माणा यज्ञविषया गीतिर्वैदिकैरभितो गीयते (*tattasmiñjanamejayavṛttānta eṣā vakṣya- māṇā yajñaviṣayā gītirvaidikairabhito gīyate*) — in that account of Janamejaya, this sacrificial song, to be stated, is sung on all sides by the Vedic scholars.
+
+<!-- P3301560 -->
+On this matter there is a gatha. In this gatha, matters such as the horse sacrifice performed by King Janamejaya are described in the form of a song.
+
+<!-- P3301561 -->
+आसंदीवति धान्यादं रुक्मिणं हरितस्रजं। अश्वं बबंध सारंगं देवेभ्यो जनमेजय इति (*āsandīvati dhānyādaṃ rukmiṇaṃ haritasrajaṃ| aśvaṃ babandha sāraṅgaṃ devebhyo janamejaya iti*) — in Asandivat Janamejaya bound for the gods the horse that eats grain, with a golden mark on the forehead, with a yellow garland, of the colour saranga.
+
+<!-- P3301562 -->
+He shows that verse: आसंदीवानिति देशविशेषस्य नामधेयं तस्मिन्देशे जनमेजयो देवेभ्यो देवार्थं यागयोग्यमश्वं बबंध (*āsandīvāniti deśaviśeṣasya nāmadheyaṃ tasmindeśe janamejayo devebhyo devārthaṃ yāgayogyamaśvaṃ babandha*) — Asandivat is the name of a particular country; in that country Janamejaya bound for the gods, for the sake of the gods, a horse fit for sacrifice. धान्यादं धान्यमेवात्ति (*dhānyādaṃ dhānyamevātti*) — dhanyada: it eats grain only. रुक्मिणप्। रुक्मशब्देन ललाटगतं श्वेतलांछनमुप- लक्ष्यते। तद्युक्तम्। हरितवर्णास्रग्यस्यासौ हरिस्रक्। पुष्पमालेव वर्णो देहं व्याप्य वर्तत इत्यर्थः। सारं कर्मसु श्रेष्ठं यागं गच्छतीति सारंगः। इत्यनया गाथया जनमेजयस्याभिषेकमहिमोदाहृतः (*rukmiṇap| rukmaśabdena lalāṭagataṃ śvetalāñchanamupa- lakṣyate| tadyuktam| haritavarṇāsragyasyāsau harisrak| puṣpamāleva varṇo dehaṃ vyāpya vartata ityarthaḥ| sāraṃ karmasu śreṣṭhaṃ yāgaṃ gacchatīti sāraṅgaḥ| ityanayā gāthayā janamejayasyābhiṣekamahimodāhṛtaḥ*) — rukmina. रुक्मशब्देन ललाटगतं श्वेतलांछनमुप- लक्ष्यते। तद्युक्तम् (*rukmaśabdena lalāṭagataṃ śvetalāñchanamupa- lakṣyate| tadyuktam*) — by the word rukma a white mark on the forehead is indicated; the horse is possessed of that. हरितवर्णास्रग्यस्यासौ हरिस्रक्। पुष्पमालेव वर्णो देहं व्याप्य वर्तत इत्यर्थः (*haritavarṇāsragyasyāsau harisrak| puṣpamāleva varṇo dehaṃ vyāpya vartata ityarthaḥ*) — he who has a garland of yellow colour is harisrak; the meaning is that the colour pervades the body like a garland of flowers. सारं कर्मसु श्रेष्ठं यागं गच्छतीति सारंगः (*sāraṃ karmasu śreṣṭhaṃ yāgaṃ gacchatīti sāraṅgaḥ*) — he goes to the sacrifice, the best among rites, hence he is sarangah. इत्यनया गाथया जनमेजयस्याभिषेकमहिमोदाहृतः (*ityanayā gāthayā janamejayasyābhiṣekamahimodāhṛtaḥ*) — thus by this verse the greatness of the anointing of Janamejaya is illustrated. **NOTE**
+
+<!-- P3301563 -->
+They explain the verse stated above. This King Janamejaya, in the country called Asandivat, for performing a sacrifice addressed to the gods, searched out and brought a horse fit for sacrifice and tied it up. This horse uses grain alone as its food. A white mark shines on its forehead. It is adorned with garlands made by tying yellow flowers. Such a horse is said to be the best for use in sacrificial rites. With such an excellent horse King Janamejaya performed the horse sacrifice in the prescribed manner.
+
+<!-- P3301564 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण च्यवनो भार्गवः शार्यातं मानवमभिषिषेच तस्मादु (*etena ha vā aindreṇa mahābhiṣekeṇa cyavano bhārgavaḥ śāryātaṃ mānavamabhiṣiṣeca tasmādu*) — with this great anointing of Indra, Chyavana Bhargava anointed Sharyata Manava; therefore **NOTE** मानवः समंतं सर्वतः पृथिवीं जयन्परीयाया- श्वेन च मेध्येनेजे देवानां हापि सत्रे गृहपतिरास (*mānavaḥ samantaṃ sarvataḥ pṛthivīṃ jayanparīyāyā- śvena ca medhyeneje devānāṃ hāpi satre gṛhapatirāsa*) — Manava, conquering the earth on all sides up to its ends, went round it and sacrificed with the horse fit for sacrifice; and he was also the householder (grihapati) in the sacrificial session of the gods.
+
+<!-- P3301565 -->
+He cites the king named Sharyata as with Janamejaya: भृगोः पुत्रश्चवन- नामको महर्षिर्मनुवंशोत्पन्नं शार्यातनामकं राजानमभिषिषेच (*bhṛgoḥ putraścavana- nāmako maharṣirmanuvaṃśotpannaṃ śāryātanāmakaṃ rājānamabhiṣiṣeca*) — the great sage Chyavana, son of Bhrigu, anointed the king named Sharyata, born in the line of Manu. तस्मा- त्फलं पूर्ववत् (*tasmā- tphalaṃ pūrvavat*) — hence the fruit is as before. किं च देवानां संबंधिनि सत्रेऽपि शार्यातो गृहपतिरभूत् (*kiṃ ca devānāṃ sambandhini satre 'pi śāryāto gṛhapatirabhūt*) — moreover, in the sacrificial session connected with the gods, Sharyata also became the householder.
+
+<!-- P3301566 -->
+**NOTE** They explain also the matter of the king named Sharyata. The sage named Chyavana, son of the sage Bhrigu, performed the anointing in the prescribed manner of the royal sage named Sharyata, born in the line of Manu. The fruit of the anointing is the same as stated before.
+
+<!-- P3301567 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण सोमशुष्मा वाज- रत्नायुनः शतानीकं सात्राजितमभिषिषेच तस्मादु शतानीकः सात्राजितं समुतं सर्वतः पृथिवी जयन्परी- यायाश्वेन च मेध्येनेजे (*etena ha vā aindreṇa mahābhiṣekeṇa somaśuṣmā vāja- ratnāyunaḥ śatānīkaṃ sātrājitamabhiṣiṣeca tasmādu śatānīkaḥ sātrājitaṃ samutaṃ sarvataḥ pṛthivī jayanparī- yāyāśvena ca medhyeneje*) — with this great anointing of Indra, Somashushma, son of Vajaratnayana, anointed Shatanika Satrajita; therefore Shatanika Satrajita, conquering the earth on all sides, went round it and sacrificed with the horse fit for sacrifice.
+
+<!-- P3301568 -->
+He cites the king named Shatanika: सोमशुष्मनामकः कश्चिन्महर्षिः । स च वाजरत्नस्य पौत्रस्तथाविधो मुनिः (*somaśuṣmanāmakaḥ kaścinmaharṣiḥ | sa ca vājaratnasya pautrastathāvidho muniḥ*) — a certain great sage named Somashushma, grandson of Vajaratna, such a sage, सत्राजितः पुत्रं शतानीकनामकं क्षत्रिय- मभिषिषेच (*satrājitaḥ putraṃ śatānīkanāmakaṃ kṣatriya- mabhiṣiṣeca*) — anointed the Kshatriya named Shatanika, son of Satrajit. शेषं पूर्ववत् (*śeṣaṃ pūrvavat*) — the rest is as before.
+
+<!-- P3301569 -->
+A sage named Somashushma, grandson of the sage Vajaratna, performed the coronation in the prescribed manner, as the gods did for Indra, of the royal sage named Shatanika, son of the king named Satrajit. And afterwards he performed the horse sacrifice.
+
+<!-- P3301570 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण पर्वतनारदावां- बाष्ठ्यमभिषिषिचतुस्तस्माद्वांबाष्ठ्यः समंतं सर्वतः पृथिवीं जयन्परीयायाश्वेन च मेध्येनेजे (*etena ha vā aindreṇa mahābhiṣekeṇa parvatanāradāvāṃ- bāṣṭhyamabhiṣiṣicatustasmādvāmbāṣṭhyaḥ samantaṃ sarvataḥ pṛthivīṃ jayanparīyāyāśvena ca medhyeneje*) — with this great anointing of Indra, Parvata and Narada anointed Vambashthya; therefore Vambashthya, conquering the earth on all sides, went round it and sacrificed with the horse fit for sacrifice.
+
+<!-- P3301571 -->
+He cites the king named Ambashthya: (the sentence ends here).
+
+<!-- P3301572 -->
+The sages called Parvata and Narada performed the anointing of the royal sage called Ambashthya in the manner of the coronation of Indra. By the power of this anointing that king conquered all countries and also performed the horse sacrifice.
+
+<!-- P3301573 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण पर्वतनारदा युधांश्रौष्टिमौग्रसैन्यमभिषिषिचतुस्तस्मादु युधां- श्रौष्टिरौग्रसैन्यः समंतं सर्वतः पृथिवीं जयन्परी- यायाश्वेन च मेध्येनेजे (*etena ha vā aindreṇa mahābhiṣekeṇa parvatanāradā yudhāṃśrauṣṭimaugrasainyamabhiṣiṣicatustasmādu yudhāṃ- śrauṣṭiraugrasainyaḥ samantaṃ sarvataḥ pṛthivīṃ jayanparī- yāyāśvena ca medhyeneje*) — with this great anointing of Indra, Parvata and Narada anointed Yudhamshraushti Augrasainya; therefore Yudhamshraushti Augrasainya, conquering the earth on all sides, went round it and sacrificed with the horse fit for sacrifice.
+
+<!-- P3301574 -->
+He cites the king named Yudhamshraushti, son of Ugrasena: **NOTE**
+
+<!-- P3301575 -->
+The same sages Parvata and Narada mentioned before performed the anointing, in the prescribed manner of the coronation of Indra, of the royal sage called Yudhamshraushti, son of the king called Ugrasena. By the power of that anointing the king conquered all the countries of the earth and also performed the horse sacrifice.
+
+<!-- P3301576 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण कश्यपो विश्व- कर्माणं भौवनमभिषिषेच तस्मादु विश्वकर्मा भौवनः समंतं सर्वतः पृथिवीं जयन्परीयायाश्वेन च मेध्येनेजे (*etena ha vā aindreṇa mahābhiṣekeṇa kaśyapo viśva- karmāṇaṃ bhauvanamabhiṣiṣeca tasmādu viśvakarmā bhauvanaḥ samantaṃ sarvataḥ pṛthivīṃ jayanparīyāyāśvena ca medhyeneje*) — with this great anointing of Indra, Kashyapa anointed Vishvakarma Bhauvana; therefore Vishvakarma Bhauvana, conquering the earth on all sides, went round it and sacrificed with the horse fit for sacrifice.
+
+<!-- P3301577 -->
+He cites the king named Vishvakarma, son of Bhuvana.
+
+<!-- P3301578 -->
+The great sage named Kashyapa performed the coronation, in the prescribed manner like that of Indra, of the royal sage called Vishvakarma, son of the king named Bhuvana. By its power the king called Vishvakarma conquered all the countries on the earth and also performed the horse sacrifice.
+
+<!-- P3301579 -->
+भूमिर्ह जगावित्युदाहरंति (*bhūmirha jagāvityudāharanti*) — "the Earth sang", they cite.
+
+<!-- P3301580 -->
+To praise the greatness of the anointing of Bhauvana he shows an example spoken by the ancient great sages: भूमिर्देवता जगौ भौवनं प्रति किंचिद्वाक्यं गाथारूपमुक्तवतीत्येवं पूर्वे महर्षय उदाहरंति (*bhūmirdevatā jagau bhauvanaṃ prati kiñcidvākyaṃ gāthārūpamuktavatītyevaṃ pūrve maharṣaya udāharanti*) — the goddess Earth sang to Bhauvana a certain utterance in the form of a verse; thus the ancient great sages cite.
+
+<!-- P3301581 -->
+The ancient great sages say that the goddess Earth praised the king Vishvakarma, son of Bhuvana, mentioned above, with a sentence in the form of a verse.
+
+<!-- P3301582 -->
+न मा मर्त्यः कश्चन दातुमर्हति विश्वकर्मन्भौवनः मां दिदासिथ । निमंक्ष्येऽहं सलिलस्य मध्ये (*na mā martyaḥ kaścana dātumarhati viśvakarmanbhauvanaḥ māṃ didāsitha | nimaṅkṣye 'haṃ salilasya madhye*) — no mortal may give me, O Vishvakarma Bhauvana; you have wished to give me; I shall sink in the midst of the water; मोघस्त एष कश्यपायाऽस सगर इति (*moghasta eṣa kaśyapāyā 'sa sagara iti*) — vain for you, for Kashyapa, was this sea.
+
+<!-- P3301583 -->
+He shows that verse: भुवनाख्यस्य पुत्र हे विश्वकर्मन् कश्चिदपि मनुष्यो मां भूमिं दातुं नार्हति (*bhuvanākhyasya putra he viśvakarman kaścidapi manuṣyo māṃ bhūmiṃ dātuṃ nārhati*) — O Vishvakarma, son of Bhuvana, no man at all is fit to give me, the earth. अत एव मीमांसका विच…ग्य सर्वस्वदाने महाभूमिदानं निवारितवंतः । विवंशति त्वं मां भूमिं दिदासिथ कश्यपाय त्वदीयाचार्याय दातुमिच्छसि । अहं तु सलिलस्य समुद्रस्य मध्ये निमज्क्ष्ये निमज्जनं करिष्ये । तथा सति ते कश्यपाय त्वदीयाचार्यस्य कश्यपस्यैष सागरो भू…प्रतिग्रहविषयेऽ मोघ आस व्यर्थ एव बभूवेति । ईदृशमपि महाभूमि- मज्जनं महाभिषेकमहिम्ना निवारितमिति तात्पर्यार्थः (*ata eva mīmāṃsakā vica…gya sarvasvadāne mahābhūmidānaṃ nivāritavantaḥ | vivaṃśati tvaṃ māṃ bhūmiṃ didāsitha kaśyapāya tvadīyācāryāya dātumicchasi | ahaṃ tu salilasya samudrasya madhye nimajkṣye nimajjanaṃ kariṣye | tathā sati te kaśyapāya tvadīyācāryasya kaśyapasyaiṣa sāgaro bhū…pratigrahaviṣaye ' mogha āsa vyartha eva babhūveti | īdṛśamapi mahābhūmi- majjanaṃ mahābhiṣekamahimnā nivāritamiti tātparyārthaḥ*) **NOTE** the Mimamsakas, in the giving of all one's possessions, forbade the gift of a great (whole) earth. विवंशति त्वं मां भूमिं दिदासिथ कश्यपाय त्वदीयाचार्याय दातुमिच्छसि (*vivaṃśati tvaṃ māṃ bhūmiṃ didāsitha kaśyapāya tvadīyācāryāya dātumicchasi*) — you, to give me, the earth, to Kashyapa, your teacher, wish. अहं तु सलिलस्य समुद्रस्य मध्ये निमज्क्ष्ये निमज्जनं करिष्ये । तथा सति ते कश्यपाय त्वदीयाचार्यस्य कश्यपस्यैष सागरो भू…प्रतिग्रहविषयेऽ मोघ आस व्यर्थ एव बभूवेति । ईदृशमपि महाभूमि- मज्जनं महाभिषेकमहिम्ना निवारितमिति तात्पर्यार्थः (*ahaṃ tu salilasya samudrasya madhye nimajkṣye nimajjanaṃ kariṣye | tathā sati te kaśyapāya tvadīyācāryasya kaśyapasyaiṣa sāgaro bhū…pratigrahaviṣaye ' mogha āsa vyartha eva babhūveti | īdṛśamapi mahābhūmi- majjanaṃ mahābhiṣekamahimnā nivāritamiti tātparyārthaḥ*) — but I shall sink, I shall dive, in the midst of the water, the sea. तथा सति ते कश्यपाय त्वदीयाचार्यस्य कश्यपस्यैष सागरो भू…प्रतिग्रहविषयेऽ मोघ आस व्यर्थ एव बभूवेति । ईदृशमपि महाभूमि- मज्जनं महाभिषेकमहिम्ना निवारितमिति तात्पर्यार्थः (*tathā sati te kaśyapāya tvadīyācāryasya kaśyapasyaiṣa sāgaro bhū…pratigrahaviṣaye ' mogha āsa vyartha eva babhūveti | īdṛśamapi mahābhūmi- majjanaṃ mahābhiṣekamahimnā nivāritamiti tātparyārthaḥ*) — in that case, for you, for Kashyapa, your teacher, this sea **NOTE** — acceptance of the earth — मोघ आस व्यर्थ एव बभूवेति । ईदृशमपि महाभूमि- मज्जनं महाभिषेकमहिम्ना निवारितमिति तात्पर्यार्थः (*mogha āsa vyartha eva babhūveti | īdṛśamapi mahābhūmi- majjanaṃ mahābhiṣekamahimnā nivāritamiti tātparyārthaḥ*) — was vain, was useless. ईदृशमपि महाभूमि- मज्जनं महाभिषेकमहिम्ना निवारितमिति तात्पर्यार्थः (*īdṛśamapi mahābhūmi- majjanaṃ mahābhiṣekamahimnā nivāritamiti tātparyārthaḥ*) — even such a sinking of the great earth was averted by the greatness of the great anointing: this is the purport.
+
+<!-- P3301584 -->
+**NOTE** They explain the verse. O King Vishvakarma, son of the king named Bhuvana, you, a mere man, cannot give me, the goddess Earth (the earth). Therefore the Mimamsakas, that is, the learned in reasoning, having considered well, have said that although all things may be given away, the earth alone must not be given. Even so you wish to give me (the earth) to the sage Kashyapa. Therefore I (the goddess of the earth) shall sink into the fathomless sea water. Therefore the gift of the earth made by you to Kashyapa, your teacher, will be in vain. The purport is that, although the earth had sunk into the sea, through the power of this great anointing the earth rose again out of the sea as before.
+
+<!-- P3301585 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण वसिष्ठः सुदासं पैजवनमभिषिषेच तस्मादु सुदाः पैजवनः समंतं सर्वतः पृथिवीं जयन्परीयायाश्वेन च मोध्येनेजे (*etena ha vā aindreṇa mahābhiṣekeṇa vasiṣṭhaḥ sudāsaṃ paijavanamabhiṣiṣeca tasmādu sudāḥ paijavanaḥ samantaṃ sarvataḥ pṛthivīṃ jayanparīyāyāśvena ca modhyeneje*) — with this great anointing of Indra, Vasishtha anointed Sudas Paijavana; therefore Sudas Paijavana, conquering the earth on all sides, went round it and sacrificed with the horse fit for sacrifice.
+
+<!-- P3301586 -->
+He cites the king named Suda, son of Pijavana.
+
+<!-- P3301587 -->
+The sage Vasishtha performed the anointing, in the prescribed manner like the great anointing of Indra, of the king named Sudasa, son of the king named Pijavana. By it that king named Sudasa conquered all the countries on the earth and also performed the horse sacrifice.
+
+<!-- P3301588 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेण संवर्त आंगिरसो मरुतमाविक्षितमभिषिषेः च तस्मादु मरुत्त आविक्षितः समंतं सर्वतः पृथिवीं जयन्परीयायाश्वेन च मोध्येनेजे (*etena ha vā aindreṇa mahābhiṣekeṇa saṃvarta āṅgiraso marutamāvikṣitamabhiṣiṣeḥ ca tasmādu marutta āvikṣitaḥ samantaṃ sarvataḥ pṛthivīṃ jayanparīyāyāśvena ca modhyeneje*) — with this great anointing of Indra, Samvarta Angirasa anointed Marutta Avikshita; therefore Marutta Avikshita, conquering the earth on all sides, went round it and sacrificed with the horse fit for sacrifice.
+
+<!-- P3301589 -->
+He cites the king named Marutta, son of Avikshit: संवर्त- नामको महर्षिरंगिरसः पुत्रः (*saṃvarta- nāmako maharṣiraṅgirasaḥ putraḥ*) — the great sage named Samvarta, son of Angiras.
+
+<!-- P3301590 -->
+The sage called Samvarta Angirasa (the sage Samvarta, son of Angirasa) performed the anointing, in the prescribed manner like the great anointing of Indra, of the king named Marutta, son of Avikshita. By the power of this anointing the king named Marutta conquered all the countries of the earth and performed the horse sacrifice.
+
+<!-- P3301591 -->
+तदप्येष श्लोकोऽभिगीतः (*tadapyeṣa śloko 'bhigītaḥ*) — on this also this verse was sung.
+
+<!-- P3301592 -->
+To praise the anointing of Marutta performed by him he cites a verse: तस्मिन्नपि मरुत्ताभिषेकमूहात्म्य एष वक्ष्यमाणः श्लोकः पादबद्धो मंत्रोऽभि- गीतोऽभितः सर्वैः पठितः (*tasminnapi maruttābhiṣekamūhātmya eṣa vakṣyamāṇaḥ ślokaḥ pādabaddho mantro 'bhi- gīto 'bhitaḥ sarvaiḥ paṭhitaḥ*) — in that also, in the greatness of the anointing of Marutta, this verse to be stated, a mantra bound in feet (metrical lines), is sung, recited by all on all sides.
+
+<!-- P3301593 -->
+There is a verse that praises the anointing of Marutta mentioned above; they explain it. The description of this anointing is given in a verse bound in feet. Everyone recites it.
+
+<!-- P3301594 -->
+मरुतः परिवेष्टारो मरुतस्यावसन्गृहे । आविक्षितस्य कामप्रेर्विश्वे देवाः सभासद इति (*marutaḥ pariveṣṭāro marutasyāvasangṛhe | āvikṣitasya kāmaprerviśve devāḥ sabhāsada iti*) — the Maruts were the attendants in the house of Marutta; the All-gods were the assessors of the assembly of Avikshita, fulfiller of desires.
+
+<!-- P3301595 -->
+He shows that verse: मरुत्तनाम्नो राज्ञो गृहे मरुत्संज्ञका देवा भोजनकाले परिवेषणकर्तारोभूत्वाऽसन् (*maruttanāmno rājño gṛhe marutsañjñakā devā bhojanakāle pariveṣaṇakartārobhūtvā 'san*) — in the house of the king named Marutta the gods called Maruts, at the time of meals, became the servers and were present. तथैवाऽविक्षस्याविक्षित्पुत्रस्य कामप्रेः सर्वकामपूरितस्य मरुत्तस्य गृहे विश्वे सर्वे देवाः सभासदः सभायामुप- विष्टाः सेवंत इति शेषः (*tathaivā 'vikṣasyāvikṣitputrasya kāmapreḥ sarvakāmapūritasya maruttasya gṛhe viśve sarve devāḥ sabhāsadaḥ sabhāyāmupa- viṣṭāḥ sevanta iti śeṣaḥ*) — in the same way, in the house of Marutta, son of Avikshit, fulfiller of desires, one whose every desire was fulfilled, all the gods were assessors of the assembly, seated in the assembly and serving (this is the remainder to be supplied). इत्येष सर्वोऽपि महाभिषेकस्य महिमेत्यभिप्रायः (*ityeṣa sarvo 'pi mahābhiṣekasya mahimetyabhiprāyaḥ*) — all this is the greatness of the great anointing: this is the intention.
+
+<!-- P3301596 -->
+They explain that verse. In the house of the king called Marutta the Maruts, the wind gods, blow cool at mealtime, being pleasant to those who dine. In the same way, in the house of King Marutta, the son of Avikshita and giver of all desires, all the gods sit like members in the assembly and serve: this is the purport of the verse. All this is the greatness of the great anointing.
+
+<!-- P3301597 -->
+End.
+
+<!-- P3301598 -->
+English Translation
+
+<!-- P3301599 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्य एकोनचत्वारिंशाध्याये सप्तमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣya ekonacatvāriṃśādhyāye saptamaḥ khaṇḍaḥ*) — thus the seventh section of the thirty-ninth chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya. Here the seventh section in the thirty-ninth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301600 -->
+एकोनचत्वारिंशाध्याये अष्टमः खंडः (*ekonacatvāriṃśādhyāye aṣṭamaḥ khaṇḍaḥ*) — the eighth section in the thirty-ninth chapter. The eighth section in the thirty-ninth chapter.
+
+<!-- P3301601 -->
+End.
+
+<!-- P3301602 -->
+The matter of the anointed kings as stated in the previous section; praise of the generosity of the king called Anga, and so on.
+
+<!-- P3301603 -->
+End.
+
+<!-- P3301604 -->
+एतेन ह वा ऐंद्रेण महाभिषेकेणोदमय आत्रे योऽज्गमभिषिषेच तस्माद्वंगः समंतं सर्वतः पृथिवीं जयन्परीयायाश्वेन च मेःध्येनेजे (*etena ha vā aindreṇa mahābhiṣekeṇodamaya ātre yo 'jgamabhiṣiṣeca tasmādvaṅgaḥ samantaṃ sarvataḥ pṛthivīṃ jayanparīyāyāśvena ca meḥdhyeneje*) — with this great anointing of Indra, Udamaya Atreya anointed Anga; therefore Anga, conquering the earth on all sides, went round it and sacrificed with the horse fit for sacrifice. **NOTE**
+
+<!-- P3301605 -->
+He cites the king named Anga: उदमयनामकः कश्चिन्महर्षिरत्रेः पुत्रोऽंगमभिषिषेच (*udamayanāmakaḥ kaścinmaharṣiratreḥ putro 'ṅgamabhiṣiṣeca*) — a certain great sage named Udamaya, son of Atri, anointed Anga.
+
+<!-- P3301606 -->
+The matter of the king called Anga is told. The sage named Udamaya performed the coronation of the king called Anga, son of Atri. By the power of that great anointing the king called Anga conquered all the countries of the earth and also performed the horse sacrifice.
+
+<!-- P3301607 -->
+स घोवाचालोपांगो दश नागसहस्राणि दश दासी- सहस्राणि ददामि ते ब्राह्मणोप माऽस्मिन्यज्ञे ह्वयस्वेति (*sa ghovācālopāṅgo daśa nāgasahasrāṇi daśa dāsī- sahasrāṇi dadāmi te brāhmaṇopa mā 'sminyajñe hvayasveti*) — he said: "I give you ten thousand elephants and ten thousand maidservants; O Brahmana, invite me to this sacrifice."
+
+**Progress note:** Done through PDF page 358
