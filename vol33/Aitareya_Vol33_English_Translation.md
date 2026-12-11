@@ -12450,4 +12450,146 @@ He shows the praise of the worship in another way: the recitation of the Samhita
 <!-- P3303954 -->
 यथोक्तफलविष्नकारिणं शत्रुं शापेन पिनाशयितुं शापरूपं मंत्रं दर्शयति (*yathoktaphalaviṣnakāriṇaṃ śatruṃ śāpena pināśayituṃ śāparūpaṃ mantraṃ darśayati*) To destroy by a curse the enemy who obstructs the fruit stated, he shows a mantra in the form of a curse. अयमुपासकोऽन्नाद्यकामः सन्यदा संहितामधीते तदानीं परः शत्रुरेतस्य फलविष्नार्थ (*ayamupāsako 'nnādyakāmaḥ sanyadā saṃhitāmadhīte tadānīṃ paraḥ śatruretasya phalaviṣnārtha*) When this worshipper, desiring food and the like, recites the Samhita, then another, an enemy, for the obstruction of its fruit, **NOTE** दोषमुद्भावयेत् (*doṣamudbhāvayet*) should point out a defect; तदानीमुपासकः पृथिवीमित्यादिमंत्रेण तं शत्रुं शपेत् (*tadānīmupāsakaḥ pṛthivīmityādimantreṇa taṃ śatruṃ śapet*) then the worshipper should curse that enemy by the mantra beginning earth. मंत्रस्य चायमर्थः (*mantrasya cāyamarthaḥ*) And this is the meaning of the mantra: हे पत्रो त्वं संहितारूपां पृथिवीं देवतां दूषयितुमारः प्राप्तवानसि अतः सा पृथिवी देवता त्वां रिष्यति हिनस्तीति (*he patro tvaṃ saṃhitārūpāṃ pṛthivīṃ devatāṃ dūṣayitumāraḥ prāptavānasi ataḥ sā pṛthivī devatā tvāṃ riṣyati hinastīti*) O you, you have attained the point of defiling the deity earth in the form of the Samhita; therefore that deity earth will injure, will harm you. एवमुत्तरयोरपि पर्याययोयोर्ज्यम् (*evamuttarayorapi paryāyayoyorjyam*) So too in the two later turns. **NOTE**
 
-**Progress note:** Done through PDF page 871
+<!-- done W0146 (PDF pp. 871-879) -->
+<!-- P3303955 -->
+He shows a mantra in the form of a curse, to destroy an enemy who causes an obstacle so that the fruit stated before does not come about. While the worshipper, desiring food and the like, is reciting the Samhita, if an enemy, to cause an obstacle to the fruit, points out a fault, whether there is a fault in the Samhita or not, then the worshipper should curse that enemy with the mantra beginning "the deity earth". He explains the meaning of the mantra: O enemy, you have come to revile the deity earth in the form of the Samhita; therefore that deity will destroy you. The same is to be understood in the following turn, beginning with the recitation of the pada.
+
+<!-- P3303956 -->
+यथा तु कथा च ब्रुवन्वाऽब्रुवंतं वा ब्रूयादभ्याशमेव यत्तथा स्यात् (*yathā tu kathā ca bruvanvā 'bruvantaṃ vā brūyādabhyāśameva yattathā syāt*) In whatever way, whether he speaks or does not speak, let him say it; it shall be so, close at hand.
+
+<!-- P3303957 -->
+अस्योपासकस्य शप्तुं सामर्थ्यं दर्शयति (*asyopāsakasya śaptuṃ sāmarthyaṃ darśayati*) He shows the power of this worshipper to curse. ब्रुवन्नित्येतदपि द्वितीयां (*bruvannityetadapi dvitīyāṃ*) The word bruvan too is to be taken in the accusative, तत्त्वेन परिणेतव्यम् (*tattvena pariṇetavyam*) it is to be turned to that sense. ब्रुवंतं दोषाभिध्यायिनमब्रुवंतं दोषोक्तरहितं वा वैरिणं प्रति यथा तु कथा च येन केनापि प्रकारेण ब्रूयादुपासकः शपेत् (*bruvantaṃ doṣābhidhyāyinamabruvantaṃ doṣoktarahitaṃ vā vairiṇaṃ prati yathā tu kathā ca yena kenāpi prakāreṇa brūyādupāsakaḥ śapet*) Towards an enemy, whether he speaks, thinking of a fault, or does not speak, being free of any statement of fault, in whatever way, by whatever manner, the worshipper should speak, should curse. ततानीं यदुपासकेनोक्तं तदभ्याशमेव क्षिप्रमेव तथा स्यात् (*tatānīṃ yadupāsakenoktaṃ tadabhyāśameva kṣiprameva tathā syāt*) Then what has been said by the worshipper shall be so at once, quickly. तेनैव प्रकारेण शत्रौ पर्यवस्येत् (*tenaiva prakāreṇa śatrau paryavasyet*) In that very manner it shall end in the enemy.
+
+<!-- P3303958 -->
+He shows the power of the worshipper to give a curse. The word bruvan should be taken in the accusative sense. Whether the enemy points out a fault or does not, the enemy will meet with calamity very quickly, exactly as the worshipper curses him.
+
+<!-- P3303959 -->
+न त्वेवान्यत्कुशलाद्ब्राह्मणं ब्रूयात् (*na tvevānyatkuśalādbrāhmaṇaṃ brūyāt*) But let him say nothing other than a greeting of well-being to a Brahmin.
+
+<!-- P3303960 -->
+यदा शत्रुर्ब्राह्मणस्तदा विशेषं दर्शयति (*yadā śatrurbrāhmaṇastadā viśeṣaṃ darśayati*) When the enemy is a Brahmin, he shows a special rule. दोषोद्भावकः शत्रुर्यदि ब्राह्मणस्तं प्रति कुशलादन्यन्नैव ब्रूयात् (*doṣodbhāvakaḥ śatruryadi brāhmaṇastaṃ prati kuśalādanyannaiva brūyāt*) If the enemy who points out the fault is a Brahmin, to him let him say nothing other than a greeting of well-being. मदीयसंहितादौ दोषोद्भावनं तुभ्यं हितं न भवत्यतो दोषोक्तं परित्यज्य त्वं सुखेन तिष्ठेत्येवं कुशलं ब्रूयात् (*madīyasaṃhitādau doṣodbhāvanaṃ tubhyaṃ hitaṃ na bhavatyato doṣoktaṃ parityajya tvaṃ sukhena tiṣṭhetyevaṃ kuśalaṃ brūyāt*) Let him say thus, as a greeting of well-being: pointing out a fault in my Samhita and the rest is not good for you; therefore, giving up the statement of fault, stay at ease. देवता रिष्यतीत्येतादृशं शापं न ब्रूयात् (*devatā riṣyatītyetādṛśaṃ śāpaṃ na brūyāt*) Let him not speak a curse of this kind: the deity will injure you.
+
+<!-- P3303961 -->
+When the enemy is a Brahmin, he shows a special rule. If the one who points out the fault is a Brahmin, then, regarding him, nothing but a word of well-being should be said. It should be said: finding fault in my recitation of the Samhita is not good for you, leave this alone, be well; but it should not be said, as before, that the deity will destroy you.
+
+<!-- P3303962 -->
+अतिद्युम्न एव ब्राह्मणं ब्रूयात् (*atidyumna eva brāhmaṇaṃ brūyāt*) Let him speak to a Brahmin only in the case of great wealth.
+
+<!-- P3303963 -->
+क्वचिद्ब्राह्मणेऽपि शापमभ्यसुजानाति (*kvacidbrāhmaṇe 'pi śāpamabhyasujānāti*) In some cases he allows a curse even for a Brahmin. अतिशयितं द्युम्नं धनमतिद्युम्नं तस्मिन्नेव विषये विघातकं शत्रुब्राह्मणं शप्नेन्न त्वल्पे विषये (*atiśayitaṃ dyumnaṃ dhanamatidyumnaṃ tasminneva viṣaye vighātakaṃ śatrubrāhmaṇaṃ śapnenna tvalpe viṣaye*) Atidyumna is excessive dyumna, wealth; in that matter alone one may curse an obstructing enemy who is a Brahmin, but not in a small matter.
+
+<!-- P3303964 -->
+He shows that in some cases even Brahmins may be cursed. A Brahmin who, **NOTE** points out a fault in his greed for great wealth may be cursed; only a man of small matters may not be cursed.
+
+<!-- P3303965 -->
+नातिद्युम्नो चन ब्राह्मणं ब्रूयान्नमो अस्तु ब्राह्मणेभ्य इति ह स्माऽऽह शूरवीरो मांडूकेयः (*nātidyumno cana brāhmaṇaṃ brūyānnamo astu brāhmaṇebhya iti ha smā ' 'ha śūravīro māṇḍūkeyaḥ*) Not even in the case of great wealth should he speak to a Brahmin; let there be homage to the Brahmins, so said the heroic Mandukeya.
+
+<!-- P3303966 -->
+इदानीं माडूकेयस्य महर्षेर्मतं वर्शयति (*idānīṃ māḍūkeyasya maharṣermataṃ varśayati*) Now he shows the opinion of the great sage Mandukeya. चनशब्दोऽप्यर्थः (*canaśabdo 'pyarthaḥ*) The word chana means even. अतिद्युम्नेऽपि महाधनविषयेऽपि विरोधिनं ब्राह्मणं न ब्रूयान्न शपेत्किंतु ब्राह्मणेभ्यो नमोऽस्त्वित्येतावदेव ब्रूयात् (*atidyumne 'pi mahādhanaviṣaye 'pi virodhinaṃ brāhmaṇaṃ na brūyānna śapetkintu brāhmaṇebhyo namo 'stvityetāvadeva brūyāt*) Even in the matter of great wealth, even of a very large fortune, he should not speak to, should not curse, an opposing Brahmin, but should say only this: homage to the Brahmins. तदेतन्महर्षेर्मतम् (*tadetanmaharṣermatam*) This is the opinion of the great sage.
+
+<!-- P3303967 -->
+He explains the opinion of the great sage Mandukeya. Even a Brahmin enemy possessed of great wealth should not be cursed. One should say: do not point out faults; homage to you. This is the opinion of Mandukeya.
+
+<!-- P3303968 -->
+English Translation
+
+<!-- P3303969 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणाराण्यककांडभाष्ये तृतीयारण्यके प्रथमाध्याये तृतीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇārāṇyakakāṇḍabhāṣye tṛtīyāraṇyake prathamādhyāye tṛtīyaḥ khaṇḍaḥ*) Thus the third section in the first chapter of the Third Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka part, the Vedarthaprakasha of the Madhava school, composed by the illustrious Sayanacharya.
+
+<!-- P3303970 -->
+Here ends the third section in the first chapter of the Third Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka called Vedarthaprakasha, composed by Sayanacharya.
+
+<!-- P3303971 -->
+अथ तृतीयारण्यके प्रथमाध्याये चतुर्थः खंडः (*atha tṛtīyāraṇyake prathamādhyāye caturthaḥ khaṇḍaḥ*) Now the fourth section in the first chapter of the Third Aranyaka.
+
+<!-- P3303972 -->
+The fourth section in the first chapter of the Third Aranyaka.
+
+<!-- P3303973 -->
+अथातोऽनुव्याहाराः (*athāto 'nuvyāhārāḥ*) Now therefore the anuvyaharas (those who speak after).
+
+<!-- P3303974 -->
+पुनरप्यन्यदुपासनं प्रतिजानीते (*punarapyanyadupāsanaṃ pratijānīte*) He again announces another worship. अथ निर्भुजादिध्यानकथनानंतरं यतो दोषवादिसः शत्रोः शापमंतरेण स्वफलसिद्धिर्नास्ति (*atha nirbhujādidhyānakathanānantaraṃ yato doṣavādisaḥ śatroḥ śāpamantareṇa svaphalasiddhirnāsti*) Now, after the statement of the meditation on the nirbhuja and the rest, since without a curse on the enemy who finds fault there is no accomplishment of one's own fruit, अतः कारणादनुव्याहाराः परकीयदोषोक्तिमनु स्वस्य व्याहाराः शापरूपं वचनं येषां प्राणोपासकानां तेऽनुव्याहारा महर्षय उपासनं प्राहुरिति शेषः (*ataḥ kāraṇādanuvyāhārāḥ parakīyadoṣoktimanu svasya vyāhārāḥ śāparūpaṃ vacanaṃ yeṣāṃ prāṇopāsakānāṃ te 'nuvyāhārā maharṣaya upāsanaṃ prāhuriti śeṣaḥ*) for this reason the great sages called anuvyaharas, worshippers of the breath, whose speech in the form of a curse follows another's statement of fault, state this worship: this is the completion of the sentence.
+
+<!-- P3303975 -->
+He begins to state another worship. After the statement of the meditation on the nirbhuja and the rest, the great sages called Anuvyaharas, who know that without giving a curse in between to the one who finds fault one's own fruit cannot be accomplished, state one worship. Worshippers of the breath whose utterances of curse follow another's statement of fault are called Anuvyaharas. 56 **NOTE** प्राणो वंश इति विद्यात् (*prāṇo vaṃśa iti vidyāt*) One should know that the breath is the beam.
+
+<!-- P3303976 -->
+तदुपासनं विधत्ते (*tadupāsanaṃ vidhatte*) He lays down that worship. यथा लोके प्राढो वंशो गृहस्य धारक एवमुयुं देहगृहस्य धारकत्वेन वंशसदृशः प्राणवायुः संहितास्वरूप इत्येवं ध्यायेत् (*yathā loke prāḍho vaṃśo gṛhasya dhāraka evamuyuṃ dehagṛhasya dhārakatvena vaṃśasadṛśaḥ prāṇavāyuḥ saṃhitāsvarūpa ityevaṃ dhyāyet*) As in the world a stout beam supports a house, so the breath, which is like a beam in supporting the house of the body, is of the form of the Samhita: thus one should meditate. अत्र प्रकरणवशात्संहितेति लभ्यते (*atra prakaraṇavaśātsaṃhiteti labhyate*) Here, from the context, the Samhita is understood.
+
+<!-- P3303977 -->
+He explains the form of the worship. As in the world a firm beam, that is, a bamboo pillar, supports a house, so one should meditate that the breath, which supports this body-house, is of the form of the Samhita. From the context it is understood to be the Samhita.
+
+<!-- P3303978 -->
+स य एनं प्राणवंशमुपवदेच्छक्नुवन्चेन्मन्येत प्राणं वंशं समुधाशिमुर् (*sa ya enaṃ prāṇavaṃśamupavadecchaknuvancenmanyeta prāṇaṃ vaṃśaṃ samudhāśimur*) He who finds fault with this breath-beam, if he thinks himself able, **NOTE** प्राणं मा वंशं संदधतं न शक्नोषीत्याह प्राणस्त्वा वंशो हास्यतीत्येनं ब्रूयात् (*prāṇaṃ mā vaṃśaṃ sandadhataṃ na śaknoṣītyāha prāṇastvā vaṃśo hāsyatītyenaṃ brūyāt*) the breath, the beam; you are not able, he says, to join me, who join the beam; the breath, the beam, will leave you: so let him say to him.
+
+<!-- P3303979 -->
+अस्मिन्प्राणोपासने दोषवादी शत्रुरुपासकेन शप्तव्य इत्येतद्दर्शयति (*asminprāṇopāsane doṣavādī śatrurupāsakena śaptavya ityetaddarśayati*) He shows that in this worship of the breath the enemy who finds fault is to be cursed by the worshipper. स यो ब्राह्मणोऽन्यो वा यः कोऽपि शत्रुरेनमुपासकं प्राणवंशध्यानेन तदात्मकमुपवदेत्प्राणं समाधातुं न शक्नोषीत्येवं दूषयेत् (*sa yo brāhmaṇo 'nyo vā yaḥ ko 'pi śatrurenamupāsakaṃ prāṇavaṃśadhyānena tadātmakamupavadetprāṇaṃ samādhātuṃ na śaknoṣītyevaṃ dūṣayet*) Whoever, a Brahmin or another, any enemy, should find fault with this worshipper, who by the meditation on the breath-beam is of that nature, and should reproach him thus: you are not able to hold the breath, तदानीमयमुपासको द्विविधः शक्तोऽशक्तश्च तयोमुर्ध्ये यद्ययं शक्नुवन्ने वास्मीति मन्येत तदानीं प्राणमित्यादिना मंत्रेणैनं शपेत् (*tadānīmayamupāsako dvividhaḥ śakto 'śaktaśca tayomurdhye yadyayaṃ śaknuvanne vāsmīti manyeta tadānīṃ prāṇamityādinā mantreṇainaṃ śapet*) then this worshipper is of two kinds, able and unable; of these two, if he thinks, I am indeed able, then he should curse him with the mantra beginning the breath. तस्य मंत्रस्यांयुमर्थः अहमुपासको वंशसदृशं प्राणं समुधां सम्यक् चित्ते धारितवानस्मि (*tasya mantrasyāṃyumarthaḥ ahamupāsako vaṃśasadṛśaṃ prāṇaṃ samudhāṃ samyak citte dhāritavānasmi*) The meaning of that mantra is: I, the worshipper, have held well in my mind the breath that is like a beam. यथा सति प्राणरूपो यो वंशस्तं वंशं संदधतं सम्यग्ध्यानेन धारयंतं मां प्रति न शक्नोषि धारयितुं त्वमिति भवानाह (*yathā sati prāṇarūpo yo vaṃśastaṃ vaṃśaṃ sandadhataṃ samyagdhyānena dhārayantaṃ māṃ prati na śaknoṣi dhārayituṃ tvamiti bhavānāha*) That being so, you say to me, who hold that beam which is the breath, joining it by right meditation: you are not able to hold it. तस्मात्कारणाद्वंशस्थानीयः प्राणस्त्वां हास्यति परित्यक्षति ततो मरिष्यसीति (*tasmātkāraṇādvaṃśasthānīyaḥ prāṇastvāṃ hāsyati parityakṣati tato mariṣyasīti*) For that reason the breath, which stands for the beam, will leave you, will abandon you; then you will die.
+
+<!-- P3303980 -->
+He shows that in the worship of the breath stated before the enemy who finds fault is to be cursed. If anyone, a Brahmin or another, reproaches the worshipper, who by the meditation on the breath-beam has attained the nature of that, with the words you are not able to hold the breath, then the worshipper who is really **NOTE** able to hold the breath should curse that enemy with the mantra beginning the breath. For one who is unable he states another mantra. The meaning of the mantra: I, the worshipper, have held well in my mind the breath, which is like a beam. You reproach me, who hold the breath-beam by firm meditation, as not able to hold it. Therefore the breath, which stands for the beam, will leave you; that is, you will die. This is the meaning.
+
+<!-- P3303981 -->
+अथ चेदशक्नुवंतं मन्येतॆ प्राणं वंशं समुधित्सिषंतं नाशक संधातुं प्राणस्त्वा वंशो हास्यतीत्येनं ब्रूयात् (*atha cedaśaknuvantaṃ manyetè prāṇaṃ vaṃśaṃ samudhitsiṣantaṃ nāśaka sandhātuṃ prāṇastvā vaṃśo hāsyatītyenaṃ brūyāt*) But if he thinks himself unable, wishing to hold the breath, the beam, and not able to join it: the breath, the beam, will leave you; so let him say to him.
+
+<!-- P3303982 -->
+अशक्तस्योपासकस्य शापमंत्रे पाठांतरं दर्शयति (*aśaktasyopāsakasya śāpamantre pāṭhāntaraṃ darśayati*) He shows another reading in the curse mantra for the unable worshipper. यस्यय मुपासको ध्याने शक्तिरहितमात्मानं मन्येत तदानीमनेन मंत्रेण शपेत् (*yasyaya mupāsako dhyāne śaktirahitamātmānaṃ manyeta tadānīmanena mantreṇa śapet*) When this worshipper thinks himself without power in the meditation, then he should curse with this mantra. तस्य मंत्रस्यांयुमर्थः (*tasya mantrasyāṃyumarthaḥ*) This is the meaning of that mantra: अहमुपासको वंशसदृशं प्राणं सम्यग्ध्यानेन धारयितुमिच्छामि तादृशमिच्छंतं मां प्रति संधातुं (*ahamupāsako vaṃśasadṛśaṃ prāṇaṃ samyagdhyānena dhārayitumicchāmi tādṛśamicchantaṃ māṃ prati sandhātuṃ*) I, the worshipper, wish to hold the breath, which is like a beam, by right meditation; towards me, who so wish, to join it, सम्यग्ध्यानेन धारयितुं नाशको न शक्नोषीत्येवं भवानाह तस्माद्वंतरूपः प्राणस्त्वां परित्यक्षतीति (*samyagdhyānena dhārayituṃ nāśako na śaknoṣītyevaṃ bhavānāha tasmādvantarūpaḥ prāṇastvāṃ parityakṣatīti*) you say: you are not able to hold it by right meditation; therefore the breath, which is of the form of the beam, will abandon you.
+
+<!-- P3303983 -->
+He shows a variant reading in the curse mantra of the worshipper who is unable. If the worshipper knows that he is not yet able in meditation, then he should curse with the mantra beginning the breath, the beam. The meaning of that mantra: I, the worshipper, wish to hold by firm meditation the breath in the form of a beam. If you reproach me, who have such a wish, as not able to hold it, then the breath will leave you. **NOTE** The meaning is that you will die.
+
+<!-- P3303984 -->
+यथा तु कथा च ब्रवन्नाऽब्रवंतं वा ब्रूयूदभ्याशमोव यत्तथा स्यान्न त्वेवान्यत्कशलाद्ब्राह्मणं ब्रूयूदतिद्युम्न एव ब्राह्मणं ब्रूयून्नातिद्युम्नो च न ब्राह्मणं ब्रूयून्नमो अस्तु ब्राह्मणेभ्य इति ह स्माऽऽह शूरवीरो मांडूकेयः (*yathā tu kathā ca bravannā 'bravantaṃ vā brūyūdabhyāśamova yattathā syānna tvevānyatkaśalādbrāhmaṇaṃ brūyūdatidyumna eva brāhmaṇaṃ brūyūnnātidyumno ca na brāhmaṇaṃ brūyūnnamo astu brāhmaṇebhya iti ha smā ' 'ha śūravīro māṇḍūkeyaḥ*) In whatever way, whether he speaks or does not speak, let him say it; it shall be so, close at hand; but let him say nothing other than a greeting of well-being to a Brahmin; let him speak to a Brahmin only in the case of great wealth; not even in the case of great wealth let him speak to a Brahmin; let there be homage to the Brahmins, so said the heroic Mandukeya.
+
+<!-- P3303985 -->
+पूर्ववदत्रोपासकस्य सामर्थ्यं दर्शयति (*pūrvavadatropāsakasya sāmarthyaṃ darśayati*) As before, he shows here the power of the worshipper. पूर्ववद्वाख्येयम् (*pūrvavadvākhyeyam*) It is to be explained as before.
+
+<!-- P3303986 -->
+As in the third section, he explains the power of the worshipper. The meaning is to be understood as before.
+
+<!-- P3303987 -->
+English Translation
+
+<!-- P3303988 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणारण्यककांडभाष्ये तृतीयारण्यके प्रथमाध्याये चतुर्थः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye tṛtīyāraṇyake prathamādhyāye caturthaḥ khaṇḍaḥ*) Thus the fourth section in the first chapter of the Third Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka part, the Vedarthaprakasha of the Madhava school, composed by the illustrious Sayanacharya.
+
+<!-- P3303989 -->
+Here ends the fourth section in the first chapter of the Second Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka called Vedarthaprakasha, composed by Sayanacharya. **NOTE**
+
+<!-- P3303990 -->
+अथ तृतीयारण्यके प्रथमाध्याये पंचमः खंडः (*atha tṛtīyāraṇyake prathamādhyāye pañcamaḥ khaṇḍaḥ*) Now the fifth section in the first chapter of the Third Aranyaka.
+
+<!-- P3303991 -->
+The fifth section in the first chapter of the Third Aranyaka.
+
+<!-- P3303992 -->
+अथ खल्वाहुर्निर्भुजवक्त्राः (*atha khalvāhurnirbhujavaktrāḥ*) Now indeed the nirbhuja-vaktras say.
+
+<!-- P3303993 -->
+उक्तासु वक्ष्यमाणासु च संहितोपासनासु सर्वासु श्रोतुर्बुद्धिसमाधानार्थमुपास्यविषयं सम्यक्परिशोधयितुं प्रस्तौति (*uktāsu vakṣyamāṇāsu ca saṃhitopāsanāsu sarvāsu śroturbuddhisamādhānārthamupāsyaviṣayaṃ samyakpariśodhayituṃ prastauti*) In all the worships of the Samhita, those stated and those to be stated, for the steadiness of the hearer's mind, he undertakes to examine well the object of worship. अथ कासां चित्संहितोपासनानां कथनानंतरं निर्भुजशब्दाभिध्येया संहिता वक्त्रे मुखे येषां संहितोपासकानां ते महर्षयो निर्भुजवक्त्रास्ते च विषयशोधनार्थं वक्ष्यमाणं वाक्यमाहुः (*atha kāsāṃ citsaṃhitopāsanānāṃ kathanānantaraṃ nirbhujaśabdābhidhyeyā saṃhitā vaktre mukhe yeṣāṃ saṃhitopāsakānāṃ te maharṣayo nirbhujavaktrāste ca viṣayaśodhanārthaṃ vakṣyamāṇaṃ vākyamāhuḥ*) Now, after the statement of some worships of the Samhita, the great sages, worshippers of the Samhita, in whose mouth is the Samhita denoted by the word nirbhuja, are the nirbhuja-vaktras, and they speak the sentence about to be stated, for the examination of the subject.
+
+<!-- P3303994 -->
+In all the worships stated before and to be stated later, he begins to examine the object of worship for the steadiness of the worshipper's mind. After describing some worships of the Samhita, the great sages called nirbhuja-vaktras speak. Those in whose mouth is the Samhita denoted by the word nirbhuja are the nirbhuja-vaktras; the meaning is that they know it well.
+
+<!-- P3303995 -->
+पूर्वमक्षरं पूर्वरूपमुत्तरमुत्तररूपं योऽवकाशः पूर्वरूपोत्तररूपे अंतरेण सा संहितेति (*pūrvamakṣaraṃ pūrvarūpamuttaramuttararūpaṃ yo 'vakāśaḥ pūrvarūpottararūpe antareṇa sā saṃhiteti*) The former syllable is the former form, the latter is the latter form; the space between the former form and the latter form is the Samhita.
+
+<!-- P3303996 -->
+स खलु तदीयं वाक्यं दर्शयति (*sa khalu tadīyaṃ vākyaṃ darśayati*) He shows their sentence. अस्याः संहितोपनिषदः प्रारंभे (*asyāḥ saṃhitopaniṣadaḥ prārambhe*) At the beginning of this Upanishad of the Samhita, पृथिवी पूर्वरूपं द्यौरुत्तररूपम् (*pṛthivī pūrvarūpaṃ dyauruttararūpam*) (Ai. A. 3-1-2) the earth is the former form, the sky the latter form, इत्यादौ पूर्वरूपमित्यनेन पूर्वमक्षरं विवक्षितम् (*ityādau pūrvarūpamityanena pūrvamakṣaraṃ vivakṣitam*) in this beginning, by the word former form the former syllable is meant. उत्तररूपमित्यनेनोत्तरमक्षरं विवक्षितम् (*uttararūpamityanenottaramakṣaraṃ vivakṣitam*) By the word latter form the latter syllable is meant. तयोरक्षरयोर्वध्ये योऽवकाशः स संहिताशब्देन विवक्षितम् (*tayorakṣarayorvadhye yo 'vakāśaḥ sa saṃhitāśabdena vivakṣitam*) The space that lies between those two syllables is meant by the word Samhita.
+
+<!-- P3303997 -->
+He explains the sentence of the great sages nirbhuja-vaktras. At the beginning of this Upanishad in the form of the Samhita it is said that the earth is the former form, the sky the latter form. There, by the word former form the former syllable is meant, and by the word latter form the following syllable. The space between these two syllables is called Samhita.
+
+<!-- P3303998 -->
+स य एवमेःतां संहितां वेद संधीयतेः प्रजया पशुभिर्यशसा ब्रह्मवर्चसेन स्वर्गेण लोकेन सर्वमायुरेति (*sa ya evameḥtāṃ saṃhitāṃ veda sandhīyateḥ prajayā paśubhiryaśasā brahmavarcasena svargeṇa lokena sarvamāyureti*) He who knows this Samhita thus is joined with offspring, cattle, fame, the radiance of sacred knowledge and the heavenly world, and attains the whole span of life.
+
+<!-- P3303999 -->
+एवमुपास्यनिश्चयार्थं पूर्वरूपादिशब्दान् व्याख्याय प्ररोचनार्थं पूर्वमुक्तं (*evamupāsyaniścayārthaṃ pūrvarūpādiśabdān vyākhyāya prarocanārthaṃ pūrvamuktaṃ*) Having thus explained the words former form and the rest for the determination of the object of worship, for the sake of inducement he recalls the fruit of that worship stated before (Ai. A. 3-1-2). तदुपासनफलमनुस्मारयति (*tadupāsanaphalamanusmārayati*) He recalls the fruit of that worship. तदेतत्त्रैव व्याख्यातम् (*tadetattraiva vyākhyātam*) This has been explained there itself.
+
+<!-- P3304000 -->
+Having explained the meanings of the words former form and the rest for the determination of the object of worship, he now, to produce inducement there, recalls the fruit of the worship stated before (I-A-3-1-2). The meanings of the words are to be understood as before.
+
+<!-- P3304001 -->
+अथ वयं ब्रूमो दिर्भुजवक्त्रा इति ह स्माऽऽह ह्रस्वो मांडूकेयः पूर्वमेवाक्षरं पूर्वरूपमुत्तरॆमुत्तररूपं योऽवकाशः पूर्वरूपोत्तररूपे अंतरेण येन संधिं विवर्तयति येन स्वरास्वरं विजानाति येन मात्रामात्रां विभजते सा संहितेति (*atha vayaṃ brūmo dirbhujavaktrā iti ha smā ' 'ha hrasvo māṇḍūkeyaḥ pūrvamevākṣaraṃ pūrvarūpamuttarèmuttararūpaṃ yo 'vakāśaḥ pūrvarūpottararūpe antareṇa yena sandhiṃ vivartayati yena svarāsvaraṃ vijānāti yena mātrāmātrāṃ vibhajate sā saṃhiteti*) Now we say, the nirbhuja-vaktras, so said the short Mandukeya: the former syllable is the former form, the latter is the latter form; the space between the former form and the latter form, by which one turns the junction, by which one knows accent from non-accent, by which one divides one measure from another, that is the Samhita.
+
+**Progress note:** Done through PDF page 879
