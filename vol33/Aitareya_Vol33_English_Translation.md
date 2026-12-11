@@ -9941,4 +9941,128 @@ He explains again the further movement of Brahman. Even after entering up to the
 <!-- P3303131 -->
 ता एताः शीर्षञ्छ्रियः श्रिताश्चक्षुः श्रोत्रं मनो वाक्प्राणः (*tā etāḥ śīrṣañchriyaḥ śritāścakṣuḥ śrotraṃ mano vākprāṇaḥ*) "These are the splendours resorted to in the head: the eye, the ear, the mind, speech, breath."
 
-**Progress note:** Done through PDF page 676
+<!-- done W0111 (PDF pp. 676-684) -->
+<!-- P3303132 -->
+शिरोभागं पुनः प्रशंसति (*śirobhāgaṃ punaḥ praśaṃsati*) He praises the region of the head again. शीर्षंछिरोभागे ता ब्रह्मणा सृष्टत्वेन श्रुतौ प्रसिद्धा एता अस्माभिरनुभूयमानाः श्रियो दर्शनश्रवणादिव्यवहारसंपदः श्रिताः प्राप्ताः कास्ताः श्रिय इति चेत्तदुच्यते (*śīrṣañchirobhāge tā brahmaṇā sṛṣṭatvena śrutau prasiddhā etā asmābhiranubhūyamānāḥ śriyo darśanaśravaṇādivyavahārasampadaḥ śritāḥ prāptāḥ kāstāḥ śriya iti cettaducyate*) In the head region, those splendours, well known in the Vedic text as created by Brahman, these that are experienced by us, the riches of the activities of seeing, hearing and the rest, are resorted to, obtained. If it is asked, "which are those splendours?", it is said: चक्षुरादयः श्रियो व्यवहारसंपदस्तन्निष्पत्तेः (*cakṣurādayaḥ śriyo vyavahārasampadastanniṣpatteḥ*) the eye and the rest are the splendours, the riches of activity, because activity is accomplished by them.
+
+<!-- P3303133 -->
+He praises the region of the head. In this region of the head are resorted to the riches of activity, such as seeing and hearing, created by Brahman and well known in other Vedic texts too. Shri means the riches of activity. Because they are the means of this, the eye (chakshus), the ear (shrotra), the mind, speech and breath are also denoted by the word shri. All of these resort to the head.
+
+<!-- P3303134 -->
+श्रयंतेऽस्मिंछ्रियो य एवमोतच्छिरसः शिरस्त्वं वेद (*śrayante 'smiñchriyo ya evamotacchirasaḥ śirastvaṃ veda*) "Splendours resort to him who knows thus this headness of the head." **NOTE**
+
+<!-- P3303135 -->
+**NOTE** तनं प्रशंसति (*tanaṃ praśaṃsati*) He praises it: यः पुमांछिरोनाम विदित्वोपास्तेऽस्मिन्पुरुषे चक्षुरादिपाटवजन्योत्तमसंपद आश्रिता भवंति (*yaḥ pumāñchironāma viditvopāste 'sminpuruṣe cakṣurādipāṭavajanyottamasampada āśritā bhavanti*) the man who, knowing the name shirah, worships it: in this man the supreme riches born of the keenness of the eye and the rest are resorted to.
+
+<!-- P3303136 -->
+For those who, knowing well the meaning of the word shirah, worship it, the supreme riches born of the keenness of the eye and the rest come into being.
+
+<!-- P3303137 -->
+ता अहिंसंताहमुक्थमस्म्यहमुक्थमस्मीति (*tā ahiṃsantāhamukthamasmyahamukthamasmīti*) "They quarrelled, saying 'I am the uktha, I am the uktha.' ता अब्रुवन्नंतास्माच्छरीरादुत्क्रमाम (*tā abruvannantāsmāccharīrādutkramāma*) They said, 'Come, let us go out from this body; तद्यस्मिन्न उत्क्रांत इदं शरीरं पत्स्यति तदुक्थं भविष्यतीति (*tadyasminna utkrānta idaṃ śarīraṃ patsyati tadukthaṃ bhaviṣyatīti*) the one of us by whose going out this body will fall, that will be the uktha.'"
+
+<!-- P3303138 -->
+इदानीं शिरः पर्यंते शरीरेऽवस्थितानां चक्षुरादीनां मध्ये प्राणस्य श्रैष्ठ्यं वक्तुं संवादं दर्शयति (*idānīṃ śiraḥ paryante śarīre 'vasthitānāṃ cakṣurādīnāṃ madhye prāṇasya śraiṣṭhyaṃ vaktuṃ saṃvādaṃ darśayati*) Now, in order to state the superiority of breath among the eye and the rest that reside in the body up to the head, he shows a dialogue. ताः पूर्वोक्ताः श्रियश्चक्षुरादिरूपास्तदभिमानिन्यो देवता अहिंसंत परस्परस्पर्धारूपां हिंसामकुर्वन् (*tāḥ pūrvoktāḥ śriyaścakṣurādirūpāstadabhimāninyo devatā ahiṃsanta parasparaspardhārūpāṃ hiṃsāmakurvan*) Those splendours stated before, in the form of the eye and the rest, that is, the divinities presiding over them, "quarrelled"; they did violence to one another in the form of rivalry. स्पर्धाविपयो विस्पष्टमुच्यते (*spardhāvipayo vispaṣṭamucyate*) The subject of the rivalry is clearly stated: अहमुक्थमस्मि (*ahamukthamasmi*) "I am the uktha." उक्थे चक्षुः स्वरूपस्य ममैव दृष्टिः कर्तव्येत्येवं चक्षुर्देवता वक्ति (*ukthe cakṣuḥ svarūpasya mamaiva dṛṣṭiḥ kartavyetyevaṃ cakṣurdevatā vakti*) In the uktha the view of me alone, of the nature of the eye, should be held: so says the divinity of the eye. तथैव श्रोत्रादयोऽपीति विवक्षया वीप्सोक्ता (*tathaiva śrotrādayo 'pīti vivakṣayā vīpsoktā*) The repetition is said with the intention that the ear and the rest say the same. ताः स्पधमाना देवताः स्पर्धानिवारणार्थं समयविशेषे परस्परमब्रुवन् (*tāḥ spadhamānā devatāḥ spardhānivāraṇārthaṃ samayaviśeṣe parasparamabruvan*) Those rival divinities, in order to put an end to the rivalry, said to one another, by a particular agreement: निवारणोपायदर्शननिमित्तहर्षार्थो हंतशब्दः (*nivāraṇopāyadarśananimittaharṣārtho hantaśabdaḥ*) the word "hanta" expresses joy at having seen a way to put an end to it. वयं सर्वा अपि क्रमेणा (*vayaṃ sarvā api krameṇā*) "All of us, in turn," **NOTE** स्माच्छरीरादुत्क्रांतिं करवाम (*smāccharīrādutkrāntiṃ karavāma*) "let us go out from this body." तथा सत्यस्माकं मध्ये यस्मिन्नुत्क्रांते सतीदं शरीरं पतिष्यति तदेवोक्तं भविष्यति (*tathā satyasmākaṃ madhye yasminnutkrānte satīdaṃ śarīraṃ patiṣyati tadevoktaṃ bhaviṣyati*) That being so, that one among us by whose going out this body will fall will be the uktha. इतिशब्दः समयबंध समाप्त्यर्थः (*itiśabdaḥ samayabandha samāptyarthaḥ*) The word "iti" is for the close of the agreement.
+
+<!-- P3303139 -->
+To state the superiority of breath among the eye and the other limbs that reside in the body up to the head, he explains their dialogue. The presiding divinities of the eye and the other senses, which are riches, did violence to one another in the form of rivalry. The rivalry was this: the divinity of the eye says that in the uktha-shastra the view of my eye should be held. Likewise the divinities of the ear and the rest began to argue that the view of the ear and the rest should be held. Disputing, they made an agreement among themselves. "Hanta" is said to indicate joy at having shown a way to end the dispute. "Let all of us leave this body one by one, in turn. Then the one among us by whose going out this body falls down will be the uktha. This is their agreement." The word iti indicates the close of the agreement.
+
+<!-- P3303140 -->
+वागुदक्रामदवदन्नश्नन्पिबन्नास्तैव (*vāgudakrāmadavadannaśnanpibannāstaiva*) "Speech went out; not speaking, but eating and drinking, it remained so. चक्षुरुदक्रामदपश्यन्नश्नन्पिबन्नास्तैव (*cakṣurudakrāmadapaśyannaśnanpibannāstaiva*) The eye went out; not seeing, but eating and drinking, it remained so. श्रोत्रमुदक्रामदशृण्वन्नश्नन्पिबन्नास्तैव (*śrotramudakrāmadaśṛṇvannaśnanpibannāstaiva*) The ear went out; not hearing, but eating and drinking, it remained so. मन उत्क्रामन् मीलित इवाश्नन्पिबन्नास्तैव (*mana utkrāman mīlita ivāśnanpibannāstaiva*) The mind went out; as if with closed eyes, eating and drinking, it remained so. प्राण उदक्रामत्तत्प्राण उत्क्रांतेऽपद्यत (*prāṇa udakrāmattatprāṇa utkrānte 'padyata*) The breath went out; when the breath had gone out, it (the body) fell."
+
+<!-- P3303141 -->
+क्रमेणोत्क्रांतिं शरीरपतनपर्यंतां दर्शयति (*krameṇotkrāntiṃ śarīrapatanaparyantāṃ darśayati*) He shows the going out in turn, up to the falling of the body. वाक्चक्षुःश्रोत्रमनसामेकैकस्मिन्नुत्क्रांते सति तत्तदिंद्रियसाध्यव्यापारमात्रं लुप्यते न तु शरीरं पतति (*vākcakṣuḥśrotramanasāmekaikasminnutkrānte sati tattadindriyasādhyavyāpāramātraṃ lupyate na tu śarīraṃ patati*) When each one of speech, eye, ear and mind has gone out, only the activity accomplished by that sense is lost, but the body does not fall. किं त्वन्नपाने स्वीकुर्वन्यथापूर्वमभवदेव (*kiṃ tvannapāne svīkurvanyathāpūrvamabhavadeva*) But, accepting food and drink, it remained as before. मीलित इवेत्यस्यायमर्थः (*mīlita ivetyasyāyamarthaḥ*) The meaning of "as if with closed eyes" is this: यथा मुग्धश्चक्षुर्मीलनोन्मीलनमात्रं कुर्वन्विषयविवेकमकुर्वन्नास्ते तद्वदयं देह इति (*yathā mugdhaścakṣurmīlanonmīlanamātraṃ kurvanviṣayavivekamakurvannāste tadvadayaṃ deha iti*) just as a foolish person stays, doing only the closing and opening of the eyes, without discerning objects, so is this body. तच्छरीरं प्राण उत्क्रांते सति पतितमभून्न त्वश्नाति नापि पिबति (*taccharīraṃ prāṇa utkrānte sati patitamabhūnna tvaśnāti nāpi pibati*) But when the breath has gone out, that body fell, and it neither eats nor drinks.
+
+<!-- P3303142 -->
+He describes the going out of the eye and the rest up to the falling of the body. When one by one of speech, the eye, the ear and the mind left the body, only the activity accomplished by that sense was lost in the body; but the body did not fall. It remained as before, taking food, drink and so on. When speech went, it took food and drink without speaking and was active. In the same way one should understand it when each of the senses goes. As a foolish person, that is, one who knows nothing, goes on opening and closing his eyes without discernment of objects, so the body remains. At last the breath went out. Then the body, without any activity of eating, drinking or the like, fell down.
+
+<!-- P3303143 -->
+तदशीर्यताशारीतीष् (*tadaśīryatāśārītīṣ*) "...that was shattered (?)," **NOTE** तच्छरीरमभवत्तच्छरीरस्य शरीरत्वम् (*taccharīramabhavattaccharīrasya śarīratvam*) that became the body; hence the bodyness of the body.
+
+<!-- P3303144 -->
+तदेव पतनं शरीरशब्दनिर्वचनेन प्रपंचयति (*tadeva patanaṃ śarīraśabdanirvacanena prapañcayati*) He elaborates that very falling by the derivation of the word sharira. यास्पतितं शरीरं तिच्छ्रीर्णमभूत् (*yāspatitaṃ śarīraṃ ticchrīrṇamabhūt*) The body that had fallen became shattered, **NOTE** अवयवविश्लेषेण विनष्टमभूत् (*avayavaviśleṣeṇa vinaṣṭamabhūt*) it was destroyed by the falling apart of its limbs. अतो लोको प्राणरहितं शरीरं दृष्ट्वा तदशारि विशीर्णमभूदित्येवं वर्णयंति (*ato loko prāṇarahitaṃ śarīraṃ dṛṣṭvā tadaśāri viśīrṇamabhūdityevaṃ varṇayanti*) Therefore in the world, seeing a body without breath, they describe it thus: "it has fallen to pieces, shattered." तत्तसिद्धद्योतनाय प्लुतिरिति (*tattasiddhadyotanāya plutiriti*) The pluta is to point out that this is well established. तच्च शीर्णत्वयोग्यत्वाच्छरीरमभूत् (*tacca śīrṇatvayogyatvāccharīramabhūt*) And that became the body because it is fit to be shattered. तत्तस्माच्छीर्णत्ववचनादेव शरीरनाम सर्वैर्व्यवह्रियते (*tattasmācchīrṇatvavacanādeva śarīranāma sarvairvyavahriyate*) Therefore, by this statement of its being shattered, the name sharira is used by all.
+
+<!-- P3303145 -->
+He explains this falling by the derivation of the word sharira. The body that fell down became shirna, that is, it was destroyed by the loosening of its limbs. Therefore in the world, seeing a body without breath, they say it has become vishirna. The pluta is stated to indicate the well-known fact. Because it becomes loose, the name sharira has come.
+
+<!-- P3303146 -->
+तीर्यते ह वा अस्य द्विषन्पाप्मा भ्रातृव्यः (*tīryate ha vā asya dviṣanpāpmā bhrātṛvyaḥ*) "Shattered indeed is his hateful, sinful rival; पराऽस्य द्विषन्पाप्मा भ्रातृव्यो भवति य एवं वेद (*parā 'sya dviṣanpāpmā bhrātṛvyo bhavati ya evaṃ veda*) overthrown is the hateful, sinful rival of him who knows thus."
+
+<!-- P3303147 -->
+एतन्नामनिर्वचनवेदनं प्रशंसति (*etannāmanirvacanavedanaṃ praśaṃsati*) He praises the knowledge of this derivation of the name. यः पुमानेवं शरीरत्वं विदित्वोपास्तेऽस्य वेदितुर्द्वेषं कुर्वन्पापरूपः शत्रुविशीर्णो भवति (*yaḥ pumānevaṃ śarīratvaṃ viditvopāste 'sya vediturdveṣaṃ kurvanpāparūpaḥ śatruviśīrṇo bhavati*) The man who, knowing thus the bodyness, worships: the enemy of this knower, who hates him, being of the form of sin, is shattered. कथंचिदविशीर्णत्वेऽपि पराभवति तिरस्कृतो भवति (*kathañcidaviśīrṇatve 'pi parābhavati tiraskṛto bhavati*) Even if he is somehow not shattered, he is overthrown, he is despised.
+
+<!-- P3303148 -->
+When a man, knowing the meaning of the word sharira, worships, the enemy who hates him is shattered (pishirna **NOTE**), that is, destroyed. If somehow he is not made loose by some other means, he becomes despised by the world.
+
+<!-- P3303149 -->
+ता अहिंसंत्रैवाहमक्थमस्म्यहमक्थमस्मीति (*tā ahiṃsantraivāhamakthamasmyahamakthamasmīti*) "They quarrelled again, saying 'I am the uktha, I am the uktha.' ता अब्रुवन् हंतेदं पुनः शरीरं प्रविशाम (*tā abruvan hantedaṃ punaḥ śarīraṃ praviśāma*) They said, 'Come, let us enter this body again; तद्यस्मिन्नः प्रपन्न इदं शरीरमत्थास्यति तदुक्थं भविष्यतीति (*tadyasminnaḥ prapanna idaṃ śarīramatthāsyati tadukthaṃ bhaviṣyatīti*) the one of us by whose entering this body will rise, that will be the uktha.'" **NOTE**
+
+<!-- P3303150 -->
+प्राणोत्क्रमणस्य देहपतनहेतुत्वमभिधाय प्राणप्रवेतस्य देहोत्थापनहेतुत्वमभिधातुं पुनरपि संवादं समयबंधंच दर्शयति (*prāṇotkramaṇasya dehapatanahetutvamabhidhāya prāṇapravetasya dehotthāpanahetutvamabhidhātuṃ punarapi saṃvādaṃ samayabandhañca darśayati*) Having stated that the going out of breath is the cause of the falling of the body, in order to state that the entry of breath is the cause of the raising up of the body, he shows again the dialogue and the agreement. अहिंसंत्रैव न तु स्पर्धाया उपरताः (*ahiṃsantraiva na tu spardhāyā uparatāḥ*) "They quarrelled" means they did not stop from the rivalry. प्रपन्ने प्रविष्टे (*prapanne praviṣṭe*) "Prapanne" means "having entered". अस्मत्पूर्ववद्व्याख्येयम् (*asmatpūrvavadvyākhyeyam*) The rest is to be explained as before. **NOTE**
+
+<!-- P3303151 -->
+Having said that the going out of breath is the cause of the falling of the body, in order to tell that the entry of breath is the cause of the body's rising, he again describes the dialogue among them. As before, among the senses such as the eye there arose a rivalry, each saying "I am the uktha." Then they came to an agreement: the one among us by whose entry this body rises again, that is the uktha; so they decided.
+
+<!-- P3303152 -->
+वाक्प्राविशदशयदेव (*vākprāviśadaśayadeva*) "Speech entered; it lay indeed (as it was). चक्षुः प्राविशदशयदेव (*cakṣuḥ prāviśadaśayadeva*) The eye entered; it lay indeed. श्रोत्रं प्राविशदशयदेव (*śrotraṃ prāviśadaśayadeva*) The ear entered; it lay indeed. प्राणः प्राविशत् (*prāṇaḥ prāviśat*) The breath entered; तत्प्राणे प्रसन्न उदतिष्ठत्तदुक्थमभवत् (*tatprāṇe prasanna udatiṣṭhattadukthamabhavat*) when the breath had entered, it rose up; that became the uktha."
+
+<!-- P3303153 -->
+प्राणप्रवेशेन देहस्योत्थानं दर्शयति (*prāṇapraveśena dehasyotthānaṃ darśayati*) He shows the rising of the body by the entry of breath. अतयदेव शयूनमेवाभूत् (*atayadeva śayūnamevābhūt*) "Ashayat eva" means that it remained lying down. **NOTE** न तूत्थितमभूत् (*na tūtthitamabhūt*) It did not rise. तत्प्राणस्वरूपमत्थानहेतुत्वादुक्थमभूत् (*tatprāṇasvarūpamatthānahetutvādukthamabhūt*) That, in the nature of breath, became the uktha, being the cause of the rising. **NOTE**
+
+<!-- P3303154 -->
+He explains the rising of the body by the entry of breath. As before, speech and the rest entered the body in turn. But the body remained lying; it did not rise. At last, as soon as the breath entered, it rose up. It became active as usual.
+
+<!-- P3303155 -->
+तदेतदुक्थाक्ष् (*tadetadukthākṣ*) "This, the uktha..." **NOTE** प्राण एव (*prāṇa eva*) "...is breath indeed."
+
+<!-- P3303156 -->
+प्राणस्योत्थानहेतुत्वलक्षणमक्थत्वं प्रसिद्धमिति प्लुतिप्रयोगेण दर्शयति (*prāṇasyotthānahetutvalakṣaṇamakthatvaṃ prasiddhamiti plutiprayogeṇa darśayati*) By the use of the pluta he shows that the state of being the uktha, marked by being the cause of rising, is well known for breath. चक्षुरादीनामत्थानहेतुभावादुक्थत्वाभावार्थ एवकारः (*cakṣurādīnāmatthānahetubhāvādukthatvābhāvārtha evakāraḥ*) The word "eva" is for the sake of denying that the eye and the rest are the uktha, because they are not the cause of rising.
+
+<!-- P3303157 -->
+Since breath alone is the cause of rising, to show that it is well known as the uktha, he explains by the pluta. Because the eye and the others are not the cause of the body's rising, it is made clear by the "eva" (the word of limitation) **NOTE** that they are not the uktha.
+
+<!-- P3303158 -->
+प्राण उक्थमित्येव विद्यात् (*prāṇa ukthamityeva vidyāt*) "One should know breath alone as the uktha."
+
+<!-- P3303159 -->
+यधर्थं प्राणप्रवेश प्राणसंवादावुपन्यस्तौ तदिदानीं विधत्ते (*yadharthaṃ prāṇapraveśa prāṇasaṃvādāvupanyastau tadidānīṃ vidhatte*) That for the sake of which the entry of breath and the dialogue of the breath were set out, he now enjoins. निष्केवल्याख्ये शस्त्रे प्राणदृष्टिं कुर्यादेवेत्यर्थः (*niṣkevalyākhye śastre prāṇadṛṣṭiṃ kuryādevetyarthaḥ*) The meaning is that in the shastra called Nishkevalya one should indeed hold the view of breath.
+
+<!-- P3303160 -->
+Because breath is the best, in the Nishkevalya shastra the view of breath should be held.
+
+<!-- P3303161 -->
+तं देवा अब्रुवन्त्वमक्थमसि त्वमिदं सर्वमसि (*taṃ devā abruvantvamakthamasi tvamidaṃ sarvamasi*) "The gods said to him: 'You are the uktha; you are all this. तव वयं स्मस्त्वमस्माकमसीति (*tava vayaṃ smastvamasmākamasīti*) We are yours; you are ours.'"
+
+<!-- P3303162 -->
+एतस्यार्थस्य दार्ढ्याय चक्षुरादिदेवकर्तृकां प्राणस्तुतिं दर्शयति (*etasyārthasya dārḍhyāya cakṣurādidevakartṛkāṃ prāṇastutiṃ darśayati*) To make this meaning firm, he shows the praise of breath made by the divinities of the eye and the rest. तं प्राणं चक्षुराद्या देवा अनेन प्रकारेणोक्तवंतः (*taṃ prāṇaṃ cakṣurādyā devā anena prakāreṇoktavantaḥ*) The divinities of the eye and the rest spoke to that breath in this manner: हे प्राण त्वं देहस्योत्थानहेतुत्वादुक्थस्वरूपमसि (*he prāṇa tvaṃ dehasyotthānahetutvādukthasvarūpamasi*) "O breath, you are of the nature of the uktha, since you are the cause of the body's rising. अतः सर्वदेहव्यापारस्य त्वदधीनत्वादिदं सर्वं जगत्त्वमेवासि (*ataḥ sarvadehavyāpārasya tvadadhīnatvādidaṃ sarvaṃ jagattvamevāsi*) Hence, since all the activity of the body depends on you, you are indeed all this world. वयं तव भृत्याः स्मः (*vayaṃ tava bhṛtyāḥ smaḥ*) We are your servants. त्वं चास्माकं स्वाम्यसि (*tvaṃ cāsmākaṃ svāmyasi*) And you are our master." इति शब्दः स्तुतिसमाप्त्यर्थः (*iti śabdaḥ stutisamāptyarthaḥ*) The word "iti" is for the close of the praise.
+
+<!-- P3303163 -->
+To make the knowledge of the meaning firm, he explains the praise of breath made by the divinities of the eye and the rest. The presiding divinities of the eye and the rest spoke to that breath in this way: "O breath, you are of the nature of the uktha, being the cause of the body's rising. Since all the activity of the whole body is dependent on you, you are the whole world. We are all your servants. You are our master." The word iti shows the close of the praise.
+
+<!-- P3303164 -->
+तदप्येतदृषिणोक्तं त्वमस्माकं तव स्मसीति (*tadapyetadṛṣiṇoktaṃ tvamasmākaṃ tava smasīti*) "This too has been said by the seer: 'You are ours, we are yours.'"
+
+<!-- P3303165 -->
+उक्तार्थदार्ढ्याय मंत्रमुदाहरति (*uktārthadārḍhyāya mantramudāharati*) To make the stated meaning firm, he cites a mantra. यदेतत्प्राणस्तुतिरूपं ब्राह्मणेनोक्तं तदेतदृषिणा मंत्रेणाप्युक्तम् (*yadetatprāṇastutirūpaṃ brāhmaṇenoktaṃ tadetadṛṣiṇā mantreṇāpyuktam*) This praise of breath that was stated by the Brahmana was stated also by the seer in a mantra. त्वमस्माकमित्यादिः प्रतीकप्रदर्शनार्थो मंत्रस्य चरमः पादः (*tvamasmākamityādiḥ pratīkapradarśanārtho mantrasya caramaḥ pādaḥ*) "You are ours" and so on is the last line of the mantra, given to show the beginning (pratika). मंत्रस्तु संहितायामेवाम्नातः (*mantrastu saṃhitāyāmevāmnātaḥ*) The mantra is handed down in the Samhita itself: त्वयेदिंद्र युजा वयं प्रति ब्रवीमहि स्पृधः (*tvayedindra yujā vayaṃ prati bravīmahi spṛdhaḥ*) "With you, O Indra, as ally, we shall answer the rivals; त्वमस्माकं तव स्मसि (*tvamasmākaṃ tava smasi*) you are ours, we are yours" इति (*iti*). हे इंद्र प्राणरूप परमेश्वर वयं चक्षुराद्याः प्राणास्त्वय्यैव सह युजा योगेन रसयोगेण ताम्रमिव त्वद्योगेन लब्ध (*he indra prāṇarūpa parameśvara vayaṃ cakṣurādyāḥ prāṇāstvayyaiva saha yujā yogena rasayogeṇa tāmramiva tvadyogena labdha*) O Indra, the Supreme Lord in the form of breath, we, the eye and the other organs, with you alone, by union, as copper by union with mercury, by union with you, having obtained **NOTE** संतः स्पृधः स्पर्धाहेतूञ् (*santaḥ spṛdhaḥ spardhāhetūñ*) being so, the rivals, the causes of the rivalry, **NOTE** प्रतिब्रवीमहि (*pratibravīmahi*) we shall answer. प्रतिवक्ष्यामो निराकरिष्यामः (*prativakṣyāmo nirākariṣyāmaḥ*) That is, we shall answer, we shall repel. अतस्त्वमस्माकं स्वामी (*atastvamasmākaṃ svāmī*) Therefore you are our master, वयं च तव स्वदीया भृत्याः स्मसि भवामः (*vayaṃ ca tava svadīyā bhṛtyāḥ smasi bhavāmaḥ*) and we are your own servants: "smasi" means "we are". तमेतं मंत्रमपलक्षयितुं त्वमस्माकमित्यादिपाद उदाहृतः (*tametaṃ mantramapalakṣayituṃ tvamasmākamityādipāda udāhṛtaḥ*) To point to that mantra, the line "you are ours" and so on has been cited.
+
+<!-- P3303166 -->
+To confirm this meaning, he cites the mantra. The praise of breath stated in the Brahmana is also explained in the mantra. ‘त्वमस्माकं (*tvamasmākaṃ*)’ is the last line of that mantra. “त्वयेदिंद्र (*tvayedindra*) युजा वयं प्रति ब्रवीमहि स्पृधः (*yujā vayaṃ prati bravīmahi spṛdhaḥ*)! त्वमस्माकं तव स्मसि (*tvamasmākaṃ tava smasi*)” (Rigveda Samhita 8-62-32) is this mantra. हे इंद्र (*he indra*) O Indra, Supreme Lord in the form of breath; वयं (*vayaṃ*) we, the eye and the rest; त्वया इत् (*tvayā it*) by you alone, युजा (*yujā*) being joined, that is, as copper by union with mercury, by union with you, becoming vigorous, स्पृधः (*spṛdhaḥ*) the enemies who are the cause of rivalry, प्रतिब्रवीमहि (*pratibravīmahi*) we repel. Therefore त्वं (*tvaṃ*) you are अस्माकं (*asmākaṃ*) master to us; we are तव (*tava*) servants to you, स्मसि (*smasi*) we are. To show this mantra, its last line is stated here.
+
+<!-- P3303167 -->
+English Translation
+
+<!-- P3303168 -->
+इति श्रीमत्सायणाचाःर्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणारण्यककांडभाष्ये द्वितीयारण्यके प्रथमाध्याये चतुर्थः खंडः (*iti śrīmatsāyaṇācāḥryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye dvitīyāraṇyake prathamādhyāye caturthaḥ khaṇḍaḥ*) Thus ends the fourth section in the first chapter of the second Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka portion, the Light on the Meaning of the Veda, composed by the illustrious Sayanacharya, of the school of Madhava.
+
+<!-- P3303169 -->
+Here ends the fourth section in the first chapter of the second Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka called the Light on the Meaning of the Veda, composed by Sayanacharya: समाप्तवु (*samāptavu*) it is complete.
+
+<!-- P3303170 -->
+Number 43 **NOTE**
+
+<!-- P3303171 -->
+अथ द्वितीयारण्यके प्रथमाध्याये पंचमः खंडः (*atha dvitīyāraṇyake prathamādhyāye pañcamaḥ khaṇḍaḥ*) Now the fifth section in the first chapter of the second Aranyaka. The fifth section in the first chapter of the second Aranyaka.
+
+<!-- P3303172 -->
+तं देवाः प्राणयंत स प्रणीतः प्रातायत प्रातायीती (*taṃ devāḥ prāṇayanta sa praṇītaḥ prātāyata prātāyītī*) "The gods led him forth; led forth, he cried 'pratayata, pratayiti'; **NOTE** तत्प्रातरभवत्समागादिती (*tatprātarabhavatsamāgāditī*) that became the morning (pratar); 'he has come together (samagat iti)'; तत्सायुमुभवदहरेव प्राणो रात्रिरपानः (*tatsāyumubhavadahareva prāṇo rātrirapānaḥ*) that became the evening (sayam). The day is the inbreath, the night the outbreath."
+
+**Progress note:** Done through PDF page 684
