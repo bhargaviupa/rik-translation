@@ -4901,4 +4901,125 @@ The equipment beginning with the asandi (seat) is explained. After the materials
 <!-- P3301470 -->
 तं मंत्रं दर्शयति (*taṃ mantraṃ darśayati*) — he shows that mantra. इंद्रासंदीप्रतिपादकवाक्यवदयं मंत्रो व्याख्येयः (*indrāsandīpratipādakavākyavadayaṃ mantro vyākhyeyaḥ*) — this mantra is to be explained like the sentence setting forth the seat of Indra.
 
-**Progress note:** Done through PDF page 336
+<!-- done W0056 (PDF pp. 336-343) -->
+<!-- P3301471 -->
+He explains the sprinkling mantra. O seat (asandi), may the two chants Brihat and Rathantara be your two front legs. Vairupa and Vairajya, the two chants, are your two hind legs. The two chants called Shakvara and Raivata are the two boards at the upper part of the seat (the covering). Naudhasa and Kaleya are the lower boards. The Rik verses (the mantras of the Rigveda) are the boards of the eastern side of the seat. The Sama mantras are the boards of the western side. Fame is the cloth spread over it. Wealth, called Shri, is the cover. Savitr and Brihaspati hold the two front legs of your seat. Mitra and Varuna hold the upper enclosure of the seat. The two Ashvin deities hold the lower part of the seat. With this mantra, which has the above meaning, the priest consecrates the seat called asandi (sprinkles it).
+
+<!-- P3301472 -->
+अथैनमेतामासंदीमारोहयेत् (*athainametāmāsandīmārohayet*) — then he should make him mount this seat.
+
+<!-- P3301473 -->
+He shows what the teacher must do after the consecration with the mantra: अथाभिषिक्तमेनं क्षत्रियमेतस्यामारूढं कुर्यात् (*athābhiṣiktamenaṃ kṣatriyametasyāmārūḍhaṃ kuryāt*) — then he should make this anointed Kshatriya mount this seat.
+
+<!-- P3301474 -->
+After the anointing the king must mount the seat and sit down with the mantra to be stated next.
+
+<!-- P3301475 -->
+वसवस्त्वा गायत्रेण छंदसा त्रिवृता स्तोमेन रथंतरेण साम्नाऽऽरोहंतु तानन्वारोह साम्राज्याय (*vasavastvā gāyatreṇa chandasā trivṛtā stomena rathantareṇa sāmnā ' 'rohantu tānanvāroha sāmrājyāya*) — may the Vasus mount you with the Gayatri metre, the Trivrit stomavariety, and the Rathantara chant; mount after them, for universal sovereignty. रुद्रास्त्वा त्रैष्टुभेन छंदसा पंचदशेन स्तोमेन बृहता साम्नाऽऽरोहंतु तानन्वारोह भौज्या- याऽऽदित्यास्त्वा जागतेन छंदसा सप्तदशेन स्तोमेन वैरूपेण साम्नाऽऽरोहंतु तानन्वारोह स्वा- राज्याय (*rudrāstvā traiṣṭubhena chandasā pañcadaśena stomena bṛhatā sāmnā ' 'rohantu tānanvāroha bhaujyā- yā ' 'dityāstvā jāgatena chandasā saptadaśena stomena vairūpeṇa sāmnā ' 'rohantu tānanvāroha svā- rājyāya*) — may the Rudras mount you with the Trishtubh metre, the fifteenfold stoma, and the Brihat chant; mount after them, for enjoyment of kingly pleasures; may the Adityas mount you with the Jagati metre, the seventeenfold stoma, and the Vairupa chant; mount after them, for self-rule. विश्वे त्वा देवा आनुष्टुभेन छंदसैकविंशेन स्तोमेन वैराजेन साम्नाऽऽरोहंतु तानन्वारोह वैराज्याय (*viśve tvā devā ānuṣṭubhena chandasaikaviṃśena stomena vairājena sāmnā ' 'rohantu tānanvāroha vairājyāya*) — may the All-gods mount you with the Anushtubh metre, the twenty-one-fold stoma, and the Vairaja chant; mount after them, for far-ruling sovereignty. मरुतश्च त्वांगिरसश्च देवा अतिछंदसा छंदसा त्रयस्त्रिंशेन स्तोमेन रैवतेन साम्नाऽऽरो हंतु तानन्वारोह पारमेष्ठ्याय (*marutaśca tvāṅgirasaśca devā atichandasā chandasā trayastriṃśena stomena raivatena sāmnā ' 'ro hantu tānanvāroha pārameṣṭhyāya*) — may the Maruts and the Angirasa gods mount you with the Atichandas metre, the thirty-three-fold stoma, and the Raivata chant; mount after them, for the supreme position. साध्याश्च त्वाऽऽप्त्याश्च देवाःपांक्तेन छंदसा त्रिणवेन स्तोमेन शाक्वरेण साम्नाऽऽरोहंतु तानन्वारोह राज्याय मूहाराज्यायूऽधिपत्याय स्वावश्यायूऽतिष्ठायूऽ- रोहेत्येतामूसंदीमूरोहयेत् (*sādhyāśca tvā ' 'ptyāśca devāḥpāṅktena chandasā triṇavena stomena śākvareṇa sāmnā ' 'rohantu tānanvāroha rājyāya mūhārājyāyū 'dhipatyāya svāvaśyāyū 'tiṣṭhāyū '- rohetyetāmūsandīmūrohayet*) — may the Sadhyas and the Aptya gods mount you with the Pankti metre, the twenty-seven-fold stoma, and the Shakvara chant; mount after them, for kingship, great kingship, overlordship, mastery over all, and pre-eminence: with this (mantra) he should make him mount this seat.
+
+<!-- P3301476 -->
+तत्र मंत्रं दर्शयति (*tatra mantraṃ darśayati*) — there he shows the mantra: it is to be explained like the mantra of the mounting of Indra. तत्रारो- हणकर्तुरप्रयोज्यत्वादारोहामीत्युत्तमपुरुषः (*tatrāro- haṇakarturaprayojyatvādārohāmītyuttamapuruṣaḥ*) — there, since the one who mounts is not instigated by another, the form is "I mount", the first person. अत्र त्वाचार्यप्रयोज्यत्वा- दारोहेति मध्यमपुरुषः (*atra tvācāryaprayojyatvā- dāroheti madhyamapuruṣaḥ*) — but here, since he is instigated by the teacher, the form is "mount", the second person. तत्रत्ययोः पंचमषष्ठमंत्रयोरत्र क्रमविपर्या- सोऽध्ययन संप्रदायप्राप्तः (*tatratyayoḥ pañcamaṣaṣṭhamantrayoratra kramaviparyā- so 'dhyayana sampradāyaprāptaḥ*) — the reversal of order here of the fifth and sixth mantras of that place has come down by the tradition of recitation. अनेन मंत्रेणाचार्य आसंद्यां क्षत्रिय- मारोहयेत् (*anena mantreṇācārya āsandyāṃ kṣatriya- mārohayet*) — with this mantra the teacher should make the Kshatriya mount the seat.
+
+<!-- P3301477 -->
+The mantra which the priest speaks addressing the king, when the king mounts the seat (the throne) and sits down, is as follows. O seat, may the deities called Vasus mount you and sit with the Gayatri metre, the Trivrit stoma, and the chant called Rathantara. O king, in the same way you also mount this seat and sit down for the attainment of the rank of universal sovereignty (thus the priest speaks; he speaks in the same way with the mantras that follow).
+
+<!-- P3301478 -->
+May the deities called Rudras mount this seat and sit with the Trishtubh metre, the fifteenfold stoma, and the chant called Brihat. In the same way you, who are king, mount this seat and sit down, in order to enjoy the pleasures of kingship.
+
+<!-- P3301479 -->
+May the deities called Adityas mount this seat and sit with the Jagati metre, the seventeenfold stoma, and the chant called Vairupa. In the same way you, who are king, mount this seat and sit down, in order to attain independent lordship over the kingdom.
+
+<!-- P3301480 -->
+May the All-gods mount this seat and sit with the Anushtubh metre, the twenty-one-fold stoma, and the chant called Vairaja. In the same way you, who are king, mount this seat and sit down, in order to attain, in a special way, the rank of king.
+
+<!-- P3301481 -->
+May the Maruts and the deities called Angirasas mount this seat and sit with the metre called Atichandas, the thirty-three-fold stoma, and the chant called Raivata. In the same way you, who are king, mount this seat and sit down, in order to attain the supreme rank called Parameshthi.
+
+<!-- P3301482 -->
+May the deities called Sadhyas and the deities called Aptyas mount this seat and sit with the Pankti metre, the twenty-seven-fold stoma, and the chant called Shakvara. In the same way you, who are king, mount this seat and sit down, in order to become a great king and lord of all, and to bring everything under your control (your authority). After the priest has recited the mantra in this way, the anointed king must mount the seat (the throne) and sit down.
+
+<!-- P3301483 -->
+तमेतस्यामासंद्यामासीनं राजकर्तारो ब्रूयुर्न वा अनभ्युत्क्रष्टः क्षत्रियो वीर्यं कर्तुमर्हत्यभ्येन- मुत्क्रोशामेति तथेति (*tametasyāmāsandyāmāsīnaṃ rājakartāro brūyurna vā anabhyutkraṣṭaḥ kṣatriyo vīryaṃ kartumarhatyabhyena- mutkrośāmeti tatheti*) — the king-makers should say to him, seated on this seat: a Kshatriya who has not been acclaimed is not fit to show valour; let us acclaim him; "so be it". तं राजकर्तारोऽभ्युत्क्रो- शंतीमं जना अभ्युत्क्रोशत सम्राजं साम्राज्यं भोजं भोजपितरं स्वराजं स्वाराज्यं विराजं वैराजं परमेष्ठिनं पारमेष्ठ्यं राजानं राजपितरं क्षत्रमजनि क्षत्रियो जनि विश्वस्य भूतस्यादिपतिरजनि विशामत्ताजन्य मित्राणां हंताऽ जनि ब्राह्मणानां गोप्ताऽ जनि धर्मस्य गोप्ताऽ जनीति (*taṃ rājakartāro 'bhyutkro- śantīmaṃ janā abhyutkrośata samrājaṃ sāmrājyaṃ bhojaṃ bhojapitaraṃ svarājaṃ svārājyaṃ virājaṃ vairājaṃ parameṣṭhinaṃ pārameṣṭhyaṃ rājānaṃ rājapitaraṃ kṣatramajani kṣatriyo jani viśvasya bhūtasyādipatirajani viśāmattājanya mitrāṇāṃ hantā ' jani brāhmaṇānāṃ goptā ' jani dharmasya goptā ' janīti*) — the king-makers acclaim him: acclaim this one, O people: the universal sovereign, universal sovereignty, the enjoyer, the father of enjoyers, the self-ruler, self-rule, the far-ruler, far-rule, the supreme one, supremacy, the king, the father of kings; power has been born, a Kshatriya has been born, the overlord of all beings has been born, the eater of the people has been born, the slayer of enemies has been born, the protector of Brahmanas has been born, the protector of the law has been born.
+
+<!-- P3301484 -->
+He prescribes the acclamation after the mounting. राज्ञः कर्तारो राजकर्तारः पितृभ्रात्रादयः (*rājñaḥ kartāro rājakartāraḥ pitṛbhrātrādayaḥ*) — those who make the king, the king-makers, are his father, brothers and others. इंद्रविषयाभ्युत्क्रोशनवाक्यवदिदं वाक्यं व्याख्येयम् (*indraviṣayābhyutkrośanavākyavadidaṃ vākyaṃ vyākhyeyam*) — this sentence is to be explained like the sentence of acclamation concerning Indra.
+
+<!-- P3301485 -->
+After the king has mounted the throne and sat down, the king's relatives and other people praise the king and his qualities and proclaim his titles so that all may know them. How? The king's relatives, the bards and minstrels and other people stand in front of the king seated on the throne and proclaim the king's qualities, fame and titles. If the qualities and titles are not proclaimed, such a king is not fit to govern the kingdom with valour and prowess. Therefore, saying "Let us praise this king and proclaim his qualities and titles", all agree, "Let it be so", and proclaim as will be stated further on. This king is a samrat, that is, an emperor; he is fit to enjoy all the pleasures of kingship. He rules independently, not under another's authority. He is the lord of all kings and has attained a very high rank. Such an excellent king has now been born. This king, lord of all countries, shines here. This king, who protects the subjects, destroys enemies, guards the Brahmanas and upholds justice and law, has been born and shines in our midst. In this way they praise the king and proclaim his qualities and titles.
+
+<!-- P3301486 -->
+तमभ्युत्क्रष्टमेवंविदभिषेक्ष्यन्नेतयु चार्योऽभिमंत्रयेत (*tamabhyutkraṣṭamevaṃvidabhiṣekṣyannetayu cāryo 'bhimantrayeta*) — when he has been so acclaimed, the teacher who knows this and is about to anoint him should address him with this verse.
+
+<!-- P3301487 -->
+He prescribes the teacher's consecration of the Kshatriya with a mantra: पूर्ववद्याख्येयम् (*pūrvavadyākhyeyam*) — it is to be explained as before.
+
+<!-- P3301488 -->
+After the bards, minstrels and others have praised the king, the priest, the teacher, consecrates the king seated on the throne with the mantras to be stated next.
+
+<!-- P3301489 -->
+English Translation
+
+<!-- P3301490 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीयो वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्य एकोनचत्वारिंशाध्यायो तृतीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīyo vedārthaprakāśa aitareyabrāhmaṇabhāṣya ekonacatvāriṃśādhyāyo tṛtīyaḥ khaṇḍaḥ*) — thus the third section of the thirty-ninth chapter in the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3301491 -->
+Here the third section in the thirty-ninth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301492 -->
+अथैकोनचत्वारिंशाध्याये चतुर्थः खंडः (*athaikonacatvāriṃśādhyāye caturthaḥ khaṇḍaḥ*) — now the fourth section in the thirty-ninth chapter. The fourth section in the thirty-ninth chapter.
+
+<!-- P3301493 -->
+The mantra with which the priest consecrates the king.
+
+<!-- P3301494 -->
+निषसाद धृतव्रतो वरुणः प्रस्त्यास्वा (*niṣasāda dhṛtavrato varuṇaḥ prastyāsvā*) — Varuna, upholder of the vows, has sat down in the dwellings. साम्राज्याय भौज्याय स्वाराज्याय वैराज्याय पारमेष्ठ्याय राज्याय माहाराज्यायाऽऽधिपत्याय स्वावश्यायाऽऽ तिष्ठाय सुक्रतुरिति (*sāmrājyāya bhaujyāya svārājyāya vairājyāya pārameṣṭhyāya rājyāya māhārājyāyā ' 'dhipatyāya svāvaśyāyā ' ' tiṣṭhāya sukraturiti*) — for universal sovereignty, enjoyment, self-rule, far-rule, the supreme position, kingship, great kingship, overlordship, mastery over all, and pre-eminence; he of good works.
+
+<!-- P3301495 -->
+एतयर्चेत्युक्तं मंत्रं दर्शयति (*etayarcetyuktaṃ mantraṃ darśayati*) — he shows the mantra mentioned in "with this verse": पूर्ववद्व्याख्येयम् (*pūrvavadvyākhyeyam*) — it is to be explained as before.
+
+<!-- P3301496 -->
+They explain the consecration. This king has undertaken the protection of justice. He urges all to act in accordance with justice. This king sits on this seat for the sake of universal sovereignty, for the enjoyment of kingly pleasures, for ruling independently, for the attainment of the highest rank, and for governing with justice as lord of all kings, keeping everyone under his authority. With this mantra the priest consecrates the king.
+
+<!-- P3301497 -->
+अथैतस्मा मासंद्यामासीनमेवंवित्पुरस्तातिष्ठन्प्रतङ्मुख औदुंबर्यार्द्रया शाखया सपलाशया जात- रूपमयेन च पवित्रेणांतर्धायाभिषिंचतीमा आपः शिवतमा इत्येतेन तृचेन देवस्य त्वेति च यजुषा भूर्भुवःस्वरित्येताभिश्च व्याहृतीभिः (*athaitasmā māsandyāmāsīnamevaṃvitpurastātiṣṭhanprataṅmukha audumbaryārdrayā śākhayā sapalāśayā jāta- rūpamayena ca pavitreṇāntardhāyābhiṣiñcatīmā āpaḥ śivatamā ityetena tṛcena devasya tveti ca yajuṣā bhūrbhuvaḥsvarityetābhiśca vyāhṛtībhiḥ*) — then, standing in front, facing west, he who knows this anoints him seated on this seat, with a moist udumbara branch with its leaves and a golden purifier held between, with the triplet beginning "These waters are most auspicious", with the formula beginning "Of the god", and with the utterances "bhur bhuvah svah".
+
+<!-- P3301498 -->
+He shows the manner of anointing after the consecration: इंद्राभिषेकवाक्यवद्व्या- ख्येयम् (*indrābhiṣekavākyavadvyā- khyeyam*) — it is to be explained like the sentence on the anointing of Indra.
+
+<!-- P3301499 -->
+They explain the anointing mantra for the king after the consecration (after the sprinkling). After the sprinkling, the king seated on the seat faces east, and the priest sits facing him, that is, facing west. The priest, holding in his hand the tip of an udumbara tree branch and the tip of a palasha branch, must anoint the king with the three Rik verses beginning "These waters are most auspicious" (this was explained earlier), with the Yajus mantra beginning "Of the god", and with the utterances "bhur bhuvah svah".
+
+<!-- P3301500 -->
+English Translation
+
+<!-- P3301501 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणभाष्ये एकोनचत्वारिंशाध्याये चतुर्थः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇabhāṣye ekonacatvāriṃśādhyāye caturthaḥ khaṇḍaḥ*) — thus the fourth section of the thirty-ninth chapter in the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3301502 -->
+Here the fourth section in the thirty-ninth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301503 -->
+अथैकोनचत्वारिंशाध्याये पंचमः खंडः (*athaikonacatvāriṃśādhyāye pañcamaḥ khaṇḍaḥ*) — now the fifth section in the thirty-ninth chapter. The fifth section in the thirty-ninth chapter.
+
+<!-- P3301504 -->
+The mantras to be recited at the time of the anointing.
+
+<!-- P3301505 -->
+प्राच्यां त्वा दिशि वसवो देवाः षड्भिश्चैव पंचविं- शैरहोभिरभिषिंचन्त्वेतेन च तृचेनैतेन च यजुषै- ताभिश्च व्याहृतीभिःसाम्राज्याय (*prācyāṃ tvā diśi vasavo devāḥ ṣaḍbhiścaiva pañcaviṃ- śairahobhirabhiṣiñcantvetena ca tṛcenaitena ca yajuṣai- tābhiśca vyāhṛtībhiḥsāmrājyāya*) — in the eastern quarter may the Vasu gods anoint you with six twenty-five-day periods, with this triplet, this formula, and these utterances, for universal sovereignty. दक्षिणस्यां त्वा दिशि रुद्रा देवाः षड्भिश्चैव पंचविंशैरहोभिरभिषिंचंत्वेतेन च तृचेनैतेन च यजुषैताभिश्च व्याहृतिभिर्भौज्याय (*dakṣiṇasyāṃ tvā diśi rudrā devāḥ ṣaḍbhiścaiva pañcaviṃśairahobhirabhiṣiñcantvetena ca tṛcenaitena ca yajuṣaitābhiśca vyāhṛtibhirbhaujyāya*) — in the southern quarter may the Rudra gods anoint you with six twenty-five-day periods, with this triplet, this formula, and these utterances, for enjoyment. प्रतीच्यां त्वा दिश्यादित्या देवाः षड्भिश्चैव पंचविंशैर- होभिरभिषिंचंत्वेतेन च तृचेनैतेन च यजुषैताभिश्च व्याहृतिभिः स्वाराज्यायोदीच्यां त्वा दिशि विश्वे देवाः षड्भिश्चैव पंचविंशैरहोभिरभिषिंचंत्वेतेन च तृचेनै- तेन च यजुषैताभिश्च व्याहृतिभिर्वैराज्यायोर्ध्वायां त्वा दिशि मरुतश्चांगिरसश्च देवाः षड्भिश्चैव पंचविंशै- रहोभिरभिषिंचंत्वेतेन च तृचेनैतेन च यजुषैताभि- श्च व्याहृतिभिः पारमेष्ठ्यायाऽस्यां त्वा ध्रुवायां मध्य- मायां प्रतिष्ठाया दिशि सःध्याश्चाऽऽस्त्याश्च देवाः षड्भि- श्चैव पंचविंशैरहोभिरभिषिंचंत्वेतेन च तृचेनैतेन च यजुषैताभिश्च व्याहृतिभी राज्याय माहाराज्या- याऽऽधिपत्याय स्वावश्यायाऽऽतिष्ठायेति स परमेष्ठी प्राजाऽपत्यो भवति (*pratīcyāṃ tvā diśyādityā devāḥ ṣaḍbhiścaiva pañcaviṃśaira- hobhirabhiṣiñcantvetena ca tṛcenaitena ca yajuṣaitābhiśca vyāhṛtibhiḥ svārājyāyodīcyāṃ tvā diśi viśve devāḥ ṣaḍbhiścaiva pañcaviṃśairahobhirabhiṣiñcantvetena ca tṛcenai- tena ca yajuṣaitābhiśca vyāhṛtibhirvairājyāyordhvāyāṃ tvā diśi marutaścāṅgirasaśca devāḥ ṣaḍbhiścaiva pañcaviṃśai- rahobhirabhiṣiñcantvetena ca tṛcenaitena ca yajuṣaitābhi- śca vyāhṛtibhiḥ pārameṣṭhyāyā 'syāṃ tvā dhruvāyāṃ madhya- māyāṃ pratiṣṭhāyā diśi saḥdhyāścā ' 'styāśca devāḥ ṣaḍbhi- ścaiva pañcaviṃśairahobhirabhiṣiñcantvetena ca tṛcenaitena ca yajuṣaitābhiśca vyāhṛtibhī rājyāya māhārājyā- yā ' 'dhipatyāya svāvaśyāyā ' 'tiṣṭhāyeti sa parameṣṭhī prājā 'patyo bhavati*) — in the western quarter may the Aditya gods anoint you with six twenty-five-day periods, with this triplet, this formula, and these utterances, for self-rule; in the northern quarter may the All-gods anoint you in the same way, for far-ruling sovereignty; in the upward quarter may the Maruts and the Angirasa gods anoint you in the same way, for the supreme position; in this firm, middle, established quarter may the Sadhya and Aptya gods anoint you with six twenty-five-day periods, with this triplet, this formula, and these utterances, for kingship, great kingship, overlordship, mastery over all, and pre-eminence; thus he becomes a supreme one, belonging to Prajapati.
+
+<!-- P3301506 -->
+He speaks of the consecration after the anointing: उक्तेन मंत्रेणाभिमंत्रितः क्षत्रियः परमेष्ठिपदस्य योग्यो भूत्वा प्रजाऽपतेः संबंधी (*uktena mantreṇābhimantritaḥ kṣatriyaḥ parameṣṭhipadasya yogyo bhūtvā prajā 'pateḥ sambandhī*) — the Kshatriya, consecrated with the stated mantra, having become fit for the supreme position, becomes connected with Prajapati ("becomes", as is to be supplied).
+
+<!-- P3301507 -->
+They declare the mantra that consecrates the king after the anointing. Its meaning is: in the eastern quarter may the deities called Vasus, for thirty-one days, consecrate you, the king, for the rank of universal sovereignty, with the three Rigveda mantras beginning "These waters are most auspicious" mentioned above, with the Yajurveda mantra beginning "Of the god", and with the utterances "bhur bhuvah svah".
+
+<!-- P3301508 -->
+In the southern quarter may the deities called Rudras, for thirty-one days, consecrate you with the three Rik mantras, the Yajus mantras and the utterances, in order that you may enjoy the pleasures of kingship.
+
+<!-- P3301509 -->
+In the western quarter may the deities called Adityas, for thirty-one days, consecrate you with the three Rik mantras, the Yajus mantras and the utterances, for an independent kingship.
+
+<!-- P3301510 -->
+In the northern quarter may the deities called All-gods, for thirty-one days, consecrate you with the three Rik mantras mentioned above, the Yajus mantras and the utterances, for the attainment of a renowned kingship.
+
+**Progress note:** Done through PDF page 343
