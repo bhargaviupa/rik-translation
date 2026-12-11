@@ -14306,4 +14306,116 @@ He explains that in the three views there is no difference whatever in the begin
 <!-- P3304565 -->
 When the hotri's shastra is being recited, the response (pratigara) enjoined for the adhvaryu is of two kinds, the ordinary one and the set-out one. तत्र सर्वत्र शस्त्रेषु सामान्येन प्राकृतप्राप्तौ सत्यां तद- पवादेन विहृते षोडशिशस्त्रे विहृतः प्रतिगरः प्रयुक्तस्तद्दृष्टांतेनात्राऽपि विहृतः प्रतिगरः इत्याशंक्य (*tatra sarvatra śastreṣu sāmānyena prākṛtaprāptau satyāṃ tada- pavādena vihṛte ṣoḍaśiśastre vihṛtaḥ pratigaraḥ prayuktastaddṛṣṭāntenātrā 'pi vihṛtaḥ pratigaraḥ ityāśaṅkya*) Since in all shastras the ordinary response generally applies, by way of exception the set-out response is used in the set-out Shodashi shastra; and, fearing that by that example the set-out response applies here also, **NOTE** the ordinary response of the original text is to be made. The response in which some particular change from the response-mantra handed down in the original is made is the set-out response; it is not to be performed here, but only the ordinary one is to be performed.
 
-**Progress note:** Done through PDF page 1003
+<!-- done W0169 (PDF pp. 1003-1009) -->
+<!-- P3304566 -->
+While the hotri's shastra is recited, a response mantra (pratigara) is enjoined for the adhvaryu. It is of two kinds, the ordinary and the set-out. Here the prohibition of the set-out response mantra is shown. The response mantra in which some special adaptation is made to the response mantra stated in the original model is the set-out response. That is not to be said here. Only the ordinary response mantra is to be recited.
+
+<!-- P3304567 -->
+ता अस्य सूददोहस इत्येतदादिः सूददोहाः सूददोहाः ॥ (*tā asya sūdadohasa ityetadādiḥ sūdadohāḥ sūdadohāḥ ‖*) The verse beginning "Ta asya sudadohasah" is Sudadohas; Sudadohas, Sudadohas (the repetition marks the end of the chapter).
+
+<!-- P3304568 -->
+कांचिदृचं विधत्ते— (*kāñcidṛcaṃ vidhatte—*) At the end of the body part of the Nishkevalya shastra that was spoken of from "Tadidasa" up to "girbhir ukthair iti tisrah", he prescribes a verse. ता अस्येत्युक्त एव पाद आदिर्यस्या ऋचः सेयमृगेतदादिः । (*tā asyetyukta eva pāda ādiryasyā ṛcaḥ seyamṛgetadādiḥ |*) The verse whose first quarter is just the one stated, "Ta asya", is the verse "etadadi". सा च सूददोहो नामिका, साऽत्र पठनीया । (*sā ca sūdadoho nāmikā, sā 'tra paṭhanīyā |*) And that verse is named Sudadohas, and it is to be recited here. अभ्यासोऽध्याय समाप्त्यर्थः ॥ (*abhyāso 'dhyāya samāptyarthaḥ ‖*) The repetition is for the completion of the chapter.
+
+<!-- P3304569 -->
+He prescribes one verse at the end of the body part of the Nishkevalya shastra that was stated from "Tadidasa" up to the passage "Girbhirukthairiti tisrah". The verse whose first quarter is the one beginning "Ta asya" is "etadadi". The verse named Sudadohas, "Ta asya" (Rigveda Samhita 8-69-3), is to be recited at the end. The repetition of the words shows the completion of the chapter.
+
+<!-- P3304570 -->
+Thus ends the sixth section in the first chapter of the fifth Aranyaka, in the Bhashya on the Aitareya Brahmana and Aranyaka, called the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3304571 -->
+Here the sixth section in the first chapter of the fifth Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka called the Vedarthaprakasha, composed by Sayanacharya, is समाप्तवु ॥ (*samāptavu ‖*) completed.
+
+<!-- P3304572 -->
+Thus ends the first chapter of the fifth Aranyaka, in the Bhashya on the Brahmana and Aranyaka portion of the Bahvricha (Rigveda), the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3304573 -->
+Here the first chapter of the fifth Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka called the Vedarthaprakasha, composed by Sayanacharya, is completed. अन्यासु चेत्समाम्नातासु राजनेन साम्ना स्तुवीरन्यथा- स्थानं ता इहैवेमा असमाम्नातासु चेत्स्तुवीर- न्समाम्नातस्य तावतीरुद्धृत्य तत्र ताः शंसेदिहो एवेमाः ॥ (*anyāsu cetsamāmnātāsu rājanena sāmnā stuvīranyathā- sthānaṃ tā ihaivemā asamāmnātāsu cetstuvīra- nsamāmnātasya tāvatīruddhṛtya tatra tāḥ śaṃsediho evemāḥ ‖*) If they chant with the Rajana saman on other verses that are handed down, each in its own place; these verses (Tadidasa and the rest) belong right here. If they chant on verses not handed down, then, taking out as many verses of the handed-down text, he should recite those there; these verses (Tadidasa and the rest) belong right here.
+
+<!-- P3304574 -->
+यदुक्तं पूर्वत्र “ राजनस्तोत्रियेण प्रतिपद्यते ” (*yaduktaṃ pūrvatra “ rājanastotriyeṇa pratipadyate ”*) As it was said before, "He begins with the Rajana stotriya" (Aitareya Aranyaka 5-1-5), he shows a certain special point there. राजनसाम्न आधारभूतास्वृक्षु त्रयः पक्षाः संभवंति । (*rājanasāmna ādhārabhūtāsvṛkṣu trayaḥ pakṣāḥ sambhavanti |*) In the verses that are the basis of the Rajana saman three views are possible. The verses beginning "Tadidasa" are one view. ताभ्योऽन्या ऋच इत्येकः पक्षः । (*tābhyo 'nyā ṛca ityekaḥ pakṣaḥ |*) Verses other than those are one view. ताश्चान्या द्विधा भिस्यंते । (*tāścānyā dvidhā bhisyante |*) And those other verses are divided in two ways: उदाहृतेषु सूक्तेषु समाम्नाता असमाम्नाताश्चेति । (*udāhṛteṣu sūkteṣu samāmnātā asamāmnātāśceti |*) in the hymns cited, those handed down and those not handed down. Of these, if the Rajana saman is sung on the verses beginning "Tadidasa", the beginning of the shastra is as stated before. यदा तु तदिदासेत्यादिभ्योऽन्यासु यथोक्तसूक्तगतासु समाम्नातास्वृक्षूद्गातारो राजनेन स्तुवीरंस्तदानीं (*yadā tu tadidāsetyādibhyo 'nyāsu yathoktasūktagatāsu samāmnātāsvṛkṣūdgātāro rājanena stuvīraṃstadānīṃ*) But when the udgatri priests chant with the Rajana saman on handed-down verses of the hymns mentioned other than those beginning with "Tadidasa", then, by the method stated before, the beginning of the shastra would follow from the other verses that are the basis of the Rajana saman; such a beginning is not to be made. किंतु ता अन्याः समाधारभूता ऋचः स्वस्थान एव पठनीयाः । (*kintu tā anyāḥ samādhārabhūtā ṛcaḥ svasthāna eva paṭhanīyāḥ |*) But those other verses that are the basis are to be recited in their own place. इमाः “ तदिदास ’’ इत्यादिका इहैव शस्त्रोपक्रम एव पठनीयाः । (*imāḥ “ tadidāsa ’’ ityādikā ihaiva śastropakrama eva paṭhanīyāḥ |*) These verses beginning "Tadidasa" are to be recited right here, at the very beginning of the shastra. And when the udgatris chant with the Rajana saman on some new verses not handed down in the hymns mentioned, then, from the middle of the hymn that is handed down, he takes out some verses equal in number to the new verses, and in their place he should recite those new verses. इमास्तु “ तदिदास ” इत्यादिका इहो एव शस्त्रोपक्रम एव पठनीयाः ॥ (*imāstu “ tadidāsa ” ityādikā iho eva śastropakrama eva paṭhanīyāḥ ‖*) But these verses beginning "Tadidasa" are to be recited right here, at the very beginning of the shastra.
+
+<!-- P3304575 -->
+He shows a special point concerning the triplet that is the basis of the Rajana saman. In the verses that are the basis of the Rajana saman, three views are possible. One view: the verses beginning "Tadidasa". The second view: verses other than those. Among the other verses there are again two alternatives: those that were stated in the hymns cited before, and those not stated. In the view that the Rajana saman is sung on the verses beginning "Tadidasa", the beginning of the shastra is just as stated before. If the Rajana saman is sung on other verses stated in the hymn mentioned before, then the beginning of the shastra would result from the other verses that are the basis of the Rajana saman; but the beginning should not be made so. Those verses that are the basis of that saman are to be recited in their own place. Only the verses beginning "Tadidasa" are to be recited at the very start. If the udgatris sing the Rajana saman on some new verses not stated in the hymns mentioned before, then, in the middle of the hymn stated, some verses equal in number to the new verses are taken out, and the new verses are inserted in their place and recited. These verses beginning "Tadidasa" only are to be recited at the begin… **NOTE** of the shastra.
+
+<!-- P3304576 -->
+नाधृष आदधर्षदाधृषाणं धृषितं शवः । पुरा यदीमति- व्यथिरिंद्रस्य धृषितः सहः ॥ (*nādhṛṣa ādadharṣadādhṛṣāṇaṃ dhṛṣitaṃ śavaḥ | purā yadīmati- vyathirindrasya dhṛṣitaḥ sahaḥ ‖*) "None dared to overcome the all-daring Indra, whose might is bold; since in former times he shook even this shaking one, Indra's strength is bold."
+
+<!-- P3304577 -->
+He speaks of the second verse. The might (shavah) of enemies is subdued by Indra: दाधृषाणमतिशयेन तिरस्कर्तारं (*dādhṛṣāṇamatiśayena tiraskartāraṃ*) Indra, who overcomes exceedingly. अन्येन केनापि तिरस्कर्तुमशक्यः । (*anyena kenāpi tiraskartumaśakyaḥ |*) He cannot be overcome by anyone else. नैवारिरादधर्षन्नैव तिरस्कृतवान् । (*naivārirādadharṣannaiva tiraskṛtavān |*) No enemy dared, none overcame him. Because in former times Indra shook this one greatly, therefore तस्मादिंद्रस्य सहो बलं धृषितं वैरिधर्षणक्षमव् ॥ (*tasmādindrasya saho balaṃ dhṛṣitaṃ vairidharṣaṇakṣamav ‖*) Indra's strength is bold, able to overcome enemies.
+
+<!-- P3304578 -->
+He explains the second verse. Shavah: the strength of enemies; dhrishitam: has been subdued by which Indra; dadhrishanam: Indra, who exceedingly overcomes enemies; nadhrishah: could not be overcome by anyone else. Na adharshat: no enemy overcame him. Because in former times this Indra moved without hindrance the one who shakes, therefore Indra's sahah, strength, is dhrishitam, able to destroy enemies.
+
+<!-- P3304579 -->
+स नो ददातु तं रयिं रयिं पिशंगसंदृशं । इंद्रः पतिस्तवस्तमो जन्वेषा ॥ (*sa no dadātu taṃ rayiṃ rayiṃ piśaṅgasandṛśaṃ | indraḥ patistavastamo janveṣā ‖*) "May he give us that wealth, wealth of tawny sight; Indra, the lord, the mightiest among the peoples."
+
+<!-- P3304580 -->
+He speaks of the third verse. Among all beings, from all sides, Indra, the most powerful lord and protector, has himself obtained wealth in the form of gold, tawny in colour and well-pleasing to the rains. तं रयिं स्वेन लब्धं तद्धनं स इंद्रो नोऽस्मभ्यं ददातु ॥ (*taṃ rayiṃ svena labdhaṃ taddhanaṃ sa indro no 'smabhyaṃ dadātu ‖*) May that Indra give to us that wealth obtained by himself.
+
+<!-- P3304581 -->
+He explains the third verse. Janeshu: among all beings; a: from all sides; tavastamah: exceedingly powerful; patih: protector; indrah: Indra; pishangasandrishan: pleasing to see by its tawny colour; rayim: gold; labdhavan: has obtained. Tam rayim: that wealth obtained by himself; sah: that Indra; nah: to us; dadatu: may he give.
+
+<!-- P3304582 -->
+सूददोहाः ॥ (*sūdadohāḥ ‖*) "Sudadohas."
+
+<!-- P3304583 -->
+Having shown three verses of another branch (shakha) that stand for the neck, he shows one verse of his own branch. “ ता अस्य सूददोहसः ” (*“ tā asya sūdadohasaḥ ”*) "Ta asya sudadohasah" (Rigveda Samhita, mandala, sukta 69, verse 3) **NOTE** and so on, is the meaning.
+
+<!-- P3304584 -->
+After stating the three verses of the other branch at the neck place of the shastra, he shows one verse of his own branch. That verse is "Ta asya sudadohasah" (Rigveda Samhita 8-69-3).
+
+<!-- P3304585 -->
+तिरो गायत्रमिंद्रमिद्गाथिनोः बृहदिति ॥ (*tiro gāyatramindramidgāthinoḥ bṛhaditi ‖*) "Tiro gayatram", "Indram id gathinah", "brihat", thus.
+
+<!-- P3304586 -->
+Having spoken of the middle body part and the neck part of it, he shows another part: गायत्रीछंदस्कमिंद्रमिदिति सूक्तं शस्त्रस्य शिरोभागस्तं भागं शंसेत् ॥ (*gāyatrīchandaskamindramiditi sūktaṃ śastrasya śirobhāgastaṃ bhāgaṃ śaṃset ‖*) the hymn "Indram id" in the Gayatri metre is the head part of the shastra; he should recite that part.
+
+<!-- P3304587 -->
+Having spoken of the middle body part and the neck part of the shastra, he now explains the other parts. Since the hymn "Indram id" in the Gayatri metre is the head part of the shastra, that part is to be recited.
+
+<!-- P3304588 -->
+अन्यासु चेत्समाव्नातासु स्तुवीरन्भयूसंस्था न विक- र्युर्योःऽसमाव्नातासु चेत्स्तुवीरन्मिश्रासु च॥ (*anyāsu cetsamāvnātāsu stuvīranbhayūsaṃsthā na vika- ryuryoḥ 'samāvnātāsu cetstuvīranmiśrāsu ca‖*) If they chant on other verses that are handed down, the forms of the saman should not be altered; and if they chant on those not handed down, or on mixed ones, the same.
+
+<!-- P3304589 -->
+He shows a certain special point there. तत्र कंचिद्विशेषं दर्शयति— (*tatra kañcidviśeṣaṃ darśayati—*) If the udgatris chant on three verses other than the triplet "Indram id gathinah" (Rigveda Samhita, mandala 1, sukta 2, verse 1), verses handed down, then those three verses are to be recited in the place of "Indram id gathinah". तासां स्थाने त्विंद्रमिदित्यादयस्तिस्र इति विपर्ययः । (*tāsāṃ sthāne tvindramidityādayastisra iti viparyayaḥ |*) In their place the three beginning "Indram id" are recited; this is the exchange. मिश्रासु गानेऽप्ययमेव न्यायः । (*miśrāsu gāne 'pyayameva nyāyaḥ |*) In the case of chanting on mixed verses too, this very rule holds. गानाधारस्य तृचस्य कियानपि भागोऽत्र समा- व्नातः। (*gānādhārasya tṛcasya kiyānapi bhāgo 'tra samā- vnātaḥ|*) Some portion of the triplet that is the basis of the chant is handed down here; when the remainder is in another place, then these three become mixed. For verses in this hymn that are not handed down but handed down elsewhere, three verses, if the udgatris chant on them, then, taking out three verses of the hymn from among them, he should recite in that place three verses that are the basis of the chant.
+
+<!-- P3304590 -->
+He shows a special point in the head-part hymn. If the udgatri chants on the three verses following the triplet "Indram id gathinah" (Rigveda Samhita 1-2-10), then those three verses are to be recited in the place of "Indram id". In their place the triplet "Indram id gathinah" is to be recited. Whether stated in this hymn or not stated, in whatever three verses the udgatri chants, then three verses of the hymn are taken out from among them, and in their place the verses that are the basis of the chant are to be recited. In mixed chanting too, it is to be understood in the same way. A large part of the triplet that is the basis of the chant is stated here itself. If the rest is in another place, then it is to be recited as mixed with these three.
+
+<!-- P3304591 -->
+सूक्तस्योत्तमां सूददोहाः ॥ (*sūktasyottamāṃ sūdadohāḥ ‖*) "The last verse of the hymn, Sudadohas."
+
+<!-- P3304592 -->
+He shows a certain special point about the place of removal. पूर्वं सूददोहसः प्रागुद्धार उक्तः । (*pūrvaṃ sūdadohasaḥ prāguddhāra uktaḥ |*) Earlier, the removal before Sudadohas was stated. तस्याः प्रागेवोद्धारस्तां तु पठेत् । (*tasyāḥ prāgevoddhārastāṃ tu paṭhet |*) But here, as to the last verse of the hymn that stands before Sudadohas, namely "Indram vo vishvatas pari" (Rigveda Samhita, mandala 1, sukta 2, verse 10), the removal is before it, and he should recite that one. ततः सूददोहाः पठनीया । (*tataḥ sūdadohāḥ paṭhanīyā |*) Then Sudadohas is to be recited.
+
+<!-- P3304593 -->
+He shows a special point in the alternative of removing verses. The removal of the verse Sudadohas was stated earlier. Here, the verse "Indram vo vishvatas pari" (Rigveda Samhita 1-2-10), which stands before the verse Sudadohas, is to be recited first, and after that Sudadohas is to be recited.
+
+<!-- P3304594 -->
+विजवः ॥ (*vijavaḥ ‖*) "Vijavah."
+
+<!-- P3304595 -->
+He again shows another part of the shastra. विशेषेण जवो वेगो यस्मिन्पक्षि- शरीरभागे समुत्पद्यते सोऽयं भागो विजवः । (*viśeṣeṇa javo vego yasminpakṣi- śarīrabhāge samutpadyate so 'yaṃ bhāgo vijavaḥ |*) That part of the bird's body in which special speed arises is called vijava. तत्स्थानीयः शस्त्रभाग उच्यत इति शेषः ॥ (*tatsthānīyaḥ śastrabhāga ucyata iti śeṣaḥ ‖*) The part of the shastra standing for it is now spoken of; this is the remainder to be supplied.
+
+<!-- P3304596 -->
+He shows another part of the shastra. The part of the bird's body in which great speed arises is named vijava. The part of the shastra at that place is spoken of.
+
+<!-- P3304597 -->
+सुतस्ते सोम उपयाहि यज्ञं मत्स्व मदं पुरु- वारं मघाय । मंहिष्ठ इंद्र विजुरो गृणध्यै ॥ (*sutaste soma upayāhi yajñaṃ matsva madaṃ puru- vāraṃ maghāya | maṃhiṣṭha indra vijuro gṛṇadhyai ‖*) "The soma is pressed for you; come to the sacrifice; rejoice in the much-desired exhilaration for wealth; most bountiful Indra, be pleased to proclaim the doors."
+
+<!-- P3304598 -->
+He speaks of the first verse in that part. हे इंद्र ते त्वदर्थं सोमो वल्ल्याख्यः सुतोऽभिषुतोऽतो यज्ञमेतमुपयाहि त्वं प्राप्नुहि । (*he indra te tvadarthaṃ somo vallyākhyaḥ suto 'bhiṣuto 'to yajñametamupayāhi tvaṃ prāpnuhi |*) O Indra, the soma called valli has been pressed for you; therefore come to this sacrifice, reach it. मघायास्माकं धनाय पुरुवारं पुरुभिर्बहुभिर्वरणीयं मदं हर्षं यथाऽहं प्राप्नोमि तथा त्वं मत्स्व मदमनुगृष्णन्हृष्टो भव । (*maghāyāsmākaṃ dhanāya puruvāraṃ purubhirbahubhirvaraṇīyaṃ madaṃ harṣaṃ yathā 'haṃ prāpnomi tathā tvaṃ matsva madamanugṛṣṇanhṛṣṭo bhava |*) For our wealth, as I obtain the exhilaration, joy, desired by many, so do you rejoice; being pleased, be glad. यथाऽस्मद्धनाय त्वं हृष्यसि तथा त्वं मंहिष्ठोऽतिशयेन पूज्यश्च सन्विदुरो विशिष्टलोकद्वाराणि गृणध्या अस्मदग्रे कथयितुमत्र हृष्टो भव ॥ (*yathā 'smaddhanāya tvaṃ hṛṣyasi tathā tvaṃ maṃhiṣṭho 'tiśayena pūjyaśca sanviduro viśiṣṭalokadvārāṇi gṛṇadhyā asmadagre kathayitumatra hṛṣṭo bhava ‖*) As you rejoice at our wealth, so, being most bountiful and exceedingly worthy of worship, be glad here to proclaim before us the doors of the excellent worlds.
+
+<!-- P3304599 -->
+He explains the first verse of that part. O Indra: te, for you, the soma plant is sutah, pressed. Therefore come to this sacrifice. Maghaya: for our wealth; puruvaram: prayed for by many; madam: the joy, as I obtain it, so you, matsva: rejoice, giving joy; be glad. As you are pleased at our gift of wealth, so you, manhishthah, are exceedingly worthy of worship. Vidurah: the doors of the excellent worlds; grinadhyai: be pleased to speak before us.
+
+<!-- P3304600 -->
+ससाहतुर्वृत्रहत्येषु शत्रूनृभुर्विगाह एषः । स नो नेतारं महयानु इंद्रं॥ (*sasāhaturvṛtrahatyeṣu śatrūnṛbhurvigāha eṣaḥ | sa no netāraṃ mahayānu indraṃ‖*) "He overcame the foes in the slayings of Vritra; he, the skilful, is the plunger into battle; he, our leader, Indra, we honour."
+
+<!-- P3304601 -->
+He speaks of the second verse. स इंद्रो वृत्रहत्येषु वृत्रनामकस्यासुरस्य वधा- र्थेषु युद्धेषु शत्रून्स्ववैरिणो वृत्रसंबंधिनः सर्वानसुरान्ससाहसुः । (*sa indro vṛtrahatyeṣu vṛtranāmakasyāsurasya vadhā- rtheṣu yuddheṣu śatrūnsvavairiṇo vṛtrasambandhinaḥ sarvānasurānsasāhasuḥ |*) That Indra, in the slayings of Vritra, in the battles for the killing of the asura named Vritra, overcame the enemies, all the asuras connected with Vritra, his own foes.
+
+<!-- P3304602 -->
+अभिभूतवान् । (*abhibhūtavān |*) He overcame them. स एष इंद्र ऋभुर्देवतात्मा सन्निगायो विशेषेणास्माभिरव- गाढुं सेवितुं शक्यः । (*sa eṣa indra ṛbhurdevatātmā sannigāyo viśeṣeṇāsmābhirava- gāḍhuṃ sevituṃ śakyaḥ |*) This Indra, the skilful, being of the nature of a deity, can be resorted to and served by us in a special way. नोऽस्माकं नेतारं स्वर्गे गमयितारमिंद्रं मह- यामो वयं पूजयामः ॥ (*no 'smākaṃ netāraṃ svarge gamayitāramindraṃ maha- yāmo vayaṃ pūjayāmaḥ ‖*) Indra, our leader, who makes us go to heaven, we honour, we worship.
+
+**Progress note:** Done through PDF page 1009
