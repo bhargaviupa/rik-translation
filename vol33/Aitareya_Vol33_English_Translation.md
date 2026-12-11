@@ -8600,4 +8600,128 @@ He explains the first quarter of the above rik, explained up to here. Since it i
 <!-- P3302690 -->
 द्वितीयपादं व्याचष्टे (*dvitīyapādaṃ vyācaṣṭe*) - He explains the second quarter. आत्मा देहविशिष्टो जीवात्मा (*ātmā dehaviśiṣṭo jīvātmā*) - The self is the individual self, distinguished by the body. द्यावापृथिव्योर्लोकयोर्जीवदेहे पूर्णत्वादात्मनस्तत्समानपरिमाणत्वं द्रष्टव्यम् (*dyāvāpṛthivyorlokayorjīvadehe pūrṇatvādātmanastatsamānaparimāṇatvaṃ draṣṭavyam*) - Because the living body fills the two worlds, heaven and earth, the self is to be seen as of equal measure with them.
 
-**Progress note:** Done through PDF page 586
+<!-- done W0095 (PDF pp. 586-593) -->
+<!-- P3302691 -->
+He explains the second quarter of this rik. यावद्द्यावा पृथिवी तावदित्तत् (*yāvaddyāvā pṛthivī tāvadittat*) - "As far as heaven and earth, so far that": the self pervading the body of this person is extremely great and extensive, like heaven and earth (the heavenly world and the earthly world).
+
+<!-- P3302692 -->
+यावद्द्यावापृथिवी तावदित्तदिति यावती वै द्यावापृथिवी तावानात्मा (*yāvaddyāvāpṛthivī tāvadittaditi yāvatī vai dyāvāpṛthivī tāvānātmā*) - "As far as heaven and earth, so far that": as great as heaven and earth are, so great is the self.
+
+<!-- P3302693 -->
+तृतीयपादं व्याचष्टे (*tṛtīyapādaṃ vyācaṣṭe*) - He explains the third quarter. यावन्त्युक्थात्कृष्टानि चक्षुरादीनि संति तान्येव तत्त्रेन (*yāvantyukthātkṛṣṭāni cakṣurādīni santi tānyeva tattrena*) शब्देनानुवदन्नयमृषिर्मंत्रो मदति हर्षति (*śabdenānuvadannayamṛṣirmantro madati harṣati*) - As many excellent parts, the eye and the rest, as there are, those very ones, referring to them by the word "mahiman" (greatness), this seer, this mantra, rejoices, delights. शब्दप्रयोगात्तान्यंगानि महयति (*śabdaprayogāttānyaṅgāni mahayati*) - By the use of the word, he magnifies those parts.
+
+<!-- P3302694 -->
+He explains the third quarter. The greatness (mahiman) of the fifteen chief parts spoken of above is a thousandfold greater. That it is so described is a source of delight to them.
+
+<!-- P3302695 -->
+यावद्ब्रह्म विष्मितं तावती वागिति यत्र ह क्वच ब्रह्म तद्वाग्यत्र वा वाक्तद्वा ब्रह्मेत्येतत्तदुक्तं भवति (*yāvadbrahma viṣmitaṃ tāvatī vāgiti yatra ha kvaca brahma tadvāgyatra vā vāktadvā brahmetyetattaduktaṃ bhavati*) - "As far as the Brahman extends, so much is speech": wherever there is Brahman, that is speech; or wherever there is speech, that is Brahman: this is what is thus said.
+
+<!-- P3302696 -->
+चतुर्थपादं व्याचष्टे (*caturthapādaṃ vyācaṣṭe*) - He explains the fourth quarter. ब्रह्मैवाभिधेयं जगत्पदार्थरूपेण (*brahmaivābhidheyaṃ jagatpadārtharūpeṇa*) - Brahman alone, as that which is denoted, in the form of the things of the world, यात्रास्ति तत्र तत्राभिधायकं नामु (*yātrāsti tatra tatrābhidhāyakaṃ nāmu*) - wherever it is, there and there is a name denoting it. तथा यत्र यत्र वाचकः शब्दस्तत्र तत्राभिधेयपदार्थं ब्रह्मेत्येवमन्योन्यव्याप्तिस्वरूपं भवति (*tathā yatra yatra vācakaḥ śabdastatra tatrābhidheyapadārthaṃ brahmetyevamanyonyavyāptisvarūpaṃ bhavati*) - And wherever there is a denoting word, there is the thing denoted, Brahman; thus it is of the nature of mutual pervasion. तदेवमुदाहृतेन मंत्रेण चक्षुरादिपंचकोपेतजगत्सृष्टिप्रशंसनाच्चक्षुरादिगतपंचसंख्याद्वारेण पंचविंशतिसंख्या (*tadevamudāhṛtena mantreṇa cakṣurādipañcakopetajagatsṛṣṭipraśaṃsanāccakṣurādigatapañcasaṅkhyādvāreṇa pañcaviṃśatisaṅkhyā*) नदं वः (*nadaṃ vaḥ*) (Rigveda Samhita 8-69-2) इत्येतदंगाप्तिरूपा प्रशस्ता भवतीति द्रष्टव्यम् (*ityetadaṅgāptirūpā praśastā bhavatīti draṣṭavyam*) - Thus, by the mantra so cited, because of the praise of the creation of the world endowed with the group of five, the eye and the rest, the number twenty-five, by way of the number five belonging to the eye and the rest, in the form of the obtaining of the member "nadam vah", becomes praised: this is to be seen.
+
+<!-- P3302697 -->
+He explains the fourth quarter. As far as the Brahman (in the form of the world) extends, so far the form of speech (itself of the nature of Brahman) extends. Therefore these two have mutual pervasion. That is, where Brahman is, there is speech; where speech is, there is Brahman too. That is, there is mutual pervasion.
+
+<!-- P3302698 -->
+एषां वा एषां सूक्तानां नवर्चं प्रथमं नव वै प्राणाः प्राणानां क्लृप्त्यै (*eṣāṃ vā eṣāṃ sūktānāṃ navarcaṃ prathamaṃ nava vai prāṇāḥ prāṇānāṃ klṛptyai*) - Of these hymns, the first has nine riks; the vital airs are indeed nine; for the arranging of the vital airs.
+
+<!-- P3302699 -->
+विविधानि सूक्तानि शस्त्रार्थं (*vividhāni sūktāni śastrārthaṃ*) नदं वः (*nadaṃ vaḥ*) (Rigveda Samhita, mandala 8, sukta 69, rik number not printed) इत्यादिकया व्यतिषक्तानि केवलानि चेति (*ityādikayā vyatiṣaktāni kevalāni ceti*) - The various hymns for the shastra are interchanged with the rik beginning "nadam vah", and some are alone. तत्राऽऽद्येनैषामित्यनेन पदेन व्यतिषक्तानि परामृश्यंते (*tatrā ' 'dyenaiṣāmityanena padena vyatiṣaktāni parāmṛśyante*) - There, by the first word "eshaam" (of these), the interchanged ones are referred to. ता सदेन विहरति (*tā sadena viharati*) - "He interchanges those with the 'nada'": इत्येवं व्यतिषक्तानामनंतरमेव प्रकृतत्वात् (*ityevaṃ vyatiṣaktānāmanantarameva prakṛtatvāt*) - because the interchanged ones are the subject immediately after. द्वितीयेनैषामित्यनेन व्यतिषक्तांतर्भूतानि केवलानि परामृश्यंते (*dvitīyenaiṣāmityanena vyatiṣaktāntarbhūtāni kevalāni parāmṛśyante*) - By the second "eshaam", those alone, included among the interchanged, are referred to. तानि च (*tāni ca*) तदिदास (*tadidāsa*) (Rigveda Samhita 10-120-1) इत्यादिव्याख्यानप्रकृतानि (*ityādivyākhyānaprakṛtāni*) - And those are the subject of the explanation beginning "tadidasa". तत्र (*tatra*) - There, the construction of the words **NOTE**: एषां व्यतिषक्तानां मध्ये यानि केवलानि संति (*eṣāṃ vyatiṣaktānāṃ madhye yāni kevalāni santi*) - of these interchanged, those which are alone षां केवलानां मध्ये यत्रथमं तदिदासेति सूक्तं तन्नवर्चस् (*ṣāṃ kevalānāṃ madhye yatrathamaṃ tadidāseti sūktaṃ tannavarcas*) - of these, those alone, the first, the hymn "tadidasa", is of nine riks. प्राणाश्च देहगतच्छिद्रवर्तितां (*prāṇāśca dehagatacchidravartitāṃ*) नवसंख्याका अतः प्राणसंपादनार्थं तत्सूक्तं संपद्यते (*navasaṅkhyākā ataḥ prāṇasampādanārthaṃ tatsūktaṃ sampadyate*) - And the vital airs, dwelling in the openings of the body, are nine in number; hence that hymn is composed for the arranging of the vital airs.
+
+<!-- P3302700 -->
+He now tells the number of riks in the several hymns. In the first hymn (tadidasa) which contains these shastra mantras there are nine riks. The vital airs also are nine (here the vital airs mean the nine openings in the body through which the vital air moves). By reciting this hymn, encouragement is given, as it were, to these nine kinds of vital airs.
+
+<!-- P3302701 -->
+षळृचं भवति षड्वा ऋतव ऋतूनामाप्त्यै (*ṣaḷṛcaṃ bhavati ṣaḍvā ṛtava ṛtūnāmāptyai*) - It has six riks; the seasons are indeed six; for the obtaining of the seasons.
+
+<!-- P3302702 -->
+तां सुते (*tāṃ sute*) (Rigveda Samhita 10-54-1) इत्यादि द्वितीयसूक्तगतावृक्संख्यां प्रशंसति (*ityādi dvitīyasūktagatāvṛksaṅkhyāṃ praśaṃsati*) - He praises the number of riks belonging to the second hymn, beginning "tam su te".
+
+<!-- P3302703 -->
+"Tam su te" (Rigveda Samhita 10-54-1) is the second hymn. In this there are six riks. In one year the seasons also are six. By reciting this hymn, the seasons are, as it were, praised.
+
+<!-- P3302704 -->
+पंचर्चं भवति पंचपदा पंक्तिः पंक्तिर्वा अन्नमन्नाद्यस्यावरुद्ध्यै (*pañcarcaṃ bhavati pañcapadā paṅktiḥ paṅktirvā annamannādyasyāvaruddhyai*) - It has five riks; the Pankti has five quarters; the Pankti is indeed food; for the obtaining of food.
+
+<!-- P3302705 -->
+भूयः (*bhūyaḥ*) (Rigveda Samhita, mandala 6, sukta 31, rik 1) इत्यादि तृतीय सूक्तगतावृक्संख्यां प्रशंसति (*ityādi tṛtīya sūktagatāvṛksaṅkhyāṃ praśaṃsati*) - He praises the number of riks belonging to the third hymn, beginning "bhuyah". पंक्तिश्छंदः पंचभिश्छंदः पाद्यैरुपेतमन्नं च पंक्तिच्छंदः साध्यत्वात्क्षेत्रेषु पंक्तिरूपेणोक्त (*paṅktiśchandaḥ pañcabhiśchandaḥ pādyairupetamannaṃ ca paṅkticchandaḥ sādhyatvātkṣetreṣu paṅktirūpeṇokta*) त्वाद्वा पंक्तिरूपम् (*tvādvā paṅktirūpam*) - The Pankti metre is a metre furnished with five quarters; and food is of the Pankti form, because it is to be produced, or because it is said to be in rows in the fields. तस्मादियं पंचसंख्याऽन्नप्राप्त्यै भवति (*tasmādiyaṃ pañcasaṅkhyā 'nnaprāptyai bhavati*) - Therefore this number five is for the obtaining of food.
+
+<!-- P3302706 -->
+He explains the third hymn. In this hymn there are five quarters. The Pankti metre has the power to give food and the like. By reciting this hymn, food and the like is obtained by the man who recites.
+
+<!-- P3302707 -->
+तृचो भवति त्रयो वा इमे त्रिवृतो लोका एषामेव लोकानामभिजित्यै (*tṛco bhavati trayo vā ime trivṛto lokā eṣāmeva lokānāmabhijityai*) - There is a triplet; these three worlds are threefold; for the conquest of these very worlds.
+
+<!-- P3302708 -->
+नृणामु त्वा (*nṛṇāmu tvā*) (Rigveda Samhita, mandala 3, sukta 51, rik 4) इत्यादिको यस्तृचस्तद्गतावृक्संख्यां प्रशंसति (*ityādiko yastṛcastadgatāvṛksaṅkhyāṃ praśaṃsati*) - He praises the number of riks belonging to the triplet beginning "nrinam u tva". त्रयो वा (*trayo vā*) इत्यादि पूर्वमेव (*ityādi pūrvameva*) **NOTE** व्याख्यातम् (*vyākhyātam*) - "These three" and so on was explained before.
+
+<!-- P3302709 -->
+After that, the three riks "nrinam u tva" (Rigveda Samhita 3-51-4) are to be recited. There are three worlds, earth, atmosphere and heaven. By reciting these three riks, the obtaining of these three worlds comes about.
+
+<!-- P3302710 -->
+37 ता अभि संपद्यंते बृहतीं छंदोऽमृतं देवलोकमेष आत्मैवमु हैसैवं विदेतय्यैव संपदाऽमृतमेवाऽऽत्मानमुभि संभवति (*tā abhi sampadyante bṛhatīṃ chando 'mṛtaṃ devalokameṣa ātmaivamu haisaivaṃ videtayyaiva sampadā 'mṛtamevā ' 'tmānamubhi sambhavati*) - These become, in addition, the Brihati metre, the immortal, the world of the gods; this is the self; for one who knows thus, by this very accomplishment, he becomes the immortal self.
+
+<!-- P3302711 -->
+केवलानि सूक्तास्यृचश्च संख्याद्वारा प्रशस्यृतानि प्रकारांतरेण प्रशंसति (*kevalāni sūktāsyṛcaśca saṅkhyādvārā praśasyṛtāni prakārāntareṇa praśaṃsati*) - The hymns alone, and the riks, having been praised by way of number, he praises in another way. ताः सूक्तगताः ऋुचोऽभि सर्वतो बृहतीं छंदः संपद्यंते (*tāḥ sūktagatāḥ ṛuco 'bhi sarvato bṛhatīṃ chandaḥ sampadyante*) - Those riks belonging to the hymns become, on all sides, the Brihati metre. तद्यथा (*tadyathā*) - Thus: त्रिष्टुप्छंदस्कास्व (*triṣṭupchandaskāsva*) **NOTE** कैकः पाद एकादशाक्षरोऽष्टाक्षरेण (*kaikaḥ pāda ekādaśākṣaro 'ṣṭākṣareṇa*) नदं वः (*nadaṃ vaḥ*) (Rigveda Samhita, mandala 8, sukta number lost, rik 2) इत्यादि मंत्रगतेन पादेन संयुज्यते (*ityādi mantragatena pādena saṃyujyate*) - of the Trishtubh-metre riks, each quarter of eleven syllables is joined with the eight syllables, with the quarter belonging to the mantra "nadam vah" and so on; तदेतदष्टादशाक्षरात्मकं पादद्वयमेकमर्धं भवति (*tadetadaṣṭādaśākṣarātmakaṃ pādadvayamekamardhaṃ bhavati*) - this pair of quarters, of eighteen syllables, becomes one half. तादृशे द्वे अर्धे षट् (*tādṛśe dve ardhe ṣaṭ*) त्रिंशदक्षरां बृहतीं प्राप्नुतः (*triṃśadakṣarāṃ bṛhatīṃ prāpnutaḥ*) - Two such halves obtain a Brihati of thirty-six syllables. एवं त्रयोविंशतिसंख्या ऋुचः सर्वा अपि (*evaṃ trayoviṃśatisaṅkhyā ṛucaḥ sarvā api*) नवं वः (*navaṃ vaḥ*) इत्यादिसहिताः षट् (*ityādisahitāḥ ṣaṭ*) चत्वारिंशद् (*catvāriṃśad*) बृहत्यो भवंति (*bṛhatyo bhavanti*) - Thus all twenty-three riks, together with "nadam vah" and the rest, become forty-six Brihatis. तदेवं बृहतीं छंदो विनाशरहितं देवलोकं तत्प्राप्तिहेतुत्वात्तादृशं छंदः संपद्यत इति पूर्वत्रान्वयः (*tadevaṃ bṛhatīṃ chando vināśarahitaṃ devalokaṃ tatprāptihetutvāttādṛśaṃ chandaḥ sampadyata iti pūrvatrānvayaḥ*) - Thus the Brihati metre, the imperishable world of the gods, because it is the cause of attaining that, becomes a metre of that kind: this is the connection with what precedes. एष ईदृशो बृहतीसंघ आत्मा पक्ष्यैकारस्य शस्त्रस्य मध्यदेहः (*eṣa īdṛśo bṛhatīsaṅgha ātmā pakṣyaikārasya śastrasya madhyadehaḥ*) - This such group of Brihatis is the self, the middle body, of the shastra of bird shape. पक्षपुच्छादिभागाश्चोपरिष्टादभिधास्यंते (*pakṣapucchādibhāgāścopariṣṭādabhidhāsyante*) - The parts, the wings, the tail and the rest, will be stated later. एवमु हैवानेनैव प्रकारेण पक्ष्यैकारस्य मध्यदेहः (*evamu haivānenaiva prakāreṇa pakṣyaikārasya madhyadehaḥ*) संपादित इति शेषः (*sampādita iti śeṣaḥ*) - In just this way the middle body of the bird-shaped is "accomplished": this is the word to be supplied. यः पुमानेवं वेत्ति ध्यायति स पुमानेतय्यैव संपदा पक्षिदेहमध्यसंपादनेनामृतमेवाऽऽत्मानं विनाशरहितं स्वरूपमभिसंभवति (*yaḥ pumānevaṃ vetti dhyāyati sa pumānetayyaiva sampadā pakṣidehamadhyasampādanenāmṛtamevā ' 'tmānaṃ vināśarahitaṃ svarūpamabhisambhavati*) - The man who knows and meditates thus becomes, by this very accomplishment, by the accomplishing of the middle of the body of the bird, the immortal self, the imperishable own nature. तद्ध्यानसहिते महाव्रते कर्मणा मनुष्यवच्छीघ्रं विनाशरहितं देवजन्म प्राप्नोतीत्यर्थः (*taddhyānasahite mahāvrate karmaṇā manuṣyavacchīghraṃ vināśarahitaṃ devajanma prāpnotītyarthaḥ*) - By the rite in the Mahavrata accompanied by that meditation, he quickly, like a man, obtains an imperishable birth among the gods: this is the meaning. अभ्यासोऽध्यायसवाप्त्यर्थः (*abhyāso 'dhyāyasavāptyarthaḥ*) - The repetition (of the last words) is for the ending of the chapter.
+
+<!-- P3302712 -->
+If all the mantras in the hymns spoken of above are put together, the Brihati metre comes about, thus: each quarter of the Trishtubh metre has eleven syllables. In each quarter of the mantras in the hymn "nadam vah" there are seven syllables. If these are added, eighteen syllables result; by this a half-rik of the Brihati metre is formed. If two such half-riks are added, a Brihati metre of thirty-six syllables is formed. In this way, if all twenty-three riks are added, forty-six riks of the Brihati metre result. By reciting these mantras of the Brihati metre, the obtaining of the imperishable world of the gods results, and here there is another special point. The shastra mantras are of bird shape. For this bird shape the Brihati metre itself is of the nature of the self. The self means the middle part of the body of the bird shape. The man who in this Mahavrata recites the Brihati metres, which are the body of the bird shape and of the nature of the self, obtains the imperishable birth of a deity.
+
+<!-- P3302713 -->
+English Translation
+
+<!-- P3302714 -->
+Separator line.
+
+<!-- P3302715 -->
+Thus ends, in the commentary on the Aitareya Brahmana-Aranyaka section, called the Vedarthaprakasha of the school of Madhava, composed by the glorious Sayana Acharya, the eighth section of the third chapter of the first Aranyaka.
+
+<!-- P3302716 -->
+Thus the third chapter of the first Aranyaka.
+
+<!-- P3302717 -->
+Here, in the third chapter of the first Aranyaka of the commentary on the Aitareya Brahmana-Aranyaka called the Vedarthaprakasha, composed by Sayanacharya, the eighth section is concluded: ऎंटनॆय खंडवु समूप्तवु (*èṇṭanèya khaṇḍavu samūptavu*).
+
+<!-- P3302718 -->
+Here the third chapter of the first Aranyaka is concluded.
+
+<!-- P3302719 -->
+Separator line.
+
+<!-- P3302720 -->
+Now the first section in the fourth chapter of the first Aranyaka.
+
+<!-- P3302721 -->
+The first section in the fourth chapter of the first Aranyaka.
+
+<!-- P3302722 -->
+अथ सूददोहाः प्राणो वै सूददोहाः प्राणेन पर्वाणि संदधाति (*atha sūdadohāḥ prāṇo vai sūdadohāḥ prāṇena parvāṇi sandadhāti*) - Now the Sudadohas; the Sudadohas are indeed the vital air; by the vital air he joins the joints.
+
+<!-- P3302723 -->
+तृतीयेऽध्यायो निष्केवल्यशस्त्रस्य पक्ष्यकारस्य मध्यदेशभागस्तृचोत्तरसूक्तावयवनिष्पाद्योऽभिहितः (*tṛtīye 'dhyāyo niṣkevalyaśastrasya pakṣyakārasya madhyadeśabhāgastṛcottarasūktāvayavaniṣpādyo 'bhihitaḥ*) - In the third chapter, the middle part of the Nishkevalya shastra, of bird shape, brought about by the parts of the triplet and the following hymn, was stated. अथ चतुर्थे ग्रीवादिभागान्विधत्ते (*atha caturthe grīvādibhāgānvidhatte*) - Now in the fourth he prescribes the neck and the other parts. तत्राऽऽदावात्मभागस्यावसानेः पठनीयावृचं विधत्ते (*tatrā ' 'dāvātmabhāgasyāvasāneḥ paṭhanīyāvṛcaṃ vidhatte*) - There, first, he prescribes the rik to be recited at the end of the body part. अथ शस्त्रस्य मध्यभागकथनानंतरं सूददोहाः पठनीया (*atha śastrasya madhyabhāgakathanānantaraṃ sūdadohāḥ paṭhanīyā*) - Now, after the telling of the middle part of the shastra, the Sudadohas are to be recited. सूदं स्वादं सरसं दोग्धीति सूददोहाः कामधेनुरित्यर्थः (*sūdaṃ svādaṃ sarasaṃ dogdhīti sūdadohāḥ kāmadhenurityarthaḥ*) - "That which milks what is sweet and juicy" is the Sudadoha: the meaning is, the wish-fulfilling cow. तद्वाचकोऽयं शब्दो यस्यावृचि (*tadvācako 'yaṃ śabdo yasyāvṛci*) - The word that denotes it, in whatever rik it is, ता अस्य सूददोहसः (*tā asya sūdadohasaḥ*) (Rigveda Samhita 8-69-3) इत्येवं रूपा या वर्तते साऽप्यृक्सूददोहास्तां सूददोहसवृचं पठेत् (*ityevaṃ rūpā yā vartate sā 'pyṛksūdadohāstāṃ sūdadohasavṛcaṃ paṭhet*) - that which is of the form "ta asya sudadohasah", that rik also is Sudadoha; he should recite that Sudadoha rik. सेयवृक्सूददोहः शब्देनाभिधीयते (*seyavṛksūdadohaḥ śabdenābhidhīyate*) - This rik is denoted by the word Sudadoha. सेयं प्राणस्वरूपेणै (*seyaṃ prāṇasvarūpeṇai*) व (*va*) - This is itself of the form of the vital air. यथा प्राणवायुः सूत्रात्मा सन्सर्वेषां शरीरावयवानां संघाता भवति (*yathā prāṇavāyuḥ sūtrātmā sansarveṣāṃ śarīrāvayavānāṃ saṅghātā bhavati*) - As the vital air, being the thread-self, becomes the binder of all the parts of the body, एवमियवृक्सर्वेषां शस्त्रभागानां (*evamiyavṛksarveṣāṃ śastrabhāgānāṃ*) मध्ये देहग्रीवादीनां संयंत्री (*madhye dehagrīvādīnāṃ saṃyantrī*) - so this rik, in the midst of all the parts of the shastra, is the controller of the body, neck and the rest; तस्मात्त्रत्यवयवं पठनीया स्यात् (*tasmāttratyavayavaṃ paṭhanīyā syāt*) - therefore it is to be recited at each part. अस्य मध्यभागस्यांते तत्पारोऽभिहितः (*asya madhyabhāgasyānte tatpāro 'bhihitaḥ*) - At the end of this middle part, that completion is stated.
+
+<!-- P3302724 -->
+In the third chapter it was said that the middle part of the Nishkevalya shastra, which is of bird shape, is formed from the parts of the triplet and the following hymn. Now in the fourth chapter he explains its neck and other parts (the neck and so on). There, first, he shows the rik to be spoken at the end of the body part. After the middle part of the shastra has been told, the Sudadoha is to be spoken. "That which milks what is sweet (milk)" **NOTE** is Sudadoha, the wish-fulfilling cow: this is the meaning. The rik in which the word Sudadoha denoting this meaning occurs, that is, the rik ता अस्य सूदोहस (*tā asya sūdohasa*), also becomes Sudadoha. That rik is to be recited. This rik is spoken of by the word सूददोहस् (*sūdadohas*). It is itself of the nature of the vital air. Just as the vital air, being of the nature of the thread (the controller of the body), upholds all the parts of the body, so, since this rik, in the middle of all the parts of the shastra, controls the body, the neck and so on, it is to be recited at each part. At the end of its middle part this mantra is to be recited.
+
+<!-- P3302725 -->
+अथातो ग्रीवास्ता आचक्षते यथा छंदसमुष्णिह (*athāto grīvāstā ācakṣate yathā chandasamuṣṇiha*) - Now, therefore, the neck: they call these, according to the metre, the Ushnih.
+
+<!-- P3302726 -->
+मध्यदेहभागं समाप्य ग्रीवाभागं विधत्ते (*madhyadehabhāgaṃ samāpya grīvābhāgaṃ vidhatte*) - Having completed the middle body part, he prescribes the neck part. अथ मध्यदेहकथनानंतरं यस्मात् षड्वीरास्यभागः (*atha madhyadehakathanānantaraṃ yasmāt ṣaḍvīrāsyabhāgaḥ*) **NOTE** पक्ष्यकारस्यापेक्षितोऽतः कारणाद्ग्रीवारूपा ऋचः शंसेत् (*pakṣyakārasyāpekṣito 'taḥ kāraṇādgrīvārūpā ṛcaḥ śaṃset*) - Now, after the telling of the middle body, since the part ... is required for the bird shape, for that reason he should recite the riks in the form of the neck. ता ऋचः शाखांतराभिज्ञा आचक्षते (*tā ṛcaḥ śākhāntarābhijñā ācakṣate*) - Those riks the knowers of other branches call so. अत एव पंचमो शौनके नोदाहृताः (*ata eva pañcamo śaunake nodāhṛtāḥ*) - For this very reason they are cited by Shaunaka in the fifth: ग्रीवा यस्येदमूरजः (*grīvā yasyedamūrajaḥ*) (Aitareya Aranyaka 5-2-1) इत्यादिना (*ityādinā*) - "The neck of whom this ..." and so on. ताश्च तिस्र ऋचो यथाछदंसमध्यापकप्रसिद्धवेदपाठमनतिक्रम्यर्गक्षरगणनया तिस्रः उष्णिहः संपद्यंते (*tāśca tisra ṛco yathāchadaṃsamadhyāpakaprasiddhavedapāṭhamanatikramyargakṣaragaṇanayā tisraḥ uṣṇihaḥ sampadyante*) - And those three riks, without departing from the Vedic text well known to teachers, by counting the syllables become three Ushnihs. तच्च च्छंदः पूरणायाक्षरांतरप्रक्षेपं पुरुष इत्यादिवदपेक्षंते (*tacca cchandaḥ pūraṇāyākṣarāntaraprakṣepaṃ puruṣa ityādivadapekṣante*) - And for the completion of that metre they require the putting in of other syllables, as in "purusha" and the like.
+
+<!-- P3302727 -->
+Having finished the middle body part, he explains the part of the neck (griva). After the middle body has been told, since the neck part is required for the bird shape, the rik in the form of the neck is to be spoken. People who know other branches speak of these riks thus. For this very reason Shaunaka, in the fifth chapter, cites ग्रीवा यस्येदमूरजः (*grīvā yasyedamūrajaḥ*). According to the manner of study, following the Vedic text and without exceeding the metre, by the counting of the syllables these three riks are of the form of three Ushnih metres. If there is a shortfall there, other syllables are to be added to complete the metre, as people are taken in.
+
+<!-- P3302728 -->
+अथ सूददोहाः प्राणो वै सूददोहाः प्राणेन पर्वाणि संदधाति (*atha sūdadohāḥ prāṇo vai sūdadohāḥ prāṇena parvāṇi sandadhāti*) - Now the Sudadohas; the Sudadohas are indeed the vital air; by the vital air he joins the joints.
+
+<!-- P3302729 -->
+ग्रीवाभागानंतरमपि पूर्ववत्सूददोहसं विधत्ते (*grīvābhāgānantaramapi pūrvavatsūdadohasaṃ vidhatte*) - After the neck part also he prescribes the Sudadoha as before.
+
+<!-- P3302730 -->
+After explaining the neck part, he again prescribes the Sudadoha, as before.
+
+<!-- P3302731 -->
+अथातः शिरस्तद्गायत्रीषु भवत्यग्रं वै छंदसां गायत्र्यग्रमंगानां शिरस्तदर्कवतीषु भवत्यग्निर्वा अर्कस्ता नव भवंति नवकपालं वै शिरो दशमीं शंसति त्वक्केशा इत्येव सा भवत्यथो स्तोमातिशंसनाया एव तौ त्रिवृच्च स्तोमौ भवतो गायत्रं च छंद एतयोर्वै स्तोमच्छंदसोः प्रजातिमनु सर्वमिदं प्रजायते यदिदं किंच प्रजात्यै (*athātaḥ śirastadgāyatrīṣu bhavatyagraṃ vai chandasāṃ gāyatryagramaṅgānāṃ śirastadarkavatīṣu bhavatyagnirvā arkastā nava bhavanti navakapālaṃ vai śiro daśamīṃ śaṃsati tvakkeśā ityeva sā bhavatyatho stomātiśaṃsanāyā eva tau trivṛcca stomau bhavato gāyatraṃ ca chanda etayorvai stomacchandasoḥ prajātimanu sarvamidaṃ prajāyate yadidaṃ kiñca prajātyai*) - Now, therefore, the head: it is in the Gayatris; the Gayatri is the first of metres, the head the first of limbs; it is in the riks with "arka"; Agni is indeed the "arka"; these are nine; the head has nine skull-bones; he recites a tenth, "skin and hair"; so it is; and this is for the extension of the stoma; and these two, the threefold stoma and the Gayatri metre, are such that after the procreation of these two, the stoma and the metre, all this that is here is born, for procreation.
+
+**Progress note:** Done through PDF page 593
