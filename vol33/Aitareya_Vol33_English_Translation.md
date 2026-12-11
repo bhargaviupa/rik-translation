@@ -12777,4 +12777,122 @@ If the fruit of the worship mentioned before depends on resolve, a doubt may ari
 <!-- P3304062 -->
 In another manner they explain the worship of the Samhita in the form of speech alone. Panchalachanda is the radiant Brahmin born in the country called Panchala; or that is his name. That sage speaks of the meditation on the Samhita in the form of speech.
 
-**Progress note:** Done through PDF page 890
+<!-- done W0149 (PDF pp. 890-899) -->
+<!-- P3304063 -->
+56 **NOTE** वा चा वै वेदाः संधीयुंते वाचा छंदांसि वाचा मित्राणि संदधति वाचा सर्वाणि भूतान्यथो वागेवेदं सर्वमिति (*vā cā vai vedāḥ sandhīyunte vācā chandāṃsi vācā mitrāṇi sandadhati vācā sarvāṇi bhūtānyatho vāgevedaṃ sarvamiti*) By speech the Vedas are joined, by speech the metres, by speech friends are united, by speech all beings; and indeed speech is all this. तदेतत्संहिताया वाग्रूपत्वं स एव महर्षिरुपपादयति (*tadetatsaṃhitāyā vāgrūpatvaṃ sa eva maharṣirupapādayati*) That same great sage establishes this, that the Samhita is in the form of speech. वेदाः सर्वेऽपि वाच्यैव संधीयुंते पठ्यंते (*vedāḥ sarve 'pi vācyaiva sandhīyunte paṭhyante*) All the Vedas are joined, that is, recited, by speech alone. छंदांसि गायत्र्यादीन्यपि वाचा प्रयुज्यंते (*chandāṃsi gāyatryādīnyapi vācā prayujyante*) The metres, the Gayatri and the rest, are also employed by speech. मित्राणि स्निग्धाः पुरुषा वाचा प्रियोक्त्या संदधति संयुक्ता भवंति (*mitrāṇi snigdhāḥ puruṣā vācā priyoktyā sandadhati saṃyuktā bhavanti*) Friends, affectionate persons, are united by speech, by kind words. न केवलं मित्राणि किंतु सर्वेऽपि प्राणिनः प्रियोक्त्या स्निग्धा भवंति (*na kevalaṃ mitrāṇi kintu sarve 'pi prāṇinaḥ priyoktyā snigdhā bhavanti*) Not friends alone, but all living beings become affectionate through kind words. आपि च वागेवेदं सर्वमैहिकमामुष्मिकं च फलजातं संपादयति (*āpi ca vāgevedaṃ sarvamaihikamāmuṣmikaṃ ca phalajātaṃ sampādayati*) And speech alone brings about all this, the whole class of fruits of this world and of the other world. राजसेवादौ प्रियभाषणेन धनलाभात् (*rājasevādau priyabhāṣaṇena dhanalābhāt*) For in the service of a king and the like wealth is gained by kind speech, मंत्रजपादिना स्वर्गादिसिद्धेश्च (*mantrajapādinā svargādisiddheśca*) and heaven and the like are attained by the muttering of mantras and so on. The sage Panchalachanda himself establishes that the Samhita is in the form of speech. All the Vedas are recited only in the form of speech. The metres, Gayatri and the rest, are also pervaded by speech. Friendly people come together by pleasant words. Not only friends, but even animals are pleased by kind words. Speech alone brings about the fruits of this world and the next. By pleasant speech men gain wealth in the service of kings and so on. By speech such as the muttering of mantras, heaven and the like are attained. तद्यत्रैतदधीते वा भाषते वा वाचि तदा प्राणो भवति वाक्तदा प्राणं रेळ्ल्यथ (*tadyatraitadadhīte vā bhāṣate vā vāci tadā prāṇo bhavati vāktadā prāṇaṃ reḷlyatha*) **NOTE** Now when one recites this or speaks, then breath is in speech; then speech swallows breath. यत्र तूष्णीं वा भवति स्वपिति वा प्राणे तदा वाग्भवति प्राणस्तदा वाचं रेळ्ल (*yatra tūṣṇīṃ vā bhavati svapiti vā prāṇe tadā vāgbhavati prāṇastadā vācaṃ reḷla*) But when one is silent or asleep, then speech is in breath; then breath swallows speech. तानन्योन्यं रीळ्लो वाग्वै सूता प्राणः पुत्रः (*tānanyonyaṃ rīḷlo vāgvai sūtā prāṇaḥ putraḥ*) These two swallow each other; speech indeed is the mother, breath the son. ननु वाचः प्राणप्रेरितश्वात्प्राणध्यानमेव प्रशस्तमित्याशंक्य वस्तुतत्त्वविचारेण तथात्वेऽपि संहितायूं वाचः प्रत्यासत्तिमन्वयव्यतिरेकाभ्यां दर्शयति (*nanu vācaḥ prāṇapreritaśvātprāṇadhyānameva praśastamityāśaṅkya vastutattvavicāreṇa tathātve 'pi saṃhitāyūṃ vācaḥ pratyāsattimanvayavyatirekābhyāṃ darśayati*) Fearing the objection that, because speech is impelled by breath, meditation on breath alone is excellent, he shows, by considering the true nature of the matter, that even so the nearness of speech to the Samhita is shown by agreement and difference. तस्त्रस्यां वाक्संहितायूमियुमुपपत्तिरुच्यत इति शेषः (*tastrasyāṃ vāksaṃhitāyūmiyumupapattirucyata iti śeṣaḥ*) **NOTE** The remainder to be supplied: in that Samhita of speech this reasoning is stated. यत्र यदा पुमानेतद्वेद वाक्यमथीते लौकिपें वा भाषां कथयति (*yatra yadā pumānetadveda vākyamathīte laukipeṃ vā bhāṣāṃ kathayati*) When a man recites this Vedic sentence or speaks the language of the world, तदानीं प्राणो वाच्यंतभूर्तॊ भवति (*tadānīṃ prāṇo vācyantabhūrtò bhavati*) then breath is contained within speech. वाच एव व्यापार उच्छारणलक्षणो दृश्यते (*vāca eva vyāpāra ucchāraṇalakṣaṇo dṛśyate*) Only the activity of speech, characterised by utterance, is seen, न तूच्छ्वसनिःश्वासरूपः प्राण व्यापारः (*na tūcchvasaniḥśvāsarūpaḥ prāṇa vyāpāraḥ*) not the activity of breath in the form of inhaling and exhaling. अतस्तदानीमियुं वाक्प्राणं रेळ्ल रेढि ग्रसति (*atastadānīmiyuṃ vākprāṇaṃ reḷla reḍhi grasati*) Therefore at that time this speech swallows breath. एतावता संहितापाठकाले वाग्व्यापाररूपोन्वयोभिहितः (*etāvatā saṃhitāpāṭhakāle vāgvyāpārarūponvayobhihitaḥ*) Thus at the time of reciting the Samhita the agreement in the form of the activity of speech is stated. अथशब्देन वैलक्षण्यवाचिना व्यतिरेक उपक्रम्यते (*athaśabdena vailakṣaṇyavācinā vyatireka upakramyate*) By the word "now" (atha), which denotes contrast, the difference is begun. यत्र यदा तूष्णीं सा भवति वाग्व्यापारं परित्यज्य मौनी सन्नवतिष्ठते चक्षुरादिव्यापारमपि परित्यज्य स्वापं वा प्राप्नोति (*yatra yadā tūṣṇīṃ sā bhavati vāgvyāpāraṃ parityajya maunī sannavatiṣṭhate cakṣurādivyāpāramapi parityajya svāpaṃ vā prāpnoti*) When he is silent, abandoning the activity of speech and remaining mute, or, abandoning also the activity of the eye and the rest, falls asleep, तदानीमियुं वाक्प्राणेंतर्भवति (*tadānīmiyuṃ vākprāṇentarbhavati*) then this speech is contained within breath. वाग्व्यापारो न दृश्यते प्राणव्यापारस्तु दृश्यते (*vāgvyāpāro na dṛśyate prāṇavyāpārastu dṛśyate*) The activity of speech is not seen, but the activity of breath is seen. तस्मात्तदानीं प्राणो वाचं रेळ्हि ग्रसति (*tasmāttadānīṃ prāṇo vācaṃ reḷhi grasati*) Therefore at that time breath swallows speech. न च तूष्णींभावे स्वापे वा संहितापाठोऽनुगच्छति (*na ca tūṣṇīmbhāve svāpe vā saṃhitāpāṭho 'nugacchati*) And in silence or in sleep the recitation of the Samhita does not occur. तथा सति यत्र वाग्व्यापारो नास्ति तत्र संहिता नास्तीत्येवं व्यतिरेकः प्रदर्शितो भवति (*tathā sati yatra vāgvyāpāro nāsti tatra saṃhitā nāstītyevaṃ vyatirekaḥ pradarśito bhavati*) That being so, the difference is shown: where there is no activity of speech, there is no Samhita. तावेतौ वाक्प्राणवन्योन्यं रीळ्ह (*tāvetau vākprāṇavanyonyaṃ rīḷha*) These two, speech and breath, swallow each other. कालभेदेन ग्रसको यद्यपि तथाऽपि वागेव माता प्राणः पुत्रः (*kālabhedena grasako yadyapi tathā 'pi vāgeva mātā prāṇaḥ putraḥ*) Although each is the swallower at a different time, still speech alone is the mother, breath the son. तस्माद्वाग्ध्यानं प्रशस्तमित्यर्थः (*tasmādvāgdhyānaṃ praśastamityarthaḥ*) Therefore meditation on speech is excellent: such is the meaning.
+
+<!-- P3304064 -->
+Although, because speech is impelled by breath, breath in reality has greater excellence than speech, they explain that, by agreement and difference, the connection with speech is greater for the Samhita. In the Samhita of speech this reasoning may be stated. When a man recites a Vedic sentence or speaks an ordinary worldly word, breath is then merged in speech. Only the activity of speech in the form of utterance is seen; the activity of breath in the form of inhalation and exhalation is not seen. Therefore at that time speech has swallowed breath. By this the agreement in the form of the activity of speech at the time of reciting the Samhita has been shown. By the word "now" they begin to show the difference. When he gives up the activity of speech and is silent, and when, without the activity of the eye and the rest, he is asleep, then speech is merged in breath. Then only the activity of breath is seen and not the activity of speech. From this it is understood that breath has swallowed speech. When one is silent or asleep there is no recitation of the Samhita. Thus, if there is no activity of speech, there is no recitation of the Samhita: the difference is established. Although speech and breath swallow each other at different times, speech alone is the mother. Breath is the son. Therefore meditation on speech is excellent: this is the meaning.
+
+<!-- P3304065 -->
+तदप्येतदृषिणोक्तम् (*tadapyetadṛṣiṇoktam*) This also has been spoken of by a seer.
+
+<!-- P3304066 -->
+वाचो मातृत्वे प्राणस्य पुत्रत्वे च संपादकं मंत्रमुदाहरति (*vāco mātṛtve prāṇasya putratve ca sampādakaṃ mantramudāharati*) He cites a mantra that establishes speech as mother and breath as son.
+
+<!-- P3304067 -->
+एकः सुपर्णः स समुद्रमाविवेश स इदं विश्वं भुवनं विचष्टे (*ekaḥ suparṇaḥ sa samudramāviveśa sa idaṃ viśvaṃ bhuvanaṃ vicaṣṭe*) One bird entered the ocean; he looks upon all this world. तं पाकेन मनसाऽपश्यमंतितस्तं माता रेळ्हि स उ रेळ्हि मातरमिति (*taṃ pākena manasā 'paśyamantitastaṃ mātā reḷhi sa u reḷhi mātaramiti*) With a ripened mind I saw him near; the mother licks him, and he licks the mother.
+
+<!-- P3304068 -->
+तमेतं मंत्रं पशति (*tametaṃ mantraṃ paśati*) **NOTE** He recites this mantra. योऽयमेकः (*yo 'yamekaḥ*) This one, that one breath-wind, सुपर्णः पक्षवन्निराधारसंचारी स प्राणवायुर्बाह्यवायुरूपेण समुद्रं समुद्रवद्विस्तृतमंतरिक्षमाविवेश प्रविष्टवान् (*suparṇaḥ pakṣavannirādhārasañcārī sa prāṇavāyurbāhyavāyurūpeṇa samudraṃ samudravadvistṛtamantarikṣamāviveśa praviṣṭavān*) the bird (suparna), moving like a winged creature without support, that breath-wind in the form of the outer wind entered the sea, the atmosphere, vast like the sea. स प्राणदेव इदं विश्वं भुवनं सर्वमपि लोकं विचष्टे विशेषेण ख्यापयति (*sa prāṇadeva idaṃ viśvaṃ bhuvanaṃ sarvamapi lokaṃ vicaṣṭe viśeṣeṇa khyāpayati*) That god of breath makes all this world, the whole world, specially known. सति हि प्राणे जीवंतः पुरुषा लोकं विख्यातं कुर्वंति (*sati hi prāṇe jīvantaḥ puruṣā lokaṃ vikhyātaṃ kurvanti*) For when breath is present, living persons make the world known, न तु प्राणरहितामृताः (*na tu prāṇarahitāmṛtāḥ*) but not the dead who are without breath. तं तादृशं प्राणदेवमहमुपासकः पाकेन मनसा परिपक्वेन (*taṃ tādṛśaṃ prāṇadevamahamupāsakaḥ pākena manasā paripakvena*) I, the worshipper, saw that god of breath of such a kind with a ripened, matured mind, ज्ञानेनांतितोऽंतिके स्वहृदयेऽपश्यं दृष्टवानस्मि (*jñānenāntito 'ntike svahṛdaye 'paśyaṃ dṛṣṭavānasmi*) with knowledge, near, in my own heart; I have seen. केन प्रकारेण तद्दर्शनमिति तदुच्यते (*kena prakāreṇa taddarśanamiti taducyate*) In what manner is that seeing? That is stated: तं प्राणं माता रेळ्हि (*taṃ prāṇaṃ mātā reḷhi*) the mother licks that breath. **NOTE** अध्ययनकाले लौकिकभाषा काले च वाक्प्राणं त्रसति (*adhyayanakāle laukikabhāṣā kāle ca vākprāṇaṃ trasati*) **NOTE** At the time of study and at the time of worldly speech, speech swallows breath. स उ सोऽपि प्राणो मातरं रेळ्हि तूष्णींभावकाले स्वापकाले च वाचं ग्रसति (*sa u so 'pi prāṇo mātaraṃ reḷhi tūṣṇīmbhāvakāle svāpakāle ca vācaṃ grasati*) And that breath also licks the mother; at the time of silence and at the time of sleep it swallows speech. इतिशब्दो मंत्रसमाप्त्यर्थः (*itiśabdo mantrasamāptyarthaḥ*) The word "iti" is for the end of the mantra.
+
+<!-- P3304069 -->
+They cite the mantra which tells that speech is the mother and breath the son. It is एकः सुपर्णः स समुद्रमाविवेश (*ekaḥ suparṇaḥ sa samudramāviveśa*) (Rigveda Samhita 10-114-4). Eka: that one breath-wind; suparna: like a bird it moves without any support. Sa: that breath-wind itself, in the form of the outer wind, samudram: the atmosphere extended like the sea, avivesha: has entered. Sa: that god of breath, idam vishvam bhuvanam: all this world, vichashte: makes famous. When there is breath, people by worldly dealings make the world famous. If one dies, who will say that there is a world? Tam: that god of breath, I the worshipper, pakena: with ripened, manasa: with knowledge, antitah: near, that is, in the heart, apashyam: have realised directly. They show the manner of realisation. Tam: that breath, mata: the mother, that is speech, rehi: swallows. At the time of study and at the time of worldly conversation breath is merged in speech. Sa u: that breath also, matararn rehi: at the time of silence and at the time of sleep swallows speech. The word iti shows the end of the mantra.
+
+<!-- P3304070 -->
+स यु एवमेतां संहितां वेद संधीयते प्रजया पशुभिर्यशसा ब्रह्मवर्चसेन स्वर्गेण लोकेन सर्वमायुरेति (*sa yu evametāṃ saṃhitāṃ veda sandhīyate prajayā paśubhiryaśasā brahmavarcasena svargeṇa lokena sarvamāyureti*) He who knows this Samhita thus is joined with offspring, cattle, fame, the radiance of sacred knowledge and the heavenly world, and attains the whole span of life.
+
+<!-- P3304071 -->
+उपास्तिफलं दर्शयति (*upāstiphalaṃ darśayati*) He shows the fruit of the worship.
+
+<!-- P3304072 -->
+They explain the fruit of the worship. It has been stated before.
+
+<!-- P3304073 -->
+अथातः प्रजापतिसंहिता (*athātaḥ prajāpatisaṃhitā*) Now therefore the Samhita of Prajapati.
+
+<!-- P3304074 -->
+उपासनांतरं प्रतिजानीते (*upāsanāntaraṃ pratijānīte*) He announces another worship. अथ पंचालचंदकौंठरव्यादिमहर्षिप्रणीतसंहिताध्यानकथनानंतरं यतः प्रजापतिप्रणीता संहिता कृत्स्नकुटुंबविषयत्वाप्रशस्ता (*atha pañcālacandakauṇṭharavyādimaharṣipraṇītasaṃhitādhyānakathanānantaraṃ yataḥ prajāpatipraṇītā saṃhitā kṛtsnakuṭumbaviṣayatvāpraśastā*) **NOTE** Now, after the statement of the meditation on the Samhita taught by the great sages Panchalachanda, Kauntaravya and others, since the Samhita taught by Prajapati is excellent because it concerns the whole family, अतः कारणात्साऽभिधीयते (*ataḥ kāraṇātsā 'bhidhīyate*) for that reason it is now stated.
+
+<!-- P3304075 -->
+They begin to state a worship in another manner. After stating the study of the Samhita taught by the great sages Panchalachanda, Kauntaravya and others, they begin the Samhita stated by Prajapati, which is most excellent because it concerns the whole family.
+
+<!-- P3304076 -->
+जाया पूर्वरूपं पतिरुत्तररूपं पुत्रः संधिः प्रजननं संधानं स्यैषाऽदितिः संहिता (*jāyā pūrvarūpaṃ patiruttararūpaṃ putraḥ sandhiḥ prajananaṃ sandhānaṃ syaiṣā 'ditiḥ saṃhitā*) The wife is the former form, the husband the latter form, the son is the junction (sandhi), procreation is the joining; this is Aditi, the Samhita.
+
+<!-- P3304077 -->
+तामेतां संहितां दर्शयति (*tāmetāṃ saṃhitāṃ darśayati*) He shows this Samhita. संभोगकालेऽधोवर्तित्वाज्ञायायाः पूर्ववर्णरूपत्वम् (*sambhogakāle 'dhovartitvājñāyāyāḥ pūrvavarṇarūpatvam*) **NOTE** Because the wife is below at the time of union, she is in the form of the former letter. उत्तरदेशवर्तित्वात्पत्युरुत्तरवर्णरूपत्वम् (*uttaradeśavartitvātpatyuruttaravarṇarūpatvam*) Because the husband is in the upper place, he is in the form of the latter letter. उभयुमेलनजत्वात्पुत्रः संधिः (*ubhayumelanajatvātputraḥ sandhiḥ*) Because he is born of the meeting of both, the son is the junction. प्रजननं पुत्रोत्पादनं संधानं संहिताया निमित्त्वम् (*prajananaṃ putrotpādanaṃ sandhānaṃ saṃhitāyā nimittvam*) Procreation, the begetting of a son, is the joining, the cause of the Samhita. इकोयणचि (*ikoyaṇaci*) (Panini sutra, adhyaya 6, pada 1, sutra 22) इत्यादावच्परत्वं यथा संधिकार्यनिमिक्तं तद्वत् (*ityādāvacparatvaṃ yathā sandhikāryanimiktaṃ tadvat*) As in this and similar rules the following vowel is the cause of the operation of junction, so here. येयं ध्यातव्या संहितोक्ता स्यैषाऽदितिरखंडनीया (*yeyaṃ dhyātavyā saṃhitoktā syaiṣā 'ditirakhaṇḍanīyā*) This Samhita which is to be meditated upon and has been described is Aditi, the unbroken, जायापतिपुत्रतदुपयुक्तव्यापारैः कृत्स्नस्य संसारधर्मस्य पूरितत्वात् (*jāyāpatiputratadupayuktavyāpāraiḥ kṛtsnasya saṃsāradharmasya pūritatvāt*) because the whole law of worldly life is fulfilled by wife, husband, son and their appropriate activities.
+
+<!-- P3304078 -->
+They explain the Samhita of Prajapati. At the time of union, because she is below, the former letter takes the form of the wife; because he is above, the husband is in the form of the latter letter. Because the son is born of the contact of the two, he is the junction. The begetting of a son is itself the cause of the Samhita. As in the rule इकोयणचॆ (*ikoyaṇacè*) which teaches the yan junction it is said that what follows as a vowel is the cause, so the cause is to be understood here. Thus the Samhita fit for meditation is unbroken. That is, in the world the whole law of worldly life is fulfilled only by husband, wife, son and their activities: this is the purport.
+
+<!-- P3304079 -->
+अदितिर्हेदं सर्वं यदिदं किंच पिता च माता च पुत्रश्च प्रजननंच (*aditirhedaṃ sarvaṃ yadidaṃ kiñca pitā ca mātā ca putraśca prajananañca*) Aditi indeed is all this, whatever there is: father and mother and son and procreation.
+
+<!-- P3304080 -->
+तमेतमर्थं विस्पष्टं दर्शयति (*tametamarthaṃ vispaṣṭaṃ darśayati*) He shows this very meaning clearly. पित्रादिकमपेक्षितं लोके यत्किंचिदस्ति तदिदं सर्वमदितिर्ह्यखीडमन्यूनमित्यर्थः (*pitrādikamapekṣitaṃ loke yatkiñcidasti tadidaṃ sarvamaditirhyakhīḍamanyūnamityarthaḥ*) **NOTE** Whatever there is in the world, the father and the rest that are required, all this is Aditi, the unbroken, the undiminished: such is the meaning.
+
+<!-- P3304081 -->
+They explain the very meaning stated before. In the world the worldly life of fathers, sons and the rest is always mutually bound. There is no break in the activity of worldly life.
+
+<!-- P3304082 -->
+तदप्येतदृषिणोक्तम् (*tadapyetadṛṣiṇoktam*) This also has been spoken of by a seer.
+
+<!-- P3304083 -->
+यथेयं संहिता पित्रादिभिरपेक्षितैः पूर्णत्वाददितिनामयुक्ता देवमाता सर्वदेवपूर्णत्वेन साम्येन (*yatheyaṃ saṃhitā pitrādibhirapekṣitaiḥ pūrṇatvādaditināmayuktā devamātā sarvadevapūrṇatvena sāmyena*) Just as this Samhita, being full with the required father and the rest, bears the name Aditi, and the mother of the gods is likewise full of all the gods, अदितिदेवताप्रतिपादकं मंत्रं प्रकृतसंहिताप्रशंसार्थमुदाहरति (*aditidevatāpratipādakaṃ mantraṃ prakṛtasaṃhitāpraśaṃsārthamudāharati*) he cites a mantra which treats of the deity Aditi, for the praise of the Samhita in question. स च मंत्रः संहितायामेवमाम्नातः (*sa ca mantraḥ saṃhitāyāmevamāmnātaḥ*) And that mantra is handed down in the Samhita thus.
+
+<!-- P3304084 -->
+"अदितिर्दौरदितिरंतरिक्षमदितिर्माता स पिता स पुत्रः (*aditirdauraditirantarikṣamaditirmātā sa pitā sa putraḥ*) Aditi is the sky, Aditi the atmosphere, Aditi is the mother, she is the father, she is the son. विश्वे देवा अदितिः पंच जना अदितिर्जातमदितिर्जनित्वम् (*viśve devā aditiḥ pañca janā aditirjātamaditirjanitvam*) Aditi is all the gods, Aditi the five peoples, Aditi is what has been born, Aditi is what shall be born."
+
+<!-- P3304085 -->
+(Rigveda Samhita, mandala 1, sukta 89, rik 10)
+
+<!-- P3304086 -->
+द्युलोकाद्यभिमानिदेवतानां सर्वासामुदितिकार्यत्वे सति कारणव्यतिरेकेण कार्याभावाददितेः सर्वात्मकत्वं युक्तव् (*dyulokādyabhimānidevatānāṃ sarvāsāmuditikāryatve sati kāraṇavyatirekeṇa kāryābhāvādaditeḥ sarvātmakatvaṃ yuktav*) **NOTE** Since all the deities presiding over the heavenly world and the rest are the effects of Aditi, and there is no effect without a cause, it is fitting that Aditi is the self of all. गंधर्वाः पितरो देवा असुरा रक्षां (*gandharvāḥ pitaro devā asurā rakṣāṃ*) Gandharvas, ancestors, gods, asuras, rakshasas: सीत्येते पंच जनाः (*sītyete pañca janāḥ*) these are the five peoples. यद्वा निषादपंचमा ब्राह्मणादिवर्णाः पंच जनाः (*yadvā niṣādapañcamā brāhmaṇādivarṇāḥ pañca janāḥ*) Or the five peoples are the Brahmin and the other classes, with the Nishada as the fifth. किंचयज्ञातं पूर्वमुत्पन्नं यज्जनित्वमितः परं जनयितव्यं तत्सर्वमदितिरेव (*kiñcayajñātaṃ pūrvamutpannaṃ yajjanitvamitaḥ paraṃ janayitavyaṃ tatsarvamaditireva*) **NOTE** Moreover, what was produced before and what is to be produced hereafter, all that is Aditi alone. तादृगदितिदेवतानामुसाम्यादियं संहितापि प्रशस्तेत्यर्थः (*tādṛgaditidevatānāmusāmyādiyaṃ saṃhitāpi praśastetyarthaḥ*) Because of the likeness to such a deity Aditi, this Samhita also is excellent: such is the meaning.
+
+<!-- P3304087 -->
+Because the meditation on the Samhita described before is complete with father and the rest and is Aditi (unbroken), and because the mother of the gods named Aditi is also full of all the gods and so similar, they show, for the praise of the worship, the mantra that treats of the deity Aditi. That mantra is अदितिर्द्यौरदितिः (*aditirdyauraditiḥ*) (Rigveda Samhita 1-89-10). Because all the deities presiding over the heavenly world and the rest are effects of Aditi, and there is no effect without cause, it is fitting that Aditi is the self of all. Gandharvas, the deities of the ancestors, the gods, the asuras and the rakshasas: thus the five peoples. Or the five peoples are to be understood as the Brahmin, Kshatriya, Vaishya, Shudra and Nishada (the hunter). What was produced before and what is to be born later is all in the form of Aditi. Because of this likeness to the deity Aditi, this worship of the Samhita is most excellent: such is the meaning.
+
+<!-- P3304088 -->
+अदितिर्माता स पिता स पुत्र इति (*aditirmātā sa pitā sa putra iti*) Aditi is the mother, she is the father, she is the son.
+
+<!-- P3304089 -->
+एतस्य मंत्रस्य प्रतीकत्वेन द्वितीयं पादं पठति (*etasya mantrasya pratīkatvena dvitīyaṃ pādaṃ paṭhati*) As the opening words of this mantra he recites its second quarter.
+
+<!-- P3304090 -->
+They show its second quarter as the opening words of the mantra mentioned before.
+
+<!-- P3304091 -->
+स य एवमेतां संहितां वेद संधीयते प्रजया पशुभिर्यशसा ब्रह्मवर्चसेन स्वर्गेण लोकेन सर्वमायुरेति (*sa ya evametāṃ saṃhitāṃ veda sandhīyate prajayā paśubhiryaśasā brahmavarcasena svargeṇa lokena sarvamāyureti*) He who knows this Samhita thus is joined with offspring, cattle, fame, the radiance of sacred knowledge and the heavenly world, and attains the whole span of life.
+
+<!-- P3304092 -->
+उपासनस्य फलं दर्शयति (*upāsanasya phalaṃ darśayati*) He shows the fruit of the worship.
+
+<!-- P3304093 -->
+They explain the fruit of the worship of the Prajapati Samhita. It has been explained before.
+
+<!-- P3304094 -->
+English Translation
+
+<!-- P3304095 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणारण्यककांडभाष्ये तृतीयारण्यके प्रथमाध्याये षष्ठः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye tṛtīyāraṇyake prathamādhyāye ṣaṣṭhaḥ khaṇḍaḥ*) Thus ends the sixth section in the first chapter of the third Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka portion, called Vedarthaprakasha (Madhaviya), composed by the venerable Sayanacharya. इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे बह्वृच ब्राह्मणारण्यककांडभाष्ये तृतीयारण्यके प्रथमोऽध्यायः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe bahvṛca brāhmaṇāraṇyakakāṇḍabhāṣye tṛtīyāraṇyake prathamo 'dhyāyaḥ*) Thus ends the first chapter of the third Aranyaka, in the commentary on the Brahmana and Aranyaka portion of the Bahvrica (Rigveda), called Vedarthaprakasha (Madhaviya), composed by the venerable Sayanacharya.
+
+<!-- P3304096 -->
+Here the sixth section in the first chapter of the third Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka, called Vedarthaprakasha, composed by Sayanacharya, is concluded.
+
+<!-- P3304097 -->
+Here the first chapter of the third Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka, called Vedarthaprakasha, composed by Sayanacharya, is concluded.
+
+<!-- P3304098 -->
+Separator.
+
+<!-- P3304099 -->
+अथ तृतीयारण्यके द्वितीयाध्याये प्रथमः खंडः (*atha tṛtīyāraṇyake dvitīyādhyāye prathamaḥ khaṇḍaḥ*) Now the first section in the second chapter of the third Aranyaka.
+
+<!-- P3304100 -->
+The first section in the second chapter of the third Aranyaka.
+
+<!-- P3304101 -->
+Separator.
+
+**Progress note:** Done through PDF page 899
