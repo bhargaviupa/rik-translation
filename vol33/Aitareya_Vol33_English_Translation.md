@@ -13905,4 +13905,116 @@ He explains the worship of the right wing of the fire. By the way he went to the
 <!-- P3304433 -->
 अपरेणाग्निपुच्छमतिक्रम्य प्राङ्मुख उत्तरं नमस्ते बृहते यस्त उत्तरः पक्ष इति ॥ (*apareṇāgnipucchamatikramya prāṅmukha uttaraṃ namaste bṛhate yasta uttaraḥ pakṣa iti ‖*) Passing behind the tail of the fire, facing east, he worships the northern wing: "Homage to you, to the Brihat, that which is your northern wing", iti.
 
-**Progress note:** Done through PDF page 977
+<!-- done W0164 (PDF pp. 977-981) -->
+<!-- P3304434 -->
+उत्तरपक्षस्योपस्थानं विधत्ते (*uttarapakṣasyopasthānaṃ vidhatte*) He prescribes the worship of the northern wing. पश्चिमदिगवस्थितं यदग्निपुच्छं तस्य पश्चिम- भागेन तत्पुच्छमतिक्रम्योत्तरपक्षस्य पश्चिमायां दिशि प्राङ्मुखोऽवस्थायोत्तरं पक्षं मंत्रेणोपतिष्ठेत (*paścimadigavasthitaṃ yadagnipucchaṃ tasya paścima- bhāgena tatpucchamatikramyottarapakṣasya paścimāyāṃ diśi prāṅmukho 'vasthāyottaraṃ pakṣaṃ mantreṇopatiṣṭheta*) Passing by the western side of the tail of the fire that lies in the western quarter, and standing in the western quarter of the northern wing facing east, he should worship the northern wing with the mantra. तस्य पक्षस्य बृहत्सामरूपत्वं पूर्ववद्द्रष्टव्यं (*tasya pakṣasya bṛhatsāmarūpatvaṃ pūrvavaddraṣṭavyaṃ*) That this wing has the form of the Brihat chant is to be seen as before.
+
+<!-- P3304435 -->
+He explains the worship of the northern wing. Passing the tail of the fire lying in the western quarter by its western side, standing in the western quarter of the northern wing facing east, he should worship the northern wing with the mantra. That it has the form of the Brihat chant is to be understood as before.
+
+<!-- P3304436 -->
+पश्चात्प्राङ्पुच्छं नमस्ते भद्राय यत्ते पुच्छं या ते प्रतिष्ठेति ॥ (*paścātprāṅpucchaṃ namaste bhadrāya yatte pucchaṃ yā te pratiṣṭheti ‖*) Behind, facing east, he worships the tail: "Homage to you, to the Bhadra, that which is your tail, which is your support", iti.
+
+<!-- P3304437 -->
+पुच्छस्योपस्थानं विधत्ते (*pucchasyopasthānaṃ vidhatte*) He prescribes the worship of the tail. चित्याग्नेः पश्चिमदिशि प्राङ्मुखोऽवस्थाय मंत्रेण पुच्छमुपतिष्ठेत (*cityāgneḥ paścimadiśi prāṅmukho 'vasthāya mantreṇa pucchamupatiṣṭheta*) Standing in the western quarter of the piled fire facing east, he should worship the tail with the mantra. भद्रसाम्नः पुच्छरूपत्वमुपनिषदि पंचविधोपास- नायामनुक्रमणादवगम्यते (*bhadrasāmnaḥ puccharūpatvamupaniṣadi pañcavidhopāsa- nāyāmanukramaṇādavagamyate*) That the Bhadra chant has the form of the tail is understood from the sequence in the fivefold meditation in the Upanishad. तत्र पंचावयवा एवमनुक्रम्यंते (*tatra pañcāvayavā evamanukramyante*) There the five members are enumerated thus: गायत्रं रथंतरं बृहद्भद्रं राजनमिति सामतः (*gāyatraṃ rathantaraṃ bṛhadbhadraṃ rājanamiti sāmataḥ*) "Gayatra, Rathantara, Brihat, Bhadra, Rajana: thus by chant" (Aitareya Aranyaka 2-3-4). And: शिरो दक्षिणः पक्ष उत्तर पक्षः पुच्छमात्मेत्याख्यानं (*śiro dakṣiṇaḥ pakṣa uttara pakṣaḥ pucchamātmetyākhyānaṃ*) "head, right wing, left wing, tail, trunk: so runs the statement" (Aitareya Aranyaka 2-3-4). यत्ते पुच्छं या ते प्रतिष्ठेति पुच्छस्यैव प्रतिष्ठात्वमुक्तं (*yatte pucchaṃ yā te pratiṣṭheti pucchasyaiva pratiṣṭhātvamuktaṃ*) By "that which is your tail, which is your support", it is the tail itself that is said to be the support. प्रतितिष्ठत्यवयव- संपूर्तिर्भवत्यनयेति प्रतिष्ठा (*pratitiṣṭhatyavayava- sampūrtirbhavatyanayeti pratiṣṭhā*) It is called pratishtha because by it one is established, the completion of the members comes about.
+
+<!-- P3304438 -->
+He explains the worship of the tail of the fire. Standing in the western quarter of the piled fire facing east, he should worship the tail with the mantra. That it has the form of the Bhadra chant is evident from the fivefold meditation stated in the Upanishad. "Gayatra, Rathantara, Brihat, Bhadra, Rajana: thus by chant" (Aitareya Aranyaka 2-3-4) is the sequence of the five members stated. "Head, right wing, left wing, tail, trunk: so runs the statement" (Aitareya Aranyaka 2-3-4) is to be understood in order. Since the completion of the members comes about by this, the tail is to be understood as the support.
+
+<!-- P3304439 -->
+दक्षिणतः पुच्छस्याऽऽत्मानं नमस्ते राजनाय यस्त आत्मेति ॥ (*dakṣiṇataḥ pucchasyā ' 'tmānaṃ namaste rājanāya yasta ātmeti ‖*) To the south of the tail he worships the trunk: "Homage to you, to the Rajana, that which is your trunk", iti.
+
+<!-- P3304440 -->
+चित्याग्नेर्मध्यशरीरस्योपस्थानं विधत्ते (*cityāgnermadhyaśarīrasyopasthānaṃ vidhatte*) He prescribes the worship of the middle body of the piled fire. पुच्छस्य दक्षिणभागे प्राङ्मुखः स्थित्वा मध्यदेहमुपतिष्ठेत (*pucchasya dakṣiṇabhāge prāṅmukhaḥ sthitvā madhyadehamupatiṣṭheta*) Standing to the south of the tail facing east, he should worship the middle of the body. आत्मशब्दो मध्यदेहभागं ब्रूते (*ātmaśabdo madhyadehabhāgaṃ brūte*) The word atman denotes the middle part of the body, मध्यं ह्येषा- मंगानामात्मा (*madhyaṃ hyeṣā- maṅgānāmātmā*) for the Veda says "the middle of these limbs is the trunk" (Aitareya Aranyaka 2-3-5). राजनसाम्नो मध्य- देहरूपत्वं पूर्ववद्द्रष्टव्यम् (*rājanasāmno madhya- deharūpatvaṃ pūrvavaddraṣṭavyam*) That the Rajana chant has the form of the middle of the body is to be seen as before.
+
+<!-- P3304441 -->
+He explains the worship of the middle body of the piled fire. Standing to the south of the tail facing east, he should worship the middle of the body. The word atman, spoken of before, denotes the middle part. In the Veda too it is said "the middle of these limbs is the trunk". It is to be understood that this has the form of the Rajana chant.
+
+<!-- P3304442 -->
+इति श्रीमत्सायणाचार्य विरचिते (*iti śrīmatsāyaṇācārya viracite*) Thus in the work composed by the venerable Sayanacharya, माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणारण्यककांडभाष्ये पंचमारण्यके प्रथमाध्याये द्वितीयः खंडः (*mādhavīye vedārthaprakāśe aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye pañcamāraṇyake prathamādhyāye dvitīyaḥ khaṇḍaḥ*) the Vedarthaprakasha of Madhava, in the commentary on the Aitareya Brahmana and Aranyaka portion, in the fifth Aranyaka, first chapter, ends the second section.
+
+<!-- P3304443 -->
+Here ends the second section in the first chapter of the fifth Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka, called Vedarthaprakasha, composed by Sayanacharya. समाप्तवु ॥ (*samāptavu ‖*) It is concluded.
+
+<!-- P3304444 -->
+अथ पंचमारण्यके प्रथमाध्याये तृतीयः खंडः (*atha pañcamāraṇyake prathamādhyāye tṛtīyaḥ khaṇḍaḥ*) Now the third section in the first chapter of the fifth Aranyaka.
+
+<!-- P3304445 -->
+The third section in the first chapter of the fifth Aranyaka.
+
+<!-- P3304446 -->
+यथेदं सदः प्रसर्पति ॥ (*yathedaṃ sadaḥ prasarpati ‖*) As he goes forward into this hall, the sadas.
+
+<!-- P3304447 -->
+चित्याग्न्युपस्थानांतरं होतुः सदःप्रवेशं विधत्ते (*cityāgnyupasthānāntaraṃ hotuḥ sadaḥpraveśaṃ vidhatte*) After the worship of the piled fire he prescribes the Hotr's entry into the hall. पूर्वं चित्याग्निसमीपे मार्जालीयाद्येन प्रकारेण गतं तस्मिन्नेव मार्गे प्रत्यावृत्य मार्जालीयं वाम- भागेऽवस्थास्य सदः प्रविशेत् ॥ (*pūrvaṃ cityāgnisamīpe mārjālīyādyena prakāreṇa gataṃ tasminneva mārge pratyāvṛtya mārjālīyaṃ vāma- bhāge 'vasthāsya sadaḥ praviśet ‖*) By the way in which he first went from the Marjaliya to the piled fire, by that very way returning, keeping the Marjaliya on his left, he should enter the hall.
+
+<!-- P3304448 -->
+After the worship of the piled fire he prescribes the Hotr's entry into the hall. Returning by the same way by which he had gone from the Marjaliya to the neighbourhood of the piled fire, leaving the Marjaliya on the left side, he should enter the hall.
+
+<!-- P3304449 -->
+पुरस्तात्प्रेङ्ख उपक्लृप्तो भवति ॥ (*purastātpreṅkha upaklṛpto bhavati ‖*) In front, the swing is made ready.
+
+<!-- P3304450 -->
+दोलाकल्पनं विधत्ते (*dolākalpanaṃ vidhatte*) He prescribes the preparation of the swing. होतुः सदःप्रवेशात्पूर्वस्मिन्नेव काले प्रेङ्खे दोलाऽध्वर्युर्भिः संपादनीया भवति ॥ (*hotuḥ sadaḥpraveśātpūrvasminneva kāle preṅkhe dolā 'dhvaryurbhiḥ sampādanīyā bhavati ‖*) Before the Hotr's entry into the hall, at that very time, the swing, the doli, is to be made ready by the Adhvaryus.
+
+<!-- P3304451 -->
+He explains the preparation of the swing. If the Hotr is to enter the hall, the Adhvaryus must have prepared beforehand the swing, that is, the cradle.
+
+<!-- P3304452 -->
+स्थूणे रज्जू वीवध इत्येतत्प्रक्षाल्य तीर्थेन प्रपाद्योत्त- रेणाऽऽग्नीध्रीयं परिव्रज्य पूर्वया द्वारा सदः सर्वान्धिष्ण्यानुत्तरेण॥ (*sthūṇe rajjū vīvadha ityetatprakṣālya tīrthena prapādyotta- reṇā ' 'gnīdhrīyaṃ parivrajya pūrvayā dvārā sadaḥ sarvāndhiṣṇyānuttareṇa‖*) Having washed the two posts, the two ropes and the cross-beam, having brought them by the tirtha, going round north of the Agnidhriya, by the eastern door into the hall, north of all the hearths.
+
+<!-- P3304453 -->
+दोलासाधनानां स्थूणादीनां सदस्यानयनं विधत्ते (*dolāsādhanānāṃ sthūṇādīnāṃ sadasyānayanaṃ vidhatte*) He prescribes the bringing into the hall of the implements of the swing, the posts and the rest. Sthune means the two posts; the two ropes are fit for binding the board; the vivadha is a special piece of wood to be laid crosswise above the two posts. एतत्रितयं मलापनयनाय प्रक्षाल्य तीर्थशब्दवाच्येन मार्गेण नयेत् (*etatritayaṃ malāpanayanāya prakṣālya tīrthaśabdavācyena mārgeṇa nayet*) These three, washed to remove impurity, he should bring by the path called tirtha. The middle region between the Utkara and the Chatvala is the tirtha, since it is defined by the rule एतत्तीर्थमित्याचक्षते (*etattīrthamityācakṣate*) "they call this the tirtha". तत अग्नीध्रीयधिष्ण्यवामभागेऽवस्थाप्योत्तरभागे तत्सर्वमानीय पूर्वद्वारेण सदःप्रवेश्य सदसो मध्ये सर्वान्धिष्ण्यान् वामभागे कृत्वा तेषामुत्तरदेशेनानीय होत्रीय- धिष्ण्यस्य पश्चाद्भागेऽवस्थापयेत् (*tata agnīdhrīyadhiṣṇyavāmabhāge 'vasthāpyottarabhāge tatsarvamānīya pūrvadvāreṇa sadaḥpraveśya sadaso madhye sarvāndhiṣṇyān vāmabhāge kṛtvā teṣāmuttaradeśenānīya hotrīya- dhiṣṇyasya paścādbhāge 'vasthāpayet*) Then, having set them down on the left side of the Agnidhriya hearth, having brought all of it to the northern side, having entered the hall by the eastern door, having put all the hearths on the left in the middle of the hall, bringing them by the northern region of those hearths, he should place them behind the Hotr's hearth.
+
+<!-- P3304454 -->
+He explains the bringing into the hall of the implements of the swing, the poles and the rest. There are two posts, two ropes fit for tying the board, and one beam to be laid crosswise over the two posts. These three, after being well washed to remove impurity, are to be carried by the path called tirtha. By the rule "they call this the tirtha", the middle region between the Utkara and the Chatvala is named tirtha. Then, having once put them on the left side of the Agnidhriya place, they carry everything on the northern side, bring it into the hall by the eastern door, and in the middle of the hall, having arranged all the hearths on the left side, carry them by the northern region and place them behind the Hotr's hearth.
+
+<!-- P3304455 -->
+औदुंबराणि काष्ठानि प्रेंखस्य भवंति पालाशानि मिश्राणि वा॥ (*audumbarāṇi kāṣṭhāni preṅkhasya bhavanti pālāśāni miśrāṇi vā‖*) The woods of the swing are of udumbara, or of palasha, or mixed.
+
+<!-- P3304456 -->
+तत्र काष्ठानां वृक्षविशेषं विधत्ते (*tatra kāṣṭhānāṃ vṛkṣaviśeṣaṃ vidhatte*) There he prescribes the particular tree for the woods. स्पष्टोऽर्थः ॥ (*spaṣṭo 'rthaḥ ‖*) The meaning is clear.
+
+<!-- P3304457 -->
+He explains from which tree the wood needed for making the swing is to be made. Some say it should be made of the udumbara tree, others of the palasha, and some say it should be made of a mixture of the two.
+
+<!-- P3304458 -->
+त्रीणि फलकान्युभयतस्तष्टानि द्वे वा सूच्यस्य तावत्यः ॥ (*trīṇi phalakānyubhayatastaṣṭāni dve vā sūcyasya tāvatyaḥ ‖*) Three boards, trimmed on both sides, or two; and as many pins.
+
+<!-- P3304459 -->
+दोलायां होतुरारोहणाय फलकानि विधत्ते (*dolāyāṃ hoturārohaṇāya phalakāni vidhatte*) He prescribes the boards for the Hotr to mount the swing. अधस्तादुपरिष्टाच्च फलकानां सम्यक्तक्षणं कर्तव्यम् (*adhastādupariṣṭācca phalakānāṃ samyaktakṣaṇaṃ kartavyam*) The boards are to be well hewn below and above. तानि फलकानि त्रीणीत्येकः पक्षः (*tāni phalakāni trīṇītyekaḥ pakṣaḥ*) That those boards are three is one view; द्वे इति पक्षांतरम् (*dve iti pakṣāntaram*) "two" is another view. सूच्यः फलकसंधानहेतवः सूक्ष्माग्राः काष्टविशेषाः (*sūcyaḥ phalakasandhānahetavaḥ sūkṣmāgrāḥ kāṣṭaviśeṣāḥ*) The suchis are special pieces of wood with fine points, the means of joining the boards. ताश्च फलकवत्तिस्रो द्वे वा ॥ (*tāśca phalakavattisro dve vā ‖*) And they, like the boards, are three or two.
+
+<!-- P3304460 -->
+He explains the boards for the Hotr to mount the cradle. The boards must be well carved and smoothed on both sides. One view is that there should be three such boards; others say there should be two. For joining these boards, the pins with sharp points must be, as before, three or two.
+
+<!-- P3304461 -->
+इषुमात्रः प्राङ्प्रेङ्खे निमुष्टिकस्तिर्यङुदगग्रः प्रागग्राभ्यां सूचीभ्यां समुतः ॥ (*iṣumātraḥ prāṅpreṅkhe nimuṣṭikastiryaṅudagagraḥ prāgagrābhyāṃ sūcībhyāṃ samutaḥ ‖*) The swing is an arrow's length from east to west, less than a fist across, with its tip towards the north, sewn together with two pins pointing east.
+
+<!-- P3304462 -->
+फलकसंधानेन निष्पन्नस्य स्वरूपं विशदयति (*phalakasandhānena niṣpannasya svarūpaṃ viśadayati*) He makes clear the form of what is produced by joining the boards. तिर्यङ्दक्षिणोत्तरविस्तारो निमुष्टिन्यूनबाणमात्रः (*tiryaṅdakṣiṇottaravistāro nimuṣṭinyūnabāṇamātraḥ*) The crosswise breadth from south to north is an arrow's length less a fist. स च प्रागग्राभ्यां सूचीशब्दाभिधेयाभ्यां फलकसंधानहेतुभ्यां समुतः संयुक्तः कार्यः (*sa ca prāgagrābhyāṃ sūcīśabdābhidheyābhyāṃ phalakasandhānahetubhyāṃ samutaḥ saṃyuktaḥ kāryaḥ*) And it is to be made joined with two pins, called suchi, pointing east, which are the means of joining the boards. The east-west extent of the swing is the length of an arrow **NOTE**.
+
+<!-- P3304463 -->
+He explains the form that results when the boards are joined. The east-west extent of the swing must be the measure of a prana **NOTE**. The crosswise extent from south to north must be an arrow's measure less a fist. It is to be set with the point at the north and the base at the south. At their base and tip they must be joined well with the pegs called suchi.
+
+<!-- P3304464 -->
+दक्षिणोत्तरे स्थूणे निखायूभितो होतृषदनं वीवध मत्यादधात्यास्यसंमितं कर्तुः ॥ (*dakṣiṇottare sthūṇe nikhāyūbhito hotṛṣadanaṃ vīvadha matyādadhātyāsyasaṃmitaṃ kartuḥ ‖*) Having planted the two posts, south and north, on both sides of the Hotr's seat, he lays the cross-beam over them, level with the mouth of the performer.
+
+<!-- P3304465 -->
+दोलायाः स्थापनप्रकारं विधत्ते (*dolāyāḥ sthāpanaprakāraṃ vidhatte*) He prescribes the manner of setting up the swing. तस्य दक्षिणोत्तरयोः स्तंभद्वयं निखनेत् (*tasya dakṣiṇottarayoḥ stambhadvayaṃ nikhanet*) On the south and north of the Hotr's seat, the place of the hearth where the Hotr sits, he should plant two posts. तयोः स्तंभयोरुपरि चतुररत्निमात्रं वीवधनामकं तिर्यक्काष्ठं स्थापयेत् (*tayoḥ stambhayorupari caturaratnimātraṃ vīvadhanāmakaṃ tiryakkāṣṭhaṃ sthāpayet*) Over those two posts he should set a crosswise piece of wood called vivadha, four aratnis in length. तच्च काष्ठं कर्तुर्यु- जमानस्योत्थितस्य मुखसंमितं यथा भवति तथा स्तंभस्य निखातमागादूर्ध्वं यजमानमुखपरिमिते स्तंभाग्रे स्थापयेत् (*tacca kāṣṭhaṃ karturyu- jamānasyotthitasya mukhasaṃmitaṃ yathā bhavati tathā stambhasya nikhātamāgādūrdhvaṃ yajamānamukhaparimite stambhāgre sthāpayet*) And he should set that wood at the top of the post, above the planted part, at the height of the sacrificer's face, so that it is level with the mouth of the performer when he stands up.
+
+<!-- P3304466 -->
+He explains the manner of setting up the swing. The place where the Hotr sits is called the Hotr's seat. On its south and north two posts must be planted. Over those two posts a crosswise beam of four aratnis (cubits) must be laid. The posts must be as high as the sacrificer standing with raised face.
+
+<!-- P3304467 -->
+काष्ठासु च्छिद्राणि प्रेङ्खस्य भवंति रज्जुभ्यामूर्ध्वमुद्व- यति दक्षिणतो दक्षिणयोत्तरतः सव्यया दार्भ्ये त्रिगुणे स्यातां सव्यदक्षिणे पंचव्यायामे द्विगुणे वीवधे त्रिः प्रदक्षिणं पर्यस्योर्ध्वग्रंथिं निष्कर्षं बध्नाति ॥ (*kāṣṭhāsu cchidrāṇi preṅkhasya bhavanti rajjubhyāmūrdhvamudva- yati dakṣiṇato dakṣiṇayottarataḥ savyayā dārbhye triguṇe syātāṃ savyadakṣiṇe pañcavyāyāme dviguṇe vīvadhe triḥ pradakṣiṇaṃ paryasyordhvagranthiṃ niṣkarṣaṃ badhnāti ‖*) There are holes in the corners of the swing; he draws it up with two ropes; on the right with a right-handed twist, on the left with a left-handed one, the two ropes of darbha are threefold, five fathoms long, doubled; on the cross-beam he winds them three times to the right and ties an upper knot that is easily loosened.
+
+<!-- P3304468 -->
+तत्र फलकबंधनप्रकारं दर्शयति (*tatra phalakabandhanaprakāraṃ darśayati*) There he shows the manner of binding the board. काष्ठाः फलकस्य चत्वारः कोणवि- शेषाः (*kāṣṭhāḥ phalakasya catvāraḥ koṇavi- śeṣāḥ*) The "kashthas" are the four corners of the board. प्रेङ्खस्य फलकस्य त्रेषु चतुर्षु कोणेषु च्छिद्राणि कुर्यात् (*preṅkhasya phalakasya treṣu caturṣu koṇeṣu cchidrāṇi kuryāt*) He should make holes in the four corners of the board of the swing. दक्षिणच्छिद्रद्वयो रज्ज्वा द्विगुणीकृताया एकस्या अग्रद्वयं स्यूत्वा तां रज्जु- मूर्ध्वमुन्नयेत् (*dakṣiṇacchidradvayo rajjvā dviguṇīkṛtāyā ekasyā agradvayaṃ syūtvā tāṃ rajju- mūrdhvamunnayet*) Having threaded the two ends of one rope, doubled, through the two southern holes, he should draw that rope upwards. एवमुत्तरच्छिद्रद्वये रज्ज्वंतरं द्रष्टव्यम् (*evamuttaracchidradvaye rajjvantaraṃ draṣṭavyam*) In the same way another rope is to be seen in the two northern holes. तत्र दक्षिणरज्जुः प्रधक्षिणावृत्त्याकार्या (*tatra dakṣiṇarajjuḥ pradhakṣiṇāvṛttyākāryā*) Of these the southern rope is to be made with a right-handed twist, उत्तररज्जुः सव्यावृत्त्याकार्या (*uttararajjuḥ savyāvṛttyākāryā*) the northern rope with a left-handed twist. ते च रज्जू दर्भमय्यौ त्रिगुण्ययुक्ते सव्यदक्षिणादृतौ पंचव्यायामुदीर्घे कृत्वा द्विगुणे यथा भवति तथा बध्नीयात् (*te ca rajjū darbhamayyau triguṇyayukte savyadakṣiṇādṛtau pañcavyāyāmudīrghe kṛtvā dviguṇe yathā bhavati tathā badhnīyāt*) And those two ropes, made of darbha, threefold, twisted left and right, five fathoms long, he should bind doubled. अवशिष्टोंशश्छिद्रद्वयादूर्ध्वमुन्नीत उपरितने वीवधे तदग्रमेकैकं त्रिः प्रदक्षिणीकृत्याग्रद्वयेन संयुक्तेनोर्ध्वग्रंथिः कर्तव्यः (*avaśiṣṭoṃśaśchidradvayādūrdhvamunnīta uparitane vīvadhe tadagramekaikaṃ triḥ pradakṣiṇīkṛtyāgradvayena saṃyuktenordhvagranthiḥ kartavyaḥ*) The remaining part, drawn up above the two holes, on the upper cross-beam, each end being wound three times to the right, an upper knot is to be made with the two ends joined. शिखाबंधनवत्सहसा (*śikhābandhanavatsahasā*) Like the tying of a topknot, quickly **NOTE**. A knot that can be loosened easily is called nishkarsha.
+
+<!-- P3304469 -->
+There he explains the manner of binding the boards. "Kashthas" means the four corners of the board. The board of the swing must have holes made in those four corners. In the two southern holes a rope twisted double is to be threaded and drawn upward; likewise in the two northern holes. There the southern rope must be twisted to the right, and the northern rope to the left (against the sun). They are made of darbha grass, of three strands, joined with left and right twists, five lengths long, and are to be tied doubled; when doubled it becomes two and a half lengths **NOTE**. At its middle part an arrow's measure is to lie below the board, and the rest is to be drawn up through the holes and, on the upper cross-beam, plaited at its ends to the right like a braid, tied and made so that the knot is above. Like the tying of a topknot, that knot must be loose, so as to be loosened quickly.
+
+<!-- P3304470 -->
+शाखाभिर्बृसीभिर्वा पर्यृषंत्यप्रकंपि ॥ (*śākhābhirbṛsībhirvā paryṛṣantyaprakampi ‖*) With branches or with bundles they surround it so that it does not shake.
+
+**Progress note:** Done through PDF page 981
