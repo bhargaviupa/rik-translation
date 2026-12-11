@@ -5805,4 +5805,113 @@ Separator.
 <!-- P3301769 -->
 यो ह वै त्रीन्पुरोहितांस्त्रीन्पुरोधात्र्यान्वेद स ब्राह्मणः पुरोहितः स वदेत पुरोधायू अग्निर्वाव पुरोहितः पृथिवी पुरोधाता वायुर्वाव पुरो- हितोऽन्तरिक्षं पुरोधातादित्यो वाव पुरोहितो द्यौः पुरोधात्रैष ह वै पुरोहितो य एवं वेदाथ स तिरोहितो य एवं वेद (*yo ha vai trīnpurohitāṃstrīnpurodhātryānveda sa brāhmaṇaḥ purohitaḥ sa vadeta purodhāyū agnirvāva purohitaḥ pṛthivī purodhātā vāyurvāva puro- hito 'ntarikṣaṃ purodhātādityo vāva purohito dyauḥ purodhātraiṣa ha vai purohito ya evaṃ vedātha sa tirohito ya evaṃ veda*) — He who knows the three priests and the three "purodhatri" (priest-supporters) is a Brahmana priest; let him say it. Agni is the priest, the earth is the supporter; Vayu is the priest, the atmosphere is the supporter; Aditya is the priest, heaven is the supporter. He who knows thus is the priest; and he who knows thus is the "tirohita" (the concealed one).
 
-**Progress note:** Done through PDF page 385
+<!-- done W0063 (PDF pp. 385-392) -->
+<!-- P3301770 -->
+He distinguishes the Brahmanas fit and unfit for the priesthood: अथ पौरोहित्यस्य योग्यायोग्यौ ब्राह्मणौ विविनक्ति-राज्ञा स्वहितो- पदेशार्थं स्वस्य पुरोहितोऽवस्थापितः (*atha paurohityasya yogyāyogyau brāhmaṇau vivinakti-rājñā svahito- padeśārthaṃ svasya purohito 'vasthāpitaḥ*) — a priest is established by the king for the sake of instruction for his own good. तस्य पुरोहितस्य योऽयमवस्थापयिता राजा स पुरोधाता (*tasya purohitasya yo 'yamavasthāpayitā rājā sa purodhātā*) — the king who establishes that priest is the "purodhata". देवतासु मध्ये त्रयः पुरोहिताः संति (*devatāsu madhye trayaḥ purohitāḥ santi*) — among the deities there are three priests. ये च त्रयः पुरोधातारस्तानुभयविधान्यो वेद तत्प्रतिपादकं मंत्रं सर्वदानुसंधत्त इत्यर्थः (*ye ca trayaḥ purodhātārastānubhayavidhānyo veda tatpratipādakaṃ mantraṃ sarvadānusandhatta ityarthaḥ*) — and the three "purodhatri": he who knows both kinds, who always keeps in mind the mantra that expresses them, is meant. स तादृशो ब्राह्मणः पुरोहितो भवितुं योग्यः (*sa tādṛśo brāhmaṇaḥ purohito bhavituṃ yogyaḥ*) — such a Brahmana is fit to become a priest. स च ब्राह्मणः पुरोधायै पौरोहित्यार्थमग्नीत्यादिमंत्रं वदेज्ञपेत् (*sa ca brāhmaṇaḥ purodhāyai paurohityārthamagnītyādimantraṃ vadejñapet*) — and that Brahmana should recite the mantra beginning "agni" for the priesthood. अग्निवाय्वादित्याः पुरोहितरूपाः पृथिव्यंतरिक्षद्युलोकाः पुरोधात्रूपा इति मंत्रार्थः (*agnivāyvādityāḥ purohitarūpāḥ pṛthivyantarikṣadyulokāḥ purodhātrūpā iti mantrārthaḥ*) — Agni, Vayu and Aditya are of the form of priests, and the worlds of earth, atmosphere and heaven are of the form of "purodhatri": this is the meaning of the mantra. यः पुमानेवं वेदमंत्रार्थमनुसंधत्त एष एव योग्यः पुरोहितः (*yaḥ pumānevaṃ vedamantrārthamanusandhatta eṣa eva yogyaḥ purohitaḥ*) — the man who keeps in mind the meaning of the Vedic mantra thus is alone a fit priest. अथ तद्व्यलक्षण्येन यः पुमानेवं न वेद स पुरोहितः पौरोहित्यादंतर्हितस्तद- योग्य इत्यर्थः (*atha tadvyalakṣaṇyena yaḥ pumānevaṃ na veda sa purohitaḥ paurohityādantarhitastada- yogya ityarthaḥ*) — but, in contrast, the man who does not know thus, though a priest, is concealed from the priesthood, that is, unfit for it.
+
+<!-- P3301771 -->
+The Brahmana whom a king appoints for his own good and instruction is called the priest (purohita). The king who appoints such a priest is called purodhata. That is, there are two kinds: the priest, and the one who appoints the priest. Among the gods there are three priests and three purodhatris who appoint them. The Brahmana who knows this meaning is fit to become a priest. In order to perform the priestly office that Brahmana must recite the mantra अग्निर्वाव पुरो हित पृथिवी पुरोधाता (*agnirvāva puro hita pṛthivī purodhātā*) वःयुर्वाव पुरोहितः अंतरिक्षं पुरोधाता (*vaḥyurvāva purohitaḥ antarikṣaṃ purodhātā*) आदित्यो वाव पुरोहितः द्यौः पुरोधाता (*ādityo vāva purohitaḥ dyauḥ purodhātā*) — that is, among the gods Agni is the priest and the earth the purodhatri (the person who appoints the priest); Vayu is the priest and the atmosphere the purodhatri; Aditya is the priest and Dyau (heaven) the purodhatri: such is the meaning of this mantra. He who knows this meaning of the mantra well is qualified to perform the priestly office. A man who does not know it is not qualified for the position of priest.
+
+<!-- P3301772 -->
+तस्य राजा मित्रं भवति द्विषंतमपबाधते यस्यैवं विद्वा- न्ब्राह्मणो राष्ट्रगोपः पुरोहितः (*tasya rājā mitraṃ bhavati dviṣantamapabādhate yasyaivaṃ vidvā- nbrāhmaṇo rāṣṭragopaḥ purohitaḥ*) — A king becomes a friend to him, and he repels the one who hates him, whose priest is a Brahmana who knows thus, the protector of the kingdom. क्षत्रेण क्षत्रं जयति बलेन बलमश्नुते यस्यैवं विद्वान्ब्राह्मणो राष्ट्रगोपः पुरोहितस्तस्मै विशः संजानते संमुखा एकमनसो यस्यैवं विद्वान्ब्राह्मणो राष्ट्रगोपः पुरोहितः (*kṣatreṇa kṣatraṃ jayati balena balamaśnute yasyaivaṃ vidvānbrāhmaṇo rāṣṭragopaḥ purohitastasmai viśaḥ sañjānate saṃmukhā ekamanaso yasyaivaṃ vidvānbrāhmaṇo rāṣṭragopaḥ purohitaḥ*) — He conquers kshatra by kshatra and obtains strength by strength, whose priest is a Brahmana who knows thus, the protector of the kingdom; to him the subjects are of one accord, facing him, of one mind, whose priest is a Brahmana who knows thus, the protector of the kingdom.
+
+<!-- P3301773 -->
+He praises the fit priest: योग्यं पुरोहितं प्रशंसति—यस्यैवं विथत्वादिगुणयुक्तः पुरोहितो भवेत्तस्य राज्ञो देशांतरवर्ती राजा मित्रं बंधुर्भवति (*yogyaṃ purohitaṃ praśaṃsati—yasyaivaṃ vithatvādiguṇayuktaḥ purohito bhavettasya rājño deśāntaravartī rājā mitraṃ bandhurbhavati*) — he whose priest is endowed with the qualities of such knowledge and the rest: a king living in another country becomes a friend, a kinsman, to that king. तथा द्विषंतमन्यं राजानं पुरोहितयुक्तो राजाऽपबाधते विनाशयति (*tathā dviṣantamanyaṃ rājānaṃ purohitayukto rājā 'pabādhate vināśayati*) — and the king who has a priest repels, destroys, another king who hates him. **NOTE**
+
+<!-- P3301774 -->
+He praises again in two ways: पुनरपि द्वेधा प्रशंसति—पूर्ववद्य्श्रेयम् (*punarapi dvedhā praśaṃsati—pūrvavadyśreyam*) — it is to be understood as before.
+
+<!-- P3301775 -->
+The king who has obtained a priest endowed with the qualities mentioned above lives in friendship with the kings of other countries. Those kings also wish to obtain the friendship and kinship of this king. Likewise: या ओषधीः सोमराज्ञीर्बह्वीः शतविचक्षणाः । तानुह्य- मस्मिन्नासनेऽच्छिद्रं शर्म यच्छत (*yā oṣadhīḥ somarājñīrbahvīḥ śatavicakṣaṇāḥ | tānuhya- masminnāsane 'cchidraṃ śarma yacchata*) — "Those plants of which Soma is king, many, of a hundred appearances: bring me, in this seat, unbroken shelter."
+
+<!-- P3301776 -->
+With this mantra he states the consecration of the seat given by the king to the priest appointed by the king: अनेन मंत्रेण राज्ञा कृतो यः पुरोहितस्तस्य राजदत्तविष्टराभिमंत्रण माह—सोमो राजा यासामोषधीनां ताः सोमराज्ञ्यः (*anena mantreṇa rājñā kṛto yaḥ purohitastasya rājadattaviṣṭarābhimantraṇa māha—somo rājā yāsāmoṣadhīnāṃ tāḥ somarājñyaḥ*) — those plants of which Soma is the king are "somarajnyah". बह्व्यो बहु जातीयाः (*bahvyo bahu jātīyāḥ*) — "bahvyah" means of many kinds. शतविचक्षणाः शतशाखाभिन्नाः (*śatavicakṣaṇāḥ śataśākhābhinnāḥ*) — "shatavichakshanah" means divided into a hundred branches. तादृश्य ओषधयो याः संति तास्तथा- विधा हे ओषधयोऽस्मिन्नासने तृणादिनिर्मितकटादिरूपे मह्यं पुरोहिताय च्छिद्रहितं शर्म दुःखस्पर्शरहितं सुखं यच्छत दत्त (*tādṛśya oṣadhayo yāḥ santi tāstathā- vidhā he oṣadhayo 'sminnāsane tṛṇādinirmitakaṭādirūpe mahyaṃ purohitāya cchidrahitaṃ śarma duḥkhasparśarahitaṃ sukhaṃ yacchata datta*) — such plants as there are, O plants of that kind, in this seat, made of grass and the like in the form of a mat and so on, give me, the priest, unbroken shelter, that is, happiness free of the touch of sorrow.
+
+<!-- P3301777 -->
+Since the seat made for the priest to sit on is made of plant materials such as grass, kusha, darbha and wood, the plants, that is, the herbs and trees, are praised in this mantra. The deity of the plants used for this seat (grass, darbha and the like) is Soma. All these herbs and trees are under the authority of the deity Soma. They are plants belonging to many kinds, possessed of many branches. The main intention of this mantra is that such plants used in making this seat may bring me, the priest, happiness without any affliction. Having recited the mantra that consecrates the seat in this way, he recites the following mantra as he sits on the seat.
+
+<!-- P3301778 -->
+या ओषधीः सोमराज्ञीर्विष्मिताः पृथिवीमनु । ता मह्यमस्मिन्नासनेऽच्छिद्रं शर्म यच्छत (*yā oṣadhīḥ somarājñīrviṣmitāḥ pṛthivīmanu | tā mahyamasminnāsane 'cchidraṃ śarma yacchata*) — "Those plants of which Soma is king, spread over the earth: give me, in this seat, unbroken shelter."
+
+<!-- P3301779 -->
+When the seat is consecrated, he speaks of sitting: अभिमंत्रिते विष्टर उपवेशनमाह—वंशदलादिनिर्मितविष्टरगता ओषधयः पृथिवीमनुविष्मिता विशेषेण स्थापिताः (*abhimantrite viṣṭara upaveśanamāha—vaṃśadalādinirmitaviṣṭaragatā oṣadhayaḥ pṛthivīmanuviṣmitā viśeṣeṇa sthāpitāḥ*) — the plants in the seat made of bamboo strips and the like are "vishmitah" over the earth, that is, specially set up. ता मह्यमित्यादि पूर्ववत् (*tā mahyamityādi pūrvavat*) — "ta mahyam" and the rest as before.
+
+<!-- P3301780 -->
+The seat made from those herbs which are under the authority of King Soma has been spread on the earth and made ready for sitting. The intention of the mantra is that when I sit on this seat, these herbs may bring me unbroken happiness.
+
+<!-- P3301781 -->
+अस्मिन्राष्ट्रे श्रियमूवेशयूम्यतो देवीः प्रतिपश्या- म्यापः (*asminrāṣṭre śriyamūveśayūmyato devīḥ pratipaśyā- myāpaḥ*) — "In this kingdom I establish prosperity; hence I look upon you, divine waters."
+
+<!-- P3301782 -->
+He shows the mantra of consecration of the water brought for the priest's feet: पुरोहितस्य पाद्यार्थं समूनीतामुपामभिमंत्रणमंत्रं दर्शयति—हे आपः पुरोहितोऽहमस्मिन्राष्ट्रे श्रियमावेशयामि धनातिसंपदं संपादयामि। अतः कारणाद्देवीर्द्योतनात्मिका युष्मान्प्रति पश्यामि (*purohitasya pādyārthaṃ samūnītāmupāmabhimantraṇamantraṃ darśayati—he āpaḥ purohito 'hamasminrāṣṭre śriyamāveśayāmi dhanātisampadaṃ sampādayāmi| ataḥ kāraṇāddevīrdyotanātmikā yuṣmānprati paśyāmi*) — O waters, I, the priest, establish prosperity in this kingdom, I bring about wealth and abundance; for this reason I look upon you, the divine ones, of a shining nature.
+
+<!-- P3301783 -->
+Seeing the water brought and made ready for washing the priest's feet, the priest recites this mantra. O deities presiding over the waters, I am now the priest of the king of this country. I shall constantly strive that this kingdom may be happy, endowed with wealth, grain and other riches, and for its welfare and growth. Therefore I look upon these waters (you, the deities presiding over the waters), which are helpful to me in this work.
+
+<!-- P3301784 -->
+दक्षिणं पादमवनेनिजेऽस्मिन्राष्ट्र इंद्रियं दधामि । सव्यं पादमवनेनिजेऽस्मिन्राष्ट्रं इंद्रियं वर्धयामि । पूर्वमन्यनुपरमन्य पादाववनेनिजे । देवा राष्ट्रस्य गुप्त्यै अभयस्यावरुद्ध्यै (*dakṣiṇaṃ pādamavanenije 'sminrāṣṭra indriyaṃ dadhāmi | savyaṃ pādamavanenije 'sminrāṣṭraṃ indriyaṃ vardhayāmi | pūrvamanyanuparamanya pādāvavanenije | devā rāṣṭrasya guptyai abhayasyāvaruddhyai*) — "I wash the right foot: in this kingdom I place vigour. I wash the left foot: in this kingdom I increase vigour. First one, then the other, I wash the feet, O gods, for the protection of the kingdom, for the securing of fearlessness."
+
+<!-- P3301785 -->
+With that water, he states the mantra for washing the priest's feet: ताभिरद्भिः पुरोहितस्य पादप्रक्षालनमंत्रमाह—यदीयं दक्षिणं पाद-मवनेनिजे प्रक्षालये (*tābhiradbhiḥ purohitasya pādaprakṣālanamantramāha—yadīyaṃ dakṣiṇaṃ pāda-mavanenije prakṣālaye*) — when I wash the right foot. तेनास्मिन्राष्ट्रे प्राणिनामिंद्रियपाटवहेतुं धनं संपादयामि (*tenāsminrāṣṭre prāṇināmindriyapāṭavahetuṃ dhanaṃ sampādayāmi*) — by that I bring about in this kingdom wealth, the cause of sharpness of the senses of living beings. वामपादप्रक्षालनेन च तद्वर्धयामि (*vāmapādaprakṣālanena ca tadvardhayāmi*) — and by washing the left foot I increase it. पूर्वं प्रथममन्यं दक्षिणं पादं शोधयित्वाऽपरं पश्चादन्यं वामं पादं शोधयामि (*pūrvaṃ prathamamanyaṃ dakṣiṇaṃ pādaṃ śodhayitvā 'paraṃ paścādanyaṃ vāmaṃ pādaṃ śodhayāmi*) — first having cleansed the one, the right foot, afterwards I cleanse the other, the left foot. हे देवा एवंभूतौ पादौ प्रक्षालयामि (*he devā evambhūtau pādau prakṣālayāmi*) — O gods, I wash the feet thus. तच्च राष्ट्रस्य गुप्त्यै रक्षार्थमभयस्य चोरादिभयराहित्यस्यावरुद्ध्यै संपादनाय भवति (*tacca rāṣṭrasya guptyai rakṣārthamabhayasya corādibhayarāhityasyāvaruddhyai sampādanāya bhavati*) — and that is for the protection of the kingdom, for its safety, and for securing fearlessness, freedom from fear of thieves and the like.
+
+<!-- P3301786 -->
+While washing his feet with the water, the priest recites the mantra mentioned above. O waters, I shall first wash my right foot. By that I shall provide the soundness of the senses (the organs of the body) of the people and animals of the kingdom, and wealth. Then I shall wash my left foot. By that I shall increase the protection of the senses of living beings, and wealth. Since I have washed my feet in this way, may the gods be pleased and guard and protect this kingdom from troubles such as the fear of thieves.
+
+<!-- P3301787 -->
+आपः पादावनेजनीर्द्विषंतं निर्दहंतु मे (*āpaḥ pādāvanejanīrdviṣantaṃ nirdahantu me*) — "May the waters of the foot-washing burn up completely him who hates me."
+
+<!-- P3301788 -->
+He states the consecration of the water left over from washing the feet: पादप्रक्षालनावशिष्टानामपामभिमंत्रणमाह—पादावनेजनीः पाद-शुद्धिकरणभूता इमा आपो मे मदीयं द्विषंतं शत्रुं निःशेषेण दहंतु (*pādaprakṣālanāvaśiṣṭānāmapāmabhimantraṇamāha—pādāvanejanīḥ pāda-śuddhikaraṇabhūtā imā āpo me madīyaṃ dviṣantaṃ śatruṃ niḥśeṣeṇa dahantu*) — "padavanejanih" are these waters that serve for the cleansing of the feet; may they burn up completely my enemy who hates me.
+
+<!-- P3301789 -->
+And the intention of this mantra is that these waters used for washing my feet may destroy my enemies completely.
+
+<!-- P3301790 -->
+English Translation
+
+<!-- P3301791 -->
+Thus ends the fourth section (khanda) of the fortieth chapter in the Aitareya Brahmana commentary, in the Madhaviya Vedarthaprakasha composed by the venerable Sayanacharya. Here the fourth section in the fortieth chapter of the Aitareya Brahmana has come to an end.
+
+<!-- P3301792 -->
+Now the fifth section (khanda) in the fortieth chapter. The fifth section in the fortieth chapter.
+
+<!-- P3301793 -->
+The magical rite that the king should use to destroy his enemies. Who first made it known, and so on.
+
+<!-- P3301794 -->
+अथातो ब्रह्मणः परिमरो यो ह वै ब्रह्मणः परिमरं वेद पर्येनं द्विषंतो भ्रातृव्याः परि सपत्ना- व्रियंते (*athāto brahmaṇaḥ parimaro yo ha vai brahmaṇaḥ parimaraṃ veda paryenaṃ dviṣanto bhrātṛvyāḥ pari sapatnā- vriyante*) — Now then, the "parimara" (dying around) of Brahman: he who knows the parimara of Brahman, around him his hating cousins, around him his rivals, die.
+
+<!-- P3301795 -->
+He states a certain rite for the destruction of the enemy of one who has the priest described: अथोक्तपुरोहितसहितस्य शत्रुक्षयार्थं कंचित्प्रयोगमाह—अथ पौरोहित्यविधानानंतरं यतः पुरोहितेन संपाद्यः शत्रुक्षयोऽपेक्षितोऽतः कारणाद्ब्रह्मणः परिमर एतन्नामकः कर्मविशेषोऽभिधीयत इति शेषः (*athoktapurohitasahitasya śatrukṣayārthaṃ kañcitprayogamāha—atha paurohityavidhānānantaraṃ yataḥ purohitena sampādyaḥ śatrukṣayo 'pekṣito 'taḥ kāraṇādbrahmaṇaḥ parimara etannāmakaḥ karmaviśeṣo 'bhidhīyata iti śeṣaḥ*) — now, after the prescription of the priesthood, since the destruction of enemies is to be brought about by the priest and is desired, for that reason a special rite named "brahmanah parimara" is spoken of: this is the remainder. ब्रह्म- शब्देनात्र वायुर्विवक्षितः (*brahma- śabdenātra vāyurvivakṣitaḥ*) — here by the word "brahman" the wind is meant. अयं वै ब्रह्म योऽयं पवत इति वक्ष्यमाण- त्वात् (*ayaṃ vai brahma yo 'yaṃ pavata iti vakṣyamāṇa- tvāt*) — because it will be said, "this Brahman is this that blows". तस्य वायोः परितो विद्युदादीनां मरणप्रकारः परिमर इत्युच्यते (*tasya vāyoḥ parito vidyudādīnāṃ maraṇaprakāraḥ parimara ityucyate*) — the manner of dying of lightning and the rest around that wind is called "parimara".
+
+<!-- P3301796 -->
+तद्भावनारूपस्य कर्मविशेषस्य तदेव नामधेयम् (*tadbhāvanārūpasya karmaviśeṣasya tadeva nāmadheyam*) — that is the very name of the special rite which consists of contemplating it. यः पुमान् ब्रह्मणः परिमरं यदा मनसा भावयेति (*yaḥ pumān brahmaṇaḥ parimaraṃ yadā manasā bhāvayeti*) — the man who contemplates the parimara of Brahman in his mind. एनं परित एतस्य परितोऽव स्थितासुसर्वासु दिक्षु द्वेषं कुर्वंतः शत्रवो म्रियंते (*enaṃ parita etasya parito 'va sthitāsusarvāsu dikṣu dveṣaṃ kurvantaḥ śatravo mriyante*) — around him, around this man, in all the quarters in which they are placed, the enemies who show hatred die. इदानीमेनं द्विषंतो जात्या शत्रवः सपत्नास्तेऽपि परितो म्रियंते (*idānīmenaṃ dviṣanto jātyā śatravaḥ sapatnāste 'pi parito mriyante*) — now those who hate him, enemies by birth, rivals, they also die around him. तस्मादेतद्वेवनं संपादनीयम् (*tasmādetadvevanaṃ sampādanīyam*) — therefore this knowing is to be acquired.
+
+<!-- P3301797 -->
+Now a method of rite to be used for destroying the enemies of the king who has a priest is stated. After the rule of the priest and the rest has been stated, the king who desires the destruction of his enemies has to perform a rite. This rite is called brahmanah parimarah. This is now explained. The word brahma here means the wind. In this matter there is the Vedic sentence अयं वै ब्रह्म योऽयं पवते (*ayaṃ vai brahma yo 'yaṃ pavate*) ("this Brahman is this that blows"). Around this wind there are lightning and other powers that bring about death. This is called parimara (the power that brings death all around). The same name belongs to the various special rites of different forms that indicate this meaning. The man who contemplates in his mind the power called brahmanah paripuram (destruction of enemies) will see all hating enemies in the quarters around him destroyed. Here sapatna means hating enemies. The meaning is that enemies of every kind will be destroyed. This should be well understood.
+
+<!-- P3301798 -->
+अयं वै ब्रह्म योऽयं पवते पंच देवताः परिम्रियंते विद्युद्वृष्टिश्चंद्रमा आदित्योऽग्निः (*ayaṃ vai brahma yo 'yaṃ pavate pañca devatāḥ parimriyante vidyudvṛṣṭiścandramā ādityo 'gniḥ*) — This Brahman is this that blows; around it five deities die: lightning, rain, the moon, the sun, fire.
+
+<!-- P3301799 -->
+He states the nature of the knowing: वेदन स्वरूपमाह—योऽयं वायुः पवतेऽंतरिक्षे संचरति अयमेव ब्रह्मशब्देन विवक्षितः (*vedana svarūpamāha—yo 'yaṃ vāyuḥ pavate 'ntarikṣe sañcarati ayameva brahmaśabdena vivakṣitaḥ*) — this wind that blows, moves in the atmosphere, is meant by the word "brahman". एता विद्युदादयः पंच देवता वायुं परिम्रियंते (*etā vidyudādayaḥ pañca devatā vāyuṃ parimriyante*) — these five deities, lightning and the rest, die around the wind. तस्य परितो विनाशं गच्छंति (*tasya parito vināśaṃ gacchanti*) — around it they go to destruction. तदेतदनुसंधेयरूपम् (*tadetadanusandheyarūpam*) — this is the form to be kept in mind.
+
+<!-- P3301800 -->
+The nature of this is stated. The word brahma here indicates the wind that blows constantly in the atmosphere. That is, the brahmanah parimara (intoxicating powers) are of five kinds: lightning (thunderbolt), rain, the moon, the sun and fire; these five kinds of intoxicating powers are spread around the wind. These powers themselves are the cause of the destruction of enemies.
+
+<!-- P3301801 -->
+विद्युद्वै विद्युत्य वृष्टिमनु प्रविशति साऽन्तर्धींयते तां न निर्जानंति (*vidyudvai vidyutya vṛṣṭimanu praviśati sā 'ntardhīṃyate tāṃ na nirjānanti*) — Lightning, having flashed, enters the rain; it vanishes; they do not know it.
+
+<!-- P3301802 -->
+There first he sets forth the death of lightning: तत्रादौ विद्युतो मृतिं प्रतिपादयति—येयं विद्युदस्ति सा विद्युत्य प्रकाशं कृत्वा पश्चाद्वृष्टिमनुप्रविशति (*tatrādau vidyuto mṛtiṃ pratipādayati—yeyaṃ vidyudasti sā vidyutya prakāśaṃ kṛtvā paścādvṛṣṭimanupraviśati*) — this lightning that exists, having flashed and made light, afterwards enters the rain. अत एव साऽन्तर्धीयतेऽसाभिर्न दृश्यते (*ata eva sā 'ntardhīyate 'sābhirna dṛśyate*) — for that very reason it vanishes and is not seen by us. तां वृष्टौ प्रविष्टां विद्युतं क्व गता कुत्रस्थिता मृतेति मनुष्या निःशेषेण न जानंति (*tāṃ vṛṣṭau praviṣṭāṃ vidyutaṃ kva gatā kutrasthitā mṛteti manuṣyā niḥśeṣeṇa na jānanti*) — that lightning which has entered the rain, "where has it gone, where does it stand, is it dead?" men do not know at all.
+
+<!-- P3301803 -->
+He explains the nature of lightning, the first of the five kinds of powers mentioned above. This electric power shines most brilliantly and afterwards enters the clouds that pour rain. After that it is not seen by our eyes. Men who have died by this electric power (the thunderbolt) do not know in the least from where that lightning came and where it went.
+
+<!-- P3301804 -->
+यदा वै म्रियतेऽथांतर्धीयतेऽथैनं न निर्जानंति (*yadā vai mriyate 'thāntardhīyate 'thainaṃ na nirjānanti*) — When one dies, then he vanishes; then they do not know him.
+
+<!-- P3301805 -->
+He gives an illustration there: तत्र दृष्टांतमाह—लोके कश्चित्पुरुषो यस्मिन् क्षणे म्रियते तस्मिन्नेव क्षणेऽन्यैर्न दृश्यते (*tatra dṛṣṭāntamāha—loke kaścitpuruṣo yasmin kṣaṇe mriyate tasminneva kṣaṇe 'nyairna dṛśyate*) — in the world, at the moment a certain man dies, at that very moment he is not seen by others. ततो जना विचार्यापि क्वगतः कुत्रावस्थित इत्येनं पुरुषं मृतं न निर्जानंति (*tato janā vicāryāpi kvagataḥ kutrāvasthita ityenaṃ puruṣaṃ mṛtaṃ na nirjānanti*) — then, although people reflect, "where has he gone, where does he stand?", they do not know this dead man. यद्यपि कुणपं पश्यंति तथापि जीवात्मानं न जानंत्येव तथैव विद्युद्विनाश इति द्रष्टव्यम् (*yadyapi kuṇapaṃ paśyanti tathāpi jīvātmānaṃ na jānantyeva tathaiva vidyudvināśa iti draṣṭavyam*) — even though they see the corpse, they do not know the living self; in the same way the destruction of lightning is to be seen.
+
+**Progress note:** Done through PDF page 392
