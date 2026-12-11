@@ -5022,4 +5022,131 @@ In the western quarter may the deities called Adityas, for thirty-one days, cons
 <!-- P3301510 -->
 In the northern quarter may the deities called All-gods, for thirty-one days, consecrate you with the three Rik mantras mentioned above, the Yajus mantras and the utterances, for the attainment of a renowned kingship.
 
-**Progress note:** Done through PDF page 343
+<!-- done W0057 (PDF pp. 343-351) -->
+<!-- P3301511 -->
+Urdhva means in the upper region: may the Maruts and the Angirasas, for thirty-one days, with the three Rik mantras, the Yajus mantras and the utterances, consecrate you, the king, for the attainment of the highest rank of Parameshthi.
+
+<!-- P3301512 -->
+In the middle regions may the deities called Sadhyas and the deities called Aptyas, for thirty-one days, with the Rik mantras mentioned above, the Yajus mantras and the utterances, consecrate you, the king, for the rank of great kingship, which makes one lord over kings. By this consecration may you, the king, keep all under your authority and obtain the rank of Parameshthi, which belongs to Prajapati and is the highest, the best and the lasting: this mantra of such meaning is to be recited and the king consecrated with it.
+
+<!-- P3301513 -->
+स एतेनैंद्रेण महाभिषेकेणाभिषिक्तः क्षत्रियः सर्वा जितीर्जयति सर्वाल्लोकान्विंदति सर्वेषां राज्ञां श्रैष्ठ्यमतिष्ठां परमतां गच्छति साम्राज्यं भौज्यं स्वाराज्यं वैराज्यं पारमेष्ठ्यं राज्यं माहाराज्य- माधिपत्यं जित्वाऽस्मिंल्लोके स्वयंभूः स्वराळमृतोऽ मुष्मिन्स्वर्गे लोके सर्वान्कामानाप्त्वाऽमृतः सं भवति यमेतेनैंद्रेण महाभिषेकेण क्षत्रियं शाप- यित्वाऽभिषिंचतीति (*sa etenaindreṇa mahābhiṣekeṇābhiṣiktaḥ kṣatriyaḥ sarvā jitīrjayati sarvāllokānvindati sarveṣāṃ rājñāṃ śraiṣṭhyamatiṣṭhāṃ paramatāṃ gacchati sāmrājyaṃ bhaujyaṃ svārājyaṃ vairājyaṃ pārameṣṭhyaṃ rājyaṃ māhārājya- mādhipatyaṃ jitvā 'smiṃlloke svayambhūḥ svarāḷamṛto ' muṣminsvarge loke sarvānkāmānāptvā 'mṛtaḥ saṃ bhavati yametenaindreṇa mahābhiṣekeṇa kṣatriyaṃ śāpa- yitvā 'bhiṣiñcatīti*) — the Kshatriya anointed with this great anointing of Indra wins all victories, obtains all worlds, and attains pre-eminence, firm standing and supremacy among all kings; having won universal sovereignty, enjoyment, self-rule, far-rule, the supreme position, kingship, great kingship and overlordship, in this world he becomes self-existent and self-ruling, immortal; in yonder heavenly world, having obtained all desires, he becomes immortal: the Kshatriya whom, having made him take an oath, he anoints with this great anointing of Indra.
+
+<!-- P3301514 -->
+He concludes the great anointing: यं क्षत्रियमाचार्यः स्वद्रोहराहित्याय शपथं कारियित्वेंद्रसंबंधिना महाभिषेकेणाभिषिंचति सोऽभिषिक्तः क्षत्रियः इंद्रवत्सर्वं जयादिफलं प्राप्नोति (*yaṃ kṣatriyamācāryaḥ svadroharāhityāya śapathaṃ kāriyitvendrasambandhinā mahābhiṣekeṇābhiṣiñcati so 'bhiṣiktaḥ kṣatriyaḥ indravatsarvaṃ jayādiphalaṃ prāpnoti*) — the Kshatriya whom the teacher, having made him take an oath that he will not injure him, anoints with the great anointing connected with Indra: that anointed Kshatriya obtains, like Indra, all the fruits such as victory.
+
+<!-- P3301515 -->
+They declare the conclusion of the king's anointing. After the priest and the king have taken the vow that they will not do harm to each other, the priest performs the coronation of the king in the manner in which the gods formerly performed the coronation of Indra. Afterwards that king, according to the blessing of the priest and the Brahmanas, becomes victorious on all battlefields, conquers all countries, and attains the rank of great king, the best among all kings. And, renowned as samrat (emperor) and independent, he obtains lordship over the kingdom and the highest rank called Parameshthi. Having enjoyed kingship in this world without fear for a long time, he also obtains in the heavenly world the desires he wishes for and is happy. The king anointed in the manner of the coronation of Indra obtains all the splendour and ranks mentioned above and lives happily, renowned.
+
+<!-- P3301516 -->
+End.
+
+<!-- P3301517 -->
+English Translation
+
+<!-- P3301518 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्य एकोनचत्वारिंशाध्याये पंचमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣya ekonacatvāriṃśādhyāye pañcamaḥ khaṇḍaḥ*) — thus the fifth section of the thirty-ninth chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya. Here the fifth section in the thirty-ninth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301519 -->
+End.
+
+<!-- P3301520 -->
+अथैकोनचत्वारिंशाध्याये षष्ठः खंडः (*athaikonacatvāriṃśādhyāye ṣaṣṭhaḥ khaṇḍaḥ*) — now the sixth section in the thirty-ninth chapter.
+
+<!-- P3301521 -->
+The sixth section in the thirty-ninth chapter.
+
+<!-- P3301522 -->
+Praise of the substances such as curds used at the time of anointing the king. The drinking of liquor and the like. The manner in which the king drinks soma.
+
+<!-- P3301523 -->
+इंद्रियं वा एतदस्मिंल्लोके यद्दधि यद्दध्या भिषिंचतींद्रियमेवास्मिंस्तद्दधाति (*indriyaṃ vā etadasmiṃlloke yaddadhi yaddadhyā bhiṣiñcatīndriyamevāsmiṃstaddadhāti*) — curds are vigour in this world; in that he anoints with curds, he places vigour in him. रसो वा एष ओषधि वनस्पतिषु यन्मधु यन्मध्वाभिषिंचति रसमेवास्मिंस्तद्द धाति (*raso vā eṣa oṣadhi vanaspatiṣu yanmadhu yanmadhvābhiṣiñcati rasamevāsmiṃstadda dhāti*) — honey is the sap in herbs and trees; in that he anoints with honey, he places sap in him. तेजो वा एतत्पशूनां यद्घृत्वंयद्घृतेनाभि- षिंचति तेज एवास्मिंस्तद्दधात्यमृतं वा एतदस्मिंल्लोके यदापो यदद्भिरभिषिंचत्यमृतत्समेवास्मिंस्तद्दधाति (*tejo vā etatpaśūnāṃ yadghṛtvaṃyadghṛtenābhi- ṣiñcati teja evāsmiṃstaddadhātyamṛtaṃ vā etadasmiṃlloke yadāpo yadadbhirabhiṣiñcatyamṛtatsamevāsmiṃstaddadhāti*) — ghee is the brilliance of cattle; in that he anoints with ghee, he places brilliance in him; waters are immortality in this world; in that he anoints with waters, he places immortality in him.
+
+<!-- P3301524 -->
+He praises the substances such as curds that serve for the anointing: दध्न इंद्रियपाटवहेतुत्वा- दिंद्रियत्वम् (*dadhna indriyapāṭavahetutvā- dindriyatvam*) — curds are called vigour because they cause sharpness of the senses. मधुनः पुष्पजन्यत्वेनौषधिवनस्पतिरसत्वम् (*madhunaḥ puṣpajanyatvenauṣadhivanaspatirasatvam*) — honey, being produced from flowers, is the sap of herbs and trees. घृतस्य स्निग्धभास्वरत्वेन पशुतेजस्त्वम् (*ghṛtasya snigdhabhāsvaratvena paśutejastvam*) — ghee, being smooth and shining, is the brilliance of cattle. अपां चाप्यायनहेतुत्वादमृतत्वम् (*apāṃ cāpyāyanahetutvādamṛtatvam*) — waters are immortality because they cause refreshment. एतैर्द्रव्यैरभिषिक्ते सति यजमान इंद्रियादिकं संपादयति (*etairdravyairabhiṣikte sati yajamāna indriyādikaṃ sampādayati*) — when he is anointed with these substances, the sacrificer acquires vigour and the rest.
+
+<!-- P3301525 -->
+They praise the substances such as curds that serve for the anointing. In the world the substance called dadhi (curds) produces sharpness of the senses; therefore the priest performs the king's coronation with this substance, curds. Hence the sharpness of the senses of the king, the sacrificer, increases. Honey (madhu) is produced from the flowers and so on of plants and trees called vanaspati. If one anoints with honey, which is the essence of such vanaspatis, the king becomes nourished by the essence of herbs and vanaspatis. The substance called ghrita, or ghee, is produced from cattle and is like their brilliance. If one anoints with such ghee, brilliance arises in the sacrificer. Because it satisfies (gives refreshment to) all, water is of the nature of immortality. The king anointed with such water becomes as if he had obtained immortality itself.
+
+<!-- P3301526 -->
+सोऽभिषिक्तोऽभिषेक्त्रे ब्राह्मणाय हिरण्यं दद्यात्सहस्रं दद्यात्क्षेत्रं चतुष्पाद्दद्यादथास्याहुरसंख्यातमेवा- परिमितं दद्यादपरिमितो वै क्षत्रियोऽपरिमितस्या- वरुध्या इति (*so 'bhiṣikto 'bhiṣektre brāhmaṇāya hiraṇyaṃ dadyātsahasraṃ dadyātkṣetraṃ catuṣpāddadyādathāsyāhurasaṅkhyātamevā- parimitaṃ dadyādaparimito vai kṣatriyo 'parimitasyā- varudhyā iti*) — the anointed one should give gold to the Brahmana who anoints him; he should give a thousand; he should give land and four-footed animals; but they say of him: he should give what is uncounted, unmeasured; for a Kshatriya is unmeasured, and for the winning of the unmeasured.
+
+<!-- P3301527 -->
+He prescribes the giving of the fee to the teacher: हिरण्यस्यैव संख्या (*hiraṇyasyaiva saṅkhyā*) — the number belongs to the gold only (a thousand); a thousand nishkas, unmeasured, is the meaning. चतुष्पाच्छब्देन गवादिकमभिधीयते (*catuṣpācchabdena gavādikamabhidhīyate*) — by the word "four-footed" cows and the like are meant. पूर्वोक्तसहस्र- पक्षमपेक्ष्याधिकाभिप्रायेणासंख्यातमिति पक्षांतरमुक्तम् (*pūrvoktasahasra- pakṣamapekṣyādhikābhiprāyeṇāsaṅkhyātamiti pakṣāntaramuktam*) — with regard to the earlier alternative of a thousand, another alternative is stated with the meaning of something greater, "uncounted". तस्यैव व्याख्यान- परिमितमिति (*tasyaiva vyākhyāna- parimitamiti*) — its explanation is "unmeasured". इयदेवेति संख्यानियमो नास्ति किंतु स्वशक्त्यनुसारेण प्रभूत- मेव दद्यात् (*iyadeveti saṅkhyāniyamo nāsti kintu svaśaktyanusāreṇa prabhūta- meva dadyāt*) — there is no fixed number "this much only", but he should give abundantly according to his ability. क्षत्रियो हि देशाधिपतित्वेऽपरिमितो बहुधनयुक्तोऽतोऽपरि- मितस्य प्रभूतस्य फलस्य सिद्ध्यर्थमित्यभिप्रायेण पक्षांतरम् (*kṣatriyo hi deśādhipatitve 'parimito bahudhanayukto 'to 'pari- mitasya prabhūtasya phalasya siddhyarthamityabhiprāyeṇa pakṣāntaram*) — for a Kshatriya, being lord of a country, is unmeasured, possessed of much wealth; hence, for the accomplishment of an unmeasured, abundant fruit: with this intention the other alternative is stated.
+
+<!-- P3301528 -->
+They explain the fee that the king must give to the teacher, the priest who performed the anointing. The anointed king must give to the Brahmana who anointed him a thousand gold coins and uncounted cattle as the fee. Since a king is possessed of unlimited wealth, he must give his priest unlimited wealth and cattle.
+
+<!-- P3301529 -->
+अथास्मै सुराकंसं हस्त आदधाति (*athāsmai surākaṃsaṃ hasta ādadhāti*) — then he places in his hand a cup of liquor, with the verse: स्वादिष्ठया मदिष्ठया पवस्व सोम धारया (*svādiṣṭhayā madiṣṭhayā pavasva soma dhārayā*) — flow, O Soma, with your sweetest, most intoxicating stream; इंद्राय पातवे सुत इति (*indrāya pātave suta iti*) — pressed for Indra to drink.
+
+<!-- P3301530 -->
+He shows what the teacher must do when the fee has been given: अथ दक्षिणास्वीकाराद- नंतरमस्मा अस्य क्षत्रियस्य हस्ते सुरया पूर्णं कांस्यपात्रं स्वादिष्ठयेति मंत्रेण स्थापयेत् (*atha dakṣiṇāsvīkārāda- nantaramasmā asya kṣatriyasya haste surayā pūrṇaṃ kāṃsyapātraṃ svādiṣṭhayeti mantreṇa sthāpayet*) — then, after receiving the fee, he should place in the hand of this Kshatriya a bronze vessel full of liquor with the mantra beginning "sweetest". स च मंत्रः कृष्णंगाभिषेके व्याख्यातः (*sa ca mantraḥ kṛṣṇaṅgābhiṣeke vyākhyātaḥ*) — and that mantra has been explained in the anointing of Krishnanga.
+
+<!-- P3301531 -->
+After the priest has received the fee from the king, he should place in the king's hand a bronze (copper) vessel filled with liquor and recite the mantra beginning "svadishthaya madishthaya" (Rigveda Samhita 9-1-1). The meaning of this mantra has been explained earlier.
+
+<!-- P3301532 -->
+तां पिबेद्यदत्र शिष्टं रसिनः सुतस्य यदिंद्रो अपिब- च्छचीभिः (*tāṃ pibedyadatra śiṣṭaṃ rasinaḥ sutasya yadindro apiba- cchacībhiḥ*) — he should drink it: what remains here of the juicy pressed (drink), which Indra drank with his powers; इदं तदस्य मनसा शिवेन सोमं राजान- मिह भक्षयामि (*idaṃ tadasya manasā śivena somaṃ rājāna- miha bhakṣayāmi*) — this that is its (remainder), with a gentle mind I here consume, king Soma; अभि त्वा वृषभा सुते सुतं सृजामि पीतये (*abhi tvā vṛṣabhā sute sutaṃ sṛjāmi pītaye*) — O bull, when the drink has been pressed I send forth the pressed drink to you to drink; तृंपा व्यश्नुही मदमिति (*tṛmpā vyaśnuhī madamiti*) — be satisfied, attain exhilaration.
+
+<!-- P3301533 -->
+He shows what the Kshatriya must do: तां कांस्यपात्रस्थां सुरां क्षत्रियो यदत्रेति मंत्रद्वयेन पिबेत् (*tāṃ kāṃsyapātrasthāṃ surāṃ kṣatriyo yadatreti mantradvayena pibet*) — the Kshatriya should drink that liquor in the bronze vessel with the two mantras beginning "yad atra". अत्र कांस्यपात्रे रसिनो रसयुक्तस्य सुतस्याभिषुतस्य व्रीह्याद्यंकुरजन्यस्य पेयद्रवस्य यच्छिष्टं योऽवस्थितो भागः (*atra kāṃsyapātre rasino rasayuktasya sutasyābhiṣutasya vrīhyādyaṅkurajanyasya peyadravasya yacchiṣṭaṃ yo 'vasthito bhāgaḥ*) — here, in the bronze vessel, what remains of the juicy, pressed, strained drinkable liquid made from the sprouts of rice and the like, the portion that is left. यच्च द्रव्यं शचीभिः कर्मविशेषैः संस्कृतमिंद्रोऽपिबत् (*yacca dravyaṃ śacībhiḥ karmaviśeṣaiḥ saṃskṛtamindro 'pibat*) — and the substance which Indra drank, refined by the shachis, special rites. शचीशब्दः कर्मनाम (*śacīśabdaḥ karmanāma*) — the word shachi is a name for a rite. इहास्मिन्न- भिषेककर्मणि सोमं राजानं सोमसदृशमस्य पेयद्रव्यस्य तदिदं स्वरूपं शिवेन शांतेन भक्तियुक्तेन मनसा भक्षयामि (*ihāsminna- bhiṣekakarmaṇi somaṃ rājānaṃ somasadṛśamasya peyadravyasya tadidaṃ svarūpaṃ śivena śāntena bhaktiyuktena manasā bhakṣayāmi*) — here, in this anointing rite, this form of this drinkable substance, resembling king Soma, I consume with a gentle, calm mind full of devotion. सोऽयमेको मंत्रः (*so 'yameko mantraḥ*) — this is the one mantra. हे वृषभ श्रेष्ठेंद्र त्वाऽभि त्वामभिलक्ष्य सुतेऽस्मिन्द्रव्येऽभिषुते सति पीतये तव पानार्थं सुतमभिषुतं द्रव्यं सृजामि त्वद्धस्ते ददामि (*he vṛṣabha śreṣṭhendra tvā 'bhi tvāmabhilakṣya sute 'smindravye 'bhiṣute sati pītaye tava pānārthaṃ sutamabhiṣutaṃ dravyaṃ sṛjāmi tvaddhaste dadāmi*) — O bull, excellent Indra, with regard to you, when this substance has been pressed, for your drinking, for your drink, I send forth the pressed substance, I put it in your hand. तृंप तेन द्रव्येण तृप्तो भव (*tṛmpa tena dravyeṇa tṛpto bhava*) — be satisfied: be content with that substance. मदं हर्षं व्यश्नुहि विशेषेण प्राप्नुहि (*madaṃ harṣaṃ vyaśnuhi viśeṣeṇa prāpnuhi*) — attain exhilaration, joy: attain it especially. अयं द्वितीयो मंत्रः (*ayaṃ dvitīyo mantraḥ*) — this is the second mantra.
+
+<!-- P3301534 -->
+Then the king must drink the liquor (soma) in the bronze vessel in his hand, reciting the two mantras to be stated. The meaning of the first mantra: O Soma, this soma, pressed with its juice and prepared in this bronze vessel and purified by special rites, which Indra drank, this excellent soma juice that remains in the vessel and is fit for drinking in the anointing rite, I drink with a calm and devout mind. This is the first mantra. "Abhi tva vrishabha sute" (Rigveda Samhita 8-45-22) is the second mantra; its meaning: for you, O best (Indra) in granting desires plentifully, this soma juice has been pressed and prepared with these substances. This soma I have placed in your hand. Drink it, be satisfied and attain joy especially: this is the meaning of the mantra.
+
+<!-- P3301535 -->
+यो ह वाव सोमपीथः सुरायां प्रविष्टः सहैवैते- नैंद्रेण महाभिषेकेणाभिषिक्तस्य क्षत्रियस्य भक्षितो भवति न सुरा (*yo ha vāva somapīthaḥ surāyāṃ praviṣṭaḥ sahaivaite- naindreṇa mahābhiṣekeṇābhiṣiktasya kṣatriyasya bhakṣito bhavati na surā*) — the soma-drinking that has entered into the liquor is consumed together with this great anointing of Indra by the anointed Kshatriya, and not the liquor.
+
+<!-- P3301536 -->
+He praises this drinking: यो ह वाव यः खलु सोमपीथः सोमस्य पान विशेषः सुरायां सुराद्रव्ये प्रविष्टोऽस्ति (*yo ha vāva yaḥ khalu somapīthaḥ somasya pāna viśeṣaḥ surāyāṃ surādravye praviṣṭo 'sti*) — the special soma-drinking that has entered into the liquor, the liquor substance. एतेन सोमपानविशेषेण सहैव पूर्वोक्तेंद्राभिषेकविधानेनाभिषिक्तस्य क्षत्रियस्य द्रव्यविशेषो भक्षितो भवति (*etena somapānaviśeṣeṇa sahaiva pūrvoktendrābhiṣekavidhānenābhiṣiktasya kṣatriyasya dravyaviśeṣo bhakṣito bhavati*) — together with this special soma-drinking, a special substance is consumed by the Kshatriya anointed by the previously stated rite of Indra's anointing. न तु सुरा भक्षिता भवति (*na tu surā bhakṣitā bhavati*) — but liquor is not consumed. सोऽयं मंत्रद्वयस्य महिमा (*so 'yaṃ mantradvayasya mahimā*) — this is the greatness of the two mantras.
+
+<!-- P3301537 -->
+They praise the soma drinking mentioned above. Even though the soma juice mentioned above has entered and mixed with the liquor (in the stomach) which the king drank after the anointing, it is as if the king had drunk soma. It is not as if he had drunk liquor (wine). This is the greatness of the soma juice.
+
+<!-- P3301538 -->
+तां पीत्वाऽभिमंत्रयेतापाम सोमं शं नो भवति (*tāṃ pītvā 'bhimantrayetāpāma somaṃ śaṃ no bhavati*) — having drunk it, he should address it with the verses "We have drunk soma" and "Be auspicious for us".
+
+<!-- P3301539 -->
+He prescribes the address after the drinking: अपाम सोममित्यृगेका (*apāma somamityṛgekā*) — "apama somam" is one verse. शं नो भवेति द्वितीया (*śaṃ no bhaveti dvitīyā*) — "sham no bhava" is the second. ताभ्यामभिमंत्रयेत (*tābhyāmabhimantrayeta*) — with these two he should address it.
+
+<!-- P3301540 -->
+After the king has drunk the soma juice as stated above, the priest must consecrate the king with the mantras to be stated further on. **NOTE** "Apama somam" (Rigveda Samhita 8-48-3) is the first mantra. "Sham no bhava hride apita indo" (Rigveda Samhita 8-48 followed by an unreadable number) is the second mantra. **NOTE** With these two mantras the priest must consecrate the king.
+
+<!-- P3301541 -->
+तद्यथैवादः प्रियः पुत्रः पितरं प्रिया वा जाया पतिं सुखं शिवमुपस्पृशत्याविस्रस एवं हैवैतेनैंद्रेण महाभिषेकेणाभिषिक्तस्य क्षत्रियस्य सुरा वा सोमो वाऽन्यद्वाऽन्नाद्यं सुखं शिवमुपस्पृशत्या विस्रसः (*tadyathaivādaḥ priyaḥ putraḥ pitaraṃ priyā vā jāyā patiṃ sukhaṃ śivamupaspṛśatyāvisrasa evaṃ haivaitenaindreṇa mahābhiṣekeṇābhiṣiktasya kṣatriyasya surā vā somo vā 'nyadvā 'nnādyaṃ sukhaṃ śivamupaspṛśatyā visrasaḥ*) — as a dear son touches his father, or a dear wife her husband, pleasantly and gently, until his limbs fall away, so for the Kshatriya anointed with this great anointing of Indra, liquor or soma or any other food touches him pleasantly and gently, until the dissolution of the body.
+
+<!-- P3301542 -->
+Now he praises the drinking by an illustration: तत्तत्र पानेऽदो लौकिकं निदर्शन मुच्यते (*tattatra pāne 'do laukikaṃ nidarśana mucyate*) — there, in this drinking, that worldly illustration is stated. यथैव प्रियः पुत्रः शिवं सुखं यथा भवति तथा पितरमुप स्पृशति (*yathaiva priyaḥ putraḥ śivaṃ sukhaṃ yathā bhavati tathā pitaramupa spṛśati*) — just as a dear son touches his father so that it is gentle and pleasant. प्रिया वा जाया च पतिं यथा स्पृशति (*priyā vā jāyā ca patiṃ yathā spṛśati*) — or as a dear wife touches her husband. शिवं शांतं शास्त्रनिषिद्ध मार्गेण यत्सुखं तन्नरकहेतुत्वादुग्रम् (*śivaṃ śāntaṃ śāstraniṣiddha mārgeṇa yatsukhaṃ tannarakahetutvādugram*) — "gentle" means calm; a pleasure by a path forbidden by the scriptures is fierce, because it causes hell. विहितमार्गेण तु तदभावाच्छां तम् (*vihitamārgeṇa tu tadabhāvācchāṃ tam*) — but by a prescribed path it is calm, because that is absent. सुखस्पर्शसावधिराविस्रस इत्यनेनोच्यते (*sukhasparśasāvadhirāvisrasa ityanenocyate*) — the limit of the pleasant touch is stated by "until the falling away". आविस्रस आविस्रंसनाद्देहपात पर्यंतमित्यर्थः (*āvisrasa āvisraṃsanāddehapāta paryantamityarthaḥ*) — avisrasah means up to the falling away, up to the fall of the body. यथा स्पर्शद्वयं दृष्टसुखहेतुः (*yathā sparśadvayaṃ dṛṣṭasukhahetuḥ*) — as the two touches are seen to be causes of pleasure. एवं हैवानेनैव प्रकारेण पूर्वोक्त्यैंद्रमहाभिषेकविधिनाऽभिषिक्तस्य क्षत्रियस्य सुरा वा सोमो वाऽन्यान्यन्नद्रव्याणि देहपातपर्यंतं शांतसुखस्पर्शप्रदानि (*evaṃ haivānenaiva prakāreṇa pūrvoktyaindramahābhiṣekavidhinā 'bhiṣiktasya kṣatriyasya surā vā somo vā 'nyānyannadravyāṇi dehapātaparyantaṃ śāntasukhasparśapradāni*) — so, in just this manner, for the Kshatriya anointed by the previously stated rule of the great anointing of Indra, liquor or soma and other food substances give a calm, pleasant touch up to the fall of the body.
+
+<!-- P3301543 -->
+Now they praise the drink by means of an illustration. A worldly illustration is given for this special drink. Just as the touch of a man's dear son on his father is pleasing, and just as the touch of a wife on her husband is pleasing, so the liquor (wine) or soma that the anointed king has drunk is pleasing to him. This kind of touch is called gentle and calm. A pleasure forbidden by the scriptures is fierce: it is the cause of hell. After the anointing, the touch produced by liquor and soma substances is a cause of pleasure up to death.
+
+<!-- P3301544 -->
+End.
+
+<!-- P3301545 -->
+English Translation
+
+<!-- P3301546 -->
+22 **NOTE**
+
+<!-- P3301547 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्य एकोनचत्वारिंशाध्याये षष्ठः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣya ekonacatvāriṃśādhyāye ṣaṣṭhaḥ khaṇḍaḥ*) — thus the sixth section of the thirty-ninth chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3301548 -->
+Here the sixth section in the thirty-ninth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301549 -->
+End.
+
+<!-- P3301550 -->
+एकोन चत्वारिंशाध्याये सप्तमः खंडः (*ekona catvāriṃśādhyāye saptamaḥ khaṇḍaḥ*) — the seventh section in the thirty-ninth chapter.
+
+<!-- P3301551 -->
+The seventh section in the thirty-ninth chapter.
+
+<!-- P3301552 -->
+End.
+
+**Progress note:** Done through PDF page 351
