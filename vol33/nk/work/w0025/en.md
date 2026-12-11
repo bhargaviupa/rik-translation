@@ -20,7 +20,7 @@ Separator.
 English Translation
 
 [P3300640]
-⟦ಇತಿ ಶ್ರೀಮತ್ಸಾಯಣಾಚಾರ್ಯವಿರಚಿತೇ ಮಾಧವೀಯೇ ವೇದಾರ್ಥಪ್ರಕ ಐತರೇಯಬ್ರಾಹ್ಮಣಭಾಷ್ಯಸ್ಯ ತ್ರಯಸ್ತ್ರಿಂಶಾಧ್ಯಾಯೇ ಪಂಚಮಃ ಖಂಡಃ⟧ Thus ends the fifth section in the thirty-third chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha (as the text stands) of the Madhaviya, composed by the venerable Sayanacharya.
+⟦ಇತಿ ಶ್ರೀಮತ್ಸಾಯಣಾಚಾರ್ಯವಿರಚಿತೇ ಮಾಧವೀಯೇ ವೇದಾರ್ಥಪ್ರಕ ಐತರೇಯಬ್ರಾಹ್ಮಣಭಾಷ್ಯಸ್ಯ ತ್ರಯಸ್ತ್ರಿಂಶಾಧ್ಯಾಯೇ ಪಂಚಮಃ ಖಂಡಃ⟧ Thus ends the fifth section in the thirty-third chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya.
 
 [P3300641]
 Here the fifth section in the thirty-third chapter of the Aitareya Brahmana is completed.

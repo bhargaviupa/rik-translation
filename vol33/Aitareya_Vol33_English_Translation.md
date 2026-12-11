@@ -1943,7 +1943,7 @@ Separator.
 English Translation
 
 <!-- P3300640 -->
-इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रक ऐतरेयब्राह्मणभाष्यस्य त्रयस्त्रिंशाध्याये पंचमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthapraka aitareyabrāhmaṇabhāṣyasya trayastriṃśādhyāye pañcamaḥ khaṇḍaḥ*) Thus ends the fifth section in the thirty-third chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha (as the text stands) of the Madhaviya, composed by the venerable Sayanacharya.
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रक ऐतरेयब्राह्मणभाष्यस्य त्रयस्त्रिंशाध्याये पंचमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthapraka aitareyabrāhmaṇabhāṣyasya trayastriṃśādhyāye pañcamaḥ khaṇḍaḥ*) Thus ends the fifth section in the thirty-third chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya.
 
 <!-- P3300641 -->
 Here the fifth section in the thirty-third chapter of the Aitareya Brahmana is completed.
