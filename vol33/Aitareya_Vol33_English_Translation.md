@@ -4640,4 +4640,110 @@ For the purpose of the coronation they made for Indra the seat called asandi, ma
 <!-- P3301384 -->
 तास्मंत्रान्दर्शयति (*tāsmantrāndarśayati*) — he shows those mantras: वस्वादयो देवगणा गायत्र्यादिच्छंदोभिस्त्रिव्यदादिस्तोम्यै रथंतरादिसामभिश्च सह हे आसंदि त्वां प्रथमत आरोहंतु (*vasvādayo devagaṇā gāyatryādicchandobhistrivyadādistomyai rathantarādisāmabhiśca saha he āsandi tvāṃ prathamata ārohantu*) — may the groups of gods beginning with the Vasus, together with the metres beginning with the gayatri, the hymn-forms beginning with the trivrit, and the chants beginning with the Rathantara, first ascend you, O seat. ताननु पश्चादहमारोहामि (*tānanu paścādahamārohāmi*) — after them I ascend afterwards. आस्या इत्यनेनापि वस्वादिशब्दवत्कश्चिद्देवगणविशेष उच्यते साम्राज्यादीन्यारोहणप्रयोजनानि (*āsyā ityanenāpi vasvādiśabdavatkaściddevagaṇaviśeṣa ucyate sāmrājyādīnyārohaṇaprayojanāni*) — by the word "Aptya" too, like the word "Vasus", a certain special group of gods is meant; imperial rule and the rest are the purposes of the ascending. एते च शब्दाः पूर्वाध्याये व्याघ्रचर्मास्तृणातीत्यस्मिन्खंडे व्याख्याताः (*ete ca śabdāḥ pūrvādhyāye vyāghracarmāstṛṇātītyasminkhaṇḍe vyākhyātāḥ*) — and these words were explained in the previous chapter, in the section beginning "he spreads a tiger skin". एतैः षड्भिर्मंत्रैरिंद्र उक्ता मासंदीमारोहत् (*etaiḥ ṣaḍbhirmantrairindra uktā māsandīmārohat*) — with these six mantras Indra ascended the seat as stated.
 
-**Progress note:** Done through PDF page 314
+<!-- done W0053 (PDF pp. 314-322) -->
+<!-- P3301385 -->
+He explains the mantras recited when Indra ascends the seat (the throne). When Indra ascended the seat he uttered the mantras as stated further on. O seat called आसंदि (*āsandi*), may the groups of gods called the eight Vasus first ascend and sit on you (the seat) with the metres beginning with the gayatri, the hymn-forms beginning with the trivrit, and the chants beginning with the Rathantara. Afterwards I shall ascend and sit for the sake of obtaining imperial rule. Likewise, O seat, when the deities called the eleven Rudras ascend and sit on you with the trishtubh metre, the fifteenfold hymn-form and the Brihat chant, I too afterwards shall ascend and sit on you, the asandi, for the sake of enjoyment. Afterwards may the groups of gods called the twelve Adityas ascend and sit with the jagati metre, the seventeenfold hymn-form and the chant called Vairupa; afterwards I shall ascend and sit for lordship over the heavenly world. Afterwards may the groups of deities called the All-gods ascend and sit with the anushtubh metre, the twenty-one-fold hymn-form and the mantra-chant called Vairaja. Afterwards I shall ascend and sit for lordship over the various kingdoms. May the former deities called Sadhyas ascend and sit with the pankti metre, the twenty-seven-fold hymn-form and the chant called Shakvara. Afterwards I shall ascend and sit for lordship over the kingdom. Afterwards may the Marut deities and the Angirases ascend and sit with the metre called the over-metre, the thirty-three-fold hymn-form and the chant called Raivata. Afterwards I shall sit for the sake of obtaining the highest position and the position of great king, and also for acting as lord, holding everything in my own control. Reciting the above mantras, which have this meaning, Indra sat on the throne.
+
+<!-- P3301386 -->
+तमेतस्यामासंद्यामासीनं विश्वे देवा अब्रुवन्ना अनभ्युत्कृष्ट इंद्रो वीर्यं कर्तुमर्हत्यभ्येनमुत्क्रोशनोति तथेति तं विश्वे देवा अभ्युदक्रोशन्निमं देवा अभ्युत्क्रोशत सम्राजं साम्राज्यं विराजं वैराज्यं राजानं राजपितरं परमेष्ठिनं पारमेष्ठ्यं क्षत्रमजनि क्षत्रियोऽजनि विश्वस्य भूतस्याधिपतिरजनि विशा मत्ताऽजनि पुरां भेत्ताऽजन्यसुराणां हंताऽजनि ब्रह्मणो गोप्ताऽजनि धर्मस्य गोप्ताऽजनीति (*tametasyāmāsandyāmāsīnaṃ viśve devā abruvannā anabhyutkṛṣṭa indro vīryaṃ kartumarhatyabhyenamutkrośanoti tatheti taṃ viśve devā abhyudakrośannimaṃ devā abhyutkrośata samrājaṃ sāmrājyaṃ virājaṃ vairājyaṃ rājānaṃ rājapitaraṃ parameṣṭhinaṃ pārameṣṭhyaṃ kṣatramajani kṣatriyo 'jani viśvasya bhūtasyādhipatirajani viśā mattā 'jani purāṃ bhettā 'janyasurāṇāṃ hantā 'jani brahmaṇo goptā 'jani dharmasya goptā 'janīti*) — the All-gods said to him seated on this seat: "Indra, not yet proclaimed, is not fit to show valor; let us proclaim him." "So be it." Then the All-gods proclaimed him: "O gods, proclaim this one, the sovereign, imperial rule, the supreme ruler, supreme rule, the king, father of kings, the one in the highest place, the highest position. The ruling power is born, the Kshatriya is born, the lord of all beings is born, the eater of the people is born, the breaker of strongholds is born, the slayer of the Asuras is born, the guardian of sacred knowledge is born, the guardian of law is born."
+
+<!-- P3301387 -->
+He shows the proclaiming by the gods after Indra's ascent. एतस्यां वेदमय्यामासंद्यामासीनं तमिंद्रं प्रति विश्वे सर्वे देवाः परस्परमिदमब्रुवन् (*etasyāṃ vedamayyāmāsandyāmāsīnaṃ tamindraṃ prati viśve sarve devāḥ parasparamidamabruvan*) — to Indra seated on this seat made of the Veda, all the gods said this to one another. यथा लोके बंदिनो गुणकथनेन राज्ञः कीर्तिं कुर्वंति (*yathā loke bandino guṇakathanena rājñaḥ kīrtiṃ kurvanti*) — as in the world bards make the fame of a king by reciting his qualities, एवमत्रापि गुणकीर्तनमभ्युत्क्रोशनम् (*evamatrāpi guṇakīrtanamabhyutkrośanam*) — so here too the proclaiming is the recital of qualities. तेन रहितोऽनभ्युत्कृष्ट इंद्रो युद्धादौ वीर्यं कर्तुं नैवार्हति (*tena rahito 'nabhyutkṛṣṭa indro yuddhādau vīryaṃ kartuṃ naivārhati*) — without that, Indra, not proclaimed, is not at all fit to show valor in battle and the like; कीर्तिमंतरेण परेषां भीत्यनुदयात् (*kīrtimantareṇa pareṣāṃ bhītyanudayāt*) — because without fame no fear arises in others. तस्मादभित एनमिंद्रमभ्यु (*tasmādabhita enamindramabhyu*) — therefore on all sides this Indra त्क्रोशामोद्घोषयामेति विचार्य तथैवांगीकृत्य तमिंद्रं सर्वे देवा अभ्युपक्रोशन् (*tkrośāmodghoṣayāmeti vicārya tathaivāṅgīkṛtya tamindraṃ sarve devā abhyupakrośan*) — let us proclaim and announce; having thus considered and agreed, all the gods proclaimed that Indra. इममित्यादिरभ्युत्क्रोशनप्रकारः (*imamityādirabhyutkrośanaprakāraḥ*) — beginning with "this one" is the manner of the proclaiming. हे देवा इममिंद्रमभित उत्क्रोशतोद्घोषयत (*he devā imamindramabhita utkrośatodghoṣayata*) — O gods, proclaim and announce this Indra on all sides. किंवृशमिंद्रं सम्राट्स्वरूपमुत एव साम्राज्यं कर्तुमर्हम् (*kiṃvṛśamindraṃ samrāṭsvarūpamuta eva sāmrājyaṃ kartumarham*) — what kind of Indra? One who is of the nature of a sovereign and for that very reason fit to exercise imperial rule. भोजं भोक्तारमुत एव भोजपितरं भोजपालकं स्वराड्रूपत्वादेव स्वाराज्यं कर्तुमर्हं राजरूपत्वादेव राजपितरं सर्वेषां राज्ञां पालकम् (*bhojaṃ bhoktāramuta eva bhojapitaraṃ bhojapālakaṃ svarāḍrūpatvādeva svārājyaṃ kartumarhaṃ rājarūpatvādeva rājapitaraṃ sarveṣāṃ rājñāṃ pālakam*) — the enjoyer, and for that reason father of enjoyers, protector of enjoyers; being of the nature of a self-ruler, fit to exercise self-rule; being of the nature of a king, the father of kings, the protector of all kings. परमेष्ठिरूपत्वात्पारमेष्ठ्यं पदमनुभवितुं योग्यम् (*parameṣṭhirūpatvātpārameṣṭhyaṃ padamanubhavituṃ yogyam*) — being of the nature of one in the highest place, fit to enjoy the position of highest rank. क्षत्रमजनि (*kṣatramajani*) — the ruling power is born. ईदृशी क्षत्रियजातिर्लोके समुत्पन्ना तज्जातिमान् क्षत्रियः पुरुषः समुत्पन्नः (*īdṛśī kṣatriyajātirloke samutpannā tajjātimān kṣatriyaḥ puruṣaḥ samutpannaḥ*) — such a Kshatriya class has arisen in the world, and a Kshatriya man belonging to that class has arisen. सर्वस्य प्राणिजातस्याधिपतिः समुत्पन्नः (*sarvasya prāṇijātasyādhipatiḥ samutpannaḥ*) — the lord of all living creatures has arisen. विशां प्रजानामत्ता भोक्ता समुत्पन्नः (*viśāṃ prajānāmattā bhoktā samutpannaḥ*) — the eater, the enjoyer, of the people, the subjects, has arisen. पुरां परकीयाणां भेत्ता विदारयिता समुत्पन्नः (*purāṃ parakīyāṇāṃ bhettā vidārayitā samutpannaḥ*) — the breaker, the splitter, of the strongholds of others has arisen. असुराणां हंता घातुकः समुत्पन्नः (*asurāṇāṃ hantā ghātukaḥ samutpannaḥ*) — the slayer, the killer, of the Asuras has arisen. ब्रह्मणो वेदस्य गोप्ता रक्षकः समुत्पन्नः (*brahmaṇo vedasya goptā rakṣakaḥ samutpannaḥ*) — the guardian, the protector, of Brahman, the Veda, has arisen. धर्मस्य वेदोक्तस्य गोप्ता रक्षकः समुत्पन्नः (*dharmasya vedoktasya goptā rakṣakaḥ samutpannaḥ*) — the guardian, the protector, of the law stated in the Veda has arisen. इत्ययमभ्युत्क्रोशमंत्रः (*ityayamabhyutkrośamantraḥ*) — this is the proclaiming mantra.
+
+<!-- P3301388 -->
+After Indra had ascended the throne, the gods proclaimed Indra with various titles. Seeing Indra seated on the throne (seat) of the nature of the Veda, as stated above, all the gods spoke thus to one another. In the world, bards and heralds proclaim the qualities and the fame of their king. If a king's qualities and fame are not praised and proclaimed, such a king cannot gain fame by victory in battles and the like. Therefore they said to one another that it was fitting for them to praise and proclaim to all the qualities, fame and titles of this Indra, who is their king. Then they began to proclaim the qualities of that Indra. What kind of person is that Indra? साम्राज्यं (*sāmrājyaṃ*) means one fit to protect and rule the empire, the whole country; भोजं (*bhojaṃ*), one who enjoys happiness and pleasures; स्वराजं (*svarājaṃ*), one who rules the lordship of the kingdom independently; विराजं (*virājaṃ*), a king specially renowned; राजपितरं (*rājapitaraṃ*), one who cherishes kings like a father; परमोष्ठिनं (*paramoṣṭhinaṃ*), one who has attained the highest station. Such a Kshatriya king has now been born. This king is the lord (master) of all living beings. The king who cherishes his subjects has now been born. The king who demolishes and destroys the cities of enemy kings has been born. The king who slays and destroys the Asuras has been born. The brave one who protects and guards the Vedic scriptures and the Brahmins has been born. This king named Indra, who protects the law stated in the Veda and upholds justice, has been born. These and such descriptions and praises of qualities the gods all proclaimed with a loud voice.
+
+<!-- P3301389 -->
+तमभ्युत्क्रशं प्रजापतिरभिषेक्ष्यन्नेतयर्चाभ्यमंत्रयत (*tamabhyutkraśaṃ prajāpatirabhiṣekṣyannetayarcābhyamantrayata*) — after this proclaiming, Prajapati, about to consecrate him, addressed him with this verse.
+
+<!-- P3301390 -->
+He shows the action of Prajapati after the proclaiming: एतया निषादेति वक्ष्यमाणया (*etayā niṣādeti vakṣyamāṇayā*) — with this verse beginning "he sat down", which is to be stated.
+
+<!-- P3301391 -->
+After the qualities and fame of Indra had been praised and proclaimed, the next act performed by Prajapati is told. After all the gods, as stated above, had praised and proclaimed Indra with titles suited to a king, Prajapati sprinkled Indra with the mantras to be stated further on.
+
+<!-- P3301392 -->
+English Translation
+
+<!-- P3301393 -->
+इति श्रीमत्सायणाचार्यविरचिते माधनीये वेदार्थप्रकाशे ऐतरेयब्राह्मणभाष्ये अष्टत्रिंशाध्याये प्रथमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhanīye vedārthaprakāśe aitareyabrāhmaṇabhāṣye aṣṭatriṃśādhyāye prathamaḥ khaṇḍaḥ*) — thus ends the first section of the thirty-eighth chapter, in the commentary on the Aitareya Brahmana, the Light of the Meaning of the Veda, composed by the venerable Sayanacharya.
+
+<!-- P3301394 -->
+Here the first section in the thirty-eighth chapter of the Aitareya Brahmana is completed.
+
+<!-- P3301395 -->
+अथ अष्टत्रिंशाध्याये द्वितीयः खंडः (*atha aṣṭatriṃśādhyāye dvitīyaḥ khaṇḍaḥ*) — now the second section in the thirty-eighth chapter.
+
+<!-- P3301396 -->
+The second section in the thirty-eighth chapter.
+
+<!-- P3301397 -->
+[The mantras recited by Prajapati at the time of Indra's being established on the seat.]
+
+<!-- P3301398 -->
+निषसाद धृतव्रतो वरुणः पस्त्यास्वा (*niṣasāda dhṛtavrato varuṇaḥ pastyāsvā*) साम्राज्याय भौज्याय स्वाराज्याय वैराज्याय पारमेष्ठ्याय (*sāmrājyāya bhaujyāya svārājyāya vairājyāya pārameṣṭhyāya*) — Varuna, of firm vows, sat down in the dwellings, for imperial rule, for enjoyment, for self-rule, for wide dominion, for the highest rank, 20 **NOTE** राज्याय माहाराज्यायाऽऽधिपत्याय स्वावश्यायाऽऽतिष्ठाय सुक्रतुरिति (*rājyāya māhārājyāyā ' 'dhipatyāya svāvaśyāyā ' 'tiṣṭhāya sukraturiti*) — for kingship, for great kingship, for overlordship, for self-dependence, for highest standing, being of good resolve.
+
+<!-- P3301399 -->
+एतयर्चाभ्यमंत्रयतेऽत्र योऽयं मंत्र ऋक्शब्देन विवक्षितस्तं मंत्रं दर्शयति (*etayarcābhyamantrayate 'tra yo 'yaṃ mantra ṛkśabdena vivakṣitastaṃ mantraṃ darśayati*) — "he addressed with this verse": the mantra intended here by the word "verse" he shows. धृतव्रतः स्वीकृतनियमो वरुणः सर्वस्यानिष्टस्य निवारयितेंद्रः (*dhṛtavrataḥ svīkṛtaniyamo varuṇaḥ sarvasyāniṣṭasya nivārayitendraḥ*) — "of firm vows" is one who has accepted his rule; Varuna is Indra, the remover of all that is undesirable. पस्त्यासु गृहेष्वागत्य साम्राज्यादिफलसिद्ध्यर्थं सक्रतुः शोभनसंकल्पो भूत्वा निषसाद्यामासंद्यां निषण्णवान् (*pastyāsu gṛheṣvāgatya sāmrājyādiphalasiddhyarthaṃ sakratuḥ śobhanasaṅkalpo bhūtvā niṣasādyāmāsandyāṃ niṣaṇṇavān*) — having come to the dwellings, for the accomplishment of the fruit of imperial rule and the rest, being of good resolve, of excellent intention, he sat down on that seat.
+
+<!-- P3301400 -->
+He states the mantra recited by Prajapati in addressing Indra. Indra, who himself observes the rules of nature (of the universe), who urges others to observe them, and who removes all that is undesirable, came to the dwelling and sat, with an excellent and firm resolve (intention), on the seat called asandi, for the accomplishment of the fruit of imperial rule and the rest.
+
+<!-- P3301401 -->
+तमेतस्यामासंद्यामासीनं प्रजापतिः पुरुस्तात्तिष्ठन्प्रत्यङ्मुख औदुंबर्याऽऽर्द्रया शाखया सपलाशया जातरूपमयेन च पवित्रेणांतर्धायाभ्यषिंचदिमा आपः शिवतमा इत्येतेन तृचेन देवस्य त्वेति च यजुषा भूर्भुवः स्वरित्येताभिश्च व्याहृतिभिः (*tametasyāmāsandyāmāsīnaṃ prajāpatiḥ purustāttiṣṭhanpratyaṅmukha audumbaryā ' 'rdrayā śākhayā sapalāśayā jātarūpamayena ca pavitreṇāntardhāyābhyaṣiñcadimā āpaḥ śivatamā ityetena tṛcena devasya tveti ca yajuṣā bhūrbhuvaḥ svarityetābhiśca vyāhṛtibhiḥ*) — Prajapati, standing in front, facing west, put between a fresh udumbara twig with leaves and a golden purifier, and sprinkled him seated on this seat, with the three-verse hymn "These waters are most auspicious", with the sacrificial formula "of the god", and with these utterances "bhur, bhuvah, svar".
+
+<!-- P3301402 -->
+He shows the manner of consecration of Indra, who was addressed with this mantra. एतस्यां पूर्वोक्तायां वेदमय्यामासंद्यामासीनं तमिंद्रं प्रजापतिरभ्यषिंचत् (*etasyāṃ pūrvoktāyāṃ vedamayyāmāsandyāmāsīnaṃ tamindraṃ prajāpatirabhyaṣiñcat*) — Prajapati sprinkled that Indra seated on this previously stated seat made of the Veda. किं कुर्वन् (*kiṃ kurvan*) — doing what? पुरस्तादासंद्याः पूर्वस्यां दिशि प्रत्यङ्मुखस्तिष्ठन् (*purastādāsandyāḥ pūrvasyāṃ diśi pratyaṅmukhastiṣṭhan*) — standing in front of the seat, in the eastern direction, facing west. किं कृत्वा (*kiṃ kṛtvā*) — having done what? आद्रयाऽर्द्रपुत्रोपेतयोदुंबरशाखाया सुवर्णमयेन च पवित्रेणांतर्धाय व्यवधानं कृत्वा (*ādrayā 'rdraputropetayodumbaraśākhāyā suvarṇamayena ca pavitreṇāntardhāya vyavadhānaṃ kṛtvā*) — having put between a screen of a fresh udumbara twig bearing leaves and a golden purifier. केन मंत्रेण (*kena mantreṇa*) — with what mantra? इमा आपः शिवतमा इत्यादिकेन कृत्स्नंगाभिषेके प्रोक्तेन त्रिविधेन मंत्रजातेन (*imā āpaḥ śivatamā ityādikena kṛtsnaṅgābhiṣeke proktena trividhena mantrajātena*) — with the threefold group of mantras beginning "These waters are most auspicious", stated in the complete consecration.
+
+<!-- P3301403 -->
+After Indra, addressed with the mantra called "he sat down, of firm vows" stated above, had sat on the seat, the manner of the consecration performed on him by Prajapati is explained. Prajapati consecrated Indra, who sat on the throne called asandi, made of the Veda. How he did it: after Indra sat on the seat called asandi facing east, Prajapati, in front of him, that is, facing west, with the tip of an udumbara tree dipped in water, or with a golden twig, placing a purifier on them, consecrated Indra with the three verses beginning इमा आपः शिवतमाः (*imā āpaḥ śivatamāḥ*), with the sacrificial formula देवस्य त्वा (*devasya tvā*), with the utterances भूर्भुवःस्वः (*bhūrbhuvaḥsvaḥ*), and with the other consecration mantras.
+
+<!-- P3301404 -->
+Ornament.
+
+<!-- P3301405 -->
+English Translation
+
+<!-- P3301406 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये अष्टत्रिंशाध्याये द्वितीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye aṣṭatriṃśādhyāye dvitīyaḥ khaṇḍaḥ*) — thus ends the second section of the thirty-eighth chapter, in the commentary on the Aitareya Brahmana, the Light of the Meaning of the Veda of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3301407 -->
+Here the second section in the thirty-eighth chapter of the Aitareya Brahmana is completed.
+
+<!-- P3301408 -->
+Ornament.
+
+<!-- P3301409 -->
+अथ अष्टत्रिंशाध्याये तृतीयः खंडः (*atha aṣṭatriṃśādhyāye tṛtīyaḥ khaṇḍaḥ*) — now the third section in the thirty-eighth chapter.
+
+<!-- P3301410 -->
+The third section in the thirty-eighth chapter.
+
+<!-- P3301411 -->
+Ornament.
+
+<!-- P3301412 -->
+[Indra, consecrated in the various directions by many gods, is proclaimed king of the whole empire.]
+
+<!-- P3301413 -->
+Ornament.
+
+<!-- P3301414 -->
+अथैनं प्राच्यां दिशि वसवो देवाः षड्भिश्चैव पंचविंशैरहोभिरभ्यषिंचन्नेतेन च तृचेनैतेन च यजुषैताभिश्चव्याहृतिभिः साम्राज्याय (*athainaṃ prācyāṃ diśi vasavo devāḥ ṣaḍbhiścaiva pañcaviṃśairahobhirabhyaṣiñcannetena ca tṛcenaitena ca yajuṣaitābhiścavyāhṛtibhiḥ sāmrājyāya*) — then in the eastern direction the Vasu gods consecrated him with six twenty-five-day periods, with this three-verse hymn, with this sacrificial formula, and with these utterances, for imperial rule.
+
+<!-- P3301415 -->
+इंद्रस्य प्रजापतिकृताभिषेकादूर्ध्वं दिग्भेदेन देवविशेषैरभिषेकः कृतः (*indrasya prajāpatikṛtābhiṣekādūrdhvaṃ digbhedena devaviśeṣairabhiṣekaḥ kṛtaḥ*) — after the consecration of Indra by Prajapati, consecration was performed by particular gods according to the different directions. तत्र प्राच्यां दिश्यभिषेकं दर्शयति (*tatra prācyāṃ diśyabhiṣekaṃ darśayati*) — of these he shows the consecration in the eastern direction: अथ प्रजापत्यभिषेकानंतरमेनमिंद्रं प्राच्यां दिश्यवस्थिता वसवो देवा एकत्रिंशत्स्वहःसु पूर्वोक्तैर्मंत्रैरभ्यषिंचन् (*atha prajāpatyabhiṣekānantaramenamindraṃ prācyāṃ diśyavasthitā vasavo devā ekatriṃśatsvahaḥsu pūrvoktairmantrairabhyaṣiñcan*) — then, after the consecration by Prajapati, the Vasu gods stationed in the eastern direction consecrated this Indra during thirty-one days with the mantras stated before. तच्च साम्राज्यसिद्धये भवति (*tacca sāmrājyasiddhaye bhavati*) — and that is for the accomplishment of imperial rule.
+
+<!-- P3301416 -->
+After Prajapati had consecrated Indra, the other gods performed consecrations in the various directions. The order of the consecration performed in the east is now explained. After Prajapati had finished the coronation of Indra, the gods called the eight Vasus, who were in the east, for thirty-one days consecrated Indra with the mantras stated before, from the Rigveda, the Yajurveda, the utterances and so on, for the accomplishment of imperial lordship.
+
+<!-- P3301417 -->
+तस्मादेतस्यां प्राच्यां दिशि ये के च प्राच्यानां राजानः साम्राज्यायैव तेऽभिषिच्यंते सम्राळित्येनानभिषिक्तानाचक्षत एतामेव देवानां विहितमनु (*tasmādetasyāṃ prācyāṃ diśi ye ke ca prācyānāṃ rājānaḥ sāmrājyāyaiva te 'bhiṣicyante samrāḷityenānabhiṣiktānācakṣata etāmeva devānāṃ vihitamanu*) — therefore in this eastern direction whatever kings of the easterners there are are consecrated for imperial rule alone, and they call those consecrated "sovereign", following this ordinance of the gods.
+
+<!-- P3301418 -->
+By showing the present-day custom of the world he makes widely known the consecration of Indra in the eastern direction. इदानींतनलौकिकाचारप्रदर्शनेनेंद्रस्य प्राच्यां दिशि तमभिषेकं प्रथयति (*idānīntanalaukikācārapradarśanenendrasya prācyāṃ diśi tamabhiṣekaṃ prathayati*) — by showing the present-day custom of the world he proclaims that consecration of Indra in the eastern direction. यस्माद्वसुभिः प्राच्यां दिशि तमभिषेकः कृतस्तस्मादिदानीमपि प्राच्यानां पूर्वदिग्वर्तिनां मनुष्याणां ये के च राजानः संति ते सर्वेऽपि देवानां (*yasmādvasubhiḥ prācyāṃ diśi tamabhiṣekaḥ kṛtastasmādidānīmapi prācyānāṃ pūrvadigvartināṃ manuṣyāṇāṃ ye ke ca rājānaḥ santi te sarve 'pi devānāṃ*) — because that consecration was performed by the Vasus in the eastern direction, therefore even now whatever kings there are of the easterners, the men living in the eastern direction, all of them, of the gods च वसूनां च संबंधिनीमेतामेव विहितिं पूर्वोक्तमेव विधानमनु साम्राज्यसिद्ध्यर्थमभिषिच्यंतेऽत एवाभिषिक्तानेनास्राज्ञः सम्राळित्यनेन शब्देन व्यवहरंति (*ca vasūnāṃ ca sambandhinīmetāmeva vihitiṃ pūrvoktameva vidhānamanu sāmrājyasiddhyarthamabhiṣicyante 'ta evābhiṣiktānenāsrājñaḥ samrāḷityanena śabdena vyavaharanti*) — and of the Vasus, following this very ordinance, the rule stated before, are consecrated for the accomplishment of imperial rule; for that very reason they address kings so consecrated by the word "sovereign".
+
+<!-- P3301419 -->
+Following the order in which the Vasus consecrated Indra in the east, as stated above, even now men on this earth consecrate their kings in the east following the very rite by which the Vasus consecrated Indra, so that imperial lordship may be accomplished for that king. A king consecrated in this manner is called by the name sovereign.
+
+**Progress note:** Done through PDF page 322
