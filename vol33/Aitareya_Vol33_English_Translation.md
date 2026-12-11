@@ -9012,4 +9012,119 @@ After reciting the Vasha hymn, he prescribes the Sudadoha verse ता अस्
 <!-- P3302825 -->
 इत्यस्या ऋचः परित्यागं विधत्ते (*ityasyā ṛcaḥ parityāgaṃ vidhatte*) He prescribes the leaving of this verse. तां सूददोहसं द्वादशवारं (*tāṃ sūdadohasaṃ dvādaśavāraṃ*) That Sudadoha twelve times, तत ऊर्ध्वमत्र वशशंसनस्थाने परित्यजेत् (*tata ūrdhvamatra vaśaśaṃsanasthāne parityajet*) and after that he should leave it here, at the place of the Vasha recitation. न त्वितऊर्ध्वमूरुभागस्थाने तां सूददोहसं परेत् (*na tvitaūrdhvamūrubhāgasthāne tāṃ sūdadohasaṃ paret*) But he should not recite that Sudadoha after this, at the place of the thigh part. शस्त्रपक्षिणः पूर्वोर्क्ता एकादशावयवा आत्मा ग्रीवा शिरोविजवो द्वौ पक्षौ पुच्छं तृचाशीतिरूपाणि त्रीण्यन्नानि वशाख्यमुदरं चेति (*śastrapakṣiṇaḥ pūrvorktā ekādaśāvayavā ātmā grīvā śirovijavo dvau pakṣau pucchaṃ tṛcāśītirūpāṇi trīṇyannāni vaśākhyamudaraṃ ceti*) The eleven parts of the bird of the shastra stated before are: the body, the neck, the head, the Vijava, the two wings, the tail, the three foods in the form of the tricha-ashitis, and the belly called Vasha. तत्र सर्वत्र सूददोहाः सकृत्परिता पुच्छे तु धाय्यायाः पुरस्तादुपरिष्टाच्च द्विः परिता (*tatra sarvatra sūdadohāḥ sakṛtparitā pucche tu dhāyyāyāḥ purastādupariṣṭācca dviḥ paritā*) In all of them the Sudadohas are recited once, but in the tail twice, before and after the Dhayya; एवं द्वादशावृत्तिः (*evaṃ dvādaśāvṛttiḥ*) thus there are twelve repetitions. शरीरगता इमे प्राणाश्च च्छिद्रभेदेन द्वादशविधाः (*śarīragatā ime prāṇāśca cchidrabhedena dvādaśavidhāḥ*) These vital breaths in the body too are of twelve kinds, by the difference of openings: शिरसि सप्त च्छिद्राणि (*śirasi sapta cchidrāṇi*) seven openings in the head, स्तनयोर्द्वे धिद्रे नाभ्यां पायुगुदयोश्च त्रीणि (*stanayordve dhidre nābhyāṃ pāyugudayośca trīṇi*) two openings in the breasts, and three in the navel and the lower openings. एतेषु द्वादशसु च्छिद्रेष्वेव सर्वे प्राणाः प्राप्यंते (*eteṣu dvādaśasu cchidreṣveva sarve prāṇāḥ prāpyante*) Only in these twelve openings are all the vital breaths obtained. अत एव मंत्रात्मना ते प्राणाः संस्क्रियंते (*ata eva mantrātmanā te prāṇāḥ saṃskriyante*) Hence by the nature of mantra those vital breaths are perfected. यस्माद्द्वादशविध प्राणसाम्यमत्र सघाप्तं तस्मादेनामृजमत्र परित्यजेत् (*yasmāddvādaśavidha prāṇasāmyamatra saghāptaṃ tasmādenāmṛjamatra parityajet*) Since the likeness to the twelve kinds of vital breath is thus obtained, he should leave this verse here. न तूपरितन ऊरुभागे परेत् (*na tūparitana ūrubhāge paret*) But he should not recite it in the upper thigh part.
 
-**Progress note:** Done through PDF page 615
+<!-- done W0100 (PDF pp. 615-621) -->
+<!-- P3302826 -->
+After explaining the praise of the Vasha part, he shows the leaving of the Sudadoha verse ता अस्य (*tā asya*) (Rigveda Samhita 8-99-4). After this Sudadoha has been recited twelve times, it is to be left at the place of the Vasha part. Besides, it must not be recited at the place of the thigh part that is spoken of next. For the bird that is the shastra, eleven limbs have been explained before: the body (atma), the neck (grivA, throat), the head, the Vijaya (root of the wing), the two wings, the tail (the tips of the feathers), the three kinds of food in the form of tricha-ashitis, and the belly, the Vasha part. After reciting each of these, the Sudadoha is said once. In the tail it is said twice, before and after the recitation of the Dhayya mantra. Thus in all twelve repetitions of the Sudadoha recitation are made. The vital breaths in the body too are of twelve kinds by the difference of their openings: in the head six (2 ears, 2 nostrils, 2 eyes, mouth), in the breasts two, in the navel one, and one each in the urinary and anal openings (the passages of urine and excrement). In these twelve openings all the vital breaths are included. They become pure by the recitation of this mantra. Since the likeness to the twelve kinds of vital breath is thus fulfilled for the Sudadoha, it is to be left here; that is, it must not be recited at the next part.
+
+<!-- P3302827 -->
+इंद्राग्नी युवं सुन इत्यैंद्राग्ना ऊरू उर्वष्ठिवे प्रतिष्ठे (*indrāgnī yuvaṃ suna ityaindrāgnā ūrū urvaṣṭhive pratiṣṭhe*) The hymn beginning "Indragni yuvam" is addressed to Indra and Agni; they are the two thighs, the two knee-caps, the two supports.
+
+<!-- P3302828 -->
+उदरभागवनुक्त्वा शस्त्रपक्षिण ऊरुभागं विधत्ते (*udarabhāgavanuktvā śastrapakṣiṇa ūrubhāgaṃ vidhatte*) Having spoken of the belly part, he prescribes the thigh part of the bird of the shastra: इंद्राग्नी युवम् (*indrāgnī yuvam*) इत्यादिसूक्तं द्वादशर्चं तच्च शस्त्रपक्षिण ऊरुत्वेन पठनीयम् (*ityādisūktaṃ dvādaśarcaṃ tacca śastrapakṣiṇa ūrutvena paṭhanīyam*) the hymn beginning thus has twelve verses, and it is to be recited as the thigh of the bird of the shastra. अस्मिन्सूक्ते याविंद्राग्नी प्रतीयेते तयोः संबंधिनौ पक्षिण ऊरू (*asminsūkte yāvindrāgnī pratīyete tayoḥ sambandhinau pakṣiṇa ūrū*) The two Indra and Agni who appear in this hymn, the thighs of the bird are connected with them. इंद्राग्नी वै देवानामोजिष्ठा बलिष्ठा (*indrāgnī vai devānāmojiṣṭhā baliṣṭhā*) (Taittiriya Brahmana 3-8-2) "Indra and Agni are the most vigorous and strongest of the gods." इति तयोः प्रबलत्वश्रवणादूर्वोश्च गमनादिव्यवहार हेतुत्वेन प्रबलत्वात् (*iti tayoḥ prabalatvaśravaṇādūrvośca gamanādivyavahāra hetutvena prabalatvāt*) Since their strength is heard of in this way, and since the thighs too are strong as the cause of walking and the like.
+
+<!-- P3302829 -->
+After explaining the belly part, he explains the thigh part (the thighs) of the bird that is the shastra. The hymn इंद्राग्नी युवं (*indrāgnī yuvaṃ*) consists of twelve verses. It is to be recited as the thigh part of the bird of the shastra. Since the word Indragni occurs in this hymn, the deities Indra and Agni shown by it are the thigh parts of this bird. By the Shruti sentence इंद्राग्नी वै देवानामोजिष्ठा बलिष्ठा (*indrāgnī vai devānāmojiṣṭhā baliṣṭhā*) (Taittiriya Brahmana 3-8-2), it is known that the deities Indra and Agni are the strongest; and since in the body the thighs too are strong as the means of walking and the like, the likeness to the thigh part is fitting.
+
+<!-- P3302830 -->
+ता षट्पदा भवंति प्रतिष्ठाया एव द्विप्रतिष्ठो वै पुरुष श्चतुष्पदाः पशवो यजमानमेव तद्विप्रतिष्ठं चतुष्पात्सु पशुषु प्रतिष्ठापयति (*tā ṣaṭpadā bhavanti pratiṣṭhāyā eva dvipratiṣṭho vai puruṣa ścatuṣpadāḥ paśavo yajamānameva tadvipratiṣṭhaṃ catuṣpātsu paśuṣu pratiṣṭhāpayati*) Those are of six feet, for the sake of foundation: man has two supports, animals have four feet; thereby he establishes the sacrificer, who has two supports, among the four-footed animals.
+
+<!-- P3302831 -->
+एतत्सूक्तगतानामृचां षट्पदत्वं प्रशंसति (*etatsūktagatānāmṛcāṃ ṣaṭpadatvaṃ praśaṃsati*) He praises the six-footedness of the verses in this hymn. अस्मिन्सूक्ते द्वितीयस्या अंतिमायाश्च विशेषस्य वक्ष्यमाणत्वाद्याः अवशिष्टाः दशर्चः संति ताः प्रत्येकं षट्पदा भवंति (*asminsūkte dvitīyasyā antimāyāśca viśeṣasya vakṣyamāṇatvādyāḥ avaśiṣṭāḥ daśarcaḥ santi tāḥ pratyekaṃ ṣaṭpadā bhavanti*) In this hymn, since a special point about the second and the last verse will be stated, the ten verses that remain are each of six feet. तच्च प्रतिष्ठार्थमेव संपद्यते (*tacca pratiṣṭhārthameva sampadyate*) And that is brought about for the sake of foundation. तत्कथमिति तदुच्यते (*tatkathamiti taducyate*) How so? That is said: लोके मनुष्यः पादद्वयेन भूमौ प्रतितिष्ठति (*loke manuṣyaḥ pādadvayena bhūmau pratitiṣṭhati*) in the world man stands on the ground by two feet, पशवस्तु चतुष्पादा वर्तंते (*paśavastu catuṣpādā vartante*) whereas animals are four-footed. एवं सत्यत्रापि (*evaṃ satyatrāpi*) This being so, here too **NOTE** पादद्वयोपेतं यजमानं चतुष्पात्सु प्रतिष्ठितं करोति (*pādadvayopetaṃ yajamānaṃ catuṣpātsu pratiṣṭhitaṃ karoti*) he makes the sacrificer, who is possessed of two feet, established among the four-footed.
+
+<!-- P3302832 -->
+He praises the number six of the verses in this hymn. Since the special point about the second and the last of the twelve verses will be explained **NOTE** later, the remaining ten verses are each six-footed. This number is the cause of foundation. How? In the world too man stands firmly on the earth by two feet. Animals are four-footed. By reciting the verses made of these six feet, the sacrificer, who has two feet, obtains lordship over four-footed creatures.
+
+<!-- P3302833 -->
+द्वितीया सप्तपदा भवति तां गायत्रीं चानुष्टुभं च करोति ब्रह्म वै गायत्री वागनुष्टुब्ब्रह्मणैव तद्वाचं संदधाति (*dvitīyā saptapadā bhavati tāṃ gāyatrīṃ cānuṣṭubhaṃ ca karoti brahma vai gāyatrī vāganuṣṭubbrahmaṇaiva tadvācaṃ sandadhāti*) The second is of seven feet; he makes it both a Gayatri and an Anushtubh; the Gayatri is Brahman, the Anushtubh is speech; thereby, by Brahman, he joins speech.
+
+<!-- P3302834 -->
+In the second verse, न हि वां वव्रयामहे (*na hi vāṃ vavrayāmahe*) (Rigveda Samhita 8-40-1), इत्येतस्यामृचि विशेषं विधत्ते (*ityetasyāmṛci viśeṣaṃ vidhatte*) he prescribes a special point. द्वितीयस्या ऋचः संबंधिभिः सप्तभिः पादैर्गायत्रीं कृत्वा शंसेत् (*dvitīyasyā ṛcaḥ sambandhibhiḥ saptabhiḥ pādairgāyatrīṃ kṛtvā śaṃset*) With the seven feet belonging to the second verse he should recite, making a Gayatri. पादद्वयेऽवसाय तृतीयपादे प्रणवो गायत्रीकरणम् (*pādadvaye 'vasāya tṛtīyapāde praṇavo gāyatrīkaraṇam*) Stopping after two feet, the pranava at the third foot is the making of the Gayatri. अवशिष्टेन पादचतुष्टयेनानुष्टुभं कृत्वा शंसेत् (*avaśiṣṭena pādacatuṣṭayenānuṣṭubhaṃ kṛtvā śaṃset*) With the remaining four feet he should recite, making an Anushtubh. पादद्वयेऽवसाय चतुर्थपादे प्रणवप्रयोगोऽनुष्टुप् (*pādadvaye 'vasāya caturthapāde praṇavaprayogo 'nuṣṭup*) Stopping after two feet, the use of the pranava at the fourth foot is the making of the Anushtubh. तत्र या त्वत्र निष्पाद्या गायत्री सा ब्रह्मैव (*tatra yā tvatra niṣpādyā gāyatrī sā brahmaiva*) Of these, the Gayatri that is thus made is Brahman itself, because by the Gayatri तत्सवितुर्वरेण्यम् (*tatsaviturvareṇyam*) (Rigveda Samhita 3-62-10)
+
+<!-- P3302835 -->
+इत्यनया गायत्र्या परब्रह्मणः प्रतिपादितत्वात् (*ityanayā gāyatryā parabrahmaṇaḥ pratipāditatvāt*) the Supreme Brahman is set forth. या तु पादचतुष्टय संपन्नाऽनुष्टुप् (*yā tu pādacatuṣṭaya sampannā 'nuṣṭup*) But the Anushtubh that is complete with four feet सा वाग्रूपा वाग्विशेषाणां पद्ये प्रशस्तत्वात् (*sā vāgrūpā vāgviśeṣāṇāṃ padye praśastatvāt*) is of the form of speech, since among kinds of speech verse is praised. गायत्र्यनुष्टुभोः संपादनेन परब्रह्मणैव सह वाग्देवता संयोजिता भवति (*gāyatryanuṣṭubhoḥ sampādanena parabrahmaṇaiva saha vāgdevatā saṃyojitā bhavati*) By accomplishing the Gayatri and the Anushtubh, the goddess of speech is joined with the Supreme Brahman itself.
+
+<!-- P3302836 -->
+He explains the special point of the second verse, न हि वां वव्रयामहे (*na hi vāṃ vavrayāmahe*) (Rigveda Samhita 8-40-2). With the seven feet belonging to this verse a Gayatri is to be imagined and recited. After finishing two feet, the utterance of the pranava at the third foot is the imagining of the Gayatri. With the remaining four feet (4) an Anushtubh is to be imagined and recited. For the Anushtubh to come about, after two feet the pranava is to be used at the fourth foot. Here the imagining of the Gayatri is the nature of the Supreme Brahman, because by the Gayatri metre of तत्सवितुर्वरेण्यं (*tatsaviturvareṇyaṃ*) (Rigveda Samhita 3-62-10) the nature of the Supreme Brahman is set forth. The Anushtubh made of four feet is also of the form of speech; among kinds of speech this is the most excellent. Thus by imagining the Gayatri and the Anushtubh, the goddess of speech is joined with the Supreme Brahman.
+
+<!-- P3302837 -->
+त्रिष्टुभमुंततः शंसति वीर्यं वै त्रिष्टुब् (*triṣṭubhamuntataḥ śaṃsati vīryaṃ vai triṣṭub*) Then he recites a Trishtubh; the Trishtubh is vigour; वीर्येणैव तत्पशून्परिगच्छति तस्मात्पशवो वीर्यमनूपतिष्ठंत ईर्यतां चैवाभ्युत्थानं च (*vīryeṇaiva tatpaśūnparigacchati tasmātpaśavo vīryamanūpatiṣṭhanta īryatāṃ caivābhyutthānaṃ ca*) by vigour he thus goes round the animals; therefore animals follow vigour, in going and in rising.
+
+<!-- P3302838 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणारण्यककांडभाष्ये प्रथमारण्यके पंचमाध्याये प्रथमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye prathamāraṇyake pañcamādhyāye prathamaḥ khaṇḍaḥ*) Thus ends, in the commentary on the Aitareya Brahmana-Aranyaka section called the Vedarthaprakasha of the school of Madhava, composed by the glorious Sayana Acharya, the first section of the fifth chapter of the first Aranyaka.
+
+<!-- P3302839 -->
+Here, in the fifth chapter of the first Aranyaka of the commentary on the Aitareya Brahmana-Aranyaka called the Vedarthaprakasha, composed by Sayanacharya, the first section is concluded: खंडवु समाप्तवु (*khaṇḍavu samāptavu*).
+
+<!-- P3302840 -->
+अथ प्रथमारण्यके पंचमाध्याये द्वितीयः खंडः (*atha prathamāraṇyake pañcamādhyāye dvitīyaḥ khaṇḍaḥ*) Now the second section in the fifth chapter of the first Aranyaka. The second section in the fourth chapter of the first Aranyaka. **NOTE**
+
+<!-- P3302841 -->
+प्र वो महे मुंदमूनायूरिधस इत्यैंद्रे निष्केवल्ये निविदं दधाति प्रत्यक्षाद्ध्येव तदात्मन्वीर्यं धत्ते (*pra vo mahe mundamūnāyūridhasa ityaindre niṣkevalye nividaṃ dadhāti pratyakṣāddhyeva tadātmanvīryaṃ dhatte*) In the Aindra Nishkevalya, with "Pra vo mahe mandamanayarudhasah", he inserts the nivit; thereby he puts vigour directly into himself.
+
+<!-- P3302842 -->
+अथ शस्त्रपक्षिणोऽन्यावयवविधानार्थं सूक्तांतरविधानार्थं च खंडांतरारंभः (*atha śastrapakṣiṇo 'nyāvayavavidhānārthaṃ sūktāntaravidhānārthaṃ ca khaṇḍāntarārambhaḥ*) Now another section begins, to prescribe the other limbs of the bird of the shastra and the other hymns. सूक्तांतरं विधत्ते (*sūktāntaraṃ vidhatte*) He prescribes another hymn: प्र वो महे (*pra vo mahe*) इत्यादिकं सप्तर्चं सूक्तं (*ityādikaṃ saptarcaṃ sūktaṃ*) the hymn beginning thus, of seven verses. तत्रेंद्र एव (*tatrendra eva*) There Indra alone **NOTE** the Nishkevalya shastra beginning with it is to be recited. तत्रेदानीं निवित्संज्ञकं तदवशेषज्ञानं प्रक्षिपेत् (*tatredānīṃ nivitsañjñakaṃ tadavaśeṣajñānaṃ prakṣipet*) There now he should insert the portion called the nivit. इंद्रो देवः सोमु पिन्वमान इत्यादिकं निवित्पदजातं निवित्संज्ञके संघे परितं (*indro devaḥ somu pinvamāna ityādikaṃ nivitpadajātaṃ nivitsañjñake saṅghe paritaṃ*) The group of nivit words beginning "Indro devah somam pinvamanah" is recited in the collection named nivit. सूक्तगतासु सप्तस्वृक्षु चतस्रः परित्वा तिस्रोऽवशेष्य मध्ये निविदं दध्यैत् (*sūktagatāsu saptasvṛkṣu catasraḥ paritvā tisro 'vaśeṣya madhye nividaṃ dadhyait*) Of the seven verses of the hymn, having recited four and left three over, he should put the nivit in the middle. निवित्प्रक्षेपेण प्रत्यक्षाद्ध्येव मुख्यमेव वीर्यमत्र शस्त्ररूपे पक्षिणे संपादयति (*nivitprakṣepeṇa pratyakṣāddhyeva mukhyameva vīryamatra śastrarūpe pakṣiṇe sampādayati*) By the insertion of the nivit he directly, that is, in the principal way, secures vigour in this bird in the form of the shastra.
+
+<!-- P3302843 -->
+To explain the other limbs of the bird that is the shastra and to prescribe other hymns, another section is begun. First he explains one hymn: the hymn of seven verses beginning प्र वो महे (*pra vo mahe*). In it the Indra Nishkevalya shastra is to be recited, and the groups of nivit words beginning इंद्रो देवः सोम पिन्वान (*indro devaḥ soma pinvāna*) are to be added. These are stated in the collection called nivit. Of the seven verses in the hymn, after four verses have been recited, three being kept, the nivit words are to be inserted in the middle. By inserting thus, it is as though principal vigour were obtained directly in the bird that is the shastra.
+
+<!-- P3302844 -->
+तास्त्रिष्टुब्जगत्यो भवंति (*tāstriṣṭubjagatyo bhavanti*) Those are Trishtubh and Jagati verses.
+
+<!-- P3302845 -->
+तत्सूक्तगतानामृचां छंदोद्वयं दर्शयति (*tatsūktagatānāmṛcāṃ chandodvayaṃ darśayati*) He shows the two metres of the verses of that hymn: अदौ पंच त्रिष्टुभ उत्तरे द्वा जगत्या (*adau pañca triṣṭubha uttare dvā jagatyā*) the first five are Trishtubh, the latter two Jagati. Or: यद्वा प्रथमा सप्तमी चोभे जगत्याववशिष्टास्त्रिष्टुभः (*yadvā prathamā saptamī cobhe jagatyāvavaśiṣṭāstriṣṭubhaḥ*) the first and the seventh are both Jagati, and the rest are Trishtubh. तदाहानुक्रमणिकाकारः (*tadāhānukramaṇikākāraḥ*) So says the author of the Anukramanika: प्रवो महे सप्त द्विजगत्याद्यंतम् (*pravo mahe sapta dvijagatyādyantam*) "Pra vo mahe, seven, two Jagati, first and last."
+
+<!-- P3302846 -->
+He explains the metres of the verses of that hymn. Of the seven verses the first five are in the Trishtubh metre and the two above are Jagati; or the first and the seventh verses are Jagati and the rest Trishtubh. The author of the Anukramanika explains this with प्र वो मह्ये सप्त द्विजगत्याद्यंतं (*pra vo mahye sapta dvijagatyādyantaṃ*).
+
+<!-- P3302847 -->
+तदाहुरथ कस्मात्रिषुब्जगतीषु निविदं दधातीति न ह वा एतस्माह्न एकं छंदो निविदं दाधार न विव्याचेति तस्मात्रिष्टुब्जगतीषु निविदं दधाति (*tadāhuratha kasmātriṣubjagatīṣu nividaṃ dadhātīti na ha vā etasmāhna ekaṃ chando nividaṃ dādhāra na vivyāceti tasmātriṣṭubjagatīṣu nividaṃ dadhāti*) They say: why does he put the nivit in the Trishtubh and Jagati verses? Not a single metre of this day sustained the nivit or covered it; therefore he puts the nivit in the Trishtubh and Jagati verses.
+
+<!-- P3302848 -->
+39 **NOTE** सप्तसु च्छंदोद्वयविशिष्टास्वृक्षु निवित्प्रक्षेपं प्रश्नोत्तराभ्यां विशदयति (*saptasu cchandodvayaviśiṣṭāsvṛkṣu nivitprakṣepaṃ praśnottarābhyāṃ viśadayati*) He makes clear, by question and answer, the insertion of the nivit in the seven verses marked by the two metres.
+
+<!-- P3302849 -->
+He explains by question and answer where the nivit is inserted in these seven verses made of two metres. The question is: where in these mantras of the Trishtubh and Jagati metres should the nivit words be inserted? If there were only one metre, there would be no room for this question. The answer is: it is to be inserted and recited in both these metres.
+
+<!-- P3302850 -->
+तदेतदहस्त्रिनिवित्कं विद्याद्वशो निविद्वालखिल्या निविन्निविदेव निविदेवमेनत्रिनिवित्कं विद्यात् (*tadetadahastrinivitkaṃ vidyādvaśo nividvālakhilyā nivinnivideva nividevamenatrinivitkaṃ vidyāt*) One should know this day as having three nivits: the Vasha nivit, the Valakhilya nivit and the nivit-nivit; thus he should know it as having three nivits.
+
+<!-- P3302851 -->
+निविद्वैशिष्ट्यस त्रिधा विधत्ते (*nividvaiśiṣṭyasa tridhā vidhatte*) He prescribes in three ways the special character of the nivit of the day in hand.
+
+<!-- P3302852 -->
+He explains in three ways the special character of the nivit on the day in hand. The day in hand is to be understood as one possessed of three kinds of groups of nivit words: the Vasha nivit, the Valakhilya nivit and the nivit-nivit.
+
+<!-- P3302853 -->
+अथ सूक्ते वनेन वायो न्यधायि चाकन्यो जात एव प्रथमो मनस्वानिति (*atha sūkte vanena vāyo nyadhāyi cākanyo jāta eva prathamo manasvāniti*) Then the two hymns "Vanena va yo nyadhayi chakanyo" and "Jata eva prathamo manasvan".
+
+<!-- P3302854 -->
+सूक्तांतर शंसनं विधत्ते (*sūktāntara śaṃsanaṃ vidhatte*) He prescribes the recitation of another hymn.
+
+<!-- P3302855 -->
+He explains the praise of another hymn. These two hymns are to be recited: वनेन वा (*vanena vā*) (Rigveda Samhita 10-29-1) and यो जातः (*yo jātaḥ*) (Rigveda Samhita 2-12-1).
+
+<!-- P3302856 -->
+तयोरस्त्यन्ये समुस्य यदसन्मनीषा इत्यन्नाद्यस्यावरुद्ध्यै (*tayorastyanye samusya yadasanmanīṣā ityannādyasyāvaruddhyai*) Between those two there are others, "samusya yad asan manisha", for the obtaining of food and the like.
+
+<!-- P3302857 -->
+शंसने फलविशेषं दर्शयति (*śaṃsane phalaviśeṣaṃ darśayati*) He shows the particular fruit of the recitation.
+
+<!-- P3302858 -->
+He shows the fruit of reciting this hymn. One who recites it obtains prosperity of food, understanding and the like.
+
+<!-- P3302859 -->
+अथावपनमेते अंतरेण्यैंद्रीणां दशतीनां त्रिष्टुब्जगतीनां संपन्नानां यावतीरावपंते तावंत्यूर्ध्वमूयुषो वर्षाणि जीवंत्येतेन हैवावपनेनायुराप्यते (*athāvapanamete antareṇyaindrīṇāṃ daśatīnāṃ triṣṭubjagatīnāṃ sampannānāṃ yāvatīrāvapante tāvantyūrdhvamūyuṣo varṣāṇi jīvantyetena haivāvapanenāyurāpyate*) Now the insertion: between these two, of the Indra verses of ten, of Trishtubh and Jagati, as many as they insert, so many years beyond their lifespan they live; by this insertion alone life is obtained.
+
+<!-- P3302860 -->
+अथ पूर्वयोः सूक्तयोरेकस्य शंसनानंतरमेते अंतरेण्यैतयोः (*atha pūrvayoḥ sūktayorekasya śaṃsanānantaramete antareṇyaitayoḥ*) Now, after the recitation of one of the two earlier hymns, between these two: वनेन वा (*vanena vā*) (Rigveda Samhita 10-29-1) and योजातः (*yojātaḥ*) (Rigveda Samhita 2-12-1). **NOTE** इति सूक्तयोर्मध्ये कासांचिदिंद्रदेवताकानां त्रिष्टुब्जगत्याख्यच्छंदोद्वययुक्तानां स्वबुद्धिकौशलेन बृहतीत्वमापादितानामृचां मध्ये यावतीर्ऋच आवपेत्तावंति वर्षाणि (*iti sūktayormadhye kāsāñcidindradevatākānāṃ triṣṭubjagatyākhyacchandodvayayuktānāṃ svabuddhikauśalena bṛhatītvamāpāditānāmṛcāṃ madhye yāvatīrṛca āvapettāvanti varṣāṇi*) In the middle of these two hymns, among certain verses addressed to Indra, joined with the two metres called Trishtubh and Jagati, made Brihati by one's own skill of mind, as many verses as he inserts, so many years **NOTE** यजमाना जीवंति (*yajamānā jīvanti*) the sacrificers live. एत्रेनगार्वपनेनैवावश्यवायुः प्राप्यते (*etrenagārvapanenaivāvaśyavāyuḥ prāpyate*) By this insertion alone life is necessarily obtained. **NOTE** अत्र बुद्धिकौशलेन त्रिष्टुभां जगतीनां कथं बृहतीत्वसंपत्तिवत उच्यते (*atra buddhikauśalena triṣṭubhāṃ jagatīnāṃ kathaṃ bṛhatītvasampattivata ucyate*) Here, how is it said that Trishtubh and Jagati verses acquire the state of Brihati by skill of mind? तिसृषु बृहतीषु चतुस्टयो संपादिते सति (*tisṛṣu bṛhatīṣu catusṭayo sampādite sati*) When four are brought about in three Brihatis.
+
+<!-- P3302861 -->
+He explains the praise of the other verses, together with the purpose. After the recitation of the hymns stated before, between these two hymns वनेन वा (*vanena vā*) (Rigveda Samhita 10-29-1) and यो जातः (*yo jātaḥ*) (Rigveda Samhita 2-12-1), verses addressed to Indra, in the Trishtubh and Jagati metres, are to be converted by one's own skill of mind into the Brihati metre. As many verses as are inserted among these that have acquired the Brihati nature, so many years beyond the fixed lifespan of a hundred years do the sacrificers live. By inserting these verses in the middle, life is obtained. By dividing the three kinds of Brihati metres in four ways by skill of mind, the Trishtubh and Jagati are imagined as having the form of the Brihati metre.
+
+<!-- P3302862 -->
+प्रजां मे पशवोऽर्जयन्नित्येव सजनीयमनुशंसति (*prajāṃ me paśavo 'rjayannityeva sajanīyamanuśaṃsati*) With "may animals win offspring for me" he recites the Sajaniya after it.
+
+<!-- P3302863 -->
+सजनीयसूक्तस्य शंसने फलविशेषं दर्शयति (*sajanīyasūktasya śaṃsane phalaviśeṣaṃ darśayati*) He shows the particular fruit of reciting the Sajaniya hymn: मदीयां पुत्रादिरूपां प्रजां गवाश्वादयः पशवो मूर्जयन्नित्यभिप्रेत्यावपनमनुसजनीयसूक्तं शंसेत् (*madīyāṃ putrādirūpāṃ prajāṃ gavāśvādayaḥ paśavo mūrjayannityabhipretyāvapanamanusajanīyasūktaṃ śaṃset*) with the intention "may my offspring in the form of sons and the rest, and animals such as cows and horses, win", he should recite the Sajaniya hymn after the insertion.
+
+**Progress note:** Done through PDF page 621
