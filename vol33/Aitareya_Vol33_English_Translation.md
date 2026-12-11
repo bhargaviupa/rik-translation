@@ -2985,4 +2985,107 @@ He tells that there is a different opinion on the purport of the above mantra: a
 <!-- P3300982 -->
 Now he praises the eating of the narashamsa cup: इदानीं नराशंसचमसभक्षं प्रशंसति (*idānīṃ narāśaṃsacamasabhakṣaṃ praśaṃsati*) Now he praises the eating of the narashamsa cup. अस्य राज्ञो भक्षयितुः पितरः पितृपितामहादयः सर्वेऽपि सवनभाजः संतोऽमृता मरणरहिता देवा भवंति (*asya rājño bhakṣayituḥ pitaraḥ pitṛpitāmahādayaḥ sarve 'pi savanabhājaḥ santo 'mṛtā maraṇarahitā devā bhavanti*) The fathers of this king who eats, the father, grandfather and the rest, all being sharers of the libations, become immortal, free from death, gods. उग्रमित्यादि पूर्ववत् (*ugramityādi pūrvavat*) "Mighty" and the rest as before.
 
-**Progress note:** Done through PDF page 230
+<!-- done W0040 (PDF pp. 230-238) -->
+<!-- P3300983 -->
+Now he praises the eating from the narashamsa cup: since all the fathers of this sacrificer, the Kshatriya (the king) who performs the sacrifice, the father, grandfather and the rest, become sharers in the three libations, the morning libation and the others, all of them are regarded as deathless gods. The kingdom of this king too will be free from fear of enemies, and the subjects will be free from sorrow and the like.
+
+<!-- P3300984 -->
+समान आत्मनः प्रत्यभिमर्शः समानमाप्यायनं चमसस्य (*samāna ātmanaḥ pratyabhimarśaḥ samānamāpyāyanaṃ camasasya*) "The touching of oneself is the same; the swelling of the cup is the same."
+
+<!-- P3300985 -->
+शं न इत्यादिमंत्रेण स्वदेहस्पर्शनामाप्यायस्वेति मंत्रद्वयेन चमसपूरणं च प्रातःसवने यदुक्तं तदुत्तरयोः सवनयोरतिदिशति (*śaṃ na ityādimantreṇa svadehasparśanāmāpyāyasveti mantradvayena camasapūraṇaṃ ca prātaḥsavane yaduktaṃ taduttarayoḥ savanayoratidiśati*) What was stated at the morning libation, the touching of one's own body with the mantra beginning "sham na" and the filling of the cup with the two mantras beginning "apyayasva", he extends to the two later libations.
+
+<!-- P3300986 -->
+It has been told before that the sacrificer touches his own body with the mantras beginning "sham nah" stated earlier and makes it swell, and that he fills the cup with Soma juice with the two mantras "apyayasva" and "sam te payamsi". This is done not only at the morning libation. At the midday libation and the third libation too it must be done in the same way.
+
+<!-- P3300987 -->
+प्रातःसवनस्यैवाऽऽवृता प्रातःसवने चरेयुर्माध्यंदिनस्य माध्यंदिने तृतीयसवनस्य तृतीयसवने (*prātaḥsavanasyaivā ' 'vṛtā prātaḥsavane careyurmādhyandinasya mādhyandine tṛtīyasavanasya tṛtīyasavane*) "At the morning libation they should proceed according to the rite of the morning libation itself; at the midday, according to the midday; at the third libation, according to the third libation."
+
+<!-- P3300988 -->
+Having stated the particular procedure that holds for the fruit-cup, he extends the remaining procedure, that connected with the Soma cup, to the three libations: सोमविषयस्य प्रातःसवनस्यैवावृता प्रकारेण फलचमसविषयप्रातःसवने चरेयुरनु (*somaviṣayasya prātaḥsavanasyaivāvṛtā prakāreṇa phalacamasaviṣayaprātaḥsavane careyuranu*) By the manner of the rite of the morning libation itself, concerning Soma, they should proceed in the morning libation concerning the fruit-cup, they should perform ष्ठेयुः (*ṣṭheyuḥ*) (the sense of "should perform") एवमितरत्रापि योज्यम् (*evamitaratrāpi yojyam*) and so it is to be applied in the other two also.
+
+<!-- P3300989 -->
+Besides the procedure stated before, he tells the procedure to be followed (in all three libations) for the Soma juice in the cup vessel: whatever procedures and rites were followed in the morning libation in the matter of Soma (the nyagrodha juice), the same procedures and rites are to be followed in the midday libation and in the third libation.
+
+<!-- P3300990 -->
+तमोवमेतं भक्षं प्रोवाच रामो मार्गवेयो विश्वंतराय सौषद्मनाय (*tamovametaṃ bhakṣaṃ provāca rāmo mārgaveyo viśvantarāya sauṣadmanāya*) "This same food Rama Margaveya declared to Vishvantara Saushadmana."
+
+<!-- P3300991 -->
+उक्तं फलचमसभक्षमुपसंहरति (*uktaṃ phalacamasabhakṣamupasaṃharati*) He concludes the fruit-cup food that has been stated.
+
+<!-- P3300992 -->
+He ends the statement of the above matters, the eating from the fruit-cup and so on: the Brahmana named Rama, son of Margaveya, told at length to the king named Vishvantara, son of Sushadma, the rules a king (a Kshatriya) must follow in the matter of drinking Soma in the sacrifice, and the rites to be performed, as stated so far, and finished.
+
+<!-- P3300993 -->
+तस्मिन् होवाच प्रोक्ते सहस्रमु ह ब्राह्मण तुभ्यं दद्मः सश्यापर्ण उ मे यज्ञ इति (*tasmin hovāca prokte sahasramu ha brāhmaṇa tubhyaṃ dadmaḥ saśyāparṇa u me yajña iti*) "When this had been told, he said: 'A thousand, O Brahmana, we give to you; let my sacrifice be with the Shyaparnas.'"
+
+<!-- P3300994 -->
+Now he shows Vishvantara's words: तस्मिन्राजभक्षे रामेण प्रोक्ते सति स राजा रामं प्रत्येवमुवाच (*tasminrājabhakṣe rāmeṇa prokte sati sa rājā rāmaṃ pratyevamuvāca*) When that food of the king had been told by Rama, that king spoke thus to Rama. हे ब्राह्मण राम तुभ्यं वयं सहस्रमु ह गवां सहस्रं संपूर्णं दद्मः (*he brāhmaṇa rāma tubhyaṃ vayaṃ sahasramu ha gavāṃ sahasraṃ sampūrṇaṃ dadmaḥ*) O Brahmana Rama, to you we give a thousand, a full thousand of cows. पुरा मे यज्ञो विश्यापर्ण आसीत् (*purā me yajño viśyāparṇa āsīt*) Formerly my sacrifice was vishyaparna. इदानींतु सश्यापर्ण एवास्तु (*idānīntu saśyāparṇa evāstu*) But now let it be with the Shyaparnas indeed. भवदीयाः श्यापर्णनामकाः सर्वे ब्राह्मणा अस्मिन्यज्ञे वसंत्विति (*bhavadīyāḥ śyāparṇanāmakāḥ sarve brāhmaṇā asminyajñe vasantviti*) "Let all your Brahmanas named Shyaparna be present in this sacrifice."
+
+<!-- P3300995 -->
+Then king Vishvantara addressed the Brahmana named Rama thus: O Brahmana, you have told me at length the procedure for a Kshatriya to drink Soma in the sacrifice. I am greatly pleased by this. Therefore I now give you a thousand cows as an honour. Until now my sacrifice went on in this way without the Shyaparnas (family priests). From now on, you and your relatives, the Brahmanas called Shyaparnas, who are our family priests, take part together in my sacrifice and perform it completely. And I have no objection to your coming and sitting in this sacrificial enclosure, he said.
+
+<!-- P3300996 -->
+एतमु हैव प्रोवाच तुरः कावषेयो जनमेजयाय पारिक्षिताय्यैतमु हैव प्रोचतुः पर्वतनारदौ सोमुकाय साहदेव्याय सहदेवाय सांजर्जयाय बभ्रुवे दैवावृथाय भीमाय वैदर्भाय नग्नजिते गांधाराय्यैतमु हैव प्रोवाचाग्निः सनश्रुतायारिंदमाय क्रतुविदे जानकय एतमु हैव प्रोवाच वसिष्ठः सुदासे पैजवनाय ते ह ते सर्व एव महज्जग्मुरेतं भक्षं भक्षयित्वा सर्वे हैव महाराजा आसुरादित्य इव ह स्म त्रियां व्रतिष्ठितास्तपंति सर्वाभ्यो दिग्भ्यो बलिमावहंतः (*etamu haiva provāca turaḥ kāvaṣeyo janamejayāya pārikṣitāyyaitamu haiva procatuḥ parvatanāradau somukāya sāhadevyāya sahadevāya sāñjarjayāya babhruve daivāvṛthāya bhīmāya vaidarbhāya nagnajite gāndhārāyyaitamu haiva provācāgniḥ sanaśrutāyārindamāya kratuvide jānakaya etamu haiva provāca vasiṣṭhaḥ sudāse paijavanāya te ha te sarva eva mahajjagmuretaṃ bhakṣaṃ bhakṣayitvā sarve haiva mahārājā āsurāditya iva ha sma triyāṃ vratiṣṭhitāstapanti sarvābhyo digbhyo balimāvahantaḥ*) "This same Tura Kavasheya declared to Janamejaya Parikshita; this same Parvata and Narada declared to Somaka Sahadevya; to Sahadeva Sanjarjaya, to Babhru Daivavridha, to Bhima Vaidarbha, to Nagnajit Gandhara; this same Agni declared to Sanashruta, to Arindama, to Kratuvid Janaki; this same Vasishtha declared to Sudas Paijavana; they all attained greatness, having eaten this food; all of them became great kings, and like the sun they shine, established in prosperity, bringing tribute from all quarters."
+
+<!-- P3300997 -->
+Now he praises the food by telling the lineages of teaching: एतं पूर्वोक्तमेव भक्षं कवषस्य पुत्रस्तुरनामको महर्षिः परिक्षित्पुत्राय जनमेजयसंज्ञकाय प्रोवाच (*etaṃ pūrvoktameva bhakṣaṃ kavaṣasya putrasturanāmako maharṣiḥ parikṣitputrāya janamejayasañjñakāya provāca*) This very food stated before, the great sage named Tura, the son of Kavasha, declared to the son of Parikshit, named Janamejaya. अयमेकः संप्रदायः (*ayamekaḥ sampradāyaḥ*) This is one lineage. तथैतमेव भक्षं पर्वतनारदाख्यावृषी सहदेवस्य पुत्राय सोमकाय प्रोचतुः (*tathaitameva bhakṣaṃ parvatanāradākhyāvṛṣī sahadevasya putrāya somakāya procatuḥ*) So also the two seers called Parvata and Narada declared this very food to Somaka, the son of Sahadeva. सोमकश्चान्यस्मै सहदेवाय प्रोवाच (*somakaścānyasmai sahadevāya provāca*) And Somaka declared it to another, Sahadeva. सहदेवश्च सांजर्जयाय प्रोवाच सांजर्यश्च बभ्रवे प्रोवाच (*sahadevaśca sāñjarjayāya provāca sāñjaryaśca babhrave provāca*) And Sahadeva declared it to Sanjarjaya, and Sanjarya declared it to Babhru. बभ्रुश्च दैवावृथाय प्रोवाच (*babhruśca daivāvṛthāya provāca*) And Babhru declared it to Daivavridha. दैवावृथश्च भीमाय प्रोवाच (*daivāvṛthaśca bhīmāya provāca*) And Daivavridha declared it to Bhima. भीमश्च वैदर्भाय प्रोवाच (*bhīmaśca vaidarbhāya provāca*) And Bhima declared it to Vaidarbha. वैदर्भश्च नग्नजिते प्रोवाच (*vaidarbhaśca nagnajite provāca*) And Vaidarbha declared it to Nagnajit. नग्नजिच्च गांधाराय प्रोवाच (*nagnajicca gāndhārāya provāca*) And Nagnajit declared it to Gandhara. अयं द्वितीयः संप्रदायः (*ayaṃ dvitīyaḥ sampradāyaḥ*) This is the second lineage. तथैथमेव भक्षमग्निनामको महर्षिः सनश्रुत्राय प्रोवाच (*tathaithameva bhakṣamagnināmako maharṣiḥ sanaśrutrāya provāca*) So also the great sage named Agni declared this very food to Sanashruta. सनश्रुतश्चारिंदमाय प्रोवाच (*sanaśrutaścārindamāya provāca*) And Sanashruta declared it to Arindama. अरिंदमश्च क्रतुविदे प्रोवाच क्रतुविच्च जानकये प्रोवाच (*arindamaśca kratuvide provāca kratuvicca jānakaye provāca*) And Arindama declared it to Kratuvid, and Kratuvid declared it to Janaki. अयं तृतीयः संप्रदायः (*ayaṃ tṛtīyaḥ sampradāyaḥ*) This is the third lineage. तथैतमेव भक्षं वसिष्ठो महर्षिः सुदासे महर्षये प्रोवाच (*tathaitameva bhakṣaṃ vasiṣṭho maharṣiḥ sudāse maharṣaye provāca*) So also the great sage Vasishtha declared this very food to the great sage Sudas. सुष्ठु धनं दासतीति सुदाः (*suṣṭhu dhanaṃ dāsatīti sudāḥ*) One who gives wealth well is Suda. अथवा सुष्ठु शत्रून् दस्यत्युपक्षयतीति सुदाः (*athavā suṣṭhu śatrūn dasyatyupakṣayatīti sudāḥ*) Or one who well destroys, brings to decay, enemies is Suda. सज पैजवनाय प्रोवाच (*saja paijavanāya provāca*) He declared it to Paijavana. यद्वा सहदेवाय सांजर्ज (*yadvā sahadevāya sāñjarja*) Or in the passage "to Sahadeva Sanjarja" येत्यादिषु वाक्येषु सहदेवादिनाम्नां सांजर्जयादिपदानि विशेषणतया योज्यानि (*yetyādiṣu vākyeṣu sahadevādināmnāṃ sāñjarjayādipadāni viśeṣaṇatayā yojyāni*) and in the other sentences, the words Sanjarjaya and the rest are to be construed as qualifiers of the names Sahadeva and the rest. द्वितीयस्तच्छब्द एतच्छब्दार्थः (*dvitīyastacchabda etacchabdārthaḥ*) The second word "tat" has the sense of the word "etat". ते ह्येते तुरादयः पैजवनांताः सर्व एव पुरुषा एतं फलचमसभक्षं भक्षयित्वा महज्जग्मुर्महत्वं प्राप्ताः (*te hyete turādayaḥ paijavanāntāḥ sarva eva puruṣā etaṃ phalacamasabhakṣaṃ bhakṣayitvā mahajjagmurmahatvaṃ prāptāḥ*) Those, from Tura to Paijavana, all those men, having eaten this fruit-cup food, attained greatness, attained magnitude. महत्त्वस्यैव सर्वे हेत्यादिकं विवरणम् (*mahattvasyaiva sarve hetyādikaṃ vivaraṇam*) "All indeed" and what follows is the explanation of that greatness. सर्वेऽप्येते महाराजाः सार्वभौमा आसुः (*sarve 'pyete mahārājāḥ sārvabhaumā āsuḥ*) All of these were great kings, emperors. यथास्दित्यो द्युलोके प्रतिष्ठितस्तपति एवमेते त्रियां गजाश्वादिकायां संपदि प्रतिष्ठिताः संतस्तपंति तत्रूणां तापं कुर्वंति (*yathāsdityo dyuloke pratiṣṭhitastapati evamete triyāṃ gajāśvādikāyāṃ sampadi pratiṣṭhitāḥ santastapanti tatrūṇāṃ tāpaṃ kurvanti*) As the sun, established in the heavenly world, shines, so these, established in prosperity consisting of elephants, horses and the like, shine and cause heat to their enemies. तथा सर्वाभ्यो दिग्भ्यः सर्वदिगवस्थितेभ्यो राजभ्यः सकाशाद्बलिमावहंतः करमाददानाः स्वामिनो भवंति (*tathā sarvābhyo digbhyaḥ sarvadigavasthitebhyo rājabhyaḥ sakāśādbalimāvahantaḥ karamādadānāḥ svāmino bhavanti*) So also, from all quarters, from the kings stationed in all directions, bringing tribute, taking tax, they become lords.
+
+<!-- P3300998 -->
+So far, having told the whole earlier lineage in this matter, he praises the Soma food. The great sage named Tura, son of one named Kavasha, told the matter of this food to king Janamejaya, son of king Parikshit. This is one lineage. And the two seers called Parvata and Narada told the matter of this food to one named Somaka, son of one named Sahadeva. Somaka told it to another named Sahadeva. Sahadeva told it to Sanjarjaya, and Sanjarjaya to Babhru. Babhru told it to Daivavridha, Daivavridha to Bhima, Bhima to Vaidarbha, Vaidarbha to Nagnajit, and Nagnajit to Gandhara. This is the second lineage. So also the great sage named Agni told the matter of this food to Sanashruta, Sanashruta to Arindama, Arindama to Kratuvid, and Kratuvid to Janaka. This is the third lineage. So also the great sage Vasishtha told it to Sudasa. As to Sudasa: सुष्ठु धनं ददातीति सुदाः (*suṣṭhu dhanaṃ dadātīti sudāḥ*) one who gives wealth well is Suda; अथवा सुष्ठु शत्रून् दस्यत्युपक्षयतीति सुदाः (*athavā suṣṭhu śatrūn dasyatyupakṣayatīti sudāḥ*) or, one who well destroys, brings to decay, enemies is Suda. Because he gives wealth abundantly, he has the name Sudasa; or, because he defeats his enemies well and destroys them, he has the name Sudasa. This Sudasa told it to one named Paijavana (son of Pijavana). In the sentences stated before, such as "to Sahadeva Sanjarjaya", it may also be taken that the words beginning with Sanjarjaya are qualifiers of the word Sahadeva. All the men mentioned so far, from Tura to Paijavana, ate this food and obtained greatness (distinction). What greatness means here is this: all these men, who were great kings, ate the food and by its power obtained the rank of emperor. As the sun shines in the sky with radiance, so these men, endowed with wealth such as elephants, horses, armies and riches, defeat their enemies, gain pre-eminence among the people, and live happily. And the kings who eat this food, conquering the feudatory kings in all directions and receiving tribute from them, live as lords of all and renowned.
+
+<!-- P3300999 -->
+आदित्य इव ह वै त्रियां प्रतिष्ठितस्तपति सर्वाभ्यो दिग्भ्यो बलिमावहत्यग्रं हास्य राष्ट्रमव्यथ्यं भवति य एवमेतं भक्षं भक्षयति क्षत्रियो यजमानो यजमानः (*āditya iva ha vai triyāṃ pratiṣṭhitastapati sarvābhyo digbhyo balimāvahatyagraṃ hāsya rāṣṭramavyathyaṃ bhavati ya evametaṃ bhakṣaṃ bhakṣayati kṣatriyo yajamāno yajamānaḥ*) "Like the sun he shines, established in prosperity; he brings tribute from all quarters; his kingdom becomes mighty and unshaken, who, a Kshatriya sacrificer, eats this food in this way."
+
+<!-- P3301000 -->
+नराशंसभक्षं पुनरपि फलकथनेन प्रशंसति (*narāśaṃsabhakṣaṃ punarapi phalakathanena praśaṃsati*) He praises the narashamsa food once more by stating its fruit. पूर्ववद्व्याख्येयम् (*pūrvavadvyākhyeyam*) It is to be explained as before. अभ्यासोऽध्यायसमाप्त्यर्थः (*abhyāso 'dhyāyasamāptyarthaḥ*) The repetition is for the completion of the chapter.
+
+<!-- P3301001 -->
+Whatever Kshatriya king eats the above-stated food, which is declared in the sacrifice as the oblation-remnant for the Kshatriya sacrificer, he shines like the sun, obtains all wealth and is happy, and, defeating his enemy kings and the other kings around him, takes tribute and the like from them. In his kingdom the subjects live happily, fearless and without sorrow, disease, poverty and the like.
+
+<!-- P3301002 -->
+English Translation इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य पंचत्रिंशाध्यायेऽष्टमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya pañcatriṃśādhyāye 'ṣṭamaḥ khaṇḍaḥ*) Thus ends the eighth section (khanda) of the thirty-fifth chapter of the Aitareya Brahmana commentary, the Vedartha-prakasha of the Madhava school, composed by the venerable Sayanacharya.
+
+<!-- P3301003 -->
+इति श्रीमद्राजाधिराजपरमेश्वर वैदिकमार्गप्रवर्तक वीरबुक्कणसाम्राज्यधुरंधर सायणाचार्यकृतावैतरेयब्राह्मणभाष्ये पंचत्रिंशाध्यायेऽष्टमः खंडः (*iti śrīmadrājādhirājaparameśvara vaidikamārgapravartaka vīrabukkaṇasāmrājyadhurandhara sāyaṇācāryakṛtāvaitareyabrāhmaṇabhāṣye pañcatriṃśādhyāye 'ṣṭamaḥ khaṇḍaḥ*) Thus ends the eighth section of the thirty-fifth chapter in the Aitareya Brahmana commentary made by Sayanacharya, bearer of the burden of the empire of Vira Bukkana, promoter of the Vedic path, the venerable king of kings and supreme lord.
+
+<!-- P3301004 -->
+Here the eighth section in the thirty-fifth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301005 -->
+The thirty-fifth chapter is concluded.
+
+<!-- P3301006 -->
+इत्यैतरेयब्राह्मणे सप्तमपंचिका समाप्ता (*ityaitareyabrāhmaṇe saptamapañcikā samāptā*) Thus the seventh pancika in the Aitareya Brahmana is concluded.
+
+<!-- P3301007 -->
+अथैतरेयब्राह्मणे षट्त्रिंशाध्याये प्रथमः खंडः (*athaitareyabrāhmaṇe ṣaṭtriṃśādhyāye prathamaḥ khaṇḍaḥ*) Now, in the Aitareya Brahmana, the first section in the thirty-sixth chapter. The first section in the thirty-sixth chapter of the Aitareya Brahmana.
+
+<!-- P3301008 -->
+[On the stotra and shastra mantras to be recited on the day of pressing in the Rajasuya sacrifice.]
+
+<!-- P3301009 -->
+[The question of how the Rathantara and Brihat sama chants are to be recited at the midday libation.]
+
+<!-- P3301010 -->
+फलाख्यचमसो भक्षो राज्ञो यज्ञे प्रकीर्तितः उच्यते राजयज्ञेऽस्मिन्विशेषः स्तोत्रशस्त्रयोः (*phalākhyacamaso bhakṣo rājño yajñe prakīrtitaḥ ucyate rājayajñe 'sminviśeṣaḥ stotraśastrayoḥ*) The food called the fruit-cup has been declared in the king's sacrifice; the special feature of the stotra and shastra is now stated in this royal sacrifice.
+
+<!-- P3301011 -->
+In the previous chapters the details of eating the oblation-remnant in the sacrifice performed by Kshatriya kings have been told. Now, in the sacrifices performed by kings, some special matters concerning the stotras and shastras, that is, the sama chants and the Rigveda mantras, will be explained.
+
+<!-- P3301012 -->
+अथातः स्तुतशस्त्रयोरेव (*athātaḥ stutaśastrayoreva*) "Now next, of the stuta and shastra only."
+
+<!-- P3301013 -->
+He announces that: तदेतत्रतिजानीते (*tadetatratijānīte*) he announces it. अथ राज्ञो भक्षे (*atha rājño bhakṣe*) "Now, in the king's food." विशेषकथनानंतरं यतः स्तुतशस्त्रयोर्विशेषो जिज्ञासितः (*viśeṣakathanānantaraṃ yataḥ stutaśastrayorviśeṣo jijñāsitaḥ*) Since after the statement of the special feature the special feature of the stuta and shastra is desired to be known, अतः कारणात्तयोरेव विशेष उच्यत इति शेषः (*ataḥ kāraṇāttayoreva viśeṣa ucyata iti śeṣaḥ*) for that reason the special feature of those two only is stated: this is the completion of the sentence.
+
+<!-- P3301014 -->
+After explaining the procedure of eating the oblation-remnant in the sacrifice of kings, he now tells that there are some special procedures in the matter of reciting the sama chant mantras and the Rigveda mantras.
+
+<!-- P3301015 -->
+ऐकाहिकं प्रातःसवनमैकाहिकं तृतीयसवनमेते वै शांते क्लृप्ते प्रतिष्ठिते सवने यद्यैकाहिके शांत्यै क्लृप्त्यै प्रतिष्ठित्या अप्रच्युत्यै (*aikāhikaṃ prātaḥsavanamaikāhikaṃ tṛtīyasavanamete vai śānte klṛpte pratiṣṭhite savane yadyaikāhike śāntyai klṛptyai pratiṣṭhityā apracyutyai*) "The morning libation is that of the one-day rite; the third libation is that of the one-day rite; these two libations are indeed peaceful, ordered, established, if they are those of the one-day rite, for peace, for order, for establishment, for non-slipping."
+
+<!-- P3301016 -->
+To state that special feature, he first shows the part without special feature: तं विशेषं वक्तुमादौ विशेषरहितमंशं दर्शयति (*taṃ viśeṣaṃ vaktumādau viśeṣarahitamaṃśaṃ darśayati*) he first shows the part devoid of special feature. एकाहे प्रकृतिभूते यत्प्रातःसवनं यच्च तृतीयसवनमुक्तं तदुभयं राज्ञो विकृतावपि तथैव प्रयोक्तव्यम् (*ekāhe prakṛtibhūte yatprātaḥsavanaṃ yacca tṛtīyasavanamuktaṃ tadubhayaṃ rājño vikṛtāvapi tathaiva prayoktavyam*) The morning libation and the third libation that are stated in the one-day rite, which is the model, those two are to be applied in the same way in the king's modified rite too. न तु तयोः कश्चिद्विशेषोऽस्ति (*na tu tayoḥ kaścidviśeṣo 'sti*) But there is no special feature in those two. ऐकाहिके ये उभे प्रातःसवनतृतीयसवने स्त एते एव शांते सुखकरे क्लृप्ते स्वभ्यस्ते प्रतिष्ठिते संपन्ने (*aikāhike ye ubhe prātaḥsavanatṛtīyasavane sta ete eva śānte sukhakare klṛpte svabhyaste pratiṣṭhite sampanne*) The two, the morning libation and the third libation, which are in the one-day rite, these indeed are peaceful, productive of happiness, ordered, well practised, established, complete. अतस्त्रयोः प्रकृतिवदनुष्ठानां तांत्यै सुखार्थं क्लृप्त्यै स्वभ्यासार्थं प्रतिष्ठित्यै च संपत्यर्थमप्रच्युत्यै विनाशराहित्यार्थं भवति (*atastrayoḥ prakṛtivadanuṣṭhānāṃ tāntyai sukhārthaṃ klṛptyai svabhyāsārthaṃ pratiṣṭhityai ca sampatyarthamapracyutyai vināśarāhityārthaṃ bhavati*) Therefore the performance of the two as in the model is for peace, that is, for happiness, for order, that is, for good practice, for establishment, that is, for prosperity, and for non-slipping, that is, for freedom from destruction.
+
+**Progress note:** Done through PDF page 238
