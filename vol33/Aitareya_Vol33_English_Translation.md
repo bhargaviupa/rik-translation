@@ -8134,4 +8134,167 @@ Now the first Rik of the hymn "tad ida asa" will be explained.
 <!-- P3302536 -->
 तदिदास भुवनेषु ज्येष्ठं यतो जज्ञ उग्रस्त्वेष नृम्णः (*tadidāsa bhuvaneṣu jyeṣṭhaṃ yato jajña ugrastveṣa nṛmṇaḥ*) That, indeed, was the eldest among the worlds, from which was born the fierce one, of blazing strength; सद्यो जज्ञानो निरिणाति शत्रूननु यं विश्वे मदंत्यूमाः (*sadyo jajñāno niriṇāti śatrūnanu yaṃ viśve madantyūmāḥ*) born at once, he destroys enemies; after him all the helpers rejoice. (Rigveda Samhita 10-120-1)
 
-**Progress note:** Done through PDF page 560
+<!-- done W0091 (PDF pp. 560-566) -->
+<!-- P3302537 -->
+The opening Rik of this hymn is as stated above. Its main meaning is: among all the worlds, earth and the rest, tat, that is, the Supreme Brahman, is the first. From this Supreme Brahman the shining Agni was produced. This Agni destroys all enemies. (Although the meaning of this Rik is somewhat different, here in the Aranyaka it has been explained according to the meaning needed in the Aranyaka. Although in the Samhita this hymn is interpreted with reference to Indra, here, that is, in the Aranyaka, the meaning is explained with reference to the Supreme Brahman, according to the context.)
+
+<!-- P3302538 -->
+तदिदास भुवनेषु ज्येष्ठमिति प्रतिपद्यत एतद्वाव भुवनेषु ज्येष्ठवर् (*tadidāsa bhuvaneṣu jyeṣṭhamiti pratipadyata etadvāva bhuvaneṣu jyeṣṭhavar*) "He begins with 'tad ida asa bhuvaneshu jyeshtham'; this indeed is the eldest among the worlds."
+
+<!-- P3302539 -->
+अस्या ऋचः प्रथमपादमनूद्य व्याचष्टे (*asyā ṛcaḥ prathamapādamanūdya vyācaṣṭe*) Having repeated the first quarter of this Rik, he explains it. तदित्यादिना शस्त्रं प्रारभेत (*tadityādinā śastraṃ prārabheta*) He should begin the shastra with "tat" and so on. तच्छब्दोक्तस्य परब्रह्मण आदित्यमंडलोपाधिकत्वेन दृश्यमानत्वादेतद्वावेत्युक्तं (*tacchabdoktasya parabrahmaṇa ādityamaṇḍalopādhikatvena dṛśyamānatvādetadvāvetyuktaṃ*) Because the Supreme Brahman denoted by the word tat is seen as having the disc of the sun for its limiting form, "etad vava" (this indeed) is said.
+
+<!-- P3302540 -->
+He explains the first quarter of this Rik: this Brahman is the eldest, the senior, that is, the first, of the whole world (the universe). The meaning is that this Supreme Brahman, who is visible to us in the form of Aditya, is the first of the whole universe.
+
+<!-- P3302541 -->
+यतो जज्ञ उग्रस्त्वेष नृम्ण इत्यतो ह्येष जात उग्रस्त्वेष नृम्णः (*yato jajña ugrastveṣa nṛmṇa ityato hyeṣa jāta ugrastveṣa nṛmṇaḥ*) "From which was born the fierce one, of blazing strength": for from this he was born, fierce, of blazing strength.
+
+<!-- P3302542 -->
+द्वितीयपादार्थस्य हिशब्देन प्रसिद्धतां दर्शयति (*dvitīyapādārthasya hiśabdena prasiddhatāṃ darśayati*) By the word hi he shows the well-known character of the meaning of the second quarter.
+
+<!-- P3302543 -->
+The meaning of the second quarter: this Brahman in the form of Aditya, visible to our eyes, becomes very fierce as soon as he has risen.
+
+<!-- P3302544 -->
+सद्यो जज्ञानो निरिणाति शत्रूनिति सद्यो ह्येष जातः पाप्मानमुपाहत (*sadyo jajñāno niriṇāti śatrūniti sadyo hyeṣa jātaḥ pāpmānamupāhata*) "Born at once, he destroys the enemies": for as soon as he is born he strikes away evil.
+
+<!-- P3302545 -->
+तृतीयपादे शत्रून्निरिणातीति पदद्वयस्य पापविनाशपरत्वं दर्शयति (*tṛtīyapāde śatrūnniriṇātīti padadvayasya pāpavināśaparatvaṃ darśayati*) In the third quarter he shows that the two words "shatrun nirinati" refer to the destruction of sin.
+
+<!-- P3302546 -->
+The third quarter: as soon as this Aditya rises he at once removes our enemies, that is, our sins. By the sight of Aditya all our sins are destroyed.
+
+<!-- P3302547 -->
+अनु यं विश्वे मदंत्यूमा इति भूतानि वै विश्व ऊमास्त एनमनु मदंत्युदगादुदगादिति (*anu yaṃ viśve madantyūmā iti bhūtāni vai viśva ūmāsta enamanu madantyudagādudagāditi*) "After whom all the helpers rejoice": the beings are indeed the helpers; they rejoice after him, saying "he has risen, he has risen".
+
+<!-- P3302548 -->
+चतुर्थपादे विश्व ऊमा इत्यनेन पदद्वयेन सर्वप्राणिविवक्षां दर्शयति (*caturthapāde viśva ūmā ityanena padadvayena sarvaprāṇivivakṣāṃ darśayati*) In the fourth quarter, by the two words "vishva uma" he shows that all creatures are meant. ब्रह्मरूपोपाधिभूत आदित्यो दिव्युदितवानग्निश्च भूमावुदितवान् (*brahmarūpopādhibhūta ādityo divyuditavānagniśca bhūmāvuditavān*) Aditya, the limiting form of Brahman, has risen in heaven, and Agni has risen on earth. अतः सर्वव्यवहारसिद्धिरित्येवं प्राणिनां प (*ataḥ sarvavyavahārasiddhirityevaṃ prāṇināṃ pa*) Hence the accomplishment of all activity: thus, for creatures, ... **NOTE**
+
+<!-- P3302549 -->
+The meaning of the fourth quarter: this Aditya, of the nature of Brahman, has just now risen. By his rising the activities of all creatures have begun. After sunrise, when darkness is removed and the world is filled with light, all creatures obtain vigour and are engaged in their activities. This Aditya, of the nature of the Supreme Brahman, has now risen.
+
+<!-- P3302550 -->
+द्वितीयामृचं संहितायामेवमामनंति (*dvitīyāmṛcaṃ saṃhitāyāmevamāmananti*) The second Rik they record in the Samhita thus:
+
+<!-- P3302551 -->
+“वावृधानः शवसा भूर्योजाः शत्रुर्दासाय भियसं दधाति (*vāvṛdhānaḥ śavasā bhūryojāḥ śatrurdāsāya bhiyasaṃ dadhāti*) Growing by strength, of abundant vigour, the enemy (or the destroyer of the enemy) puts fear into the Dasa; अव्यनच्च व्यनच्च सस्निसंते नवंत प्रभृता मदेषु (*avyanacca vyanacca sasnisante navanta prabhṛtā madeṣu*) the breathless and the breathing, he purifies; they bow to you, brought forward in the joys.” (Rigveda Samhita, mandala 10, hymn 120, verse 2)
+
+<!-- P3302552 -->
+अयमादित्यमंडलस्थः परमेश्वरो वह्न्युपाधिवेदो (*ayamādityamaṇḍalasthaḥ parameśvaro vahnyupādhivedo*) This Supreme Lord abiding in the disc of the sun, or the god with fire as his limiting form, वा शवसा बलेन वावृधानोतिशयेन वर्धमानो भूर्योजाः प्रभूततेजोयुक्तो भवति (*vā śavasā balena vāvṛdhānotiśayena vardhamāno bhūryojāḥ prabhūtatejoyukto bhavati*) growing exceedingly by strength, by power, becomes endowed with abundant splendour. The enemy: the destroyer of enemies; he puts fear and distress into the adversary. विशेषेणानिति चेष्टत व्यनत्राणोपेतं जंगनुमव्यनत् प्राण (*viśeṣeṇāniti ceṣṭata vyanatrāṇopetaṃ jaṅganumavyanat prāṇa*) The breathing is that which moves specially, endowed with breath, the moving; the breathless is that which has no breath, हितं स्थावरं (*hitaṃ sthāvaraṃ*) the unmoving; सुभयुमप्यग्निः (*subhayumapyagniḥ*) both, Agni purifies (dries). इति तवोदयो सति प्रभृताः संध्यावंदनार्थं प्रकर्षेणोद्युक्तानि प्राणिजातानि मदेषु निमित्तभूतेषु संनवंत सप्यगेव स्तुवंतीत्येतस्या ऋचोऽर्थः (*iti tavodayo sati prabhṛtāḥ sandhyāvandanārthaṃ prakarṣeṇodyuktāni prāṇijātāni madeṣu nimittabhūteṣu saṃnavanta sapyageva stuvantītyetasyā ṛco 'rthaḥ*) When you rise, creatures, eagerly set to the twilight worship, in the joys that are the occasion, praise you rightly: this is the meaning of this Rik. **NOTE**
+
+<!-- P3302553 -->
+The second Rik of this hymn is as follows:
+
+<!-- P3302554 -->
+वावृधानः शवसा भूर्योजाः शत्रुर्दासाय भियसं दधाति (*vāvṛdhānaḥ śavasā bhūryojāḥ śatrurdāsāya bhiyasaṃ dadhāti*) Growing by strength, of abundant vigour, he puts fear into the Dasa; अव्यनच्च व्यनच्च सस्नि सं ते नवंत प्रभृता मदेषु (*avyanacca vyanacca sasni saṃ te navanta prabhṛtā madeṣu*) the breathless and the breathing, he purifies; they bow to you, brought forward in the joys. (Rigveda Samhita 10-120-2)
+
+<!-- P3302555 -->
+The Supreme Lord in this disc of the sun, growing by great strength in many forms of deities, shines, causing fear among enemies. People praise such a Supreme Lord greatly at the twilights and other times.
+
+<!-- P3302556 -->
+वावृधानः शवसा भूर्योजा इत्येष वै वावृधानः शवसा भूर्योजा (*vāvṛdhānaḥ śavasā bhūryojā ityeṣa vai vāvṛdhānaḥ śavasā bhūryojā*) "Growing by strength, of abundant vigour": this indeed is he who grows by strength, of abundant vigour.
+
+<!-- P3302557 -->
+तत्र प्रथमपादे प्रतिष (*tatra prathamapāde pratiṣa*) There, in the first quarter, ... ंडले लक्ष्यमाण आदित्य इत्येतद्दर्शयति (*ṇḍale lakṣyamāṇa āditya ityetaddarśayati*) in the disc, he shows that Aditya is what is meant. The first quarter of this Rik: this Supreme Lord, rising in the form of Aditya, every moment gives joy to all with his keen splendour. That is, after sunrise, as the sun climbs, his splendour grows fierce or keen; that is, it increases. **NOTE**
+
+<!-- P3302558 -->
+र्दासाय भियसं दधाति (*rdāsāya bhiyasaṃ dadhāti*) "Puts fear into the Dasa."
+
+<!-- P3302559 -->
+द्वितीयपादे सर्वं जगदेतस्मादादित्यमंडलवर्तिनोऽंतर्यामिणो भीतं बभूवेत्यमुमर्थं दर्शयति (*dvitīyapāde sarvaṃ jagadetasmādādityamaṇḍalavartino 'ntaryāmiṇo bhītaṃ babhūvetyamumarthaṃ darśayati*) In the second quarter he shows this meaning, that the whole world is afraid of this inner controller who abides in the disc of the sun. सर्वं जगदेतस्माद्बिभेति (*sarvaṃ jagadetasmādbibheti*) The whole world fears him.
+
+<!-- P3302560 -->
+The second quarter: from the fierce rays of this sun all enemies tremble with fear.
+
+<!-- P3302561 -->
+अव्यनच्च व्यनच्च सस्नीति यच्च प्राणि यच्चाप्राणिकमित्येव तदाह (*avyanacca vyanacca sasnīti yacca prāṇi yaccāprāṇikamityeva tadāha*) "The breathless and the breathing, he purifies": it says that, namely what has breath and what has no breath.
+
+<!-- P3302562 -->
+तृतीयपादे स्थावरजंगमविवक्षां दर्शयति (*tṛtīyapāde sthāvarajaṅgamavivakṣāṃ darśayati*) In the third quarter he shows that the unmoving and the moving are meant.
+
+<!-- P3302563 -->
+The third quarter: not only creatures are afraid of the sun's heat; the whole world (all things, moving and unmoving) are made to tremble by the heat of Aditya.
+
+<!-- P3302564 -->
+सं ते नवंत प्रभृता मदेष्विति तव सर्वं वश इत्येव तदाह (*saṃ te navanta prabhṛtā madeṣviti tava sarvaṃ vaśa ityeva tadāha*) "They bow to you, brought forward in the joys": it says that all is in your power.
+
+<!-- P3302565 -->
+चतुर्थपादे सर्वस्य जगतः सूर्याधीनत्वलक्षणमभिप्रायं दर्शयति (*caturthapāde sarvasya jagataḥ sūryādhīnatvalakṣaṇamabhiprāyaṃ darśayati*) In the fourth quarter he shows the intention marked by the dependence of the whole world on the sun. तृतीयामृचं संहितायामेवमामनंति (*tṛtīyāmṛcaṃ saṃhitāyāmevamāmananti*) The third Rik they record in the Samhita thus:
+
+<!-- P3302566 -->
+“त्वे क्रतुमपि वृंजंति विश्वे द्विर्यदेते त्रिर्भवंत्यूमाः (*tve kratumapi vṛñjanti viśve dviryadete trirbhavantyūmāḥ*) In you all offer even their will; when these two become three, the helpers; स्वादोः स्वादीयः स्वादुना सृजा समदः सुमधु मधुनाभियोधीः (*svādoḥ svādīyaḥ svādunā sṛjā samadaḥ sumadhu madhunābhiyodhīḥ*) sweeter than the sweet, unite with the sweet; that is the very sweet; with honey, bring about.” (Rigveda Samhita, mandala 10, hymn 120, verse 3)
+
+<!-- P3302567 -->
+The meaning of this: हे सूर्य विश्वे सर्वे प्राणिनः क्रतुमपि क्रियमाणं कर्मापि त्वे त्वयि वृंजंति समर्पयंति (*he sūrya viśve sarve prāṇinaḥ kratumapi kriyamāṇaṃ karmāpi tve tvayi vṛñjanti samarpayanti*) O Surya, all creatures offer to you even the rite that is being performed. न केवलं कर्म किं तु सर्वे प्राणिनस्तेषां च सर्वाणि मनांसि त्वय्येव समर्पयंत इत्येवमपिशब्दस्यार्थः (*na kevalaṃ karma kiṃ tu sarve prāṇinasteṣāṃ ca sarvāṇi manāṃsi tvayyeva samarpayanta ityevamapiśabdasyārthaḥ*) Not only the rite, but all creatures and all their minds offer themselves to you alone: this is the meaning of the word "api". किं च य (*kiṃ ca ya*) Moreover, ... द्व पुरुषौ द्विः पूर्वं द्विसंख्योपेतौ भूत्वा पश्चादेते पुत्रेण सहितास्त्रिस्त्रिः (*dva puruṣau dviḥ pūrvaṃ dvisaṅkhyopetau bhūtvā paścādete putreṇa sahitāstristriḥ*) the two persons, who were first two in number, afterwards, together with a son, are three, संख्याकाः परस्पररक्षका भवंति (*saṅkhyākāḥ paraspararakṣakā bhavanti*) of that number, protectors of one another. हे सूर्य स्वादोः स्वादीयः प्रीतिविषयाद्गृहक्षेत्रधनादेरप्यत्यंतं प्रियमप्यपत्यं स्वादुनोऽपि रसात्प्रियहेतुना मात्र (*he sūrya svādoḥ svādīyaḥ prītiviṣayādgṛhakṣetradhanāderapyatyantaṃ priyamapyapatyaṃ svāduno 'pi rasātpriyahetunā mātra*) O Surya, sweeter than the sweet: offspring, dearer even than the objects of love such as house, field and wealth, with the cause of love sweeter than any sweet juice पितृरूपेण मिथुनेन संयोजय (*pitṛrūpeṇa mithunena saṃyojaya*) join us, in the form of mother and father, as a pair. स्वादीय इत्यनेन यदपत्यमुक्तं तदे (*svādīya ityanena yadapatyamuktaṃ tade*) By "sweeter" the offspring that was spoken of, ... ेन परमुच्यते (*ena paramucyate*) is called the highest. तच्च पुत्ररूपमपत्यं स्नुषया सह मिथुनं भूत्वा (*tacca putrarūpamapatyaṃ snuṣayā saha mithunaṃ bhūtvā*) And that offspring, in the form of a son, becoming a pair with a daughter-in-law, ... प्रियः भवति (*priyaḥ bhavati*) becomes dear. धुना पौत्ररूपेण प्रियेण संयोज्याभियोधिः सर्वतः संपादय (*dhunā pautrarūpeṇa priyeṇa saṃyojyābhiyodhiḥ sarvataḥ sampādaya*) By the dear one in the form of a grandson, uniting, bring about on all sides. धातूनामनेकार्थत्वाद्युधिधातुरत्र संपादने वर्तते (*dhātūnāmanekārthatvādyudhidhāturatra sampādane vartate*) Since roots have many meanings, the root yudh is used here in the sense of bringing about. **NOTE**
+
+<!-- P3302568 -->
+The meaning of the fourth quarter: this whole world of moving and unmoving things, and creatures also, are under your control ... **NOTE**
+
+<!-- P3302569 -->
+त्वे क्रतुमपि वृंजंति विश्व इति त्वयीमानि सर्वाणि (*tve kratumapi vṛñjanti viśva iti tvayīmāni sarvāṇi*) "In you all offer even their will": in you all these ... मनांसि सर्वे क्रतवोऽपि वृंजंतीत्येव (*manāṃsi sarve kratavo 'pi vṛñjantītyeva*) all minds, all rites, offer themselves: so it says. **NOTE**
+
+<!-- P3302570 -->
+एतस्या ऋचः प्रथमं पादं व्याचष्टे (*etasyā ṛcaḥ prathamaṃ pādaṃ vyācaṣṭe*) He explains the first quarter of this Rik. अत्र क्रतुशब्दः प्राणिना (*atra kratuśabdaḥ prāṇinā*) Here the word kratu, with "of creatures", ... the mind ... is explained by something indicating it. **NOTE**
+
+<!-- P3302571 -->
+He will explain the third Rik of this hymn: **NOTE**
+
+<!-- P3302572 -->
+त्वे क्रतुमपि वृंजंति विश्वे द्विर्यदेते त्रिर्भवंत्यूमाः (*tve kratumapi vṛñjanti viśve dviryadete trirbhavantyūmāḥ*) In you all offer even their will; when these two become three, the helpers; स्वादोः स्वादीयः स्वादुना सृजा समदः सुमधु मधुनाभियोधीः (*svādoḥ svādīyaḥ svādunā sṛjā samadaḥ sumadhu madhunābhiyodhīḥ*) sweeter than the sweet, unite with the sweet; that is the very sweet; with honey, bring about. (Rigveda Samhita 10-120-3)
+
+<!-- P3302573 -->
+O Aditya, all creatures offer to you alone the acts of daily life and other rites that they have to perform. And the minds of those creatures also (are attached) to you. At first husband and wife are two, and by your power they become three (husband, wife and son). O Aditya, make us endowed with offspring such as sons, dearer to us than dear things; that is, give us offspring such as sons. All creatures and their minds are absorbed in you alone. The acts they perform are also directed to you alone.
+
+<!-- P3302574 -->
+द्विर्यदेते त्रिर्भवंत्यूमा इति द्वौ वै संतौ मिथुनौ प्रजायते प्रजात्यै (*dviryadete trirbhavantyūmā iti dvau vai santau mithunau prajāyate prajātyai*) "When these two become three, the helpers": two who are a pair are, for offspring, propagated.
+
+<!-- P3302575 -->
+द्वितीयपादं व्याचष्टे (*dvitīyapādaṃ vyācaṣṭe*) He explains the second quarter.
+
+<!-- P3302576 -->
+The second quarter: the two become three. That is, the husband and wife who were at first a pair, only two, become three (husband, wife and son) by your grace. All this happens by your power only.
+
+<!-- P3302577 -->
+प्रजायते प्रजया पशुभिर्य एवं वेद (*prajāyate prajayā paśubhirya evaṃ veda*) He who knows thus is propagated in offspring and cattle.
+
+<!-- P3302578 -->
+वेदनं प्रशंसति (*vedanaṃ praśaṃsati*) He praises the knowledge.
+
+<!-- P3302579 -->
+The man who knows all this obtains a line of offspring, sons, grandsons and the rest, and wealth of cattle, and is happy.
+
+<!-- P3302580 -->
+स्वादोः स्वादीयः स्वादुना सृजा समिति मिथुनं वै स्वादु प्रजा स्वादु मिथुनेन्यैव तत्प्रजां संसृजति (*svādoḥ svādīyaḥ svādunā sṛjā samiti mithunaṃ vai svādu prajā svādu mithunenyaiva tatprajāṃ saṃsṛjati*) "Sweeter than the sweet, unite with the sweet": the pair is sweet, offspring is sweet; by the pair he unites offspring.
+
+<!-- P3302581 -->
+The third quarter: husband and wife, denoted by the word mithuna, love each other. By obtaining offspring, extremely dear to both, they are greatly delighted and live in happiness.
+
+<!-- P3302582 -->
+अदः सुमधु मधुनाऽभियोधीरिति मिथुनं वै मधु प्रजा मधु मिथुनेन्यैव तत्प्रजामभियुध्यति (*adaḥ sumadhu madhunā 'bhiyodhīriti mithunaṃ vai madhu prajā madhu mithunenyaiva tatprajāmabhiyudhyati*) "That is the very sweet; with honey, bring about": the pair is honey, offspring is honey; by the pair he brings about offspring.
+
+<!-- P3302583 -->
+चतुर्थपादं व्याचष्टे (*caturthapādaṃ vyācaṣṭe*) He explains the fourth quarter.
+
+<!-- P3302584 -->
+The fourth quarter: this mutual life as a pair is very delightful. To a couple who live thus in mutual love, very dear offspring is born, and from that also comfort arises ... **NOTE**
+
+<!-- P3302585 -->
+तदुक्तमृषिणा स्वां यत्तनूं तन्वाम्मैरयतेत्यस्यां शारीर्याऽमिनूं छंदोमयीमित्येव तजाह (*taduktamṛṣiṇā svāṃ yattanūṃ tanvāmmairayatetyasyāṃ śārīryā 'minūṃ chandomayīmityeva tajāha*) That was said by the seer: "His own body he impelled into the body"; in this, "this bodily one", "this metrical one": so it says.
+
+<!-- P3302586 -->
+इत्थं सूत्रोक्तं स्तोत्रीयं तृचं व्याख्याय तदीयोऽर्थे संवादाय शाखांतरीयमृक्पदमुदाहृ (*itthaṃ sūtroktaṃ stotrīyaṃ tṛcaṃ vyākhyāya tadīyo 'rthe saṃvādāya śākhāntarīyamṛkpadamudāhṛ*) Having thus explained the stotriya triplet stated in the sutra, in order to agree with its meaning he cites a Rik-word of another branch ... व्याचष्टे (*vyācaṣṭe*) and explains: “स्वादोः स्वादीयः (*svādoḥ svādīyaḥ*)” (Rigveda Samhita, mandala 10, hymn 120, verse 3) इत्यादिना पादद्वयेन मातापितृजन्यं शरीरं प्रकृतशास्त्रोपयुक्तं प्रतिपादितं यदस्ति तदेवमृषिणा स्वां युदित्यादिना मंत्रभागेन (*ityādinā pādadvayena mātāpitṛjanyaṃ śarīraṃ prakṛtaśāstropayuktaṃ pratipāditaṃ yadasti tadevamṛṣiṇā svāṃ yudityādinā mantrabhāgena*) The body born of mother and father, useful for the shastra in hand, which was set forth by the two quarters beginning "svadoh svadiyah", the seer has thus made plain by the mantra part beginning "svam yat" (5). प्रकटीकृतं (*prakaṭīkṛtaṃ*) Made plain. यद्वा (*yadvā*) Or ‘तदिदास (*tadidāsa*)’ (Rigveda Samhita, mandala 10, hymn 120, verse 1) इत्यादिकस्य कृत्स्नस्य शस्त्रस्य तात्पर्यं यदस्ति तत्सर्वमृषिणा मंत्रपादेन संगृह्योक्तं (*ityādikasya kṛtsnasya śastrasya tātparyaṃ yadasti tatsarvamṛṣiṇā mantrapādena saṅgṛhyoktaṃ*) whatever is the purport of the whole shastra beginning with "tad ida asa", all that the seer has gathered and stated in one quarter of a mantra. स तु पाद एवं योजनीयः (*sa tu pāda evaṃ yojanīyaḥ*) That quarter is to be construed thus. यद्यस्मात्कारणात् पूर्वोक्तसृचप्रतिपाद्य आदित्योपाधिक ईश्वरः सः स्वां तनूं यजमानरूपं शरीरं तदीयमातापितृरूपशरीर ऐरयत प्रेरितवांस्तस्थात्स्वादोः स्वादीय इत्यादिकमुपपन्नम् (*yadyasmātkāraṇāt pūrvoktasṛcapratipādya ādityopādhika īśvaraḥ saḥ svāṃ tanūṃ yajamānarūpaṃ śarīraṃ tadīyamātāpitṛrūpaśarīra airayata preritavāṃstasthātsvādoḥ svādīya ityādikamupapannam*) Since the Lord, who is the subject of the previously stated Rik, with the sun as his limiting form, impelled his own body, the body in the form of the sacrificer, into the body in the form of his mother and father, therefore "sweeter than the sweet" and the rest is fitting. अथवा तन्वां यजमानशरीरे स्वां तनूं स्वकीयां तदतिशयेत्यादिकासंदरूपां तनूं यजमानसंस्कारतत्वेन यस्मात्संपादितवांस्तस्मादिदं निष्केवल्यशस्त्रं प्रशस्तम् (*athavā tanvāṃ yajamānaśarīre svāṃ tanūṃ svakīyāṃ tadatiśayetyādikāsandarūpāṃ tanūṃ yajamānasaṃskāratatvena yasmātsampāditavāṃstasmādidaṃ niṣkevalyaśastraṃ praśastam*) Or, because he produced, in the body of the sacrificer, his own body, that of the nature of the asandi and the like, as the means of the sacrificer's consecration, therefore this nishkevalya shastra is excellent. तदेतद्द्वितीयं (*tadetaddvitīyaṃ*) This second ... ख्यानमस्यमित्यादिना ब्राह्मणेन सृष्टीक्रियते (*khyānamasyamityādinā brāhmaṇena sṛṣṭīkriyate*) is made clear by the Brahmana in the words beginning "asyam". **NOTE**
+
+<!-- P3302587 -->
+अस्यां दृश्यमानायां शारीर्याऽं यजमानशरीरसंबंधिन्यामावृतामिनूं तदिदासेत्यादिकां छंदोमयीं वेदरूपां तनूं संस्कारकत्वेन संपादितवानित्येतन्मंत्रवाक्यं ब्रूते (*asyāṃ dṛśyamānāyāṃ śārīryā 'ṃ yajamānaśarīrasambandhinyāmāvṛtāminūṃ tadidāsetyādikāṃ chandomayīṃ vedarūpāṃ tanūṃ saṃskārakatvena sampāditavānityetanmantravākyaṃ brūte*) This mantra sentence says that in this visible bodily one, related to the sacrificer's body, he has produced the metrical one, in the form of the Veda, beginning with "tad ida asa", as the body that sanctifies. शस्त्रस्य शिरःपक्षादिकल्पनाया वक्ष्यमाणत्वात् (*śastrasya śiraḥpakṣādikalpanāyā vakṣyamāṇatvāt*) Because the imagining of head, wings and the like for the shastra will be stated (Ai. Ar. 1, a. 4, kh. 2), छंदोमयशरीरत्वं युक्तम् (*chandomayaśarīratvaṃ yuktam*) its being a body made of metre is fitting.
+
+<!-- P3302588 -->
+The meaning of the body that is set forth in the mantra स्वादोः सादीयः (*svādoḥ sādīyaḥ*) (Rigveda Samhita 10-120-3) has been stated by a seer. The seer has gathered all the meaning contained in these shastra mantras and stated it in a single quarter. How? The Aditya spoken of in the preceding triplet is Ishvara, the Lord. That Lord impelled his own body, that is, the body in the form of the sacrificer (the body of the mother and father): this is the intention. Or स्वां तनूं (*svāṃ tanūṃ*) "his own body" means that the Lord impelled into the sacrificer his own body, of the nature of bliss; the meaning is suggested that because of this nishkevalya this shastra is excellent. The seer has made this very meaning clear in the hymn "tad ida asa". **NOTE**
+
+<!-- P3302589 -->
+तनूरेव तन्वो अस्तु भेषजमित्यस्यै शारीर्या इयं छंदोमयीत्येव तदाह (*tanūreva tanvo astu bheṣajamityasyai śārīryā iyaṃ chandomayītyeva tadāha*) "May the body itself be a medicine for the body": of this bodily one, "this is the metrical one", so it says.
+
+<!-- P3302590 -->
+पुनरपि शस्त्रस्तुत्यर्थमन्यमंत्रपादं शब्दतो व्याचष्टे शारीर्याशब्दः पूर्वोदाहरणेन समुच्चयार्थः (*punarapi śastrastutyarthamanyamantrapādaṃ śabdato vyācaṣṭe śārīryāśabdaḥ pūrvodāharaṇena samuccayārthaḥ*) Again, for the praise of the shastra, he explains another mantra quarter word by word; the word "shariryah" is for combining with the earlier example. न केवलमृषिणा पूर्वेणैव तदुक्तं किं तु तनूरेवेत्यादिनाऽप्यृषिणा तदुक्तम् (*na kevalamṛṣiṇā pūrveṇaiva taduktaṃ kiṃ tu tanūrevetyādinā 'pyṛṣiṇā taduktam*) Not only by the former seer was it said, but by the seer also in the words beginning "tanur eva". मंत्रपादश्चैवं योजनीयः (*mantrapādaścaivaṃ yojanīyaḥ*) The mantra quarter is to be construed thus: तनूः (*tanūḥ*) the body, “तदिदास (*tadidāsa*)” (Rigveda Samhita 10-120-1) इत्यादिका छंदोमयी तन्वो यजमानशरीरस्य भेषजं पापव्याधिनिवर्तकमौषधमस्तु (*ityādikā chandomayī tanvo yajamānaśarīrasya bheṣajaṃ pāpavyādhinivartakamauṣadhamastu*) the metrical one beginning with "tad ida asa" be a medicine for the body of the sacrificer, a remedy that removes sin and disease. मंत्रे तनू (*mantre tanū*) In the mantra, "tanu" तृनयोः षष्ठ्यंतप्रथमांतयोरर्थो ब्राह्मणेन स्पष्टीकृतः (*tṛnayoḥ ṣaṣṭhyantaprathamāntayorartho brāhmaṇena spaṣṭīkṛtaḥ*) and "tanvah", one in the first case and the other in the genitive: the meaning of these two has been made clear by the Brahmana. **NOTE**
+
+**Progress note:** Done through PDF page 566
