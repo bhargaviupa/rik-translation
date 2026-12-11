@@ -5914,4 +5914,125 @@ He explains the nature of lightning, the first of the five kinds of powers menti
 <!-- P3301805 -->
 He gives an illustration there: तत्र दृष्टांतमाह—लोके कश्चित्पुरुषो यस्मिन् क्षणे म्रियते तस्मिन्नेव क्षणेऽन्यैर्न दृश्यते (*tatra dṛṣṭāntamāha—loke kaścitpuruṣo yasmin kṣaṇe mriyate tasminneva kṣaṇe 'nyairna dṛśyate*) — in the world, at the moment a certain man dies, at that very moment he is not seen by others. ततो जना विचार्यापि क्वगतः कुत्रावस्थित इत्येनं पुरुषं मृतं न निर्जानंति (*tato janā vicāryāpi kvagataḥ kutrāvasthita ityenaṃ puruṣaṃ mṛtaṃ na nirjānanti*) — then, although people reflect, "where has he gone, where does he stand?", they do not know this dead man. यद्यपि कुणपं पश्यंति तथापि जीवात्मानं न जानंत्येव तथैव विद्युद्विनाश इति द्रष्टव्यम् (*yadyapi kuṇapaṃ paśyanti tathāpi jīvātmānaṃ na jānantyeva tathaiva vidyudvināśa iti draṣṭavyam*) — even though they see the corpse, they do not know the living self; in the same way the destruction of lightning is to be seen.
 
-**Progress note:** Done through PDF page 392
+<!-- done W0064 (PDF pp. 392-397) -->
+<!-- P3301806 -->
+An illustration of this is given. At the very moment the electric power kills a man, it vanishes; nobody can see it. When there is no rain, this electric power merges in the lightning itself and becomes invisible. No one can know from where this electric power came or where it went. But people can know only this: the man who was killed by this power was alive a moment before and is dead now. For the body of the dead man is there, visible to all.
+
+<!-- P3301807 -->
+न ब्रूयाद्विद्युतो मरणे द्विषन्मे म्रियंतां सोऽन्त- र्धीयतां तं मा निर्ज्णासिषुरिति (*na brūyādvidyuto maraṇe dviṣanme mriyantāṃ so 'nta- rdhīyatāṃ taṃ mā nirjṇāsiṣuriti*) — At the death of lightning, he should say: "May my enemy die; may he vanish; may they not know him."
+
+<!-- P3301808 -->
+He states the mantra to be murmured by one who has the meditation described: यथोक्तध्यानवतो जप्यमंत्रमाह—विद्युतो मरणे सति उपासको द्विषदित्यादिकं मंत्रं ब्रूयात् (*yathoktadhyānavato japyamantramāha—vidyuto maraṇe sati upāsako dviṣadityādikaṃ mantraṃ brūyāt*) — at the death of lightning the worshipper should say the mantra beginning "dvishat". तस्यायमर्थः—इयं विद्युदिव मदीयः शत्रुर्म्रियतां स पुनः केनापि न दृश्यताम् (*tasyāyamarthaḥ—iyaṃ vidyudiva madīyaḥ śatrurmriyatāṃ sa punaḥ kenāpi na dṛśyatām*) — its meaning is this: like this lightning, may my enemy die; may he not be seen again by anyone. अतो विचार्यापि क्वगतः क्वास्त इति तं शत्रुं तदीया बंधवो निः शेषेण मा जानंत्विति (*ato vicāryāpi kvagataḥ kvāsta iti taṃ śatruṃ tadīyā bandhavo niḥ śeṣeṇa mā jānantviti*) — therefore, though they reflect, "where has he gone, where is he?", may his kinsmen not know that enemy at all.
+
+<!-- P3301809 -->
+The mantra to be recited while meditating on this power is stated. When the death of an enemy has occurred through the electric power, the worshipper should recite the mantra beginning द्विषन्मे म्रियंतां (*dviṣanme mriyantāṃ*). Its meaning is: may my enemy die like this lightning, that is, may he be visible to no one. That is, by what power this enemy died, where that power was, where it has gone now, and the like, his kinsmen, however much they reflect, are unable to find out. This is the meaning of the mantra.
+
+<!-- P3301810 -->
+He shows the fruit of the recitation: क्षिप्रं हैवैनं न निर्जानंति जपफलं दर्शयति—शीघ्रमेव मृतमेनं शत्रुं तदीया बंधवो नैव जानंति (*kṣipraṃ haivainaṃ na nirjānanti japaphalaṃ darśayati—śīghrameva mṛtamenaṃ śatruṃ tadīyā bandhavo naiva jānanti*) — "quickly indeed they do not know him": his kinsmen do not know at all this enemy who has died very quickly.
+
+<!-- P3301811 -->
+His kinsmen are unable to know anything about the enemy who died instantly.
+
+<!-- P3301812 -->
+वृष्टिर्वै वृष्ट्वा चंद्रमसमनुप्रविशति साऽन्तर्धीयते तां न निर्जानंति यदा वै म्रियतेऽथान्तर्धीयतेऽथैनं न निर्जासंति स ब्रूयाद्वृष्टेर्मरणे द्विषन्मे म्रियतां सोऽन्तर्धीयतां तं मा निर्ज्णासिषुरिति क्षिप्रं हैवैनं न निर्जानंति (*vṛṣṭirvai vṛṣṭvā candramasamanupraviśati sā 'ntardhīyate tāṃ na nirjānanti yadā vai mriyate 'thāntardhīyate 'thainaṃ na nirjāsanti sa brūyādvṛṣṭermaraṇe dviṣanme mriyatāṃ so 'ntardhīyatāṃ taṃ mā nirjṇāsiṣuriti kṣipraṃ haivainaṃ na nirjānanti*) — Rain, having rained, enters the moon; it vanishes; they do not know it. When one dies, then he vanishes; then they do not know him. At the death of rain he should say: "May my enemy die; may he vanish; may they not know him." Quickly indeed they do not know him.
+
+<!-- P3301813 -->
+He shows the destruction of rain, as of lightning: विद्युत इव वृष्टेर्विनाशं दर्शयति—येयं वृष्टिरस्ति सेयं वृष्ट्वैव भूमौ जलं पातयित्वा स्वयमाप्यमंडलरूपं चंद्रमसमनुप्रविशति (*vidyuta iva vṛṣṭervināśaṃ darśayati—yeyaṃ vṛṣṭirasti seyaṃ vṛṣṭvaiva bhūmau jalaṃ pātayitvā svayamāpyamaṇḍalarūpaṃ candramasamanupraviśati*) — this rain that exists, having rained, having made water fall on the earth, itself enters the moon, which is of the form of the watery sphere. अन्यत्पूर्ववद्योज्यम् (*anyatpūrvavadyojyam*) — the rest is to be applied as before.
+
+<!-- P3301814 -->
+The manner in which rain destroys the enemy is stated. Rain pours rain on the earth and then enters the moon-sphere, which is of the form of water, and is absorbed there. No one can see this. In the same way no one can know how the man who dies comes to die. "In the same manner may my enemy also die and may no one know it": thus the king says.
+
+<!-- P3301815 -->
+चंद्रमा वा अमावास्यायामादित्यमनुप्रविशति सोऽन्त- र्धीयते तं न निर्जानंति यदा वै म्रियतेऽथान्तर्धी- यतेऽथैनं न निर्जानंति स ब्रूयाच्चंद्रमसो मरणे द्विषन्मे म्रियतां सोऽन्तर्धीयतां तं मा निर्ज्णासि- षुरिति क्षिप्रं हैवैनं न निर्जानंति (*candramā vā amāvāsyāyāmādityamanupraviśati so 'nta- rdhīyate taṃ na nirjānanti yadā vai mriyate 'thāntardhī- yate 'thainaṃ na nirjānanti sa brūyāccandramaso maraṇe dviṣanme mriyatāṃ so 'ntardhīyatāṃ taṃ mā nirjṇāsi- ṣuriti kṣipraṃ haivainaṃ na nirjānanti*) — The moon, on the new-moon day, enters the sun; it vanishes; they do not know it. When one dies, then he vanishes; then they do not know him. At the death of the moon he should say: "May my enemy die; may he vanish; may they not know him." Quickly indeed they do not know him.
+
+<!-- P3301816 -->
+He shows the destruction of the moon: चंद्रमसो विनाशं दर्शयति—अयं चंद्रमा अमावास्यायां तिथ्या साकल्येनादित्यमनुप्रविशति (*candramaso vināśaṃ darśayati—ayaṃ candramā amāvāsyāyāṃ tithyā sākalyenādityamanupraviśati*) — this moon, on the new-moon lunar day, enters the sun entirely. अन्यत् पूर्ववत् (*anyat pūrvavat*) — the rest as before.
+
+<!-- P3301817 -->
+The destruction of the enemy by the moon is explained. On the new-moon day the moon enters the sphere of the sun and remains hidden there; no one can know this. Nor can anyone know that a man who has died has become invisible. The king speaks thus: "Just so, by the power of the moon, may my enemy die and at once become invisible. May no one know this matter."
+
+<!-- P3301818 -->
+आदित्यो वा अस्तं यन्नग्निमनुप्रविशति सोऽन्तर्धीयते- तं न निर्जानंति यदा वै म्रियतेऽथान्तर्धीयतेऽथैनं न निर्जानंति स ब्रूयादादित्यस्य मरणे द्विषन्मे म्रियु- तां सोऽन्तर्धीयतां तं मा निज्ञ्ञासिषुरिति क्षिप्रं हैवैनं निर्जानंति (*ādityo vā astaṃ yannagnimanupraviśati so 'ntardhīyate- taṃ na nirjānanti yadā vai mriyate 'thāntardhīyate 'thainaṃ na nirjānanti sa brūyādādityasya maraṇe dviṣanme mriyu- tāṃ so 'ntardhīyatāṃ taṃ mā nijññāsiṣuriti kṣipraṃ haivainaṃ nirjānanti*) — The sun, going down, enters fire; it vanishes; they do not know it. When one dies, then he vanishes; then they do not know him. At the death of the sun he should say: "May my enemy die; may he vanish; may they not know him." Quickly indeed they (do not) know him. **NOTE**
+
+<!-- P3301819 -->
+He shows the destruction of the sun: आदित्यस्य विनाशं दर्शयति—आदित्यो यदास्तमेति तदायःमग्निमनुप्र- विशति (*ādityasya vināśaṃ darśayati—ādityo yadāstameti tadāyaḥmagnimanupra- viśati*) — when the sun sets, then it enters fire. तदेतत्त्रैत्त्ररीय्यैः समाम्नातम् (*tadetattraittrarīyyaiḥ samāmnātam*) — this is recited by the Taittiriyas: अग्निं वा आदित्यः सायं प्रविशति तस्मादग्निर्दूरान्नक्तं ददृशे उभे हि तेजसी संपद्येते (*agniṃ vā ādityaḥ sāyaṃ praviśati tasmādagnirdūrānnaktaṃ dadṛśe ubhe hi tejasī sampadyete*) — "The sun enters fire in the evening; therefore fire is seen from afar at night, for the two lights become united." इति (*iti*) — thus. अन्यत्पूर्ववत् (*anyatpūrvavat*) — the rest as before.
+
+<!-- P3301820 -->
+The destruction of the enemy by the sun is explained. When the sun sets in the evening he enters fire. This is said in the Taittiriya Brahmana thus: अग्निं वा आदित्यः सायं प्रविशति तस्मादग्निर्दूरान्नक्तं ददृशे । उभे हि तेजसी संपद्येते (*agniṃ vā ādityaḥ sāyaṃ praviśati tasmādagnirdūrānnaktaṃ dadṛśe | ubhe hi tejasī sampadyete*) — that is, after the sun has set he is hidden so that no one sees him. The king speaks thus: "As the sun becomes invisible so that no one sees him, so may my enemy also die, as the sun became invisible, and become invisible so that no one sees him; at once may no one know how this enemy died and where he went."
+
+<!-- P3301821 -->
+अग्निर्वा उद्वान्वायुमनुप्रविशति स्तोऽन्तर्धीयते तं न निर्जानंति यदा वै म्रियतेऽथांतर्धीयतेऽथैनं न निर्जानंति स ब्रूयादग्नेर्मरणे द्विषन्मेम्रियतां स्तोऽन्तर्धीयतां तं मा निज्ञ्ञासिषुरिति क्षिप्रं हैवैनं न निर्जानंति (*agnirvā udvānvāyumanupraviśati sto 'ntardhīyate taṃ na nirjānanti yadā vai mriyate 'thāntardhīyate 'thainaṃ na nirjānanti sa brūyādagnermaraṇe dviṣanmemriyatāṃ sto 'ntardhīyatāṃ taṃ mā nijññāsiṣuriti kṣipraṃ haivainaṃ na nirjānanti*) — Fire, going out, enters the wind; it vanishes; they do not know it. When one dies, then he vanishes; then they do not know him. At the death of fire he should say: "May my enemy die; may he vanish; may they not know him." Quickly indeed they do not know him.
+
+<!-- P3301822 -->
+He shows the destruction of fire: अग्नेर्विनाशं दर्शयति—उद्वानग्निरुद्वानमुपशमं प्राप्नुवन्नगि- र्वायुमनुप्रविशति वायुबाहुल्ये दीपविनाशदर्शनात् (*agnervināśaṃ darśayati—udvānagnirudvānamupaśamaṃ prāpnuvannagi- rvāyumanupraviśati vāyubāhulye dīpavināśadarśanāt*) — fire, going out, attaining extinction, enters the wind, since the destruction of a lamp is seen when the wind is strong. अन्यत्पूर्ववत् (*anyatpūrvavat*) — the rest as before.
+
+<!-- P3301823 -->
+The manner in which fire destroys the enemy is explained. When fire goes out it enters the wind and is hidden there. It becomes invisible, is seen by no one, and this is known to no one. In the same way the dead man also becomes invisible in the wind. The king speaks thus: "As said above, may my enemy also die and be absorbed in the wind, that is, become invisible, and may no one know it."
+
+<!-- P3301824 -->
+ता वा एता देवता अत एव पुनर्जायंते (*tā vā etā devatā ata eva punarjāyante*) — Those same deities are born again from this very place.
+
+<!-- P3301825 -->
+He shows the birth again from the wind itself of the deities that die around the wind: वायोः परितो म्रियमाणानां देवतानां पुनर्वायोरेवजन्म दर्शयति—वायोर्जगत्कारणभूतसूत्रात्मरूपत्वाज्जगदेकदेशानां विद्मुदा– दीनां जन्मविनाशौ वाय्वधीनौ (*vāyoḥ parito mriyamāṇānāṃ devatānāṃ punarvāyorevajanma darśayati—vāyorjagatkāraṇabhūtasūtrātmarūpatvājjagadekadeśānāṃ vidmudā– dīnāṃ janmavināśau vāyvadhīnau*) — because the wind has the form of the thread-self (sutratman), the cause of the world, the birth and destruction of lightning and the rest, which are parts of the world, depend on the wind. पूर्वं विद्युदादीनामग्न्यंतानां क्रमेण विनाशो दर्शितः (*pūrvaṃ vidyudādīnāmagnyantānāṃ krameṇa vināśo darśitaḥ*) — before, the destruction of lightning and the rest, ending with fire, was shown in order.
+
+<!-- P3301826 -->
+As the five deities spoken of before are destroyers around the wind, so those deities are born again. Because the wind pervades everywhere, all these deities are under the wind.
+
+<!-- P3301827 -->
+वायोरग्निर्जायते प्राणाद्धि बलान्मथ्यमानोऽधि- जायते तं दृष्ट्वा ब्रूयादग्निर्जायतां मा मे द्विषन्न्यत एव पराज्प्रजिष्यत्वित्यतो हैव पराज् प्रजिष्यति (*vāyoragnirjāyate prāṇāddhi balānmathyamāno 'dhi- jāyate taṃ dṛṣṭvā brūyādagnirjāyatāṃ mā me dviṣannyata eva parājprajiṣyatvityato haiva parāj prajiṣyati*) — Fire is born from the wind; for from the breath, by force, being churned, it is born. Seeing it, he should say: "May fire be born; may my enemy not be born; from this very place may he go away." Thereupon he goes away.
+
+<!-- P3301828 -->
+Now, desiring to state the birth of fire and the rest as far as lightning in order, he shows the birth of fire: इदानीमग्न्यादीनां विद्युदंतानां क्रमेणोत्पत्तिं विवक्षुरग्नेरुत्पत्तिं दर्शयति—योऽयमग्निः सोऽयं वायोर्जायते (*idānīmagnyādīnāṃ vidyudantānāṃ krameṇotpattiṃ vivakṣuragnerutpattiṃ darśayati—yo 'yamagniḥ so 'yaṃ vāyorjāyate*) — this fire is born from the wind. कथमेतदिति तदुच्यते (*kathametaditi taducyate*) — "how is this?" that is now said. प्राणाद्बलात्प्राणवायुसंबंधिशक्तिवशान्मथ्यमानोऽयमग्निरधिकत्वेन जायते (*prāṇādbalātprāṇavāyusambandhiśaktivaśānmathyamāno 'yamagniradhikatvena jāyate*) — by force of the breath, through power connected with the vital air, this fire, being churned, is born in a greater degree. तं जायमानमग्निं दृष्ट्वा सोऽयमग्न्यादिजन्मध्याताऽग्निरित्यादिकं मंत्रं जपेत् (*taṃ jāyamānamagniṃ dṛṣṭvā so 'yamagnyādijanmadhyātā 'gnirityādikaṃ mantraṃ japet*) — seeing that fire being born, he who meditates on the birth of fire and the rest should murmur the mantra beginning "agnih". अयमग्निर्वायोः सकाशात्सुखेन जायताम् (*ayamagnirvāyoḥ sakāśātsukhena jāyatām*) — may this fire be born easily from the wind. मे द्विषन्मदीयः शत्रुर्मा जनि मोत्पद्यताम् (*me dviṣanmadīyaḥ śatrurmā jani motpadyatām*) — may my enemy not be born, not arise. अत एव मत्तः पराज्प्रजिष्यतु विमुखोऽक्षभूत्वा प्रकर्षेण गच्छतु (*ata eva mattaḥ parājprajiṣyatu vimukho 'kṣabhūtvā prakarṣeṇa gacchatu*) — therefore may he go away from me, turned away, going far. इत्येतस्मिन्मंत्रे जपिते सत्यतो जपितुः सकाशाच्छत्रुर्विमुखो भूत्वा दूरे गच्छति (*ityetasminmantre japite satyato japituḥ sakāśācchatrurvimukho bhūtvā dūre gacchati*) — when this mantra has been murmured, the enemy, turning away from the one who murmurs, goes far.
+
+<!-- P3301829 -->
+Beginning now to explain the order of birth from fire up to lightning, he first states the manner of birth of fire. Fire is born from wind. How? Wind here means the vital air. By the force (power) which is of the nature of the vital air, through churning, fire is born. This fire has been born from the wind. But my enemy must not be born again like this. Moreover, this enemy must withdraw from me and go far away. If this mantra, with this meaning, is recited, the enemy turns away from the king and goes far.
+
+<!-- P3301830 -->
+अग्नेर्वा आदित्यो जा यते तं दृष्ट्वा ब्रूयादादित्यो (*agnervā ādityo jā yate taṃ dṛṣṭvā brūyādādityo*) — The sun is born from fire; seeing it, he should say, "May the sun be born" **NOTE** मा मे द्विषन्न्यत एव पराज् प्रजिष्यत्वित्य- तो हैव पराज्प्रजिष्यति (*mā me dviṣannyata eva parāj prajiṣyatvitya- to haiva parājprajiṣyati*) — "may my enemy not be born; from this very place may he go away." Thereupon he goes away.
+
+<!-- P3301831 -->
+He shows the birth of the sun: आदित्यस्योत्पत्तिं दर्शयति-रात्रावग्निं प्रविष्ट आदित्यः परेद्युरग्नेर्जायते (*ādityasyotpattiṃ darśayati-rātrāvagniṃ praviṣṭa ādityaḥ paredyuragnerjāyate*) — the sun, having entered fire at night, is born from fire on the next day. अत एवाहन्नग्निस्तेजोरहितः सूर्योऽधिकतेजा भासते (*ata evāhannagnistejorahitaḥ sūryo 'dhikatejā bhāsate*) — for that very reason by day fire is without brilliance and the sun shines with greater brilliance. अन्यत्पूर्ववत् (*anyatpūrvavat*) — the rest as before.
+
+<!-- P3301832 -->
+The manner of birth of the sun is stated. The sun is born from fire itself. It was said before that at night the sun merges in fire and is hidden. Again in the day the sun is born, separate from fire. Because the sun, who was hidden in fire, becomes separate and only fire remains, the brilliance of fire is not great in the daytime. The king speaks thus: "As the sun is born again from fire, may my enemy not be born again; and turning away from me (to another direction) may he go far away." By the recitation of this mantra the king's enemy turns away and goes far away.
+
+<!-- P3301833 -->
+आदित्याद्वै चंद्रमा जायते तं दृष्ट्वा ब्रूयाच्चंद्रमा जायतां मा मे द्विषन्न्यत एव पराज्प्रजिष्यत्वि त्य- तो हैव पराज्प्रजिष्यति (*ādityādvai candramā jāyate taṃ dṛṣṭvā brūyāccandramā jāyatāṃ mā me dviṣannyata eva parājprajiṣyatvi tya- to haiva parājprajiṣyati*) — The moon is born from the sun; seeing it, he should say: "May the moon be born; may my enemy not be born; from this very place may he go away." Thereupon he goes away.
+
+<!-- P3301834 -->
+He shows the birth of the moon: चंद्रमस उत्पत्तिं दर्शयति—तिथावमावास्यायामादित्ये प्रविष्ट- श्चंद्रमाः शुक्लपक्षप्रतिपद्यादित्याज्जायते (*candramasa utpattiṃ darśayati—tithāvamāvāsyāyāmāditye praviṣṭa- ścandramāḥ śuklapakṣapratipadyādityājjāyate*) — the moon, having entered the sun on the new-moon lunar day, is born from the sun on the first day of the bright fortnight. अन्यत्पूर्ववत् (*anyatpūrvavat*) — the rest as before.
+
+<!-- P3301835 -->
+The manner of birth of the moon is stated: the moon, which merged in the sun and was hidden at the new moon, is born again on the first day of the bright fortnight. The king who sees this moon should say: "As this moon is born again from the sun, may my enemy not be born again; and turning away from me may he go far away." As soon as a mantra with this meaning is recited, that enemy turns away from the king and goes far away.
+
+<!-- P3301836 -->
+चंद्रमसो वै वृष्टिर्जाय ते तां दृष्ट्वा ब्रूयाद्वृ- ष्टिर्जायतां मा मे द्विषन्न्यत एव पराज्प्रजिष्यत्वि- त्यतो हैव पराज्प्रजिष्यति (*candramaso vai vṛṣṭirjāya te tāṃ dṛṣṭvā brūyādvṛ- ṣṭirjāyatāṃ mā me dviṣannyata eva parājprajiṣyatvi- tyato haiva parājprajiṣyati*) — Rain is born from the moon; seeing it, he should say: "May rain be born; may my enemy not be born; from this very place may he go away." Thereupon he goes away.
+
+<!-- P3301837 -->
+He shows the birth of rain: वृष्टेरुत्पत्तिं दर्शयति—जलमयो चंद्रमंडले प्रविष्टावृष्टिः कालांतरे चंद्राज्जायते (*vṛṣṭerutpattiṃ darśayati—jalamayo candramaṇḍale praviṣṭāvṛṣṭiḥ kālāntare candrājjāyate*) — the rain that has entered the watery moon-sphere is born from the moon after some time. अन्यत्पूर्ववत् (*anyatpūrvavat*) — the rest as before.
+
+<!-- P3301838 -->
+The birth of rain is stated. The rain that merged in the watery moon-sphere is born again from the moon after some time. But my enemy must not be born again like this. As soon as the king utters the mantra with the meaning that he must turn away from me and go far away, that enemy turns away from the king and goes far away.
+
+<!-- P3301839 -->
+वृष्टै'र्वै विद्युज्जायते तां दृष्ट्वा ब्रूयाद्विद्युज्जायतां मू मे द्विषन्नन्यत एव पराज्प्रजिघ्यत्वित्यतो हैव परा ज्प्रजिघ्यति (*vṛṣṭai 'rvai vidyujjāyate tāṃ dṛṣṭvā brūyādvidyujjāyatāṃ mū me dviṣannanyata eva parājprajighyatvityato haiva parā jprajighyati*) — Lightning is born from rain; seeing it, he should say: "May lightning be born; may my enemy not be born; from this very place may he go away." Thereupon he goes away.
+
+<!-- P3301840 -->
+He shows the birth of lightning: विद्युदुत्पत्तिं दर्शयति—वृष्ट्या प्रविष्टा विद्युत्पुनरपि कदाचित्रसक्त्या वृष्टेर्जायते (*vidyudutpattiṃ darśayati—vṛṣṭyā praviṣṭā vidyutpunarapi kadācitrasaktyā vṛṣṭerjāyate*) — the lightning that has entered the rain is born again from the rain at some time, by its own power. अन्यत्पूर्ववत् (*anyatpūrvavat*) — the rest as before.
+
+<!-- P3301841 -->
+The birth of lightning is stated. Lightning is born from rain. Seeing it, the king speaks: "As this lightning is born, may my enemy not be born again; and turning away from me may he go far away." As soon as the mantra with this meaning is uttered, that enemy goes far away, turned away.
+
+<!-- P3301842 -->
+स एष ब्रह्मणः परिमरः (*sa eṣa brahmaṇaḥ parimaraḥ*) — This is the parimara of Brahman.
+
+<!-- P3301843 -->
+He sums up what has been said: उक्तमर्थमुपसंहरति—स एष ध्यानरूपो जपरूपश्च वायुसंबंधी परिमरनामकः कर्मविशेष उक्त इत्यर्थः (*uktamarthamupasaṃharati—sa eṣa dhyānarūpo japarūpaśca vāyusambandhī parimaranāmakaḥ karmaviśeṣa ukta ityarthaḥ*) — this special rite named parimara, connected with the wind, consisting of meditation and murmuring, has been stated: this is the meaning.
+
+<!-- P3301844 -->
+The rite connected with the wind, consisting of meditation and murmuring, spoken of up to now, is called brahmanah parimarah.
+
+<!-- P3301845 -->
+तमेतं ब्रह्मणः परिमरं मैत्रेयः कौषारवः सुत्वने कैरिशये भार्गायणाय राज्ञे प्रोवाच तं ह पंच राजानः परिमुप्रस्ततः सुत्वा महज्जगाम (*tametaṃ brahmaṇaḥ parimaraṃ maitreyaḥ kauṣāravaḥ sutvane kairiśaye bhārgāyaṇāya rājñe provāca taṃ ha pañca rājānaḥ parimuprastataḥ sutvā mahajjagāma*) — This parimara of Brahman, Maitreya Kaushara declared to King Sutvan Kairishi Bhargayana; five kings around him **NOTE**
+
+**Progress note:** Done through PDF page 397
