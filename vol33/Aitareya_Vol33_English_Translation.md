@@ -7767,4 +7767,113 @@ He now states the settled conclusion (the decision) on this matter. After the bh
 <!-- P3302415 -->
 तस्मिन्नवरोहे कंचिन्नियमं विधत्ते (*tasminnavarohe kañcinniyamaṃ vidhatte*) In that descent he prescribes a certain rule. पश्चिमदिशि सवारूढो होता स्वयं प्राङ्मुखः सन् प्राच्यां दिश्यवरोहेत् (*paścimadiśi savārūḍho hotā svayaṃ prāṅmukhaḥ san prācyāṃ diśyavarohet*) The hota, who has mounted on the west side, facing east himself, should descend on the east side. प्राग्वै प्राच्यामेव दिशि देवानामिंद्रादीनां रेतः पुत्रादिरूपेणोत्पद्यते (*prāgvai prācyāmeva diśi devānāmindrādīnāṃ retaḥ putrādirūpeṇotpadyate*) In the eastern quarter alone the seed of the gods, Indra and the others, is produced in the form of sons and the like. देवलोकस्य पूर्वदिग्वर्तित्वात् (*devalokasya pūrvadigvartitvāt*) Because the world of the gods lies in the east. तस्माद्देवत्वाय प्राचीवावरोहेन्न तु प्रत्यज् (*tasmāddevatvāya prācīvāvarohenna tu pratyaj*) Therefore, for godhood, he should descend facing east, not facing west. अभ्यासोऽध्यायसमाप्त्यर्थः (*abhyāso 'dhyāyasamāptyarthaḥ*) The repetition is to mark the end of the chapter.
 
-**Progress note:** Done through PDF page 536
+<!-- done W0087 (PDF pp. 536-544) -->
+<!-- P3302416 -->
+Now he explains the matter of descending from the seat. When mounting and sitting on the swing, the hota priest, as was said before, must mount facing east from the west side. Now, that is, when descending, he must descend facing east alone. For the seed that Indra and the other gods discharge also goes forth facing east and produces offspring such as sons. The world of the gods also lies in the east. Therefore he should not descend from the west side but descend facing east. **NOTE**
+
+<!-- P3302417 -->
+English Translation
+
+<!-- P3302418 -->
+Separator.
+
+<!-- P3302419 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणारण्यककांडभाष्ये प्रथमारण्यके द्वितीयाध्याये चतुर्थः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye prathamāraṇyake dvitīyādhyāye caturthaḥ khaṇḍaḥ*) Thus ends the fourth section (khanda) of the second chapter of the first Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka portion, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3302420 -->
+इति प्रथमारण्यके द्वितीयोऽध्यायः (*iti prathamāraṇyake dvitīyo 'dhyāyaḥ*) Thus ends the second chapter of the first Aranyaka.
+
+<!-- P3302421 -->
+Here the fourth section of the second chapter of the first Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka portion called the Madhaviya Vedarthaprakasha composed by Sayanacharya, is concluded.
+
+<!-- P3302422 -->
+Here the second chapter of the first Aranyaka is concluded.
+
+<!-- P3302423 -->
+अथ प्रथमारण्यके तृतीयाध्याये प्रथमः खंडः (*atha prathamāraṇyake tṛtīyādhyāye prathamaḥ khaṇḍaḥ*) Now the first section (khanda) of the third chapter of the first Aranyaka.
+
+<!-- P3302424 -->
+The first section of the third chapter of the first Aranyaka.
+
+<!-- P3302425 -->
+हिङ्कारेण्यैतदहः प्रतिपद्येतेत्याहुः (*hiṅkāreṇyaitadahaḥ pratipadyetetyāhuḥ*) They say that this day should be begun with the hinkara (the sound hin).
+
+<!-- P3302426 -->
+पूर्वाध्याये निष्केवल्यशस्त्रप्रशंसनार्थं पूर्वाधिरोहणमुक्तम् (*pūrvādhyāye niṣkevalyaśastrapraśaṃsanārthaṃ pūrvādhirohaṇamuktam*) In the previous chapter the preliminary mounting was stated for the sake of praising the nishkevalya shastra. अतस्तच्छंसनं विविच्यते (*atastacchaṃsanaṃ vivicyate*) Hence its recitation is now expounded. तत्रादौ पक्षणामित्येतस्य शब्दस्कोच्चारणं विधत्ते (*tatrādau pakṣaṇāmityetasya śabdaskoccāraṇaṃ vidhatte*) There, at the beginning, he prescribes the utterance of this word. अहः शब्देनात्र तदीयं शस्त्रमुपलक्ष्यते (*ahaḥ śabdenātra tadīyaṃ śastramupalakṣyate*) By the word ahah (day) the shastra belonging to it is here indicated. तच्च हिंकारेण प्रारभेतेत्येवमभिज्ञा आहुः (*tacca hiṅkāreṇa prārabhetetyevamabhijñā āhuḥ*) And it should be begun with the hinkara; thus the knowers say. यद्ययं हिंकारशब्दस्कोदकेनैव प्राप्तस्तर्यर्थवाद संबंधार्थं शद्विध्यनुवाद इति द्रष्टव्यम् (*yadyayaṃ hiṅkāraśabdaskodakenaiva prāptastaryarthavāda sambandhārthaṃ śadvidhyanuvāda iti draṣṭavyam*) If this word hinkara has already been obtained by the context itself, this is to be seen as a restatement of the injunction, for the sake of connecting it with the explanatory passage. एवमन्यत्राप्राप्तो विधिः प्राप्तस्य प्रशंसार्थमनुवादः (*evamanyatrāprāpto vidhiḥ prāptasya praśaṃsārthamanuvādaḥ*) Thus elsewhere the injunction is where nothing was obtained; the restatement is for the praise of what has been obtained.
+
+<!-- P3302427 -->
+In the previous chapter the mounting (sitting on the seat), to be done beforehand for reciting the nishkevalya shastra, was stated. Now the manner of reciting the mantras will be explained. Here the word ahah (day) means the shastra mantra to be recited on that day. Those who know say that this shastra mantra should be recited after uttering the hinkara.
+
+<!-- P3302428 -->
+ब्रह्म वै हिंकारो ब्रह्मैव तदहर्ब्रह्मस्यैव तद्ब्रह्म प्रतिपद्यते य एवं वेद (*brahma vai hiṅkāro brahmaiva tadaharbrahmasyaiva tadbrahma pratipadyate ya evaṃ veda*) The hinkara is Brahman; that day is Brahman itself; he who knows thus attains that Brahman.
+
+<!-- P3302429 -->
+हिंकारवेदनं प्रशंसति (*hiṅkāravedanaṃ praśaṃsati*) He praises the knowledge of the hinkara. हिंकारस्याह्नश्च ब्रह्मप्राप्तिहेतुत्वाद्ब्रह्मत्वम् (*hiṅkārasyāhnaśca brahmaprāptihetutvādbrahmatvam*) The hinkara and the day are Brahman because they are the means of attaining Brahman. अतो ब्रह्मरूपेणैव हिंकारेणैतद्ब्रह्मरूपमहः प्राप्नोति (*ato brahmarūpeṇaiva hiṅkāreṇaitadbrahmarūpamahaḥ prāpnoti*) Hence by the hinkara, which has the form of Brahman, he attains this day, which has the form of Brahman.
+
+<!-- P3302430 -->
+The hinkara is Brahman (of the nature of the Supreme Brahman); this mantra ... ... is of the nature of the Supreme Brahman itself. The man who knows this, who ... , attains the attainment of Brahman itself ... **NOTE**
+
+<!-- P3302431 -->
+यदेव हिंकारेण प्रतिपद्यताःइ (*yadeva hiṅkāreṇa pratipadyatāḥi*) That one begins with the hinkara; वृषा वै हिंकारो (*vṛṣā vai hiṅkāro*) the hinkara is the male, मिथुनं मिथुनमेव तदुक्तमु (*mithunaṃ mithunameva taduktamu*) the Rik is the female, that is a pair; thus a pair खे करोति प्रजात्यै प्रजायते प्रजया पशुभिर्यु एवं वेद (*khe karoti prajātyai prajāyate prajayā paśubhiryu evaṃ veda*) he makes at the opening of the uktha, for offspring; he who knows thus is propagated in offspring and cattle. **NOTE**
+
+<!-- P3302432 -->
+पुनरपि हिंकारं प्रशंसति (*punarapi hiṅkāraṃ praśaṃsati*) Again he praises the hinkara. कारः प्लुत इकारश्चेत्येतदुभयं प्रतिपद्यत इत्यैकारस्यस्फाने विहितम् (*kāraḥ pluta ikāraścetyetadubhayaṃ pratipadyata ityaikārasyasphāne vihitam*) The letter a, prolated, and the letter i: both of these are enjoined in the place of the form "pratipadyate". आदरातिशयद्योतनार्थं प्लुतिः (*ādarātiśayadyotanārthaṃ plutiḥ*) The prolation is to show great respect. हिंकारेण शस्त्रं प्रारभ्यत इति यदस्ति तत्र हिंकारस्य पुल्लिंगशब्देन निर्देशादृचश्च स्त्रीलिंगशब्देन व्यवहारादुभयं मिलित्वा मिथुनं संपद्यते (*hiṅkāreṇa śastraṃ prārabhyata iti yadasti tatra hiṅkārasya pulliṅgaśabdena nirdeśādṛcaśca strīliṅgaśabdena vyavahārādubhayaṃ militvā mithunaṃ sampadyate*) As for the statement that the shastra is begun with the hinkara, the hinkara is designated by a masculine word and the Rik is spoken of by a feminine word; both together form a pair. मिथुनमेवेत्यादि पूर्ववद्व्याख्येयम् (*mithunamevetyādi pūrvavadvyākhyeyam*) The passage beginning "a pair indeed" is to be explained as before. **NOTE**
+
+<!-- P3302433 -->
+He praises the hinkara again. The hinkara uttered at the beginning of reciting the shastra mantra is masculine. The Riks (those in the mantra) are feminine; when these two join, a pair arises. From this pair, offspring and wealth of cattle are obtained.
+
+<!-- P3302434 -->
+यद्वेव हिंकारेण प्रतिपद्यता (*yadveva hiṅkāreṇa pratipadyatā*) And that one begins with the hinkara (the syllable prolated three times): यथा वा अभ्रिरेवं ब्रह्मणो हिंकारो (*yathā vā abhrirevaṃ brahmaṇo hiṅkāro*) as the spade is, so is the hinkara of Brahman (the Veda); यद्वै किंचाभ्रियाऽभितितृत्सत्यभ्येवैनत्तृणत्त्येवम् (*yadvai kiñcābhriyā 'bhititṛtsatyabhyevainattṛṇattyevam*) whatever one wishes to pierce with the spade, one pierces it through; so it is here.
+
+<!-- P3302435 -->
+पुनः प्रकारांतरेण प्रशंसति (*punaḥ prakārāntareṇa praśaṃsati*) Again he praises in another way. यदुशब्दोपि चेत्यस्मिन्नर्थे वर्तते (*yaduśabdopi cetyasminnarthe vartate*) The word yad is used in the sense of "also" and "and". स च पूर्वप्रशंसया समुच्चयार्थः (*sa ca pūrvapraśaṃsayā samuccayārthaḥ*) It is for combining with the earlier praise. हिंकारेणैव प्रारभ्यत इति यदस्ति तत्र यथैव लोकेऽभ्रिः खननहेतुः काष्ठविशेष (*hiṅkāreṇaiva prārabhyata iti yadasti tatra yathaiva loke 'bhriḥ khananahetuḥ kāṣṭhaviśeṣa*) As for the statement that it is begun with the hinkara alone: just as in the world the spade is a special piece of wood that is the means of digging, एवं ब्रह्मणो वेदस्य हिंकारो वेदसारस्य निधिस्थानीयस्य खननहेतुः (*evaṃ brahmaṇo vedasya hiṅkāro vedasārasya nidhisthānīyasya khananahetuḥ*) so the hinkara of Brahman, the Veda, is the means of digging out the essence of the Veda, which is like a buried treasure. एवं च सति लोके यदेव किंचित्कठिनं भूतलमभ्रिया खननसाधनभूतयाभितृत्सति सर्वतस्तर्दितुं खनितुमिच्छति स पुमानेतत्कठिनं भूतलमभितृणत्त्येव सर्वथा खनत्येवमयं होता वेदे दुर्लभं लभेत इत्यर्थः (*evaṃ ca sati loke yadeva kiñcitkaṭhinaṃ bhūtalamabhriyā khananasādhanabhūtayābhitṛtsati sarvatastardituṃ khanitumicchati sa pumānetatkaṭhinaṃ bhūtalamabhitṛṇattyeva sarvathā khanatyevamayaṃ hotā vede durlabhaṃ labheta ityarthaḥ*) This being so, in the world, whatever hard ground a man wishes to pierce and dig on all sides with the spade, the instrument of digging, he pierces and digs that hard ground completely; so this hota would obtain what is hard to obtain in the Veda. This is the meaning.
+
+<!-- P3302436 -->
+He praises the hinkara in another manner. The shastra mantras, being Vedic mantras, are begun with the hinkara. In the world also, a hard object buried in the earth is dug out with a spade. Therefore here the hinkara is the spade. The Supreme Brahman, the essential thing in the Vedas, is dug out with this spade called the hinkara; that is, by uttering the mantras after the hinkara one comes to know the nature of the Supreme Brahman.
+
+<!-- P3302437 -->
+यं कःमं कामयते हिंकारेणाभ्येवैनं तृणत्ति य एवं वे द (*yaṃ kaḥmaṃ kāmayate hiṅkāreṇābhyevainaṃ tṛṇatti ya evaṃ ve da*) Whatever desire he desires, he pierces it through with the hinkara, he who knows thus.
+
+<!-- P3302438 -->
+हिंकारवेदसं प्रशंसति (*hiṅkāravedasaṃ praśaṃsati*) He praises the knowledge of the hinkara.
+
+<!-- P3302439 -->
+Whatever a man desires to obtain, he obtains all of it by this hinkara (recitation).
+
+<!-- P3302440 -->
+34 यद्वेव हिंकारेण प्रतिपद्यता (*yadveva hiṅkāreṇa pratipadyatā*) And that one begins with the hinkara (prolated): वाचो वा एषा व्यावृत्तिर्दैव्यै च मानुष्यै च यद्धिंकारः (*vāco vā eṣā vyāvṛttirdaivyai ca mānuṣyai ca yaddhiṅkāraḥ*) this is the distinction of speech, the divine and the human, namely the hinkara. स यद्धिंकृत्य प्रतिपद्यते वाचमेव तद्व्यावर्तयति दैवींच मानुषीं च (*sa yaddhiṅkṛtya pratipadyate vācameva tadvyāvartayati daivīñca mānuṣīṃ ca*) When he begins after uttering the hinkara, he thereby separates speech, the divine and the human.
+
+<!-- P3302441 -->
+पुनरपि प्रकारांतरेण हिंकारं प्रशंसति (*punarapi prakārāntareṇa hiṅkāraṃ praśaṃsati*) Again, in another way, he praises the hinkara. स्तोत्रशस्त्रादिरूपा वैदिकी वाग्दैवी (*stotraśastrādirūpā vaidikī vāgdaivī*) Vedic speech, in the form of stotras, shastras and the like, is divine. अशनाच्छादनादिविषया लौकिकी वाज्मानुषी (*aśanācchādanādiviṣayā laukikī vājmānuṣī*) Worldly speech, concerned with eating, clothing and the like, is human. एवं सति हिंकार इति यदस्ति सैषा द्विविधाया वाचः पुस्परव्यावृत्तिहेतुः (*evaṃ sati hiṅkāra iti yadasti saiṣā dvividhāyā vācaḥ pusparavyāvṛttihetuḥ*) This being so, what is called the hinkara is the cause of the mutual distinction of the two kinds of speech. दैव्या वाचः हिंकारः प्रयुज्यते न तु मानुष्या (*daivyā vācaḥ hiṅkāraḥ prayujyate na tu mānuṣyā*) The hinkara is used with divine speech, not with human. तदेतद्धिंकारस्य व्यावर्तकत्वम् (*tadetaddhiṅkārasya vyāvartakatvam*) This is the distinguishing power of the hinkara. अतो यदि हिंकृत्य शस्त्रं प्रारभेत तदानीमयं होता द्विविधामपि वाचं परस्परव्यावृत्त्रां करोति (*ato yadi hiṅkṛtya śastraṃ prārabheta tadānīmayaṃ hotā dvividhāmapi vācaṃ parasparavyāvṛttrāṃ karoti*) Hence if he begins the shastra after uttering the hinkara, this hota makes both kinds of speech distinct from each other.
+
+<!-- P3302442 -->
+He praises the hinkara again. Speech is of two kinds. The Vedic mantras and the like, made up of stotra and shastra mantras concerning the gods, are called Vedic speech or the speech of the Veda. In the world, the words that people speak about their food, clothing and the like are human (words spoken by men). So there are two kinds. There is a difference between these two kinds of speech. The hinkara is recited only joined with the words of the Veda. It is not joined with the words that men speak. Therefore the hota always recites the hinkara together with the Vedic mantras and does not join it with human speech. Hence this hinkara shows clearly the mutual difference between these two kinds of speech.
+
+<!-- P3302443 -->
+English Translation
+
+<!-- P3302444 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe*) Thus, in the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya,
+
+<!-- P3302445 -->
+ऐतरेयब्राह्मणारण्यककांडभाष्ये प्रथमारण्यके तृतीयाध्याये प्रथमः खंडः (*aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye prathamāraṇyake tṛtīyādhyāye prathamaḥ khaṇḍaḥ*) in the commentary on the Aitareya Brahmana and Aranyaka portion, the first section (khanda) of the third chapter of the first Aranyaka.
+
+<!-- P3302446 -->
+Here the first section of the third chapter of the first Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka portion called the Vedarthaprakasha, composed by Sayanacharya, is concluded (समाप्तवु (*samāptavu*)).
+
+<!-- P3302447 -->
+अथ प्रथमारण्यके तृतीयाध्याये द्वितीयः खंडः (*atha prathamāraṇyake tṛtīyādhyāye dvitīyaḥ khaṇḍaḥ*) Now the second section (khanda) of the third chapter of the first Aranyaka.
+
+<!-- P3302448 -->
+The second section of the third chapter of the first Aranyaka.
+
+<!-- P3302449 -->
+तदाहुः कैतस्याह्नः प्रतिपदिति मनश्च वाक्चेति ब्रूयात् (*tadāhuḥ kaitasyāhnaḥ pratipaditi manaśca vākceti brūyāt*) On this they say: what is the beginning of this day? "Mind and speech," he should say.
+
+<!-- P3302450 -->
+शस्त्रप्रारंभकाले मनोवाचोरत्यंतसाधनत्वमभिप्रेत्य प्रश्नोत्तराभ्यां तदुभयं प्रशंसति (*śastraprārambhakāle manovācoratyantasādhanatvamabhipretya praśnottarābhyāṃ tadubhayaṃ praśaṃsati*) Having in view that at the time of beginning the shastra mind and speech are the supreme means, he praises both by question and answer. अहरुपलक्षितस्यैवास्य शस्त्रस्य का प्रतिपत्किं प्रारंभसाधनमिति तदाहुस्तस्मिन् शस्त्रे जिज्ञासवः पृच्छंति (*aharupalakṣitasyaivāsya śastrasya kā pratipatkiṃ prārambhasādhanamiti tadāhustasmin śastre jijñāsavaḥ pṛcchanti*) "Of this shastra, indicated by the word ahah, what is the pratipad, what is the means of beginning?" Those who wish to know ask this concerning that shastra. तत्र मनश्चेत्यभिज्ञस्यो (*tatra manaścetyabhijñasyo*) त्तरम् (*ttaram*) There "and mind" is the answer of the one who knows. मनश्च वाक्चेत्येतदुभयं प्रारंभसाधनमित्युत्तरं ब्रूयात् (*manaśca vākcetyetadubhayaṃ prārambhasādhanamityuttaraṃ brūyāt*) He should give the answer that both, mind and speech, are the means of beginning. अप्रमत्तेन मनसा प्रथमं शस्त्रं पर्यालोच्य पश्चादप्रमत्तया वाचा शंसेदित्यर्थः (*apramattena manasā prathamaṃ śastraṃ paryālocya paścādapramattayā vācā śaṃsedityarthaḥ*) The meaning is that he should first consider the shastra with an attentive mind and afterwards recite it with attentive speech. निष्केवल्यस्य चहुविधविप्रकीर्णमंत्रसमुदायरूपत्वाद्वाज्मनसयोरत्र विशेषेणा प्रमत्त्वाभिधानम् (*niṣkevalyasya cahuvidhaviprakīrṇamantrasamudāyarūpatvādvājmanasayoratra viśeṣeṇā pramattvābhidhānam*) Because the nishkevalya is a collection of many kinds of scattered mantras, the attentiveness of speech and mind is here stated with special force.
+
+<!-- P3302451 -->
+How the shastra mantras are to be begun when starting to recite them is explained through question and answer. "What is the beginning for these shastra mantras, which are to be begun under the name ahah (day)? What is the means?" so those who wish to know ask. The answer to this is: "Mind and speech," the answer should be given. What is to be said should first be considered in the mind and then said in words (so that all may understand). What is there to be considered here? The nishkevalya shastra consists of many kinds of mantras. In the Veda these mantras are not all in one place; they are in different places. Many matters have to be decided: which of them is to be recited first, which afterwards, and which after that. This is the matter to be determined and considered in the mind. Once decided in the mind, it must be recited in words, clearly, so that all may understand. Therefore mind and speech are both the means. सर्वेऽन्यस्मिन्कामूः श्रिताः सर्वानन्यान्कामून्दुहे (*sarve 'nyasminkāmūḥ śritāḥ sarvānanyānkāmūnduhe*) All desires rest in the one; the other milks all desires. मनश्च वाक्चेत्यनयोः पृथगुपयोगं दर्शयति (*manaśca vākcetyanayoḥ pṛthagupayogaṃ darśayati*) He shows the separate use of these two, mind and speech. तयोरुभयोर्मध्ये यदन्यन्मनःशब्दवाच्यं तस्मिन्सर्वेकामूः श्रिताः प्रास्ताः (*tayorubhayormadhye yadanyanmanaḥśabdavācyaṃ tasminsarvekāmūḥ śritāḥ prāstāḥ*) Between the two, in that which is denoted by the word mind, all desires rest. यूत्वन्या वागस्ति सा सर्वान्कामून्दुहे दुग्धे संपादयति (*yūtvanyā vāgasti sā sarvānkāmūnduhe dugdhe sampādayati*) But the other, which is speech, milks all desires; that is, it brings them about. The use of the mind and speech, the means in reciting these shastra mantras, is explained. Namely, in the mind dwell the wished-for objects, such as what one wants and how to obtain it. The use of speech is to express the wishes that are in the mind openly, by words, so that all can clearly understand. These are the uses of mind and speech. मनसि वै सर्वे कावः श्रिताः मनसा हि सर्वान् कामून् ध्यायति (*manasi vai sarve kāvaḥ śritāḥ manasā hi sarvān kāmūn dhyāyati*) All desires rest in the mind, for with the mind one meditates on all desires. मनसः कामूधारत्वं विशदयति (*manasaḥ kāmūdhāratvaṃ viśadayati*) He makes clear that the mind is the support of desires. कामू अभिलाषा मनोवृत्ति विशेषत्वान्मनस्यैवावतापि (*kāmū abhilāṣā manovṛtti viśeṣatvānmanasyaivāvatāpi*) Desires are wishes; being particular modifications of the mind, they exist in the mind alone. अत एव सर्वे लोकाः काम्यमूनान्पदार्थान्मनसा ध्यायंति (*ata eva sarve lokāḥ kāmyamūnānpadārthānmanasā dhyāyanti*) Hence all people meditate with the mind on the things they desire. All the wishes a man desires first take shape, that is arise, in the mind. In the mind alone a man first meditates on the things he needs, that is, his wishes. Therefore the mind is the support of all wishes. **NOTE**
+
+**Progress note:** Done through PDF page 544
