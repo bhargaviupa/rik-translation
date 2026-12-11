@@ -7552,4 +7552,116 @@ This opinion also is not right; it must not be accepted.
 <!-- P3302344 -->
 He shows his own view as the settled conclusion. प्रेंखार्थफलं द्वे एव फलके संपादनीये, न त्वेकं नापि त्रीणि (*preṅkhārthaphalaṃ dve eva phalake sampādanīye, na tvekaṃ nāpi trīṇi*) For the swing, two boards only are to be provided, not one and not three. द्वावेव पृथिवी द्याक्ष्चेतीमौ लोकावद्धा- तमूविवास्माकमतिशयेन प्रत्यक्षाविव दृश्येते (*dvāveva pṛthivī dyākṣcetīmau lokāvaddhā- tamūvivāsmākamatiśayena pratyakṣāviva dṛśyete*) Only two, earth and heaven: these two worlds appear to us as if exceedingly visible. भूलोकवर्तिनां मनुष्यादीनां द्युलोकवर्तिनां सूर्यचंद्रादीनां च दृश्यमानत्वात् (*bhūlokavartināṃ manuṣyādīnāṃ dyulokavartināṃ sūryacandrādīnāṃ ca dṛśyamānatvāt*) Because men and others who live on earth, and the sun, moon and others who live in heaven, are seen. यस्तु द्वयोरेतयो- र्मध्यमाकाशः प्राणिदर्शनरहितः सोंतरिक्षलोक इत्युच्यते (*yastu dvayoretayo- rmadhyamākāśaḥ prāṇidarśanarahitaḥ sontarikṣaloka ityucyate*) But the space between these two, where no creatures are seen, is called the atmosphere world. तस्मादंतरिक्षस्य निष्प्रयोजनत्वादितरलोकद्वयानुसारेण द्वे एव फलके भवेताम् (*tasmādantarikṣasya niṣprayojanatvāditaralokadvayānusāreṇa dve eva phalake bhavetām*) Therefore, since the atmosphere is of no use, in accordance with the other two worlds there should be two boards only.
 
-**Progress note:** Done through PDF page 525
+<!-- done W0085 (PDF pp. 525-531) -->
+<!-- P3302345 -->
+Now he resolves these differences of opinion and states the settled view. For the swing two boards are to be used, not one and not three. For two boards only are to be used as the symbol of the two worlds, earth and heaven. **NOTE** These two worlds appear directly to us. That people live on the earth is known to everyone; that the sun and moon shine in heaven is seen by everyone. But the atmosphere, the region between these two worlds, has no living creatures here. This atmosphere is of no use to all (to all creatures, for living). Therefore only two boards are to be used, as the symbol of the two worlds, earth and heaven.
+
+<!-- P3302346 -->
+औदुंबरे स्यातामूर्ग्वा अन्नाद्यव (*audumbare syātāmūrgvā annādyava*) "The two should be of udumbara wood; for the udumbara is vigour and food" **NOTE**.
+
+<!-- P3302347 -->
+He prescribes a particular tree for making those boards. ऊर्क्शब्दो रसवाची (*ūrkśabdo rasavācī*) The word urk denotes sap. **NOTE** तत्फलेषु माधुर्यरसत्वस्य विद्यमानत्वात् (*tatphaleṣu mādhuryarasatvasya vidyamānatvāt*) Because there is a sweet sap in its fruits. तेषां च पक्वफलानां भक्ष्यत्वेन फलानामुपदंशत्वेनात्तुं योग्यमन्नमुदुंबरः (*teṣāṃ ca pakvaphalānāṃ bhakṣyatvena phalānāmupadaṃśatvenāttuṃ yogyamannamudumbaraḥ*) And since those ripe fruits are edible, as relish for foods, the udumbara is a food fit to be eaten. अतो रसस्यात्तुं योग्यस्यान्नस्यच प्राप्त्यै ते फलके औदुंबरे भवतः (*ato rasasyāttuṃ yogyasyānnasyaca prāptyai te phalake audumbare bhavataḥ*) Therefore, for the obtaining of sap and of food fit to be eaten, the two boards are of udumbara wood.
+
+<!-- P3302348 -->
+He tells of what tree these boards are to be made. These boards are to be made of the udumbara tree. For urk means sap. The sap of this tree is sweet. Its fruit also is fit to be eaten. Therefore these two boards are to be made and used from this udumbara tree, which is a symbol of food and of the sap that is eaten.
+
+<!-- P3302349 -->
+मध्यत उद्धृते स्यातां मध्यतो वै प्रजा अन्नं धिनोति मध्यत एव तदन्नाद्यस्य यजमानं दधाति (*madhyata uddhṛte syātāṃ madhyato vai prajā annaṃ dhinoti madhyata eva tadannādyasya yajamānaṃ dadhāti*) "The two should be lifted up in the middle; for it is in the middle that food nourishes creatures; thus in the middle he places the sacrificer in food."
+
+<!-- P3302350 -->
+He prescribes the hanging of those two boards. ते फलके यथा भूमिं न स्पृशतो यथा चोपरितनं वीतयनामकं तिर्यक्काष्ठं न स्पृशतस्तथैव भूमि- वीतययोर्मध्यदेश उद्धृते ऊर्ध्वं भरणं प्राप्ते (*te phalake yathā bhūmiṃ na spṛśato yathā coparitanaṃ vītayanāmakaṃ tiryakkāṣṭhaṃ na spṛśatastathaiva bhūmi- vītayayormadhyadeśa uddhṛte ūrdhvaṃ bharaṇaṃ prāpte*) The two boards should be so raised in the middle region between the earth and the upper cross-beam named vitaya that they touch neither the earth nor that cross-beam; **NOTE** भुज्यमानमन्नं मध्य एव प्रजाः प्राणनि (प्रीणयति) (*bhujyamānamannaṃ madhya eva prajāḥ prāṇani (prīṇayati)*) food that is eaten gratifies creatures in the middle only; तत्रेनोद्धरणेनान्नाद्यस्य भोग्यस्य मध्य एव यजमानं स्थापयति (*tatrenoddharaṇenānnādyasya bhogyasya madhya eva yajamānaṃ sthāpayati*) by this raising he establishes the sacrificer in the middle of food that is to be enjoyed.
+
+<!-- P3302351 -->
+This board is tied with ropes so that it swings. By these ropes the boards do not touch the earth, nor do they touch the beam tied above. They swing back and forth in the space between. In the body of a man the food eaten is in the middle of the body, that is, in the belly. In the same way this board, which has no contact with the earth, provides things to be enjoyed for the sacrificer who performs the sacrifice.
+
+<!-- P3302352 -->
+उभय्यो रज्जवो भवंति दक्षिणाश्च सव्याश्च दक्षिणा वा एकेषां पशूनां रज्जवः सव्या एकेषां तद्यदुभय्यो रज्जवो भवंत्युभयोषां पशूनामूप्त्यै (*ubhayyo rajjavo bhavanti dakṣiṇāśca savyāśca dakṣiṇā vā ekeṣāṃ paśūnāṃ rajjavaḥ savyā ekeṣāṃ tadyadubhayyo rajjavo bhavantyubhayoṣāṃ paśūnāmūptyai*) "The ropes should be of both kinds, right-handed and left-handed; for the ropes of some animals are right-handed, of others left-handed; therefore the ropes are of both kinds, for the obtaining of both kinds of animals."
+
+<!-- P3302353 -->
+He prescribes two ropes for tying the swing. दक्षिणहस्तेन निर्मिता रज्जवः प्रदक्षिणावृतो वामहस्तेन निर्मिताः सव्यावृत एवमत्रोभयविधा रज्जवो भवेयुः (*dakṣiṇahastena nirmitā rajjavaḥ pradakṣiṇāvṛto vāmahastena nirmitāḥ savyāvṛta evamatrobhayavidhā rajjavo bhaveyuḥ*) Ropes made with the right hand are twisted to the right; those made with the left hand are twisted to the left; thus the ropes here should be of both kinds. लोकेsपि केचित्पशवो दक्षिणावृद्भिर्बध्यंते केचित्सव्यावृद्भिः (*lokespi kecitpaśavo dakṣiṇāvṛdbhirbadhyante kecitsavyāvṛdbhiḥ*) In the world also some animals are tied with right-twisted ropes, some with left-twisted. तदु– भयविधपशुप्राप्त्यर्थं द्विविधा रज्जवो भवेयुः (*tadu– bhayavidhapaśuprāptyarthaṃ dvividhā rajjavo bhaveyuḥ*) Therefore, for the obtaining of both kinds of animals, the ropes should be of two kinds.
+
+<!-- P3302354 -->
+To tie these boards so that they swing there are two kinds of ropes. The ropes are twisted to the left and to the right. The rope that is well twisted and tied is one on the left side and one on the right side.
+
+<!-- P3302355 -->
+Some animals are tied to the rope on the right and some to the rope on the left. By tying the board with these two kinds of ropes the sacrificer gains both kinds of animals.
+
+<!-- P3302356 -->
+दार्भ्यः स्युर्दर्भोर्वा ओषधीनामुपहतपाप्मा तस्माद्दा- र्भ्यः स्युः (*dārbhyaḥ syurdarbhorvā oṣadhīnāmupahatapāpmā tasmāddā- rbhyaḥ syuḥ*) "They should be of darbha grass; for darbha, of plants, has its evil destroyed; therefore they should be of darbha."
+
+<!-- P3302357 -->
+He prescribes the substance of those ropes. ओषधीनां तृणविशेषाणां मध्ये दर्भस्य शुद्धिहेतुत्वात्पराहित्यम् (*oṣadhīnāṃ tṛṇaviśeṣāṇāṃ madhye darbhasya śuddhihetutvātparāhityam*) Among plants, the kinds of grass, darbha is supreme because it is a cause of purity; पवित्रं वै दर्भाः (*pavitraṃ vai darbhāḥ*) "darbha is indeed pure", according to another scriptural passage. तस्मा- द्रज्जवो दर्भेण निष्पादनीयाः (*tasmā- drajjavo darbheṇa niṣpādanīyāḥ*) Therefore the ropes are to be made of darbha. ऎतत्सर्वं पंचमे संगृहीतम् (*ètatsarvaṃ pañcame saṅgṛhītam*) All this is summarised in the fifth Aranyaka: रज्जूभ्या- मूर्ध्वमुदयति दक्षिणतो दक्षिणयोत्तरतः सव्यया दार्भ्ये त्रिगुणे स्याताम् (*rajjūbhyā- mūrdhvamudayati dakṣiṇato dakṣiṇayottarataḥ savyayā dārbhye triguṇe syātām*) "He raises it up with the two ropes, on the south with the right-twisted, on the north with the left-twisted; they should be of darbha, threefold" (Aitareya Aranyaka 5, chapter 1, section 3). यद्यपि दक्षिणोत्तरभागयो द्वे एव रज्जू (*yadyapi dakṣiṇottarabhāgayo dve eva rajjū*) Although there are only two ropes, on the south and north sides, तथा- प्येकैकस्यां त्रिगुणत्वात् षट्संख्याकानवयवानभिप्रेत्य रज्जव इति बहुवचनम् (*tathā- pyekaikasyāṃ triguṇatvāt ṣaṭsaṅkhyākānavayavānabhipretya rajjava iti bahuvacanam*) yet since each is threefold, the plural "ropes" is used with six strands in view.
+
+<!-- P3302358 -->
+These ropes should be made by twisting darbha grass. Darbha is a purifier and is pure; the scripture says "darbha is indeed pure". This matter is stated in the fifth Aranyaka (Aitareya Aranyaka 5-1-3). Although two ropes are used here, since each rope is twisted of three strands, there are six strands. Therefore the plural, "ropes", is used here.
+
+<!-- P3302359 -->
+English Translation
+
+<!-- P3302360 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणारण्यककांडभाष्ये प्रथमारण्यके द्वितीयाध्याये तृतीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇāraṇyakakāṇḍabhāṣye prathamāraṇyake dvitīyādhyāye tṛtīyaḥ khaṇḍaḥ*) Thus ends the third section in the second chapter of the first Aranyaka, in the commentary on the Aitareya Brahmana and Aranyaka portion, the Vedartha-prakasha of Madhava, composed by the revered Sayanacharya.
+
+<!-- P3302361 -->
+Here ends the third section in the second chapter of the first Aranyaka of the Aitareya Brahmana and Aranyaka commentary, the Madhaviya Vedartha-prakasha composed by Sayanacharya: मूरनॆय खंडवु समाप्तवु (*mūranèya khaṇḍavu samāptavu*) the third section is concluded.
+
+<!-- P3302362 -->
+अथ प्रथमारण्यके द्वितीयाध्याये चतुर्थः खंडः (*atha prathamāraṇyake dvitīyādhyāye caturthaḥ khaṇḍaḥ*) Now the fourth section in the second chapter of the first Aranyaka. The fourth section in the second chapter of the first Aranyaka.
+
+<!-- P3302363 -->
+अरत्निमात्र उसरि भूमेः प्रेंखः स्यादित्याहःरेतावता वै स्वर्गा लोकाः संमिता इति तत्तन्नाऽदृत्यम् (*aratnimātra usari bhūmeḥ preṅkhaḥ syādityāhaḥretāvatā vai svargā lokāḥ saṃmitā iti tattannā 'dṛtyam*) "The swing should be an aratni above the earth, they say; by so much are the heavenly worlds measured; that is not to be accepted."
+
+<!-- P3302364 -->
+To determine the extent of the interval between the earth and the swing, he states an opposing view and rejects it. अरत्निः प्रादेशद्वयमात्रप्रमाणम् (*aratniḥ prādeśadvayamātrapramāṇam*) An aratni is a measure of two pradesas. भूमेरुपरि तावन्मात्रव्यव- धाने प्रेंखः कार्यः (*bhūmerupari tāvanmātravyava- dhāne preṅkhaḥ kāryaḥ*) The swing is to be made at that much interval above the earth. अंतरिक्षादुपरि वर्तमानभोगहेतवो ये स्वर्गलो- कास्ते प्रजापतेररत्निमात्रेण सपृशा भवंति (*antarikṣādupari vartamānabhogahetavo ye svargalo- kāste prajāpateraratnimātreṇa sapṛśā bhavanti*) The heavenly worlds that exist above the atmosphere as the cause of enjoyment are in contact with Prajapati by the measure of an aratni; तत्प्रशस्तत्वादरत्नेरुपरि प्रेंखः स्थापनीय इति केचिदाहुः (*tatpraśastatvādaratnerupari preṅkhaḥ sthāpanīya iti kecidāhuḥ*) since that is praiseworthy, the swing should be set at an aratni above, some say. त (त्र) स्मिन् प्रेंखे तन्मतं नादरणीयम् (*ta (tra) smin preṅkhe tanmataṃ nādaraṇīyam*) That view is not to be accepted for that swing.
+
+<!-- P3302365 -->
+He states the opinion of some about how high above the earth the swing should be. Here an aratni means a space equal to the forearm, or two spans. Some say that the prenkha, the swing, should be an aratni above the earth. For in measuring the heavenly world, the source of enjoyment, which is above the earth, the measure called aratni is used. Therefore, some hold that the prenkha should be tied as high as an aratni above the earth. This view is not right.
+
+<!-- P3302366 -->
+प्रादेशमात्रे स्यादित्याहुरेताव ःअ वै प्राणाः संमिता इति तत्तन्नादृत्यम् (*prādeśamātre syādityāhuretāva ḥa vai prāṇāḥ saṃmitā iti tattannādṛtyam*) "It should be a pradesa, they say; by so much are the breaths measured; that is not to be accepted."
+
+<!-- P3302367 -->
+Again he states another view as an opposing view and refutes it. प्राणवायवो हि देहस्यांतर्हृदयादूर्ध्वं प्रादेशमात्रं संचरंति (*prāṇavāyavo hi dehasyāntarhṛdayādūrdhvaṃ prādeśamātraṃ sañcaranti*) The breaths move within the body upward from the heart as far as a pradesa, मुखाद्बहिरपि संचरतां प्रादेशमात्रेण संमिता भवंति (*mukhādbahirapi sañcaratāṃ prādeśamātreṇa saṃmitā bhavanti*) and moving outside the mouth too they are measured by a pradesa. अन्यत् पूर्ववद्व्याख्येयम् (*anyat pūrvavadvyākhyeyam*) The rest is to be explained as before.
+
+<!-- P3302368 -->
+Others say that the swing should be tied to a height of only one pradesa (a span) above the earth. For the pranas (the airs of the in-breath and out-breath) move in the body upward from the heart at this distance of a pradesa; therefore this should be done, is their view. This opinion also should not be accepted. This also is not right.
+
+<!-- P3302369 -->
+मुष्टिमात्रे स्यादेतावता वै सर्वमन्नाद्यं क्रियत एता- वता सर्वमन्नाद्यमभिसन्नं तस्मान्मुष्टिमात्र एव स्यात् (*muṣṭimātre syādetāvatā vai sarvamannādyaṃ kriyata etā- vatā sarvamannādyamabhisannaṃ tasmānmuṣṭimātra eva syāt*) "It should be a fist-measure; for by so much all food is prepared; by so much all food is gathered; therefore it should be a fist-measure only."
+
+<!-- P3302370 -->
+He shows the settled view. एतावता मुष्टिपरिमितेन द्रव्येण मोदकदृक्पूरिकादि रूपं सर्वमन्नाद्यं निष्पाद्यते (*etāvatā muṣṭiparimitena dravyeṇa modakadṛkpūrikādi rūpaṃ sarvamannādyaṃ niṣpādyate*) By so much, a substance of a fist's measure, all food in the form of sweet cakes, stuffed cakes and the like is prepared. मुष्टिपरिमितेन ग्रासेन सर्वमन्नाद्यं मुखे प्राप्तं भवति (*muṣṭiparimitena grāsena sarvamannādyaṃ mukhe prāptaṃ bhavati*) By a mouthful of a fist's measure all food reaches the mouth. तस्मादन्नप्राप्ते (*tasmādannaprāpte*) Therefore, for the obtaining of food, **NOTE** मुष्टिमात्र एवोर्ध्वप्रदेशे प्रेंखो भवेत् (*muṣṭimātra evordhvapradeśe preṅkho bhavet*) the swing should be at an upper region of a fist's measure only.
+
+<!-- P3302371 -->
+Therefore only an interval of a fist (handful) should be left between the earth and the swing. For with the fist (a fist shaped like a dumpling) a man carries food to his mouth. Even when one has to say "there is so much food", it is the custom to say "there are so many fists (handfuls) of food". Therefore for the obtaining of food there should be an interval of a fist between the earth and the swing.
+
+<!-- P3302372 -->
+पुरस्तात्प्रत्यंचं प्रेंखमधिरोहेदित्याहुरेतस्य रूपेण यु एष तपति पुरस्ताद्ध्येष इमून्लोकान्प्रत्यज्ञधि- रोहतीति तत्तन्नाऽऽदृत्यम् (*purastātpratyañcaṃ preṅkhamadhirohedityāhuretasya rūpeṇa yu eṣa tapati purastāddhyeṣa imūnlokānpratyajñadhi- rohatīti tattannā ' 'dṛtyam*) "He should mount the swing from the front, facing west, they say; by the form of him who burns there; for from the front he mounts these worlds facing west; that is not to be accepted."
+
+<!-- P3302373 -->
+Now he states an opposing view about mounting the swing and refutes it. होता स्वयं पूर्वस्यां दिश्यवस्थाय प्रत्यंचं पश्चिमदिश्यवस्थितं प्रेंखमधिरोहेदित्याहुः (*hotā svayaṃ pūrvasyāṃ diśyavasthāya pratyañcaṃ paścimadiśyavasthitaṃ preṅkhamadhirohedityāhuḥ*) They say that the hotr himself, standing in the east, should mount the swing that is set towards the west. उदयादूर्ध्वमामध्याह्नं पश्चिमाभिमुखस्यादित्यस्या- रोहदर्शनात् (*udayādūrdhvamāmadhyāhnaṃ paścimābhimukhasyādityasyā- rohadarśanāt*) For the sun, facing west, is seen to ascend from sunrise up to midday. **NOTE** अयमेवार्थः प्रसिद्धिवाचकेन हिशब्देनोत्तरवाक्येस्पष्टीकृतः (*ayamevārthaḥ prasiddhivācakena hiśabdenottaravākyespaṣṭīkṛtaḥ*) This same sense is made clear in the following sentence by the word "hi" that denotes what is well known. तस्मात्पुरस्तादवस्थायाधिरोहेदिति (*tasmātpurastādavasthāyādhirohediti*) Therefore "he should mount standing in front": सोऽयं पूर्वःपक्षो नादरणीयः (*so 'yaṃ pūrvaḥpakṣo nādaraṇīyaḥ*) this opposing view is not to be accepted.
+
+<!-- P3302374 -->
+Some say this about mounting and sitting on this swing: the hotr should mount the swing in the east, facing west. **NOTE** The reason they give is that the sun, who lights up the whole world, rises in the east and goes on from there facing west. This is the opposing view they state. This view is not right. It should not be accepted.
+
+<!-- P3302375 -->
+तिर्यंचमधिरोहेदित्याहुस्तिर्यंचं वा अश्वमधिरो- हंति तेनो सर्वान् कामूनवाप्नवामोति तत्तन्नाऽ- दृत्यम् (*tiryañcamadhirohedityāhustiryañcaṃ vā aśvamadhiro- hanti teno sarvān kāmūnavāpnavāmoti tattannā '- dṛtyam*) "He should mount sideways, they say; for one mounts a horse sideways; thereby may we obtain all desires; that is not to be accepted."
+
+<!-- P3302376 -->
+Again he states another opposing view and refutes it. पूर्वपश्चिमयोरायत- नस्य प्रेंखस्योत्तरदक्षिणविस्तारस्तिर्यक्त्वं तस्यान्यतरस्यां दिश्यवस्थाय तिर्यक्त्वे नावस्थितं प्रेंखमधिरोहेदित्यन्य आहुः (*pūrvapaścimayorāyata- nasya preṅkhasyottaradakṣiṇavistārastiryaktvaṃ tasyānyatarasyāṃ diśyavasthāya tiryaktve nāvasthitaṃ preṅkhamadhirohedityanya āhuḥ*) Others say: the swing extends east and west; its breadth to north and south is its sideways direction; standing on one of these sides he should mount the swing that lies sideways. अश्वस्य पाश्वेर्ऽ- वस्थाय तिर्यंचमश्वं जना अधिरोहंति (*aśvasya pāśver '- vasthāya tiryañcamaśvaṃ janā adhirohanti*) People mount a horse sideways, standing at its flank. तेनो तेनैव तिर्यगधिरोहेण सर्वकामप्राप्तिरिति तेषामभिप्रायः (*teno tenaiva tiryagadhiroheṇa sarvakāmaprāptiriti teṣāmabhiprāyaḥ*) By that same sideways mounting there is attainment of all desires: this is their opinion. अयमपि पक्षो नादरणीयः (*ayamapi pakṣo nādaraṇīyaḥ*) This view also is not to be accepted.
+
+<!-- P3302377 -->
+Others say this: in mounting the swing one need not mount from the east, nor from the west; one should mount from the middle between these two. For when people go on a long journey they mount a horse. When they mount a horse in that way they do not mount from the front of the horse, nor from the back, but from the side, the part between these two. So here also. This view also need not be accepted.
+
+<!-- P3302378 -->
+अन्वंचमधिरोहेदित्याहुरनूचीं वै  नावमधिरोहंति नौर्वैषा स्वर्गयाणी यःत्प्रेंख इति तस्मादन्वंचमे- वाधिरोहेत् (*anvañcamadhirohedityāhuranūcīṃ vai  nāvamadhirohanti naurvaiṣā svargayāṇī yaḥtpreṅkha iti tasmādanvañcame- vādhirohet*) "He should mount from behind, they say; for one mounts a boat lengthways; this swing is a boat that goes to heaven; therefore he should mount from behind only."
+
+<!-- P3302379 -->
+He shows the view of the upholders of the settled view. प्रागग्रस्य प्रेंखस्य पश्चिमदिश्यवस्थाय प्रागाभिमुख्येनारोहणमन्वगारोहणं तदेव कुर्यादिति सिद्धांतिन आहुः (*prāgagrasya preṅkhasya paścimadiśyavasthāya prāgābhimukhyenārohaṇamanvagārohaṇaṃ tadeva kuryāditi siddhāntina āhuḥ*) The upholders of the settled view say that, for a swing whose end points east, one should stand in the west and mount facing east; this is anvag-arohana, mounting from behind, and that is what he should do. लोके नौर्यदा पश्चिमतीरेऽवस्थाय प्राचीनतीरं गच्छति तदानीं जना अपि पश्चिमतीरेऽवस्थाय प्राङ्मुखा अधिरोहंति (*loke nauryadā paścimatīre 'vasthāya prācīnatīraṃ gacchati tadānīṃ janā api paścimatīre 'vasthāya prāṅmukhā adhirohanti*) In the world, when a boat goes from the west bank to the east bank, people also, standing on the west bank, mount facing east. तदिदं नावोन्वगारोहणम् (*tadidaṃ nāvonvagārohaṇam*) This is mounting a boat from behind. प्रेंख इति यदस्त्येषा स्वर्गप्रापिका नौरेव (*preṅkha iti yadastyeṣā svargaprāpikā naureva*) This prenkha is indeed a boat that leads to heaven; तस्मादन्वगारोहणं युक्तमिति सिद्धांतः (*tasmādanvagārohaṇaṃ yuktamiti siddhāntaḥ*) therefore mounting from behind is fitting: this is the settled view.
+
+<!-- P3302380 -->
+He states the settled view in this matter. The swing is to be made with its end towards the east, and one should mount from the east (the rear), and dismount in the same way. In the world a boat (or ship) stands on the west bank and goes from there facing east; the people sitting in it do the same. Here the swing is the boat that is the means of ascent to heaven. Therefore it is fitting to do as has now been said.
+
+<!-- P3302381 -->
+छुबुकेनोपस्पृशेच्छ्फबको है वं वृक्षमधिरोहति स उ वयसामन्नादतम इति तस्माच्छ्फबुकेनोपस्पृशेत् (*chubukenopaspṛśecchphabako hai vaṃ vṛkṣamadhirohati sa u vayasāmannādatama iti tasmācchphabukenopaspṛśet*) "He should touch with the chin; for the bird mounts the tree thus, and he is the greatest eater of food among birds; therefore he should touch with the chin." **NOTE**
+
+**Progress note:** Done through PDF page 531
