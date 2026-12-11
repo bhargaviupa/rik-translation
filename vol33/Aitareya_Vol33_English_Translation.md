@@ -8391,4 +8391,137 @@ He explains the fourth quarter. Cows, by giving milk, are dear to all. As people
 <!-- P3302621 -->
 त्रिष्टुभं चानुष्टुभं च विहरति वृषा वै त्रिष्टुब्योषाऽनुष्टुप्तस्मिथुनं तस्मादपि पुरुषो जायां वित्त्वा (*triṣṭubhaṃ cānuṣṭubhaṃ ca viharati vṛṣā vai triṣṭubyoṣā 'nuṣṭuptasmithunaṃ tasmādapi puruṣo jāyāṃ vittvā*) - He interchanges the Trishtubh and the Anushtubh; the Trishtubh is the male, the Anushtubh the female; that is a pair; therefore also a man, having found a wife, considers himself, as it were, more complete **NOTE**.
 
-**Progress note:** Done through PDF page 573
+<!-- done W0093 (PDF pp. 573-582) -->
+<!-- P3302622 -->
+नदं वः (*nadaṃ vaḥ*) (Rigveda Samhita 8-69-2) - इत्यादिकामृचं व्याचष्टं (*ityādikāmṛcaṃ vyācaṣṭaṃ*) - he explains the rik beginning thus; तदुभयोर्विहरणं (*tadubhayorviharaṇaṃ*) - the interchanging of the two (he praises it, first citing a worldly example). नामु स्त्रीपुरुषवत्परस्परव्यतिषंगः (*nāmu strīpuruṣavatparasparavyatiṣaṅgaḥ*) - the interchanging means mutual union, like that of woman and man. तत्र त्रिष्टुभः प्रवृद्धत्वाद्वृषत्वं सेचनसमर्थ पुरुषत्वमनुष्टुभो न्यूनत्वाद्योषित्त्वम् (*tatra triṣṭubhaḥ pravṛddhatvādvṛṣatvaṃ secanasamartha puruṣatvamanuṣṭubho nyūnatvādyoṣittvam*) - Therein the Trishtubh, being fully grown, has maleness, manhood able to impregnate; the Anushtubh, being smaller, has womanhood. तदुभयं मिलित्वा मिथुनं संपद्यते (*tadubhayaṃ militvā mithunaṃ sampadyate*) - Those two, uniting, become a pair. यस्मान्मेलनेन मिलितत्वं प्रशस्तं तस्माल्लोकेऽपि पुरुषो ब्रह्मचारी विवाहेन जायां लब्ध्वातिशयेन संपूर्णो जातोऽस्मीत्येवं परितुष्यति (*yasmānmelanena militatvaṃ praśastaṃ tasmālloke 'pi puruṣo brahmacārī vivāhena jāyāṃ labdhvātiśayena sampūrṇo jāto 'smītyevaṃ parituṣyati*) - Since being united by union is praised, therefore in the world also a man, a celibate student, having obtained a wife by marriage, is satisfied, thinking "I have become exceedingly complete".
+
+<!-- P3302623 -->
+He tells the manner of interchanging (mixing) of these two riks. Interchanging (mixing) is the state of union of woman and man. Here the Trishtubh metre is like a man able to impregnate, and the Anushtubh metre like a woman. When these two unite, a pair comes about. In the world, when an unmarried man marries a woman and obtains the state called a pair, that man obtains full manhood and becomes praiseworthy. In the same way, here, if the Trishtubh and Anushtubh metres unite as a pair, that is, unite in the form of interchanging (mixing), the mantra becomes fully praiseworthy.
+
+<!-- P3302624 -->
+तास्त्रिः प्रथमया पंचविंशतिर्भवंति पंचविंश आत्मा पंचविंशः प्रजापतिर्दश हस्त्या अंगुलयो दश पाद्या द्वा ऊरू द्वा बाहू अत्मैव पंचविंश (*tāstriḥ prathamayā pañcaviṃśatirbhavanti pañcaviṃśa ātmā pañcaviṃśaḥ prajāpatirdaśa hastyā aṅgulayo daśa pādyā dvā ūrū dvā bāhū atmaiva pañcaviṃśa*) - Those, with the first thrice, become twenty-five; the self is twenty-five, Prajapati is twenty-five: ten fingers of the hands, ten of the feet, two thighs, two arms, and the self itself the twenty-fifth; this self, the twenty-fifth, he makes ready **NOTE**. संस्कुरुतेःऽथो पंचविंशं वा एतदहः पंचविंश एतस्याह्नः स्तोमस्तत्समेन समं प्रतिपद्यते तस्माद्द्वे एव पंचविंशतिर्भवंति (*saṃskuruteḥ 'tho pañcaviṃśaṃ vā etadahaḥ pañcaviṃśa etasyāhnaḥ stomastatsamena samaṃ pratipadyate tasmāddve eva pañcaviṃśatirbhavanti*) - And this day is twenty-five; the stotra of this day is twenty-five; like is attained by like; therefore there are just two twenty-fives.
+
+<!-- P3302625 -->
+प्रथमायामृच्यावृत्तिविधिपूर्विकां संख्यां प्रशंसति (*prathamāyāmṛcyāvṛttividhipūrvikāṃ saṅkhyāṃ praśaṃsati*) - He praises the number, after prescribing the repetition of the first rik. तदिदास (*tadidāsa*) (Rigveda Samhita 10-120-1) इत्यादिकं सूक्तं नवर्चं (*ityādikaṃ sūktaṃ navarcaṃ*) - the hymn beginning thus has nine riks; तां सुते (*tāṃ sute*) (Rigveda Samhita 10-54-1) इति सूक्तं षड्ऋचं (*iti sūktaṃ ṣaḍṛcaṃ*) - this hymn has six riks; भूय इद्वावृधे (*bhūya idvāvṛdhe*) (Rigveda Samhita 6-31-1) इति पंचर्चं (*iti pañcarcaṃ*) - this has five riks; सृणापुत्वा (*sṛṇāputvā*) (Rigveda Samhita 6-51-4) इत्ययमेकस्तृच इत्येताः सर्वास्त्रयोविंशतिर्भपंति (*ityayamekastṛca ityetāḥ sarvāstrayoviṃśatirbhapanti*) - this is one triplet; all these together become twenty-three **NOTE**. तत्र प्रथमायास्त्रिरावृत्त्या सख्यां पंचविंशतिः संपद्यते (*tatra prathamāyāstrirāvṛttyā sakhyāṃ pañcaviṃśatiḥ sampadyate*) - Of these, by the thrice repetition of the first, the number twenty-five comes about. आत्मा यजमानः (*ātmā yajamānaḥ*) - The self is the sacrificer. अथाधिदैवं प्रजापतिश्चतुर्मुखोपि पंचविंशापयवोपेतः (*athādhidaivaṃ prajāpatiścaturmukhopi pañcaviṃśāpayavopetaḥ*) - Now as to the divine, Prajapati, though four-faced, is endowed with twenty-five limbs. दश हस्त्या इत्यादि पूर्ववद्व्याख्येयम् (*daśa hastyā ityādi pūrvavadvyākhyeyam*) - "Ten of the hands" and so on is to be explained as before. (Aitareya Aranyaka 1-1-2).
+
+<!-- P3302626 -->
+He tells the number of riks obtained by repetition in the first rik. In the hymn tadidasa (Rigveda Samhita 10-120-1) there are nine riks. Likewise in the hymn "tam su te" (Rigveda Samhita 10-54-1) six riks, in the hymn "bhuya id vavridhe" (Rigveda Samhita, mandala number lost, 31-1) five riks, and the one rik "srina putva" (Rigveda Samhita, mandala number lost, 51-4) together make twenty-one riks **NOTE**. Of these, by reciting the first rik thrice, there become twenty-five riks in all. As said before, according to the sentence "ten fingers of the hands" and so on, Prajapati is endowed with twenty-five limbs. In the same way the sacrificer too is endowed with twenty-five limbs: this is the meaning.
+
+<!-- P3302627 -->
+English Translation
+
+<!-- P3302628 -->
+Thus ends, in the commentary on the Aitareya Brahmana-Aranyaka section, called the Vedarthaprakasha of the school of Madhava, composed by the glorious Sayana Acharya, the fifth section of the third chapter of the first Aranyaka.
+
+<!-- P3302629 -->
+Here, in the third chapter of the first Aranyaka of the commentary on the Aitareya Brahmana-Aranyaka called the Vedarthaprakasha, composed by Sayanacharya, the fifth section is concluded: ऐदनॆय खंडवु समाप्तवु (*aidanèya khaṇḍavu samāptavu*).
+
+<!-- P3302630 -->
+Separator line.
+
+<!-- P3302631 -->
+Now the sixth section in the third chapter of the first Aranyaka.
+
+<!-- P3302632 -->
+The sixth section in the third chapter of the first Aranyaka.
+
+<!-- P3302633 -->
+Separator line.
+
+<!-- P3302634 -->
+तदिति प्रतिषद्यते तत्तदिति वा अन्नमन्नमेव तदभिप्रतिपद्यत (*taditi pratiṣadyate tattaditi vā annamannameva tadabhipratipadyata*) - "With 'tat' he begins"; "tat" is indeed food; he attains food itself. एतां वाव प्रजापतिः प्रथमां वाचं व्याहरदेकाक्षरद्व्यक्षरां ततेति तातेति (*etāṃ vāva prajāpatiḥ prathamāṃ vācaṃ vyāharadekākṣaradvyakṣarāṃ tateti tāteti*) - This indeed was the first speech Prajapati uttered, of one syllable and two syllables: "tata", "tata". तथैवैतत्कुमारः प्रथमवादी वाचं व्याहरत्येकाक्षरद्व्यक्षरां ततेति तातेति (*tathaivaitatkumāraḥ prathamavādī vācaṃ vyāharatyekākṣaradvyakṣarāṃ tateti tāteti*) - So also a child, speaking first, utters speech of one syllable and two syllables: "tata", "tata". तयैव तत्ततवत्या वाचा प्रतिपद्यते (*tayaiva tattatavatyā vācā pratipadyate*) - By that very speech, having "ta", he begins. तदुक्तमृषिणा बृहस्पते प्रथमं वाचो अग्रमित्येतद्ध्येव प्रथमं वाचो अग्रं यत्प्रैरत नामधेयं दधाना इति वाचा हि नामधेयूनि धीयंते (*taduktamṛṣiṇā bṛhaspate prathamaṃ vāco agramityetaddhyeva prathamaṃ vāco agraṃ yatprairata nāmadheyaṃ dadhānā iti vācā hi nāmadheyūni dhīyante*) - That was said by the seer: "O Brihaspati, the first beginning of speech"; this indeed is the first beginning of speech; "which they sent forth, giving names": for by speech names are given. यदेषां श्रेष्ठं यदरिप्रमासीदित्येतद्ध्येव श्रेष्ठमेतदरिप्रं (*yadeṣāṃ śreṣṭhaṃ yadaripramāsīdityetaddhyeva śreṣṭhametadaripraṃ*) - "What was the best of these, what was faultless": this indeed is the best, this the faultless. प्रेणा तदेषां निहितं गुहाविरितीदमु ह गुहाध्यात्ममिमा देवता अद उ आविरधिदैवतमित्येतत्तदुक्तं भवति (*preṇā tadeṣāṃ nihitaṃ guhāviritīdamu ha guhādhyātmamimā devatā ada u āviradhidaivatamityetattaduktaṃ bhavati*) - "That of them was set down hidden, manifest": this, in the hidden, is the individual self, these are the deities; that, manifest, is as to the divine: thus it is said.
+
+<!-- P3302635 -->
+तदिति प्रतिपद्यते (*taditi pratipadyate*) (Aitareya Aranyaka 1, chapter, section 3) - इत्ययं खंडः पूर्वं तच्छब्दस्य व्याख्यानार्थं पठितोऽपि पुनः कृत्स्नशस्त्रप्रशंसार्थं पठ्यते (*ityayaṃ khaṇḍaḥ pūrvaṃ tacchabdasya vyākhyānārthaṃ paṭhito 'pi punaḥ kṛtsnaśastrapraśaṃsārthaṃ paṭhyate*) - this section, though read before for the explanation of the word "tat", is read again for the praise of the whole shastra. अक्षरार्थः पूर्वमेव (*akṣarārthaḥ pūrvameva*) (Aitareya Aranyaka 1, chapter, section 3) व्याख्यातः (*vyākhyātaḥ*) - The meaning of the words was explained before.
+
+<!-- P3302636 -->
+The sixth section of the third chapter, "tad iti pratipadyate" (Aitareya Aranyaka 3-3), teaches the very matters stated earlier in this chapter, and its original text is also the same as before; therefore only the original is given here. The explanation of the meaning should be seen and understood from before.
+
+<!-- P3302637 -->
+English Translation
+
+<!-- P3302638 -->
+Thus ends, in the commentary on the Aitareya Brahmana-Aranyaka section, called the Vedarthaprakasha of the school of Madhava, composed by the glorious Sayana Acharya, the sixth section of the third chapter of the first Aranyaka.
+
+<!-- P3302639 -->
+Here, in the third chapter of the first Aranyaka of the commentary on the Aitareya Brahmana-Aranyaka called the Vedarthaprakasha, composed by Sayanacharya, the sixth section is concluded: आरनॆय खंडवु समाप्तवु (*āranèya khaṇḍavu samāptavu*).
+
+<!-- P3302640 -->
+Now the seventh section in the third chapter of the first Aranyaka. The seventh section in the third chapter of the first Aranyaka.
+
+<!-- P3302641 -->
+तदिदास भुवनेषु ज्येष्ठमिति प्रतिपद्यते यद्वै ज्येष्ठं तन्महन्महद्वद्रूपसमृद्धमेतस्याह्नो रूपं (*tadidāsa bhuvaneṣu jyeṣṭhamiti pratipadyate yadvai jyeṣṭhaṃ tanmahanmahadvadrūpasamṛddhametasyāhno rūpaṃ*) - "With 'tadidasa bhuvaneshu jyeshtham' he begins"; what is eldest is great; the form of this day is rich in the form of "great".
+
+<!-- P3302642 -->
+सूक्तमपि प्रशस्य सामान्येन प्रशंसामभिधाय पुनर्विशेषाकारेण प्रशंसाभिधीयते (*sūktamapi praśasya sāmānyena praśaṃsāmabhidhāya punarviśeṣākāreṇa praśaṃsābhidhīyate*) - Having praised the hymn also, having stated praise in general, praise is again stated in particular form. तत्र प्रथमं सूक्तं प्रशंसति प्रथमं शस्त्रं प्रारभते (*tatra prathamaṃ sūktaṃ praśaṃsati prathamaṃ śastraṃ prārabhate*) - There, he praises the first hymn; he begins the first shastra. अतिशयेन बहुवृद्धं ज्येष्ठं तादृशम् (*atiśayena bahuvṛddhaṃ jyeṣṭhaṃ tādṛśam*) - "Eldest" is one exceedingly much grown, of such a kind.
+
+<!-- P3302643 -->
+Having praised the hymn (the hymn called tadidasa) in general, he now tells some special matters there. The hymn tadidasa is the first hymn of the shastra. "Bhuvaneshu jyeshtham" means: one who existed before creation.
+
+<!-- P3302644 -->
+तां सु ते कीर्तिं मघवन्महित्वेति महद्वद्रूपसमृद्धमेतस्याह्नो रूपम् (*tāṃ su te kīrtiṃ maghavanmahitveti mahadvadrūpasamṛddhametasyāhno rūpam*) - "That fame of yours, O Maghavan, by greatness": the form of this day is rich in the form of "great".
+
+<!-- P3302645 -->
+तां सु त इत्यादि प्रशंसति (*tāṃ su ta ityādi praśaṃsati*) - He praises (the rik) beginning "tam su te".
+
+<!-- P3302646 -->
+Now he explains the mantra "tam su te kirtim maghavan mahitva" (Rigveda Samhita 10-54-1). Since here the word "mahitva", from the word "mahat", is used, this mantra has the marks necessary for recitation on this day.
+
+<!-- P3302647 -->
+भूय इद्वावृधे वीर्यायेति वीर्यवद्रूपसमृद्धमेतस्याह्नो रूपं (*bhūya idvāvṛdhe vīryāyeti vīryavadrūpasamṛddhametasyāhno rūpaṃ*) - "Bhuya id vavridhe viryaya": the form of this day is rich in the form of "valour".
+
+<!-- P3302648 -->
+भूय इदित्यादि प्रशंसति (*bhūya idityādi praśaṃsati*) - He praises (the rik) beginning "bhuya it". भूय इदित्थमिंद्रो वीर्याय शौर्यार्थं वावृधे वृद्धिं प्राप्तवान् (*bhūya iditthamindro vīryāya śauryārthaṃ vāvṛdhe vṛddhiṃ prāptavān*) - Indra grew thus ever more, for valour, for the sake of heroism; he attained increase. वीर्यशब्दस्य श्रुतत्वादह्नो रूपस्य वीर्यवत्त्वम् (*vīryaśabdasya śrutatvādahno rūpasya vīryavattvam*) - Because the word "viryam" is heard, the form of the day has valour.
+
+<!-- P3302649 -->
+Since the word "virya" is used in the rik "bhuya id vavridhe viryaya" (Rigveda Samhita 9-31-1), the marks to be recited on this day are present in this mantra also.
+
+<!-- P3302650 -->
+नृणाम त्वा नृतमं गीर्भिरुक्थैरित्युक्थं वा एतदहरुक्थवद्रूपसमृद्धमेतस्याह्नो रूपं (*nṛṇāma tvā nṛtamaṃ gīrbhirukthairityukthaṃ vā etadaharukthavadrūpasamṛddhametasyāhno rūpaṃ*) - "Nrinam tva nritamam girbhir ukthaih": this day is indeed an uktha; the form of this day is rich in the form of "uktha".
+
+<!-- P3302651 -->
+अथ तृचं प्रशंसति (*atha tṛcaṃ praśaṃsati*) - Now he praises the triplet. उत्तिष्ठत्युत्कर्षं प्राप्नोत्येभिरित्युक्थानि शस्त्राणि (*uttiṣṭhatyutkarṣaṃ prāpnotyebhirityukthāni śastrāṇi*) - "One rises, attains eminence by these": thus the "ukthas" are shastras. हे इंद्र नृणाम सर्वेषामपि पुरुषाणां मध्ये नृतममुत्तमं पुरुषं (*he indra nṛṇāma sarveṣāmapi puruṣāṇāṃ madhye nṛtamamuttamaṃ puruṣaṃ*) - O Indra, in the midst of all men, you the best man, the most excellent person, - the officiants worship you: this is to be supplied. तदेतन्महाव्रताख्यमहरुक्थमुत्कर्षं हेतुत्वात् (*tadetanmahāvratākhyamaharukthamutkarṣaṃ hetutvāt*) - So this day called Mahavrata is an uktha, being the cause of eminence. उक्थवदित्यादि पूर्ववत् (*ukthavadityādi pūrvavat*) - "Having uktha" and so on is as before. (Aitareya Aranyaka 1-2-2).
+
+<!-- P3302652 -->
+Now he praises the next triplet. The word "ukthani" is derived from the sentence "utthishtati utkarsham apnoti ebhir ityukthani", which means one who attains eminence. Therefore the meaning of this sentence is as follows: "he indra", O Indra, "nrinam", among all men, "nritamam", you who are the best man, the officiants worship. Because of this meaning, this day called the Mahavrata is called uktha. Since in this mantra uktha means eminence, the necessary mark is present in this mantra.
+
+<!-- P3302653 -->
+न्यूनाक्षरे प्रथमो पदे विहरति न्यूने वै रेतः सिच्यते न्यूने प्राणा न्यूनेऽन्नाद्यं प्रतिष्ठितमेतेषां कामानामवरुद्ध्यै एतान्कामानवरुंधे य एवं वेद (*nyūnākṣare prathamo pade viharati nyūne vai retaḥ sicyate nyūne prāṇā nyūne 'nnādyaṃ pratiṣṭhitameteṣāṃ kāmānāmavaruddhyai etānkāmānavarundhe ya evaṃ veda*) - He interchanges the two quarters of fewer syllables, the first; in what is fewer, seed is indeed poured; in what is fewer, the vital airs; in what is fewer, food is established; for the obtaining of these desires; he who knows thus obtains these desires.
+
+<!-- P3302654 -->
+सूक्तं प्रशस्य व्यतिषिक्तपादयोरक्षरन्यूनतां प्रशंसति (*sūktaṃ praśasya vyatiṣiktapādayorakṣaranyūnatāṃ praśaṃsati*) - Having praised the hymn, he praises the deficiency of syllables in the two interchanged quarters. तदिदास (*tadidāsa*) (Rigveda Samhita 10-120-1) इत्ययं प्रथमपादो दशाक्षरत्वादेकेनाक्षरेण त्रिषुभो न्यूनो (*ityayaṃ prathamapādo daśākṣaratvādekenākṣareṇa triṣubho nyūno*) - this first quarter, having ten syllables, is deficient by one syllable from the Trishtubh; नदं वः (*nadaṃ vaḥ*) (Rigveda Samhita 8-69-2) इत्ययं पादः सप्ताक्षरत्वादेकेनाक्षरेण न्यूनानुष्टुप्पादद्वयं व्यतिषिक्तं भवति (*ityayaṃ pādaḥ saptākṣaratvādekenākṣareṇa nyūnānuṣṭuppādadvayaṃ vyatiṣiktaṃ bhavati*) - this quarter, having seven syllables, is deficient by one syllable from the Anushtubh; two quarters are interchanged. न्यूने वा इत्यादिकं पूर्वमेव (*nyūne vā ityādikaṃ pūrvameva*) (Aitareya Aranyaka 1-1-1) व्याख्यातम् (*vyākhyātam*) - "In what is fewer" and so on was explained before.
+
+<!-- P3302655 -->
+Having praised the hymn as above, he now tells the deficiency in the number of syllables in the different quarters. In the first quarter "tadidasa" (Rigveda Samhita 1-120-1) there are ten syllables **NOTE**; this is regarded as like the Trishtubh metre, which should have eleven syllables; that is, since this quarter has seven syllables, in this quarter of the Anushtubh metre also one syllable seems short. Although there is deficiency in these two quarters, it need not be heeded. For in worldly practice the vital air in the heart of a man is very small, and the food that goes into the belly is small. For these reasons, if one syllable only is wanting in a quarter of the mantra, there is no harm from it: this is the intention.
+
+<!-- P3302656 -->
+द्वे दशाक्षरेः भवत उभयोरन्नाद्ययोरुपाप्त्यै यच्च पद्वद्यच्चापादकमित्यष्टादशाष्टादशाक्षराणि भवंति (*dve daśākṣareḥ bhavata ubhayorannādyayorupāptyai yacca padvadyaccāpādakamityaṣṭādaśāṣṭādaśākṣarāṇi bhavanti*) - There are two of ten syllables, for the obtaining of both kinds of food, that which has feet and that which has none; thus they become eighteen and eighteen syllables. यानि दश नव प्राणा आत्मैव दशमः साऽऽत्मनः संस्कृतिरष्टावष्टा उद्यंतेऽश्नुते यद्यत्कामुयतेः य एवं वेद (*yāni daśa nava prāṇā ātmaiva daśamaḥ sā ' 'tmanaḥ saṃskṛtiraṣṭāvaṣṭā udyante 'śnute yadyatkāmuyateḥ ya evaṃ veda*) - Of which ten, nine are the vital airs and the self is the tenth; that is the making ready of the self; eight and eight are taken up; whatever he desires he obtains, he who knows thus.
+
+<!-- P3302657 -->
+तदिदास (*tadidāsa*) (Rigveda Samhita 10-120-1) इत्यस्यामृचि द्वितीय पादाक्षरसंख्यां प्रशंसति (*ityasyāmṛci dvitīya pādākṣarasaṅkhyāṃ praśaṃsati*) - In this rik he praises the number of syllables of the second quarter. शिरसि सप्तच्छिद्राणि (*śirasi saptacchidrāṇi*) - In the head are seven openings; अधोभागे द्वे (*adhobhāge dve*) - in the lower part two; तन्निष्पत्त्वेन प्राणानां नवस्त्वम् (*tanniṣpattvena prāṇānāṃ navastvam*) - by their being formed, the vital airs are nine. With this very intention a text is read **NOTE**: "The seven vital airs are of the head" ... nine. परमाक्षरं तज्जीवात्मस्वरूपम् (*paramākṣaraṃ tajjīvātmasvarūpam*) - The supreme syllable is of the form of the individual self. अतो या दशाक्षरोक्तिः सेयमात्मनः संस्कृतिः (*ato yā daśākṣaroktiḥ seyamātmanaḥ saṃskṛtiḥ*) अतिशयहेतुः (*atiśayahetuḥ*) - Hence the statement of ten syllables is the making ready of the self, the cause of excellence. तान्येवमुक्तप्रकारेण यो वेद स पुमान्यद्यत्कामुयते तत्तत्राप्नोति (*tānyevamuktaprakāreṇa yo veda sa pumānyadyatkāmuyate tattatrāpnoti*) - The man who knows them in the manner stated obtains there whatever he desires. (The rest of the paragraph is damaged: four kinds of interchanged meanings, in which eight and eight syllables are taken up and the remainder left over.)
+
+<!-- P3302658 -->
+He explains the number of syllables in the second quarter of the rik tadidasa. In the next two quarters of this rik there are ten syllables each. These quarters are fit for the taking of vegetable food and of animal food, thus: in the head there are seven openings; in the lower part, two; together with these, if the self is included, ten result. These ten syllables (vital airs) are of the form of the individual self; if all these are added (10+7+1=18), eighteen syllables result. The man who knows all this obtains all that he desires and is happy.
+
+<!-- P3302659 -->
+English Translation
+
+<!-- P3302660 -->
+Thus ends, in the commentary on the Aitareya Brahmana-Aranyaka section, called the Vedarthaprakasha of the school of Madhava, composed by the glorious Sayana Acharya, the seventh section of the third chapter of the first Aranyaka.
+
+<!-- P3302661 -->
+Here, in the third chapter of the first Aranyaka of the commentary on the Aitareya Brahmana-Aranyaka called the Vedarthaprakasha, composed by Sayanacharya, the seventh section is concluded: एळनॆय खंडवु समाप्तवु (*eḷanèya khaṇḍavu samāptavu*).
+
+<!-- P3302662 -->
+Now the eighth section in the third chapter of the first Aranyaka.
+
+<!-- P3302663 -->
+The eighth section in the third chapter of the first Aranyaka.
+
+<!-- P3302664 -->
+ता नदेन विहरति प्राणो वै नदस्तस्मात्प्राणो नदन्त्सर्वः संनदतीव (*tā nadena viharati prāṇo vai nadastasmātprāṇo nadantsarvaḥ saṃnadatīva*) - He interchanges them with the "nada"; the "nada" is indeed the vital air; therefore the vital air, sounding, all seems to resound.
+
+<!-- P3302665 -->
+तदिदास (*tadidāsa*) (Rigveda Samhita, mandala 10, sukta 120, rik 1) इत्यादि सूक्तगतानामृचां (*ityādi sūktagatānāmṛcāṃ*) - of the riks belonging to the hymn beginning thus; नदं वः (*nadaṃ vaḥ*) (Rigveda Samhita 8-69-3) इत्यादिकयासह यो व्यतिषंगः पूर्वं (*ityādikayāsaha yo vyatiṣaṅgaḥ pūrvaṃ*) (Aitareya Aranyaka 1-3-5) विहितः (*vihitaḥ*) - the interchange with the one beginning thus, which was prescribed before; तमेनं विधिमनूद्य नदशब्दं व्याचष्टे (*tamenaṃ vidhimanūdya nadaśabdaṃ vyācaṣṭe*) - repeating that rule, he explains the word "nada". नदशब्दवान्मंत्रो नद इत्युच्यते (*nadaśabdavānmantro nada ityucyate*) - The mantra having the word "nada" is called "nada". ताः सूक्तगता ऋचो नदशब्दोपेतमंत्रेण सह विहरति व्यतिषजति (*tāḥ sūktagatā ṛco nadaśabdopetamantreṇa saha viharati vyatiṣajati*) - He interchanges those riks of the hymn with the mantra containing the word "nada". तस्मिन्मंत्रे यो नदशब्द स प्राणमाचष्टे (*tasminmantre yo nadaśabda sa prāṇamācaṣṭe*) - In that mantra the word "nada" denotes the vital air. प्राणस्य कायोपेतत्वात् (*prāṇasya kāyopetatvāt*) - Because the vital air is joined with the body. यस्मादेवं तस्मादखितेषु देहेष्वपस्थितः सर्वः प्राणो (*yasmādevaṃ tasmādakhiteṣu deheṣvapasthitaḥ sarvaḥ prāṇo*) - Since it is so, therefore in all bodies the vital air, everywhere present, makes a sound and as it were resounds; the rest of the sentence is garbled **NOTE**.
+
+**Progress note:** Done through PDF page 582
