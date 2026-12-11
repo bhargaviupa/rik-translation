@@ -854,3 +854,7 @@ P3304468	the Kannada has an interpolated "(ಮೋಚಯಿತುಂ)" after ಮ�
 P3304469	ಮೂರು, ಉದ್ದ, ಚಿಡಿ: the units are garbled in the Kannada
 P3304472	ಧರಿಸಬೇಕತ ends with a garbled letter; the Sanskrit above says "north side"
 P3304488	the Kannada has lost letters here, marked with dots, in several places in this paragraph
+P3304504	the text has "ತಾನನ್ವಾರೋ- ರೋಹಾಮೀತಿ" with a doubled syllable and "ವಿಶ್ವೇ ತ್ವಾ ನೇವಾ"; the reading of the last is not certain
+P3304506	ಏತಲಿ, ಅವತನ್ನನುಸರಿಸಿ: the words are misprinted; the sense is certain
+P3304513	the end of the sentence is garbled in the Kannada, "ಆರೋಹೇ:ತ್"; the sense is taken from the commentary that follows
+P3304523	the Kannada has lost letters, marked with dots, in the words about the remaining stotriyas
