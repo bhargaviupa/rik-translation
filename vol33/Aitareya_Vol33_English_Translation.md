@@ -10907,4 +10907,113 @@ He explains the meditation by the division of eater and eaten among those that h
 <!-- P3303448 -->
 अधीव ह समानानां जायते यु एवं वेद (*adhīva ha samānānāṃ jāyate yu evaṃ veda*) He is born as if above his equals, he who knows thus.
 
-**Progress note:** Done through PDF page 740
+<!-- done W0121 (PDF pp. 740-746) -->
+<!-- P3303449 -->
+He states the fruit of the meditation on the superiority of the eater (the rest of the line is cut off in the Kannada). **NOTE**
+
+<!-- P3303450 -->
+He explains the fruit of the meditation that the eater is superior. The one who knows this matter well and worships becomes a support for all his kinsmen.
+
+<!-- P3303451 -->
+Separator.
+
+<!-- P3303452 -->
+English Translation
+
+<!-- P3303453 -->
+Separator.
+
+<!-- P3303454 -->
+Thus ends, in the commentary composed by the illustrious Sayanacharya, of the school of Madhava, the Light on the Meaning of the Veda, in the Aitareya Brahmana and Aranyaka portion, in the second Aranyaka, in the third chapter, the first section.
+
+<!-- P3303455 -->
+इल्लिगॆ सायणाचार्यविरचितवाद वेदार्थप्रकाशवॆंब ऐतरेयब्राह्मणारण्यकभाष्यद द्वितीयारण्यकद मूरनॆय अध्यायदल्लि मॊदलनॆय खंडवु समाप्तवु (*illigè sāyaṇācāryaviracitavāda vedārthaprakāśavèmba aitareyabrāhmaṇāraṇyakabhāṣyada dvitīyāraṇyakada mūranèya adhyāyadalli mòdalanèya khaṇḍavu samāptavu*) Here ends the first section in the third chapter of the second Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka called the Light on the Meaning of the Veda, composed by Sayanacharya; it is complete.
+
+<!-- P3303456 -->
+Separator.
+
+<!-- P3303457 -->
+Now the second section in the third chapter of the second Aranyaka.
+
+<!-- P3303458 -->
+The second section in the third chapter of the second Aranyaka.
+
+<!-- P3303459 -->
+Separator.
+
+<!-- P3303460 -->
+तस्य यु आत्मानमाविस्तरां वेदाश्नुते हाऽऽविर्भूयः (*tasya yu ātmānamāvistarāṃ vedāśnute hā ' 'virbhūyaḥ*) He who knows his self as most manifest, he attains still greater manifestation.
+
+<!-- P3303461 -->
+अन्नादिध्यानमुक्त्वाव पुरुषस्योक्थस्वरूपस्यात्मचैतन्याविर्भावातिशययुक्त्वध्यानं विधत्ते (*annādidhyānamuktvāva puruṣasyokthasvarūpasyātmacaitanyāvirbhāvātiśayayuktvadhyānaṃ vidhatte*) Having stated the meditation on food and the rest, he prescribes the meditation on the person, of the nature of the uktha, as having the greatest manifestation of the consciousness of the self. तस्योक्थरूपस्य पुरुषस्य शरीरे वर्तमानं चिद्रूपमात्मानमाविस्तरामतिशयेन प्रकटं यः पुमानुपास्ते स पुमान्भ्यय आविरतिशयेन प्रकटत्वमश्नुते ह व्याप्नोत्येव (*tasyoktharūpasya puruṣasya śarīre vartamānaṃ cidrūpamātmānamāvistarāmatiśayena prakaṭaṃ yaḥ pumānupāste sa pumānbhyaya āviratiśayena prakaṭatvamaśnute ha vyāpnotyeva*) The man who worships the self, of the form of consciousness, present in the body of that person who has the form of the uktha, as most manifest, that man attains greater manifestation, prominence in the highest degree. विद्यैश्वर्यादिकीर्तिं बहुलां प्राप्नोतीत्यर्थः (*vidyaiśvaryādikīrtiṃ bahulāṃ prāpnotītyarthaḥ*) The meaning is that he gains abundant fame through learning, lordship and the like. चैतन्यस्योऽपाधिविशेषेषु तारतम्येनाविर्भावं दर्शयितुमूदावेकमुपाधिमुदाःहरति (*caitanyasyo 'pādhiviśeṣeṣu tāratamyenāvirbhāvaṃ darśayitumūdāvekamupādhimudāḥharati*) To show the manifestation of consciousness in degrees in particular limiting adjuncts, he first cites one adjunct. **NOTE**
+
+<!-- P3303462 -->
+In the previous section, having stated the meditations on food and the rest for the person who has the form of the uktha, he now explains the meditation characterised by the manifestation of the consciousness of the self. The man who well knows and worships the self, of the form of consciousness, in the body of this person of the form of the uktha attains the highest fame. The meaning is that he obtains fame arising from the highest learning and lordship.
+
+<!-- P3303463 -->
+ओषधिवनस्पतयो यच्च किंच प्राणभृत्स अत्मानमाविस्तरां वेदौषधिवनस्पतिषु हि रसो दृश्यते चित्तं प्राणभृत्स (*oṣadhivanaspatayo yacca kiñca prāṇabhṛtsa atmānamāvistarāṃ vedauṣadhivanaspatiṣu hi raso dṛśyate cittaṃ prāṇabhṛtsa*) Plants and trees, and whatever breathing beings there are: he who knows the self as manifest; in plants and trees sap is seen, in breathing beings consciousness.
+
+<!-- P3303464 -->
+सच्चिदानंदरूपस्य जगत्कारणस्य परमात्मनः कार्यभूताः सर्वेऽपि पदार्थाः आविर्भावोपाधयः (*saccidānandarūpasya jagatkāraṇasya paramātmanaḥ kāryabhūtāḥ sarve 'pi padārthāḥ āvirbhāvopādhayaḥ*) All things, being effects of the Supreme Self, who is of the nature of being, consciousness and bliss and is the cause of the world, are adjuncts of manifestation. तत्राचेतनेषु मृत्पाषाणादिषु सत्तामात्रमाविर्भवति न चात्मनो जीवरूपत्वम् (*tatrācetaneṣu mṛtpāṣāṇādiṣu sattāmātramāvirbhavati na cātmano jīvarūpatvam*) Among them, in insentient things such as clay and stone, only being manifests, and not the nature of the self as an individual soul. ये त्वोषधिवनस्पतयो जीवरूपाः स्थावरा ये च (*ye tvoṣadhivanaspatayo jīvarūpāḥ sthāvarā ye ca*) But the plants and trees, which are stationary and of the nature of living things, and those (a word is lost here) breathing beings, of the form of breath, moving and of the nature of living things: तदुभयमतिशयेनाऽऽविर्भावेस्थानमिति यो निश्चिनोतीत्यध्याहारः (*tadubhayamatiśayenā ' 'virbhāvesthānamiti yo niścinotītyadhyāhāraḥ*) both of these are the seat of the highest manifestation; "who ascertains" is to be supplied. स पुमानात्मानमतिशयेनाऽऽविर्भूतमुस्ते (*sa pumānātmānamatiśayenā ' 'virbhūtamuste*) That man worships the self as manifested in the highest degree. कथं स्थावरजंगमजीवयोराविर्भावातिशय इति चेदुच्यते (*kathaṃ sthāvarajaṅgamajīvayorāvirbhāvātiśaya iti ceducyate*) If it is asked how there is a highest manifestation in stationary and moving living things, it is said: ओषधिवनस्पतिषु स्थावरजीवशरीरेषु रस आर्द्रत्वं तदेतज्जीवात्मनो लिंगम् (*oṣadhivanaspatiṣu sthāvarajīvaśarīreṣu rasa ārdratvaṃ tadetajjīvātmano liṅgam*) in plants and trees, bodies of stationary living things, sap, moistness, is the mark of the living self. न काष्ठपाषाणादिषु रसोऽस्ति (*na kāṣṭhapāṣāṇādiṣu raso 'sti*) In wood, stone and the like there is no sap. यदपि प्राणभृत्स जंगमजीवशरीरेषु चित्तमंतःकरणं तदपि जीवात्मनो लिंगम् (*yadapi prāṇabhṛtsa jaṅgamajīvaśarīreṣu cittamantaḥkaraṇaṃ tadapi jīvātmano liṅgam*) And the mind, the inner organ, in breathing beings, bodies of moving living things, is also a mark of the living self. तच्च मृत्पाषाणादिषु न दृश्यते (*tacca mṛtpāṣāṇādiṣu na dṛśyate*) And that is not seen in clay, stone and the like. अतो रसचित्तयोर्जीवलिंगयोर्दर्शनादोषध्यादिषु अतिशयेनाऽऽविर्भावः सिद्धः (*ato rasacittayorjīvaliṅgayordarśanādoṣadhyādiṣu atiśayenā ' 'virbhāvaḥ siddhaḥ*) Hence, because the two marks of the living self, sap and mind, are seen, the highest manifestation is established in plants and the like. **NOTE**
+
+<!-- P3303465 -->
+To make known the realisation of the consciousness of the self in degrees in particular limiting adjuncts, he first cites one adjunct. Since all the things in this world are the effects of the Supreme Self, who is of the nature of being, consciousness and bliss and is the cause of the world, they all become adjuncts for the manifestation of the Supreme Self. In insentient things such as clay and stone there is only the manifestation of the bare being of the Supreme Self; there is no living-soul form of the self there. In stationary things in the form of plants and trees, and in moving things that hold breath in the form of respiration, the manifestation of the self is the highest. The worshipper who knows this worships the self as manifest. He shows the reason for the highest manifestation. The sap, that is, moistness, in the bodies of stationary living things such as plants, becomes the mark of the living self. In wood, stone and the like there is no sap. Because in moving things that hold breath there is mind, that is, the inner organ, it makes known the living self. In clay and stones that too is absent. Therefore, because sap and mind, which make known the living self, are present, it is established that the manifestation of the self is greater in plants and the like.
+
+<!-- P3303466 -->
+प्राणभृत्स त्वेवाऽऽविस्तरामात्मा तेषु हि रसोऽपि दृश्यते न चित्तमितरेषु (*prāṇabhṛtsa tvevā ' 'vistarāmātmā teṣu hi raso 'pi dṛśyate na cittamitareṣu*) But in breathing beings the self is most manifest; in them sap is seen too, and in the others there is no mind.
+
+<!-- P3303467 -->
+उदाहृतोपाधावपि स्थावरेभ्यो जंगमेष्वाविर्भावातिशयं दर्शयति (*udāhṛtopādhāvapi sthāvarebhyo jaṅgameṣvāvirbhāvātiśayaṃ darśayati*) Even among the adjuncts cited he shows a higher manifestation in the moving than in the stationary. तुशब्द ओषधिवनस्पतिव्यावृत्यर्थः (*tuśabda oṣadhivanaspativyāvṛtyarthaḥ*) The word "tu" is for excluding plants and trees. प्राणभृत्सु मनुष्यगवादिष्वेव चिदात्मन आविर्भावातिशयो न त्वोषध्यादिषु (*prāṇabhṛtsu manuṣyagavādiṣveva cidātmana āvirbhāvātiśayo na tvoṣadhyādiṣu*) The highest manifestation of the conscious self is in breathing beings, men, cows and the like, and not in plants and the rest. तत्र हेतुरुच्यते तेषु प्राणभृच्छरीरेषु रक्तरूपो रसो दृश्यते (*tatra heturucyate teṣu prāṇabhṛccharīreṣu raktarūpo raso dṛśyate*) The reason is stated: in those bodies of breathing beings sap in the form of blood is seen. अपि शब्देन पूर्वोक्तं चित्तं समुच्चिनोति (*api śabdena pūrvoktaṃ cittaṃ samuccinoti*) By the word "api" (also) he adds the mind stated before. अतो लिंगद्वयसद्भावादाविर्भावातिशयः (*ato liṅgadvayasadbhāvādāvirbhāvātiśayaḥ*) Hence, because both marks are present, there is the highest manifestation. इतरेष्वोऽषधिवनस्पतिशरीरेषु चित्तं न दृश्यते किंतु रसरूपमेकमेव लिंगं तस्मान्नास्त्यतिशयः (*itareṣvo 'ṣadhivanaspatiśarīreṣu cittaṃ na dṛśyate kintu rasarūpamekameva liṅgaṃ tasmānnāstyatiśayaḥ*) In the others, the bodies of plants and trees, mind is not seen, but sap alone is the one mark; therefore there is no highest manifestation.
+
+<!-- P3303468 -->
+He shows a higher manifestation in the moving than in the stationary. The manifestation of the conscious self is greater in men and others who have breath, because in their bodies the sap in the form of blood is abundant. By the word api one should understand that the mind stated before is also present. Thus, because both marks, blood and mind, are present, there is the highest manifestation. In plants and trees there is no mind. Because there is the one mark, sap, there is no highest degree.
+
+<!-- P3303469 -->
+पुरुषे त्वेवाऽऽविस्तरामात्मा स हि प्रज्ञानेन संपन्नतमो विज्ञातं वदति विज्ञातं पश्यति वेद श्वस्तनं वेद लोकालोकौ मर्त्येनामृतमीप्सत्येवं संपन्नः (*puruṣe tvevā ' 'vistarāmātmā sa hi prajñānena sampannatamo vijñātaṃ vadati vijñātaṃ paśyati veda śvastanaṃ veda lokālokau martyenāmṛtamīpsatyevaṃ sampannaḥ*) But in man the self is most manifest; he is the most endowed with knowledge; he speaks what is known, he sees what is known, he knows tomorrow, he knows the worlds and what is not world; by the mortal he desires the immortal: thus he is endowed.
+
+<!-- P3303470 -->
+प्राणभृदुपाधिष्वपि तारतम्यं दर्शयति (*prāṇabhṛdupādhiṣvapi tāratamyaṃ darśayati*) Even among the adjuncts that have breath he shows degrees. मनुष्या गवाश्वादयश्च प्राणभृतस्तेषां मध्ये पुरुषे मनुष्य एवातिशयेनाऽऽत्माविर्भावो न तु गवादिषु (*manuṣyā gavāśvādayaśca prāṇabhṛtasteṣāṃ madhye puruṣe manuṣya evātiśayenā ' 'tmāvirbhāvo na tu gavādiṣu*) Men, cows, horses and the rest are breathing beings; among them, in the person, in man alone, is the highest manifestation of the self, and not in cows and the like. यस्मास्स मनुष्योऽत्यंतं प्रकृष्टज्ञानेन संपन्नः (*yasmāssa manuṣyo 'tyantaṃ prakṛṣṭajñānena sampannaḥ*) Because that man is endowed with the highest knowledge. तदेव कथमिति चेत्तदुच्यते पूर्वेद्युर्द्वस्तु विज्ञातं तत्सर्वमद्य स्मृत्वा ममेदं विदितमिति जनानामग्रे वदितुं समर्थः (*tadeva kathamiti cettaducyate pūrvedyurdvastu vijñātaṃ tatsarvamadya smṛtvā mamedaṃ viditamiti janānāmagre vadituṃ samarthaḥ*) If it is asked how, it is said: whatever thing was known on the previous day, he, remembering all of that today, is able to say before people, "This was known to me." तथा पूर्वेद्युर्द्वस्तु समीचीनं विज्ञातं तदद्य स्मृत्वा तस्मिन्देशे गत्वा द्रष्टुं समर्थः (*tathā pūrvedyurdvastu samīcīnaṃ vijñātaṃ tadadya smṛtvā tasmindeśe gatvā draṣṭuṃ samarthaḥ*) Likewise, remembering today what he rightly knew on the previous day, he is able to go to that place and see it. यद्यपि गवादीनां दर्शने सामर्थ्यमस्ति तथापि विवेकाभावान्न साकल्येन दर्शनम् (*yadyapi gavādīnāṃ darśane sāmarthyamasti tathāpi vivekābhāvānna sākalyena darśanam*) Although cows and the like have the power of seeing, yet, for want of discrimination, they do not see fully. किंच यथातीतस्य कथनं तथा श्वस्तनं भविष्यत्कर्तव्यनुमपि जानाति (*kiñca yathātītasya kathanaṃ tathā śvastanaṃ bhaviṣyatkartavyanumapi jānāti*) Moreover, as he tells of the past, so he knows also tomorrow, what is to be done in the future. तथा लोकालोकावुत्तमं स्वर्गलोकमधमं नरलोकं च शास्त्रेण विविच्य जानाति (*tathā lokālokāvuttamaṃ svargalokamadhamaṃ naralokaṃ ca śāstreṇa vivicya jānāti*) Likewise he knows, discriminating by the scripture, the worlds and what is not world: the highest, the world of heaven, and the lowest, the world of men. तथा मर्त्येन विनश्वरेण ज्ञानकर्मरूपसाधनेनाऽमृतमविनश्वरं मुक्तिपदमीप्सति प्राप्तुमिच्छति (*tathā martyena vinaśvareṇa jñānakarmarūpasādhanenā 'mṛtamavinaśvaraṃ muktipadamīpsati prāptumicchati*) Likewise, by the mortal, perishable means in the form of knowledge and action, he desires the immortal, imperishable state of liberation, wishes to attain it. एवमनेन प्रकारेण मनुष्योऽत्यंतविवेकेन संपन्नः (*evamanena prakāreṇa manuṣyo 'tyantavivekena sampannaḥ*) Thus, in this way, man is endowed with the highest discrimination. **NOTE**
+
+<!-- P3303471 -->
+He shows degrees also among adjuncts that hold breath. Men, cows, horses and the like all have breath. Among them the manifestation of the self is the highest in man alone, not in horses and the rest. For man is endowed with the highest knowledge. He explains this by an example. Having known a thing on the previous day, he is able today to remember it and say before people, "This is known to me." (a part is lost) having known a thing well on a previous day, he remembers it today, goes to the place where it is (a part is lost) and gets it. Although horses and the like are able to see, for want of discrimination they are not able to obtain (a part is lost) fully by knowledge. As a person remembers and tells what has passed, he also knows what is to be done in future; he is able to discriminate by the scripture and know the excellent world of heaven and the painful world of hell. In the same way he desires to obtain imperishable liberation by means of knowledge and action, which are perishable. Thus, because he is endowed with the highest discrimination, he has the highest degree.
+
+<!-- P3303472 -->
+अथेतरेषां पशूनामशनापिपासे एवाभिविज्ञानं स विज्ञातं वदंति न विज्ञातं पश्यंति न विदुः श्वस्तनं न लोकालोकौ त एतावंतो भवंति यथाप्रज्ञं हि संभवाः (*athetareṣāṃ paśūnāmaśanāpipāse evābhivijñānaṃ sa vijñātaṃ vadanti na vijñātaṃ paśyanti na viduḥ śvastanaṃ na lokālokau ta etāvanto bhavanti yathāprajñaṃ hi sambhavāḥ*) But for the other animals, hunger and thirst alone are knowledge; they do not speak what is known, they do not see what is known, they do not know tomorrow, nor the worlds and what is not world; they are just so much; for births are according to knowledge.
+
+<!-- P3303473 -->
+गवादिपशुषूक्तवैपरीत्यं दर्शयति (*gavādipaśuṣūktavaiparītyaṃ darśayati*) He shows the opposite in animals such as cows. मनुष्यवैलक्षण्यद्योतनार्थोऽथ शब्दः (*manuṣyavailakṣaṇyadyotanārtho 'tha śabdaḥ*) The word "atha" is to show the difference from man. तदेव वैलक्षण्यं प्रपंच्यते (*tadeva vailakṣaṇyaṃ prapañcyate*) That very difference is elaborated: अशनाशब्देनाशितुमिज्ञोऽच्यते (*aśanāśabdenāśitumijño 'cyate*) by the word ashana is meant one who desires to eat. अशनायेति पदे याकारस्य लुप्तत्वात् (*aśanāyeti pade yākārasya luptatvāt*) Because the letter ya is dropped in the word ashanaya. येयं बुभुक्षा या च पिपासा ते विवोभे अभिलक्ष्य पशूनां विज्ञानमस्ति (*yeyaṃ bubhukṣā yā ca pipāsā te vivobhe abhilakṣya paśūnāṃ vijñānamasti*) न तु मनुष्यवत्पूर्वविज्ञातकथनादिकम् (*na tu manuṣyavatpūrvavijñātakathanādikam*) With reference to hunger and thirst, both of these, animals have knowledge, but not, like man, the telling of what was known before and the like. ते गवाश्वादिपशव एतावंत एतावन्मात्रविज्ञानास्तात्कालिकक्षुधादिज्ञानमात्रोपेता भवंति (*te gavāśvādipaśava etāvanta etāvanmātravijñānāstātkālikakṣudhādijñānamātropetā bhavanti*) Those animals, cows, horses and the rest, are "just so much", having only so much knowledge, endowed only with the knowledge of present hunger and the like. तत्र हेतुरुच्यते (*tatra heturucyate*) The reason is stated: यथाप्रज्ञं पूर्वस्मिन् ज्ञानकर्मानुष्ठानाधिकारयुक्ते जन्मनि यादृशी प्रज्ञा शास्त्रीया लौकिकी वाऽभ्यस्ता (*yathāprajñaṃ pūrvasmin jñānakarmānuṣṭhānādhikārayukte janmani yādṛśī prajñā śāstrīyā laukikī vā 'bhyastā*) "according to knowledge": in the former birth, endowed with the right to perform knowledge and action, whatever knowledge, scriptural or worldly, was practised. कर्मज्ञोऽप्येतदुपलक्षणम् (*karmajño 'pyetadupalakṣaṇam*) "Knowing action" is also indicated by this. कर्मापि विहितं प्रषिद्धं वा यादृशमनुष्ठितं तादृशीं प्रज्ञां तादृशं कर्म चानतिक्रम्य यस्मात्संभवाः प्राणिनां जन्मानि भवंति (*karmāpi vihitaṃ praṣiddhaṃ vā yādṛśamanuṣṭhitaṃ tādṛśīṃ prajñāṃ tādṛśaṃ karma cānatikramya yasmātsambhavāḥ prāṇināṃ janmāni bhavanti*) And whatever action was performed, enjoined or forbidden, without going beyond such knowledge and such action the births of beings come about. तस्मात् ज्ञानकर्मानुसारेण पशूनां बुद्धिमात्रं युक्तम् (*tasmāt jñānakarmānusāreṇa paśūnāṃ buddhimātraṃ yuktam*) Therefore, according to knowledge and action, only a bare intelligence is proper for animals. एतदेवाभिप्रेत्य परलोकगामिनं जीवं प्रति वाजसनेयिन आमनंति (*etadevābhipretya paralokagāminaṃ jīvaṃ prati vājasaneyina āmananti*) With this very intention the followers of the Vajasaneyi school declare regarding the soul that goes to the other world: तं विद्याकर्मणी समन्वारभेते पूर्वप्रज्ञा च (*taṃ vidyākarmaṇī samanvārabhete pūrvaprajñā ca*) "Knowledge and action follow him, and former intelligence" (Brihadaranyaka 4-4-2); पुण्यो वै पुण्येन कर्मणा भवति पापः पापेन (*puṇyo vai puṇyena karmaṇā bhavati pāpaḥ pāpena*) "One becomes good by good action, bad by bad" (Brihadaranyaka 4-4-5). तदेवं मनुष्यदेहस्योत्तमोपाधित्वात्तस्मिन्नेवाऽऽत्मन आविर्भावातिशयं ध्यायेत् (*tadevaṃ manuṣyadehasyottamopādhitvāttasminnevā ' 'tmana āvirbhāvātiśayaṃ dhyāyet*) Thus, because the human body is the best adjunct, one should meditate on the highest manifestation of the self in it alone. यद्यपि देवादिदेहा इतोऽप्युत्तमोपाधयस्तथापि मनुष्यस्यैव प्रायेण शास्त्राधिकारित्वात् (*yadyapi devādidehā ito 'pyuttamopādhayastathāpi manuṣyasyaiva prāyeṇa śāstrādhikāritvāt*) Although the bodies of gods and the rest are even better adjuncts than this, yet, because it is generally man alone who has the right to the scriptures, पुरुष एवोक्थमयमेव महाप्रजापतिः (*puruṣa evokthamayameva mahāprajāpatiḥ*) "The person alone is the uktha; this is the great Prajapati" (Aitareya Aranyaka 2-1-2); इति प्रस्तुतत्वादेतस्मिन्नेव ध्यानमुचितम् (*iti prastutatvādetasminneva dhyānamucitam*) since this is the subject in hand, meditation in this alone is proper.
+
+<!-- P3303474 -->
+He explains the reverse of the stated qualities in cows, horses and the like. The word "atha" indicates the difference from man. Animals and the like have knowledge only in the matter of eating and drinking. In the word ashanayu the letter ya is dropped. They have no power to tell what was experienced before, except when the wish for food comes. They have no knowledge other than losing the hunger and thirst that arise at the moment. If action enjoined or forbidden was performed in a former birth, the being is born in this birth endowed with the knowledge and actions fitting it. Therefore animals have only bare intelligence according to knowledge and action. This matter is described in the Brihadaranyaka: तं विद्या कर्मणी समन्वारभेते पूर्व (*taṃ vidyā karmaṇī samanvārabhete pūrva*) प्रज्ञा च (*prajñā ca*) "Knowledge and action follow him, and former intelligence." It is also said: पुण्ये वै पुण्येन कर्मणा भवति पापः पापेन (*puṇye vai puṇyena karmaṇā bhavati pāpaḥ pāpena*) "One becomes good by good action, bad by bad" (Brihadaranyaka 4-4-5). Thus, since the human body is the best adjunct, one should meditate that the manifestation of the consciousness of the self is the highest there. Although the bodies of gods and the rest are even better adjuncts, generally it is man alone who has the right to the scriptures; and since man is the subject in hand, as in पुरुष एवोक्थमयमेव महाप्रजापतिः (*puruṣa evokthamayameva mahāprajāpatiḥ*) "The person alone is the uktha; this is the great Prajapati" (Aitareya 2-1-2), meditation in him alone is proper.
+
+<!-- P3303475 -->
+Separator.
+
+<!-- P3303476 -->
+English Translation
+
+<!-- P3303477 -->
+Separator.
+
+<!-- P3303478 -->
+Thus ends, in the commentary composed by the illustrious Sayanacharya, of the school of Madhava, the Light on the Meaning of the Veda, in the Aitareya Brahmana and Aranyaka portion, in the second Aranyaka, in the third chapter, the second section.
+
+<!-- P3303479 -->
+Here ends the second section in the third chapter of the second Aranyaka of the commentary on the Aitareya Brahmana and Aranyaka called the Light on the Meaning of the Veda, composed by Sayanacharya; it is complete.
+
+<!-- P3303480 -->
+Separator.
+
+<!-- P3303481 -->
+Now the third section in the third chapter of the second Aranyaka.
+
+<!-- P3303482 -->
+The third section in the third chapter of the second Aranyaka.
+
+<!-- P3303483 -->
+Separator.
+
+<!-- P3303484 -->
+स एष पुरुषः समुद्रः सर्वं लोकमति यद्ध किंचा (*sa eṣa puruṣaḥ samudraḥ sarvaṃ lokamati yaddha kiñcā*) श्नुतेऽत्येनं मन्यते यद्यंतरिक्षलोकमश्नुतेऽत्येनं मन्यते यद्यमुं लोकमश्नुवीतात्येवैनं मन्येत (*śnute 'tyenaṃ manyate yadyantarikṣalokamaśnute 'tyenaṃ manyate yadyamuṃ lokamaśnuvītātyevainaṃ manyeta*) This person is the ocean; he surpasses the whole world; whatever he attains, he thinks he has surpassed it; if he attains the atmosphere he thinks he has surpassed it; if he were to attain yonder world, he would think he has surpassed even it.
+
+**Progress note:** Done through PDF page 746
