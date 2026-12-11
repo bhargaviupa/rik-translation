@@ -3253,4 +3253,169 @@ Separator.
 
 तद्गौरिवीतं भवत्येतद्वै मरुत्वतीयं समृद्धं यद्गौरिवीतं तस्योक्तं ब्राह्मणं (*tadgaurivītaṃ bhavatyetadvai marutvatīyaṃ samṛddhaṃ yadgaurivītaṃ tasyoktaṃ brāhmaṇaṃ*) That is the Gaurivita; this Marutvatiya is prosperous which is the Gaurivita; the Brahmana of that has been told.
 
-**Progress note:** Done through PDF page 244
+<!-- done W0042 (PDF pp. 244-250) -->
+<!-- P3301043 -->
+मरुत्वतीये शस्त्रे निविद्धानीयं सूक्तं प्रशंसति (*marutvatīye śastre nividdhānīyaṃ sūktaṃ praśaṃsati*) He praises the hymn that has the nivid inserted in the Marutvatiya shastra.
+
+जनिष्ठा इत्यस्मिन्पाद उग्रशब्दसहःशब्दयोर्विद्यमानत्वात्तदेतत्सूक्तमुग्रवत्सहस्वत्त्वोभयं क्षत्रियजातेः स्वरूपम् (*janiṣṭhā ityasminpāda ugraśabdasahaḥśabdayorvidyamānatvāttadetatsūktamugravatsahasvattvobhayaṃ kṣatriyajāteḥ svarūpam*) Because in the line beginning "Janistha" the words ugra and sahas are present, this hymn has both ugra and sahas, and that is the nature of the kshatriya class.
+
+क्षत्रियोऽपि क्रूरो बलवांश्च (*kṣatriyo 'pi krūro balavāṃśca*) The kshatriya too is fierce and strong.
+
+द्वितीयपादस्य पूर्वभागे मंद्र ओजिष्ठ इति श्रुतत्वात्सूक्तमोजस्वदोजःशब्दोपेतम् (*dvitīyapādasya pūrvabhāge mandra ojiṣṭha iti śrutatvātsūktamojasvadojaḥśabdopetam*) Because "mandra ojisthah" is heard in the first part of the second line, the hymn has ojas, that is, it is furnished with the word ojas.
+
+ओजो नाम बलहेतुरष्टमो धातुः (*ojo nāma balaheturaṣṭamo dhātuḥ*) Ojas is the eighth bodily constituent, the cause of strength.
+
+तस्य च धातोः क्षत्रिये संपूर्णत्वादोजःशब्दोपेतं सूक्तं क्षत्रियस्य स्वरूपम् (*tasya ca dhātoḥ kṣatriye sampūrṇatvādojaḥśabdopetaṃ sūktaṃ kṣatriyasya svarūpam*) And because that constituent is complete in the kshatriya, the hymn furnished with the word ojas is the nature of the kshatriya.
+
+तदुत्तरभागे बहुलःभिमान इति श्रुतत्वादभिवदभिशब्दोपेतम् (*taduttarabhāge bahulaḥbhimāna iti śrutatvādabhivadabhiśabdopetam*) In the part after that "bahulabhimanah" is heard, so it is furnished with the word abhi.
+
+तच्चाभिभूत्यै शत्रूणामभिभवस्य स्वरूपम् (*taccābhibhūtyai śatrūṇāmabhibhavasya svarūpam*) And that is the nature of overcoming, that is, of the defeat of enemies.
+
+किंच तत्सूक्तमेकादशर्चं भवति (*kiñca tatsūktamekādaśarcaṃ bhavati*) Further, that hymn has eleven rks.
+
+त्रिष्टुप् चैकादशाक्षरा (*triṣṭup caikādaśākṣarā*) And the tristubh has eleven syllables.
+
+राजन्यश्च त्रिष्टुप्संबंधी तयोः प्रजापतिबाहुजत्वात् (*rājanyaśca triṣṭupsambandhī tayoḥ prajāpatibāhujatvāt*) And the rajanya is connected with the tristubh, because both are born from the arm of Prajapati.
+
+किंच यत्त्रिष्टुबोजः प्रभृतीनां हेतुत्वात्तत्स्वरूपम् (*kiñca yattriṣṭubojaḥ prabhṛtīnāṃ hetutvāttatsvarūpam*) Further, the tristubh is of the nature of ojas and the rest, because it is their cause.
+
+ओजो बलहेतुरष्टमो धातुः (*ojo balaheturaṣṭamo dhātuḥ*) Ojas is the eighth constituent, the cause of strength.
+
+वीर्यं शरीरबलम् (*vīryaṃ śarīrabalam*) Virya is bodily strength.
+
+इंद्रियं चक्षुरादिपाटवम् (*indriyaṃ cakṣurādipāṭavam*) Indriya is the keenness of the eye and the other organs.
+
+राजन्यश्चौजः प्रभृतीनां स्वरूपभूतस्तत्रौजः पूर्वमेवोक्तम् (*rājanyaścaujaḥ prabhṛtīnāṃ svarūpabhūtastatraujaḥ pūrvamevoktam*) The rajanya is the embodiment of ojas and the rest; of these, ojas has been told before.
+
+क्षत्रं क्षत्रियजातियुक्तत्वम् (*kṣatraṃ kṣatriyajātiyuktatvam*) Kshatra is the state of belonging to the kshatriya class.
+
+वीर्यं शरीरादिबलम् (*vīryaṃ śarīrādibalam*) Virya is the strength of body and so on.
+
+एवं च राजयज्ञे तत्तेन त्रिष्टुप्छंदस्कसूक्तपाठेनैनं राजानमोजःक्षत्रवीर्य्यैः समृद्धं करोति (*evaṃ ca rājayajñe tattena triṣṭupchandaskasūktapāṭhenainaṃ rājānamojaḥkṣatravīryyaiḥ samṛddhaṃ karoti*) And thus in the royal sacrifice, by that recitation of the hymn in the tristubh metre, he makes this king prosperous with ojas, kshatra and virya.
+
+किंचैतत्सूक्तं गौरिवीताख्येन महर्षिणा दृष्टत्वाद्गौरिवीताख्यं भवति (*kiñcaitatsūktaṃ gaurivītākhyena maharṣiṇā dṛṣṭatvādgaurivītākhyaṃ bhavati*) Further, since this hymn was seen by the great sage named Gaurivita, it is called Gaurivita.
+
+यस्मादेतद्गौरिवीतं तस्मादेतन्मरुत्वतीयशस्त्रं समृद्धं संपूर्णं भवति (*yasmādetadgaurivītaṃ tasmādetanmarutvatīyaśastraṃ samṛddhaṃ sampūrṇaṃ bhavati*) Because this is the Gaurivita, therefore this Marutvatiya shastra becomes prosperous and complete.
+
+तस्य च गौरिवीतनाम्नः सूक्तस्य ब्राह्मणं तद्वा एतद्यजमानजननमित्यादिना पूर्वमेवोक्तम् (*tasya ca gaurivītanāmnaḥ sūktasya brāhmaṇaṃ tadvā etadyajamānajananamityādinā pūrvamevoktam*) And the Brahmana of that hymn named Gaurivita has been told before, beginning "That is indeed the birth of the sacrificer".
+
+<!-- P3301044 -->
+He praises the nivid hymn in the Marutvatiya shastra. The Marutvatiya shastra is the one beginning जनिष्ठा उग्रः सहसे तुराय (*janiṣṭhā ugraḥ sahase turāya*) (Rigveda Samhita 10-23-1). In the first line of this mantra there are the word उग्र (*ugra*) and the word सहः (*sahaḥ*). These two words are qualifying words that praise the kshatriya class. According to the meaning of these words the kshatriya is fierce and strong. And in the second line of this mantra there is the word ओजिष्ठः (*ojiṣṭhaḥ*). The word ओजः (*ojaḥ*) has the meaning "possessed of strength". Since this meaning too is a qualification of the kshatriya alone, it too indicates the very nature of the kshatriya. After this comes बहुलाभिमानः (*bahulābhimānaḥ*). Here the word अभि (*abhi*) indicates the meaning of overcoming (defeating); since the kshatriya is of a nature to defeat his enemy, this word abhi also praises the kshatriya alone. And in this hymn there are eleven rks. In the line of the tristubh metre too there are eleven syllables. This tristubh metre is always on the side of the kshatriya, because this metre too was born from the arm of Prajapati. The word ojas too indicates strength; virya means bodily strength; indriya means the keenness of the eye and the other organs. All these are qualities that must be in a king. Therefore if the king's sacrifice is performed with mantras in the tristubh metre, all the qualities mentioned above that a king should have will arise in abundance. This hymn was seen by the great sage named Gaurivita; therefore the name Gaurivita hymn is well known for it. By this Gaurivita hymn the Marutvatiya shastra becomes complete and prosperous.
+
+<!-- P3301045 -->
+त्वामिद्धि हवामह इति बृहत्पृष्ठं भवति क्षत्रं वै बृहत्क्षत्रेणैव तत्क्षत्रं समर्धयत्यथो क्षत्रं वै बृहदात्मा यजमानस्य निष्केवल्यं तद्यद्बृहत्पृष्ठं भवति क्षत्रं वै बृहत्क्षत्रेणैवैनं तत्समर्धयत्यथो ज्यैष्ठ्यं वै बृहज्ज्यैष्ठ्येनैवैनं तत्समर्धयत्यथो श्रैष्ठ्यं वै बृहच्छ्रैष्ठ्येनैवैनं तत्समर्धयत्यथो श्रैष्ठ्यं वै बृहच्छ्रैष्ठ्येनैवैनं तत्समर्धयति (*tvāmiddhi havāmaha iti bṛhatpṛṣṭhaṃ bhavati kṣatraṃ vai bṛhatkṣatreṇaiva tatkṣatraṃ samardhayatyatho kṣatraṃ vai bṛhadātmā yajamānasya niṣkevalyaṃ tadyadbṛhatpṛṣṭhaṃ bhavati kṣatraṃ vai bṛhatkṣatreṇaivainaṃ tatsamardhayatyatho jyaiṣṭhyaṃ vai bṛhajjyaiṣṭhyenaivainaṃ tatsamardhayatyatho śraiṣṭhyaṃ vai bṛhacchraiṣṭhyenaivainaṃ tatsamardhayatyatho śraiṣṭhyaṃ vai bṛhacchraiṣṭhyenaivainaṃ tatsamardhayati*) With "Tvam iddhi havamahe" the brihat prshtha is made; the brihat is kshatra; by kshatra he makes that kshatra prosper. Moreover the brihat is kshatra, the self of the sacrificer is the nishkevalya; since the brihat is the prshtha, the brihat is kshatra; by kshatra he makes him prosper. Moreover the brihat is seniority; by seniority he makes him prosper. Moreover the brihat is excellence; by excellence he makes him prosper. **NOTE**
+
+<!-- P3301046 -->
+अथ निष्केवल्यशस्त्रमाह (*atha niṣkevalyaśastramāha*) Now he speaks of the nishkevalya shastra.
+
+त्वामिद्धीत्यादिकस्यृचो निष्केवल्यशस्त्रस्य स्तोत्रीयप्रतिपद्रूपाद्बृहत्साम्न आधारत्वाद्बृहद्रूपः (*tvāmiddhītyādikasyṛco niṣkevalyaśastrasya stotrīyapratipadrūpādbṛhatsāmna ādhāratvādbṛhadrūpaḥ*) The rk beginning "Tvam iddhi", being the stotriya pratipad of the nishkevalya shastra, is of the form of the brihat, because it is the basis of the brihat sama.
+
+तेन च साम्ना पृष्ठस्तोत्रस्य निष्पाद्यत्वात्पृष्ठस्वरूपश्च भवति (*tena ca sāmnā pṛṣṭhastotrasya niṣpādyatvātpṛṣṭhasvarūpaśca bhavati*) And because the prshtha stotra is accomplished by that sama, it is also of the nature of the prshtha.
+
+त्वामिद्धीत्यस्यामृच्युत्पन्नं बृहत्साम क्षत्रं वै क्षत्रियजातिरूपमेव (*tvāmiddhītyasyāmṛcyutpannaṃ bṛhatsāma kṣatraṃ vai kṣatriyajātirūpameva*) The brihat sama arisen on this rk "Tvam iddhi" is kshatra, of the very form of the kshatriya class.
+
+अतः क्षत्रेणैव त्वामिद्धीति त्र्यृचरूपेण (*ataḥ kṣatreṇaiva tvāmiddhīti tryṛcarūpeṇa*) Therefore by kshatra itself, in the form of the three-rk "Tvam iddhi",
+
+तत्क्षत्रं यजमानरूपं समृद्धं करोति अथो अपि चोक्तरीत्या क्षत्रमेव बृहद्रूपं निष्केवल्यशस्त्रं यजमानस्यात्मा देहभूतः (*tatkṣatraṃ yajamānarūpaṃ samṛddhaṃ karoti atho api coktarītyā kṣatrameva bṛhadrūpaṃ niṣkevalyaśastraṃ yajamānasyātmā dehabhūtaḥ*) he makes that kshatra, in the form of the sacrificer, prosper. Moreover, in the manner stated, kshatra itself, the nishkevalya shastra in the form of the brihat, is the self of the sacrificer, being his body.
+
+तत्तथा सति यद्यदि बृहत्पृष्ठशब्दद्वयवाच्यं त्वामिद्धीत्यादिकं निष्केवल्यं भवेत् (*tattathā sati yadyadi bṛhatpṛṣṭhaśabdadvayavācyaṃ tvāmiddhītyādikaṃ niṣkevalyaṃ bhavet*) That being so, the nishkevalya beginning "Tvam iddhi" is what is denoted by the two words brihat and prshtha.
+
+तत्तेन निष्केवल्येन क्षत्रं वै बृहदिति पूर्वमुक्तत्वात् क्षत्रेणैव त्वामिद्धीत्यादिना बृहद्रूपेण निष्केवल्येनैनं यजमानं समृद्धं करोति (*tattena niṣkevalyena kṣatraṃ vai bṛhaditi pūrvamuktatvāt kṣatreṇaiva tvāmiddhītyādinā bṛhadrūpeṇa niṣkevalyenainaṃ yajamānaṃ samṛddhaṃ karoti*) By that nishkevalya, since it was said before "the brihat is kshatra", by kshatra itself, by the nishkevalya of the brihat form beginning "Tvam iddhi", he makes this sacrificer prosper.
+
+अथो अपि च त्वामिद्धीत्यादिकं बृहद्रूपं ज्यैष्ठ्यं वै वयोवृद्धेः स्वरूपम् (*atho api ca tvāmiddhītyādikaṃ bṛhadrūpaṃ jyaiṣṭhyaṃ vai vayovṛddheḥ svarūpam*) Moreover the brihat form beginning "Tvam iddhi" is seniority, the nature of advanced age.
+
+अतो ज्येष्ठ्येनैव वयोवृद्ध्यैवैनं राजानं समृद्धं करोति (*ato jyeṣṭhyenaiva vayovṛddhyaivainaṃ rājānaṃ samṛddhaṃ karoti*) Therefore by seniority itself, by advance in age, he makes this king prosper.
+
+अथो अपि च त्वामिद्धीत्यादिकं बृहद्रूपम् श्रैष्ठ्यं वै गुणोत्कर्ष एव (*atho api ca tvāmiddhītyādikaṃ bṛhadrūpam śraiṣṭhyaṃ vai guṇotkarṣa eva*) Moreover the brihat form beginning "Tvam iddhi" is excellence, which is just superiority of qualities.
+
+तथा सति श्रैष्ठ्येनैव गुणोत्कर्षेणैव यजमानं समृद्धं करोति (*tathā sati śraiṣṭhyenaiva guṇotkarṣeṇaiva yajamānaṃ samṛddhaṃ karoti*) That being so, by excellence itself, by superiority of qualities itself, he makes the sacrificer prosper.
+
+<!-- P3301047 -->
+Now he explains the nishkevalya shastra. The words त्वामिद्धि हवामहे (*tvāmiddhi havāmahe*) (Rigveda Samhita 6-64-1) are the pratipad of the nishkevalya shastra, that is, its first three rks (tryca). These are the basis of the sama mantra called brihat. Since the prshtha stotra arises from this sama, this sama is the cause of the prshtha stotra. The brihat sama arisen through the rk "Tvam iddhi" is of the nature of the kshatriya class. Therefore by the mantra in the form of the tryca "Tvam iddhi" the hotr priest brings about prosperity for the kshatriya sacrificer; and, as stated, the nishkevalya shastra in the form of the brihat sama is the body of the kshatriya sacrificer. Because this is so, the mantra beginning "Tvam iddhi", furnished with words such as brihat and prshtha, is called the nishkevalya shastra. Since in such a nishkevalya shastra there are words denoting the kshatriya, such as क्षत्रं वै बृहत् (*kṣatraṃ vai bṛhat*), the hotr priest by the nishkevalya shastra mantra beginning "Tvam iddhi", in the form of the brihat sama, brings prosperity to the sacrificer. Besides this, since in the mantra "Tvam iddhi" there is, in brihat form, the nature of advanced age in ज्येष्ठं वै (*jyeṣṭhaṃ vai*), prosperity comes to the king who is senior and advanced in age. And since in mantras such as "Tvam iddhi" there is the word श्रैष्ठ्यं वै (*śraiṣṭhyaṃ vai*) in the brihat form, this mantra praises the king's superiority of qualities and also increases the superiority of qualities of the sacrificer.
+
+<!-- P3301048 -->
+अभि त्वा शूर नोनुम इति रथंतरमनुरूपं कुर्वंत्ययं वै लोको रथंतरमसौ लोको बृहदस्य वै लोकस्यासौ लोकोऽनुरूपोऽमुष्य लोकस्यायं लोकोऽनुरूपस्तद्यद्रथंतरमनुरूपं कुर्वंत्यभावेव तल्लोकौ यजमानाय संभोगिनौ कुर्वंत्यथो ब्रह्म वै रथंतरं क्षत्रं बृहद्ब्रह्मणि खलु वै क्षत्रं प्रतिष्ठितं क्षत्रे ब्रह्माथो साम्न एव स सयोनितायै (*abhi tvā śūra nonuma iti rathantaramanurūpaṃ kurvantyayaṃ vai loko rathantaramasau loko bṛhadasya vai lokasyāsau loko 'nurūpo 'muṣya lokasyāyaṃ loko 'nurūpastadyadrathantaramanurūpaṃ kurvantyabhāveva tallokau yajamānāya sambhoginau kurvantyatho brahma vai rathantaraṃ kṣatraṃ bṛhadbrahmaṇi khalu vai kṣatraṃ pratiṣṭhitaṃ kṣatre brahmātho sāmna eva sa sayonitāyai*) With "Abhi tva sura nonumah" they make the rathantara the anurupa. This world is the rathantara, that world is the brihat; that world is the counterpart of this world, and this world is the counterpart of that world. In that they make the rathantara the anurupa, they make both worlds enjoyable for the sacrificer. Moreover the rathantara is brahma, the brihat is kshatra; kshatra is established in brahma, and brahma in kshatra; and thus for the sama itself there is sameness of origin.
+
+<!-- P3301049 -->
+निष्केवल्यशस्त्रस्य प्रतिपदमुक्तानुरूपमाह (*niṣkevalyaśastrasya pratipadamuktānurūpamāha*) After the pratipad of the nishkevalya shastra has been told, he speaks of the anurupa.
+
+अभि त्वा शूरेत्येष तृचो निष्केवल्यशस्त्रस्यानुरूपः कार्यः (*abhi tvā śūretyeṣa tṛco niṣkevalyaśastrasyānurūpaḥ kāryaḥ*) This tryca "Abhi tva sura" is to be made the anurupa of the nishkevalya shastra.
+
+यद्यपि त्वामिद्ध्यभि त्वेत्येतौ प्रगाथावृग्द्वयात्मकौ तथापि प्रग्रथनेन त्र्यचत्वं संपाद्य प्रतिपदनुचरत्वं द्रष्टव्यम् (*yadyapi tvāmiddhyabhi tvetyetau pragāthāvṛgdvayātmakau tathāpi pragrathanena tryacatvaṃ sampādya pratipadanucaratvaṃ draṣṭavyam*) Although these two, "Tvam iddhi" and "Abhi tva", are pragathas consisting of two rks each, yet, having made them three-rk groups by pragrathana, they are to be understood as pratipad and anucara.
+
+अभि त्वेत्ययं त्र्यचो रथंतरसाम्न आधारत्वाद्रथंतरमित्युच्यते (*abhi tvetyayaṃ tryaco rathantarasāmna ādhāratvādrathantaramityucyate*) This tryca "Abhi tva" is called rathantara, because it is the basis of the rathantara sama.
+
+बृहद्रथंतरमित्युच्यते (*bṛhadrathantaramityucyate*) It is called brihat-rathantara.
+
+बृहद्रथंतरशब्दाभ्यां विवक्षितं त्वामिद्ध्यभि त्वेति त्र्यचद्वयं मिलित्वा प्रशस्यते (*bṛhadrathantaraśabdābhyāṃ vivakṣitaṃ tvāmiddhyabhi tveti tryacadvayaṃ militvā praśasyate*) What is meant by the two words brihat and rathantara, the two trycas "Tvam iddhi" and "Abhi tva", is praised together.
+
+भूलोको रथंतरस्वरूपः स्वर्गलोको बृहत्स्वरूपस्तावेतौ लोकौ परस्परानुरूपौ (*bhūloko rathantarasvarūpaḥ svargaloko bṛhatsvarūpastāvetau lokau parasparānurūpau*) The earth world is of the nature of the rathantara, the heaven world is of the nature of the brihat; these two worlds are counterparts of each other.
+
+अस्मिंल्लोके दत्तेन हविषा देवाः स्वर्गे जीवंति (*asmiṃlloke dattena haviṣā devāḥ svarge jīvanti*) By the oblation given in this world the gods live in heaven.
+
+स्वर्गादागतया वृष्ट्या मनुष्या जीवंति (*svargādāgatayā vṛṣṭyā manuṣyā jīvanti*) By the rain that comes from heaven men live.
+
+तदेतत्परस्परमनुरूपत्वम् (*tadetatparasparamanurūpatvam*) This is the mutual correspondence.
+
+एवं सति बृहद्रथंतररूपाभ्यां प्रतिपदनुचराभ्यामुभावेव लोकौ यजमानार्थं समीचीनभोगयुक्तौ कुर्वंति (*evaṃ sati bṛhadrathantararūpābhyāṃ pratipadanucarābhyāmubhāveva lokau yajamānārthaṃ samīcīnabhogayuktau kurvanti*) That being so, by the pratipad and anucara in the forms of the brihat and the rathantara they make both worlds endowed with proper enjoyment for the sacrificer.
+
+अथो आपि च प्रजापतिमुखजत्वसाम्येन रथंतरस्य ब्राह्मणरूपत्वात्तदीय बाहुजत्वसाम्येन बृहतः क्षत्रियरूपत्वाच्च बृहद्रथंतराधानयोस्तृचयोरनुष्ठानेन ब्रह्मक्षेत्रयोः परस्परा (*atho āpi ca prajāpatimukhajatvasāmyena rathantarasya brāhmaṇarūpatvāttadīya bāhujatvasāmyena bṛhataḥ kṣatriyarūpatvācca bṛhadrathantarādhānayostṛcayoranuṣṭhānena brahmakṣetrayoḥ parasparā*) Moreover, because of the likeness of birth from the mouth of Prajapati the rathantara is of the brahmana form, and because of the likeness of birth from his arm the brihat is of the kshatriya form; by performing the two trycas that rest on the brihat and the rathantara, for brahma and kshatra a mutual
+
+प्रतिष्ठा भवति (*pratiṣṭhā bhavati*) foundation comes about.
+
+अथो आपिच त्र्यचद्वयानुष्ठानं निष्केवल्यशस्त्रस्य त्र्यचद्वयाश्रितसाम्नश्च सयोनित्वाय समानस्थानत्वाय संपद्यते (*atho āpica tryacadvayānuṣṭhānaṃ niṣkevalyaśastrasya tryacadvayāśritasāmnaśca sayonitvāya samānasthānatvāya sampadyate*) Moreover, the performance of the two trycas comes about for the sameness of origin, that is, the equality of place, of the nishkevalya shastra and of the sama resting on the two trycas.
+
+<!-- P3301050 -->
+Having told the pratipad mantras of the nishkevalya shastra, he now tells the anurupa mantras. The tryca अभि त्वा शूर नोनुमः (*abhi tvā śūra nonumaḥ*) is the anurupa mantra for the nishkevalya shastra mantras. The two rks in the pragatha beginning त्वामिद्धि (*tvāmiddhi*) must be made into three rks by the method of pragrathana. The tryca अभित्वा (*abhitvā*) is called rathantara itself, from the basis of the rathantara sama. Since it is spoken of by the two words brihat and rathantara, the two trycas "Tvam iddhi" and "Abhi tva" are praised together. Here the earth world is of the nature of the rathantara. The heaven world is of the nature of the brihat. These two worlds are favourable to each other. How? In this world, by the oblation offered in the fire, the gods who are in heaven live. Men live with the desire of going to the world of heaven. This is what is called mutual favour. This being so, the rks called pratipad and anucara, in the forms of the brihat and the rathantara, arrange excellent enjoyment in the world for the sacrificer. As told before, the rathantara sama is related to the brahmana class because of birth from the mouth of Prajapati. In the same way the brihat sama and the kshatriya class are mutually related because of birth from the arm of Prajapati. This being so, by the performance of the two trycas (the two trycas called pratipad and anucara), for the brihat and rathantara and for the brahma and kshatriya classes, mutual favour and foundation come about for the brahma and kshatriya classes. Besides, the performance of these two trycas brings equal standing and dignity both to the nishkevalya shastra and to the samas that rest on these two trycas.
+
+<!-- P3301051 -->
+यद्वावानेति धाय्या तस्या उक्तं ब्राह्मणं (*yadvāvāneti dhāyyā tasyā uktaṃ brāhmaṇaṃ*) The dhayya is "Yad vavana"; the Brahmana of it has been told.
+
+<!-- P3301052 -->
+धाय्यां दर्शयति (*dhāyyāṃ darśayati*) He shows the dhayya.
+
+तस्या धाय्यायाः प्रशंसारूपं ब्राह्मणं ते देवा अब्रुवन्सर्वं वा अवोचथा इत्यादिना पूर्वमेवोक्तम् (*tasyā dhāyyāyāḥ praśaṃsārūpaṃ brāhmaṇaṃ te devā abruvansarvaṃ vā avocathā ityādinā pūrvamevoktam*) The Brahmana in the form of praise of that dhayya has been told before, beginning "The gods said: you have said everything".
+
+<!-- P3301053 -->
+He explains the dhayya mantra. The Brahmana passage that explains and praises the rks called dhayya of the mantras just mentioned, that is, the dhayya mantra यद्वावान पुरुतमं (*yadvāvāna purutamaṃ*) (Rigveda Samhita 10-74-6), has been told before in the sentences beginning ते देवा अब्रुवन्सर्वं वा अवोचथा (*te devā abruvansarvaṃ vā avocathā*).
+
+<!-- P3301054 -->
+उभयं शृणवच्चन इति सामप्रगाथ उभयसाम्नो रूपमुभे हि सामनी क्रियेते (*ubhayaṃ śṛṇavaccana iti sāmapragātha ubhayasāmno rūpamubhe hi sāmanī kriyete*) The sama pragatha "Ubhayam sravat ca nah" is the form of both samas; for both samas are performed.
+
+<!-- P3301055 -->
+सामाधारभूतं प्रगाथं दर्शयति (*sāmādhārabhūtaṃ pragāthaṃ darśayati*) He shows the pragatha that is the basis of the sama.
+
+उभयमित्यादिप्रगाथो बृहद्रथंतरसामद्वयस्य स्वरूपम् (*ubhayamityādipragātho bṛhadrathantarasāmadvayasya svarūpam*) The pragatha beginning "Ubhayam" is the form of the two samas, brihat and rathantara.
+
+यस्मादेते उभयसामनी अस्मिन् प्रगाथे सामगैर्गीयेते तस्मात्तद्रूपत्वं युक्तम् (*yasmādete ubhayasāmanī asmin pragāthe sāmagairgīyete tasmāttadrūpatvaṃ yuktam*) Since these two samas are sung by the samagas on this pragatha, its having that form is fitting.
+
+<!-- P3301056 -->
+He explains the pragatha mantra that is the basis of the sama mantra, उभयं शृणवच्च (*ubhayaṃ śṛṇavacca*) (Rigveda Samhita 8-61-1). Both sama mantras, the brihat and the rathantara, are in this pragatha. The samagas sing them.
+
+<!-- P3301057 -->
+English Translation
+
+<!-- P3301058 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणभाष्ये षट्त्रिंशाध्याये द्वितीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇabhāṣye ṣaṭtriṃśādhyāye dvitīyaḥ khaṇḍaḥ*) Thus, in the Aitareya Brahmana commentary, Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya, the second section in the thirty-sixth chapter.
+
+<!-- P3301059 -->
+Here the second section in the thirty-sixth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301060 -->
+अथ षट्त्रिंशाध्याये तृतीयः खंडः (*atha ṣaṭtriṃśādhyāye tṛtīyaḥ khaṇḍaḥ*) Now the third section in the thirty-sixth chapter.
+
+<!-- P3301061 -->
+The third section in the thirty-sixth chapter.
+
+<!-- P3301062 -->
+[The nivid hymn of the nishkevalya shastra]
+
+<!-- P3301063 -->
+तमु ष्टुहि यो अभिभूत्योजा इति सूक्तमभिवदभिभूत्यै रूपं (*tamu ṣṭuhi yo abhibhūtyojā iti sūktamabhivadabhibhūtyai rūpaṃ*) The hymn "Tam u stuhi yo abhibhutyoja" has the word abhi, and that is the form of overcoming.
+
+<!-- P3301064 -->
+निष्केवल्यशस्त्रे निविद्धानीयं सूक्तं दर्शयति (*niṣkevalyaśastre nividdhānīyaṃ sūktaṃ darśayati*) He shows the hymn with the nivid inserted in the nishkevalya shastra.
+
+अभिवदभिशब्दोपेतं सूक्तं तस्मादभिभूत्यै शत्रूणामभिभवस्य स्वरूपम् (*abhivadabhiśabdopetaṃ sūktaṃ tasmādabhibhūtyai śatrūṇāmabhibhavasya svarūpam*) The hymn is furnished with the word abhi; therefore it is the nature of overcoming, that is, of the defeat of enemies.
+
+**Progress note:** Done through PDF page 250
