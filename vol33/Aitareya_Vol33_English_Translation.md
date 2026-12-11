@@ -3934,4 +3934,113 @@ The gods mentioned above and the rks of the metres recited by them are in harmon
 <!-- P3301151 -->
 कल्पते ह वा अस्मै योगक्षेमु उत्तरोत्तरिणीं ह श्रियमश्नुतेऽश्नुते ह प्रजानामैश्वर्यमाधिपत्यं य एवन्वेता अनु देवता एतामासंदीमारोहति क्षत्रियः सन् (*kalpate ha vā asmai yogakṣemu uttarottariṇīṃ ha śriyamaśnute 'śnute ha prajānāmaiśvaryamādhipatyaṃ ya evanvetā anu devatā etāmāsandīmārohati kṣatriyaḥ san*) For him, indeed, welfare and security are ordained; he obtains glory growing higher and higher; he obtains sovereignty and lordship over the people, he who, being a kshatriya, knowing thus, mounts this seat after those deities.
 
-**Progress note:** Done through PDF page 268
+<!-- done W0046 (PDF pp. 269-275) -->
+<!-- P3301152 -->
+He praises the mounting of the kshatriya: यः पुमान्स्वयं क्षत्रियः सन्नारोहति (*yaḥ pumānsvayaṃ kṣatriyaḥ sannārohati*) the man who, being himself a kshatriya, mounts this seat एता देवता अनु (*etā devatā anu*) after these deities, in the manner stated above. अस्मै क्षत्रियाय योगक्षेमः कल्पते सिध्यति (*asmai kṣatriyāya yogakṣemaḥ kalpate sidhyati*) For this kshatriya welfare and security (yogakshema) are ordained, that is, are accomplished. अप्राप्तस्य लाभस्य प्राप्तिर्योगः प्राप्तस्य वस्तुनो रक्षणं क्षेमः (*aprāptasya lābhasya prāptiryogaḥ prāptasya vastuno rakṣaṇaṃ kṣemaḥ*) Yoga is the gaining of a gain not yet obtained; kshema is the protection of a thing already obtained. योगसहितः क्षेमो योगक्षेमः (*yogasahitaḥ kṣemo yogakṣemaḥ*) Kshema together with yoga is yogakshema. किंचायं क्षत्रिय उत्तरोत्तरिणीं (*kiñcāyaṃ kṣatriya uttarottariṇīṃ*) Moreover this kshatriya obtains glory that is higher and higher, growing from day to day. Likewise he obtains the sovereignty of all the people, that is, the lordship over them, and protection of them in an exalted manner.
+
+<!-- P3301153 -->
+He praises the desired benefits that come to the king from this mounting of the throne. The man (the king), a kshatriya, who mounts the throne and sits upon it as described above: all the deities, Agni and the rest, mentioned above, following him, also mount that throne and sit, remain in his company and look after his welfare (yogakshema). Here yogakshema means this: the gain of things not obtained until now is called yoga; keeping safe, so that what is already in one's possession is not spoiled, is called kshema. Both kinds of yogakshema are accomplished for the kshatriya. Moreover, this king, obtaining in the future ever greater wealth and prosperity and growing in it, devoted to the welfare and advancement of all his subjects, gaining their affection and respect, protects them happily and lives long.
+
+<!-- P3301154 -->
+अथैनमभिषेक्ष्यन्नपां शांतिं वाचयति (*athainamabhiṣekṣyannapāṃ śāntiṃ vācayati*) Then, when about to consecrate him, he has the peace-prayer of the waters recited.
+
+<!-- P3301155 -->
+अभिषेककर्तुः शांतिमंत्रवाचनं विधत्ते (*abhiṣekakartuḥ śāntimantravācanaṃ vidhatte*) He prescribes the recitation of the peace mantra by the consecrator. अथासंद्यारोहणानंतरमेव (*athāsandyārohaṇānantarameva*) Then, immediately after the mounting of the seat, the other man who is to consecrate the kshatriya who has mounted it should have recited जलदेवतानां शांतिकरं मंत्रं वाचयेत् (*jaladevatānāṃ śāntikaraṃ mantraṃ vācayet*) the mantra that gives peace to the deities of the waters. क्षत्रियस्याग्रे स्वयं सकृदुक्त्वा तं क्षत्रियं पाठयेत् (*kṣatriyasyāgre svayaṃ sakṛduktvā taṃ kṣatriyaṃ pāṭhayet*) Having himself said it once before the kshatriya, he should make that kshatriya recite it. **NOTE**
+
+<!-- P3301156 -->
+He explains the peace mantra recited at the time of the consecration. After the king, the kshatriya, has sat on the seat in the manner stated before, the man (the priest) who recites the consecration mantra should himself say the mantra praising the deity of the waters and should also have the king say it.
+
+<!-- P3301157 -->
+शिवेन मा चक्षुषा पश्यतापः शिवया तन्वोपस्पृशत त्वचं मॆ (*śivena mā cakṣuṣā paśyatāpaḥ śivayā tanvopaspṛśata tvacaṃ mè*) सर्वा अग्नीरप्सुषदो हुवे वो मयि वर्चो बलवोजो निधत्तेति (*sarvā agnīrapsuṣado huve vo mayi varco balavojo nidhatteti*) "Look upon me, O waters, with a kindly eye; touch my skin with a kindly body. I call to you, all the fires that sit in the waters; place in me splendour, strength and vigour."
+
+<!-- P3301158 -->
+एतं शांतिमंत्रं दर्शयति (*etaṃ śāntimantraṃ darśayati*) He shows this peace mantra. हे आपो देवताः (*he āpo devatāḥ*) O deities of the waters, look upon me चक्षुषा मामवलोकयत (*cakṣuṣā māmavalokayata*) with an eye of kindly favour. तथा शिवया शांतया (*tathā śivayā śāntayā*) Likewise, with a kindly and peaceful body, त्वचमुपस्पृशत (*tvacamupaspṛśata*) touch my skin. Those who sit (sidanti) in the waters (apsu) are called apsushad. सर्वान्नो युष्मदर्थं हुव आह्वयामि (*sarvānno yuṣmadarthaṃ huva āhvayāmi*) I call all of you for your own sake. यूयमपि वर्चः शांतिं बलं शरीरबलं तत्कारणमोजक्ष मयि निधत्त सेपादयत (*yūyamapi varcaḥ śāntiṃ balaṃ śarīrabalaṃ tatkāraṇamojakṣa mayi nidhatta sepādayata*) You also place in me splendour, peace, strength, that is bodily strength, and vigour, its cause; bring it about. **NOTE**
+
+<!-- P3301159 -->
+The peace mantra is as follows (what is stated above is the meaning of the mantra): O all you deities, look on me with a gracious eye and save me. Likewise touch my body with your body (your strength), which is auspicious and peaceful. I invite (pray to and call) those who dwell in the water, for your pleasure. You also, being gracious to me, place in me splendour, that is bodily lustre, and bodily strength, and vigour (ojas), the cause of these; that is, bring them about. This is the meaning of the mantra.
+
+<!-- P3301160 -->
+नैतस्याभिषिषिचानस्याशांता आपो वीर्यं निर्हणन्निति (*naitasyābhiṣiṣicānasyāśāntā āpo vīryaṃ nirhaṇanniti*) The unappeased waters do not carry off the vigour of him who is being consecrated.
+
+<!-- P3301161 -->
+He praises this recitation of the peace mantra. अशांता उग्रा आपः (*aśāntā ugrā āpaḥ*) Unappeased waters are fierce. Likewise it is heard elsewhere: दिव्या नपोऽशांताः (*divyā napo 'śāntāḥ*) "The divine waters are unappeased." ताश्चाऽपः शांतिवाचनाभावेऽभिषिषिचानस्याभिषेकं प्राप्तस्यैतस्य क्षत्रियस्य वीर्यं निर्हरेयुर्विनाशयेयुः (*tāścā 'paḥ śāntivācanābhāve 'bhiṣiṣicānasyābhiṣekaṃ prāptasyaitasya kṣatriyasya vīryaṃ nirhareyurvināśayeyuḥ*) Those waters, if there were no recitation of the peace mantra, would carry off, that is destroy, the vigour of this kshatriya who has reached the consecration. सति तु शांतिसारे न निर्हणन्न्वैव विनाशयंतीत्यनेनाभिप्रायेण शांतिं वाचयेत् (*sati tu śāntisāre na nirhaṇannvaiva vināśayantītyanenābhiprāyeṇa śāntiṃ vācayet*) But when the essence of peace is there, they do not carry off, they do not destroy; with this intention he should have the peace mantra recited.
+
+<!-- P3301162 -->
+He praises the peace mantra stated above. The waters are said to be very fierce, of a cruel nature. It is said, "the divine waters are unappeased". Therefore, if the deities presiding over the waters are not praised and pacified with mantras that speak of peace, those waters will destroy the strength and valour of him who receives the consecration, that is, of the king, the kshatriya. Therefore, that the king's valour and other qualities may not be destroyed, the deity presiding over the waters should be praised by the recitation of the peace mantra.
+
+<!-- P3301163 -->
+---
+
+<!-- P3301164 -->
+English Translation
+
+<!-- P3301165 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये सप्तत्रिंशाध्याये द्वितीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye saptatriṃśādhyāye dvitīyaḥ khaṇḍaḥ*) Thus ends the second section (khanda) in the thirty-seventh chapter, in the commentary on the Aitareya Brahmana, the Light of the Meaning of the Veda of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3301166 -->
+Here the second section in the thirty-seventh chapter of the Aitareya Brahmana is completed.
+
+<!-- P3301167 -->
+अथ सप्तत्रिंशाध्याये तृतीयः खंडः (*atha saptatriṃśādhyāye tṛtīyaḥ khaṇḍaḥ*) Now the third section (khanda) in the thirty-seventh chapter.
+
+<!-- P3301168 -->
+The third section in the thirty-seventh chapter.
+
+<!-- P3301169 -->
+[The king is sprinkled with the peace mantras. Differences of opinion on the question whether the Bhuh and other utterances should be recited at that time or not.]
+
+<!-- P3301170 -->
+अथैनमुदुंबरशाखामंतर्धायाभिषिंचति (*athainamudumbaraśākhāmantardhāyābhiṣiñcati*) Then, having placed an udumbara branch between, he consecrates him.
+
+<!-- P3301171 -->
+अभिषेकप्रकारं विधत्ते (*abhiṣekaprakāraṃ vidhatte*) He prescribes the manner of the consecration. अथ शांतिवचनानंतरमेनं क्षत्रियमुदुंबरशाखामंतर्धाय (*atha śāntivacanānantaramenaṃ kṣatriyamudumbaraśākhāmantardhāya*) Then, after the recitation of the peace words, having placed an udumbara branch over this kshatriya, that is, having made a screen with the udumbara branch on his head, he should consecrate him with the water containing curds and the like, held in the cups (chamasa).
+
+<!-- P3301172 -->
+He explains the rite of consecration (the bathing). After the peace mantras have been recited in the manner stated before, the kshatriya king is seated on the udumbara seat, an udumbara twig is placed on his head, and one of the priests (rtvij) must consecrate him with water mixed with curds and other substances, from the chamasa vessel held in his hand. While consecrating he must recite certain mantras.
+
+<!-- P3301173 -->
+इमा आपः शिवतमा इमाः सर्वस्य भेषजीः (*imā āpaḥ śivatamā imāḥ sarvasya bheṣajīḥ*) इमा राष्ट्रस्य वर्धनीरिमा राष्ट्रभृतोऽमृताः (*imā rāṣṭrasya vardhanīrimā rāṣṭrabhṛto 'mṛtāḥ*) "These waters are most auspicious; these are the remedy of all; these increase the kingdom; these, immortal, bear the kingdom."
+
+<!-- P3301174 -->
+तिस्र ऋच एकं यजुर्व्याहृतयश्चैतेऽभिषेकमंत्राः (*tisra ṛca ekaṃ yajurvyāhṛtayaścaite 'bhiṣekamantrāḥ*) Three rks, one yajus and the utterances (vyahriti): these are the consecration mantras. तत्र प्रथमामृचमाह (*tatra prathamāmṛcamāha*) Of these he gives the first rk. आप इत्यनेन दध्यादिसर्वद्रव्याण्युपलक्ष्यंते (*āpa ityanena dadhyādisarvadravyāṇyupalakṣyante*) By the word "waters" all substances, curds and the rest, are indicated. इमा दध्यादिसहिता आपः सर्वस्य दारिद्र्यादिरोगस्य भेषजीरौषधरूपाः (*imā dadhyādisahitā āpaḥ sarvasya dāridryādirogasya bheṣajīrauṣadharūpāḥ*) These waters, together with curds and the rest, are remedies, of the nature of medicine, for every disease such as poverty. तथेमा आपो राष्ट्रस्य वर्धनीरभिवृद्धिहेतवोऽत एवेमा आपो राष्ट्रभृतो राष्ट्रधारिणः (*tathemā āpo rāṣṭrasya vardhanīrabhivṛddhihetavo 'ta evemā āpo rāṣṭrabhṛto rāṣṭradhāriṇaḥ*) Likewise these waters are the cause of the growth of the kingdom, and therefore these waters bear the kingdom, sustain it. हमृता विनाशरहिताः (*hamṛtā vināśarahitāḥ*) They are immortal, free from destruction.
+
+<!-- P3301175 -->
+There are three of those mantras. Of these the first is a rk mantra; the second is a yajus mantra; the third is the vyahritis. In the mantra above only the word "waters" is said. This word does not indicate water alone; it indicates water and also substances such as curds. This is the meaning of the rk. These waters, together with curds and other substances, are of a peaceful nature; and these waters are of the form of medicine that removes every kind of disease, poverty and other evils; and these waters are the cause of the growth of the kingdom (the country), that is, they make the kingdom flourish. Further, these waters alone do not themselves come to destruction.
+
+<!-- P3301176 -->
+याभिरिंद्रमभ्यषिंचत्प्रजापतिः सोमं राजानं वरुणं यमं मनुं (*yābhirindramabhyaṣiñcatprajāpatiḥ somaṃ rājānaṃ varuṇaṃ yamaṃ manuṃ*) ताभिरद्भिरभिषिंचामि त्वामहं राज्ञां त्वमधिराजो भवेह (*tābhiradbhirabhiṣiñcāmi tvāmahaṃ rājñāṃ tvamadhirājo bhaveha*) "With which waters Prajapati consecrated Indra, King Soma, Varuna, Yama and Manu, with those waters I consecrate you; be the overlord of kings here."
+
+<!-- P3301177 -->
+द्वितीयामृचमाह (*dvitīyāmṛcamāha*) He gives the second rk. पुरा प्रजापतिर्याभिर्दध्यादि सहिताभिरद्भिरिंद्रादीन भ्यषिंचत् (*purā prajāpatiryābhirdadhyādi sahitābhiradbhirindrādīna bhyaṣiñcat*) In former times Prajapati consecrated Indra and the others with waters together with curds and the like. हे क्षत्रिय ताभिरद्भिस्त्वामहमभिषिंचामि (*he kṣatriya tābhiradbhistvāmahamabhiṣiñcāmi*) O kshatriya, with those waters I consecrate you. त्वं चेह लोके राज्ञां सर्वेषामधिको राजा भव (*tvaṃ ceha loke rājñāṃ sarveṣāmadhiko rājā bhava*) And be you in this world a king superior to all kings.
+
+<!-- P3301178 -->
+He explains the meaning of the second rk. In former times Prajapati himself consecrated Indra, King Soma, Varuna, Yama, Manu and others with waters mixed with curds and other substances. O king, with those same auspicious waters I have consecrated you. By the power of this consecration live happily in this world as the overlord (the best of kings) of all kings; thus the priest who performs the consecration says.
+
+<!-- P3301179 -->
+महांतं त्वा महीनां सम्राजं चर्षणीनां (*mahāntaṃ tvā mahīnāṃ samrājaṃ carṣaṇīnāṃ*) देवी जनित्र्यजी (*devī janitryajī*) "You, great among the great, the emperor of men, the divine mother bore." **NOTE**
+
+<!-- P3301180 -->
+तृतीयावृचनूह (*tṛtīyāvṛcanūha*) He gives the third rk. जनत्री तवोत्पादिका मातृरूपा देवी त्वां महीनां महांतं महतामपि पुरुषाणां मध्येऽतिशययेन महांतं (*janatrī tavotpādikā mātṛrūpā devī tvāṃ mahīnāṃ mahāntaṃ mahatāmapi puruṣāṇāṃ madhye 'tiśayayena mahāntaṃ*) The goddess, the mother who begot you, bore you who are great among the great, exceedingly great even in the midst of great men; चर्षणीनां मनुष्याणां च सर्वेषां सम्राजं सम्यग्धर्मेण पालयितारं कृत्वाऽजीजनदुत्पादितवती (*carṣaṇīnāṃ manuṣyāṇāṃ ca sarveṣāṃ samrājaṃ samyagdharmeṇa pālayitāraṃ kṛtvā 'jījanadutpāditavatī*) having made you the emperor of all men (charshani), the protector of them by right law, she brought you forth. अथो भवदीया जनित्री माता स्वयं तदा पुण्यात्मा भूत्वोत्पादितवती (*atho bhavadīyā janitrī mātā svayaṃ tadā puṇyātmā bhūtvotpāditavatī*) And your mother who bore you, herself then having become virtuous, brought you forth.
+
+<!-- P3301181 -->
+He explains the meaning of the third mantra. O king, the goddess presiding over the waters, in the form of a mother, who gave you birth, has produced you, one who is the best among excellent and honoured men, and the lord of all the subjects in your kingdom, that is, one who protects the subjects with righteousness. Therefore that mother of yours is virtuous and auspicious.
+
+<!-- P3301182 -->
+देवस्य त्वा सवितुः प्रसवेऽश्विनोर्बाहुभ्यां पूष्णो हस्ताभ्यामग्नेस्तेजसा सूर्यस्य वर्चसेंद्रस्येंद्रियेणाभिषिंचामि बलाय श्रियै यशसेऽन्नाद्याय (*devasya tvā savituḥ prasave 'śvinorbāhubhyāṃ pūṣṇo hastābhyāmagnestejasā sūryasya varcasendrasyendriyeṇābhiṣiñcāmi balāya śriyai yaśase 'nnādyāya*) "At the impulse of the god Savitr, with the arms of the Ashvins, with the hands of Pushan, with the brilliance of Agni, the splendour of Surya, the power of Indra, I consecrate you for strength, fortune, fame and food."
+
+<!-- P3301183 -->
+तिस्र ऋचोऽभिधाय यजुर्दर्शयति (*tisra ṛco 'bhidhāya yajurdarśayati*) Having stated the three rks, he shows the yajus. हे क्षत्रिय सवितुः प्रेरकस्य परमेश्वरस्य प्रसवेऽनुज्ञायां सत्यां त्वामभिषिंचामि (*he kṣatriya savituḥ prerakasya parameśvarasya prasave 'nujñāyāṃ satyāṃ tvāmabhiṣiñcāmi*) O kshatriya, at the impulse of Savitr, the supreme Lord who impels, that is, with his permission, I consecrate you. केन साधनेन (*kena sādhanena*) By what means? अश्विनोर्देवयोः संबंधिभ्यां बाहुभ्यां न तु मदीयाभ्याम् (*aśvinordevayoḥ sambandhibhyāṃ bāhubhyāṃ na tu madīyābhyām*) By the arms belonging to the two gods Ashvins, not by my own. तथा पूष्णो देवस्य हस्ताभ्यां (*tathā pūṣṇo devasya hastābhyāṃ*) Likewise by the hands of the god Pushan; the arms are the part up to the wrist, shaped like a staff, and the hands are the forepart together with the fingers. तथाऽग्निसंबंधिना तेजसा शरीरकांत्या (*tathā 'gnisambandhinā tejasā śarīrakāntyā*) Likewise by the brilliance belonging to Agni, that is, bodily lustre; सूर्यस्य संबंधिना वर्चसा बाह्यप्रकाशेन (*sūryasya sambandhinā varcasā bāhyaprakāśena*) by the splendour belonging to Surya, that is, outer radiance; इंद्रसंबंधिनेंद्रियेण चक्षुरादिपाटवेन (*indrasambandhinendriyeṇa cakṣurādipāṭavena*) by the power belonging to Indra, that is, the keenness of the eye and the other senses. कस्मै प्रयोजनायायमभिषेकः (*kasmai prayojanāyāyamabhiṣekaḥ*) For what purpose is this consecration? तव शरीरबलाय (*tava śarīrabalāya*) For your bodily strength, श्रियै हस्त्यश्वादिसंपदे (*śriyai hastyaśvādisampade*) for fortune, that is, wealth of elephants, horses and the like, यशसे कीर्त्यै (*yaśase kīrtyai*) for fame, that is, renown, आन्नाद्यायान्नसमृद्धये (*ānnādyāyānnasamṛddhaye*) for food, that is, abundance of food.
+
+<!-- P3301184 -->
+After explaining the three rk mantras, he now explains the yajus mantra. O king, kshatriya, by the permission of the god Savitr, the impeller of all and the form of the Supreme Lord, I shall consecrate you. How? Although I perform the consecration, these hands of mine are of the very nature of the Ashvin deities. Therefore, joined with the arms of the Ashvin deities and the hands of the god Pushan, with the brilliance of Agni and the strength and other powers of Indra (that is, the power and capacities of these deities abide in my hands, the hands of the priest), I consecrate you, the king, with the auspicious waters stated above: to produce strength in your body, to increase wealth of elephants, horses and the like, to make fame known, and to bring happiness through increase of food and other provisions. This is the meaning of the mantra.
+
+<!-- P3301185 -->
+भूरिति यु इच्छेदिमुषोव प्रत्यन्नमुद्यादित्यथ (*bhūriti yu icchedimuṣova pratyannamudyādityatha*) यु इच्छेद्द्विपुरुषं भूर्भुव इत्यथ (*yu iccheddvipuruṣaṃ bhūrbhuva ityatha*) यु इच्छेत्रिपुरुषं वाऽप्रतिमं वा भूर्भुवः स्वरिति (*yu icchetripuruṣaṃ vā 'pratimaṃ vā bhūrbhuvaḥ svariti*) "Bhuh," if he wishes that he may eat food here; then, if he wishes for two generations, "Bhur bhuvah"; then, if he wishes for three generations or one without equal, "Bhur bhuvah svah." **NOTE**
+
+<!-- P3301186 -->
+अथ कामनाभेदेन व्याहृतीर्दर्शयति (*atha kāmanābhedena vyāhṛtīrdarśayati*) Now he shows the utterances according to differences of desire. योऽभिषेक्ता इममेवाभिषिच्यमानं क्षत्रियं प्रत्यसावन्नमद्यान्नीरोगो भवेदितीच्छेत्कामयेत (*yo 'bhiṣektā imamevābhiṣicyamānaṃ kṣatriyaṃ pratyasāvannamadyānnīrogo bhaveditīcchetkāmayeta*) The consecrator who wishes that this kshatriya being consecrated shall eat food and be free from disease, तं भूरिति व्याहृत्याऽभिषिंचेत् (*taṃ bhūriti vyāhṛtyā 'bhiṣiñcet*) should consecrate him, uttering the vyahriti "Bhuh". अथ योऽभिषेक्ता पुत्रपौत्राभ्यां सहितमिमं क्षत्रियं प्रत्यन्नमद्यादिति कामयेत (*atha yo 'bhiṣektā putrapautrābhyāṃ sahitamimaṃ kṣatriyaṃ pratyannamadyāditi kāmayeta*) Then, if the consecrator wishes that this kshatriya, together with his son and grandson, shall eat food, तदानीं भूर्भुव इति व्याहृतिद्वयेनाभिषिंचेत् (*tadānīṃ bhūrbhuva iti vyāhṛtidvayenābhiṣiñcet*) then he should consecrate him with the two vyahritis "Bhur bhuvah". अथ योऽभिषेक्ता पुत्रपौत्रप्रपौत्रैस्त्रिभिः पुरुषैर्युक्तमिमं क्षत्रियमिच्छेत्पुरुषत्रयपर्यंतं जीवित्वा सुखेनान्नमद्यादिति कामयेत (*atha yo 'bhiṣektā putrapautraprapautraistribhiḥ puruṣairyuktamimaṃ kṣatriyamicchetpuruṣatrayaparyantaṃ jīvitvā sukhenānnamadyāditi kāmayeta*) Then, if the consecrator wishes that this kshatriya, joined with son, grandson and great-grandson, three persons, shall live to the end of three generations and eat food in comfort, अथ वा तमेतमुप्रतिमं स्वतुल्यक्षत्रियांतररहितं कुर्यामिति कामयेत (*atha vā tametamupratimaṃ svatulyakṣatriyāntararahitaṃ kuryāmiti kāmayeta*) or if he wishes "I would make him without an equal, without another kshatriya like himself", तदानीं भूर्भुवः स्वरिति व्याहृतित्रयेणाभिषिंचेत् (*tadānīṃ bhūrbhuvaḥ svariti vyāhṛtitrayeṇābhiṣiñcet*) then he should consecrate him with the three vyahritis "Bhur bhuvah svah".
+
+<!-- P3301187 -->
+If the priest who performs the consecration of the king wishes that the king should live happily, healthy and eating food, he should then utter the single vyahriti "Bhuh" and consecrate him. Or, if he wishes that the king should live happily with his sons and grandsons, then he should consecrate him with the two vyahritis "Bhur bhuvah". Or, if he wishes that the king should live long and happily together with his sons, grandsons and great-grandsons (children, grandchildren, great-grandchildren and so on), then he should consecrate the king reciting the three vyahritis "Bhur bhuvah svah". Besides, if he wishes that the king should live without any kshatriya sons equal to himself (the priest), then also he should consecrate him with the three vyahritis "Bhur bhuvah svah".
+
+**Progress note:** Done through PDF page 275
