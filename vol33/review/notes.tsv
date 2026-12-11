@@ -165,16 +165,16 @@ P3301846	ಕೀ- ಪೃಶಾಯ: garbled; the sense assumed is the dative of Ka
 P3301846	ಮುಪ್ರ್ವುರ್ತಾಃ: garbled; the sense assumed is "died"
 P3301846	ಮಹತ್ಪ್ರಾಷ್ಮಂ (ಥಂ): a correction in brackets is printed after the word
 P3301848	the paragraph begins with the numeral 25, which seems to be a stray page number
+P3301908	tail ಗ್ರ after ಗೌರ್ವೈ ದೇವತಾ 22 – 1 is a stray fragment; where the number is missing or the index entry cut off, the Kannada gives no entry
 P3301917	unparsed text: ತತ್ತದಿತೀ ೩	34–4
 P3301917	unparsed text: ತತ್ತದಿತೀ ೩	34–7
 P3301917	unparsed text: ತತ್ತದಿತೀ ೩	37–2
 P3301921	unparsed text: ತಂ ವಿಶ್ವೇ ದೇವಾಃ	e4 – 4
+P3301921	the entry ತಂ ವಿಶ್ವೇ ದೇವಾಃ has the number printed e4 – 4; the chapter number is not readable
 P3301922	unparsed text: 27
 P3301923	unparsed text: ತಾಭಿರ್ಯಥುಷ್ಮಾ … – 4
-P3301935	unparsed text at the end: ದ
-P3301908	tail ಗ್ರ after ಗೌರ್ವೈ ದೇವತಾ 22 – 1 is a stray fragment; where the number is missing or the index entry cut off, the Kannada gives no entry
-P3301921	the entry ತಂ ವಿಶ್ವೇ ದೇವಾಃ has the number printed e4 – 4; the chapter number is not readable
 P3301923	the entry ತಾಭಿರ್ಯಥುಷ್ಮಾ has a lost chapter number (… – 4)
+P3301935	unparsed text at the end: ದ
 P3301974	section number of this entry is lost in the Kannada after chapter 3
 P3301977	text left after the last entry: ವ
 P3301987	section number of this entry is lost in the Kannada after chapter 10
@@ -376,23 +376,41 @@ P3302912	the bracketed variant (ಸ್ವಯಮೇವ್ವಾಽರ್ಭ– �
 P3302915	ಚಕ್ರದ್ವಯೇನಾ (ಯುವು) ನಿರ್ವಾಹಕಂ ಯತ್ರ: the Kannada here is garbled, so the sense of the sentence about the third wheel is given only approximately
 P3302919	the Kannada of this last sentence is garbled (ತ್ರಿನೃತತ್ವಾದಹ್ನೋಬಹುರೂಪತ್ವಮುತಃ), the sense is given only roughly
 P3302926	the Kannada has garbled words near the end (ದು ಮೂಲಣ ಪ್ರಕೃತಿ…, ಈ ಸವು ರೂಪೂಕ ಸಮೃದ್ಧ)
-P3302938	ಶ್ರೀ … ಋ. ಸಂ ೧–೯೪–೧) : the opening bracket of the reference is lost
-P3302939	the Kannada has a lost passage in ರೂಪ…ಹ್ನೋ ರೂಪಮ್
-P3302941	ಹದಿನ…ವು : the number word has a lost letter
+P3302937	ತತ್ತೇನಕ…ರೇನ : the word before ಕ್ಷೇಮಪ್ರಾಪ್ತಿಮೇವ has lost letters, so the connecting phrase is uncertain
+P3302938	ಋ. ಸಂ ೧–೯೪–೧) : the closing bracket stands without its opening bracket
+P3302939	ರೂಪ…ಹ್ನೋ ರೂಪಮ್ : letters are lost between ರೂಪ and ಹ್ನೋ; the repeated phrase is uncertain
+P3302940	(ರ್ಥಶ್ಚ) : a bracketed variant ending with ಶ್ಚ ('and') stands after the last word; the question is whether it replaces ರ್ಥಃ
+P3302941	ಹದಿನ…ವು : the number word has a lost letter, so the number is not certain
+P3302958	ತಥಾವಿಧಃಯಾ : this word before ಬ್ರಹ್ಮವಿದ್ಯಾಯಾ is garbled (perhaps ತಥಾವಿಧಾಯಾ, 'of such a kind'), so it is not copied
+P3302959	ಬೃ-೩-೬…-೨೬… : the reference has lost digits, so no number is given
+P3302961	ಮುಂ-೨-೨-೬…. : the last number has a lost digit, so it is not completed
 P3302962	ಉಪಸಿಷತ್ಪದವು : the Kannada has ಉಪಸಿಷತ್ for ಉಪನಿಷತ್
-P3302967	ಮುಃ–೩–೩…–೨ : the reference has a lost digit; ಇಸುವುದಿಲ್ಲ : word garbled
-P3302969	ಉಚ್ಛ…ತಿ : word with a lost letter
-P3302971	ಕಾವ್ಯ for ಕಾಮ್ಯ (desire-prompted) appears twice in the Kannada, and ತಪ್ಪು in ಎಂದು ತಪ್ಪು ಶಾಸ್ತ್ರದಲ್ಲಿ is doubtful
-P3302978	ಅಪೇಕ್ಷಿತವಾ…ಯೆಂದು : lost letter; ಪಿಧಿಸಿಷೇಧಾಶಾಸ್ತ್ರಗಳೂ : garbled, probably ವಿಧಿನಿಷೇಧ
-P3302983	this verse passage is garbled in several places (ಅಕ್ಷಾದಿಃನಾಂ, ಸಾನುಗ್ರ್ಯಖಿಲಮಾನಾನಿ, ತಜ್ಞಾ ಧೀರತ್ರ, ಬ್ರಹ್ಮಣ್ಯಕ್ಷಾದಿನೂಸತ್ವಮ್); the English gives the sense only roughly
-P3302984	ಶ್ರೋ…ತ್ಯಣಾಂ : word garbled, probably ಶ್ರೋತೃಣಾಂ (the hearers); the Kannada text cuts off here as printed in this paragraph
-P3302985	the paragraph is garbled in several words (ಹೇಳುವುತ್ತೀ, ಮೋಷಅಂದರೆ, ಚಾಕಚಿಕ್ಯ ಮೋಷದಿಂದ, ನಿರೂಪ)
-P3302987	ಆಗಃಮಿ : lost letters; ಉಪವೇಶಿಸುತ್ತಾರೆ : probably ಉಪದೇಶಿಸುತ್ತಾರೆ
+P3302967	ಇಸುವುದಿಲ್ಲ : this word in 'ಯಾವ ಸುಖ ದುಃಖಗಳೂ ಇಸುವುದಿಲ್ಲ' is garbled, so the sense 'there is not (any)' is taken from the context
+P3302967	ಮುಃ–೩–೩…–೨ : the reference has a lost digit, so only the number 3 and the last number 2 are certain
+P3302969	ಶಾಸ್ತ್ರಾಜ್ಞನ್ಮಾಂತರಕೃತಾನಾಂ : this part of the sentence is garbled (perhaps ಶಾಸ್ತ್ರಾತ್, ಜನ್ಮಾಂತರಕೃತಾನಾಂ), so the sense is taken from the Kannada explanation that follows
+P3302969	ಉಪಯೋಗಉಚ್ಛ…ತಿ : the verb after ಉಪಯೋಗ has a lost letter, so it is not copied; the sense 'is stated' is taken from the context
+P3302969	ಬಃ ಬಂಧಪ್ರಯಾಸಪ್ರಸಂಗಾತ್ : the letters ಬಃ before ಬಂಧ are stray; the Kannada explanation reads ಬಕಬಂಧನ ಪ್ರಯಾಸ
+P3302971	ಕಾವ್ಯ for ಕಾಮ್ಯ (desire-prompted) appears twice in this paragraph; the second ಕಾವ್ಯ is taken as ಕಾಮ್ಯ as well
+P3302971	ತಪ್ಪು in ಎಂದು ತಪ್ಪು ಶಾಸ್ತ್ರದಲ್ಲಿ is doubtful; the sentence is read as 'the statement that they have no fruit is wrong, since scripture states a fruit'
+P3302976	ಪ್ರ- ತಿ ಸಾಧ್ಯಪ್ರತಿಪಾದಕತ್ವಮೇವ : the syllable ಪ್ರತಿ before ಸಾಧ್ಯ looks stray; the Kannada explanation reads ಪ್ರತಿಪಾದ್ಯ ಪ್ರತಿಪಾದಕಭಾವ
+P3302978	ಅಪೇಕ್ಷಿತವಾ…ಯೆಂದು : the word has a lost letter, so the objection is given as the sense requires
+P3302978	ಪಿಧಿಸಿಷೇಧಾಶಾಸ್ತ್ರಗಳೂ and ಬಾಧಕಪಿಲ್ಲ : garbled, probably ವಿಧಿನಿಷೇಧಶಾಸ್ತ್ರಗಳೂ and ಬಾಧಕವಿಲ್ಲ
+P3302979	ಅತ ಏನಾಸ್ಯತ್ರೋಕ್ತಂ : probably ಅತ ಏವಾನ್ಯತ್ರೋಕ್ತಂ ('said elsewhere'), as the same phrase reads two paragraphs later
+P3302980	ಯತ್ರಮೂತುಮರ್ಹಂ : the first words are garbled, perhaps ಯತ್ರ ಮಾತುಮರ್ಹಂ, so the sense 'fit to be known' is taken from the context
+P3302982	ಮೂನತಃ : garbled, perhaps ಮಾನತಃ ('by a means of knowledge')
+P3302983	this verse passage is garbled in several places (ಅಜ್ಞಾದೇಹಕಮ್, ಅಕ್ಷಾದಿಃನಾಂ, ಸಾನುಗ್ರ್ಯಖಿಲಮಾನಾನಿ, ತಜ್ಞಾ ಧೀರತ್ರ, ಬ್ರಹ್ಮಣ್ಯಕ್ಷಾದಿನೂಸತ್ವಮ್); the English gives the sense only roughly
+P3302984	ಮೂಢಾನ್ರ್ಯಸ್ಯನನ್ಯಲಭ್ಯತ್ವೋಪನ್ಯಾಸಾತ್ : garbled; the sense is taken from the Kannada explanation, which says it was stated for the deluded
+P3302984	ಶ್ರೋ…ತ್ಯಣಾಂ : word garbled, probably ಶ್ರೋತೃಣಾಂ (the hearers); ಸದ್ಭಾವಃದ್ವ್ಯಾಖ್ಯಾತುಂ and ತತ್ರಾಃದೌ are also garbled
+P3302985	the paragraph is garbled in several words (ಹೇಳುವುತ್ತೀ, ಮೋಷಅಂದರೆ, ಚಾಕಚಿಕ್ಯ ಮೋಷದಿಂದ, ನಿರೂಪ); the English gives the sense of the verses of the preceding paragraph
+P3302987	ಆಗಃಮಿ : lost letters, read as ಆಗಾಮಿ ('future'); ಉಪವೇಶಿಸುತ್ತಾರೆ : probably ಉಪದೇಶಿಸುತ್ತಾರೆ ('teaches'); ಆತೀತ for ಅತೀತ
 P3302990	ಉಭಯು, ಬ್ರಹ್ಮಪದದಿಾಂದ : garbled letters; ಆತೀತ for ಅತೀತ
-P3302993	ತನ್ನಾಕೀ…ಪಾತ್ : the quoted word has a lost letter
-P3302997	the Kannada has a stray numeral ೧ in the middle of the verse
-P3303002	the Kannada has repeated words (ಮೂರು ರೀತಿಯಾದ ಜನರು ... three times) and the sentence on the third mass (the serpents) seems to have lost its words
-P3303009	the paragraph has a stray 41 before ಚತುರ್ಥಪಾದಂ, and ಅಪಿ, ಸತ್ಕಃ/ಸತ್ಕೋ are garbled
+P3302992	ಶಾಸ್ತ್ರಾಂತರಸದ್ಧೇ and ಪೂರ್ವೋಕ್ತಮಾರ್ಗಾತ್ಮಯಃ : garbled words, so the sense is taken from the Kannada explanation
+P3302993	‘ತನ್ನಾಕೀ…ಪಾತ್ : the quoted word has a lost letter, so it is not copied; it corresponds to 'one should not transgress that'
+P3302997	the Kannada has a stray numeral ೧ in the middle of the verse, between ಯ and ನ್ಯಾ, so the joined word is not copied
+P3303001	ವಂಗಾ ವಸಗತಾ ಪೃಕ್ಷಾ ಅಪಗಧಾ : garbled (the Kannada explanation reads ವನಂಗತಾಃ ವಂಗಾಃ and ಅವಗಧಾಃ), so the English follows the Kannada explanation
+P3303002	the Kannada has repeated words (ಮೂರು ರೀತಿಯಾದ ಜನರು three times), and the sentence on the third mass (the serpents) seems to have lost its words
+P3303003	ನ್ಯಗ್ನ್ಯಾ : the first word is doubtful (perhaps the ಅನ್ಯಾ of the mantra joined to ಅಗ್ನಿ), so the English follows the mantra
+P3303009	the paragraph has a stray 41 before ಚತುರ್ಥಪಾದಂ, and ಅಪಿ, ಸತ್ಕಃ/ಸತ್ಕೋ are garbled, so those words are not given in the English
 P3303016	the paragraph is cut off at the end (ಅಂಗವಬದ್ಧ.), continuing in the next paragraph
 P3303025	Kannada ನೈಷ್ವಿ (ಜ್…ೈ) ಕೀ ಮತಿಃ: letters lost in the bracket; the last words of the line are not copied or translated further.
 P3303030	Kannada ಪ್ರ…ಲ್ಯ: letters lost; rendered "greater force" from the sense, in "ಶ್ರುತಿಗೇ ಪ್ರ…ಲ್ಯವಿರುವುದರಿಂದ".

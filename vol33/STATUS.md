@@ -4,7 +4,7 @@ Source: 7 scanned PDFs (1057 pages) of the 1949-52 Kannada edition (Sayana's com
 
 ## What exists
 - **Transcription:** `vol33/work/scan_pages/p0001.md … p1057.md` (all 1057 pages), side list of doubts `vol33/work/doubts/` (not present for pages 7-45, 100-102, which were done before the side list existed). One reader per page; 567 `[?]` marks; no Devanagari typed (11 pages with the Devanagari avagraha sign were changed to the Kannada avagraha by script, commit 43dfdbbd9).
-- **Translation:** `vol33/Aitareya_Vol33_English_Translation.md`, 180 of 180 windows (`python3 tools/nk/nk.py audit 33`), one progress note ("Done through PDF page 1057"), `nk.py recheck 33` = 0 problems. 924 `**NOTE**` marks = 924 rows of `vol33/review/notes.tsv`.
+- **Translation:** `vol33/Aitareya_Vol33_English_Translation.md`, 180 of 180 windows (`python3 tools/nk/nk.py audit 33`), one progress note ("Done through PDF page 1057"), `nk.py recheck 33` = 0 problems. 942 `**NOTE**` marks = 942 rows of `vol33/review/notes.tsv`.
 - Tool: `tools/nk/nk.py` (copied from the Nirukta branch; adapted: work name, `[?]` replaced by `…` in the source given to the translator, printed-English paragraphs left out).
 
 ## Decisions made without the user (defaults)
@@ -15,7 +15,7 @@ Source: 7 scanned PDFs (1057 pages) of the 1949-52 Kannada edition (Sayana's com
 ## Known weaknesses (honest)
 - **No independent reader** has checked the transcription or the English. Many scan readings are at 40-65% (ma/va, ā/ū, digits in references and running heads, faded small print); see the weak-page list below. The second-reader/vote pass (`scan_repair.py`) has not been run.
 - The gates check structure (copies match kn.md letter for letter, digits are in the Kannada, no remarks, no Devanagari/IAST typed), not sense. English for garbled Sanskrit and Kannada rests on the commentary's sense.
-- **Windows 103-106** were built by an agent with a scripted sentence split; copies may sit under a neighbouring sentence's English; they should be redone by hand (`review/repair_log.md`).
+- **Windows 103-106** were first built by script and then redone by hand (commit after the merge); still weak: P3302983, P3302984, P3303001 (garbled Sanskrit) and four colophon paragraphs with padding copies.
 - **Window 173** is one huge paragraph with copies placed in rough order; windows 169-173 contain copies added only to satisfy the danda gate.
 - Other places listed in `review/repair_log.md`: P3302625 (NOTE with a wrong premise), P3304069 ("matararn rehi"), P3304552 (loose English), P3301908/P3301921/P3301923 index fragments, dropped index fragments in w0066/w0067.
 - Printed references that disagree with each other are kept as printed with NOTEs; many abbreviations were expanded by the agents' own reading.

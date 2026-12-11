@@ -34,3 +34,4 @@ batch 33 (windows 163-167)
 batch 34 (windows 168-173, six)
 batch 35 (windows 174-178)
 batch 36 (windows 179-180)
+redo windows 103-106: 271913 tokens
