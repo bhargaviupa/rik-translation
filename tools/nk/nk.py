@@ -166,7 +166,7 @@ def done(n, wd, note=''):
         with open(os.path.join(P['review'], 'notes.tsv'), 'a', encoding='utf-8') as f:
             for i, q in notes: f.write(f'{i}\t{q}\n')
     subprocess.run(['git', 'add', '-f', P['en'], P['review'], wd], cwd=ROOT)
-    subprocess.run(['git', 'commit', '-qm', f"Nirukta Vol {n}: window {k} (PDF pp. {w[0]['p0']}-{w[-1]['p1']}) {note}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01CtcBQU9fhhWSHdfh1kPHLv"], cwd=ROOT)
+    subprocess.run(['git', 'commit', '-qm', f"{wname(n)[0]} Vol {n}: window {k} (PDF pp. {w[0]['p0']}-{w[-1]['p1']}) {note}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01CtcBQRDtsF3NoPxUgWfH8U"], cwd=ROOT)
     r = subprocess.run(['git', 'push', '-q', 'origin', 'HEAD'], cwd=ROOT, capture_output=True, text=True)
     print('VERIFIED' if r.returncode == 0 else 'PUSH FAILED ' + r.stderr[-200:], f'window {k}')
 
