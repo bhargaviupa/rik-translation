@@ -4270,4 +4270,128 @@ After reciting the above mantra he should descend from the throne. The meaning o
 <!-- P3301262 -->
 आनेन मंत्रेण क्रियमाणं प्रत्यवरोहं प्रशंसति (*ānena mantreṇa kriyamāṇaṃ pratyavarohaṃ praśaṃsati*) He praises the descent made with this mantra. यः क्षत्रियः उक्ताभिषेकादूर्ध्वमनेन मंत्रेण प्रत्यवरोहति स पुरुषोऽभिषेकस्यांते धनिक त्वादिना सर्वेण रूपेण प्रतिष्ठितो भवति (*yaḥ kṣatriyaḥ uktābhiṣekādūrdhvamanena mantreṇa pratyavarohati sa puruṣo 'bhiṣekasyānte dhanika tvādinā sarveṇa rūpeṇa pratiṣṭhito bhavati*) The kshatriya who, after the stated consecration, descends with this mantra, that man at the end of the consecration becomes established in every form, such as wealth. एतस्मिन्सर्वस्मिन् द्याव्यापृथिव्यादिके प्रतिष्ठितो भवति (*etasminsarvasmin dyāvyāpṛthivyādike pratiṣṭhito bhavati*) He becomes established in all this, heaven, earth and the rest. उत्तरेत्यादि पूर्ववद्योजनीयम् (*uttaretyādi pūrvavadyojanīyam*) "Uttara" and the rest are to be construed as before.
 
-**Progress note:** Done through PDF page 289
+<!-- done W0049 (PDF pp. 289-296) -->
+<!-- P3301263 -->
+He explains the manner of descending from the throne (the seat). The kshatriya sacrificer who after the consecration descends reciting the mantra stated above lives happily after the consecration, endowed with all wealth and other excellent things. In this world and in the other world he obtains all things he desires and is happy. In this world he obtains abundant wealth and sovereignty over a country with excellent subjects, and rejoices.
+
+<!-- P3301264 -->
+एतेन प्रत्यवरोहेण प्रत्यवरुह्योपस्थं कृत्वा प्राजासीनो नमो ब्रह्मणे नमो ब्रह्मणे नमो ब्रह्मण इति त्रिष्कृत्वो ब्रह्मणे नमस्कृत्य वरं ददामि जित्या अभिजित्यै विजित्यै संजित्या इति वाचं विसृजते (*etena pratyavaroheṇa pratyavaruhyopasthaṃ kṛtvā prājāsīno namo brahmaṇe namo brahmaṇe namo brahmaṇa iti triṣkṛtvo brahmaṇe namaskṛtya varaṃ dadāmi jityā abhijityai vijityai sañjityā iti vācaṃ visṛjate*) Having descended with this descent, having made the sitting posture, sitting facing east, having bowed three times to Brahman, "Homage to Brahman, homage to Brahman, homage to Brahman," he releases his speech with: "I give a boon, for victory, for conquest, for triumph, for complete victory."
+
+<!-- P3301265 -->
+प्रत्यवरोहादूर्ध्वं कर्तव्यं विधत्ते (*pratyavarohādūrdhvaṃ kartavyaṃ vidhatte*) He prescribes what is to be done after the descent. प्रत्यवरूह्येति दीर्घश्छांदसः (*pratyavarūhyeti dīrghaśchāndasaḥ*) The long vowel in "pratyavaruhya" is Vedic usage. पूर्वोक्तेन प्रत्यवरोहमंत्रेण प्रत्यवरूह्य भूमावुपस्थमासनविशेषं कृत्वा प्राङ्मुख आसीनो नमस्कारमंत्रं त्रिः पठित्वा वरमित्यादिमंत्रेण वाचं विसृजेत् (*pūrvoktena pratyavarohamantreṇa pratyavarūhya bhūmāvupasthamāsanaviśeṣaṃ kṛtvā prāṅmukha āsīno namaskāramantraṃ triḥ paṭhitvā varamityādimantreṇa vācaṃ visṛjet*) Having descended with the descent mantra stated before, having made a special posture on the ground, sitting facing east, having recited the mantra of homage three times, he should release his speech with the mantra beginning "varam". वाग्विसर्गो लौकिकव्यवहारः (*vāgvisargo laukikavyavahāraḥ*) Release of speech is ordinary worldly conversation. जितिर्जयमात्रम् (*jitirjayamātram*) Jiti is mere victory. अभितः सर्वेषु देवेषु जितिरभिजितिः (*abhitaḥ sarveṣu deveṣu jitirabhijitiḥ*) Abhijiti is victory on all sides, among all the gods. प्रबलदुर्बलशत्रूणां तारतम्येन विविधो जयो विजितिः (*prabaladurbalaśatrūṇāṃ tāratamyena vividho jayo vijitiḥ*) Vijiti is manifold victory over strong and weak enemies according to degree. पुनःशत्रुत्वराहित्याय सम्यग्जयः संजितिः (*punaḥśatrutvarāhityāya samyagjayaḥ sañjitiḥ*) Samjiti is complete victory, so that there is no enmity again. एतत्सिद्ध्यर्थं ब्राह्मणाय वरं गां ददामि (*etatsiddhyarthaṃ brāhmaṇāya varaṃ gāṃ dadāmi*) For the accomplishment of this I give the Brahmana a boon, a cow.
+
+<!-- P3301266 -->
+He tells the duty to be done after descending from the seat. After descending from the throne he should sit on the ground facing east and utter three times the mantra "namo brahmane" (homage to the Supreme Brahman). Then, as stated further on, he should say: "To remove all obstacles (abhijityai), to conquer all enemies (vijityai), to conquer the many kinds of enemies differing as strong, weak and so on (samjityai), and to conquer them utterly so that enemies may not raise their heads again, I give a boon to the Brahmana, that is, what he needs, namely a cow." Having said that, he should sit silent without speaking further.
+
+<!-- P3301267 -->
+स यन्नमो ब्रह्मणे नमो ब्रह्मणे नमो ब्रह्मण इति त्रिष्कृत्वो ब्रह्मणे नमस्करोति ब्रह्मण एव तत्क्षत्रं वशमेति तद्यत्र वै ब्रह्मणः क्षत्रं वशमेति तद्राष्ट्रं समृद्धं तद्वीरवाहास्मिन्विरो जायते (*sa yannamo brahmaṇe namo brahmaṇe namo brahmaṇa iti triṣkṛtvo brahmaṇe namaskaroti brahmaṇa eva tatkṣatraṃ vaśameti tadyatra vai brahmaṇaḥ kṣatraṃ vaśameti tadrāṣṭraṃ samṛddhaṃ tadvīravāhāsminviro jāyate*) That he bows three times to Brahman, "Homage to Brahman, homage to Brahman, homage to Brahman": thereby the kshatra comes under the power of Brahman; where kshatra comes under the power of Brahman, that kingdom prospers, and in it a hero is born.
+
+<!-- P3301268 -->
+नमस्कारमंत्रं प्रशंसति (*namaskāramantraṃ praśaṃsati*) He praises the mantra of homage. सक्षत्रियो मंत्रेण नमस्करोतीति यदस्ति तेन ब्रह्मणो ब्राह्मणस्यैव क्षत्रियजातिर्वशमेति (*sakṣatriyo mantreṇa namaskarotīti yadasti tena brahmaṇo brāhmaṇasyaiva kṣatriyajātirvaśameti*) In that the kshatriya bows with the mantra, thereby the kshatriya class comes under the power of the Brahman, the Brahmana. तेन ब्राह्मणाधीनत्वेन तद्राष्ट्रं सर्ववसुसमृद्धं वीरपुरुषोपेतं च भवति (*tena brāhmaṇādhīnatvena tadrāṣṭraṃ sarvavasusamṛddhaṃ vīrapuruṣopetaṃ ca bhavati*) By that dependence on the Brahmana, that kingdom becomes rich in all wealth and endowed with heroic men. अस्मिन् क्षत्रिये वीर्य पुरुष आजायते (*asmin kṣatriye vīrya puruṣa ājāyate*) In this kshatriya a vigorous son is born.
+
+<!-- P3301269 -->
+He explains the mantra of homage. The kshatriya sacrificer bows three times to the Supreme Brahman as stated above. Thereby he makes his kshatriya splendour subject to Brahman and offers it up. By thus placing his whole self under Brahman, his whole kingdom increases in happiness and prosperity. The whole realm becomes prosperous with heroic men, and to him (the king) a heroic son is born.
+
+<!-- P3301270 -->
+अथ यद्वरं ददामि जित्या अभिजित्यै विजित्यै संजित्या इति वाचं विसृजत एतद्वै वाचो जितं यद्ददामीत्याह यदेव वाचो जितां (*atha yadvaraṃ dadāmi jityā abhijityai vijityai sañjityā iti vācaṃ visṛjata etadvai vāco jitaṃ yaddadāmītyāha yadeva vāco jitāṃ*) Now, that he releases his speech with "I give a boon, for victory, for conquest, for triumph, for complete victory": this is the victory of speech, that he says "I give"; whatever is the victory of speech, 3 **NOTE** तस्य इदमनु कर्म संतिष्ठाता इति (*tasya idamanu karma santiṣṭhātā iti*) "after it let this rite be completed."
+
+<!-- P3301271 -->
+वरदानमंत्रं प्रशंसति (*varadānamantraṃ praśaṃsati*) He praises the mantra of the boon-giving. वरमित्यादिमंत्रेण वाचं विसृजत इति यदस्ति तस्मिन्मंत्रस्वरूपे ददामीति यदाह (*varamityādimantreṇa vācaṃ visṛjata iti yadasti tasminmantrasvarūpe dadāmīti yadāha*) In that he releases his speech with the mantra beginning "varam", in that mantra he says "I give". एतदेव वाक्संबंधि जितं जयः (*etadeva vāksambandhi jitaṃ jayaḥ*) This is itself the victory connected with speech. यदेव वाचो जितमस्ति (*yadeva vāco jitamasti*) Whatever there is of the victory of speech. पूजार्थो जितामिति दीर्घः (*pūjārtho jitāmiti dīrghaḥ*) The long vowel in "jitam" (written jita) is for honour. तद्वाग्जयरूपं मे मदीयमिदं कर्मानुसृत्य संतिष्ठात्वै समाप्तं भवति सम्यगवतिष्ठतामिति तस्य मंत्रस्याभिप्रायः (*tadvāgjayarūpaṃ me madīyamidaṃ karmānusṛtya santiṣṭhātvai samāptaṃ bhavati samyagavatiṣṭhatāmiti tasya mantrasyābhiprāyaḥ*) The intention of the mantra: that victory of speech, this rite of mine, following it, is completed; let it stand well.
+
+<!-- P3301272 -->
+He praises the boon-giving mantra. The boon-giving mantra is this: when he says "he releases his speech", while saying the sentence that is of the form of the mantra, to stop it right there. This is called the victory connected with the sentence. Here, out of respect, the word "jitam" is pronounced long as "jita". Thus the victory of speech has been completed; that is, the intention is that the saying of the mantra has been brought to an end.
+
+<!-- P3301273 -->
+विसृज्य वाचमुपोत्थायाऽऽहवनीये समिधमभ्यादधाति (*visṛjya vācamupotthāyā ' 'havanīye samidhamabhyādadhāti*) Having released his speech and risen, he places a fuel stick on the ahavaniya fire.
+
+<!-- P3301274 -->
+समिदाधानं विधत्ते (*samidādhānaṃ vidhatte*) He prescribes the placing of the fuel stick. उक्तेन प्रकारेण वाज्नियमं परित्यज्य तस्मादासनादुत्थितो वक्ष्यमाणमंत्रेणाऽऽहवनीये समिधं प्रक्षिपेत् (*uktena prakāreṇa vājniyamaṃ parityajya tasmādāsanādutthito vakṣyamāṇamantreṇā ' 'havanīye samidhaṃ prakṣipet*) In the manner stated, having given up the restraint of speech, rising from that seat, he should cast a fuel stick on the ahavaniya with the mantra about to be stated.
+
+<!-- P3301275 -->
+After finishing the restraint of speech as stated above, he must rise from the seat on which he sat, come down, recite the mantra stated hereafter and put a fuel stick into the ahavaniya fire.
+
+<!-- P3301276 -->
+समिदसि संवेंक्ष्वेंद्रियेण वीर्येण स्वाहेति (*samidasi saṃveṅkṣvendriyeṇa vīryeṇa svāheti*) "You are the fuel stick; unite with sense-power and vigour. Svaha."
+
+<!-- P3301277 -->
+तं मंत्र दर्शयति (*taṃ mantra darśayati*) He shows that mantra. हे काष्ठ त्वं समिदसि समिंधनसाधनमसि (*he kāṣṭha tvaṃ samidasi samindhanasādhanamasi*) O stick of wood, you are the fuel stick, you are the means of kindling. स च गत्यर्थः (*sa ca gatyarthaḥ*) And that root has the sense of going. उशब्दोऽनर्थकः (*uśabdo 'narthakaḥ*) The syllable u is without meaning. इंद्रियपाटवेन शरीरसामर्थ्येनच सम्वेंक्ष्वसंयोजय त्वदर्थं स्वाहुतमिदमस्तु (*indriyapāṭavena śarīrasāmarthyenaca samveṅkṣvasaṃyojaya tvadarthaṃ svāhutamidamastu*) Unite with keenness of the senses and bodily power; for your sake, let this be well offered. **NOTE**
+
+<!-- P3301278 -->
+समिदसि संवेंक्ष्वेंद्रियेण वीर्येण स्वाहा (*samidasi saṃveṅkṣvendriyeṇa vīryeṇa svāhā*) This is the mantra. O stick of wood, you are the means of kindling the fire; the meaning is: increase the sense-power, that is, the procreative capacity, of the sacrificer who offers you in the fire with the cry svaha.
+
+<!-- P3301279 -->
+इंद्रियेणैव तद्वीर्येणात्मानमंततः समर्थयति (*indriyeṇaiva tadvīryeṇātmānamantataḥ samarthayati*) Thereby, with sense-power and vigour, he finally strengthens himself.
+
+<!-- P3301280 -->
+मंत्रस्य तात्पर्यार्थं दर्शयति (*mantrasya tātparyārthaṃ darśayati*) He shows the purport of the mantra. तक्त्रेन समिदाधानमंत्रेणात्मानमभिषेककर्मांशे वीर्येंद्रियाभ्यां संवृद्धं करोति (*taktrena samidādhānamantreṇātmānamabhiṣekakarmāṃśe vīryendriyābhyāṃ saṃvṛddhaṃ karoti*) By this mantra of placing the fuel stick, in the part of the consecration rite, he makes himself grow in vigour and sense-power.
+
+<!-- P3301281 -->
+By reciting this mantra after the consecration, the vigour and powers of the sacrificer increase.
+
+<!-- P3301282 -->
+आधाय समिधं त्रीणि पदानि प्राङुदङ्ञभ्युत्क्रामति (*ādhāya samidhaṃ trīṇi padāni prāṅudaṅñabhyutkrāmati*) Having placed the fuel stick, he steps out three paces towards the east or the north.
+
+<!-- P3301283 -->
+समिदाधानादूर्ध्वं कर्तव्यं विधत्ते (*samidādhānādūrdhvaṃ kartavyaṃ vidhatte*) He prescribes what is to be done after placing the fuel stick. समिधं प्रक्षिप्य प्राङ्मुख उदङ्मुखो वा पदत्रयमभित उत्क्रामेत् (*samidhaṃ prakṣipya prāṅmukha udaṅmukho vā padatrayamabhita utkrāmet*) Having cast the fuel stick, facing east or facing north, he should step out three paces. यद्वा प्राङुदजिश्कृत्यंतरालवर्तिनीमैशानीं दिशमभिलक्ष्योत्क्रामेत् (*yadvā prāṅudajiśkṛtyantarālavartinīmaiśānīṃ diśamabhilakṣyotkrāmet*) Or he should step out toward the north-east quarter that lies between east and north.
+
+<!-- P3301284 -->
+After descending from the seat as stated before and putting the fuel stick in the ahavaniya fire, he must walk forward, stepping with his foot toward the east, or toward the north, or toward the north-east between these two directions.
+
+<!-- P3301285 -->
+क्लृप्तिरसि दिशां मयि देवेभ्यः कल्पत (*klṛptirasi diśāṃ mayi devebhyaḥ kalpata*) कल्पतां मे योगक्षेमोऽभयं मेऽस्तु (*kalpatāṃ me yogakṣemo 'bhayaṃ me 'stu*) "You are the arrangement of the quarters; for the gods let it be arranged in me. Let welfare and security be ordained for me; let there be freedom from fear for me."
+
+<!-- P3301286 -->
+तत्र मंत्रं दर्शयति (*tatra mantraṃ darśayati*) He shows the mantra for it. द्विग्विशेषमभिलक्ष्य क्रियमाण हे पदोत्क्रमण त्वं दिशां क्लृप्तिः कल्पनं स्वाधीनत्वसंपादकमसि (*dvigviśeṣamabhilakṣya kriyamāṇa he padotkramaṇa tvaṃ diśāṃ klṛptiḥ kalpanaṃ svādhīnatvasampādakamasi*) O stepping forth, performed with a particular quarter in view, you are the arrangement of the quarters, that which brings them under one's control. अतो मयि सेवार्थं कल्पित कल्पनं सामर्थ्यं कुरु (*ato mayi sevārthaṃ kalpita kalpanaṃ sāmarthyaṃ kuru*) Therefore, in me, for service, make arrangement, that is, capacity. बहुवचनं छांदसम् (*bahuvacanaṃ chāndasam*) The plural is Vedic usage. मे मम योगसहितः क्षेमः कल्पतां संपाद्यताम् (*me mama yogasahitaḥ kṣemaḥ kalpatāṃ sampādyatām*) Let my kshema together with yoga be ordained, be secured. तथैव मे ममाभयं भयराहित्यमस्तु (*tathaiva me mamābhayaṃ bhayarāhityamastu*) Likewise let there be for me freedom from fear.
+
+<!-- P3301287 -->
+This is the mantra of the throwing forward of the foot. Its meaning: O stepping forth, in the east or north direction toward which I am going may no defeat come to me. And in the kingdoms I have conquered till now may defeat not come to me again, and may yogakshema, that is, freedom from fear, come to me.
+
+<!-- P3301288 -->
+इत्यपराजितां दिशमुपतिष्ठते जितस्यैवापुनःपराजयाय तत्तदिती (*ityaparājitāṃ diśamupatiṣṭhate jitasyaivāpunaḥparājayāya tattaditī*) Thus he worships the unconquered quarter, that he may not be defeated again in what has been conquered. 3 **NOTE**
+
+<!-- P3301289 -->
+दिगुपस्थानं विधत्ते (*digupasthānaṃ vidhatte*) He prescribes the worship of the quarter. इत्यनेन पूर्वोक्तेन क्लृप्तिरसीत्यादिमंत्रेण पराजयरहितां प्राचीमुदीचीं वा दिशमुपतिष्ठते (*ityanena pūrvoktena klṛptirasītyādimantreṇa parājayarahitāṃ prācīmudīcīṃ vā diśamupatiṣṭhate*) With this mantra stated before, beginning "kliptirasi", he worships the east or north quarter, free from defeat. अथवा दिशमैतानीमपराजितामुपतिष्ठते (*athavā diśamaitānīmaparājitāmupatiṣṭhate*) Or he worships the north-east quarter, the unconquered. पूर्वं जितस्यैव दिग्विशेषस्य पुनः पराजयराहित्यार्थमुपस्थानम् (*pūrvaṃ jitasyaiva digviśeṣasya punaḥ parājayarāhityārthamupasthānam*) The worship is for freedom from defeat again in a particular quarter already conquered. लोकाश्च तदुपस्थानमिति सर्वे पूजयंति (*lokāśca tadupasthānamiti sarve pūjayanti*) And people all honour that as worship. पूजार्थीयं सानुनासिकश्रुतिः (*pūjārthīyaṃ sānunāsikaśrutiḥ*) This nasalised prolongation is for honour.
+
+<!-- P3301290 -->
+With the mantra "kliptirasi" stated above he should pray to and bow to the east, north or north-east quarter. The worship (prayer) is to be made so that there may be no defeat in the kingdoms conquered before or to be conquered now. Here the nasal sound and the prolongation (shruti) are used out of respect.
+
+<!-- P3301291 -->
+English Translation
+
+<!-- P3301292 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये सप्तत्रिंशाध्याये पंचमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye saptatriṃśādhyāye pañcamaḥ khaṇḍaḥ*) Thus ends the fifth section (khanda) in the thirty-seventh chapter, in the commentary on the Aitareya Brahmana, the Light of the Meaning of the Veda of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3301293 -->
+Here the fifth section in the thirty-seventh chapter of the Aitareya Brahmana is completed.
+
+<!-- P3301294 -->
+अथ सप्तत्रिंशाध्याये षष्ठः खंडः (*atha saptatriṃśādhyāye ṣaṣṭhaḥ khaṇḍaḥ*) Now the sixth section (khanda) in the thirty-seventh chapter.
+
+<!-- P3301295 -->
+The sixth section in the thirty-seventh chapter.
+
+<!-- P3301296 -->
+[Some rules of procedure which the king must observe in order to defeat his enemies.]
+
+<!-- P3301297 -->
+देवासुरा वा एषु लोकेषु संयेतिरे त एतस्यां प्राच्यां दिशि येतिरे तांस्ततोऽसुरा अजयंस्ते दक्षिणास्यां दिशि येतिरे तांस्ततोऽसुरा अजयंस्ते प्रतीच्यां दिशि येतिरे तांस्ततोऽसुरा अजयंस्त एतस्मिन्नवांतरदेशे येतिरे य एष प्राजुदज्स्त्रे ह ततो जिग्युः (*devāsurā vā eṣu lokeṣu saṃyetire ta etasyāṃ prācyāṃ diśi yetire tāṃstato 'surā ajayaṃste dakṣiṇāsyāṃ diśi yetire tāṃstato 'surā ajayaṃste pratīcyāṃ diśi yetire tāṃstato 'surā ajayaṃsta etasminnavāntaradeśe yetire ya eṣa prājudajstre ha tato jigyuḥ*) The gods and the asuras fought in these worlds. They strove in this eastern quarter; the asuras conquered them there. They strove in the southern quarter; the asuras conquered them there. They strove in the western quarter; the asuras conquered them there. They strove in this intermediate region, the one between east and north; from there they conquered. **NOTE**
+
+<!-- P3301298 -->
+अपराजितां दिशमुपतिष्ठत इति यदुक्तं शत्रैशान्या दिशो मुख्यापराजितत्वं दर्शयति (*aparājitāṃ diśamupatiṣṭhata iti yaduktaṃ śatraiśānyā diśo mukhyāparājitatvaṃ darśayati*) In what was said, "he worships the unconquered quarter", he here shows the pre-eminent unconquered character of the north-east quarter. पुरा कदाचिद्देवाश्चासुराश्चैषु भूरादिषु लोकेषु निमित्तेषु संयेतिरे युद्धं कृतवंतः (*purā kadāciddevāścāsurāścaiṣu bhūrādiṣu lokeṣu nimitteṣu saṃyetire yuddhaṃ kṛtavantaḥ*) Once in former times the gods and asuras fought, on account of these worlds, Bhuh and the rest. तत्र प्राच्यादिषु चतसृषु दिक्षु यत्र यत्र युद्धं कृतं तत्र तत्रासुराणामेव विजयोऽभूत् (*tatra prācyādiṣu catasṛṣu dikṣu yatra yatra yuddhaṃ kṛtaṃ tatra tatrāsurāṇāmeva vijayo 'bhūt*) Where in the four quarters, east and the rest, battle was fought, there and there the victory was of the asuras alone. य एष प्राज्दुजदिग्द्वयस्पर्शी कश्चिदवांतरदेशे यदा यदा युद्धं कृतं (*ya eṣa prājdujadigdvayasparśī kaścidavāntaradeśe yadā yadā yuddhaṃ kṛtaṃ*) In the intermediate region which touches both quarters, east and north, whenever battle was fought, तदा ते देवास्ततो देशान्निमित्त भूताज्जिग्युर्जयं प्राप्तास्तस्मादियमैशानी दिगपराजिता पूर्वोक्तमंत्रेणोपस्थेया (*tadā te devāstato deśānnimitta bhūtājjigyurjayaṃ prāptāstasmādiyamaiśānī digaparājitā pūrvoktamantreṇopastheyā*) then the gods conquered from that region, the cause, and obtained victory; therefore this north-eastern quarter, the unconquered, is to be worshipped with the mantra stated before.
+
+<!-- P3301299 -->
+In former times, at a certain time, a battle took place between the gods and the asuras for the sovereignty of these worlds, the earth and the rest. When the asuras fought with the gods in the eastern quarter, the asuras had the victory. Afterwards, when the gods fought with the asuras in the southern quarter, then also the asuras won. Then, when the battle was fought in the western quarter, then also the asuras were victorious. Afterwards, when the battle took place in the northern quarter, then also the asuras gained the victory. At last the gods thought it over and fought the asuras in the north-eastern quarter, which lies between the east and the north. Then the gods defeated the asuras and gained victory in battle. Therefore the north-eastern quarter came to be called Aparajita (unconquered). This quarter must be prayed to with the mantra stated before.
+
+<!-- P3301300 -->
+तं यदि क्षत्रिय उपधावेत्सेनयोः समूयत्योऽस्तथा मे कुरु यथाहमिमां सेनां जयानीति स यदि तथेति ब्रूयाद्वनस्पते वीड्वंगो हि भूया इत्यस्य रथोपस्थमभिमृश्याथैनं ब्रूयात् (*taṃ yadi kṣatriya upadhāvetsenayoḥ samūyatyo 'stathā me kuru yathāhamimāṃ senāṃ jayānīti sa yadi tatheti brūyādvanaspate vīḍvaṅgo hi bhūyā ityasya rathopasthamabhimṛśyāthainaṃ brūyāt*) If a kshatriya should run up to him, while two armies are coming together: "Do for me so that I may conquer this army"; if he should say "so be it", then, touching the seat of his chariot with "vanaspate vidvango hi bhuya", he should then say to him:
+
+<!-- P3301301 -->
+तमेतमभिषिक्तक्षत्रियवृत्तांतं तावदवस्थाप्य तत्प्रसंगागतं पुरुषांतरवृत्तांतं दर्शयति (*tametamabhiṣiktakṣatriyavṛttāntaṃ tāvadavasthāpya tatprasaṅgāgataṃ puruṣāntaravṛttāntaṃ darśayati*) Leaving aside for the moment this account of the consecrated kshatriya, he shows an account of another man that has come up in connection with it. कस्मिंश्चिद्देशे युद्धार्थमुभे सेने परस्परं समागच्छतः (*kasmiṃściddeśe yuddhārthamubhe sene parasparaṃ samāgacchataḥ*) In some place two armies come together for battle. तयोः समागच्छंत्योः सेनयोर्मध्ये यः कोपि क्षत्रियो विजयार्थी संस्तमभिषिक्तमैशानीदिगुपस्थानमुक्तं राजानं यद्युपधावेत् (*tayoḥ samāgacchantyoḥ senayormadhye yaḥ kopi kṣatriyo vijayārthī saṃstamabhiṣiktamaiśānīdigupasthānamuktaṃ rājānaṃ yadyupadhāvet*) If, between those two armies as they come together, some kshatriya who desires victory should run up to that consecrated king who has performed the worship of the north-eastern quarter, शरणं गच्छेत् (*śaraṇaṃ gacchet*) that is, should go for refuge: केनाभिप्रायेणेति सोऽभिधीयते (*kenābhiprāyeṇeti so 'bhidhīyate*) with what intention is stated. हेऽभिषिक्त यथाऽहमिमां शत्रुसेनां जयानि तथा मेऽनुग्रहं कुर्विति तदभिप्रायः (*he 'bhiṣikta yathā 'hamimāṃ śatrusenāṃ jayāni tathā me 'nugrahaṃ kurviti tadabhiprāyaḥ*) The intention is: O consecrated one, show me favour so that I may conquer this enemy army. तदानीं सोऽभिषिक्तः क्षत्रियो यदि तथेत्यंगीकारं ब्रूयात् (*tadānīṃ so 'bhiṣiktaḥ kṣatriyo yadi tathetyaṅgīkāraṃ brūyāt*) Then if that consecrated kshatriya should say "so be it" in assent, तदानीं वनस्पत इत्यृचा जयार्थिनः पुरुषस्य रथोर्ध्वभागमभिमृश्यानंतरमेनं जयार्थिनं प्रति वक्ष्यमाणं मंत्रं ब्रूयात् (*tadānīṃ vanaspata ityṛcā jayārthinaḥ puruṣasya rathordhvabhāgamabhimṛśyānantaramenaṃ jayārthinaṃ prati vakṣyamāṇaṃ mantraṃ brūyāt*) then, touching the upper part of the chariot of the man who seeks victory with the rk "vanaspate", he should afterwards say to this man seeking victory the mantra about to be stated.
+
+<!-- P3301302 -->
+When two armies stand face to face making ready for battle, the king who desires victory in that battle should go in between the two armies to the king who has been consecrated in the north-eastern quarter as described before, and, taking refuge with him, ask: "O king, favour me so that I may conquer this army." Then the consecrated king will say, "So be it." Afterwards the priest should touch the upper part of the chariot of the man desiring victory with the mantra वनस्पते वीड्वंगो हि भूया (*vanaspate vīḍvaṅgo hi bhūyā*) "vanaspate vidvango hi bhuya" (Rigveda Samhita 6-47-26) (touching), and say this mantra (the mantra stated further on) to the man who seeks victory.
+
+<!-- P3301303 -->
+आतिष्ठस्वैतां ते दिशमभिमुखः संनद्धो रथोऽभिप्रवर्ततां स उदज्स प्रत्यज्स दक्षिणा स प्राज्सोऽभ्यमित्रमिति (*ātiṣṭhasvaitāṃ te diśamabhimukhaḥ saṃnaddho ratho 'bhipravartatāṃ sa udajsa pratyajsa dakṣiṇā sa prājso 'bhyamitramiti*) "Mount this quarter of yours; facing it, armed, let the chariot advance; (it) north, west, south, (it) east, against the enemy." **NOTE**
+
+**Progress note:** Done through PDF page 296
