@@ -5451,4 +5451,119 @@ He gives the third verse: मेध्यैरश्वैनेज इत्�
 <!-- P3301652 -->
 The meaning of the third verse: when King Bharata (this King Bharata, son of Dushyanta) performed the horse sacrifice, he kept tied up and guarded seventy-eight horses on the bank of the Yamuna and fifty-five horses fit for sacrifice on the bank of the Ganga. With these horses King Bharata performed the horse sacrifice. त्रयस्त्रिंशच्छतं राजाऽश्वान्स्बध्याऽयु(यं)मेध्यान् (*trayastriṃśacchataṃ rājā 'śvānsbadhyā 'yu(yaṃ)medhyān*) — thirty-three and a hundred horses fit for sacrifice the king tied **NOTE**; दौष्यंतिरत्यगाद्राज्ञो मायां मायवत्तरः (*dauṣyantiratyagādrājño māyāṃ māyavattaraḥ*) — Dauhshanti, more powerful than the powerful, surpassed the power of kings.
 
-**Progress note:** Done through PDF page 365
+<!-- done W0060 (PDF pp. 365-372) -->
+<!-- P3301653 -->
+He gives the fourth verse: यमुनातीरे बानुस्थिता अश्वास्त्रयस्त्रिंशदधिक शत- संख्याकाः (*yamunātīre bānusthitā aśvāstrayastriṃśadadhika śata- saṅkhyākāḥ*) — on the bank of the Yamuna (and the Ganga) the horses numbering a hundred and thirty-three **NOTE**. तावतोऽश्वन्मेध्यस्यज्ञयोग्यान्निध्युक्तक्रमेण बंधनं कृत्वा सोऽयं राजा दौष्यंतिर्मायवत्तरोऽतिशयेन मायावी सन्राज्ञः स्वकीय- शत्रोर्मायामत्यगादतिक्रांतवान् (*tāvato 'śvanmedhyasyajñayogyānnidhyuktakrameṇa bandhanaṃ kṛtvā so 'yaṃ rājā dauṣyantirmāyavattaro 'tiśayena māyāvī sanrājñaḥ svakīya- śatrormāyāmatyagādatikrāntavān*) — having tied that many horses fit for sacrifice by the rule, this king Dauhshanti, being exceedingly skilled in craft, surpassed, went beyond, the craft of kings, of his own enemy.
+
+<!-- P3301654 -->
+The meaning of the fourth verse: as stated before, the horses collected and tied up for the sacrifice on the bank of the river Yamuna and on the bank of the river Ganga were in all 133, one hundred and thirty-three. This King Bharata, the son of the wise (Dushyanta), destroyed the crooked devices of his enemy kings and performed the horse sacrifice in the prescribed manner.
+
+<!-- P3301655 -->
+महाकर्म भरतस्य न पूर्वे नापरे जनाः (*mahākarma bharatasya na pūrve nāpare janāḥ*) — the great deed of Bharata, neither those before nor those after (him); दिवं मर्त्य इव हस्ताभ्यां नोदापुः पंचमानवा इति (*divaṃ martya iva hastābhyāṃ nodāpuḥ pañcamānavā iti*) — as a mortal cannot touch heaven with his hands, so the five (classes of) men did not reach it.
+
+<!-- P3301656 -->
+He gives the fifth verse: भरतस्य राज्ञोयदेतन्महाकर्म तदेतत्पूर्वे पित्रादयो न कर्तुं शक्ताः (*bharatasya rājñoyadetanmahākarma tadetatpūrve pitrādayo na kartuṃ śaktāḥ*) — this great deed which was Bharata's, the king's, those before, his father and others, were not able to do. अपरे जनाः पुत्रपौत्रादयश्च न कर्तुं शक्ताः (*apare janāḥ putrapautrādayaśca na kartuṃ śaktāḥ*) — other people, sons, grandsons and the rest, were not able to do it.
+
+<!-- P3301657 -->
+तत्र दृष्टांतः (*tatra dṛṣṭāntaḥ*) — for this there is an illustration. यथा मनुष्यो दिवं स्वर्गं हस्ताभ्यां स्प्रष्टुमशक्त एवं पंच मानवा निषादपंचमाश्चत्वारो वर्णा नोदापुस्तदीयं कर्म प्राप्तुमशक्ताः (*yathā manuṣyo divaṃ svargaṃ hastābhyāṃ spraṣṭumaśakta evaṃ pañca mānavā niṣādapañcamāścatvāro varṇā nodāpustadīyaṃ karma prāptumaśaktāḥ*) — as a man is unable to touch heaven (svarga) with his hands, so the five classes of men, the four castes with the Nishadas as the fifth, did not attain, that is, were unable to attain, his deed. सोऽयं सर्वोऽपि महाभिषेकस्य महिमेत्यर्थः (*so 'yaṃ sarvo 'pi mahābhiṣekasya mahimetyarthaḥ*) — all this is the greatness of the great anointing: this is the meaning.
+
+<!-- P3301658 -->
+The meaning of the fifth verse: the deeds of King Bharata, such as the horse sacrifice and the greatness of his gifts, are called great deeds. No king before in the line of this King Bharata had done such a deed. No king in the future can do it. It is fitting to give an illustration on this matter. Just as the five kinds of people known as the five classes (Brahmana, Kshatriya, Vaishya, Shudra, and Nishada or hunters) are unable to touch the heavenly world with their hands, so none among men is able (has the power) to perform the great deeds such as the sacrifice and gifts that this King Bharata performed. All this, that is, the whole of King Bharata's great deed, is the greatness of the great anointing which his priest performed for this king: this is the meaning.
+
+<!-- P3301659 -->
+एतं हवा ऐंद्रं महाभिषेकं बृहदुक्थ ऋषिर्दुर्मु खायु पांचालायु प्रोवाच तस्मादु दुर्मुखः पांचालो राजा सन्निद्यया समंतं सर्वतः पृथिवीं जयन्स्परीयाय (*etaṃ havā aindraṃ mahābhiṣekaṃ bṛhaduktha ṛṣirdurmu khāyu pāñcālāyu provāca tasmādu durmukhaḥ pāñcālo rājā sannidyayā samantaṃ sarvataḥ pṛthivīṃ jayansparīyāya*) — this great anointing of Indra the sage Brihaduktha declared to Durmukha Panchala; therefore Durmukha Panchala, being a king, with this knowledge, conquering the earth on all sides up to its ends, went round it. **NOTE**
+
+<!-- P3301660 -->
+Now he praises the great anointing by way of relating the tradition: बृहदुक्थनामकः कश्चिदृषिः पंचालदेशस्वामिने दुर्मुखनाम्ने राज्ञे तमेतमित्रंद्रसंबंधिनं महाभिषेकं प्रोवाच (*bṛhadukthanāmakaḥ kaścidṛṣiḥ pañcāladeśasvāmine durmukhanāmne rājñe tametamitrandrasambandhinaṃ mahābhiṣekaṃ provāca*) — a certain sage named Brihaduktha declared that very great anointing connected with Indra to the king named Durmukha, ruler of the Panchala country. तस्मादेव कारणात्स राजा सन्निद्यया महाभिषेकज्ञाने- नैव सर्वासु दिक्षु समंतं समग्रां पृथिवीं जयन्स्परीयाय परितः संचचार (*tasmādeva kāraṇātsa rājā sannidyayā mahābhiṣekajñāne- naiva sarvāsu dikṣu samantaṃ samagrāṃ pṛthivīṃ jayansparīyāya paritaḥ sañcacāra*) — for that very reason that king, by the knowledge of the great anointing alone, conquering in all directions the whole earth on all sides, went round it, moved about on all sides.
+
+<!-- P3301661 -->
+They praise the great anointing by relating the tradition. There was a sage named Brihaduktha. That sage once explained and told the king named Durmukha, lord of the Panchala country, the description of the great anointing of Indra. Because he had heard this great anointing, King Durmukha of the Panchala country conquered all the countries of the earth and became famous.
+
+<!-- P3301662 -->
+एतं हवा ऐंद्रं महाभिषेकं वासिष्ठः सात्यहव्योऽत्य- रातये जानंतपये प्रोवाच तस्माद्वत्यरातिर्जा- नंतपिराजा सन्निद्यया समंतं सर्वतः पृथिवीं जयन्स्परीयाय (*etaṃ havā aindraṃ mahābhiṣekaṃ vāsiṣṭhaḥ sātyahavyo 'tya- rātaye jānantapaye provāca tasmādvatyarātirjā- nantapirājā sannidyayā samantaṃ sarvataḥ pṛthivīṃ jayansparīyāya*) — this great anointing of Indra Vasishtha Satyahavya declared to Atyarati Janantapi; therefore Atyarati Janantapi, being a king, with this knowledge, conquering the earth on all sides up to its ends, went round it. 23 **NOTE** **NOTE**
+
+<!-- P3301663 -->
+अथ ब्राह्मणस्योक्ताभिषेकाधिकाराःभावेऽपि तद्विद्याधिकारसद्भावात्फलसिद्धिं दर्शयति (*atha brāhmaṇasyoktābhiṣekādhikārāḥbhāve 'pi tadvidyādhikārasadbhāvātphalasiddhiṃ darśayati*) — although a Brahmana has no right to the anointing, because he has the right to that knowledge he shows the success of the fruit: वसिष्ठगोत्रोत्पन्नो वासिष्ठः सत्यहव्यस्य पुत्रः सात्यहव्यस्तादृशो मुनिरत्यरातिनामकाय जनंतवपुत्राय ब्राह्मणाय तमेतं महाभिषेकं प्रोवाच (*vasiṣṭhagotrotpanno vāsiṣṭhaḥ satyahavyasya putraḥ sātyahavyastādṛśo muniratyarātināmakāya janantavaputrāya brāhmaṇāya tametaṃ mahābhiṣekaṃ provāca*) — the sage Vasishtha (born in the family of Vasishtha), Satyahavya's son, such a sage, declared that great anointing to the Brahmana named Atyarati, the son of Janantava. तस्मादेव कारणादयम्यतरातिर्जानंतपिः स्वयमराजा सन्नप्यभिषेक- विद्यया जयं प्राप्तः परितो गतवान् (*tasmādeva kāraṇādayamyatarātirjānantapiḥ svayamarājā sannapyabhiṣeka- vidyayā jayaṃ prāptaḥ parito gatavān*) — for that very reason this **NOTE** Atyarati Janantapi, though not himself a king, by the knowledge of the anointing gained victory and went about on all sides.
+
+<!-- P3301664 -->
+Although the rite of this great anointing is not prescribed for a Brahmana, they tell here that he obtains an excellent fruit by hearing and knowing this great anointing. A sage born in the family of Vasishtha and son of the sage called Satyahavya told and explained the details of this great anointing to a Brahmana called Atyarati, son of Janantava. Through this knowledge gained by hearing the anointing, the Brahmana called Atyarati, son of Janantapa, though not himself a king, obtained victory and prosperity in all undertakings and lived happily.
+
+<!-- P3301665 -->
+स होवाच वासिष्ठः सात्यहव्योऽजैषीर्वै समंतः सर्वतः पृथिवीं महन्मा गमयेति (*sa hovāca vāsiṣṭhaḥ sātyahavyo 'jaiṣīrvai samantaḥ sarvataḥ pṛthivīṃ mahanmā gamayeti*) — Vasishtha Satyahavya said: "You have conquered the earth on all sides; make me great." स होवाचात्य- रातिर्जानंतपिर्यदा ब्राह्मणोत्तरकुरुंजयेयु मथ त्वमु हैव पृथिव्यै राजा स्याः सेनापतिरेव तेऽ- हं स्यामिति (*sa hovācātya- rātirjānantapiryadā brāhmaṇottarakuruñjayeyu matha tvamu haiva pṛthivyai rājā syāḥ senāpatireva te '- haṃ syāmiti*) — Atyarati Janantapi said: "When, O Brahmana, I conquer the Uttarakurus, then you shall be king of the earth, and I shall be your general." स होवाच वासिष्ठः सात्यहव्यो देव- क्षत्रं वै तन्न वै तन्मर्त्यो जेतुमर्हत्यद्रुक्षो वै नु जा त इदं दद इति (*sa hovāca vāsiṣṭhaḥ sātyahavyo deva- kṣatraṃ vai tanna vai tanmartyo jetumarhatyadrukṣo vai nu jā ta idaṃ dada iti*) — Vasishtha Satyahavya said: "That is the realm of the gods; a mortal is not fit to conquer it; you have indeed been treacherous to me." ततो हात्यरातिं जानंत- पिमूत्रवीर्यं निःशुक्रमित्रतपनः शुष्मिणः शैब्यो राजा जघान (*tato hātyarātiṃ jānanta- pimūtravīryaṃ niḥśukramitratapanaḥ śuṣmiṇaḥ śaibyo rājā jaghāna*) — then Shushmin Shaibya, the king, slew Atyarati Janantapi, whose strength had been taken from him. **NOTE**
+
+<!-- P3301666 -->
+He shows that, as treachery to the teacher is not to be done after an oath at the anointing, so also in the matter of knowledge: सात्यहव्यो वासिष्ठो गुरुरत्यरातिं शिष्यमेवमुवाच (*sātyahavyo vāsiṣṭho gururatyarātiṃ śiṣyamevamuvāca*) — the teacher Vasishtha Satyahavya spoke thus to his pupil Atyarati. हेऽत्यराते विद्यासामर्थ्यात्पृथिवीं जितवानसि (*he 'tyarāte vidyāsāmarthyātpṛthivīṃ jitavānasi*) — "O Atyarati, by the power of knowledge you have conquered the earth. अतो मां गुरुं महद्गमय महत्त्व- मैश्वर्यं प्रापय (*ato māṃ guruṃ mahadgamaya mahattva- maiśvaryaṃ prāpaya*) — therefore make me, your teacher, great; bring me greatness, sovereignty." ततः शिष्योऽत्यरातिरेवमुवाच (*tataḥ śiṣyo 'tyarātirevamuvāca*) — then the pupil Atyarati spoke thus: मा भूदिदानीं तव महत्त्वन् (*mā bhūdidānīṃ tava mahattvan*) — "Let there be no greatness of yours now. हे ब्राह्मणाचार्य यदाहमुत्तरकुरुनामकान् हिमवत्पर्वतस्यो- त्तरदेशाञ्जयेयं तदानीं त्वमेव पृथिव्या राजा भव (*he brāhmaṇācārya yadāhamuttarakurunāmakān himavatparvatasyo- ttaradeśāñjayeyaṃ tadānīṃ tvameva pṛthivyā rājā bhava*) — O Brahmana teacher, when I conquer the countries called Uttarakuru, north of the Himalaya mountain, then you yourself be king of the earth. अहं तु स्वदीयसेना- पतिरेव भवामीति (*ahaṃ tu svadīyasenā- patireva bhavāmīti*) — I shall be your general only." ततः सात्यहव्यो वासिष्ठः स गुरुरेवमुवाच (*tataḥ sātyahavyo vāsiṣṭhaḥ sa gururevamuvāca*) — then the teacher Satyahavya Vasishtha spoke thus: हेऽत्यराते मेरोरुत्तरतो यदस्ति तद्देवक्षेत्रमतस्तत्क्षेत्रं मनुष्यो जेतुं नैवार्हति (*he 'tyarāte meroruttarato yadasti taddevakṣetramatastatkṣetraṃ manuṣyo jetuṃ naivārhati*) — "O Atyarati, what lies north of Meru is the field of the gods; therefore a man is not fit to conquer that region."
+
+<!-- P3301667 -->
+श्नं तु मे मह्यमद्रुक्षो वै द्रोहं कृतवानेव (*śnaṃ tu me mahyamadrukṣo vai drohaṃ kṛtavāneva*) — to me, you have indeed done treachery. मदपेक्षितं महत्त्वं दातु- मनिच्छः सन्वंचनार्थं यत्किंचिदुक्तवानसि (*madapekṣitaṃ mahattvaṃ dātu- manicchaḥ sanvañcanārthaṃ yatkiñciduktavānasi*) — being unwilling to give me the greatness I expected, you have said something or other to deceive me. अतः शपथोल्लंघिनो गुरुद्रोहि- णस्त्रवेदं सामर्थ्यमाददेऽपहरामीति (*ataḥ śapathollaṅghino gurudrohi- ṇastravedaṃ sāmarthyamādade 'paharāmīti*) — therefore I take away this power of you who have broken the oath and betrayed your teacher. ततः सामर्थ्यापहरणादत्यरातिं जानंतपिं गुरुणापहृतवीर्यमपहृततेजस्कं कश्चिच्छत्रुतापनः शिबिपुत्रः शुष्मिणाख्यो राजा जघान हतवान् (*tataḥ sāmarthyāpaharaṇādatyarātiṃ jānantapiṃ guruṇāpahṛtavīryamapahṛtatejaskaṃ kaścicchatrutāpanaḥ śibiputraḥ śuṣmiṇākhyo rājā jaghāna hatavān*) — then, from the taking away of his power, a certain king named Shushmin, son of Shibi, the tormentor of enemies, slew Atyarati Janantapi, whose strength and brilliance had been taken away by the teacher.
+
+<!-- P3301668 -->
+At the time of the anointing, when an oath is taken between the king and the priest, the king takes the oath that he will not commit treachery to his teacher. In the same way they tell here that the pupil also must swear that he will not commit treachery to his teacher in the matter of knowledge. The sage called Satyahavya, born in the family of Vasishtha (the teacher), spoke thus to his pupil called Atyarati: "O Atyarati (pupil), by the power of the knowledge I told you, you have conquered all the countries of the earth. Therefore bring me, your teacher, great prosperity." The pupil Atyarati replied: "O teacher, in this (in my power of conquest) there is no greatness of yours. I intend to conquer many countries. There is a country called Uttarakuru in the north of the Himalaya mountain. After I conquer it, you become king of that country, and I shall be your general." Hearing the pupil's words Satyahavya said again: "O Atyarati, listen: the region north of Mount Meru is the land of the gods. A man has no power to conquer that region. Therefore you have planned treachery against me by giving a reason that does not exist. Making use of my greatness, you are giving some reason (pretext) in order to deceive me. Therefore I have taken back the power of conquest of you, who are breaking the oath and betraying your teacher." Having said this the teacher took back the pupil's power and the rest. Then, his powers having gone, the king named Shushmin, son of the king named Shibi, killed that pupil called Atyarati in battle.
+
+<!-- P3301669 -->
+तस्मादेवंविदुषे ब्राह्मणायैवंचक्रुषे न क्षत्रियो द्रुह्येन्नेद्राष्ट्रादवपद्येयं नेद्वा मा प्राणो जहदिति जहदिति (*tasmādevaṃviduṣe brāhmaṇāyaivañcakruṣe na kṣatriyo druhyennedrāṣṭrādavapadyeyaṃ nedvā mā prāṇo jahaditi jahaditi*) — therefore a Kshatriya should not injure a Brahmana who knows thus and has acted thus, (thinking) "lest I fall from the kingdom", "lest the breath leave me", "leave me": thus.
+
+<!-- P3301670 -->
+He shows the fruit of relating this story: यस्माद्गुरुद्रोहे महती हानिरुक्ता तस्मादेवं विदुषे महाभिषेकाभिज्ञायैवंचक्रुषेऽभिषेककर्त्रे ब्राह्मणाया- चार्याय क्षत्रियो न द्रुह्येत् (*yasmādgurudrohe mahatī hāniruktā tasmādevaṃ viduṣe mahābhiṣekābhijñāyaivañcakruṣe 'bhiṣekakartre brāhmaṇāyā- cāryāya kṣatriyo na druhyet*) — since great loss has been declared in treachery to the teacher, therefore a Kshatriya should not injure the Brahmana teacher who knows thus, who knows the great anointing and has performed the anointing. केनाभिप्रायेणेति सोऽभिधीयते (*kenābhiprāyeṇeti so 'bhidhīyate*) — with what intention? that is now stated. राष्ट्रादस्माद्देशान्नेदवपद्येयं नैव भ्रष्टो भूयासम् (*rāṣṭrādasmāddeśānnedavapadyeyaṃ naiva bhraṣṭo bhūyāsam*) — "lest I fall from this kingdom, from this country", that is, lest I become fallen. अथवा मा प्राणो नेज्जहन्नैव परित्यजत्वित्यभिप्रायः (*athavā mā prāṇo nejjahannaiva parityajatvityabhiprāyaḥ*) — or, "lest the breath leave me": this is the intention. अभ्यासोऽध्यायसमाप्त्यर्थः (*abhyāso 'dhyāyasamāptyarthaḥ*) — the repetition is for the sake of the end of the chapter.
+
+<!-- P3301671 -->
+They tell the fruit of relating the story mentioned above. If treachery to the teacher is committed, great loss will result. Therefore the king, a Kshatriya, must never commit treachery to the teacher (the priest) who knows this great anointing. He must not even think treachery in his mind. If the king commits treachery to his teacher, the king will lose his country (his kingdom) and be banished from his country, or danger to life, that is, death, will befall him. Therefore treachery to the teacher must never be done. **NOTE**
+
+<!-- P3301672 -->
+English Translation
+
+<!-- P3301673 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये एकोनचत्वारिंशाध्यायस्य नवमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye ekonacatvāriṃśādhyāyasya navamaḥ khaṇḍaḥ*) — thus the ninth section of the thirty-ninth chapter in the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3301674 -->
+इति श्रीमद्राजाधिराजपरमेश्वरवैदिकमार्गप्रवर्तकवीरबुक्कणसाम्राज्यधुरंधर सायणाचार्यकृतावैतरेयब्राह्मणभाष्ये एकोनचत्वारिंशोऽध्यायः समाप्तः (*iti śrīmadrājādhirājaparameśvaravaidikamārgapravartakavīrabukkaṇasāmrājyadhurandhara sāyaṇācāryakṛtāvaitareyabrāhmaṇabhāṣye ekonacatvāriṃśo 'dhyāyaḥ samāptaḥ*) — thus, in the commentary on the Aitareya Brahmana composed by Sayanacharya, bearer of the burden of the empire of Virabukkana, promoter of the Vedic path, of the king of kings, the supreme lord, the thirty-ninth chapter is completed.
+
+<!-- P3301675 -->
+Here the ninth section in the thirty-ninth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3301676 -->
+The thirty-ninth chapter is concluded.
+
+<!-- P3301677 -->
+अथैतरेयब्राह्मणे चत्वारिंशाध्याये प्रथमः खंडः (*athaitareyabrāhmaṇe catvāriṃśādhyāye prathamaḥ khaṇḍaḥ*) — now, in the Aitareya Brahmana, the first section in the fortieth chapter.
+
+<!-- P3301678 -->
+The first chapter (adhyaya) in the fortieth chapter of the Aitareya Brahmana. **NOTE**
+
+<!-- P3301679 -->
+The matter of the priest, and so on. The necessity for a king to appoint his own priest. The manner in which the king protects the Garhapatya and other fires. The matter of fire making cruel forces peaceful and pacifying them.
+
+<!-- P3301680 -->
+अथातः पुरोधाया एव (*athātaḥ purodhāyā eva*) — now, then, concerning the purodha (the office of priest) itself.
+
+<!-- P3301681 -->
+महाभिषेक ऐंद्रो यः क्षत्रियस्यासौ पुरोहितः (*mahābhiṣeka aindro yaḥ kṣatriyasyāsau purohitaḥ*) — the great anointing of Indra which belongs to the Kshatriya, he is the priest. पौरोहित्यं ब्राह्मणस्य व्यक्तव्यमधुनोच्यते (*paurohityaṃ brāhmaṇasya vyaktavyamadhunocyate*) — the priesthood of the Brahmana, which is to be told, is now stated. (1)
+
+<!-- P3301682 -->
+He announces that: अथ क्षत्रियस्य महाभिषेककथनानंतरं यतो ब्राह्मणस्य पौरोहित्यं बहुषु श्रुतं भवति (*atha kṣatriyasya mahābhiṣekakathanānantaraṃ yato brāhmaṇasya paurohityaṃ bahuṣu śrutaṃ bhavati*) — now, after the account of the great anointing of the Kshatriya, since the priesthood of the Brahmana is heard of in many places, for that reason the rule of the priesthood alone is stated: this is the remainder to be supplied. अतः कारणात्पुरोधाया एव पौरोहित्यस्यैव विधिरुच्यत इति शेषः (*ataḥ kāraṇātpurodhāyā eva paurohityasyaiva vidhirucyata iti śeṣaḥ*) — for that reason the rule of the purodha, the priesthood alone, is stated: so the remainder is to be supplied.
+
+<!-- P3301683 -->
+In the earlier chapters, matters such as the manner of the coronation performed for Indra by the priest have been explained. Now in this chapter the rules of priesthood that a Brahmana is to perform for a Kshatriya (the duty of the priest) will be told.
+
+<!-- P3301684 -->
+Many speak of the great anointing of a Kshatriya king and of the manner in which the priest (the Brahmana) performs it. Therefore the details such as what the priest should be and what his duties are have now to be told.
+
+<!-- P3301685 -->
+न ह वा अपुरोहितस्य राज्ञो देवा अन्नमदंति तस्मा- द्राजा यक्ष्यमाणो ब्राह्मणं पुरो दधीत देवा मेऽन्नमदन्निति (*na ha vā apurohitasya rājño devā annamadanti tasmā- drājā yakṣyamāṇo brāhmaṇaṃ puro dadhīta devā me 'nnamadanniti*) — verily the gods do not eat the food of a king without a priest; therefore a king who is about to sacrifice should appoint a Brahmana as priest, (thinking) "may the gods eat my food".
+
+<!-- P3301686 -->
+He shows its rule: यस्मादपुरोहितस्य राज्ञोऽन्नं देवा नादंति न भक्षयंति तस्माद्राजा यक्ष्यमाणो ब्राह्मणं पुरोहितं कुर्यात् (*yasmādapurohitasya rājño 'nnaṃ devā nādanti na bhakṣayanti tasmādrājā yakṣyamāṇo brāhmaṇaṃ purohitaṃ kuryāt*) — since the gods do not eat, do not consume, the food of a king without a priest, therefore a king about to sacrifice should make a Brahmana his priest. केनाभि- प्रायेणेति सोऽभिधीयते (*kenābhi- prāyeṇeti so 'bhidhīyate*) — with what intention? that is now stated. देवा मदीयमन्नमदन्नदन्नित्ति तस्याभिप्रायः (*devā madīyamannamadannadannitti tasyābhiprāyaḥ*) — "may the gods eat my food": that is his intention.
+
+<!-- P3301687 -->
+अयक्ष्यमाण इति वा पदच्छेदः (*ayakṣyamāṇa iti vā padacchedaḥ*) — or the word division is "ayakshyamana" (one who is not about to sacrifice). योगाभावेऽपि प्रजापरिपालने धर्मबोध- नाय पुरोहितः संपादनीयः (*yogābhāve 'pi prajāparipālane dharmabodha- nāya purohitaḥ sampādanīyaḥ*) — even when there is no sacrifice, a priest is to be obtained for the protection of the subjects, to teach the law.
+
+<!-- P3301688 -->
+They explain its rule. In a sacrifice performed by a king without the help of a priest the gods do not accept the oblation (the food). Therefore, in a sacrifice that a king performs, he must appoint a Brahmana as priest. He must pray to the gods: "May the gods accept the oblation in the sacrifice that I, the king, perform; for that purpose I appoint a Brahmana to be my priest." Even if the king does not perform sacrifices and the like, while governing the kingdom the king still needs a priest in order to know the law.
+
+<!-- P3301689 -->
+अग्वीन्वा एष स्वर्ग्यान्राजोद्धरते यत्पुरोहितं (*agvīnvā eṣa svargyānrājoddharate yatpurohitaṃ*) — verily this king, in that he has a priest, raises up the fires that lead to heaven.
+
+<!-- P3301690 -->
+तदेवमेतस्प्रशंसति (*tadevametaspraśaṃsati*) — thus he praises this: पुरोहितं संपादयतीति यदस्ति तेनैष राजा स्वर्गहेतूनग्नीनेवोद्धरते (*purohitaṃ sampādayatīti yadasti tenaiṣa rājā svargahetūnagnīnevoddharate*) — in that he obtains a priest, this king raises up the very fires that are the cause of heaven.
+
+**Progress note:** Done through PDF page 372
