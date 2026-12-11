@@ -6,3 +6,4 @@ w0149 P3304069: the English has a plain-letter rendering "matararn rehi" of Kann
 w0167 P3304552: English loose and partly guessed; no NOTE written by the agent; to be checked.
 w0169-w0173: some copies placed only for the danda gate or separated from their English; w0173 is one huge paragraph with copies placed in rough order; to be hand-checked. Stray page numbers 63 and 64 left without NOTE.
 w0175 P3304689: "10-1?-0" in the English replaced by words (a lost digit must not appear as ?).
+w0103-w0106 redone by hand (agent, nk.py recheck = 0): every copy now stands before its own English; notes.tsv regenerated from all en.md files (942 rows = 942 NOTEs). Still weak there: P3302983/P3302984/P3303001 (garbled Sanskrit, English from the Kannada explanation), padding copies in colophon paragraphs P3302947, P3302985, P3302986, P3303013; abbreviations expanded in P3302969 etc. by the agent.
