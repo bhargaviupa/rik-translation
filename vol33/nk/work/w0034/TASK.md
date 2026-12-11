@@ -1,0 +1,83 @@
+# Window 34 of 180 (vol 33), 21 paragraphs, PDF pages 193-199
+
+Read tools/nk/BRIEF.md once. Source: `/home/user/rik-translation/vol33/nk/work/w0034/kn.md`. Write `/home/user/rik-translation/vol33/nk/work/w0034/en.md`, then run
+`python3 tools/nk/nk.py done 33 /home/user/rik-translation/vol33/nk/work/w0034 --note "what the window covers"` until it prints VERIFIED.
+
+## End of what is already translated (context only, do not repeat)
+<!-- P3300818 -->
+He shows that in handing it over there is freedom from the two faults: तत्समर्पणे दोषद्वयराहित्यं दर्शयति (*tatsamarpaṇe doṣadvayarāhityaṃ darśayati*) the Brahman, who is in the form of a priest, is "that" which is the seat of the priest of this Kshatriya, the place of the priest. पुरोहितो योऽस्त्येष क्षत्रियस्यार्धात्मो ह वा अर्धदेह एव (*purohito yo 'styeṣa kṣatriyasyārdhātmo ha vā ardhadeha eva*) The priest who is here is the half-self of the Kshatriya, indeed half his body. उ ह वा इति निपातसमूहोऽवधारणा- र्थः (*u ha vā iti nipātasamūho 'vadhāraṇā- rthaḥ*) The group of particles "u ha va" is for emphasis. When that share has been eaten by the Brahman, who in the form of the priest stands in the place of half the body, he obtains the likeness of one who has eaten, indirectly, by means of an intervening agent. The words "aha" and "upa" together have the sense of emphasis. अस्य क्षत्रियस्य प्रत्यक्षमव्यवधानेन स्वमुखे (*asya kṣatriyasya pratyakṣamavyavadhānena svamukhe*) By this Kshatriya, directly, without intervening agent, by his own mouth, स भागो भक्षितो न भवति (*sa bhāgo bhakṣito na bhavati*) that share is not eaten. This being so, because it is eaten through an intervening agent there will be no obstruction of the sacrifice; and because there is no eating by his own mouth he will not become worse either.
+<!-- P3300819 -->
+In this way they show that, because the Kshatriya sacrificer delivers the remainder of the offering that he ought to eat to the priest called Brahman, no fault befalls the sacrificer. The place of the Brahman, who is in the form of a priest, is the place of the priest of the Kshatriya who performs the sacrifice. And the priest is regarded as half the body of this Kshatriya sacrificer who performs the sacrifice. Because the Brahman, who is like half the body of the sacrificer, that is, the priest, eats the offering, the sacrificer comes to be one who has not, indirectly, eaten the oblation. The words aha and upa here also indicate emphasis. By acting thus, that is, because the sacrificer eats nothing with his own mouth, no fault arises. Because the eating takes place through the priest, the oblation is not left uneaten and no breach arises in the sacrifice. Since in this manner the sacrificer is both as if he has not eaten the remainder of the offering and as if he has eaten, no fault befalls the sacrificer.
+<!-- P3300820 -->
+The Brahman is the sacrifice itself, visibly; for in the Brahman the whole sacrifice is established; in the sacrifice the sacrificer; so they cast the sacrifice into the sacrifice, as water into water, as fire into fire; it is not left over; so it does not harm him; therefore it is to be handed over to the Brahman: यज्ञ उ ह वा एष प्रत्यक्षं यद्ब्रह्मा ब्रह्मणि हि सर्वो यज्ञः प्रतिष्ठितो यज्ञे यजमानो यज्ञ एव तद्य- ज्ञमप्यत्यर्जंति यथाप्स्वपो यथाग्नावग्निं तद्वै नातिरिच्यते तदेनं न हिनस्ति तस्मात्स ब्रह्मणे परिहत्यः (*yajña u ha vā eṣa pratyakṣaṃ yadbrahmā brahmaṇi hi sarvo yajñaḥ pratiṣṭhito yajñe yajamāno yajña eva tadya- jñamapyatyarjanti yathāpsvapo yathāgnāvagniṃ tadvai nātiricyate tadenaṃ na hinasti tasmātsa brahmaṇe parihatyaḥ*)
+<!-- P3300821 -->
+He praises the eating of that share by the Brahman: ब्रह्मणस्तद्भागप्राशनं प्रशंसति (*brahmaṇastadbhāgaprāśanaṃ praśaṃsati*) the Brahman who is here is, visibly, without intervening agent, "yajna u ha vai", the very form of the sacrifice, since he accomplishes it. किंच ब्रह्मण्येव सर्वो यज्ञं प्रतिष्ठितो वेदत्रयव्यैकल्यपरिहर्तृत्वेन ब्रह्मणो भिषग्रूपस्यो- क्रत्वात् (*kiñca brahmaṇyeva sarvo yajñaṃ pratiṣṭhito vedatrayavyaikalyaparihartṛtvena brahmaṇo bhiṣagrūpasyo- kratvāt*) Moreover, the whole sacrifice is established in the Brahman, because the Brahman is spoken of as having the form of a physician by being the remover of defects in the three Vedas. And when that sacrifice is established, the sacrificer too is established, because he shares in its fruit. This being so, by the eating of the share by him, they cast the sacrifice in the form of the share into the sacrifice itself in the form of the Brahman, they offer it completely. There is an illustration: as in the world water cast into water is united as one, or as we see what is cast into fire become one with fire, so, indeed, the offering eaten by the Brahman is not left over, it is not a surplus. But it becomes one with the Brahman in the form of the sacrifice. तस्मात्स यजमानभागो ब्रह्मणे समर्पणीयः (*tasmātsa yajamānabhāgo brahmaṇe samarpaṇīyaḥ*) The offering so become one does not harm, does not hinder, this Kshatriya. Therefore that sacrificer's share is to be delivered to the Brahman.
+<!-- P3300822 -->
+They praise the eating of the remainder of the offering by the priest called Brahman on behalf of the sacrificer: the priest called Brahman, who plays the chief part in the sacrifice, is the accomplisher for the completion of the sacrifice. Since this Brahman knows the three Vedas, all sacrifices are established in him. Therefore, because the Brahman eats the sacrificer's share, the remainder of the offering, the whole fruit of the sacrifice accrues to the sacrificer. As, if more water is put into water, both are mixed together; and just as whatever is put into fire all becomes one and joins together; so in the sacrifice the rites performed by the priests, Brahmanas and others, and all their fruits, join together equally for the priests and for the sacrificer. Even if the Kshatriya sacrificer does not eat the remainder of the offering, he receives its fruit as if he had eaten. Therefore the sacrificer's share, the remainder of the offering, must be delivered to the priest called Brahman.
+<!-- P3300823 -->
+Some offer in the fire, saying, "Prajapati's world called Vibhan: in it I place thee together with the sacrificer, svaha." He should not do that: the sacrificer's share is the sacrificer; he who does so casts the sacrificer into the fire; and if one should say to him, "You have cast the sacrificer into the fire; the fire will burn up his life; the sacrificer will die," so it would continue to be; therefore he should not lead him to hope, he should not lead him to hope: अग्नौ हैके जुह्वति प्रजापतेर्विभान्नाम लोकस्तस्मिंस्त्वा ददामि सह यजमानेन स्वाहेति (*agnau haike juhvati prajāpatervibhānnāma lokastasmiṃstvā dadāmi saha yajamānena svāheti*) तत्तथा न कुर्याद्य- जमानो वै यजमानभागो यजमानं ह सोऽग्नौ प्रवृणक्ति य एनं तत्र ब्रूयाद्यजमानमग्नौ प्रावा- र्क्षीः प्रास्याग्निःप्राणान्धक्ष्यति मरिष्यति यजमान इति शश्वत्तथा स्यातस्मात्तस्याऽऽशां नेयादाशां नेयात् (*tattathā na kuryādya- jamāno vai yajamānabhāgo yajamānaṃ ha so 'gnau pravṛṇakti ya enaṃ tatra brūyādyajamānamagnau prāvā- rkṣīḥ prāsyāgniḥprāṇāndhakṣyati mariṣyati yajamāna iti śaśvattathā syātasmāttasyā ' 'śāṃ neyādāśāṃ neyāt*)
+
+## kn.md
+
+[P3300824] (PDF p. 193)
+ಪಕ್ಷಾಂತರಮುಪನ್ಯಸ್ಯ ದೂಷಯತಿ—ಏಕೇ ಯಾಜ್ಞಿಕಾಸ್ತಂ ಯಜಮಾನಭಾಗಮಗ್ನೌ ಜುಹ್ವತಿ । ತತ್ರ ಪ್ರಜಾಪತೇರಿತ್ಯಾದಿಕೋ ಮಂತ್ರಃ । ಪ್ರಜಾಪತೇಃ ಸಂಬಂಧೀ ಯೋ ಲೋಕಸ್ತಸ್ಯ ವಿಭಾನಿತ್ಯೇತನ್ನಾಮಧೇಯಂ ವಿಶೇಷೇಣ ಭಾತೀತಿ ತದ್ವ್ಯುತ್ಪತ್ತೇಃ । ಯಜಮಾನಭಾಗ ಯಜ ಮಾನೇನ ಸಹ ತ್ವಾಂ ತಸ್ಮಿನ್ಲೋಕೇ ದಧಾಮಿ ಪ್ರಕ್ಷಿಪಾಮಿ । ತದರ್ಥಮಿದಂ ಸ್ವಾಹುತಮಸ್ತು । ಅನೇನ ಮಂತ್ರೇಣ ಯದ್ಧೋಮಾನುಷ್ಠಾನಮಸ್ತಿ ತತ್ತಥಾ ನ ಕುರ್ಯಾತ್ । ಯಜಮಾನಭಾಗಸ್ಯ ಯಜಮಾನಸ್ವರೂಪತ್ವೇನ ತಸ್ಯ ಭಾಗಸ್ಯ ಹೋಮೇ ಸ ಹೋಮಕರ್ತಾ ಯಜಮಾನಮೇವಾಗ್ನೌ ಪ್ರವೃಣಕ್ತಿ ಪ್ರವೃಕ್ತಂ ದಗ್ಧಂ ಕರೋತಿ । ತತ್ರ ತದಾನೀಂ ಯಃ ಶತ್ರುರಾಗತ್ಯೈನಂ ಕರ್ತಾರಂ ಬ್ರೂಯಾಚ್ಛಪೇತ । ಕಥಮಿತಿ ತದುಚ್ಯತೇ । ಹೇ ಹೋಮಕರ್ತಸ್ತ್ವಂ ಯಜಮಾನಮಗ್ನೌ ಪ್ರಾವಾರ್ಕ್ಷೀಃ ಪ್ರವೃಕ್ತವಾನ್ದಗ್ಧವಾನಸಿ । ಅಸ್ಯ ಯಜಮಾನಸ್ಯ ಪ್ರಾಣಾನಗ್ನಿಃ ಪ್ರಕರ್ಷೇಣ ಧಕ್ಷ್ಯತಿ ಸ ಯಜಮಾನೋ ಮರಿಷ್ಯತೀತಿ ಸ ಶಾಪೋಽವಶ್ಯಂ ತಥೈವ ಸ್ಯಾತ್ । ತಸ್ಮಾತ್ ತಸ್ಯ ಹೋಮಾಸ್ಯಾಶಾಮಿಚ್ಛಾಮಪಿ ನೇಯಾನ್ನ ಪ್ರಾಪ್ನುಯಾತ್ ಅಭ್ಯಾಸೋಽಧ್ಯಾಯಸಮಾಪ್ತ್ಯರ್ಥಃ ॥
+
+[P3300825] (PDF p. 194)
+ಯಜಮಾನನು ಭಕ್ಷಿಸಬೇಕಾದ ಹವಿಶ್ಶೇಷವನ್ನು ಬೇರೆ ವಿಧವಾಗಿ ವಿನಿಯೋಗಿಸಬೇಕೆಂಬ ವಿಷಯವನ್ನು ಹೇಳಿ ಅದನ್ನು ಖಂಡಿಸುವರು—ಕೆಲವರು ಕ್ಷತ್ರಿಯ ಯಜಮಾನ ಭಾಗವನ್ನು ಅಗ್ನಿಯಲ್ಲಿ ಹೋಮಮಾಡುತ್ತಾರೆ. ಆಗ ಪ್ರಜಾಪತೇ ಎಂಬ ಮಂತ್ರವನ್ನು ಹೇಳುವರು. ಈ ಲೋಕವು ಪ್ರಜಾಪತಿ ಸೃಷ್ಟವಾದುದರಿಂದ ಪ್ರಜಾಪತಿ ಸಂಬಂಧವು. ಆದ್ದರಿಂದ ಇದು ವಿಶೇಷವಾಗಿ ಪ್ರಕಾಶಿಸುತ್ತಿರುವುದು ಎಂಬ ಅರ್ಥವು ಈ ಮಂತ್ರಕ್ಕೆ ಭಾಸವಾಗುವುದು. ಎಲ್ಲೈ ಯಜಮಾನ ಭಾಗವೇ ಯಜ ಮಾನನ ಸಹಿತವಾಗಿ ನಿನ್ನನ್ನು ಈ ಲೋಕದಲ್ಲಿ ಹಾಕುತ್ತೇನೆ. ಆದಕ್ಕಾಗಿ ಆಹುತಿಯನ್ನರ್ಪಿಸುತ್ತೇನೆ ಎಂದು ಇದರ ಅರ್ಥವು. ಇಂತಹ ಅರ್ಥವಿರುವ ಈ ಮಂತ್ರದಿಂದ ಹೋಮಾನುಷ್ಠಾನವನ್ನು ಮಾಡಬಾರದು. ಏಕೆಂದರೆ ಯಜಮಾನ ಭಾಗವನ್ನು ಎಂದರೆ ಯಜಮಾನ ಸ್ವರೂಪವೇ ಆದ ಭಾಗವನ್ನು ಅಗ್ನಿಯಲ್ಲಿ ಹೋಮಮಾಡುವುದರಿಂದ ಯಜಮಾನನನ್ನೇ ಅಗ್ನಿಯಲ್ಲಿ ಹೋಮಮಾಡಿ ಭಸ್ಮಮಾಡಿದಂತೆ ಆಗುವುದು. ಆ ಕಾಲದಲ್ಲಿ ಯಜಮಾನನಿಗೆ ಆಗವೇ ಇರುವ ಶತ್ರುಗಳು ಒಂದು ಯಜ್ಞ ಕರ್ತೃವಾದ ಋತ್ವಿಕ್ಕನ್ನು ಕುರಿತು ಹೀಗೆ ಹೇಳಬಹುದು—ಯಜ್ಞಮಾಡಿಸುವ ಯಜ್ಞಕರ್ತನೇ, (ಹೋಮಕರ್ತನೇ) ನೀನು ಪಠಿಸುತ್ತಿರುವ ಹೋಮಮಂತ್ರದಿಂದ ಯಜಮಾನನನ್ನು ಅಗ್ನಿಯಲ್ಲಿ ಕೆಡವಿ ಹೋಮಮಾಡಿದಂತಾಯಿತು. ಅಗ್ನಿಯಲ್ಲಿ ಬಿದ್ದ ಯಜಮಾನನ ಪ್ರಾಣಗಳನ್ನು ಅಗ್ನಿಯು ದಹಿಸುವನು. ಅದರಿಂದ ಯಜಮಾನನು ಮೃತನಾಗುವನು ಎಂದು ಹೇಳಿದರೆ ಅದರಂತೆಯೇ ಆಗುವ ಸಂಭವವುಂಟು. ಎಂದರೆ ಈ ವಾಕ್ಯವು ಯಜಮಾನನ ವಿಷಯದಲ್ಲಿ ಶಾಪವಾಗಿ ಪರಿಣಮಿಸುವುದು. ಆದ್ದರಿಂದ ಈ ವಿಧವಾದ ಹೋಮವನ್ನು ಎಂದಿಗೂ ಮಾಡಕೂಡದು.
+
+[P3300826] (PDF p. 194)
+———
+
+[P3300827] (PDF p. 194)
+English Translation
+
+[P3300828] (PDF p. 195)
+ಇತಿ ಶ್ರೀಮತ್ಸಾಯಣಾಚಾರ್ಯವಿರಚಿತೇ ಮಾಧವೀಯೇ ವೇದಾರ್ಥಪ್ರಕಾಶ ಐತರೇಯಬ್ರಾಹ್ಮಣಭಾಷ್ಯಸ್ಯ ಚತುಸ್ತ್ರಿಂಶಾಧ್ಯಾಯೇ ಅಷ್ಟಮಃ ಖಂಡಃ ಇತಿ ಶ್ರೀಮದ್ರಾಜಾಧಿರಾಜಪರಮೇಶ್ವರ ವೈದಿಕಮಾರ್ಗಪ್ರವರ್ತಕ ವೀರಬುಕ್ಕಣಸಾಮ್ರಾಜ್ಯಧುರಂಧರ ಸಾಯಣಾಚಾರ್ಯಕೃತಾವೈತರೇಯಬ್ರಾಹ್ಮಣಭಾಷ್ಯೇ ಚತುಸ್ತ್ರಿಂಶೋಧ್ಯಾಯಃ ಸಮಾಪ್ತಃ ಇಲ್ಲಿಗೆ ಐತರೇಯಬ್ರಾಹ್ಮಣದಲ್ಲಿ ಮೂವತ್ತ ನಾಲ್ಕನೆಯ ಅಧ್ಯಾಯದಲ್ಲಿ ಎಂಟನೆಯ ಖಂಡವು ಸಮಾಪ್ತವಾದುದು ಮೂವತ್ತ ನಾಲ್ಕನೆಯ ಅಧ್ಯಾಯವು ಸಮಾಪ್ತವಾದುದು
+
+[P3300829] (PDF p. 196)
+ಅಥೈತರೇಯಬ್ರಾಹ್ಮಣೇ ಪಂಚವಿಂಶಾಧ್ಯಾಯೇ ಪ್ರಥಮಃ ಖಂಡಃ
+
+[P3300830] (PDF p. 196)
+ಐತರೇಯಬ್ರಾಹ್ಮಣದ ಮೂವತ್ತ್ಯೈದನೆಯ ಅಧ್ಯಾಯದಲ್ಲಿ ಮೊದಲನೆಯ ಖಂಡವು
+
+[P3300831] (PDF p. 196)
+[ವಿಶ್ವಂತರ ಎಂಬ ರಾಜನಿಗೆ, ಯಜ್ಞದಲ್ಲಿ ಸೋಮಪಾನ ಮಾಡುವುದಕ್ಕೆ ಬದಲಾಗಿ ಬೇರೆ ಪಥವನ್ನು ಅನುಸರಿಸಬೇಕೆಂದು ರಾಮ ಮಾರ್ಗವೇಯ ಎಂಬುವನು ಉಪದೇಶಿಸುವುದು.]
+
+[P3300832] (PDF p. 196)
+[ಶ್ಯಾಪರ್ಣನೆಂಬುವನ ಉಪಾಖ್ಯಾನವು. ರಾಮ ಎಂಬುವನು ತಮ್ಮ ಹಕ್ಕನ್ನು ಸ್ಥಾಪಿಸಿಕೊಳ್ಳುವುದು.]
+
+[P3300833] (PDF p. 196)
+ವಿಶ್ವಂತರೋ ಹ ಸೌಷದ್ಮನಃ ಶ್ಯಾಪರ್ಣಾನ್ಪರಿಚಕ್ಷಾಣೋ ವಿಶ್ವಾಪರ್ಣಂ ಯಜ್ಞಮೂಜಹ್ರೇ ತದ್ಧಾಸುಬುಧ್ಯ ಶ್ಯಾಪರ್ಣಾಸ್ತಂ ಯಜ್ಞಮೂಜಗ್ಮು- ಸ್ತೇ ಹ ತದಂತರ್ವೇದ್ಯಾಸಾಂಚಕ್ರಿರೇ ತಾನ್ಹ ದೃಷ್ಟ್ವೋವಾಚ ಪಾಪಸ್ಯ ವಾ ಇಮೇ ಕರ್ಮಣಃ ಕರ್ತಾರ ಆಸತೇಽಪ್ರೂತಾಯೈ ವಾಚೋ ವದಿತಾರೋ ಯಚ್ಛ್ಯಾಪರ್ಣಾ ಇಮಾನುತ್ಥಾಪಯತೇಮೇ ಮೋಽಸ್ತರ್ವೇದಿ ಮೂಽಸಿಷತೇತಿ ತಥೇತಿ ತಾನುತ್ಥಾಪಯಾಂಚಕ್ರುಃ ॥
+
+[P3300834] (PDF p. 196)
+ಕ್ಷತ್ರಿಯೋ ಯಜಮಾನೋ ಯಸ್ತಸ್ಯ ಹೋಮಾದಿ ವರ್ಣಿತಮ್ ॥ ಫಲನಾಮಾತು ಚಮಸಸ್ತಸ್ಯೈವಾತ್ರೋಪವರ್ಣ್ಯತೇ ॥ ೧ ॥
+
+[P3300835] (PDF p. 196)
+ತತ್ರಾದೌ ಕ್ಷತ್ರಿಯಸ್ಯ ಸೋಮಭಕ್ಷರಾಹಿತ್ಯಪ್ರದರ್ಶನಾರ್ಥಮುಪಾಖ್ಯಾನಮಾಹ-ಶೋಭನಂ ಸದ್ಮ ರಾಜಗೃಹಂ ಯಸ್ಯ ರಾಜ್ಞಂ ಸೋಽಯಂ ಸುಷದ್ಮಾ ತಸ್ಯ ಪುತ್ರಃ ಸೌಷದ್ಮನಃ । ಸ ಚ ವಿಶ್ವಂತರ- ನಾಮಕಃ । ಸ ಕದಾಚಿದ್ಯಾಗಂ ಚಿಕೀರ್ಷುಃ ಶ್ಯಾಪರ್ಣನಾಮಕಾನ್ ಬ್ರಾಹ್ಮಣವಿಶೇಷಾನ್ ಪರಿ- ಚಕ್ಷಾಣ ಆರ್ತ್ವಿಜ್ಯೇ ನಿರಾಕುರ್ವನ್ವಿಶ್ವಾಪರ್ಣಂ ಯಜ್ಞಮಾಜಹ್ರೇ ಶ್ಯಾಪರ್ಣನಾಮಕಬ್ರಾಹ್ಮಣ- ವಿರಹಿತಮೇವ ಯಜ್ಞಮನುಷ್ಠಿತವಾನ್। ತದ್ಧ ತತ್ಸರ್ವಂ ಶ್ಯಾಪರ್ಣನಾಮಕಾ ಬ್ರಾಹ್ಮಣಾ ಅನುಬುದ್ಧ್ಯ ಮನುಷ್ಯಮುಖಾದವಗತ್ಯ ವಿಶ್ವಂತರೇಣ ರಾಜ್ಞಾ ತದಾನೀಮನಾಹೂತಾ ಏವ ತಂ ಯಜ್ಞಮಾಜಗ್ಮುಃ ಆಗತ್ಯ ತೇ ಹ ತ ಏವ ಶ್ಯಾಪರ್ಣಾಸ್ತದಂತರ್ವೇದಿ ತಸ್ಯ ಯಜ್ಞಸ್ಯ ವೇದಿಮಧ್ಯ ಆಸಾಂಚಕ್ರಿರೇ ರಾಜಾನುಜ್ಞಾಮಂತರೇಣ ಸ್ವಯಮೇವೋಪವಿಷ್ಟವಂತಃ । ರಾಜಾ ತಾನುದ್ಧಂಡಾಞ್ ಶ್ಯಾಪರ್ಣಾನ್ ದೃಷ್ಟ್ವಾ ಸ್ವಕೀಯಾನ್ ವೇತ್ರಪಾಣೀನ್ ಪುರುಷಾನುವಾಚ । ಯುದ್ಧೇ ಶ್ಯಾಪರ್ಣಾಃ ಸಂತೀಮೇ- ಪೂತಾಯೈ ವಾಚೋ ವದಿತಾರೋಽಪೂತಾಂ ವಾಚಂ ಮದೀಯಾಜ್ಞಾರೂಪಾಂ ವದಂತಃ ಪಾಪಸ್ಯ ಕರ್ಮಣಃ ಕರ್ತಾರೋ ಧೌರ್ತ್ಯರೂಪಂ ವ್ಯಾಪಾರಂ ಕರ್ತುಮುದ್ಯತಾ ಇಹಾಸತೇ । ಇಮೇ ಶ್ಯಾಪರ್ಣಾ ಮೇಂತರ್ವೇದಿ ಮದೀಯಾಯಾ ವೇದೇರ್ಮಧ್ಯೇ ಮಾಸಿಷತ ಸ್ವಯಮೇವೋಪವಿಷ್ಟಾ ಇಮಾನ್ ಧೂರ್ತಾನ್ ಹೇ ವೇತ್ರಪಾಣಯ ಉತ್ಥಾಪಯತ । ಇತ್ಯೇವಂ ರಾಜ್ಞೋಕ್ತ್ವಾ ವೇತ್ರ- ಪಾಣಯಸ್ತಥೇತ್ಯಂಗೀಕೃತ್ಯ ತಾನ್ ಶ್ಯಾಪರ್ಣಾನುತ್ಥಾಪಯಾಂಚಕ್ರುಃ ॥
+
+[P3300836] (PDF p. 197)
+ಈಗ ಕ್ಷತ್ರಿಯನಾದವನು ಯಜ್ಞದಲ್ಲಿ ಸೋಮಪಾನವನ್ನು ಮಾಡಬಾರದೆಂಬುವುದನ್ನು ತಿಳಿಸುವುದಕ್ಕಾಗಿ ಒಂದು ಪೂರ್ವೇತಿಹಾಸವನ್ನು ಹೇಳುವರು-ಉತ್ತಮವಾದ ಅರಮನೆಯುಳ್ಳ ರಾಜನಿಗೆ ಸುಷದ್ಮಾ ಎಂದು ಹೆಸರು. ಅವನ ಪುತ್ರನಿಗೆ ಸೌಷದ್ಮನಃ ಎಂದು ಹೆಸರು. ಅವನ ನಿಜವಾದ ಹೆಸರು ವಿಶ್ವಂತರ ಎಂದು. ಈ ರಾಜನು ಒಂದಾನೊಂದು ಕಾಲದಲ್ಲಿ ಯಜ್ಞಮಾಡಬೇಕೆಂದು ಅಪೇಕ್ಷಿಸಿ ತನ್ನ ಕುಲಪುರೋಹಿತರಾದ ಶ್ಯಾಪರ್ಣ ಎಂಬ ಹೆಸರಿನ ಬ್ರಾಹ್ಮಣರನ್ನು ತಿರಸ್ಕರಿಸಿ ಯಜ್ಞಮಾಡಿಸುವುದಕ್ಕಾಗಿ ಅವರನ್ನು ಕರೆಯದೆ ವಿಶ್ವಾಪರ್ಣ ಎಂಬ ಹೆಸರಿನ ಬೇರೆ ಕೆಲವು ಬ್ರಾಹ್ಮಣರನ್ನು ಕರೆಸಿ ಅವರ ಮೂಲಕ ಯಜ್ಞಮಾಡಲು ಪ್ರಾರಂಭಿಸಿದನು. ರಾಜನ ಹಿಂದಿನ ಕುಲಪುರೋಹಿತರಾದ ಶ್ಯಾಪರ್ಣರೆಂಬ ಬ್ರಾಹ್ಮಣರು ಕೆಲವು ಪುರುಷರ ಮೂಲಕ ತಮ್ಮ ರಾಜನಾದ ವಿಶ್ವಂತರ ಎಂಬುವನು ತಮ್ಮನ್ನು ಕರೆಯದೆ ಯಜ್ಞಮಾಡಲು ಪ್ರಾರಂಭಿಸಿ ಅನಾಹುತವನ್ನೇ ಮಾಡಿರುವನೆಂದು ಭಾವಿಸಿ ಕರೆಯದಿದ್ದರೂ ಅವನ ಯಜ್ಞಕ್ಕೆ ಬಂದರು. ಹೀಗೆ ಬಂದ ಶ್ಯಾಪರ್ಣರೆಂಬ (ಹಿಂದಿನ ಪುರೋಹಿತರು) ರಾಜನ ಅನುಜ್ಞೆ ಇಲ್ಲದೆ ತಾನೇ ಬಂದು ಯಜ್ಞಶಾಲೆಯ ಮಧ್ಯದಲ್ಲಿದ್ದ ಅಂತರ್ವೇದಿಯಲ್ಲಿ ತಾವೇ ಕುಳಿತುಕೊಂಡರು. ರಾಜನಾದರೋ ಉದ್ಧಟತನದಿಂದ ವರ್ತಿಸುತ್ತಿರುವ (ತನ್ನ ರಾಜ್ಞೆ ಯಿಲ್ಲದೆ ಯಜ್ಞವೇದಿಯಲ್ಲಿ ಬಂದು ಕುಳಿತಿರುವ) ಶ್ಯಾಪರ್ಣರನ್ನು ನೋಡಿ ಕೋಪೋದ್ದೀಪಿತನಾಗಿ ತನ್ನ ಬಳಿಯಲ್ಲಿ ಬೆತ್ತಗಳನ್ನು ಹಿಡಿದು ರಾಜಾಜ್ಞೆಯನ್ನು ಪಾಲಿಸಲು ನಿಂತಿರುವ ಕೆಲವು ಪುರುಷರನ್ನು ಕುರಿತು ಇಂತೆಂದನು-ನನ್ನ ಆಜ್ಞೆಯನ್ನು ಪಾಲಿಸುವ ಎಲೈ ಪುರುಷರೇ, ಈ ಶ್ಯಾಪರ್ಣರೆಂಬ ಇಲ್ಲಿ ಕುಳಿತಿರುವ ಬ್ರಾಹ್ಮಣಾಧಮರು ಕೆಟ್ಟ ಮಾತುಗಳನ್ನು ಆಡುತ್ತಿರುವರು. ಆಜ್ಞಾರೂಪವಾದ ನನ್ನ ಮಾತನ್ನು ಉಲ್ಲಂಘಿಸಿ ದುರ್ಭಾಷೆಗಳನ್ನಾಡುತ್ತಾ ಕೆಟ್ಟಕೆಲಸಗಳನ್ನು ಮಾಡುತ್ತಾ ಧೂರ್ತತನದಿಂದ ನೀಚಕಾರ್ಯಗಳಲ್ಲಿ ಪ್ರವೃತ್ತರಾಗಿ ಇಲ್ಲಿ ಕುಳಿತಿರುವರು. ಈ ಧೂರ್ತರನ್ನು ನಾನು ಹೇಳಿಕಳಿಸಿ ಕರೆಸಲಿಲ್ಲ. ತಾವಾಗಿಯೇ ಬಂದು ಇಲ್ಲಿ ಕುಳಿತಿರು- ವರು. ಬೆತ್ತವನ್ನು ಹಿಡಿದಿರುವ ನೀವು ಇವರನ್ನು ಚೆನ್ನಾಗಿ ಪ್ರಹರಿಸಿ ಇಲ್ಲಿಂದ ಇವರನ್ನು ಎದ್ದುಹೋಗುವಂತೆ ಮಾಡಿರಿ ಎಂದು ಆಜ್ಞಾಪಿಸಲು ಆ ಭೃತ್ಯರು ಹಾಗೆಯೇ ಆಗಲೆಂದು ಆ ಶ್ಯಾಪರ್ಣರನ್ನು ಅವರು ಕುಳಿತಿದ್ದ ಸ್ಥಳದಿಂದ ಅವರನ್ನು ಎಬ್ಬಿಸಿ ಹೊರಕ್ಕೆ ಕಳುಹಿಸಿದರು.
+
+[P3300837] (PDF p. 197)
+ತೇ ಹೋತ್ಥಾಪ್ಯಮಾನಾ ರುರುವಿರೇ ಯೇ ತೇಭ್ಯೋ ಭೂತವೀರೇ- ಭ್ಯೋಽಸಿತಮೃಗಾಃ ಕಶ್ಯಪಾನಾಂ ಸೋಮಪೀಥಮಭಿಜಿಗ್ಯುಃ ಪಾರಿ- ಕ್ಷಿತಸ್ಯ ಜನಮೇಜಯಸ್ಯ ವಿಕಶ್ಯಪೇ ಯಜ್ಞೇ ತೈಸ್ತೇ ತತ್ರ ವೀರವಂತ ಆಸುಃ ಕಃ ಸ್ವಿತ್ತೋಽಸ್ಮಾಕ ಮಸ್ತಿ ವೀರೋ ಯ ಇಮಂ ಸೋಮು- ಪೀಥಮಭಿಜೇಷ್ಯತೀತಿ ॥
+
+[P3300838] (PDF p. 198)
+ತೇಷಾಂ ಶ್ಯಾಪರ್ಣಾನಾಂ ವೃತ್ತಾಂತಮಾಹ-ವೇತ್ರಪಾಣಿಭಿರುತ್ಥಾಪ್ಯಮಾನಾಸ್ತೇ ಶ್ಯಾಪರ್ಣಾ ಬ್ರಾಹ್ಮಣಾ ರುರುವಿರೇ ರವಂ ಶಬ್ದಂ ಪರಸ್ಪರಮುಚ್ಚೈರ್ಧ್ವನಿಂ ಕೃತವಂತಃ । ತತ್ರ ಧೃಷ್ಟಾಃ ಕೇಚಿ- ದಸ್ಯಾಸ್ಪ್ರತಿ ಕಾಚಿತ್ಪುರಾತನೀಂ ಕಥಾಮೂಚುಃ । ಪರಿಕ್ಷಿತಃ ಪುತ್ರೋ ಜನಮೇಜಯೋಽಭ್ಯೋ ಯೋ ರಾಜಾ ಸ ಕದಾಚಿತ್ಕಶ್ಯಪವಂಶೋತ್ಪನ್ನಾನ್ ಬ್ರಾಹ್ಮಣಾಸ್ ವಿಹಾಯ ವಿಕಶ್ಯಪಂ ಯಜ್ಞಂ ಭೂತ- ವೀರಸಂಜ್ಞಕೈರ್ಬ್ರಾಹ್ಮಣೈರ್ಋತ್ವಿಗ್ಭಿಃ ಕಾರಯಾಮಾಸ । ತದಾನೀಂ ಕಶ್ಯಪಾನಾಂ ಮಧ್ಯೇ ಯೇ ಕೇಚಿದಸಿತಮೃಗನಾಮಕಾಃ ಪುರುಷಾಃ ಸೋಮಪೀಥಂ ಜನಮೇಜಯಸಂಬಂಧಿನಂ ಸೋಮಯಾಗಂ ತೇಭ್ಯೋ ಭೂತವೀರಸಂಜ್ಞಕೇಭ್ಯೋ ಬ್ರಾಹ್ಮಣೇಭ್ಯೋ ಬಲಾದಾಕೃಷ್ಯ ಸ್ವಯಮಭಿಜಿಗ್ಯುರಭಿತೋ ಜಯಂ ಪ್ರಾಪ್ತಾಃ । ಬಹುಷು ಯಜ್ಞಪ್ರಯೋಗೇಷು ವಿಜಗೀಷುಕಥಾಂ ಕೃತ್ವಾ ತಾನ್ ಭೂತ- ವೀರಾನ್ ಬ್ರಾಹ್ಮಣಾನ್ ಪರಾಜಯಂ ಪ್ರಾಪಯ್ಯ ಸ್ವಯಮಸಿತಮೃಗನಾಮಾನೋ ಯೈ ಜಿತವಂತ- ಸ್ತೈರಸಿತಮೃಗೈಸ್ತೇ ಕಶ್ಯಪಾಸ್ತತ್ರ ಜನಮೇಜಯಸ್ಯ ಯಜ್ಞೇ ವೀರವಂತಃ ಶೂರಪುರುಷೋಪೇತಾ ಆಸುಃ । ಏತಾಂ ಕಥಾಮುದಾಹೃತ್ಯ ಶ್ಯಾಪರ್ಣಾಃ ಸ್ವಕೀಯಾನೇವಂ ಪೃಚ್ಛಂತಿ । ಅಸ್ಮಾಕಂ ರಾಜ್ಞಾ ತಿರಸ್ಕೃತಾನಾಮಸ್ಮಾಕಂ ಮಧ್ಯೇ ಯಃ ಪುಮಾನಿಮಂ ಸೋಮಪೀಥಂ ವಿಶ್ವಂತರಸ್ಯ ರಾಜ್ಞಃ ಸೋಮಯಾಗಮಭಿಜೇಷ್ಯತಿ ಸ ತಾದೃಶೋ ವೀರಃ ಕಶ್ಚಿದಸ್ತಿ ಯಃ ಕೋಪಿ ಕಿಮಸ್ತೀತ್ಯೇವ- ಮುಚ್ಚೈಃ ಶಬ್ದಂ ಚಕ್ರುಃ ॥
+
+[P3300839] (PDF p. 198)
+ಶ್ಯಾಪರ್ಣರೆಂಬ ಆ ಬ್ರಾಹ್ಮಣರ ಮುಂದಿನ ವೃತ್ತಾಂತವನ್ನು ತಿಳಿಸುವರು—ಬೆತ್ತವನ್ನು ಹಿಡಿದ ರಾಜಸೇವಕರಿಂದ ಯಜ್ಞವೇದಿಯನ್ನು ಬಿಟ್ಟು ಹೊರಮಾಡಲ್ಪಟ್ಟ ಶ್ಯಾಪರ್ಣರೆಂಬ ಆ ಬ್ರಾಹ್ಮಣರು ಘಟ್ಟಿಯಾಗಿ ಕೂಗಿಕೊಳ್ಳುತ್ತಾ ಧೂರ್ತರಾದ ಇತರ ಕೆಲವರೊಡನೆ ಈ ರಾಜನ ನಡತೆಯ ವಿಚಾರವಾಗಿ ಹಿಂದೆ ನಡೆದ ಕಥೆಯನ್ನು ಪರಸ್ಪರ ಹೇಳುತ್ತಿದ್ದರು. ಎಲೈ ಪುರುಷರೇ ಇಲ್ಲಿ ಕೇಳಿ. ಪೂರ್ವದಲ್ಲಿ ಪರೀಕ್ಷಿತ್ ಎಂಬ ರಾಜನ ಪುತ್ರನಾದ ಜನಮೇಜಯನೆಂಬುವನು ಇದ್ದನು. ಅವನು ಯಜ್ಞಮಾಡುವಾಗ ತನ್ನ ಕುಲಪುರೋಹಿತರಾದ ಕಶ್ಯಪರನ್ನು ಬಿಟ್ಟುಬಿಟ್ಟು ಆ ಕಶ್ಯಪವಂಶದವರನ್ನೂ ಅಲಕ್ಷಿಸಿ ಭೂತವೀರ ಎಂಬ ಹೆಸರಿನ ಬ್ರಾಹ್ಮಣರನ್ನು ಕರೆಸಿ ಅದರ ಮೂಲಕ ಯಜ್ಞಮಾಡುತ್ತಿದ್ದನು. ಆಗ ಕಶ್ಯಪವಂಶದಲ್ಲಿ ಇದ್ದ ಕೆಲವರು ಎಂದರೆ ಅಸಿತಮೃಗ ಎಂಬ ಹೆಸರಿನಿಂದ ಪ್ರಸಿದ್ಧರಾದ ಕೆಲವು ಪುರುಷರು (ಬ್ರಾಹ್ಮಣರು) ಸೋಮಪೀಥದ (ಸೋಮಪಾನ ಮಾಡುವದಿನ) ದಿನದಲ್ಲಿ ಜನಮೇಜಯರಾಜನ ಸೋಮಯಾಗವನ್ನು ಪ್ರವೇಶಿಸಿ ಅಲ್ಲಿ ಯಜ್ಞವನ್ನು ಮಾಡಿಸುತ್ತಿದ್ದ ಋತ್ವಿಜ ರಾದ ಭೂತವೀರ ಎಂಬ ಬ್ರಾಹ್ಮಣರಿಂದ ಬಲವಂತವಾಗಿ ಎಲ್ಲವನ್ನೂ ಕಿತ್ತುಕೊಂಡು ಅವರನ್ನು ಓಡಿಸಿ ಎಲ್ಲೆಲ್ಲಿಯೂ ಜಯ ಶಾಲಿಗಳಾದರು. ಈ ರೀತಿ ಜನಮೇಜಯರಾಜನ ಯಜ್ಞದಲ್ಲಿ ಭೂತವೀರರೆಂಬ ಬ್ರಾಹ್ಮಣರನ್ನು ಸೋಲಿಸಿ ತಾವೇ ಎಂದರೆ ಅಸಿತಮೃಗ ಎಂಬ ಕಶ್ಯಪವಂಶದ ಬ್ರಾಹ್ಮಣರೇ ಗೆದ್ದು ಬಹಳ ಶೂರಪುರುಷರೆಂದು ಖ್ಯಾತಿಯನ್ನು ಪಡೆದರು. ಈ ಕಥೆಯನ್ನು ಪರಸ್ಪರ ಹೇಳಿಕೊಳ್ಳುತ್ತಾ ಆ ಶ್ಯಾಪರ್ಣರೆಂಬುವರು ತಮ್ಮ ತಮ್ಮಲ್ಲಿಯೇ ಹೀಗೆ ಕೇಳುತ್ತಾ ಇದ್ದರು—ಈಗ ಹೇಳಿದಂತೆ ಮಾಡಲು ಈ ವಿಶ್ವಂತರರಾಜನ ಯಜ್ಞದಲ್ಲಿ ಸೋಮಯಾಗವನ್ನು ಪರಾಭವಗೊಳಿಸಿ ಗೆಲ್ಲುವ ಶೂರನಾದ ಪುರುಷನೊಬ್ಬನೂ ನಮ್ಮಲ್ಲಿಲ್ಲವೇ ಎಂದು ಘಟ್ಟಿಯಾಗಿ ಶಬ್ದಮಾಡುತ್ತಾ ಪರಸ್ಪರ ಕಿರಿಚಿಕೊಳ್ಳುತ್ತಿದ್ದರು.
+
+[P3300840] (PDF p. 198)
+ಅಯಮಹಮಸ್ಮಿ ವೋ ವೀರ ಇತಿ ಹೋವಾಚ ರಾಮೋ ಮಾರ್ಗ- ವೇಯಃ ॥
+
+[P3300841] (PDF p. 199)
+ತಸ್ಯ ಶ್ಯಾಪರ್ಣಾನಾಂ ಪ್ರಶ್ನಸ್ಯ ತನ್ಮಧ್ಯೇ ಕೇನಚಿದುಕ್ತಮುತ್ತರಂ ದರ್ಶಯತಿ—ಮೃಗ- ವುರ್ಣಾಮು ಕಾಚಿದ್ಯೋಷಿತ್ತಸ್ಯಾಃ ಪುತ್ರೋ ರಾಮನಾಮಾ ಕಶ್ಚಿದ್ಬ್ರಹ್ಮಣ ಏವಮುವಾಚ । ಹೇ ಶ್ಯಾಪರ್ಣಾ ವೋ ಯುಷ್ಮಾಕಂ ಮಧ್ಯೇ ವೀರಃ ಪರಕೀಯಾನ್ ವಿಜೇತುಂ ಶೂರೋಽಹಮಯ- ಮಸ್ಮಿ ಭವತಾಂ ಪುರೋ ವರ್ತಮಾನೋಽಸ್ಮೀತಿ ॥
+
+[P3300842] (PDF p. 199)
+ಆ ಶ್ಯಾಪರ್ಣರ ಮಧ್ಯದಲ್ಲಿದ್ದ ಓರ್ವ ಪುರುಷನು ಮೇಲಿನ ಶ್ಯಾಪರ್ಣರ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರವಿತ್ತನು—ಎಲೈ ಶ್ಯಾಪರ್ಣರೇ ಕೇಳಿ. ಮೃಗವು ಎಂಬ ಹೆಸರಿನ ಓರ್ವ ಸ್ತ್ರೀ ಇದ್ದಳು. ಅವಳ ಪುತ್ರನಾದ ರಾಮು ಎಂಬ ಬ್ರಾಹ್ಮಣನೊಬ್ಬನು ಹೀಗೆ ಹೇಳಿದನು- ಎಲೈ ಶ್ಯಾಪರ್ಣರೇ, ಚಿಂತಿಸಬೇಡಿ. ನಿಮ್ಮ ಮಧ್ಯದಲ್ಲಿ ಶೂರನಾದ ನಾನಿರುವೆನು. ಪರಕೀಯರಾದ ಶತ್ರುಗಳನ್ನು ನಾನು ಶಯಿಸಲು ಶಕ್ತನಾಗಿರುವೆನು. ನಾನು ನಿಮ್ಮ ಮಧ್ಯದಲ್ಲಿ ನಿಮಗೆ ಸಹಾಯಕನಾಗಿರುವಾಗ ನೀವು ಏತಕ್ಕಾಗಿ ಚಿಂತಿಸಬೇಕು ಎಂದನು.
+
+[P3300843] (PDF p. 199)
+ರಾಮೋ ಹಾಽಽಸ ಮಾರ್ಗವೇಯೋಽನೂಚಾನಃ ಶ್ಯಾಪರ್ಣೀಯಸ್ತೇಷಾಂ ಹೋತ್ರಿಷ್ಠತಾಮುವಾಚಾಽಪಿ ನು ರಾಜನ್ನಿತ್ಥಂವಿದಂ ವೇದೇರುತ್ಥಾ- ಪಯಂತೀತಿ ಯಸ್ತ್ವಂ ಕಥಂ ವೇತ್ಥ ಬ್ರಹ್ಮಬಂಧವಿತಿ ॥
+
+[P3300844] (PDF p. 199)
+ತಸ್ಯ ರಾಮಸ್ಯ ವೃತ್ತಾಂತಮಾಹ—ಶ್ಯಾಪರ್ಣೀಯಃ ಶ್ಯಾಪರ್ಣಾನಾಂ ಬ್ರಾಹ್ಮಣಾನಾಂ ಸಂಬಂಧೀ ಮೃಗವುಪುತ್ರೋ ರಾಮೋಽನೂಚಾನಃ ಸಾಂಗವೇದಶಾಸ್ತ್ರಪಾರಂಗತ ಆಸ ತತ್ರಾವಸ್ಥಿತ- ವಾನ್ । ತೇಷಾಂ ಶ್ಯಾಪರ್ಣಾನಾಂ ವೇದೇರುತ್ತಿಷ್ಠತಾಂ ಮಧ್ಯೇಽವಸ್ಥಿತೋ ರಾಮೋ ವಿಶ್ವಂತರಂ ಪ್ರತ್ಯೇವಮುವಾಚ । ರಾಜನ್ನಿತ್ಥಂವಿದಂ ಯಾಗಸಂಬಂಧಿಪ್ರಯೋಗಪ್ರಕಾರಾಭಿಜ್ಞಂ ಮಾಮಪಿ ತ್ವದೀಯಾ ವೇತ್ರಪಾಣಯೋ ನು ಕ್ಷಿಪ್ರಂ ವೇದೇರುತ್ಥಾಪಯಂತಿ ತದೇತದಯುಕ್ತಮಿತಿ । ತಚ್ಛ್ರುತ್ವಾ ವಿಶ್ವಂತರೋ ರಾಜೈವಮುವಾಚ । ಹೇ ಬ್ರಹ್ಮಬಂಧೋ ಬ್ರಾಹ್ಮಣಾಧಮ ರಾಮ ಯಸ್ತ್ವಂ ಧಾರ್ಷ್ಟ್ಯಾದ್ಬ್ರವೀಷಿ ಸ ತ್ವಂ ಕಥಂ ವೇತ್ಥೇತಿ । ಅತ್ರ ರಾಜೋವಾಚೇತ್ಯಧ್ಯಾಹರ್ತವ್ಯಂ ॥
