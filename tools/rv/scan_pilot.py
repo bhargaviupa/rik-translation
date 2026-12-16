@@ -5,8 +5,8 @@
         renders PDF pages FIRST..LAST (PDF page numbers) to volN/work/scan_pilot/, counts the input tokens (free) and prints the cost estimate. Nothing is sent.
   python3 tools/rv/scan_pilot.py run VOL PDF FIRST LAST [--dpi 200] [--model ...] [--max-usd 3]
         sends each page (one request per page) and writes volN/work/scan_pilot/pages.md (page marks `<!-- PDF n -->`) and the usage to volN/parts/scan_pilot.md.
-  python3 tools/rv/scan_pilot.py render VOL PDF FIRST LAST
-        only renders the pages (the top and bottom halves of each page as volN/work/scan_pilot/p-NNNNa.jpg and p-NNNNb.jpg, 1568 px wide) for agents that read images themselves; no API.
+  python3 tools/rv/scan_pilot.py render VOL PDF FIRST LAST [--base B]
+        only renders the pages (the top and bottom halves of each page as volN/work/scan_pilot/p-NNNNa.jpg and p-NNNNb.jpg, 1568 px wide) for agents that read images themselves; no API. --base B: a volume in several PDFs; the files are numbered PDF page + B (Vol 31).
   python3 tools/rv/scan_pilot.py compare VOL REF.md
         compares volN/work/scan_pilot/pages.md with a machine-read text of the same pages (words, numerals, Kannada digits): a measured error rate.
 
@@ -28,13 +28,13 @@ Answer with the transcription only."""
 def key():
     k = os.environ.get('RIK_API_KEY') or os.environ.get('ANTHROPIC_API_KEY'); assert k, 'set RIK_API_KEY'; return k
 def args():
-    a = sys.argv[1:]; kw = {'dpi': 200, 'model': 'claude-sonnet-5-5', 'max_usd': 3.0}; pos = []
+    a = sys.argv[1:]; kw = {'dpi': 200, 'model': 'claude-sonnet-5-5', 'max_usd': 3.0, 'base': 0}; pos = []
     i = 0
     while i < len(a):
-        if a[i] in ('--dpi', '--model', '--max-usd'): kw[a[i][2:].replace('-', '_')] = type(kw[a[i][2:].replace('-', '_')])(a[i + 1]); i += 2
+        if a[i] in ('--dpi', '--model', '--max-usd', '--base'): kw[a[i][2:].replace('-', '_')] = type(kw[a[i][2:].replace('-', '_')])(a[i + 1]); i += 2
         else: pos.append(a[i]); i += 1
     return pos, kw
-def render(vol, pdf, first, last, dpi):
+def render(vol, pdf, first, last, dpi, pbase=0):
     """Each page is rendered at the width of its scan (the PDF page size of some scans is wrong, so -r is not used), cut at the emptiest line near the middle into a top and a
     bottom half, and each half is shrunk to 1568 px wide (the API shrinks anything larger, which would blur the small Kannada print). Returns [(page, [top.jpg, bottom.jpg])]."""
     import numpy as np
@@ -49,8 +49,8 @@ def render(vol, pdf, first, last, dpi):
         halves = []
         for name, box in (('a', (0, 0, w, cut)), ('b', (0, cut, w, h))):
             part = im.crop(box); part = part.resize((1568, max(1, round(part.size[1] * 1568 / part.size[0]))), Image.LANCZOS)
-            fn = os.path.join(d, f'p-{pg:04d}{name}.jpg'); part.save(fn, quality=88); halves.append(fn)
-        os.remove(f); out.append((pg, halves))
+            fn = os.path.join(d, f'p-{pg + pbase:04d}{name}.jpg'); part.save(fn, quality=88); halves.append(fn)
+        os.remove(f); out.append((pg + pbase, halves))
     return out
 def content(halves):
     c = [{'type': 'text', 'text': 'The next two images are the TOP half and the BOTTOM half of ONE printed page (cut at an empty line between two lines of print). Transcribe the whole page once, top to bottom.'}]
@@ -90,5 +90,5 @@ if __name__ == '__main__':
     pos, kw = args(); mode = pos[0]
     if mode == 'compare': compare(pos[1], pos[2])
     elif mode == 'render':
-        r = render(pos[1], pos[2], int(pos[3]), int(pos[4]), kw['dpi']); print(len(r), 'pages rendered to', os.path.dirname(r[0][1][0]))
+        r = render(pos[1], pos[2], int(pos[3]), int(pos[4]), kw['dpi'], kw['base']); print(len(r), 'pages rendered to', os.path.dirname(r[0][1][0]))
     else: plan_or_run(mode, pos[1], pos[2], int(pos[3]), int(pos[4]), kw)
