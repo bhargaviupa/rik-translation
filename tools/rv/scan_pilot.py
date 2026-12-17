@@ -28,10 +28,10 @@ Answer with the transcription only."""
 def key():
     k = os.environ.get('RIK_API_KEY') or os.environ.get('ANTHROPIC_API_KEY'); assert k, 'set RIK_API_KEY'; return k
 def args():
-    a = sys.argv[1:]; kw = {'dpi': 200, 'model': 'claude-sonnet-5-5', 'max_usd': 3.0, 'base': 0}; pos = []
+    a = sys.argv[1:]; kw = {'dpi': 200, 'model': 'claude-sonnet-5-5', 'max_usd': 3.0, 'base': 0, 'system': ''}; pos = []
     i = 0
     while i < len(a):
-        if a[i] in ('--dpi', '--model', '--max-usd', '--base'): kw[a[i][2:].replace('-', '_')] = type(kw[a[i][2:].replace('-', '_')])(a[i + 1]); i += 2
+        if a[i] in ('--dpi', '--model', '--max-usd', '--base', '--system'): kw[a[i][2:].replace('-', '_')] = type(kw[a[i][2:].replace('-', '_')])(a[i + 1]); i += 2
         else: pos.append(a[i]); i += 1
     return pos, kw
 def render(vol, pdf, first, last, dpi, pbase=0):
@@ -78,6 +78,27 @@ def plan_or_run(mode, vol, pdf, first, last, kw):
     log = os.path.join(ROOT, f'vol{vol}', 'parts', 'scan_pilot.md'); os.makedirs(os.path.dirname(log), exist_ok=True)
     open(log, 'a', encoding='utf8').write(f'| PDF {first}–{last} | {kw["model"]} | {kw["dpi"]} dpi | in {tin} out {tout} | ${cost:.2f} |\n')
     print(f'done: {len(files)} pages, in {tin} out {tout}, cost ${cost:.2f} → vol{vol}/work/scan_pilot/pages.md')
+def api_pages(vol, pdf, pdfpages, kw):
+    """api VOL PDF P1,P2,... [--base B] [--system FILE] [--max-usd X] [--model M] [--dry]: one request per page (full transcription, doubts after `=== DOUBTS ===`);
+    writes volN/work/scan_pages/pNNNN.md (never over an existing non-empty file) and work/doubts/pNNNN.tsv; usage and cost appended to volN/parts/scan_pilot.md."""
+    import anthropic
+    c = anthropic.Anthropic(api_key=key()); pin, pout = PRICES[kw['model']]; system = open(kw['system'], encoding='utf8').read() if kw['system'] else SYSTEM
+    sp = os.path.join(ROOT, f'vol{vol}', 'work', 'scan_pages'); dp = os.path.join(ROOT, f'vol{vol}', 'work', 'doubts'); os.makedirs(sp, exist_ok=True); os.makedirs(dp, exist_ok=True)
+    tin = tout = 0; done = 0
+    for p in pdfpages:
+        num = p + kw['base']; f = os.path.join(sp, f'p{num:04d}.md')
+        if os.path.exists(f) and os.path.getsize(f): print('skip', num, '(exists)'); continue
+        (pg, hv), = render(vol, pdf, p, p, kw['dpi'], kw['base'])
+        r = c.messages.create(model=kw['model'], max_tokens=8000, system=system, messages=[{'role': 'user', 'content': content(hv)}])
+        t = ''.join(b.text for b in r.content if b.type == 'text'); tin += r.usage.input_tokens; tout += r.usage.output_tokens
+        body, _, dbt = t.partition('=== DOUBTS ===')
+        open(f, 'w', encoding='utf8').write(body.strip() + '\n'); open(os.path.join(dp, f'p{num:04d}.tsv'), 'w', encoding='utf8').write(dbt.strip() + ('\n' if dbt.strip() else ''))
+        done += 1; cost = tin * pin / 1e6 + tout * pout / 1e6; print('page', num, r.usage.input_tokens, r.usage.output_tokens, f'stop={r.stop_reason}', f'total ${cost:.2f}', flush=True)
+        if cost > kw['max_usd']: print('STOP: --max-usd reached'); break
+    cost = tin * pin / 1e6 + tout * pout / 1e6
+    log = os.path.join(ROOT, f'vol{vol}', 'parts', 'scan_pilot.md'); os.makedirs(os.path.dirname(log), exist_ok=True)
+    open(log, 'a', encoding='utf8').write(f'| api pages {done} (PDF {pdfpages[0]}..{pdfpages[-1]} base {kw["base"]}) | {kw["model"]} | in {tin} out {tout} | ${cost:.2f} |\n')
+    print(f'done: {done} pages, in {tin} out {tout}, cost ${cost:.2f}')
 KD = str.maketrans('೦೧೨೩೪೫೬೭೮೯', '0123456789')
 def words(t): return re.findall(r'[^\s\[\]<>|()*#`>]+', re.sub(r'<!--.*?-->|\[\[block:[^\]]*\]\]', ' ', t))
 def compare(vol, ref):
@@ -89,6 +110,7 @@ def compare(vol, ref):
 if __name__ == '__main__':
     pos, kw = args(); mode = pos[0]
     if mode == 'compare': compare(pos[1], pos[2])
+    elif mode == 'api': api_pages(pos[1], pos[2], [int(x) for x in pos[3].split(',')], kw)
     elif mode == 'render':
         r = render(pos[1], pos[2], int(pos[3]), int(pos[4]), kw['dpi'], kw['base']); print(len(r), 'pages rendered to', os.path.dirname(r[0][1][0]))
     else: plan_or_run(mode, pos[1], pos[2], int(pos[3]), int(pos[4]), kw)
