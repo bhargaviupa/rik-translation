@@ -1,0 +1,30 @@
+page	chars changed	rule
+p0091.md	1	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0121.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0328.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0333.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0360.md	10	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0383.md	4	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0409.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0411.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0494.md	4	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0495.md	10	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0532.md	3	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0533.md	1	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0534.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0571.md	3	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0573.md	5	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0589.md	6	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0590.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0688.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0689.md	5	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0690.md	5	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0750.md	1	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0905.md	1	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p1038.md	2	Devanagari avagraha ऽ -> Kannada ಽ; Telugu letter -> same Kannada letter (script mix-up of the reader)
+p0197	-	running head: page number 176 (printed at the left, dropped by the reader) added
+p0263	-	running head: page number 242 (printed at the left, dropped by the reader) added
+p0305	-	running head: page number 284 (printed at the left, dropped by the reader) added
+p0941	-	running head: page number 920 (printed at the left, dropped by the reader) added
+p0573	-	Devanagari vowel sign ा -> Kannada ಾ in ವाಽಸ್ತ್ಯಸೌ
+p0991	-	garbled ವೇದ?ाः -> ವೇದಾಃ (print reads ವಿಶ್ವವೇದಾಃ, checked on the scan)
