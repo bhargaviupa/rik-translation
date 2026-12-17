@@ -28,3 +28,5 @@ p0305	-	running head: page number 284 (printed at the left, dropped by the reade
 p0941	-	running head: page number 920 (printed at the left, dropped by the reader) added
 p0573	-	Devanagari vowel sign ा -> Kannada ಾ in ವाಽಸ್ತ್ಯಸೌ
 p0991	-	garbled ವೇದ?ाः -> ವೇದಾಃ (print reads ವಿಶ್ವವೇದಾಃ, checked on the scan)
+p0382	-	the reader had written the Sanskrit lines in Devanagari; the print is Kannada script: converted letter for letter by deva_to_kannada (no anusvara change)
+p0383	-	the reader had written the Sanskrit lines in Devanagari; the print is Kannada script: converted letter for letter by deva_to_kannada (no anusvara change)
