@@ -3904,4 +3904,140 @@ He recites this hymn of three verses. Because the word gharma is used in the ver
 <!-- P3101269 -->
 रथंतरमाजभारा वसिष्ठः (*rathantaramājabhārā vasiṣṭhaḥ*) Vasishtha brought the Rathantara; भरद्वाजो बृहदाचक्रे अग्नेरिति बृहद्रथंतरवंतमेवैनं तत्करोति (*bharadvājo bṛhadācakre agneriti bṛhadrathantaravantamevainaṃ tatkaroti*) Bharadvaja made the Brihat of Agni; thus he makes him possessed of the Brihat and the Rathantara.
 
-**Progress note:** Done through PDF page 355
+<!-- done W0082 (PDF pp. 355-360) -->
+<!-- P3101270 -->
+अस्मिन्सूक्ते (*asminsūkte*) In this hymn, प्रथमाद्वितीययोर्ऋजोर्यो चतुर्थौ पादौ तावनूद्य प्रशंसति (*prathamādvitīyayorṛjoryo caturthau pādau tāvanūdya praśaṃsati*) having repeated the two fourth lines of the first and the second verse, he praises them. सामद्वयवाचिरथंतरशब्दबृहच्छब्दयोरत्र श्रूयमाणत्वेन तत्पाठेन प्रवर्ग्यं सामद्वयोपेतं करोति (*sāmadvayavācirathantaraśabdabṛhacchabdayoratra śrūyamāṇatvena tatpāṭhena pravargyaṃ sāmadvayopetaṃ karoti*) Since the words rathantara and brihat, which denote two Samans, are heard here, by reciting them he makes the Pravargya possessed of the two Samans.
+
+<!-- P3101271 -->
+Since in the fourth line of the first verse of this hymn it is said "Rathantaram ajabhara Vasishthah", and in the fourth line of the second verse "Bharadvajo brihad achakre agneh", the use of the words Rathantara and Brihat amounts to pointing to two Saman mantras of these names. By reciting these mantras the Hotr has, as it were, established the Rathantara and Brihat Samans in the body of the Pravargya. Here "Abhi tva shura nonumah" (Rigveda Samhita 7-32-22) is the Rathantara Saman; its seer is Vasishtha. "Tvam id dhi havamahe" (Rigveda Samhita 4-46-1) is the Brihat Saman; its seer is Bharadvaja.
+
+<!-- P3101272 -->
+अपश्यं त्वा मनसा चेकितानमिति प्रजावान्प्राजापत्यः प्रजामेवास्मिंस्तद्दधाति (*apaśyaṃ tvā manasā cekitānamiti prajāvānprājāpatyaḥ prajāmevāsmiṃstaddadhāti*) "Apashyam tva manasa chekitanam": the seer is Prajavan, son of Prajapati; thus he places offspring in this (sacrifice).
+
+<!-- P3101273 -->
+तृचांतरं सूक्तात्मकं विधत्ते (*tṛcāntaraṃ sūktātmakaṃ vidhatte*) He prescribes another hymn of three verses. एतत्सूक्तगतानां तिसृणामृचां पृथग्विनियोगमाश्वलायन आह (*etatsūktagatānāṃ tisṛṇāmṛcāṃ pṛthagviniyogamāśvalāyana āha*) Ashvalayana states the separate application of the three verses belonging to this hymn: अपश्यंत्वेतस्याद्यया यजमानमीक्षते द्वितीयया पत्नीं तृतीययात्मानमिति (*apaśyantvetasyādyayā yajamānamīkṣate dvitīyayā patnīṃ tṛtīyayātmānamiti*) with the first verse of "Apashyam tva" one looks at the sacrificer, with the second at the wife, with the third at oneself. अस्य च सूक्तस्य ऋषिः प्रजावानित्येतन्नामकः स च प्रजापतेः पुत्रस्तदीयपाठेन प्रजां संपादयति (*asya ca sūktasya ṛṣiḥ prajāvānityetannāmakaḥ sa ca prajāpateḥ putrastadīyapāṭhena prajāṃ sampādayati*) The seer of this hymn is one named Prajavan, and he is a son of Prajapati; by reciting his hymn he procures offspring.
+
+<!-- P3101274 -->
+Thereafter the Hotr recites:
+
+<!-- P3101275 -->
+अपश्यं त्वा मनसा चेकितानं तपसो जातं तपसो विभूतं (*apaśyaṃ tvā manasā cekitānaṃ tapaso jātaṃ tapaso vibhūtaṃ*) I saw you with my mind, the perceiving one, born of heat, sprung from heat; ................ अहं प्रजा अजनयं पृथिव्यामहं जनिभ्यो अपरीषु पुत्रान् (*ahaṃ prajā ajanayaṃ pṛthivyāmahaṃ janibhyo aparīṣu putrān*) I brought forth offspring on the earth; I brought forth sons to the women. (Rigveda Samhita 10-183-1 to 3, verses.)
+
+<!-- P3101276 -->
+He recites this hymn of three verses. Regarding the application of the verses of this hymn, Ashvalayana says: अपश्यं त्वे त्येतस्याद्यया यजमानमीक्षते द्वितीयया पत्नीं तृतीययात्मानमिति (*apaśyaṃ tve tyetasyādyayā yajamānamīkṣate dvitīyayā patnīṃ tṛtīyayātmānamiti*) "With the first verse of 'Apashyam tva' he looks at the sacrificer, with the second at the wife, with the third at himself." (Ashvalayana Shrauta Sutra 4-6-3.) That is, by reciting the first verse of this hymn the sacrificer is to be looked at; with the second verse the wife of the sacrificer; with the third verse the Hotr is to look at himself. The seer of this hymn is Prajavan. He is the son of Prajapati. By reciting this hymn seen by the seer, the power of producing offspring is, as it were, established in the body of the sacrifice.
+
+<!-- P3101277 -->
+का राधद्धोत्राश्विना वामिति (*kā rādhaddhotrāśvinā vāmiti*) "Ka radhad dhotrashvina vam": नव विच्छंदसस्तदेतद्यज्ञस्यांतस्त्यं विक्षुद्रमिव वा अंतस्त्यमणीय इव च स्थवीय इव च तस्मादेता विच्छंदसो भवंति (*nava vicchandasastadetadyajñasyāntastyaṃ vikṣudramiva vā antastyamaṇīya iva ca sthavīya iva ca tasmādetā vicchandaso bhavanti*) the nine verses are of varied metres; this is the inner part of the sacrifice; the inner part is as if exceedingly small, as if very fine and as if very coarse; therefore these verses are of varied metres.
+
+<!-- P3101278 -->
+सूक्तांतरे नवसंख्या ऋचो विधत्ते (*sūktāntare navasaṅkhyā ṛco vidhatte*) In another hymn he prescribes nine verses. काराधदित्यस्मिन्सूक्ते विद्यमाना ऋचो नवसंख्याकास्ताश्च विविधेन च्छंदसा युक्ताः (*kārādhadityasminsūkte vidyamānā ṛco navasaṅkhyākāstāśca vividhena cchandasā yuktāḥ*) The verses present in the hymn "Ka radhat" are nine in number, and they are joined with various metres. तच्च विविधत्वमनुक्रमणिकायामुक्तं (*tacca vividhatvamanukramaṇikāyāmuktaṃ*) That variety is stated in the Index (Anukramanika): आद्या गायत्री द्वितीया ककुप्तृतीया (*ādyā gāyatrī dvitīyā kakuptṛtīyā*) the first is Gayatri, the second Kakup, चतुर्थ्या काविराण्नष्टरूपौ पंचमी तनुशिरा षष्ठ्युष्णिग्विष्टारबृहती कृतिर्विराट्र्स्रो गायत्र्यः (*caturthyā kāvirāṇnaṣṭarūpau pañcamī tanuśirā ṣaṣṭhyuṣṇigviṣṭārabṛhatī kṛtirvirāṭrsro gāyatryaḥ*) the third and the fourth Kaviraj and Nashtarupi, the fifth Tanushira, the sixth Ushnih, then Vishtarabrihati, Kriti, Virat, and three Gayatris. यद्यप्येतद्वादशर्चं सूक्तं तथापि नवैवर्चोत्रापेक्षिता इति नवेत्युक्तं (*yadyapyetadvādaśarcaṃ sūktaṃ tathāpi navaivarcotrāpekṣitā iti navetyuktaṃ*) Although this hymn has twelve verses, only nine verses are required here; therefore "nine" is said. तदेतत्सूक्तं प्रवर्ग्याख्यस्य यज्ञस्य अंतस्त्यमुदरगतावयवस्वरूपं (*tadetatsūktaṃ pravargyākhyasya yajñasya antastyamudaragatāvayavasvarūpaṃ*) This hymn is the inner part of the sacrifice called Pravargya, of the nature of the organs within the belly. लोकेऽप्यंतस्त्यं शरीरमध्यस्थावयवजातं (*loke 'pyantastyaṃ śarīramadhyasthāvayavajātaṃ*) In the world too the inner part is the group of organs in the middle of the body. विक्षुद्रमिव वै विविधत्वेन तारतम्येन स्वल्पमेव भवति (*vikṣudramiva vai vividhatvena tāratamyena svalpameva bhavati*) "As if exceedingly small": by variety, in gradation, it is only slight. तद्यथा (*tadyathā*) Thus: किंचिन्मांसनाड्यादिकमणीय इवच (*kiñcinmāṃsanāḍyādikamaṇīya ivaca*) अत्यंतं सूक्ष्ममेव भवति (*atyantaṃ sūkṣmameva bhavati*) some flesh, sinews and the like are "as if very fine"; it is exceedingly minute. अन्यच्च मांसनाड्यादिकं स्थवीय इव च (*anyacca māṃsanāḍyādikaṃ sthavīya iva ca*) अत्यंतं स्थूलमेव भवति (*atyantaṃ sthūlameva bhavati*) And other flesh, sinews and the like are "as if very coarse", that is, quite large. यस्मादुदरगतमवयवजातमीदृशं तस्मात्तत्स्थानीया एता ऋचो विच्छंदसो भवंति (*yasmādudaragatamavayavajātamīdṛśaṃ tasmāttatsthānīyā etā ṛco vicchandaso bhavanti*) Since the group of organs within the belly is of this kind, therefore these verses, which stand in their place, are of varied metres.
+
+<!-- P3101279 -->
+Thereafter the Hotr recites:
+
+<!-- P3101280 -->
+का राधद्धोत्राश्विना वां को वां जोष उभयोः (*kā rādhaddhotrāśvinā vāṃ ko vāṃ joṣa ubhayoḥ*) What (offering) of the Hotr will please you, Ashvins? What delight is common to you both? ................ (Rigveda Samhita 1-120-1 to 9, verses.)
+
+<!-- P3101281 -->
+He recites only the first 9 verses of the 12 verses of this hymn. The metres of these 9 verses are of various kinds. Thus: the first verse is of the Gayatri metre; the second is Kakup; the third is Kaviraj; the fourth is Nashtarupi; the fifth is Tanushira; the sixth is Ushnih; the seventh is Vishtarabrihati; the eighth is Kriti; the ninth is Virat (verses 10 to 12 are of the Gayatri metre); so it is said in the Index (Anukramanika). Although this hymn has twelve verses, only nine verses are recited here. These nine verses point to the various organs situated in the belly part of the body of the Pravargya Person. Among the organs in the belly, that is, the flesh, the sinews, the blood vessels and the like, some are extremely fine and again some are coarse. In order to indicate such coarse and fine organs, these nine verses are of various metres (that is, the number of syllables of the metres is of various kinds). The intention is that by reciting these nine verses the Hotr has, as it were, established the various organs, coarse and fine, in the middle of the body of the Pravargya.
+
+<!-- P3101282 -->
+एताभिर्हाश्विनोः कक्षीवान्प्रियं धामोपागच्छत्स परमं लोकमजयदुपाश्विनोः प्रियं धाम गच्छति जयति परमं लोकं (*etābhirhāśvinoḥ kakṣīvānpriyaṃ dhāmopāgacchatsa paramaṃ lokamajayadupāśvinoḥ priyaṃ dhāma gacchati jayati paramaṃ lokaṃ*) By these, Kakshivan came to the dear abode of the Ashvins; he won the highest world; he goes to the dear abode of the Ashvins and wins the highest world, he who knows thus. **NOTE**
+
+<!-- P3101283 -->
+उत्तमलोकप्राप्तिहेतुत्वेन (*uttamalokaprāptihetutvena*) As the cause of attaining the highest world, ता ऋचः प्रशंसति (*tā ṛcaḥ praśaṃsati*) he praises those verses. कक्षीवानित्येतन्नामकः कश्चिदृषिः (*kakṣīvānityetannāmakaḥ kaścidṛṣiḥ*) There was a certain seer named Kakshivan. स च का राधदि त्येताभिर्ऋग्भिर्जयं कृत्वाश्विनोर्वप्रियंधाम स्थानं तत्प्राप्नोत् (*sa ca kā rādhadi tyetābhirṛgbhirjayaṃ kṛtvāśvinorvapriyandhāma sthānaṃ tatprāpnot*) And he, having gained victory by these verses beginning "Ka radhat", reached the dear abode, the place of the Ashvins. ततस्ताभ्यामनुगृहीतस्ततोऽप्युत्तमं लोकं जितवान् (*tatastābhyāmanugṛhītastato 'pyuttamaṃ lokaṃ jitavān*) Then, favoured by those two, he won a world higher still. एतद्वेदनं प्रशंसति (*etadvedanaṃ praśaṃsati*) He praises this knowledge.
+
+<!-- P3101284 -->
+Kakshivan is the seer of the hymn "Ka radhat hotra" mentioned above. This seer, by praising the Ashvin deities with this hymn, obtained through their favour the excellent place that was dear to him. Therefore the man who, knowing this, recites and praises with this hymn will obtain the excellent place and the excellent world.
+
+<!-- P3101285 -->
+आभात्यग्निरुषसामनीकमिति सूक्तं (*ābhātyagniruṣasāmanīkamiti sūktaṃ*) The hymn "Abhaty agnir ushasam anikam".
+
+<!-- P3101286 -->
+पंचर्चं सूक्तांतरं विधत्ते (*pañcarcaṃ sūktāntaraṃ vidhatte*) He prescribes another hymn of five verses. अभिष्टवार्थं पठेदिति सर्वत्रद्रष्टव्यं (*abhiṣṭavārthaṃ paṭhediti sarvatradraṣṭavyaṃ*) "One should recite it for praise" is to be understood everywhere.
+
+<!-- P3101287 -->
+Thereafter the Hotr recites:
+
+<!-- P3101288 -->
+आ भात्यग्निरुषसामनीकमुद्विप्राणां देवया वाचो अस्थुः (*ā bhātyagniruṣasāmanīkamudviprāṇāṃ devayā vāco asthuḥ*) Agni shines forth, the face of the dawns; the divine speeches of the sages have risen; ................ आ नो रयिं वहतमोत वीराना विश्वान्यमृता सौभगानि (*ā no rayiṃ vahatamota vīrānā viśvānyamṛtā saubhagāni*) bring us wealth and heroes, you immortals, and all good fortunes. (Rigveda Samhita 5-26-1 to 5, verses.) He recites this hymn of five verses.
+
+<!-- P3101289 -->
+पीपिवांसमश्विना घर्ममुच्छेत्यभिरूपं यद्यज्ञेऽभिरूपं तत्समृद्धं (*pīpivāṃsamaśvinā gharmamucchetyabhirūpaṃ yadyajñe 'bhirūpaṃ tatsamṛddhaṃ*) "Pipivamsam ashvina gharmam uccha": this is fitting; what is fitting in the sacrifice is prosperous.
+
+<!-- P3101290 -->
+प्रथमाया ऋचश्चतुर्थपादं पठित्वा तन्मुखेन सूक्तं प्रशंसति (*prathamāyā ṛcaścaturthapādaṃ paṭhitvā tanmukhena sūktaṃ praśaṃsati*) Having recited the fourth line of the first verse, he praises the hymn by means of it. हे अश्विनौ पीपिवांसमभिवृद्धं घर्ममुच्छ प्रवर्ग्यमभिलक्ष्येत्येवमस्मिन्पादेऽवगम्यते (*he aśvinau pīpivāṃsamabhivṛddhaṃ gharmamuccha pravargyamabhilakṣyetyevamasminpāde 'vagamyate*) "O Ashvins, shine upon the swollen Gharma", that is, "look upon the Pravargya": thus it is understood in this line. एतत्सूक्तं प्रवर्ग्यस्यानुरूपं (*etatsūktaṃ pravargyasyānurūpaṃ*) This hymn is fitting for the Pravargya.
+
+<!-- P3101291 -->
+In the fourth line of the first verse of this hymn it is said "Pipivamsam ashvina gharmam uccha". O Ashvin deities, look upon this swelling Gharma or the Pravargya body: such is its meaning. This meaning fits the present context exactly. In a sacrifice, if the meaning of the mantra and the rite agree (fit together), the sacrifice becomes prosperous.
+
+<!-- P3101292 -->
+तदु त्रैष्टुभं वीर्यं वै त्रिष्टुब्वीर्यमेवास्मिंस्तद्दधाति (*tadu traiṣṭubhaṃ vīryaṃ vai triṣṭubvīryamevāsmiṃstaddadhāti*) And that is of the Trishtubh metre; the Trishtubh is vigour; thus he places vigour in this (sacrifice).
+
+<!-- P3101293 -->
+सूक्तगतं छंदः प्रशंसति (*sūktagataṃ chandaḥ praśaṃsati*) He praises the metre of the hymn. तदु तच्च सूक्तं (*tadu tacca sūktaṃ*) "Tad u" means "and that hymn".
+
+<!-- P3101294 -->
+The verses of this hymn are of the Trishtubh metre. The Trishtubh metre (because it is dear to Indra) is a symbol of vigour. By reciting this hymn in the Trishtubh metre, vigour is, as it were, established in the body of the Pravargya.
+
+<!-- P3101295 -->
+ग्रावाणेव तदिदर्थं जरेथे इति सूक्तमक्षी इव कर्णाविव नासेवेत्यंगसमाख्यायमेवास्मिंस्तदिंद्रियाणि दधाति (*grāvāṇeva tadidarthaṃ jarethe iti sūktamakṣī iva karṇāviva nāsevetyaṅgasamākhyāyamevāsmiṃstadindriyāṇi dadhāti*) "Gravaneva tad idartham jarethe": the hymn contains "like the two eyes, like the two ears, like the nose"; by naming the limbs, he places the senses in this (sacrifice).
+
+<!-- P3101296 -->
+अष्टर्चं सूक्तांतरं विधत्ते (*aṣṭarcaṃ sūktāntaraṃ vidhatte*) He prescribes another hymn of eight verses. तस्य सूक्तस्य पंचम्यामृचि द्वितीयपाद एवमाम्नातः (*tasya sūktasya pañcamyāmṛci dvitīyapāda evamāmnātaḥ*) In the fifth verse of that hymn the second line is recited thus: अक्षी इव चक्षुषा यातमर्वाक् (*akṣī iva cakṣuṣā yātamarvāk*) "Like the two eyes, come hither with the eye." षष्ठ्यामृच्युत्तरार्धमेवमाम्नातं (*ṣaṣṭhyāmṛcyuttarārdhamevamāmnātaṃ*) In the sixth verse the latter half is recited thus: नासेव नस्तन्वो रक्षितारा कर्णाविव सुश्रुता भूतमस्मे (*nāseva nastanvo rakṣitārā karṇāviva suśrutā bhūtamasme*) "Like the nose, protectors of our bodies, like the ears, be good hearers for us" (Book 2, hymn 39, verse 6). एवं च सत्यंगसमाख्यायमेव अक्षिकर्णनासादिदूपाण्यंगानि पुनः पुनः कथयन्नेव तस्मिन्घर्म इंद्रियाणि स्थापयति (*evaṃ ca satyaṅgasamākhyāyameva akṣikarṇanāsādidūpāṇyaṅgāni punaḥ punaḥ kathayanneva tasmingharma indriyāṇi sthāpayati*) And this being so, by naming the limbs, by repeatedly mentioning the limbs of the form of eye, ear, nose and the like, he establishes the senses in that Gharma.
+
+<!-- P3101297 -->
+Thereafter the Hotr recites:
+
+<!-- P3101298 -->
+ग्रावाणेव तदिदर्थं जरेथे गृध्रेव वृक्षं निधिमंतमच्छ (*grāvāṇeva tadidarthaṃ jarethe gṛdhreva vṛkṣaṃ nidhimantamaccha*) Like the two pressing-stones you two sing for that very purpose; like two vultures towards the tree that holds a treasure; ................ तानि नरा जुजुषाणोपयातं बृहद्देवु विदथे सुवीराः (*tāni narā jujuṣāṇopayātaṃ bṛhaddevu vidathe suvīrāḥ*) delighting in those, O heroes, come to us; may we, rich in heroes, speak loudly in the assembly. (Rigveda Samhita 2-39-1 to 8, verses.)
+
+<!-- P3101299 -->
+43 A **NOTE** He recites this hymn of eight verses. In the second line of the fifth verse of this hymn it is recited "Akshi iva chakshusha yatam arvak", and in the latter half of the sixth verse "Naseva nastanvo rakshitara karnaviva sushruta bhutam asme". That is, since there is a description of limbs such as akshi (the eyes) and nasa (the nostrils), the recitation of this hymn serves as an aid to establishing the various senses in the body of the Pravargya.
+
+<!-- P3101300 -->
+तदु त्रैष्टुभं वीर्यं वै त्रिष्टुब्वीर्यमेवास्मिंस्तद्दधाति (*tadu traiṣṭubhaṃ vīryaṃ vai triṣṭubvīryamevāsmiṃstaddadhāti*) And that is of the Trishtubh metre; the Trishtubh is vigour; thus he places vigour in this (sacrifice).
+
+<!-- P3101301 -->
+सूक्तगतं छंदः प्रशंसति (*sūktagataṃ chandaḥ praśaṃsati*) He praises the metre of the hymn.
+
+<!-- P3101302 -->
+The verses of this hymn are of the Trishtubh metre. Since the Trishtubh metre is a symbol of vigour, by reciting this hymn in the Trishtubh metre, vigour is, as it were, established in the body of the Pravargya.
+
+<!-- P3101303 -->
+ईळे द्यावापृथिवी पूर्वचित्तय इति सूक्तं (*īḷe dyāvāpṛthivī pūrvacittaya iti sūktaṃ*) The hymn "Ile dyavaprithivi purvachittaye".
+
+<!-- P3101304 -->
+पंचविंशत्यृचं सूक्तांतरं विधत्ते (*pañcaviṃśatyṛcaṃ sūktāntaraṃ vidhatte*) He prescribes another hymn of twenty-five verses.
+
+<!-- P3101305 -->
+Thereafter the Hotr recites:
+
+<!-- P3101306 -->
+ईळे द्यावापृथिवी पूर्वचित्तयेऽग्निं घर्मं सुरुचं यामन्निष्टये (*īḷe dyāvāpṛthivī pūrvacittaye 'gniṃ gharmaṃ surucaṃ yāmanniṣṭaye*) I invoke Heaven and Earth for the first thought; Agni, the Gharma, the well-shining one, at the coming, for the wish; ................ तन्नो मित्रो वरुणो मामहंतामदितिः सिंधुः पृथिवी उत द्यौः (*tanno mitro varuṇo māmahantāmaditiḥ sindhuḥ pṛthivī uta dyauḥ*) may Mitra and Varuna grant us that, and Aditi, the River, Earth and Heaven. (Rigveda Samhita 1-112-1 to 25, verses.)
+
+<!-- P3101307 -->
+He recites this hymn of twenty-five verses.
+
+<!-- P3101308 -->
+अग्निं घर्मं सुरुचं यामन्निष्टय इत्यभिरूपं यद्यज्ञेऽभिरूपं तत्समृद्धं (*agniṃ gharmaṃ surucaṃ yāmanniṣṭaya ityabhirūpaṃ yadyajñe 'bhirūpaṃ tatsamṛddhaṃ*) "Agnim gharmam surucham yamann ishtaye": this is fitting; what is fitting in the sacrifice is prosperous.
+
+<!-- P3101309 -->
+प्रथमाया ऋचो द्वितीयपादमुदाहृत्य तद्वारा सूक्तं प्रशंसति (*prathamāyā ṛco dvitīyapādamudāhṛtya tadvārā sūktaṃ praśaṃsati*) Having quoted the second line of the first verse, he praises the hymn by means of it. अग्निमित्यादिके द्वितीयपादे सुरुचं घर्ममिति शोभनदीप्तियुक्तः प्रवर्ग्यः पठितस्तस्मादिदं सूक्तमनुरूपं (*agnimityādike dvitīyapāde surucaṃ gharmamiti śobhanadīptiyuktaḥ pravargyaḥ paṭhitastasmādidaṃ sūktamanurūpaṃ*) In the second line beginning "Agnim", "the well-shining Gharma", the Pravargya endowed with beautiful brightness is recited; therefore this hymn is fitting.
+
+<!-- P3101310 -->
+Since the use of the words "gharmam surucham" in the second line of the first verse of this hymn indicates the Pravargya endowed with beautiful brightness, the recitation of this hymn is a fitting mantra in this Pravargya. By reciting a fitting mantra the sacrifice becomes prosperous.
+
+<!-- P3101311 -->
+तदु जागतं जागता वै पशवः पशूनेवास्मिंस्तद्दधाति (*tadu jāgataṃ jāgatā vai paśavaḥ paśūnevāsmiṃstaddadhāti*) And that is of the Jagati metre; cattle are of the Jagati; thus he places cattle in this (sacrifice).
+
+<!-- P3101312 -->
+तत्सूक्तगतं छंदः प्रशंसति (*tatsūktagataṃ chandaḥ praśaṃsati*) He praises the metre of that hymn. पुरा कदाचित्सोममाहर्तुं द्युलोकेगतं जगती तमाहर्तुमशक्ता सती पशून्दीक्षां चाऽऽहृतवती तस्मात्पशवो जागताः (*purā kadācitsomamāhartuṃ dyulokegataṃ jagatī tamāhartumaśaktā satī paśūndīkṣāṃ cā ' 'hṛtavatī tasmātpaśavo jāgatāḥ*) Once in the past, Jagati went to the world of heaven to fetch Soma; being unable to fetch it, she brought cattle and the consecration; therefore cattle are of the Jagati. एतच्च कद्रूश्चेत्यनुवाके तैत्तरीयैः समाम्नातं (*etacca kadrūścetyanuvāke taittarīyaiḥ samāmnātaṃ*) And this is recited by the Taittiriyas in the section beginning "Kadrush cha": सा पशुभिश्च दीक्षया चागच्छत्तस्माज्जगती छंदसां पशव्यतमा (*sā paśubhiśca dīkṣayā cāgacchattasmājjagatī chandasāṃ paśavyatamā*) "She came with cattle and with the consecration; therefore Jagati is the most cattle-bestowing of the metres." अतस्तदीयपाठेन पशून्संपादयति (*atastadīyapāṭhena paśūnsampādayati*) Therefore by reciting it he procures cattle.
+
+<!-- P3101313 -->
+There is an ancient story that the Jagati metre tried to bring to the earth the Soma that was in the world of heaven, and, not succeeding, returned bringing the cattle and the consecration (the rite of consecration). Therefore there is a close connection between the Jagati metre and cattle. In the sixth section (kanda) of the Taittiriya Samhita, in the first chapter, in the section beginning "Kadrush cha vai", it is said सा (*sā*) पशुभिश्च दीक्षया चागच्छत्तस्माज्जगती छंदसां पशव्यतमा (*paśubhiśca dīkṣayā cāgacchattasmājjagatī chandasāṃ paśavyatamā*) "She (Jagati) came with cattle and with the consecration; therefore Jagati is the most cattle-bestowing of the metres" (Taittiriya Samhita 6-1-6-2). Therefore the recitation of this hymn, composed of verses in the Jagati metre (excluding verses 24 and 25), brings about abundance of cattle.
+
+<!-- P3101314 -->
+याभिरमुमूवतं याभिरमुमूवतमित्येतावतो हात्राश्विनौ कामान्दृशतुस्तानेवास्मिंस्तद्दधाति तैरेवैनं तत्समर्धयति (*yābhiramumūvataṃ yābhiramumūvatamityetāvato hātrāśvinau kāmāndṛśatustānevāsmiṃstaddadhāti tairevainaṃ tatsamardhayati*) "Yabhir amumuvatam, yabhir amumuvatam": here the Ashvins saw so many desires; those very desires he places in this (sacrifice); by them he makes him prosper.
+
+**Progress note:** Done through PDF page 360
