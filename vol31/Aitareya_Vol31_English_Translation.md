@@ -8290,4 +8290,122 @@ This is the yajya mantra. After reciting the shastra mantra one must recite the 
 <!-- P3102694 -->
 उक्तक्रमेणानुष्ठातृवेदित्रोः फलं दर्शयति (*uktakrameṇānuṣṭhātṛveditroḥ phalaṃ darśayati*) In the order stated he shows the fruit for the performer and for the knower. एवं विद्वानित्यत्रानुतिष्ठन्नित्यध्याहार्यं (*evaṃ vidvānityatrānutiṣṭhannityadhyāhāryaṃ*) In the words "who knows thus" the word "performing" is to be supplied. वेदनपूर्वकोनुष्ठाता गायत्र्यादिच्छंदःस्वरूपो वन्ह्यादिदेवतास्वरूप ऋगादिवेदस्वरूपो मरणरहितो मोक्षस्वरूपः सन्संभूय सर्वं जगदेकीकृत्य सर्वा देवताः प्राप्नोति (*vedanapūrvakonuṣṭhātā gāyatryādicchandaḥsvarūpo vanhyādidevatāsvarūpa ṛgādivedasvarūpo maraṇarahito mokṣasvarūpaḥ sansambhūya sarvaṃ jagadekīkṛtya sarvā devatāḥ prāpnoti*) The performer, preceded by knowledge, becoming of the nature of the metres such as the Gayatri, of the nature of the deities such as Fire, of the nature of the Vedas such as the Rig, free from death, of the nature of liberation, having become one and made the whole world one, reaches all the deities. तदेतदनुष्ठातुः फलम् (*tadetadanuṣṭhātuḥ phalam*) This is the fruit for the performer. य एवं वेदेत्यत्रापि विदुषः फलत्वेन छंदोमयत्वादिकमावर्तनीयं (*ya evaṃ vedetyatrāpi viduṣaḥ phalatvena chandomayatvādikamāvartanīyaṃ*) In the words "he who knows thus" too, being the fruit of the knower, the state of being made of the metres and the rest is to be repeated. अथवा य एवं वेदेत्युक्तस्यैव स एवं विद्वानित्यनूद्यमानत्वान्नेदं वाक्यमावर्तनीयं (*athavā ya evaṃ vedetyuktasyaiva sa evaṃ vidvānityanūdyamānatvānnedaṃ vākyamāvartanīyaṃ*) Or, since the words "he who knows thus" are only a restatement of what was already said by "he who knows thus", this sentence is not to be repeated. वेदनमात्रस्य कथमीदृशं फलमित्याशंक्य सुवेदनत्वाद्युक्तं फलमित्येतद्दर्शयति (*vedanamātrasya kathamīdṛśaṃ phalamityāśaṅkya suvedanatvādyuktaṃ phalamityetaddarśayati*) Having raised the doubt how such a fruit can come from mere knowing, he shows that the fruit is right because it is good knowing: येन प्रकारेण छंदः प्राप्त्यादिपूर्वकं सर्वदेवताप्राप्तिर्भवति तत्तादृशं प्रकारं यो वेद तद्वेदनं सुविदितं शोभनज्ञानं तस्माद्युक्तं फलमित्यर्थः (*yena prakāreṇa chandaḥ prāptyādipūrvakaṃ sarvadevatāprāptirbhavati tattādṛśaṃ prakāraṃ yo veda tadvedanaṃ suviditaṃ śobhanajñānaṃ tasmādyuktaṃ phalamityarthaḥ*) by whatever manner the attainment of all the deities comes about, preceded by the attainment of the metres and the rest, he who knows such a manner, that knowing is "well known", good knowledge; therefore the fruit is right: this is the meaning.
 
-**Progress note:** Done through PDF page 787
+<!-- done W0167 (PDF pp. 787-794) -->
+<!-- P3102695 -->
+He explains the fruit obtained by the man who performs according to the order stated above, and also by the man who knows this matter. As has been said up to now, the discerning man who observes and performs the order of this Ajya-shastra mantra attains an excellent state that is of the nature of the metres such as the Gayatri, of the nature of the deities such as Fire, of the nature of the Vedas such as the Rig, and of the nature of liberation, which is free from death; and through the grace of all the deities he enjoys all happiness. It should not be understood that all the fruits stated above accrue only to the performer. The discerning man who becomes the cause of the work of knowing all these matters well and acting accordingly also obtains the fruits stated above and is happy: this is the meaning.
+
+<!-- P3102696 -->
+इत्यध्यात्ममथाधिदैवतं (*ityadhyātmamathādhidaivataṃ*) Thus concerning the self; now concerning the deities.
+
+<!-- P3102697 -->
+उक्तवक्ष्यमाणयोः शंकापरिहाराय विभागं दर्शयति (*uktavakṣyamāṇayoḥ śaṅkāparihārāya vibhāgaṃ darśayati*) To remove doubt about what has been said and what is to be said, he shows the division. आत्मानं शरीरमधिकृत्य वर्तत इत्यध्यात्मं (*ātmānaṃ śarīramadhikṛtya vartata ityadhyātmaṃ*) That which proceeds with reference to the self, the body, is "adhyatma". अस्मिन्खंडे शरीररूपत्वेन प्रशंसनमाज्य शस्त्रस्योक्तं (*asminkhaṇḍe śarīrarūpatvena praśaṃsanamājya śastrasyoktaṃ*) In this section the praise of the Ajya-shastra as being of the form of the body has been stated. उत्तरखंडे त्वधिदैवतं देवताविषयमाज्यशस्त्रप्रशंसनमुच्यते (*uttarakhaṇḍe tvadhidaivataṃ devatāviṣayamājyaśastrapraśaṃsanamucyate*) But in the next section the praise of the Ajya-shastra with reference to the deities, "adhidaivata", is stated.
+
+<!-- P3102698 -->
+He now states clearly the matters explained so far: शरीरमधिकृत्यात्मं अध्यात्मं (*śarīramadhikṛtyātmaṃ adhyātmaṃ*). The subject that tells of beneficial words relating to the body is called "adhyatma". The subject that is spoken of with reference to the deities is called अधिदैवतं (*adhidaivataṃ*). Up to now the matters relating to the body, that is, the consideration of adhyatma, have been stated in this section. The subject called adhidaivata, relating to the deities (belonging to the Ajya-shastra), will be explained in the next section.
+
+<!-- P3102699 -->
+English Translation
+
+<!-- P3102700 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य दशमाध्याये अष्टमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya daśamādhyāye aṣṭamaḥ khaṇḍaḥ*) Thus ends the eighth section in the tenth chapter of the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3102701 -->
+Here the eighth section in the tenth chapter of the Aitareya Brahmana is completed.
+
+<!-- P3102702 -->
+अथ दशमाध्याये नवमः खंडः (*atha daśamādhyāye navamaḥ khaṇḍaḥ*) Now the ninth section in the tenth chapter. The ninth section in the tenth chapter.
+
+<!-- P3102703 -->
+षट्पदं तूष्णींशंसं शंसति षड्वा ऋतव ऋतूनेव तत्कल्पयत्यृतूनप्येति (*ṣaṭpadaṃ tūṣṇīṃśaṃsaṃ śaṃsati ṣaḍvā ṛtava ṛtūneva tatkalpayatyṛtūnapyeti*) He recites the silent recitation of six parts. The seasons are verily six. Thereby he fashions the seasons, and goes into the seasons.
+
+<!-- P3102704 -->
+पूर्वोक्तक्रमेणैव देवताविषयशस्त्रप्रशंसनं विवक्षित्वा प्रथमं भूरग्निरित्यस्य प्रशंसां दर्शयति (*pūrvoktakrameṇaiva devatāviṣayaśastrapraśaṃsanaṃ vivakṣitvā prathamaṃ bhūragnirityasya praśaṃsāṃ darśayati*) Intending to state the praise of the shastra with reference to the deities in the very order stated before, he first shows the praise of the formula that begins "Bhur, Agni". भूरग्निरित्यादीनां भागानां षट्संख्यासाम्यादृतुत्वे सति तत्पाठेन ऋतून्स्वभोगप्रदानसमर्थान्करोति (*bhūragnirityādīnāṃ bhāgānāṃ ṣaṭsaṅkhyāsāmyādṛtutve sati tatpāṭhena ṛtūnsvabhogapradānasamarthānkaroti*) Because the parts beginning "Bhur, Agni" are equal in number, six, to the seasons, they being the seasons, by reciting them he makes the seasons capable of bestowing their own enjoyments. तत ऋतून्देवानाप्प्नोति (*tata ṛtūndevānāppnoti*) Then he obtains the seasons as gods.
+
+<!-- P3102705 -->
+As was said before, in this section he will explain clearly the divisions of the deities of the mantras beginning with the silent recitation, and the nature of those deities and the fruits obtained from them. At the beginning, षट् पदं तूष्णींशंसं शंसति (*ṣaṭ padaṃ tūṣṇīṃśaṃsaṃ śaṃsati*): first he explains the special mantra that the Hotri mutters, called the silent recitation. In this muttered mantra of the Hotri, the silent recitation, there are six divisions of six parts. The seasons too are six: मधुश्च माधवश्च (*madhuśca mādhavaśca*) वासंतिकावृतू (*vāsantikāvṛtū*): the two months Chaitra and Vaishakha together make the spring season. शुक्रश्च शुचिश्च ग्रीष्मावृतू (*śukraśca śuciśca grīṣmāvṛtū*): the two months Jyeshtha and Ashadha together make the summer season. नभश्च नभस्यश्च वर्षावृतू (*nabhaśca nabhasyaśca varṣāvṛtū*): the two months Shravana and Bhadra together make the rainy season. उषश्चोर्जश्च शारदा वृतू (*uṣaścorjaśca śāradā vṛtū*): the two months Ashvayuja and Karttika together make the autumn season. सहश्च सहस्यश्च हैमंतिकावृतू (*sahaśca sahasyaśca haimantikāvṛtū*): the two months called Margashira and Pushya together make the early winter season. तपश्च तपस्यश्च शैशिरावृतू (*tapaśca tapasyaśca śaiśirāvṛtū*): the two months Magha and Phalguna together make the late winter season. Therefore there are six seasons in one year. In the mantra called the silent recitation, spoken of above, there are likewise six divisions. Therefore there is a likeness between the two: he who mutters the mantra called the silent recitation, as it were, satisfies the six seasons beginning with spring in the year. By thus satisfying the seasons, these six seasons, or the presiding deities of the seasons, will bestow on the one who mutters the silent recitation, which is the counterpart of the seasons, the riches such as long life and health that may be obtained in all the six seasons: this is the meaning.
+
+<!-- P3102706 -->
+द्वादशपदां पुरोरुचं शंसति द्वादश वै मासा मासानेव तत्कल्पयति मासानप्येति (*dvādaśapadāṃ purorucaṃ śaṃsati dvādaśa vai māsā māsāneva tatkalpayati māsānapyeti*) He recites the Pururuk of twelve parts. The months are verily twelve. Thereby he fashions the months, and goes into the months.
+
+<!-- P3102707 -->
+निविदः प्रशंसां दर्शयति (*nividaḥ praśaṃsāṃ darśayati*) He shows the praise of the nivids. निविदां पाठेन मधुमाधवादीन्मासान्स्वात्मभोगाय संपादयति प्राप्नोति च (*nividāṃ pāṭhena madhumādhavādīnmāsānsvātmabhogāya sampādayati prāpnoti ca*) By the recitation of the nivids he brings about the months beginning with Madhu and Madhava for his own enjoyment, and he obtains them.
+
+<!-- P3102708 -->
+The parts (or divisions) called Pururuk or Nivit are twelve. In one year there are also twelve months. Therefore there is a likeness between the two. By this recitation of the Pururuk spoken of above, the twelve presiding deities of the months are, as it were, satisfied.
+
+<!-- P3102709 -->
+प्र वो देवायाग्नय इति शंसत्यंतरिक्षं वै प्रांतरिक्षं हीमानि सर्वाणि भूतान्यनुप्रयंत्यंतरिक्षमेव तत्कल्पयत्यंतरिक्षमप्येति (*pra vo devāyāgnaya iti śaṃsatyantarikṣaṃ vai prāntarikṣaṃ hīmāni sarvāṇi bhūtānyanuprayantyantarikṣameva tatkalpayatyantarikṣamapyeti*) He recites the verse beginning "to the god, to Agni". The atmosphere is verily "pra"; for all these beings go forth into the atmosphere. Thereby he fashions the atmosphere, and goes into the atmosphere.
+
+<!-- P3102710 -->
+सूक्तप्रथमामृचं प्रशंसति (*sūktaprathamāmṛcaṃ praśaṃsati*) He praises the first verse of the hymn. सर्वे प्राणिनोंतरिक्षमनुसृत्य तिष्ठंति तस्मिन्नवकाशे प्रकृष्टगमनादंतरिक्षस्य प्रशब्दवाच्यत्वं (*sarve prāṇinontarikṣamanusṛtya tiṣṭhanti tasminnavakāśe prakṛṣṭagamanādantarikṣasya praśabdavācyatvaṃ*) All creatures abide, following the atmosphere; because of excellent movement in that space, the atmosphere is what the word "pra" denotes.
+
+<!-- P3102711 -->
+Now he will explain the Ajya-shastra mantras one by one. The verse प्र वो देवाय (*pra vo devāya*) (Rigveda Samhita 3-13-1) is the first verse of the Ajya-shastra hymn. The atmosphere is also called "pra-antariksha". For since it is through the atmosphere (space) that all creatures are able to live, the atmosphere has pre-eminence. Therefore, to show this pre-eminence, it is customary to add the prefix "pra" to the word atmosphere and call it "prantariksha". Hence the meaning of atmosphere is indicated by the word "pra". By the recitation of this first verse, प्र वो देवाय (*pra vo devāya*), the atmosphere (the presiding deity of the atmosphere), which is what the word "pra" denotes, is, as it were, praised.
+
+<!-- P3102712 -->
+दीदिवांसमनुपूर्व्यमिति शंसत्यसौ वै दीदाय योऽसौ तपत्येतस्माद्धि न किंचन पूर्वमस्त्येतमेव तत्कल्पयत्येतमप्येति (*dīdivāṃsamanupūrvyamiti śaṃsatyasau vai dīdāya yo 'sau tapatyetasmāddhi na kiñcana pūrvamastyetameva tatkalpayatyetamapyeti*) He recites the verse with the words "shining" and "without prior". That one verily shines, he who yonder gives heat; for before him there is nothing at all. Thereby he fashions him, and goes into him.
+
+<!-- P3102713 -->
+अनुष्ठानक्रमेण द्वितीयामृचं प्रशंसति (*anuṣṭhānakrameṇa dvitīyāmṛcaṃ praśaṃsati*) In the order of performance he praises the second verse. योऽसावादित्यस्तपति जगति संतापं करोत्यसौ वै दीदाय दीप्यते (*yo 'sāvādityastapati jagati santāpaṃ karotyasau vai dīdāya dīpyate*) That Aditya who yonder gives heat, who causes warmth in the world, he verily shines, that is, is bright. तस्योदयात्पूर्वमंधकारे किमपि प्राणिजातं स्वव्यापारकर्तृ नास्ति (*tasyodayātpūrvamandhakāre kimapi prāṇijātaṃ svavyāpārakartṛ nāsti*) Before his rising, in the darkness, no kind of creature at all performs its own activity. तस्मादादित्यस्य दीदिवांसमनुपूर्व्यमिति पदद्वयाभिधेयत्वं (*tasmādādityasya dīdivāṃsamanupūrvyamiti padadvayābhidheyatvaṃ*) Therefore the two words "shining" and "without prior" can be applied to Aditya.
+
+<!-- P3102714 -->
+He now explains the second verse according to the shastra mantra. दीदिवांसमनुपूर्व्यमिति (*dīdivāṃsamanupūrvyamiti*) (Rigveda Samhita 3-13-5). दीदिवांसं (*dīdivāṃsaṃ*) means योऽसौ आदित्यः तपति जगति संतापं करोति (*yo 'sau ādityaḥ tapati jagati santāpaṃ karoti*), that Aditya who yonder gives heat and causes warmth in the world: the sun who illumines this very world is called "didivamsam". When this sun rises, all creatures engage in their respective activities. Without the sun no work in the world can be done. And अपूर्व्यं (*apūrvyaṃ*) is an epithet of the sun: since the sun is earlier than all creatures and than the world, that is, since the sun has been created by the Supreme Brahman before this world and the rest, it is proper to call him "apurvyam", the one earlier than all.
+
+<!-- P3102715 -->
+स नः शर्माणि वीतय इति शंसत्यग्निर्वै शर्माण्यन्नाद्यानि यच्छत्यग्निमेव तत्कल्पयत्यग्निमप्येति (*sa naḥ śarmāṇi vītaya iti śaṃsatyagnirvai śarmāṇyannādyāni yacchatyagnimeva tatkalpayatyagnimapyeti*) He recites the verse beginning "may he, for our desire". Agni verily gives comforts, foods to eat. Thereby he fashions Agni, and goes into Agni.
+
+<!-- P3102716 -->
+तृतीयामृचं दर्शयति (*tṛtīyāmṛcaṃ darśayati*) He shows the third verse. सुखकराण्यत्तुं योग्यान्यन्नानि पाकेन प्रयच्छतीत्यग्नेः शर्मशब्दवाच्यत्वं (*sukhakarāṇyattuṃ yogyānyannāni pākena prayacchatītyagneḥ śarmaśabdavācyatvaṃ*) By cooking he gives foods that are fit to be eaten and that bring comfort; therefore Agni is what the word "sharma" denotes.
+
+<!-- P3102717 -->
+He now explains the third verse, स नः शर्माणि वीतये (*sa naḥ śarmāṇi vītaye*) (Rigveda Samhita 3-13-4). Since it is Agni who gives comfort to all, the meaning here of स नः (*sa naḥ*) is: may Agni give us all comfort, such as cooking. Agni is the helper in cooking and the like, so that what we eat may be fit to be eaten. By the recitation of this mantra he obtains the place of Agni.
+
+<!-- P3102718 -->
+उत नो ब्रह्मन्नविष इति शंसति चंद्रमा वै ब्रह्म चंद्रमसमेव तत्कल्पयति चंद्रमसमप्येति (*uta no brahmannaviṣa iti śaṃsati candramā vai brahma candramasameva tatkalpayati candramasamapyeti*) He recites the verse beginning "and, O Brahman, protect us". The moon is verily Brahman. Thereby he fashions the moon, and goes into the moon.
+
+<!-- P3102719 -->
+चतुर्थीमृचं दर्शयति (*caturthīmṛcaṃ darśayati*) He shows the fourth verse. नक्षत्रादिप्रकाशेषु बृहत्वाच्चंद्रमसो ब्रह्मत्वं (*nakṣatrādiprakāśeṣu bṛhatvāccandramaso brahmatvaṃ*) Among the luminaries such as the stars, the moon is called Brahman because of its greatness.
+
+<!-- P3102720 -->
+Next he will recite the fourth verse, उत नो ब्रह्मन्नविषः (*uta no brahmannaviṣaḥ*) (Rigveda Samhita 3-13-6). Here the word "brahman" is to be understood as the moon. Because the moon, which is in the sky together with the stars, is very large, the moon is addressed by the word "brahman". By the recitation of this mantra the attainment of the world of the moon comes about.
+
+<!-- P3102721 -->
+स यंता विप्र एषामिति शंसति वायुर्वै यंता वायुना हीदं यतमंतरिक्षं न सम्यृच्छति वायुमेव तत्कल्पयति वायुमप्येति (*sa yantā vipra eṣāmiti śaṃsati vāyurvai yantā vāyunā hīdaṃ yatamantarikṣaṃ na samyṛcchati vāyumeva tatkalpayati vāyumapyeti*) He recites the verse beginning "he, the restrainer, the sage of these". The wind is verily the restrainer; for by the wind this atmosphere is held in check and does not go astray. Thereby he fashions the wind, and goes into the wind.
+
+<!-- P3102722 -->
+पंचमीमृचं दर्शयति (*pañcamīmṛcaṃ darśayati*) He shows the fifth verse. इदं दृश्यमानं सूर्यचंद्रनक्षत्रादिमंडलं सर्वं वायुना यतं नियमितं सदंतरिक्षं स सम्यृच्छति सम्यङ्प्राप्नोति (*idaṃ dṛśyamānaṃ sūryacandranakṣatrādimaṇḍalaṃ sarvaṃ vāyunā yataṃ niyamitaṃ sadantarikṣaṃ sa samyṛcchati samyaṅprāpnoti*) This whole visible sphere of the sun, the moon, the stars and the rest, being held, that is, regulated, by the wind, reaches the atmosphere rightly. वायुनियमाभावे सम्यक्प्राप्नयादंतरिक्षस्य निरवधिकत्वेन तस्मिन्यत्र क्वापि गच्छेदित्यर्थः (*vāyuniyamābhāve samyakprāpnayādantarikṣasya niravadhikatvena tasminyatra kvāpi gacchedityarthaḥ*) If there were no regulation by the wind, then, since the atmosphere is boundless, it would go anywhere at all within it: this is the meaning. **NOTE** तस्माद्वायुरेव नियंता (*tasmādvāyureva niyantā*) Therefore the wind alone is the restrainer.
+
+<!-- P3102723 -->
+Now he will recite the fifth verse, the mantra स यंता विप्र (*sa yantā vipra*) (Rigveda Samhita 3-13-3). Here "yanta" means that the controller of this world is said to be the deity Vayu: Vayu is the controller, that is, the protector, of the atmosphere. Without the control of the wind and of the atmosphere, there is the likelihood that the spheres of the sun, the moon and the rest would go beyond their own paths. Therefore, by reciting the mantra addressed to Vayu, the protector of the atmosphere, one obtains the high place of the deity Vayu.
+
+<!-- P3102724 -->
+ऋतावा यस्य रोदसी इति शंसति द्यावापृथिवी वै रोदसी द्यावापृथिवी एव तत्कल्पयति द्यावापृथिवी अप्येति (*ṛtāvā yasya rodasī iti śaṃsati dyāvāpṛthivī vai rodasī dyāvāpṛthivī eva tatkalpayati dyāvāpṛthivī apyeti*) He recites the verse beginning "he whose heaven and earth are rich in truth". Heaven and earth are verily the "rodasi". Thereby he fashions heaven and earth, and goes into heaven and earth.
+
+<!-- P3102725 -->
+षष्ठीमृचं दर्शयति (*ṣaṣṭhīmṛcaṃ darśayati*) He shows the sixth verse. रोदःशब्दवाच्यत्वं द्यावापृथिव्योर्लोकेऽपि प्रसिद्धं (*rodaḥśabdavācyatvaṃ dyāvāpṛthivyorloke 'pi prasiddhaṃ*) That heaven and earth are what the word "rodas" denotes is well known in the world too.
+
+<!-- P3102726 -->
+He will recite the sixth verse, ऋतावा यस्य रोदसी (*ṛtāvā yasya rodasī*) (Rigveda Samhita 3-13-2). Here रोदसी (*rodasī*) means द्यावापृथिवी (*dyāvāpṛthivī*) (earth and sky). By regarding heaven and earth as the deity of this mantra and reciting it, one obtains an excellent place in heaven and earth.
+
+<!-- P3102727 -->
+नू नो रास्व सहस्रवत्तोकवत्पुष्टिमद्वस्वित्युत्तमुया परिदधाति संवत्सरो वै समुस्तः सहस्रवांस्तोकवान्पुष्टिमान्संवत्सरमेव तत्समुस्तं कल्पयति संवत्सरं समुस्तमुप्येति (*nū no rāsva sahasravattokavatpuṣṭimadvasvityuttamuyā paridadhāti saṃvatsaro vai samustaḥ sahasravāṃstokavānpuṣṭimānsaṃvatsarameva tatsamustaṃ kalpayati saṃvatsaraṃ samustamupyeti*) He concludes with the last verse, "now give us wealth, with thousands, with offspring, with increase". The year is verily the whole, possessed of thousands, of offspring, of increase. Thereby he fashions the year as a whole, and goes into the year as a whole.
+
+<!-- P3102728 -->
+सप्तमीमृचं दर्शयति (*saptamīmṛcaṃ darśayati*) He shows the seventh verse. चैत्रादि फाल्गुनांतः समुस्तः संवत्सरः सहस्रादिविशेषणयुक्तः (*caitrādi phālgunāntaḥ samustaḥ saṃvatsaraḥ sahasrādiviśeṣaṇayuktaḥ*) The whole year, from Chaitra to the end of Phalguna, is endowed with the epithets beginning with "thousands". संवत्सरेण हि धनिकानां वृद्धिः सहस्रसंख्याका संपद्यते (*saṃvatsareṇa hi dhanikānāṃ vṛddhiḥ sahasrasaṅkhyākā sampadyate*) For through the year the increase of the wealthy, in thousands, is brought about. तोकान्यपत्यानि गर्भधारणमारभ्य संवत्सरमुध्य एवोत्पद्यंते (*tokānyapatyāni garbhadhāraṇamārabhya saṃvatsaramudhya evotpadyante*) "Toka" means children; they are born within the year, beginning from conception. रोगैः कृशानां शरीराणामारोग्ये सति संवत्सरमुध्ये पुष्टिर्भवति (*rogaiḥ kṛśānāṃ śarīrāṇāmārogye sati saṃvatsaramudhye puṣṭirbhavati*) For bodies wasted by diseases, when health returns, there is increase within the year.
+
+<!-- P3102729 -->
+Now, reciting the seventh and last mantra, नू नो रास्व (*nū no rāsva*) (Rigveda Samhita 3-13-2), he brings to a close this explanation of the part called adhidaivata. The presiding deity of this mantra is the year. The very word समुस्तः (*samustaḥ*) is said to mean the year. In this year there are twelve months, from Chaitra to the end of Phalguna. In the period of these twelve months a man obtains prosperity such as grain. Since in this period, beginning from conception, the birth of sons takes place, this time is also the cause of increase of offspring; and a man who in this time has been afflicted with disease for some other reason soon recovers and shines, as before, with a robust and well-nourished body. Therefore the man who recites the mantra regarding the word समुस्त (*samusta*) as the presiding deity, the year, obtains complete prosperity in the course of this year.
+
+<!-- P3102730 -->
+याज्याया यजति वृष्टिर्वै याज्या विद्युदेव विद्युद्धीदं वृष्टिमन्नाद्यं संप्रयच्छति विद्युतमेव तत्कल्पयति विद्युतमुप्येति (*yājyāyā yajati vṛṣṭirvai yājyā vidyudeva vidyuddhīdaṃ vṛṣṭimannādyaṃ samprayacchati vidyutameva tatkalpayati vidyutamupyeti*) He offers with the yajya. The yajya is verily rain, and verily lightning; for lightning gives this rain, and food. Thereby he fashions lightning, and goes into lightning.
+
+<!-- P3102731 -->
+शस्त्रयाज्यां दर्शयति (*śastrayājyāṃ darśayati*) He shows the yajya of the shastra. याज्यया प्रक्षिप्तं हविर्वृष्टिपर्यवसितं भवति (*yājyayā prakṣiptaṃ havirvṛṣṭiparyavasitaṃ bhavati*) The oblation cast with the yajya ends in rain. तथा च स्मर्यते (*tathā ca smaryate*) And so it is remembered in tradition:
+
+<!-- P3102732 -->
+अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते ॥ आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः (*agnau prāstāhutiḥ samyagādityamupatiṣṭhate ‖ ādityājjāyate vṛṣṭirvṛṣṭerannaṃ tataḥ prajāḥ*) An oblation rightly cast into the fire reaches the sun. From the sun rain is born; from rain, food; from that, creatures.
+
+<!-- P3102733 -->
+वृष्टिश्च विद्युत्परस्सरत्वाद्विद्युदेव (*vṛṣṭiśca vidyutparassaratvādvidyudeva*) And rain, since it is preceded by lightning, is lightning itself. यस्मान्मेघेषूत्पन्ना विद्युद्वृष्टिं संपाद्य तद्वारेणान्नं प्रयच्छति तस्माद्वृष्टिर्विद्युदेव (*yasmānmegheṣūtpannā vidyudvṛṣṭiṃ sampādya tadvāreṇānnaṃ prayacchati tasmādvṛṣṭirvidyudeva*) Since lightning, arising in the clouds, brings about rain and through it gives food, therefore rain is lightning itself.
+
+**Progress note:** Done through PDF page 794
