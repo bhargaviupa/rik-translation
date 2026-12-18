@@ -1767,4 +1767,77 @@ Having explained the principal offerings to Agni and Vishnu in the preliminary o
 <!-- P3100567 -->
 (2) Mantras in the ushnih metre--
 
-**Progress note:** Done through PDF page 196
+<!-- done W0051 (PDF pp. 196-199) -->
+<!-- P3100568 -->
+अग्ने वाजस्य गोमत ईशानः सहसो यहो । अस्मे धेहि जातवेदो महि श्रवः (*agne vājasya gomata īśānaḥ sahaso yaho | asme dhehi jātavedo mahi śravaḥ*) O Agni, lord of nourishing wealth rich in cattle, O son of strength, O Jatavedas, grant us great fame. (Rigveda Samhita 1-79-4) स इधानो वसुष्कविरग्निरीळेन्यो गिरा । रेवदस्मभ्यं पुर्वणीक दीदिहि (*sa idhāno vasuṣkaviragnirīḷenyo girā | revadasmabhyaṃ purvaṇīka dīdihi*) Kindled, the wise giver of wealth, Agni, to be praised with song; O many-flamed one, shine richly for us. (Rigveda Samhita 1-79-5)
+
+<!-- P3100569 -->
+(3) Mantras in the anushtubh metre--
+
+<!-- P3100570 -->
+त्वमग्ने वसूरिह रुद्रा आदित्या उत । यजा स्वध्वरं जनं मनुजातं घृतप्रुषं (*tvamagne vasūriha rudrā ādityā uta | yajā svadhvaraṃ janaṃ manujātaṃ ghṛtapruṣaṃ*) O Agni, you here the Vasus, Rudras and Adityas; worship the people of good sacrifice, born of Manu, sprinkling ghee. (Rigveda Samhita 1-45-1) श्रुष्टीवानो हि दाशुषे देवा अग्ने विचेतसः । तान्रोहिदश्व गिर्वणस्त्रयस्त्रिंशतमावह (*śruṣṭīvāno hi dāśuṣe devā agne vicetasaḥ | tānrohidaśva girvaṇastrayastriṃśatamāvaha*) The gods, O Agni, wise, are indeed ready to listen to the giver; O red-horsed one, delighting in song, bring them, the thirty-three. (Rigveda Samhita 1-45-2)
+
+<!-- P3100571 -->
+(4) Mantras in the brihati metre--
+
+<!-- P3100572 -->
+एना वो अग्निं नमसोर्जो नपातमा हुवे । प्रियं चेतिष्ठमरतिं स्वध्वरं विश्वस्यदूतममृतं (*enā vo agniṃ namasorjo napātamā huve | priyaṃ cetiṣṭhamaratiṃ svadhvaraṃ viśvasyadūtamamṛtaṃ*) With this homage I call for you Agni, the grandson of strength, dear, most wise, the free of stinginess, of good sacrifice, the immortal messenger of all. (Rigveda Samhita 2-16-1) उदस्य शोचिरस्थादाजुह्वानस्य मीळ्हुषः । उद्धूमासो अरुषासो दिविस्पृशः समग्निमिंधते नरः (*udasya śocirasthādājuhvānasya mīḷhuṣaḥ | uddhūmāso aruṣāso divispṛśaḥ samagnimindhate naraḥ*) Up has risen the flame of him who is invoked, the bountiful; up rise the red smokes touching the sky; the men kindle Agni. (Rigveda Samhita 2-16-3)
+
+<!-- P3100573 -->
+**NOTE** (5) Mantras in the pankti metre --
+
+<!-- P3100574 -->
+अग्निं तं मन्ये यो वसुरस्तं यं यंति धेनवः । अस्तमर्वंत आशवोऽस्तं नित्यासो वाजिन इषं स्तोतृभ्य आ भर (*agniṃ taṃ manye yo vasurastaṃ yaṃ yanti dhenavaḥ | astamarvanta āśavo 'staṃ nityāso vājina iṣaṃ stotṛbhya ā bhara*) I regard as Agni him who is wealth, to whose home the cows go, to whose home the swift horses go, to whose home the constant racers go; bring food to the singers. (Rigveda Samhita 5-6-1) सो अग्निर्यो वसुर्गृणे सं यमायंति धेनवः । समर्वंतो रघुद्रुवः सं सुजातासः सूरय इषं स्तोतृभ्य आ भर (*so agniryo vasurgṛṇe saṃ yamāyanti dhenavaḥ | samarvanto raghudruvaḥ saṃ sujātāsaḥ sūraya iṣaṃ stotṛbhya ā bhara*) He is Agni, who is wealth, who is praised, to whom the cows come together, the swift-running horses come together, the well-born patrons come together; bring food to the singers. (Rigveda Samhita 5-6-2)
+
+<!-- P3100575 -->
+(6) Mantras in the trishtubh metre--
+
+<!-- P3100576 -->
+द्वे विरूपे चरतः स्वर्थे अन्यान्या वत्समुप धापयेते । हरिरन्यस्यां भवति स्वधावाञ्छुक्रो अन्यस्यां ददृशे सुवर्चाः (*dve virūpe carataḥ svarthe anyānyā vatsamupa dhāpayete | hariranyasyāṃ bhavati svadhāvāñchukro anyasyāṃ dadṛśe suvarcāḥ*) Two of different forms go about, each with her own purpose; each makes the calf suck the other. In one the tawny, self-sustaining one appears; in the other the bright one of fair splendour was seen. (Rigveda Samhita 1-95-1) दशेमं त्वष्टुर्जनयंत गर्भमतंद्रासो युवतयो विभृत्रं । तिग्मानीकं स्वयशसं जनेषु विरोचमानं परि षीं नयंति (*daśemaṃ tvaṣṭurjanayanta garbhamatandrāso yuvatayo vibhṛtraṃ | tigmānīkaṃ svayaśasaṃ janeṣu virocamānaṃ pari ṣīṃ nayanti*) Ten tireless young women brought forth this embryo of Tvashtr, the one to be borne; sharp-faced, of his own glory, shining among the people, they lead him around. (Rigveda Samhita 1-91-2)
+
+<!-- P3100577 -->
+(7) Mantras in the jagati metre--
+
+<!-- P3100578 -->
+जनस्य गोपा अजनिष्ट जागृविरग्निः सुदक्षः सुविताय नव्यसे । घृतप्रतीको बृहता दिविस्पृशा द्युमद्विभाति भरतेभ्यः शुचिः (*janasya gopā ajaniṣṭa jāgṛviragniḥ sudakṣaḥ suvitāya navyase | ghṛtapratīko bṛhatā divispṛśā dyumadvibhāti bharatebhyaḥ śuciḥ*) The protector of the people was born, wakeful Agni, very skilful, for new welfare; ghee-faced, with the great sky-touching flame he shines brightly, pure, for the Bharatas. (Rigveda Samhita 3-11-1) यज्ञस्य केतुं प्रथमं पुरोहितमग्निं नरस्त्रिषधस्थे समीधिरे । इंद्रेण देवैः सरथं स बर्हिषि सीदन्नि होता यजथाय सुक्रतुः (*yajñasya ketuṃ prathamaṃ purohitamagniṃ narastriṣadhasthe samīdhire | indreṇa devaiḥ sarathaṃ sa barhiṣi sīdanni hotā yajathāya sukratuḥ*) The men kindled Agni, banner of the sacrifice, first priest, in the three-seated place; on the same chariot with Indra and the gods, he sits down on the grass as Hotr, of good will, for the sacrificing. (Rigveda Samhita 3-11-2)
+
+<!-- P3100579 -->
+(8) Mantras in the virat metre--
+
+<!-- P3100580 -->
+प्रेद्धो अग्ने दीदिहि पुरो नोऽजस्रया सूर्म्या यविष्ठ । त्वां शश्वंत उप यंति वाजाः (*preddho agne dīdihi puro no 'jasrayā sūrmyā yaviṣṭha | tvāṃ śaśvanta upa yanti vājāḥ*) Kindled, O Agni, shine before us with unceasing glow, O youngest; to you come the lasting strengths. (Rigveda Samhita 2-1-3) इमो अग्ने वीततमानि हव्याजस्रो वक्षि देवतातिमच्छ । प्रति न ईं सुरभीणि व्यंतु (*imo agne vītatamāni havyājasro vakṣi devatātimaccha | prati na īṃ surabhīṇi vyantu*) These most acceptable oblations, O Agni, unceasingly carry to the company of the gods; may the sweet-smelling ones come to us in return. (Rigveda Samhita 2-1-16)
+
+<!-- P3100581 -->
+तेजो वै ब्रह्मवर्चसं गायत्री (*tejo vai brahmavarcasaṃ gāyatrī*) The gayatri is indeed splendour, the radiance of sacred knowledge.
+
+<!-- P3100582 -->
+गायत्र्याः उक्तफलसाधनत्वमुपपादयति (*gāyatryāḥ uktaphalasādhanatvamupapādayati*) He establishes that the gayatri is the means to the stated fruit. तत्सवितुर्वरेण्य (*tatsaviturvareṇya*) (Rigveda Samhita 3-62-10) मित्यस्यामृचि यद्गायत्रीछंदस्तस्य तेजोब्रह्मवर्चससाधनत्वेन तद्रूपत्वं लोके प्रसिद्धं (*mityasyāmṛci yadgāyatrīchandastasya tejobrahmavarcasasādhanatvena tadrūpatvaṃ loke prasiddhaṃ*) In this verse the gayatri metre, being the means of splendour and radiance of sacred knowledge, is well known in the world as being of their nature. स्नानधौतवस्त्रदर्भतिलकधारणपुरस्सरं गायत्रीं जपतो ब्राह्मणस्य देहे काचिदाकारशोभा दृश्यते तदिदं तेजः (*snānadhautavastradarbhatilakadhāraṇapurassaraṃ gāyatrīṃ japato brāhmaṇasya dehe kācidākāraśobhā dṛśyate tadidaṃ tejaḥ*) In the body of a Brahmin who mutters the gayatri after bathing and putting on washed clothes, darbha grass and the sectarian mark, a certain beauty of appearance is seen; this is splendour. स च जपिता वेदमधीते तदर्थं च शृणोति तदिदं ब्रह्मवर्चसं (*sa ca japitā vedamadhīte tadarthaṃ ca śṛṇoti tadidaṃ brahmavarcasaṃ*) And that muttering person studies the Veda and hears its meaning; this is the radiance of sacred knowledge.
+
+<!-- P3100583 -->
+तत्सवितुर्वरेण्यं (*tatsaviturvareṇyaṃ*) (Rigveda Samhita 3-62-10) is the gayatri mantra; the name of its metre is also the name of this mantra. In the Taittiriya Brahmana it is said about the gayatri: अष्टाक्षरा गायत्री । गायत्री ब्रह्मवर्चसं (*aṣṭākṣarā gāyatrī | gāyatrī brahmavarcasaṃ*) The gayatri has eight syllables; the gayatri is the radiance of sacred knowledge. गायत्रिय्यैव ब्रह्मवर्चसमवरुंधे (*gāyatriyyaiva brahmavarcasamavarundhe*) By the gayatri alone he wins the radiance of sacred knowledge. तेजस एव रुचे (*tejasa eva ruce*) For the very lustre of splendour. (Taittiriya Brahmana 3-7-3-3). That is, the quarter-verses of the gayatri metre have eight syllables each. This gayatri mantra, or mantra of that metre, is the very form of splendour and the radiance of sacred knowledge. In the body of a man who, having bathed, put on clean clothes, put on ashes, the sectarian mark and so on, and become pure, mutters the gayatri mantra, an unusual lustre is seen shining. That is what is called splendour. If such a man of splendour studies the Veda, examines its meaning by hearing, reflection and the like, and is devoted to the performance of rites such as sacrifices, he will shine with the radiance of sacred knowledge.
+
+<!-- P3100584 -->
+तेजस्वी ब्रह्मवर्चसी भवति य एवं विद्वान्गायत्र्यै कुरुते (*tejasvī brahmavarcasī bhavati ya evaṃ vidvāngāyatryai kurute*) He who, knowing this, makes the offering with the gayatri becomes splendid and radiant with sacred knowledge.
+
+<!-- P3100585 -->
+वेदनपुरस्सरमनुष्ठातुः फलं दर्शयति (*vedanapurassaramanuṣṭhātuḥ phalaṃ darśayati*) He shows the fruit for the performer who acts with knowledge. यद्यपि विधिवाक्येऽनुष्ठानमात्रात्फलमुक्तं तथापि वेदनपूर्वकानुष्ठाने तस्मिन्नेव फले कश्चिदतिशयो द्रष्टव्यः (*yadyapi vidhivākye 'nuṣṭhānamātrātphalamuktaṃ tathāpi vedanapūrvakānuṣṭhāne tasminneva phale kaścidatiśayo draṣṭavyaḥ*) Although in the injunctive sentence the fruit is stated from the mere performance, yet in performance preceded by knowledge, in that same fruit some excellence is to be seen.
+
+<!-- P3100586 -->
+The man who, knowing the greatness of the gayatri metre described above, performs the sacrifice accordingly with verses of the gayatri metre, will shine with unusual splendour and with the radiance of sacred knowledge.
+
+<!-- P3100587 -->
+उष्णिहा वायुष्कामः कुर्वीत (*uṣṇihā vāyuṣkāmaḥ kurvīta*) One desiring long life should use the two ushnih verses.
+
+<!-- P3100588 -->
+फलांतराय छंदोत्तरं विधत्ते (*phalāntarāya chandottaraṃ vidhatte*) For another fruit he prescribes a further metre. अग्ने वाजस्यगोमत (*agne vājasyagomata*) (Rigveda Samhita 1-79-4) इत्येकोष्णिक् (*ityekoṣṇik*) is one ushnih. स इधानो वसुष्कवि (*sa idhāno vasuṣkavi*) (Rigveda Samhita 1-79-5) रित्यपरा (*rityaparā*) is the other. ते उभे शतसंवत्सरपर्यंतायुष्कामः कुर्वीत (*te ubhe śatasaṃvatsaraparyantāyuṣkāmaḥ kurvīta*) One desiring a life extending to a hundred years should use both of them.
+
+<!-- P3100589 -->
+The fruit obtained by the man who makes the samyajya offerings with mantras of the gayatri metre has been stated. What fruits will be obtained if the samyajya offering is made with mantras of the other metres will now be explained. Here, if the samyajya offerings are made with the ushnih-metre verses अग्ने वाजस्य (*agne vājasya*) (Rigveda Samhita 1-79-4) and स इधानो वसुष्कवीः (*sa idhāno vasuṣkavīḥ*) (Rigveda Samhita 1-79-5), the sacrificer will obtain a life of a hundred years and be happy.
+
+<!-- P3100590 -->
+आयुर्वा उष्णिक् । सर्वमायुरेति य एवं विद्वानुष्णिहौ कुरुते (*āyurvā uṣṇik | sarvamāyureti ya evaṃ vidvānuṣṇihau kurute*) The ushnih is indeed life. He who, knowing this, uses the two ushnih verses reaches the full life.
+
+<!-- P3100591 -->
+**NOTE** गायत्र्याः अष्यक्षरचतुष्टयेनोष्णिक् छंदसोऽधिकत्वादायुर्वृद्धिहेतुत्वं युक्तमित्यभिप्रेत्योष्णिगायुषोरभेदमाह (*gāyatryāḥ aṣyakṣaracatuṣṭayenoṣṇik chandaso 'dhikatvādāyurvṛddhihetutvaṃ yuktamityabhipretyoṣṇigāyuṣorabhedamāha*) Intending that, since the ushnih metre exceeds the gayatri by four syllables, it is fitting that it be the cause of increase of life, he states the identity of ushnih and life. पूर्ववद्वेदनं प्रशंसति (*pūrvavadvedanaṃ praśaṃsati*) As before he praises knowledge. Since the quarter-verses of the ushnih metre have four syllables more than those of the gayatri, if the offering is made with verses of this metre, the sacrificer is certain to have increase of life. Therefore the man who knows this well and acts accordingly will obtain a life of a hundred years and be happy. अनुष्टुभौ स्वर्गकामः कुर्वीत (*anuṣṭubhau svargakāmaḥ kurvīta*) One desiring heaven should use the two anushtubh verses. फलांतराय छंदोंतरं विधत्ते (*phalāntarāya chandontaraṃ vidhatte*) For another fruit he prescribes another metre. त्वमग्ने वसू (*tvamagne vasū*) (Rigveda Samhita 1-45-1) निति द्वे अनुष्टुभौ (*niti dve anuṣṭubhau*) these are two anushtubh verses. The sacrificer who desires to attain the heavenly world should make the offering with the anushtubh verses त्वमग्ने वसून् (*tvamagne vasūn*) (Rigveda Samhita 1-45-1) and श्रुष्टीवानो हि दाशुषे (*śruṣṭīvāno hi dāśuṣe*) (Rigveda Samhita 1-45-2). द्वयोर्वा अनुष्टुभोश्चतुःषष्टिरक्षराणि त्रय इमु ऊर्ध्वा एकविंशा लोका एकविंशत्यैकविंशत्यैवेमान् लोकान्रोहति स्वर्ग एव लोके चतुःषष्टितमेन प्रतितिष्ठति । प्रतितिष्ठति य एवं विद्वाननुष्टुभौ कुरुते (*dvayorvā anuṣṭubhoścatuḥṣaṣṭirakṣarāṇi traya imu ūrdhvā ekaviṃśā lokā ekaviṃśatyaikaviṃśatyaivemān lokānrohati svarga eva loke catuḥṣaṣṭitamena pratitiṣṭhati | pratitiṣṭhati ya evaṃ vidvānanuṣṭubhau kurute*) The two anushtubhs have sixty-four syllables; these three upper worlds are of twenty-one parts each; by twenty-one and twenty-one he ascends these worlds, and with the sixty-fourth he is established in the world of heaven itself. He who, knowing this, uses the two anushtubh verses is established. अनुष्टुभोः स्वर्गहेतुत्वमुपपादयति (*anuṣṭubhoḥ svargahetutvamupapādayati*) He establishes that the two anushtubh verses are the cause of heaven. श्रुत्यंतरे द्वात्रिंशदक्षरानुष्टुबित्यभिधानाद्द्वयोरनुष्टुभोर्मिलित्वा चतुःषष्टिसंख्याकान्यक्षराणि संपद्यंते (*śrutyantare dvātriṃśadakṣarānuṣṭubityabhidhānāddvayoranuṣṭubhormilitvā catuḥṣaṣṭisaṅkhyākānyakṣarāṇi sampadyante*) Since another scriptural text says "the anushtubh has thirty-two syllables", the two anushtubhs together make up sixty-four syllables. इमे पृथिव्यंतरिक्षस्वर्गरूपा एकैकस्मादूर्ध्वत्वेन वर्तमानाः प्रत्येकमेकविंशत्यवयवसमूहरूपा लोकास्त्रयो विद्यंते (*ime pṛthivyantarikṣasvargarūpā ekaikasmādūrdhvatvena vartamānāḥ pratyekamekaviṃśatyavayavasamūharūpā lokāstrayo vidyante*) There are these three worlds, in the form of earth, atmosphere and heaven, each standing above the one before, each consisting of a group of twenty-one parts. तेष्वेकैकं लोकमेकैकाक्षरगतयैकविंशतिसंख्यया यजमान आरोहति (*teṣvekaikaṃ lokamekaikākṣaragatayaikaviṃśatisaṅkhyayā yajamāna ārohati*) Of these, the sacrificer ascends world after world by the number twenty-one, going syllable by syllable. अंतिमेन चतुःषष्टितमेनाक्षरेण तृतीये स्वर्ग एव लोके यजमानः प्रतितिष्ठति स्थिरोऽवतिष्ठते (*antimena catuḥṣaṣṭitamenākṣareṇa tṛtīye svarga eva loke yajamānaḥ pratitiṣṭhati sthiro 'vatiṣṭhate*) With the last, the sixty-fourth syllable, the sacrificer is established in the third world, heaven itself, and stands firm. वेदनं प्रशंसति (*vedanaṃ praśaṃsati*) He praises knowledge. He explains how the anushtubh metres are the cause of attaining heaven. Since it is said in the Taittiriya Samhita द्वात्रिंशदक्षरानुष्टुप् (*dvātriṃśadakṣarānuṣṭup*) "the anushtubh has thirty-two syllables" (Taittiriya Samhita 2-5-10-3), the two mantras, the yajya and anuvakya in the anushtubh metre, make a total of 64 syllables. There are three worlds, earth, atmosphere and heaven. They lie one above the other, and each world is made up of twenty-one groups of parts.
+
+**Progress note:** Done through PDF page 199
