@@ -2975,4 +2975,113 @@ After that the Hotri recites the seventh verse in this rite:
 <!-- P3100964 -->
 या ते धामानि हविषा यजंतीत्यन्वाह (*yā te dhāmāni haviṣā yajantītyanvāha*) "Those abodes of yours which they worship with oblation," he recites.
 
-**Progress note:** Done through PDF page 281
+<!-- done W0068 (PDF pp. 281-289) -->
+<!-- P3100965 -->
+सप्तमीमृचं विधत्ते (*saptamīmṛcaṃ vidhatte*) He prescribes the seventh verse. सेयमृक्संहितायामाम्नाता (*seyamṛksaṃhitāyāmāmnātā*) This verse is handed down in the Samhita: या ते धामानि हविषा यजंति ता ते विश्वा परिभूरस्तु यज्ञं (*yā te dhāmāni haviṣā yajanti tā te viśvā paribhūrastu yajñaṃ*) The abodes of yours which they worship with oblation, may all those encompass the sacrifice. गयस्फानः प्रतरणः सुवीरो (*gayasphānaḥ prataraṇaḥ suvīro*) Increaser of wealth, deliverer, rich in heroes, वीरहा प्रचरा सोम दुर्यान् (*vīrahā pracarā soma duryān*) not a slayer of heroes, go forth, Soma, to the houses. (1-91-4) हे सोम ते तव धामानि यान्युत्तरवेद्यादिस्थानानि यजमाना हविषा यजंति ते तव ता विश्वा तानि सर्वाणि स्थानानि व्याप्येति शेषः (*he soma te tava dhāmāni yānyuttaravedyādisthānāni yajamānā haviṣā yajanti te tava tā viśvā tāni sarvāṇi sthānāni vyāpyeti śeṣaḥ*) O Soma, those abodes of yours, the places such as the northern altar, which the sacrificers worship with oblation, all those places of yours, "having pervaded" being the word to be supplied. ततो भवान्यज्ञं परिभूरस्तु परितः प्राप्तवान्भवतु (*tato bhavānyajñaṃ paribhūrastu paritaḥ prāptavānbhavatu*) Then may you encompass the sacrifice, that is, be one who has reached it on all sides. किंच (*kiñca*) Moreover: त्वं गयस्फानो गयानामस्मदीयानां गवां वर्धयिता प्रतरणः प्रतारयिता सर्वापदुत्तारणहेतुः सुवीरः शोभन पुत्रपौत्रादिप्रदो भवेति शेषः (*tvaṃ gayasphāno gayānāmasmadīyānāṃ gavāṃ vardhayitā prataraṇaḥ pratārayitā sarvāpaduttāraṇahetuḥ suvīraḥ śobhana putrapautrādiprado bhaveti śeṣaḥ*) You are the increaser of our cattle (gaya), the deliverer, the cause of carrying us across all calamities; be one rich in heroes, a giver of fine sons, grandsons and the rest, "be" being the word to be supplied. हे सोम वीरहास्मदीयानां वीरपुरुषाणां हननमकुर्वाणो दुर्यानस्मदीयगृहान्प्रति प्रचर प्रकर्षेण गच्छ (*he soma vīrahāsmadīyānāṃ vīrapuruṣāṇāṃ hananamakurvāṇo duryānasmadīyagṛhānprati pracara prakarṣeṇa gaccha*) O Soma, not slaying our heroic men, go forth, that is, go onward, towards the houses, our homes.
+
+<!-- P3100966 -->
+This seventh verse recited by the Hotri is in the Rigveda Samhita itself:
+
+<!-- P3100967 -->
+या ते धामानि हविषा यजंति ता ते विश्वा परिभूरस्तु यज्ञं (*yā te dhāmāni haviṣā yajanti tā te viśvā paribhūrastu yajñaṃ*) The abodes of yours which they worship with oblation, may all those encompass the sacrifice. गयस्फानः प्रतरणः सुवीरो (*gayasphānaḥ prataraṇaḥ suvīro*) Increaser of wealth, deliverer, rich in heroes, वीरहा प्रचरा सोम दुर्यान् (*vīrahā pracarā soma duryān*) not a slayer of heroes, go forth, Soma, to the houses. (Rigveda Samhita 1-91-4)
+
+<!-- P3100968 -->
+The main purport of this verse: O Soma, the sacrificers worship your places, such as the northern altar, with oblations and the like. Since those places of yours pervade all places, you dwell encompassing the place of sacrifice; and you are the one who nourishes and increases our cattle, who carries us across all troubles, who gives us good sons, grandsons and the rest; moreover, O god Soma, proud of heroes, you are not a slayer of our excellent heroes. Such as you are, now graciously turn towards our (sacrificial) house.
+
+<!-- P3100969 -->
+ता ते विश्वा परिभूरस्तु यज्ञं गयस्फानः प्रतरणः सुवीर इति गवां नः स्फावयिता प्रतारयितैधीत्येव तदाह (*tā te viśvā paribhūrastu yajñaṃ gayasphānaḥ prataraṇaḥ suvīra iti gavāṃ naḥ sphāvayitā pratārayitaidhītyeva tadāha*) "May all those encompass the sacrifice; increaser of wealth, deliverer, rich in heroes": thus he says, "be the increaser of our cattle, be the deliverer."
+
+<!-- P3100970 -->
+अत्र प्रथमपादस्य स्पष्टार्थत्वबुध्या व्याख्यानमुपेक्ष्य द्वितीयपादनुपि स्पष्टार्थाभिप्रायेणैव पठति (*atra prathamapādasya spaṣṭārthatvabudhyā vyākhyānamupekṣya dvitīyapādanupi spaṣṭārthābhiprāyeṇaiva paṭhati*) Here, thinking the meaning of the first quarter clear, he passes over its explanation and recites the second quarter also with the intention of its clear meaning. तृतीयपादमनूद्य व्याचष्टे (*tṛtīyapādamanūdya vyācaṣṭe*) Repeating the third quarter, he explains it: स्फानयिता वर्धयिता (*sphānayitā vardhayitā*) the one who makes swell is the one who makes grow.
+
+<!-- P3100971 -->
+Since the meaning of the first quarter is clear, the second and third quarters are explained. Their meaning has also been given above.
+
+<!-- P3100972 -->
+अवीरहा प्रचरा सोम दुर्यानिति गृहा वै दुर्या बिभ्यति वै सोमाद्राज्ञ आयतो यजमानस्य गृहाः स युचेतामन्वाह शांत्यैवैनं तच्छमयति सो (*avīrahā pracarā soma duryāniti gṛhā vai duryā bibhyati vai somādrājña āyato yajamānasya gṛhāḥ sa yucetāmanvāha śāntyaivainaṃ tacchamayati so*) "Not a slayer of heroes, go forth, Soma, to the houses": the houses are the homes; the houses of the sacrificer are afraid of King Soma as he comes; he who recites this verse pacifies him with peace; स्य शांतो नः प्रजां न पशून् हिनस्ति (*sya śānto naḥ prajāṃ na paśūn hinasti*) and he, being pacified, does not harm his offspring or cattle. **NOTE**
+
+<!-- P3100973 -->
+चतुर्थपादमनूद्य व्याचष्टे (*caturthapādamanūdya vyācaṣṭe*) Repeating the fourth quarter, he explains it. आयत आगच्छतः सोमाद्राज्ञो यजमानस्य गृहा गृहवर्तिनो वीरपुरुषाः केनापि परिचर्यावैकल्येन राजा कोपं करिष्यतीति मत्वा तस्मात्सर्वे बिभ्यति (*āyata āgacchataḥ somādrājño yajamānasya gṛhā gṛhavartino vīrapuruṣāḥ kenāpi paricaryāvaikalyena rājā kopaṃ kariṣyatīti matvā tasmātsarve bibhyati*) The houses of the sacrificer, that is, the heroic men dwelling in the houses, thinking that King Soma, as he comes, will be angry because of some deficiency in service, are all afraid of him. तदानीं सहोता यद्येतामवीरहेतिपदयुक्तामृचमन्वाह तत्रेनानुवचनेन शांत्या शांतिहेतुभूतया सुवीरपदोक्त्यैवैनं राजानं शमयति (*tadānīṃ sahotā yadyetāmavīrahetipadayuktāmṛcamanvāha tatrenānuvacanena śāntyā śāntihetubhūtayā suvīrapadoktyaivainaṃ rājānaṃ śamayati*) Then, when the Hotri recites this verse containing the word "aviraha", by that recitation, by the saying of the word "suvira", which is a cause of peace, he pacifies this king. शांतं करोति (*śāntaṃ karoti*) He makes him calm. स च राजा शांतः सन्नस्य यजमानस्य पुत्रादिकां प्रजां गवादिपशूंश्च न हिनस्ति (*sa ca rājā śāntaḥ sannasya yajamānasya putrādikāṃ prajāṃ gavādipaśūṃśca na hinasti*) And that king, being calm, does not harm this sacrificer's offspring, sons and the rest, and his cattle and other animals.
+
+<!-- P3100974 -->
+Now the meaning of the fourth quarter is explained. Seeing this King Soma coming towards the house of the sacrificer, the heroic men and others in the sacrificer's house become afraid that this god will be angered if there is any excess or deficiency in the service we do to this King Soma. Then the Hotri, to remove that fear, recites the fourth quarter, which has the word of assurance "aviraha", that is, "this god Soma is not a slayer of heroic men", speaks words of peace to King Soma and pacifies him. And King Soma, satisfied by those words of peace, does not harm the sacrificer's sons and others, his cattle, or his household.
+
+<!-- P3100975 -->
+इमां धियं शिक्षमाणस्य देवेति वारुण्या परिदधाति (*imāṃ dhiyaṃ śikṣamāṇasya deveti vāruṇyā paridadhāti*) "Of one who is learning this thought, O god": with the verse addressed to Varuna he concludes.
+
+<!-- P3100976 -->
+अष्टमीमृचं विधत्ते (*aṣṭamīmṛcaṃ vidhatte*) He prescribes the eighth verse. इयमृग्वरुणदेवताका तया परिदधाति (*iyamṛgvaruṇadevatākā tayā paridadhāti*) This verse has Varuna as its deity; with it he concludes. अनुवचनं समापयेदित्यर्थः (*anuvacanaṃ samāpayedityarthaḥ*) The meaning is: he should close the recitation. सेयमृक्संहितायामेवमाम्नाता (*seyamṛksaṃhitāyāmevamāmnātā*) This verse is handed down in the Samhita thus: इमां धियं शिक्षमाणस्य देवक्रतुं दक्षं वरुण संशिशाधि (*imāṃ dhiyaṃ śikṣamāṇasya devakratuṃ dakṣaṃ varuṇa saṃśiśādhi*) O god Varuna, instruct well this thought, the power and skill, of him who is learning. ययाति विश्वा दुरिता तरेम सुकर्माणमधि नावं रुहेम (*yayāti viśvā duritā tarema sukarmāṇamadhi nāvaṃ ruhema*) By which we may cross all troubles; may we board a well-made boat. (Rigveda Samhita 8-42-3) तस्यायमर्थः (*tasyāyamarthaḥ*) This is its meaning. हे वरुण देवेमां धियं यज्ञानुष्ठानविषयां बुद्धिं शिक्षमाणस्याभ्यस्यतो यजमानस्य क्रतुं यज्ञविषयं वीर्यं दक्षं कौशलं (*he varuṇa devemāṃ dhiyaṃ yajñānuṣṭhānaviṣayāṃ buddhiṃ śikṣamāṇasyābhyasyato yajamānasya kratuṃ yajñaviṣayaṃ vīryaṃ dakṣaṃ kauśalaṃ*) O god Varuna, of the sacrificer who is learning, that is, practising, this thought, the understanding concerning the performance of the sacrifice, the power concerning the sacrifice (kratu), the skill (daksha), that is, dexterity, यज्ञविषयप्रज्ञानं संशिशाधि सम्यगुपदिश (*yajñaviṣayaprajñānaṃ saṃśiśādhi samyagupadiśa*) the knowledge concerning the sacrifice, instruct well, teach properly. यया वाग्रूपया नावा विश्वा दुरिता सर्वाणि पापान्यतितरेम (*yayā vāgrūpayā nāvā viśvā duritā sarvāṇi pāpānyatitarema*) By which boat in the form of speech we may cross all troubles, all sins. तादृशीं सुतर्माणं सुष्ठुतरणहेतुं वाग्रूपां नावमधिरुहेवाऽऽधिक्येनाऽऽरोहणं कुर्व इति (*tādṛśīṃ sutarmāṇaṃ suṣṭhutaraṇahetuṃ vāgrūpāṃ nāvamadhiruhevā ' 'dhikyenā ' 'rohaṇaṃ kurva iti*) Such a well-crossing boat, the cause of excellent crossing, in the form of speech, may we board, that is, climb it with excellence.
+
+<!-- P3100977 -->
+Now the Hotri recites the eighth verse "imam dhiyam", addressed to Varuna, and brings to its close this rite called the conveying of Soma.
+
+<!-- P3100978 -->
+इमां धियं शिक्षमाणस्य देव क्रतुं दक्षं वरुण संशिशाधि (*imāṃ dhiyaṃ śikṣamāṇasya deva kratuṃ dakṣaṃ varuṇa saṃśiśādhi*) O god Varuna, instruct well this thought, the power and skill, of him who is learning. ययाति विश्वा दुरिता तरेम सुतर्माणमधि नावं रुहेम (*yayāti viśvā duritā tarema sutarmāṇamadhi nāvaṃ ruhema*) By which we may cross all troubles; may we board a well-made boat. (Rigveda Samhita 8-42-3)
+
+<!-- P3100979 -->
+This verse too is in the Rigveda Samhita itself. The main purport of this verse: O god Varuna, to this sacrificer who is devoted to the understanding directed to the performance of the sacrifice (that is, who desires to perform the sacrifice in the prescribed manner), teach well the capacity, the skill and the knowledge concerning the sacrifice. Boarding the boat of your instruction in the form of speech, may we cross all troubles (hardships) and sins and be delivered.
+
+<!-- P3100980 -->
+वरुणदेवत्यो वा एष तावद्यावदुपनद्धो यावत्परिश्रितानि प्रपद्यते स्वय्यैवैनं तद्देवतया स्वेन छंदसाःसमर्थयदि (*varuṇadevatyo vā eṣa tāvadyāvadupanaddho yāvatpariśritāni prapadyate svayyaivainaṃ taddevatayā svena chandasāḥsamarthayadi*) This Soma has Varuna as his deity as long as he is bound, as long as he is reaching the enclosed places; thus he strengthens him with his own deity and his own metre. **NOTE**
+
+<!-- P3100981 -->
+वारुण्या समापने कारणमाह (*vāruṇyā samāpane kāraṇamāha*) He gives the reason for closing with the verse to Varuna. यावत्कालं सोम उपनद्धो वस्त्रादिना बद्धः स्याद्यावच्च परिश्रितानि प्राचीनवंशादिस्थानानि प्रतिपद्यते तावदेष सोमो वरुणदेवताको बंधनस्य वरुणपाशाधीनत्वादावरणस्यापि वरुणाधीनत्वात् (*yāvatkālaṃ soma upanaddho vastrādinā baddhaḥ syādyāvacca pariśritāni prācīnavaṃśādisthānāni pratipadyate tāvadeṣa somo varuṇadevatāko bandhanasya varuṇapāśādhīnatvādāvaraṇasyāpi varuṇādhīnatvāt*) As long as Soma is bound (upanaddha) with cloth and the like, and as long as he reaches the enclosed places such as the Prachinavamsha, so long this Soma has Varuna as his deity, because binding is under the noose of Varuna and covering also is under Varuna. तत्तथा सति वारुण्या परिदधानो होता स्वय्यैव सोमसंबंधिनैव देवतया स्वेन संबंधिना छंदसा तमेनं सोमं संवृद्धं करोति (*tattathā sati vāruṇyā paridadhāno hotā svayyaiva somasambandhinaiva devatayā svena sambandhinā chandasā tamenaṃ somaṃ saṃvṛddhaṃ karoti*) That being so, the Hotri, concluding with the verse to Varuna, makes this Soma prosperous with his own deity, the one connected with Soma, and with his own metre. अस्या ऋचस्त्रिष्टुप्छंदः (*asyā ṛcastriṣṭupchandaḥ*) The metre of this verse is Trishtubh. सा च त्रिष्टुप् सोममाहर्तुं द्युलोकेगत्वा दक्षिणा (*sā ca triṣṭup somamāhartuṃ dyulokegatvā dakṣiṇā*) And that Trishtubh, having gone to the heavenly world to fetch Soma, तपश्चाहृतवती (*tapaścāhṛtavatī*) brought back the dakshina and austerity. तथाच शाखांतरे श्रूयते (*tathāca śākhāntare śrūyate*) And so it is heard in another branch: सा दक्षिणाभिक्ष तपसा चागच्छत् (*sā dakṣiṇābhikṣa tapasā cāgacchat*) "She came with the dakshinas and with austerity." तस्मादिदं छंदः सोमस्य स्वकीयं (*tasmādidaṃ chandaḥ somasya svakīyaṃ*) Therefore this metre is Soma's own.
+
+<!-- P3100982 -->
+Why a verse addressed to Varuna should be recited to conclude this rite of conveying Soma, the reason is given. The Soma brought by purchase had until now been tied with bonds such as rope, covered with cloth and the like, and brought to places such as the Prachinavamsha. Whatever object it may be, the bond with which it is tied, or the cloth or other covering spread over it, is under the noose of the god Varuna. By the rule that, to undo it, a verse praying to the god Varuna must be recited, the Hotri recites a mantra addressed to Varuna. Earlier, when Soma was being prayed to, he was praised with verses in the Gayatri metre, which is dear to the god Soma or his own. Now this mantra, praised at the time of the completion of the rite, is in the Trishtubh metre. How even that is Soma's own metre: formerly Soma was in the heavenly world; to bring him to the earth the gods prayed to the metres, and the three metres Trishtubh, Jagati and Gayatri took the form of birds, flew to heaven and tried to bring Soma. First the Trishtubh and then the Jagati tried to bring Soma and failed. Afterwards the Gayatri metre took the form of a hawk and brought Soma from heaven. Although the Trishtubh metre did not bring Soma, since it made the effort for it, the Trishtubh metre here too is said to be Soma's own.
+
+<!-- P3100983 -->
+शिक्षमाणस्य देवेति शिक्षते वा एष यो यजते क्रतुं दक्षं वरुण संशिशाधीति वीर्यं प्रज्ञानं वरुण संशिशाधीत्येव तदाह (*śikṣamāṇasya deveti śikṣate vā eṣa yo yajate kratuṃ dakṣaṃ varuṇa saṃśiśādhīti vīryaṃ prajñānaṃ varuṇa saṃśiśādhītyeva tadāha*) "Of one who is learning, O god": he who sacrifices is indeed learning; "power and skill, Varuna, instruct well": thus he says, "Varuna, instruct well in vigour and knowledge."
+
+<!-- P3100984 -->
+प्रथमपादे शिक्षमाणस्येति पदं व्याचष्टे (*prathamapāde śikṣamāṇasyeti padaṃ vyācaṣṭe*) In the first quarter he explains the word "shikshamana": पुनः पुनरभ्यासः शिक्षा यजनशीलस्य सोऽस्ति (*punaḥ punarabhyāsaḥ śikṣā yajanaśīlasya so 'sti*) repeated practice is learning (shiksha); the one given to sacrificing has it. द्वितीयपादमनूद्य व्याचष्टे (*dvitīyapādamanūdya vyācaṣṭe*) Repeating the second quarter, he explains it:
+
+<!-- P3100985 -->
+As long as the Soma plants are tied with rope and covered with cloth, they are regarded as being in the power of the god Varuna. Now Varuna is prayed to in order to remove the bond and take off the cloth. In so praying: O Varuna, give right understanding to this sacrificer who is performing the sacrifice; give keenness of the senses, the capacity to perform the sacrifice, and knowledge; thus the Hotri prays to Varuna by reciting this mantra.
+
+<!-- P3100986 -->
+ययाति विश्वा दुरिता तरेम सुतर्माणमधि नावं रुहेमेति यज्ञो वै सुतर्मा नौः कृष्णाजिनं वै सुतर्मा नौर्वाग्वै सुतर्मा नौर्वाचर्मेव तदारुह्य तया स्वर्गं लोकमभिसंतरति (*yayāti viśvā duritā tarema sutarmāṇamadhi nāvaṃ ruhemeti yajño vai sutarmā nauḥ kṛṣṇājinaṃ vai sutarmā naurvāgvai sutarmā naurvācarmeva tadāruhya tayā svargaṃ lokamabhisantarati*) "By which we may cross all troubles; may we board a well-made boat": the sacrifice is the well-made boat; the black antelope skin is the well-made boat; speech is the well-made boat; thus, boarding it, he crosses by it to the heavenly world. **NOTE**
+
+<!-- P3100987 -->
+द्वितीयार्धमनूद्य व्याचष्टे (*dvitīyārdhamanūdya vyācaṣṭe*) Repeating the second half, he explains it. यत्र यज्ञस्य वा कृष्णाजिनस्य वा प्रस्तावस्तत्र तत्परत्वेन सुशर्मशब्दो व्याख्येयः (*yatra yajñasya vā kṛṣṇājinasya vā prastāvastatra tatparatvena suśarmaśabdo vyākhyeyaḥ*) Where the context concerns the sacrifice or the black antelope skin, there the word "susharma" is to be explained as referring to it. इह तु मंत्ररूपा वाग्विवक्षिता (*iha tu mantrarūpā vāgvivakṣitā*) Here, however, speech in the form of mantra is intended. तत्त्रेन मंत्रपाठेन वाग्रूपामेव नावमारुह्य तया नावा स्वर्गमभिलक्ष्य सम्यक्स्वर्गं तरति (*tattrena mantrapāṭhena vāgrūpāmeva nāvamāruhya tayā nāvā svargamabhilakṣya samyaksvargaṃ tarati*) By that recitation of the mantra, boarding the boat in the form of speech, by that boat he crosses well to heaven. **NOTE**
+
+<!-- P3100988 -->
+Here the boat means the sacrifice; the black antelope skin used for the consecration rite in the sacrifice is the boat; the sentences in the form of mantras are the boat. Boarding such a boat means: may we begin the sacrifice, receive consecration in it, perform the sacrifice reciting the mantras suited to the occasion, and thereby, having shed all sins, attain the heavenly world; this is the purport. By reciting a verse of such meaning, the sacrificer who performs the sacrifice will attain heaven.
+
+<!-- P3100989 -->
+ता एता अष्टावन्वाह रूपसमृद्धा एतद्वै यज्ञस्य समृद्धं यद्रूपसमृद्धं यत्कर्म क्रियमाणमृगभिवदति (*tā etā aṣṭāvanvāha rūpasamṛddhā etadvai yajñasya samṛddhaṃ yadrūpasamṛddhaṃ yatkarma kriyamāṇamṛgabhivadati*) He recites these eight, rich in form; this is the success of the sacrifice, that which is rich in form: when a rite is being performed, the verse speaks of it.
+
+<!-- P3100990 -->
+उक्ताः सर्वा ऋचः प्रशंसति (*uktāḥ sarvā ṛcaḥ praśaṃsati*) He praises all the verses that have been stated. विवक्षितार्थप्रतिपादकेन रूपेण समृद्धाः (*vivakṣitārthapratipādakena rūpeṇa samṛddhāḥ*) They are rich in form, in that they set forth the intended meaning. तामेव समृद्धिं विशदयति (*tāmeva samṛddhiṃ viśadayati*) He makes that very richness clear. पूर्ववद्व्याख्येयं (*pūrvavadvyākhyeyaṃ*) It is to be explained as before.
+
+<!-- P3100991 -->
+With these eight verses together, the rite called the conveying of Soma is completed. By reciting the verses that complete the rite, the sacrifice is as if performed in full. And only by reciting verses that belong to each rite and contain that very meaning are the respective rites completed and the sacrifice carried out in full.
+
+<!-- P3100992 -->
+तासां त्रिः प्रथमामन्वाह त्रिरुत्तमां ता द्वादश संपद्यंते द्वादश वै मासाः संवत्सरः संवत्सरः प्रजापतिः प्रजापत्यायतनाभिरेवाभी राध्नोति य एवं वेद (*tāsāṃ triḥ prathamāmanvāha triruttamāṃ tā dvādaśa sampadyante dvādaśa vai māsāḥ saṃvatsaraḥ saṃvatsaraḥ prajāpatiḥ prajāpatyāyatanābhirevābhī rādhnoti ya evaṃ veda*) Of them he recites the first three times and the last three times; they make twelve; twelve are the months, the year; the year is Prajapati; he who knows this succeeds through the very abodes of Prajapati. त्रिः प्रथमां त्रिरुत्तमामन्वाह यज्ञस्यैव तद्बर्सौ नह्यति स्थेम्ने बलायाविस्रंसाय (*triḥ prathamāṃ triruttamāmanvāha yajñasyaiva tadbarsau nahyati sthemne balāyāvisraṃsāya*) He recites the first three times and the last three times; thus he ties the two knots of the sacrifice, for firmness, for strength, for non-loosening. **NOTE**
+
+<!-- P3100993 -->
+आद्यंतयोर्ऋचोरावृत्तिं विधत्ते (*ādyantayorṛcorāvṛttiṃ vidhatte*) He prescribes the repetition of the first and last verses. आवृत्तिसहितानामृचां संख्यां प्रशंसति (*āvṛttisahitānāmṛcāṃ saṅkhyāṃ praśaṃsati*) He praises the number of the verses together with the repetition. वेदनं प्रशंसति (*vedanaṃ praśaṃsati*) He praises the knowledge. आवृत्तिं प्रशंसति (*āvṛttiṃ praśaṃsati*) He praises the repetition. तत्त्रेनावर्तनेन (*tattrenāvartanena*) By that repetition. बर्सौ रज्ज्वा उभयोरंतयोः स्थितौ मध्याकारौ ग्रंथी तद्वदत्रापि नह्यति बध्नाति (*barsau rajjvā ubhayorantayoḥ sthitau madhyākārau granthī tadvadatrāpi nahyati badhnāti*) "Barsau" are the two knots of a rope, standing at the two ends, shaped in the middle; likewise here he ties, he binds. तच्च बंधनं स्थेम्ने स्थैर्याय भवति (*tacca bandhanaṃ sthemne sthairyāya bhavati*) And that binding is for steadiness, that is, firmness. तस्यैवान्वयव्यतिरेकाभ्यां व्याख्यानं प्राबल्यं अविस्रंसनं च (*tasyaivānvayavyatirekābhyāṃ vyākhyānaṃ prābalyaṃ avisraṃsanaṃ ca*) The explanation of that same by agreement and difference: strength and non-loosening.
+
+<!-- P3100994 -->
+In reciting these eight verses, the Hotri recites the first verse and the last verse three times each. By this it is as if twelve verses were recited in all. In a year there are twelve months. The year (time) is of the nature of Prajapati. These verses mentioned above also rest in Prajapati. By knowing this and reciting these verses, he becomes victorious in the respective rites. By reciting the first and last verses three times each at the beginning and at the end of the rite, the rite called the sacrifice is tied strongly, with knots at the two ends, by the ropes that are the mantras, and becomes firm so that it does not slip away.
+
+<!-- P3100995 -->
+English Translation
+
+<!-- P3100996 -->
+34 A **NOTE**
+
+<!-- P3100997 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य तृतीयोऽध्याये द्वितीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya tṛtīyo 'dhyāye dvitīyaḥ khaṇḍaḥ*) Thus the second section in the third chapter of the Aitareya Brahmana commentary, Light on the Meaning of the Veda, of the Madhaviya composed by the venerable Sayanacharya.
+
+<!-- P3100998 -->
+Here ends the second section of the third chapter of the Aitareya Brahmana.
+
+<!-- P3100999 -->
+अथ तृतीयाध्याये तृतीयः खंडः (*atha tṛtīyādhyāye tṛtīyaḥ khaṇḍaḥ*) Now the third section in the third chapter. The third section in the third chapter.
+
+<!-- P3101000 -->
+[The matter of Soma accepting hospitality; the metres are the attendants of King Soma; the matter of the gods gaining victory in the north-east direction; the matter of the gods choosing the god Soma as their king.]
+
+**Progress note:** Done through PDF page 289
