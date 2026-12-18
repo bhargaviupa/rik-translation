@@ -12,3 +12,8 @@ Source: three scanned PDFs (300 + 300 + 469 = 1069 pages) of the 1949-52 Kannada
 - No word-level check against Wikisource has been run on this volume (it is a Brahmana, not Samhita text).
 - Translation: not started. The API route is blocked (Anthropic API returns 403 "Access restricted by network policy" for RIK_API_KEY from this container); `tools/nk/nk.py` is the agent route (Vol 33).
 - No API money spent. Branch `claude/vol31`; nothing merged into main.
+
+## Translation (Dec 18 2026)
+- Route: agents (Batch API blocked by a network policy on the key's organization; $0 API spent). 221 windows, 4 per Sonnet agent, each checked with `nk.py check` until PASS, then appended in order with `nk.py done` (gates, commit, push per window).
+- Verified by script: `nk.py audit 31` 221/221 windows, one progress note; `nk.py recheck 31` 0 problem windows; 388 `**NOTE**` marks in the English file, 388 rows in `review/notes.tsv`.
+- Weak: the Kannada scan text was read once (no second-reader vote, user decision); garbled Sanskrit in the Kannada is marked NOTE rather than guessed; printed English passages inside the Kannada were left out (`review/english_paragraphs_not_translated.tsv`); the NOTEs are not yet settled by the default rule; no second QA reader run on the English.
