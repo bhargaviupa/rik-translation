@@ -1,0 +1,50 @@
+[P3100474]
+⟦ರೇತೋ ವಾ ಆಪಃ ಸರೇತಸಮೇವೈನಂ ತತ್ಕೃತ್ವಾ ದೀಕ್ಷಯಂತಿ ॥⟧ The waters are indeed seed; having made him possessed of seed, they initiate him.
+
+[P3100475]
+⟦ಉಕ್ತಾನಾಮಪಾಂ ಪ್ರಶಂಸಾಮಾಹ ।⟧ He states the praise of the waters mentioned. ⟦ಕಾರ್ಯಕಾರಣಯೋರಭೇದಾದಪಾಂ ರೇತಸ್ತ್ವಂ ವೈರಾಜದೇಹಗತಾದ್ರೇತಸ ಆಪ ಉತ್ಪನ್ನಾಃ ।⟧ Because effect and cause are not different, the waters are seed: the waters arose from the seed contained in the body of Virat. ⟦ತಥಾ ಚಾರಣ್ಯಕೇ ಸೃಷ್ಟಿಪ್ರಕರಣೇ ಸಮಾಮ್ನಾಯತೇ –⟧ And so it is recited in the Aranyaka, in the section on creation: ⟦ಶಿಶ್ನಾದ್ರೇತೋ ರೇತಸ ಆಪ ಇತಿ ।⟧ "From the organ came seed, from the seed the waters." ⟦ಯದಾ ಮನುಷ್ಯಾದಿಶರೀರಗತಂ ರೇತೋಮೂತ್ರಾದಿಕಮಪಾಂ ಕಾರ್ಯಂ ।⟧ Or the seed, urine and the like contained in the bodies of men and others are products of the waters. ⟦ತಚ್ಚ ಗರ್ಭೋಪನಿಷದ್ಯಾಮ್ನಾತಂ –⟧ And that is recited in the Garbha Upanishad: ⟦ಅಸ್ಮಿನ್ಪಂಚಾತ್ಮಕೇ ಶರೀರೇ ಯತ್ಕಠಿನಂ ಸಾ ಪೃಥಿವೀ ಯದ್ದ್ರವಂ ತದಾಪ ಇತಿ ।⟧ "In this body made of five, what is hard is earth; what is liquid is water." ⟦ತತ್ತೇನಾಭಿಷೇಚನೇನೈನಂ ಯಜಮಾನಂ ಸರೇತಸಂ ಪುತ್ರೋತ್ಪಾದನಸಮರ್ಥಂ ಕೃತ್ವಾ ಸಂಸ್ಕುರ್ವಂತಿ ॥⟧ Therefore, by this sprinkling, having made this sacrificer possessed of seed, capable of begetting a son, they consecrate him.
+
+[P3100476]
+Why one should bathe in water: he states the excellence of water. It is said that formerly water originated from the seed (semen) of the Supreme Lord. On this matter, in the section on creation in the Aitareya Aranyaka, ⟦ಶಿಶ್ನಾದ್ರೇತೋ ರೇತಸ ಅಪಃ⟧ (Aitareya Aranyaka 2-4-1-6): at the time of the creation of the world, seed arose from the organ of the Supreme Lord, and from that seed the waters arose; so it is said. Or the seed, urine and the like in the bodies of men and other living beings are of the nature of water. This matter is stated in the Garbha Upanishad: ⟦ಅಸ್ಮಿನ್ ಪಂಚಾತ್ಮಕೇ ಶರೀರೇ ಯತ್ಕಠಿನಂ ಸಾ ಪೃಥಿವೀ, ಯದ್ದ್ರವಂ ತದಾಪಃ⟧. In this body made of the five elements, whatever things are hard, that is, solid (bones and so on), all those are parts of earth; whatever is of liquid form (blood, seed, urine and so on), that is the part of water. Therefore, by immersing the sacrificer in water and making him bathe, it is as if he were made possessed of seed, that is, made capable of begetting a son (made virile). In the Taittiriya Samhita: ⟦ತೀರ್ಥೇ ಸ್ನಾತಿ ತೀರ್ಥಮೇವ ಸಮಾನಾನಾಂ ಭವತ್ಯಪೋಽಶ್ನಾತಿ ಅಂತರತ ಏವ ಮೇಧ್ಯೋ ಭವತಿ⟧ (Taittiriya Samhita 6-1-2-3): by bathing in sacred water, the body of the sacrificer becomes pure like water. By drinking that water (sipping it), the inner part of the sacrificer's body too becomes pure, and he obtains fitness to perform the sacrifice.
+
+[P3100477]
+⟦ನವನೀತೇನಾಭ್ಯಂಜಂತಿ ॥⟧ They anoint him with fresh butter.
+
+[P3100478]
+⟦ಸಂಸ್ಕಾರಾಂತರಂ ವಿಧತ್ತೇ ।⟧ He enjoins another rite. ⟦ಸರ್ವಸ್ಮಿನ್ನಪಿ ಶರೀರೇಽನುಲೇಪಯಂತೀತ್ಯರ್ಥಃ ।⟧ The meaning is: they smear it over the whole body.
+
+[P3100479]
+Next they smear the body of the sacrificer with navanita, that is, fresh butter. Why the sacrificer, who stands in the place of the embryo, should be smeared with butter: ⟦ಆಜ್ಯಂ ವೈ ದೇವಾನಾಂ ಸುರಭಿ ಘೃತಂ ಮನುಷ್ಯಾಣಾಮಾಯುತಂ ಪಿತೃಣಾಂ ನವನೀತಂ ಗರ್ಭಾಣಾಂ ತದ್ಯನ್ನವನೀತೇನಾಭ್ಯಂಜಂತಿ ಸ್ವೇನೈವೈನಂ ತದ್ಭಾಗಧೇಯೇನ ಸಮರ್ಧಯಂತಿ ॥⟧ Ajya is for the gods, surabhi ghrita for men, ayuta for the fathers, fresh butter for embryos; that they anoint him with fresh butter, thereby they bring him to prosperity with his own share.
+
+[P3100480]
+⟦ನವನೀತಸ್ಯ ಗರ್ಭಸ್ಥಾನೀಯಯಜಮಾನಯೋಗ್ಯತಾಂ ದರ್ಶಯತಿ ।⟧ He shows the fitness of fresh butter for the sacrificer who stands in the place of the embryo. ⟦ಆಜ್ಯಘೃತಯೋರ್ಭೇದಃ ಪೂರ್ವಾಚಾರ್ಯೈರುದಾಹೃತಃ—ಸರ್ಪಿರ್ವಿಲೀನಮಾಜ್ಯಂ ಸ್ಯಾದ್ಘನೀಭೂತಂ ಘೃತಂ ವಿದುಃ ಇತಿ ।⟧ The difference between ajya and ghrita has been stated by earlier teachers: "Melted clarified butter would be ajya; solidified, they know it as ghrita." ⟦ಈಷದ್ವಿಲೀನಮಾಯುತಂ ಸುರಭಿ ಯೋಗ್ಯಂ ಪ್ರಿಯಮಿತ್ಯರ್ಥಃ ।⟧ Slightly melted is ayuta; surabhi means fit, dear. ⟦ಘೃತಾಯುತನವನೀತೇಷ್ವಪ್ಯೇತತ್ಪದಮನುವರ್ತತೇ ।⟧ This word is carried over also to ghrita, ayuta and navanita. ⟦ನನು ತೈತ್ತಿರೀಯಾ ಘೃತಸ್ಯ ದೇವಪ್ರಿಯತ್ವಮಾಮನಂತಿ—ಘೃತಂ ದೇವಾನಾಂ ಮಸ್ತು ಪಿತೃಣಾಂ ನಿಷ್ಪಕ್ವಂ ಮನುಷ್ಯಾಣಾಂ ಇತಿ ।⟧ But the Taittiriyas recite that ghrita is dear to the gods: "Ghrita for the gods, mastu for the fathers, nishpakva for men." ⟦ಈಷದ್ವಿಲೀನಂ ಮಸ್ತು ನಿಃಶೇಷೇಣ ವಿಲೀನಂ ನಿಷ್ಪಕ್ವಂ ।⟧ Mastu is slightly melted; nishpakva is wholly melted. ⟦ನಾಯಂ ದೋಷ ಉಭಯತ್ರ ನವನೀತಪ್ರಶಂಸಾರೂಪಾರ್ಥವಾದತ್ವೇನ ಘೃತಾಜ್ಯಯೋರ್ವ್ಯತ್ಯಯೇನ ಪಾಠೇಽಪಿ ವಿರೋಧಾಭಾವಾತ್ ।⟧ This is no fault, because in both places it is an explanatory statement in praise of fresh butter, and even if ghrita and ajya are read interchanged there is no contradiction. ⟦ತಥಾ ಸತಿ ನವನೀತಸ್ಯ ಗರ್ಭಯೋಗ್ಯತ್ವೇ ಸತಿ ಯದಿ ನವನೀತೇನಾಭ್ಯಂಗಂ ಕುರ್ಯುಸ್ತದಾನೀಮೇನಂ ಯಜಮಾನಂ ಸ್ವೋಚಿತೇನೈವ ಭಾಗೇನ ಸಮೃದ್ಧಂ ಕುರ್ವಂತಿ ॥⟧ That being so, fresh butter being fit for the embryo, if they anoint with fresh butter, then they make this sacrificer prosperous with his own proper share.
+
+[P3100481]
+So it is said. Here it is necessary to state the differences among ajya, ghrita, navanita and the rest. Navanita is butter newly churned from curds. ⟦ಸರ್ಪಿರ್ವಿಲೀನಮಾಜ್ಯಂ ಸ್ಯಾದ್ಘನೀಭೂತಂ ಘೃತಂ ವಿದುಃ ।⟧ ⟦ವಿಲೀನಾರ್ಥಮಾಯುತಂ ತು ನವನೀತಂ ಯಲೋ ಘೃತಂ ॥⟧ Ghrita is the solid (congealed) clarified butter; ajya is clarified butter that is melted and in liquid form; slightly melted butter is called ayuta; surabhi is butter well heated until, after a little boiling, it thickens (congeals) and is fragrant. Ghrita is a substance very dear to the gods. In the Taittiriya Samhita: ⟦ಘೃತಂ ದೇವಾನಾಂ ಮಸ್ತು ಪಿತೃಣಾಂ ನಿಷ್ಪಕ್ವಂ ಮನುಷ್ಯಾಣಾಂ⟧ (Taittiriya Samhita 6-1-1-4), that is, ghrita is dear to the gods, slightly melted butter to the fathers, and well heated butter, that is clarified butter, to men. In the commentary of one Govindasvamin: ⟦ನವನೀತೇನ ಹಿ ಗರ್ಭಾ ವರ್ಧಂತ ಇತ್ಯುತ್ತರಪಥನಿವಾಸಿನಾಂ ಪ್ರಸಿದ್ಧಂ⟧ he has said that it is the opinion of the people of the northern region that pregnant women who use butter abundantly during pregnancy have their embryos grow. Thus it follows that fresh butter or butter has a connection with the embryo in the womb. For this very reason the priests smear the sacrificer with fresh butter for the purpose of the rite.
+
+[P3100482]
+⟦ಆಂಜಂತ್ಯೈನಂ ।⟧ They anoint him with collyrium. ⟦ತೇಜೋ ವಾ ಏತದಕ್ಷ್ಣೋರ್ಯದಾಂಜನಂ ಸತೇಜಸಮೇವೈನಂ ತತ್ಕೃತ್ವಾ ದೀಕ್ಷಯಂತಿ ॥⟧ This collyrium is the brilliance of the eyes; having made him possessed of brilliance, they initiate him.
+
+[P3100483]
+⟦ನೇತ್ರಯೋರಂಜನೇನ ಸಂಸ್ಕಾರಂ ವಿಧತ್ತೇ ।⟧ He enjoins a rite by anointing the eyes. ⟦ಅಕ್ಷ್ಣೋರ್ದೃಷ್ಟಿಪ್ರಸಾದಹೇತುತ್ವೇನಾಂಜನಂ ಪ್ರಶಂಸತಿ ।⟧ He praises the collyrium as the cause of clarity of vision in the eyes. ⟦ಆಂಜನಸ್ಯಾಕ್ಷಿತೇಜಸ್ತ್ವಂ ಲೋಕೇ ಪ್ರಸಿದ್ಧಂ ।⟧ That collyrium is the brilliance of the eye is well known in the world. ⟦ತತ್ಪ್ರಕಾರವಿತೇಷಃ ಶಾಖಾಂತರೇ ದಕ್ಷಿಣಂ ಪೂರ್ವಮಾಂಕ್ತ ಇತ್ಯಾದಿನಾ ವಿಹಿತಃ ।⟧ The particular manner of it is enjoined in another school by "He anoints the right one first" and so on. **NOTE**{ತತ್ಪ್ರಕಾರವಿತೇಷಃ: the word looks like a misprint, probably for "ತತ್ಪ್ರಕಾರವಿಶೇಷಃ"; translated as "the particular manner"}
+
+[P3100484]
+Then the priests apply collyrium (black) to the sacrificer's eyes, because the eyes become brilliant with collyrium. It is the custom to apply black to a newborn infant. In the same way, having applied collyrium (lamp-black) to the sacrificer's eyes and made him brilliant, they make him initiated. On this matter it is said in the Taittiriya Samhita as follows:
+
+[P3100485]
+⟦ಇಂದ್ರೋ ವೃತ್ರಮಹನ್ ತಸ್ಯ ಕನೀನಿಕಾ ಪರಾಪತತ್ತದಾಂಜನಮಭವದ್ಯದಾಂಕ್ತೇ ಚಕ್ಷುರೇವ ಭ್ರಾತೃವ್ಯಸ್ಯ ವೃಂಕ್ತೇ⟧ Indra slew Vritra; his pupil of the eye fell away; that became collyrium; in that he anoints, he takes away the eye of his rival. ⟦ದಕ್ಷಿಣಂ ಪೂರ್ವಮಾಂಕ್ತೇ ಸವ್ಯಗ್ಂ ಹಿ ಪೂರ್ವಂ ಮನುಷ್ಯಾ ಆಂಜತೇ⟧ He anoints the right one first, for men anoint the left one first. ⟦ನ ನಿ ಧಾವತೇ ನೀವ ಹಿ ಮನುಷ್ಯಾ ಧಾವಂತೇ⟧ He does not rub it away, for men rub it in. ⟦ಪಂಚ ಕೃತ್ವ ಆಂಕ್ತೇ ಪಂಚಾಕ್ಷರಾ ಪಂಕ್ತಿಃ ಪಾಂಕ್ತೋ ಯಜ್ಞೋ ಯಜ್ಞಮೇವಾವರುಂಧೇ⟧ He anoints five times; the pankti has five syllables, the sacrifice is of the pankti nature; thus he wins the sacrifice itself. ⟦ಪರಿಮಿತಮಾಂಕ್ತೇಽಪರಿಮಿತಗ್ಂ ಹಿ ಮನುಷ್ಯಾ ಆಂಜತೇ⟧ He anoints a measured amount, for men anoint an unmeasured amount. ⟦ಸತೂಲಯಾಂಕ್ತೇಽಪತೂಲಯಾ ಹಿ ಮನುಷ್ಯಾ ಆಂಜತೇ ವ್ಯಾವೃತ್ತ್ಯೈ⟧ He anoints with a tufted stick, for men anoint with an untufted one; this is for distinction. ⟦ಯದಪತೂಲಯಾಂಜೀತ ವಜ್ರ ಇವ ಸ್ಯಾತ್ಸತೂಲಯಾಂಕ್ತೇ ಮಿತ್ರತ್ವಾಯ ॥⟧ If he were to anoint with an untufted stick, it would be like a thunderbolt; he anoints with a tufted one for friendliness.
+
+[P3100486]
+(Taittiriya Samhita 6-1-1-4,5)
+
+[P3100487]
+Formerly, when Indra slew the demon Vritra, his kaninika, that is, the eyeball, fell on the ground. Afterwards it turned into collyrium. Therefore the man who applies collyrium (black) to his eyes does not come within the sight of his enemy. At the time of applying collyrium, the sacrificer should first apply it to his right eye, because the gods apply collyrium first to their right eye. Men alone apply collyrium first to their left eye. After applying collyrium it should not be rubbed well; men rub it well. Collyrium should be applied only five times, because in the pankti metre a foot has five syllables, and the pankti metre is itself of the nature of the sacrifice; thereby the sacrificer obtains the sacrifice, that is, the fruit of the sacrifice. Collyrium should be applied sparingly, whereas men apply it as much as they please, and it should be applied with the tip of a stick that has a tuft; men apply it with a bare stick without a tuft. If applied with a bare stick, the eyes become hard and rough; if applied with a tufted stick, the eyes become soft and brilliant; this is its meaning. This is the rule of applying collyrium.
+
+[P3100488]
+⟦ಏಕವಿಂಶತ್ಯಾ ದರ್ಭಪಿಂಜೂಲ್ಯೈಃ ಪಾವಯಂತಿ ॥⟧ They purify him with twenty-one bundles of darbha grass.
+
+[P3100489]
+⟦ಸಂಸ್ಕಾರಾಂತರಂ ವಿಧತ್ತೇ ।⟧ He enjoins another rite. ⟦ದರ್ಭಪಿಂಜೂಲಶಬ್ದೇನ ಕುಶಸಂಘಾ ಉಚ್ಯಂತೇ ।⟧ By the word darbhapinjula bunches of kusha grass are meant. ⟦ತೈರೇಕವಿಂಶತಿಸಂಖ್ಯಾಕೈರ್ಯಜಮಾನಂ ಮಾರ್ಜಯಿತ್ವಾ ಶುದ್ಧಂ ಕುರ್ಯುಃ ।⟧ With these, twenty-one in number, having wiped the sacrificer, they should make him pure.
+
+[P3100490]
+After the rite in the form of applying collyrium, they dip a darbhapinjula, that is, a bundle of darbha grass, in water, sprinkle it over the sacrificer and make him pure. This bundle of darbha grass should contain twenty-one blades of darbha.
