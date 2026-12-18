@@ -10324,4 +10324,119 @@ English Translation
 <!-- P3103349 -->
 इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य द्वादशाध्याये द्वादशः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya dvādaśādhyāye dvādaśaḥ khaṇḍaḥ*) Thus ends the twelfth section in the twelfth chapter of the commentary on the Aitareya Brahmana, the Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya.
 
-**Progress note:** Done through PDF page 947
+<!-- done W0196 (PDF pp. 947-953) -->
+<!-- P3103350 -->
+Here the twelfth section in the twelfth chapter of the Aitareya Brahmana is completed.
+
+<!-- P3103351 -->
+अथ द्वादशाध्याये त्रयोदशः खंडः (*atha dvādaśādhyāye trayodaśaḥ khaṇḍaḥ*) Now the thirteenth section in the twelfth chapter.
+
+<!-- P3103352 -->
+The thirteenth section in the twelfth chapter.
+
+<!-- P3103353 -->
+[The stotriya, anurupa, dhayya, sama pragatha and nivid sukta of the nishkevalya recitation.]
+
+<!-- P3103354 -->
+It was stated earlier that the nishkevalya recitation has five divisions. Of these, the first division, the stotriya, is now explained.
+
+<!-- P3103355 -->
+स्तोत्रियं शंसत्यात्मा वै स्तोत्रियः तं मध्यमया वाचा शंसत्यात्मानमेव तत्संस्कुरुते (*stotriyaṃ śaṃsatyātmā vai stotriyaḥ taṃ madhyamayā vācā śaṃsatyātmānameva tatsaṃskurute*) He recites the stotriya. The stotriya is the self. He recites it with a middle voice; thereby he perfects the self.
+
+<!-- P3103356 -->
+अथ निष्केवल्यशस्त्रभागाः स्वरविशेषाश्च वक्तव्याः (*atha niṣkevalyaśastrabhāgāḥ svaraviśeṣāśca vaktavyāḥ*) Now the parts of the nishkevalya recitation and the special features of voice are to be stated. तत्र प्रथमभागं विधत्ते (*tatra prathamabhāgaṃ vidhatte*) Of these he prescribes the first part: अभि त्वा शूर नोनुमः (*abhi tvā śūra nonumaḥ*) [933-22] इत्यस्मिन्प्रगाथे तृचं संपाद्य सामगाः स्तुवंति सोऽयं स्तोत्रियस्तमादौ शंसेत् (*ityasminpragāthe tṛcaṃ sampādya sāmagāḥ stuvanti so 'yaṃ stotriyastamādau śaṃset*) In this pragatha, the singers of the chant, having made it a trica, praise; this is the stotriya, and he should recite it first. तस्य गृहस्थदेह स्वरूपत्वं पूर्वमेवोक्तं (*tasya gṛhasthadeha svarūpatvaṃ pūrvamevoktaṃ*) That it has the nature of the householder's body was stated before. तस्मिन् स्तोत्रिये स्वरविशेषं विधत्ते (*tasmin stotriye svaraviśeṣaṃ vidhatte*) In that stotriya he prescribes the special feature of voice: अत्युच्चत्वमतिनीचत्वं च यस्यां वाचि नास्ति सा मध्यमा (*atyuccatvamatinīcatvaṃ ca yasyāṃ vāci nāsti sā madhyamā*) the voice in which there is neither excessive height nor excessive lowness is the middle one. यावता ध्वनिना देवयुजनदेशस्थाः शृण्वंति न तद्बहिर्देशस्थास्तावंतं ध्वनिं कुर्यात् (*yāvatā dhvaninā devayujanadeśasthāḥ śṛṇvanti na tadbahirdeśasthāstāvantaṃ dhvaniṃ kuryāt*) He should make a sound of such a measure that those standing at the sacrificial ground hear it, and those standing outside it do not. तेनाऽऽत्मानमेव देहमेव संस्कुरुते (*tenā ' 'tmānameva dehameva saṃskurute*) Thereby he perfects the self, the body itself.
+
+<!-- P3103357 -->
+As stated before, the singers of the chant recite and sing the stotriya mantras, the mantras अभि त्वा शूर नोनु मः (*abhi tvā śūra nonu maḥ*) "abhi tva shura nonumah", at the beginning of the nishkevalya recitation. It was said earlier that this mantra has the nature of the householder. This mantra must not be recited too loudly nor too softly. It must be recited in a moderate voice between the two, that is, it should be audible to those in the sacrificial ground and not to those beyond it. It must be recited in such a voice. This mantra is of the nature of the sacrificer's self. By reciting this mantra in this way, the sacrificer is as if purifying his own self.
+
+<!-- P3103358 -->
+अनुरूपं शंसति प्रजा वा अनुरूपः स उच्चैस्तरामिवानुरूपः शंस्तव्यः प्रजामेव तच्छ्रेयसीवात्मनः कुरुते (*anurūpaṃ śaṃsati prajā vā anurūpaḥ sa uccaistarāmivānurūpaḥ śaṃstavyaḥ prajāmeva tacchreyasīvātmanaḥ kurute*) He recites the anurupa. The anurupa is offspring. The anurupa should be recited somewhat more loudly; thereby he makes the offspring as if better than himself.
+
+<!-- P3103359 -->
+त्यृचांतरं विधत्ते (*tyṛcāntaraṃ vidhatte*) He prescribes another trica: स्तोत्रियेण सदृशस्त्यृचोऽनुरूपः (*stotriyeṇa sadṛśastyṛco 'nurūpaḥ*) the trica similar to the stotriya is the anurupa. स चात्राभित्वा पूर्वपीतय इंद्रस्तोमेभिरायव इत्येष प्रगाथः (*sa cātrābhitvā pūrvapītaya indrastomebhirāyava ityeṣa pragāthaḥ*) And here it is this pragatha beginning "abhi tva purvapitaye, Indra, stomebhir ayavah". उभयोः प्रगाथयोः समानच्छंदस्त्वात्समानदेवताकत्वाच्चानुरूपत्वं (*ubhayoḥ pragāthayoḥ samānacchandastvātsamānadevatākatvāccānurūpatvaṃ*) Because the two pragathas have the same metre and the same deity, there is the quality of being anurupa (corresponding). तमिमं त्यृचं शंसेत् (*tamimaṃ tyṛcaṃ śaṃset*) He should recite this trica. तस्य च पुत्रादिप्रजास्थानीयस्यानुरूपत्वमपेक्षितं पितृ (*tasya ca putrādiprajāsthānīyasyānurūpatvamapekṣitaṃ pitṛ*) And for it, standing in the place of offspring such as a son, correspondence is required, पुत्रयोः कुलशीलादिना समानरूपत्वात् (*putrayoḥ kulaśīlādinā samānarūpatvāt*) because father and son are alike in family, character and so on. तस्य ध्वनिविशेषं विधत्ते (*tasya dhvaniviśeṣaṃ vidhatte*) He prescribes the special feature of its sound: स्तोत्रियध्वनेरप्यधिकं ध्वनिं कुर्यात् (*stotriyadhvanerapyadhikaṃ dhvaniṃ kuryāt*) he should make a sound even higher than the sound of the stotriya. तथा सति स्वस्मादाधिक्यं पुत्रादौ संपादितं भवति (*tathā sati svasmādādhikyaṃ putrādau sampāditaṃ bhavati*) That being so, superiority over himself is produced in his son and others.
+
+<!-- P3103360 -->
+The mantra that is similar to the stotriya mantra is called anurupa. Here the anurupa mantra means the verses आभित्वा पूर्वपीतये (*ābhitvā pūrvapītaye*) "abhi tva purvapitaye" and इंद्र स्तोमेभिरायवः (*indra stomebhirāyavaḥ*) "Indra, stomebhir ayavah". These are pragatha mantras. Since these two verses have the metre and the deities of the verses of the stotriya mantra, they have the same metre and the same deity. For that very reason they are called anurupa mantras. Because father and son correspond to each other, this anurupa mantra is said to stand in the place of the son. This mantra must be uttered in a voice higher than that in which the stotriya mantra is recited, that is, in a louder voice. If this is done, superiority (superior quality) over himself is obtained in his sons.
+
+<!-- P3103361 -->
+धाय्यां शंसति पत्नी वै धाय्या सा नीचैस्तरामिव धाय्या शंस्तव्या (*dhāyyāṃ śaṃsati patnī vai dhāyyā sā nīcaistarāmiva dhāyyā śaṃstavyā*) He recites the dhayya. The dhayya is the wife. The dhayya should be recited somewhat lower. अप्रतिवादिनी हास्य गृहेषु पत्नी भवति यत्रैवं विद्वान्नीचैस्तरां धाय्यां शंसति (*aprativādinī hāsya gṛheṣu patnī bhavati yatraivaṃ vidvānnīcaistarāṃ dhāyyāṃ śaṃsati*) His wife in his house becomes one who does not answer back, wherever one who knows this recites the dhayya rather low.
+
+<!-- P3103362 -->
+ततो यद्वावानेत्येतस्या धाय्यायाः शंसनं विधत्ते (*tato yadvāvānetyetasyā dhāyyāyāḥ śaṃsanaṃ vidhatte*) Then he prescribes the recitation of this dhayya "yad vavana". पत्नीत्वं पूर्वमेवोक्तं (*patnītvaṃ pūrvamevoktaṃ*) Its being the wife was stated before. स्वरविशेषं विधत्ते (*svaraviśeṣaṃ vidhatte*) He prescribes the special feature of voice: अत्यंत नीचो ध्वनिः कर्तव्यः (*atyanta nīco dhvaniḥ kartavyaḥ*) a very low sound is to be made. होतुरेतद्वेदनं प्रशंसति (*hoturetadvedanaṃ praśaṃsati*) He praises the knowledge of this by the hotri: पत्युः प्रविकलं वदतीति प्रतिवादिनी तद्विपर्ययेणाप्रति हानुकूलवादिनी भवति (*patyuḥ pravikalaṃ vadatīti prativādinī tadviparyayeṇāprati hānukūlavādinī bhavati*) one who speaks to the husband in a defective way is one who answers back; in the opposite case she becomes one who does not answer back, who speaks agreeably. **NOTE** पिबा सुतस्य रसिन इत्येतं प्रगाथं विधत्ते (*pibā sutasya rasina ityetaṃ pragāthaṃ vidhatte*) He prescribes this pragatha "pibA sutasya rasinah".
+
+<!-- P3103363 -->
+The dhayya mantra यद्वावा न (*yadvāvā na*) "yad vavana" is said to stand in the place of the wife. This mantra must be recited in a low voice, that is, a very soft voice. The wife, not opposing the husband's word, that is, without saying anything in reply, doing the work of the house as her husband wishes, is obedient to her husband. To make this obedience clear, the learned man must recite this dhayya mantra, which stands in the place of the wife, very softly.
+
+<!-- P3103364 -->
+प्रगाथं शंसति स स्वरवत्या वाचा शंस्तव्यः पशवो वै स्वरः पशवः प्रगाथः पशूनामुवरुद्ध्यै (*pragāthaṃ śaṃsati sa svaravatyā vācā śaṃstavyaḥ paśavo vai svaraḥ paśavaḥ pragāthaḥ paśūnāmuvaruddhyai*) He recites the pragatha. It should be recited with a voice that has accent. Accents are cattle; the pragatha is cattle; this is for the obtaining of cattle.
+
+<!-- P3103365 -->
+तत्र स्वरविशेषं विधत्ते (*tatra svaraviśeṣaṃ vidhatte*) There he prescribes a special feature of accent: स्वरवत्या स्वरयुक्तया वाचेत्यर्थः (*svaravatyā svarayuktayā vācetyarthaḥ*) "with a voice having accent" means with a voice endowed with accents. प्रगाथस्य पशुत्वं पूर्वमुक्तं स्वरस्य पशुत्वं संख्या साम्यात् (*pragāthasya paśutvaṃ pūrvamuktaṃ svarasya paśutvaṃ saṅkhyā sāmyāt*) The pragatha's being cattle was stated before; the accent's being cattle is because of the likeness in number. चत्वारः स्वराः पशवोऽपि चतुष्पदाः (*catvāraḥ svarāḥ paśavo 'pi catuṣpadāḥ*) There are four accents; cattle too are four-footed.
+
+<!-- P3103366 -->
+The pragatha mantra must be uttered with accents. It was said before that the pragatha mantra provides wealth of cattle. There is a relation between accents and cattle. It is said चतुष्पदाः पशवः (*catuṣpadāḥ paśavaḥ*) "cattle are four-footed", that cattle have four feet. The accents also are of four kinds: anudatta, other than anudatta, udatta and svarita. Up to now the recitation mantras were recited in one tone (an even sound without accent); now only the pragatha mantra will be recited with the four accents.
+
+<!-- P3103367 -->
+इंद्रस्य नु वीर्याणि प्रवोचमिति सूक्तं शंसति तद्वा एतत्प्रियमिंद्रस्य सूक्तं निष्केवल्यं (*indrasya nu vīryāṇi pravocamiti sūktaṃ śaṃsati tadvā etatpriyamindrasya sūktaṃ niṣkevalyaṃ*) He recites the hymn "indrasya nu viryani pravocam"; this hymn of the nishkevalya is dear to Indra. हैरण्यस्तूपमोतेन वै सूक्तेन हिरण्यस्तूप आंगिरस इंद्रस्य प्रियं धावोपागच्छत्स परमं लोकमजयत् (*hairaṇyastūpamotena vai sūktena hiraṇyastūpa āṅgirasa indrasya priyaṃ dhāvopāgacchatsa paramaṃ lokamajayat*) It is the Hiranyastupa hymn; with this hymn Hiranyastupa Angirasa reached Indra's dear abode and conquered the highest world. **NOTE**
+
+<!-- P3103368 -->
+निविद्धानीयं पंचदशर्चं सूक्तं विधत्ते (*nividdhānīyaṃ pañcadaśarcaṃ sūktaṃ vidhatte*) He prescribes the hymn of fifteen verses that contains the nivid. तदेतत्प्रशंसति (*tadetatpraśaṃsati*) He praises it: यदेतदिंद्रस्य नु वीर्याणि प्रवोचमिति निष्केवल्यशस्त्रं सूक्तं तदेतदिंद्रस्य प्रियं हिरण्यस्तूपनाम्ना महर्षिणा दृष्टत्वाद्धैरण्यस्तूपं (*yadetadindrasya nu vīryāṇi pravocamiti niṣkevalyaśastraṃ sūktaṃ tadetadindrasya priyaṃ hiraṇyastūpanāmnā maharṣiṇā dṛṣṭatvāddhairaṇyastūpaṃ*) this hymn of the nishkevalya recitation, "indrasya nu viryani pravocam", is dear to Indra and, because it was seen by the great seer named Hiranyastupa, is called Hairanyastupa. तदेवैतेनेत्यादिना स्पष्टीक्रियते (*tadevaitenetyādinā spaṣṭīkriyate*) That is made clear by the words beginning "tad evaitena". अंगिरसः पुत्रो हिरण्यस्तूपाख्यो मुनिरेतेनैव सूक्तेनेंद्रं स्तुत्वा तदीयं स्थानं प्राप्य ततोऽप्युत्तमं लोकमजयत् (*aṅgirasaḥ putro hiraṇyastūpākhyo muniretenaiva sūktenendraṃ stutvā tadīyaṃ sthānaṃ prāpya tato 'pyuttamaṃ lokamajayat*) The sage named Hiranyastupa, son of Angiras, praised Indra with this very hymn, reached Indra's own place, and from there conquered a world even higher.
+
+<!-- P3103369 -->
+Now the recitation of the last division of the nishkevalya recitation mantras, the nivid sukta of fifteen verses, इंद्रस्य नु वीर्याणि प्रवोचं (*indrasya nu vīryāṇi pravocaṃ*) "indrasya nu viryani pravocam", is explained. This hymn is dear to Indra. It is called the nishkevalya sukta. Since it was seen by the sage Hiranyastupa, this hymn is also called the Hairanyastupa sukta. The sage Hiranyastupa, son of the sage Angirasa, praised Indra with this hymn, reached the excellent place dear to Indra, and afterwards obtained a world still more excellent than that.
+
+<!-- P3103370 -->
+उपेंद्रस्य प्रियं धामु गच्छति जयति परमं लोकं य एवं वेद (*upendrasya priyaṃ dhāmu gacchati jayati paramaṃ lokaṃ ya evaṃ veda*) He who knows this goes to the dear abode of Indra and conquers the highest world. **NOTE**
+
+<!-- P3103371 -->
+वेदनं प्रशंसति (*vedanaṃ praśaṃsati*) He praises the knowledge.
+
+<!-- P3103372 -->
+The man who knows this matter will, by the grace of Indra, conquer, that is, obtain, the supremely excellent world.
+
+<!-- P3103373 -->
+**NOTE** गृहा वै प्रतिष्ठा सूक्तं तत्प्रतिष्ठिततमया वाचा शंस्तव्यं (*gṛhā vai pratiṣṭhā sūktaṃ tatpratiṣṭhitatamayā vācā śaṃstavyaṃ*) The houses are indeed the foundation; the sukta should be recited with the most firmly established voice. तस्माद्यद्यपि दूर इव पशून् लभते गृहानेवैनानाजिगमिषति गृहा हि पशूनां प्रतिष्ठा प्रतिष्ठा (*tasmādyadyapi dūra iva paśūn labhate gṛhānevainānājigamiṣati gṛhā hi paśūnāṃ pratiṣṭhā pratiṣṭhā*) Therefore, even if one finds his cattle as if far away, he wishes to bring them back to the houses, for houses are the foundation of cattle. Foundation.
+
+<!-- P3103374 -->
+सूक्ते ध्वनिविशेषं विधत्ते (*sūkte dhvaniviśeṣaṃ vidhatte*) He prescribes the special feature of sound in the hymn: इंद्र स्य नु वीर्याणीत्यस्मिन्सूक्ते शस्त्रस्य समापनेनावस्थानात्तस्य प्रतिष्ठारूपत्वं (*indra sya nu vīryāṇītyasminsūkte śastrasya samāpanenāvasthānāttasya pratiṣṭhārūpatvaṃ*) in this hymn "indrasya nu viryani", because the recitation rests on being completed by it, it has the character of a foundation. गृहा अपि स्थितिहेतुत्वात्प्रतिष्ठारूपाः (*gṛhā api sthitihetutvātpratiṣṭhārūpāḥ*) Houses too have the character of a foundation, being the cause of standing firm. तथा सत्येतत्सूक्तं प्रतिष्ठिततमयाऽद्रुतविलंबितत्वादिदोषरहितया श्रान्येण ध्वनिनोपेतया वाचा शंसेत् (*tathā satyetatsūktaṃ pratiṣṭhitatamayā 'drutavilambitatvādidoṣarahitayā śrānyeṇa dhvaninopetayā vācā śaṃset*) That being so, he should recite this hymn with the most firmly established voice, free from faults such as being too fast or too slow, endowed with a quiet sound. तस्माद्गृहस्थानीयस्य सूक्तस्य ध्वनिः प्रतिष्ठिततमस्तस्माल्लोकेऽपि यद्यपि तृणभक्षणार्थमरण्ये गतान्दूरदेश एवावस्थितान्पशून्दिवसे पुरुषो लभते पश्यति तथाप्येनान्पशून्सायंकाले गृहानेवाजिगमिषत्यानेतुमिच्छति (*tasmādgṛhasthānīyasya sūktasya dhvaniḥ pratiṣṭhitatamastasmālloke 'pi yadyapi tṛṇabhakṣaṇārthamaraṇye gatāndūradeśa evāvasthitānpaśūndivase puruṣo labhate paśyati tathāpyenānpaśūnsāyaṅkāle gṛhānevājigamiṣatyānetumicchati*) Therefore the sound of the hymn, which stands in the place of the house, is the most firmly established; hence in the world too, even if during the day a man sees the cattle that have gone into the forest to graze and are staying far away, yet in the evening he wishes to bring those cattle back to the house itself. यस्मात्पशूनां गृहाः प्रतिष्ठा सुखेनापस्थातुं स्थानं (*yasmātpaśūnāṃ gṛhāḥ pratiṣṭhā sukhenāpasthātuṃ sthānaṃ*) Since houses are the foundation of cattle, the place for staying comfortably. द्विरभ्यासोऽध्यायपरिसमाप्त्यर्थः (*dvirabhyāso 'dhyāyaparisamāptyarthaḥ*) The twofold repetition is for the completion of the chapter.
+
+<!-- P3103375 -->
+This nivid sukta, इंद्रस्य नु वीर्याणि प्रवोचं (*indrasya nu vīryāṇi pravocaṃ*) "indrasya nu viryani pravocam", is said to stand in the place of the house. The foundation of a house must be firm. Therefore, for the firmness of the house, this hymn must be recited slowly, without haste, in an even sound. A man, seeing his cows grazing far off, drives them home as soon as evening comes and ties them in the cowshed in one part of the house. For cattle the cowshed, or the house, is the secure place. Since this hymn is said to stand in the place of the house, rich in cattle, it is necessary that it be firm. Therefore this hymn must be recited slowly and clearly, without haste.
+
+<!-- P3103376 -->
+Here the explanation of the nishkevalya recitation mantras is completed.
+
+<!-- P3103377 -->
+English Translation
+
+<!-- P3103378 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये द्वादशाध्यायस्य त्रयोदशः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye dvādaśādhyāyasya trayodaśaḥ khaṇḍaḥ*) Thus ends the thirteenth section of the twelfth chapter in the commentary on the Aitareya Brahmana, the Vedarthaprakasha of the Madhaviya, composed by the venerable Sayanacharya.
+
+<!-- P3103379 -->
+इति श्रीमद्राजाधिराजपरमेश्वर वैदिकमार्गप्रवर्तक वीरबुक्कणसाम्राज्यधुरंधर सायणाचार्यकृतावैतरेयब्राह्मणभाष्ये द्वादशाध्यायः समाप्तः (*iti śrīmadrājādhirājaparameśvara vaidikamārgapravartaka vīrabukkaṇasāmrājyadhurandhara sāyaṇācāryakṛtāvaitareyabrāhmaṇabhāṣye dvādaśādhyāyaḥ samāptaḥ*) Thus ends the twelfth chapter in the commentary on the Aitareya Brahmana made by Sayanacharya, bearer of the burden of the empire of Virabukkana, promoter of the Vedic path, of the illustrious king of kings and supreme lord.
+
+<!-- P3103380 -->
+Here the thirteenth section in the twelfth chapter of the Aitareya Brahmana, with Sayana's commentary and the Kannada translation, is completed.
+
+<!-- P3103381 -->
+The twelfth chapter is ended.
+
+<!-- P3103382 -->
+अथैतरेयब्राह्मणे त्रयोदशाध्याये प्रथमः खंडः (*athaitareyabrāhmaṇe trayodaśādhyāye prathamaḥ khaṇḍaḥ*) Now the first section in the thirteenth chapter of the Aitareya Brahmana. The first section in the thirteenth chapter.
+
+<!-- P3103383 -->
+[The matter of the soma plants of the heavenly world being brought to the earth; how the three pressings, the morning pressing, the midday pressing and the third pressing, came into practice; the nature of the Vaishvadeva and Agnimaruta recitations.]
+
+<!-- P3103384 -->
+[The matter of the gods praying to the metres to bring to the earth the soma that was in heaven; how the Jagati and Tristubh metres tried in this work and failed; how the initiation, austerity and sacrificial fee came into use.]
+
+<!-- P3103385 -->
+सोमो वै राजामुष्मिंल्लोक आसित्तं देवाश्च ऋषयश्चाभ्यध्यायन्कथमयमस्मात्सोमो राजाऽऽगच्छेदिति (*somo vai rājāmuṣmiṃlloka āsittaṃ devāśca ṛṣayaścābhyadhyāyankathamayamasmātsomo rājā ' 'gacchediti*) King Soma was indeed in yonder world. The gods and the seers meditated on him: "How might this king Soma come from there?" तेऽब्रुवंछ्छंदांसि यूयं न इमं सोमं राजानमाहरेति (*te 'bruvañchchandāṃsi yūyaṃ na imaṃ somaṃ rājānamāhareti*) They said to the metres, "Bring us this king Soma." तथेति ते सुपर्णा भूत्वोदपतंस्ते यत्सुपर्णा भूत्वोदपतंस्तदेतत्सौपर्णमित्याख्यानविद आचक्षते (*tatheti te suparṇā bhūtvodapataṃste yatsuparṇā bhūtvodapataṃstadetatsauparṇamityākhyānavida ācakṣate*) "So be it", and they, becoming birds of fine wings, flew up; because they flew up becoming birds of fine wings, therefore those who know the story call this the Sauparna.
+
+<!-- P3103386 -->
+वक्त्याहावप्रभेदं प्रतिगरणमथानुष्टुभः शस्यमाना वृत्योः संनद्धवादिक्रमणमथ मरुत्वद्विधानप्रशंसा (*vaktyāhāvaprabhedaṃ pratigaraṇamathānuṣṭubhaḥ śasyamānā vṛtyoḥ saṃnaddhavādikramaṇamatha marutvadvidhānapraśaṃsā*) The varieties of the ahava, the response (pratigara), then the anushtubh verses being recited, the going over of the two (verses) of the binding kind and the like, then the injunction and praise of the Marutvatiya; **NOTE** तच्छेषा ये विशेषाः प्रतिपदनुचरप्रक्रमाः सप्तभागं निष्केवल्यं च शस्त्रं तदवयुवकृताः स्तोत्रियाद्याश्च पंच (*taccheṣā ye viśeṣāḥ pratipadanucaraprakramāḥ saptabhāgaṃ niṣkevalyaṃ ca śastraṃ tadavayuvakṛtāḥ stotriyādyāśca pañca*) and the remaining special features, the procedures of the pratipad and the anucara, the seven-part nishkevalya recitation, and the five, the stotriya and the others, made as its parts. **NOTE**
+
+<!-- P3103387 -->
+अथ तृतीयसवनं वक्तुमादावाख्यायिकामाह (*atha tṛtīyasavanaṃ vaktumādāvākhyāyikāmāha*) Now, in order to speak of the third pressing, he first tells a story. पुरा सोमवल्ली द्युलोक एवासीन्नैतस्मिंल्लोके (*purā somavallī dyuloka evāsīnnaitasmiṃlloke*) Formerly the soma plant was in the heavenly world alone, not in this world. तदानीं सोममभिलक्ष्य केन प्रकारेण सोमो न आगच्छेदिति देवा ऋषयश्च विचारितवंतः (*tadānīṃ somamabhilakṣya kena prakāreṇa somo na āgacchediti devā ṛṣayaśca vicāritavantaḥ*) Then, with the soma in view, the gods and the seers deliberated: "In what way might the soma come to us?" विचार्य गायत्र्यादीनि छंदांसि प्रत्येवमब्रुवर्व (*vicārya gāyatryādīni chandāṃsi pratyevamabruvarva*) Having deliberated, they spoke thus to the metres, the gayatri and the others. **NOTE** हे छंदास्यस्मदर्थं सोममाहरतेति (*he chandāsyasmadarthaṃ somamāharateti*) "O metres, bring the soma for our sake." तानि च तदंगीकृत्य ते लोकप्रसिद्धाः पक्षिणो भूत्वा द्युलोकं प्रत्युदपतन् (*tāni ca tadaṅgīkṛtya te lokaprasiddhāḥ pakṣiṇo bhūtvā dyulokaṃ pratyudapatan*) And they, accepting that, became well-known birds and flew up to the heavenly world. यस्मादेवं तस्मादेतत्सोमाहरणप्रतिपादकं ग्रंथजातं सौपर्णमाख्यानमिति पौराणिका आख्यानविदः कथयंति (*yasmādevaṃ tasmādetatsomāharaṇapratipādakaṃ granthajātaṃ sauparṇamākhyānamiti paurāṇikā ākhyānavidaḥ kathayanti*) Since it was so, therefore the expounders of old tales say that this body of text, which sets forth the bringing of the soma, is the Sauparna story.
+
+**Progress note:** Done through PDF page 953
