@@ -10831,4 +10831,86 @@ It is the opinion of Shakapuni that the four priests beginning with the Hotri, t
 <!-- P3103515 -->
 (Brihaddevata 2-21, 23)
 
-**Progress note:** Done through PDF page 993
+<!-- done W0205 (PDF pp. 993-998) -->
+<!-- P3103516 -->
+According to the spiritual interpreters, the five persons (panchajana) are the eye, the ear, the mind, speech and the breath. In the Aitareya Brahmana they are explained as the Gandharvas and others (Aitareya Brahmana 3-31-3). In the explanation of the Brihaddevata too, differences of opinion are recorded: that Agni gave this answer to the gods, "Let such five persons also enjoy the oblation."
+
+<!-- P3103517 -->
+In the verse under discussion it is described thus: पंच क्षितीनां विश्वानि वसु इंद्रस्य हस्तयोः (*pañca kṣitīnāṃ viśvāni vasu indrasya hastayoḥ*) "of the five peoples, all the wealth is in the two hands of Indra". Since the whole world is subject to the protection of Indra alone, all the above opinions fit the words "of the five peoples".
+
+<!-- P3103518 -->
+एनं पंचिन्यै जनतायै हविनो गच्छंति य एवं वेद (*enaṃ pañcinyai janatāyai havino gacchanti ya evaṃ veda*) To him who knows thus, those who offer oblations come on behalf of the fivefold community.
+
+<!-- P3103519 -->
+He praises the knowledge: जनानां देवमनुष्याणां समूहो जनता (*janānāṃ devamanuṣyāṇāṃ samūho janatā*) the community (janata) is the assemblage of the people, gods and men. सा च पंचसंख्योपेतत्वात्पंचिनी (*sā ca pañcasaṅkhyopetatvātpañcinī*) and because it is endowed with the number five, it is called fivefold. तस्यै तत्प्रीत्यर्थं हविनो होतुं कुशलाः पुरुषा एनं वेदितारमागच्छंति (*tasyai tatprītyarthaṃ havino hotuṃ kuśalāḥ puruṣā enaṃ veditāramāgacchanti*) Men skilled in offering oblations, for the satisfaction of that community, come to this knower.
+
+<!-- P3103520 -->
+They will praise the man who knows this mantra of the Vaishvadeva shastra: all people, made up of the five kinds of groups mentioned above, come into the presence of the man who knows well the subject of this Vaishvadeva hymn.
+
+<!-- P3103521 -->
+सर्वदेवत्यो वा एष होता यो वैश्वदेवं शंसति सर्वा दिशो ऽध्यायेच्छंसिष्यन्सर्वास्वेव तद्दिक्षु रसं दधाति (*sarvadevatyo vā eṣa hotā yo vaiśvadevaṃ śaṃsati sarvā diśo 'dhyāyecchaṃsiṣyansarvāsveva taddikṣu rasaṃ dadhāti*) This Hotri who recites the Vaishvadeva is indeed one belonging to all the gods; when about to recite he should meditate on all the directions; thereby he places the essence (rasa) in all the directions.
+
+<!-- P3103522 -->
+Now he ordains meditation on the directions before the recitation: यो होता वैश्वदेवं शस्त्रं शंसति एष सर्वदेवत्यो वै सर्वा देवता अस्येति तत्परितोषहेतुरित्यर्थः (*yo hotā vaiśvadevaṃ śastraṃ śaṃsati eṣa sarvadevatyo vai sarvā devatā asyeti tatparitoṣaheturityarthaḥ*) the Hotri who recites the Vaishvadeva shastra is one belonging to all the gods, because all the gods are his; the meaning is that he is the cause of their satisfaction. सोऽयं शंसितुमुद्युक्तः सर्वा दिशो मनसा ध्यायेत्तेन शंसनेन सर्वा- स्वेव तद्दिक्षु रसं दधाति (*so 'yaṃ śaṃsitumudyuktaḥ sarvā diśo manasā dhyāyettena śaṃsanena sarvā- sveva taddikṣu rasaṃ dadhāti*) He, being ready to recite, should meditate in his mind on all the directions; by that recitation he places the essence in all those directions.
+
+<!-- P3103523 -->
+At the time of reciting this Vaishvadeva hymn one should meditate on all the directions: while the Hotri recites this Vaishvadeva hymn he should be meditating in his mind on all the directions. For all the gods praised in this hymn dwell in the various directions. It is said here that, because of meditating on them, the Hotri who recites the mantra should meditate on all the directions. For this reason the Hotri should be regarded as embodying all the gods, and by praising all the gods he causes rasa (water) to arise in all the directions. That is, he causes the rain needed by all to arise everywhere; this is the meaning.
+
+<!-- P3103524 -->
+यस्यामस्य दिशि द्वेष्यः स्यान्न तां ध्यायेदनुहाय्यै- वास्य तद्वीर्यमादत्ते (*yasyāmasya diśi dveṣyaḥ syānna tāṃ dhyāyedanuhāyyai- vāsya tadvīryamādatte*) In whatever direction his enemy may be, he should not meditate on that one; by thus leaving it out, he takes away that enemy's vigour.
+
+<!-- P3103525 -->
+He ordains meditation in a particular case: अस्य होतुर्द्वेष्यः शत्रुर्यस्यां दिशि वसति तामेकां दिशं न ध्यायेत् (*asya hoturdveṣyaḥ śatruryasyāṃ diśi vasati tāmekāṃ diśaṃ na dhyāyet*) in whatever direction the hated enemy of this Hotri dwells, that one direction he should not meditate on. तथा सति, अनुहाय्यैव द्वेष्यस्य पृष्ठतो गच्छैव तदीयं वीर्यं सर्वं स्वीकरोति (*tathā sati, anuhāyyaiva dveṣyasya pṛṣṭhato gacchaiva tadīyaṃ vīryaṃ sarvaṃ svīkaroti*) When that is so, by leaving it out, going as it were behind the enemy, he takes to himself all that enemy's vigour.
+
+<!-- P3103526 -->
+A special point is stated in this matter of meditation: it has been said that the Hotri, while reciting the mantra, should meditate on the directions. But if this Hotri has a hated enemy, he should not meditate on the direction where that enemy is. If he does so, the enemy's vigour, strength and so on will accrue to the Hotri himself.
+
+<!-- P3103527 -->
+अदितिर्द्यौरदितिरंतरिक्षमित्युत्तमया परिदधातीयं वा अदितिरियं द्यौरियमंतरिक्षं (*aditirdyauraditirantarikṣamityuttamayā paridadhātīyaṃ vā aditiriyaṃ dyauriyamantarikṣaṃ*) With the last verse, "Aditi is heaven, Aditi is the atmosphere", he concludes; this (earth) is indeed Aditi, this is heaven, this is the atmosphere. अदितिर्माता स पिता स पुत्र इतीयं वै मातेयं पितेयं पुत्रः (*aditirmātā sa pitā sa putra itīyaṃ vai māteyaṃ piteyaṃ putraḥ*) "Aditi is the mother, she the father, she the son": this earth is the mother, this the father, this the son. विश्वे देवा अदितिः पंचजना इत्यस्या वै विश्वे देवा अस्यां पंचजनाः (*viśve devā aditiḥ pañcajanā ityasyā vai viśve devā asyāṃ pañcajanāḥ*) "All the gods, Aditi, the five peoples": the All-gods belong to her, the five peoples are on her. अदितिर्जातमदिति- र्जनित्वमितीयं वै जातमियं जनित्वं (*aditirjātamaditi- rjanitvamitīyaṃ vai jātamiyaṃ janitvaṃ*) "Aditi is what is born, Aditi what is to be born": this earth is what is born, this is what is to be born.
+
+<!-- P3103528 -->
+He ordains the concluding verse of the shastra: अखंडितत्वाददीनत्वाद्वा भूमिरे- वादितिरित्युच्यते (*akhaṇḍitatvādadīnatvādvā bhūmire- vāditirityucyate*) because of being unbroken or not poor, the earth alone is called Aditi. सेयं भूमिरेव द्युलोकरूपांतरिक्षरूपा चास्यां भूमौ कर्म कृत्वा तत्तल्लोकप्राप्तेः संपादयितुं शक्यत्वात् (*seyaṃ bhūmireva dyulokarūpāntarikṣarūpā cāsyāṃ bhūmau karma kṛtvā tattallokaprāpteḥ sampādayituṃ śakyatvāt*) This earth itself is of the form of heaven and of the atmosphere, because by performing rites on this earth the attainment of those worlds can be accomplished. Repeating the second quarter, he explains it: येयमदितिर्भूमिः सैव माता (*yeyamaditirbhūmiḥ saiva mātā*) this earth who is Aditi is herself the mother. सोऽदितिरूप एव पिता (*so 'ditirūpa eva pitā*) He, of the form of Aditi, is the father. सोऽदितिरूप एव पुत्रः (*so 'ditirūpa eva putraḥ*) He, of the form of Aditi, is the son. इयं वा इत्यादिनोक्तार्थप्रसिद्धिरुच्यते (*iyaṃ vā ityādinoktārthaprasiddhirucyate*) By "this indeed" and so on, the established nature of the stated sense is declared. सत्यां भूमौ मातापितृ(ता) पुत्रादिभिरवस्थातुं शक्यत्वात्तेषामदितिरू- पत्वं प्रसिद्धमित्यर्थः (*satyāṃ bhūmau mātāpitṛ(tā) putrādibhiravasthātuṃ śakyatvātteṣāmaditirū- patvaṃ prasiddhamityarthaḥ*) The meaning is that, since it is possible to dwell on the earth with mother, father, son and the rest, their being of the form of Aditi is well known. Repeating the third quarter, he explains it: विश्वेषां देवानां भूमौ मनुष्यैः पूज्यमानत्वात्पंचजनानां देवमनुष्यादीनां भूम्याव- स्थानाददितेस्तद्रूपत्वं (*viśveṣāṃ devānāṃ bhūmau manuṣyaiḥ pūjyamānatvātpañcajanānāṃ devamanuṣyādīnāṃ bhūmyāva- sthānādaditestadrūpatvaṃ*) because all the gods are worshipped by men on the earth, and because the five peoples, gods, men and others, dwell on the earth, Aditi has that form. Repeating the fourth quarter, he explains it: जातं पूर्व- मुत्पन्नं प्राणिरूपं जनित्वमितःपरमुत्पत्स्यमानं प्राणिरूपं तयोरुभ- योर्भूमौ संभवाददितेस्तद्रूपत्वं (*jātaṃ pūrva- mutpannaṃ prāṇirūpaṃ janitvamitaḥparamutpatsyamānaṃ prāṇirūpaṃ tayorubha- yorbhūmau sambhavādaditestadrūpatvaṃ*) "what is born" is the living form already produced, "what is to be born" is the living form that will be produced hereafter; since both come into being on the earth, Aditi has that form.
+
+<!-- P3103529 -->
+He explains the last verse of this shastra mantra: the verse beginning अदितिर्द्यौरदितिः (*aditirdyauraditiḥ*) (Rigveda Samhita 1-89-1) is the last verse of this shastra mantra. The deity of this verse is Aditi. Aditi here means the earth. Because the earth is unbroken (extensive), endowed with wealth, free from poverty (dina), and is also the mother of the gods, Aditi means the earth (Nirukta 5-4-1). The atmosphere and the heavenly worlds belong to this earth; that is, they are as if attached to it, and by doing good rites on this earth one can go to heaven and the other worlds. Now he explains the second quarter, अदितिर्माता स पिता स पुत्रः (*aditirmātā sa pitā sa putraḥ*). The deity who is well known as Aditi is this very earth. This Aditi is the mother of all; Aditi is the father, that is, like father and mother she shows love and trust towards people and protects them. She is also dear as a son. Or: mother, father, son and the rest are of the form of Aditi. Since father, son and others can live on this earth, all dear ones, kinsmen and the rest, are also of the form of Aditi. विश्वे देवा अदितिः पंचजनाः (*viśve devā aditiḥ pañcajanāḥ*) is the third quarter of this verse. Since the five peoples and others on this earth live on it worshipping the All-gods, they are all said to be of the nature of Aditi. अदितिर्जातमदि- तिर्जनित्वं (*aditirjātamadi- tirjanitvaṃ*) is the fourth and last quarter of this verse. The whole host of living beings born on this earth from the past until now, and the host that may be born hereafter, are of the very form of this Aditi. Since all beings are born on the earth, grow there and dissolve there, and since it will be so in future, the whole class of creatures and of men, now born and to be born, is of the form of Aditi; this is the meaning.
+
+<!-- P3103530 -->
+Here, in brief, are stated the things said about the deity named Aditi in the Rigveda and other books.
+
+<!-- P3103531 -->
+अदितिर्द्यौरदितिरंतरिक्षमदितिर्माता स पिता स पुत्रः । विश्वेदेवा अदितिः पंचजना अदितिर्जातमदितिर्जनित्वं (*aditirdyauraditirantarikṣamaditirmātā sa pitā sa putraḥ | viśvedevā aditiḥ pañcajanā aditirjātamaditirjanitvaṃ*) Aditi is heaven, Aditi is the atmosphere, Aditi is the mother, she the father, she the son; the All-gods are Aditi, the five peoples are Aditi, Aditi is what is born, Aditi is what is to be born. (Rigveda Samhita 1-89-10)
+
+<!-- P3103532 -->
+इत्यदितेर्विभूतिमाचष्टे एनान्यदीनानीति वा (*ityaditervibhūtimācaṣṭe enānyadīnānīti vā*) Thus he describes the greatness of Aditi, or that these are not poor.
+
+<!-- P3103533 -->
+The meaning of the verse अदितिर्द्यौः (*aditirdyauḥ*): Aditi, the unbroken, is the giver of birth to the whole universe. She is the mother of the world and the father of the world. All that is produced is she. Aditi is the place of origin of everything. The five classes of people, those of the colour-classes together with the Nishadas, are she. Aditi is all the gods. She is the shining heaven. She is the atmosphere, she is the whole universe, she is the ruler of the universe.
+
+<!-- P3103534 -->
+Apart from the two deities **NOTE** and Ushas, among those directly designated as mother of the gods, Aditi is known to be the first deity.
+
+<!-- P3103535 -->
+1. The special features describing the nature of Aditi.
+
+<!-- P3103536 -->
+Although there is no separate hymn addressed to Aditi, she is praised and prayed to in the mantras contained in many hymns. She is prayed to grant sons and others, and wealth such as cattle. Her protection and forgiveness are asked for in many places (1-43-2). She is described as the mother of Varuna and of other gods too. In the Nighantu the word Aditi is included (1) among the names of the earth, (2) among the names of speech (vaj), (3) among the names of the cow, (4) among the names of heaven-and-earth (Ni. 1-1; 1-11; 2-11; 3-30). In section 4-22 of the Nirukta Aditi is described as the not-poor mother of the gods, the great mother of the gods. In the Rigveda Samhita (1-113-19) Ushas, the mother of the gods, is described as the face (aneeka) of Aditi. (Sayana gives a somewhat different meaning.) Here the rough meaning is that Aditi is the makha **NOTE**. One might say it is her other form. In another part of the Nirukta (10-22), following the classification of the gods (as shown earlier), when the deities of the atmosphere are explained, Aditi is given the first place among the goddesses.
+
+<!-- P3103537 -->
+" अथातो मध्यस्थानाः स्त्रियः । तासां अदितिः प्रथमागामिनी भवति (*athāto madhyasthānāḥ striyaḥ | tāsāṃ aditiḥ prathamāgāminī bhavati*) " (Ni. 11-22) Now the goddesses of the middle region; among them Aditi comes first.
+
+<!-- P3103538 -->
+Among the goddesses of the middle world, Aditi occupies the first place.
+
+<!-- P3103539 -->
+In the Rigveda Samhita, in the verses 4-53-3; 4-55-7; 5-51-11; 6-50-1; 7-38-4; 7-40-2; 8-25-10; 8-37-5; 8-46-10 and others, Aditi is described as a goddess; in the mantras 2-40-6; 7-40-4; 10-92-14 as "the goddess Aditi, Anarva", that is, Aditi who is possessed of unobstructed power and is divine in nature; in 1-153-3 as radiant, bearing the earth, and dwelling in the heavenly world (ज्योतिष्मतीमदितिं (*jyotiṣmatīmaditiṃ*) ........). Besides, the epithets Uruvyacha, extending very widely (5-46-6); Vishvajanya, the dear friend of all mankind (7-10-4); and the like are noteworthy. Praising such an excellent benefactress of the world, the sage praises and prays: " In the morning, at midday and in the evening too, I call upon Aditi, praying continuously " (5-69-3). In the mantra 1-185-3 from the same Aditi is asked the gift of wealth that is pure, imperishable, divine and most venerable. In 1-166-13, while praising the Maruts, the favour to be granted by them is said to equal the gifts of the Adityas, thus praising Aditi. In 4-53-3 patnya is an epithet indicating a special quality of Aditi; from it we learn that she is the household goddess who gives refuge to all. In the Vajasaneyi Samhita the great qualities of Aditi are praised thus:
+
+<!-- P3103540 -->
+महीमू षु मातरं सुव्रतानां.......................अदितिं सुप्रणीतिं (*mahīmū ṣu mātaraṃ suvratānāṃ.......................aditiṃ supraṇītiṃ*) (Taittiriya Samhita 1-5-11-5 and Vajasaneyi Samhita 21-5)
+
+<!-- P3103541 -->
+The greatness of Aditi is described thus: let us pray and call upon Aditi, who is of the nature of a mother giving refuge to devotees, the leader of the sacrifice, possessed of surpassing power, free from old age, extending very widely, a protector, who skilfully shows the way to all and leads all along the good path.
+
+<!-- P3103542 -->
+Opinions stated by Roth and Max-Muller on the original form of Aditi:
+
+**Progress note:** Done through PDF page 998
