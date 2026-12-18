@@ -7190,4 +7190,59 @@ He now explains the derivation of the word purolasha: because the gods made this
 <!-- P3102341 -->
 He now explains the nature of the cake. On this matter he first states the opposing view.
 
-**Progress note:** Done through PDF page 674
+<!-- done W0145 (PDF pp. 674-678) -->
+<!-- P3102342 -->
+The number of cakes (purodasha pans) offered at each pressing must be eight, eleven and twelve (a purodasha pan is a kneaded dough, that is, a cake, baked on an earthen potsherd), because the number of pans must suit each pressing. At the morning pressing a purodasha baked on eight pans (eight-pan cake) is to be used. Likewise, at the midday pressing, since the Trishtubh metre with a foot of eleven syllables is employed, eleven pans; and at the third pressing, since the Jagati metre with a foot of twelve syllables is employed, twelve pans are to be used. In this matter there are the Taittiriya Shruti passages: अष्टाक्षरा गायत्री गायत्रं प्रातस्सवनं प्रातस्सवनमेव तेनाप्नोति (*aṣṭākṣarā gāyatrī gāyatraṃ prātassavanaṃ prātassavanameva tenāpnoti*) (the Gayatri has eight syllables, the morning pressing is of the Gayatri; by it he obtains the morning pressing itself) …… एकादशाक्षरा त्रिष्टुप् त्रैष्टुभं माध्यंदिनं सवनं (*ekādaśākṣarā triṣṭup traiṣṭubhaṃ mādhyandinaṃ savanaṃ*) (the Trishtubh has eleven syllables, the midday pressing is of the Trishtubh) …… द्वादशाक्षरा जगती जागतं तृतीयसवनं (*dvādaśākṣarā jagatī jāgataṃ tṛtīyasavanaṃ*) (the Jagati has twelve syllables, the third pressing is of the Jagati) (Taittiriya Samhita 2-2-9), and तं वसवोष्टाकपालेन प्रातस्सवने भिषज्यन् रुद्रा एकादशकपालेन माध्यंदिने सवने, विश्वेदेवा द्वादशकपालेन तृतीयसवने (*taṃ vasavoṣṭākapālena prātassavane bhiṣajyan rudrā ekādaśakapālena mādhyandine savane, viśvedevā dvādaśakapālena tṛtīyasavane*) (the Vasus healed him with the eight-pan cake at the morning pressing, the Rudras with the eleven-pan cake at the midday pressing, the Vishvedevas with the twelve-pan cake at the third pressing) (Taittiriya Brahmana 1-5-11-3). Therefore, according to the number of syllables in the feet of the metre used at each pressing, eight pans are to be used at the morning pressing, eleven at the midday pressing and twelve at the third pressing. This is the prima facie view.
+
+<!-- P3102343 -->
+The conclusion is as follows: the prima facie reasoning stated above must not be accepted. Since at the pressings the purodasha is offered to Indra alone, eleven pans must be used at all three pressings, the morning, the midday and the third. Since the purodasha is the fourth of the five kinds of oblation material and belongs to Indra, it is proper to use here too, that is at all three pressings, the eleven pans commonly used for Indra.
+
+<!-- P3102344 -->
+In the Taittiriya Shruti also it is said: एकादशकपालानेव प्रातस्सवने कुर्यात् एकादशकपाला- न्माध्यंदिने सवने इत्याति (*ekādaśakapālāneva prātassavane kuryāt ekādaśakapālā- nmādhyandine savane ityāti*) (he should make eleven-pan cakes at the morning pressing, eleven-pan cakes at the midday pressing, and so on) (Taittiriya Brahmana 1-5-11-4); that is, eleven pans only are to be used at all three pressings beginning with the morning pressing. But Apastamba has cited these two views: अष्टौ पुरोडाशकपालान्येकादश माध्यंदिने द्वादश तृतीयसवने (*aṣṭau puroḍāśakapālānyekādaśa mādhyandine dvādaśa tṛtīyasavane*) (eight purodasha pans, eleven at the midday, twelve at the third pressing) सर्वा- न्सैंद्रानेकादशकपालाननुसवनमेके समानंति (*sarvā- nsaindrānekādaśakapālānanusavanameke samānanti*) (some prescribe all the Indra cakes as eleven-pan cakes at every pressing) (Apastamba Shrauta 12-4-1-2). That is, some say that eight pans are to be used at the morning pressing, eleven at the midday pressing and twelve at the third pressing. Others say that eleven pans each are to be used at all three pressings (because the offering belongs to Indra). Thus he cites both views.
+
+<!-- P3102345 -->
+तदाहुर्घृतो घृतेनाक्तं स्यात्ततः पुरोळाशस्य प्राश्नीयात्सोमपीथस्य गुप्त्यै घृतेन हि वज्रे- णेंद्रो वृत्रमहन्निति (*tadāhurghṛto ghṛtenāktaṃ syāttataḥ puroḷāśasya prāśnīyātsomapīthasya guptyai ghṛtena hi vajre- ṇendro vṛtramahanniti*) (Regarding this they say: it should be smeared with ghee, and from that he should eat of the cake, for the protection of the soma-drinking, for with ghee as the thunderbolt Indra slew Vritra.) तत्तन्नादृत्यं हविर्वा एत- द्यदुत्पूतं सोमपिथो वा एष यदत्पूतं तस्मा- त्तस्य यत एव कुतश्च प्राश्नीयात्सर्वतो वा एताः स्वधा यजमानमुपक्षरंति यदेतासि हवींष्याज्यं धानाः करंभः परिवापः पुरोळाशः पयस्येति सर्वते एवैनं स्वधा उपक्षरंति य एवं वेद (*tattannādṛtyaṃ havirvā eta- dyadutpūtaṃ somapitho vā eṣa yadatpūtaṃ tasmā- ttasya yata eva kutaśca prāśnīyātsarvato vā etāḥ svadhā yajamānamupakṣaranti yadetāsi havīṃṣyājyaṃ dhānāḥ karambhaḥ parivāpaḥ puroḷāśaḥ payasyeti sarvate evainaṃ svadhā upakṣaranti ya evaṃ veda*) (That is not to be heeded. What is purified is an oblation; what is unpurified is a soma-drink. Therefore he may eat of it from wherever it may be. Indeed these offerings of food flow to the sacrificer from all sides, namely these oblations: ghee, parched grain, karambha, parivapa, purodasha and payasya. From all sides these offerings of food flow to him who knows thus.)
+
+<!-- P3102346 -->
+Now, on the eating of the remainder of the purodasha, he sets forth a certain prima facie view. तत्रोनुपा- नस्य रक्षणाय भवति (*tatronupā- nasya rakṣaṇāya bhavati*) (there it is for the protection of him who would not drink). Because Indra made ghee itself the thunderbolt and with it slew Vritra, therefore, by reason of its fierceness, the opponents say that the whole food to be eaten is to be free of ghee. Having refuted it, he shows the conclusion: घृतरहितभागे एव भक्षणीय इति मतं नादर- णीयं (*ghṛtarahitabhāge eva bhakṣaṇīya iti mataṃ nādara- ṇīyaṃ*) (the view that it is to be eaten only from the part free of ghee is not to be heeded). उत्पवनसंस्काररहितस्य घृतस्य वज्रत्वेऽपि यदुत्पूतं घृतं तद्विरेव (*utpavanasaṃskārarahitasya ghṛtasya vajratve 'pi yadutpūtaṃ ghṛtaṃ tadvireva*) (even if ghee not treated with the purifying rite was a thunderbolt, the ghee that has been purified is, on the contrary, quite different from it). किंच यदुत्पूतं तत्सोमपीथसदृशमेव (*kiñca yadutpūtaṃ tatsomapīthasadṛśameva*) (moreover, what is purified is just like the soma-drink). तस्मात्तस्य पुरोडाशस्य यतः कुतश्च घृतयुक्ताद्घृतरहिताद्वा यस्मात्कस्मादपि भागात्प्राश्नीयात् (*tasmāttasya puroḍāśasya yataḥ kutaśca ghṛtayuktādghṛtarahitādvā yasmātkasmādapi bhāgātprāśnīyāt*) (therefore he may eat of that purodasha from wherever, from any part whatever, whether with ghee or without ghee). आज्यं धानादीनि यानि हवींषि संति ता एताः सर्वतःस्वधान्नं तद्रूपा एव भूत्वा यजमानमुपक्षरंति स्रवंति (*ājyaṃ dhānādīni yāni havīṃṣi santi tā etāḥ sarvataḥsvadhānnaṃ tadrūpā eva bhūtvā yajamānamupakṣaranti sravanti*) (ghee, parched grain and the other oblations that there are, these, becoming food of that very form from all sides, flow, stream, towards the sacrificer). तस्मात्सर्वतः प्राशनमुपपन्नं (*tasmātsarvataḥ prāśanamupapannaṃ*) (therefore eating from all sides is proper). नेदनं प्रशंसति (*nedanaṃ praśaṃsati*) (thus he praises the eating).
+
+<!-- P3102347 -->
+Now, on the eating of the purodasha that is the remainder of the oblation, he states the prima facie argument and then explains the conclusion. It is customary to eat the purodasha that remains after the offering. At the time of eating it, leaving aside the part of the purodasha smeared with ajya, that is ghee (mixed with ghee), only the other part not mixed with ajya should be eaten. For it is well known that Indra, when slaying Vritra, fashioned the thunderbolt out of ajya and with it killed the demon Vritra.
+
+<!-- P3102348 -->
+घृतेन वज्रभूतेन वृत्रमिंद्रो जघान ह । सोमस्य घृतसंयोगे वधशंका भवेदिह ॥ (*ghṛtena vajrabhūtena vṛtramindro jaghāna ha | somasya ghṛtasaṃyoge vadhaśaṅkā bhavediha ‖*) (With ghee become the thunderbolt Indra slew Vritra; if soma is joined with ghee, a suspicion of killing would arise here.)
+
+<!-- P3102349 -->
+According to this saying, since Indra slew Vritra with the thunderbolt connected with ajya, the fault of the killing of Vritra came to attach to the ajya. Hence the ajya becomes defiled. It is not fit to partake of the purodasha defiled by contact with ajya, nor of soma. It is believed that if one partakes, the fault of killing comes to the one who partakes. Therefore, in eating the remainder of the purodasha, only the part not mixed with ajya should be eaten, so the holders of the prima facie view say.
+
+<!-- P3102350 -->
+But this argument need not be accepted. For although Indra's thunderbolt was made of ghee, the ajya (melted ghee) used in the sacrifice is purified with mantras by the rite of purification (utpavana) and is pure and free of fault. Ajya thus made pure by the rite remains pure, like soma and the other oblations. Therefore, whether the purodasha is mixed with ajya or not, any part of it may be eaten. There is no fault whatever in doing so. All the oblations, ajya, dhana and the rest, bring prosperity to the sacrificer who partakes of them. What these oblations are, is as follows:
+
+<!-- P3102351 -->
+आज्यं सर्पिर्यवा धृष्टा धानाः स्युर्व्रीहयोऽपि वा । मुकुळा लाजाः करंभः परिवापस्तु लाजकः । पयस्या दध्युपाहिते तप्ते क्षीरे समुद्धृता । प्राप्त्यर्थः क्षरतिर्धातुर्यजमानमुप प्रति ॥ (*ājyaṃ sarpiryavā dhṛṣṭā dhānāḥ syurvrīhayo 'pi vā | mukuḷā lājāḥ karambhaḥ parivāpastu lājakaḥ | payasyā dadhyupāhite tapte kṣīre samuddhṛtā | prāptyarthaḥ kṣaratirdhāturyajamānamupa prati ‖*) (Ajya is ghee; dhana are parched barley or rice grains; lajas are puffed grains; karambha; parivapa is the lajaka; payasya is curd drawn from hot milk to which curd has been added; the root kshar has the sense of reaching, towards the sacrificer.)
+
+<!-- P3102352 -->
+The five substances ajya, dhana, karambha, parivapa, purodasha (and payasya) are called oblations. Ajya is melted ghee; dhana is parched rice; karambha is wheat flour mixed with curds and water, well kneaded and made into a lump; parivapa is the coarse grain; payasya is the curd made by boiling milk and adding a curdling agent; purodasha is flour (of rice or wheat) well mixed with water, made into a ball, thinly flattened and baked on an earthen potsherd called kapala (a cake). Any of these oblations may be eaten, whether mixed with ajya or not. For the ajya mixed with the remaining oblation has been purified with mantras, and so eating it is not blameworthy. The man who knows this and acts accordingly obtains abundance of food and is happy.
+
+<!-- P3102353 -->
+English Translation
+
+<!-- P3102354 -->
+Thus ends, in the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya, the fifth section (khanda) of the eighth chapter of the commentary on the Aitareya Brahmana.
+
+<!-- P3102355 -->
+Here the fifth section in the eighth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3102356 -->
+Now, in the eighth chapter, the sixth section (khanda).
+
+<!-- P3102357 -->
+The sixth section in the eighth chapter.
+
+<!-- P3102358 -->
+[ The row of oblations, the row of syllables, the row of Narashamsa, the row of pressings ]
+
+<!-- P3102359 -->
+यो वै यज्ञं हविष्पंक्तं वेद हविष्पंक्तेन यज्ञेन राध्नोति धानाः करंभः परिवापः पुरोडाशः पयु- स्येत्येष वै यज्ञो हविष्पंक्तिर्हविष्पंक्तेन यज्ञेन राध्नोति य एवं वेद ॥ (*yo vai yajñaṃ haviṣpaṅktaṃ veda haviṣpaṅktena yajñena rādhnoti dhānāḥ karambhaḥ parivāpaḥ puroḍāśaḥ payu- syetyeṣa vai yajño haviṣpaṅktirhaviṣpaṅktena yajñena rādhnoti ya evaṃ veda ‖*) (He who knows the sacrifice as the row of oblations prospers by the sacrifice that is a row of oblations: parched grain, karambha, parivapa, purodasha, payasya; this is the sacrifice, the row of oblations; he who knows thus prospers by the sacrifice that is a row of oblations.)
+
+**Progress note:** Done through PDF page 678
