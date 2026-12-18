@@ -11412,4 +11412,89 @@ The four feet of this verse are explained here. The verse is as follows:
 <!-- P3103706 -->
 आ ते पितर्मरुतां सुम्नमेतु मानः सूर्यस्य संदृशो युयोथाः (*ā te pitarmarutāṃ sumnametu mānaḥ sūryasya sandṛśo yuyothāḥ*) त्वं नो वीरो अर्वति क्षमेथाः प्रजायेमहि रुद्रिय प्रजाभिः (*tvaṃ no vīro arvati kṣamethāḥ prajāyemahi rudriya prajābhiḥ*) "May thy favour come, O father of the Maruts; do not separate us from the sight of the sun; do thou, hero, be forbearing to us in our horses; may we be born in offspring, O Rudriya, with offspring" (Rigveda Samhita 2-33-1).
 
-**Progress note:** Done through PDF page 1028
+<!-- done W0213 (PDF pp. 1029-1034) -->
+<!-- P3103707 -->
+In the Rigveda Samhita the third quarter-verse of this verse reads "abhi no", and in the fourth quarter the word "rudra" stands in place of "rudriya". But the author of the commentary says this difference is necessary and has explained the meaning accordingly. The same is followed here: O Rudra, father of the Marut gods, may there be happiness for you; grant that we may always live seeing the sun (that is, living). Do not become deadly to us. This is the meaning of the three quarter-verses. The author has made clear that what is "abhi no" in the Rigveda Samhita is not to be recited here, but "tvam nah" must be recited. Now the meaning of the fourth quarter-verse is as follows. In this quarter-verse it is said that the word "rudriya" is to be recited in place of the word "rudra". For here, instead of praying to Rudra himself, a person called Bhutavan, who is related to Rudra, is prayed to. Therefore: O Bhutavan, the man related to Rudra, may we produce offspring such as sons. This is the meaning of the fourth quarter-verse. Here, in order to calm the fierceness (cruelty) of the god Rudra, instead of the word Rudra a particular person related to that god is addressed by the word "rudriya".
+
+<!-- P3103708 -->
+तदु खलु शं नः करतीत्येव शंसेच्छमिति प्रतिपद्यते सर्वस्मा एव शांत्यै नृभ्यो नारिभ्यो गव इति पुमांसो वै नरः स्त्रियो नार्यः सर्वस्मा एव शांत्यै (*tadu khalu śaṃ naḥ karatītyeva śaṃsecchamiti pratipadyate sarvasmā eva śāntyai nṛbhyo nāribhyo gava iti pumāṃso vai naraḥ striyo nāryaḥ sarvasmā eva śāntyai*) Or indeed he should recite "sam nah karati" and begin with "sam", for the peace of all: "for men, for women, for the cow"; men are the "nri", women are the "nari"; it is for the peace of all.
+
+<!-- P3103709 -->
+आ ते पितरित्यस्या ऋचः स्थाने कांचिदन्यामृचं विधत्ते (*ā te pitarityasyā ṛcaḥ sthāne kāñcidanyāmṛcaṃ vidhatte*) In place of the verse beginning "a te pitar" he ordains another verse. तदु खलु तत्रैव पूर्वामृचं परित्यज्य तस्या एव स्थाने शं नः करत्यर्वत इत्येतामृचं शंसेत् (*tadu khalu tatraiva pūrvāmṛcaṃ parityajya tasyā eva sthāne śaṃ naḥ karatyarvata ityetāmṛcaṃ śaṃset*) There, leaving the former verse, he should recite in its very place this verse "sam nah karaty arvata". तथा सति को लाभ इति तदुच्यते (*tathā sati ko lābha iti taducyate*) If so, what is the gain? That is stated. तस्या ऋच आदौ यच्छमित्यनेन पदेन प्रतिपद्यते प्रारंभः क्रियते तस्य पदस्य शांतिवाचकत्वात्सर्वस्मै सर्वस्यापि स्वकीयस्य वस्तुनः शांतिर्भवति (*tasyā ṛca ādau yacchamityanena padena pratipadyate prārambhaḥ kriyate tasya padasya śāntivācakatvātsarvasmai sarvasyāpi svakīyasya vastunaḥ śāntirbhavati*) At the beginning of that verse the start is made with the word "sam"; since that word denotes peace, there is peace for everything, for every one of his own possessions. सर्वस्मा इत्यस्य व्याख्यानं नृभ्य इत्यादि (*sarvasmā ityasya vyākhyānaṃ nṛbhya ityādi*) The explanation of "sarvasmai" is "nribhyah" and so on. तस्मापि वाख्यानं पुमांस इत्यादि सर्वस्मा एव शांत्या इत्युपसंहारः (*tasmāpi vākhyānaṃ pumāṃsa ityādi sarvasmā eva śāntyā ityupasaṃhāraḥ*) The explanation of that too is "pumamsah" and so on; "for the peace of all" is the conclusion.
+
+<!-- P3103710 -->
+He explains that in place of the verse "a te pitah" mentioned before, another verse may be recited in praise: शं नः करत्यर्वते सुगं मेषाय मेष्ये । नृभ्यो नारिभ्यो गवे (*śaṃ naḥ karatyarvate sugaṃ meṣāya meṣye | nṛbhyo nāribhyo gave*), that is, "sam nah karaty arvate sugam meshaya meshye; nribhyo naribhyo gave" (Rigveda Samhita 1-43-6) is that mantra. Leaving the verse "a te pitah" mentioned before, the verse "sam nah karaty arvate" may be recited in its place. At the beginning of this verse are the words "sam nah". They indicate the meaning "may it bring us peace or happiness". The meaning of the word "nah", to us, is stated clearly in the latter half of this verse. By the words there, namely nribhyah, to men, naribhyah, to women, gave, to the cow and our other cattle, that is, to all, the intention is indicated that it may bring happiness.
+
+<!-- P3103711 -->
+सोऽनिरुक्ता रौद्री शांता सर्वायुः सर्वायुत्वाय (*so 'niruktā raudrī śāntā sarvāyuḥ sarvāyutvāya*) That verse is unspecified, belongs to Rudra, is peaceful, and gives a full life, for the sake of a full life.
+
+<!-- P3103712 -->
+प्रकारांतरेण तामृचं प्रशंसति (*prakārāntareṇa tāmṛcaṃ praśaṃsati*) In another way he praises that verse. सो साऽस्य्ऋगनिरुक्ता रुद्रवाचक पदाभावादस्पष्टदेवताकाऽत एव रौद्री रुद्र देवताका सत्यपि घोरार्थवाचकरुद्रपदाभावादियं शांता तां शंसेद्धोता सर्वायुर्भवति (*so sā 'syṛganiruktā rudravācaka padābhāvādaspaṣṭadevatākā 'ta eva raudrī rudra devatākā satyapi ghorārthavācakarudrapadābhāvādiyaṃ śāntā tāṃ śaṃseddhotā sarvāyurbhavati*) That verse is unspecified because it has no word denoting Rudra, so its deity is not plain; for that very reason it belongs to Rudra, having Rudra as deity; and although so, because it has no word of fearful meaning like "rudra", it is peaceful. If the hotri recites it, he gets a full life. तच्च यजमानस्य सर्वायुत्वाय संपद्यते (*tacca yajamānasya sarvāyutvāya sampadyate*) And that results in a full life for the sacrificer.
+
+<!-- P3103713 -->
+He praises the verse "sam nah" mentioned above in another way. Although it is not said that this verse is to be recited on this occasion, the verse is suited to the occasion. How? Although in this verse there is no use of a word denoting the deity Rudra, it is determined that Rudra is the deity of this verse. Also in this verse the fierce form of the deity Rudra is not expressed, and since there is a prayer that peace and happiness be given to all, this verse is in keeping with this occasion, and therefore the hotri should recite this verse here. By this the sacrificer gains increase of life.
+
+<!-- P3103714 -->
+सर्वमायुरेति य एवं वेद सो गायत्री ब्रह्म वै गायत्री ब्रह्मण्यैवैनं तं नमस्यति (*sarvamāyureti ya evaṃ veda so gāyatrī brahma vai gāyatrī brahmaṇyaivainaṃ taṃ namasyati*) He who knows thus attains a full life; that verse is a gayatri; the gayatri is indeed Brahman; it is with Brahman that he pays homage to him.
+
+<!-- P3103715 -->
+वेदनं प्रशंसति (*vedanaṃ praśaṃsati*) He praises the knowing. पुनरपि प्रकारांतरेण प्रशंसति (*punarapi prakārāntareṇa praśaṃsati*) Again he praises in another way. सो सा च ऋग्गायत्रीच्छंदस्का (*so sā ca ṛggāyatrīcchandaskā*) That verse is in the gayatri metre. गायत्री च ब्रह्म ब्राह्मणजातिरेव (*gāyatrī ca brahma brāhmaṇajātireva*) And gayatri is Brahman, the brahmana class itself. उभयोः प्रजापतिमुखजत्वात् (*ubhayoḥ prajāpatimukhajatvāt*) Because both are born from the mouth of Prajapati. अतो ब्रह्मणैव ब्राह्मणेनैवैनं रुद्रं नमस्करोति (*ato brahmaṇaiva brāhmaṇenaivainaṃ rudraṃ namaskaroti*) Therefore it is with Brahman, with the brahmana itself, that he pays homage to this Rudra.
+
+<!-- P3103716 -->
+In another way he praises this verse. By reciting this verse the sacrificer gains increase of life. The man who knows this matter also gains increase of life. For this verse "sam nah" is in the gayatri metre. The gayatri metre is of the nature of Brahman. It is said in many places in the sacred text that the gayatri and the brahmana class were born from the mouth of Prajapati. By praising with a verse in such gayatri metre, it is as if Brahman, or Rudra through a brahmana, were praised, and the intention is that Brahman, of the nature of Prajapati, will bring increase of life to the sacrificer and to others. The meaning of this verse is:
+
+<!-- P3103717 -->
+O Rudra, father of the Maruts, may the happiness to be had from you come and reach us. Do not separate us from the sight of the sun, and do not keep us in darkness. May our vigorous son gain the power to fight the enemy and defeat him. O Rudra, cause our family to prosper through sons, grandsons and the rest.
+
+<!-- P3103718 -->
+Rudra. Sayana has explained the word rudra in six ways. The word rudra is formed from the root रुद् (*rud*) with the causative ending. Yaska: रुद्रो रौतीति सतः रोरयमाणो द्रवतीति वा (*rudro rautīti sataḥ rorayamāṇo dravatīti vā*) Rudra is so called because he roars, or because he runs roaring.
+
+<!-- P3103719 -->
+127 A रोदयतेर्वा (*rodayatervā*) or from the causative of the root "rud". Rudra means: रौति (*rauti*) he makes a sound like thunder, hence रुद्रः (*rudraḥ*), one who sounds like the thunder of a cloud; रोरयमाणो द्रवति (*rorayamāṇo dravati*) one who runs in the midst of the cloud making sound. रोदयतेर्वा (*rodayatervā*) one who defeats enemies and makes them weep: thus he explains the meaning. And यदरुदत् तद्रुद्रत्वं (*yadarudat tadrudratvaṃ*): following the history well known in the Kathaka Upanishad, that when arrows struck his father Prajapati, he saw him, was distressed and wept, or following the sentence of the Maitrayaniya branch and the Taittiriya branch, यदरोदीत् तद्रुद्रस्य रुद्रत्वम् (*yadarodīt tadrudrasya rudratvam*), that because he wept he has the name Rudra, he has given the explanation of the word rudra (Ni. 10-7). Sayana's explanation of the word rudra is different from this. He explains the word rudra, showing the differences of meaning arising from the sense of the root "rut", as one who is Rudra because at the time of dissolution he makes all weep, or because he destroys the sorrow called worldly existence, or because he is the one taught by the Upanishads in the form of sound, or because he teaches the knowledge of the Self to those who meditate on it, or because he destroys ignorance which covers knowledge as thick darkness covers light.
+
+<!-- P3103720 -->
+And in accordance with the history set forth in the historical view, he has explained the meaning of the word rudra, formed from the root रुदिर् अश्रुविमोचने (*rudir aśruvimocane*) ("rudir", in the sense of shedding tears), by citing the Vedic sentence सोऽरोदिद्यदरोदीत्तद्रुद्रस्य रुद्रत्वं (*so 'rodidyadarodīttadrudrasya rudratvaṃ*) (Taittiriya Samhita 1-5-1-1). By this the greatness of Rudra and his compassion toward living beings are made plain.
+
+<!-- P3103721 -->
+मरुतां पितः रुद्र ते सुम्नं आ एतु (*marutāṃ pitaḥ rudra te sumnaṃ ā etu*) O father of the Maruts, O Rudra, may your happiness come. मरुत्संज्ञानां देवानामुत्पादक रुद्र त्वदीयमस्मभ्यं दातव्यं सुखं आगच्छतु (*marutsañjñānāṃ devānāmutpādaka rudra tvadīyamasmabhyaṃ dātavyaṃ sukhaṃ āgacchatu*) O Rudra, begetter of the gods called Maruts, may your happiness, which is to be given to us, come. Yaska has explained the word मरुतः (*marutaḥ*) (Maruts) as मितराविणो मितराविणो वा (*mitarāviṇo mitarāviṇo vā*), मितरोचिनो वा (*mitarocino vā*), महत् द्रवंतीति वा (*mahat dravantīti vā*) (Ni. 11-14): those who sound in measure, or those who shine in measure, or those who run greatly. And having read the word rudra among the names of the praiser (Ni. 3-19), he has commented रुद्रो रौतीति सतः रोरूयमाणो द्रवतीति वा (*rudro rautīti sataḥ rorūyamāṇo dravatīti vā*) रोदयतेर्वा (*rodayatervā*), and has cited the Kathaka sentence यदरुदत् तद्रुद्रस्य रुद्रत्वं (*yadarudat tadrudrasya rudratvaṃ*) and the Maitrayaniya branch sentence यदरोदीत् तद्रुद्रस्य रुद्रत्वं (*yadarodīt tadrudrasya rudratvaṃ*) (Ni. 10-7). Sayana has commented that the Marut gods are sons of Rudra: रुद्रस्य च मरुतां पितृत्वं (*rudrasya ca marutāṃ pitṛtvaṃ*) इदं पित्रे मरुतां (*idaṃ pitre marutāṃ*) इत्यत्र आख्यायिकामुखेनावादिष्ट (*ityatra ākhyāyikāmukhenāvādiṣṭa*) the fatherhood of Rudra over the Maruts was stated by way of a story in "idam pitre marutam" (Rigveda Samhita 1-114-6). While explaining the hymn "idam pitre marutam" he has described the legend that Rudra is the begetter of the Marut gods. The wish is expressed that the happiness granted by Rudra, begetter of the Marut gods, may come to us the sacrificers.
+
+<!-- P3103722 -->
+नः सूर्यस्य संदृशः मा युयोथाः (*naḥ sūryasya sandṛśaḥ mā yuyothāḥ*) Do not separate us from the sight of the sun. अस्मान् सूर्यस्य संदर्शनात् मा पृथक्कार्षीः (*asmān sūryasya sandarśanāt mā pṛthakkārṣīḥ*) Do not set us apart from seeing the sun. The wish is that the god Rudra may protect us the sacrificers so that the light of the sun does not fail us; and नः वीरः अर्वति अभिक्षवेत (*naḥ vīraḥ arvati abhikṣaveta*), that Rudra may grant our sons and others the inclination to overcome the enemy; or alternatively वीरस्त्वं नो अस्मानभिक्षवेथाः अस्मान् कृतापराधानभि क्षमस्व (*vīrastvaṃ no asmānabhikṣavethāḥ asmān kṛtāparādhānabhi kṣamasva*), that the heroic Rudra may forgive the offences of us who commit offences; and प्रजाभिः प्रजायेवहि (*prajābhiḥ prajāyevahi*) that we the sacrificers may prosper with sons, grandsons and the rest.
+
+<!-- P3103723 -->
+English Translation
+
+<!-- P3103724 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणभाष्यस्य त्रयोदशाध्याये दशमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇabhāṣyasya trayodaśādhyāye daśamaḥ khaṇḍaḥ*) Thus the tenth section in the thirteenth chapter of the commentary on the Aitareya Brahmana, in the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3103725 -->
+Here the tenth section in the thirteenth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3103726 -->
+अथ त्रयोदशाध्याये एकादशः खंडः (*atha trayodaśādhyāye ekādaśaḥ khaṇḍaḥ*) Now the eleventh section in the thirteenth chapter.
+
+<!-- P3103727 -->
+The eleventh section in the thirteenth chapter.
+
+<!-- P3103728 -->
+[The Vaishvanara and Marut nivid mantras, and the stotriya and anurupa mantras of the Agnimaruta shastra]
+
+<!-- P3103729 -->
+वैश्वानरीयेणाग्निमारुतं प्रतिपद्यते वैश्वानरो वा एतद्रेतः सिक्तं प्राच्यावयत्तस्माद्वैश्वानरीयेणाग्निमारुतं प्रतिपद्यते (*vaiśvānarīyeṇāgnimārutaṃ pratipadyate vaiśvānaro vā etadretaḥ siktaṃ prācyāvayattasmādvaiśvānarīyeṇāgnimārutaṃ pratipadyate*) He begins the Agnimaruta with the Vaishvanariya; Vaishvanara indeed caused this poured seed to move forth; therefore he begins the Agnimaruta with the Vaishvanariya.
+
+<!-- P3103730 -->
+अथ वैश्वानराय पृथुपाजसे विप इत्यनेन सूक्तेनाऽग्निमारुतशस्त्रस्य प्रारंभं विधत्ते (*atha vaiśvānarāya pṛthupājase vipa ityanena sūktenā 'gnimārutaśastrasya prārambhaṃ vidhatte*) Now he ordains the beginning of the Agnimaruta shastra with this hymn, "vaishvanaraya prithupajase vipa".
+
+<!-- P3103731 -->
+The hotri begins to recite the Agnimaruta shastra with the hymn that begins "vaishvanaraya prithupajase". Vaishvanara is of the nature of seed. As, before the begetting of offspring, seed is poured into the womb of a woman, so, when beginning the Agnimaruta shastra, the hotri first recites the Vaishvanariya hymn.
+
+<!-- P3103732 -->
+अनवानं प्रथमु ऋक्शंस्तव्याग्नीन्धा एषोऽर्चींष्यशांतान्प्रसीदन्नेति य आग्निमारुतं शंसति प्राणेनैव तदग्नींस्तरति (*anavānaṃ prathamu ṛkśaṃstavyāgnīndhā eṣo 'rcīṃṣyaśāntānprasīdanneti ya āgnimārutaṃ śaṃsati prāṇenaiva tadagnīṃstarati*) The first verse is to be recited without breathing loudly; he who recites the Agnimaruta goes on calming the unquiet flames of the fires; with the breath alone he crosses those fires.
+
+<!-- P3103733 -->
+रेतसः प्रच्यावनं काठिन्यापादनं (*retasaḥ pracyāvanaṃ kāṭhinyāpādanaṃ*) The moving forth of the seed is the bringing about of hardness. तस्मिन्वैश्वानरीयसूक्ते कंचिद्विशेषं विधत्ते (*tasminvaiśvānarīyasūkte kañcidviśeṣaṃ vidhatte*) In that Vaishvanariya hymn he ordains a certain special rule. अवानशब्देनोच्छ्वसनः श्वासावुच्येते (*avānaśabdenocchvasanaḥ śvāsāvucyete*) By the word "avana" the inbreath and outbreath are meant. तौ यथा न भवतस्तथा प्रथमा ऋक्यंस्तव्या (*tau yathā na bhavatastathā prathamā ṛkyaṃstavyā*) The first verse is to be recited so that these two do not occur. तथा सति सर्वानग्नीन्सै ज्वालारूपानग्नीनेवैष होताशांतान्कृत्वा प्रसीदन्प्रसादं कुर्वन्नेति गच्छति (*tathā sati sarvānagnīnsai jvālārūpānagnīnevaiṣa hotāśāntānkṛtvā prasīdanprasādaṃ kurvanneti gacchati*) Then this hotri, having calmed all the fires, those in the form of flames, goes on, bringing about favour. यः पुमानाग्निमारुतं शस्त्रं शंसति तस्य प्रसादहेतुत्वं कथमिति तदुच्यते (*yaḥ pumānāgnimārutaṃ śastraṃ śaṃsati tasya prasādahetutvaṃ kathamiti taducyate*) How is it a cause of favour for the man who recites the Agnimaruta shastra? That is stated. उच्छ्वासनःश्वासनिरोधादनवानं शंसन्प्राणवायुनैव तानग्नींस्तरत्युल्लंघयति (*ucchvāsanaḥśvāsanirodhādanavānaṃ śaṃsanprāṇavāyunaiva tānagnīṃstaratyullaṅghayati*) अग्निकृतमुपद्रवं शमयतीत्यर्थः (*agnikṛtamupadravaṃ śamayatītyarthaḥ*) By holding back the inbreath and outbreath he recites without loud breathing, and with the vital air alone he crosses, overcomes, those fires; the meaning is that he allays the trouble caused by fire.
+
+<!-- P3103734 -->
+While reciting this Vaishvanariya hymn there is a special rule. He explains it. The loud (audible) letting out of the inbreath and outbreath is called "anavana". So that this does not happen, that is, with inbreath and outbreath let out softly so that all do not hear, if the hotri recites this Vaishvanariya mantra, he thereby calms the fire blazing with crackling flames and, as it were, pacifies that fire. The man who recites the mantra breathing softly, without letting out inbreath and outbreath loudly, becomes able, by the vital airs, to allay the cruel form of that fire, so that no harm is caused by the fire.
+
+**Progress note:** Done through PDF page 1034
