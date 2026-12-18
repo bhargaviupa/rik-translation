@@ -1,0 +1,7 @@
+{
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "windows": 221,
+ "batch_id": null,
+ "exact": false
+}

@@ -8,7 +8,7 @@
 Rules: the translator never types Devanagari/IAST; Sanskrit is copied from kn.md inside ⟦ ⟧ (script converts); numbers as printed."""
 import os, re, sys, json, glob, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-WORK = {33: ('Aitareya', 'Aitareya Brahmana and Aranyaka')}   # vol -> (file prefix, title); default Nirukta
+WORK = {31: ('Aitareya', 'Aitareya Brahmana, first part'), 33: ('Aitareya', 'Aitareya Brahmana and Aranyaka')}   # vol -> (file prefix, title); default Nirukta
 def wname(n): return WORK.get(n, ('Nirukta', 'Nirukta'))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'rv')); sys.path.insert(0, os.path.join(ROOT, 'publish', 'tools', 'translit'))
 KN = 'ಀ-೿'
