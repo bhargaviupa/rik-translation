@@ -8717,4 +8717,116 @@ He praises, having restated the seventh injunction. हस्तपादप्�
 <!-- P3102835 -->
 Now he praises according to the seventh injunction. When the child, using hands and feet, moves forward and forward crawling, he begins to speak small, lisping words.
 
-**Progress note:** Done through PDF page 810
+<!-- done W0171 (PDF pp. 811-817) -->
+<!-- P3102836 -->
+Therefore it is said that when he has come to move with his feet he begins to speak. Sarasvati, the deity presiding over speech, is the deity of sentences and of their utterance. Therefore, by reciting the triplet addressed to the deity Sarasvati, who presides over speech, the hotri establishes the power of speech in the sacrificer.
+
+<!-- P3102837 -->
+एष वै जातो जायते सर्वाभ्य एताभ्यो देवताभ्यः सर्वेभ्य उक्थेभ्यः सर्वेभ्यश्छंदोभ्यः सर्वेभ्यः प्रउगेभ्यः सर्वेभ्यः सवनेभ्यो य एवं वेद यस्य चैवं विदुष एतच्छंसंति (*eṣa vai jāto jāyate sarvābhya etābhyo devatābhyaḥ sarvebhya ukthebhyaḥ sarvebhyaśchandobhyaḥ sarvebhyaḥ praugebhyaḥ sarvebhyaḥ savanebhyo ya evaṃ veda yasya caivaṃ viduṣa etacchaṃsanti*) He who knows thus, and he for whom, knowing thus, they recite this, is born, though born already, again from all these deities, from all the hymns, from all the metres, from all the Praugas, from all the pressings.
+
+<!-- P3102838 -->
+He praises the knower and the performer: यो होता यथोक्तप्रकारेण वेदैष एव पूर्वं स्व मातृपितृभ्यां जातोऽपि पुनर्देवताभ्यो जातो भवति (*yo hotā yathoktaprakāreṇa vedaiṣa eva pūrvaṃ sva mātṛpitṛbhyāṃ jāto 'pi punardevatābhyo jāto bhavati*) the hotri who knows in the manner stated, though he was first born of his own mother and father, is born again of the deities. यथोक्तार्थं विदुषो यस्य यजमानस्य होतार एतत्प्रउगं शंसंति सोऽपि यजमानो देवतादिभ्यः पुनर्जायते (*yathoktārthaṃ viduṣo yasya yajamānasya hotāra etatpraugaṃ śaṃsanti so 'pi yajamāno devatādibhyaḥ punarjāyate*) And the sacrificer who knows the meaning as stated, for whom the hotris recite this Prauga, he too is born again of the deities and the rest. देवता वाय्वादयः (*devatā vāyvādayaḥ*) The deities are Vayu and the others. उक्थान्याज्यप्रउगादीनि (*ukthānyājyapraugādīni*) The hymns are the Ajya, the Prauga and the rest. छंदांसि गायत्र्यादीनि (*chandāṃsi gāyatryādīni*) The metres are the Gayatri and the rest. प्रउगाणि तदवयवास्तृचाः (*praugāṇi tadavayavāstṛcāḥ*) The Praugas are its parts, the triplets. सवनानि त्रीणि प्रसिद्धानि (*savanāni trīṇi prasiddhāni*) The pressings are the three well known. एतेभ्यः सर्वेभ्यः पुनरुत्पत्तिः (*etebhyaḥ sarvebhyaḥ punarutpattiḥ*) From all these there is a new birth.
+
+<!-- P3102839 -->
+He praises the man who knows all the matters stated above and acts accordingly: the hotri who knows the following matters, that is, the child, as soon as he is born of his parents, has acquired the skill of the vital breath and the other organs. Yet by the refinements with mantras described above he is regarded as born again of the deities. The hotri who knows all these matters also is regarded as having a body produced by the deities and the rest. Therefore the hotri who recites the Prauga shastra, and the sacrificer refined by those mantras, are regarded as having attained purity and received rebirth from the deities. The deities spoken of here are Vayu and the other deities. Hymns means the Ajya and the Prauga shastras. Metres means the Gayatri and the other metres. Praugas means the mantras belonging to the shastra called Prauga; these mantras consist of triplets, that is, three verses each, and these three verses praise one deity. Pressings means those well known as the morning pressing, the midday pressing and the third pressing. It should be understood that by all these mantras and ritual acts a rebirth connected with the deities is obtained by the sacrificer through refinement.
+
+<!-- P3102840 -->
+English Translation
+
+<!-- P3102841 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य एकादशाध्याये द्वितीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya ekādaśādhyāye dvitīyaḥ khaṇḍaḥ*) Thus ends the second section in the eleventh chapter of the commentary on the Aitareya Brahmana, the Vedarthaprakasha of the Madhaviya, composed by the illustrious Sayanacharya.
+
+<!-- P3102842 -->
+Here the second section in the eleventh chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3102843 -->
+अथ एकादशाध्याये तृतीयः खंडः (*atha ekādaśādhyāye tṛtīyaḥ khaṇḍaḥ*) Now the third section in the eleventh chapter.
+
+<!-- P3102844 -->
+The third section in the eleventh chapter.
+
+<!-- P3102845 -->
+[The matter that, by not reciting the Prauga shastra according to rule, the hotri is able to cause harm or death to the sacrificer who performs the sacrifice]
+
+<!-- P3102846 -->
+प्राणानां वा एतदुक्थं यत्प्रउगं सप्त देवताः शंसति सप्त वै शीर्षन्प्राणाः शीर्षन्नेव तत्प्राणान्दधाति (*prāṇānāṃ vā etadukthaṃ yatpraugaṃ sapta devatāḥ śaṃsati sapta vai śīrṣanprāṇāḥ śīrṣanneva tatprāṇāndadhāti*) This Prauga hymn belongs to the vital breaths; he recites seven deities; there are seven vital breaths in the head; thereby he places the vital breaths in the head.
+
+<!-- P3102847 -->
+He praises the Prauga shastra in another way: शिरोगतसप्तच्छिद्रवर्तिप्राणानां पूर्वोक्त सप्ततृचगतवाय्वादिदेवतानां च संख्यासाम्याच्छस्त्रस्य प्राणरूपत्वं तेन यजमानस्य शिरसि प्राणधारणं भवति (*śirogatasaptacchidravartiprāṇānāṃ pūrvokta saptatṛcagatavāyvādidevatānāṃ ca saṅkhyāsāmyācchastrasya prāṇarūpatvaṃ tena yajamānasya śirasi prāṇadhāraṇaṃ bhavati*) because the number of the vital breaths dwelling in the seven openings of the head is the same as the number of the deities Vayu and the others in the seven triplets stated before, the shastra is of the nature of the vital breaths; by it the vital breaths are held in the sacrificer's head.
+
+<!-- P3102848 -->
+In the head, in relation to the body, there are seven holes or openings: two eyes, two ears, two nostrils and one mouth. These seven are the seven openings made for the movement of the vital airs. These seven kinds of vital breath are praised and described in this Prauga shastra by seven separate triplets. By this kind of praise the seven vital breaths of the sacrificer become firmly established in the head.
+
+<!-- P3102849 -->
+किं स यजमानस्य पापभद्रमाद्रियेतेति ह स्माह योऽस्य होता स्यादित्यत्रैवैनं यथा कामयेत तथा कुर्यात् (*kiṃ sa yajamānasya pāpabhadramādriyeteti ha smāha yo 'sya hotā syādityatraivainaṃ yathā kāmayeta tathā kuryāt*) "What would he, who is his hotri, care for of the sacrificer's evil or good?" So it is said. In this very matter he can do to him as he may wish.
+
+<!-- P3102850 -->
+Now he shows the power of the Prauga shastra by question and answer: अस्य यजमानस्य यो होता स्यात्स तस्य पापभद्रं किमाद्रियेत (*asya yajamānasya yo hotā syātsa tasya pāpabhadraṃ kimādriyeta*) what would he who is the hotri of this sacrificer care for of his evil and good? पापमनिष्फलं भद्रमिष्फलं (*pāpamaniṣphalaṃ bhadramiṣphalaṃ*) Evil is the unfavourable result, good the favourable result. तादृशं किं फलं संपादयितुं समर्थ इति प्रश्नः (*tādṛśaṃ kiṃ phalaṃ sampādayituṃ samartha iti praśnaḥ*) The question is: is he able to bring about what kind of result? अत्रैव जन्येनं यजमानं प्रति यथा होता कामयेत तथा कर्तुं शक्नो-तीत्युत्तरं (*atraiva janyenaṃ yajamānaṃ prati yathā hotā kāmayeta tathā kartuṃ śakno-tītyuttaraṃ*) The answer is: in this very matter the hotri is able to do to this sacrificer as he may wish.
+
+<!-- P3102851 -->
+Now the power of the Prauga shastra is explained by question and answer. In the sacrifice that the sacrificer performs there is the priest called the hotri. If he is devoted to the sacrificer, can he bring about an unfavourable result (harm) for the sacrificer, or a favourable result, that is, what is good? The question is whether the hotri is able to bring about whichever he likes of these two kinds of result, favourable and unfavourable. The answer to this is stated thus: if the hotri so wishes he can bring about for the sacrificer what is favourable, that is, a good result, and if he so wishes he can also bring about what is unfavourable, that is, what is inauspicious (harm). Thus the answer to the question has to be given. This matter will be explained further on.
+
+<!-- P3102852 -->
+यं कामयेत प्राणेनैनं व्यर्धयानीति वायव्य-मस्य लुब्धं शंसेदृचं वा पदं वातीयात्तेनैव तल्लुब्धं प्राणेनैवैनं तद्व्यर्धयति (*yaṃ kāmayeta prāṇenainaṃ vyardhayānīti vāyavya-masya lubdhaṃ śaṃsedṛcaṃ vā padaṃ vātīyāttenaiva tallubdhaṃ prāṇenaivainaṃ tadvyardhayati*) Whom he may wish, thinking "may I deprive him of the vital breath", the Vayavya of that man he should recite confusedly, or he should skip a verse or a foot; by that very confusion he deprives him of the vital breath.
+
+<!-- P3102853 -->
+There he shows the harm brought about by the first triplet: यं यजमानमुद्दिश्य होता कामयेत (*yaṃ yajamānamuddiśya hotā kāmayeta*) the sacrificer concerning whom the hotri may wish. कथमिति तदुच्यते (*kathamiti taducyate*) How? That is stated. एनं यजमानं प्राणेन व्यर्ध-यानि व्यृद्धं वियुक्तं करवाणीति (*enaṃ yajamānaṃ prāṇena vyardha-yāni vyṛddhaṃ viyuktaṃ karavāṇīti*) "May I deprive this sacrificer of the vital breath", that is, make him bereft, separated. एवं कामयमानो होतास्य यज-मानस्य संबंधिनं वायव्यं तृचं लुब्धं व्यामूढं यथा भवति तथा शंसेत् (*evaṃ kāmayamāno hotāsya yaja-mānasya sambandhinaṃ vāyavyaṃ tṛcaṃ lubdhaṃ vyāmūḍhaṃ yathā bhavati tathā śaṃset*) Wishing thus, the hotri should recite the Vayavya triplet belonging to this sacrificer in such a way that it becomes confused, bewildered. लुभ विमोहन इति धातुः (*lubha vimohana iti dhātuḥ*) The root is lubh, in the sense of bewildering. व्यामोहप्रकार उच्यते (*vyāmohaprakāra ucyate*) The manner of bewildering is stated. एकामृचं वा तदीयमेकं पदं वातीयात् स्तंभयेन्न पठेदित्यर्थः (*ekāmṛcaṃ vā tadīyamekaṃ padaṃ vātīyāt stambhayenna paṭhedityarthaḥ*) He should skip one verse or one foot of it; the meaning is that he should halt it, not recite it. तावता तत्र्यृचस्वरूपं लुब्धं व्यामूढं भवति (*tāvatā tatryṛcasvarūpaṃ lubdhaṃ vyāmūḍhaṃ bhavati*) By that much the form of the triplet becomes confused, bewildered. तथा सति प्राणरूपत्वेन पूर्वं निरूपितस्य वायोः क्रोधादेनं यजमानं प्राणेन वियोजयति (*tathā sati prāṇarūpatvena pūrvaṃ nirūpitasya vāyoḥ krodhādenaṃ yajamānaṃ prāṇena viyojayati*) When that is so, through the anger of Vayu, who was described before as being of the nature of the vital breath, he separates this sacrificer from the vital breath.
+
+<!-- P3102854 -->
+Now the harm that may arise from the use of the first triplet is stated. Some ask thus: for the sacrificer who performs the sacrifice there is, as helper in the sacrifice, a priest called hotri who recites the Prauga shastra **NOTE**. If that hotri so wishes, is he able to do his sacrificer either good or evil? The answer to this question must be given thus: the hotri can act as his mind inclines. That is, if the hotri wishes to do good to his sacrificer, he recites the mantras of the Prauga shastra duly, without the slightest omission. Thereby the sacrificer obtains a good result. But if, without the minds of the hotri and the sacrificer being in accord, the hotri desires to cause nothing but harm to the sacrificer, then the hotri recites the Vayavya triplet of the Prauga shastra wrongly. That is, if in the Vayavya triplet he does not recite the mantras correctly, but recites them backwards and forwards, or omits a foot in the middle, or recites the mantra otherwise with omissions and faults, then harm certainly befalls the sacrificer. Since the triplet addressed to the deity Vayu is of the nature of the vital breath, if that triplet is recited with omission and fault, the vital breath of the sacrificer leaves his body. That is, death befalls the sacrificer. All this harm arises from the hotri's recitation of the Vayavya triplet with omission and fault.
+
+<!-- P3102855 -->
+यं कामयेत प्राणापानाभ्यामेनं व्यर्धयानी-त्यैंद्रवायवमस्य लुब्धं शंसेदृचं वा पदं वातीयात्तेनैव तल्लुब्धं प्राणापानाभ्यामेवैनं तद्व्यर्धयति (*yaṃ kāmayeta prāṇāpānābhyāmenaṃ vyardhayānī-tyaindravāyavamasya lubdhaṃ śaṃsedṛcaṃ vā padaṃ vātīyāttenaiva tallubdhaṃ prāṇāpānābhyāmevainaṃ tadvyardhayati*) Whom he may wish, thinking "may I deprive him of the vital breath and the downward breath", the Aindravayava of that man he should recite confusedly, or he should skip a verse or a foot; by that very confusion he deprives him of the vital breath and the downward breath.
+
+<!-- P3102856 -->
+द्वितीयतृचनिमित्तमनिष्टं दर्शयति (*dvitīyatṛcanimittamaniṣṭaṃ darśayati*) He shows the harm arising from the second triplet; पूर्ववद्व्याख्येयं (*pūrvavadvyākhyeyaṃ*) it is to be explained as before.
+
+<!-- P3102857 -->
+The harm that arises from not reciting the second triplet correctly is stated: if the hotri makes omissions and faults in the recitation of the triplet addressed to the two deities, called the Aindravayava, then the sacrificer is troubled by the vital breath and the downward breath, which are of the form of inhalation and exhalation, and death befalls him.
+
+<!-- P3102858 -->
+यं कामयेत चक्षुषैनं व्यर्धयानीति मैत्रावरुण-मस्य लुब्धं शंसेदृचं वा पदं वातीयात्तेनैव तल्लुब्धं चक्षुषैवैनं तद्व्यर्धयति (*yaṃ kāmayeta cakṣuṣainaṃ vyardhayānīti maitrāvaruṇa-masya lubdhaṃ śaṃsedṛcaṃ vā padaṃ vātīyāttenaiva tallubdhaṃ cakṣuṣaivainaṃ tadvyardhayati*) Whom he may wish, thinking "may I deprive him of the eye", the Maitravaruna of that man he should recite confusedly, or he should skip a verse or a foot; by that very confusion he deprives him of the eye.
+
+<!-- P3102859 -->
+तृतीयतृचनिमित्तमनिष्टं दर्शयति (*tṛtīyatṛcanimittamaniṣṭaṃ darśayati*) He shows the harm arising from the third triplet; पूर्ववद्व्याख्येयं (*pūrvavadvyākhyeyaṃ*) it is to be explained as before.
+
+<!-- P3102860 -->
+If the hotri wishes that his sacrificer should lose his sight and the organ of sight be impaired, then, if he recites with omission and fault the triplet of Mitra and Varuna, who are the lords of the eyes, the favour of Mitra and Varuna is withdrawn and the sacrificer's organ of sight suffers deficiency.
+
+<!-- P3102861 -->
+यं कामयेत श्रोत्रेणैनं व्यर्धयानीत्याश्विनमस्य लुब्धं शंसेदृचं वा पदं वातीयात्तेनैव तल्लुब्धं श्रोत्रेणैवैनं तद्व्यर्धयति (*yaṃ kāmayeta śrotreṇainaṃ vyardhayānītyāśvinamasya lubdhaṃ śaṃsedṛcaṃ vā padaṃ vātīyāttenaiva tallubdhaṃ śrotreṇaivainaṃ tadvyardhayati*) Whom he may wish, thinking "may I deprive him of the ear", the Ashvina of that man he should recite confusedly, or he should skip a verse or a foot; by that very confusion he deprives him of the ear.
+
+<!-- P3102862 -->
+चतुर्थतृचप्रयुक्तमनिष्टं दर्शयति (*caturthatṛcaprayuktamaniṣṭaṃ darśayati*) He shows the harm brought about by the fourth triplet; पूर्ववद्व्याख्येयं (*pūrvavadvyākhyeyaṃ*) it is to be explained as before.
+
+<!-- P3102863 -->
+If the hotri wishes that his sacrificer should not hear (should become deaf) and that the organs of hearing be impaired, then, if in the Prauga shastra mantras he recites with omission and fault the triplet belonging to the Ashvin deities, who are the lords of the organs of hearing, the favour of the Ashvin deities is not obtained and the sacrificer's organs of hearing suffer deficiency.
+
+<!-- P3102864 -->
+यं कामयेत वीर्येणैनं व्यर्धयानीत्यैंद्रमस्य लुब्धं शंसेदृचं वा पदं वातीयात्तेनैव तल्लुब्धं वीर्येणैवैनं तद्व्यर्धयति (*yaṃ kāmayeta vīryeṇainaṃ vyardhayānītyaindramasya lubdhaṃ śaṃsedṛcaṃ vā padaṃ vātīyāttenaiva tallubdhaṃ vīryeṇaivainaṃ tadvyardhayati*) Whom he may wish, thinking "may I deprive him of vigour", the Aindra of that man he should recite confusedly, or he should skip a verse or a foot; by that very confusion he deprives him of vigour.
+
+<!-- P3102865 -->
+पंचमतृचप्रयुक्तमनिष्टं दर्शयति (*pañcamatṛcaprayuktamaniṣṭaṃ darśayati*) He shows the harm brought about by the fifth triplet; पूर्ववद्व्याख्येयं (*pūrvavadvyākhyeyaṃ*) it is to be explained as before. If the hotri wishes that his sacrificer's vigour, that is, strength and capacity, should suffer loss, then, if he recites with omission and fault the triplet of the Prauga shastra mantras addressed to the deity Indra, who presides over vigour, the sacrificer's strength and capacity suffer loss.
+
+<!-- P3102866 -->
+यं कामयेतांगैरेनं व्यर्धयानीति वैश्वदेवमस्य लुब्धं शंसेदृचं वा पदं वातीयात्तेनैव तल्लुब्ध मंगैरेवैनं तद्व्यर्धयति (*yaṃ kāmayetāṅgairenaṃ vyardhayānīti vaiśvadevamasya lubdhaṃ śaṃsedṛcaṃ vā padaṃ vātīyāttenaiva tallubdha maṅgairevainaṃ tadvyardhayati*) Whom he may wish, thinking "may I deprive him of the limbs", the Vaishvadeva of that man he should recite confusedly, or he should skip a verse or a foot; by that very confusion he deprives him of the limbs.
+
+<!-- P3102867 -->
+षष्ठतृचप्रयुक्तमनिष्टं दर्शयति (*ṣaṣṭhatṛcaprayuktamaniṣṭaṃ darśayati*) He shows the harm brought about by the sixth triplet; पूर्ववद्व्याख्येयं (*pūrvavadvyākhyeyaṃ*) it is to be explained as before. If the hotri wishes that his sacrificer's limbs, hands, feet and the rest, should become crippled, then, if he recites with omission and fault the triplet of the Prauga shastra mantra relating to the Vishvedevas, the sacrificer, deprived of the favour of the Vishvedevas, suffers crippling of the limbs, hands, feet and the rest.
+
+<!-- P3102868 -->
+यं कामयेत वाचैनं व्यर्धयानीति सारस्वतमस्य लुब्धं शंसेदृचं वा पदं वातीयात्तेनैवं तल्लुब्धं वाचैवैनं तद्व्यर्धयति (*yaṃ kāmayeta vācainaṃ vyardhayānīti sārasvatamasya lubdhaṃ śaṃsedṛcaṃ vā padaṃ vātīyāttenaivaṃ tallubdhaṃ vācaivainaṃ tadvyardhayati*) Whom he may wish, thinking "may I deprive him of speech", the Sarasvata of that man he should recite confusedly, or he should skip a verse or a foot; by that very confusion he deprives him of speech.
+
+<!-- P3102869 -->
+सप्तमतृचप्रयुक्तमनिष्टं दर्शयति (*saptamatṛcaprayuktamaniṣṭaṃ darśayati*) He shows the harm brought about by the seventh triplet; पूर्ववद्व्याख्येयं (*pūrvavadvyākhyeyaṃ*) it is to be explained as before.
+
+<!-- P3102870 -->
+If the hotri wishes that his sacrificer's power of speech should be lost, so that he cannot speak and becomes like a mute, then, if he causes omissions and faults in reciting the triplet of the Prauga shastra mantra addressed to the deity Sarasvati, the sacrificer loses the power of speech, that is, the strength for speaking, and becomes like a mute.
+
+<!-- P3102871 -->
+यमु कामयेत सर्वैरेनमंगैः सर्वेणाऽऽत्मना समु- र्धयानीत्येतदेवास्य यथापूर्वमृजुक्ल्प्तं शंसेत्सर्वैरेवैनं तदंगैः सर्वेणाऽऽत्मना समु- र्धयति (*yamu kāmayeta sarvairenamaṅgaiḥ sarveṇā ' 'tmanā samu- rdhayānītyetadevāsya yathāpūrvamṛjuklptaṃ śaṃsetsarvairevainaṃ tadaṅgaiḥ sarveṇā ' 'tmanā samu- rdhayati*) Whom he may wish, thinking "may I make him prosper with all his limbs and with his whole self", this same hymn of his he should recite correctly arranged, as before; thereby he makes him prosper with all his limbs and with his whole self.
+
+<!-- P3102872 -->
+Now he shows the power of this shastra to give the desired result: पूर्वोक्तानि प्राणादीनि सर्वाण्यंगानि (*pūrvoktāni prāṇādīni sarvāṇyaṅgāni*) the vital breath and the rest, all the limbs stated before. संपूर्णो देहः सर्व आत्मा (*sampūrṇo dehaḥ sarva ātmā*) The whole body is the whole self. तत्समृद्धिकामो होताऽस्य यजमानस्य संबंधि तदेव प्रउगशस्त्रं यथापूर्वं गुरोः समीपे पुरा येन क्रमेण पठितं तथैव ऋजुक्ल्प्तं कस्यचिदवयवस्यान्यथात्वाभा-वादृजुत्वं तथा क्लृप्तं संपादितं कृत्वा शंसेत् (*tatsamṛddhikāmo hotā 'sya yajamānasya sambandhi tadeva praugaśastraṃ yathāpūrvaṃ guroḥ samīpe purā yena krameṇa paṭhitaṃ tathaiva ṛjuklptaṃ kasyacidavayavasyānyathātvābhā-vādṛjutvaṃ tathā klṛptaṃ sampāditaṃ kṛtvā śaṃset*) The hotri, wishing the prosperity of that sacrificer, should recite that same Prauga shastra of his as before, in just the order in which it was formerly recited near the teacher, arranged correctly, that is, with no part of it changed and so correct, thus prepared. ततः काम्यमानसमृद्धिः सिद्ध्यति (*tataḥ kāmyamānasamṛddhiḥ siddhyati*) Then the desired prosperity is accomplished.
+
+**Progress note:** Done through PDF page 817
