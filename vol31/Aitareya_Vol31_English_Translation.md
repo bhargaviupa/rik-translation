@@ -8487,4 +8487,146 @@ It has been said before that the nine grahas from the Antaryama to the Dhruva gr
 <!-- P3102759 -->
 Now, beginning the recitation of the Prauga-shastra mantras, the Hotri recites first the वायव्यं (*vāyavyaṃ*), that is, the tricha (a tricha is three verses) whose deity is Vayu. Which tricha is this? It is the three verses that begin with वायवा याहि दर्शत (*vāyavā yāhi darśata*) (Rigveda Samhita 1-2-1,2,3). Since Vayu is the deity of all these three verses, by reciting this mantra Vayu is, as it were, praised. Here another doubt arises. The deity Vayu has no separate graha (vessel for the offering). Vayu is one of the two deities in the graha of two deities called Indra-Vayu. Therefore Vayu has no separate graha. Therefore, when the graha vessel is taken after praising Vayu alone, the verse आ वायो भूष (*ā vāyo bhūṣa*) (Rigveda Samhita 7-92-1), whose deity is Vayu alone, is recited. By this the graha whose deity is Vayu alone is, as it were, taken. Afterwards, when the graha whose deity is Indra is taken, the mantra इंद्रवायू इमे सुताः (*indravāyū ime sutāḥ*) (Rigveda Samhita 1-2-4) is recited, whereby both deities, Indra and Vayu, are, as it were, praised. On this point it is said in the Taittiriya Samhita: सकृदिंद्राय मध्यतो गृह्यते द्विर्वायवे (*sakṛdindrāya madhyato gṛhyate dvirvāyave*) (Taittiriya Samhita 6-4-7-4). That is: at the time of offering the Indra-Vayu graha, which is a graha of two deities, Soma is to be taken from that one graha, from the middle part, for Indra, and, taking it twice, the offering is also to be made for Vayu. In this Indra-Vayavya graha, which is a graha of two deities, the first part must go to Vayu and afterwards to Indra. Three parts must go to Vayu and one part to Indra. The offering must be made following this order.
 
-**Progress note:** Done through PDF page 800
+<!-- done W0169 (PDF pp. 800-806) -->
+<!-- P3102760 -->
+A couple of matters must be stated here concerning this Prauga shastra. This shastra is recited by the hotri priest on the morning of the day of soma pressing. There is the belief that by the recitation of this shastra the sacrificer who performs the sacrifice obtains abundant food and the like. In the mantras of this shastra many deities are praised. The hymn to these deities has seven divisions. Among them, as in other hymns, there is no custom of reciting them with the nivid, the pragatha, the dhayya hymn and so on inserted. But from of old there is the custom of reciting, at the beginning of the mantras, the words Purorukh, which are of the nature of praise of the deities, and the sound Hin, together with Shom and Savom. By way of example, the mantras that are recited with these words added at the beginning of these seven parts are set out here. The explanation of the words Purorukh and the rest is given in the ninth section of this chapter. Now the graha mantra addressed to the deity Vayu is as follows —
+
+<!-- P3102761 -->
+हिं भूर्भुवः स्वरों (*hiṃ bhūrbhuvaḥ svaroṃ*) (Hin, Bhur Bhuvah Svar, Om) शों (*śoṃ*) सावों वायुरग्रेगा यज्ञप्रीः (*sāvoṃ vāyuragregā yajñaprīḥ*) Vayu goes in front, delighting in the sacrifice. साकंगन्मनसा यज्ञं (*sākaṅganmanasā yajñaṃ*) He comes to the sacrifice together with the mind. शिवो नियुद्भिः शिवाभों (*śivo niyudbhiḥ śivābhoṃ*) Auspicious with his teams of horses, auspicious. वायुवा याहि दर्शतेमे सोमा आरंकृताः (*vāyuvā yāhi darśateme somā āraṅkṛtāḥ*) O Vayu, beautiful one, come: these soma juices are prepared. तेषां पाहि श्रुधी हवं (*teṣāṃ pāhi śrudhī havaṃ*) Drink of them and hear our call. वाय उक्थेभिर्जरंते त्वामच्छा जरितारः (*vāya ukthebhirjarante tvāmacchā jaritāraḥ*) O Vayu, the singers praise you with their hymns. सुतसोमा अहर्विदः (*sutasomā aharvidaḥ*) They have pressed the soma and know the day. वायो शव प्रस्फंचती धेना जिगाति दाशुषे (*vāyo śava prasphañcatī dhenā jigāti dāśuṣe*) O Vayu, the cow that brings fulness goes to the giver. उरूचे सोमपीतये (*urūce somapītaye*) She comes, wide-spreading, for the drinking of soma. (Rigveda Samhita 1-2-1,2,3)
+
+<!-- P3102762 -->
+This is the triplet of verses addressed to the deity Vayu, together with the Purorukh. In the same way every division of the Prauga shastra has triplets addressed to its own deity, together with the Purorukh. The hotri recites these mantras. This custom has been followed from a long time past.
+
+<!-- P3102763 -->
+ऐंद्रवायवं शंसति तेनैंद्रवायव उक्थवान् (*aindravāyavaṃ śaṃsati tenaindravāyava ukthavān*) He recites the Aindravayava; by it the Aindravayava becomes possessed of the hymn. He enjoins the second triplet: इंद्रश्च वायुश्च मिलित्वा देवता यस्य तृचस्य सोऽयमैंद्रवायव (*indraśca vāyuśca militvā devatā yasya tṛcasya so 'yamaindravāyava*) the triplet whose deity is Indra and Vayu together is the Aindravayava; इंद्रवायू इमे सुताः (*indravāyū ime sutāḥ*) [1-2-4] इत्यादिकस्तं शंसेत् (*ityādikastaṃ śaṃset*) he should recite that which begins thus. तच्छंसनेनैंद्रवायवग्रहस्य उत्तरभागः शस्त्रवान्भवति (*tacchaṃsanenaindravāyavagrahasya uttarabhāgaḥ śastravānbhavati*) By reciting it the latter part of the Indravayava graha becomes possessed of the shastra.
+
+<!-- P3102764 -->
+Now the second triplet is explained. In this triplet two deities, Indra and Vayu, are praised. It is called a graha mantra of two deities. The triplet is the one beginning Indra Vayu ime sutah (Rigveda Samhita 1-2-4,5,6). By reciting it, the latter part of the Indravayava graha is recited. The first triplet, which is addressed to Vayu alone, has been given above. Now the Purorukh and the mantra of this triplet are as follows —
+
+<!-- P3102765 -->
+शों (*śoṃ*) शावों (*śāvoṃ*) हिरण्यवर्तनी नरा देवा पती अभिष्टये (*hiraṇyavartanī narā devā patī abhiṣṭaye*) O golden-pathed leaders, divine lords, for our desire. वायु-श्चेंद्रश्च सुमुखों (*vāyu-ścendraśca sumukhoṃ*) Vayu and Indra, fair of face. इंद्रवायू इमे सुता उपप्रयोभिरागतं (*indravāyū ime sutā upaprayobhirāgataṃ*) O Indra and Vayu, these soma juices are pressed; come with offerings of food. इंदवो वामुशंति हि (*indavo vāmuśanti hi*) For the drops long for you both. वायविंद्रश्च चेतथः सुतानां वाजिनीवसू (*vāyavindraśca cetathaḥ sutānāṃ vājinīvasū*) O Vayu and Indra, you both take notice of the pressed soma, O rich in strength. तावा यातमुप द्रवत् (*tāvā yātamupa dravat*) Come to us quickly, both of you. वायविंद्रश्च सुन्वत आयातमुप निष्कृतं (*vāyavindraśca sunvata āyātamupa niṣkṛtaṃ*) O Vayu and Indra, come to the prepared place of the presser. मक्ष्वी (*makṣvī*) त्था धिया नरा (*tthā dhiyā narā*) Quickly, O leaders, with devotion. (Rigveda Samhita 1-2-4,5,6)
+
+<!-- P3102766 -->
+This is the praise of the Aindravayava graha together with the Purorukh. This is the second part of the Prauga shastra. The hotri recites it.
+
+<!-- P3102767 -->
+मैत्रावरुणं शंसति तेन मैत्रावरुण उक्थवान् (*maitrāvaruṇaṃ śaṃsati tena maitrāvaruṇa ukthavān*) He recites the Maitravaruna; by it the Maitravaruna becomes possessed of the hymn.
+
+<!-- P3102768 -->
+He enjoins the third triplet: मित्रो वरुणश्च मिलित्वा देवता यस्य तृचस्य सोऽयं मैत्रावरुणो (*mitro varuṇaśca militvā devatā yasya tṛcasya so 'yaṃ maitrāvaruṇo*) the triplet whose deity is Mitra and Varuna together is the Maitravaruna; मित्रं हुवे पूतदक्षं (*mitraṃ huve pūtadakṣaṃ*) [1-2-7] इत्यादिकः (*ityādikaḥ*) the one beginning thus. शंसतीत्यादिकं पूर्ववद्योज्यं (*śaṃsatītyādikaṃ pūrvavadyojyaṃ*) The words "he recites" and the rest are to be construed as before.
+
+<!-- P3102769 -->
+The Maitravaruna graha is a graha of two deities, in which the two deities Mitra and Varuna are joined. By the recitation of this Maitravaruna graha the deities Mitra and Varuna become well pleased. The mantra is as follows.
+
+<!-- P3102770 -->
+शों (*śoṃ*) सावों (*sāvoṃ*) काव्या राजाना क्रत्वा दक्षस्य दुरोणे (*kāvyā rājānā kratvā dakṣasya duroṇe*) The two wise kings, by the power of skill, in the house of Daksha. रिशादसा सधस्थ ओं (*riśādasā sadhastha oṃ*) Destroyers of enemies, in the common seat. मित्रं हुवे पूतदक्षं वरुणं च रिशादसं (*mitraṃ huve pūtadakṣaṃ varuṇaṃ ca riśādasaṃ*) I call Mitra of purified skill and Varuna, destroyer of enemies. धियं घृताचीं साधंता (*dhiyaṃ ghṛtācīṃ sādhantā*) They who accomplish the rite that is rich in ghee. ऋतेन मित्रावरुणावृता वृधा वृतस्पृशा (*ṛtena mitrāvaruṇāvṛtā vṛdhā vṛtaspṛśā*) By truth, O Mitra and Varuna, who grow through truth and touch the truth. क्रतुं बृहंतमाशाथे (*kratuṃ bṛhantamāśāthe*) You have attained the mighty power. कवी नो मित्रावरुणा तविजाता उरुक्षया (*kavī no mitrāvaruṇā tavijātā urukṣayā*) O Mitra and Varuna, our sages, born of strength, of wide dwelling. दक्षं दधाते अपसं (*dakṣaṃ dadhāte apasaṃ*) You bestow skill and work. (Rigveda Samhita 1-2-7,8,9)
+
+<!-- P3102771 -->
+This is the Maitravaruna graha mantra together with the Purorukh. The hotri recites it.
+
+<!-- P3102772 -->
+आश्विनं शंसति तेनाश्विन उक्थवान् (*āśvinaṃ śaṃsati tenāśvina ukthavān*) He recites the Ashvina; by it the Ashvina becomes possessed of the hymn.
+
+<!-- P3102773 -->
+He enjoins the fourth triplet: आश्विनौ मिळित्वा देवता यस्य तृचस्य (*āśvinau miḷitvā devatā yasya tṛcasya*) the triplet whose deity is the two Ashvins together; the verse Ashvina yajvarir isah [1-3-1] इत्यादिकः (*ityādikaḥ*) the one beginning thus.
+
+<!-- P3102774 -->
+After that the hotri recites the Ashvina graha mantra. By this the mantra of three verses addressed to the Ashvin deities is recited.
+
+<!-- P3102775 -->
+शों (*śoṃ*) सावों (*sāvoṃ*) दैव्या अध्वर्यू आगतं रथेन सूर्यत्वचा (*daivyā adhvaryū āgataṃ rathena sūryatvacā*) O divine Adhvaryus, come with the chariot that has the skin of the sun. मध्वा यज्ञं समंजाथों (*madhvā yajñaṃ samañjāthoṃ*) You anoint the sacrifice with honey. अश्विना यज्वरीरिशो द्रवत्पाणी शुभस्पती (*aśvinā yajvarīriśo dravatpāṇī śubhaspatī*) O Ashvins, lords of splendour, with swift hands, come to the offerings. पुरुभुजा चनस्य तं (*purubhujā canasya taṃ*) O you of many enjoyments, take pleasure in the food. अश्विना पुरुदंससा नरा शवीरया धिया (*aśvinā purudaṃsasā narā śavīrayā dhiyā*) O Ashvins, of many deeds, leaders, with mighty thought. धिष्ण्या वनतं गिरः (*dhiṣṇyā vanataṃ giraḥ*) O worthy ones, accept our songs. दस्रा युवा तवः सुता नासत्या वृक्तबर्हिषः (*dasrā yuvā tavaḥ sutā nāsatyā vṛktabarhiṣaḥ*) O wonderful Nasatyas, these pressed soma juices are yours, the sacred grass is strewn. आ यातं रुद्रवर्तनी (*ā yātaṃ rudravartanī*) Come, O you whose path is that of the Rudras.
+
+<!-- P3102776 -->
+(Rigveda Samhita 1-3-1,2,3)
+
+<!-- P3102777 -->
+These three verses praising the Ashvin deities are called the Ashvina graha triplet. The hotri recites it.
+
+<!-- P3102778 -->
+ऐंद्रं शंसति तेन शुक्रमंथिना उक्थवंतौ (*aindraṃ śaṃsati tena śukramanthinā ukthavantau*) He recites the Aindra; by it the Shukra and the Manthin become possessed of the hymn.
+
+<!-- P3102779 -->
+He enjoins the fifth triplet: इंद्रो देवता यस्य तृचस्य (*indro devatā yasya tṛcasya*) the triplet whose deity is Indra; इंद्राऽयाहि चित्रभानो (*indrā 'yāhi citrabhāno*) [1-3-4] इत्यादिस्सैंद्रस्तृचः (*ityādissaindrastṛcaḥ*) the Indra triplet beginning thus. तेन शुक्र-ग्रहमंथिग्रहयोरुभयोः शस्त्रवत्वं (*tena śukra-grahamanthigrahayorubhayoḥ śastravatvaṃ*) By it both the Shukra graha and the Manthi graha become possessed of the shastra.
+
+<!-- P3102780 -->
+A mantra addressed to the deity Indra is called an Aindri verse. By the recitation of this triplet the Shukra graha and the Manthi graha are praised.
+
+<!-- P3102781 -->
+शों (*śoṃ*) सावों (*sāvoṃ*) इंद्र उक्थेभिर्जंदिश्लो वाजानां च वाजपतिः (*indra ukthebhirjandiślo vājānāṃ ca vājapatiḥ*) Indra, praised with hymns, lord of strength and of strengths. हरिवां सुतानां स खों (*harivāṃ sutānāṃ sa khoṃ*) Lord of the bay horses, of the pressed soma. इंद्राया हि चित्रभानो सुता-इमे त्वायवः (*indrāyā hi citrabhāno sutā-ime tvāyavaḥ*) O Indra, come, O bright-rayed one: these soma juices are pressed, longing for you. अण्वीभिस्तना पूतासः (*aṇvībhistanā pūtāsaḥ*) Purified by the fingers. इंद्रा याहि धिये षितो विप्रजूतः सुतावतः (*indrā yāhi dhiye ṣito viprajūtaḥ sutāvataḥ*) O Indra, come, impelled by devotion, urged by the sage, to the presser. उप ब्रह्माणि वाघतः (*upa brahmāṇi vāghataḥ*) To the prayers of the priests. इंद्रा याहि तूतुजान उप ब्रह्माणि हरिवः (*indrā yāhi tūtujāna upa brahmāṇi harivaḥ*) O Indra, come hastening to the prayers, O lord of bay horses. सुते दधिष्व नश्चनः (*sute dadhiṣva naścanaḥ*) At the pressing, take delight in our food. (Rigveda Samhita 1-3-4, 5, 6).
+
+<!-- P3102782 -->
+By reciting this triplet the Shukra and Manthi grahas are praised. The hotra recites it.
+
+<!-- P3102783 -->
+वैश्वदेवं शंसति तेनाग्रयण उक्थवान् (*vaiśvadevaṃ śaṃsati tenāgrayaṇa ukthavān*) He recites the Vaishvadeva; by it the Agrayana becomes possessed of the hymn.
+
+<!-- P3102784 -->
+The three verses beginning Omasash charshanidhritah are the Vaishvadeva triplet. This is the praise of the Agrayana graha. And since it is addressed to the Vishvedevas, the Vishvedevas too are praised. The grahas and the deities named in the mantra are related to one another. That is, the deities named in the mantra are themselves the deities of the respective grahas.
+
+<!-- P3102785 -->
+वैश्वदेवं शंसति तेनाग्रयण उक्थवान् (*vaiśvadevaṃ śaṃsati tenāgrayaṇa ukthavān*) He recites the Vaishvadeva; by it the Agrayana becomes possessed of the hymn.
+
+<!-- P3102786 -->
+He enjoins the sixth triplet: ओमासश्चर्षणीधृतः (*omāsaścarṣaṇīdhṛtaḥ*) [1-3-7] इत्येष वैश्वदेव-स्तृचः (*ityeṣa vaiśvadeva-stṛcaḥ*) this is the Vaishvadeva triplet. तेनाऽऽग्रयणग्रहस्य शस्त्रवत्वं तथापि विश्वेदेवदेवताकत्वाद्वैश्व-देवं (*tenā ' 'grayaṇagrahasya śastravatvaṃ tathāpi viśvedevadevatākatvādvaiśva-devaṃ*) By it the Agrayana graha becomes possessed of the shastra; and yet, because its deity is the Vishvedevas, it is Vaishvadeva. एवं सर्वत्र ग्रहशस्त्रयोरेकदेवताकत्वं द्रष्टव्यं (*evaṃ sarvatra grahaśastrayorekadevatākatvaṃ draṣṭavyaṃ*) Thus everywhere the graha and the shastra are to be seen as having one deity.
+
+<!-- P3102787 -->
+The three verses Omasash charshanidhritah are mantras praising the Vishvedevas. By reciting them the Agrayana grahas are praised. These Vaishvadeva mantras and the Agrayana grahas are always related. Those mantras are as follows —
+
+<!-- P3102788 -->
+शों (*śoṃ*) सावों (*sāvoṃ*) विश्वान्देवान् हवामहेऽस्मिन्यज्ञे सुहेशसः (*viśvāndevān havāmahe 'sminyajñe suheśasaḥ*) We call all the gods to this sacrifice, the fair-formed ones. त इमं यज्ञमागमन् (*ta imaṃ yajñamāgaman*) Let them come to this sacrifice. देवासो देव्याधिया (*devāso devyādhiyā*) The gods, with divine thought. जुषाणा अध्वरे सदो ये यज्ञस्य तनूकृतः (*juṣāṇā adhvare sado ye yajñasya tanūkṛtaḥ*) Taking pleasure in the seat at the sacrifice, they who shape the body of the sacrifice. विश्व आसोमपीतयों (*viśva āsomapītayoṃ*) All of them, for the drinking of soma. ओमासश्चर्षणीधृतो विश्वे देवास आ गत (*omāsaścarṣaṇīdhṛto viśve devāsa ā gata*) O protecting upholders of men, all you gods, come. दाश्वांसो दाशुषः सुतं (*dāśvāṃso dāśuṣaḥ sutaṃ*) Givers, to the pressed soma of the giver. विश्वे देवासो अप्तुरः सुतमा गंत तूर्णयः (*viśve devāso apturaḥ sutamā ganta tūrṇayaḥ*) All gods, crossers of the waters, come swiftly to the pressed soma. उस्रा इव स्वसराणि (*usrā iva svasarāṇi*) Like cows to their stalls. विश्वे देवासो अस्रिध एहिमायासो अद्रुहः (*viśve devāso asridha ehimāyāso adruhaḥ*) All gods, unfailing, of wonderful power, free from malice. मेधं जुषंत वह्नयः (*medhaṃ juṣanta vahnayaḥ*) Let the bearers take pleasure in the offering. (Rigveda Samhita 1-3-7,8,9)
+
+<!-- P3102789 -->
+This is the triplet addressed to the Vishvedevas, together with the Purorukh. By reciting it the Agrayana grahas are praised.
+
+<!-- P3102790 -->
+सारस्वतं शंसति न सारस्वतो ग्रहोऽस्ति वाक्तु सरस्वती (*sārasvataṃ śaṃsati na sārasvato graho 'sti vāktu sarasvatī*) He recites the Sarasvata; there is no Sarasvata graha, but speech is Sarasvati. यो तु के च वाचा ग्रहा गृह्यंते तेऽस्य सर्वे श-स्त्रोक्थाः (*yo tu ke ca vācā grahā gṛhyante te 'sya sarve śa-strokthāḥ*) Whatever grahas are taken with speech, all of them become possessed of the shastra and hymn for him.
+
+<!-- P3102791 -->
+सप्तमं तृचं विधत्ते (*saptamaṃ tṛcaṃ vidhatte*) He enjoins the seventh triplet: पावका नः सरस्वती (*pāvakā naḥ sarasvatī*) [1-3-11] इत्यादिकः सार-स्वतः स्तृचः (*ityādikaḥ sāra-svataḥ stṛcaḥ*) the Sarasvata triplet beginning thus. ननु पूर्ववदत्रापि ग्रहस्य शस्त्रवत्वं कुतो नोपन्यस्यत इत्या-शंक्याह (*nanu pūrvavadatrāpi grahasya śastravatvaṃ kuto nopanyasyata ityā-śaṅkyāha*) Suspecting the objection "why is it not stated here, as before, that a graha becomes possessed of the shastra?", he says: आध्वर्यवमंत्रकांडे सारस्वतमंत्रस्यापठितत्वाद्ब्राह्मणे विध्य-भावाच्च ग्रहाभावः (*ādhvaryavamantrakāṇḍe sārasvatamantrasyāpaṭhitatvādbrāhmaṇe vidhya-bhāvācca grahābhāvaḥ*) there is no graha, because the Sarasvata mantra is not recited in the Adhvaryu mantra section and there is no injunction in the Brahmana. तर्हि ग्रहोक्थेऽस्मिन्नस्य सारस्वतस्य तृचस्य किमर्थं शंसनमाम्नातमित्याशंक्याऽऽह (*tarhi grahokthe 'sminnasya sārasvatasya tṛcasya kimarthaṃ śaṃsanamāmnātamityāśaṅkyā ' 'ha*) Suspecting the further objection "then why is the recitation of this Sarasvata triplet prescribed in this graha hymn?", he says: सरस्वती हि वाग्देवता (*sarasvatī hi vāgdevatā*) Sarasvati is the deity of speech. ग्रहाणां च वाचा गृह्यमाणत्वात्सारस्वतत्वं (*grahāṇāṃ ca vācā gṛhyamāṇatvātsārasvatatvaṃ*) And since the grahas are taken with speech, they are Sarasvata. तेन सर्वेऽपि ग्रहाः शस्त्रोक्थाः पठितशस्त्रा भवंति (*tena sarve 'pi grahāḥ śastrokthāḥ paṭhitaśastrā bhavanti*) Therefore all the grahas become possessed of the shastra and hymn, their shastra having been recited.
+
+<!-- P3102792 -->
+The three verses beginning Pavaka nah Sarasvati are the Sarasvata triplet. But there is no separate graha called the Sarasvata graha. Neither in the Adhvaryu section nor in the Brahmana is any injunction concerning a Sarasvata graha to be found. Yet there is the custom of reciting the Sarasvata triplet among the shastra mantras. Should the doubt arise why the Sarasvata mantra should be recited when there is no separate graha, the answer is given: Sarasvati is the deity of speech, that is, the presiding deity of the words that are mantras; it is proper to recite along with the graha mantras the mantras connected with the deity Sarasvati, who presides over words. And by reciting the Sarasvata mantras, which have speech for their presiding deity, all the grahas are praised with mantras that are words. Therefore the recitation of the Sarasvata triplet is proper. Those mantras are as follows —
+
+<!-- P3102793 -->
+शों (*śoṃ*) सावों (*sāvoṃ*) वाचमहं देवीं वाचस्मिन्यज्ञे सुहेशसा सरस्वतीं हवामहों (*vācamahaṃ devīṃ vācasminyajñe suheśasā sarasvatīṃ havāmahoṃ*) We call the goddess Speech, Sarasvati, to this sacrifice, the fair-formed. पावकानः सरस्वती वाजेभिर्वानीवती (*pāvakānaḥ sarasvatī vājebhirvānīvatī*) May Sarasvati, our purifier, rich in strengths and in speech. यज्ञं वष्टु धियावसुः (*yajñaṃ vaṣṭu dhiyāvasuḥ*) Wealthy through thought, desire our sacrifice. चोदयित्री सूनृतानां चेतंती सुमतीनां (*codayitrī sūnṛtānāṃ cetantī sumatīnāṃ*) Inspirer of true and pleasant words, awakener of good thoughts. यज्ञं दधे सरस्वती (*yajñaṃ dadhe sarasvatī*) Sarasvati has received the sacrifice. महो अर्णः सरस्वती प्रचेतयति केतुना (*maho arṇaḥ sarasvatī pracetayati ketunā*) Sarasvati, by her banner, makes the great flood known. धियो विश्वा विराजति (*dhiyo viśvā virājati*) She rules over all thoughts.
+
+<!-- P3102794 -->
+(Rigveda Samhita 1-3-10, 10, 12)
+
+<!-- P3102795 -->
+This is the triplet addressed to the deity Sarasvati, that is, three verses.
+
+<!-- P3102796 -->
+उक्थिनो भवंति य एवं वेद (*ukthino bhavanti ya evaṃ veda*) Those who know thus become possessed of the hymn.
+
+<!-- P3102797 -->
+He praises the knowing: तस्य वेदितुः सर्वे ग्रहाः शस्त्रवंतो भवंति ग्रह-देवतास्तुष्यंतीत्यर्थः (*tasya vedituḥ sarve grahāḥ śastravanto bhavanti graha-devatāstuṣyantītyarthaḥ*) for that knower all the grahas become possessed of the shastra; the meaning is that the deities of the grahas are pleased.
+
+<!-- P3102798 -->
+In this Prauga shastra there are nine grahas in all. They are: Upamshu, Antaryama, Vayavya, Indravayava, Maitravaruna, Ashvina, Shukra, Manthi and Agrayana. The oblations made with these grahas belong to the Bahishpavamana and to the mantras of the Prauga shastra. The man who knows all these matters and acts accordingly becomes one who has duly recited the hymns of the respective grahas and deities.
+
+<!-- P3102799 -->
+English Translation
+
+<!-- P3102800 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये एकादशाध्यायस्य प्रथमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye ekādaśādhyāyasya prathamaḥ khaṇḍaḥ*) Thus ends the first section of the eleventh chapter, in the commentary on the Aitareya Brahmana, the Vedarthaprakasha of the Madhaviya, composed by the illustrious Sayanacharya.
+
+<!-- P3102801 -->
+Here the first section in the eleventh chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3102802 -->
+अथ एकादशाध्याये द्वितीयः खंडः (*atha ekādaśādhyāye dvitīyaḥ khaṇḍaḥ*) Now the second section in the eleventh chapter.
+
+<!-- P3102803 -->
+The second section in the eleventh chapter.
+
+<!-- P3102804 -->
+The meaning and explanation of the various parts of the Prauga shastra.
+
+<!-- P3102805 -->
+अन्याद्यं वा एतेनावरुंधे यत्रप्रउगमन्यान्या देवता प्रउगे शस्यतेऽन्यदन्यदुक्थं प्रउगे क्रियते (*anyādyaṃ vā etenāvarundhe yatrapraugamanyānyā devatā prauge śasyate 'nyadanyadukthaṃ prauge kriyate*) By this he wins food of various kinds; in the Prauga now one deity and now another is praised, and one hymn after another is made in the Prauga.
+
+<!-- P3102806 -->
+He praises the enjoined Prauga shastra: विहितं प्रउगशस्त्रं प्रशंसति—यदेतत्प्रउगाख्यं शस्त्रमस्ति तदेत- दत्तं योग्यस्यान्नस्य साधनमतस्तेनान्नं प्राप्नोति (*vihitaṃ praugaśastraṃ praśaṃsati—yadetatpraugākhyaṃ śastramasti tadeta- dattaṃ yogyasyānnasya sādhanamatastenānnaṃ prāpnoti*) this shastra called Prauga is the means of fitting food; therefore by it he obtains food. यस्मादस्मिन्शस्त्रे पृथ- गेव देवता शस्यते (*yasmādasminśastre pṛtha- geva devatā śasyate*) Since in this shastra a separate deity is praised each time, प्रथमतृचे केवलो वायुर्द्वितीयस्मिन्निंद्रवायू तृतीयस्मि मित्रावरुणादिर्देवताभेदः (*prathamatṛce kevalo vāyurdvitīyasminnindravāyū tṛtīyasmi mitrāvaruṇādirdevatābhedaḥ*) in the first triplet Vayu alone, in the second Indra and Vayu, in the third Mitra and Varuna, and so on, there is a difference of deities. यथैव देवता भिद्यते तथैतस्मिन्श- स्त्रेऽन्यदन्यदुक्थं वायवायाहींद्रवायू इत्यादिकं परस्परविलक्षणं शस्त्रांगं क्रियते (*yathaiva devatā bhidyate tathaitasminśa- stre 'nyadanyadukthaṃ vāyavāyāhīndravāyū ityādikaṃ parasparavilakṣaṇaṃ śastrāṅgaṃ kriyate*) Just as the deity differs, so in this shastra one hymn after another, Vayav ayahi, Indravayu and so on, a part of the shastra differing from each other, is made. तस्मादोदनशाकसूपादिविलक्षणभक्ष्यभोज्यलेह्यपेय- चोष्यसाम्यादन्नाद्यहेतुत्वं युक्तं (*tasmādodanaśākasūpādivilakṣaṇabhakṣyabhojyalehyapeya- coṣyasāmyādannādyahetutvaṃ yuktaṃ*) Therefore, by likeness to the varied things to be chewed, eaten, licked, drunk and sucked, such as boiled rice, vegetables and soup, it is fitting that it should be the cause of food and the like.
+
+**Progress note:** Done through PDF page 806
