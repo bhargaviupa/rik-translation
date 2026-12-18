@@ -1,0 +1,80 @@
+[P3102935]
+Thereafter he prescribes the anuvashatkara mantra to be recited: ⟦ತತ ಊರ್ಧ್ವಂ ಪಠನೀಯಮನುವಷಟ್ಕಾರಮಂತ್ರಂ ವಿಧತ್ತೇ — ಸೋಮಸ್ಯಾಗ್ನೇ ವೀಹೀತ್ಯಯಂ ಮಂತ್ರೋsನುವಷಟ್ಕಾರಸ್ತಂ ಪಠೇತ್⟧ the mantra "Somasyagne vihi" is the anuvashatkara; he should recite it. ⟦ತತ್ರ ಲೋಕೇsದಃ ಕಿಂಚಿದಿದಂ ನಿದರ್ಶನಮಸ್ತಿ⟧ There is in the world an illustration of this. ⟦ಕಥಮಿತಿ ತದುಚ್ಯತೇ⟧ How? That is stated. ⟦ಯಥಾ ಮನುಷ್ಯಾಃ ಸ್ವಕೀಯಾನಶ್ವಾನ್ವಾ ಸ್ವಕೀಯಾ ಗಾವಾ ಪುನರಭ್ಯಾಕಾರಂ ಪೌಃಪುನ್ಯೇನ ತೃಣೋದಕಾದಿಭಿರಭಿಮುಖೀಕೃತ್ಯಾಭಿಮುಖೀಕೃತ್ಯ ತರ್ಪಯಂತಿ ಕಂಡೂಯನೇನ ಪ್ರಿಯಶಬ್ದೇನ ವಾ ಲಾಲಯಿತ್ವಾ ಯಥೇಷ್ಟಘಾಸಂ ಪ್ರಯಚ್ಛಂತಿ⟧ Just as men satisfy their own horses or their own cows again and again, repeatedly turning them toward the food with grass, water and the like, and, caressing them by scratching or with kind words, give them fodder as they wish; ⟦ಏವಮೇವೈತೇನಾನುವಷಟ್ಕಾರೇಣ ಪುನಃಪುನರ್ದೇವತಾ ಅಭಿಮುಖೀಕೃತ್ಯ ಯಜಮಾನೋ ಹವಿಷಾ ತರ್ಪಯತಿ⟧ even so, by this anuvashatkara, the sacrificer, turning the deities toward him again and again, satisfies them with the oblation.
+
+[P3102936]
+Now the meaning of the anuvashatkara is explained. In worldly practice, people place food such as grass before horses, cows and other animals so that they eat, and caress them with kind words; so, since the oblation must be offered to the deities through Agni,
+
+[P3102937]
+⟦ಅಗ್ನೇ ವೀಹಿ ಪುರೋಡಾಶಮಾಹುತಂ ತಿರೋಅಹ್ನ್ಯಂ । ಸಹಸಃ ಸೂನುರಸ್ಯಧ್ವರೇ ಹಿತಃ⟧ O Agni, partake of the purodasha offered, kept over from the day before; you, son of strength, are placed in the sacrifice. (Rigveda Samhita 3-28-3) Or: ⟦ಅಗ್ನೇ ವೀಹಿ ಹವಿಷಾ ಯಕ್ಷಿ ದೇವಾಂಸ್ತ್ವಧ್ವರಾ ಕೃಣುಹಿ ಜಾತವೇದಃ⟧ O Agni, partake; with the oblation worship the gods; make the sacrifices, O Jatavedas. (Rigveda Samhita 3-17-3)
+
+[P3102938]
+this rik must be recited. O Agni, eat this oblation or purodasha, or drink this Soma juice. This rik, whose meaning is "convey to the deities this oblation offered in you through the offering", must be recited for the pleasure of the deities. This is called the anuvashatkara.
+
+[P3102939]
+⟦ಇಮಾನೇವಾಗ್ನೀನುಪಾಸತ ಇತ್ಯಾಹುರ್ಧಿಷ್ಣ್ಯಾನಥ ಕಸ್ಮಾತ್ಪೂರ್ವಸ್ಮಿನ್ನೇವ ಜುಹ್ವತಿ ಪೂರ್ವಸ್ಮಿನ್ವಷಟ್ಕುರ್ವಂತೀತಿ⟧ They say: "They wait upon just these fires, the dhishnya fires; then why do they offer only in the former one, and perform the vashat only in the former one?" ⟦ಯದೇವ ಸೋಮಸ್ಯಾಗ್ನೇ ವೀಹೀತ್ಯನುವಷಟ್ಕರೋತಿ ತೇನ ಧಿಷ್ಣ್ಯಾನ್ಪ್ರೀಣಾತಿ⟧ Because he performs the anuvashat with "Somasyagne vihi", thereby he pleases the dhishnya fires.
+
+[P3102940]
+To praise the anuvashatkara he raises an objection: ⟦ಅನುವಷಟ್ಕಾರಪ್ರಶಂಸಾರ್ಥಂ ಚೋದ್ಯಮುದ್ಭಾವಯತಿ — ಸೋಮಮಧ್ಯವರ್ತಿಷು ಧಿಷ್ಣ್ಯೇಷ್ವಾಗ್ನೀಧ್ರಾದ್ಯಗ್ನಯೋ ಯೇ ವಿಹಿತಾನಗ್ನೀನೃತ್ವಿಜಃ ಸಮೀಪೇ ಸ್ಥಿತ್ವೋಪಾಸತ ಏವ ಸೇವಂತ ಏವ ಕೇವಲಂ ನ ತು ತೇಷು ಜುಹ್ವತಿ ನಾಪಿ ವಷಟ್ಕುರ್ವಂತಿ⟧ In the dhishnya hearths situated among the Soma vessels, the prescribed fires beginning with the Agnidhra fire, the priests only wait upon and serve, standing near them; they do not offer in them, nor do they perform the vashat. ⟦ಪೂರ್ವಸ್ಮಿನ್ನೇವೋತ್ತರವೇದಿಸ್ಥಿತೇsಗ್ನಾವೃತ್ವಿಜೋ ಜುಹ್ವತಿ ಚ ತತ್ರೈವ ವಷಟ್ಕುರ್ವಂತಿ ಚ⟧ In the former fire alone, which stands on the uttaravedi, the priests offer, and there alone they perform the vashat. ⟦ಅಥೈವಂ ಸತಿ ಧಿಷ್ಣ್ಯಗತಾನಾಮಗ್ನೀನಾಂ ಪ್ರೀತಿರ್ನಾಸ್ತಿ⟧ This being so, the fires in the dhishnyas have no gratification. ⟦ಕಸ್ಮಾದೇವಂ ವೈಷಮ್ಯಂ ಕ್ರಿಯತ ಇತಿ ಚೋದ್ಯವಾದಿನ ಆಹುಃ⟧ "Why is such unequal treatment made?" say those who raise the objection. ⟦ತತ್ರೋತ್ತರಂ ದರ್ಶಯತಿ—ಹೇsಗ್ನ ಇತಿ ಜಾತ್ಯಾಕಾರೇಣಾಗ್ನಿಂ ಸಂಬೋಧ್ಯ ಸೋಮಸ್ಯ ಸೋಮರಸಂ ವೀಹಿ ಪಿಬೇತ್ಯೇವಂ ಮಂತ್ರೇಣ ಹೋತಾನುವಷಟ್ಕರೋತೀತಿ ಯದಸ್ತಿ ತೇನ ಧಿಷ್ಣ್ಯಾನಗ್ನೀನ್ಹೋತಾ ತರ್ಪಯತಿ⟧ He shows the answer to that: addressing Agni by the generic form "O Agni", the Hotri performs the anuvashat with the mantra "drink the Soma juice of Soma"; because of this, the Hotri satisfies the dhishnya fires. ⟦ತಸ್ಮಾನ್ನ ವೈಷಮ್ಯಂ⟧ Therefore there is no inequality.
+
+[P3102941]
+To praise the anuvashatkara, a matter is explained here. Some ask thus: there is one fire (hearth) on the uttaravedi, and the other fire hearths called dhishnya also stand near the Soma. **NOTE**{ಸೋಮಧ ಸಮೀಪದಲ್ಲಿಯೇ: "Somadha" appears to be a fragment; translated as "the Soma".} Near these many other priests sit and praise the fire with mantras and the like. But as said before, the priests offer all the oblations belonging to the deities only in the fire on the uttaravedi. They offer the vashatkara also in that fire alone. Although they sit near the dhishnya and other fires, they offer no oblations in those dhishnya and other fires. Is it right to do so? Is it right to show partiality or inequality between the fire on the uttaravedi and the dhishnya fires? So they object. The answer to this is given: when performing the anuvashatkara, the oblation is offered with the prayer "Agne vihi", that is, "O Agni, eat this Soma". That is, when performing the anuvashatkara, without pointing to and naming either the fire on the uttaravedi or the dhishnya fires, one merely addresses "O Agni, drink the Soma juice". By this, the fire on the uttaravedi alone was not specifically addressed. The anuvashatkara mantra was spoken as addressed to all the fires (the dhishnya fires also). Therefore inequality was not shown to any one of the fires. All the fires remain well pleased: thus the answer to the objection is given.
+
+[P3102942]
+⟦ಅಸಂಸ್ಥಿತಾನ್ಸೋಮಾನ್ ಭಕ್ಷಯಂತೀತ್ಯಾಹುರ್ಯೇಷಾಂ ನಾನುವಷಟ್ಕರೋತಿ ಕೋ ನು ಸೋಮಸ್ಯ ಸ್ವಿಷ್ಟಕೃದ್ಭಾಗ ಇತಿ⟧ They say: "They eat Soma that is not completed, for which he does not perform the anuvashat; what then is the Svishtakrit portion of the Soma?"
+
+[P3102943]
+**NOTE**{ಲೈನ್ "102 A" before the text is a stray printed mark.} ⟦ಯದ್ವಾವ ಸೋಮಸ್ಯಾಗ್ನೇ ವೀಹೀತ್ಯನುವಷಟ್ಕರೋತಿ ತೈನೈವ ಸಂಸ್ಥಿತಾನ್ಸೋಮಾನ್ಭಕ್ಷಯಂತಿ ಸ ಉ ಏವ ಸೋಮಸ್ಯ ಸ್ವಿಷ್ಟಕೃದ್ಭಾಗೋ ವಷಟ್ಕರೋತಿ⟧ Because he performs the anuvashat with "Somasyagne vihi", by that very act they eat Soma that is completed; that itself is the Svishtakrit portion of the Soma; he performs the vashat.
+
+[P3102944]
+To praise it in another way, he raises two further objections: ⟦ಪ್ರಕಾರಾಂತರೇಣ ಪ್ರಶಂಸಿತುಂ ಪುನಶ್ಚೋದ್ಯದ್ವಯಮುದ್ಭಾವಯತಿ—ಯೇಷಾಂ ದ್ವಿದೇವತ್ಯಗ್ರಹಾಣಾಮರ್ಥೇ ಹೋತಾ ನಾನುವಷಟ್ಕರೋತಿ ತೇ ದ್ವಿದೇವತ್ಯಾಃ ಸೋಮಾ ಅಸಂಸ್ಥಿತಾ ಅಸಮಾಪ್ತಾ ದೇವತಾರ್ಥಹೋಮಸ್ಯಾಸಮಾಪ್ತೇಃ ಕಥಮೃತ್ವಿಜಸ್ತಾನ್ದ್ವಿದೇವತ್ಯಾನ್ಭಕ್ಷಯಂತೀತ್ಯೇಕೇ ಚೋದ್ಯಮಾಹುಃ⟧ For those cups of the two-deity graha for which the Hotri does not perform the anuvashat, those Soma of the two deities are not completed, not finished, since the offering for the deities is not finished; how then do the priests eat those of the two deities? So some state the objection. ⟦ದರ್ಶಪೂರ್ಣಮಾಸಾದಿಷು ಸ್ವಿಷ್ಟಕೃದ್ಭಾಗೇನ ತತಃ ಪೂರ್ವೇಷಾಂ ಹವಿಷಾಂ ಸಂಸ್ಕಾರೋ ಭವತಿ⟧ In the Darsha-Purnamasa and other sacrifices, by the Svishtakrit portion the preceding oblations are made complete. ⟦ತತಃ ಸೋಮಸ್ಯಾಪಿ ಸಂಸ್ಕಾರಾಯ ಕೋ ನಾಮು ಸ್ವಿಷ್ಟದೃದ್ಭಾಗ ಇತಿ ದ್ವಿತೀಯಂ ಚೋದ್ಯಂ⟧ Then, for the completion of the Soma also, what is the Svishtakrit portion? This is the second objection. ⟦ತತ್ರೋತ್ತರಮಾಹ—ಮಂತ್ರೇ ಸೋಮಸ್ಯೇತಿ ಜಾತಿಮಾತ್ರಮುದ್ದಿಶ್ಯಾನುವಷಟ್ಕರೋತೀತಿ ಯದೇವಾಸ್ತಿ ತೇನೈವಾನುವಷಟ್ಕಾರರಹಿತಾ ದ್ವಿದೇವತ್ಯಾದಯಃ ಸರ್ವೇ ಸೋಮಾಃ ಸಂಸ್ಥಿತಾಃ ಸಮಾಪ್ತಾಸ್ತಸ್ಮಾತ್ಸಂಸ್ಥಿತಾನೇವ ದ್ವಿದೇವತ್ಯಾನೃತ್ವಿಜೋ ಭಕ್ಷಯಂತಿ⟧ The answer to this he states: since in the mantra he performs the anuvashat indicating only the class "of Soma", by that very act all the Soma, those of the two deities and the rest, that lack the anuvashat, are completed, finished; therefore the priests eat only completed Soma of the two deities. ⟦ಸ ಉ ಏವ ಯಥೋಕ್ತೋsನುವಷಟ್ಕಾರ ಏವ ಸೋಮಸ್ಯ ಸ್ವಿಷ್ಟಕೃದ್ಭಾಗೋsತೋ ವಷಟ್ಕರೋತಿ⟧ That very anuvashatkara, as stated, is the Svishtakrit portion of the Soma; hence he performs the vashat. ⟦ಉಕ್ತಸ್ಯ ಸರ್ವಸ್ಯ ಪ್ರಯೋಜನಸ್ಯ ಸಿದ್ಧ್ಯರ್ಥಮನುವಷಟ್ಕುರ್ಯಾದಿತ್ಯರ್ಥಃ⟧ The meaning is: he should perform the anuvashat for the accomplishment of all the purposes stated.
+
+[P3102945]
+The above subject is explained with praise in another way. In the matter of the two-deity grahas in these Prauga shastra mantras, the Hotri does not perform the vashatkara. The Soma connected with those two deities is not completely prepared; that is, the offering is not finished. Therefore, since the preparation of the offering is not complete, how can the priests eat that two-deity offering? So some raise an objection. This is the first objection. In the Darsha-Purnamasa and other sacrifices, before the Svishtakrit offering, the preparation of the oblations has been made. There is no obstacle to making the Svishtakrit offering with an oblation that has been prepared. But here, since the preparation of the Soma offerings has not been made, how can the Svishtakrit offering be made with Soma juice that has no such preparation? So they object. This is the second objection. Now the answers to these are given: in the mantra, without expressing any particular object, they perform the anuvashatkara of Soma with "Agne vihi". When the anuvashatkara is performed in this way, the Soma meant for this anuvashatkara has not been prepared. Therefore it should be understood that all the remaining Soma connected with the two deities, which lack the anuvashatkara, have been completed by preparation. The priests eat these, and there is no harm in that. Although a separate preparation of the Soma juice is not made for the Svishtakrit offering, the anuvashatkara of the Soma itself is to be understood as the preparation. That is, by the anuvashatkara alone the preparation of the Soma is also done, and it is as if the Svishtakrit offering had been made. The Svishtakrit offering need not be made separately. The anuvashatkara alone suffices.
+
+[P3102946]
+English Translation
+
+[P3102947]
+⟦ಇತಿ ಶ್ರೀಮತ್ಸಾಯಣಾಚಾರ್ಯವಿರಚಿತೇ ಮಾಧವೀಯೇ ವೇದಾರ್ಥಪ್ರಕಾಶ ಐತರೇಯಬ್ರಾಹ್ಮಣಭಾಷ್ಯಸ್ಯ ಏಕಾದಶಾಧ್ಯಾಯೇ ಪಂಚಮಃ ಖಂಡಃ⟧ Thus ends the fifth section in the eleventh chapter of the Aitareya Brahmana commentary, the Light on the Meaning of the Veda, of the school of Madhava, composed by the venerable Sayanacharya.
+
+[P3102948]
+Here the fifth section in the eleventh chapter of the Aitareya Brahmana is concluded.
+
+[P3102949]
+⟦ಅಥ ಏಕಾದಶಾಧ್ಯಾಯೇ ಷಷ್ಠಃ ಖಂಡಃ⟧ Now the sixth section in the eleventh chapter.
+
+[P3102950]
+The sixth section in the eleventh chapter.
+
+[P3102951]
+[Explanation of the vashatkara and the meaning of its various parts]
+
+[P3102952]
+⟦ವಜ್ರೋ ವಾ ಏಷ ಯದ್ವಷಟ್ಕಾರೋ ಯಂ ದ್ವಿಷ್ಯಾತ್ತಂ ಧ್ಯಾಯೇದ್ವಷಟ್ಕರಿಷ್ಯಂಸ್ತಸ್ಮಿನ್ನೇವ ತಂ ವಜ್ರಮಾಸ್ಥಾಪಯತಿ⟧ The vashatkara is indeed a thunderbolt; one whom he hates, him he should meditate upon when about to perform the vashat; in that very man he hurls that thunderbolt.
+
+[P3102953]
+⟦ಅಥ ವಷಟ್ಕಾರಮಾಶ್ರಿತ್ಯೈವಾಭಿಚಾರಪ್ರಯೋಗ ಉಚ್ಯತೇ—ವಷಟ್ಕಾರಸ್ಯ ವಜ್ರರೂಪತ್ವಾತ್ತತ್ಕಾಲಧ್ಯಾನೇ ಚ ದ್ವೇಷ್ಯೇ ವಜ್ರಪ್ರಹಾರೋ ಭವತಿ⟧ Now a rite of hostile magic, depending on the vashatkara itself, is stated: because the vashatkara has the form of a thunderbolt, when one meditates at that moment upon the hated person, there is a stroke of the thunderbolt upon him.
+
+[P3102954]
+The vashatkara is a powerful weapon like the thunderbolt. If the sacrificer who performs the sacrifice has an enemy and desires to destroy him, then, when he offers the oblation with this vashatkara, meditating in his mind "let that enemy be destroyed" and making the offering, the vashatkara strikes and kills that enemy like the stroke of a thunderbolt.
+
+[P3102955]
+⟦ಷಳಿತಿ ವಷಟ್ಕರೋತಿ ಷಡ್ವಾ ಋತವಾ ಋತೂನೇವ ತತ್ಕಲ್ಪಯತ್ಯೃತೂನ್ಪ್ರತಿಷ್ಠಾಪಯತ್ಯೃತೂನ್ವೈ ಪ್ರತಿತಿಷ್ಠತ ಇದಂ ಸರ್ವಮನು ಪ್ರತಿತಿಷ್ಠತಿ ಯದಿದಂ ಕಿಂಚ⟧ He performs the vashat with "shat"; the seasons are six; thereby he arranges the seasons, he establishes the seasons; one who stands firm on the seasons, all this that exists stands firm after him.
+
+[P3102956]
+Now he praises the latter part of the vashatkara "vaushat": ⟦ಅಥ ವೌಷಡಿತ್ಯಸ್ಯ ವಷಟ್ಕಾರಸ್ಯೋತ್ತರಭಾಗಂ ಪ್ರಶಂಸತಿ—ಷಡಿತ್ಯನೇನ ಮಂತ್ರಭಾಗೇಣ ವಸಂತಾದಿಷಡೃತುಸಂಖ್ಯಯಾ ಬುದ್ಧಿಸ್ಥತ್ವಾದೃತೂನ್ಕಲ್ಪಯತಿ ಸ್ವಸ್ವಪ್ರಯೋಜನಸಮರ್ಥಾನ್ಕರೋತಿ⟧ by this part of the mantra, "shat", because the number of the six seasons beginning with spring is present in the mind, he arranges the seasons; he makes them capable of their respective purposes. ⟦ತಾವತರ್ತವೋ ವ್ಯಾಕುಲತಾಮಂತರೇಣ ಪ್ರತಿತಿಷ್ಠತಿ⟧ Those seasons stand firm without confusion.
+
+[P3102957]
+In the word "vaushat" there is the word "shat". Here "shat" means the six seasons. In one year there are six seasons. Therefore, if one offers the oblation with the vashatkara, he is as if satisfying the six seasons. Not only this: since he satisfies everything, he becomes victorious in all undertakings. This very matter will be explained in the next sentence.
+
+[P3102958]
+⟦ಪ್ರತಿತಿಷ್ಠತಿ ಯ ಏವಂ ವೇದ ತದು ಹ ಸ್ಮಾಹ ಹಿರಣ್ಯದನ್ಸ್ವೈದ ಏತಾನಿ ವಾ ಏತೇನ ಷಟ್ಪ್ರತಿಷ್ಠಾಪಯತಿ ದ್ಯೌರಂತರಿಕ್ಷೇ ಪ್ರತಿಷ್ಠಿತಾಂತರಿಕ್ಷಂ ಪೃಥಿವ್ಯಾಂ ಪೃಥಿವ್ಯಪ್ಸ್ವಪಃ ಸತ್ಯೇ ಸತ್ಯಂ ಬ್ರಹ್ಮಣಿ ಬ್ರಹ್ಮ ತಪಸೀತ್ಯೇತಾ ಏವ ತತ್ಪ್ರತಿಷ್ಠಾಃ ಪ್ರತಿತಿಷ್ಠಂತೀರಿದಂ ಸರ್ವಮನು ಪ್ರತಿತಿಷ್ಠತಿ ಯದಿದಂ ಕಿಂಚ ಪ್ರತಿತಿಷ್ಠತಿ ಯ ಏವಂ ವೇದ⟧ He who knows thus stands firm. Hiranyadan Vaida said this: by this he establishes these six; the sky is established in the atmosphere, the atmosphere in the earth, the earth in the waters, the waters in truth, truth in Brahman, Brahman in austerity; these are the foundations, which stand firm; all this that exists stands firm after them; he who knows thus stands firm.
+
+[P3102959]
+To confirm the meaning of that establishment, he cites the words of an authoritative person: ⟦ತತ್ಪ್ರತಿಷ್ಠಾರ್ಥಂ ಪ್ರಾಮಾಣಿಕಪುರುಷವಚನೋದಾಹರಣೇನ ದೃಢಯತಿ—ಹಿರಣ್ಯಮಯೀ ದಂತಾ ಯಸ್ಯಾಸೌ ಹಿರಣ್ಯದರ್ದ⟧ he whose teeth are golden is Hiranyadan. **NOTE**{ಹಿರಣ್ಯದರ್ದ: the Kannada ends in "darda", while the text has "dan"; the question is whether this is a misprint.} ⟦ಬಿದಸ್ಯ ಪುತ್ರೋ ಬೈದಃ ತಾದೃಶೋ ಮುನಿಸ್ತದು ಹ ತದೇವ ವಚನಮಾಹ ಸ್ಮ⟧ The son of Bida is Baida; such a sage said that very statement. ⟦ಕಿಂ ವಚನಮಿತಿ ತದುಚ್ಯತೇ⟧ What statement? That is told. ⟦ಏತಾನ್ಯೇವ ದ್ಯುಲೋಕಾದೀನಿ ಬ್ರಹ್ಮಾಂತಾನಿ ಷಟ್ಸ್ಥಾನಾನಿ ಯಾನಿ ಸಂತ್ಯೇತಾನ್ಯೇವೈತೇನ ವಷಟ್ಕಾರೇಣ ಹೋತಾ ಪ್ರತಿಷ್ಠಾಪಯತಿ⟧ These very six places, beginning with the heavenly world and ending with Brahman, that exist, these the Hotri establishes by this vashatkara. ⟦ತತ್ರ ದ್ಯುಲೋಕಸ್ಯಾದಧಸ್ತಾದಂತರಿಕ್ಷಂ ತಸ್ಮಾದಂತರಿಕ್ಷೇ ದ್ಯುಲೋಕ ಆಶ್ರಿತಃ⟧ There, below the heavenly world is the atmosphere; therefore the heavenly world rests on the atmosphere. ⟦ತಚ್ಚಾಂತರಿಕ್ಷಂ ಪೃಥಿವ್ಯಾಮಾಶ್ರಿತಂ⟧ And that atmosphere rests on the earth. ⟦ಪೃಥಿವೀ ಚಾಧೋವರ್ತಿನೀಷ್ವಪ್ಸ್ವಾಶ್ರಿತಾ⟧ And the earth rests on the waters that lie below. ⟦ಆಪಶ್ಚ ಸತ್ಯೇ ಸಮಾಶ್ರಿತಾಃ⟧ And the waters rest on truth, ⟦ಜನೇಷು ಸತ್ಯವಾದಿಷು ಸತ್ಸು ಯಥಾಕಾಲಂ ವೃಷ್ಟಿಸಂಭವಾತ್⟧ because when people are truthful, rain occurs in due season. ⟦ಸತ್ಯಂ ಬ್ರಹ್ಮಣಿ ವೇದೇ ಪ್ರತಿಷ್ಠಿತಂ⟧ Truth is established in Brahman, the Veda; ⟦ಈದೃಶಮಾಚರಣಂ ಸತ್ಯಮಿತಿ ವೇದೇನೈವಾವಗಮಾತ್⟧ because that such conduct is truth is known from the Veda alone. ⟦ವೇದಸ್ತಪಸಿ ವಷಟ್ಕಾರಮಂತ್ರಾನುಷ್ಠಾನರೂಪೇ ಪ್ರತಿಷ್ಠಿತಃ⟧ The Veda is established in austerity, which has the form of performing the vashatkara mantra; ⟦ವೇದಸ್ಯಾನುಷ್ಠಾನಪ್ರತಿಪಾದನಾರ್ಥತ್ವಾತ್⟧ because the Veda exists to teach performance. ⟦ಇತ್ಯನೇನ ಪ್ರಕಾರೇಣೈತಾ ದ್ಯುಲೋಕಾದಯ ಏವ ಯಥಾವತ್ತೇನ ವಷಟ್ಕಾರೇಣ ಯದಾ ಪರಸ್ಪರಪ್ರತಿಷ್ಠಿತಾ ಭವಂತಿ ತದಾನೀಂ ಪ್ರತಿಷ್ಠಾರೂಪಾಸ್ತಾಃ ಪೃಥಿವ್ಯಾದ್ಯಾ ಏಕೈಕತ್ರ ಪ್ರತಿಷ್ಠಿತಾಸ್ಸಂತಿ⟧ In this way, when these very worlds, the heavenly world and the rest, become mutually established through that vashatkara as it should be, then those, the earth and the rest, having the form of foundations, are established each in another. ⟦ತಾ ಅನು ಪಶ್ಚಾದ್ಯದಿದಂ ಕಿಂಚ ಜಗದಸ್ತಿ ತತ್ಸರ್ವಂ ಪ್ರತಿತಿಷ್ಠತಿ⟧ After them, all this world that exists stands firm. ⟦ಯ ಏವಂ ವೇದಿತಾ ಸ ಚ ಪ್ರತಿತಿಷ್ಠತಿ⟧ And he who knows thus also stands firm.
+
+[P3102960]
+The son of the sage Bida, whose rows of teeth were of gold, has spoken thus in this matter: by the vashatkara the Hotri establishes the six places beginning with the heavenly world and ending with Brahman. That is, since below heaven is the atmosphere, heaven is as if upon the atmosphere. Likewise the atmosphere is established on the earth, the earth on the water that lies below, and the water on truth. If people are truthful, rain falls in due season. Therefore it is said that water is established in truth. That truth is established in Brahman (the Veda), and Brahman in austerity in the form of the vashatkara. Therefore it must be understood that the whole world rests on the vashatkara. The man who knows this becomes as if he had conquered everything.
+
+[P3102961]
+⟦ವೌಷಳಿತಿ ವಷಟ್ಕರೋತ್ಯಸೌ ವಾವ ವಾವೃತನಃ ಷಳೇತಮೇವ ತದೃತುಷ್ವಾದಧಾತ್ಯೃತುಷು ಪ್ರತಿಷ್ಠಾಪಯತಿ ಯಾದೃಗಿವ ವೈ ದೇವೇಭ್ಯಃ ಕರೋತಿ ತಾದೃಗಿವಾಸ್ಮೈ ದೇವಾಃ ಕುರ್ವಂತಿ⟧ He performs the vashat with "vaushal"; this indeed is the "va" of the seasons; "shal", this he places in the seasons, establishes in the seasons; as he does for the gods, so the gods do for him.
