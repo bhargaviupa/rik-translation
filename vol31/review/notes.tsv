@@ -156,3 +156,6 @@ P3101708	the numeral and letter "೫೬ A" stands in the middle of the paragraph
 P3101716	ತದ್ವಾಸ್ಯ ್ರಜಂ the letters are broken here, so the sentence is given in English only; please check it
 P3101795	At the end of this paragraph the Kannada text carries a printed English passage: "English Translation (The Ceremony of Anointing the Sacrificial Post) The Adhvaryu says (to the Hotar) ... Uchhrayasva &c. (3,8,3) ... This (verse) is", breaking off; it is already English and has not been translated again; question: keep or drop it?
 P3101822	ends mid-sentence at the page break, ಅಗ್ನೀಷೋಮೀಯಪಶುವಿನ ಹೋಮ 61 A: the stray 61 A looks like a page mark
+P3101838	ಪ್ರೈಷಮಂತ್ರದಿಂದ --- 62 A ನಿರ್ದೇಶಿಸುವನು: the stray "--- 62 A" inside the sentence looks like a page mark
+P3101838	ಕಾಠಕಸಂಹಿತೆ. ೫೩,೧೩: the number differs from the earlier reference to this Samhita; question whether the number is right
+P3101838	ಸಮಿದ್ಧ್ಃ ಪ್ರೇಷ್ಯೇತಿ: the first word of the sutra is a broken letter group
