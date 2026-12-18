@@ -11652,4 +11652,98 @@ He explains the two verses "rakamaham". Because the word "rakam" stands at the b
 <!-- P3103785 -->
 I pray to and call, with excellent praise, the goddess Raka, worthy of excellent invocation. May that goddess, possessed of excellent wealth, hear our call. May she of herself know our desire. As a torn garment is mended by stitching with a needle, may she weave the work of begetting sons with her unbroken favour. May she give a son who is valiant, rich in wealth and praiseworthy.
 
-**Progress note:** Done through PDF page 1045
+<!-- done W0216 (PDF pp. 1045-1050) -->
+<!-- P3103786 -->
+Some special points regarding this verse will be stated. In the offering called Patnisamyaja, before the fire-offering of the Grihapati, an offering must be made addressed to the deities Raka and Sinivali. In the Raka offering this verse "rakamaham" and the verse following it, "yaste rake", are to be used as the yajya and purorucha (puronuvakya) mantras; this is set out by the sutra of the Ashvalayana Shrauta Sutra राकामहं सिनीवालि कुहूमहमिति द्वे द्वे याज्यासुवाक्ये (*rākāmahaṃ sinīvāli kuhūmahamiti dve dve yājyāsuvākye*) (Ashvalayana Shrauta Sutra 1-10), "rakamaham, sinivali, kuhumaham: in each case two, yajya and suvakya". And among the mantras with the Maruts as deity, that these verses are to be recited as dhayya mantras is set out by the sutra of the Ashvalayana Shrauta Sutra राकामहमिति द्वे (*rākāmahamiti dve*) (Ashvalayana Shrauta Sutra 5-20), "rakamaham, the two".
+
+<!-- P3103787 -->
+In this verse and in the verse that follows it, the deity Raka is praised. Raka: संपूर्णचंद्रा पौर्णमासी (*sampūrṇacandrā paurṇamāsī*) the full-moon night with the complete moon. The night lit by the full moon is commonly called Purnima in the world. This is what is called Raka. सुहवां सुष्टुती अहं हुवे (*suhavāṃ suṣṭutī ahaṃ huve*) I call her of good invocation with fair praise. स्वाह्वानां आह्वानप्रयोजनकारिणीं शोभनया स्तुत्या अहमाह्वयामि (*svāhvānāṃ āhvānaprayojanakāriṇīṃ śobhanayā stutyā ahamāhvayāmi*) She of good call, who fulfils the purpose of the call: I call her with fair praise. The sacrificer says: since this goddess fulfils the wishes of those who call upon her, I shall call this goddess with excellent praise.
+
+<!-- P3103788 -->
+The word सुभगा (*subhagā*) is taken to mean one who has excellent wealth: may this goddess of excellent wealth hear the sacrificer's call; after hearing, त्मना बोधतु (*tmanā bodhatu*): may she of herself understand the purpose for which the sacrificer has called; अपः सूच्या अच्छिद्यमानया सीव्यतु (*apaḥ sūcyā acchidyamānayā sīvyatu*): may she favour so that the sacrificer's line is not cut off; वीरं शतदायं उक्थ्यं (*vīraṃ śatadāyaṃ ukthyaṃ*) पुत्रं ददातु (*putraṃ dadātu*): may she bestow a son who is valiant, abundantly rich or abundantly giving, and praiseworthy. This is the wish expressed.
+
+<!-- P3103789 -->
+अपः सूच्या अच्छिद्यमानया सीव्यतु (*apaḥ sūcyā acchidyamānayā sīvyatu*) May she weave the work. पुत्रोत्पादनलक्षणं कर्म सूचीस्थानीयया अविच्छन्नया अनुग्रहबुद्ध्या संतनोतु (*putrotpādanalakṣaṇaṃ karma sūcīsthānīyayā avicchannayā anugrahabuddhyā santanotu*) May she extend the work, characterised by the begetting of sons, with her unbroken favouring mind, which stands in the place of a needle. यथा वस्त्रादिकं सूच्या स्यूतं चिरं तिष्ठति एवमिदं करोतु (*yathā vastrādikaṃ sūcyā syūtaṃ ciraṃ tiṣṭhati evamidaṃ karotu*) As a garment or the like, stitched with a needle, lasts long, so may she make this. The word अपः (*apaḥ*) is stated by Yaska among the names of work (Ni. 2-2). Here it is explained as the work consisting in the begetting of sons. The meaning explained here is that the favour of the goddess Raka may last a long time, like a cloth sewn with a needle (as with a garment) and made durable.
+
+<!-- P3103790 -->
+The second verse, addressed to the deity Raka:
+
+<!-- P3103791 -->
+यास्ते राके सुमतयः सुपेशसो याभिर्ददासि दाशुषे वसूनि । ताभिर्नो अद्य सुमना उपागहि सहस्रपोषं सुभगे रराणा (*yāste rāke sumatayaḥ supeśaso yābhirdadāsi dāśuṣe vasūni | tābhirno adya sumanā upāgahi sahasrapoṣaṃ subhage rarāṇā*) O Raka, whatever fair thoughts of yours are of fair form, by which you give riches to the worshipper, with those today come to us kindly-minded, O fortunate one, giving a thousandfold increase. (Rigveda Samhita 2-32-5)
+
+<!-- P3103792 -->
+Its meaning is as follows: O goddess Raka of excellent wealth, whatever auspicious thoughts you have, of excellent form, and with which same favouring thoughts you give riches to the sacrificer who offers oblations, now, with those same thoughts, be gracious to us, being of benevolent mind and giver of increase of wealth in the thousands.
+
+<!-- P3103793 -->
+The special points of this verse: addressing the goddess by the word हे राके (*he rāke*) "O Raka", याभिः दाशुषे यजमानाय वसूनि अद्यताभिः सुमनाः उपागहि (*yābhiḥ dāśuṣe yajamānāya vasūni adyatābhiḥ sumanāḥ upāgahi*) याभिः मतिभिः हविर्दश्वते यजमानाय धनानि प्रयच्छसि ताभिः मतिभिः सहिता त्वं शोभनमना भूत्वा उपागच्छ (*yābhiḥ matibhiḥ havirdaśvate yajamānāya dhanāni prayacchasi tābhiḥ matibhiḥ sahitā tvaṃ śobhanamanā bhūtvā upāgaccha*) with the thoughts by which you give riches to the sacrificer who offers oblation, accompanied by those thoughts, being kindly-minded, come. Because this goddess is of auspicious mind toward those who perform sacrifice addressed to her, the prayer is made that, endowed with a mind that brings welfare to the sacrificers who offer her oblation, she may come to our sacrificial hall to bestow wealth; and this goddess is सुभगे सहस्रपोषं रराणा (*subhage sahasrapoṣaṃ rarāṇā*) शोभनधने सहस्रसंख्यातस्य धनस्य पुष्टिं ददती (*śobhanadhane sahasrasaṅkhyātasya dhanasya puṣṭiṃ dadatī*) O fortunate one, giving the increase of wealth numbering a thousand. Since this goddess has abundant wealth, she is addressed by the word "subhage", and her generosity is also described: she will bestow on those who serve her wealth by the thousand, that is, abundance. 129 ▲ पावीरवीं शंसति वाग्वै सरस्वती पावीरवी वाच्येव तद्वाचं दधाति (*pāvīravīṃ śaṃsati vāgvai sarasvatī pāvīravī vācyeva tadvācaṃ dadhāti*) He recites the Pavirava; Sarasvati is indeed speech; the Pavirava is Sarasvati; with speech itself he places speech there. **NOTE**
+
+<!-- P3103794 -->
+पावीरवी कन्येत्यैतामृचं विधत्ते (*pāvīravī kanyetyaitāmṛcaṃ vidhatte*) He ordains the verse "pavirava kanya". योयं वागभिमानिनी सरस्वती देवता सैव पावस्य शोधस्य हेतुत्वात्पावीरवी (*yoyaṃ vāgabhimāninī sarasvatī devatā saiva pāvasya śodhasya hetutvātpāvīravī*) This Sarasvati, the deity presiding over speech, is Pavirava because she is the cause of purity, of cleansing. तस्याः एन वाच्यैव देवता-यां मंत्ररूपायां वाचं स्थापयति (*tasyāḥ ena vācyaiva devatā-yāṃ mantrarūpāyāṃ vācaṃ sthāpayati*) With her speech itself, in the deity, he places speech in the form of a mantra.
+
+<!-- P3103795 -->
+So far the matter of the deity Raka, the sister of the gods, has been explained. Now he will explain the verse "pavirava (Sarasvati) kanya" (Rigveda Samhita 6-49-2). The goddess Sarasvati, deity presiding over speech, is praised in this verse. Pavirava means one whose speech is purifying. By reciting this verse it is as if speech in the form of a mantra were placed in the deity. The verse and its meaning are explained here:
+
+<!-- P3103796 -->
+पावीरवी कन्या चित्रायुः सरस्वती वीरपत्नी धियं धात् । ग्नाभिरच्छिद्रं शरणं सजोषा दुराधर्षं गृणते शर्म यंसत् (*pāvīravī kanyā citrāyuḥ sarasvatī vīrapatnī dhiyaṃ dhāt | gnābhiracchidraṃ śaraṇaṃ sajoṣā durādharṣaṃ gṛṇate śarma yaṃsat*) May the Pavirava maiden, of wondrous life, Sarasvati, wife of heroes, bestow insight; together with the divine women may she, of one accord, grant to the singer a shelter without flaw, a refuge hard to assail. (Rigveda Samhita 6-49-2)
+
+<!-- P3103797 -->
+Its meaning is: may the goddess Sarasvati, who purifies, of lovely form, possessed of food of many kinds, protector of heroes, grant us understanding that teaches the rites. May that same Sarasvati, in company with the wives of the gods, grant to me, the praiser, a house and happiness that are free of flaws and cannot be struck down by enemies.
+
+<!-- P3103798 -->
+तदाहुर्यामीं पूर्वां शंसेत् पित्र्यामिति (*tadāhuryāmīṃ pūrvāṃ śaṃset pitryāmiti*) They say: "He should recite the Yamya first, then the Pitrya." यामीमेव पूर्वां शंसेदिमं यमु प्रस्तरमा हि सीदेति राज्ञो वै पूर्वपेयं तस्माद्यामीमेव पूर्वं शंसेत् (*yāmīmeva pūrvāṃ śaṃsedimaṃ yamu prastaramā hi sīdeti rājño vai pūrvapeyaṃ tasmādyāmīmeva pūrvaṃ śaṃset*) He should recite the Yamya first, "imam yama prastaram a hi sida"; for the first drink belongs to the king; therefore he should recite the Yamya first.
+
+<!-- P3103799 -->
+अत्र विचारमवतारयति (*atra vicāramavatārayati*) Here he introduces a discussion. इमं यमु प्रस्तरमित्येषा यमुदेवताकत्वाद्याम्योदीरतामुपर इत्येषा पितृदेवताकत्वात्पित्र्या (*imaṃ yamu prastaramityeṣā yamudevatākatvādyāmyodīratāmupara ityeṣā pitṛdevatākatvātpitryā*) The verse "imam yamu prastaram" is Yamya because it has Yamu as deity; the verse "udiratam upara" is Pitrya because it has the Fathers as deity. उभयोः पौर्वापर्यकारणस्यानिश्चयाद्विचारस्तदर्थाप्तिः (*ubhayoḥ paurvāparyakāraṇasyāniścayādvicārastadarthāptiḥ*) Since the reason for the order of the two is not settled, there is a discussion, for the sake of obtaining it. तत्र निर्णयं दर्शयति (*tatra nirṇayaṃ darśayati*) There he shows the decision. यमो हि राजा (*yamo hi rājā*) For Yama is king. यमुः पितृाणां राजेति श्रुत्यंतरात् (*yamuḥ pitṛāṇāṃ rājeti śrutyantarāt*) Yamu is the king of the Fathers, from another sacred text. राज्ञश्च प्रथमुपानं युक्तं (*rājñaśca prathamupānaṃ yuktaṃ*) And the first drink of a king is fitting.
+
+<!-- P3103800 -->
+A point has to be discussed here. Here the verse इमं यमुप्रसक्तं (*imaṃ yamuprasaktaṃ*) (Rigveda Samhita 10-14-4) has Yamu as deity, that is, it is addressed to Yama. This is the first verse. The verse उदीरतामुवरः (*udīratāmuvaraḥ*) (Rigveda Samhita 10-13-1) has the Fathers as deity. To show that there is a difference of opinion as to which of these two verses is to be said first and which afterwards, the pluti sign 3 has been added and recited here. The decision on this he states right here. यामीमेव पूर्वां शंसेत् (*yāmīmeva pūrvāṃ śaṃset*) "He should recite the Yamya first" means that the verse "imam yama prastaram a hi sida", which has Yama as deity, is to be recited first. For यमः पितृणां राजा (*yamaḥ pitṛṇāṃ rājā*) Yama is the king of the Fathers, and since the god Yama is said to be king of the divine Fathers, it is fitting to give first place to one who is king. This verse and its meaning:
+
+<!-- P3103801 -->
+इमं यम प्रस्तरमा हि सीदांगिरोभिः पितृभिः संविदानः । आ त्वा मंत्राः कविशस्ता वहंत्वेना राजन्हविषा मादयस्व (*imaṃ yama prastaramā hi sīdāṅgirobhiḥ pitṛbhiḥ saṃvidānaḥ | ā tvā mantrāḥ kaviśastā vahantvenā rājanhaviṣā mādayasva*) O Yama, sit on this spread of sacred grass, in accord with the Angirases, the Fathers; let mantras recited by the sages bring you here; O king, rejoice with this oblation. (Rigveda Samhita 10-14-4)
+
+<!-- P3103802 -->
+O god Yama, in company with the Fathers called Angirases, sit on this seat on which sacred grass has been widely spread. May the praise-mantras recited by the sages bring you here. O Yama, the lord, being pleased with these oblations, gladden the sacrificer.
+
+<!-- P3103803 -->
+Special points: in the offering made to Yama in the Mahapitriyajna, that the verse इमं यम (*imaṃ yama*) and the verse following it are to be recited as anuvakya mantras is set out by the sutra of the Ashvalayana Shrauta Sutra इमं यम प्रस्तर मा हि सीदेति द्वे (*imaṃ yama prastara mā hi sīdeti dve*) (Ashvalayana Shrauta Sutra 2-19), "imam yama prastara ma hi sida: the two". It was said earlier, in a sutra sentence, that this mantra is also to be recited as a dhayya mantra in the Agnimaruta shastra mantras.
+
+<!-- P3103804 -->
+प्रस्तरं-विस्तीर्णं यज्ञविशेषं (*prastaraṃ-vistīrṇaṃ yajñaviśeṣaṃ*) Prastara: extended, a special kind of sacrifice. The meaning is: come and sit in this sacrifice that is being performed at length, or come and sit on the sacred grass called barhis spread in this sacrifice as a seat.
+
+<!-- P3103805 -->
+O god Yama, in this sacrifice now being performed for you, the priests are reciting mantras and invoking you. Hearing their invocation, graciously come to this our sacrifice with the Angirases and the Fathers, sit on the seat of sacred grass prepared here, and, being pleased with the oblations we offer, gladden the sacrificer also. This is the chief intention of this verse.
+
+<!-- P3103806 -->
+मातली कव्यैर्यमो अंगिरोभिरिति काव्यानामनूचीं शंसत्यवरेणैव वै देवान्काव्याः परेणैव पितॄंस्तस्मात्काव्यानामनूचीं शंसति (*mātalī kavyairyamo aṅgirobhiriti kāvyānāmanūcīṃ śaṃsatyavareṇaiva vai devānkāvyāḥ pareṇaiva pitṝṃstasmātkāvyānāmanūcīṃ śaṃsati*) "Matali kavyair yamo angirobhih": he recites the anuchi verse of the Kavyas; the Kavyas are with the gods on the nearer side, with the Fathers on the farther side; therefore he recites the anuchi of the Kavyas.
+
+<!-- P3103807 -->
+पूर्वोक्तयाम्या अन्यां यामीं विधत्ते (*pūrvoktayāmyā anyāṃ yāmīṃ vidhatte*) He ordains another Yamya verse than the one stated before. काव्यैरिति (*kāvyairiti*) "Kavyaih". पश्चाद्गच्छतीत्यनूची तां तथैव शंसेत् (*paścādgacchatītyanūcī tāṃ tathaiva śaṃset*) He should recite that anuchi in just that way. तदेव देवानवरेण पितॄन्परेणेत्युच्यते (*tadeva devānavareṇa pitṝnpareṇetyucyate*) That very thing is said as: the gods with the nearer, the Fathers with the farther. अत एव पूर्वमुक्ताया याम्या वक्ष्यमाणायाः पित्र्याश्च मध्ये तच्छंसनं युक्तं (*ata eva pūrvamuktāyā yāmyā vakṣyamāṇāyāḥ pitryāśca madhye tacchaṃsanaṃ yuktaṃ*) For that very reason its recitation is fitting in the middle, between the Yamya stated before and the Pitrya to be stated. **NOTE**
+
+<!-- P3103808 -->
+He explains the second verse addressed to the deity Yama, as said before: "Matali kavyaih" (Rigveda Samhita 10-14-3) is the second verse. This is an anuchi verse, that is, because it is recited after the verse "imam yama prastara" mentioned before, it is called an anuchi verse. The Kavyas are the groups of Fathers who praise the gods. There are different classes among the groups of Fathers. The class of Fathers called Kavyas is said to be a better class than the other classes of Fathers. There is a custom of saying "avarena" of the gods and "parena" of the Fathers. Therefore the class of Fathers called Kavyas, the best class among the groups of Fathers, is praised first. The verse "Matali kavyaih" mentioned above, its meaning and so on, are given as follows:
+
+<!-- P3103809 -->
+मातली कव्यैर्यमो अंगिरोभिर्बृहस्पतिर्ऋक्वभिर्वा वृधानः । यांश्च देवा वावृधुर्ये च देवान्त्स्वाहान्ये स्वधयान्ये मदंति (*mātalī kavyairyamo aṅgirobhirbṛhaspatirṛkvabhirvā vṛdhānaḥ | yāṃśca devā vāvṛdhurye ca devāntsvāhānye svadhayānye madanti*) Matali with the Kavyas, Yama with the Angirases, Brihaspati with the Rikvans, growing strong; those whom the gods have strengthened and those who have strengthened the gods; some rejoice with svaha, others with svadha. (Rigveda Samhita 10-14-3)
+
+<!-- P3103810 -->
+The explanation of its meaning is: Indra, sharing in the kavya offerings, together with the Fathers, Yama together with the Angirases (a special class of Fathers), and Brihaspati together with the praisers, grow in strength. Among those Fathers whom Indra and the other gods strengthen, and those Fathers who are the cause of the strengthening of Indra and the other gods, one group, the gods, rejoice by partaking of the oblation offered with svaha. Another group, the Fathers, are satisfied and rejoice with the oblations offered in the form of svadha.
+
+<!-- P3103811 -->
+The special points of this verse:
+
+<!-- P3103812 -->
+That the verse "Matali kavyaih" is to be recited as a dhayya mantra in the Agnimaruta shastra mantras is set out by the Ashvalayana Shrauta Sutra, by the sutra इमं यम प्रस्तरमा हि सीद मातली कव्यैर्यमो अंगिरोभिरुदीरतामुवर उत्परासः (*imaṃ yama prastaramā hi sīda mātalī kavyairyamo aṅgirobhirudīratāmuvara utparāsaḥ*) (A. 5-20), "imam yama prastaram a hi sida, Matali kavyair yamo angirobhih, udiratam avara ut parasah".
+
+<!-- P3103813 -->
+Matali: Matali is well known as the charioteer of Indra. Matali means Indra, who has the charioteer called Matali.
+
+<!-- P3103814 -->
+कव्यैः (*kavyaiḥ*) Kavyaih: kavya means the food offered to the Fathers. The food offered to the gods is called havis or havya.
+
+<!-- P3103815 -->
+In this verse it is said that the gods strengthen the Fathers and the Fathers the gods. And three kinds of Fathers are indicated here. कव्यैः कव्यभाग्भिः (*kavyaiḥ kavyabhāgbhiḥ*) By the kavyas, those who share in kavya: the Fathers who are worthy of kavya, or who eat kavya, gain strength together with Indra. The Fathers called Angirases grow strong with Yama. The Fathers called priests (praisers) grow strong joined with Brihaspati. Having thus indicated three kinds of Fathers, the seer then states the rule of how havya and kavya are to be offered to the gods and the Fathers:
+
+<!-- P3103816 -->
+स्वाहा देवेभ्यः स्वधा पितृभ्य इत्याह (*svāhā devebhyaḥ svadhā pitṛbhya ityāha*) He says: "Svaha to the gods, svadha to the Fathers."
+
+**Progress note:** Done through PDF page 1050
