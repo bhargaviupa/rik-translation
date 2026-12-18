@@ -11128,4 +11128,122 @@ It is the opinion of some scholars that the 72nd hymn of the tenth mandala of th
 <!-- P3103613 -->
 (1) With these laudatory hymn-mantras we shall describe the order of origin of the gods. With the help of these mantras of praise, we who belong to the later age are enabled to know the origin and nature of the gods of the earlier age.
 
-**Progress note:** Done through PDF page 1005
+<!-- done W0208 (PDF pp. 1006-1010) -->
+<!-- P3103614 -->
+(2) As a smith presses the bellows and brings out the inner power, Brahmanaspati caused these absorbed deities to come forth in the form of creation. In the most ancient age of the gods, from non-being being appeared.
+
+<!-- P3103615 -->
+(3) In the beginning, from non-being the manifestation of being arose. From that came the manifestation of the quarters and regions. Afterwards trees and the like ......................
+
+<!-- P3103616 -->
+(4) From trees and the like the earth, and from the earth the quarters and regions, came into being. From Daksha Aditi, and from Aditi Daksha, were born.
+
+<!-- P3103617 -->
+(5) O Daksha, Aditi was born from you. She is your daughter. Afterwards from her were born the gods, auspicious and immortal.
+
+<!-- P3103618 -->
+(6) O gods, when you moved, when you caused the waters of the atmosphere to be agitated, at once, as from the bodies of dancers, dust particles came out of their bodies.
+
+<!-- P3103619 -->
+(7) O gods, when, like enduring men, you pervaded, adorned and fashioned the universe, then you brought out the Sun, who was hidden in the ocean of the atmosphere, and made him shine.
+
+<!-- P3103620 -->
+(8) Of her eight sons born of her body, Aditi approached the gods with seven only. The eighth, Martanda, she left behind.
+
+<!-- P3103621 -->
+(9) Aditi went with her seven sons and joined the gods of the earlier age. She bore the eighth, Martanda, again. For his coming into being and also for his death she gave him birth.
+
+<!-- P3103622 -->
+Here it is relevant to consider what the word यतयः (*yatayaḥ*) used in the 7th verse means. Between the creation of the universe described in the verse 11-27-7 and the Bhrigus described in the mantras 8-3-9 and 8-6-18, a connection is stated in some places. Scholars such as Botlingk and Roth are of opinion that in the present mantra the word yatayah indicates those Bhrigus. In Rigveda Samhita 7-13-1 the same word is an epithet of Agni (वैश्वानराय यतयो मतीनां (*vaiśvānarāya yatayo matīnāṃ*) the yatis of the hymns for Vaishvanara). In 8-6-18, in " ये इंद्र यतयस्त्वा भृगवो ये च (*ye indra yatayastvā bhṛgavo ye ca*) ........" "those yatis, O Indra, and the Bhrigus who ...", yatayah may be taken to mean the masters of a group, those of the line of masters.
+
+<!-- P3103623 -->
+There are some Sama mantras that are not included in the Rigveda Samhita. In one of them both the words yati and bhrigu are used (Samaveda 2-304). ' इंद्रस्तुराषाण्मित्रो न जघान वृत्रं यतिर्न (*indrasturāṣāṇmitro na jaghāna vṛtraṃ yatirna*) | ' The purport of the mantra is that Indra now killed Vritra just as Mitra and the yati killed him formerly, and **NOTE** ' बिभेद बलं भृगुर्न (*bibheda balaṃ bhṛgurna*) ' that he killed Bala as Bhrigu did. Besides, in the Aitareya Brahmana (7-28) it is said that Indra abandoned the yatis and made them oblations to the wolves (arms).
+
+<!-- P3103624 -->
+The purport of the 8th mantra gives the purport of the sentence of the Atharvaveda ' अष्टयोनीरदितिरष्टपुत्रा (*aṣṭayonīraditiraṣṭaputrā*) ' (Atharvaveda 8-9-21), "Aditi has eight wombs and eight sons". Stating the same idea in the Taittiriya Aranyaka also, ' अष्टयोनीमष्टपुत्रां | अष्टपत्नीमिमां महीं (*aṣṭayonīmaṣṭaputrāṃ | aṣṭapatnīmimāṃ mahīṃ*) || ' (Taittiriya Aranyaka 1-13-1), it is said that this great earth has eight births, eight sons and eight husbands.
+
+<!-- P3103625 -->
+The 8th and 9th mantras of the 72nd hymn are quoted also in the Taittiriya Aranyaka. Instead of the reading of the Samhita " परा मार्तांडमास्यत् (*parā mārtāṇḍamāsyat*) " there is there the variant reading ' परा मार्तांडमाभरत् (*parā mārtāṇḍamābharat*) '. Explaining its meaning, the commentator says: " मार्तांडाभ्यां अष्टमं पुत्रं (*mārtāṇḍābhyāṃ aṣṭamaṃ putraṃ*) the eighth son, परा भरत् (*parā bharat*) she cast away, परित्यक्तवती इति यत् तत् मृत्यवे मृत्युनिमित्तं (*parityaktavatī iti yat tat mṛtyave mṛtyunimittaṃ*) that she abandoned him, was for death, on account of death ". The purport is that the egg died as soon as Martanda was born. An explanation of the above 8th mantra is given in the Shatapatha Brahmana as follows.
+
+<!-- P3103626 -->
+" अष्टौ ह वै पुत्रा अदितेः (*aṣṭau ha vai putrā aditeḥ*) || .... यांस्त्वेतद्देवा आदित्या इत्याचक्षते सप्त हैव तेविकृतग् हाष्टमं जनयांचकार मार्तांडग् संदेहो हैवास यावानेवोर्ध्वस्तावांस्तिरज् पुरुषसम्मित इत्यु हैक आहुः (*yāṃstvetaddevā ādityā ityācakṣate sapta haiva tevikṛtag hāṣṭamaṃ janayāñcakāra mārtāṇḍag sandeho haivāsa yāvānevordhvastāvāṃstiraj puruṣasammita ityu haika āhuḥ*) " (Shatapatha Brahmana 3-1-3-3) Aditi had eight sons .... of them those seven whom these gods call the Adityas; the eighth she brought forth, Martanda, a shapeless mass, as high so long, of the measure of a man, so some say.
+
+<!-- P3103627 -->
+Aditi had eight sons. But of them men call only seven deities the Adityas. For the eighth, Martanda, was born without hands, feet and the like, without any distinguishing quality, endowed only with the quality of softness, without distinction of parts, as long as he was high; it is the opinion of some that he was only of the size of a man's body.
+
+<!-- P3103628 -->
+तसालु हैते ऊचुः (*tasālu haite ūcuḥ*) | Those (Adityas) said: देवा आदित्या यदस्मान्न्वजनिमा तदमुंयेव भूर्ध्वंतेवं विकरवामेति (*devā ādityā yadasmānnvajanimā tadamuṃyeva bhūrdhvantevaṃ vikaravāmeti*) "O gods, Adityas, since he was born after us, let us make him thus." तं विचक्रुर्यथायं पुरुषो पकृतस्तस्य यानि माग्ंसानि संस्कृष्य सन्यासुस्ततो हस्ती समभवत् (*taṃ vicakruryathāyaṃ puruṣo pakṛtastasya yāni māgṃsāni saṃskṛṣya sanyāsustato hastī samabhavat*) They shaped him as this man is formed; the pieces of flesh that they cut off and threw away, from them the elephant came into being. तस्मादाहुर्न हस्तिनं प्रति-गृह्णीयात्पुरुषाचानो हि हस्तीति (*tasmādāhurna hastinaṃ prati-gṛhṇīyātpuruṣācāno hi hastīti*) Therefore they say one should not accept an elephant, for the elephant is akin to man. यमु ह तद्विचक्रुः स विवस्वानादित्यस्त-स्येवाः प्रजाः (*yamu ha tadvicakruḥ sa vivasvānādityasta-syevāḥ prajāḥ*) || The one whom they thus fashioned is Vivasvan Aditya; these creatures are his. (Shatapatha Brahmana 3-1-3-4)
+
+<!-- P3103629 -->
+Seeing Martanda thus without distinction of parts, the Adityas were afraid. " If this Martanda does not take on our form, death will be near us as it were. Therefore we must make him acquire a form ", and so they transformed him into the shape of a man. When, to give him their form, they cut and adjusted his body and threw away the flesh taken out, an elephant arose from it. This new person, endowed with our form and special qualities, they called Vivasvan. This Vivasvan became the cause of the origin of all beings.
+
+<!-- P3103630 -->
+The same sentence is quoted also in the Taittiriya Samhita, where it is said that this second embryo of Aditi turned into the form of an egg. (Taittiriya Samhita 6-5-6-1)
+
+<!-- P3103631 -->
+Yaska, explaining the purport of the above mantra 10-72-4, says as follows in the sentences of the Nirukta.
+
+<!-- P3103632 -->
+आदित्यो दक्ष इत्याहुः (*ādityo dakṣa ityāhuḥ*) | They say Daksha is an Aditya; आदित्यमध्ये च स्तुतः (*ādityamadhye ca stutaḥ*) | and he is praised among the Adityas. अदितिः दाक्षायणे (*aditiḥ dākṣāyaṇe*) | Aditi is the daughter of Daksha. आदितेर्दक्षो अजायत दक्षाद्वदितिः परि (*āditerdakṣo ajāyata dakṣādvaditiḥ pari*) (10-72-4) इति (*iti*) | "From Aditi Daksha was born, and from Daksha Aditi". तत्कथं उपपद्येत समानजन्मानौ स्यातां (*tatkathaṃ upapadyeta samānajanmānau syātāṃ*) | How can that be explained? They may be of the same birth. इति (*iti*) | अपि वा देवधर्मेण इतरेतरजन्मानौ स्यातां (*api vā devadharmeṇa itaretarajanmānau syātāṃ*) || Or else, by the nature of gods, they may be born of each other. इतरेतरप्रकृती (*itaretaraprakṛtī*) || They may have each other as source. (Ni. 11-23)
+
+<!-- P3103633 -->
+Daksha is praised and renowned as one of the sons of Aditi and as belonging to the group of the Adityas. But the sentence " From Daksha Aditi was born; from Aditi Daksha was born " tells that Aditi is the daughter of Daksha. How can this be possible? The two may have the same place of origin, or according to the natural power of the gods each may have been born of the other, and each may have received greatness from the other. In the same way there is another Shruti sentence also that states that each was the cause of the other's birth.
+
+<!-- P3103634 -->
+" तस्माद्विराडजायत विराजो अधि पूरुषः (*tasmādvirāḍajāyata virājo adhi pūruṣaḥ*) " (10-90-5) From him Viraj was born, and from Viraj the Purusha.
+
+<!-- P3103635 -->
+From Purusha the origin of Viraj; and it is also well known that Purusha was born from Viraj; therefore the order of origin of Daksha and Aditi may be the same. Other sentences that set out the mutual relation of Daksha and Aditi may also be examined. " असच्च सच्च (*asacca sacca*) .... वृषभश्च धेनुः (*vṛṣabhaśca dhenuḥ*) " 10-5-2: the non-existent and the existent, the bull and the cow.
+
+<!-- P3103636 -->
+1. " The principle, undifferentiated and of real truth, remained in the vigour of Daksha and in the womb of Aditi, and afterwards turned into a principle containing two powers in the form of female and male."
+
+<!-- P3103637 -->
+2. ' दक्षस्य वादिते जन्मनि (*dakṣasya vādite janmani*) ................... विषुरूपेषु जन्मसु (*viṣurūpeṣu janmasu*) ' 10-64-5) "At the birth of Daksha or of Aditi .... in the various-formed births."
+
+<!-- P3103638 -->
+O Aditi, as soon as Daksha was born, and according to his intention, you nourished the two lords in the form of Mitra and Varuna.
+
+<!-- P3103639 -->
+Thus, although the mantras 10-72-4 and 5 together state two relations, that Daksha is both the father and the son of Aditi, in sentences such as 2-27-1 it is clearly stated that Daksha is a son of Aditi and one of the Adityas. Besides, in some other places the gods have the epithet "having Daksha as father". For example:
+
+<!-- P3103640 -->
+1. ' सुज्योतिषः सूर्य दक्षपितॄननागास्त्वे सुमहोवीहि देवान् (*sujyotiṣaḥ sūrya dakṣapitṝnanāgāstve sumahovīhi devān*) ' (6-60-2)
+
+<!-- P3103641 -->
+O great Surya, approach the gods who have Daksha as father. (Sayana has explained the word pitri here as grandfather: since Aditi is the daughter of Daksha and the gods are sons of Aditi, Daksha is the grandfather of these gods.)
+
+<!-- P3103642 -->
+2. " या धारयंत देवाः सुदक्षा दक्षपितरा । असुर्याय प्रमहसा (*yā dhārayanta devāḥ sudakṣā dakṣapitarā | asuryāya pramahasā*) " (7-66-2) Those who, as gods, skilled and having Daksha as father, uphold, for the sake of divine power, with great splendour.
+
+<!-- P3103643 -->
+It is said that Mitra and Varuna, having Daksha as father, have established their divine purity, and so on. Likewise in the Taittiriya Samhita also,
+
+<!-- P3103644 -->
+ये देवा मनोजाता मनोयुजः सुदक्षा दक्षपितारस्ते नः पांतु (*ye devā manojātā manoyujaḥ sudakṣā dakṣapitāraste naḥ pāntu*) (Taittiriya Samhita 1-5-3-1)
+
+<!-- P3103645 -->
+May the gods who are mind-born, mind-yoked, and have Daksha himself as father protect us.
+
+<!-- P3103646 -->
+In the above examples it cannot be said clearly that the word Daksha is the designation of an individual name. In 8-35-5 Mitra and Varuna are described not as " powerful sons of Daksha " (सूना दक्षस्य सुक्रतू (*sūnā dakṣasya sukratū*)) but also as " grandsons of strength " (नपाता शवसो महः (*napātā śavaso mahaḥ*)). The way in which Sayana has explained the mantra 6-50-2 has been stated above. In the verse 7-66-2 quoted above, for दक्ष पितारा (*dakṣa pitārā*) he has explained बलस्य पालकौ (*balasya pālakau*) protectors of strength. The epithets सहसस्पुत्रः (*sahasasputraḥ*), सहसःसूनुः (*sahasaḥsūnuḥ*) and the like are applied in some places to Agni (8-49-2; 8-60-11) and in some places to Indra (8-49-2 and so on).
+
+<!-- P3103647 -->
+In the sentence 24-4-2 of the Shatapatha Brahmana identity of Daksha with Prajapati, the creator, is shown. In 24-4-4-6 it is stated to be the name of a person, a son of a mountain.
+
+<!-- P3103648 -->
+If we examine how the matter of Daksha is described in the Vishnu Purana, which has elaborated a story relying on these Vedic sentences, they may for the present be examined one by one.
+
+<!-- P3103649 -->
+1. In the first account the story runs thus: Daksha marries Prasuti, a daughter of one of the mind-born sons of Brahma. By her he has twenty-four daughters. But it is not said that Aditi is one of them.
+
+<!-- P3103650 -->
+2. In the second account: it is stated that Aditi is one of Daksha's sixty daughters, that he gave her in marriage to Kashyapa along with Diti, Danu and ten others, and that then the twelve Adityas were born to Kashyapa from Aditi.
+
+<!-- P3103651 -->
+(3) According to the third narration: it is known that Aditi is the daughter of Daksha and the mother of Vivasvan (the Sun). [In a context of the Ramayana (here too there are variant readings) it is known that this same Aditi is the wife of Kashyapa and the mother of Vishnu who took the Vamana incarnation.] In the Vajasaneyi Samhita (29-60) and in the Taittiriya Samhita (8-5-14-1) Aditi is stated to be the wife of Vishnu. (अदित्यै विष्णुपत्न्यै चरुः (*adityai viṣṇupatnyai caruḥ*) a cooked offering for Aditi, wife of Vishnu). In the mantra quoted below from the Taittiriya Samhita also, Aditi is thus **NOTE**.
+
+<!-- P3103652 -->
+विष्टंभो दिवो धरुणः पृथिव्या अस्येशाना जगतो विष्णुपत्नी (*viṣṭambho divo dharuṇaḥ pṛthivyā asyeśānā jagato viṣṇupatnī*) The prop of heaven, the support of the earth, the ruler of this world, the wife of Vishnu; विश्वव्यचा इषयंती सुभूतिः शिवा नो अस्तु अदितिरुपस्थे (*viśvavyacā iṣayantī subhūtiḥ śivā no astu aditirupasthe*) all-pervading, urging on, of fair prosperity, may Aditi be kind to us in her lap.
+
+**Progress note:** Done through PDF page 1010
