@@ -5178,4 +5178,122 @@ Thereupon the Hotr priest recites the three verses beginning with उप त्�
 <!-- P3101685 -->
 The brief meaning of these four verses is explained.
 
-**Progress note:** Done through PDF page 459
+<!-- done W0101 (PDF pp. 459-464) -->
+<!-- P3101686 -->
+ईश्वरौ ह वा एतौ संयंतौ यजमानं हिंसितोर्य-श्शासौ (*īśvarau ha vā etau saṃyantau yajamānaṃ hiṃsitorya-śśāsau*) These two fires, when they come together, are able to harm the sacrificer. पूर्व उद्धृतो भवति यमु चैनमपरं प्रणयंति (*pūrva uddhṛto bhavati yamu cainamaparaṃ praṇayanti*) There is the one that was taken out first, and the other one that they now lead forward. तद्यत्तिसृश्चैकां चान्वाह संजाना-नावेवैनौ तत्संगमयति (*tadyattisṛścaikāṃ cānvāha sañjānā-nāvevainau tatsaṅgamayati*) Now, in that he recites three verses and one more, he brings these two into agreement and unites them. प्रतिष्ठामेवैनौ तत्प्रति-ष्ठापयत्यात्मनश्च यजमानस्य चाहिंसायै (*pratiṣṭhāmevainau tatprati-ṣṭhāpayatyātmanaśca yajamānasya cāhiṃsāyai*) Thereby he establishes them firmly in their own places, so that neither himself nor the sacrificer may be harmed.
+
+<!-- P3101687 -->
+उक्तस्य तृचस्योक्तायाश्चैकस्या अनुवचनमुपपादयति (*uktasya tṛcasyoktāyāścaikasyā anuvacanamupapādayati*) He now justifies the recitation of the triplet already mentioned and of the one further verse. यश्चासा-वग्निः पूर्वमुद्धृतः पूर्वभावी सन्नुत्तरवेद्यामासीय स्थापितः (*yaścāsā-vagniḥ pūrvamuddhṛtaḥ pūrvabhāvī sannuttaravedyāmāsīya sthāpitaḥ*) The fire that was taken out first, being the earlier one, was set down on the northern altar. यमुप्य-परमग्निमिदानीं आग्नीध्रधिष्ण्यं प्रति प्रणयंति (*yamupya-paramagnimidānīṃ āgnīdhradhiṣṇyaṃ prati praṇayanti*) The other fire is the one that they now lead forward to the hearth of the Agnidhra priest. एतावुभावग्नी संयंता-वन्योन्यमेवाऽऽहुतिरिक्तेवं संग्रामं कुर्वंतौ यजमानं हिंसितोरीश्वरौ हिंसितुं समर्थौ (*etāvubhāvagnī saṃyantā-vanyonyamevā ' 'hutiriktevaṃ saṅgrāmaṃ kurvantau yajamānaṃ hiṃsitorīśvarau hiṃsituṃ samarthau*) These two fires, coming together and, lacking the offering, making war on each other in this way, are able to harm the sacrificer. तथा सति यदि तिसृश्चैकां चानुब्रूयात्तदानीमेतौ द्वावप्यग्नी संजानानावेव परस्परकमत्ययुक्तावेव कृत्वा संगमयत्य-न्योन्यं संयोजयति (*tathā sati yadi tisṛścaikāṃ cānubrūyāttadānīmetau dvāvapyagnī sañjānānāveva parasparakamatyayuktāveva kṛtvā saṅgamayatya-nyonyaṃ saṃyojayati*) This being so, if he recites the three verses and the one, he makes both these fires agree and be of one accord with each other, and joins them to one another. तिसृष्वृक्षु नमो भरंत एमसीति पूर्वोद्धृत- स्याग्नेः नमस्कारः श्रूयते (*tisṛṣvṛkṣu namo bharanta emasīti pūrvoddhṛta- syāgneḥ namaskāraḥ śrūyate*) In the three verses, with the words "we come bringing homage", homage to the fire taken out first is heard. एतस्यामृचि अगन्म बिभ्रतो नमु इति प्रणेयु- मानस्याग्नेर्नमस्कारः श्रुतस्तेन तुष्टौ परस्परद्वेषं परित्यजतः (*etasyāmṛci aganma bibhrato namu iti praṇeyu- mānasyāgnernamaskāraḥ śrutastena tuṣṭau parasparadveṣaṃ parityajataḥ*) In this verse, with the words "we have come bearing you, homage", homage to the fire that is being led forward is heard; by that the two are pleased and give up their mutual enmity. तत्तथा सत्येतावुभावग्नी प्रतिष्ठायामेवोत्तरवेद्याग्नीध्रलक्षणस्वस्वोचितस्थान एव प्रतिष्ठापयति (*tattathā satyetāvubhāvagnī pratiṣṭhāyāmevottaravedyāgnīdhralakṣaṇasvasvocitasthāna eva pratiṣṭhāpayati*) That being so, he establishes these two fires each in its own proper place, namely the northern altar and the Agnidhra hearth. तच्च होतुरात्मनश्च यजमानस्य च हिंसापरिहाराय भवति (*tacca hoturātmanaśca yajamānasya ca hiṃsāparihārāya bhavati*) And that serves to ward off harm from the Hotr himself and from the sacrificer.
+
+<!-- P3101688 -->
+As said before, the fire that was brought at the time of the leading forward of the fire and set down on the northern altar is the first fire; the fire that is now brought, together with the deity Soma, in the rite of the leading forward of Agni and Soma and set down in the Agnidhra hearth is the second. Opposition arose between these two fires, a dispute arose as to which of them the offering should be made, and they became ready to fight and strike each other. Through such quarrels and wars the sacrificer who performs the sacrifice was in danger of harm; that is, through the warlike disposition of the two fires they became able to harm the sacrificer. Seeing this, the sacrificer, frightened, had to pacify them by praising them with the three verses mentioned above and one more (four verses in all). In the words of the third quarter of the first verse, नमो भरंत एमसि (*namo bharanta emasi*) meaning "O Agni, here is homage to you; we carry you", the sacrificer prays to the first fire with homage and pacifies it. Likewise, in the words of the third quarter of the fourth verse, अगन्म बिभ्रतो नमः (*aganma bibhrato namaḥ*) meaning "O Agni, we have borne you; homage to you", the sacrificer pays homage to the second fire and appeases it. Through this recitation of mantras that bring peace, both fires become calm of mind, give up their desire to fight each other, and remain at peace so as to work in cooperation in the sacrificer's sacrifice. Afterwards the sacrificer establishes those fires in their own places, the northern altar and the Agnidhra place. By doing so, no harm of any kind comes from these fires either to the Hotr or to the sacrificer who performs the sacrifice.
+
+<!-- P3101689 -->
+अग्ने जुषस्व प्रति हर्य तद्वच इत्याहुत्यां हूयु- मानायामन्वाह (*agne juṣasva prati harya tadvaca ityāhutyāṃ hūyu- mānāyāmanvāha*) He recites "Agni, enjoy; take delight in that word" while the offering is being made.
+
+<!-- P3101690 -->
+He prescribes the tenth verse. आहुतिस्तु यजुर्वेदविहिता (*āhutistu yajurvedavihitā*) The offering itself is prescribed in the Yajurveda. तस्यैवेत्य- चाऽऽग्नीध्रे जुहोति सुवर्गस्य लोकस्याभिजित्या इति (*tasyaivetya- cā ' 'gnīdhre juhoti suvargasya lokasyābhijityā iti*) Of that same verse, "he offers in the Agnidhra hearth, for the winning of the heavenly world". सा चाऽऽपस्तंबेन स्पष्टी- कृता (*sā cā ' 'pastambena spaṣṭī- kṛtā*) And this was made clear by Apastamba: आग्नीध्रीयेऽग्निं प्रतिष्ठाप्याग्ने नयेत्यर्धमाज्यशेषस्य जुहोति (*āgnīdhrīye 'gniṃ pratiṣṭhāpyāgne nayetyardhamājyaśeṣasya juhoti*) having established the fire in the Agnidhra hearth, he offers half of the remainder of the ghee with the verse beginning "Agni, lead". तदाहुतिकाले होताऽग्ने जुषस्वेत्येतामनुब्रूयात् (*tadāhutikāle hotā 'gne juṣasvetyetāmanubrūyāt*) At the time of that offering the Hotr should recite this verse beginning "Agni, enjoy".
+
+<!-- P3101691 -->
+Next the Hotr recites the tenth verse,
+
+<!-- P3101692 -->
+(10) अग्ने जुषस्व प्रति हर्य तद्वचो मंद्र स्वधाव ऋतजात सुक्रतो (*agne juṣasva prati harya tadvaco mandra svadhāva ṛtajāta sukrato*) O Agni, enjoy it; take delight in that word, O joyful one, O possessor of the svadha offering, born of the sacred order, O wise-willed one. यो विश्वतः प्रत्यङ्ङसि दर्शतो रण्वः संदृष्टौ पितुमा इव क्षयः (*yo viśvataḥ pratyaṅṅasi darśato raṇvaḥ sandṛṣṭau pitumā iva kṣayaḥ*) You who face in every direction, beautiful to behold, delightful to see, are like a dwelling rich in food. (Rigveda Samhita 1-144-2)
+
+<!-- P3101693 -->
+This is the mantra he recites. On this occasion, that is, while the Hotr is reciting this mantra, the Adhvaryu must offer one oblation in the Agnidhra hearth. In this matter it is said: नयवत्यर्चाग्नीध्रे जुहोति सुवर्गस्य लोकस्याभिनीत्यै (*nayavatyarcāgnīdhre juhoti suvargasya lokasyābhinītyai*) he offers in the Agnidhra hearth with the verse containing the word "lead", for leading to the heavenly world (Taittiriya Samhita 6-6-1-1). That is, for the attainment of the heavenly world one oblation must be made in the Agnidhra hearth with the verse called Nayavati.
+
+<!-- P3101694 -->
+The Nayavati verse is this:
+
+<!-- P3101695 -->
+अग्ने नय सुपथा राये अस्मान्विश्वानि देव वयुनानि विद्वान् (*agne naya supathā rāye asmānviśvāni deva vayunāni vidvān*) O Agni, lead us by a good path to wealth, O god, knowing all our ways. युयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नम उक्तिं विधेम (*yuyodhyasmajjuhurāṇameno bhūyiṣṭhāṃ te nama uktiṃ vidhema*) Keep far from us the crooked sin; we would offer you abundant homage and praise. (Rigveda Samhita 1-189-1)
+
+<!-- P3101696 -->
+This is the verse. Because the word नय (*naya*) ("lead") occurs in this verse, it is customary to call it the Nayavati verse. In the same way, the verse हंसः शुचिषत् (*haṃsaḥ śuciṣat*) is called the Hamsavati verse, a verse addressed to Savitr is called a Savitri verse, one addressed to the Maruts a Maruti verse, one addressed to Vishnu a Vaishnavi verse, one addressed to Varuna a Varuni verse, and one addressed to Soma a सौमार्क् (*saumārk*), as is said in the Yajurveda, the Brahmana, the Sutras and other works. The sage Apastamba has said this clearly: आग्नीध्रीयेऽग्निं प्रतिष्ठाप्याग्ने नयेत्यर्धमाज्यशेषस्य जुहोति (*āgnīdhrīye 'gniṃ pratiṣṭhāpyāgne nayetyardhamājyaśeṣasya juhoti*) (Apastamba Srauta Sutra 11-12-4); that is, having newly established the fire in the Agnidhra hearth, one should offer in it one oblation of ghee with the verse mentioned above beginning "Agni, lead".
+
+<!-- P3101697 -->
+अग्नय एव तज्जुष्टिमाहुतिं गमयति (*agnaya eva tajjuṣṭimāhutiṃ gamayati*) Thereby he brings the offering to Agni's delight.
+
+<!-- P3101698 -->
+He praises that verse: जुषस्वेति मंत्रेभिधानादाहुतिरग्नेः प्रियं संपादयति (*juṣasveti mantrebhidhānādāhutiragneḥ priyaṃ sampādayati*) because the word "enjoy" is stated in the mantra, the offering produces what is dear to Agni.
+
+<!-- P3101699 -->
+At the time of making the oblation with the Nayavati verse mentioned above, the Hotr recites the verse beginning "Agni, enjoy" (the tenth verse). By the recitation of the word "enjoy" in this verse, the oblation offered becomes agreeable to Agni.
+
+<!-- P3101700 -->
+सोमो जगाति गातुविदिति तृंचं सौम्यं गायत्र- मन्वाह सोमोराजनि प्रणीयमाने स्वयैवैनं तद्देवतयास्वेन छंदसा समर्धयति (*somo jagāti gātuviditi tṛñcaṃ saumyaṃ gāyatra- manvāha somorājani praṇīyamāne svayaivainaṃ taddevatayāsvena chandasā samardhayati*) He recites the triplet beginning "Soma goes, the finder of the way", addressed to Soma and in the gayatri metre; when King Soma is being led forward, he thereby prospers him with his own deity and his own metre.
+
+<!-- P3101701 -->
+Beginning with the eleventh, he prescribes three verses. मंत्रे सोमदेवताया एव प्रतिपाद्यत्वात्सोमात्म कस्येयं स्वकीयदेवता गायत्र्या सोमस्य द्युलोकादाहृतताच्छंदोऽपि स्वकीयं (*mantre somadevatāyā eva pratipādyatvātsomātma kasyeyaṃ svakīyadevatā gāyatryā somasya dyulokādāhṛtatācchando 'pi svakīyaṃ*) Since in the mantra only the deity Soma is the subject, this is the deity proper to Soma; and since Soma was brought from the heavenly world by the gayatri, the metre also is his own.
+
+<!-- P3101702 -->
+Next the Hotr recites the three verses from the eleventh to the thirteenth,
+
+<!-- P3101703 -->
+(11) सोमो जिगाति गातुविद्देवानामेति निष्कृतं (*somo jigāti gātuviddevānāmeti niṣkṛtaṃ*) Soma goes, the finder of the way; he goes to the place made ready for the gods. ऋतस्य योनिमासदं (*ṛtasya yonimāsadaṃ*) He sits down in the seat of the sacred order. (12) सोमो अस्मभ्यं द्विपदे चतुष्पदे च पशवे (*somo asmabhyaṃ dvipade catuṣpade ca paśave*) May Soma for us, for the two-footed and for the four-footed beast, अनमीवा इषस्करत् (*anamīvā iṣaskarat*) make food free from sickness. (13) अस्माकमायुर्वर्धयन्नभिमातीः सहमानः (*asmākamāyurvardhayannabhimātīḥ sahamānaḥ*) Increasing our life and overcoming our adversaries, सोमः सधस्थमासदत् (*somaḥ sadhasthamāsadat*) Soma has sat down in his place. (Rigveda Samhita 3-62-13,14,15)
+
+<!-- P3101704 -->
+He recites these. These three verses praise the deity Soma and are in the gayatri metre, Soma's own metre. Formerly, when Soma was in heaven, according to the Vedic statement तृतीयस्यामितो दिवि सोम आसीत् (*tṛtīyasyāmito divi soma āsīt*) in the third world from here in heaven there was Soma, तं गायत्र्यहरत् (*taṃ gāyatryaharat*) the gayatri carried him off (Taittiriya Brahmana 3-2-1-1), the gayatri metre, in the form of a falcon, brought him to the earth, and so the gayatri metre became Soma's own metre. When King Soma is brought to the seat on the northern altar in the place of sacrifice, the recitation of the three mantras beginning सोमो जिगाति गातुवित् (*somo jigāti gātuvit*) ("Soma goes, the finder of the way"), which are Soma's own verses, pleases the deity Soma. सोमः सदस्थमासददित्यासत्सह्नि स तर्हि भवति (*somaḥ sadasthamāsadadityāsatsahni sa tarhi bhavati*) "Soma has sat down in his place": then he is about to sit down.
+
+<!-- P3101705 -->
+Taking the last quarter of this triplet, he explains it: अयं सोमः सधस्थं हविर्धानाभ्यां सहावस्थानप्रदेशं प्राप्याऽसददासन्नोऽभूत् (*ayaṃ somaḥ sadhasthaṃ havirdhānābhyāṃ sahāvasthānapradeśaṃ prāpyā 'sadadāsanno 'bhūt*) this Soma, having reached the place of abode together with the two Havirdhana carts, has sat down, has become seated. यस्मात्स सोमस्तर्हि तत्पादपाठकाल असत्स्यभवति हविर्धानदेशस्याऽऽसन्नतां करिष्य- न्वर्तते तस्मात्सधस्थमासददिति युक्तं (*yasmātsa somastarhi tatpādapāṭhakāla asatsyabhavati havirdhānadeśasyā ' 'sannatāṃ kariṣya- nvartate tasmātsadhasthamāsadaditi yuktaṃ*) Because at the time of reciting that quarter Soma is about to sit and is on the point of drawing near to the place of the Havirdhana, therefore it is fitting to say "has sat down in his place".
+
+<!-- P3101706 -->
+In the third quarter of the last of these three mantras it says सोमः सधस्थमासदत् (*somaḥ sadhasthamāsadat*), "the deity Soma sat down in his own place". Therefore, when Soma is brought with the Havirdhana carts and placed in the seat of the northern altar, it is fitting to recite, in accordance with this act, the mantra सोमः सदस्थ- मासदत् (*somaḥ sadastha- māsadat*) that explains its meaning.
+
+<!-- P3101707 -->
+तदतिक्रम्यैवानुब्रूयात्पृष्ठत इवाग्नीध्रं कृत्वा (*tadatikramyaivānubrūyātpṛṣṭhata ivāgnīdhraṃ kṛtvā*) He should recite it after passing beyond that place, having as it were the Agnidhra hearth behind him.
+
+<!-- P3101708 -->
+He prescribes the place for the recitation of this triplet: पूर्वोक्तायामाहुत्यामध्व- र्युणा हूयमानायां होता तृचमुपक्रम्यानुब्रुवाणो गच्छं- स्तदाग्नीध्रस्थानमतिक्रम्यैवाग्नीध्रं पृष्ठत एव कृत्वा तं पादमनुब्रू- यात् (*pūrvoktāyāmāhutyāmadhva- ryuṇā hūyamānāyāṃ hotā tṛcamupakramyānubruvāṇo gacchaṃ- stadāgnīdhrasthānamatikramyaivāgnīdhraṃ pṛṣṭhata eva kṛtvā taṃ pādamanubrū- yāt*) while the oblation mentioned above is being offered by the Adhvaryu, the Hotr, having begun the triplet and reciting it as he walks, passes beyond the Agnidhra place, keeps the Agnidhra hearth behind him, and recites that quarter. अतिक्रम्येतस्यैव पृष्ठतः कृत्वेति व्याख्यानं (*atikramyetasyaiva pṛṣṭhataḥ kṛtveti vyākhyānaṃ*) "Having passed beyond" and "having behind him" is the explanation of the phrase. 56 A **NOTE** While reciting the above three mantras the Hotr stands near the Agnidhra hearth and, as he goes forward from there, that is, having passed beyond the Agnidhra hearth, he must turn back and recite the sentence of the last quarter, सोमः सदस्थमासदत् (*somaḥ sadasthamāsadat*) ("Soma has sat down in his place"). Afterwards he must go forward.
+
+<!-- P3101709 -->
+तमस्य राजा वरुणस्तमश्विनेति वैष्णवीमन्वाह (*tamasya rājā varuṇastamaśvineti vaiṣṇavīmanvāha*) He recites the Vaishnavi verse "Of him, King Varuna, the two Ashvins".
+
+<!-- P3101710 -->
+He prescribes the fourteenth verse: व्रजं च विष्णुरिति चतुर्थपादे श्रुतत्वात् (*vrajaṃ ca viṣṇuriti caturthapāde śrutatvāt*) because "and Vishnu the stall" is heard in the fourth quarter.
+
+<!-- P3101711 -->
+Next, in this rite, the Hotr recites the fourteenth verse,
+
+<!-- P3101712 -->
+तमस्य राजा वरुणस्तमश्विना क्रतुं सचंत मारुतस्य वेधसः (*tamasya rājā varuṇastamaśvinā kratuṃ sacanta mārutasya vedhasaḥ*) Of him, King Varuna, and the two Ashvins attend that rite, and the Marut, the creator. दाधार दक्षमुत्तममहर्विदं व्रजं च विष्णुः सखिवा अपोर्णुते (*dādhāra dakṣamuttamamaharvidaṃ vrajaṃ ca viṣṇuḥ sakhivā aporṇute*) Vishnu has upheld the skilful, supreme one who knows the day, and, accompanied by his friend, he opens the stall.
+
+<!-- P3101713 -->
+(Rigveda Samhita 1-156-4)
+
+<!-- P3101714 -->
+This is the verse he recites. Because व्रजं च विष्णुः (*vrajaṃ ca viṣṇuḥ*) ("and Vishnu the stall") occurs in the fourth quarter of this verse, this verse is addressed to Vishnu.
+
+<!-- P3101715 -->
+क्रतुं सचंत मारुतस्य वेधसः (*kratuṃ sacanta mārutasya vedhasaḥ*) They attend the rite of the Marut, the creator. दधार दक्षमुत्तममह- र्विदं व्रजं च विष्णुः सखिवा अपोर्णुत (*dadhāra dakṣamuttamamaha- rvidaṃ vrajaṃ ca viṣṇuḥ sakhivā aporṇuta*) Vishnu has upheld the skilful, supreme one who knows the day, and with his friend he opens the stall. इति (*iti*) Thus. विष्णुर्वै-देवानां द्वारपः स एवास्मा एतद्द्वारं विवृणोति (*viṣṇurvai-devānāṃ dvārapaḥ sa evāsmā etaddvāraṃ vivṛṇoti*) Vishnu is the doorkeeper of the gods; he it is who opens this door for him.
+
+<!-- P3101716 -->
+अवशिष्टं पादत्रयं पठति (*avaśiṣṭaṃ pādatrayaṃ paṭhati*) He recites the remaining three quarters. अस्या ऋचोऽयमर्थः (*asyā ṛco 'yamarthaḥ*) This is the meaning of this verse. अस्य सोम- स्योपनद्धस्य राजा स्वामी वरुणस्तं क्रतुं यागं सचत इत्यध्याहारः (*asya soma- syopanaddhasya rājā svāmī varuṇastaṃ kratuṃ yāgaṃ sacata ityadhyāhāraḥ*) Varuna, the king, the lord of this bound Soma, attends that rite, the sacrifice; "attends" is to be supplied. अश्विना उभावश्विनौ देवौ मारुतो वायुर्वेधा ब्रह्मा च क्रतुं सचंत समुव- यंति (*aśvinā ubhāvaśvinau devau māruto vāyurvedhā brahmā ca kratuṃ sacanta samuva- yanti*) The two Ashvins, both of them gods, the Marut, that is Vayu, and the creator, that is Brahma, attend the rite and take part in it together. मारुतस्य वेधस इति प्रथमार्थे षष्ठ्यौ (*mārutasya vedhasa iti prathamārthe ṣaṣṭhyau*) "Marutasya vedhasah" are genitives in the sense of the nominative. विष्णुर्देवो दक्षं देवा- नां तृप्तौ कुशलमुत एवोत्तममहर्विदं श्रुत्वा दिनाभिज्ञं सोमं दाधार प्रणयनकाले धृतवान् (*viṣṇurdevo dakṣaṃ devā- nāṃ tṛptau kuśalamuta evottamamaharvidaṃ śrutvā dinābhijñaṃ somaṃ dādhāra praṇayanakāle dhṛtavān*) The god Vishnu upheld Soma, who is skilful in satisfying the gods, and therefore supreme, and, as is heard, knows the day; he held him at the time of the leading forward. तथा विष्णुः सखिवान्सोमरूपेण सख्या युक्त- तया (*tathā viṣṇuḥ sakhivānsomarūpeṇa sakhyā yukta- tayā*) Likewise Vishnu, being possessed of a friend, that is, joined in friendship with Soma, opens the stall, the place of Soma, the Havirdhana; and the word "and" has the sense of combining. **NOTE** उक्तमंत्रतात्पर्यं विस्पष्टयति (*uktamantratātparyaṃ vispaṣṭayati*) He makes clear the purport of the mantra stated.
+
+<!-- P3101717 -->
+The meaning of this verse is as follows. अस्य (*asya*) Of this Soma; राजा (*rājā*) the lord; वरुणः (*varuṇaḥ*) the god Varuna; तं क्रतुं (*taṃ kratuṃ*) this sacrifice; (सचत (*sacata*) he attends). अश्विना (*aśvinā*) The two Ashvin deities; मारुतः (*mārutaḥ*) the god Vayu; वेधसः (*vedhasaḥ*) and Brahma also attend (this sacrifice); सचंत (*sacanta*) they attend (here Sayana says that the genitive singular words Marutah and Vedhasah indicate the sense of the nominative). विष्णुः (*viṣṇuḥ*) Vishnu; दक्षं (*dakṣaṃ*) skilful in pleasing the gods; अहर्विदं (*aharvidaṃ*) knowing the nature of the day, that is, of time, the deity Soma; दाधार (*dādhāra*) has upheld at the time of the leading forward, that is, at the time of bringing Soma. Likewise Vishnu, सखिवान् (*sakhivān*) together with Soma, who is in friendly relation with him; व्रजं (*vrajaṃ*) the seat where Soma is to sit; अपोर्णुते (*aporṇute*) uncovers, that is, opens the door of the seat. For Vishnu is the guardian of the door of the place where the gods are; therefore he opens this door, that is, the door of the seat of the deity Soma. This is the main purport. (In his commentary on the Rigveda Samhita Sayana explains the meaning of this mantra differently; see Rigveda Samhita Part 1, pages 654-663. Here it is explained in favour of the deity Soma, to suit the context.)
+
+<!-- P3101718 -->
+अंतश्च प्रागा अदितिर्भवासीति प्रपद्यमानेऽन्वाह (*antaśca prāgā aditirbhavāsīti prapadyamāne 'nvāha*) He recites "You have gone within; be Aditi" as Soma is being entered.
+
+<!-- P3101719 -->
+He prescribes the fifteenth verse: सोमे हविर्धानं प्राप्यमाणे सत्येतामृ- चमनुब्रूयात् (*some havirdhānaṃ prāpyamāṇe satyetāmṛ- camanubrūyāt*) when Soma is reaching the Havirdhana, he should recite this verse.
+
+<!-- P3101720 -->
+Next the Hotr recites the fifteenth verse,
+
+<!-- P3101721 -->
+(15) अंतश्च प्रागा अदितिर्भवास्यवयाता हरसो दैव्यस्य (*antaśca prāgā aditirbhavāsyavayātā haraso daivyasya*) You have gone within; be Aditi, the averter of the anger of the divine one. इंदविंद्रस्य सख्यं जुषाणः श्रौष्टीव धुरमनु राय ऋध्याः (*indavindrasya sakhyaṃ juṣāṇaḥ śrauṣṭīva dhuramanu rāya ṛdhyāḥ*) O drop, enjoying the friendship of Indra, may you, like an obedient ox, prosper along the yoke towards wealth.
+
+<!-- P3101722 -->
+(Rigveda Samhita 8-48-2)
+
+<!-- P3101723 -->
+This is the mantra he recites. This mantra must be said when Soma is being brought with the Havirdhana cart.
+
+<!-- P3101724 -->
+श्येनो न योनिं सदनं धिया कृतमित्यासन्ने (*śyeno na yoniṃ sadanaṃ dhiyā kṛtamityāsanne*) "Like a falcon to its place, the seat made by thought", when he is seated.
+
+**Progress note:** Done through PDF page 464
