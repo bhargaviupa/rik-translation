@@ -7783,4 +7783,113 @@ He prescribes the second section: अंगाररूपोऽग्निर�
 <!-- P3102528 -->
 The meaning of the second mantra: अग्निर्मन्विद्धः (*agnirmanviddhaḥ*) is the second mantra. This Agni, kindled by men, shining in this earthly world, is the very fire that we see directly before us. It provides the inhabitants of the earth with warmth and light.
 
-**Progress note:** Done through PDF page 741
+<!-- done W0158 (PDF pp. 741-748) -->
+<!-- P3102529 -->
+अग्निः सुषमिदिति शंसति वायुर्वा अग्निः सुषमिद्वायुर्हि स्वयमात्मानं समिंधे स्वयमिदं सर्वं यदिदं किंच वायुमेव तदंतरिक्षलोक आयातयति (*agniḥ suṣamiditi śaṃsati vāyurvā agniḥ suṣamidvāyurhi svayamātmānaṃ samindhe svayamidaṃ sarvaṃ yadidaṃ kiñca vāyumeva tadantarikṣaloka āyātayati*) He recites "Agni well kindled"; Vayu (wind) is Agni well kindled, for Vayu kindles himself of himself, and of himself all this that exists; thereby he brings just Vayu to rest in the world of the atmosphere.
+
+<!-- P3102530 -->
+He prescribes the third section. शोभना समित्प्रकाशनं संचरणरूपं यस्यवायोः सोऽयं सुषमित् (*śobhanā samitprakāśanaṃ sañcaraṇarūpaṃ yasyavāyoḥ so 'yaṃ suṣamit*) He whose (that is, Vayu's) kindling, which takes the form of moving about, is excellent, is this one, well kindled (sushamit). तस्याग्नित्वं गतिहेतुत्वाद्यौगिकं (*tasyāgnitvaṃ gatihetutvādyaugikaṃ*) That he is called Agni is etymological, because he is the cause of motion. अगि गता वित्यस्माद्धातोरुत्पन्नोऽयं शब्दः (*agi gatā vityasmāddhātorutpanno 'yaṃ śabdaḥ*) This word is derived from the root agi, to go. प्रथमपर्यायेऽप्यादित्यपरत्वं एवं योजनीयं (*prathamaparyāye 'pyādityaparatvaṃ evaṃ yojanīyaṃ*) In the first section too, the reference to the sun is to be construed in this way. वायुर्हि स्वात्मानं सर्वं जगच्च समिंधे सम्यक्प्रकाशयति व्यापारक्षवं करोतीत्यर्थः (*vāyurhi svātmānaṃ sarvaṃ jagacca samindhe samyakprakāśayati vyāpārakṣavaṃ karotītyarthaḥ*) The meaning is: Vayu kindles himself and the whole world, that is, makes them shine fully, and makes them capable of activity. **NOTE**
+
+<!-- P3102531 -->
+Next the hotri recites the third mantra, अग्निःसुषमित् (*agniḥsuṣamit*). The wind that surrounds us all about is this Agni. The word agni is formed from the root agi, in the sense of going. Because the wind always moves (blows), the name Agni has come to it. This Agni, of the form of wind, moves in the bodies of all living beings and shines, helping them in their movements and other activities. The second mantra refers to the fire of the earthly world, which shines giving warmth and light to all beings beginning with men. The third mantra indicates the meaning that this Agni, which has the form of wind, is within the bodies of all beings and helps their activities.
+
+<!-- P3102532 -->
+होता देववृत इति शंसत्यसौ वै होता देववृत एष हि सर्वतो देवैर्वृत एतमेव तदेतस्मिंल्लोक आयातयति (*hotā devavṛta iti śaṃsatyasau vai hotā devavṛta eṣa hi sarvato devairvṛta etameva tadetasmiṃlloka āyātayati*) He recites "the hotri chosen by the gods"; that yonder is the hotri chosen by the gods, for he is surrounded on all sides by the gods; thereby he brings just him to rest in this world.
+
+<!-- P3102533 -->
+He prescribes the fourth section. असावादित्यः स्पोदयास्तमयाभ्यां सायं प्रातर्होमनिमित्तेन होता (*asāvādityaḥ spodayāstamayābhyāṃ sāyaṃ prātarhomanimittena hotā*) That sun, by his rising and setting, which are the occasion of the evening and morning offerings, is the hotri. स वै द्युलोके वर्तमानत्वाद्देवैर्वृतः (*sa vai dyuloke vartamānatvāddevairvṛtaḥ*) He, because he abides in the heavenly world, is surrounded by the gods.
+
+<!-- P3102534 -->
+Next the hotri recites the fourth mantra. होता देववृतः (*hotā devavṛtaḥ*) is the fourth mantra. The sun, shining in the atmosphere, shines as a helper in the offerings and the like performed at the times of sunrise and sunset. Since in heaven the gods dwell all around him, he is called surrounded by the gods.
+
+<!-- P3102535 -->
+होता मनुवृत इति शंसत्ययं वा अग्निर्होता मनुवृतोऽयं हि सर्वतो मनुष्यैर्वृतोऽग्निमेव तदस्मिंल्लोक आयातयति (*hotā manuvṛta iti śaṃsatyayaṃ vā agnirhotā manuvṛto 'yaṃ hi sarvato manuṣyairvṛto 'gnimeva tadasmiṃlloka āyātayati*) He recites "the hotri chosen by Manu's people"; this Agni is the hotri chosen by men, for he is surrounded on all sides by men; thereby he brings just Agni to rest in this world.
+
+<!-- P3102536 -->
+He prescribes the fifth section. भूलोकेऽवस्थितोऽग्निः होमाधिकरणत्वाद्धोता यजमानसर्त्विग्भिश्चेष्टितत्वान्मनुवृतः (*bhūloke 'vasthito 'gniḥ homādhikaraṇatvāddhotā yajamānasartvigbhiśceṣṭitatvānmanuvṛtaḥ*) The Agni abiding in the earthly world is the hotri because he is the seat of the offering, and is chosen by men because he is worked upon by the sacrificer and the priests.
+
+<!-- P3102537 -->
+Then the hotri recites the fifth mantra, होता मनुवृतः (*hotā manuvṛtaḥ*). The meaning of this mantra is that this Agni, which is in the earthly world, is surrounded by men, since at the times of offerings and the like the hotri, the sacrificer and others are close by, engaged in the sacrificial rite.
+
+<!-- P3102538 -->
+प्रणेर्यज्ञानामिति शंसति वायुर्वै प्रणेर्यज्ञानां यदा हि प्राणित्यथ यज्ञोऽथाग्निहोत्रं वायुमेव तदंतरिक्षलोक आयातयति (*praṇeryajñānāmiti śaṃsati vāyurvai praṇeryajñānāṃ yadā hi prāṇityatha yajño 'thāgnihotraṃ vāyumeva tadantarikṣaloka āyātayati*) He recites "the leader of sacrifices"; Vayu is the leader of sacrifices, for when one breathes, then there is sacrifice, then the agnihotra; thereby he brings just Vayu to rest in the world of the atmosphere.
+
+<!-- P3102539 -->
+He prescribes the sixth section. यज्ञास्प्रकर्षेण नयति वायुस्तस्मादेष यज्ञानां प्रणीः (*yajñāsprakarṣeṇa nayati vāyustasmādeṣa yajñānāṃ praṇīḥ*) Vayu leads sacrifices forward; therefore he is the leader of sacrifices. यस्मिन्काले पुरुषः प्राणिति प्राणवायुना चेष्टते तदा यज्ञो भवति (*yasminkāle puruṣaḥ prāṇiti prāṇavāyunā ceṣṭate tadā yajño bhavati*) At the time when a man breathes, that is, acts by the breath-wind, then there is sacrifice. तस्यैव व्याख्यानमुदाहरणरूपं अथाग्निहोत्रमिति प्राणवायुचेष्टया अग्निहोत्रकरणादिव्यापारा निष्पद्यंते (*tasyaiva vyākhyānamudāharaṇarūpaṃ athāgnihotramiti prāṇavāyuceṣṭayā agnihotrakaraṇādivyāpārā niṣpadyante*) The explanation of this very thing, in the form of an example, is "then the agnihotra": by the activity of the breath-wind, actions such as the performance of the agnihotra are accomplished.
+
+<!-- P3102540 -->
+The hotri recites the sixth mantra, प्रणेर्यज्ञानां (*praṇeryajñānāṃ*). Vayu (the Agni that has the form of wind) is called pranih, that is, the leader (guide) of the sacrifice. In sacrificial rites and the like, the wind is within men in the form of inhalation and exhalation and helps them to play their part in the sacrificial acts such as the agnihotra. Without the movement of the wind, men and other beings are not able to do any work. Therefore, since the wind, by moving in their bodies, supplies men with strength and capacity and causes them to be engaged in rites such as the agnihotra, this Agni of the form of wind is called the leader of the sacrifice, that is, the one who carries it out.
+
+<!-- P3102541 -->
+रथीरध्वराणामिति शंसत्यसौ वै रथीरध्वराणामेष हि यज्ञैतच्चरति रथीरिवैतमेव तदेतस्मिंल्लोक आयातयति (*rathīradhvarāṇāmiti śaṃsatyasau vai rathīradhvarāṇāmeṣa hi yajñaitaccarati rathīrivaitameva tadetasmiṃlloka āyātayati*) He recites "the charioteer of the rites"; that yonder is the charioteer of the rites, for he moves along this sacrifice like a charioteer; thereby he brings just him to rest in this world.
+
+<!-- P3102542 -->
+He prescribes the seventh section. असावादित्योऽध्वराणां प्रकाशनाय रथीर्भवति रथवान्भूत्वा संचरति (*asāvādityo 'dhvarāṇāṃ prakāśanāya rathīrbhavati rathavānbhūtvā sañcarati*) That sun becomes a charioteer for the illumination of the rites; having a chariot, he moves about. अयमेवार्थ एष हीत्यादिनोच्यते (*ayamevārtha eṣa hītyādinocyate*) This very meaning is stated by "for he" and the following words. As in the world **NOTE** रथीरिव कश्चन रथवानेवैतद्गंतव्यस्थानं प्रति चरति तथैष आदित्योऽपि रथयुक्त एव चरति (*rathīriva kaścana rathavānevaitadgantavyasthānaṃ prati carati tathaiṣa ādityo 'pi rathayukta eva carati*) someone goes like a charioteer, possessed of a chariot, to the place to be reached; so this sun too moves only furnished with a chariot. शाखांतरे तु तदीयरथप्रदर्शनपूर्वकमेव मंत्रो व्याख्यातः (*śākhāntare tu tadīyarathapradarśanapūrvakameva mantro vyākhyātaḥ*) In another branch of the Veda, however, the mantra is explained only after showing the chariot of the sun: "रथीरध्वराणामित्याह (*rathīradhvarāṇāmityāha*) he says 'the charioteer of the rites'; एष हि देवरथः (*eṣa hi devarathaḥ*) for this is the chariot of the gods."
+
+<!-- P3102543 -->
+Then the hotri recites the seventh nivid mantra, रथीरध्वराणां (*rathīradhvarāṇāṃ*). The sun, who shines and moves in the heavenly world (in the atmosphere), is called rathih, that is, one who travels by chariot. As in the world a man, when going from one place to another, goes seated in a chariot, so this sun, as a traveller by chariot, shines in order to carry out the sacrificial rite. In another branch, that is, in the Taittiriya Samhita, concerning the showing of the sun's chariot, it is said: रथीरध्वराणामित्याह एष हि देवरथः (*rathīradhvarāṇāmityāha eṣa hi devarathaḥ*) (Tai. Sam. 2-5-9-2), which is to say, "he says 'the charioteer of the rites'; for this is the chariot of the gods."
+
+<!-- P3102544 -->
+अतूर्तो होतेति शंसत्ययं वा अग्निरतूर्तो होतेमं ह न कश्चन तिर्यंचं तरत्यग्निमेव तदस्मिंल्लोक आयातयति (*atūrto hoteti śaṃsatyayaṃ vā agniratūrto hotemaṃ ha na kaścana tiryañcaṃ taratyagnimeva tadasmiṃlloka āyātayati*) He recites "the unhindered hotri"; this Agni is the unhindered hotri; no one crosses him when he lies across the way; thereby he brings just Agni to rest in this world.
+
+<!-- P3102545 -->
+He prescribes the eighth section. भूलोकवर्ती वह्निरतूर्तः केनाप्यतीर्णः (*bhūlokavartī vahniratūrtaḥ kenāpyatīrṇaḥ*) The fire abiding in the earthly world is unhindered, not crossed by anyone. मार्गमध्ये तिर्यंचं मार्गस्यावरोधकत्वेनावस्थितं प्रौढं दावाग्निं कश्चिदपि तरितुं न समर्थः (*mārgamadhye tiryañcaṃ mārgasyāvarodhakatvenāvasthitaṃ prauḍhaṃ dāvāgniṃ kaścidapi tarituṃ na samarthaḥ*) No one at all is able to cross a mighty forest fire lying athwart the middle of the road, standing as an obstruction to the way.
+
+<!-- P3102546 -->
+After that the hotri recites the eighth mantra, अतूर्तो होता (*atūrto hotā*). The fire in the earthly world cannot be crossed. That is, no man is able to cross a forest fire burning in the middle of the road.
+
+<!-- P3102547 -->
+तूर्णिर्हव्यवाळिति शंसति वायुर्वै तूर्णिर्हव्यवाड्वायुर्हीदं सर्वं सद्यस्तरति यदिदं किंच वायुर्देवेभ्यो हव्यं वहति वायुमेव तदंतरिक्षलोक आयातयति (*tūrṇirhavyavāḷiti śaṃsati vāyurvai tūrṇirhavyavāḍvāyurhīdaṃ sarvaṃ sadyastarati yadidaṃ kiñca vāyurdevebhyo havyaṃ vahati vāyumeva tadantarikṣaloka āyātayati*) He recites "the swift carrier of oblations"; Vayu is the swift carrier of oblations, for Vayu at once crosses all this that exists, and Vayu carries the oblation to the gods; thereby he brings just Vayu to rest in the world of the atmosphere.
+
+<!-- P3102548 -->
+He prescribes the ninth section. तरतीतितूर्णिः (*taratītitūrṇiḥ*) He who crosses is swift (turni). वायोः सर्वतरणसामर्थ्यं प्रसिद्धं (*vāyoḥ sarvataraṇasāmarthyaṃ prasiddhaṃ*) The capacity of Vayu to cross everything is well known. हव्यं वहतीतिहव्यवाड्विर्वहनस्य क्रियारूपस्य वायुनिष्पाद्यत्वादसौ हव्यं वहति (*havyaṃ vahatītihavyavāḍvirvahanasya kriyārūpasya vāyuniṣpādyatvādasau havyaṃ vahati*) He who carries the oblation is the carrier of oblations (havyavat); since the act of carrying, which is of the nature of an action, is brought about by Vayu, he carries the oblation. **NOTE**
+
+<!-- P3102549 -->
+Next the hotri recites the ninth mantra, तूर्णिर्हव्यवाट् (*tūrṇirhavyavāṭ*). This sentence indicates Agni in the nature of wind. The word turni is formed from the root tr, to cross. The wind passes over all things. Moreover, Agni in the form of wind is havyavat, that is, he carries the oblation offered into the fire as an offering to the gods and takes it to them. For these reasons Agni, moving in the atmosphere in the form of wind, is described in this mantra as the swift carrier of oblations.
+
+<!-- P3102550 -->
+आ देवो देवान्यक्षदिति शंसत्यसौ वै देवो देवानावहत्येतमेव तदेतस्मिंल्लोक आयातयति (*ā devo devānyakṣaditi śaṃsatyasau vai devo devānāvahatyetameva tadetasmiṃlloka āyātayati*) He recites "may the god sacrifice to the gods"; that yonder is the god who brings the gods hither; thereby he brings just him to rest in this world.
+
+<!-- P3102551 -->
+He prescribes the tenth section. असावादित्यो देवः स्वोदयास्तमयाभ्यां होमकालसूचनेन देवानावक्षत् आवहति (*asāvādityo devaḥ svodayāstamayābhyāṃ homakālasūcanena devānāvakṣat āvahati*) That sun, the god, by his rising and setting, which indicate the time of the offering, brings the gods hither.
+
+<!-- P3102552 -->
+The hotri recites the tenth mantra, आ देवो देवान्यक्षत् (*ā devo devānyakṣat*). Here the word deva indicates the sun, whom we see directly. The meaning of this mantra is that this sun-god brings the gods to the place of sacrifice at the offerings and the like performed at the times of sunrise and sunset.
+
+<!-- P3102553 -->
+यक्षदग्निर्देवो देवानिति शंसत्ययं वा अग्निर्देवो देवान्यजत्यग्निमेव तदस्मिंल्लोक आयातयति (*yakṣadagnirdevo devāniti śaṃsatyayaṃ vā agnirdevo devānyajatyagnimeva tadasmiṃlloka āyātayati*) He recites "may Agni the god sacrifice to the gods"; this Agni is the god who sacrifices to the gods; thereby he brings just Agni to rest in this world.
+
+<!-- P3102554 -->
+He prescribes the eleventh section. अयं भूमौ दृश्यमानोऽग्निर्देवो देवान्यजतीति प्रसिद्धं (*ayaṃ bhūmau dṛśyamāno 'gnirdevo devānyajatīti prasiddhaṃ*) It is well known that this Agni seen on the earth, the god, sacrifices to the gods.
+
+<!-- P3102555 -->
+यक्षदग्निर्देवो देवान् (*yakṣadagnirdevo devān*) is the eleventh mantra. Here deva means the fire (agni) familiar to us on the earth. This Agni invites the gods to the sacrifices and offerings that we perform; that is, he brings them to the sacrificial altar both to partake of the oblation and to hear the prayer in the form of praise that we make.
+
+<!-- P3102556 -->
+सो अध्वरा करति जातवेदा इति शंसति वायुर्वै जातवेदा वायुर्हीदं सर्वं करोति यदिदं किंच वायुमेव तदंतरिक्षलोक आयातयति (*so adhvarā karati jātavedā iti śaṃsati vāyurvai jātavedā vāyurhīdaṃ sarvaṃ karoti yadidaṃ kiñca vāyumeva tadantarikṣaloka āyātayati*) He recites "he, Jatavedas, performs the rites"; Vayu is Jatavedas, for Vayu does all this that exists; thereby he brings just Vayu to rest in the world of the atmosphere.
+
+<!-- P3102557 -->
+He prescribes the twelfth section. उच्छ्वासनिःश्वासप्रदानेन जातं प्राणिनं वेदयति जीवनयुक्तत्वेन ज्ञापयतीति वायुर्जातवेदाः (*ucchvāsaniḥśvāsapradānena jātaṃ prāṇinaṃ vedayati jīvanayuktatvena jñāpayatīti vāyurjātavedāḥ*) By giving inhalation and exhalation he makes known the born living being, he makes it known as endowed with life; therefore Vayu is Jatavedas. स चाध्वरा सर्वयज्ञान्करोति निष्पादयति व्यापाररूपस्यानुष्ठानस्य वाय्वधीनत्वात् (*sa cādhvarā sarvayajñānkaroti niṣpādayati vyāpārarūpasyānuṣṭhānasya vāyvadhīnatvāt*) And he performs the rites, that is, he accomplishes all sacrifices, because the performance, which consists of action, depends upon Vayu. एष द्वादशसु पदेषु सूर्याग्निवायवः चतुरावृत्ताः (*eṣa dvādaśasu padeṣu sūryāgnivāyavaḥ caturāvṛttāḥ*) Thus in the twelve sections the sun, Agni and Vayu are each repeated four times.
+
+<!-- P3102558 -->
+Next the hotri recites the twelfth (and last) of the nivid mantras, सो अध्वरा करति जातवेदाः (*so adhvarā karati jātavedāḥ*). Here the word jatavedas means one who knows the dealings and so on of all creatures or living beings. This very wind, which moves in the bodies of all living beings in the form of inhalation and exhalation, is the Agni famed by the name Jatavedas. The meaning is that this Agni named Jatavedas, by his manifold activities in the form of wind, helps men and carries out the sacrificial rite.
+
+<!-- P3102559 -->
+English Translation
+
+<!-- P3102560 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये दशमाध्यायस्य द्वितीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye daśamādhyāyasya dvitīyaḥ khaṇḍaḥ*) Thus ends the second section of the tenth chapter in the commentary on the Aitareya Brahmana, the Vedartha-prakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3102561 -->
+Here the second section in the tenth chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3102562 -->
+अथ दशमाध्याये तृतीयः खंडः (*atha daśamādhyāye tṛtīyaḥ khaṇḍaḥ*) Now the third section in the tenth chapter. The third section in the tenth chapter. [Some special points in the order of reciting the sukta of the achchhavaka shastra] प्र वो देवायाग्नय इत्यनुष्टुभः (*pra vo devāyāgnaya ityanuṣṭubhaḥ*) "Pra vo devayagnaye": the verses are anushtubh. प्रथमो पदे विहरति तस्मात् स्त्र्यरू विहरति समुस्यत्युत्तरे पदे तस्मात्पुमानूरू समुस्यति तन्मिथुनं मिथुनमेव तदुक्थमुखे करोति प्रजात्यै प्रजायते प्रजया पशुभिर्य एवं वेद (*prathamo pade viharati tasmāt stryarū viharati samusyatyuttare pade tasmātpumānūrū samusyati tanmithunaṃ mithunameva tadukthamukhe karoti prajātyai prajāyate prajayā paśubhirya evaṃ veda*) In the first verse he separates the two former quarter-verses; therefore a woman separates her thighs; in the latter quarter-verses he joins them; therefore a man joins his thighs; that is a couple; thus he makes a couple at the beginning of the uktha, for procreation; he who knows thus is born in offspring and cattle. निविदो यानि द्वादशपदानि भागरूपाणि तान्युक्तानि (*nivido yāni dvādaśapadāni bhāgarūpāṇi tānyuktāni*) The twelve parts, in the form of sections, of the nivid have been stated. अथ तदनंतरभावि सूक्तं विधत्ते (*atha tadanantarabhāvi sūktaṃ vidhatte*) Now he prescribes the sukta which follows after it. प्र व इत्यादि सूक्तस्य प्रतीकं तस्मिन्सूक्ते याः सप्तसंख्याता अनुष्टुप्छंदस्का ऋचः संति ताः शंसेदिति शेषः (*pra va ityādi sūktasya pratīkaṃ tasminsūkte yāḥ saptasaṅkhyātā anuṣṭupchandaskā ṛcaḥ santi tāḥ śaṃsediti śeṣaḥ*) "Pra va" and the rest is the opening words of the sukta; the verses in that sukta, seven in number, in the anushtubh metre, these he should recite: this is the completion of the sentence. प्रथमायामृचि यौ प्रथमद्वितीयपादौ तयोर्विहरणं विधत्ते (*prathamāyāmṛci yau prathamadvitīyapādau tayorviharaṇaṃ vidhatte*) He prescribes the separation of the first and second quarter-verses in the first verse. विहरणं पृथक्करणं द्वयोः पादयोर्मध्ये विहारं विच्छेदं कृत्वा पठेत् (*viharaṇaṃ pṛthakkaraṇaṃ dvayoḥ pādayormadhye vihāraṃ vicchedaṃ kṛtvā paṭhet*) Separation is a making apart: having made a pause, a break, between the two quarter-verses, he should recite. यस्मादत्र पादयोः परस्परवियोगस्तस्माल्लोकेऽपि स्त्री संभोगकाले स्वकीये ऊरू विहरति वियोजयति (*yasmādatra pādayoḥ parasparaviyogastasmālloke 'pi strī sambhogakāle svakīye ūrū viharati viyojayati*) Since here the two quarter-verses are separated from each other, so also in the world a woman at the time of union separates her own thighs, parts them. तस्मादृचि तृतीयचतुर्थपादयोरविच्छेदं विधत्ते (*tasmādṛci tṛtīyacaturthapādayoravicchedaṃ vidhatte*) In the verse he prescribes no break between the third and fourth quarter-verses. यस्मात्तृतीयचतुर्थपादयोरुत्तरार्धगतयोः संयोजनं तस्माल्लोकेऽप्यपरिवर्ती पुमान् भोगकाले स्वकीये ऊरू समुस्यति संयोजयति (*yasmāttṛtīyacaturthapādayoruttarārdhagatayoḥ saṃyojanaṃ tasmālloke 'pyaparivartī pumān bhogakāle svakīye ūrū samusyati saṃyojayati*) Since the third and fourth quarter-verses, which belong to the latter half, are joined, so also in the world a man at the time of union keeps his own thighs together, joins them. तदुभयं मिलित्वा मिथुनं भवति तस्मादुक्थमुखे शस्त्रस्योपक्रमे मिथुनमेव करोति (*tadubhayaṃ militvā mithunaṃ bhavati tasmādukthamukhe śastrasyopakrame mithunameva karoti*) Both together make a couple; therefore at the opening of the uktha, at the beginning of the shastra, he makes just a couple. तच्च यजमानस्य प्रजननाय संपद्यते (*tacca yajamānasya prajananāya sampadyate*) And that becomes for the sacrificer a means of procreation. He praises the knowing:
+
+<!-- P3102563 -->
+So far the twelve sentences of the nivid mantras have been explained. Now the sukta part will be explained. Since it is said प्र वो देवायाग्नये (*pra vo devāyāgnaye*), the meaning is that that sukta (Rigveda Samhita 3-13) is to be recited. In this sukta there are seven verses. All of them are in the anushtubh metre. When reciting the first and second quarter-verses of the first verse, one must stop between them and say them separately. The word viharati used here means separation, or saying with a pause. This is compared with the union of woman and man.
+
+<!-- P3102564 -->
+At the time of union the woman lies with her two thighs spread apart. Therefore (accordingly) one should recite one quarter-verse, then leave a little interval, and then recite the second quarter-verse. But when reciting the third and fourth quarter-verses one should not do so, but should join the two quarter-verses together and recite them. For when a man unites with a woman he keeps his two thighs together, not apart, within. Thereby, that is, by such union, there comes a couple (mutual union), and from it offspring arises. By following this order at the beginning of reciting the shastra mantras, the sacrificer who performs the sacrifice obtains male offspring and wealth of cattle. The man who knows this order and acts accordingly obtains male offspring and wealth of cattle and lives happily.
+
+**Progress note:** Done through PDF page 748
