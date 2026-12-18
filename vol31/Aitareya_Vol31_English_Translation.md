@@ -5296,4 +5296,128 @@ This is the mantra he recites. This mantra must be said when Soma is being broug
 <!-- P3101724 -->
 श्येनो न योनिं सदनं धिया कृतमित्यासन्ने (*śyeno na yoniṃ sadanaṃ dhiyā kṛtamityāsanne*) "Like a falcon to its place, the seat made by thought", when he is seated.
 
-**Progress note:** Done through PDF page 464
+<!-- done W0102 (PDF pp. 464-471) -->
+<!-- P3101725 -->
+He prescribes the sixteenth verse: आसन्ने हविर्धानं प्रति सोमे समीपवर्तिनि सत्येतामनुब्रूयात् (*āsanne havirdhānaṃ prati some samīpavartini satyetāmanubrūyāt*) when Soma is near, close to the Havirdhana, he should recite this. नकार उपमार्थः (*nakāra upamārthaḥ*) The particle "na" has the sense of comparison. यथा श्येनः पक्षी तत्र तत्र संचारं कृत्वा योनिं स्वस्थानं प्राप्नोति तथा धिया यजमानर्त्विग्भ्ध्या कृतं संपादितं सदनं हविर्धानं प्रति सोम एषतीति वक्ष्यमाणेन संबंधः (*yathā śyenaḥ pakṣī tatra tatra sañcāraṃ kṛtvā yoniṃ svasthānaṃ prāpnoti tathā dhiyā yajamānartvigbhdhyā kṛtaṃ sampāditaṃ sadanaṃ havirdhānaṃ prati soma eṣatīti vakṣyamāṇena sambandhaḥ*) Just as the falcon, after roaming here and there, reaches its place, its own abode, so Soma goes towards the seat, the Havirdhana, made ready by the sacrificer and the priests with their thought; this is the connection with what is to be said.
+
+<!-- P3101726 -->
+Next the Hotr recites the sixteenth verse,
+
+<!-- P3101727 -->
+(16) श्येनो न योनिं सदनं धिया कृतं हिरण्ययमासदं देव एषति (*śyeno na yoniṃ sadanaṃ dhiyā kṛtaṃ hiraṇyayamāsadaṃ deva eṣati*) Like a falcon to its place, the god goes to the seat made by thought, the golden seat. ए रिणंति बर्हिषि प्रियं गिराश्वो न देवा अप्येति यज्ञियः (*e riṇanti barhiṣi priyaṃ girāśvo na devā apyeti yajñiyaḥ*) They make the dear one flow on the sacred grass with song; the worthy of sacrifice comes to the gods like a horse.
+
+<!-- P3101728 -->
+(Rigveda Samhita 9-71-6)
+
+<!-- P3101729 -->
+This is the mantra he recites. This verse must be recited when the priests, with Soma, approach the Havirdhana or seat where Soma is placed. In ordinary life, the falcon, after roaming in many places, finally approaches its own place, the nest, and sits in it; in the same way the deity Soma goes and reaches the Havirdhana, that is, the seat for placing Soma, which the priests and the sacrificer have built by the power of their intelligence. This is the main purport of this mantra.
+
+<!-- P3101730 -->
+हिरण्ययमासदं देव एषतीति (*hiraṇyayamāsadaṃ deva eṣatīti*) "The god goes to the golden seat."
+
+<!-- P3101731 -->
+He repeats the second quarter: हिरण्ययं सुवर्णसदृशं कृष्णाजिनमासदमुप- वेशनयोग्यं सोमो देव एषति प्राप्नोति (*hiraṇyayaṃ suvarṇasadṛśaṃ kṛṣṇājinamāsadamupa- veśanayogyaṃ somo deva eṣati prāpnoti*) golden, like gold, is the black antelope skin, the seat fit for sitting; the god Soma goes, that is, reaches it. इषु गतावितिधातुः (*iṣu gatāvitidhātuḥ*) The root is "ish", in the sense of going.
+
+<!-- P3101732 -->
+He explains the meaning of the second quarter of this verse. The word हिरण्ययं (*hiraṇyayaṃ*) means like gold, that is, most excellent. The word सदनं (*sadanaṃ*) means a place; it is the black antelope skin spread on the ground and prepared for placing Soma. The god Soma comes and sits on such an excellent seat.
+
+<!-- P3101733 -->
+हिरण्ययमिव ह वा एष एतद्देवेभ्यश्छदयति यत्कृष्णा- जिनं तस्मादेतामन्वाह (*hiraṇyayamiva ha vā eṣa etaddevebhyaśchadayati yatkṛṣṇā- jinaṃ tasmādetāmanvāha*) This black antelope skin which he spreads for the gods is, as it were, golden; therefore he recites this verse.
+
+<!-- P3101734 -->
+He explains the word "golden". हविर्धानस्य शकटस्योपरि सोमस्थाप- नार्थे कृष्णाजिनमास्तृणंति (*havirdhānasya śakaṭasyopari somasthāpa- nārthe kṛṣṇājinamāstṛṇanti*) Upon the Havirdhana cart they spread a black antelope skin for the placing of Soma. तथाचापस्तंब आह (*tathācāpastamba āha*) And so Apastamba says: दक्षिणस्य हविर्धानस्य नीडे पूर्ववत्कृष्णाजिनास्तरणं राज्ञः सादनं (*dakṣiṇasya havirdhānasya nīḍe pūrvavatkṛṣṇājināstaraṇaṃ rājñaḥ sādanaṃ*) in the nest of the southern Havirdhana, as before, the spreading of the black antelope skin and the seating of the king. यदेतत्कृष्णाजिनमस्ति तदेतद्धिरण्ययमिव ह वै सुवर्णनिर्मितासनमिव देवार्थमेषोऽध्वर्यु- श्छदयत्यास्तृणाति (*yadetatkṛṣṇājinamasti tadetaddhiraṇyayamiva ha vai suvarṇanirmitāsanamiva devārthameṣo 'dhvaryu- śchadayatyāstṛṇāti*) This black antelope skin that is there, the Adhvaryu covers and spreads for the gods as if it were golden, like a seat made of gold. तस्मान्मंत्रे हिरण्ययमित्युपपन्नं (*tasmānmantre hiraṇyayamityupapannaṃ*) Therefore "golden" in the mantra is fitting. एतन्मंत्रविधिमुप- संहरति (*etanmantravidhimupa- saṃharati*) He concludes the injunction of this mantra: यस्मादासन्नदेशस्यानुकूलीयम्युक्तस्मादेतामनुब्रूयात् (*yasmādāsannadeśasyānukūlīyamyuktasmādetāmanubrūyāt*) because this verse is suited to the place that is near, therefore he should recite it.
+
+<!-- P3101735 -->
+He explains the meaning of the word "golden". A black antelope skin is spread over the Havirdhana cart for placing Soma. It is the custom to make and prepare a seat of gold (a throne or the like) for kings to sit on. In the same way, for the king (the deity Soma is called by the honorific word "king" in Vedic literature) to sit, they spread and prepare in the seat a black antelope skin, which is like gold and excellent. On this matter the Apastamba Srauta Sutra says दक्षिणस्य हविर्धानस्य नीडे पूर्ववत्कृष्णाजिनास्तरणं राज्ञःसादनं (*dakṣiṇasya havirdhānasya nīḍe pūrvavatkṛṣṇājināstaraṇaṃ rājñaḥsādanaṃ*) (Apastamba Srauta Sutra 11-16-10), meaning the spreading of the black antelope skin in the nest of the southern Havirdhana as before, and the seating of the king. The priests have spread the black antelope skin on the place of sacrifice so that the gods may come to the sacrifice and sit. This black antelope skin shines like a seat made of gold. Therefore this verse must be recited to point to this detail.
+
+<!-- P3101736 -->
+अस्तभ्नाद्यामसुरो विश्ववेदा इति वारुण्या परिदधाति (*astabhnādyāmasuro viśvavedā iti vāruṇyā paridadhāti*) He concludes with the verse addressed to Varuna, "The Asura, knowing all, propped up the sky".
+
+<!-- P3101737 -->
+He prescribes the conclusion with the seventeenth verse: चतुर्थपादे वरुणस्य व्रतानीति श्रव- णादियं वारुणे (*caturthapāde varuṇasya vratānīti śrava- ṇādiyaṃ vāruṇe*) because "the laws of Varuna" is heard in the fourth quarter, this verse is Varuna's.
+
+<!-- P3101738 -->
+Next, in this rite, the Hotr recites the seventeenth verse,
+
+<!-- P3101739 -->
+(17) अस्तभ्नाद्द्यामसुरो विश्ववेदा अमिमीत वरिमाणं पृथिव्याः (*astabhnāddyāmasuro viśvavedā amimīta varimāṇaṃ pṛthivyāḥ*) The Asura who knows all propped up the sky and measured out the breadth of the earth. आसीदद्विश्वा भुवनानि सम्राड्विश्वेत्तानि वरुणस्य व्रतानि (*āsīdadviśvā bhuvanāni samrāḍviśvettāni varuṇasya vratāni*) The sovereign has taken his seat over all the worlds; all these are the laws of Varuna.
+
+<!-- P3101740 -->
+(Rigveda Samhita 8-42-1)
+
+<!-- P3101741 -->
+He recites this mantra, addressed to the deity Varuna, and brings the rite to an end. Because the word वरुणस्य (*varuṇasya*) ("of Varuna") is used in the fourth quarter of this verse, this mantra is addressed to Varuna.
+
+<!-- P3101742 -->
+वरुणदेवत्यो वा एष तावद्यावदुपनद्धो यावत्परि- श्रितानि प्रपद्यते (*varuṇadevatyo vā eṣa tāvadyāvadupanaddho yāvatpari- śritāni prapadyate*) Soma belongs to Varuna as long as he is bound and until he enters the enclosures. स्त्यैवैनं तद्देवतया स्वेन- छंदसा समर्थयति (*styaivainaṃ taddevatayā svena- chandasā samarthayati*) Thereby he makes him prosper with his own deity and his own metre.
+
+<!-- P3101743 -->
+तस्या सोमसंबंधं दर्शयति (*tasyā somasambandhaṃ darśayati*) He shows the connection of that verse with Soma. पूर्ववद्व्याख्येयं (*pūrvavadvyākhyeyaṃ*) It is to be explained as before.
+
+<!-- P3101744 -->
+This verse praises the deity Varuna. Its main purport is this: Varuna, the lord of all wealth (or of all things) and possessed of power, has set the atmosphere firmly in its place. He has fashioned the extent of the earth. Varuna, the universal sovereign, stands pervading all the worlds. All the well-known acts are the greatness of Varuna. In the life of the world, all the activities that go on continuously without a break, such as birth and death, are the powerful ordinances of Varuna. Therefore, as long as the Soma plants are bound with cloth and placed in the Havirdhana place, and as long as they are covered with a spreading of kusha grass (chadi), Soma is as if under the control of Varuna. Therefore, when the Hotr recites this mantra at this time, Soma is released from the noose of Varuna and attains growth. This verse is in the tristubh metre. Since the tristubh metre also had a part when Soma was formerly brought from heaven to the earth, this metre also is regarded as Soma's own metre. By the recitation of this own metre the deity Soma is pleased and attains growth.
+
+<!-- P3101745 -->
+तं यद्युप वा धावेयुरभयं वेच्छेरन्नेवा वंदस्व वरुणं बृहंतमित्येतया परिदध्यात् (*taṃ yadyupa vā dhāveyurabhayaṃ veccherannevā vandasva varuṇaṃ bṛhantamityetayā paridadhyāt*) If people should run up to him, or should wish for freedom from fear, he should conclude with the verse "So praise Varuna, the great".
+
+<!-- P3101746 -->
+Now he prescribes a different verse for a special occasion. तं यजमानमितरे बंधवो जीवार्थिनो यद्युप वा धावेयुः प्राप्नुयुः (*taṃ yajamānamitare bandhavo jīvārthino yadyupa vā dhāveyuḥ prāpnuyuḥ*) If other kinsmen, seeking to live, should run up to that sacrificer, that is, come to him; अथवा वैरिभ्यो भीता अभयं यजमानसमीपे यदीच्छेदंस्तदानीमेवा वंदस्वेत्येतया परिदध्यात् (*athavā vairibhyo bhītā abhayaṃ yajamānasamīpe yadīcchedaṃstadānīmevā vandasvetyetayā paridadhyāt*) or, frightened of enemies, should wish for safety near the sacrificer, then he should conclude with this verse beginning "So praise".
+
+<!-- P3101747 -->
+If the sacrificer's kinsmen, or people frightened of enemies, desire the sacrificer's protection and wish to obtain refuge with him, then the Hotr, instead of the verse mentioned above beginning अस्तभ्नाद्द्यां (*astabhnāddyāṃ*),
+
+<!-- P3101748 -->
+(17) एवा वंदस्व वरुणं बृहंतं नमुस्या धीरममृतस्य गोपां (*evā vandasva varuṇaṃ bṛhantaṃ namusyā dhīramamṛtasya gopāṃ*) So praise Varuna, the great; pay homage to the wise one, the guardian of immortality. स नः शर्म त्रिवरूथं वियंसत्पातं नो द्यावापृथिवी उपस्थे (*sa naḥ śarma trivarūthaṃ viyaṃsatpātaṃ no dyāvāpṛthivī upasthe*) May he grant us a threefold shelter; may heaven and earth protect us in their lap.
+
+<!-- P3101749 -->
+(Rigveda Samhita 8-42-2)
+
+<!-- P3101750 -->
+He should recite this verse and bring the rite to an end. The main purport of this verse is this: O singer, praise Varuna alone, the great one. Pay homage to Varuna alone, the protector of immortality (the one who can bestow a deathless state) and the wise. May that same Varuna provide you with a house with threefold protection (such as may arise from earth, water and air). May heaven and earth both protect us who are close at hand. Thus.
+
+<!-- P3101751 -->
+यावद्भ्यो हाभयमिच्छति यावद्भ्यो हाभयं ध्या- यति तावद्भ्यो हाभयं भवति (*yāvadbhyo hābhayamicchati yāvadbhyo hābhayaṃ dhyā- yati tāvadbhyo hābhayaṃ bhavati*) For as many as he wishes freedom from fear, for as many as he thinks of freedom from fear, for so many there is freedom from fear. यत्रैवं विद्वा- नेतया परिदधाति तस्मादेवं विद्वानेतयैव परि- दध्यात् (*yatraivaṃ vidvā- netayā paridadhāti tasmādevaṃ vidvānetayaiva pari- dadhyāt*) Where one who knows this concludes with this verse, therefore one who knows this should conclude with this very verse.
+
+<!-- P3101752 -->
+He concludes this injunction, with praise of the knowledge of the Hotr: यत्र यो- गे यथोक्तार्थं विद्वान्होतैतया परिदध्यात्तत्र यजमानो यावद्भ्यो बंधुभ्यो हृद्रोगपरिहाररूपमभयमिच्छत्यथवा वैरिभीतिपरिहाररूपम- भयं ध्यायति तावद्भ्यः सर्वेभ्यस्तादृशमभयं भवति (*yatra yo- ge yathoktārthaṃ vidvānhotaitayā paridadhyāttatra yajamāno yāvadbhyo bandhubhyo hṛdrogaparihārarūpamabhayamicchatyathavā vairibhītiparihārarūpama- bhayaṃ dhyāyati tāvadbhyaḥ sarvebhyastādṛśamabhayaṃ bhavati*) where in such an occasion the Hotr who knows the meaning as stated concludes with this verse, there, for as many kinsmen as the sacrificer wishes freedom from fear, in the form of the removal of heart disease, or thinks of freedom from fear, in the form of the removal of fear of enemies, for all of them there comes such freedom from fear. तस्मादेवा वंदस्वे- त्यनयैव परिदध्यात् (*tasmādevā vandasve- tyanayaiva paridadhyāt*) Therefore he should conclude with this very verse beginning "So praise".
+
+<!-- P3101753 -->
+In a sacrifice where the sacrificer desires relief from disease, such as heart disease, of those afflicted (his kinsmen or dependants), or desires protection for those frightened of enemies, on such an occasion the Hotr should recite the above verse beginning एवा वंदस्व (*evā vandasva*) and bring the rite to completion. By doing so the diseases and the like of the kinsfolk and dependants who rely on the sacrificer, and the fear of enemies, are removed; this is the meaning. Therefore the discerning Hotr, keeping chiefly in view the protection of the sacrificer and his dependants in sacrifices and the like, should recite this mantra as the occasion requires and complete the rite.
+
+<!-- P3101754 -->
+ता एताः सप्तदशान्वाह रूपसमृद्धा एतद्वै यज्ञस्य समृद्धं यद्रूपसमृद्धं यत्कर्म क्रियमाण- मृगभिवदति (*tā etāḥ saptadaśānvāha rūpasamṛddhā etadvai yajñasya samṛddhaṃ yadrūpasamṛddhaṃ yatkarma kriyamāṇa- mṛgabhivadati*) He recites these seventeen verses, which are rich in form; that is the richness of the sacrifice, that which is rich in form, when the verse speaks of the rite being performed. तासां त्रिः प्रथमामन्वाह त्रिरुत्तमां (*tāsāṃ triḥ prathamāmanvāha triruttamāṃ*) Of them he recites the first thrice and the last thrice. ता एकविंशतिः संपद्यंत (*tā ekaviṃśatiḥ sampadyanta*) Those come to twenty-one. एकविंशो वै प्रजापति- र्द्वादश मासाः पंचर्तवस्त्रय इमे लोका असावादित्य एकविंशः (*ekaviṃśo vai prajāpati- rdvādaśa māsāḥ pañcartavastraya ime lokā asāvāditya ekaviṃśaḥ*) Prajapati is twenty-one: twelve months, five seasons, these three worlds, and yonder sun as the twenty-first.
+
+<!-- P3101755 -->
+मंत्रगतसंख्यादिकं दर्शयति (*mantragatasaṅkhyādikaṃ darśayati*) He shows the number and the like belonging to the mantras.
+
+<!-- P3101756 -->
+Now the details such as the number of mantras used in this rite are told. The total number of mantras in this rite is seventeen. All these seventeen mantras make known the details of this rite called the leading forward of Agni and Soma. By the recitation of mantras that contain explanations of meaning in accordance with the rite, the rite attains prosperity. Of those seventeen mantras it is the custom to recite the first mantra and the last mantra three times each. Therefore the total number of mantras (3+15+3=21) becomes twenty-one. This number twenty-one is the sign of Prajapati. How is that? There are twelve months (in a year); five seasons (with the idea that the two seasons Hemanta and Shishira are one season); three worlds; and this sun: all together they make the number twenty-one. Moreover, the twelve months and five seasons denote time; the three worlds denote space; this sun (because he is visible to the eye) is of the nature of a thing; therefore the number twenty-one points to Prajapati, who is of the nature of time, space and thing; this is the meaning.
+
+<!-- P3101757 -->
+उत्तमा प्रतिष्ठा तद्दैवं क्षत्रं सा श्रीस्तदाधिपत्यं तद्ब्रध्नस्य विष्टपं तत्प्रजापतेरायतनं तत्स्वा- राज्यं (*uttamā pratiṣṭhā taddaivaṃ kṣatraṃ sā śrīstadādhipatyaṃ tadbradhnasya viṣṭapaṃ tatprajāpaterāyatanaṃ tatsvā- rājyaṃ*) That is the highest support; that is the divine ruling power; that is glory; that is lordship; that is the summit of Bradhna; that is the abode of Prajapati; that is self-rule.
+
+<!-- P3101758 -->
+उक्तसंख्याप्रशंसार्थमेकविंशतिसंख्यापूरण आदित्ये बहून्गुणान्स्व- र्शयति (*uktasaṅkhyāpraśaṃsārthamekaviṃśatisaṅkhyāpūraṇa āditye bahūnguṇānsva- rśayati*) To praise the stated number, he shows many qualities in the sun, who completes the number twenty-one. योयमादित्योऽसावुत्तमा प्रतिष्ठा (*yoyamādityo 'sāvuttamā pratiṣṭhā*) This sun is the highest support, तल्लोकानां स्थैर्येणा- वस्थानात् (*tallokānāṃ sthairyeṇā- vasthānāt*) because the worlds stand firmly on him. तदादित्यस्वरूपमेव दैवं क्षत्रं देवसंबंधिनी क्षत्रजातिः (*tadādityasvarūpameva daivaṃ kṣatraṃ devasambandhinī kṣatrajātiḥ*) That, being of the very nature of the sun, is the divine ruling power, the ruling class belonging to the gods; आदित्यो वै दैवं क्षत्रं (*ādityo vai daivaṃ kṣatraṃ*) "The sun is the divine ruling power", इत्यन्यत्राभिधानात् (*ityanyatrābhidhānāt*) because it is so stated elsewhere. सा श्रीरादित्यप्राप्तिरेव भो- ग्यवस्तुसंपत्तिः (*sā śrīrādityaprāptireva bho- gyavastusampattiḥ*) That is glory, the attainment of the sun itself, the wealth of things to be enjoyed. तदादित्यमंडलमाधिपत्यं स्वामित्वप्रापकं (*tadādityamaṇḍalamādhipatyaṃ svāmitvaprāpakaṃ*) That sphere of the sun is lordship, which brings about mastery, आदित्य एषां भूतानामधिपतिः (*āditya eṣāṃ bhūtānāmadhipatiḥ*) "The sun is the lord of these beings", इति श्रुतेः (*iti śruteḥ*) according to the Veda. तन्मंडलं ब्रध्नस्यादित्यस्य विष्टपं स्थान- भूतं तदेव मंडलं प्रजापतेरप्यायतनं स्थानं (*tanmaṇḍalaṃ bradhnasyādityasya viṣṭapaṃ sthāna- bhūtaṃ tadeva maṇḍalaṃ prajāpaterapyāyatanaṃ sthānaṃ*) That sphere is the summit, the place, of Bradhna, the sun; that same sphere is also the abode, the place, of Prajapati, आदित्यमंडले प्रजा- पत्युपासनस्य अभिधानात् (*ādityamaṇḍale prajā- patyupāsanasya abhidhānāt*) because the worship of Prajapati in the sphere of the sun is declared. तदेव मंडलं स्वाराज्यं सारतंत्र्याभावात् (*tadeva maṇḍalaṃ svārājyaṃ sāratantryābhāvāt*) That same sphere is self-rule, because there is no dependence on another.
+
+<!-- P3101759 -->
+This sun is established in the highest place; he is the dwelling of the gods, that is, he is the support of heaven and the other worlds. This sun is the support of all things to be enjoyed (all things are produced from the sun); this sphere of the sun is like the lord of all living beings, that is, the whole moving and unmoving creation is subject to the sun; this sphere of the sun, that is, the place of the sun, is the abode of Prajapati, that is, his own place (because knowers of the truth meditate on and worship Prajapati, that is, the supreme Brahman, as being in the sphere of the sun); this sphere of the sun is a lordship over heaven that is not subject to others.
+
+<!-- P3101760 -->
+ऋध्नोत्येतव्मैवैताभिरेकविंशत्यैकविंशत्या (*ṛdhnotyetavmaivaitābhirekaviṃśatyaikaviṃśatyā*) He prospers him by these twenty-one, by the twenty-one.
+
+<!-- P3101761 -->
+He concludes: एकविंशति संख्याभिरेताभिर्ऋग्भिरेतं यजमानं समृ- द्धं करोत्येव (*ekaviṃśati saṅkhyābhiretābhirṛgbhiretaṃ yajamānaṃ samṛ- ddhaṃ karotyeva*) with these verses, twenty-one in number, he indeed makes this sacrificer prosperous. अभ्यासोऽध्यायसमाप्त्यर्थः (*abhyāso 'dhyāyasamāptyarthaḥ*) The repetition is for the completion of the chapter.
+
+<!-- P3101762 -->
+The Hotr completes this rite with the recitation of twenty-one verses and makes the sacrificer prosper.
+
+<!-- P3101763 -->
+English Translation
+
+<!-- P3101764 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य पंचमाध्याये चतुर्थः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya pañcamādhyāye caturthaḥ khaṇḍaḥ*) Thus ends the fourth section of the fifth chapter of the commentary on the Aitareya Brahmana, in the Vedarthaprakasha of Madhava, composed by the venerable Sayanacharya.
+
+<!-- P3101765 -->
+Here ends the fourth section of the fifth chapter of the Aitareya Brahmana.
+
+**Progress note:** Done through PDF page 471
