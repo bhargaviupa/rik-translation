@@ -8829,4 +8829,104 @@ If the hotri wishes that his sacrificer's power of speech should be lost, so tha
 <!-- P3102872 -->
 Now he shows the power of this shastra to give the desired result: पूर्वोक्तानि प्राणादीनि सर्वाण्यंगानि (*pūrvoktāni prāṇādīni sarvāṇyaṅgāni*) the vital breath and the rest, all the limbs stated before. संपूर्णो देहः सर्व आत्मा (*sampūrṇo dehaḥ sarva ātmā*) The whole body is the whole self. तत्समृद्धिकामो होताऽस्य यजमानस्य संबंधि तदेव प्रउगशस्त्रं यथापूर्वं गुरोः समीपे पुरा येन क्रमेण पठितं तथैव ऋजुक्ल्प्तं कस्यचिदवयवस्यान्यथात्वाभा-वादृजुत्वं तथा क्लृप्तं संपादितं कृत्वा शंसेत् (*tatsamṛddhikāmo hotā 'sya yajamānasya sambandhi tadeva praugaśastraṃ yathāpūrvaṃ guroḥ samīpe purā yena krameṇa paṭhitaṃ tathaiva ṛjuklptaṃ kasyacidavayavasyānyathātvābhā-vādṛjutvaṃ tathā klṛptaṃ sampāditaṃ kṛtvā śaṃset*) The hotri, wishing the prosperity of that sacrificer, should recite that same Prauga shastra of his as before, in just the order in which it was formerly recited near the teacher, arranged correctly, that is, with no part of it changed and so correct, thus prepared. ततः काम्यमानसमृद्धिः सिद्ध्यति (*tataḥ kāmyamānasamṛddhiḥ siddhyati*) Then the desired prosperity is accomplished.
 
-**Progress note:** Done through PDF page 817
+<!-- done W0172 (PDF pp. 817-823) -->
+<!-- P3102873 -->
+Having stated so far the good and harm that the hotri can do, he now explains the special fruits to be obtained from the shastra mantra. The vital breath and the rest stated before are called all the limbs. When the body is endowed with all these limbs, it is said to be complete and possessed of the self. Now, if the hotri wishes prosperity for the sacrificer and for himself, then when reciting the Prauga shastra at the sacrificer's sacrifice he must recite the mantras in the very order in which he formerly practised and learned them in the presence of his teacher, in the correct order, with the accents, and with great care, so as to leave room for no kind of omission or fault. By so doing, the desired aims and wishes of himself and of the sacrificer are fulfilled.
+
+<!-- P3102874 -->
+सर्वैरंगैः सर्वेणात्मना समृध्यते य एवं वेद (*sarvairaṅgaiḥ sarveṇātmanā samṛdhyate ya evaṃ veda*) He who knows thus prospers with all his limbs and with his whole self.
+
+<!-- P3102875 -->
+He praises the knowing: स्पष्टोऽर्थः (*spaṣṭo 'rthaḥ*) the meaning is clear.
+
+<!-- P3102876 -->
+The man who rightly understands the matters stated above and acts accordingly, endowed with strength in all his limbs and glad in spirit, obtains all prosperity and enjoys happiness.
+
+<!-- P3102877 -->
+English Translation
+
+<!-- P3102878 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाशे ऐतरेयब्राह्मणभाष्यस्य एकादशाध्याये तृतीयः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśe aitareyabrāhmaṇabhāṣyasya ekādaśādhyāye tṛtīyaḥ khaṇḍaḥ*) Thus ends the third section in the eleventh chapter of the commentary on the Aitareya Brahmana, in the Vedarthaprakasha of the Madhaviya, composed by the illustrious Sayanacharya.
+
+<!-- P3102879 -->
+Here the third section in the eleventh chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3102880 -->
+अथ एकादशाध्याये चतुर्थः खंडः (*atha ekādaśādhyāye caturthaḥ khaṇḍaḥ*) Now the fourth section in the eleventh chapter.
+
+<!-- P3102881 -->
+The fourth section in the eleventh chapter.
+
+<!-- P3102882 -->
+[All the deities of the Prauga shastra mantras are said to be only different forms, that is, the very nature, of the deity Agni.]
+
+<!-- P3102883 -->
+तदाहुर्यथा वाव स्तोत्रमेवं शस्त्रमाग्नेयीषु सामगा स्तुवते वायव्यया (*tadāhuryathā vāva stotramevaṃ śastramāgneyīṣu sāmagā stuvate vāyavyayā*) On this they say: as is the stotra, so is the shastra; the Samaveda singers praise with verses addressed to Agni, but with a verse addressed to Vayu होता प्रतिपद्यते कथमस्याग्नेय्योऽनुशस्ता भवंतीति (*hotā pratipadyate kathamasyāgneyyo 'nuśastā bhavantīti*) the hotri begins; how then do the verses addressed to Agni become recited after?
+
+<!-- P3102884 -->
+Now he raises the objection concerning the difference of deity between the stotra and the shastra: सामगानां यान्याज्यशस्त्राणि तदृच आग्नेय्य आम्नाताः (*sāmagānāṃ yānyājyaśastrāṇi tadṛca āgneyya āmnātāḥ*) the verses of the Ajya shastras of the Samaveda singers are handed down as addressed to Agni. अग्न आयाहि (*agna āyāhi*) [6-16-10] इत्यादिषु सामगैराज्यस्तोत्रपाठात् (*ityādiṣu sāmagairājyastotrapāṭhāt*) For the Ajya stotra is recited by the Samaveda singers in verses beginning thus. होता तु वायुवायाहि (*hotā tu vāyuvāyāhi*) [5-51-5] इत्यनया वायुव्यया प्रउगशस्त्रं प्रारभते (*ityanayā vāyuvyayā praugaśastraṃ prārabhate*) But the hotri begins the Prauga shastra with this verse addressed to Vayu. अतोऽनेन विलक्षण- देवताकेन शस्त्रेणाग्नेय्य ऋचः कथमनुशस्ता भवंति (*ato 'nena vilakṣaṇa- devatākena śastreṇāgneyya ṛcaḥ kathamanuśastā bhavanti*) Hence how do the verses addressed to Agni become recited after by this shastra, whose deity is different? अनुकूलशंसना- भावे स्तुतमनुशंसतीति शाखांतरं विरुध्येतेत्याक्षेपः (*anukūlaśaṃsanā- bhāve stutamanuśaṃsatīti śākhāntaraṃ virudhyetetyākṣepaḥ*) If there is no corresponding recitation, another recension, "he recites after what has been praised", would be contradicted; such is the objection.
+
+<!-- P3102885 -->
+It has been said in many places that, when the shastra mantras and the stotra mantras of the Samaveda are recited, there should be agreement between the shastra mantras of the Rigveda and the stotra mantras of the Samaveda in regard to the deity. That is, it is laid down that the mantras of the Rigveda and of the Samaveda should be addressed to the same kind of deities. But when the Samaveda singers sing the Ajya stotras, the mantras they recite have Agni for their deity. In the mantras beginning Agna ayahi (Sama. U. A. 1-1-4 to 7) only Agni is praised. But in the Prauga shastra mantra that the hotri of the Rigveda recites following the Ajya stotra, he recites the mantra addressed to the deity Vayu, Vayav a yahi (Rigveda Samhita 1-2-1). Is this not inconsistent? For the sentences beginning "he recites after what has been praised" (Ta. Bra. 9-5-10) are contrary to this. This is the objection.
+
+<!-- P3102886 -->
+अग्नेर्वा एताः सर्वास्तस्यो यदेता देवताः (*agnervā etāḥ sarvāstasyo yadetā devatāḥ*) All these deities are indeed forms of Agni.
+
+<!-- P3102887 -->
+He gives the answer to it: सप्तसु तृचेषु या एता वाय्वादयो देवताः प्रतीयंते ताः सर्वा अग्नेरेव शरीरभूताः (*saptasu tṛceṣu yā etā vāyvādayo devatāḥ pratīyante tāḥ sarvā agnereva śarīrabhūtāḥ*) the deities Vayu and the rest who are met with in the seven triplets, all of them are the very body of Agni. अतोऽग्निविषय-मेव कृत्स्नं शस्त्रं संपद्यत इति स्तोत्रगता आग्नेय्यऋचोऽनुशस्ता भवंति (*ato 'gniviṣaya-meva kṛtsnaṃ śastraṃ sampadyata iti stotragatā āgneyyaṛco 'nuśastā bhavanti*) Hence the whole shastra turns out to concern Agni alone, and so the verses addressed to Agni in the stotra are recited after.
+
+<!-- P3102888 -->
+The answer to this objection is stated. The Prauga shastra mantras that the hotri now recites consist of seven triplets addressed to different deities, beginning with Vayav a yahi (Rigveda Samhita 1-2-1,2,3). Although Vayu and the other deities are mentioned in them, the deities of all these seven triplets are regarded as being the body of Agni. Therefore it must be understood that in all the triplets of this shastra mantra Agni alone is praised. Hence the meaning is that the mantras in the stotras of the Samaveda singers and the verses belonging to the Rigveda mantras are anushasta, that is, in mutual agreement, in regard to the deity.
+
+<!-- P3102889 -->
+स यदग्निः प्रवानिव दहति तदस्य वायव्यं रूपं तदस्य तेनानुशंसति (*sa yadagniḥ pravāniva dahati tadasya vāyavyaṃ rūpaṃ tadasya tenānuśaṃsati*) When that Agni burns, as it were, with great force, that is his Vayavya form; by that he recites after it.
+
+<!-- P3102890 -->
+He shows the nature of the deity Vayu set forth in the first triplet as belonging to Agni: प्रवानिव प्रकर्षवानेव सन्नधिक ज्वालया दहत्यग्निरिति यदस्ति तत्प्रक-र्षात्मकं वायुसंबंधिरूपं (*pravāniva prakarṣavāneva sannadhika jvālayā dahatyagniriti yadasti tatpraka-rṣātmakaṃ vāyusambandhirūpaṃ*) "with great force, as it were" means being, as it were, forceful and burning with a greater flame; that Agni burns thus is a form of intensity connected with Vayu. वायुना ज्वालाऽधिक्योदया (*vāyunā jvālā 'dhikyodayā*) By the wind comes the increase of flame. अतोऽस्य प्रउगशस्त्रस्य संबंधिना वायुरूपेणायं होता तदग्निरूपमनुशंसति (*ato 'sya praugaśastrasya sambandhinā vāyurūpeṇāyaṃ hotā tadagnirūpamanuśaṃsati*) Hence, by the Vayu form that belongs to this Prauga shastra, this hotri recites after that form of Agni.
+
+<!-- P3102891 -->
+The hotri recites the first triplet in accordance with Agni. The three verses beginning Vayav a yahi, though addressed to the deity Vayu, are regarded as the very nature of Agni (a different form). How? In the sentence above it is said "with great force, as it were". That means forcefully, in an excellent way, very greatly. For Agni to burn well or greatly the help of Vayu is absolutely necessary. It is well known that it is only because the wind (Vayu) blows that Agni burns forcefully, that is, blazing. Therefore Vayu has, as it were, helped Agni in the work of burning. That is, it has been said that Vayu is another form of Agni. Therefore, by reciting the mantra addressed to the deity Vayu belonging to the Prauga shastra, the hotri has praised the form of Agni.
+
+<!-- P3102892 -->
+अथ यद्द्वैधमिव कृत्वा दहति द्वौ वा इंद्रवायू तदस्यैंद्रवायवं रूपं तदस्य तेनानुशंसति (*atha yaddvaidhamiva kṛtvā dahati dvau vā indravāyū tadasyaindravāyavaṃ rūpaṃ tadasya tenānuśaṃsati*) And when he burns, making himself as it were twofold, Indra and Vayu are two; that is his Aindravayava form; by that he recites after it.
+
+<!-- P3102893 -->
+He shows the likeness of the deity Indra-Vayu set forth in the second triplet: ज्वालाद्वयमिव कृत्वा यदा दहति तदा द्वितीयसाम्यात्त ज्वा-लाद्वयमिंद्रवायुसंबंधिरूपं भवति (*jvālādvayamiva kṛtvā yadā dahati tadā dvitīyasāmyātta jvā-lādvayamindravāyusambandhirūpaṃ bhavati*) when he burns making, as it were, a pair of flames, then, by the likeness of being two, the pair of flames becomes the form connected with Indra and Vayu. अन्यत्पूर्ववत् (*anyatpūrvavat*) The rest is as before.
+
+<!-- P3102894 -->
+Now the likeness of Agni to the deities Indra and Vayu of the second triplet in the Prauga shastra mantra is explained. When Agni burns, he burns with two flames. These two flames are other forms of Indra and Vayu. Because there are two flames, the form of the two deities Indra and Vayu has, as it were, been shown. Therefore it has been said that Agni too has the likeness of Indra-Vayu. By reciting this triplet addressed to the deities Indra and Vayu the hotri has recited after Agni.
+
+<!-- P3102895 -->
+अथ यदुच्च हृष्यति नि च हृष्यति तदस्य मैत्रावरुणं रूपं तदस्य तेनानुशंसति स यदग्निर्घोरसंस्प- र्शस्तदस्य वारुणं रूपं तं यद्घोरसंस्पर्शं संतं मित्रकृत्येवोपासते तदस्य मैत्रं रूपं तदस्य तेनानुशंसति (*atha yaducca hṛṣyati ni ca hṛṣyati tadasya maitrāvaruṇaṃ rūpaṃ tadasya tenānuśaṃsati sa yadagnirghorasaṃspa- rśastadasya vāruṇaṃ rūpaṃ taṃ yadghorasaṃsparśaṃ santaṃ mitrakṛtyevopāsate tadasya maitraṃ rūpaṃ tadasya tenānuśaṃsati*) And when it rises up and sinks down, that is its Maitravaruna form; by that he recites after it. When that Agni is terrible to the touch, that is his Varuna form; when, though terrible to the touch, they wait upon him as if doing a friendly service, that is his Mitra form; by that he recites after it.
+
+<!-- P3102896 -->
+He shows the likeness in the third triplet: ज्वलतोऽग्नेरौन्नत्यमुद्धर्षः (*jvalato 'gneraunnatyamuddharṣaḥ*) the rising height of the blazing Agni is rising up. ज्वालाशांत्या नीचत्वं निहर्षः (*jvālāśāntyā nīcatvaṃ niharṣaḥ*) The lowness through the subsiding of the flame is sinking down. तदुभयं मित्रावरुणसंबंधिरूपं (*tadubhayaṃ mitrāvaruṇasambandhirūpaṃ*) Both of these are the form connected with Mitra and Varuna. मित्रं दृष्टवतो हर्षेणोन्नतत्वान्मित्ररूपं (*mitraṃ dṛṣṭavato harṣeṇonnatatvānmitrarūpaṃ*) Because of the elevation through the joy of one who has seen a friend, it is the form of Mitra. वरुणसंबंधिनीनामुपां नीचगा-मित्वादि (*varuṇasambandhinīnāmupāṃ nīcagā-mitvādi*) Because the waters connected with Varuna go downward and so on **NOTE**, वरुणस्य रूपं (*varuṇasya rūpaṃ*) it is the form of Varuna. तदीयतृचेनाग्निरनुशस्तो भवति (*tadīyatṛcenāgniranuśasto bhavati*) By the triplet addressed to them Agni is recited after. तत्रैव युक्त्यंतरमाह (*tatraiva yuktyantaramāha*) On that same point he gives another reason: सोऽग्निर्घोरसंस्पर्श उष्णसंस्पर्श इति यदस्ति तस्मादग्ने- र्वरुणसंबंधि रूपं वरुणस्योग्रत्वात् (*so 'gnirghorasaṃsparśa uṣṇasaṃsparśa iti yadasti tasmādagne- rvaruṇasambandhi rūpaṃ varuṇasyogratvāt*) that Agni is terrible to the touch, hot to the touch; therefore this is the form of Agni connected with Varuna, because Varuna is fierce. घोरसंस्पर्शं संतं स्पृष्टुम-शक्यमपि तमग्निं शीतार्ताः प्राणिनो मित्रकृत्या मित्रस्य कृतिः कार्यं समी-पेवस्थानं तेनैवैनमुपासते शीतपरिहाराय हस्तावुदरं पृष्ठं च वह्निस-मीपे प्रतापयंतो वह्निं सेवंते (*ghorasaṃsparśaṃ santaṃ spṛṣṭuma-śakyamapi tamagniṃ śītārtāḥ prāṇino mitrakṛtyā mitrasya kṛtiḥ kāryaṃ samī-pevasthānaṃ tenaivainamupāsate śītaparihārāya hastāvudaraṃ pṛṣṭhaṃ ca vahnisa-mīpe pratāpayanto vahniṃ sevante*) Though terrible to the touch and impossible to touch, yet creatures afflicted by cold wait on that Agni with the friendly service of Mitra, that is, the act of Mitra, standing near; by that very act they attend on him, warming their hands, belly and back near the fire to ward off the cold, and so serve the fire. तदेतत्सेवनमग्नेर्मित्रसंबंधिरूपं (*tadetatsevanamagnermitrasambandhirūpaṃ*) This serving is the form of Agni connected with Mitra. ततोऽस्याग्नेः संबंधिना तेन मैत्रावरुणरूपेणायं होता वह्निमनुशंसति (*tato 'syāgneḥ sambandhinā tena maitrāvaruṇarūpeṇāyaṃ hotā vahnimanuśaṃsati*) Hence by that Maitravaruna form connected with this Agni this hotri recites after the fire.
+
+<!-- P3102897 -->
+Now the likeness in the third triplet is explained. When Agni is blazing, its flame sometimes rises very high. When the same Agni is going out, its flame diminishes and subsides. These varieties of the form of Agni, high and low, are said to be other forms of Mitra and Varuna. How? When the flame of Agni, which is another form of Mitra, rises upward, there is great delight for those who look at it. This is the form of Agni connected with Mitra. Varuna (that is, the water connected with Varuna) is always low, that is, in a hollow place. Anyone who sees a deep lake full of water, or the sea, feels fear. Therefore the form of Varuna in the low place is the other form of Agni in its subsided state (as it is dying out). Therefore the forms of Mitra and Varuna are said to be other forms of Agni, or the likeness of Agni. This likeness is described in another way. They say that Agni is terrible to the touch, because if fire touches the body, the body is burned by excess of heat and there is a chance of wounds. This fierce nature of Agni some call another form of Varuna. But in the cold season, and when it is chilly, men and others sit near the fire and enjoy its pleasant warmth with hands and feet. The Agni so attended is said to be another form of Mitra. Therefore, since Agni has the other forms or likenesses called Mitra and Varuna, it is proper for the hotri to recite the triplet addressed to the deities Mitra and Varuna following the stotra concerning Agni.
+
+<!-- P3102898 -->
+अथ यदेनं द्वाभ्यां बाहुभ्यां द्वाभ्यामरणीभ्यां मंथंति द्वौ वा अश्विनौ तदस्याश्विनं रूपं तदस्य तेनानुशंसति (*atha yadenaṃ dvābhyāṃ bāhubhyāṃ dvābhyāmaraṇībhyāṃ manthanti dvau vā aśvinau tadasyāśvinaṃ rūpaṃ tadasya tenānuśaṃsati*) And when they churn him with the two arms and the two fire-sticks, the Ashvins are two; that is his Ashvina form; by that he recites after it.
+
+<!-- P3102899 -->
+He shows the likeness in the fourth triplet: अश्विनोर्द्वित्वाद्धस्तद्वयो-नारणिद्वयेन च मंथनमस्मादग्नेराश्विनं रूपं (*aśvinordvitvāddhastadvayo-nāraṇidvayena ca manthanamasmādagnerāśvinaṃ rūpaṃ*) because the Ashvins are two, the churning with the two hands and the two fire-sticks is the Ashvina form of this Agni.
+
+<!-- P3102900 -->
+Now the likeness between Agni and the Ashvin deities, the deities of the fourth triplet, is stated. In sacrifices and the like, when fire is produced, two pieces of wood, or arani sticks, are used and, churning them forcefully with both hands, they produce fire. In producing it in this way **NOTE** the cooperation of the two Ashvin deities, who are of the nature of arms, is also needed. Therefore the Ashvin deities have the likeness to the fire that is produced. Therefore it is proper, after Agni, to praise the Ashvin deities in order.
+
+<!-- P3102901 -->
+अथ यदुच्चैर्घोषं स्तनयन्बबा कुर्वन्निव दहति यस्माद्भूतानि विजंते तदस्यैंद्रं रूपं तदस्य तेनानुशंसति (*atha yaduccairghoṣaṃ stanayanbabā kurvanniva dahati yasmādbhūtāni vijante tadasyaindraṃ rūpaṃ tadasya tenānuśaṃsati*) And when he burns with a loud noise, thundering, making "ba", as it were, so that beings are afraid, that is his Aindra form; by that he recites after it.
+
+<!-- P3102902 -->
+He shows the likeness in the fifth triplet: पंचमु त्र्यृचे सारूप्यं दर्शयति (*pañcamu tryṛce sārūpyaṃ darśayati*) स्तनयन् ध्वनिं कुर्वन् (*stanayan dhvaniṃ kurvan*) "thundering" means making a sound. स एव ध्वनिभिस्त्रिभिर्विकार्यॆरनुक्रियते (*sa eva dhvanibhistribhirvikāryèranukriyate*) He is imitated by the three variations of sound. यत ईदृशाद्ध्वनिसहितादग्ने रूपाद्भूतानि प्राणिनो विजंते बिभ्यति (*yata īdṛśāddhvanisahitādagne rūpādbhūtāni prāṇino vijante bibhyati*) Since beings, creatures, are afraid, are frightened, at such a form of Agni accompanied by sound, तद्भयकारणध्वनिसहितमिंद्रस्य संग्रामार्थमा-स्फोटनं कुर्वतः शत्रुभयंकारिणो रूपं (*tadbhayakāraṇadhvanisahitamindrasya saṅgrāmārthamā-sphoṭanaṃ kurvataḥ śatrubhayaṅkāriṇo rūpaṃ*) it is the form of Indra, who slaps his arms for battle with a sound that is the cause of that fear, and who terrifies his enemies.
+
+<!-- P3102903 -->
+Now the nature of the deities of the fifth triplet is explained. When burning, Agni burns making a loud sound "ba ba ba". Hearing this sound, all the creatures that are near the fire flee in fear. The terrible noise that Indra makes with his thunderbolt in battles and the like is another form of Indra. This is the likeness of Agni. Therefore it is proper for the hotri, after Agni, to praise the deity Indra, who is his likeness.
+
+<!-- P3102904 -->
+अथ यदेनमेकं संतं बहुधा विहरंति तदस्य वैश्व- देवं रूपं तदस्य तेनानुशंसति (*atha yadenamekaṃ santaṃ bahudhā viharanti tadasya vaiśva- devaṃ rūpaṃ tadasya tenānuśaṃsati*) And when they distribute him, though one, in many ways, that is his Vaishvadeva form; by that he recites after it.
+
+<!-- P3102905 -->
+He shows the likeness in the sixth triplet: अग्नेराहवनीयादिस्थानेष्वाग्नी- ध्रादिधिष्ण्येषु च बहुधा विहरणं यदस्ति तद्विश्वेषां देवानां रूपं तेषा- मपि बहुत्वात् (*agnerāhavanīyādisthāneṣvāgnī- dhrādidhiṣṇyeṣu ca bahudhā viharaṇaṃ yadasti tadviśveṣāṃ devānāṃ rūpaṃ teṣā- mapi bahutvāt*) The distribution of Agni in many ways in the places such as the Ahavaniya and in the hearths such as the Agnidhra is the form of the Vishvedevas, because they too are many.
+
+**Progress note:** Done through PDF page 823
