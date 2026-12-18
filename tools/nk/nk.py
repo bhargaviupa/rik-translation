@@ -4,6 +4,7 @@
   python3 tools/nk/nk.py plan N [--letters 9000]   build windows (whole paragraphs) from volN/work/scan_pages/*.md -> volN/nk/windows.json
   python3 tools/nk/nk.py next N                    prepare the next undone window: volN/nk/work/wNNNN/{kn.md,TASK.md}; prints its path
   python3 tools/nk/nk.py done N WIN [--note T]     gates on WIN/en.md; if all pass: append to the English file, convert ⟦ ⟧, commit, push
+  python3 tools/nk/nk.py check N K                 gates only for window K (WIN/en.md), no append, no commit
   python3 tools/nk/nk.py audit N                   progress and invariants
 Rules: the translator never types Devanagari/IAST; Sanskrit is copied from kn.md inside ⟦ ⟧ (script converts); numbers as printed."""
 import os, re, sys, json, glob, subprocess
@@ -194,6 +195,12 @@ def recheck(n):
         if prob: bad += 1; print(f'w{k:04d}:', *prob[:8], sep='\n  ')
     print('recheck: windows with problems', bad)
 
+def check(n, wd, k):
+    """Gates only (no append, no commit): for a translator who works ahead of `done` (Vol 31: windows translated in parallel, appended in order afterwards)."""
+    w, got, prob = gates(n, wd, k)
+    if prob: print('FAIL'); [print(' -', x) for x in prob[:30]]; sys.exit(1)
+    print('PASS')
+
 def audit(n):
     P = paths(n); W, d = state(n); print(f'vol{n}: {d}/{len(W)} windows done')
     if os.path.exists(P['en']):
@@ -208,6 +215,7 @@ if __name__ == '__main__':
     elif c == 'next': nxt(n)
     elif c == 'done': done(n, a[2], a[a.index('--note')+1] if '--note' in a else '')
     elif c == 'audit': audit(n)
+    elif c == 'check': check(n, a[3] if len(a) > 3 else os.path.join(paths(n)['work'], f'w{int(a[2]):04d}'), int(a[2]))
     elif c == 'rebuild': rebuild(n)
     elif c == 'recheck': recheck(n)
     else: sys.exit(__doc__)
