@@ -9482,4 +9482,44 @@ They explain the third foot of this rc: the meaning of this foot is, let there b
 <!-- P3103087 -->
 He repeats the second rc in that hymn: यः पुत्रो यज्ञस्य प्रसाधनः कुलपारंपर्येण यज्ञस्य प्रकर्षेण साधकोतःएव तंतुर्देवेष्वाततो दीर्घतंतुरिव देवेषु विस्तारितस्तं तथाविदं पुत्र माहुतं आह्वानेन संपादितदेवतं नशीमहि (*yaḥ putro yajñasya prasādhanaḥ kulapāramparyeṇa yajñasya prakarṣeṇa sādhakotaḥeva tanturdeveṣvātato dīrghatanturiva deveṣu vistāritastaṃ tathāvidaṃ putra māhutaṃ āhvānena sampāditadevataṃ naśīmahi*) the son who is the accomplisher of the sacrifice, the effective doer of the sacrifice through the family line, he alone is the thread stretched among the gods, spread among the gods like a long thread; such a son, one who has brought the gods by invocation, may we **NOTE** not lose. अत्र निषेधार्थः कश्चिन्नकारोऽध्याहर्तव्यः (*atra niṣedhārthaḥ kaścinnakāro 'dhyāhartavyaḥ*) Here some negative particle is to be supplied. नैव नाशयामु इत्यर्थः (*naiva nāśayāmu ityarthaḥ*) The meaning is: let us not destroy. अस्माभिः प्रमादे कृतेऽस्मत्पुत्रस्य देवेषु प्रचारात्तस्य प्रमादः समाधीयत इत्यर्थः (*asmābhiḥ pramāde kṛte 'smatputrasya deveṣu pracārāttasya pramādaḥ samādhīyata ityarthaḥ*) When carelessness has been committed by us, the carelessness is set right through the going about of our son among the gods; this is the meaning. अत्र तंतुशब्दस्य तात्पर्यं दर्शयति (*atra tantuśabdasya tātparyaṃ darśayati*) He shows the purport of the word tantu here: कुलाचारादेरविच्छेदहेतुत्वात्पुत्ररूपा प्रजा तंतुशब्देनोच्यते (*kulācārāderavicchedahetutvātputrarūpā prajā tantuśabdenocyate*) because it is the cause of the unbroken continuity of family custom and the like, offspring in the form of sons is called by the word tantu. तथा सत्येतत्पाठेन प्रजामेव पुत्रादिरूपामस्मै यजमानाय संतनोत्यविच्छिन्नां करोति (*tathā satyetatpāṭhena prajāmeva putrādirūpāmasmai yajamānāya santanotyavicchinnāṃ karoti*) That being so, by reciting this he extends offspring, in the form of sons and the rest, for this sacrificer, makes it unbroken.
 
-**Progress note:** Done through PDF page 863
+<!-- done W0180 (PDF pp. 863-867) -->
+<!-- P3103088 -->
+They explain the meaning of the second rc in this hymn. The second rc is the one in the sentence above. Its meaning is as follows. May we not lose such a good son of ours, who, providing the conveniences for the sacrifice in the best manner, carries out the sacrifice well, and who invokes and serves the gods. That is, the worthy one among our sons is able to provide the means and wealth needed for the sacrifice. He is capable in making our family continue unbroken (continuous) in satisfying the gods, and in making sacrificial and other rites go on extensively, that is, with more splendour than before, and he is the one who invokes the gods in sacrifices and the like. May we not lose such a good son through forgetfulness, that is, by causing omissions and faults in the recitation of mantras and the like. For it has been said before that if faults of omission arise in the recitation of mantras, harm comes to the line of sons and other offspring. The chief intention is that such deficiencies may not occur in our sacrifice. Here an explanation is needed of the words तंतुर्देवेष्वाततः (*tanturdeveṣvātataḥ*). Tantu means thread: when weaving a cloth, if the thread breaks, the cloth is not produced properly. For a cloth that is to be good, it is necessary that the thread not break in the middle. In the same way, our family, together with sons, grandsons and the like who are our offspring, must go on unbroken. Not only that, but just as we perform the sacrifices and the invocation of the gods, after our time our sons, and after their time their sons (our grandsons), must carry them on as we do. Thus the idea is suggested that the sacrificial rites in the family, not being stopped by anyone, go on unbroken or continuously. This is what is described here by the comparison with the word tantu. Likewise there is an explanation of the word आततः (*ātataḥ*) विस्तृतः (*vistṛtaḥ*) too. Vistrta suggests the meaning that the rites, not being less than at present, may be carried on with still more splendour. Here, for the sacrificer, the offspring, that is, sons, grandsons and the like, are in the form of the thread (like the thread). If there are no deficiencies in the sacrifice, the sons, grandsons and the like of the sacrificer grow unbroken, and his line always goes on prospering.
+
+<!-- P3103089 -->
+मनो न्वाहुवामहे नाराशंसेन सोमेनेति मनसा वै यज्ञस्तायते मनसा क्रियते (*mano nvāhuvāmahe nārāśaṃsena someneti manasā vai yajñastāyate manasā kriyate*) "We call the mind now with the Narashamsa Soma": by the mind the sacrifice is spread, by the mind it is done.
+
+<!-- P3103090 -->
+He repeats the first half of the third rc: आप्यायिताश्चमसा नाराशंसास्तत्संबंधिना सोमेन नु क्षिप्रमेव मनोऽस्मदीयमाहुवामहे आह्वयामः (*āpyāyitāścamasā nārāśaṃsāstatsambandhinā somena nu kṣiprameva mano 'smadīyamāhuvāmahe āhvayāmaḥ*) the cups being filled, with the Soma belonging to them, the Narashamsa, we call quickly our mind, we invoke it. अस्यार्थस्य तात्पर्यं दर्शयति (*asyārthasya tātparyaṃ darśayati*) He shows the purport of this meaning: सर्वो यज्ञो मनसैव तायते विस्तार्यते मनःपूर्वकत्वादितरेंद्रियप्रवृत्तेस्तस्मिंश्च प्रसारिते यज्ञे यो यः कर्तव्यविशेषोऽस्ति स सर्वोऽपि मनसा क्रियते तस्मान्मनस आह्वानं यागे ज्ञाने वा युक्तं (*sarvo yajño manasaiva tāyate vistāryate manaḥpūrvakatvāditarendriyapravṛttestasmiṃśca prasārite yajñe yo yaḥ kartavyaviśeṣo 'sti sa sarvo 'pi manasā kriyate tasmānmanasa āhvānaṃ yāge jñāne vā yuktaṃ*) the whole sacrifice is spread, extended, by the mind alone, because the activity of the other senses is preceded by the mind; and in that extended sacrifice every particular duty that there is is done by the mind; therefore the invocation of the mind is fitting in the sacrifice or in knowledge.
+
+<!-- P3103091 -->
+Now they explain the first half of the third rc of the hymn. Here narashamsa means the Soma that has been prepared and placed in the vessel called chamasa. By such Soma (or by the drinking of Soma) our mind becomes steady and glad. We invoke the mind, that such a mind may arise for us. For it is with a gladdened mind that one thinks that the sacrifice should be done in this manner; and it is by the mind that it is carried out. **NOTE**
+
+<!-- P3103092 -->
+सैव तत्र प्रायश्चित्तिः प्रायश्चित्तिः (*saiva tatra prāyaścittiḥ prāyaścittiḥ*) That itself is the expiation there; the expiation.
+
+<!-- P3103093 -->
+He shows the purpose of reciting this hymn first: मा प्र गामेत्यादिसूक्तस्योक्तिरेव निविदतिक्रमरूपप्रश्नवायस्य प्रायश्चित्तिः (*mā pra gāmetyādisūktasyoktireva nividatikramarūpapraśnavāyasya prāyaścittiḥ*) the recitation of the hymn beginning "Ma pra gama" is itself the expiation for the offence in the form of passing over the nivid. अभ्यासोऽध्यायसमाप्त्यर्थः (*abhyāso 'dhyāyasamāptyarthaḥ*) The repetition is for the completion of the chapter.
+
+<!-- P3103094 -->
+If any faults of deficiency, excess or omission arise in the performance of sacrificial rites, the hymn mentioned above, मा प्र गामु पथो वयं (*mā pra gāmu patho vayaṃ*) (Rigveda Samhita 10-57), is to be recited in the manner stated so far, and the work carried through. This is the expiation. Since the chapter is complete, the word "expiation" has been recited twice.
+
+<!-- P3103095 -->
+English Translation
+
+<!-- P3103096 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये एकादशाध्यायस्य एकादशः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye ekādaśādhyāyasya ekādaśaḥ khaṇḍaḥ*) Thus ends the eleventh section of the eleventh chapter, in the Aitareya Brahmana commentary, the Vedarthaprakasha of Madhava, composed by the venerable Sayanacarya.
+
+<!-- P3103097 -->
+इति श्रीमद्राजाधिराजपरमेश्वर वैदिकमार्गप्रवर्तक वीरबुक्कणसाम्राज्यधुरंधर सायणाचार्यकृताऽतरेयब्राह्मणभाष्ये एकादशाध्यायः समाप्तः (*iti śrīmadrājādhirājaparameśvara vaidikamārgapravartaka vīrabukkaṇasāmrājyadhurandhara sāyaṇācāryakṛtā 'tareyabrāhmaṇabhāṣye ekādaśādhyāyaḥ samāptaḥ*) Thus the eleventh chapter is completed, in the Aitareya Brahmana commentary made by Sayanacarya, the bearer of the burden of the empire of Virabukkana, promoter of the Vedic path, the venerable king of kings and supreme lord.
+
+<!-- P3103098 -->
+Here ends the eleventh section in the eleventh chapter of the Aitareya Brahmana, with the commentary of Sayana and the Kannada translation.
+
+<!-- P3103099 -->
+The eleventh chapter is finished.
+
+<!-- P3103100 -->
+Ornament.
+
+**Progress note:** Done through PDF page 867
