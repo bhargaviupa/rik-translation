@@ -3682,4 +3682,89 @@ Neither the desired ends to be obtained by performing the sacrifice nor the heav
 <!-- P3101196 -->
 ते देवा अश्विनावब्रुवन् । (*te devā aśvināvabruvan |*) The gods said to the Ashvins: भिषजौ वै स्थः । (*bhiṣajau vai sthaḥ |*) "You are indeed physicians. इदं यज्ञस्य शिरः प्रतिध- त्तमिति । (*idaṃ yajñasya śiraḥ pratidha- ttamiti |*) Put back this head of the sacrifice." तावब्रूतां वरं वृणावहै । (*tāvabrūtāṃ varaṃ vṛṇāvahai |*) The two said: "Let us choose a boon. ग्रह एव नावत्रापि गृह्यतामिति । (*graha eva nāvatrāpi gṛhyatāmiti |*) Let a cup be taken for us here also." ताभ्या- मेतमाश्विनमगृह्णन् । (*tābhyā- metamāśvinamagṛhṇan |*) For them they took this Ashvina cup. तावेतद्यज्ञस्य शिरःप्रत्यधत्तां । (*tāvetadyajñasya śiraḥpratyadhattāṃ |*) The two put back this head of the sacrifice, यत्प्रवर्ग्यः । (*yatpravargyaḥ |*) which is the Pravargya. तेन सशीर्ष्णा यज्ञेन यजमानाः । (*tena saśīrṣṇā yajñena yajamānāḥ |*) By that sacrifice with head the sacrificers अवाशिषोऽवारुंधत । (*avāśiṣo 'vārundhata |*) obtained their wishes अभिसुवर्गं लोक- मजयन् ॥ (*abhisuvargaṃ loka- majayan ‖*) and won the heavenly world. (Taittiriya Aranyaka 5-1-6)
 
-**Progress note:** Done through PDF page 339
+<!-- done W0079 (PDF pp. 339-342) -->
+<!-- P3101197 -->
+When no benefit at all came to the gods from the headless sacrificial body called Pravargya, they went to the Ashvin deities and said: "O Ashvins, you are indeed the physicians of the gods. Therefore you must now join the cut-off head of the sacrifice to the body of the sacrifice again and treat it." The Ashvins said: "What you say is right. But if you give the boon we ask, we shall do as you say." The gods said, "What is that boon? Ask it." The Ashvins said: "In the Soma sacrifice you gods all drink Soma. Because we are physicians, with the feeling that we are lowly, you drink and give us only the remainder, what is left over. That is not agreeable to us. You must regard us as equal to you and give us a share in the Soma drinking also." The gods agreed, saying, "So be it." Then the Ashvins joined the sacrificial head called Pravargya to the body of the sacrificial person as before and treated it. Afterwards the gods obtained the sacrificial body with its head, performed the sacrifice, and obtained their desired ends and the heavenly world.
+
+<!-- P3101198 -->
+यत्प्रवर्ग्यं प्रवृणक्ति । (*yatpravargyaṃ pravṛṇakti |*) When he performs the Pravargya, यज्ञस्यैव तच्छिरः प्रतिदधाति । (*yajñasyaiva tacchiraḥ pratidadhāti |*) he thereby puts back the head of the sacrifice. तेन सशीर्ष्णा यज्ञेन यजमानः । (*tena saśīrṣṇā yajñena yajamānaḥ |*) By that sacrifice with head the sacrificer अवाशिषोऽवरुंधे । (*avāśiṣo 'varundhe |*) obtains his wishes, अभि सुवर्गं लोकं जयति । (*abhi suvargaṃ lokaṃ jayati |*) and wins the heavenly world. तस्मादेष अश्विनप्रवया इव । (*tasmādeṣa aśvinapravayā iva |*) Therefore this is, as it were, of the Ashvins' weaving, यत्प्रवर्ग्यः ॥ (*yatpravargyaḥ ‖*) namely the Pravargya. (Taittiriya Aranyaka 5-1-7)
+
+<!-- P3101199 -->
+Therefore the sacrificer who performs the Soma sacrifice must perform this rite called Pravargya, which is of the form of the head of the sacrifice, and then perform the sacrifice. By so doing, it is as if he had performed the sacrifice with the sacrificial body together with its head, and the full fruit of the sacrifice comes to the sacrificer. The attainment of the heavenly world also comes about. Because it was the Ashvin deities who joined this sacrificial head called Pravargya to the sacrificial body and treated it, the name "Ashvina-pravaya" is well known for this rite called Pravargya; that is, the meaning is that in the Pravargya rite the mantras addressed to the Ashvin deities are the more numerous.
+
+<!-- P3101200 -->
+तं संभृत्याहतुर्ब्रह्मन् प्रवर्ग्येण प्रचरिष्यामो होतरभिष्टुहीति ॥ (*taṃ sambhṛtyāhaturbrahman pravargyeṇa pracariṣyāmo hotarabhiṣṭuhīti ‖*) Having put him together, the two said: "O Brahman, we shall proceed with the Pravargya; O Hotri, praise it."
+
+<!-- P3101201 -->
+प्रवर्ग्यसाधनानि संपादितवतोस्तयोरनुज्ञापनमंत्रं प्रैषमंत्रं च विधत्ते— (*pravargyasādhanāni sampāditavatostayoranujñāpanamantraṃ praiṣamantraṃ ca vidhatte—*) He enjoins the mantra of asking permission and the mantra of command for the two who have procured the materials of the Pravargya. तं प्रवर्ग्यकर्मोपयुक्तं साधनसमूहं संभृत्य संपाद्य चतुर्णामध्वर्यूणां मध्येऽध्वर्युः प्रतिप्रस्थाता चेत्युभावध्वर्यू ब्रह्माणं होतारं च प्रत्येवं ब्रूयातां ॥ (*taṃ pravargyakarmopayuktaṃ sādhanasamūhaṃ sambhṛtya sampādya caturṇāmadhvaryūṇāṃ madhye 'dhvaryuḥ pratiprasthātā cetyubhāvadhvaryū brahmāṇaṃ hotāraṃ ca pratyevaṃ brūyātāṃ ‖*) Having gathered and procured that collection of materials useful for the Pravargya rite, the two Adhvaryus, namely the Adhvaryu and the Pratiprasthatri among the four Adhvaryu priests, should say thus to the Brahman and the Hotri. भो ब्रह्मन् वयमृत्विज सर्वे प्रवर्ग्येण कर्मणा प्रचरिष्यामोऽनुष्ठास्यामः ॥ (*bho brahman vayamṛtvija sarve pravargyeṇa karmaṇā pracariṣyāmo 'nuṣṭhāsyāmaḥ ‖*) "O Brahman, we priests, all of us, shall proceed with the Pravargya rite, we shall perform it." सोऽयमनु- ज्ञापनमंत्रः (*so 'yamanu- jñāpanamantraḥ*) This is the mantra of asking permission. हे होतस्स्वभिष्टुहि प्रवर्ग्यस्तुतिरूपाः सर्वा ऋचः पठ ॥ (*he hotassvabhiṣṭuhi pravargyastutirūpāḥ sarvā ṛcaḥ paṭha ‖*) "O Hotri, praise well; recite all the verses in the form of praise of the Pravargya." सोऽयं प्रैषमंत्रः (*so 'yaṃ praiṣamantraḥ*) This is the mantra of command. इतिशब्दो मंत्रद्वयसमाप्त्यर्थः ॥ (*itiśabdo mantradvayasamāptyarthaḥ ‖*) The word "iti" is for the completion of the two mantras.
+
+<!-- P3101202 -->
+After the materials of the sacrifice have been procured in this way, the two, the Adhvaryu and the Pratiprasthatri, among the four priests of the Adhvaryu group, speak thus to the priests called Brahman and Hotri: "O Brahman, we have procured all the materials needed for the rite called Pravargya and are ready. Therefore let us now proceed to perform the rite called Pravargya." Afterwards the Adhvaryu directs the Hotri with the command mantra: "O Hotri, now recite the mantras in the form of praise of the Pravargya."
+
+<!-- P3101203 -->
+English Translation
+
+<!-- P3101204 -->
+(The Pravargya Ceremony)
+
+<!-- P3101205 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य चतुर्थाध्याये प्रथमः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya caturthādhyāye prathamaḥ khaṇḍaḥ*) Thus in the Vedartha-prakasha of Madhava, composed by the venerable Sayanacharya, in the commentary on the Aitareya Brahmana, the first section in the fourth chapter.
+
+<!-- P3101206 -->
+Here the first section of the fourth chapter of the Aitareya Brahmana comes to an end.
+
+<!-- P3101207 -->
+अथ चतुर्थाध्याये द्वितीयः खंडः (*atha caturthādhyāye dvitīyaḥ khaṇḍaḥ*) Now, in the fourth chapter, the second section. The second section in the fourth chapter. Panchika 1, Prakarana 19.
+
+<!-- P3101208 -->
+[ The mantras of the Pravargya offering ]
+
+<!-- P3101209 -->
+ब्रह्मजज्ञानं प्रथमं पुरस्तादिति प्रतिपद्यते ब्रह्म वै बृहस्पतिर्ब्रह्मणैवैनं तद्भिषज्यति ॥ (*brahmajajñānaṃ prathamaṃ purastāditi pratipadyate brahma vai bṛhaspatirbrahmaṇaivainaṃ tadbhiṣajyati ‖*) He begins with "Brahma jajnanam prathamam purastat"; Brahma is indeed Brihaspati; by Brahma he thereby heals him.
+
+<!-- P3101210 -->
+होतुरभिष्टवार्थास्स्वृक्षु प्रथमामृचं विधत्ते— (*hoturabhiṣṭavārthāssvṛkṣu prathamāmṛcaṃ vidhatte—*) Among the verses meant for the Hotri's praise, he enjoins the first verse. प्रतिपद्यतेऽनेन मंत्रेण होताभिष्टवं प्रारभत इत्यर्थः ॥ (*pratipadyate 'nena mantreṇa hotābhiṣṭavaṃ prārabhata ityarthaḥ ‖*) "He begins" means that with this mantra the Hotri starts the praise. अस्मिन्मंत्रे ब्रह्मशब्देन देवानां मध्ये ब्राह्मणजातिरूपो बृहस्पतिरुच्यते ॥ (*asminmantre brahmaśabdena devānāṃ madhye brāhmaṇajātirūpo bṛhaspatirucyate ‖*) In this mantra, by the word brahma is meant Brihaspati, who among the gods is of the form of the Brahmana class. तस्मादनेन मंत्रेणोप- क्रमे सति ब्रह्मणैव ब्राह्मणजात्यैवैनं प्रवर्ग्यं तदाभिषज्यति चिकित्सते ॥ (*tasmādanena mantreṇopa- krame sati brahmaṇaiva brāhmaṇajātyaivainaṃ pravargyaṃ tadābhiṣajyati cikitsate ‖*) Therefore, when the beginning is made with this mantra, it is by brahma, by the Brahmana class itself, that he then heals, that is, treats, this Pravargya.
+
+<!-- P3101211 -->
+As soon as the Adhvaryu has directed the Hotri with the command mantra, the Hotri recites:
+
+<!-- P3101212 -->
+ब्रह्म जज्ञानं प्रथमं पुरस्ताद्वि सीमतः सुरुचो वेन आवः । (*brahma jajñānaṃ prathamaṃ purastādvi sīmataḥ suruco vena āvaḥ |*) The Brahma, born first in the east, Vena of fair radiance opened up from the boundary. स बुध्निया उपमा अस्य विष्ठाः सतश्च योनिमसतश्च विवः ॥ (*sa budhniyā upamā asya viṣṭhāḥ sataśca yonimasataśca vivaḥ ‖*) He opened out the nearest of the lowest depths, the womb of what is and of what is not.
+
+<!-- P3101213 -->
+(Taittiriya Samhita 4-2-8-2; Vajasaneyi Samhita 13-3; Atharvaveda 4-1-1; 5-6-1; Maitrayani Samhita 2-7-196; Kathaka Samhita 16-153) With this first verse he begins. This mantra and the next three mantras are not in the Rigveda Samhita. It is said that they are in another recension (Ashvalayana Shrauta Sutra 4-6-3-1, 2, 3, 4). The word brahma in this mantra means Brihaspati, who among the gods is of the form of the Brahmana class. Therefore the Hotri, reciting this mantra at the beginning, begins the treatment of joining the head of the sacrificial person, in the form of Pravargya, to the body.
+
+<!-- P3101214 -->
+इयं पित्र्ये राष्ट्र्येत्यग्र इति वाग्वै राष्ट्री वाचमेवा- स्मिंस्तद्दधाति ॥ (*iyaṃ pitrye rāṣṭryetyagra iti vāgvai rāṣṭrī vācamevā- smiṃstaddadhāti ‖*) "Iyam pitrye rashtryetyagre": speech is indeed Rashtri; thereby he places speech in him.
+
+<!-- P3101215 -->
+द्वितीयामृचं विधत्ते— (*dvitīyāmṛcaṃ vidhatte—*) He enjoins the second verse. अस्मिन्मंत्रे तृतीयांतो राष्ट्रीशब्दो वाचं ब्रूते । (*asminmantre tṛtīyānto rāṣṭrīśabdo vācaṃ brūte |*) In this mantra the word rashtri, in the third case ending, denotes speech. तत्तेन मंत्रपाठेनास्मिन्प्रवर्ग्ये वाचमेव संपादयति ॥ (*tattena mantrapāṭhenāsminpravargye vācameva sampādayati ‖*) Thereby, by that recitation of the mantra, he supplies speech itself in this Pravargya.
+
+<!-- P3101216 -->
+Afterwards the Hotri recites:
+
+<!-- P3101217 -->
+इयं पित्र्ये राष्ट्रेत्यग्रे प्रथमाय जनुषे भुवनेष्ठाः । (*iyaṃ pitrye rāṣṭretyagre prathamāya januṣe bhuvaneṣṭhāḥ |*) This (speech), for the first birth, was in the beginning established in the worlds as the paternal sovereign. तस्मा एतं सुरुचं ह्वारमह्यं घर्मं श्रीणंतु प्रथमाय धास्यवे ॥ (*tasmā etaṃ surucaṃ hvāramahyaṃ gharmaṃ śrīṇantu prathamāya dhāsyave ‖*) For him let them mix this bright, curved Gharma, for the first one who is to be the support. (Atharvaveda Samhita 4-1-2) This is the second verse he recites. In this mantra the word rashtri, ending in the third case, signifies speech (talk). Therefore this recitation of the mantra establishes speech (the power of speaking) in the body of the sacrifice.
+
+<!-- P3101218 -->
+महान्मही अस्तभाय द्विजात इति ब्राह्मणस्पत्या ब्रह्म वै बृहस्पतिर्ब्रह्मणैवैनं तद्भिषज्यति ॥ (*mahānmahī astabhāya dvijāta iti brāhmaṇaspatyā brahma vai bṛhaspatirbrahmaṇaivainaṃ tadbhiṣajyati ‖*) "Mahan mahi astabhaya dvijata" is addressed to Brahmanaspati; Brahma is indeed Brihaspati; by Brahma he thereby heals him.
+
+<!-- P3101219 -->
+तृतीयामृचं विधत्ते— (*tṛtīyāmṛcaṃ vidhatte—*) He enjoins the third verse. अस्य मंत्रस्य चतुर्थपादे बृहस्पतिर्देवतेति श्रूयमाणत्वाद्बृहस्पतेश्च ब्राह्मणस्वामित्वादियमृग्ब्राह्मणस्पत्या ॥ (*asya mantrasya caturthapāde bṛhaspatirdevateti śrūyamāṇatvādbṛhaspateśca brāhmaṇasvāmitvādiyamṛgbrāhmaṇaspatyā ‖*) Because in the fourth line of this mantra Brihaspati is heard as the deity, and because Brihaspati is the lord of the Brahmanas, this verse is addressed to Brahmanaspati.
+
+<!-- P3101220 -->
+Afterwards the Hotri recites:
+
+<!-- P3101221 -->
+महान् मही अस्तभाय द्विजातो द्याग्ं सद्म पार्थिवं च रजः । (*mahān mahī astabhāya dvijāto dyāgṃ sadma pārthivaṃ ca rajaḥ |*) The great one, twice born, propped up the great heaven, the seat, and the earthly space. स बुध्नादाष्ट जनुषाभ्यग्रं बृहस्पतिर्देवता यस्य सम्राट् ॥ (*sa budhnādāṣṭa januṣābhyagraṃ bṛhaspatirdevatā yasya samrāṭ ‖*) From the depth he reached out by his birth to the front: Brihaspati, whose deity is the sovereign. (Taittiriya Samhita 2-3-14-6) This is the third verse he recites. In the fourth line of this mantra the word Brihaspati is used. Because Brihaspati belongs among the gods to the Brahmana class, this mantra has Brahmanaspati as its deity. By the recitation of this mantra, that is, by the utterance of the word brahma, the Hotri is as if treating the Pravargya person.
+
+<!-- P3101222 -->
+अभि त्यं देवं सवितारमोण्योरिति सावित्री प्राणो वै सविता प्राणमेवास्मिंस्तद्दधाति ॥ (*abhi tyaṃ devaṃ savitāramoṇyoriti sāvitrī prāṇo vai savitā prāṇamevāsmiṃstaddadhāti ‖*) "Abhi tyam devam savitaram onyoh" is addressed to Savitri; the vital breath is indeed Savitri; thereby he places the vital breath in him.
+
+<!-- P3101223 -->
+चतुर्थीमृचं विधत्ते— (*caturthīmṛcaṃ vidhatte—*) He enjoins the fourth verse. सवितारमिति श्रुतत्वादियमृक्सावित्री ॥ (*savitāramiti śrutatvādiyamṛksāvitrī ‖*) Because the word "savitaram" is heard, this verse is addressed to Savitri. पठनी- येति शेषः ॥ (*paṭhanī- yeti śeṣaḥ ‖*) "It should be recited" is to be supplied. प्राणस्य देहेंद्रियप्रेरकत्वात्सवितृत्वं ॥ (*prāṇasya dehendriyaprerakatvātsavitṛtvaṃ ‖*) The vital breath is Savitri because it impels the body and the senses. तत्तेन मंत्रेणास्मि- न्प्रवर्ग्ये प्राणमेव संपादयति ॥ (*tattena mantreṇāsmi- npravargye prāṇameva sampādayati ‖*) Thereby, by that mantra, he supplies the vital breath itself in this Pravargya. साविताश्चतस्र ऋचः शाखांतरगता आश्व- लायनेन पठिता द्रष्टव्याः ॥ (*sāvitāścatasra ṛcaḥ śākhāntaragatā āśva- lāyanena paṭhitā draṣṭavyāḥ ‖*) The four Savitri verses belong to another recension and are to be seen as recited by Ashvalayana.
+
+<!-- P3101224 -->
+Afterwards the Hotri recites:
+
+**Progress note:** Done through PDF page 342
