@@ -9248,4 +9248,110 @@ Here the eighth section in the eleventh chapter of the Aitareya Brahmana is conc
 <!-- P3103010 -->
 [The derivation of the forms of the words Praisha, Puroruk, Vedi, Nivid and Graha, their explanation, and so on]
 
-**Progress note:** Done through PDF page 848
+<!-- done W0177 (PDF pp. 848-853) -->
+<!-- P3103011 -->
+यज्ञो वै देवेभ्य उदक्रामत् (*yajño vai devebhya udakrāmat*) The sacrifice indeed went away from the gods. तं प्रैषैः प्रैषमैच्छन् (*taṃ praiṣaiḥ praiṣamaicchan*) They sought it with the praishas (summoning formulas), they sought the summons. तत्प्रैषाणां प्रैषत्वं (*tatpraiṣāṇāṃ praiṣatvaṃ*) That is why the praishas are so named.
+
+<!-- P3103012 -->
+Wishing to praise the praishas and the rest, he first praises the praishas. यदा केनचिन्निमित्तेन देवेभ्य उदक्रामत् (*yadā kenacinnimittena devebhya udakrāmat*) When the sacrifice called Jyotishtoma went away from the gods for some reason, then the Hotr priest, with the praishas beginning होता यक्षदग्निं समिध (*hotā yakṣadagniṃ samidha*), which contain the summoning, called to the departed sacrifice. यस्मादेवं तस्मात्प्रैषयंत्याह्वानं कुर्वंत्येभिरिति व्युत्पत्या मंत्राणां प्रैषनामु संपन्नं (*yasmādevaṃ tasmātpraiṣayantyāhvānaṃ kurvantyebhiriti vyutpatyā mantrāṇāṃ praiṣanāmu sampannaṃ*) Since it was so, the name praisha of the mantras is established by the derivation: they send out, that is, they make the summons, by these.
+
+<!-- P3103013 -->
+In former times, that is, at one time, the sacrifice called Jyotishtoma (or the Sacrifice-person), being displeased for some reason, left the gods and went somewhere. Then great grief arose in the gods, and they began to search for the sacrifice that had run away. Then the Hotr priest, reciting the mantras that invoke in the sacrificial rite (calling with prayer) beginning होतायक्षदग्निं समिधा (*hotāyakṣadagniṃ samidhā*) (Taittiriya Brahmana 3-6-2-1 to 12), began to search for the Sacrifice-person and to call him. "They sought the summons": praisha means that the gods searched, prayed and called with invocation; this is the meaning of the word praisha. Therefore the mantra used in the sacrifice to call the gods with prayer and invocation came to be named praisha. This is the reason why the word praisha has this name. Even now, in the sacrifice, the sentence or mantra by which the priests Adhvaryu and Maitravaruna direct the Hotr to speak the mantras to be recited in the various parts of the rite is named praisha.
+
+<!-- P3103014 -->
+तं पुरोरुग्भिः प्रारोचयन् (*taṃ purorugbhiḥ prārocayan*) They made it shine forth with the purorucs. तत्पुरोरुग्भिः प्रारोचयंस्तत्पुरोरुचां पुरोरुक्त्वं (*tatpurorugbhiḥ prārocayaṃstatpurorucāṃ puroruktvaṃ*) Because they made it shine forth with the purorucs, that is why the purorucs are so named.
+
+<!-- P3103015 -->
+Now he praises the purorucs: वायुरग्रे गा (*vāyuragre gā*) and the rest are the seven purorucs, because the seven tricas of the Prauga (shastra) are the cause of the shining forth. तथाविधाभिः पुरोरुग्भिस्तं पूर्वमाहूतं यज्ञं देवाः प्रारोचयंस्तस्य यज्ञस्य रुचिमुत्पादितवंतः (*tathāvidhābhiḥ purorugbhistaṃ pūrvamāhūtaṃ yajñaṃ devāḥ prārocayaṃstasya yajñasya rucimutpāditavantaḥ*) By such purorucs the gods made the sacrifice, called earlier, shine forth; they produced a liking for that sacrifice. अतः पुरोरोचनाहेतुत्वात्पुरोरुगिति नाम संपन्नं (*ataḥ purorocanāhetutvātpurorugiti nāma sampannaṃ*) Therefore, because they are the cause of the shining in front, the name puroruk is established.
+
+<!-- P3103016 -->
+Now they praise the word puroruk. While searching for the Sacrifice-person, the gods held a lamp in front of them (purah rocayati, makes shine in front) as they searched; therefore the mantras used for that purpose are named puroruk. In the Prauga shastra there are seven tricas. Which are they? The mantras beginning वायुवायूहि (*vāyuvāyūhi*). When these mantras are recited, the puroruk mantra (recited before the rc) is to be recited before the trica वायुवा यूहि (*vāyuvā yūhi*). वायुरग्रे गायज्ञश्रीः (*vāyuragre gāyajñaśrīḥ*) is the puroruk mantra of that first trica. In this way each of the seven tricas has its own separate puroruk mantra. Because they shine forth in front (at the beginning of the mantras), they came to be called puroruk. They are always to be recited at the very beginning of the rc.
+
+<!-- P3103017 -->
+तं वेद्यामन्वविंदन् (*taṃ vedyāmanvavindan*) They found it on the altar. यद्वेद्यामन्वविंदस्तद्वेदेर्वेदित्वं (*yadvedyāmanvavindastadvederveditvaṃ*) Because they found it on the altar, that is why the altar (vedi) is so named.
+
+<!-- P3103018 -->
+He states the praise of the vedi: तं प्ररोचितं यज्ञं सौमिक्यां वेद्यामन्वविंदन् (*taṃ prarocitaṃ yajñaṃ saumikyāṃ vedyāmanvavindan*) they found that sacrifice, made to shine, on the Soma altar, obtaining it as favourable. अतो वेदनस्य लाभस्य स्थानत्वाद्वेदिरिति नाम संपन्नं (*ato vedanasya lābhasya sthānatvādvediriti nāma sampannaṃ*) Therefore, because it is the place of finding, of gain, the name vedi is established.
+
+<!-- P3103019 -->
+The gods who were searching for the sacrifice found that sacrifice on the sacrificial ground called vedi. Because they found this sacrifice at this place called vedi and obtained it, it came to be named vedi. (The word vedi is derived from the root vid, to obtain.)
+
+<!-- P3103020 -->
+तं वित्तं ग्रहैर्व्यगृह्णत (*taṃ vittaṃ grahairvyagṛhṇata*) Having found it, they seized it with the grahas (cups). यद्वित्तं ग्रहैर्व्यगृह्णत तद्ग्रहाणां ग्रहत्वं (*yadvittaṃ grahairvyagṛhṇata tadgrahāṇāṃ grahatvaṃ*) Because the found sacrifice was seized with the grahas, that is why the grahas are so named.
+
+<!-- P3103021 -->
+He states the praise of the grahas: वित्तं लब्धं तं यज्ञं ग्रहैरुपांश्वंतर्यामादिभिर्विशेषेण स्वीकृतवंतः (*vittaṃ labdhaṃ taṃ yajñaṃ grahairupāṃśvantaryāmādibhirviśeṣeṇa svīkṛtavantaḥ*) the sacrifice that was found, obtained, they specially accepted with the grahas, the Upamshu, Antaryama and the rest. तस्माद्ग्रहणस्य स्वीकारस्य हेतुत्वाद्ग्रह नाम संपन्नं (*tasmādgrahaṇasya svīkārasya hetutvādgraha nāma sampannaṃ*) Therefore, because it is the cause of seizing, of acceptance, the name graha is established.
+
+<!-- P3103022 -->
+The sacrifice that had been obtained on the vedi they held fast with the grahas (vessels for drinking Soma). Grahas are the wooden vessels such as Upamshu and Antaryama, used also for the Soma libation. Through these grahas (that is, by offering the oblations in these grahas) the gods held fast or accepted the sacrifice. (The word graha is derived from the root grhnati.) This is the reason why the word graha has this name.
+
+<!-- P3103023 -->
+तं वित्त्वा निविद्भिर्न्यवेदयन् (*taṃ vittvā nividbhirnyavedayan*) Having found it, they made it known with the nivids. यद्वित्त्वा निविद्भिर्न्यवेदयंस्तन्निविदां निवित्त्वं (*yadvittvā nividbhirnyavedayaṃstannividāṃ nivittvaṃ*) Because, having found it, they made it known with the nivids, that is why the nivids are so named.
+
+<!-- P3103024 -->
+He states the praise of the nivids: तं यज्ञं वित्त्वा लब्ध्वा ते देवाः परेभ्यो देवेभ्यो निविद्भिः पूर्वोक्तद्वादशपदादिरूपाभिर्न्यवेदयन्कथितवंतः (*taṃ yajñaṃ vittvā labdhvā te devāḥ parebhyo devebhyo nividbhiḥ pūrvoktadvādaśapadādirūpābhirnyavedayankathitavantaḥ*) having found and obtained that sacrifice, those gods told it to the other gods with the nivids, which have the form of the twelve words and so on mentioned before. तस्मान्निवेदनस्य परबोधनार्थकथनस्य हेतुत्वान्निविन्नाम संपन्नं (*tasmānnivedanasya parabodhanārthakathanasya hetutvānnivinnāma sampannaṃ*) Therefore, because it is the cause of making known, of telling for the instruction of others, the name nivid is established.
+
+<!-- P3103025 -->
+Having found the sacrifice and obtained it again, the Hotr priest informed the other gods of this matter (nivedayati, informed). In these nivid mantras there are twelve words. Because some gods, the Hotr and others, made these known (informed) to other gods, the word nivid received the name nivit.
+
+<!-- P3103026 -->
+महद्वाव नष्टैष्यभ्यल्पं वेच्छति (*mahadvāva naṣṭaiṣyabhyalpaṃ vecchati*) One who seeks what is lost seeks either a great deal or a little. यतरो वाव तयोर्ज्याय इवाभीच्छति स एव तयोः साधीय इच्छति (*yataro vāva tayorjyāya ivābhīcchati sa eva tayoḥ sādhīya icchati*) Whichever of the two aims at the greater, he of the two wishes the better. य उ एव प्रैतान्वर्षीयसो वर्षीयसो वेद स उ एव तान्साधीयो वेद (*ya u eva praitānvarṣīyaso varṣīyaso veda sa u eva tānsādhīyo veda*) So too he who knows these praishas as ever greater and greater, he knows them better. नष्टैष्यं ह्येतद्यत्प्रैषाः (*naṣṭaiṣyaṃ hyetadyatpraiṣāḥ*) For the praishas are a search for what was lost.
+
+<!-- P3103027 -->
+Now, to enjoin the quality of humility in the maker of the praisha, he introduces it: नष्टं वस्तु प्रयुत्नेन तत्र तत्रान्विष्यतीति नष्टैषी (*naṣṭaṃ vastu prayutnena tatra tatrānviṣyatīti naṣṭaiṣī*) one who diligently searches here and there for a lost thing is a seeker of the lost. Of what kind is such a person? He is of two kinds. तत्र कश्चिन्महद्वाव नष्टाद्वस्तुनोऽधिकमेवाभीच्छति (*tatra kaścinmahadvāva naṣṭādvastuno 'dhikamevābhīcchati*) Of these, one wishes for more than the lost thing; नष्टादल्पं वान्यः कश्चिदिच्छति (*naṣṭādalpaṃ vānyaḥ kaścidicchati*) another wishes for less than the lost. तयोर्मध्ये यतरो वाव य एव पुरुषो ज्याय इव महदेवेच्छति स एव पुरुषस्तयोर्मध्ये साधीयोऽत्यंतं साधु वस्त्विच्छति (*tayormadhye yataro vāva ya eva puruṣo jyāya iva mahadevecchati sa eva puruṣastayormadhye sādhīyo 'tyantaṃ sādhu vastvicchati*) Of these two, whichever person wishes for something greater, that person among them wishes for a thing exceedingly good. अल्पं कामयमानस्तु न तथेत्यर्थः (*alpaṃ kāmayamānastu na tathetyarthaḥ*) But one who desires little is not so; this is the meaning. Granted that this is a worldly example, what bearing has it on the matter at hand? Anticipating this question he says: य उ एव यस्तु प्रैषवक्ता प्रैषमंत्रान्वर्षीयसो वर्षीयसोऽतिवृद्धान्वेद (*ya u eva yastu praiṣavaktā praiṣamantrānvarṣīyaso varṣīyaso 'tivṛddhānveda*) he who is the speaker of the praishas and knows the praisha mantras as ever greater, that is, exceedingly grown. सर्वेषु प्रैषमंत्रेषु प्रवृद्धत्वार्थं वीप्सा प्रयुक्ता (*sarveṣu praiṣamantreṣu pravṛddhatvārthaṃ vīpsā prayuktā*) The repetition is used to express the growth in all the praisha mantras. प्रैषमंत्राः कस्मात्प्रवृद्धा इति चेत् (*praiṣamantrāḥ kasmātpravṛddhā iti cet*) If it is asked why the praisha mantras are grown, पुरोनुवाक्यानां सन्निहितत्वात्ताभ्योऽधिकान्वर्षीयस इत्यवगंतव्यं (*puronuvākyānāṃ sannihitatvāttābhyo 'dhikānvarṣīyasa ityavagantavyaṃ*) it is to be understood that they are greater than the puronuvakyas because they stand close to them. स उ एव दीर्घत्वाभिज्ञ एव तान्प्रैषमंत्रान्साधीयो वेदातिशयेन सम्यग्वेद (*sa u eva dīrghatvābhijña eva tānpraiṣamantrānsādhīyo vedātiśayena samyagveda*) He who is aware of their length knows those praisha mantras better, that is, exceedingly well. ननु लौकिकन्यायोदाहरणे नष्टवस्तुनोन्वेषणमुदाहृतं (*nanu laukikanyāyodāharaṇe naṣṭavastunonveṣaṇamudāhṛtaṃ*) Objection: in the worldly example the search for a lost thing was cited; इह तु प्रैषमंत्राणामभिवृद्धिरुक्तेत्यतो लौकिकेनासंगतमिति चेत् (*iha tu praiṣamantrāṇāmabhivṛddhiruktetyato laukikenāsaṅgatamiti cet*) but here the growth of the praisha mantras is stated, so it does not fit the worldly example. If so, we reply: संगतमेवैतद्धि यस्माद्ये प्रैषाः संति ते नष्टैष्यं नष्टस्य यज्ञस्यान्वेषणहेतवः (*saṅgatamevaitaddhi yasmādye praiṣāḥ santi te naṣṭaiṣyaṃ naṣṭasya yajñasyānveṣaṇahetavaḥ*) it does fit, because the praishas that exist are the means of searching for the lost sacrifice.
+
+<!-- P3103028 -->
+In worldly dealings, those who seek to find and regain a lost thing are of two kinds. He who searches so as to get back at least the greater part of the lost thing is very discerning and good; he who is content with getting a little of what he lost is small-minded, not discerning. It is proper to strive to regain the lost sacrifice by means of the praisha mantras. These praisha mantras are many. To regain by them the greater part of the sacrifice (or the whole sacrifice) is as proper and good as getting back a lost thing. Since the praisha mantras are required before the recitation of all the puronuvakya mantras, the praisha mantras are many. To obtain the sacrifice through them is like the wish of a good and discerning man who desires the greater part of a lost thing. Therefore, between the discerning man who desires the greater part and the small-minded man (one without discernment) who is content with a small portion, the discerning person who desires the larger part is the better; this is the chief intention.
+
+<!-- P3103029 -->
+तस्मात्प्रह्वस्तिष्ठन्प्रेष्यति (*tasmātprahvastiṣṭhanpreṣyati*) Therefore he sends forth (the praisha) standing, bowed.
+
+<!-- P3103030 -->
+Having praised the praishas as longer than the puronuvakyas, he enjoins humility at the time of their utterance: यस्मादतिशयेन वृद्धाः प्रैषास्तस्मात्तत्पाठकाले मैत्रावरुणः प्रह्वो विनयेन किंचिदवनतशिरास्तिष्ठन्ननुपविष्टो मंत्रान्स्परेत् (*yasmādatiśayena vṛddhāḥ praiṣāstasmāttatpāṭhakāle maitrāvaruṇaḥ prahvo vinayena kiñcidavanataśirāstiṣṭhannanupaviṣṭo mantrānsparet*) since the praishas are exceedingly grown, therefore at the time of reciting them the Maitravaruna should stand bowed, with his head somewhat lowered in humility, not seated, and should recall the mantras. **NOTE** यथालोके पितृगुर्वादीन्दृष्ट्वा प्रह्वस्तिष्ठति तद्वत् (*yathāloke pitṛgurvādīndṛṣṭvā prahvastiṣṭhati tadvat*) As in the world one stands bowed on seeing father, teacher and the like, so here. यथा वा नष्टवस्त्वन्विच्छन्प्रह्वतादिना गुप्तश्चरति (*yathā vā naṣṭavastvanvicchanprahvatādinā guptaścarati*) Or as one seeking a lost thing goes about concealed by bowing and the like.
+
+<!-- P3103031 -->
+In worldly dealings, just as when elders such as father and teacher sit near and one speaks, one speaks with the head bowed in humility, so, when the excellent praisha mantras are uttered, the Maitravaruna, being humble, should bow his head to show humility and direct with the praishas in a soft voice; so it is taught.
+
+<!-- P3103032 -->
+English Translation
+
+<!-- P3103033 -->
+Thus ends the ninth section (khanda) in the eleventh chapter of the Aitareya Brahmana commentary, in the Vedarthaprakasha of Madhava, composed by the venerable Sayanacarya.
+
+<!-- P3103034 -->
+Here ends the ninth section in the eleventh chapter of the Aitareya Brahmana.
+
+<!-- P3103035 -->
+Now the tenth section in the eleventh chapter.
+
+<!-- P3103036 -->
+The tenth section in the eleventh chapter.
+
+<!-- P3103037 -->
+[Description of the places and measures of the nivid mantras in the three savanas, the morning, midday and third savanas.]
+
+<!-- P3103038 -->
+गर्भा वा एत उक्थानां यन्निविदस्तद् (*garbhā vā eta ukthānāṃ yannividastad*) The nivids are the embryos of the uktha recitations. तद्यत्पुरस्तादुक्थानां प्रातस्सवने धीयंते (*tadyatpurastādukthānāṃ prātassavane dhīyante*) Since they are placed before the ukthas in the morning savana, तस्मात्परांचो गर्भा धीयंते परांचः संभवंति (*tasmātparāñco garbhā dhīyante parāñcaḥ sambhavanti*) therefore embryos are held facing forward, and they are born facing forward.
+
+<!-- P3103039 -->
+Now, wishing to state the difference of place of the nivids according to the savanas, he enjoins the special place in the morning savana: अग्निर्देवेद्ध (*agnirdeveddha*) and the rest are the nivids. एते निविद्विशेषा उक्थानां शस्त्राणां गर्भा वै गर्भस्थानीया एव (*ete nividviśeṣā ukthānāṃ śastrāṇāṃ garbhā vai garbhasthānīyā eva*) These special nivids are the embryos of the ukthas, the shastras; they hold the place of embryos. तथा सति प्रातःसवनप्रयोगे शस्त्राणां पुरस्तान्निविदो धीयंते स्थाप्यंते स्थापयेयुरित्यर्थः (*tathā sati prātaḥsavanaprayoge śastrāṇāṃ purastānnivido dhīyante sthāpyante sthāpayeyurityarthaḥ*) That being so, in the performance of the morning savana the nivids are placed before the shastras; the meaning is that they should place them. यस्माद्गर्भस्थानीयानां पुरःस्थापनं तस्माल्लोकेऽपि गर्भाः परांचः शरीरे परमुत्कृष्टं पुरोभागवंचंतो गच्छंतो धीयंते धार्यंते प्रसवकालेऽपि परांचः पुरोभागं गच्छंत उत्पद्यंते प्रयुक्ताः (*yasmādgarbhasthānīyānāṃ puraḥsthāpanaṃ tasmālloke 'pi garbhāḥ parāñcaḥ śarīre paramutkṛṣṭaṃ purobhāgavañcanto gacchanto dhīyante dhāryante prasavakāle 'pi parāñcaḥ purobhāgaṃ gacchanta utpadyante prayuktāḥ*) Since the embryo-like ones are placed in front, therefore in the world too embryos are held facing forward in the body, going to the excellent front part, and at the time of birth too they are born going to the front part.
+
+<!-- P3103040 -->
+He explains by examples the places of the nivid mantras in the three savanas, the morning savana and the rest. First he speaks of the morning savana: there are twelve nivid mantras beginning अग्निर्देवेद्धः (*agnirdeveddhaḥ*). These nivid mantras are said to be in the position of embryos to the shastra mantras recited in the morning savana and the rest. That is, a child must be in its mother's womb and grow before it is born; likewise these nivid mantras too are regarded as being in the embryonic state. Therefore, in the morning savana it is the custom to recite these nivid mantras before reciting the shastra mantras. For in worldly experience the child in the womb keeps its head downward, and it is born with its head downward too.
+
+<!-- P3103041 -->
+यन्मध्यतो मध्यंदिने धीयंते तस्मान्मध्ये गर्भाधृताः (*yanmadhyato madhyandine dhīyante tasmānmadhye garbhādhṛtāḥ*) Since in the midday savana they are placed in the middle, therefore embryos are held in the middle.
+
+<!-- P3103042 -->
+He enjoins the special place in the midday savana: यस्माच्छस्त्राणां मध्ये निविदस्तस्माद्गर्भा उदरमध्ये धीयंते (*yasmācchastrāṇāṃ madhye nividastasmādgarbhā udaramadhye dhīyante*) since the nivids are in the middle of the shastras, therefore embryos are held in the middle of the womb.
+
+<!-- P3103043 -->
+He prescribes the place of the nivid mantras in the midday savana: in the midday savana the nivid mantras are placed in the middle when the shastra mantras are recited. For the embryo is in the middle of the womb in the middle period, so the nivid mantras too are inserted in the middle of the shastra mantras.
+
+<!-- P3103044 -->
+यदंततस्तृतीयसवने धीयंते (*yadantatastṛtīyasavane dhīyante*) Since in the third savana they are placed at the end, तस्मादनुतोऽर्वांचो गर्भाः प्रजायंते (*tasmādanuto 'rvāñco garbhāḥ prajāyante*) therefore embryos are born facing downward from there. प्रजात्यै प्रजायते प्रजया पशुभिर्य एवं वेद (*prajātyai prajāyate prajayā paśubhirya evaṃ veda*) He who knows thus is born for offspring, with offspring and cattle.
+
+<!-- P3103045 -->
+He enjoins the special place in the third savana: अंततः शस्त्रस्यांतिमे देश एकावृचं शिष्ट्वा निविदः पठितव्याः (*antataḥ śastrasyāntime deśa ekāvṛcaṃ śiṣṭvā nividaḥ paṭhitavyāḥ*) at the end, in the last part of the shastra, the nivids are to be recited leaving one rc. यस्मादेता अंतिमदेशभागिनस्तस्माल्लोकेऽपि गर्भा अमुतो निवासस्थानान्मातुरुदरमध्यादर्वांचोऽधोभागगताः प्रजायंते (*yasmādetā antimadeśabhāginastasmālloke 'pi garbhā amuto nivāsasthānānmāturudaramadhyādarvāñco 'dhobhāgagatāḥ prajāyante*) Since these have a share in the last part, therefore in the world too embryos are born going downward from that dwelling place, the middle of the mother's womb. तच्च यजमानस्य प्रजननार्थं भवति (*tacca yajamānasya prajananārthaṃ bhavati*) And that is for the begetting of offspring of the sacrificer. वेदनं प्रशंसति (*vedanaṃ praśaṃsati*) He praises the knowing.
+
+**Progress note:** Done through PDF page 853
