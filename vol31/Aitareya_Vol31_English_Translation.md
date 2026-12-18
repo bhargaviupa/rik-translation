@@ -11924,4 +11924,59 @@ Now he will state the next verse and explain the conclusion of the shastra.
 <!-- P3103874 -->
 एवा न इंद्रो मघवा विरप्शी करत्सत्या चर्षणीधृदनर्वा । त्वं राजा जनुषां धेह्यस्मे अधि श्रवो माहिनं यज्जरित्रे (*evā na indro maghavā virapśī karatsatyā carṣaṇīdhṛdanarvā | tvaṃ rājā januṣāṃ dhehyasme adhi śravo māhinaṃ yajjaritre*) Thus may Indra, the bounteous, the mighty, the supporter of men, the unopposed, make true deeds. You, king of the born, grant to us, to the singer, great renown. (Rigveda Samhita 4-17-20)
 
-**Progress note:** Done through PDF page 1066
+<!-- done W0221 (PDF pp. 1066-1069) -->
+<!-- P3103875 -->
+That is the Rik verse. Its explanation is this: this Indra does everything for our sake. This Indra is wealthy, that is, he has abundant wealth; and विरप्शी (*virapśī*) (from the root रभ राभस्ये (*rabha rābhasye*), to be vigorous) means विशेषेण राभस्यवान् (*viśeṣeṇa rābhasyavān*), one who is exceedingly vigorous: he is always tirelessly active. Since the words एवा नः (*evā naḥ*) are used here, the place where we are is indicated to be the earth. Therefore, when this verse is recited as the last verse, one must touch the earth with the hand. This is the meaning of the first quarter. They explain the second quarter: the word चर्षणी (*carṣaṇī*) denotes human beings. चर्षणीधृदनर्वा (*carṣaṇīdhṛdanarvā*): this Indra, who sustains and nourishes human beings, descending from his chariot, coming and sitting in our sacrificial hall, shall remove the true acts, that is, the obstacles that may arise for the sacrifice, and bring about the growth of the sacrifice. Since the sense of the earth is indicated in this quarter also, one must touch it here too. Now they explain the meaning of the third quarter: O Indra, you are king over us, that is, over the priests and all the people such as the sacrificer. The meaning is that you, being such, should procure what we desire. Here too the earth is indicated. They explain the fourth quarter: O Indra, grant greatness to this sacrificer who praises you, that is, esteem and fame among the people; this is its meaning. Here the words sacrifice and fame indicate matters pertaining to the earth. By reciting this verse the Hotr expresses the wish that the sacrificer may attain increase of well-being and increase of life.
+
+<!-- P3103876 -->
+तदुपस्पृशन् भूमिं परिदध्यात्तद्यस्यामेव यज्ञं संभरति तस्यामेवैनं तदंततः प्रतिष्ठापयति (*tadupaspṛśan bhūmiṃ paridadhyāttadyasyāmeva yajñaṃ sambharati tasyāmevainaṃ tadantataḥ pratiṣṭhāpayati*) Touching the earth, he should conclude; for in that very earth in which he gathers together the sacrifice, in that very earth he establishes it at its end.
+
+<!-- P3103877 -->
+At the time of concluding, he prescribes the touching of the earth by the Hotr: तत्तदा शस्त्रपरिसमाप्तिकाले भूमिं स्पृशन्नेव समापयेत् (*tattadā śastraparisamāptikāle bhūmiṃ spṛśanneva samāpayet*) that is, at that time, at the time of the completion of the recitation, he should conclude only while touching the earth. तत्तेन स्पर्शेन यस्यामेव भूमौ यज्ञमनुष्ठातुं साधनं संभरति तस्यामेव भूमावेनं यज्ञं तदंततस्तत्समाप्तिपर्यंतं प्रतिष्ठापयति (*tattena sparśena yasyāmeva bhūmau yajñamanuṣṭhātuṃ sādhanaṃ sambharati tasyāmeva bhūmāvenaṃ yajñaṃ tadantatastatsamāptiparyantaṃ pratiṣṭhāpayati*) that is, by that touching, in that very earth in which he gathers the means of performing the sacrifice, in that very earth he establishes this sacrifice up to its end, up to its completion.
+
+<!-- P3103878 -->
+They make clear the matter that at the time of the completion of the mantras, while reciting the last verse, the earth must be touched. After the Shastra mantras have been recited as said before, while reciting the last verse the earth must be touched with the hand. For the materials that are the means of the sacrifice have to be obtained from the earth itself. Therefore at the time of the completion of the sacrifice it is fitting to touch the earth that gave support for performing the sacrifice.
+
+<!-- P3103879 -->
+अग्ने मरुद्भिः शुभयद्भिर्ऋक्वभिरित्याग्निमारुतमुक्थं शस्त्वाऽऽग्निमारुत्या यजति यथाभागं तद्देवताः प्रीणाति प्रीणाति (*agne marudbhiḥ śubhayadbhirṛkvabhirityāgnimārutamukthaṃ śastvā ' 'gnimārutyā yajati yathābhāgaṃ taddevatāḥ prīṇāti prīṇāti*) Having recited the Agni-Marut uktha with the verse beginning "Agni, with the Maruts, the shining, the praising", he sacrifices with the Agni-Marut offering verse; he pleases those deities each according to his share; he pleases them.
+
+<!-- P3103880 -->
+Now he prescribes the offering verse of the Shastra: Agni and the Maruts are the deities of the uktha, the Shastra, which is therefore the Agni-Marut uktha. तदाग्निमारुतमुक्थं पूर्वोक्तप्रकारेण शस्त्वा तत उर्ध्वमग्ने मरुद्भिरित्येतया मारुत्यायजेत् (*tadāgnimārutamukthaṃ pūrvoktaprakāreṇa śastvā tata urdhvamagne marudbhirityetayā mārutyāyajet*) That is, having recited it in the manner stated before, after that he should sacrifice with this Marut verse beginning "Agni, with the Maruts". अग्निमारुतयाज्यां पठेदित्यर्थः (*agnimārutayājyāṃ paṭhedityarthaḥ*) The meaning is that he should recite the Agni-Marut offering verse. तथा सति तस्मिन्शस्त्रे प्रतिपादिता यावत्यो देवताः संति ताः सर्वास्तत्तद्भागमनतिक्रम्य तर्पयति (*tathā sati tasminśastre pratipāditā yāvatyo devatāḥ santi tāḥ sarvāstattadbhāgamanatikramya tarpayati*) When this is done, all the deities that are praised in that Shastra are satisfied, each without being deprived of his share. अभ्यासोऽध्याय समाप्त्यर्थः (*abhyāso 'dhyāya samāptyarthaḥ*) The repetition is for the sake of marking the end of the chapter.
+
+<!-- P3103881 -->
+They explain the offering verse, to be recited and offered as oblation at the end of the Agni-Marut Shastra mantras.
+
+<!-- P3103882 -->
+अग्ने मरुद्भिः शुभयद्भिर्ऋक्वभिः सोमं पिब मंदसानो गणश्रिभिः (*agne marudbhiḥ śubhayadbhirṛkvabhiḥ somaṃ piba mandasāno gaṇaśribhiḥ*) O Agni, drink the Soma, rejoicing with the Maruts, the shining, the praising, who are glorious in their troops. पावकेभिर्विश्वमिन्वेभिरायुभिर्वैश्वानर प्रदिवा केतुना सजूः (*pāvakebhirviśvaminvebhirāyubhirvaiśvānara pradivā ketunā sajūḥ*) O Vaishvanara, united with the purifying ones, the all-pervading ones, the living powers, and with the ancient banner. (Rigveda Samhita 5-60-8)
+
+<!-- P3103883 -->
+That is the offering verse. The Shastra in which Agni and the Marut deities are praised is called the Agni-Marut uktha. After all these Shastra mantras have been recited in the manner said before, one must then sacrifice with the offering verse of the Agni-Marut Shastra, अग्ने मरुद्भिः (*agne marudbhiḥ*). The meaning is that after reciting the offering verse mentioned above one must make the oblation. By this oblation all the deities who are praised in these Agni-Marut Shastra mantras receive their respective shares and are satisfied. Since प्रीणाति (*prīṇāti*) is said twice, it indicates that this chapter has come to its end. In the Ashvalayana Shrauta Sutra it is said: अग्ने मरुद्भिः शुभयद्भिर्ऋक्वभिरिति याज्या (*agne marudbhiḥ śubhayadbhirṛkvabhiriti yājyā*) the offering verse is "Agni, with the Maruts, the shining, the praising"; इत्यंतोऽग्निष्टोमोऽग्निष्टोमः (*ityanto 'gniṣṭomo 'gniṣṭomaḥ*) with this the Agnishtoma ends, the Agnishtoma (Ashvalayana Shrauta Sutra 5-20-5). That is, the intention is that with the offering oblation of the Agni-Marut Shastra, beginning अग्ने मरुद्भिः (*agne marudbhiḥ*), the account of the sacrifice called Agnishtoma, explained up to now, is complete.
+
+<!-- P3103884 -->
+English Translation
+
+<!-- P3103885 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्ये त्रयोदशाध्यायस्य (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣye trayodaśādhyāyasya*) Thus in the Aitareya Brahmana commentary, composed by the venerable Sayanacharya, the Madhaviya Vedarthaprakasha, of the thirteenth chapter, the fourteenth section. **NOTE**
+
+<!-- P3103886 -->
+इति श्रीमद्राजाधिराजपरमेश्वर वैदिकमार्गप्रवर्तक वीरबुक्कणसाम्राज्यधुरंधर (*iti śrīmadrājādhirājaparameśvara vaidikamārgapravartaka vīrabukkaṇasāmrājyadhurandhara*) Thus, the bearer of the burden of the empire of Virabukkana, king of kings, supreme lord, promoter of the Vedic path, त्रयोदशाध्यायः समाप्तः (*trayodaśādhyāyaḥ samāptaḥ*) the thirteenth chapter, in the Aitareya Brahmana commentary made by Sayanacharya, is completed.
+
+<!-- P3103887 -->
+In the Aitareya Brahmana, accompanied by Sayana's commentary and the Kannada translation, the fourteenth section of the thirteenth chapter is completed.
+
+<!-- P3103888 -->
+The thirteenth chapter is finished.
+
+<!-- P3103889 -->
+Om, that is the real.
+
+<!-- P3103890 -->
+यदक्षरपदभ्रष्टं मात्राहीनं तु यद्भवेत् (*yadakṣarapadabhraṣṭaṃ mātrāhīnaṃ tu yadbhavet*) Whatever is deficient in letter or word, or whatever lacks in measure, तत्सर्वं क्षम्यतां देव वागीश्वर नमोऽस्तु ते (*tatsarvaṃ kṣamyatāṃ deva vāgīśvara namo 'stu te*) may all that be forgiven, O God, Lord of Speech; salutation to you.
+
+<!-- P3103891 -->
+May there be auspiciousness.
+
+<!-- P3103892 -->
+Blessing.
+
+**Progress note:** Done through PDF page 1069
