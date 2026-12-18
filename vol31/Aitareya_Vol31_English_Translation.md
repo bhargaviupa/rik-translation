@@ -4971,4 +4971,107 @@ Now the meaning of the second quarter of this verse, प्र वां भर�
 <!-- P3101617 -->
 आ सीदतं स्वमु लोकं विदाने स्वासस्थे भवतमिंदवे न इति सोमो वै राजेंदुः सोमाय्यैवैने एतद्राज्ञ आसदेऽचीक्ल्पत् ॥ (*ā sīdataṃ svamu lokaṃ vidāne svāsasthe bhavatamindave na iti somo vai rājenduḥ somāyyaivaine etadrājña āsade 'cīklpat ‖*) "Sit down in your own place, knowing it, be a good seat for our drop": Soma is the king, the drop; for Soma the king he thus prepared these two as a seat.
 
-**Progress note:** Done through PDF page 443
+<!-- done W0098 (PDF pp. 443-447) -->
+<!-- P3101618 -->
+Having repeated the second half, he explains: द्वितीयार्धमनूद्य व्याचष्टे—हे हविर्धाने उभे युवां प्रवर्तमाने सती स्वमु लोकं स्वकीयमेवस्थानं विदाने ज्ञातवती आसीदतं तत्र स्थितिं प्राप्नुतं नोऽस्मदीयायेंदवे सोमाय स्वासस्थे सुशोभन आसने स्थितिं प्राप्ते भवतं ॥ (*dvitīyārdhamanūdya vyācaṣṭe—he havirdhāne ubhe yuvāṃ pravartamāne satī svamu lokaṃ svakīyamevasthānaṃ vidāne jñātavatī āsīdataṃ tatra sthitiṃ prāpnutaṃ no 'smadīyāyendave somāya svāsasthe suśobhana āsane sthitiṃ prāpte bhavataṃ ‖*) O both Havirdhana, you two being driven forward, knowing your own place, sit down, that is, take your position there; for our Indu, the Soma, take your position on a well-shining seat. अत्रेंदु शब्देन सोमोराजा उच्यते ॥ (*atrendu śabdena somorājā ucyate ‖*) Here by the word indu King Soma is meant. अतएव तत्प्राशेन सोमराजार्थमासद आसा(स)दनायावस्थानायाचीक्ल्पत् कल्पितवान्भवति ॥ (*ataeva tatprāśena somarājārthamāsada āsā(sa)danāyāvasthānāyācīklpat kalpitavānbhavati ‖*) Therefore for King Soma he has arranged a seat, that is, a place to rest.
+
+<!-- P3101619 -->
+Now the meaning of the third and fourth quarters is explained: आ सीदतं स्वमु लोकं विदाने स्वासस्थे भवतमिंदवे नः (*ā sīdataṃ svamu lokaṃ vidāne svāsasthe bhavatamindave naḥ*). O carts called Havirdhana, you know your own place. Therefore sit down there. In this sacrifice that we perform, in order to obtain the Soma juice, sit comfortably in your own fair place. This place has been prepared for your comfortable seat.
+
+<!-- P3101620 -->
+अधि द्वयोरदधा उक्थ्यं वच इति द्वयोर्हैत्रत्रतीयं छदिरधि निधीयते ॥ (*adhi dvayoradadhā ukthyaṃ vaca iti dvayorhaitratratīyaṃ chadiradhi nidhīyate ‖*) "Adhi dvayor adadha ukthyam vacah": over the two, a third covering is laid.
+
+<!-- P3101621 -->
+षष्ठीमृचं विधत्ते—हविर्धानाख्ययोः शकटयोरुपरि सोमस्यावस्थानाय गृहाकारेण परितो वेष्टनमुपर्याच्छादनं यत्क्रियते तदेतदाच्छादनं छदिःशब्दवाच्यं ॥ (*ṣaṣṭhīmṛcaṃ vidhatte—havirdhānākhyayoḥ śakaṭayorupari somasyāvasthānāya gṛhākāreṇa parito veṣṭanamuparyācchādanaṃ yatkriyate tadetadācchādanaṃ chadiḥśabdavācyaṃ ‖*) He prescribes the sixth verse: the enclosure all around in the form of a house, and the covering on top, made over the two carts called Havirdhana for the resting of the Soma, this covering is what the word chadih denotes. तादृशे द्वे छदिषी द्वयोर्हविर्धानयोरवस्थाप्य तयोः छदिषोरुपरि तृतीयं छदिर्हविर्धानयोरुदाहृतयोरवस्थाप्यते ॥ (*tādṛśe dve chadiṣī dvayorhavirdhānayoravasthāpya tayoḥ chadiṣorupari tṛtīyaṃ chadirhavirdhānayorudāhṛtayoravasthāpyate ‖*) Having set two such coverings on the two Havirdhana, a third covering is set over those two coverings of the two Havirdhana mentioned. तदेतत्तैत्तिरीया आमनंति ॥ (*tadetattaittirīyā āmananti ‖*) The Taittiriyas record this: दंडो वा औदुंबरस्तृतीयस्य हविर्धानस्यवषट्कारेणाक्षवाच्छिनद्यत्तृतीयंछदिर्हविर्धानयोरुदाह्रियते तृतीयस्य हविर्धानस्यावरुथ्यै (*daṇḍo vā audumbarastṛtīyasya havirdhānasyavaṣaṭkāreṇākṣavācchinadyattṛtīyañchadirhavirdhānayorudāhriyate tṛtīyasya havirdhānasyāvaruthyai*) "The Udumbara pole belongs to the third Havirdhana; with the vashat-call he cuts through the axle; that a third covering is set over the two Havirdhana is for the shelter of the third Havirdhana." तदेतत्तृतीयच्छिदिरवस्थापनं॥ (*tadetattṛtīyacchidiravasthāpanaṃ‖*) This is the setting up of the third covering. एतन्मंत्रप्रथमपादे प्रस्तूयते ॥ (*etanmantraprathamapāde prastūyate ‖*) It is praised in the first quarter of this mantra. यद्वयोश्छदिषोरध्यदधा उपरि तृतीयं छदिर्निधीयते तदिदमुक्थ्यं वच उक्थ्यशस्त्रनामकं यद्यज्ञियं कर्म तद्योग्यं वचो मंत्रपाठस्तद्रूपं इदं छदिरिति च्छदिषः प्रशंसा ॥ (*yadvayośchadiṣoradhyadadhā upari tṛtīyaṃ chadirnidhīyate tadidamukthyaṃ vaca ukthyaśastranāmakaṃ yadyajñiyaṃ karma tadyogyaṃ vaco mantrapāṭhastadrūpaṃ idaṃ chadiriti cchadiṣaḥ praśaṃsā ‖*) That which is laid over the two coverings, the third covering placed on top, is this ukthya vacah, the word that bears the name of the Ukthya recitation; the speech fit for the sacrificial rite, the recital of mantras, has this covering as its form: thus the covering is praised. अस्मिन्पादे पूर्वभागस्यार्थो याज्ञिकप्रसिद्ध इत्यभिप्रेत्य हिशब्दयुक्तेन वाक्येन व्याचष्टे ॥ (*asminpāde pūrvabhāgasyārtho yājñikaprasiddha ityabhipretya hiśabdayuktena vākyena vyācaṣṭe ‖*) Intending that the meaning of the first part of this quarter is well known to the sacrificers, he explains it with a sentence containing the word hi.
+
+<!-- P3101622 -->
+Thereupon the Hotr priest
+
+<!-- P3101623 -->
+(6) अधि द्वयोरदधा उक्थ्यंवचो यतस्रुचा मिथुना या सपर्यतः । (*adhi dvayoradadhā ukthyaṃvaco yatasrucā mithunā yā saparyataḥ |*) Over the two he has laid the praise-speech, the two pairs that, with raised ladles, worship; असंयत्तो व्रजे शे क्षेति पुष्यति भद्रा शक्तिर्यजमानाय सुन्वति ॥ (*asaṃyatto vraje śe kṣeti puṣyati bhadrā śaktiryajamānāya sunvati ‖*) unrestrained, he dwells and thrives; may there be auspicious power for the sacrificer who presses Soma.
+
+<!-- P3101624 -->
+(Rigveda Samhita 1-83-2)
+
+<!-- P3101625 -->
+recites the sixth verse. Over the two carts that are loaded with the Soma plants called Havirdhana they lay a covering in the form of a house, that is, they cover it over. This covering is in the form of a mat or screen made of darbha grass. It is called chadi. There are two chadis on the two carts; over these two chadis another, that is a third chadi, is laid. It is the custom to call this third chadi also the third Havirdhana. On this subject the Taittiriya Samhita has this sentence:
+
+<!-- P3101626 -->
+दंडो वा औदुंबरस्तृतीयस्य हविर्धानस्य वषट्कारेणाक्षवाच्छिनद्यत्तृतीयं छदिर्हविर्धानयोरुदाह्रियते तृतीयस्य हविर्धानस्यावरुथ्यै ॥ (*daṇḍo vā audumbarastṛtīyasya havirdhānasya vaṣaṭkāreṇākṣavācchinadyattṛtīyaṃ chadirhavirdhānayorudāhriyate tṛtīyasya havirdhānasyāvaruthyai ‖*) The Udumbara pole belongs to the third Havirdhana; with the vashat-call he cuts through the axle; that a third covering is set over the two Havirdhana is for the protection of the third Havirdhana. (Taittiriya Samhita 6-2-9-4)
+
+<!-- P3101627 -->
+The chadi (covering) called the third Havirdhana is what is spoken of in this verse. Two chadis are laid over the two carts, and a third chadi is laid over them so as to join the two. This third chadi joins the two Havirdhana carts into one. Therefore it is also called उक्थ्यं वचः (*ukthyaṃ vacaḥ*). That is, in this rite of carrying forward the Havirdhana, the form of the Ukthya recitation mantras (sentences) is this third chadi. The purport is that, as the third chadi joins the two Havirdhana carts into one, the carrying forward of the two Havirdhana carts is accomplished by reciting the Ukthya mantra only once.
+
+<!-- P3101628 -->
+उक्थ्यं वच इति यदाह यज्ञियं वै कर्मोक्थ्यं वचो यज्ञस्यैवैतेन समर्धयति ॥ (*ukthyaṃ vaca iti yadāha yajñiyaṃ vai karmokthyaṃ vaco yajñasyaivaitena samardhayati ‖*) In saying "ukthyam vacah", the sacrificial rite is indeed the Ukthya speech; by this he makes the sacrifice prosper.
+
+<!-- P3101629 -->
+उत्तरभागं व्याचष्टे—उक्थ्यं वच इति यत्पदद्वयं मंत्रो ब्रूते तेन पदद्वयेन शस्त्रपाठाख्यं यज्ञसंबंधि कर्मोच्यते ॥ (*uttarabhāgaṃ vyācaṣṭe—ukthyaṃ vaca iti yatpadadvayaṃ mantro brūte tena padadvayena śastrapāṭhākhyaṃ yajñasambandhi karmocyate ‖*) He explains the latter part: the two words "ukthyam vacah" that the mantra speaks, by these two words the rite connected with the sacrifice, called the recital of the shastra, is meant. तस्मादेतेन मंत्रपाठेन यज्ञमेव समृद्धं करोति ॥ (*tasmādetena mantrapāṭhena yajñameva samṛddhaṃ karoti ‖*) Therefore by this recital of the mantra he makes the sacrifice itself prosperous.
+
+<!-- P3101630 -->
+Here the two words उक्थ्यं वचः (*ukthyaṃ vacaḥ*) indicate the shastra mantras that are to be recited in this auxiliary rite of the sacrifice. By the recital of these shastra mantras the sacrificial rite attains prosperity, that is, is carried out excellently.
+
+<!-- P3101631 -->
+Here a special point must be noted. When the Hotr priest recites the above verse अधि द्वयोरदधा उक्थ्यं वचः (*adhi dvayoradadhā ukthyaṃ vacaḥ*), he recites the first half of this verse, that is, the half-verse अधि द्वयोरदधा उक्थ्यं वचो यतस्रुचा मिथुना या सपर्यतः (*adhi dvayoradadhā ukthyaṃ vaco yatasrucā mithunā yā saparyataḥ*), and then falls silent without reciting the next half-verse. On this subject there is a sentence in the Asvalayana Srauta Sutra: अधि द्वयोरदधा उक्थ्यं वच इति अर्धर्च आरनेत् व्यवस्ता चेद्रराटे विश्वा रूपाणि प्रतिमुंचते व्यवस्तायां (*adhi dvayoradadhā ukthyaṃ vaca iti ardharca āranet vyavastā cedrarāṭe viśvā rūpāṇi pratimuñcate vyavastāyāṃ*) (Asvalayana Srauta Sutra 4-9). At that time the darbha garland called rarate has not yet been laid over the Udumbara posts that stand on the two sides of the Havirdhana carts. After it has been laid, he continues the mantra. **NOTE**
+
+<!-- P3101632 -->
+यतस्रुचा मिथुना या सपर्यतः । असंयत्तो व्रते ते क्षेति पुष्यतीति ॥ (*yatasrucā mithunā yā saparyataḥ | asaṃyatto vrate te kṣeti puṣyatīti ‖*) "Yatasruca mithuna ya saparyatah; asamyatto vrate te ksheti pushyati": the pairs that worship with raised ladles; unrestrained he dwells in your rite and thrives.
+
+<!-- P3101633 -->
+द्वितीयु तृतीयु पादौ पशति ॥ (*dvitīyu tṛtīyu pādau paśati ‖*) He looks at the second and the third quarter. **NOTE**
+
+<!-- P3101634 -->
+यदा तृतीयं छदिर्निधीयते तदानीं ये हविर्धाने सृस्ते उभे यतस्रुचा नियतस्रग्युक्ते कृतहोमे हुतसोमे मिथुना मिथुनवत्परस्परयुक्ते सपर्यतः पूजिते भवतः ॥ (*yadā tṛtīyaṃ chadirnidhīyate tadānīṃ ye havirdhāne sṛste ubhe yatasrucā niyatasragyukte kṛtahome hutasome mithunā mithunavatparasparayukte saparyataḥ pūjite bhavataḥ ‖*) When the third covering is laid, then the two Havirdhana that are set down, both provided with a ladle held up, with the offering made and the Soma offered, joined to each other like a pair, are honoured. अयमर्थः ॥ (*ayamarthaḥ ‖*) This is the meaning: द्वयोरुपरि तृतीये च्छदिषि व्यवस्थापिते सति विवाहहोमादूर्ध्वं परस्परसंयुक्तौ मिथुनरूपौ स्त्रीपुरुषौ यथा पूज्येते तथा हविर्धाने हविषा पूजिते भवत इति ॥ (*dvayorupari tṛtīye cchadiṣi vyavasthāpite sati vivāhahomādūrdhvaṃ parasparasaṃyuktau mithunarūpau strīpuruṣau yathā pūjyete tathā havirdhāne haviṣā pūjite bhavata iti ‖*) when the third covering has been set over the two, as after the marriage offering a man and woman joined together as a couple are honoured, so the two Havirdhana are honoured with the oblation. संपूर्वो यतिधातुः संग्रामे वर्तते ॥ (*sampūrvo yatidhātuḥ saṅgrāme vartate ‖*) The root yat with the prefix sam is used in the sense of battle. तेन क्रौर्यगुणो लक्ष्यते ॥ (*tena krauryaguṇo lakṣyate ‖*) By it the quality of cruelty is indicated. संयत्तः क्रूरः असंयत्तः शांतः ॥ (*saṃyattaḥ krūraḥ asaṃyattaḥ śāntaḥ ‖*) Samyattah is cruel, asamyattah is peaceful. अत्रेंद्रसंबोधनमध्याहार्यं ॥ (*atrendrasambodhanamadhyāhāryaṃ ‖*) Here an address to Indra is to be supplied. हे इंद्र शांकोध्वर्युस्ते व्रते त्वदीये कर्मणि क्षेति निवसति पुष्यति तच्च कर्म पुष्टं करोति ॥ (*he indra śāṅkodhvaryuste vrate tvadīye karmaṇi kṣeti nivasati puṣyati tacca karma puṣṭaṃ karoti ‖*) O Indra, the peaceful Adhvaryu dwells in your rite, that is, in the rite devoted to you, and thrives, and makes that rite thrive.
+
+<!-- P3101635 -->
+Now the meaning of the second and third quarters of this verse is explained. As said above, after two chadis (coverings) have been laid over the two Havirdhana carts, a third chadi is laid over those two chadis. Then they make offerings toward the Havirdhana carts with ladles, the wooden spoons called sruk. How does the third chadi laid over the two chadis then look? As a newly wedded bride and bridegroom, that is, a husband and wife, look when adorned with garments and ornaments and honoured, so these two Havirdhana carts appear. In the original mantra the word यतस्रुचा (*yatasrucā*) is used. यतस्रुचा (*yatasrucā*) means that the wooden ladle called sruk, filled with ghee for the offering, is held raised above the fire. Although the root yat has the meaning of holding raised, when the prefix sam stands before the word in this root, that is, in the word संयत्तः (*saṃyattaḥ*), the meaning is battle or ready for battle. For example, in the sentence देवासुराः संयत्ता आसन् (*devāsurāḥ saṃyattā āsan*), "the gods and the asuras were ready for battle against each other", the word संयत्ताः (*saṃyattāḥ*) has this meaning. In the present context, to use the word yata, which suggests battle, concerning the Havirdhana carts loaded with Soma plants would be an offence to King Soma. Samyatah means cruel; therefore asamyattah means peace. For the sake of peace the Hotr priest in this rite addresses Indra: O Indra, the peaceful Adhvaryu (or the sacrificer who performs the sacrifice) is engaged in this Soma-pressing rite that is performed for you, and he makes that rite thrive, that is, he causes the rite to increase.
+
+<!-- P3101636 -->
+यदेवादः पूर्वं यत्तवत्पदमूह तदेवैतेन शांत्या शमयति ॥ (*yadevādaḥ pūrvaṃ yattavatpadamūha tadevaitena śāntyā śamayati ‖*) What was said before, the word containing yatta, that very thing he quiets by this appeasement.
+
+<!-- P3101637 -->
+एतस्य तृतीयपादस्य तात्पर्यं दर्शयति—यत्तवत्पदवाच्यस्तृतीयः पादः॥ (*etasya tṛtīyapādasya tātparyaṃ darśayati—yattavatpadavācyastṛtīyaḥ pādaḥ‖*) He shows the purport of this third quarter: the third quarter is that denoted by the word containing yatta. अत्र व्रतपदात्पूर्वं यदेवादो यदिदं यत्तवत्पदं यत्तशब्दोपेतं संयत्त इति पदं तेन युद्धवाचिना यत्क्रौर्यं द्योतितं तदेव क्रौर्यमेतेनासंयत्तः पुष्यतीति पदद्वयेन प्रतीतया शांत्या होता शमयति ॥ (*atra vratapadātpūrvaṃ yadevādo yadidaṃ yattavatpadaṃ yattaśabdopetaṃ saṃyatta iti padaṃ tena yuddhavācinā yatkrauryaṃ dyotitaṃ tadeva krauryametenāsaṃyattaḥ puṣyatīti padadvayena pratītayā śāntyā hotā śamayati ‖*) Here, before the word vrata, there is the word containing yatta, joined with the word yatta, namely samyattah; the cruelty that was indicated by that word denoting battle, that very cruelty the Hotr priest quiets by these two words "asamyattah pushyati", through the appeasement understood from them.
+
+<!-- P3101638 -->
+As stated above, the word yata or yatta in the word यतस्रुचा (*yatasrucā*) suggests the meaning battle or cruelty. Using this word concerning King Soma would be an offence against King Soma. Therefore, in order to pacify King Soma, the Hotr priest, in the third quarter of this verse, uses the word असंयत्तः (*asaṃyattaḥ*), meaning without cruelty, for the sake of peace, and the word पुष्यति (*puṣyati*), and so has pacified Soma.
+
+<!-- P3101639 -->
+भद्रा शक्तिर्यजमानाय सुन्वत इत्याशिषमाशास्ते । (*bhadrā śaktiryajamānāya sunvata ityāśiṣamāśāste |*) "Bhadra shaktir yajamanaya sunvate": with this he expresses a blessing.
+
+<!-- P3101640 -->
+चतुर्थपादमनूद्य व्याचष्टे—सुन्वते सोमाभिषवं कुर्वते यजमानाय भद्रा कल्याणरूपा शक्तिर्भवत्विति शेषः ॥ (*caturthapādamanūdya vyācaṣṭe—sunvate somābhiṣavaṃ kurvate yajamānāya bhadrā kalyāṇarūpā śaktirbhavatviti śeṣaḥ ‖*) Having repeated the fourth quarter, he explains: for the sacrificer who presses Soma, may there be auspicious power of a blessed form; so the remainder of the sentence goes. अनेन पादेन प्रार्थनीयं प्रार्थयते— (*anena pādena prārthanīyaṃ prārthayate—*) By this quarter he prays for what is to be prayed for.
+
+<!-- P3101641 -->
+Now the fourth quarter of the verse is explained: the assurance (prayer) that auspicious power (welfare) may come to the sacrificer who performs the Soma pressing is expressed in this quarter.
+
+<!-- P3101642 -->
+विश्वा रूपाणि प्रतिमुंचते कविरिति विश्वरूपामुश्वाह । (*viśvā rūpāṇi pratimuñcate kaviriti viśvarūpāmuśvāha |*) "Vishva rupani pratimuncate kavih": he recites the Vishvarupa verse. 54 A सप्तमीमृचं विधत्ते—कविर्मेधावी मंत्रप्रतिपाद्यो देवः सविता विश्वारूपाणि शुक्लकृष्णादीनि बहूनि दूपाऽऽभरणत्वेन प्रतिमुंचते स्वशरीरे स्थापयति ॥ (*saptamīmṛcaṃ vidhatte—kavirmedhāvī mantrapratipādyo devaḥ savitā viśvārūpāṇi śuklakṛṣṇādīni bahūni dūpā ' 'bharaṇatvena pratimuñcate svaśarīre sthāpayati ‖*) He prescribes the seventh verse: the wise one, the god Savitr, who is the subject of the mantra, puts on many forms, white, black and others, as ornaments, that is, sets them on his own body. अत्ररूपशब्दस्य विश्वशब्दस्य च विद्यमानत्वादियमृग्विश्वरूपशब्दाभिधेया ॥ (*atrarūpaśabdasya viśvaśabdasya ca vidyamānatvādiyamṛgviśvarūpaśabdābhidheyā ‖*) Because the words rupa and vishva both occur here, this verse is called by the word Vishvarupa.
+
+<!-- P3101643 -->
+Thereupon the Hotr priest
+
+<!-- P3101644 -->
+(7) विश्वा रूपाणि प्रति मुंचते कविः प्रासावीद्भद्रं द्विपदे चतुष्पदे । (*viśvā rūpāṇi prati muñcate kaviḥ prāsāvīdbhadraṃ dvipade catuṣpade |*) The wise one puts on all forms; he has sent forth blessing for the two-footed and the four-footed. वि नाकमख्यत्सविता वरेण्योऽनु प्रयाणमुषसो विराजति ॥ (*vi nākamakhyatsavitā vareṇyo 'nu prayāṇamuṣaso virājati ‖*) Savitr, the excellent, has lit up the vault of heaven; he shines after the going forth of the dawn. (Rigveda Samhita 5-81-2)
+
+<!-- P3101645 -->
+recites the seventh verse. Its explanation is: the god Savitr, who is wise and the subject of this mantra, wears on his body ornaments and the like of many colours, white, black and others. That is, he sends forth shining rays of many kinds. Since the words विश्वा (*viśvā*) and रूपाणि (*rūpāṇi*) are used here, this verse is called the Vishvarupa verse.
+
+<!-- P3101646 -->
+स रराट्यामीक्षमाणोऽनुब्रूयात् ॥ (*sa rarāṭyāmīkṣamāṇo 'nubrūyāt ‖*) Looking at the rarati, he should recite it.
+
+<!-- P3101647 -->
+तस्या अनुवचने होतुः किंचिदितिकर्तव्यतामाह—हविर्धानमंडपस्य चिकीर्षितस्य प्राच्यां द्वारि बंधनीया दर्भमाला रराटे ॥ (*tasyā anuvacane hotuḥ kiñciditikartavyatāmāha—havirdhānamaṇḍapasya cikīrṣitasya prācyāṃ dvāri bandhanīyā darbhamālā rarāṭe ‖*) He states what the Hotr priest has to do in reciting it: the garland of darbha grass to be tied at the eastern door of the Havirdhana hall that is to be made is the rarata. द्वितीयार्थे सप्तमी ॥ (*dvitīyārthe saptamī ‖*) The locative stands in the sense of the accusative. तां दर्भमालां पश्यन्ननुब्रूयात् ॥ (*tāṃ darbhamālāṃ paśyannanubrūyāt ‖*) Looking at that darbha garland he should recite.
+
+<!-- P3101648 -->
+The garland of darbha grass tied at the eastern door of the hall in which the Havirdhana carts are placed is called rarate. The Hotr priest recites the above verse विश्वा रूपाणि (*viśvā rūpāṇi*) while looking at that darbha garland.
+
+<!-- P3101649 -->
+विश्वमिव हि रूपं रर्याट्याः शुक्लमिव च कृष्णमिव च (*viśvamiva hi rūpaṃ raryāṭyāḥ śuklamiva ca kṛṣṇamiva ca*) For the form of the rarati is as if universal, as if white and as if black.
+
+<!-- P3101650 -->
+अस्या ऋचो दराट्यानुरूपत्वं दर्शयति—दर्भमालाया अत्यंत शुष्कास्तृणविशेषाः शुक्ला दृश्यंते अशुष्कास्तु कृष्णा अतो विश्वमिव बहुविधमिव दर्भमालायाः स्वरूपं तेन विश्वारूपाणीत्ययंमंत्रोऽनुकूलः (*asyā ṛco darāṭyānurūpatvaṃ darśayati—darbhamālāyā atyanta śuṣkāstṛṇaviśeṣāḥ śuklā dṛśyante aśuṣkāstu kṛṣṇā ato viśvamiva bahuvidhamiva darbhamālāyāḥ svarūpaṃ tena viśvārūpāṇītyayaṃmantro 'nukūlaḥ*) He shows the suitability of this verse to the garland: in the darbha garland the very dry blades of grass are seen white, the not dry ones are black; therefore the form of the darbha garland is as if universal, as if manifold; for that reason this mantra "vishva rupani" is suitable.
+
+<!-- P3101651 -->
+What connection this verse has with the darbha garland called rarate is explained here. In the darbha garland there are two kinds of darbha grass, dry and fresh. The dry darbha is whitish (shukla); the fresh darbha is of black colour. Therefore, in describing garlands of darbha grass of many kinds of colour, it is proper to recite the verse विश्वा रूपाणि (*viśvā rūpāṇi*).
+
+**Progress note:** Done through PDF page 447
