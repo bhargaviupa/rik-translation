@@ -1995,4 +1995,59 @@ Then how is the truth to be spoken? The initiated one, when speaking with anothe
 <!-- P3100642 -->
 He shows that the mantra vichakshana is the cause of completing truthful speech. चक्षुरिंद्रियमेव विचक्षणशब्दवाच्यं (*cakṣurindriyameva vicakṣaṇaśabdavācyaṃ*) The organ of sight alone is what the word vichakshana denotes, and this is made clear. चक्षिज् दर्शने इत्यस्माद्धातोरयं शब्दो निष्पन्नः (*cakṣij darśane ityasmāddhātorayaṃ śabdo niṣpannaḥ*) This word is formed from the root chakshij, in the sense of seeing. That being so, विशेषेण वस्तुतत्त्वमनेनाचष्टे पश्यतीति विचक्षणं नेत्रं (*viśeṣeṇa vastutattvamanenācaṣṭe paśyatīti vicakṣaṇaṃ netraṃ*) that by which one sees the reality of a thing distinctly is vichakshana, the eye. तस्माच्चक्षुर्विचक्षणमिति पर्यायौ (*tasmāccakṣurvicakṣaṇamiti paryāyau*) Therefore chakshus and vichakshana are synonyms. उक्तनिर्वचनप्रदर्श-नार्थ इतिशब्दः (*uktanirvacanapradarśa-nārtha itiśabdaḥ*) The word iti is to show the explanation given.
 
-**Progress note:** Done through PDF page 210
+<!-- done W0054 (PDF pp. 210-213) -->
+<!-- P3100643 -->
+It will be explained that the word vichakshana speaks of truth. The word chakshus is formed from the root चक्षिज् दर्शने (*cakṣij darśane*). Chakshus means the eye. The word vichakshana denotes the organ of sight. When a man wishes to see a thing, he does so with the organ of sight, that is, with the eye. The words chakshus and vichakshana are synonyms, conveying one and the same meaning.
+
+<!-- P3100644 -->
+एतद्ध वै मनुष्येषु सत्यं निहितं यच्चक्षुः (*etaddha vai manuṣyeṣu satyaṃ nihitaṃ yaccakṣuḥ*) Truth is indeed lodged among men in this, namely the eye.
+
+<!-- P3100645 -->
+Granted that the two are synonyms, how does this establish the completion of truth? Anticipating this doubt he says: among the means of valid knowledge such as perception and inference, प्रत्यक्षप्रमितिसाधनं यच्चक्षुरिंद्रियमस्ति (*pratyakṣapramitisādhanaṃ yaccakṣurindriyamasti*) the organ of sight that is the means of perceptual knowledge, एतदेव मनुष्येषु सर्वेषु सत्यं निहितं (*etadeva manuṣyeṣu sarveṣu satyaṃ nihitaṃ*) this very thing is that in which truth is lodged among all men, यथावस्तुज्ञानसाधनत्वेनाभिमतं (*yathāvastujñānasādhanatvenābhimataṃ*) being regarded as the means of knowing a thing as it is. तस्माच्चक्षुष्पर्यायविचक्षणशब्दप्रयोगेण सत्यसंपूर्तिर्भवति (*tasmāccakṣuṣparyāyavicakṣaṇaśabdaprayogeṇa satyasampūrtirbhavati*) Therefore by the use of the word vichakshana, a synonym of chakshus, the completion of truth comes about.
+
+<!-- P3100646 -->
+Although the words chakshus and vichakshana have one meaning, what is their connection with speaking the truth? The answer: truth is firmly lodged in the organs of sight of men, that is, in their eyes. Among the means of valid knowledge such as perception and inference, perception can be known by seeing with the eyes. To see a thing for oneself with one's own eyes is better than to learn of it by hearing from another. To see for oneself in this way, the help of the organ of sight is needed. The organ of sight, that is, the eye, never reports what does not exist. It reports what is as it is, that is, the truth.
+
+<!-- P3100647 -->
+तस्मादाचक्षाणमाहुरद्रागिति स यद्यदर्शमित्याहाथास्य श्रद्दधति यद्यु वै स्वयं पश्यति न बहूनां चनान्येषां श्रद्दधाति (*tasmādācakṣāṇamāhuradrāgiti sa yadyadarśamityāhāthāsya śraddadhati yadyu vai svayaṃ paśyati na bahūnāṃ canānyeṣāṃ śraddadhāti*) Therefore, when a man is relating something, they say to him: Did you see it? If he says: I saw it, then they believe him. And if a man sees for himself, he does not believe even many others.
+
+<!-- P3100648 -->
+By positive and negative concomitance he establishes that the eye is the means of seeing things as they are. यस्माच्चक्षुषस्तत्त्वदर्शनहेतुत्वं मनुष्याणामभिप्रेतं (*yasmāccakṣuṣastattvadarśanahetutvaṃ manuṣyāṇāmabhipretaṃ*) Since men regard the eye as the cause of seeing the reality, in the world, when a man comes to an assembly and relates some news, the members of the assembly say to him adragiti, meaning: Did you really see it so? And if that man should say: I myself saw it, then all the members of the assembly believe his statement, that is, place trust in it. This is one example. यद्यु वा इत्ययं निपातसमूह उदाहरणांतरप्रदर्शनार्थः (*yadyu vā ityayaṃ nipātasamūha udāharaṇāntarapradarśanārthaḥ*) This group of particles, yadyu va, serves to show another example. Or else some man sees with his own eye a stump with trunk and roots; many other men, standing at a distance and not seeing clearly, say: it is a man. The word chana has the sense of api (even). This man does not believe the statement of even many others, but believes only his own sight by the eye. The followers of Vajasaneya also read: द्वौ विवदमानावेवायातावहमदर्शमहमश्रौषमिति य एवं ब्रूयादहमदर्शमिति तस्मा एव श्रद्दधीत (*dvau vivadamānāvevāyātāvahamadarśamahamaśrauṣamiti ya evaṃ brūyādahamadarśamiti tasmā eva śraddadhīta*) when two disputing men have come, one saying I saw, the other I heard, one should believe him who says: I saw. And the followers of Taittiriya read: अनृतं वै वाचावदति (*anṛtaṃ vai vācāvadati*) one speaks untruth with speech; अनृतं मनसा ध्यायति (*anṛtaṃ manasā dhyāyati*) one thinks untruth with the mind; चक्षुर्वै सत्यं (*cakṣurvai satyaṃ*) the eye is truth; अद्रागित्याह (*adrāgityāha*) when one says, Did you see?; अहमदर्शमिति (*ahamadarśamiti*) and the other, I saw; तत्सत्यं (*tatsatyaṃ*) that is true.
+
+<!-- P3100649 -->
+What is the proof that knowledge of the nature of truth lies in the organs of sight of men? A man comes to an assembly where many people are gathered and relates some event that took place elsewhere. The members of the assembly then ask that man: What you say is strange; how is it possible to believe it? Did you see with your own eyes that it happened as you say? When that man says: Yes, I saw what happened with my own eyes, the members of the assembly place trust in his word, that is, believe him. Or another example may be given in this matter. Some people, seeing at a distance a leafless stump with only branches, say that a man is standing there. But when another man stands close to that stump and sees it with his own eyes and says: it is not a man, it is a stump, I saw it clearly with my own eyes, the others too must believe it. Even if many who have not seen with the eye say a thing, it is not possible to place trust in it. If one man who saw directly with the eye speaks, that alone is trustworthy. The organ of sight, that is, the eye, never reports falsehood; it reports only the truth. The sentence of the Shatapatha Brahmana states in this matter: द्वौ विवदमानावेवायाता महमदर्शमहमश्रौषमिति (*dvau vivadamānāvevāyātā mahamadarśamahamaśrauṣamiti*) two men who are disputing have come, one saying I saw, the other I heard; य एवं ब्रूयादहमदर्शमिति तस्मा एव श्रद्दधीत (*ya evaṃ brūyādahamadarśamiti tasmā eva śraddadhīta*) one should believe him who says: I saw (Shatapatha Brahmana 1-3-1-27). Two men are discussing together concerning an event that has taken place; one says: I have learned from others that this event has occurred; the other says: I saw it myself directly with my eyes. Of these two, the statement of the man who says he saw with the eye is true, and that alone deserves trust. The idea is that no trust can be placed in the word of the man who says he heard with the ear. In the Taittiriya Brahmana too it stands thus:
+
+<!-- P3100650 -->
+अनृतं वै वाचा वदति । अनृतं मनसा ध्यायति । चक्षुर्वै सत्यं । अद्रागित्याह । अदर्शमिति । तत्सत्यं (*anṛtaṃ vai vācā vadati | anṛtaṃ manasā dhyāyati | cakṣurvai satyaṃ | adrāgityāha | adarśamiti | tatsatyaṃ*) One speaks untruth with speech. One thinks untruth with the mind. The eye is truth. When one says: Did you see? and the other: I saw, that is true.
+
+<!-- P3100651 -->
+(Taittiriya Brahmana 1-1-4-1,2)
+
+<!-- P3100652 -->
+That is, with speech one may speak falsehood, and with the mind one may think falsehood. But with the eye falsehood cannot be imagined. If one says: I saw this thing, that thing is actually present. This statement is true.
+
+<!-- P3100653 -->
+तस्माद्विचक्षणवतीमेव वाचं वदेत्सत्योत्तरा हैवास्य वागुदिता भवति भवति (*tasmādvicakṣaṇavatīmeva vācaṃ vadetsatyottarā haivāsya vāguditā bhavati bhavati*) Therefore one should speak only speech containing vichakshana; his speech is then uttered as one in which truth predominates. It is so, it is so.
+
+<!-- P3100654 -->
+Having shown that the word vichakshana, a synonym of the eye so described, is the cause of completing truth, he concludes the injunction given before. अस्य विचक्षणशब्दोपेतवचनवादिनो या वागस्ति सा सत्योत्तरा (*asya vicakṣaṇaśabdopetavacanavādino yā vāgasti sā satyottarā*) The speech of this speaker whose utterance contains the word vichakshana is one in which truth predominates; स्वरूपेणानृतापि विचक्षणेतिमंत्रसामर्थ्येन सत्यभूयिष्ठैव भवति (*svarūpeṇānṛtāpi vicakṣaṇetimantrasāmarthyena satyabhūyiṣṭhaiva bhavati*) even if untrue in itself, through the power of the mantra vichakshana it becomes full of truth. The meaning is that the fault of untruth does not touch him. भवतिशब्दस्याभ्यासोऽध्यायसमाप्त्यर्थः (*bhavatiśabdasyābhyāso 'dhyāyasamāptyarthaḥ*) The repetition of the word bhavati marks the end of the chapter.
+
+<!-- P3100655 -->
+Therefore only speech containing the word vichakshana should be spoken. Even if, through ignorance or inadvertence, the words spoken depart from the truth, by the use of the word vichakshana the fault of untruthful speech does not touch the initiated one. The word bhavati used twice at the end of the sentence, bhavati bhavati, indicates the end of the chapter. In that age, when books were taught from teacher to pupils by mutual oral recitation without the help of a script for the language, it was the custom to recite the last word of a sentence twice to show the completion of a chapter or of a book. This practice is found throughout ancient works such as the Nirukta.
+
+<!-- P3100656 -->
+English Translation
+
+<!-- P3100657 -->
+इति श्रीमत्सायणाचार्यविरचिते माधवीये वेदार्थप्रकाश ऐतरेयब्राह्मणभाष्यस्य प्रथमाध्याये षष्ठः खंडः (*iti śrīmatsāyaṇācāryaviracite mādhavīye vedārthaprakāśa aitareyabrāhmaṇabhāṣyasya prathamādhyāye ṣaṣṭhaḥ khaṇḍaḥ*) Thus ends the sixth section in the first chapter of the commentary on the Aitareya Brahmana, in the Vedarthaprakasha of Madhava, composed by the revered Sayanacharya.
+
+<!-- P3100658 -->
+Here the sixth section of the first chapter of the Aitareya Brahmana is concluded.
+
+<!-- P3100659 -->
+इति श्रीमद्राजाधिराजपरमेश्वरवैदिकमार्गप्रवर्तकवीरबुक्कणसाम्राज्यधुरंधर सायणाचार्यकृतावैतरेयब्राह्मणभाष्ये प्रथमोऽध्यायः (*iti śrīmadrājādhirājaparameśvaravaidikamārgapravartakavīrabukkaṇasāmrājyadhurandhara sāyaṇācāryakṛtāvaitareyabrāhmaṇabhāṣye prathamo 'dhyāyaḥ*) Thus ends the first chapter in the commentary on the Aitareya Brahmana made by Sayanacharya, bearer of the burden of the empire of Virabukkana, promoter of the Vedic path under the supreme sovereign king of kings.
+
+<!-- P3100660 -->
+Here the first chapter is concluded.
+
+**Progress note:** Done through PDF page 213
