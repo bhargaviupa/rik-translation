@@ -1,0 +1,1 @@
+- 2026-12-19: p71 running head carries only the adhyaya number (no page number read); p16 ಶ್ರೀಮಹಾಗಣಪತಯೇ read as in the reader's copy (print looks like ಗಣಾಪತಯೇ), not changed.
